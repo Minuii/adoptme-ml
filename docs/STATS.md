@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-28 23:01 UTC by the scrape workflow._
+_Updated 2026-11-28 23:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-28 23:01 UTC by the scrape workflow._
 | amvgg | 18 | 48,519 | 2026-11-28T23:00 |
 | elve | 18 | 11,335 | 2026-11-28T23:01 |
 
-## AMVGG completed trades: 80,915 total
+## AMVGG completed trades: 80,953 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-28 | 6,274 |
+| 2026-11-28 | 6,312 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
 | 2026-11-25 | 4,271 |
@@ -39,21 +39,21 @@ _Updated 2026-11-28 23:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:00 | **ashlvyyi**: Peppermint Penguin (NR), Fly-A-Pet Potion | **milasha_5557**: Goat (MFR) |
-| 23:00 | **dumme_kiwi**: Toucan (M), Black Rhino (M), Cherub Chipmunk (M) | **Vika4ka20q**: Fly-A-Pet Potion |
-| 23:00 | **zoommbbeee**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **DeviousScorpioYT**: Spring Bunny Hood |
-| 23:00 | **aleks2u**: Evil Unicorn (FR) | **Daniel11122255**: Hedgehog (FR) |
-| 23:00 | **kkyn6**: Cabbit (FR), Unicorn (NFR), Irish Setter (MR), River Otter (MR), Chocolate Chip Bat Dragon Backpack | **evade95737**: Goose (FR) |
-| 23:00 | **BasketballGod1828**: Midnight Dragon (R) | **LORDZ_999**: Flash Weasel (R) |
-| 23:00 | **2rigolo2**: Dancing Tube Hat | **Fox_3670**: Chocolate Chip Bat Dragon Backpack |
-| 23:00 | **nolosew22445**: Ride-A-Pet Potion ×4, Golden King Penguin (F) | **funmqdcity**: Haetyphoon |
-| 23:00 | **ihamoda**: Flamingo (NFR), Zombie Wolf (MFR), Siamese Cat (R), Ice Golem (FR), Ride-A-Pet Potion | **PozziBroihs**: Hedgehog (FR) |
-| 23:00 | **TrxstedAinhoken**: Chocolate Chip Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (NFR), Munchkin Cat (MFR), Pancake Stack | **emsterf42**: Arctic Reindeer (MFR) |
-| 22:55 | **incisingg**: Crow (FR), Fairy Bat Dragon (MFR), Sugar Glider (R) | **Namelesselim**: Giraffe (FR), Hippo (M), Meerkat (R), Sloth (FR) |
-| 22:55 | **killerman_xd1**: Dragonfly ×12 | **ise_0889**: Ride-A-Pet Potion |
-| 22:55 | **HANBIBI20**: Arctic Reindeer (FR), Arctic Dusk Dragon (NFR), Sushi Penguin, Dog (NFR) | **Peanutchampion47**: Dalmatian (FR) |
-| 22:55 | **Emma_Sofia52**: Kangaroo (FR) | **iklerka7228**: Ride-A-Pet Potion ×18 |
-| 22:55 | **yk_xinn**: Solar Burst Mega Neon Paint | **AmeliaxAnime**: Hooray Pink Mega Neon Paint |
+| 23:06 | **Puresksxz**: Munchkin Cat (MFR) | **0live2oo9**: Tiny Wings, Bunny Swirl (MR), Rainbow Maker, Snowball Pug (M) |
+| 23:06 | **HegdeHogsPlayYT**: Chocolate Chip Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (R), Strawberry Shortcake Bat Dragon (FR) ×3, Dalmatian (FR) | **divineproblem**: Chocolate Chip Bat Dragon (MFR) |
+| 23:06 | **ILOVE_ROBLOXMOMMY**: Haetae (FR), Siamese Cat | **Rains_YT**: Giant Panda (FR) |
+| 23:06 | **jiheonlover417**: Werewolf (NFR), Dancing Dragon, Dragonfruit Fox (R), Dragonfruit Fox, Unicorn (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **kaylamicmi**: Strawberry Shortcake Bat Dragon (FR) |
+| 23:06 | **awita_92729**: Golden Penguin (MFR) | **3LL1SV1BE**: Silly Duck (MFR) |
+| 23:06 | **ethnicsept**: Dango Penguins ×2 | **TESLIK456**: Jester Dragon (R) |
+| 23:06 | **uh_dulciee**: Admin Abuse Egg ×4 | **Onyx_ctr**: Retired Egg ×9 |
+| 23:06 | **HET3AKOHAM**: African Wild Dog (R), Hot Doggo (FR), Turtle (FR) ×2, Kangaroo (FR) ×2, Crocodile (FR), Ride-A-Pet Potion ×3 | **che12young**: Frost Dragon (FR) |
+| 23:06 | **SophiaStormy136**: Crystal Egg ×16 | **TrixieLulamoon41**: Ride-A-Pet Potion |
+| 23:06 | **0live2oo9**: Ladybug (MFR), Chef Hat, Spring Bunny Nose | **cxXxgisellexX**: Tiny Wings |
+| 23:06 | **iNayaraTF**: Jellyfish, Ride-A-Pet Potion | **blake_shortie**: Munchkin Cat |
+| 23:06 | **jpcrack2858**: African Wild Dog, Monkey King, Tombstone Ghostify, Cow, Brown Bear, Black-Chested Pheasant (R) | **pranavsen**: Frost Dragon (FR) |
+| 23:06 | **anihao17**: Phantom Dragon (R) | **Bajjajajajkdks**: Fly-A-Pet Potion ×3 |
+| 23:06 | **zephyrgoatt**: Cotton Candy Hat, Bewitched Hat, Rubber Ducks | **Bajjajajajkdks**: Fly-A-Pet Potion |
+| 23:06 | **DogspuyHD**: Albino Monkey (FR), Ninja Monkey (NFR), Kangaroo (FR), Pig (FR) | **ise_0889**: Turtle (NFR) |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
