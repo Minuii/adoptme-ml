@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-28 20:41 UTC by the scrape workflow._
+_Updated 2026-11-28 20:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-28 20:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 18 | 45,800 | 2026-11-28T20:30 |
-| elve | 18 | 10,567 | 2026-11-28T20:31 |
+| amvgg | 18 | 46,089 | 2026-11-28T20:45 |
+| elve | 18 | 10,669 | 2026-11-28T20:46 |
 
-## AMVGG completed trades: 80,259 total
+## AMVGG completed trades: 80,292 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-28 | 5,618 |
+| 2026-11-28 | 5,651 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
 | 2026-11-25 | 4,271 |
@@ -39,21 +39,21 @@ _Updated 2026-11-28 20:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:41 | **Emily_day07**: Fly-A-Pet Potion | **C3l14_77**: Ice Cream Hermit Crab |
-| 20:41 | **Goodnews2013**: Sushi Penguin, Garden Snake (NR), Therapy Dog, Paint Sealer, Fairytale Egg | **wi0qwi**: Fly-A-Pet Potion |
-| 20:41 | **Xxfortnite401kxX**: Grim Dragon (FR) | **Dog_MomJas**: Dodo (MFR) |
-| 20:41 | **kikio123760**: Hedgehog, Chocolate Dutch Guinea Pig ×2 | **tosha_0507**: Dalmatian (FR), Kangaroo (FR) |
-| 20:41 | **fahrodupencheng**: Owlbear (MFR), Respectful Mustache, Tutu | **Meowkittiikat**: Cabbit (NFR) |
-| 20:41 | **OlaPL5432151**: Arctic Dusk Dragon, Cow (FR) | **divineproblem**: Hot Doggo (FR) |
-| 20:41 | **Chrome20015**: Ride-A-Pet Potion | **Basikdead**: Hooray |
-| 20:41 | **mikepower240508**: Haetae (NFR), T-Rex (MFR), Metal Ox (MFR), Warthog (MFR), Ostrich (MFR), Hot Doggo, Peppermint Penguin (R), Panda (MFR), Pretty Pony (MFR) | **christoqherrr**: Strawberry Shortcake Bat Dragon (FR) ×4, Chocolate Chip Bat Dragon (FR) ×3, Dango Penguins (MFR), Arctic Reindeer (FR) |
-| 20:41 | **BrawlEminl**: Solaris (NFR), Ghost Dog (FR) | **YTO4KAMAX_max**: Pig (FR) |
-| 20:41 | **onyx11414**: Border Collie (FR), Ice Cream Cone Hat, Butter Knife | **BurBur588**: 2022 Birthday Cake |
-| 20:41 | **iqtxlia**: Candicorn (NFR) | **Bex0100**: Kangaroo, Kangaroo (FR), Ride-A-Pet Potion ×4 |
-| 20:41 | **givinguponroblox**: Ride-A-Pet Potion | **8lana8_80love**: Gemstone Egg ×2 |
-| 20:41 | **holixd489632**: Christmas Pudding Pup | **Supermen0157**: Haetyphoon (F) |
-| 20:41 | **The1AndOnlyClyde**: 2022 Birthday Cake | **BurBur588**: Tilcayo (FR) |
-| 20:41 | **karas_mihail**: Tilcayo, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **BurBur588**: Turtle (FR) |
+| 20:45 | **rrgxetss**: Slimingo, Rosy Maple Moth, Blue Whale, Dracula Parrot, Purrowl, Quetzalcoatl | **cherry_blast2**: Fly-A-Pet Potion |
+| 20:45 | **ANDTAG**: Silverback Gorilla, Crocodile (NFR), Kangaroo (FR), Chocolate Dutch Guinea Pig (N), Hyena | **Jashxlis**: Arctic Reindeer (FR) |
+| 20:45 | **QWEQWEQWEQWE1231144**: Corgi, Robot, Gold Mahi Mahi, Zebra, Granny Wolf, Poodle | **Caxaroc3332**: Christmas Pudding House |
+| 20:45 | **Kally_Pi**: Ginger Cat (M), Corn Doggo | **6evesvokhaha**: Fly-A-Pet Potion |
+| 20:45 | **snickerss_gg**: Clownfish, Chihuahua ×2 | **blackcupkakeuwu**: Ride-A-Pet Potion |
+| 20:45 | **MADDI3DRE4MS**: Kangaroo (FR) ×2 | **sleepy_s0ren**: Goose (FR) |
+| 20:45 | **MADDI3DRE4MS**: Kangaroo (FR), Turtle (R), Husky (NR), S'mores Raccoon (MR) | **thyum_56**: Strawberry Shortcake Bat Dragon (FR) |
+| 20:45 | **avokado78o**: Grim Dragon (FR), Pig (NFR), Tiny Wings, Octopus (NFR), Spring Bunny Hood, Fly-A-Pet Potion | **Soy7xol**: Strawberry Shortcake Bat Dragon (FR) |
+| 20:45 | **youchi_nagi**: German Shepherd (MFR), White Sand Dollar (MFR) | **Hund6669**: 2022 Birthday Cake, 2022 Birthday Party Hat |
+| 20:45 | **ritoxkqw**: Fly-A-Pet Potion | **Not_AnG3I**: Chihuahua ×5 |
+| 20:45 | **milk59012**: Puffin (F), Water Rabbit (NF), Cake Friend (N), Gingerbread Mansion, Bee Hive | **Cutecupshakes**: Border Collie |
+| 20:45 | **Dessertsandfoods**: Candyfloss Chick (NFR), Candicorn (FR), Border Collie (FR), Tortuga de la Isla (FR), Harp Seal (NFR), Royal Fairytale Egg, Pinkypillar | **maxioro_135**: Peppermint Penguin (NFR) |
+| 20:45 | **Dessertsandfoods**: Candyfloss Chick (NFR), Candicorn (FR), Border Collie (FR), Tortuga de la Isla (FR), Harp Seal (NFR), Royal Fairytale Egg | **maxioro_135**: Peppermint Penguin (NFR) |
+| 20:45 | **margini_mini**: Hedgehog (FR), Red Dutch Guinea Pig | **shyb_0yalt**: Cow, Turtle (FR), Kangaroo (R), Candicorn (NR) |
+| 20:45 | **lowkeyjustfay**: Ram (MFR), Flash Weasel (R) | **LORDZ_999**: Silly Duck (MFR) |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
