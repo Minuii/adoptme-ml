@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-28 21:16 UTC by the scrape workflow._
+_Updated 2026-11-28 21:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-28 21:16 UTC by the scrape workflow._
 | amvgg | 18 | 46,629 | 2026-11-28T21:15 |
 | elve | 18 | 10,794 | 2026-11-28T21:15 |
 
-## AMVGG completed trades: 80,443 total
+## AMVGG completed trades: 80,484 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-28 | 5,802 |
+| 2026-11-28 | 5,843 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
 | 2026-11-25 | 4,271 |
@@ -39,21 +39,21 @@ _Updated 2026-11-28 21:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:15 | **sxspicion_alt**: Little Lamb (N) | **JustDo_It097**: Retired Egg ×7 |
-| 21:15 | **ExpertChipmunkPro**: Owl (MFR) | **Shhdhehdneirjndnd**: Parrot (MFR), Evil Unicorn (MFR), Unicorn Horn |
-| 21:15 | **xaniccx**: Werewolf (FR) | **myfishdrownedinpee**: Kangaroo (FR) |
-| 21:15 | **cyptiaI**: Pupcicle | **mxzerii**: Retired Egg ×18 |
-| 21:15 | **Kyana3006**: River Otter (M), Stygian Owl (M) | **1Biahsz_altx**: Pet Handler Pro Certificate |
-| 21:15 | **saragato03**: Pupcake (R), Muskrat (M), Starfish (N) | **valentinaemmz**: Ride-A-Pet Potion |
-| 21:15 | **Katiebloxgaming2026**: Forest Sprite (M), Dugong (N), Aye Aye (N) | **valentinaemmz**: Ride-A-Pet Potion |
-| 21:15 | **poke_balz**: Solar Burst Mega Neon Paint | **Gatoguzito**: Ride-A-Pet Potion |
-| 21:15 | **Siren_AriaBlaze**: Aestus (NR) | **hs3231**: Kitsune (FR), Great Pyrenees (N), Wild Boar ×4, Hippo, Steppe Lion, Skunk, Salamander, Praying Mantis, Hooray, Tanuki ×2, Leopard Cat ×2, Therapy Dog, Seahorse |
-| 21:15 | **Will0w_LIGHT2021**: Frost Dragon (FR), Unicorn Horn, Alley Cat (NR) | **lightxdesire**: Owlbear (MFR), Ring-Tailed Lemur (MFR), Arctic Reindeer (FR), Rose Dragon (MFR) |
-| 21:15 | **viksksq**: Ride-A-Pet Potion, Glyptodon Ducky (N), Starfish (N) | **Bika_1234886**: Pain au Chat ×3 |
-| 21:15 | **Hungry_Sleppy**: Cow (FR) ×2, Peppermint Penguin (FR) | **SehariPurple**: Evil Unicorn (FR) |
-| 21:15 | **NotBunneh**: Chipmunk | **hugsformy_sisfinjaa**: Mr. Whiskerpips |
-| 21:15 | **ilay14fb**: Gecko, Chihuahua, Dire Wolf, Poison Dart Frog, Malaysian Tapir | **vrslztx0**: Ride-A-Pet Potion |
-| 21:15 | **Amvgg_Amvggg**: Giraffe (FR), Evil Unicorn (FR), Kangaroo (NFR), Kangaroo (FR) ×3, Goose (R), Goose | **ExpertChipmunkPro**: Evil Unicorn (MFR) |
+| 21:20 | **Matt_Proofs**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Pet Handler Pro Certificate | **CIU2004**: Snow Monkey (N) |
+| 21:20 | **Brooklyn13177**: Peppermint Penguin (FR), Flamingo (FR), Brown Bear (NR), Quokka (MFR), Leopard Cat (MFR), Scarebear (NR) | **anutik_awesome**: Munchkin Cat (MFR), Ride-A-Pet Potion |
+| 21:20 | **SkaterPlayzQueen2016**: Angel Wings ×2, 2022 Birthday Party Hat, 2022 Birthday Cake, Unicorn Horn ×2, Rain Cloud Hat ×2, 2022 Birthday Party Horn, Toaster Hat, Pancake Stack, Spring Bunny Feet | **selldf323232**: Owl (FR) |
+| 21:20 | **goddess_godcatreal**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Spring Bunny Feet, Blue Butterfly Wings | **wrawixx**: Cerberus (NR) |
+| 21:20 | **mxdmcrza**: Turtle (FR) | **HudaSp3ctralRunn3r40**: Tilcayo, Fly-A-Pet Potion ×2 |
+| 21:20 | **Ssbdfornad**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **slaughtervitaI**: Pain au Chat (M) |
+| 21:20 | **TD_ROJOS**: Dalmatian (MFR), Unicorn Horn | **shybxnn1e**: Mini Pig (MFR), Cabbit (MFR), Moon Rabbit (MFR), Amami Rabbit (MFR) |
+| 21:20 | **hs3231**: Ice Cube (N), Cold Cube (N), Cozy Mistletroll ×3, Angus Calf ×2, Chilling Spider ×2, Dire Wolf, Winter Fawn, Snowman | **LYIZA_1976**: Fly-A-Pet Potion |
+| 21:20 | **lollucio251**: Alicorn ×4 | **Rzwezu_0283**: Pain au Chat |
+| 21:20 | **hs3231**: Bready Necklace, Dumpling Friend Hat, Chick Hat, Chick Backpack | **lalalalavec**: Fly-A-Pet Potion |
+| 21:20 | **snowgravesai**: Turtle (FR), Shark Puppy (FR) | **SadiSadie3**: Cow (FR) |
+| 21:20 | **Xxskibidy67**: Hedgehog (FR), Arctic Reindeer (FR) | **divineproblem**: Chocolate Chip Bat Dragon (NFR), 2022 Birthday Party Hat |
+| 21:20 | **sore1017**: Glyptodon (N), Narwhal (NR), Pupcicle | **steamrepack**: Boohoo (M) |
+| 21:20 | **usuaria_1008291928**: Fairy Bat Dragon (FR), Ride-A-Pet Potion, Owlbear (R) | **XxwizzizxX**: Peppermint Penguin (FR) |
+| 21:20 | **Danielstarling16**: Unicorn Horn | **Gamerqueen1255**: Gemstone Egg ×18 |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
