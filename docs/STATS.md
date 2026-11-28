@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-28 20:16 UTC by the scrape workflow._
+_Updated 2026-11-28 20:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-28 20:16 UTC by the scrape workflow._
 | amvgg | 18 | 45,543 | 2026-11-28T20:15 |
 | elve | 18 | 10,470 | 2026-11-28T20:15 |
 
-## AMVGG completed trades: 80,090 total
+## AMVGG completed trades: 80,172 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-28 | 5,449 |
+| 2026-11-28 | 5,531 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
 | 2026-11-25 | 4,271 |
@@ -39,21 +39,21 @@ _Updated 2026-11-28 20:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:11 | **alexgameminecraft**: Ground Sloth (MR) | **RyukkHolder**: Fly-A-Pet Potion |
-| 20:11 | **liofe1**: Rainbow Stroller | **blackcupkakeuwu**: Ride-A-Pet Potion |
-| 20:11 | **Kobe242136**: Black Tiger (M), Milk Choccybunny (M), Granny Wolf (N), Orangutan (N), Mahi Mahi (N) | **FRIK_RR**: Ride-A-Pet Potion |
-| 20:11 | **littlshylover**: Dire Wolf (MFR) | **godakr112**: Skelicorn (MR) |
-| 20:11 | **943049209d**: Kangaroo (FR), Merhorse (MFR), Unicorn | **kittefanfox**: Turtle (FR) |
-| 20:11 | **selldf323232**: Owl (FR) | **Lizasi466**: Dalmatian (FR), Hot Doggo (R), Pig (NFR), Arctic Fox (FR), Arctic Fox (R), Border Collie (R), Border Collie ×2 |
-| 20:11 | **xXNorthenlightX**: Pain au Chat ×2 | **fqlfyfujdyj**: Gemstone Egg |
-| 20:11 | **lilyroseb13**: Alley Cat (MFR), Water Rabbit (M), Moon Rabbit (M), Amami Rabbit (MFR), Alley Cat (FR) | **JojothePrincess291**: Chocolate Chip Bat Dragon (FR), Peppermint Penguin (FR) |
-| 20:11 | **v1rulence**: Chocolate Chip Bat Dragon (FR) | **Cocicka272**: 2022 Birthday Cake, Unicorn Horn, Border Collie, S'mores Raccoon (N) |
-| 20:11 | **svyataya_svs**: Matcha Cat (FR), Ride-A-Pet Potion, Chocolate Dutch Guinea Pig | **Voidxxx839**: Shark Puppy (FR) |
-| 20:11 | **xXHoneyO_oXx**: Red Fox (MFR) | **001_xfresa**: Ride-A-Pet Potion ×5 |
-| 20:11 | **sigmasigmaboy82712**: Cow (FR), Kangaroo (FR), Munchkin Cat | **PozziBroihs**: Strawberry Shortcake Bat Dragon (FR) |
-| 20:11 | **0wzxc**: Glormy Dolphin (NFR), Admin Abuse Egg | **littlefelonies**: Fly-A-Pet Potion |
-| 20:11 | **1MZ03Y**: Kangaroo (FR) ×2 | **sigmasigmaboy82712**: Cow (FR) |
-| 20:11 | **av1ly**: Mule (MFR), Zombie Buffalo (R) | **farm2266**: Turkey (MFR) |
+| 20:25 | **divineproblem**: Werewolf (NFR), Pain au Chat (M) | **icedmatchayummy**: Hot Doggo (FR), 2022 Birthday Party Hat |
+| 20:25 | **Aidanspencer10**: Ride-A-Pet Potion, Dog | **FrostPixel5930**: Crystal Egg ×18 |
+| 20:25 | **saragato03**: Bat (NFR), Orca | **Vikakelera**: Ride-A-Pet Potion |
+| 20:25 | **XxAlexTheBossVibesxX**: Velocirooster | **unicornio1205i**: Lava Dragon (FR) |
+| 20:25 | **saragato03**: Stingray (NR), Malaysian Tapir (N) | **FRIK_RR**: Ride-A-Pet Potion |
+| 20:25 | **linxzcss**: Gumball Caterpillar (N), Red Fox (R), Yellow Butterfly (R), German Shepherd, Therapy Dog (R), Urchin (M) | **maiivus1**: Cotton Candy Hat, Midnight Wings, Fishbone Badge, Burger Bun Hat, Puppeteer Hand, Pink Butterfly Wings, Santa's Bow ×2, Eaten Donut, Gold Tiara, Marshmallow Friend |
+| 20:25 | **fungasytyy**: Dalmatian (FR), Dalmatian (R), Fairy Bat Dragon, Ride-A-Pet Potion | **Mikalalt_41**: Owl (FR) |
+| 20:25 | **dianka_roblox0**: Puffer Fish (R) | **Krashiha_Karolina26**: Ride-A-Pet Potion, Cotton Candy Stand |
+| 20:25 | **ferminoi7**: Fly-A-Pet Potion, Ride-A-Pet Potion ×6 | **Goodnews2013**: Arctic Fox (R) |
+| 20:25 | **Puppylover227331**: Ride-A-Pet Potion ×5, Electric Hornet, Gumball Caterpillar, Crimson Cape | **Im_Simba7**: Fly-A-Pet Potion ×3 |
+| 20:25 | **MiLkas_20111**: Dragonfruit Fox (NR), Count Slothula ×2 | **AbudyDestroyer**: Shiver Wolf (MFR) |
+| 20:25 | **mellqxxrb**: Red Squirrel (FR) | **larissci**: Pet Handler Pro Certificate |
+| 20:25 | **zoeyaltaacc**: Hamster (MFR), Bunny Swirl (MR), Angus Calf (MR), Shark (NR), Ostrich (NFR), Nutcracker Squirrel (N) | **larissci**: Turtle (FR) |
+| 20:25 | **SESELALA33**: Ride-A-Pet Potion | **AlciaKociacia**: Crystal Egg ×18 |
+| 20:25 | **Mary1235175**: Arctic Fox (FR) | **RamYuYay**: Munchkin Cat |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
