@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-28 22:11 UTC by the scrape workflow._
+_Updated 2026-11-28 22:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-28 22:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 18 | 47,448 | 2026-11-28T22:00 |
-| elve | 18 | 11,043 | 2026-11-28T22:01 |
+| amvgg | 18 | 47,699 | 2026-11-28T22:15 |
+| elve | 18 | 11,072 | 2026-11-28T22:15 |
 
-## AMVGG completed trades: 80,691 total
+## AMVGG completed trades: 80,713 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-28 | 6,050 |
+| 2026-11-28 | 6,072 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
 | 2026-11-25 | 4,271 |
@@ -39,21 +39,21 @@ _Updated 2026-11-28 22:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:06 | **popadastr000**: Peppermint Penguin (R), Ride-A-Pet Potion | **Louise_Rblx7**: Cow (R) |
-| 22:06 | **ALTACCOUNTTT435**: Chihuahua ×2 | **Herbert_Hoo**: Bunny Swirl |
-| 22:06 | **MICROCELE6BRITY**: Goose (NFR), Corn Doggo (MFR) | **D4RK3X0**: Christmas Pudding Pup (MFR), Goose |
-| 22:06 | **fries2like**: Aye Aye (M), Sandfish (M) | **MakiraLive**: Ride-A-Pet Potion |
-| 22:06 | **Panda39643**: Hot Doggo (R) | **x123nicolex**: Stray Cat Dragon (M), Goose (FR) |
-| 22:06 | **Adamovicho0**: Jester Dragon (FR), Ladybug (FR), Space Whale (R), Castle Hermit Crab (R), Giant Blue Scarab (R), Nautilus (R), Emberlight | **ghoststealsouls**: Arctic Fox (FR) |
-| 22:06 | **ponponturin1**: Ride-A-Pet Potion | **Scentoftea**: Puffer Fish |
-| 22:06 | **MEME14842**: Gingerbread Mansion | **Alika_Avokado9**: Mr. Whiskerpips, Snowball Pug |
-| 22:06 | **La_boyMich15**: Crow (NFR), Aussie Egg | **fizzzyypopss**: Owl (FR), Hedgehog (R), Kangaroo (NFR) |
-| 22:06 | **Banana_ontheloose**: Cupid Dragon (N), Eggnog Dog (N), Bobageist (M), Ride-A-Pet Potion | **Giodg2006**: Unicorn Horn, Rain Cloud Hat |
-| 22:06 | **M1zukieee**: Lynx (MFR), Bunny Swirl (M) | **cinammoroll_bun**: German Shepherd (MFR) |
-| 22:06 | **Mako_kuromy**: Dalmatian (R), Dalmatian (FR), Dalmatian, Arctic Reindeer (NFR), Strawberry Shortcake Bat Dragon (FR) ×2, Cow (FR) ×2, Cow (R), Cryptid, Turtle (NFR) ×2, Kangaroo (FR) ×2 | **luxsdomain**: Bat Dragon (FR) |
-| 22:06 | **Chrome20015**: Ride-A-Pet Potion | **0sit0legendari0**: Hooray |
-| 22:06 | **RagingShadow01**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6, 2D Box | **dashe4kavbb**: Shark Puppy (FR) |
-| 22:06 | **aydachan200311**: Fly-A-Pet Potion, Ride-A-Pet Potion | **0sit0legendari0**: Alley Cat |
+| 22:15 | **jorja_nataliax**: Parrot (FR) | **HaiRomania_1**: Matcha Cat (MFR), Cow (FR) |
+| 22:15 | **iwmortal**: Admin Vision Glasses | **Andres_agent**: Spring Bunny Nose |
+| 22:15 | **KIRILLzo1928**: Fairy Bat Dragon (FR) | **duruaskar**: Matcha Cat (NFR) |
+| 22:15 | **lianelys5**: Berry Cool Cube (N) | **Willowcuteypies**: Pet Handler Pro Certificate |
+| 22:15 | **Maria_Azucar**: Zombie Buffalo, Ride-A-Pet Potion | **crazykid2537**: Flash Weasel |
+| 22:15 | **Larisa_DiecooleSocke**: Amethyst Skies Mega Neon Paint, Bullfrog (N) | **xXrainbow4lifeXxx**: Crimson Heatwave Mega Neon Paint |
+| 22:15 | **amogus_sss**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×17 |
+| 22:15 | **FrostPixel5930**: Crystal Egg ×18 | **ProTylerRr**: Ride-A-Pet Potion |
+| 22:15 | **Palsoso8**: Skelicorn ×4, Unicorn Ducky, Cattuccino, Stitches, Sea Turtle, Lunar Tiger, Ice Cube, Boohoo ×3, Snow Cat (M) ×2, Black-Footed Ferret, Snow Cat (MR) | **MakiraLive**: Pet Handler Pro Certificate |
+| 22:15 | **reaper_pickles**: Ride-A-Pet Potion ×2 | **ProTylerRr**: Fly-A-Pet Potion |
+| 22:15 | **Kiocore**: Corn Doggo (MFR), Kitsune (MFR), Pupcake (MR), Puffin | **Koko73464**: Brown Bear (MFR) |
+| 22:15 | **Nastya_Mihalyk**: Matcha Cat (R), Snow Monkey (NFR) | **robloxsandy195**: Kangaroo (FR) |
+| 22:15 | **tula4322212**: Strawberry Tortle (R) | **xiisweetie**: Unicorn (MFR), Pupcake (MR), Water Opossum (M), Tree Kangaroo (R), Flying Fairy |
+| 22:15 | **vupxric**: Chocolate Chip Bat Dragon (FR), Cow (FR) | **AD0RBSMARI**: Dalmatian (FR), Ice Cream Cone Hat, Ride-A-Pet Potion |
+| 22:15 | **yeetimaheadout7**: Alpaca (FR), Candicorn (R), 2022 Birthday Party Horn, Cow (FR), Ride-A-Pet Potion | **undyingdurin**: Cryptid (FR) |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
