@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-28 21:11 UTC by the scrape workflow._
+_Updated 2026-11-28 21:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-28 21:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 18 | 46,367 | 2026-11-28T21:00 |
-| elve | 18 | 10,759 | 2026-11-28T21:01 |
+| amvgg | 18 | 46,629 | 2026-11-28T21:15 |
+| elve | 18 | 10,794 | 2026-11-28T21:15 |
 
-## AMVGG completed trades: 80,397 total
+## AMVGG completed trades: 80,443 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-28 | 5,756 |
+| 2026-11-28 | 5,802 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
 | 2026-11-25 | 4,271 |
@@ -39,21 +39,21 @@ _Updated 2026-11-28 21:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:06 | **KnifeonKeys**: Chocolate Chip Bat Dragon (FR) ×2 | **iiSadMango**: Candicorn (MFR) |
-| 21:06 | **SaRa654396**: Haetae (FR), Cow (FR), Fly-A-Pet Potion | **Niarsom4589**: Balloon Unicorn (FR) |
-| 21:06 | **epicpulsechaos2024**: Ancient Dragon ×10 | **Burnin_Nick**: Ride-A-Pet Potion |
-| 21:06 | **Kipperlekangaroo**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **littlefelonies**: Chihuahua ×3, Emu ×2, Albatross ×2, Axolotl (R), Axolotl, Halloween Golden Mummy Cat (R) |
-| 21:06 | **Holly_Monster**: Yeti (NFR), Fly-A-Pet Potion | **xXfayridreamXx**: Seagull (MF) |
-| 21:06 | **LillyPax1**: Monkey (N), Pro Ghost Blaster | **5starz_izabella**: Toxic Kaijunior (NR) |
-| 21:06 | **MATT_2011901**: Frost Unicorn (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **benju_16**: Turtle (FR) |
-| 21:06 | **Artem_21a2**: Cow (FR), Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×9 | **Robloxian19039878**: Hedgehog (FR) |
-| 21:06 | **XxSparklySlim3xX10YT**: Robot (N), Swordfish (N) ×2, Orangutan (N) ×2, Parakeet (N), Zebra (N) | **claru_cla535**: Ride-A-Pet Potion |
-| 21:06 | **Katiebloxgaming2026**: Orange Betta Fish (M) | **dakwowpl26**: Ride-A-Pet Potion ×2 |
-| 21:06 | **enmaanl0**: Ratatoskr (M) | **Diona_0703**: Ride-A-Pet Potion |
-| 21:06 | **gunsNroses5708**: Moon Rabbit (NR), Amami Rabbit (N), Green Amazon (N) | **Mullike18**: Leopard Shark (N) |
-| 21:06 | **itsme_zanana**: Crystal Egg ×4 | **CristalZu5**: Tarsier |
-| 21:06 | **themegaplahs**: Orca ×4, Mahi Mahi (N) | **Kir4kaa**: Orca (N) |
-| 21:06 | **Hello_555819**: Lion (FR) | **reigninharmonyy**: Crocodile (FR) |
+| 21:15 | **sxspicion_alt**: Little Lamb (N) | **JustDo_It097**: Retired Egg ×7 |
+| 21:15 | **ExpertChipmunkPro**: Owl (MFR) | **Shhdhehdneirjndnd**: Parrot (MFR), Evil Unicorn (MFR), Unicorn Horn |
+| 21:15 | **xaniccx**: Werewolf (FR) | **myfishdrownedinpee**: Kangaroo (FR) |
+| 21:15 | **cyptiaI**: Pupcicle | **mxzerii**: Retired Egg ×18 |
+| 21:15 | **Kyana3006**: River Otter (M), Stygian Owl (M) | **1Biahsz_altx**: Pet Handler Pro Certificate |
+| 21:15 | **saragato03**: Pupcake (R), Muskrat (M), Starfish (N) | **valentinaemmz**: Ride-A-Pet Potion |
+| 21:15 | **Katiebloxgaming2026**: Forest Sprite (M), Dugong (N), Aye Aye (N) | **valentinaemmz**: Ride-A-Pet Potion |
+| 21:15 | **poke_balz**: Solar Burst Mega Neon Paint | **Gatoguzito**: Ride-A-Pet Potion |
+| 21:15 | **Siren_AriaBlaze**: Aestus (NR) | **hs3231**: Kitsune (FR), Great Pyrenees (N), Wild Boar ×4, Hippo, Steppe Lion, Skunk, Salamander, Praying Mantis, Hooray, Tanuki ×2, Leopard Cat ×2, Therapy Dog, Seahorse |
+| 21:15 | **Will0w_LIGHT2021**: Frost Dragon (FR), Unicorn Horn, Alley Cat (NR) | **lightxdesire**: Owlbear (MFR), Ring-Tailed Lemur (MFR), Arctic Reindeer (FR), Rose Dragon (MFR) |
+| 21:15 | **viksksq**: Ride-A-Pet Potion, Glyptodon Ducky (N), Starfish (N) | **Bika_1234886**: Pain au Chat ×3 |
+| 21:15 | **Hungry_Sleppy**: Cow (FR) ×2, Peppermint Penguin (FR) | **SehariPurple**: Evil Unicorn (FR) |
+| 21:15 | **NotBunneh**: Chipmunk | **hugsformy_sisfinjaa**: Mr. Whiskerpips |
+| 21:15 | **ilay14fb**: Gecko, Chihuahua, Dire Wolf, Poison Dart Frog, Malaysian Tapir | **vrslztx0**: Ride-A-Pet Potion |
+| 21:15 | **Amvgg_Amvggg**: Giraffe (FR), Evil Unicorn (FR), Kangaroo (NFR), Kangaroo (FR) ×3, Goose (R), Goose | **ExpertChipmunkPro**: Evil Unicorn (MFR) |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
