@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-28 22:55 UTC by the scrape workflow._
+_Updated 2026-11-28 23:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-28 22:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 18 | 48,242 | 2026-11-28T22:45 |
-| elve | 18 | 11,245 | 2026-11-28T22:46 |
+| amvgg | 18 | 48,519 | 2026-11-28T23:00 |
+| elve | 18 | 11,335 | 2026-11-28T23:01 |
 
-## AMVGG completed trades: 80,905 total
+## AMVGG completed trades: 80,915 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-28 | 6,264 |
+| 2026-11-28 | 6,274 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
 | 2026-11-25 | 4,271 |
@@ -39,21 +39,21 @@ _Updated 2026-11-28 22:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:00 | **ashlvyyi**: Peppermint Penguin (NR), Fly-A-Pet Potion | **milasha_5557**: Goat (MFR) |
+| 23:00 | **dumme_kiwi**: Toucan (M), Black Rhino (M), Cherub Chipmunk (M) | **Vika4ka20q**: Fly-A-Pet Potion |
+| 23:00 | **zoommbbeee**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **DeviousScorpioYT**: Spring Bunny Hood |
+| 23:00 | **aleks2u**: Evil Unicorn (FR) | **Daniel11122255**: Hedgehog (FR) |
+| 23:00 | **kkyn6**: Cabbit (FR), Unicorn (NFR), Irish Setter (MR), River Otter (MR), Chocolate Chip Bat Dragon Backpack | **evade95737**: Goose (FR) |
+| 23:00 | **BasketballGod1828**: Midnight Dragon (R) | **LORDZ_999**: Flash Weasel (R) |
+| 23:00 | **2rigolo2**: Dancing Tube Hat | **Fox_3670**: Chocolate Chip Bat Dragon Backpack |
+| 23:00 | **nolosew22445**: Ride-A-Pet Potion ×4, Golden King Penguin (F) | **funmqdcity**: Haetyphoon |
+| 23:00 | **ihamoda**: Flamingo (NFR), Zombie Wolf (MFR), Siamese Cat (R), Ice Golem (FR), Ride-A-Pet Potion | **PozziBroihs**: Hedgehog (FR) |
+| 23:00 | **TrxstedAinhoken**: Chocolate Chip Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (NFR), Munchkin Cat (MFR), Pancake Stack | **emsterf42**: Arctic Reindeer (MFR) |
 | 22:55 | **incisingg**: Crow (FR), Fairy Bat Dragon (MFR), Sugar Glider (R) | **Namelesselim**: Giraffe (FR), Hippo (M), Meerkat (R), Sloth (FR) |
 | 22:55 | **killerman_xd1**: Dragonfly ×12 | **ise_0889**: Ride-A-Pet Potion |
 | 22:55 | **HANBIBI20**: Arctic Reindeer (FR), Arctic Dusk Dragon (NFR), Sushi Penguin, Dog (NFR) | **Peanutchampion47**: Dalmatian (FR) |
 | 22:55 | **Emma_Sofia52**: Kangaroo (FR) | **iklerka7228**: Ride-A-Pet Potion ×18 |
 | 22:55 | **yk_xinn**: Solar Burst Mega Neon Paint | **AmeliaxAnime**: Hooray Pink Mega Neon Paint |
-| 22:55 | **dollipawies**: Black-Footed Ferret ×2, Yellow Designer Backpack, Bee Shuttle, Paint Sealer, Candicorn Sticker ×2, Sunrise Duckling Sticker, White Choccybunny ×6, Milk Choccybunny ×4 | **cinnamonndoll**: Gingerbread Mansion |
-| 22:55 | **FxnGxrly**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×4, Pet Handler Pro Certificate ×3 | **Eldrian06**: Spring Bunny Hood, Goth Shoes, Spring Bunny Feet, Banana Hat, Icey Aura, Eyepatch, Tutu, Fishbone Badge, Bat Backpack ×2, Bewitched Hat, Snow Cloud Wings ×2 |
-| 22:55 | **FadeToBlackCat**: Strawberry Shortcake Bat Dragon (NFR), Peppermint Penguin, Tiny Wings, Parrot (FR), Lion Cub | **evilpearly3**: Parrot (NFR), Unicorn Horn |
-| 22:55 | **Sunnywizz**: Christmas Pudding Pup (MFR) | **Loveflowers871**: Chocolate Dutch Guinea Pig (MFR), 2022 Birthday Party Hat, Goldhorn (MFR), Sushi Penguin (MFR) |
-| 22:55 | **curomi3413**: Ride-A-Pet Potion | **Jjang_987**: Samoyed ×12 |
-| 22:55 | **kuromi_BRD**: Arctic Reindeer (FR), Spring Bunny Hood | **pusilups**: Latte Kitsune, Halloween White Ghost Dragon (FR), Matcha Cat, Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×3, Irish Water Spaniel (FR), Arctic Fox (FR), Pig (FR), Crocodile (FR), Albino Monkey (R) |
-| 22:55 | **JelenaGold**: Hooray ×2 | **wondet7654**: Ride-A-Pet Potion ×3 |
-| 22:55 | **Christmas67026**: Candicorn (R) | **bunnynose2014**: French Bulldog (MR) |
-| 22:55 | **ervhkizyyy**: Pig (NFR) | **ise_0889**: Siamese Cat (R) |
-| 22:55 | **adrncldrn**: Hedgehog (FR), Ice Cream Cone Hat ×2, Propeller Hat | **sil3nttiger81**: Haetae (FR) |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
