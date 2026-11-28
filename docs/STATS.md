@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-28 20:01 UTC by the scrape workflow._
+_Updated 2026-11-28 20:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-28 20:01 UTC by the scrape workflow._
 | amvgg | 18 | 45,271 | 2026-11-28T20:00 |
 | elve | 18 | 10,445 | 2026-11-28T20:01 |
 
-## AMVGG completed trades: 79,992 total
+## AMVGG completed trades: 80,090 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-28 | 5,351 |
+| 2026-11-28 | 5,449 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
 | 2026-11-25 | 4,271 |
@@ -39,21 +39,21 @@ _Updated 2026-11-28 20:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:00 | **DuckyMuffinz**: Ride-A-Pet Potion | **Kri90048**: Admin Abuse Egg ×18 |
-| 20:00 | **Kri90048**: Kitty Biscuit, Pain au Chat | **Basikdead**: Hooray |
-| 20:00 | **annnwwy9**: Arctic Fox (R), Fly-A-Pet Potion ×3, Ram (FR), Ride-A-Pet Potion | **mawifa123**: Elephant (FR) |
-| 20:00 | **Dinis30157**: Lion Cub (MFR), Chocolate Dutch Guinea Pig (MFR), Black Macaque (MFR) | **yass7xr**: Elephant (MFR) |
-| 20:00 | **kworixx**: Ride-A-Pet Potion ×2 | **Xyulo_ebanoe00**: Admin Vision Cap |
-| 20:00 | **Gdgirl23**: Admin Vision Wings | **kworixx**: Fly-A-Pet Potion |
-| 20:00 | **Hellokitty1244522**: Chocolate Chip Bat Dragon (FR) ×2, Border Collie (R) | **adoptmeloverdude13**: Strawberry Shortcake Bat Dragon (FR) ×2, Spring Bunny Feet, Spring Bunny Nose, Bready Necklace |
-| 20:00 | **KathydasLlama**: Matcha Cat | **Mary1235175**: Haetyphoon (FR) |
-| 20:00 | **Goodnews2013**: Happy Duckling (NR), Gemstone Egg, Fairytale Egg, Endangered Egg | **XxLowkey_KenixX**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 20:00 | **Xialaxo**: Winter Doe (M), Hawk (FR), Blue Betta Fish, Starfish (M) | **Monster_chee**: Papa Moose |
-| 20:00 | **ilovftf_t**: Jester Dragon, Copycat | **psina_balbesina**: Pig |
-| 20:00 | **Skygui777**: Strawberry Shortcake Bat Dragon (FR), Unicorn (MFR) | **FoxlaimYT**: Fairy Bat Dragon (NFR) |
-| 20:00 | **xvzheart**: Amami Rabbit (MFR) | **Julyarmixd8**: Candy Hare (NFR) |
-| 19:55 | **12803_kki**: Unicorn | **bababababeell**: Cotton Candy Hat |
-| 19:55 | **lashayasadm**: Ride-A-Pet Potion ×15 | **YeoTaeju_Alpha**: Elephant (FR) |
+| 20:11 | **alexgameminecraft**: Ground Sloth (MR) | **RyukkHolder**: Fly-A-Pet Potion |
+| 20:11 | **liofe1**: Rainbow Stroller | **blackcupkakeuwu**: Ride-A-Pet Potion |
+| 20:11 | **Kobe242136**: Black Tiger (M), Milk Choccybunny (M), Granny Wolf (N), Orangutan (N), Mahi Mahi (N) | **FRIK_RR**: Ride-A-Pet Potion |
+| 20:11 | **littlshylover**: Dire Wolf (MFR) | **godakr112**: Skelicorn (MR) |
+| 20:11 | **943049209d**: Kangaroo (FR), Merhorse (MFR), Unicorn | **kittefanfox**: Turtle (FR) |
+| 20:11 | **selldf323232**: Owl (FR) | **Lizasi466**: Dalmatian (FR), Hot Doggo (R), Pig (NFR), Arctic Fox (FR), Arctic Fox (R), Border Collie (R), Border Collie ×2 |
+| 20:11 | **xXNorthenlightX**: Pain au Chat ×2 | **fqlfyfujdyj**: Gemstone Egg |
+| 20:11 | **lilyroseb13**: Alley Cat (MFR), Water Rabbit (M), Moon Rabbit (M), Amami Rabbit (MFR), Alley Cat (FR) | **JojothePrincess291**: Chocolate Chip Bat Dragon (FR), Peppermint Penguin (FR) |
+| 20:11 | **v1rulence**: Chocolate Chip Bat Dragon (FR) | **Cocicka272**: 2022 Birthday Cake, Unicorn Horn, Border Collie, S'mores Raccoon (N) |
+| 20:11 | **svyataya_svs**: Matcha Cat (FR), Ride-A-Pet Potion, Chocolate Dutch Guinea Pig | **Voidxxx839**: Shark Puppy (FR) |
+| 20:11 | **xXHoneyO_oXx**: Red Fox (MFR) | **001_xfresa**: Ride-A-Pet Potion ×5 |
+| 20:11 | **sigmasigmaboy82712**: Cow (FR), Kangaroo (FR), Munchkin Cat | **PozziBroihs**: Strawberry Shortcake Bat Dragon (FR) |
+| 20:11 | **0wzxc**: Glormy Dolphin (NFR), Admin Abuse Egg | **littlefelonies**: Fly-A-Pet Potion |
+| 20:11 | **1MZ03Y**: Kangaroo (FR) ×2 | **sigmasigmaboy82712**: Cow (FR) |
+| 20:11 | **av1ly**: Mule (MFR), Zombie Buffalo (R) | **farm2266**: Turkey (MFR) |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
