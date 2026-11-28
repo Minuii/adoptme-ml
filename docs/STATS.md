@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-28 22:16 UTC by the scrape workflow._
+_Updated 2026-11-28 22:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-28 22:16 UTC by the scrape workflow._
 | amvgg | 18 | 47,699 | 2026-11-28T22:15 |
 | elve | 18 | 11,072 | 2026-11-28T22:15 |
 
-## AMVGG completed trades: 80,713 total
+## AMVGG completed trades: 80,758 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-28 | 6,072 |
+| 2026-11-28 | 6,117 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
 | 2026-11-25 | 4,271 |
@@ -39,21 +39,21 @@ _Updated 2026-11-28 22:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:15 | **jorja_nataliax**: Parrot (FR) | **HaiRomania_1**: Matcha Cat (MFR), Cow (FR) |
-| 22:15 | **iwmortal**: Admin Vision Glasses | **Andres_agent**: Spring Bunny Nose |
-| 22:15 | **KIRILLzo1928**: Fairy Bat Dragon (FR) | **duruaskar**: Matcha Cat (NFR) |
-| 22:15 | **lianelys5**: Berry Cool Cube (N) | **Willowcuteypies**: Pet Handler Pro Certificate |
-| 22:15 | **Maria_Azucar**: Zombie Buffalo, Ride-A-Pet Potion | **crazykid2537**: Flash Weasel |
-| 22:15 | **Larisa_DiecooleSocke**: Amethyst Skies Mega Neon Paint, Bullfrog (N) | **xXrainbow4lifeXxx**: Crimson Heatwave Mega Neon Paint |
-| 22:15 | **amogus_sss**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×17 |
-| 22:15 | **FrostPixel5930**: Crystal Egg ×18 | **ProTylerRr**: Ride-A-Pet Potion |
-| 22:15 | **Palsoso8**: Skelicorn ×4, Unicorn Ducky, Cattuccino, Stitches, Sea Turtle, Lunar Tiger, Ice Cube, Boohoo ×3, Snow Cat (M) ×2, Black-Footed Ferret, Snow Cat (MR) | **MakiraLive**: Pet Handler Pro Certificate |
-| 22:15 | **reaper_pickles**: Ride-A-Pet Potion ×2 | **ProTylerRr**: Fly-A-Pet Potion |
-| 22:15 | **Kiocore**: Corn Doggo (MFR), Kitsune (MFR), Pupcake (MR), Puffin | **Koko73464**: Brown Bear (MFR) |
-| 22:15 | **Nastya_Mihalyk**: Matcha Cat (R), Snow Monkey (NFR) | **robloxsandy195**: Kangaroo (FR) |
-| 22:15 | **tula4322212**: Strawberry Tortle (R) | **xiisweetie**: Unicorn (MFR), Pupcake (MR), Water Opossum (M), Tree Kangaroo (R), Flying Fairy |
-| 22:15 | **vupxric**: Chocolate Chip Bat Dragon (FR), Cow (FR) | **AD0RBSMARI**: Dalmatian (FR), Ice Cream Cone Hat, Ride-A-Pet Potion |
-| 22:15 | **yeetimaheadout7**: Alpaca (FR), Candicorn (R), 2022 Birthday Party Horn, Cow (FR), Ride-A-Pet Potion | **undyingdurin**: Cryptid (FR) |
+| 22:25 | **Maybeimnotbig**: Fly-A-Pet Potion ×8, Rhino (R) | **Its_soulseekk**: Elephant (FR) |
+| 22:25 | **pas4s1**: Pain au Chat ×2 | **Danielstarling16**: Ride-A-Pet Potion |
+| 22:25 | **That_OneEmoKid67**: Kangaroo (FR), Many Mackerel, Queen Bee (R) | **lowkeyjustfay**: Christmas Pudding Pup (NFR) |
+| 22:25 | **arturo7pose12345**: Ride-A-Pet Potion | **imoowip**: River Otter (M) |
+| 22:25 | **CME123TAHKA**: Chihuahua ×2, Pain au Chat ×3 | **chlo333_alt**: Ride-A-Pet Potion ×2 |
+| 22:25 | **SoftyGirl371**: Skele-Rex (FR) | **Lalita5268**: Fly-A-Pet Potion |
+| 22:25 | **reaper_pickles**: Hooray Pink Mega Neon Paint, Rose Quartz Glow Mega Neon Paint | **MckDull**: Ride-A-Pet Potion |
+| 22:25 | **anutik_awesome**: Grim Dragon (R) | **Juno065**:  |
+| 22:25 | **xGracie_1234x**: Unicorn Horn | **insano_6678**: Papa Moose, Glormy Leo (R), Groundhog |
+| 22:25 | **SoftyGirl371**: Penguin (N) | **DrinklngMilk**: Ride-A-Pet Potion |
+| 22:25 | **5sstar_lana**: Chocolate Dutch Guinea Pig (MFR), Halloween White Skeleton Dog (M) | **J3SuS_139**: Naughty Mistletroll (MFR) |
+| 22:25 | **Vicky_200804**: Candicorn (MFR), Goose (FR), Siamese Cat | **J3SuS_139**: Winged Tiger (MFR) |
+| 22:25 | **liofe1**: Pupcake, Heart Bow, Ghost Chick | **Mnenormalno_0**: Ride-A-Pet Potion |
+| 22:25 | **puppyman246**: Hooray | **Sabacc209**: Ride-A-Pet Potion |
+| 22:25 | **divineproblem**: Owl (FR), Turtle (NFR), Elephant (R) | **ILOVE_ROBLOXMOMMY**: Giant Panda (FR), Haetae (FR) |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
