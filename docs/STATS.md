@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-28 22:25 UTC by the scrape workflow._
+_Updated 2026-11-28 22:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-28 22:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 18 | 47,699 | 2026-11-28T22:15 |
-| elve | 18 | 11,072 | 2026-11-28T22:15 |
+| amvgg | 18 | 47,975 | 2026-11-28T22:30 |
+| elve | 18 | 11,145 | 2026-11-28T22:31 |
 
-## AMVGG completed trades: 80,758 total
+## AMVGG completed trades: 80,764 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-28 | 6,117 |
+| 2026-11-28 | 6,123 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
 | 2026-11-25 | 4,271 |
@@ -39,6 +39,12 @@ _Updated 2026-11-28 22:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:30 | **Calughm**: Fairy Bat Dragon (R) | **Abaddie757**: Chihuahua ×4, Turtle, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 22:30 | **H0LYRELIC**: Christmas Pudding Pup (MFR) | **oursomeday**: Sheeeeep (MFR) |
+| 22:30 | **add1wxDDD**: Admin Vision Cap | **PixiePawsTrade**: Ride-A-Pet Potion ×2 |
+| 22:30 | **kuromi_BRD**: Irish Elk (MR), Octopus (NFR) | **cutesyluupaws**: 2022 Birthday Party Horn |
+| 22:30 | **lola_swiet**: Hooray Pink Mega Neon Paint, Blue Cat (N), Pandaguin Glooptodog (N) | **tula4322212**: Ride-A-Pet Potion |
+| 22:30 | **Girldontplaywithme42**: Mrs. Whiskerpips (M), Pink Cat Ear Headphones, Strawberry Shortcake Bow | **obriganhik_l**: Mrs. Whiskerpips (MFR) |
 | 22:25 | **Maybeimnotbig**: Fly-A-Pet Potion ×8, Rhino (R) | **Its_soulseekk**: Elephant (FR) |
 | 22:25 | **pas4s1**: Pain au Chat ×2 | **Danielstarling16**: Ride-A-Pet Potion |
 | 22:25 | **That_OneEmoKid67**: Kangaroo (FR), Many Mackerel, Queen Bee (R) | **lowkeyjustfay**: Christmas Pudding Pup (NFR) |
@@ -48,12 +54,6 @@ _Updated 2026-11-28 22:25 UTC by the scrape workflow._
 | 22:25 | **reaper_pickles**: Hooray Pink Mega Neon Paint, Rose Quartz Glow Mega Neon Paint | **MckDull**: Ride-A-Pet Potion |
 | 22:25 | **anutik_awesome**: Grim Dragon (R) | **Juno065**:  |
 | 22:25 | **xGracie_1234x**: Unicorn Horn | **insano_6678**: Papa Moose, Glormy Leo (R), Groundhog |
-| 22:25 | **SoftyGirl371**: Penguin (N) | **DrinklngMilk**: Ride-A-Pet Potion |
-| 22:25 | **5sstar_lana**: Chocolate Dutch Guinea Pig (MFR), Halloween White Skeleton Dog (M) | **J3SuS_139**: Naughty Mistletroll (MFR) |
-| 22:25 | **Vicky_200804**: Candicorn (MFR), Goose (FR), Siamese Cat | **J3SuS_139**: Winged Tiger (MFR) |
-| 22:25 | **liofe1**: Pupcake, Heart Bow, Ghost Chick | **Mnenormalno_0**: Ride-A-Pet Potion |
-| 22:25 | **puppyman246**: Hooray | **Sabacc209**: Ride-A-Pet Potion |
-| 22:25 | **divineproblem**: Owl (FR), Turtle (NFR), Elephant (R) | **ILOVE_ROBLOXMOMMY**: Giant Panda (FR), Haetae (FR) |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
