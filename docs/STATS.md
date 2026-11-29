@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 20:41 UTC by the scrape workflow._
+_Updated 2026-11-29 20:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 20:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 48,709 | 2026-11-29T20:30 |
-| elve | 19 | 12,000 | 2026-11-29T20:31 |
+| amvgg | 19 | 49,003 | 2026-11-29T20:45 |
+| elve | 19 | 12,099 | 2026-11-29T20:46 |
 
-## AMVGG completed trades: 86,851 total
+## AMVGG completed trades: 86,898 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 5,725 |
+| 2026-11-29 | 5,772 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 20:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:36 | **5starz_izabella**: Golden Rat (R) | **Marjorievirgo**: Unicorn |
-| 20:36 | **BALLERINA_EMI**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
-| 20:36 | **Zombie_8803**: Primal Kaijunior (NR), Toxic Kaijunior (N) | **DoZZua**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 20:36 | **mariarita2000**: Clover Cow | **Miku_chau2021**: Fleur De Ice |
-| 20:36 | **Cocicka272**: Fly-A-Pet Potion, Ride-A-Pet Potion ×5, Crystal Egg ×11, Clover Cow | **onyx11414**: Ice Cream Cone Hat, Pink Heart Glasses |
-| 20:36 | **lolpopmomuse**: Great Pyrenees, Count Slothula | **Adore_Pandaz**: Ride-A-Pet Potion |
-| 20:36 | **GenePool0808**: Dugong (MR), Moon Rabbit, Pupcicle, Skunk, Malaysian Tapir (MR) | **savhrtlocket**: Shark Puppy |
-| 20:36 | **Megasus112212**: Harp Seal (N) | **meowcat5667**: Ram (N) |
-| 20:36 | **iklerka7228**: Stegosaurus (N), Aye Aye (N), Bakeneko (N) ×2, Bandicoot (N), Beluga Whale (N), Blue Butterfly (N), Ground Sloth (N) | **Adore_Pandaz**: Fly-A-Pet Potion |
-| 20:36 | **Katemala2021**: Copycat (NFR) | **Garden_meow4**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×4 |
-| 20:36 | **TD_ROJOS**: Rainbow Maker, Chocolate Chip Bat Dragon (FR), Cherry-On-Top | **xbleedingdolly**: Crow (FR) |
-| 20:36 | **lolcwittyyayy**: Peppermint Penguin | **kittycatkathy7523**: Chocolate Dutch Guinea Pig (MFR) |
-| 20:30 | **boloxlucas123930**: Dango Penguins (R), Skelicorn (M) | **Petpen123**: Snowball Pug (M) |
-| 20:30 | **Aslyloving123**: Maine Coon, St Bernard, Spider Crab, Seagull, Water Moon Bear | **wrawixx**: Ride-A-Pet Potion |
-| 20:30 | **rebipiu**: Shadow Dragon (FR) ×2 | **gucciflipflop5162**: Shadow Dragon (NFR) |
+| 20:45 | **wragom_fikk**: Munchkin Cat (MFR) | **pastelirosdekawaiki**: Cabbit (NFR) |
+| 20:45 | **Themr_harlen0220**: Frost Unicorn (FR), Ride-A-Pet Potion ×3 | **robloxer_3614**: Turtle (FR) |
+| 20:45 | **Panda39643**: Chihuahua (N) ×2 | **remusand_dora**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 20:45 | **vaporeonxD300**: Dango Penguins, Ride-A-Pet Potion ×2 | **Rachellthebest1**: Halloween White Ghost Dragon (FR) |
+| 20:45 | **pepapepa333**: Jester Dragon | **PatoPollo7777**: Pet Handler Pro Certificate ×2 |
+| 20:45 | **Robert_mila**: Unicorn | **FilOip4**: Ride-A-Pet Potion |
+| 20:45 | **Gwen0m8**: Dalmatian (FR), Goose (FR) | **sprinklelove159**: Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Arctic Fox (FR) |
+| 20:45 | **wh0slvvnie**: Hummingbird (M) | **ms_kusa0**: Field Mouse |
+| 20:45 | **painkissed**: Dango Penguins | **Dechane7**: Admin Vision Glasses |
+| 20:45 | **cinnamonndoll**: Retired Egg ×4 | **Cloudi_Pengu2**: Dragon |
+| 20:45 | **CAXAPOK_26480**: Golden Dragon (FR), Winged Horse (FR), Diamond Griffin | **Vesailll**: Fly-A-Pet Potion |
+| 20:45 | **pollosmvg3**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4, Pet Handler Pro Certificate ×2 | **axsrepis1999**: Lion (FR) |
+| 20:45 | **HET3AKOHAM**: Ride-A-Pet Potion | **hellin_flames**: Hooray |
+| 20:45 | **yeetimaheadout7**: Tiny Wings, Cotton Candy Hat, 2022 Birthday Cupcake Shoes, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **shur00u**: Cow (R) |
+| 20:45 | **hoyuwy21**: Crystal Egg ×18 | **0n1yAlaina**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
