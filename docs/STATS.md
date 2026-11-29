@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 09:16 UTC by the scrape workflow._
+_Updated 2026-11-29 09:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 09:16 UTC by the scrape workflow._
 | amvgg | 19 | 35,955 | 2026-11-29T09:15 |
 | elve | 19 | 8,646 | 2026-11-29T09:15 |
 
-## AMVGG completed trades: 83,099 total
+## AMVGG completed trades: 83,160 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 1,973 |
+| 2026-11-29 | 2,034 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 09:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:15 | **posd442**: Ride-A-Pet Potion ×2 | **HaiiTchteru**: Rain Boots, Rain Hat |
-| 09:15 | **Xxxxashhhh**: Fly-A-Pet Potion ×11 | **boyjoker12345678**: Grim Dragon (FR) |
-| 09:15 | **Xxcemblina**: Sunrise Duckling, Huntsman Robin, General Sheepdog, Clementine Owl | **Emoboytran**: Unicorn |
-| 09:15 | **Tone_ton2**: Turtle (FR) | **bodnarec**: Dodo (MFR), Unicorn (NFR) |
-| 09:15 | **Vitamirka**: Kiwi Kiwi ×2 | **marichuytps**: Ride-A-Pet Potion |
-| 09:15 | **vahnpot**: Fly-A-Pet Potion | **67hvttestchip**: Sandwich Hat |
-| 09:15 | **SolevaiTvar**: Ride-A-Pet Potion | **gemhorse1111**: Unicorn |
-| 09:15 | **bbyk1ttypawz**: Candicorn (FR) | **Muichiro_Tokito21098**: Tiny Wings, Ghost Bunny (NFR) |
-| 09:15 | **Sonia02092008**: Ride-A-Pet Potion | **SophiaStormy136**: Crystal Egg ×18 |
-| 09:15 | **mindflaree**: Japanese Snow Fairy (M), Humbug (N) | **hahatyn2024**: Ride-A-Pet Potion |
-| 09:15 | **Levi_1023745**: Scarlet Butterfly (M) | **catoqd**: Fly-A-Pet Potion, Pet Handler Pro Certificate |
-| 09:15 | **starswirl_64**: Glyptodon ×4 | **PIasticTree**: Ride-A-Pet Potion |
-| 09:15 | **starswirl_64**: Toy Poodle ×4 | **RealVeronnisaa**: Ride-A-Pet Potion |
-| 09:15 | **STAZ638**: Burger Bun Hat, Rain Hat, Eaten Donut, Ghost Kitty Backpack | **estry_alas**: Tutu ×2 |
-| 09:15 | **xXxxhuddyxxXx**: Bush Elephant (NFR), Matcha Cat (N), Turtle (R), Ride-A-Pet Potion ×2 | **otterely**: Hedgehog (FR) |
+| 09:25 | **pozzibros77394**: Fly-A-Pet Potion ×5, Pet Handler Pro Certificate, Happy Duckling, Flower Power Duckling, Pain au Chat | **Foxi_xomi**: Ride-A-Pet Potion ×12 |
+| 09:25 | **ki_ra201345**: Toy Monkey (R) | **MuhaTrade**: Ride-A-Pet Potion |
+| 09:25 | **Qeendou**: Cake Friend (N), Koi Carp | **folkhappy1ove**: Cake Friend (N) |
+| 09:25 | **elvinjr88**: Ride-A-Pet Potion ×3, Hare, Jacobin Pigeon (M) | **folkhappy1ove**: Frost Fury (FR) |
+| 09:25 | **Adoptmestocks3000**: Spring Bunny Hood | **folkhappy1ove**: Harp Seal ×3 |
+| 09:25 | **SophiaStormy136**: Crystal Egg ×18 | **l1ka_m1**: Ride-A-Pet Potion |
+| 09:25 | **missprinqeen12**: Mochi Meow (N) | **kliopatra_qein**: Chihuahua |
+| 09:25 | **clalouetciedh**: Pain au Chat ×16 | **polinalollipolly**: Ride-A-Pet Potion ×4 |
+| 09:25 | **TheKindAndOnly**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Goose (R) | **ALTAMERANO10**: Hooray (M) ×7 |
+| 09:25 | **shikiimorii1**: Frostbite Bear and Cub Animated Sticker | **Emoboytran**: Round Fallow Deer Sticker |
+| 09:25 | **sonya_li747**: Giraffe (FR), Crow (FR), Bush Elephant (R), Love Bird (M), Fly-A-Pet Potion ×3 | **loveturtlencow**: Shadow Dragon (FR) |
+| 09:25 | **atshejehej**: Strawberry Penguin (FR), Winter Buck | **NekitPolyakov18**: Dango Penguins ×3 |
+| 09:25 | **Jellybeans_8789**: Sugar Glider (NFR) | **4f1f4h_1087**: Goose (FR), Turtle (FR), Tilcayo, Ride-A-Pet Potion |
+| 09:25 | **ryoalaz**: Frostbite Bear and Cub Animated Sticker, Crossbow Grappling Hook | **AllyCookie1233**: Pupcicle |
+| 09:25 | **Sharkie0020**: Fly-A-Pet Potion, Ride-A-Pet Potion | **kirigirix2**: Schoolhouse Home |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
