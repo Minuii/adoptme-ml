@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 08:25 UTC by the scrape workflow._
+_Updated 2026-11-29 08:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 08:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 34,871 | 2026-11-29T08:15 |
-| elve | 19 | 8,379 | 2026-11-29T08:15 |
+| amvgg | 19 | 35,152 | 2026-11-29T08:30 |
+| elve | 19 | 8,461 | 2026-11-29T08:31 |
 
-## AMVGG completed trades: 82,881 total
+## AMVGG completed trades: 82,916 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 1,755 |
+| 2026-11-29 | 1,790 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 08:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:25 | **bolzani001111**: Haetyphoon ×6 | **NoobToNorthernLands**: Unicorn (MFR) ×2 |
-| 08:25 | **iiheartzb**: Mini Pig (MFR), Alpaca (MFR), Goose (MFR), Border Collie (MFR), Frostbite Bear (MFR) | **10auri**: Orchid Butterfly (MFR) |
-| 08:25 | **alipolinax**: Majestic Pony | **Yumi_Rose8**: Fly-A-Pet Potion |
-| 08:25 | **minsun1313**: Ride-A-Pet Potion ×2 | **ItzSlima**: Admin Vision Wings |
-| 08:25 | **DioBrando_pidr**: Snow Owl (NFR) | **XxLowkey_KenixX**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 08:25 | **jeklooni**: Werewolf (MFR) | **1vkx3**: Strawberry Shortcake Bat Dragon (FR) ×3 |
-| 08:25 | **Yumi_Rose8**: Peppermint Penguin | **DRA25466**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×14 |
-| 08:25 | **riansilgaming**: Pig (FR), Fairytale Egg ×8 | **dasha2p14**: Shark Puppy (R) |
-| 08:25 | **the3reveng**: Ride-A-Pet Potion, Easter Bunny, Purrowl ×2, Crimson Cape | **Nicoleee_ily**: Shadow Dragon Ducky (N) |
-| 08:25 | **BOLGARKA_1984**: Golden Jaguar, Indian Flying Fox, Sweetheart Rat, Nebula Snake | **What_lollily**: Ride-A-Pet Potion |
-| 08:25 | **Irinka717**: Golden Petunia | **the3reveng**: Ride-A-Pet Potion |
-| 08:25 | **tercolince161**: Glacier Moth (MFR) | **MyMain_Looking4Done**: Ring-Tailed Lemur (MFR) |
-| 08:25 | **Irinka717**: Ride-A-Pet Potion | **SophiaStormy136**: Crystal Egg ×18 |
-| 08:25 | **pawmmiziix**: Arctic Fox, Fly-A-Pet Potion | **Honungsbutterfly**: Munchkin Cat |
-| 08:25 | **rrgxetss**: Temple Friend, Angus Calf ×3, Corgi, Ehecatl, Icy Porcupine, Orca, Pangolin, Pomeranian ×2, Robot ×2, Starfish, Swordfish ×2, Snowy Mammoth, Onza | **the3reveng**: Ride-A-Pet Potion |
+| 08:30 | **itzzz_luisa01**: Orchid Butterfly | **okayamerplay**: Fairy Bat Dragon (NFR), Polar Bear (FR) |
+| 08:30 | **itzSilentr4vengirl86**: Sheeeeep (NR), Llama (MFR), Ride-A-Pet Potion | **foxloverpop0**: Rainbow Maker |
+| 08:30 | **54vovan**: Boohoo (M), Gemstone Egg | **wragom_fikk**: Fly-A-Pet Potion |
+| 08:30 | **alipolinax**: Black Panther | **gggpppgggppp1**: Ride-A-Pet Potion |
+| 08:30 | **Moloko_2261**: Candicorn (FR), Happy Clam | **hiyuki_404**: Phantom Dragon (NFR) |
+| 08:30 | **aweapolarbear**: Dango Penguins (MFR), Polar Bear (MFR), Royal Palace Spaniel (MFR) | **PowersMia2955**: Hedgehog (FR) |
+| 08:30 | **pxrczl**: Zodiac Minion Chick (NR) | **FRIK_RR**: Ride-A-Pet Potion |
+| 08:30 | **clalouetciedh**: Diamond Mahi Mahi ×16 | **dasha_123qwr**: Chocolate Dutch Guinea Pig |
+| 08:30 | **Reoo0w1**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Solaris Animated Sticker, Chihuahua | **Angel_perez12345**: Copycat |
+| 08:30 | **kkbghlpk**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **Keona_Zoy**: Jester Dragon |
+| 08:30 | **phonky_phonkacc2**: Ride-A-Pet Potion, Spring Bunny Hood, Turtle (R) | **Usuario30x**: Fairy Bat Dragon (FR) |
+| 08:30 | **Lekssa**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×4 | **Milusik777**: Kangaroo (FR) |
+| 08:30 | **love151444**: Fly-A-Pet Potion | **blexberrie_alt**: Glyptodon (NR) |
+| 08:30 | **yuag12345**: Hedgehog (FR), Strawberry Shortcake Bat Dragon (NFR), Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Pink Cat (R), Rain Cloud Hat, Blue Dog, Dragonfruit Fox (N), Axolotl (MFR), Panda (NFR), Sugar Axolotl (FR), Prismatic Butterfly (NR), Ninja Monkey (NFR), Goldhorn (NFR), Black Widow (NR), Turtle (FR), Rose Dragon | **devveya**: Shadow Dragon (FR) |
+| 08:30 | **004FAscend004**: Arctic Reindeer (NFR), Arctic Reindeer (FR), Dalmatian, Dalmatian (FR) ×3, Hedgehog (FR) ×2, Fairy Bat Dragon (NFR) | **x3mzv**: Bat Dragon (FR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
