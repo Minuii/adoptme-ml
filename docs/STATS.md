@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 14:31 UTC by the scrape workflow._
+_Updated 2026-11-29 14:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 14:31 UTC by the scrape workflow._
 | amvgg | 19 | 41,862 | 2026-11-29T14:30 |
 | elve | 19 | 10,192 | 2026-11-29T14:31 |
 
-## AMVGG completed trades: 84,685 total
+## AMVGG completed trades: 84,747 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 3,559 |
+| 2026-11-29 | 3,621 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 14:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:30 | **DefinitelyNotCha6**: Teleportation Potion | **Terranese**: Fly-A-Pet Potion |
-| 14:30 | **lupsgrl**: 2022 Birthday Party Hat | **MATT_2011901**: Turtle (FR) |
-| 14:30 | **anyonecanwish**: Vampire Dragon (FR), Tree Kangaroo | **mikrofalowka134**: Horse (MFR) |
-| 14:30 | **8thdestinyy**: Mermaid Mansion | **7070julia0707**: Fly-A-Pet Potion |
-| 14:30 | **Skymono_o**: Admin Abuse Egg ×18 | **blackcupkakeuwu**: Ride-A-Pet Potion |
-| 14:30 | **KinaToons**: Dalmatian (FR) | **Ingamay**: Yeti (MR), Snowball Pet (MR), Happy Duckling (MR), Sugar Glider (FR), Winter Buck (MFR), Glacier Kitsune (R), Christmas Pudding Pup (R) |
-| 14:30 | **BADDDIE282**: Ghost Bunny (NFR), Capybara (N) | **laycakees**: Border Collie |
-| 14:30 | **GlitterGremlin_1**: Goose (MFR), Dalmatian (FR), Dalmatian (R), Arctic Reindeer (FR) | **crown12256**: Owl (NFR) |
-| 14:30 | **Altnummber_28**: Balloon Unicorn (FR) | **malnokeyo**: Crow (FR), Arctic Fox (R), Ride-A-Pet Potion ×2 |
-| 14:30 | **IconsChew**: Fairy Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **WowKeramica1**: Goose (R) |
-| 14:30 | **Aubrey_Prism851**: Kangaroo (R) | **oh_eql**: Frostbite Bear (R), Ride-A-Pet Potion, Chihuahua ×2 |
-| 14:30 | **Soffi_nas7**: Chocolate Chip Bat Dragon (FR) ×5, Munchkin Cat | **ElFanan_Asser**: Frost Dragon (FR) |
-| 14:30 | **galaxygurl123yay**: Balloon Unicorn (MFR), Cryptid (FR) | **giafine**: Bat Dragon (NFR) |
-| 14:30 | **Proivoe98**: Halloween Golden Mummy Cat (NR) | **omgcoolsoph**: Pink Cat Ear Headphones |
-| 14:30 | **elifanaekinci**: Ride-A-Pet Potion ×2 | **Dasha122456777**: Fly-A-Pet Potion |
+| 14:40 | **Mnenormalno_0**: Ride-A-Pet Potion | **Leafiieee**: Dragon ×3, Fire Stallion, Fire Mare ×2, Purrowl ×2, Mexican Wolf (N) |
+| 14:40 | **ROBLOXBLUECUP**: Turtle (FR) | **cocse00**: Elf Hat, Unicorn Horn, Ride-A-Pet Potion, Cotton Candy Hat |
+| 14:40 | **likadbsv1**: Chocolate Chip Bat Dragon | **lololog741**: Alley Cat (MFR) |
+| 14:40 | **dasha_938483**: Turtle (FR), Turtle, Bunny Swirl (NFR), Eggnog Dog (NF), Ermine (N), Ride-A-Pet Potion ×3, Purrowl (N) | **Elfik_133**: Strawberry Shortcake Bat Dragon (FR) |
+| 14:40 | **THOLING1232**: Chocolate Chip Bat Dragon (FR), Lava Dragon (FR), Cerberus (NFR) | **is_Hector**: Arctic Reindeer (FR) |
+| 14:40 | **YTstaro**: Fly-A-Pet Potion | **st4raxs_09**: Skelicorn ×18 |
+| 14:40 | **anutik_awesome**: Fly-A-Pet Potion ×16, Husky, Ride-A-Pet Potion | **Xxyukixx84**: Cow (FR) |
+| 14:40 | **Mizumi_yiku**: Pet Handler Pro Certificate | **Alligator0352**: Ride-A-Pet Potion ×2 |
+| 14:40 | **asmaaa18286**: Panda (NFR) | **fujiappleluvzz**: Ride-A-Pet Potion ×4 |
+| 14:40 | **Iiving_artt**: Unicorn (NFR), Unicorn (N) | **NutsLovee**: Haetyphoon (FR) |
+| 14:40 | **GamerMarty06_yt**: Fairy Bat Dragon (FR), Fairy Bat Dragon (R), Peppermint Penguin, Arctic Dusk Dragon, Unicorn (NFR), Owlbear (R), Capricorn (FR), Pet Handler Pro Certificate | **karamelka486**: Evil Unicorn (FR) |
+| 14:40 | **lightgirlDum**: Chihuahua ×5, Ride-A-Pet Potion | **jeopldke**: Chihuahua (N) |
+| 14:40 | **Annacatgirl939**: Goose (R) | **ghljg7**: Tilcayo (R), Copycat (R), Polar Bear (R), Fly-A-Pet Potion, Alley Cat |
+| 14:40 | **Roblox_1Gal**: Orca ×4, Gibbon ×2 | **AnglinaThePigglet**: Orca (N) |
+| 14:40 | **fishymiss_y**: Bobageist, Granny Wolf | **Sofiii275**: Black-Footed Ferret |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
