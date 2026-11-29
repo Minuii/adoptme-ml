@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 23:41 UTC by the scrape workflow._
+_Updated 2026-11-29 23:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 23:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 51,960 | 2026-11-29T23:30 |
-| elve | 19 | 12,814 | 2026-11-29T23:31 |
+| amvgg | 19 | 52,249 | 2026-11-29T23:45 |
+| elve | 19 | 12,905 | 2026-11-29T23:46 |
 
-## AMVGG completed trades: 87,753 total
+## AMVGG completed trades: 87,761 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 6,627 |
+| 2026-11-29 | 6,635 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,6 +39,14 @@ _Updated 2026-11-29 23:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:45 | **divineproblem**: Hedgehog (FR), Unicorn Horn, Caterpillar (MFR) | **Sofyaestheticc**: Goose (MFR) |
+| 23:45 | **Klikkledo**: Copycat (MFR) | **JasperCJ161**: Cow (NFR), Violet Butterfly (N), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 23:45 | **cutesyiza**: Dragonfruit Fox (MFR) | **hellofriendnicetome**: Dango Penguins (MFR) |
+| 23:45 | **elproXD_7v7**: Pain au Chat ×5 | **newyorkemilyrock**: Fly-A-Pet Potion |
+| 23:45 | **lc_09x**: Sugar Glider (MFR), Flamingo (FR), Unicorn (MFR) | **vultuny2**: Cow (MFR), Goat (MFR) |
+| 23:45 | **B282728**: Strawberry Shortcake Bat Dragon (FR) | **Adoptmetakc**: Rainbow Maker |
+| 23:45 | **B282728**: Strawberry Shortcake Bat Dragon (FR), Fairy Bat Dragon (FR), Therapy Dog (M), Strawberry Shortcake Bat Dragon Backpack | **Adoptmetakc**: Cryptid (FR) |
+| 23:45 | **B282728**: Strawberry Shortcake Bat Dragon (FR) ×2, Fairy Bat Dragon (FR) | **Adoptmetakc**: African Wild Dog (FR) |
 | 23:41 | **B282728**: Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR), Therapy Dog (M), Ride-A-Pet Potion | **Adoptmetakc**: Cryptid (FR) |
 | 23:41 | **B282728**: Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR), Therapy Dog (M) | **Adoptmetakc**: Cryptid (FR) |
 | 23:41 | **Duda87682**: Ghostly Cat (M) | **KALEIGHTHEPANDA12**: Malaysian Tapir (M) |
@@ -46,14 +54,6 @@ _Updated 2026-11-29 23:41 UTC by the scrape workflow._
 | 23:41 | **bcataliiina**: Ribcage Carriage, Axel, Choo Choo Train | **aasddghhj**: Ride-A-Pet Potion |
 | 23:41 | **H0LYRELIC**: Copycat, Unicorn Backpack | **Jays_alee**: Santa Hat |
 | 23:41 | **FAIRY_264**: Crystal Egg ×15 | **itscatnoirpeople**: Ride-A-Pet Potion |
-| 23:41 | **Xx_lxmwXx**: Goth Shoes | **TinyBunnyhere**: Spring Bunny Feet ×2 |
-| 23:41 | **hs3231**: Monkey (NR), Snowy Mammoth (N), Badger (N), Bobageist (N), Crimson Cape (N), Huntsman Robin, Purrowl ×2, Corgi, Little Lamb, Onza, Pomeranian, Starfish | **violeta128014**: Fly-A-Pet Potion |
-| 23:41 | **milka_cherryy**: Pet Handler Pro Certificate ×4, Ride-A-Pet Potion ×2 | **Getmerichpls343**: Black Macaque (MR) |
-| 23:41 | **MOPKOBKA_055**: Munchkin Cat (MFR), Bush Elephant (R) | **princess2016pony**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
-| 23:41 | **Lda280**: Hedgehog (R), Unicorn (MFR) | **st1assda**: Dalmatian (FR), Peppermint Penguin (R) |
-| 23:41 | **Blum_Anifer**: 2022 Birthday Party Horn | **ixqsix**: 2022 Birthday Confetti Cannon |
-| 23:41 | **5achz**: Chocolate Chip Bat Dragon (FR), Turtle (NFR), Cow (FR) ×2, Peppermint Penguin (R), Turtle (FR), Polar Bear (NR), Haetyphoon, Ride-A-Pet Potion | **amvggdotcom**: Cryptid (NFR) |
-| 23:41 | **1xintres1**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **elproXD_7v7**: Chihuahua ×15 |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
