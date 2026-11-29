@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-11-29 03:11 UTC by the scrape workflow._
+_Updated 2026-11-29 03:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 29 | 2026-11-11T1036Z | 2026-11-28T0215Z |
+| elve | 30 | 2026-11-11T1036Z | 2026-11-29T0315Z |
 | amvgg | 77 | 2026-11-11T1036Z | 2026-11-28T1616Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 29,173 | 2026-11-29T03:00 |
-| elve | 19 | 7,088 | 2026-11-29T03:01 |
+| amvgg | 19 | 29,466 | 2026-11-29T03:15 |
+| elve | 19 | 7,120 | 2026-11-29T03:15 |
 
-## AMVGG completed trades: 81,870 total
+## AMVGG completed trades: 81,893 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 744 |
+| 2026-11-29 | 767 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,41 +39,41 @@ _Updated 2026-11-29 03:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:11 | **Dark_angeliqop**: Evil Unicorn (NFR), Albino Monkey (NFR), Kangaroo (R) | **ninjastarzack2011**: Flamingo (MFR) |
-| 03:11 | **CEMEH_HOCKOB**: Chihuahua ×4, Dragonfly ×2 | **icebaby545**: Fly-A-Pet Potion |
-| 03:11 | **CloudAMs**: Crystal Egg ×18 | **MoonlightstarsXq**: Ride-A-Pet Potion |
-| 03:11 | **kissinakitty**: Border Collie (FR) ×2 | **Catcakes648**: Shark Puppy ×2, Arctic Fox (R) |
-| 03:11 | **tteokbwokii**: Unicorn (MFR) | **camiilita_7w7**: Burger Bear (M), Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
-| 03:11 | **minismudgepanda**: Easter Bunny Plush | **nimalina463**: Pupcake |
-| 03:11 | **werreriss0**: Many Mackerel | **InasSniper1628**: Hooray (N) |
-| 03:11 | **mariarita2000**: Bat | **24hourstoturkey**: Dolphin |
-| 03:11 | **puchainela77**: Ride-A-Pet Potion, Easter Bunny ×3 | **Z1NCHES**: 2D Doggy |
-| 03:06 | **Mugina_Li**: Pet Handler Pro Certificate | **LovinxqHev**: Alley Cat |
-| 03:06 | **yumiiharuu**: Unicorn Horn, 2022 Birthday Cupcake Shoes, Spring Bunny Hood, Alley Cat (MFR), Toaster Hat, Pet Handler Pro Certificate | **SEMTREXYYYY**: Hedgehog (R) |
-| 03:06 | **URSET_ROM4IK997**: Ride-A-Pet Potion | **SophiaStormy136**: Crystal Egg ×18 |
-| 03:06 | **ADDMERNMICROWAVE**: Werewolf | **sa0irse_5**: Border Collie (R) |
-| 03:06 | **day_ana2839**: Cow (FR), Sugar Glider (FR) ×2 | **luxsdomain**: Siamese Cat (NR), Goose (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 03:06 | **Meow_kiti01**: Hooray | **Cutegirl123animegirl**: Ride-A-Pet Potion |
+| 03:15 | **xavspup**: Munchkin Cat, Gecko (NFR), Red Squirrel (N), Hammerhead Shark (M), Fly-A-Pet Potion | **KOMOVI9990**: Kangaroo (FR) |
+| 03:15 | **1an4hn**: Shark Puppy (FR) | **karoltherobloxian109**: Shark Puppy (R), Ride-A-Pet Potion |
+| 03:15 | **NothingtoCowAdoptm24**: Dalmatian (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate | **Kawaiihoochkooch**: Cryptid (FR) |
+| 03:15 | **maxxitoou**: Red Dutch Guinea Pig | **ADOPTMEXXX92**: Ride-A-Pet Potion ×3 |
+| 03:15 | **00099hh1**: Unicorn Horn | **belovez_21**: Kangaroo (FR), Ride-A-Pet Potion |
+| 03:15 | **Tomas_will18**: Admin Abuse Egg ×18 | **therealkayt67**: Ride-A-Pet Potion |
+| 03:15 | **Keona_Zoy**: Matcha Cat (FR) | **nyuciide**: Ride-A-Pet Potion ×8 |
+| 03:15 | **KidzPlayzYT20**: Cow (R) | **BasicWeather**: Peppermint Penguin (FR) |
+| 03:15 | **alexandrea1239**: Cabbit (FR) | **NOBIIIEEE11**: Haetyphoon (NFR) |
+| 03:15 | **Pelmen56461**: Dragonfruit Fox, Dragonfruit Fox (R) | **megafandetanjiro345**: Jester Dragon (R) |
+| 03:15 | **SupercoolAliyah5**: Phoenix | **Luc4r14141**: Ride-A-Pet Potion |
+| 03:15 | **Panci_Terbang33**: Ride-A-Pet Potion ×4 | **CEMEH_HOCKOB**: Copycat |
+| 03:15 | **camiilita_7w7**: Candicorn (R), Pancake Stack, Diamond Egg | **preppygurl_787**: Unicorn Horn |
+| 03:15 | **DragonClaw7314**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR), Munchkin Cat, Werewolf (R) | **EmiXMisty**: Arctic Reindeer (FR), Hedgehog, Flaming Fox (MFR) |
+| 03:15 | **rachel1707vp**: Christmas Spirit | **treeTinyYellow**: Christmas Pudding House |
 
-## Elvebredd value changes: 63,393 since 2023-09-16
+## Elvebredd value changes: 63,505 since 2023-09-16
 
 | When (UTC) | Item | Variant | Old | New |
 |---|---|---|---|---|
-| 2026-11-28 01:56 | Bush Elephant | neon fly ride | 58 | 68 |
-| 2026-11-28 01:14 | Flash Weasel | mega fly ride | 132 | 116 |
-| 2026-11-28 01:14 | Flash Weasel | neon fly ride | 31 | 27 |
-| 2026-11-28 01:14 | Flash Weasel | default no potion | 6.5 | 5.5 |
-| 2026-11-28 01:14 | Haetyphoon | mega fly ride | 132 | 124 |
-| 2026-11-28 01:14 | Haetyphoon | neon fly ride | 31 | 29 |
-| 2026-11-28 01:14 | Haetyphoon | default no potion | 6.5 | 6 |
-| 2026-11-28 01:14 | Matcha Cat | mega fly ride | 160 | 152 |
-| 2026-11-28 01:14 | Matcha Cat | neon fly ride | 39 | 37 |
-| 2026-11-28 01:14 | Matcha Cat | default no potion | 8.5 | 8 |
-| 2026-11-28 01:14 | Panda Cap | default no potion | 1375 | 1425 |
-| 2026-11-28 01:14 | Tortoiseshell Guinea Pig | mega fly ride | 338 | 330 |
-| 2026-11-28 01:14 | Tortoiseshell Guinea Pig | neon fly ride | 83 | 81 |
-| 2026-11-28 01:14 | Tortoiseshell Guinea Pig | default no potion | 19 | 18.5 |
-| 2026-11-28 01:14 | Dango Penguins | mega fly ride | 62 | 58 |
+| 2026-11-29 02:25 | Amethyst Penguin | mega fly ride | 2144 | 2112 |
+| 2026-11-29 02:25 | Amethyst Penguin | neon fly ride | 522 | 514 |
+| 2026-11-29 02:25 | Amethyst Penguin | default fly ride | 128 | 126 |
+| 2026-11-29 02:25 | Matcha Cat | mega fly ride | 152 | 144 |
+| 2026-11-29 02:25 | Matcha Cat | neon fly ride | 37 | 35 |
+| 2026-11-29 02:25 | Matcha Cat | default no potion | 8 | 7.5 |
+| 2026-11-29 02:25 | Strawberry Tortle | mega fly ride | 460 | 468 |
+| 2026-11-29 02:25 | Strawberry Tortle | neon fly ride | 113 | 115 |
+| 2026-11-29 02:25 | Strawberry Tortle | default no potion | 27 | 27.5 |
+| 2026-11-29 02:25 | Tortoiseshell Guinea Pig | mega fly ride | 330 | 310 |
+| 2026-11-29 02:25 | Tortoiseshell Guinea Pig | neon fly ride | 81 | 76 |
+| 2026-11-29 02:25 | Tortoiseshell Guinea Pig | default no potion | 18.5 | 18 |
+| 2026-11-29 02:25 | Dango Penguins | mega fly ride | 58 | 56 |
+| 2026-11-29 02:25 | Dango Penguins | neon fly ride | 14 | 13.5 |
+| 2026-11-29 02:25 | Dango Penguins | default no potion | 2.75 | 2.65 |
 
 ## AMVGG value changes: 8,456 since 2026-06-02
 
