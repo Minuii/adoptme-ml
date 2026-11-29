@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 07:55 UTC by the scrape workflow._
+_Updated 2026-11-29 08:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 07:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 34,325 | 2026-11-29T07:45 |
-| elve | 19 | 8,290 | 2026-11-29T07:46 |
+| amvgg | 19 | 34,598 | 2026-11-29T08:00 |
+| elve | 19 | 8,351 | 2026-11-29T08:01 |
 
-## AMVGG completed trades: 82,773 total
+## AMVGG completed trades: 82,790 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 1,647 |
+| 2026-11-29 | 1,664 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 07:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:55 | **KazumiiDump**: Ride-A-Pet Potion | **Appelkruimell**: Alicorn ×11 |
-| 07:51 | **Saji_Ls**: Yule Log Dog (NR), Arctic Fox, Frost Fury (FR), Shark (N), Alley Cat, Husky, Chocolate Dutch Guinea Pig ×2, Rhino, Ride-A-Pet Potion ×6 | **RAiishiN3**: Mini Pig (FR) |
-| 07:51 | **xXcaxapokXx_off**: Count Slothula, Chihuahua | **altaccrlszied**: Ride-A-Pet Potion |
-| 07:51 | **Vitamirka**: Hooray | **melajame**: Ride-A-Pet Potion |
-| 07:51 | **feliandfio**: Ride-A-Pet Potion ×5 | **user9461037**: Unicorn (NFR) |
-| 07:51 | **FrontalSphere85**: Samoyed (M) | **jikipikil**: Ride-A-Pet Potion |
-| 07:51 | **aiiqish**: Bready Necklace, Happy Clam, Great Pyrenees (NR), Fly-A-Pet Potion, Chocolate Dutch Guinea Pig, Chihuahua | **BlackFireTheRabbit10**: Shark Puppy (R) |
-| 07:51 | **NeonGamerStar20**: Goose (R), Cabbit (R), Unicorn (MFR), Happy Clam (N), Puffer Fish (NR), Pig (FR) | **nuggets0162**: Evil Unicorn (FR), Fly-A-Pet Potion ×2 |
-| 07:51 | **captaincream74**: Chocolate Chip Bat Dragon (FR), Peppermint Penguin (R), Chocolate Dutch Guinea Pig (NR), Pet Handler Pro Certificate, Fly-A-Pet Potion | **L_person21**: Hedgehog |
-| 07:51 | **iix_arielwqxx**: Chihuahua, Crystal Egg, Gemstone Egg | **sneganii**: Christmas Pudding House |
-| 07:51 | **booseoks0on**: Pancake Stack, 2021 Uplift Butterfly (NFR) | **Nightmare0_0lo**: Spring Bunny Hood |
-| 07:51 | **B282728**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR), Therapy Dog (M) | **Adoptmetakc**: Parrot (FR) |
-| 07:51 | **B282728**: Chocolate Chip Bat Dragon (FR) | **Adoptmetakc**: Rainbow Maker, Ride-A-Pet Potion |
-| 07:51 | **Jakakajuah**: Seafoam Butterfly (M) ×6 | **XxLowkey_KenixX**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion ×6 |
-| 07:51 | **4evxer**: Fairy Bat Dragon (NFR), Spring Bunny Hood, Spring Bunny Nose | **jypit0410j**: Meerkat (M) |
+| 08:00 | **SophiaStormy136**: Crystal Egg ×18 | **SHAIRA_QUIZY**: Ride-A-Pet Potion |
+| 08:00 | **SophiaStormy136**: Crystal Egg ×18 | **reixylz_8**: Ride-A-Pet Potion |
+| 08:00 | **Kri90048**: Gemstone Egg, Crystal Egg ×9 | **Anoni_541**: Ride-A-Pet Potion |
+| 08:00 | **Weronika85896**: Admin Abuse Egg ×5, Fairytale Egg ×7, White Choccybunny, Donkey (N) | **lovexpompompurin**: Gemstone Egg |
+| 08:00 | **0UwUCuteGirlUwU0**: Beluga Whale (M) | **Visezkx**: Beluga Whale ×16 |
+| 08:00 | **biq_at222**: Sheeeeep (MFR) | **kadashoc**: Hedgehog, Fly-A-Pet Potion |
+| 08:00 | **TANSKlN**: Owl (FR), Parrot (FR), Kangaroo (FR), Pupcicle (M) | **LutfianasOver**: Strawberry Shortcake Bat Dragon (MFR) |
+| 08:00 | **tungtungtungsihir2**: Arctic Reindeer (FR) | **queenmaya773**: Chocolate Chip Bat Dragon (R), Munchkin Cat (R) |
+| 08:00 | **kawaii_cake143**: Muskrat ×2 | **justnot_medude**: Little Lamb |
+| 08:00 | **JTBCTR**: Cherub Chipmunk (M), Mummy Spider (M) | **gggpppgggppp1**: Ride-A-Pet Potion |
+| 08:00 | **Elvetrading_456**: Giraffe (FR), Frost Dragon (FR), Strawberry Shortcake Bat Dragon (FR) ×4 | **jW54gJY35h6pO7X9N722**: Bat Dragon (FR) |
+| 08:00 | **razarvale2z**: Pain au Chat ×5 | **pollito26500**: Ride-A-Pet Potion ×2 |
+| 08:00 | **gucciflipflop5162**: Strawberry Shortcake Bat Dragon (FR), Turtle (FR) | **renn_123on**: Cabbit (N) |
+| 08:00 | **djshdei_11**: Field Mouse (N), Burger Boots, Picnic Basket | **bhjrjei**: Strawberry Tortle (R) |
+| 08:00 | **minsun1313**: Ride-A-Pet Potion ×6 | **TheRukaa**: Admin Vision Wings, Admin Vision Glasses, Admin Vision Cap |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
