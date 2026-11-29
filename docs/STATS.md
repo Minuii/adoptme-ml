@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 15:11 UTC by the scrape workflow._
+_Updated 2026-11-29 15:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 15:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 42,433 | 2026-11-29T15:00 |
-| elve | 19 | 10,351 | 2026-11-29T15:01 |
+| amvgg | 19 | 42,717 | 2026-11-29T15:15 |
+| elve | 19 | 10,379 | 2026-11-29T15:15 |
 
-## AMVGG completed trades: 84,932 total
+## AMVGG completed trades: 84,983 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 3,806 |
+| 2026-11-29 | 3,857 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 15:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:11 | **partechistes97**: Pain au Chat (N) | **st4raxs_09**: Ride-A-Pet Potion |
-| 15:11 | **SnowChannel_yt**: Happy Clam, Majestic Pony (N), Ballet Swan (R), Ride-A-Pet Potion | **riskyactss**: Bush Elephant (R) |
-| 15:11 | **plushioss**: Tortoiseshell Guinea Pig, 2022 Birthday Confetti Cannon, Pain au Chat ×2 | **M3LANl3_MARTIN3Z**: Fairy Bat Dragon (FR) |
-| 15:11 | **elitemangonator**: Rainbow Maker, Ice Cream Cone Hat, Siamese Cat (FR), Tio De Nadal (R) | **DamienTrade**: Hedgehog (FR) |
-| 15:11 | **2M1K0**: Koala (NFR) | **vanteluvstaee**: Crimson Heatwave Mega Neon Paint, Hooray Pink Mega Neon Paint |
-| 15:11 | **olddeathcore**: Werewolf (FR), Ride-A-Pet Potion, Pet Handler Pro Certificate | **11Anime_Love1**: Grim Dragon |
-| 15:11 | **Ugg2888**: Ride-A-Pet Potion, Copycat | **shio892**: Cherry Blossom Hang Glider |
-| 15:11 | **johnmenard78**: Fairy Bat Dragon (FR) ×2, Turtle (FR), Albino Monkey (R), Fly-A-Pet Potion ×3 | **Tomas1334_got**: Evil Unicorn (FR) |
-| 15:11 | **xdParad1se**: Diamond Hummingbird (NR), Ride-A-Pet Potion | **TrapitaAlexa**: Turtle (FR) |
-| 15:11 | **PhoenixEpic85**: Hooray ×9 | **serenavip_oficial**: Fly-A-Pet Potion ×4 |
-| 15:11 | **sjkshwiei**: Kangaroo (FR) | **forget268**: Arctic Fox (R), Christmas Pudding Pup (R), Rainbow Dragon (FR) |
-| 15:11 | **rani_0906**: Hare (R) | **wh0slvvnie**: Spring Bunny Hood |
-| 15:11 | **Mikannn332**: Candicorn (R) | **olddeathcore**: Bush Elephant (R) |
-| 15:11 | **Cdg91400**: Fly-A-Pet Potion | **purebelly**: Violet Butterfly (R) |
-| 15:11 | **bakudeku_shipwgf**: Mochi Meow ×2 | **idkajdhsjdj**: Bubblegeist |
+| 15:15 | **loiol1004**: Griffin (NFR), Elasmosaurus (M), Tanuki (MR), Toy Poodle (M), Grave Owl (N), Indian Leopard (M), Bee (MFR), Moonpine (M), Garden Snake (M), Armadillo (MFR), Choco Penguin (MR), Robin (MF), Candyfloss Chick (FR) | **Itz_Emma002**: Strawberry Shortcake Bat Dragon (FR) |
+| 15:15 | **Sharking_off**: Sloth (MFR) | **LAYLA_PRXPPY1**: Ride-A-Pet Potion ×7 |
+| 15:15 | **Crystal_andLisa**: Cracked Egg ×6 | **ryvnosukee**: Purrowl |
+| 15:15 | **terezabatrin**: Hot Doggo | **lureits**: Goose (FR) |
+| 15:15 | **cutykitty0521**: Owlbear (FR), Ride-A-Pet Potion | **Atsushi1_BSD**: Cuddly Candle (R), Chocolate Chow-Chow (R), Green-Chested Pheasant (R), Lunar Moon Bear (R), Halloween Golden Mummy Cat (R), Coconut Friend (R), Count Slothula, Easter Bunny (R) ×2, Three Blind Mice (R) |
+| 15:15 | **ataraksuu**: Ride-A-Pet Potion | **alexprincepal**: Pupcicle ×2 |
+| 15:15 | **Juuul77**: Strawberry Shortcake Bat Dragon (FR) | **HalloweenUpdTesting2**: Turtle (FR), Crocodile (FR), Fly-A-Pet Potion ×7, Pet Handler Pro Certificate ×3, Ride-A-Pet Potion |
+| 15:15 | **lix3lrrr**: Matcha Cat | **mafiz2367**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion |
+| 15:15 | **jam0khurt**: Ride-A-Pet Potion | **Ggyyuhhhj**: Fleur De Ice ×2, Eggnog Dog, Mecha R4BBIT |
+| 15:15 | **girlSuper_8**: Parrot (FR) | **Croquinou_Lover**: Munchkin Cat (MFR), Siamese Cat (NFR), Fairy Bat Dragon (FR), Ride-A-Pet Potion |
+| 15:15 | **jetedispas212**: Tilcayo ×4 | **Cboyd112010**: Siamese Cat (NFR), Latte Kitsune (MFR) |
+| 15:15 | **gabolskie**: Evil Unicorn (FR) | **is_Hector**: Hedgehog (FR) |
+| 15:15 | **Alejandrachaveszamo1**: Gingerbread Mansion, Dragon's Castle, Yellow Designer Backpack, Guardian Lion (R), Black Springer Spaniel, Ghost Wolf | **LEMON_DEMONKE**: Mermaid Mansion |
+| 15:15 | **1MZ03Y**: Winged Horse (MFR), Skunk (M) | **Darkdemon_55555**: Kangaroo (FR) |
+| 15:15 | **1MZ03Y**: Lynx (MR), Frog (MR) | **Darkdemon_55555**: Kangaroo (FR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
