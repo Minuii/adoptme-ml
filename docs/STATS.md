@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 03:46 UTC by the scrape workflow._
+_Updated 2026-11-29 03:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 03:46 UTC by the scrape workflow._
 | amvgg | 19 | 30,027 | 2026-11-29T03:45 |
 | elve | 19 | 7,277 | 2026-11-29T03:46 |
 
-## AMVGG completed trades: 81,984 total
+## AMVGG completed trades: 82,003 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 858 |
+| 2026-11-29 | 877 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 03:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:40 | **bypalmas**: Lion Cub (MFR), Purple Butterfly (MFR) | **TANSKlN**: Albino Monkey (MFR) |
-| 03:40 | **2ooodna**: Pupcicle ×2 | **confettiiipanda**: Moon Egg ×12 |
-| 03:40 | **stinky1906x**: Ghost Wolf (MR), Chihuahua (N), Pain au Chat ×4 | **putridiecro**: Ghostly Cat (M) |
-| 03:40 | **CloudAMs**: Crystal Egg ×18 | **hyukai67**: Ride-A-Pet Potion |
-| 03:40 | **Tree092109**: Fly-A-Pet Potion ×5 | **IWantofFeelAlive**: Ride-A-Pet Potion ×9 |
-| 03:40 | **Varogh6421**: Peahen, Kiwi Kiwi | **star_winxx2**: Soccer Stadium |
-| 03:40 | **Ryuchoaa**: Ride-A-Pet Potion ×2, Blue Cat Ear Headphones, Diamond Griffin, Diamond Dragon ×3 | **unicornrain13_3**: Crimson Heatwave Mega Neon Paint, Solar Burst Mega Neon Paint, Hooray Pink Mega Neon Paint |
-| 03:40 | **CoastLune**: Glormy Hound (NFR) | **RainBOW_Vam47**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
-| 03:40 | **helloitszzyourbsf**: Cryptid (R), Cabbit (R), Ride-A-Pet Potion ×2 | **Cherryblossom_01580**: Candicorn (MFR) |
-| 03:40 | **midkiIl**: Emperor Gorilla (MFR), Velocirooster (MFR), Jester Dragon (MFR), Bald Eagle (MFR) | **guillemoran**: Strawberry Tortle (MFR) |
-| 03:40 | **guillemoran**: Frost Dragon (FR), Haetae (FR) | **Flutterieshyy**: Giraffe (FR) |
-| 03:40 | **shaxdow_67**: Strawberry Tortle (M), Strawberry Tortle | **guillemoran**: Giraffe (FR) |
-| 03:40 | **CallMehJayGurl**: Cheetah (MFR), Pet Handler Pro Certificate | **Wayda_Jaida**: Mule (MFR), French Bulldog (MFR) |
-| 03:40 | **Shayreen1234**: Ride-A-Pet Potion | **FAIRY_264**: Crystal Egg ×15 |
-| 03:40 | **CEMEH_HOCKOB**: Pain au Chat ×5 | **goxicol1**: Fly-A-Pet Potion |
+| 03:55 | **Ca4uccino**: Mechapup | **Omar2002548**: Sakura Spirit (FR) |
+| 03:55 | **Belen7267**: Catte | **iiFr0gs33**: Burger Bear |
+| 03:55 | **Erizien**: Strawberry Shortcake Bat Dragon (FR), Vampire Dragon (NFR), Arctic Fox (FR) | **JJ_2009WIRLYGIRL**: Cryptid (FR) |
+| 03:55 | **bbbsbnhf**: Hedgehog (FR) | **Fwexylol5**: Mini Pig (NFR) |
+| 03:55 | **amvggtradingalt9**: Goose (MFR) | **Cute_Kayla225**: Giant Panda (FR), Christmas Pudding Pup (MFR), Arctic Reindeer (FR) |
+| 03:55 | **MyNameIsKennnnn**: Ride-A-Pet Potion | **catdegrat**: Hooray Pink Mega Neon Paint |
+| 03:55 | **belljack225**: Tri-horned Treehopper (MFR), Golden Chow-Chow (MFR), Ride-A-Pet Potion | **002002002LE0**: Shark Puppy (MFR) |
+| 03:51 | **AlphaTaToxicv1047**: Ride-A-Pet Potion ×14 | **ThiagoYtHS**: Christmas Pudding Pup ×2 |
+| 03:51 | **Cherripxt_Playz**: Frost Unicorn (FR) | **HelloNoDm**: Elephant (FR), Spring Bunny Hood, Candyfloss Mega Neon Paint |
+| 03:51 | **Iiscrazy4**: Fairy Bat Dragon | **Panci_Terbang33**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion |
+| 03:51 | **N0ugatt**: Munchkin Cat (FR), Ride-A-Pet Potion | **RainBOW_Vam47**: Christmas Pudding Pup ×2 |
+| 03:51 | **azxpredxtorn**: Ride-A-Pet Potion ×14, Fly-A-Pet Potion | **IWantofFeelAlive**: Candicorn |
+| 03:51 | **blackwing429**: Strawberry Shortcake Bat Dragon (FR), Goose (FR), Giant Blue Scarab (MR), Kaijunior (M) | **zenapork_alt**: Hedgehog (FR) |
+| 03:51 | **nzemniece1**: Gemstone Egg | **lusy_1122**: Cattuccino (N) |
+| 03:51 | **arseniylolol**: Kangaroo (FR), Arctic Fox (R), Ride-A-Pet Potion ×2, Fairy Bat Dragon (FR), Fly-A-Pet Potion ×2 | **getsdar**: Chocolate Chip Bat Dragon (FR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
