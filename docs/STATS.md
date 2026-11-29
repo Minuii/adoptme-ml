@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 00:40 UTC by the scrape workflow._
+_Updated 2026-11-29 00:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 00:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 26,392 | 2026-11-29T00:30 |
-| elve | 19 | 6,483 | 2026-11-29T00:31 |
+| amvgg | 19 | 26,652 | 2026-11-29T00:45 |
+| elve | 19 | 6,543 | 2026-11-29T00:46 |
 
-## AMVGG completed trades: 81,295 total
+## AMVGG completed trades: 81,313 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 169 |
+| 2026-11-29 | 187 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 00:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:40 | **SecretlyRage**: Fly-A-Pet Potion ×2 | **ReadyWest**: Cheetah |
-| 00:40 | **Tea_found**: 2022 Birthday Party Horn, Arctic Fox ×3 | **N0ugatt**: Cow (FR) |
-| 00:40 | **Desired_Nightmare**: Hooray Pink Mega Neon Paint | **seaottersalt239**: Campfire Stories Mega Neon Paint |
-| 00:40 | **Cristoferpro73739**: Jousting Horse (MFR), Halo, Angel Wings | **my_frogys**: Strawberry Penguin (MFR) |
-| 00:40 | **Jakeplays_2415**: Mini Pig (R), Munchkin Cat, Ride-A-Pet Potion | **Yj_504**: Siamese Cat (N) |
-| 00:40 | **Friedb3ansAndcheese**: Siamese Cat, Kangaroo (R), Albino Monkey (FR), Crocodile, Arctic Fox (FR), 2022 Birthday Confetti Cannon | **fwthaclout**: Dalmatian (FR) |
-| 00:40 | **Iasthrt**: Candicorn (R), Dragonfruit Fox (NFR), Chocolate Dutch Guinea Pig (NFR), Hamster (MFR) | **yeetimaheadout7**: Candicorn (NFR) |
-| 00:40 | **avakad_kilaka**: Three Blind Mice (N), Humbug (N), Frankenfeline (N), Fire Stallion (N), Emberlight (N), Hydra (N) | **mindflaree**: Ride-A-Pet Potion ×4 |
-| 00:40 | **starswirl_64**: Koi Carp ×4 | **RealVeronnisaa**: Ride-A-Pet Potion |
-| 00:40 | **starswirl_64**: Toy Poodle ×4 | **RealVeronnisaa**: Ride-A-Pet Potion |
-| 00:40 | **XxElmmzxX**: Copycat | **kingdontay123456**: Jester Dragon |
-| 00:40 | **Mnenormalno_0**: Hummingbird, Gumball Caterpillar, Chihuahua, Halloween Black Mummy Cat ×2 | **zzhziaa**: Ride-A-Pet Potion |
-| 00:40 | **dianka_roblox0**: Ride-A-Pet Potion ×5 | **1Biahsz_altx**: Fly-A-Pet Potion ×3 |
-| 00:40 | **XDonaltroniskersonX**: Munchkin Cat, Rainbow Stroller, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5, Black Moon Bear (N) | **the1nonlyst4rz**: Siamese Cat |
-| 00:36 | **DanielgamerXD125**: Turtle (FR), Glider, Fly-A-Pet Potion, RGB UFO | **Tomas1334_got**: Fairy Bat Dragon (FR) |
+| 00:45 | **MrKarlTheUglyRat**: Toasty Red Panda (N) | **mimi240666**: Harp Seal |
+| 00:45 | **princepa009**: Cryptid | **Maria_lutskia**: Dalmatian (FR), Ride-A-Pet Potion |
+| 00:45 | **Mishmila**: Summer Walrus, Ranger Beaver, Skelicorn, Boohoo | **abbyissocool_lol**: Ride-A-Pet Potion |
+| 00:45 | **hhhhhhlnbh**: Chihuahua ×6 | **0n1yAlaina**: Propeller Hat |
+| 00:45 | **riansilgaming**: Glamicorn Purse Pet, Llamalush Purse Pet | **zzhziaa**: Ride-A-Pet Potion |
+| 00:45 | **CRINKL3CUTFRY**: Border Collie (R), Turtle (FR) | **JerryTheBaddest1**: Goose (FR) |
+| 00:45 | **iiadorxmia**: Cryptid (FR), Waffle Wyrm (M), Gumball Caterpillar (MR), Chihuahua (N) | **Cutie_wolfie20**: Christmas Pudding Pup (MFR) |
+| 00:45 | **a1dennxq**: Harp Seal ×2 | **xal_z**: Mirai Moth ×2, Burger Bear ×2, Rooster, Candy Cane Snail, Burning Bunny |
+| 00:45 | **Baconkingonlyx_x2**: Mule (NR) | **akosi_sammy**: Harp Seal (NR) |
+| 00:45 | **xqcsll**: Purrowl (N), Choco Penguin (N) | **panda1234d1**: Ride-A-Pet Potion |
+| 00:45 | **serafima271120**: Black-Chested Pheasant, Ride-A-Pet Potion ×2 | **ADMTRADING72**: Lion |
+| 00:45 | **notreal_angelazz**: Ride-A-Pet Potion | **pnkstrzfy**: Crystal Egg ×18 |
+| 00:45 | **evilpearly3**: Strawberry Shortcake Bat Dragon (NFR), Parrot (FR), Siamese Cat (R), Lion Cub | **stralele00**: Parrot (NFR) |
+| 00:45 | **Zombx1ee**: Unicorn, Snowman | **mindflaree**: Ride-A-Pet Potion |
+| 00:45 | **Elis_thxx**: Turtle (NFR), Cow (FR), Crocodile (FR), Ride-A-Pet Potion ×2 | **xqcsll**: Cryptid (FR) |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
