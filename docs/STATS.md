@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 10:46 UTC by the scrape workflow._
+_Updated 2026-11-29 10:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 10:46 UTC by the scrape workflow._
 | amvgg | 19 | 37,646 | 2026-11-29T10:45 |
 | elve | 19 | 9,056 | 2026-11-29T10:46 |
 
-## AMVGG completed trades: 83,516 total
+## AMVGG completed trades: 83,585 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 2,390 |
+| 2026-11-29 | 2,459 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 10:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:45 | **iibrxwq**: Pupcicle | **oOWilDig0n0oO**: Stray Cat Dragon ×5 |
-| 10:45 | **Allieiiiwiw**: Ride-A-Pet Potion | **Ellpr0_12**: Crystal Egg ×18 |
-| 10:45 | **Tearsarea**: Ride-A-Pet Potion | **Adore_Pandaz**: Sneak Weasel (N), Humbug (N), Dingo (N), Shih Tzu (N), Tree Frog (N), Pinkypillar (N), California Condor (N), Poodle (N), Onza |
-| 10:45 | **Rossella154**: Siamese Cat (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Aubrey_Prism851**: Sugar Glider |
-| 10:45 | **vmpiahs**: Fly-A-Pet Potion ×2 | **mintnomnoms**: Snow Owl (NFR) |
-| 10:45 | **makcik_sakinah30**: Ride-A-Pet Potion ×3 | **bears_loveme**: Purple Butterfly |
-| 10:45 | **Swimguwin**: Endangered Egg ×6, Retired Egg ×5 | **sunshine_03042**: Aztec Egg ×6 |
-| 10:45 | **Gluminnn**: Ride-A-Pet Potion | **chikibamboniill**: Campfire Stories Mega Neon Paint |
-| 10:45 | **Waq1uxx**: Ride-A-Pet Potion | **Alina_02445**: Pupcake (R) |
-| 10:45 | **itz_roseplayz246**: Turtle (FR) ×2 | **RANDOM_44202**: Strawberry Shortcake Bat Dragon (FR) |
-| 10:45 | **Cristal2792**: Chihuahua ×3 | **Fishechkaaaaa**: Ride-A-Pet Potion |
-| 10:45 | **kometa331**: Copycat (NR), Munchkin Cat (FR) | **dsxzv567**: Fairy Bat Dragon (FR) |
-| 10:45 | **MrToy40**: Bat Dragon (FR), Kangaroo (FR) | **Itz_Xxnicole715xX**: Cryptid (MFR) |
-| 10:45 | **larisochka_gudeeva98**: Super Saru (M) | **sha4rn4_21**: Fly-A-Pet Potion ×7 |
-| 10:45 | **ryoalaz**: Gemstone Egg, Ocean Egg | **Kira9975335**: Ride-A-Pet Potion |
+| 10:55 | **Robloxiana4o3q0j2e**: Latte Kitsune (N), Chocolate Dutch Guinea Pig ×2, Tree Kangaroo | **milaxlorde**: Water Rabbit (MR) |
+| 10:55 | **abrei2**: Ride-A-Pet Potion ×5 | **IvanGinSenpai**: Haetyphoon |
+| 10:55 | **ttttfrrf530**: Glacier Moth (MFR) | **clawpandaflame93**: Chocolate Chip Bat Dragon (FR), Elephant (FR) |
+| 10:55 | **Fiujdloslah875**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion | **ikabackflip**: Candicorn (FR) |
+| 10:55 | **popadastr000**: Pig (R), Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×3 | **Bed_girl916**: Frost Unicorn (R) |
+| 10:55 | **DefinitelyNotCha6**: Millionaire Mansion | **Karoil0017**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 10:55 | **supitchayacatmante**: Fly-A-Pet Potion ×6 | **sha4rn4_21**: Burger Bear (MFR) |
+| 10:55 | **lypsi0**: Fly-A-Pet Potion, Ride-A-Pet Potion ×6, Matcha Cat | **LovingZayn23**: Albino Monkey (R) |
+| 10:55 | **5hhhvv**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **vomitingdollheads**: Haetae (FR) |
+| 10:55 | **Leafiieee**: Ladybug (R), Sloth (F) | **hahatyn2024**: Ride-A-Pet Potion |
+| 10:55 | **daria_a1230**: Purrowl | **Nxyl1s_0**: Cattuccino |
+| 10:55 | **iiiPinkyBlossomx**: Crystal Egg ×15 | **LivingOrange10**: Ride-A-Pet Potion |
+| 10:55 | **safeinthebuble**: Flamingo (FR), Ride-A-Pet Potion, Red & Yellow Beads | **Enotik111444**: Siamese Cat (R) |
+| 10:55 | **RBstela**: Fallow Deer (MFR), Fly-A-Pet Potion, Puffer Fish | **disapp6ar**: Glacier Moth (MFR) |
+| 10:55 | **blushiibuns**: Scarecrow Crow, Hippo ×2 | **melynagamer3**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
