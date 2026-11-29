@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 00:11 UTC by the scrape workflow._
+_Updated 2026-11-29 00:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 00:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 25,829 | 2026-11-29T00:00 |
-| elve | 19 | 6,371 | 2026-11-29T00:01 |
+| amvgg | 19 | 26,123 | 2026-11-29T00:15 |
+| elve | 19 | 6,401 | 2026-11-29T00:15 |
 
-## AMVGG completed trades: 81,172 total
+## AMVGG completed trades: 81,184 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 46 |
+| 2026-11-29 | 58 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 00:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:15 | **Vitek_228666**: Kangaroo (FR) | **sab_1712**: Ride-A-Pet Potion ×17 |
+| 00:15 | **schrovaa**: Octopus (NR) | **arturo7pose12345**: Octopus ×4, Ride-A-Pet Potion, Sunglider (R) |
+| 00:15 | **altaccrlszied**: Shark Puppy (FR) | **Mary1235175**: Munchkin Cat (R), Ride-A-Pet Potion, Chihuahua |
+| 00:15 | **bloodymedsss**: Siamese Cat (MFR), Spring Bunny Hood | **El1ies_shenanxgans**: Crow (FR) |
+| 00:15 | **Wolfie4567ty**: 2022 Birthday Party Horn | **xhvz_m**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
+| 00:15 | **NNuWiIxxX_14**: Dalmatian (FR), Fairy Bat Dragon (FR), Matcha Cat, Mr. Whiskerpips (N), Lunar Moon Bear (R), Cattuccino (N), Coyote, Cattuccino, Milk Choccybunny (N) | **Andres_agent**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
+| 00:15 | **cuteprincessgirl861**: Strawberry Shortcake Bat Dragon (FR) | **Bigmamayoyo6**: Munchkin Cat (NFR), Chocolate Dutch Guinea Pig (MFR) |
+| 00:15 | **Ackosender**: Fly-A-Pet Potion | **lxHatsunexl**: Solar Burst Mega Neon Paint, Ride-A-Pet Potion |
+| 00:15 | **Evelyn_Ar3**: Red Dutch Guinea Pig, Mushroom Friend | **addmymainaccountokay**: Fly-A-Pet Potion ×2 |
+| 00:15 | **Superfish_71**: Halloween White Ghost Dragon, Shadow Dragon Ducky (N) | **VerMora_PLUS**: Copycat |
+| 00:15 | **CME123TAHKA**: Hooray | **aloneiremgamer**: Ride-A-Pet Potion |
+| 00:15 | **FxnGxrly**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **Pvnk_0x**: Spring Bunny Nose |
 | 00:11 | **potato202145**: French Bulldog (R) | **Yumi_Zoe123idk**: Ram |
 | 00:11 | **ninix_tt3**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×5 | **Bonnieyyl**: Lion (R) |
 | 00:11 | **Sonya_Game12345**: Arctic Fox (R), Golden Lettuce | **Amo_blood**: Pig (FR) |
-| 00:11 | **N0ugatt**: Siamese Cat (FR) | **Vilka08353**: Kangaroo (FR), Ride-A-Pet Potion ×3, Racetrack House, Chihuahua |
-| 00:11 | **Hiilovepancakes120**: Border Collie (MFR), Candicorn (MFR) | **Loveflowers871**: Candyfloss Chick (MFR) |
-| 00:11 | **TYTkuza2**: Fly-A-Pet Potion ×5 | **Furry_lechuga**: Ride-A-Pet Potion ×9 |
-| 00:11 | **0Neizvestnost0**: Unicorn (MFR), Glyptodon (MR), Bird of Paradise (MR), Monkey (MFR), Water Rabbit | **the_gido9fan2**: Matcha Cat (NFR) |
-| 00:06 | **Violet_cutetwin28**: Strawberry Shortcake Bat Dragon (NFR), Gecko | **kjguyumiyuri**: Arctic Reindeer (NFR) |
-| 00:06 | **Loverliere4**: Chocolate Chip Bat Dragon (FR), Dalmatian (FR) | **cloud0ang3lz_alt**: Giant Panda (FR), Christmas Pudding Pup, Red Dutch Guinea Pig, Gemstone Egg, Moon Rabbit, Amami Rabbit |
-| 00:06 | **irlaugust13**: Dalmatian (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **tvgirl63**: Kangaroo (MFR), Crocodile (FR) |
-| 00:06 | **0MGZOZ0**: Caterpillar (MFR), Tortuga de la Isla (MFR), Love Bird (MFR), Kappakid (MFR), Sweetheart Rat (MFR), Sheeeeep (MFR) | **oursomeday**: Giraffe (FR) |
-| 00:06 | **mdz_1219**: Dalmatian (FR) | **teetehejej**: Goose (NFR) |
-| 00:06 | **MARIATISHKA**: Cow (FR) ×3, Strawberry Shortcake Bat Dragon (F), Mighty Haetyphoon Animated Sticker | **luxsdomain**: Parrot (FR) |
-| 00:06 | **Ebonyaqt**: Fairy Bat Dragon (FR), Jester Dragon (NFR), Ride-A-Pet Potion | **sleepy_s0ren**: Dango Penguins (MFR) |
-| 00:06 | **MygirlannacuteAlt**: Skele-Rex (MFR) | **Z0mb1e_R1ot**: Guardian Lion (MFR), Guardian Lion (NFR) |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
