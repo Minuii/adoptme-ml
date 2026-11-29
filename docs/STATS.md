@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 19:16 UTC by the scrape workflow._
+_Updated 2026-11-29 19:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 19:16 UTC by the scrape workflow._
 | amvgg | 19 | 47,298 | 2026-11-29T19:15 |
 | elve | 19 | 11,623 | 2026-11-29T19:16 |
 
-## AMVGG completed trades: 86,435 total
+## AMVGG completed trades: 86,462 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 5,309 |
+| 2026-11-29 | 5,336 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 19:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:15 | **Aownzis**: Admin Abuse Egg ×18 | **toybeau772**: Stitches (M) |
-| 19:15 | **blin4d**: Cow (FR), Turtle (FR) ×2 | **DylanTheWizards**: Meerkat (MFR), Pink Cat Ear Headphones |
-| 19:15 | **tink3rb3lld7**: Chocolate Chip Bat Dragon (NFR), Pet Handler Pro Certificate, Ride-A-Pet Potion | **3kEmo**: African Wild Dog (FR) |
-| 19:15 | **kriiiisa4891**: Robot ×6 | **robertmyxa2281**: Robot (N) |
-| 19:15 | **dr1foreman**: Candyfloss Chick (NFR), Turtle (FR), Strawberry Shortcake Bow, Purple Heart Glasses | **karamelka486**: Cryptid (FR) |
-| 19:15 | **PRODAZA_STARPETS**: Dragonfruit Fox (MFR), Flaming Fox (MFR), Zombie Wolf (MFR), Ranger Beaver (MFR), Peppermint Penguin (FR), Tiny Wings | **yan_heso030**: Groundhog (MR), German Shepherd (MFR), Ring-Tailed Lemur (NR), Hare (NFR), Great Pyrenees (MR), Frostbite Cub (MFR), Chihuahua (M) |
-| 19:15 | **GamerMarty06_yt**: Therapy Dog (MR) | **Baba_klava2015**: Ride-A-Pet Potion ×6 |
-| 19:15 | **ni1zuua**: Chihuahua (MFR), Shark Puppy (FR), Caelum Cervi | **shainikss**: Ram (MFR), Ride-A-Pet Potion |
-| 19:15 | **insano_6678**: Ride-A-Pet Potion | **ALTERNATIVEACCKAY**: Spring Bunny Feet |
-| 19:15 | **insano_6678**: Sloth (NR), Pomeranian (M) | **lovelygirlheha**: Spring Bunny Nose |
-| 19:15 | **kriiiisa4891**: Black Tiger ×5 | **LukaHu55**: Black Tiger (N) |
-| 19:15 | **h4_cd**: Ride-A-Pet Potion | **HorsegirlEms12**: Kid Goat (M) |
-| 19:15 | **loveis_is**: Goat (R) | **Polinaket0909**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 19:15 | **lokri_x**: Paint Sealer ×3, Mexican Wolf (N), California Condor (N), Jacobin Pigeon (N), Princess Mare (N), Ocelot ×2, Three Blind Mice, Retired Egg ×8 | **Robert_mila**: Ride-A-Pet Potion |
-| 19:15 | **toothlesstrainer11**: Cryptid (FR), Cupid Dragon (MFR), Alley Cat (MFR) | **2Freya222**: Cryptid (NFR) |
+| 19:26 | **ammadOwO2**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion ×2 | **polina_bombGirl**: Fairy Bat Dragon (FR) |
+| 19:26 | **luvmillss7**: Yeti (MFR), Pretty Pony (MFR), Karate Gorilla (MFR) | **RREN_XOXO**: Dragonfruit Fox (MFR) |
+| 19:26 | **MICROCELE6BRITY**: Frost Fury (FR) | **Evo4kl**: Ride-A-Pet Potion ×6 |
+| 19:26 | **Potato_potatoes100**: Bat Dragon (FR), Burger Bear (M) | **Rint0ru**: Hedgehog (MFR) |
+| 19:26 | **Iggyottoe**: Mermicorn (FR), Happy Duckling (MR), Hare, Copycat | **xtentacion148**: Mini Pig (FR) |
+| 19:26 | **pskijydy**: Werewolf (FR), Alley Cat (NR), Christmas Pudding Pup, Brown Bear, Panda (FR), Ram, Waffle Wyrm (M), Copycat, Albino Bat, Shetland Pony White, Irish Elk, Punk Pony, Dire Wolf (N), Samoyed (N), Black Dog (N) | **luxsdomain**: Strawberry Shortcake Bat Dragon (FR) |
+| 19:26 | **SaGEEVerlY1912**: Cupid Dragon (FR) | **Sarahi23685**: Copycat, Ride-A-Pet Potion ×2, Vanilla Penguin |
+| 19:26 | **Kozinak_k**: Unicorn Horn ×3, 2022 Birthday Party Horn, 2022 Birthday Confetti Cannon, Rain Cloud Hat, Pet Handler Pro Certificate | **Croquinou_Lover**: Evil Unicorn (FR) |
+| 19:26 | **villatoro_17**: Ride-A-Pet Potion ×2 | **AnTiHoma11**: Dango Penguins |
+| 19:26 | **smartcookiejuly**: Ride-A-Pet Potion ×5 | **nightmare26161**: Spring Bunny Hood |
+| 19:26 | **aiiqish**: Fairy Bat Dragon (FR), Mermicorn (R), Bready Necklace | **Stephanie58241**: Chocolate Chip Bat Dragon (R) |
+| 19:26 | **me_shawrma**: Shiba Inu ×4, Retired Egg ×4 | **urfavilaxx**: Shiba Inu (N) |
+| 19:26 | **a1dennxq**: Amami Rabbit (N) | **sophiemakaka123**: Gaelic Fae, Cake Friend ×2 |
+| 19:26 | **pepapepa333**: Tri-horned Treehopper (NFR) | **kylemkaa0**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×6, Unicorn |
+| 19:26 | **ratandada**: Goose (NFR), Mini Pig (FR), Peppermint Penguin (FR), Candicorn (NFR), Unicorn (M), Lion Cub (NFR) | **bernabe198**: Owl (FR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
