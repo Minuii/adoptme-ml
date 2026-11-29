@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 05:16 UTC by the scrape workflow._
+_Updated 2026-11-29 05:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 05:16 UTC by the scrape workflow._
 | amvgg | 19 | 31,643 | 2026-11-29T05:15 |
 | elve | 19 | 7,631 | 2026-11-29T05:15 |
 
-## AMVGG completed trades: 82,228 total
+## AMVGG completed trades: 82,262 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 1,102 |
+| 2026-11-29 | 1,136 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 05:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:15 | **pxrczl**: Chocolate Chip Bat Dragon (R), Dango Penguins | **tylerfavor**: Werewolf (NFR), Arctic Fox |
-| 05:15 | **FxnGxrly**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×4, Pet Handler Pro Certificate ×4 | **Fox2Fi**: Rain Cloud Hat |
-| 05:15 | **Dorae_mar**: Pet Handler Pro Certificate ×2 | **M0onVinez**: Ride-A-Pet Potion ×4 |
-| 05:15 | **2025adoptmepetsuwu**: Blue Betta Fish, Choco Penguin, Crimson Cape, Green Amazon, Hummingbird, Pain au Chat, Pink Betta Fish | **Wayda_Jaida**: Pet Handler Pro Certificate |
-| 05:15 | **hjhjfjfjfy**: Admin Abuse Egg ×8, Paint Sealer | **Rital_qwqm**: Gemstone Egg |
-| 05:15 | **BeenuttBudder**: Halloween Slime Mega Neon Paint, Stocked Santa Sleigh, Cat Backpack, Festive Scarf, Puppeteer Hand | **sweet_bawls**: Angus Bull (R) |
-| 05:15 | **Kyrae_onatirade**: Pain au Chat (M), Fly-A-Pet Potion, Jousting Horse (R), Cattuccino (N) | **unicornsparkles0926**: Dragonfruit Fox (N), Coyote (M) |
-| 05:15 | **orangejuiceissogoodd**: Shadow Dragon (MFR), Jekyll Hydra (MFR), Mini Pig (FR), Kangaroo (FR) | **pawthetiic**: Blazing Lion (MFR), Haetae (MFR) |
-| 05:15 | **berriesnappl3s**: Gemstone Egg, Latte Kitsune | **Alviann09**: Hooray |
-| 05:15 | **Lila_Chanbibi**: Giant Panda (FR), Crocodile (FR), Fly-A-Pet Potion ×2 | **amvggtradingalt9**: Cryptid (FR), Rainbow Maker |
-| 05:15 | **Meiilia5**: Kangaroo (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **cutesyknopa**: Candicorn (NFR) |
-| 05:11 | **CEMEH_HOCKOB**: Fly-A-Pet Potion, Ride-A-Pet Potion, Pain au Chat ×16 | **milkanaru2_13**: Toaster Hat |
-| 05:11 | **Emanuel_funao**: Siamese Cat (NR), Halloween White Ghost Dragon (R) | **bolzani001111**: Haetyphoon ×9 |
-| 05:11 | **ceyikaro**: Brown Springer Spaniel (MFR) | **ghoststealsouls**: Jester Dragon (NFR) |
-| 05:11 | **HappinessXVII**: Frost Phoenix (NFR) | **PhoenixEpic85**: Hooray ×8 |
+| 05:25 | **Wowwubzie**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×5 | **dutiewx**: Cow (FR) ×2 |
+| 05:25 | **lovinqmandi**: Owl (MFR) | **GrindAccount_N1**: Strawberry Shortcake Bat Dragon (MFR), Owl (FR), Crow (FR), Cryptid (FR), Dragonfruit Fox (MFR), Goose (MFR), Siamese Cat (M), Cow (FR) ×2, Velocirooster (R), Alpaca (FR), Sugar Glider |
+| 05:25 | **XxKaisamGamerxX**: Frost Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Oscar066355**: Owl (FR), Arctic Reindeer (FR) |
+| 05:25 | **lilmlp**: Candicorn | **cazzy123abc**: Tortoiseshell Guinea Pig |
+| 05:25 | **AutoTradeCommission**: Strawberry Shortcake Bat Dragon (R), Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR) ×5, Chocolate Chip Bat Dragon (R) ×2, Dalmatian (FR), Kangaroo (R), Turtle (FR) | **Yahx4xEvr**: Giraffe (NFR) |
+| 05:25 | **Henrygamer985**: Unicorn | **Yasaas13**: Respectful Mustache |
+| 05:25 | **anaataccia**: Hedgehog (FR) | **WenslyKAT**: Evil Unicorn (FR), Fly-A-Pet Potion, Rainbow Stroller |
+| 05:25 | **Realzholuiq13**: Ehecatl, Scarecrow Horse | **hpbellaa**: Water Opossum ×2, Jiggly Jerboa ×5 |
+| 05:25 | **aneliqxs**: Albino Monkey (FR) | **praifonb**: Ride-A-Pet Potion ×15 |
+| 05:25 | **Niki_tosik22855**: Peppermint Penguin, Fairy Bat Dragon (FR), Aurora Fox (R), Alley Cat (R), Fly-A-Pet Potion ×3, Ginger Cat (MR), Octopus (FR), Ride-A-Pet Potion ×6, Unicorn, Sloth (FR), Eggnog Dog | **ashlvyyi**: Dalmatian (FR) |
+| 05:25 | **xadore_brookex**: Clownfish (R), Ratatoskr (NR), Maneki-Neko, Blossom Snake (F), Muskrat (M), Winter Buck | **sweetlilk64**: Officer Gibbon (M) |
+| 05:25 | **PhoenixEpic85**: Chihuahua ×10 | **0UwUCuteGirlUwU0**: Ride-A-Pet Potion ×4 |
+| 05:25 | **Tanay_789**: Ride-A-Pet Potion ×4 | **PhoenixEpic85**: Chihuahua ×10 |
+| 05:25 | **PracticalChive5077**: Turtle (R), Fallow Deer (R), Ride-A-Pet Potion | **N0ugatt**: Fairy Bat Dragon (FR) |
+| 05:25 | **Maks_15520**: Diamond Hamster | **camgzz20**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
