@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 05:55 UTC by the scrape workflow._
+_Updated 2026-11-29 06:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 05:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 32,197 | 2026-11-29T05:45 |
-| elve | 19 | 7,793 | 2026-11-29T05:46 |
+| amvgg | 19 | 32,449 | 2026-11-29T06:00 |
+| elve | 19 | 7,870 | 2026-11-29T06:01 |
 
-## AMVGG completed trades: 82,380 total
+## AMVGG completed trades: 82,399 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 1,254 |
+| 2026-11-29 | 1,273 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 05:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:55 | **doro_kat**: Arctic Reindeer (FR), Ride-A-Pet Potion | **Lizzosugai**: Turtle (NFR), Turtle (FR) |
-| 05:55 | **ddkc671**: Pinkypillar (MR) | **Tone_ton2**: Pupcicle (R) |
-| 05:55 | **LightningCheetah2451**: Catte, Mr. Whiskerpips, Partridge | **sjkshwiei**: Ride-A-Pet Potion |
-| 05:55 | **bombasticbatti**: Flaming Fox (NFR), Moon Rabbit (MFR), Pain au Chat (MFR) | **nuggets0162**: Cow (FR) |
-| 05:55 | **bcataliiina**: Lunar White Tiger (N), Humbug (N), Magpie (N), Jumping Spider (N), Muskrat (N) | **Vexvzr**: Ride-A-Pet Potion |
-| 05:55 | **Animedefense152**: Crimson Heatwave Mega Neon Paint, Mochi Meow (N) | **z4ni_X**: Ride-A-Pet Potion |
-| 05:55 | **pmpjmg1**: Lion | **z4ni_X**: Ride-A-Pet Potion ×11 |
-| 05:55 | **0Amyvale0**: Lava Wolf (MR) | **user9461037**: Unicorn (MFR) ×2 |
-| 05:55 | **Microvains**: Ride-A-Pet Potion ×5, Golden Egg | **sjkshwiei**: Unicorn (NFR) |
-| 05:55 | **sjkshwiei**: Unicorn (N) | **Microvains**: Ride-A-Pet Potion ×4 |
-| 05:55 | **PhoenixEpic85**: Hooray ×3 | **Alwaysneverx1**: Ride-A-Pet Potion ×3 |
-| 05:55 | **zoan_00**: Ram, Catte ×3, Count Slothula ×2, Chihuahua ×2, Black Macaque, Pupcake, Yule Log Dog (R), Bready Necklace | **Babyofy5**: Sugar Axolotl (FR) |
-| 05:55 | **Aubrey_Prism851**: Hedgehog (FR), Werewolf, Sugar Glider (FR), Bush Elephant, Lamb (NR) | **ShadepyHyper2199043**: Munchkin Cat (MR), Munchkin Cat (M) |
-| 05:55 | **Babyofy5**: Albino Monkey (FR) | **EricCasper**: Kiwi Kiwi (R), Sushi Penguin (R), Wooly Rhino, Many Mackerel, Dire Stag (N), Ride-A-Pet Potion, Chef Hat |
-| 05:55 | **papavhylohkax**: Hedgehog (FR), Arctic Reindeer (FR), Hot Doggo (FR), Turtle (FR), Peppermint Penguin (R), Kangaroo (FR) | **kaylamicmi**: Frost Dragon (FR) |
+| 06:00 | **alecmyer1309**: Frog, Tanuki, Chipmunk, Magma Snail, Dog | **Wayda_Jaida**: Ride-A-Pet Potion |
+| 06:00 | **SaGEEVerlY1912**: Strawberry Penguin (FR), Fly-A-Pet Potion | **Edwinisme4th**: Shrew (R), Red Dutch Guinea Pig, Ice Cube (NR) |
+| 06:00 | **mymelodyhehex**: Urchin (N) | **BuriedDoll**: Crystal Egg ×6 |
+| 06:00 | **Kailaffie**: Turtle (FR), Cabbit (R), Crocodile (NFR), Goose (R), Fairy Bat Dragon (FR), Crocodile (R), Pet Handler Pro Certificate | **NeonGamerStar20**: Parrot (FR) |
+| 06:00 | **Gluminnn**: Ride-A-Pet Potion | **s7pph1re**: Hooray Pink Mega Neon Paint |
+| 06:00 | **ST4R_L1GHT1281**: Chicken (MFR) | **4cosha**: Unicorn Horn |
+| 06:00 | **4cosha**: Candicorn (MFR), Fly-A-Pet Potion | **pacho_229**: Turtle, Albino Monkey (NFR), Turtle (FR), Unicorn (MFR), Strawberry Tortle |
+| 06:00 | **mister_bunny33xd**: Unicorn, Count Slothula | **Kittycatlll49**: Fly-A-Pet Potion |
+| 06:00 | **gamingwithabby8787**: Southeast Asia Egg ×2 | **lilysbaco**: Crystal Egg ×18 |
+| 06:00 | **Aceharper63**: Purrowl ×18 | **qwertyy_xx01**: Fly-A-Pet Potion |
+| 06:00 | **HappinessXVII**: Pupcicle ×3 | **lilysbaco**: Hooray ×2 |
+| 06:00 | **Maks_15520**: Gecko Ducky (M), Mochi Meow, Huntsman Robin, Diamond Mahi Mahi, Black Rhino (N), Dragon, Ribbon Seal (N), Admin Abuse Box | **OwlJuicy**: Ride-A-Pet Potion |
+| 06:00 | **KlennXP**: Unicorn | **imfullofacidnowrun0**: Ride-A-Pet Potion |
+| 06:00 | **superawesome0528**: Cattuccino, Sea Angel, Retired Egg ×2 | **DemiDarling_frr**: Eaten Donut |
+| 06:00 | **evade95737**: Hippo (M), Ice Cream Hermit Crab, General Sheepdog | **Wayda_Jaida**: Munchkin Cat |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
