@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 05:31 UTC by the scrape workflow._
+_Updated 2026-11-29 05:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 05:31 UTC by the scrape workflow._
 | amvgg | 19 | 31,902 | 2026-11-29T05:30 |
 | elve | 19 | 7,712 | 2026-11-29T05:31 |
 
-## AMVGG completed trades: 82,272 total
+## AMVGG completed trades: 82,316 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 1,146 |
+| 2026-11-29 | 1,190 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 05:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:30 | **Mosamehbagarati3**: Frost Dragon (FR) | **Zoskiloc**: Silverback Gorilla (MFR) ×2, Silverback Gorilla ×7 |
-| 05:30 | **HEADKLPZ**: Giraffe (FR) | **Paisl3yPandaRock3t_Y**: Alpaca (MFR) |
-| 05:30 | **dimon221221332**: Ride-A-Pet Potion | **JeongwooOnlyMine**: Mochi Meow ×7 |
-| 05:30 | **Neoncownfr**: Munchkin Cat (R), Chocolate Chip Bat Dragon (R) | **queenmaya773**: Candyfloss Chick (NFR) |
-| 05:30 | **bolzani001111**: Dango Penguins ×5 | **CEMEH_HOCKOB**: Fly-A-Pet Potion ×6 |
-| 05:30 | **Yumi_Rose8**: Ride-A-Pet Potion ×2 | **cinnnaabun**: Pupcicle (N) |
-| 05:30 | **RainBOW_Vam47**: French Bulldog (NR), Hamster (MFR), Munchkin Cat (FR), Great Pyrenees (MFR) | **0MGITSADD1E**: Cow (FR) |
-| 05:30 | **teucup**: Hyena | **Cuite_girlgamer**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 05:30 | **brinIeybaddie**: Tortuga de la Isla (R) | **Xxxxashhhh**: Pet Handler Pro Certificate ×3 |
-| 05:30 | **rbn_lvrr**: Strawberry Shortcake Bat Dragon (NFR) | **Foodie_Caat**: Siamese Cat (MFR) |
-| 05:25 | **Wowwubzie**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×5 | **dutiewx**: Cow (FR) ×2 |
-| 05:25 | **lovinqmandi**: Owl (MFR) | **GrindAccount_N1**: Strawberry Shortcake Bat Dragon (MFR), Owl (FR), Crow (FR), Cryptid (FR), Dragonfruit Fox (MFR), Goose (MFR), Siamese Cat (M), Cow (FR) ×2, Velocirooster (R), Alpaca (FR), Sugar Glider |
-| 05:25 | **XxKaisamGamerxX**: Frost Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Oscar066355**: Owl (FR), Arctic Reindeer (FR) |
-| 05:25 | **lilmlp**: Candicorn | **cazzy123abc**: Tortoiseshell Guinea Pig |
-| 05:25 | **AutoTradeCommission**: Strawberry Shortcake Bat Dragon (R), Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR) ×5, Chocolate Chip Bat Dragon (R) ×2, Dalmatian (FR), Kangaroo (R), Turtle (FR) | **Yahx4xEvr**: Giraffe (NFR) |
+| 05:40 | **bebengpogi1362**: Dango Penguins (N) | **CEMEH_HOCKOB**: Dango Penguins ×4 |
+| 05:40 | **CristalZu5**: Cozy Mistletroll (M), Sea Angel (N) | **wanana_wan1**: Pet Handler Pro Certificate ×2 |
+| 05:40 | **ITSMECINNAADDMEBACKK**: Chihuahua | **0MGSARAY**: Red Panda Ducky ×18 |
+| 05:40 | **sorrowpage**: Badger (N), Pandaguin Glooptodog (M), Gecko Ducky (M), Moonpine (N), Rubber Ducky (M), Snorgle (N), Chanekeh (N), Shiba Inu (N), Ribbon Seal (N), Muskrat (N), Abyssinian Cat (N), Black Rhino (N), Clumpty (M), Ms. Muffet (M), Mouse (M), Diamond Dragon, Dragon | **Maks_15520**: Clover Cow (M) |
+| 05:40 | **OJC_Star45**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×17 |
+| 05:40 | **NeonGamerStar20**: Majestic Pony (NFR) | **MHE_HUEVO1**: Pet Handler Pro Certificate ×5 |
+| 05:40 | **TRH_JIAN**: Copycat | **Microvains**: Ride-A-Pet Potion ×4 |
+| 05:40 | **Officalyuichi**: Harp Seal (NFR) | **Microvains**: Ride-A-Pet Potion ×5 |
+| 05:40 | **Kaiisxe**: Castle Hermit Crab (M) | **Microvains**: Ride-A-Pet Potion ×7 |
+| 05:40 | **XiaoFaye1433**: Cow (FR) | **Krytouchel_1**: Yule Log Dog (MFR) |
+| 05:40 | **alejo111011p**: Turtle (NFR), Strawberry Tortle, Candicorn (R), Dalmatian (FR), Gumball Caterpillar (M), Peacock (FR), Peacock, Waffle Wyrm (M), Black Rhino (M) | **ucifjdj**: Parrot (FR) |
+| 05:40 | **queenmaya773**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **00Marina007**: Golden Ladybug (NR), Ladybug (MF) |
+| 05:36 | **FORBIDDEN_APOCALYPSE**: Rainbow Dragon (MFR), Skelicorn (MFR), Gemstone Egg ×2 | **Enzolino_Fusarini3**: Dancing Dragon (MFR) |
+| 05:36 | **Xxxxashhhh**: Fly-A-Pet Potion ×3 | **Pokerheart5621**: Christmas Pudding Pup |
+| 05:36 | **bombasticbatti**: Pupcicle (M), Rock Pigeon (MFR), Frost Fury (FR), Bubblegeist (M) | **wskdaks**: Turtle (FR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
