@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 11:31 UTC by the scrape workflow._
+_Updated 2026-11-29 11:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 11:31 UTC by the scrape workflow._
 | amvgg | 19 | 38,486 | 2026-11-29T11:30 |
 | elve | 19 | 9,264 | 2026-11-29T11:31 |
 
-## AMVGG completed trades: 83,748 total
+## AMVGG completed trades: 83,784 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 2,622 |
+| 2026-11-29 | 2,658 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 11:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:30 | **piggyfandev123**: Frost Fury (FR), Jester Dragon (R), Glacier Kitsune (R) | **jauzyp**: Border Collie |
-| 11:30 | **C0PHYAK**: Kangaroo (FR) ×7, Peppermint Penguin (FR), Turtle (FR), Peppermint Penguin (R), Fly-A-Pet Potion ×4, Kangaroo (R) ×2 | **bad_boss1235**: Frost Dragon (FR) |
-| 11:30 | **add1wxDDD**: Elephant (FR), Ride-A-Pet Potion | **Ldshadowleopard2**: Kangaroo (FR) |
-| 11:30 | **daandy44566**: Rainbow Maker, Rain Cloud Hat | **omniprese_nt**: Arctic Fox (MFR) |
-| 11:30 | **mateofelisunu**: Strawberry Shortcake Bat Dragon (R), Bald Eagle (NR) | **shuuusnege**: Dalmatian (FR) |
-| 11:30 | **panther_6552**: Glyptodon Ducky (M), Pink Betta Fish, Waffle Wyrm, Water Moon Bear, Starfish | **hahatyn2024**: Ride-A-Pet Potion |
-| 11:30 | **TheAddictedSpider**: Retired Egg ×18 | **olive54102**: Happy Duckling |
-| 11:30 | **valpinascamerasman**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×3 | **CEMEH_HOCKOB**: Kangaroo (FR) |
-| 11:30 | **RobloxDevolober**: Snowy Mammoth | **mascaradollette**: Endangered Egg ×18 |
-| 11:30 | **2Edensh**: Super Jetpack | **Elizowetakostenko**: Unicorn Horn, Ride-A-Pet Potion |
-| 11:30 | **RobloxDevolober**: Icy Porcupine | **mascaradollette**: Endangered Egg ×18 |
-| 11:30 | **Emma_pop57**: Fly-A-Pet Potion | **aksof11**: Cowboy Saddle, Ride-A-Pet Potion |
-| 11:30 | **FunDayDwH**: Mr. Whiskerpips (N), Mrs. Whiskerpips (N), Orca | **dnei30fast**: Fly-A-Pet Potion |
-| 11:30 | **IngoAlchemyPro**: Crystal Egg ×18 | **HaiiTchteru**: Ride-A-Pet Potion |
-| 11:30 | **wuxxal**: Frost Dragon (FR) ×11, Fairy Bat Dragon (FR) | **faizanbhai1**: Bat Dragon (NFR), Shadow Dragon (NFR) |
+| 11:36 | **kitti123mn**: Ride-A-Pet Potion ×2 | **thesef4ngs**: Fly-A-Pet Potion |
+| 11:36 | **Yumi_Rose8**: Pet Handler Pro Certificate | **APBYZNK44348**: Swan (R) |
+| 11:36 | **me_logyemad**: Cow (FR), Dog | **BaceluHa_iHelp**: Turtle (FR), Jester Dragon (FR), Ride-A-Pet Potion ×2, Super Age-Up Potion ×2, Zombie Wolf, Yeti |
+| 11:36 | **KXNlol**: Dalmatian (FR), Christmas Pudding Pup (R) | **BLACKCAT202015**: Cryptid (R) |
+| 11:36 | **pineeeeesssss**: Ride-A-Pet Potion, Fly-A-Pet Potion | **wovyin**: Bready Necklace, Butter Knife, Cotton Candy Hat |
+| 11:36 | **Pulseq3Void63Echo174**: Catte ×6 | **phonky_phonkacc2**: Haetyphoon |
+| 11:36 | **3mis_alttt**: Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR), Mini Pig (FR), Ride-A-Pet Potion | **poma5660**: Parrot (FR) |
+| 11:36 | **ki_ra201345**: Magma Moose (NFR), Royal Fairytale Egg, Aztec Egg, Endangered Egg, Garden Egg, Fairytale Egg ×7 | **Hello_Kitty2o22**: Ride-A-Pet Potion ×2 |
+| 11:36 | **iheartwings00**: Goat (NR), Fly-A-Pet Potion, Ride-A-Pet Potion, Jeff's Nametag | **SanAndres404**: Cabbit (F) |
+| 11:36 | **gabolskie**: Cryptid (FR) | **trustliars**: Cryptid |
+| 11:36 | **Vitamirka**: Kiwi Kiwi ×6 | **Fishechkaaaaa**: Ride-A-Pet Potion ×3 |
+| 11:36 | **crits_5566**: Amethyst Skies Mega Neon Paint | **ciaoodioroblox**: Ride-A-Pet Potion |
+| 11:36 | **angvmosddww**: Dalmatian (FR) | **Robloxian19039878**: Groundhog (MFR) |
+| 11:36 | **vrslztx0**: Dango Penguins, Leopard Cat | **Angelinaisthatyou6**: Alley Cat |
+| 11:36 | **gggpppgggppp1**: Pet Handler Pro Certificate | **IngoAlchemyPro**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
