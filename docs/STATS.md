@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 17:46 UTC by the scrape workflow._
+_Updated 2026-11-29 17:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 17:46 UTC by the scrape workflow._
 | amvgg | 19 | 45,590 | 2026-11-29T17:45 |
 | elve | 19 | 11,185 | 2026-11-29T17:46 |
 
-## AMVGG completed trades: 85,922 total
+## AMVGG completed trades: 85,995 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 4,796 |
+| 2026-11-29 | 4,869 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 17:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:45 | **adoptmefan9928**: White Choccybunny ×5 | **Visezkx**: Birthday Butterfly 2024 |
-| 17:45 | **mommy_vka123**: Ride-A-Pet Potion ×9, Pain au Chat | **banani_Offishal**: Munchkin Cat (R) |
-| 17:45 | **rar1ko**: Turtle (MFR), Werewolf (FR), Fly-A-Pet Potion | **Stilver**: Haetae (FR) |
-| 17:45 | **Cwqxlly**: Chocolate Labrador ×18 | **vvsxlxx**: Ride-A-Pet Potion |
-| 17:45 | **0nly_D3ftt**: Strawberry Shortcake Bat Dragon (FR), Arctic Fox (FR) | **PurpleAngle4567**: Arctic Reindeer (FR) |
-| 17:45 | **Qu33nDQCrimsonO19932**: Hooray ×5 | **Lianana53**: Ride-A-Pet Potion ×4 |
-| 17:45 | **obvitiana**: Polar Bear (R) | **PATY_BLOY**: Moose Calf (FR) |
-| 17:45 | **MaxiMi_s**: 2026 Birthday Butterfly (M), Alicorn (N), Mummy Spider (M) | **Blekbere111**: Fly-A-Pet Potion |
-| 17:45 | **CHS119**: Ride-A-Pet Potion ×2 | **JeBoyJaden_7**: Alley Cat |
-| 17:45 | **HeartsForEli_1406**: Cow Calf (M) | **littlefelonies**: Spring Bunny Hood, Llamalush Purse Pet, Shark Swimcap, Pink Butterfly Wings, Gold Circle Glasses, Bear Hood, Burger Bun Hat, Bunny Ear Tiara |
-| 17:45 | **XiaoFaye1433**: Shadow Dragon (FR) | **ZzzTrades7**: Cryptid (NFR), Monkey King (FR), Unicorn Horn, Rain Cloud Hat, Crocodile, Undead Jousting Horse (NFR), African Wild Dog (R) |
-| 17:45 | **themilkeywayz**: Polar Bear (NFR), German Shepherd (N), Aussie Egg, Pet Handler Pro Certificate ×3 | **adoptrade12**: Honey Badger (N) |
-| 17:45 | **pKyNFgrdngx**: Honey Badger (N), Naga Dragon (M), Sunglider (MFR), Samoyed (MFR), Gumball Caterpillar (MR), Fool Egg | **adoptrade12**: Turtle (NFR) |
-| 17:45 | **marialovespupies**: Sushi Penguin | **Papitascongaseosa_xD**: Admin Abuse Box ×18 |
-| 17:45 | **IMAO_Kiy23ALT**: Fly-A-Pet Potion ×3, Goat (NFR) | **BlockJvBuilderKvRock**: Jester Dragon (N), Kangaroo |
+| 17:55 | **GalaxyCat_X5**: Meerkat, Brown Bear (R), Alley Cat (R) | **rosekitten321**: Tiny Wings |
+| 17:55 | **DavlatkisK**: Elephant (MFR), Cupid Dragon (FR), Brown Bear (FR), Dango Penguins (R), Ice Cream Cone Hat | **Cinzsins**: Balloon Unicorn (FR) |
+| 17:55 | **featherlyrin**: Giraffe (FR), Mini Pig (R), Cabbit, Cattuccino (M) | **looperhole2**: Chocolate Chip Bat Dragon (MFR) |
+| 17:55 | **pinkytedslovie**: Unicorn (NFR), Unicorn (N) ×2, Blossom Snake (MFR), Sunflower Friend (MR), Violet Friend (M) | **NAT4L1Ex**: White Sand Dollar (MFR) |
+| 17:55 | **ViscaBarca_44**: Hot Doggo (FR), Cow (FR) ×3 | **trialbunny**: Owlbear (MFR), Siamese Cat (NFR), Ride-A-Pet Potion ×5 |
+| 17:55 | **Realemmarbx83**: Arctic Dusk Dragon (FR), Ride-A-Pet Potion | **ZockerCelina_20**: Owlbear (FR) |
+| 17:55 | **heavilydream**: Crystal Egg ×10 | **themaddieplayz14**: Gemstone Egg |
+| 17:55 | **Mrslimpbackop4**: Pet Handler Pro Certificate | **slaught3rxz**: Ride-A-Pet Potion ×2 |
+| 17:55 | **YANA_568646**: Snowball Pet, Electric Hornet, Thunderfisher | **Obvst4r12**: Peach Owl |
+| 17:55 | **serafima271120**: Candicorn (R), Flower Power Duckling (MFR), Sweetheart Rat (MFR), S'mores Raccoon | **Paipapaprapaa**: Goose (R) |
+| 17:55 | **carlovalencia08**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×2, Albino Gorilla (FR) | **altego002**: Flamingo (FR) |
+| 17:55 | **Katarinamartino**: Ride-A-Pet Potion | **usernameNahIAmGood**: Gemstone Egg ×2 |
+| 17:55 | **SadiSadie3**: Fly-A-Pet Potion ×7 | **LunaLuve_Good**: Border Collie (R) |
+| 17:55 | **vgssXoxo3**: Ice Wolf (NFR), Cryptid (R), Cherry-On-Top | **0Rxven_Dexd0**: Jellyfish (MFR) |
+| 17:55 | **hugsformy_sisfinjaa**: Cabbit (R) | **mario1209z1**: 2022 Birthday Party Hat, Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
