@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 18:31 UTC by the scrape workflow._
+_Updated 2026-11-29 18:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 18:31 UTC by the scrape workflow._
 | amvgg | 19 | 46,461 | 2026-11-29T18:30 |
 | elve | 19 | 11,397 | 2026-11-29T18:31 |
 
-## AMVGG completed trades: 86,170 total
+## AMVGG completed trades: 86,241 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 5,044 |
+| 2026-11-29 | 5,115 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 18:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:25 | **nona200986**: Ride-A-Pet Potion ×5 | **Zjdzgfwa**: Haetyphoon |
-| 18:25 | **Amaya10809**: Turtle (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Horse_LoveKsk**: Fairy Bat Dragon |
-| 18:25 | **QueenFrostChill2005**: Frost Unicorn (MFR), Spring Bunny Hood | **Joycline2013**: Ice Cream Hermit Crab (MFR), Sushi Penguin (MFR), Vanilla Penguin (MFR), Black Springer Spaniel (MFR), Gaelic Fae (MFR), Orange Butterfly (MFR), Chocolate Dutch Guinea Pig (MFR), Red Sand Dollar (MFR), Yeti (MFR), Leopard Shark (MFR) |
-| 18:25 | **iklerka7228**: Clementine Owl, Count Slothula ×3, Fire Foal ×4, Lunar Ox ×6 | **Angela019291**: Fly-A-Pet Potion |
-| 18:25 | **zoes_altaccount12**: Jester Dragon (FR), Ride-A-Pet Potion | **MariaGaimer123**: Unicorn (NFR) |
-| 18:25 | **cutesyystar**: Chocolate Chip Bat Dragon (FR) | **Boypizza132**: Majestic Pony (MFR) |
-| 18:25 | **2016pgh**: Crystal Egg ×3 | **kvadrobert0p**: Skunk |
-| 18:25 | **is_Hector**: Balloon Unicorn, Glormy Hound | **irlaugust13**: Evil Unicorn (FR), Goose (R), Kangaroo (R), Rain Cloud Hat |
-| 18:25 | **gzagatto**: Orchid Butterfly (FR) | **saturnaligator**: Strawberry Shortcake Bat Dragon (FR), Turtle (FR), Ride-A-Pet Potion ×3, Fly-A-Pet Potion |
-| 18:25 | **Zuziaeloelo320**: Peppermint Penguin (R), Turtle (FR), Munchkin Cat (N), Golden Penguin (NFR) | **robloxer_3614**: Hedgehog (FR) |
-| 18:25 | **WGHIEJ80**: Grim Dragon (FR), Pink Dog (M), Blue Cat (M) | **1234flora3**: Turtle (FR) |
-| 18:25 | **aoqweza**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion, Kiwi Kiwi | **Chadreedpalmares07**: Strawberry Shortcake Bat Dragon (FR) |
-| 18:25 | **12qwertyuiopppp12**: Ring-Tailed Lemur (FR) | **bloomysweetea**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 18:25 | **Miloxin4521**: Ride-A-Pet Potion | **hoyuwy21**: Crystal Egg ×18 |
-| 18:25 | **Haiealysososo**: Rainbow Maker, Unicorn Horn | **idctbf11**: Cabbit (NFR) |
+| 18:41 | **2tayy**: Mr. Whiskerpips (N) | **xolvrxo**: Ride-A-Pet Potion ×2 |
+| 18:41 | **AdorableStarGirl64**: Hummingbird (N) | **im_faith2200**: Hooray Pink Mega Neon Paint |
+| 18:41 | **Nastik_My520**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×8 | **Rtifjgkdclka**: Candicorn |
+| 18:41 | **ALTAMERANO10**: Turtle (FR) | **XxLowkey_KenixX**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×6 |
+| 18:41 | **hellokid8203**: 2022 Birthday Cake | **Mewichichu**: Unicorn Horn, Spring Bunny Feet, Ride-A-Pet Potion |
+| 18:41 | **blahblud**: Danger Egg ×3 | **JustMeYito**: Unicorn |
+| 18:41 | **puchainela77**: Eggnog Dog (NR) | **Danila121219**: Fly-A-Pet Potion |
+| 18:41 | **kymm_23**: Candicorn (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **plenik233**: Turtle (FR) |
+| 18:41 | **JuniorGok**: Strawberry Shortcake Bat Dragon (NFR), Hamster (FR) | **robloxqueen_melina**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Corn Doggo (NR), Cupid Dragon (R) |
+| 18:41 | **eimrk55**: Christmas Pudding Pup, Billy Goat | **BLACK_LK11**: Goat |
+| 18:41 | **Dora_MS1**: Dalmatian (FR) | **L1ZYYxc**: Cabbit (NFR) |
+| 18:41 | **Axel_2892719**: Hooray (N) | **bodnarec**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 18:41 | **s6ythed**: Cattuccino ×18 | **pinkytedslovie**: Ride-A-Pet Potion |
+| 18:41 | **evelishka93**: Siamese Cat (FR), Candyfloss Chick (FR), Christmas Pudding Pup (R), Biodome Home, Fly-A-Pet Potion, Ride-A-Pet Potion, Ant (MFR), Jiggly Jerboa (M), Ocelot (N), Chihuahua, Abyssinian Cat (N), Pain au Chat, Pink Butterfly Wings, Purple & Green Beads, Yellow Designer Backpack | **Vitek_228666**: Strawberry Shortcake Bat Dragon (FR) |
+| 18:41 | **Iovefromeva**: Munchkin Cat (NR) | **kumasfavv**: Mule (MFR), Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
