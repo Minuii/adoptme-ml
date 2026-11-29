@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 11:11 UTC by the scrape workflow._
+_Updated 2026-11-29 11:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 11:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 37,949 | 2026-11-29T11:00 |
-| elve | 19 | 9,154 | 2026-11-29T11:01 |
+| amvgg | 19 | 38,208 | 2026-11-29T11:15 |
+| elve | 19 | 9,178 | 2026-11-29T11:15 |
 
-## AMVGG completed trades: 83,639 total
+## AMVGG completed trades: 83,674 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 2,513 |
+| 2026-11-29 | 2,548 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 11:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:11 | **Cristal2792**: Chihuahua ×3 | **21blueberry12**: Ride-A-Pet Potion |
-| 11:11 | **Andres_agent**: Ride-A-Pet Potion ×2 | **Korea_20146**: Admin Vision Wings |
-| 11:11 | **SCPchubz17**: Frost Unicorn (FR) | **moviqzx**: Ring-Tailed Lemur (NFR) |
-| 11:11 | **Andres_agent**: Ride-A-Pet Potion ×2 | **qw0rlixl**: Admin Vision Cap |
-| 11:11 | **MuhaTrade**: Pupcicle, Purrowl ×2, Huntsman Robin, Ginger Cat ×2, Robot, Abyssinian Cat, Admin Abuse Egg, Grinmoire | **OwlJuicy**: Ride-A-Pet Potion |
-| 11:11 | **MRBUST_MR**: Pupcicle ×2 | **RealVeronnisaa**: Ride-A-Pet Potion |
-| 11:11 | **Raye12586**: Turtle (NFR), Turtle (FR), Ride-A-Pet Potion | **Booriq**: Arctic Reindeer (FR) |
-| 11:11 | **mimimusasusu**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion, Pet Handler Pro Certificate ×5 | **XxPrincessochkAxX**: Turtle (FR) |
-| 11:11 | **Xxkitkat06**: Owl (NFR), Owl (FR), Goat (MFR), Dragonfruit Fox (MFR) | **Jdkskflekx**: Bat Dragon (FR) |
-| 11:11 | **ALV4RYTO**: Paint Sealer ×13 | **supitchayacatmante**: Ride-A-Pet Potion |
-| 11:11 | **Lda280**: Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (R), Fly-A-Pet Potion | **werlianess**: Hedgehog (FR) ×3 |
-| 11:11 | **soullike_0**: Strawberry Tortle, Ride-A-Pet Potion ×3, Pet Handler Pro Certificate | **H0LLYSHAUL**: Fairy Bat Dragon (FR) |
-| 11:11 | **madislimeg**: Lion Cub (MFR) | **NathanPlayz83**: Honey Badger (MR), Kangaroo (FR) |
-| 11:11 | **Yasaas13**: Rainbow Maker, Fly-A-Pet Potion | **yyingryy**: Unicorn Horn ×2, 2022 Birthday Party Hat |
-| 11:11 | **ariana_grande535**: Dalmatian (F), Haetyphoon, Fly-A-Pet Potion ×5, Ride-A-Pet Potion, Dodo, Sushi Penguin, Burger Bear, Ribcage Carriage | **Zoneqn**: Hedgehog (FR) |
+| 11:15 | **xXGamerCatXD**: Hooray | **itz_Dizz01**: Ride-A-Pet Potion |
+| 11:15 | **gioplayz_rbx7**: Ice Cream Hermit Crab (NFR), Caterpillar (R) | **jassa0013**: Kangaroo (FR) |
+| 11:15 | **bears_loveme**: Ride-A-Pet Potion ×2 | **Bika_1234886**: Paint Sealer ×18 |
+| 11:15 | **Blarg_Potatoes**: Frost Dragon, Parrot (N) | **Vee_thevisa**: Shadow Dragon |
+| 11:15 | **Princessunicornplzz**: Fly-A-Pet Potion ×18 | **ihaveacrushk02**: Goose (FR) |
+| 11:15 | **MissCupcakeAlexYt**: Moose Calf (N) | **C_Darragh123**: Moose Calf ×2, Moose Calf (FR), Moose Calf (R) |
+| 11:15 | **bad_boss1235**: Hedgehog (FR), Goose (FR), Cow, Vanilla Penguin (MFR), Siamese Cat (FR), Flamingo (FR), Candicorn ×2 | **AvaCometfish961**: Frost Dragon (FR) |
+| 11:15 | **Ponosssik2282**: Hedgehog | **werlianess**: Evil Unicorn (FR) |
+| 11:15 | **carolsofia66**: Goose (R), Cabbit (R), Rainbow Maker, Unicorn Horn, 2022 Birthday Party Horn, Copycat (FR), Spring Bunny Feet, Pet Handler Pro Certificate | **Killkillmaster2345**: Balloon Unicorn (FR) |
+| 11:15 | **pasha_zara**: Chocolate Chip Bat Dragon (NFR) | **Shehatesme420**: Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR) |
+| 11:15 | **HelloPiggiiiZi**: Axolotl (FR) | **Yumi_Rose8**: Fly-A-Pet Potion |
+| 11:15 | **KimikoYuka**: Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Hooray (M) | **Kathlyne450000**: Arctic Reindeer (NFR) |
+| 11:15 | **Arsha_13**: Paint Sealer ×5, Blue Boohoo Mega Neon Paint, Frosty Glow Mega Neon Paint | **supitchayacatmante**: Ride-A-Pet Potion ×2 |
+| 11:15 | **eniaska_4**: Kitsune (R), Retired Egg, Great Pyrenees | **mintyacc1**: Hooray |
+| 11:15 | **aianame_rey**: Cow (FR) | **0_2vspx**: Turtle (FR), Ride-A-Pet Potion ×8, Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
