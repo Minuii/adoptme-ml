@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 05:46 UTC by the scrape workflow._
+_Updated 2026-11-29 05:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 05:46 UTC by the scrape workflow._
 | amvgg | 19 | 32,197 | 2026-11-29T05:45 |
 | elve | 19 | 7,793 | 2026-11-29T05:46 |
 
-## AMVGG completed trades: 82,316 total
+## AMVGG completed trades: 82,380 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 1,190 |
+| 2026-11-29 | 1,254 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 05:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:40 | **bebengpogi1362**: Dango Penguins (N) | **CEMEH_HOCKOB**: Dango Penguins ×4 |
-| 05:40 | **CristalZu5**: Cozy Mistletroll (M), Sea Angel (N) | **wanana_wan1**: Pet Handler Pro Certificate ×2 |
-| 05:40 | **ITSMECINNAADDMEBACKK**: Chihuahua | **0MGSARAY**: Red Panda Ducky ×18 |
-| 05:40 | **sorrowpage**: Badger (N), Pandaguin Glooptodog (M), Gecko Ducky (M), Moonpine (N), Rubber Ducky (M), Snorgle (N), Chanekeh (N), Shiba Inu (N), Ribbon Seal (N), Muskrat (N), Abyssinian Cat (N), Black Rhino (N), Clumpty (M), Ms. Muffet (M), Mouse (M), Diamond Dragon, Dragon | **Maks_15520**: Clover Cow (M) |
-| 05:40 | **OJC_Star45**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×17 |
-| 05:40 | **NeonGamerStar20**: Majestic Pony (NFR) | **MHE_HUEVO1**: Pet Handler Pro Certificate ×5 |
-| 05:40 | **TRH_JIAN**: Copycat | **Microvains**: Ride-A-Pet Potion ×4 |
-| 05:40 | **Officalyuichi**: Harp Seal (NFR) | **Microvains**: Ride-A-Pet Potion ×5 |
-| 05:40 | **Kaiisxe**: Castle Hermit Crab (M) | **Microvains**: Ride-A-Pet Potion ×7 |
-| 05:40 | **XiaoFaye1433**: Cow (FR) | **Krytouchel_1**: Yule Log Dog (MFR) |
-| 05:40 | **alejo111011p**: Turtle (NFR), Strawberry Tortle, Candicorn (R), Dalmatian (FR), Gumball Caterpillar (M), Peacock (FR), Peacock, Waffle Wyrm (M), Black Rhino (M) | **ucifjdj**: Parrot (FR) |
-| 05:40 | **queenmaya773**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **00Marina007**: Golden Ladybug (NR), Ladybug (MF) |
-| 05:36 | **FORBIDDEN_APOCALYPSE**: Rainbow Dragon (MFR), Skelicorn (MFR), Gemstone Egg ×2 | **Enzolino_Fusarini3**: Dancing Dragon (MFR) |
-| 05:36 | **Xxxxashhhh**: Fly-A-Pet Potion ×3 | **Pokerheart5621**: Christmas Pudding Pup |
-| 05:36 | **bombasticbatti**: Pupcicle (M), Rock Pigeon (MFR), Frost Fury (FR), Bubblegeist (M) | **wskdaks**: Turtle (FR) |
+| 05:55 | **doro_kat**: Arctic Reindeer (FR), Ride-A-Pet Potion | **Lizzosugai**: Turtle (NFR), Turtle (FR) |
+| 05:55 | **ddkc671**: Pinkypillar (MR) | **Tone_ton2**: Pupcicle (R) |
+| 05:55 | **LightningCheetah2451**: Catte, Mr. Whiskerpips, Partridge | **sjkshwiei**: Ride-A-Pet Potion |
+| 05:55 | **bombasticbatti**: Flaming Fox (NFR), Moon Rabbit (MFR), Pain au Chat (MFR) | **nuggets0162**: Cow (FR) |
+| 05:55 | **bcataliiina**: Lunar White Tiger (N), Humbug (N), Magpie (N), Jumping Spider (N), Muskrat (N) | **Vexvzr**: Ride-A-Pet Potion |
+| 05:55 | **Animedefense152**: Crimson Heatwave Mega Neon Paint, Mochi Meow (N) | **z4ni_X**: Ride-A-Pet Potion |
+| 05:55 | **pmpjmg1**: Lion | **z4ni_X**: Ride-A-Pet Potion ×11 |
+| 05:55 | **0Amyvale0**: Lava Wolf (MR) | **user9461037**: Unicorn (MFR) ×2 |
+| 05:55 | **Microvains**: Ride-A-Pet Potion ×5, Golden Egg | **sjkshwiei**: Unicorn (NFR) |
+| 05:55 | **sjkshwiei**: Unicorn (N) | **Microvains**: Ride-A-Pet Potion ×4 |
+| 05:55 | **PhoenixEpic85**: Hooray ×3 | **Alwaysneverx1**: Ride-A-Pet Potion ×3 |
+| 05:55 | **zoan_00**: Ram, Catte ×3, Count Slothula ×2, Chihuahua ×2, Black Macaque, Pupcake, Yule Log Dog (R), Bready Necklace | **Babyofy5**: Sugar Axolotl (FR) |
+| 05:55 | **Aubrey_Prism851**: Hedgehog (FR), Werewolf, Sugar Glider (FR), Bush Elephant, Lamb (NR) | **ShadepyHyper2199043**: Munchkin Cat (MR), Munchkin Cat (M) |
+| 05:55 | **Babyofy5**: Albino Monkey (FR) | **EricCasper**: Kiwi Kiwi (R), Sushi Penguin (R), Wooly Rhino, Many Mackerel, Dire Stag (N), Ride-A-Pet Potion, Chef Hat |
+| 05:55 | **papavhylohkax**: Hedgehog (FR), Arctic Reindeer (FR), Hot Doggo (FR), Turtle (FR), Peppermint Penguin (R), Kangaroo (FR) | **kaylamicmi**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
