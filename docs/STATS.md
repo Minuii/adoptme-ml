@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 00:31 UTC by the scrape workflow._
+_Updated 2026-11-29 00:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 00:31 UTC by the scrape workflow._
 | amvgg | 19 | 26,392 | 2026-11-29T00:30 |
 | elve | 19 | 6,483 | 2026-11-29T00:31 |
 
-## AMVGG completed trades: 81,227 total
+## AMVGG completed trades: 81,295 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 101 |
+| 2026-11-29 | 169 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 00:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:30 | **samesame1279**: Arctic Reindeer (FR) ×2, Chocolate Chip Bat Dragon (FR) | **carlosvinicius231**: Owl (FR) |
-| 00:30 | **Anesxz209**: Chihuahua (MFR), Malaysian Tapir (MFR), Pet Handler Pro Certificate, Rabbit (MF) | **NOBIIIEEE11**: Candyfloss Chick (FR) |
-| 00:25 | **DellaxKenneth**: Silly Duck (MFR), Candicorn (NFR), Lava Dragon (NFR), Dango Penguins (MFR), Halloween White Ghost Dragon (NFR), Dolphin (N) | **xx_sunny2003**: Strawberry Shortcake Bat Dragon (NFR) |
-| 00:25 | **BOEHKOMAT_6451**: Arctic Reindeer (FR), Goose (FR), Pet Handler Pro Certificate, Great Pyrenees | **kourabies31415**: Hedgehog (FR) |
-| 00:25 | **Lupe98228**: Happy Duckling (MFR) | **TheGamerNoob555Xd**: Chihuahua (MFR) |
-| 00:25 | **matveyprocota2212**: Blue Butterfly | **littlefelonies**: Ruddy Duck |
-| 00:25 | **24tyra**: Munchkin Cat (N) | **ImperfectSPOOKYEPIC**: German Shepherd (MFR), Chihuahua (M) |
-| 00:25 | **alohaxstephhh**: Bush Elephant (MFR), Strawberry Shortcake Bow, Chocolate Dutch Guinea Pig | **xxrannaxx2019**: Dalmatian (NFR), Copycat (NFR) |
-| 00:25 | **strwbairys**: Shark (FR), Christmas Pudding Pup (R), Elephant (R), Dirty Ducky (N) | **eulien_37**: Strawberry Tortle (FR) |
-| 00:25 | **CME123TAHKA**: Hooray | **absent_228**: Ride-A-Pet Potion |
-| 00:25 | **gensuhaxx**: Copycat (NFR), Copycat | **Jjang_987**: Turtle (FR) |
-| 00:25 | **Grim_ReaperCasper**: Prism Snake | **littlefelonies**: Snow Cloud Wings |
-| 00:25 | **OBSESSI0NSESS1ON**: Santa Hat, Cow (FR) | **Danielstarling16**: Giraffe Hat, Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 00:25 | **XDonaltroniskersonX**: Easter Bunny (MR) | **forgetourpasst_0**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 00:25 | **traashaq**: Oryx (NR) | **zzhziaa**: Ride-A-Pet Potion |
+| 00:40 | **SecretlyRage**: Fly-A-Pet Potion ×2 | **ReadyWest**: Cheetah |
+| 00:40 | **Tea_found**: 2022 Birthday Party Horn, Arctic Fox ×3 | **N0ugatt**: Cow (FR) |
+| 00:40 | **Desired_Nightmare**: Hooray Pink Mega Neon Paint | **seaottersalt239**: Campfire Stories Mega Neon Paint |
+| 00:40 | **Cristoferpro73739**: Jousting Horse (MFR), Halo, Angel Wings | **my_frogys**: Strawberry Penguin (MFR) |
+| 00:40 | **Jakeplays_2415**: Mini Pig (R), Munchkin Cat, Ride-A-Pet Potion | **Yj_504**: Siamese Cat (N) |
+| 00:40 | **Friedb3ansAndcheese**: Siamese Cat, Kangaroo (R), Albino Monkey (FR), Crocodile, Arctic Fox (FR), 2022 Birthday Confetti Cannon | **fwthaclout**: Dalmatian (FR) |
+| 00:40 | **Iasthrt**: Candicorn (R), Dragonfruit Fox (NFR), Chocolate Dutch Guinea Pig (NFR), Hamster (MFR) | **yeetimaheadout7**: Candicorn (NFR) |
+| 00:40 | **avakad_kilaka**: Three Blind Mice (N), Humbug (N), Frankenfeline (N), Fire Stallion (N), Emberlight (N), Hydra (N) | **mindflaree**: Ride-A-Pet Potion ×4 |
+| 00:40 | **starswirl_64**: Koi Carp ×4 | **RealVeronnisaa**: Ride-A-Pet Potion |
+| 00:40 | **starswirl_64**: Toy Poodle ×4 | **RealVeronnisaa**: Ride-A-Pet Potion |
+| 00:40 | **XxElmmzxX**: Copycat | **kingdontay123456**: Jester Dragon |
+| 00:40 | **Mnenormalno_0**: Hummingbird, Gumball Caterpillar, Chihuahua, Halloween Black Mummy Cat ×2 | **zzhziaa**: Ride-A-Pet Potion |
+| 00:40 | **dianka_roblox0**: Ride-A-Pet Potion ×5 | **1Biahsz_altx**: Fly-A-Pet Potion ×3 |
+| 00:40 | **XDonaltroniskersonX**: Munchkin Cat, Rainbow Stroller, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5, Black Moon Bear (N) | **the1nonlyst4rz**: Siamese Cat |
+| 00:36 | **DanielgamerXD125**: Turtle (FR), Glider, Fly-A-Pet Potion, RGB UFO | **Tomas1334_got**: Fairy Bat Dragon (FR) |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
