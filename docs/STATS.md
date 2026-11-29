@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 15:01 UTC by the scrape workflow._
+_Updated 2026-11-29 15:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 15:01 UTC by the scrape workflow._
 | amvgg | 19 | 42,433 | 2026-11-29T15:00 |
 | elve | 19 | 10,351 | 2026-11-29T15:01 |
 
-## AMVGG completed trades: 84,861 total
+## AMVGG completed trades: 84,932 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 3,735 |
+| 2026-11-29 | 3,806 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 15:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:00 | **mamawibi6772**: Ride-A-Pet Potion, Diamond Egg, Purrowl, Dragon | **BarbiePlaysRobloxHD**: Fly-A-Pet Potion |
-| 15:00 | **DidIJustMakeThisAcc**: Lion Cub (NR) | **H_isbehindya**: Lion Cub (N) |
-| 15:00 | **Imabeehehe300**: Cryptid (FR), Chocolate Chip Bat Dragon (FR), Groundhog (R), Sushi Penguin, Great Pyrenees, Mecha Meow, Pupcicle, Cheese Hat | **cutezxnat**: Matcha Cat (MFR), Chocolate Dutch Guinea Pig (MFR) |
-| 15:00 | **DuckyMuffinz**: Hooray Pink Mega Neon Paint | **zensyah**: Paint Sealer ×18 |
-| 15:00 | **lxceddream**: Chocolate Chip Bat Dragon (MFR), Strawberry Shortcake Bat Dragon (MFR), Tortoiseshell Guinea Pig (MFR), Siamese Cat (MFR), Candicorn (MFR), Copycat (MFR), Polar Bear (MFR), Cow (FR) | **Ethtown123**: Haetae (MFR) |
-| 15:00 | **anutik_awesome**: Kangaroo (R), Elephant (FR), Elephant, Frostbite Bear, Border Collie (FR), Shark Puppy, Scarebear (NR), Jeff's Nametag | **mudfts**: Cryptid (FR) |
-| 15:00 | **Flufjasi**: Gumball Caterpillar (N) | **Bika_1234886**: Paint Sealer ×2 |
-| 15:00 | **Flufjasi**: Ride-A-Pet Potion ×2 | **ii_AceKun**: Fly-A-Pet Potion |
-| 15:00 | **the1nonlyst4rz**: Chocolate Chip Bat Dragon (FR), Hooray (MFR), Munchkin Cat, Pet Handler Pro Certificate | **Laurinha_cake**: Dalmatian (FR) |
-| 15:00 | **AMELINKA_Y11**: Cow (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Shiram2344**: Hedgehog (FR) |
-| 15:00 | **CMETANKA_H24**: Strawberry Shortcake Ducky ×2 | **Pia_ditzon**: Ride-A-Pet Potion |
-| 15:00 | **jayden190614**: Kangaroo (FR), Fly-A-Pet Potion ×5 | **sjkshwiei**: Strawberry Tortle (FR) |
-| 15:00 | **1luvchloeee**: Dalmatian (FR) ×2, Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR) | **Karri_Official**: Frost Dragon (FR) |
-| 15:00 | **Alina_gfg890**: Kangaroo (R), Candicorn (R) | **melondebbieoliver**: Peppermint Penguin (FR) |
-| 15:00 | **lisa_80517**: Cherry Blossom Flower Sticker ×13, Cherry Blossom Tree Sticker ×2 | **xavspup**: Well, Actually Walrus Sticker |
+| 15:11 | **partechistes97**: Pain au Chat (N) | **st4raxs_09**: Ride-A-Pet Potion |
+| 15:11 | **SnowChannel_yt**: Happy Clam, Majestic Pony (N), Ballet Swan (R), Ride-A-Pet Potion | **riskyactss**: Bush Elephant (R) |
+| 15:11 | **plushioss**: Tortoiseshell Guinea Pig, 2022 Birthday Confetti Cannon, Pain au Chat ×2 | **M3LANl3_MARTIN3Z**: Fairy Bat Dragon (FR) |
+| 15:11 | **elitemangonator**: Rainbow Maker, Ice Cream Cone Hat, Siamese Cat (FR), Tio De Nadal (R) | **DamienTrade**: Hedgehog (FR) |
+| 15:11 | **2M1K0**: Koala (NFR) | **vanteluvstaee**: Crimson Heatwave Mega Neon Paint, Hooray Pink Mega Neon Paint |
+| 15:11 | **olddeathcore**: Werewolf (FR), Ride-A-Pet Potion, Pet Handler Pro Certificate | **11Anime_Love1**: Grim Dragon |
+| 15:11 | **Ugg2888**: Ride-A-Pet Potion, Copycat | **shio892**: Cherry Blossom Hang Glider |
+| 15:11 | **johnmenard78**: Fairy Bat Dragon (FR) ×2, Turtle (FR), Albino Monkey (R), Fly-A-Pet Potion ×3 | **Tomas1334_got**: Evil Unicorn (FR) |
+| 15:11 | **xdParad1se**: Diamond Hummingbird (NR), Ride-A-Pet Potion | **TrapitaAlexa**: Turtle (FR) |
+| 15:11 | **PhoenixEpic85**: Hooray ×9 | **serenavip_oficial**: Fly-A-Pet Potion ×4 |
+| 15:11 | **sjkshwiei**: Kangaroo (FR) | **forget268**: Arctic Fox (R), Christmas Pudding Pup (R), Rainbow Dragon (FR) |
+| 15:11 | **rani_0906**: Hare (R) | **wh0slvvnie**: Spring Bunny Hood |
+| 15:11 | **Mikannn332**: Candicorn (R) | **olddeathcore**: Bush Elephant (R) |
+| 15:11 | **Cdg91400**: Fly-A-Pet Potion | **purebelly**: Violet Butterfly (R) |
+| 15:11 | **bakudeku_shipwgf**: Mochi Meow ×2 | **idkajdhsjdj**: Bubblegeist |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
