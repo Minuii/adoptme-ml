@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 02:01 UTC by the scrape workflow._
+_Updated 2026-11-29 02:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 02:01 UTC by the scrape workflow._
 | amvgg | 19 | 28,056 | 2026-11-29T02:00 |
 | elve | 19 | 6,806 | 2026-11-29T02:01 |
 
-## AMVGG completed trades: 81,628 total
+## AMVGG completed trades: 81,666 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 502 |
+| 2026-11-29 | 540 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 02:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:00 | **Pawwzzed**: Undead Jousting Horse (FR), Jekyll Hydra (FR), Dilophosaurus (M) | **hambroger123**: Arctic Reindeer (FR) |
-| 02:00 | **Etherpixie4321**: Bat Dragon (NFR), Rainbow Maker, Unicorn Backpack | **cxar_25**: Hedgehog (MFR), Giraffe (FR), Dalmatian (MFR) |
-| 02:00 | **Sofi02575**: Strawberry Shortcake Bat Dragon (MFR) | **Edgar_vega0**: Mini Pig (MFR), Ram (MFR), Ermine (MFR), Spring Bunny Hood, Ride-A-Pet Potion |
-| 02:00 | **wjredmind**: Moose Calf, Chocolate Dutch Guinea Pig ×3, Capricorn (FR) ×3, Albino Monkey (FR), Robo Dog (FR), Golden King Penguin (R), Frostclaw (R), Kiwi Kiwi, Burger Bear, Great Pyrenees ×2, Toy Monkey, Firefly, Unicorn | **Babyofy5**: Caterpillar ×2, Munchkin Cat, Lion Cub (R) |
-| 02:00 | **0hhNatalia**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
-| 02:00 | **Bika_1234886**: Paint Sealer ×18 | **STAZ638**: Ride-A-Pet Potion |
-| 02:00 | **lollipopleah7861**: Koi Carp ×2, Halloween Evil Dachshund | **Babyofy5**: Black Macaque |
-| 02:00 | **belowstayed**: Silverback Gorilla (MFR), Munchkin Cat (MFR), Hot Doggo (FR), Crocodile (FR) | **MonkeyFox456**: Frostbite Bear (MFR) |
-| 02:00 | **tisha_sally**: Hooray | **DwWsHZ_2003**: Ride-A-Pet Potion |
-| 02:00 | **cakilla28**: Chocolate Dutch Guinea Pig (MR) | **nenerod23**: S'mores Raccoon (MR), Munchkin Cat |
-| 02:00 | **MPJ1110**: Unicorn Horn | **Liza10kis**: Candyfloss Chick (FR) |
-| 02:00 | **abbyissocool_lol**: Crystal Egg ×5 | **Ashandkia53**: General Sheepdog |
-| 02:00 | **CahayaTimurBarat**: Nessie (R) | **lukaandrad**: Fly-A-Pet Potion ×3 |
-| 02:00 | **Lifesword_PlaysYT**: Ride-A-Pet Potion | **Realunbothrd**: Crystal Egg ×18 |
-| 02:00 | **lovealleycats**: Unicorn Horn | **TrueGemz**: Fly-A-Pet Potion ×11 |
+| 02:11 | **babibunn11**: Hot Doggo | **GioR7z**: Halo |
+| 02:11 | **faikubjotch**: Puffer Fish | **PixiePawsTrade**: Ride-A-Pet Potion |
+| 02:11 | **admiries**: Parrot (FR), Arctic Reindeer (FR), Cow (NFR), Kangaroo (FR), Spring Bunny Hood | **Jeheon07**: Parrot (NFR) |
+| 02:11 | **Sakura_Chan2803**: Ride-A-Pet Potion ×3 | **iiStxberryMilkx**: Apple Owl (N) |
+| 02:11 | **aleks2u**: Arctic Reindeer (FR), Fairy Bat Dragon (NFR) ×2, Ride-A-Pet Potion | **zzingzzing090221**: Fairy Bat Dragon (MFR) |
+| 02:11 | **Digital_Vampiaa**: Great Pyrenees, Harp Seal | **Keith_goned**: Chocolate Dutch Guinea Pig |
+| 02:11 | **gabdoptme**: Chocolate Dutch Guinea Pig | **evade95737**: Irish Setter (MR) |
+| 02:11 | **evade95737**: White Chef Hat | **Klikkledo**: Choo Choo Train |
+| 02:11 | **adoptmefan9928**: Dark Choccybunny ×4, Dragonfly | **22_jaydenx**: Chihuahua |
+| 02:11 | **MistletoeMeg**: Mighty Haetyphoon Animated Sticker | **510478**: Ride-A-Pet Potion |
+| 02:11 | **coffeebeanworld**: Purrowl (N), Rotating Periscope, Security Spotlight, Burger Bear, Metal Ox (N) | **DwWsHZ_2003**: Fly-A-Pet Potion |
+| 02:11 | **Addmymainpls2332**: Giraffe (FR), Owl (FR), African Wild Dog (FR), Haetae (FR), Haetae (R), Haetae ×2, Undead Jousting Horse (NFR), Blazing Lion (FR), Orchid Butterfly (FR), Orchid Butterfly, Dalmatian (FR), Arctic Reindeer (FR) | **leakingsongs**: Balloon Unicorn (MFR) |
+| 02:11 | **Us3r_l0v3Cats**: Chocolate Dutch Guinea Pig, Ride-A-Pet Potion | **capricola**: Alley Cat |
+| 02:11 | **adorbscassidy**: Alien Eyes Hat | **quesodrilo**: Cotton Candy Hat |
+| 02:11 | **Eilxqrj**: Candicorn, S'mores Raccoon, Arctic Hare (MR), Gummy Guana (M), Pandaguin Glooptodog (M) | **Sentikaza_pikachu**: Tilcayo |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
