@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 02:11 UTC by the scrape workflow._
+_Updated 2026-11-29 02:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 02:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 28,056 | 2026-11-29T02:00 |
-| elve | 19 | 6,806 | 2026-11-29T02:01 |
+| amvgg | 19 | 28,347 | 2026-11-29T02:15 |
+| elve | 19 | 6,827 | 2026-11-29T02:15 |
 
-## AMVGG completed trades: 81,666 total
+## AMVGG completed trades: 81,679 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 540 |
+| 2026-11-29 | 553 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 02:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:15 | **pairofdogs2018**: Hedgehog (R), Turtle (FR), Christmas Pudding Pup, Lion Cub, Platypus (R) | **HARVEN599**: Strawberry Shortcake Bat Dragon (NFR) |
+| 02:15 | **grinchyy104**: Strawberry Shortcake Bat Dragon (R), Mermicorn (FR), Matcha Cat | **Xx_bruneta**: Cryptid (R) |
+| 02:15 | **kwittysoulz**: Glormy Dolphin (N) | **MarOsoYTortuga**: Ride-A-Pet Potion |
+| 02:15 | **Icedcoffem**: Giraffe (FR), Frost Dragon (FR), Parrot (FR), Kangaroo (R) | **JerryTheBaddest1**: Bat Dragon (FR) |
+| 02:15 | **faikubjotch**: Squid (N) | **littlefelonies**: Fly-A-Pet Potion |
+| 02:15 | **Kipperlekangaroo**: Goose (R) | **004FAscend004**: Gecko (MR), Tarsier (MR), Canadian Goose (MR), Summer Walrus (MR), Pomeranian (MR) |
+| 02:15 | **alyssaistuffyy**: Field Mouse (R), Ride-A-Pet Potion, Black Tiger (N), Princess Mare (M), Cattuccino (N) | **24kk_Zayyy**: Silverback Gorilla (FR) |
+| 02:15 | **Fidelia2131415**: Ride-A-Pet Potion, Fly-A-Pet Potion ×2 | **Imdelulu120**: Bauble Buddies (M) |
+| 02:15 | **jilljaz**: Burger Bear (M), Cake Friend (M) | **camiilita_7w7**: Unicorn Horn |
+| 02:15 | **Dessertsandfoods**: Cryptid (N) | **lxilaloopsy**: Cryptid (NFR) |
+| 02:15 | **Sofiesyie**: Brown Bear (R) | **pixeltayler123**: Hugging Egg |
+| 02:15 | **DJpixel1456**: Hedgehog (FR), Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Arctic Fox (FR), 2022 Birthday Party Hat, 2022 Birthday Party Horn, 2022 Birthday Confetti Cannon, Thinking Hat | **3htrio**: Jekyll Hydra (MFR) |
+| 02:15 | **Luna_SanUwuUvu**: Matcha Cat ×2, Goat (R), Raccoon (MR) | **fayesweet13**: Turtle (FR) |
 | 02:11 | **babibunn11**: Hot Doggo | **GioR7z**: Halo |
 | 02:11 | **faikubjotch**: Puffer Fish | **PixiePawsTrade**: Ride-A-Pet Potion |
-| 02:11 | **admiries**: Parrot (FR), Arctic Reindeer (FR), Cow (NFR), Kangaroo (FR), Spring Bunny Hood | **Jeheon07**: Parrot (NFR) |
-| 02:11 | **Sakura_Chan2803**: Ride-A-Pet Potion ×3 | **iiStxberryMilkx**: Apple Owl (N) |
-| 02:11 | **aleks2u**: Arctic Reindeer (FR), Fairy Bat Dragon (NFR) ×2, Ride-A-Pet Potion | **zzingzzing090221**: Fairy Bat Dragon (MFR) |
-| 02:11 | **Digital_Vampiaa**: Great Pyrenees, Harp Seal | **Keith_goned**: Chocolate Dutch Guinea Pig |
-| 02:11 | **gabdoptme**: Chocolate Dutch Guinea Pig | **evade95737**: Irish Setter (MR) |
-| 02:11 | **evade95737**: White Chef Hat | **Klikkledo**: Choo Choo Train |
-| 02:11 | **adoptmefan9928**: Dark Choccybunny ×4, Dragonfly | **22_jaydenx**: Chihuahua |
-| 02:11 | **MistletoeMeg**: Mighty Haetyphoon Animated Sticker | **510478**: Ride-A-Pet Potion |
-| 02:11 | **coffeebeanworld**: Purrowl (N), Rotating Periscope, Security Spotlight, Burger Bear, Metal Ox (N) | **DwWsHZ_2003**: Fly-A-Pet Potion |
-| 02:11 | **Addmymainpls2332**: Giraffe (FR), Owl (FR), African Wild Dog (FR), Haetae (FR), Haetae (R), Haetae ×2, Undead Jousting Horse (NFR), Blazing Lion (FR), Orchid Butterfly (FR), Orchid Butterfly, Dalmatian (FR), Arctic Reindeer (FR) | **leakingsongs**: Balloon Unicorn (MFR) |
-| 02:11 | **Us3r_l0v3Cats**: Chocolate Dutch Guinea Pig, Ride-A-Pet Potion | **capricola**: Alley Cat |
-| 02:11 | **adorbscassidy**: Alien Eyes Hat | **quesodrilo**: Cotton Candy Hat |
-| 02:11 | **Eilxqrj**: Candicorn, S'mores Raccoon, Arctic Hare (MR), Gummy Guana (M), Pandaguin Glooptodog (M) | **Sentikaza_pikachu**: Tilcayo |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
