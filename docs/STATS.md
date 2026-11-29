@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 05:11 UTC by the scrape workflow._
+_Updated 2026-11-29 05:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 05:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 31,405 | 2026-11-29T05:00 |
-| elve | 19 | 7,603 | 2026-11-29T05:01 |
+| amvgg | 19 | 31,643 | 2026-11-29T05:15 |
+| elve | 19 | 7,631 | 2026-11-29T05:15 |
 
-## AMVGG completed trades: 82,217 total
+## AMVGG completed trades: 82,228 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 1,091 |
+| 2026-11-29 | 1,102 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 05:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:15 | **pxrczl**: Chocolate Chip Bat Dragon (R), Dango Penguins | **tylerfavor**: Werewolf (NFR), Arctic Fox |
+| 05:15 | **FxnGxrly**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×4, Pet Handler Pro Certificate ×4 | **Fox2Fi**: Rain Cloud Hat |
+| 05:15 | **Dorae_mar**: Pet Handler Pro Certificate ×2 | **M0onVinez**: Ride-A-Pet Potion ×4 |
+| 05:15 | **2025adoptmepetsuwu**: Blue Betta Fish, Choco Penguin, Crimson Cape, Green Amazon, Hummingbird, Pain au Chat, Pink Betta Fish | **Wayda_Jaida**: Pet Handler Pro Certificate |
+| 05:15 | **hjhjfjfjfy**: Admin Abuse Egg ×8, Paint Sealer | **Rital_qwqm**: Gemstone Egg |
+| 05:15 | **BeenuttBudder**: Halloween Slime Mega Neon Paint, Stocked Santa Sleigh, Cat Backpack, Festive Scarf, Puppeteer Hand | **sweet_bawls**: Angus Bull (R) |
+| 05:15 | **Kyrae_onatirade**: Pain au Chat (M), Fly-A-Pet Potion, Jousting Horse (R), Cattuccino (N) | **unicornsparkles0926**: Dragonfruit Fox (N), Coyote (M) |
+| 05:15 | **orangejuiceissogoodd**: Shadow Dragon (MFR), Jekyll Hydra (MFR), Mini Pig (FR), Kangaroo (FR) | **pawthetiic**: Blazing Lion (MFR), Haetae (MFR) |
+| 05:15 | **berriesnappl3s**: Gemstone Egg, Latte Kitsune | **Alviann09**: Hooray |
+| 05:15 | **Lila_Chanbibi**: Giant Panda (FR), Crocodile (FR), Fly-A-Pet Potion ×2 | **amvggtradingalt9**: Cryptid (FR), Rainbow Maker |
+| 05:15 | **Meiilia5**: Kangaroo (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **cutesyknopa**: Candicorn (NFR) |
 | 05:11 | **CEMEH_HOCKOB**: Fly-A-Pet Potion, Ride-A-Pet Potion, Pain au Chat ×16 | **milkanaru2_13**: Toaster Hat |
 | 05:11 | **Emanuel_funao**: Siamese Cat (NR), Halloween White Ghost Dragon (R) | **bolzani001111**: Haetyphoon ×9 |
 | 05:11 | **ceyikaro**: Brown Springer Spaniel (MFR) | **ghoststealsouls**: Jester Dragon (NFR) |
 | 05:11 | **HappinessXVII**: Frost Phoenix (NFR) | **PhoenixEpic85**: Hooray ×8 |
-| 05:11 | **E_mmaCrystal3004**: Hooray (N) | **MHE_HUEVO1**: Ride-A-Pet Potion ×5 |
-| 05:11 | **Officalyuichi**: Field Mouse | **Xxxxashhhh**: Ride-A-Pet Potion ×4 |
-| 05:11 | **loveminari_6**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
-| 05:11 | **tayspups**: Bush Elephant (MFR), Christmas Pudding Pup (MFR), Shrew (MFR), Mr. Whiskerpips (MFR), Mrs. Whiskerpips (MFR), Ghostly Cat (MFR), Elf Hat, Pink Cat Ear Headphones, Pink Heart Glasses | **ValentinoHilld**: Strawberry Shortcake Bat Dragon (MFR) |
-| 05:11 | **gaelapon2**: Diamond Mahi Mahi, Hydra ×2 | **halovipe**: Retired Egg ×14 |
-| 05:11 | **fox_100l**: Turtle (FR), Munchkin Cat | **meowieboogie**: Peppermint Penguin (FR) |
-| 05:11 | **PixiePawsTrade**: Hooray | **XianYunLove**: Ride-A-Pet Potion |
-| 05:11 | **xf4wnskull**: Ride-A-Pet Potion | **URSET_ROM4IK997**: Pain au Chat ×2, Chihuahua |
-| 05:11 | **tri_xx19**: Candyfloss Chick (NFR), Spring Bunny Hood | **ercapun**: Cow (NFR) |
-| 05:11 | **CEMEH_HOCKOB**: Pain au Chat, Chihuahua, Hooray | **admtradeonly**: Fly-A-Pet Potion |
-| 05:11 | **XxAshleighGamingxX**: Arctic Reindeer (FR) | **waitwhatiforgor**: Glormy Leo (MFR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
