@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 22:25 UTC by the scrape workflow._
+_Updated 2026-11-29 22:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 22:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 50,658 | 2026-11-29T22:15 |
-| elve | 19 | 12,454 | 2026-11-29T22:15 |
+| amvgg | 19 | 50,937 | 2026-11-29T22:30 |
+| elve | 19 | 12,531 | 2026-11-29T22:31 |
 
-## AMVGG completed trades: 87,489 total
+## AMVGG completed trades: 87,517 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 6,363 |
+| 2026-11-29 | 6,391 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 22:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:25 | **maxioro_135**: Copycat, Fly-A-Pet Potion | **Kitelia1**: Pet Handler Pro Certificate ×2 |
-| 22:25 | **maxioro_135**: Copycat, Fly-A-Pet Potion | **darina_2011m**: Pet Handler Pro Certificate ×2 |
-| 22:25 | **nikita_dobryachok**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Corgi (N), Parakeet (N), Zebra (N), Stitches, Corgi ×2 | **ALTERNATIVEACCKAY**: Shrew |
-| 22:25 | **izzztya**: Shadow Dragon (FR), Kangaroo (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **Cutepatate088**: Giraffe (FR), Owl |
-| 22:25 | **Lisfps123**: Cake Friend | **farm2266**: Karate Gorilla |
-| 22:25 | **fggkjtfv**: Chocolate Chip Bat Dragon, Pig, Christmas Pudding Pup, Jester Dragon, Halloween White Ghost Dragon, Copycat, Blue Cat Ear Headphones, Ride-A-Pet Potion | **kingdontay123456**: Dalmatian (R) |
-| 22:25 | **HeartsForEli_1406**: Festive Antlers, Easter Egg Friends, Crescent Moon Head Ornament | **Fluffykitty_08**: Respectful Mustache |
-| 22:25 | **zoommbbeee**: Propeller Hat | **heladitoooUnU**: Ride-A-Pet Potion ×2 |
-| 22:25 | **ellaaustin222**: Chihuahua (N) | **FAIRY_264**: Crystal Egg ×18 |
-| 22:25 | **hhhauntedddd**: Brown Springer Spaniel, Lynx, Halloween Golden Mummy Cat, Diamond Griffin ×2 | **Elmasinsano_392**: Fly-A-Pet Potion |
-| 22:25 | **L_person21**: Crocodile | **Catlove6988**: Chocolate Dutch Guinea Pig (NR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 22:25 | **Thexsunken_soulx**: Matcha Cat (R), Chocolate Dutch Guinea Pig (NFR), Goat (R), Zombie Wolf (NR) ×2 | **kaibodydump**: Munchkin Cat (N) |
-| 22:25 | **Elmasinsano_392**: Fly-A-Pet Potion, Amami Rabbit | **Vicloqe**: Amami Rabbit (N) |
-| 22:25 | **DioBrando_pidr**: Copycat | **ILove0rca**: Ride-A-Pet Potion ×4 |
-| 22:25 | **1TZ_AD0RBSL0IS5**: Stray Cat Dragon (MFR) | **luvliehanni**: Purrowl (N) ×4, Purrowl ×3, Waffle Wyrm ×7, Starfish (N), Starfish ×2 |
+| 22:30 | **Identity_Pending2**: Dalmatian (FR) | **Yahx4xEvr**: Chocolate Chip Bat Dragon (FR), Cabbit (FR) |
+| 22:30 | **Another_gabbyx**: Munchkin Cat (MFR) | **Gottaluv_vall**: Dragonfruit Fox (MFR), Unicorn Horn ×2 |
+| 22:30 | **Itz_Ir1na**: Turtle (FR), Sugar Axolotl (FR), Ride-A-Pet Potion ×2 | **Unicornfav_animal**: Cow (FR) |
+| 22:30 | **mzrxxq**: Ride-A-Pet Potion | **RiderSilverFox**: Crystal Egg ×18 |
+| 22:30 | **axxturelzv**: Peppermint Penguin (NFR), Cow (NFR) | **C0PHYAK**: Balloon Unicorn (FR) |
+| 22:30 | **Biscvidi29**: Turtle (NFR), Chihuahua | **Rainbows2155**: Ride-A-Pet Potion, Chocolate Chip Bat Dragon (R) |
+| 22:30 | **10maya_140311**: Hare (MFR), Puffer Fish (MFR), Harp Seal (MR) | **fluffyunicorns_932**: Honey Badger (MFR) |
+| 22:30 | **Kytsrw10**: Frost Unicorn (R), Tilcayo, Catte (MFR) | **Sabanaoepd9**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion |
+| 22:30 | **Kyla_Slater**: Ride-A-Pet Potion ×4 | **svunka64**: Spring Bunny Hood |
+| 22:30 | **xf4wnskull**: Golden Walrus (FR) | **Loverliere4**: Moon Rabbit, Amami Rabbit |
+| 22:30 | **12kRafah**: Alpaca (MFR), Ride-A-Pet Potion ×5, Fly-A-Pet Potion | **gusiek222**: Mini Pig (MFR), 2022 Birthday Cake |
+| 22:30 | **bolzani001111**: Dango Penguins ×4 | **Hey_Dant123**: Ride-A-Pet Potion ×8 |
+| 22:30 | **SamXweirdo**: Rain Cloud Hat, Hero Gibbon | **marchthenewest**: Glacier Moth (N) |
+| 22:30 | **JustMeYito**: Kookaburra (MFR) | **1dayto100dayrich09**: Kookaburra (FR), Unicorn Horn, Super Saru (MR), Golden Chow-Chow (NR), Propeller Hat, Fly-A-Pet Potion, Snow Monkey, Tuxedo Cat (N), Zombie Wolf |
+| 22:30 | **AADAM233**: Haetae (FR), Turtle (NFR) | **deafjaideyyy**: Border Collie (MFR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
