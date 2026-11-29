@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 19:46 UTC by the scrape workflow._
+_Updated 2026-11-29 19:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 19:46 UTC by the scrape workflow._
 | amvgg | 19 | 47,863 | 2026-11-29T19:45 |
 | elve | 19 | 11,810 | 2026-11-29T19:46 |
 
-## AMVGG completed trades: 86,595 total
+## AMVGG completed trades: 86,635 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 5,469 |
+| 2026-11-29 | 5,509 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 19:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:45 | **D0LLSPACE**: Ride-A-Pet Potion | **hoyuwy21**: Crystal Egg ×18 |
-| 19:45 | **ymniy_natasha**: 2D Kitty, Headless Horseman's Biplane | **joustin_89224**: Mighty Haetyphoon Animated Sticker ×3 |
-| 19:45 | **nika_lovee12**: Strawberry Shortcake Bat Dragon (FR) ×3 | **aaxxllas**: Parrot (FR) |
-| 19:45 | **sultan123idk**: Chocolate Chip Bat Dragon (FR) ×3, Strawberry Shortcake Bat Dragon (FR) ×4, Pink Cat (NFR) | **Sawaydaog**: Chocolate Chip Bat Dragon (MFR) |
-| 19:45 | **dollipawies**: Siamese Cat | **xoggie**: Strawberry Tortle |
-| 19:45 | **RegisteredPyromaniac**: Turtle (FR), Kangaroo (FR), Crocodile (FR), Cow (R), Glacier Moth, Fly-A-Pet Potion ×2 | **Cmetanka14ca**: Cryptid (FR) |
-| 19:45 | **Aaaa103741**: Albino Bat, Pain au Chat ×2 | **manucraftyt01tina**: Ride-A-Pet Potion |
-| 19:45 | **qzmiia**: Parrot (FR), Flamingo, Fly-A-Pet Potion | **Unicornfav_animal**: Evil Unicorn (NFR) |
-| 19:45 | **gorethecure**: Giraffe (FR), Billy Goat (MFR) | **darkknight_7681**: Strawberry Tortle (M) |
-| 19:45 | **chapa4ka579**: Glyptodon ×8 | **gemhorse1111**: Fly-A-Pet Potion |
-| 19:45 | **cutebwunnygirl**: Ghost Dog | **Spirallzilla**: Jumpscare (M) |
-| 19:45 | **villatoro_17**: Pet Handler Pro Certificate, Flying Fish (N) | **anastasia2_lol**: Ride-A-Pet Potion ×2 |
-| 19:45 | **Kami_162013**: Crystal Egg ×5 | **sanaapea**: Pink Betta Fish |
-| 19:45 | **Quueen_Juliiaa**: Turtle (FR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×12 | **MARCOROABLOX**: Turtle (NFR) |
-| 19:45 | **camie_k1tty**: Throwback Egg, Gold Mahi Mahi ×2 | **gemhorse1111**: Fairytale Egg ×9 |
+| 19:55 | **octopus321cyech**: Crow (FR) | **HeyMainAccGotDeleted**: Peppermint Penguin (NFR), Peppermint Penguin (FR) |
+| 19:55 | **probably_ems**: Tiny Wings ×2, Bunny Swirl (MR), Pet Handler Pro Certificate, Pancake Stack, Spring Bunny Feet, Banana Hat | **cami_97625**: Undead Jousting Horse (FR) |
+| 19:55 | **zpdanila2**: Hero Gibbon (MFR), Undead Jousting Horse (FR), Ride-A-Pet Potion | **cami_97625**: Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR) |
+| 19:55 | **Hinibi1**: Parrot (FR) | **Blake76947**: Balloon Unicorn (FR), Fly-A-Pet Potion |
+| 19:55 | **WhinyBuny**: Strawberry Shortcake Bat Dragon (FR), Cow (FR), Unicorn (NFR) | **kartoshka_spogriba**: Cryptid (FR) |
+| 19:55 | **89762348726379420839**: Cow (R) | **dwollfiedsnek**: Alpaca (R), Fly-A-Pet Potion |
+| 19:55 | **Sawaydaog**: Owl (FR), Unicorn Horn | **K_Mbappey**: Cow (MFR) |
+| 19:55 | **snoringkai**: Christmas Pudding Pup (MFR), Ice Cream Cone Hat, Head Chef | **JasperCJ161**: Cupid Dragon (MFR) |
+| 19:55 | **kica55**: Fly-A-Pet Potion ×4, Winter Deer Bait, Waffle Wagon, Soulfire Animated Sticker | **ivryhrnoe**: Arctic Fox (R) |
+| 19:55 | **kaylamicmi**: Cow (NFR), Arctic Reindeer (FR), Mermicorn (R), Field Mouse (NFR), 2022 Birthday Cake, Pig (NFR), Pain au Chat (M), Ranger Beaver (M), Dragonfruit Fox (NFR), Ibex (M), Rooster (N), Gingerbread Hare (NR), Glormy Dolphin (NR), Pancake Stack | **Slimeswaztaken44**: Frost Dragon (FR) |
+| 19:55 | **regina_12z**: Ride-A-Pet Potion | **AnTiHoma11**: Peacock (FR) |
+| 19:55 | **mariarita2000**: Thunderfisher | **LeraYou9087**: Hopbop |
+| 19:55 | **shuvakshurik**: Cryptid (FR), Bee (NR) | **K_Mbappey**: Dalmatian (FR) |
+| 19:55 | **kekpop76**: Fly-A-Pet Potion ×2, Unicorn (R) | **Soso4ka004**: Copycat (R) |
+| 19:55 | **MEANDNATALIETEAM**: Chocolate Chip Bat Dragon (FR), Frost Fury (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **minusponda**: Arctic Reindeer (FR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
