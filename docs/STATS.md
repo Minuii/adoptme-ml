@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 08:01 UTC by the scrape workflow._
+_Updated 2026-11-29 08:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 08:01 UTC by the scrape workflow._
 | amvgg | 19 | 34,598 | 2026-11-29T08:00 |
 | elve | 19 | 8,351 | 2026-11-29T08:01 |
 
-## AMVGG completed trades: 82,790 total
+## AMVGG completed trades: 82,834 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 1,664 |
+| 2026-11-29 | 1,708 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:00 | **SophiaStormy136**: Crystal Egg ×18 | **SHAIRA_QUIZY**: Ride-A-Pet Potion |
-| 08:00 | **SophiaStormy136**: Crystal Egg ×18 | **reixylz_8**: Ride-A-Pet Potion |
-| 08:00 | **Kri90048**: Gemstone Egg, Crystal Egg ×9 | **Anoni_541**: Ride-A-Pet Potion |
-| 08:00 | **Weronika85896**: Admin Abuse Egg ×5, Fairytale Egg ×7, White Choccybunny, Donkey (N) | **lovexpompompurin**: Gemstone Egg |
-| 08:00 | **0UwUCuteGirlUwU0**: Beluga Whale (M) | **Visezkx**: Beluga Whale ×16 |
-| 08:00 | **biq_at222**: Sheeeeep (MFR) | **kadashoc**: Hedgehog, Fly-A-Pet Potion |
-| 08:00 | **TANSKlN**: Owl (FR), Parrot (FR), Kangaroo (FR), Pupcicle (M) | **LutfianasOver**: Strawberry Shortcake Bat Dragon (MFR) |
-| 08:00 | **tungtungtungsihir2**: Arctic Reindeer (FR) | **queenmaya773**: Chocolate Chip Bat Dragon (R), Munchkin Cat (R) |
-| 08:00 | **kawaii_cake143**: Muskrat ×2 | **justnot_medude**: Little Lamb |
-| 08:00 | **JTBCTR**: Cherub Chipmunk (M), Mummy Spider (M) | **gggpppgggppp1**: Ride-A-Pet Potion |
-| 08:00 | **Elvetrading_456**: Giraffe (FR), Frost Dragon (FR), Strawberry Shortcake Bat Dragon (FR) ×4 | **jW54gJY35h6pO7X9N722**: Bat Dragon (FR) |
-| 08:00 | **razarvale2z**: Pain au Chat ×5 | **pollito26500**: Ride-A-Pet Potion ×2 |
-| 08:00 | **gucciflipflop5162**: Strawberry Shortcake Bat Dragon (FR), Turtle (FR) | **renn_123on**: Cabbit (N) |
-| 08:00 | **djshdei_11**: Field Mouse (N), Burger Boots, Picnic Basket | **bhjrjei**: Strawberry Tortle (R) |
-| 08:00 | **minsun1313**: Ride-A-Pet Potion ×6 | **TheRukaa**: Admin Vision Wings, Admin Vision Glasses, Admin Vision Cap |
+| 08:11 | **TheRukaa**: Copycat, Copycat (R) | **Omar2002548**: Moonlight Moth (MFR) |
+| 08:11 | **LVSXYUR1**: Ride-A-Pet Potion, Strawberry Shortcake Bow | **fabilikesyoux**: Spring Bunny Feet |
+| 08:11 | **Secret_Secretov321**: Ride-A-Pet Potion | **v4mphiraaa**: Millionaire Mansion |
+| 08:11 | **HoneyMochipuffile**: Goose (FR) | **Quizzaff**: Fly-A-Pet Potion ×17 |
+| 08:11 | **HoneyMochipuffile**: Chameleon (MR) | **XxLowkey_KenixX**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
+| 08:11 | **jeruhmifan555**: Arctic Reindeer (FR) | **Harry_I1**: Cow (FR) ×2 |
+| 08:11 | **BaconManBest128**: Siamese Cat (R), Unicorn Horn, 2022 Birthday Party Horn, 2022 Birthday Confetti Cannon, Tiny Wings | **JerryTheBaddest1**: Halo, Angel Wings |
+| 08:11 | **Chignug17**: Toasty Red Panda (MR) | **meowqeeeks**: Chocolate Dutch Guinea Pig (N) |
+| 08:11 | **Lunathegreek**: Dango Penguins (R), Pandaguin Glooptodog (M), 2026 Birthday Butterfly (M), Clumpty (M), Crimson Cape (N), Irish Setter (N), Moonpine (N), Cattuccino | **s_saturne**: Phantom Dragon (R) |
+| 08:11 | **peppeRBXx**: Count Slothula (N) | **ksMW846**: Fly-A-Pet Potion, Electric Hornet |
+| 08:11 | **q0a_q0a**: Halloween Black Mummy Cat (N), Three Blind Mice, Cattuccino ×4, Pandaguin Glooptodog ×6, Grinmoire, California Condor, Mummy Spider | **ksMW846**: Ride-A-Pet Potion |
+| 08:11 | **syavcas**: Garden Egg, Ancient Dragon ×2, Alicorn, Huntsman Robin ×2, Bubblegeist, Fire Stallion, Purrowl | **ksMW846**: Ride-A-Pet Potion |
+| 08:11 | **bear_OwU**: Velvet Fuchsia Mega Neon Paint, Paint Sealer ×3 | **Sky_light1853**: Hooray Pink Mega Neon Paint |
+| 08:11 | **Sierraplays286**: Fly-A-Pet Potion | **CAXAPOK_1122332**: Dango Penguins |
+| 08:11 | **pxrczl**: Cherry-On-Top, Spring Bunny Hood, Ride-A-Pet Potion | **Stephanie58241**: Halo |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
