@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 04:01 UTC by the scrape workflow._
+_Updated 2026-11-29 04:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 04:01 UTC by the scrape workflow._
 | amvgg | 19 | 30,291 | 2026-11-29T04:00 |
 | elve | 19 | 7,352 | 2026-11-29T04:01 |
 
-## AMVGG completed trades: 82,029 total
+## AMVGG completed trades: 82,082 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 903 |
+| 2026-11-29 | 956 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 04:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:00 | **ypeixoto_00**: Goose, Fly-A-Pet Potion | **kurrukuce**: Werewolf (FR), Werewolf (R) |
-| 04:00 | **1LYFIREX0**: Owl (NFR), Dalmatian (R), Arctic Reindeer, Strawberry Shortcake Bat Dragon (FR) ×2, 2022 Birthday Party Hat, Crocodile (R) | **j867harley**: Bat Dragon (FR) |
-| 04:00 | **zlizyl**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion | **Night_Fr0st464**: Hooray ×18 |
-| 04:00 | **growkittycat325**: Fairy Bat Dragon (FR), Ride-A-Pet Potion ×6 | **moral608**: Cow (FR) |
-| 04:00 | **metanight3d**: Tri-horned Treehopper (NFR), Irish Water Spaniel (NFR), Goose (NFR) | **tokki0000**: Mini Pig (FR), Hot Doggo (FR), Goose (FR), Cow (FR), Sakura Spirit |
-| 04:00 | **krxadm3**: Crystal Egg ×17 | **SkyIer2012**: Unicorn |
-| 04:00 | **Vtrustcoco22**: Parrot (FR), Owl (FR), Cryptid (FR), Border Collie (MFR), Munchkin Cat (MFR), Strawberry Shortcake Bat Dragon (FR) ×2, Kangaroo (FR) ×2, Tiny Wings | **cazzy123abc**: Cryptid (MFR) |
-| 04:00 | **pxrczl**: Candicorn (MFR), Rain Cloud Hat, Fly-A-Pet Potion | **isabella68078**: Siamese Cat (MFR) |
-| 04:00 | **exxlye**: Mirai Moth (MR), Ride-A-Pet Potion | **janidabarney**: St Bernard (MR) |
-| 04:00 | **Dimon6362665**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Skele-Rex (FR) | **hqapui**: Frost Fury (FR) |
-| 04:00 | **4cosha**: Strawberry Shortcake Bat Dragon (NFR) | **Gojos_butteryfoot**: Siamese Cat (MFR) |
-| 04:00 | **blue82857**: Chocolate Chip Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (NFR) | **thescriptofficials**: Frost Dragon (FR) |
-| 04:00 | **drapionplayer193**: Balloon Unicorn (FR) | **ghxulbeing**: Parrot (FR) |
-| 04:00 | **qqxichan**: Strawberry Shortcake Bat Dragon (NFR) | **Strawberri_avocado**: African Wild Dog (R) |
-| 04:00 | **anutik_awesome**: Alley Cat (MFR), Stray Cat Dragon (MR) | **elffycomb361112**: Polar Bear (MFR) |
+| 04:11 | **TadeoOblox123**: Happy Duckling | **qwelxzz**: Gingerbread Mansion |
+| 04:11 | **Princess_AllisonJ**: Shark Puppy (R), Butter Knife | **euprism**: Sheeeeep, Strawberry Penguin |
+| 04:11 | **Jillian_Clarice**: Fairy Bat Dragon (NFR) ×2, Spring Bunny Hood, Ride-A-Pet Potion | **che12young**: Parrot (FR) |
+| 04:11 | **Arcyyicyy**: Dragonfruit Fox (MFR), Propeller Hat, Ride-A-Pet Potion, Hooray Pink Mega Neon Paint | **Thecupofkindness**: Unicorn Horn, Cherry-On-Top |
+| 04:11 | **mymylamoo1**: Space Fleet House | **Homey_milk1**: Fly-A-Pet Potion |
+| 04:11 | **Ryukyu7336**: Fly-A-Pet Potion, Chihuahua | **Homey_milk1**: Dango Penguins |
+| 04:11 | **Kcx_jcx123**: Rain Cloud Hat, Santa Hat, Popsicle Stroller, Halloween Slime Mega Neon Paint, Strawberry Shortcake Ducky (MFR) | **vfiffj574**: Owlbear (NFR) |
+| 04:11 | **Terranese**: Hooray | **yourmyrara**: Ride-A-Pet Potion |
+| 04:11 | **Daniel_to11**: Frost Fury (FR) | **faikubjotch**: Frost Fury |
+| 04:11 | **mymylamoo1**: Hedgehog, Ride-A-Pet Potion ×2 | **ejayellama**: Hedgehog (FR) |
+| 04:11 | **Cahxorok**: Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR), Ride-A-Pet Potion | **Kobe242136**: Kangaroo (NFR), Kangaroo (FR) ×2, Kangaroo (R) |
+| 04:11 | **codasty15**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×12 | **Idkk_0426**: Kangaroo (FR) |
+| 04:11 | **Yuumiborgoor**: Pupcicle, Gemstone Egg | **mymylamoo1**: Ride-A-Pet Potion |
+| 04:11 | **lovenewjeans98**: Ride-A-Pet Potion ×6 | **Villeda_Z**: Ice Cream Cone Hat |
+| 04:11 | **Bunniixkayy**: Balloon Unicorn (MFR), Bush Elephant (MFR), Unicorn Horn ×3, Munchkin Cat (MFR), 2022 Birthday Cake, Rain Cloud Hat ×2, Toaster Hat, Tiny Wings, Ice Cream Cone Hat | **zensyah**: Giant Panda (MFR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
