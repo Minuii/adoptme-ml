@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 20:31 UTC by the scrape workflow._
+_Updated 2026-11-29 20:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 20:31 UTC by the scrape workflow._
 | amvgg | 19 | 48,709 | 2026-11-29T20:30 |
 | elve | 19 | 12,000 | 2026-11-29T20:31 |
 
-## AMVGG completed trades: 86,839 total
+## AMVGG completed trades: 86,851 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 5,713 |
+| 2026-11-29 | 5,725 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 20:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 20:36 | **5starz_izabella**: Golden Rat (R) | **Marjorievirgo**: Unicorn |
+| 20:36 | **BALLERINA_EMI**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
+| 20:36 | **Zombie_8803**: Primal Kaijunior (NR), Toxic Kaijunior (N) | **DoZZua**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 20:36 | **mariarita2000**: Clover Cow | **Miku_chau2021**: Fleur De Ice |
+| 20:36 | **Cocicka272**: Fly-A-Pet Potion, Ride-A-Pet Potion ×5, Crystal Egg ×11, Clover Cow | **onyx11414**: Ice Cream Cone Hat, Pink Heart Glasses |
+| 20:36 | **lolpopmomuse**: Great Pyrenees, Count Slothula | **Adore_Pandaz**: Ride-A-Pet Potion |
+| 20:36 | **GenePool0808**: Dugong (MR), Moon Rabbit, Pupcicle, Skunk, Malaysian Tapir (MR) | **savhrtlocket**: Shark Puppy |
+| 20:36 | **Megasus112212**: Harp Seal (N) | **meowcat5667**: Ram (N) |
+| 20:36 | **iklerka7228**: Stegosaurus (N), Aye Aye (N), Bakeneko (N) ×2, Bandicoot (N), Beluga Whale (N), Blue Butterfly (N), Ground Sloth (N) | **Adore_Pandaz**: Fly-A-Pet Potion |
+| 20:36 | **Katemala2021**: Copycat (NFR) | **Garden_meow4**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×4 |
+| 20:36 | **TD_ROJOS**: Rainbow Maker, Chocolate Chip Bat Dragon (FR), Cherry-On-Top | **xbleedingdolly**: Crow (FR) |
+| 20:36 | **lolcwittyyayy**: Peppermint Penguin | **kittycatkathy7523**: Chocolate Dutch Guinea Pig (MFR) |
 | 20:30 | **boloxlucas123930**: Dango Penguins (R), Skelicorn (M) | **Petpen123**: Snowball Pug (M) |
 | 20:30 | **Aslyloving123**: Maine Coon, St Bernard, Spider Crab, Seagull, Water Moon Bear | **wrawixx**: Ride-A-Pet Potion |
 | 20:30 | **rebipiu**: Shadow Dragon (FR) ×2 | **gucciflipflop5162**: Shadow Dragon (NFR) |
-| 20:30 | **Elik_402**: Chameleon, Gemstone Egg, Fairytale Egg ×3 | **zzhziaa**: Ride-A-Pet Potion |
-| 20:30 | **Elik_402**: Munchkin Cat | **elifanaekinci**: Ride-A-Pet Potion ×9 |
-| 20:30 | **tyuydf1235**: Strawberry Shortcake Bat Dragon (FR) ×3, Dalmatian (R), Frostbite Bear, Arctic Fox (R), Arctic Fox, Sandwich Hat, Banana Hat ×2 | **ratikasinghal5**: Parrot (NFR) |
-| 20:30 | **mzylovie**: Harp Seal, Chihuahua, Thunderfisher (N), Stray Cat Dragon, Mummy Spider (N), Bolt (N), Zombie Chick | **urm4mx**: Dragonfruit Fox |
-| 20:30 | **hoyuwy21**: Crystal Egg ×17 | **farm2266**: Ride-A-Pet Potion |
-| 20:30 | **vivvlly**: Blazing Lion (FR), Unicorn Horn, Tiny Wings | **irisjgh6**: Giant Panda (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 20:30 | **MckDull**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
-| 20:30 | **4qvssz**: Pretty Pony (MFR), Matcha Cat (R), Maine Coon (M), Fly-A-Pet Potion | **lol_whateverx67hsk81**: Silverback Gorilla (NFR) |
-| 20:30 | **XxxWeirdoThingXxx**: Forest Sprite (M), Mummy Spider (M) | **Lyn_me1**: Ride-A-Pet Potion |
-| 20:30 | **Chcd_baby**: Flamingo (FR), Ride-A-Pet Potion | **lola_swiet**: Frost Unicorn (FR) |
-| 20:30 | **Donutser2**: Goose (FR), Black Designer Backpack | **kyo_ro**: Alpaca (FR), Harp Seal (N) |
-| 20:30 | **deadpo0l293**: Christmas Pudding Pup (R) | **kkbghlpk**: Ride-A-Pet Potion ×6 |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
