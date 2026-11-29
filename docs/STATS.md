@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 16:31 UTC by the scrape workflow._
+_Updated 2026-11-29 16:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 16:31 UTC by the scrape workflow._
 | amvgg | 19 | 44,170 | 2026-11-29T16:30 |
 | elve | 19 | 10,795 | 2026-11-29T16:31 |
 
-## AMVGG completed trades: 85,440 total
+## AMVGG completed trades: 85,497 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 4,314 |
+| 2026-11-29 | 4,371 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 16:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:30 | **iLuvS4nrio**: African Wild Dog (R), African Wild Dog ×2 | **TANSKlN**: Strawberry Shortcake Bat Dragon (MFR) |
-| 16:30 | **V4mp_1respitt**: Dragon ×2, Golden Dragon ×2, Ancient Dragon, Diamond Dragon, Huntsman Robin, Purrowl ×2 | **HOCOKKU**: Ride-A-Pet Potion |
-| 16:30 | **applewolf1245**: Frost Dragon (FR), Goldhorn (MFR), Rainbow Maker, Orange Butterfly (MFR), Robo Dog (NR), Sushi Penguin (R), Copycat ×2, Jester Dragon, Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×3 | **hanb3ki**: Giraffe (FR) |
-| 16:30 | **Cwqxlly**: Hamster (MR) | **zombiebrain_bleh**: Burger Bear (N), Husky, Pupcicle, Count Slothula |
-| 16:30 | **ttzhenyas_076**: Rubber Ducky (M) ×3 | **bacon_clt0103**: Ride-A-Pet Potion |
-| 16:30 | **Galapogus7**: Polar Bear (NFR) | **shenshenzzz14**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×2 |
-| 16:30 | **itzi_sonya**: Latte Kitsune | **14daywithyou**: Kitty Bat (FR) |
-| 16:30 | **dairymilk_111**: Flamingo (R) | **sssssalll1**: Tilcayo |
-| 16:30 | **olddeathcore**: Pet Handler Pro Certificate ×2 | **Alika_Queen01**: Black Widow (NR) |
-| 16:30 | **Elmasinsano_392**: Fly-A-Pet Potion | **omgcoolsoph**: Dango Penguins |
-| 16:30 | **Sarah_dzalg**: Hedgehog (FR), Dalmatian (FR) ×2, Unicorn Horn | **lalafan966**: Chocolate Chip Bat Dragon (NFR) ×2, Pet Handler Pro Certificate, Chick (NR) |
-| 16:30 | **Frenchfries123356**: Caterpillar (MFR), Spring Bunny Hood | **pacho_229**: Dalmatian (FR), Hedgehog (FR) |
-| 16:30 | **ll_90dfhj**: Lamb (MFR) | **fluffyunicorns_932**: Giant Blue Scarab (MFR), Puffer Fish (MFR) |
-| 16:30 | **nxow_e**: Strawberry Shortcake Bat Dragon | **katanakzx**: Chocolate Chip Bat Dragon (FR) |
-| 16:30 | **kobii_x**: Llama Plush | **Robloxiant3x7a4m9v**: Butter Knife |
+| 16:40 | **Lili58320**: Stingray ×2, Tegu (N), Maleo Bird, Mongoose, Flying Fish, Classic Teapot ×2, Chick, Bullfrog, Triceratops ×2, Tawny Frogmouth ×2, Ratatoskr | **batton0955**: Ride-A-Pet Potion |
+| 16:40 | **vupxric**: Arctic Reindeer (FR) ×2, Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **paulivess**: Chocolate Chip Bat Dragon (NFR) |
+| 16:40 | **waitwhatiforgor**: Alley Cat (NR), Dango Penguins, Fly-A-Pet Potion | **AnaLuvsMoths**: Glormy Leo (N) |
+| 16:40 | **EricCasper**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **kkyn6**: Ballet Swan |
+| 16:40 | **dinopengu4**: Crystal Egg ×14 | **vtsqwert**: Ride-A-Pet Potion |
+| 16:40 | **waitwhatiforgor**: Wolpertinger (NFR) | **Wasgehtabbb10**: Ride-A-Pet Potion |
+| 16:40 | **BabyBacon_PoorSad**: Gingerbread Mansion, Christmas Pudding House, Admin Abuse Egg ×6 | **Layanzuhair2020**: Ride-A-Pet Potion |
+| 16:40 | **cutepetitenoah**: Kangaroo (FR) ×2, Toucan (NFR) | **bad_boss1235**: Blue Ringed Octopus (MFR), Turtle (FR) |
+| 16:40 | **hoyuwy21**: Crystal Egg ×18 | **rainbow10209342**: Ride-A-Pet Potion |
+| 16:40 | **Aimep3apesta**: Strawberry Shortcake Bat Dragon (FR), Fairy Bat Dragon (FR), Siamese Cat (NFR) | **Anelchik_i**: Candicorn (MFR) |
+| 16:40 | **o1Vanaty**: Copycat | **lovkirby**: Ride-A-Pet Potion ×5 |
+| 16:40 | **Selus76**: Admin Vision Cap | **Evachka_Soloveva**: St Bernard (NFR) |
+| 16:40 | **gbhdnnv090**: Arctic Fox (FR), Ride-A-Pet Potion ×4 | **thelorentt1**: Crocodile (FR) |
+| 16:40 | **franfrann09**: Strawberry Shortcake Bat Dragon (FR) | **happytradingstrawb**: Alley Cat (MFR) |
+| 16:40 | **bri5hellokitty**: Crow (FR), Munchkin Cat (R), Woolly Mammoth (NR), Zombie Wolf, Ride-A-Pet Potion | **peyy2cool**: Parrot (FR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
