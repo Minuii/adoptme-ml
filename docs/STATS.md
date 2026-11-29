@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 17:41 UTC by the scrape workflow._
+_Updated 2026-11-29 17:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 17:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 45,309 | 2026-11-29T17:30 |
-| elve | 19 | 11,091 | 2026-11-29T17:31 |
+| amvgg | 19 | 45,590 | 2026-11-29T17:45 |
+| elve | 19 | 11,185 | 2026-11-29T17:46 |
 
-## AMVGG completed trades: 85,892 total
+## AMVGG completed trades: 85,922 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 4,766 |
+| 2026-11-29 | 4,796 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 17:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:41 | **vvcsmm**: Caelum Cervi (NFR), Snowball Pug (MR), Woolly Mammoth (MFR), Tree Kangaroo (NR) | **irisjgh6**: Flaming Fox (MFR) |
-| 17:41 | **star_mo0ney**: Fly-A-Pet Potion | **ThisLady_LovesCats**: Bunny Swirl (N) |
-| 17:41 | **js_elizz**: Lion Cub (NR), Pig (NR) | **XxwizzizxX**: Turtle (NFR) |
-| 17:41 | **Pvnk_0x**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Heyitsmekki2**: Copycat |
-| 17:41 | **kittycake5550**: Pirate Ghost Capuchin Monkey (NR) | **mell0rxs**: Chef Gorilla (MFR), Lamb (NR) |
-| 17:41 | **MegaJady**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 | **luxsdomain**: Border Collie |
-| 17:41 | **souIsIostt**: Groundhog (MFR) | **cutezxnat**: Red Dutch Guinea Pig (MFR) |
-| 17:41 | **Anastasiadenk**: Harp Seal (MFR) | **unboxingBRop**: Ram (MFR) |
-| 17:41 | **N4IYOU**: Ride-A-Pet Potion | **zander_dw**: Cherry Blossom Flower Sticker ×18 |
-| 17:41 | **vero4ka013**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×4 | **artemihhx**: Elephant (R) |
-| 17:41 | **hoyuwy21**: Crystal Egg ×17 | **RoseGold_101010**: Ride-A-Pet Potion |
-| 17:41 | **XXScorpionXX2121**: Dalmatian (FR) ×2, Arctic Reindeer (FR) ×2, Arctic Reindeer (R), Strawberry Shortcake Bat Dragon (FR) | **bernabe198**: Giraffe (FR) |
-| 17:41 | **lucky_ampharos**: Balloon Unicorn (NFR), Jester Dragon (NFR) | **xxxbbcdestroyerxx**: Shadow Dragon (FR) |
-| 17:41 | **MatiXD12306**: Red Dutch Guinea Pig, Pet Handler Pro Certificate, Ballet Swan (R), Dancing Dragon (FR), Leopard Shark, Hooray Pink Mega Neon Paint ×2 | **MegaJady**: Elephant (FR) |
-| 17:41 | **bella102935**: Kangaroo (FR) | **1MZ03Y**: Hippogriff (MFR), Chocolate Dutch Guinea Pig (N) |
+| 17:45 | **adoptmefan9928**: White Choccybunny ×5 | **Visezkx**: Birthday Butterfly 2024 |
+| 17:45 | **mommy_vka123**: Ride-A-Pet Potion ×9, Pain au Chat | **banani_Offishal**: Munchkin Cat (R) |
+| 17:45 | **rar1ko**: Turtle (MFR), Werewolf (FR), Fly-A-Pet Potion | **Stilver**: Haetae (FR) |
+| 17:45 | **Cwqxlly**: Chocolate Labrador ×18 | **vvsxlxx**: Ride-A-Pet Potion |
+| 17:45 | **0nly_D3ftt**: Strawberry Shortcake Bat Dragon (FR), Arctic Fox (FR) | **PurpleAngle4567**: Arctic Reindeer (FR) |
+| 17:45 | **Qu33nDQCrimsonO19932**: Hooray ×5 | **Lianana53**: Ride-A-Pet Potion ×4 |
+| 17:45 | **obvitiana**: Polar Bear (R) | **PATY_BLOY**: Moose Calf (FR) |
+| 17:45 | **MaxiMi_s**: 2026 Birthday Butterfly (M), Alicorn (N), Mummy Spider (M) | **Blekbere111**: Fly-A-Pet Potion |
+| 17:45 | **CHS119**: Ride-A-Pet Potion ×2 | **JeBoyJaden_7**: Alley Cat |
+| 17:45 | **HeartsForEli_1406**: Cow Calf (M) | **littlefelonies**: Spring Bunny Hood, Llamalush Purse Pet, Shark Swimcap, Pink Butterfly Wings, Gold Circle Glasses, Bear Hood, Burger Bun Hat, Bunny Ear Tiara |
+| 17:45 | **XiaoFaye1433**: Shadow Dragon (FR) | **ZzzTrades7**: Cryptid (NFR), Monkey King (FR), Unicorn Horn, Rain Cloud Hat, Crocodile, Undead Jousting Horse (NFR), African Wild Dog (R) |
+| 17:45 | **themilkeywayz**: Polar Bear (NFR), German Shepherd (N), Aussie Egg, Pet Handler Pro Certificate ×3 | **adoptrade12**: Honey Badger (N) |
+| 17:45 | **pKyNFgrdngx**: Honey Badger (N), Naga Dragon (M), Sunglider (MFR), Samoyed (MFR), Gumball Caterpillar (MR), Fool Egg | **adoptrade12**: Turtle (NFR) |
+| 17:45 | **marialovespupies**: Sushi Penguin | **Papitascongaseosa_xD**: Admin Abuse Box ×18 |
+| 17:45 | **IMAO_Kiy23ALT**: Fly-A-Pet Potion ×3, Goat (NFR) | **BlockJvBuilderKvRock**: Jester Dragon (N), Kangaroo |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
