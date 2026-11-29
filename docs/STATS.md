@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 01:41 UTC by the scrape workflow._
+_Updated 2026-11-29 01:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 01:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 27,518 | 2026-11-29T01:30 |
-| elve | 19 | 6,672 | 2026-11-29T01:31 |
+| amvgg | 19 | 27,782 | 2026-11-29T01:45 |
+| elve | 19 | 6,742 | 2026-11-29T01:46 |
 
-## AMVGG completed trades: 81,530 total
+## AMVGG completed trades: 81,566 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 404 |
+| 2026-11-29 | 440 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 01:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:36 | **Chocolatepancakes126**: Moon Viewing Bench, Lemonade Stand, Stygian Hang Glider, Sour Glider | **altaccount02037**: Ride-A-Pet Potion |
-| 01:36 | **anutik_awesome**: Kangaroo (FR), Husky | **waitwhatiforgor**: Border Collie (R), Slime (NR) |
-| 01:36 | **vennieemylove**: Tarsier (MR) | **dozyzen**: Latte Kitsune (FR), Cerberus (FR), Great Pyrenees (FR), Royal Palace Spaniel (R) |
-| 01:36 | **jenismybestiex**: S'mores Raccoon (MFR), Candicorn (FR) | **supportunicorns**: Yule Log Dog (MFR) |
-| 01:36 | **ItsAustin213**: German Shepherd, Skelicorn (M) | **luzmi119**: Jousting Horse |
-| 01:36 | **Tasya_creeper**: Fly-A-Pet Potion | **RainBOW_Vam47**: Gemstone Egg, Ride-A-Pet Potion, Hamster |
-| 01:36 | **adoptmejourney83**: Toaster Hat | **UNLIMITET01**: Arctic Fox (FR), Princess Carriage, Tiffany |
-| 01:36 | **FoxlaimYT**: Puddleducks Hood, Heart Hoverboard, Dragonfly, Lunar White Tiger, Lunar Ox, Sasquatch, Hydra, Witch's Caravan ×2 | **zzhziaa**: Ride-A-Pet Potion |
-| 01:36 | **cesarx_o**: Latte Kitsune | **themudwizard**: Crystal Egg ×17, Ride-A-Pet Potion |
-| 01:36 | **DuckyMuffinz**: Ride-A-Pet Potion | **TinyBunnyhere**: Paint Sealer ×18 |
-| 01:36 | **proxy_matt**: Border Collie (R), Ride-A-Pet Potion | **szoozin**: Tortoiseshell Guinea Pig |
-| 01:36 | **adoptmefan9928**: Blue Whale ×2, Admin Abuse Egg, Dark Choccybunny ×3 | **Djjdhdudhdydb**: Chihuahua |
-| 01:36 | **ExpertChipmunkPro**: Cryptid (MFR) | **minsun1313**: Frost Dragon (FR), Shadow Dragon (FR), Kangaroo (FR), Elf Hat |
-| 01:36 | **eledaxo**: Sweetheart Rat (M) | **AlphaTaToxicv1047**: Ride-A-Pet Potion ×5 |
-| 01:36 | **SophiaStormy136**: Crystal Egg ×18 | **JTBCTR**: Ride-A-Pet Potion |
+| 01:45 | **amvggaltaccxox**: Retired Egg ×5 | **GUODTIK**: Paint Sealer ×2 |
+| 01:45 | **Vanlyzn30**: Crystal Egg ×18 | **xcherryxblossomx129**: Ride-A-Pet Potion |
+| 01:45 | **1Biahsz_altx**: Ride-A-Pet Potion | **xcherryxblossomx129**: Irish Setter (M) |
+| 01:45 | **Mar56060**: Chocolate Chip Bat Dragon (NFR) | **patin568**: Crow (FR) |
+| 01:45 | **Vegueta32354rt4**: Gemstone Egg ×2 | **Tasya_creeper**: Ride-A-Pet Potion |
+| 01:45 | **IDFeelAnything**: Peachick ×4 | **themudwizard**: Ride-A-Pet Potion |
+| 01:45 | **itscatnoirpeople**: Lion Cub (R) | **itspartytime097**: Gemstone Egg ×10 |
+| 01:45 | **XxXlusebaXxXUwU**: Pupcicle, Pain au Chat, Fossa | **themudwizard**: Ride-A-Pet Potion |
+| 01:45 | **horrdolls**: Crow (FR), Chihuahua (M) | **incursura**: Giant Panda (FR), Spring Bunny Feet, Goat (R), Fallow Deer (R), Harp Seal (R), Ram (R) |
+| 01:45 | **munchaskyworld**: Strawberry Shortcake Bat Dragon (R) | **BigGirlieOu0**: Mermicorn (FR), Turtle (FR), Crocodile (FR), Ride-A-Pet Potion ×2 |
+| 01:45 | **bombasticbatti**: Rainbow Maker, Pet Handler Pro Certificate ×6 | **M4RC0S_R0SSI2**: Cow (NFR) |
+| 01:45 | **GioR7z**: Turtle (NFR), Arctic Dusk Dragon (NFR) | **kaylamicmi**: Catte (MFR), Christmas Pudding Pup (NFR), Rain Cloud Hat, Fly-A-Pet Potion |
+| 01:45 | **01_xPhysic**: Spring Bunny Hood | **25k_Robloxgamer**: Ride-A-Pet Potion ×5 |
+| 01:45 | **RelTrader**: Fly-A-Pet Potion ×2 | **Maybeimnotbig**: Octopus (NFR) |
+| 01:45 | **iiSadMango**: Turtle (NFR), Fly-A-Pet Potion | **Maybeimnotbig**: Cow (FR), Tiny Wings, Spring Bunny Hood, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
