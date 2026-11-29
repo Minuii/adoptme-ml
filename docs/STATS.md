@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 08:11 UTC by the scrape workflow._
+_Updated 2026-11-29 08:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 08:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 34,598 | 2026-11-29T08:00 |
-| elve | 19 | 8,351 | 2026-11-29T08:01 |
+| amvgg | 19 | 34,871 | 2026-11-29T08:15 |
+| elve | 19 | 8,379 | 2026-11-29T08:15 |
 
-## AMVGG completed trades: 82,834 total
+## AMVGG completed trades: 82,849 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 1,708 |
+| 2026-11-29 | 1,723 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 08:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:11 | **TheRukaa**: Copycat, Copycat (R) | **Omar2002548**: Moonlight Moth (MFR) |
-| 08:11 | **LVSXYUR1**: Ride-A-Pet Potion, Strawberry Shortcake Bow | **fabilikesyoux**: Spring Bunny Feet |
-| 08:11 | **Secret_Secretov321**: Ride-A-Pet Potion | **v4mphiraaa**: Millionaire Mansion |
-| 08:11 | **HoneyMochipuffile**: Goose (FR) | **Quizzaff**: Fly-A-Pet Potion ×17 |
-| 08:11 | **HoneyMochipuffile**: Chameleon (MR) | **XxLowkey_KenixX**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
-| 08:11 | **jeruhmifan555**: Arctic Reindeer (FR) | **Harry_I1**: Cow (FR) ×2 |
-| 08:11 | **BaconManBest128**: Siamese Cat (R), Unicorn Horn, 2022 Birthday Party Horn, 2022 Birthday Confetti Cannon, Tiny Wings | **JerryTheBaddest1**: Halo, Angel Wings |
-| 08:11 | **Chignug17**: Toasty Red Panda (MR) | **meowqeeeks**: Chocolate Dutch Guinea Pig (N) |
-| 08:11 | **Lunathegreek**: Dango Penguins (R), Pandaguin Glooptodog (M), 2026 Birthday Butterfly (M), Clumpty (M), Crimson Cape (N), Irish Setter (N), Moonpine (N), Cattuccino | **s_saturne**: Phantom Dragon (R) |
-| 08:11 | **peppeRBXx**: Count Slothula (N) | **ksMW846**: Fly-A-Pet Potion, Electric Hornet |
-| 08:11 | **q0a_q0a**: Halloween Black Mummy Cat (N), Three Blind Mice, Cattuccino ×4, Pandaguin Glooptodog ×6, Grinmoire, California Condor, Mummy Spider | **ksMW846**: Ride-A-Pet Potion |
-| 08:11 | **syavcas**: Garden Egg, Ancient Dragon ×2, Alicorn, Huntsman Robin ×2, Bubblegeist, Fire Stallion, Purrowl | **ksMW846**: Ride-A-Pet Potion |
-| 08:11 | **bear_OwU**: Velvet Fuchsia Mega Neon Paint, Paint Sealer ×3 | **Sky_light1853**: Hooray Pink Mega Neon Paint |
-| 08:11 | **Sierraplays286**: Fly-A-Pet Potion | **CAXAPOK_1122332**: Dango Penguins |
-| 08:11 | **pxrczl**: Cherry-On-Top, Spring Bunny Hood, Ride-A-Pet Potion | **Stephanie58241**: Halo |
+| 08:15 | **Zuziaeloelo320**: Ride-A-Pet Potion | **daanz2**: Ice Cream Stroller |
+| 08:15 | **anjhienicole00**: Kitsune (R), Billy Goat, Zodiac Minion Chick, Pandaguin Glooptodog (N), Golden Unicorn, Golden Dragon, Stray Cat Dragon, Purrowl | **z4ni_X**: Ride-A-Pet Potion ×2 |
+| 08:15 | **KITTYKITTY1234567888**: Ice Cream Cone Hat, Mini Schnauzer (N), Red Dutch Guinea Pig, Jousting Horse, Alley Cat | **klxchzz**: Tilcayo |
+| 08:15 | **megasupper_profi**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×4 | **Zydac1**: Arctic Reindeer (FR) |
+| 08:15 | **grijfe8r**: Hooray ×8 | **XxLowkey_KenixX**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
+| 08:15 | **xavspup**: Alpaca (R) | **arcticalarc**: Rain Cloud Hat, Crocodile (FR) |
+| 08:15 | **bypalmas**: Monkey King (R) | **xJI_CHx**: Zombie Wolf (MFR) |
+| 08:15 | **lili270811**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion ×5 | **groplopop1**: Sugar Glider (FR) |
+| 08:15 | **Lxdyxx**: Siamese Cat (N), Tiny Wings, Irish Water Spaniel | **angelina_kor13**: Chocolate Chip Bat Dragon (FR) |
+| 08:15 | **moral608**: Sugar Glider (FR) | **Polina0_queen9**: Munchkin Cat, Fallow Deer (R), Dango Penguins (R), Dragonfruit Fox (R) ×2, Dragonfruit Fox, Ride-A-Pet Potion ×3 |
+| 08:15 | **Rimenyi**: Glormy Hound (N) | **sleepy_4ng3l**: Arctic Fox |
+| 08:15 | **SophiaStormy136**: Crystal Egg ×18 | **sprivdella**: Ride-A-Pet Potion |
+| 08:15 | **DreamTeamL0ve**: Arctic Fox (R), Cerberus (MFR), Aurora Fox, Frost Fury (FR), Jester Dragon (FR), Halloween White Ghost Dragon | **ilykamrin**: Chocolate Chip Bat Dragon (FR) |
+| 08:15 | **azAzjdkjezdkfdcjf**: Shetland Pony Light Brown (R) | **MARGARITA_2490**: Quokka |
+| 08:15 | **x3mzv**: Monkey King (FR), Strawberry Shortcake Bat Dragon (FR) | **Zydac1**: Dalmatian (FR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
