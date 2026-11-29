@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 01:56 UTC by the scrape workflow._
+_Updated 2026-11-29 02:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 01:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 27,782 | 2026-11-29T01:45 |
-| elve | 19 | 6,742 | 2026-11-29T01:46 |
+| amvgg | 19 | 28,056 | 2026-11-29T02:00 |
+| elve | 19 | 6,806 | 2026-11-29T02:01 |
 
-## AMVGG completed trades: 81,601 total
+## AMVGG completed trades: 81,628 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 475 |
+| 2026-11-29 | 502 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 01:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:56 | **xXDestroyerCatXx**: Yule Log Dog (MFR), Naughty Mistletroll (MFR) | **Aerolinfinity**: Strawberry Shortcake Bat Dragon (FR) |
-| 01:56 | **addidas1133**: Ride-A-Pet Potion ×2, Bee, Monkey | **kittyrocksi**: Rain Boots |
-| 01:56 | **meow_cat2310**: Fairy Bat Dragon (FR) | **kittyrocksi**: Alpaca |
-| 01:56 | **medineDeTr1**: Dragonfruit Fox (MFR) | **waitwhatiforgor**: Jester Dragon (NFR), Cabbit (R), Cotton Candy Hat, Vermilion Butterfly |
-| 01:56 | **4URANZ3**: Munchkin Cat (NFR), Ride-A-Pet Potion | **babibunn11**: Peppermint Penguin (FR) |
-| 01:51 | **Jayjor2712**: Moon Rabbit (MFR) | **V3ndetta_3**: Ostrich (M), Malaysian Tapir (M), Copycat |
-| 01:51 | **RainBOW_Vam47**: Fly-A-Pet Potion ×3 | **Lqvari**: Christmas Pudding Pup |
-| 01:51 | **jilljaz**: Siamese Cat (FR), Unicorn Horn, Christmas Pudding Pup | **Lqvari**: Majestic Pony (MFR) |
-| 01:51 | **ch4rdmar1ex**: Count Slothula | **Darihkc**: Pain au Chat |
-| 01:51 | **Dessertsandfoods**: Mini Pig (NFR), Peppermint Penguin (NFR) | **z1_u1**: Cryptid (NFR) |
-| 01:51 | **narcicil654**: Strawberry Shortcake Bat Dragon (R), Cabbit (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Vianney04_04**: Cryptid (FR) |
-| 01:51 | **lola_swiet**: Hooray Pink Mega Neon Paint ×2 | **Solecitalamasbonita**: Fly-A-Pet Potion |
-| 01:51 | **wjredmind**: Owlbear, Lavender Dragon (R), Lavender Dragon, Diamond Hamster ×2, Royal Corgi ×2, Mini Schnauzer ×2, German Shepherd ×4, Red Sand Dollar, Apple Owl ×3, Burger Bear | **Babyofy5**: Munchkin Cat (R), Munchkin Cat, Lion Cub (R), Zombie Buffalo (FR) |
-| 01:51 | **fenix085L**: Unicorn | **Witchperson98**: Ride-A-Pet Potion |
-| 01:51 | **iuliandia**: Cattuccino (N) ×2 | **Dashweflyyy**: Crystal Egg ×17 |
+| 02:00 | **Pawwzzed**: Undead Jousting Horse (FR), Jekyll Hydra (FR), Dilophosaurus (M) | **hambroger123**: Arctic Reindeer (FR) |
+| 02:00 | **Etherpixie4321**: Bat Dragon (NFR), Rainbow Maker, Unicorn Backpack | **cxar_25**: Hedgehog (MFR), Giraffe (FR), Dalmatian (MFR) |
+| 02:00 | **Sofi02575**: Strawberry Shortcake Bat Dragon (MFR) | **Edgar_vega0**: Mini Pig (MFR), Ram (MFR), Ermine (MFR), Spring Bunny Hood, Ride-A-Pet Potion |
+| 02:00 | **wjredmind**: Moose Calf, Chocolate Dutch Guinea Pig ×3, Capricorn (FR) ×3, Albino Monkey (FR), Robo Dog (FR), Golden King Penguin (R), Frostclaw (R), Kiwi Kiwi, Burger Bear, Great Pyrenees ×2, Toy Monkey, Firefly, Unicorn | **Babyofy5**: Caterpillar ×2, Munchkin Cat, Lion Cub (R) |
+| 02:00 | **0hhNatalia**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
+| 02:00 | **Bika_1234886**: Paint Sealer ×18 | **STAZ638**: Ride-A-Pet Potion |
+| 02:00 | **lollipopleah7861**: Koi Carp ×2, Halloween Evil Dachshund | **Babyofy5**: Black Macaque |
+| 02:00 | **belowstayed**: Silverback Gorilla (MFR), Munchkin Cat (MFR), Hot Doggo (FR), Crocodile (FR) | **MonkeyFox456**: Frostbite Bear (MFR) |
+| 02:00 | **tisha_sally**: Hooray | **DwWsHZ_2003**: Ride-A-Pet Potion |
+| 02:00 | **cakilla28**: Chocolate Dutch Guinea Pig (MR) | **nenerod23**: S'mores Raccoon (MR), Munchkin Cat |
+| 02:00 | **MPJ1110**: Unicorn Horn | **Liza10kis**: Candyfloss Chick (FR) |
+| 02:00 | **abbyissocool_lol**: Crystal Egg ×5 | **Ashandkia53**: General Sheepdog |
+| 02:00 | **CahayaTimurBarat**: Nessie (R) | **lukaandrad**: Fly-A-Pet Potion ×3 |
+| 02:00 | **Lifesword_PlaysYT**: Ride-A-Pet Potion | **Realunbothrd**: Crystal Egg ×18 |
+| 02:00 | **lovealleycats**: Unicorn Horn | **TrueGemz**: Fly-A-Pet Potion ×11 |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
