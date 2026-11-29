@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 01:46 UTC by the scrape workflow._
+_Updated 2026-11-29 01:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 01:46 UTC by the scrape workflow._
 | amvgg | 19 | 27,782 | 2026-11-29T01:45 |
 | elve | 19 | 6,742 | 2026-11-29T01:46 |
 
-## AMVGG completed trades: 81,566 total
+## AMVGG completed trades: 81,601 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 440 |
+| 2026-11-29 | 475 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 01:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:45 | **amvggaltaccxox**: Retired Egg ×5 | **GUODTIK**: Paint Sealer ×2 |
-| 01:45 | **Vanlyzn30**: Crystal Egg ×18 | **xcherryxblossomx129**: Ride-A-Pet Potion |
-| 01:45 | **1Biahsz_altx**: Ride-A-Pet Potion | **xcherryxblossomx129**: Irish Setter (M) |
-| 01:45 | **Mar56060**: Chocolate Chip Bat Dragon (NFR) | **patin568**: Crow (FR) |
-| 01:45 | **Vegueta32354rt4**: Gemstone Egg ×2 | **Tasya_creeper**: Ride-A-Pet Potion |
-| 01:45 | **IDFeelAnything**: Peachick ×4 | **themudwizard**: Ride-A-Pet Potion |
-| 01:45 | **itscatnoirpeople**: Lion Cub (R) | **itspartytime097**: Gemstone Egg ×10 |
-| 01:45 | **XxXlusebaXxXUwU**: Pupcicle, Pain au Chat, Fossa | **themudwizard**: Ride-A-Pet Potion |
-| 01:45 | **horrdolls**: Crow (FR), Chihuahua (M) | **incursura**: Giant Panda (FR), Spring Bunny Feet, Goat (R), Fallow Deer (R), Harp Seal (R), Ram (R) |
-| 01:45 | **munchaskyworld**: Strawberry Shortcake Bat Dragon (R) | **BigGirlieOu0**: Mermicorn (FR), Turtle (FR), Crocodile (FR), Ride-A-Pet Potion ×2 |
-| 01:45 | **bombasticbatti**: Rainbow Maker, Pet Handler Pro Certificate ×6 | **M4RC0S_R0SSI2**: Cow (NFR) |
-| 01:45 | **GioR7z**: Turtle (NFR), Arctic Dusk Dragon (NFR) | **kaylamicmi**: Catte (MFR), Christmas Pudding Pup (NFR), Rain Cloud Hat, Fly-A-Pet Potion |
-| 01:45 | **01_xPhysic**: Spring Bunny Hood | **25k_Robloxgamer**: Ride-A-Pet Potion ×5 |
-| 01:45 | **RelTrader**: Fly-A-Pet Potion ×2 | **Maybeimnotbig**: Octopus (NFR) |
-| 01:45 | **iiSadMango**: Turtle (NFR), Fly-A-Pet Potion | **Maybeimnotbig**: Cow (FR), Tiny Wings, Spring Bunny Hood, Ride-A-Pet Potion |
+| 01:56 | **xXDestroyerCatXx**: Yule Log Dog (MFR), Naughty Mistletroll (MFR) | **Aerolinfinity**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:56 | **addidas1133**: Ride-A-Pet Potion ×2, Bee, Monkey | **kittyrocksi**: Rain Boots |
+| 01:56 | **meow_cat2310**: Fairy Bat Dragon (FR) | **kittyrocksi**: Alpaca |
+| 01:56 | **medineDeTr1**: Dragonfruit Fox (MFR) | **waitwhatiforgor**: Jester Dragon (NFR), Cabbit (R), Cotton Candy Hat, Vermilion Butterfly |
+| 01:56 | **4URANZ3**: Munchkin Cat (NFR), Ride-A-Pet Potion | **babibunn11**: Peppermint Penguin (FR) |
+| 01:51 | **Jayjor2712**: Moon Rabbit (MFR) | **V3ndetta_3**: Ostrich (M), Malaysian Tapir (M), Copycat |
+| 01:51 | **RainBOW_Vam47**: Fly-A-Pet Potion ×3 | **Lqvari**: Christmas Pudding Pup |
+| 01:51 | **jilljaz**: Siamese Cat (FR), Unicorn Horn, Christmas Pudding Pup | **Lqvari**: Majestic Pony (MFR) |
+| 01:51 | **ch4rdmar1ex**: Count Slothula | **Darihkc**: Pain au Chat |
+| 01:51 | **Dessertsandfoods**: Mini Pig (NFR), Peppermint Penguin (NFR) | **z1_u1**: Cryptid (NFR) |
+| 01:51 | **narcicil654**: Strawberry Shortcake Bat Dragon (R), Cabbit (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Vianney04_04**: Cryptid (FR) |
+| 01:51 | **lola_swiet**: Hooray Pink Mega Neon Paint ×2 | **Solecitalamasbonita**: Fly-A-Pet Potion |
+| 01:51 | **wjredmind**: Owlbear, Lavender Dragon (R), Lavender Dragon, Diamond Hamster ×2, Royal Corgi ×2, Mini Schnauzer ×2, German Shepherd ×4, Red Sand Dollar, Apple Owl ×3, Burger Bear | **Babyofy5**: Munchkin Cat (R), Munchkin Cat, Lion Cub (R), Zombie Buffalo (FR) |
+| 01:51 | **fenix085L**: Unicorn | **Witchperson98**: Ride-A-Pet Potion |
+| 01:51 | **iuliandia**: Cattuccino (N) ×2 | **Dashweflyyy**: Crystal Egg ×17 |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
