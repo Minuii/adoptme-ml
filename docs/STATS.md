@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 16:41 UTC by the scrape workflow._
+_Updated 2026-11-29 16:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 16:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 44,170 | 2026-11-29T16:30 |
-| elve | 19 | 10,795 | 2026-11-29T16:31 |
+| amvgg | 19 | 44,455 | 2026-11-29T16:45 |
+| elve | 19 | 10,897 | 2026-11-29T16:46 |
 
-## AMVGG completed trades: 85,497 total
+## AMVGG completed trades: 85,531 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 4,371 |
+| 2026-11-29 | 4,405 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 16:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:40 | **Lili58320**: Stingray ×2, Tegu (N), Maleo Bird, Mongoose, Flying Fish, Classic Teapot ×2, Chick, Bullfrog, Triceratops ×2, Tawny Frogmouth ×2, Ratatoskr | **batton0955**: Ride-A-Pet Potion |
-| 16:40 | **vupxric**: Arctic Reindeer (FR) ×2, Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **paulivess**: Chocolate Chip Bat Dragon (NFR) |
-| 16:40 | **waitwhatiforgor**: Alley Cat (NR), Dango Penguins, Fly-A-Pet Potion | **AnaLuvsMoths**: Glormy Leo (N) |
-| 16:40 | **EricCasper**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **kkyn6**: Ballet Swan |
-| 16:40 | **dinopengu4**: Crystal Egg ×14 | **vtsqwert**: Ride-A-Pet Potion |
-| 16:40 | **waitwhatiforgor**: Wolpertinger (NFR) | **Wasgehtabbb10**: Ride-A-Pet Potion |
-| 16:40 | **BabyBacon_PoorSad**: Gingerbread Mansion, Christmas Pudding House, Admin Abuse Egg ×6 | **Layanzuhair2020**: Ride-A-Pet Potion |
-| 16:40 | **cutepetitenoah**: Kangaroo (FR) ×2, Toucan (NFR) | **bad_boss1235**: Blue Ringed Octopus (MFR), Turtle (FR) |
-| 16:40 | **hoyuwy21**: Crystal Egg ×18 | **rainbow10209342**: Ride-A-Pet Potion |
-| 16:40 | **Aimep3apesta**: Strawberry Shortcake Bat Dragon (FR), Fairy Bat Dragon (FR), Siamese Cat (NFR) | **Anelchik_i**: Candicorn (MFR) |
-| 16:40 | **o1Vanaty**: Copycat | **lovkirby**: Ride-A-Pet Potion ×5 |
-| 16:40 | **Selus76**: Admin Vision Cap | **Evachka_Soloveva**: St Bernard (NFR) |
-| 16:40 | **gbhdnnv090**: Arctic Fox (FR), Ride-A-Pet Potion ×4 | **thelorentt1**: Crocodile (FR) |
-| 16:40 | **franfrann09**: Strawberry Shortcake Bat Dragon (FR) | **happytradingstrawb**: Alley Cat (MFR) |
-| 16:40 | **bri5hellokitty**: Crow (FR), Munchkin Cat (R), Woolly Mammoth (NR), Zombie Wolf, Ride-A-Pet Potion | **peyy2cool**: Parrot (FR) |
+| 16:45 | **Angi_2oo7**: Brown Bear (MFR), Great Pyrenees (MFR), Reindeer (MFR) | **maxim51154**: Cabbit (NFR) |
+| 16:45 | **teryyyrttgfy**: Flaming Zebra (MFR) | **zakytakynooob**: Toaster Hat |
+| 16:45 | **Okxdquieneres**: Spring Bunny Hood | **FxnGxrly**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 16:45 | **iLuvS4nrio**: Arctic Fox (MFR), Spring Bunny Hood | **vtoriii0**: Arctic Fox (M) |
+| 16:45 | **ismejenny134**: Gemstone Egg ×2 | **FrostyLife8382**: Ride-A-Pet Potion |
+| 16:45 | **hxtiex2**: Peppermint Penguin (MFR), Strawberry Shortcake Bat Dragon (MFR), Cryptid (FR) | **TANSKlN**: Bat Dragon (FR) |
+| 16:45 | **luxsdomain**: Arctic Fox (FR) | **Cosmo_syx**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
+| 16:45 | **milkiway0334**: Ride-A-Pet Potion | **hoyuwy21**: Crystal Egg ×18 |
+| 16:45 | **Dysinsi3000**: Chocolate Dutch Guinea Pig, Maine Coon, Snowball Pug | **Chaz_Kia**: Chocolate Dutch Guinea Pig (R) |
+| 16:45 | **7mariam8aliy**: Purrowl (M), Irish Setter (M) | **nainalt5**: Cattuccino (M) |
+| 16:45 | **rr3llyya**: Chocolate Dutch Guinea Pig, Hare (R), Ride-A-Pet Potion | **wika098725**: Fallow Deer (R) |
+| 16:45 | **XxLovelyEvanxX**: Blue Dog (R), Candicorn, Koi Carp | **fressdil**: Fairy Bat Dragon (FR) |
+| 16:45 | **modelosbuildyourdin**: Parrot (FR), Flamingo (R), Kangaroo (FR), Golden Penguin (NFR) | **vTrustedSaviour**: Owl (FR) |
+| 16:45 | **lexiidanger8**: Gibbon (MR) | **joustin_89224**: Ride-A-Pet Potion |
+| 16:45 | **VeranikaDragon**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4, Starfish ×2, Gummy Guana | **moonstr3ck**: Pig (FR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
