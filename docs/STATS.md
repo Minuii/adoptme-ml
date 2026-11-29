@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 12:01 UTC by the scrape workflow._
+_Updated 2026-11-29 12:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 12:01 UTC by the scrape workflow._
 | amvgg | 19 | 39,052 | 2026-11-29T12:00 |
 | elve | 19 | 9,432 | 2026-11-29T12:01 |
 
-## AMVGG completed trades: 83,870 total
+## AMVGG completed trades: 83,923 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 2,744 |
+| 2026-11-29 | 2,797 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 12:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:00 | **megasupper_profi**: Cherry-On-Top | **funbunicake**: Fairy Bat Dragon (FR), Ride-A-Pet Potion |
-| 12:00 | **irisjgh6**: Ride-A-Pet Potion | **SoShark1**: Hooray Pink Mega Neon Paint |
-| 12:00 | **creepygamer1256**: Parrot (NFR), Lion (NR), Fly-A-Pet Potion | **cutesygabss**: Parrot, Owl |
-| 12:00 | **Spralliiig**: Arctic Fox (R) | **Alica1pro4**: Ride-A-Pet Potion ×8 |
-| 12:00 | **Enhypen_is7obvii**: Pupcicle (N) | **Mintsnpowder**: Chihuahua ×5 |
-| 12:00 | **whereismyl0ver**: Tarsier | **itsme_zanana**: Crystal Egg ×6 |
-| 12:00 | **TrueGemz**: Cryptid (NFR) | **W1NT3R_991224**: Rainbow Maker, Cherry-On-Top ×2, 2022 Birthday Party Hat, 2022 Birthday Cake ×2, Unicorn Horn, Rain Cloud Hat |
-| 12:00 | **dsxzv567**: Kangaroo (FR) | **Sofixiskiller**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
-| 12:00 | **AllDogsIsSmart**: Fairy Bat Dragon (FR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2 | **Aghsgehsn**: Cow (FR) |
-| 12:00 | **scl4w**: Count Slothula (M), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **namerb11**: Kangaroo (FR) |
-| 12:00 | **ssundylan**: Kangaroo (FR), Albino Monkey (FR) | **VENOM_91049**: Cherry-On-Top, Pink Cat Ear Headphones, Jeff's Nametag, Banana Hat, Aviator Hat |
-| 12:00 | **boicomapotraby**: 2022 Birthday Party Horn | **1tsNotVal**: Caterpillar (FR) |
-| 12:00 | **Fahjiko_543017**: Cow (R), Rotating Periscope, Woodland Cradle Stroller, Hover Stroller, Paint Sealer | **CC_CreepyClown11**: Goose (R) |
-| 12:00 | **29Lhey**: Kangaroo (FR) | **20BG11**: Unicorn Horn |
-| 12:00 | **dogtocrowadopt1**: Pelican | **Sour_L3mon34**: Toaster Hat, Pig (FR), Puffin, Fly-A-Pet Potion |
+| 12:11 | **kamiltopejdk**: Ride-A-Pet Potion | **Neroushi**: Waffle Wyrm (M) |
+| 12:11 | **nastyaswaga057**: Strawberry Shortcake Bat Dragon (R) | **Zuminkikiki**: Chocolate Chip Bat Dragon (FR) |
+| 12:11 | **nexdaee**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion | **wiirex12o2**: Strawberry Shortcake Bat Dragon (FR) |
+| 12:11 | **flqraaa06**: Pain au Chat ×2, Starfish (N), Huntsman Robin | **HelloPiggiiiZi**: Ride-A-Pet Potion |
+| 12:11 | **CloudAMs**: Crystal Egg ×18 | **BIGPOLKABOSS**: Ride-A-Pet Potion |
+| 12:11 | **ishibana0967**: Unicorn | **gghio885**: Ride-A-Pet Potion |
+| 12:11 | **dsxzv567**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **megasupper_profi**: Cow (FR) |
+| 12:11 | **Alexnaza82**: Hooray Pink Mega Neon Paint, Ponytail | **V0RTI0X3TINEE**: Frosty Glow Mega Neon Paint |
+| 12:11 | **Poppycatplays909**: Silverback Gorilla (MFR), Sea Slug (FR), Dragonfruit Fox | **noaboa678**: Bald Eagle (MFR) |
+| 12:11 | **pixelbabyXx**: Frost Fury (FR), Magic House Door | **i111kwm**: Copycat (R) |
+| 12:11 | **iaMatthieu1**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×2 | **fehrec**: Arctic Dusk Dragon (MFR) |
+| 12:11 | **otonite7**: Werewolf (NR), Winged Tiger (NFR), Christmas Pudding Pup, Badger (MFR) | **leruval**: Evil Unicorn (FR) |
+| 12:11 | **0MoonlitXMeadow0**: Arctic Reindeer (FR) ×2 | **Its1Slipp**: Hot Doggo (R), Cow (FR), Peppermint Penguin (F), Elephant (R) |
+| 12:11 | **CloudAMs**: Crystal Egg ×18 | **lunweup**: Ride-A-Pet Potion |
+| 12:11 | **bambivert**: Munchkin Cat (NFR), Ballet Swan (NFR), Ride-A-Pet Potion | **Markopolisen9**: Siamese Cat (NR), Kitty Bat (NFR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
