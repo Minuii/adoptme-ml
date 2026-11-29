@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 01:16 UTC by the scrape workflow._
+_Updated 2026-11-29 01:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 01:16 UTC by the scrape workflow._
 | amvgg | 19 | 27,239 | 2026-11-29T01:15 |
 | elve | 19 | 6,626 | 2026-11-29T01:15 |
 
-## AMVGG completed trades: 81,429 total
+## AMVGG completed trades: 81,454 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 303 |
+| 2026-11-29 | 328 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 01:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:15 | **gag_gaag**: Frostbite Bear (R), Silverback Gorilla, Border Collie (R), Pig (R), Chihuahua (M), Ice Cream Hermit Crab (N), Velocirooster, Glacier Moth (R), Banana Hat, Golden Walrus Crown, Pig (FR) | **cutesybrookex**: Munchkin Cat (MFR) |
-| 01:15 | **wskdaks**: Pig (R) | **Tomas_will18**: Frost Fury (FR), Jester Dragon (R) |
-| 01:15 | **swxtdxl**: Crocodile (R), Shark Puppy (NR), Frost Unicorn (NR), Jekyll Hydra (NFR), Sugar Axolotl (NFR), Pirate Ghost Capuchin Monkey (R), Haetyphoon (R), Silverback Gorilla (NFR), Silverback Gorilla (MFR), Zombie Buffalo (R), Cherry-On-Top, Bush Elephant (R), Black-Chested Pheasant (R) | **MrRibu**: Chocolate Chip Bat Dragon (MFR) |
-| 01:15 | **00Marina007**: Kangaroo (FR), Kangaroo (NFR), Copycat (N) | **TMDung20**: Arctic Reindeer (FR) |
-| 01:15 | **hannawoo**: Arctic Fox (FR) | **oxuisu**: Mrs. Whiskerpips (MFR), Kid Goat (MFR) |
-| 01:15 | **shotvzn**: Hooray | **Kir4kaa**: Ride-A-Pet Potion |
-| 01:15 | **cherry_blast2**: Ride-A-Pet Potion | **TinyBunnyhere**: Paint Sealer ×18 |
-| 01:15 | **Arilovesyou1232**: Toaster Hat | **MiLkas_20111**: Snow Monkey (N) |
-| 01:15 | **Exleer**: Retired Egg ×5 | **24hourstoturkey**: Ancient Dragon |
-| 01:15 | **Viper_phyco**: African Wild Dog (FR) | **Snow_micasita**: Siamese Cat (MFR), Fly-A-Pet Potion |
-| 01:15 | **dr1foreman**: Hedgehog (FR) | **C4K3YK1TTEN**: Christmas Pudding Pup (MFR), Santa Hat, Ride-A-Pet Potion, Pupcicle |
-| 01:11 | **rosekerline**: Strawberry Shortcake Bat Dragon (MFR), Unicorn Horn, Fly-A-Pet Potion ×3, Spring Bunny Hood | **wx8zqxx**: Safari Egg, Owl (FR) |
-| 01:11 | **3x4_Jenna**: Pig (R), Frost Fury (R), Shark Puppy ×2 | **N0ugatt**: Goose (FR) |
-| 01:11 | **himikoToga447**: Parrot (FR), Candicorn (R), Ride-A-Pet Potion | **vinifoxybr32**: Hedgehog (FR), Arctic Reindeer (FR) |
-| 01:11 | **smooike**: Crystal Egg ×18 | **Ashandkia53**: Ride-A-Pet Potion |
+| 01:20 | **ssuinzx**: Cow (NFR) ×2, Cow (FR), Fly-A-Pet Potion ×15 | **M4RC0S_R0SSI2**: Owl (FR) |
+| 01:20 | **sleepy_seji**: Cabbit (FR), Pig (R) | **praisezurxx**: Mini Pig |
+| 01:20 | **Trqshtalk**: Shadow Dragon (FR), Arctic Reindeer (NFR), Rainbow Maker, Ram (MFR), Turtle (R) ×2, 2022 Birthday Confetti Cannon, Santa Hat | **Jaxonbro8292720**: Cryptid (MFR) |
+| 01:20 | **dashekk1**: Arctic Reindeer (FR) | **nabi_tci**: Strawberry Shortcake Bat Dragon (FR), Lion Cub (R) |
+| 01:20 | **alacorn13**: Crow (NFR) | **cazzy123abc**: Tortoiseshell Guinea Pig (MFR), Chocolate Chip Bat Dragon (FR), Rain Cloud Hat, Panda (NR) |
+| 01:20 | **0live2oo9**: Matcha Cat (MFR), Munchkin Cat (MFR) ×2, Sushi Penguin (MFR), Unicorn Horn, 2022 Birthday Cupcake Shoes, Panda (MFR), Toaster Hat ×2, Tiny Wings, Pain au Chat (M), Bunny Swirl (M), Ride-A-Pet Potion | **disapp6ar**: Strawberry Shortcake Bat Dragon (MFR) |
+| 01:20 | **StanRayBaby**: Fly-A-Pet Potion, Ride-A-Pet Potion | **VId3d0tw0**: Skelicorn (M) |
+| 01:20 | **MegaPoslaTV**: Feesh (MR) | **PixiePawsTrade**: Ride-A-Pet Potion ×6 |
+| 01:20 | **flweersaritaa**: Spring Bunny Feet, Flaming Fox (R), Bunny (M) ×2 | **vikwpy**: Spring Bunny Hood |
+| 01:20 | **liofe1**: Matcha Cat | **fayesweet13**: Ice Cream Cone Hat |
+| 01:20 | **SimplyPokee**: Owl (FR) | **divineproblem**: Diamond Butterfly (NFR), Zombie Wolf (MFR) |
+| 01:20 | **zxl0106**: Ride-A-Pet Potion | **kemoee22**: Hooray |
+| 01:20 | **aff6ctionnn**: Fly-A-Pet Potion | **fabrielpanapro**: Ride-A-Pet Potion ×2 |
+| 01:20 | **0hhNatalia**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
+| 01:20 | **Shynisocool**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
