@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 19:31 UTC by the scrape workflow._
+_Updated 2026-11-29 19:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 19:31 UTC by the scrape workflow._
 | amvgg | 19 | 47,574 | 2026-11-29T19:30 |
 | elve | 19 | 11,702 | 2026-11-29T19:31 |
 
-## AMVGG completed trades: 86,520 total
+## AMVGG completed trades: 86,556 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 5,394 |
+| 2026-11-29 | 5,430 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 19:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:30 | **pinponkgoku2**: Matcha Cat | **fresas7261**: Ice Cream Cone Hat |
-| 19:30 | **calzondeawa**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×8, Diamond Hummingbird, Prismatic Butterfly | **Hokky_q**: Turtle (FR) |
-| 19:30 | **LanaHaus**: Amethyst Penguin, Siamese Cat (MFR), Munchkin Cat (MFR), Tiny Wings | **1vkx3**: Crow (NFR) |
-| 19:30 | **nestinas**: Catte | **ALTERNATIVEACCKAY**: Ride-A-Pet Potion |
-| 19:30 | **alanwalker142582**: Unicorn (MFR), Happy Duckling ×2, Black Macaque, Seabed Creeper, Skelicorn ×4 | **blondie_gomez**: Elephant (FR) |
-| 19:30 | **sleepqo**: Polar Bear (MFR) | **ADOREKAIXO**: Brown Bear (MFR) |
-| 19:30 | **GAV_6066**: Border Collie | **Shqwty_1maan**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×8, Ram |
-| 19:30 | **RBstela**: Arctic Fox (FR), Ride-A-Pet Potion | **hello392919**: Astronaut Gorilla (NR), Red Squirrel (NFR) |
-| 19:30 | **Peyton_kitty1010**: Ride-A-Pet Potion | **hoyuwy21**: Crystal Egg ×18 |
-| 19:30 | **Itscassiehere1**: Sheeeeep (MFR), Pet Handler Pro Certificate, Ride-A-Pet Potion | **CallMehJayGurl**: Christmas Pudding Pup (MFR) |
-| 19:30 | **Koshka_unicore**: Ride-A-Pet Potion | **mlpenjoyerminilop**: Frog ×2, Skelicorn, Glormy Crab, Mexican Wolf (N) |
-| 19:30 | **q_culvs**: Christmas Pudding Pup (MFR), Cow (R), Business Monkey (MFR), Brown Springer Spaniel (MFR), Apple Owl (MFR), Peach Owl (MFR), Panda (MFR), Binturong (MFR), Great Pyrenees (MFR) ×2, Pain au Chat (MFR), Unicorn (MFR), Musk Ox (MFR), Albino Bat (MFR), Squid (MR), Albino Monkey (FR) | **kaylamicmi**: Crow (NFR) |
-| 19:30 | **aqtherss**: German Shepherd (MR) | **Matejusko789**: Spring Bunny Hood, Spring Bunny Feet, Bandicoot (MFR), Snowball Pug (MR), Maine Coon (M) |
-| 19:30 | **ishibana0967**: Unicorn ×5 | **Cosmo_syx**: Ride-A-Pet Potion ×5 |
-| 19:30 | **veilcryn**: Rat (MFR) | **Piranhasbiteu**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 19:41 | **b4rking4u**: Cryptid (FR), Siamese Cat (R), Ice Cream Cone Hat, Tiny Wings | **xyudrocher666**: Haetae |
+| 19:41 | **Aslyloving123**: Kiwi Kiwi, Ghost Bunny, Business Monkey, Hooray ×2 | **Dashechka168**: Ride-A-Pet Potion ×4 |
+| 19:41 | **Cat_cat4445**: River Otter (M), Samoyed (N), Chestnut Glyptodon (N), Unicorn Ducky, Stygian Owl, Clementine Owl, Mrs. Whiskerpips ×2, Sasquatch, Narwhal, Ginger Cat (NR) | **Bunnliix**: Snow Monkey |
+| 19:41 | **beaaarr2**: Polar Bear (R) | **Sofikssss83**: Fly-A-Pet Potion ×2 |
+| 19:41 | **WillowpillowpiggyWL**: Peppermint Penguin (FR), Ride-A-Pet Potion | **cupcake95312alt**: Border Collie (FR), Border Collie, Unicorn (NFR) |
+| 19:41 | **PRODAZA_STARPETS**: Fly-A-Pet Potion, Ride-A-Pet Potion ×15 | **Vitek_228666**: Kangaroo (FR) |
+| 19:41 | **Vitek_228666**: Pig (FR) | **gdgcsgo**: Ride-A-Pet Potion ×10 |
+| 19:41 | **hoyuwy21**: Crystal Egg ×18 | **hugsformy_sisfinjaa**: Ride-A-Pet Potion |
+| 19:41 | **qbhd_zoo**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Bat Wings | **Bebra_3454ru**: Ice Cream Cone Hat |
+| 19:41 | **BrittanyLynne2002**: Blue Boohoo Mega Neon Paint, Paint Sealer | **nesslixi**: Hooray Pink Mega Neon Paint |
+| 19:41 | **Negative_idk**: Arctic Reindeer (NFR), Cabbit (FR) | **Vladi5rt9**: Crow (FR) |
+| 19:41 | **gbhdnnv090**: Chocolate Dutch Guinea Pig (R) | **Vunogradovapolina**: Fly-A-Pet Potion |
+| 19:41 | **Vlakuu**: Ride-A-Pet Potion, Pet Handler Pro Certificate | **malnokeyo**: Latte Kitsune (R), Pain au Chat, Christmas Spirit |
+| 19:41 | **Girl150400**: Mummy Spider (M), Red Panda Ducky (M) | **CursedWitigo**: Ride-A-Pet Potion, Cracked Egg ×2, Fairytale Egg ×4 |
+| 19:41 | **Girl150400**: Sandbox Island, Squid, Mr. Whiskerpips | **smartfor_Alex**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
