@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 01:25 UTC by the scrape workflow._
+_Updated 2026-11-29 01:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 01:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 27,239 | 2026-11-29T01:15 |
-| elve | 19 | 6,626 | 2026-11-29T01:15 |
+| amvgg | 19 | 27,518 | 2026-11-29T01:30 |
+| elve | 19 | 6,672 | 2026-11-29T01:31 |
 
-## AMVGG completed trades: 81,454 total
+## AMVGG completed trades: 81,480 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 328 |
+| 2026-11-29 | 354 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 01:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:20 | **ssuinzx**: Cow (NFR) ×2, Cow (FR), Fly-A-Pet Potion ×15 | **M4RC0S_R0SSI2**: Owl (FR) |
-| 01:20 | **sleepy_seji**: Cabbit (FR), Pig (R) | **praisezurxx**: Mini Pig |
-| 01:20 | **Trqshtalk**: Shadow Dragon (FR), Arctic Reindeer (NFR), Rainbow Maker, Ram (MFR), Turtle (R) ×2, 2022 Birthday Confetti Cannon, Santa Hat | **Jaxonbro8292720**: Cryptid (MFR) |
-| 01:20 | **dashekk1**: Arctic Reindeer (FR) | **nabi_tci**: Strawberry Shortcake Bat Dragon (FR), Lion Cub (R) |
-| 01:20 | **alacorn13**: Crow (NFR) | **cazzy123abc**: Tortoiseshell Guinea Pig (MFR), Chocolate Chip Bat Dragon (FR), Rain Cloud Hat, Panda (NR) |
-| 01:20 | **0live2oo9**: Matcha Cat (MFR), Munchkin Cat (MFR) ×2, Sushi Penguin (MFR), Unicorn Horn, 2022 Birthday Cupcake Shoes, Panda (MFR), Toaster Hat ×2, Tiny Wings, Pain au Chat (M), Bunny Swirl (M), Ride-A-Pet Potion | **disapp6ar**: Strawberry Shortcake Bat Dragon (MFR) |
-| 01:20 | **StanRayBaby**: Fly-A-Pet Potion, Ride-A-Pet Potion | **VId3d0tw0**: Skelicorn (M) |
-| 01:20 | **MegaPoslaTV**: Feesh (MR) | **PixiePawsTrade**: Ride-A-Pet Potion ×6 |
-| 01:20 | **flweersaritaa**: Spring Bunny Feet, Flaming Fox (R), Bunny (M) ×2 | **vikwpy**: Spring Bunny Hood |
-| 01:20 | **liofe1**: Matcha Cat | **fayesweet13**: Ice Cream Cone Hat |
-| 01:20 | **SimplyPokee**: Owl (FR) | **divineproblem**: Diamond Butterfly (NFR), Zombie Wolf (MFR) |
-| 01:20 | **zxl0106**: Ride-A-Pet Potion | **kemoee22**: Hooray |
-| 01:20 | **aff6ctionnn**: Fly-A-Pet Potion | **fabrielpanapro**: Ride-A-Pet Potion ×2 |
-| 01:20 | **0hhNatalia**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
-| 01:20 | **Shynisocool**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
+| 01:30 | **C4L3B_23**: Fly-A-Pet Potion ×7 | **soniks554**: Crocodile (FR) |
+| 01:30 | **aleks2u**: Llama (MFR), Siamese Cat, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **AMELIESFABXO**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:30 | **Aguiemiliano6**: Strawberry Shortcake Bat Dragon (FR) | **Harp3rToxic832**: Fairy Bat Dragon, Jester Dragon (NR), Candyfloss Chick |
+| 01:30 | **Rosi_oke**: Cow (NFR), Fly-A-Pet Potion | **Amvggtrad3r**: Candyfloss Chick (NFR) |
+| 01:30 | **galaxygurl123yay**: Dalmatian (NFR) | **tearingdoll**: Cow (MFR) |
+| 01:30 | **Chocolate_crush10**: Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Pancake Stack, Tiny Wings, Ice Cream Cone Hat | **ContentOtter9075**: Sugar Glider (FR) |
+| 01:30 | **Peewithkaka**: Hedgehog (FR), Arctic Reindeer (FR) ×2 | **vupxric**: Hedgehog (NFR) |
+| 01:30 | **deebbbc**: Candy Hare (NFR) | **kai_chai5**:  |
+| 01:30 | **merlink13k**: Tilcayo | **his_BubbleGum**: Kangaroo (FR) |
+| 01:30 | **ssundylan**: Dalmatian (FR), Albino Monkey (FR) | **Catcakes648**: Puffin (MFR), Arctic Fox (R) |
+| 01:30 | **Keith_goned**: Kangaroo (R), Ride-A-Pet Potion | **anutik_awesome**: Kangaroo (FR) |
+| 01:30 | **Vanlyzn30**: Crystal Egg ×18 | **MHE_HUEVO1**: Ride-A-Pet Potion |
+| 01:30 | **JTBCTR**: Kiwi Kiwi, Pain au Chat ×2 | **MHE_HUEVO1**: Ride-A-Pet Potion |
+| 01:30 | **Exleer**: Crocodile (NFR), Jester Dragon (NFR), Siamese Cat (R), Strawberry Hat, Strawberry Clip, Ride-A-Pet Potion ×3 | **OG_Kylen44840**: Fairy Bat Dragon (NFR) |
+| 01:30 | **uthfuj15**: Dalmatian (FR) ×2, Sugar Glider (FR) | **divineproblem**: Owl (FR) |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
