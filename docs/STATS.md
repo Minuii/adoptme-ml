@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 11:41 UTC by the scrape workflow._
+_Updated 2026-11-29 11:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 11:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 38,486 | 2026-11-29T11:30 |
-| elve | 19 | 9,264 | 2026-11-29T11:31 |
+| amvgg | 19 | 38,770 | 2026-11-29T11:45 |
+| elve | 19 | 9,347 | 2026-11-29T11:46 |
 
-## AMVGG completed trades: 83,784 total
+## AMVGG completed trades: 83,806 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 2,658 |
+| 2026-11-29 | 2,680 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 11:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:36 | **kitti123mn**: Ride-A-Pet Potion ×2 | **thesef4ngs**: Fly-A-Pet Potion |
-| 11:36 | **Yumi_Rose8**: Pet Handler Pro Certificate | **APBYZNK44348**: Swan (R) |
-| 11:36 | **me_logyemad**: Cow (FR), Dog | **BaceluHa_iHelp**: Turtle (FR), Jester Dragon (FR), Ride-A-Pet Potion ×2, Super Age-Up Potion ×2, Zombie Wolf, Yeti |
-| 11:36 | **KXNlol**: Dalmatian (FR), Christmas Pudding Pup (R) | **BLACKCAT202015**: Cryptid (R) |
-| 11:36 | **pineeeeesssss**: Ride-A-Pet Potion, Fly-A-Pet Potion | **wovyin**: Bready Necklace, Butter Knife, Cotton Candy Hat |
-| 11:36 | **Pulseq3Void63Echo174**: Catte ×6 | **phonky_phonkacc2**: Haetyphoon |
-| 11:36 | **3mis_alttt**: Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR), Mini Pig (FR), Ride-A-Pet Potion | **poma5660**: Parrot (FR) |
-| 11:36 | **ki_ra201345**: Magma Moose (NFR), Royal Fairytale Egg, Aztec Egg, Endangered Egg, Garden Egg, Fairytale Egg ×7 | **Hello_Kitty2o22**: Ride-A-Pet Potion ×2 |
-| 11:36 | **iheartwings00**: Goat (NR), Fly-A-Pet Potion, Ride-A-Pet Potion, Jeff's Nametag | **SanAndres404**: Cabbit (F) |
-| 11:36 | **gabolskie**: Cryptid (FR) | **trustliars**: Cryptid |
-| 11:36 | **Vitamirka**: Kiwi Kiwi ×6 | **Fishechkaaaaa**: Ride-A-Pet Potion ×3 |
-| 11:36 | **crits_5566**: Amethyst Skies Mega Neon Paint | **ciaoodioroblox**: Ride-A-Pet Potion |
-| 11:36 | **angvmosddww**: Dalmatian (FR) | **Robloxian19039878**: Groundhog (MFR) |
-| 11:36 | **vrslztx0**: Dango Penguins, Leopard Cat | **Angelinaisthatyou6**: Alley Cat |
-| 11:36 | **gggpppgggppp1**: Pet Handler Pro Certificate | **IngoAlchemyPro**: Ride-A-Pet Potion ×2 |
+| 11:45 | **LovingZayn23**: Ride-A-Pet Potion | **mnam2ciacho**: Unicorn |
+| 11:45 | **HaiiTchteru**: Cupid Dragon (R), Ride-A-Pet Potion ×17 | **CEMEH_HOCKOB**: 2022 Birthday Party Hat |
+| 11:45 | **2016q123**: Cryptid (FR), Goose (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **clawpandaflame93**: Hedgehog (FR), Turtle (FR) |
+| 11:45 | **RBstela**: Alpaca (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **Kit_tblmamymav1**: Tree Kangaroo (MR) |
+| 11:45 | **ccdbgt1**: Fly-A-Pet Potion | **hokoZoZ**: Husky |
+| 11:45 | **ALTAMERANO10**: Chocolate Chip Bat Dragon (FR) | **Wregannn**: Haetyphoon ×10 |
+| 11:45 | **milka_947536**: Peppermint Penguin (FR), Fly-A-Pet Potion, Golden Unicorn | **ijffjgi**: Goose (FR) |
+| 11:45 | **Addmyymain**: Skelicorn (MFR) | **fyllipyn**: Ride-A-Pet Potion ×4 |
+| 11:45 | **nazzanown10**: Ride-A-Pet Potion ×2 | **4AdrianaJensen**: Snowball Pet (FR) |
+| 11:45 | **U_sulla**: Cow (FR), Elephant (R) | **KiaXias**: Latte Kitsune (MFR) |
+| 11:45 | **Livelaughlovebench**: White Chef Hat, Chocolate Dutch Guinea Pig, 2022 Birthday 5 Badge | **fabilikesyoux**: Propeller Hat |
+| 11:45 | **crits_5566**: Pandaguin Glooptodog (N) ×4, Pandaguin Glooptodog | **hibalala321**: Pandaguin Glooptodog (M) |
+| 11:45 | **mintyacc1**: Chocolate Chip Bat Dragon (FR), Evil Unicorn (FR) | **ecerincupcake_0**: Giant Panda (FR) |
+| 11:45 | **Sonya_Game12345**: Cattuccino (N), Robot, Starfish, Snowy Mammoth, Toucan ×3, Bunny, Cherub Chipmunk, Clumpty ×2, Zebra, Bolt, Camel ×3, Penguin, Monkey | **ventisnumb3r1fan**: Ride-A-Pet Potion |
+| 11:45 | **ikeumw**: Arctic Fox (FR) | **cute_babess**: Santa Hat |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
