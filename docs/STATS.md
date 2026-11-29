@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 17:16 UTC by the scrape workflow._
+_Updated 2026-11-29 17:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 17:16 UTC by the scrape workflow._
 | amvgg | 19 | 45,022 | 2026-11-29T17:15 |
 | elve | 19 | 10,993 | 2026-11-29T17:16 |
 
-## AMVGG completed trades: 85,683 total
+## AMVGG completed trades: 85,803 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 4,557 |
+| 2026-11-29 | 4,677 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 17:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:15 | **ppptig6921**: Scarecrow Cat (M) | **Giodg2006**: Strawberry Shortcake Bat Dragon Backpack |
-| 17:15 | **S0ul151**: Ride-A-Pet Potion ×2, Cuddly Candle | **miamarlow**: Aestus (R) |
-| 17:15 | **etherealcoast**: Balloon Unicorn (FR), Dalmatian (FR), Spring Bunny Hood, Brown Bear (R), Kangaroo (FR) | **lolguythe5**: Frost Dragon (FR) |
-| 17:15 | **sun1zzzo**: Pig (FR), Husky (FR), Ride-A-Pet Potion ×2, Flamingo (FR) | **SORRY_Ims0cute**: Cow (FR) |
-| 17:15 | **Ap1calypse**: Albino Monkey (NFR), Dodo (NFR), Hawk (NFR) | **likadbsv1**: Alley Cat (MFR) |
-| 17:15 | **love_cat6242**: Shetland Pony Dark Brown (M) | **CATCORN_AMINA**: Ride-A-Pet Potion, Chihuahua |
-| 17:15 | **modelosbuildyourdin**: Turtle (FR), Pig (R), Chicken (R), Ride-A-Pet Potion | **eduardozambrano9**: Kangaroo (NFR) |
-| 17:15 | **kittycatkathy7523**: 2022 Birthday Confetti Cannon, Toaster Hat, Pancake Stack | **deeplishpou**: Golden Penguin (MFR) |
-| 17:15 | **olddeathcore**: Munchkin Cat, Munchkin Cat (R), Crocodile (R), Fly-A-Pet Potion | **luvyerh**: Cow (FR) |
-| 17:15 | **Jztrfhvj**: Giant Anteater (MFR), Fly-A-Pet Potion ×5 | **ineedasnag**: African Wild Dog (FR) |
-| 17:06 | **CloudAMs**: Crystal Egg ×18 | **hellin_flames**: Ride-A-Pet Potion |
-| 17:06 | **Martinotschka**: Bubblegeist, Dracula Parrot, Quetzalcoatl, Skelicorn ×2, Ancient Dragon | **HOCOKKU**: Ride-A-Pet Potion |
-| 17:06 | **aestumi**: Dalmatian (FR) | **FreePalestine_obvi7**: Nessie (MFR) |
-| 17:06 | **Itzz_Leonie453**: Arctic Reindeer (FR), Turtle (FR) | **simplyy_z4y**: Cryptid (FR) |
-| 17:06 | **Alexa627a72HUHG**: Sushi Penguin | **top4ik32362**: Ride-A-Pet Potion |
+| 17:26 | **ammadOwO2**: Ninja Monkey (MFR), Count Slothula (MFR) | **makehimemo**: Strawberry Shortcake Bat Dragon (FR) |
+| 17:26 | **Influuu05**: Alley Cat (MFR), Goose, Cow | **uralexkz**: Lion Cub (MFR) |
+| 17:26 | **Monalin879**: 2022 Birthday Party Hat, Ice Cream Cone Hat, Spring Bunny Feet, Chef Hat | **itz_viro44ka**: Husky (MFR) |
+| 17:26 | **princess_pizzanice**: Tiny Wings, Elf Hat, Purple Heart Glasses ×2 | **itz_viro44ka**: Crocodile (R) |
+| 17:26 | **lese4ka_em**: Bobageist (M), Little Lamb (M), Skelicorn (N), Rainbow Stroller, Solar Burst Mega Neon Paint, Magic House Door | **rottnghoul**: Hamster (MFR) |
+| 17:26 | **lovefrommel**: Grim Dragon (FR), 2022 Birthday Party Hat, 2022 Birthday Party Horn | **Sabanaoepd9**: Strawberry Shortcake Bat Dragon (FR) |
+| 17:26 | **aabeeyg**: Water Rabbit (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **djwestie**: Unicorn Horn |
+| 17:26 | **Camy_OfficialYT**: Dire Wolf ×9 | **erickproari**: Ride-A-Pet Potion |
+| 17:26 | **ymniy_natasha**: Frostbite Bear, Copycat, Ride-A-Pet Potion | **RebornToPlayRoblox**: Frost Unicorn (FR) |
+| 17:26 | **Sona_621**: Granny Wolf (R), Samoyed | **Curak452**: Samoyed (R) |
+| 17:26 | **Cheoeden**: Strawberry Shortcake Bat Dragon (FR) | **pjpjash**: Goose (FR), Border Collie (FR) |
+| 17:26 | **Chrysalsky**: Spring Bunny Nose, Fly-A-Pet Potion | **xGracie_1234x**: Unicorn Backpack |
+| 17:26 | **Lifeisbymydream**: Copycat | **don2p**: Arctic Hare (M), Ride-A-Pet Potion |
+| 17:26 | **thomasgrey_348**: Chocolate Chip Bat Dragon (FR) | **XSad_CharaX**: Turtle (NFR) |
+| 17:26 | **cute_babess**: Therapy Dog, Sweetheart Rat, Unfortunate Eyelashes, Pomeranian (N), Little Lamb | **jam0khurt**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
