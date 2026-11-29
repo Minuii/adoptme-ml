@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 10:01 UTC by the scrape workflow._
+_Updated 2026-11-29 10:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 10:01 UTC by the scrape workflow._
 | amvgg | 19 | 36,804 | 2026-11-29T10:00 |
 | elve | 19 | 8,859 | 2026-11-29T10:01 |
 
-## AMVGG completed trades: 83,315 total
+## AMVGG completed trades: 83,342 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 2,189 |
+| 2026-11-29 | 2,216 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 10:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:00 | **M1zukieee**: Pet Handler Pro Certificate, Kitty Biscuit | **Usuario30x**: Pancake Stack |
-| 10:00 | **rvvuuny**: 2022 Birthday Cake | **0nlqm3**: Siamese Cat (FR) |
-| 10:00 | **rvvuuny**: Ginger Cat (M) | **Sleepy_Sonya112**: Fly-A-Pet Potion |
-| 10:00 | **walking_creep1**: Parrot (FR) | **jayden190614**: Puffin (MFR), Cow (NFR) |
-| 10:00 | **Hyunjin_lixxiee**: Shadow Dragon (MFR), Shark Puppy (R) | **ZOliverTurboz**: Giraffe (MFR), Evil Unicorn (FR), Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR), Dalmatian (FR), Hedgehog (FR) |
-| 10:00 | **obvits_asianaa**: Rubber Ducky (M) | **funsashamen**: Huntsman Robin, Purrowl, Princess Mare (N) |
-| 10:00 | **itsnottt_mexx**: Admin Abuse Egg ×18 | **blackcupkakeuwu**: Ride-A-Pet Potion |
-| 10:00 | **divineproblem**: Giant Panda (FR) | **Cinzsins**: Strawberry Shortcake Bat Dragon (FR), Arctic Reindeer (FR), Frostclaw (M) |
-| 10:00 | **LOVERSSOLO7**: Gargoyle (NR), Jester Dragon (R), Jousting Horse (FR), Unicorn (FR), Ice Moth Dragon (NFR), Dodo (F), Cerberus (R), Kitsune (F), Butter Knife, Blue Cat Ear Headphones, Ice Cream Heels, Starfish | **h4_cd**: Tilcayo, Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 10:00 | **giraffe584**: Albino Gorilla (MR), Sunrise Duckling (MR), Hamster (MR), Momma Moose (MR), Octopus (N), Gumball Caterpillar (NR), Snow Owl (NR), Ride-A-Pet Potion ×2 | **PuhonaBeri**: Strawberry Shortcake Bat Dragon (FR) |
-| 10:00 | **xXKlouieXx**: Hooray ×4 | **re_eee0**: Fly-A-Pet Potion ×2 |
-| 10:00 | **HAJK102**: Ride-A-Pet Potion, Unfortunate Eyelashes | **rainbowpower0125**: Cake Friend ×2 |
-| 10:00 | **dagam78**: Mini Pig (FR) | **tufvfffdjdg**: Fly-A-Pet Potion ×18 |
-| 10:00 | **numbedsorrow**: Dalmatian, Cotton Candy Hat, Back Taco | **Privet0345**: Dalmatian (FR) |
-| 10:00 | **user9461037**: Unicorn (MFR), Ride-A-Pet Potion ×3 | **Andres_agent**: Candicorn (R) |
+| 10:06 | **LaymushkaUwU**: Pet Handler Pro Certificate | **Dest_Max**: Little Lamb (M) ×2 |
+| 10:06 | **ReinMagne**: Mermicorn (FR), Fly-A-Pet Potion | **YoSouYcaro**: Fairy Bat Dragon (FR) |
+| 10:06 | **Caba7Senpai**: Pancake Stack | **rvvuuny**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 10:06 | **stella_1bym**: Cow (FR), Cow, Flamingo, Jellyfish (R), Tiny Wings | **madislimeg**: Hot Doggo (NFR) |
+| 10:06 | **xRoseyii**: Kangaroo (FR), Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **itemhouse1**: Turtle (FR) |
+| 10:06 | **Iwish_440**: Choco Penguin (MR), Alicorn, Pain au Chat | **Vernite_chat0**: Ride-A-Pet Potion ×4 |
+| 10:06 | **stella_1bym**: Goose (R) | **qnotAwinddq**: Irish Water Spaniel (NFR) |
+| 10:06 | **iixuml**: Chihuahua | **mascaradollette**: Mochi Meow (N) |
+| 10:06 | **yasmineyona**: Parrot (NFR) ×2, Goat (MFR), Strawberry Shortcake Bat Dragon (FR), Elephant (R) | **x3mzv**: Bat Dragon (FR) |
+| 10:06 | **SylCat9394**: Admin Abuse Egg ×9 | **Iwish_440**: Crystal Egg ×6 |
+| 10:06 | **ItzSlima**: Admin Abuse Egg ×10 | **Iwish_440**: Crystal Egg ×3 |
+| 10:06 | **disapp6ar**: Owl (NFR), Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (NFR), Fairy Bat Dragon (FR), Werewolf (FR) | **z0mblfl3dd**: Bat Dragon (FR) |
+| 10:06 | **mimimusasusu**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **dagam78**: Cow (FR) |
+| 10:06 | **Eyekon4life_meganxo**: Peppermint Penguin (R) | **Mr_verschollen**: Elephant (R), Goat (R), Irish Water Spaniel (R), Ride-A-Pet Potion |
+| 10:06 | **Ksu_sha12583**: Clementine Owl (R), Frog (F) | **sjkshwiei**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
