@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 00:16 UTC by the scrape workflow._
+_Updated 2026-11-29 00:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 00:16 UTC by the scrape workflow._
 | amvgg | 19 | 26,123 | 2026-11-29T00:15 |
 | elve | 19 | 6,401 | 2026-11-29T00:15 |
 
-## AMVGG completed trades: 81,184 total
+## AMVGG completed trades: 81,225 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 58 |
+| 2026-11-29 | 99 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 00:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:15 | **Vitek_228666**: Kangaroo (FR) | **sab_1712**: Ride-A-Pet Potion ×17 |
-| 00:15 | **schrovaa**: Octopus (NR) | **arturo7pose12345**: Octopus ×4, Ride-A-Pet Potion, Sunglider (R) |
-| 00:15 | **altaccrlszied**: Shark Puppy (FR) | **Mary1235175**: Munchkin Cat (R), Ride-A-Pet Potion, Chihuahua |
-| 00:15 | **bloodymedsss**: Siamese Cat (MFR), Spring Bunny Hood | **El1ies_shenanxgans**: Crow (FR) |
-| 00:15 | **Wolfie4567ty**: 2022 Birthday Party Horn | **xhvz_m**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
-| 00:15 | **NNuWiIxxX_14**: Dalmatian (FR), Fairy Bat Dragon (FR), Matcha Cat, Mr. Whiskerpips (N), Lunar Moon Bear (R), Cattuccino (N), Coyote, Cattuccino, Milk Choccybunny (N) | **Andres_agent**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
-| 00:15 | **cuteprincessgirl861**: Strawberry Shortcake Bat Dragon (FR) | **Bigmamayoyo6**: Munchkin Cat (NFR), Chocolate Dutch Guinea Pig (MFR) |
-| 00:15 | **Ackosender**: Fly-A-Pet Potion | **lxHatsunexl**: Solar Burst Mega Neon Paint, Ride-A-Pet Potion |
-| 00:15 | **Evelyn_Ar3**: Red Dutch Guinea Pig, Mushroom Friend | **addmymainaccountokay**: Fly-A-Pet Potion ×2 |
-| 00:15 | **Superfish_71**: Halloween White Ghost Dragon, Shadow Dragon Ducky (N) | **VerMora_PLUS**: Copycat |
-| 00:15 | **CME123TAHKA**: Hooray | **aloneiremgamer**: Ride-A-Pet Potion |
-| 00:15 | **FxnGxrly**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **Pvnk_0x**: Spring Bunny Nose |
-| 00:11 | **potato202145**: French Bulldog (R) | **Yumi_Zoe123idk**: Ram |
-| 00:11 | **ninix_tt3**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×5 | **Bonnieyyl**: Lion (R) |
-| 00:11 | **Sonya_Game12345**: Arctic Fox (R), Golden Lettuce | **Amo_blood**: Pig (FR) |
+| 00:25 | **DellaxKenneth**: Silly Duck (MFR), Candicorn (NFR), Lava Dragon (NFR), Dango Penguins (MFR), Halloween White Ghost Dragon (NFR), Dolphin (N) | **xx_sunny2003**: Strawberry Shortcake Bat Dragon (NFR) |
+| 00:25 | **BOEHKOMAT_6451**: Arctic Reindeer (FR), Goose (FR), Pet Handler Pro Certificate, Great Pyrenees | **kourabies31415**: Hedgehog (FR) |
+| 00:25 | **Lupe98228**: Happy Duckling (MFR) | **TheGamerNoob555Xd**: Chihuahua (MFR) |
+| 00:25 | **matveyprocota2212**: Blue Butterfly | **littlefelonies**: Ruddy Duck |
+| 00:25 | **24tyra**: Munchkin Cat (N) | **ImperfectSPOOKYEPIC**: German Shepherd (MFR), Chihuahua (M) |
+| 00:25 | **alohaxstephhh**: Bush Elephant (MFR), Strawberry Shortcake Bow, Chocolate Dutch Guinea Pig | **xxrannaxx2019**: Dalmatian (NFR), Copycat (NFR) |
+| 00:25 | **strwbairys**: Shark (FR), Christmas Pudding Pup (R), Elephant (R), Dirty Ducky (N) | **eulien_37**: Strawberry Tortle (FR) |
+| 00:25 | **CME123TAHKA**: Hooray | **absent_228**: Ride-A-Pet Potion |
+| 00:25 | **gensuhaxx**: Copycat (NFR), Copycat | **Jjang_987**: Turtle (FR) |
+| 00:25 | **Grim_ReaperCasper**: Prism Snake | **littlefelonies**: Snow Cloud Wings |
+| 00:25 | **OBSESSI0NSESS1ON**: Santa Hat, Cow (FR) | **Danielstarling16**: Giraffe Hat, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 00:25 | **XDonaltroniskersonX**: Easter Bunny (MR) | **forgetourpasst_0**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 00:25 | **traashaq**: Oryx (NR) | **zzhziaa**: Ride-A-Pet Potion |
+| 00:25 | **traashaq**: Ghost Wolf (NR) | **zzhziaa**: Ride-A-Pet Potion |
+| 00:25 | **vamp_0572**: Ride-A-Pet Potion ×9, Gemstone Egg | **zzhziaa**: Munchkin Cat (R) |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
