@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 15:41 UTC by the scrape workflow._
+_Updated 2026-11-29 15:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 15:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 43,004 | 2026-11-29T15:30 |
-| elve | 19 | 10,458 | 2026-11-29T15:31 |
+| amvgg | 19 | 43,273 | 2026-11-29T15:45 |
+| elve | 19 | 10,550 | 2026-11-29T15:46 |
 
-## AMVGG completed trades: 85,109 total
+## AMVGG completed trades: 85,138 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 3,983 |
+| 2026-11-29 | 4,012 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 15:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:40 | **KiriRenaa**: Fly-A-Pet Potion ×3 | **1qw468**: Christmas Pudding Pup (R) |
-| 15:40 | **karamelka486**: Crocodile (R), Fly-A-Pet Potion ×3 | **olddeathcore**: Kangaroo (FR) |
-| 15:40 | **Angel_020601**: Catte (N) | **j4zxccy**: Spring Bunny Nose, Spring Bunny Feet |
-| 15:40 | **Snoxs545**: Hedgehog (FR) ×2, Strawberry Shortcake Bat Dragon (FR), Elephant (R), Many Mackerel (R), Dango Penguins (N) | **Merelboblox**: Frost Dragon (FR) |
-| 15:40 | **ILikePenguins94**: Mermicorn (NR), Haetae (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **Estrality**: Owl (FR) |
-| 15:40 | **Krewfram**: Siamese Cat (R), Dango Penguins, Haetyphoon | **samir123445457**: Fairy Bat Dragon (FR) |
-| 15:40 | **ishibana0967**: Sushi Penguin | **herfaklo**: Ride-A-Pet Potion |
-| 15:40 | **Anime_Fan244298**: 2026 Birthday Butterfly (M), California Condor (M), Kakapo (M) | **Dilara_67826**: Ride-A-Pet Potion |
-| 15:40 | **p0xompurin**: Chihuahua (M), Onza (M) | **cottoncandyreject**: Amami Rabbit (M) |
-| 15:40 | **mika_24583**: Copycat | **snevoshek**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
-| 15:40 | **Patriot0750**: Elephant (NR) | **Ohmylimbs**: Turtle (FR), Kangaroo (FR) |
-| 15:40 | **larrvqx**: Ride-A-Pet Potion ×6, Pet Handler Pro Certificate ×2 | **Amankulas**: Dango Penguins (NR) |
-| 15:40 | **Gabrielle9058**: Winged Tiger (FR), Winged Tiger (R), Harp Seal, Copycat (R) | **jetedispas212**: Fairy Bat Dragon (FR) |
-| 15:40 | **LIPTONCHIK_81**: Ride-A-Pet Potion, Jacobin Pigeon (M), Starfish (N), Crimson Cape (N) | **Janewillnever**: Fly-A-Pet Potion |
-| 15:40 | **XxTiaDaFarofaxX**: Frost Dragon (NFR), Cryptid (NFR), Cryptid (FR), Arctic Dusk Dragon (MFR) | **nqxcll**: Cryptid (MFR) |
+| 15:45 | **olddeathcore**: Fly-A-Pet Potion ×3 | **123luna958**: Papa Moose |
+| 15:45 | **JTBCTR**: Ghost Dog (N), Ghost Dog | **shine4ever20013**: Ride-A-Pet Potion ×4 |
+| 15:45 | **n0stl**: Haetae (FR), Kangaroo (FR), Ride-A-Pet Potion ×3 | **Sonya73p**: African Wild Dog (FR) |
+| 15:45 | **Xxsky_bluexX2000**: Leopard Shark (N), Giant Anteater, Ride-A-Pet Potion | **alexgameminecraft**: Moose Calf (NFR) |
+| 15:45 | **obsidianMoon87**: Queen Bee Slippers | **PANDA9994440**: Arctic Reindeer (FR) |
+| 15:45 | **Horse_LoveKsk**: Tortoiseshell Guinea Pig | **Kitty_thekat0001**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion |
+| 15:45 | **roblox_user_2641599159**: Christmas Pudding Pup (R) | **Polinat72727**: Ride-A-Pet Potion ×7 |
+| 15:45 | **chelbie_2345**: Sugar Glider (FR) | **swapillow**: Arctic Fox (NFR), Spring Bunny Hood |
+| 15:45 | **monsterfill3**: Astronaut Gorilla (MFR) | **Ameera_109**: Fairy Bat Dragon (FR) |
+| 15:45 | **iqtxlia**: Candicorn (NFR), Candicorn (MFR), Jekyll Hydra Animated Sticker | **Jonukas_lietuva**: Arctic Reindeer (NFR), Cabbit (FR) |
+| 15:45 | **BeanXPolarbear**: Aestus (MFR) | **adoptrade12**: Ice Wolf (MFR) |
+| 15:45 | **Patriot0750**: Monkey King (FR) | **fhfy4fgues**: Fly-A-Pet Potion ×14 |
+| 15:45 | **Camy_OfficialYT**: White Choccybunny ×17 | **Martinotschka**: Ride-A-Pet Potion |
+| 15:45 | **OffisalUwU**: Fly-A-Pet Potion ×3, Lion (R) | **ydfdsw**: Kangaroo (FR) |
+| 15:45 | **multicuenta_defran**: Cow (NFR), Fly-A-Pet Potion, Black Macaque | **Petyr224**: Peppermint Penguin, Turtle (FR), Candicorn (FR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
