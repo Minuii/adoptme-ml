@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 22:55 UTC by the scrape workflow._
+_Updated 2026-11-29 23:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 22:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 51,210 | 2026-11-29T22:45 |
-| elve | 19 | 12,603 | 2026-11-29T22:46 |
+| amvgg | 19 | 51,464 | 2026-11-29T23:00 |
+| elve | 19 | 12,680 | 2026-11-29T23:01 |
 
-## AMVGG completed trades: 87,577 total
+## AMVGG completed trades: 87,601 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 6,451 |
+| 2026-11-29 | 6,475 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 22:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:55 | **coolkidd9641**: Crocodile (R), Ride-A-Pet Potion | **xpinkpearlss**: Border Collie |
-| 22:55 | **adoptrade12**: Cow (FR) | **Skeleton_Swaggy**: Queen Bee (MFR) |
-| 22:55 | **shainikss**: Fly-A-Pet Potion | **Enotik111444**: Pet Handler Pro Certificate |
-| 22:55 | **Dababychip**: Velocirooster, Groundhog, Mongoose (M), Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **6ftxxe**: Candicorn |
-| 22:55 | **Player2012_Kapa**: Castle Hermit Crab (MFR), Ride-A-Pet Potion ×4, Golden Bone | **LUVS3MELON**: Crocodile (FR) |
-| 22:55 | **divineproblem**: Flamingo (MFR), Munchkin Cat (MFR), Aztec Egg | **12kyanni12k**: Glormy Leo (MFR), Violet Butterfly (MFR), Green Butterfly (MFR), Unicorn Horn, Hare (MR), Shark Puppy (R), 2022 Birthday Party Horn, Chocolate Dutch Guinea Pig (MFR), Alley Cat (NFR), Moose Calf (MFR) |
-| 22:55 | **splagoogle**: Strawberry Shortcake Bat Dragon (FR), Christmas Pudding Pup (NFR), Cattuccino (M), Fly-A-Pet Potion | **pollito_conalioli222**: Field Mouse (MFR) |
-| 22:55 | **adopt_meloverkay**: Gumball Caterpillar ×2 | **eeveelover2007lover**: Electric Hornet |
-| 22:55 | **XSamxggX**: Orchid Butterfly (R), Fairy Bat Dragon (R), Arctic Fox | **mrxic2**: Haetae (FR) |
-| 22:55 | **Ranitaisback**: Coyote (N) | **Keith_goned**: Ride-A-Pet Potion |
-| 22:55 | **angeIIso**: S'mores Raccoon, Black Kite (N) | **Vikakelera**: Pet Handler Pro Certificate |
-| 22:55 | **sakotfzg**: Moose Calf | **Marissathebest15**: Alley Cat |
-| 22:55 | **Shhdhehdneirjndnd**: Dango Penguins (MFR) | **skvllsoph**: Ice Wolf (MFR), Stitches (M), Boohoo (M) |
-| 22:55 | **Smookgans**: Golden Dragon (NFR) | **Vesailll**: Ride-A-Pet Potion |
-| 22:55 | **UsuallyShin**: Lava Dragon (MFR), Jester Dragon (NFR) | **rastafarismo10**: Arctic Reindeer (FR) |
+| 23:00 | **vitya2785**: Turtle (NFR), Mini Pig (R), Fairy Bat Dragon (FR), Kangaroo (FR) ×2 | **karina0097162**: Crow (FR) |
+| 23:00 | **Fan89912**: Pet Handler Pro Certificate ×5, Ride-A-Pet Potion ×13 | **karina0097162**: Mermicorn (FR) |
+| 23:00 | **Katsu_Yoon**: Southeast Asia Egg | **ALTERNATIVEACCKAY**: Ride-A-Pet Potion |
+| 23:00 | **dnei30fast**: Fly-A-Pet Potion ×9 | **bolzani001111**: Dango Penguins ×8 |
+| 23:00 | **Satamoke**: Chocolate Dutch Guinea Pig (MFR), Binturong (N) | **jebiilerium**: Cow (FR) |
+| 23:00 | **sofia1303LA**: Pelican (FR), Puffin (NR), Werewolf (FR), Latte Kitsune (N), Munchkin Cat, Pink Cat (FR), Ghost Bunny (NFR), Field Mouse, Aussie Egg, Hare, Frost Fury (R), Ghost Dog (N), Ice Golem (FR) | **maxioro_135**: Christmas Pudding Pup (MFR) |
+| 23:00 | **SadiSadie3**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×4 | **CheryRaindeerPlayzYT**: Siamese Cat (FR) |
+| 23:00 | **ImJustBug**: Highland Cow (MFR), Turtle (NFR), Sea Slug (FR) | **xDxvil777**: Arctic Reindeer (FR) |
+| 23:00 | **kittycatkathy7523**: Peppermint Penguin | **yexzvni**: Matcha Cat (NFR), Ride-A-Pet Potion |
+| 23:00 | **Elmasinsano_392**: Easter Bunny | **Tiltedtyler2012**: Dragon |
+| 23:00 | **RBLX_sophiaOmg**: Alley Cat (NFR), Crocodile (FR) | **SadiSadie3**: Siamese Cat (FR) |
+| 23:00 | **Reddghjknfd**: Ride-A-Pet Potion | **Beluga_cat184**: Happy Duckling, Winter Fawn, Shiver Wolf |
+| 23:00 | **toybeau772**: Elf Hat, Sandwich Hat | **Ranitaisback**: Ghost Dog, Husky, French Bulldog, Quokka |
+| 23:00 | **ff_princesa2**: Hedgehog (FR), Dalmatian (FR) | **rb_feel**: Parrot (FR), Chocolate Dutch Guinea Pig (N) |
+| 23:00 | **danya_1ww**: Fairy Bat Dragon (FR), Unicorn Horn, Banana Hat, Fly-A-Pet Potion | **yuujchaan**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
