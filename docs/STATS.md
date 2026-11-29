@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 18:16 UTC by the scrape workflow._
+_Updated 2026-11-29 18:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 18:16 UTC by the scrape workflow._
 | amvgg | 19 | 46,186 | 2026-11-29T18:15 |
 | elve | 19 | 11,311 | 2026-11-29T18:15 |
 
-## AMVGG completed trades: 86,111 total
+## AMVGG completed trades: 86,170 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 4,985 |
+| 2026-11-29 | 5,044 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 18:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:15 | **Camy_OfficialYT**: Dire Wolf (MR) ×2 | **solitudeandsilence**: Ride-A-Pet Potion ×4 |
-| 18:15 | **Its_love59**: Flaming Fox (MFR), Discosplosion | **cutesyluupaws**: Mini Pig (FR) |
-| 18:15 | **carlitosuwuagua**: Turtle (FR) ×3, Turtle (R), Fly-A-Pet Potion ×7 | **ALTAMERANO10**: Haetyphoon (MFR) |
-| 18:15 | **yraroblakc**: Dimorphodon (FR) | **MuhaTrade**: Ride-A-Pet Potion |
-| 18:15 | **XCh0c0Xch**: Arctic Reindeer (FR), Cow (FR) | **wskdaks**: Hedgehog (FR) |
-| 18:15 | **lilmsVirgo**: Harp Seal (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion, Dragonfruit Fox, Panda (FR) | **Romeu_1978**: Kangaroo (R), Crocodile (FR) |
-| 18:15 | **Roma_1234q**: Frost Phoenix (MFR) | **XxBxd_TomboyxX**: Cow (FR) |
-| 18:15 | **bvritx**: Owl (NFR) | **4evxer**: Frost Dragon (NFR), Ice Cream Cone Hat ×2 |
-| 18:15 | **flozzabozza07**: Arctic Reindeer (MFR), Irish Water Spaniel (MFR), Siamese Cat (MFR), St Bernard (MFR), Skunk (MFR), Seahorse (MR) | **zeejnaa**: Dalmatian (MFR) |
-| 18:15 | **herfaklo**: Candicorn, Grim Dragon (FR), Yule Log Dog | **aguacate4123**: Candicorn (NFR) |
-| 18:15 | **Furry_lechuga**: Ride-A-Pet Potion, Retired Egg ×2 | **43Angel_Heart43**: Zombie Wolf |
-| 18:15 | **rr11nSk**: Crocodile (FR) | **axsrepis1999**: Fly-A-Pet Potion ×7 |
-| 18:15 | **rr11nSk**: Pink Cat (R) | **axsrepis1999**: Fly-A-Pet Potion ×4 |
-| 18:15 | **D0LLSPACE**: Ride-A-Pet Potion | **hoyuwy21**: Crystal Egg ×18 |
-| 18:15 | **eywa_2410**: Yule Log Dog (NFR) | **twin67647**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 |
+| 18:25 | **nona200986**: Ride-A-Pet Potion ×5 | **Zjdzgfwa**: Haetyphoon |
+| 18:25 | **Amaya10809**: Turtle (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Horse_LoveKsk**: Fairy Bat Dragon |
+| 18:25 | **QueenFrostChill2005**: Frost Unicorn (MFR), Spring Bunny Hood | **Joycline2013**: Ice Cream Hermit Crab (MFR), Sushi Penguin (MFR), Vanilla Penguin (MFR), Black Springer Spaniel (MFR), Gaelic Fae (MFR), Orange Butterfly (MFR), Chocolate Dutch Guinea Pig (MFR), Red Sand Dollar (MFR), Yeti (MFR), Leopard Shark (MFR) |
+| 18:25 | **iklerka7228**: Clementine Owl, Count Slothula ×3, Fire Foal ×4, Lunar Ox ×6 | **Angela019291**: Fly-A-Pet Potion |
+| 18:25 | **zoes_altaccount12**: Jester Dragon (FR), Ride-A-Pet Potion | **MariaGaimer123**: Unicorn (NFR) |
+| 18:25 | **cutesyystar**: Chocolate Chip Bat Dragon (FR) | **Boypizza132**: Majestic Pony (MFR) |
+| 18:25 | **2016pgh**: Crystal Egg ×3 | **kvadrobert0p**: Skunk |
+| 18:25 | **is_Hector**: Balloon Unicorn, Glormy Hound | **irlaugust13**: Evil Unicorn (FR), Goose (R), Kangaroo (R), Rain Cloud Hat |
+| 18:25 | **gzagatto**: Orchid Butterfly (FR) | **saturnaligator**: Strawberry Shortcake Bat Dragon (FR), Turtle (FR), Ride-A-Pet Potion ×3, Fly-A-Pet Potion |
+| 18:25 | **Zuziaeloelo320**: Peppermint Penguin (R), Turtle (FR), Munchkin Cat (N), Golden Penguin (NFR) | **robloxer_3614**: Hedgehog (FR) |
+| 18:25 | **WGHIEJ80**: Grim Dragon (FR), Pink Dog (M), Blue Cat (M) | **1234flora3**: Turtle (FR) |
+| 18:25 | **aoqweza**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion, Kiwi Kiwi | **Chadreedpalmares07**: Strawberry Shortcake Bat Dragon (FR) |
+| 18:25 | **12qwertyuiopppp12**: Ring-Tailed Lemur (FR) | **bloomysweetea**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 18:25 | **Miloxin4521**: Ride-A-Pet Potion | **hoyuwy21**: Crystal Egg ×18 |
+| 18:25 | **Haiealysososo**: Rainbow Maker, Unicorn Horn | **idctbf11**: Cabbit (NFR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
