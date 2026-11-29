@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 22:16 UTC by the scrape workflow._
+_Updated 2026-11-29 22:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 22:16 UTC by the scrape workflow._
 | amvgg | 19 | 50,658 | 2026-11-29T22:15 |
 | elve | 19 | 12,454 | 2026-11-29T22:15 |
 
-## AMVGG completed trades: 87,427 total
+## AMVGG completed trades: 87,489 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 6,301 |
+| 2026-11-29 | 6,363 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 22:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:15 | **mariarita2000**: Momma Moose | **ll_90dfhj**: Chick |
-| 22:15 | **mariarita2000**: Inmate Capuchin Monkey | **ll_90dfhj**: St Bernard |
-| 22:15 | **L_person21**: Apple Owl (N) | **Gumbalots**: Nebula Snake (N), Unicorn, Chocolate Dutch Guinea Pig |
-| 22:15 | **Lumina20265**: Gemstone Egg ×18 | **jebiilerium**: Kangaroo (FR) |
-| 22:15 | **fa_yp**: Ride-A-Pet Potion ×2, Christmas Pudding Pup (NFR), Mermicorn (FR), Cabbit (FR) | **otterely**: Dalmatian (FR) |
-| 22:15 | **YOKOZ303**: Frost Fury (FR) | **soytradeadoraadopt**: Fly-A-Pet Potion ×3 |
-| 22:15 | **Zetk_y**: Hammerhead Shark (MR) | **MilothefoxYT56**: Fly-A-Pet Potion |
-| 22:15 | **Itz_Ir1na**: Frost Fury (FR), Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×5 | **Amirdl**: Turtle (FR) |
-| 22:15 | **Frenchfries123356**: Ride-A-Pet Potion | **RiderSilverFox**: Crystal Egg ×18 |
-| 22:15 | **RiderSilverFox**: Crystal Egg ×17 | **Candypuff831**: Ride-A-Pet Potion |
-| 22:15 | **salememitskiano**: Matcha Cat (R) | **tt1nechk**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 |
-| 22:15 | **robertmyxa2281**: Mighty Haetyphoon Animated Sticker | **Hecksyah221**: Choco Penguin (N) |
-| 22:15 | **hearts4reaaaa**: Starfish (N), Sea Turtle (FR), Diamond Unicorn | **Celeqwq300**: Jacobin Pigeon (M) |
-| 22:15 | **Ashlet_TWT**: Shadow Dragon (FR), Owl (FR), Turtle (NFR), Fly-A-Pet Potion ×5 | **Sae_Rin2224**: Bat Dragon (FR) |
-| 22:15 | **haggynionn**: Fairy Bat Dragon (FR), Kangaroo (NFR), Candicorn | **Sae_Rin2224**: Dalmatian (FR) |
+| 22:25 | **maxioro_135**: Copycat, Fly-A-Pet Potion | **Kitelia1**: Pet Handler Pro Certificate ×2 |
+| 22:25 | **maxioro_135**: Copycat, Fly-A-Pet Potion | **darina_2011m**: Pet Handler Pro Certificate ×2 |
+| 22:25 | **nikita_dobryachok**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Corgi (N), Parakeet (N), Zebra (N), Stitches, Corgi ×2 | **ALTERNATIVEACCKAY**: Shrew |
+| 22:25 | **izzztya**: Shadow Dragon (FR), Kangaroo (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **Cutepatate088**: Giraffe (FR), Owl |
+| 22:25 | **Lisfps123**: Cake Friend | **farm2266**: Karate Gorilla |
+| 22:25 | **fggkjtfv**: Chocolate Chip Bat Dragon, Pig, Christmas Pudding Pup, Jester Dragon, Halloween White Ghost Dragon, Copycat, Blue Cat Ear Headphones, Ride-A-Pet Potion | **kingdontay123456**: Dalmatian (R) |
+| 22:25 | **HeartsForEli_1406**: Festive Antlers, Easter Egg Friends, Crescent Moon Head Ornament | **Fluffykitty_08**: Respectful Mustache |
+| 22:25 | **zoommbbeee**: Propeller Hat | **heladitoooUnU**: Ride-A-Pet Potion ×2 |
+| 22:25 | **ellaaustin222**: Chihuahua (N) | **FAIRY_264**: Crystal Egg ×18 |
+| 22:25 | **hhhauntedddd**: Brown Springer Spaniel, Lynx, Halloween Golden Mummy Cat, Diamond Griffin ×2 | **Elmasinsano_392**: Fly-A-Pet Potion |
+| 22:25 | **L_person21**: Crocodile | **Catlove6988**: Chocolate Dutch Guinea Pig (NR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 22:25 | **Thexsunken_soulx**: Matcha Cat (R), Chocolate Dutch Guinea Pig (NFR), Goat (R), Zombie Wolf (NR) ×2 | **kaibodydump**: Munchkin Cat (N) |
+| 22:25 | **Elmasinsano_392**: Fly-A-Pet Potion, Amami Rabbit | **Vicloqe**: Amami Rabbit (N) |
+| 22:25 | **DioBrando_pidr**: Copycat | **ILove0rca**: Ride-A-Pet Potion ×4 |
+| 22:25 | **1TZ_AD0RBSL0IS5**: Stray Cat Dragon (MFR) | **luvliehanni**: Purrowl (N) ×4, Purrowl ×3, Waffle Wyrm ×7, Starfish (N), Starfish ×2 |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
