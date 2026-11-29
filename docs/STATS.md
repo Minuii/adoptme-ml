@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 19:41 UTC by the scrape workflow._
+_Updated 2026-11-29 19:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 19:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 47,574 | 2026-11-29T19:30 |
-| elve | 19 | 11,702 | 2026-11-29T19:31 |
+| amvgg | 19 | 47,863 | 2026-11-29T19:45 |
+| elve | 19 | 11,810 | 2026-11-29T19:46 |
 
-## AMVGG completed trades: 86,556 total
+## AMVGG completed trades: 86,595 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 5,430 |
+| 2026-11-29 | 5,469 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 19:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:41 | **b4rking4u**: Cryptid (FR), Siamese Cat (R), Ice Cream Cone Hat, Tiny Wings | **xyudrocher666**: Haetae |
-| 19:41 | **Aslyloving123**: Kiwi Kiwi, Ghost Bunny, Business Monkey, Hooray ×2 | **Dashechka168**: Ride-A-Pet Potion ×4 |
-| 19:41 | **Cat_cat4445**: River Otter (M), Samoyed (N), Chestnut Glyptodon (N), Unicorn Ducky, Stygian Owl, Clementine Owl, Mrs. Whiskerpips ×2, Sasquatch, Narwhal, Ginger Cat (NR) | **Bunnliix**: Snow Monkey |
-| 19:41 | **beaaarr2**: Polar Bear (R) | **Sofikssss83**: Fly-A-Pet Potion ×2 |
-| 19:41 | **WillowpillowpiggyWL**: Peppermint Penguin (FR), Ride-A-Pet Potion | **cupcake95312alt**: Border Collie (FR), Border Collie, Unicorn (NFR) |
-| 19:41 | **PRODAZA_STARPETS**: Fly-A-Pet Potion, Ride-A-Pet Potion ×15 | **Vitek_228666**: Kangaroo (FR) |
-| 19:41 | **Vitek_228666**: Pig (FR) | **gdgcsgo**: Ride-A-Pet Potion ×10 |
-| 19:41 | **hoyuwy21**: Crystal Egg ×18 | **hugsformy_sisfinjaa**: Ride-A-Pet Potion |
-| 19:41 | **qbhd_zoo**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Bat Wings | **Bebra_3454ru**: Ice Cream Cone Hat |
-| 19:41 | **BrittanyLynne2002**: Blue Boohoo Mega Neon Paint, Paint Sealer | **nesslixi**: Hooray Pink Mega Neon Paint |
-| 19:41 | **Negative_idk**: Arctic Reindeer (NFR), Cabbit (FR) | **Vladi5rt9**: Crow (FR) |
-| 19:41 | **gbhdnnv090**: Chocolate Dutch Guinea Pig (R) | **Vunogradovapolina**: Fly-A-Pet Potion |
-| 19:41 | **Vlakuu**: Ride-A-Pet Potion, Pet Handler Pro Certificate | **malnokeyo**: Latte Kitsune (R), Pain au Chat, Christmas Spirit |
-| 19:41 | **Girl150400**: Mummy Spider (M), Red Panda Ducky (M) | **CursedWitigo**: Ride-A-Pet Potion, Cracked Egg ×2, Fairytale Egg ×4 |
-| 19:41 | **Girl150400**: Sandbox Island, Squid, Mr. Whiskerpips | **smartfor_Alex**: Ride-A-Pet Potion |
+| 19:45 | **D0LLSPACE**: Ride-A-Pet Potion | **hoyuwy21**: Crystal Egg ×18 |
+| 19:45 | **ymniy_natasha**: 2D Kitty, Headless Horseman's Biplane | **joustin_89224**: Mighty Haetyphoon Animated Sticker ×3 |
+| 19:45 | **nika_lovee12**: Strawberry Shortcake Bat Dragon (FR) ×3 | **aaxxllas**: Parrot (FR) |
+| 19:45 | **sultan123idk**: Chocolate Chip Bat Dragon (FR) ×3, Strawberry Shortcake Bat Dragon (FR) ×4, Pink Cat (NFR) | **Sawaydaog**: Chocolate Chip Bat Dragon (MFR) |
+| 19:45 | **dollipawies**: Siamese Cat | **xoggie**: Strawberry Tortle |
+| 19:45 | **RegisteredPyromaniac**: Turtle (FR), Kangaroo (FR), Crocodile (FR), Cow (R), Glacier Moth, Fly-A-Pet Potion ×2 | **Cmetanka14ca**: Cryptid (FR) |
+| 19:45 | **Aaaa103741**: Albino Bat, Pain au Chat ×2 | **manucraftyt01tina**: Ride-A-Pet Potion |
+| 19:45 | **qzmiia**: Parrot (FR), Flamingo, Fly-A-Pet Potion | **Unicornfav_animal**: Evil Unicorn (NFR) |
+| 19:45 | **gorethecure**: Giraffe (FR), Billy Goat (MFR) | **darkknight_7681**: Strawberry Tortle (M) |
+| 19:45 | **chapa4ka579**: Glyptodon ×8 | **gemhorse1111**: Fly-A-Pet Potion |
+| 19:45 | **cutebwunnygirl**: Ghost Dog | **Spirallzilla**: Jumpscare (M) |
+| 19:45 | **villatoro_17**: Pet Handler Pro Certificate, Flying Fish (N) | **anastasia2_lol**: Ride-A-Pet Potion ×2 |
+| 19:45 | **Kami_162013**: Crystal Egg ×5 | **sanaapea**: Pink Betta Fish |
+| 19:45 | **Quueen_Juliiaa**: Turtle (FR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×12 | **MARCOROABLOX**: Turtle (NFR) |
+| 19:45 | **camie_k1tty**: Throwback Egg, Gold Mahi Mahi ×2 | **gemhorse1111**: Fairytale Egg ×9 |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
