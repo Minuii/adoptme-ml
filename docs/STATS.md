@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 11:55 UTC by the scrape workflow._
+_Updated 2026-11-29 12:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 11:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 38,770 | 2026-11-29T11:45 |
-| elve | 19 | 9,347 | 2026-11-29T11:46 |
+| amvgg | 19 | 39,052 | 2026-11-29T12:00 |
+| elve | 19 | 9,432 | 2026-11-29T12:01 |
 
-## AMVGG completed trades: 83,849 total
+## AMVGG completed trades: 83,870 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 2,723 |
+| 2026-11-29 | 2,744 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 11:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:55 | **arturgwia**: Green Butterfly (F) | **Kipko_52**: Banana Hat |
-| 11:55 | **Mx1shu**: Hooray | **Meijsan117**: Ride-A-Pet Potion |
-| 11:55 | **34_6005**: Gingerbread Mansion, Caramelgeist (M), Jiggly Jerboa (N), Admin Abuse Egg | **ReaperHP4X**: Ride-A-Pet Potion |
-| 11:55 | **bears_loveme**: Ride-A-Pet Potion | **Arsha_13**: Hooray Pink Mega Neon Paint |
-| 11:55 | **S0ul151**: Kangaroo (FR), Aestus (NR) | **Whyismykitten**: Fairy Bat Dragon (FR) |
-| 11:55 | **34_6005**: Gingerbread Mansion, Caramelgeist (M), Otter (N), Endangered Egg ×2 | **krutoi_woi**: Ride-A-Pet Potion |
-| 11:55 | **Xerophyz**: Dango Penguins (MFR), Dango Penguins (MR), Dragonfruit Fox (MFR), Quokka (MR), Polar Bear (NFR), Jellyfish, Ride-A-Pet Potion | **leruval**: Parrot (FR) |
-| 11:55 | **kylemkaa0**: Unicorn ×2 | **itzxx_cookie**: Golden Lettuce |
-| 11:55 | **adynn12**: Hedgehog (FR) ×2, Arctic Reindeer (FR) | **C0PHYAK**: Frost Dragon (FR) |
-| 11:55 | **regina_12z**: Fly-A-Pet Potion ×2 | **kitti123mn**: Ride-A-Pet Potion ×4 |
-| 11:55 | **azeen2378**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion | **HellBeeX**: Strawberry Shortcake Bat Dragon (FR) |
-| 11:55 | **bloodymedsss**: Sugar Glider (MFR), Crow (FR), Pig (MFR) | **coldgoodbyes**: Cabbit (FR) ×2, Sugar Glider (FR) ×4, Mini Pig (FR) ×2, Candyfloss Chick (R), Siamese Cat, Goose (R) ×2, Cow (R) ×2, Cow (FR) ×2, Siamese Cat (NFR) |
-| 11:55 | **Ksu_sha12583**: Ride-A-Pet Potion ×2 | **CATCORN_AMINA**: Fly-A-Pet Potion, Ancient Dragon |
-| 11:55 | **arino4kapelmen**: Bee (NFR) | **luzmi119**: Ride-A-Pet Potion |
-| 11:55 | **clalouetciedh**: Dragonfly ×18 | **You_kwin666**: Ride-A-Pet Potion |
+| 12:00 | **megasupper_profi**: Cherry-On-Top | **funbunicake**: Fairy Bat Dragon (FR), Ride-A-Pet Potion |
+| 12:00 | **irisjgh6**: Ride-A-Pet Potion | **SoShark1**: Hooray Pink Mega Neon Paint |
+| 12:00 | **creepygamer1256**: Parrot (NFR), Lion (NR), Fly-A-Pet Potion | **cutesygabss**: Parrot, Owl |
+| 12:00 | **Spralliiig**: Arctic Fox (R) | **Alica1pro4**: Ride-A-Pet Potion ×8 |
+| 12:00 | **Enhypen_is7obvii**: Pupcicle (N) | **Mintsnpowder**: Chihuahua ×5 |
+| 12:00 | **whereismyl0ver**: Tarsier | **itsme_zanana**: Crystal Egg ×6 |
+| 12:00 | **TrueGemz**: Cryptid (NFR) | **W1NT3R_991224**: Rainbow Maker, Cherry-On-Top ×2, 2022 Birthday Party Hat, 2022 Birthday Cake ×2, Unicorn Horn, Rain Cloud Hat |
+| 12:00 | **dsxzv567**: Kangaroo (FR) | **Sofixiskiller**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
+| 12:00 | **AllDogsIsSmart**: Fairy Bat Dragon (FR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2 | **Aghsgehsn**: Cow (FR) |
+| 12:00 | **scl4w**: Count Slothula (M), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **namerb11**: Kangaroo (FR) |
+| 12:00 | **ssundylan**: Kangaroo (FR), Albino Monkey (FR) | **VENOM_91049**: Cherry-On-Top, Pink Cat Ear Headphones, Jeff's Nametag, Banana Hat, Aviator Hat |
+| 12:00 | **boicomapotraby**: 2022 Birthday Party Horn | **1tsNotVal**: Caterpillar (FR) |
+| 12:00 | **Fahjiko_543017**: Cow (R), Rotating Periscope, Woodland Cradle Stroller, Hover Stroller, Paint Sealer | **CC_CreepyClown11**: Goose (R) |
+| 12:00 | **29Lhey**: Kangaroo (FR) | **20BG11**: Unicorn Horn |
+| 12:00 | **dogtocrowadopt1**: Pelican | **Sour_L3mon34**: Toaster Hat, Pig (FR), Puffin, Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
