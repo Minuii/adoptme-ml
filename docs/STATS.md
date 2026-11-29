@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 09:11 UTC by the scrape workflow._
+_Updated 2026-11-29 09:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 09:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 35,705 | 2026-11-29T09:00 |
-| elve | 19 | 8,625 | 2026-11-29T09:01 |
+| amvgg | 19 | 35,955 | 2026-11-29T09:15 |
+| elve | 19 | 8,646 | 2026-11-29T09:15 |
 
-## AMVGG completed trades: 83,072 total
+## AMVGG completed trades: 83,099 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 1,946 |
+| 2026-11-29 | 1,973 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 09:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:11 | **Its_marmeladka0003**: Crystal Egg ×18 | **Sasha_Sasha748**: Ride-A-Pet Potion |
-| 09:11 | **st4rrysushi**: Mini Schnauzer (N) | **FIRSTGERA**: Ride-A-Pet Potion ×4 |
-| 09:11 | **felixdercoole_17**: Black Panther (NR) | **ii_qwwis00**: Copycat |
-| 09:11 | **euprism**: Chihuahua ×3 | **kisulik_00**: Ride-A-Pet Potion |
-| 09:11 | **pozzibros77394**: Lion Cub (FR), Lion Cub, Yeti | **polia_catBars**: Ride-A-Pet Potion ×13 |
-| 09:11 | **ALV4RYTO**: Fly-A-Pet Potion ×10 | **itskayeeee**: Ride-A-Pet Potion ×18 |
-| 09:11 | **amvggholder**: Arctic Reindeer (NFR) | **xBabybunnie0**: Cerberus (MFR), Indian Flying Fox (MR), Chipmunk (MR), Toasty Red Panda (M), Skunk (M), Scarecrow Cat (M), Strawberry Penguin (N), Vanilla Penguin (N), S'mores Raccoon (M), Spring Bunny Nose, Spring Bunny Feet, Spring Bunny Hood, Rain Cloud Hat, Rain Boots ×2 |
-| 09:11 | **z1_u1**: Strawberry Shortcake Bat Dragon (R), Diamond Amazon (NR) | **ALV4RYTO**: Hero Gibbon (MFR) |
-| 09:11 | **Inganta07**: Fly-A-Pet Potion ×2 | **Janewillnever**: Jester Dragon |
-| 09:11 | **Cat_123840**: Unicorn | **Sasuke01919199**: Bready Necklace |
-| 09:11 | **ARLEKIN4Ok1**: Fly-A-Pet Potion | **itz_smurf1k**: Bunny Swirl (N) |
-| 09:11 | **clalouetciedh**: Alicorn ×15 | **gggpppgggppp1**: Chocolate Dutch Guinea Pig |
-| 09:11 | **thesuperkid0**: Tilcayo | **GainnizDizzy**: Sea Slug ×2 |
-| 09:11 | **iiiPinkyBlossomx**: Crystal Egg ×15 | **Its_marmeladka0003**: Ride-A-Pet Potion |
-| 09:11 | **Polinamasha123**: Chef Hat | **CEMEH_HOCKOB**: Chihuahua ×3 |
+| 09:15 | **posd442**: Ride-A-Pet Potion ×2 | **HaiiTchteru**: Rain Boots, Rain Hat |
+| 09:15 | **Xxxxashhhh**: Fly-A-Pet Potion ×11 | **boyjoker12345678**: Grim Dragon (FR) |
+| 09:15 | **Xxcemblina**: Sunrise Duckling, Huntsman Robin, General Sheepdog, Clementine Owl | **Emoboytran**: Unicorn |
+| 09:15 | **Tone_ton2**: Turtle (FR) | **bodnarec**: Dodo (MFR), Unicorn (NFR) |
+| 09:15 | **Vitamirka**: Kiwi Kiwi ×2 | **marichuytps**: Ride-A-Pet Potion |
+| 09:15 | **vahnpot**: Fly-A-Pet Potion | **67hvttestchip**: Sandwich Hat |
+| 09:15 | **SolevaiTvar**: Ride-A-Pet Potion | **gemhorse1111**: Unicorn |
+| 09:15 | **bbyk1ttypawz**: Candicorn (FR) | **Muichiro_Tokito21098**: Tiny Wings, Ghost Bunny (NFR) |
+| 09:15 | **Sonia02092008**: Ride-A-Pet Potion | **SophiaStormy136**: Crystal Egg ×18 |
+| 09:15 | **mindflaree**: Japanese Snow Fairy (M), Humbug (N) | **hahatyn2024**: Ride-A-Pet Potion |
+| 09:15 | **Levi_1023745**: Scarlet Butterfly (M) | **catoqd**: Fly-A-Pet Potion, Pet Handler Pro Certificate |
+| 09:15 | **starswirl_64**: Glyptodon ×4 | **PIasticTree**: Ride-A-Pet Potion |
+| 09:15 | **starswirl_64**: Toy Poodle ×4 | **RealVeronnisaa**: Ride-A-Pet Potion |
+| 09:15 | **STAZ638**: Burger Bun Hat, Rain Hat, Eaten Donut, Ghost Kitty Backpack | **estry_alas**: Tutu ×2 |
+| 09:15 | **xXxxhuddyxxXx**: Bush Elephant (NFR), Matcha Cat (N), Turtle (R), Ride-A-Pet Potion ×2 | **otterely**: Hedgehog (FR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
