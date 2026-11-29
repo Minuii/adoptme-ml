@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 10:55 UTC by the scrape workflow._
+_Updated 2026-11-29 11:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 10:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 37,646 | 2026-11-29T10:45 |
-| elve | 19 | 9,056 | 2026-11-29T10:46 |
+| amvgg | 19 | 37,949 | 2026-11-29T11:00 |
+| elve | 19 | 9,154 | 2026-11-29T11:01 |
 
-## AMVGG completed trades: 83,585 total
+## AMVGG completed trades: 83,608 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 2,459 |
+| 2026-11-29 | 2,482 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 10:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:55 | **Robloxiana4o3q0j2e**: Latte Kitsune (N), Chocolate Dutch Guinea Pig ×2, Tree Kangaroo | **milaxlorde**: Water Rabbit (MR) |
-| 10:55 | **abrei2**: Ride-A-Pet Potion ×5 | **IvanGinSenpai**: Haetyphoon |
-| 10:55 | **ttttfrrf530**: Glacier Moth (MFR) | **clawpandaflame93**: Chocolate Chip Bat Dragon (FR), Elephant (FR) |
-| 10:55 | **Fiujdloslah875**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion | **ikabackflip**: Candicorn (FR) |
-| 10:55 | **popadastr000**: Pig (R), Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×3 | **Bed_girl916**: Frost Unicorn (R) |
-| 10:55 | **DefinitelyNotCha6**: Millionaire Mansion | **Karoil0017**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 10:55 | **supitchayacatmante**: Fly-A-Pet Potion ×6 | **sha4rn4_21**: Burger Bear (MFR) |
-| 10:55 | **lypsi0**: Fly-A-Pet Potion, Ride-A-Pet Potion ×6, Matcha Cat | **LovingZayn23**: Albino Monkey (R) |
-| 10:55 | **5hhhvv**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **vomitingdollheads**: Haetae (FR) |
-| 10:55 | **Leafiieee**: Ladybug (R), Sloth (F) | **hahatyn2024**: Ride-A-Pet Potion |
-| 10:55 | **daria_a1230**: Purrowl | **Nxyl1s_0**: Cattuccino |
-| 10:55 | **iiiPinkyBlossomx**: Crystal Egg ×15 | **LivingOrange10**: Ride-A-Pet Potion |
-| 10:55 | **safeinthebuble**: Flamingo (FR), Ride-A-Pet Potion, Red & Yellow Beads | **Enotik111444**: Siamese Cat (R) |
-| 10:55 | **RBstela**: Fallow Deer (MFR), Fly-A-Pet Potion, Puffer Fish | **disapp6ar**: Glacier Moth (MFR) |
-| 10:55 | **blushiibuns**: Scarecrow Crow, Hippo ×2 | **melynagamer3**: Ride-A-Pet Potion |
+| 11:00 | **MrUGCfashion**: Fairy Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×3 | **RitaHi15**: Cryptid (FR) |
+| 11:00 | **Addo_Cit**: Mythic Egg ×2 | **Hugchamb**: Ride-A-Pet Potion |
+| 11:00 | **3mis_alttt**: Grim Dragon (NFR), Kangaroo (R), Snow Owl (MFR), Polar Bear (NR), Kitty Bat (M), Sugar Axolotl (R), Swan (NFR) ×2, Pink Cat (R), Mule (N) | **leruval**: Crow (FR) |
+| 11:00 | **S0farbXx**: Chocolate Chip Bat Dragon (FR) | **franfrann09**: Peppermint Penguin (R), Rain Cloud Hat, Cheetah (NR), Pain au Chat (N), Ride-A-Pet Potion |
+| 11:00 | **MATT_2011901**: Ring-Tailed Lemur (NFR), Lion Cub (R) | **VIPVIKAPLAY**: Sugar Glider (FR) |
+| 11:00 | **Tree092109**: Bobageist (MR), Skelicorn (NR), Golden Dragon (NR) | **Goodnews2013**: Dancing Dragon (FR) |
+| 11:00 | **IconsChew**: Chocolate Dutch Guinea Pig (MR) | **bluebell2241**: Silly Duck (MFR) |
+| 11:00 | **Panci_Terbang33**: Purrowl ×18 | **Viktoria_11942**: Fly-A-Pet Potion |
+| 11:00 | **ffdsfdjftyj**: Monkey King (R) | **FranzKianGeducos10**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion |
+| 11:00 | **FlamingoJunior4594**: Dango Penguins (MFR) | **Cecelianewacc**: Chocolate Dutch Guinea Pig (MFR), Koala (MFR), Ginger Cat (MFR) |
+| 11:00 | **dutiewx**: Vanilla Penguin | **PixiePawsTrade**: Ride-A-Pet Potion |
+| 11:00 | **Vanlyzn30**: Crystal Egg ×18 | **blushiibuns**: Ride-A-Pet Potion |
+| 11:00 | **iris2012septiembre1**: Pain au Chat, Snowball Pug, Pomeranian ×2, Ginger Cat, Glyptodon Ducky (N), Galapagos Sea Lion (N) | **ll_90dfhj**: Kiwi |
+| 11:00 | **ins1der672**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion | **kitti123mn**: Turtle (FR) |
+| 11:00 | **ubnnyz**: Strawberry Tortle, Monkey King, Arctic Fox (FR), Phantom Dragon (NFR), Capricorn (R) | **didlitown**: Amethyst Penguin |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
