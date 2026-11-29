@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 11:01 UTC by the scrape workflow._
+_Updated 2026-11-29 11:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 11:01 UTC by the scrape workflow._
 | amvgg | 19 | 37,949 | 2026-11-29T11:00 |
 | elve | 19 | 9,154 | 2026-11-29T11:01 |
 
-## AMVGG completed trades: 83,608 total
+## AMVGG completed trades: 83,639 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 2,482 |
+| 2026-11-29 | 2,513 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 11:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:00 | **MrUGCfashion**: Fairy Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×3 | **RitaHi15**: Cryptid (FR) |
-| 11:00 | **Addo_Cit**: Mythic Egg ×2 | **Hugchamb**: Ride-A-Pet Potion |
-| 11:00 | **3mis_alttt**: Grim Dragon (NFR), Kangaroo (R), Snow Owl (MFR), Polar Bear (NR), Kitty Bat (M), Sugar Axolotl (R), Swan (NFR) ×2, Pink Cat (R), Mule (N) | **leruval**: Crow (FR) |
-| 11:00 | **S0farbXx**: Chocolate Chip Bat Dragon (FR) | **franfrann09**: Peppermint Penguin (R), Rain Cloud Hat, Cheetah (NR), Pain au Chat (N), Ride-A-Pet Potion |
-| 11:00 | **MATT_2011901**: Ring-Tailed Lemur (NFR), Lion Cub (R) | **VIPVIKAPLAY**: Sugar Glider (FR) |
-| 11:00 | **Tree092109**: Bobageist (MR), Skelicorn (NR), Golden Dragon (NR) | **Goodnews2013**: Dancing Dragon (FR) |
-| 11:00 | **IconsChew**: Chocolate Dutch Guinea Pig (MR) | **bluebell2241**: Silly Duck (MFR) |
-| 11:00 | **Panci_Terbang33**: Purrowl ×18 | **Viktoria_11942**: Fly-A-Pet Potion |
-| 11:00 | **ffdsfdjftyj**: Monkey King (R) | **FranzKianGeducos10**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion |
-| 11:00 | **FlamingoJunior4594**: Dango Penguins (MFR) | **Cecelianewacc**: Chocolate Dutch Guinea Pig (MFR), Koala (MFR), Ginger Cat (MFR) |
-| 11:00 | **dutiewx**: Vanilla Penguin | **PixiePawsTrade**: Ride-A-Pet Potion |
-| 11:00 | **Vanlyzn30**: Crystal Egg ×18 | **blushiibuns**: Ride-A-Pet Potion |
-| 11:00 | **iris2012septiembre1**: Pain au Chat, Snowball Pug, Pomeranian ×2, Ginger Cat, Glyptodon Ducky (N), Galapagos Sea Lion (N) | **ll_90dfhj**: Kiwi |
-| 11:00 | **ins1der672**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion | **kitti123mn**: Turtle (FR) |
-| 11:00 | **ubnnyz**: Strawberry Tortle, Monkey King, Arctic Fox (FR), Phantom Dragon (NFR), Capricorn (R) | **didlitown**: Amethyst Penguin |
+| 11:11 | **Cristal2792**: Chihuahua ×3 | **21blueberry12**: Ride-A-Pet Potion |
+| 11:11 | **Andres_agent**: Ride-A-Pet Potion ×2 | **Korea_20146**: Admin Vision Wings |
+| 11:11 | **SCPchubz17**: Frost Unicorn (FR) | **moviqzx**: Ring-Tailed Lemur (NFR) |
+| 11:11 | **Andres_agent**: Ride-A-Pet Potion ×2 | **qw0rlixl**: Admin Vision Cap |
+| 11:11 | **MuhaTrade**: Pupcicle, Purrowl ×2, Huntsman Robin, Ginger Cat ×2, Robot, Abyssinian Cat, Admin Abuse Egg, Grinmoire | **OwlJuicy**: Ride-A-Pet Potion |
+| 11:11 | **MRBUST_MR**: Pupcicle ×2 | **RealVeronnisaa**: Ride-A-Pet Potion |
+| 11:11 | **Raye12586**: Turtle (NFR), Turtle (FR), Ride-A-Pet Potion | **Booriq**: Arctic Reindeer (FR) |
+| 11:11 | **mimimusasusu**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion, Pet Handler Pro Certificate ×5 | **XxPrincessochkAxX**: Turtle (FR) |
+| 11:11 | **Xxkitkat06**: Owl (NFR), Owl (FR), Goat (MFR), Dragonfruit Fox (MFR) | **Jdkskflekx**: Bat Dragon (FR) |
+| 11:11 | **ALV4RYTO**: Paint Sealer ×13 | **supitchayacatmante**: Ride-A-Pet Potion |
+| 11:11 | **Lda280**: Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (R), Fly-A-Pet Potion | **werlianess**: Hedgehog (FR) ×3 |
+| 11:11 | **soullike_0**: Strawberry Tortle, Ride-A-Pet Potion ×3, Pet Handler Pro Certificate | **H0LLYSHAUL**: Fairy Bat Dragon (FR) |
+| 11:11 | **madislimeg**: Lion Cub (MFR) | **NathanPlayz83**: Honey Badger (MR), Kangaroo (FR) |
+| 11:11 | **Yasaas13**: Rainbow Maker, Fly-A-Pet Potion | **yyingryy**: Unicorn Horn ×2, 2022 Birthday Party Hat |
+| 11:11 | **ariana_grande535**: Dalmatian (F), Haetyphoon, Fly-A-Pet Potion ×5, Ride-A-Pet Potion, Dodo, Sushi Penguin, Burger Bear, Ribcage Carriage | **Zoneqn**: Hedgehog (FR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
