@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 21:41 UTC by the scrape workflow._
+_Updated 2026-11-29 21:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 21:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 49,822 | 2026-11-29T21:30 |
-| elve | 19 | 12,265 | 2026-11-29T21:31 |
+| amvgg | 19 | 50,106 | 2026-11-29T21:45 |
+| elve | 19 | 12,346 | 2026-11-29T21:46 |
 
-## AMVGG completed trades: 87,224 total
+## AMVGG completed trades: 87,243 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 6,098 |
+| 2026-11-29 | 6,117 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 21:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:41 | **PixiePawsTrade**: Hooray ×3 | **MariaGaimer123**: Fly-A-Pet Potion |
-| 21:41 | **anaataccia**: Hooray | **rose846797**: Ride-A-Pet Potion |
-| 21:41 | **ido_8394**: Sakura Spirit (NFR) | **Kalli98K**: Puffer Fish (MFR) |
-| 21:41 | **zoloto_ya**: Meerkat, Gemstone Egg, Ancient Dragon (N), Metal Ox (FR) | **XxAesthetic_GirlxXiI**: Frost Fury (FR) |
-| 21:41 | **ToMuchCats22**: Alpaca (NFR), Polar Bear (NFR) | **fefepandapro**: Strawberry Shortcake Bat Dragon (NFR) |
-| 21:41 | **sanaapea**: Ride-A-Pet Potion | **RiderSilverFox**: Crystal Egg ×18 |
-| 21:41 | **Dazai_osamis**: Ride-A-Pet Potion | **RiderSilverFox**: Crystal Egg ×18 |
-| 21:41 | **Maelleblush**: Field Mouse | **piperthecat90**: Ride-A-Pet Potion ×4 |
-| 21:41 | **cutepetitenoah**: Unicorn (MFR), Blue Ringed Octopus (MFR) | **popadastr000**: Turtle (FR) |
-| 21:41 | **cesarx_o**: Chihuahua, Pain au Chat | **Koshka_Alinka8**: Kitty Bat |
-| 21:41 | **Bikunom**: 2022 Birthday Party Hat, 2022 Birthday Party Horn, 2022 Birthday Confetti Cannon, Head Chef | **byebyeloulou1**: 2022 Birthday Cake, Unicorn Horn, Tiny Wings |
-| 21:41 | **leozinha_bee**: Ride-A-Pet Potion | **stars14563**: Harp Seal |
-| 21:41 | **thousandbabyoil**: Lynx (NR) | **Eugenia873**: Cake Friend (NFR) |
-| 21:41 | **chapa4ka579**: Tanuki ×4 | **16y97**: Ride-A-Pet Potion |
-| 21:41 | **Layyla1427**: Shark Puppy (R), Ride-A-Pet Potion | **Salmault13**: Crocodile (R) |
+| 21:45 | **jiigu0**: Groundhog (N), Frosty Glow Mega Neon Paint | **6arixia**: Frost Unicorn |
+| 21:45 | **Doggylovertucker**: Chocolate Dutch Guinea Pig (MFR), Mermicorn (R), Pink Cat Ear Headphones | **Fernanditaaa_mtz**: Polar Bear (MFR) |
+| 21:45 | **RobloxRules_890**: Ride-A-Pet Potion, Fly-A-Pet Potion ×2 | **Hehe_hehehehehehehh0**: Sasquatch (MR) |
+| 21:45 | **Wolfffks**: Pain au Chat ×3, Orangutan ×3 | **Maelleblush**: Ride-A-Pet Potion |
+| 21:45 | **AMINO4KA7U**: Panda (NFR) | **oxoglockz**: Ride-A-Pet Potion ×4 |
+| 21:45 | **altfornewgen**: Fairy Bat Dragon (FR), Fairy Bat Dragon | **Kei_you**: Strawberry Shortcake Bat Dragon (R) |
+| 21:45 | **robloxminecraft2552**: Cattuccino (M) | **EmmaShad0wRider4737**: Pet Handler Pro Certificate |
+| 21:45 | **miasuperq**: Siamese Cat (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **Kitty_22152**: Turtle (FR) |
+| 21:45 | **x123nicolex**: Bush Elephant (R), Pupcicle, Chihuahua | **Thebossoflaughter**: Werewolf |
+| 21:45 | **MR_Wuolf**: Dango Penguins (R) | **esliewiqi**: Mochi Meow (NR), Tree Sasquatch (M), Count Slothula |
+| 21:45 | **divineproblem**: Hot Doggo (MFR), Alley Cat | **pacho_229**: Dalmatian (FR), Caterpillar (MFR), Haetae (FR) |
+| 21:45 | **imran772009**: Kangaroo (FR), Elephant (FR), Munchkin Cat (FR) | **reysabrita**: Strawberry Shortcake Bat Dragon (R) |
+| 21:45 | **guillemoran**: Bald Eagle (MFR), Emperor Gorilla (MFR), Velocirooster (MFR), Jester Dragon (MFR), Dango Penguins (MFR), Fly-A-Pet Potion | **leoegern40**: Undead Jousting Horse (MFR) |
+| 21:45 | **Maryha0243**: Kangaroo (FR) | **Katemala2021**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×3 |
+| 21:45 | **NanoAdoptme9**: Spring Bunny Hood | **OrlinMs5**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Strawberry Clip |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
