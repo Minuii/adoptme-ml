@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 09:01 UTC by the scrape workflow._
+_Updated 2026-11-29 09:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 09:01 UTC by the scrape workflow._
 | amvgg | 19 | 35,705 | 2026-11-29T09:00 |
 | elve | 19 | 8,625 | 2026-11-29T09:01 |
 
-## AMVGG completed trades: 83,040 total
+## AMVGG completed trades: 83,072 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 1,914 |
+| 2026-11-29 | 1,946 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 09:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:00 | **THOLING1232**: Chocolate Chip Bat Dragon (FR) | **horik329**: Strawberry Shortcake Bat Dragon (FR) |
-| 09:00 | **jason4l552**: Ride-A-Pet Potion | **Okokol589**: Crystal Egg ×18 |
-| 09:00 | **iiOmqMagicFlareii**: Jester Dragon | **Janewillnever**: Ballet Swan |
-| 09:00 | **Vitamirka**: Pain au Chat ×4 | **liofe1**: Ride-A-Pet Potion |
-| 09:00 | **irinkq_sley**: Hot Doggo (MFR), Unicorn Horn, Matcha Cat, Summer Straw Hat ×2, Sandbox Island | **q1ww7xzx**: Caterpillar (MFR), Sheeeeep (MFR), Groundhog (MFR), Super Jetpack, Chocolate Dutch Guinea Pig (MFR) |
-| 09:00 | **wanlasj**: Fly-A-Pet Potion ×10 | **Yukitooo123**: Tilcayo |
-| 09:00 | **Scfterqx**: Dango Penguins (MFR), 2022 Birthday Party Hat, Toaster Hat, Shark Puppy, Unicorn Horn | **viivxu**: Turtle (FR) ×2, Fairy Bat Dragon (FR), Kangaroo (R), Werewolf (R) |
-| 09:00 | **adoptmexx626**: Ride-A-Pet Potion | **SophiaStormy136**: Crystal Egg ×18 |
-| 09:00 | **themilkeywayz**: Ride-A-Pet Potion | **ARINA20140078**: Raccoon (N) |
-| 09:00 | **jaredxplayzzaltacc**: Candyfloss Mega Neon Paint | **hzmimii**: Hooray Pink Mega Neon Paint |
-| 09:00 | **SophiaStormy136**: Crystal Egg ×18 | **Darkvega11**: Ride-A-Pet Potion |
-| 09:00 | **Polinamasha123**: Ride-A-Pet Potion | **SophiaStormy136**: Crystal Egg ×18 |
-| 09:00 | **nnnettolll**: Fairytale Egg ×17, Admin Abuse Box | **cudipee**: Ride-A-Pet Potion |
-| 09:00 | **evelishka93**: Vanilla Penguin (R) | **Tradinginadoptme_673**:  |
-| 09:00 | **codasty15**: Ride-A-Pet Potion ×15 | **luv4kvz**: Elephant (R) |
+| 09:11 | **Its_marmeladka0003**: Crystal Egg ×18 | **Sasha_Sasha748**: Ride-A-Pet Potion |
+| 09:11 | **st4rrysushi**: Mini Schnauzer (N) | **FIRSTGERA**: Ride-A-Pet Potion ×4 |
+| 09:11 | **felixdercoole_17**: Black Panther (NR) | **ii_qwwis00**: Copycat |
+| 09:11 | **euprism**: Chihuahua ×3 | **kisulik_00**: Ride-A-Pet Potion |
+| 09:11 | **pozzibros77394**: Lion Cub (FR), Lion Cub, Yeti | **polia_catBars**: Ride-A-Pet Potion ×13 |
+| 09:11 | **ALV4RYTO**: Fly-A-Pet Potion ×10 | **itskayeeee**: Ride-A-Pet Potion ×18 |
+| 09:11 | **amvggholder**: Arctic Reindeer (NFR) | **xBabybunnie0**: Cerberus (MFR), Indian Flying Fox (MR), Chipmunk (MR), Toasty Red Panda (M), Skunk (M), Scarecrow Cat (M), Strawberry Penguin (N), Vanilla Penguin (N), S'mores Raccoon (M), Spring Bunny Nose, Spring Bunny Feet, Spring Bunny Hood, Rain Cloud Hat, Rain Boots ×2 |
+| 09:11 | **z1_u1**: Strawberry Shortcake Bat Dragon (R), Diamond Amazon (NR) | **ALV4RYTO**: Hero Gibbon (MFR) |
+| 09:11 | **Inganta07**: Fly-A-Pet Potion ×2 | **Janewillnever**: Jester Dragon |
+| 09:11 | **Cat_123840**: Unicorn | **Sasuke01919199**: Bready Necklace |
+| 09:11 | **ARLEKIN4Ok1**: Fly-A-Pet Potion | **itz_smurf1k**: Bunny Swirl (N) |
+| 09:11 | **clalouetciedh**: Alicorn ×15 | **gggpppgggppp1**: Chocolate Dutch Guinea Pig |
+| 09:11 | **thesuperkid0**: Tilcayo | **GainnizDizzy**: Sea Slug ×2 |
+| 09:11 | **iiiPinkyBlossomx**: Crystal Egg ×15 | **Its_marmeladka0003**: Ride-A-Pet Potion |
+| 09:11 | **Polinamasha123**: Chef Hat | **CEMEH_HOCKOB**: Chihuahua ×3 |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
