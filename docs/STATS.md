@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 04:40 UTC by the scrape workflow._
+_Updated 2026-11-29 04:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 04:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 30,831 | 2026-11-29T04:30 |
-| elve | 19 | 7,460 | 2026-11-29T04:31 |
+| amvgg | 19 | 31,130 | 2026-11-29T04:45 |
+| elve | 19 | 7,516 | 2026-11-29T04:46 |
 
-## AMVGG completed trades: 82,139 total
+## AMVGG completed trades: 82,153 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 1,013 |
+| 2026-11-29 | 1,027 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 04:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:45 | **RainBOW_Vam47**: Dragonfruit Fox (FR) | **Cuite_girlgamer**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 04:45 | **catoqd**: Ride-A-Pet Potion | **ghostqsinz**: Hooray Pink Mega Neon Paint |
+| 04:45 | **lusy_1122**: Turtle (FR) | **xJI_CHx**: Christmas Egg |
+| 04:45 | **Josuwu892**: Fly-A-Pet Potion | **littlebanboo321**: Hooray ×3 |
+| 04:45 | **KinaToons**: Dalmatian (FR) | **LVSXYUR1**: Gaelic Fae (MFR), Red Dutch Guinea Pig (NR), Hippo (MR), Puptune (MR), Malaysian Tapir (MR), Raccoon (MR), Gingerbread Mouse (MR), Winter Fawn (MR), Dango Penguins, Latte Kitsune, Husky, Royal Palace Spaniel (N), Ride-A-Pet Potion ×4 |
+| 04:45 | **krxadm3**: Crystal Egg ×17 | **ItvsBunny**: Ride-A-Pet Potion |
+| 04:45 | **BR4Y4N1027**: Rain Cloud Hat, Elephant (FR) | **h4ppysunsh1ine**: Alpaca (FR) |
+| 04:45 | **Cat2_gir**: Unicorn Horn, Shiba Inu (M) | **misakoyr**: Rain Cloud Hat, Spring Bunny Hood |
+| 04:45 | **ONNYchiiwa**: Goldhorn (F) | **herfaklo**: Ride-A-Pet Potion |
+| 04:45 | **Urfavorite1225**: Pain au Chat ×3 | **Ali_12xx1**: Ride-A-Pet Potion |
+| 04:45 | **klylUa**: Tilcayo, Fly-A-Pet Potion | **kekxdd7**: Grim Dragon |
+| 04:45 | **Ray238z**: Sugar Axolotl (FR), Goat ×3, Sheeeeep ×2 | **ksenia_unicorn67**: Sugar Axolotl (NFR) |
+| 04:45 | **pristiinecat**: Velocirooster | **Emillysnowcat6**: Spring Bunny Hood |
+| 04:45 | **skibidiipingu**: Pupcicle (N) | **QueenFrostChill2005**: Pupcicle ×4 |
 | 04:36 | **wuiebitte**: Turtle (NFR), Goose (FR), Cupid Dragon | **activexchxrli**: Goose (NFR) |
-| 04:36 | **isle_123123**: Cabbit (NFR), Candicorn (NFR), Siamese Cat (FR), Leopard Cat (MFR) | **leruval**: Crow (FR) |
-| 04:36 | **FranzKianGeducos10**: Cabbit (R) | **notmymainaccount216**: Fly-A-Pet Potion ×4, Dodo (N), Elephant (R), Rose Dragon, Ride-A-Pet Potion |
-| 04:36 | **angelkittyyy444**: Arctic Dusk Dragon (MFR), Snow Monkey (MFR), Fly-A-Pet Potion | **orangejuiceissogoodd**: Hedgehog (FR) |
-| 04:36 | **Anesxz209**: Candyfloss Chick (FR), Harp Seal (MR), Kangaroo (FR), Millionaire Mansion, Rainbow Stroller, Bunny Ear Tiara | **Anaxor1456**: Strawberry Shortcake Bat Dragon (FR) |
-| 04:36 | **makcik_sakinah30**: Chihuahua ×3 | **RealVeronnisaa**: Ride-A-Pet Potion |
-| 04:36 | **asdwqaojheiu1238**: Arctic Reindeer (FR), Fly-A-Pet Potion, Husky | **pdntcare**: Majestic Pony (MFR), Chocolate Dutch Guinea Pig (MFR) |
-| 04:36 | **j2v73r**: Hedgehog (FR), Arctic Reindeer (FR), Chocolate Chip Bat Dragon (FR), Goose (R), Sugar Glider, Elf Hat, Ride-A-Pet Potion | **adm_tradez**: Chocolate Chip Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (NFR) |
-| 04:36 | **Officalyuichi**: Ghost Bunny (NR) | **09tz7**: Ride-A-Pet Potion ×4 |
-| 04:36 | **Sirswagalishsus**: Fly-A-Pet Potion ×5, Pet Handler Pro Certificate ×3, Penguin | **Koshka_unicore**: Ride-A-Pet Potion ×15 |
-| 04:36 | **riv6n**: Hooray | **asanlorenzo**: Fly-A-Pet Potion |
-| 04:36 | **MrIcedKofi**: Ride-A-Pet Potion, Quetzalcoatl (R) | **RainBOW_Vam47**: Snowman (NFR) |
-| 04:36 | **goofy_bro20**: Frost Unicorn (M) | **Loveflowers871**: Border Collie (NFR) ×2, Mermicorn (NFR), Crocodile (NFR), Goat (NFR), Hot Doggo (FR) |
-| 04:36 | **GifannyPlay**: Fairy Bat Dragon (NFR), Border Collie (R) | **YumSleepy**: Cryptid (FR) |
-| 04:36 | **pillowmommy**: Ride-A-Pet Potion | **pepapepa333**: Respectful Mustache |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
