@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 04:46 UTC by the scrape workflow._
+_Updated 2026-11-29 04:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 04:46 UTC by the scrape workflow._
 | amvgg | 19 | 31,130 | 2026-11-29T04:45 |
 | elve | 19 | 7,516 | 2026-11-29T04:46 |
 
-## AMVGG completed trades: 82,153 total
+## AMVGG completed trades: 82,178 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 1,027 |
+| 2026-11-29 | 1,052 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 04:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:45 | **RainBOW_Vam47**: Dragonfruit Fox (FR) | **Cuite_girlgamer**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 04:45 | **catoqd**: Ride-A-Pet Potion | **ghostqsinz**: Hooray Pink Mega Neon Paint |
-| 04:45 | **lusy_1122**: Turtle (FR) | **xJI_CHx**: Christmas Egg |
-| 04:45 | **Josuwu892**: Fly-A-Pet Potion | **littlebanboo321**: Hooray ×3 |
-| 04:45 | **KinaToons**: Dalmatian (FR) | **LVSXYUR1**: Gaelic Fae (MFR), Red Dutch Guinea Pig (NR), Hippo (MR), Puptune (MR), Malaysian Tapir (MR), Raccoon (MR), Gingerbread Mouse (MR), Winter Fawn (MR), Dango Penguins, Latte Kitsune, Husky, Royal Palace Spaniel (N), Ride-A-Pet Potion ×4 |
-| 04:45 | **krxadm3**: Crystal Egg ×17 | **ItvsBunny**: Ride-A-Pet Potion |
-| 04:45 | **BR4Y4N1027**: Rain Cloud Hat, Elephant (FR) | **h4ppysunsh1ine**: Alpaca (FR) |
-| 04:45 | **Cat2_gir**: Unicorn Horn, Shiba Inu (M) | **misakoyr**: Rain Cloud Hat, Spring Bunny Hood |
-| 04:45 | **ONNYchiiwa**: Goldhorn (F) | **herfaklo**: Ride-A-Pet Potion |
-| 04:45 | **Urfavorite1225**: Pain au Chat ×3 | **Ali_12xx1**: Ride-A-Pet Potion |
-| 04:45 | **klylUa**: Tilcayo, Fly-A-Pet Potion | **kekxdd7**: Grim Dragon |
-| 04:45 | **Ray238z**: Sugar Axolotl (FR), Goat ×3, Sheeeeep ×2 | **ksenia_unicorn67**: Sugar Axolotl (NFR) |
-| 04:45 | **pristiinecat**: Velocirooster | **Emillysnowcat6**: Spring Bunny Hood |
-| 04:45 | **skibidiipingu**: Pupcicle (N) | **QueenFrostChill2005**: Pupcicle ×4 |
-| 04:36 | **wuiebitte**: Turtle (NFR), Goose (FR), Cupid Dragon | **activexchxrli**: Goose (NFR) |
+| 04:55 | **iiskye_0**: Peppermint Penguin (R), Fly-A-Pet Potion | **iamnoonetobehere**: Goose (R) |
+| 04:55 | **1Biahsz_altx**: Pet Handler Pro Certificate | **komod4562**: Ride-A-Pet Potion ×2 |
+| 04:55 | **4evxer**: Cabbit (MFR), Robo Dog (MFR) | **lovinqmandi**: Parrot (NFR) |
+| 04:55 | **Shebby7771**: Ride-A-Pet Potion | **praifonb**: Crystal Egg ×17 |
+| 04:55 | **beatsvic**: Chocolate Dutch Guinea Pig | **jellofox2009**: Paint Sealer ×18 |
+| 04:51 | **Ca4uccino**: Fly-A-Pet Potion ×14, Ride-A-Pet Potion | **Kobe242136**: Fairy Bat Dragon (FR) |
+| 04:51 | **Belen7267**: Ride-A-Pet Potion ×5 | **Rakups**: Latte Kitsune ×2 |
+| 04:51 | **sinskin99**: Shrew, Mini Schnauzer | **minalocatuliiiiii**: Honey Badger |
+| 04:51 | **jellycatmar**: Black Springer Spaniel (MFR), Happy Duckling (MFR) | **awita_92729**: Silly Duck (MFR) |
+| 04:51 | **seccheck200**: Grim Dragon (NFR), Strawberry Shortcake Bat Dragon, Monkey King, Aussie Egg, Fly-A-Pet Potion ×3, Queen Bee, Unicorn (FR) | **amvggtradingalt9**: Albino Monkey (MFR) |
+| 04:51 | **Anime_Fan244298**: Bolt (M), Rubber Ducky (M) | **Chimuelit0_pr0**: Ride-A-Pet Potion |
+| 04:51 | **IngoAlchemyPro**: Ride-A-Pet Potion ×8 | **MHE_HUEVO1**: Pet Handler Pro Certificate ×4 |
+| 04:51 | **diossis00**: Ride-A-Pet Potion | **Thunder20052**: Unicorn |
+| 04:51 | **meow_cat2310**: Chihuahua (M), Longhorn Cow (M), Nessie (FR) | **MHE_HUEVO1**: Tilcayo |
+| 04:51 | **misakoyr**: Unicorn Horn, Frostbite Bear and Cub Animated Sticker | **FxnGxrly**: Great Pyrenees (MFR), Pet Handler Pro Certificate ×5 |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
