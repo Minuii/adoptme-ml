@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 16:01 UTC by the scrape workflow._
+_Updated 2026-11-29 16:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 16:01 UTC by the scrape workflow._
 | amvgg | 19 | 43,563 | 2026-11-29T16:00 |
 | elve | 19 | 10,643 | 2026-11-29T16:01 |
 
-## AMVGG completed trades: 85,202 total
+## AMVGG completed trades: 85,272 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 4,076 |
+| 2026-11-29 | 4,146 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 16:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:00 | **T0LMU**: Sugar Glider, Kangaroo, Crocodile (FR), Frostbite Bear, Peppermint Penguin (FR), Toaster Hat | **Enhypen_is7obvii**: Lion Cub (MFR) |
-| 16:00 | **veloterw**: Fly-A-Pet Potion ×3 | **verazzx700**: Arctic Dusk Dragon (FR) |
-| 16:00 | **1Biahsz_altx**: Ride-A-Pet Potion | **keiiwwq**: Irish Setter (M) |
-| 16:00 | **karamelka486**: Fly-A-Pet Potion ×18 | **AzamatR11**: Goose (FR) |
-| 16:00 | **Rasulpro771**: Ride-A-Pet Potion | **ZUBL1K**: Gemstone Egg ×2 |
-| 16:00 | **MatthewsAltAccc**: Parrot (NFR), Kangaroo (NFR), Cow (FR), Peppermint Penguin (R), Peppermint Penguin, Albino Monkey (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Cinzsins**: Undead Jousting Horse (MFR) |
-| 16:00 | **lkmsdfw**: Hedgehog (FR) | **Monster_6578**: Kangaroo (R), Crocodile (FR), Tiny Wings, Munchkin Cat (R), Arctic Fox, Pink Cat, Frost Fury (FR), Arctic Dusk Dragon (FR), Reindeer (NFR), Ice Moth Dragon (NFR), Ride-A-Pet Potion ×4, Shadow Wings |
-| 16:00 | **Arsha_13**: Ride-A-Pet Potion | **darina_2011m**: Crystal Egg ×18 |
-| 15:55 | **C4K3YK1TTEN**: Strawberry Shortcake Bat Dragon | **J5YY0**: Chocolate Chip Bat Dragon (FR) |
-| 15:55 | **Theyenvy_inari**: Three Blind Mice (N) ×2, Black Moon Bear (NR), Bunny (NR), Bunny (N), Unicorn Ducky (N) | **kirw_eqq**: Dragonfruit Fox |
-| 15:55 | **kirw_eqq**: Cattuccino (N), Three Blind Mice ×2, Starfish ×2, Pomeranian, Little Lamb | **diegxitt**: Unicorn |
-| 15:55 | **Patriot0750**: Ride-A-Pet Potion ×11 | **feliandfio**: Fly-A-Pet Potion ×6 |
-| 15:55 | **andrea16355**: Lynx, Pain au Chat | **puppyman246**: Urban Egg |
-| 15:55 | **Des_0466**: Ride-A-Pet Potion, Alley Cat (R), Cerberus (R) | **Cheeky_Chops221**: Fallow Deer |
-| 15:55 | **Qu33nDQCrimsonO19932**: Hooray ×9 | **KAK_TO003**: Ride-A-Pet Potion ×7 |
+| 16:11 | **bffmade**: Dalmatian (NFR), Hedgehog (FR), Arctic Reindeer (FR) | **elphabaruiz**: Hedgehog (NFR), Lion Cub (MFR) |
+| 16:11 | **Lulugamerg0607**: Fly-A-Pet Potion | **hshdhd65184**: Dragon Breath Animated Sticker, Frostbite Bear and Cub Animated Sticker |
+| 16:11 | **Nelediesocke**: Kiwi Kiwi (NFR) | **sesarde13**: Polar Bear (R) |
+| 16:11 | **lupsgrl**: Irish Water Spaniel ×2, Leviathan, Candy Hare (R), Llama, Golden Rat (R) | **lera_573038**: Tilcayo (FR) |
+| 16:11 | **cursedqxxx**: Fly-A-Pet Potion ×9 | **Unicorn_xasa**: Candicorn (FR) |
+| 16:11 | **funbunicake**: Ride-A-Pet Potion ×3 | **elproXD_7v7**: Chihuahua ×10 |
+| 16:11 | **vasilisasorikova_12**: Toasty Red Panda (R), Black Rhino (N), Thunderfisher (N), Lunar Tiger | **11Anime_Love1**: Ride-A-Pet Potion |
+| 16:11 | **zheka_12311**: Glormy Leo (NFR), Rubber Ducky (M) | **MckDull**: Kangaroo (FR) |
+| 16:11 | **SoShark1**: Hooray Pink Mega Neon Paint | **valentinaajuwu**: Ride-A-Pet Potion |
+| 16:11 | **mankaccmiraevb13**: Jellyfish (R) | **KinaToons**: Christmas Pudding Pup (R), Ride-A-Pet Potion ×3 |
+| 16:11 | **ItsMe_JuneSigh**: Hedgehog, Ride-A-Pet Potion | **disti1400**: Cryptid (FR) |
+| 16:11 | **FrostyLife8382**: Fly-A-Pet Potion ×2 | **nas2007thebest**: Gemstone Egg ×3, Ride-A-Pet Potion ×2 |
+| 16:11 | **AsherUwUCloe**: Christmas Pudding Pup | **11mbl_LoBumBo**: Red Dutch Guinea Pig, Chocolate Dutch Guinea Pig |
+| 16:11 | **umerv_tualete**: Ride-A-Pet Potion | **hoyuwy21**: Crystal Egg ×17 |
+| 16:11 | **Camy_OfficialYT**: White Choccybunny ×18 | **kykykykyky_yy**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
