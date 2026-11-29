@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 06:16 UTC by the scrape workflow._
+_Updated 2026-11-29 06:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 06:16 UTC by the scrape workflow._
 | amvgg | 19 | 32,722 | 2026-11-29T06:15 |
 | elve | 19 | 7,895 | 2026-11-29T06:15 |
 
-## AMVGG completed trades: 82,437 total
+## AMVGG completed trades: 82,462 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 1,311 |
+| 2026-11-29 | 1,336 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 06:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:15 | **TMDung20**: Wyvern (MR) | **the3reveng**: Ride-A-Pet Potion ×5 |
-| 06:15 | **BlitzbdDarkw102478**: Frost Dragon (FR), Giraffe (FR), Dalmatian (R), Rainbow Maker, Unicorn Horn, Santa Hat | **powerlee01**: Bat Dragon (FR) |
-| 06:15 | **ttttfrrf530**: Werewolf (FR) | **meowmerre09**: Kangaroo (FR) |
-| 06:15 | **KimikoYuka**: Frost Dragon (FR) ×2, Fairy Bat Dragon (FR), Christmas Pudding Pup (FR) | **bermido80**: Shadow Dragon (FR) |
-| 06:11 | **Vitek_228666**: Cabbit (R) | **kI_Iaxx**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×10 |
-| 06:11 | **txella_tzuyu**: Arctic Reindeer (FR), 2022 Birthday Confetti Cannon, Chick Backpack | **heavymetalangels**: Nessie (MFR) |
-| 06:11 | **puchainela77**: Pudding Cat (N) | **dahoody2k3**: Ride-A-Pet Potion |
-| 06:11 | **nevaletugo**: Munchkin Cat (FR) | **Y0Y4LUV**: Shrew (R), Mr. Whiskerpips (NR), Fly-A-Pet Potion ×2 |
-| 06:11 | **Maks_15520**: Snorgle (N), Chick Hat, Gumball Caterpillar (N), Shiba Inu (N), Badger (N) | **LivingOrange10**: Ride-A-Pet Potion |
-| 06:11 | **BlackFireTheRabbit10**: Goose (FR), Bready Necklace, Thinking Hat, Cotton Candy Hat | **bubbleeguxxxm**: Cabbit (FR), Shark Puppy (R) |
-| 06:11 | **wskdaks**: Fairy Bat Dragon (FR) | **Luna_SanUwuUvu**: Brown Bear (NFR), Unicorn (NFR), Dire Wolf (MFR), Chicken (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 06:11 | **CloudAMs**: Crystal Egg ×18 | **KB_BelkaUwU**: Ride-A-Pet Potion |
-| 06:11 | **Leo_xx345**: Count Slothula (NFR) | **Ychii24**: Boohoo (MFR) |
-| 06:11 | **MushroomChloe0723**: Giraffe (NFR), Cryptid (FR) | **yygethhhhukkj**: Parrot (MFR) |
-| 06:11 | **Katya_fruis**: Frostbite Bear (FR) | **Strawluvs_alt2**: Candicorn (R) |
+| 06:25 | **bcataliiina**: Triceratops ×2, Stegosaurus, Pterodactyl, Dilophosaurus (N) | **ch0colatadafresca**: Ride-A-Pet Potion |
+| 06:25 | **slaypookieperspn**: Pink Cat (NFR) | **waitimsopretty**: Shrew (NFR) |
+| 06:25 | **xadore_brookex**: Stray Cat Dragon, Golden Dragon, Temple Friend, Alicorn, Quetzalcoatl, Strawberry Shortcake Ducky, Zodiac Minion Chick | **kidpiash**: Ride-A-Pet Potion |
+| 06:20 | **clavio000**: Munchkin Cat (FR), Tiny Wings, German Shepherd (FR) | **neonbow2**: Siamese Cat (FR) |
+| 06:20 | **TYTkuza2**: Fly-A-Pet Potion ×5 | **ampoorhehe**: Ride-A-Pet Potion ×9 |
+| 06:20 | **olddeathcore**: Frostbite Bear (MFR), Ride-A-Pet Potion | **angelbvnnis**: Balloon Unicorn (FR), Candicorn (NFR), Shark Puppy (NFR), Arctic Dusk Dragon (NFR) |
+| 06:20 | **Jayden_3N7**: Munchkin Cat (R), Pancake Stack, Catte (R) | **PARAZITKA14888**: Border Collie |
+| 06:20 | **trialbunny**: Dire Wolf (MR), Chicken (R), Swan | **Panci_Terbang33**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 06:20 | **princess_pizzanice**: Bubblegeist (N), Ghost Wolf (N) | **Burnin_Nick**: Ride-A-Pet Potion |
+| 06:20 | **melyywz**: Turtle (FR) | **TRINITYYBESTIE**: Fly-A-Pet Potion ×13 |
+| 06:20 | **asprettyaslana**: Strawberry Tortle ×3, Flash Weasel, Dragonfruit Fox | **Itsvalealtl0l**: Arctic Reindeer (FR) |
+| 06:20 | **Factghq2**: Arctic Reindeer (NFR), Chocolate Chip Bat Dragon (FR), Hedgehog (FR), Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion | **FaithSad18**: Frost Dragon (NFR) |
+| 06:20 | **z1_u1**: Strawberry Shortcake Bat Dragon (R), Sugar Axolotl (NFR) | **zpdanila2**: Hero Gibbon (MFR) |
+| 06:20 | **SKTRealker**: Fly-A-Pet Potion | **lujustIu**: Ketchup and Mustard Jetpack, Ribbon Seal (NR) |
+| 06:20 | **bwunnifection**: Spring Bunny Nose | **safeinthebuble**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
