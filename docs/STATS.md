@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 16:25 UTC by the scrape workflow._
+_Updated 2026-11-29 16:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 16:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 43,872 | 2026-11-29T16:15 |
-| elve | 19 | 10,680 | 2026-11-29T16:15 |
+| amvgg | 19 | 44,170 | 2026-11-29T16:30 |
+| elve | 19 | 10,795 | 2026-11-29T16:31 |
 
-## AMVGG completed trades: 85,387 total
+## AMVGG completed trades: 85,440 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 4,261 |
+| 2026-11-29 | 4,314 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 16:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:25 | **Fari_042**: Kangaroo (NFR), Elephant (R), Chocolate Chip Bat Dragon (FR) ×2, Werewolf (R), Crocodile (R), Fairy Bat Dragon (FR) ×2, Albino Monkey (R), Kitty Bat (MR), Frost Fury (FR), Candy Hare, Dragonfruit Fox, Sloth (NR), Ancient Dragon (NR), Pupcicle, Golden Dragon (FR) | **909cat090**: Frost Dragon (FR) |
-| 16:25 | **leras3008976**: Mrs. Whiskerpips (NR), Mr. Whiskerpips | **i111kwm**: Ride-A-Pet Potion |
-| 16:25 | **missdashalike2007**: Fly-A-Pet Potion, Ancient Dragon, Golden Griffin | **teryyyrttgfy**: Admin Vision Wings |
-| 16:25 | **alecmyer1309**: Scarecrow Crow ×2, Hammerhead Shark, Stray Cat Dragon | **Dodotynnnn**: Ride-A-Pet Potion |
-| 16:25 | **kittefanfox**: Fly-A-Pet Potion ×3 | **zianagirls**: Aurora Fox (FR) |
-| 16:25 | **Rasulpro771**: Dragonfruit Fox | **ismejenny134**: Gemstone Egg ×4 |
-| 16:25 | **123amyt123**: Crystal Egg ×2, Admin Abuse Egg ×4 | **ItzSlima**: Caramelgeist ×18 |
-| 16:25 | **123amyt123**: Retired Egg ×11 | **ItzSlima**: Caramelgeist ×18 |
-| 16:25 | **RAiishiN3**: Chocolate Dutch Guinea Pig (M) | **pesnyaups9**: Ice Cream Cone Hat, Spring Bunny Hood, Spring Bunny Nose, Fly-A-Pet Potion, Pink Cat Ear Headphones, Ride-A-Pet Potion ×5, Leopard Cat (M), Gingerbread Mansion |
-| 16:25 | **Mandarinka12310a**: Chick | **coolfoulz**: Chihuahua |
-| 16:25 | **russelroblox1234**: Cabbit (NFR), Strawberry Shortcake Bat Dragon (FR) | **Spa1derix**: Gaelic Fae (MFR), Turtle (FR), Candicorn (R), Ice Cream Hermit Crab (NFR), Pig (R), Llama (NR), Sea Slug, Vampire Dragon (FR), Velocirooster, Jester Dragon (R), Nessie |
-| 16:25 | **Karri_Official**: Dalmatian (FR) ×2, Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR) | **selldf323232**: Frost Dragon (FR) |
-| 16:25 | **Inclemnc**: 2022 Birthday Party Hat | **iampibbleslool**: Turtle (FR) |
-| 16:25 | **RobloxMea2009**: Jester Dragon, Ballet Swan, Unicorn (NFR) | **puguh_15**: Crocodile |
-| 16:25 | **kisulik_00**: Chihuahua ×6 | **ritoxkqw**: Fly-A-Pet Potion |
+| 16:30 | **iLuvS4nrio**: African Wild Dog (R), African Wild Dog ×2 | **TANSKlN**: Strawberry Shortcake Bat Dragon (MFR) |
+| 16:30 | **V4mp_1respitt**: Dragon ×2, Golden Dragon ×2, Ancient Dragon, Diamond Dragon, Huntsman Robin, Purrowl ×2 | **HOCOKKU**: Ride-A-Pet Potion |
+| 16:30 | **applewolf1245**: Frost Dragon (FR), Goldhorn (MFR), Rainbow Maker, Orange Butterfly (MFR), Robo Dog (NR), Sushi Penguin (R), Copycat ×2, Jester Dragon, Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×3 | **hanb3ki**: Giraffe (FR) |
+| 16:30 | **Cwqxlly**: Hamster (MR) | **zombiebrain_bleh**: Burger Bear (N), Husky, Pupcicle, Count Slothula |
+| 16:30 | **ttzhenyas_076**: Rubber Ducky (M) ×3 | **bacon_clt0103**: Ride-A-Pet Potion |
+| 16:30 | **Galapogus7**: Polar Bear (NFR) | **shenshenzzz14**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×2 |
+| 16:30 | **itzi_sonya**: Latte Kitsune | **14daywithyou**: Kitty Bat (FR) |
+| 16:30 | **dairymilk_111**: Flamingo (R) | **sssssalll1**: Tilcayo |
+| 16:30 | **olddeathcore**: Pet Handler Pro Certificate ×2 | **Alika_Queen01**: Black Widow (NR) |
+| 16:30 | **Elmasinsano_392**: Fly-A-Pet Potion | **omgcoolsoph**: Dango Penguins |
+| 16:30 | **Sarah_dzalg**: Hedgehog (FR), Dalmatian (FR) ×2, Unicorn Horn | **lalafan966**: Chocolate Chip Bat Dragon (NFR) ×2, Pet Handler Pro Certificate, Chick (NR) |
+| 16:30 | **Frenchfries123356**: Caterpillar (MFR), Spring Bunny Hood | **pacho_229**: Dalmatian (FR), Hedgehog (FR) |
+| 16:30 | **ll_90dfhj**: Lamb (MFR) | **fluffyunicorns_932**: Giant Blue Scarab (MFR), Puffer Fish (MFR) |
+| 16:30 | **nxow_e**: Strawberry Shortcake Bat Dragon | **katanakzx**: Chocolate Chip Bat Dragon (FR) |
+| 16:30 | **kobii_x**: Llama Plush | **Robloxiant3x7a4m9v**: Butter Knife |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
