@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 03:31 UTC by the scrape workflow._
+_Updated 2026-11-29 03:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 03:31 UTC by the scrape workflow._
 | amvgg | 19 | 29,758 | 2026-11-29T03:30 |
 | elve | 19 | 7,204 | 2026-11-29T03:31 |
 
-## AMVGG completed trades: 81,944 total
+## AMVGG completed trades: 81,984 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 818 |
+| 2026-11-29 | 858 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 03:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:30 | **angela_umerez4**: Strawberry Shortcake Bat Dragon (FR) ×5, Mechapup (MFR), Ride-A-Pet Potion | **divineproblem**: Chocolate Chip Bat Dragon (MFR) |
-| 03:30 | **Daniel_to11**: Crocodile (R) | **XSamxggX**: Crocodile |
-| 03:30 | **vuxsa1t**: Strawberry Shortcake Bat Dragon (NFR), Ice Cream Hermit Crab | **lantongzp**: Giant Panda (R) |
-| 03:30 | **Charlie_damilo101**: Fly-A-Pet Potion | **inquireese**: Ride-A-Pet Potion ×2 |
-| 03:30 | **teryyyrttgfy**: Retired Egg ×18 | **OBV1MXCIE**: Vol. 2 Pets Plus Sticker Pack |
-| 03:30 | **PARAZITKA14888**: Sea Slug, Glormy Leo, Ride-A-Pet Potion | **elifanaekinci**: Border Collie |
-| 03:30 | **Shekeksksndn**: Strawberry Shortcake Bat Dragon (FR) ×2 | **departedlifecrisis**: Lion Cub (MFR) |
-| 03:30 | **inquireese**: Snowball Pug (N) | **Panci_Terbang33**: Ride-A-Pet Potion |
-| 03:30 | **rasyanoobbacon**: Mr. Whiskerpips (MR) | **Jjang_987**: Ride-A-Pet Potion ×7 |
-| 03:30 | **VelenoDiVipera**: Aussie Egg ×10 | **GoodPlayer01472**: Chocolate Chip Bat Dragon (FR) |
-| 03:30 | **DrendyRobLox**: Stray Cat Dragon ×16 | **Fruit_Kittie**: Ride-A-Pet Potion ×2 |
-| 03:30 | **merlink13k**: Candicorn, Ride-A-Pet Potion | **Erickztt16**: Tilcayo |
-| 03:30 | **Robloxian613444997**: Mistletroll (NR) | **333luvsi**: Winter Fawn (NR) |
-| 03:30 | **codasty15**: Fly-A-Pet Potion, Ride-A-Pet Potion ×14, Pet Handler Pro Certificate | **SavageFox_Alpha1**: Kangaroo (R) |
-| 03:30 | **hellokids6pp**: Strawberry Shortcake Bat Dragon (FR) | **errenzy**: Jekyll Hydra (FR) ×2 |
+| 03:40 | **bypalmas**: Lion Cub (MFR), Purple Butterfly (MFR) | **TANSKlN**: Albino Monkey (MFR) |
+| 03:40 | **2ooodna**: Pupcicle ×2 | **confettiiipanda**: Moon Egg ×12 |
+| 03:40 | **stinky1906x**: Ghost Wolf (MR), Chihuahua (N), Pain au Chat ×4 | **putridiecro**: Ghostly Cat (M) |
+| 03:40 | **CloudAMs**: Crystal Egg ×18 | **hyukai67**: Ride-A-Pet Potion |
+| 03:40 | **Tree092109**: Fly-A-Pet Potion ×5 | **IWantofFeelAlive**: Ride-A-Pet Potion ×9 |
+| 03:40 | **Varogh6421**: Peahen, Kiwi Kiwi | **star_winxx2**: Soccer Stadium |
+| 03:40 | **Ryuchoaa**: Ride-A-Pet Potion ×2, Blue Cat Ear Headphones, Diamond Griffin, Diamond Dragon ×3 | **unicornrain13_3**: Crimson Heatwave Mega Neon Paint, Solar Burst Mega Neon Paint, Hooray Pink Mega Neon Paint |
+| 03:40 | **CoastLune**: Glormy Hound (NFR) | **RainBOW_Vam47**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
+| 03:40 | **helloitszzyourbsf**: Cryptid (R), Cabbit (R), Ride-A-Pet Potion ×2 | **Cherryblossom_01580**: Candicorn (MFR) |
+| 03:40 | **midkiIl**: Emperor Gorilla (MFR), Velocirooster (MFR), Jester Dragon (MFR), Bald Eagle (MFR) | **guillemoran**: Strawberry Tortle (MFR) |
+| 03:40 | **guillemoran**: Frost Dragon (FR), Haetae (FR) | **Flutterieshyy**: Giraffe (FR) |
+| 03:40 | **shaxdow_67**: Strawberry Tortle (M), Strawberry Tortle | **guillemoran**: Giraffe (FR) |
+| 03:40 | **CallMehJayGurl**: Cheetah (MFR), Pet Handler Pro Certificate | **Wayda_Jaida**: Mule (MFR), French Bulldog (MFR) |
+| 03:40 | **Shayreen1234**: Ride-A-Pet Potion | **FAIRY_264**: Crystal Egg ×15 |
+| 03:40 | **CEMEH_HOCKOB**: Pain au Chat ×5 | **goxicol1**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
