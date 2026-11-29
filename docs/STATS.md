@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 21:01 UTC by the scrape workflow._
+_Updated 2026-11-29 21:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 21:01 UTC by the scrape workflow._
 | amvgg | 19 | 49,267 | 2026-11-29T21:00 |
 | elve | 19 | 12,167 | 2026-11-29T21:01 |
 
-## AMVGG completed trades: 86,946 total
+## AMVGG completed trades: 86,954 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 5,820 |
+| 2026-11-29 | 5,828 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,6 +39,14 @@ _Updated 2026-11-29 21:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 21:06 | **Nora_loley**: Balloon Unicorn (FR) | **Maria_lutskia**: Dalmatian (FR), Cow (NFR), Fly-A-Pet Potion ×6 |
+| 21:06 | **BhaabieeRaaii**: Hot Doggo (MFR), Parrot (NFR), Cryptid (R), Unicorn Horn | **divineproblem**: Bat Dragon (FR) |
+| 21:06 | **Lurxell**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Pet Handler Pro Certificate ×3 | **ReaperHP4X**: Cow (NFR) |
+| 21:06 | **joeyharri12**: Dalmatian (FR), Cow (FR), Unicorn Horn, Frost Dragon (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **JasperCJ161**: Strawberry Tortle (MFR) |
+| 21:06 | **Slimeswaztaken44**: 2022 Birthday Cake | **vampire2169**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×16 |
+| 21:06 | **ll_90dfhj**: Happy Clam (MFR) | **richtopoorsofiahajam**: Golden Hamster (MR), Mushroom Friend (MFR), Cuddly Candle (MFR), Orange Butterfly (MFR), Nautilus (MFR) |
+| 21:06 | **ShadowMashy**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
+| 21:06 | **liiylvm**: Spring Bunny Hood | **NanoAdoptme9**: Unicorn (NR) |
 | 21:00 | **v6mpireeee**: Cow (FR), Ride-A-Pet Potion ×5, Water Moon Bear | **CheryRaindeerPlayzYT**: Mini Pig (FR) |
 | 21:00 | **sofogot4**: Blazing Lion (FR), Cow (FR) | **Pusheeniesquisheenie**: Crow (FR) |
 | 21:00 | **SkaterPlayzQueen2016**: Mini Pig (FR), Cow (FR) ×2, Tortoiseshell Guinea Pig (NFR) | **Unicornfav_animal**: Parrot (FR) |
@@ -46,14 +54,6 @@ _Updated 2026-11-29 21:01 UTC by the scrape workflow._
 | 21:00 | **themilkeywayz**: Ice Cream Hermit Crab, Snow Monkey, Ride-A-Pet Potion | **Yourfavourited1mond**: Field Mouse |
 | 21:00 | **cyptiaI**: Ride-A-Pet Potion | **Yourfavourited1mond**: Sweetheart Rat (N) |
 | 21:00 | **KikiChoco55**: Strawberry Shortcake Bat Dragon (FR), Spring Bunny Hood, Tiny Wings | **Xxskibidy67**: Cow (NFR) |
-| 21:00 | **CKaiser5689**: Slime | **Damian_XdinaryHeroes**: Tree Kangaroo |
-| 21:00 | **Aslyloving123**: Emberlight, Happy Duckling | **villatoro_17**: Ride-A-Pet Potion |
-| 21:00 | **eeliasxcx**: Ride-A-Pet Potion | **WhiteBoy19**: Sunflower Friend (M), Violet Friend (M) |
-| 21:00 | **Aslyloving123**: Panda, Kiwi Kiwi | **Teach_baby**: Fly-A-Pet Potion |
-| 21:00 | **diho54vas**: Munchkin Cat, Fly-A-Pet Potion, Ride-A-Pet Potion, Golden Penguin (FR) | **diamondwillow00**: Crocodile (FR) |
-| 21:00 | **sinskin99**: Honey Badger | **funtime_leftyy**: Tri-horned Treehopper |
-| 21:00 | **kazu_milk**: Strawberry Penguin, Red Dutch Guinea Pig, Dango Penguins ×3, Ride-A-Pet Potion ×2 | **Elmasinsano_392**: Candicorn |
-| 21:00 | **pinkytedslovie**: Ride-A-Pet Potion ×5 | **xadore_brookex**: Blue Betta Fish ×2, Dimorphodon ×2, Golden Hamster ×2, Berry Cool Cube ×2, Criosphinx, Hawk |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
