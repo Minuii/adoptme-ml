@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 21:11 UTC by the scrape workflow._
+_Updated 2026-11-29 21:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 21:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 49,267 | 2026-11-29T21:00 |
-| elve | 19 | 12,167 | 2026-11-29T21:01 |
+| amvgg | 19 | 49,552 | 2026-11-29T21:15 |
+| elve | 19 | 12,204 | 2026-11-29T21:15 |
 
-## AMVGG completed trades: 86,954 total
+## AMVGG completed trades: 87,024 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 5,828 |
+| 2026-11-29 | 5,898 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 21:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:06 | **Nora_loley**: Balloon Unicorn (FR) | **Maria_lutskia**: Dalmatian (FR), Cow (NFR), Fly-A-Pet Potion ×6 |
-| 21:06 | **BhaabieeRaaii**: Hot Doggo (MFR), Parrot (NFR), Cryptid (R), Unicorn Horn | **divineproblem**: Bat Dragon (FR) |
-| 21:06 | **Lurxell**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Pet Handler Pro Certificate ×3 | **ReaperHP4X**: Cow (NFR) |
-| 21:06 | **joeyharri12**: Dalmatian (FR), Cow (FR), Unicorn Horn, Frost Dragon (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **JasperCJ161**: Strawberry Tortle (MFR) |
-| 21:06 | **Slimeswaztaken44**: 2022 Birthday Cake | **vampire2169**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×16 |
-| 21:06 | **ll_90dfhj**: Happy Clam (MFR) | **richtopoorsofiahajam**: Golden Hamster (MR), Mushroom Friend (MFR), Cuddly Candle (MFR), Orange Butterfly (MFR), Nautilus (MFR) |
-| 21:06 | **ShadowMashy**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
-| 21:06 | **liiylvm**: Spring Bunny Hood | **NanoAdoptme9**: Unicorn (NR) |
-| 21:00 | **v6mpireeee**: Cow (FR), Ride-A-Pet Potion ×5, Water Moon Bear | **CheryRaindeerPlayzYT**: Mini Pig (FR) |
-| 21:00 | **sofogot4**: Blazing Lion (FR), Cow (FR) | **Pusheeniesquisheenie**: Crow (FR) |
-| 21:00 | **SkaterPlayzQueen2016**: Mini Pig (FR), Cow (FR) ×2, Tortoiseshell Guinea Pig (NFR) | **Unicornfav_animal**: Parrot (FR) |
-| 21:00 | **Mel0_170**: Gingerbread Mansion, Pain au Chat | **Zhykpererostushhu**: Ride-A-Pet Potion |
-| 21:00 | **themilkeywayz**: Ice Cream Hermit Crab, Snow Monkey, Ride-A-Pet Potion | **Yourfavourited1mond**: Field Mouse |
-| 21:00 | **cyptiaI**: Ride-A-Pet Potion | **Yourfavourited1mond**: Sweetheart Rat (N) |
-| 21:00 | **KikiChoco55**: Strawberry Shortcake Bat Dragon (FR), Spring Bunny Hood, Tiny Wings | **Xxskibidy67**: Cow (NFR) |
+| 21:15 | **ExpertChipmunkPro**: Giraffe (FR), Cake Friend (MR) | **luvleymine**: Giraffe |
+| 21:15 | **PixiePawsTrade**: Hooray ×5 | **9Bunny6498**: Hooray (N) |
+| 21:15 | **krxadm3**: Crystal Egg ×17 | **dududdhdjdhd**: Ride-A-Pet Potion |
+| 21:15 | **Xxskibidy67**: Cryptid (FR), Koi Carp (MFR), Pink Cat Ear Headphones | **xdParad1se**: Peppermint Penguin (FR), Turtle (FR), Turtle (R), Water Rabbit (M), Amami Rabbit (M) |
+| 21:15 | **Tena_IsPeakfr**: Alley Cat (MR), Ride-A-Pet Potion | **Ichliebeschoki3**: Ice Cream Hermit Crab (MR), Canadian Goose (MR), Puffer Fish (N) |
+| 21:15 | **VICTOR_AV01**: Unicorn Horn, Strawberry Shortcake Bat Dragon (FR), Polar Bear (R) | **helpthepoorBaconmanx**: Arctic Reindeer (FR), Vanilla Penguin (NFR), Goldhorn (NFR), Chameleon (NFR) |
+| 21:15 | **grow_agarden2948**: Yule Log Dog (MFR) | **iloveicecream34159**: Zombie Wolf (MFR), Clownfish (MFR) |
+| 21:15 | **bestiexbaddies**: Hare (MFR), Binturong (MFR), Yeti (MFR), Green Butterfly (MFR), Pretty Pony (MFR), Space Whale (MFR) | **lqcedluvinq**: Irish Water Spaniel (MFR) |
+| 21:15 | **ThatSkyCloud**: Mochi Meow (MFR), Ride-A-Pet Potion | **ahcthdaygxx**: Eco Natural Earth House |
+| 21:15 | **the3reveng**: Fly-A-Pet Potion, Easter Bunny, Purrowl | **reaInyancat**: Ice Golem (FR) |
+| 21:15 | **Xxsky_bluexX2000**: Glormy Hound (R) | **pawispiwis**: Cheetah |
+| 21:15 | **usingforamvgg44**: Brown Springer Spaniel (M), Cake Friend (M), Nautilus (MFR), Wing Hang Glider | **pepapepa333**: Cow (FR), Soccer Stadium, Monkey Box, Ride-A-Pet Potion |
+| 21:15 | **0_0ship21**: Strawberry Tortle (FR), Strawberry Tortle, Tree Kangaroo (NR) | **Lucio_bloxbr**: Strawberry Shortcake Bat Dragon (FR) |
+| 21:15 | **takemichiismywaify**: Dotted Eggy (M) | **NotReallyValerie**: White Chef Hat ×4 |
+| 21:15 | **chikibamboniill**: Zombie Wolf (N) | **meowcat5667**: Harp Seal (N) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
