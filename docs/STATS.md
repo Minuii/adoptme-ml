@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 02:46 UTC by the scrape workflow._
+_Updated 2026-11-29 02:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 02:46 UTC by the scrape workflow._
 | amvgg | 19 | 28,887 | 2026-11-29T02:45 |
 | elve | 19 | 6,987 | 2026-11-29T02:46 |
 
-## AMVGG completed trades: 81,780 total
+## AMVGG completed trades: 81,821 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 654 |
+| 2026-11-29 | 695 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 02:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:40 | **likecutie23**: Pig (FR) ×2, Bandicoot (M), Shark Puppy (R), Ride-A-Pet Potion | **wskdaks**: Cow (FR) |
-| 02:40 | **n44xtt_0**: Sugar Glider (R) | **dontRec0mend**: Candicorn, Munchkin Cat (R) |
-| 02:40 | **Pawwzzed**: Haetae (R) | **adoptmeloverdude13**: Hedgehog (FR), Meerkat (R), Reindeer (FR), Platypus (R), Brown Bear (FR), Sushi Skateboard ×2 |
-| 02:40 | **yose333333**: Mummy Spider (M) | **Pawwzzed**: Gemstone Egg |
-| 02:40 | **Vanlyzn30**: Crystal Egg ×18 | **cupcakecatiehfam**: Ride-A-Pet Potion |
-| 02:40 | **xLxv3xx**: Strawberry Shortcake Bat Dragon (NFR), Munchkin Cat (MFR) | **aqngevl**: Cryptid (NFR) |
-| 02:40 | **swgpzx**: Owl (FR), 2022 Birthday Party Hat | **rainpitiquen15**: Cryptid (NFR) |
-| 02:40 | **XzCelestialsBVoidEBC**: Endangered Egg ×18 | **manyakisako1237**: Hamster |
-| 02:40 | **realuseris_sh191125**: Jester Dragon (NFR), Fly-A-Pet Potion | **itwvery**: Unicorn Horn |
-| 02:40 | **epicpulsechaos2024**: Ancient Dragon ×10 | **r0mmul4s**: Ride-A-Pet Potion |
-| 02:40 | **Fatmelt1234**: Fairy Bat Dragon (NFR), Pain au Chat (N), Swan, Reindeer (FR), Pupcake, Pupcicle, Chocolate Dutch Guinea Pig, Flying Fairy, Thinking Hat, Cake Friend (N), Alley Cat (R) | **GalaxyCat_X5**: Dalmatian (FR) |
-| 02:40 | **bastiANIT01**: Crow (NFR) | **kaylamicmi**: Balloon Unicorn (FR) ×2 |
-| 02:40 | **nominenn**: Ginger Cat ×2, Starfish | **SylCat9394**: Christmas Pudding House |
-| 02:40 | **sugartox**: 2022 Birthday Party Hat, Unicorn Horn ×2 | **pxrczl**: Chocolate Chip Bat Dragon (FR) |
-| 02:40 | **NHSTASAMKA_AAAAAAAA**: Kappakid (NR), Thunderfisher (N) | **NayeonEatsBricksAlt**: Ostrich (NR) |
+| 02:55 | **CloudAMs**: Crystal Egg ×18 | **Ilovebennetsd1c**: Ride-A-Pet Potion |
+| 02:55 | **DavidBea101**: Haetyphoon | **Wockillzzz2**: Fly-A-Pet Potion ×3 |
+| 02:55 | **cya_adoptmechallange**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **lockefoo**: Vampire Dragon (R) |
+| 02:55 | **Marsh0ll1**: Hedgehog (R), Hedgehog | **luxsdomain**: Owl (FR) |
+| 02:55 | **kikanda15**: Orchid Butterfly (FR) | **KikinLuvvv**: Cryptid (FR) |
+| 02:55 | **azxpredxtorn**: Cryptid (FR) | **sells896**: Cow (FR) ×2, Turtle (FR), Polar Bear (R), Fly-A-Pet Potion, Flaming Fox |
+| 02:55 | **Aghsgehsn**: Fairy Bat Dragon (FR), Ride-A-Pet Potion ×2 | **kwerixe50**: Strawberry Tortle, Arctic Fox (FR) |
+| 02:55 | **kagurasgl0w**: Back Taco | **samanta_lapendex**: Chocolate Dutch Guinea Pig |
+| 02:55 | **epicpulsechaos2024**: Dragonfly ×11 | **dianirish**: Ride-A-Pet Potion |
+| 02:51 | **BELLYS_SUMMERr**: Chihuahua ×2 | **kai_chai5**: Ride-A-Pet Potion |
+| 02:51 | **dyna911**: Frostbite Bear ×4 | **Usuario30x**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion |
+| 02:51 | **Ribocoo12**: Gingerbread Mansion | **idkjustcan**: Ride-A-Pet Potion |
+| 02:51 | **Mcdonaldsofaustralia**: Cow (NFR) ×2, Kangaroo (FR), Fly-A-Pet Potion ×2 | **XiuLi1234**: Balloon Unicorn (FR) |
+| 02:51 | **1mochimiffy**: Purrowl | **RobloxMea2009**: Retired Egg ×9 |
+| 02:51 | **BurBur588**: Munchkin Cat | **patasconqueso242**: Toaster Hat |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
