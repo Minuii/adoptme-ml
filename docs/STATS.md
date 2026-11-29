@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 18:56 UTC by the scrape workflow._
+_Updated 2026-11-29 19:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 18:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 46,754 | 2026-11-29T18:45 |
-| elve | 19 | 11,500 | 2026-11-29T18:46 |
+| amvgg | 19 | 47,008 | 2026-11-29T19:00 |
+| elve | 19 | 11,584 | 2026-11-29T19:01 |
 
-## AMVGG completed trades: 86,329 total
+## AMVGG completed trades: 86,352 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 5,203 |
+| 2026-11-29 | 5,226 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 18:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:56 | **sleeping4lone**: Turtle (NFR), Tiny Wings, Fly-A-Pet Potion ×2 | **Notrudegirl124**: Strawberry Shortcake Bat Dragon (FR) |
-| 18:56 | **NoobToNorthernLands**: Vol. 2 Pets Plus Sticker Pack | **wonderful_syd**: Ride-A-Pet Potion |
-| 18:56 | **beatsvic**: Mini Pig (MFR) | **xolvrxo**: Siamese Cat (MFR), Munchkin Cat (MFR), Christmas Pudding Pup (MFR), Rainbow Maker, Thinking Hat |
-| 18:56 | **Aruka_WoW**: Dragon's Castle, Christmas Pudding House | **Hekerin771**: Gumball Caterpillar, Ginger Cat, Fairytale Egg ×6 |
-| 18:56 | **qeenofwolf101**: Mirai Moth (MFR) | **zakytakynooob**: Wolf (MFR) |
-| 18:56 | **67hvttestchip**: Tiny Wings, Candicorn (R) | **8blueberries3**: Sugar Glider (R) |
-| 18:56 | **robertmyxa2281**: Admin Abuse Box ×6, Admin Abuse Egg ×2 | **marialovespupies**: Criosphinx |
-| 18:56 | **irlaugust13**: Great Pyrenees (MFR) | **Kipperlekangaroo**: Moose Calf (NFR) |
-| 18:56 | **freakynoob123**: Bat Dragon (FR) | **KiaXias**: Shark Puppy (MFR), Irish Water Spaniel (MFR), Jellyfish (MFR), Lion Cub (MFR), Many Mackerel (MFR), Ring-Tailed Lemur (MFR), Happy Clam (MFR), Moose Calf (MFR) |
-| 18:56 | **CoralTyHAHA**: Unicorn Horn, Tiny Wings | **pristiinecat**: Cow (FR) |
-| 18:56 | **uqxiyeol**: Tortoiseshell Guinea Pig ×2, Tortoiseshell Guinea Pig (R) | **Kitty_thekat0001**: Mermicorn (R), Golden Jaguar (MFR), Ride-A-Pet Potion ×11 |
-| 18:56 | **f4nolian**: Highland Cow (N) | **DuccNuclear**: Red Squirrel, Skunk ×2, Mrs. Whiskerpips, Magma Snail, Ladybug, Indian Flying Fox, Floral Eggy |
-| 18:56 | **Nyhxiaaa**: Love Letter | **lGlV3UP**: Flying Fairy |
-| 18:56 | **jake_andrew417**: Silverback Gorilla (MFR), Turtle (R), Fly-A-Pet Potion | **cazzy123abc**: Pirate Ghost Capuchin Monkey (MFR) |
-| 18:56 | **Shynisocool**: Strawberry Shortcake Bat Dragon (NFR), Ice Cream Cone Hat ×2, Pet Handler Pro Certificate ×2, Fly-A-Pet Potion | **zykgjmnzdhDgjzrky**: Giant Panda (FR) |
+| 19:00 | **divineproblem**: Unicorn Horn, Spring Bunny Hood, Ride-A-Pet Potion ×2 | **lifetiger4**: Fairy Bat Dragon (R) |
+| 19:00 | **xd_xd3493**: Chocolate Chip Bat Dragon (FR), Grim Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Vol. 2 Pets Plus Sticker Pack | **Komo4ek_IIIePsTu**: Dalmatian (FR) |
+| 19:00 | **TrueGemz**: Haetae (FR) | **Fracti0us**: Halo, Angel Wings, Rain Cloud Hat, Tiny Wings, Toaster Hat, 2022 Birthday Party Hat |
+| 19:00 | **pawvprint**: Rainbow Maker | **yyingryy**: Goose (FR), Ice Cream Cone Hat, S'mores Raccoon (MFR), Lynx |
+| 19:00 | **3XCLUS1V3_77**: Arctic Fox (R) | **ffffff246500**: Irish Water Spaniel (R) |
+| 19:00 | **kiralapin_567**: Koala (R), Moon Rabbit, Tanuki | **RomanLviv2012**: Harp Seal (R) |
+| 19:00 | **ll_90dfhj**: Fly-A-Pet Potion | **itsisaaq0**: Chihuahua ×8 |
+| 19:00 | **1vkx3**: Strawberry Shortcake Bat Dragon (FR) ×2 | **Sofhia0934**: Undead Jousting Horse (NFR) |
+| 19:00 | **KyKypy3Hblu**: Skelicorn (N) | **vrtual_hweart**: Gemstone Egg |
+| 19:00 | **Crystal_xyts**: Chihuahua ×5 | **itsisaaq0**: Fly-A-Pet Potion |
+| 19:00 | **mariarita2000**: Giant Blue Scarab | **ll_90dfhj**: Shadow Dragon Ducky |
+| 19:00 | **Babielily1**: Fly-A-Pet Potion ×9 | **Fracti0us**: 2022 Birthday Cupcake Shoes |
+| 19:00 | **sissycat_237**: Haetae (NFR) | **Evachka_Soloveva**: Arctic Reindeer (NFR), Dalmatian (FR), Giant Panda (FR), 2022 Birthday Cake |
+| 19:00 | **Grindingfor_life16**: Maine Coon (N), Angus Calf (N), Aye Aye (N) | **HET3AKOHAM**: Ride-A-Pet Potion |
+| 19:00 | **robloxchanelleplus2**: Brachiosaurus (MFR), Salamander (FR), Stray Cat Dragon ×2, Purrowl, Dragon | **Vasilisa_srt**: Salamander (MR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
