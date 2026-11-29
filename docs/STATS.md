@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 08:31 UTC by the scrape workflow._
+_Updated 2026-11-29 08:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 08:31 UTC by the scrape workflow._
 | amvgg | 19 | 35,152 | 2026-11-29T08:30 |
 | elve | 19 | 8,461 | 2026-11-29T08:31 |
 
-## AMVGG completed trades: 82,916 total
+## AMVGG completed trades: 82,942 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 1,790 |
+| 2026-11-29 | 1,816 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 08:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:30 | **itzzz_luisa01**: Orchid Butterfly | **okayamerplay**: Fairy Bat Dragon (NFR), Polar Bear (FR) |
-| 08:30 | **itzSilentr4vengirl86**: Sheeeeep (NR), Llama (MFR), Ride-A-Pet Potion | **foxloverpop0**: Rainbow Maker |
-| 08:30 | **54vovan**: Boohoo (M), Gemstone Egg | **wragom_fikk**: Fly-A-Pet Potion |
-| 08:30 | **alipolinax**: Black Panther | **gggpppgggppp1**: Ride-A-Pet Potion |
-| 08:30 | **Moloko_2261**: Candicorn (FR), Happy Clam | **hiyuki_404**: Phantom Dragon (NFR) |
-| 08:30 | **aweapolarbear**: Dango Penguins (MFR), Polar Bear (MFR), Royal Palace Spaniel (MFR) | **PowersMia2955**: Hedgehog (FR) |
-| 08:30 | **pxrczl**: Zodiac Minion Chick (NR) | **FRIK_RR**: Ride-A-Pet Potion |
-| 08:30 | **clalouetciedh**: Diamond Mahi Mahi ×16 | **dasha_123qwr**: Chocolate Dutch Guinea Pig |
-| 08:30 | **Reoo0w1**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Solaris Animated Sticker, Chihuahua | **Angel_perez12345**: Copycat |
-| 08:30 | **kkbghlpk**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **Keona_Zoy**: Jester Dragon |
-| 08:30 | **phonky_phonkacc2**: Ride-A-Pet Potion, Spring Bunny Hood, Turtle (R) | **Usuario30x**: Fairy Bat Dragon (FR) |
-| 08:30 | **Lekssa**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×4 | **Milusik777**: Kangaroo (FR) |
-| 08:30 | **love151444**: Fly-A-Pet Potion | **blexberrie_alt**: Glyptodon (NR) |
-| 08:30 | **yuag12345**: Hedgehog (FR), Strawberry Shortcake Bat Dragon (NFR), Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Pink Cat (R), Rain Cloud Hat, Blue Dog, Dragonfruit Fox (N), Axolotl (MFR), Panda (NFR), Sugar Axolotl (FR), Prismatic Butterfly (NR), Ninja Monkey (NFR), Goldhorn (NFR), Black Widow (NR), Turtle (FR), Rose Dragon | **devveya**: Shadow Dragon (FR) |
-| 08:30 | **004FAscend004**: Arctic Reindeer (NFR), Arctic Reindeer (FR), Dalmatian, Dalmatian (FR) ×3, Hedgehog (FR) ×2, Fairy Bat Dragon (NFR) | **x3mzv**: Bat Dragon (FR) |
+| 08:40 | **24h_adoptmecow**: Copycat, Basic Egg ×7 | **CMETAHKA_LOVE201074**: Copycat |
+| 08:40 | **CloudyFalconpro4**: Cow (FR) | **G0wno_napalochkeee**: Peppermint Penguin (FR) |
+| 08:40 | **Barbosic_11**: Pro Ghost Blaster, Gingerbread Mansion | **bogdanka_tsyntar2**: Ride-A-Pet Potion |
+| 08:40 | **jdssd33**: Rat (R), Spider Crab (R) | **ikabackflip**: Ride-A-Pet Potion |
+| 08:40 | **xiisweetie**: Black Moon Bear (MR) | **ikabackflip**: Fly-A-Pet Potion |
+| 08:40 | **olddeathcore**: Cow (FR), Pet Handler Pro Certificate | **ggjrtemuw**: Kangaroo (NFR) |
+| 08:40 | **preppygurl_787**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×5, Pig (FR), Rain Cloud Hat, Diamond Egg | **jokerako28**: Sugar Glider (FR), Munchkin Cat (R), 2022 Birthday Party Horn |
+| 08:40 | **QuantumPandaPlayz93**: Tiny Wings, Fly-A-Pet Potion ×8 | **slasabi**: Strawberry Tortle |
+| 08:40 | **itz_anyaaa2010**: Kitty Bat (M), Ghostly Cat (M) | **3mis_alttt**: Munchkin Cat (FR) |
+| 08:36 | **NoobToNorthernLands**: Haetyphoon, Fly-A-Pet Potion | **Notmyaccount2803**: Husky (NR) |
+| 08:36 | **Sharpie_pies**: Peppermint Penguin (R), Fly-A-Pet Potion | **4vxdav**: Cow (FR) |
+| 08:36 | **2008httyd**: Frost Dragon (FR), African Wild Dog, Blazing Lion, Angel Wings, 2022 Birthday Cupcake Shoes | **IconsChew**: Shadow Dragon (FR) |
+| 08:36 | **clalouetciedh**: Ancient Dragon ×18 | **tgtgg56_Girl**: Chocolate Dutch Guinea Pig |
+| 08:36 | **makaka_girls0**: Dragonfruit Fox (NR) | **sosuska_12093**: Kitsune (NFR), Jester Dragon (R), Dragonfruit Fox (R), Pupcicle (R), Blue Cat (M), Gemstone Egg |
+| 08:36 | **Elve_ii**: Chocolate Dutch Guinea Pig (MFR) | **CUP1DSFRI3ND**: Chocolate Dutch Guinea Pig (MR), Campfire Stories Mega Neon Paint |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
