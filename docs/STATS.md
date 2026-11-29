@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 21:31 UTC by the scrape workflow._
+_Updated 2026-11-29 21:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 21:31 UTC by the scrape workflow._
 | amvgg | 19 | 49,822 | 2026-11-29T21:30 |
 | elve | 19 | 12,265 | 2026-11-29T21:31 |
 
-## AMVGG completed trades: 87,190 total
+## AMVGG completed trades: 87,224 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 6,064 |
+| 2026-11-29 | 6,098 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 21:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:30 | **shainikss**: Shark Puppy (FR) | **ONNYchiiwa**: Fly-A-Pet Potion ×6 |
-| 21:30 | **Malina8491**: Campfire Stories Mega Neon Paint | **Frander2983**: Ride-A-Pet Potion |
-| 21:30 | **Galaxysquishii**: Unicorn ×2, Paint Sealer | **Start_Gamigne**: Ride-A-Pet Potion ×2 |
-| 21:30 | **Galaxysquishii**: Unicorn | **roblox_user_11061156633**: Ride-A-Pet Potion |
-| 21:30 | **bruh567565**: Ring-Tailed Lemur (R), Canadian Goose (M), 2022 Birthday Cake | **BuildAbearManchester**: Ninja Monkey (MFR) |
-| 21:30 | **princess_pizzanice**: Pupcicle ×4 | **4saulius66**: Dragonfruit Fox |
-| 21:30 | **frogyweee**: Pupcicle, Love Letter, Heart Ribbon | **PiesekTubson**: Leprechaun Hat |
-| 21:30 | **the3reveng**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Alicorn (NFR) | **rvvuuny**: Elasmosaurus (MR) |
-| 21:30 | **bbunzie2**: Rose Quartz Glow Mega Neon Paint | **naxnczyyy555**: Hooray Pink Mega Neon Paint |
-| 21:30 | **elproXD_7v7**: Chihuahua ×18 | **Vadjik12**: Ride-A-Pet Potion ×6 |
-| 21:30 | **Indigo_Erin**: Majestic Pony (R), Pancake Stack | **donnotinteract**: Spring Bunny Hood |
-| 21:30 | **Nati_ati73**: Hooray ×2 | **Liverpool_Rules2009**: Ride-A-Pet Potion |
-| 21:30 | **paulvibesss**: Prismatic Butterfly (MFR), Ram (MR), Capybara (MFR), Pig (NFR), Copycat (NFR), Zombie Buffalo (NR), German Shepherd (MR), Axolotl (MFR), Hot Doggo (R), S'mores Raccoon (MFR), Jester Dragon (NR), Chihuahua (MR), Gecko (MFR), Kitty Bat (MFR) | **Markopolisen9**: Frost Dragon (FR) |
-| 21:30 | **Dlya_amvgg**: Parrot (FR), Candyfloss Chick | **bouncyboba8**: African Wild Dog (FR), Mini Pig (FR) |
-| 21:30 | **albina_7807**: Crystal Egg ×9 | **CheryRaindeerPlayzYT**: Ride-A-Pet Potion |
+| 21:41 | **PixiePawsTrade**: Hooray ×3 | **MariaGaimer123**: Fly-A-Pet Potion |
+| 21:41 | **anaataccia**: Hooray | **rose846797**: Ride-A-Pet Potion |
+| 21:41 | **ido_8394**: Sakura Spirit (NFR) | **Kalli98K**: Puffer Fish (MFR) |
+| 21:41 | **zoloto_ya**: Meerkat, Gemstone Egg, Ancient Dragon (N), Metal Ox (FR) | **XxAesthetic_GirlxXiI**: Frost Fury (FR) |
+| 21:41 | **ToMuchCats22**: Alpaca (NFR), Polar Bear (NFR) | **fefepandapro**: Strawberry Shortcake Bat Dragon (NFR) |
+| 21:41 | **sanaapea**: Ride-A-Pet Potion | **RiderSilverFox**: Crystal Egg ×18 |
+| 21:41 | **Dazai_osamis**: Ride-A-Pet Potion | **RiderSilverFox**: Crystal Egg ×18 |
+| 21:41 | **Maelleblush**: Field Mouse | **piperthecat90**: Ride-A-Pet Potion ×4 |
+| 21:41 | **cutepetitenoah**: Unicorn (MFR), Blue Ringed Octopus (MFR) | **popadastr000**: Turtle (FR) |
+| 21:41 | **cesarx_o**: Chihuahua, Pain au Chat | **Koshka_Alinka8**: Kitty Bat |
+| 21:41 | **Bikunom**: 2022 Birthday Party Hat, 2022 Birthday Party Horn, 2022 Birthday Confetti Cannon, Head Chef | **byebyeloulou1**: 2022 Birthday Cake, Unicorn Horn, Tiny Wings |
+| 21:41 | **leozinha_bee**: Ride-A-Pet Potion | **stars14563**: Harp Seal |
+| 21:41 | **thousandbabyoil**: Lynx (NR) | **Eugenia873**: Cake Friend (NFR) |
+| 21:41 | **chapa4ka579**: Tanuki ×4 | **16y97**: Ride-A-Pet Potion |
+| 21:41 | **Layyla1427**: Shark Puppy (R), Ride-A-Pet Potion | **Salmault13**: Crocodile (R) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
