@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 08:46 UTC by the scrape workflow._
+_Updated 2026-11-29 08:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 08:46 UTC by the scrape workflow._
 | amvgg | 19 | 35,418 | 2026-11-29T08:45 |
 | elve | 19 | 8,539 | 2026-11-29T08:46 |
 
-## AMVGG completed trades: 82,966 total
+## AMVGG completed trades: 83,012 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 1,840 |
+| 2026-11-29 | 1,886 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 08:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:45 | **xadore_brookex**: Diamond Ladybug ×3, Vanilla Penguin, Pirate Hermit Crab, Black Chow-Chow, Snow Owl ×2, Angelfish (N) | **Elmasinsano_392**: Fly-A-Pet Potion ×4 |
-| 08:45 | **ddolls1nss**: Bat Dragon ×2, Haetae (FR), Fairy Bat Dragon (FR), Dalmatian (FR) | **disapp6ar**: Bat Dragon (NFR) |
-| 08:45 | **adoptmefan9928**: Ride-A-Pet Potion | **hhhauntedddd**: Panda |
-| 08:45 | **LcstGrace**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion | **6ftxxe**: Strawberry Shortcake Bat Dragon (FR) |
-| 08:45 | **Ffaa_bom**: Zombie Wolf (MFR), Phoenix (MFR), Many Mackerel, Catte (MR), Tuxedo Cat (MFR), German Shepherd (MFR), Munchkin Cat ×2 | **disapp6ar**: Matcha Cat (MFR) |
-| 08:45 | **Yasaas13**: 2022 Birthday Cake, Ride-A-Pet Potion ×2 | **reivcxza**: 2022 Birthday Party Hat |
-| 08:45 | **catsndts**: Crocodile (FR), Brown Springer Spaniel (N), Drake (NR), Fly-A-Pet Potion ×2 | **Paipapaprapaa**: Turtle (FR) |
-| 08:45 | **mellow202020**: Cryptid (FR), Spring Bunny Hood | **darkknight_7681**: Flash Weasel (MFR) |
-| 08:45 | **flowercutie66**: Shiba Inu (M) | **asi_kurdin2010**: Ghost Dog |
-| 08:45 | **SophiaStormy136**: Crystal Egg ×18 | **Lvpix**: Ride-A-Pet Potion |
-| 08:45 | **Masha_Kasha1488**: Bat Dragon (FR), 2022 Birthday Party Horn, Spring Bunny Hood, Chick (MR) | **GifannyPlay**: Cryptid (MFR) |
-| 08:45 | **amelikaww**: Crow (FR), Albino Monkey (R) | **anyonecanwish**: Parrot (FR) |
-| 08:45 | **Daniel_to11**: Fairy Bat Dragon (FR) | **funmqdcity**: Fairy Bat Dragon |
-| 08:45 | **hydrazylator**: Arctic Reindeer (FR) ×2, Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (R) ×2 | **IIzmemories**: Unicorn Horn, Parrot (NFR), 2022 Birthday Confetti Cannon |
-| 08:45 | **DrowAnna**: Ride-A-Pet Potion | **SophiaStormy136**: Crystal Egg ×18 |
+| 08:55 | **Vitamirka**: Hooray | **Danuks135**: Ride-A-Pet Potion |
+| 08:55 | **diupzp**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **Traderieeeeeeeee1**: Cabbit (NR), Moon Rabbit (M), Pupcicle (M), 2022 Birthday Party Hat |
+| 08:55 | **TT_0qwerty45**: African Wild Dog | **unuunu82**: Honey Badger (MFR), Dango Penguins (MFR), Elf Hat |
+| 08:55 | **GEMYU900**: Ghost Chick (M) | **ki_ra201345**: Fly-A-Pet Potion ×2 |
+| 08:55 | **2008httyd**: Cryptid (N), Angel Wings, 2022 Birthday Cupcake Shoes, Copycat | **Puresksxz**: Frost Dragon (FR) |
+| 08:55 | **123Flow321**: Ride-A-Pet Potion | **0_0ship21**: Hooray |
+| 08:55 | **ziasantos12**: Mecha Meow (MR), Spring Bunny Hood, Rain Boots | **LaMexicanaZac**: 2022 Birthday Party Horn, Propeller Hat |
+| 08:55 | **patya57893**: Chihuahua, Cattuccino, Alicorn (N), Diamond Dragon | **Mariyansofi**: Ride-A-Pet Potion |
+| 08:55 | **naldz_5828**: Candyfloss Chick (MFR), Groundhog (MFR), Bush Elephant (R) | **amaialolwonder**: Hot Doggo (MFR) |
+| 08:55 | **Veronika_17371**: Strawberry Shortcake Bat Dragon (R) | **KITTYKITTY1234567888**: Chocolate Chip Bat Dragon (FR) |
+| 08:55 | **NastyaMillkk**: Slimingo (NR) | **EGOATHENOOB**: Ride-A-Pet Potion ×2 |
+| 08:55 | **alecmyer1309**: Patchy Bear (NFR), Pain au Chat | **Vikakelera**: Ride-A-Pet Potion |
+| 08:55 | **rb_feel**: Muskrat (M) | **Queen_BobaGirlx**: Fairytale Egg ×18 |
+| 08:55 | **princesssugarbunni**: Ride-A-Pet Potion, Chihuahua | **ch0colatadafresca**: Mermicorn Animated Sticker |
+| 08:55 | **clalouetciedh**: Dragonfly ×18 | **so_funnylike**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
