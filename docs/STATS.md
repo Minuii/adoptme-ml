@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 13:16 UTC by the scrape workflow._
+_Updated 2026-11-29 13:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 13:16 UTC by the scrape workflow._
 | amvgg | 19 | 40,473 | 2026-11-29T13:15 |
 | elve | 19 | 9,790 | 2026-11-29T13:15 |
 
-## AMVGG completed trades: 84,250 total
+## AMVGG completed trades: 84,340 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 3,124 |
+| 2026-11-29 | 3,214 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 13:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:11 | **Cdg91400**: Chihuahua, Giant Blue Scarab | **Youknowme_ki**: Winged Horse |
-| 13:11 | **oxuisu**: French Bulldog (MFR), Pupcicle (N) | **A1d3n_L1ve**: Strawberry Tortle |
-| 13:11 | **teryyyrttgfy**: Retired Egg ×18 | **dasha_123qwr**: Cat Plush |
-| 13:11 | **SilentOtter237**: Munchkin Cat (M), Castle Hermit Crab (N), Pink Betta Fish (N) | **BxbyAnniee**: Munchkin Cat (MFR) |
-| 13:11 | **THESERGIUKING**: Pain au Chat ×3 | **Why_mebro706**: Ride-A-Pet Potion |
-| 13:11 | **JoeyPlaysYt19**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR) | **dyna911**: Blazing Lion (FR), Candicorn (FR) |
-| 13:11 | **alecmyer1309**: Trapdoor Snail, Pain au Chat, Chihuahua, Dog | **aziipc**: Ride-A-Pet Potion |
-| 13:11 | **XxGh0stNs4tan_Ax3lxX**: Bunny Swirl (MFR), Husky (MFR) | **RBstela**: Candicorn (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 13:11 | **addmysecondaccount**: Fly-A-Pet Potion, Ancient Dragon | **Hund6669**: Ride-A-Pet Potion ×2 |
-| 13:11 | **luvyerh**: Cow (FR) | **MATIzyzy**: Crocodile (R) ×2, Brown Bear, Fly-A-Pet Potion, Capybara (R), Black Panther (FR) |
-| 13:11 | **Hazeon29**: Shadow Dragon Ducky (NR), Frog | **Ilovdsonics**: Fly-A-Pet Potion |
-| 13:11 | **Keona_Zoy**: Fly-A-Pet Potion ×2, Crystal Egg ×5 | **Masynya_2457**: Ride-A-Pet Potion ×4 |
-| 13:11 | **Ilovdsonics**: Ride-A-Pet Potion ×15, Fly-A-Pet Potion | **artemihhx**: Werewolf (FR) |
-| 13:06 | **fitt04_08**: Turtle (NFR), Cow (FR) ×2, Kangaroo (FR) ×2 | **uralexkz**: Crow (FR) |
-| 13:06 | **Mnenormalno_0**: Ride-A-Pet Potion | **killerman_xd1**: Dragonfly ×12 |
+| 13:25 | **UMIQCO**: Muskrat (M), Little Lamb (N), Mr. Whiskerpips, Royal Egg ×3 | **dnei30fast**: Ride-A-Pet Potion |
+| 13:25 | **ubnnyz**: Corn Doggo (M), Snow Owl (NFR), Bunny (MR) | **NoobToNorthernLands**: Velocirooster ×7 |
+| 13:25 | **SIMPita_DeJona**: Ride-A-Pet Potion ×4, Caramelgeist (N), Snow Cat (N), Penguin | **KAKAE_BMECTE36**: Jester Dragon |
+| 13:25 | **soIar_eclipze**: Kiwi Kiwi (M) | **udyxhcjvoh**: Ride-A-Pet Potion ×12 |
+| 13:25 | **annoying9310**: Fly-A-Pet Potion ×2 | **K1ss_lena**: Alley Cat |
+| 13:25 | **aestumi**: Strawberry Shortcake Bat Dragon (FR) ×6, Chocolate Chip Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon, Dalmatian, Dalmatian (FR), Arctic Reindeer (FR) | **Jadewins22**: Bat Dragon (FR) |
+| 13:25 | **codasty15**: Munchkin Cat, Arctic Fox (FR), Arctic Fox (R), Lion Cub, Fly-A-Pet Potion | **lkmsdfw**: Goose (FR) |
+| 13:25 | **qwertyy_xx01**: Fly-A-Pet Potion | **vvvvvveli**: Cockroach (M) |
+| 13:25 | **Seancarlosd**: Alpaca, Pancake Stack | **XxllBurg4liNLx**: Munchkin Cat (NR) |
+| 13:25 | **clalouetciedh**: Pain au Chat ×16 | **Iwish_440**: Ride-A-Pet Potion ×4 |
+| 13:25 | **igor_YTPL**: Phantom Dragon (M), Moose Calf, Count Slothula ×2, Apple Owl, Lamb | **ExpertChipmunkPro**: Dalmatian |
+| 13:25 | **xilawn2023**: Fly-A-Pet Potion ×7 | **growkittycat325**: Ride-A-Pet Potion ×13 |
+| 13:25 | **Darling_P416**: Horse (F), Flower Power Duckling (R) | **Janewillnever**: Fly-A-Pet Potion |
+| 13:25 | **aliir1875**: Ride-A-Pet Potion | **Kira_90067**: Red Squirrel (FR) |
+| 13:25 | **Kvammletitraketa**: Tortoiseshell Guinea Pig, Dragonfruit Fox (NFR), Flower Power Duckling (M), Arctic Fox (R), Cow Calf (MR), Fire Mare (MR), Grave Owl (MR), Pterodactyl (MF), Pancake Stack ×2, Cradle Stroller, Unicorn Stroller, Aestus (R), Solaris (R), Elf Hat, Fly-A-Pet Potion, Black Scooter, Dragon Breath Animated Sticker | **louisalovesspurs**: Dalmatian (FR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
