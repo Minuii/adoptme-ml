@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 06:11 UTC by the scrape workflow._
+_Updated 2026-11-29 06:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 06:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 32,449 | 2026-11-29T06:00 |
-| elve | 19 | 7,870 | 2026-11-29T06:01 |
+| amvgg | 19 | 32,722 | 2026-11-29T06:15 |
+| elve | 19 | 7,895 | 2026-11-29T06:15 |
 
-## AMVGG completed trades: 82,433 total
+## AMVGG completed trades: 82,437 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 1,307 |
+| 2026-11-29 | 1,311 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,6 +39,10 @@ _Updated 2026-11-29 06:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:15 | **TMDung20**: Wyvern (MR) | **the3reveng**: Ride-A-Pet Potion ×5 |
+| 06:15 | **BlitzbdDarkw102478**: Frost Dragon (FR), Giraffe (FR), Dalmatian (R), Rainbow Maker, Unicorn Horn, Santa Hat | **powerlee01**: Bat Dragon (FR) |
+| 06:15 | **ttttfrrf530**: Werewolf (FR) | **meowmerre09**: Kangaroo (FR) |
+| 06:15 | **KimikoYuka**: Frost Dragon (FR) ×2, Fairy Bat Dragon (FR), Christmas Pudding Pup (FR) | **bermido80**: Shadow Dragon (FR) |
 | 06:11 | **Vitek_228666**: Cabbit (R) | **kI_Iaxx**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×10 |
 | 06:11 | **txella_tzuyu**: Arctic Reindeer (FR), 2022 Birthday Confetti Cannon, Chick Backpack | **heavymetalangels**: Nessie (MFR) |
 | 06:11 | **puchainela77**: Pudding Cat (N) | **dahoody2k3**: Ride-A-Pet Potion |
@@ -50,10 +54,6 @@ _Updated 2026-11-29 06:11 UTC by the scrape workflow._
 | 06:11 | **Leo_xx345**: Count Slothula (NFR) | **Ychii24**: Boohoo (MFR) |
 | 06:11 | **MushroomChloe0723**: Giraffe (NFR), Cryptid (FR) | **yygethhhhukkj**: Parrot (MFR) |
 | 06:11 | **Katya_fruis**: Frostbite Bear (FR) | **Strawluvs_alt2**: Candicorn (R) |
-| 06:11 | **moral608**: Pet Handler Pro Certificate ×3 | **4stample**: Frost Fury (R) |
-| 06:11 | **Orchid62311**: Unicorn Horn, Pupcicle ×6 | **swa66ed**: Puffin (N) |
-| 06:11 | **kulithecat**: Gemstone Egg ×2 | **meowcat5667**: Candyfloss Mega Neon Paint |
-| 06:11 | **Youdi_off**: Fly-A-Pet Potion ×7 | **Artem_milkSG**: Crocodile (FR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
