@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 18:01 UTC by the scrape workflow._
+_Updated 2026-11-29 18:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 18:01 UTC by the scrape workflow._
 | amvgg | 19 | 45,881 | 2026-11-29T18:00 |
 | elve | 19 | 11,292 | 2026-11-29T18:01 |
 
-## AMVGG completed trades: 85,995 total
+## AMVGG completed trades: 86,057 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 4,869 |
+| 2026-11-29 | 4,931 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 18:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:55 | **GalaxyCat_X5**: Meerkat, Brown Bear (R), Alley Cat (R) | **rosekitten321**: Tiny Wings |
-| 17:55 | **DavlatkisK**: Elephant (MFR), Cupid Dragon (FR), Brown Bear (FR), Dango Penguins (R), Ice Cream Cone Hat | **Cinzsins**: Balloon Unicorn (FR) |
-| 17:55 | **featherlyrin**: Giraffe (FR), Mini Pig (R), Cabbit, Cattuccino (M) | **looperhole2**: Chocolate Chip Bat Dragon (MFR) |
-| 17:55 | **pinkytedslovie**: Unicorn (NFR), Unicorn (N) ×2, Blossom Snake (MFR), Sunflower Friend (MR), Violet Friend (M) | **NAT4L1Ex**: White Sand Dollar (MFR) |
-| 17:55 | **ViscaBarca_44**: Hot Doggo (FR), Cow (FR) ×3 | **trialbunny**: Owlbear (MFR), Siamese Cat (NFR), Ride-A-Pet Potion ×5 |
-| 17:55 | **Realemmarbx83**: Arctic Dusk Dragon (FR), Ride-A-Pet Potion | **ZockerCelina_20**: Owlbear (FR) |
-| 17:55 | **heavilydream**: Crystal Egg ×10 | **themaddieplayz14**: Gemstone Egg |
-| 17:55 | **Mrslimpbackop4**: Pet Handler Pro Certificate | **slaught3rxz**: Ride-A-Pet Potion ×2 |
-| 17:55 | **YANA_568646**: Snowball Pet, Electric Hornet, Thunderfisher | **Obvst4r12**: Peach Owl |
-| 17:55 | **serafima271120**: Candicorn (R), Flower Power Duckling (MFR), Sweetheart Rat (MFR), S'mores Raccoon | **Paipapaprapaa**: Goose (R) |
-| 17:55 | **carlovalencia08**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×2, Albino Gorilla (FR) | **altego002**: Flamingo (FR) |
-| 17:55 | **Katarinamartino**: Ride-A-Pet Potion | **usernameNahIAmGood**: Gemstone Egg ×2 |
-| 17:55 | **SadiSadie3**: Fly-A-Pet Potion ×7 | **LunaLuve_Good**: Border Collie (R) |
-| 17:55 | **vgssXoxo3**: Ice Wolf (NFR), Cryptid (R), Cherry-On-Top | **0Rxven_Dexd0**: Jellyfish (MFR) |
-| 17:55 | **hugsformy_sisfinjaa**: Cabbit (R) | **mario1209z1**: 2022 Birthday Party Hat, Fly-A-Pet Potion |
+| 18:11 | **Twitterbadaf**: Chocolate Chip Bat Dragon (NFR), Peppermint Penguin (NFR), Evil Unicorn (FR), Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR) ×2, Halo, 2022 Birthday Cake | **sweetn6thing**: African Wild Dog (NFR) |
+| 18:11 | **ayeeeAva**: Red Squirrel (MFR) | **pinkytedslovie**: Count Slothula (MFR) |
+| 18:11 | **obvmelwi**: Hot Doggo (MFR), Mini Pig (MFR), Candyfloss Chick (NFR), Cow (FR), Hot Doggo (FR), Tarsier (M) | **ADMTRADING72**: Crow (NFR), Parrot (FR), Crow (FR), Balloon Unicorn (FR), Evil Unicorn (FR) |
+| 18:11 | **adoptmefan9928**: Cocoadile ×9, Crab, Poodle ×4, Royal Egg | **toybeau772**: Chihuahua |
+| 18:11 | **XxwizzizxX**: Goose, Propeller Hat | **zoommbbeee**: Siamese Cat (R), Tiny Wings, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 18:06 | **tttttttttpo328**: Chihuahua | **kica55**: Candy Cane Wings, Gingerbread Wings |
+| 18:06 | **Alycialolpop1**: Alicorn ×11 | **ilonka_128**: Ride-A-Pet Potion |
+| 18:06 | **Imogen1loves**: Snow Monkey (MFR), Siamese Cat (R) | **K1MM007**: Chocolate Chip Bat Dragon (R), Spring Bunny Hood, Bready Necklace |
+| 18:06 | **shenshenzzz14**: Daisymobile, Imagination Box | **Mizumi_yiku**: Ride-A-Pet Potion |
+| 18:06 | **Smookgans**: Fly-A-Pet Potion | **Qu33nDQCrimsonO19932**: Hooray ×2 |
+| 18:06 | **zmija13**: Arctic Dusk Dragon (FR) | **Senny151**: Unicorn (NFR) |
+| 18:06 | **Msmsmsmsjmsmsm8**: Shark Puppy (MFR) | **Allvooddo**: Siamese Cat (MFR) |
+| 18:06 | **Manggo_Pie40**: Elephant (R) | **Cutie_wolfie20**: Ride-A-Pet Potion ×15 |
+| 18:06 | **Gabriele143love**: Aussie Egg | **Manggo_Pie40**: Ride-A-Pet Potion ×5 |
+| 18:06 | **amykitten7**: Kiwi Kiwi, Pupcicle | **Imdont_love**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
