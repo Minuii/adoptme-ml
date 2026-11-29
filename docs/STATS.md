@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 17:01 UTC by the scrape workflow._
+_Updated 2026-11-29 17:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 17:01 UTC by the scrape workflow._
 | amvgg | 19 | 44,746 | 2026-11-29T17:00 |
 | elve | 19 | 10,964 | 2026-11-29T17:01 |
 
-## AMVGG completed trades: 85,640 total
+## AMVGG completed trades: 85,673 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 4,514 |
+| 2026-11-29 | 4,547 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 17:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:00 | **gyrutw**: Dragonfruit Fox (R), Latte Kitsune (R), Chihuahua (N), Unicorn, Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Pet Handler Pro Certificate, Kitty Biscuit, Cuddly Candle (FR) | **N0vaC0r3cPV0rt3xu126**: Elephant (FR) |
-| 17:00 | **Bika_1234886**: Ride-A-Pet Potion ×16, Fly-A-Pet Potion | **Vitek_228666**: Kangaroo (FR) |
-| 17:00 | **qwelxzz**: Purrowl (N), Gummy Guana, Thunderfisher ×2 | **ymniy_natasha**: Sea Turtle (N) |
-| 17:00 | **Ohhyuk_0**: Ostrich, Golden Unicorn, Electric Hornet, Thunderfisher ×8, Waffle Wyrm, Glyptodon Ducky, Pandaguin Glooptodog ×2 | **qwelxzz**: Gingerbread Mansion |
-| 17:00 | **heavilydream**: Crystal Egg ×10 | **tinormal**: Gemstone Egg |
-| 17:00 | **Vitek_228666**: Cow (FR) | **ins1der672**: Fly-A-Pet Potion ×18 |
-| 17:00 | **strqwb3rriies**: Hot Doggo (MFR) | **BhaabieeRaaii**: Mini Pig (MFR) |
-| 17:00 | **jfiur84**: Pineapple Owl (R), Axolotl (R), Sabertooth (FR), Tan Chow-Chow (FR) | **mali1ies**: Arctic Dusk Dragon (R) |
-| 17:00 | **MRBUST_MR**: Unicorn, Prism Snake (N) | **hellin_flames**: Unicorn |
-| 17:00 | **ALTAMERANO10**: Cake Friend (M) | **catoqd**: Fly-A-Pet Potion ×5 |
-| 17:00 | **simkax999**: Admin Abuse Egg ×4, 2D Box, Admin Abuse Box ×2 | **reigninharmonyy**: Llamalush Purse Pet |
-| 17:00 | **kouxhiii**: Hare (R), Pain au Chat ×3 | **cutie_patootiekai**: Jousting Horse (FR) |
-| 17:00 | **karagolgeTR10**: Parrot (NFR), Mini Pig, Siamese Cat (FR), Ride-A-Pet Potion | **honeymesspin**: Giraffe (FR) |
-| 17:00 | **Lqvari**: Hare (MFR), Red Squirrel (MFR), Castle Hermit Crab (M), Siamese Cat (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **madislimeg**: Christmas Pudding Pup (MFR) |
-| 17:00 | **909cat090**: Elephant (R), Albino Monkey (R), Crocodile (R), Kangaroo (NFR), Frost Fury (FR) | **gofqv1**: Dalmatian (FR) |
+| 17:06 | **CloudAMs**: Crystal Egg ×18 | **hellin_flames**: Ride-A-Pet Potion |
+| 17:06 | **Martinotschka**: Bubblegeist, Dracula Parrot, Quetzalcoatl, Skelicorn ×2, Ancient Dragon | **HOCOKKU**: Ride-A-Pet Potion |
+| 17:06 | **aestumi**: Dalmatian (FR) | **FreePalestine_obvi7**: Nessie (MFR) |
+| 17:06 | **Itzz_Leonie453**: Arctic Reindeer (FR), Turtle (FR) | **simplyy_z4y**: Cryptid (FR) |
+| 17:06 | **Alexa627a72HUHG**: Sushi Penguin | **top4ik32362**: Ride-A-Pet Potion |
+| 17:06 | **robloxnaomi3**: Cryptid (R), Mermicorn (NFR) | **TheKindAndOnly**: Balloon Unicorn (FR) |
+| 17:06 | **lunaacuna60**: Strawberry Tortle ×4, Ride-A-Pet Potion ×2 | **Rtifjgkdclka**: Hedgehog (FR) |
+| 17:06 | **AdamBawaaneh6**: Harp Seal ×4, Love Letter | **bestiedreampet**: Harp Seal (N) |
+| 17:06 | **darina_2011m**: Mini Pig (FR) | **Kety222222222**: Turtle (FR), Pet Handler Pro Certificate ×5, Nessie (R), Ermine (R) |
+| 17:06 | **JeongwooOnlyMine**: Dragonfruit Fox | **villatoro_17**: Ride-A-Pet Potion ×2 |
+| 17:06 | **ninja847310**: Ride-A-Pet Potion | **hoyuwy21**: Crystal Egg ×18 |
+| 17:06 | **b4tdc**: Cabbit (FR), Sugar Glider, 2022 Birthday Cake, Unicorn Horn | **XiuLi1234**: Cryptid (FR) |
+| 17:06 | **IDFeelAnything**: Starhopper ×4 | **Pawvsjazx**: Fly-A-Pet Potion |
+| 17:06 | **zephyrgoatt**: Lunar Moon Bear (NFR), Pink Heart Glasses | **duckz4life2011**: Fly-A-Pet Potion ×2 |
+| 17:06 | **xx_xxbummrr**: Rain Boots | **Elmasinsano_392**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
