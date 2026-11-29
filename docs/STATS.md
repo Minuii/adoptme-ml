@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 14:01 UTC by the scrape workflow._
+_Updated 2026-11-29 14:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 14:01 UTC by the scrape workflow._
 | amvgg | 19 | 41,306 | 2026-11-29T14:00 |
 | elve | 19 | 10,076 | 2026-11-29T14:01 |
 
-## AMVGG completed trades: 84,517 total
+## AMVGG completed trades: 84,565 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 3,391 |
+| 2026-11-29 | 3,439 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 14:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:00 | **kwerixe50**: Fly-A-Pet Potion | **yeyey66hevj**: Spring Bunny Feet |
-| 14:00 | **lkmsdfw**: Hedgehog (FR) | **Dinkarrt**: Cabbit (FR), Cabbit (R), Pig (R), Yule Log Dog (NR), Pet Handler Pro Certificate, Fly-A-Pet Potion ×2, Ketchup and Mustard Jetpack, French Bulldog, Ride-A-Pet Potion ×5 |
-| 14:00 | **millesww777**: French Bulldog (R), White Sand Dollar (R), Pain au Chat, Snowball Pug, Ice Cube | **afissamuzfirah**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 14:00 | **megasupper_profi**: Hedgehog (FR), Dalmatian (FR) ×2, Arctic Reindeer (FR) ×2 | **rlysaturn**: Giraffe (FR) |
-| 14:00 | **lkmsdfw**: Hedgehog (FR) | **zykgjmnzdhDgjzrky**: Cow (FR), Turtle (FR), Arctic Fox (NFR), Elephant (FR) |
-| 14:00 | **lkmsdfw**: Hedgehog (FR) | **Lizzi_25252**: Goose (FR), Cow (FR), Pig (FR), Munchkin Cat (R) |
-| 14:00 | **elproXD_7v7**: Chihuahua ×3 | **sonhitosikx**: Ride-A-Pet Potion |
-| 14:00 | **Layla999_gamer**: Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR) | **tonyyy133378**: Haetae (FR) |
-| 14:00 | **johnpatricktasunci16**: Owl (FR) | **iaMatthieu1**: Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR) ×2 |
-| 14:00 | **12M060**: Koala | **Jenniea264**: Retired Egg ×10 |
-| 14:00 | **rixen5353**: Spring Bunny Nose | **Tusk_xxd**: Ride-A-Pet Potion ×2 |
-| 14:00 | **a_ac3yy**: Retired Egg ×9 | **12M060**: Leopard Cat |
-| 14:00 | **angebrochen**: Matcha Cat, Zombie Wolf (N) | **Mary_Andrev1213**: Chihuahua (MFR) |
-| 14:00 | **ItzSlima**: Caramelgeist (M), Crystal Egg ×7, Retired Egg ×4, Cherry Blossom Flower Sticker ×3 | **Martinotschka**: Ride-A-Pet Potion |
-| 14:00 | **IzRaiaUwUZaia**: Chocolate Chip Bat Dragon (FR) ×3 | **Lerunhi**: Balloon Unicorn (FR) |
+| 14:11 | **hbjkjkb**: Goat (MFR), Arctic Dusk Dragon (MFR), Diamond Ladybug (MFR), Cherry-On-Top | **Ryukyu7336**: Cow (MFR) |
+| 14:11 | **sweetlilk64**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion ×7 | **0tohero_rahul**: Fairy Bat Dragon (FR) |
+| 14:11 | **GrindAccount_N1**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR), Happy Clam | **3htrio**: Caterpillar (MFR) |
+| 14:11 | **YerlyDiSar45**: Firefly (N), Christmas Pudding Pup, Pain au Chat | **AsherUwUCloe**: Happy Duckling (MFR) |
+| 14:11 | **coolpower335**: Peppermint Penguin (FR), Strawberry Shortcake Bat Dragon (FR) | **3lla_ch3rryii**: Cryptid (FR) |
+| 14:11 | **ProPro2021**: Indian Flying Fox, Dimension Drifter, Golden Griffin, Japan Egg, Gold Mahi Mahi, Grave Owl, Toucan, Jumpscare, Chocolate Labrador (N), Tegu, Basic Egg ×6 | **laur3star**: Winged Horse (FR) |
+| 14:11 | **sufferingtogether**: Candicorn ×2, Chocolate Dutch Guinea Pig ×2, Ghost Dog, Puppeteer Hand, Love Letter ×4, Soulfire Animated Sticker ×2, Ghost Kitty Backpack, Flying Fairy ×2, Purple Heart Glasses, Rain Hat, Orca | **eyebagsq**: Candicorn (N) |
+| 14:11 | **sufferingtogether**: Chocolate Dutch Guinea Pig ×2, Ghost Dog | **eyebagsq**: Owlbear |
+| 14:11 | **HOCOKKU**: Crow (FR), Rain Cloud Hat | **ross98715**: Parrot (FR) |
+| 14:11 | **AdiPati97**: Mummy Spider (M), Jacobin Pigeon (M) | **ssbananarank**: Ride-A-Pet Potion |
+| 14:11 | **sufferingtogether**: Chihuahua, Pomeranian, Gold Mahi Mahi, Granny Wolf, Orangutan | **eyebagsq**: Pupcicle |
+| 14:11 | **12M060**: Pain au Chat | **jouro_chan**: Retired Egg ×10 |
+| 14:11 | **tnnniio**: Chocolate Dutch Guinea Pig (R) | **kagurasgl0w**: Gingerbread Mansion, Mighty Haetyphoon Animated Sticker |
+| 14:11 | **ki_ra201345**: Velocirooster (N), Ride-A-Pet Potion ×3 | **aryyqv**: Turtle (FR) |
+| 14:11 | **DIOO_839**: Kangaroo (NFR) | **maxwertaq**: Goose (FR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
