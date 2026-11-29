@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-28 23:55 UTC by the scrape workflow._
+_Updated 2026-11-29 00:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,13 +13,14 @@ _Updated 2026-11-28 23:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 18 | 49,274 | 2026-11-28T23:45 |
-| elve | 18 | 11,519 | 2026-11-28T23:46 |
+| amvgg | 19 | 25,829 | 2026-11-29T00:00 |
+| elve | 19 | 6,371 | 2026-11-29T00:01 |
 
-## AMVGG completed trades: 81,126 total
+## AMVGG completed trades: 81,156 total
 
 | Day (UTC) | Trades |
 |---|---|
+| 2026-11-29 | 30 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -33,27 +34,26 @@ _Updated 2026-11-28 23:55 UTC by the scrape workflow._
 | 2026-11-18 | 3,923 |
 | 2026-11-17 | 4,004 |
 | 2026-11-16 | 3,994 |
-| 2026-11-15 | 5,931 |
 
 ### Latest 15
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:55 | **cesarx_o**: Dalmatian (FR), Spring Bunny Hood | **the1nonlyst4rz**: Cryptid (FR) |
-| 23:55 | **Daniel_to11**: Kangaroo (R) | **Icedcoffem**: Kangaroo |
-| 23:55 | **Daniel_to11**: Frost Fury (FR) | **TheRealAivlis**: Frost Fury |
-| 23:55 | **itsvaleriaotz**: Ride-A-Pet Potion, Merhorse (R) | **ingravved**: Bauble Buddies (N) |
-| 23:55 | **L0L01448**: Skelicorn | **hugsformy_sisfinjaa**: Stray Cat Dragon |
-| 23:55 | **Iamabaconboilol**: Crystal Egg ×15 | **mlskogen**: Ride-A-Pet Potion |
-| 23:55 | **milanessaa_conpure**: Scarebear (R) | **C1gv3rr**: Fly-A-Pet Potion |
-| 23:55 | **FAIRY_264**: Crystal Egg ×16, Cracked Egg | **viralmason6767**: Ride-A-Pet Potion |
-| 23:55 | **lavamanos88**: Hot Doggo (FR) ×2 | **amvggtradingalt9**: Cow (NFR) |
-| 23:55 | **Daniel_to11**: Frost Fury (FR) ×3 | **amogus_sss**: Frost Fury ×3 |
-| 23:55 | **violencesoul**: Hot Doggo (MFR), Rain Cloud Hat, Rainbow Maker, Cake Friend (MFR) | **Hikonik**: Haetae (FR), Goose (NFR), Frost Dragon (FR), Fly-A-Pet Potion |
-| 23:55 | **Mana_kotika08**: Kangaroo (R) | **Furry_lechuga**: Fly-A-Pet Potion ×9 |
-| 23:55 | **Frolowk**: Hooray (MFR), Boohoo (M), Pet Handler Pro Certificate ×2 | **the1nonlyst4rz**: 2022 Birthday Party Hat, 2022 Birthday Party Horn |
-| 23:55 | **amshakinss**: Fairy Bat Dragon (R), Ride-A-Pet Potion | **M1n3_4everrrr**: Fairy Bat Dragon (FR) |
-| 23:55 | **XxelinaXx_gamer**: Chimera (MFR) | **XxLowkey_KenixX**: Fly-A-Pet Potion ×6 |
+| 00:00 | **ContentOtter9075**: Cupid Dragon (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **fayesweet13**: Toaster Hat |
+| 00:00 | **K3yDisire**: Unicorn Horn ×2, 2022 Birthday Party Hat, 2022 Birthday Cake ×2, Chocolate Dutch Guinea Pig (MFR), Cryptid (NFR), Cabbit (R) | **Tusk_xxd**: Chocolate Chip Bat Dragon (MFR) |
+| 00:00 | **LotusEr11**: Pupcake (MFR) | **fashiongirl_2013**: Squid (M) |
+| 00:00 | **rasyanoobbacon**: Tortuga de la Isla (R) | **reixylz_8**: Ride-A-Pet Potion ×6 |
+| 00:00 | **NotSweatyOnion**: Hooray ×5 | **Carmelia7800**: Fly-A-Pet Potion ×3 |
+| 00:00 | **UprisingSkills**: Hedgehog (FR) ×2, Mini Pig (R), Turtle (FR) | **AL1C3W0RLDD**: Frost Dragon (FR) |
+| 00:00 | **memorialbells**: Strawberry Shortcake Bat Dragon (R), Ride-A-Pet Potion | **Quean_33**: Chocolate Chip Bat Dragon (FR) |
+| 00:00 | **Tuvapowerstar**: Ancient Dragon ×2, Diamond Mahi Mahi, Alicorn, Purrowl (N), Diamond Griffin, Purrowl, Mochi Meow | **Dan9732224**: Ride-A-Pet Potion |
+| 00:00 | **mm2profi417**: Ride-A-Pet Potion | **hs3231**: Crystal Egg ×18 |
+| 00:00 | **ContentOtter9075**: Gummy Guana (N) ×4, Gummy Guana, Musk Ox | **25k_Robloxgamer**: Ride-A-Pet Potion |
+| 00:00 | **disparadact**: Owl (FR) | **Bibble3126**: Ring-Tailed Lemur (MFR) ×2, Candicorn (NFR) |
+| 00:00 | **Marilynbrandt662**: Hedgehog (MFR), Dalmatian (MFR), Arctic Reindeer (FR) ×3, Chocolate Chip Bat Dragon (FR), Diamond Butterfly (FR) | **Str_ge46**: Bat Dragon (NFR) |
+| 00:00 | **Jvlausy**: Ride-A-Pet Potion ×4 | **oxoglockz**: Owlbear (R) |
+| 00:00 | **the1nonlyst4rz**: Spring Bunny Hood | **littlefelonies**: Fly-A-Pet Potion, Hooray Pink Mega Neon Paint, Blue Boohoo Mega Neon Paint |
+| 00:00 | **littlefelonies**: Patchy Bear | **thunderrrxzc**: Purrowl |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
