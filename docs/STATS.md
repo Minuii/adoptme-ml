@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 04:16 UTC by the scrape workflow._
+_Updated 2026-11-29 04:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 04:16 UTC by the scrape workflow._
 | amvgg | 19 | 30,565 | 2026-11-29T04:15 |
 | elve | 19 | 7,378 | 2026-11-29T04:15 |
 
-## AMVGG completed trades: 82,082 total
+## AMVGG completed trades: 82,110 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 956 |
+| 2026-11-29 | 984 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 04:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:11 | **TadeoOblox123**: Happy Duckling | **qwelxzz**: Gingerbread Mansion |
-| 04:11 | **Princess_AllisonJ**: Shark Puppy (R), Butter Knife | **euprism**: Sheeeeep, Strawberry Penguin |
-| 04:11 | **Jillian_Clarice**: Fairy Bat Dragon (NFR) ×2, Spring Bunny Hood, Ride-A-Pet Potion | **che12young**: Parrot (FR) |
-| 04:11 | **Arcyyicyy**: Dragonfruit Fox (MFR), Propeller Hat, Ride-A-Pet Potion, Hooray Pink Mega Neon Paint | **Thecupofkindness**: Unicorn Horn, Cherry-On-Top |
-| 04:11 | **mymylamoo1**: Space Fleet House | **Homey_milk1**: Fly-A-Pet Potion |
-| 04:11 | **Ryukyu7336**: Fly-A-Pet Potion, Chihuahua | **Homey_milk1**: Dango Penguins |
-| 04:11 | **Kcx_jcx123**: Rain Cloud Hat, Santa Hat, Popsicle Stroller, Halloween Slime Mega Neon Paint, Strawberry Shortcake Ducky (MFR) | **vfiffj574**: Owlbear (NFR) |
-| 04:11 | **Terranese**: Hooray | **yourmyrara**: Ride-A-Pet Potion |
-| 04:11 | **Daniel_to11**: Frost Fury (FR) | **faikubjotch**: Frost Fury |
-| 04:11 | **mymylamoo1**: Hedgehog, Ride-A-Pet Potion ×2 | **ejayellama**: Hedgehog (FR) |
-| 04:11 | **Cahxorok**: Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR), Ride-A-Pet Potion | **Kobe242136**: Kangaroo (NFR), Kangaroo (FR) ×2, Kangaroo (R) |
-| 04:11 | **codasty15**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×12 | **Idkk_0426**: Kangaroo (FR) |
-| 04:11 | **Yuumiborgoor**: Pupcicle, Gemstone Egg | **mymylamoo1**: Ride-A-Pet Potion |
-| 04:11 | **lovenewjeans98**: Ride-A-Pet Potion ×6 | **Villeda_Z**: Ice Cream Cone Hat |
-| 04:11 | **Bunniixkayy**: Balloon Unicorn (MFR), Bush Elephant (MFR), Unicorn Horn ×3, Munchkin Cat (MFR), 2022 Birthday Cake, Rain Cloud Hat ×2, Toaster Hat, Tiny Wings, Ice Cream Cone Hat | **zensyah**: Giant Panda (MFR) |
+| 04:25 | **mariarita2000**: Leopard Shark | **litty759**: Lava Wolf |
+| 04:25 | **Skz_bts176**: Angel Wings | **lolayummy444**: Unicorn Horn, Tiny Wings |
+| 04:25 | **lolayummy444**: African Wild Dog (N) | **hipiggyya**: African Wild Dog (NFR) |
+| 04:25 | **Ohmylimbs**: Unicorn (NFR), Dragonfruit Fox (NFR), Polar Bear (R), Candicorn, Blue Dog | **wx8zqxx**: Turtle (NFR) |
+| 04:25 | **Astro_Queen2749**: Unicorn (MFR) | **mawifa123**: Copycat, Arctic Fox (R), Fly-A-Pet Potion |
+| 04:25 | **NaomiMikael1**: Rubber Ducky ×18 | **patatjeoorlog_pro**:  |
+| 04:25 | **kebab_mzlff13**: Strawberry Shortcake Bat Dragon (FR), Cow (FR), Ride-A-Pet Potion ×3 | **kiki_chen321**: Cryptid (FR) |
+| 04:25 | **22_jaydenx**: Unicorn, Throwback Egg | **Kir4kaaa**: Ride-A-Pet Potion |
+| 04:20 | **clalouetciedh**: Ancient Dragon ×18 | **Villeda_Z**: Chocolate Dutch Guinea Pig |
+| 04:20 | **merryChristmas16461**: Kangaroo (FR), Great Pyrenees (MFR), Hamster (MFR), French Bulldog (NR), Toucan (MFR), Dragonfruit Fox (FR), Snowman (NFR), Puffer Fish, Ghost Dog, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2, Pink Cat Ear Headphones | **RainBOW_Vam47**: Chocolate Chip Bat Dragon (FR) |
+| 04:20 | **slushyseis**: Ghost Dog (MFR), Orange Butterfly (MFR), Cuddly Candle (MFR) | **Err0r_Zer0**: Dango Penguins (MFR) |
+| 04:20 | **Dolh599**: Unicorn (MR) | **TMDung20**: Spring Bunny Hood ×2, Spring Bunny Nose |
+| 04:20 | **Allieiiiwiw**: Apple Owl, Chocolate Chow-Chow | **b_cky992011**: Fly-A-Pet Potion |
+| 04:20 | **TRH_JIAN**: Brown Bear (NFR), Ride-A-Pet Potion ×2 | **Laddy_cream**: Candicorn (R) |
+| 04:20 | **nvissac**: Zombie Wolf (MFR), Tasmanian Devil (MFR), Vanilla Penguin (NFR), Quokka (MFR), Canadian Goose (M), Giant Anteater, Ghostly Cat (M), Panda (NFR) | **xXNarynaryXx**: Arctic Reindeer (FR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
