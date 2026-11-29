@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 05:01 UTC by the scrape workflow._
+_Updated 2026-11-29 05:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-29 05:01 UTC by the scrape workflow._
 | amvgg | 19 | 31,405 | 2026-11-29T05:00 |
 | elve | 19 | 7,603 | 2026-11-29T05:01 |
 
-## AMVGG completed trades: 82,200 total
+## AMVGG completed trades: 82,217 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 1,074 |
+| 2026-11-29 | 1,091 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 05:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:00 | **puchainela77**: Yellow Butterfly (MFR) | **sjkshwiei**: Fly-A-Pet Potion ×2 |
-| 05:00 | **puchainela77**: Red Sand Dollar | **herfaklo**: Ride-A-Pet Potion |
-| 05:00 | **Panci_Terbang33**: Pomeranian ×18 | **the3reveng**: Ride-A-Pet Potion |
-| 05:00 | **Rosalita4850**: Cocoadile (M), Galapagos Sea Lion (M), Shiba Inu, Fire Foal ×3, Mexican Wolf ×2, Monkey | **Caveenx**: Ride-A-Pet Potion |
-| 05:00 | **CUDDLEZD**: Ballet Swan, Haetyphoon | **XKR1ST1NAxxx**: Frost Fury (FR) |
-| 05:00 | **italia123mexico**: Strawberry Shortcake Bat Dragon | **lockefoo**: Cow (FR), Fly-A-Pet Potion ×11 |
-| 05:00 | **N0ugatt**: Arctic Fox | **papavhylohkax**: Christmas Pudding Pup (R) |
-| 05:00 | **hashyontoast**: Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR) | **EdiotBake**: Crow (FR) |
-| 05:00 | **Nazwaalisha**: Peppermint Penguin (NFR), Mule (MR), Candicorn (R), Caterpillar (R), Munchkin Cat, Lion Cub, Fly-A-Pet Potion | **kagurasgl0w**: Dalmatian (NFR) |
-| 05:00 | **macystropics**: Cabbit (MFR), 2022 Birthday Cake, Unicorn Horn, 2022 Birthday Cupcake Shoes, Toaster Hat, Spring Bunny Hood | **shymochabunny**: Alpaca (MFR) |
-| 05:00 | **EcommonSense**: Christmas Spirit (N) | **Dinkarrt**: Ride-A-Pet Potion |
-| 05:00 | **LightningCheetah2451**: Golden Chow-Chow | **RainiexR10**: Stray Cat Dragon ×6, Skelicorn ×6 |
-| 05:00 | **LightningCheetah2451**: Thinking Hat | **XYOBEI1**: Stray Cat Dragon ×5 |
-| 05:00 | **LightningCheetah2451**: Panda, Water Moon Bear | **T0LMU**: Ride-A-Pet Potion |
-| 05:00 | **MorpekoMuncher**: Strawberry Shortcake Bat Dragon (FR), Cow (FR) ×2, Cow (R) | **LvxlyCloudz**: Parrot (FR) |
+| 05:11 | **CEMEH_HOCKOB**: Fly-A-Pet Potion, Ride-A-Pet Potion, Pain au Chat ×16 | **milkanaru2_13**: Toaster Hat |
+| 05:11 | **Emanuel_funao**: Siamese Cat (NR), Halloween White Ghost Dragon (R) | **bolzani001111**: Haetyphoon ×9 |
+| 05:11 | **ceyikaro**: Brown Springer Spaniel (MFR) | **ghoststealsouls**: Jester Dragon (NFR) |
+| 05:11 | **HappinessXVII**: Frost Phoenix (NFR) | **PhoenixEpic85**: Hooray ×8 |
+| 05:11 | **E_mmaCrystal3004**: Hooray (N) | **MHE_HUEVO1**: Ride-A-Pet Potion ×5 |
+| 05:11 | **Officalyuichi**: Field Mouse | **Xxxxashhhh**: Ride-A-Pet Potion ×4 |
+| 05:11 | **loveminari_6**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
+| 05:11 | **tayspups**: Bush Elephant (MFR), Christmas Pudding Pup (MFR), Shrew (MFR), Mr. Whiskerpips (MFR), Mrs. Whiskerpips (MFR), Ghostly Cat (MFR), Elf Hat, Pink Cat Ear Headphones, Pink Heart Glasses | **ValentinoHilld**: Strawberry Shortcake Bat Dragon (MFR) |
+| 05:11 | **gaelapon2**: Diamond Mahi Mahi, Hydra ×2 | **halovipe**: Retired Egg ×14 |
+| 05:11 | **fox_100l**: Turtle (FR), Munchkin Cat | **meowieboogie**: Peppermint Penguin (FR) |
+| 05:11 | **PixiePawsTrade**: Hooray | **XianYunLove**: Ride-A-Pet Potion |
+| 05:11 | **xf4wnskull**: Ride-A-Pet Potion | **URSET_ROM4IK997**: Pain au Chat ×2, Chihuahua |
+| 05:11 | **tri_xx19**: Candyfloss Chick (NFR), Spring Bunny Hood | **ercapun**: Cow (NFR) |
+| 05:11 | **CEMEH_HOCKOB**: Pain au Chat, Chihuahua, Hooray | **admtradeonly**: Fly-A-Pet Potion |
+| 05:11 | **XxAshleighGamingxX**: Arctic Reindeer (FR) | **waitwhatiforgor**: Glormy Leo (MFR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
