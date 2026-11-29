@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 12:41 UTC by the scrape workflow._
+_Updated 2026-11-29 12:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 12:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 39,627 | 2026-11-29T12:30 |
-| elve | 19 | 9,542 | 2026-11-29T12:31 |
+| amvgg | 19 | 39,928 | 2026-11-29T12:45 |
+| elve | 19 | 9,664 | 2026-11-29T12:46 |
 
-## AMVGG completed trades: 84,077 total
+## AMVGG completed trades: 84,108 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 2,951 |
+| 2026-11-29 | 2,982 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 12:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:41 | **DefinitelyNotCha6**: Sock Chew Toy, Snowball Launcher, Horse Plush, Gift Throw Toy, Marsh Plush, Elf Plush, Candle ×2, Cookie Dough Plush ×3, Banana Plush, Turkey Plush, Ornament Throw Toy, Dragon Balloon | **ReaperHP4X**: Fly-A-Pet Potion |
-| 12:41 | **Mmoooon_wwh1sp**: Pain au Chat ×3 | **Robert_mila**: Ride-A-Pet Potion |
-| 12:41 | **fIuorines**: Toaster Hat, Sandwich Hat, Chocolate Chip Bat Dragon Backpack | **SapphireMindK472**: Strawberry Shortcake Bat Dragon Backpack, Cherry Blossom Hang Glider |
-| 12:41 | **iccsk_y**: Strawberry Penguin (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **tokki0000**: Cow (FR) |
-| 12:41 | **galaxy_moonster**: Shadow Dragon (FR), Dalmatian (R), Chocolate Chip Bat Dragon (FR), Arctic Reindeer (FR) ×2 | **Kanga_poop**: Cryptid (MFR) |
-| 12:41 | **MckDull**: Ride-A-Pet Potion, Unicorn | **Robert_mila**: Aestus |
-| 12:41 | **codasty15**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **Sarancha899**: Arctic Fox (FR) |
-| 12:41 | **lhxl1o**: Corn Doggo (R) | **picucurt123456**: Dragonfruit Fox |
-| 12:36 | **phonky_phonkacc2**: Turtle (FR) | **pypsikpro_9**: Monkey King (FR) |
-| 12:36 | **foreverforethel**: Albino Monkey (FR), Lunar White Tiger (MR), Admin Vision Cap, Fly-A-Pet Potion | **kittefanfox**: Turtle (FR) |
-| 12:36 | **2013rozakate**: Shiver Wolf (MR), Pain au Chat (M), Metal Ox (NR), Halloween Evil Dachshund (NFR), Koi Carp (M), Frost Fury (FR), Mr. Whiskerpips (MR), Velocirooster, Ride-A-Pet Potion ×2 | **vynllama**: Cow (FR), Crocodile |
-| 12:36 | **LunaLuve_Good**: Pain au Chat (M), Chihuahua | **Bits_rbx**: Chihuahua (M) |
-| 12:36 | **Mmoooon_wwh1sp**: Pain au Chat ×3 | **1harining**: Ride-A-Pet Potion |
-| 12:36 | **franfrann09**: Chocolate Chip Bat Dragon (FR), River Otter (MR) | **2M1K0**: Strawberry Shortcake Bat Dragon (FR) |
-| 12:36 | **clalouetciedh**: Pain au Chat ×16 | **Iwish_440**: Ride-A-Pet Potion ×4 |
+| 12:45 | **gracecos_iscool**: Persian Cat (N) | **flamingo0lemonade**: Officer Gibbon ×2 |
+| 12:45 | **looperhole2**: African Wild Dog (NFR), Mini Pig, Werewolf (R) | **friidayfever**: Balloon Unicorn (FR), Alpaca (MFR) |
+| 12:45 | **qwertyy_xx01**: Golden Griffin | **ponocikbobra42**: Ginger Cat ×2 |
+| 12:45 | **67alena676769**: Swordfish (N), Mummy Spider (N), Clumpty (N), Orangutan (N) ×2, Diamond Griffin, Budgie Witch (N), Princess Mare (N), Poodle (N), Black Tiger (N) | **Long_Ice866265**: Ride-A-Pet Potion |
+| 12:45 | **ROBLOXBLUECUP**: Goose (FR), Albino Monkey (R), Kitty Bat (NR) | **kittefanfox**: Turtle (FR) ×2, Fly-A-Pet Potion ×2 |
+| 12:45 | **Kathlyne450000**: Hooray (M) | **valenxx_x2**: Candicorn, Alley Cat |
+| 12:45 | **dwnqy**: Cow (FR), Frost Fury (FR) | **joofinni**: Mini Pig (FR) |
+| 12:45 | **777darixx**: Puptune (MR) | **LYIZA_1976**: Harp Seal (N) |
+| 12:45 | **Vitamirka**: Chihuahua ×3 | **agro_KoT29**: Ride-A-Pet Potion |
+| 12:45 | **admtradeonly**: Fly-A-Pet Potion | **daxalikee2001**: Hooray, Happy Duckling, Pain au Chat |
+| 12:45 | **alecmyer1309**: White Amazon, Praying Mantis, Cozy Mistletroll, Golden Unicorn | **admtradeonly**: Ride-A-Pet Potion |
+| 12:45 | **nskwlp0**: Pet Handler Pro Certificate | **MOLoKO_barsik**: Ride-A-Pet Potion ×2 |
+| 12:45 | **blushiibuns**: Cabbit (NFR), Unicorn Horn, Tiny Wings | **hotta_whp**: Alpaca (NFR) |
+| 12:45 | **rimar1o1**: Retired Egg ×17, Snow Cat (N) | **myAccountKLASSHO_MHE**: Pupcicle |
+| 12:45 | **Itzz_Leonie453**: Strawberry Stroller | **Peeps_chan25**: Elephant Stroller |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
