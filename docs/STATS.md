@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 20:25 UTC by the scrape workflow._
+_Updated 2026-11-29 20:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 20:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 48,418 | 2026-11-29T20:15 |
-| elve | 19 | 11,919 | 2026-11-29T20:15 |
+| amvgg | 19 | 48,709 | 2026-11-29T20:30 |
+| elve | 19 | 12,000 | 2026-11-29T20:31 |
 
-## AMVGG completed trades: 86,809 total
+## AMVGG completed trades: 86,839 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 5,683 |
+| 2026-11-29 | 5,713 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 20:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:25 | **arturrak3**: Rainbow Maker, 2022 Birthday Cake, Unicorn Horn, Toaster Hat, Lion (FR) | **LxckeHeart**: Haetae (FR), Ride-A-Pet Potion ×2 |
-| 20:25 | **gxvupx**: Jumpscare (M) | **Mmoooon_wwh1sp**: Pain au Chat ×2 |
-| 20:25 | **MRBUST_MR**: Golden Unicorn (R), Mummy Spider (M) | **Mmoooon_wwh1sp**: Ride-A-Pet Potion |
-| 20:25 | **slaughtervitaI**: Pain au Chat ×2 | **STAZ638**: Pupcicle |
-| 20:25 | **ImInKissland**: Strawberry Shortcake Bat Dragon (FR) | **ishibana0967**: Border Collie, Unicorn, Peppermint Penguin (R), Ride-A-Pet Potion |
-| 20:25 | **babyoliviamoss**: Sea Angel | **whistling246**: Retired Egg ×4 |
-| 20:25 | **MaYA_puttYU**: Spring Bunny Nose, Halloween White Skeleton Dog | **add1wxDDD**: Pink Cat Ear Headphones, Cotton Candy Hat, Strawberry Shortcake Bow |
-| 20:25 | **nikita_dobryachok**: Chihuahua | **Cinzsins**: Endangered Egg ×18 |
-| 20:25 | **funbunicake**: Dalmatian (NFR), Dalmatian (FR), Peppermint Penguin (NFR) | **Vickersplays**: Peppermint Penguin (MFR) |
-| 20:25 | **iliriano0**: Blazing Lion (NFR) ×2, Diamond Butterfly (MFR), Dalmatian (NFR), Moonbeam Butterfly (MFR) | **Adopacount**: Balloon Unicorn (MFR) |
-| 20:25 | **CbonLesPates1**: Pancake Stack, Chef Hat | **Kari25023**: Pet Handler Pro Certificate, Rain Boots, Energy Aura Feet |
-| 20:25 | **Goodnews2013**: Strawberry Shortcake Bat Dragon (FR), Chihuahua (MR), Fly-A-Pet Potion | **clarisse_tubeuse**: Arctic Reindeer (FR) |
-| 20:25 | **Zombie_8803**: Hamster (MFR), Christmas Pudding Pup | **Zzz_64671**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion |
-| 20:25 | **x_whips0**: Goose (NFR), Cow (FR) | **Tyty81891**: Peppermint Penguin (NFR), Ride-A-Pet Potion ×4 |
-| 20:25 | **daria_l05**: Munchkin Cat (R), Unicorn (NFR), Jester Dragon, Glormy Leo (FR), Chihuahua (N), Dragonfruit Fox, Snow Monkey, Bee (NR), Shark, Ride-A-Pet Potion, Tanuki (N) | **AMINO4KA7U**: Alpaca (FR) |
+| 20:30 | **boloxlucas123930**: Dango Penguins (R), Skelicorn (M) | **Petpen123**: Snowball Pug (M) |
+| 20:30 | **Aslyloving123**: Maine Coon, St Bernard, Spider Crab, Seagull, Water Moon Bear | **wrawixx**: Ride-A-Pet Potion |
+| 20:30 | **rebipiu**: Shadow Dragon (FR) ×2 | **gucciflipflop5162**: Shadow Dragon (NFR) |
+| 20:30 | **Elik_402**: Chameleon, Gemstone Egg, Fairytale Egg ×3 | **zzhziaa**: Ride-A-Pet Potion |
+| 20:30 | **Elik_402**: Munchkin Cat | **elifanaekinci**: Ride-A-Pet Potion ×9 |
+| 20:30 | **tyuydf1235**: Strawberry Shortcake Bat Dragon (FR) ×3, Dalmatian (R), Frostbite Bear, Arctic Fox (R), Arctic Fox, Sandwich Hat, Banana Hat ×2 | **ratikasinghal5**: Parrot (NFR) |
+| 20:30 | **mzylovie**: Harp Seal, Chihuahua, Thunderfisher (N), Stray Cat Dragon, Mummy Spider (N), Bolt (N), Zombie Chick | **urm4mx**: Dragonfruit Fox |
+| 20:30 | **hoyuwy21**: Crystal Egg ×17 | **farm2266**: Ride-A-Pet Potion |
+| 20:30 | **vivvlly**: Blazing Lion (FR), Unicorn Horn, Tiny Wings | **irisjgh6**: Giant Panda (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 20:30 | **MckDull**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
+| 20:30 | **4qvssz**: Pretty Pony (MFR), Matcha Cat (R), Maine Coon (M), Fly-A-Pet Potion | **lol_whateverx67hsk81**: Silverback Gorilla (NFR) |
+| 20:30 | **XxxWeirdoThingXxx**: Forest Sprite (M), Mummy Spider (M) | **Lyn_me1**: Ride-A-Pet Potion |
+| 20:30 | **Chcd_baby**: Flamingo (FR), Ride-A-Pet Potion | **lola_swiet**: Frost Unicorn (FR) |
+| 20:30 | **Donutser2**: Goose (FR), Black Designer Backpack | **kyo_ro**: Alpaca (FR), Harp Seal (N) |
+| 20:30 | **deadpo0l293**: Christmas Pudding Pup (R) | **kkbghlpk**: Ride-A-Pet Potion ×6 |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
