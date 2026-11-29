@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 20:11 UTC by the scrape workflow._
+_Updated 2026-11-29 20:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 20:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 48,144 | 2026-11-29T20:00 |
-| elve | 19 | 11,891 | 2026-11-29T20:01 |
+| amvgg | 19 | 48,418 | 2026-11-29T20:15 |
+| elve | 19 | 11,919 | 2026-11-29T20:15 |
 
-## AMVGG completed trades: 86,734 total
+## AMVGG completed trades: 86,735 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 5,608 |
+| 2026-11-29 | 5,609 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,6 +39,7 @@ _Updated 2026-11-29 20:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 20:15 | **Chikity19**: Cow (R) | **louisa_ishere**: Corn Doggo (MFR) |
 | 20:11 | **Unicornpretty16528**: Dodo (MFR), Skelicorn (M), Dark Choccybunny (M), Mochi Meow (M), Strawberry Shortcake Ducky (M), Unicorn Ducky (M), Stray Cat Dragon (M), Cattuccino (M), Jumpscare (M), Samoyed (M), Black Tiger (M), Hamster (MFR), Flower Beret, White Chef Hat, Pink Cat Ear Headphones | **Sunoo56298**: Strawberry Shortcake Bat Dragon (FR) |
 | 20:11 | **anime_suchtie1573**: Haetyphoon (N) | **hartik_120**: Christmas Pudding Pup, Caelum Cervi (R), Frost Fury (FR), Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×2 |
 | 20:11 | **LylaTHE_cutedoggy**: Purrowl ×4, Bobageist, Corgi, Zebra, Swordfish | **ZuzaTach**: Purrowl (N) |
@@ -53,7 +54,6 @@ _Updated 2026-11-29 20:11 UTC by the scrape workflow._
 | 20:11 | **L_person21**: Frost Phoenix (NFR), Snowy Mammoth (M) | **Hannah_MI989**: Apple Owl (N), 2D Doggy (N), Golden Petunia, Ancient Dragon (FR) |
 | 20:11 | **pjpjash**: Koala, Summer Walrus, Glyptodon, Toy Poodle | **LAHNLAHNLAHN**: Ride-A-Pet Potion |
 | 20:11 | **Toad_jadon**: Albino Monkey (FR) | **saricaaaaaa1**: Albino Monkey |
-| 20:11 | **elproXD_7v7**: Chihuahua ×18 | **piperthecat90**: Ride-A-Pet Potion ×6 |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
