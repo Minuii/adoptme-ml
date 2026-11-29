@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 00:25 UTC by the scrape workflow._
+_Updated 2026-11-29 00:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 00:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 26,123 | 2026-11-29T00:15 |
-| elve | 19 | 6,401 | 2026-11-29T00:15 |
+| amvgg | 19 | 26,392 | 2026-11-29T00:30 |
+| elve | 19 | 6,483 | 2026-11-29T00:31 |
 
-## AMVGG completed trades: 81,225 total
+## AMVGG completed trades: 81,227 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 99 |
+| 2026-11-29 | 101 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,6 +39,8 @@ _Updated 2026-11-29 00:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:30 | **samesame1279**: Arctic Reindeer (FR) ×2, Chocolate Chip Bat Dragon (FR) | **carlosvinicius231**: Owl (FR) |
+| 00:30 | **Anesxz209**: Chihuahua (MFR), Malaysian Tapir (MFR), Pet Handler Pro Certificate, Rabbit (MF) | **NOBIIIEEE11**: Candyfloss Chick (FR) |
 | 00:25 | **DellaxKenneth**: Silly Duck (MFR), Candicorn (NFR), Lava Dragon (NFR), Dango Penguins (MFR), Halloween White Ghost Dragon (NFR), Dolphin (N) | **xx_sunny2003**: Strawberry Shortcake Bat Dragon (NFR) |
 | 00:25 | **BOEHKOMAT_6451**: Arctic Reindeer (FR), Goose (FR), Pet Handler Pro Certificate, Great Pyrenees | **kourabies31415**: Hedgehog (FR) |
 | 00:25 | **Lupe98228**: Happy Duckling (MFR) | **TheGamerNoob555Xd**: Chihuahua (MFR) |
@@ -52,8 +54,6 @@ _Updated 2026-11-29 00:25 UTC by the scrape workflow._
 | 00:25 | **OBSESSI0NSESS1ON**: Santa Hat, Cow (FR) | **Danielstarling16**: Giraffe Hat, Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 00:25 | **XDonaltroniskersonX**: Easter Bunny (MR) | **forgetourpasst_0**: Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 00:25 | **traashaq**: Oryx (NR) | **zzhziaa**: Ride-A-Pet Potion |
-| 00:25 | **traashaq**: Ghost Wolf (NR) | **zzhziaa**: Ride-A-Pet Potion |
-| 00:25 | **vamp_0572**: Ride-A-Pet Potion ×9, Gemstone Egg | **zzhziaa**: Munchkin Cat (R) |
 
 ## Elvebredd value changes: 63,393 since 2023-09-16
 
