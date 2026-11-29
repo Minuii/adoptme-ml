@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 13:41 UTC by the scrape workflow._
+_Updated 2026-11-29 13:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 13:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 40,739 | 2026-11-29T13:30 |
-| elve | 19 | 9,882 | 2026-11-29T13:31 |
+| amvgg | 19 | 41,024 | 2026-11-29T13:45 |
+| elve | 19 | 9,980 | 2026-11-29T13:46 |
 
-## AMVGG completed trades: 84,411 total
+## AMVGG completed trades: 84,415 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 3,285 |
+| 2026-11-29 | 3,289 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,6 +39,10 @@ _Updated 2026-11-29 13:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:45 | **noraxa_2007**: Strawberry Shortcake Bat Dragon (FR), Ninja Monkey (N), Phoenix (NR) | **lilitmilashka**: Arctic Reindeer (FR) |
+| 13:45 | **Syrinxqs**: African Wild Dog (FR), Dolphin (NR) | **lba_fofe**: Cow (NFR), Cow (FR), Kangaroo (NFR) |
+| 13:45 | **Saji_Ls**: Dancing Dragon, Goldhorn (R), Ride-A-Pet Potion | **megumi_isambitious**: Latte Kitsune (FR) |
+| 13:45 | **me_shawrma**: Badger (N), Retired Egg ×5 | **ksoa77**: Black-Footed Ferret (N) |
 | 13:40 | **Kotik_kotikd**: Mini Pig (FR), Many Mackerel (R), Peppermint Penguin (FR), Patchy Bear (N), Hare | **ysaazik_0**: Fairy Bat Dragon (NFR) |
 | 13:40 | **verznica**: Dalmatian (FR) | **youarefaceugly0**: Cabbit (NFR) |
 | 13:40 | **roblox_user_1554000708**: Ride-A-Pet Potion | **krutoi_woi**: Hooray |
@@ -50,10 +54,6 @@ _Updated 2026-11-29 13:41 UTC by the scrape workflow._
 | 13:40 | **chaluvxely**: Siamese Cat (NFR), Ride-A-Pet Potion ×2, Cactus Friend | **prun_es**: Tortoiseshell Guinea Pig, Goat, Dango Penguins, Cabbit (R), Alley Cat |
 | 13:40 | **Themr_harlen0220**: Hot Doggo (FR) | **Jijelul1**: Kangaroo (FR) ×2 |
 | 13:40 | **VikaK123456A**: Cryptid (FR), Siamese Cat, Candicorn, Hamster (N), Goldhorn, Billy Goat, Count Slothula, Ride-A-Pet Potion ×2, Kitty Biscuit, Ice Cream Heels, Flower Monocle, Tutu, Rubber Ducks | **bunnystrikee**: African Wild Dog (FR) |
-| 13:40 | **mawifa123**: African Wild Dog (FR) | **lolguythe5**: Alley Cat (MFR), Halo, Rainbow Maker |
-| 13:40 | **Acronicym**: Parrot (FR), Mini Pig (FR), Fly-A-Pet Potion | **adoptmeholderboang**: Owl (FR) |
-| 13:40 | **xgxbr1ellex**: Unicorn (N), Chicken | **Lerunhi**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion |
-| 13:40 | **Dinkarrt**: Kiwi Kiwi ×2 | **DwWsHZ_2003**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
