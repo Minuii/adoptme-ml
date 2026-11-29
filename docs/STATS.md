@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 03:55 UTC by the scrape workflow._
+_Updated 2026-11-29 04:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 03:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 30,027 | 2026-11-29T03:45 |
-| elve | 19 | 7,277 | 2026-11-29T03:46 |
+| amvgg | 19 | 30,291 | 2026-11-29T04:00 |
+| elve | 19 | 7,352 | 2026-11-29T04:01 |
 
-## AMVGG completed trades: 82,003 total
+## AMVGG completed trades: 82,029 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 877 |
+| 2026-11-29 | 903 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 03:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:55 | **Ca4uccino**: Mechapup | **Omar2002548**: Sakura Spirit (FR) |
-| 03:55 | **Belen7267**: Catte | **iiFr0gs33**: Burger Bear |
-| 03:55 | **Erizien**: Strawberry Shortcake Bat Dragon (FR), Vampire Dragon (NFR), Arctic Fox (FR) | **JJ_2009WIRLYGIRL**: Cryptid (FR) |
-| 03:55 | **bbbsbnhf**: Hedgehog (FR) | **Fwexylol5**: Mini Pig (NFR) |
-| 03:55 | **amvggtradingalt9**: Goose (MFR) | **Cute_Kayla225**: Giant Panda (FR), Christmas Pudding Pup (MFR), Arctic Reindeer (FR) |
-| 03:55 | **MyNameIsKennnnn**: Ride-A-Pet Potion | **catdegrat**: Hooray Pink Mega Neon Paint |
-| 03:55 | **belljack225**: Tri-horned Treehopper (MFR), Golden Chow-Chow (MFR), Ride-A-Pet Potion | **002002002LE0**: Shark Puppy (MFR) |
-| 03:51 | **AlphaTaToxicv1047**: Ride-A-Pet Potion ×14 | **ThiagoYtHS**: Christmas Pudding Pup ×2 |
-| 03:51 | **Cherripxt_Playz**: Frost Unicorn (FR) | **HelloNoDm**: Elephant (FR), Spring Bunny Hood, Candyfloss Mega Neon Paint |
-| 03:51 | **Iiscrazy4**: Fairy Bat Dragon | **Panci_Terbang33**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion |
-| 03:51 | **N0ugatt**: Munchkin Cat (FR), Ride-A-Pet Potion | **RainBOW_Vam47**: Christmas Pudding Pup ×2 |
-| 03:51 | **azxpredxtorn**: Ride-A-Pet Potion ×14, Fly-A-Pet Potion | **IWantofFeelAlive**: Candicorn |
-| 03:51 | **blackwing429**: Strawberry Shortcake Bat Dragon (FR), Goose (FR), Giant Blue Scarab (MR), Kaijunior (M) | **zenapork_alt**: Hedgehog (FR) |
-| 03:51 | **nzemniece1**: Gemstone Egg | **lusy_1122**: Cattuccino (N) |
-| 03:51 | **arseniylolol**: Kangaroo (FR), Arctic Fox (R), Ride-A-Pet Potion ×2, Fairy Bat Dragon (FR), Fly-A-Pet Potion ×2 | **getsdar**: Chocolate Chip Bat Dragon (FR) |
+| 04:00 | **ypeixoto_00**: Goose, Fly-A-Pet Potion | **kurrukuce**: Werewolf (FR), Werewolf (R) |
+| 04:00 | **1LYFIREX0**: Owl (NFR), Dalmatian (R), Arctic Reindeer, Strawberry Shortcake Bat Dragon (FR) ×2, 2022 Birthday Party Hat, Crocodile (R) | **j867harley**: Bat Dragon (FR) |
+| 04:00 | **zlizyl**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion | **Night_Fr0st464**: Hooray ×18 |
+| 04:00 | **growkittycat325**: Fairy Bat Dragon (FR), Ride-A-Pet Potion ×6 | **moral608**: Cow (FR) |
+| 04:00 | **metanight3d**: Tri-horned Treehopper (NFR), Irish Water Spaniel (NFR), Goose (NFR) | **tokki0000**: Mini Pig (FR), Hot Doggo (FR), Goose (FR), Cow (FR), Sakura Spirit |
+| 04:00 | **krxadm3**: Crystal Egg ×17 | **SkyIer2012**: Unicorn |
+| 04:00 | **Vtrustcoco22**: Parrot (FR), Owl (FR), Cryptid (FR), Border Collie (MFR), Munchkin Cat (MFR), Strawberry Shortcake Bat Dragon (FR) ×2, Kangaroo (FR) ×2, Tiny Wings | **cazzy123abc**: Cryptid (MFR) |
+| 04:00 | **pxrczl**: Candicorn (MFR), Rain Cloud Hat, Fly-A-Pet Potion | **isabella68078**: Siamese Cat (MFR) |
+| 04:00 | **exxlye**: Mirai Moth (MR), Ride-A-Pet Potion | **janidabarney**: St Bernard (MR) |
+| 04:00 | **Dimon6362665**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Skele-Rex (FR) | **hqapui**: Frost Fury (FR) |
+| 04:00 | **4cosha**: Strawberry Shortcake Bat Dragon (NFR) | **Gojos_butteryfoot**: Siamese Cat (MFR) |
+| 04:00 | **blue82857**: Chocolate Chip Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (NFR) | **thescriptofficials**: Frost Dragon (FR) |
+| 04:00 | **drapionplayer193**: Balloon Unicorn (FR) | **ghxulbeing**: Parrot (FR) |
+| 04:00 | **qqxichan**: Strawberry Shortcake Bat Dragon (NFR) | **Strawberri_avocado**: African Wild Dog (R) |
+| 04:00 | **anutik_awesome**: Alley Cat (MFR), Stray Cat Dragon (MR) | **elffycomb361112**: Polar Bear (MFR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
