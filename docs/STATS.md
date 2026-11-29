@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-11-29 17:11 UTC by the scrape workflow._
+_Updated 2026-11-29 17:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 30 | 2026-11-11T1036Z | 2026-11-29T0315Z |
-| amvgg | 80 | 2026-11-11T1036Z | 2026-11-29T1415Z |
+| amvgg | 81 | 2026-11-11T1036Z | 2026-11-29T1716Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 44,746 | 2026-11-29T17:00 |
-| elve | 19 | 10,964 | 2026-11-29T17:01 |
+| amvgg | 19 | 45,022 | 2026-11-29T17:15 |
+| elve | 19 | 10,993 | 2026-11-29T17:16 |
 
-## AMVGG completed trades: 85,673 total
+## AMVGG completed trades: 85,683 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 4,547 |
+| 2026-11-29 | 4,557 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 17:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 17:15 | **ppptig6921**: Scarecrow Cat (M) | **Giodg2006**: Strawberry Shortcake Bat Dragon Backpack |
+| 17:15 | **S0ul151**: Ride-A-Pet Potion ×2, Cuddly Candle | **miamarlow**: Aestus (R) |
+| 17:15 | **etherealcoast**: Balloon Unicorn (FR), Dalmatian (FR), Spring Bunny Hood, Brown Bear (R), Kangaroo (FR) | **lolguythe5**: Frost Dragon (FR) |
+| 17:15 | **sun1zzzo**: Pig (FR), Husky (FR), Ride-A-Pet Potion ×2, Flamingo (FR) | **SORRY_Ims0cute**: Cow (FR) |
+| 17:15 | **Ap1calypse**: Albino Monkey (NFR), Dodo (NFR), Hawk (NFR) | **likadbsv1**: Alley Cat (MFR) |
+| 17:15 | **love_cat6242**: Shetland Pony Dark Brown (M) | **CATCORN_AMINA**: Ride-A-Pet Potion, Chihuahua |
+| 17:15 | **modelosbuildyourdin**: Turtle (FR), Pig (R), Chicken (R), Ride-A-Pet Potion | **eduardozambrano9**: Kangaroo (NFR) |
+| 17:15 | **kittycatkathy7523**: 2022 Birthday Confetti Cannon, Toaster Hat, Pancake Stack | **deeplishpou**: Golden Penguin (MFR) |
+| 17:15 | **olddeathcore**: Munchkin Cat, Munchkin Cat (R), Crocodile (R), Fly-A-Pet Potion | **luvyerh**: Cow (FR) |
+| 17:15 | **Jztrfhvj**: Giant Anteater (MFR), Fly-A-Pet Potion ×5 | **ineedasnag**: African Wild Dog (FR) |
 | 17:06 | **CloudAMs**: Crystal Egg ×18 | **hellin_flames**: Ride-A-Pet Potion |
 | 17:06 | **Martinotschka**: Bubblegeist, Dracula Parrot, Quetzalcoatl, Skelicorn ×2, Ancient Dragon | **HOCOKKU**: Ride-A-Pet Potion |
 | 17:06 | **aestumi**: Dalmatian (FR) | **FreePalestine_obvi7**: Nessie (MFR) |
 | 17:06 | **Itzz_Leonie453**: Arctic Reindeer (FR), Turtle (FR) | **simplyy_z4y**: Cryptid (FR) |
 | 17:06 | **Alexa627a72HUHG**: Sushi Penguin | **top4ik32362**: Ride-A-Pet Potion |
-| 17:06 | **robloxnaomi3**: Cryptid (R), Mermicorn (NFR) | **TheKindAndOnly**: Balloon Unicorn (FR) |
-| 17:06 | **lunaacuna60**: Strawberry Tortle ×4, Ride-A-Pet Potion ×2 | **Rtifjgkdclka**: Hedgehog (FR) |
-| 17:06 | **AdamBawaaneh6**: Harp Seal ×4, Love Letter | **bestiedreampet**: Harp Seal (N) |
-| 17:06 | **darina_2011m**: Mini Pig (FR) | **Kety222222222**: Turtle (FR), Pet Handler Pro Certificate ×5, Nessie (R), Ermine (R) |
-| 17:06 | **JeongwooOnlyMine**: Dragonfruit Fox | **villatoro_17**: Ride-A-Pet Potion ×2 |
-| 17:06 | **ninja847310**: Ride-A-Pet Potion | **hoyuwy21**: Crystal Egg ×18 |
-| 17:06 | **b4tdc**: Cabbit (FR), Sugar Glider, 2022 Birthday Cake, Unicorn Horn | **XiuLi1234**: Cryptid (FR) |
-| 17:06 | **IDFeelAnything**: Starhopper ×4 | **Pawvsjazx**: Fly-A-Pet Potion |
-| 17:06 | **zephyrgoatt**: Lunar Moon Bear (NFR), Pink Heart Glasses | **duckz4life2011**: Fly-A-Pet Potion ×2 |
-| 17:06 | **xx_xxbummrr**: Rain Boots | **Elmasinsano_392**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
