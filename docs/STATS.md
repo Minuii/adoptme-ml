@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 03:25 UTC by the scrape workflow._
+_Updated 2026-11-29 03:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 03:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 29,466 | 2026-11-29T03:15 |
-| elve | 19 | 7,120 | 2026-11-29T03:15 |
+| amvgg | 19 | 29,758 | 2026-11-29T03:30 |
+| elve | 19 | 7,204 | 2026-11-29T03:31 |
 
-## AMVGG completed trades: 81,928 total
+## AMVGG completed trades: 81,944 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 802 |
+| 2026-11-29 | 818 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 03:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:25 | **zovrza**: 2022 Birthday Cake | **Babielily1**: Rain Cloud Hat, Hare |
-| 03:25 | **Vxtrs_Oyenz**: Kangaroo (NFR), Tortoiseshell Guinea Pig, Strawberry Penguin (FR) | **SaGEEVerlY1912**: Strawberry Shortcake Bat Dragon (FR) |
-| 03:25 | **pro123445w**: Werewolf (NFR) ×2 | **amvggtradingalt9**: Honey Badger (MFR) |
-| 03:25 | **jsjsjsjssjs123**: Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion | **johnpatricktasunci16**: Frost Dragon (FR) |
-| 03:25 | **MyfavYoumom**: Copycat ×2, Gingerbread Reindeer (N), Gingerbread Reindeer (NR) | **Cattychiee**: Ghost Dog (M) |
-| 03:25 | **Preppy_malsie**: Dalmatian (MFR), Candicorn (MFR), Elephant (FR), Arctic Reindeer (FR) | **sultan123idk**: Hedgehog (MFR) |
-| 03:25 | **johnpatricktasunci16**: Fairy Bat Dragon (MFR), Fairy Bat Dragon (FR), Glormy Dolphin (MR) | **Koshka_Alinka8**: Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR) ×2 |
-| 03:25 | **Yumi_Rose8**: Pet Handler Pro Certificate | **Luc4r14141**: Dango Penguins |
-| 03:25 | **CloudAMs**: Crystal Egg ×18 | **HaiiTchteru**: Ride-A-Pet Potion |
-| 03:25 | **FAIRY_264**: Crystal Egg ×9 | **elprimas123xdr**: Gemstone Egg |
-| 03:25 | **stabdolI**: Strawberry Shortcake Bat Dragon (FR), Cabbit, Matcha Cat, Ride-A-Pet Potion | **Lavhx6**: Cryptid (FR) |
-| 03:25 | **vfiffj574**: Pain au Chat ×4 | **wyqudwhjahwd**: Fly-A-Pet Potion |
-| 03:25 | **exotic_plot**: Crow (NFR), Hedgehog (FR), Turtle (R) | **Stilver**: Frost Dragon (NFR) |
-| 03:25 | **Lunathegreek**: Violet Butterfly | **Ojitobonito2017**: Ride-A-Pet Potion |
-| 03:25 | **epicpulsechaos2024**: Crystal Egg ×18 | **luhdollet**: Ride-A-Pet Potion ×2 |
+| 03:30 | **angela_umerez4**: Strawberry Shortcake Bat Dragon (FR) ×5, Mechapup (MFR), Ride-A-Pet Potion | **divineproblem**: Chocolate Chip Bat Dragon (MFR) |
+| 03:30 | **Daniel_to11**: Crocodile (R) | **XSamxggX**: Crocodile |
+| 03:30 | **vuxsa1t**: Strawberry Shortcake Bat Dragon (NFR), Ice Cream Hermit Crab | **lantongzp**: Giant Panda (R) |
+| 03:30 | **Charlie_damilo101**: Fly-A-Pet Potion | **inquireese**: Ride-A-Pet Potion ×2 |
+| 03:30 | **teryyyrttgfy**: Retired Egg ×18 | **OBV1MXCIE**: Vol. 2 Pets Plus Sticker Pack |
+| 03:30 | **PARAZITKA14888**: Sea Slug, Glormy Leo, Ride-A-Pet Potion | **elifanaekinci**: Border Collie |
+| 03:30 | **Shekeksksndn**: Strawberry Shortcake Bat Dragon (FR) ×2 | **departedlifecrisis**: Lion Cub (MFR) |
+| 03:30 | **inquireese**: Snowball Pug (N) | **Panci_Terbang33**: Ride-A-Pet Potion |
+| 03:30 | **rasyanoobbacon**: Mr. Whiskerpips (MR) | **Jjang_987**: Ride-A-Pet Potion ×7 |
+| 03:30 | **VelenoDiVipera**: Aussie Egg ×10 | **GoodPlayer01472**: Chocolate Chip Bat Dragon (FR) |
+| 03:30 | **DrendyRobLox**: Stray Cat Dragon ×16 | **Fruit_Kittie**: Ride-A-Pet Potion ×2 |
+| 03:30 | **merlink13k**: Candicorn, Ride-A-Pet Potion | **Erickztt16**: Tilcayo |
+| 03:30 | **Robloxian613444997**: Mistletroll (NR) | **333luvsi**: Winter Fawn (NR) |
+| 03:30 | **codasty15**: Fly-A-Pet Potion, Ride-A-Pet Potion ×14, Pet Handler Pro Certificate | **SavageFox_Alpha1**: Kangaroo (R) |
+| 03:30 | **hellokids6pp**: Strawberry Shortcake Bat Dragon (FR) | **errenzy**: Jekyll Hydra (FR) ×2 |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
