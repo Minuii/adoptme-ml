@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-29 04:55 UTC by the scrape workflow._
+_Updated 2026-11-29 05:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-29 04:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 19 | 31,130 | 2026-11-29T04:45 |
-| elve | 19 | 7,516 | 2026-11-29T04:46 |
+| amvgg | 19 | 31,405 | 2026-11-29T05:00 |
+| elve | 19 | 7,603 | 2026-11-29T05:01 |
 
-## AMVGG completed trades: 82,178 total
+## AMVGG completed trades: 82,200 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-29 | 1,052 |
+| 2026-11-29 | 1,074 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
@@ -39,21 +39,21 @@ _Updated 2026-11-29 04:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:55 | **iiskye_0**: Peppermint Penguin (R), Fly-A-Pet Potion | **iamnoonetobehere**: Goose (R) |
-| 04:55 | **1Biahsz_altx**: Pet Handler Pro Certificate | **komod4562**: Ride-A-Pet Potion ×2 |
-| 04:55 | **4evxer**: Cabbit (MFR), Robo Dog (MFR) | **lovinqmandi**: Parrot (NFR) |
-| 04:55 | **Shebby7771**: Ride-A-Pet Potion | **praifonb**: Crystal Egg ×17 |
-| 04:55 | **beatsvic**: Chocolate Dutch Guinea Pig | **jellofox2009**: Paint Sealer ×18 |
-| 04:51 | **Ca4uccino**: Fly-A-Pet Potion ×14, Ride-A-Pet Potion | **Kobe242136**: Fairy Bat Dragon (FR) |
-| 04:51 | **Belen7267**: Ride-A-Pet Potion ×5 | **Rakups**: Latte Kitsune ×2 |
-| 04:51 | **sinskin99**: Shrew, Mini Schnauzer | **minalocatuliiiiii**: Honey Badger |
-| 04:51 | **jellycatmar**: Black Springer Spaniel (MFR), Happy Duckling (MFR) | **awita_92729**: Silly Duck (MFR) |
-| 04:51 | **seccheck200**: Grim Dragon (NFR), Strawberry Shortcake Bat Dragon, Monkey King, Aussie Egg, Fly-A-Pet Potion ×3, Queen Bee, Unicorn (FR) | **amvggtradingalt9**: Albino Monkey (MFR) |
-| 04:51 | **Anime_Fan244298**: Bolt (M), Rubber Ducky (M) | **Chimuelit0_pr0**: Ride-A-Pet Potion |
-| 04:51 | **IngoAlchemyPro**: Ride-A-Pet Potion ×8 | **MHE_HUEVO1**: Pet Handler Pro Certificate ×4 |
-| 04:51 | **diossis00**: Ride-A-Pet Potion | **Thunder20052**: Unicorn |
-| 04:51 | **meow_cat2310**: Chihuahua (M), Longhorn Cow (M), Nessie (FR) | **MHE_HUEVO1**: Tilcayo |
-| 04:51 | **misakoyr**: Unicorn Horn, Frostbite Bear and Cub Animated Sticker | **FxnGxrly**: Great Pyrenees (MFR), Pet Handler Pro Certificate ×5 |
+| 05:00 | **puchainela77**: Yellow Butterfly (MFR) | **sjkshwiei**: Fly-A-Pet Potion ×2 |
+| 05:00 | **puchainela77**: Red Sand Dollar | **herfaklo**: Ride-A-Pet Potion |
+| 05:00 | **Panci_Terbang33**: Pomeranian ×18 | **the3reveng**: Ride-A-Pet Potion |
+| 05:00 | **Rosalita4850**: Cocoadile (M), Galapagos Sea Lion (M), Shiba Inu, Fire Foal ×3, Mexican Wolf ×2, Monkey | **Caveenx**: Ride-A-Pet Potion |
+| 05:00 | **CUDDLEZD**: Ballet Swan, Haetyphoon | **XKR1ST1NAxxx**: Frost Fury (FR) |
+| 05:00 | **italia123mexico**: Strawberry Shortcake Bat Dragon | **lockefoo**: Cow (FR), Fly-A-Pet Potion ×11 |
+| 05:00 | **N0ugatt**: Arctic Fox | **papavhylohkax**: Christmas Pudding Pup (R) |
+| 05:00 | **hashyontoast**: Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR) | **EdiotBake**: Crow (FR) |
+| 05:00 | **Nazwaalisha**: Peppermint Penguin (NFR), Mule (MR), Candicorn (R), Caterpillar (R), Munchkin Cat, Lion Cub, Fly-A-Pet Potion | **kagurasgl0w**: Dalmatian (NFR) |
+| 05:00 | **macystropics**: Cabbit (MFR), 2022 Birthday Cake, Unicorn Horn, 2022 Birthday Cupcake Shoes, Toaster Hat, Spring Bunny Hood | **shymochabunny**: Alpaca (MFR) |
+| 05:00 | **EcommonSense**: Christmas Spirit (N) | **Dinkarrt**: Ride-A-Pet Potion |
+| 05:00 | **LightningCheetah2451**: Golden Chow-Chow | **RainiexR10**: Stray Cat Dragon ×6, Skelicorn ×6 |
+| 05:00 | **LightningCheetah2451**: Thinking Hat | **XYOBEI1**: Stray Cat Dragon ×5 |
+| 05:00 | **LightningCheetah2451**: Panda, Water Moon Bear | **T0LMU**: Ride-A-Pet Potion |
+| 05:00 | **MorpekoMuncher**: Strawberry Shortcake Bat Dragon (FR), Cow (FR) ×2, Cow (R) | **LvxlyCloudz**: Parrot (FR) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
