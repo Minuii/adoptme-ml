@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 15:55 UTC by the scrape workflow._
+_Updated 2026-11-30 16:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 15:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 42,967 | 2026-11-30T15:45 |
-| elve | 20 | 10,519 | 2026-11-30T15:46 |
+| amvgg | 20 | 43,222 | 2026-11-30T16:00 |
+| elve | 20 | 10,596 | 2026-11-30T16:01 |
 
-## AMVGG completed trades: 90,688 total
+## AMVGG completed trades: 90,696 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 2,894 |
+| 2026-11-30 | 2,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,6 +39,14 @@ _Updated 2026-11-30 15:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 16:00 | **Strawberrymilkdreams**: Chocolate Chip Bat Dragon (NFR) ×2, Sugar Glider (R) | **ElFanan_Asser**: Frost Dragon (FR) |
+| 16:00 | **dollistaxo**: Fleur De Ice (NR) | **Koshechka_8279**: Solaris |
+| 16:00 | **mdmdnkevsjsvaj**: Velocirooster (FR), Ballet Swan (R), Hippo (N), Rose Dragon (FR), Unicorn (MFR), Wild Boar (FR), Bakeneko (MFR), Unicorn (N), Fly-A-Pet Potion ×2, Dragon (N), Bee (NFR), Hooray | **yk_xlea**: Strawberry Shortcake Bat Dragon (FR) |
+| 16:00 | **mihmih1122**: Kaijunior (M), Onza (M), Snow Owl (FR), Sweetheart Rat (N), Kitsune (FR), Steppe Lion (N), Sasquatch (N), White Choccybunny (M), Red Panda Ducky (M), Gecko Ducky (M), Nurse Shark (M), Mochi Meow (N), Rubber Ducky (M), Velociraptor (N), Pangolin (N) | **cookieuxblox**: Dragonfruit Fox (NR) |
+| 16:00 | **oBebra_UoUo**: Fly-A-Pet Potion | **Makimaoff**: Ride-A-Pet Potion ×2 |
+| 16:00 | **01iixEndii**: Dalmatian (MFR) | **BubblegumLifeStyle**: Shadow Dragon (FR), Chocolate Chip Bat Dragon (FR), 2022 Birthday Confetti Cannon, Red Dutch Guinea Pig |
+| 16:00 | **Frogs89011**: Cow (FR), Ride-A-Pet Potion ×9 | **shadowxxx14jl**: Strawberry Shortcake Bat Dragon (FR) |
+| 16:00 | **2023luzxd**: Amethyst Skies Mega Neon Paint, Purrowl, Puppeteer Hand | **cherry_blast2**: Blue Boohoo Mega Neon Paint |
 | 15:55 | **tufvfffdjdg**: Crocodile (NFR), Pet Handler Pro Certificate, Kiwi Kiwi | **Tone_ton2**: Kangaroo (FR) ×2 |
 | 15:55 | **YukiPlays_0**: Kirin (NFR) | **xilawn2023**: Ride-A-Pet Potion |
 | 15:55 | **sadlostbunnie**: Chihuahua ×4 | **Sab3rBan3N30n92D4**: Ride-A-Pet Potion |
@@ -46,14 +54,6 @@ _Updated 2026-11-30 15:55 UTC by the scrape workflow._
 | 15:55 | **Djdjyehsk**: Crescent Moon Car | **Nanax_8907**: Fly-A-Pet Potion ×2 |
 | 15:55 | **AmvggPi0n41K**: Ride-A-Pet Potion | **Frander2983**: Hooray Pink Mega Neon Paint |
 | 15:55 | **Tao_10714**: Cattuccino (M) | **Zranoob**: Dango Penguins (R) |
-| 15:55 | **Blekbere111**: Ocelot (M), Mummy Spider (M), 2026 Birthday Butterfly (M), Sheepdog Ducky (M) | **Klim_mons**: Pet Handler Pro Certificate |
-| 15:55 | **pobl_liza200910**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **CAT_29070**: Chocolate Chip Bat Dragon (FR) |
-| 15:55 | **0702026**: Fallow Deer (R) | **jandabi2006**: Fly-A-Pet Potion ×3 |
-| 15:55 | **CAXAPOK_bvd**: Gemstone Egg, Lunar Ox (F), Pomeranian (R), Royal Fairytale Egg, Chick, Three Blind Mice ×2, Otter (N), Pandaguin Glooptodog, Retired Egg, Admin Abuse Egg ×2 | **GirinMin_gg**: Fly-A-Pet Potion |
-| 15:55 | **jypit0410j**: Frost Fury (NFR), Ice Wolf (NFR) | **docedelets**: Turtle (FR) |
-| 15:55 | **R0NHere**: Ghost Wolf (M) | **sithusari346**: Ride-A-Pet Potion |
-| 15:55 | **vynllama**: Copycat (N) | **awvanibbg**: S'mores Raccoon (M) |
-| 15:55 | **nivi_pops123**: Albino Monkey (FR), Crocodile (FR) | **LOVEADOPT22**: Turtle (FR), Neon White Scooter, Ride-A-Pet Potion ×3, Frostbite Bear and Cub Animated Sticker |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
