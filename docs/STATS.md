@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 04:01 UTC by the scrape workflow._
+_Updated 2026-11-30 04:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 04:01 UTC by the scrape workflow._
 | amvgg | 20 | 31,088 | 2026-11-30T04:00 |
 | elve | 20 | 7,731 | 2026-11-30T04:01 |
 
-## AMVGG completed trades: 88,539 total
+## AMVGG completed trades: 88,582 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 745 |
+| 2026-11-30 | 788 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 04:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:00 | **realmp10007**: Harp Seal (M), Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Alley Cat | **Siraj6118**: Cow (FR) |
-| 04:00 | **smartes1230**: Strawberry Tortle | **pusheen_resya**: Unicorn Horn, Spring Bunny Hood |
-| 04:00 | **pawispiwis**: Flamingo (R), Hyena (FR), Lava Dragon (R), Ice Golem (FR), Frostclaw (NFR), Glormy Hound (R), Dango Penguins, Tegu (MFR), Ride-A-Pet Potion, Red Squirrel (FR), Copycat (R), Jousting Horse, Bunny (MR), Chocolate Chow-Chow, Griffin (R), Lunar Gold Tiger (R), Moonlight Moth, Horse (NFR) | **blackaquamarine**: Strawberry Shortcake Bat Dragon (FR) |
-| 04:00 | **lavamanos88**: Cow (FR) | **st3fa74**: Goose (R), Temple Friend (FR) |
-| 04:00 | **riv6n**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion | **crybabydoIl**: Candicorn |
-| 03:55 | **CloudAMs**: Crystal Egg ×18 | **raeshiia**: Ride-A-Pet Potion |
-| 03:55 | **acceuue**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
-| 03:55 | **luvnxt**: Rain Cloud Hat, Bready Necklace | **donnotinteract**: Moon Rabbit (MFR) |
-| 03:55 | **tradingg_account**: Christmas Pudding Pup (MFR) ×8, Turtle (FR), Werewolf (FR), Chameleon (MFR) | **lockefoo**: Bat Dragon (FR) |
-| 03:55 | **MOGGYJAM**: Retired Egg ×18 | **treeTinyYellow**: Pain au Chat |
-| 03:55 | **lildaminii**: Spring Bunny Hood | **Drxppypxmps**: Ride-A-Pet Potion ×4 |
-| 03:55 | **michaellynch2002**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **lildaminii**: Frost Fury (FR) |
-| 03:51 | **lofi_samuraii**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) ×2, Cabbit (NFR), Siamese Cat (FR), Turtle (FR), Unicorn Horn, Rain Cloud Hat, Shark Puppy, Sakura Spirit (R) | **kittnsobz**: Giraffe (FR) |
-| 03:51 | **mereline178**: Aurora Fox (NFR) | **Ghxstlyr1n**: Elephant (R), Capybara (N) |
-| 03:51 | **EricCasper**: Sheeeeep | **PixiePawsTrade**: Haetyphoon |
+| 04:11 | **GAEL_RLXJ**: Giraffe (FR), Mini Pig (NFR), Matcha Cat (NFR) | **Everybdlv**: Frostbite Bear (MFR) ×2 |
+| 04:11 | **Machaddkkj**: Golden Walrus (FR), Kelp Crewmate (M), Jumping Spider (M) | **Yumi_Rose8**: Fly-A-Pet Potion ×2 |
+| 04:11 | **E20MLL**: Gemstone Egg | **ii_BxtterFlee**: Crystal Egg ×12 |
+| 04:11 | **donnotinteract**: Tiny Wings, Spring Bunny Hood | **ellielielielieee**: Crocodile (FR), Ride-A-Pet Potion |
+| 04:11 | **kurumisbff**: Gemstone Egg, Purrowl (N) ×4 | **hdhvsjosh**: Ride-A-Pet Potion ×2 |
+| 04:11 | **0HD1v1n3**: Frostbite Bear, Chihuahua | **RebornToPlayRoblox**: Frostbite Bear |
+| 04:11 | **RAiishiN3**: Ride-A-Pet Potion ×4 | **lockefoo**: Alley Cat, Sunrise Duckling, Frostbite Cub, Pain au Chat, Flower Power Duckling |
+| 04:11 | **Jake504pro**: Cryptid (NFR), Cow (MFR), Shark Puppy (MFR), Munchkin Cat (MFR), Queen Bee (MFR), Unicorn Horn, French Bulldog (MR), Royal Palace Spaniel (MFR), Tarsier (M), Chihuahua (M) | **JackpotEntity**: Giraffe (NFR) |
+| 04:11 | **mp4xylo**: Retired Egg ×3 | **Swimguwin**: Shoebill |
+| 04:11 | **delreydiaries**: Pig (MFR) | **Just_Kerri4nnnnn**: Candy Hare (MFR), Shark Puppy (R), Water Rabbit (N), Amami Rabbit, Albino Monkey (FR) |
+| 04:11 | **IngoAlchemyPro**: Crystal Egg ×18 | **V4L_luvsyou**: Ride-A-Pet Potion |
+| 04:11 | **Baran0danadoptme**: Coyote (M) | **Milk_147017**: Ride-A-Pet Potion ×4 |
+| 04:11 | **FemboyMaxer**: Arctic Reindeer (NFR), Strawberry Shortcake Bat Dragon (FR) | **Sofyaestheticc**: Caterpillar (MFR) |
+| 04:11 | **Subjectt599**: Candyfloss Chick (FR), Goat (FR) | **nenerod23**: Sugar Glider (R) |
+| 04:11 | **Oldmantinkletoes**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **xvanillaangels**: Cryptid (FR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
