@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 17:11 UTC by the scrape workflow._
+_Updated 2026-11-30 17:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 17:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 44,318 | 2026-11-30T17:00 |
-| elve | 20 | 10,900 | 2026-11-30T17:01 |
+| amvgg | 20 | 44,591 | 2026-11-30T17:15 |
+| elve | 20 | 10,930 | 2026-11-30T17:15 |
 
-## AMVGG completed trades: 91,048 total
+## AMVGG completed trades: 91,071 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 3,254 |
+| 2026-11-30 | 3,277 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 17:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:11 | **venuslvrs**: Crow (FR), Unicorn Horn | **robloxplayerzzxxc**: Balloon Unicorn (FR) |
-| 17:11 | **littlefelonies**: Ride-A-Pet Potion, Thunderfisher | **rybdsey**: Pink Betta Fish (N) |
-| 17:11 | **thesuperkid0**: Tilcayo (R) | **vampiievampz**: Unicorn Horn |
-| 17:11 | **hiwhat043**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×3, Pet Handler Pro Certificate | **sgranv**: Candicorn (R) |
-| 17:11 | **FRIK_RR**: Fly-A-Pet Potion ×2 | **kriiiisa4891**: Ride-A-Pet Potion ×4 |
-| 17:11 | **lozbood**: Moonbeam Butterfly (N) | **catoqd**: Fly-A-Pet Potion ×3 |
-| 17:11 | **foovva**: Turtle (FR) | **itz_smurf1k**: Kangaroo (FR), Frost Fury (FR) |
-| 17:11 | **pollylemonlollyscwol**: Strawberry Tortle, Phoenix | **charla_monki**: 2022 Birthday Party Hat |
-| 17:11 | **TrishLikeFish9907**: Strawberry Tortle, Ride-A-Pet Potion | **TheCrazyYTGamer**: Water Rabbit (MFR), Fleur De Ice (MR) |
-| 17:11 | **MINICHIPS2345**: Ride-A-Pet Potion | **LOVE_BLADOSIC**: Shadow Rider |
-| 17:11 | **Hokky_q**: Fly-A-Pet Potion ×10, Candicorn (FR), Ride-A-Pet Potion, Dragonfly (N) | **slcwcup**: Mini Pig (R) |
-| 17:11 | **catoqd**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×13 | **Dominat0r_Sha**: Strawberry Tortle |
-| 17:11 | **killsq1**: Majestic Pony (NR) | **Anelchik_i**: Pig, Ride-A-Pet Potion |
-| 17:11 | **SoShark1**: Hooray Pink Mega Neon Paint ×2 | **Sillykily0**: Fly-A-Pet Potion |
-| 17:11 | **hwanhmiku**: Crimson Cape ×2, Tan Chow-Chow, Admin Abuse Egg, Retired Egg ×2, Brown-Chested Pheasant, Icy Porcupine, Toucan ×2, Robot, Cattuccino, Orangutan ×2, Pomeranian, Onza | **msjenejok8**: Ride-A-Pet Potion |
+| 17:15 | **leafing_sprouts**: Biodome Home | **Michiro20118**: Ride-A-Pet Potion ×3 |
+| 17:15 | **realmp10007**: Frost Dragon (FR), Munchkin Cat (MFR), Cow (R), French Bulldog (N), Hare | **hanb3ki**: Giraffe (FR), Ride-A-Pet Potion |
+| 17:15 | **TwiXq0**: Kangaroo (FR), Gingerbread Mansion | **ayagamer_11**: Candyfloss Chick (R) |
+| 17:15 | **doraDoJi**: Dog | **jimena1122UwU**: Chocolate Chip Bat Dragon (FR) |
+| 17:15 | **xv1oh**: Goose, Kangaroo (FR), Pupcicle (MFR) | **Altaccfortrading_adm**: Hare (MFR) |
+| 17:15 | **2fadedngl**: Strawberry Shortcake Bat Dragon (FR), Haetyphoon (FR), Banana Hat, Pancake Stack, Gemstone Egg, Admin Abuse Egg ×7 | **yk_xlea**: Arctic Reindeer (FR) |
+| 17:15 | **cusy2i**: Hot Doggo (MFR), Owl (FR), Parrot (FR), Munchkin Cat (NFR), Candyfloss Chick, Black Macaque (MFR), Alley Cat (N), Dango Penguins (NR) | **julianykarinne8**: Bat Dragon (FR) |
+| 17:15 | **Kira_Django123**: Tortoiseshell Guinea Pig (FR), Ride-A-Pet Potion | **CrystalGaming0111**: Jester Dragon (NFR) |
+| 17:15 | **Lambretasa**: Retired Egg ×18 | **vvcsmm**: Crystal Egg ×9 |
+| 17:15 | **NerdeoKy**: Fly-A-Pet Potion ×9, Dango Penguins, Ride-A-Pet Potion ×8 | **gh0sty_life0**: Jekyll Hydra |
+| 17:15 | **livelycouture**: Mini Pig (FR), Christmas Pudding Pup (NFR), Candicorn (FR), Toasty Red Panda (MR) | **svqh12**: Goose (NFR) |
+| 17:15 | **Kerimverse**: Jellyfish, Shark Puppy | **mankaccmiraevb13**: Unicorn Horn |
+| 17:15 | **tessadegroot2009**: Bat Dragon (MFR) | **megaslushpuppie**: Bat Dragon (MFR) |
+| 17:15 | **shymochabunny**: Toaster Hat | **PRODAZA_STARPETS**: Spring Bunny Hood ×2, Unicorn |
+| 17:15 | **AMYSV1B3X0**: Pain au Chat (MFR), Pancake Stack ×4, Goth Shoes | **cami_97625**: 2022 Birthday Cake |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
