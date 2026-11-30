@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 20:55 UTC by the scrape workflow._
+_Updated 2026-11-30 21:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 20:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 48,332 | 2026-11-30T20:45 |
-| elve | 20 | 11,852 | 2026-11-30T20:46 |
+| amvgg | 20 | 48,589 | 2026-11-30T21:00 |
+| elve | 20 | 11,913 | 2026-11-30T21:01 |
 
-## AMVGG completed trades: 92,054 total
+## AMVGG completed trades: 92,072 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 4,260 |
+| 2026-11-30 | 4,278 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 20:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:55 | **DidIJustMakeThisAcc**: Matcha Cat (NR) | **foreverforethel**: Matcha Cat (N) |
-| 20:55 | **5kHxll**: Midnight Dragon (R) | **BverlyBlue**: Frost Fury (FR) |
-| 20:55 | **Alexgirl3224**: Fairy Bat Dragon (NFR), Albino Monkey (NFR), Flamingo (FR), Dango Penguins (N) | **4cosha**: Siamese Cat (MFR) |
-| 20:55 | **natesctrl**: Crow (FR), Jungle Egg, Farm Egg, Christmas Egg, Spring Bunny Hood | **BverlyBlue**: Crow (NFR) |
-| 20:55 | **BverlyBlue**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×2 | **NLin_126**: Leopard Shark (NR) |
-| 20:55 | **VictoriaJYG**: Turtle (NFR) | **Zoskiloc**: Strawberry Shortcake Bat Dragon (FR) |
-| 20:55 | **smccon007**: Alley Cat (MFR) | **Lewraynzz**: Werewolf (NFR) |
-| 20:55 | **departedlifecrisis**: Owl (FR) | **dianka_roblox0**: Elephant (MFR), Elephant (FR), Tortuga de la Isla (FR), Strawberry Penguin (NR), Pig (R) |
-| 20:55 | **soyelmas_capito132**: Ride-A-Pet Potion | **citatalop**: Kitty Bat, Ghostly Cat, Indian Leopard, Maine Coon, 2025 Birthday Butterfly |
-| 20:55 | **RiderSilverFox**: Crystal Egg ×18 | **abbyissocool_lol**: Ride-A-Pet Potion |
-| 20:55 | **Z_ban22**: Kangaroo (FR) | **Soyun129628**: Ride-A-Pet Potion ×17 |
-| 20:55 | **irisjgh6**: Goose (R), Unicorn | **BoxingBetaBoi**: Unicorn Horn, English Sheepdog (MFR) |
-| 20:55 | **shainikss**: Toaster Hat | **Clounifesob**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 |
-| 20:55 | **PREPPY_ROBLOXWORLD1**: Count Slothula (N), Pupcicle (N) | **Robert_mila**: Ride-A-Pet Potion, Fly-A-Pet Potion, Sushi Penguin |
-| 20:55 | **inputw**: Dango Penguins (R), Chihuahua | **M1cahsWRLD**: Dragonfruit Fox, Ride-A-Pet Potion |
+| 21:00 | **bubblerap1238**: Frostbite Bear (R), Crocodile (NFR), Border Collie, Cake Friend (MFR) | **Kailaffie**: Arctic Dusk Dragon (MFR) |
+| 21:00 | **abscbngma123456**: Crystal Egg ×18 | **maks070706**: Ride-A-Pet Potion |
+| 21:00 | **hailexsummer**: Christmas Pudding Pup (MFR) | **vrtual_hweart**: Cryptid (FR) |
+| 21:00 | **Satanistka007**: Caramelgeist (M) | **wths1n**: Ride-A-Pet Potion |
+| 21:00 | **kjjwwws**: Mini Pig, Ride-A-Pet Potion | **ALEASN2907**: Strawberry Shortcake Bat Dragon (FR) |
+| 21:00 | **nita_xx0**: Fly-A-Pet Potion, Chihuahua | **Ladyy_Foxxx**: Cerberus (FR) |
+| 21:00 | **dearsweetbunni**: Blazing Lion (NFR) | **JerryTheBaddest1**: Alpaca (MFR), 2022 Birthday Cake, Unicorn Horn, Fly-A-Pet Potion |
+| 21:00 | **cutesybrookex**: Silverback Gorilla, Velocirooster, Zombie Buffalo (R), Pig (R) | **Ameera_109**: Dodo (MFR) |
+| 21:00 | **eeveepro236**: Ice Cream Cone Hat, Wood Pigeon (R), Red Fox (R), Peachick (N), Peachick | **swietx**: Amami Rabbit (M) |
+| 21:00 | **dimon221221332**: Ride-A-Pet Potion | **NomZixxx**: Gemstone Egg ×2 |
+| 21:00 | **Ma_ngo15**: Candicorn (FR) | **Adamovicho0**: Rain Cloud Hat, Fly-A-Pet Potion, Lynx |
+| 21:00 | **jacobsocool022**: Balloon Unicorn (FR) | **Sebamobil789**: Giant Panda (FR), Frostbite Bear, Rose Dragon (NFR) |
+| 21:00 | **shainikss**: Fly-A-Pet Potion ×3 | **XxRobellalightxX**: Vanilla Penguin (N) |
+| 21:00 | **LeenHF02**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×9 | **PrisiGamernwn**: Turtle (FR) |
+| 21:00 | **showrtcake**: Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate ×2 | **H0LLYSHAUL**: Santa Hat |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
