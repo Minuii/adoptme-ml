@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 00:46 UTC by the scrape workflow._
+_Updated 2026-11-30 00:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 00:46 UTC by the scrape workflow._
 | amvgg | 20 | 27,650 | 2026-11-30T00:45 |
 | elve | 20 | 6,841 | 2026-11-30T00:46 |
 
-## AMVGG completed trades: 87,929 total
+## AMVGG completed trades: 87,995 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 135 |
+| 2026-11-30 | 201 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 00:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:36 | **sngmn148**: Halloween White Skeleton Dog (MR), Hare (R), Swan | **vikwpy**: Goat (FR) |
-| 00:36 | **Mcdonaldsofaustralia**: Parrot (FR), Kangaroo (FR) | **Luhhxmel**: Crow (FR), Cow (FR) |
-| 00:36 | **Ducko_heh**: Mighty Haetyphoon Animated Sticker, Gemstone Egg, Admin Abuse Egg ×11, Admin Abuse Box ×2 | **toybeau772**: Dango Penguins |
-| 00:36 | **s_ixu**: Strawberry Shortcake Bat Dragon (FR) | **BEE_LUBA139**: Turtle (FR) ×2 |
-| 00:36 | **KatsuTatsuya**: Owl (FR), Cow (FR), Kangaroo (NFR) | **2creme1sucre**: Frost Dragon (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 00:36 | **hannawoo**: Flamingo (FR), Sakura Spirit (FR), Chicken (R) | **Irislikesyoufr**: Fairy Bat Dragon (FR) |
-| 00:36 | **jellofox2009**: Cattuccino (N) | **keiraff55**: Crystal Egg ×6 |
-| 00:36 | **addisonobvi12**: Cryptid (NFR) | **6ldmoney**: Puffin (MFR), Chameleon (MR), Copycat (MFR), Border Collie (NR) |
-| 00:36 | **crazi_kiid**: Winter Doe (MF) | **DoZZua**: Ride-A-Pet Potion ×4 |
-| 00:36 | **meg2270**: Sheeeeep (MFR) | **iLuvS4nrio**: Dragonfruit Fox (M), Hare (M) |
-| 00:36 | **toybeau772**: Husky | **Flamingo101312**: Pupcicle ×2, Snowball Pet |
-| 00:36 | **Maybeimnotbig**: Turtle (NFR), Kangaroo (NFR) ×2, Fairy Bat Dragon (FR), Turtle (FR), Candicorn (FR), Candicorn | **selldf323232**: Owl (FR) |
-| 00:36 | **Annegbe**: Peppermint Penguin (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **auzreti**: Lion (NFR) |
-| 00:36 | **ALV4RYTO**: Siamese Cat | **dnei30fast**: Fly-A-Pet Potion ×10 |
-| 00:36 | **cudipee**: Parrot (NR), Strawberry Shortcake Bat Dragon (NFR), Arctic Reindeer (FR), Unicorn Backpack, Meerkat | **Shadx_1553**: Owl (NFR) |
+| 00:55 | **Kuboyasu_saiki**: Giraffe (FR), Turtle (R), Mini Pig (FR), Flamingo | **blue82857**: Frost Dragon (NFR) |
+| 00:55 | **Banquitogamer025**: Cerberus (FR), Count Slothula | **Goodbyes26**: Ride-A-Pet Potion ×2 |
+| 00:55 | **fwthaclout**: Cryptid (FR), Goose (NFR), Fly-A-Pet Potion | **faikubjotch**: 2022 Birthday Party Hat, Turtle (FR) ×4, Turtle (R), 2022 Birthday Cake, Kangaroo (FR) |
+| 00:55 | **krxadm3**: Crystal Egg ×17 | **Hihihithere_D**: Ride-A-Pet Potion |
+| 00:55 | **XxSummerxX_0123**: Hooray Pink Mega Neon Paint | **strqwb3rriies**: Ride-A-Pet Potion |
+| 00:55 | **AmWillowHi**: Unicorn | **Deadpool9016555555**: Ride-A-Pet Potion |
+| 00:55 | **monte_mt3OwO**: Snow Monkey (FR), Pomeranian (M) | **ff_princesa2**: Polar Bear (R) |
+| 00:55 | **ContentOtter9075**: 2022 Birthday Confetti Cannon, Matcha Cat, Pancake Stack | **MckDull**: 2022 Birthday Cake |
+| 00:55 | **uglyaaaron**: Mermicorn (MFR) | **Berryavenueslag**: Owl (FR), Werewolf (NFR), Copycat, Lava Wolf (MFR), 2022 Birthday Party Horn |
+| 00:55 | **bubblesisnotpink**: Owlbear (R), Chihuahua (N), Snowball Pet | **Obvst4r12**: Christmas Pudding Pup (FR) |
+| 00:55 | **manucraftyt01tina**: Fly-A-Pet Potion ×2, Gemstone Egg | **Princesitasofia979**: Nessie |
+| 00:51 | **Robillionnaire**: Lion Cub (MFR), Ballet Swan (MFR), Flaming Fox (MFR) | **atracttion**: Cow (MFR), Border Collie (R) |
+| 00:51 | **XzDanc3ryFDanc3rfzX1**: Gingerbread Mansion ×2, Royal Egg ×4 | **mii_1311**: Fly-A-Pet Potion |
+| 00:51 | **endgame0551**: Crow (FR), Skelicorn, Fire Stallion, Gemstone Egg | **sww_tea**: Evil Unicorn (FR), Turtle (FR), Kangaroo (FR), Fly-A-Pet Potion ×4 |
+| 00:51 | **XzDanc3ryFDanc3rfzX1**: Gingerbread Mansion ×2, Royal Egg ×4 | **mii_1311**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
