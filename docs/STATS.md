@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 05:25 UTC by the scrape workflow._
+_Updated 2026-11-30 05:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 05:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 32,352 | 2026-11-30T05:15 |
-| elve | 20 | 8,020 | 2026-11-30T05:16 |
+| amvgg | 20 | 32,597 | 2026-11-30T05:30 |
+| elve | 20 | 8,078 | 2026-11-30T05:31 |
 
-## AMVGG completed trades: 88,751 total
+## AMVGG completed trades: 88,761 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 957 |
+| 2026-11-30 | 967 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 05:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:30 | **Jjang_987**: Ride-A-Pet Potion, Kiwi Kiwi, Pain au Chat | **Teach_baby**: Fly-A-Pet Potion |
+| 05:30 | **SirCartier410**: Chihuahua (M), Pain au Chat (M), Pterodactyl (MFR), Narwhal (MFR), Lunar Ox (MFR), Seahorse (MFR), Emu (MFR) | **weentur**: Cow (FR) |
+| 05:30 | **dedene123r32**: Cryptid (FR) | **NothingtoCowAdoptm24**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
+| 05:30 | **Lilyy_Lynd**: Stray Cat Dragon (N) | **NothingtoCowAdoptm24**: Ride-A-Pet Potion |
+| 05:30 | **quesidella**: Munchkin Cat (MFR), Dalmatian (FR), Tiny Wings | **Donteatmychicken61**: Balloon Unicorn (FR) |
+| 05:30 | **inquireese**: Cerberus (FR) | **piperthecat90**: Ride-A-Pet Potion ×2 |
+| 05:30 | **TheKindAndOnly**: Strawberry Shortcake Bat Dragon (FR) ×4 | **TiffanytOffcial**: Owl (FR) |
+| 05:30 | **Fernando_13146**: Jester Dragon (R) | **LovingZayn23**: Copycat (R) |
+| 05:30 | **luvyerh**: Cow (FR) | **JOVT9776**: Pig (FR), Pig ×2, Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×2 |
+| 05:30 | **Alexmaster0077**: Waffle Wyrm (M) | **Artem13Iv**: Pet Handler Pro Certificate |
 | 05:25 | **johnpatricktasunci16**: Crystal Egg ×18 | **4mihka24**: Admin Vision Cap |
 | 05:25 | **johnpatricktasunci16**: Crystal Egg ×18 | **Liaehgdnigwvhgsl**: Admin Vision Glasses |
 | 05:25 | **johnpatricktasunci16**: Crystal Egg ×18 | **miskajenejdruhyucet**: Chocolate Dutch Guinea Pig |
 | 05:25 | **0mgxsunnyyy**: Ride-A-Pet Potion | **hoyuwy21**: Crystal Egg ×18 |
 | 05:25 | **j2v73r**: Crocodile (NFR), Red Dutch Guinea Pig (NR), Rose Dragon (NFR), Purrowl | **Zage_16**: Arctic Dusk Dragon (MFR), Ride-A-Pet Potion |
-| 05:25 | **Nastik_My520**: Candicorn | **zxcullul**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×4, Sushi Penguin ×2 |
-| 05:25 | **ii_aldrin20**: Goose (FR) | **Babielily1**: Cow (FR), Ride-A-Pet Potion |
-| 05:25 | **nlsvaxs**: Unicorn Horn, Rain Cloud Hat, 2022 Birthday Cake, Ice Cream Cone Hat | **koeinaway1**: Rainbow Maker |
-| 05:25 | **AltAccount_AdoptMe02**: Rainbow Maker | **why0are0you0alive0**: Candicorn (NFR) |
-| 05:25 | **bluey_1826**: Ride-A-Pet Potion ×5 | **DylanTheWizards**: Head Chef |
-| 05:25 | **Chxssxn**: Pupcicle | **naddiasss**: Ride-A-Pet Potion |
-| 05:25 | **killerman_xd1**: Dragonfly ×12 | **Mnenormalno_0**: Ride-A-Pet Potion |
-| 05:21 | **vfiffj574**: Slime (MFR), Longhorn Cow (MFR), Pain au Chat ×4, Chimera | **Jwadd32**: Fleur De Ice (MFR), Sugar Glider, Ermine (MFR) |
-| 05:21 | **katakuri_RBL**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion | **ADOPMEBAT5**: Cow (R), Candicorn (R), Fly-A-Pet Potion ×3 |
-| 05:21 | **matveyprocota2212**: Lion Cub | **add_mantappp**: Haetyphoon |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
