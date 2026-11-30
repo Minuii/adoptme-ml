@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 02:46 UTC by the scrape workflow._
+_Updated 2026-11-30 02:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 02:46 UTC by the scrape workflow._
 | amvgg | 20 | 29,822 | 2026-11-30T02:45 |
 | elve | 20 | 7,392 | 2026-11-30T02:46 |
 
-## AMVGG completed trades: 88,334 total
+## AMVGG completed trades: 88,364 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 540 |
+| 2026-11-30 | 570 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 02:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:45 | **Heartz4_alizee**: Alley Cat (NR) ×2, Alley Cat (N), Dragonfruit Fox (NFR), Ride-A-Pet Potion ×3 | **Svnset_st4r2Xx**: Alley Cat (MFR) |
-| 02:45 | **aangelss11**: Kookaburra (NR) | **Shehatesme420**: Flash Weasel ×2 |
-| 02:45 | **franshesco305**: Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR), Shark Puppy, Field Mouse | **HuSkittle**: African Wild Dog (FR) |
-| 02:45 | **kammalammal**: Rain Cloud Hat | **curemysorrowsq**: Tortoiseshell Guinea Pig (FR) |
-| 02:45 | **Veinlxz**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **luxsdomain**: Kitty Bat (MFR) |
-| 02:45 | **GalaxyCat_X5**: Dango Penguins (N), Flying Fairy | **Hope0904**: Tiny Wings |
-| 02:45 | **c_ischeese**: Ride-A-Pet Potion, White Choccybunny (M) | **MINICHIPS2345**: Mongoose (NFR) |
-| 02:45 | **Zzanewen13**: Fairy Bat Dragon (FR), Harp Seal (MR), Werewolf (FR), Strawberry Shortcake Bat Dragon (NFR) | **Frs_88xx**: Parrot (FR) |
-| 02:45 | **1o5_aa**: Chihuahua | **Winter93879**: Ermine ×2 |
-| 02:45 | **ponyelgamer**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion, Kangaroo (FR) | **flower_1851**: Fairy Bat Dragon (FR) |
-| 02:45 | **PatoPollo7777**: Santa Hat ×2, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate, Kiwi Kiwi | **Emomusiclad21**: Jester Dragon (NFR) |
-| 02:45 | **doyourmathworks**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×12 | **miasuperq**: Turtle (FR) |
-| 02:45 | **levtristonho**: Alpaca (NFR), Alpaca (R), Alpaca, Munchkin Cat (NFR) | **0vjake**: Owl (FR) |
-| 02:45 | **sarahtalksstuff**: Dragonfly ×5, Basic Egg ×2 | **killer4256781**: Scarecrow (N), Zebra (N), Camel (N), Royal Egg |
-| 02:45 | **hxrry12345678**: Royal Palace Spaniel (MFR) | **liiylvm**: Dire Wolf (M), Husky, Copycat, Bandicoot (M), Retired Egg ×2, Otter (N), Arctic Hare |
+| 02:51 | **pawthetiic**: Jekyll Hydra (MFR), Kangaroo (FR) | **Enzolino_Fusarini3**: Cow (MFR), Puffin (MFR), Crow, Fly-A-Pet Potion |
+| 02:51 | **123luna958**: Yule Log Dog (R) | **XxzoeyxX553**: Fly-A-Pet Potion |
+| 02:51 | **NEC0T1N4**: Chocolate Chip Bat Dragon (FR) | **fhis64**: Albino Monkey (NFR) |
+| 02:51 | **winis3003**: Blue Dog (F) | **Wockillzzz2**: Fly-A-Pet Potion ×7 |
+| 02:51 | **purebelly**: Elephant (FR), Ride-A-Pet Potion ×2 | **cl4irdyc4t**: Kangaroo (FR) |
+| 02:51 | **Little_Skuz**: Strawberry Tortle (R), Fly-A-Pet Potion ×2 | **cl4irdyc4t**: Cabbit (FR) |
+| 02:51 | **Animedefense152**: Kangaroo (R), Lavender Dragon, Frost Fury, Naga Dragon (F), Guardian Lion (FR) | **cl4irdyc4t**: Strawberry Tortle (FR) |
+| 02:51 | **cutie021409**: Pupcicle ×2 | **1tsbraii**: Ride-A-Pet Potion ×2 |
+| 02:51 | **ydoch1213**: Harp Seal (MR), Strawberry Tortle, Vanilla Penguin (R), Love Letter, Butter Knife | **Inclemnc**: Strawberry Shortcake Bat Dragon (FR) |
+| 02:51 | **ReadyWest**: Shiver Wolf ×2 | **Wayda_Jaida**: Ride-A-Pet Potion |
+| 02:51 | **SoftyGirl371**: Candy Hare | **Wayda_Jaida**: Fly-A-Pet Potion |
+| 02:51 | **Samanthaai89**: Fly-A-Pet Potion | **Omqitzchloe123**: Mr. Whiskerpips (NR) |
+| 02:51 | **lxHatsunexl**: Hooray Pink Mega Neon Paint, Paint Sealer ×3 | **yrgirlknz**: Candyfloss Mega Neon Paint |
+| 02:51 | **islandicsinger**: Fallow Deer (MFR), Candicorn (NFR), Kangaroo (FR), Fallow Deer (FR), Ballet Swan ×4, Fly-A-Pet Potion, Ride-A-Pet Potion ×6 | **crybabydoIl**: Balloon Unicorn (FR) |
+| 02:51 | **Kobe242136**: Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion ×5 | **aliir1875**: Arctic Reindeer (FR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
