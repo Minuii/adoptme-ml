@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 04:41 UTC by the scrape workflow._
+_Updated 2026-11-30 04:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 04:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 31,586 | 2026-11-30T04:30 |
-| elve | 20 | 7,830 | 2026-11-30T04:31 |
+| amvgg | 20 | 31,833 | 2026-11-30T04:45 |
+| elve | 20 | 7,898 | 2026-11-30T04:46 |
 
-## AMVGG completed trades: 88,647 total
+## AMVGG completed trades: 88,658 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 853 |
+| 2026-11-30 | 864 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 04:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:45 | **starswirl_64**: Koi Carp ×4 | **RealVeronnisaa**: Ride-A-Pet Potion |
+| 04:45 | **Terranese**: Elf Hat | **kasita46**: Ride-A-Pet Potion ×2 |
+| 04:45 | **theseller63**: Frost Dragon (FR), Fly-A-Pet Potion ×2 | **jW54gJY35h6pO7X9N722**: Orchid Butterfly, Candicorn (NFR), Cow (R), Sugar Glider, Kangaroo (FR), Shark Puppy (R), Shark Puppy, Lavender Dragon (NFR), Pig (R), Christmas Pudding Pup (R), Christmas Pudding Pup, Copycat (FR), Moon Rabbit (N), Hare |
+| 04:45 | **hell0kittyl0verr1**: Cabbit (R) | **liavril**: Chocolate Dutch Guinea Pig (M) |
+| 04:45 | **IngoAlchemyPro**: Crystal Egg ×18 | **sjhaxbfieabzk**: Ride-A-Pet Potion |
+| 04:45 | **Yumi_Rose8**: Ride-A-Pet Potion ×2 | **crybabydoIl**: Cerberus (FR) |
+| 04:45 | **alleyrot**: Sushi Penguin (MR) | **HilmanMyPookie**: Bush Elephant (FR), Pet Handler Pro Certificate, Ride-A-Pet Potion |
+| 04:45 | **Yumi_Rose8**: Pet Handler Pro Certificate | **Stxrmy_Bbg**: Unicorn (FR) |
+| 04:45 | **Gabo_XD202**: Fly-A-Pet Potion | **Pro_QueenMr**: Wood Pigeon |
+| 04:45 | **bolsi_06**: Parrot (FR), Ride-A-Pet Potion | **Blake76947**: Balloon Unicorn (FR) |
+| 04:45 | **Idk_Duck1238**: Undead Elk (MFR) | **calvita682**: Haetyphoon |
 | 04:36 | **Vixh4sx**: Mummy Spider ×18 | **Clawsglitter**: Hippo |
 | 04:36 | **diana08759**: Hedgehog (FR), Matcha Cat (NFR) | **Y0Y4LUV**: Strawberry Shortcake Bat Dragon (NFR) |
 | 04:36 | **Boypizza132**: Mini Pig (R), Cow (FR), Peppermint Penguin (FR) | **HE4RTS_4CECE**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Kangaroo (R) |
 | 04:36 | **HazeFlash79_YT**: T-Rex, Dimorphodon, Flower Power Duckling ×2, Musk Ox ×2, Tasmanian Devil ×2, Gecko ×2, Flaming Zebra, King Bee, Leopard Cat ×2, Shadow Dragon Ducky | **Babyofy5**: Lamb (NFR) |
-| 04:36 | **mati08proo**: Toucan (M) | **Yumi_Rose8**: Ride-A-Pet Potion |
-| 04:36 | **syyworth**: Grim Dragon (FR), Grim Dragon (R), Skele-Rex (MFR), T-Rex (MFR), Winged Tiger, Arctic Fox (FR), Honey Badger (NR), Lion (FR), Golden Penguin (NFR), Zombie Buffalo (FR), Pirate Ghost Capuchin Monkey, 2022 Birthday Party Hat, Spinning Cat Animated Sticker, Fly-A-Pet Potion, Ride-A-Pet Potion | **leruval**: Owl (FR) |
-| 04:36 | **El_t1ntero**: Ride-A-Pet Potion | **nc_queponerrXD**: Unicorn |
-| 04:36 | **KingKnightCyb3r**: Turtle (R), Werewolf (FR), Albino Monkey (FR), Winged Tiger, Pig (FR), Pink Cat (FR), Copycat (NR), Polar Bear (NR), 2022 Birthday Party Hat | **Twinkle_Star00999**: Balloon Unicorn (FR) |
-| 04:36 | **KingKnightCyb3r**: Jester Dragon, Fly-A-Pet Potion, Aye Aye (M) | **obvits_asianaa**: Cozy Cabin |
-| 04:36 | **anyonecanwish**: Fairy Bat Dragon (NFR), Rose Dragon (NFR), Dancing Dragon (NFR), Brown Bear (NFR), Strawberry Tortle (R), Ride-A-Pet Potion | **maxi_musen12**: Giant Panda (FR) |
-| 04:36 | **EvaGoFi228**: Tarsier (MFR) | **Robloxiana_xxx2011**: Ride-A-Pet Potion ×9 |
-| 04:36 | **fefepandapro**: Pig, Arctic Fox, Chocolate Dutch Guinea Pig ×2 | **XKR1ST1NAxxx**: Candicorn (FR) |
-| 04:30 | **rawrvampy**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
-| 04:30 | **idarealbunny**: Candicorn, Fly-A-Pet Potion, Ram, French Bulldog | **kalil4456**: Siamese Cat |
-| 04:30 | **Killkillmaster2345**: Turtle (NFR), Fleur De Ice (MFR) | **fluffyunicorns_932**: Kookaburra (MFR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
