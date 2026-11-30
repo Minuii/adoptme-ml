@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 19:25 UTC by the scrape workflow._
+_Updated 2026-11-30 19:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 19:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 46,744 | 2026-11-30T19:15 |
-| elve | 20 | 11,454 | 2026-11-30T19:16 |
+| amvgg | 20 | 46,998 | 2026-11-30T19:30 |
+| elve | 20 | 11,518 | 2026-11-30T19:31 |
 
-## AMVGG completed trades: 91,665 total
+## AMVGG completed trades: 91,676 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 3,871 |
+| 2026-11-30 | 3,882 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 19:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 19:30 | **Nicckie_Min42**: Kangaroo (FR) ×2 | **otonite7**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 19:30 | **Dinkarrt**: Mini Pig (R), Crocodile (FR), Goat (R), Owlbear | **oogieboogie12305**: Rainbow Maker |
+| 19:30 | **FrostPixel5930**: Crystal Egg ×18 | **GLITTER_OTTERBOY**: Ride-A-Pet Potion |
+| 19:30 | **l_i8ra7**: Ride-A-Pet Potion | **timidkittiii**: Ram |
+| 19:30 | **Ez50**: Robin (MFR) | **pheadrus12**: Ride-A-Pet Potion ×4 |
+| 19:30 | **sjkshwiei**: Ride-A-Pet Potion ×6 | **nosy80578**: Albino Bat (N), Swan, Ice Moth Dragon (R), Llama (R) |
+| 19:30 | **stasa_90l**: Fly-A-Pet Potion | **ylyzacanete**: Hooray ×3 |
+| 19:30 | **heavilydream**: Crystal Egg ×10 | **Sofia0001d**: Gemstone Egg |
+| 19:30 | **itemhouse1**: Pig (FR) ×2, Fly-A-Pet Potion, Alicorn, Huntsman Robin ×2, Golden Tortoise Beetle, Three Blind Mice, Purrowl ×2 | **helloiam_spongebob**: Turtle (FR) |
+| 19:30 | **vvrtualsiin**: Retired Egg, Crystal Egg | **sara229p**: Ginger Cat, Pomeranian |
+| 19:30 | **vvaryaa58AaS**: Albino Monkey (FR), Dango Penguins (R) | **margini_mini**: Ring-Tailed Lemur (N) |
 | 19:25 | **GivinANDTakin**: Wolf (R), Kitty Bat, Bee (N) | **LunitaJere**: T-Rex (FR) |
 | 19:25 | **louusofefe**: Pupcicle (NFR), Kitsune (NF), Cattuccino (N), Huntsman Robin (FR) | **0Neizvestnost0**: Strawberry Shortcake Bat Dragon Backpack |
 | 19:25 | **maximishereyk1**: Strawberry Shortcake Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (R) ×2, Dalmatian (FR), Elephant (R) | **NoobMxtek**: Giraffe (FR) |
 | 19:25 | **LiekeLuvsWillow**: Ride-A-Pet Potion ×4 | **Aslyloving123**: Pain au Chat ×16 |
-| 19:25 | **DidIJustMakeThisAcc**: Fly-A-Pet Potion | **bocharkah**: Lunar Gold Tiger (N) |
-| 19:25 | **arturo7pose12345**: Guardian Lion (NFR) | **DidIJustMakeThisAcc**: Ride-A-Pet Potion ×4 |
-| 19:25 | **Xxskibidy67**: African Wild Dog (FR) | **SkaterPlayzQueen2016**: Cow (FR), Peppermint Penguin (FR), Peppermint Penguin (R), Chocolate Dutch Guinea Pig (MFR), Majestic Pony (N), Eggnog Hare (M) |
-| 19:25 | **ICanBeUrDog**: Fairytale Egg ×18 | **Nedji_hyuga123**: Paint Sealer |
-| 19:25 | **darkknight_7681**: Strawberry Tortle ×12 | **lelesayuru**: Frost Dragon (FR) |
-| 19:25 | **kourabies31415**: Horse (R), Shadow Dragon Ducky | **EJ_vbz**: Ride-A-Pet Potion |
-| 19:25 | **Lalisa_fan2005**: Gingerbread Mansion | **Ohanlonciara**: Christmas Pudding House |
-| 19:25 | **Koshka_Alinka8**: Fairy Bat Dragon (FR) | **MiLkas_20111**: Pink Cat (NFR), Fly-A-Pet Potion |
-| 19:25 | **YUKISECUNDAR**: Dire Wolf (M), Gumball Caterpillar (M), Spring Bunny Feet | **teddybear13842**: Jester Dragon |
-| 19:25 | **keiraff55**: Fly-A-Pet Potion ×15, Ride-A-Pet Potion | **cbmelissa**: Munchkin Cat (N) |
-| 19:25 | **summerg6mes**: Lion Cub (R), Field Mouse (R), Ride-A-Pet Potion | **Mrs_tomat1**: Border Collie |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
