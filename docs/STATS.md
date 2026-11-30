@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 20:16 UTC by the scrape workflow._
+_Updated 2026-11-30 20:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 20:16 UTC by the scrape workflow._
 | amvgg | 20 | 47,806 | 2026-11-30T20:15 |
 | elve | 20 | 11,710 | 2026-11-30T20:15 |
 
-## AMVGG completed trades: 91,872 total
+## AMVGG completed trades: 91,895 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 4,078 |
+| 2026-11-30 | 4,101 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 20:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:15 | **22medaa**: Cryptid (FR) | **ur_fathergone00**: Strawberry Shortcake Bat Dragon (NFR) |
-| 20:15 | **00iAngell**: Unicorn (MFR), Ghostly Cat (MFR), Ride-A-Pet Potion ×3, Amethyst Skies Mega Neon Paint | **amvggalt1**: Turtle (FR) |
-| 20:15 | **signature0500**: Turtle (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Pet Handler Pro Certificate | **Speeddrawaccaount2**: Peppermint Penguin (FR) |
-| 20:15 | **jammy_doodger**: Parrot (FR), Hedgehog (FR), Copycat, Rock (MFR), Caramelgeist (M), Catte, Count Slothula, Stray Cat Dragon ×3 | **XxAl4nbadxX**: Frost Dragon (FR) |
-| 20:15 | **Gabbie_xxx17**: Hedgehog (R), Strawberry Shortcake Bat Dragon (FR), Tiny Wings, Turtle (FR) | **p_awth**: Balloon Unicorn (FR) |
-| 20:15 | **PUBO_66615**: Choco Penguin (N) | **x1Oray**: Albino Bat (R) |
-| 20:15 | **bolzani001111**: Haetyphoon ×9 | **inputw**: Chocolate Chip Bat Dragon (FR) |
-| 20:15 | **silentscenes**: Chocolate Chip Bat Dragon (R), Cabbit | **vorvara161**: Fairy Bat Dragon (NFR) |
-| 20:15 | **MoziBrasia**: Ride-A-Pet Potion | **mochi_241208**: Crystal Egg ×15 |
-| 20:15 | **elizaz2zombi**: Spring Bunny Hood, Reindeer Stroller | **xtansdoll**: S'mores Raccoon (NFR) |
-| 20:15 | **Averymprincess27**: Ride-A-Pet Potion | **Sonya73p**: Tutu |
-| 20:15 | **st_ellaq1**: Bee (MFR), German Shepherd (M), Golden Rat (MFR), Ride-A-Pet Potion | **Gretavorxd**: Strawberry Shortcake Bat Dragon (FR) |
-| 20:15 | **RiderSilverFox**: Crystal Egg ×17 | **Alaska_rdx**: Ride-A-Pet Potion |
-| 20:15 | **MarJle1n**: Ghostly Cat (N), Urchin (N) | **Dash_2023crashh**: Ride-A-Pet Potion |
-| 20:15 | **aleem13u**: Daisymobile, Purrowl (N) | **Mizumi_yiku**: Ride-A-Pet Potion |
+| 20:25 | **Yanadanilova12**: Kangaroo (FR), Ride-A-Pet Potion ×2 | **crybabydoIl**: Siamese Cat |
+| 20:25 | **bubbleaxolot**: Arctic Reindeer | **bellaplaysadoptme_ew**: Dragonfruit Fox (MFR), Castle Hermit Crab (MFR), Great Pyrenees (M), Latte Kitsune, Cerberus |
+| 20:25 | **ButterMjlk**: Picnic Basket | **sleep_k1ttxy**: Strawberry Shortcake Bow |
+| 20:25 | **andro012233**: Ride-A-Pet Potion | **DuccNuclear**: Gemstone Egg ×2 |
+| 20:25 | **NICKLEMEILLEUR3**: Winged Tiger (NFR), Moose Calf, Chocolate Dutch Guinea Pig | **hhhauntedddd**: Siamese Cat (NFR) |
+| 20:25 | **Calughm**: Fly-A-Pet Potion ×18 | **KotMonster7**: Unicorn Horn, Elephant (FR) |
+| 20:25 | **IconsChew**: Fairy Bat Dragon (FR), Thunderfisher (M) ×2 | **luciano230409**: Cherry-On-Top |
+| 20:25 | **1tsbraii**: Chihuahua (MFR), Ghost Dog (MFR), Ghostly Cat (MFR), Ride-A-Pet Potion ×3 | **mazellowwyay**: Alpaca (R) |
+| 20:25 | **Frs_88xx**: Gemstone Egg, Spinning Teacup Vehicle | **qwelxzz**: Gingerbread Mansion |
+| 20:25 | **longletterstoyou**: Cow (FR), Tiny Wings | **anutik_awesome**: Lava Wolf (MFR), Unicorn Backpack, Spring Bunny Hood |
+| 20:25 | **VICTOR_AV01**: Goldhorn (NFR) | **Smookgans**: Green Butterfly (NFR) |
+| 20:25 | **Bby_Jxyden**: Groundhog | **itssuu_k**: Aurora Fox |
+| 20:25 | **Sarahi23685**: Pain au Chat ×16, Kiwi Kiwi | **a3cxrsed**: Pain au Chat (M) |
+| 20:25 | **Kotosonoha**: Aurora Fox (MFR), Elephant (FR), Crocodile (FR) ×2, Mermicorn (R), Criosphinx (NR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Eddensss**: Crow (FR) |
+| 20:25 | **saturnestee**: Cryptid (MFR), 2022 Birthday Party Hat | **Sandy_56780**: Goose (MFR), Sugar Glider (MFR), Majestic Pony (MFR), Cow (NFR), Goose (FR), Lion Cub (MFR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
