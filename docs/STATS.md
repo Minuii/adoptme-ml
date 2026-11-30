@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 00:01 UTC by the scrape workflow._
+_Updated 2026-11-30 00:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 00:01 UTC by the scrape workflow._
 | amvgg | 20 | 26,824 | 2026-11-30T00:00 |
 | elve | 20 | 6,690 | 2026-11-30T00:01 |
 
-## AMVGG completed trades: 87,813 total
+## AMVGG completed trades: 87,840 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 19 |
+| 2026-11-30 | 46 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 00:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:00 | **TheGamerNoob555Xd**: Fairy Bat Dragon (FR) ×3, Pet Handler Pro Certificate | **JN_Justamobileplayer**: Goose (NFR) |
-| 00:00 | **B282728**: Strawberry Shortcake Bat Dragon (FR) ×2, Therapy Dog (M), Strawberry Shortcake Bat Dragon Backpack | **Adoptmetakc**: Haetae (FR) |
-| 00:00 | **smooike**: Crystal Egg ×18 | **univrsegirl28**: Ride-A-Pet Potion |
-| 00:00 | **soy_peludito**: Ride-A-Pet Potion, Nature's Crown, Dragon (FR) | **Yumi_Rose8**: Pet Handler Pro Certificate |
-| 00:00 | **Ddwkfmr**: Frost Fury (FR), Shrew (FR) | **345_Dasha345**: Arctic Fox (FR), Ride-A-Pet Potion ×2 |
-| 00:00 | **endgame0551**: Bat Dragon (FR) | **tigre3025**: Owl (FR), Fairy Bat Dragon (NFR) ×2, Turtle (MFR), Kangaroo (NFR), Turtle (FR) ×3, Candyfloss Chick (R), Cow (FR) ×2, Cow (NFR) ×2, Goose (R) |
-| 00:00 | **Deamh_1**: Cherry Blossom Hang Glider, Golden Egg | **Shailyn09**: Fly-A-Pet Potion ×2, Glider |
-| 00:00 | **missy_Artz**: French Bulldog (M) | **Shailyn09**: Brown Springer Spaniel (MFR) |
-| 00:00 | **Kety222222222**: Ride-A-Pet Potion, Mochi Meow | **Wayda_Jaida**: Harp Seal |
-| 00:00 | **Jake_b071**: Cheetah (MFR), Llama (MFR), Mini Schnauzer (MFR), Black Springer Spaniel (MFR), Water Rabbit (MFR), Karate Gorilla (MFR), English Sheepdog (MFR), Vermilion Butterfly (MFR) | **tayspups**: Albino Monkey (MFR) |
-| 00:00 | **bunnszi**: Candyfloss Chick (R) | **dethxhellgrl**: Ride-A-Pet Potion ×18 |
-| 00:00 | **zephyrgoatt**: Tuxedo Cat (NR), Tuxedo Cat (N), 2022 Birthday Confetti Drape, 2022 Birthday 5 Badge | **catbonbon23**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion |
-| 00:00 | **cunlainy**: Sheeeeep (MFR), Goat (MFR), Candicorn (NR), Candicorn | **SiennaNugget56**: Frost Dragon (FR) |
-| 00:00 | **cunlainy**: Goat (MFR), Sheeeeep (MFR), Candicorn (NR), Candicorn (R) | **SiennaNugget56**: Frost Dragon (FR) |
-| 00:00 | **hs3231**: Musk Ox, Chihuahua, Hooray Pink Mega Neon Paint, Electric Tide Mega Neon Paint | **littlefelonies**: Fly-A-Pet Potion |
+| 00:11 | **krxadm3**: Crystal Egg ×17 | **Wayda_Jaida**: Ride-A-Pet Potion |
+| 00:11 | **chapa4ka579**: Ostrich ×3, Tarsier ×2 | **Wayda_Jaida**: Fly-A-Pet Potion |
+| 00:11 | **Omar2002548**: Gemstone Egg | **Wayda_Jaida**: Crystal Egg ×9 |
+| 00:11 | **SadiSadie3**: Alley Cat (NFR), Crocodile (FR), Lion Cub (R), Ride-A-Pet Potion | **jebiilerium**: Cow (FR) |
+| 00:11 | **biirdyyy2**: Mini Pig (NFR) | **Banana_peanut67**: Honey Badger (MFR) |
+| 00:11 | **itscatnoirpeople**: Blazing Lion (MFR), Fly-A-Pet Potion ×4 | **nerdoitdabest**: Haetae (MFR), Halloween White Ghost Dragon (MFR), Werewolf (NFR), Jekyll Hydra (FR), Dango Penguins (MFR) ×2, Hero Gibbon (NFR), Hero Gibbon (N) ×2, Albino Monkey (FR) |
+| 00:11 | **Pinxiieeff**: Cryptid (FR) | **Ritzu_CX**: Chocolate Chip Bat Dragon (FR), Border Collie (FR), Flaming Fox (NR), Arctic Fox (FR), Kiwi Kiwi, German Shepherd (NFR) |
+| 00:11 | **Fox_micro9311**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Ladyromijuri**: Haetyphoon |
+| 00:11 | **leesoyul11111111**: Ride-A-Pet Potion | **22_jaydenx**: Burger Bear |
+| 00:11 | **shadowjacksoon73**: Haetyphoon | **Lunathegreek**: Copycat |
+| 00:11 | **HOWABOUT_NoORYesIDC**: Munchkin Cat (MR), Pig (R), Pancake Stack, Ride-A-Pet Potion ×2, Jester Dragon (NR), Jumpscare (M), Nutcracker Squirrel (N) | **SkaterPlayzQueen2016**: Peppermint Penguin (NFR) |
+| 00:11 | **silenceddfeelings**: Peachick, Retired Egg ×11 | **22_jaydenx**: Chihuahua |
+| 00:11 | **Angel_vibezx4**: Cow (FR) | **yeetimaheadout7**: Peppermint Penguin (FR) |
+| 00:11 | **hs3231**: Cauldron Stroller, Kangaroo Stroller, Choo Choo Train, Dogmobile, Postie Van | **dnei30fast**: Fly-A-Pet Potion |
+| 00:11 | **poohbear76838**: Kangaroo (FR) | **Nayah206**: Ride-A-Pet Potion ×18 |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
