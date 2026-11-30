@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 05:41 UTC by the scrape workflow._
+_Updated 2026-11-30 05:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 05:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 32,597 | 2026-11-30T05:30 |
-| elve | 20 | 8,078 | 2026-11-30T05:31 |
+| amvgg | 20 | 32,840 | 2026-11-30T05:45 |
+| elve | 20 | 8,140 | 2026-11-30T05:46 |
 
-## AMVGG completed trades: 88,799 total
+## AMVGG completed trades: 88,800 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 1,005 |
+| 2026-11-30 | 1,006 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,6 +39,7 @@ _Updated 2026-11-30 05:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:45 | **HEARTS4_MELAINE**: Copycat (MFR) | **podotrain**: Dragonfruit Fox (MFR), Glormy Hound (MFR) |
 | 05:41 | **inquireese**: Unicorn, Ride-A-Pet Potion, Alicorn ×2 | **trulyyoliv**: Amami Rabbit (N) |
 | 05:41 | **ILuvTradingInRoblox**: Husky (MFR) | **harpsealpaws**: Peppermint Penguin (FR) |
 | 05:41 | **wolf20302035**: Turtle (NFR), Gingerbread Mansion | **s_ixu**: Turtle (FR) ×2 |
@@ -53,7 +54,6 @@ _Updated 2026-11-30 05:41 UTC by the scrape workflow._
 | 05:41 | **Robloxiana_xxx2011**: Arctic Reindeer (FR) | **maxi_musen12**: Chocolate Chip Bat Dragon (FR), Haetyphoon (FR), Aurora Fox (FR) |
 | 05:41 | **janidabarney**: Panda (MFR), Mirai Moth (MR), Ride-A-Pet Potion ×3 | **XiuLi1234**: Fairy Bat Dragon (FR) |
 | 05:41 | **Pulseq3Void63Echo174**: Count Slothula ×2 | **SapoCuliao29**: Sushi Penguin |
-| 05:41 | **Deamh_1**: Count Slothula (M), Santa Hat, Brown Bear, Shrew (R), Sugar Skull Potion, Unicorn ×2, Unicorn Stroller, General Sheepdog (N), Shadow Dragon Ducky (N), Jeff's Nametag, Banana Hat, Dogmobile, Alien Eyes Hat, Husky Sled, Cat Plush, Strawberry Stroller, Frostbite Bear and Cub Animated Sticker | **st1assda**: Chocolate Chip Bat Dragon (FR), Yule Log Dog, Chocolate Chow-Chow, Kitty Biscuit, River, Eggnog Dog |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
