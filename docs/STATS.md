@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 03:01 UTC by the scrape workflow._
+_Updated 2026-11-30 03:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 03:01 UTC by the scrape workflow._
 | amvgg | 20 | 30,098 | 2026-11-30T03:00 |
 | elve | 20 | 7,458 | 2026-11-30T03:01 |
 
-## AMVGG completed trades: 88,383 total
+## AMVGG completed trades: 88,410 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 589 |
+| 2026-11-30 | 616 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 03:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:00 | **IDFeelAnything**: Fly-A-Pet Potion, Crystal Egg | **123luna958**: Swan |
-| 03:00 | **Num1BakuDekushipper**: Admin Abuse Egg ×18 | **rebootpablo**: Ride-A-Pet Potion |
-| 03:00 | **Diashka_avika**: Gemstone Egg ×2, Fairytale Egg ×2 | **rebootpablo**: Ride-A-Pet Potion |
-| 03:00 | **xvanillaangels**: Border Collie (MFR) | **human4691236**: Cryptid (FR), Strawberry Shortcake Bat Dragon (FR) |
-| 03:00 | **atracttion**: Bunny Carriage, Snowball Pet (NFR) | **13kdiino**: 2022 Birthday Party Horn |
-| 03:00 | **ZakeOnceTwice**: Haetyphoon ×2 | **Idk_Duck1238**: Ankylosaurus (MFR) |
-| 03:00 | **CloudAMs**: Crystal Egg ×18 | **vaIxhrtz**: Ride-A-Pet Potion |
-| 03:00 | **Francescabionic**: Cerberus (NFR), Frost Fury (FR) | **startadm0**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×9 |
-| 03:00 | **j2v73r**: Kangaroo (FR) ×2, Candicorn (FR), Polar Bear (NFR) | **ShadowYTW**: Arctic Dusk Dragon (MFR) |
-| 03:00 | **Marilynbrandt662**: Owl (FR), Dango Penguins (MFR), Copycat (N) | **divineproblem**: Frost Dragon (FR) |
-| 03:00 | **4rtBl0ck**: Cow (R), Puffin (NFR) | **BasicWeather**: Chocolate Chip Bat Dragon (FR) |
-| 03:00 | **donnotinteract**: Munchkin Cat (MFR) | **Lda280**: Cow (FR), Arctic Fox (FR), Panda (NFR), Arctic Fox, Sugar Glider (R), Christmas Pudding Pup (R) |
-| 03:00 | **idarealbunny**: Copycat, Lynx | **nezvk0_chqn**: Harp Seal (N) |
-| 03:00 | **Giannlezzz**: Cuddly Candle (FR) | **FAIRY_264**: Crystal Egg ×18 |
-| 03:00 | **cupcakesandbunni**: Latte Kitsune (NFR), Water Rabbit (N), Amami Rabbit (N), Cotton Candy Hat, Flower Monocle, Chocolate Chip Bat Dragon Backpack, Ermine (M), Spring Bunny Nose | **sjkshwiei**: Sheeeeep (NFR) |
+| 03:11 | **Svdanurrr**: Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR), Hare (MFR), Harp Seal (MFR), Lion Cub (FR) | **baddieIuke**: Ballet Swan (MFR), Jester Dragon (MFR), Silverback Gorilla (MFR) |
+| 03:11 | **ANNAPAGAME**: Candicorn (FR), Fairy Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **vaporeonxD300**: Turtle (FR) ×2 |
+| 03:11 | **Tsukkii_0011**: Alley Cat | **Patricialxser**: Bunny Swirl (NFR) |
+| 03:11 | **ZakeOnceTwice**: Haetyphoon | **Jays_alee**: Hamster (MFR) |
+| 03:11 | **ICholestrol**: Angus Cow ×8, Amber Butterfly ×10 | **22_jaydenx**: Ride-A-Pet Potion |
+| 03:11 | **Wasguckstdutd**: Fairy Bat Dragon (FR), Candicorn, Sea Turtle (MFR), Copycat, Rosy Maple Moth (N), Dragonfruit Fox, Ride-A-Pet Potion | **LunaLoveRoblox212**: Strawberry Shortcake Bat Dragon |
+| 03:11 | **Cutie_wolfie20**: Candicorn (NFR), Dango Penguins (N) | **AngieYT4759**: Candicorn, Arctic Fox (R), Border Collie (FR), Shark Puppy (R) |
+| 03:11 | **Scarrscarrscar**: French Bulldog (MR), Fly-A-Pet Potion, Banded Palm Civet (M) | **dmdrk_03**: Puffer Fish (MFR) |
+| 03:11 | **kecoze**: Fairy Bat Dragon (FR) | **Cute_moonXo2**: Fly-A-Pet Potion ×14, Ride-A-Pet Potion |
+| 03:11 | **yupitaa1**: Mini Pig (NFR), Mule (N), Pancake Stack | **Astr0_ooo**: Peppermint Penguin (NR) |
+| 03:11 | **MOPKOBKA_055**: Chocolate Chip Bat Dragon (FR), Unicorn Horn, Water Rabbit | **meowxik1**: Munchkin Cat (MFR) |
+| 03:11 | **Sofi02575**: Ballet Swan (MFR) | **Eddensss**: Fallow Deer (MFR) |
+| 03:11 | **beearc_c**: Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (NFR) ×3, Tiny Wings | **LeedleX_X**: Frost Dragon (FR) |
+| 03:11 | **pypsikpro_9**: Urban Egg, Eggnog Dog | **dummy_p1nk1tty**: Chocolate Chip Bat Dragon Backpack |
+| 03:11 | **zlizyl**: Matcha Cat (NFR), Matcha Cat | **yeetimaheadout7**: Candicorn ×2 |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
