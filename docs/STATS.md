@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 05:11 UTC by the scrape workflow._
+_Updated 2026-11-30 05:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 05:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 32,105 | 2026-11-30T05:00 |
-| elve | 20 | 7,989 | 2026-11-30T05:01 |
+| amvgg | 20 | 32,352 | 2026-11-30T05:15 |
+| elve | 20 | 8,020 | 2026-11-30T05:16 |
 
-## AMVGG completed trades: 88,716 total
+## AMVGG completed trades: 88,731 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 922 |
+| 2026-11-30 | 937 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 05:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:06 | **HunterNeon63**: Albino Bat | **marichuytps**: Star Sunglasses |
-| 05:06 | **Pinkmalinky123**: Musk Ox (MFR) | **calvita682**: Tasmanian Devil (MFR) |
-| 05:06 | **CREEPFROMTHECELLAR**: Siamese Cat (MFR), Munchkin Cat (NFR), Chocolate Chip Bat Dragon (FR), Alpaca (NFR), Hedgehog (NFR), Werewolf | **vika000rrr**: Shadow Dragon (FR) |
-| 05:06 | **riv6n**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion | **Mashka02015**: Candicorn |
-| 05:06 | **AseesCr7GoesBoom**: Hedgehog (FR) ×3, Hedgehog, Fairy Bat Dragon (FR) | **pedrobeteir0**: Strawberry Tortle (MFR) |
-| 05:06 | **RAiishiN3**: Arctic Fox | **addmysecondaccount**: Kiwi Kiwi, Pain au Chat ×5, Chihuahua ×4, Ride-A-Pet Potion ×4 |
-| 05:06 | **cqz4sh**: Kid Goat (MR) | **scarlett14644**: Unicorn (FR) |
-| 05:06 | **Geekedwrld**: Frost Dragon (FR) | **DylanTheWizards**: Winged Tiger (MFR), Turtle (FR) ×2, Peppermint Penguin (R) |
-| 05:06 | **rainthatxx**: Goose (FR) | **harpsealpaws**: Halo |
-| 05:06 | **Hannah_MI989**: Frost Phoenix (NFR), Puppy Plush | **Dark_ch0c0lat**: Frost Phoenix (N), Sushi Penguin |
-| 05:06 | **DylanTheWizards**: Rainbow Stroller | **XxlambadguyxX**: Ride-A-Pet Potion |
-| 05:06 | **Tigrlutim**: S'mores Raccoon (NFR) | **Fatykawaixd**: Fly-A-Pet Potion ×2, Pain au Chat (N) |
-| 05:06 | **CloudyFalconpro4**: Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion ×5, Dodo (NFR) | **Altaccfortrading_adm**: Bush Elephant (NFR) |
-| 05:06 | **hoyuwy21**: Crystal Egg ×18 | **beemyourgumm**: Ride-A-Pet Potion |
-| 05:06 | **itzhappy999**: Cow (NFR), Icy Porcupine (M) | **j2v73r**: Dalmatian (FR) |
+| 05:15 | **MoMtobias**: Therapy Dog, Rabbit (M), Snow Leopard, Cute-A-Cabra | **jam0khurt**: Ride-A-Pet Potion |
+| 05:15 | **KazumiiDump**: Ride-A-Pet Potion | **hoyuwy21**: Crystal Egg ×18 |
+| 05:15 | **rainthatxx**: Ballet Swan (MFR) | **BhaabieeRaaii**: Arctic Fox (MFR) |
+| 05:15 | **cynorp_gaming060**: Candicorn (R), Jester Dragon (R), Jester Dragon | **meowyippee3001**: Strawberry Tortle (R) |
+| 05:15 | **kobiunicorn**: Unicorn Horn, Red Dutch Guinea Pig | **ellielielielieee**: 2022 Birthday Party Hat |
+| 05:15 | **guillemoran**: Phantom Dragon (MFR), Undead Jousting Horse (MFR) | **Kagem1_rbx**: Shadow Dragon (FR) |
+| 05:15 | **Yzoox7**: Strawberry Shortcake Bat Dragon (FR) ×4 | **Stilver**: Owl |
+| 05:15 | **puravida456789**: Arctic Reindeer (FR), Honey Badger (R) | **lushlyr**: Hot Doggo (FR), Flamingo (R), Elephant (FR) |
+| 05:15 | **1LYELLAAXO**: Zombie Wolf (MFR) | **eliasjosh8**: Harp Seal (MFR) |
+| 05:15 | **julianykarinne8**: Goose (FR), Lion Cub (NR), Kangaroo (FR), Elephant (R), Alley Cat (NFR), Munchkin Cat (R), Pink Cat (FR), Pig, Pink Cat (R), Pink Cat ×2, Aestus (R), Dango Penguins, Fly-A-Pet Potion | **leruval**: Parrot (FR) |
+| 05:15 | **hefeltsafe**: Retired Egg ×6 | **NariMarryMee**: Galapagos Sea Lion ×2 |
+| 05:15 | **ZakeOnceTwice**: Haetyphoon ×2 | **edie_4ka**: Merry Mistletroll (MR) |
+| 05:15 | **maks070706**: Pet Handler Pro Certificate ×2 | **Candidacy187**: Ride-A-Pet Potion ×4 |
+| 05:15 | **EJ_vbz**: Ride-A-Pet Potion, Rabbit (N) | **rslynxq**: Wyvern (N) |
+| 05:15 | **floriiviaa**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon, Siamese Cat (FR), Turtle (FR), Candyfloss Chick (FR), Parrot (FR), Jellyfish (NFR), Shark Puppy (FR), Crocodile (R) | **Thefouroses**: Giraffe (FR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
