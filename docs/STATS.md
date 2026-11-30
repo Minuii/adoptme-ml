@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 18:11 UTC by the scrape workflow._
+_Updated 2026-11-30 18:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 18:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 45,418 | 2026-11-30T18:00 |
-| elve | 20 | 11,160 | 2026-11-30T18:01 |
+| amvgg | 20 | 45,678 | 2026-11-30T18:15 |
+| elve | 20 | 11,181 | 2026-11-30T18:16 |
 
-## AMVGG completed trades: 91,312 total
+## AMVGG completed trades: 91,353 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 3,518 |
+| 2026-11-30 | 3,559 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 18:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:11 | **zpro_jumpeur**: Pet Handler Pro Certificate ×2 | **LaymushkaUwU**: Fly-A-Pet Potion ×2 |
-| 18:11 | **BALLERINA_EMI**: Chihuahua ×2, Hooray ×3 | **ylyzacanete**: Fly-A-Pet Potion |
-| 18:11 | **Krismasterdang**: Turtle (FR) ×3, Elephant (R), Crocodile (R) | **beautiful_moonUwU1**: Evil Unicorn (FR) |
-| 18:11 | **black5786t**: Crow (NFR), Turtle (FR), Kangaroo (FR) ×5, Lion (FR), Ride-A-Pet Potion, Dog Backpack | **W1NT3R_991224**: Frost Dragon (NFR) |
-| 18:11 | **KBAC_KOLA0**: Well, Actually Walrus Sticker, Berry Cool Cube | **11kiradog**: Ride-A-Pet Potion |
-| 18:11 | **LiekeLuvsWillow**: Turtle (FR) | **Aslyloving123**: Shark Puppy, Ride-A-Pet Potion ×13, Canadian Goose, Deathstalker Scorpion |
-| 18:11 | **ithGrts_tt**: Lion (FR), Matcha Cat (NFR) | **lenyvai2010pro**: Hot Doggo (FR) |
-| 18:11 | **NotSweatyOnion**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×2 | **Vitek_228666**: Turtle |
-| 18:11 | **yodewrong**: Arctic Reindeer (FR), Unicorn (N), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 | **Roblox_queenka467**: Dalmatian (FR) |
-| 18:11 | **Vitek_228666**: Kangaroo (FR) | **AzamatR11**: Ride-A-Pet Potion ×17 |
-| 18:11 | **XxkfirxbushxX**: Christmas Pudding Pup (MFR), Arctic Reindeer (MFR), Alpaca (MFR), Red Squirrel (MR) | **Cinzsins**: Bat Dragon (FR) |
-| 18:11 | **mistletwirl**: Fly-A-Pet Potion | **Viktoria_11942**: Stitches (M) |
-| 18:11 | **rrnmaaaa**: Ride-A-Pet Potion ×2 | **XxOmgItsFrankie**: Dango Penguins |
-| 18:11 | **qwtalia**: Fly-A-Pet Potion | **Trixcaughtlackin**: Pain au Chat ×8 |
-| 18:11 | **Lamas956**: Chocolate Chip Bat Dragon (FR), Siamese Cat (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Booriq**: Dalmatian (FR) |
+| 18:15 | **Finnles_duck**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion | **Dwolify**: Matcha Cat, Pig (NR), Siamese Cat (FR) |
+| 18:15 | **ilovehorror12346**: Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR) ×2, Flamingo, Christmas Egg | **NoobMxtek**: Owl (FR) |
+| 18:15 | **DylanTheWizards**: Banana Car ×2 | **Kvetka198**: Ride-A-Pet Potion |
+| 18:15 | **amykitten7**: Otter ×2 | **khalisa5B**: Parakeet |
+| 18:15 | **C0PHYAK**: Fairy Bat Dragon (FR) ×3, Fairy Bat Dragon (NR), Kangaroo (R), Dango Penguins ×2 | **evilbo444**: Balloon Unicorn (FR) |
+| 18:15 | **Malinamyn**: Pink Cat (FR) | **Dianatorgoo**: Arctic Fox (R) |
+| 18:15 | **Dianatorgoo**: Ride-A-Pet Potion ×15, Pet Handler Pro Certificate, Pupcicle | **BMWSHKA666**: Jester Dragon (FR), Arctic Fox (R), Flash Weasel |
+| 18:15 | **Duliang_angsohoy**: Sloth (R), Birthday Butterfly 2024 (R), Mexican Wolf (M), California Condor (M) | **Dianatorgoo**: Pet Handler Pro Certificate |
+| 18:15 | **cursedqxxx**: Ride-A-Pet Potion ×2 | **Rawyoubro11**: Dragonfruit Fox |
+| 18:15 | **ZockerCelina_20**: Sugar Glider (FR) | **Diana_play137**: Lion (FR), Munchkin Cat (FR), Bunny Swirl (NFR) |
+| 18:15 | **Snickers_prodigy**: Pain au Chat ×4 | **Emma_Sofia52**: Ride-A-Pet Potion |
+| 18:15 | **Annegbe**: Fly-A-Pet Potion ×5 | **jandabi2006**: Tiny Wings |
+| 18:15 | **otonite7**: Haetyphoon (NFR), Zombie Buffalo (FR), Fly-A-Pet Potion | **xd4rkluvx**: Undead Jousting Horse (R) |
+| 18:15 | **Coolhanan2**: Ride-A-Pet Potion | **MiLkas_20111**: Hooray, Boohoo |
+| 18:15 | **R_mane444**: Spring Bunny Hood, Spring Bunny Nose, Bat Wings, Aviator Hat, Jetpack, Strawberry Shortcake Bow, Tutu, Firey Aura, Back Taco, Fishbone Badge, Cute-A-Cabra (MR), Weevil (M) | **winwex_rabbit**: Werewolf (R) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
