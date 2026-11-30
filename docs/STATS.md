@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 01:55 UTC by the scrape workflow._
+_Updated 2026-11-30 02:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 01:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 28,723 | 2026-11-30T01:45 |
-| elve | 20 | 7,105 | 2026-11-30T01:46 |
+| amvgg | 20 | 28,997 | 2026-11-30T02:00 |
+| elve | 20 | 7,185 | 2026-11-30T02:01 |
 
-## AMVGG completed trades: 88,178 total
+## AMVGG completed trades: 88,196 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 384 |
+| 2026-11-30 | 402 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 01:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:55 | **Auds191102**: Ballet Swan (MFR) | **Anjel0395**: Ring-Tailed Lemur (MFR) |
-| 01:55 | **heavilydream**: Crystal Egg ×10 | **Omar2002548**: Gemstone Egg |
-| 01:55 | **VenusD7607**: Alpaca (FR), Pig (R) | **rinconbrandon2012**: Mini Pig (FR) |
-| 01:55 | **Darknesskiller2504**: Chocolate Chip Bat Dragon (FR) | **Tuminionsitoxd123**: Mini Pig, Siamese Cat |
-| 01:55 | **Pao_ComRequeijaokkj**: Spring Bunny Hood | **CYB3R_S0ULZZZ**: Field Mouse |
-| 01:55 | **hanb3ki**: Parrot (FR), Evil Unicorn (FR) | **Mcdonaldsofaustralia**: Frost Dragon (FR) |
-| 01:55 | **Fantasticgameyy**: Puptune (MFR) | **Veinlxz**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 01:55 | **Epic777378**: Ride-A-Pet Potion ×4 | **elifanaekinci**: Pet Handler Pro Certificate ×2 |
-| 01:55 | **Anime_Fan244298**: Glyptodon Ducky (M), Bison (M) | **Dan9732224**: Ride-A-Pet Potion |
-| 01:55 | **hipiggyya**: Turtle (R) | **Miqaima_3**: Fallow Deer (NFR) |
-| 01:55 | **Kjbrwaeruertaea**: Ride-A-Pet Potion ×5 | **Amiyaki01**: Puffer Fish (NR) |
-| 01:55 | **sssouleatr**: Orange Butterfly (MFR), Matcha Cat, Kiwi Kiwi | **Laurinha_cake**: Hooray (MFR) |
-| 01:55 | **Xxskibidy67**: Chocolate Chip Bat Dragon (NFR), Arctic Reindeer (FR), Rain Cloud Hat | **robloxnaomi3**: Owl (FR) |
-| 01:55 | **bombasticbatti**: Bush Elephant (NFR), Alley Cat (MFR), Hot Doggo, Harp Seal (N) | **Finleyjxx**: Chocolate Chip Bat Dragon (NFR) |
-| 01:55 | **Gloria_Star03**: Lava Wolf | **xwifiskeletonxx**: Cotton Candy Hat, Fishbone Badge, Unfortunate Eyelashes |
+| 02:00 | **yelllley8**: Cow (FR), Fairy Bat Dragon (FR) | **Papitascongaseosa_xD**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×3 |
+| 02:00 | **Jasmineast081**: Dalmatian (FR), Dalmatian (R) | **ineedasnag**: African Wild Dog (FR) |
+| 02:00 | **hola03912**: Phoenix (NFR), Phoenix (NR), Sunrise Duckling (NR), Leopard Cat (M), Golden Tortoise Beetle (N), Mr. Whiskerpips (MR), 2021 Uplift Butterfly (MFR), Ermine (MR), Mochi Meow (M), Gumball Caterpillar (M), Gold Mahi Mahi (N), Cherub Chipmunk (M), Unicorn Ducky (MFR), Polar Bear, Ride-A-Pet Potion, Capricorn (F), Frost Phoenix (R), Chocolate Chow-Chow (R) | **xx_sunny2003**: Strawberry Shortcake Bat Dragon (FR) |
+| 02:00 | **Avlyxa**: Crystal Egg ×15, Admin Abuse Egg ×2 | **Laktozik1**: Unicorn |
+| 02:00 | **RiderSilverFox**: Crystal Egg ×17 | **xilawn2023**: Ride-A-Pet Potion |
+| 02:00 | **Omar2002548**: Arctic Dusk Dragon (FR) | **Antonipes**: Arctic Dusk Dragon |
+| 02:00 | **Addmyymain**: Frostbite Bear (R) | **imraulrawrr**: Fly-A-Pet Potion ×9 |
+| 02:00 | **aylacool45**: Strawberry Shortcake Bat Dragon (FR), Winged Tiger (FR) | **mister_bunny33xd**: Werewolf (FR), Candyfloss Chick (FR), Siamese Cat (FR) |
+| 02:00 | **azxpredxtorn**: Mini Pig (FR) | **Aguiemiliano6**: Fairy Bat Dragon, Jester Dragon (NR) |
+| 02:00 | **pollito26500**: Sea Angel (N), Nebula Snake, Garden Snake (R) | **XxSnowtinexX**: Pain au Chat ×3 |
+| 02:00 | **Cha13ty**: Brown Bear | **Vii_TheLittleZ0mbie**: Fly-A-Pet Potion ×2 |
+| 02:00 | **Simplyxgogs**: Dragonfruit Fox, Pomeranian (N) | **Vii_TheLittleZ0mbie**: Amami Rabbit (N) |
+| 02:00 | **ARIZONA_LEXIE**: Cupid Dragon | **QueenofNerdssss**: Toyshop House |
+| 02:00 | **Denki2237**: Brown Bear | **mito_ffx**: Red Dutch Guinea Pig |
+| 02:00 | **Shehatesme420**: Ride-A-Pet Potion ×4 | **zoan_00**: Moon Rabbit, Gingerbread Reindeer, Ghostly Cat, Chihuahua ×2, Mr. Whiskerpips, Peachick, Penguin, Cozy Mistletroll, Ladybug, Grave Owl, Headless Horse ×3 |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
