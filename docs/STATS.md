@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 12:41 UTC by the scrape workflow._
+_Updated 2026-11-30 12:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 12:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 39,640 | 2026-11-30T12:30 |
-| elve | 20 | 9,591 | 2026-11-30T12:31 |
+| amvgg | 20 | 39,883 | 2026-11-30T12:45 |
+| elve | 20 | 9,661 | 2026-11-30T12:46 |
 
-## AMVGG completed trades: 89,925 total
+## AMVGG completed trades: 89,932 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 2,131 |
+| 2026-11-30 | 2,138 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,6 +39,13 @@ _Updated 2026-11-30 12:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:45 | **ZakeOnceTwice**: Dango Penguins | **Pashok_q**: Fly-A-Pet Potion |
+| 12:45 | **Christmas12345604759**: Candicorn (R), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×9 | **RaxDel3**: Cow (R) |
+| 12:45 | **mambysx**: Ride-A-Pet Potion | **R0NHere**: Onza (M) |
+| 12:45 | **wragom_fikk**: Hooray | **Larry_stylinson91940**: Cake Friend |
+| 12:45 | **Kuinixz**: Chihuahua (N) | **ThisIsntMyAcc9**: Chocolate Dutch Guinea Pig |
+| 12:45 | **XxLipton_LemonxX**: Otter ×5 | **2046802**: Dog ×5 |
+| 12:45 | **probnotartoria**: Alley Cat (R) | **xiiiireh**: Strawberry Shortcake Bow, Flower Aura, Pink Butterfly Wings, Ride-A-Pet Potion, Rosy Maple Moth |
 | 12:41 | **DylanTheWizards**: Hoverboard, Choo Choo Train | **sleep_k1ttxy**: Ride-A-Pet Potion |
 | 12:41 | **MRBUST_MR**: Ride-A-Pet Potion, Unicorn | **nikai8huhu**: Unicorn (FR) |
 | 12:41 | **naturespiano**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
@@ -47,13 +54,6 @@ _Updated 2026-11-30 12:41 UTC by the scrape workflow._
 | 12:41 | **iris_chanSs**: Strawberry Shortcake Ducky (R), Strawberry Shortcake Bow | **neversshy**: Ride-A-Pet Potion |
 | 12:41 | **aristonamar231**: Silverback Gorilla (R) | **Alecsandra3107**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
 | 12:41 | **xXKlouieXx**: Pain au Chat | **Hqppy_D2y**: Gemstone Egg |
-| 12:41 | **GalaxyCat_X5**: Grim Dragon, 2022 Birthday Confetti Cannon | **Blueberry_mcdonald**: Cow (FR) |
-| 12:41 | **v6mpireeee**: Fairy Bat Dragon (FR) | **XxPrincessochkAxX**: Fly-A-Pet Potion ×14, Ride-A-Pet Potion |
-| 12:41 | **adorablylilyx**: Fallow Deer (MFR), Puffer Fish (MFR), Little Lamb (M), Chocolate Chip Bat Dragon Backpack | **mamawibi6772**: Hedgehog (FR) |
-| 12:36 | **valer_xixzzz**: S'mores Raccoon (NFR), Alley Cat (NR) | **lolmeits_lisa2**: Flaming Fox (NFR), Fly-A-Pet Potion ×2, Pet Handler Pro Certificate ×2 |
-| 12:36 | **redjuice362**: Flamingo (FR), Arctic Fox (R), River Otter (N) | **iaMatthieu1**: Fairy Bat Dragon (FR) |
-| 12:36 | **ilovetradingamvgg**: Giraffe (NFR), Owl (MFR), Cryptid (FR) | **Masnbobasn**: Giraffe (MFR) |
-| 12:36 | **RiderSilverFox**: Crystal Egg ×17 | **Sleepy_Sonya112**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
