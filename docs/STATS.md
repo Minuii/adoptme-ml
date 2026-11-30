@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 08:11 UTC by the scrape workflow._
+_Updated 2026-11-30 08:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 08:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 35,099 | 2026-11-30T08:00 |
-| elve | 20 | 8,598 | 2026-11-30T08:01 |
+| amvgg | 20 | 35,364 | 2026-11-30T08:15 |
+| elve | 20 | 8,624 | 2026-11-30T08:16 |
 
-## AMVGG completed trades: 89,148 total
+## AMVGG completed trades: 89,152 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 1,354 |
+| 2026-11-30 | 1,358 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,6 +39,10 @@ _Updated 2026-11-30 08:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:15 | **Ayoo_Lara**: Ballet Swan (MFR) | **atracttion**: Groundhog (NR), Flaming Fox (NFR), Dragonfruit Fox (NR), Black Springer Spaniel (NR), Kiwi (NR), Tuxedo Cat (N), Punk Pony (NR), Sprout Snail (NR), Nautilus (NR), Pupcicle (N) ×2, Burger Bear (NFR), Pet Handler Pro Certificate, Latte Kitsune (N), Zombie Wolf (NR) |
+| 08:15 | **matiBatian**: Mrs. Whiskerpips (MR) | **Weinerdogsocuteieat**: Fly-A-Pet Potion |
+| 08:15 | **Inganta07**: Fly-A-Pet Potion | **muniradypa**: Lavender Dragon |
+| 08:15 | **m4r4se**: 2022 Birthday Party Hat, Evil Unicorn (FR) | **antuco_tuco909**: Haetae (FR) |
 | 08:11 | **xiakusu**: Spring Bunny Nose | **89762348726379420839**: Cloud Wings |
 | 08:11 | **MYBB89**: Kitty Biscuit, Bunch Of Balloons | **vryxsian**: Gingerbread Mansion |
 | 08:11 | **Aslyloving123**: Mirai Moth, Maine Coon, Red Squirrel | **HOCOKKU**: Ride-A-Pet Potion |
@@ -50,10 +54,6 @@ _Updated 2026-11-30 08:11 UTC by the scrape workflow._
 | 08:11 | **Aceharper63**: Purrowl ×18 | **dimon221221332**: Fly-A-Pet Potion |
 | 08:11 | **STAZ638**: Count Slothula, Pupcicle, Pain au Chat, Cattuccino, Mrs. Whiskerpips, Paint Sealer ×2 | **av1ly**: Pet Handler Pro Certificate |
 | 08:11 | **Ingamay**: Fleur De Ice (N) ×2, Winter Buck (N), Yellow Butterfly (NR), Yellow Butterfly (N) ×2, Snowman (NR), Snowman (N) | **v4niiela**: Arctic Fox (FR) |
-| 08:11 | **Kittycuty26**: Ride-A-Pet Potion | **89762348726379420839**: Medieval Wagon, Triple Stroller ×2, High Heel Stroller, Catapult Stroller, Toilet Stroller, UFO Stroller |
-| 08:11 | **hoyuwy21**: Crystal Egg ×18 | **ifacftm**: Ride-A-Pet Potion |
-| 08:11 | **AutoTradeCommission**: Arctic Reindeer (FR), Cow (R) | **DeepIn_YourSolace**: Grim Dragon (NFR), Dango Penguins (MFR) |
-| 08:11 | **lashayasadm**: Rainbow Maker, Copycat (NR) ×2, Polar Bear (NFR), Copycat ×11, Hooray ×3 | **leruval**: Crow (FR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
