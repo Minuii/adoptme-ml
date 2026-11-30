@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 11:25 UTC by the scrape workflow._
+_Updated 2026-11-30 11:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 11:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 38,413 | 2026-11-30T11:15 |
-| elve | 20 | 9,302 | 2026-11-30T11:15 |
+| amvgg | 20 | 38,647 | 2026-11-30T11:30 |
+| elve | 20 | 9,357 | 2026-11-30T11:31 |
 
-## AMVGG completed trades: 89,647 total
+## AMVGG completed trades: 89,678 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 1,853 |
+| 2026-11-30 | 1,884 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 11:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:25 | **15xAuroa**: Dalmatian (FR) | **loveryoume_3**: Arctic Reindeer (FR), Frostbite Bear (FR) |
-| 11:25 | **Capybarabingchiling1**: Ride-A-Pet Potion ×5, Chimera | **Minnieql**: Jester Dragon (FR) |
-| 11:25 | **DES1R333333**: Ice Cream Hermit Crab (MFR), Happy Clam (N), Tiny Wings, Red Dutch Guinea Pig ×3, Spring Bunny Hood | **WRCD_15GG**: Fairy Bat Dragon (NFR), Fly-A-Pet Potion |
-| 11:20 | **GUODTIK**: Crocodile (FR), Tree Kangaroo (NR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3, Liger (MFR) | **Cheeky_Chops221**: Crocodile (NFR) |
-| 11:20 | **karamelka486**: Fly-A-Pet Potion ×15 | **4vxdav**: Cabbit (FR) |
-| 11:20 | **ZakeOnceTwice**: Dango Penguins ×4 | **needyultragirl3**: Snowball Pug (MFR) |
-| 11:20 | **abrei2**: Fly-A-Pet Potion ×7 | **ar1enova**: Ride-A-Pet Potion ×13 |
-| 11:20 | **Mfrstellaa**: Tuxedo Cat (MFR) | **Ivyswrld1**: S'mores Raccoon, Tuxedo Cat, Brown Springer Spaniel, Black Springer Spaniel, Binturong, English Sheepdog, Yeti, Water Rabbit, Orange Butterfly, Lynx, Moon Rabbit, Ghost Dog, Pretty Pony, Cake Friend, Blue Ringed Octopus, Red Squirrel, Burger Bear, Happy Duckling |
-| 11:20 | **YTKA_StrayKids**: Kangaroo (FR), Fly-A-Pet Potion ×9 | **Croquinou_Lover**: Kangaroo (NFR) |
-| 11:20 | **d3d3d89**: Kitsune (F), Count Slothula (R) | **afissamuzfirah**: Fly-A-Pet Potion |
-| 11:20 | **dnei30fast**: Ride-A-Pet Potion ×4 | **Mrslimpbackop4**: Pink Cat Ear Headphones, Blue Cat Ear Headphones, Easter Egg Stroller, Rainbow Stroller |
-| 11:20 | **Yumi_Rose8**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **YTKA_StrayKids**: Black Panther (NFR) |
-| 11:20 | **YOKOZ303**: Turtle (FR) | **LOVE1981911**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×7 |
-| 11:20 | **joee123514**: Cherry-On-Top, Shark Puppy (FR), Turtle (FR), Fly-A-Pet Potion | **jW54gJY35h6pO7X9N722**: Jester Dragon (MFR) |
-| 11:20 | **YOKOZ303**: Admin Abuse Egg ×14, Crystal Egg ×3, Aztec Egg | **Marecekamariana**: Ride-A-Pet Potion |
+| 11:30 | **angelkittyyy444**: Hedgehog (FR), Hedgehog (R), Turtle (FR), Ride-A-Pet Potion | **glowinqvals**: Owl (FR) |
+| 11:30 | **fulIofgrace**: Ghost Bunny (MFR), Catte (N) | **arseniylolol**: Shrew (NFR) |
+| 11:30 | **affecting**: Dragonfruit Fox (MFR) | **yblxssomz**: Dragonfruit Fox (M) |
+| 11:30 | **rokotonew**: Ride-A-Pet Potion | **RiderSilverFox**: Crystal Egg ×15 |
+| 11:30 | **pon38_34**: Fly-A-Pet Potion | **nastvii3**: Mr. Whiskerpips (N), Mrs. Whiskerpips (N) |
+| 11:30 | **kagurasgl0w**: Ride-A-Pet Potion | **Draco_Cristal**: Chocolate Dutch Guinea Pig |
+| 11:30 | **xilawn2023**: Fly-A-Pet Potion ×7 | **Rainy_rarr**: Ride-A-Pet Potion ×13 |
+| 11:30 | **Waq1uxx**: Chihuahua (MR) | **AHHA6281**: Bunny Swirl (MFR) |
+| 11:30 | **Slim3_Inf3rno583**: Chocolate Chip Bat Dragon (FR), Candicorn (R), Spring Bunny Hood | **YerlyDiSar45**: Munchkin Cat (MFR) |
+| 11:30 | **lovenewjeans98**: Werewolf (FR), Bush Elephant (FR), Moonbeam Peacock (FR), Lava Dragon (NFR), Ride-A-Pet Potion, Fly-A-Pet Potion | **Slim3_Inf3rno583**: Chocolate Chip Bat Dragon (FR) |
+| 11:30 | **alecmyer1309**: Dango Penguins | **036daylan**: Ride-A-Pet Potion ×2 |
+| 11:30 | **itz_arabkap**: Strawberry Shortcake Bat Dragon (R), Lunar Moon Bear | **Licowera**: Chocolate Chip Bat Dragon (FR) |
+| 11:30 | **Slim3_Inf3rno583**: Haetyphoon (NFR), Ice Cream Cone Hat, Candicorn (R) | **1Tinker2**: Buzzing Honeypot Hat |
+| 11:30 | **XiaoFaye1433**: Hedgehog (R) | **Slim3_Inf3rno583**: Haetyphoon (NFR) |
+| 11:30 | **Slim3_Inf3rno583**: Haetyphoon (N), Fly-A-Pet Potion, Ride-A-Pet Potion | **XiaoFaye1433**: Hedgehog (R) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
