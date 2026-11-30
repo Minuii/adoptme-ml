@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 12:46 UTC by the scrape workflow._
+_Updated 2026-11-30 12:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 12:46 UTC by the scrape workflow._
 | amvgg | 20 | 39,883 | 2026-11-30T12:45 |
 | elve | 20 | 9,661 | 2026-11-30T12:46 |
 
-## AMVGG completed trades: 89,932 total
+## AMVGG completed trades: 89,988 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 2,138 |
+| 2026-11-30 | 2,194 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 12:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:45 | **ZakeOnceTwice**: Dango Penguins | **Pashok_q**: Fly-A-Pet Potion |
-| 12:45 | **Christmas12345604759**: Candicorn (R), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×9 | **RaxDel3**: Cow (R) |
-| 12:45 | **mambysx**: Ride-A-Pet Potion | **R0NHere**: Onza (M) |
-| 12:45 | **wragom_fikk**: Hooray | **Larry_stylinson91940**: Cake Friend |
-| 12:45 | **Kuinixz**: Chihuahua (N) | **ThisIsntMyAcc9**: Chocolate Dutch Guinea Pig |
-| 12:45 | **XxLipton_LemonxX**: Otter ×5 | **2046802**: Dog ×5 |
-| 12:45 | **probnotartoria**: Alley Cat (R) | **xiiiireh**: Strawberry Shortcake Bow, Flower Aura, Pink Butterfly Wings, Ride-A-Pet Potion, Rosy Maple Moth |
-| 12:41 | **DylanTheWizards**: Hoverboard, Choo Choo Train | **sleep_k1ttxy**: Ride-A-Pet Potion |
-| 12:41 | **MRBUST_MR**: Ride-A-Pet Potion, Unicorn | **nikai8huhu**: Unicorn (FR) |
-| 12:41 | **naturespiano**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
-| 12:41 | **Danila121219**: Fly-A-Pet Potion | **el_juli2000**: Pet Handler Pro Certificate |
-| 12:41 | **kolbasca_top**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
-| 12:41 | **iris_chanSs**: Strawberry Shortcake Ducky (R), Strawberry Shortcake Bow | **neversshy**: Ride-A-Pet Potion |
-| 12:41 | **aristonamar231**: Silverback Gorilla (R) | **Alecsandra3107**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 12:41 | **xXKlouieXx**: Pain au Chat | **Hqppy_D2y**: Gemstone Egg |
+| 12:56 | **regina_12z**: Ride-A-Pet Potion | **Twosi88**: Gemstone Egg ×2 |
+| 12:56 | **xx_sunny2003**: Turtle (FR) ×2, Strawberry Shortcake Bat Dragon (NFR) | **Xveianne**: Parrot (FR) |
+| 12:56 | **lilianorre**: Rainbow Maker, Dalmatian (FR) | **1rlcalicocritter**: Giant Panda (FR) |
+| 12:56 | **Croquinou_Lover**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **kawaiifaintedgirl**: Cow (FR) |
+| 12:56 | **Mimajjhu**: Grim Dragon, Ride-A-Pet Potion | **Kaya_JINO**: Fly-A-Pet Potion ×12 |
+| 12:56 | **Cristal2792**: Chihuahua ×4 | **CrankyCrowx**: Ride-A-Pet Potion |
+| 12:56 | **Jjang_987**: Kiwi Kiwi (M), Pain au Chat (M) | **lixqwsii**: Kangaroo (FR) |
+| 12:56 | **Yukitooo123**: Hooray ×3 | **queenmaya773**: Fly-A-Pet Potion |
+| 12:56 | **Yukitooo123**: Hooray ×9 | **Idkwho_amIrll**: Fly-A-Pet Potion ×3 |
+| 12:56 | **superkawai260108**: Pupcicle ×2 | **RealVeronnisaa**: Ride-A-Pet Potion |
+| 12:56 | **PH_HYPER**: Cabbit (R) | **Anyel_004**: Ballet Swan (NR), Toaster Hat |
+| 12:56 | **superkawai260108**: Count Slothula ×2 | **RealVeronnisaa**: Ride-A-Pet Potion |
+| 12:56 | **gxvupx**: Pet Handler Pro Certificate | **Mashka02015**: Fly-A-Pet Potion |
+| 12:56 | **activexchxrli**: Cow Calf (MFR), Arctic Fox (R), Rose Dragon (R), Pupcake (NR) | **cirocrack2020**: Unicorn Horn |
+| 12:56 | **abscbngma123456**: Crystal Egg ×18 | **peppeRBXx**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
