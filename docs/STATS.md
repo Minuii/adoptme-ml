@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 14:16 UTC by the scrape workflow._
+_Updated 2026-11-30 14:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 14:16 UTC by the scrape workflow._
 | amvgg | 20 | 41,429 | 2026-11-30T14:15 |
 | elve | 20 | 10,044 | 2026-11-30T14:15 |
 
-## AMVGG completed trades: 90,271 total
+## AMVGG completed trades: 90,289 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 2,477 |
+| 2026-11-30 | 2,495 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 14:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:15 | **AlastorDanger**: Catte (N), Ride-A-Pet Potion | **jefuhruddhfijf**: Head Chef |
-| 14:15 | **Ayoo_Lara**: Dragonfruit Fox (NR), Frost Fury (FR), Matcha Cat (R), Pupcicle (N) | **Red_Spider228**: Peach Owl (N), Sushi Penguin (N), Mule, Skunk (N), Kitty Bat (N), Mongoose (NR), Tanuki (N), Starfish (NFR), Blossom Snake (N), Magma Moose (N), DJ Snooze (N), Arctic Hare (N), Dire Wolf (N), Triceratops (NR), Dragonfruit Fox, Pterodactyl (N), Kirin (NR), Dracula Fish (NR) |
-| 14:15 | **Biabr105**: Dodo (NFR) | **Ayoo_Lara**: Frost Fury (FR) |
-| 14:15 | **mother1t**: Ancient Dragon (NF), Donkey (N), Mouse (N) | **Sameterryy**: Ride-A-Pet Potion |
-| 14:15 | **chococatsnearby**: Candy Hare, Irish Setter (M) | **7ckyy**: Ride-A-Pet Potion ×2 |
-| 14:15 | **dardaruni**: Ride-A-Pet Potion ×4 | **kainah_111**: Shrew |
-| 14:15 | **kamila580011**: Pain au Chat ×4 | **22_jaydenx**: Ride-A-Pet Potion |
-| 14:15 | **WRCD_15GG**: Frostbite Bear (FR), Axolotl (MFR) ×2, Pupcicle (M), Choco Penguin (MR), Chihuahua, Golden Dragon, Golden Griffin, Huntsman Robin, Starfish, River Otter (N), RB Battles Trophy Hat, Cat (N), Dog (N) | **santrababaaa**: Fairy Bat Dragon (NFR) |
-| 14:15 | **Layla999_gamer**: Kangaroo (MFR), Glacier Moth (MFR) | **cutezxnat**: Candicorn (MFR) |
-| 14:11 | **direyeva2013**: Chimera (NR), Winged Horse (NR), Dodo (NR), Dango Penguins, Sakura Spirit (R), T-Rex (NFR) | **yRafah_Bloxinha**: Turtle (FR) |
-| 14:11 | **alipolinax**: Squid, Cake Friend | **jam0khurt**: Ride-A-Pet Potion |
-| 14:11 | **probnotartoria**: Dango Penguins (NR), Catte | **Unnie_Sakura**: Munchkin Cat (FR) |
-| 14:11 | **Baba_klava2015**: Blue Cat Ear Headphones, Invisible Wings | **miha040211**: Ride-A-Pet Potion |
-| 14:11 | **avoxmunk**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6 | **Liz4kar1**: Pig (FR) |
-| 14:11 | **loveis_is**: Fairy Bat Dragon (FR), Shrew, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **rU27na**: Strawberry Shortcake Bat Dragon (FR) |
+| 14:21 | **BhaabieeRaaii**: Ballet Swan (MFR), 2022 Birthday Cake, Spring Bunny Feet | **roblox_user_8676283275**: Pelican (NFR) |
+| 14:21 | **botoxedbody**: Munchkin Cat (NFR), Ride-A-Pet Potion | **yexzvni**: Peppermint Penguin, Fly-A-Pet Potion |
+| 14:21 | **LieuweGeerte07**: Hooray | **XvaleriaX750**: Gemstone Egg |
+| 14:21 | **TMDung20**: Crocodile (NFR) | **xluvvmel**: Strawberry Shortcake Bat Dragon (FR) |
+| 14:21 | **ask0lw**: Chocolate Chip Bat Dragon Backpack | **KAKAXA3474**: Cotton Candy Hat |
+| 14:21 | **fulIofgrace**: Shark Puppy (NFR) | **Gleb_proRoblox123**: Shrew (NFR), Jellyfish (R), Caelum Cervi (R) |
+| 14:21 | **TMDung20**: Jekyll Hydra (FR), Fly-A-Pet Potion | **Egorgoric13**: Cow (FR) |
+| 14:21 | **Haiealysososo**: 2022 Birthday Confetti Cannon, Tiny Wings | **Lucie_Dreemurr2**: Unicorn Horn, Spring Bunny Nose |
+| 14:21 | **Enzolino_Fusarini3**: Balloon Unicorn (FR), Cryptid (F), Turtle (NFR), Ride-A-Pet Potion, Fly-A-Pet Potion | **klaudiakotki8**: Goose (MFR) |
+| 14:21 | **asdwqaojheiu1238**: Alpaca (NFR), Goose ×2, Sugar Glider, Munchkin Cat (NR) | **Yzoox7**: Cryptid (NFR) |
+| 14:21 | **ELOSOCURIOSO**: Alpaca (R) ×2, Candicorn (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Yzoox7**: Cow (FR), Turtle (FR), Lion, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 |
+| 14:21 | **lnactiveWords**: Spring Bunny Hood | **queenleashurr123**: Copycat |
+| 14:21 | **lxceddream**: Moonpine ×18 | **honeydew_pancakes101**: Ride-A-Pet Potion |
+| 14:21 | **urrkayylaa**: Werewolf (NFR), Spring Bunny Nose | **Cunuwkakv**: Chocolate Chip Bat Dragon (FR) |
+| 14:21 | **l_i8ra7**: Ride-A-Pet Potion | **lxIEllaBellaIxl**: Black Panther |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
