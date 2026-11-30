@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 12:25 UTC by the scrape workflow._
+_Updated 2026-11-30 12:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 12:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 39,372 | 2026-11-30T12:15 |
-| elve | 20 | 9,522 | 2026-11-30T12:15 |
+| amvgg | 20 | 39,640 | 2026-11-30T12:30 |
+| elve | 20 | 9,591 | 2026-11-30T12:31 |
 
-## AMVGG completed trades: 89,861 total
+## AMVGG completed trades: 89,865 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 2,067 |
+| 2026-11-30 | 2,071 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,6 +39,10 @@ _Updated 2026-11-30 12:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:30 | **Rynngrye**: Strawberry Tortle | **Leqn_20**: Haetyphoon ×4 |
+| 12:30 | **CloudAMs**: Crystal Egg ×18 | **Laktozik1**: Ride-A-Pet Potion |
+| 12:30 | **e2kk_121003**: Nebula Snake (N) | **HorsegirlEms12**: Ride-A-Pet Potion |
+| 12:30 | **sdfssdggertfhfg**: Fly-A-Pet Potion, Pain au Chat, Toxic Kaijunior | **Nastya_367367**: Blue Ringed Octopus (N) |
 | 12:25 | **angela_umerez4**: Lion (FR), Crocodile (FR), Moon Rabbit (MFR), Arctic Fox (R) | **Factghq2**: Strawberry Shortcake Bat Dragon (FR) |
 | 12:25 | **Bridgetpppp9**: Turtle (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **olddeathcore**: Strawberry Tortle (FR) |
 | 12:25 | **jyunaazara**: Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Matcha Cat, Ride-A-Pet Potion, Fly-A-Pet Potion | **DidIJustMakeThisAcc**: Strawberry Shortcake Bat Dragon (NFR) |
@@ -50,10 +54,6 @@ _Updated 2026-11-30 12:25 UTC by the scrape workflow._
 | 12:25 | **Cinzsins**: Mini Pig (MFR), Strawberry Tortle (MFR) | **0Jasmine_Melody0**: Haetae (NFR), Giraffe (FR) |
 | 12:25 | **66mint_99**: Pig (NFR) | **BlockJvBuilderKvRock**: Fly-A-Pet Potion ×11 |
 | 12:25 | **Ch3ryl2021**: Gumball Caterpillar (MR), Ram | **asana6090**: Ride-A-Pet Potion ×2 |
-| 12:25 | **batton0955**: Ride-A-Pet Potion | **sww_tea**: 2D Kitty |
-| 12:20 | **FrostPixel5930**: Crystal Egg ×18 | **Not_AnG3I**: Ride-A-Pet Potion |
-| 12:20 | **DylanTheWizards**: French Bulldog (N) | **Pashok_q**: Fly-A-Pet Potion ×2 |
-| 12:20 | **Nastya_367367**: Cow (FR) ×3, Cow (R), Cow, Mini Pig (FR), Mini Pig, Turtle (FR), Fly-A-Pet Potion ×2 | **tjyvvg**: Frost Dragon (FR), Velocirooster |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
