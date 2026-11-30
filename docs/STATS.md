@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 11:11 UTC by the scrape workflow._
+_Updated 2026-11-30 11:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 11:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 38,158 | 2026-11-30T11:00 |
-| elve | 20 | 9,278 | 2026-11-30T11:01 |
+| amvgg | 20 | 38,413 | 2026-11-30T11:15 |
+| elve | 20 | 9,302 | 2026-11-30T11:15 |
 
-## AMVGG completed trades: 89,601 total
+## AMVGG completed trades: 89,608 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 1,807 |
+| 2026-11-30 | 1,814 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,6 +39,13 @@ _Updated 2026-11-30 11:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:15 | **Robert_mila**: Fly-A-Pet Potion ×3, Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 | **legavaya_lol**: Arctic Fox (FR) |
+| 11:15 | **lockefoo**: Chameleon (MFR), Choco Penguin (MR), Mochi Meow (M), Purrowl (M), Mouse (M), Guardian Lion (NR), Royal Palace Spaniel (N), Shadow Dragon Ducky (N), Solar Burst Mega Neon Paint, Golden Egg | **user9461037**: Fairy Bat Dragon (FR) |
+| 11:15 | **dostsaii0**: Cabbit (FR), Arctic Dusk Dragon (FR), Ride-A-Pet Potion | **Siuyuiq654**: Chocolate Chip Bat Dragon (FR) |
+| 11:15 | **Nazar_5555589**: Owl (FR), Balloon Unicorn (FR), Blazing Lion (FR), Munchkin Cat (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **dw4rkz**: Cow (NFR), Rainbow Maker ×2, Fairy Bat Dragon, Strawberry Tortle (FR), Turtle (FR) ×4, Kangaroo (FR) ×9 |
+| 11:15 | **MATT_2011901**: Angus Calf (MR) | **Sleepy_Sonya112**: Fly-A-Pet Potion |
+| 11:15 | **roblox_user_5471196407**: Ballet Swan | **fashiongirl_2013**: Sushi Penguin ×4 |
+| 11:15 | **makcik_sakinah30**: Great Pyrenees (MR) | **09tz7**: Ride-A-Pet Potion ×10 |
 | 11:06 | **nraleci**: Evil Unicorn (FR) | **mvikasaa**: Dalmatian (FR), Border Collie, Unicorn Horn |
 | 11:06 | **irlaugust13**: Frost Dragon (FR), Moose Calf (NFR), Bunny Swirl (MFR), Cattuccino (MFR), Fly-A-Pet Potion ×5 | **angwelss**: Goose (MFR) |
 | 11:06 | **misakoyr**: Alpaca ×2, Ride-A-Pet Potion ×2 | **starburstandevie**: Rainbow Maker |
@@ -47,13 +54,6 @@ _Updated 2026-11-30 11:11 UTC by the scrape workflow._
 | 11:06 | **UmmBakrAlCali**: Black Macaque (MR), Unicorn Horn, Pretty Pony (M) | **Sofik_oc**: Snow Monkey (MFR), Pet Handler Pro Certificate |
 | 11:06 | **theropywasted**: Border Collie, Tarsier (MR), Fly-A-Pet Potion ×2 | **ponsv2020**: Turtle (FR) |
 | 11:06 | **YerlyDiSar45**: Tuxedo Cat (N), Easter Bunny (MR), Mr. Whiskerpips (NR), Coconut Friend (NR) | **Akira_Maxlol1**: Tiny Wings |
-| 11:06 | **karamelka486**: Ride-A-Pet Potion ×13 | **abrei2**: Fly-A-Pet Potion ×7 |
-| 11:06 | **maxi_musen12**: Strawberry Tortle (R), Rose Dragon (NFR), Brown Bear (NFR), Ride-A-Pet Potion | **blackwing429**: Chocolate Chip Bat Dragon (FR) |
-| 11:06 | **MiereCombuni**: Ride-A-Pet Potion ×9, Pupcicle ×2 | **ReadyWest**: Munchkin Cat |
-| 11:06 | **BlockJvBuilderKvRock**: Ice Cream Cone Hat, Ride-A-Pet Potion | **lovealleycats**: Fly-A-Pet Potion ×4 |
-| 11:06 | **Shiky388**: Pet Handler Pro Certificate | **1C_ON**: Sushi Penguin ×2 |
-| 11:06 | **xx_sunny2003**: Frost Dragon (FR), Kiwi Kiwi (MR) | **Jjang_987**: Candyfloss Chick (MFR) |
-| 11:06 | **yeahimswagyeah**: Evil Unicorn | **nuggets0162**: Goose (R), Cabbit (R), Moon Rabbit (MFR), Pain au Chat (MFR), Unicorn (MFR), Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
