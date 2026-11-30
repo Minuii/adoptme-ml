@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 07:01 UTC by the scrape workflow._
+_Updated 2026-11-30 07:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 07:01 UTC by the scrape workflow._
 | amvgg | 20 | 34,101 | 2026-11-30T07:00 |
 | elve | 20 | 8,391 | 2026-11-30T07:01 |
 
-## AMVGG completed trades: 88,980 total
+## AMVGG completed trades: 89,010 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 1,186 |
+| 2026-11-30 | 1,216 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 07:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:00 | **mariee20_03**: Mexican Wolf (M) | **peepyplops**: Crystal Egg ×9 |
-| 07:00 | **evvelxy**: Strawberry Clip, Picnic Basket, Corndog Mustache | **11Anime_Love1**: Ride-A-Pet Potion |
-| 06:55 | **justfortrading8**: Jousting Horse (MFR), Polar Bear (MFR), Turtle (FR) | **Addmymainpls2332**: Shrew (MFR), Snow Monkey (MFR) |
-| 06:55 | **BIg_BoRdy**: Pretty Pony (MFR) | **Ingamay**: Snowball Pet ×3, Snowball Pug, Happy Duckling ×3, Rooster ×2, Lamb (R), Frostbite Cub ×3, Brown Springer Spaniel ×4, Winter Buck |
-| 06:55 | **Lheonna5**: Chihuahua (N), Caramelgeist, Chihuahua | **jjnijoy7tc**: Fly-A-Pet Potion |
-| 06:55 | **loRdTOrD_A**: Strawberry Tortle (R), Chihuahua | **Demon_alternacc**: Grim Dragon (FR) |
-| 06:55 | **ZakeOnceTwice**: Haetyphoon ×2 | **vikwpy**: Bauble Buddies (MFR) |
-| 06:55 | **Inganta07**: Ride-A-Pet Potion | **Gothclaw**: Santa's Sleigh |
-| 06:55 | **pepapepa333**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×6, Chihuahua ×2 | **arseniylolol**: Grim Dragon (FR), Pancake Stack |
-| 06:51 | **Lilyulya3**: Strawberry Shortcake Bat Dragon (NFR) | **lxvesloves**: Dalmatian (FR), Frost Unicorn (FR), Siamese Cat |
-| 06:51 | **likeer76890**: Pet Handler Pro Certificate | **LovinxqHev**: Dire Wolf (M) |
-| 06:51 | **E_soj123**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon, Siamese Cat (FR) | **TheKindAndOnly**: Parrot (FR) |
-| 06:51 | **hoyuwy21**: Crystal Egg ×17 | **ELVEAMVGGTRADER890**: Ride-A-Pet Potion |
-| 06:51 | **Omar2002548**: Cloud Car | **WisteriasLadies**: Kangaroo (NFR) |
-| 06:51 | **77iixll**: Chick, Deinonychus, Lemonade Stand, Eggnog Hare, Easter Egg Friends | **BonyTuna**: Ride-A-Pet Potion |
+| 07:11 | **riv6n**: Candicorn (NFR), Candicorn (NR), Candicorn ×2, Fly-A-Pet Potion ×6 | **julianykarinne8**: Candicorn (MFR) |
+| 07:11 | **Euwsoo**: Peppermint Penguin (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **Gabo_XD202**: Strawberry Shortcake Bat Dragon (FR) |
+| 07:11 | **faikubjotch**: Count Slothula (MFR) | **afissamuzfirah**: Fly-A-Pet Potion ×5 |
+| 07:11 | **arseniylolol**: Fly-A-Pet Potion ×14, Ride-A-Pet Potion | **fightergaming11**: Fairy Bat Dragon (FR) |
+| 07:11 | **inquireese**: Ride-A-Pet Potion | **robloxiana_79943**: Ghost Bunny |
+| 07:11 | **4ssure**: Honey Badger (MFR), Undead Jousting Horse (FR), Chihuahua (N), Blue Cat Ear Headphones | **wodyslol**: Crocodile (MFR) |
+| 07:11 | **Xx_Alex1046**: Cattuccino (M), Pomeranian (MR) | **vikwpy**: Dire Wolf (MFR) |
+| 07:06 | **cam_ushek**: Bunny Ear Tiara, Burger Bun Hat, Growing Flower Hat, RB Battles Trophy Hat, Halloween Evil Barrel Backpack, Gingerbread Wings | **APBYZNK44348**: Ride-A-Pet Potion |
+| 07:06 | **veri_elle**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×2 | **xxvrainn**: Arctic Fox (FR) |
+| 07:06 | **pipka_131**: Wyvern (NFR) | **sjkshwiei**: Ride-A-Pet Potion |
+| 07:06 | **lucasdugardin**: Ride-A-Pet Potion ×6 | **BIg_BoRdy**: Sakura Spirit (FR) |
+| 07:06 | **moonkaser_yt1**: Candicorn (R), Sloth (NFR) | **pysugwysu**: Kangaroo (FR) |
+| 07:06 | **Elpepeexd2134**: Fly-A-Pet Potion, Chameleon (R) | **o2iXD_two**: Quetzalcoatl (M) |
+| 07:06 | **abscbngma123456**: Crystal Egg ×18 | **Sunflower_Play235**: Ride-A-Pet Potion |
+| 07:06 | **sxmplyfalie**: Pupcake (NFR), German Shepherd (NR), Golden Hamster | **altaccrlszied**: Chihuahua (M) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
