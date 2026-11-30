@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 03:11 UTC by the scrape workflow._
+_Updated 2026-11-30 03:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 03:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 30,098 | 2026-11-30T03:00 |
-| elve | 20 | 7,458 | 2026-11-30T03:01 |
+| amvgg | 20 | 30,348 | 2026-11-30T03:15 |
+| elve | 20 | 7,489 | 2026-11-30T03:15 |
 
-## AMVGG completed trades: 88,410 total
+## AMVGG completed trades: 88,437 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 616 |
+| 2026-11-30 | 643 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 03:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:11 | **Svdanurrr**: Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR), Hare (MFR), Harp Seal (MFR), Lion Cub (FR) | **baddieIuke**: Ballet Swan (MFR), Jester Dragon (MFR), Silverback Gorilla (MFR) |
-| 03:11 | **ANNAPAGAME**: Candicorn (FR), Fairy Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **vaporeonxD300**: Turtle (FR) ×2 |
-| 03:11 | **Tsukkii_0011**: Alley Cat | **Patricialxser**: Bunny Swirl (NFR) |
-| 03:11 | **ZakeOnceTwice**: Haetyphoon | **Jays_alee**: Hamster (MFR) |
-| 03:11 | **ICholestrol**: Angus Cow ×8, Amber Butterfly ×10 | **22_jaydenx**: Ride-A-Pet Potion |
-| 03:11 | **Wasguckstdutd**: Fairy Bat Dragon (FR), Candicorn, Sea Turtle (MFR), Copycat, Rosy Maple Moth (N), Dragonfruit Fox, Ride-A-Pet Potion | **LunaLoveRoblox212**: Strawberry Shortcake Bat Dragon |
-| 03:11 | **Cutie_wolfie20**: Candicorn (NFR), Dango Penguins (N) | **AngieYT4759**: Candicorn, Arctic Fox (R), Border Collie (FR), Shark Puppy (R) |
-| 03:11 | **Scarrscarrscar**: French Bulldog (MR), Fly-A-Pet Potion, Banded Palm Civet (M) | **dmdrk_03**: Puffer Fish (MFR) |
-| 03:11 | **kecoze**: Fairy Bat Dragon (FR) | **Cute_moonXo2**: Fly-A-Pet Potion ×14, Ride-A-Pet Potion |
-| 03:11 | **yupitaa1**: Mini Pig (NFR), Mule (N), Pancake Stack | **Astr0_ooo**: Peppermint Penguin (NR) |
-| 03:11 | **MOPKOBKA_055**: Chocolate Chip Bat Dragon (FR), Unicorn Horn, Water Rabbit | **meowxik1**: Munchkin Cat (MFR) |
-| 03:11 | **Sofi02575**: Ballet Swan (MFR) | **Eddensss**: Fallow Deer (MFR) |
-| 03:11 | **beearc_c**: Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (NFR) ×3, Tiny Wings | **LeedleX_X**: Frost Dragon (FR) |
-| 03:11 | **pypsikpro_9**: Urban Egg, Eggnog Dog | **dummy_p1nk1tty**: Chocolate Chip Bat Dragon Backpack |
-| 03:11 | **zlizyl**: Matcha Cat (NFR), Matcha Cat | **yeetimaheadout7**: Candicorn ×2 |
+| 03:15 | **Cristal2792**: Chihuahua ×4 | **Lianana53**: Ride-A-Pet Potion |
+| 03:15 | **Omar2002548**: Lava Dragon, Capricorn | **Randall520144**: Copycat |
+| 03:15 | **kcissed**: S'mores Raccoon (MFR), Sushi Penguin (N), Pink Cat Ear Headphones | **jebiilerium**: Turtle (FR) |
+| 03:15 | **Leon555s5**: Pupcake (MFR) | **ZakeOnceTwice**: Haetyphoon ×2 |
+| 03:15 | **nokia23pop**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
+| 03:15 | **ItIsEisha**: Badger (M) | **krxadm3**: Crystal Egg ×11 |
+| 03:15 | **ipodlace**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
+| 03:15 | **BigBodyBoys_4life**: Fly-A-Pet Potion ×2, Leviathan | **ii_xuytr**: Copycat (FR) |
+| 03:15 | **ZakeOnceTwice**: Haetyphoon | **Idk_Duck1238**: Boohoo (MFR) |
+| 03:15 | **lapropia778**: Cabbit (R), Cabbit (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **islandicsinger**: Frostbite Bear (NFR) |
+| 03:15 | **Hunter_PRO1991**: Fairytale Egg ×18 | **Shailyn09**: Christmas Pudding House |
+| 03:15 | **dreamcatchers091**: Sugar Glider (FR), Frost Fury (FR), Brown Bear (FR), Candy Hare (NFR), Glormy Hound (NR), Chocolate Dutch Guinea Pig, Yeti (R), Mushroom Friend (NR) | **Papitascongaseosa_xD**: Strawberry Shortcake Bat Dragon (FR) |
+| 03:15 | **HazeeeeeNicooo**: Strawberry Shortcake Bat Dragon (MFR) | **lilia_bane**: Cryptid (NFR), Balloon Unicorn (FR) |
+| 03:15 | **silver4silver**: Wooly Rhino | **ALTERNATIVEACCKAY**: Chocolate Dutch Guinea Pig |
+| 03:15 | **Kato_katookie**: Cupid Dragon (MFR) | **Doleavdkeys**: Dango Penguins (MFR), Dragonfruit Fox (MFR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
