@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 18:16 UTC by the scrape workflow._
+_Updated 2026-11-30 18:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 18:16 UTC by the scrape workflow._
 | amvgg | 20 | 45,678 | 2026-11-30T18:15 |
 | elve | 20 | 11,181 | 2026-11-30T18:16 |
 
-## AMVGG completed trades: 91,353 total
+## AMVGG completed trades: 91,383 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 3,559 |
+| 2026-11-30 | 3,589 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 18:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:15 | **Finnles_duck**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion | **Dwolify**: Matcha Cat, Pig (NR), Siamese Cat (FR) |
-| 18:15 | **ilovehorror12346**: Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR) ×2, Flamingo, Christmas Egg | **NoobMxtek**: Owl (FR) |
-| 18:15 | **DylanTheWizards**: Banana Car ×2 | **Kvetka198**: Ride-A-Pet Potion |
-| 18:15 | **amykitten7**: Otter ×2 | **khalisa5B**: Parakeet |
-| 18:15 | **C0PHYAK**: Fairy Bat Dragon (FR) ×3, Fairy Bat Dragon (NR), Kangaroo (R), Dango Penguins ×2 | **evilbo444**: Balloon Unicorn (FR) |
-| 18:15 | **Malinamyn**: Pink Cat (FR) | **Dianatorgoo**: Arctic Fox (R) |
-| 18:15 | **Dianatorgoo**: Ride-A-Pet Potion ×15, Pet Handler Pro Certificate, Pupcicle | **BMWSHKA666**: Jester Dragon (FR), Arctic Fox (R), Flash Weasel |
-| 18:15 | **Duliang_angsohoy**: Sloth (R), Birthday Butterfly 2024 (R), Mexican Wolf (M), California Condor (M) | **Dianatorgoo**: Pet Handler Pro Certificate |
-| 18:15 | **cursedqxxx**: Ride-A-Pet Potion ×2 | **Rawyoubro11**: Dragonfruit Fox |
-| 18:15 | **ZockerCelina_20**: Sugar Glider (FR) | **Diana_play137**: Lion (FR), Munchkin Cat (FR), Bunny Swirl (NFR) |
-| 18:15 | **Snickers_prodigy**: Pain au Chat ×4 | **Emma_Sofia52**: Ride-A-Pet Potion |
-| 18:15 | **Annegbe**: Fly-A-Pet Potion ×5 | **jandabi2006**: Tiny Wings |
-| 18:15 | **otonite7**: Haetyphoon (NFR), Zombie Buffalo (FR), Fly-A-Pet Potion | **xd4rkluvx**: Undead Jousting Horse (R) |
-| 18:15 | **Coolhanan2**: Ride-A-Pet Potion | **MiLkas_20111**: Hooray, Boohoo |
-| 18:15 | **R_mane444**: Spring Bunny Hood, Spring Bunny Nose, Bat Wings, Aviator Hat, Jetpack, Strawberry Shortcake Bow, Tutu, Firey Aura, Back Taco, Fishbone Badge, Cute-A-Cabra (MR), Weevil (M) | **winwex_rabbit**: Werewolf (R) |
+| 18:21 | **MoonintheEarth_Luna**: Crystal Egg ×18 | **PrincessSweetness111**: Chihuahua ×4 |
+| 18:21 | **veiixzlj**: Goat (MFR) | **ASHSD1ARYX0**: Red Dutch Guinea Pig (MFR), Snow Monkey (MFR), Spring Bunny Nose |
+| 18:21 | **Notrudegirl124**: Turtle (NFR), Tiny Wings | **ggjrtemuw**: Cabbit (FR), Fairy Bat Dragon (FR) |
+| 18:21 | **rebipiu**: Fairy Bat Dragon (FR), Pain au Chat (N) | **MilanaGrande4**: Cabbit (FR) |
+| 18:21 | **zenapork_alt**: Peppermint Penguin (FR), Ride-A-Pet Potion | **madebyflower**: Cow (FR) |
+| 18:21 | **ryoalaz**: Chick Backpack | **unicorn708968**: Retired Egg ×12 |
+| 18:21 | **otonite7**: African Wild Dog (FR), Evil Unicorn (FR), Siamese Cat, Golden Lettuce | **Hexenben**: Frost Dragon (FR) |
+| 18:21 | **meller_salltt**: Fly-A-Pet Potion | **zpro_jumpeur**: Pain au Chat ×7 |
+| 18:21 | **v4niiela**: Ride-A-Pet Potion ×3 | **Hehe_hehehehehehehh0**: Electric Hornet (N) ×3, Thunderfisher (N) ×2, Snowy Mammoth (N), Ibis (N) |
+| 18:21 | **luvyerh**: Cow (FR) | **M4r1i1i1**: Elephant (FR), Crocodile (R), Polar Bear (FR) |
+| 18:21 | **LieuweGeerte07**: Hooray ×2 | **Robert_mila**: Ride-A-Pet Potion |
+| 18:21 | **LieuweGeerte07**: Cabbit (NR) | **IDS7274639**: Strawberry Shortcake Bat Dragon (R) ×2 |
+| 18:21 | **NomZixxx**: Mini Pig (NFR), Cow (NFR), Turtle (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **selensecretacc**: Owl (FR) |
+| 18:21 | **LaGataVoladoraCaty**: Bubblegeist, Purrowl, Golden Griffin | **littlefelonies**: Mexican Wolf ×16 |
+| 18:21 | **xXVeryCuteCowXx**: Siamese Cat (R), Ride-A-Pet Potion ×2 | **Expiredsprinkles13**: Strawberry Tortle |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
