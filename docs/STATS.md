@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 23:16 UTC by the scrape workflow._
+_Updated 2026-11-30 23:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 23:16 UTC by the scrape workflow._
 | amvgg | 20 | 50,822 | 2026-11-30T23:15 |
 | elve | 20 | 12,405 | 2026-11-30T23:15 |
 
-## AMVGG completed trades: 92,548 total
+## AMVGG completed trades: 92,602 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 4,754 |
+| 2026-11-30 | 4,808 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 23:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:15 | **RiderSilverFox**: Crystal Egg ×18 | **xoxo_nicole82783**: Ride-A-Pet Potion |
-| 23:11 | **diego20731**: Latte Kitsune (MFR), Winged Horse | **hollistercustomer**: Turtle (NFR) |
-| 23:11 | **TwixTw1x**: Peppermint Penguin (MFR), Harp Seal (M) | **amvggtradingalt9**: Strawberry Tortle (MFR) |
-| 23:11 | **EthanNovaZoom2024**: Kangaroo (FR) | **ponyelgamer**: Ride-A-Pet Potion ×17 |
-| 23:11 | **Bob_xaBalHuk42**: Purple Butterfly | **stayter213**: Alley Cat |
-| 23:11 | **wths1n**: Ride-A-Pet Potion ×4, Admin Abuse Egg | **Officalyuichi**: Prism Snake (M) |
-| 23:11 | **fefepandapro**: Humbug (MR) | **wths1n**: Ride-A-Pet Potion |
-| 23:11 | **luvliehanni**: Magpie (M) | **wths1n**: Ride-A-Pet Potion |
-| 23:11 | **samdog2014**: Evil Unicorn (FR) | **JackpotEntity**: Amethyst Penguin |
-| 23:11 | **samdog2014**: Hot Doggo (NFR) | **lofi_samuraii**: Amethyst Penguin |
-| 23:11 | **StankFart_Jr**: Copycat | **eusouajully1**: Unicorn Backpack |
-| 23:11 | **shainikss**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **stark_1025**: Vanilla Penguin (N) |
-| 23:11 | **K0LB13H**: Arctic Reindeer (NFR), Chocolate Chip Bat Dragon (FR), Werewolf (FR), Christmas Pudding Pup (MFR) | **gosyll189**: Cryptid (NFR) |
-| 23:11 | **Traitor2510**: Clover Cow (N) | **meow_Bnaa**: Ride-A-Pet Potion |
-| 23:11 | **xoxo_nicole82783**: Ride-A-Pet Potion | **heavilydream**: Crystal Egg ×18 |
+| 23:25 | **knorwiq**: Rainbow Stroller | **wh1mzical**: Fly-A-Pet Potion |
+| 23:25 | **1tsbraii**: Pupcake, Penguin, Shetland Pony White, Skunk, Starfish, Toucan, Peachick | **dnei30fast**: Ride-A-Pet Potion |
+| 23:25 | **Santan0chka**: Banana Hat, Mexican Wolf (M) | **Sl3epy_giy4**: Fly-A-Pet Potion |
+| 23:25 | **gylitokiskie2**: Kangaroo (NFR), Albino Monkey (NFR), Ride-A-Pet Potion, Slimingo Feather Teleporter | **departedlifecrisis**: Hedgehog (FR) |
+| 23:25 | **khaivorixx**: Lion (FR) | **xDxvil777**: Strawberry Shortcake Bat Dragon Backpack, Chocolate Chip Bat Dragon Backpack, Fly-A-Pet Potion ×3 |
+| 23:25 | **shainikss**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **ALV4RYTO**: Vanilla Penguin (N) |
+| 23:25 | **4kmakeyourday**: Jekyll Hydra (NFR) | **4evxer**: Hot Doggo (NFR) |
+| 23:25 | **irlbatdragon**: Balloon Unicorn ×4 | **4evxer**: Balloon Unicorn (NFR), 2022 Birthday Party Hat, 2022 Birthday Party Horn, 2022 Birthday Cupcake Shoes |
+| 23:25 | **Expiredsprinkles13**: Ride-A-Pet Potion | **1tsbraii**: Chihuahua ×4 |
+| 23:25 | **jjuicyz**: Ring-Tailed Lemur (R), Cerberus (FR), Ice Moth Dragon (FR), German Shepherd (N), Clover Cow (NR), Hare | **45xtrusted167**: Hyena (NFR) |
+| 23:25 | **nic0lly0125**: Caelum Cervi (R) | **uthfuj15**: Unicorn (NFR) |
+| 23:25 | **GiveRxvenAim**: Arctic Dusk Dragon (FR) ×3 | **nic0lly0125**: Fallow Deer (R) ×2, Fallow Deer |
+| 23:25 | **Sanster47**: Ice Moth Dragon (NFR), Three Blind Mice (N), Scarecrow Cat, Garden Egg ×2, Fairytale Egg | **Yumi_Rose8**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 23:25 | **KuyenTime**: Ride-A-Pet Potion | **1tsbraii**: Paint Sealer ×12 |
+| 23:25 | **ENNARD_010203**: Huntsman Robin, Pandaguin Glooptodog (N), Caramelgeist (N), Malaysian Tapir ×2, Stingray, Wolpertinger, Maleo Bird, Galapagos Sea Lion (N), Black Marlin (N), Thunderfisher, Ruddy Duck | **Robert_mila**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
