@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 16:31 UTC by the scrape workflow._
+_Updated 2026-11-30 16:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 16:31 UTC by the scrape workflow._
 | amvgg | 20 | 43,773 | 2026-11-30T16:30 |
 | elve | 20 | 10,718 | 2026-11-30T16:31 |
 
-## AMVGG completed trades: 90,822 total
+## AMVGG completed trades: 90,918 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 3,028 |
+| 2026-11-30 | 3,124 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 16:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:30 | **4URANZ3**: Chihuahua (M), Arctic Fox (FR) | **Lenny_Isales777**: Candicorn |
-| 16:30 | **xXDestroyerCatXx**: Strawberry Shortcake Bat Dragon (FR) ×2, Dragonfruit Fox (NFR), Chihuahua (M) | **justsayori569**: Goat (MFR) |
-| 16:30 | **summerteigetje**: Jellyfish (N) | **lol_whateverx67hsk81**: Cow |
-| 16:30 | **z1_u1**: Dalmatian (FR), Rain Cloud Hat | **FallenAngel_D666**: Copycat (MFR) |
-| 16:30 | **DidIJustMakeThisAcc**: Flamingo | **Rtifjgkdclka**: Ride-A-Pet Potion ×16, Fly-A-Pet Potion |
-| 16:30 | **Mimie_Cool**: Bat Dragon (FR) | **Lozzza030**: Frost Dragon (NFR), Arctic Reindeer (NFR), Strawberry Shortcake Bat Dragon (NFR), Mini Pig (FR), Dragonfruit Fox (NR), Shrew (R), Hedgehog (FR) |
-| 16:30 | **08catman07**: Unicorn, Purrowl (N) ×2 | **Robert_mila**: Fly-A-Pet Potion |
-| 16:30 | **zensyah**: Ride-A-Pet Potion | **littlefelonies**: Crimson Heatwave Mega Neon Paint |
-| 16:30 | **alooshy123456789**: Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR) | **AndOne_382**: Cryptid (FR) |
-| 16:30 | **Mimajjhu**: Siamese Cat, 2022 Birthday Party Horn, Fly-A-Pet Potion | **1l9v3_u**: Cow (FR) |
-| 16:30 | **Vanilla_cozyX**: Goldhorn (R), Skelicorn (R) | **ikabackflip**: Fly-A-Pet Potion |
-| 16:25 | **fishymiss_y**: Badger, Corgi | **littlefelonies**: Pangolin |
-| 16:25 | **l1ngenrr**: Golden Hummingbird, Leopard Cat, Oakee Wizard | **11kiradog**: Ride-A-Pet Potion |
-| 16:25 | **supernova_cloud**: Strawberry Tortle ×2, Mini Pig (R), Siamese Cat (R), Kiwi Kiwi | **NOOBinROBLOX2022**: Mini Pig (NFR) |
-| 16:25 | **partypupuli**: Hedgehog (FR) | **nraleci**: Munchkin Cat (MFR) |
+| 16:41 | **Nastya_Mihalyk**: Cow (FR), Cow (NFR), Turtle, Candyfloss Chick (R), Kangaroo (FR), Elephant (R), Crocodile (FR), Pig (R), Ride-A-Pet Potion, Kitty Biscuit | **NomZixxx**: Owl (FR) |
+| 16:41 | **malachaieva**: Strawberry Shortcake Bat Dragon (FR) | **ya_slay5**: Angel Wings, Goat, Sheeeeep, Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 16:41 | **luvyerh**: Crow (NFR), Hot Doggo, Elephant (R), Meerkat (R) | **Krismasterdang**: Giraffe (FR) |
+| 16:41 | **iiWaterqxStarqz**: Blue Whale, Huntsman Robin, Shiba Inu (N), Pomeranian (N), 2026 Birthday Butterfly (N), Jacobin Pigeon (N), Ant (N), Purrowl, Electric Hornet (N) | **Piffy4653**: Ride-A-Pet Potion |
+| 16:41 | **08catman07**: Gingerbread Reindeer (NR) | **ikabackflip**: Fly-A-Pet Potion |
+| 16:41 | **fluffybunbunchunchun**: Arctic Reindeer (FR) | **Cuite_girlgamer**: Fairy Bat Dragon (FR) ×2 |
+| 16:41 | **safiro021**: Phoenix, Jiggly Jerboa (M), Vol. 2 Pets Plus Sticker Pack | **OBVADDISONN0**: Dark Choccybunny (M) |
+| 16:41 | **Goffrua3**: Field Mouse | **themilkeywayz**: Pet Handler Pro Certificate ×2, Ride-A-Pet Potion |
+| 16:41 | **sleepin9irl**: Chocolate Chip Bat Dragon (NFR), Fairy Bat Dragon (NFR), Peppermint Penguin (FR), Aurora Fox, Owlbear, Bunny Swirl (MFR) | **Otxwil17**: Cryptid (NFR) |
+| 16:41 | **Jonukas_lietuva**: 2022 Birthday Party Horn | **Amvgg_2357**: Lion |
+| 16:41 | **bertaygdkwbrk**: Red Sand Dollar (MFR) | **purpleshimmerstars**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×8 |
+| 16:41 | **renn_123on**: Fly-A-Pet Potion, Crystal Egg ×3 | **Zhykpererostushhu**: Ride-A-Pet Potion ×2 |
+| 16:41 | **YourFriend_Hilda**: Ride-A-Pet Potion | **IPRAYTO_SWINUB**: Blue Boohoo Mega Neon Paint |
+| 16:41 | **Alewolfie15**: Orchid Butterfly (FR), Shark Puppy, Jester Dragon, Pet Handler Pro Certificate, Count Slothula, Mummy Spider (M) | **Veronika_Korsak29**: Strawberry Shortcake Bat Dragon (FR) |
+| 16:41 | **Alewolfie15**: Cryptid (FR), Lion Cub (R), Candicorn | **UNGRYBAD0**: Balloon Unicorn (FR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
