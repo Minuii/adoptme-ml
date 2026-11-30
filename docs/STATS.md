@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 20:31 UTC by the scrape workflow._
+_Updated 2026-11-30 20:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 20:31 UTC by the scrape workflow._
 | amvgg | 20 | 48,075 | 2026-11-30T20:30 |
 | elve | 20 | 11,784 | 2026-11-30T20:31 |
 
-## AMVGG completed trades: 91,936 total
+## AMVGG completed trades: 92,006 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 4,142 |
+| 2026-11-30 | 4,212 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 20:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:30 | **bnnyls**: Ermine (MR) | **armenialove25**: Ride-A-Pet Potion ×4 |
-| 20:30 | **Dinkarrt**: Rainbow Maker | **hhhauntedddd**: Siamese Cat (R) ×2, Border Collie, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 20:30 | **C0xrbin**: Dalmatian (FR) | **bolzani001111**: Haetyphoon ×13 |
-| 20:30 | **xx_sunny2003**: Phoenix (NFR), Phoenix (NR), Sunrise Duckling (NR), Golden Tortoise Beetle (N), Gold Mahi Mahi (N) | **FallenAngel_D666**: Rain Cloud Hat |
-| 20:30 | **artem_rbz18**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **ITZ_SONIK0990**: Arctic Dusk Dragon (FR) |
-| 20:30 | **princess_pizzanice**: Pupcicle (N) | **Dash_2023crashh**: Fly-A-Pet Potion |
-| 20:30 | **Ksenia_2844**: Shark Puppy, Jester Dragon (NFR) | **luciano230409**: Fairy Bat Dragon (FR) |
-| 20:30 | **SkaterPlayzQueen2016**: SSBD Beanie, Headless Horse (NFR) | **xXDestroyerCatXx**: Chihuahua (MFR), Amami Rabbit (MFR), Fairy Bat Dragon (FR) |
-| 20:30 | **heavilydream**: Crystal Egg ×17 | **dojinbestboy**: Ride-A-Pet Potion |
-| 20:30 | **Villeda_Z**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **lxtwxzz**: Sheeeeep |
-| 20:30 | **yanuaoop1234**: Hedgehog (FR), Elephant (FR) | **xMaddieglolx**: Evil Unicorn (FR) |
-| 20:30 | **addy_cat100**: Fairy Bat Dragon (FR), Spring Bunny Feet | **flonn_2013**: Munchkin Cat (NR) |
-| 20:30 | **24k_ichi**: Unicorn (MFR), German Shepherd (MR), Husky, Choco Penguin, Koala, Toasty Red Panda, Clover Cow, Castle Hermit Crab, Spring Bunny Hood, Spring Bunny Feet | **drewsy234yolo**: Albino Monkey (NFR) |
-| 20:30 | **jkha7**: Fly-A-Pet Potion | **l0v3_k1raa4**: Leopard Cat (NR) |
-| 20:30 | **LOVE_BLADOSIC**: Ride-A-Pet Potion ×2, Capricorn | **d1rk1y**: Biodome Home |
+| 20:41 | **xx_sunny2003**: Chocolate Chip Bat Dragon (FR) | **AmvggPi0n41K**: Mule (M), Amami Rabbit (M), Arctic Fox |
+| 20:41 | **BANNY_KROLIK8**: Banana Car, Imagination Box, Squirrel Car, Dapper Friend Carrier, Motorized Sofa, Witch's Caravan, Choo Choo Train | **Kvetka198**: Fly-A-Pet Potion |
+| 20:41 | **CandyXXBloxyFam**: Fly-A-Pet Potion | **fenekitfixismymain**: Berry Cool Cube (N) |
+| 20:41 | **fatpoopy76567**: Fly-A-Pet Potion ×4 | **Adamovicho0**: Arctic Fox (R) |
+| 20:41 | **Elwanizk**: Chihuahua ×3 | **1uvsen**: Unicorn |
+| 20:41 | **Puppylover227331**: Rose Quartz Glow Mega Neon Paint | **k1tizen**: Ride-A-Pet Potion |
+| 20:41 | **RiiceCurry**: Munchkin Cat (FR) | **loucaaqui**: Goat (FR), Nessie |
+| 20:41 | **dr1foreman**: Fly-A-Pet Potion, Ride-A-Pet Potion, Taco, Bunch Of Balloons | **umerv_tualete**: Brown Bear |
+| 20:41 | **lera5132**: Fly-A-Pet Potion ×2 | **MORKOFKA6655**: Jester Dragon (R) |
+| 20:41 | **Spartik20**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **vitashelly9**: Pig (R) |
+| 20:41 | **mindflaree**: Zombie Chick, Peachick, Frankenfeline (N), Undead Elk, Deinonychus, Australian Kelpie | **DwWsHZ_2003**: Ride-A-Pet Potion |
+| 20:41 | **NomZixxx**: Chihuahua ×3, Mochi Meow | **Elwanizk**: Ride-A-Pet Potion |
+| 20:41 | **itsByte_hunter73**: Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR) | **Rune_Tide**: Cryptid (FR) |
+| 20:41 | **FrostPixel5930**: Crystal Egg ×18 | **Marecekamariana**: Ride-A-Pet Potion |
+| 20:41 | **aydachan200311**: Turtle (FR) | **Spartik20**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×12 |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
