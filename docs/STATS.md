@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 21:31 UTC by the scrape workflow._
+_Updated 2026-11-30 21:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 21:31 UTC by the scrape workflow._
 | amvgg | 20 | 49,120 | 2026-11-30T21:30 |
 | elve | 20 | 12,013 | 2026-11-30T21:31 |
 
-## AMVGG completed trades: 92,171 total
+## AMVGG completed trades: 92,235 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 4,377 |
+| 2026-11-30 | 4,441 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 21:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:25 | **BlockJvBuilderKvRock**: Chocolate Chip Bat Dragon (FR), Velocirooster, Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 | **Glitchy3125**: Fairy Bat Dragon (FR) ×2 |
-| 21:25 | **yumxinx**: Chocolate Dutch Guinea Pig | **minismudgepanda**: Thinking Hat, Flying Fairy, Purple & Green Beads, River Otter |
-| 21:25 | **PrettyxDino**: Peach Owl (MFR) | **LUVS3MELON**: Brown Springer Spaniel (MFR) |
-| 21:25 | **DED_XD60**: Ride-A-Pet Potion ×9 | **Savvyluvs_pancakes**: Pig (FR) |
-| 21:25 | **qwelxzz**: Fairytale Egg ×10, Winter Buck, Diamond Unicorn | **Snow_OwlL655**: Ride-A-Pet Potion |
-| 21:25 | **BR4Y4N1027**: Retired Egg ×6 | **Malina8491**: Paint Sealer ×2 |
-| 21:25 | **ROSSEANYELYm**: Silverback Gorilla ×4 | **unicorn_queen90919**: Haetyphoon ×4 |
-| 21:25 | **Omar2002548**: Copycat (N), Admin Abuse Egg ×3, Crystal Egg ×5, Throwback Egg ×5, Fairytale Egg ×4 | **ROSSEANYELYm**: Copycat (N) |
-| 21:20 | **Xxkitkat06**: Bat Dragon (FR) | **Jay_basealters**: Dalmatian (MFR), Elephant (MFR), Turtle (NFR) |
-| 21:20 | **strawberry560976**: Strawberry Tortle (MR) | **Hikonik**: Hot Doggo (MFR), Pumpkin, Ride-A-Pet Potion |
-| 21:20 | **C0xrbin**: Sugar Glider (R), Ride-A-Pet Potion | **Cutie_wolfie20**: Flaming Fox (NR), Gaelic Fae (NFR), Nessie (FR), Axolotl (NFR) |
-| 21:20 | **Star_Margarine9**: Ride-A-Pet Potion ×9 | **nicsbtst**: Bauble Buddies (M) |
-| 21:20 | **Z13rSchreiber**: Choco Penguin ×3 | **Iwish_440**: Leopard Cat |
-| 21:20 | **vxmpxiee**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
-| 21:20 | **arad22812**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion | **daanz2**: Strawberry Shortcake Bat Dragon (FR) |
+| 21:41 | **xXGamerCatXD**: Ice Cream Hermit Crab | **Ari_Blays**: German Shepherd, Burger Bear |
+| 21:41 | **dsiX35**: Kangaroo (FR), Dino Truck | **avokado78o**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×3 |
+| 21:41 | **eom64060**: Pig (FR) | **amolanutellaxdxd**: Blue Neon Snowboard |
+| 21:41 | **Leo5622123**: Turtle (R) | **Kaya_JINO**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×5 |
+| 21:41 | **Usuario30x**: Crocodile (FR), Admin Vision Cap, Kitty Biscuit, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **lerysa_07**: Turtle (FR) |
+| 21:41 | **nestinas**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion | **lerysa_07**: Munchkin Cat (R) |
+| 21:41 | **reaper_pickles**: Frosty Glow Mega Neon Paint, Hooray Pink Mega Neon Paint | **Hugchamb**: Ride-A-Pet Potion |
+| 21:41 | **Lexi_31825**: Spring Bunny Hood, Mr. Whiskerpips (N) | **adopt_me1sNulya**: Haetyphoon |
+| 21:41 | **aydachan200311**: Pet Handler Pro Certificate | **MOLoKO_barsik**: Ride-A-Pet Potion ×2 |
+| 21:41 | **hellocook1662**: Albino Bat, Crystal Egg | **xHaiitsAlexax**: Red Squirrel |
+| 21:41 | **iitzjosi**: Candicorn (NFR), Candicorn (FR), Ride-A-Pet Potion | **zlizyl**: Strawberry Shortcake Bat Dragon (FR) |
+| 21:41 | **Patriot0750**: Hot Doggo (R) | **zlizyl**: Fly-A-Pet Potion ×18 |
+| 21:41 | **kitvez**: Hyena, Husky (FR), Fly-A-Pet Potion | **kobii_x**: Choco Penguin (MFR) |
+| 21:41 | **l0v3y0u_o**: Rooster (MFR), Rainbow Stroller | **Not_livi27**: Quokka (MFR) |
+| 21:41 | **bubbleaxolot**: Tuxedo Cat (MFR), Ram (MR), Chocolate Dutch Guinea Pig (MFR), Golden Penguin (MFR) | **bellaplaysadoptme_ew**: Unicorn (MFR) ×2, Pretty Pony (MR), Shiver Wolf (MFR) ×2, Castle Hermit Crab (MR), General Sheepdog (MFR), Castle Hermit Crab (M), Sloth (MFR), Bauble Buddies (MFR), Green Amazon (MFR), Snowball Pug (MR), Spring Bunny Nose |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
