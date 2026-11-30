@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 01:25 UTC by the scrape workflow._
+_Updated 2026-11-30 01:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 01:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 28,200 | 2026-11-30T01:15 |
-| elve | 20 | 6,932 | 2026-11-30T01:15 |
+| amvgg | 20 | 28,471 | 2026-11-30T01:30 |
+| elve | 20 | 7,023 | 2026-11-30T01:31 |
 
-## AMVGG completed trades: 88,085 total
+## AMVGG completed trades: 88,103 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 291 |
+| 2026-11-30 | 309 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 01:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:25 | **QueenFrostChill2005**: Red Sand Dollar (MFR), Black Springer Spaniel (MFR), Toaster Hat, 2022 Birthday Cake | **divineproblem**: Glormy Leo (MFR) |
-| 01:25 | **martins10530**: Ride-A-Pet Potion | **fenix085L**: Unicorn |
-| 01:20 | **slaughtervitaI**: Pain au Chat (M) | **ally_28901**: Matcha Cat |
-| 01:20 | **dayn_okda12**: Tilcayo | **Violet_Moon11AG**: Siamese Cat |
-| 01:20 | **hollywoodwow1**: Diamond Amazon (MFR), Pink Cat (MFR), Munchkin Cat (MFR), Groundhog (MFR), Ballet Swan (MFR), Happy Clam (MFR), Moose Calf (MFR), Glacier Moth (MFR) ×2, Hare (MFR) | **002002002LE0**: Strawberry Tortle (MFR), Pelican (MFR) |
-| 01:20 | **ay3nnasworld**: Turtle (FR), Albino Monkey (FR) | **dadada11032**: Goose (FR) |
-| 01:20 | **DefinitelyNotCha6**: Catapult Stroller, Lunar Stroller ×2, Triple Stroller ×5, Crate Stroller ×7, Dog House Stroller, Froggy Stroller, Hatched Egg Stroller | **Lynn_n77**: Fly-A-Pet Potion |
-| 01:20 | **disapp6ar**: African Wild Dog (MFR) | **ariesdesire**: Cryptid (MFR), Cryptid (NFR) ×2, Cryptid (N) |
-| 01:20 | **Rainbowsareniceok**: Evil Chickatrice (N) | **lizzer27**: Hooray Pink Mega Neon Paint |
-| 01:20 | **zxl0106**: Turtle (FR) | **signature0500**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×13 |
-| 01:20 | **princess14sujiYT**: Siamese Cat (FR), Hare (NR) | **qpbbj1**: Goose (FR) |
-| 01:20 | **Angelbatista_me2**: Strawberry Shortcake Bat Dragon (FR), Queen Bee (NFR) | **aabeeyg**: Arctic Reindeer (FR) |
-| 01:20 | **alecmyer1309**: Evil Rock (R), Deathstalker Scorpion | **Furry_lechuga**: Ride-A-Pet Potion |
-| 01:20 | **ljwempire777**: Bat Dragon (FR), Hare (N), Irish Elk (MR) | **kaylamicmi**: Hedgehog (MFR), Spring Bunny Hood |
-| 01:20 | **Maybeimnotbig**: Dragonfruit Fox (MFR), Dango Penguins | **FXYZOP4**: Turtle (NFR) |
+| 01:30 | **Robillionnaire**: Many Mackerel (MFR), Border Collie (R) | **atracttion**: Hot Doggo (FR), Mini Pig (FR), Goose (R), Fly-A-Pet Potion |
+| 01:30 | **aristonamar231**: Ice Tub, Ash Zebra | **jauzyp**: Fly-A-Pet Potion |
+| 01:30 | **saritapro556**: Brown Springer Spaniel (NR), Ride-A-Pet Potion | **shadow999453**: Owlbear (R) |
+| 01:30 | **wanda_vision680**: Waffle Wyrm (N) | **MarJle1n**: Glormy Crab ×2 |
+| 01:30 | **Gothzru1ns**: Strawberry Shortcake Bat Dragon (FR), Peppermint Penguin (FR), Goose (R), Polar Bear, Count Slothula (N) | **xx_sunny2003**: Strawberry Shortcake Bat Dragon (NFR) |
+| 01:30 | **MICROCELE6BRITY**: Angel Wings, Cow (NFR) | **atracttion**: Many Mackerel (MFR) |
+| 01:30 | **danielM1208**: Chef Gorilla (N), Chef Hat | **rasyanoobbacon**: Moon Rabbit (N), Cozy Mistletroll (M) |
+| 01:30 | **sjkshwiei**: Ride-A-Pet Potion ×8 | **Meho1234565**: Latte Kitsune (R), Corn Doggo (R), Spring Bunny Hood |
+| 01:30 | **dadada11032**: Turtle (FR), Albino Monkey (FR) | **wndk2ksiwwl**: Candicorn (NFR) |
+| 01:30 | **meowgirlava**: Frost Dragon (FR), Cow (NFR) | **incisingg**: Crow (NFR) |
+| 01:30 | **A1d3n_L1ve**: Ride-A-Pet Potion ×2, Pain au Chat ×2 | **elproXD_7v7**: Chihuahua ×8 |
+| 01:30 | **ReaperHP4X**: Unicorn | **Banquitogamer025**: Ride-A-Pet Potion |
+| 01:30 | **nekoshift**: Cow (FR) | **Ems090311**: Peppermint Penguin (R), Ride-A-Pet Potion |
+| 01:30 | **Viphiel**: Tiny Wings, Unicorn Backpack, Lavender Dragon (NR), Guardian Lion (NFR) | **imjsaverage**: Kiwi (MFR) |
+| 01:30 | **elproXD_7v7**: Pain au Chat ×5 | **Robillionnaire**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
