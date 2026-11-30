@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 07:16 UTC by the scrape workflow._
+_Updated 2026-11-30 07:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 07:16 UTC by the scrape workflow._
 | amvgg | 20 | 34,343 | 2026-11-30T07:15 |
 | elve | 20 | 8,418 | 2026-11-30T07:15 |
 
-## AMVGG completed trades: 89,033 total
+## AMVGG completed trades: 89,035 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 1,239 |
+| 2026-11-30 | 1,241 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,6 +39,8 @@ _Updated 2026-11-30 07:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:20 | **raccoonybaloony**: Ride-A-Pet Potion ×7, Angus Cow (M) | **0NekimNick0**: Fly-A-Pet Potion ×4 |
+| 07:20 | **Ari_Blays**: Hare (MFR) | **ixqsix**: Unicorn Horn, 2022 Birthday Party Horn, Ice Cream Cone Hat, Water Rabbit (MFR) |
 | 07:15 | **jennifer_ponyta**: Polar Bear (NFR), Goat (FR), Goat (R), Nessie (R), Fly-A-Pet Potion | **Qt_niyahboo**: Cow (FR) |
 | 07:15 | **Elliehehe16**: Spring Bunny Hood, Unicorn (MFR) | **24k_ichi**: Snowball Pet (R), Snowball Pet, Cerberus, Dango Penguins ×2, Cake Friend, Chocolate Dutch Guinea Pig, Seabed Creeper, Lynx (R), Bunny Swirl, Musk Ox, Orange Butterfly, Binturong, French Bulldog, Mule, Great Pyrenees, Happy Duckling, Love Bird |
 | 07:15 | **XzB3arL3Synth7zX1088**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **lipton_milksh**: Jester Dragon (FR) |
@@ -52,8 +54,6 @@ _Updated 2026-11-30 07:16 UTC by the scrape workflow._
 | 07:15 | **sleewipyy**: Giraffe (FR), Tortoiseshell Guinea Pig | **AseesCr7GoesBoom**: Strawberry Tortle (M) |
 | 07:15 | **s1ltn0w**: Copycat (MFR) | **MohamedAfj1**: Glacier Moth (MFR) |
 | 07:15 | **TINTS12IJ**: Crystal Egg ×14 | **UnicornKitycorns**: Gemstone Egg |
-| 07:15 | **haylie90kmkh**: Gemstone Egg | **TINTS12IJ**: Crystal Egg ×9 |
-| 07:15 | **kkbghlpk**: Ride-A-Pet Potion ×6 | **TekuuBnaa**: Frost Fury (FR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
