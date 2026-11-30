@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 19:56 UTC by the scrape workflow._
+_Updated 2026-11-30 20:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 19:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 47,248 | 2026-11-30T19:45 |
-| elve | 20 | 11,612 | 2026-11-30T19:46 |
+| amvgg | 20 | 47,519 | 2026-11-30T20:00 |
+| elve | 20 | 11,675 | 2026-11-30T20:01 |
 
-## AMVGG completed trades: 91,788 total
+## AMVGG completed trades: 91,809 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 3,994 |
+| 2026-11-30 | 4,015 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 19:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:56 | **ANDTAG**: Candyfloss Chick (FR), Jester Dragon (NR), Jousting Horse (NFR), Lion Cub (R), Ram (NR), Ermine (MFR), Unicorn (NR), Super Saru (NR), Hyena, Flaming Fox (R), Flaming Fox, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **Elliehehe16**: Munchkin Cat (MR) |
-| 19:56 | **P0LTERGEISST**: California Condor (M), Ride-A-Pet Potion | **omgcoolsoph**: Onza (M) |
-| 19:56 | **Sasha4k8k**: Dalmatian (FR) | **Geekedwrld**: Turtle (FR) ×2, Peppermint Penguin (FR) |
-| 19:56 | **kkyn6**: Pet Handler Pro Certificate ×2 | **GlxssyvxBis**: Unicorn (N) |
-| 19:56 | **marktusya**: Kangaroo (NFR), Axolotl (NFR) | **Andres_agent**: Chocolate Chip Bat Dragon (FR) |
-| 19:56 | **Caliscat22**: Grinmoire ×2 | **adoptmeee_giirl**: Jumpscare |
-| 19:56 | **sarchive27**: Chocolate Dutch Guinea Pig (NR) | **Lilith_LuvsYou**: Chihuahua (MR) |
-| 19:56 | **bro_SiriusYT**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion ×2, Snorgle (M) | **BulbyUnder**: Evil Unicorn (FR) |
-| 19:56 | **luvyerh**: Cow (FR) | **otonite7**: Crocodile (FR), Elephant (R), Ride-A-Pet Potion ×2, Hare |
-| 19:56 | **AmvggPi0n41K**: Jester Dragon (NR) ×2, Jellyfish (R) | **Y0Y4LUV**: Strawberry Shortcake Bat Dragon (FR) |
-| 19:56 | **Lingling111206**: Haetae (NFR), Strawberry Shortcake Bat Dragon Backpack | **ZzzTrades7**: Goose (MFR), Strawberry Tortle (NFR) |
-| 19:56 | **zN0t_4ng3l**: Chocolate Chip Bat Dragon (FR), Skelicorn (N) ×2, Ride-A-Pet Potion | **GG_GILSPRO**: Strawberry Shortcake Bat Dragon (FR) |
-| 19:56 | **BLACKCAT202015**: Christmas Pudding Pup (R) | **11mbl_LoBumBo**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 19:56 | **baby_luntikk**: Crocodile (R) | **KTO_TU28**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×2, Starfish |
-| 19:56 | **diana08759**: Stygian Owl (M) | **Hope0904**: Cattuccino (N) |
+| 20:00 | **Paipapaprapaa**: Pig (NFR), Tiny Wings, Ride-A-Pet Potion | **XOU1Y**: Giant Anteater (NFR) |
+| 20:00 | **Kvvaczucha**: Firefly (N) | **Paipapaprapaa**: Jester Dragon |
+| 20:00 | **Allvooddo**: Arctic Dusk Dragon (F) | **The_Effentiel**: Ride-A-Pet Potion ×4 |
+| 20:00 | **andzdza**: Bubblegeist (MFR), Pupcicle (MFR), Great Pyrenees (MFR), Merhorse (MFR), Munchkin Cat (MFR) | **Anastasiadenk**: Lion Cub (MFR) |
+| 20:00 | **ayeeeAva**: Goose (FR), Ride-A-Pet Potion | **Summer_pookie11**: Strawberry Shortcake Bat Dragon (FR) |
+| 20:00 | **Nastya_367367**: Frost Unicorn (FR), Lion (R) | **emi_elf123**: Cow (FR) |
+| 20:00 | **SoShark1**: Hooray Pink Mega Neon Paint | **blin4d**: Ride-A-Pet Potion |
+| 20:00 | **tvxically**: Dalmatian (FR) | **soy_keylaa**: Pig (MFR) |
+| 20:00 | **olddeathcore**: Tombstone Ghostify, Fairy Bat Dragon | **FallenAngel_D666**: Arctic Dusk Dragon (MFR) |
+| 20:00 | **KBAC_KOLA0**: Ride-A-Pet Potion, Red Panda | **veronija24**: Choco Penguin (R), Mongoose (N) |
+| 20:00 | **Vqmpstqrry**: Golden Chow-Chow (MFR), Prismatic Butterfly (MFR) | **SkaterPlayzQueen2016**: Rose Dragon (MFR) |
+| 20:00 | **Envasik**: Balloon Unicorn (FR) ×2, Cryptid (FR), Siamese Cat (MFR), Ride-A-Pet Potion, Fly-A-Pet Potion | **Xxskibidy67**: Balloon Unicorn (NFR) |
+| 20:00 | **zqrxv0**: Ride-A-Pet Potion ×2 | **mommy_vka123**: Pet Handler Pro Certificate |
+| 20:00 | **Blueboi308**: Chocolate Chip Bat Dragon (FR) | **igari_ramarina**: Munchkin Cat (N), Blue Dog (FR) |
+| 20:00 | **Ems090311**: Strawberry Shortcake Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (FR) | **E_soj123**: Parrot (FR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
