@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 06:55 UTC by the scrape workflow._
+_Updated 2026-11-30 07:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 06:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 33,884 | 2026-11-30T06:45 |
-| elve | 20 | 8,338 | 2026-11-30T06:46 |
+| amvgg | 20 | 34,101 | 2026-11-30T07:00 |
+| elve | 20 | 8,391 | 2026-11-30T07:01 |
 
-## AMVGG completed trades: 88,978 total
+## AMVGG completed trades: 88,980 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 1,184 |
+| 2026-11-30 | 1,186 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,6 +39,8 @@ _Updated 2026-11-30 06:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:00 | **mariee20_03**: Mexican Wolf (M) | **peepyplops**: Crystal Egg ×9 |
+| 07:00 | **evvelxy**: Strawberry Clip, Picnic Basket, Corndog Mustache | **11Anime_Love1**: Ride-A-Pet Potion |
 | 06:55 | **justfortrading8**: Jousting Horse (MFR), Polar Bear (MFR), Turtle (FR) | **Addmymainpls2332**: Shrew (MFR), Snow Monkey (MFR) |
 | 06:55 | **BIg_BoRdy**: Pretty Pony (MFR) | **Ingamay**: Snowball Pet ×3, Snowball Pug, Happy Duckling ×3, Rooster ×2, Lamb (R), Frostbite Cub ×3, Brown Springer Spaniel ×4, Winter Buck |
 | 06:55 | **Lheonna5**: Chihuahua (N), Caramelgeist, Chihuahua | **jjnijoy7tc**: Fly-A-Pet Potion |
@@ -52,8 +54,6 @@ _Updated 2026-11-30 06:55 UTC by the scrape workflow._
 | 06:51 | **hoyuwy21**: Crystal Egg ×17 | **ELVEAMVGGTRADER890**: Ride-A-Pet Potion |
 | 06:51 | **Omar2002548**: Cloud Car | **WisteriasLadies**: Kangaroo (NFR) |
 | 06:51 | **77iixll**: Chick, Deinonychus, Lemonade Stand, Eggnog Hare, Easter Egg Friends | **BonyTuna**: Ride-A-Pet Potion |
-| 06:51 | **77iixll**: Kangaroo (FR), Ride-A-Pet Potion ×5, Bone Wings, Gingerbread Wings | **carolzinhac2009**: Turtle (FR) |
-| 06:51 | **xershaa**: Spring Bunny Feet ×2 | **reaInyancat**: Ride-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
