@@ -1,20 +1,20 @@
 # Collected data
 
-_Updated 2026-11-30 01:11 UTC by the scrape workflow._
+_Updated 2026-11-30 01:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 30 | 2026-11-11T1036Z | 2026-11-29T0315Z |
+| elve | 31 | 2026-11-11T1036Z | 2026-11-30T0116Z |
 | amvgg | 81 | 2026-11-11T1036Z | 2026-11-29T1716Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 27,937 | 2026-11-30T01:00 |
-| elve | 20 | 6,903 | 2026-11-30T01:01 |
+| amvgg | 20 | 28,200 | 2026-11-30T01:15 |
+| elve | 20 | 6,932 | 2026-11-30T01:15 |
 
 ## AMVGG completed trades: 88,053 total
 
@@ -55,25 +55,25 @@ _Updated 2026-11-30 01:11 UTC by the scrape workflow._
 | 01:11 | **faikubjotch**: Firefighter Gibbon (N), Kiwi Kiwi | **detective_emilly**: Ride-A-Pet Potion |
 | 01:11 | **Ice_Dragoin**: Ride-A-Pet Potion | **RiderSilverFox**: Crystal Egg ×18 |
 
-## Elvebredd value changes: 63,505 since 2023-09-16
+## Elvebredd value changes: 63,582 since 2023-09-16
 
 | When (UTC) | Item | Variant | Old | New |
 |---|---|---|---|---|
-| 2026-11-29 02:25 | Amethyst Penguin | mega fly ride | 2144 | 2112 |
-| 2026-11-29 02:25 | Amethyst Penguin | neon fly ride | 522 | 514 |
-| 2026-11-29 02:25 | Amethyst Penguin | default fly ride | 128 | 126 |
-| 2026-11-29 02:25 | Matcha Cat | mega fly ride | 152 | 144 |
-| 2026-11-29 02:25 | Matcha Cat | neon fly ride | 37 | 35 |
-| 2026-11-29 02:25 | Matcha Cat | default no potion | 8 | 7.5 |
-| 2026-11-29 02:25 | Strawberry Tortle | mega fly ride | 460 | 468 |
-| 2026-11-29 02:25 | Strawberry Tortle | neon fly ride | 113 | 115 |
-| 2026-11-29 02:25 | Strawberry Tortle | default no potion | 27 | 27.5 |
-| 2026-11-29 02:25 | Tortoiseshell Guinea Pig | mega fly ride | 330 | 310 |
-| 2026-11-29 02:25 | Tortoiseshell Guinea Pig | neon fly ride | 81 | 76 |
-| 2026-11-29 02:25 | Tortoiseshell Guinea Pig | default no potion | 18.5 | 18 |
-| 2026-11-29 02:25 | Dango Penguins | mega fly ride | 58 | 56 |
-| 2026-11-29 02:25 | Dango Penguins | neon fly ride | 14 | 13.5 |
-| 2026-11-29 02:25 | Dango Penguins | default no potion | 2.75 | 2.65 |
+| 2026-11-30 01:08 | Tilcayo | mega fly ride | - | 400 |
+| 2026-11-30 01:08 | Tilcayo | mega no potion | - | 397 |
+| 2026-11-30 01:08 | Tilcayo | neon fly ride | - | 96 |
+| 2026-11-30 01:08 | Tilcayo | neon no potion | - | 94 |
+| 2026-11-30 01:08 | Tilcayo | default fly ride | - | 23.5 |
+| 2026-11-30 01:08 | Tilcayo | default no potion | - | 22.5 |
+| 2026-11-30 01:08 | Hooray | mega fly ride | - | 20.2 |
+| 2026-11-30 01:08 | Hooray | mega no potion | - | 17.2 |
+| 2026-11-30 01:08 | Hooray | neon fly ride | - | 4.8 |
+| 2026-11-30 01:08 | Hooray | neon no potion | - | 3.95 |
+| 2026-11-30 01:08 | Hooray | default fly ride | - | 1.3 |
+| 2026-11-30 01:08 | Hooray | default no potion | - | 0.8 |
+| 2026-11-30 01:08 | Pupcicle | mega fly ride | 20.2 | 16.2 |
+| 2026-11-30 01:08 | Pupcicle | neon fly ride | 4.8 | 3.8 |
+| 2026-11-30 01:08 | Pupcicle | default no potion | 0.8 | 0.6 |
 
 ## AMVGG value changes: 8,503 since 2026-06-02
 
