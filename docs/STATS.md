@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 22:01 UTC by the scrape workflow._
+_Updated 2026-11-30 22:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 22:01 UTC by the scrape workflow._
 | amvgg | 20 | 49,584 | 2026-11-30T22:00 |
 | elve | 20 | 12,134 | 2026-11-30T22:01 |
 
-## AMVGG completed trades: 92,308 total
+## AMVGG completed trades: 92,346 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 4,514 |
+| 2026-11-30 | 4,552 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 22:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:00 | **gavinmrgoon**: Jester Dragon (NFR), Fly-A-Pet Potion | **unicornpoop198123**: Unicorn Horn |
-| 22:00 | **Giocoolnan**: Caterpillar (MFR), Copycat (MFR), Goat (MFR), German Shepherd (MFR) | **Leck_aia181**: Alpaca (MFR) |
-| 22:00 | **joeyharri12**: Mini Pig (MFR) | **crown12256**: Parrot (FR), Cow (FR) ×3, Lion Cub (MFR) |
-| 22:00 | **CookieGothic**: African Wild Dog (FR) | **natesctrl**: Hive Backpack |
-| 22:00 | **TENTACO0L**: Diamond King Penguin (MFR), Emperor Gorilla (MFR), Diamond Amazon (M), Giant Gold Scarab (MFR), Golden Chow-Chow (MR), Puffin (M) | **imlikethel**: Diamond Albatross (MFR) ×4, Diamond Albatross (MR), 2022 Birthday Confetti Cannon |
-| 22:00 | **baby_brooke2007ban**: Orca ×18 | **Herlyss08**: Gemstone Egg |
-| 22:00 | **miffy444444**: Matcha Cat (NR) | **Sahori_Natsuki**: Strawberry Tortle (FR) |
-| 22:00 | **reaper_pickles**: Ride-A-Pet Potion | **itsnottt_mexx**: Paint Sealer ×14 |
-| 22:00 | **lara_lara1410**: Crow (FR), Red Squirrel (MFR), Ride-A-Pet Potion ×2 | **mlskogen**: Balloon Unicorn (FR) |
-| 22:00 | **mm2onlytrading**: Eco Orange Pumpkin Pie Wings | **Polita721**: Ride-A-Pet Potion |
-| 22:00 | **IRose4730**: Love Letter, Cotton Candy Hat | **naka_paka71**: Ride-A-Pet Potion |
-| 22:00 | **Heidhs59**: Meerkat | **8_lsr**: Pirate Ship House |
-| 22:00 | **Hokky_q**: Mini Pig (FR), Mini Pig (R), Candicorn (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **GTXZR9_z**: Evil Unicorn (FR) |
-| 22:00 | **mayl_soft**: Ride-A-Pet Potion, Mushroom Friend | **xMoon_289**: Moonbeam Butterfly |
-| 22:00 | **Carlin_Fofinho**: Pirate Ghost Capuchin Monkey (NFR) | **tsareena13567**: Kangaroo (NFR) |
+| 22:11 | **Carlin_Fofinho**: Kangaroo (NFR) | **av1ly**: Turkey (MFR) |
+| 22:11 | **chokitoxszw**: Caterpillar, Halloween Evil Dachshund (MFR), Pupcake (MR), Scarecrow Cat (MFR), Koi Carp (MR), Dirty Ducky (M), Ride-A-Pet Potion | **Lingling111206**: Sushi Penguin (M), S'mores Raccoon (MFR) |
+| 22:11 | **idctbf11**: Apple Owl (MFR) | **ichbinsehhhr**: Red Dutch Guinea Pig (NFR) |
+| 22:11 | **ToMuchCats22**: Majestic Pony (MFR) | **MEGAWARRIOR254**: Chocolate Chip Bat Dragon (FR) |
+| 22:11 | **xmikaeq**: Cow, Werewolf (FR), Blue Cat Ear Headphones | **RBLX_sophiaOmg**: Alley Cat (MFR) |
+| 22:11 | **eyeofrahismymom**: Mini Pig (FR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **gattitakawaii16**: Strawberry Shortcake Bat Dragon (FR) |
+| 22:11 | **laserlucafeboy**: Goldfish | **irisjgh6**: Hooray |
+| 22:11 | **SimplyPokee**: Diamond Butterfly (NFR), Zombie Wolf (MFR), Shih Tzu (M) | **Cinzsins**: Fairy Bat Dragon (MFR) |
+| 22:11 | **fyuyyuuuu**: Werewolf (FR), Swan (NFR), Nessie (R), Ride-A-Pet Potion ×2 | **YUMIIMOTHZZ**: Goose (R) |
+| 22:11 | **abdoosaad**: Polar Bear (R) | **RsGhostKillz**: Maine Coon (NFR), Angus Cow (MFR), Reindeer |
+| 22:11 | **ff_princesa2**: Green Butterfly (NR) | **Delulufutiful**: Puffer Fish (NR) |
+| 22:11 | **RhodesyMate16**: Strawberry Shortcake Bat Dragon (FR) ×6, Chocolate Chip Bat Dragon (FR) ×2, Dalmatian (FR) ×2, Strawberry Shortcake Bat Dragon (NFR) ×2, Arctic Reindeer (NFR) ×2, Chocolate Chip Bat Dragon (NFR), Hedgehog (NFR), Evil Unicorn (FR), Arctic Reindeer (FR) | **rhysandaliciarules**: Owl (MFR) |
+| 22:11 | **Alaska_rdx**: Crystal Egg ×12 | **Cookies_Venus**: Ride-A-Pet Potion |
+| 22:11 | **kayzilea**: Black Macaque (MR) | **wh1mzical**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 |
+| 22:11 | **ARLEKIN4Ok1**: Retired Egg ×3 | **PrncssPchh**: Snowy Mammoth |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
