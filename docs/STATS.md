@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 01:46 UTC by the scrape workflow._
+_Updated 2026-11-30 01:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 01:46 UTC by the scrape workflow._
 | amvgg | 20 | 28,723 | 2026-11-30T01:45 |
 | elve | 20 | 7,105 | 2026-11-30T01:46 |
 
-## AMVGG completed trades: 88,148 total
+## AMVGG completed trades: 88,178 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 354 |
+| 2026-11-30 | 384 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 01:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:40 | **kitty_2309403**: Strawberry Shortcake Bat Dragon (FR), Goose (FR) | **little_fungus4**: Haetyphoon |
-| 01:40 | **r_vn08**: Cherry-On-Top, Tiny Wings | **utotbaho11**: Angel Wings |
-| 01:40 | **TiaNovaTDN**: Pain au Chat (N), Pain au Chat ×12, Alicorn, Golden Unicorn | **Cattychiee**: Pain au Chat (M) |
-| 01:40 | **Jamesss86kt**: Cupid Dragon (NFR), Papa Moose (R), Tan Chow-Chow (MFR) | **xJI_CHx**: Peppermint Penguin (FR) |
-| 01:40 | **hisfemininesecret**: Strawberry Tortle (MFR) | **duucksx**: Copycat (MFR), Cabbit (MFR), Spring Bunny Nose |
-| 01:40 | **slvrxtI**: Strawberry Shortcake Bat Dragon (NFR) | **The_JuJubee13**: Tuxedo Cat (MFR), Water Rabbit (M), Kiwi Kiwi (M), Flower Power Duckling (MFR), Chipmunk (MFR), Canadian Goose (MFR), Pupcake (MFR), Leopard Cat (MFR), Nightmare Owl (MFR), Partridge (MFR) |
-| 01:40 | **Kriper_ka**: Fly-A-Pet Potion ×2, Chameleon (R) | **txella_tzuyu**: Jester Dragon (R) |
-| 01:40 | **XzDanc3ryFDanc3rfzX1**: Gingerbread Mansion, Royal Egg ×4 | **BXNNIELoVE**: Ride-A-Pet Potion |
-| 01:40 | **yoyo72034**: Arctic Fox, Chocolate Dutch Guinea Pig ×2, Tiny Wings, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **fefepandapro**: Turtle (FR) |
-| 01:40 | **zoommbbeee**: Spring Bunny Hood | **AiBike_2akk**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 01:40 | **lba_fofe**: Owl (FR), Cow (FR), Sugar Glider (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **incisingg**: Frost Dragon (FR) |
-| 01:40 | **gh0steddsoull**: Red Squirrel (FR) | **Furry_lechuga**: Ride-A-Pet Potion |
-| 01:40 | **FastestNeon**: Vampire Dragon (MFR) ×2, Glacier Kitsune (MFR) | **Sydneyzozo1**: Frost Dragon (FR) |
-| 01:40 | **000_leo**: Fairy Bat Dragon (R) | **Robloxians7j0j0f6h**: Unicorn (NFR) ×2, Cerberus (NFR), Ram (N), Chocolate Dutch Guinea Pig, Samoyed (M), Black Springer Spaniel, Panda, Puptune, Snowball Pet, Little Lamb (N), Hamster |
-| 01:40 | **ilikecheese4evrduh1**: Chocolate Chip Bat Dragon (FR), King Penguin (NFR) | **clearlythorn**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:55 | **Auds191102**: Ballet Swan (MFR) | **Anjel0395**: Ring-Tailed Lemur (MFR) |
+| 01:55 | **heavilydream**: Crystal Egg ×10 | **Omar2002548**: Gemstone Egg |
+| 01:55 | **VenusD7607**: Alpaca (FR), Pig (R) | **rinconbrandon2012**: Mini Pig (FR) |
+| 01:55 | **Darknesskiller2504**: Chocolate Chip Bat Dragon (FR) | **Tuminionsitoxd123**: Mini Pig, Siamese Cat |
+| 01:55 | **Pao_ComRequeijaokkj**: Spring Bunny Hood | **CYB3R_S0ULZZZ**: Field Mouse |
+| 01:55 | **hanb3ki**: Parrot (FR), Evil Unicorn (FR) | **Mcdonaldsofaustralia**: Frost Dragon (FR) |
+| 01:55 | **Fantasticgameyy**: Puptune (MFR) | **Veinlxz**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 01:55 | **Epic777378**: Ride-A-Pet Potion ×4 | **elifanaekinci**: Pet Handler Pro Certificate ×2 |
+| 01:55 | **Anime_Fan244298**: Glyptodon Ducky (M), Bison (M) | **Dan9732224**: Ride-A-Pet Potion |
+| 01:55 | **hipiggyya**: Turtle (R) | **Miqaima_3**: Fallow Deer (NFR) |
+| 01:55 | **Kjbrwaeruertaea**: Ride-A-Pet Potion ×5 | **Amiyaki01**: Puffer Fish (NR) |
+| 01:55 | **sssouleatr**: Orange Butterfly (MFR), Matcha Cat, Kiwi Kiwi | **Laurinha_cake**: Hooray (MFR) |
+| 01:55 | **Xxskibidy67**: Chocolate Chip Bat Dragon (NFR), Arctic Reindeer (FR), Rain Cloud Hat | **robloxnaomi3**: Owl (FR) |
+| 01:55 | **bombasticbatti**: Bush Elephant (NFR), Alley Cat (MFR), Hot Doggo, Harp Seal (N) | **Finleyjxx**: Chocolate Chip Bat Dragon (NFR) |
+| 01:55 | **Gloria_Star03**: Lava Wolf | **xwifiskeletonxx**: Cotton Candy Hat, Fishbone Badge, Unfortunate Eyelashes |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
