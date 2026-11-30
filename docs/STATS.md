@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 22:11 UTC by the scrape workflow._
+_Updated 2026-11-30 22:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 22:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 49,584 | 2026-11-30T22:00 |
-| elve | 20 | 12,134 | 2026-11-30T22:01 |
+| amvgg | 20 | 49,822 | 2026-11-30T22:15 |
+| elve | 20 | 12,160 | 2026-11-30T22:16 |
 
-## AMVGG completed trades: 92,346 total
+## AMVGG completed trades: 92,350 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 4,552 |
+| 2026-11-30 | 4,556 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,6 +39,10 @@ _Updated 2026-11-30 22:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:15 | **zofia1247**: Balloon Unicorn, Ride-A-Pet Potion, Space Whale | **lovealleycats**: Balloon Unicorn (FR) |
+| 22:15 | **rznvy**: Frost Dragon (FR), Parrot (FR), Crow (FR), Haetae, Grim Dragon (FR) ×3, 2022 Birthday Party Hat, Werewolf (R), White Amazon (MR), Fly-A-Pet Potion ×4 | **kaylamicmi**: Bat Dragon (FR) |
+| 22:15 | **asmornn**: Unicorn (MFR) | **wths1n**: Ride-A-Pet Potion ×14 |
+| 22:15 | **eeveelover2007lover**: Admin Abuse Egg ×18 | **ghxstlyfriend**: Ride-A-Pet Potion |
 | 22:11 | **Carlin_Fofinho**: Kangaroo (NFR) | **av1ly**: Turkey (MFR) |
 | 22:11 | **chokitoxszw**: Caterpillar, Halloween Evil Dachshund (MFR), Pupcake (MR), Scarecrow Cat (MFR), Koi Carp (MR), Dirty Ducky (M), Ride-A-Pet Potion | **Lingling111206**: Sushi Penguin (M), S'mores Raccoon (MFR) |
 | 22:11 | **idctbf11**: Apple Owl (MFR) | **ichbinsehhhr**: Red Dutch Guinea Pig (NFR) |
@@ -50,10 +54,6 @@ _Updated 2026-11-30 22:11 UTC by the scrape workflow._
 | 22:11 | **fyuyyuuuu**: Werewolf (FR), Swan (NFR), Nessie (R), Ride-A-Pet Potion ×2 | **YUMIIMOTHZZ**: Goose (R) |
 | 22:11 | **abdoosaad**: Polar Bear (R) | **RsGhostKillz**: Maine Coon (NFR), Angus Cow (MFR), Reindeer |
 | 22:11 | **ff_princesa2**: Green Butterfly (NR) | **Delulufutiful**: Puffer Fish (NR) |
-| 22:11 | **RhodesyMate16**: Strawberry Shortcake Bat Dragon (FR) ×6, Chocolate Chip Bat Dragon (FR) ×2, Dalmatian (FR) ×2, Strawberry Shortcake Bat Dragon (NFR) ×2, Arctic Reindeer (NFR) ×2, Chocolate Chip Bat Dragon (NFR), Hedgehog (NFR), Evil Unicorn (FR), Arctic Reindeer (FR) | **rhysandaliciarules**: Owl (MFR) |
-| 22:11 | **Alaska_rdx**: Crystal Egg ×12 | **Cookies_Venus**: Ride-A-Pet Potion |
-| 22:11 | **kayzilea**: Black Macaque (MR) | **wh1mzical**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 |
-| 22:11 | **ARLEKIN4Ok1**: Retired Egg ×3 | **PrncssPchh**: Snowy Mammoth |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
