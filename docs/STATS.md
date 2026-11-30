@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 18:25 UTC by the scrape workflow._
+_Updated 2026-11-30 18:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 18:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 45,678 | 2026-11-30T18:15 |
-| elve | 20 | 11,181 | 2026-11-30T18:16 |
+| amvgg | 20 | 45,959 | 2026-11-30T18:30 |
+| elve | 20 | 11,256 | 2026-11-30T18:31 |
 
-## AMVGG completed trades: 91,383 total
+## AMVGG completed trades: 91,430 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 3,589 |
+| 2026-11-30 | 3,636 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 18:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:21 | **MoonintheEarth_Luna**: Crystal Egg ×18 | **PrincessSweetness111**: Chihuahua ×4 |
-| 18:21 | **veiixzlj**: Goat (MFR) | **ASHSD1ARYX0**: Red Dutch Guinea Pig (MFR), Snow Monkey (MFR), Spring Bunny Nose |
-| 18:21 | **Notrudegirl124**: Turtle (NFR), Tiny Wings | **ggjrtemuw**: Cabbit (FR), Fairy Bat Dragon (FR) |
-| 18:21 | **rebipiu**: Fairy Bat Dragon (FR), Pain au Chat (N) | **MilanaGrande4**: Cabbit (FR) |
-| 18:21 | **zenapork_alt**: Peppermint Penguin (FR), Ride-A-Pet Potion | **madebyflower**: Cow (FR) |
-| 18:21 | **ryoalaz**: Chick Backpack | **unicorn708968**: Retired Egg ×12 |
-| 18:21 | **otonite7**: African Wild Dog (FR), Evil Unicorn (FR), Siamese Cat, Golden Lettuce | **Hexenben**: Frost Dragon (FR) |
-| 18:21 | **meller_salltt**: Fly-A-Pet Potion | **zpro_jumpeur**: Pain au Chat ×7 |
-| 18:21 | **v4niiela**: Ride-A-Pet Potion ×3 | **Hehe_hehehehehehehh0**: Electric Hornet (N) ×3, Thunderfisher (N) ×2, Snowy Mammoth (N), Ibis (N) |
-| 18:21 | **luvyerh**: Cow (FR) | **M4r1i1i1**: Elephant (FR), Crocodile (R), Polar Bear (FR) |
-| 18:21 | **LieuweGeerte07**: Hooray ×2 | **Robert_mila**: Ride-A-Pet Potion |
-| 18:21 | **LieuweGeerte07**: Cabbit (NR) | **IDS7274639**: Strawberry Shortcake Bat Dragon (R) ×2 |
-| 18:21 | **NomZixxx**: Mini Pig (NFR), Cow (NFR), Turtle (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **selensecretacc**: Owl (FR) |
-| 18:21 | **LaGataVoladoraCaty**: Bubblegeist, Purrowl, Golden Griffin | **littlefelonies**: Mexican Wolf ×16 |
-| 18:21 | **xXVeryCuteCowXx**: Siamese Cat (R), Ride-A-Pet Potion ×2 | **Expiredsprinkles13**: Strawberry Tortle |
+| 18:30 | **df_144638**: Siamese Cat (R), Ride-A-Pet Potion ×10, Tree Kangaroo | **Hyulsha1488**: Cow (R) |
+| 18:30 | **Imaxingsx**: Evil Unicorn (FR), Dalmatian (FR), Fallow Deer (NR) | **polinalollipolly**: Parrot (FR) |
+| 18:30 | **XvaleriaX750**: Three Blind Mice | **eeveelover2007lover**: Blue Whale |
+| 18:30 | **killsq1**: Swan (R) | **ikabackflip**: Ride-A-Pet Potion ×2 |
+| 18:30 | **Uluana_960**: Ride-A-Pet Potion ×2 | **cocowiol**: Snow Monkey, Christmas Pudding House |
+| 18:30 | **kreker0900**: Strawberry Shortcake Bat Dragon (FR) | **oooopppppaad**: Flaming Fox (M), Chihuahua (M) |
+| 18:30 | **LieuweGeerte07**: Hooray | **winnie_pandi**: Bunny Swirl |
+| 18:30 | **msavvv9**: Hedgehog (R), Gold Tiara | **Trqshtalk**: Cryptid (FR) |
+| 18:30 | **arseniy_334412**: Grim Dragon (FR) ×2, Fly-A-Pet Potion ×3, Pet Handler Pro Certificate ×7, Dango Penguins | **catt_lo1**: Dalmatian (FR) |
+| 18:30 | **blossopeony**: Ride-A-Pet Potion, Skelicorn (M) | **marcelaxvxd**: Rainbow Trout (M), Toxic Kaijunior (N), Clover Cow (NR), Crab (N), Cockroach (N) |
+| 18:30 | **disparadact**: Cow (NFR), Tiny Wings | **kryzhevych**: Ring-Tailed Lemur (MFR) |
+| 18:30 | **kelsiiaaxo**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (R), Owl (FR), Hedgehog (FR), Kangaroo (R), Pancake Stack | **zavenhaym**: Giraffe (FR) |
+| 18:30 | **ItzJeanetteBacon08**: Fairy Bat Dragon (FR) | **signature0500**: Turtle (FR), Ride-A-Pet Potion ×3 |
+| 18:30 | **d3lvq**: Siamese Cat (FR), Munchkin Cat (R) | **anekalubitnaruto**: Fairy Bat Dragon (FR), Alley Cat (FR) |
+| 18:30 | **Kaktysuk56**: Lunar Gold Tiger (NR) | **crazycoolme1**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
