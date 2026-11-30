@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 02:55 UTC by the scrape workflow._
+_Updated 2026-11-30 03:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 02:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 29,822 | 2026-11-30T02:45 |
-| elve | 20 | 7,392 | 2026-11-30T02:46 |
+| amvgg | 20 | 30,098 | 2026-11-30T03:00 |
+| elve | 20 | 7,458 | 2026-11-30T03:01 |
 
-## AMVGG completed trades: 88,364 total
+## AMVGG completed trades: 88,383 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 570 |
+| 2026-11-30 | 589 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 02:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:51 | **pawthetiic**: Jekyll Hydra (MFR), Kangaroo (FR) | **Enzolino_Fusarini3**: Cow (MFR), Puffin (MFR), Crow, Fly-A-Pet Potion |
-| 02:51 | **123luna958**: Yule Log Dog (R) | **XxzoeyxX553**: Fly-A-Pet Potion |
-| 02:51 | **NEC0T1N4**: Chocolate Chip Bat Dragon (FR) | **fhis64**: Albino Monkey (NFR) |
-| 02:51 | **winis3003**: Blue Dog (F) | **Wockillzzz2**: Fly-A-Pet Potion ×7 |
-| 02:51 | **purebelly**: Elephant (FR), Ride-A-Pet Potion ×2 | **cl4irdyc4t**: Kangaroo (FR) |
-| 02:51 | **Little_Skuz**: Strawberry Tortle (R), Fly-A-Pet Potion ×2 | **cl4irdyc4t**: Cabbit (FR) |
-| 02:51 | **Animedefense152**: Kangaroo (R), Lavender Dragon, Frost Fury, Naga Dragon (F), Guardian Lion (FR) | **cl4irdyc4t**: Strawberry Tortle (FR) |
-| 02:51 | **cutie021409**: Pupcicle ×2 | **1tsbraii**: Ride-A-Pet Potion ×2 |
-| 02:51 | **ydoch1213**: Harp Seal (MR), Strawberry Tortle, Vanilla Penguin (R), Love Letter, Butter Knife | **Inclemnc**: Strawberry Shortcake Bat Dragon (FR) |
-| 02:51 | **ReadyWest**: Shiver Wolf ×2 | **Wayda_Jaida**: Ride-A-Pet Potion |
-| 02:51 | **SoftyGirl371**: Candy Hare | **Wayda_Jaida**: Fly-A-Pet Potion |
-| 02:51 | **Samanthaai89**: Fly-A-Pet Potion | **Omqitzchloe123**: Mr. Whiskerpips (NR) |
-| 02:51 | **lxHatsunexl**: Hooray Pink Mega Neon Paint, Paint Sealer ×3 | **yrgirlknz**: Candyfloss Mega Neon Paint |
-| 02:51 | **islandicsinger**: Fallow Deer (MFR), Candicorn (NFR), Kangaroo (FR), Fallow Deer (FR), Ballet Swan ×4, Fly-A-Pet Potion, Ride-A-Pet Potion ×6 | **crybabydoIl**: Balloon Unicorn (FR) |
-| 02:51 | **Kobe242136**: Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion ×5 | **aliir1875**: Arctic Reindeer (FR) |
+| 03:00 | **IDFeelAnything**: Fly-A-Pet Potion, Crystal Egg | **123luna958**: Swan |
+| 03:00 | **Num1BakuDekushipper**: Admin Abuse Egg ×18 | **rebootpablo**: Ride-A-Pet Potion |
+| 03:00 | **Diashka_avika**: Gemstone Egg ×2, Fairytale Egg ×2 | **rebootpablo**: Ride-A-Pet Potion |
+| 03:00 | **xvanillaangels**: Border Collie (MFR) | **human4691236**: Cryptid (FR), Strawberry Shortcake Bat Dragon (FR) |
+| 03:00 | **atracttion**: Bunny Carriage, Snowball Pet (NFR) | **13kdiino**: 2022 Birthday Party Horn |
+| 03:00 | **ZakeOnceTwice**: Haetyphoon ×2 | **Idk_Duck1238**: Ankylosaurus (MFR) |
+| 03:00 | **CloudAMs**: Crystal Egg ×18 | **vaIxhrtz**: Ride-A-Pet Potion |
+| 03:00 | **Francescabionic**: Cerberus (NFR), Frost Fury (FR) | **startadm0**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×9 |
+| 03:00 | **j2v73r**: Kangaroo (FR) ×2, Candicorn (FR), Polar Bear (NFR) | **ShadowYTW**: Arctic Dusk Dragon (MFR) |
+| 03:00 | **Marilynbrandt662**: Owl (FR), Dango Penguins (MFR), Copycat (N) | **divineproblem**: Frost Dragon (FR) |
+| 03:00 | **4rtBl0ck**: Cow (R), Puffin (NFR) | **BasicWeather**: Chocolate Chip Bat Dragon (FR) |
+| 03:00 | **donnotinteract**: Munchkin Cat (MFR) | **Lda280**: Cow (FR), Arctic Fox (FR), Panda (NFR), Arctic Fox, Sugar Glider (R), Christmas Pudding Pup (R) |
+| 03:00 | **idarealbunny**: Copycat, Lynx | **nezvk0_chqn**: Harp Seal (N) |
+| 03:00 | **Giannlezzz**: Cuddly Candle (FR) | **FAIRY_264**: Crystal Egg ×18 |
+| 03:00 | **cupcakesandbunni**: Latte Kitsune (NFR), Water Rabbit (N), Amami Rabbit (N), Cotton Candy Hat, Flower Monocle, Chocolate Chip Bat Dragon Backpack, Ermine (M), Spring Bunny Nose | **sjkshwiei**: Sheeeeep (NFR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
