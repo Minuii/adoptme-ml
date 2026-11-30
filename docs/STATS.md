@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 18:01 UTC by the scrape workflow._
+_Updated 2026-11-30 18:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 18:01 UTC by the scrape workflow._
 | amvgg | 20 | 45,418 | 2026-11-30T18:00 |
 | elve | 20 | 11,160 | 2026-11-30T18:01 |
 
-## AMVGG completed trades: 91,276 total
+## AMVGG completed trades: 91,312 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 3,482 |
+| 2026-11-30 | 3,518 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 18:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:00 | **0nnlyDani**: African Wild Dog (FR), Cow (R), Turtle, Copycat | **UnikittyQwQ_l**: Owl (FR) |
-| 18:00 | **el_juli2000**: Ride-A-Pet Potion, Chihuahua | **Flydershaa**: T-Rex (R) |
-| 18:00 | **HEADKLPZ**: Ride-A-Pet Potion | **lxHatsunexl**: Crimson Heatwave Mega Neon Paint |
-| 18:00 | **cxltwaste**: Sakura Spirit (MFR), Kangaroo (FR), Pig | **amvggtradingalt9**: Silverback Gorilla (MFR) |
-| 18:00 | **Cheeky_Chops221**: Shark Puppy (R), Shark Puppy ×3, Crocodile (FR), Tree Kangaroo (NR) | **Dinkarrt**: Cabbit (FR) ×2 |
-| 18:00 | **zeniks_lega777**: Unicorn Ducky, Muskrat, Crimson Cape ×3, Little Lamb ×2, Corgi, Orca, Waffle Wyrm, Alicorn (F), Dolphin, Pain au Chat | **Speeddrawaccaount2**: Ride-A-Pet Potion |
-| 17:55 | **diankaa_vip**: Little Lamb (R), Chocolate Labrador (NR), Bubblegeist | **ikabackflip**: Ride-A-Pet Potion |
-| 17:55 | **MyStarPets1**: Jester Dragon (R), Pink Instant Camera | **Sandy_56780**: Jester Dragon (F) |
-| 17:55 | **yk_xlea**: Strawberry Shortcake Bat Dragon (FR) ×2 | **stasa_90l**: Arctic Fox (NR), Frost Unicorn (FR), Frost Fury (N), Frost Fury, Phantom Dragon, Goldhorn (NFR), Alley Cat (NR), Kitty Bat (M), Arctic Fox (R), Fly-A-Pet Potion |
-| 17:55 | **Bpdans**: Paint Sealer ×16 | **Airysterin**: Ride-A-Pet Potion |
-| 17:55 | **gggpppgggppp1**: Crystal Egg ×18 | **danilxxx06_pop**: Fly-A-Pet Potion |
-| 17:55 | **istory_li**: Munchkin Cat (NR), Ride-A-Pet Potion ×2 | **warghoo**: Peppermint Penguin (FR) |
-| 17:55 | **vTrusted_kxdxn**: Cow (FR), Cow, Rhino (MFR) | **Tandpastatub_e**: Kangaroo (MFR) |
-| 17:55 | **antilucqa**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **Angel_Compl3xLOL**: Christmas Pudding Pup (FR) |
-| 17:55 | **4B6013**: Gemstone Egg ×2 | **k3eu3e**: Ride-A-Pet Potion |
+| 18:11 | **zpro_jumpeur**: Pet Handler Pro Certificate ×2 | **LaymushkaUwU**: Fly-A-Pet Potion ×2 |
+| 18:11 | **BALLERINA_EMI**: Chihuahua ×2, Hooray ×3 | **ylyzacanete**: Fly-A-Pet Potion |
+| 18:11 | **Krismasterdang**: Turtle (FR) ×3, Elephant (R), Crocodile (R) | **beautiful_moonUwU1**: Evil Unicorn (FR) |
+| 18:11 | **black5786t**: Crow (NFR), Turtle (FR), Kangaroo (FR) ×5, Lion (FR), Ride-A-Pet Potion, Dog Backpack | **W1NT3R_991224**: Frost Dragon (NFR) |
+| 18:11 | **KBAC_KOLA0**: Well, Actually Walrus Sticker, Berry Cool Cube | **11kiradog**: Ride-A-Pet Potion |
+| 18:11 | **LiekeLuvsWillow**: Turtle (FR) | **Aslyloving123**: Shark Puppy, Ride-A-Pet Potion ×13, Canadian Goose, Deathstalker Scorpion |
+| 18:11 | **ithGrts_tt**: Lion (FR), Matcha Cat (NFR) | **lenyvai2010pro**: Hot Doggo (FR) |
+| 18:11 | **NotSweatyOnion**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×2 | **Vitek_228666**: Turtle |
+| 18:11 | **yodewrong**: Arctic Reindeer (FR), Unicorn (N), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 | **Roblox_queenka467**: Dalmatian (FR) |
+| 18:11 | **Vitek_228666**: Kangaroo (FR) | **AzamatR11**: Ride-A-Pet Potion ×17 |
+| 18:11 | **XxkfirxbushxX**: Christmas Pudding Pup (MFR), Arctic Reindeer (MFR), Alpaca (MFR), Red Squirrel (MR) | **Cinzsins**: Bat Dragon (FR) |
+| 18:11 | **mistletwirl**: Fly-A-Pet Potion | **Viktoria_11942**: Stitches (M) |
+| 18:11 | **rrnmaaaa**: Ride-A-Pet Potion ×2 | **XxOmgItsFrankie**: Dango Penguins |
+| 18:11 | **qwtalia**: Fly-A-Pet Potion | **Trixcaughtlackin**: Pain au Chat ×8 |
+| 18:11 | **Lamas956**: Chocolate Chip Bat Dragon (FR), Siamese Cat (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Booriq**: Dalmatian (FR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
