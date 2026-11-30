@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 03:46 UTC by the scrape workflow._
+_Updated 2026-11-30 03:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 03:46 UTC by the scrape workflow._
 | amvgg | 20 | 30,836 | 2026-11-30T03:45 |
 | elve | 20 | 7,664 | 2026-11-30T03:46 |
 
-## AMVGG completed trades: 88,492 total
+## AMVGG completed trades: 88,534 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 698 |
+| 2026-11-30 | 740 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 03:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:41 | **Raye12586**: Arctic Dusk Dragon (NFR), Shetland Pony Dark Brown (MFR) | **NOBUNNIICOMPARES**: Scarebear (MFR) |
-| 03:41 | **myAccountKLASSHO_MHE**: Water Rabbit, Moon Rabbit, Winter Deer Family Sticker | **Pawvsjazx**: Fly-A-Pet Potion |
-| 03:41 | **myAccountKLASSHO_MHE**: Clementine Owl | **iklerka7228**: Retired Egg ×6 |
-| 03:41 | **bab0chkaaa**: Unicorn Horn | **kittnsobz**: Turtle (FR) |
-| 03:36 | **jayceeneedprofit**: Hooray | **gabimerchan**: Ride-A-Pet Potion |
-| 03:36 | **Yukitooo123**: Pain au Chat ×12 | **blazerbabay**: Ride-A-Pet Potion ×3 |
-| 03:36 | **princess2016pony**: Strawberry Shortcake Bat Dragon, Fairy Bat Dragon (R), Strawberry Tortle, Frost Unicorn ×2, Brown Bear (NR), Shark Puppy, Matcha Cat (FR), Arctic Fox, Pink Cat, Cupid Dragon (R), Strawberry Penguin (R), Christmas Pudding Pup, Meerkat (FR), Jester Dragon (FR), Copycat (R), Shrew ×2 | **endgame0551**: Owl (FR) |
-| 03:36 | **PolinkaValentinka007**: Albino Monkey (FR) | **youngmi363**: Fly-A-Pet Potion ×8 |
-| 03:36 | **dianadonatlove**: Kelp Captain, Bee | **youngmi363**: Ride-A-Pet Potion |
-| 03:36 | **Gillit_ariii**: Candyfloss Chick (FR), Clover Cow (MR), Ride-A-Pet Potion ×7 | **Lda280**: Peppermint Penguin (R) |
-| 03:36 | **Gillit_ariii**: Halloween Slime Mega Neon Paint, Blue Boohoo Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Celebration Firework Launcher | **Myobap**: Ride-A-Pet Potion ×3 |
-| 03:36 | **XcdannXc**: Kiwi Kiwi (N) | **tigrerojo097**: Ride-A-Pet Potion, Sushi Penguin |
-| 03:36 | **for3verinlove**: Balloon Unicorn (FR), Happy Clam (MFR), Ride-A-Pet Potion | **ellielielielieee**: Cryptid (NFR) |
-| 03:36 | **Ems090311**: Frost Dragon (FR), Candicorn (NFR), 2022 Birthday Cake, Cow (FR), Albino Monkey (FR), Crocodile (R) | **Noahisthebestaltx**: Arctic Reindeer (MFR) |
-| 03:36 | **Jiiionloopj**: Fly-A-Pet Potion ×4, Cozy Mistletroll (MR) | **jamesi_nRoblox**: Blue Ringed Octopus (MFR) |
+| 03:55 | **CloudAMs**: Crystal Egg ×18 | **raeshiia**: Ride-A-Pet Potion |
+| 03:55 | **acceuue**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
+| 03:55 | **luvnxt**: Rain Cloud Hat, Bready Necklace | **donnotinteract**: Moon Rabbit (MFR) |
+| 03:55 | **tradingg_account**: Christmas Pudding Pup (MFR) ×8, Turtle (FR), Werewolf (FR), Chameleon (MFR) | **lockefoo**: Bat Dragon (FR) |
+| 03:55 | **MOGGYJAM**: Retired Egg ×18 | **treeTinyYellow**: Pain au Chat |
+| 03:55 | **lildaminii**: Spring Bunny Hood | **Drxppypxmps**: Ride-A-Pet Potion ×4 |
+| 03:55 | **michaellynch2002**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **lildaminii**: Frost Fury (FR) |
+| 03:51 | **lofi_samuraii**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) ×2, Cabbit (NFR), Siamese Cat (FR), Turtle (FR), Unicorn Horn, Rain Cloud Hat, Shark Puppy, Sakura Spirit (R) | **kittnsobz**: Giraffe (FR) |
+| 03:51 | **mereline178**: Aurora Fox (NFR) | **Ghxstlyr1n**: Elephant (R), Capybara (N) |
+| 03:51 | **EricCasper**: Sheeeeep | **PixiePawsTrade**: Haetyphoon |
+| 03:51 | **CloudAMs**: Crystal Egg ×18 | **JeongwooOnlyMine**: Ride-A-Pet Potion |
+| 03:51 | **donnotinteract**: Panda (NFR) | **raeshiia**: Spring Bunny Hood |
+| 03:51 | **pretty_siblings**: Spring Bunny Feet ×2, Pancake Stack | **msxnr**: Christmas Pudding Pup |
+| 03:51 | **AMOANICOLE78**: 2022 Birthday Cake, Moonbeam Peacock, Kookaburra | **HE4RTS_4CECE**: Cow (FR) |
+| 03:51 | **bermido80**: Fly-A-Pet Potion | **ii_xuytr**: Leviathan |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
