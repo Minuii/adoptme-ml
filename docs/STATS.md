@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 01:31 UTC by the scrape workflow._
+_Updated 2026-11-30 01:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 01:31 UTC by the scrape workflow._
 | amvgg | 20 | 28,471 | 2026-11-30T01:30 |
 | elve | 20 | 7,023 | 2026-11-30T01:31 |
 
-## AMVGG completed trades: 88,103 total
+## AMVGG completed trades: 88,148 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 309 |
+| 2026-11-30 | 354 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 01:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:30 | **Robillionnaire**: Many Mackerel (MFR), Border Collie (R) | **atracttion**: Hot Doggo (FR), Mini Pig (FR), Goose (R), Fly-A-Pet Potion |
-| 01:30 | **aristonamar231**: Ice Tub, Ash Zebra | **jauzyp**: Fly-A-Pet Potion |
-| 01:30 | **saritapro556**: Brown Springer Spaniel (NR), Ride-A-Pet Potion | **shadow999453**: Owlbear (R) |
-| 01:30 | **wanda_vision680**: Waffle Wyrm (N) | **MarJle1n**: Glormy Crab ×2 |
-| 01:30 | **Gothzru1ns**: Strawberry Shortcake Bat Dragon (FR), Peppermint Penguin (FR), Goose (R), Polar Bear, Count Slothula (N) | **xx_sunny2003**: Strawberry Shortcake Bat Dragon (NFR) |
-| 01:30 | **MICROCELE6BRITY**: Angel Wings, Cow (NFR) | **atracttion**: Many Mackerel (MFR) |
-| 01:30 | **danielM1208**: Chef Gorilla (N), Chef Hat | **rasyanoobbacon**: Moon Rabbit (N), Cozy Mistletroll (M) |
-| 01:30 | **sjkshwiei**: Ride-A-Pet Potion ×8 | **Meho1234565**: Latte Kitsune (R), Corn Doggo (R), Spring Bunny Hood |
-| 01:30 | **dadada11032**: Turtle (FR), Albino Monkey (FR) | **wndk2ksiwwl**: Candicorn (NFR) |
-| 01:30 | **meowgirlava**: Frost Dragon (FR), Cow (NFR) | **incisingg**: Crow (NFR) |
-| 01:30 | **A1d3n_L1ve**: Ride-A-Pet Potion ×2, Pain au Chat ×2 | **elproXD_7v7**: Chihuahua ×8 |
-| 01:30 | **ReaperHP4X**: Unicorn | **Banquitogamer025**: Ride-A-Pet Potion |
-| 01:30 | **nekoshift**: Cow (FR) | **Ems090311**: Peppermint Penguin (R), Ride-A-Pet Potion |
-| 01:30 | **Viphiel**: Tiny Wings, Unicorn Backpack, Lavender Dragon (NR), Guardian Lion (NFR) | **imjsaverage**: Kiwi (MFR) |
-| 01:30 | **elproXD_7v7**: Pain au Chat ×5 | **Robillionnaire**: Fly-A-Pet Potion |
+| 01:40 | **kitty_2309403**: Strawberry Shortcake Bat Dragon (FR), Goose (FR) | **little_fungus4**: Haetyphoon |
+| 01:40 | **r_vn08**: Cherry-On-Top, Tiny Wings | **utotbaho11**: Angel Wings |
+| 01:40 | **TiaNovaTDN**: Pain au Chat (N), Pain au Chat ×12, Alicorn, Golden Unicorn | **Cattychiee**: Pain au Chat (M) |
+| 01:40 | **Jamesss86kt**: Cupid Dragon (NFR), Papa Moose (R), Tan Chow-Chow (MFR) | **xJI_CHx**: Peppermint Penguin (FR) |
+| 01:40 | **hisfemininesecret**: Strawberry Tortle (MFR) | **duucksx**: Copycat (MFR), Cabbit (MFR), Spring Bunny Nose |
+| 01:40 | **slvrxtI**: Strawberry Shortcake Bat Dragon (NFR) | **The_JuJubee13**: Tuxedo Cat (MFR), Water Rabbit (M), Kiwi Kiwi (M), Flower Power Duckling (MFR), Chipmunk (MFR), Canadian Goose (MFR), Pupcake (MFR), Leopard Cat (MFR), Nightmare Owl (MFR), Partridge (MFR) |
+| 01:40 | **Kriper_ka**: Fly-A-Pet Potion ×2, Chameleon (R) | **txella_tzuyu**: Jester Dragon (R) |
+| 01:40 | **XzDanc3ryFDanc3rfzX1**: Gingerbread Mansion, Royal Egg ×4 | **BXNNIELoVE**: Ride-A-Pet Potion |
+| 01:40 | **yoyo72034**: Arctic Fox, Chocolate Dutch Guinea Pig ×2, Tiny Wings, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **fefepandapro**: Turtle (FR) |
+| 01:40 | **zoommbbeee**: Spring Bunny Hood | **AiBike_2akk**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 01:40 | **lba_fofe**: Owl (FR), Cow (FR), Sugar Glider (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **incisingg**: Frost Dragon (FR) |
+| 01:40 | **gh0steddsoull**: Red Squirrel (FR) | **Furry_lechuga**: Ride-A-Pet Potion |
+| 01:40 | **FastestNeon**: Vampire Dragon (MFR) ×2, Glacier Kitsune (MFR) | **Sydneyzozo1**: Frost Dragon (FR) |
+| 01:40 | **000_leo**: Fairy Bat Dragon (R) | **Robloxians7j0j0f6h**: Unicorn (NFR) ×2, Cerberus (NFR), Ram (N), Chocolate Dutch Guinea Pig, Samoyed (M), Black Springer Spaniel, Panda, Puptune, Snowball Pet, Little Lamb (N), Hamster |
+| 01:40 | **ilikecheese4evrduh1**: Chocolate Chip Bat Dragon (FR), King Penguin (NFR) | **clearlythorn**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
