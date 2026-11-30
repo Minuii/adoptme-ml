@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 02:41 UTC by the scrape workflow._
+_Updated 2026-11-30 02:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 02:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 29,554 | 2026-11-30T02:30 |
-| elve | 20 | 7,305 | 2026-11-30T02:31 |
+| amvgg | 20 | 29,822 | 2026-11-30T02:45 |
+| elve | 20 | 7,392 | 2026-11-30T02:46 |
 
-## AMVGG completed trades: 88,310 total
+## AMVGG completed trades: 88,334 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 516 |
+| 2026-11-30 | 540 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 02:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:41 | **AzamatR11**: Fly-A-Pet Potion ×12 | **FeRicebear**: Turtle (FR) |
-| 02:41 | **bolzani001111**: Haetyphoon ×18 | **Jadameigo**: Hedgehog (FR) |
-| 02:41 | **ZakeOnceTwice**: Haetyphoon ×2 | **takemichiismywaify**: Rice Cake Rabbit (MFR) |
-| 02:41 | **Lambretasa**: Retired Egg ×18 | **rslynxq**: Count Slothula |
-| 02:41 | **iiPurplegalaxy127**: Halo, 2022 Birthday Cake, Count Slothula (N) ×2, Stray Cat Dragon (N) | **xbleedingdolly**: Rainbow Maker |
-| 02:41 | **jimenita7896321**: Pain au Chat (N), Burger Bun Hat, Admin Abuse Egg ×3, Admin Abuse Box | **Fatykawaixd**: Ride-A-Pet Potion ×2 |
-| 02:41 | **xlexymariexx**: Hedgehog, Dalmatian (FR), Cow (FR), Tiny Wings, Spring Bunny Hood | **Vampxx2449**: Cryptid (NFR) |
-| 02:41 | **iquivz4**: Giant Blue Scarab (MFR) | **lucas1234cfric**: Ice Cream Cone Hat, Spring Bunny Nose |
-| 02:41 | **xxxxxmbin**: Peppermint Penguin (R) | **NHSTASAMKA_AAAAAAAA**: Alpaca (FR) |
-| 02:41 | **s4sunaruu7**: Dango Penguins, Unicorn, Pain au Chat, Chihuahua | **hdhvsjosh**: Mermaid Mansion |
-| 02:41 | **KITTYKITTY1234567888**: Ride-A-Pet Potion | **zoommbbeee**: Cat (MFR) |
-| 02:41 | **klxchzz**: Fly-A-Pet Potion ×16 | **Frizabrkk**: Alpaca (FR) |
-| 02:41 | **luvyerh**: Cow (FR) | **xx1n0m**: Crocodile (R), Pig (FR) ×2 |
-| 02:41 | **Azzyyzz_23**: Giant Panda (R) | **vikki_kitty1**: Hedgehog (R), Mini Pig (FR), Fly-A-Pet Potion, Ghostly Cat (MR), Ride-A-Pet Potion |
-| 02:41 | **pearlssslovesyousss**: Burger Bear, Tuxedo Cat | **hayleydoescheer**: Puptune (NR) |
+| 02:45 | **Heartz4_alizee**: Alley Cat (NR) ×2, Alley Cat (N), Dragonfruit Fox (NFR), Ride-A-Pet Potion ×3 | **Svnset_st4r2Xx**: Alley Cat (MFR) |
+| 02:45 | **aangelss11**: Kookaburra (NR) | **Shehatesme420**: Flash Weasel ×2 |
+| 02:45 | **franshesco305**: Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR), Shark Puppy, Field Mouse | **HuSkittle**: African Wild Dog (FR) |
+| 02:45 | **kammalammal**: Rain Cloud Hat | **curemysorrowsq**: Tortoiseshell Guinea Pig (FR) |
+| 02:45 | **Veinlxz**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **luxsdomain**: Kitty Bat (MFR) |
+| 02:45 | **GalaxyCat_X5**: Dango Penguins (N), Flying Fairy | **Hope0904**: Tiny Wings |
+| 02:45 | **c_ischeese**: Ride-A-Pet Potion, White Choccybunny (M) | **MINICHIPS2345**: Mongoose (NFR) |
+| 02:45 | **Zzanewen13**: Fairy Bat Dragon (FR), Harp Seal (MR), Werewolf (FR), Strawberry Shortcake Bat Dragon (NFR) | **Frs_88xx**: Parrot (FR) |
+| 02:45 | **1o5_aa**: Chihuahua | **Winter93879**: Ermine ×2 |
+| 02:45 | **ponyelgamer**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion, Kangaroo (FR) | **flower_1851**: Fairy Bat Dragon (FR) |
+| 02:45 | **PatoPollo7777**: Santa Hat ×2, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate, Kiwi Kiwi | **Emomusiclad21**: Jester Dragon (NFR) |
+| 02:45 | **doyourmathworks**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×12 | **miasuperq**: Turtle (FR) |
+| 02:45 | **levtristonho**: Alpaca (NFR), Alpaca (R), Alpaca, Munchkin Cat (NFR) | **0vjake**: Owl (FR) |
+| 02:45 | **sarahtalksstuff**: Dragonfly ×5, Basic Egg ×2 | **killer4256781**: Scarecrow (N), Zebra (N), Camel (N), Royal Egg |
+| 02:45 | **hxrry12345678**: Royal Palace Spaniel (MFR) | **liiylvm**: Dire Wolf (M), Husky, Copycat, Bandicoot (M), Retired Egg ×2, Otter (N), Arctic Hare |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
