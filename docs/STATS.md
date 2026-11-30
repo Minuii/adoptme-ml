@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 16:41 UTC by the scrape workflow._
+_Updated 2026-11-30 16:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 16:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 43,773 | 2026-11-30T16:30 |
-| elve | 20 | 10,718 | 2026-11-30T16:31 |
+| amvgg | 20 | 44,050 | 2026-11-30T16:45 |
+| elve | 20 | 10,809 | 2026-11-30T16:46 |
 
-## AMVGG completed trades: 90,918 total
+## AMVGG completed trades: 90,927 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 3,124 |
+| 2026-11-30 | 3,133 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 16:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 16:45 | **Panda_Ice46**: Strawberry Tortle | **zrkerjr**: Cake Friend (M), Burger Bear (M), Stray Cat Dragon (M) |
+| 16:45 | **Squonk037**: Moonbeam Butterfly (MFR), Mistletroll (MFR) | **Madelinnbby**: Husky (MFR) |
+| 16:45 | **LoriDreamy123**: Peppermint Penguin (R), Turtle (R) ×2, Siamese Cat (R), Candyfloss Chick (R), Kangaroo (FR), Ring-Tailed Lemur (N), Christmas Pudding Pup, Many Mackerel (R) | **y2vsheh2_0**: Parrot (FR) |
+| 16:45 | **xA1shaXx**: Skelicorn (N), Skelicorn, Diamond Dragon, Diamond Mahi Mahi, Jumpscare (R), Ribbon Seal (R), Little Lamb | **sjkshwiei**: Ride-A-Pet Potion |
+| 16:45 | **amjl1011110**: Chihuahua ×7 | **ikabackflip**: Fly-A-Pet Potion |
+| 16:45 | **snwopii**: Frost Dragon (FR), Fly-A-Pet Potion ×7 | **jetedispas212**: Hot Doggo (FR), Hot Doggo (R), Peppermint Penguin (FR) ×2, Turtle (FR) ×2, Fairy Bat Dragon (FR), Cow (FR), Cow (R) |
+| 16:45 | **hollywoodwow1**: Snow Monkey (MFR) ×2 | **dimon221221332**: Copycat (MFR) |
+| 16:45 | **LOVE_BLADOSIC**: Ride-A-Pet Potion, Dire Wolf (N), Thunderfisher (N), Electric Hornet, Caramelgeist (N) ×2 | **11kiradog**: Fly-A-Pet Potion |
+| 16:45 | **GalaxyCat_X5**: Candyfloss Chick (FR), Shadow Dragon Ducky (MFR), Matcha Cat (R) | **ysysheuhe**: Cow (FR) |
 | 16:41 | **Nastya_Mihalyk**: Cow (FR), Cow (NFR), Turtle, Candyfloss Chick (R), Kangaroo (FR), Elephant (R), Crocodile (FR), Pig (R), Ride-A-Pet Potion, Kitty Biscuit | **NomZixxx**: Owl (FR) |
 | 16:41 | **malachaieva**: Strawberry Shortcake Bat Dragon (FR) | **ya_slay5**: Angel Wings, Goat, Sheeeeep, Ride-A-Pet Potion, Fly-A-Pet Potion |
 | 16:41 | **luvyerh**: Crow (NFR), Hot Doggo, Elephant (R), Meerkat (R) | **Krismasterdang**: Giraffe (FR) |
 | 16:41 | **iiWaterqxStarqz**: Blue Whale, Huntsman Robin, Shiba Inu (N), Pomeranian (N), 2026 Birthday Butterfly (N), Jacobin Pigeon (N), Ant (N), Purrowl, Electric Hornet (N) | **Piffy4653**: Ride-A-Pet Potion |
 | 16:41 | **08catman07**: Gingerbread Reindeer (NR) | **ikabackflip**: Fly-A-Pet Potion |
 | 16:41 | **fluffybunbunchunchun**: Arctic Reindeer (FR) | **Cuite_girlgamer**: Fairy Bat Dragon (FR) ×2 |
-| 16:41 | **safiro021**: Phoenix, Jiggly Jerboa (M), Vol. 2 Pets Plus Sticker Pack | **OBVADDISONN0**: Dark Choccybunny (M) |
-| 16:41 | **Goffrua3**: Field Mouse | **themilkeywayz**: Pet Handler Pro Certificate ×2, Ride-A-Pet Potion |
-| 16:41 | **sleepin9irl**: Chocolate Chip Bat Dragon (NFR), Fairy Bat Dragon (NFR), Peppermint Penguin (FR), Aurora Fox, Owlbear, Bunny Swirl (MFR) | **Otxwil17**: Cryptid (NFR) |
-| 16:41 | **Jonukas_lietuva**: 2022 Birthday Party Horn | **Amvgg_2357**: Lion |
-| 16:41 | **bertaygdkwbrk**: Red Sand Dollar (MFR) | **purpleshimmerstars**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×8 |
-| 16:41 | **renn_123on**: Fly-A-Pet Potion, Crystal Egg ×3 | **Zhykpererostushhu**: Ride-A-Pet Potion ×2 |
-| 16:41 | **YourFriend_Hilda**: Ride-A-Pet Potion | **IPRAYTO_SWINUB**: Blue Boohoo Mega Neon Paint |
-| 16:41 | **Alewolfie15**: Orchid Butterfly (FR), Shark Puppy, Jester Dragon, Pet Handler Pro Certificate, Count Slothula, Mummy Spider (M) | **Veronika_Korsak29**: Strawberry Shortcake Bat Dragon (FR) |
-| 16:41 | **Alewolfie15**: Cryptid (FR), Lion Cub (R), Candicorn | **UNGRYBAD0**: Balloon Unicorn (FR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
