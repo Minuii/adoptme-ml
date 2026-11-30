@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 21:41 UTC by the scrape workflow._
+_Updated 2026-11-30 21:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 21:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 49,120 | 2026-11-30T21:30 |
-| elve | 20 | 12,013 | 2026-11-30T21:31 |
+| amvgg | 20 | 49,340 | 2026-11-30T21:45 |
+| elve | 20 | 12,070 | 2026-11-30T21:46 |
 
-## AMVGG completed trades: 92,235 total
+## AMVGG completed trades: 92,256 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 4,441 |
+| 2026-11-30 | 4,462 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 21:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:41 | **xXGamerCatXD**: Ice Cream Hermit Crab | **Ari_Blays**: German Shepherd, Burger Bear |
-| 21:41 | **dsiX35**: Kangaroo (FR), Dino Truck | **avokado78o**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×3 |
-| 21:41 | **eom64060**: Pig (FR) | **amolanutellaxdxd**: Blue Neon Snowboard |
-| 21:41 | **Leo5622123**: Turtle (R) | **Kaya_JINO**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×5 |
-| 21:41 | **Usuario30x**: Crocodile (FR), Admin Vision Cap, Kitty Biscuit, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **lerysa_07**: Turtle (FR) |
-| 21:41 | **nestinas**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion | **lerysa_07**: Munchkin Cat (R) |
-| 21:41 | **reaper_pickles**: Frosty Glow Mega Neon Paint, Hooray Pink Mega Neon Paint | **Hugchamb**: Ride-A-Pet Potion |
-| 21:41 | **Lexi_31825**: Spring Bunny Hood, Mr. Whiskerpips (N) | **adopt_me1sNulya**: Haetyphoon |
-| 21:41 | **aydachan200311**: Pet Handler Pro Certificate | **MOLoKO_barsik**: Ride-A-Pet Potion ×2 |
-| 21:41 | **hellocook1662**: Albino Bat, Crystal Egg | **xHaiitsAlexax**: Red Squirrel |
-| 21:41 | **iitzjosi**: Candicorn (NFR), Candicorn (FR), Ride-A-Pet Potion | **zlizyl**: Strawberry Shortcake Bat Dragon (FR) |
-| 21:41 | **Patriot0750**: Hot Doggo (R) | **zlizyl**: Fly-A-Pet Potion ×18 |
-| 21:41 | **kitvez**: Hyena, Husky (FR), Fly-A-Pet Potion | **kobii_x**: Choco Penguin (MFR) |
-| 21:41 | **l0v3y0u_o**: Rooster (MFR), Rainbow Stroller | **Not_livi27**: Quokka (MFR) |
-| 21:41 | **bubbleaxolot**: Tuxedo Cat (MFR), Ram (MR), Chocolate Dutch Guinea Pig (MFR), Golden Penguin (MFR) | **bellaplaysadoptme_ew**: Unicorn (MFR) ×2, Pretty Pony (MR), Shiver Wolf (MFR) ×2, Castle Hermit Crab (MR), General Sheepdog (MFR), Castle Hermit Crab (M), Sloth (MFR), Bauble Buddies (MFR), Green Amazon (MFR), Snowball Pug (MR), Spring Bunny Nose |
+| 21:45 | **jacksbandalt8**: Crow (MFR) | **EnquireRaven**: Bat Dragon (FR), Siamese Cat (MFR), Harp Seal (MFR), Coconut Friend (MFR), Halo |
+| 21:45 | **kaileplayz122**: Cow (MFR) | **2creme1sucre**: Goose (FR), Cow (FR) ×2, Cow (R) ×2, Turtle (FR) ×2 |
+| 21:45 | **jacksbandalt8**: Cryptid (FR) | **Killkillmaster2345**: Cabbit (R), Cow (NFR), Fly-A-Pet Potion ×2 |
+| 21:45 | **jacksbandalt8**: Giraffe (FR), Frost Dragon (FR), Candicorn (NFR), Mermicorn (R), Cabbit (R), Cow (NFR), Frostbite Bear | **lotiedoll**: Bat Dragon (FR) |
+| 21:45 | **joeyharri12**: Strawberry Tortle (M) | **Mona07021**: Mini Pig (MFR), Ghost Dog (MFR), Tiny Wings |
+| 21:45 | **hvesser11**: Ice Wolf (MFR), Mule (MR), Rain Cloud Hat, Primal Kaijunior (NR), Business Monkey | **smccon007**: Munchkin Cat (MFR) |
+| 21:45 | **agusha_141**: Unicorn | **Kety222222222**: Ride-A-Pet Potion |
+| 21:45 | **Ksu0qww**: Burger Bear (R), Arctic Dusk Dragon (R), Dragonfruit Fox, Cattuccino (N) | **krjqwerf**: Lion Cub (R) |
+| 21:45 | **enmaanl0**: Mahi Mahi (MFR) | **wths1n**: Ride-A-Pet Potion |
+| 21:45 | **n0fxxl1ngs**: Ride-A-Pet Potion | **RiderSilverFox**: Crystal Egg ×18 |
+| 21:45 | **Natalia00836**: Pretty Pony (MFR), Chihuahua (MFR), General Sheepdog (M), Kiwi Kiwi (M) | **forto04111**: Snow Monkey (MFR) |
+| 21:45 | **Officalyuichi**: Unicorn Horn, Haetae (FR), Fairy Bat Dragon (FR), Kangaroo (FR), Candicorn (R) | **1Thebigbossboy**: Owl (FR) |
+| 21:45 | **YoSouYcaro**: Mr. Whiskerpips (M) | **flears_brai**: Haetyphoon |
+| 21:45 | **ContentOtter9075**: Ride-A-Pet Potion ×4 | **adopt_me1sNulya**: Spring Bunny Hood |
+| 21:45 | **Priskona0**: Fairy Bat Dragon (MFR) | **Cinzsins**: African Wild Dog (FR), Cherry-On-Top |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
