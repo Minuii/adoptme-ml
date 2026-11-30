@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 03:56 UTC by the scrape workflow._
+_Updated 2026-11-30 04:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 03:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 30,836 | 2026-11-30T03:45 |
-| elve | 20 | 7,664 | 2026-11-30T03:46 |
+| amvgg | 20 | 31,088 | 2026-11-30T04:00 |
+| elve | 20 | 7,731 | 2026-11-30T04:01 |
 
-## AMVGG completed trades: 88,534 total
+## AMVGG completed trades: 88,539 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 740 |
+| 2026-11-30 | 745 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,6 +39,11 @@ _Updated 2026-11-30 03:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:00 | **realmp10007**: Harp Seal (M), Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Alley Cat | **Siraj6118**: Cow (FR) |
+| 04:00 | **smartes1230**: Strawberry Tortle | **pusheen_resya**: Unicorn Horn, Spring Bunny Hood |
+| 04:00 | **pawispiwis**: Flamingo (R), Hyena (FR), Lava Dragon (R), Ice Golem (FR), Frostclaw (NFR), Glormy Hound (R), Dango Penguins, Tegu (MFR), Ride-A-Pet Potion, Red Squirrel (FR), Copycat (R), Jousting Horse, Bunny (MR), Chocolate Chow-Chow, Griffin (R), Lunar Gold Tiger (R), Moonlight Moth, Horse (NFR) | **blackaquamarine**: Strawberry Shortcake Bat Dragon (FR) |
+| 04:00 | **lavamanos88**: Cow (FR) | **st3fa74**: Goose (R), Temple Friend (FR) |
+| 04:00 | **riv6n**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion | **crybabydoIl**: Candicorn |
 | 03:55 | **CloudAMs**: Crystal Egg ×18 | **raeshiia**: Ride-A-Pet Potion |
 | 03:55 | **acceuue**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
 | 03:55 | **luvnxt**: Rain Cloud Hat, Bready Necklace | **donnotinteract**: Moon Rabbit (MFR) |
@@ -49,11 +54,6 @@ _Updated 2026-11-30 03:56 UTC by the scrape workflow._
 | 03:51 | **lofi_samuraii**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) ×2, Cabbit (NFR), Siamese Cat (FR), Turtle (FR), Unicorn Horn, Rain Cloud Hat, Shark Puppy, Sakura Spirit (R) | **kittnsobz**: Giraffe (FR) |
 | 03:51 | **mereline178**: Aurora Fox (NFR) | **Ghxstlyr1n**: Elephant (R), Capybara (N) |
 | 03:51 | **EricCasper**: Sheeeeep | **PixiePawsTrade**: Haetyphoon |
-| 03:51 | **CloudAMs**: Crystal Egg ×18 | **JeongwooOnlyMine**: Ride-A-Pet Potion |
-| 03:51 | **donnotinteract**: Panda (NFR) | **raeshiia**: Spring Bunny Hood |
-| 03:51 | **pretty_siblings**: Spring Bunny Feet ×2, Pancake Stack | **msxnr**: Christmas Pudding Pup |
-| 03:51 | **AMOANICOLE78**: 2022 Birthday Cake, Moonbeam Peacock, Kookaburra | **HE4RTS_4CECE**: Cow (FR) |
-| 03:51 | **bermido80**: Fly-A-Pet Potion | **ii_xuytr**: Leviathan |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
