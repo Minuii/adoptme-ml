@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 08:01 UTC by the scrape workflow._
+_Updated 2026-11-30 08:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 08:01 UTC by the scrape workflow._
 | amvgg | 20 | 35,099 | 2026-11-30T08:00 |
 | elve | 20 | 8,598 | 2026-11-30T08:01 |
 
-## AMVGG completed trades: 89,121 total
+## AMVGG completed trades: 89,148 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 1,327 |
+| 2026-11-30 | 1,354 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:55 | **dinopengu4**: Crystal Egg ×14 | **kykykkitty**: Ride-A-Pet Potion |
-| 07:55 | **isabelle757683**: Dango Penguins (MFR) | **Cristelmylovelove**: Purrowl (MR), Maine Coon (MR), Pelican (R), Border Collie, Fly-A-Pet Potion |
-| 07:55 | **SirPaulMcCartney4**: Arctic Fox (FR), Husky (NFR), Arctic Dusk Dragon (FR), Christmas Pudding Pup (NFR), Yule Log Dog (NR), Harp Seal (MFR), Great Pyrenees (MFR), Polar Bear (NR), Eggnog Dog (NFR), Ermine (MFR), Lynx (MFR), Snowball Pug (MFR), Japanese Snow Fairy (MR), Bunny Swirl (MFR), Spring Bunny Hood | **leruval**: Crow (FR) |
-| 07:55 | **asmadguintu**: Sakura Spirit (R) | **Lana052611smom**: Unicorn (NR), Pet Handler Pro Certificate |
-| 07:55 | **kkbghlpk**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **getsdar**: Frost Fury (FR) |
-| 07:55 | **Hachiwarr1**: Moose Calf (NR) | **iileesxv**: Spring Bunny Feet, Latte Kitsune (NR) |
-| 07:55 | **itssslee7**: Dalmatian (MFR), Alpaca (MFR), Cabbit (MFR), Winged Tiger (MFR), Rainbow Maker ×2, 2022 Birthday Cake, Unicorn Horn, Arctic Reindeer (FR), Chocolate Chip Bat Dragon (FR), Arctic Fox (R) | **sweetsugrbunni**: Bat Dragon (NFR) |
-| 07:55 | **yReehxz**: Popsicle Stroller, Heart Balloon | **lkmsdfw**: Ride-A-Pet Potion |
-| 07:55 | **Kir4kaa**: Mochi Meow (M) | **Phoeb3_Chan**: Fly-A-Pet Potion, Alicorn ×5 |
-| 07:55 | **doggy45773**: Candicorn (N), Blue Cat Ear Headphones ×4 | **iibrxwq**: Candicorn ×3 |
-| 07:55 | **vfiffj574**: Rain Cloud Hat | **awhxx_Sophiaa**: Bald Eagle, Lion Cub, Pancake Stack |
-| 07:55 | **I5UYU5**: Fairy Bat Dragon (NFR), Panda (NFR), King Bee (NFR) | **Wikitos5**: Dalmatian (FR) |
-| 07:55 | **DidIJustMakeThisAcc**: Winged Tiger (NFR) | **xysvul**: Winged Tiger (N) |
-| 07:55 | **999666Gucci999666**: Cat (N), Otter (N), Ant (N), Mouse (N), Tegu (N), California Condor (N), Puma (N), Fennec Fox (N), Chocolate Labrador (N), Black Tiger (N), Fire Foal (N), Galapagos Sea Lion (N), Rubber Ducky (N) ×2, Pinkypillar (N), Ms. Muffet (N) | **babyangellcak3**: Ride-A-Pet Potion |
-| 07:55 | **Ayoo_Lara**: Fallow Deer (NFR), Chestnut Glyptodon (M) | **sxvrllq**: Unicorn (MFR), Arctic Dusk Dragon (FR), Frost Fury (FR) |
+| 08:11 | **xiakusu**: Spring Bunny Nose | **89762348726379420839**: Cloud Wings |
+| 08:11 | **MYBB89**: Kitty Biscuit, Bunch Of Balloons | **vryxsian**: Gingerbread Mansion |
+| 08:11 | **Aslyloving123**: Mirai Moth, Maine Coon, Red Squirrel | **HOCOKKU**: Ride-A-Pet Potion |
+| 08:11 | **kkbghlpk**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **getsdar**: Frost Fury (FR) |
+| 08:11 | **4olandd**: Toasty Red Panda (MFR) | **MoneyMaker7643**: Chihuahua (MFR) |
+| 08:11 | **polmashi_cho**: Kangaroo (FR), Lunar Gold Tiger (R), Paint Sealer | **mika_24583**: Fly-A-Pet Potion ×10 |
+| 08:11 | **Tradeaccountonlycris**: Siamese Cat (FR) | **yuujchaan**: Unicorn Horn, Ride-A-Pet Potion ×2 |
+| 08:11 | **Aceharper63**: Purrowl ×11 | **Galaxy_Princess8908**: Ride-A-Pet Potion |
+| 08:11 | **Aceharper63**: Purrowl ×18 | **dimon221221332**: Fly-A-Pet Potion |
+| 08:11 | **STAZ638**: Count Slothula, Pupcicle, Pain au Chat, Cattuccino, Mrs. Whiskerpips, Paint Sealer ×2 | **av1ly**: Pet Handler Pro Certificate |
+| 08:11 | **Ingamay**: Fleur De Ice (N) ×2, Winter Buck (N), Yellow Butterfly (NR), Yellow Butterfly (N) ×2, Snowman (NR), Snowman (N) | **v4niiela**: Arctic Fox (FR) |
+| 08:11 | **Kittycuty26**: Ride-A-Pet Potion | **89762348726379420839**: Medieval Wagon, Triple Stroller ×2, High Heel Stroller, Catapult Stroller, Toilet Stroller, UFO Stroller |
+| 08:11 | **hoyuwy21**: Crystal Egg ×18 | **ifacftm**: Ride-A-Pet Potion |
+| 08:11 | **AutoTradeCommission**: Arctic Reindeer (FR), Cow (R) | **DeepIn_YourSolace**: Grim Dragon (NFR), Dango Penguins (MFR) |
+| 08:11 | **lashayasadm**: Rainbow Maker, Copycat (NR) ×2, Polar Bear (NFR), Copycat ×11, Hooray ×3 | **leruval**: Crow (FR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
