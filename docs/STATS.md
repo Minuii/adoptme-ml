@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 21:56 UTC by the scrape workflow._
+_Updated 2026-11-30 22:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 21:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 49,340 | 2026-11-30T21:45 |
-| elve | 20 | 12,070 | 2026-11-30T21:46 |
+| amvgg | 20 | 49,584 | 2026-11-30T22:00 |
+| elve | 20 | 12,134 | 2026-11-30T22:01 |
 
-## AMVGG completed trades: 92,285 total
+## AMVGG completed trades: 92,308 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 4,491 |
+| 2026-11-30 | 4,514 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 21:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:51 | **uralexkz**: Cow (FR) | **KikkaCoppola**: Jellyfish (NFR) |
-| 21:51 | **SimplyPokee**: Diamond Butterfly (NFR), Zombie Wolf (MFR) | **amvggtradingalt9**: Fairy Bat Dragon (MFR) |
-| 21:51 | **CookieGothic**: Giraffe (FR), Balloon Unicorn (FR), Orchid Butterfly (FR) | **kdkejwjsjd**: Buzzing Honeypot Hat ×2, Queen Bee Slippers ×2, Hive Backpack |
-| 21:51 | **maxn0ra59**: Peppermint Penguin (NFR) | **apple_juiceybox**: Strawberry Shortcake Bat Dragon (NFR) |
-| 21:51 | **Willowstorm_WaCa**: Elephant, Pig, Moon Rabbit (N), Latte Kitsune | **tink3rb3lld7**: Fairy Bat Dragon (FR) |
-| 21:51 | **abdoosaad**: Shrew | **EvelynLovesBella**: Mochi Meow (M), Merry Mistletroll (NFR) |
-| 21:51 | **Elik_402**: Golden Egg, Albino Bat, Toasty Red Panda | **abbyissocool_lol**: Ride-A-Pet Potion |
-| 21:51 | **pchela_kate**: Snow Cat (M) | **wths1n**: Ride-A-Pet Potion |
-| 21:51 | **Alaska_rdx**: Crystal Egg ×17, Ride-A-Pet Potion | **itscatnoirpeople**: Golden Lettuce |
-| 21:51 | **xxpawwss**: Ginger Cat (M) | **wths1n**: Ride-A-Pet Potion ×2 |
-| 21:51 | **pchela_kate**: Water Moon Bear (M) | **Darya_Cernyshcova**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
-| 21:51 | **Nola1234512345**: Pig (NFR), Rose Dragon (NFR), Lynx (N) | **Bibble3126**: Dodo (MFR), Cobra (MR), Koi Carp (M) |
-| 21:51 | **sleepy_s0ren**: Giraffe (FR) | **SkaterPlayzQueen2016**: Turtle (FR) ×5, Kangaroo (MFR), Chocolate Dutch Guinea Pig (MFR), Kangaroo (NFR), Sugar Glider (FR), Fairy Bat Dragon (FR), Siamese Cat (FR), Shark (MFR), Pain au Chat (MFR), Kookaburra (NFR) |
-| 21:51 | **Elwanizk**: Chihuahua ×3 | **amxpayt1**: Unicorn |
-| 21:51 | **TINTS12IJ**: Cobra (R) | **toilet_7070**: Gemstone Egg |
+| 22:00 | **gavinmrgoon**: Jester Dragon (NFR), Fly-A-Pet Potion | **unicornpoop198123**: Unicorn Horn |
+| 22:00 | **Giocoolnan**: Caterpillar (MFR), Copycat (MFR), Goat (MFR), German Shepherd (MFR) | **Leck_aia181**: Alpaca (MFR) |
+| 22:00 | **joeyharri12**: Mini Pig (MFR) | **crown12256**: Parrot (FR), Cow (FR) ×3, Lion Cub (MFR) |
+| 22:00 | **CookieGothic**: African Wild Dog (FR) | **natesctrl**: Hive Backpack |
+| 22:00 | **TENTACO0L**: Diamond King Penguin (MFR), Emperor Gorilla (MFR), Diamond Amazon (M), Giant Gold Scarab (MFR), Golden Chow-Chow (MR), Puffin (M) | **imlikethel**: Diamond Albatross (MFR) ×4, Diamond Albatross (MR), 2022 Birthday Confetti Cannon |
+| 22:00 | **baby_brooke2007ban**: Orca ×18 | **Herlyss08**: Gemstone Egg |
+| 22:00 | **miffy444444**: Matcha Cat (NR) | **Sahori_Natsuki**: Strawberry Tortle (FR) |
+| 22:00 | **reaper_pickles**: Ride-A-Pet Potion | **itsnottt_mexx**: Paint Sealer ×14 |
+| 22:00 | **lara_lara1410**: Crow (FR), Red Squirrel (MFR), Ride-A-Pet Potion ×2 | **mlskogen**: Balloon Unicorn (FR) |
+| 22:00 | **mm2onlytrading**: Eco Orange Pumpkin Pie Wings | **Polita721**: Ride-A-Pet Potion |
+| 22:00 | **IRose4730**: Love Letter, Cotton Candy Hat | **naka_paka71**: Ride-A-Pet Potion |
+| 22:00 | **Heidhs59**: Meerkat | **8_lsr**: Pirate Ship House |
+| 22:00 | **Hokky_q**: Mini Pig (FR), Mini Pig (R), Candicorn (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **GTXZR9_z**: Evil Unicorn (FR) |
+| 22:00 | **mayl_soft**: Ride-A-Pet Potion, Mushroom Friend | **xMoon_289**: Moonbeam Butterfly |
+| 22:00 | **Carlin_Fofinho**: Pirate Ghost Capuchin Monkey (NFR) | **tsareena13567**: Kangaroo (NFR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
