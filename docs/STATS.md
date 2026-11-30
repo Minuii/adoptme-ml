@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-11-30 20:11 UTC by the scrape workflow._
+_Updated 2026-11-30 20:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 32 | 2026-11-11T1036Z | 2026-11-30T0216Z |
-| amvgg | 83 | 2026-11-11T1036Z | 2026-11-30T1516Z |
+| amvgg | 84 | 2026-11-11T1036Z | 2026-11-30T2016Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 47,519 | 2026-11-30T20:00 |
-| elve | 20 | 11,675 | 2026-11-30T20:01 |
+| amvgg | 20 | 47,806 | 2026-11-30T20:15 |
+| elve | 20 | 11,710 | 2026-11-30T20:15 |
 
-## AMVGG completed trades: 91,847 total
+## AMVGG completed trades: 91,872 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 4,053 |
+| 2026-11-30 | 4,078 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 20:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:11 | **nosy80578**: Tortuga de la Isla (R), Cerberus (FR), Jousting Horse (FR), Bubblegeist | **kietashka**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion |
-| 20:11 | **Y2LK4Z**: Scarecrow Crow (NR), Ride-A-Pet Potion | **loveunicorn111333**: Catte ×2 |
-| 20:11 | **k3eu3e**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion, Wooly Rhino | **LunaLuve_Good**: Border Collie (R) |
-| 20:11 | **blanananabla0**: Cow (FR) | **diho54vas**: Border Collie (R), Siamese Cat, Ride-A-Pet Potion |
-| 20:11 | **sugar_lover61**: Evil Unicorn (NFR), Haetae (FR), Ballet Swan (NFR), Warthog (M), Fly-A-Pet Potion ×2, Mighty Haetyphoon Animated Sticker | **W1NT3R_991224**: Crow (NFR) |
-| 20:11 | **wiqxos**: Frostbite Bear (FR), Choco Penguin (MFR) | **sSoyAndreu**: Frost Unicorn (FR) |
-| 20:11 | **Calughm**: Ride-A-Pet Potion ×13 | **megasupper_profi**: Fly-A-Pet Potion ×7 |
-| 20:11 | **megasupper_profi**: Count Slothula (N) ×2 | **anelyoda**: Fly-A-Pet Potion ×2 |
-| 20:11 | **DUROVJR**: Owl (FR), Cow, Turtle (R), Fly-A-Pet Potion ×5 | **stefkazzz**: Frost Dragon (FR) |
-| 20:11 | **DASHIK_5003**: Hare (NFR), Pig (R), Husky (FR), Snow Monkey (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Halloween Evil Dachshund (FR), Burger Boots, Cuddly Candle (R), Shark Puppy (FR), Black Chow-Chow (N) | **forso_manyacc**: Chocolate Chip Bat Dragon (FR) |
-| 20:11 | **AMELIESFABXO**: Matcha Cat (MFR), Koala (NFR) | **Manheehj_123**: Dragonfruit Fox (MFR), Polar Bear (MFR), Winged Horse (MFR) |
-| 20:11 | **Shynisocool**: Fairy Bat Dragon (FR), Amethyst Skies Mega Neon Paint | **QUliaka**: Fly-A-Pet Potion ×9, Pet Handler Pro Certificate ×3, Ride-A-Pet Potion ×5 |
-| 20:11 | **icyxgacha**: Japanese Snow Fairy (N), Rodeo Bull (N), Zombie Chick (N) | **FA11THx**: Ride-A-Pet Potion |
-| 20:11 | **Cinzsins**: Arctic Reindeer (MFR), Strawberry Shortcake Bat Dragon (MFR), Christmas Pudding Pup (MFR), Red Squirrel (MR) | **0002000200020021LIA4**: Bat Dragon (FR) |
-| 20:11 | **assapickle**: White Choccybunny (M), Japanese Snow Fairy (M) | **16y97**: Ride-A-Pet Potion |
+| 20:15 | **22medaa**: Cryptid (FR) | **ur_fathergone00**: Strawberry Shortcake Bat Dragon (NFR) |
+| 20:15 | **00iAngell**: Unicorn (MFR), Ghostly Cat (MFR), Ride-A-Pet Potion ×3, Amethyst Skies Mega Neon Paint | **amvggalt1**: Turtle (FR) |
+| 20:15 | **signature0500**: Turtle (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Pet Handler Pro Certificate | **Speeddrawaccaount2**: Peppermint Penguin (FR) |
+| 20:15 | **jammy_doodger**: Parrot (FR), Hedgehog (FR), Copycat, Rock (MFR), Caramelgeist (M), Catte, Count Slothula, Stray Cat Dragon ×3 | **XxAl4nbadxX**: Frost Dragon (FR) |
+| 20:15 | **Gabbie_xxx17**: Hedgehog (R), Strawberry Shortcake Bat Dragon (FR), Tiny Wings, Turtle (FR) | **p_awth**: Balloon Unicorn (FR) |
+| 20:15 | **PUBO_66615**: Choco Penguin (N) | **x1Oray**: Albino Bat (R) |
+| 20:15 | **bolzani001111**: Haetyphoon ×9 | **inputw**: Chocolate Chip Bat Dragon (FR) |
+| 20:15 | **silentscenes**: Chocolate Chip Bat Dragon (R), Cabbit | **vorvara161**: Fairy Bat Dragon (NFR) |
+| 20:15 | **MoziBrasia**: Ride-A-Pet Potion | **mochi_241208**: Crystal Egg ×15 |
+| 20:15 | **elizaz2zombi**: Spring Bunny Hood, Reindeer Stroller | **xtansdoll**: S'mores Raccoon (NFR) |
+| 20:15 | **Averymprincess27**: Ride-A-Pet Potion | **Sonya73p**: Tutu |
+| 20:15 | **st_ellaq1**: Bee (MFR), German Shepherd (M), Golden Rat (MFR), Ride-A-Pet Potion | **Gretavorxd**: Strawberry Shortcake Bat Dragon (FR) |
+| 20:15 | **RiderSilverFox**: Crystal Egg ×17 | **Alaska_rdx**: Ride-A-Pet Potion |
+| 20:15 | **MarJle1n**: Ghostly Cat (N), Urchin (N) | **Dash_2023crashh**: Ride-A-Pet Potion |
+| 20:15 | **aleem13u**: Daisymobile, Purrowl (N) | **Mizumi_yiku**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
