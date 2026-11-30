@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 12:11 UTC by the scrape workflow._
+_Updated 2026-11-30 12:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 12:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 39,145 | 2026-11-30T12:00 |
-| elve | 20 | 9,494 | 2026-11-30T12:01 |
+| amvgg | 20 | 39,372 | 2026-11-30T12:15 |
+| elve | 20 | 9,522 | 2026-11-30T12:15 |
 
-## AMVGG completed trades: 89,792 total
+## AMVGG completed trades: 89,822 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 1,998 |
+| 2026-11-30 | 2,028 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 12:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:11 | **azxpredxtorn**: Cow (FR) ×2 | **clawpandaflame93**: Candicorn (FR) ×2, Candicorn ×2 |
-| 12:11 | **abscbngma123456**: Crystal Egg ×18 | **Free_13540**: Ride-A-Pet Potion |
-| 12:11 | **Beluga_cat184**: Shetland Pony Dark Brown (N), Jacobin Pigeon (M), Koi Carp | **tirlik_29**: Ride-A-Pet Potion |
-| 12:11 | **RealVeronnisaa**: Shark (NR) | **MarJle1n**: Ride-A-Pet Potion ×5 |
-| 12:11 | **ALTACCOUNTTT435**: Crystal Egg ×15 | **Itsmehninedemonwolf**: Ride-A-Pet Potion |
-| 12:11 | **karas_mihail**: Turtle (FR), Kangaroo (FR), Munchkin Cat (FR), Arctic Fox (R), Dalmatian (FR) | **0xxSkyYTxx0**:  |
-| 12:11 | **LeenHF02**: Great Pyrenees (MFR) ×2, Christmas Pudding Pup (NFR), Polar Bear (R), Pet Handler Pro Certificate | **Flydershaa**: Strawberry Shortcake Bat Dragon (FR) |
-| 12:11 | **stasplay9074**: Turtle (FR), Kangaroo (FR), Arctic Fox (R) | **Catzini_1**: Strawberry Shortcake Bat Dragon (FR) |
-| 12:11 | **ginorisu343**: Snow Monkey (N), Fly-A-Pet Potion | **Yupiterd**: Shark Puppy |
-| 12:11 | **DylanTheWizards**: Snowball Pug (N), Dirty Ducky (N) ×2 | **Vikakelera**: Fly-A-Pet Potion |
-| 12:11 | **nuggets0162**: Evil Unicorn | **Adopacount**: Fairy Bat Dragon (NFR), Christmas Egg, Fly-A-Pet Potion |
-| 12:11 | **Holybanana400**: Arctic Fox (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **Arina_Adoptme28**: Lava Dragon (NFR) |
-| 12:11 | **Leafiieee**: Fly-A-Pet Potion ×3, Zodiac Minion Chick (N) | **NotSweatyOnion**: Ride-A-Pet Potion ×6 |
-| 12:11 | **Uluana_960**: Candicorn (FR), Ride-A-Pet Potion, Fly-A-Pet Potion | **sadbritydaycake**: Frost Fury (FR), Christmas Pudding Pup (R), Arctic Fox (R) |
-| 12:11 | **Altaccfortrading_adm**: Cabbit (R) | **idarealbunny**: Strawberry Tortle, Ride-A-Pet Potion ×5 |
+| 12:15 | **trulyyoliv**: Ride-A-Pet Potion | **aneliqxs**: Unicorn |
+| 12:15 | **FrostyLife8382**: Ride-A-Pet Potion | **forso_manyacc**: Gemstone Egg ×2 |
+| 12:15 | **abscbngma123456**: Crystal Egg ×18 | **Allyanaph124**: Ride-A-Pet Potion |
+| 12:15 | **hotociara**: Thunderfisher ×2, Crimson Cape | **steYamil**: Zombie Chick |
+| 12:15 | **abrei2**: Munchkin Cat (R), Arctic Fox | **Mal_lyalyalya**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×13 |
+| 12:15 | **abrei2**: Kangaroo (R) | **NotSweatyOnion**: Fly-A-Pet Potion ×9 |
+| 12:15 | **LieuweGeerte07**: Hooray | **rbx_ponik**: Gemstone Egg |
+| 12:15 | **Zranoob**: Bubblegeist, Possum (N), Toucan (R), Kakapo (N), Camel (N), Purrowl, Robot (MR) | **ZakeOnceTwice**: Dango Penguins |
+| 12:15 | **Fluffbxiii25**: Chipmunk (MR) | **ZakeOnceTwice**: Dango Penguins ×4 |
+| 12:15 | **20me29**: Strawberry Shortcake Bat Dragon (FR) | **marianka_021**: Christmas Pudding Pup (NR), Copycat (N), Ride-A-Pet Potion ×3, Silverback Gorilla |
+| 12:15 | **tessadegroot2009**: Ride-A-Pet Potion ×6 | **zoeb2ooo**: Ice Cream Cone Hat |
+| 12:15 | **tisha_sally**: Pain au Chat ×2, Shetland Pony White, Water Moon Bear, Sea Angel, Chick | **Vikakelera**: Ride-A-Pet Potion |
+| 12:15 | **zensyah**: Unicorn Horn, Rain Cloud Hat | **Babielily1**: Halo |
+| 12:15 | **ggyyu77y7y2**: Blue Cat (N), Unicorn Ducky, Thunderfisher, Throwback Egg ×3, Purrowl, Crimson Cape ×2, Violet Friend, Rock (N) | **YOKOZ303**: Gingerbread Mansion |
+| 12:15 | **Spartik20**: Tortoiseshell Guinea Pig | **BlockJvBuilderKvRock**: Fly-A-Pet Potion ×7 |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
