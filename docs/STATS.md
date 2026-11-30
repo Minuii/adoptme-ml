@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 09:16 UTC by the scrape workflow._
+_Updated 2026-11-30 09:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 09:16 UTC by the scrape workflow._
 | amvgg | 20 | 36,368 | 2026-11-30T09:15 |
 | elve | 20 | 8,850 | 2026-11-30T09:15 |
 
-## AMVGG completed trades: 89,315 total
+## AMVGG completed trades: 89,339 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 1,521 |
+| 2026-11-30 | 1,545 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 09:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:15 | **TheGodx555**: Ride-A-Pet Potion ×14 | **AzamatR11**: Unicorn (MFR) |
-| 09:15 | **iojnk238**: Dragonfruit Fox, Unicorn, Pain au Chat | **haylie90kmkh**: Red Dutch Guinea Pig |
-| 09:15 | **werewolfloverzz**: Copycat (R), Swan (NFR), Grim Dragon (FR), Brown Springer Spaniel (MFR) | **AllDogsIsSmart**: Chocolate Chip Bat Dragon (FR) |
-| 09:15 | **Tree092109**: Fly-A-Pet Potion ×5 | **NotSweatyOnion**: Ride-A-Pet Potion ×9 |
-| 09:15 | **RealVeronnisaa**: Goldhorn ×2 | **villatoro_17**: Ride-A-Pet Potion ×2 |
-| 09:15 | **7_El3ven**: Cassowary (NFR), Halloween White Mummy Cat (NR) | **F_BestWw**: Sushi Penguin (FR) |
-| 09:15 | **jetedispas212**: Tilcayo (FR), Tilcayo ×4 | **q2kachu**: Cow (R), Cow (FR) ×2 |
-| 09:11 | **0ali_ice0**: Goose (FR), Werewolf (FR) | **Puresksxz**: Peppermint Penguin (FR), Frost Unicorn (FR) |
-| 09:11 | **sofia1303LA**: Cotton Candy Hat, Ice Cream Heels | **89762348726379420839**: Easter Eggy Box, Hot Doggo Sticker, Soulfire Animated Sticker, Rainbow Wand, Dragon Balloon |
-| 09:11 | **dagam78**: Cow (FR) | **AvokadoJFKfanat**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
-| 09:11 | **giftzwerg86**: Kitty Biscuit | **Sawyer4LifeJaxon**: Crystal Egg ×15 |
-| 09:11 | **lunapinkkaway**: Eggnog Hare (N), Sheepdog Ducky (M), Shiba Inu (N), Muskrat (N), Strawberry Shortcake Ducky, Praying Mantis, Thunderfisher, Rabbit (N) | **Blekbere111**: Fly-A-Pet Potion |
-| 09:11 | **Nastya198632**: Strawberry Shortcake Bat Dragon (FR) | **Finek357**: Cabbit (FR), Fly-A-Pet Potion ×11 |
-| 09:11 | **Natsumik_Life**: Mochi Meow (N) | **idontcare14685**: Pupcicle |
-| 09:11 | **Oneran0**: Siamese Cat (R) | **meowwweweww**: Frost Fury, Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×10 |
+| 09:25 | **Tylertylertyler425**: Cuddly Candle (MR), Kitty Bat (MR), Moonbeam Butterfly (NR), Naga Dragon (NFR) | **YTO4KAMAX_max**: Cabbit |
+| 09:25 | **YTO4KAMAX_max**: Cat | **stasplay9074**: Fly-A-Pet Potion |
+| 09:25 | **ValleysNeko**: Parrot (NFR) | **disgIory**: Parrot (FR), Crow (FR), Dango Penguins (NR) |
+| 09:25 | **starburstandevie**: Giant Panda (FR) | **yuri_dragon32**: Hot Doggo (R), Cabbit (R), Christmas Pudding Pup (N), Water Rabbit (MFR), Unicorn Horn, Crocodile (FR), Fly-A-Pet Potion |
+| 09:25 | **xJI_CHx**: Arctic Dusk Dragon (NR), Papa Moose (R), Tan Chow-Chow (MFR), Gingerbread Mouse (NFR) | **xx_sunny2003**: Fairy Bat Dragon (FR) |
+| 09:25 | **sadlostbunnie**: Chihuahua ×4 | **inicio1994**: Ride-A-Pet Potion |
+| 09:25 | **nasTYa1235_lieww**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×5, Gingerbread Mansion ×2, Bat Dragon Sticker | **COCAL_941**: Fairy Bat Dragon (R) |
+| 09:25 | **syxnonym**: Emu (N), Purrowl (N) | **Viva_1234572**: Ride-A-Pet Potion |
+| 09:25 | **flora_Love8**: Fairy Bat Dragon (NFR), Turtle (FR) | **ItsMehCrystalPlays**: Hedgehog (FR) |
+| 09:25 | **cupcakechaeryeong**: Chihuahua | **HaiiTchteru**: Crystal Egg ×5 |
+| 09:25 | **chlo333_alt**: Glamicorn Purse Pet | **St4r1890241**: Eggnog Dog |
+| 09:25 | **Belma_so1**: Unicorn | **uvaifbou**: Ride-A-Pet Potion |
+| 09:25 | **jhmjchxm_dfgjgj**: Peppermint Penguin (R), Siamese Cat (FR), Chick Backpack, Puppeteer Hand, Flying Fairy, Aztec Crown, Love Letter, Elf Shoes | **jokerako28**: Strawberry Shortcake Bat Dragon (R) |
+| 09:25 | **Apelcon_lalmola**: 2022 Birthday Cake, Super Jetpack, Ice Cream Cone Hat, Spring Bunny Hood, Pancake Stack, Cracked Egg | **marchthenewest**: Strawberry Shortcake Bat Dragon |
+| 09:25 | **MerryChristmas8889**: Tarsier (MR) | **theropywasted**: Irish Water Spaniel |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
