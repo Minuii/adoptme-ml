@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 23:41 UTC by the scrape workflow._
+_Updated 2026-11-30 23:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 23:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 51,056 | 2026-11-30T23:30 |
-| elve | 20 | 12,485 | 2026-11-30T23:31 |
+| amvgg | 20 | 51,292 | 2026-11-30T23:45 |
+| elve | 20 | 12,545 | 2026-11-30T23:46 |
 
-## AMVGG completed trades: 92,633 total
+## AMVGG completed trades: 92,651 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 4,839 |
+| 2026-11-30 | 4,857 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 23:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:41 | **gatejo11**: Cupid Dragon (FR), Jester Dragon (R) | **helou_motoG8**: Jellyfish (FR) |
-| 23:36 | **Iku20132009**: Quokka (MFR), Fairy Bat Dragon (R) | **XxFirePlayzxXX**: Goose (R), Sushi Penguin |
-| 23:36 | **Doggylovertucker**: Snow Monkey (MR) | **quesidella**: Border Collie (R), Arctic Fox (R), Chocolate Dutch Guinea Pig (N), Mule (N), Spring Bunny Hood |
-| 23:36 | **sukiqia**: Alpaca (R), Crocodile, Silly Duck (N) | **Taylorisamazing127**: Turtle (NFR) |
-| 23:36 | **Thecupofkindness**: Steppe Lion (M) | **wh1mzical**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 23:36 | **2rigolo2**: Turtle (NFR), Dragonfruit Fox (MFR), Dragon (MFR) | **atracttion**: Christmas Pudding Pup (MFR) |
-| 23:36 | **C0PHYAK**: Honey Badger (N), Fly-A-Pet Potion | **BR4Y4N1027**: Turtle (FR) |
-| 23:36 | **orangutan0ava**: Peppermint Penguin (NFR) | **jes_mejesie1**: Alpaca (NFR) |
-| 23:36 | **Aguiemiliano6**: Peppermint Penguin, Candicorn (FR), Shrew (R), Pancake Stack | **mylolovescats**: Cow (FR), Siamese Cat (FR) |
-| 23:36 | **B282728**: Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR) | **kalebutmakeitkail**: Cryptid (FR) |
-| 23:36 | **Halajdjaljavzj**: Nessie (MFR), Crocodile (NFR), Irish Water Spaniel (NFR), Glormy Leo (NR) | **Lerunhi**: Balloon Unicorn (FR) |
-| 23:36 | **toti_6394**: Ghost Bunny (MFR), Tiny Wings, Polar Bear (MFR), Tree Kangaroo (MFR) | **Lingling111206**: Yeti (MFR), Unicorn Horn, Groundhog (MFR) |
-| 23:36 | **st4rr_drexm16**: Border Collie (R) | **BatiNao_05**: Border Collie |
-| 23:36 | **minismudgepanda**: Ghost (M) | **lisathefunnypig**: Chocolate Dutch Guinea Pig |
-| 23:36 | **NNuWiIxxX_14**: Chocolate Chip Bat Dragon (FR), Christmas Pudding Pup (NFR), Fly-A-Pet Potion ×2, Claw Machine Stroller | **MYSELFISURSELF11**: Dalmatian (FR), Ride-A-Pet Potion |
+| 23:45 | **cinammoroll_bun**: Puffin (NR) | **XxsoftkittiesXxALT**: Capybara (MFR) |
+| 23:45 | **pchela_kate**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×3 | **Tradinginadoptme_673**: Pig (FR) |
+| 23:45 | **Corasils**: Siamese Cat (R), Ride-A-Pet Potion ×3 | **eyeofrahismymom**: Turtle (FR) |
+| 23:45 | **selensecretacc**: Alpaca (R) ×2, Fly-A-Pet Potion | **Chxssxn**: Rainbow Maker |
+| 23:45 | **pollosmvg3**: Royal Mistletroll, Ride-A-Pet Potion ×2 | **papalla007xd**: Siamese Cat (R) |
+| 23:45 | **chapa4ka579**: Musk Ox ×3 | **themudwizard**: Ride-A-Pet Potion |
+| 23:45 | **Iku20132009**: Arctic Reindeer (FR) | **Oakley1844**: Goose (R), Elephant (R) |
+| 23:45 | **Andres_agent**: Frostclaw (MFR) | **wths1n**: Ride-A-Pet Potion ×8 |
+| 23:45 | **Gabriele143love**: 2022 Birthday Party Hat | **dyna911**: Turtle (FR) |
+| 23:45 | **UnikittyQwQ_l**: Ride-A-Pet Potion, Leopard Cat | **Diamondstar_plays**: Banana Hat |
+| 23:45 | **InsideMind_lol**: Ride-A-Pet Potion | **Albamar5**: Stray Cat Dragon (NR) |
+| 23:45 | **2creme1sucre**: Unicorn (MFR) | **Micha_121579**: Clownfish (MFR), Ostrich (MFR), Stitches (MR) |
+| 23:45 | **1Biahsz_altx**: Ride-A-Pet Potion | **WraithOfTheDragons**: Nurse Shark (M) |
+| 23:45 | **aaaaa2aaaaaaa16**: Cow (FR) | **zoan_00**: Sugar Axolotl (FR), Grim Dragon (FR), Ride-A-Pet Potion |
+| 23:45 | **Dr9iser**: Ride-A-Pet Potion | **Kitty_katcat11**: Banana Hat |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
