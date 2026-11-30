@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 05:16 UTC by the scrape workflow._
+_Updated 2026-11-30 05:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 05:16 UTC by the scrape workflow._
 | amvgg | 20 | 32,352 | 2026-11-30T05:15 |
 | elve | 20 | 8,020 | 2026-11-30T05:16 |
 
-## AMVGG completed trades: 88,731 total
+## AMVGG completed trades: 88,751 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 937 |
+| 2026-11-30 | 957 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 05:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:15 | **MoMtobias**: Therapy Dog, Rabbit (M), Snow Leopard, Cute-A-Cabra | **jam0khurt**: Ride-A-Pet Potion |
-| 05:15 | **KazumiiDump**: Ride-A-Pet Potion | **hoyuwy21**: Crystal Egg ×18 |
-| 05:15 | **rainthatxx**: Ballet Swan (MFR) | **BhaabieeRaaii**: Arctic Fox (MFR) |
-| 05:15 | **cynorp_gaming060**: Candicorn (R), Jester Dragon (R), Jester Dragon | **meowyippee3001**: Strawberry Tortle (R) |
-| 05:15 | **kobiunicorn**: Unicorn Horn, Red Dutch Guinea Pig | **ellielielielieee**: 2022 Birthday Party Hat |
-| 05:15 | **guillemoran**: Phantom Dragon (MFR), Undead Jousting Horse (MFR) | **Kagem1_rbx**: Shadow Dragon (FR) |
-| 05:15 | **Yzoox7**: Strawberry Shortcake Bat Dragon (FR) ×4 | **Stilver**: Owl |
-| 05:15 | **puravida456789**: Arctic Reindeer (FR), Honey Badger (R) | **lushlyr**: Hot Doggo (FR), Flamingo (R), Elephant (FR) |
-| 05:15 | **1LYELLAAXO**: Zombie Wolf (MFR) | **eliasjosh8**: Harp Seal (MFR) |
-| 05:15 | **julianykarinne8**: Goose (FR), Lion Cub (NR), Kangaroo (FR), Elephant (R), Alley Cat (NFR), Munchkin Cat (R), Pink Cat (FR), Pig, Pink Cat (R), Pink Cat ×2, Aestus (R), Dango Penguins, Fly-A-Pet Potion | **leruval**: Parrot (FR) |
-| 05:15 | **hefeltsafe**: Retired Egg ×6 | **NariMarryMee**: Galapagos Sea Lion ×2 |
-| 05:15 | **ZakeOnceTwice**: Haetyphoon ×2 | **edie_4ka**: Merry Mistletroll (MR) |
-| 05:15 | **maks070706**: Pet Handler Pro Certificate ×2 | **Candidacy187**: Ride-A-Pet Potion ×4 |
-| 05:15 | **EJ_vbz**: Ride-A-Pet Potion, Rabbit (N) | **rslynxq**: Wyvern (N) |
-| 05:15 | **floriiviaa**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon, Siamese Cat (FR), Turtle (FR), Candyfloss Chick (FR), Parrot (FR), Jellyfish (NFR), Shark Puppy (FR), Crocodile (R) | **Thefouroses**: Giraffe (FR) |
+| 05:25 | **johnpatricktasunci16**: Crystal Egg ×18 | **4mihka24**: Admin Vision Cap |
+| 05:25 | **johnpatricktasunci16**: Crystal Egg ×18 | **Liaehgdnigwvhgsl**: Admin Vision Glasses |
+| 05:25 | **johnpatricktasunci16**: Crystal Egg ×18 | **miskajenejdruhyucet**: Chocolate Dutch Guinea Pig |
+| 05:25 | **0mgxsunnyyy**: Ride-A-Pet Potion | **hoyuwy21**: Crystal Egg ×18 |
+| 05:25 | **j2v73r**: Crocodile (NFR), Red Dutch Guinea Pig (NR), Rose Dragon (NFR), Purrowl | **Zage_16**: Arctic Dusk Dragon (MFR), Ride-A-Pet Potion |
+| 05:25 | **Nastik_My520**: Candicorn | **zxcullul**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×4, Sushi Penguin ×2 |
+| 05:25 | **ii_aldrin20**: Goose (FR) | **Babielily1**: Cow (FR), Ride-A-Pet Potion |
+| 05:25 | **nlsvaxs**: Unicorn Horn, Rain Cloud Hat, 2022 Birthday Cake, Ice Cream Cone Hat | **koeinaway1**: Rainbow Maker |
+| 05:25 | **AltAccount_AdoptMe02**: Rainbow Maker | **why0are0you0alive0**: Candicorn (NFR) |
+| 05:25 | **bluey_1826**: Ride-A-Pet Potion ×5 | **DylanTheWizards**: Head Chef |
+| 05:25 | **Chxssxn**: Pupcicle | **naddiasss**: Ride-A-Pet Potion |
+| 05:25 | **killerman_xd1**: Dragonfly ×12 | **Mnenormalno_0**: Ride-A-Pet Potion |
+| 05:21 | **vfiffj574**: Slime (MFR), Longhorn Cow (MFR), Pain au Chat ×4, Chimera | **Jwadd32**: Fleur De Ice (MFR), Sugar Glider, Ermine (MFR) |
+| 05:21 | **katakuri_RBL**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion | **ADOPMEBAT5**: Cow (R), Candicorn (R), Fly-A-Pet Potion ×3 |
+| 05:21 | **matveyprocota2212**: Lion Cub | **add_mantappp**: Haetyphoon |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
