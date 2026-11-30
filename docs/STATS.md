@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 16:11 UTC by the scrape workflow._
+_Updated 2026-11-30 16:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 16:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 43,222 | 2026-11-30T16:00 |
-| elve | 20 | 10,596 | 2026-11-30T16:01 |
+| amvgg | 20 | 43,510 | 2026-11-30T16:15 |
+| elve | 20 | 10,633 | 2026-11-30T16:16 |
 
-## AMVGG completed trades: 90,740 total
+## AMVGG completed trades: 90,777 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 2,946 |
+| 2026-11-30 | 2,983 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 16:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:06 | **biochecking01**: Waffle Wyrm (M), Orca (M) | **sssssalll1**: Alley Cat |
-| 16:06 | **Woolshula_TOP**: Cow (FR) ×3, Cow, Cabbit (FR), Sugar Glider (R), Christmas Pudding Pup (NR), Border Collie (FR), Ram (NFR), Green Butterfly (NFR), Ram (NR), Groundhog (FR), Puffin, Shrew, Reindeer (NR), Polar Bear, Bloodhound (N), Cow Calf (R) | **sara5mohamad**: Frost Dragon (FR) |
-| 16:06 | **Jess1kss**: Cerberus (FR) | **DIOO_839**: Pet Handler Pro Certificate |
-| 16:06 | **Alyssaok_2000**: Ride-A-Pet Potion | **flasguim**: Chocolate Dutch Guinea Pig |
-| 16:06 | **zephyrgoatt**: Rain Cloud Hat, 2022 Birthday Cake | **Twinkle_Star00999**: Kangaroo (FR) ×2 |
-| 16:06 | **girlgameraaaaaaa**: Fly-A-Pet Potion | **22_jaydenx**: Pain au Chat ×6 |
-| 16:06 | **littlefelonies**: Ride-A-Pet Potion | **Dasha_Olav**: Sunflower Friend (M), Peachick (N) |
-| 16:06 | **Vansderrl**: Dalmatian ×2, Dalmatian (R), Skele-Rex (MFR), Peppermint Penguin (R), Sheeeeep, Copycat, Fallow Deer, Pomeranian | **sara5mohamad**: Frost Dragon (FR) |
-| 16:06 | **2illiberal**: Turtle (FR), Eggnog Dog (N), Fly-A-Pet Potion, Ride-A-Pet Potion | **Adopacount**: Fairy Bat Dragon (FR) |
-| 16:06 | **Demon_alternacc**: Christmas Pudding Pup (NFR), Pig (R) | **sara5mohamad**: Cow (FR) |
-| 16:06 | **heavilydream**: Ride-A-Pet Potion ×2 | **8srwe**: Gemstone Egg ×4 |
-| 16:06 | **Yakkuji**: Lion (R) | **mistywhiskerzx**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×3 |
-| 16:06 | **dontpIaythetrack**: Mr. Whiskerpips (MFR), Alley Cat, Red Sand Dollar (R), German Shepherd, Catte, Ermine (N), Great Pyrenees (NR), Toasty Red Panda, Pink Betta Fish | **mistywhiskerzx**: Kangaroo (FR) |
-| 16:06 | **Sharkie0020**: Bunny Swirl (M), Fairy Bat Dragon (FR) | **abdoosaad**: Goose (FR), Sandwich Hat |
-| 16:06 | **evvevq**: Alley Cat, Tuxedo Cat | **MiereCombuni**: Polar Bear |
+| 16:15 | **wxhappy**: Chihuahua ×4 | **Love_DaNa8dImA88**: French Bulldog |
+| 16:15 | **MAMA_CAXARKOB11**: Candicorn (NFR), Fly-A-Pet Potion | **shadowxxx14jl**: Strawberry Shortcake Bat Dragon (FR) |
+| 16:15 | **ryoalaz**: Alien Eyes Hat, Puppeteer Hand | **mugman_elpro456**: Ride-A-Pet Potion |
+| 16:15 | **justfortrading8**: Ice Cream Hermit Crab (MFR) | **luiscae3**: Yule Log Dog (MR), Halloween Evil Dachshund (MR) |
+| 16:15 | **tytufrytii29**: Ride-A-Pet Potion | **artemihhx**: Banana Hat |
+| 16:15 | **zjgdhw**: Field Mouse (NFR), Border Collie (R), Pig | **fishymiss_y**: Chocolate Chip Bat Dragon (FR) |
+| 16:15 | **lin655732**: Arctic Fox (FR) | **cliuic**: Jester Dragon ×2, Ride-A-Pet Potion |
+| 16:15 | **Ever99548**: Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion | **IROBINSHARK1**: Siamese Cat (FR), Kangaroo (FR) |
+| 16:15 | **beatsvic**: Arctic Reindeer (MFR) ×2, Hot Doggo (MFR) ×2, Rainbow Maker | **brxkendairy**: Haetae (MFR) |
+| 16:15 | **Bineydex0**: Candyfloss Chick (R), Arctic Fox | **ayagamer_11**: Haetyphoon (NFR) |
+| 16:15 | **Pdclnx**: Arctic Reindeer (NFR), Cow (NFR) | **stxrrx_0**: Owl (FR) |
+| 16:15 | **Unicorn_fan22123**: Mini Pig (FR) | **Graveluv_xx**: Strawberry Shortcake Bat Dragon (FR) |
+| 16:15 | **Fiujdloslah875**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **ikabackflip**: Cow (FR) |
+| 16:15 | **MrsTundra**: Evil Unicorn (FR), Kitty Biscuit | **XxLipton_LemonxX**: Cryptid (FR) |
+| 16:15 | **aliir1875**: Chocolate Chip Bat Dragon (FR), Matcha Cat, Fly-A-Pet Potion ×5, Red Squirrel (FR), Ride-A-Pet Potion ×2, Donut Stroller ×2 | **dogsandcats_xo**: Arctic Dusk Dragon (MFR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
