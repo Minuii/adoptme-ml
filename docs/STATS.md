@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 00:55 UTC by the scrape workflow._
+_Updated 2026-11-30 01:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 00:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 27,650 | 2026-11-30T00:45 |
-| elve | 20 | 6,841 | 2026-11-30T00:46 |
+| amvgg | 20 | 27,937 | 2026-11-30T01:00 |
+| elve | 20 | 6,903 | 2026-11-30T01:01 |
 
-## AMVGG completed trades: 87,995 total
+## AMVGG completed trades: 88,010 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 201 |
+| 2026-11-30 | 216 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 00:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:55 | **Kuboyasu_saiki**: Giraffe (FR), Turtle (R), Mini Pig (FR), Flamingo | **blue82857**: Frost Dragon (NFR) |
-| 00:55 | **Banquitogamer025**: Cerberus (FR), Count Slothula | **Goodbyes26**: Ride-A-Pet Potion ×2 |
-| 00:55 | **fwthaclout**: Cryptid (FR), Goose (NFR), Fly-A-Pet Potion | **faikubjotch**: 2022 Birthday Party Hat, Turtle (FR) ×4, Turtle (R), 2022 Birthday Cake, Kangaroo (FR) |
-| 00:55 | **krxadm3**: Crystal Egg ×17 | **Hihihithere_D**: Ride-A-Pet Potion |
-| 00:55 | **XxSummerxX_0123**: Hooray Pink Mega Neon Paint | **strqwb3rriies**: Ride-A-Pet Potion |
-| 00:55 | **AmWillowHi**: Unicorn | **Deadpool9016555555**: Ride-A-Pet Potion |
-| 00:55 | **monte_mt3OwO**: Snow Monkey (FR), Pomeranian (M) | **ff_princesa2**: Polar Bear (R) |
-| 00:55 | **ContentOtter9075**: 2022 Birthday Confetti Cannon, Matcha Cat, Pancake Stack | **MckDull**: 2022 Birthday Cake |
-| 00:55 | **uglyaaaron**: Mermicorn (MFR) | **Berryavenueslag**: Owl (FR), Werewolf (NFR), Copycat, Lava Wolf (MFR), 2022 Birthday Party Horn |
-| 00:55 | **bubblesisnotpink**: Owlbear (R), Chihuahua (N), Snowball Pet | **Obvst4r12**: Christmas Pudding Pup (FR) |
-| 00:55 | **manucraftyt01tina**: Fly-A-Pet Potion ×2, Gemstone Egg | **Princesitasofia979**: Nessie |
-| 00:51 | **Robillionnaire**: Lion Cub (MFR), Ballet Swan (MFR), Flaming Fox (MFR) | **atracttion**: Cow (MFR), Border Collie (R) |
-| 00:51 | **XzDanc3ryFDanc3rfzX1**: Gingerbread Mansion ×2, Royal Egg ×4 | **mii_1311**: Fly-A-Pet Potion |
-| 00:51 | **endgame0551**: Crow (FR), Skelicorn, Fire Stallion, Gemstone Egg | **sww_tea**: Evil Unicorn (FR), Turtle (FR), Kangaroo (FR), Fly-A-Pet Potion ×4 |
-| 00:51 | **XzDanc3ryFDanc3rfzX1**: Gingerbread Mansion ×2, Royal Egg ×4 | **mii_1311**: Fly-A-Pet Potion |
+| 01:00 | **Sophiecatgirls**: Chocolate Dutch Guinea Pig, Ride-A-Pet Potion | **phonky_phonkacc2**: Dragonfruit Fox |
+| 01:00 | **lifestyle1312**: Frostbite Bear (FR), Puffin | **midkiIl**: 2022 Birthday Party Hat |
+| 01:00 | **baconboykindly**: Owlbear (FR), Toy Monkey (R) | **Ricardojimenezelpro**: Flaming Fox (R), Fly-A-Pet Potion, Ride-A-Pet Potion, Panda (R) |
+| 01:00 | **Esq_Bananas092**: Mouse ×12, Dog | **geniosur8**: Fairytale Egg ×4 |
+| 01:00 | **Panda_thatslocal**: Matcha Cat, Ride-A-Pet Potion | **iellyzavt**: Red Dutch Guinea Pig ×2 |
+| 01:00 | **HannaMontanasing**: Ballet Swan (MFR), Yeti (MFR), Business Monkey (MFR), Golden Rat (MFR) | **ultraviolenelanagirl**: Sea Slug (MFR) |
+| 01:00 | **Ambiiixo**: Tilcayo (FR) | **strqwb3rriies**: Strawberry Tortle |
+| 01:00 | **Yasaas13**: Toaster Hat, Spring Bunny Feet | **Summer_pookie11**: 2022 Birthday Party Horn |
+| 01:00 | **selensecretacc**: African Wild Dog, Arctic Reindeer (FR) | **iellyzavt**: Owl (FR) |
+| 01:00 | **ItzSilvia_Latte**: Crystal Egg ×15 | **s6ythed**: Ride-A-Pet Potion |
+| 01:00 | **OBV1MXCIE**: Water Rabbit (N), Swan (NR), Fly-A-Pet Potion ×2 | **Just_Kerri4nnnnn**: Water Rabbit (M) |
+| 01:00 | **alecmyer1309**: Cattuccino, Hooray, Boohoo | **Call_MeMacarou**: Ride-A-Pet Potion |
+| 01:00 | **alecmyer1309**: Criosphinx, Chihuahua, Puptune, Black Kite | **Vikakelera**: Ride-A-Pet Potion |
+| 01:00 | **lynxswagg**: Dragonfruit Fox | **meg2270**: Spring Bunny Nose |
+| 01:00 | **MckDull**: Pancake Stack, Spring Bunny Feet | **FunnyAnaminegirl**: Cute-A-Cabra (M) |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
