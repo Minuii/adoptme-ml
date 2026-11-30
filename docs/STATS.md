@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 14:55 UTC by the scrape workflow._
+_Updated 2026-11-30 15:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 14:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 41,936 | 2026-11-30T14:45 |
-| elve | 20 | 10,205 | 2026-11-30T14:46 |
+| amvgg | 20 | 42,179 | 2026-11-30T15:00 |
+| elve | 20 | 10,305 | 2026-11-30T15:01 |
 
-## AMVGG completed trades: 90,428 total
+## AMVGG completed trades: 90,433 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 2,634 |
+| 2026-11-30 | 2,639 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,6 +39,11 @@ _Updated 2026-11-30 14:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 15:00 | **kartoshka_spogriba**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×3, Alien Eyes Hat | **M1cahsWRLD**: Tortoiseshell Guinea Pig |
+| 15:00 | **Isabella2012xx**: Web Stroller | **imran112188**: Ride-A-Pet Potion |
+| 15:00 | **iamnoonetobehere**: Fly-A-Pet Potion ×3, Peppermint Penguin | **free123yas**: Mini Pig |
+| 15:00 | **XxSorvetyxX**: Christmas Pudding House | **Tancolo_suti**: Honey |
+| 15:00 | **re_eee0**: Kangaroo (FR) | **luvyerh**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×5 |
 | 14:55 | **sadlostbunnie**: Chihuahua ×8 | **Dimash_bash**: Ride-A-Pet Potion ×2 |
 | 14:55 | **mawifa123**: Velocirooster, Strawberry Hat, Zombie Wolf, Binturong, Koala (R), Maneki-Neko | **fghtdf8**: Fly-A-Pet Potion ×4 |
 | 14:55 | **yanuaoop1234**: Crocodile (FR), Ride-A-Pet Potion ×2 | **luvyerh**: Elephant (FR) |
@@ -49,11 +54,6 @@ _Updated 2026-11-30 14:55 UTC by the scrape workflow._
 | 14:55 | **unipupssi**: Rainbow Maker ×2, Unicorn Horn | **xmikaeq**: Shark Puppy (MFR) |
 | 14:55 | **sweetlilk64**: Seahorse (N), Diamond Unicorn | **qwelxzz**: Gingerbread Mansion |
 | 14:55 | **Pichulover13467**: Alley Cat (R) ×2, Matcha Cat, Goat | **worseningdesire**: Candicorn (FR) |
-| 14:55 | **anvyraa**: Kangaroo (FR) ×2, Crocodile (NFR), Purple Butterfly, Phoenix (N) | **danya_krash8**: Dalmatian (FR) |
-| 14:55 | **510478**: Candicorn (MFR), Spring Bunny Hood | **xmikaeq**: Rainbow Maker ×2 |
-| 14:55 | **ashplayingrobloxwith**: Firefly ×2 | **Elmasinsano_392**: Fly-A-Pet Potion |
-| 14:55 | **JuhGodness**: Bunny (N), Chocolate Labrador (N) | **OMGGAME1234567**: Snow Leopard |
-| 14:55 | **Ingamay**: Winter Buck, Cozy Mistletroll ×2, Gingerbread Mouse ×4, Partridge ×3, Vermilion Butterfly ×2, Cow Calf ×2 | **youngmi363**: Ghost Dog (N) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
