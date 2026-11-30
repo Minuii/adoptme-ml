@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 01:16 UTC by the scrape workflow._
+_Updated 2026-11-30 01:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 01:16 UTC by the scrape workflow._
 | amvgg | 20 | 28,200 | 2026-11-30T01:15 |
 | elve | 20 | 6,932 | 2026-11-30T01:15 |
 
-## AMVGG completed trades: 88,053 total
+## AMVGG completed trades: 88,085 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 259 |
+| 2026-11-30 | 291 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 01:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:11 | **wjredmind**: Candyfloss Chick (R), Albino Monkey (FR) ×2, Moonbeam Peacock, Cupid Dragon (FR), Pig (R), Bush Elephant, Puffer Fish | **nikolasitobbe**: Silverback Gorilla, Diamond Amazon, Candicorn, Peppermint Penguin, Undead Jousting Horse |
-| 01:11 | **itscatnoirpeople**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
-| 01:11 | **yrgirlknz**: Jester Dragon | **Rosalilagu**: Dire Wolf (M), Mexican Wolf (M), Stitches (M), Bobageist (N), Pink Butterfly Wings, Pink Hightops, Pink Designer Backpack, Gold Circle Glasses, Halloween Black Mummy Cat (N) |
-| 01:11 | **Indigo_Erin**: Water Rabbit, Binturong, Brown Springer Spaniel, Black Springer Spaniel, Red Squirrel, Flower Power Duckling, Happy Duckling, Albino Bat, Pupcake, Royal Palace Spaniel, Burger Bear, Pupcicle, Highland Cow, Panda (R), Apple Owl, Blue Ringed Octopus, Cake Friend, Burger Bear (R) | **Kipperlekangaroo**: Amami Rabbit (MFR) |
-| 01:11 | **Iheartpugsek**: Giant Panda (FR), Border Collie | **Hobart143**: Crow (FR) |
-| 01:11 | **ROBOZVN**: Kangaroo (R) | **sssouleatr**: Candicorn (FR) |
-| 01:11 | **AwfulxLilly**: Pain au Chat (N) ×3, Pain au Chat ×4, Kiwi Kiwi, Octopus | **cinnamonsomg**: Pain au Chat (M) |
-| 01:11 | **wetawd112**: Grim Dragon (FR), Copycat (R) ×2, Black Panther (R), Turtle (R), Glormy Dolphin (N) | **Loverliere4**: Chocolate Chip Bat Dragon (FR) |
-| 01:11 | **Not_livi27**: 2021 Uplift Butterfly (MFR), Ride-A-Pet Potion, Cowboy Saddle | **Littleunicorn_6795**: Elasmosaurus (MFR) |
-| 01:11 | **dinopengu4**: Crystal Egg ×15 | **s6ythed**: Ride-A-Pet Potion |
-| 01:11 | **pickle_pookii**: Ride-A-Pet Potion ×3 | **Kuromi_fup**: Sushi Penguin (N) |
-| 01:11 | **llanprolol1**: Sheeeeep (R), Copycat (F), Dragonfruit Fox, Pet Handler Pro Certificate | **Nathaliexzxd800**: Unicorn (MFR) |
-| 01:11 | **3XCLUS1V3_77**: Irish Water Spaniel (R), Ride-A-Pet Potion | **bykoyn**: Sugar Axolotl (FR) |
-| 01:11 | **faikubjotch**: Firefighter Gibbon (N), Kiwi Kiwi | **detective_emilly**: Ride-A-Pet Potion |
-| 01:11 | **Ice_Dragoin**: Ride-A-Pet Potion | **RiderSilverFox**: Crystal Egg ×18 |
+| 01:25 | **QueenFrostChill2005**: Red Sand Dollar (MFR), Black Springer Spaniel (MFR), Toaster Hat, 2022 Birthday Cake | **divineproblem**: Glormy Leo (MFR) |
+| 01:25 | **martins10530**: Ride-A-Pet Potion | **fenix085L**: Unicorn |
+| 01:20 | **slaughtervitaI**: Pain au Chat (M) | **ally_28901**: Matcha Cat |
+| 01:20 | **dayn_okda12**: Tilcayo | **Violet_Moon11AG**: Siamese Cat |
+| 01:20 | **hollywoodwow1**: Diamond Amazon (MFR), Pink Cat (MFR), Munchkin Cat (MFR), Groundhog (MFR), Ballet Swan (MFR), Happy Clam (MFR), Moose Calf (MFR), Glacier Moth (MFR) ×2, Hare (MFR) | **002002002LE0**: Strawberry Tortle (MFR), Pelican (MFR) |
+| 01:20 | **ay3nnasworld**: Turtle (FR), Albino Monkey (FR) | **dadada11032**: Goose (FR) |
+| 01:20 | **DefinitelyNotCha6**: Catapult Stroller, Lunar Stroller ×2, Triple Stroller ×5, Crate Stroller ×7, Dog House Stroller, Froggy Stroller, Hatched Egg Stroller | **Lynn_n77**: Fly-A-Pet Potion |
+| 01:20 | **disapp6ar**: African Wild Dog (MFR) | **ariesdesire**: Cryptid (MFR), Cryptid (NFR) ×2, Cryptid (N) |
+| 01:20 | **Rainbowsareniceok**: Evil Chickatrice (N) | **lizzer27**: Hooray Pink Mega Neon Paint |
+| 01:20 | **zxl0106**: Turtle (FR) | **signature0500**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×13 |
+| 01:20 | **princess14sujiYT**: Siamese Cat (FR), Hare (NR) | **qpbbj1**: Goose (FR) |
+| 01:20 | **Angelbatista_me2**: Strawberry Shortcake Bat Dragon (FR), Queen Bee (NFR) | **aabeeyg**: Arctic Reindeer (FR) |
+| 01:20 | **alecmyer1309**: Evil Rock (R), Deathstalker Scorpion | **Furry_lechuga**: Ride-A-Pet Potion |
+| 01:20 | **ljwempire777**: Bat Dragon (FR), Hare (N), Irish Elk (MR) | **kaylamicmi**: Hedgehog (MFR), Spring Bunny Hood |
+| 01:20 | **Maybeimnotbig**: Dragonfruit Fox (MFR), Dango Penguins | **FXYZOP4**: Turtle (NFR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
