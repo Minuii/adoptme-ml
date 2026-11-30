@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 04:16 UTC by the scrape workflow._
+_Updated 2026-11-30 04:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 04:16 UTC by the scrape workflow._
 | amvgg | 20 | 31,347 | 2026-11-30T04:15 |
 | elve | 20 | 7,760 | 2026-11-30T04:15 |
 
-## AMVGG completed trades: 88,582 total
+## AMVGG completed trades: 88,628 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 788 |
+| 2026-11-30 | 834 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 04:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:11 | **GAEL_RLXJ**: Giraffe (FR), Mini Pig (NFR), Matcha Cat (NFR) | **Everybdlv**: Frostbite Bear (MFR) ×2 |
-| 04:11 | **Machaddkkj**: Golden Walrus (FR), Kelp Crewmate (M), Jumping Spider (M) | **Yumi_Rose8**: Fly-A-Pet Potion ×2 |
-| 04:11 | **E20MLL**: Gemstone Egg | **ii_BxtterFlee**: Crystal Egg ×12 |
-| 04:11 | **donnotinteract**: Tiny Wings, Spring Bunny Hood | **ellielielielieee**: Crocodile (FR), Ride-A-Pet Potion |
-| 04:11 | **kurumisbff**: Gemstone Egg, Purrowl (N) ×4 | **hdhvsjosh**: Ride-A-Pet Potion ×2 |
-| 04:11 | **0HD1v1n3**: Frostbite Bear, Chihuahua | **RebornToPlayRoblox**: Frostbite Bear |
-| 04:11 | **RAiishiN3**: Ride-A-Pet Potion ×4 | **lockefoo**: Alley Cat, Sunrise Duckling, Frostbite Cub, Pain au Chat, Flower Power Duckling |
-| 04:11 | **Jake504pro**: Cryptid (NFR), Cow (MFR), Shark Puppy (MFR), Munchkin Cat (MFR), Queen Bee (MFR), Unicorn Horn, French Bulldog (MR), Royal Palace Spaniel (MFR), Tarsier (M), Chihuahua (M) | **JackpotEntity**: Giraffe (NFR) |
-| 04:11 | **mp4xylo**: Retired Egg ×3 | **Swimguwin**: Shoebill |
-| 04:11 | **delreydiaries**: Pig (MFR) | **Just_Kerri4nnnnn**: Candy Hare (MFR), Shark Puppy (R), Water Rabbit (N), Amami Rabbit, Albino Monkey (FR) |
-| 04:11 | **IngoAlchemyPro**: Crystal Egg ×18 | **V4L_luvsyou**: Ride-A-Pet Potion |
-| 04:11 | **Baran0danadoptme**: Coyote (M) | **Milk_147017**: Ride-A-Pet Potion ×4 |
-| 04:11 | **FemboyMaxer**: Arctic Reindeer (NFR), Strawberry Shortcake Bat Dragon (FR) | **Sofyaestheticc**: Caterpillar (MFR) |
-| 04:11 | **Subjectt599**: Candyfloss Chick (FR), Goat (FR) | **nenerod23**: Sugar Glider (R) |
-| 04:11 | **Oldmantinkletoes**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **xvanillaangels**: Cryptid (FR) |
+| 04:25 | **Ksenka866**: Christmas Pudding Pup (NFR) | **missy_Artz**: Candyfloss Chick (R), Monkey (MFR), Fly-A-Pet Potion |
+| 04:25 | **Xtrjackie5456**: Werewolf (FR) | **Merjaine**: Copycat (N) |
+| 04:25 | **method611491**: Copycat (MFR), Candicorn (MFR), Husky (MFR) | **puchainela77**: Frostbite Bear (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 04:25 | **Boypizza132**: Spinosaurus ×4 | **herfaklo**: Owlbear |
+| 04:25 | **siesie09_x**: Goose (NFR), Peppermint Penguin (R) ×2, Siamese Cat (FR), Siamese Cat, Alpaca (R), Unicorn Horn, Candicorn (R), Santa Hat, Spring Bunny Hood | **Xxskibidy67**: Frost Dragon (FR) |
+| 04:25 | **abscbngma123456**: Crystal Egg ×18 | **KAIZENHANASAN**: Ride-A-Pet Potion |
+| 04:25 | **donnotinteract**: Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Ride-A-Pet Potion | **jusyourlocalanimefan**: Tiny Wings |
+| 04:25 | **2creme1sucre**: Snowball Pet (MFR), Jester Dragon (NR), Flamingo (R), Unicorn (NR), Arctic Dusk Dragon, Ride-A-Pet Potion, Kitsune (R) | **08catman07**: Frostbite Bear (NR) |
+| 04:25 | **08catman07**: Frostbite Bear (R) | **0HD1v1n3**: Sushi Penguin ×13, Neon Black Skateboard, Fly-A-Pet Potion |
+| 04:25 | **Bunnyhopps068**: Glacier Moth (MFR), Ride-A-Pet Potion ×3 | **disapp6ar**: Dalmatian (R) |
+| 04:25 | **Bunnyhopps068**: Glacier Moth (MFR), Ride-A-Pet Potion ×3 | **disapp6ar**: Dalmatian |
+| 04:25 | **Bunnyhopps068**: Glacier Moth (MFR), Ride-A-Pet Potion ×3 | **disapp6ar**: Dalmatian (FR) |
+| 04:25 | **inquireese**: Mochi Meow (M) | **neversshy**: Ride-A-Pet Potion ×2 |
+| 04:25 | **Elroy_maktum**: Turtle (R), 2022 Birthday Cupcake Shoes | **amvggtradingalt9**: Shark Puppy (NFR) |
+| 04:25 | **Omar2002548**: Arctic Dusk Dragon (NR) | **valentinaajuwu**: Arctic Dusk Dragon (N) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
