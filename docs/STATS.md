@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 15:31 UTC by the scrape workflow._
+_Updated 2026-11-30 15:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 15:31 UTC by the scrape workflow._
 | amvgg | 20 | 42,714 | 2026-11-30T15:30 |
 | elve | 20 | 10,413 | 2026-11-30T15:31 |
 
-## AMVGG completed trades: 90,588 total
+## AMVGG completed trades: 90,615 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 2,794 |
+| 2026-11-30 | 2,821 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 15:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:30 | **Superfish_71**: Electric Hornet ×2 | **khalisa5B**: Thunderfisher ×4 |
-| 15:30 | **Socially_Selective**: Copycat, Ride-A-Pet Potion, Unicorn, Shark | **ZockerCelina_20**: Pig (FR) |
-| 15:30 | **SYSKINA**: Cupid Dragon (NFR), Mermicorn (FR), Crocodile (FR), Pig (FR) | **tkmbfr**: Dalmatian (FR) |
-| 15:30 | **GlitchWolf787**: Fly-A-Pet Potion | **botoxedbody**: Copter Hat |
-| 15:30 | **xilawn2023**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **snowdrift18**: Onza (FR), Ice Moth Dragon (FR), General Sheepdog (FR), Reindeer (R), Ginger Cat (R) |
-| 15:30 | **Altdenis2538**: Fairy Bat Dragon (R), Tilcayo (NR), Dimorphodon Sticker | **gTheGamerProYTg**: Chocolate Chip Bat Dragon (FR) ×2 |
-| 15:30 | **MIKESSAFETYPIN**: Violet Butterfly (MFR), Fly-A-Pet Potion ×3 | **Sssilivia**: Fairy Bat Dragon (FR), Chocolate Dutch Guinea Pig (NR), Llama (R), Platypus (R) |
-| 15:30 | **dw4rkz**: Blazing Lion (FR), Lion, Ride-A-Pet Potion | **ijffjgi**: Mini Pig (FR), Jekyll Hydra (FR), Peppermint Penguin (FR), Cabbit (FR) |
-| 15:30 | **Sawyer4LifeJaxon**: Tio De Nadal, Hooray ×2 | **artemihhx**: Brown Bear (NFR) |
-| 15:30 | **Emmieio**: Queen Bee (FR) | **Appelkruimell**: Alicorn ×18 |
-| 15:30 | **che33ter**: Peppermint Penguin (FR), Many Mackerel (R), Happy Clam, Badger (MR), Snowman (NR), T-Rex (R), Snow Monkey, Harp Seal, Ride-A-Pet Potion | **Tyatya03**: Strawberry Shortcake Bat Dragon (FR) |
-| 15:30 | **revzaos**: Arctic Reindeer (FR), Goose (FR), Turtle (FR), Werewolf | **yayo_2019**: Giant Panda (FR) |
-| 15:30 | **lkmsdfw**: Ride-A-Pet Potion, Cuddly Candle (R) | **Beluga_cat184**: Donut Cycle |
-| 15:30 | **No_R3gretz**: Turtle (FR), Fairy Bat Dragon (R), Sugar Glider (FR), Candicorn (R), Bush Elephant (R), Orange Butterfly (MFR), Rose Dragon (NFR), Grim Dragon (NFR) ×2, Bald Eagle, Golden Albatross (FR), Gingerbread Reindeer (NFR), Ride-A-Pet Potion ×2 | **stckz18**: Frost Dragon (FR) |
-| 15:30 | **Idkk_0426**: Honey Badger (MFR), Mini Schnauzer (MR) | **Santywut1**: Owlbear (MFR), Cabbit (FR) |
+| 15:41 | **lolppp0vld**: Ride-A-Pet Potion | **alipolinax**: Crystal Egg ×18 |
+| 15:41 | **Dora_Aliska**: Cow (FR), Arctic Reindeer (FR), Alpaca (R), Black Macaque (R) | **mazellowwyay**: Hedgehog (FR), Fairy Bat Dragon (FR), Fly-A-Pet Potion |
+| 15:41 | **imraulrawrr**: Haetyphoon (NFR) | **ayagamer_11**: Silverback Gorilla (NFR) |
+| 15:41 | **AnaPatricia1987_ola**: Royal Fairytale Egg | **CAXAPOK_bvd**: Orca ×4 |
+| 15:41 | **Tiltedtyler2012**: Crystal Egg ×18 | **littlefelonies**: Ride-A-Pet Potion |
+| 15:41 | **ST4R_OMGXD**: Halloween Black Mummy Cat (M) | **LaymushkaUwU**: Ride-A-Pet Potion |
+| 15:41 | **trythisrye8**: Fairy Bat Dragon (NFR), Harp Seal (NR) | **NNuWiIxxX_14**: Chocolate Chip Bat Dragon (FR), Chocolate Chip Bat Dragon (R) |
+| 15:41 | **Tal_Kazman**: Frostbite Bear (R), Dog | **st3fa74**: Glormy Dolphin (MR), Chicken (NFR), Bauble Buddies (NFR), Purrowl (NFR) |
+| 15:41 | **Endlesspurplequirl**: Munchkin Cat (R), Ride-A-Pet Potion | **kaibodydump**: Ram (NR), Sheeeeep (R) |
+| 15:41 | **M0MMYL0NGLEGS4**: Pain au Chat, Mochi Meow, Purrowl, Bobageist (N), Shoebill (N), Oakee, Ice Cube, Clementine Owl, Pink Dog (N) | **11kiradog**: Ride-A-Pet Potion |
+| 15:41 | **winner_iskingg**: Ride-A-Pet Potion | **irusik_rbx0**: Paint Sealer ×18 |
+| 15:41 | **xx_sunny2003**: Emberlight (M), Cotton Candy Hat ×2 | **Dollzzzzz6ixx**: 2022 Birthday Confetti Cannon |
+| 15:41 | **irusik_rbx0**: Paint Sealer ×18 | **winner_iskingg**: Ride-A-Pet Potion |
+| 15:41 | **rami092x**: Dodo (NFR), Ride-A-Pet Potion | **4AdrianaJensen**: Snow Owl (NFR), Mochi Meow (MR) |
+| 15:41 | **5kHxll**: Fairy Bat Dragon (FR) | **WilliamKesl**: Munchkin Cat (R), Munchkin Cat, Frost Fury (FR), Goldhorn, Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
