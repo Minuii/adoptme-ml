@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 09:25 UTC by the scrape workflow._
+_Updated 2026-11-30 09:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 09:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 36,368 | 2026-11-30T09:15 |
-| elve | 20 | 8,850 | 2026-11-30T09:15 |
+| amvgg | 20 | 36,616 | 2026-11-30T09:30 |
+| elve | 20 | 8,942 | 2026-11-30T09:31 |
 
-## AMVGG completed trades: 89,339 total
+## AMVGG completed trades: 89,341 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 1,545 |
+| 2026-11-30 | 1,547 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,6 +39,8 @@ _Updated 2026-11-30 09:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:30 | **Tree092109**: Fly-A-Pet Potion ×5 | **YTKA_StrayKids**: Ride-A-Pet Potion ×9 |
+| 09:30 | **Emi_Waff**: Cabbit (FR), Ice Cream Cone Hat ×2 | **purestbny**: Candicorn (NR), Ride-A-Pet Potion |
 | 09:25 | **Tylertylertyler425**: Cuddly Candle (MR), Kitty Bat (MR), Moonbeam Butterfly (NR), Naga Dragon (NFR) | **YTO4KAMAX_max**: Cabbit |
 | 09:25 | **YTO4KAMAX_max**: Cat | **stasplay9074**: Fly-A-Pet Potion |
 | 09:25 | **ValleysNeko**: Parrot (NFR) | **disgIory**: Parrot (FR), Crow (FR), Dango Penguins (NR) |
@@ -52,8 +54,6 @@ _Updated 2026-11-30 09:25 UTC by the scrape workflow._
 | 09:25 | **chlo333_alt**: Glamicorn Purse Pet | **St4r1890241**: Eggnog Dog |
 | 09:25 | **Belma_so1**: Unicorn | **uvaifbou**: Ride-A-Pet Potion |
 | 09:25 | **jhmjchxm_dfgjgj**: Peppermint Penguin (R), Siamese Cat (FR), Chick Backpack, Puppeteer Hand, Flying Fairy, Aztec Crown, Love Letter, Elf Shoes | **jokerako28**: Strawberry Shortcake Bat Dragon (R) |
-| 09:25 | **Apelcon_lalmola**: 2022 Birthday Cake, Super Jetpack, Ice Cream Cone Hat, Spring Bunny Hood, Pancake Stack, Cracked Egg | **marchthenewest**: Strawberry Shortcake Bat Dragon |
-| 09:25 | **MerryChristmas8889**: Tarsier (MR) | **theropywasted**: Irish Water Spaniel |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
