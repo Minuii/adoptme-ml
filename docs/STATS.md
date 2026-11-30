@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 21:46 UTC by the scrape workflow._
+_Updated 2026-11-30 21:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 21:46 UTC by the scrape workflow._
 | amvgg | 20 | 49,340 | 2026-11-30T21:45 |
 | elve | 20 | 12,070 | 2026-11-30T21:46 |
 
-## AMVGG completed trades: 92,256 total
+## AMVGG completed trades: 92,285 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 4,462 |
+| 2026-11-30 | 4,491 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 21:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:45 | **jacksbandalt8**: Crow (MFR) | **EnquireRaven**: Bat Dragon (FR), Siamese Cat (MFR), Harp Seal (MFR), Coconut Friend (MFR), Halo |
-| 21:45 | **kaileplayz122**: Cow (MFR) | **2creme1sucre**: Goose (FR), Cow (FR) ×2, Cow (R) ×2, Turtle (FR) ×2 |
-| 21:45 | **jacksbandalt8**: Cryptid (FR) | **Killkillmaster2345**: Cabbit (R), Cow (NFR), Fly-A-Pet Potion ×2 |
-| 21:45 | **jacksbandalt8**: Giraffe (FR), Frost Dragon (FR), Candicorn (NFR), Mermicorn (R), Cabbit (R), Cow (NFR), Frostbite Bear | **lotiedoll**: Bat Dragon (FR) |
-| 21:45 | **joeyharri12**: Strawberry Tortle (M) | **Mona07021**: Mini Pig (MFR), Ghost Dog (MFR), Tiny Wings |
-| 21:45 | **hvesser11**: Ice Wolf (MFR), Mule (MR), Rain Cloud Hat, Primal Kaijunior (NR), Business Monkey | **smccon007**: Munchkin Cat (MFR) |
-| 21:45 | **agusha_141**: Unicorn | **Kety222222222**: Ride-A-Pet Potion |
-| 21:45 | **Ksu0qww**: Burger Bear (R), Arctic Dusk Dragon (R), Dragonfruit Fox, Cattuccino (N) | **krjqwerf**: Lion Cub (R) |
-| 21:45 | **enmaanl0**: Mahi Mahi (MFR) | **wths1n**: Ride-A-Pet Potion |
-| 21:45 | **n0fxxl1ngs**: Ride-A-Pet Potion | **RiderSilverFox**: Crystal Egg ×18 |
-| 21:45 | **Natalia00836**: Pretty Pony (MFR), Chihuahua (MFR), General Sheepdog (M), Kiwi Kiwi (M) | **forto04111**: Snow Monkey (MFR) |
-| 21:45 | **Officalyuichi**: Unicorn Horn, Haetae (FR), Fairy Bat Dragon (FR), Kangaroo (FR), Candicorn (R) | **1Thebigbossboy**: Owl (FR) |
-| 21:45 | **YoSouYcaro**: Mr. Whiskerpips (M) | **flears_brai**: Haetyphoon |
-| 21:45 | **ContentOtter9075**: Ride-A-Pet Potion ×4 | **adopt_me1sNulya**: Spring Bunny Hood |
-| 21:45 | **Priskona0**: Fairy Bat Dragon (MFR) | **Cinzsins**: African Wild Dog (FR), Cherry-On-Top |
+| 21:51 | **uralexkz**: Cow (FR) | **KikkaCoppola**: Jellyfish (NFR) |
+| 21:51 | **SimplyPokee**: Diamond Butterfly (NFR), Zombie Wolf (MFR) | **amvggtradingalt9**: Fairy Bat Dragon (MFR) |
+| 21:51 | **CookieGothic**: Giraffe (FR), Balloon Unicorn (FR), Orchid Butterfly (FR) | **kdkejwjsjd**: Buzzing Honeypot Hat ×2, Queen Bee Slippers ×2, Hive Backpack |
+| 21:51 | **maxn0ra59**: Peppermint Penguin (NFR) | **apple_juiceybox**: Strawberry Shortcake Bat Dragon (NFR) |
+| 21:51 | **Willowstorm_WaCa**: Elephant, Pig, Moon Rabbit (N), Latte Kitsune | **tink3rb3lld7**: Fairy Bat Dragon (FR) |
+| 21:51 | **abdoosaad**: Shrew | **EvelynLovesBella**: Mochi Meow (M), Merry Mistletroll (NFR) |
+| 21:51 | **Elik_402**: Golden Egg, Albino Bat, Toasty Red Panda | **abbyissocool_lol**: Ride-A-Pet Potion |
+| 21:51 | **pchela_kate**: Snow Cat (M) | **wths1n**: Ride-A-Pet Potion |
+| 21:51 | **Alaska_rdx**: Crystal Egg ×17, Ride-A-Pet Potion | **itscatnoirpeople**: Golden Lettuce |
+| 21:51 | **xxpawwss**: Ginger Cat (M) | **wths1n**: Ride-A-Pet Potion ×2 |
+| 21:51 | **pchela_kate**: Water Moon Bear (M) | **Darya_Cernyshcova**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 21:51 | **Nola1234512345**: Pig (NFR), Rose Dragon (NFR), Lynx (N) | **Bibble3126**: Dodo (MFR), Cobra (MR), Koi Carp (M) |
+| 21:51 | **sleepy_s0ren**: Giraffe (FR) | **SkaterPlayzQueen2016**: Turtle (FR) ×5, Kangaroo (MFR), Chocolate Dutch Guinea Pig (MFR), Kangaroo (NFR), Sugar Glider (FR), Fairy Bat Dragon (FR), Siamese Cat (FR), Shark (MFR), Pain au Chat (MFR), Kookaburra (NFR) |
+| 21:51 | **Elwanizk**: Chihuahua ×3 | **amxpayt1**: Unicorn |
+| 21:51 | **TINTS12IJ**: Cobra (R) | **toilet_7070**: Gemstone Egg |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
