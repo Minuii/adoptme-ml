@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 16:46 UTC by the scrape workflow._
+_Updated 2026-11-30 16:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 16:46 UTC by the scrape workflow._
 | amvgg | 20 | 44,050 | 2026-11-30T16:45 |
 | elve | 20 | 10,809 | 2026-11-30T16:46 |
 
-## AMVGG completed trades: 90,927 total
+## AMVGG completed trades: 90,962 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 3,133 |
+| 2026-11-30 | 3,168 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 16:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:45 | **Panda_Ice46**: Strawberry Tortle | **zrkerjr**: Cake Friend (M), Burger Bear (M), Stray Cat Dragon (M) |
-| 16:45 | **Squonk037**: Moonbeam Butterfly (MFR), Mistletroll (MFR) | **Madelinnbby**: Husky (MFR) |
-| 16:45 | **LoriDreamy123**: Peppermint Penguin (R), Turtle (R) ×2, Siamese Cat (R), Candyfloss Chick (R), Kangaroo (FR), Ring-Tailed Lemur (N), Christmas Pudding Pup, Many Mackerel (R) | **y2vsheh2_0**: Parrot (FR) |
-| 16:45 | **xA1shaXx**: Skelicorn (N), Skelicorn, Diamond Dragon, Diamond Mahi Mahi, Jumpscare (R), Ribbon Seal (R), Little Lamb | **sjkshwiei**: Ride-A-Pet Potion |
-| 16:45 | **amjl1011110**: Chihuahua ×7 | **ikabackflip**: Fly-A-Pet Potion |
-| 16:45 | **snwopii**: Frost Dragon (FR), Fly-A-Pet Potion ×7 | **jetedispas212**: Hot Doggo (FR), Hot Doggo (R), Peppermint Penguin (FR) ×2, Turtle (FR) ×2, Fairy Bat Dragon (FR), Cow (FR), Cow (R) |
-| 16:45 | **hollywoodwow1**: Snow Monkey (MFR) ×2 | **dimon221221332**: Copycat (MFR) |
-| 16:45 | **LOVE_BLADOSIC**: Ride-A-Pet Potion, Dire Wolf (N), Thunderfisher (N), Electric Hornet, Caramelgeist (N) ×2 | **11kiradog**: Fly-A-Pet Potion |
-| 16:45 | **GalaxyCat_X5**: Candyfloss Chick (FR), Shadow Dragon Ducky (MFR), Matcha Cat (R) | **ysysheuhe**: Cow (FR) |
-| 16:41 | **Nastya_Mihalyk**: Cow (FR), Cow (NFR), Turtle, Candyfloss Chick (R), Kangaroo (FR), Elephant (R), Crocodile (FR), Pig (R), Ride-A-Pet Potion, Kitty Biscuit | **NomZixxx**: Owl (FR) |
-| 16:41 | **malachaieva**: Strawberry Shortcake Bat Dragon (FR) | **ya_slay5**: Angel Wings, Goat, Sheeeeep, Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 16:41 | **luvyerh**: Crow (NFR), Hot Doggo, Elephant (R), Meerkat (R) | **Krismasterdang**: Giraffe (FR) |
-| 16:41 | **iiWaterqxStarqz**: Blue Whale, Huntsman Robin, Shiba Inu (N), Pomeranian (N), 2026 Birthday Butterfly (N), Jacobin Pigeon (N), Ant (N), Purrowl, Electric Hornet (N) | **Piffy4653**: Ride-A-Pet Potion |
-| 16:41 | **08catman07**: Gingerbread Reindeer (NR) | **ikabackflip**: Fly-A-Pet Potion |
-| 16:41 | **fluffybunbunchunchun**: Arctic Reindeer (FR) | **Cuite_girlgamer**: Fairy Bat Dragon (FR) ×2 |
+| 16:51 | **Dovakhiin1205**: Dalmatian (MFR), Munchkin Cat (MFR), Hedgehog (FR) | **6ldmoney**: Bat Dragon (FR) |
+| 16:51 | **add1wxDDD**: Hooray ×2 | **ikabackflip**: Ride-A-Pet Potion |
+| 16:51 | **amjl1011110**: Chihuahua ×4 | **Elwanizk**: Ride-A-Pet Potion |
+| 16:51 | **xXYoshikyXx**: Fly-A-Pet Potion ×5 | **lkmsdfw**: Pig (FR) |
+| 16:51 | **amvgg_fortrades**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Pig (FR) | **Kaktysuk56**: Turtle (MFR) |
+| 16:51 | **SnapHallUploads**: Fly-A-Pet Potion | **LylaTHE_cutedoggy**: Gemstone Egg ×3 |
+| 16:51 | **dylan_c1180**: Many Mackerel (R) | **LoriDreamy123**: Meerkat (FR) |
+| 16:51 | **yulix194b**: Dragonfruit Fox (NFR), Tiny Wings | **Fromdogtojekyllhydra**: Grim Dragon (FR) |
+| 16:51 | **brumgildav**: Alley Cat, Husky (R) | **LunaLuve_Good**: Polar Bear (FR) |
+| 16:51 | **Rossella154**: Border Collie | **QUliaka**: Munchkin Cat, Fly-A-Pet Potion ×2 |
+| 16:51 | **lovealleycats**: Thinking Hat | **Fromdogtojekyllhydra**: Ride-A-Pet Potion |
+| 16:51 | **FouWait1**: Chocolate Chip Bat Dragon (FR), Turtle (NFR), Fairy Bat Dragon (FR), Siamese Cat, Border Collie (R), Jellyfish (R) | **drewsy234yolo**: Parrot (FR) |
+| 16:51 | **GetSorority**: Kangaroo (FR) ×2, Albino Monkey (FR), Candicorn (FR), Turtle (R), Goose (R), Arctic Fox ×2, Frost Fury (FR) | **ANNAPAGAME**: African Wild Dog (FR) |
+| 16:51 | **YukiPlays_0**: Lunar Moon Bear, Emberlight, Peachick | **Vikakelera**: Ride-A-Pet Potion |
+| 16:51 | **DidIJustMakeThisAcc**: Glormy Leo (NFR) | **Violet_Moon11AG**: Glormy Leo (N) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
