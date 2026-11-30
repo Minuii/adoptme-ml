@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 13:16 UTC by the scrape workflow._
+_Updated 2026-11-30 13:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 13:16 UTC by the scrape workflow._
 | amvgg | 20 | 40,389 | 2026-11-30T13:15 |
 | elve | 20 | 9,779 | 2026-11-30T13:15 |
 
-## AMVGG completed trades: 90,057 total
+## AMVGG completed trades: 90,085 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 2,263 |
+| 2026-11-30 | 2,291 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 13:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:15 | **riskyactss**: Matcha Cat | **VanillaChxry**: Lion Cub (R) |
-| 13:15 | **ginorisu343**: Winged Tiger (FR), Matcha Cat | **riskyactss**: Royal Mistletroll |
-| 13:15 | **cesarx_o**: Rhino, Skunk (N) | **FruityParrot_01**: Ride-A-Pet Potion ×2 |
-| 13:15 | **KOqin10**: Moose Calf, Tanuki, Chihuahua | **xGracie_1234x**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 13:15 | **haiii55593**: Unicorn (NR), Ice Cream Heels | **karamelka486**: Red Dutch Guinea Pig, Pain au Chat ×4 |
-| 13:15 | **trikitakratelas**: Giant Panda (R) | **white_trix**: Giant Panda |
-| 13:15 | **Jadameigo**: Fairy Bat Dragon (NFR), Turtle (FR) | **Evaaster**: Christmas Pudding Pup (MFR) |
-| 13:15 | **0Neizvestnost0**: Skelicorn ×3, Purrowl, Three Blind Mice ×4 | **SoGood_meee**: Ride-A-Pet Potion |
-| 13:15 | **Capybarabingchiling1**: Ride-A-Pet Potion ×4 | **nidakaw123**: Jousting Horse (FR) |
-| 13:15 | **AseesCr7GoesBoom**: Strawberry Tortle ×11 | **marchthenewest**: Frost Dragon (FR) |
-| 13:15 | **Itz_Ir1na**: Cow (FR) | **Ddwkfmr**: Peppermint Penguin, Ride-A-Pet Potion ×2 |
-| 13:15 | **N0ugatt**: Arctic Fox | **yxo10_0**: Christmas Pudding Pup (R) |
-| 13:15 | **abscbngma123456**: Crystal Egg ×18 | **missbacon_01**: Ride-A-Pet Potion |
-| 13:15 | **Fracti0us**: Turtle (FR) ×3, Cow (FR), Cabbit (FR), Elephant (FR), Pig (R), Fly-A-Pet Potion ×2 | **sophsroblocxacc2**: Parrot (FR) |
-| 13:15 | **AnaPatricia1987_ola**: Royal Fairytale Egg | **Croquinou_Lover**: Orca (N) |
+| 13:25 | **gaslightingamers**: Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR) | **irvan34154**: Blazing Lion (NFR), Fairy Bat Dragon (MFR) ×2 |
+| 13:25 | **Yukitooo123**: Hooray ×3 | **RobloxIsLif3z**: Fly-A-Pet Potion |
+| 13:25 | **Worstmateee**: Fairy Bat Dragon (FR) | **42ief**: Cabbit |
+| 13:20 | **URSET_ROM4IK997**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
+| 13:20 | **Dinkarrt**: Cow (FR) | **poli_adoptme0**: Cabbit (FR), Ride-A-Pet Potion, Fly-A-Pet Potion ×2 |
+| 13:20 | **Ffaa_bom**: Alpaca (MFR), Cabbit (MFR), Sugar Glider (MFR), Strawberry Shortcake Bat Dragon (FR) ×5, Lion Cub (MFR) ×3, Happy Clam (MFR), Dango Penguins (MFR) ×2, Hare (MFR) | **akzoad**: Balloon Unicorn (MFR) |
+| 13:20 | **36k_vibezzzzz12newac**: Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet ×2 | **lolnoob22477**: Pink Betta Fish (MFR) |
+| 13:20 | **Tiltedtyler2012**: Crystal Egg ×7 | **Akieqt9**: Pupcicle |
+| 13:20 | **youngdreamer76**: Giraffe (FR), Strawberry Shortcake Bat Dragon (NFR), Cow (R), Candicorn (FR) | **Ob3sityPhobia**: Shadow Dragon (FR) |
+| 13:20 | **youngdreamer76**: Mrs. Whiskerpips (NR) | **anrulesz**: Gemstone Egg, Admin Abuse Egg ×3 |
+| 13:20 | **Sonya73p**: Cow (FR) ×3, Honey Badger (MFR), Chocolate Dutch Guinea Pig (MR), Alpaca (R), Sugar Glider, Kangaroo (FR), S'mores Raccoon (MR), Panda (MFR), French Bulldog (MFR), Rain Cloud Hat ×2 | **biq_at222**: Hot Doggo (MFR) |
+| 13:20 | **s1ltn0w**: Dragonfruit Fox (MFR), Chef Gorilla (MFR), Capybara (MFR), Wooly Rhino (MR) | **TurboFrost201177**: Munchkin Cat (MFR), Flaming Fox (MFR) |
+| 13:20 | **zhqwexq**: Werewolf (FR) | **mis_sos32**: Kangaroo (FR) |
+| 13:20 | **marchthenewest**: Great Pyrenees (MF), Dire Stag (MFR), Influencer Gibbon (M), Chocolate Dutch Guinea Pig (N), Fly-A-Pet Potion | **Flydershaa**: Strawberry Shortcake Bat Dragon (FR) |
+| 13:20 | **kiff_shik**: 2022 Birthday Cake, Siamese Cat (FR), Copycat (NFR), Border Collie (FR), Chihuahua (M), Pain au Chat (M), Groundhog | **selldf323232**: Cryptid (FR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
