@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 09:11 UTC by the scrape workflow._
+_Updated 2026-11-30 09:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 09:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 36,119 | 2026-11-30T09:00 |
-| elve | 20 | 8,825 | 2026-11-30T09:01 |
+| amvgg | 20 | 36,368 | 2026-11-30T09:15 |
+| elve | 20 | 8,850 | 2026-11-30T09:15 |
 
-## AMVGG completed trades: 89,308 total
+## AMVGG completed trades: 89,315 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 1,514 |
+| 2026-11-30 | 1,521 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,6 +39,13 @@ _Updated 2026-11-30 09:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:15 | **TheGodx555**: Ride-A-Pet Potion ×14 | **AzamatR11**: Unicorn (MFR) |
+| 09:15 | **iojnk238**: Dragonfruit Fox, Unicorn, Pain au Chat | **haylie90kmkh**: Red Dutch Guinea Pig |
+| 09:15 | **werewolfloverzz**: Copycat (R), Swan (NFR), Grim Dragon (FR), Brown Springer Spaniel (MFR) | **AllDogsIsSmart**: Chocolate Chip Bat Dragon (FR) |
+| 09:15 | **Tree092109**: Fly-A-Pet Potion ×5 | **NotSweatyOnion**: Ride-A-Pet Potion ×9 |
+| 09:15 | **RealVeronnisaa**: Goldhorn ×2 | **villatoro_17**: Ride-A-Pet Potion ×2 |
+| 09:15 | **7_El3ven**: Cassowary (NFR), Halloween White Mummy Cat (NR) | **F_BestWw**: Sushi Penguin (FR) |
+| 09:15 | **jetedispas212**: Tilcayo (FR), Tilcayo ×4 | **q2kachu**: Cow (R), Cow (FR) ×2 |
 | 09:11 | **0ali_ice0**: Goose (FR), Werewolf (FR) | **Puresksxz**: Peppermint Penguin (FR), Frost Unicorn (FR) |
 | 09:11 | **sofia1303LA**: Cotton Candy Hat, Ice Cream Heels | **89762348726379420839**: Easter Eggy Box, Hot Doggo Sticker, Soulfire Animated Sticker, Rainbow Wand, Dragon Balloon |
 | 09:11 | **dagam78**: Cow (FR) | **AvokadoJFKfanat**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
@@ -47,13 +54,6 @@ _Updated 2026-11-30 09:11 UTC by the scrape workflow._
 | 09:11 | **Nastya198632**: Strawberry Shortcake Bat Dragon (FR) | **Finek357**: Cabbit (FR), Fly-A-Pet Potion ×11 |
 | 09:11 | **Natsumik_Life**: Mochi Meow (N) | **idontcare14685**: Pupcicle |
 | 09:11 | **Oneran0**: Siamese Cat (R) | **meowwweweww**: Frost Fury, Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×10 |
-| 09:11 | **meowwweweww**: Fly-A-Pet Potion | **Taemin_chaeunwoo**: S'mores Raccoon, Toasty Red Panda (R), Ermine, Stitches |
-| 09:11 | **Hosikoooooo**: Fly-A-Pet Potion, Crystal Egg ×2 | **viktoriapotrivay**: Ride-A-Pet Potion ×2 |
-| 09:11 | **faikubjotch**: Pupcicle (N) | **gottloveemayaa**: Fly-A-Pet Potion |
-| 09:11 | **Inganta07**: Ride-A-Pet Potion | **Niarsom4589**: Puffer Fish |
-| 09:11 | **auroricsoul**: Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR) ×2, Cow | **Diane6282011**: Cabbit (NFR), Cabbit (N), Cabbit (NR) |
-| 09:11 | **claru_cla535**: Meerkat (R), Christmas Pudding Pup (R), Pig, Candyfloss Chick (R), Shark Puppy | **slivka_76**: Strawberry Shortcake Bat Dragon (FR) |
-| 09:11 | **DylanTheWizards**: Coconut Friend (MFR) | **Blekbere111**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
