@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 00:16 UTC by the scrape workflow._
+_Updated 2026-11-30 00:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 00:16 UTC by the scrape workflow._
 | amvgg | 20 | 27,108 | 2026-11-30T00:15 |
 | elve | 20 | 6,704 | 2026-11-30T00:15 |
 
-## AMVGG completed trades: 87,843 total
+## AMVGG completed trades: 87,859 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 49 |
+| 2026-11-30 | 65 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 00:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:15 | **removemodsoren**: Chocolate Chip Bat Dragon (FR) ×3, Hedgehog (FR), Dalmatian (FR), Grim Dragon (NFR) | **revikaksobaka**: Giraffe (FR) |
-| 00:15 | **hellocook1662**: Ride-A-Pet Potion | **RiderSilverFox**: Crystal Egg ×18 |
-| 00:15 | **BasicWeather**: Strawberry Shortcake Bat Dragon (FR), Goat, Tortuga de la Isla | **Madspantsfelloff**: Jekyll Hydra (FR), Cabbit (FR) |
-| 00:11 | **krxadm3**: Crystal Egg ×17 | **Wayda_Jaida**: Ride-A-Pet Potion |
-| 00:11 | **chapa4ka579**: Ostrich ×3, Tarsier ×2 | **Wayda_Jaida**: Fly-A-Pet Potion |
-| 00:11 | **Omar2002548**: Gemstone Egg | **Wayda_Jaida**: Crystal Egg ×9 |
-| 00:11 | **SadiSadie3**: Alley Cat (NFR), Crocodile (FR), Lion Cub (R), Ride-A-Pet Potion | **jebiilerium**: Cow (FR) |
-| 00:11 | **biirdyyy2**: Mini Pig (NFR) | **Banana_peanut67**: Honey Badger (MFR) |
-| 00:11 | **itscatnoirpeople**: Blazing Lion (MFR), Fly-A-Pet Potion ×4 | **nerdoitdabest**: Haetae (MFR), Halloween White Ghost Dragon (MFR), Werewolf (NFR), Jekyll Hydra (FR), Dango Penguins (MFR) ×2, Hero Gibbon (NFR), Hero Gibbon (N) ×2, Albino Monkey (FR) |
-| 00:11 | **Pinxiieeff**: Cryptid (FR) | **Ritzu_CX**: Chocolate Chip Bat Dragon (FR), Border Collie (FR), Flaming Fox (NR), Arctic Fox (FR), Kiwi Kiwi, German Shepherd (NFR) |
-| 00:11 | **Fox_micro9311**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Ladyromijuri**: Haetyphoon |
-| 00:11 | **leesoyul11111111**: Ride-A-Pet Potion | **22_jaydenx**: Burger Bear |
-| 00:11 | **shadowjacksoon73**: Haetyphoon | **Lunathegreek**: Copycat |
-| 00:11 | **HOWABOUT_NoORYesIDC**: Munchkin Cat (MR), Pig (R), Pancake Stack, Ride-A-Pet Potion ×2, Jester Dragon (NR), Jumpscare (M), Nutcracker Squirrel (N) | **SkaterPlayzQueen2016**: Peppermint Penguin (NFR) |
-| 00:11 | **silenceddfeelings**: Peachick, Retired Egg ×11 | **22_jaydenx**: Chihuahua |
+| 00:20 | **cookiequeen0598**: Fly-A-Pet Potion, Paint Sealer ×2 | **Elenaasooo**: Ride-A-Pet Potion ×2 |
+| 00:20 | **Dinmammaehorabre**: Arctic Reindeer (FR), Albino Monkey (FR), Nurse Shark (M), Fly-A-Pet Potion | **Jashxlis**: Dalmatian (FR) |
+| 00:20 | **XxStxrly123yt**: Crystal Egg ×16 | **CME123TAHKA**: Ride-A-Pet Potion |
+| 00:20 | **Scar_3090**: Fly-A-Pet Potion, Ride-A-Pet Potion, Unicorn (N), Tuxedo Cat (N) | **paralyticdemon**: Dragonfruit Fox (N) |
+| 00:20 | **Lda280**: Fairy Bat Dragon (NFR), Snow Monkey (MFR), Flamingo (R) | **omeIody**: Shark Puppy (MFR) |
+| 00:20 | **YourBirthdayCharm**: Southeast Asia Egg | **Wayda_Jaida**: Pain au Chat ×2 |
+| 00:20 | **JAJAJAN9199**: Fairy Bat Dragon (FR), Copycat (FR), Peahen | **Catgirl081423**: Cow (FR) |
+| 00:20 | **RiderSilverFox**: Crystal Egg ×18 | **luja_2010**: Ride-A-Pet Potion |
+| 00:20 | **bolzani001111**: Dango Penguins ×5 | **nami7870**: Ride-A-Pet Potion, Fly-A-Pet Potion ×5 |
+| 00:20 | **hyperluck59**: Alley Cat (FR), Copycat (R) | **https_Mutanaaa**: Pink Cat (FR) |
+| 00:20 | **ContentOtter9075**: Panda (MFR), Tuxedo Cat (MFR) | **moonvboba**: Llama (MFR) |
+| 00:20 | **mika_24583**: Fly-A-Pet Potion ×18 | **gulfaik3**: Mini Pig |
+| 00:20 | **kayleighkittycat123**: Hyena, Mule | **uriK_0627**: German Shepherd (N) |
+| 00:20 | **keissitojf**: Mermicorn, Shark Puppy (FR), Spring Bunny Feet, Ride-A-Pet Potion ×3 | **lomonn_doggg**: Mini Pig (FR) |
+| 00:20 | **JustMeYito**: Strawberry Tortle (NR), Strawberry Tortle (N) | **NathanPlayz83**: Lion Cub (MFR), Turtle (FR), 2022 Birthday Cupcake Shoes, Black Springer Spaniel (MR), Yeti (MFR), Toaster Hat |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
