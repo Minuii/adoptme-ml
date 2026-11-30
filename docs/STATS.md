@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 00:11 UTC by the scrape workflow._
+_Updated 2026-11-30 00:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 00:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 26,824 | 2026-11-30T00:00 |
-| elve | 20 | 6,690 | 2026-11-30T00:01 |
+| amvgg | 20 | 27,108 | 2026-11-30T00:15 |
+| elve | 20 | 6,704 | 2026-11-30T00:15 |
 
-## AMVGG completed trades: 87,840 total
+## AMVGG completed trades: 87,843 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 46 |
+| 2026-11-30 | 49 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,6 +39,9 @@ _Updated 2026-11-30 00:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:15 | **removemodsoren**: Chocolate Chip Bat Dragon (FR) ×3, Hedgehog (FR), Dalmatian (FR), Grim Dragon (NFR) | **revikaksobaka**: Giraffe (FR) |
+| 00:15 | **hellocook1662**: Ride-A-Pet Potion | **RiderSilverFox**: Crystal Egg ×18 |
+| 00:15 | **BasicWeather**: Strawberry Shortcake Bat Dragon (FR), Goat, Tortuga de la Isla | **Madspantsfelloff**: Jekyll Hydra (FR), Cabbit (FR) |
 | 00:11 | **krxadm3**: Crystal Egg ×17 | **Wayda_Jaida**: Ride-A-Pet Potion |
 | 00:11 | **chapa4ka579**: Ostrich ×3, Tarsier ×2 | **Wayda_Jaida**: Fly-A-Pet Potion |
 | 00:11 | **Omar2002548**: Gemstone Egg | **Wayda_Jaida**: Crystal Egg ×9 |
@@ -51,9 +54,6 @@ _Updated 2026-11-30 00:11 UTC by the scrape workflow._
 | 00:11 | **shadowjacksoon73**: Haetyphoon | **Lunathegreek**: Copycat |
 | 00:11 | **HOWABOUT_NoORYesIDC**: Munchkin Cat (MR), Pig (R), Pancake Stack, Ride-A-Pet Potion ×2, Jester Dragon (NR), Jumpscare (M), Nutcracker Squirrel (N) | **SkaterPlayzQueen2016**: Peppermint Penguin (NFR) |
 | 00:11 | **silenceddfeelings**: Peachick, Retired Egg ×11 | **22_jaydenx**: Chihuahua |
-| 00:11 | **Angel_vibezx4**: Cow (FR) | **yeetimaheadout7**: Peppermint Penguin (FR) |
-| 00:11 | **hs3231**: Cauldron Stroller, Kangaroo Stroller, Choo Choo Train, Dogmobile, Postie Van | **dnei30fast**: Fly-A-Pet Potion |
-| 00:11 | **poohbear76838**: Kangaroo (FR) | **Nayah206**: Ride-A-Pet Potion ×18 |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
