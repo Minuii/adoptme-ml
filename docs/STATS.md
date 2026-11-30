@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 22:46 UTC by the scrape workflow._
+_Updated 2026-11-30 22:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 22:46 UTC by the scrape workflow._
 | amvgg | 20 | 50,352 | 2026-11-30T22:45 |
 | elve | 20 | 12,298 | 2026-11-30T22:46 |
 
-## AMVGG completed trades: 92,435 total
+## AMVGG completed trades: 92,507 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 4,641 |
+| 2026-11-30 | 4,713 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 22:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:41 | **abbyissocool_lol**: Crystal Egg ×2 | **toxica990066**: Hamster |
-| 22:41 | **Fiolka_67**: Clementine Owl (MF) | **MiaBia31**: Maine Coon (MR) |
-| 22:41 | **fyffddt5**: Angus Bull (MR) | **soytradeadoraadopt**: Jester Dragon (R), Ride-A-Pet Potion |
-| 22:41 | **NATOESEEENYT**: Dragonfruit Fox (FR) | **TABLETKI_01**: Kitty Bat (NFR) |
-| 22:41 | **Alaska_rdx**: Crystal Egg ×12 | **xoxo_nicole82783**: Ride-A-Pet Potion |
-| 22:41 | **XxHeartsfor_IzzyxX3**: Aurora Fox (MFR), Sea Turtle (MFR), Frosty Glow Mega Neon Paint, Harp Seal | **atracttion**: Shrew (MFR) |
-| 22:41 | **eliasjosh8**: Zombie Wolf (MFR) | **awita_92729**: Harp Seal (MFR) |
-| 22:41 | **enhypnize**: Thunderfisher ×4, Donut Stroller, Hoverboard, Milk Choccybunny ×2, Jumpscare, Pink Dog, Glyptodon Ducky ×2 | **undertarred_xm**: Pain au Chat |
-| 22:41 | **Humoriiiist**: Ballet Swan (R) | **wsgxlucyy**: Haetyphoon |
-| 22:41 | **cinnabib**: Rain Boots | **meowieboogie**: Fly-A-Pet Potion |
-| 22:41 | **eshkere_BPOOOO**: Turtle (FR), Ride-A-Pet Potion, Fly-A-Pet Potion | **foreverforethel**: Kangaroo (R), Pig (R) |
-| 22:41 | **SerenaWolfWarrior**: Dalmatian (FR), Dalmatian (R), Chocolate Chip Bat Dragon (F), Strawberry Shortcake Bat Dragon (R), Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR) ×2, Goose (R) | **Glitchy3125**: Shadow Dragon (FR) |
-| 22:41 | **ECC0NY**: Hedgehog (FR), Pig | **zereta40**: Evil Unicorn (FR) |
-| 22:41 | **NatiGoiabada**: Dragonfly | **Zosiaa106**: Retired Egg ×4 |
-| 22:41 | **W1NT3R_991224**: Haetae (FR) | **oogieboogie12305**: Mini Pig (R), Fairy Bat Dragon (FR), Kangaroo (FR), Goat (R), Elephant, Black Panther (NFR), Vanilla Penguin (NFR), Owlbear, Bat (MFR) |
+| 22:55 | **HEKITA_KOT**: Ice Cream Heels | **l0v3pure**: Ride-A-Pet Potion |
+| 22:55 | **ise_0889**: Caterpillar (MFR) | **KeineAhnungvonnix1**: Munchkin Cat (MFR), Blue Dog (NFR), Dango Penguins (MFR) |
+| 22:55 | **danicevfra**: Arctic Dusk Dragon (MFR), Ride-A-Pet Potion ×3 | **SXMKYII**: Dalmatian (FR) |
+| 22:55 | **oursomeday**: Christmas Pudding Pup (MFR), Sheeeeep (MFR), 2022 Birthday Cupcake Shoes | **s1nfularix**: Siamese Cat (MFR), Moose Calf (MFR), Purple Butterfly (NFR), Diamond King Penguin (N) |
+| 22:55 | **Avue_203**: Dango Penguins | **biazinha17346**: Pupcicle (N) |
+| 22:55 | **ILikePenguins94**: Tortuga de la Isla (MFR) | **chosty9994**: Cryptid (FR) |
+| 22:55 | **Dateflud**: Horse | **newyorkemilyrock**: Ride-A-Pet Potion |
+| 22:55 | **KinPedro15**: Fly-A-Pet Potion, Pain au Chat, Fall Corn Grappling Hook | **WillowpillowpiggyWL**: Boohoo (M), Ride-A-Pet Potion |
+| 22:55 | **el_maroquino212**: Cryptid ×2, Fairy Bat Dragon (NFR), Copycat | **ElFanan_Asser**: Frost Dragon (FR) |
+| 22:55 | **Dark_angeliqop**: Slime (MFR), Zombie Wolf (MR) | **WaffleTheShogun**: Moose Calf (MFR) |
+| 22:55 | **hollistercustomer**: Strawberry Shortcake Bat Dragon, Pink Cat (R) | **Themr_harlen0220**: Turtle (NFR) |
+| 22:55 | **fulIofgrace**: Pink Cat (MFR), Unicorn Horn, Copycat (M), Jellyfish (R) | **PRODAZA_STARPETS**: Groundhog (MFR), Sugar Glider (NFR), Shrew (NR), Toy Monkey (MFR) |
+| 22:55 | **abdoosaad**: Cow (N) | **Z4Z4LORD**: Cow (FR), Turtle (FR), Fly-A-Pet Potion ×7 |
+| 22:55 | **lordbeam31**: Gemstone Egg | **Leviodas**: Pro Ghost Blaster |
+| 22:55 | **lzxsre**: Ride-A-Pet Potion ×2 | **PREPPY_ROBLOXWORLD1**: Chocolate Dutch Guinea Pig, Snow Owl |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
