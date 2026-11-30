@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 03:31 UTC by the scrape workflow._
+_Updated 2026-11-30 03:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 03:31 UTC by the scrape workflow._
 | amvgg | 20 | 30,585 | 2026-11-30T03:30 |
 | elve | 20 | 7,574 | 2026-11-30T03:31 |
 
-## AMVGG completed trades: 88,457 total
+## AMVGG completed trades: 88,492 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 663 |
+| 2026-11-30 | 698 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 03:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:25 | **Lapiseroch2**: Hare (MFR), Chocolate Dutch Guinea Pig (MFR), Ride-A-Pet Potion | **kukisand_cream**: Copycat (MFR) |
-| 03:25 | **sassukkii**: Ride-A-Pet Potion ×5, Chihuahua | **sjkshwiei**: Water Rabbit (N), Amami Rabbit (N) |
-| 03:25 | **OMGATERGFF**: Crocodile (R) | **Aguxaga**: Shark Puppy, Ride-A-Pet Potion ×2 |
-| 03:25 | **JAJAJAN9199**: Munchkin Cat (R), Crocodile (FR), Meerkat (R), Matcha Cat | **reivcxza**: Cow (FR) |
-| 03:25 | **ILuvTradingInRoblox**: Sheeeeep, Hugging Egg, Heart Rattle, Goth Shoes, Alley Cat | **EricCasper**: Lion (FR) |
-| 03:25 | **Anxiety20067**: Cow (FR), Kangaroo (NFR) | **bentlybubs2**: Dalmatian (FR) |
-| 03:25 | **hirapaws**: Patterns Egg, Stripes Egg, Stars Egg, Frostbite Bear and Cub Animated Sticker | **ESTHE012345**: Ride-A-Pet Potion |
-| 03:25 | **RealVeronnisaa**: 2D Doggy ×4 | **Goodbyes26**: Ride-A-Pet Potion ×4 |
-| 03:25 | **ykaylx**: 2022 Birthday Party Hat, Tuxedo Cat | **c_ischeese**: Christmas Pudding Pup (NFR) |
-| 03:25 | **coco2o97o**: Ride-A-Pet Potion ×2 | **7H3ST**: Purrowl (M) |
-| 03:25 | **KITTYKITTY1234567888**: Horse (R) | **yelllley8**: Ride-A-Pet Potion |
-| 03:25 | **Taylor_olivia1234**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **firefly_doesthings**: Count Slothula (M) |
-| 03:25 | **RedQueen_RedBlood12**: Royal Egg ×18 | **KelvinF569**: Three Blind Mice |
-| 03:25 | **Vicloqe**: Unicorn ×8 | **Banquitogamer025**: Ride-A-Pet Potion ×8 |
-| 03:25 | **Candypuff831**: Ride-A-Pet Potion ×8 | **sjkshwiei**: Irish Water Spaniel (R) |
+| 03:41 | **Raye12586**: Arctic Dusk Dragon (NFR), Shetland Pony Dark Brown (MFR) | **NOBUNNIICOMPARES**: Scarebear (MFR) |
+| 03:41 | **myAccountKLASSHO_MHE**: Water Rabbit, Moon Rabbit, Winter Deer Family Sticker | **Pawvsjazx**: Fly-A-Pet Potion |
+| 03:41 | **myAccountKLASSHO_MHE**: Clementine Owl | **iklerka7228**: Retired Egg ×6 |
+| 03:41 | **bab0chkaaa**: Unicorn Horn | **kittnsobz**: Turtle (FR) |
+| 03:36 | **jayceeneedprofit**: Hooray | **gabimerchan**: Ride-A-Pet Potion |
+| 03:36 | **Yukitooo123**: Pain au Chat ×12 | **blazerbabay**: Ride-A-Pet Potion ×3 |
+| 03:36 | **princess2016pony**: Strawberry Shortcake Bat Dragon, Fairy Bat Dragon (R), Strawberry Tortle, Frost Unicorn ×2, Brown Bear (NR), Shark Puppy, Matcha Cat (FR), Arctic Fox, Pink Cat, Cupid Dragon (R), Strawberry Penguin (R), Christmas Pudding Pup, Meerkat (FR), Jester Dragon (FR), Copycat (R), Shrew ×2 | **endgame0551**: Owl (FR) |
+| 03:36 | **PolinkaValentinka007**: Albino Monkey (FR) | **youngmi363**: Fly-A-Pet Potion ×8 |
+| 03:36 | **dianadonatlove**: Kelp Captain, Bee | **youngmi363**: Ride-A-Pet Potion |
+| 03:36 | **Gillit_ariii**: Candyfloss Chick (FR), Clover Cow (MR), Ride-A-Pet Potion ×7 | **Lda280**: Peppermint Penguin (R) |
+| 03:36 | **Gillit_ariii**: Halloween Slime Mega Neon Paint, Blue Boohoo Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Celebration Firework Launcher | **Myobap**: Ride-A-Pet Potion ×3 |
+| 03:36 | **XcdannXc**: Kiwi Kiwi (N) | **tigrerojo097**: Ride-A-Pet Potion, Sushi Penguin |
+| 03:36 | **for3verinlove**: Balloon Unicorn (FR), Happy Clam (MFR), Ride-A-Pet Potion | **ellielielielieee**: Cryptid (NFR) |
+| 03:36 | **Ems090311**: Frost Dragon (FR), Candicorn (NFR), 2022 Birthday Cake, Cow (FR), Albino Monkey (FR), Crocodile (R) | **Noahisthebestaltx**: Arctic Reindeer (MFR) |
+| 03:36 | **Jiiionloopj**: Fly-A-Pet Potion ×4, Cozy Mistletroll (MR) | **jamesi_nRoblox**: Blue Ringed Octopus (MFR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
