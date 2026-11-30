@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 10:01 UTC by the scrape workflow._
+_Updated 2026-11-30 10:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 10:01 UTC by the scrape workflow._
 | amvgg | 20 | 37,115 | 2026-11-30T10:00 |
 | elve | 20 | 9,064 | 2026-11-30T10:01 |
 
-## AMVGG completed trades: 89,439 total
+## AMVGG completed trades: 89,454 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 1,645 |
+| 2026-11-30 | 1,660 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 10:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:00 | **yelllley8**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×2 | **claru_cla535**: Strawberry Shortcake Bat Dragon (FR) |
-| 10:00 | **Ingamay**: Arctic Fox (FR), Alpaca, Irish Water Spaniel (R), Yeti (MFR), Mirai Moth (N), Pretty Pony (N), Partridge (N), Red Squirrel (N), Vermilion Butterfly (N), Scarlet Butterfly (N), Gingerbread Mouse (N), Canadian Goose (N) | **KiraChalaya**: Mini Pig (FR), Hot Doggo (R) |
-| 10:00 | **estate_1488**: Wolf (MR) | **titi2399903**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion |
-| 10:00 | **Sharkie0020**: Cow (FR), Magma Moose, Hydra | **2012Dashatomi2012**: Goose (R) |
-| 10:00 | **theropywasted**: Bee (NR) | **Astral_Knight3**: Ride-A-Pet Potion |
-| 10:00 | **Josuwu892**: Pet Handler Pro Certificate | **Kurapikx_Kxrta**: Ride-A-Pet Potion ×2 |
-| 10:00 | **Rrroblox41**: Hedgehog (FR) | **spidergirl05236**: Cryptid (FR) |
-| 10:00 | **Goodbyes26**: Chihuahua (M), Crystal Egg ×8 | **tbx_scarlet**: Dragonfruit Fox, Dango Penguins, Pet Handler Pro Certificate, Chihuahua (N) |
-| 10:00 | **Love4simulatorgams**: Arctic Reindeer, Peppermint Penguin (R) | **angelxxadm**: Cryptid (FR) |
-| 10:00 | **ALTAMERANO10**: Arctic Dusk Dragon (N) | **Mashka02015**: Fly-A-Pet Potion ×7 |
-| 10:00 | **jam0khurt**: Ride-A-Pet Potion ×5 | **karamelka486**: Tortuga de la Isla |
-| 10:00 | **Charlotte2007_offici**: Cute-A-Cabra (MFR) ×5, Cute-A-Cabra (MR), Cute-A-Cabra (M) ×3 | **Agnes56765**: Dango Penguins (MFR) |
-| 10:00 | **kenkencute2012**: Strawberry Shortcake Bat Dragon (R) | **Aghsgehsn**: Diamond Butterfly (FR) |
-| 10:00 | **mekwx0**: Stygian Owl (N), Cherub Chipmunk (N), Parakeet (N), Water Opossum (N), Camel (N), Alicorn, Rubber Ducky (N), Glamicorn Purse Pet | **Robert_mila**: Ride-A-Pet Potion |
-| 10:00 | **Cinzsins**: Hedgehog (F), Purple Butterfly | **ewnnie_alt**: Cryptid (FR) |
+| 10:11 | **Yamajyjopyvazelinov1**: Ride-A-Pet Potion ×2 | **YerlyDiSar45**: Pumpkin Friend (N) |
+| 10:11 | **trade11759**: Unicorn ×2 | **0002000200020021LIA4**: Ride-A-Pet Potion ×2 |
+| 10:11 | **VCH_yey**: Evil Unicorn (FR) | **68jffk**: Jekyll Hydra (FR) ×2, Cow (FR), Dragonfruit Fox |
+| 10:11 | **henmxaii**: Matcha Cat (NR) | **Animedefense152**: Strawberry Tortle (FR) |
+| 10:11 | **ll_90dfhj**: Water Rabbit (MFR) | **LUVS3MELON**: Pupcake (MFR), Mirai Moth (MFR) |
+| 10:11 | **Artem_21a2**: Parrot (NFR), Rainbow Maker | **ECC0NY**: Frost Dragon (FR), Cow (R), Kangaroo (FR) ×2, Albino Monkey (FR), Crocodile (FR), Blue Dog (FR), Black Panther (NFR), Fly-A-Pet Potion ×4 |
+| 10:06 | **clalouetciedh**: Dragonfly ×18 | **Danila121219**: Ride-A-Pet Potion |
+| 10:06 | **Mariacooltime**: Wyvern (N), Gumball Caterpillar (M), Lava Wolf, Pupcicle, Winged Horse ×2, Halloween Blue Scorpion (NFR) | **Danila121219**: Frost Fury (FR) |
+| 10:06 | **phisho7is**: Fly-A-Pet Potion, Retired Egg ×3 | **Rihana_changed**: Ghostly Cat (N), Cactus Friend (R) |
+| 10:06 | **PixiePawsTrade**: Hooray ×3 | **Zak_0250**: Fly-A-Pet Potion |
+| 10:06 | **Adoptmesecacc06**: Munchkin Cat (R), Golden Lettuce | **Presentformery**: Shark Puppy (FR) |
+| 10:06 | **flears_brai**: Fly-A-Pet Potion ×4 | **UwUmaks0v0**: Pupcake (M) |
+| 10:06 | **Babidibabidiboo12**: Cupid Dragon (NFR) | **Milk1111ieux**: Fairy Bat Dragon (FR) |
+| 10:06 | **Yupiterd**: Cupid Dragon (NFR) | **Milk1111ieux**: Fairy Bat Dragon (FR) |
+| 10:06 | **Xz_Infern0UlCircuitR**: Angel Wings, Unicorn Horn, Tiny Wings, Spring Bunny Feet | **Cristelmylovelove**: Rainbow Maker |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
