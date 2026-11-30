@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 14:01 UTC by the scrape workflow._
+_Updated 2026-11-30 14:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 14:01 UTC by the scrape workflow._
 | amvgg | 20 | 41,171 | 2026-11-30T14:00 |
 | elve | 20 | 10,009 | 2026-11-30T14:01 |
 
-## AMVGG completed trades: 90,195 total
+## AMVGG completed trades: 90,262 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 2,401 |
+| 2026-11-30 | 2,468 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 14:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:51 | **villatoro_17**: Pet Handler Pro Certificate, Bubblegeist | **ratatyu345gg**: Ride-A-Pet Potion ×2 |
-| 13:51 | **Txskiicatzz**: Ride-A-Pet Potion | **LAHNLAHNLAHN**: Ram |
-| 13:51 | **rupuzarumu**: Fairy Bat Dragon (FR), Fly-A-Pet Potion | **hiuretic7**: Alpaca (R) |
-| 13:51 | **Cuz_iwantto2**: Alpaca, Polar Bear (FR), Sloth (N) | **5689kgf02**: Peppermint Penguin |
-| 13:51 | **Leafiieee**: Bubblegeist, Chameleon, Dracula Parrot, Dragonfly, Golden Dragon, Easter Bunny | **avokado_6001**: Ride-A-Pet Potion |
-| 13:51 | **bq1r_35**: Strawberry Shortcake Bat Dragon (FR), Glormy Hound, Fly-A-Pet Potion ×5 | **Ob3sityPhobia**: Arctic Reindeer (FR) |
-| 13:51 | **xvizzy11**: Arctic Dusk Dragon (R) | **Gabbie_L0L**: Ride-A-Pet Potion ×4 |
-| 13:51 | **XxSorvetyxX**: Chocolate Chip Bat Dragon (R), Fly-A-Pet Potion | **NNuWiIxxX_14**: Strawberry Shortcake Bat Dragon (FR) |
-| 13:51 | **enhypnize**: Ginger Cat, Dolphin, Badger, Ancient Dragon, Starfish, Thunderfisher | **DVCFMJBJ**: Pain au Chat |
-| 13:51 | **kjjwwws**: Tiny Wings, Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×5 | **ELOSOCURIOSO**: Alpaca (FR) |
-| 13:51 | **TheHatecupid**: Ride-A-Pet Potion, Boohoo ×2 | **HaiiTchteru**: Snow Leopard (N) |
-| 13:51 | **Ech0_R0s3**: Fly-A-Pet Potion, Ride-A-Pet Potion, Deathstalker Scorpion | **EvaGoFi228**: Chihuahua (N) ×2 |
-| 13:51 | **daran_waren**: Hooray Pink Mega Neon Paint ×4 | **KinaToons**: Ride-A-Pet Potion ×3 |
-| 13:51 | **mzrxxq**: Unicorn, Chihuahua | **odorkddk**: Ride-A-Pet Potion |
-| 13:51 | **Yukichiiis**: Emberlight ×2, Mochi Meow | **villatoro_17**: Ride-A-Pet Potion |
+| 14:11 | **direyeva2013**: Chimera (NR), Winged Horse (NR), Dodo (NR), Dango Penguins, Sakura Spirit (R), T-Rex (NFR) | **yRafah_Bloxinha**: Turtle (FR) |
+| 14:11 | **alipolinax**: Squid, Cake Friend | **jam0khurt**: Ride-A-Pet Potion |
+| 14:11 | **probnotartoria**: Dango Penguins (NR), Catte | **Unnie_Sakura**: Munchkin Cat (FR) |
+| 14:11 | **Baba_klava2015**: Blue Cat Ear Headphones, Invisible Wings | **miha040211**: Ride-A-Pet Potion |
+| 14:11 | **avoxmunk**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6 | **Liz4kar1**: Pig (FR) |
+| 14:11 | **loveis_is**: Fairy Bat Dragon (FR), Shrew, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **rU27na**: Strawberry Shortcake Bat Dragon (FR) |
+| 14:11 | **Krevetka1057**: Turtle (FR), Ride-A-Pet Potion ×2 | **ask0lw**: Sugar Glider (R) |
+| 14:11 | **BrunoMars_RoseFanAPT**: Pupcicle | **XxAlishaqq**: Classic Trade Stand |
+| 14:11 | **GeneralPatrick_14**: Rose Dragon (NR), Pig (FR), Shark Puppy, St Bernard (MFR) | **rU27na**: Strawberry Shortcake Bat Dragon (FR) |
+| 14:11 | **DrendyRobLox**: Stray Cat Dragon ×16 | **EMITO_CRACK**: Ride-A-Pet Potion ×2 |
+| 14:11 | **Ilovedarya35**: Green Amazon (M) | **PixiePawsTrade**: Ride-A-Pet Potion ×3 |
+| 14:11 | **Coolbaby10100**: Hooray, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **PixiePawsTrade**: Haetyphoon |
+| 14:11 | **Elias0160Shiro**: Frost Dragon (FR), Arctic Reindeer (FR), Jester Dragon (N) | **foodieking2**: Parrot (NFR) |
+| 14:11 | **imraulrawrr**: Bunny Swirl (MR), Burger Bear (MFR), Ride-A-Pet Potion | **yeetimaheadout7**: Sushi Penguin (MFR) |
+| 14:11 | **St0pid_DeVil**: Blue Boohoo Mega Neon Paint | **wh1mzical**: Retired Egg ×18 |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
