@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 09:55 UTC by the scrape workflow._
+_Updated 2026-11-30 10:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 09:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 36,852 | 2026-11-30T09:45 |
-| elve | 20 | 8,991 | 2026-11-30T09:46 |
+| amvgg | 20 | 37,115 | 2026-11-30T10:00 |
+| elve | 20 | 9,064 | 2026-11-30T10:01 |
 
-## AMVGG completed trades: 89,421 total
+## AMVGG completed trades: 89,439 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 1,627 |
+| 2026-11-30 | 1,645 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 09:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:55 | **Mirila_Kalila**: Endangered Egg ×18 | **COCAL_941**: Ride-A-Pet Potion |
-| 09:55 | **bnnievs**: Fly-A-Pet Potion | **Satanistka007**: 2D Doggy |
-| 09:55 | **Liza10kis**: Candyfloss Chick (FR), Kangaroo (FR), Munchkin Cat ×3, Pig (R) ×3, Pink Cat (FR), Arctic Fox (R), Irish Water Spaniel, Elephant (FR) | **yanchik0067**: Siamese Cat (FR), Candyfloss Chick (NFR), Mini Pig (FR) |
-| 09:55 | **Accusxed**: Arctic Reindeer (NFR), Kangaroo (NFR), Pain au Chat (MFR) | **0ValueTo1001**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR) |
-| 09:55 | **fenekitfixismymain**: German Shepherd (MFR) | **Katya_fruis**: Pig (FR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
-| 09:55 | **Maulida1325**: Pig (FR), Chihuahua | **AYELLE12309**: Jellyfish (FR) |
-| 09:55 | **deadpo0l293**: Chihuahua (M), Ride-A-Pet Potion | **Emomusiclad21**: Arctic Fox (R) |
-| 09:55 | **T1PSYANGEL**: Matcha Cat, Shark Puppy (R) ×2, Copycat (FR) | **yusokini25**: Cow (FR) |
-| 09:55 | **marktusya**: Kangaroo (FR), Elephant | **MiLaNa06588**: Cow (FR) |
-| 09:55 | **Emmymixx**: Shrew (NFR), Lynx (MR), St Bernard (MFR), Corn Doggo (MFR), Tri-horned Treehopper (NR) | **LULLABYSAM**: Cryptid (FR) |
-| 09:55 | **flears_brai**: Haetyphoon ×2 | **vovaadidas13640**: Pig (FR) |
-| 09:55 | **WillowpillowpiggyWL**: Peppermint Penguin (NFR) ×2, Unicorn Horn, 2022 Birthday Cake, 2022 Birthday Cupcake Shoes ×2, Halo ×2, Tiny Wings | **funbunicake**: Peppermint Penguin (MFR) |
-| 09:55 | **pepe4rea1**: Ride-A-Pet Potion, Chihuahua | **nastvii3**: Snowball Pug (NR) |
-| 09:55 | **snickerss_gg**: Grinmoire, Beaver ×2, Bunny, Milk Choccybunny ×2, Ox, Snow Puma, Dingo, Muskrat ×2, Halloween Blue Scorpion, Shoebill, Shih Tzu, Tree Frog, Otter | **v6mpireeee**: Chihuahua |
-| 09:55 | **DylanTheWizards**: Blue Jay (NF) | **Astral_Knight3**: Ride-A-Pet Potion |
+| 10:00 | **yelllley8**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×2 | **claru_cla535**: Strawberry Shortcake Bat Dragon (FR) |
+| 10:00 | **Ingamay**: Arctic Fox (FR), Alpaca, Irish Water Spaniel (R), Yeti (MFR), Mirai Moth (N), Pretty Pony (N), Partridge (N), Red Squirrel (N), Vermilion Butterfly (N), Scarlet Butterfly (N), Gingerbread Mouse (N), Canadian Goose (N) | **KiraChalaya**: Mini Pig (FR), Hot Doggo (R) |
+| 10:00 | **estate_1488**: Wolf (MR) | **titi2399903**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion |
+| 10:00 | **Sharkie0020**: Cow (FR), Magma Moose, Hydra | **2012Dashatomi2012**: Goose (R) |
+| 10:00 | **theropywasted**: Bee (NR) | **Astral_Knight3**: Ride-A-Pet Potion |
+| 10:00 | **Josuwu892**: Pet Handler Pro Certificate | **Kurapikx_Kxrta**: Ride-A-Pet Potion ×2 |
+| 10:00 | **Rrroblox41**: Hedgehog (FR) | **spidergirl05236**: Cryptid (FR) |
+| 10:00 | **Goodbyes26**: Chihuahua (M), Crystal Egg ×8 | **tbx_scarlet**: Dragonfruit Fox, Dango Penguins, Pet Handler Pro Certificate, Chihuahua (N) |
+| 10:00 | **Love4simulatorgams**: Arctic Reindeer, Peppermint Penguin (R) | **angelxxadm**: Cryptid (FR) |
+| 10:00 | **ALTAMERANO10**: Arctic Dusk Dragon (N) | **Mashka02015**: Fly-A-Pet Potion ×7 |
+| 10:00 | **jam0khurt**: Ride-A-Pet Potion ×5 | **karamelka486**: Tortuga de la Isla |
+| 10:00 | **Charlotte2007_offici**: Cute-A-Cabra (MFR) ×5, Cute-A-Cabra (MR), Cute-A-Cabra (M) ×3 | **Agnes56765**: Dango Penguins (MFR) |
+| 10:00 | **kenkencute2012**: Strawberry Shortcake Bat Dragon (R) | **Aghsgehsn**: Diamond Butterfly (FR) |
+| 10:00 | **mekwx0**: Stygian Owl (N), Cherub Chipmunk (N), Parakeet (N), Water Opossum (N), Camel (N), Alicorn, Rubber Ducky (N), Glamicorn Purse Pet | **Robert_mila**: Ride-A-Pet Potion |
+| 10:00 | **Cinzsins**: Hedgehog (F), Purple Butterfly | **ewnnie_alt**: Cryptid (FR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
