@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 23:11 UTC by the scrape workflow._
+_Updated 2026-11-30 23:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 23:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 50,589 | 2026-11-30T23:00 |
-| elve | 20 | 12,378 | 2026-11-30T23:01 |
+| amvgg | 20 | 50,822 | 2026-11-30T23:15 |
+| elve | 20 | 12,405 | 2026-11-30T23:15 |
 
-## AMVGG completed trades: 92,547 total
+## AMVGG completed trades: 92,548 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 4,753 |
+| 2026-11-30 | 4,754 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,6 +39,7 @@ _Updated 2026-11-30 23:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:15 | **RiderSilverFox**: Crystal Egg ×18 | **xoxo_nicole82783**: Ride-A-Pet Potion |
 | 23:11 | **diego20731**: Latte Kitsune (MFR), Winged Horse | **hollistercustomer**: Turtle (NFR) |
 | 23:11 | **TwixTw1x**: Peppermint Penguin (MFR), Harp Seal (M) | **amvggtradingalt9**: Strawberry Tortle (MFR) |
 | 23:11 | **EthanNovaZoom2024**: Kangaroo (FR) | **ponyelgamer**: Ride-A-Pet Potion ×17 |
@@ -53,7 +54,6 @@ _Updated 2026-11-30 23:11 UTC by the scrape workflow._
 | 23:11 | **K0LB13H**: Arctic Reindeer (NFR), Chocolate Chip Bat Dragon (FR), Werewolf (FR), Christmas Pudding Pup (MFR) | **gosyll189**: Cryptid (NFR) |
 | 23:11 | **Traitor2510**: Clover Cow (N) | **meow_Bnaa**: Ride-A-Pet Potion |
 | 23:11 | **xoxo_nicole82783**: Ride-A-Pet Potion | **heavilydream**: Crystal Egg ×18 |
-| 23:11 | **Berryavenueslag**: Strawberry Tortle, Ride-A-Pet Potion | **FL0W3RL0V3R8**: Arctic Dusk Dragon (NFR), Pudding Cat (M), Spring Bunny Hood |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
