@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 06:41 UTC by the scrape workflow._
+_Updated 2026-11-30 06:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,8 +13,8 @@ _Updated 2026-11-30 06:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 33,639 | 2026-11-30T06:30 |
-| elve | 20 | 8,283 | 2026-11-30T06:31 |
+| amvgg | 20 | 33,884 | 2026-11-30T06:45 |
+| elve | 20 | 8,338 | 2026-11-30T06:46 |
 
 ## AMVGG completed trades: 88,933 total
 
