@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 19:01 UTC by the scrape workflow._
+_Updated 2026-11-30 19:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 19:01 UTC by the scrape workflow._
 | amvgg | 20 | 46,492 | 2026-11-30T19:00 |
 | elve | 20 | 11,430 | 2026-11-30T19:01 |
 
-## AMVGG completed trades: 91,554 total
+## AMVGG completed trades: 91,605 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 3,760 |
+| 2026-11-30 | 3,811 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 19:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:00 | **bwabydeer**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
-| 19:00 | **Sonechko24584**: Jester Dragon (F), Ride-A-Pet Potion ×2, Pupcicle | **saskisakur**: Sakura Spirit (FR) |
-| 19:00 | **picucurt123456**: Dragonfruit Fox | **JasonTheDemon_lol**: Corn Doggo (R) |
-| 19:00 | **zlxqii**: Bubblegeist (NR) | **unicorn708968**: Hooray Pink Mega Neon Paint |
-| 19:00 | **xXTeaganBreeXx**: Frost Dragon (FR), Chocolate Dutch Guinea Pig (MFR), Halo | **Jdjdnx269**: Dalmatian (NFR), Siamese Cat (MFR) |
-| 19:00 | **kenkencute2012**: Phoenix (MFR) | **0mgnacho2**: Strawberry Tortle |
-| 19:00 | **p0xompurin**: Binturong, Pupcake, Leopard Cat | **Iwish_440**: Chocolate Dutch Guinea Pig |
-| 19:00 | **Iwish_440**: Snowball Pug (R) | **MusiaPushin**: Admin Abuse Box ×18 |
-| 19:00 | **Cmetanka14ca**: Ride-A-Pet Potion, Black Macaque (MR) | **Eva_EvaKBAC**: Polar Bear (R), Fly-A-Pet Potion ×4 |
-| 19:00 | **Raccoon_Ray**: Unicorn | **mamporatimu**: Ride-A-Pet Potion |
-| 19:00 | **medxlla**: Owl (FR), Crow (FR), Tiny Wings | **darkknight_7681**: Strawberry Tortle (MFR) |
-| 19:00 | **PlayOfHappy**: Fly-A-Pet Potion | **Makimaoff**: Ride-A-Pet Potion ×2 |
-| 19:00 | **Carperleon06**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
-| 19:00 | **SignedByPen**: Fly-A-Pet Potion, Frankenfeline (N), Ms. Muffet (N) | **123luna958**: Amami Rabbit (N) |
-| 19:00 | **shelinase**: Unicorn | **sweetlyscar**: Robo Dog (R) |
+| 19:11 | **albbays**: Parrot (NFR) | **leftmyhoodie**: Orchid Butterfly (FR), Goose (FR), Christmas Pudding Pup (MFR), Many Mackerel (MFR), Bee (MR) |
+| 19:11 | **desperate00girl**: Arctic Reindeer (FR) ×3, Turtle (NFR), Turtle (FR), Siamese Cat (NR), Siamese Cat (R), Siamese Cat, Kangaroo (NFR), Dodo (NR) | **Caveneural5982**: Giraffe (FR) |
+| 19:11 | **alex24676k**: Dalmatian (FR) | **Natali_2684**: Strawberry Shortcake Bat Dragon (FR), Cow (FR) |
+| 19:11 | **klaudiakotki8**: Turtle (NFR), Rain Cloud Hat | **princess_pizzanice**: Rainbow Maker |
+| 19:11 | **XxBxd_TomboyxX**: Aestus | **Manga11998**: Spring Bunny Feet |
+| 19:11 | **NotSweatyOnion**: Turtle, Hooray | **HacoK001**: Flamingo (R), Frost Fury |
+| 19:11 | **totally_notlydia**: Chihuahua | **ohihxd**: Gemstone Egg |
+| 19:11 | **robloxminecraft2552**: Cattuccino (M) | **cutik_04**: Pet Handler Pro Certificate |
+| 19:11 | **ffdsfdjftyj**: Jester Dragon | **The_Effentiel**: Ride-A-Pet Potion ×4 |
+| 19:11 | **Amber_ummm998888**: Owl (FR), 2022 Birthday Party Horn, Harp Seal (N), Hare | **otonite7**: Balloon Unicorn (FR), Munchkin Cat (NR), Shark Puppy (R), Honey Badger, Munchkin Cat (FR), Paint Sealer ×7 |
+| 19:11 | **Masyka2009**: Stitches (N), Storm Condor (N), Stygian Owl (N), Bubblegeist (N), Bobageist (N), Skelicorn (N), Skelicorn ×3, Stray Cat Dragon (N), Ginger Cat (N), Thunderfisher ×3 | **Robert_mila**: Ride-A-Pet Potion ×2 |
+| 19:11 | **Kartkiirus**: Axolotl (MFR), 2022 Birthday Party Horn | **Gabrielotalamejors0**: Lamb (MFR) |
+| 19:11 | **Doggylovertucker**: Polar Bear (MFR), Goth Shoes | **cchloecrichtonsecret**: Hare (MFR) |
+| 19:11 | **C0xrbin**: Cabbit (NFR), Sandwich Hat ×2 | **o277o**: Lamb (NFR), Koala (MR), Snow Leopard (MFR), Snowball Pug (MR), Strawberry Shortcake Bat Dragon Backpack, Puptune (MR), Honey Badger, Woolly Mammoth (MFR), Field Mouse (R), Nessie (R), Mochi Meow (MFR), Purrowl (MFR), Ghost (MFR), Owlbear (R), Puptune (NFR), Mr. Whiskerpips (NFR), Burger Bear (N) |
+| 19:11 | **daran_waren**: Soulfire Animated Sticker, Cherry Blossom Flower Sticker ×14 | **gatejo11**: Wet Owl Sticker |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
