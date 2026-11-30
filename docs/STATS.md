@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 19:31 UTC by the scrape workflow._
+_Updated 2026-11-30 19:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 19:31 UTC by the scrape workflow._
 | amvgg | 20 | 46,998 | 2026-11-30T19:30 |
 | elve | 20 | 11,518 | 2026-11-30T19:31 |
 
-## AMVGG completed trades: 91,676 total
+## AMVGG completed trades: 91,718 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 3,882 |
+| 2026-11-30 | 3,924 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 19:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:30 | **Nicckie_Min42**: Kangaroo (FR) ×2 | **otonite7**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 19:30 | **Dinkarrt**: Mini Pig (R), Crocodile (FR), Goat (R), Owlbear | **oogieboogie12305**: Rainbow Maker |
-| 19:30 | **FrostPixel5930**: Crystal Egg ×18 | **GLITTER_OTTERBOY**: Ride-A-Pet Potion |
-| 19:30 | **l_i8ra7**: Ride-A-Pet Potion | **timidkittiii**: Ram |
-| 19:30 | **Ez50**: Robin (MFR) | **pheadrus12**: Ride-A-Pet Potion ×4 |
-| 19:30 | **sjkshwiei**: Ride-A-Pet Potion ×6 | **nosy80578**: Albino Bat (N), Swan, Ice Moth Dragon (R), Llama (R) |
-| 19:30 | **stasa_90l**: Fly-A-Pet Potion | **ylyzacanete**: Hooray ×3 |
-| 19:30 | **heavilydream**: Crystal Egg ×10 | **Sofia0001d**: Gemstone Egg |
-| 19:30 | **itemhouse1**: Pig (FR) ×2, Fly-A-Pet Potion, Alicorn, Huntsman Robin ×2, Golden Tortoise Beetle, Three Blind Mice, Purrowl ×2 | **helloiam_spongebob**: Turtle (FR) |
-| 19:30 | **vvrtualsiin**: Retired Egg, Crystal Egg | **sara229p**: Ginger Cat, Pomeranian |
-| 19:30 | **vvaryaa58AaS**: Albino Monkey (FR), Dango Penguins (R) | **margini_mini**: Ring-Tailed Lemur (N) |
-| 19:25 | **GivinANDTakin**: Wolf (R), Kitty Bat, Bee (N) | **LunitaJere**: T-Rex (FR) |
-| 19:25 | **louusofefe**: Pupcicle (NFR), Kitsune (NF), Cattuccino (N), Huntsman Robin (FR) | **0Neizvestnost0**: Strawberry Shortcake Bat Dragon Backpack |
-| 19:25 | **maximishereyk1**: Strawberry Shortcake Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (R) ×2, Dalmatian (FR), Elephant (R) | **NoobMxtek**: Giraffe (FR) |
-| 19:25 | **LiekeLuvsWillow**: Ride-A-Pet Potion ×4 | **Aslyloving123**: Pain au Chat ×16 |
+| 19:36 | **Trsxh_Jt11**: Ballet Swan (MFR), Ice Cream Hermit Crab (MFR), Chocolate Dutch Guinea Pig (MFR), Lamb (MFR), Flaming Fox (MFR) | **MICROCELE6BRITY**: Cow (MFR) |
+| 19:36 | **DidIJustMakeThisAcc**: Lion (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Tuti89975**: Lion (N) |
+| 19:36 | **pranavsen**: Matcha Cat (NR) | **Cutie_wolfie20**: Fly-A-Pet Potion ×13 |
+| 19:36 | **summerdounut123**: Turtle (NFR) | **xDevStryx**: Strawberry Shortcake Bat Dragon (FR) |
+| 19:36 | **nikolasitobbe**: Giant Anteater (MFR), Glormy Leo (NFR) | **dazaiizz_7**: Alpaca (NFR), Border Collie (NR), Pancake Stack, Fly-A-Pet Potion |
+| 19:36 | **Rint0ru**: Balloon Unicorn (MFR), Flaming Fox (MR), Harp Seal (MR), Rainbow Maker | **TANSKlN**: Bat Dragon (NFR) |
+| 19:36 | **awx_mili**: Samoyed (M) | **You_kwin666**: Ride-A-Pet Potion |
+| 19:36 | **dh67axzdsfgsw**: Bat Dragon (FR), Giraffe (NFR), Alpaca (MFR) | **TANSKlN**: Balloon Unicorn (MFR), African Wild Dog (FR), 2022 Birthday Party Hat |
+| 19:36 | **UnUcreepy**: Candyfloss Chick (NFR) | **St4rpfanatic**: Dalmatian (FR) |
+| 19:36 | **animatownermile3**: Border Collie, Arctic Fox, Christmas Pudding Pup, Copycat, Ermine (M), Moon Rabbit (N), Arctic Hare (M), Shetland Pony Dark Brown (MR), Dango Penguins, Pet Handler Pro Certificate, Fly-A-Pet Potion ×2 | **Guacamo77y**: Chocolate Chip Bat Dragon (FR) |
+| 19:36 | **SweetLadyLex**: Turtle (FR), Peppermint Penguin (FR), Cow (FR), Matcha Cat (R) | **starcode_slowww**: Cryptid (FR) |
+| 19:36 | **Danic999pvz2**: Strawberry Tortle (R), Winged Tiger (FR), Emperor Gorilla, Velocirooster | **drakocomico2**: Chocolate Chip Bat Dragon (FR) |
+| 19:36 | **parisluvunicorns**: Dango Penguins, River Otter (M), Ride-A-Pet Potion, Chihuahua | **Ira4ka11**: Spring Bunny Hood |
+| 19:36 | **Bpdans**: Paint Sealer ×16 | **Kaja1223334444**: Ride-A-Pet Potion |
+| 19:36 | **kaneb246**: Tio De Nadal (R), White Chef Hat | **sasha271toka**: Unicorn (MFR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
