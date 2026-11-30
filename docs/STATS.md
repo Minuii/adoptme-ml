@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 18:31 UTC by the scrape workflow._
+_Updated 2026-11-30 18:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 18:31 UTC by the scrape workflow._
 | amvgg | 20 | 45,959 | 2026-11-30T18:30 |
 | elve | 20 | 11,256 | 2026-11-30T18:31 |
 
-## AMVGG completed trades: 91,430 total
+## AMVGG completed trades: 91,469 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 3,636 |
+| 2026-11-30 | 3,675 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 18:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:30 | **df_144638**: Siamese Cat (R), Ride-A-Pet Potion ×10, Tree Kangaroo | **Hyulsha1488**: Cow (R) |
-| 18:30 | **Imaxingsx**: Evil Unicorn (FR), Dalmatian (FR), Fallow Deer (NR) | **polinalollipolly**: Parrot (FR) |
-| 18:30 | **XvaleriaX750**: Three Blind Mice | **eeveelover2007lover**: Blue Whale |
-| 18:30 | **killsq1**: Swan (R) | **ikabackflip**: Ride-A-Pet Potion ×2 |
-| 18:30 | **Uluana_960**: Ride-A-Pet Potion ×2 | **cocowiol**: Snow Monkey, Christmas Pudding House |
-| 18:30 | **kreker0900**: Strawberry Shortcake Bat Dragon (FR) | **oooopppppaad**: Flaming Fox (M), Chihuahua (M) |
-| 18:30 | **LieuweGeerte07**: Hooray | **winnie_pandi**: Bunny Swirl |
-| 18:30 | **msavvv9**: Hedgehog (R), Gold Tiara | **Trqshtalk**: Cryptid (FR) |
-| 18:30 | **arseniy_334412**: Grim Dragon (FR) ×2, Fly-A-Pet Potion ×3, Pet Handler Pro Certificate ×7, Dango Penguins | **catt_lo1**: Dalmatian (FR) |
-| 18:30 | **blossopeony**: Ride-A-Pet Potion, Skelicorn (M) | **marcelaxvxd**: Rainbow Trout (M), Toxic Kaijunior (N), Clover Cow (NR), Crab (N), Cockroach (N) |
-| 18:30 | **disparadact**: Cow (NFR), Tiny Wings | **kryzhevych**: Ring-Tailed Lemur (MFR) |
-| 18:30 | **kelsiiaaxo**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (R), Owl (FR), Hedgehog (FR), Kangaroo (R), Pancake Stack | **zavenhaym**: Giraffe (FR) |
-| 18:30 | **ItzJeanetteBacon08**: Fairy Bat Dragon (FR) | **signature0500**: Turtle (FR), Ride-A-Pet Potion ×3 |
-| 18:30 | **d3lvq**: Siamese Cat (FR), Munchkin Cat (R) | **anekalubitnaruto**: Fairy Bat Dragon (FR), Alley Cat (FR) |
-| 18:30 | **Kaktysuk56**: Lunar Gold Tiger (NR) | **crazycoolme1**: Ride-A-Pet Potion |
+| 18:41 | **Fluffykitty_08**: Ginger Cat, Ride-A-Pet Potion | **Isaticas**: Binturong |
+| 18:41 | **niasha_bestiee**: Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) ×2 | **MaxOlex1**: Owl (FR) |
+| 18:41 | **0MGITSADD1E**: Candyfloss Chick (NFR), Shark Puppy (FR) | **Angi_2oo7**: Kangaroo (MFR) |
+| 18:41 | **maliyahstaylit1**: Phantom Dragon (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Xxfortnite401kxX**: Turtle (FR) |
+| 18:36 | **FRIEND_FRIEND5**: Chihuahua (N), Chihuahua | **Zenx7zz**: Dire Wolf (M) |
+| 18:36 | **0Neizvestnost0**: Ride-A-Pet Potion, Dracula Parrot (NFR) | **ShadowMoonPCAcc**: Dango Penguins (FR) |
+| 18:36 | **FrostPixel5930**: Crystal Egg ×18 | **Candron6**: Ride-A-Pet Potion |
+| 18:36 | **Snoxs545**: Strawberry Shortcake Bat Dragon (FR), Jester Dragon (NFR), Flash Weasel (N), Flamingo (NFR), Kangaroo (R), Lion (FR), Tiny Wings, Albino Bat (MFR), Sheeeeep (R), Tortuga de la Isla (R) | **sara5mohamad**: Owl (FR) |
+| 18:36 | **SaySumnIAintHeardB4**: Cryptid, 2D Kitty (MR) | **T0LMU**: Amethyst Penguin |
+| 18:36 | **Trixcaughtlackin**: Kiwi Kiwi ×2 | **littlefelonies**: Ride-A-Pet Potion |
+| 18:36 | **robloxnaomi3**: Rainbow Maker, Unicorn Horn, Rain Cloud Hat, Hooray Pink Mega Neon Paint | **apple_juiceybox**: Cryptid (FR) |
+| 18:36 | **flears_brai**: Fly-A-Pet Potion ×2 | **walking_creep1**: Maine Coon (M) |
+| 18:36 | **flears_brai**: Fly-A-Pet Potion ×3 | **pupwobb**: Fallow Deer |
+| 18:36 | **MckDull**: Frost Fury (FR), Ride-A-Pet Potion, Burger Bear | **unicoronzero**: Flash Weasel, Fly-A-Pet Potion |
+| 18:36 | **Jiji_sidi**: Mighty Haetyphoon Animated Sticker | **Astral_Knight3**: Chihuahua ×2 |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
