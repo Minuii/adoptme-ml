@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 05:31 UTC by the scrape workflow._
+_Updated 2026-11-30 05:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 05:31 UTC by the scrape workflow._
 | amvgg | 20 | 32,597 | 2026-11-30T05:30 |
 | elve | 20 | 8,078 | 2026-11-30T05:31 |
 
-## AMVGG completed trades: 88,761 total
+## AMVGG completed trades: 88,799 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 967 |
+| 2026-11-30 | 1,005 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 05:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:30 | **Jjang_987**: Ride-A-Pet Potion, Kiwi Kiwi, Pain au Chat | **Teach_baby**: Fly-A-Pet Potion |
-| 05:30 | **SirCartier410**: Chihuahua (M), Pain au Chat (M), Pterodactyl (MFR), Narwhal (MFR), Lunar Ox (MFR), Seahorse (MFR), Emu (MFR) | **weentur**: Cow (FR) |
-| 05:30 | **dedene123r32**: Cryptid (FR) | **NothingtoCowAdoptm24**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
-| 05:30 | **Lilyy_Lynd**: Stray Cat Dragon (N) | **NothingtoCowAdoptm24**: Ride-A-Pet Potion |
-| 05:30 | **quesidella**: Munchkin Cat (MFR), Dalmatian (FR), Tiny Wings | **Donteatmychicken61**: Balloon Unicorn (FR) |
-| 05:30 | **inquireese**: Cerberus (FR) | **piperthecat90**: Ride-A-Pet Potion ×2 |
-| 05:30 | **TheKindAndOnly**: Strawberry Shortcake Bat Dragon (FR) ×4 | **TiffanytOffcial**: Owl (FR) |
-| 05:30 | **Fernando_13146**: Jester Dragon (R) | **LovingZayn23**: Copycat (R) |
-| 05:30 | **luvyerh**: Cow (FR) | **JOVT9776**: Pig (FR), Pig ×2, Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×2 |
-| 05:30 | **Alexmaster0077**: Waffle Wyrm (M) | **Artem13Iv**: Pet Handler Pro Certificate |
-| 05:25 | **johnpatricktasunci16**: Crystal Egg ×18 | **4mihka24**: Admin Vision Cap |
-| 05:25 | **johnpatricktasunci16**: Crystal Egg ×18 | **Liaehgdnigwvhgsl**: Admin Vision Glasses |
-| 05:25 | **johnpatricktasunci16**: Crystal Egg ×18 | **miskajenejdruhyucet**: Chocolate Dutch Guinea Pig |
-| 05:25 | **0mgxsunnyyy**: Ride-A-Pet Potion | **hoyuwy21**: Crystal Egg ×18 |
-| 05:25 | **j2v73r**: Crocodile (NFR), Red Dutch Guinea Pig (NR), Rose Dragon (NFR), Purrowl | **Zage_16**: Arctic Dusk Dragon (MFR), Ride-A-Pet Potion |
+| 05:41 | **inquireese**: Unicorn, Ride-A-Pet Potion, Alicorn ×2 | **trulyyoliv**: Amami Rabbit (N) |
+| 05:41 | **ILuvTradingInRoblox**: Husky (MFR) | **harpsealpaws**: Peppermint Penguin (FR) |
+| 05:41 | **wolf20302035**: Turtle (NFR), Gingerbread Mansion | **s_ixu**: Turtle (FR) ×2 |
+| 05:41 | **2262096**: Fly-A-Pet Potion ×16, Ride-A-Pet Potion ×2 | **s_ixu**: Cow (FR) |
+| 05:41 | **faikubjotch**: Ghost (MR) | **City_lxck**: Fly-A-Pet Potion |
+| 05:41 | **xezviii**: Undead Jousting Horse (R), Cherry-On-Top | **human4691236**: Snow Monkey (MFR), Rain Cloud Hat |
+| 05:41 | **johnpatricktasunci16**: Crystal Egg ×18 | **omniprese_nt**: Fly-A-Pet Potion |
+| 05:41 | **sassycabbit**: Mini Pig (FR) | **quesidella**: Unicorn Horn, Rain Cloud Hat |
+| 05:41 | **xXOmq_Ellen123xX**: Crystal Egg ×17 | **Deadpool9016555555**: Candyfloss Mega Neon Paint |
+| 05:41 | **karamelka486**: Hot Doggo (R) ×2, Candyfloss Chick (NFR), Kangaroo (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **SantyGamer_4592**: Parrot (FR) |
+| 05:41 | **silenceddfeelings**: Christmas Pudding Pup | **meowyippee3001**: Cherry Blossom Hang Glider |
+| 05:41 | **Robloxiana_xxx2011**: Arctic Reindeer (FR) | **maxi_musen12**: Chocolate Chip Bat Dragon (FR), Haetyphoon (FR), Aurora Fox (FR) |
+| 05:41 | **janidabarney**: Panda (MFR), Mirai Moth (MR), Ride-A-Pet Potion ×3 | **XiuLi1234**: Fairy Bat Dragon (FR) |
+| 05:41 | **Pulseq3Void63Echo174**: Count Slothula ×2 | **SapoCuliao29**: Sushi Penguin |
+| 05:41 | **Deamh_1**: Count Slothula (M), Santa Hat, Brown Bear, Shrew (R), Sugar Skull Potion, Unicorn ×2, Unicorn Stroller, General Sheepdog (N), Shadow Dragon Ducky (N), Jeff's Nametag, Banana Hat, Dogmobile, Alien Eyes Hat, Husky Sled, Cat Plush, Strawberry Stroller, Frostbite Bear and Cub Animated Sticker | **st1assda**: Chocolate Chip Bat Dragon (FR), Yule Log Dog, Chocolate Chow-Chow, Kitty Biscuit, River, Eggnog Dog |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
