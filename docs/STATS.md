@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 01:01 UTC by the scrape workflow._
+_Updated 2026-11-30 01:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-11-30 01:01 UTC by the scrape workflow._
 | amvgg | 20 | 27,937 | 2026-11-30T01:00 |
 | elve | 20 | 6,903 | 2026-11-30T01:01 |
 
-## AMVGG completed trades: 88,010 total
+## AMVGG completed trades: 88,053 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 216 |
+| 2026-11-30 | 259 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 01:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:00 | **Sophiecatgirls**: Chocolate Dutch Guinea Pig, Ride-A-Pet Potion | **phonky_phonkacc2**: Dragonfruit Fox |
-| 01:00 | **lifestyle1312**: Frostbite Bear (FR), Puffin | **midkiIl**: 2022 Birthday Party Hat |
-| 01:00 | **baconboykindly**: Owlbear (FR), Toy Monkey (R) | **Ricardojimenezelpro**: Flaming Fox (R), Fly-A-Pet Potion, Ride-A-Pet Potion, Panda (R) |
-| 01:00 | **Esq_Bananas092**: Mouse ×12, Dog | **geniosur8**: Fairytale Egg ×4 |
-| 01:00 | **Panda_thatslocal**: Matcha Cat, Ride-A-Pet Potion | **iellyzavt**: Red Dutch Guinea Pig ×2 |
-| 01:00 | **HannaMontanasing**: Ballet Swan (MFR), Yeti (MFR), Business Monkey (MFR), Golden Rat (MFR) | **ultraviolenelanagirl**: Sea Slug (MFR) |
-| 01:00 | **Ambiiixo**: Tilcayo (FR) | **strqwb3rriies**: Strawberry Tortle |
-| 01:00 | **Yasaas13**: Toaster Hat, Spring Bunny Feet | **Summer_pookie11**: 2022 Birthday Party Horn |
-| 01:00 | **selensecretacc**: African Wild Dog, Arctic Reindeer (FR) | **iellyzavt**: Owl (FR) |
-| 01:00 | **ItzSilvia_Latte**: Crystal Egg ×15 | **s6ythed**: Ride-A-Pet Potion |
-| 01:00 | **OBV1MXCIE**: Water Rabbit (N), Swan (NR), Fly-A-Pet Potion ×2 | **Just_Kerri4nnnnn**: Water Rabbit (M) |
-| 01:00 | **alecmyer1309**: Cattuccino, Hooray, Boohoo | **Call_MeMacarou**: Ride-A-Pet Potion |
-| 01:00 | **alecmyer1309**: Criosphinx, Chihuahua, Puptune, Black Kite | **Vikakelera**: Ride-A-Pet Potion |
-| 01:00 | **lynxswagg**: Dragonfruit Fox | **meg2270**: Spring Bunny Nose |
-| 01:00 | **MckDull**: Pancake Stack, Spring Bunny Feet | **FunnyAnaminegirl**: Cute-A-Cabra (M) |
+| 01:11 | **wjredmind**: Candyfloss Chick (R), Albino Monkey (FR) ×2, Moonbeam Peacock, Cupid Dragon (FR), Pig (R), Bush Elephant, Puffer Fish | **nikolasitobbe**: Silverback Gorilla, Diamond Amazon, Candicorn, Peppermint Penguin, Undead Jousting Horse |
+| 01:11 | **itscatnoirpeople**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
+| 01:11 | **yrgirlknz**: Jester Dragon | **Rosalilagu**: Dire Wolf (M), Mexican Wolf (M), Stitches (M), Bobageist (N), Pink Butterfly Wings, Pink Hightops, Pink Designer Backpack, Gold Circle Glasses, Halloween Black Mummy Cat (N) |
+| 01:11 | **Indigo_Erin**: Water Rabbit, Binturong, Brown Springer Spaniel, Black Springer Spaniel, Red Squirrel, Flower Power Duckling, Happy Duckling, Albino Bat, Pupcake, Royal Palace Spaniel, Burger Bear, Pupcicle, Highland Cow, Panda (R), Apple Owl, Blue Ringed Octopus, Cake Friend, Burger Bear (R) | **Kipperlekangaroo**: Amami Rabbit (MFR) |
+| 01:11 | **Iheartpugsek**: Giant Panda (FR), Border Collie | **Hobart143**: Crow (FR) |
+| 01:11 | **ROBOZVN**: Kangaroo (R) | **sssouleatr**: Candicorn (FR) |
+| 01:11 | **AwfulxLilly**: Pain au Chat (N) ×3, Pain au Chat ×4, Kiwi Kiwi, Octopus | **cinnamonsomg**: Pain au Chat (M) |
+| 01:11 | **wetawd112**: Grim Dragon (FR), Copycat (R) ×2, Black Panther (R), Turtle (R), Glormy Dolphin (N) | **Loverliere4**: Chocolate Chip Bat Dragon (FR) |
+| 01:11 | **Not_livi27**: 2021 Uplift Butterfly (MFR), Ride-A-Pet Potion, Cowboy Saddle | **Littleunicorn_6795**: Elasmosaurus (MFR) |
+| 01:11 | **dinopengu4**: Crystal Egg ×15 | **s6ythed**: Ride-A-Pet Potion |
+| 01:11 | **pickle_pookii**: Ride-A-Pet Potion ×3 | **Kuromi_fup**: Sushi Penguin (N) |
+| 01:11 | **llanprolol1**: Sheeeeep (R), Copycat (F), Dragonfruit Fox, Pet Handler Pro Certificate | **Nathaliexzxd800**: Unicorn (MFR) |
+| 01:11 | **3XCLUS1V3_77**: Irish Water Spaniel (R), Ride-A-Pet Potion | **bykoyn**: Sugar Axolotl (FR) |
+| 01:11 | **faikubjotch**: Firefighter Gibbon (N), Kiwi Kiwi | **detective_emilly**: Ride-A-Pet Potion |
+| 01:11 | **Ice_Dragoin**: Ride-A-Pet Potion | **RiderSilverFox**: Crystal Egg ×18 |
 
 ## Elvebredd value changes: 63,505 since 2023-09-16
 
