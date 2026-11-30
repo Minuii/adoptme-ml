@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 07:11 UTC by the scrape workflow._
+_Updated 2026-11-30 07:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-11-30 07:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 34,101 | 2026-11-30T07:00 |
-| elve | 20 | 8,391 | 2026-11-30T07:01 |
+| amvgg | 20 | 34,343 | 2026-11-30T07:15 |
+| elve | 20 | 8,418 | 2026-11-30T07:15 |
 
-## AMVGG completed trades: 89,010 total
+## AMVGG completed trades: 89,033 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-11-30 | 1,216 |
+| 2026-11-30 | 1,239 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
 | 2026-11-27 | 4,681 |
@@ -39,21 +39,21 @@ _Updated 2026-11-30 07:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:11 | **riv6n**: Candicorn (NFR), Candicorn (NR), Candicorn ×2, Fly-A-Pet Potion ×6 | **julianykarinne8**: Candicorn (MFR) |
-| 07:11 | **Euwsoo**: Peppermint Penguin (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **Gabo_XD202**: Strawberry Shortcake Bat Dragon (FR) |
-| 07:11 | **faikubjotch**: Count Slothula (MFR) | **afissamuzfirah**: Fly-A-Pet Potion ×5 |
-| 07:11 | **arseniylolol**: Fly-A-Pet Potion ×14, Ride-A-Pet Potion | **fightergaming11**: Fairy Bat Dragon (FR) |
-| 07:11 | **inquireese**: Ride-A-Pet Potion | **robloxiana_79943**: Ghost Bunny |
-| 07:11 | **4ssure**: Honey Badger (MFR), Undead Jousting Horse (FR), Chihuahua (N), Blue Cat Ear Headphones | **wodyslol**: Crocodile (MFR) |
-| 07:11 | **Xx_Alex1046**: Cattuccino (M), Pomeranian (MR) | **vikwpy**: Dire Wolf (MFR) |
-| 07:06 | **cam_ushek**: Bunny Ear Tiara, Burger Bun Hat, Growing Flower Hat, RB Battles Trophy Hat, Halloween Evil Barrel Backpack, Gingerbread Wings | **APBYZNK44348**: Ride-A-Pet Potion |
-| 07:06 | **veri_elle**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×2 | **xxvrainn**: Arctic Fox (FR) |
-| 07:06 | **pipka_131**: Wyvern (NFR) | **sjkshwiei**: Ride-A-Pet Potion |
-| 07:06 | **lucasdugardin**: Ride-A-Pet Potion ×6 | **BIg_BoRdy**: Sakura Spirit (FR) |
-| 07:06 | **moonkaser_yt1**: Candicorn (R), Sloth (NFR) | **pysugwysu**: Kangaroo (FR) |
-| 07:06 | **Elpepeexd2134**: Fly-A-Pet Potion, Chameleon (R) | **o2iXD_two**: Quetzalcoatl (M) |
-| 07:06 | **abscbngma123456**: Crystal Egg ×18 | **Sunflower_Play235**: Ride-A-Pet Potion |
-| 07:06 | **sxmplyfalie**: Pupcake (NFR), German Shepherd (NR), Golden Hamster | **altaccrlszied**: Chihuahua (M) |
+| 07:15 | **jennifer_ponyta**: Polar Bear (NFR), Goat (FR), Goat (R), Nessie (R), Fly-A-Pet Potion | **Qt_niyahboo**: Cow (FR) |
+| 07:15 | **Elliehehe16**: Spring Bunny Hood, Unicorn (MFR) | **24k_ichi**: Snowball Pet (R), Snowball Pet, Cerberus, Dango Penguins ×2, Cake Friend, Chocolate Dutch Guinea Pig, Seabed Creeper, Lynx (R), Bunny Swirl, Musk Ox, Orange Butterfly, Binturong, French Bulldog, Mule, Great Pyrenees, Happy Duckling, Love Bird |
+| 07:15 | **XzB3arL3Synth7zX1088**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **lipton_milksh**: Jester Dragon (FR) |
+| 07:15 | **DED_XD60**: Cow (FR) | **KATRS1230_0**: Candyfloss Chick (FR) |
+| 07:15 | **mamawibi6772**: Arctic Fox (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 | **Shailyn09**: Royal Mistletroll (FR) |
+| 07:15 | **swrvexx**: Fairy Bat Dragon (FR) ×2, Kangaroo (FR), Candyfloss Chick (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **karamelka486**: Cryptid (FR) |
+| 07:15 | **izarexs**: Blue Ringed Octopus, Chihuahua | **BIg_BoRdy**: Ride-A-Pet Potion |
+| 07:15 | **Phoeb3_Chan**: Border Collie, Moose Calf (NR), Puffer Fish (NR), Ride-A-Pet Potion, Water Rabbit, Apple Owl (R) | **DRA25466**: Fly-A-Pet Potion ×17 |
+| 07:15 | **kaxuu_u**: Fairytale Egg ×18 | **cudipee**: Ride-A-Pet Potion |
+| 07:15 | **Elal2932**: Binturong (MFR), Pretty Pony (MFR) | **cameratesting0**: Munchkin Cat (NFR) |
+| 07:15 | **sleewipyy**: Giraffe (FR), Tortoiseshell Guinea Pig | **AseesCr7GoesBoom**: Strawberry Tortle (M) |
+| 07:15 | **s1ltn0w**: Copycat (MFR) | **MohamedAfj1**: Glacier Moth (MFR) |
+| 07:15 | **TINTS12IJ**: Crystal Egg ×14 | **UnicornKitycorns**: Gemstone Egg |
+| 07:15 | **haylie90kmkh**: Gemstone Egg | **TINTS12IJ**: Crystal Egg ×9 |
+| 07:15 | **kkbghlpk**: Ride-A-Pet Potion ×6 | **TekuuBnaa**: Frost Fury (FR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
