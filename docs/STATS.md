@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 22:15 UTC by the scrape workflow._
+_Updated 2026-12-01 22:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 22:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 74,046 | 2026-12-01T22:15 |
-| elve | 21 | 34,205 | 2026-12-01T22:15 |
+| amvgg | 21 | 74,662 | 2026-12-01T22:25 |
+| elve | 21 | 35,035 | 2026-12-01T22:25 |
 
-## AMVGG completed trades: 96,538 total
+## AMVGG completed trades: 96,561 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 3,943 |
+| 2026-12-01 | 3,966 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 22:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:15 | **whimsyyblues**: Rain Cloud Hat, 2022 Birthday Confetti Cannon | **thesef4ngs**: Nessie (NFR), Rain Boots |
-| 22:15 | **obvits_asianaa**: Panda (R) ×2 | **whimsyyblues**: Panda ×2 |
-| 22:15 | **GraysonFrostHawk89**: Turtle (R), Sugar Glider (R), Fairy Bat Dragon (FR), Cupid Dragon (NFR) | **eifjrjjdcidu**: Haetyphoon ×18 |
-| 22:15 | **LAHNLAHNLAHN**: Ride-A-Pet Potion | **keitako85**: Sea Angel, Deathstalker Scorpion, Pink Betta Fish |
-| 22:15 | **ALTACCOUNTTT435**: Crystal Egg ×15 | **msgarcia4**: Ride-A-Pet Potion |
-| 22:15 | **ALTACCOUNTTT435**: Crystal Egg ×15 | **msgarcia4**: Ride-A-Pet Potion |
-| 22:15 | **pankrasiia**: Paint Sealer ×15 | **eyeofrahismymom**: Ride-A-Pet Potion |
-| 22:15 | **sarifley**: Frostbite Bear | **UwwUw2009**: Mecha Meow (MFR), Kitty Bat (M), Poltergeist Box ×10 |
-| 22:15 | **m1lxnav**: Puptune (R), Snowman (R) | **Navilolp**: Ride-A-Pet Potion |
-| 22:15 | **C0PHYAK**: Royal Mistletroll (R), Ride-A-Pet Potion | **Antolaly**: Kangaroo (FR) |
-| 22:15 | **EduardaVeilmont**: Water Rabbit (M) | **anutik_awesome**: Puffin (R), Arctic Fox (R) |
-| 22:15 | **blue82857**: Peppermint Penguin (R) | **Slivka_olivkas**: Mermicorn, Copycat (FR), Clover Cow (MR) |
-| 22:15 | **Waq1uxx**: Invisible Wings | **Idk_Duck1238**: Pink Cat Ear Headphones |
-| 22:15 | **X0LuvyouX0**: Bunny Carriage | **Giodg2006**: Pig (FR) |
-| 22:11 | **starrypearly**: Candicorn (NFR), Cabbit (FR), Arctic Fox (NFR), Dire Wolf (M), Mrs. Whiskerpips (M) | **apple_juiceybox**: Cryptid (FR) |
+| 22:25 | **Magic_1234nya**: Ride-A-Pet Potion ×2, Pain au Chat | **Lollipopprincesss2**: Dragonfruit Fox |
+| 22:25 | **Aggr0berlin**: Orange Betta Fish, Ox (M), Pandaguin Glooptodog (M) | **Fluffystar25719**: Scorching Kaijunior |
+| 22:25 | **SoftyGirl371**: Bubblegeist (N) | **LollipopMJF**: Ride-A-Pet Potion |
+| 22:25 | **desirevic**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
+| 22:25 | **Kirill719982**: Dalmatian (FR), Pink Cat, Chocolate Dutch Guinea Pig (N) | **sprinklelove159**: Hedgehog (FR) |
+| 22:25 | **sarahang3la**: Velocirooster (MFR) | **Auds191102**: Fallow Deer (MFR) |
+| 22:25 | **bluethinga**: Mini Pig (R), Flamingo (FR) ×2, Kangaroo (FR), Hot Doggo, Goat (R), Leopard Cat (MR) | **sleepy_s0ren**: Jellyfish (MFR) |
+| 22:25 | **m1lxnav**: Ride-A-Pet Potion | **Thesheeeeesh_god**: Shadow Dragon Animated Sticker |
+| 22:25 | **LiekeLuvsWillow**: Fly-A-Pet Potion ×2 | **Buymh**: Pain au Chat ×14 |
+| 22:25 | **BALLERINA_EMI**: Paint Sealer ×18 | **eyeofrahismymom**: Ride-A-Pet Potion |
+| 22:25 | **artem_rbz18**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **vivisampa10**: Arctic Dusk Dragon (FR) |
+| 22:25 | **ekitten9934**: Cherry-On-Top, Rain Cloud Hat ×2, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **kdkejwjsjd**: Goose (R), Alpaca |
+| 22:25 | **natesctrl**: Fly-A-Pet Potion, Ride-A-Pet Potion | **23ironn**: Unicorn Backpack |
+| 22:25 | **sIowregretss**: Cryptid (FR), Undead Jousting Horse (FR) | **s1nfularix**: Arctic Reindeer (FR), Goat (NFR), Slime (NR), Honey Badger (NFR), Jester Dragon, Border Collie, Glormy Hound (N), Wild Boar |
+| 22:25 | **Lilythequeeen223**: Strawberry Shortcake Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (FR) ×2, Fairy Bat Dragon (FR) | **adoptmeplayerhi10**: Owl (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
