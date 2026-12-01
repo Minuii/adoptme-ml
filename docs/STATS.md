@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 16:01 UTC by the scrape workflow._
+_Updated 2026-12-01 16:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 16:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 46,873 | 2026-12-01T16:00 |
-| elve | 21 | 11,285 | 2026-12-01T16:01 |
+| amvgg | 21 | 47,921 | 2026-12-01T16:11 |
+| elve | 21 | 12,163 | 2026-12-01T16:10 |
 
-## AMVGG completed trades: 95,032 total
+## AMVGG completed trades: 95,068 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 2,437 |
+| 2026-12-01 | 2,473 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 16:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:00 | **Bl0ssom_adoptme**: Kangaroo (NFR) | **676767_coconut0**: Strawberry Shortcake Bat Dragon (FR) |
-| 16:00 | **s1ltn0w**: Platypus (MFR), Caterpillar (FR), Apple Owl (M) | **ANDTAG**: Munchkin Cat (MFR) |
-| 16:00 | **Fxderchen2**: Siamese Cat | **alt1addmemaria123mn3**: Field Mouse (N) |
-| 16:00 | **XzSkaterzqSnarerqFla**: Dango Penguins ×3 | **savxxkknn**: Strawberry Shortcake Bat Dragon Backpack |
-| 16:00 | **ilove_milkywayss**: Little Lamb (M), General Sheepdog (N), Ginger Cat (N), Ermine, Electric Hornet, White Choccybunny, Chihuahua | **ugl4st3phan**: Ride-A-Pet Potion ×3 |
-| 16:00 | **Micha_121579**: Canadian Goose (MR) | **LaLas_2009**: Unicorn (FR), Unicorn ×3 |
-| 16:00 | **ALTAMERANO10**: Huntsman Robin ×6, Three Blind Mice ×6 | **wrawixx**: Ride-A-Pet Potion |
-| 16:00 | **iiEvenstar**: German Shepherd (MFR) | **pearlyskiies**: Happy Duckling (MFR), Eggnog Dog (MR), Pet Handler Pro Certificate |
-| 16:00 | **Unicornisrobloxhater**: Pain au Chat | **mymelodyhehex**: Highland Cow |
-| 16:00 | **Bun_bun2424**: Parrot (FR), Golden Lettuce, Ride-A-Pet Potion, Clover Cow (N), Skelicorn (M) | **Honeymochi_oo**: Dalmatian (NFR) |
-| 15:55 | **sorrowpage**: Black Moon Bear (MR) | **chloe_dacatXD**: Black Moon Bear (M), Abyssinian Cat (M) |
-| 15:55 | **TMDung20**: Latte Kitsune (MFR) | **Spartik20**: Turtle (NFR) |
-| 15:55 | **Yamajyjopyvazelinov1**: Pig (FR), Copycat ×2 | **zzingzzing090221**: Kangaroo (FR) |
-| 15:55 | **prorabik_krytou**: Pupcicle (MFR), Toasty Red Panda (MR), Scarlet Butterfly (MFR), Pancake Stack | **clqvdxyalt**: Mule (MFR) |
-| 15:55 | **ProPro2021**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Robo Dog (R), Purrowl, Alicorn | **Nbcgxttdxf**: Sakura Spirit (R) |
+| 16:11 | **ahi2316**: Pig (NFR), Fly-A-Pet Potion ×3, Pet Handler Pro Certificate, Ride-A-Pet Potion ×3 | **Danik12Gooo14**: Peppermint Penguin (R) |
+| 16:11 | **Giulia_SatoruPs4**: Ride-A-Pet Potion | **AxelCruz266**: Crystal Egg ×18 |
+| 16:11 | **Maychacho**: Goat (MFR), Harp Seal (NR) | **obvirome6**: Alley Cat (MFR), Hyena (MFR) |
+| 16:11 | **Apabika15**: Harp Seal (NR) | **Maychacho**: Goat |
+| 16:06 | **leftmyhoodie**: Goat (MFR), Cheetah (MFR), Chocolate Dutch Guinea Pig (MFR) | **goodvibez_forlife**: Bush Elephant (MFR) |
+| 16:06 | **clalouetciedh**: Dragonfly ×18 | **wrawixx**: Ride-A-Pet Potion |
+| 16:06 | **daanz2**: Hamster (FR), Mrs. Whiskerpips (N) | **FRIK_RR**: Ride-A-Pet Potion |
+| 16:06 | **Brithebarb66**: Groundhog (R) | **SierraPlayzADM**: Ride-A-Pet Potion ×4 |
+| 16:06 | **morze68**: Cow (N), Siamese Cat (NR), Cow (FR), Munchkin Cat (NR), Owlbear (NFR), Royal Mistletroll (R), Kangaroo (FR), Candicorn (R), Pig | **FoxyChanU3U**: Frost Dragon (FR) |
+| 16:06 | **sa0irse_5**: Border Collie, Copycat, Dancing Dragon (FR) | **Kalli98K**: Owlbear (NFR) |
+| 16:06 | **Gacha_3356**: Ride-A-Pet Potion ×13 | **ihaveacrushk02**: Fly-A-Pet Potion ×7 |
+| 16:06 | **Yk3elly**: Jellyfish (NFR) | **uralexkz**: Goose |
+| 16:06 | **1mpactOO**: Haetae (NR) | **itzSilentr4vengirl86**: Parrot (FR), Haetae, Frostbite Bear (FR), Frostbite Bear ×2, Halo, Tiny Wings, Ice Cream Cone Hat, Musk Ox (MR) |
+| 16:06 | **probably_ems**: Husky (MFR), Lynx (M) | **LeleJolien123**: Dango Penguins (MFR) |
+| 16:06 | **GUGUBA_GAMER2009**: Retired Egg ×18 | **Itz_Peanutss**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
