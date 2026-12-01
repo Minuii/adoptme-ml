@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 01:25 UTC by the scrape workflow._
+_Updated 2026-12-01 01:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 01:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 26,105 | 2026-12-01T01:15 |
-| elve | 21 | 6,302 | 2026-12-01T01:15 |
+| amvgg | 21 | 26,350 | 2026-12-01T01:30 |
+| elve | 21 | 6,369 | 2026-12-01T01:31 |
 
-## AMVGG completed trades: 92,905 total
+## AMVGG completed trades: 92,909 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 209 |
+| 2026-12-01 | 213 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,10 @@ _Updated 2026-12-01 01:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:30 | **megasupper_profi**: Alpaca (FR), Fly-A-Pet Potion ×8, Cabbit (R), Ride-A-Pet Potion ×7 | **Charlie_damilo101**: Cabbit (NFR) |
+| 01:30 | **LovelyAkanexdUwU**: Ancient Dragon, Golden Griffin, Alicorn | **AlexIsPrettyCutie**: Pain au Chat |
+| 01:30 | **akari_bayag**: Arctic Reindeer (FR), Ride-A-Pet Potion, Pangolin (M), Chocolate Labrador (M), Black-Footed Ferret (N), Little Lamb (N), Red Panda (N), Rubber Ducky (N) | **caticaaa**: Halloween White Ghost Dragon (MR) |
+| 01:30 | **kayzilea**: Mrs. Whiskerpips (N), Stitches (N), Gumball Caterpillar (N), Unicorn Ducky (N), Ribbon Seal (N) | **PrincessPowerLolz**: Hooray |
 | 01:25 | **hannawoo**: Christmas Pudding Pup (MFR) | **RyukkHolder**: Royal Mistletroll (NFR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×6 |
 | 01:25 | **Mikaylamareex**: Fairy Bat Dragon (FR) | **Ryandelpozo28**: Gilded Snake (MFR) |
 | 01:25 | **ipodlace**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
@@ -50,10 +54,6 @@ _Updated 2026-12-01 01:25 UTC by the scrape workflow._
 | 01:25 | **dearalesii**: Happy Clam (MFR) | **Berryavenueslag**: Turtle (NFR), 2022 Birthday Cupcake Shoes |
 | 01:25 | **ylyzacanete**: Spring Bunny Hood | **0hLizziq**: Flash Weasel |
 | 01:25 | **ValentinaGamer1772**: Strawberry Shortcake Bat Dragon (FR), Dango Penguins (R) | **Froggyblossom90**: Fairy Bat Dragon (FR) ×2 |
-| 01:25 | **nikolasitobbe**: Giant Anteater (NFR) ×2, Alpaca (NFR), Munchkin Cat (N), Zombie Wolf (MR), Rose Dragon (NR), Elephant (R), Albino Monkey (FR), Chipmunk (MFR), Cabbit (FR), Ballet Swan (NFR), Bush Elephant, Alley Cat (MFR), Candicorn, Ice Cream Hermit Crab (MR), Crocodile (R), Owlbear (NR), Tilcayo | **livelycouture**: Giant Anteater (MFR), African Wild Dog (FR), Giant Panda (FR), Christmas Pudding Pup (MFR) |
-| 01:25 | **Hisbekgbsrnc**: Pupcake (MFR) | **Gwnvbeck**: Chihuahua (MFR) |
-| 01:25 | **Katlynn_marie628**: Parrot (NFR) | **Spookysquid7**: Hedgehog (NFR), Rainbow Maker, Rain Cloud Hat |
-| 01:25 | **Dyra_228050**: Parrot (FR), Sugar Glider (NFR), Queen Bee (NFR) | **RuthJavxn**: Frostbite Bear (MFR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
