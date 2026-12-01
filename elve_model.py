@@ -63,6 +63,7 @@ MAIN = ["default no potion", "neon fly ride", "mega fly ride"]
 # Default fly ride is also predicted on days its value is above this (2026-12-01, the user's request): Elve keeps the
 # dear pets' fly ride values up to date, the penny ones are the unreliable part.
 FR_FLOOR = float(os.environ.get("FR_FLOOR", 10))
+UNTRACKED_DAYS = 365  # a normal variant with no logged change this long, while its twin has some, is left out (features())
 OUT = Path("results")
 
 
@@ -186,6 +187,26 @@ def features(V, nchg, rarity):
         df = pd.concat([df, pd.get_dummies(df[c], prefix=c, dtype=float)], axis=1)
     used = df.label.isin(MAIN) | ((df.label == "default fly ride") & (df.log_value > np.log(FR_FLOOR)))
     df = df[df.log_value.notna() & (df.day >= V.index[0] + pd.Timedelta(days=WARMUP)) & used]
+    # Elve's log often follows only one of a pet's two normal variants (no potion or fly ride); the other changes on its
+    # list without a log entry, so its rebuilt value freezes (Balloon Unicorn no potion: 7 rebuilt vs 194 real, 1 Dec).
+    # A normal variant is left out on days it had no logged change in the past year while its twin did (past data only).
+    yr = nchg.rolling(UNTRACKED_DAYS, min_periods=1).sum()
+    twin = {"default no potion": "default fly ride", "default fly ride": "default no potion"}
+    tw = yr.reindex(columns=pd.MultiIndex.from_tuples([(n, twin.get(l, l)) for n, l in yr.columns]))
+    tw.columns = yr.columns
+    untracked = ((yr == 0) & (tw > 0)) & pd.Series([l in twin for _, l in yr.columns], index=yr.columns)
+    # Normal fly ride is stricter: its last logged change must be at least as recent as no potion's. Otherwise Elve has
+    # usually moved it since without logging (Haetyphoon: 149 rebuilt vs 7 real). On 1 Dec this kept 43 of 73 pets above
+    # 10, 86% of them matching Elve's list (the rest a day behind), against 52% for all 73.
+    idx = pd.DataFrame(np.arange(len(nchg))[:, None] * np.ones(nchg.shape[1]), index=nchg.index, columns=nchg.columns)
+    seen = idx.where(nchg > 0).ffill()  # row number of the last logged change (NaN: never)
+    tw_seen = seen.reindex(columns=pd.MultiIndex.from_tuples([(n, twin.get(l, l)) for n, l in seen.columns]))
+    tw_seen.columns = seen.columns
+    is_fr = pd.Series([l == "default fly ride" for _, l in seen.columns], index=seen.columns)
+    untracked |= is_fr & ~(seen >= tw_seen.fillna(-1))
+    u = untracked.stack(["name", "label"], future_stack=True).rename("untracked").rename_axis(["day", "name", "label"])
+    df = df.join(u, on=["day", "name", "label"])
+    df = df[~df.untracked.fillna(False).astype(bool)].drop(columns="untracked")
     df["y"] = np.select([df.target > FLAT, df.target < -FLAT], [2, 0], 1)  # 0 down, 1 flat, 2 up
     df.loc[df.target.isna(), "y"] = -1  # future unknown (last H days)
     return df

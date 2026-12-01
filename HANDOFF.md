@@ -93,7 +93,8 @@ Recall is low everywhere (the model calls few moves, but is right about half the
 
 ## Current state (2026-11-12)
 
-- **Normal fly ride forecast (1 Dec):** the model also calls default fly ride for pets whose Elvebredd value is above 10 (`FR_FLOOR`; 72 pets on 26 Nov), shown as a fourth outlook card. Backtests not rerun with these rows. Found: ~1 in 3 normal pets above 10 are rebuilt far too low (unlogged Elve raises); see log.md.
+- **Normal fly ride forecast (1 Dec):** the model also calls default fly ride for pets whose Elvebredd value is above 10 (`FR_FLOOR`), shown as a fourth outlook card. Backtests not rerun with these rows.
+- **Untracked normal variants left out (1 Dec):** Elve's log often follows only one of a pet's two normal variants, so the other's rebuilt value froze (Balloon Unicorn no potion: 7 vs 194). `features()` now skips a normal variant with no logged change in a year while its twin had some, and fly ride also needs a change at least as recent as no potion's. Newest day: no potion 771 pets at 98.6% matching Elve, fly ride 43 at 86% (rest a day behind). Backtests not rerun; see log.md.
 - **Wanted vs offered chart (1 Dec):** item pages chart each week's share of all asks / offers (both sites averaged) from `site/demand.json`, built by `build_site.py` from every offer. Before 2026 only Elve's thinner backfill feeds it, so it is jumpier there.
 - **Trades tab (27 Nov):** a code-locked tab (`6767`) lists every completed amvgg trade, items only, from `site/trades.json` (built by `build_site.py`). The code is a soft lock: the file is public, so it must never contain trader names. See log.md.
 - **Sources hidden on the site (20 Nov, temporary):** `HIDE_SOURCES = true` in `site/index.html` shows the lists as "List A" (amvgg) / "List B" (Elvebredd) and removes source credits and links. Set it to `false` when the user wants the sources back. See log.md.
@@ -124,5 +125,5 @@ Recall is low everywhere (the model calls few moves, but is right about half the
 7. Rerun `python elve_model.py amvgg` (7 and 30 days) monthly, and watch the live AMVGG trial on the Stats tab (from ~21 Nov). Promote it to the real forecast (drop `amvgg` from the trial runs, add the group to the real one) once it beats the real model over a few months or the backtest reaches 6+ test months.
 8. Later: trade-volume features once trades have a few months of history (complete since 2026-11-12).
 9. Value tiers (27 Nov): per-tier lists are on the site (value-range buttons on the rise / drop panel). Still open: leave pets <= 1 out of the rise list, or test a per-pet flat band.
-10. **Rebuilt normal values above 10 are often wrong (1 Dec):** ~1 in 3 normal pets worth more than 10 (no potion and fly ride) are rebuilt 1.5x to 126x too low, because Elve raised them without logging. Fix idea: rebase a variant's history on the newest snapshot where they disagree, then rerun the backtests.
+10. **Rerun the Kaggle backtests (30 days, both mode) with the untracked-variant rule and normal fly ride (1 Dec),** and update the site's quoted test numbers and the README table if they move.
 11. Optional: size model retry (train the range on movers only), or show the typical past rise / drop size per pet instead.
