@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 19:41 UTC by the scrape workflow._
+_Updated 2026-12-01 19:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 19:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 64,404 | 2026-12-01T19:41 |
-| elve | 21 | 25,023 | 2026-12-01T19:40 |
+| amvgg | 21 | 64,661 | 2026-12-01T19:45 |
+| elve | 21 | 25,087 | 2026-12-01T19:46 |
 
-## AMVGG completed trades: 95,921 total
+## AMVGG completed trades: 95,950 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 3,326 |
+| 2026-12-01 | 3,355 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 19:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:36 | **Yo_k4wai**: Dalmatian (R) | **vi_ka795**: Peppermint Penguin (FR), Turtle (R), Ride-A-Pet Potion ×5 |
-| 19:36 | **floppa_elgatu**: Ride-A-Pet Potion ×2 | **Secret_Secretov321**: Monkey King Crown |
-| 19:36 | **vrslztx0**: Malaysian Tapir (N) | **keiraff55**: Ride-A-Pet Potion |
-| 19:30 | **millka11111111**: Dragonfly (M) | **wths1n**: Ride-A-Pet Potion ×2 |
-| 19:30 | **Ilmartje8**: Border Collie (R), Ride-A-Pet Potion, Pain au Chat ×9 | **SaGEEVerlY1912**: Candicorn (R) |
-| 19:30 | **BlockJvBuilderKvRock**: Fly-A-Pet Potion, Purrowl, Diamond Mahi Mahi | **Rimenyi**: Dragonfruit Fox |
-| 19:30 | **Vika4ka20q**: Jacobin Pigeon (M), Starfish (N) | **Dashaq60**: Cherub Chipmunk (M) |
-| 19:30 | **M1n3_4everrrr**: Skelicorn, Mochi Meow, Golden Dragon ×2, Easter Bunny, Huntsman Robin, Golden Griffin, Bobageist | **Vika4ka20q**: Ride-A-Pet Potion |
-| 19:30 | **RealKrispyKris**: Guardian Lion (MFR), Stray Cat Dragon (MFR), Fly-A-Pet Potion, Pet Handler Pro Certificate, Ride-A-Pet Potion | **olddeathcore**: Turtle (FR) |
-| 19:30 | **aervixerr**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6 | **itsme_zanana**: Munchkin Cat (R) |
-| 19:30 | **Just_survivinglife**: Fly-A-Pet Potion | **Luvv_luxss**: Billy Goat, Chameleon, Apple Owl |
-| 19:30 | **mitsuri_w5**: Copycat (R), Magic House Door, Magpie (N) | **maicee0509**: Frost Fury (FR) |
-| 19:30 | **puchainela77**: Ride-A-Pet Potion | **Jmpp766**: Frosty Glow Mega Neon Paint |
-| 19:30 | **luvyerh**: Cow (FR) | **tink3rb3lld7**: Elephant (R), Crocodile (FR), Ride-A-Pet Potion ×4 |
-| 19:30 | **nfrmikey1**: Copycat (N) | **xMaddieglolx**: Business Monkey (MFR) |
+| 19:45 | **Lheonna5**: Ride-A-Pet Potion | **vrslztx0**: Glyptodon ×4 |
+| 19:45 | **ayeeeAva**: Fairy Bat Dragon (FR), Yeti (MFR) | **Katty12101**: Strawberry Shortcake Bat Dragon (FR) |
+| 19:45 | **Ema_gatitos**: Rhino (NR) | **Violet_Moon11AG**: Ride-A-Pet Potion ×5 |
+| 19:45 | **kriiiisa4891**: Matcha Cat (R) | **Sara22846**: Ride-A-Pet Potion ×6 |
+| 19:45 | **Noyniya**: Hedgehog (FR), Water Rabbit | **nassty_ava**: Strawberry Shortcake Bat Dragon (FR), Strawberry Tortle ×2 |
+| 19:45 | **AADAM233**: Dragonfruit Fox (MFR), Husky (MFR), Cattuccino (MFR) | **NoobMxtek**: Copycat (MFR) |
+| 19:45 | **carolzaothecreator**: Ride-A-Pet Potion | **kitty_girlmypearl**: Cupid's Coupe |
+| 19:45 | **piripitiflautica2309**: Fairy Bat Dragon (FR) | **Wolfie4567ty**: Fly-A-Pet Potion ×14 |
+| 19:45 | **GEMYU900**: Fly-A-Pet Potion ×3 | **Gavrysha_2011**: Shark (NFR) |
+| 19:45 | **Mashka02015**: Arctic Dusk Dragon (N), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2, Prism Snake (NFR), Lunar Moon Bear (N) | **arseniylolol**: Fairy Bat Dragon (FR) |
+| 19:45 | **ptichka86**: Turtle (FR), Cow (FR), Ride-A-Pet Potion ×3 | **TulipPetal_1**: Unicorn (NFR) ×3, Pig (FR), Unicorn (MFR), Unicorn (FR), Arctic Fox (FR), Polar Bear (FR) |
+| 19:45 | **rznvy**: Giant Panda (FR), Blazing Lion (FR), Arctic Dusk Dragon (R), Fly-A-Pet Potion ×3 | **sarchive27**: Frost Dragon (FR) |
+| 19:45 | **clumsibunsi**: Sushi Penguin | **superkawai260108**: Cherry Blossom Flower Sticker ×18 |
+| 19:45 | **NOBIIIEEE11**: Albino Monkey (FR), Copycat (R), Jester Dragon (R), Alley Cat (R) | **divineproblem**: Cloud Car |
+| 19:45 | **girl_wensdey5**: Unfortunate Eyelashes | **KiriRenaa**: Snowball Pug |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
