@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 15:16 UTC by the scrape workflow._
+_Updated 2026-12-01 15:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 15:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 42,470 | 2026-12-01T15:15 |
+| amvgg | 21 | 43,566 | 2026-12-01T15:25 |
 | elve | 21 | 9,329 | 2026-12-01T15:15 |
 
-## AMVGG completed trades: 94,964 total
+## AMVGG completed trades: 95,018 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 2,268 |
+| 2026-12-01 | 2,322 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 15:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:15 | **Patata_Pataki**: Rose Quartz Glow Mega Neon Paint, Love Letter | **Cookie_lover13232**: Hooray Pink Mega Neon Paint |
-| 15:15 | **xXmango_cocoXx**: Pain au Chat (N), Clownfish (N), Tanuki (N), Mochi Meow (N), Bobageist (N), Clumpty (N), Orangutan (N), Grinmoire (N), Snow Puma (N), Milk Choccybunny (N), Mexican Wolf (N), Nurse Shark (N), Stray Cat Dragon (N) | **austytedgirl**: Ride-A-Pet Potion ×5 |
-| 15:15 | **kr1sp1h**: Peppermint Penguin (FR), Christmas Pudding Pup (R), Hare (R), Sushi Penguin, Koala (R), Sloth (R) | **xx_sunny2003**: Chocolate Chip Bat Dragon (FR) |
-| 15:15 | **Anexa99**: Highland Cow (MFR) | **unicorn91590**: Horse (MFR) |
-| 15:15 | **Malinamyn**: Count Slothula | **Sonyaandcrina**: Burger Bun Hat |
-| 15:15 | **so_imJoys**: Dragonfruit Fox | **C4K3YK1TTEN**: Snow Monkey (R) |
-| 15:15 | **olddeathcore**: Chef Gorilla (MFR), Ride-A-Pet Potion | **W1NT3R_991224**: Lion (FR), Pig (FR), Black Panther (NFR) |
-| 15:15 | **Moonqskk**: Strawberry Tortle | **Padla_rt**: Candicorn (FR), Copycat, Pet Handler Pro Certificate |
-| 15:15 | **Josuwu892**: Ride-A-Pet Potion | **AxelCruz266**: Crystal Egg ×18 |
-| 15:15 | **aikyuurei**: Ride-A-Pet Potion | **auiciq_isp**: Alien Eyes Hat |
-| 15:15 | **bluethinga**: Shrew | **ak1_angell**: Brown Springer Spaniel (NFR) |
-| 15:15 | **62_jamila**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×8 | **megasupper_profi**: Turtle (FR) |
-| 15:15 | **kqlaxz**: Cattuccino (MFR) | **xllil_44**: Owlbear, Burger Bear |
-| 15:15 | **kreker0900**: Fallow Deer (MFR) | **xhttps_cloudz**: Aurora Fox (MFR), Ghostly Cat (M) |
-| 15:15 | **dairymilk_111**: Orchid Butterfly (FR) | **ReinMagne**: Hedgehog (FR) |
+| 15:25 | **aydachan200311**: Turtle (FR) | **getsdar**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×12 |
+| 15:25 | **starswirl_64**: Glyptodon ×4 | **Olimp090**: Ride-A-Pet Potion |
+| 15:25 | **dairymilk_111**: Turtle (FR) | **adoptmegolden93**: Mermicorn |
+| 15:25 | **PH_HYPER**: Blazing Lion (FR), King Bee (MR) | **Iloveaboptme12519**: Cryptid (FR), Peppermint Penguin (R) |
+| 15:25 | **clalouetciedh**: Dragonfly ×18 | **Traderie_Acc200**: Ride-A-Pet Potion |
+| 15:25 | **mommy_vka123**: Pig, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **XxLipton_LemonxX**: Border Collie |
+| 15:25 | **XxLipton_LemonxX**: Evil Unicorn (FR), Siamese Cat (FR), Siamese Cat (R), Ride-A-Pet Potion ×10, Blue Cat Ear Headphones, Mighty Haetyphoon Animated Sticker, Ice Scooter, Halloween Black Axe Guitar Accessory | **sww_tea**: Crow (FR) |
+| 15:25 | **Heybolloboom**: Balloon Unicorn (MFR), African Wild Dog (MFR) | **crown12256**: Giant Panda (MFR), Haetae (NFR) ×2, Mini Pig (MFR) |
+| 15:25 | **xta0schim**: Dalmatian (MFR), Tio De Nadal (MFR), Diamond Amazon (MFR), African Wild Dog (FR), Royal Mistletroll (NR) ×3, Strawberry Shortcake Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (FR) ×2, Fairy Bat Dragon (NFR), Christmas Pudding Pup (MFR), Candicorn (MFR), Bat Dragon (FR), Black-Chested Pheasant (MFR), Cupid Dragon (MFR) | **ArdaEOYT**: Shadow Dragon (MFR) |
+| 15:25 | **Amvgg_2357**: Unicorn Horn, Rain Cloud Hat | **ixslzz**: Cow (FR), Amber Butterfly (M) |
+| 15:25 | **maymaycat64**: Unicorn (NFR), Pupcicle | **aikyuurei**: Haetyphoon |
+| 15:25 | **vTrusted_kxdxn**: Goose (R), Goose (FR), Wooly Rhino (M) | **Ununzvtchtq**: Velocirooster (MFR) |
+| 15:25 | **yyauigui**: Chihuahua | **ASZTETIKPASZTECIKDD**: Crystal Egg ×5 |
+| 15:25 | **Anto_wst0**: Chihuahua ×4 | **hunterfenix20**: Hooray |
+| 15:25 | **ALTAMERANO10**: Stray Cat Dragon ×11 | **AdoptMeProkachka909**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
