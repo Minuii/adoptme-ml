@@ -506,10 +506,13 @@ for src, code in (("amvgg", "A"), ("elve", "E")):
         except (EOFError, OSError, json.JSONDecodeError):
             pass  # a file still being written: keep the lines read so far
 del posted, sighted
-dem_weeks = sorted({w for _, w, _ in dem_tot})
+DEM_FROM = week_of("2026-10-01")  # the chart starts in October 2026 (user request: earlier weeks are a thin sample)
+dem_weeks = sorted(w for w in {w for _, w, _ in dem_tot} if w >= DEM_FROM)
 wi = {w: i for i, w in enumerate(dem_weeks)}
 dem_items = defaultdict(lambda: defaultdict(lambda: defaultdict(dict)))
 for (k, kind, code, wk, slot), n in dem_n.items():
+    if wk not in wi:
+        continue
     dem_items[items[k]["name"]][kind][code].setdefault(wi[wk], [0, 0])[slot] = n
 demand = {"built": now.isoformat(timespec="minutes"), "weeks": dem_weeks,
           # per site: [wanted mentions, offered mentions] of all items, per week
@@ -553,11 +556,18 @@ def horizon_block(h):
     if not fc_file.exists():
         return {}
     head, *rows = fc_file.read_text(encoding="utf-8").splitlines()
-    fc_items = {}
+    fc_items, calibrated = {}, False
     for r in csv.DictReader(rows):
         it, k = items.get(key(r["name"])), FC_LABEL.get(r["label"])
         if it and k:
-            fc_items.setdefault(it["name"], {})[k] = [round(float(r["p_up"]), 3), round(float(r["p_down"]), 3), r["call"]]
+            # [P(up), P(down), call, raw rise-minus-drop score]: the two chances are calibrated (how often scores like
+            # these came true in the walk-forward test, elve_model calib) when the forecast has them; the call and the
+            # ranking stay on the raw scores, as tested
+            cal = r.get("p_up_cal") not in (None, "")
+            calibrated |= cal
+            up, dn = (r["p_up_cal"], r["p_down_cal"]) if cal else (r["p_up"], r["p_down"])
+            fc_items.setdefault(it["name"], {})[k] = [round(float(up), 3), round(float(dn), 3), r["call"],
+                                                     round(float(r["p_up"]) - float(r["p_down"]), 4)]
     model = "logistic regression + offers + events" if h >= 90 else BACKTEST_MODEL  # as elve_model.forecast_main uses
     folds = [r for r in csv.DictReader(bt_file.open(encoding="utf-8")) if r["model"] == model] if bt_file.exists() else []
     every = f"top-20, new picks every {h}d"
@@ -567,7 +577,7 @@ def horizon_block(h):
                 "months_beating": mean(float(r[every]) > float(r["universe mean change"]) for r in folds
                                        if r.get(every) not in (None, "", "nan"))} if folds else {}
     return {"asof": head.removeprefix("# as of ")[:10], "note": head.lstrip("# "), "days": h, "flat": FLAT_PCT[h],
-            "backtest": backtest, "items": fc_items}
+            "backtest": backtest, "calibrated": calibrated, "items": fc_items}
 
 
 forecast = horizon_block(30)  # item pages and the track record use 30 days

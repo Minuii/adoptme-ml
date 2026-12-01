@@ -636,7 +636,11 @@ def forecast_main(df, feats, V, tag=""):
     P = mdl.fit(data[f].values, data.y.values).predict_proba(now[f].values)
     name = "LogisticRegression" if H >= 90 else type(mdl).__name__
     fc = now[["name", "label"]].assign(value=np.exp(now.log_value).round(4), p_down=P[:, 0], p_flat=P[:, 1], p_up=P[:, 2])
-    fc["call"] = np.array(["down", "flat", "up"])[P.argmax(1)]
+    fc["call"] = np.array(["down", "flat", "up"])[P.argmax(1)]  # calls and rankings stay on the raw scores (as tested)
+    cal = load_calibration()
+    if cal:  # what the site shows: how often a score like this came true in the walk-forward test (calib_main)
+        Pc = calibrate(P, cal)
+        fc["p_up_cal"], fc["p_down_cal"] = Pc[:, 2], Pc[:, 0]
     fc = fc.sort_values("p_up", ascending=False).round(4)
     OUT.mkdir(exist_ok=True)
     path = OUT / f"direction_{H}d{tag}.csv"
@@ -650,6 +654,85 @@ def forecast_main(df, feats, V, tag=""):
     fc[["name", "label", "value", "p_down", "p_flat", "p_up", "call"]].to_csv(
         log_dir / f"{newest.date()}.csv.gz", index=False, lineterminator="\n", compression={"method": "gzip", "mtime": 0})
     print(f"{path}: {len(fc)} pet variants as of {newest.date()}; calls:", fc.call.value_counts().to_dict())
+
+
+def site_model():
+    """The model the site's forecast uses (forecast_main): gradient boosting, or logistic regression at 90 days."""
+    # second value: fill gaps with 0 first (no longer needed: _linear imputes the training mean itself)
+    return (_linear() if H >= 90 else _classifier()), False
+
+
+CALIB_CLASSES = {"up": 2, "down": 0}
+
+
+def calibrate(P, cal):
+    """Map raw P(up) / P(down) through the isotonic curves in `cal` (from calib_main); P is (n, 3) down/flat/up."""
+    out = P.copy()
+    for side, c in CALIB_CLASSES.items():
+        if side in cal:
+            out[:, c] = np.interp(P[:, c], cal[side]["x"], cal[side]["y"])
+    return out
+
+
+def load_calibration():
+    f = OUT / f"calibration_{H}d.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+
+
+def calib_main(df, feats, last):
+    """How often the site model's raw scores came true, and isotonic curves that turn a score into that rate.
+    Walk-forward like both mode (the same test months, training up to H days before each), but only the site's model,
+    keeping every test row's prediction. The curves are fit on all those out-of-sample rows (results/calibration_<H>d.json,
+    read by forecast_main); the table compares raw scores, and calibrated ones fit on earlier months only."""
+    from sklearn.isotonic import IsotonicRegression
+    data = df[df.y >= 0]
+    months = sorted(data.day.dt.to_period("M").unique())
+    test_months = [m for m in months if m.start_time - pd.Timedelta(days=H) - data.day.min() >= pd.Timedelta(days=50)]
+    parts = []
+    for m in test_months[-last:] if last else test_months:
+        test = data[data.day.dt.to_period("M") == m]
+        train = data[data.day < test.day.min() - pd.Timedelta(days=H)]
+        f = varying(train, feats)
+        mdl, fill = site_model()
+        mdl.fit(train[f].fillna(0).values if fill else train[f].values, train.y.values)
+        P = mdl.predict_proba(test[f].fillna(0).values if fill else test[f].values)
+        parts.append(test[["day", "name", "label", "y"]].assign(month=str(m), p_down=P[:, 0], p_flat=P[:, 1], p_up=P[:, 2]))
+        print(f"{m}: train {len(train):,}, test {len(test):,}", flush=True)
+    pr = pd.concat(parts, ignore_index=True)
+    pr.to_csv(OUT / f"calib_preds_{H}d.csv.gz", index=False)  # gitignored: ~1M rows
+    fit = lambda d, side: IsotonicRegression(out_of_bounds="clip", y_min=0, y_max=1).fit(
+        d[f"p_{side}"], (d.y == CALIB_CLASSES[side]).astype(float))
+    cal = {}
+    for side in CALIB_CLASSES:
+        iso = fit(pr, side)
+        cal[side] = {"x": [round(float(x), 5) for x in iso.X_thresholds_], "y": [round(float(y), 5) for y in iso.y_thresholds_]}
+    cal["months"], cal["rows"] = [pr.month.min(), pr.month.max()], len(pr)
+    (OUT / f"calibration_{H}d.json").write_text(json.dumps(cal), encoding="utf-8")
+    # honest check: calibrate each month with curves fit on the months before it only
+    ms = sorted(pr.month.unique())
+    for side in CALIB_CLASSES:
+        pr[f"c_{side}"] = np.nan
+        for i, m in enumerate(ms[3:], 3):
+            past, cur = pr[pr.month.isin(ms[:i])], pr.month == m
+            pr.loc[cur, f"c_{side}"] = fit(past, side).predict(pr.loc[cur, f"p_{side}"])
+    bins = [0, .1, .2, .3, .4, .5, .6, .7, .8, 1.001]
+    md = [f"# Calibration of the site's {H}-day scores\n",
+          f"_{len(pr):,} out-of-sample test rows, {ms[0]} to {ms[-1]}. \"came true\" = the {np.expm1(FLAT):.0%}+ move "
+          f"happened. Calibrated columns: curves fit on earlier months only (from {ms[3] if len(ms) > 3 else '-'})._\n"]
+    for side in CALIB_CLASSES:
+        hit = pr.y == CALIB_CLASSES[side]
+        t = pr.assign(hit=hit, b=pd.cut(pr[f"p_{side}"], bins, right=False)).groupby("b", observed=True).agg(
+            rows=("hit", "size"), mean_score=(f"p_{side}", "mean"), came_true=("hit", "mean"))
+        c = pr.dropna(subset=[f"c_{side}"])
+        tc = c.assign(hit=hit[c.index], b=pd.cut(c[f"c_{side}"], bins, right=False)).groupby("b", observed=True).agg(
+            rows=("hit", "size"), mean_calibrated=(f"c_{side}", "mean"), came_true=("hit", "mean"))
+        call = pr[pr[["p_down", "p_flat", "p_up"]].values.argmax(1) == CALIB_CLASSES[side]]
+        md += [f"\n## {side}: raw score vs how often it came true\n", t.to_markdown(floatfmt=".3f"),
+               f"\n\nRows called \"likely {side}\": {len(call):,}, mean raw score {call[f'p_{side}'].mean():.3f}, "
+               f"came true {(call.y == CALIB_CLASSES[side]).mean():.3f}.\n",
+               f"\n### {side}: calibrated (earlier months only) vs how often it came true\n", tc.to_markdown(floatfmt=".3f")]
+    (OUT / f"calibration_{H}d.md").write_text("\n".join(md), encoding="utf-8")
+    print("\n".join(md))
 
 
 def main():
@@ -669,6 +752,11 @@ def main():
         trial = "amvgg" in sys.argv[2:]
         df, cols = add_groups(df, V, ("offers", "events") + (("amvgg",) if trial else ()), optional=("amvgg",))
         forecast_main(df, base + [c for cs in cols.values() for c in cs], V, "_amvgg" if trial else "")
+        return
+    if mode == "calib":
+        base = [c for c in df.columns if c not in NOT_FEATURES]
+        df, cols = add_groups(df, V, ("offers", "events"))
+        calib_main(df, base + [c for cs in cols.values() for c in cs], last)
         return
     if mode == "tiers":
         base = [c for c in df.columns if c not in NOT_FEATURES]

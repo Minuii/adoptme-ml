@@ -145,6 +145,7 @@ tr.click { cursor: pointer; } tr.click:hover td { background: var(--hover); }
 .chk ul { margin: 6px 0 0 18px; padding: 0; color: var(--muted); font-size: 13px; overflow-wrap: anywhere; }
 .demctl { display: flex; flex-wrap: wrap; gap: 8px; margin: 2px 0 8px; }
 .demctl .seg button { padding: 6px 11px; min-height: 32px; display: inline-flex; align-items: center; gap: 6px; }
+.demctl .demdate { display: inline-flex; align-items: center; gap: 6px; } .demctl .demdate .input { height: 32px; padding: 0 8px; }
 .demctl .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
 .demctl .seg button[aria-pressed=false] .dot { opacity: .3; }
 .tip { position: absolute; pointer-events: none; background: var(--tip-bg); border: 1px solid var(--line); box-shadow: var(--shadow); border-radius: 8px; padding: 6px 10px; font-size: 12px; white-space: nowrap; font-variant-numeric: tabular-nums; z-index: 2; }
@@ -246,7 +247,7 @@ tr.tot td { font-weight: 600; border-bottom: 0; }
 .ag-link:hover { text-decoration: underline; }
 .ag-src { font-size: 11px; font-weight: 700; padding: 1px 8px; border-radius: 999px; }
 .ag-src.A { background: var(--ag-cyan); color: #06222c; } .ag-src.E { background: #e2457f; color: #fff; }
-#admore { background: var(--ag-cyan); color: #06222c; border: 0; font-weight: 700; font-family: Montserrat, var(--sans); }
+#admore { background: #33c3f0; color: #06222c;  /* sits outside .agwrap, where --ag-cyan is defined (was invisible) */ border: 0; font-weight: 700; font-family: Montserrat, var(--sans); }
 @media (max-width: 760px) {
   .ag-head { display: none; }
   .ag-row { grid-template-columns: 1fr 1fr; gap: 10px 12px; }
@@ -531,7 +532,7 @@ footer a { color: var(--muted); }
 
 <script>
 // TEMPORARY: hide where the data comes from. Set to false (or delete this block) to show the sources again.
-const HIDE_SOURCES = true;
+const HIDE_SOURCES = false;  // sources shown again from 1 Dec (user request); true brings back "List A" / "List B"
 if (HIDE_SOURCES) {
   const RULES = [[/\S*(?:amvgg|elvebredd)\.com\S*/gi, "its website"], [/(?:www\.)?playadopt\.me\S*/gi, "the official Adopt Me site"],
     [/Elvebredd|\bElve\b/g, "List B"], [/amvgg/gi, "List A"]];
@@ -823,8 +824,9 @@ function outlookChip(it) {
   const f = FC && (FC.items || {})[it.name], k = `${S.var}-${S.pot}`, c = f && f[k];
   if (!c || c[2] === "flat") return null;
   const up = c[2] === "up", p = up ? c[0] : c[1], bt = FC.backtest || {};
-  return h("span", { class: "oc " + (up ? "up" : "down"), title: `30-day forecast, ${FC_KEYS[k]}: model score ${pc(p)} for a 5%+ ${up ? "rise" : "drop"} on Elvebredd (as of ${FC.asof}). ` +
-      (bt.months ? `In tests, "likely ${up ? "up" : "down"}" calls came true ${pc(up ? bt.up_precision : bt.down_precision)} of the time.` : "") },
+  return h("span", { class: "oc " + (up ? "up" : "down"), title: `30-day forecast, ${FC_KEYS[k]}: ${pctOf(FC, p, `a 5%+ ${up ? "rise" : "drop"}`)} on Elvebredd (as of ${FC.asof}). ` +
+      (FC.calibrated ? "That is how often calls with this model score came true in tests." :
+        bt.months ? `In tests, "likely ${up ? "up" : "down"}" calls came true ${pc(up ? bt.up_precision : bt.down_precision)} of the time.` : "") },
     `${up ? "▲" : "▼"} ${pc(p)}`);
 }
 function listRow(it) {
@@ -940,8 +942,8 @@ function drawItem() {
     h("p", {}, h("b", {}, "Lines splitting apart: "), "the balance is shifting. Wanted up and offered down means people are holding on to it, " +
       "which often comes before a rise. Offered up and wanted down means people are dumping it, which often comes before a drop."),
     h("p", {}, "Compare with the pet's usual gap (popular pets are always wanted more), and look for a split that lasts 3–4 weeks, not one spike. " +
-      "% is a share of all offers, so a big new release can pull every other pet down for a while. Before 2026 there are far fewer offers, " +
-      "so the lines are jumpier there. A hint, not a promise: the forecast model already uses this, and it helps only a little."));
+      "% is a share of all offers, so a big new release can pull every other pet down for a while. " +
+      "A hint, not a promise: the forecast model already uses this, and it helps only a little."));
   charts.push([h("section", { class: "section" }, h("h2", {}, "Wanted vs offered"), demSum, demEl, demHelp), () => demandChart(demEl, it, demSum)]);
   const rangeBar = h("section", { class: "section hrbar", "aria-label": "Value history range" });
   const redraw = hrRedraw = () => { save(); drawRangeBar(rangeBar, redraw); charts.forEach(c => c[1]()); };
@@ -987,7 +989,7 @@ async function drawRise() {
     const it = BYNAME.get(name);
     // ranked the way the test picked its top 20: rise score minus drop score (or the reverse), the pet's strongest
     // variant inside the chosen value tier; the score shown is the rise (drop) score itself
-    const sc = v => up ? v[0] - v[1] : v[1] - v[0];
+    const sc = v => (up ? 1 : -1) * (v[3] ?? v[0] - v[1]);  // v[3]: raw rise-minus-drop score (as the test ranked)
     const [k, v] = Object.entries(f).filter(([k]) => riseTier === "all" || (it && it.E[k] > lo && it.E[k] <= hi))
       .sort((a, b) => sc(b[1]) - sc(a[1]))[0] || [];
     return { it, k, p: v && v[slot], s: v && sc(v) };
@@ -1005,9 +1007,9 @@ async function drawRise() {
       h("div", { class: "seg", role: "group", "aria-label": "How far ahead" }, hz("7"), hz("30"), hz("90")),
       h("div", { class: "seg tiers", role: "group", "aria-label": "Value range" }, Object.entries(RISE_TIERS).map(([t, [label]]) =>
         h("button", { "aria-pressed": String(riseTier === t), onclick: () => { riseTier = t; drawRise(); } }, label)))),
-    h("span", { class: "sub" }, `Model score for a ${flat}%+ ${word} on Elvebredd in the next ${days} days · as of ${F.asof}`),
+    h("span", { class: "sub" }, `${F.calibrated ? "Chance" : "Model score"} of a ${flat}%+ ${word} on Elvebredd in the next ${days} days · as of ${F.asof}`),
     rows.length ? "" : h("p", { class: "empty" }, "No pets in this value range."),
-    h("ol", {}, show.map((r, i) => h("li", { tabindex: 0, role: "link", title: `${r.it.name} · ${keyTxt(r.it, r.k)}: model score ${pc(r.p)} for a ${flat}%+ ${word} in ${days} days`,
+    h("ol", {}, show.map((r, i) => h("li", { tabindex: 0, role: "link", title: `${r.it.name} · ${keyTxt(r.it, r.k)}: ${pctOf(F, r.p, `a ${flat}%+ ${word}`)} in ${days} days`,
         onclick: () => go(r), onkeydown: e => { if (e.key === "Enter") go(r); } },
       h("span", { class: "rk" }, i + 1), icon(r.it) || h("span"),
       h("span", { class: "nm" }, h("b", {}, r.it.name), h("span", { class: "sub" }, r.k === "r-np" ? "No potion" : bdgs(badgeTags(r.k)),
@@ -1017,7 +1019,8 @@ async function drawRise() {
     narrow && rows.length > RISE_SHORT ? h("button", { class: "more", onclick: () => { riseOpen = !riseOpen; drawRise(); } },
       riseOpen ? "Show fewer" : `Show all ${rows.length}`) : "",
     h("p", { class: "note" }, `One row per pet, its strongest variant${riseTier === "all" ? "" : " in this value range"}. ` +
-      `The % is the model's score, not a measured chance: scores run higher than how often calls came true in tests. ` +
+      (F.calibrated ? `The % is how often calls with this model score came true in tests (calibrated). `
+        : `The % is the model's score, not a measured chance: scores run higher than how often calls came true in tests. `) +
       (riseTier === "t10" && up ? "Rise calls are least reliable on cheap pets, whose values rarely move. " : "") +
       (bt.months ? (up ? `In tests over ${bt.months} months, "likely up" calls rose ${flat}%+ ${pc(bt.up_precision)} of the time, and the top 20 gained ` +
           `${pctTxt(100 * bt.top20)} per ${days} days on average (all pets ${pctTxt(100 * bt.all_pets)})${riseTier === "all" ? "" : "; those figures are for all pets, not this range"}. `
@@ -1033,6 +1036,10 @@ let fcLoading;  // one request, however many callers wait on it (two used to sta
 const loadFC = async () => { if (!FC) { fcLoading ||= fetch("forecast.json").then(r => r.json()).catch(() => ({})); FC = await fcLoading; } return FC; };
 const FC_KEYS = { "r-np": "Normal No Potion", "r-fr": "Normal Fly Ride", "n-fr": "Neon Fly Ride", "m-fr": "Mega Fly Ride" };
 const CALL = { up: ["Likely up", "up"], down: ["Likely down", "down"], flat: ["No clear move", "flat"] };
+// how a forecast % is described: calibrated forecasts (forecast.json "calibrated") show how often calls with that
+// score came true in the walk-forward test; raw ones are model scores, which ran higher than that
+const pctWord = F => F && F.calibrated ? "chance" : "model score";
+const pctOf = (F, p, what) => F && F.calibrated ? `${pc(p)} chance of ${what}` : `model score ${pc(p)} for ${what}`;  // "36% chance of a 5%+ rise"
 const callTxt = (call, p) => call !== "flat" && p < .5 ? [`Leaning ${call}`, call] : CALL[call];  // a call under 50% isn't "likely"
 const pc = x => x == null ? "–" : Math.round(100 * x) + "%";
 async function drawForecast(box, it) {
@@ -1050,7 +1057,7 @@ async function drawForecast(box, it) {
       h("div", { class: "meter", title: `rise ${pc(up)}, no clear move ${pc(flat)}, drop ${pc(dn)}` },
         h("i", { style: `width:${100 * up}%;background:var(--up)` }), h("i", { style: `width:${100 * flat}%;background:var(--grid)` }),
         h("i", { style: `width:${100 * dn}%;background:var(--down)` })),
-      h("span", { class: "sub" }, `model score: rise 5%+ ${pc(up)} · drop 5%+ ${pc(dn)}`));
+      h("span", { class: "sub" }, `${pctWord(FC)}: rise 5%+ ${pc(up)} · drop 5%+ ${pc(dn)}`));
   };
   const keys = Object.keys(FC_KEYS).filter(x => f[x]);
   const months = bt.months ? `${bt.months} months (${bt.first} to ${bt.last})` : "";
@@ -1058,9 +1065,11 @@ async function drawForecast(box, it) {
     h("h2", {}, `Next ${days} days: model outlook`),
     h("div", { class: "acts" }, keys.map(card)),
     h("p", { class: "note" }, (f[k] ? "" : `The model only calls ${keys.map(x => FC_KEYS[x]).join(", ")}; tap one to switch. `) +
-      `A model's guess about Elvebredd's value, as of ${FC.asof}. The scores run higher than how often calls came true` +
-      (bt.months ? ` (in tests, "likely up" ${pc(bt.up_precision)}, "likely down" ${pc(bt.down_precision)})` : "") +
-      `. Not a promise: values are set by people and can jump on news.`),
+      `A model's guess about Elvebredd's value, as of ${FC.asof}. ` + (FC.calibrated
+        ? "Each % is how often calls with the same model score came true in tests. "
+        : `The scores run higher than how often calls came true` +
+          (bt.months ? ` (in tests, "likely up" ${pc(bt.up_precision)}, "likely down" ${pc(bt.down_precision)})` : "") + ". ") +
+      `Not a promise: values are set by people and can jump on news.`),
     h("details", { class: "note" }, h("summary", {}, "How reliable is this?"),
       `It uses the pet's Elvebredd value history, how often it is wanted vs offered in trade ads, and game news. ` +
       (bt.months ? `In a test over ${months}, its "likely up" calls rose 5%+ within ${days} days ${pc(bt.up_precision)} of the time ` +
@@ -1446,6 +1455,10 @@ async function drawRecord() {
 let DEM;
 const DEM_MIN = 200;  // mentions a site needs in a week (on that side) before its share counts
 let demLines = { w: true, o: true }, demMode = "pct";  // which lines are shown; "pct" = share of all, "n" = count
+// the chart's own dates (it no longer follows the value history's range): from 1 Oct 2026 by default, which is where
+// demand.json starts (earlier weeks were a thin sample); "" = no limit
+const DEM_DEFAULT_FROM = "2026-10-01";
+let demFrom = DEM_DEFAULT_FROM, demTo = "";
 async function demandChart(el, it, sumEl) {
   if (!DEM) {
     el.replaceChildren(h("p", { class: "empty" }, "Loading…"));
@@ -1454,7 +1467,8 @@ async function demandChart(el, it, sumEl) {
   }
   const kind = it.cat === "pets" ? S.var : "v", d = ((DEM.items || {})[it.name] || {})[kind] || {};
   const kindTxt = it.cat === "pets" ? `${VAR[S.var]} ${it.name}, any potion` : it.name;
-  const wk = DEM.weeks.map(w => Date.parse(w + "T00:00Z")), r = histRange();
+  const wk = DEM.weeks.map(w => Date.parse(w + "T00:00Z"));
+  const r = [demFrom ? Date.parse(demFrom + "T00:00Z") : 0, demTo ? Date.parse(demTo + "T00:00Z") + DAY - 1 : Infinity];
   const share = (c, slot) => {  // week index -> share (0..1) for one site, or undefined
     const out = {}, tot = (DEM.tot || {})[c] || [];
     for (const [i, ...wo] of d[c] || []) if ((tot[i] || [])[slot] >= DEM_MIN) out[i] = wo[slot] / tot[i][slot];
@@ -1486,7 +1500,12 @@ async function demandChart(el, it, sumEl) {
       btn(demLines.o, "Show or hide the offered line", () => { demLines.o = !demLines.o; }, dot("var(--down)"), "Offered")),
     h("div", { class: "seg", role: "group", "aria-label": "Show as" },
       btn(pct, "Share of all asks / offers that week (fair across sites and time)", () => { demMode = "pct"; }, "%"),
-      btn(!pct, "Number of asks / offers that week, both sites added up", () => { demMode = "n"; }, "Number")));
+      btn(!pct, "Number of asks / offers that week, both sites added up", () => { demMode = "n"; }, "Number")),
+    // dates: weeks that overlap From–To are shown
+    ...[["From", demFrom, v => { demFrom = v; }], ["To", demTo, v => { demTo = v; }]].map(([lbl, v, set]) =>
+      h("label", { class: "demdate" }, h("span", { class: "label" }, lbl), h("input", { class: "input", type: "date", value: v,
+        min: DEM.weeks[0] || DEM_DEFAULT_FROM, max: isoDay(NOW), onchange: e => { set(e.target.value); demandChart(el, it, sumEl); } }))),
+    demFrom !== DEM_DEFAULT_FROM || demTo ? h("button", { class: "btn", onclick: () => { demFrom = DEM_DEFAULT_FROM; demTo = ""; demandChart(el, it, sumEl); } }, "Reset dates") : "");
   const any = pts.some(p => p.w > 0 || p.o > 0);
   if (!any) {
     el.style.minHeight = "0";
@@ -1500,7 +1519,7 @@ async function demandChart(el, it, sumEl) {
     ? `${kindTxt}: the item's share of all asks or all offers each week, both sites averaged. Last 4 weeks: wanted ${fmtV(rw)}, ` +
       `offered ${fmtV(ro)}` + (rw && ro ? ` (its share of asks is ${(rw / ro).toFixed(1)}× its share of offers).` : ".")
     : `${kindTxt}: asks and offers counted each week, both sites added up (once per person per day). Last 4 weeks: ${fmtV(rw)} wanted, ` +
-      `${fmtV(ro)} offered a week. Counts also rise and fall with how many offers were collected (far fewer before 2026), so use % to compare over time.`));
+      `${fmtV(ro)} offered a week. Counts also follow how many offers were collected (amvgg's in full only since 1 Dec 2026, about 6 times more), so use % to compare over time.`));
   const lines = [["w", "var(--up)", "Wanted"], ["o", "var(--down)", "Offered"]].filter(([k]) => demLines[k]);
   const hi = d3.max(pts, p => Math.max(...lines.map(([k]) => p[k] ?? 0))) || (pct ? 0.01 : 1);
   const { svg, x, y, H, m, show } = frame(el, 240, [0, hi], d3.extent(pts, p => p.t), pct ? v => shareTxt(v) : d3.format("~s"), d3.utcFormat(pts.length > 20 ? "%b %Y" : "%-d %b"));
