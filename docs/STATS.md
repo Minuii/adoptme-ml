@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 14:56 UTC by the scrape workflow._
+_Updated 2026-12-01 15:02 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 14:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 39,107 | 2026-12-01T14:45 |
-| elve | 21 | 9,215 | 2026-12-01T14:46 |
+| amvgg | 21 | 40,908 | 2026-12-01T15:00 |
+| elve | 21 | 9,285 | 2026-12-01T15:02 |
 
-## AMVGG completed trades: 94,858 total
+## AMVGG completed trades: 94,863 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 2,162 |
+| 2026-12-01 | 2,167 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,11 @@ _Updated 2026-12-01 14:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 15:00 | **CEMEH_HOCKOB**: Pain au Chat ×9, Chihuahua ×5 | **Idkk_0426**: Fly-A-Pet Potion ×2 |
+| 15:00 | **ljwempire777**: Pig (R), Shrew, Fly-A-Pet Potion, Ride-A-Pet Potion, Kangaroo (NFR) | **slivka_76**: Arctic Reindeer (FR) |
+| 15:00 | **Klsofley**: Border Collie (R) | **extrawds**: Chihuahua (M), Copycat, Corn Doggo (R) |
+| 15:00 | **callmemaxiiiiii**: Ride-A-Pet Potion ×4 | **ll_llllpn**: Bat (MFR) |
+| 15:00 | **multicuenta_defran**: 2022 Birthday Cupcake Shoes, Tiny Wings, Ride-A-Pet Potion | **Backturn12**: Cabbit (FR) |
 | 14:51 | **karamelka486**: Strawberry Tortle (FR) | **Corasils**: Turtle (FR) |
 | 14:51 | **schrovaa**: Cow (R) ×2, Frost Fury (R), Shark (N), Ride-A-Pet Potion | **Gavrysha_2011**: Cow (NFR) |
 | 14:51 | **remysdairey**: Pet Handler Pro Certificate | **Gabriele143love**: Chihuahua ×6 |
@@ -49,11 +54,6 @@ _Updated 2026-12-01 14:56 UTC by the scrape workflow._
 | 14:51 | **FouWait1**: Zombie Wolf (MR), Arctic Dusk Dragon (FR) | **splead565**: Fairy Bat Dragon (FR) |
 | 14:51 | **XzSkaterzqSnarerqFla**: Dango Penguins (N) | **MidLOL42**: Pupcake (M) |
 | 14:51 | **Daniel_Hackenbush**: S'mores Raccoon | **endcup1d**: German Shepherd |
-| 14:51 | **cinwrol**: Candicorn (R), Brown Bear (R), Ride-A-Pet Potion ×4, Fly-A-Pet Potion, Dire Wolf (MR) | **Giulia_SatoruPs4**: Cabbit (R) |
-| 14:51 | **mariarita2000**: Chipmunk | **RobloxUser123455456**: Criosphinx |
-| 14:51 | **lovealleycats**: Pet Handler Pro Certificate | **mell0rxs**: Ride-A-Pet Potion ×2 |
-| 14:51 | **XxxSachaxxX1**: Invisible Wings, Snowman, Winter Fawn | **skopnwq**: Onza (MR) |
-| 14:51 | **akhikic**: Frost Dragon (FR) | **zarmeowz**: Cow (MFR), Unicorn (MFR), Gemstone Egg |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
