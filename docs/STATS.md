@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 12:25 UTC by the scrape workflow._
+_Updated 2026-12-01 12:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 12:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 36,618 | 2026-12-01T12:15 |
-| elve | 21 | 8,580 | 2026-12-01T12:16 |
+| amvgg | 21 | 36,892 | 2026-12-01T12:30 |
+| elve | 21 | 8,629 | 2026-12-01T12:31 |
 
-## AMVGG completed trades: 94,309 total
+## AMVGG completed trades: 94,328 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 1,613 |
+| 2026-12-01 | 1,632 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 12:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:25 | **evvanilla**: Fly-A-Pet Potion ×3 | **sithusari346**: Flash Weasel |
-| 12:25 | **kirriish**: Pig (FR), Goat (FR), Sea Slug, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **huruk1u**: Cow (FR) |
-| 12:25 | **GioR7z**: Chocolate Dutch Guinea Pig (MFR), Fly-A-Pet Potion ×2, Elf Hat, Ice Cube (M) | **X0X1266**: Mini Pig (FR) |
-| 12:25 | **adoptrade12**: Ice Wolf (MR) | **jacksluhvr**: Candicorn (NFR) |
-| 12:25 | **Flo_tine**: Shadow Dragon Ducky (N), Snowman (N) | **Dodotynnnn**: Pet Handler Pro Certificate |
-| 12:25 | **Baby_CuteJenny**: Gemstone Egg, Hamster | **qzxes4r**: Kiwi Kiwi |
-| 12:25 | **sjak696**: Fairy Bat Dragon (R), Royal Mistletroll (R) | **Gaonasun123**: Strawberry Shortcake Bat Dragon (FR) |
-| 12:25 | **Hirohitoh3**: Pterodactyl (MF), Hydra (MFR), Golden Albatross (MF) | **GEMYU900**: Ride-A-Pet Potion ×18 |
-| 12:25 | **Mukomi1888**: Orange Betta Fish | **HaiiTchteru**: Retired Egg ×6 |
-| 12:25 | **yangese**: Candicorn (NR), Bunny Swirl (MR), Jester Dragon (FR) | **Clounifesob**: Siamese Cat (NFR) |
-| 12:25 | **dimon221221332**: Mermicorn (R), Shark (NFR), Fairy Bat Dragon (FR), Sunrise Hang Glider, Shark Puppy (R), Giant Gold Scarab (R) | **nicolasGNG432**: Glacier Kitsune (MFR) |
-| 12:25 | **dtOvsq**: Ride-A-Pet Potion | **WoWcup_cakeWoW**: Bolt (M) |
-| 12:25 | **clalouetciedh**: Dragonfly ×18 | **Danila121219**: Ride-A-Pet Potion |
-| 12:15 | **mudleman999**: Ring-Tailed Lemur (MFR), Dalmatian (FR), Chef Gorilla (MFR), Black Springer Spaniel (MFR) | **Rryiiaaaoo**: Bush Elephant (MFR) |
-| 12:15 | **karl_koto**: Kangaroo (NFR) ×2, Jester Dragon (NFR), Lava Dragon (NR), Jester Dragon (FR) | **AsianIceCold**: Evil Unicorn (FR) |
+| 12:30 | **Avlyxa**: Pain au Chat (M) | **4ssure**: Christmas Pudding Pup |
+| 12:30 | **Biabr105**: Frost Fury (FR), Toasty Red Panda (MR), Pink Cat (FR), Choco Penguin (M), Chihuahua (N), Bat Backpack, Purple Heart Glasses, Boohoo (N), Sea Turtle | **splead565**: Fairy Bat Dragon (FR) |
+| 12:30 | **TABLETKI_01**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **rr11nSk**: Frost Fury (R) |
+| 12:30 | **ush102738**: Mermicorn (R), Sugar Glider (FR) | **deyzi_735**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×2 |
+| 12:30 | **dedeprodc**: Frost Dragon (FR), Cabbit (R) | **uehkkgfcg**: Cryptid (FR) ×2, Cryptid (R) |
+| 12:30 | **gray05man**: Turtle (FR) | **villatoro_17**: Ride-A-Pet Potion ×18 |
+| 12:30 | **l_i8ra7**: Frog (NR) | **Pawwzzed**: Reindeer (FR) |
+| 12:30 | **Jenniea264**: Pupcake (MFR) | **N1ghtz_stxrr**: Puptune (MFR) |
+| 12:30 | **Valen84532**: Binturong, Puppeteer Hand | **doisynan**: Ride-A-Pet Potion |
+| 12:30 | **Yumi_Rose8**: Ride-A-Pet Potion ×2 | **h1srelis1**: Corn Doggo (R) |
+| 12:30 | **notxeglitxh**: Highland Cow (NR), Therapy Dog, Sprout Snail, Candy Cane Snail, Tarsier, Quokka, Pupcake, Happy Duckling, Castle Hermit Crab, Ash Zebra, Ranger Beaver, Amami Rabbit, Frostbite Cub, Candy Cane Snail (NR) | **Zenx7zz**: Bunny Swirl (M) |
+| 12:30 | **jam0khurt**: Evil Chick | **kiselkalala**: Therapy Dog |
+| 12:30 | **alesa_ee**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
+| 12:30 | **GEMYU900**: Fly-A-Pet Potion ×4 | **Artemich062**: Cerberus (NFR) |
+| 12:30 | **Sh1r0_23Lol**: Pomeranian (MFR), Velociraptor (NR), Snow Puma (M), Pink Cat Ear Headphones | **Crystal_andLisa**: Ratatoskr (M), Merhorse (N), Muskrat (M), Bunny (M), Grinmoire (NR), Zeopod (N), Bakeneko (N) ×2, Bandicoot (N), Ginger Cat (N), Pomeranian (N), River Otter (N), Wyvern ×2, Snowman, Australian Kelpie, Snow Puma (N) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
