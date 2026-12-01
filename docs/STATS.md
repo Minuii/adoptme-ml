@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 19:31 UTC by the scrape workflow._
+_Updated 2026-12-01 19:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 19:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 63,702 | 2026-12-01T19:30 |
-| elve | 21 | 24,199 | 2026-12-01T19:31 |
+| amvgg | 21 | 64,404 | 2026-12-01T19:41 |
+| elve | 21 | 25,023 | 2026-12-01T19:40 |
 
-## AMVGG completed trades: 95,918 total
+## AMVGG completed trades: 95,921 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 3,323 |
+| 2026-12-01 | 3,326 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,9 @@ _Updated 2026-12-01 19:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 19:36 | **Yo_k4wai**: Dalmatian (R) | **vi_ka795**: Peppermint Penguin (FR), Turtle (R), Ride-A-Pet Potion ×5 |
+| 19:36 | **floppa_elgatu**: Ride-A-Pet Potion ×2 | **Secret_Secretov321**: Monkey King Crown |
+| 19:36 | **vrslztx0**: Malaysian Tapir (N) | **keiraff55**: Ride-A-Pet Potion |
 | 19:30 | **millka11111111**: Dragonfly (M) | **wths1n**: Ride-A-Pet Potion ×2 |
 | 19:30 | **Ilmartje8**: Border Collie (R), Ride-A-Pet Potion, Pain au Chat ×9 | **SaGEEVerlY1912**: Candicorn (R) |
 | 19:30 | **BlockJvBuilderKvRock**: Fly-A-Pet Potion, Purrowl, Diamond Mahi Mahi | **Rimenyi**: Dragonfruit Fox |
@@ -51,9 +54,6 @@ _Updated 2026-12-01 19:31 UTC by the scrape workflow._
 | 19:30 | **puchainela77**: Ride-A-Pet Potion | **Jmpp766**: Frosty Glow Mega Neon Paint |
 | 19:30 | **luvyerh**: Cow (FR) | **tink3rb3lld7**: Elephant (R), Crocodile (FR), Ride-A-Pet Potion ×4 |
 | 19:30 | **nfrmikey1**: Copycat (N) | **xMaddieglolx**: Business Monkey (MFR) |
-| 19:30 | **Calughm**: Unicorn Horn | **KXNlol**: Alley Cat (NR), French Bulldog (N), Ride-A-Pet Potion, Leopard Cat (N), Bloodhound |
-| 19:30 | **XxSparklySlim3xX10YT**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
-| 19:30 | **Fluffykitty_08**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate | **Kotenoknay236**: Haetyphoon (R) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
