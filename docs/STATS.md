@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 00:31 UTC by the scrape workflow._
+_Updated 2026-12-01 00:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 00:31 UTC by the scrape workflow._
 | amvgg | 21 | 25,338 | 2026-12-01T00:30 |
 | elve | 21 | 6,134 | 2026-12-01T00:31 |
 
-## AMVGG completed trades: 92,781 total
+## AMVGG completed trades: 92,799 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 85 |
+| 2026-12-01 | 103 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 00:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:30 | **friends123p**: Candyfloss Chick (R) | **widowmaid**: Cozy Cabin |
-| 00:30 | **princesx_0716**: Robot (R) | **ElPanita_Brawl**: Skelicorn |
-| 00:30 | **L_person21**: Hot Doggo, Fly-A-Pet Potion | **PH_HYPER**: Indian Flying Fox (MR), Arctic Fox (NFR), Glacier Moth (R), Haetyphoon |
-| 00:30 | **SeekieWeakie**: Border Collie (R), Toasty Red Panda | **AMOANICOLE78**: Border Collie, Ride-A-Pet Potion |
-| 00:30 | **jusyourlocalanimefan**: Clover Cow (M), Pink Cat Ear Headphones, Bison (M) | **milesgabrie12**: Velocirooster (FR) |
-| 00:25 | **CuentaFake_84**: Goose (R) | **preppygurl_787**: Frost Unicorn (R), Border Collie (R) |
-| 00:25 | **tbx_scarlet**: Pain au Chat | **ihaveahusxandx**: Crystal Egg ×9 |
-| 00:25 | **flozzabozza07**: Border Collie (MFR), Diamond Hamster (MFR), Pudding Cat (MFR), Peachick (MFR), Tiny Wings, Ride-A-Pet Potion | **2creme1sucre**: Cow (MFR) |
-| 00:25 | **Cute_moonXo2**: Pet Handler Pro Certificate | **WaffleTheShogun**: Dire Wolf (M) |
-| 00:25 | **FtZuudd**: Cow (FR), Munchkin Cat (NFR), 2022 Birthday Party Hat | **dayn_okda12**: Cabbit (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Pet Handler Pro Certificate |
-| 00:25 | **l1delx**: Siamese Cat (MFR) | **amvggtradingalt9**: Undead Jousting Horse (NFR), Toaster Hat |
-| 00:25 | **Lingling111206**: Happy Clam (NFR), Water Rabbit (MR), Cake Friend (MFR), Red Squirrel (MFR) ×3, Flower Power Duckling (MFR), Punk Pony (M) | **4evxer**: Christmas Pudding Pup (MR) |
-| 00:25 | **unifashionastismer89**: Strawberry Shortcake Bat Dragon (FR), Strawberry Shortcake Bat Dragon (R) ×2, Fly-A-Pet Potion ×3, Pet Handler Pro Certificate | **MrChiro_Yt**: Crow (FR) |
-| 00:25 | **fenekitfixismymain**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **joevreixy**: Goose (FR) |
-| 00:20 | **Cristal2792**: Hooray ×3 | **dnei30fast**: Fly-A-Pet Potion |
+| 00:36 | **sukiqia**: Stray Cat Dragon (M) | **puchainela77**: Quokka (N) |
+| 00:36 | **Rqs1ee**: Ring-Tailed Lemur (MFR), Matcha Cat, Spring Bunny Nose | **sleepy_s0ren**: Owlbear (MFR) |
+| 00:36 | **picucurt123456**: Owl (FR), Giant Panda (FR), Siamese Cat (MFR), Kangaroo (FR) | **omeIody**: Owl (NFR) |
+| 00:36 | **Benutzername3707**: Vanilla Penguin (NFR) | **BlueSakura9310**: Copycat, Fly-A-Pet Potion |
+| 00:36 | **soisomin**: Peppermint Penguin, Fairy Bat Dragon (FR), Candicorn | **niasha_bestiee**: Dalmatian (FR) |
+| 00:36 | **Will0w_LIGHT2021**: Frost Dragon (FR), Aurora Fox (MFR), Dalmatian (FR), Zombie Buffalo (FR), Jester Dragon (R) | **podotrain**: Frost Unicorn (MFR), Vampire Dragon (MFR), Copycat (MFR) |
+| 00:36 | **katkit1625**: Ballet Swan (MFR), Pancake Stack | **kaylamicmi**: Sugar Glider (NFR) |
+| 00:36 | **B282728**: Peachick (M), Dango Penguins (R) | **holixd489632**: Copycat |
+| 00:36 | **Berryavenueslag**: Siamese Cat (MFR), Halo, Hot Doggo (FR) | **L17LYR0S3**: Owl (FR) |
+| 00:36 | **No_R3gretz**: Majestic Pony (MFR), Jousting Horse (MFR) | **GrindAccount_N1**: Haetyphoon ×15, Ride-A-Pet Potion |
+| 00:36 | **RainBOW_Vam47**: Aviator Hat, Coyote (N) | **laurenn_133**: Fly-A-Pet Potion |
+| 00:36 | **xlovelymar**: Haetyphoon ×2, Jousting Horse (R), Rainbow Dragon (NR) | **JustMeYito**: Unicorn Horn |
+| 00:36 | **dollmiun**: Phantom Dragon (R), Dragonfruit Fox | **0_1Kittens**: Head Chef |
+| 00:36 | **muylliiw**: Purrowl, Eggnog Hare, Zeopod, Monkey, Clover Cow | **CATLOVEAR90**: Gemstone Egg |
+| 00:36 | **lorena328223**: Ancient Dragon, Ginger Cat ×2, Mochi Meow, Cold Cube, Frozen Penguin, Red Panda, Toucan ×2, Unicorn Ducky ×2, Blue Jay, Capuchin Monkey, Ghost Wolf, Tarsier, Kaijunior (N), Kelp Crewmate ×2 | **Shehatesme420**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
