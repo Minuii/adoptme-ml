@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 11:46 UTC by the scrape workflow._
+_Updated 2026-12-01 11:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 11:46 UTC by the scrape workflow._
 | amvgg | 21 | 36,118 | 2026-12-01T11:45 |
 | elve | 21 | 8,488 | 2026-12-01T11:46 |
 
-## AMVGG completed trades: 94,204 total
+## AMVGG completed trades: 94,245 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 1,508 |
+| 2026-12-01 | 1,549 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 11:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:45 | **robloxcusayra**: Cow (FR), Kangaroo (FR), Pink Betta Fish (N), Flash Weasel | **Krvsvha**: Arctic Reindeer (FR) |
-| 11:41 | **xx_sunny2003**: Jester Dragon (NR) | **EinhornKatze2000**: 2022 Birthday Cupcake Shoes |
-| 11:41 | **00099hh1**: Kangaroo (FR) | **zalypapoppka**: Unicorn (MFR) |
-| 11:41 | **GeneralPatrick_14**: Kangaroo (FR), Werewolf (R) | **CommonTotravelerAx3**: Strawberry Shortcake Bat Dragon (FR) |
-| 11:41 | **sassukkii**: Kappakid (N), Aye Aye (M), Stray Cat Dragon ×4 | **11kiradog**: Fly-A-Pet Potion |
-| 11:41 | **GeneralPatrick_14**: Strawberry Shortcake Bat Dragon (FR) | **VictoriaJYG**: Turtle (NFR) |
-| 11:41 | **zalypapoppka**: Ride-A-Pet Potion ×15, Fly-A-Pet Potion, Albino Monkey (FR), Border Collie | **Calughm**: Turtle (NFR) |
-| 11:41 | **swaggysallzzyyy**: Owlbear (MFR) | **k1tty_goals**: 2022 Birthday Party Hat, 2022 Birthday Party Horn, Candicorn (NR), Tiny Wings |
-| 11:41 | **Niorant67**: Cake Friend | **Yayay8387**: Burger Bear, S'mores Raccoon |
-| 11:41 | **Literally_5555**: Ride-A-Pet Potion ×9 | **ReadyWest**: Munchkin Cat |
-| 11:41 | **KittyCatSa21**: Christmas Pudding House | **Chelavek_pauka**: Ride-A-Pet Potion |
-| 11:41 | **columbariums**: Fly-A-Pet Potion | **sheetyoupoop**: Gemstone Egg ×3 |
-| 11:41 | **vanyagames_yt**: Parrot (FR) ×2, Balloon Unicorn (FR), Goat (MFR), Evil Unicorn (FR), Chocolate Chip Bat Dragon (FR) ×3 | **Le_ha65**: Parrot (MFR), Ride-A-Pet Potion ×2 |
-| 11:41 | **Kjbrwaeruertaea**: Glormy Hound (N) | **vamq0_3**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
-| 11:41 | **TrueGemz**: Balloon Unicorn (FR), African Wild Dog (FR), Giant Panda (FR) ×2 | **yuri_dragon32**: Giant Panda (NFR), Unicorn Horn |
+| 11:55 | **Tone_ton2**: Chocolate Chip Bat Dragon (FR) | **Mukomi1888**: Turtle (NFR) |
+| 11:55 | **WhiteBoy19**: Ride-A-Pet Potion ×2 | **PiesekTubson**: Broken Egg |
+| 11:55 | **SirenElips**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion | **n0thingthatsall**: Siamese Cat (FR) |
+| 11:55 | **q_plvio2**: Elephant (MFR), Christmas Pudding Pup (NR), Field Mouse (N), Tortoiseshell Guinea Pig (FR), Tan Chow-Chow (MFR) | **Lilly_Happy3006**: Flamingo (R), Crocodile (FR), Sugar Glider (R), Siamese Cat, Ice Cream Hermit Crab, Royal Palace Spaniel (MFR), Cow (FR), Meerkat (R), Goat, Goose (NR) |
+| 11:55 | **meller_salltt**: Fly-A-Pet Potion | **loiol1004**: Punk Pony, Green-Chested Pheasant ×2, Roadrunner |
+| 11:55 | **preppygirlyalt12**: Dango Penguins, Paint Sealer | **puppyplayz198**: Dango Penguins |
+| 11:55 | **xJI_CHx**: Cow (FR) | **4nciz**: Werewolf (FR), Glormy Leo (NR), Fly-A-Pet Potion |
+| 11:55 | **nikadance286**: Fairy Bat Dragon (FR), Aurora Fox (NFR), Royal Mistletroll, Husky (NFR), Harp Seal (NR) | **Kvammletitraketa**: Dalmatian (FR) |
+| 11:55 | **daniils140926**: Flamingo (FR) | **PH_HYPER**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×4 |
+| 11:55 | **Lilu2383**: Matcha Cat (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **drewsy234yolo**: Alpaca (FR) |
+| 11:55 | **anutik_awesome**: Cryptid (FR) | **AxinaplayzYt**: Evil Unicorn (FR) |
+| 11:55 | **Sofixiskiller**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×12 | **olddeathcore**: Turtle (FR) |
+| 11:55 | **0tohero_rahul**: Christmas Egg ×3, Unicorn Horn ×4, Aussie Egg ×3, Turtle (FR), Crocodile (FR) | **FaZeTysonF**: Owl |
+| 11:55 | **CMETAHA_8892**: Tiny Wings | **Yakkuji**: Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Ride-A-Pet Potion |
+| 11:55 | **FrostPixel5930**: Crystal Egg ×18 | **playcookieplay8576**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
