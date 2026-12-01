@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 04:31 UTC by the scrape workflow._
+_Updated 2026-12-01 04:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 04:31 UTC by the scrape workflow._
 | amvgg | 21 | 29,257 | 2026-12-01T04:30 |
 | elve | 21 | 7,037 | 2026-12-01T04:31 |
 
-## AMVGG completed trades: 93,277 total
+## AMVGG completed trades: 93,286 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 581 |
+| 2026-12-01 | 590 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 04:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:41 | **hhhauntedddd**: Rainbow Maker | **cazzy123abc**: Horse (MFR), Great Pyrenees (MFR), German Shepherd (MFR), English Sheepdog (MFR) |
+| 04:41 | **JulioDragonite**: Fly-A-Pet Potion ×6 | **AzamatR11**: Ride-A-Pet Potion ×11 |
+| 04:41 | **Rasmodi**: Ride-A-Pet Potion | **Babielily1**: Hooray Pink Mega Neon Paint |
+| 04:41 | **splagoogle**: Snow Monkey (MFR) | **valentinaajuwu**: Candicorn (NFR) |
+| 04:41 | **xvxvxvxvxlvxvx**: Goose (MFR), Elf Hat, Elf Shoes, Elf Bandana | **oooopppppaad**: Crow (FR), Balloon Unicorn (FR) |
+| 04:41 | **ERROR4043039**: Matcha Cat (FR), Matcha Cat, Black Widow (R), Ballet Swan, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **qx0will2**: Turtle (FR) |
+| 04:41 | **AlastorDanger**: Head Chef | **Sofyasha_Rbx523**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion |
+| 04:41 | **uskewjjw**: Alpaca (NFR), Winged Tiger (NFR), Ice Cream Cone Hat | **literallygummy**: Parrot (FR) |
+| 04:41 | **EricCasper**: Jellyfish (R), Harp Seal | **FusionAqua201240**: Hare (N) |
 | 04:30 | **sun_drench**: Sheeeeep (MFR) | **Lindaunicornio30990**: Cryptid |
 | 04:30 | **califxrmula**: Fly-A-Pet Potion, Ride-A-Pet Potion | **TornCuiped**: Angus Calf (MFR) |
 | 04:30 | **luvmi1w0k**: Ride-A-Pet Potion, Robot | **rrstockxadm**: Crystal Egg ×18 |
 | 04:30 | **hannibal_lecter19**: Fairy Bat Dragon (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **elvinjr88**: Cow (R) |
 | 04:30 | **soy_peludito**: Mermicorn (FR), Sea Slug, Invisible Wings, Midnight Wings, Netzooka, Giant Snowball, Pro Ghost Blaster, Heart Bow, Gold Fairy Crown, Bunny Ear Tiara, Purple Heart Glasses ×4, Picnic Basket, Halloween Evil Barrel Backpack | **princepa009**: Undead Jousting Horse (FR) |
 | 04:30 | **bestiexbaddies**: Peach Owl (R), Burger Bear ×2, Ninja Monkey (R), Chocolate Dutch Guinea Pig | **Pashok_q**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 04:30 | **cinnamonndoll**: Dire Wolf (N), Chihuahua | **gottloveemayaa**: Ride-A-Pet Potion |
-| 04:25 | **zayx0x0**: Candicorn (NR), Cherry-On-Top, Angel Wings | **Y0Y4LUV**: Hedgehog (FR) |
-| 04:25 | **The_Mery24**: 2D Kitty, Crystal Egg ×2 | **Hello_Kitty12876111**: Ride-A-Pet Potion |
-| 04:25 | **KenyaSharp**: Husky (R), Monkey Box | **Robline83**: Fly-A-Pet Potion ×2 |
-| 04:25 | **BlgBUNNS_NARUTO**: Chef Gorilla (R), Ladybug (N), Japanese Snow Fairy (N) | **Gabo_XD202**: Fly-A-Pet Potion |
-| 04:25 | **antilucqa**: Pain au Chat ×3 | **altaccrlszied**: Ride-A-Pet Potion |
-| 04:25 | **szoozin**: Strawberry Shortcake Bat Dragon (NFR), Spring Bunny Hood | **CosmicalvSprout**: Cryptid (FR), Munchkin Cat (R), Pupcicle, Harp Seal |
-| 04:25 | **Noodlegirl1001**: Elephant (NR), Hare (NR) | **smartes1230**: Bush Elephant (NFR) |
-| 04:25 | **Omar2002548**: Grave Owl (MR) | **7livux**: Cactus Friend (NR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
