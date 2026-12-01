@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 13:01 UTC by the scrape workflow._
+_Updated 2026-12-01 13:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 13:01 UTC by the scrape workflow._
 | amvgg | 21 | 37,368 | 2026-12-01T13:00 |
 | elve | 21 | 8,781 | 2026-12-01T13:01 |
 
-## AMVGG completed trades: 94,417 total
+## AMVGG completed trades: 94,478 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 1,721 |
+| 2026-12-01 | 1,782 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 13:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:00 | **Halimaxonjik1**: Ride-A-Pet Potion | **summerteigetje**: Modern Mansion |
-| 13:00 | **Isusycydooqjs**: Strawberry Shortcake Bat Dragon (FR) | **Mukomi1888**: Turtle (NFR) |
-| 13:00 | **youngmi363**: Fly-A-Pet Potion | **Beluga_cat184**: Nightmare Owl, Koi Carp, Indian Leopard, Tasmanian Devil, Pine Marten, Black Chow-Chow, Seagull |
-| 13:00 | **yumanera**: Kitty Bat (MR), Harp Seal (NFR), Spring Bunny Nose, Spring Bunny Feet, Ride-A-Pet Potion ×5 | **tradeadoptmealtacc**: Harp Seal (MFR) |
-| 13:00 | **yumanera**: Kitty Bat (MR), Harp Seal (NFR), Spring Bunny Nose, Spring Bunny Feet, Ride-A-Pet Potion ×5 | **tradeadoptmealtacc**: Harp Seal (MFR) |
-| 13:00 | **M4xophoneAMVGG**: Rainbow Maker, Chocolate Chip Bat Dragon (FR) | **L4dyBrav3DollphinRBL**: Haetyphoon (MFR) |
-| 13:00 | **peppeRBXx**: Cow (FR) | **XxxMila_xxx01**: Fairy Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×6 |
-| 13:00 | **foovva**: Turtle (FR) | **phoenixspotYT**: Kangaroo (FR), Frost Fury (FR) |
-| 13:00 | **Lulyta_0945**: Husky, Mrs. Whiskerpips (NR) | **Spongebobgivingbirth**: Pupcicle (N) |
-| 13:00 | **kittycake5550**: Kid Goat (M), Malaysian Tapir (M), Red Squirrel (MFR), Shrew (FR), Orange Butterfly (MFR), Groundhog, Banded Palm Civet (M), Dracula Fish (M), Chipmunk (MR), Penguin (MR), Ash Zebra (M), Matcha Cat (N), Lamb (NR) | **AvaCometfish961**: Evil Unicorn (FR) |
-| 13:00 | **ALTAMERANO10**: Strawberry Tortle (M) | **ADMTRADING72**: Strawberry Shortcake Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (FR) ×4, Cow (FR), Cow (R) |
-| 13:00 | **hugsformy_sisfinjaa**: Pupcicle ×4 | **rubyPRO_1298**: Christmas Spirit (MR) |
-| 13:00 | **Caveenx**: Pet Handler Pro Certificate | **koyonevl**: Ride-A-Pet Potion ×2 |
-| 13:00 | **LilyLOLMaster1211**: Werewolf (FR) | **Rryiiaaaoo**: Black Springer Spaniel (MFR) |
-| 13:00 | **WoWcup_cakeWoW**: Mini Pig (FR), Fairy Bat Dragon (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **DarinaP_14**: Cow (NFR) |
+| 13:11 | **anonz_01**: Fly-A-Pet Potion | **Ebere_lesile**: Biodome Home |
+| 13:11 | **nuggets0162**: Cow (FR), Pain au Chat ×6, Mr. Whiskerpips | **rurueirueiieoeo**: Kangaroo (NFR) |
+| 13:11 | **poordiors**: Crystal Egg ×6 | **Gacha_3356**: Retired Egg ×18 |
+| 13:11 | **kee4687**: Kiwi Kiwi ×2 | **avokado_6001**: Ride-A-Pet Potion |
+| 13:11 | **XiaoFaye1433**: Christmas Pudding Pup (MFR), Fairy Bat Dragon (R) | **BROIMBROKEAHHHHH**: Candicorn (MFR) |
+| 13:11 | **revzaos**: Sugar Glider (FR), Groundhog (R), Amami Rabbit (N), Fly-A-Pet Potion | **SpinsStars_8**: Cow (FR) |
+| 13:11 | **Riaaisaa**: Munchkin Cat, Pupcicle | **addmysecondaccount**: Toaster Hat |
+| 13:11 | **Lucifer_Kotik4**: Golden King Penguin (R) | **Restthethought**: Kiwi Kiwi |
+| 13:11 | **LiekeLuvsWillow**: Turtle (FR) | **the_gido9fan2**: Ride-A-Pet Potion ×12, Fly-A-Pet Potion ×6 |
+| 13:11 | **superkawai260108**: Strawberry Penguin, S'mores Raccoon (N), Ride-A-Pet Potion | **iiEvenstar**: Happy Duckling (MFR) |
+| 13:11 | **stasplay9074**: Ride-A-Pet Potion | **marketkaaa_11**: Crystal Egg ×18 |
+| 13:11 | **sha4rn4_21**: Super Saru (MFR) | **azxpredxtorn**: Ride-A-Pet Potion ×10, Fly-A-Pet Potion ×2 |
+| 13:11 | **Kvammletitraketa**: Rainbow Maker, Chihuahua | **AMYSV1B3X0**: Dalmatian (FR) |
+| 13:11 | **allotoi000**: Chocolate Chip Bat Dragon (FR), Dalmatian (FR) | **Madisonflower512**: Chocolate Chip Bat Dragon (NFR) |
+| 13:11 | **XxLipton_LemonxX**: Pet Handler Pro Certificate | **mati08proo**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
