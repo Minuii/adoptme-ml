@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 10:46 UTC by the scrape workflow._
+_Updated 2026-12-01 10:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 10:46 UTC by the scrape workflow._
 | amvgg | 21 | 35,182 | 2026-12-01T10:45 |
 | elve | 21 | 8,316 | 2026-12-01T10:46 |
 
-## AMVGG completed trades: 94,057 total
+## AMVGG completed trades: 94,083 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 1,361 |
+| 2026-12-01 | 1,387 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 10:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:45 | **doungkk**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 | **helloimfromamvorelve**: King Bee (NFR), Ninja Monkey (FR), Unicorn (FR), Sweetheart Rat (NR), Ghost Bunny (F), Golden Walrus (R), Red Squirrel (FR) |
-| 10:45 | **Dad_TheGamer528**: Admin Abuse Egg ×6 | **villatoro_17**: Scarebear Stroller |
-| 10:45 | **UnikittyQwQ_l**: Crystal Egg | **AlinaPrimaBalerina**: Paint Sealer |
-| 10:41 | **Callme_Mary45**: Crocodile | **Xxxxashhhh**: Fly-A-Pet Potion ×6 |
-| 10:41 | **FrostPixel5930**: Crystal Egg ×18 | **rurueirueiieoeo**: Ride-A-Pet Potion |
-| 10:41 | **Tiltedtyler2012**: Temple Friend (R), Alicorn (R), Count Slothula, Skelicorn ×4, Stray Cat Dragon ×2 | **hqapui**: Fly-A-Pet Potion |
-| 10:41 | **vmpiahs**: Strawberry Shortcake Bat Dragon (NFR), Fly-A-Pet Potion ×2 | **22medaa**: Strawberry Shortcake Bat Dragon (N) |
-| 10:36 | **sweet234925**: Silverback Gorilla (NFR) | **Babielily1**: Fairy Bat Dragon (FR) |
-| 10:36 | **Lheonna5**: Fly-A-Pet Potion | **shainikss**: Pet Handler Pro Certificate |
-| 10:36 | **jauzyp**: Catte | **Cattychiee**: Crystal Egg ×15 |
-| 10:36 | **Cmetanka14ca**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×12 | **Yamajyjopyvazelinov1**: Turtle (FR) |
-| 10:36 | **SunshineGurl_Yas**: Bakeneko (M), Gumball Caterpillar (N), Shiba Inu (N), White Choccybunny ×2 | **11kiradog**: Ride-A-Pet Potion |
-| 10:36 | **SunshineGurl_Yas**: Japanese Snow Fairy (M), Ghostly Cat (N) | **F_BestWw**: Ride-A-Pet Potion |
-| 10:36 | **Wregannn**: Haetyphoon ×9 | **Smileydreamx21**: Strawberry Shortcake Bat Dragon (FR) |
-| 10:36 | **rewpork**: Kiwi Kiwi ×16 | **yulia_12332145**: Fly-A-Pet Potion ×4 |
+| 10:55 | **prorabik_krytou**: Kangaroo (NFR), Cow (FR), Fairy Bat Dragon (FR) | **nuggets0162**: Fairy Bat Dragon (NFR), Christmas Egg, Flaming Fox (NFR), Pain au Chat (N) |
+| 10:55 | **jedesew_swag**: Water Rabbit | **robloxer_3614**: Binturong |
+| 10:55 | **ssherrbett**: Maine Coon (M), Seagull | **Beronika_40**: Fly-A-Pet Potion ×2 |
+| 10:55 | **Mason04onlyMaddiePar**: Haetyphoon | **RoseUg1**: Ride-A-Pet Potion ×5 |
+| 10:55 | **TulipPetal_1**: Magma Moose (FR), Sloth (FR), Evil Chickatrice (FR), Dragon (NFR), Capricorn (FR), Lavender Dragon (FR), Pangolin (M) | **doungkk**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Unicorn (FR) |
+| 10:55 | **AHECHKA123450**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 | **di44ri**: Pig (FR) |
+| 10:55 | **0Neizvestnost0**: Pupcicle (NFR) | **Yumi_Rose8**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 10:55 | **bunnilini**: Chocolate Chip Bat Dragon (MFR) | **xezviii**: Cabbit (MFR), Rainbow Maker |
+| 10:55 | **ira_main**: Kiwi Kiwi ×2 | **avakad_kilaka**: Ride-A-Pet Potion |
+| 10:55 | **ssherrbett**: Tanuki (N) | **L0STAN0N_Again**: Ride-A-Pet Potion |
+| 10:55 | **Yorkshire_2020**: Hedgehog (FR) | **alacorn13**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
+| 10:55 | **DES1R333333**: Bubblegeist (N), Ice Cube (N), Milk Choccybunny (N), Winter Doe (N) | **11kiradog**: Fly-A-Pet Potion |
+| 10:55 | **Lizzzazaaaaaaa**: Chihuahua ×17, Pain au Chat | **Valerie_12342**: Ride-A-Pet Potion ×5 |
+| 10:55 | **iiprxcelin**: Cabbit (NFR), Shark Puppy (NFR), Rainbow Maker ×2, Unicorn Horn ×2, Toaster Hat, Tiny Wings ×2 | **HaiiTchteru**: Cryptid (NFR), Angel Wings, Halo, 2022 Birthday Cupcake Shoes, Unicorn Backpack |
+| 10:55 | **HaiiTchteru**: Frosty Glow Mega Neon Paint | **fofolle_02**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
