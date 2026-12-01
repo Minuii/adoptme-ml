@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 22:26 UTC by the scrape workflow._
+_Updated 2026-12-01 22:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 22:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 74,662 | 2026-12-01T22:25 |
-| elve | 21 | 35,035 | 2026-12-01T22:25 |
+| amvgg | 21 | 74,925 | 2026-12-01T22:30 |
+| elve | 21 | 35,099 | 2026-12-01T22:31 |
 
-## AMVGG completed trades: 96,561 total
+## AMVGG completed trades: 96,586 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 3,966 |
+| 2026-12-01 | 3,991 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 22:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:25 | **Magic_1234nya**: Ride-A-Pet Potion ×2, Pain au Chat | **Lollipopprincesss2**: Dragonfruit Fox |
-| 22:25 | **Aggr0berlin**: Orange Betta Fish, Ox (M), Pandaguin Glooptodog (M) | **Fluffystar25719**: Scorching Kaijunior |
-| 22:25 | **SoftyGirl371**: Bubblegeist (N) | **LollipopMJF**: Ride-A-Pet Potion |
-| 22:25 | **desirevic**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
-| 22:25 | **Kirill719982**: Dalmatian (FR), Pink Cat, Chocolate Dutch Guinea Pig (N) | **sprinklelove159**: Hedgehog (FR) |
-| 22:25 | **sarahang3la**: Velocirooster (MFR) | **Auds191102**: Fallow Deer (MFR) |
-| 22:25 | **bluethinga**: Mini Pig (R), Flamingo (FR) ×2, Kangaroo (FR), Hot Doggo, Goat (R), Leopard Cat (MR) | **sleepy_s0ren**: Jellyfish (MFR) |
-| 22:25 | **m1lxnav**: Ride-A-Pet Potion | **Thesheeeeesh_god**: Shadow Dragon Animated Sticker |
-| 22:25 | **LiekeLuvsWillow**: Fly-A-Pet Potion ×2 | **Buymh**: Pain au Chat ×14 |
-| 22:25 | **BALLERINA_EMI**: Paint Sealer ×18 | **eyeofrahismymom**: Ride-A-Pet Potion |
-| 22:25 | **artem_rbz18**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **vivisampa10**: Arctic Dusk Dragon (FR) |
-| 22:25 | **ekitten9934**: Cherry-On-Top, Rain Cloud Hat ×2, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **kdkejwjsjd**: Goose (R), Alpaca |
-| 22:25 | **natesctrl**: Fly-A-Pet Potion, Ride-A-Pet Potion | **23ironn**: Unicorn Backpack |
-| 22:25 | **sIowregretss**: Cryptid (FR), Undead Jousting Horse (FR) | **s1nfularix**: Arctic Reindeer (FR), Goat (NFR), Slime (NR), Honey Badger (NFR), Jester Dragon, Border Collie, Glormy Hound (N), Wild Boar |
-| 22:25 | **Lilythequeeen223**: Strawberry Shortcake Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (FR) ×2, Fairy Bat Dragon (FR) | **adoptmeplayerhi10**: Owl (FR) |
+| 22:30 | **Santan0chka**: Kangaroo (FR) | **Aryoonda67**: Crocodile (R), Fly-A-Pet Potion ×3 |
+| 22:30 | **erina_dibra**: Hedgehog (FR) | **QUliaka**: Cow (NFR) |
+| 22:30 | **kayzilea**: Sabertooth ×2, Wyvern ×2, Halloween Blue Scorpion (N), Snorgle (N) | **LAHNLAHNLAHN**: Ride-A-Pet Potion |
+| 22:30 | **vvn1meow**: Fly-A-Pet Potion ×2 | **un_random84**: Spring Bunny Hood |
+| 22:30 | **Hellomyfriends1679**: Moose Calf (MFR), Arctic Dusk Dragon (NR), Rainbow Dragon (NFR), Glyptodon (MFR) | **Addmymainpls2332**: Puffin (MFR) |
+| 22:30 | **rosekerline**: Parrot (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 | **JustMeYito**: Farm Egg, 2022 Birthday Cake, Mini Pig (R), Cow (R) |
+| 22:30 | **Angi_2oo7**: Haetyphoon (MFR) | **JustMeYito**: Mini Pig (NFR) |
+| 22:30 | **Animedefense152**: Diamond Egg, Golden Egg, Dire Stag, Diamond Mahi Mahi, Oakee Wizard, Gold Circle Glasses | **TheEndlessFlower**: Fly-A-Pet Potion |
+| 22:30 | **keiiwwq**: Cow (FR), Quokka (M) | **vincelft0**: Chocolate Chip Bat Dragon (FR) |
+| 22:30 | **jayleeni1234**: Velocirooster | **vincelft0**: Field Mouse |
+| 22:30 | **elproXD_7v7**: Hooray ×2 | **laserlucafeboy**: Ride-A-Pet Potion |
+| 22:30 | **D8RYY**: Cow (FR) | **pouvvwa123456**: Fly-A-Pet Potion ×18 |
+| 22:30 | **st4rr_drexm16**: Royal Corgi (NR), Groundhog (FR) | **xhttpsxD**: Border Collie |
+| 22:30 | **lolo_gils**: Border Collie, Chicken (NFR) | **xhttpsxD**: Groundhog (NFR) |
+| 22:30 | **iiStxberryMilkx**: Cryptid (NFR), Cabbit, Unicorn Horn ×2, Propeller Hat, Pancake Stack, Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **W1NT3R_991224**: Cabbit (MFR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
