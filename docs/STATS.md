@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 10:01 UTC by the scrape workflow._
+_Updated 2026-12-01 10:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 10:01 UTC by the scrape workflow._
 | amvgg | 21 | 34,508 | 2026-12-01T10:00 |
 | elve | 21 | 8,160 | 2026-12-01T10:01 |
 
-## AMVGG completed trades: 93,943 total
+## AMVGG completed trades: 93,976 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 1,247 |
+| 2026-12-01 | 1,280 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 10:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:55 | **Valerie_12342**: Ride-A-Pet Potion ×2, Sloth, Koi Carp, Japanese Snow Fairy (N) | **sweetcandycinamonn**: Propeller Hat |
-| 09:55 | **Manga11998**: Hopbop (M) | **Valerie_12342**: Ride-A-Pet Potion |
-| 09:55 | **L_person21**: Fly-A-Pet Potion ×4 | **Claww9Pow3rR25**: Ride-A-Pet Potion ×9 |
-| 09:55 | **phoenixspotYT**: Mini Pig (FR), Munchkin Cat | **Mimismila8**: Turtle (NFR) |
-| 09:55 | **Jasmineast081**: Fairy Bat Dragon (R) | **Adoptic2**: Turtle (FR) |
-| 09:55 | **L_person21**: Fly-A-Pet Potion ×7 | **Claww9Pow3rR25**: Ride-A-Pet Potion ×15 |
-| 09:55 | **Marwaxadoptme**: Cuddly Candle (NR) | **Restthethought**: Pancake Stack |
-| 09:55 | **wolf20302035**: Flamingo (R), Lion (FR), Pig, Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **minilifealu**: Turtle (NFR) |
-| 09:55 | **Japvaxx**: Fly-A-Pet Potion ×15, Ride-A-Pet Potion ×3 | **safiqa99**: Peppermint Penguin (FR) |
-| 09:55 | **C0PHYAK**: Ride-A-Pet Potion ×17 | **safiqa99**: Kangaroo (FR) |
-| 09:55 | **kissingthevoid**: Jester Dragon (NFR), Turtle (FR) | **enokipiki**: Strawberry Shortcake Bat Dragon (FR) |
-| 09:55 | **wonheexiie**: Evil Rock | **r0mmul4s**: Quokka |
-| 09:55 | **JAJAJAN9199**: Evil Unicorn (FR), Turtle (NFR), Turtle, Mini Pig (FR), Kangaroo (NFR), Cow (FR), Cow (R), Kangaroo (FR) ×2, Polar Bear (MFR), Lion Cub (NFR), Elephant, Unicorn Horn, Tiny Wings, Munchkin Cat, Lion Cub, Arctic Fox (R), Ride-A-Pet Potion | **Iriziko**: Owl (NFR) |
-| 09:55 | **Zombx1ee**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6 | **katya2009ka**: Munchkin Cat (FR) |
-| 09:55 | **fenix085L**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
+| 10:11 | **nika_lovee12**: Jellyfish (FR), Tarsier (MR), Christmas Pudding Pup, Tortuga de la Isla (R), Jester Dragon (R) | **mazellowwyay**: Cow (FR) |
+| 10:11 | **pinkysworn**: Dragonfruit Fox, Fly-A-Pet Potion, Ride-A-Pet Potion | **aiiquicid**: Ring-Tailed Lemur |
+| 10:11 | **faikubjotch**: Pink Betta Fish (M) | **RoseUg1**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 10:11 | **l_i8ra7**: Fly-A-Pet Potion ×2 | **karas_mihail**: Meerkat (R) |
+| 10:11 | **HyperGrip2184**: Albino Monkey (FR), Pink Cat (FR), Latte Kitsune, Ride-A-Pet Potion | **splead565**: Fairy Bat Dragon (FR) |
+| 10:11 | **Lolxdbraez**: Balloon Unicorn (FR) | **TrueGemz**: Caterpillar (MFR) |
+| 10:06 | **MochiMilki_yt**: Ice Wolf (MFR) | **Clxidia_457**: Koi Carp (MFR), Chihuahua (M), Shiver Wolf (M), Dire Wolf (MFR), Ghost Bunny (NFR), Beluga Whale (MFR), Dango Penguins, Chocolate Dutch Guinea Pig (R) |
+| 10:06 | **sjkshwiei**: Latte Kitsune (N) | **hiyuki_404**: Pig (FR) |
+| 10:06 | **marianka_021**: Strawberry Shortcake Bat Dragon (FR), Dango Penguins (MR), S'mores Raccoon (N), Spring Bunny Hood, Skelicorn (MR) | **4olandd**: Cryptid |
+| 10:06 | **sjkshwiei**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×3 | **artemihhx**: Arctic Fox (FR) |
+| 10:06 | **Uquewyraursutsiydpug**: Unicorn Horn, 2022 Birthday Cupcake Shoes | **FruitcakeSEALS**: Toaster Hat, Fly-A-Pet Potion, 2022 Birthday Party Hat |
+| 10:06 | **Ethernaces**: Stray Cat Dragon ×8 | **heladitoooUnU**: Ride-A-Pet Potion |
+| 10:06 | **Auds191102**: Hooray Pink Mega Neon Paint | **qO_Opli**: Amethyst Skies Mega Neon Paint |
+| 10:06 | **Kuinixz**: Chihuahua ×3 | **leonesssihjunhennn**: Chocolate Dutch Guinea Pig |
+| 10:06 | **Milkachka9998**: Parrot (FR), Frost Fury (FR) | **hillpis88**: Balloon Unicorn (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
