@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 21:31 UTC by the scrape workflow._
+_Updated 2026-12-01 21:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 21:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 71,491 | 2026-12-01T21:30 |
-| elve | 21 | 31,562 | 2026-12-01T21:31 |
+| amvgg | 21 | 72,071 | 2026-12-01T21:41 |
+| elve | 21 | 32,335 | 2026-12-01T21:40 |
 
-## AMVGG completed trades: 96,392 total
+## AMVGG completed trades: 96,420 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 3,797 |
+| 2026-12-01 | 3,825 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 21:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:30 | **Lol_lolxdb**: Alpaca | **myxxmi**: Jekyll Hydra |
-| 21:30 | **Lol_lolxdb**: Arctic Fox (R), Phantom Dragon (FR) | **w1w1w_1010**: Crocodile (FR) |
-| 21:30 | **Lol_lolxdb**: Alpaca | **myxxmi**: Jekyll Hydra |
-| 21:30 | **darkknight_7681**: Strawberry Tortle ×13, Fly-A-Pet Potion | **Ob3sityPhobia**: Frost Dragon (FR) |
-| 21:30 | **RayJoy44**: Pupcicle (M), Chameleon (MR), Golden Chow-Chow (MFR), Hawk (MFR) | **biq_at222**: Arctic Dusk Dragon (MFR) |
-| 21:30 | **Pidilypops2nd**: Mini Pig (FR) | **PugpunterZev**: Aurora Fox (NFR), 2022 Birthday Party Horn, Sushi Penguin (NR) |
-| 21:30 | **KennedyHilfiger**: Invisible Wings | **0o0Username0o0**: Ride-A-Pet Potion |
-| 21:30 | **Puppylover227331**: Fly-A-Pet Potion | **1tsbraii**: Ride-A-Pet Potion ×2 |
-| 21:30 | **v6mpireeee**: Kangaroo (R) | **vlados_krash**: Fly-A-Pet Potion ×9 |
-| 21:30 | **Summer_pookie11**: Matcha Cat (NR) | **cvvxsen**: Cabbit |
-| 21:30 | **Altacct3_3**: Owlbear (MFR) | **salman_SAD123**: Goose (FR) ×2, Tiny Wings, Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 21:30 | **Skygui777**: Goose (FR), Crocodile | **fairylih**: Strawberry Shortcake Bat Dragon (FR) |
-| 21:30 | **daanz2**: Kitty Biscuit, Count Slothula, Mochi Meow | **anneth1801**: Ride-A-Pet Potion |
-| 21:30 | **poke_balz**: Crimson Heatwave Mega Neon Paint | **Aslie_17**: Ride-A-Pet Potion |
-| 21:30 | **AseesCr7GoesBoom**: Strawberry Tortle ×18 | **diego20731**: Giraffe (FR) |
+| 21:41 | **Wolfie4567ty**: Arctic Fox (FR) | **Fenik_Play123**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 |
+| 21:41 | **Probaly_human**: Rain Cloud Hat | **heartlesl0ve**: Giant Cheetah Mount |
+| 21:41 | **ssceneury**: Axolotl (MFR), Ram (MFR), Red Squirrel (MFR) | **wuw_alfo**: Chocolate Dutch Guinea Pig (MFR), Kangaroo (FR), Dragonfruit Fox, Majestic Pony, Unicorn |
+| 21:41 | **misswoodhouseyear1**: Royal Corgi (MR), Ride-A-Pet Potion | **uralexkz**: Peppermint Penguin, Royal Moon Egg, Pony Box ×4 |
+| 21:41 | **gator_Gus**: Lionfish (N), Blue Betta Fish (N) | **Dimitri23194**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 21:41 | **1tsbraii**: Ride-A-Pet Potion ×2 | **Baba_klava2015**: Fly-A-Pet Potion |
+| 21:41 | **BlackCatNuri**: Lava Dragon (F), Golden Rat | **XSad_CharaX**: Jester Dragon |
+| 21:41 | **AnitaGame08**: Fly-A-Pet Potion ×4 | **vxd1on**: Arctic Fox |
+| 21:41 | **lovealleycats**: Fossil Egg | **alilaloutre200828**: Ride-A-Pet Potion |
+| 21:41 | **Crystal_andLisa**: Fly-A-Pet Potion, Ride-A-Pet Potion | **werssi_4**: Kitsune (NFR) |
+| 21:41 | **kwan_kwanny01**: Monkey King (FR), Albino Monkey (FR) | **Loveflowers871**: Strawberry Shortcake Bat Dragon (FR) |
+| 21:41 | **preppygurl_787**: Munchkin Cat (MR), Unicorn Backpack, Pancake Stack, Fly-A-Pet Potion, Ride-A-Pet Potion | **disparadact**: Orchid Butterfly (FR) |
+| 21:41 | **Sealeoxs**: Rain Cloud Hat, Hare (NFR), Moose Calf (NR), Fly-A-Pet Potion | **oooopppppaad**: Dragonfruit Fox (MFR) |
+| 21:41 | **mamyy_344**: Pig (R), Kangaroo (FR) | **Sae_Rin2224**: Fairy Bat Dragon (FR) |
+| 21:41 | **soficaramelito890**: Evil Unicorn (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Sae_Rin2224**: Strawberry Shortcake Bat Dragon (FR), Candicorn (NFR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
