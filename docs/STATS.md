@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 00:41 UTC by the scrape workflow._
+_Updated 2026-12-01 00:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 00:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 25,338 | 2026-12-01T00:30 |
-| elve | 21 | 6,134 | 2026-12-01T00:31 |
+| amvgg | 21 | 25,612 | 2026-12-01T00:45 |
+| elve | 21 | 6,204 | 2026-12-01T00:46 |
 
-## AMVGG completed trades: 92,799 total
+## AMVGG completed trades: 92,823 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 103 |
+| 2026-12-01 | 127 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 00:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:36 | **sukiqia**: Stray Cat Dragon (M) | **puchainela77**: Quokka (N) |
-| 00:36 | **Rqs1ee**: Ring-Tailed Lemur (MFR), Matcha Cat, Spring Bunny Nose | **sleepy_s0ren**: Owlbear (MFR) |
-| 00:36 | **picucurt123456**: Owl (FR), Giant Panda (FR), Siamese Cat (MFR), Kangaroo (FR) | **omeIody**: Owl (NFR) |
-| 00:36 | **Benutzername3707**: Vanilla Penguin (NFR) | **BlueSakura9310**: Copycat, Fly-A-Pet Potion |
-| 00:36 | **soisomin**: Peppermint Penguin, Fairy Bat Dragon (FR), Candicorn | **niasha_bestiee**: Dalmatian (FR) |
-| 00:36 | **Will0w_LIGHT2021**: Frost Dragon (FR), Aurora Fox (MFR), Dalmatian (FR), Zombie Buffalo (FR), Jester Dragon (R) | **podotrain**: Frost Unicorn (MFR), Vampire Dragon (MFR), Copycat (MFR) |
-| 00:36 | **katkit1625**: Ballet Swan (MFR), Pancake Stack | **kaylamicmi**: Sugar Glider (NFR) |
-| 00:36 | **B282728**: Peachick (M), Dango Penguins (R) | **holixd489632**: Copycat |
-| 00:36 | **Berryavenueslag**: Siamese Cat (MFR), Halo, Hot Doggo (FR) | **L17LYR0S3**: Owl (FR) |
-| 00:36 | **No_R3gretz**: Majestic Pony (MFR), Jousting Horse (MFR) | **GrindAccount_N1**: Haetyphoon ×15, Ride-A-Pet Potion |
-| 00:36 | **RainBOW_Vam47**: Aviator Hat, Coyote (N) | **laurenn_133**: Fly-A-Pet Potion |
-| 00:36 | **xlovelymar**: Haetyphoon ×2, Jousting Horse (R), Rainbow Dragon (NR) | **JustMeYito**: Unicorn Horn |
-| 00:36 | **dollmiun**: Phantom Dragon (R), Dragonfruit Fox | **0_1Kittens**: Head Chef |
-| 00:36 | **muylliiw**: Purrowl, Eggnog Hare, Zeopod, Monkey, Clover Cow | **CATLOVEAR90**: Gemstone Egg |
-| 00:36 | **lorena328223**: Ancient Dragon, Ginger Cat ×2, Mochi Meow, Cold Cube, Frozen Penguin, Red Panda, Toucan ×2, Unicorn Ducky ×2, Blue Jay, Capuchin Monkey, Ghost Wolf, Tarsier, Kaijunior (N), Kelp Crewmate ×2 | **Shehatesme420**: Ride-A-Pet Potion |
+| 00:45 | **Enggg0420**: Dragonfruit Fox | **SZAismyworld0**: Ride-A-Pet Potion ×3 |
+| 00:45 | **qeruigo**: Hooray | **Kitty_1b**: Paint Sealer ×7 |
+| 00:45 | **meowgirlava**: Crow (FR), Platypus (MFR) | **omeIody**: Owl (FR) |
+| 00:45 | **t0xlc_w4st3e**: Haetae (FR), Fairy Bat Dragon (FR), Siamese Cat | **z1_u1**: Balloon Unicorn (FR) |
+| 00:45 | **maxioro_135**: Dalmatian | **karakyla20**: Jekyll Hydra (R), Siamese Cat (FR), Aurora Fox (FR), Puffin (FR) |
+| 00:45 | **paldoalways34**: Pupcicle (MR), Nutcracker Squirrel (NR) | **Happy_Dairz**: Dango Penguins (NFR) |
+| 00:45 | **Geigekbsoh**: Bat Dragon (FR) ×3, Frost Dragon (FR) | **Angelbruh701**: Shadow Dragon (MFR) |
+| 00:45 | **Eugenia873**: Chocolate Chip Bat Dragon (FR) | **apple_juiceybox**: Shark Puppy, Rain Cloud Hat, Bathtub, Teddy Skele, Horse And Carriage, Shooting Star Board, Pet Handler Pro Certificate |
+| 00:45 | **Snickers_prodigy**: Pain au Chat ×4 | **l0v3y0u_o**: Ride-A-Pet Potion |
+| 00:45 | **iiiiSunnyvibesiiii**: Snow Owl (FR) | **Navilolp**: Unicorn |
+| 00:45 | **sssssalll1**: Strawberry Tortle (R) | **wonheexiie**: Candicorn (FR), Harp Seal (N), Fly-A-Pet Potion, Moon Rabbit, Bunny Swirl (N) |
+| 00:45 | **lorena328223**: Glormy Crab, Fire Stallion, Starfish ×4, Shiba Inu, Tan Chow-Chow ×2, Sloth, White Choccybunny (N), Angus Cow (N), Ranger Beaver | **abbyissocool_lol**: Ride-A-Pet Potion |
+| 00:45 | **DamienTrade**: Giraffe (NFR), Mini Pig (MFR), Goose (MFR), Candyfloss Chick (MFR) | **Rarajajarara**: African Wild Dog (MFR), Unicorn Horn |
+| 00:45 | **Darknesskiller2504**: Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **Edgar_vega0**: Haetyphoon |
+| 00:45 | **Lilsx10x**: Swan (MFR) | **cutestbrunettes**: Slime (MFR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
