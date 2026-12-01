@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 04:41 UTC by the scrape workflow._
+_Updated 2026-12-01 04:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 04:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 29,257 | 2026-12-01T04:30 |
-| elve | 21 | 7,037 | 2026-12-01T04:31 |
+| amvgg | 21 | 29,485 | 2026-12-01T04:45 |
+| elve | 21 | 7,107 | 2026-12-01T04:46 |
 
-## AMVGG completed trades: 93,286 total
+## AMVGG completed trades: 93,304 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 590 |
+| 2026-12-01 | 608 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 04:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:41 | **hhhauntedddd**: Rainbow Maker | **cazzy123abc**: Horse (MFR), Great Pyrenees (MFR), German Shepherd (MFR), English Sheepdog (MFR) |
-| 04:41 | **JulioDragonite**: Fly-A-Pet Potion ×6 | **AzamatR11**: Ride-A-Pet Potion ×11 |
-| 04:41 | **Rasmodi**: Ride-A-Pet Potion | **Babielily1**: Hooray Pink Mega Neon Paint |
-| 04:41 | **splagoogle**: Snow Monkey (MFR) | **valentinaajuwu**: Candicorn (NFR) |
-| 04:41 | **xvxvxvxvxlvxvx**: Goose (MFR), Elf Hat, Elf Shoes, Elf Bandana | **oooopppppaad**: Crow (FR), Balloon Unicorn (FR) |
-| 04:41 | **ERROR4043039**: Matcha Cat (FR), Matcha Cat, Black Widow (R), Ballet Swan, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **qx0will2**: Turtle (FR) |
-| 04:41 | **AlastorDanger**: Head Chef | **Sofyasha_Rbx523**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion |
-| 04:41 | **uskewjjw**: Alpaca (NFR), Winged Tiger (NFR), Ice Cream Cone Hat | **literallygummy**: Parrot (FR) |
-| 04:41 | **EricCasper**: Jellyfish (R), Harp Seal | **FusionAqua201240**: Hare (N) |
-| 04:30 | **sun_drench**: Sheeeeep (MFR) | **Lindaunicornio30990**: Cryptid |
-| 04:30 | **califxrmula**: Fly-A-Pet Potion, Ride-A-Pet Potion | **TornCuiped**: Angus Calf (MFR) |
-| 04:30 | **luvmi1w0k**: Ride-A-Pet Potion, Robot | **rrstockxadm**: Crystal Egg ×18 |
-| 04:30 | **hannibal_lecter19**: Fairy Bat Dragon (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **elvinjr88**: Cow (R) |
-| 04:30 | **soy_peludito**: Mermicorn (FR), Sea Slug, Invisible Wings, Midnight Wings, Netzooka, Giant Snowball, Pro Ghost Blaster, Heart Bow, Gold Fairy Crown, Bunny Ear Tiara, Purple Heart Glasses ×4, Picnic Basket, Halloween Evil Barrel Backpack | **princepa009**: Undead Jousting Horse (FR) |
-| 04:30 | **bestiexbaddies**: Peach Owl (R), Burger Bear ×2, Ninja Monkey (R), Chocolate Dutch Guinea Pig | **Pashok_q**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 04:45 | **dereckpr12**: Pig | **tingsMum**: Ride-A-Pet Potion ×8 |
+| 04:45 | **HEARTS4_MELAINE**: Fly-A-Pet Potion | **dr1foreman**: Pet Handler Pro Certificate |
+| 04:45 | **TMDung20**: Crow (FR) | **reality_sparkles**: Arctic Reindeer (FR) ×3 |
+| 04:45 | **aavqaii**: Candy Hare (MFR) | **narwhalslov**: Royal Corgi (MFR) |
+| 04:45 | **puchainela77**: Undead Jousting Horse (FR), Sheeeeep (R), Fly-A-Pet Potion ×2, Pet Handler Pro Certificate | **MaxSpeeeed**: Turtle (NFR) |
+| 04:45 | **puchainela77**: Frosty Glow Mega Neon Paint, Binturong | **Valen84532**: Pink Cat Ear Headphones |
+| 04:45 | **roblox_user_8676283275**: Ballet Swan (MFR), Ice Cream Hermit Crab (MFR), Fallow Deer (NFR) | **LEODAGOATT710**: Sugar Axolotl (MFR) |
+| 04:45 | **xxl0vexX5**: Undead Jousting Horse (FR), Hot Doggo (FR), Polar Bear, Fly-A-Pet Potion | **xx_sunny2003**: Dalmatian (FR) |
+| 04:45 | **InxversedTimeiix**: Christmas Pudding House | **itzxer_NYA0**: Ride-A-Pet Potion |
+| 04:45 | **bt21_army773**: Siamese Cat (R), Cotton Candy Hat, Count Slothula, Unicorn, Angus Calf | **Snxwllie**: Zombie Buffalo (NFR) |
+| 04:45 | **elproXD_7v7**: Pain au Chat ×6 | **viibinxabby**: Fly-A-Pet Potion |
+| 04:45 | **v4niiela**: Ride-A-Pet Potion ×2 | **Iobotomyd**: Storm Condor (M) ×5 |
+| 04:45 | **BHTN_CANXRE**: Red Panda (M) | **Fluffbxiii25**: Ride-A-Pet Potion |
+| 04:45 | **iaMatthieu1**: Cow (R) | **yoncha77**: Moonbeam Peacock, Christmas Pudding Pup (FR), Christmas Pudding Pup, Caelum Cervi, Ring-Tailed Lemur (R) |
+| 04:45 | **RainBOW_Vam47**: Jester Dragon (NFR), Yule Log Dog (NFR), Hamster | **XOU1Y**: Fairy Bat Dragon (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
