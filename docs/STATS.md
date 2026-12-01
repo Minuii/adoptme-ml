@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 07:11 UTC by the scrape workflow._
+_Updated 2026-12-01 07:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 07:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 31,667 | 2026-12-01T07:00 |
-| elve | 21 | 7,531 | 2026-12-01T07:01 |
+| amvgg | 21 | 31,909 | 2026-12-01T07:15 |
+| elve | 21 | 7,558 | 2026-12-01T07:15 |
 
-## AMVGG completed trades: 93,584 total
+## AMVGG completed trades: 93,589 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 888 |
+| 2026-12-01 | 893 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,11 @@ _Updated 2026-12-01 07:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:15 | **Yzoox7**: St Bernard (N), Toasty Red Panda ×3, Snowball Pug ×3, Ginger Cat ×11 | **prun_es**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 07:15 | **skyeszhi**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **Lorenlsalone**: Balloon Unicorn (FR) |
+| 07:15 | **sswadi**: Cow, Dragonfruit Fox (FR) | **5689kgf02**: Munchkin Cat (NR), Polar Bear (FR) |
+| 07:15 | **LeenHF02**: Flash Weasel (NFR), Ride-A-Pet Potion ×4 | **TheOfficialAesthetic**: Fairy Bat Dragon (FR) |
+| 07:15 | **sadlostbunnie**: Pain au Chat, Chihuahua ×3 | **ItsSunMan**: Ride-A-Pet Potion |
 | 07:11 | **goblincore_emor**: Fallow Deer | **ObviousCicada5874**: Ride-A-Pet Potion ×5 |
 | 07:11 | **l_i8ra7**: Fly-A-Pet Potion | **RAFA90938**: Horse (R), Mushroom Friend (R), Ladybug (R) |
 | 07:11 | **Elmasinsano_392**: Lamb (R) | **LYIZA_1976**: Fly-A-Pet Potion |
@@ -49,11 +54,6 @@ _Updated 2026-12-01 07:11 UTC by the scrape workflow._
 | 07:11 | **HangManHannah98**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **jungliis**: Chinese Lantern |
 | 07:11 | **WhiteBoy19**: Bee (MFR) | **wths1n**: Ride-A-Pet Potion ×4 |
 | 07:06 | **PandaWarsPlayz**: Dalmatian (NFR) | **Hiimassr**: Parrot (FR) |
-| 07:06 | **ugor1985**: Crow (FR), Pineapple Owl (NFR) | **Hiimassr**: Parrot (FR) |
-| 07:06 | **AltDavidOo**: Parrot (FR), Strawberry Shortcake Bat Dragon (FR), Turtle (NFR) | **Hiimassr**: Frost Dragon (FR) |
-| 07:06 | **ALTACCOUNTTT435**: Crystal Egg ×15 | **Leopard_Yopr**: Ride-A-Pet Potion |
-| 07:06 | **shirokumahetestcount**: Koi Carp (MR) | **wths1n**: Ride-A-Pet Potion ×5 |
-| 07:06 | **sonosuoradaunpo**: Zombie Wolf (M) | **CACTU5Man**: Strawberry Tortle |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
