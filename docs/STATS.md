@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 03:56 UTC by the scrape workflow._
+_Updated 2026-12-01 04:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 03:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 28,522 | 2026-12-01T03:45 |
-| elve | 21 | 6,892 | 2026-12-01T03:46 |
+| amvgg | 21 | 28,773 | 2026-12-01T04:00 |
+| elve | 21 | 6,965 | 2026-12-01T04:01 |
 
-## AMVGG completed trades: 93,216 total
+## AMVGG completed trades: 93,226 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 520 |
+| 2026-12-01 | 530 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 03:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:00 | **CYB3R_S0ULZZZ**: Snowball Pug (M) | **Lekssa**: Bloodhound (M) |
+| 04:00 | **jebiilerium**: Cow (R) | **bigmacburger_0**: Chihuahua (M) ×5 |
+| 04:00 | **lHisashi**: Undead Jousting Horse (R) | **MaxSpeeeed**: Kangaroo (R), Fly-A-Pet Potion, Albino Monkey (FR) |
+| 04:00 | **Hungry_Sleppy**: Blazing Lion (FR), Turtle (FR), Frostbite Bear | **dawg1723**: Diamond Butterfly, Winged Tiger (FR), Cryptid (FR) |
+| 04:00 | **Omar2002548**: Copycat (N), Rubber Ducky ×17 | **plssnomore**: Copycat (N) |
+| 04:00 | **rosez29099**: Golden Ladybug (MFR), Peach Owl (MFR), Sunglider (MFR), Chihuahua (MFR) | **Moticia20**: Cheetah (MFR) |
+| 04:00 | **tomoeeew**: Tuxedo Cat (NFR) | **C0xrbin**: Ride-A-Pet Potion ×5 |
+| 04:00 | **Viphiel**: Giant Panda (NFR), Black Macaque (M) | **1vkx3**: African Wild Dog (NFR), Turtle (FR), Cow (FR) |
+| 04:00 | **yomoiki**: Peppermint Penguin (FR), 2022 Birthday Cake, Unicorn Horn, Spring Bunny Hood, Spring Bunny Feet, Candyfloss Mega Neon Paint, Cotton Candy Hat | **Lavee_gamer**: Dalmatian (R), Santa Hat |
+| 04:00 | **Yukiwarui**: Frost Dragon (FR), Balloon Unicorn (R) ×2, Balloon Unicorn, Hare (N), Hare, Toaster Hat, Rain Cloud Hat | **0vgreen**: Bat Dragon (FR) |
 | 03:56 | **MaxSpeeeed**: Albino Monkey (FR), Crocodile, Sheeeeep (R), Ride-A-Pet Potion | **chocobutterkizz**: Undead Jousting Horse (FR) |
 | 03:56 | **magicaldoctors**: Great Pyrenees (MFR), Snowball Pet (NFR) | **FoxyChanU3U**: Peacock (MFR) |
 | 03:56 | **Thefouroses**: Candyfloss Chick (FR), Unicorn Horn | **den9ial**: 2022 Birthday Party Hat, 2022 Birthday Party Horn |
 | 03:56 | **Skyblockpro12Yt**: Emberlight (N) | **Elmasinsano_392**: Fly-A-Pet Potion |
 | 03:56 | **Lovely_bug123458**: Strawberry Tortle, Jester Dragon (N), Unicorn (N), Unicorn | **fox_100l**: Chocolate Chip Bat Dragon (FR) |
-| 03:56 | **xMateoX2009XproX**: Haetae (FR), Turtle (FR) | **Jorge4985**: African Wild Dog (FR) |
-| 03:56 | **JstArtemis**: Fly-A-Pet Potion, Cake Friend | **xMateoX2009XproX**: Ram, German Shepherd |
-| 03:51 | **T0XIC_ANG13**: Galapagos Sea Lion (M), Snowball Pug | **Safina0826**: Leopard Cat |
-| 03:51 | **AltForGgg1**: Ballet Swan (MFR), Ballet Swan (MR) | **BhaabieeRaaii**: Parrot (FR) |
-| 03:51 | **aw3_www**: Copycat (N) | **yeetimaheadout7**: Werewolf |
-| 03:51 | **agyhxttrxp3**: Candicorn (R) | **Deamh_1**: Ride-A-Pet Potion ×15 |
-| 03:51 | **J0N4TH4NS_WRLD**: Giant Panda (FR), Cryptid (FR), Copycat (R), Haetyphoon, Dango Penguins (N), Dragonfruit Fox (N) | **lupoouu2**: Frost Dragon (FR) |
-| 03:51 | **pinponkgoku2**: Dragonfruit Fox ×4 | **jxylvvvvvv**: Toaster Hat |
-| 03:51 | **JAJAJAN9199**: Halloween White Ghost Dragon (MFR), Mini Pig (FR), Toucan (MR), Ride-A-Pet Potion ×2 | **anyonecanwish**: Evil Unicorn (FR) |
-| 03:51 | **Ira_20086**: Ride-A-Pet Potion | **Sofem319**: Mr. Whiskerpips ×2 |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
