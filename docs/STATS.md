@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 16:26 UTC by the scrape workflow._
+_Updated 2026-12-01 16:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 16:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 49,414 | 2026-12-01T16:26 |
-| elve | 21 | 13,043 | 2026-12-01T16:25 |
+| amvgg | 21 | 49,818 | 2026-12-01T16:30 |
+| elve | 21 | 13,128 | 2026-12-01T16:31 |
 
-## AMVGG completed trades: 95,146 total
+## AMVGG completed trades: 95,165 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 2,551 |
+| 2026-12-01 | 2,570 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 16:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:26 | **GeneralPatrick_14**: Cow (FR) | **14univorny**: Strawberry Shortcake Bat Dragon (FR) |
-| 16:26 | **Bubblesby_bailey1234**: Fly-A-Pet Potion, Royal Egg ×4 | **Irinka717**: Ride-A-Pet Potion ×2 |
-| 16:26 | **ArdaEOYT**: Chocolate Chip Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (FR), Mr. Whiskerpips (MR) ×2, Solaris (NFR), Caelum Cervi (R), Irish Elk (MR) | **sigmaizzmailovvvv2**: Emperor Gorilla (MFR) |
-| 16:26 | **ArdaEOYT**: Ballet Swan (N), Kangaroo (FR), Strawberry Tortle, Turtle (FR) | **MageoGamerDode**: Copycat (MFR) |
-| 16:26 | **ArdaEOYT**: Chocolate Chip Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (FR), Berry Cool Cube (MR), Mr. Whiskerpips (MR) | **sigmaizzmailovvvv2**: Emperor Gorilla (MFR) |
-| 16:26 | **GI4MMAGL4SMX0**: Cow (FR), Christmas Pudding Pup, Bee (NR), Chickatrice (NR), Pterodactyl (NR) | **cofe2_rbx**: Chocolate Chip Bat Dragon (FR) |
-| 16:26 | **partypupuli**: Chocolate Chip Bat Dragon (NFR), Moon Rabbit (N), Leopard Cat (NR) | **Poopyhead677617**: Honey Badger (MFR) |
-| 16:26 | **mika_24583**: Mini Pig | **KLEDI111112**: Tiny Wings ×2, Spring Bunny Hood, Spring Bunny Nose, Propeller Hat, Pink Cat Ear Headphones, Harp Seal, Happy Clam, Polar Bear |
-| 16:26 | **horik329**: Strawberry Tortle (R), Pupcicle (N), Puptune | **Money_Momy539**: Siamese Cat (FR) |
-| 16:26 | **wolf20302035**: Fairy Bat Dragon (FR) | **nivi_pops123**: Turtle (FR), Fly-A-Pet Potion |
-| 16:26 | **starl0st8**: Copycat | **minv9a**: Polar Bear (R) |
-| 16:26 | **saebyeok12345674**: Ride-A-Pet Potion, Dragonfly, Postie Van | **AHHH1231233**: Goldhorn (R) |
-| 16:26 | **s_coki**: Ride-A-Pet Potion ×3, Chihuahua | **qwtalia**: Copter Hat, Shadow Aura |
-| 16:26 | **Rinos906614**: Strawberry Tortle (FR), Strawberry Tortle (R), Strawberry Tortle ×2, Candicorn (NFR), Spring Bunny Hood | **lupoouu2**: Giant Panda (FR) |
-| 16:26 | **Skz_bts176**: Balloon Unicorn, Pink Heart Glasses | **katieplaysxyz**: Balloon Unicorn (FR) |
+| 16:30 | **natfrmct**: Latte Kitsune | **branquinha_1817**: Dango Penguins |
+| 16:30 | **kaibodydump**: African Wild Dog (R), Sandwich Hat | **Yzoox7**: Goose, Alpaca (R), Munchkin Cat (NR), Sugar Glider, Candicorn (FR), Candicorn (R), Fly-A-Pet Potion |
+| 16:30 | **abdoosaad**: Goose | **sweetiescurse**: Bunny Swirl (MFR), Harp Seal (NFR), Hare, Pupcake (NR), Dragonfruit Fox, Dango Penguins, Tree Kangaroo (R), Chocolate Dutch Guinea Pig, Mule, Panda (R), German Shepherd, Great Pyrenees (R) |
+| 16:30 | **Hallsbj303**: Kangaroo (FR) | **ChillerTyr**: Pig, Sakura Spirit ×2 |
+| 16:30 | **d1g1tal831**: Fairy Bat Dragon (FR), Frost Fury (FR), Fly-A-Pet Potion | **AdoptMe_noob087**: Kangaroo (NFR) |
+| 16:30 | **V4mp_1respitt**: Golden Dragon ×2, Ancient Dragon, Dragon, Diamond Dragon, Dragonfly, Blue Whale ×2, Purrowl ×2 | **X7mjk6**: Ride-A-Pet Potion |
+| 16:30 | **winwivi**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×8 | **W1NT3R_991224**: Fairy Bat Dragon (FR) |
+| 16:30 | **bellettuce20**: Parrot (FR) | **lianaady**: Arctic Reindeer (FR), Evil Unicorn (FR), Turtle (FR) |
+| 16:30 | **baby_brooke2007ban**: Chihuahua ×2 | **horseloverambie12**: Gemstone Egg |
+| 16:30 | **bunnszi**: Kangaroo (NFR), Cabbit (R), Unicorn Horn, Cabbit, Cherry Blossom Hang Glider, Cow (FR) | **sensntive**: Shark Puppy (MFR), Ride-A-Pet Potion ×3, Tiny Wings |
+| 16:30 | **meyok_56**: Gemstone Egg | **Sofia0001d**: Hooray |
+| 16:30 | **enmaanl0**: Winged Horse (FR) | **Vernite_chat0**: Ride-A-Pet Potion |
+| 16:30 | **whisb3**: Ride-A-Pet Potion ×4, German Shepherd | **2703lery**: Flash Weasel |
+| 16:30 | **TwiXq0**: Fly-A-Pet Potion ×9 | **polmashi_cho**: Werewolf (R) |
+| 16:30 | **hollistercustomer**: Latte Kitsune (MFR), Fly-A-Pet Potion ×5, Candyfloss Mega Neon Paint | **T0LMU**: Polar Bear (MFR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
