@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 13:46 UTC by the scrape workflow._
+_Updated 2026-12-01 13:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 13:46 UTC by the scrape workflow._
 | amvgg | 21 | 38,103 | 2026-12-01T13:45 |
 | elve | 21 | 8,933 | 2026-12-01T13:46 |
 
-## AMVGG completed trades: 94,583 total
+## AMVGG completed trades: 94,607 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 1,887 |
+| 2026-12-01 | 1,911 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 13:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:45 | **HELENA_GUEMER12494**: Toaster Hat | **lovealleycats**: Tiny Wings |
-| 13:45 | **RaxDel3**: Siamese Cat (R) | **XxLipton_LemonxX**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×13 |
-| 13:45 | **KinaToons**: Gaelic Fae (MFR), Field Mouse (NFR), Siamese Cat (R), Unicorn Horn, Irish Water Spaniel (R) | **bananage_07**: Goat (MFR) |
-| 13:45 | **Fan_iNoobasya**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Paint Sealer | **Mukomi1888**: Snowball Pug (M) |
-| 13:45 | **getzy4sh**: Cactus Friend | **kxil_008**: Fly-A-Pet Potion |
-| 13:45 | **YTKA_StrayKids**: Kangaroo (FR) ×2 | **megasupper_profi**: Kangaroo (NFR), Ride-A-Pet Potion |
-| 13:45 | **FLEEt_LL**: Fly-A-Pet Potion | **5kHxll**: Pet Handler Pro Certificate |
-| 13:45 | **PrisonLifePro106**: Jumpscare (M) | **califxrmula**: Ride-A-Pet Potion |
-| 13:45 | **eivylia**: Chocolate Chip Bat Dragon (FR), Pain au Chat (M), Frostbite Cub (M) | **TMDung20**: Arctic Reindeer (FR) |
-| 13:45 | **Nafjdf**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×2 | **AsianIceCold**: Jester Dragon (NFR) |
-| 13:45 | **chipsyZdupy183**: Tuxedo Cat (MFR), Chihuahua (M) | **xXNarynaryXx**: Ram (MFR) |
-| 13:45 | **xx_sunny2003**: Kitty Bat (MFR), Brachiosaurus (N) | **Vanthoria**: Tiny Wings |
-| 13:45 | **Lorenlsalone**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **BlueBaterflie4325**: Hedgehog (FR) |
-| 13:45 | **bread99883**: Arctic Dusk Dragon (F), Tuxedo Cat, Snowy Mammoth (R), Ancient Dragon | **demolay28**: Snowy Mammoth (MFR) |
-| 13:45 | **IconsChew**: Owl (FR), Sheeeeep (N), Tiny Wings | **alienwixx**: Flamingo (MFR) |
+| 13:51 | **kate260397**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×2 | **alienwixx**: Koala (MFR) |
+| 13:51 | **diiszzm**: Siamese Cat (R), Fairy Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Dashan080677a**: Strawberry Shortcake Bat Dragon (FR), Christmas Pudding Pup (FR) |
+| 13:51 | **Dark_angeliqop**: Evil Unicorn (NFR) | **kk1a777**: Blue Dog (MFR) |
+| 13:51 | **Rtifjgkdclka**: Kangaroo (FR), Arctic Dusk Dragon (FR), Ride-A-Pet Potion | **villatoro_17**: Turtle (FR) |
+| 13:51 | **Urweridxoxo**: Catte | **k4izne**: Pain au Chat ×3 |
+| 13:51 | **viktoriapotrivay**: Haetyphoon (FR) | **naomi33504**: Peach Owl (R), Peach Owl, Goldhorn (R), Kitsune (R), Mecha Meow (R), Ride-A-Pet Potion ×2 |
+| 13:51 | **fartingpook367**: Goose (R), Rain Cloud Hat, Toaster Hat | **shodidodi**: Strawberry Shortcake Bat Dragon (FR), Border Collie (R) |
+| 13:51 | **Ur_l0vexr**: Great Pyrenees (NR), Blue Cat Ear Headphones | **ewzhxre**: Ring-Tailed Lemur |
+| 13:51 | **raindow_ivan**: Pig (FR), Arctic Fox (FR) | **lkmsdfw**: Kangaroo (FR) |
+| 13:51 | **maks070706**: Fairy Bat Dragon (FR), Frost Fury (FR) | **d1g1tal831**: Cow (FR) |
+| 13:51 | **lordbeam31**: Grim Dragon (FR), Frost Fury (FR), Ride-A-Pet Potion ×4 | **Koshka_Alinka8**: Peppermint Penguin (FR) |
+| 13:51 | **raeshiia**: Fossil Egg, Mythic Egg, Ocean Egg | **Fernando_13146**: Fly-A-Pet Potion |
+| 13:51 | **razarvale2z**: Hooray ×4 | **4lenl0l**: Ride-A-Pet Potion ×2 |
+| 13:51 | **nan111xx**: Metal Ox (R), Muskrat (MR), Bandicoot (N), Gorilla (R), Donkey (N) | **Milaaaaaaaa_96**: Wild Boar (FR) |
+| 13:51 | **bolzani001111**: Haetyphoon ×2 | **zlizyl**: Fly-A-Pet Potion ×5 |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
