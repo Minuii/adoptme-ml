@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 02:01 UTC by the scrape workflow._
+_Updated 2026-12-01 02:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 02:01 UTC by the scrape workflow._
 | amvgg | 21 | 26,830 | 2026-12-01T02:00 |
 | elve | 21 | 6,505 | 2026-12-01T02:01 |
 
-## AMVGG completed trades: 92,977 total
+## AMVGG completed trades: 93,004 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 281 |
+| 2026-12-01 | 308 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 02:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:00 | **Solecitalamasbonita**: Fly-A-Pet Potion ×2 | **Julyarmixd8**: Unicorn Backpack |
-| 02:00 | **dopssssssssssssssss**: Alpaca, Crocodile (FR), Mr. Whiskerpips (MR) | **revo4_ka**: Strawberry Shortcake Bat Dragon (FR) |
-| 02:00 | **zoan_00**: Border Collie (FR), Border Collie, Alien Eyes Hat, Bready Necklace, Butter Knife | **PunlurDelReylizzy**: Sugar Glider (FR), Burger Bear (NR) |
-| 02:00 | **iD4vX**: Parrot (FR) | **c_ischeese**: Cow (NFR), Vampire Dragon (NFR), Lion Cub, Cabbit (R), Siamese Cat, Dango Penguins (NR), Dire Wolf (MFR) |
-| 02:00 | **1j_lo**: Cow, Pet Handler Pro Certificate ×2 | **Termovalorizzatore45**: Kangaroo (NFR) |
-| 01:56 | **tokiplayz_omila**: Arctic Fox | **Dunkinhailey**: Brown Bear, Ride-A-Pet Potion ×4, Quokka, Therapy Dog |
-| 01:56 | **yuumiuro**: Fairy Bat Dragon (FR) | **hanb3ki**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×8 |
-| 01:56 | **buang2oo**: Dango Penguins ×14 | **carolzinhac2009**: Cow (FR) |
-| 01:56 | **C0xrbin**: Cabbit (R) | **yuujchaan**: Fly-A-Pet Potion ×14 |
-| 01:56 | **admxp_4**: Unicorn ×2, Mochi Meow ×2, Chihuahua, Tan Chow-Chow, Water Opossum (N), Buffalo (NR), Stray Cat Dragon, Abyssinian Cat (N), Glyptodon Ducky (N), Kakapo (N), Ant (N), California Condor (N), Dog (N), Galapagos Sea Lion (N), Mouse (N), Royal Fairytale Egg | **Dianatorgoo**: Fly-A-Pet Potion ×2 |
-| 01:56 | **Seemydescfortrade**: Giant Panda (FR) | **GH0STLYF34R**: Dalmatian (R) ×2 |
-| 01:56 | **Nicckie_Min42**: Ride-A-Pet Potion ×2 | **adriel_24k**: Dragonfruit Fox |
-| 01:51 | **kxil_008**: Ride-A-Pet Potion ×4 | **62_jamila**: Jester Dragon |
-| 01:51 | **akhikic**: Bat Dragon (FR) | **putridiecro**: Owl (NFR), Giant Panda (FR), Giant Panda (R), Cow (FR), Lunar Moon Bear (MFR), Dango Penguins |
-| 01:51 | **littlefelonies**: Ride-A-Pet Potion, Dragonfruit Fox | **briannakitty55**: Blue Betta Fish (NFR) |
+| 02:11 | **FrostPixel5930**: Crystal Egg ×18 | **Octolootom**: Ride-A-Pet Potion |
+| 02:11 | **guillemoran**: Evil Unicorn (FR), Ballet Swan (MFR), Grim Dragon (R), Flamingo (FR), Turtle (FR), Owl (FR), Owl (NFR) ×2 | **0thwe**: Haetae (MFR) |
+| 02:11 | **CheeseThePug2**: Urchin (M), Ehecatl (N) | **1o5_aa**: Pet Handler Pro Certificate |
+| 02:11 | **abbyissocool_lol**: Crystal Egg ×3 | **rchiciel**: Love Bird |
+| 02:11 | **ERROR4043039**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
+| 02:11 | **lauriqa13**: Retired Egg ×4 | **retal891**: Purrowl |
+| 02:11 | **MARIATISHKA**: Balloon Unicorn (FR), Hot Doggo (R) | **zeusgray24**: Owl (FR) |
+| 02:11 | **alohaxstephhh**: Dalmatian (NFR), Candicorn (NFR), Copycat (NFR), Fly-A-Pet Potion ×3 | **HE4RTS_4CECE**: Arctic Reindeer (NFR), Candicorn (MFR) |
+| 02:11 | **62_jamila**: Criosphinx (R), Clementine Owl (FR), Billy Goat | **D8RYY**: Fly-A-Pet Potion |
+| 02:11 | **Zombie_8803**: Ride-A-Pet Potion ×5 | **aloneinthought**: Kookaburra (FR), Hare |
+| 02:11 | **powerof_theM**: Chocolate Chip Bat Dragon (FR) | **aldo_Vegas**: Goose (FR) |
+| 02:06 | **quinncessx**: Cryptid (FR), Lion (FR), Rain Boots | **adriel_24k**: Strawberry Shortcake Bat Dragon (NFR) |
+| 02:06 | **MyMain_Looking4Done**: Meerkat (MFR) | **cazador_deitems8**: Irish Water Spaniel (NFR), Chihuahua (MFR), Highland Cow (MFR), Capybara (MFR), Sheeeeep, Ranger Beaver (MR) |
+| 02:06 | **aloneinthought**: 2022 Birthday Party Horn | **Capital2025star**: Ride-A-Pet Potion ×12 |
+| 02:06 | **shadow23xd_YT**: Stray Cat Dragon (N) ×2, Moon Rabbit, Robot (NR), Toucan (NF), Sasquatch (NF), Thunderfisher (N), Mummy Spider (N), Steppe Lion | **Weinerdogsocuteieat**: Jester Dragon (R) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
