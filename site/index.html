@@ -620,7 +620,8 @@ const nameHit = (name, q) => { const n = name.toLowerCase(); return BYLOWER.has(
 const dateTxt = t => new Date(typeof t === "number" ? t : ts(t)).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });
 
 let DATA, NOW, START = {}, BYNAME = new Map(), BYLOWER = new Map(), BYSLUG = new Map();
-const vkey = it => it.cat === "pets" && !it.single ? `${S.var}-${S.pot}` : "v";  // single: a pet with one value, no variants
+const isPet = it => !!it && it.cat === "pets" && !it.single;  // single: a pet with one value, no variants (Dylan, River, ...)
+const vkey = it => isPet(it) ? `${S.var}-${S.pot}` : "v";
 const value = (it, s, k = vkey(it)) => it[s][k] ?? null;
 // a variant's change log can stop (Elve stopped logging some variants in 2023): only trust it if it ends at today's value
 // a history "ends at today's value" within 1% (0.5% before 2 Dec dropped Neon Cow's log, 85.0 vs 85.5; build_site.complete matches)
@@ -678,7 +679,7 @@ function change(it, s, days = 30, k = vkey(it)) {
 // why an item has no 30-day change, for the tooltip
 function noChangeWhy(it, s, k = vkey(it)) {
   const { hst, now } = histFor(it, s, k);
-  if (!complete(hst, now)) return s === "A" && it.cat === "pets" && !k.endsWith("-fr")
+  if (!complete(hst, now)) return s === "A" && isPet(it) && !k.endsWith("-fr")
     ? "amvgg only logs fly ride changes, so there is no change history for this variant."
     : `${SRC[s]}'s change log for this variant doesn't end at today's value (some changes weren't logged), so the 30-day change is unknown.`;
   return `The history for this variant doesn't reach back 30 days yet, or a change in that window wasn't logged.`;
@@ -757,7 +758,7 @@ const frnm = () => frnmFor(`${S.var}-${S.pot}`, nk => { [S.var, S.pot] = nk.spli
 const badgeTags = k => { const [v, p] = k.split("-"); return [v !== "r" && v, (p === "fr" || p === "f") && "f", (p === "fr" || p === "r") && "r"].filter(Boolean); };
 const bdgs = tags => h("span", { class: "badges" }, tags.map(t => h("span", { class: "bdg " + t, title: { n: "Neon", m: "Mega", f: "Fly", r: "Ride" }[t] }, t.toUpperCase())));
 function badges(it) {
-  if (it.cat !== "pets") return null;
+  if (!isPet(it)) return null;
   return bdgs(badgeTags(`${S.var}-${S.pot}`));
 }
 const icon = it => it.img ? h("img", { class: "ico", src: it.img, alt: "", loading: "lazy", decoding: "async", referrerpolicy: "no-referrer", onerror: e => e.target.remove() }) : null;
@@ -808,7 +809,7 @@ function suggest(inp, onPick) {
 }
 // a filter box: picking fills in the full name and filters as if it was typed
 const suggestFill = inp => suggest(inp, it => { inp.value = it.name; inp.dispatchEvent(new Event("input")); });
-const variantTxt = it => it.cat === "pets" ? `${VAR[S.var]} ${POT[S.pot]}` : it.cat;
+const variantTxt = it => isPet(it) ? `${VAR[S.var]} ${POT[S.pot]}` : it.cat;
 
 // ---- Values table ----
 function listHead() {
@@ -906,7 +907,7 @@ function drawItem() {
   if (it) { S.item = it.name; document.title = it.name + " · Adopt Me Values"; }  // a "#frost-dragon" link: from here on, the real name
   const box = $("#item");
   if (!it) { box.replaceChildren(h("button", { class: "back", onclick: closeItem }, "← Back"), h("p", { class: "empty" }, "Item not found.")); return; }
-  const pet = it.cat === "pets";
+  const pet = isPet(it);
   const nowCell = s => {
     const v = value(it, s), p = change(it, s), p365 = change(it, s, 365), d = s === "A" ? demandOf(it) : null;
     const isRef = it.name === REF_NAME && vkey(it) === REF_K;
@@ -1083,11 +1084,12 @@ function closeItem() { S.item = ""; render(); }
 // ---- item page: trading activity (site/activity.json, last 7 days) ----
 let ACT;
 const nameChip = ([name, badge, n]) => {
-  const it = BYNAME.get(name), pet = it && it.cat === "pets", k = pet ? tagKey(badge) : "v";
+  const it = BYNAME.get(name), pet = isPet(it), k = pet ? tagKey(badge) : "v";
   const label = (n > 1 ? `${n}× ` : "") + name;
   if (!it) return h("span", { class: "chip ph" }, label);
   return h("span", { class: "chip click", title: `${name}${pet ? " · " + keyTxt(it, k) : ""}`, role: "link", tabindex: 0,
-    onclick: () => { if (pet) [S.var, S.pot] = k.split("-"); openItem(it); } }, icon(it), label, pet ? bdgs(badgeTags(k)) : null);
+    onclick: () => { if (pet) [S.var, S.pot] = k.split("-"); openItem(it); },
+    onkeydown: e => { if (e.key === "Enter") { if (pet) [S.var, S.pot] = k.split("-"); openItem(it); } } }, icon(it), label, pet ? bdgs(badgeTags(k)) : null);
 };
 async function drawActivity(box, it, latestBox) {
   if (!ACT) {
@@ -1095,7 +1097,7 @@ async function drawActivity(box, it, latestBox) {
     catch { box.replaceChildren(h("h2", {}, "Trading activity"), h("p", { class: "empty" }, "Couldn't load trading activity.")); return; }
     if (S.item !== it.name) return;
   }
-  const a = ACT.items[it.name] || { t: {}, o: {}, r: [] }, k = vkey(it), pet = it.cat === "pets";
+  const a = ACT.items[it.name] || { t: {}, o: {}, r: [] }, k = vkey(it), pet = isPet(it);
   const sum = o => Object.values(o || {}).reduce((x, y) => x + y, 0);
   const vname = pet ? `${VAR[S.var].toLowerCase()} ${POT[S.pot].toLowerCase()}` : "";
   const tTot = a.n ?? sum(a.t), tVar = a.t[k] || 0;  // n: each trade once (a trade with two variants of it isn't two)
@@ -1213,7 +1215,7 @@ function historyChart(el, it, s, sumEl) {
     el.style.minHeight = "0";
     el.replaceChildren(h("p", { class: "empty" }, !Object.keys(it[s]).length ? `Not on the ${SRC[s]} list.`
       : hst?.length ? `The log for this variant stops on ${dateTxt(hst.at(-1)[0])} and doesn't match today's value, so there is no chart.`
-      : s === "A" && it.cat === "pets" && S.pot !== "fr" ? "amvgg only logs fly ride value changes. The current value is shown above."
+      : s === "A" && isPet(it) && S.pot !== "fr" ? "amvgg only logs fly ride value changes. The current value is shown above."
       : "No value changes recorded for this variant yet."));
     return;
   }
@@ -1338,7 +1340,7 @@ async function drawStats() {
 // ---- Stats tab: most traded items by period (site/traded.json, completed amvgg trades) ----
 let TRD, trdP = "7", trdCat = "all", trdQ = "";
 const TRD_P = { "1": "24 hours", "7": "7 days", "30": "30 days", all: "All" };
-async function drawTraded() {
+async function drawTraded(rowsOnly = false) {
   const box = $("#mosttraded");
   if (!TRD) { try { TRD = await fetch("traded.json").then(r => r.json()); } catch { box.replaceChildren(); return; } }
   const P = TRD.periods[trdP];
@@ -1356,13 +1358,7 @@ async function drawTraded() {
   };
   const variant = r => r[4] === "v" ? h("span", { class: "dim" }, "–")
     : h("span", {}, r[4] === "r-np" ? "No potion " : "", bdgs(badgeTags(r[4])), h("span", { class: "dim" }, ` ${Math.round(100 * r[5] / r[2])}%`));
-  const input = h("input", { class: "input", type: "search", placeholder: "Search items", value: trdQ,
-    oninput: e => { trdQ = e.target.value; drawTraded(); $("#mosttraded input").focus(); } });
-  box.replaceChildren(h("h2", {}, "Most traded"),
-    h("div", { class: "rtoggles" }, seg(trdP, TRD_P, v => { trdP = v; }, "Period"),
-      seg(trdCat, { all: "All", pets: "Pets", other: "Other" }, v => { trdCat = v; }, "Kind of item"), input),
-    h("span", { class: "sub" }, `${P.trades.toLocaleString()} completed amvgg trades ${trdP === "all" ? `since ${dateTxt(TRD.first + "T00:00")}` : `in the last ${TRD_P[trdP]}`}`),
-    rows.length ? h("div", { class: "tablewrap" }, h("table", {},
+  const table = rows.length ? h("div", { class: "tablewrap" }, h("table", {},
       h("thead", {}, h("tr", {}, ["#", "Item", "Trades", "Share of trades", showVs ? "vs previous " + TRD_P[trdP] : null, "Most traded as"].map((t, i) =>
         t == null ? null : h("th", { class: i === 1 || i === 5 ? "" : "num" }, t)))),
       h("tbody", {}, rows.map((r, i) => {
@@ -1374,7 +1370,16 @@ async function drawTraded() {
           h("td", { class: "num" }, pc(r[2] / P.trades)),
           showVs ? h("td", { class: "num" }, vs(r)) : null,
           h("td", {}, variant(r)));
-      })))) : h("p", { class: "empty" }, "No items match."),
+      })))) : h("p", { class: "empty" }, "No items match.");
+  // typing only swaps the table: rebuilding the box would recreate the input (caret jumps to the end, IME input breaks)
+  if (rowsOnly && box.querySelector(".trdrows")) return box.querySelector(".trdrows").replaceChildren(table);
+  const input = h("input", { class: "input", type: "search", placeholder: "Search items", "aria-label": "Search items", value: trdQ,
+    oninput: e => { trdQ = e.target.value; drawTraded(true); } });
+  box.replaceChildren(h("h2", {}, "Most traded"),
+    h("div", { class: "rtoggles" }, seg(trdP, TRD_P, v => { trdP = v; }, "Period"),
+      seg(trdCat, { all: "All", pets: "Pets", other: "Other" }, v => { trdCat = v; }, "Kind of item"), input),
+    h("span", { class: "sub" }, `${P.trades.toLocaleString()} completed amvgg trades ${trdP === "all" ? `since ${dateTxt(TRD.first + "T00:00")}` : `in the last ${TRD_P[trdP]}`}`),
+    h("div", { class: "trdrows" }, table),
     h("p", { class: "note" }, "A trade counts once per item, whichever side it is on. Share = the share of all trades that period that include the item. " +
       "\"vs previous\" compares that share with the period before, so it isn't thrown off by how many trades were collected. " +
       `Trades are collected from ${dateTxt(TRD.first + "T00:00")}. Tap an item to open it.`));
@@ -1465,8 +1470,8 @@ async function demandChart(el, it, sumEl) {
     try { DEM = await fetch("demand.json").then(r => r.json()); } catch { DEM = { weeks: [], items: {} }; }
     if (S.item !== it.name) return;
   }
-  const kind = it.cat === "pets" ? S.var : "v", d = ((DEM.items || {})[it.name] || {})[kind] || {};
-  const kindTxt = it.cat === "pets" ? `${VAR[S.var]} ${it.name}, any potion` : it.name;
+  const kind = isPet(it) ? S.var : "v", d = ((DEM.items || {})[it.name] || {})[kind] || {};
+  const kindTxt = isPet(it) ? `${VAR[S.var]} ${it.name}, any potion` : it.name;
   const wk = DEM.weeks.map(w => Date.parse(w + "T00:00Z"));
   const r = [demFrom ? Date.parse(demFrom + "T00:00Z") : 0, demTo ? Date.parse(demTo + "T00:00Z") + DAY - 1 : Infinity];
   const share = (c, slot) => {  // week index -> share (0..1) for one site, or undefined
@@ -1574,9 +1579,9 @@ function hourlyChart(el) {
 // ---- Compare tab: two sides of items, each priced on both lists ----
 const sideOf = sd => (S[sd] || "").split(";").filter(Boolean).map(x => { const [n, k] = x.split("~"); return { it: BYNAME.get(n), k: k || "v" }; }).filter(e => e.it);
 const setSide = (sd, list) => { S[sd] = list.map(e => `${e.it.name}~${e.k}`).join(";"); };
-function addTo(sd, it, k) { setSide(sd, [...sideOf(sd), { it, k: it.cat === "pets" ? (k === "v" ? "r-fr" : k) : "v" }]); }
+function addTo(sd, it, k) { setSide(sd, [...sideOf(sd), { it, k: isPet(it) ? (k === "v" ? "r-fr" : k) : "v" }]); }
 const total = (list, s) => list.reduce((a, e) => { const v = e.it[s][e.k]; return v == null ? { ...a, miss: a.miss + 1 } : { ...a, sum: a.sum + v }; }, { sum: 0, miss: 0 });
-const keyTxt = (it, k) => it.cat === "pets" ? `${VAR[k[0]]} ${POT[k.slice(2)]}` : it.cat;
+const keyTxt = (it, k) => isPet(it) ? `${VAR[k[0]]} ${POT[k.slice(2)]}` : it.cat;
 const PALETTE = ["#4e79a7", "#f28e2b", "#59a14f", "#e15759", "#76b7b2", "#edc948", "#b07aa1", "#ff9da7", "#9c755f", "#bab0ac"];
 function drawCompare() {
   const sides = { ca: sideOf("ca"), cb: sideOf("cb") };
@@ -1588,8 +1593,8 @@ function drawCompare() {
         inp.addEventListener("keydown", e => { if (e.key === "Enter") tryAdd(); });
     const rows = list.map((e, i) => h("tr", {},
       h("td", { class: "icocell" }, icon(e.it)),
-      h("td", {}, h("div", { class: "nm", style: "cursor:pointer", onclick: () => { if (e.it.cat === "pets") [S.var, S.pot] = e.k.split("-"); openItem(e.it); } }, e.it.name),
-        e.it.cat === "pets" ? frnmFor(e.k, nk => { list[i].k = nk; setSide(sd, list); render(); }, true) : h("div", { class: "dim" }, e.it.cat)),
+      h("td", {}, h("div", { class: "nm", style: "cursor:pointer", onclick: () => { if (isPet(e.it)) [S.var, S.pot] = e.k.split("-"); openItem(e.it); } }, e.it.name),
+        isPet(e.it) ? frnmFor(e.k, nk => { list[i].k = nk; setSide(sd, list); render(); }, true) : h("div", { class: "dim" }, e.it.cat)),
       ["A", "E"].map(s => h("td", { class: "num" }, e.it[s][e.k] == null ? h("span", { class: "dim", style: "text-transform:none" }, "—") : fmt(e.it[s][e.k]))),
       h("td", {}, h("button", { class: "x", title: "Remove", "aria-label": `Remove ${e.it.name}`, onclick: () => { list.splice(i, 1); setSide(sd, list); render(); } }, "×"))));
     const tot = ["A", "E"].map(s => total(list, s));
@@ -1623,7 +1628,7 @@ function drawCompare() {
   box.replaceChildren(h("h2", {}, "Value history"),
     h("div", { class: "legend" }, all.map(e => h("span", {},
       h("i", { style: e.side === "B" ? `background:none;border-top:2px dashed ${e.col}` : `background:${e.col}` }),
-      `${e.it.name}${e.it.cat === "pets" ? " · " + keyTxt(e.it, e.k) : ""} (side ${e.side})`))));
+      `${e.it.name}${isPet(e.it) ? " · " + keyTxt(e.it, e.k) : ""} (side ${e.side})`))));
   const draws = [];
   for (const s of ["E", "A"]) {
     const el = h("div", { class: "chart" });
@@ -1671,7 +1676,7 @@ let ADS, adShown = 0, adCurrent = [];
 const tagKey = b => `${b.includes("M") ? "m" : b.includes("N") ? "n" : "r"}-${potOf(b.includes("F"), b.includes("R"))}`;
 function tokInfo(i, T = ADS) {
   const [name, badge, known] = T.tokens[i], it = known ? BYNAME.get(name) : null;
-  return { name, badge, it, k: it && it.cat === "pets" ? tagKey(badge) : "v" };
+  return { name, badge, it, k: isPet(it) ? tagKey(badge) : "v" };
 }
 // full value of one side, or null if any item can't be valued; part() also keeps the partial sum and what's missing
 function adPart(ids, s, T = ADS) {
@@ -1697,7 +1702,7 @@ function tokOk(i, q) {
   const t = tokInfo(i);
   if (q && !nameHit(t.name, q)) return false;
   if (!S.av && !S.ap) return true;
-  if (!t.it || t.it.cat !== "pets") return false;
+  if (!isPet(t.it)) return false;
   const [v, p] = t.k.split("-");
   return (!S.av || v === S.av) && (!S.ap || p === S.ap);
 }
@@ -1732,7 +1737,7 @@ function tiles(ids, q, T = ADS) {
   for (const i of ids) groups.set(i, (groups.get(i) || 0) + 1);
   return [...groups].map(([i, n]) => {
     const t = tokInfo(i, T), hit = q && nameHit(t.name, q);
-    const pet = t.it && t.it.cat === "pets", label = `${n > 1 ? n + "× " : ""}${t.name}${pet ? " · " + keyTxt(t.it, t.k) : ""}`;
+    const pet = isPet(t.it), label = `${n > 1 ? n + "× " : ""}${t.name}${pet ? " · " + keyTxt(t.it, t.k) : ""}`;
     const v = t.it ? t.it[S.al][t.k] : null;
     return h(t.it ? "button" : "span", { class: "ag-tile" + (t.it ? "" : " ph") + (hit ? " hit" : ""), title: label + (v != null ? ` · ${SRC[S.al]} ${fmt(v)}` : ""),
       "aria-label": label, onclick: t.it ? () => { if (pet) [S.var, S.pot] = t.k.split("-"); openItem(t.it); } : null },
@@ -1768,7 +1773,7 @@ function adCard(ad) {
 }
 // A full item name in "Offering" or "Looking for" loads that item's offers from the last 30 days (site/offers/<slug>.json,
 // built by build_offers.py); otherwise the tab shows the newest offers (ads.json). ADS is whichever set is in use.
-let NEWEST, ADS_FOR = "";
+let NEWEST;
 const ITEM_ADS = new Map();
 async function itemAds(it) {
   if (!ITEM_ADS.has(it.name)) ITEM_ADS.set(it.name, fetch(`offers/${slug(it.name)}.json`).then(r => r.ok ? r.json() : null).then(d => {
@@ -1852,7 +1857,7 @@ async function drawTrades(reset = true) {
   trShown += next.length;
   $("#tmore").hidden = trShown >= trCurrent.length;
   $("#tcount").textContent = trCurrent.length ? `${trCurrent.length.toLocaleString()} trade${trCurrent.length === 1 ? "" : "s"}` : "No trades match.";
-  $("#twhen").textContent = `${TR.trades.length.toLocaleString()} trades since ${dateTxt(TR.trades.at(-1)[0])}`;
+  $("#twhen").textContent = `${TR.trades.length.toLocaleString()} trades${TR.trades.length ? ` since ${dateTxt(TR.trades.at(-1)[0])}` : ""}`;
 }
 $("#tlock").addEventListener("submit", e => {
   e.preventDefault();
@@ -1875,7 +1880,7 @@ function wantedRows() {
   for (const [name, a] of Object.entries(ACT.items)) {
     const it = BYNAME.get(name);
     if (!it || (q && !nameHit(name, q)) || (S.wc !== "all" && it.cat !== S.wc)) continue;
-    const pet = it.cat === "pets";
+    const pet = isPet(it);
     if (!pet && (S.wv || S.wp)) continue;
     const ks = new Set(srcs.flatMap(s => Object.keys((a.o || {})[s] || {})));
     for (const k of ks) {
@@ -1891,7 +1896,7 @@ function wantedRows() {
   return rows.filter(r => S.wsort !== "ratio" || r.want + r.off >= 10).sort((x, y) => key(x) - key(y) || y.want - x.want || x.it.name.localeCompare(y.it.name));
 }
 function wantedRow(r, i) {
-  const pet = r.it.cat === "pets", srcs = Object.keys(r.by), tot = r.wS + r.oS;
+  const pet = isPet(r.it), srcs = Object.keys(r.by), tot = r.wS + r.oS;
   return h("tr", { class: "click", tabindex: 0, onclick: () => { if (pet) [S.var, S.pot] = r.k.split("-"); openItem(r.it); },
     onkeydown: e => { if (e.key === "Enter") { if (pet) [S.var, S.pot] = r.k.split("-"); openItem(r.it); } } },
     h("td", { class: "num dim" }, i + 1),
@@ -2010,7 +2015,7 @@ function drawJCat(box) {
 }
 
 async function drawEntry(box, it) {
-  const f = JR.items[it.name] || {}, pet = it.cat === "pets", k = pet ? "r-fr" : "v", kTxt = pet ? "normal fly ride" : "";
+  const f = JR.items[it.name] || {}, pet = isPet(it), k = pet ? "r-fr" : "v", kTxt = pet ? "normal fly ride" : "";
   const yn = (v, yes, no) => v == null ? null : h("span", { class: v ? "yes" : "no" }, v ? yes : no);
   const eggIt = f.egg && BYNAME.get(f.egg);
   const facts = [
@@ -2064,7 +2069,7 @@ async function drawEntry(box, it) {
   const a = ACT.items[it.name] || { t: {}, o: {} }, sum = o => Object.values(o || {}).reduce((x, y) => x + y, 0);
   const side = s => { const o = (a.o || {})[s] || {}; return [sum(Object.values(o).map(x => x[1])), sum(Object.values(o).map(x => x[0]))]; };
   const [wA, oA] = side("A"), [wE, oE] = side("E");
-  trade.replaceChildren(card("Completed amvgg trades", sum(a.t).toLocaleString(), `of ${ACT.trades.toLocaleString()} collected`),
+  trade.replaceChildren(card("Completed amvgg trades", (a.n ?? sum(a.t)).toLocaleString(), `of ${ACT.trades.toLocaleString()} collected`),
     card("Wanted in offers", (wA + wE).toLocaleString(), `amvgg ${wA.toLocaleString()} · Elvebredd ${wE.toLocaleString()}`),
     card("Offered in offers", (oA + oE).toLocaleString(), `amvgg ${oA.toLocaleString()} · Elvebredd ${oE.toLocaleString()}`));
 }
