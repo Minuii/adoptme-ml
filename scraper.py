@@ -324,7 +324,22 @@ NAME_ALIASES = {"magpie wings": "mapgie wings", "eco brown earth wizard hat": "e
                 "chihuaha": "chihuahua",
                 # Elvebredd's names for AMVGG's "Fly-A-Pet Potion" / "Ride-A-Pet Potion" (same item: the two lists'
                 # values differ by the ~170x scale gap every other potion shows)
-                "fly a pet potion forever": "fly a pet potion", "ride a pet potion forever": "ride a pet potion"}
+                "fly a pet potion forever": "fly a pet potion", "ride a pet potion forever": "ride a pet potion",
+                # Elvebredd lists these twice, once misspelt (found by the 1 Dec site test); elve_canonical then keeps
+                # the entry its change log follows (checked: the correctly spelt one each time)
+                "deinoychus sticker": "deinonychus sticker", "basilik sticker": "basilisk sticker",
+                "omnisex peagasus sticker": "omnisex pegasus sticker", "partidge sticker": "partridge sticker",
+                "shetland poiny dark brown sticker": "shetland pony dark brown sticker",
+                "snow mammoth sticker": "snowy mammoth sticker", "racoon sticker": "raccoon sticker",
+                "chakram flying disk": "chakram flying disc", "hook hand grappling hood": "hook hand grappling hook",
+                "auroa fox sticker": "aurora fox sticker", "state fair stacker pack": "state fair sticker pack",
+                "high heal stroller": "high heel stroller", "skeleton wing glider": "skeleton winged glider",
+                "rbg leash": "rgb leash",
+                **{f"{c} mega neon pet paint": f"{c} mega neon paint" for c in
+                   ("candy flare", "electric tide", "tropical surge", "amethyst skies", "rose quartz glow")},
+                "velvet fuschia mega neon pet paint": "velvet fuschia mega neon paint",
+                # amvgg's names for Elvebredd's (the official catalog uses Elvebredd's)
+                "copter hat": "copter cap", "cloud car": "cloud"}
 
 
 def item_key(name):

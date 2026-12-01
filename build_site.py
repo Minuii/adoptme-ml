@@ -19,6 +19,7 @@ GG_SNAP = {"r-fr": "regularValue", "n-fr": "neonValue", "m-fr": "megaValue",
 ELVE_LABEL = {"default": "r", "neon": "n", "mega": "m", "no potion": "np", "fly ride": "fr"}
 GG_KIND = {"petwear": "pet wear"}  # AMVGG /values/<kind> -> Elvebredd's category names ("houses" stays: its own category)
 CAT_FIX = {"mahi spinning rod": "food"}  # Elvebredd files it under "other"; the user wants it with food
+NOT_ITEMS = {"add", "add big", "add small", "big add", "small add"}  # Elvebredd's "add something" requests (amvgg uses "#Add")
 
 
 def num(v):
@@ -49,7 +50,9 @@ catalog = {key(i["name"]): i for i in json.loads((DATA / "catalog.json").read_te
 items = {}
 for k, i in elve_items.items():
     pet = i.get("type") == "pets"
-    vals = {v: num(i.get(f)) for v, f in ELVE_SNAP.items()} if pet else {"v": num(i.get("value") or i.get("rvalue"))}
+    vals = {v: num(i.get(f)) for v, f in ELVE_SNAP.items()} if pet else {}
+    if not any(vals.values()):  # non-pets, and the few pets listed with one value only (Dylan, Pistachio, River: Dolls 2023)
+        vals = {"v": num(i.get("value") or i.get("rvalue"))}
     items[k] = {"name": i["name"], "cat": i.get("type") or "other", "rarity": (i.get("rarity") or "").replace("none", ""),
                              "E": {k: v for k, v in vals.items() if v}, "A": {}, "img": "https://elvebredd.com" + i["image"] if i.get("image") else ""}
 for i in gg:
@@ -65,6 +68,8 @@ for i in gg:
         it["demand"] = {"v": i["demand"]} if i.get("demand") else {}
     it["A"] = {k: v for k, v in vals.items() if v}
 for k, it in items.items():
+    if it["cat"] == "pets" and set(it["E"]) <= {"v"} and set(it["A"]) <= {"v"} and (it["E"] or it["A"]):
+        it["single"] = True  # a pet with one value and no variants on both lists (the page reads its "v" value)
     c = catalog.get(k)
     if c:
         it["img"] = c.get("thumbnail") or it["img"]
@@ -139,10 +144,10 @@ print(len(archive), "archived amvgg copies:", n_arch, "pet variants get history 
 # ---- Own observations: value history from this site's own snapshots of both lists (since 2026-11-11) ----
 # The change logs miss a lot: Elvebredd never logs fly-only / ride-only values and logs no-potion unreliably; AMVGG only
 # logs fly ride, and its log starts 2026-06-02. Where a variant's logged history doesn't end at today's value (the site's
-# own test, 0.5%), the item page charts what the snapshots saw instead: a first point at the first snapshot, then a point
+# own test, 1%), the item page charts what the snapshots saw instead: a first point at the first snapshot, then a point
 # at every snapshot where the value changed. Snapshots are only written when a list changes, so this is complete.
 def complete(h, now):
-    return bool(h) and now is not None and abs(h[-1][1] - now) <= now * .005
+    return bool(h) and now is not None and abs(h[-1][1] - now) <= now * .01
 
 
 def snapshot_values(source, folder=None):
@@ -326,7 +331,7 @@ tokens, tok_id, ads = [], {}, []
 def tok(raw):  # "Name|BADGES" -> index into tokens: [site item name or raw name, badges, on the site?]
     if raw not in tok_id:
         name, _, badge = raw.partition("|")
-        it = None if name.startswith("#") else items.get(key(name))
+        it = None if name.startswith("#") or name.strip().lower() in NOT_ITEMS else items.get(key(name))
         tok_id[raw] = len(tokens)
         tokens.append([it["name"] if it else name.lstrip("#"), badge, 1 if it else 0])
     return tok_id[raw]
@@ -334,8 +339,8 @@ def tok(raw):  # "Name|BADGES" -> index into tokens: [site item name or raw name
 
 for src, code in (("amvgg", "A"), ("elve", "E")):
     for a in recent_ads(src):
-        # AMVGG offers keep their offer id, for a link to amvgg.com/trade/<id> (AMVGG's own page; still no trader names here)
-        ads.append([code, a["t"][:16], [tok(x) for x in a["give"]], [tok(x) for x in a["get"]]] + ([a["id"]] if code == "A" else []))
+        # no offer ids: they are keys to the source's own offer page, which names the poster (removed 2026-12-01)
+        ads.append([code, a["t"][:16], [tok(x) for x in a["give"]], [tok(x) for x in a["get"]]])
 ads.sort(key=lambda a: a[1], reverse=True)
 (SITE / "ads.json").write_text(json.dumps({"built": now.isoformat(timespec="minutes"), "tokens": tokens, "ads": ads},
                                           separators=(",", ":")), encoding="utf-8")
@@ -348,10 +353,10 @@ ACT_DAYS, RECENT = 7, 5
 def vk(name, badges):
     """Item key + variant code ("r-fr", "n-np", ..., or "v" for non-pets) from a trade/offer item."""
     k = key(name)
-    it = items.get(k)
+    it = None if name.strip().lower() in NOT_ITEMS else items.get(k)
     if not it:
         return k, None
-    if it["cat"] != "pets":
+    if it["cat"] != "pets" or it.get("single"):
         return k, "v"
     b = badges or ""
     return k, f"{'m' if 'M' in b else 'n' if 'N' in b else 'r'}-" + {(1, 1): "fr", (1, 0): "f", (0, 1): "r", (0, 0): "np"}[("F" in b, "R" in b)]
@@ -369,7 +374,7 @@ def side_value(side, src):
     return total
 
 
-act = defaultdict(lambda: {"t": Counter(), "o": {"A": defaultdict(lambda: [0, 0]), "E": defaultdict(lambda: [0, 0])}, "r": [],
+act = defaultdict(lambda: {"t": Counter(), "n": 0, "o": {"A": defaultdict(lambda: [0, 0]), "E": defaultdict(lambda: [0, 0])}, "r": [],
                            "p": {"A": defaultdict(list), "E": defaultdict(list)}})
 week_trades = sorted((t for t in trades if t["first_seen"][:16] >= ago(ACT_DAYS) and len(t.get("sides", [])) == 2),
                      key=lambda t: t["first_seen"], reverse=True)
@@ -381,13 +386,15 @@ for t in week_trades:
     sides = [Counter((i["name"], i.get("badges", "")) for i in s["items"]) for s in t["sides"]]
     short = [[[items[key(n)]["name"] if key(n) in items else n, b, c] for (n, b), c in s.items()] for s in sides]
     worth = {src: [side_value(s, src) for s in sides] for src in ("A", "E")}
-    for k in {vk(n, b) for s in sides for (n, b) in s}:
-        if k[1] is None:
-            continue
-        a = act[k[0]]
-        a["t"][k[1]] += 1
-        if len(a["r"]) < RECENT:
-            a["r"].append([t["first_seen"][:16], *short, {src: [round(x, 3) if x else None for x in w] for src, w in worth.items()}])
+    keys = {vk(n, b) for s in sides for (n, b) in s}
+    for k in keys:  # per variant (a trade with two variants of one item counts once for each variant)
+        if k[1] is not None:
+            act[k[0]]["t"][k[1]] += 1
+    for ik in {k for k, v in keys if v is not None}:  # per item: each trade once
+        a = act[ik]
+        a["n"] += 1
+        if len(a["r"]) < RECENT:  # 6 significant digits, not 3 decimals: cheap items' totals were rounded to 0.005 / 0.0
+            a["r"].append([t["first_seen"][:16], *short, {src: [float(f"{x:.6g}") if x else None for x in w] for src, w in worth.items()}])
     # "how it trades vs its value": trades where one side is only this item (one variant, any count). The other side's
     # value divided by this side's value = what the other trader paid, as a multiple of the list value (1 = exactly).
     for i, s in enumerate(sides):
@@ -439,10 +446,13 @@ ads_n = {}
 for src, code in (("amvgg", "A"), ("elve", "E")):
     xs = bot_ads(src, ACT_DAYS)
     ads_n[code] = len(xs)
+    seen_post = set()  # an item counts once per poster per day per side (repeat posts and spam don't pile up)
     for a in xs:
+        who, day = a.get("owner") or ("ad", a["id"]), a["t"][:10]
         for side, slot in (("give", 0), ("get", 1)):
-            for k in {vk(*x.split("|", 1)) for x in a[side] if not x.startswith("#")}:
-                if k[1] is not None:
+            for k in {vk(*x.split("|", 1)) for x in a[side] if not x.startswith("#") and "|" in x}:
+                if k[1] is not None and (who, day, slot, k) not in seen_post:
+                    seen_post.add((who, day, slot, k))
                     act[k[0]]["o"][code][k[1]][slot] += 1
 def pay_summary(ratios):
     """[number of trades, median paid / value, how many paid 5%+ over, how many 5%+ under]"""
@@ -451,7 +461,7 @@ def pay_summary(ratios):
     return [len(r), round(med, 3), sum(x > 1.05 for x in r), sum(x < 0.95 for x in r)]
 
 
-activity = {items[k]["name"]: {"t": dict(a["t"]), "o": {s: dict(v) for s, v in a["o"].items() if v}, "r": a["r"],
+activity = {items[k]["name"]: {"t": dict(a["t"]), "n": a["n"], "o": {s: dict(v) for s, v in a["o"].items() if v}, "r": a["r"],
                                "p": {s: {v: pay_summary(x) for v, x in d.items()} for s, d in a["p"].items() if d}}
             for k, a in act.items()}
 (SITE / "activity.json").write_text(json.dumps({"built": now.isoformat(timespec="minutes"), "days": ACT_DAYS,

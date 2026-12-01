@@ -33,9 +33,10 @@ items = {key(it["name"]): it for it in site["items"]}
 checks = []
 
 
-def add(cid, title, bad, total, what, examples, warn_at=0, note=""):
-    """bad / total = rows failing; warn when bad > warn_at. examples: short strings."""
-    status = "warn" if bad > warn_at else "ok"
+def add(cid, title, bad, total, what, examples, warn_at=0, note="", info=False):
+    """bad / total = rows failing; warn when bad > warn_at. examples: short strings. info: a count to know about, never
+    a pass or a fail (shown grey, left out of the pass count)."""
+    status = "info" if info else "warn" if bad > warn_at else "ok"
     checks.append({"id": cid, "title": title, "status": status, "bad": bad, "total": total,
                    "summary": f"{bad:,} of {total:,} {what}", "note": note, "examples": examples[:8]})
 
@@ -135,7 +136,7 @@ for src, name in (("E", "Elvebredd"), ("A", "amvgg")):
     shares = ", ".join(f"{k} {per[k] / tot[k]:.0%}" for k in sorted(tot, key=lambda k: -per[k] / tot[k]) if per[k])
     add(f"log_vs_list_{src}", f"{name}'s change log ends at today's value", bad, sum(tot.values()),
         "logged variants end more than 5% away from the list (share off, by variant: " + (shares or "none") + ")",
-        [s for _, s in ex], warn_at=sum(tot.values()),  # informational: most of these are known unlogged variants
+        [s for _, s in ex], info=True,  # informational: most of these are known unlogged variants
         note="Known: Elvebredd logs only some variants, and for many pets only one of the two normal ones; the model "
              "skips the ones its log stopped following. Watch the neon / mega fly ride share: it should stay near 0."
              if src == "E" else "")
@@ -247,12 +248,13 @@ for src, at in (("Elvebredd", site.get("elve_at")), ("amvgg", site.get("amvgg_at
         add(f"fresh_{src.lower()}", f"{src}'s list is fresh", int(hrs > 3), 1, f"lists last checked over 3 hours ago ({hrs:.0f} h)", [])
 
 warn = [c for c in checks if c["status"] == "warn"]
+scored = [c for c in checks if c["status"] != "info"]
 (SITE / "checks.json").write_text(json.dumps({"built": now.isoformat(timespec="minutes"), "checks": checks},
                                              separators=(",", ":")), encoding="utf-8")
 for c in checks:
-    print(f'{"WARN" if c["status"] == "warn" else "ok  "} {c["title"]}: {c["summary"]}')
+    print(f'{ {"warn": "WARN", "ok": "ok  ", "info": "info"}[c["status"]]} {c["title"]}: {c["summary"]}')
     for e in c["examples"][:3] if c["status"] == "warn" else []:
         print("       ", e)
 for c in warn:  # shows as an annotation on the GitHub run
     print(f'::warning title=Data check: {c["title"]}::{c["summary"]}')
-print(f"{len(checks) - len(warn)} of {len(checks)} checks ok")
+print(f"{len(scored) - len(warn)} of {len(scored)} checks ok ({len(checks) - len(scored)} for information only)")

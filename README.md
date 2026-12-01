@@ -53,13 +53,21 @@ up calls, with new picks every horizon so each bet counts once.
 
 | Horizon | Threshold | Test months | Up calls right | Down calls right | Top 20 change | All pets | Repeat last change: up right, top 20 |
 |---|---|---|---|---|---|---|---|
-| 7 days | 2% | 19 | 51% | 58% | +6.1% | 0% | 18%, +1.4% |
-| **30 days** | 5% | 17 | 44% | 53% | **+14.0%** | +0.1% | 29%, +4.0% |
-| 90 days | 10% | 13 | 52% | 50% | +23% | +0.7% | 35%, +12% |
+| 7 days | 2% | 19 | 52% | 57% | +6.2% | 0% | 19%, +1.6% |
+| **30 days** | 5% | 17 | 46% | 53% | **+15.0%** | +0.2% | 30%, +5.6% |
+| 90 days | 10% | 14 | 54% | 49% | +24% | +0.6% | 36%, +15% |
 
 At 30 days the gain holds without penny pets and for each variant, and the top 20 beat the average pet in
-17 of 17 months. Most values don't move in a given month (85% at 30 days), so the model calls few moves; when it does,
-it is right about half the time, against 7–8% by chance.
+17 of 17 months (median month +12.5%; the mean is lifted by a few strong months). Most values don't move in a given
+month (about 77% at 30 days in the tested months), so the model calls few moves; when it does, it is right 46% (up)
+to 53% (down) of the time, against about 11% each way by chance. The 90-day figure rests on 14 months, 3 of them
+negative; its median is +15%, and two strong months (+86%, +87%) lift the mean to +24%.
+(Rerun 1 Dec 2026 after the model stopped using normal variants Elvebredd's log no longer follows; before: 30 days
+44% / +14.0%.)
+
+The percentages the site shows next to a call are the model's scores. They run higher than how often calls came
+true in these tests (for example, "likely up" at 30 days averages a score of 56% against 46% coming true), so the
+site states the tested rates next to them.
 
 **What didn't work** (kept here on purpose):
 
