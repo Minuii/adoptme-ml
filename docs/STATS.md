@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 07:16 UTC by the scrape workflow._
+_Updated 2026-12-01 07:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 07:16 UTC by the scrape workflow._
 | amvgg | 21 | 31,909 | 2026-12-01T07:15 |
 | elve | 21 | 7,558 | 2026-12-01T07:15 |
 
-## AMVGG completed trades: 93,589 total
+## AMVGG completed trades: 93,606 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 893 |
+| 2026-12-01 | 910 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 07:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:15 | **Yzoox7**: St Bernard (N), Toasty Red Panda ×3, Snowball Pug ×3, Ginger Cat ×11 | **prun_es**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 07:15 | **skyeszhi**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **Lorenlsalone**: Balloon Unicorn (FR) |
-| 07:15 | **sswadi**: Cow, Dragonfruit Fox (FR) | **5689kgf02**: Munchkin Cat (NR), Polar Bear (FR) |
-| 07:15 | **LeenHF02**: Flash Weasel (NFR), Ride-A-Pet Potion ×4 | **TheOfficialAesthetic**: Fairy Bat Dragon (FR) |
-| 07:15 | **sadlostbunnie**: Pain au Chat, Chihuahua ×3 | **ItsSunMan**: Ride-A-Pet Potion |
-| 07:11 | **goblincore_emor**: Fallow Deer | **ObviousCicada5874**: Ride-A-Pet Potion ×5 |
-| 07:11 | **l_i8ra7**: Fly-A-Pet Potion | **RAFA90938**: Horse (R), Mushroom Friend (R), Ladybug (R) |
-| 07:11 | **Elmasinsano_392**: Lamb (R) | **LYIZA_1976**: Fly-A-Pet Potion |
-| 07:11 | **PineApplee_HedgeHog**: Lionfish ×10 | **KOMOVI9990**: Solar Burst Mega Neon Paint |
-| 07:11 | **Vitamirka**: Kiwi Kiwi ×2 | **Tyyyyy_tyy1**: Ride-A-Pet Potion |
-| 07:11 | **ggjrtemuw**: Turtle (R) | **d3ffici1e**: Pet Handler Pro Certificate ×12 |
-| 07:11 | **realdolIxiq**: Frost Dragon (NFR), African Wild Dog (NR), Pet Handler Pro Certificate, Stray Cat Dragon (M), Mrs. Whiskerpips (MFR), Mr. Whiskerpips (N), Chihuahua (N) ×2 | **lba_fofe**: Bat Dragon (FR), African Wild Dog (FR) |
-| 07:11 | **HangManHannah98**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **jungliis**: Chinese Lantern |
-| 07:11 | **WhiteBoy19**: Bee (MFR) | **wths1n**: Ride-A-Pet Potion ×4 |
-| 07:06 | **PandaWarsPlayz**: Dalmatian (NFR) | **Hiimassr**: Parrot (FR) |
+| 07:25 | **clalouetciedh**: Dragonfly ×18 | **Leviodas**: Ride-A-Pet Potion |
+| 07:25 | **Yumi_Rose8**: Ride-A-Pet Potion ×3 | **diana08759**: Unicorn Cycle |
+| 07:25 | **patatjeoorlog_pro**: Cow (FR), Pig | **Love_086752**: Chocolate Chip Bat Dragon (FR) |
+| 07:25 | **Ilovefoodgimmefud**: Fairy Bat Dragon (FR) ×3, Pig (FR) | **Trixcaughtlackin**: Christmas Pudding Pup (MFR) |
+| 07:25 | **SANDRO293847**: Turtle (FR), Candicorn (FR) | **margini_mini**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion |
+| 07:25 | **CookieGothic**: Chocolate Chip Bat Dragon (FR) | **margini_mini**: Elephant (R), Lion, Christmas Pudding Pup |
+| 07:25 | **NoobToNorthernLands**: Velocirooster (MR) | **pepapepa333**: Grim Dragon (FR), Ghost Bunny ×2, Flamingo (FR), Cow, Toaster Hat, Spring Bunny Nose, Pet Handler Pro Certificate, Sandwich Hat |
+| 07:25 | **Yanadanilova12**: Mr. Whiskerpips | **iMaL_S3R**: Ride-A-Pet Potion |
+| 07:20 | **eddsworldfan27494**: Pupcicle, Starfish, Persian Cat, Snowy Mammoth, Lunar White Tiger, Ribbon Seal, Pomeranian ×2, Little Lamb | **karo_5269**: Ride-A-Pet Potion |
+| 07:20 | **Paletazow**: Parrot (NFR), Peppermint Penguin (R), Frostbite Cub (MFR), Happy Duckling (M), Mechapup (FR) | **Unicornlovaaa146**: Chocolate Chip Bat Dragon (MFR) |
+| 07:20 | **PH_HYPER**: Strawberry Tortle ×2, Harp Seal (N), Aurora Fox (R) | **eclipsed1dream**: Polar Bear (MFR) |
+| 07:20 | **sleewipyy**: Aurora Fox (MFR), Fairy Bat Dragon (MFR), Hare (MFR) | **awfulbrant**: Cabbit (MFR) |
+| 07:20 | **Inclemnc**: Chameleon (R) | **0NekimNick0**: Glormy Backpack |
+| 07:20 | **Zombie_8803**: Golden Jaguar (M) | **amvgg_useonly**: Tree Kangaroo (NR) |
+| 07:20 | **roblox_user_8676283275**: Mermicorn, Owlbear (NFR), Cabbit, Meerkat (R), Rain Cloud Hat | **maxioro_135**: Sakura Spirit (MFR), Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
