@@ -341,7 +341,9 @@ def walk_forward(df, feature_sets=None, last=None):
             for name, mdl in models.items():
                 mdl.fit(Xtr.values, train.y.values)
                 preds[name + suffix] = mdl.predict_proba(Xte.values)
-            imp = (models["logistic regression"][-1].coef_, feats)
+            lin = models["logistic regression"]
+            ind = getattr(lin[0], "indicator_", None)  # the "was missing" flags come after the features
+            imp = (lin[-1].coef_, feats + ([f"{feats[i]} missing" for i in ind.features_] if ind else []))
         for name, P in preds.items():
             rows.append(dict(month=str(m), model=name, n_test=len(test), **scores(test.y.values, P, test)))
         print(f"{m}: train {len(train):,} rows, test {len(test):,}", flush=True)
@@ -402,13 +404,15 @@ def _classifier():
 
 def _linear():
     """Logistic regression. It can't take gaps (offer features are empty before a site's offers begin, or on thin
-    days), so they get the training mean. Until 2026-12-01 they were filled with 0 before scaling, which for the
-    log-share offer features (around -5 to -8) meant "this pet is 100% of all offers"."""
+    days), so they get the training mean, plus a 0/1 "was missing" column per feature with gaps (appended after the
+    features). Until 2026-12-01 they were filled with 0 before scaling, which for the log-share offer features (around
+    -5 to -8) meant "this pet is 100% of all offers"; mean fill alone lost the missing signal the 0 carried (90 d top 20
+    +23.9 -> +20.6%), hence the flags."""
     from sklearn.impute import SimpleImputer
     from sklearn.linear_model import LogisticRegression
     from sklearn.pipeline import make_pipeline
     from sklearn.preprocessing import StandardScaler
-    return make_pipeline(SimpleImputer(strategy="mean"), StandardScaler(), LogisticRegression(max_iter=300, C=0.5))
+    return make_pipeline(SimpleImputer(strategy="mean", add_indicator=True), StandardScaler(), LogisticRegression(max_iter=300, C=0.5))
 
 
 def _regressor(loss="squared_error", q=None):
