@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 01:56 UTC by the scrape workflow._
+_Updated 2026-12-01 02:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 01:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 26,593 | 2026-12-01T01:45 |
-| elve | 21 | 6,439 | 2026-12-01T01:46 |
+| amvgg | 21 | 26,830 | 2026-12-01T02:00 |
+| elve | 21 | 6,505 | 2026-12-01T02:01 |
 
-## AMVGG completed trades: 92,972 total
+## AMVGG completed trades: 92,977 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 276 |
+| 2026-12-01 | 281 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,11 @@ _Updated 2026-12-01 01:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:00 | **Solecitalamasbonita**: Fly-A-Pet Potion ×2 | **Julyarmixd8**: Unicorn Backpack |
+| 02:00 | **dopssssssssssssssss**: Alpaca, Crocodile (FR), Mr. Whiskerpips (MR) | **revo4_ka**: Strawberry Shortcake Bat Dragon (FR) |
+| 02:00 | **zoan_00**: Border Collie (FR), Border Collie, Alien Eyes Hat, Bready Necklace, Butter Knife | **PunlurDelReylizzy**: Sugar Glider (FR), Burger Bear (NR) |
+| 02:00 | **iD4vX**: Parrot (FR) | **c_ischeese**: Cow (NFR), Vampire Dragon (NFR), Lion Cub, Cabbit (R), Siamese Cat, Dango Penguins (NR), Dire Wolf (MFR) |
+| 02:00 | **1j_lo**: Cow, Pet Handler Pro Certificate ×2 | **Termovalorizzatore45**: Kangaroo (NFR) |
 | 01:56 | **tokiplayz_omila**: Arctic Fox | **Dunkinhailey**: Brown Bear, Ride-A-Pet Potion ×4, Quokka, Therapy Dog |
 | 01:56 | **yuumiuro**: Fairy Bat Dragon (FR) | **hanb3ki**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×8 |
 | 01:56 | **buang2oo**: Dango Penguins ×14 | **carolzinhac2009**: Cow (FR) |
@@ -49,11 +54,6 @@ _Updated 2026-12-01 01:56 UTC by the scrape workflow._
 | 01:51 | **kxil_008**: Ride-A-Pet Potion ×4 | **62_jamila**: Jester Dragon |
 | 01:51 | **akhikic**: Bat Dragon (FR) | **putridiecro**: Owl (NFR), Giant Panda (FR), Giant Panda (R), Cow (FR), Lunar Moon Bear (MFR), Dango Penguins |
 | 01:51 | **littlefelonies**: Ride-A-Pet Potion, Dragonfruit Fox | **briannakitty55**: Blue Betta Fish (NFR) |
-| 01:51 | **XxxMila_xxx01**: Hedgehog (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **Rats_n0nody33**: Goose (FR), Candyfloss Chick (R), Elephant, Goat (R), Border Collie (R) |
-| 01:51 | **C0xrbin**: Sugar Glider ×2 | **Hikonik**: Chocolate Dutch Guinea Pig (NR), Snow Owl (NR), Unicorn (FR), Harp Seal (N), Burger Bear (N), Dango Penguins (R), Mr. Whiskerpips (MR), Skelicorn (MFR), Santa Hat, Fly-A-Pet Potion, Ride-A-Pet Potion ×5, Tuxedo Cat, Classic Trade Stand |
-| 01:51 | **tyjei736**: Blazing Lion (FR), Unicorn Horn, Munchkin Cat | **PR0BMEMO**: Giant Panda (FR) |
-| 01:51 | **the_gido9fan2**: Phoenix (NFR) | **RobloxUsersEqualHard**: Ride-A-Pet Potion ×6 |
-| 01:51 | **abdoosaad**: Kangaroo (R) | **cutezxnat**: Hare, Mochi Meow (M), Sea Turtle (M), Frozen Penguin (MR), Silly Duck, Mole (M), Bobageist (M), Gumball Caterpillar (M), River Otter (M), Ride-A-Pet Potion, Tree Sasquatch (M), Sushi Penguin, Irish Setter (M), Patchy Bear (M) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
