@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 04:11 UTC by the scrape workflow._
+_Updated 2026-12-01 04:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 04:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 28,773 | 2026-12-01T04:00 |
-| elve | 21 | 6,965 | 2026-12-01T04:01 |
+| amvgg | 21 | 29,018 | 2026-12-01T04:15 |
+| elve | 21 | 6,989 | 2026-12-01T04:15 |
 
-## AMVGG completed trades: 93,243 total
+## AMVGG completed trades: 93,248 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 547 |
+| 2026-12-01 | 552 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,11 @@ _Updated 2026-12-01 04:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:15 | **guillemoran**: Bat Dragon (FR), Frost Dragon (FR), Slime (MFR) | **darkknight_7681**: Strawberry Tortle (M) ×3 |
+| 04:15 | **cbmelissa**: Pupcake (M), Leopard Cat (MR), Raccoon (M), Maine Coon (M), Merhorse (MR), Indian Leopard (M), Shiba Inu (M), Mexican Wolf (M), Ride-A-Pet Potion | **LilPumpkin2oo2**: Siamese Cat (R), Dragonfruit Fox (NR) |
+| 04:15 | **antilucqa**: Ice Cream Hermit Crab (NFR), Christmas Pudding Pup (FR), Fly-A-Pet Potion ×2 | **Hikonik**: Werewolf (FR) |
+| 04:15 | **Tradeaccountonlycris**: Unicorn Horn, Pancake Stack, Spring Bunny Feet, Ride-A-Pet Potion | **lacequill**: Fairy Bat Dragon (FR) |
+| 04:15 | **cristal282816**: Cow (NFR), Rain Cloud Hat, Fly-A-Pet Potion | **aLiEnGiRl_e**: Goose (NFR) |
 | 04:11 | **Lda280**: Fire Foal (M) | **lxHatsunexl**: Slothula Transformation Animated Sticker |
 | 04:11 | **PlIJsAq**: Siamese Cat (R) | **nelll1e**: Unicorn Horn |
 | 04:11 | **c_ischeese**: 2022 Birthday Party Hat, Bready Necklace, Spring Bunny Feet, Latte Kitsune (R) | **midkiIl**: Cherry-On-Top |
@@ -49,11 +54,6 @@ _Updated 2026-12-01 04:11 UTC by the scrape workflow._
 | 04:06 | **Oneran0**: Ride-A-Pet Potion ×2 | **Rryiiaaaoo**: Ice Wolf (R) |
 | 04:06 | **Oneran0**: Mermicorn (R), Copycat (R), Sloth (R) | **Pelmeshik2007**: Fairy Bat Dragon (FR) |
 | 04:06 | **MOR_COVUSHA**: Golden Unicorn (FR), Little Lamb ×2, Clumpty ×4 | **TUA_Kamy05**: Ride-A-Pet Potion |
-| 04:06 | **T1REDOFYOUU**: Rubber Ducky (M), Pinkypillar (M), Gumball Caterpillar (N), Ice Moth Dragon, Beaver (M), Aye Aye (N) ×2 | **XzMonolds**: Pet Handler Pro Certificate |
-| 04:06 | **Youalreadyknowme803**: Space Fleet House, Fly-A-Pet Potion | **MyStarPets1**: GoKart |
-| 04:06 | **dimetacrine**: Candicorn, Strawberry Tortle (R) | **wjredmind**: Munchkin Cat (FR), Munchkin Cat (R), Munchkin Cat ×2, Ram |
-| 04:06 | **Cherntao**: Pain au Chat (M), Fly-A-Pet Potion ×2, Unicorn (R) | **rinata467728**: Kitty Bat (MFR) |
-| 04:06 | **re_eee0**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×8 | **soul1nquestion**: Siamese Cat (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
