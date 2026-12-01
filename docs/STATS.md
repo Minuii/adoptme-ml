@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 04:46 UTC by the scrape workflow._
+_Updated 2026-12-01 04:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 04:46 UTC by the scrape workflow._
 | amvgg | 21 | 29,485 | 2026-12-01T04:45 |
 | elve | 21 | 7,107 | 2026-12-01T04:46 |
 
-## AMVGG completed trades: 93,304 total
+## AMVGG completed trades: 93,333 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 608 |
+| 2026-12-01 | 637 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 04:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:45 | **dereckpr12**: Pig | **tingsMum**: Ride-A-Pet Potion ×8 |
-| 04:45 | **HEARTS4_MELAINE**: Fly-A-Pet Potion | **dr1foreman**: Pet Handler Pro Certificate |
-| 04:45 | **TMDung20**: Crow (FR) | **reality_sparkles**: Arctic Reindeer (FR) ×3 |
-| 04:45 | **aavqaii**: Candy Hare (MFR) | **narwhalslov**: Royal Corgi (MFR) |
-| 04:45 | **puchainela77**: Undead Jousting Horse (FR), Sheeeeep (R), Fly-A-Pet Potion ×2, Pet Handler Pro Certificate | **MaxSpeeeed**: Turtle (NFR) |
-| 04:45 | **puchainela77**: Frosty Glow Mega Neon Paint, Binturong | **Valen84532**: Pink Cat Ear Headphones |
-| 04:45 | **roblox_user_8676283275**: Ballet Swan (MFR), Ice Cream Hermit Crab (MFR), Fallow Deer (NFR) | **LEODAGOATT710**: Sugar Axolotl (MFR) |
-| 04:45 | **xxl0vexX5**: Undead Jousting Horse (FR), Hot Doggo (FR), Polar Bear, Fly-A-Pet Potion | **xx_sunny2003**: Dalmatian (FR) |
-| 04:45 | **InxversedTimeiix**: Christmas Pudding House | **itzxer_NYA0**: Ride-A-Pet Potion |
-| 04:45 | **bt21_army773**: Siamese Cat (R), Cotton Candy Hat, Count Slothula, Unicorn, Angus Calf | **Snxwllie**: Zombie Buffalo (NFR) |
-| 04:45 | **elproXD_7v7**: Pain au Chat ×6 | **viibinxabby**: Fly-A-Pet Potion |
-| 04:45 | **v4niiela**: Ride-A-Pet Potion ×2 | **Iobotomyd**: Storm Condor (M) ×5 |
-| 04:45 | **BHTN_CANXRE**: Red Panda (M) | **Fluffbxiii25**: Ride-A-Pet Potion |
-| 04:45 | **iaMatthieu1**: Cow (R) | **yoncha77**: Moonbeam Peacock, Christmas Pudding Pup (FR), Christmas Pudding Pup, Caelum Cervi, Ring-Tailed Lemur (R) |
-| 04:45 | **RainBOW_Vam47**: Jester Dragon (NFR), Yule Log Dog (NFR), Hamster | **XOU1Y**: Fairy Bat Dragon (FR) |
+| 04:55 | **Sealeoxs**: Mini Pig (MFR), Rainbow Maker | **Sudbainajnxa120183**: Cabbit (MFR), Alpaca (R) |
+| 04:55 | **Tad4ch1**: Peppermint Penguin (FR) | **Yasaas13**: Alpaca (FR) |
+| 04:55 | **InxversedTimeiix**: Vol. 2 Pets Plus Sticker Pack | **RealVeronnisaa**: Ride-A-Pet Potion |
+| 04:55 | **robloxismy13threas0n**: Fairy Bat Dragon (MFR) | **App1e_ju1c33**: Bush Elephant (MFR) |
+| 04:55 | **aydachan200311**: Cow (FR) | **00Marina007**: Fly-A-Pet Potion ×18 |
+| 04:55 | **iaMatthieu1**: Pig (NR) | **Chol0812**: Christmas Pudding Pup, Aurora Fox (FR), Arctic Dusk Dragon (FR), Aurora Fox (R) |
+| 04:51 | **Diegoneitho**: Alpaca, Mahi Mahi (M) | **gabBNS67**: Fairy Bat Dragon (FR) |
+| 04:51 | **Deadpool9016555555**: Pupcicle ×5 | **neversettledme**: Ghostly Cat (N), Indian Flying Fox, Tree Kangaroo |
+| 04:51 | **aydachan200311**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **Diablita_kunxd20**: Aussie Egg |
+| 04:51 | **BlgBUNNS_NARUTO**: Ride-A-Pet Potion | **inquireese**: Southeast Asia Egg ×2 |
+| 04:51 | **human4691236**: Cow (FR), Ride-A-Pet Potion | **Cottencandy22467**: Strawberry Shortcake Bat Dragon (FR) |
+| 04:51 | **MOONLITSONATA_08**: Samoyed (NR), Granny Wolf (N), Grinmoire (N), Thunderfisher (N), Zebra (N), Shiba Inu (N), Pinkypillar (N) | **LEMON_DEMONKE**: Ride-A-Pet Potion |
+| 04:51 | **roblox_user_8676283275**: Owl (FR), Balloon Unicorn (FR), Haetae (FR) | **removemodsoren**: Sugar Axolotl (MFR), Siamese Cat (MFR), Copycat (MFR), Cow (NFR), Rainbow Maker |
+| 04:51 | **curemysorrowsq**: Ride-A-Pet Potion | **addmysecondaccount**: Mighty Haetyphoon Animated Sticker, Pain au Chat |
+| 04:51 | **caticaaa**: Albino Monkey (NFR), Pupcicle ×4, Copycat | **AMELIESFABXO**: Arctic Reindeer (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
