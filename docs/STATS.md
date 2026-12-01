@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 22:41 UTC by the scrape workflow._
+_Updated 2026-12-01 22:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 22:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 75,477 | 2026-12-01T22:41 |
-| elve | 21 | 35,888 | 2026-12-01T22:40 |
+| amvgg | 21 | 75,737 | 2026-12-01T22:45 |
+| elve | 21 | 35,957 | 2026-12-01T22:46 |
 
-## AMVGG completed trades: 96,621 total
+## AMVGG completed trades: 96,627 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 4,026 |
+| 2026-12-01 | 4,032 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,12 @@ _Updated 2026-12-01 22:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:45 | **SamXweirdo**: Ballet Swan (MFR), Fallow Deer (MFR), Silverback Gorilla | **snoringkai**: Glacier Moth (MFR), Munchkin Cat (MFR) |
+| 22:45 | **Kir4kaa**: Unicorn | **awsomsaucewithtaco**: River Otter (M) |
+| 22:45 | **awsomsaucewithtaco**: River Otter (M) | **Kir4kaa**: Unicorn |
+| 22:45 | **Amy_lee1239**: Strawberry Shortcake Bat Dragon (FR), Irish Water Spaniel (R), Red Dutch Guinea Pig | **whimsyyblues**: Bush Elephant (NFR) |
+| 22:45 | **nzemniece1**: Electric Tide Mega Neon Paint | **Hungry_Sleppy**: Hooray Pink Mega Neon Paint |
+| 22:45 | **X_evver**: Silverback Gorilla (NFR), Silverback Gorilla (NR), Chocolate Dutch Guinea Pig (MFR), French Bulldog (MFR), Sushi Penguin (MFR) | **KnifeonKeys**: Silverback Gorilla (M), Dango Penguins (NR), Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 22:41 | **FrostPixel5930**: Crystal Egg ×18 | **6scyr**: Ride-A-Pet Potion |
 | 22:41 | **Anjel0395**: Ballet Swan (MFR), Leopard Cat (MFR) | **sIeepylui**: Munchkin Cat (MFR) |
 | 22:41 | **bbunzie2**: Fly-A-Pet Potion | **lxHatsunexl**: Hooray Pink Mega Neon Paint, Rose Quartz Glow Mega Neon Paint |
@@ -48,12 +54,6 @@ _Updated 2026-12-01 22:41 UTC by the scrape workflow._
 | 22:41 | **Snail_w4il**: Cryptid (FR) | **CelesteGalax679**: Sheeeeep (MFR) |
 | 22:41 | **pepe4rea1**: Candicorn (NFR), Cotton Candy Hat | **yeetimaheadout7**: Strawberry Shortcake Bat Dragon (FR) |
 | 22:41 | **imelix079**: Fly-A-Pet Potion, Blossom Snake (NR), Blue Cat (M) | **pouvvwa123456**: Snow Owl (NR), Badger (M) |
-| 22:41 | **yk_xlea**: Fly-A-Pet Potion, Ride-A-Pet Potion | **pouvvwa123456**: Robo Dog (NFR) |
-| 22:41 | **sleepy_s0ren**: Puffin (NR) | **Mia_Putnam**: Turtle (FR) |
-| 22:41 | **shodidodi**: Rain Cloud Hat, Sea Skeleton Panda (M), Cattuccino (M), Rain Hat, Maine Coon (N), Gummy Guana (M) | **kaylamicmi**: Flamingo (R) |
-| 22:41 | **francyflop**: Turtle (FR) ×2 | **pranavsen**: Monkey King |
-| 22:41 | **selldf323232**: Cow (FR), Ride-A-Pet Potion ×6 | **sotka_no**: Siamese Cat (R) ×2 |
-| 22:41 | **123_supperdupper**: Copycat (NF), Copycat, Chicken (NR), Chocolate Dutch Guinea Pig (N), Ram (NR) | **yeetimaheadout7**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
