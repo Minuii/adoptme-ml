@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 17:26 UTC by the scrape workflow._
+_Updated 2026-12-01 17:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 17:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 54,754 | 2026-12-01T17:25 |
-| elve | 21 | 16,580 | 2026-12-01T17:25 |
+| amvgg | 21 | 55,132 | 2026-12-01T17:30 |
+| elve | 21 | 16,663 | 2026-12-01T17:31 |
 
-## AMVGG completed trades: 95,433 total
+## AMVGG completed trades: 95,441 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 2,838 |
+| 2026-12-01 | 2,846 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,14 @@ _Updated 2026-12-01 17:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 17:30 | **vfiffj574**: Sugar Glider, Ride-A-Pet Potion | **kracoto4ka9**: Kangaroo (FR), Velocirooster ×2 |
+| 17:30 | **VitaIyapris**: Owl (NFR), Cryptid (FR) ×2, Cryptid (R), Christmas Pudding Pup (MFR) ×4, Shark Puppy (NFR), Arctic Reindeer (FR), Chocolate Chip Bat Dragon (R), Fairy Bat Dragon (FR) ×2, Crow (FR), Jousting Horse (NFR) | **akzoad**: Owl (MFR) |
+| 17:30 | **XzDanc3ryFDanc3rfzX1**: Ride-A-Pet Potion, Gingerbread Mansion | **adorable_rhian**: Pet Handler Pro Certificate |
+| 17:30 | **6arixia**: Christmas Pudding Pup (NFR) | **milka2137396**: 2022 Birthday Party Hat |
+| 17:30 | **Elmasinsano_392**: Ghost Bunny (R) | **MINICHIPS2345**: Fly-A-Pet Potion |
+| 17:30 | **bellettuce20**: Owl (FR), Balloon Unicorn (FR) | **lianaady**: Arctic Reindeer (FR) |
+| 17:30 | **bellettuce20**: Shadow Dragon (FR) | **lianaady**: Arctic Reindeer (FR) |
+| 17:30 | **bellettuce20**: Evil Unicorn (FR) | **lianaady**: Arctic Reindeer (FR), Cow (FR) |
 | 17:25 | **bisnaguinhahomisecoa**: Strawberry Tortle (R), Fly-A-Pet Potion | **CuppysCupcake**: Fairy Bat Dragon (FR) |
 | 17:25 | **Machaddkkj**: Kangaroo (FR), Copycat | **sdddi40**: Grim Dragon (FR) |
 | 17:25 | **Haipookie26**: Snow Puma (N) | **OMGGAME1234567**: Dolphin |
@@ -46,14 +54,6 @@ _Updated 2026-12-01 17:26 UTC by the scrape workflow._
 | 17:25 | **AxelCruz266**: Crystal Egg ×18 | **omachitp**: Ride-A-Pet Potion |
 | 17:25 | **DED_XD60**: Ride-A-Pet Potion | **AxelCruz266**: Crystal Egg ×18 |
 | 17:25 | **hjhjfjfjfy**: Binturong, Bubblegeist, Admin Abuse Egg | **littlefelonies**: Hooray ×2 |
-| 17:25 | **rycnqdq**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion | **leonbravlstars228**: S'mores Raccoon (M) |
-| 17:25 | **Liaurreal_Bestie**: Chocolate Chip Bat Dragon (FR) | **Foxy_Bonny28**: Alpaca (FR) |
-| 17:25 | **XxLipton_LemonxX**: Christmas Pudding House | **myladygototheriptide**: Ride-A-Pet Potion |
-| 17:25 | **roblox_user_4753536563**: Fly-A-Pet Potion | **kotsna23**: Cerberus (R) |
-| 17:25 | **7vika7764**: Ride-A-Pet Potion | **jxxj395**:  |
-| 17:25 | **iiEvenstar**: Kangaroo (MFR), Christmas Pudding Pup, Eggnog Dog (MFR) | **nikiph9w**: Christmas Pudding Pup (MFR) |
-| 17:25 | **fenix085L**: Lion, Matcha Cat (R), Haetyphoon (FR), Sakura Spirit (FR), Copycat, Glormy Leo, Fly-A-Pet Potion, Ride-A-Pet Potion, Octopus | **i6so1**: Strawberry Shortcake Bat Dragon (FR) |
-| 17:25 | **chipsodaqueenpop**: Arctic Reindeer (NFR) | **Kvammletitraketa**: Dalmatian (FR), Chocolate Chip Bat Dragon (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
