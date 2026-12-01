@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 20:31 UTC by the scrape workflow._
+_Updated 2026-12-01 20:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 20:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 67,623 | 2026-12-01T20:30 |
-| elve | 21 | 27,975 | 2026-12-01T20:31 |
+| amvgg | 21 | 68,277 | 2026-12-01T20:41 |
+| elve | 21 | 28,792 | 2026-12-01T20:40 |
 
-## AMVGG completed trades: 96,162 total
+## AMVGG completed trades: 96,209 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 3,567 |
+| 2026-12-01 | 3,614 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 20:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:30 | **BlackVoyager12**: Fly-A-Pet Potion ×18 | **maxwertaq**: Cow (FR) |
-| 20:30 | **xXKan_CanadaXx**: Ermine (MR), Rubber Ducks | **luvrxnee**: Ancient Dragon (FR), Winged Horse (F), Strawberry Shortcake Ducky (R), Jumpscare (M), Ermine (R), Red Panda (NFR), Black-Footed Ferret (NR) |
-| 20:30 | **RamoneTheRamona**: Banded Palm Civet (M), Candy Flare Mega Neon Paint | **EaTsomecorn123**: Pet Handler Pro Certificate |
-| 20:30 | **sleepy_s0ren**: Toaster Hat | **angwelss**: Bunny Swirl (MFR) |
-| 20:30 | **CME123TAHKA**: Toucan (M) | **Secret_Secretov321**: Ride-A-Pet Potion |
-| 20:30 | **ppomkoo**: Hooray Pink Mega Neon Paint, Chihuahua | **Z4Z4LORD**: Ride-A-Pet Potion |
-| 20:30 | **1LYELLAAXO**: English Sheepdog (MFR) | **leon_derholzbauer**: Yeti (MFR) |
-| 20:30 | **rat4t0uil1e**: Bat Dragon (FR), Candyfloss Chick (R), Unicorn Horn, Spring Bunny Hood, Elf Hat | **vdkskull**: Cryptid (MFR) |
-| 20:30 | **Xxskibidy67**: Goose (NFR), Siamese Cat (MFR), Cow (FR), Cabbit | **funbunicake**: Frost Dragon (FR), Candicorn (FR) |
-| 20:30 | **milka2137396**: Unicorn Horn, Head Chef, Spring Bunny Nose, Bready Necklace | **n0fxxl1ngs**: Angel Wings |
-| 20:30 | **tradeswlav**: Christmas Pudding Pup (N), Fly-A-Pet Potion | **mariiass638**: Harp Seal (MFR) |
-| 20:30 | **5A2here**: Copycat (FR), Fly-A-Pet Potion, Ghost Bunny (NR) | **qwerty1234566543217**: Frost Fury (NFR) |
-| 20:30 | **Spoderman_as2**: Frostbite Bear ×2, Shark Puppy | **yeetimaheadout7**: Strawberry Shortcake Bat Dragon (FR) |
-| 20:30 | **matejs75**: Pet Handler Pro Certificate | **alisa_topchik95**: Fly-A-Pet Potion |
-| 20:25 | **Cosmo_syx**: Evil Unicorn (FR) | **RosalinaUwU200**: Turtle (FR), Turtle (R), Kangaroo (FR), Kangaroo, Munchkin Cat, Frost Fury (R), Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
+| 20:41 | **Black_Mari10**: Bakeneko (M) | **cari_heart**: Squid, Princess Capuchin Monkey, Burning Bunny |
+| 20:41 | **SecretlyRage**: Fly-A-Pet Potion | **YashaXShiro**: German Shepherd (R) |
+| 20:41 | **kk33kzq**: Arctic Dusk Dragon (R) | **grijfe8r**: Ride-A-Pet Potion ×4 |
+| 20:41 | **browniePreppy_3**: Pain au Chat | **notcaiti**: Maneki-Neko |
+| 20:41 | **samarina_16**: Ride-A-Pet Potion | **sneganii**: Chihuahua ×4 |
+| 20:41 | **Angelbatista_me2**: Evil Unicorn (FR), Cow (FR), Kangaroo (R) | **kroko182**: African Wild Dog (FR) |
+| 20:41 | **gxvupx**: Alpaca (FR) | **sassukkii**: Cow (R) |
+| 20:41 | **limonkaliker**: Mighty Haetyphoon Animated Sticker | **LenaFofis130**: Pupcicle |
+| 20:41 | **Fluffykitty_08**: German Shepherd (MFR), Water Rabbit (N) | **Alissa_lovely90**: Ram (MFR) |
+| 20:41 | **pinponkgoku2**: Sheeeeep (R) | **Engla06301**: Ice Cream Cone Hat |
+| 20:41 | **1tsbraii**: Blue Jay, Alicorn, Black Kite, Clownfish, Orca, Ladybug, Komodo Dragon, Kelp Raider, Peachick, Peregrine Falcon | **Mintsunooi**: Ride-A-Pet Potion |
+| 20:41 | **chapa4ka579**: Punk Pony ×4 | **Mintsunooi**: Ride-A-Pet Potion |
+| 20:36 | **Ksusha_broooooo**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Sakura Scythe, Hot Doggo Sticker | **qwerty1234566543217**: Copycat (FR) |
+| 20:36 | **Lenoodle8**: Candyfloss Chick (FR), Sheeeeep (R) | **cHarMing_ActOr12**: Christmas Pudding Pup (NFR) |
+| 20:36 | **SoftyGirl371**: Pig (R) | **Galaxy_Magda02**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
