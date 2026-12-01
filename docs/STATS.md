@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 18:01 UTC by the scrape workflow._
+_Updated 2026-12-01 18:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 18:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 57,481 | 2026-12-01T18:00 |
-| elve | 21 | 18,653 | 2026-12-01T18:01 |
+| amvgg | 21 | 58,212 | 2026-12-01T18:11 |
+| elve | 21 | 19,511 | 2026-12-01T18:10 |
 
-## AMVGG completed trades: 95,571 total
+## AMVGG completed trades: 95,622 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 2,976 |
+| 2026-12-01 | 3,027 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 18:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:00 | **kylebarcebas1**: Burger Boots, Back Taco, Banana Hat, Rubber Ducks | **faufauss19**: Ride-A-Pet Potion ×3 |
-| 18:00 | **Mashaismybest**: Polar Bear (FR), Musk Ox (N), Ride-A-Pet Potion | **Kvas_028473**: Slime (N) |
-| 18:00 | **ybbuca**: Golden Ladybug (R), Mochi Meow, Ginger Cat | **Mariyansofi**: Ride-A-Pet Potion |
-| 18:00 | **UltttraHamsterGang**: African Wild Dog (NFR), Owlbear (MFR), Cherry-On-Top, 2022 Birthday Party Hat, Unicorn Horn ×2, 2022 Birthday Party Horn, Tiny Wings | **AMYSV1B3X0**: Alpaca (MFR), Cabbit (MFR) |
-| 18:00 | **daanz2**: Koala (R), Sea Turtle (N), Oakee (M), Poodle (M) | **Tuuu_Madreee2**: Fly-A-Pet Potion |
-| 18:00 | **Sn3akyw0lfBloxgames**: 2022 Birthday Cake | **cr777mm_0**: Sushi Penguin (MFR) |
-| 18:00 | **homka_lina29**: Arctic Reindeer (FR), Red Dutch Guinea Pig (NR) | **C4K3YK1TTEN**: Dalmatian (FR), Ride-A-Pet Potion |
-| 18:00 | **kourabies31415**: Wyvern (F), Cat (M), Dragon, Dragonfly | **pawispiwis**: Ride-A-Pet Potion |
-| 18:00 | **Esikiiomuru**: Glyptodon (MFR) | **Ameliioooo**: Velocirooster, German Shepherd, Scarlet Butterfly (NR) |
-| 18:00 | **Sonya73p**: Fly-A-Pet Potion ×16, Ride-A-Pet Potion | **V4mp_1respitt**: Halo |
-| 18:00 | **starswirl_64**: Koi Carp ×4 | **dasha_123qwr**: Ride-A-Pet Potion |
-| 18:00 | **12kyanni12k**: Snow Monkey (MFR) | **dumadumacarbon**: White Sand Dollar (MFR), Tuxedo Cat (MFR), Pupcicle ×3 |
-| 18:00 | **AzamatR11**: Fly-A-Pet Potion, Crimson Cape | **cookie_lilymagic**: Ride-A-Pet Potion ×2 |
-| 18:00 | **Anime_Masha09**: Cow (FR) | **Tuuu_Madreee2**: Fly-A-Pet Potion ×18 |
-| 18:00 | **Tone_ton2**: Maneki-Neko, Huntsman Robin ×2, Skelicorn, Easter Bunny, Garden Egg | **Katty12101**: Ride-A-Pet Potion |
+| 18:11 | **Vilka08353**: Fairy Bat Dragon (FR) | **DoniKraken222**: Strawberry Tortle (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 18:11 | **WeUseReal**: Snow Owl (NR) | **sashas988**: Binturong (NR) |
+| 18:11 | **owdjhd**: Pig (FR), Ride-A-Pet Potion ×4, Pet Handler Pro Certificate ×2 | **Vitek_228666**: Kangaroo (FR) |
+| 18:11 | **Mona07021**: Mini Pig (MFR), Giraffe Backpack | **regalarmealgo12**: Amethyst Penguin (NFR) |
+| 18:11 | **elvsiuu**: Caterpillar, Vanilla Penguin, Dragonfruit Fox, Octopus, French Bulldog, Ride-A-Pet Potion ×5 | **Elmasinsano_392**: Unicorn Horn |
+| 18:11 | **popadastr000**: Copycat (NR) | **igvxruu**: Flamingo (R) |
+| 18:11 | **worriorcatfan36**: Ride-A-Pet Potion, Cherub Chipmunk, 2026 Birthday Butterfly (M), Stitches (N), Cattuccino (N) | **MyStarPets1**: Pumpkin Carriage |
+| 18:11 | **altushka315**: Fly-A-Pet Potion ×7, Christmas Pudding Pup (R) | **M7XX2007**: Tilcayo |
+| 18:11 | **YTKA_StrayKids**: Clover Cow (MFR), Gilded Snake (N) | **Milim7Nava**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
+| 18:11 | **idarealbunny**: Peppermint Penguin (R), Peppermint Penguin (FR), Cabbit (R) | **cristal282816**: Goose (NFR) |
+| 18:11 | **YOKOZ303**: Fly-A-Pet Potion ×17 | **5ek20o**: Arctic Dusk Dragon (NFR) ×2 |
+| 18:11 | **amolanutellaxdxd**: Cow (FR), Pelican (R), Crocodile, Lion, Fly-A-Pet Potion | **sleepysmi**: Fallow Deer (MFR) |
+| 18:11 | **BOLGARKA_1984**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **zvfyfyf**: Owlbear (R) |
+| 18:11 | **flears_brai**: Monkey King | **NNuWiIxxX_14**: Turtle (NFR) |
+| 18:06 | **Cinzsins**: Giraffe (FR) | **divineproblem**: Hot Doggo (MFR), Border Collie (R), Violet Butterfly (MFR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
