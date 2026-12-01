@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 11:41 UTC by the scrape workflow._
+_Updated 2026-12-01 11:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 11:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 35,871 | 2026-12-01T11:30 |
-| elve | 21 | 8,449 | 2026-12-01T11:31 |
+| amvgg | 21 | 36,118 | 2026-12-01T11:45 |
+| elve | 21 | 8,488 | 2026-12-01T11:46 |
 
-## AMVGG completed trades: 94,203 total
+## AMVGG completed trades: 94,204 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 1,507 |
+| 2026-12-01 | 1,508 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,7 @@ _Updated 2026-12-01 11:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:45 | **robloxcusayra**: Cow (FR), Kangaroo (FR), Pink Betta Fish (N), Flash Weasel | **Krvsvha**: Arctic Reindeer (FR) |
 | 11:41 | **xx_sunny2003**: Jester Dragon (NR) | **EinhornKatze2000**: 2022 Birthday Cupcake Shoes |
 | 11:41 | **00099hh1**: Kangaroo (FR) | **zalypapoppka**: Unicorn (MFR) |
 | 11:41 | **GeneralPatrick_14**: Kangaroo (FR), Werewolf (R) | **CommonTotravelerAx3**: Strawberry Shortcake Bat Dragon (FR) |
@@ -53,7 +54,6 @@ _Updated 2026-12-01 11:41 UTC by the scrape workflow._
 | 11:41 | **vanyagames_yt**: Parrot (FR) ×2, Balloon Unicorn (FR), Goat (MFR), Evil Unicorn (FR), Chocolate Chip Bat Dragon (FR) ×3 | **Le_ha65**: Parrot (MFR), Ride-A-Pet Potion ×2 |
 | 11:41 | **Kjbrwaeruertaea**: Glormy Hound (N) | **vamq0_3**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
 | 11:41 | **TrueGemz**: Balloon Unicorn (FR), African Wild Dog (FR), Giant Panda (FR) ×2 | **yuri_dragon32**: Giant Panda (NFR), Unicorn Horn |
-| 11:41 | **shainikss**: Kiwi Kiwi ×3 | **L0STAN0N_Again**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
