@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 14:25 UTC by the scrape workflow._
+_Updated 2026-12-01 14:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 14:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 38,619 | 2026-12-01T14:15 |
-| elve | 21 | 9,045 | 2026-12-01T14:15 |
+| amvgg | 21 | 38,868 | 2026-12-01T14:30 |
+| elve | 21 | 9,128 | 2026-12-01T14:31 |
 
-## AMVGG completed trades: 94,729 total
+## AMVGG completed trades: 94,772 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 2,033 |
+| 2026-12-01 | 2,076 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 14:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:25 | **UitrorRen97**: Caterpillar | **kokos_gamers**: Jester Dragon (FR), Jester Dragon (R) ×2 |
-| 14:25 | **jemailah_playzuh**: Fairy Bat Dragon (FR), Pig | **vikwpy**: Hot Doggo (FR) |
-| 14:25 | **lleyysfty**: Chihuahua ×4 | **Viphiel**: Ride-A-Pet Potion |
-| 14:25 | **Bigjag2345**: Werewolf (FR), Fly-A-Pet Potion, Alicorn, Diamond Mahi Mahi | **Shiroooaltt**: Black-Chested Pheasant (R) ×2 |
-| 14:25 | **Mytradeaccountforme**: Peppermint Penguin (R), Chihuahua (MFR), Tuxedo Cat (NR), Field Mouse | **Dragonlegend2130**: Latte Kitsune (MFR), Ride-A-Pet Potion |
-| 14:25 | **hipiggyya**: African Wild Dog (N), Dalmatian | **JerryTheBaddest1**: Balloon Unicorn (NFR) |
-| 14:25 | **anonz_01**: Mummy Spider (N) | **Ciella8**: Christmas Pudding House |
-| 14:25 | **mardhiahmarnah2020**: Fairy Bat Dragon (R), Fly-A-Pet Potion | **XxPrincessochkAxX**: Sugar Glider (FR) |
-| 14:25 | **serafima271120**: Turtle (FR), Turtle (R), Bubblegeist, Diamond Mahi Mahi, Bobageist | **Tone_ton2**: Turtle (NFR) |
-| 14:25 | **AlastorDanger**: Lava Dragon (R) | **Yumi_Rose8**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 14:25 | **Adoptme_prety**: Parrot (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **pesnyaups9**: Parrot (FR), Cow (FR), Evil Unicorn (FR), Kangaroo (FR) ×2 |
-| 14:25 | **PrisonLifePro106**: Bauble Buddies (R), Ehecatl (N) | **HET3AKOHAM**: Ride-A-Pet Potion |
-| 14:25 | **fortress0f**: Zombie Wolf (M), Stray Cat Dragon (M) | **q2kachu**: Flash Weasel ×5 |
-| 14:25 | **iiPurplegalaxy127**: Rainbow Maker, 2022 Birthday Cake, Chicken (NFR) | **xXDestroyerCatXx**: Polar Bear (MFR), Mule (MFR), Ghost Bunny (MFR) |
-| 14:25 | **Alberomali13**: Patchy Bear (MR), Ghost Wolf (MR), Fire Stallion (N) | **papayazzzgod**: Lava Dragon (FR) |
+| 14:30 | **laurenn_133**: Candyfloss Chick (FR), Caterpillar ×14, Werewolf (N), Goose (R) | **dawg1723**: Frost Dragon (FR) |
+| 14:30 | **flower_1851**: Kangaroo (NFR), Kangaroo (FR) ×3, Pig (R) | **st4rman_sl4ughter**: Evil Unicorn (FR) |
+| 14:30 | **sweetlilk64**: Cow (FR), Ride-A-Pet Potion, Chocolate Chip Bat Dragon Backpack, Corgi ×2, Ginger Cat ×2, Little Lamb ×2 | **tkmbfr**: Kangaroo (NFR) |
+| 14:30 | **MobproDo2**: Alley Cat (F), Chocolate Dutch Guinea Pig, Hamster (NR) | **getsdar**: Ride-A-Pet Potion ×4 |
+| 14:30 | **ise_0889**: Matcha Cat, Hyena (R), Zebra (MFR), Ghost (MR), Cozy Mistletroll (MFR), Skelicorn (MFR), Pine Marten (NR) | **drewsy234yolo**: Turtle (FR) |
+| 14:30 | **Brysnika_65**: Munchkin Cat (R) | **avidllx**: Shark Puppy (R) |
+| 14:30 | **Trixcaughtlackin**: Christmas Pudding Pup (MFR) ×4, Christmas Pudding Pup (NFR), Christmas Pudding Pup (NR), Christmas Pudding Pup (R), Christmas Pudding Pup, Strawberry Tortle, Fairy Bat Dragon (FR) ×3, Pig (FR) | **tuidejxn**: Shadow Dragon (FR) |
+| 14:30 | **SunshineGurl_Yas**: Ride-A-Pet Potion ×13, Fly-A-Pet Potion ×2 | **Lila_Chanbibi**: Candicorn (R) |
+| 14:30 | **Diana_di1216**: Halloween Slime Mega Neon Paint, Ant (M), Parakeet (N) ×2, Orca, Retired Egg | **GoldenFoxy2341**: Ride-A-Pet Potion |
+| 14:30 | **xaoichaanx**: Ride-A-Pet Potion | **ilove_milkywayss**: Indian Flying Fox (R) |
+| 14:30 | **kjm_5741**: Hedgehog | **ROBLOXBLUECUP**: Turtle (FR) ×2, Christmas Egg, Elf Hat, Fly-A-Pet Potion |
+| 14:30 | **aphexalt67**: Cocoadile (M), Red Squirrel | **chicaraxyx**: Hooray Pink Mega Neon Paint |
+| 14:30 | **iiEvenstar**: Ride-A-Pet Potion ×2 | **Sofia0001d**: Dango Penguins |
+| 14:30 | **Spralliiig**: Solar Burst Mega Neon Paint, Hooray Pink Mega Neon Paint | **MzticalParadize**: Fly-A-Pet Potion |
+| 14:30 | **essasherynion**: Cabbit (NFR), Goose (FR), Sugar Glider (R), Fly-A-Pet Potion, Rosy Maple Moth (N) | **superawesome0528**: African Wild Dog (R) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
