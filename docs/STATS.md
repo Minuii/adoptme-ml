@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 06:16 UTC by the scrape workflow._
+_Updated 2026-12-01 06:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 06:16 UTC by the scrape workflow._
 | amvgg | 21 | 30,963 | 2026-12-01T06:15 |
 | elve | 21 | 7,380 | 2026-12-01T06:15 |
 
-## AMVGG completed trades: 93,495 total
+## AMVGG completed trades: 93,501 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 799 |
+| 2026-12-01 | 805 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,12 @@ _Updated 2026-12-01 06:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:21 | **Z1NCHES**: Cow (FR), Ride-A-Pet Potion ×3 | **paralyticdemon**: Mini Pig |
+| 06:21 | **Lurxell**: Fairy Bat Dragon (FR), Kangaroo (FR) ×4 | **xd_xd3493**: Evil Unicorn (FR) |
+| 06:21 | **probably_ems**: Glormy Leo (MFR), Glormy Hound (MFR), Snowball Pet (NR) | **Lingling111206**: Dragonfruit Fox (MFR), Husky (MFR), Lynx (M), Fly-A-Pet Potion, Gecko (M), Ride-A-Pet Potion |
+| 06:21 | **Pau_006b**: 2022 Birthday Confetti Cannon | **nenerod23**: Goat (FR), Spring Bunny Feet |
+| 06:21 | **Boiledfoott**: Wyvern (MFR) | **wths1n**: Fly-A-Pet Potion ×3 |
+| 06:21 | **TulipPetal_1**: Cow (R) | **XBlaze777_x**: Peppermint Penguin (FR) |
 | 06:15 | **cassiemeowss**: Black Springer Spaniel, Burger Bear | **Myobap**: Black Springer Spaniel (FR) |
 | 06:15 | **1tsbraii**: Clownfish, Choco Penguin, Officer Gibbon, King Penguin, Ladybug, Peachick, Red Crowned Crane, Blossom Snake | **LAHNLAHNLAHN**: Ride-A-Pet Potion |
 | 06:15 | **N0T_ASQ1T**: Frost Dragon (NFR), Crow (NFR), Lavender Dragon (MR) | **4evxer**: Bat Dragon (FR) |
@@ -48,12 +54,6 @@ _Updated 2026-12-01 06:16 UTC by the scrape workflow._
 | 06:15 | **xoadore_4**: Dango Penguins (MFR), Caterpillar (R) | **l1n_yourgf**: 2022 Birthday Cake, Rain Cloud Hat, Toaster Hat |
 | 06:15 | **Tradeaccountonlycris**: Fairy Bat Dragon (FR) | **DalePearson8409**: 2022 Birthday Cake, Spring Bunny Hood, Spring Bunny Feet |
 | 06:15 | **akbasakit**: Bush Elephant (R) | **estrella_gamer132**: Frostbite Cub (MFR), Zombie Wolf (R), Bready Necklace, Burger Boots, Ride-A-Pet Potion, Kappakid |
-| 06:15 | **FRIK_RR**: Copycat | **RGAKL10**: Ride-A-Pet Potion ×4 |
-| 06:15 | **Dinkarrt**: Siamese Cat (R), Candyfloss Chick (FR) | **malnokeyo**: Goose (FR), Pet Handler Pro Certificate, Ride-A-Pet Potion ×3 |
-| 06:11 | **secondaryused15**: Cryptid (R), Strawberry Shortcake Bat Dragon, Candicorn, Tiny Wings | **Beusooll**: Balloon Unicorn (FR) |
-| 06:11 | **Bunny_189659**: Matcha Cat (N), Kangaroo (FR) | **DoughnutDucks**: Strawberry Shortcake Bat Dragon (R) |
-| 06:11 | **bigpetman9**: Christmas Pudding Pup (MFR), Aurora Fox (MFR), Tiny Wings, Spring Bunny Nose, Admin Vision Wings, Admin Vision Cap | **Andres_agent**: Bush Elephant (MFR) |
-| 06:11 | **Kawaiicookie_87**: Unicorn Horn | **SrDanelia**: Siamese Cat (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
