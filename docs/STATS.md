@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 00:01 UTC by the scrape workflow._
+_Updated 2026-12-01 00:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 00:01 UTC by the scrape workflow._
 | amvgg | 21 | 24,821 | 2026-12-01T00:00 |
 | elve | 21 | 6,016 | 2026-12-01T00:01 |
 
-## AMVGG completed trades: 92,711 total
+## AMVGG completed trades: 92,734 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 15 |
+| 2026-12-01 | 38 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 00:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:00 | **ghxstlyfriend**: Ride-A-Pet Potion | **l0v3y0u_o**: Koi Carp, Coyote, Narwhal, Pterodactyl, Zombie Chick, Halloween White Mummy Cat, Blue Jay, DJ Snooze, Stegosaurus |
-| 00:00 | **tarrace_house**: Rubber Ducky Box ×18 | **ghxstlyfriend**: Ride-A-Pet Potion |
-| 00:00 | **kreker0900**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **ChiRey90**: Influencer Gibbon (NFR) |
-| 00:00 | **Lexi_31825**: Jester Dragon (FR), Mr. Whiskerpips (N), Stray Cat Dragon (N), Boohoo (N) | **holixd489632**: General Sheepdog (M) |
-| 00:00 | **Luftkus_19**: Lion (R), Arctic Fox (FR), Ride-A-Pet Potion | **Elmasinsano_392**: Grim Dragon (FR) |
-| 00:00 | **Doggylovertucker**: Hare (MFR) | **Cud1es**: Tuxedo Cat (MFR), Karate Gorilla (MFR), Puffer Fish (MFR) |
-| 00:00 | **MaYsIe_GiRl13**: Bready Necklace, Huntsman Robin | **bassie123284**: Ride-A-Pet Potion |
-| 00:00 | **lixqwsii**: Purrowl ×2, Mummy Spider ×3 | **Slothgirl_1326**: Snowball Pug |
-| 00:00 | **Lerunhi**: Kangaroo (FR), Glormy Leo (NR) | **sleepy_s0ren**: Peppermint Penguin (FR) |
-| 00:00 | **hmmhh8**: Blazing Lion (FR), Tortuga de la Isla (NFR), Caterpillar (R), Pineapple Owl | **goofy_bro20**: Lion (MFR) |
-| 00:00 | **narishiko**: Little Lamb ×9 | **luvliehanni**: Chihuahua |
-| 00:00 | **luvliehanni**: Fairytale Egg ×9 | **ElPanita_Brawl**: Purrowl |
-| 00:00 | **1tsbraii**: Pupcicle, Skunk, St Bernard, Basilisk (R) | **ghxstlyfriend**: Ride-A-Pet Potion |
-| 00:00 | **belltiny**: Ride-A-Pet Potion ×3 | **XxsoftkittiesXxALT**: Rose Dragon (FR) |
-| 00:00 | **Navilolp**: Hooray, Pain au Chat, Ghost Wolf | **Hope0904**: Ride-A-Pet Potion |
+| 00:11 | **Chxssxn**: Snow Owl (R), Count Slothula | **afissamuzfirah**: Fly-A-Pet Potion |
+| 00:06 | **DylanNeon233227**: Evil Unicorn (MFR), Shadow Dragon (FR), Evil Unicorn (FR), Mini Pig (FR) ×2, Mini Pig (R), Peppermint Penguin (FR), Copycat (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **No_R3gretz**: Haetae (MFR) |
+| 00:06 | **Goodnews2013**: 2D Doggy (R), Strawberry Shortcake Bow | **chebiakk**: Fly-A-Pet Potion |
+| 00:06 | **pollosmvg3**: Owl (FR), Werewolf (FR), Strawberry Tortle, Siamese Cat (R) | **lucozadesportt**: Frost Dragon (FR) |
+| 00:06 | **Itsme_rose4799**: Dragon (NFR), Ram (R) | **gabimerchan**: Pet Handler Pro Certificate |
+| 00:06 | **bolzani001111**: Dango Penguins ×9 | **meowieboogie**: Fly-A-Pet Potion ×9 |
+| 00:06 | **Belen7267**: Unicorn Horn ×7, Tiny Wings ×2, Mini Pig (FR), Peppermint Penguin (FR), Mermicorn (FR), Fly-A-Pet Potion ×4 | **ElFanan_Asser**: Frost Dragon (FR) |
+| 00:06 | **realsainnee**: Propeller Hat, Sandwich Hat | **113NazhyOwO**: Spring Bunny Hood |
+| 00:06 | **dogsandcats_xo**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2, Arctic Dusk Dragon | **BverlyBlue**: Blue Dog (FR) |
+| 00:06 | **Themr_harlen0220**: Frost Unicorn (R) | **BverlyBlue**: Kangaroo (FR), Fly-A-Pet Potion |
+| 00:06 | **Strxberries_Vibez**: Pig (FR) | **Apelsinko42**: Ride-A-Pet Potion ×9 |
+| 00:06 | **valentina_nic90**: Parrot (FR), Hot Doggo (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **BverlyBlue**: Owl (FR) |
+| 00:06 | **WillowpillowpiggyWL**: Border Collie (MFR), Border Collie (NFR), Border Collie (FR), Border Collie | **BubblestarsYT**: Peppermint Penguin (NFR) ×2 |
+| 00:06 | **Violeta_7u7R**: Diamond Dragon, Dracula Parrot, Huntsman Robin ×2, Purrowl, Ancient Dragon, Woodpecker, Orca ×2, Thunderfisher (N), Gold Mahi Mahi | **Max_C0r3**: Ride-A-Pet Potion |
+| 00:06 | **hoyangg**: Peppermint Penguin (FR), Unicorn (MFR) | **Lerunhi**: Turtle (FR) ×2 |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
