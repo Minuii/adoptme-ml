@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 05:11 UTC by the scrape workflow._
+_Updated 2026-12-01 05:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 05:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 29,740 | 2026-12-01T05:00 |
-| elve | 21 | 7,180 | 2026-12-01T05:01 |
+| amvgg | 21 | 29,987 | 2026-12-01T05:15 |
+| elve | 21 | 7,197 | 2026-12-01T05:15 |
 
-## AMVGG completed trades: 93,364 total
+## AMVGG completed trades: 93,369 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 668 |
+| 2026-12-01 | 673 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,11 @@ _Updated 2026-12-01 05:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:15 | **Kipko_52**: Chihuahua (M), Ice Cream Cone Hat, Dark Choccybunny (M), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4, Butter Knife, Heart Bow | **meisluvadoptme**: Turtle (FR) |
+| 05:15 | **AngelCatPi**: Shadow Dragon Ducky, Persian Cat (N), Aye Aye (N), Milk Choccybunny (N), Ladybug, Fire Stallion, Shetland Pony White | **getsdar**: Ride-A-Pet Potion |
+| 05:15 | **AngelCatPi**: Christmas Spirit, Chameleon, Sea Turtle, Cold Cube, Deinonychus ×2 | **getsdar**: Ride-A-Pet Potion |
+| 05:15 | **AngelCatPi**: Easter Bunny (R), Purrowl (N), Onza (N), Dark Choccybunny | **getsdar**: Ride-A-Pet Potion |
+| 05:15 | **david203600**: Mini Pig (FR) | **XxBxd_TomboyxX**: Frost Phoenix (MFR), Stray Cat Dragon (M), Ride-A-Pet Potion |
 | 05:11 | **Luna_SanUwuUvu**: Fairy Bat Dragon (FR) | **L_person21**: Turtle (FR) |
 | 05:11 | **Anelchik_i**: Kangaroo (FR), Solaris (NFR), Aestus (NR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **frankiep05191**: Strawberry Shortcake Bat Dragon (FR) |
 | 05:11 | **LOLEEPOPER9876**: Gemstone Egg | **cypirr**: Retired Egg ×17 |
@@ -49,11 +54,6 @@ _Updated 2026-12-01 05:11 UTC by the scrape workflow._
 | 05:11 | **AngelCatPi**: Musk Ox (R), Sneak Weasel (N), Cattuccino, Waffle Wyrm, Dilophosaurus | **getsdar**: Ride-A-Pet Potion |
 | 05:11 | **removemodsoren**: Owl (FR), 2022 Birthday Cupcake Shoes | **jtcomin25**: Balloon Unicorn (FR), Dalmatian (FR) |
 | 05:11 | **Star_Margarine9**: Ride-A-Pet Potion ×6 | **DudisSza_0**: Rainbow Stroller, Spring Bunny Hood |
-| 05:11 | **peppeRBXx**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×3, Pet Handler Pro Certificate ×2, 2D Kitty, Ghost Dog, Ghost Chick (N) | **FiresMiress**: Fairy Bat Dragon (FR) |
-| 05:11 | **wh1mzical**: Dango Penguins, Dragonfruit Fox | **Lekssa**: Snowball Pug (M) |
-| 05:11 | **Sealeoxs**: Cabbit (MFR), Blazing Lion (FR) | **2creme1sucre**: Border Collie (MFR), Sheeeeep (MFR), Nessie (MFR), Ballet Swan (MFR), Pupcake (MR) |
-| 05:11 | **lucytheluflu_shrew**: Chocolate Chip Bat Dragon (FR), Harp Seal (MFR), Ride-A-Pet Potion, Christmas Pudding Pup | **YerlyDiSar45**: Munchkin Cat (M) |
-| 05:11 | **VitzVabulous**: Copycat (R) | **R2tti**: Chocolate Dutch Guinea Pig (N) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
