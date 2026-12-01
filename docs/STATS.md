@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 04:25 UTC by the scrape workflow._
+_Updated 2026-12-01 04:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 04:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 29,018 | 2026-12-01T04:15 |
-| elve | 21 | 6,989 | 2026-12-01T04:15 |
+| amvgg | 21 | 29,257 | 2026-12-01T04:30 |
+| elve | 21 | 7,037 | 2026-12-01T04:31 |
 
-## AMVGG completed trades: 93,270 total
+## AMVGG completed trades: 93,277 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 574 |
+| 2026-12-01 | 581 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,13 @@ _Updated 2026-12-01 04:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:30 | **sun_drench**: Sheeeeep (MFR) | **Lindaunicornio30990**: Cryptid |
+| 04:30 | **califxrmula**: Fly-A-Pet Potion, Ride-A-Pet Potion | **TornCuiped**: Angus Calf (MFR) |
+| 04:30 | **luvmi1w0k**: Ride-A-Pet Potion, Robot | **rrstockxadm**: Crystal Egg ×18 |
+| 04:30 | **hannibal_lecter19**: Fairy Bat Dragon (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **elvinjr88**: Cow (R) |
+| 04:30 | **soy_peludito**: Mermicorn (FR), Sea Slug, Invisible Wings, Midnight Wings, Netzooka, Giant Snowball, Pro Ghost Blaster, Heart Bow, Gold Fairy Crown, Bunny Ear Tiara, Purple Heart Glasses ×4, Picnic Basket, Halloween Evil Barrel Backpack | **princepa009**: Undead Jousting Horse (FR) |
+| 04:30 | **bestiexbaddies**: Peach Owl (R), Burger Bear ×2, Ninja Monkey (R), Chocolate Dutch Guinea Pig | **Pashok_q**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 04:30 | **cinnamonndoll**: Dire Wolf (N), Chihuahua | **gottloveemayaa**: Ride-A-Pet Potion |
 | 04:25 | **zayx0x0**: Candicorn (NR), Cherry-On-Top, Angel Wings | **Y0Y4LUV**: Hedgehog (FR) |
 | 04:25 | **The_Mery24**: 2D Kitty, Crystal Egg ×2 | **Hello_Kitty12876111**: Ride-A-Pet Potion |
 | 04:25 | **KenyaSharp**: Husky (R), Monkey Box | **Robline83**: Fly-A-Pet Potion ×2 |
@@ -47,13 +54,6 @@ _Updated 2026-12-01 04:25 UTC by the scrape workflow._
 | 04:25 | **szoozin**: Strawberry Shortcake Bat Dragon (NFR), Spring Bunny Hood | **CosmicalvSprout**: Cryptid (FR), Munchkin Cat (R), Pupcicle, Harp Seal |
 | 04:25 | **Noodlegirl1001**: Elephant (NR), Hare (NR) | **smartes1230**: Bush Elephant (NFR) |
 | 04:25 | **Omar2002548**: Grave Owl (MR) | **7livux**: Cactus Friend (NR) |
-| 04:25 | **Babielily1**: Black Macaque (MFR), Tiny Wings, Ride-A-Pet Potion | **soul1nquestion**: Siamese Cat (FR) |
-| 04:25 | **Yumi_Rose8**: Polar Bear (F) | **itzz_Keys**: Brown Bear (R) |
-| 04:25 | **pyetrogamer2345**: Strawberry Tortle | **re_eee0**: Siamese Cat (FR) |
-| 04:25 | **blackwing429**: Ride-A-Pet Potion | **PROSTO_BABA12**: Primal Kaijunior (R) |
-| 04:25 | **lHisashi**: Ride-A-Pet Potion ×14 | **Ashley_Maylin1**: Rain Cloud Hat |
-| 04:25 | **4evxer**: Hot Doggo (MFR), Rain Cloud Hat | **simplyr0saa**: Goose (MFR) |
-| 04:25 | **method611491**: Frostbite Bear (MFR), Ride-A-Pet Potion | **boris0mq**: Sugar Axolotl (MFR), Arctic Dusk Dragon (MFR), Cow (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
