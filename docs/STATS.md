@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 00:46 UTC by the scrape workflow._
+_Updated 2026-12-01 00:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 00:46 UTC by the scrape workflow._
 | amvgg | 21 | 25,612 | 2026-12-01T00:45 |
 | elve | 21 | 6,204 | 2026-12-01T00:46 |
 
-## AMVGG completed trades: 92,823 total
+## AMVGG completed trades: 92,826 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 127 |
+| 2026-12-01 | 130 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,9 @@ _Updated 2026-12-01 00:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:55 | **el_juli2000**: Fly-A-Pet Potion ×2, Unicorn | **Andres_agent**: Axolotl (NFR) |
+| 00:55 | **Heidhs59**: Balloon Unicorn (FR), Field Mouse (MFR), Caterpillar (MFR) | **cazzy123abc**: Strawberry Shortcake Bat Dragon (MFR), Unicorn Horn |
+| 00:51 | **Cristal2792**: Chihuahua ×4 | **starswirl_64**: Ride-A-Pet Potion |
 | 00:45 | **Enggg0420**: Dragonfruit Fox | **SZAismyworld0**: Ride-A-Pet Potion ×3 |
 | 00:45 | **qeruigo**: Hooray | **Kitty_1b**: Paint Sealer ×7 |
 | 00:45 | **meowgirlava**: Crow (FR), Platypus (MFR) | **omeIody**: Owl (FR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-01 00:46 UTC by the scrape workflow._
 | 00:45 | **iiiiSunnyvibesiiii**: Snow Owl (FR) | **Navilolp**: Unicorn |
 | 00:45 | **sssssalll1**: Strawberry Tortle (R) | **wonheexiie**: Candicorn (FR), Harp Seal (N), Fly-A-Pet Potion, Moon Rabbit, Bunny Swirl (N) |
 | 00:45 | **lorena328223**: Glormy Crab, Fire Stallion, Starfish ×4, Shiba Inu, Tan Chow-Chow ×2, Sloth, White Choccybunny (N), Angus Cow (N), Ranger Beaver | **abbyissocool_lol**: Ride-A-Pet Potion |
-| 00:45 | **DamienTrade**: Giraffe (NFR), Mini Pig (MFR), Goose (MFR), Candyfloss Chick (MFR) | **Rarajajarara**: African Wild Dog (MFR), Unicorn Horn |
-| 00:45 | **Darknesskiller2504**: Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **Edgar_vega0**: Haetyphoon |
-| 00:45 | **Lilsx10x**: Swan (MFR) | **cutestbrunettes**: Slime (MFR) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
