@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 16:16 UTC by the scrape workflow._
+_Updated 2026-12-01 16:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 16:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 48,366 | 2026-12-01T16:15 |
-| elve | 21 | 12,195 | 2026-12-01T16:15 |
+| amvgg | 21 | 49,414 | 2026-12-01T16:26 |
+| elve | 21 | 13,043 | 2026-12-01T16:25 |
 
-## AMVGG completed trades: 95,105 total
+## AMVGG completed trades: 95,146 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 2,510 |
+| 2026-12-01 | 2,551 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 16:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:15 | **arabkamia00**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **SELLERMM2STARPETS**: Pig (R) |
-| 16:15 | **abscbngma123456**: Crystal Egg ×18 | **Willowstorm_WaCa**: Ride-A-Pet Potion |
-| 16:15 | **ishibana0967**: Turtle (FR), Ride-A-Pet Potion ×9 | **Xx_HunterLegendPixel**: Cow (FR) |
-| 16:15 | **Robert_mila**: Ride-A-Pet Potion | **diazzzy_puftt**: S'mores Raccoon |
-| 16:15 | **Mizumi_yiku**: Fly-A-Pet Potion | **ItzSlima**: Ride-A-Pet Potion ×2 |
-| 16:15 | **Cosmo_syx**: Parrot (FR), Ride-A-Pet Potion ×8 | **mm2c_nylya**: Evil Unicorn (FR), Turtle (NFR), Turtle (FR) |
-| 16:15 | **Dfgdh252**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion, Fly-A-Pet Potion, Alley Cat, Alicorn (FR), Chameleon, Glormy Dolphin (R), Zodiac Minion Chick (NR), Pain au Chat (N), Turtle Doves (NR), Harp Seal, River, Winter Fawn (N), Snowball Pug | **KAKAEMBMECTECOMHO**: Arctic Reindeer (FR) |
-| 16:15 | **robloxiana_79943**: Alley Cat (NR) | **natfrmct**: Latte Kitsune (NFR) |
-| 16:15 | **Ducko_heh**: Mighty Haetyphoon Animated Sticker, Admin Abuse Egg ×11, Admin Abuse Box ×2, Thunderfisher (N) ×2 | **ILikeDringCoffe**: Dragonfruit Fox |
-| 16:15 | **Machaddkkj**: Yeti, Frog | **RealVeronnisaa**: Ride-A-Pet Potion |
-| 16:15 | **pdntcare**: Ride-A-Pet Potion | **vxzzz632**: Paint Sealer ×13 |
-| 16:15 | **needyultragirl3**: Mrs. Whiskerpips (M) | **Glitch_Rabbitfli**: Pet Handler Pro Certificate |
-| 16:15 | **ApexPrime09**: Turtle (MFR) | **thegiddys14**: Evil Unicorn (FR), Fly-A-Pet Potion ×2 |
-| 16:15 | **qkrbed**: Kangaroo (FR) | **uu2i3iy**: Candicorn (FR) |
-| 16:15 | **jenny_kussia**: Gemstone Egg ×2 | **5kHxll**: Ride-A-Pet Potion |
+| 16:26 | **GeneralPatrick_14**: Cow (FR) | **14univorny**: Strawberry Shortcake Bat Dragon (FR) |
+| 16:26 | **Bubblesby_bailey1234**: Fly-A-Pet Potion, Royal Egg ×4 | **Irinka717**: Ride-A-Pet Potion ×2 |
+| 16:26 | **ArdaEOYT**: Chocolate Chip Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (FR), Mr. Whiskerpips (MR) ×2, Solaris (NFR), Caelum Cervi (R), Irish Elk (MR) | **sigmaizzmailovvvv2**: Emperor Gorilla (MFR) |
+| 16:26 | **ArdaEOYT**: Ballet Swan (N), Kangaroo (FR), Strawberry Tortle, Turtle (FR) | **MageoGamerDode**: Copycat (MFR) |
+| 16:26 | **ArdaEOYT**: Chocolate Chip Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (FR), Berry Cool Cube (MR), Mr. Whiskerpips (MR) | **sigmaizzmailovvvv2**: Emperor Gorilla (MFR) |
+| 16:26 | **GI4MMAGL4SMX0**: Cow (FR), Christmas Pudding Pup, Bee (NR), Chickatrice (NR), Pterodactyl (NR) | **cofe2_rbx**: Chocolate Chip Bat Dragon (FR) |
+| 16:26 | **partypupuli**: Chocolate Chip Bat Dragon (NFR), Moon Rabbit (N), Leopard Cat (NR) | **Poopyhead677617**: Honey Badger (MFR) |
+| 16:26 | **mika_24583**: Mini Pig | **KLEDI111112**: Tiny Wings ×2, Spring Bunny Hood, Spring Bunny Nose, Propeller Hat, Pink Cat Ear Headphones, Harp Seal, Happy Clam, Polar Bear |
+| 16:26 | **horik329**: Strawberry Tortle (R), Pupcicle (N), Puptune | **Money_Momy539**: Siamese Cat (FR) |
+| 16:26 | **wolf20302035**: Fairy Bat Dragon (FR) | **nivi_pops123**: Turtle (FR), Fly-A-Pet Potion |
+| 16:26 | **starl0st8**: Copycat | **minv9a**: Polar Bear (R) |
+| 16:26 | **saebyeok12345674**: Ride-A-Pet Potion, Dragonfly, Postie Van | **AHHH1231233**: Goldhorn (R) |
+| 16:26 | **s_coki**: Ride-A-Pet Potion ×3, Chihuahua | **qwtalia**: Copter Hat, Shadow Aura |
+| 16:26 | **Rinos906614**: Strawberry Tortle (FR), Strawberry Tortle (R), Strawberry Tortle ×2, Candicorn (NFR), Spring Bunny Hood | **lupoouu2**: Giant Panda (FR) |
+| 16:26 | **Skz_bts176**: Balloon Unicorn, Pink Heart Glasses | **katieplaysxyz**: Balloon Unicorn (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
