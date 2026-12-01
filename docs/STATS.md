@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 05:46 UTC by the scrape workflow._
+_Updated 2026-12-01 05:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 05:46 UTC by the scrape workflow._
 | amvgg | 21 | 30,450 | 2026-12-01T05:45 |
 | elve | 21 | 7,301 | 2026-12-01T05:46 |
 
-## AMVGG completed trades: 93,439 total
+## AMVGG completed trades: 93,453 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 743 |
+| 2026-12-01 | 757 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 05:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:55 | **WhiteBoy19**: Fly-A-Pet Potion ×6 | **Wolfie4567ty**: Ride-A-Pet Potion ×11 |
+| 05:55 | **k1ara1xx**: Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Butter Knife, Jade Moth Wings, Cotton Candy Hat | **Eddsworld_n3rd**: Winged Tiger (R) |
+| 05:55 | **1tsbraii**: Summer Walrus (MFR) | **Andres_agent**: Ride-A-Pet Potion ×6 |
+| 05:51 | **zpro_jumpeur**: Pain au Chat ×7 | **lisathefunnypig**: Fly-A-Pet Potion |
+| 05:51 | **aerificent**: Strawberry Shortcake Ducky (N), Waffle Wyrm (M), Unicorn, Poodle (M) | **Doory_Dolly**: Unicorn (N) |
+| 05:51 | **Viktoria_11942**: Munchkin Cat, Pet Handler Pro Certificate ×3, Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **Robloxianw1y2x0p4l**: Siamese Cat (FR) |
+| 05:51 | **awvanibbg**: Winged Tiger (R), Caelum Cervi (R), Fly-A-Pet Potion | **AmeliaMystic851**: Copycat (N) |
+| 05:51 | **Satanistka007**: Red Panda (NR) | **LovingZayn23**: Ride-A-Pet Potion |
+| 05:51 | **femaIetoji**: Ride-A-Pet Potion | **AER0NZ1X**: Hooray Pink Mega Neon Paint |
+| 05:51 | **Ruperto_1297**: Crystal Egg ×18 | **EdenTheClown07**: Ride-A-Pet Potion |
+| 05:51 | **Over1_thdtopskzstan**: Fly-A-Pet Potion ×12 | **WhiteBoy19**: Turtle (R) |
+| 05:51 | **bolzani001111**: Strawberry Tortle ×2 | **wx8zqxx**: Strawberry Shortcake Bat Dragon (FR) |
+| 05:51 | **Sofikssss83**: Ride-A-Pet Potion, Admin Abuse Egg ×5 | **soska10104**: Crystal Egg ×18 |
+| 05:51 | **Theonly_Naomi89**: Strawberry Tortle (N), Alpaca (R), Fairy Bat Dragon (FR), Unicorn Horn | **austinbest123**: Balloon Unicorn (FR) |
 | 05:45 | **givinguponroblox**: Fly-A-Pet Potion ×2 | **Lizzzazaaaaaaa**: Chihuahua ×14 |
-| 05:45 | **reserbadong2**: Owl (FR), Fly-A-Pet Potion | **saritapro556**: Hedgehog (NR) |
-| 05:45 | **100PercentWinRateHax**: Ride-A-Pet Potion | **Tusk_xxd**: Chihuahua ×4 |
-| 05:41 | **itscatnoirpeople**: Cheetah (MFR), Glacier Kitsune (NFR), Tortoiseshell Guinea Pig, Kangaroo (FR) | **bwunnifection**: Sakura Spirit (MFR) |
-| 05:41 | **iaMatthieu1**: Albino Monkey (FR) | **Heartedfll**: Lion Cub (R), Christmas Pudding Pup, Hare, Ride-A-Pet Potion |
-| 05:41 | **CheryRaindeerPlayzYT**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4, Brown Bear (R), Brown Bear | **yk_xlea**: Brown Bear (NFR) |
-| 05:41 | **yxxrzzcoow**: Fly-A-Pet Potion, Gemstone Egg ×2 | **lusy_1122**: Dango Penguins |
-| 05:41 | **sorrowpage**: Haetyphoon | **XelloX12345**: Ride-A-Pet Potion ×6 |
-| 05:41 | **Aubrey_Prism851**: Fly-A-Pet Potion, Alien Eyes Hat, Husky, Chihuahua ×2 | **gaelapon2**: Goldhorn (N) |
-| 05:41 | **looter_love**: Fly-A-Pet Potion | **xXOmq_Ellen123xX**: Crystal Egg ×18 |
-| 05:41 | **8cherri**: Lynx (NR) | **sen_kiTwT**: Lynx (N) |
-| 05:41 | **mishrena0**: Boohoo (M) | **s6ythed**: Fly-A-Pet Potion |
-| 05:41 | **hellocook1662**: Cobra (NFR) | **yk_xlea**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 05:41 | **iloveyuaki**: Jester Dragon (MFR) | **Twinkle_Star00999**: Arctic Reindeer (FR) |
-| 05:41 | **iquivz4**: German Shepherd (MFR), Gecko (MFR), Leopard Cat (MFR), Pupcicle (M), Goldfish (M) | **Ap1calypse**: Alley Cat (MFR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
