@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 23:15 UTC by the scrape workflow._
+_Updated 2026-12-01 23:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 23:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 77,339 | 2026-12-01T23:15 |
-| elve | 21 | 37,749 | 2026-12-01T23:15 |
+| amvgg | 21 | 77,791 | 2026-12-01T23:25 |
+| elve | 21 | 38,574 | 2026-12-01T23:25 |
 
-## AMVGG completed trades: 96,738 total
+## AMVGG completed trades: 96,750 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 4,143 |
+| 2026-12-01 | 4,155 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 23:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:25 | **sleepy_s0ren**: Cryptid (FR) ×3 | **SecretlyRage**: Frost Dragon, Cabbit (R), Sweetheart Rat (MR), Santa Hat, Polar Bear |
+| 23:25 | **youregonecrazy**: Albino Monkey (MFR), Goat (MFR), German Shepherd (MFR), Sushi Penguin (MFR), Mini Schnauzer (MFR), French Bulldog (MFR), Christmas Spirit (MFR) | **klee3616**: Strawberry Shortcake Bat Dragon (MFR) |
+| 23:25 | **v4niiela**: Retired Egg ×7 | **BrianaMeyer50**: Blue Cat (N) ×2 |
+| 23:25 | **Ii8lxli**: Tortoiseshell Guinea Pig | **Kalli98K**: Border Collie |
+| 23:25 | **Romeu_1978**: Gumball Caterpillar (M), Starfish (N) | **Olive_theclown**: Clementine Owl (M) |
+| 23:25 | **Elwanizk**: Unicorn | **Kety222222222**: Ride-A-Pet Potion |
+| 23:25 | **Robline83**: Albino Monkey (FR), Ranger Beaver (M) | **AMOANICOLE78**: Turtle (FR) |
+| 23:25 | **SkaterPlayzQueen2016**: Inmate Capuchin Monkey (MFR) | **AutoTradeCommission**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 23:25 | **ItsGaelBlox01**: Unicorn Horn | **solitudeandsilence**: Ballet Swan (N) |
+| 23:25 | **ezzzzyy3**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×16 | **UmaGam3rQualquer**: Siamese Cat |
+| 23:20 | **TANSKlN**: Rainbow Maker, Fly-A-Pet Potion ×7, Spring Bunny Hood, Spring Bunny Feet ×2, Spring Bunny Nose, Ride-A-Pet Potion | **acc3m_400**: Haetyphoon ×16 |
+| 23:20 | **lionfaf23**: Admin Abuse Egg ×9 | **CristalZu5**: Retired Egg ×18 |
 | 23:15 | **rockyrockybocky**: Sabertooth (M) | **cookie845136**: Catte (N) |
 | 23:15 | **is44rrii**: Peppermint Penguin (R), Strawberry Tortle, Strawberry Penguin (FR), Happy Clam, Pupcicle (N), Skelicorn (M) | **Sabanaoepd9**: Dalmatian (FR) |
 | 23:15 | **7H3ST**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **kiorama13**: Cow (FR) |
-| 23:15 | **ojerico432**: Owl (FR), Cow (FR) ×4, Mini Pig (FR) | **kiorama13**: Giraffe (FR) |
-| 23:15 | **chocobutterkizz**: Frostbite Bear (R), Fly-A-Pet Potion ×3 | **kkwrss**: 2022 Birthday Cake |
-| 23:15 | **GLOB4L_W4RM1NG**: Cattuccino (N) | **v4niiela**: Crystal Egg ×9 |
-| 23:15 | **Slivka_olivkas**: Peppermint Penguin (R), Copycat (N), Jester Dragon (NFR), Hare (NFR) | **tuffpose**: Copycat (MFR) |
-| 23:15 | **crazi_kiid**: Ride-A-Pet Potion, Aviator Hat | **tuffpose**: Fly-A-Pet Potion |
-| 23:15 | **MckDull**: Candyfloss Chick (NFR), Cow | **electrolytia**: Cryptid (R) |
-| 23:15 | **Liza10kis**: Fly-A-Pet Potion ×10 | **SulePebSio_06**: Super Jetpack |
-| 23:15 | **Goku1257802**: Purrowl (M), Milk Choccybunny (M) | **yogitominna**: Skelicorn (M) |
-| 23:15 | **Elwanizk**: Unicorn | **Kety222222222**: Ride-A-Pet Potion |
-| 23:15 | **PH_HYPER**: Cryptid (FR), Haetyphoon, Ride-A-Pet Potion ×5 | **dedene123r32**: Blazing Lion (FR) |
-| 23:11 | **fwthaclout**: Evil Unicorn (FR), Cow (NFR) ×2, Turtle (FR) | **cheekuisdabest**: Frost Dragon (FR) |
-| 23:11 | **minismudgepanda**: Black Chow-Chow, Fly-A-Pet Potion | **Mcdonaldsofaustralia**: Alley Cat |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
