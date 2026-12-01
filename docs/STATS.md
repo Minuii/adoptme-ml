@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 05:41 UTC by the scrape workflow._
+_Updated 2026-12-01 05:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 05:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 30,196 | 2026-12-01T05:30 |
-| elve | 21 | 7,252 | 2026-12-01T05:31 |
+| amvgg | 21 | 30,450 | 2026-12-01T05:45 |
+| elve | 21 | 7,301 | 2026-12-01T05:46 |
 
-## AMVGG completed trades: 93,436 total
+## AMVGG completed trades: 93,439 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 740 |
+| 2026-12-01 | 743 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,9 @@ _Updated 2026-12-01 05:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:45 | **givinguponroblox**: Fly-A-Pet Potion ×2 | **Lizzzazaaaaaaa**: Chihuahua ×14 |
+| 05:45 | **reserbadong2**: Owl (FR), Fly-A-Pet Potion | **saritapro556**: Hedgehog (NR) |
+| 05:45 | **100PercentWinRateHax**: Ride-A-Pet Potion | **Tusk_xxd**: Chihuahua ×4 |
 | 05:41 | **itscatnoirpeople**: Cheetah (MFR), Glacier Kitsune (NFR), Tortoiseshell Guinea Pig, Kangaroo (FR) | **bwunnifection**: Sakura Spirit (MFR) |
 | 05:41 | **iaMatthieu1**: Albino Monkey (FR) | **Heartedfll**: Lion Cub (R), Christmas Pudding Pup, Hare, Ride-A-Pet Potion |
 | 05:41 | **CheryRaindeerPlayzYT**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4, Brown Bear (R), Brown Bear | **yk_xlea**: Brown Bear (NFR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-01 05:41 UTC by the scrape workflow._
 | 05:41 | **hellocook1662**: Cobra (NFR) | **yk_xlea**: Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 05:41 | **iloveyuaki**: Jester Dragon (MFR) | **Twinkle_Star00999**: Arctic Reindeer (FR) |
 | 05:41 | **iquivz4**: German Shepherd (MFR), Gecko (MFR), Leopard Cat (MFR), Pupcicle (M), Goldfish (M) | **Ap1calypse**: Alley Cat (MFR) |
-| 05:41 | **Dark_Megune**: Christmas Pudding Pup (R), Pupcicle (N), Crescent Moon Car | **moonkaser_yt1**: Vampire Dragon (FR) |
-| 05:41 | **AntiqueDesignz**: Frost Phoenix (NR) | **Inclemnc**: Ride-A-Pet Potion ×8 |
-| 05:41 | **XxgrxtaaxX**: Candyfloss Chick, Fly-A-Pet Potion | **Lilyulya3**: Frost Unicorn (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
