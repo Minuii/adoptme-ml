@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 19:25 UTC by the scrape workflow._
+_Updated 2026-12-01 19:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 19:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 63,335 | 2026-12-01T19:25 |
-| elve | 21 | 24,148 | 2026-12-01T19:25 |
+| amvgg | 21 | 63,702 | 2026-12-01T19:30 |
+| elve | 21 | 24,199 | 2026-12-01T19:31 |
 
-## AMVGG completed trades: 95,888 total
+## AMVGG completed trades: 95,918 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 3,293 |
+| 2026-12-01 | 3,323 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 19:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:25 | **zsRDGRGF**: Turtle (NFR), Rain Hat, Rain Boots | **yeetimaheadout7**: Arctic Reindeer (FR) |
-| 19:25 | **martins10530**: Fly-A-Pet Potion ×2 | **princessalipotski**: Unicorn (N) |
-| 19:25 | **olddeathcore**: Fly-A-Pet Potion ×3 | **Tigrlutim**: Papa Moose |
-| 19:25 | **aIexswrIdd**: Fly-A-Pet Potion | **Givemeahugx**: Pain au Chat ×6 |
-| 19:25 | **cunlainy**: Cupid Dragon (MFR) | **xflvoriiea**: Chocolate Chip Bat Dragon (NFR), Chocolate Dutch Guinea Pig (MFR), Ride-A-Pet Potion |
-| 19:25 | **5689kgf02**: T-Rex (MFR), Frost Fury (NFR), Skele-Rex (NFR) | **Mary_Andrev1213**: Chocolate Chip Bat Dragon (FR) |
-| 19:25 | **Aggr0berlin**: Orca (M), Ornate Horned Frog, Oryx | **NexukoNight**: Golden Chow-Chow |
-| 19:25 | **olddeathcore**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **chloe_dacatXD**: Diamond Hummingbird |
-| 19:25 | **hello135903**: Yule Log Dog (MFR) ×2 | **ShieldQuack**: Silly Duck (MFR), Spinosaurus (MFR), Robo Dog (MFR) |
-| 19:25 | **andresmidasfortnite**: Copycat (NFR), Jester Dragon (NFR) | **Ksusha_broooooo**: Fairy Bat Dragon (FR), Dragonfruit Fox (NFR) |
-| 19:25 | **trpizzyyy**: Ride-A-Pet Potion, Cracked Egg | **FrostPixel5930**: Crystal Egg ×18 |
-| 19:25 | **irlbatdragon**: Honey Badger (N) | **EricCasper**: Hare (N), Hare ×2 |
-| 19:25 | **Imhernyunot**: Tilcayo, Binturong (N), Frostbite Cub (N) | **Your_GoodEnough**: Christmas Pudding Pup (NFR) |
-| 19:25 | **Ameliioooo**: Cerberus (NFR), Ghost Wolf (MFR), Wolpertinger (MFR), Possum (M), Quokka (NFR), Fly-A-Pet Potion, Snow Cat (NFR) | **preciousorbit**: Siamese Cat (FR) |
-| 19:25 | **svqh12**: Christmas Pudding Pup (NFR), Mini Pig (FR) | **Your_GoodEnough**: Rainbow Maker |
+| 19:30 | **millka11111111**: Dragonfly (M) | **wths1n**: Ride-A-Pet Potion ×2 |
+| 19:30 | **Ilmartje8**: Border Collie (R), Ride-A-Pet Potion, Pain au Chat ×9 | **SaGEEVerlY1912**: Candicorn (R) |
+| 19:30 | **BlockJvBuilderKvRock**: Fly-A-Pet Potion, Purrowl, Diamond Mahi Mahi | **Rimenyi**: Dragonfruit Fox |
+| 19:30 | **Vika4ka20q**: Jacobin Pigeon (M), Starfish (N) | **Dashaq60**: Cherub Chipmunk (M) |
+| 19:30 | **M1n3_4everrrr**: Skelicorn, Mochi Meow, Golden Dragon ×2, Easter Bunny, Huntsman Robin, Golden Griffin, Bobageist | **Vika4ka20q**: Ride-A-Pet Potion |
+| 19:30 | **RealKrispyKris**: Guardian Lion (MFR), Stray Cat Dragon (MFR), Fly-A-Pet Potion, Pet Handler Pro Certificate, Ride-A-Pet Potion | **olddeathcore**: Turtle (FR) |
+| 19:30 | **aervixerr**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6 | **itsme_zanana**: Munchkin Cat (R) |
+| 19:30 | **Just_survivinglife**: Fly-A-Pet Potion | **Luvv_luxss**: Billy Goat, Chameleon, Apple Owl |
+| 19:30 | **mitsuri_w5**: Copycat (R), Magic House Door, Magpie (N) | **maicee0509**: Frost Fury (FR) |
+| 19:30 | **puchainela77**: Ride-A-Pet Potion | **Jmpp766**: Frosty Glow Mega Neon Paint |
+| 19:30 | **luvyerh**: Cow (FR) | **tink3rb3lld7**: Elephant (R), Crocodile (FR), Ride-A-Pet Potion ×4 |
+| 19:30 | **nfrmikey1**: Copycat (N) | **xMaddieglolx**: Business Monkey (MFR) |
+| 19:30 | **Calughm**: Unicorn Horn | **KXNlol**: Alley Cat (NR), French Bulldog (N), Ride-A-Pet Potion, Leopard Cat (N), Bloodhound |
+| 19:30 | **XxSparklySlim3xX10YT**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
+| 19:30 | **Fluffykitty_08**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate | **Kotenoknay236**: Haetyphoon (R) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
