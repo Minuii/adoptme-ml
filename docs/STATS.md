@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 15:31 UTC by the scrape workflow._
+_Updated 2026-12-01 15:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 15:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 44,073 | 2026-12-01T15:31 |
-| elve | 21 | 9,392 | 2026-12-01T15:31 |
+| amvgg | 21 | 45,047 | 2026-12-01T15:41 |
+| elve | 21 | 10,306 | 2026-12-01T15:41 |
 
-## AMVGG completed trades: 95,021 total
+## AMVGG completed trades: 95,055 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 2,325 |
+| 2026-12-01 | 2,359 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 15:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:31 | **Tigrlutim**: Burger Bear, Kiwi Kiwi, Mahi Mahi (N), Retired Egg, Admin Abuse Box | **kxil_008**: Fly-A-Pet Potion |
-| 15:31 | **FunDayDwH**: Nautilus (FR) | **MapleLull**: Ride-A-Pet Potion |
-| 15:31 | **Jacks0nN30nBuild3r**: Count Slothula (MFR) ×2 | **Finni078**: Tilcayo |
-| 15:25 | **aydachan200311**: Turtle (FR) | **getsdar**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×12 |
-| 15:25 | **starswirl_64**: Glyptodon ×4 | **Olimp090**: Ride-A-Pet Potion |
-| 15:25 | **dairymilk_111**: Turtle (FR) | **adoptmegolden93**: Mermicorn |
-| 15:25 | **PH_HYPER**: Blazing Lion (FR), King Bee (MR) | **Iloveaboptme12519**: Cryptid (FR), Peppermint Penguin (R) |
-| 15:25 | **clalouetciedh**: Dragonfly ×18 | **Traderie_Acc200**: Ride-A-Pet Potion |
-| 15:25 | **mommy_vka123**: Pig, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **XxLipton_LemonxX**: Border Collie |
-| 15:25 | **XxLipton_LemonxX**: Evil Unicorn (FR), Siamese Cat (FR), Siamese Cat (R), Ride-A-Pet Potion ×10, Blue Cat Ear Headphones, Mighty Haetyphoon Animated Sticker, Ice Scooter, Halloween Black Axe Guitar Accessory | **sww_tea**: Crow (FR) |
-| 15:25 | **Heybolloboom**: Balloon Unicorn (MFR), African Wild Dog (MFR) | **crown12256**: Giant Panda (MFR), Haetae (NFR) ×2, Mini Pig (MFR) |
-| 15:25 | **xta0schim**: Dalmatian (MFR), Tio De Nadal (MFR), Diamond Amazon (MFR), African Wild Dog (FR), Royal Mistletroll (NR) ×3, Strawberry Shortcake Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (FR) ×2, Fairy Bat Dragon (NFR), Christmas Pudding Pup (MFR), Candicorn (MFR), Bat Dragon (FR), Black-Chested Pheasant (MFR), Cupid Dragon (MFR) | **ArdaEOYT**: Shadow Dragon (MFR) |
-| 15:25 | **Amvgg_2357**: Unicorn Horn, Rain Cloud Hat | **ixslzz**: Cow (FR), Amber Butterfly (M) |
-| 15:25 | **maymaycat64**: Unicorn (NFR), Pupcicle | **aikyuurei**: Haetyphoon |
-| 15:25 | **vTrusted_kxdxn**: Goose (R), Goose (FR), Wooly Rhino (M) | **Ununzvtchtq**: Velocirooster (MFR) |
+| 15:36 | **olddeathcore**: Bison (NFR), Ride-A-Pet Potion, Fly-A-Pet Potion, Violet Friend (NFR) | **XxIgor_OfficialxX**: Diamond Hummingbird |
+| 15:36 | **euprism**: Crystal Egg ×18 | **your3all**: Ride-A-Pet Potion |
+| 15:36 | **rasediva**: Fly-A-Pet Potion | **vespersil**: Tealwood Monster (M) |
+| 15:36 | **Japvaxx**: Ride-A-Pet Potion | **zzhziaa**: Spring Bunny Nose |
+| 15:36 | **FunDayDwH**: Gaelic Fae (FR) | **Viphiel**: Ride-A-Pet Potion ×2 |
+| 15:36 | **ZeroHASaberZAPrimal1**: Dalmatian (FR) | **XGeorge_officialX**: Dango Penguins (MFR), Binturong (MFR), Mochi Meow (MFR) |
+| 15:36 | **DIANO4KAJ**: Hedgehog (FR), Fly-A-Pet Potion ×2 | **Kvammletitraketa**: Dalmatian (FR), Frost Unicorn (FR) |
+| 15:36 | **s_box137**: Pupcicle (R) | **llkkiop12345**: Ride-A-Pet Potion |
+| 15:36 | **jesus_yt299**: Ride-A-Pet Potion, Arctic Fox (R), Love Letter | **metelitsa1234**: Arctic Fox (FR) |
+| 15:36 | **ihaveacrushk02**: Fairy Bat Dragon (FR) | **Manggo_Pie40**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×9 |
+| 15:36 | **chaluvxely**: Clumpty (M) | **wths1n**: Ride-A-Pet Potion |
+| 15:36 | **chaluvxely**: Alley Cat (NR), Ride-A-Pet Potion | **poingerjes**: Rose Dragon (N) |
+| 15:36 | **pdntcare**: Royal Mistletroll (R) | **Xxxxashhhh**: Pet Handler Pro Certificate, Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×5 |
+| 15:36 | **faikubjotch**: Catte (N) | **kxil_008**: Fly-A-Pet Potion ×2 |
+| 15:36 | **FunDayDwH**: Royal Palace Spaniel (FR) | **feliandfio**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
