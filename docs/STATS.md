@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 14:46 UTC by the scrape workflow._
+_Updated 2026-12-01 14:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 14:46 UTC by the scrape workflow._
 | amvgg | 21 | 39,107 | 2026-12-01T14:45 |
 | elve | 21 | 9,215 | 2026-12-01T14:46 |
 
-## AMVGG completed trades: 94,825 total
+## AMVGG completed trades: 94,858 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 2,129 |
+| 2026-12-01 | 2,162 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 14:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:45 | **Potato_potatoes100**: Siamese Cat (FR), Lion (R), Werewolf (R) | **polmashi_cho**: Turtle (NFR), Fly-A-Pet Potion ×2 |
-| 14:45 | **8qgdiw9**: Gemstone Egg ×2 | **katyss953475**: Ride-A-Pet Potion |
-| 14:45 | **chase_ufficial1**: Arctic Reindeer (FR), Albino Monkey (R), Elephant (R), Ride-A-Pet Potion | **botinok407**: Hedgehog (FR) |
-| 14:45 | **AzamatR11**: Fly-A-Pet Potion ×12 | **CloudyFalconpro4**: Turtle (FR) |
-| 14:45 | **Deezpois**: Tiny Wings, 2022 Birthday Party Horn | **xXAestheticxSkyX**: Mermicorn |
-| 14:45 | **Caba7Senpai**: Ride-A-Pet Potion | **roblox_user_1554000708**: Elf Bandana, Candy Cane (Pet Wear), Leaf Hat, Festive Scarf |
-| 14:45 | **xXDreamqcloudsXx**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion | **dimon221221332**: Hooray ×16, Purrowl ×2 |
-| 14:45 | **8_lsr**: Spring Bunny Hood, Propeller Hat, Banana Hat, Jeff's Nametag | **soul1nquestion**: Tiny Wings |
-| 14:45 | **LOVE_CEBA15**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×13 | **taekkaun**: Grim Dragon (FR) |
-| 14:45 | **Kgell777**: Irish Water Spaniel (R), Candicorn (FR), Gargoyle, Haetyphoon (R), Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Mouse (NF), Fairytale Egg | **maymaycat64**: Peppermint Penguin (FR) |
-| 14:45 | **Melia_2acc**: Alpaca (R) | **poortorich231211**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion ×6 |
-| 14:45 | **KuyenTime**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
-| 14:45 | **Gavrysha_2011**: Frost Fury (R), Ride-A-Pet Potion | **0wzxc**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate |
-| 14:45 | **kaosereyvichit**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate, Ride-A-Pet Potion | **dream_smp001**: Nessie (FR) |
-| 14:45 | **AzamatR11**: Fly-A-Pet Potion ×7 | **CuppysCupcake**: Ride-A-Pet Potion ×13 |
+| 14:51 | **karamelka486**: Strawberry Tortle (FR) | **Corasils**: Turtle (FR) |
+| 14:51 | **schrovaa**: Cow (R) ×2, Frost Fury (R), Shark (N), Ride-A-Pet Potion | **Gavrysha_2011**: Cow (NFR) |
+| 14:51 | **remysdairey**: Pet Handler Pro Certificate | **Gabriele143love**: Chihuahua ×6 |
+| 14:51 | **KuyenTime**: Goat | **getsdar**: Ride-A-Pet Potion ×5 |
+| 14:51 | **remysdairey**: Ride-A-Pet Potion | **Gabriele143love**: Chihuahua ×3 |
+| 14:51 | **Zina_2737**: Cryptid (FR), Cow (FR), Kangaroo (FR), Ride-A-Pet Potion, Jester Dragon (FR) | **bomzliwr**: Crow (FR) |
+| 14:51 | **itsme_claire000**: Magic House Door | **bread99883**: Ride-A-Pet Potion |
+| 14:51 | **FouWait1**: Zombie Wolf (MR), Arctic Dusk Dragon (FR) | **splead565**: Fairy Bat Dragon (FR) |
+| 14:51 | **XzSkaterzqSnarerqFla**: Dango Penguins (N) | **MidLOL42**: Pupcake (M) |
+| 14:51 | **Daniel_Hackenbush**: S'mores Raccoon | **endcup1d**: German Shepherd |
+| 14:51 | **cinwrol**: Candicorn (R), Brown Bear (R), Ride-A-Pet Potion ×4, Fly-A-Pet Potion, Dire Wolf (MR) | **Giulia_SatoruPs4**: Cabbit (R) |
+| 14:51 | **mariarita2000**: Chipmunk | **RobloxUser123455456**: Criosphinx |
+| 14:51 | **lovealleycats**: Pet Handler Pro Certificate | **mell0rxs**: Ride-A-Pet Potion ×2 |
+| 14:51 | **XxxSachaxxX1**: Invisible Wings, Snowman, Winter Fawn | **skopnwq**: Onza (MR) |
+| 14:51 | **akhikic**: Frost Dragon (FR) | **zarmeowz**: Cow (MFR), Unicorn (MFR), Gemstone Egg |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
