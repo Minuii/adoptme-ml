@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 14:16 UTC by the scrape workflow._
+_Updated 2026-12-01 14:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 14:16 UTC by the scrape workflow._
 | amvgg | 21 | 38,619 | 2026-12-01T14:15 |
 | elve | 21 | 9,045 | 2026-12-01T14:15 |
 
-## AMVGG completed trades: 94,696 total
+## AMVGG completed trades: 94,729 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 2,000 |
+| 2026-12-01 | 2,033 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 14:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:15 | **getzy4sh**: Vanilla Penguin | **kxil_008**: Fly-A-Pet Potion |
-| 14:15 | **zxl0106**: Ride-A-Pet Potion ×5 | **jdjfhfnxk**: Flash Weasel |
-| 14:15 | **queenmaya773**: Arctic Reindeer (FR), Fairy Bat Dragon (FR) ×2, Caelum Cervi (FR) | **Kvammletitraketa**: Arctic Reindeer (NFR) |
-| 14:15 | **ataraksuu**: Matcha Cat | **kxil_008**: Fly-A-Pet Potion ×3 |
-| 14:15 | **Ilovdsonics**: Arctic Reindeer (FR), Frost Fury (NFR) | **xx_sunny2003**: Dalmatian (FR) |
-| 14:15 | **Ilovdsonics**: Therapy Dog (MR), Halloween White Skeleton Dog (MR), Matcha Cat, Strawberry Tortle, Ride-A-Pet Potion | **Ob3sityPhobia**: Strawberry Shortcake Bat Dragon (FR) |
-| 14:15 | **is_Hector**: Munchkin Cat (R) | **mrXDragon230**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5 |
-| 14:15 | **bigmacburger_0**: Chihuahua (M) ×5 | **jebiilerium**: Cow (FR) |
-| 14:15 | **Mrcatsyz**: Strawberry Tortle (FR), Crocodile (R), Fly-A-Pet Potion | **nenadlry4**: Mini Pig (FR) |
-| 14:15 | **sngmn148**: Ghost Bunny (FR) | **beetifuIaIa**: Crystal Egg ×18 |
-| 14:15 | **ataraksuu**: Blue Butterfly (M) | **wths1n**: Ride-A-Pet Potion |
-| 14:15 | **Veronika10638**: Fairy Bat Dragon (NFR), Kangaroo (FR) | **sarahang3la**: Fallow Deer (MFR) |
-| 14:15 | **6ftxxe**: Happy Clam (NR), Matcha Cat, Velocirooster ×2, Groundhog, Mongoose (M), Chihuahua (N), Spring Bunny Nose | **I5UYU5**: Chocolate Chip Bat Dragon (FR) |
-| 14:15 | **iaMatthieu1**: Strawberry Tortle ×9, Ride-A-Pet Potion | **modelosbuildyourdin**: Owl (FR) |
-| 14:15 | **Jaeebirddd**: Balloon Unicorn (FR), Chocolate Dutch Guinea Pig (MFR), Fly-A-Pet Potion | **idctbf11**: Alpaca (NFR), Munchkin Cat (MFR) |
+| 14:25 | **UitrorRen97**: Caterpillar | **kokos_gamers**: Jester Dragon (FR), Jester Dragon (R) ×2 |
+| 14:25 | **jemailah_playzuh**: Fairy Bat Dragon (FR), Pig | **vikwpy**: Hot Doggo (FR) |
+| 14:25 | **lleyysfty**: Chihuahua ×4 | **Viphiel**: Ride-A-Pet Potion |
+| 14:25 | **Bigjag2345**: Werewolf (FR), Fly-A-Pet Potion, Alicorn, Diamond Mahi Mahi | **Shiroooaltt**: Black-Chested Pheasant (R) ×2 |
+| 14:25 | **Mytradeaccountforme**: Peppermint Penguin (R), Chihuahua (MFR), Tuxedo Cat (NR), Field Mouse | **Dragonlegend2130**: Latte Kitsune (MFR), Ride-A-Pet Potion |
+| 14:25 | **hipiggyya**: African Wild Dog (N), Dalmatian | **JerryTheBaddest1**: Balloon Unicorn (NFR) |
+| 14:25 | **anonz_01**: Mummy Spider (N) | **Ciella8**: Christmas Pudding House |
+| 14:25 | **mardhiahmarnah2020**: Fairy Bat Dragon (R), Fly-A-Pet Potion | **XxPrincessochkAxX**: Sugar Glider (FR) |
+| 14:25 | **serafima271120**: Turtle (FR), Turtle (R), Bubblegeist, Diamond Mahi Mahi, Bobageist | **Tone_ton2**: Turtle (NFR) |
+| 14:25 | **AlastorDanger**: Lava Dragon (R) | **Yumi_Rose8**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 14:25 | **Adoptme_prety**: Parrot (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **pesnyaups9**: Parrot (FR), Cow (FR), Evil Unicorn (FR), Kangaroo (FR) ×2 |
+| 14:25 | **PrisonLifePro106**: Bauble Buddies (R), Ehecatl (N) | **HET3AKOHAM**: Ride-A-Pet Potion |
+| 14:25 | **fortress0f**: Zombie Wolf (M), Stray Cat Dragon (M) | **q2kachu**: Flash Weasel ×5 |
+| 14:25 | **iiPurplegalaxy127**: Rainbow Maker, 2022 Birthday Cake, Chicken (NFR) | **xXDestroyerCatXx**: Polar Bear (MFR), Mule (MFR), Ghost Bunny (MFR) |
+| 14:25 | **Alberomali13**: Patchy Bear (MR), Ghost Wolf (MR), Fire Stallion (N) | **papayazzzgod**: Lava Dragon (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
