@@ -11,12 +11,11 @@ from datetime import datetime, timedelta, timezone
 from functools import lru_cache
 from pathlib import Path
 
-from scraper import DATA, item_key as key
+from scraper import DATA, NOT_ITEMS, item_key as key
 
 SITE = Path(__file__).parent / "site"
 OUT = SITE / "offers"
 DAYS, PER_DAY = 30, 100
-NOT_ITEMS = {"add", "add big", "add small", "big add", "small add"}  # Elvebredd's "add something" requests
 
 
 def slug(name):  # the same as slug() in site/index.html

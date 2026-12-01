@@ -8,8 +8,6 @@ sample points, so it can be stopped and restarted. Kept apart from the bot's dat
 """
 import gzip, json, sys, time
 from datetime import datetime, timedelta, timezone
-
-import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))  # the project folder: scraper.py and friends
 import scraper

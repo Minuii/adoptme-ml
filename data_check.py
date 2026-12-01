@@ -17,14 +17,13 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from scraper import DATA, amvgg_variants, item_key as key
+from scraper import DATA, ELVE_SNAP as ELVE_COL, GG_SNAP as GG_COL, NOT_ITEMS, amvgg_variants, item_key as key
+from track_record import KEYS as FC_KEY
 
 SITE = Path("site")
 RESULTS = Path("results")
 now = datetime.now(timezone.utc)
-FC_KEY = {"default no potion": "r-np", "default fly ride": "r-fr", "neon fly ride": "n-fr", "mega fly ride": "m-fr"}
 VARIANTS = ("fr", "f", "r", "np")
-NOT_ITEMS = {"Add", "Add Big", "Add Small"}  # Elvebredd's "add something" requests (amvgg marks its own with "#")
 MIN_FC_PETS = 700  # the model's universe is the ~800 pets on both lists; fewer means names stopped matching
 
 site = json.loads((SITE / "data.json").read_text(encoding="utf-8"))
@@ -132,7 +131,6 @@ for src, name in (("E", "Elvebredd"), ("A", "amvgg")):
     ex.sort(reverse=True)
     bad = sum(per.values())
     # the model's own variants are the ones that matter; the rest are listed for information
-    model = [k for k in ("r-np", "r-fr", "n-fr", "m-fr") if tot[k]]
     shares = ", ".join(f"{k} {per[k] / tot[k]:.0%}" for k in sorted(tot, key=lambda k: -per[k] / tot[k]) if per[k])
     add(f"log_vs_list_{src}", f"{name}'s change log ends at today's value", bad, sum(tot.values()),
         "logged variants end more than 5% away from the list (share off, by variant: " + (shares or "none") + ")",
@@ -160,7 +158,7 @@ for src in ("amvgg", "elve"):
                 for line in gzip.open(f, "rt", encoding="utf-8"):
                     a = json.loads(line)
                     for x in a["give"] + a["get"]:
-                        if x.startswith("#") or x.partition("|")[0] in NOT_ITEMS:
+                        if x.startswith("#") or x.partition("|")[0].strip().lower() in NOT_ITEMS:
                             continue
                         seen += 1
                         n = x.partition("|")[0]
@@ -205,9 +203,6 @@ add("values_positive", "All values are positive numbers", bad, total, "values ar
 # 8. The site shows what each list says: every value in data.json against the list's newest saved copy (0.1% tolerance).
 #    Catches build-side bugs the other checks can't see, because they read the site's own numbers (until 1 Dec, values
 #    were rounded to 4 decimals: 162 of them were off, e.g. amvgg 0.00925 shown as 0.0092).
-ELVE_COL = {f"{v}-{p}": f"{v}value - {c}" for v in "rnm" for p, c in (("fr", "fly&ride"), ("f", "fly"), ("r", "ride"), ("np", "nopotion"))}
-GG_COL = {"r-fr": "regularValue", "n-fr": "neonValue", "m-fr": "megaValue", "r-np": "npRegularValue", "n-np": "npNeonValue",
-          "m-np": "npMegaValue", "r-r": "rValue", "r-f": "fValue", "n-r": "nrValue", "n-f": "nfValue", "m-r": "mrValue", "m-f": "mfValue"}
 for src, folder, name, cols in (("E", "elve", "Elvebredd", ELVE_COL), ("A", "amvgg", "amvgg", GG_COL)):
     snaps = sorted((DATA / "values" / folder).glob("*.json.gz"))
     if not snaps:

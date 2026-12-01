@@ -2,24 +2,18 @@
 
     python build_site.py   # then open site/index.html through a local server: python -m http.server -d site
 """
-import functools, gzip, json
+import functools, gzip, json, statistics
 from urllib.parse import quote
 from pathlib import Path
 
-from scraper import DATA, amvgg_variants, elve_canonical, item_key as key, lines
+from scraper import DATA, GG_SNAP, ELVE_SNAP, NOT_ITEMS, amvgg_variants, elve_canonical, item_key as key, lines
 
 SITE = Path(__file__).parent / "site"
 
 # Variant code = <r|n|m><potion>, potion: fr fly ride, f fly, r ride, np no potion. Non-pets have one value: "v".
-ELVE_SNAP = {f"{v}-{p}": f"{v}value - {k}" for v in "rnm"
-             for p, k in (("fr", "fly&ride"), ("f", "fly"), ("r", "ride"), ("np", "nopotion"))}
-GG_SNAP = {"r-fr": "regularValue", "n-fr": "neonValue", "m-fr": "megaValue",
-           "r-np": "npRegularValue", "n-np": "npNeonValue", "m-np": "npMegaValue",
-           "r-r": "rValue", "r-f": "fValue", "n-r": "nrValue", "n-f": "nfValue", "m-r": "mrValue", "m-f": "mfValue"}
 ELVE_LABEL = {"default": "r", "neon": "n", "mega": "m", "no potion": "np", "fly ride": "fr"}
 GG_KIND = {"petwear": "pet wear"}  # AMVGG /values/<kind> -> Elvebredd's category names ("houses" stays: its own category)
 CAT_FIX = {"mahi spinning rod": "food"}  # Elvebredd files it under "other"; the user wants it with food
-NOT_ITEMS = {"add", "add big", "add small", "big add", "small add"}  # Elvebredd's "add something" requests (amvgg uses "#Add")
 
 
 def num(v):
@@ -458,9 +452,7 @@ for src, code in (("amvgg", "A"), ("elve", "E")):
                     act[k[0]]["o"][code][k[1]][slot] += 1
 def pay_summary(ratios):
     """[number of trades, median paid / value, how many paid 5%+ over, how many 5%+ under]"""
-    r = sorted(ratios)
-    med = r[len(r) // 2] if len(r) % 2 else (r[len(r) // 2 - 1] + r[len(r) // 2]) / 2
-    return [len(r), round(med, 3), sum(x > 1.05 for x in r), sum(x < 0.95 for x in r)]
+    return [len(ratios), round(statistics.median(ratios), 3), sum(x > 1.05 for x in ratios), sum(x < 0.95 for x in ratios)]
 
 
 activity = {items[k]["name"]: {"t": dict(a["t"]), "n": a["n"], "o": {s: dict(v) for s, v in a["o"].items() if v}, "r": a["r"],
@@ -542,18 +534,14 @@ print(len(trade_rows), "trades for the Trades tab,", round((SITE / "trades.json"
 
 # ---- Item pages: the model's 30-day direction call (results/direction_<7|30|90>d.csv, written daily by forecast.yml) ----
 import csv
+from track_record import FLAT_PCT, KEYS as FC_KEY  # the forecast's variant labels and flat bands, defined once
 
-FC_LABEL = {"default no potion": "r-np", "default fly ride": "r-fr",  # predicted variants (r-fr only above 10)
-            "neon fly ride": "n-fr", "mega fly ride": "m-fr"}
 BACKTEST_MODEL = "gradient boosting + offers + events"  # the same model in elve_model.py's both mode (walk-forward test)
 
 
 def mean(xs):
     xs = [float(x) for x in xs if x not in ("", "nan")]
-    return sum(xs) / len(xs) if xs else None
-
-
-FLAT_PCT = {7: 2, 30: 5, 90: 10}  # a "rise" / "drop" is a move of at least this many % (elve_model.FLAT for each horizon)
+    return statistics.fmean(xs) if xs else None
 
 
 def horizon_block(h):
@@ -565,7 +553,7 @@ def horizon_block(h):
     head, *rows = fc_file.read_text(encoding="utf-8").splitlines()
     fc_items, calibrated = {}, False
     for r in csv.DictReader(rows):
-        it, k = items.get(key(r["name"])), FC_LABEL.get(r["label"])
+        it, k = items.get(key(r["name"])), FC_KEY.get(r["label"])  # predicted variants (r-fr only above 10)
         if it and k:
             # [P(up), P(down), call, raw rise-minus-drop score]: the two chances are calibrated (how often scores like
             # these came true in the walk-forward test, elve_model calib) when the forecast has them; the call and the
@@ -583,12 +571,12 @@ def horizon_block(h):
                 "top20": mean(r.get(every, "") for r in folds), "all_pets": mean(r["universe mean change"] for r in folds),
                 "months_beating": mean(float(r[every]) > float(r["universe mean change"]) for r in folds
                                        if r.get(every) not in (None, "", "nan"))} if folds else {}
-    return {"asof": head.removeprefix("# as of ")[:10], "note": head.lstrip("# "), "days": h, "flat": FLAT_PCT[h],
+    return {"asof": head.removeprefix("# as of ")[:10], "note": head.lstrip("# "), "days": h, "flat": round(FLAT_PCT[h] * 100),
             "backtest": backtest, "calibrated": calibrated, "items": fc_items}
 
 
 forecast = horizon_block(30)  # item pages and the track record use 30 days
-forecast["h"] = {str(h): horizon_block(h) for h in (7, 90) if horizon_block(h)}  # the side panel can switch to these
+forecast["h"] = {str(h): b for h in (7, 90) if (b := horizon_block(h))}  # the side panel can switch to these
 # live track record: each logged day's calls scored against Elvebredd's value 30 days later (track_record.py)
 from track_record import record
 elve_snaps = [(datetime.strptime(t, "%Y-%m-%dT%H:%M").replace(tzinfo=timezone.utc), v) for t, v in snapshot_values("elve")]

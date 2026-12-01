@@ -129,6 +129,15 @@ def save_amvgg_coefficients(pets_html):
     (DATA / "amvgg_coefficients.json").write_text(json.dumps(table, indent=0), encoding="utf-8")
 
 
+# Variant code = <r|n|m><potion>, potion: fr fly ride, f fly, r ride, np no potion -> each list's column for it
+ELVE_SNAP = {f"{v}-{p}": f"{v}value - {k}" for v in "rnm"
+             for p, k in (("fr", "fly&ride"), ("f", "fly"), ("r", "ride"), ("np", "nopotion"))}
+GG_SNAP = {"r-fr": "regularValue", "n-fr": "neonValue", "m-fr": "megaValue",
+           "r-np": "npRegularValue", "n-np": "npNeonValue", "m-np": "npMegaValue",
+           "r-r": "rValue", "r-f": "fValue", "n-r": "nrValue", "n-f": "nfValue", "m-r": "mrValue", "m-f": "mfValue"}
+NOT_ITEMS = {"add", "add big", "add small", "big add", "small add"}  # Elvebredd's "add something" requests (amvgg uses "#Add"); compare lowercased
+
+
 def amvgg_variants(pet, table):
     """A pet's 12 AMVGG values by variant code (r|n|m)-(fr|f|r|np), the way amvgg.com's pets page shows them
     (logic copied from its page chunk, 2026-11-11). Category 13 pets carry explicit values; the rest are derived."""

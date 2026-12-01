@@ -9,7 +9,6 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import sys
-from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))  # the project folder: scraper.py and friends
 from track_record import record, score_day, value_at
 
