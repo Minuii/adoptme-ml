@@ -16,7 +16,7 @@ Adopt Me (Roblox) pet-value tracking and prediction.
 
 ## Files
 
-Top level: the five programs the bot, the site build and Kaggle run by name (`scraper.py`, `build_site.py`, `data_check.py`, `elve_model.py`, `track_record.py`), the docs agents read first, and `data/`, `results/`, `site/`, `checks/`. Everything else sits in `features/` (model inputs), `tests/`, `scripts/` (one-off tools) and `docs/`. Run everything from the project folder.
+Top level: the six programs the bot, the site build and Kaggle run by name (`scraper.py`, `build_site.py`, `build_offers.py`, `data_check.py`, `elve_model.py`, `track_record.py`), the docs agents read first, and `data/`, `results/`, `site/`, `checks/`. Everything else sits in `features/` (model inputs), `tests/`, `scripts/` (one-off tools) and `docs/`. Run everything from the project folder.
 
 | File | What it does |
 |---|---|
@@ -30,6 +30,7 @@ Top level: the five programs the bot, the site build and Kaggle run by name (`sc
 | `requirements.txt` | What the model needs (the collectors and the site use the standard library only). |
 | `build_site.py` | Builds `site/data.json`, `stats.json`, `ads.json`, `activity.json`, `demand.json` (weekly wanted / offered counts), `traded.json` (most traded by period), `forecast.json`, `trades.json` (all completed trades, items only) and `journal.json` (Journal facts + news mentions) from `data/` and `results/`. |
 | `site/index.html` | The website (single page, d3). Run locally: `python -m http.server 8767 -d site`. |
+| `build_offers.py` | Offers tab search: each item's offers from the last 30 days → `site/offers/<slug>.json` (gitignored; max 100 per item per day, poster repeats removed). Run after `build_site.py` (reads `site/data.json`). |
 | `data_check.py` | Discrepancy checks run after `build_site.py` on every site build (stdlib): forecast value vs the list, the two lists vs each other, change logs vs the lists, unmatched names, freshness. Writes `site/checks.json` (Stats tab → Data checks) and warning annotations on the pages run. **Look at it after any model or name-matching change.** |
 | `track_record.py` | Scores the saved daily 30-day forecasts once their 30 days are over (stdlib; used by `build_site.py`). Tests: `python tests/test_track_record.py`. |
 | `scripts/amvgg_archive.py` | amvgg pet values from before its change log (2026-06-02), from archived copies of its pages on web.archive.org → `data/amvgg_archive/`. Ran once (10 copies, Sep 2025 to May 2026); rerun only if archive.org gains older copies. Site charts only, not used by the model. |
@@ -94,6 +95,7 @@ Recall is low everywhere (the model calls few moves, but is right about half the
 
 ## Current state (2026-11-12)
 
+- **Offers tab, 30-day item search (1 Dec):** a full item name in Offering / Looking for loads that item's last 30 days of offers from `site/offers/` (`build_offers.py`). Watch the Pages build time and size as full amvgg collection fills the 30 days (~250 MB expected); lower `PER_DAY` if it gets slow.
 - **amvgg offers now collected in full (1 Dec):** the bot used to keep ~1 in 6 (4 pages per 15-minute run); it now pages back to the last stored offer, and the 5-minute trade polls collect offers too. Site offer counts rise ~5–6x as the 7-day windows fill (by ~8 Dec). Offers grow ~6–7 MB a day instead of ~1.2. Elvebredd stays sampled. See log.md.
 - **Normal fly ride forecast (1 Dec):** the model also calls default fly ride for pets whose Elvebredd value is above 10 (`FR_FLOOR`), shown as a fourth outlook card. Backtests not rerun with these rows.
 - **Untracked normal variants left out (1 Dec):** Elve's log often follows only one of a pet's two normal variants, so the other's rebuilt value froze (Balloon Unicorn no potion: 7 vs 194). `features()` now skips a normal variant with no logged change in a year while its twin had some, and fly ride also needs a change at least as recent as no potion's. Newest day: no potion 771 pets at 98.6% matching Elve, fly ride 43 at 86% (rest a day behind). Backtests not rerun; see log.md.

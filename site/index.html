@@ -444,7 +444,7 @@ footer a { color: var(--muted); }
       <div class="adlist" id="adlist"></div>
     </div>
     <button class="more" id="admore" hidden>Show more</button>
-    <p class="note">The newest offers (trade listings) from the amvgg and Elvebredd trade centres. They're collected every 15 minutes, and the site picks them up right after, so the newest is at most about 20 minutes old. Trader names are left out. "Offering" is what the poster gives; "Wants" is what they ask for. Values come from the list you pick. If that list doesn't carry an item, or the offer asks for something like "Add", the offer can't be valued.</p>
+    <p class="note">The newest offers (trade listings) from the amvgg and Elvebredd trade centres. Type or pick an item name in "Offering" or "Looking for" to see that item's offers from the last 30 days (a poster listing the same offer again the same day counts once; on busy days the site keeps 100 of them, spread over the day). They're collected every 15 minutes, and the site picks them up right after, so the newest is at most about 20 minutes old. Trader names are left out. "Offering" is what the poster gives; "Wants" is what they ask for. Values come from the list you pick. If that list doesn't carry an item, or the offer asks for something like "Add", the offer can't be valued.</p>
   </section>
 
   <section class="page" id="trades" hidden>
@@ -1697,19 +1697,44 @@ function adCard(ad) {
       src === "A" && ad[4] ? h("a", { class: "ag-link", href: `https://amvgg.com/trade/${encodeURIComponent(ad[4])}`, target: "_blank", rel: "noopener",
         title: "Open this offer on amvgg (it may be gone if it was accepted or deleted)" }, "View on amvgg ↗") : null));
 }
+// A full item name in "Offering" or "Looking for" loads that item's offers from the last 30 days (site/offers/<slug>.json,
+// built by build_offers.py); otherwise the tab shows the newest offers (ads.json). ADS is whichever set is in use.
+let NEWEST, ADS_FOR = "";
+const ITEM_ADS = new Map();
+async function itemAds(it) {
+  if (!ITEM_ADS.has(it.name)) ITEM_ADS.set(it.name, fetch(`offers/${slug(it.name)}.json`).then(r => r.ok ? r.json() : null).then(d => {
+    if (!d) return null;
+    const t0 = ts(d.from);  // rows keep minutes since d.from; back to "YYYY-MM-DDTHH:MM" (UTC) like ads.json
+    for (const a of d.ads) a[1] = new Date(t0 + a[1] * 6e4).toISOString().slice(0, 16);
+    return d;
+  }).catch(() => null));
+  return ITEM_ADS.get(it.name);
+}
 async function drawAds(reset = true) {
-  if (!ADS) {
-    try { ADS = await fetch("ads.json").then(r => r.json()); }
+  if (!NEWEST) {
+    try { NEWEST = await fetch("ads.json").then(r => r.json()); }
     catch { $("#adcount").textContent = "Couldn't load the offers. Try refreshing."; return; }
     if (S.tab !== "ads" || S.item) return;
   }
+  const it = BYLOWER.get(S.ag.trim().toLowerCase()) || BYLOWER.get(S.ak.trim().toLowerCase());
+  let want = NEWEST;
+  if (it) {
+    $("#adcount").textContent = `Loading ${it.name} offers…`;
+    want = await itemAds(it) || NEWEST;
+    if (S.tab !== "ads" || S.item || BYLOWER.get(S.ag.trim().toLowerCase()) !== it && BYLOWER.get(S.ak.trim().toLowerCase()) !== it) return;
+  }
+  if (want !== ADS) { ADS = want; adVal.clear(); reset = true; }  // token ids differ per file, so the value cache can't be shared
   if (reset) { adShown = 0; adCurrent = adList(); $("#adlist").replaceChildren(); }
   const next = adCurrent.slice(adShown, adShown + 50);
   $("#adlist").append(...next.map(adCard));
   adShown += next.length;
   $("#admore").hidden = adShown >= adCurrent.length;
   $("#adcount").textContent = adCurrent.length ? `${adCurrent.length.toLocaleString()} offer${adCurrent.length === 1 ? "" : "s"}` + (S.asort !== "new" || S.adeal || parseFloat(S.amin) > 0 ? `, valued on ${SRC[S.al]}` : "") : "No offers match these filters.";
-  $("#adwhen").textContent = ADS.ads.length ? `Newest offer ${ago(ADS.ads[0][1])} · ${ADS.ads.length.toLocaleString()} offers loaded` : "";
+  if (ADS.item) {
+    const n = Object.values(ADS.counts).reduce((a, b) => a + b, 0), trimmed = Object.values(ADS.counts).some(c => c > ADS.per_day);
+    $("#adwhen").textContent = `${ADS.item}: ${n.toLocaleString()} offers in the last ${ADS.days} days` +
+      (trimmed ? ` · ${ADS.ads.length.toLocaleString()} shown (busy days: ${ADS.per_day} a day, spread over the day)` : "");
+  } else $("#adwhen").textContent = ADS.ads.length ? `Newest offer ${ago(ADS.ads[0][1])} · ${ADS.ads.length.toLocaleString()} offers loaded · pick an item name to see its last 30 days` : "";
 }
 
 // ---- Trades tab (site/trades.json: every completed amvgg trade, items only), behind a code ----

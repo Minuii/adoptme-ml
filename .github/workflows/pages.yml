@@ -4,7 +4,7 @@ on:
   # Rebuilt after every scrape run (every 15 minutes; GitHub's own `schedule:` never fires for this repo), on site edits, or by hand.
   push:
     branches: [main]
-    paths: [site/**, build_site.py, track_record.py, data_check.py]  # forecast.yml dispatches a rebuild after each daily forecast
+    paths: [site/**, build_site.py, build_offers.py, track_record.py, data_check.py]  # forecast.yml dispatches a rebuild after each daily forecast
   workflow_dispatch:
 
 permissions:
@@ -29,6 +29,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: python build_site.py
+      # Offers tab: each item's offers from the last 30 days → site/offers/<item>.json (reads site/data.json)
+      - run: python build_offers.py
       # discrepancy checks → site/checks.json (Stats tab) and warning annotations on this run; never blocks the deploy
       - run: python data_check.py
         continue-on-error: true
