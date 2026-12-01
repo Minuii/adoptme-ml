@@ -1,20 +1,20 @@
 # Collected data
 
-_Updated 2026-12-01 02:11 UTC by the scrape workflow._
+_Updated 2026-12-01 02:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 32 | 2026-11-11T1036Z | 2026-11-30T0216Z |
+| elve | 33 | 2026-11-11T1036Z | 2026-12-01T0216Z |
 | amvgg | 84 | 2026-11-11T1036Z | 2026-11-30T2016Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 26,830 | 2026-12-01T02:00 |
-| elve | 21 | 6,505 | 2026-12-01T02:01 |
+| amvgg | 21 | 27,077 | 2026-12-01T02:15 |
+| elve | 21 | 6,534 | 2026-12-01T02:16 |
 
 ## AMVGG completed trades: 93,004 total
 
@@ -55,25 +55,25 @@ _Updated 2026-12-01 02:11 UTC by the scrape workflow._
 | 02:06 | **aloneinthought**: 2022 Birthday Party Horn | **Capital2025star**: Ride-A-Pet Potion ×12 |
 | 02:06 | **shadow23xd_YT**: Stray Cat Dragon (N) ×2, Moon Rabbit, Robot (NR), Toucan (NF), Sasquatch (NF), Thunderfisher (N), Mummy Spider (N), Steppe Lion | **Weinerdogsocuteieat**: Jester Dragon (R) |
 
-## Elvebredd value changes: 63,582 since 2023-09-16
+## Elvebredd value changes: 63,671 since 2023-09-16
 
 | When (UTC) | Item | Variant | Old | New |
 |---|---|---|---|---|
-| 2026-11-30 01:08 | Tilcayo | mega fly ride | - | 400 |
-| 2026-11-30 01:08 | Tilcayo | mega no potion | - | 397 |
-| 2026-11-30 01:08 | Tilcayo | neon fly ride | - | 96 |
-| 2026-11-30 01:08 | Tilcayo | neon no potion | - | 94 |
-| 2026-11-30 01:08 | Tilcayo | default fly ride | - | 23.5 |
-| 2026-11-30 01:08 | Tilcayo | default no potion | - | 22.5 |
-| 2026-11-30 01:08 | Hooray | mega fly ride | - | 20.2 |
-| 2026-11-30 01:08 | Hooray | mega no potion | - | 17.2 |
-| 2026-11-30 01:08 | Hooray | neon fly ride | - | 4.8 |
-| 2026-11-30 01:08 | Hooray | neon no potion | - | 3.95 |
-| 2026-11-30 01:08 | Hooray | default fly ride | - | 1.3 |
-| 2026-11-30 01:08 | Hooray | default no potion | - | 0.8 |
-| 2026-11-30 01:08 | Pupcicle | mega fly ride | 20.2 | 16.2 |
-| 2026-11-30 01:08 | Pupcicle | neon fly ride | 4.8 | 3.8 |
-| 2026-11-30 01:08 | Pupcicle | default no potion | 0.8 | 0.6 |
+| 2026-12-01 02:02 | Hooray | mega fly ride | 20.2 | 16.2 |
+| 2026-12-01 02:02 | Hooray | neon fly ride | 4.8 | 3.8 |
+| 2026-12-01 02:02 | Hooray | default no potion | 0.8 | 0.6 |
+| 2026-12-01 02:02 | Pupcicle | mega fly ride | 16.2 | 14 |
+| 2026-12-01 02:02 | Pupcicle | neon fly ride | 3.8 | 3.25 |
+| 2026-12-01 02:02 | Pupcicle | default no potion | 0.6 | 0.49 |
+| 2026-12-01 02:02 | Matcha Cat | mega fly ride | 140 | 136 |
+| 2026-12-01 02:02 | Matcha Cat | neon fly ride | 34 | 33 |
+| 2026-12-01 02:02 | Matcha Cat | default no potion | 7.25 | 7 |
+| 2026-12-01 02:02 | Pain au Chat | mega fly ride | 14.2 | 12.2 |
+| 2026-12-01 02:02 | Pain au Chat | neon fly ride | 3.3 | 2.8 |
+| 2026-12-01 02:02 | Pain au Chat | default no potion | 0.5 | 0.4 |
+| 2026-12-01 02:02 | Catte | mega fly ride | 24.4 | 23.2 |
+| 2026-12-01 02:02 | Catte | neon fly ride | 5.85 | 5.55 |
+| 2026-12-01 02:02 | Catte | default no potion | 1 | 0.95 |
 
 ## AMVGG value changes: 8,534 since 2026-06-02
 
