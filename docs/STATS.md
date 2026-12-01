@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 01:31 UTC by the scrape workflow._
+_Updated 2026-12-01 01:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 01:31 UTC by the scrape workflow._
 | amvgg | 21 | 26,350 | 2026-12-01T01:30 |
 | elve | 21 | 6,369 | 2026-12-01T01:31 |
 
-## AMVGG completed trades: 92,909 total
+## AMVGG completed trades: 92,933 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 213 |
+| 2026-12-01 | 237 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 01:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:30 | **megasupper_profi**: Alpaca (FR), Fly-A-Pet Potion ×8, Cabbit (R), Ride-A-Pet Potion ×7 | **Charlie_damilo101**: Cabbit (NFR) |
-| 01:30 | **LovelyAkanexdUwU**: Ancient Dragon, Golden Griffin, Alicorn | **AlexIsPrettyCutie**: Pain au Chat |
-| 01:30 | **akari_bayag**: Arctic Reindeer (FR), Ride-A-Pet Potion, Pangolin (M), Chocolate Labrador (M), Black-Footed Ferret (N), Little Lamb (N), Red Panda (N), Rubber Ducky (N) | **caticaaa**: Halloween White Ghost Dragon (MR) |
-| 01:30 | **kayzilea**: Mrs. Whiskerpips (N), Stitches (N), Gumball Caterpillar (N), Unicorn Ducky (N), Ribbon Seal (N) | **PrincessPowerLolz**: Hooray |
-| 01:25 | **hannawoo**: Christmas Pudding Pup (MFR) | **RyukkHolder**: Royal Mistletroll (NFR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×6 |
-| 01:25 | **Mikaylamareex**: Fairy Bat Dragon (FR) | **Ryandelpozo28**: Gilded Snake (MFR) |
-| 01:25 | **ipodlace**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
-| 01:25 | **1tsbraii**: Narwhal (MFR) | **242flowerprincess**: Ride-A-Pet Potion ×3 |
-| 01:25 | **krxadm3**: Crystal Egg ×18 | **floralplum**: Ride-A-Pet Potion |
-| 01:25 | **Aslyloving123**: Chocolate Dutch Guinea Pig ×2, Penguin | **242flowerprincess**: Ride-A-Pet Potion ×3 |
-| 01:25 | **X0LuvyouX0**: Giant Panda (NFR) | **yuri_dragon32**: Shadow Dragon (FR), Ice Cream Hermit Crab |
-| 01:25 | **GLOB4L_W4RM1NG**: Bloodhound, Cattuccino, Hoverboard | **Machaddkkj**: Paint Sealer ×4 |
-| 01:25 | **dearalesii**: Happy Clam (MFR) | **Berryavenueslag**: Turtle (NFR), 2022 Birthday Cupcake Shoes |
-| 01:25 | **ylyzacanete**: Spring Bunny Hood | **0hLizziq**: Flash Weasel |
-| 01:25 | **ValentinaGamer1772**: Strawberry Shortcake Bat Dragon (FR), Dango Penguins (R) | **Froggyblossom90**: Fairy Bat Dragon (FR) ×2 |
+| 01:36 | **tokiplayz_omila**: Goose, Ride-A-Pet Potion | **Kota_soka**: Mechapup (NFR) |
+| 01:36 | **ffffff246500**: Lion (R), Copycat (R), Ride-A-Pet Potion | **tokiplayz_omila**: French Bulldog (MR) |
+| 01:36 | **Hewi2491**: Cow (FR), Turtle (FR), Ride-A-Pet Potion | **feras202090**: Arctic Reindeer (FR) |
+| 01:36 | **thatdevilisacrybaby**: Goose (NFR), Werewolf (R) | **tokiplayz_omila**: Nessie (MFR), Nessie (R), Chocolate Dutch Guinea Pig, Pupcake, Moon Rabbit |
+| 01:36 | **Boo_kittykitty**: Sado Mole, Bali Starling, Classic Teapot, Rat, Ibex, Snow Leopard, Singularity Pisces, Borhyaena Gigantica (N), Sandfish (N), Halloween Evil Dachshund | **Shehatesme420**: Ride-A-Pet Potion, Dingo ×6, Wren |
+| 01:36 | **Lovey_altacc9**: Pig (FR) | **lkmsdfw**: Tiny Wings |
+| 01:36 | **kjm_5741**: Dalmatian | **karakyla20**: Kangaroo (R), Crocodile, Pink Cat (R), Blue Dog (R), Irish Water Spaniel (R), Unicorn (FR), Axolotl (FR), Fly-A-Pet Potion |
+| 01:36 | **No_R3gretz**: Fly-A-Pet Potion ×3 | **princepa009**: Haetyphoon |
+| 01:36 | **abdoosaad**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **MINICHIPS2345**: Praying Mantis (M), White Choccybunny (M) |
+| 01:36 | **OMGATERGFF**: Zombie Buffalo (NF) | **sd_pgi**: Frost Unicorn (R) |
+| 01:36 | **Micha_121579**: Super Saru (MFR), Kirin (MR) | **amvggtradingalt9**: Unicorn (MFR) |
+| 01:36 | **ICholestrol**: Chocolate Dutch Guinea Pig ×16 | **jebiilerium**: Chocolate Dutch Guinea Pig (MFR) |
+| 01:36 | **1Biahsz_altx**: Ride-A-Pet Potion | **joqqchallenge**: Black-Footed Ferret (M) |
+| 01:36 | **L_person21**: Arctic Fox (NFR), Glacier Moth (R) | **Poor_Kermit95**: Kangaroo (FR), Alley Cat (R), Alley Cat ×2 |
+| 01:36 | **HelloKittyMR**: Unicorn (MFR) | **rimar1o1**: Unicorn (N) ×2, Ice Cream Cone Hat, Toucan (N) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
