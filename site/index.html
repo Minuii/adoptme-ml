@@ -133,6 +133,9 @@ tr.click { cursor: pointer; } tr.click:hover td { background: var(--hover); }
 .hrbar .seg button { padding: 6px 11px; }
 .hrbar input[type=date] { width: 150px; }
 .hrsum { font-size: 13px; color: var(--muted); margin: -4px 0 6px; font-variant-numeric: tabular-nums; }
+#mosttraded .nm { display: flex; align-items: center; gap: 8px; }
+#mosttraded .nm .ico { width: 28px; height: 28px; flex: none; }
+#mosttraded .rtoggles { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
 .chk { border-top: 1px solid var(--line); padding: 8px 0; font-size: 14px; }
 .chk summary { cursor: pointer; list-style: none; }
 .chk summary::-webkit-details-marker { display: none; }
@@ -498,11 +501,8 @@ footer a { color: var(--muted); }
       <div class="chart" id="hourly"></div>
       <p class="note">The collector checks amvgg's completed trades every 15 minutes. The page only holds the last 15–30 minutes of trades, so a missed run leaves a dip.</p>
     </section>
-    <div class="two">
-      <section class="section"><h2>Most often revalued, last 90 days</h2><div class="tablewrap"><table id="busy"></table></div></section>
-      <section class="section"><h2>Most traded, last 7 days</h2><div class="tablewrap"><table id="traded"></table></div>
-        <p class="note">Completed amvgg trades with the item on either side.</p></section>
-    </div>
+    <section class="section" id="mosttraded"></section>
+    <section class="section"><h2>Most often revalued, last 90 days</h2><div class="tablewrap"><table id="busy"></table></div></section>
     <section class="section" id="checks"></section>
   </section>
 
@@ -616,21 +616,43 @@ const vkey = it => it.cat === "pets" ? `${S.var}-${S.pot}` : "v";
 const value = (it, s, k = vkey(it)) => it[s][k] ?? null;
 // a variant's change log can stop (Elve stopped logging some variants in 2023): only trust it if it ends at today's value
 const complete = (hst, now) => hst && hst.length && now != null && Math.abs(hst.at(-1)[1] - now) <= now * .005;
+// The value history of one variant, as the chart draws it and the 30d / 1y changes read it (one source for both):
+// the change log if it ends at today's value; else this site's own checks (with archived copies, build_site.py), led by
+// the logged history from before those checks began. nLog = how many points come from the log in that case; gapFrom /
+// gapTo = an unlogged change happened some time between these two (ms), or null.
+function histFor(it, s, k = vkey(it)) {
+  const now = value(it, s, k), logged = it.hist[s][k];
+  const own = !complete(logged, now) && (it.obs?.[s]?.[k] || []).length > 0;
+  let hst = own ? it.obs[s][k] : logged, nLog = 0, gapFrom = null, gapTo = null;
+  if (own && logged?.length && ts(logged[0][0]) < ts(hst[0][0])) {
+    const before = logged.filter(([t]) => ts(t) < ts(hst[0][0]));
+    nLog = before.length;
+    if (before.at(-1)[1] !== hst[0][1]) [gapFrom, gapTo] = [ts(before.at(-1)[0]), ts(hst[0][0])];
+    hst = [...before, ...hst];
+  }
+  return { hst, own, nLog, gapFrom, gapTo, now, logged };
+}
 function change(it, s, days = 30, k = vkey(it)) {
-  const hst = it.hist[s][k], now = value(it, s, k);
+  const { hst, own, nLog, gapFrom, gapTo, now } = histFor(it, s, k);
   if (!complete(hst, now)) return null;
   const cut = NOW - days * DAY;
-  if (cut < START[s]) return null; // window reaches back before this source's change log begins
+  // the window must start inside this variant's history: its first point, or the start of the source's change log if
+  // that is earlier (a first log entry also says what the value was before it). amvgg's log starts 2 June 2026, so a
+  // non-pet with no archived copies (Crystal Egg) has no 1-year change; Elvebredd's log reaches back to 2023.
+  const logStart = s === "A" && DATA.gg_log_from ? ts(DATA.gg_log_from) : START[s];
+  if (cut < (own && !nLog ? ts(hst[0][0]) : Math.min(ts(hst[0][0]), logStart))) return null;
+  if (gapFrom != null && cut > gapFrom && cut < gapTo) return null;  // the value then isn't known (an unlogged change)
   let then = hst[0][1]; // the first entry is the value before the first logged change
   for (const [t, v] of hst) { if (ts(t) <= cut) then = v; else break; }
   return then ? (now - then) / then * 100 : null;
 }
 // why an item has no 30-day change, for the tooltip
 function noChangeWhy(it, s, k = vkey(it)) {
-  if (!complete(it.hist[s][k], value(it, s, k))) return s === "A" && it.cat === "pets" && !k.endsWith("-fr")
+  const { hst, now } = histFor(it, s, k);
+  if (!complete(hst, now)) return s === "A" && it.cat === "pets" && !k.endsWith("-fr")
     ? "amvgg only logs fly ride changes, so there is no change history for this variant."
     : `${SRC[s]}'s change log for this variant doesn't end at today's value (some changes weren't logged), so the 30-day change is unknown.`;
-  return `${SRC[s]}'s change log doesn't reach back 30 days yet.`;
+  return `The history for this variant doesn't reach back 30 days yet, or a change in that window wasn't logged.`;
 }
 // Frost Dragon (fly ride) as a common unit: the two lists use different scales, but "how many Frost Dragons" compares across both
 const REF_NAME = "Frost Dragon", REF_K = "r-fr";
@@ -1125,9 +1147,10 @@ function drawRangeBar(box, redraw) {
     ...(S.hr && !HR[S.hr] ? [h("button", { class: "btn", onclick: () => set("") }, "Reset zoom")] : []));
 }
 function historyChart(el, it, s, sumEl) {
-  const k = vkey(it), now = value(it, s, k), logged = it.hist[s][k];
-  // the change log falls short for this variant: chart what this site's own snapshots saw instead (build_site.py)
-  const own = !complete(logged, now) && (it.obs?.[s]?.[k] || []).length > 0, hst = own ? it.obs[s][k] : logged;
+  const k = vkey(it);
+  // the change log falls short for this variant: chart this site's own checks instead, led by the logged history from
+  // before they began (Crystal Egg on amvgg: logged June changes, then an unlogged one); see histFor
+  const { hst, own, nLog, now, logged } = histFor(it, s, k);
   if (!complete(hst, now)) {
     el.style.minHeight = "0";
     el.replaceChildren(h("p", { class: "empty" }, !Object.keys(it[s]).length ? `Not on the ${SRC[s]} list.`
@@ -1137,7 +1160,9 @@ function historyChart(el, it, s, sumEl) {
     return;
   }
   el.style.minHeight = "";
-  let pts = hst.map(([t, v]) => ({ t: new Date(ts(t)), v }));
+  // log: from a change log (vs this site's own checks); gap: the first own check after the log, if the value differs
+  let pts = hst.map(([t, v], i) => ({ t: new Date(ts(t)), v, log: own ? i < nLog : true }));
+  if (nLog && pts[nLog] && pts[nLog].v !== pts[nLog - 1].v) Object.assign(pts[nLog], { gap: pts[nLog - 1].t });
   pts.push({ t: new Date(Math.max(NOW, +pts.at(-1).t)), v: now, now: true });
   // the chosen range: the value at its start is the last logged value before it (the line is a step)
   const r = histRange();
@@ -1170,10 +1195,12 @@ function historyChart(el, it, s, sumEl) {
   // hollow points: values from archived copies (web.archive.org), where only the copy's date is known. For amvgg's logged
   // history that's before its change log (June 2026); for a chart from this site's own checks, before those began.
   const ownFrom = DATA.obs_from ? ts(DATA.obs_from) : 0;
-  const ggFrom = own ? ownFrom : s === "A" && DATA.gg_log_from ? ts(DATA.gg_log_from) : 0, arch = p => +p.t < ggFrom;
+  const logFrom = s === "A" && DATA.gg_log_from ? ts(DATA.gg_log_from) : 0;
+  const ggFrom = own && !nLog ? ownFrom : logFrom, arch = p => +p.t < (p.log ? logFrom : ownFrom);
   svg.append("g").selectAll("circle").data(pts.filter(p => !p.now && !p.edge)).join("circle")
-    .attr("cx", p => x(p.t)).attr("cy", p => y(p.v)).attr("r", p => arch(p) ? 3 : 2.5)
-    .style("fill", p => arch(p) ? "var(--panel)" : COL[s]).style("stroke", COL[s]).attr("stroke-width", 1.5);
+    .attr("cx", p => x(p.t)).attr("cy", p => y(p.v)).attr("r", p => p.gap ? 4.5 : arch(p) ? 3 : 2.5)
+    .style("fill", p => arch(p) || p.gap ? "var(--panel)" : COL[s]).style("stroke", p => p.gap ? "#e0a526" : COL[s])
+    .attr("stroke-width", p => p.gap ? 2 : 1.5);
   const guide = svg.append("line").attr("y1", m.t).attr("y2", H - m.b).style("stroke", "var(--axis)").attr("visibility", "hidden");
   // drag sideways to zoom into those dates; double-click to see the whole history again
   const sel = svg.append("rect").attr("class", "sel").attr("y", m.t).attr("height", H - m.t - m.b).attr("visibility", "hidden");
@@ -1202,14 +1229,18 @@ function historyChart(el, it, s, sumEl) {
       guide.attr("x1", px).attr("x2", px).attr("visibility", "visible");
       const pc = prev && !p.now && prev.v ? (p.v - prev.v) / prev.v * 100 : null;
       show(px, py, [p.now ? "Now" : d3.utcFormat("%-d %b %Y, %H:%M UTC")(p.t), `Value: ${fmt(p.v)}${pc != null ? `  (${pctTxt(pc)})` : ""}`,
-        ...(arch(p) ? [`From an archived copy of ${SRC[s]} (web.archive.org)`] : [])]);
+        ...(p.gap ? [`Changed without a ${SRC[s]} log entry, some time between ${utcDay(+p.gap)} and ${utcDay(+p.t)}`]
+          : !p.now && own && !p.log && !arch(p) ? ["From this site's own check of the list"] : []),
+        ...(arch(p) && !p.gap ? [`From an archived copy of ${SRC[s]} (web.archive.org)`] : [])]);
     })
     .on("pointerleave", () => { guide.attr("visibility", "hidden"); show(); });
-  if (ggFrom && !own && +pts[0].t < ggFrom) el.append(h("p", { class: "note", style: "margin-top:6px" },
+  if (ggFrom && (!own || nLog) && +pts[0].t < ggFrom) el.append(h("p", { class: "note", style: "margin-top:6px" },
     "Hollow points, before June 2026: amvgg's values on the days web.archive.org saved a copy of its pages (amvgg's own change log starts on 2 June 2026). A change between two hollow points happened some time in between."));
-  const archived = own && +ts(hst[0][0]) < ownFrom;
+  const archived = own && !nLog && +ts(hst[0][0]) < ownFrom, ownStart = nLog ? hst[nLog]?.[0] : hst[0][0];
   if (own) el.append(h("p", { class: "note", style: "margin-top:6px" },
-    (archived ? `Hollow points: ${SRC[s]}'s values on the days web.archive.org saved a copy of its calculator (a change between two of them happened some time in between). ` +
+    (nLog ? `Up to ${dateTxt(hst[nLog - 1][0])}: ${SRC[s]}'s change log. From ${dateTxt(ownStart)}: this site's own checks of the list` +
+      (pts.some(p => p.gap) ? ", and the change marked in yellow happened in between without a log entry. " : ". ")
+      : archived ?`Hollow points: ${SRC[s]}'s values on the days web.archive.org saved a copy of its calculator (a change between two of them happened some time in between). ` +
       `Filled points: this site's own checks since ${dateTxt(DATA.obs_from)}. `
       : `From this site's own checks of the ${SRC[s]} list since ${dateTxt(hst[0][0])}: `) +
     (s === "E" ? (logged?.length > 2 ? "Elvebredd's change log stopped matching this variant's value." : "Elvebredd's change log doesn't record this variant.")
@@ -1242,8 +1273,52 @@ async function drawStats() {
           c === barCol ? h("span", { class: "bar", style: `width:${Math.round(50 * r[c] / max)}px;background:var(--amvgg)` }) : null)))))];
   };
   $("#busy").replaceChildren(...bars(STATS.busy_90d.map(([nm, e, a]) => [nm, e, a, e + a]), [0, 1, 2, 3], ["Item", "Elvebredd", "amvgg", "Total"], 3));
-  $("#traded").replaceChildren(...bars(STATS.traded_7d, [0, 1], ["Item", "Trades"], 1));
+  drawTraded();
   drawChecks();
+}
+// ---- Stats tab: most traded items by period (site/traded.json, completed amvgg trades) ----
+let TRD, trdP = "7", trdCat = "all", trdQ = "";
+const TRD_P = { "1": "24 hours", "7": "7 days", "30": "30 days", all: "All" };
+async function drawTraded() {
+  const box = $("#mosttraded");
+  if (!TRD) { try { TRD = await fetch("traded.json").then(r => r.json()); } catch { box.replaceChildren(); return; } }
+  const P = TRD.periods[trdP];
+  const rows = P.rows.filter(([nm, cat]) => (trdCat === "all" || (trdCat === "pets") === (cat === "pets")) && nameHit(nm, trdQ.trim().toLowerCase())).slice(0, 50);
+  const max = d3.max(rows, r => r[2]) || 1;
+  const seg = (cur, opts, set, label) => h("div", { class: "seg", role: "group", "aria-label": label },
+    Object.entries(opts).map(([v, l]) => h("button", { "aria-pressed": String(cur === v), onclick: () => { set(v); drawTraded(); } }, l)));
+  // change vs the period before, scaled for a different number of trades collected in the two periods
+  const showVs = trdP !== "all" && P.prev_trades > 0;  // no comparison before trades were collected
+  const vs = r => {
+    if (r[3] == null || !showVs) return h("span", { class: "dim" }, "–");
+    if (!r[3]) return h("span", { class: "up" }, "new");
+    const pc = (r[2] / P.trades) / (r[3] / P.prev_trades) * 100 - 100;
+    return h("span", { class: pctCls(pc) }, pctTxt(pc));
+  };
+  const variant = r => r[4] === "v" ? h("span", { class: "dim" }, "–")
+    : h("span", {}, r[4] === "r-np" ? "No potion " : "", bdgs(badgeTags(r[4])), h("span", { class: "dim" }, ` ${Math.round(100 * r[5] / r[2])}%`));
+  const input = h("input", { class: "input", type: "search", placeholder: "Search items", value: trdQ,
+    oninput: e => { trdQ = e.target.value; drawTraded(); $("#mosttraded input").focus(); } });
+  box.replaceChildren(h("h2", {}, "Most traded"),
+    h("div", { class: "rtoggles" }, seg(trdP, TRD_P, v => { trdP = v; }, "Period"),
+      seg(trdCat, { all: "All", pets: "Pets", other: "Other" }, v => { trdCat = v; }, "Kind of item"), input),
+    h("span", { class: "sub" }, `${P.trades.toLocaleString()} completed amvgg trades ${trdP === "all" ? `since ${dateTxt(TRD.first + "T00:00")}` : `in the last ${TRD_P[trdP]}`}`),
+    rows.length ? h("div", { class: "tablewrap" }, h("table", {},
+      h("thead", {}, h("tr", {}, ["#", "Item", "Trades", "Share of trades", showVs ? "vs previous " + TRD_P[trdP] : null, "Most traded as"].map((t, i) =>
+        t == null ? null : h("th", { class: i === 1 || i === 5 ? "" : "num" }, t)))),
+      h("tbody", {}, rows.map((r, i) => {
+        const it = BYNAME.get(r[0]);
+        return h("tr", { class: it ? "click" : "", onclick: () => { if (!it) return; if (r[4] !== "v") [S.var, S.pot] = r[4].split("-"); openItem(it); } },
+          h("td", { class: "num dim" }, i + 1),
+          h("td", {}, h("span", { class: "nm" }, it ? icon(it) : "", r[0])),
+          h("td", { class: "num" }, r[2].toLocaleString(), h("span", { class: "bar", style: `width:${Math.round(50 * r[2] / max)}px;background:var(--amvgg)` })),
+          h("td", { class: "num" }, pc(r[2] / P.trades)),
+          showVs ? h("td", { class: "num" }, vs(r)) : null,
+          h("td", {}, variant(r)));
+      })))) : h("p", { class: "empty" }, "No items match."),
+    h("p", { class: "note" }, "A trade counts once per item, whichever side it is on. Share = the share of all trades that period that include the item. " +
+      "\"vs previous\" compares that share with the period before, so it isn't thrown off by how many trades were collected. " +
+      `Trades are collected from ${dateTxt(TRD.first + "T00:00")}. Tap an item to open it.`));
 }
 // ---- Stats tab: data checks (site/checks.json, written by data_check.py on every site build) ----
 async function drawChecks() {

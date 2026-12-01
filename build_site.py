@@ -22,8 +22,10 @@ CAT_FIX = {"mahi spinning rod": "food"}  # Elvebredd files it under "other"; the
 
 
 def num(v):
+    # 6 significant digits, not 4 decimals: amvgg values cheap items in ten-thousandths (Crystal Egg 0.00035 came out as
+    # 0.0003 with round(v, 4); fixed 2026-12-01)
     try:
-        return round(float(v), 4) if v not in (None, "") and float(v) > 0 else None
+        return float(f"{float(v):.6g}") if v not in (None, "") and float(v) > 0 else None
     except (TypeError, ValueError):
         return None
 
@@ -271,8 +273,6 @@ for c in elve_ch:
 for t, name, _ in gg_ch:
     if t[:16] >= ago(90):
         busy[name][1] += 1
-week = [t for t in trades if t["first_seen"][:16] >= ago(7)]
-traded = Counter(n for t in week for s in t["sides"] for n in {i["name"] for i in s["items"]})
 hourly = Counter(t["first_seen"][:13] for t in trades if t["first_seen"][:16] >= ago(3))
 snaps = {s: sorted((DATA / "values" / s).glob("*.json.gz")) for s in ("elve", "amvgg")}
 
@@ -302,7 +302,6 @@ stats = {
                "snapshots": len(snaps["elve"]) + len(snaps["amvgg"]), "ads_24h": ads_24h},
     "monthly": [[m, e, a] for m, (e, a) in sorted(monthly.items())],
     "hourly": sorted(hourly.items()),
-    "traded_7d": traded.most_common(20),
     "busy_90d": sorted(([n, e, a] for n, (e, a) in busy.items()), key=lambda r: -(r[1] + r[2]))[:20],
 }
 (SITE / "stats.json").write_text(json.dumps(stats, separators=(",", ":")), encoding="utf-8")
@@ -402,6 +401,40 @@ for t in week_trades:
             own, other = (w0, w1) if i == 0 else (w1, w0)
             if own and other:
                 act[k]["p"][src][v].append(other / own)
+# ---- Stats tab: most traded items by period (site/traded.json) ----
+# Completed amvgg trades, each counted once per item (an item on both sides is one trade), by period, with the period
+# before for comparison and the item's most traded variant. Trades are complete from 2026-11-12.
+TRADED_N, PERIODS = 100, {"1": 1, "7": 7, "30": 30, "all": None}
+uniq_trades = list({t["trade_id"]: t for t in trades if len(t.get("sides", [])) == 2}.values())
+trade_keys = [(t["first_seen"][:16], {vk(i["name"], i.get("badges", "")) for s in t["sides"] for i in s["items"]})
+              for t in uniq_trades]
+
+
+def traded_in(lo, hi="9999"):
+    """Trades per item, per item variant, and all trades, first seen in [lo, hi)."""
+    n, var, total = Counter(), defaultdict(Counter), 0
+    for at, ks in trade_keys:
+        if lo <= at < hi:
+            total += 1
+            for k, v in ks:
+                if v is not None:
+                    var[k][v] += 1
+            n.update({k for k, v in ks if v is not None})
+    return n, var, total
+
+
+traded_out = {"built": now.isoformat(timespec="minutes"), "first": min((a for a, _ in trade_keys), default="")[:10], "periods": {}}
+for p, d in PERIODS.items():
+    n, var, total = traded_in(ago(d) if d else "")
+    pn, _, ptotal = traded_in(ago(2 * d), ago(d)) if d else (Counter(), None, None)
+    rows = []
+    for k, c in n.most_common(TRADED_N):
+        tv, tc = var[k].most_common(1)[0]
+        rows.append([items[k]["name"], items[k]["cat"], c, pn.get(k, 0) if d else None, tv, tc])
+    traded_out["periods"][p] = {"days": d, "trades": total, "prev_trades": ptotal, "rows": rows}
+(SITE / "traded.json").write_text(json.dumps(traded_out, separators=(",", ":")), encoding="utf-8")
+print("most traded:", {p: (v["trades"], len(v["rows"])) for p, v in traded_out["periods"].items()})
+
 ads_n = {}
 for src, code in (("amvgg", "A"), ("elve", "E")):
     xs = bot_ads(src, ACT_DAYS)

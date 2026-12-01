@@ -17,7 +17,7 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from scraper import DATA, item_key as key
+from scraper import DATA, amvgg_variants, item_key as key
 
 SITE = Path("site")
 RESULTS = Path("results")
@@ -28,6 +28,7 @@ NOT_ITEMS = {"Add", "Add Big", "Add Small"}  # Elvebredd's "add something" reque
 MIN_FC_PETS = 700  # the model's universe is the ~800 pets on both lists; fewer means names stopped matching
 
 site = json.loads((SITE / "data.json").read_text(encoding="utf-8"))
+gg_coef = json.loads((DATA / "amvgg_coefficients.json").read_text(encoding="utf-8")) if (DATA / "amvgg_coefficients.json").exists() else {}
 items = {key(it["name"]): it for it in site["items"]}
 checks = []
 
@@ -200,7 +201,44 @@ for it in items.values():
                 ex.append(f'{it["name"]} {src} {k}: {v!r}')
 add("values_positive", "All values are positive numbers", bad, total, "values are zero, negative or not numbers", ex)
 
-# 8. How fresh the lists are in the site data (the collectors' own health check covers the raw data).
+# 8. The site shows what each list says: every value in data.json against the list's newest saved copy (0.1% tolerance).
+#    Catches build-side bugs the other checks can't see, because they read the site's own numbers (until 1 Dec, values
+#    were rounded to 4 decimals: 162 of them were off, e.g. amvgg 0.00925 shown as 0.0092).
+ELVE_COL = {f"{v}-{p}": f"{v}value - {c}" for v in "rnm" for p, c in (("fr", "fly&ride"), ("f", "fly"), ("r", "ride"), ("np", "nopotion"))}
+GG_COL = {"r-fr": "regularValue", "n-fr": "neonValue", "m-fr": "megaValue", "r-np": "npRegularValue", "n-np": "npNeonValue",
+          "m-np": "npMegaValue", "r-r": "rValue", "r-f": "fValue", "n-r": "nrValue", "n-f": "nfValue", "m-r": "mrValue", "m-f": "mfValue"}
+for src, folder, name, cols in (("E", "elve", "Elvebredd", ELVE_COL), ("A", "amvgg", "amvgg", GG_COL)):
+    snaps = sorted((DATA / "values" / folder).glob("*.json.gz"))
+    if not snaps:
+        continue
+    raw = {}  # (item key, variant) -> every value the list gives it (Elvebredd lists some pets twice)
+    for i in json.loads(gzip.decompress(snaps[-1].read_bytes())):
+        pet = i.get("type", i.get("kind")) == "pets"
+        # amvgg.com doesn't show most pets' stored ride / fly / no-potion values; it works them out from fly ride. The
+        # site copies that (scraper.amvgg_variants), so compare with what amvgg.com shows, not the stored fields.
+        shown = amvgg_variants(i, gg_coef) if src == "A" and pet else {}
+        for k, col in (cols.items() if pet else (("v", "value"),)):
+            try:
+                x = float(shown[k] if k in shown else i.get(col))
+            except (TypeError, ValueError):
+                continue
+            if x > 0:
+                raw.setdefault((key(i["name"]), k), []).append(x)
+    bad, total, ex = 0, 0, []
+    for (ik, k), xs in raw.items():
+        it = items.get(ik)
+        v = it and it[src].get(k)
+        if v is None:
+            continue
+        total += 1
+        if not any(abs(v - x) <= x * 0.001 for x in xs):
+            bad += 1
+            ex.append(f'{it["name"]} {k}: site {v:g}, {name} {"/".join(f"{x:g}" for x in xs)}')
+    add(f"site_matches_{folder}", f"The site shows {name}'s values", bad, total,
+        f"values on the site differ from {name}'s newest saved list", ex,
+        note="The site is built from the same copy, so any difference is a bug in the site build.")
+
+# 9. How fresh the lists are in the site data (the collectors' own health check covers the raw data).
 for src, at in (("Elvebredd", site.get("elve_at")), ("amvgg", site.get("amvgg_at"))):
     if at:
         t = datetime.fromisoformat(at.replace("Z", "+00:00"))
