@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 14:01 UTC by the scrape workflow._
+_Updated 2026-12-01 14:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 14:01 UTC by the scrape workflow._
 | amvgg | 21 | 38,360 | 2026-12-01T14:00 |
 | elve | 21 | 9,013 | 2026-12-01T14:01 |
 
-## AMVGG completed trades: 94,634 total
+## AMVGG completed trades: 94,673 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 1,938 |
+| 2026-12-01 | 1,977 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 14:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:00 | **Kvammletitraketa**: Hooray (M) ×5, Sasquatch (M) ×3, Emu (M), Indian Leopard (M) | **Fix00_5**: Dalmatian (FR) |
-| 14:00 | **SuperstxrBagel**: Scary House | **Lochi_girl2511**: Egg Basket Stroller |
-| 14:00 | **BlockJvBuilderKvRock**: Ride-A-Pet Potion ×2 | **lleyysfty**: Dragonfruit Fox |
-| 14:00 | **TMDung20**: Fly-A-Pet Potion | **sugardollzs**: Latte Kitsune |
-| 14:00 | **robloxer_3614**: Munchkin Cat, Arctic Fox, Ride-A-Pet Potion | **XxBloXxBb**: Munchkin Cat (R), Eggnog Dog (MR) |
-| 14:00 | **MyMain_Looking4Done**: Irish Water Spaniel (NFR), Brown Springer Spaniel (NFR), Highland Cow (MFR), Ranger Beaver (MR), Chihuahua (MFR), Sheeeeep, Alley Cat (NFR) | **Arenn_1010**: Meerkat (MFR) |
-| 14:00 | **KOTENOK_3036**: Zombie Wolf (NFR) | **Yamajyjopyvazelinov1**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 14:00 | **flower_1851**: Glacier Kitsune (R) | **Xxxxashhhh**: Fly-A-Pet Potion ×2 |
-| 14:00 | **Rainy_rarr**: Ride-A-Pet Potion | **ZLA_KAZKA**: Hooray ×3 |
-| 14:00 | **Stxrrynight0303**: Fly-A-Pet Potion ×2 | **CAXAPOK_1122332**: Peahen (N) |
-| 14:00 | **kjm_5741**: Strawberry Shortcake Bat Dragon (R) | **Lolkekchebyrek_adopt**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 14:00 | **CeRHIMON**: Nessie (R) | **kxil_008**: Fly-A-Pet Potion ×3 |
-| 14:00 | **crybabydoIl**: Frostbite Bear (FR) | **Emmo_emmaji**: Lion (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 14:00 | **officalyogurt_cherry**: Strawberry Shortcake Bat Dragon (FR), Arctic Reindeer (NFR) | **RAPAKART**: Parrot (FR) |
-| 14:00 | **Slivka_olivkas**: Christmas Pudding Pup | **itz_BATMAN0957**: Copycat (FR), Ride-A-Pet Potion |
+| 14:06 | **GLASS80_0**: Brown Springer Spaniel (R), Cake Friend, Hawk | **Khadiheart**: Quokka (NFR) |
+| 14:06 | **Khadiheart**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Anyel_004**: Hare |
+| 14:06 | **SOYUNUNICORNITO**: Pain au Chat ×7, Chihuahua, Count Slothula | **3FFEGREEG**: Sushi Penguin ×2 |
+| 14:06 | **nuggets0162**: Bunny Swirl (MFR), Arctic Fox (R) ×2, Puffer Fish (NR), Fly-A-Pet Potion, White Amazon (R) | **abdoosaad**: Cow (FR), Chihuahua |
+| 14:06 | **ilove_milkywayss**: Malaysian Tapir (M) | **cuvlss**: Ride-A-Pet Potion ×4 |
+| 14:06 | **logiyafa**: Ghost Bunny (NFR) | **zfjsfitst55**: Matcha Cat |
+| 14:06 | **Xxweasley_gamingxX**: Frost Fury (FR) | **sjkshwiei**: Ride-A-Pet Potion ×5 |
+| 14:06 | **IRose4730**: Campfire Stories Mega Neon Paint | **spclIs**: Ride-A-Pet Potion |
+| 14:06 | **clalouetciedh**: Dragonfly ×18 | **k1tizen**: Ride-A-Pet Potion |
+| 14:06 | **xLovey_Doveyyx**: Fly-A-Pet Potion | **cutebunnyboia**: Frostclaw Animated Sticker, Round Fallow Deer Sticker |
+| 14:06 | **5689kgf02**: Fairy Bat Dragon (FR), Fly-A-Pet Potion ×2, Pupcicle | **klee_qi**: Cow |
+| 14:06 | **LalayS2z**: Candyfloss Chick (F) | **roblox_user_8008153919**: Ninja Monkey (FR), Unicorn (FR), Halloween White Ghost Dragon (R), Lamb (R), Ram, Tree Kangaroo, Hare, Owlbear, Fly-A-Pet Potion |
+| 14:06 | **diho54vas**: Chocolate Chip Bat Dragon (R), Ride-A-Pet Potion ×2 | **totaldrama_escope**: Strawberry Shortcake Bat Dragon (FR) |
+| 14:06 | **beaaarr2**: Cabbit (NR), Fly-A-Pet Potion | **RyukkHolder**: Cow (FR), Cabbit (R), Siamese Cat (R) |
+| 14:06 | **qakpnj**: Fairy Bat Dragon (FR), Snowball Pug (MFR), Leopard Cat (MFR), Jester Dragon (FR), Fly-A-Pet Potion, Alien Eyes Hat | **2703lery**: Chocolate Chip Bat Dragon (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
