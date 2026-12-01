@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 17:16 UTC by the scrape workflow._
+_Updated 2026-12-01 17:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 17:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 53,899 | 2026-12-01T17:15 |
-| elve | 21 | 15,796 | 2026-12-01T17:15 |
+| amvgg | 21 | 54,754 | 2026-12-01T17:25 |
+| elve | 21 | 16,580 | 2026-12-01T17:25 |
 
-## AMVGG completed trades: 95,389 total
+## AMVGG completed trades: 95,433 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 2,794 |
+| 2026-12-01 | 2,838 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 17:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:15 | **y2vsheh2_0**: Ring-Tailed Lemur (N) | **Dianajwkw_7**: Pet Handler Pro Certificate ×4, Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 |
-| 17:15 | **zcitoxe**: Dalmatian (FR) | **tsitsigala**: Fallow Deer (MFR) |
-| 17:15 | **axxturelzv**: Honey Badger (FR) | **jam0khurt**: Caelum Cervi |
-| 17:15 | **ChiRey90**: Arctic Fox (FR), Pig (FR), Shark Puppy, Copycat | **luvyerh**: Cow (FR) |
-| 17:15 | **amvggcomtrad**: Cow (FR), Ride-A-Pet Potion | **carlitosuwuagua**: Strawberry Shortcake Bat Dragon (FR) |
-| 17:15 | **ayeeeAva**: Ballet Swan (NR) | **ChiRey90**: Axolotl (MFR) |
-| 17:15 | **5kHxll**: Crocodile (R) | **Lumina20265**: Gemstone Egg ×18 |
-| 17:15 | **wloobb**: Strawberry Shortcake Bat Dragon (FR), Frost Unicorn, Head Chef | **joustin_89224**: Christmas Pudding Pup (R), Hot Doggo (R), Sugar Glider |
-| 17:15 | **Hellothere_ImAK**: Turtle (FR), Candyfloss Chick (FR) | **VaXaPok_777**: Strawberry Shortcake Bat Dragon (FR) |
-| 17:15 | **lirika_5554**: Christmas Pudding Pup (R) | **Kamilalili20**: Arctic Dusk Dragon (FR) |
-| 17:15 | **candy_367**: 2022 Birthday Party Horn, Cabbit (FR), Halo | **asdwqaojheiu1238**: Cow (NFR) |
-| 17:15 | **anihao17**: Arctic Fox (R) | **Literally_5555**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
-| 17:15 | **Smartchick7822**: Fly-A-Pet Potion, Ride-A-Pet Potion | **adorable_rhian**: Unicorn (N) |
-| 17:15 | **rafaelousthecrazy**: Camel (N), Mouse (N), Glyptodon Ducky (N), Zebra (N), Mummy Spider (N), Ginger Cat (N), Thunderfisher (N), Poodle (N), Admin Abuse Box ×2 | **doppp5**: Ride-A-Pet Potion |
-| 17:15 | **ThatTh1rdPers0n**: Wyvern (NR) | **kyosaw2**: Ride-A-Pet Potion |
+| 17:25 | **bisnaguinhahomisecoa**: Strawberry Tortle (R), Fly-A-Pet Potion | **CuppysCupcake**: Fairy Bat Dragon (FR) |
+| 17:25 | **Machaddkkj**: Kangaroo (FR), Copycat | **sdddi40**: Grim Dragon (FR) |
+| 17:25 | **Haipookie26**: Snow Puma (N) | **OMGGAME1234567**: Dolphin |
+| 17:25 | **Chocolatkar5**: Hot Doggo (MFR) | **leftmyhoodie**: Shark Puppy (MFR), Bush Elephant (MFR), Unicorn Horn, Crocodile (FR) |
+| 17:25 | **AxelCruz266**: Crystal Egg ×18 | **omachitp**: Ride-A-Pet Potion |
+| 17:25 | **DED_XD60**: Ride-A-Pet Potion | **AxelCruz266**: Crystal Egg ×18 |
+| 17:25 | **hjhjfjfjfy**: Binturong, Bubblegeist, Admin Abuse Egg | **littlefelonies**: Hooray ×2 |
+| 17:25 | **rycnqdq**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion | **leonbravlstars228**: S'mores Raccoon (M) |
+| 17:25 | **Liaurreal_Bestie**: Chocolate Chip Bat Dragon (FR) | **Foxy_Bonny28**: Alpaca (FR) |
+| 17:25 | **XxLipton_LemonxX**: Christmas Pudding House | **myladygototheriptide**: Ride-A-Pet Potion |
+| 17:25 | **roblox_user_4753536563**: Fly-A-Pet Potion | **kotsna23**: Cerberus (R) |
+| 17:25 | **7vika7764**: Ride-A-Pet Potion | **jxxj395**:  |
+| 17:25 | **iiEvenstar**: Kangaroo (MFR), Christmas Pudding Pup, Eggnog Dog (MFR) | **nikiph9w**: Christmas Pudding Pup (MFR) |
+| 17:25 | **fenix085L**: Lion, Matcha Cat (R), Haetyphoon (FR), Sakura Spirit (FR), Copycat, Glormy Leo, Fly-A-Pet Potion, Ride-A-Pet Potion, Octopus | **i6so1**: Strawberry Shortcake Bat Dragon (FR) |
+| 17:25 | **chipsodaqueenpop**: Arctic Reindeer (NFR) | **Kvammletitraketa**: Dalmatian (FR), Chocolate Chip Bat Dragon (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
