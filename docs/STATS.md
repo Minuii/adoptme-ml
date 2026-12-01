@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 08:11 UTC by the scrape workflow._
+_Updated 2026-12-01 08:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 08:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 32,635 | 2026-12-01T08:00 |
-| elve | 21 | 7,735 | 2026-12-01T08:01 |
+| amvgg | 21 | 32,849 | 2026-12-01T08:15 |
+| elve | 21 | 7,766 | 2026-12-01T08:15 |
 
-## AMVGG completed trades: 93,689 total
+## AMVGG completed trades: 93,707 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 993 |
+| 2026-12-01 | 1,011 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 08:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:06 | **ryoalaz**: Palanquin Stroller | **luckyy591**: Retired Egg ×9 |
-| 08:06 | **nenadlry4**: Goose (R) | **xemerees**: Cow (FR) |
-| 08:06 | **naturespiano**: Diamond Dragon, Diamond Mahi Mahi, Golden Unicorn, Golden Griffin ×2, Alicorn ×2, Ginger Cat ×4, Orca ×4, Toucan ×3 | **Shayreen1234**: Ride-A-Pet Potion |
-| 08:06 | **Diablita_kunxd20**: Turtle (FR), Fly-A-Pet Potion ×5 | **ii_aldrin20**: Cow (FR) |
-| 08:06 | **Russiannn11**: Ring-Tailed Lemur (R) | **Gabbie_L0L**: Arctic Dusk Dragon (R) |
-| 08:06 | **Vernite_chat0**: Fly-A-Pet Potion | **2iurz**: Ride-A-Pet Potion ×2 |
-| 08:06 | **yuujchaan**: Fairy Bat Dragon (FR) | **DORA_737482**: Fly-A-Pet Potion ×14, Ride-A-Pet Potion |
-| 08:06 | **UnikittyQwQ_l**: Ride-A-Pet Potion | **rrstockxadm67**: Crystal Egg ×18 |
-| 08:06 | **lovesforkelly**: Ride-A-Pet Potion | **rrstockxadm67**: Crystal Egg ×18 |
-| 08:06 | **werssi_4**: Elephant (R), Pet Handler Pro Certificate, Pandaguin Glooptodog (M) | **vikiey3**: Kangaroo (FR) |
-| 08:06 | **YUKISECUNDAR**: Jester Dragon (NFR), Jester Dragon ×2, Unicorn (FR), Caramelgeist (M), Stray Cat Dragon (N) ×3 | **yourloversstaymyage3**: Fairy Bat Dragon (FR) |
-| 08:06 | **Kitti_59350**: Eel (N), Banded Palm Civet (N), Yellow-Lipped Sea Krait (N) | **Luhhxmel**: Ride-A-Pet Potion |
-| 08:06 | **Pulseq3Void63Echo174**: Pupcicle ×6 | **hannahsfaeriixo**: Fly-A-Pet Potion ×2 |
-| 08:06 | **NathanPlayz83**: Siamese Cat (MFR), Ride-A-Pet Potion ×2 | **MICROCELE6BRITY**: Shark Puppy (MFR) |
-| 08:06 | **mm2onlytrading**: Ride-A-Pet Potion | **hannahsfaeriixo**: Mochi Meow ×9 |
+| 08:15 | **mindflaree**: Ant (MR) | **wths1n**: Ride-A-Pet Potion |
+| 08:15 | **Aquillzx1**: Pink Heart Glasses ×2, Pink Cat Ear Headphones | **eIIa_2908**: Spring Bunny Hood |
+| 08:15 | **lbtmlover**: Onza, Milk Choccybunny, Gingerbread Reindeer, Stray Cat Dragon, Hopbop, Moonpine, Bubblegeist, Cattuccino | **Tyyyyy_tyy1**: Ride-A-Pet Potion |
+| 08:15 | **human4691236**: Winged Tiger (NFR) | **Xxshad0wf0xxX**: Arctic Reindeer (FR) |
+| 08:15 | **Homey_milk1**: Slimingo, Hooray | **getsdar**: Ride-A-Pet Potion |
+| 08:15 | **Fiat_ouo**: Irish Elk | **vespersil**: Red Squirrel |
+| 08:15 | **Ruperto_1297**: Crystal Egg ×18 | **Homey_milk1**: Ride-A-Pet Potion |
+| 08:15 | **Yumi_Rose8**: Ride-A-Pet Potion ×2 | **coconut122crush**: Frostbite Cub (N) |
+| 08:15 | **BiglolipopOne**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Chocolate Chow-Chow (R) | **DioBrando_pidr**: Christmas Pudding Pup (R) |
+| 08:15 | **cxar_25**: Unicorn Horn | **unipupssi**: Canadian Goose (MR), Cute-A-Cabra (MFR), Amami Rabbit (MR), Ermine (MR) |
+| 08:15 | **CallMehJayGurl**: Pet Handler Pro Certificate | **VGLM05**: Elf Hat |
+| 08:15 | **IconsChew**: Evil Unicorn (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **zpdanila2**: Tortuga de la Isla (MFR) |
+| 08:15 | **loveturtlencow**: Bush Elephant (R) | **jetblackwings_15**: Candicorn (R) |
+| 08:15 | **Ely_Dix**: Owlbear (NFR) | **4AdrianaJensen**: Frost Fury (FR), Frost Fury (R), Copycat, Dragonfruit Fox (R), Aestus (R), Capricorn (R), Ride-A-Pet Potion |
+| 08:15 | **HAPPY_HAMBLE**: Turtle (FR), Shark Puppy (R), Frost Fury (R) ×2, Airplane Stroller ×2 | **aianame_rey**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
