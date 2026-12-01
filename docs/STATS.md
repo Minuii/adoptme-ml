@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 07:25 UTC by the scrape workflow._
+_Updated 2026-12-01 07:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 07:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 31,909 | 2026-12-01T07:15 |
-| elve | 21 | 7,558 | 2026-12-01T07:15 |
+| amvgg | 21 | 32,167 | 2026-12-01T07:30 |
+| elve | 21 | 7,615 | 2026-12-01T07:31 |
 
-## AMVGG completed trades: 93,606 total
+## AMVGG completed trades: 93,609 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 910 |
+| 2026-12-01 | 913 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,9 @@ _Updated 2026-12-01 07:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:30 | **unicorn_queen90919**: Chocolate Chip Bat Dragon (FR) | **super_tussi**: Werewolf (R), Santa Hat, Pancake Stack, Elf Hat, Fly-A-Pet Potion, Kookaburra, Raccoon (NR), Reindeer (FR), Bewitched Hat, Gold Fairy Crown, Chick Backpack, Festive Stocking Shoes, Pink Butterfly Wings, Strawberry Stroller, Blue Boohoo Mega Neon Paint, Gingerbread Mansion ×3 |
+| 07:30 | **muniradypa**: Chihuahua ×4 | **Celineerr**: Ride-A-Pet Potion |
+| 07:30 | **Lycoris_Achlys**: Ride-A-Pet Potion ×5 | **Hye_Asari**: Flash Weasel |
 | 07:25 | **clalouetciedh**: Dragonfly ×18 | **Leviodas**: Ride-A-Pet Potion |
 | 07:25 | **Yumi_Rose8**: Ride-A-Pet Potion ×3 | **diana08759**: Unicorn Cycle |
 | 07:25 | **patatjeoorlog_pro**: Cow (FR), Pig | **Love_086752**: Chocolate Chip Bat Dragon (FR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-01 07:25 UTC by the scrape workflow._
 | 07:20 | **Paletazow**: Parrot (NFR), Peppermint Penguin (R), Frostbite Cub (MFR), Happy Duckling (M), Mechapup (FR) | **Unicornlovaaa146**: Chocolate Chip Bat Dragon (MFR) |
 | 07:20 | **PH_HYPER**: Strawberry Tortle ×2, Harp Seal (N), Aurora Fox (R) | **eclipsed1dream**: Polar Bear (MFR) |
 | 07:20 | **sleewipyy**: Aurora Fox (MFR), Fairy Bat Dragon (MFR), Hare (MFR) | **awfulbrant**: Cabbit (MFR) |
-| 07:20 | **Inclemnc**: Chameleon (R) | **0NekimNick0**: Glormy Backpack |
-| 07:20 | **Zombie_8803**: Golden Jaguar (M) | **amvgg_useonly**: Tree Kangaroo (NR) |
-| 07:20 | **roblox_user_8676283275**: Mermicorn, Owlbear (NFR), Cabbit, Meerkat (R), Rain Cloud Hat | **maxioro_135**: Sakura Spirit (MFR), Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
