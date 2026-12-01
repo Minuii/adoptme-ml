@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 02:16 UTC by the scrape workflow._
+_Updated 2026-12-01 02:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 02:16 UTC by the scrape workflow._
 | amvgg | 21 | 27,077 | 2026-12-01T02:15 |
 | elve | 21 | 6,534 | 2026-12-01T02:16 |
 
-## AMVGG completed trades: 93,004 total
+## AMVGG completed trades: 93,021 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 308 |
+| 2026-12-01 | 325 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 02:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:11 | **FrostPixel5930**: Crystal Egg ×18 | **Octolootom**: Ride-A-Pet Potion |
-| 02:11 | **guillemoran**: Evil Unicorn (FR), Ballet Swan (MFR), Grim Dragon (R), Flamingo (FR), Turtle (FR), Owl (FR), Owl (NFR) ×2 | **0thwe**: Haetae (MFR) |
-| 02:11 | **CheeseThePug2**: Urchin (M), Ehecatl (N) | **1o5_aa**: Pet Handler Pro Certificate |
-| 02:11 | **abbyissocool_lol**: Crystal Egg ×3 | **rchiciel**: Love Bird |
-| 02:11 | **ERROR4043039**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
-| 02:11 | **lauriqa13**: Retired Egg ×4 | **retal891**: Purrowl |
-| 02:11 | **MARIATISHKA**: Balloon Unicorn (FR), Hot Doggo (R) | **zeusgray24**: Owl (FR) |
-| 02:11 | **alohaxstephhh**: Dalmatian (NFR), Candicorn (NFR), Copycat (NFR), Fly-A-Pet Potion ×3 | **HE4RTS_4CECE**: Arctic Reindeer (NFR), Candicorn (MFR) |
-| 02:11 | **62_jamila**: Criosphinx (R), Clementine Owl (FR), Billy Goat | **D8RYY**: Fly-A-Pet Potion |
-| 02:11 | **Zombie_8803**: Ride-A-Pet Potion ×5 | **aloneinthought**: Kookaburra (FR), Hare |
-| 02:11 | **powerof_theM**: Chocolate Chip Bat Dragon (FR) | **aldo_Vegas**: Goose (FR) |
-| 02:06 | **quinncessx**: Cryptid (FR), Lion (FR), Rain Boots | **adriel_24k**: Strawberry Shortcake Bat Dragon (NFR) |
-| 02:06 | **MyMain_Looking4Done**: Meerkat (MFR) | **cazador_deitems8**: Irish Water Spaniel (NFR), Chihuahua (MFR), Highland Cow (MFR), Capybara (MFR), Sheeeeep, Ranger Beaver (MR) |
-| 02:06 | **aloneinthought**: 2022 Birthday Party Horn | **Capital2025star**: Ride-A-Pet Potion ×12 |
-| 02:06 | **shadow23xd_YT**: Stray Cat Dragon (N) ×2, Moon Rabbit, Robot (NR), Toucan (NF), Sasquatch (NF), Thunderfisher (N), Mummy Spider (N), Steppe Lion | **Weinerdogsocuteieat**: Jester Dragon (R) |
+| 02:25 | **bradlyiscool1234567**: Candyfloss Chick (MFR), Caterpillar (MFR), Hare (MFR) | **4evxer**: Owl (NFR) |
+| 02:25 | **NatiGoiabada**: Skelicorn (R) | **MorpekoMuncher**: Retired Egg ×14 |
+| 02:21 | **ximblim123**: Chihuahua ×4, Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Punk Pony (N) ×6, Albino Gorilla (R) | **St0rm_Sniper89**: Blue Dog (FR) |
+| 02:21 | **Xxskibidy67**: Siamese Cat | **Princess_AllisonJ**: Candyfloss Chick (R) |
+| 02:21 | **catiecatsi**: Ride-A-Pet Potion | **aloneinthought**: Chocolate Chip Bat Dragon Backpack |
+| 02:21 | **Esteban_robloxiano0**: Stray Cat Dragon (M), Ride-A-Pet Potion | **zarmeowz**: Happy Clam |
+| 02:21 | **lorena328223**: Flying Fairy ×2, Classic Trade Stand ×2 | **coleenplays234**: Ride-A-Pet Potion |
+| 02:21 | **kwan_kwanny01**: Fairy Bat Dragon (NFR), Fairy Bat Dragon (FR), Cow (FR) | **Jeksean17**: Strawberry Shortcake Bat Dragon (FR) ×3 |
+| 02:21 | **cbmelissa**: Candicorn (R) | **Ami_Mixed**: Fly-A-Pet Potion ×9 |
+| 02:21 | **TomatoKetchup1999**: Peppermint Penguin | **quiwi_kawaiuwu**: Cabbit (FR), Pancake Stack |
+| 02:21 | **iiam_nikiii**: Punk Pony (N) | **Dashweflyyy**: Crystal Egg ×18 |
+| 02:21 | **62_jamila**: Griffin (FR), Cattuccino, Fanghorn Tortoise (R), Giant Blue Scarab | **dnei30fast**: Fly-A-Pet Potion |
+| 02:21 | **RainBOW_Vam47**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion, Pancake Stack, Ice Cream Hermit Crab, Pink Cat Ear Headphones, Shark Puppy, Unicorn (NFR) | **Albaliala5**: Fairy Bat Dragon (FR) |
+| 02:21 | **Yejichan34**: Angel Wings | **pxrczl**: Cabbit (FR), Ride-A-Pet Potion |
+| 02:21 | **xxcutekawaiigirlpoox**: Bat Dragon (FR) | **GrindAccount_N1**: Arctic Reindeer (MFR), Frost Dragon (NFR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
