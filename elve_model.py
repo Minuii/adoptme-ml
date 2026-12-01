@@ -246,10 +246,12 @@ def pick_stats(test, score, jitter=1e-9):
 def scores(y, P, test):
     from sklearn.metrics import average_precision_score, f1_score, log_loss, precision_recall_curve
     pred = P.argmax(1)
+    # a month with no calls has no precision (NaN, left out of the mean), not 0 (as before 2026-12-01)
+    prec = lambda c: ((pred == c) & (y == c)).sum() / (pred == c).sum() if (pred == c).any() else np.nan
     out = {"accuracy": (pred == y).mean(), "macro F1": f1_score(y, pred, average="macro"),
-           "up precision": ((pred == 2) & (y == 2)).sum() / max((pred == 2).sum(), 1),
+           "up precision": prec(2),
            "up recall": ((pred == 2) & (y == 2)).sum() / max((y == 2).sum(), 1),
-           "down precision": ((pred == 0) & (y == 0)).sum() / max((pred == 0).sum(), 1),
+           "down precision": prec(0),
            "down recall": ((pred == 0) & (y == 0)).sum() / max((y == 0).sum(), 1)}
     soft = np.clip(P, 1e-3, 1)
     out["log loss"] = log_loss(y, soft / soft.sum(1, keepdims=True), labels=[0, 1, 2])
@@ -314,11 +316,6 @@ def varying(train, feats):
 def walk_forward(df, feature_sets=None, last=None):
     """feature_sets: {suffix: feature columns}; every set gets a logistic regression and a gradient boosting model,
     all tested on the same rows. last: only the newest N test months."""
-    from sklearn.ensemble import HistGradientBoostingClassifier
-    from sklearn.linear_model import LogisticRegression
-    from sklearn.pipeline import make_pipeline
-    from sklearn.preprocessing import StandardScaler
-
     boosting = _classifier  # XGBoost on a GPU machine (Kaggle), scikit-learn otherwise; same shape of model
     print("gradient boosting:", type(boosting()).__name__, flush=True)
 
@@ -337,15 +334,14 @@ def walk_forward(df, feature_sets=None, last=None):
             feats = varying(train, feats)
             Xtr, Xte = train[feats], test[feats]
             models = {
-                # the linear model can't take gaps (offer features are empty before a site's offers begin): 0 = "average"
-                "logistic regression": (make_pipeline(StandardScaler(), LogisticRegression(max_iter=300, C=0.5)), True),
+                "logistic regression": _linear(),  # gaps get the training mean (see _linear)
                 # boosting handles missing values itself, so "no ad data" stays distinct from "zero demand"
-                "gradient boosting": (boosting(), False),
+                "gradient boosting": boosting(),
             }
-            for name, (mdl, fill) in models.items():
-                mdl.fit(Xtr.fillna(0).values if fill else Xtr.values, train.y.values)
-                preds[name + suffix] = mdl.predict_proba(Xte.fillna(0).values if fill else Xte.values)
-            imp = (models["logistic regression"][0][-1].coef_, feats)
+            for name, mdl in models.items():
+                mdl.fit(Xtr.values, train.y.values)
+                preds[name + suffix] = mdl.predict_proba(Xte.values)
+            imp = (models["logistic regression"][-1].coef_, feats)
         for name, P in preds.items():
             rows.append(dict(month=str(m), model=name, n_test=len(test), **scores(test.y.values, P, test)))
         print(f"{m}: train {len(train):,} rows, test {len(test):,}", flush=True)
@@ -402,6 +398,17 @@ def _classifier():
                              grow_policy="lossguide", reg_lambda=1.0, random_state=0)
     from sklearn.ensemble import HistGradientBoostingClassifier
     return HistGradientBoostingClassifier(max_iter=300, learning_rate=0.05, max_leaf_nodes=31, l2_regularization=1.0, random_state=0)
+
+
+def _linear():
+    """Logistic regression. It can't take gaps (offer features are empty before a site's offers begin, or on thin
+    days), so they get the training mean. Until 2026-12-01 they were filled with 0 before scaling, which for the
+    log-share offer features (around -5 to -8) meant "this pet is 100% of all offers"."""
+    from sklearn.impute import SimpleImputer
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.pipeline import make_pipeline
+    from sklearn.preprocessing import StandardScaler
+    return make_pipeline(SimpleImputer(strategy="mean"), StandardScaler(), LogisticRegression(max_iter=300, C=0.5))
 
 
 def _regressor(loss="squared_error", q=None):
@@ -621,16 +628,9 @@ def forecast_main(df, feats, V, tag=""):
     newest = df.day.max()
     now = df[df.day == newest]
     f = varying(data, feats)
-    if H >= 90:  # the linear model can't take gaps: 0 = "average", as in walk_forward
-        from sklearn.linear_model import LogisticRegression
-        from sklearn.pipeline import make_pipeline
-        from sklearn.preprocessing import StandardScaler
-        mdl = make_pipeline(StandardScaler(), LogisticRegression(max_iter=300, C=0.5))
-        P = mdl.fit(data[f].fillna(0).values, data.y.values).predict_proba(now[f].fillna(0).values)
-        name = "LogisticRegression"
-    else:
-        P = _classifier().fit(data[f].values, data.y.values).predict_proba(now[f].values)
-        name = type(_classifier()).__name__
+    mdl = _linear() if H >= 90 else _classifier()  # as in walk_forward
+    P = mdl.fit(data[f].values, data.y.values).predict_proba(now[f].values)
+    name = "LogisticRegression" if H >= 90 else type(mdl).__name__
     fc = now[["name", "label"]].assign(value=np.exp(now.log_value).round(4), p_down=P[:, 0], p_flat=P[:, 1], p_up=P[:, 2])
     fc["call"] = np.array(["down", "flat", "up"])[P.argmax(1)]
     fc = fc.sort_values("p_up", ascending=False).round(4)

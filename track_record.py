@@ -77,8 +77,10 @@ def record(log_folder, snapshots, checked_at, key, horizon=HORIZON, only_days=No
         start = datetime(d.year, d.month, d.day, tzinfo=timezone.utc) + timedelta(days=1)  # end of the as-of day
         end = start + timedelta(days=horizon)
         base, after = value_at(snapshots, start), value_at(snapshots, end)
-        if end > checked_at or base is None or after is None:
+        if end > checked_at:
             waiting.append(d)
+            continue
+        if base is None or after is None:  # no list snapshot that far back: can't be scored, and won't ever be
             continue
         scored.append({"asof": d.isoformat(), "scored_on": (end.date() - timedelta(days=1)).isoformat(),
                        **score_day(rows, base, after, key, flat)})

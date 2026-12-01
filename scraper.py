@@ -200,9 +200,10 @@ def snapshot_trades():
     if not trades:
         raise RuntimeError("no trades parsed; page layout changed?")
     t = now()
-    # the page only holds ~1h of trades, so today's + yesterday's files cover every possible duplicate
+    # the page only holds ~1h of trades, but amvgg sometimes re-lists old ones (101 trades from 27 Nov showed up again
+    # on 29 Nov), so check the last 7 days' files
     seen = {json.loads(line)["trade_id"]
-            for f in (trade_file(t), trade_file(t - timedelta(days=1))) if f.exists()
+            for f in (trade_file(t - timedelta(days=d)) for d in range(7)) if f.exists()
             for line in f.read_text(encoding="utf-8").splitlines()}
     new = [tid for tid in trades if tid not in seen]
     trade_file(t).parent.mkdir(parents=True, exist_ok=True)
@@ -311,8 +312,20 @@ def health():
 
 
 def lines(folder, pattern="*.jsonl"):
-    return [json.loads(line) for f in sorted((DATA / folder).glob(pattern))
-            for line in f.read_text(encoding="utf-8").splitlines()]
+    """Every record in the folder's JSONL files, oldest file first, each once: the first one per trade_id / id (or per
+    whole line when there is none). Repeats come from merge=union and from amvgg re-listing an old trade days later
+    (101 trades logged twice, 27 and 29 Nov 2026)."""
+    out, seen = [], set()
+    for f in sorted((DATA / folder).glob(pattern)):
+        for line in f.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            r = json.loads(line)
+            k = r.get("trade_id") or r.get("id") or line if isinstance(r, dict) else line
+            if k not in seen:
+                seen.add(k)
+                out.append(r)
+    return out
 
 
 # ---- item names: one join key for Elvebredd, AMVGG, trades, ads and the wiki catalog ----
@@ -484,7 +497,8 @@ def sync_amvgg_ads(max_pages=60):
         if last is None or not d["trades"] or d["trades"][-1]["publishedAt"] <= last or not cursor:
             break
         time.sleep(1)
-    n = save_ads("amvgg", [a for a in ads if last is None or a["t"] > last], key=lambda a: a["id"])
+    # >=: several ads can share the newest stored second; save_ads skips the ids already stored
+    n = save_ads("amvgg", [a for a in ads if last is None or a["t"] >= last], key=lambda a: a["id"])
     print(f"amvgg ads: {n} new")
 
 
@@ -587,8 +601,7 @@ def load_values(source):
 def load_elve_updates():
     """Every Elvebredd value change: one row per item variant per update, oldest first."""
     import pandas as pd
-    df = pd.DataFrame([json.loads(line) for f in sorted((DATA / "elve_updates").glob("*.jsonl"))
-                       for line in f.read_text(encoding="utf-8").splitlines()])
+    df = pd.DataFrame(lines("elve_updates"))  # no id: exact repeat lines are dropped
     df = df.dropna(subset=["newValue"])
     df["effectiveAt"] = pd.to_datetime(df["effectiveAt"], utc=True, format="ISO8601")
     for c in ("previousValue", "newValue", "change"):
@@ -625,8 +638,7 @@ def load_ads(source):
 
 def load_trades():
     import pandas as pd
-    return pd.DataFrame([json.loads(line) for f in sorted((DATA / "trades").glob("*.jsonl"))
-                         for line in f.read_text(encoding="utf-8").splitlines()])
+    return pd.DataFrame(lines("trades"))
 
 
 if __name__ == "__main__":
