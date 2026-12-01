@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 10:16 UTC by the scrape workflow._
+_Updated 2026-12-01 10:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 10:16 UTC by the scrape workflow._
 | amvgg | 21 | 34,741 | 2026-12-01T10:15 |
 | elve | 21 | 8,178 | 2026-12-01T10:16 |
 
-## AMVGG completed trades: 94,002 total
+## AMVGG completed trades: 94,020 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 1,306 |
+| 2026-12-01 | 1,324 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 10:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:15 | **BLACKCAT202015**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **rip_vanilka**: Haetyphoon (R) |
-| 10:15 | **Lox_kokpok**: Purrowl, Mochi Meow (N), Alicorn, Angus Bull, Gumball Caterpillar, Crimson Cape (N) | **11kiradog**: Ride-A-Pet Potion |
-| 10:15 | **FrostPixel5930**: Crystal Egg ×18 | **Allyanaph124**: Ride-A-Pet Potion |
-| 10:15 | **wavehrt**: Alpaca (FR), Ride-A-Pet Potion | **Ladyromijuri**: Cow (FR) |
-| 10:15 | **Everybdlv**: Jekyll Hydra (NFR), Turtle (MFR), Billy Goat (MR), Pirate Hermit Crab (MR), Golden Penguin (NFR) | **MonkeyFox456**: Frostbite Bear (MFR) |
-| 10:15 | **catvlq**: 2022 Birthday Confetti Drape | **jauzyp**: Catte, Retired Egg ×2 |
-| 10:15 | **starswirl_64**: Koi Carp ×4 | **RealVeronnisaa**: Ride-A-Pet Potion |
-| 10:15 | **starswirl_64**: Toy Poodle ×4 | **RealVeronnisaa**: Ride-A-Pet Potion |
-| 10:15 | **jillethesilly**: Latte Kitsune, Catte | **itzz_Keys**: Pancake Stack |
-| 10:15 | **wawwpp**: Admin Vision Cap | **Iwish_440**: Admin Vision Glasses |
-| 10:15 | **faikubjotch**: Burger Bear (N), Peahen | **Yumi_Rose8**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 10:15 | **yangese**: Balloon Unicorn (NFR) | **BELLABELLINHABELLA1**: Shadow Dragon (FR) |
-| 10:15 | **Hiilovepancakes120**: Rainbow Maker, Unicorn Horn | **FREDEK0100**: Munchkin Cat (MFR) |
-| 10:15 | **Callme_Mary45**: Peppermint Penguin (R), Halloween Slime Mega Neon Paint | **Croquinou_Lover**: Frost Unicorn, Crocodile, Ride-A-Pet Potion |
-| 10:15 | **La_danonee**: Shadow Dragon (FR), Frost Dragon (FR), Mini Pig (NFR), Strawberry Tortle (NFR), Dango Penguins (MFR), Dragonfruit Fox (MFR) | **testing_noob101**: Shadow Dragon (NFR) |
+| 10:25 | **Navilolp**: Kitty Bat (MFR) | **DioBrando_pidr**: Ride-A-Pet Potion ×9 |
+| 10:25 | **zpro_jumpeur**: Pain au Chat ×14 | **MORKOFKA6655**: Fly-A-Pet Potion ×2 |
+| 10:25 | **Sofxg4**: Munchkin Cat (FR), Copycat | **SirPaulMcCartney4**: Border Collie (R) |
+| 10:25 | **diegxitt**: Chocolate Dutch Guinea Pig (N) | **maddiea1982**: Pain au Chat (M) |
+| 10:25 | **Hellobea0**: Arctic Reindeer (FR) | **Mytown621**: Fairy Bat Dragon (FR) ×2 |
+| 10:25 | **Krevetka1057**: Sugar Glider (R), Pig (R), Arctic Fox (R), Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×2 | **minilifealu**: Arctic Reindeer (R) |
+| 10:25 | **Slender202404**: Siamese Cat (FR) | **iaMatthieu1**: Strawberry Tortle |
+| 10:25 | **lippis_123**: Giant Anteater (N) | **PH_HYPER**: Strawberry Tortle (FR) |
+| 10:25 | **PH_HYPER**: Fairy Bat Dragon (FR), Strawberry Tortle | **Artemich062**: Werewolf (NFR) |
+| 10:25 | **bermido80**: Hot Doggo (FR) | **Kemlee073**: Cow (FR), Ride-A-Pet Potion ×3 |
+| 10:25 | **LavaSaber476**: Frost Dragon (FR), Cow (FR) | **LilyLikesCooki3_YT**: Evil Unicorn (FR) ×3 |
+| 10:25 | **clumsibunsi**: Pain au Chat | **adoptmeee_giirl**: Cherry Blossom Flower Sticker ×9 |
+| 10:21 | **Iostinthegaze**: Undead Jousting Horse (NFR) | **TrxstedAinhoken**: Strawberry Shortcake Bat Dragon (FR), Munchkin Cat (NFR), Cow (FR) |
+| 10:21 | **XxLipton_LemonxX**: Christmas Pudding House | **Kemlee073**: Ride-A-Pet Potion |
+| 10:21 | **jw0xii**: Hedgehog (FR) | **Lorenlsalone**: Cabbit (NFR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
