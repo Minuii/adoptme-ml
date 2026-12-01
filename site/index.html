@@ -117,6 +117,8 @@ tr.click { cursor: pointer; } tr.click:hover td { background: var(--hover); }
 .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: var(--muted); }
 .legend span { display: inline-flex; align-items: center; gap: 6px; }
 .legend i { width: 14px; height: 3px; border-radius: 2px; display: inline-block; }
+.legend.toggles button { display: inline-flex; align-items: center; gap: 6px; font: inherit; color: inherit; background: none; border: 1px solid var(--axis); border-radius: 999px; padding: 3px 10px; cursor: pointer; }
+.legend.toggles button[aria-pressed="false"] { opacity: .45; text-decoration: line-through; }
 .more { align-self: center; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 22px; cursor: pointer; min-height: 40px; }
 .more:hover { background: var(--hover); }
 .empty { color: var(--muted); font-size: 13px; padding: 16px 0; margin: 0; }
@@ -496,7 +498,7 @@ footer a { color: var(--muted); }
     <div class="kpis" id="kpis"></div>
     <section class="section">
       <h2>Value changes per month</h2>
-      <div class="legend"><span><i style="background:var(--elve)"></i>Elvebredd</span><span><i style="background:var(--amvgg)"></i>amvgg</span></div>
+      <div class="legend toggles" id="monthly-legend"><button type="button" data-s="E" aria-pressed="true" title="Show or hide this line"><i style="background:var(--elve)"></i>Elvebredd</button><button type="button" data-s="A" aria-pressed="true" title="Show or hide this line"><i style="background:var(--amvgg)"></i>amvgg</button></div>
       <div class="chart" id="monthly"></div>
       <p class="note">One change is one variant of one item moving (for example Frost Dragon, neon fly ride). Elvebredd's history goes back to September 2023; amvgg's starts in June 2026.</p>
     </section>
@@ -1544,12 +1546,26 @@ async function demandChart(el, it, sumEl) {
     .on("pointerleave", () => { guide.attr("visibility", "hidden"); show(); });
 }
 const shareTxt = v => v == null ? "–" : v === 0 ? "0%" : +(100 * v).toPrecision(2) + "%";
+const MONTHLY_OFF = new Set();  // lines hidden with the legend buttons
 function monthlyChart(el) {
+  const leg = $("#monthly-legend");
+  if (!leg.dataset.wired) {
+    leg.dataset.wired = 1;
+    leg.addEventListener("click", e => {
+      const b = e.target.closest("button[data-s]"); if (!b) return;
+      const s = b.dataset.s, off = !MONTHLY_OFF.delete(s);
+      if (off) MONTHLY_OFF.add(s);
+      b.setAttribute("aria-pressed", String(!off));
+      monthlyChart(el);
+    });
+  }
   const parse = d3.utcParse("%Y-%m"), M = STATS.monthly;
   const firstA = M.find(r => r[2] > 0)?.[0];
   const pts = M.map(([mo, e, a]) => ({ t: parse(mo), mo, E: e, A: firstA && mo >= firstA ? a : null }));
-  const { svg, x, y, H, m, show } = frame(el, 240, [0, d3.max(pts, p => Math.max(p.E, p.A ?? 0))], d3.extent(pts, p => p.t), d3.format("~s"), d3.utcFormat("%b %y"));
-  for (const s of ["E", "A"]) {
+  const on = ["E", "A"].filter(s => !MONTHLY_OFF.has(s));
+  const top = d3.max(pts, p => d3.max(on, s => p[s] ?? 0)) || 1;  // y-axis fits the lines shown
+  const { svg, x, y, H, m, show } = frame(el, 240, [0, top], d3.extent(pts, p => p.t), d3.format("~s"), d3.utcFormat("%b %y"));
+  for (const s of on) {
     svg.append("path").datum(pts).attr("fill", "none").style("stroke", COL[s]).attr("stroke-width", 2)
       .attr("d", d3.line().defined(p => p[s] != null).x(p => x(p.t)).y(p => y(p[s])));
     svg.append("g").selectAll("circle").data(pts.filter(p => p[s] != null)).join("circle")
@@ -1560,7 +1576,8 @@ function monthlyChart(el) {
     .on("pointermove pointerdown", e => {
       const [px, py] = d3.pointer(e, el), p = pts[d3.leastIndex(pts, q => Math.abs(x(q.t) - px))];
       guide.attr("x1", x(p.t)).attr("x2", x(p.t)).attr("visibility", "visible");
-      show(px, py, [d3.utcFormat("%B %Y")(p.t), `Elvebredd: ${fmt(p.E)}`, `amvgg: ${p.A == null ? "no log yet" : fmt(p.A)}`]);
+      show(px, py, [d3.utcFormat("%B %Y")(p.t), on.includes("E") && `Elvebredd: ${fmt(p.E)}`,
+        on.includes("A") && `amvgg: ${p.A == null ? "no log yet" : fmt(p.A)}`].filter(Boolean));
     })
     .on("pointerleave", () => { guide.attr("visibility", "hidden"); show(); });
 }
