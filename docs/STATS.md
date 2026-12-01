@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 12:11 UTC by the scrape workflow._
+_Updated 2026-12-01 12:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 12:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 36,355 | 2026-12-01T12:00 |
-| elve | 21 | 8,559 | 2026-12-01T12:01 |
+| amvgg | 21 | 36,618 | 2026-12-01T12:15 |
+| elve | 21 | 8,580 | 2026-12-01T12:16 |
 
-## AMVGG completed trades: 94,282 total
+## AMVGG completed trades: 94,296 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 1,586 |
+| 2026-12-01 | 1,600 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 12:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:15 | **mudleman999**: Ring-Tailed Lemur (MFR), Dalmatian (FR), Chef Gorilla (MFR), Black Springer Spaniel (MFR) | **Rryiiaaaoo**: Bush Elephant (MFR) |
+| 12:15 | **karl_koto**: Kangaroo (NFR) ×2, Jester Dragon (NFR), Lava Dragon (NR), Jester Dragon (FR) | **AsianIceCold**: Evil Unicorn (FR) |
+| 12:15 | **Justlilian7**: Alpaca (MFR), Dragonfruit Fox (FR) ×2, Ram, Capybara | **biq_at222**: Sugar Glider (MFR), Puffin (MFR) |
+| 12:15 | **lisa_foxy99111**: Futuristic House | **GaBbY_DhEnN**: Clementine Owl |
+| 12:15 | **Spartik20**: Turtle (FR) | **unlimited_food**: Lion (FR), Pig (FR) |
+| 12:15 | **trade11759**: Arctic Fox (FR), Candicorn (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **selldf323232**: Goose (R) |
+| 12:15 | **regina_12z**: Ride-A-Pet Potion ×2 | **Army_9290**: Unicorn (FR) |
+| 12:15 | **ki4raleona**: Mermicorn (FR) | **lilmsVirgo**: Munchkin Cat |
+| 12:15 | **SPRING_SPRINGUSHKA**: Water Opossum (M) | **wths1n**: Ride-A-Pet Potion |
+| 12:15 | **Mashka02015**: Ox Box ×5 | **lordityy**: Fly-A-Pet Potion |
+| 12:15 | **syavcas**: Shetland Pony Dark Brown ×14, Show Pony (N) | **ceris4001**: Ride-A-Pet Potion |
+| 12:15 | **DidIJustMakeThisAcc**: Pink Cat (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **yxvhchcgxyf_1234**: Pink Cat (N) |
+| 12:15 | **GT_HEADSHOT**: White Choccybunny ×10, Milk Choccybunny ×4 | **sithusari346**: African Painted Dog Sticker |
+| 12:15 | **zensyah**: Ride-A-Pet Potion | **sithusari346**: Blue Boohoo Mega Neon Paint |
 | 12:11 | **Nasty_7392**: Fairytale Egg | **Rockmegi**: Orangutan |
-| 12:11 | **lmao_fyp**: Ride-A-Pet Potion | **Nasty_7392**: Frostbite Bear and Cub Animated Sticker, Santa Pet Rock Sticker, Christmas Dog Sticker ×2, Cherry Blossom Flower Sticker, Cherry Blossom Tree Sticker, Sledding Penguin Sticker, Paint Sealer ×2 |
-| 12:11 | **anna_398587**: Strawberry Shortcake Bat Dragon (FR), Candicorn (R), Shark Puppy (R) | **xxjohnjokexx**: Dalmatian (FR) |
-| 12:11 | **Yukitooo123**: Tilcayo | **QUliaka**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
-| 12:11 | **Yukitooo123**: Hooray ×12 | **Maryha0243**: Fly-A-Pet Potion ×4 |
-| 12:11 | **Yukitooo123**: Hooray ×9 | **Maryha0243**: Fly-A-Pet Potion ×3 |
-| 12:11 | **BeBrA33555**: Hare (N), Fly-A-Pet Potion, Ride-A-Pet Potion, Ballet Swan, Lavender Dragon ×2, Golden Ladybug (NR), Golden Ladybug (N) ×3, Octopus (N), Shetland Pony Light Brown (N), Cattuccino (M), Candy Hare | **Katya_1922**: Chocolate Chip Bat Dragon (FR) |
-| 12:11 | **jeangot19**: Crystal Egg ×15 | **sat_228**: Ride-A-Pet Potion |
-| 12:11 | **doraatje122**: African Wild Dog (MFR), Evil Unicorn, 2022 Birthday Party Horn, Fly-A-Pet Potion | **method611491**: Bat Dragon (FR), Shadow Dragon (FR), Frost Dragon (FR), Crow (FR) |
-| 12:11 | **HaiiTchteru**: Arctic Dusk Dragon (F) | **AmoAluciano18**: Dragonfruit Fox, Chocolate Dutch Guinea Pig (R), Chocolate Dutch Guinea Pig |
-| 12:11 | **Z4Z4LORD**: Shark Puppy, Copycat, Ride-A-Pet Potion ×3, Summer Walrus Sunhat | **pillowmommy**: Kangaroo (FR) |
-| 12:11 | **0Neizvestnost0**: Turkey | **Xxxxashhhh**: Fly-A-Pet Potion |
-| 12:11 | **omniprese_nt**: Blazing Lion (N), Cryptid (NFR), Jekyll Hydra (NFR), SSBD Beanie, 2022 Birthday Party Hat, Rain Cloud Hat | **spwinkllfetti**: Cryptid (MFR) |
-| 12:11 | **psjeuehd**: Werewolf (R), Sheeeeep (MFR), Hare (MFR) | **Markopolisen9**: Balloon Unicorn (FR) |
-| 12:11 | **Viktoria_11942**: Diamond Dragon, Corgi, Crimson Cape, Grinmoire, Mrs. Whiskerpips, Orca, Toucan, Waffle Wyrm, Swordfish, Pain au Chat ×2, Canine Cruiser | **zzzzzxxxxxwr9**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
