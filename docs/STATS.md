@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 11:55 UTC by the scrape workflow._
+_Updated 2026-12-01 12:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 11:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 36,118 | 2026-12-01T11:45 |
-| elve | 21 | 8,488 | 2026-12-01T11:46 |
+| amvgg | 21 | 36,355 | 2026-12-01T12:00 |
+| elve | 21 | 8,559 | 2026-12-01T12:01 |
 
-## AMVGG completed trades: 94,245 total
+## AMVGG completed trades: 94,253 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 1,549 |
+| 2026-12-01 | 1,557 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,14 @@ _Updated 2026-12-01 11:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:00 | **himary626**: Chihuahua (N), Chihuahua ×5, Kitsune (R), Wrapped Doll, Clownfish ×3, Green-Chested Pheasant, Violet Butterfly | **Ilovedarya35**: Chihuahua (M) |
+| 12:00 | **puppyytail**: Fairy Bat Dragon (FR), Fly-A-Pet Potion | **TESLIK456**: Cabbit (FR) |
+| 12:00 | **Nola1234512345**: Brown Bear (NR), Jousting Horse (N), Green Butterfly (NFR), Lion Cub, Binturong (N) | **coldgoodbyes**: T-Rex (MFR), Scarebear (MR) |
+| 12:00 | **Caxarok_45641**: Ride-A-Pet Potion ×5 | **GRINCH8276**: Sheeeeep (R) |
+| 12:00 | **idontcare_wholoves**: Fairy Bat Dragon (FR), Munchkin Cat (MFR), Arctic Fox (FR) | **raindow_ivan**: Blazing Lion (FR) |
+| 12:00 | **ax3l_co0l**: Fairy Bat Dragon (FR) | **Demyd201407**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×6 |
+| 12:00 | **PRODAZA_STARPETS**: Copycat (M), Fly-A-Pet Potion, Ride-A-Pet Potion | **cutezxnat**: Binturong (MFR) |
+| 12:00 | **Starry_Gazin**: Fairy Bat Dragon (FR), Munchkin Cat (FR), Tasmanian Devil (MFR), Tasmanian Devil (NR), Choco Penguin (MFR), Polar Bear (R) | **xx_sunny2003**: Arctic Reindeer (FR) |
 | 11:55 | **Tone_ton2**: Chocolate Chip Bat Dragon (FR) | **Mukomi1888**: Turtle (NFR) |
 | 11:55 | **WhiteBoy19**: Ride-A-Pet Potion ×2 | **PiesekTubson**: Broken Egg |
 | 11:55 | **SirenElips**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion | **n0thingthatsall**: Siamese Cat (FR) |
@@ -46,14 +54,6 @@ _Updated 2026-12-01 11:55 UTC by the scrape workflow._
 | 11:55 | **meller_salltt**: Fly-A-Pet Potion | **loiol1004**: Punk Pony, Green-Chested Pheasant ×2, Roadrunner |
 | 11:55 | **preppygirlyalt12**: Dango Penguins, Paint Sealer | **puppyplayz198**: Dango Penguins |
 | 11:55 | **xJI_CHx**: Cow (FR) | **4nciz**: Werewolf (FR), Glormy Leo (NR), Fly-A-Pet Potion |
-| 11:55 | **nikadance286**: Fairy Bat Dragon (FR), Aurora Fox (NFR), Royal Mistletroll, Husky (NFR), Harp Seal (NR) | **Kvammletitraketa**: Dalmatian (FR) |
-| 11:55 | **daniils140926**: Flamingo (FR) | **PH_HYPER**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×4 |
-| 11:55 | **Lilu2383**: Matcha Cat (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **drewsy234yolo**: Alpaca (FR) |
-| 11:55 | **anutik_awesome**: Cryptid (FR) | **AxinaplayzYt**: Evil Unicorn (FR) |
-| 11:55 | **Sofixiskiller**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×12 | **olddeathcore**: Turtle (FR) |
-| 11:55 | **0tohero_rahul**: Christmas Egg ×3, Unicorn Horn ×4, Aussie Egg ×3, Turtle (FR), Crocodile (FR) | **FaZeTysonF**: Owl |
-| 11:55 | **CMETAHA_8892**: Tiny Wings | **Yakkuji**: Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Ride-A-Pet Potion |
-| 11:55 | **FrostPixel5930**: Crystal Egg ×18 | **playcookieplay8576**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
