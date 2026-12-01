@@ -421,7 +421,9 @@ def write_stats():
 # AMVGG: /api/trades pages backwards in time with a cursor, so every ad can be collected (owner approved).
 # Elvebredd: /api/recent-listings. Page 0 = the 50 most recently posted or auto-renewed listings (~5 per second),
 #   deeper offsets = archive sorted by last update, oldest first. Only sampling is feasible. robots.txt disallows /api;
-#   use approved by David (head value manager) on 2026-11-11.
+#   use approved by David (head value manager) on 2026-11-11, and up to 15x the original ~240 requests a day (3,600) on
+#   2026-12-01. Page 0 covers only ~10 s of listings, so what we catch grows with the number of polls: each run now also
+#   polls during its two 5-minute waits (elve-ads-wait), ~35 requests a run, ~3,300 a day, ~40% of listings (was ~3%).
 AMVGG_ADS = "https://amvgg.com/api/trades?limit=100"
 ELVE_ADS = "https://elvebredd.com/api/recent-listings?limit=50&offset={}&game=Adopt+Me"
 
@@ -629,4 +631,5 @@ def load_trades():
 
 if __name__ == "__main__":
     {"values": snapshot_values, "trades": snapshot_trades, "auto": auto,
-     "amvgg-ads": sync_amvgg_ads, "elve-ads": sync_elve_ads, "elve-updates": sync_elve_updates, "amvgg-updates": sync_amvgg_updates, "news": sync_news, "stats": write_stats, "health": health}[sys.argv[1]]()
+     "amvgg-ads": sync_amvgg_ads, "elve-ads": sync_elve_ads,
+     "elve-ads-wait": lambda: sync_elve_ads(samples=16, gap=17), "elve-updates": sync_elve_updates, "amvgg-updates": sync_amvgg_updates, "news": sync_news, "stats": write_stats, "health": health}[sys.argv[1]]()

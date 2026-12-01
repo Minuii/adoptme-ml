@@ -60,7 +60,7 @@ Top level: the six programs the bot, the site build and Kaggle run by name (`scr
 
 - **Git:** the bot commits `data:` every 15 minutes. Always `git pull --rebase origin main` before you push (plain `git pull --rebase` fails here: "Cannot rebase onto multiple branches"). Other AI sessions may be working in the repo at the same time, so check `git log origin/main` before adding a log entry. `data/**/*.jsonl` uses `merge=union`, so dedupe on id when loading.
 - **Commit identity:** the repo uses the GitHub no-reply email. Don't commit with a personal email.
-- **Permissions:** Elvebredd's robots.txt disallows `/api`. Its head value manager approved using the trade listings. Don't add new Elve `/api` collectors without asking. AMVGG and playadopt.me are fine.
+- **Permissions:** Elvebredd's robots.txt disallows `/api`. Its head value manager (David) approved using the trade listings, and on 2026-12-01 up to 15x the original ~240 requests a day (3,600 a day; the bot makes ~3,300). Stay under that, and don't add new Elve `/api` collectors without asking. AMVGG and playadopt.me are fine.
 - **Wording:** write "amvgg" in lowercase in everything people read (site, README); the user prefers it. Code names and these notes can stay as they are.
 - **Site privacy:** the site shows aggregates and items only. No trader names or ids on the site (raw data in the repo is public, which the user accepted).
 - **Name matching:** always go through `scraper.item_key()` and `elve_canonical()`. Sites differ in case, accents, "The", and typos (`NAME_ALIASES`).
@@ -95,6 +95,7 @@ Recall is low everywhere (the model calls few moves, but is right about half the
 
 ## Current state (2026-11-12)
 
+- **Elvebredd offers, 15x polling (1 Dec):** David allowed 15x the requests; the bot polls Elve's newest listings every ~17 s during its two 5-minute waits (~3,300 requests a day), catching ~40% of listings instead of ~3%. Still a sample, but ~12x bigger.
 - **Offers tab, 30-day item search (1 Dec):** a full item name in Offering / Looking for loads that item's last 30 days of offers from `site/offers/` (`build_offers.py`). Watch the Pages build time and size as full amvgg collection fills the 30 days (~250 MB expected); lower `PER_DAY` if it gets slow.
 - **amvgg offers now collected in full (1 Dec):** the bot used to keep ~1 in 6 (4 pages per 15-minute run); it now pages back to the last stored offer, and the 5-minute trade polls collect offers too. Site offer counts rise ~5–6x as the 7-day windows fill (by ~8 Dec). Offers grow ~6–7 MB a day instead of ~1.2. Elvebredd stays sampled. See log.md.
 - **Normal fly ride forecast (1 Dec):** the model also calls default fly ride for pets whose Elvebredd value is above 10 (`FR_FLOOR`), shown as a fourth outlook card. Backtests not rerun with these rows.

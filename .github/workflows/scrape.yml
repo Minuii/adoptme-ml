@@ -59,7 +59,11 @@ jobs:
         if: env.JOB == 'auto'
         run: |
           for i in 1 2; do
-            sleep 285
+            # the 5-minute wait polls Elvebredd's newest listings every ~17 s (16 requests; David allowed 15x the old
+            # ~240 a day on 2026-12-01, i.e. 3,600; this makes ~3,300), then sleeps whatever is left of the 285 s
+            start=$(date +%s)
+            python3 scraper.py elve-ads-wait || echo "elve offer poll $i failed"
+            left=$(( 285 - ($(date +%s) - start) )); [ $left -gt 0 ] && sleep $left
             python3 scraper.py trades || echo "trade poll $i failed"
             # amvgg offers too (~200 a minute at peak): every 5 minutes keeps each catch-up to ~10 pages
             python3 scraper.py amvgg-ads || echo "offer poll $i failed"
