@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 06:46 UTC by the scrape workflow._
+_Updated 2026-12-01 06:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 06:46 UTC by the scrape workflow._
 | amvgg | 21 | 31,425 | 2026-12-01T06:45 |
 | elve | 21 | 7,478 | 2026-12-01T06:46 |
 
-## AMVGG completed trades: 93,541 total
+## AMVGG completed trades: 93,545 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 845 |
+| 2026-12-01 | 849 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,10 @@ _Updated 2026-12-01 06:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:51 | **roblox_user_6229590947**: Polar Bear (R), Ocelot (N), Zebra (N), Fossa (N) | **TTTwinst**: Arctic Dusk Dragon (R) |
+| 06:51 | **iaMatthieu1**: Arctic Fox (R), Fly-A-Pet Potion | **YISUSXZNC**: Glacier Kitsune (FR), Christmas Pudding Pup |
+| 06:51 | **shwriiimp**: Goose (FR) | **itsmyalt_heh**: Candicorn (R), Pig (R), Harp Seal (NR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 06:51 | **femaIetoji**: Mummy Spider (M), Caramelgeist (M), Ruddy Duck (M), Black Tiger (M), Nurse Shark (M), Kakapo (M) | **DwWsHZ_2003**: Pet Handler Pro Certificate |
 | 06:41 | **LovingZayn23**: Ride-A-Pet Potion ×5, Unicorn, Ocelot (M) | **Hikonik**: Christmas Pudding Pup (FR) |
 | 06:41 | **1kweezzee**: Monkey, Moonpine ×2, Nebula Snake, Orangutan ×2, Ox ×2, Parakeet, Rabbit ×2, Shetland Pony Dark Brown, Sunflower Friend, Tarantula, Weevil ×2, Dylan, Glyptodon | **sleep_k1ttxy**: Snow Monkey |
 | 06:41 | **Sl3epy_giy4**: Pet Handler Pro Certificate | **Steffievxbes**: Ride-A-Pet Potion ×2 |
@@ -50,10 +54,6 @@ _Updated 2026-12-01 06:46 UTC by the scrape workflow._
 | 06:41 | **lolapop12340**: Ride-A-Pet Potion | **Elixarty**: Crimson Heatwave Mega Neon Paint |
 | 06:41 | **sashanneontop**: Owl (R) ×2, Owl (FR), Cow (NFR), Mini Pig (N), Goose (FR), Pig (FR) | **hanb3ki**: Bat Dragon (FR) |
 | 06:41 | **Lavee_gamer**: 2022 Birthday Party Horn, Field Mouse (R) | **funbunicake**: Candicorn |
-| 06:41 | **Elionoria228**: Angel Wings, Chocolate Dutch Guinea Pig | **n0fxxl1ngs**: Munchkin Cat (NFR) |
-| 06:41 | **Itsyourgirl12713**: Cabbit (R), Copycat | **Honeymochi_oo**: Jekyll Hydra (FR) |
-| 06:36 | **NaLuJoa2**: Muskrat (M), Red Panda Ducky (M) | **Tyyyyy_tyy1**: Ride-A-Pet Potion |
-| 06:36 | **Wolfpaws653**: Waffle Wyrm (M), Japanese Snow Fairy (M), Giant Black Scarab | **wths1n**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
