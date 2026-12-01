@@ -133,6 +133,12 @@ tr.click { cursor: pointer; } tr.click:hover td { background: var(--hover); }
 .hrbar .seg button { padding: 6px 11px; }
 .hrbar input[type=date] { width: 150px; }
 .hrsum { font-size: 13px; color: var(--muted); margin: -4px 0 6px; font-variant-numeric: tabular-nums; }
+.chk { border-top: 1px solid var(--line); padding: 8px 0; font-size: 14px; }
+.chk summary { cursor: pointer; list-style: none; }
+.chk summary::-webkit-details-marker { display: none; }
+.chk .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 8px; background: var(--up); }
+.chk.warn .dot { background: #e0a526; }
+.chk ul { margin: 6px 0 0 18px; padding: 0; color: var(--muted); font-size: 13px; overflow-wrap: anywhere; }
 .demctl { display: flex; flex-wrap: wrap; gap: 8px; margin: 2px 0 8px; }
 .demctl .seg button { padding: 6px 11px; min-height: 32px; display: inline-flex; align-items: center; gap: 6px; }
 .demctl .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
@@ -497,6 +503,7 @@ footer a { color: var(--muted); }
       <section class="section"><h2>Most traded, last 7 days</h2><div class="tablewrap"><table id="traded"></table></div>
         <p class="note">Completed amvgg trades with the item on either side.</p></section>
     </div>
+    <section class="section" id="checks"></section>
   </section>
 
   <section class="page" id="journal" hidden>
@@ -528,16 +535,18 @@ if (HIDE_SOURCES) {
   const mask = s => RULES.reduce((t, [re, to]) => t.replace(re, to), s);
   const hit = s => /amvgg|elve|playadopt/i.test(s);
   const fix = root => {
-    if (root.nodeType === 3) { if (hit(root.data)) root.data = mask(root.data); return; }
+    // only write back real changes: writing the same text fires the observer again, forever (e.g. "elve_model" in a note)
+    const set = n => { const m = mask(n.data); if (m !== n.data) n.data = m; };
+    if (root.nodeType === 3) { if (hit(root.data)) set(root); return; }
     if (root.nodeType !== 1) return;
     [root, ...root.querySelectorAll("a[href]")].filter(a => a.matches("a[href]")).forEach(a => {
       if (/amvgg|elvebredd/i.test(a.href)) a.remove();
       else if (/playadopt/i.test(a.href)) a.replaceWith(...a.childNodes);
     });
     for (const el of [root, ...(root.querySelectorAll?.("[title],[aria-label],[placeholder]") || [])])
-      for (const at of ["title", "aria-label", "placeholder"]) { const v = el.getAttribute?.(at); if (v && hit(v)) el.setAttribute(at, mask(v)); }
+      for (const at of ["title", "aria-label", "placeholder"]) { const v = el.getAttribute?.(at); if (v && hit(v) && mask(v) !== v) el.setAttribute(at, mask(v)); }
     const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
-    for (let n; (n = w.nextNode());) if (hit(n.data)) n.data = mask(n.data);
+    for (let n; (n = w.nextNode());) if (hit(n.data)) set(n);
   };
   document.querySelector("details")?.remove();   // "Where this data comes from"
   document.querySelector("footer").textContent = "Not affiliated with Adopt Me or Uplift Games.";
@@ -1234,6 +1243,23 @@ async function drawStats() {
   };
   $("#busy").replaceChildren(...bars(STATS.busy_90d.map(([nm, e, a]) => [nm, e, a, e + a]), [0, 1, 2, 3], ["Item", "Elvebredd", "amvgg", "Total"], 3));
   $("#traded").replaceChildren(...bars(STATS.traded_7d, [0, 1], ["Item", "Trades"], 1));
+  drawChecks();
+}
+// ---- Stats tab: data checks (site/checks.json, written by data_check.py on every site build) ----
+async function drawChecks() {
+  const box = $("#checks");
+  let C;
+  try { C = await fetch("checks.json").then(r => r.json()); } catch { box.replaceChildren(); return; }
+  const warn = C.checks.filter(c => c.status === "warn");
+  const row = c => h("details", { class: "chk " + c.status },
+    h("summary", {}, h("span", { class: "dot" }), h("b", {}, c.title), h("span", { class: "sub" }, " · " + c.summary)),
+    c.note ? h("p", { class: "note" }, c.note) : "",
+    c.examples.length ? h("ul", {}, c.examples.map(e => h("li", {}, e))) : "");
+  box.replaceChildren(h("h2", {}, "Data checks"),
+    h("p", { class: "note" }, `Automatic checks for discrepancies between the lists, their change logs, the trade data and the forecast, ` +
+      `run on every site update (last ${new Date(C.built).toLocaleString(undefined, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}). ${warn.length ? `${warn.length} of ${C.checks.length} need a look` : `All ${C.checks.length} pass`}. ` +
+      "Tap a check for examples."),
+    ...warn.map(row), ...C.checks.filter(c => c.status !== "warn").map(row));
 }
 // ---- Stats tab: live track record of the daily 30-day forecast (forecast.json "record", track_record.py) ----
 let recH = "7";  // the 7-day record fills first

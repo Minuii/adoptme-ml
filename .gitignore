@@ -8,3 +8,4 @@ site/forecast.json
 site/journal.json
 site/trades.json
 site/demand.json
+site/checks.json

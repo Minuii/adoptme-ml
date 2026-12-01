@@ -16,7 +16,7 @@ Adopt Me (Roblox) pet-value tracking and prediction.
 
 ## Files
 
-Top level: the four programs the bot, the site build and Kaggle run by name (`scraper.py`, `build_site.py`, `elve_model.py`, `track_record.py`), the docs agents read first, and `data/`, `results/`, `site/`, `checks/`. Everything else sits in `features/` (model inputs), `tests/`, `scripts/` (one-off tools) and `docs/`. Run everything from the project folder.
+Top level: the five programs the bot, the site build and Kaggle run by name (`scraper.py`, `build_site.py`, `data_check.py`, `elve_model.py`, `track_record.py`), the docs agents read first, and `data/`, `results/`, `site/`, `checks/`. Everything else sits in `features/` (model inputs), `tests/`, `scripts/` (one-off tools) and `docs/`. Run everything from the project folder.
 
 | File | What it does |
 |---|---|
@@ -30,6 +30,7 @@ Top level: the four programs the bot, the site build and Kaggle run by name (`sc
 | `requirements.txt` | What the model needs (the collectors and the site use the standard library only). |
 | `build_site.py` | Builds `site/data.json`, `stats.json`, `ads.json`, `activity.json`, `demand.json` (weekly wanted / offered counts), `forecast.json`, `trades.json` (all completed trades, items only) and `journal.json` (Journal facts + news mentions) from `data/` and `results/`. |
 | `site/index.html` | The website (single page, d3). Run locally: `python -m http.server 8767 -d site`. |
+| `data_check.py` | Discrepancy checks run after `build_site.py` on every site build (stdlib): forecast value vs the list, the two lists vs each other, change logs vs the lists, unmatched names, freshness. Writes `site/checks.json` (Stats tab → Data checks) and warning annotations on the pages run. **Look at it after any model or name-matching change.** |
 | `track_record.py` | Scores the saved daily 30-day forecasts once their 30 days are over (stdlib; used by `build_site.py`). Tests: `python tests/test_track_record.py`. |
 | `scripts/amvgg_archive.py` | amvgg pet values from before its change log (2026-06-02), from archived copies of its pages on web.archive.org → `data/amvgg_archive/`. Ran once (10 copies, Sep 2025 to May 2026); rerun only if archive.org gains older copies. Site charts only, not used by the model. |
 | `scripts/elve_archive.py` | Elvebredd's full list (all 12 pet variants) from archived copies of its calculator on web.archive.org → `data/elve_archive/` (23 copies, Jan to Nov 2026; 2025 copies use an older layout). For the variants Elvebredd's log doesn't keep; site charts only, not the model. |
@@ -95,6 +96,7 @@ Recall is low everywhere (the model calls few moves, but is right about half the
 
 - **Normal fly ride forecast (1 Dec):** the model also calls default fly ride for pets whose Elvebredd value is above 10 (`FR_FLOOR`), shown as a fourth outlook card. Backtests not rerun with these rows.
 - **Untracked normal variants left out (1 Dec):** Elve's log often follows only one of a pet's two normal variants, so the other's rebuilt value froze (Balloon Unicorn no potion: 7 vs 194). `features()` now skips a normal variant with no logged change in a year while its twin had some, and fly ride also needs a change at least as recent as no potion's. Newest day: no potion 771 pets at 98.6% matching Elve, fly ride 43 at 86% (rest a day behind). Backtests not rerun; see log.md.
+- **Data checks (1 Dec):** `data_check.py` runs in every site build; Stats tab → Data checks. First run: 19 of 22 pass; the 3 warnings are the 1 Dec forecasts made before the untracked-variant fix (should clear 2 Dec). Nothing else wrong found in the audit (see log.md).
 - **Wanted vs offered chart (1 Dec):** item pages chart each week's share of all asks / offers (both sites averaged) from `site/demand.json`, built by `build_site.py` from every offer. Before 2026 only Elve's thinner backfill feeds it, so it is jumpier there.
 - **Trades tab (27 Nov):** a code-locked tab (`6767`) lists every completed amvgg trade, items only, from `site/trades.json` (built by `build_site.py`). The code is a soft lock: the file is public, so it must never contain trader names. See log.md.
 - **Sources hidden on the site (20 Nov, temporary):** `HIDE_SOURCES = true` in `site/index.html` shows the lists as "List A" (amvgg) / "List B" (Elvebredd) and removes source credits and links. Set it to `false` when the user wants the sources back. See log.md.
