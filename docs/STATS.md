@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 17:11 UTC by the scrape workflow._
+_Updated 2026-12-01 17:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 17:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 53,489 | 2026-12-01T17:11 |
-| elve | 21 | 15,780 | 2026-12-01T17:10 |
+| amvgg | 21 | 53,899 | 2026-12-01T17:15 |
+| elve | 21 | 15,796 | 2026-12-01T17:15 |
 
-## AMVGG completed trades: 95,370 total
+## AMVGG completed trades: 95,389 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 2,775 |
+| 2026-12-01 | 2,794 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 17:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:11 | **abscbngma123456**: Crystal Egg ×18 | **leonsbrawlstarsa1**: Ride-A-Pet Potion |
-| 17:11 | **CloudAMs**: Crystal Egg ×18 | **leonsbrawlstarsa1**: Ride-A-Pet Potion |
-| 17:11 | **Goodnews2013**: Red Squirrel (NR), Rubber Ducky (M), Fairytale Egg | **kyosaw2**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 17:11 | **violencesoul**: Mini Schnauzer (MR), 2022 Birthday Cake | **xflvoriiea**: Shark Puppy (NFR), Ride-A-Pet Potion ×2 |
-| 17:11 | **edithsbazinga**: Candyfloss Chick (MFR) | **quietlyangel**: Brown Bear (MFR), Dango Penguins (MFR), Chocolate Dutch Guinea Pig (MFR), Leopard Shark (MFR), Husky (MFR), Diamond Hamster (MFR), Diamond Ladybug (MFR) |
-| 17:11 | **Miner_Beast34**: Kangaroo (FR) ×2 | **ELOSOCURIOSO**: Siamese Cat, Candicorn (R), Pupcicle |
-| 17:11 | **Miner_Beast34**: Flamingo (FR), Fly-A-Pet Potion ×2 | **Ggyyuhhhj**: Strawberry Tortle |
-| 17:11 | **Haveittomeh**: Pancake Stack | **fashiongirl_2013**: Dango Penguins |
-| 17:11 | **Xxx6d2o7vxxX**: Puffin, Llama, Catte, Kiwi Kiwi | **lawersdcc**: Ice Cream Cone Hat |
-| 17:11 | **Adamovicho0**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×4, Tiny Wings | **dasha_52363**: Cow (FR) |
-| 17:11 | **Lisa_Mila11**: Frog (FR), Ghost Bunny, Sloth (FR), Catte, Cuddly Candle (R) ×2, Lynx (R), Blue Jay (NR), Robo Dog (R), Golden Albatross (F), Cobra (R), Ginger Cat (R) | **grcynh5**: Pig (R) |
-| 17:11 | **NastyaMillkk**: Siamese Cat (NFR) | **ikra123678**: Strawberry Shortcake Bat Dragon (FR) |
-| 17:11 | **Tyatya03**: Peppermint Penguin (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Katya_1922**: Kangaroo (FR) ×2 |
-| 17:11 | **Emma_Sofia52**: Unicorn (N) | **PinkLemonades91**: Ride-A-Pet Potion ×3 |
-| 17:11 | **1rvinn_x4xa**: Pet Handler Pro Certificate ×6, Ride-A-Pet Potion ×11 | **Farre_me**: Turtle (FR) |
+| 17:15 | **y2vsheh2_0**: Ring-Tailed Lemur (N) | **Dianajwkw_7**: Pet Handler Pro Certificate ×4, Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 |
+| 17:15 | **zcitoxe**: Dalmatian (FR) | **tsitsigala**: Fallow Deer (MFR) |
+| 17:15 | **axxturelzv**: Honey Badger (FR) | **jam0khurt**: Caelum Cervi |
+| 17:15 | **ChiRey90**: Arctic Fox (FR), Pig (FR), Shark Puppy, Copycat | **luvyerh**: Cow (FR) |
+| 17:15 | **amvggcomtrad**: Cow (FR), Ride-A-Pet Potion | **carlitosuwuagua**: Strawberry Shortcake Bat Dragon (FR) |
+| 17:15 | **ayeeeAva**: Ballet Swan (NR) | **ChiRey90**: Axolotl (MFR) |
+| 17:15 | **5kHxll**: Crocodile (R) | **Lumina20265**: Gemstone Egg ×18 |
+| 17:15 | **wloobb**: Strawberry Shortcake Bat Dragon (FR), Frost Unicorn, Head Chef | **joustin_89224**: Christmas Pudding Pup (R), Hot Doggo (R), Sugar Glider |
+| 17:15 | **Hellothere_ImAK**: Turtle (FR), Candyfloss Chick (FR) | **VaXaPok_777**: Strawberry Shortcake Bat Dragon (FR) |
+| 17:15 | **lirika_5554**: Christmas Pudding Pup (R) | **Kamilalili20**: Arctic Dusk Dragon (FR) |
+| 17:15 | **candy_367**: 2022 Birthday Party Horn, Cabbit (FR), Halo | **asdwqaojheiu1238**: Cow (NFR) |
+| 17:15 | **anihao17**: Arctic Fox (R) | **Literally_5555**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
+| 17:15 | **Smartchick7822**: Fly-A-Pet Potion, Ride-A-Pet Potion | **adorable_rhian**: Unicorn (N) |
+| 17:15 | **rafaelousthecrazy**: Camel (N), Mouse (N), Glyptodon Ducky (N), Zebra (N), Mummy Spider (N), Ginger Cat (N), Thunderfisher (N), Poodle (N), Admin Abuse Box ×2 | **doppp5**: Ride-A-Pet Potion |
+| 17:15 | **ThatTh1rdPers0n**: Wyvern (NR) | **kyosaw2**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
