@@ -11,7 +11,7 @@
     python scraper.py news          # new playadopt.me/news posts (update notes since 2020) -> data/news.jsonl
     python scraper.py elve-updates  # Elvebredd's change log (old -> new value per variant, since 2023-09) -> data/elve_updates/<month>.jsonl
 """
-import gzip, json, re, sys, time, urllib.request
+import functools, gzip, json, re, sys, time, urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -26,10 +26,10 @@ def now():
     return datetime.now(timezone.utc)
 
 
-def fetch(url, tries=5):
+def fetch(url, tries=5, timeout=60):
     for i in range(tries):
         try:
-            return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60).read().decode("utf-8")
+            return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read().decode("utf-8")
         except urllib.error.HTTPError as e:
             if e.code != 429 and e.code < 500 or i == tries - 1:
                 raise
@@ -355,6 +355,7 @@ NAME_ALIASES = {"magpie wings": "mapgie wings", "eco brown earth wizard hat": "e
                 "copter hat": "copter cap", "cloud car": "cloud"}
 
 
+@functools.lru_cache(maxsize=None)  # called ~10M times per site build on a few thousand distinct names
 def item_key(name):
     import unicodedata
     s = unicodedata.normalize("NFKD", str(name).lower().replace("’", "'"))
@@ -502,13 +503,24 @@ def sync_amvgg_ads(max_pages=60):
     print(f"amvgg ads: {n} new")
 
 
-def sync_elve_ads(samples=3, gap=10):
-    """Sample Elve's newest 50 listings a few times; a listing counts again when it is renewed (new t)."""
-    ads = []
+def sync_elve_ads(samples=3, gap=10, budget=None):
+    """Sample Elve's newest 50 listings a few times; a listing counts again when it is renewed (new t).
+    With a budget (seconds; the bot's 5-minute waits), a failed sample is skipped instead of retried at length, and no
+    sample starts once the budget is spent, so a slow Elvebredd can't push the run past its timeout (scrape.yml)."""
+    ads, start = [], time.monotonic()
     for i in range(samples):
         if i:
             time.sleep(gap)
-        ads += [elve_ad(x) for x in json.loads(fetch(ELVE_ADS.format(0)))["listings"] if x.get("game") == "Adopt Me"]
+        if budget and time.monotonic() - start > budget:
+            break
+        try:
+            raw = fetch(ELVE_ADS.format(0), **({"tries": 2, "timeout": 20} if budget else {}))
+        except Exception as e:
+            if not budget:
+                raise
+            print(f"elve ads sample {i + 1}: {e}")
+            continue
+        ads += [elve_ad(x) for x in json.loads(raw)["listings"] if x.get("game") == "Adopt Me"]
     n = save_ads("elve", ads, key=lambda a: (a["id"], a["t"]))
     print(f"elve ads: {n} new")
 
@@ -644,4 +656,4 @@ def load_trades():
 if __name__ == "__main__":
     {"values": snapshot_values, "trades": snapshot_trades, "auto": auto,
      "amvgg-ads": sync_amvgg_ads, "elve-ads": sync_elve_ads,
-     "elve-ads-wait": lambda: sync_elve_ads(samples=16, gap=17), "elve-updates": sync_elve_updates, "amvgg-updates": sync_amvgg_updates, "news": sync_news, "stats": write_stats, "health": health}[sys.argv[1]]()
+     "elve-ads-wait": lambda: sync_elve_ads(samples=16, gap=17, budget=275), "elve-updates": sync_elve_updates, "amvgg-updates": sync_amvgg_updates, "news": sync_news, "stats": write_stats, "health": health}[sys.argv[1]]()

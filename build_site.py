@@ -2,7 +2,7 @@
 
     python build_site.py   # then open site/index.html through a local server: python -m http.server -d site
 """
-import gzip, json
+import functools, gzip, json
 from urllib.parse import quote
 from pathlib import Path
 
@@ -241,7 +241,8 @@ news = sorted({n["slug"]: n for n in lines("", "news.jsonl")}.values(), key=lamb
 news_out, mentions = [], {}
 for n in news:
     body = (n.get("title") or "") + "\n" + (n.get("text") or "")
-    spans = {nm: sp for nm in names if (sp := [m.span() for m in pats[nm].finditer(body)])}
+    # the substring test first: the regex needs the literal name anyway, and it skips ~99% of the regex runs (was 65 s)
+    spans = {nm: sp for nm in names if nm in body and (sp := [m.span() for m in pats[nm].finditer(body)])}
     every = [s for sp in spans.values() for s in sp]
     inside = lambda s: any(a <= s[0] and s[1] <= b and (a, b) != s for a, b in every)  # part of a longer name's match
     hits = [nm for nm, sp in spans.items() if not all(inside(s) for s in sp)]
@@ -350,6 +351,7 @@ print(len(ads), "ads,", len(tokens), "item tokens,", round((SITE / "ads.json").s
 ACT_DAYS, RECENT = 7, 5
 
 
+@functools.lru_cache(maxsize=None)  # items is final by now; ~10M calls on a few thousand (name, badges) pairs
 def vk(name, badges):
     """Item key + variant code ("r-fr", "n-np", ..., or "v" for non-pets) from a trade/offer item."""
     k = key(name)
@@ -480,17 +482,23 @@ def week_of(day):  # the Monday starting the ISO week of a "YYYY-MM-DD" day
     return (d - timedelta(days=d.weekday())).strftime("%Y-%m-%d")
 
 
+DEM_FROM = week_of("2026-10-01")  # the chart starts in October 2026 (user request: earlier weeks are a thin sample)
 dem_n, dem_tot, posted, sighted, week_cache = Counter(), Counter(), set(), set(), {}
 for src, code in (("amvgg", "A"), ("elve", "E")):
     for f in sorted((DATA / "ads" / src).glob("*/*.jsonl.gz")):
+        # day folders are named YYYY-MM-DD, backfill files YYYY-MM: skip whole files from before the chart's first week
+        if (f.stem.split(".")[0] if f.parent.name == "backfill" else f.parent.name) < DEM_FROM[:7]:
+            continue
         try:
             with gzip.open(f, "rt", encoding="utf-8") as fh:
                 for line in fh:
                     a = json.loads(line)
+                    day = a["t"][:10]
+                    if day < DEM_FROM:
+                        continue
                     if (code, a["id"], a["t"]) in sighted:  # the bot and the backfill can both hold a sighting
                         continue
                     sighted.add((code, a["id"], a["t"]))
-                    day = a["t"][:10]
                     wk = week_cache.get(day) or week_cache.setdefault(day, week_of(day))
                     who = a.get("owner") or ("ad", a["id"])
                     for side, slot in (("get", 0), ("give", 1)):  # 0 = wanted (asked for), 1 = offered
@@ -506,7 +514,6 @@ for src, code in (("amvgg", "A"), ("elve", "E")):
         except (EOFError, OSError, json.JSONDecodeError):
             pass  # a file still being written: keep the lines read so far
 del posted, sighted
-DEM_FROM = week_of("2026-10-01")  # the chart starts in October 2026 (user request: earlier weeks are a thin sample)
 dem_weeks = sorted(w for w in {w for _, w, _ in dem_tot} if w >= DEM_FROM)
 wi = {w: i for i, w in enumerate(dem_weeks)}
 dem_items = defaultdict(lambda: defaultdict(lambda: defaultdict(dict)))

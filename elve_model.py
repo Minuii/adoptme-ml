@@ -21,6 +21,9 @@ using only Elvebredd's own change log (no AMVGG, no trades yet).
                                     # for the live track record (track_record.py). ~10 min, ~5 GB RAM.
     python elve_model.py forecast amvgg  # live trial: the same plus AMVGG's value moves -> direction_<H>d_amvgg.csv and
                                     # forecast_log/<H>d_amvgg/ (not shown as a forecast; the Stats tab scores it against the real one)
+    python elve_model.py calib [N]  # walk-forward of the site's model keeping every prediction, then isotonic curves that turn a
+                                    # score into how often it came true -> results/calibration_<H>d.json / .md (~45 min at 30 days)
+    python elve_model.py calib-refit # the curves and tables again from the saved predictions (calib_preds_<H>d.csv.gz), seconds
 
 Only pets that AMVGG also lists (802) are modelled. AMVGG's value moves are tested in `amvgg` mode only (short history);
 trades are not features yet.
@@ -658,11 +661,12 @@ def forecast_main(df, feats, V, tag=""):
 
 def site_model():
     """The model the site's forecast uses (forecast_main): gradient boosting, or logistic regression at 90 days."""
-    # second value: fill gaps with 0 first (no longer needed: _linear imputes the training mean itself)
-    return (_linear() if H >= 90 else _classifier()), False
+    return _linear() if H >= 90 else _classifier()
 
 
 CALIB_CLASSES = {"up": 2, "down": 0}
+CALIB_TAIL = 500  # the curve's top steps are pooled until they hold 500 test rows: isotonic's last steps can rest on a
+#                   handful of rows (2026-12-01: 1 to 9 rows took 7 d / 30 d "up" to 100%)
 
 
 def calibrate(P, cal):
@@ -671,6 +675,11 @@ def calibrate(P, cal):
     for side, c in CALIB_CLASSES.items():
         if side in cal:
             out[:, c] = np.interp(P[:, c], cal[side]["x"], cal[side]["y"])
+    s = out[:, 0] + out[:, 2]
+    over = s > 1  # the two curves are fit apart, so a pet can get e.g. 60% up + 46% down: scale both down to sum to 100%
+    out[over, 0] /= s[over]
+    out[over, 2] /= s[over]
+    out[:, 1] = 1 - out[:, 0] - out[:, 2]
     return out
 
 
@@ -679,12 +688,26 @@ def load_calibration():
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
 
 
+def calib_curve(p, hit):
+    """Isotonic curve (x, y) from scores p to whether the move came true, its thin top steps pooled (CALIB_TAIL)."""
+    from sklearn.isotonic import IsotonicRegression
+    p, hit = np.asarray(p, float), np.asarray(hit, float)
+    iso = IsotonicRegression(out_of_bounds="clip", y_min=0, y_max=1).fit(p, hit)
+    x, y = iso.X_thresholds_, iso.y_thresholds_.copy()
+    fitted = iso.predict(p)
+    levels = np.unique(y)[::-1]  # the curve's steps, highest first; each is the hit rate of the rows on it
+    for i in range(len(levels)):  # pool the top steps until they hold CALIB_TAIL rows
+        top = fitted >= levels[i]
+        if top.sum() >= CALIB_TAIL:
+            break
+    y[y >= levels[i]] = hit[top].mean()  # their pooled rate: still above every lower step, so the curve stays monotone
+    return x, y
+
+
 def calib_main(df, feats, last):
     """How often the site model's raw scores came true, and isotonic curves that turn a score into that rate.
     Walk-forward like both mode (the same test months, training up to H days before each), but only the site's model,
-    keeping every test row's prediction. The curves are fit on all those out-of-sample rows (results/calibration_<H>d.json,
-    read by forecast_main); the table compares raw scores, and calibrated ones fit on earlier months only."""
-    from sklearn.isotonic import IsotonicRegression
+    keeping every test row's prediction (results/calib_preds_<H>d.csv.gz, gitignored); calib_fit does the rest."""
     data = df[df.y >= 0]
     months = sorted(data.day.dt.to_period("M").unique())
     test_months = [m for m in months if m.start_time - pd.Timedelta(days=H) - data.day.min() >= pd.Timedelta(days=50)]
@@ -693,32 +716,45 @@ def calib_main(df, feats, last):
         test = data[data.day.dt.to_period("M") == m]
         train = data[data.day < test.day.min() - pd.Timedelta(days=H)]
         f = varying(train, feats)
-        mdl, fill = site_model()
-        mdl.fit(train[f].fillna(0).values if fill else train[f].values, train.y.values)
-        P = mdl.predict_proba(test[f].fillna(0).values if fill else test[f].values)
+        P = site_model().fit(train[f].values, train.y.values).predict_proba(test[f].values)
         parts.append(test[["day", "name", "label", "y"]].assign(month=str(m), p_down=P[:, 0], p_flat=P[:, 1], p_up=P[:, 2]))
         print(f"{m}: train {len(train):,}, test {len(test):,}", flush=True)
     pr = pd.concat(parts, ignore_index=True)
-    pr.to_csv(OUT / f"calib_preds_{H}d.csv.gz", index=False)  # gitignored: ~1M rows
-    fit = lambda d, side: IsotonicRegression(out_of_bounds="clip", y_min=0, y_max=1).fit(
-        d[f"p_{side}"], (d.y == CALIB_CLASSES[side]).astype(float))
+    pr.to_csv(OUT / f"calib_preds_{H}d.csv.gz", index=False)
+    calib_fit(pr)
+
+
+def calib_fit(pr):
+    """Curves fit on all out-of-sample rows -> results/calibration_<H>d.json (read by forecast_main), and a table
+    comparing raw scores, and calibrated ones fit on earlier months only, with how often they came true (.md).
+    `python elve_model.py calib-refit` reruns just this from the saved predictions (seconds, not ~45 min)."""
     cal = {}
-    for side in CALIB_CLASSES:
-        iso = fit(pr, side)
-        cal[side] = {"x": [round(float(x), 5) for x in iso.X_thresholds_], "y": [round(float(y), 5) for y in iso.y_thresholds_]}
+    for side, c in CALIB_CLASSES.items():
+        x, y = calib_curve(pr[f"p_{side}"], pr.y == c)
+        cal[side] = {"x": [round(float(v), 5) for v in x], "y": [round(float(v), 5) for v in y]}
     cal["months"], cal["rows"] = [pr.month.min(), pr.month.max()], len(pr)
     (OUT / f"calibration_{H}d.json").write_text(json.dumps(cal), encoding="utf-8")
-    # honest check: calibrate each month with curves fit on the months before it only
+    # honest check: calibrate each month with curves fit only on months whose outcomes were all known when it began
+    # (a month's last day + H days before the month starts: 2 months back at 7 / 30 days, 4 at 90)
     ms = sorted(pr.month.unique())
-    for side in CALIB_CLASSES:
+    known = lambda m, cur: pd.Period(m, "M").end_time + pd.Timedelta(days=H) < pd.Period(cur, "M").start_time
+    checked = []
+    for side, c in CALIB_CLASSES.items():
         pr[f"c_{side}"] = np.nan
-        for i, m in enumerate(ms[3:], 3):
-            past, cur = pr[pr.month.isin(ms[:i])], pr.month == m
-            pr.loc[cur, f"c_{side}"] = fit(past, side).predict(pr.loc[cur, f"p_{side}"])
+        for m in ms:
+            past = [p for p in ms if known(p, m)]
+            if len(past) < 3:
+                continue
+            d, cur = pr[pr.month.isin(past)], pr.month == m
+            x, y = calib_curve(d[f"p_{side}"], d.y == c)
+            pr.loc[cur, f"c_{side}"] = np.interp(pr.loc[cur, f"p_{side}"], x, y)
+            if side == "up":
+                checked.append(m)
     bins = [0, .1, .2, .3, .4, .5, .6, .7, .8, 1.001]
     md = [f"# Calibration of the site's {H}-day scores\n",
           f"_{len(pr):,} out-of-sample test rows, {ms[0]} to {ms[-1]}. \"came true\" = the {np.expm1(FLAT):.0%}+ move "
-          f"happened. Calibrated columns: curves fit on earlier months only (from {ms[3] if len(ms) > 3 else '-'})._\n"]
+          f"happened. Top steps of each curve pooled until they hold {CALIB_TAIL} rows. Calibrated columns: curves fit only "
+          f"on earlier months whose outcomes were all known by then (from {checked[0] if checked else '-'})._\n"]
     for side in CALIB_CLASSES:
         hit = pr.y == CALIB_CLASSES[side]
         t = pr.assign(hit=hit, b=pd.cut(pr[f"p_{side}"], bins, right=False)).groupby("b", observed=True).agg(
@@ -736,6 +772,8 @@ def calib_main(df, feats, last):
 
 
 def main():
+    if sys.argv[1:2] == ["calib-refit"]:  # curves and tables again from the saved calib predictions, no model runs
+        return calib_fit(pd.read_csv(OUT / f"calib_preds_{H}d.csv.gz"))
     log, first_batch = contiguous_log()
     V, nchg, rarity = daily_values(log)
     df = features(V, nchg, rarity)

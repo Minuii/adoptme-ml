@@ -55,13 +55,13 @@ up calls, with new picks every horizon so each bet counts once.
 |---|---|---|---|---|---|---|---|
 | 7 days | 2% | 19 | 52% | 57% | +6.2% | 0% | 19%, +1.6% |
 | **30 days** | 5% | 17 | 46% | 53% | **+15.0%** | +0.2% | 30%, +5.6% |
-| 90 days | 10% | 14 | 54% | 49% | +24% | +0.6% | 36%, +15% |
+| 90 days | 10% | 14 | 49% | 48% | +22% | +0.6% | 36%, +15% |
 
 At 30 days the gain holds without penny pets and for each variant, and the top 20 beat the average pet in
 17 of 17 months (median month +12.5%; the mean is lifted by a few strong months). Most values don't move in a given
 month (about 77% at 30 days in the tested months), so the model calls few moves; when it does, it is right 46% (up)
-to 53% (down) of the time, against about 11% each way by chance. The 90-day figure rests on 14 months, 3 of them
-negative; its median is +15%, and two strong months (+86%, +87%) lift the mean to +24%.
+to 53% (down) of the time, against about 11% each way by chance. The 90-day figure rests on 14 months, 1 of them
+negative; its median is +17%, and five strong months in a row (+46% to +63%) lift the mean to +22%.
 (Rerun 1 Dec 2026 after the model stopped using normal variants Elvebredd's log no longer follows; before: 30 days
 44% / +14.0%.)
 
@@ -76,7 +76,8 @@ site states the tested rates next to them.
   Since 13 Nov 2026 it runs as a live trial next to the real forecast, scored on the Stats tab.
 - *Predicting how much* a value will move: the expected change and its 10–90% range barely beat "repeat the last
   change", and the range covered only 29% of real moves. The site shows chances, not amounts.
-- *Gradient boosting at 90 days* lost to plain logistic regression, which the 90-day forecast now uses.
+- *Gradient boosting at 90 days* lost to plain logistic regression, which the 90-day forecast now uses. (In the
+  1 Dec 2026 rerun its top 20 caught up, +22.6% vs +22.1%, but its up calls were right only 37% of the time vs 49%.)
 
 These are tests on past data. **The live track record** on the site's Stats tab scores the real daily calls, made
 before the outcome, once their 7 / 30 / 90 days are over (first results 20 Nov 2026 for 7 days, 13 Dec for 30 days).
