@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 12:41 UTC by the scrape workflow._
+_Updated 2026-12-01 12:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 12:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 36,892 | 2026-12-01T12:30 |
-| elve | 21 | 8,629 | 2026-12-01T12:31 |
+| amvgg | 21 | 37,133 | 2026-12-01T12:45 |
+| elve | 21 | 8,692 | 2026-12-01T12:46 |
 
-## AMVGG completed trades: 94,348 total
+## AMVGG completed trades: 94,374 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 1,652 |
+| 2026-12-01 | 1,678 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 12:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:41 | **samir123445457**: Arctic Dusk Dragon (MFR) | **cherryyz2008**: Haetyphoon ×11 |
-| 12:41 | **tutor_1247**: Copycat (NFR) | **AkiMMM4ik**: Kangaroo (FR) |
-| 12:36 | **Liaaa_sukakucing**: Goose (MFR), Candyfloss Chick (MFR), Cryptid (NFR) | **Paletazow**: Chocolate Chip Bat Dragon (MFR), Alpaca (MFR) |
-| 12:36 | **Lylyputikmummy9**: Ride-A-Pet Potion | **piloloco22**: Gingerbread Mouse ×4 |
-| 12:36 | **imafurrq**: Mini Pig (FR), Jester Dragon | **shailalovesjesus**: Chocolate Chip Bat Dragon (FR) |
-| 12:36 | **Phoenix_Goddess0**: Pain au Chat | **l4vcina**: Chihuahua |
-| 12:36 | **nikolasitobbe**: Candicorn ×2, Sakura Spirit (FR), Goat (R) | **Smileydreamx21**: Haetyphoon ×8 |
-| 12:36 | **k1tty_goals**: Kangaroo (NFR), Goose (R), Cow, Candicorn (R) | **T0LMU**: Lion Cub (MFR), Ride-A-Pet Potion |
-| 12:36 | **p4sttt**: Cow (FR) | **samarina_16**: Unicorn Horn, Tiny Wings |
-| 12:36 | **VoLuMe_GG**: Goose (FR), Tortoiseshell Guinea Pig, Velocirooster (R), Rain Cloud Hat, Ride-A-Pet Potion | **gameparty29**: Arctic Reindeer (FR) |
-| 12:36 | **p4sttt**: Cow (FR) | **samarina_16**: Unicorn Horn, Tiny Wings |
-| 12:36 | **Altforvincent37**: Munchkin Cat, Harp Seal | **Ghoulzxclos**: Tiny Wings |
-| 12:36 | **Ella_dasnutellabrot**: S'mores Raccoon, Tutu | **Ghoulzxclos**: Latte Kitsune |
-| 12:36 | **ReadyWest**: Glormy Dolphin ×4 | **crzx_lrx**: Ride-A-Pet Potion |
-| 12:36 | **mdmdnkevsjsvaj**: Turtle (FR), Flaming Zebra (NFR), Violet Friend (M), Peacock (FR), Berry Cool Cube (NFR), Fly-A-Pet Potion ×2, Pupcicle (N), Squid, Mushroom Friend, Rainbow Dragon (R), Hippogriff (R) | **horik329**: Chocolate Chip Bat Dragon (FR) |
+| 12:45 | **C0xrbin**: Haetyphoon (MFR), Fairy Bat Dragon (FR), Ice Cream Cone Hat | **kittycutecat11130**: Crow (FR) |
+| 12:45 | **bffmade**: Hedgehog (NFR) | **SABlawd**: Dalmatian (NFR), Mini Pig (FR), French Bulldog (NFR) |
+| 12:45 | **AyiGamerUwu**: German Shepherd (MFR) | **v1talcult**: Fly-A-Pet Potion ×11 |
+| 12:45 | **Sonya73p**: Ghost Bunny (MFR), Spring Bunny Hood | **francii123417**: Unicorn Horn, Cherry Blossom Hang Glider |
+| 12:45 | **ReadyWest**: Stray Cat Dragon ×8 | **xaoichaanx**: Ride-A-Pet Potion |
+| 12:45 | **the_gido9fan2**: Astronaut Gorilla | **Elmasinsano_392**: Ride-A-Pet Potion |
+| 12:45 | **Akieqt9**: Shark | **the_gido9fan2**: Ride-A-Pet Potion |
+| 12:45 | **SpaghettiBolognese_w**: Brown Bear (R) | **ItzMaya_78**: Flash Weasel |
+| 12:45 | **faeriiful**: Cow (FR), 2022 Birthday Cupcake Shoes | **bffmade**: Lavender Dragon (MFR), Toaster Hat, Tea Party Set, 2026 Birthday Butterfly (M) |
+| 12:45 | **lyingsaints**: Dango Penguins (NR), Ant | **Pusteblume_204**: Spring Bunny Hood, Spring Bunny Nose, Ride-A-Pet Potion ×2 |
+| 12:45 | **bigmacburger_0**: Polar Bear (MFR), Ballet Swan (NFR), Strawberry Tortle, Tortoiseshell Guinea Pig, Ranger Beaver (MR), Christmas Pudding Pup (N), Chihuahua (M) ×10, Cow (FR), Frostbite Bear | **AvaCometfish961**: Frost Dragon (FR) |
+| 12:45 | **noob1962963**: Haetyphoon (M) | **M4xophoneAMVGG**: Cow (NFR), Cow (R) |
+| 12:45 | **Elve_user10**: Kangaroo (FR), Candicorn (FR) | **Paipapaprapaa**: Hot Doggo (FR) |
+| 12:45 | **karamelka486**: Sakura Spirit ×2, Sakura Spirit (R), Brown Bear | **ANGEL_12768900**: Kangaroo (FR) |
+| 12:45 | **adoptrade12**: Turtle (FR), Aussie Egg, German Shepherd (N), Fool Egg | **ANGEL_12768900**: Cow (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
