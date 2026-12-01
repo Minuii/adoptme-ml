@@ -863,7 +863,15 @@ function drawItem() {
     return [h("section", { class: "section" }, h("h2", {}, `${SRC[s]} value history`), sum, el, table(s)), () => historyChart(el, it, s, sum)];
   });
   const demEl = h("div", { class: "chart" }), demSum = h("div", { class: "hrsum" });
-  charts.push([h("section", { class: "section" }, h("h2", {}, "Wanted vs offered"), demSum, demEl), () => demandChart(demEl, it, demSum)]);
+  const demHelp = h("details", { class: "note" }, h("summary", {}, "How to read this?"),
+    h("p", {}, h("b", {}, "Lines moving together: "), "the pet is getting more (or less) attention, but buyers and sellers stay in balance, " +
+      "so its value usually holds. The gap between the lines matters more than their height."),
+    h("p", {}, h("b", {}, "Lines splitting apart: "), "the balance is shifting. Wanted up and offered down means people are holding on to it, " +
+      "which often comes before a rise. Offered up and wanted down means people are dumping it, which often comes before a drop."),
+    h("p", {}, "Compare with the pet's usual gap (popular pets are always wanted more), and look for a split that lasts 3–4 weeks, not one spike. " +
+      "% is a share of all offers, so a big new release can pull every other pet down for a while. Before 2026 there are far fewer offers, " +
+      "so the lines are jumpier there. A hint, not a promise: the forecast model already uses this, and it helps only a little."));
+  charts.push([h("section", { class: "section" }, h("h2", {}, "Wanted vs offered"), demSum, demEl, demHelp), () => demandChart(demEl, it, demSum)]);
   const rangeBar = h("section", { class: "section hrbar", "aria-label": "Value history range" });
   const redraw = hrRedraw = () => { save(); drawRangeBar(rangeBar, redraw); charts.forEach(c => c[1]()); };
   box.replaceChildren(
