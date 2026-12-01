@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 01:46 UTC by the scrape workflow._
+_Updated 2026-12-01 01:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 01:46 UTC by the scrape workflow._
 | amvgg | 21 | 26,593 | 2026-12-01T01:45 |
 | elve | 21 | 6,439 | 2026-12-01T01:46 |
 
-## AMVGG completed trades: 92,952 total
+## AMVGG completed trades: 92,972 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 256 |
+| 2026-12-01 | 276 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 01:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:45 | **IIlllllIIllllIIIll**: Chocolate Chip Bat Dragon (FR), Border Collie (NFR), Border Collie, Siamese Cat (R) | **Furret4130**: Giant Panda (FR) |
-| 01:45 | **IIlllllIIllllIIIll**: 2022 Birthday Confetti Cannon | **R4kert**: 2022 Birthday Party Horn |
-| 01:45 | **HeartSpiked**: Strawberry Shortcake Bat Dragon (NFR), Siamese Cat, Ice Cream Cone Hat, Dango Penguins ×2 | **omeIody**: Siamese Cat (MFR) |
-| 01:45 | **IIlllllIIllllIIIll**: Fly-A-Pet Potion | **HilmanMyPookie**: Cheetah |
-| 01:45 | **litlcmac**: Ride-A-Pet Potion ×5, Vermilion Butterfly (N) | **NotSweatyOnion**: Caelum Cervi (R) |
-| 01:45 | **Star_Margarine9**: Ride-A-Pet Potion ×2 | **nanhibo**: Tree Sasquatch (M) |
-| 01:45 | **RhodesyMate16**: Owl (R), Undead Jousting Horse (NR), Haetae (R), Werewolf (NR) | **MaxSpeeeed**: Owl (NFR) |
-| 01:45 | **vorvara161**: Cabbit, Ride-A-Pet Potion ×3, Glacier Kitsune (FR) | **myvorii3**: Strawberry Shortcake Bat Dragon (FR) |
-| 01:45 | **starswirl_64**: Summer Walrus ×4 | **Poor_Kermit95**: Ride-A-Pet Potion |
-| 01:45 | **starswirl_64**: Toy Poodle ×4 | **lou_mian**: Ride-A-Pet Potion |
-| 01:45 | **Zacawetomaia**: Kookaburra (MFR), Cow (FR), 2022 Birthday Cake, Lynx (NR) | **EmmaFlame548**: Hot Doggo (NFR) |
-| 01:45 | **PATY_BLOY**: Mr. Whiskerpips (MR), Eggnog Dog (MR), Ice Cream Cone Hat, Mistletroll (MR), Candicorn | **TwistedK1tty**: Strawberry Shortcake Bat Dragon (FR) |
-| 01:45 | **Luo_yi1234567**: Huntsman Robin, Moon Rabbit | **UitrorRen97**: Magic House Door |
-| 01:45 | **mymelodyhehex**: Flying Cloud, Crystal Egg ×2, Pet Handler Pro Certificate | **NotSunnyxMisty_1232**: Red Dutch Guinea Pig |
-| 01:45 | **Chxssxn**: Candy Flare Mega Neon Paint | **mzrxxq**: Ride-A-Pet Potion |
+| 01:56 | **tokiplayz_omila**: Arctic Fox | **Dunkinhailey**: Brown Bear, Ride-A-Pet Potion ×4, Quokka, Therapy Dog |
+| 01:56 | **yuumiuro**: Fairy Bat Dragon (FR) | **hanb3ki**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×8 |
+| 01:56 | **buang2oo**: Dango Penguins ×14 | **carolzinhac2009**: Cow (FR) |
+| 01:56 | **C0xrbin**: Cabbit (R) | **yuujchaan**: Fly-A-Pet Potion ×14 |
+| 01:56 | **admxp_4**: Unicorn ×2, Mochi Meow ×2, Chihuahua, Tan Chow-Chow, Water Opossum (N), Buffalo (NR), Stray Cat Dragon, Abyssinian Cat (N), Glyptodon Ducky (N), Kakapo (N), Ant (N), California Condor (N), Dog (N), Galapagos Sea Lion (N), Mouse (N), Royal Fairytale Egg | **Dianatorgoo**: Fly-A-Pet Potion ×2 |
+| 01:56 | **Seemydescfortrade**: Giant Panda (FR) | **GH0STLYF34R**: Dalmatian (R) ×2 |
+| 01:56 | **Nicckie_Min42**: Ride-A-Pet Potion ×2 | **adriel_24k**: Dragonfruit Fox |
+| 01:51 | **kxil_008**: Ride-A-Pet Potion ×4 | **62_jamila**: Jester Dragon |
+| 01:51 | **akhikic**: Bat Dragon (FR) | **putridiecro**: Owl (NFR), Giant Panda (FR), Giant Panda (R), Cow (FR), Lunar Moon Bear (MFR), Dango Penguins |
+| 01:51 | **littlefelonies**: Ride-A-Pet Potion, Dragonfruit Fox | **briannakitty55**: Blue Betta Fish (NFR) |
+| 01:51 | **XxxMila_xxx01**: Hedgehog (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **Rats_n0nody33**: Goose (FR), Candyfloss Chick (R), Elephant, Goat (R), Border Collie (R) |
+| 01:51 | **C0xrbin**: Sugar Glider ×2 | **Hikonik**: Chocolate Dutch Guinea Pig (NR), Snow Owl (NR), Unicorn (FR), Harp Seal (N), Burger Bear (N), Dango Penguins (R), Mr. Whiskerpips (MR), Skelicorn (MFR), Santa Hat, Fly-A-Pet Potion, Ride-A-Pet Potion ×5, Tuxedo Cat, Classic Trade Stand |
+| 01:51 | **tyjei736**: Blazing Lion (FR), Unicorn Horn, Munchkin Cat | **PR0BMEMO**: Giant Panda (FR) |
+| 01:51 | **the_gido9fan2**: Phoenix (NFR) | **RobloxUsersEqualHard**: Ride-A-Pet Potion ×6 |
+| 01:51 | **abdoosaad**: Kangaroo (R) | **cutezxnat**: Hare, Mochi Meow (M), Sea Turtle (M), Frozen Penguin (MR), Silly Duck, Mole (M), Bobageist (M), Gumball Caterpillar (M), River Otter (M), Ride-A-Pet Potion, Tree Sasquatch (M), Sushi Penguin, Irish Setter (M), Patchy Bear (M) |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
