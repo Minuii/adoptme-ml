@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 11:25 UTC by the scrape workflow._
+_Updated 2026-12-01 11:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 11:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 35,625 | 2026-12-01T11:15 |
-| elve | 21 | 8,397 | 2026-12-01T11:16 |
+| amvgg | 21 | 35,871 | 2026-12-01T11:30 |
+| elve | 21 | 8,449 | 2026-12-01T11:31 |
 
-## AMVGG completed trades: 94,172 total
+## AMVGG completed trades: 94,178 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 1,476 |
+| 2026-12-01 | 1,482 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,12 @@ _Updated 2026-12-01 11:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:30 | **Hahahjajajo**: Great Pyrenees (N) | **He11Lii**: Pancake Stack |
+| 11:30 | **imperson_trustme**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion | **human4691236**: Turtle (FR), Great Pyrenees (MFR) |
+| 11:30 | **gusiek222**: Alpaca (MFR), Mini Pig (MFR) | **flwuent**: Dalmatian (MFR), Owl (FR) |
+| 11:30 | **c0l1sh**: Show Pony (M) | **Danila121219**: Ride-A-Pet Potion |
+| 11:30 | **Ugcihdi**: Pet Handler Pro Certificate | **c0l1sh**: Ride-A-Pet Potion, Gingerbread Mansion |
+| 11:30 | **euprism**: Border Collie (R) | **azxpredxtorn**: Seabed Creeper (MR), Ride-A-Pet Potion ×2, Fossil Egg |
 | 11:25 | **alipolinax**: Crystal Egg ×18 | **batton0955**: Ride-A-Pet Potion |
 | 11:25 | **Thristan621**: Strawberry Shortcake Bat Dragon (FR), Pig (R), Copycat | **Oneran0**: Arctic Reindeer (FR) |
 | 11:25 | **Lizzzazaaaaaaa**: Ride-A-Pet Potion ×6 | **aabeeyg**: Matcha Cat |
@@ -48,12 +54,6 @@ _Updated 2026-12-01 11:25 UTC by the scrape workflow._
 | 11:25 | **S0ul151**: Fairy Bat Dragon (R) | **Viktoria_11942**: Fly-A-Pet Potion ×13 |
 | 11:25 | **Ali_12xx1**: Pain au Chat ×5, Golden Ladybug | **batton0955**: Ride-A-Pet Potion ×2 |
 | 11:25 | **biq_at222**: Giant Panda (FR), Ride-A-Pet Potion | **pepapepa333**: Ballet Swan (MFR), Moose Calf (MFR), Pain au Chat (MR) |
-| 11:25 | **XxSnowtinexX**: Dragonfly ×12 | **X7mjk6**: Ride-A-Pet Potion |
-| 11:25 | **djrdjsjh333**: Lamb (NFR), Fly-A-Pet Potion | **Danila121219**: Arctic Fox (FR) |
-| 11:25 | **jaredxplayzzaltacc**: Glacier Kitsune (MFR), Jousting Horse (MFR), Goose, Tuxedo Cat (MFR), Tarsier (MFR) | **Cinzsins**: Diamond Butterfly (NFR) |
-| 11:25 | **JxsYBe**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Elf Hat, Elf Bandana, Cotton Candy Hat | **Wot3412**: Santa Hat |
-| 11:25 | **1Biahsz_altx**: Sugar Glider (NFR), Peppermint Penguin (FR), Silverback Gorilla (FR), Pig (R), Winged Tiger (FR), Sakura Spirit (FR), Mermicorn (FR), Dragonfruit Fox ×2, Fly-A-Pet Potion ×3, Pet Handler Pro Certificate ×3 | **Halk_785**: Winged Tiger (MFR) |
-| 11:25 | **Sasha_CAXAROK**: Many Mackerel (R) | **Legoknight222**: Fly-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
