@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 03:16 UTC by the scrape workflow._
+_Updated 2026-12-01 03:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 03:16 UTC by the scrape workflow._
 | amvgg | 21 | 28,055 | 2026-12-01T03:15 |
 | elve | 21 | 6,763 | 2026-12-01T03:16 |
 
-## AMVGG completed trades: 93,123 total
+## AMVGG completed trades: 93,143 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 427 |
+| 2026-12-01 | 447 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 03:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:15 | **aliyacoolgirl09**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
-| 03:15 | **Puppylover227331**: Candyfloss Mega Neon Paint | **3lla_ch3rryii**: Ride-A-Pet Potion |
-| 03:15 | **zpro_jumpeur**: Pain au Chat ×7 | **Lollipopprincesss2**: Ride-A-Pet Potion ×2 |
-| 03:15 | **Artem_milkSG**: Strawberry Tortle (FR), Jester Dragon (NFR) | **mitski_lover03**: Strawberry Shortcake Bat Dragon (FR) |
-| 03:15 | **n0thingthatsall**: Siamese Cat (FR) | **cheykk36**: Munchkin Cat (FR), Munchkin Cat, Fly-A-Pet Potion |
-| 03:15 | **Iobotomyd**: Cow (FR), Sushi Penguin (MFR), Cerberus (R) | **yeetimaheadout7**: Polar Bear (MFR) |
-| 03:15 | **LOLEEPOPER9876**: Gemstone Egg | **ENNARD_010203**: Retired Egg ×17 |
-| 03:15 | **ixxzki34**: African Wild Dog (FR), Turtle (FR) | **aylacool45**: Parrot (FR) |
-| 03:15 | **Cute_moonXo2**: Pet Handler Pro Certificate | **vvsxlxx**: Stray Cat Dragon (M) |
-| 03:15 | **XxPrincessochkAxX**: Copycat | **Ernur_560lo**: Pet Handler Pro Certificate ×2 |
-| 03:15 | **Xxsunflower_watherxX**: Fly-A-Pet Potion ×15 | **Gabo_XD202**: Peppermint Penguin (FR) |
-| 03:11 | **Boiledfoott**: Chocolate Dutch Guinea Pig (MFR) | **altaccountzp5**: Turtle (FR), Pupcicle (N), Amami Rabbit (N), Snowman (N), Drake, Mecha R4BBIT (N), Ermine (N) |
-| 03:11 | **JulioDragonite**: Pet Handler Pro Certificate | **Minoquen**: Fly-A-Pet Potion |
-| 03:11 | **TANSKlN**: Bat Dragon (FR), African Wild Dog (NR) | **realdolIxiq**: Frost Dragon (MFR), Rainbow Maker |
-| 03:11 | **Ariqnale**: Unicorn (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×5 | **megasupper_profi**: Pig (NFR) |
+| 03:25 | **elvsiuu**: Siamese Cat (R), Ride-A-Pet Potion ×8 | **yeicoplks**: Fairy Bat Dragon (FR) |
+| 03:25 | **Denki2237**: Hedgehog (FR), Ride-A-Pet Potion | **oocutxies**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
+| 03:25 | **Computerdude127**: Shark Puppy | **ILYR4YE**: Ride-A-Pet Potion ×13 |
+| 03:25 | **estrella_atziri**: Strawberry Tortle (FR), Munchkin Cat (R), Polar Bear (FR), Count Slothula (NR), Bee (NFR), Ride-A-Pet Potion ×6 | **syperstar71**: Chocolate Chip Bat Dragon (FR) |
+| 03:25 | **Ruperto_1297**: Crystal Egg ×18 | **TrixieLulamoon41**: Ride-A-Pet Potion |
+| 03:25 | **hearts4evan**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **agu12321**: Hedgehog (FR) |
+| 03:25 | **milkdeavena**: Owl (FR) | **4evxer**: Peppermint Penguin (NFR) |
+| 03:25 | **Aliya_nothere**: Hooray | **xoxholliee**: Ride-A-Pet Potion |
+| 03:25 | **strawberry_55121**: Copycat (NFR), Burning Bunny (MFR) | **st4rrysushi**: Pink Betta Fish (M), Fly-A-Pet Potion ×4, Pancake Stack, Ride-A-Pet Potion ×10 |
+| 03:25 | **rrstockxadm**: Crystal Egg ×17 | **poohbear76838**: Ride-A-Pet Potion |
+| 03:25 | **h4_cd**: Ride-A-Pet Potion, Alicorn | **barba_pogi1234**: Samoyed (M) |
+| 03:25 | **RANDYRENO_ALT**: Chocolate Dutch Guinea Pig, Burger Bear | **h4_cd**: Pet Handler Pro Certificate |
+| 03:25 | **h4_cd**: Ride-A-Pet Potion ×2 | **Mufubunny**: Skelicorn (M) |
+| 03:25 | **dadjio6alt**: Ride-A-Pet Potion, Fly-A-Pet Potion | **62_jamila**: Unicorn (N) |
+| 03:25 | **kaylamicmi**: Grim Dragon (FR), Ring-Tailed Lemur (MFR), Crow (FR), Haetyphoon (R), Komodo Dragon (MR) | **theseller63**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
