@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 23:25 UTC by the scrape workflow._
+_Updated 2026-12-01 23:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 23:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 77,791 | 2026-12-01T23:25 |
-| elve | 21 | 38,574 | 2026-12-01T23:25 |
+| amvgg | 21 | 78,047 | 2026-12-01T23:30 |
+| elve | 21 | 38,633 | 2026-12-01T23:31 |
 
-## AMVGG completed trades: 96,750 total
+## AMVGG completed trades: 96,767 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 4,155 |
+| 2026-12-01 | 4,172 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 23:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:25 | **sleepy_s0ren**: Cryptid (FR) ×3 | **SecretlyRage**: Frost Dragon, Cabbit (R), Sweetheart Rat (MR), Santa Hat, Polar Bear |
-| 23:25 | **youregonecrazy**: Albino Monkey (MFR), Goat (MFR), German Shepherd (MFR), Sushi Penguin (MFR), Mini Schnauzer (MFR), French Bulldog (MFR), Christmas Spirit (MFR) | **klee3616**: Strawberry Shortcake Bat Dragon (MFR) |
-| 23:25 | **v4niiela**: Retired Egg ×7 | **BrianaMeyer50**: Blue Cat (N) ×2 |
-| 23:25 | **Ii8lxli**: Tortoiseshell Guinea Pig | **Kalli98K**: Border Collie |
-| 23:25 | **Romeu_1978**: Gumball Caterpillar (M), Starfish (N) | **Olive_theclown**: Clementine Owl (M) |
-| 23:25 | **Elwanizk**: Unicorn | **Kety222222222**: Ride-A-Pet Potion |
-| 23:25 | **Robline83**: Albino Monkey (FR), Ranger Beaver (M) | **AMOANICOLE78**: Turtle (FR) |
-| 23:25 | **SkaterPlayzQueen2016**: Inmate Capuchin Monkey (MFR) | **AutoTradeCommission**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 23:25 | **ItsGaelBlox01**: Unicorn Horn | **solitudeandsilence**: Ballet Swan (N) |
-| 23:25 | **ezzzzyy3**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×16 | **UmaGam3rQualquer**: Siamese Cat |
-| 23:20 | **TANSKlN**: Rainbow Maker, Fly-A-Pet Potion ×7, Spring Bunny Hood, Spring Bunny Feet ×2, Spring Bunny Nose, Ride-A-Pet Potion | **acc3m_400**: Haetyphoon ×16 |
-| 23:20 | **lionfaf23**: Admin Abuse Egg ×9 | **CristalZu5**: Retired Egg ×18 |
-| 23:15 | **rockyrockybocky**: Sabertooth (M) | **cookie845136**: Catte (N) |
-| 23:15 | **is44rrii**: Peppermint Penguin (R), Strawberry Tortle, Strawberry Penguin (FR), Happy Clam, Pupcicle (N), Skelicorn (M) | **Sabanaoepd9**: Dalmatian (FR) |
-| 23:15 | **7H3ST**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **kiorama13**: Cow (FR) |
+| 23:30 | **FiresMiress**: Pupcicle (N), Mushroom Friend (MFR), Alley Cat (NR) ×2, Red Squirrel (R) | **B1nnie2**: Chocolate Chip Bat Dragon (FR) |
+| 23:30 | **Sqrqhxox**: Strawberry Shortcake Bat Dragon (FR) | **adoptmeplayerhi10**: Hot Doggo (FR) |
+| 23:30 | **chipsyZdupy183**: Owlbear (MFR), Hare (MR) | **MICROCELE6BRITY**: Siamese Cat (MFR) |
+| 23:30 | **Paletazow**: Parrot (NFR), Toaster Hat, Fly-A-Pet Potion ×2 | **0002000200020021LIA4**: Strawberry Shortcake Bat Dragon (MFR) |
+| 23:30 | **Paletazow**: Cryptid (NFR), Owlbear (MFR), Jester Dragon (MFR), 2022 Birthday Party Horn | **Tates1ush**: Chocolate Chip Bat Dragon (MFR) |
+| 23:30 | **TrapitaAlexa**: Hot Doggo (R) | **PrettyEmilia16**: Purple Butterfly (N), Tiny Wings, 2022 Birthday Party Horn, Alien Eyes Hat |
+| 23:30 | **cyptiaI**: Unfortunate Eyelashes | **Mikaylamareex**: Ride-A-Pet Potion |
+| 23:30 | **moonkaser_yt1**: Dodo, Cobra (FR), Guardian Lion, Axolotl (FR), Chimera (R), Dark Choccybunny (R), Golden Ladybug (NFR) | **AMINO4KA7U**: Arctic Fox (R) |
+| 23:30 | **Lexi_31825**: Ride-A-Pet Potion ×4 | **OofitOlly**: Cozy Mistletroll (M) |
+| 23:30 | **Hotaruqxs**: Elephant (FR), Ride-A-Pet Potion, Chocolate Dutch Guinea Pig | **Zombx1ee**: Kangaroo (FR) |
+| 23:30 | **riizeli4n**: Pupcicle (N) | **itsisaaq0**: Hooray ×4 |
+| 23:30 | **OverBaked_Bread3**: Dragonfruit Fox ×4, Ride-A-Pet Potion | **Upmo111**: Dango Penguins (N) |
+| 23:30 | **bestiexbaddies**: Moon Rabbit ×2, Business Monkey | **hauont1**: Pet Handler Pro Certificate |
+| 23:30 | **HelloNoDm**: Royal Mistletroll (M), Chocolate Chip Bat Dragon (FR), Frost Unicorn (FR), Mechapup (FR) | **2rigolo2**: Strawberry Shortcake Bat Dragon (MFR) |
+| 23:30 | **kittyrocksi**: Christmas Pudding Pup | **Loverliere4**: Golden Tortoise Beetle (NR), Glormy Dolphin (N), Stray Cat Dragon (NR), Baku |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
