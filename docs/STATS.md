@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 03:46 UTC by the scrape workflow._
+_Updated 2026-12-01 03:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 03:46 UTC by the scrape workflow._
 | amvgg | 21 | 28,522 | 2026-12-01T03:45 |
 | elve | 21 | 6,892 | 2026-12-01T03:46 |
 
-## AMVGG completed trades: 93,191 total
+## AMVGG completed trades: 93,216 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 495 |
+| 2026-12-01 | 520 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 03:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:45 | **Itx_mxddy17**: Ride-A-Pet Potion, Pupcicle (N) | **jauzyp**: Chihuahua ×7 |
-| 03:45 | **nikolasitobbe**: Bat Dragon (FR), Frost Dragon (NFR), Christmas Pudding Pup (MFR), Slime (MFR), Business Monkey (MFR), Santa Hat, Pig (R), Fallow Deer (R), Sakura Spirit (R) | **guillemoran**: Haetae (MFR) |
-| 03:45 | **kayestn**: Fairy Bat Dragon (R) | **Itz_CoffeeMochi**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×9 |
-| 03:45 | **realgeibot**: Jester Dragon (NFR) | **ADOPTME_BOT2143**: Tilcayo |
-| 03:45 | **xDxvil777**: Sea Slug (FR), Lion (FR), S'mores Raccoon (N), Red Crowned Crane (NF) | **Helennaka**: Cabbit (FR) |
-| 03:45 | **clalouetciedh**: Dragonfly ×16 | **kittyprincessrobloxS**: Ride-A-Pet Potion |
-| 03:45 | **K0LB13H**: Groundhog (MFR), Frost Unicorn (FR) | **Bravo_Avocado**: Christmas Pudding Pup (MFR), Spring Bunny Hood |
-| 03:45 | **lionfaf23**: Basic Egg ×17 | **Itx_mxddy17**: Retired Egg ×10 |
-| 03:45 | **cadybug08**: Goldhorn (MR), Ghost (MR) | **Qyung_1**: Chihuahua (MR), Catte (NR), Stitches (M), Choco Penguin (N), German Shepherd (NR), Mirai Moth (NR), Hammerhead Shark (MR) |
-| 03:45 | **heheglowup2345**: Cattuccino ×6 | **Klllllluuww**: Chihuahua |
-| 03:45 | **Ruperto_1297**: Crystal Egg ×18 | **Itx_mxddy17**: Ride-A-Pet Potion |
-| 03:45 | **nayjiizx1**: Bush Elephant (NFR), Amami Rabbit (MR), Polar Bear (R), Kitsune (NFR), Fly-A-Pet Potion, Rose Quartz Glow Mega Neon Paint, Copycat | **smartes1230**: Fairy Bat Dragon (NFR) |
-| 03:45 | **Hel_a1na**: Rainbow Maker, Candicorn (NFR), Harp Seal (MR), Unicorn Horn, Fly-A-Pet Potion ×2, Pupcake | **0vjake**: Crow (FR) |
-| 03:45 | **maks070706**: Cow (FR) | **emmaaaaxl**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
-| 03:45 | **ironeddie1**: Moon Rabbit | **DoN0tDisturbbb**: Toasty Red Panda ×2 |
+| 03:56 | **MaxSpeeeed**: Albino Monkey (FR), Crocodile, Sheeeeep (R), Ride-A-Pet Potion | **chocobutterkizz**: Undead Jousting Horse (FR) |
+| 03:56 | **magicaldoctors**: Great Pyrenees (MFR), Snowball Pet (NFR) | **FoxyChanU3U**: Peacock (MFR) |
+| 03:56 | **Thefouroses**: Candyfloss Chick (FR), Unicorn Horn | **den9ial**: 2022 Birthday Party Hat, 2022 Birthday Party Horn |
+| 03:56 | **Skyblockpro12Yt**: Emberlight (N) | **Elmasinsano_392**: Fly-A-Pet Potion |
+| 03:56 | **Lovely_bug123458**: Strawberry Tortle, Jester Dragon (N), Unicorn (N), Unicorn | **fox_100l**: Chocolate Chip Bat Dragon (FR) |
+| 03:56 | **xMateoX2009XproX**: Haetae (FR), Turtle (FR) | **Jorge4985**: African Wild Dog (FR) |
+| 03:56 | **JstArtemis**: Fly-A-Pet Potion, Cake Friend | **xMateoX2009XproX**: Ram, German Shepherd |
+| 03:51 | **T0XIC_ANG13**: Galapagos Sea Lion (M), Snowball Pug | **Safina0826**: Leopard Cat |
+| 03:51 | **AltForGgg1**: Ballet Swan (MFR), Ballet Swan (MR) | **BhaabieeRaaii**: Parrot (FR) |
+| 03:51 | **aw3_www**: Copycat (N) | **yeetimaheadout7**: Werewolf |
+| 03:51 | **agyhxttrxp3**: Candicorn (R) | **Deamh_1**: Ride-A-Pet Potion ×15 |
+| 03:51 | **J0N4TH4NS_WRLD**: Giant Panda (FR), Cryptid (FR), Copycat (R), Haetyphoon, Dango Penguins (N), Dragonfruit Fox (N) | **lupoouu2**: Frost Dragon (FR) |
+| 03:51 | **pinponkgoku2**: Dragonfruit Fox ×4 | **jxylvvvvvv**: Toaster Hat |
+| 03:51 | **JAJAJAN9199**: Halloween White Ghost Dragon (MFR), Mini Pig (FR), Toucan (MR), Ride-A-Pet Potion ×2 | **anyonecanwish**: Evil Unicorn (FR) |
+| 03:51 | **Ira_20086**: Ride-A-Pet Potion | **Sofem319**: Mr. Whiskerpips ×2 |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
