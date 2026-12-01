@@ -454,9 +454,10 @@ def recent_ads(source):
             for l in gzip.decompress(f.read_bytes()).decode().splitlines()]
 
 
-def sync_amvgg_ads(max_pages=4):
-    """AMVGG ads posted since the newest one stored, at most max_pages x 100. At peak ~100 ads/min are posted,
-    so daytime runs keep a sample (the newest ~400 per 15 min) and quiet hours are complete."""
+def sync_amvgg_ads(max_pages=60):
+    """Every AMVGG ad posted since the newest one stored: pages back (100 per page, the API's maximum) until it
+    reaches it. At peak ~200 ads/min are posted, so a 5-minute gap is ~10 pages. Until 2026-12-01 this stopped at
+    4 pages, which kept only the newest ~2.5 minutes of each 15 (about 1 ad in 6)."""
     last = max((a["t"] for a in recent_ads("amvgg")), default=None)
     ads, cursor = [], None
     for p in range(max_pages):
@@ -465,7 +466,7 @@ def sync_amvgg_ads(max_pages=4):
         cursor = d["pagination"].get("nextCursor")
         if last is None or not d["trades"] or d["trades"][-1]["publishedAt"] <= last or not cursor:
             break
-        time.sleep(6)
+        time.sleep(1)
     n = save_ads("amvgg", [a for a in ads if last is None or a["t"] > last], key=lambda a: a["id"])
     print(f"amvgg ads: {n} new")
 

@@ -61,6 +61,8 @@ jobs:
           for i in 1 2; do
             sleep 285
             python3 scraper.py trades || echo "trade poll $i failed"
+            # amvgg offers too (~200 a minute at peak): every 5 minutes keeps each catch-up to ~10 pages
+            python3 scraper.py amvgg-ads || echo "offer poll $i failed"
           done
           python3 scraper.py stats
           bash .github/commit_data.sh trades
