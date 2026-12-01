@@ -427,6 +427,57 @@ activity = {items[k]["name"]: {"t": dict(a["t"]), "o": {s: dict(v) for s, v in a
 print(len(activity), "items with activity,", len(seen_ids), "trades,", ads_n, "offers,",
       round((SITE / "activity.json").stat().st_size / 1e6, 2), "MB")
 
+# ---- Item pages: how often an item is asked for vs offered over time, both sites, by week (site/demand.json) ----
+# Raw counts per week and per kind (normal / neon / mega, or "v" for non-pets) plus each site's weekly totals; the page
+# turns them into shares, because the sampling rate differs by site and period (Elve back to 2025-02, amvgg to
+# 2026-08-20, backfills sparser than the bot). As in features/ad_features.py, an item counts once per ad side and once
+# per poster per day per side, so one person reposting all day doesn't count as many.
+def week_of(day):  # the Monday starting the ISO week of a "YYYY-MM-DD" day
+    d = datetime.strptime(day, "%Y-%m-%d")
+    return (d - timedelta(days=d.weekday())).strftime("%Y-%m-%d")
+
+
+dem_n, dem_tot, posted, sighted, week_cache = Counter(), Counter(), set(), set(), {}
+for src, code in (("amvgg", "A"), ("elve", "E")):
+    for f in sorted((DATA / "ads" / src).glob("*/*.jsonl.gz")):
+        try:
+            with gzip.open(f, "rt", encoding="utf-8") as fh:
+                for line in fh:
+                    a = json.loads(line)
+                    if (code, a["id"], a["t"]) in sighted:  # the bot and the backfill can both hold a sighting
+                        continue
+                    sighted.add((code, a["id"], a["t"]))
+                    day = a["t"][:10]
+                    wk = week_cache.get(day) or week_cache.setdefault(day, week_of(day))
+                    who = a.get("owner") or ("ad", a["id"])
+                    for side, slot in (("get", 0), ("give", 1)):  # 0 = wanted (asked for), 1 = offered
+                        for k, v in {vk(*x.split("|", 1)) for x in a[side] if not x.startswith("#") and "|" in x}:
+                            if v is None:
+                                continue
+                            kind = v[0] if v != "v" else "v"
+                            if (code, who, day, slot, k, kind) in posted:
+                                continue
+                            posted.add((code, who, day, slot, k, kind))
+                            dem_n[k, kind, code, wk, slot] += 1
+                            dem_tot[code, wk, slot] += 1
+        except (EOFError, OSError, json.JSONDecodeError):
+            pass  # a file still being written: keep the lines read so far
+del posted, sighted
+dem_weeks = sorted({w for _, w, _ in dem_tot})
+wi = {w: i for i, w in enumerate(dem_weeks)}
+dem_items = defaultdict(lambda: defaultdict(lambda: defaultdict(dict)))
+for (k, kind, code, wk, slot), n in dem_n.items():
+    dem_items[items[k]["name"]][kind][code].setdefault(wi[wk], [0, 0])[slot] = n
+demand = {"built": now.isoformat(timespec="minutes"), "weeks": dem_weeks,
+          # per site: [wanted mentions, offered mentions] of all items, per week
+          "tot": {c: [[dem_tot[c, w, 0], dem_tot[c, w, 1]] for w in dem_weeks] for c in ("A", "E")},
+          # per item, per kind, per site: [week index, wanted, offered] for weeks with any mention
+          "items": {name: {kind: {c: [[i, *wo] for i, wo in sorted(d.items())] for c, d in by.items()} for kind, by in kinds.items()}
+                    for name, kinds in dem_items.items()}}
+(SITE / "demand.json").write_text(json.dumps(demand, separators=(",", ":")), encoding="utf-8")
+print(len(demand["items"]), "items with offer history,", len(dem_weeks), "weeks,",
+      round((SITE / "demand.json").stat().st_size / 1e6, 2), "MB")
+
 # ---- Trades tab (behind a code on the site): every completed amvgg trade, items only (no trader names or ids) ----
 tokens, tok_id = [], {}  # a fresh item table for tok(), same format as ads.json
 all_trades = {t["trade_id"]: t for t in trades if len(t.get("sides", [])) == 2}  # union merges can repeat a line
@@ -439,7 +490,8 @@ print(len(trade_rows), "trades for the Trades tab,", round((SITE / "trades.json"
 # ---- Item pages: the model's 30-day direction call (results/direction_<7|30|90>d.csv, written daily by forecast.yml) ----
 import csv
 
-FC_LABEL = {"default no potion": "r-np", "neon fly ride": "n-fr", "mega fly ride": "m-fr"}  # the 3 predicted variants
+FC_LABEL = {"default no potion": "r-np", "default fly ride": "r-fr",  # predicted variants (r-fr only above 10)
+            "neon fly ride": "n-fr", "mega fly ride": "m-fr"}
 BACKTEST_MODEL = "gradient boosting + offers + events"  # the same model in elve_model.py's both mode (walk-forward test)
 
 

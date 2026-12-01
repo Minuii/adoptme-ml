@@ -4,7 +4,7 @@ For any AI (or person) picking this project up. It tells you what exists, what s
 The full history of every decision and finding is in `log.md` (newest at the bottom). **Add to `log.md` whenever you decide
 or find something**, and update the "Current state" and "Next steps" sections here when they change.
 
-_Last updated: 2026-11-27._
+_Last updated: 2026-12-01._
 
 ## What this project is
 
@@ -28,7 +28,7 @@ Top level: the four programs the bot, the site build and Kaggle run by name (`sc
 | `elve_model.py` | Builds the daily value panel and features, and runs walk-forward tests. Modes are listed in its docstring: (none), `ads`, `events`, `both`, `amvgg`, `size`. Env vars: `H` = horizon in days (default 7), `FLAT` = flat band, `VALUE_FLOOR` = smallest value counted in the "no penny pets" picks (default 0.25). |
 | `tests/` | `python tests/test_scraper.py` (name matching and the page parser, no network; run it after touching `scraper.py`) and `python tests/test_track_record.py`. |
 | `requirements.txt` | What the model needs (the collectors and the site use the standard library only). |
-| `build_site.py` | Builds `site/data.json`, `stats.json`, `ads.json`, `activity.json`, `forecast.json`, `trades.json` (all completed trades, items only) and `journal.json` (Journal facts + news mentions) from `data/` and `results/`. |
+| `build_site.py` | Builds `site/data.json`, `stats.json`, `ads.json`, `activity.json`, `demand.json` (weekly wanted / offered counts), `forecast.json`, `trades.json` (all completed trades, items only) and `journal.json` (Journal facts + news mentions) from `data/` and `results/`. |
 | `site/index.html` | The website (single page, d3). Run locally: `python -m http.server 8767 -d site`. |
 | `track_record.py` | Scores the saved daily 30-day forecasts once their 30 days are over (stdlib; used by `build_site.py`). Tests: `python tests/test_track_record.py`. |
 | `scripts/amvgg_archive.py` | amvgg pet values from before its change log (2026-06-02), from archived copies of its pages on web.archive.org → `data/amvgg_archive/`. Ran once (10 copies, Sep 2025 to May 2026); rerun only if archive.org gains older copies. Site charts only, not used by the model. |
@@ -93,6 +93,8 @@ Recall is low everywhere (the model calls few moves, but is right about half the
 
 ## Current state (2026-11-12)
 
+- **Normal fly ride forecast (1 Dec):** the model also calls default fly ride for pets whose Elvebredd value is above 10 (`FR_FLOOR`; 72 pets on 26 Nov), shown as a fourth outlook card. Backtests not rerun with these rows. Found: ~1 in 3 normal pets above 10 are rebuilt far too low (unlogged Elve raises); see log.md.
+- **Wanted vs offered chart (1 Dec):** item pages chart each week's share of all asks / offers (both sites averaged) from `site/demand.json`, built by `build_site.py` from every offer. Before 2026 only Elve's thinner backfill feeds it, so it is jumpier there.
 - **Trades tab (27 Nov):** a code-locked tab (`6767`) lists every completed amvgg trade, items only, from `site/trades.json` (built by `build_site.py`). The code is a soft lock: the file is public, so it must never contain trader names. See log.md.
 - **Sources hidden on the site (20 Nov, temporary):** `HIDE_SOURCES = true` in `site/index.html` shows the lists as "List A" (amvgg) / "List B" (Elvebredd) and removes source credits and links. Set it to `false` when the user wants the sources back. See log.md.
 - Bot, site, all backfills: done and running. The bot now polls completed trades every 5 minutes (3 polls per run) and checks its own collectors at the end of each run.
@@ -122,4 +124,5 @@ Recall is low everywhere (the model calls few moves, but is right about half the
 7. Rerun `python elve_model.py amvgg` (7 and 30 days) monthly, and watch the live AMVGG trial on the Stats tab (from ~21 Nov). Promote it to the real forecast (drop `amvgg` from the trial runs, add the group to the real one) once it beats the real model over a few months or the backtest reaches 6+ test months.
 8. Later: trade-volume features once trades have a few months of history (complete since 2026-11-12).
 9. Value tiers (27 Nov): per-tier lists are on the site (value-range buttons on the rise / drop panel). Still open: leave pets <= 1 out of the rise list, or test a per-pet flat band.
-10. Optional: size model retry (train the range on movers only), or show the typical past rise / drop size per pet instead.
+10. **Rebuilt normal values above 10 are often wrong (1 Dec):** ~1 in 3 normal pets worth more than 10 (no potion and fly ride) are rebuilt 1.5x to 126x too low, because Elve raised them without logging. Fix idea: rebase a variant's history on the newest snapshot where they disagree, then rerun the backtests.
+11. Optional: size model retry (train the range on movers only), or show the typical past rise / drop size per pet instead.

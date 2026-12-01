@@ -22,7 +22,7 @@ HORIZON = 30
 # a move under this is "no clear move", as in the model (elve_model.FLAT): 2% at 7 days, 5% at 30, 10% at 90
 FLAT_PCT = {7: 0.02, 30: 0.05, 90: 0.10}
 TOP_K = 20
-KEYS = {"default no potion": "r-np", "neon fly ride": "n-fr", "mega fly ride": "m-fr"}
+KEYS = {"default no potion": "r-np", "default fly ride": "r-fr", "neon fly ride": "n-fr", "mega fly ride": "m-fr"}
 
 
 def load_log(folder):

@@ -60,6 +60,9 @@ LABELS = {"default no potion": "rvalue - nopotion", "default fly ride": "rvalue 
 # Elve logs these three reliably (~90% of rebuilt values match today's snapshot). The other three (~76%) often change
 # without a log entry, so they only feed the pet-level features and are never predicted.
 MAIN = ["default no potion", "neon fly ride", "mega fly ride"]
+# Default fly ride is also predicted on days its value is above this (2026-12-01, the user's request): Elve keeps the
+# dear pets' fly ride values up to date, the penny ones are the unreliable part.
+FR_FLOOR = float(os.environ.get("FR_FLOOR", 10))
 OUT = Path("results")
 
 
@@ -181,7 +184,8 @@ def features(V, nchg, rarity):
     df["dow"] = df.day.dt.day_of_week
     for c in ("rarity", "kind"):
         df = pd.concat([df, pd.get_dummies(df[c], prefix=c, dtype=float)], axis=1)
-    df = df[df.log_value.notna() & (df.day >= V.index[0] + pd.Timedelta(days=WARMUP)) & df.label.isin(MAIN)]
+    used = df.label.isin(MAIN) | ((df.label == "default fly ride") & (df.log_value > np.log(FR_FLOOR)))
+    df = df[df.log_value.notna() & (df.day >= V.index[0] + pd.Timedelta(days=WARMUP)) & used]
     df["y"] = np.select([df.target > FLAT, df.target < -FLAT], [2, 0], 1)  # 0 down, 1 flat, 2 up
     df.loc[df.target.isna(), "y"] = -1  # future unknown (last H days)
     return df

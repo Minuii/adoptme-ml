@@ -749,9 +749,11 @@ function listHead() {
     S.src !== "E" ? h("th", { class: "hide-sm" }, "Demand") : null));
 }
 // the 30-day call as a small chip next to the name (only "likely up" / "likely down"). The model predicts one variant
-// per kind (normal no potion, neon fly ride, mega fly ride), so the list shows the one of the kind being viewed.
+// per kind (normal no potion, neon fly ride, mega fly ride; normal fly ride too for pets worth over 10), so the list
+// shows the one of the kind being viewed (normal fly ride when that is being viewed and the pet has a call for it).
 function outlookChip(it) {
-  const k = { r: "r-np", n: "n-fr", m: "m-fr" }[S.var], f = FC && (FC.items || {})[it.name], c = f && f[k];
+  const f = FC && (FC.items || {})[it.name];
+  const k = S.var === "r" ? (S.pot === "fr" && f && f["r-fr"] ? "r-fr" : "r-np") : S.var + "-fr", c = f && f[k];
   if (!c || c[2] === "flat") return null;
   const up = c[2] === "up", p = up ? c[0] : c[1];
   return h("span", { class: "oc " + (up ? "up" : "down"), title: `30-day model, ${FC_KEYS[k]}: ${pc(p)} chance of a 5%+ ${up ? "rise" : "drop"} on Elvebredd (as of ${FC.asof})` },
@@ -856,6 +858,8 @@ function drawItem() {
     const el = h("div", { class: "chart" }), sum = h("div", { class: "hrsum" });
     return [h("section", { class: "section" }, h("h2", {}, `${SRC[s]} value history`), sum, el, table(s)), () => historyChart(el, it, s, sum)];
   });
+  const demEl = h("div", { class: "chart" }), demSum = h("div", { class: "hrsum" });
+  charts.push([h("section", { class: "section" }, h("h2", {}, "Wanted vs offered"), demSum, demEl), () => demandChart(demEl, it, demSum)]);
   const rangeBar = h("section", { class: "section hrbar", "aria-label": "Value history range" });
   const redraw = hrRedraw = () => { save(); drawRangeBar(rangeBar, redraw); charts.forEach(c => c[1]()); };
   box.replaceChildren(
@@ -940,7 +944,7 @@ async function drawRise() {
 // ---- item page: the model's 30-day direction call (site/forecast.json, refreshed weekly) ----
 let FC;
 const loadFC = async () => { if (!FC) { try { FC = await fetch("forecast.json").then(r => r.json()); } catch { FC = {}; } } return FC; };
-const FC_KEYS = { "r-np": "Normal No Potion", "n-fr": "Neon Fly Ride", "m-fr": "Mega Fly Ride" };
+const FC_KEYS = { "r-np": "Normal No Potion", "r-fr": "Normal Fly Ride", "n-fr": "Neon Fly Ride", "m-fr": "Mega Fly Ride" };
 const CALL = { up: ["Likely up", "up"], down: ["Likely down", "down"], flat: ["No clear move", "flat"] };
 const pc = x => x == null ? "–" : Math.round(100 * x) + "%";
 async function drawForecast(box, it) {
@@ -1272,6 +1276,67 @@ async function drawRecord() {
     h("p", { class: "note" }, `Daily forecasts overlap (each covers ${R.horizon} days), so neighbouring days share most of their outcome; ` +
       "judge the record over months, not days. Values come from this site's own checks of Elvebredd's list."), trial);
 }
+// ---- item page: wanted vs offered over time (site/demand.json, weekly counts from both sites' trade offers) ----
+// Each site's count is turned into a share of all that site's asks / offers that week (the sites were sampled at
+// different rates), then the two shares are averaged. A site's week is skipped when it holds too few offers.
+let DEM;
+const DEM_MIN = 200;  // mentions a site needs in a week (on that side) before its share counts
+async function demandChart(el, it, sumEl) {
+  if (!DEM) {
+    el.replaceChildren(h("p", { class: "empty" }, "Loading…"));
+    try { DEM = await fetch("demand.json").then(r => r.json()); } catch { DEM = { weeks: [], items: {} }; }
+    if (S.item !== it.name) return;
+  }
+  const kind = it.cat === "pets" ? S.var : "v", d = ((DEM.items || {})[it.name] || {})[kind] || {};
+  const kindTxt = it.cat === "pets" ? `${VAR[S.var]} ${it.name}, any potion` : it.name;
+  const wk = DEM.weeks.map(w => Date.parse(w + "T00:00Z")), r = histRange();
+  const share = (c, slot) => {  // week index -> share (0..1) for one site, or undefined
+    const out = {}, tot = (DEM.tot || {})[c] || [];
+    for (const [i, ...wo] of d[c] || []) if ((tot[i] || [])[slot] >= DEM_MIN) out[i] = wo[slot] / tot[i][slot];
+    // weeks the site was collected but this item wasn't mentioned count as 0
+    tot.forEach((t, i) => { if (t[slot] >= DEM_MIN && out[i] == null) out[i] = 0; });
+    return out;
+  };
+  const S2 = { A: [share("A", 0), share("A", 1)], E: [share("E", 0), share("E", 1)] };
+  const mean = xs => { xs = xs.filter(x => x != null); return xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null; };
+  const pts = wk.map((t, i) => ({ t, i, w: mean([S2.A[0][i], S2.E[0][i]]), o: mean([S2.A[1][i], S2.E[1][i]]) }))
+    .filter(p => (p.w != null || p.o != null) && (!r || (p.t + 7 * DAY > r[0] && p.t <= r[1])));
+  const any = pts.some(p => p.w > 0 || p.o > 0);
+  if (!any) {
+    el.style.minHeight = "0";
+    el.replaceChildren(h("p", { class: "empty" }, `No trade offers mention ${kindTxt} in this range.`));
+    sumEl.replaceChildren();
+    return;
+  }
+  el.style.minHeight = "";
+  const recent = pts.slice(-4), rw = mean(recent.map(p => p.w)), ro = mean(recent.map(p => p.o));
+  sumEl.replaceChildren(h("span", { class: "sub" }, `${kindTxt}: each line is the item's share of all asks or all offers that week, ` +
+    `both sites averaged. Last 4 weeks: wanted ${shareTxt(rw)}, offered ${shareTxt(ro)}` +
+    (rw && ro ? ` (asked for ${(rw / ro).toFixed(1)}× as often as offered).` : ".")));
+  const hi = d3.max(pts, p => Math.max(p.w ?? 0, p.o ?? 0));
+  const { svg, x, y, H, m, show } = frame(el, 240, [0, hi], d3.extent(pts, p => p.t), v => shareTxt(v), d3.utcFormat("%-d %b %y"));
+  const lines = [["w", "var(--up)", "Wanted"], ["o", "var(--down)", "Offered"]];
+  for (const [k, col] of lines)
+    svg.append("path").datum(pts).attr("fill", "none").style("stroke", col).attr("stroke-width", 2)
+      .attr("d", d3.line().defined(p => p[k] != null).curve(d3.curveMonotoneX).x(p => x(p.t)).y(p => y(p[k])));
+  const lg = svg.append("g").attr("transform", `translate(${m.l + 8},${m.t + 4})`);
+  lines.forEach(([, col, lbl], n) => {
+    const g = lg.append("g").attr("transform", `translate(${n * 80},0)`);
+    g.append("rect").attr("width", 14).attr("height", 3).attr("y", 4).style("fill", col);
+    g.append("text").attr("x", 18).attr("y", 9).style("fill", "var(--muted)").style("font-size", "12px").text(lbl);
+  });
+  const guide = svg.append("line").attr("y1", m.t).attr("y2", H - m.b).style("stroke", "var(--axis)").attr("visibility", "hidden");
+  const site = (c, i) => S2[c][0][i] == null ? null : `${SRC[c]}: wanted ${shareTxt(S2[c][0][i])}, offered ${shareTxt(S2[c][1][i])}`;
+  svg.append("rect").attr("x", m.l).attr("y", m.t).attr("width", x.range()[1] - m.l).attr("height", H - m.t - m.b).attr("fill", "transparent")
+    .on("pointermove pointerdown", e => {
+      const [px, py] = d3.pointer(e, el), p = pts[d3.leastIndex(pts, q => Math.abs(x(q.t) - px))];
+      guide.attr("x1", x(p.t)).attr("x2", x(p.t)).attr("visibility", "visible");
+      show(px, py, [`Week of ${d3.utcFormat("%-d %b %Y")(p.t)}`, `Wanted: ${shareTxt(p.w)} of all asks`, `Offered: ${shareTxt(p.o)} of all offers`,
+        site("A", p.i), site("E", p.i)].filter(Boolean));
+    })
+    .on("pointerleave", () => { guide.attr("visibility", "hidden"); show(); });
+}
+const shareTxt = v => v == null ? "–" : v === 0 ? "0%" : +(100 * v).toPrecision(2) + "%";
 function monthlyChart(el) {
   const parse = d3.utcParse("%Y-%m"), M = STATS.monthly;
   const firstA = M.find(r => r[2] > 0)?.[0];

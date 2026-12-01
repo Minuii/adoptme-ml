@@ -40,7 +40,8 @@ track_record.py                            ->  scores each saved day's calls onc
    the pet's own value history (recent changes, how often and how long ago it moved), what its other variants just did,
    the mood of the market and of its rarity, how often it is wanted versus offered in trade ads (counted once per
    poster per day, so spam doesn't count), and game news (new pets, pets leaving or returning).
-   It predicts three variants per pet (normal no potion, neon fly ride, mega fly ride), the ones Elvebredd logs reliably.
+   It predicts three variants per pet (normal no potion, neon fly ride, mega fly ride), the ones Elvebredd logs reliably,
+   plus normal fly ride for pets worth more than 10.
 3. **Testing.** Walk-forward by month: the model is trained only on data from before each test month (with a gap as
    long as the horizon), so it never sees the future. Features for a day use data up to the end of that day only.
 

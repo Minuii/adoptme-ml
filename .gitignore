@@ -7,3 +7,4 @@ site/activity.json
 site/forecast.json
 site/journal.json
 site/trades.json
+site/demand.json
