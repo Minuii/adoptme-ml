@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 10:25 UTC by the scrape workflow._
+_Updated 2026-12-01 10:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 10:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 34,741 | 2026-12-01T10:15 |
-| elve | 21 | 8,178 | 2026-12-01T10:16 |
+| amvgg | 21 | 34,965 | 2026-12-01T10:30 |
+| elve | 21 | 8,255 | 2026-12-01T10:31 |
 
-## AMVGG completed trades: 94,020 total
+## AMVGG completed trades: 94,032 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 1,324 |
+| 2026-12-01 | 1,336 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 10:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:30 | **00iAngell**: Turtle (FR) | **unlimited_food**: Unicorn (MFR), Candy Hare (NFR) |
+| 10:30 | **Goodbyes26**: Ride-A-Pet Potion | **V4L_luvsyou**: 2D Doggy |
+| 10:30 | **itspartytime097**: Crystal Egg ×15 | **V4L_luvsyou**: Ride-A-Pet Potion |
+| 10:30 | **Leafiieee**: Corgi (M), Mexican Wolf (M), Poodle (M) | **rasediva**: Fly-A-Pet Potion |
+| 10:30 | **X7mjk6**: Hooray ×2 | **Sillykily0**: Ride-A-Pet Potion |
+| 10:30 | **CMETAHKA_LOVE201074**: Ride-A-Pet Potion, Crimson Cape (N) | **choco_47k**: Harp Seal |
+| 10:30 | **Chikity19**: Ride-A-Pet Potion | **wh1mzical**: Crystal Egg ×18 |
+| 10:30 | **vmpiahs**: Ride-A-Pet Potion ×2 | **Crystal_andLisa**: Leopard Cat (N), Halloween White Mummy Cat (N) |
+| 10:30 | **zpro_jumpeur**: Pain au Chat ×7 | **dnei30fast**: Fly-A-Pet Potion |
+| 10:30 | **HOCOKKU**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×9 | **whisb3**: Border Collie |
+| 10:30 | **WhiteBoy19**: Ride-A-Pet Potion ×4 | **Miyakox1**: Tea Party Set |
+| 10:30 | **icedmatchayummy**: 2022 Birthday Cupcake Shoes, Goth Shoes, Fly-A-Pet Potion, Ride-A-Pet Potion | **Uquewyraursutsiydpug**: 2022 Birthday Party Hat |
 | 10:25 | **Navilolp**: Kitty Bat (MFR) | **DioBrando_pidr**: Ride-A-Pet Potion ×9 |
 | 10:25 | **zpro_jumpeur**: Pain au Chat ×14 | **MORKOFKA6655**: Fly-A-Pet Potion ×2 |
 | 10:25 | **Sofxg4**: Munchkin Cat (FR), Copycat | **SirPaulMcCartney4**: Border Collie (R) |
-| 10:25 | **diegxitt**: Chocolate Dutch Guinea Pig (N) | **maddiea1982**: Pain au Chat (M) |
-| 10:25 | **Hellobea0**: Arctic Reindeer (FR) | **Mytown621**: Fairy Bat Dragon (FR) ×2 |
-| 10:25 | **Krevetka1057**: Sugar Glider (R), Pig (R), Arctic Fox (R), Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×2 | **minilifealu**: Arctic Reindeer (R) |
-| 10:25 | **Slender202404**: Siamese Cat (FR) | **iaMatthieu1**: Strawberry Tortle |
-| 10:25 | **lippis_123**: Giant Anteater (N) | **PH_HYPER**: Strawberry Tortle (FR) |
-| 10:25 | **PH_HYPER**: Fairy Bat Dragon (FR), Strawberry Tortle | **Artemich062**: Werewolf (NFR) |
-| 10:25 | **bermido80**: Hot Doggo (FR) | **Kemlee073**: Cow (FR), Ride-A-Pet Potion ×3 |
-| 10:25 | **LavaSaber476**: Frost Dragon (FR), Cow (FR) | **LilyLikesCooki3_YT**: Evil Unicorn (FR) ×3 |
-| 10:25 | **clumsibunsi**: Pain au Chat | **adoptmeee_giirl**: Cherry Blossom Flower Sticker ×9 |
-| 10:21 | **Iostinthegaze**: Undead Jousting Horse (NFR) | **TrxstedAinhoken**: Strawberry Shortcake Bat Dragon (FR), Munchkin Cat (NFR), Cow (FR) |
-| 10:21 | **XxLipton_LemonxX**: Christmas Pudding House | **Kemlee073**: Ride-A-Pet Potion |
-| 10:21 | **jw0xii**: Hedgehog (FR) | **Lorenlsalone**: Cabbit (NFR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
