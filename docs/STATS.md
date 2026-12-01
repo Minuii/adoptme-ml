@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-11-30 23:56 UTC by the scrape workflow._
+_Updated 2026-12-01 00:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,13 +13,14 @@ _Updated 2026-11-30 23:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 20 | 51,292 | 2026-11-30T23:45 |
-| elve | 20 | 12,545 | 2026-11-30T23:46 |
+| amvgg | 21 | 24,821 | 2026-12-01T00:00 |
+| elve | 21 | 6,016 | 2026-12-01T00:01 |
 
-## AMVGG completed trades: 92,696 total
+## AMVGG completed trades: 92,711 total
 
 | Day (UTC) | Trades |
 |---|---|
+| 2026-12-01 | 15 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -33,27 +34,26 @@ _Updated 2026-11-30 23:56 UTC by the scrape workflow._
 | 2026-11-20 | 4,106 |
 | 2026-11-19 | 3,697 |
 | 2026-11-18 | 3,923 |
-| 2026-11-17 | 4,004 |
 
 ### Latest 15
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:56 | **littlexgigiii**: Matcha Cat | **Rylo122414**: Santa Hat |
-| 23:56 | **tarrace_house**: Rubber Ducky Box ×18 | **ghxstlyfriend**: Ride-A-Pet Potion |
-| 23:56 | **tradeadoptmealtacc**: Strawberry Tortle (FR) | **baddieIuke**: Harp Seal (MFR) |
-| 23:56 | **Krubzi**: Alley Cat (NR), Shark Puppy (R), Pain au Chat (M), Mr. Whiskerpips (MR), Fly-A-Pet Potion ×2 | **Gretavorxd**: Chocolate Chip Bat Dragon (FR) |
-| 23:56 | **tik_jayce**: Warthog (M) | **wanda_vision680**: Happy Duckling (N) |
-| 23:56 | **viridxyu**: Mini Pig (MFR) | **joakhidk129**: Hot Doggo (MFR) |
-| 23:56 | **ReadyWest**: Munchkin Cat | **Zombx1ee**: Ride-A-Pet Potion ×9 |
-| 23:56 | **H3ART112**: Elephant (R) | **CatalinaApple2**: Happy Duckling (MFR), Unicorn (N), Frostbite Bear and Cub Animated Sticker, Long Ermine Sticker |
-| 23:56 | **wrawixx**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×8 | **ItzEliAftn**: Siamese Cat (FR) |
-| 23:56 | **zjgdhw**: Amami Rabbit (M), Peppermint Penguin, Queen Bee (NFR) | **mihmih1122**: Candicorn (R), Dragonfruit Fox (NR), Phoenix (NFR), Zombie Buffalo (R), Lion |
-| 23:56 | **zanok150**: Swan (MFR), Ride-A-Pet Potion, Bready Necklace | **mariema454**: Peppermint Penguin (FR) |
-| 23:56 | **fulIofgrace**: Sugar Glider (NFR) | **KimikoYuka**: Shrew (NR), Turtle (NFR), Christmas Pudding Pup, Groundhog |
-| 23:56 | **disparadact**: Brown Springer Spaniel (MFR) | **angelbutterbear**: Kangaroo (FR) |
-| 23:56 | **missy_Artz**: Christmas Pudding Pup (NFR) | **yayo_2019**: Turtle (FR) |
-| 23:56 | **jsjsjsjsjsoaiw**: Alpaca (FR), Dragonfruit Fox | **Zombx1ee**: Siamese Cat (FR), Shark Puppy (FR) |
+| 00:00 | **ghxstlyfriend**: Ride-A-Pet Potion | **l0v3y0u_o**: Koi Carp, Coyote, Narwhal, Pterodactyl, Zombie Chick, Halloween White Mummy Cat, Blue Jay, DJ Snooze, Stegosaurus |
+| 00:00 | **tarrace_house**: Rubber Ducky Box ×18 | **ghxstlyfriend**: Ride-A-Pet Potion |
+| 00:00 | **kreker0900**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **ChiRey90**: Influencer Gibbon (NFR) |
+| 00:00 | **Lexi_31825**: Jester Dragon (FR), Mr. Whiskerpips (N), Stray Cat Dragon (N), Boohoo (N) | **holixd489632**: General Sheepdog (M) |
+| 00:00 | **Luftkus_19**: Lion (R), Arctic Fox (FR), Ride-A-Pet Potion | **Elmasinsano_392**: Grim Dragon (FR) |
+| 00:00 | **Doggylovertucker**: Hare (MFR) | **Cud1es**: Tuxedo Cat (MFR), Karate Gorilla (MFR), Puffer Fish (MFR) |
+| 00:00 | **MaYsIe_GiRl13**: Bready Necklace, Huntsman Robin | **bassie123284**: Ride-A-Pet Potion |
+| 00:00 | **lixqwsii**: Purrowl ×2, Mummy Spider ×3 | **Slothgirl_1326**: Snowball Pug |
+| 00:00 | **Lerunhi**: Kangaroo (FR), Glormy Leo (NR) | **sleepy_s0ren**: Peppermint Penguin (FR) |
+| 00:00 | **hmmhh8**: Blazing Lion (FR), Tortuga de la Isla (NFR), Caterpillar (R), Pineapple Owl | **goofy_bro20**: Lion (MFR) |
+| 00:00 | **narishiko**: Little Lamb ×9 | **luvliehanni**: Chihuahua |
+| 00:00 | **luvliehanni**: Fairytale Egg ×9 | **ElPanita_Brawl**: Purrowl |
+| 00:00 | **1tsbraii**: Pupcicle, Skunk, St Bernard, Basilisk (R) | **ghxstlyfriend**: Ride-A-Pet Potion |
+| 00:00 | **belltiny**: Ride-A-Pet Potion ×3 | **XxsoftkittiesXxALT**: Rose Dragon (FR) |
+| 00:00 | **Navilolp**: Hooray, Pain au Chat, Ghost Wolf | **Hope0904**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,582 since 2023-09-16
 
