@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 02:41 UTC by the scrape workflow._
+_Updated 2026-12-01 02:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 02:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 27,343 | 2026-12-01T02:30 |
-| elve | 21 | 6,604 | 2026-12-01T02:31 |
+| amvgg | 21 | 27,582 | 2026-12-01T02:45 |
+| elve | 21 | 6,675 | 2026-12-01T02:46 |
 
-## AMVGG completed trades: 93,068 total
+## AMVGG completed trades: 93,073 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 372 |
+| 2026-12-01 | 377 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,11 @@ _Updated 2026-12-01 02:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:45 | **krxadm3**: Crystal Egg ×18 | **rchiciel**: Ride-A-Pet Potion |
+| 02:45 | **Uwuuuuuuuuu82**: Puffer Fish (MR), Green Amazon, Nautilus, Shiver Wolf, Halloween White Skeleton Dog | **Shaylynn2255**: Puffer Fish (MFR) |
+| 02:45 | **darkhorseistheone**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **raeshiia**: Spring Bunny Hood |
+| 02:45 | **NahuelElPro1000**: Penguin (NFR), Meerkat | **visceralXD**: Unicorn (NFR) |
+| 02:45 | **littlefelonies**: Lavender Dragon, Dragon, Aye Aye (MR), Ox (N) | **NahuelElPro1000**: Brown Bear |
 | 02:41 | **bubblerap1238**: Haetyphoon (N), Arctic Dusk Dragon (MFR) | **cantevencompete**: Christmas Pudding Pup (MFR) |
 | 02:41 | **Elve_ii**: Frost Unicorn (FR), Fly-A-Pet Potion | **Paipapaprapaa**: Grim Dragon (FR) |
 | 02:41 | **Tayla_rf22**: Pupcake (NR), Chocolate Dutch Guinea Pig, Panda (R) | **hcneycottage**: German Shepherd (NR) |
@@ -49,11 +54,6 @@ _Updated 2026-12-01 02:41 UTC by the scrape workflow._
 | 02:41 | **ri0txh**: Unicorn Horn, 2022 Birthday Party Horn | **0live2oo9**: Chocolate Dutch Guinea Pig (MFR) |
 | 02:41 | **omachitp**: Jester Dragon (FR), Hooray, Kiwi Kiwi | **RobloxMea2009**: Fallow Deer |
 | 02:41 | **no_xwifi1**: Water Rabbit (MR), Moon Rabbit (MR) | **The_JuJubee13**: Silly Duck (MFR) |
-| 02:41 | **alex_25girl333**: Goat | **GalaxyCat_X5**: Red Dutch Guinea Pig, Silly Duck, Ride-A-Pet Potion |
-| 02:41 | **cbmelissa**: Blue Dog (FR), Polar Bear (FR) | **reysabrita**: Candicorn (R) |
-| 02:41 | **Jaysloth67**: Fly-A-Pet Potion, Fennec Fox (MFR) | **XZ_Snip3rsAAlphaGARa**: Cattuccino (M) |
-| 02:41 | **iammaggietoo**: Dalmatian (R), Cow, Ride-A-Pet Potion ×4, Chocolate Chow-Chow | **Karan_005005**: Strawberry Shortcake Bat Dragon (NFR) |
-| 02:36 | **Ema_gatitos**: Goose | **kkuaxllr**: Peppermint Penguin (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
