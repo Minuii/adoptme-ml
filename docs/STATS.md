@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 03:25 UTC by the scrape workflow._
+_Updated 2026-12-01 03:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 03:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 28,055 | 2026-12-01T03:15 |
-| elve | 21 | 6,763 | 2026-12-01T03:16 |
+| amvgg | 21 | 28,286 | 2026-12-01T03:30 |
+| elve | 21 | 6,823 | 2026-12-01T03:31 |
 
-## AMVGG completed trades: 93,143 total
+## AMVGG completed trades: 93,161 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 447 |
+| 2026-12-01 | 465 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 03:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:25 | **elvsiuu**: Siamese Cat (R), Ride-A-Pet Potion ×8 | **yeicoplks**: Fairy Bat Dragon (FR) |
-| 03:25 | **Denki2237**: Hedgehog (FR), Ride-A-Pet Potion | **oocutxies**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
-| 03:25 | **Computerdude127**: Shark Puppy | **ILYR4YE**: Ride-A-Pet Potion ×13 |
-| 03:25 | **estrella_atziri**: Strawberry Tortle (FR), Munchkin Cat (R), Polar Bear (FR), Count Slothula (NR), Bee (NFR), Ride-A-Pet Potion ×6 | **syperstar71**: Chocolate Chip Bat Dragon (FR) |
-| 03:25 | **Ruperto_1297**: Crystal Egg ×18 | **TrixieLulamoon41**: Ride-A-Pet Potion |
-| 03:25 | **hearts4evan**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **agu12321**: Hedgehog (FR) |
-| 03:25 | **milkdeavena**: Owl (FR) | **4evxer**: Peppermint Penguin (NFR) |
-| 03:25 | **Aliya_nothere**: Hooray | **xoxholliee**: Ride-A-Pet Potion |
-| 03:25 | **strawberry_55121**: Copycat (NFR), Burning Bunny (MFR) | **st4rrysushi**: Pink Betta Fish (M), Fly-A-Pet Potion ×4, Pancake Stack, Ride-A-Pet Potion ×10 |
-| 03:25 | **rrstockxadm**: Crystal Egg ×17 | **poohbear76838**: Ride-A-Pet Potion |
-| 03:25 | **h4_cd**: Ride-A-Pet Potion, Alicorn | **barba_pogi1234**: Samoyed (M) |
-| 03:25 | **RANDYRENO_ALT**: Chocolate Dutch Guinea Pig, Burger Bear | **h4_cd**: Pet Handler Pro Certificate |
-| 03:25 | **h4_cd**: Ride-A-Pet Potion ×2 | **Mufubunny**: Skelicorn (M) |
-| 03:25 | **dadjio6alt**: Ride-A-Pet Potion, Fly-A-Pet Potion | **62_jamila**: Unicorn (N) |
-| 03:25 | **kaylamicmi**: Grim Dragon (FR), Ring-Tailed Lemur (MFR), Crow (FR), Haetyphoon (R), Komodo Dragon (MR) | **theseller63**: Frost Dragon (FR) |
+| 03:30 | **cbmelissa**: Fly-A-Pet Potion ×10, Flower Monocle | **notfoundton**: Frost Unicorn (R) |
+| 03:30 | **disparadact**: Alley Cat (MR), Great Pyrenees (MR) | **yoncha77**: Rose Dragon (MFR) |
+| 03:30 | **cookieworld1166**: Ride-A-Pet Potion | **rrstockxadm**: Crystal Egg ×17 |
+| 03:30 | **ANNrocks15**: Tri-horned Treehopper (MFR), Halo, Spring Bunny Feet | **1vkx3**: Siamese Cat (MFR) |
+| 03:30 | **Elmasinsano_392**: Dango Penguins | **pinponkgoku2**: Dragonfruit Fox |
+| 03:30 | **Valkotsia**: Peppermint Penguin (FR), Fairy Bat Dragon (FR) | **manzanin049**: Mini Pig (FR), Candicorn (FR), Dragonfruit Fox |
+| 03:30 | **adriel_24k**: Alpaca (NFR) | **PracticalChive5077**: Mini Pig, Goose (FR), Munchkin Cat (NFR), Lion Cub (R), Dragonfruit Fox |
+| 03:30 | **Itz_CoffeeMochi**: Ride-A-Pet Potion, White Amazon | **BUS5ED**: Blue Cat Ear Headphones, Popsicle Stroller |
+| 03:30 | **0o0Username0o0**: Bubblegeist ×12 | **littlefelonies**: Fly-A-Pet Potion |
+| 03:30 | **Xxxxashhhh**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion | **vampire2169**: Grim Dragon (R) |
+| 03:30 | **Livylovescookies111**: Energy Aura Feet, Royal Carriage, Ribcage Carriage, Ermine (N) ×2 | **begoodcandy**: Stray Cat Dragon (M) |
+| 03:30 | **TMDung20**: Giraffe (FR) | **lucozadesportt**: Owl (FR), Parrot (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Siamese Cat (R) |
+| 03:30 | **lolghwy3**: Great Pyrenees (M) | **nucIearseasonss**: Ranger Beaver (MFR) |
+| 03:30 | **00099hh1**: Cow (FR) | **themudwizard**: Kangaroo (FR), Lion (FR) |
+| 03:30 | **elvsiuu**: Latte Kitsune (R), Latte Kitsune | **Xxxxashhhh**: Ride-A-Pet Potion ×5 |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
