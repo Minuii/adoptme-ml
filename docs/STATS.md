@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 05:01 UTC by the scrape workflow._
+_Updated 2026-12-01 05:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 05:01 UTC by the scrape workflow._
 | amvgg | 21 | 29,740 | 2026-12-01T05:00 |
 | elve | 21 | 7,180 | 2026-12-01T05:01 |
 
-## AMVGG completed trades: 93,333 total
+## AMVGG completed trades: 93,364 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 637 |
+| 2026-12-01 | 668 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 05:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:55 | **Sealeoxs**: Mini Pig (MFR), Rainbow Maker | **Sudbainajnxa120183**: Cabbit (MFR), Alpaca (R) |
-| 04:55 | **Tad4ch1**: Peppermint Penguin (FR) | **Yasaas13**: Alpaca (FR) |
-| 04:55 | **InxversedTimeiix**: Vol. 2 Pets Plus Sticker Pack | **RealVeronnisaa**: Ride-A-Pet Potion |
-| 04:55 | **robloxismy13threas0n**: Fairy Bat Dragon (MFR) | **App1e_ju1c33**: Bush Elephant (MFR) |
-| 04:55 | **aydachan200311**: Cow (FR) | **00Marina007**: Fly-A-Pet Potion ×18 |
-| 04:55 | **iaMatthieu1**: Pig (NR) | **Chol0812**: Christmas Pudding Pup, Aurora Fox (FR), Arctic Dusk Dragon (FR), Aurora Fox (R) |
-| 04:51 | **Diegoneitho**: Alpaca, Mahi Mahi (M) | **gabBNS67**: Fairy Bat Dragon (FR) |
-| 04:51 | **Deadpool9016555555**: Pupcicle ×5 | **neversettledme**: Ghostly Cat (N), Indian Flying Fox, Tree Kangaroo |
-| 04:51 | **aydachan200311**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **Diablita_kunxd20**: Aussie Egg |
-| 04:51 | **BlgBUNNS_NARUTO**: Ride-A-Pet Potion | **inquireese**: Southeast Asia Egg ×2 |
-| 04:51 | **human4691236**: Cow (FR), Ride-A-Pet Potion | **Cottencandy22467**: Strawberry Shortcake Bat Dragon (FR) |
-| 04:51 | **MOONLITSONATA_08**: Samoyed (NR), Granny Wolf (N), Grinmoire (N), Thunderfisher (N), Zebra (N), Shiba Inu (N), Pinkypillar (N) | **LEMON_DEMONKE**: Ride-A-Pet Potion |
-| 04:51 | **roblox_user_8676283275**: Owl (FR), Balloon Unicorn (FR), Haetae (FR) | **removemodsoren**: Sugar Axolotl (MFR), Siamese Cat (MFR), Copycat (MFR), Cow (NFR), Rainbow Maker |
-| 04:51 | **curemysorrowsq**: Ride-A-Pet Potion | **addmysecondaccount**: Mighty Haetyphoon Animated Sticker, Pain au Chat |
-| 04:51 | **caticaaa**: Albino Monkey (NFR), Pupcicle ×4, Copycat | **AMELIESFABXO**: Arctic Reindeer (FR) |
+| 05:11 | **Luna_SanUwuUvu**: Fairy Bat Dragon (FR) | **L_person21**: Turtle (FR) |
+| 05:11 | **Anelchik_i**: Kangaroo (FR), Solaris (NFR), Aestus (NR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **frankiep05191**: Strawberry Shortcake Bat Dragon (FR) |
+| 05:11 | **LOLEEPOPER9876**: Gemstone Egg | **cypirr**: Retired Egg ×17 |
+| 05:11 | **pinponkgoku2**: Dango Penguins ×4 | **midkiIl**: Toaster Hat |
+| 05:11 | **Gessonzia**: Fairy Bat Dragon (FR), Husky | **maks070706**: Fly-A-Pet Potion ×14, Ride-A-Pet Potion |
+| 05:11 | **ANNrocks15**: Irish Water Spaniel (MFR), 2022 Birthday Party Hat | **liiylvm**: Border Collie (MFR) |
+| 05:11 | **STAZ638**: Count Slothula ×2 | **RealVeronnisaa**: Ride-A-Pet Potion |
+| 05:11 | **AngelCatPi**: Musk Ox (R), Sneak Weasel (N), Cattuccino, Waffle Wyrm, Dilophosaurus | **getsdar**: Ride-A-Pet Potion |
+| 05:11 | **removemodsoren**: Owl (FR), 2022 Birthday Cupcake Shoes | **jtcomin25**: Balloon Unicorn (FR), Dalmatian (FR) |
+| 05:11 | **Star_Margarine9**: Ride-A-Pet Potion ×6 | **DudisSza_0**: Rainbow Stroller, Spring Bunny Hood |
+| 05:11 | **peppeRBXx**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×3, Pet Handler Pro Certificate ×2, 2D Kitty, Ghost Dog, Ghost Chick (N) | **FiresMiress**: Fairy Bat Dragon (FR) |
+| 05:11 | **wh1mzical**: Dango Penguins, Dragonfruit Fox | **Lekssa**: Snowball Pug (M) |
+| 05:11 | **Sealeoxs**: Cabbit (MFR), Blazing Lion (FR) | **2creme1sucre**: Border Collie (MFR), Sheeeeep (MFR), Nessie (MFR), Ballet Swan (MFR), Pupcake (MR) |
+| 05:11 | **lucytheluflu_shrew**: Chocolate Chip Bat Dragon (FR), Harp Seal (MFR), Ride-A-Pet Potion, Christmas Pudding Pup | **YerlyDiSar45**: Munchkin Cat (M) |
+| 05:11 | **VitzVabulous**: Copycat (R) | **R2tti**: Chocolate Dutch Guinea Pig (N) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
