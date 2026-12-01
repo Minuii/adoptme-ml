@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 08:25 UTC by the scrape workflow._
+_Updated 2026-12-01 08:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 08:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 32,849 | 2026-12-01T08:15 |
-| elve | 21 | 7,766 | 2026-12-01T08:15 |
+| amvgg | 21 | 33,097 | 2026-12-01T08:30 |
+| elve | 21 | 7,814 | 2026-12-01T08:31 |
 
-## AMVGG completed trades: 93,730 total
+## AMVGG completed trades: 93,738 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 1,034 |
+| 2026-12-01 | 1,042 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,14 @@ _Updated 2026-12-01 08:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:30 | **tkmbfr**: Cow (FR), Fly-A-Pet Potion | **Ladyromijuri**: Strawberry Shortcake Bat Dragon (FR) |
+| 08:30 | **Foodie_Caat**: Brachiosaurus (M) | **MyloveTrzxvi**: Fly-A-Pet Potion |
+| 08:30 | **regina_12z**: Ride-A-Pet Potion | **Nasty_7392**: Gemstone Egg ×2 |
+| 08:30 | **AngeIsSouI**: Brachiosaurus (M), Toucan (N) | **rasediva**: Fly-A-Pet Potion |
+| 08:30 | **robertmyxa2281**: Aestus (NFR), Hooray Pink Mega Neon Paint | **DioBrando_pidr**: Fly-A-Pet Potion ×5 |
+| 08:30 | **dayn_toxic**: Rainbow Stroller | **Zukosaysloveurself**: Gingerbread Mansion |
+| 08:30 | **lockefoo**: Spring Bunny Hood, Jeff's Nametag | **UnikittyQwQ_l**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion |
+| 08:30 | **I_lostmyDream**: Mini Pig (R) | **lockefoo**: Fly-A-Pet Potion ×10, Werewolf (FR) |
 | 08:25 | **kobetheadmin**: Ride-A-Pet Potion ×4 | **don2p**: Copycat |
 | 08:25 | **Kir4kaa**: Stitches (N) | **ULIA_ALENA**: Pupcicle |
 | 08:25 | **ttrillaaa**: Munchkin Cat (NFR), Brown Bear (NR), Goose, Unicorn Backpack, Candyfloss Mega Neon Paint, Pancake Stack | **preppygurl_787**: Munchkin Cat (MFR) |
@@ -46,14 +54,6 @@ _Updated 2026-12-01 08:25 UTC by the scrape workflow._
 | 08:25 | **Sasuke01919199**: Fairy Bat Dragon (FR), Fly-A-Pet Potion | **Babielily1**: Angel Wings |
 | 08:25 | **Elmasinsano_392**: Bready Necklace | **skeez978**: Firefly |
 | 08:25 | **queenmaya773**: Ice Wolf (MFR), Jester Dragon (NFR), Pink Cat, 2021 Uplift Butterfly (MFR), Black Chow-Chow (NR) | **Lilyulya3**: Dalmatian (FR) |
-| 08:25 | **DoniKraken222**: Strawberry Tortle, Chocolate Chow-Chow | **gh0sty_life0**: Strawberry Tortle (R) |
-| 08:25 | **iaMatthieu1**: Munchkin Cat, Ride-A-Pet Potion | **Vivxvy2**: Christmas Pudding Pup, Brown Bear (FR) |
-| 08:25 | **WhiteBoy19**: Ride-A-Pet Potion | **catdegrat**: Golden Bone |
-| 08:25 | **super_tussi**: Chocolate Chip Bat Dragon (FR) | **GOINGTOBEGOD5**: Strawberry Shortcake Bat Dragon (R) |
-| 08:25 | **LadyHappyHamsterPlay**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **lilmlp**: Fire Mare (M) |
-| 08:25 | **Lin68873**: Cryptid (FR), Chocolate Dutch Guinea Pig ×3 | **Hsjshshsh_6**: Fairy Bat Dragon (FR) ×2, Mini Pig (R), Crocodile (FR) |
-| 08:25 | **Qwery_Oq**: Retired Egg ×3 | **orangebackup3**: Shiba Inu ×2 |
-| 08:25 | **baconandchicken007**: Mr. Whiskerpips (FR) | **Qwery_Oq**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
