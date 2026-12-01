@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 17:31 UTC by the scrape workflow._
+_Updated 2026-12-01 17:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 17:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 55,132 | 2026-12-01T17:30 |
-| elve | 21 | 16,663 | 2026-12-01T17:31 |
+| amvgg | 21 | 55,961 | 2026-12-01T17:41 |
+| elve | 21 | 17,699 | 2026-12-01T17:40 |
 
-## AMVGG completed trades: 95,441 total
+## AMVGG completed trades: 95,473 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 2,846 |
+| 2026-12-01 | 2,878 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 17:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:30 | **vfiffj574**: Sugar Glider, Ride-A-Pet Potion | **kracoto4ka9**: Kangaroo (FR), Velocirooster ×2 |
-| 17:30 | **VitaIyapris**: Owl (NFR), Cryptid (FR) ×2, Cryptid (R), Christmas Pudding Pup (MFR) ×4, Shark Puppy (NFR), Arctic Reindeer (FR), Chocolate Chip Bat Dragon (R), Fairy Bat Dragon (FR) ×2, Crow (FR), Jousting Horse (NFR) | **akzoad**: Owl (MFR) |
-| 17:30 | **XzDanc3ryFDanc3rfzX1**: Ride-A-Pet Potion, Gingerbread Mansion | **adorable_rhian**: Pet Handler Pro Certificate |
-| 17:30 | **6arixia**: Christmas Pudding Pup (NFR) | **milka2137396**: 2022 Birthday Party Hat |
-| 17:30 | **Elmasinsano_392**: Ghost Bunny (R) | **MINICHIPS2345**: Fly-A-Pet Potion |
-| 17:30 | **bellettuce20**: Owl (FR), Balloon Unicorn (FR) | **lianaady**: Arctic Reindeer (FR) |
-| 17:30 | **bellettuce20**: Shadow Dragon (FR) | **lianaady**: Arctic Reindeer (FR) |
-| 17:30 | **bellettuce20**: Evil Unicorn (FR) | **lianaady**: Arctic Reindeer (FR), Cow (FR) |
-| 17:25 | **bisnaguinhahomisecoa**: Strawberry Tortle (R), Fly-A-Pet Potion | **CuppysCupcake**: Fairy Bat Dragon (FR) |
-| 17:25 | **Machaddkkj**: Kangaroo (FR), Copycat | **sdddi40**: Grim Dragon (FR) |
-| 17:25 | **Haipookie26**: Snow Puma (N) | **OMGGAME1234567**: Dolphin |
-| 17:25 | **Chocolatkar5**: Hot Doggo (MFR) | **leftmyhoodie**: Shark Puppy (MFR), Bush Elephant (MFR), Unicorn Horn, Crocodile (FR) |
-| 17:25 | **AxelCruz266**: Crystal Egg ×18 | **omachitp**: Ride-A-Pet Potion |
-| 17:25 | **DED_XD60**: Ride-A-Pet Potion | **AxelCruz266**: Crystal Egg ×18 |
-| 17:25 | **hjhjfjfjfy**: Binturong, Bubblegeist, Admin Abuse Egg | **littlefelonies**: Hooray ×2 |
+| 17:41 | **xoxsasha0**: Cow (FR) | **GalaxyCat_X5**: Border Collie (FR), Elephant (FR), Ride-A-Pet Potion, Spring Bunny Feet, Pupcicle |
+| 17:41 | **Jdjdnx269**: Christmas Pudding Pup (MFR) ×3 | **lilylikespiee**: Caterpillar (MFR), Sheeeeep (MFR) |
+| 17:41 | **elvinjr88**: Fairy Bat Dragon (FR), Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **miss_momm99**: Cow (FR) |
+| 17:41 | **0NekimNick0**: Fly-A-Pet Potion, Ride-A-Pet Potion | **nastysa14888**: Pupcake (NFR) |
+| 17:41 | **dandy_fan321**: Stray Cat Dragon, Diamond Dragon, Pangolin (N), Badger (N), Hooray, Gumball Caterpillar, Orca | **Robert_mila**: Ride-A-Pet Potion |
+| 17:41 | **M1cahsWRLD**: Christmas Pudding Pup, Cactus Friend | **savxxkknn**: Dango Penguins ×3 |
+| 17:41 | **LikeVar4ek**: Crystal Egg ×9 | **iVx3n4s_DustyDoll**: Corgi (NR) |
+| 17:41 | **1Biahsz_altx**: Pet Handler Pro Certificate ×5, Ride-A-Pet Potion | **MiLkas_20111**: Dragonfruit Fox (N) |
+| 17:41 | **hezliz_tuXD**: Siamese Cat (FR), Chicken (NFR), Sushi Penguin | **jimena1122UwU**: Cabbit (FR) |
+| 17:41 | **Officalyuichi**: Frostbite Cub (MR) | **llkkiop12345**: Ride-A-Pet Potion ×10 |
+| 17:41 | **vampixxx00**: Clementine Owl (MFR), Nessie (R) | **anihao17**: Black Macaque (MR) |
+| 17:41 | **Xxcitanxd**: Kangaroo (FR), Arctic Fox (NFR) | **kdkenendndnd**: Strawberry Shortcake Bat Dragon (FR) |
+| 17:41 | **Robert_mila**: Wren, Lobster, Wolpertinger, Shiver Wolf, Badger | **ponsv2020**: Ride-A-Pet Potion |
+| 17:41 | **lacequill**: Gemstone Egg ×2 | **MyStarPets1**: Ride-A-Pet Potion |
+| 17:41 | **auroricsoul**: Chocolate Chip Bat Dragon (FR), Pink Cat (NFR) | **Tasip_tiii**: Cow (FR), Turtle (R), Fly-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
