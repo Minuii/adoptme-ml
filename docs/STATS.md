@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 12:31 UTC by the scrape workflow._
+_Updated 2026-12-01 12:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 12:31 UTC by the scrape workflow._
 | amvgg | 21 | 36,892 | 2026-12-01T12:30 |
 | elve | 21 | 8,629 | 2026-12-01T12:31 |
 
-## AMVGG completed trades: 94,328 total
+## AMVGG completed trades: 94,348 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 1,632 |
+| 2026-12-01 | 1,652 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 12:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:30 | **Avlyxa**: Pain au Chat (M) | **4ssure**: Christmas Pudding Pup |
-| 12:30 | **Biabr105**: Frost Fury (FR), Toasty Red Panda (MR), Pink Cat (FR), Choco Penguin (M), Chihuahua (N), Bat Backpack, Purple Heart Glasses, Boohoo (N), Sea Turtle | **splead565**: Fairy Bat Dragon (FR) |
-| 12:30 | **TABLETKI_01**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **rr11nSk**: Frost Fury (R) |
-| 12:30 | **ush102738**: Mermicorn (R), Sugar Glider (FR) | **deyzi_735**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×2 |
-| 12:30 | **dedeprodc**: Frost Dragon (FR), Cabbit (R) | **uehkkgfcg**: Cryptid (FR) ×2, Cryptid (R) |
-| 12:30 | **gray05man**: Turtle (FR) | **villatoro_17**: Ride-A-Pet Potion ×18 |
-| 12:30 | **l_i8ra7**: Frog (NR) | **Pawwzzed**: Reindeer (FR) |
-| 12:30 | **Jenniea264**: Pupcake (MFR) | **N1ghtz_stxrr**: Puptune (MFR) |
-| 12:30 | **Valen84532**: Binturong, Puppeteer Hand | **doisynan**: Ride-A-Pet Potion |
-| 12:30 | **Yumi_Rose8**: Ride-A-Pet Potion ×2 | **h1srelis1**: Corn Doggo (R) |
-| 12:30 | **notxeglitxh**: Highland Cow (NR), Therapy Dog, Sprout Snail, Candy Cane Snail, Tarsier, Quokka, Pupcake, Happy Duckling, Castle Hermit Crab, Ash Zebra, Ranger Beaver, Amami Rabbit, Frostbite Cub, Candy Cane Snail (NR) | **Zenx7zz**: Bunny Swirl (M) |
-| 12:30 | **jam0khurt**: Evil Chick | **kiselkalala**: Therapy Dog |
-| 12:30 | **alesa_ee**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
-| 12:30 | **GEMYU900**: Fly-A-Pet Potion ×4 | **Artemich062**: Cerberus (NFR) |
-| 12:30 | **Sh1r0_23Lol**: Pomeranian (MFR), Velociraptor (NR), Snow Puma (M), Pink Cat Ear Headphones | **Crystal_andLisa**: Ratatoskr (M), Merhorse (N), Muskrat (M), Bunny (M), Grinmoire (NR), Zeopod (N), Bakeneko (N) ×2, Bandicoot (N), Ginger Cat (N), Pomeranian (N), River Otter (N), Wyvern ×2, Snowman, Australian Kelpie, Snow Puma (N) |
+| 12:41 | **samir123445457**: Arctic Dusk Dragon (MFR) | **cherryyz2008**: Haetyphoon ×11 |
+| 12:41 | **tutor_1247**: Copycat (NFR) | **AkiMMM4ik**: Kangaroo (FR) |
+| 12:36 | **Liaaa_sukakucing**: Goose (MFR), Candyfloss Chick (MFR), Cryptid (NFR) | **Paletazow**: Chocolate Chip Bat Dragon (MFR), Alpaca (MFR) |
+| 12:36 | **Lylyputikmummy9**: Ride-A-Pet Potion | **piloloco22**: Gingerbread Mouse ×4 |
+| 12:36 | **imafurrq**: Mini Pig (FR), Jester Dragon | **shailalovesjesus**: Chocolate Chip Bat Dragon (FR) |
+| 12:36 | **Phoenix_Goddess0**: Pain au Chat | **l4vcina**: Chihuahua |
+| 12:36 | **nikolasitobbe**: Candicorn ×2, Sakura Spirit (FR), Goat (R) | **Smileydreamx21**: Haetyphoon ×8 |
+| 12:36 | **k1tty_goals**: Kangaroo (NFR), Goose (R), Cow, Candicorn (R) | **T0LMU**: Lion Cub (MFR), Ride-A-Pet Potion |
+| 12:36 | **p4sttt**: Cow (FR) | **samarina_16**: Unicorn Horn, Tiny Wings |
+| 12:36 | **VoLuMe_GG**: Goose (FR), Tortoiseshell Guinea Pig, Velocirooster (R), Rain Cloud Hat, Ride-A-Pet Potion | **gameparty29**: Arctic Reindeer (FR) |
+| 12:36 | **p4sttt**: Cow (FR) | **samarina_16**: Unicorn Horn, Tiny Wings |
+| 12:36 | **Altforvincent37**: Munchkin Cat, Harp Seal | **Ghoulzxclos**: Tiny Wings |
+| 12:36 | **Ella_dasnutellabrot**: S'mores Raccoon, Tutu | **Ghoulzxclos**: Latte Kitsune |
+| 12:36 | **ReadyWest**: Glormy Dolphin ×4 | **crzx_lrx**: Ride-A-Pet Potion |
+| 12:36 | **mdmdnkevsjsvaj**: Turtle (FR), Flaming Zebra (NFR), Violet Friend (M), Peacock (FR), Berry Cool Cube (NFR), Fly-A-Pet Potion ×2, Pupcicle (N), Squid, Mushroom Friend, Rainbow Dragon (R), Hippogriff (R) | **horik329**: Chocolate Chip Bat Dragon (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
