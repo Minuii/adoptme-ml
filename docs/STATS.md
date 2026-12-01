@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 17:01 UTC by the scrape workflow._
+_Updated 2026-12-01 17:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 17:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 52,552 | 2026-12-01T17:00 |
-| elve | 21 | 15,038 | 2026-12-01T17:01 |
+| amvgg | 21 | 53,489 | 2026-12-01T17:11 |
+| elve | 21 | 15,780 | 2026-12-01T17:10 |
 
-## AMVGG completed trades: 95,288 total
+## AMVGG completed trades: 95,370 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 2,693 |
+| 2026-12-01 | 2,775 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 17:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:00 | **loulou565380**: Christmas Spirit (MFR), Yule Log Dog (R) | **Mare_B15**: Cerberus (NFR) |
-| 17:00 | **LieuweGeerte07**: Hooray ×2 | **meow_Bnaa**: Gemstone Egg |
-| 17:00 | **YOKOZ303**: Ride-A-Pet Potion ×11 | **martins10530**: Fly-A-Pet Potion ×6 |
-| 17:00 | **bauroy777**: African Wild Dog | **Lilu2383**: Cow (NFR), Cow (R), Alpaca (R), Pig (FR), Ride-A-Pet Potion ×2 |
-| 17:00 | **Bigmamayoyo6**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR), Munchkin Cat (R) | **DracuIaraz**: Giant Panda (FR) |
-| 17:00 | **AdamBawaaneh6**: Ride-A-Pet Potion ×7 | **martins10530**: Fly-A-Pet Potion ×4 |
-| 17:00 | **nicolasGNG432**: Christmas Pudding Pup (MFR), Chipmunk (M), Ride-A-Pet Potion ×2 | **lilyroseb13**: Candicorn (N), Flaming Fox (MFR), Cabbit (R) |
-| 17:00 | **bwunnifection**: Kangaroo (FR) | **Ema_gatitos**: Panda (MFR) |
-| 17:00 | **ThisGuyWorks**: Shadow Dragon (NFR), African Wild Dog (NFR) | **0tohero_rahul**: Panda Cap |
-| 17:00 | **Floresz771**: Crystal Egg ×17 | **Danik12Gooo14**: Ride-A-Pet Potion |
-| 17:00 | **gosha_sovkaA**: Santa Hat | **Elainxl**: Eco Natural Earth House |
-| 17:00 | **7nillvhatessoren**: Retired Egg ×3 | **vvcsmm**: Christmas Pudding House |
-| 17:00 | **7nillvhatessoren**: Glormy Dolphin | **treeTinyYellow**: Christmas Pudding House |
-| 17:00 | **love4yew**: Latte Kitsune (NR), Clover Cow (MR) | **adoptmefanqwerty1**: Tiny Wings |
-| 17:00 | **BUSINESSWORLDROBLOX**: Parrot (FR), Tombstone Ghostify, Frost Fury (FR) | **H08ni**: Owl (FR) |
+| 17:11 | **abscbngma123456**: Crystal Egg ×18 | **leonsbrawlstarsa1**: Ride-A-Pet Potion |
+| 17:11 | **CloudAMs**: Crystal Egg ×18 | **leonsbrawlstarsa1**: Ride-A-Pet Potion |
+| 17:11 | **Goodnews2013**: Red Squirrel (NR), Rubber Ducky (M), Fairytale Egg | **kyosaw2**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 17:11 | **violencesoul**: Mini Schnauzer (MR), 2022 Birthday Cake | **xflvoriiea**: Shark Puppy (NFR), Ride-A-Pet Potion ×2 |
+| 17:11 | **edithsbazinga**: Candyfloss Chick (MFR) | **quietlyangel**: Brown Bear (MFR), Dango Penguins (MFR), Chocolate Dutch Guinea Pig (MFR), Leopard Shark (MFR), Husky (MFR), Diamond Hamster (MFR), Diamond Ladybug (MFR) |
+| 17:11 | **Miner_Beast34**: Kangaroo (FR) ×2 | **ELOSOCURIOSO**: Siamese Cat, Candicorn (R), Pupcicle |
+| 17:11 | **Miner_Beast34**: Flamingo (FR), Fly-A-Pet Potion ×2 | **Ggyyuhhhj**: Strawberry Tortle |
+| 17:11 | **Haveittomeh**: Pancake Stack | **fashiongirl_2013**: Dango Penguins |
+| 17:11 | **Xxx6d2o7vxxX**: Puffin, Llama, Catte, Kiwi Kiwi | **lawersdcc**: Ice Cream Cone Hat |
+| 17:11 | **Adamovicho0**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×4, Tiny Wings | **dasha_52363**: Cow (FR) |
+| 17:11 | **Lisa_Mila11**: Frog (FR), Ghost Bunny, Sloth (FR), Catte, Cuddly Candle (R) ×2, Lynx (R), Blue Jay (NR), Robo Dog (R), Golden Albatross (F), Cobra (R), Ginger Cat (R) | **grcynh5**: Pig (R) |
+| 17:11 | **NastyaMillkk**: Siamese Cat (NFR) | **ikra123678**: Strawberry Shortcake Bat Dragon (FR) |
+| 17:11 | **Tyatya03**: Peppermint Penguin (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Katya_1922**: Kangaroo (FR) ×2 |
+| 17:11 | **Emma_Sofia52**: Unicorn (N) | **PinkLemonades91**: Ride-A-Pet Potion ×3 |
+| 17:11 | **1rvinn_x4xa**: Pet Handler Pro Certificate ×6, Ride-A-Pet Potion ×11 | **Farre_me**: Turtle (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
