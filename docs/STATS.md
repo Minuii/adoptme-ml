@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 07:55 UTC by the scrape workflow._
+_Updated 2026-12-01 08:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 07:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 32,393 | 2026-12-01T07:45 |
-| elve | 21 | 7,671 | 2026-12-01T07:46 |
+| amvgg | 21 | 32,635 | 2026-12-01T08:00 |
+| elve | 21 | 7,735 | 2026-12-01T08:01 |
 
-## AMVGG completed trades: 93,670 total
+## AMVGG completed trades: 93,674 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 974 |
+| 2026-12-01 | 978 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,10 @@ _Updated 2026-12-01 07:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:00 | **Wregannn**: Haetyphoon ×9 | **boyuancool123**: Chocolate Chip Bat Dragon (FR) |
+| 08:00 | **sadlostbunnie**: Pain au Chat ×12 | **LiekeLuvsWillow**: Ride-A-Pet Potion ×3 |
+| 08:00 | **josedaylight2**: Fairy Bat Dragon (FR) | **juhyun_130105**: Monkey King (FR), Ride-A-Pet Potion |
+| 08:00 | **ArmaniPlays34**: Llama (FR), Snow Owl (R), Alicorn, Clementine Owl | **LovingZayn23**: Hyena (R) |
 | 07:55 | **mambysx**: Mr. Whiskerpips (N) | **Ricemuncher04444**: Gumball Caterpillar (M), Cherub Chipmunk (M) |
 | 07:55 | **adopt_pandik**: Velocirooster (N) | **Danila121219**: Ride-A-Pet Potion ×18 |
 | 07:55 | **ykaylx**: Lamb (R) | **Waq1uxx**: Ride-A-Pet Potion |
@@ -50,10 +54,6 @@ _Updated 2026-12-01 07:55 UTC by the scrape workflow._
 | 07:55 | **foreverforethel**: Bauble Buddies (MFR), Cupid Dragon (FR), Turtle (R) | **ii_aldrin20**: Goose (FR) |
 | 07:55 | **Wregannn**: Haetyphoon ×9 | **syperstar71**: Chocolate Chip Bat Dragon (FR) |
 | 07:55 | **RukkaaStore**: Crystal Egg ×18 | **Shynisocool**: Ride-A-Pet Potion |
-| 07:55 | **Wolfie4567ty**: Munchkin Cat (R) | **bE33UbNK**: Fly-A-Pet Potion ×5 |
-| 07:55 | **CloudAMs**: Crystal Egg ×18 | **Zuminkikiki**: Ride-A-Pet Potion |
-| 07:55 | **Yumi_Rose8**: Ride-A-Pet Potion ×2 | **daanz2**: Frostbite Cub (N) |
-| 07:55 | **VelishX**: Fairy Bat Dragon (FR), Frostbite Bear, Velocirooster, Ride-A-Pet Potion | **NotSweatyOnion**: Strawberry Shortcake Bat Dragon (R) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
