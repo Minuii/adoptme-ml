@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 05:16 UTC by the scrape workflow._
+_Updated 2026-12-01 05:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -16,11 +16,11 @@ _Updated 2026-12-01 05:16 UTC by the scrape workflow._
 | amvgg | 21 | 29,987 | 2026-12-01T05:15 |
 | elve | 21 | 7,197 | 2026-12-01T05:15 |
 
-## AMVGG completed trades: 93,369 total
+## AMVGG completed trades: 93,383 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 673 |
+| 2026-12-01 | 687 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 05:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:20 | **CuentaFake_84**: Admin Vision Glasses | **xitzlinda**: Ride-A-Pet Potion |
+| 05:20 | **XKR1ST1NAxxx**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
+| 05:20 | **rawrvampy**: Halloween Slime Mega Neon Paint | **Hungry_Sleppy**: Hooray Pink Mega Neon Paint |
+| 05:20 | **Shynisocool**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
+| 05:20 | **Wolfie4567ty**: Lion Cub | **jam0khurt**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 05:20 | **iiiPinkyBlossomx**: Crystal Egg ×15 | **191919y2**: Ride-A-Pet Potion |
+| 05:20 | **SeekRinn**: Toasty Red Panda (N) | **STAZ638**: Ride-A-Pet Potion |
+| 05:20 | **Sunnywizz**: Goldhorn (MFR) | **Unkn0wn_R3y**: Amami Rabbit (MFR), Tiny Wings |
+| 05:20 | **Tyyyyy_tyy1**: Picnic Basket | **InxversedTimeiix**: Retired Egg ×12 |
+| 05:20 | **melv0nn**: Haetyphoon (FR) | **obvangelica**: Cupid Dragon (R) |
+| 05:20 | **lesya_nyashk**: Arctic Fox, Copycat, Swan (NR), Shrew | **meisluvadoptme**: Turtle (FR) |
+| 05:20 | **FateFrosts**: Owl (R) ×2, Frost Dragon (FR), Turtle (NFR), Mini Pig (N), Crocodile (FR) | **sashanneontop**: Bat Dragon (FR) |
+| 05:20 | **Z1NCHES**: Giraffe (FR), Matcha Cat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Lemonade Stand | **Utenok_Jackii**: Giraffe |
+| 05:20 | **xXL0TTY**: Retired Egg ×5 | **MetaWin_cel**: Golden Dragon |
 | 05:15 | **Kipko_52**: Chihuahua (M), Ice Cream Cone Hat, Dark Choccybunny (M), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4, Butter Knife, Heart Bow | **meisluvadoptme**: Turtle (FR) |
-| 05:15 | **AngelCatPi**: Shadow Dragon Ducky, Persian Cat (N), Aye Aye (N), Milk Choccybunny (N), Ladybug, Fire Stallion, Shetland Pony White | **getsdar**: Ride-A-Pet Potion |
-| 05:15 | **AngelCatPi**: Christmas Spirit, Chameleon, Sea Turtle, Cold Cube, Deinonychus ×2 | **getsdar**: Ride-A-Pet Potion |
-| 05:15 | **AngelCatPi**: Easter Bunny (R), Purrowl (N), Onza (N), Dark Choccybunny | **getsdar**: Ride-A-Pet Potion |
-| 05:15 | **david203600**: Mini Pig (FR) | **XxBxd_TomboyxX**: Frost Phoenix (MFR), Stray Cat Dragon (M), Ride-A-Pet Potion |
-| 05:11 | **Luna_SanUwuUvu**: Fairy Bat Dragon (FR) | **L_person21**: Turtle (FR) |
-| 05:11 | **Anelchik_i**: Kangaroo (FR), Solaris (NFR), Aestus (NR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **frankiep05191**: Strawberry Shortcake Bat Dragon (FR) |
-| 05:11 | **LOLEEPOPER9876**: Gemstone Egg | **cypirr**: Retired Egg ×17 |
-| 05:11 | **pinponkgoku2**: Dango Penguins ×4 | **midkiIl**: Toaster Hat |
-| 05:11 | **Gessonzia**: Fairy Bat Dragon (FR), Husky | **maks070706**: Fly-A-Pet Potion ×14, Ride-A-Pet Potion |
-| 05:11 | **ANNrocks15**: Irish Water Spaniel (MFR), 2022 Birthday Party Hat | **liiylvm**: Border Collie (MFR) |
-| 05:11 | **STAZ638**: Count Slothula ×2 | **RealVeronnisaa**: Ride-A-Pet Potion |
-| 05:11 | **AngelCatPi**: Musk Ox (R), Sneak Weasel (N), Cattuccino, Waffle Wyrm, Dilophosaurus | **getsdar**: Ride-A-Pet Potion |
-| 05:11 | **removemodsoren**: Owl (FR), 2022 Birthday Cupcake Shoes | **jtcomin25**: Balloon Unicorn (FR), Dalmatian (FR) |
-| 05:11 | **Star_Margarine9**: Ride-A-Pet Potion ×6 | **DudisSza_0**: Rainbow Stroller, Spring Bunny Hood |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
