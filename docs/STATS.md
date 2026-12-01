@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 20:41 UTC by the scrape workflow._
+_Updated 2026-12-01 20:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 20:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 68,277 | 2026-12-01T20:41 |
-| elve | 21 | 28,792 | 2026-12-01T20:40 |
+| amvgg | 21 | 68,580 | 2026-12-01T20:45 |
+| elve | 21 | 28,873 | 2026-12-01T20:46 |
 
-## AMVGG completed trades: 96,209 total
+## AMVGG completed trades: 96,217 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 3,614 |
+| 2026-12-01 | 3,622 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,14 @@ _Updated 2026-12-01 20:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 20:45 | **Emma_Sofia52**: Unicorn (NFR) | **wths1n**: Ride-A-Pet Potion ×5 |
+| 20:45 | **Yumi_Rose8**: Ride-A-Pet Potion ×2 | **indigogymnast12**: Frostbite Cub (N) |
+| 20:45 | **vTrustedSaviour**: Ice Cream Cone Hat ×2 | **Juna333Junyte**: Crocodile (FR) |
+| 20:45 | **yeetimaheadout7**: Alpaca (FR), Cabbit (NFR), Fly-A-Pet Potion ×2 | **fawnsq**: Strawberry Shortcake Bat Dragon (FR) ×2, Arctic Reindeer (FR) |
+| 20:45 | **user_uw46**: Turtle (FR), Diamond Griffin (R), Fly-A-Pet Potion | **lypsi0**: Fairy Bat Dragon (R) |
+| 20:45 | **dimon221221332**: Hooray ×6 | **Elwanizk**: Ride-A-Pet Potion ×3 |
+| 20:45 | **Maria_lutskia**: Strawberry Shortcake Bat Dragon (FR) ×5, Turtle (NFR), Elephant (FR), Ride-A-Pet Potion ×3 | **JackpotEntity**: Frost Dragon (FR) |
+| 20:45 | **michaellynch2002**: Pet Handler Pro Certificate, Ride-A-Pet Potion ×4 | **Rin_It0sh1DM**: Frost Fury (FR) |
 | 20:41 | **Black_Mari10**: Bakeneko (M) | **cari_heart**: Squid, Princess Capuchin Monkey, Burning Bunny |
 | 20:41 | **SecretlyRage**: Fly-A-Pet Potion | **YashaXShiro**: German Shepherd (R) |
 | 20:41 | **kk33kzq**: Arctic Dusk Dragon (R) | **grijfe8r**: Ride-A-Pet Potion ×4 |
@@ -46,14 +54,6 @@ _Updated 2026-12-01 20:41 UTC by the scrape workflow._
 | 20:41 | **samarina_16**: Ride-A-Pet Potion | **sneganii**: Chihuahua ×4 |
 | 20:41 | **Angelbatista_me2**: Evil Unicorn (FR), Cow (FR), Kangaroo (R) | **kroko182**: African Wild Dog (FR) |
 | 20:41 | **gxvupx**: Alpaca (FR) | **sassukkii**: Cow (R) |
-| 20:41 | **limonkaliker**: Mighty Haetyphoon Animated Sticker | **LenaFofis130**: Pupcicle |
-| 20:41 | **Fluffykitty_08**: German Shepherd (MFR), Water Rabbit (N) | **Alissa_lovely90**: Ram (MFR) |
-| 20:41 | **pinponkgoku2**: Sheeeeep (R) | **Engla06301**: Ice Cream Cone Hat |
-| 20:41 | **1tsbraii**: Blue Jay, Alicorn, Black Kite, Clownfish, Orca, Ladybug, Komodo Dragon, Kelp Raider, Peachick, Peregrine Falcon | **Mintsunooi**: Ride-A-Pet Potion |
-| 20:41 | **chapa4ka579**: Punk Pony ×4 | **Mintsunooi**: Ride-A-Pet Potion |
-| 20:36 | **Ksusha_broooooo**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Sakura Scythe, Hot Doggo Sticker | **qwerty1234566543217**: Copycat (FR) |
-| 20:36 | **Lenoodle8**: Candyfloss Chick (FR), Sheeeeep (R) | **cHarMing_ActOr12**: Christmas Pudding Pup (NFR) |
-| 20:36 | **SoftyGirl371**: Pig (R) | **Galaxy_Magda02**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
