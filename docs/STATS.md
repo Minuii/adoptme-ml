@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 07:41 UTC by the scrape workflow._
+_Updated 2026-12-01 07:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 07:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 32,167 | 2026-12-01T07:30 |
-| elve | 21 | 7,615 | 2026-12-01T07:31 |
+| amvgg | 21 | 32,393 | 2026-12-01T07:45 |
+| elve | 21 | 7,671 | 2026-12-01T07:46 |
 
-## AMVGG completed trades: 93,632 total
+## AMVGG completed trades: 93,634 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 936 |
+| 2026-12-01 | 938 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,8 @@ _Updated 2026-12-01 07:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:45 | **hdhvsjosh**: Fly-A-Pet Potion | **0xSakura_playzx0**: Bunny Swirl (N) |
+| 07:45 | **ykaylx**: 2022 Birthday Party Horn, Tiny Wings | **Babielily1**: Unicorn Horn |
 | 07:41 | **ameyyass**: Pupcicle ×2 | **toxicasfb**: Ride-A-Pet Potion |
 | 07:41 | **lili270811**: Cryptid (FR), Ride-A-Pet Potion ×3, Fly-A-Pet Potion, Pet Handler Pro Certificate | **MrUGCfashion**: Sugar Glider (R) ×2, Hot Doggo (R), 2022 Birthday Cake |
 | 07:41 | **sweetang4ll**: Vanilla Penguin | **toxicasfb**: Ride-A-Pet Potion |
@@ -52,8 +54,6 @@ _Updated 2026-12-01 07:41 UTC by the scrape workflow._
 | 07:36 | **madiemilot**: Pig | **leesoyul11111111**: Ride-A-Pet Potion ×6 |
 | 07:36 | **XxxSachaxxX1**: Strawberry Tortle (M), Cabbit (MFR), Siamese Cat (NFR), Goose, Alpaca (R), Tarsier (MR) | **akhikic**: Bat Dragon (FR) |
 | 07:36 | **ContentOtter9075**: Dragonfruit Fox (MFR), Moose Calf (MFR), Spring Bunny Hood | **lockefoo**: Pink Cat (MFR) |
-| 07:36 | **Navilolp**: Unicorn ×2 | **EmmaShad0wRider4737**: Pet Handler Pro Certificate |
-| 07:36 | **recos0401**: Ballet Swan (MFR), Unicorn (N), Frost Phoenix (FR), Ride-A-Pet Potion | **sakurqin**: Hedgehog (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
