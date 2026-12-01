@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 10:41 UTC by the scrape workflow._
+_Updated 2026-12-01 10:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 10:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 34,965 | 2026-12-01T10:30 |
-| elve | 21 | 8,255 | 2026-12-01T10:31 |
+| amvgg | 21 | 35,182 | 2026-12-01T10:45 |
+| elve | 21 | 8,316 | 2026-12-01T10:46 |
 
-## AMVGG completed trades: 94,054 total
+## AMVGG completed trades: 94,057 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 1,358 |
+| 2026-12-01 | 1,361 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,668 |
 | 2026-11-28 | 6,485 |
@@ -39,6 +39,9 @@ _Updated 2026-12-01 10:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:45 | **doungkk**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 | **helloimfromamvorelve**: King Bee (NFR), Ninja Monkey (FR), Unicorn (FR), Sweetheart Rat (NR), Ghost Bunny (F), Golden Walrus (R), Red Squirrel (FR) |
+| 10:45 | **Dad_TheGamer528**: Admin Abuse Egg ×6 | **villatoro_17**: Scarebear Stroller |
+| 10:45 | **UnikittyQwQ_l**: Crystal Egg | **AlinaPrimaBalerina**: Paint Sealer |
 | 10:41 | **Callme_Mary45**: Crocodile | **Xxxxashhhh**: Fly-A-Pet Potion ×6 |
 | 10:41 | **FrostPixel5930**: Crystal Egg ×18 | **rurueirueiieoeo**: Ride-A-Pet Potion |
 | 10:41 | **Tiltedtyler2012**: Temple Friend (R), Alicorn (R), Count Slothula, Skelicorn ×4, Stray Cat Dragon ×2 | **hqapui**: Fly-A-Pet Potion |
@@ -51,9 +54,6 @@ _Updated 2026-12-01 10:41 UTC by the scrape workflow._
 | 10:36 | **SunshineGurl_Yas**: Japanese Snow Fairy (M), Ghostly Cat (N) | **F_BestWw**: Ride-A-Pet Potion |
 | 10:36 | **Wregannn**: Haetyphoon ×9 | **Smileydreamx21**: Strawberry Shortcake Bat Dragon (FR) |
 | 10:36 | **rewpork**: Kiwi Kiwi ×16 | **yulia_12332145**: Fly-A-Pet Potion ×4 |
-| 10:36 | **Zane_0455**: Alpaca (FR), Alpaca ×2, Turtle (FR) | **SaRa654396**: Cryptid (FR) |
-| 10:36 | **Backupdoinky**: Shark Puppy, Matcha Cat, Quokka (M) | **ysaazik_0**: Strawberry Tortle |
-| 10:36 | **0Neizvestnost0**: Christmas Pudding Pup (NFR), Dango Penguins (NFR), Latte Kitsune (NR), Bunny Swirl (MFR), Arctic Fox (R) ×2, Mr. Whiskerpips, White Amazon (R) | **nuggets0162**: Fairy Bat Dragon (NFR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
