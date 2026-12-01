@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-01 23:01 UTC by the scrape workflow._
+_Updated 2026-12-01 23:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-01 23:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 21 | 76,566 | 2026-12-01T23:00 |
-| elve | 21 | 36,870 | 2026-12-01T23:01 |
+| amvgg | 21 | 77,122 | 2026-12-01T23:11 |
+| elve | 21 | 37,721 | 2026-12-01T23:10 |
 
-## AMVGG completed trades: 96,683 total
+## AMVGG completed trades: 96,725 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-01 | 4,088 |
+| 2026-12-01 | 4,130 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
 | 2026-11-28 | 6,485 |
@@ -39,21 +39,21 @@ _Updated 2026-12-01 23:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:55 | **ch4rdmar1ex**: Chihuahua ×2, Blossom Snake | **iiellysw**: Candyfloss Mega Neon Paint |
-| 22:55 | **Xxskibidy67**: Evil Unicorn (FR) | **2creme1sucre**: Candicorn (NFR), Goose (FR), Siamese Cat (FR) |
-| 22:55 | **j_xyzz**: Albino Bat (MFR) | **itz_emj1**: Ride-A-Pet Potion ×10 |
-| 22:55 | **C0xrbin**: Cow (FR) ×2, Tiny Wings | **elvqann**: Ice Cream Hermit Crab (NFR), Chocolate Dutch Guinea Pig (N) ×2, Dodo (NFR), Ram (N), French Bulldog (N), Snow Owl (NFR), Pretty Pony (NR), Alicorn (MR), Mochi Meow (MR), Cobra (NFR), Field Mouse (R), Cake Friend (N), Hare, Burger Bear (N), Waffle Wyrm (M), Gingerbread Reindeer (N), Fallow Deer |
-| 22:55 | **Phoenix_Goddess0**: Kitsune (FR) | **Yupiterd**: Fly-A-Pet Potion |
-| 22:55 | **aqtherss**: German Shepherd (MFR) | **Ami_IAN3**: Guardian Lion (MFR), Fly-A-Pet Potion, 2025 Birthday Butterfly (M) |
-| 22:55 | **acc3m_400**: Haetyphoon ×18 | **leftmyhoodie**: Honey Badger (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 22:55 | **GraysonFrostHawk89**: Mermicorn (NFR), 2022 Birthday Party Hat, Ride-A-Pet Potion | **acc3m_400**: Haetyphoon ×18 |
-| 22:55 | **acc3m_400**: Haetyphoon ×14 | **marchthenewest**: Copycat (MFR) |
-| 22:55 | **acc3m_400**: Haetyphoon ×7 | **Xxshad0wf0xxX**: Strawberry Shortcake Bat Dragon (FR) |
-| 22:55 | **nicolasGNG432**: Ice Cream Cone Hat, Arctic Dusk Dragon | **acc3m_400**: Haetyphoon ×2 |
-| 22:55 | **Dasha1_Star**: Kangaroo (R) | **helloiam_spongebob**: Pig (FR), Pink Cat (R) |
-| 22:55 | **anutik_awesome**: Ride-A-Pet Potion ×2 | **Kir4kaa**: Pet Handler Pro Certificate |
-| 22:55 | **hearts4evan**: Hedgehog (FR) | **Abiamylou**: Arctic Reindeer (FR), Candicorn (FR), Arctic Fox (FR) |
-| 22:55 | **Amy_LazyMaybe**: Munchkin Cat, Kitty Bat (MR) | **Computerdude127**: Candicorn (R) |
+| 23:11 | **fwthaclout**: Evil Unicorn (FR), Cow (NFR) ×2, Turtle (FR) | **cheekuisdabest**: Frost Dragon (FR) |
+| 23:11 | **minismudgepanda**: Black Chow-Chow, Fly-A-Pet Potion | **Mcdonaldsofaustralia**: Alley Cat |
+| 23:11 | **kzu823**: Turtle (NFR) | **auralxqr**: Arctic Reindeer (FR) |
+| 23:11 | **leftmyhoodie**: Haetyphoon ×17 | **KnifeonKeys**: Hare (MFR), Golden Chow-Chow (MFR), French Bulldog (MFR) |
+| 23:11 | **Katarinamartino**: Chimera (NR) | **only4_tt**: Moose Calf |
+| 23:11 | **CUP1DSFRI3ND**: Giraffe (FR), Siamese Cat (R), Propeller Hat | **lxcidvst**: Cryptid (NFR), Dragonfruit Fox (MFR), Water Rabbit (MFR), Giant Anteater (N), Unicorn Horn, 2022 Birthday Cake, Tiny Wings ×2, Sugar Glider |
+| 23:11 | **Vesailll**: T-Rex (NFR) | **Yumi_Rose8**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 23:11 | **Reasouru**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (R), Jester Dragon | **Blum_Anifer**: Hedgehog |
+| 23:11 | **Dxv1ls_Workxr**: French Bulldog (MFR) | **luvnxt**: Unicorn Horn |
+| 23:11 | **know_iknowmyabc**: Cryptid (FR), Pancake Stack, Banana Hat | **ayiobwae**: Alpaca (NFR) |
+| 23:11 | **OleksandrTheDev**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **detective_emilly**: Arctic Dusk Dragon (FR) |
+| 23:11 | **exlopal**: Alpaca | **zombiebrain_bleh**: 2022 Birthday Cupcake Shoes, Tiny Wings, Burger Boots |
+| 23:11 | **Omar2002548**: Arctic Dusk Dragon | **KBAC_KOLA0**: Cactus Friend (N) |
+| 23:06 | **addmysecondaccount**: Pain au Chat, Classic Trade Stand, Chihuahua | **lovedmanuws**: Ride-A-Pet Potion |
+| 23:06 | **vxm4rz**: Balloon Unicorn (NFR) | **rayo2018r**: Owl (FR) ×2, Parrot (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
