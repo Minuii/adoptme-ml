@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 13:46 UTC by the scrape workflow._
+_Updated 2026-12-02 13:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 13:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 91,701 | 2026-12-02T13:45 |
-| elve | 22 | 78,324 | 2026-12-02T13:46 |
+| amvgg | 22 | 92,269 | 2026-12-02T13:56 |
+| elve | 22 | 79,163 | 2026-12-02T13:55 |
 
-## AMVGG completed trades: 98,885 total
+## AMVGG completed trades: 98,920 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 2,054 |
+| 2026-12-02 | 2,089 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 13:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:45 | **dinner_bfisher568**: Puffin (MFR) | **Vyxelloria**: Munchkin Cat (MFR) |
-| 13:45 | **wa0yss**: African Wild Dog (FR) | **alinka_lobabklna**: Hot Doggo (FR), Goose (R), Cow (R), Elephant (FR), Siamese Cat (FR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×3 |
-| 13:45 | **2016q123**: Strawberry Shortcake Bat Dragon (FR) | **Vyxelloria**: Rainbow Maker |
-| 13:45 | **Bacontop1of100**: Strawberry Shortcake Bat Dragon (FR) | **Vyxelloria**: Rainbow Maker |
-| 13:45 | **forthorizon2345**: Cold Cube (N), Diamond Unicorn (R), Lunar Moon Bear, Chameleon, Chihuahua ×2 | **finik4901**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 13:45 | **floatiinqz**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×2 | **tsitp_secret**: Fairy Bat Dragon (FR), Frost Unicorn |
-| 13:45 | **funbunicake**: Owl (FR) | **chaecherie**: Balloon Unicorn (FR), Halo |
-| 13:45 | **Blossomgloooom**: Pancake Stack, Armadillo (MR) | **AthenaxXxliyen**: Spring Bunny Hood |
-| 13:45 | **prorabik_krytou**: Parrot (FR), Pupcicle (N), Persian Cat (M), Bunny Swirl, Karate Gorilla, General Sheepdog, General Sheepdog (N), Guardian Lion (R) | **0MsEvil**: Blazing Lion (FR), Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR) |
-| 13:45 | **Rint0ru**: Tiny Wings, Fly-A-Pet Potion, Amethyst Skies Mega Neon Paint | **Yasaas13**: 2022 Birthday Party Horn |
-| 13:45 | **megasupper_profi**: Evil Unicorn (NFR), Kangaroo (FR), Ride-A-Pet Potion | **Ems090311**: Owl (FR) |
-| 13:36 | **RyukkHolder**: Frost Unicorn (FR) | **Aaaassaas64**: Candicorn (FR), Pancake Stack, Ride-A-Pet Potion |
-| 13:36 | **jeongbread**: Mini Pig (FR), Chocolate Dutch Guinea Pig | **amvggaltaccxox**: Strawberry Shortcake Bat Dragon (FR) |
-| 13:36 | **auiciq_isp**: Toaster Hat | **Patiaa2**: Bunny Swirl (M) |
-| 13:36 | **XiaoFaye1433**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion | **Sofia7432b**: Candyfloss Chick (FR) |
+| 13:56 | **eifjrjjdcidu**: Strawberry Tortle ×2 | **prorabik_krytou**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion |
+| 13:56 | **renecyx**: Ride-A-Pet Potion | **kqlaxz**: Stray Cat Dragon ×10 |
+| 13:56 | **Grace123jpol7**: Turtle (NFR), Harp Seal (MFR), Dragonfruit Fox ×16 | **daran_waren**: Cryptid (FR) |
+| 13:56 | **Wasguckstdutd**: Retired Egg ×3 | **BrianaMeyer50**: Beaver (N) |
+| 13:56 | **sjkshwiei**: Fly-A-Pet Potion, Ride-A-Pet Potion | **shainikss**: Dragonfruit Fox (FR) |
+| 13:56 | **Katty12101**: Fly-A-Pet Potion, Ride-A-Pet Potion | **sabisca04**: Corn Doggo (FR) |
+| 13:56 | **Rtifjgkdclka**: Many Mackerel | **FadedG_G**: Ride-A-Pet Potion ×5 |
+| 13:56 | **Xnixht**: Chihuahua (N), Pro Ghost Blaster | **zfjsfitst55**: Fly-A-Pet Potion |
+| 13:56 | **Skellqus**: Dragonfruit Fox ×3 | **nikysha009**: Christmas Pudding Pup (R) |
+| 13:56 | **Tiktak6803**: Sushi Penguin (F), Skelicorn (N) | **Nasterfay**: T-Rex (R) |
+| 13:56 | **ylyzacanete**: Candicorn (R) | **Pikmi228205**: Arctic Dusk Dragon (NFR), Fly-A-Pet Potion ×2 |
+| 13:56 | **hdhvsjosh**: Ride-A-Pet Potion ×2 | **dababis35**: Brachiosaurus (M) |
+| 13:56 | **madara123ee**: Kangaroo (FR) | **pillyboiintown**: Jester Dragon (NFR) |
+| 13:56 | **jam0khurt**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion | **Literally_5555**: Munchkin Cat |
+| 13:56 | **Thebossoflaughter**: Pupcicle | **amvlttlefawn**: Crystal Egg ×9 |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
