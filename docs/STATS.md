@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 17:41 UTC by the scrape workflow._
+_Updated 2026-12-02 17:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 17:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 106,478 | 2026-12-02T17:41 |
-| elve | 22 | 93,061 | 2026-12-02T17:40 |
+| amvgg | 22 | 106,725 | 2026-12-02T17:45 |
+| elve | 22 | 93,126 | 2026-12-02T17:46 |
 
-## AMVGG completed trades: 99,773 total
+## AMVGG completed trades: 99,776 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 2,942 |
+| 2026-12-02 | 2,945 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,9 @@ _Updated 2026-12-02 17:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 17:45 | **meow_Bnaa**: Clover Cow (N) | **Olimp090**: Ride-A-Pet Potion |
+| 17:45 | **meow_Bnaa**: Ride-A-Pet Potion | **qwzyen**: Hamster (R), Hamster |
+| 17:45 | **Eris_BiggestFan**: Pancake Stack | **Xily_cerise**: Alley Cat |
 | 17:41 | **hearltea**: Sugar Glider (FR), Fly-A-Pet Potion ×2 | **mankaccmiraevb13**: Unicorn Horn, Tiny Wings |
 | 17:41 | **disapp6ar**: Haetyphoon (M), Ride-A-Pet Potion | **xo1qn**: Mini Pig (NFR) |
 | 17:41 | **flower_1851**: Turtle (NFR), Turtle (FR) ×2, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Scentoftea**: Evil Unicorn (FR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-02 17:41 UTC by the scrape workflow._
 | 17:41 | **pinkslime12345678**: Snowball Pug (M) | **C0xrbin**: Skelicorn (MFR) |
 | 17:41 | **LaDino_1002**: Panda Pal, Pumpkin Stroller | **shahdgamerwc**: Glider |
 | 17:41 | **TheGamerNoob555Xd**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion | **narasha34de**: Turtle (FR) |
-| 17:41 | **chiefkeezzf**: Little Lamb (M), Jacobin Pigeon (M), Stygian Owl (M) | **h4_cd**: Pet Handler Pro Certificate |
-| 17:41 | **Katrinaisthebest4**: Cabbit (FR), Siamese Cat (NR), Alley Cat (NFR), Mini Pig (FR), Cow (FR) | **akoyhatdog2**: Balloon Unicorn (FR) |
-| 17:41 | **sebastien_bg2020**: Siamese Cat (R), Ride-A-Pet Potion, Hoverboard, Palanquin Stroller | **Julia433_01**: Turtle (FR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
