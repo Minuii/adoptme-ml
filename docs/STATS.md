@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 11:01 UTC by the scrape workflow._
+_Updated 2026-12-02 11:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 11:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 82,747 | 2026-12-02T11:00 |
-| elve | 22 | 69,082 | 2026-12-02T11:01 |
+| amvgg | 22 | 83,310 | 2026-12-02T11:11 |
+| elve | 22 | 69,813 | 2026-12-02T11:10 |
 
-## AMVGG completed trades: 98,341 total
+## AMVGG completed trades: 98,355 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,510 |
+| 2026-12-02 | 1,524 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 11:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:11 | **kworixx**: Arctic Fox (FR), Arctic Fox, Ballet Swan (N), Lava Dragon (FR), Golden Ladybug (NFR), Aestus (FR), Dracula Parrot (MFR), Jester Dragon (R), Cow (FR), Copycat, Elf Hat, Fly-A-Pet Potion | **IamGenesis11**: Orchid Butterfly (FR) |
+| 11:11 | **Yupiterd**: Dragon ×2, Huntsman Robin, Purrowl ×6, Skelicorn ×2 | **GirinMin_gg**: Ride-A-Pet Potion |
+| 11:11 | **tr4d3s_adoptnew**: Toaster Hat | **HaiiTchteru**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 |
+| 11:11 | **Itzz_Leonie453**: Fairy Bat Dragon (FR) | **EGG130820**: Sugar Glider (FR) |
+| 11:11 | **RobloxDevolober**: Fairy Bat Dragon (FR), Haetyphoon, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **AliceAvokadi**: Goose (FR) |
+| 11:11 | **Isusycydooqjs**: Chocolate Chip Bat Dragon (FR) | **nortonzBoxers**: Mini Pig (FR) |
+| 11:11 | **S1LVER_1ight**: Cow (FR) | **theogriffn1**: Arctic Dusk Dragon (NFR), Rose Dragon (NFR) |
+| 11:11 | **kecoze**: Cow (FR) | **Lekssa**: Fly-A-Pet Potion ×18 |
+| 11:11 | **SiamsKt**: Turtle (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **ii_aldrin20**: Peppermint Penguin (FR) |
+| 11:11 | **adoptmefanqwerty1**: Ride-A-Pet Potion, Pet Handler Pro Certificate | **The_HoaNix**: Diamond Amazon |
+| 11:11 | **jaredxplayzzaltacc**: Goat (NFR), Elf Hat, Fly-A-Pet Potion | **Lim_Mellon**: Goose |
+| 11:11 | **luvyerh**: Cow (FR) | **andrii911706**: Pig (R) ×2, Pig, Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Dragon ×3 |
+| 11:06 | **kica55**: Ride-A-Pet Potion | **Rainbow_kitty5050**: Magic House Door |
+| 11:06 | **TMDung20**: Strawberry Shortcake Bat Dragon (NFR), Chicken (NFR) | **bbddppo78**: Evil Unicorn (FR) |
 | 11:00 | **You_kwin666**: Strawberry Shortcake Bat Dragon (FR) | **peppeRBXx**: Cow (FR), Ride-A-Pet Potion ×3, Electric Hornet (N), Oakee Wizard (N), Gumball Caterpillar (N), Crystal Egg ×2, Frozen Penguin (N) |
-| 11:00 | **annoying9310**: Ride-A-Pet Potion ×2 | **SomeoneStoleMyChance**: Corn Doggo |
-| 11:00 | **p9ssessed**: Toaster Hat | **4rteemis**: Cozy Cabin |
-| 11:00 | **Polinamasha123**: Pirate Hat, Police Cap | **jkha7**: Ride-A-Pet Potion |
-| 11:00 | **Anelchik_i**: Turtle (NFR), Turtle (FR) | **flower_1851**: Cow (NFR) |
-| 11:00 | **Filbertkanesha**: Yule Log Dog (R), Monkey (MFR) | **Stormy_303**: Wolf (N), Harp Seal, Red Dutch Guinea Pig |
-| 11:00 | **RobloxIsLif3z**: Cheetah (R), Albino Bat, Count Slothula | **Rotten_m34**: Jousting Horse |
-| 11:00 | **RobloxIsLif3z**: Fly-A-Pet Potion | **Qu33nDQCrimsonO19932**: Hooray ×3 |
-| 11:00 | **RobloxIsLif3z**: Ride-A-Pet Potion | **Qu33nDQCrimsonO19932**: Hooray ×2 |
-| 11:00 | **Lexi_31825**: Ride-A-Pet Potion ×5 | **zeinsyu**: Spring Bunny Hood |
-| 11:00 | **Pebble_llShelly**: Cow (FR), Ride-A-Pet Potion | **223VHFTY**: Strawberry Shortcake Bat Dragon (FR) |
-| 11:00 | **femaIetoji**: 2022 Birthday Party Hat | **XAxelX88**: 2022 Birthday Cake |
-| 11:00 | **femaIetoji**: Goose | **Lda280**: Cherry-On-Top |
-| 11:00 | **zombiebrain_bleh**: Rainbow Maker, Halo, Cherry-On-Top, Goose, Hamster (MR), Burger Boots | **femaIetoji**: Border Collie (MFR) |
-| 11:00 | **1kweezzee**: Oakee Wizard (N), Fire Stallion (N) | **mindflaree**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
