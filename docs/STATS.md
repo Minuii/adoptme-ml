@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 21:41 UTC by the scrape workflow._
+_Updated 2026-12-02 21:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 21:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 119,775 | 2026-12-02T21:41 |
-| elve | 22 | 107,250 | 2026-12-02T21:40 |
+| amvgg | 22 | 119,987 | 2026-12-02T21:45 |
+| elve | 22 | 107,297 | 2026-12-02T21:46 |
 
-## AMVGG completed trades: 100,677 total
+## AMVGG completed trades: 100,703 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 3,846 |
+| 2026-12-02 | 3,872 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 21:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:41 | **heeseungspookie**: Crow (FR), Lion, Corn Doggo (R) | **nas2007thebest**: Parrot (FR) |
-| 21:41 | **mariasnezinka**: Binturong (N) | **SpinsStars_8**: Ride-A-Pet Potion ×3 |
-| 21:41 | **Alisjdfhh**: Peppermint Penguin (NFR) | **departedlifecrisis**: Strawberry Tortle, Siamese Cat, Kangaroo (FR), 2022 Birthday Party Hat, Peppermint Penguin (FR) |
-| 21:36 | **Jana_tpx4**: Boohoo (M), Pupcake (R), Strawberry Shortcake Ducky (N) | **Kamila_33309**: Moose Calf (R) |
-| 21:36 | **Isevyra**: Crow (NFR), Prismatic Butterfly (NR) | **Ems090311**: Evil Unicorn (NFR), Crow (FR), Moonbeam Peacock |
-| 21:36 | **bazuka4876**: Tegu (M), Poodle (M), Rubber Ducky (M), Water Opossum (M) | **Leviodas**: Fly-A-Pet Potion |
-| 21:36 | **reserbadong2**: Frost Dragon (FR) | **CuddleCraver**: Amethyst Penguin (FR), Parrot (FR) |
-| 21:36 | **baby_brooke2007ban**: Kiwi Kiwi, Hooray | **McLovin_SuperLoser**: Ride-A-Pet Potion |
-| 21:36 | **Rose1616160**: Pet Handler Pro Certificate | **Devilss2010**: Ice Golem (R) |
-| 21:36 | **Rodrigoqj510**: Black Panther, Gargoyle | **l_i8ra7**: Fly-A-Pet Potion |
-| 21:36 | **PixiePawsTrade**: Haetyphoon ×8 | **Floraheartzu**: Strawberry Shortcake Bat Dragon (FR) |
-| 21:36 | **Max_C0r3**: Fairy Bat Dragon (FR) | **Adoptmestocks3000**: Turtle (FR) |
-| 21:36 | **xxxxproxxxx5500**: Copycat | **Adoptmestocks3000**: Lava Dragon (FR) |
-| 21:36 | **Aguiemiliano6**: Fairy Bat Dragon (FR) | **Papitascongaseosa_xD**: Royal Mistletroll (R), Harp Seal (N), Mushroom Friend (NR) |
-| 21:36 | **Frdvhev**: Owl (FR), Parrot (NFR) ×2, Haetae (FR), Mini Pig (NFR), Mini Pig (R), Cow (R), Fairy Bat Dragon (FR) ×3, Fairy Bat Dragon (R), Elephant (R), Arctic Fox (FR) | **akzoad**: Frost Dragon (MFR) |
+| 21:45 | **chapa4ka579**: Halloween White Skeleton Dog ×8 | **the3reveng**: Fly-A-Pet Potion |
+| 21:45 | **Cringeman481**: Christmas Pudding Pup | **bablonek11**: Fallow Deer |
+| 21:45 | **D8RYY**: Haetae (FR) | **l3illysmania**: Robo Dog (MFR), Snowball Pet (MFR), Irish Elk (MFR) |
+| 21:45 | **Pidilypops2nd**: Werewolf (R), Goat | **QUliaka**: Latte Kitsune (NFR), Ice Cream Hermit Crab (NFR) |
+| 21:45 | **trezehel**: Haetyphoon, Burger Bear (NR), Bunny Swirl, Chihuahua, Ermine, Cotton Candy Hat | **dioopiooo**: Tiny Wings |
+| 21:45 | **JuhGodness**: Apple Owl, Purrowl, Granny Wolf | **meowyippee3001**: Catte |
+| 21:45 | **Mosh13mash**: Alpaca, Cherry-On-Top ×2, Turtle (FR), Kangaroo (FR), Alley Cat (NR), Fly-A-Pet Potion, Ride-A-Pet Potion | **zarmeowz**: Haetae (FR), Unicorn Horn |
+| 21:45 | **artem_rbz18**: Fly-A-Pet Potion ×3 | **yeetimaheadout7**: Frost Fury (FR) |
+| 21:45 | **Skuppetov02**: Guardian Lion (R) | **Jorge4985**: Ride-A-Pet Potion |
+| 21:45 | **lunicorncookies**: Paint Sealer ×17, Cracked Egg | **cherry_blast2**: Ride-A-Pet Potion |
+| 21:45 | **mudleman999**: Bush Elephant (MFR) | **4qbxania**: Owl (FR) |
+| 21:45 | **lilmlp**: Ride-A-Pet Potion ×10 | **TrishLikeFish9907**: Dragonfruit Fox (N) |
+| 21:45 | **Skuppetov02**: Turkey | **0742939**: Fly-A-Pet Potion |
+| 21:45 | **fwaiza**: Jester Dragon, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×14 | **LiekeLuvsWillow**: Fairy Bat Dragon (FR) |
+| 21:45 | **chiefkeezzf**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **lollipopleah7861**: Alicorn (MFR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
