@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 15:31 UTC by the scrape workflow._
+_Updated 2026-12-02 15:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 15:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 97,714 | 2026-12-02T15:30 |
-| elve | 22 | 84,532 | 2026-12-02T15:31 |
+| amvgg | 22 | 98,285 | 2026-12-02T15:41 |
+| elve | 22 | 85,440 | 2026-12-02T15:40 |
 
-## AMVGG completed trades: 99,267 total
+## AMVGG completed trades: 99,328 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 2,436 |
+| 2026-12-02 | 2,497 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 15:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:30 | **Jacks0nN30nBuild3r**: Count Slothula (MFR), Count Slothula (MR), Chihuahua, Count Slothula | **kaien12322**: Tilcayo |
-| 15:30 | **shimotheseal**: Lion Cub ×3, Ice Cream Hermit Crab ×2, Harp Seal ×2, Hare, Blue Butterfly Wings, Jade Moth Wings | **2000sidol**: Cabbit |
-| 15:30 | **Jacks0nN30nBuild3r**: Halloween Golden Mummy Cat, Chihuahua, Candy Cane Snail, Royal Fairytale Egg, Ant (M), Hooray Pink Mega Neon Paint | **LYIZA_1976**: Ride-A-Pet Potion |
-| 15:30 | **TTZombeymaudado**: Pet Handler Pro Certificate, 2x Bucks Potion, Retired Egg ×16 | **soda_rew5**: Scarecrow Horse (M) |
-| 15:30 | **meliodas123e0e**: Water Moon Bear | **obvits_asianaa**: Black Moon Bear |
-| 15:30 | **bless77777**: Elephant (FR), Albino Monkey (R), Golden Griffin (MFR), Onza (MR), River Otter (MR), 2026 Birthday Butterfly (M), Pilot Gull (M), Fly-A-Pet Potion ×2, Stray Cat Dragon (N), Purrowl (N), Karate Gorilla (R), Momma Moose | **CELKAPOPKA**: Candicorn (NFR) |
-| 15:30 | **rBx_SnOWl**: Ride-A-Pet Potion ×11, Fly-A-Pet Potion | **VvK1e**: Munchkin Cat (FR) |
-| 15:30 | **Heartedfll**: Prismatic Butterfly (M) | **D8RYY**: Turtle (FR) |
-| 15:30 | **clumsibunsi**: Sushi Penguin | **Pferdemeadchen123**: Cherry Blossom Flower Sticker ×18 |
-| 15:30 | **FastestNeon**: Siamese Cat (M) ×2 | **hanb3ki**: Frost Dragon (FR) |
-| 15:30 | **Yasaas13**: Rainbow Maker, Tiny Wings | **Sonya73p**: Unicorn Horn ×2, Halo |
-| 15:30 | **artem_rbz18**: Fly-A-Pet Potion ×7 | **KeNry_As2**: Crocodile (FR) |
-| 15:30 | **Holauwusoyley**: Yule Log Dog (MFR), Kitty Bat (M) | **xio_alt6767**: Dango Penguins (MFR) |
-| 15:30 | **SolevaiTvar**: Fly-A-Pet Potion ×6 | **AzamatR11**: Ride-A-Pet Potion ×11 |
-| 15:30 | **alttkz07**: Frost Unicorn (FR), Ride-A-Pet Potion ×7 | **Adoptmestocks3000**: Fairy Bat Dragon (FR) |
+| 15:41 | **lovesoursweet**: Fly-A-Pet Potion ×3 | **Just_Mattluo**: Unicorn (NFR) |
+| 15:41 | **love_cat6242**: Ride-A-Pet Potion ×2, Gemstone Egg | **nikysha009**: Dragonfruit Fox |
+| 15:41 | **rurueirueiieoeo**: Fly-A-Pet Potion | **Bekhan_omg**: Mummy Spider (M), Caramelgeist (M), Magic House Door |
+| 15:41 | **sunflower103512**: Turtle (R), Ram (NFR) | **pjpjash**: Fairy Bat Dragon (FR), Unicorn, White Chef Hat |
+| 15:41 | **asi_kurdin2010**: Chocolate Chip Bat Dragon (FR) | **EGG130820**: Peppermint Penguin (FR) |
+| 15:41 | **megasupper_profi**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×3, Pet Handler Pro Certificate ×2 | **azxpredxtorn**: Unicorn (MFR) |
+| 15:41 | **UmmBakrAlCali**: Pet Handler Pro Certificate | **ispilledmygut**: Alley Cat |
+| 15:41 | **bhiibhv**: Fly-A-Pet Potion, Corgi (N) | **ApexPrime09**: Ride-A-Pet Potion ×2 |
+| 15:41 | **eclipty5**: Toaster Hat | **TANSKlN**: Pet Handler Pro Certificate ×3 |
+| 15:41 | **BMWSHKA666**: Unicorn Stroller | **polinalollipolly**: Fly-A-Pet Potion |
+| 15:41 | **lov3inz**: Turtle (NFR), Copycat (NFR), Great Pyrenees (M), Ride-A-Pet Potion | **TANSKlN**: Cow (NFR) |
+| 15:41 | **Ryukyu7336**: Goat (MFR) | **bubbleaxolot**: Cryptid (FR) |
+| 15:41 | **kita_karamelka**: Cow (FR) | **maxwertaq**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
+| 15:36 | **puchainela77**: Haetyphoon ×17, Fly-A-Pet Potion | **astarlingss**: Haetyphoon (MFR) |
+| 15:36 | **v6mpireeee**: Kangaroo (FR), Fly-A-Pet Potion ×7, Ride-A-Pet Potion, Fossil Egg | **fara_garant**: Cow (FR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
