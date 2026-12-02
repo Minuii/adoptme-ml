@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 18:01 UTC by the scrape workflow._
+_Updated 2026-12-02 18:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 18:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 107,706 | 2026-12-02T18:00 |
-| elve | 22 | 94,113 | 2026-12-02T18:01 |
+| amvgg | 22 | 108,272 | 2026-12-02T18:11 |
+| elve | 22 | 94,941 | 2026-12-02T18:10 |
 
-## AMVGG completed trades: 99,821 total
+## AMVGG completed trades: 99,902 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 2,990 |
+| 2026-12-02 | 3,071 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 18:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:00 | **CC_CreepyClown11**: Strawberry Tortle (R), Alpaca (FR) | **quesidella**: Arctic Reindeer (FR) |
-| 18:00 | **ApexPrime09**: Cow (FR), Turtle (FR), Hot Doggo (R) ×2, Munchkin Cat (NR), Siamese Cat, Pink Cat (FR), Pig (FR), Cerberus (NFR) | **Dimash_bash**: Owl (FR) |
-| 18:00 | **hauntingmiq**: Stray Cat Dragon (M) | **chocolatebunny_14**: Tea Party Chair |
-| 17:56 | **Slim3_Inf3rno583**: Ballet Swan (MFR), Sugar Glider (R) | **xmikaeq**: Turtle (MFR) |
-| 17:56 | **Sasuke01919199**: Munchkin Cat (MFR), 2022 Birthday Cake, Unicorn Horn, Turtle (FR) | **xmikaeq**: Crow (FR) |
-| 17:56 | **fallfashionn**: Siamese Cat (FR) | **Caliscat22**: Ghost Dog (MFR), Jumpscare |
-| 17:56 | **iiStrxwberrxs**: Rubber Ducky (M) ×3 | **MNSATO_CAH**: Ride-A-Pet Potion |
-| 17:56 | **ALTACCOUNTTT435**: Crystal Egg ×15 | **Presentformery**: Ride-A-Pet Potion |
-| 17:56 | **uandmeforever8**: Undead Jousting Horse (MFR), Cow (NFR), Rainbow Maker, Alpaca (FR), Alpaca (R), Cow (FR), Cow (R), Siamese Cat (NFR), Goose (FR), Pet Handler Pro Certificate ×2, Ride-A-Pet Potion ×2 | **Cherryblossom_01580**: Bat Dragon (FR) |
-| 17:56 | **Lapiseroch2**: Turtle (R) | **ImNotRealyFishyBlox**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×7, Pet Handler Pro Certificate |
-| 17:56 | **molqrx**: Retired Egg ×4 | **vfiffj574**: Purrowl |
-| 17:56 | **xPaleoStarBirdx**: Cherub Chipmunk (N), Turtle Doves (N), Aye Aye (N), Badger (N), Caramelgeist (N), Purrowl (N), Diamond Griffin | **maechkat**: Ride-A-Pet Potion |
-| 17:51 | **avokado_6001**: Ride-A-Pet Potion | **no_namebns06**: Crystal Egg ×18 |
-| 17:51 | **lera5132**: Strawberry Tortle | **OscarSantiss**: Kangaroo (FR) |
-| 17:51 | **carlo_pro28**: Siamese Cat (MFR), Munchkin Cat (NFR), Ice Cream Hermit Crab (MFR), Candicorn, Alpaca (R) | **MHE_HOPMg92**: Frost Dragon (FR) |
+| 18:11 | **jayjay080309**: Evil Unicorn, Alpaca, Sugar Glider (R), Grim Dragon (R) | **feloniesz**: Balloon Unicorn (FR) |
+| 18:11 | **antinarqi**: Fairy Bat Dragon (FR), Fly-A-Pet Potion ×2 | **Sebasti_Xb**: Cabbit (FR) |
+| 18:11 | **Jazzaweena**: Frost Dragon (FR) | **MaxSpeeeed**: Owl (FR), Dalmatian (FR) |
+| 18:11 | **abscbngma123456**: Crystal Egg ×18 | **KennedyHilfiger**: Ride-A-Pet Potion |
+| 18:11 | **ADOPMEBAT5**: Cryptid (FR), Cow (FR), Turtle (FR) | **NomZixxx**: Parrot (FR) |
+| 18:11 | **Klaysi_flayra**: Eggnog Dog, Partridge, Mirai Moth, Rice Cake Rabbit, Sabertooth | **White_lady201**: Ride-A-Pet Potion |
+| 18:11 | **GiveRxvenAim**: Fly-A-Pet Potion, Choco Penguin | **IUwUHello_FriendUwUI**: Ride-A-Pet Potion ×2 |
+| 18:11 | **anekalubitnaruto**: Turtle (FR), Fly-A-Pet Potion, Peahen | **wwweeeruuu**: Cabbit |
+| 18:11 | **IIuvbr**: Crystal Egg ×15 | **shi1vyr**: Hooray Pink Mega Neon Paint |
+| 18:11 | **Beusooll**: Ride-A-Pet Potion | **maxwertaq**: Goldhorn (R) |
+| 18:11 | **PowersMia2955**: Cabbit (MFR), Rainbow Maker, Royal Palace Spaniel (MFR), Warthog (MR), Tuxedo Cat (R), Cotton Candy Hat | **510478**: Alpaca (MFR) |
+| 18:11 | **frozenVIK**: Biodome Home | **Moljpoy**: Fly-A-Pet Potion, Ride-A-Pet Potion, Hooray |
+| 18:11 | **Koshka_unicore**: Ride-A-Pet Potion ×2 | **AzamatR11**: Fly-A-Pet Potion, Little Lamb, Cracked Egg ×2 |
+| 18:11 | **Laktozik1**: Blue Boohoo Mega Neon Paint | **nokia23pop**: Admin Abuse Egg ×18 |
+| 18:11 | **Alexmaster0077**: Peahen (NFR), Mochi Meow (M) | **NoobToNorthernLands**: Matcha Cat |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
