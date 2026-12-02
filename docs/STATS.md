@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 15:16 UTC by the scrape workflow._
+_Updated 2026-12-02 15:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 15:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 96,828 | 2026-12-02T15:15 |
-| elve | 22 | 83,633 | 2026-12-02T15:15 |
+| amvgg | 22 | 97,431 | 2026-12-02T15:25 |
+| elve | 22 | 84,462 | 2026-12-02T15:25 |
 
-## AMVGG completed trades: 99,223 total
+## AMVGG completed trades: 99,237 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 2,392 |
+| 2026-12-02 | 2,406 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 15:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 15:25 | **Itzmeallieunicorn23**: Ride-A-Pet Potion ×18 | **Mashka02015**: Kangaroo (FR) |
+| 15:25 | **danilxxx06_pop**: Ancient Dragon, Golden Griffin, Bee (N), Three Blind Mice, Little Lamb ×3, Magma Snail, Stitches (N) | **joker7_77**: Ride-A-Pet Potion |
+| 15:25 | **Nbcgxttdxf**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
+| 15:25 | **carlo_pro28**: African Wild Dog (FR), Toaster Hat | **eclipty5**: Siamese Cat (MFR), Munchkin Cat (NFR) |
+| 15:25 | **c_ischeese**: Zebra ×6 | **Unique_BunBunHeart**: Zebra (N) |
+| 15:25 | **Ebanko_rblx**: Dango Penguins, Ride-A-Pet Potion | **cinnamonndoll**: Dragonfruit Fox (FR) |
+| 15:25 | **jikipikil**: Fly-A-Pet Potion | **vikis_rbeix**: Pet Handler Pro Certificate |
+| 15:25 | **Amvgg_2357**: Diamond Butterfly (FR), Maneki-Neko (NR) | **hill8885**: Monkey King |
+| 15:20 | **Chrysalsky**: Unicorn (MFR) | **bless77777**: Tiny Wings, Fly-A-Pet Potion ×2, River Otter (MR) |
+| 15:20 | **cvrlexx**: Siamese Cat (MFR), Alley Cat (MFR), Latte Kitsune (MFR), Snow Monkey (MFR), Strawberry Shortcake Bat Dragon (FR), Rainbow Maker | **kralbabapro3157**: Monkey King (MFR) |
+| 15:20 | **arseniylolol**: Kangaroo (FR) | **Fracti0us**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
+| 15:20 | **Evecute9123**: Happy Clam (R), Ice Cream Hermit Crab | **VvK1e**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion |
+| 15:20 | **BlockJvBuilderKvRock**: Fly-A-Pet Potion ×7 | **Leshka0304**: Ride-A-Pet Potion ×13 |
+| 15:20 | **xiparo**: Chihuahua ×7 | **Mitsukii_huh**: Fly-A-Pet Potion |
 | 15:15 | **Cosmo_syx**: Dango Penguins ×2, Ride-A-Pet Potion | **itsxxazra**: Frost Fury (FR) |
-| 15:15 | **dollete_fe1**: Groundhog (R) | **xvczxellaa12**: Owlbear (R) |
-| 15:15 | **xzuwehxd**: Werewolf (FR) | **Adoptmestocks3000**: Fly-A-Pet Potion ×9 |
-| 15:15 | **Leah_newaccnt**: Caelum Cervi (MFR), Ride-A-Pet Potion, Fly-A-Pet Potion | **madislimeg**: Chocolate Dutch Guinea Pig (MFR), Silly Duck (MFR), Wooly Rhino (MFR), Volcanic Rhino (MFR) |
-| 15:15 | **BigMacz66**: Fly-A-Pet Potion ×6 | **Esikiiomuru**: Frostbite Cub (MFR) |
-| 15:15 | **H4ppy_147**: Pupcicle, Unicorn, Count Slothula | **Gabo_XD202**: Fly-A-Pet Potion |
-| 15:15 | **shainikss**: Nautilus (N) | **Gabo_XD202**: Fly-A-Pet Potion |
-| 15:15 | **adoptrade12**: Rhino | **Gabo_XD202**: Fly-A-Pet Potion |
-| 15:15 | **bulbashine**: Diamond Hamster (MFR), Panda (MFR) | **Vqmpstqrry**: Hare (MFR) |
-| 15:15 | **gggpppgggppp1**: Matcha Cat | **Lizzzazaaaaaaa**: Ride-A-Pet Potion ×6 |
-| 15:15 | **Cosmo_syx**: Christmas Pudding Pup (FR) | **Yupiterd**: Arctic Fox |
-| 15:15 | **Alexie_cutes6**: Golden Griffin, Aztec Egg ×4 | **jellofox2009**: Paint Sealer ×5 |
-| 15:15 | **loncher183**: Fly-A-Pet Potion | **starktyi**: Pupcicle (N) |
-| 15:15 | **FrostPixel5930**: Crystal Egg ×18 | **Hosikoooooo**: Ride-A-Pet Potion |
-| 15:15 | **LumDayy**: Fairy Bat Dragon (FR) | **kaori_adopt14**: Fly-A-Pet Potion ×2, Kangaroo (R), Ride-A-Pet Potion ×6, Pupcicle |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
