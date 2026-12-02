@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 07:41 UTC by the scrape workflow._
+_Updated 2026-12-02 07:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 07:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 74,125 | 2026-12-02T07:41 |
-| elve | 22 | 59,052 | 2026-12-02T07:40 |
+| amvgg | 22 | 74,328 | 2026-12-02T07:45 |
+| elve | 22 | 59,118 | 2026-12-02T07:46 |
 
-## AMVGG completed trades: 97,882 total
+## AMVGG completed trades: 97,884 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,051 |
+| 2026-12-02 | 1,053 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,8 @@ _Updated 2026-12-02 07:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:45 | **Auds191102**: Haetyphoon ×16, Great Pyrenees (MFR) | **JasperCJ161**: Haetyphoon (MFR) |
+| 07:45 | **Lekssa**: Fairy Bat Dragon (FR) | **jdjfhfnxk**: Fly-A-Pet Potion ×14 |
 | 07:41 | **clwumsi**: Queen Bee (R), King Bee (R), King Bee | **LovingZayn23**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
 | 07:41 | **neversshy**: Unicorn ×2, Ride-A-Pet Potion ×2 | **LovingZayn23**: Unicorn (NFR) |
 | 07:41 | **Legion_Army15**: Hooray ×4 | **alicelane6**: Fly-A-Pet Potion |
@@ -52,8 +54,6 @@ _Updated 2026-12-02 07:41 UTC by the scrape workflow._
 | 07:41 | **fairyqxfaee**: 2022 Birthday Party Hat, Owlbear (NFR), Spring Bunny Hood, Ride-A-Pet Potion | **maryaltacc_02**: Alley Cat (MFR) |
 | 07:41 | **Rodrigoqj510**: Crow (FR) | **heeseungspookie**: African Wild Dog, Black Panther, Ride-A-Pet Potion ×2 |
 | 07:41 | **AMINO4KA7U**: Pig (FR) | **amvgg_useonly**: Unicorn (FR), Dancing Dragon (FR), Dango Penguins (R), Tree Kangaroo (R) |
-| 07:30 | **Ethernaces**: Stray Cat Dragon ×16 | **Gamerqueen1255**: Ride-A-Pet Potion ×2 |
-| 07:30 | **Robinesmino**: Crystal Egg ×16 | **Over1_thdtopskzstan**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
