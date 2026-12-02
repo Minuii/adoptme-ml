@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 15:26 UTC by the scrape workflow._
+_Updated 2026-12-02 15:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 15:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 97,431 | 2026-12-02T15:25 |
-| elve | 22 | 84,462 | 2026-12-02T15:25 |
+| amvgg | 22 | 97,714 | 2026-12-02T15:30 |
+| elve | 22 | 84,532 | 2026-12-02T15:31 |
 
-## AMVGG completed trades: 99,237 total
+## AMVGG completed trades: 99,267 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 2,406 |
+| 2026-12-02 | 2,436 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 15:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:25 | **Itzmeallieunicorn23**: Ride-A-Pet Potion ×18 | **Mashka02015**: Kangaroo (FR) |
-| 15:25 | **danilxxx06_pop**: Ancient Dragon, Golden Griffin, Bee (N), Three Blind Mice, Little Lamb ×3, Magma Snail, Stitches (N) | **joker7_77**: Ride-A-Pet Potion |
-| 15:25 | **Nbcgxttdxf**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
-| 15:25 | **carlo_pro28**: African Wild Dog (FR), Toaster Hat | **eclipty5**: Siamese Cat (MFR), Munchkin Cat (NFR) |
-| 15:25 | **c_ischeese**: Zebra ×6 | **Unique_BunBunHeart**: Zebra (N) |
-| 15:25 | **Ebanko_rblx**: Dango Penguins, Ride-A-Pet Potion | **cinnamonndoll**: Dragonfruit Fox (FR) |
-| 15:25 | **jikipikil**: Fly-A-Pet Potion | **vikis_rbeix**: Pet Handler Pro Certificate |
-| 15:25 | **Amvgg_2357**: Diamond Butterfly (FR), Maneki-Neko (NR) | **hill8885**: Monkey King |
-| 15:20 | **Chrysalsky**: Unicorn (MFR) | **bless77777**: Tiny Wings, Fly-A-Pet Potion ×2, River Otter (MR) |
-| 15:20 | **cvrlexx**: Siamese Cat (MFR), Alley Cat (MFR), Latte Kitsune (MFR), Snow Monkey (MFR), Strawberry Shortcake Bat Dragon (FR), Rainbow Maker | **kralbabapro3157**: Monkey King (MFR) |
-| 15:20 | **arseniylolol**: Kangaroo (FR) | **Fracti0us**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
-| 15:20 | **Evecute9123**: Happy Clam (R), Ice Cream Hermit Crab | **VvK1e**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion |
-| 15:20 | **BlockJvBuilderKvRock**: Fly-A-Pet Potion ×7 | **Leshka0304**: Ride-A-Pet Potion ×13 |
-| 15:20 | **xiparo**: Chihuahua ×7 | **Mitsukii_huh**: Fly-A-Pet Potion |
-| 15:15 | **Cosmo_syx**: Dango Penguins ×2, Ride-A-Pet Potion | **itsxxazra**: Frost Fury (FR) |
+| 15:30 | **Jacks0nN30nBuild3r**: Count Slothula (MFR), Count Slothula (MR), Chihuahua, Count Slothula | **kaien12322**: Tilcayo |
+| 15:30 | **shimotheseal**: Lion Cub ×3, Ice Cream Hermit Crab ×2, Harp Seal ×2, Hare, Blue Butterfly Wings, Jade Moth Wings | **2000sidol**: Cabbit |
+| 15:30 | **Jacks0nN30nBuild3r**: Halloween Golden Mummy Cat, Chihuahua, Candy Cane Snail, Royal Fairytale Egg, Ant (M), Hooray Pink Mega Neon Paint | **LYIZA_1976**: Ride-A-Pet Potion |
+| 15:30 | **TTZombeymaudado**: Pet Handler Pro Certificate, 2x Bucks Potion, Retired Egg ×16 | **soda_rew5**: Scarecrow Horse (M) |
+| 15:30 | **meliodas123e0e**: Water Moon Bear | **obvits_asianaa**: Black Moon Bear |
+| 15:30 | **bless77777**: Elephant (FR), Albino Monkey (R), Golden Griffin (MFR), Onza (MR), River Otter (MR), 2026 Birthday Butterfly (M), Pilot Gull (M), Fly-A-Pet Potion ×2, Stray Cat Dragon (N), Purrowl (N), Karate Gorilla (R), Momma Moose | **CELKAPOPKA**: Candicorn (NFR) |
+| 15:30 | **rBx_SnOWl**: Ride-A-Pet Potion ×11, Fly-A-Pet Potion | **VvK1e**: Munchkin Cat (FR) |
+| 15:30 | **Heartedfll**: Prismatic Butterfly (M) | **D8RYY**: Turtle (FR) |
+| 15:30 | **clumsibunsi**: Sushi Penguin | **Pferdemeadchen123**: Cherry Blossom Flower Sticker ×18 |
+| 15:30 | **FastestNeon**: Siamese Cat (M) ×2 | **hanb3ki**: Frost Dragon (FR) |
+| 15:30 | **Yasaas13**: Rainbow Maker, Tiny Wings | **Sonya73p**: Unicorn Horn ×2, Halo |
+| 15:30 | **artem_rbz18**: Fly-A-Pet Potion ×7 | **KeNry_As2**: Crocodile (FR) |
+| 15:30 | **Holauwusoyley**: Yule Log Dog (MFR), Kitty Bat (M) | **xio_alt6767**: Dango Penguins (MFR) |
+| 15:30 | **SolevaiTvar**: Fly-A-Pet Potion ×6 | **AzamatR11**: Ride-A-Pet Potion ×11 |
+| 15:30 | **alttkz07**: Frost Unicorn (FR), Ride-A-Pet Potion ×7 | **Adoptmestocks3000**: Fairy Bat Dragon (FR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
