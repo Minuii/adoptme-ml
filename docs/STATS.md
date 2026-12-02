@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 02:46 UTC by the scrape workflow._
+_Updated 2026-12-02 02:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 02:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 62,072 | 2026-12-02T02:45 |
-| elve | 22 | 43,524 | 2026-12-02T02:46 |
+| amvgg | 22 | 62,584 | 2026-12-02T02:55 |
+| elve | 22 | 44,305 | 2026-12-02T02:55 |
 
-## AMVGG completed trades: 97,258 total
+## AMVGG completed trades: 97,289 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 427 |
+| 2026-12-02 | 458 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 02:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:45 | **candyanbin_op**: Ride-A-Pet Potion ×16, Fly-A-Pet Potion | **lkmsdfw**: Kangaroo (FR) |
-| 02:45 | **tokiplayz_omila**: Goose | **Jadameigo**: Lion Cub (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 02:45 | **snoringkai**: Unicorn (NFR), Peach Owl (NR), Kiwi Kiwi (NFR), Halloween Golden Mummy Cat (NFR), White Choccybunny (MFR), Ms. Muffet (MFR), Dragon (NFR), Angus Calf (M), Beluga Whale (NFR), Dragon (NF), Black Tiger (N), Bunny (N), Angus Cow (N), Unicorn Ducky (N), Little Lamb (N) | **CloudyFalconpro4**: Strawberry Tortle |
-| 02:45 | **DuckyMuffinz**: Ride-A-Pet Potion | **LynaticaFan04**: Admin Abuse Egg ×18 |
-| 02:45 | **kalyahlovee**: Ride-A-Pet Potion | **LynaticaFan04**: Crystal Egg ×16 |
-| 02:45 | **themilkeywayz**: Ride-A-Pet Potion | **Hope0904**: Raccoon (N) |
-| 02:45 | **Demon_alternacc**: Border Collie (NFR), Ice Cream Cone Hat | **Jvlausy**: Peppermint Penguin (R), Frost Unicorn (R) |
-| 02:40 | **HGJohnson13**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **reserbadong2**: Turtle (R), Turtle |
-| 02:40 | **lowerbunny**: Fly-A-Pet Potion | **charlz130**: Chicken |
-| 02:40 | **PossiblyBilled369**: Owlbear (NR) | **hopia00**: Unicorn Horn |
-| 02:40 | **CloudAMs**: Crystal Egg ×18 | **lowerbunny**: Ride-A-Pet Potion |
-| 02:40 | **0o0Username0o0**: Bubblegeist (N), Bubblegeist | **Vortex_F1213**: Ride-A-Pet Potion |
-| 02:40 | **KingSantix05**: Shadow Dragon Ducky (NFR), Diamond Egg | **shviksa_V**: Stray Cat Dragon (M) |
-| 02:40 | **apples_oopp1**: Ash Zebra (N), Paint Sealer ×2 | **lovealleycats**: Fly-A-Pet Potion |
-| 02:40 | **leblancc99**: Strawberry Tortle ×2 | **kiki_chen321**: Candicorn (NFR) |
+| 02:55 | **Eltrollinow02010mm**: Strawberry Shortcake Bat Dragon (FR) ×2, Evil Unicorn (FR), Candicorn, Elephant (FR) | **WhiteBoy19**: Owl (FR) |
+| 02:55 | **rainthatxx**: Elephant (NR), Naughty Mistletroll (NR) | **atracttion**: Frost Fury (MFR) |
+| 02:55 | **deltatheranga**: Goose, Mini Pig (R), Ride-A-Pet Potion ×2 | **xxSharkyox**: Rainbow Maker, Kangaroo (R) |
+| 02:55 | **atracttion**: Icy Porcupine (M), Burger Boots | **darkbird300**: Fly-A-Pet Potion |
+| 02:55 | **rhituaIls**: Arctic Reindeer (R) | **zylovesme2**: Latte Kitsune (MFR) |
+| 02:55 | **Theonly_Naomi89**: Balloon Unicorn (FR) | **Violetsrose0**: Cow (NFR) ×2, Jekyll Hydra (R), Spring Bunny Hood, Fly-A-Pet Potion |
+| 02:55 | **cbmelissa**: Ride-A-Pet Potion ×4 | **aabeeyg**: Copycat |
+| 02:55 | **zxl0106**: Ride-A-Pet Potion | **epngle**: Rubber Ducky (M) ×3 |
+| 02:55 | **clalouetciedh**: Dragonfly ×18 | **asfaltoukladchik21**: Ride-A-Pet Potion |
+| 02:55 | **c_ischeese**: Silverback Gorilla | **Lon02lon**: Husky, Panda, Rock Pigeon (N), Bunny Swirl, Happy Duckling, Gecko ×3, Chihuahua |
+| 02:55 | **Liaaa_sukakucing**: Alpaca (MFR) | **stargxldani**: Hot Doggo (MFR), Rain Cloud Hat |
+| 02:55 | **hiyuki_404**: Winged Tiger (FR) | **Princesitasofia979**: Ballet Swan, Hare, Copycat (R), Amethyst Skies Mega Neon Paint |
+| 02:50 | **Sverra**: Haetyphoon, Flash Weasel, Dragonfruit Fox, Pupcicle (N), Stray Cat Dragon (M), Pet Handler Pro Certificate | **leilanigirl1224**: Tilcayo (R) |
+| 02:50 | **NariMarryMee**: Star Sunglasses, Rain Hat | **belleabadoobe**: 2026 Birthday Butterfly (M), Ginger Cat (N) |
+| 02:50 | **Jean_20354**: Bush Elephant (R), Strawberry Tortle (R), Matcha Cat (FR), Fly-A-Pet Potion | **inquireese**: Werewolf (NR), Hooray Pink Mega Neon Paint |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
