@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 10:11 UTC by the scrape workflow._
+_Updated 2026-12-02 10:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 10:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 80,416 | 2026-12-02T10:11 |
-| elve | 22 | 66,496 | 2026-12-02T10:10 |
+| amvgg | 22 | 80,617 | 2026-12-02T10:15 |
+| elve | 22 | 66,515 | 2026-12-02T10:15 |
 
-## AMVGG completed trades: 98,191 total
+## AMVGG completed trades: 98,209 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,360 |
+| 2026-12-02 | 1,378 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 10:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:11 | **ibitehm**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2, Butter Knife | **officsl_n0t**: Toasty Red Panda (M) |
-| 10:11 | **TMDung20**: Strawberry Shortcake Bat Dragon (NFR), Pain au Chat (M) | **mommy_oni0623**: Evil Unicorn (FR) |
-| 10:11 | **SupremeChipmunkKing**: Giant Panda (FR), Husky (MFR), Leopard Shark (M), 2022 Birthday Cake, Bush Elephant (FR), French Bulldog (MR), Mule (NR), Ride-A-Pet Potion | **hanb3ki**: Frost Dragon (FR) |
-| 10:11 | **avlxdk**: Tilcayo | **dsxrve**: Kangaroo (FR) |
-| 10:11 | **Monalin879**: Fairy Bat Dragon (MFR) | **gTheGamerProYTg**: Parrot (FR) |
-| 10:11 | **Teach_baby**: Golden Bone, Purrowl | **HOPMNC_8**: Ride-A-Pet Potion |
-| 10:11 | **Bamboleylo2026**: Toasty Red Panda, Castle Hermit Crab, Hooray | **1nlouv**: Ride-A-Pet Potion |
-| 10:11 | **Bluberry040**: Glormy Crab (M) | **Inganta07**: Ride-A-Pet Potion ×2, Hooray |
-| 10:11 | **tguerx**: Moonpine (N), Toy Poodle (N), Water Opossum (N), Budgie Witch (N), Princess Mare (N), Shih Tzu (N), Pinkypillar (N) | **EJ_vbz**: Fly-A-Pet Potion |
-| 10:11 | **zx_astrallis**: Parrot (FR) | **WhiteBoy19**: Evil Unicorn (FR), Turtle (NFR), Elephant (FR), Lava Dragon (R), Ride-A-Pet Potion |
-| 10:11 | **FunDayDwH**: Pet Handler Pro Certificate, Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×11 | **iiStarlightVibesYT**: Fairy Bat Dragon (FR) |
-| 10:11 | **clxwenn3**: Pain au Chat (N) | **manImHungryforcheese**: Leopard Shark |
-| 10:11 | **CloudAMs**: Crystal Egg ×18 | **tytyruzixs**: Ride-A-Pet Potion |
-| 10:11 | **LadyHappyHamsterPlay**: Fly-A-Pet Potion ×4 | **it_isjennaa**: Cupid Dragon (FR) |
-| 10:11 | **y2k_sally**: Cow (FR), Alpaca (N) | **bloodymedsss**: Shark Puppy (MFR) |
+| 10:15 | **La_boyMich15**: Shiba Inu (N), Zebra (N), Kirin (N), Sea Skeleton Panda (N), Beluga Whale (N) | **Eva_660o**: Ride-A-Pet Potion |
+| 10:15 | **Azumi1627**: Dragonfruit Fox (R) | **Sweet_candy102938**: Lamb (FR) |
+| 10:15 | **Kenneth16l**: Caterpillar (NFR), Pain au Chat ×5 | **tokki0000**: Turtle (NFR) |
+| 10:15 | **sworemyhate**: Kangaroo (FR), Chocolate Dutch Guinea Pig (N) | **Charlotte_art2**: Turtle (FR) |
+| 10:15 | **Bamboleylo2026**: Pain au Chat, Tan Chow-Chow, Koi Carp, Dolphin, Dragon ×2, Golden Unicorn ×2, Three Blind Mice | **Tyyyyy_tyy1**: Ride-A-Pet Potion |
+| 10:15 | **yanyanocup4**: Violet Butterfly (NR) | **xXxLunightxXx**: Unicorn (NFR), Ride-A-Pet Potion, Bready Necklace |
+| 10:15 | **Mukomi1888**: Ant (M) ×2 | **godakr112**: Great Pyrenees |
+| 10:15 | **noob1962963**: Haetyphoon (M) ×2 | **jetedispas212**: Owl (FR) |
+| 10:15 | **wx8zqxx**: Orchid Butterfly (R) | **bigmacburger_0**: Chihuahua (M) ×12, Gecko (MR) |
+| 10:15 | **avuiqi**: Balloon Unicorn | **i2uisa**: Giant Panda (FR), Unicorn Horn, Ride-A-Pet Potion |
+| 10:15 | **ItzAina_JPN**: Sunrise Duckling, Peachick | **boba1ovess**: Rose Quartz Glow Mega Neon Paint |
+| 10:15 | **facelessjack2021**: Grim Dragon (R), Werewolf (FR) | **hauuu_y**: Strawberry Shortcake Bat Dragon (FR) |
+| 10:15 | **Artem_21a2**: Owl (FR) | **Idkmynamee82092**: Parrot (FR), Kangaroo (FR), Winged Tiger (FR), Rhino, Fly-A-Pet Potion, Velocirooster, Owlbear (F) |
+| 10:15 | **Tuelucky13**: Ride-A-Pet Potion ×4 | **HOPMNC_8**: Eggnog Hare (M) |
+| 10:15 | **Sirswagalishsus**: Fly-A-Pet Potion ×7 | **tguerx**: Ride-A-Pet Potion ×13 |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
