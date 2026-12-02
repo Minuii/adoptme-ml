@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 08:41 UTC by the scrape workflow._
+_Updated 2026-12-02 08:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 08:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 76,592 | 2026-12-02T08:40 |
-| elve | 22 | 62,058 | 2026-12-02T08:40 |
+| amvgg | 22 | 76,766 | 2026-12-02T08:45 |
+| elve | 22 | 62,115 | 2026-12-02T08:46 |
 
-## AMVGG completed trades: 97,996 total
+## AMVGG completed trades: 98,004 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,165 |
+| 2026-12-02 | 1,173 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,14 @@ _Updated 2026-12-02 08:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:45 | **AlastorDanger**: Space Fleet House, Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×6, Strawberry Shortcake Bow, Nature's Crown, Llamalush Purse Pet, White Chef Hat | **c10nNeXx**: Fairy Bat Dragon (FR) |
+| 08:45 | **Anelchik_i**: Fly-A-Pet Potion ×10 | **QueenVfFlamec91**: Kangaroo (FR) |
+| 08:45 | **ARLEKIN4Ok1**: Admin Abuse Box, Retired Egg ×2 | **KxlKaii**: Paint Sealer |
+| 08:45 | **vasilisasorikova_12**: Ride-A-Pet Potion ×2 | **Waq1uxx**: Fly-A-Pet Potion |
+| 08:45 | **cxltwaste**: Balloon Unicorn (FR) | **erorr1277**: Shark Puppy (MFR), Cow (FR) |
+| 08:45 | **JeongwooOnlyMine**: Dragonfruit Fox | **VvK1e**: Ride-A-Pet Potion ×2 |
+| 08:45 | **method611491**: Bat Dragon (MFR) | **KiaXias**: Bat Dragon (NFR), Giraffe (NFR) ×2, Dalmatian (MFR), Crow (NFR), Bat Dragon (FR), Turtle (NFR), Cow (NFR) ×2, Werewolf (NFR), Turtle (FR), Arctic Fox (R), 2022 Birthday Party Horn, Fly-A-Pet Potion |
+| 08:45 | **daanz2**: Thinking Hat, Purple Heart Glasses | **UitrorRen97**: Ride-A-Pet Potion |
 | 08:40 | **iaMatthieu1**: Cryptid (R) | **faikubjotch**: Fallow Deer (MFR) |
 | 08:40 | **bakedpotatochiips**: Goose (FR) | **anyonecanwish**: Irish Water Spaniel (NR), Fly-A-Pet Potion |
 | 08:40 | **Cinzsins**: Cabbit (FR), Peppermint Penguin (R), Munchkin Cat (R), Border Collie (R), Blue Dog (FR), Caterpillar (R), Undead Jousting Horse (R), Candyfloss Chick (R), Kangaroo (FR), Crocodile (FR), Turtle (NFR), Border Collie (NR), Copycat (R), King Bee (FR), Clownfish (NR) | **pinkysworn**: Arctic Reindeer (MFR) |
@@ -46,14 +54,6 @@ _Updated 2026-12-02 08:41 UTC by the scrape workflow._
 | 08:40 | **luvly_xio**: Blue Betta Fish (R), Diamond Dragon, Easter Bunny | **pinkysworn**: Ride-A-Pet Potion |
 | 08:40 | **vTrustedSaviour**: Kangaroo (NFR) ×2, Kangaroo (FR) ×2, Kangaroo (R), Turtle (FR) ×3 | **QueenVfFlamec91**: Owl (FR) |
 | 08:40 | **pavonaco**: Giraffe (FR), Crow (NFR), Frost Dragon (FR), African Wild Dog (FR) | **highdecor**: Shadow Dragon (NFR), Tiny Wings |
-| 08:40 | **flwuent**: Dango Penguins (MFR) | **SuperstxrBagel**: Majestic Pony (MFR) |
-| 08:40 | **Kwiitty_0x0**: Flower Power Duckling (NR), Kitty Bat (NR) | **lxceddream**: Toyshop House |
-| 08:40 | **fghtdf8**: Zombie Wolf | **sjkshwiei**: Ride-A-Pet Potion |
-| 08:40 | **Itzz_Leonie453**: Ride-A-Pet Potion ×18 | **Rates_54**: Flamingo (R) |
-| 08:40 | **dilfincek2020**: Cow (R) | **You_kwin666**: Fairy Bat Dragon (FR), Ride-A-Pet Potion ×5 |
-| 08:40 | **Preppy_cleoooo**: Ghostly Cat (MR), Fly-A-Pet Potion | **lvnsreality**: Tortuga de la Isla (FR) |
-| 08:36 | **Anelchik_i**: Christmas Pudding Pup (NFR) | **tokki0000**: Turtle (FR) |
-| 08:36 | **kaien12322**: Cake Friend (MR) | **elliema_4**: Flash Weasel ×2, Dragonfruit Fox |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
