@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 00:46 UTC by the scrape workflow._
+_Updated 2026-12-02 00:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 00:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 56,830 | 2026-12-02T00:45 |
-| elve | 22 | 37,018 | 2026-12-02T00:46 |
+| amvgg | 22 | 57,254 | 2026-12-02T00:55 |
+| elve | 22 | 37,834 | 2026-12-02T00:55 |
 
-## AMVGG completed trades: 96,960 total
+## AMVGG completed trades: 96,976 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 129 |
+| 2026-12-02 | 145 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 00:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:45 | **0573uri**: Kangaroo (NFR), Grim Dragon (FR), Pig (R), Fly-A-Pet Potion | **Uni_cQrn**: Arctic Dusk Dragon (MFR) |
-| 00:45 | **Qeendou**: Happy Clam, Flaming Fox | **Uni_cQrn**: Puffer Fish (N) |
-| 00:45 | **lkmsdfw**: Kangaroo (NFR) | **Edwinisme4th**: Meerkat (R), Unicorn (NFR), Frost Fury (FR), Polar Bear (FR), Strawberry Penguin (FR), Haetyphoon |
-| 00:45 | **Jellybeans_8789**: Fly-A-Pet Potion ×3 | **UnicornAshAshley986**: Head Chef |
-| 00:45 | **hipnotizwd**: Balloon Unicorn (R) | **princess2016pony**: Candyfloss Chick (R) ×2, Christmas Egg, Frostbite Bear (R), Pain au Chat (MFR), Giant Gold Scarab (R), Aussie Egg, Zombie Buffalo, Nessie, Cloud Car, Ghost Vehicle, Pumpkin Friend (MFR), Golden Penguin (NFR) |
-| 00:45 | **Wasguckstdutd**: Pet Handler Pro Certificate ×2, Ride-A-Pet Potion | **derpcat_silly**: Arctic Dusk Dragon (FR) |
-| 00:45 | **departedlifecrisis**: Strawberry Tortle, Tiny Wings | **EmmaFlame548**: Cow (FR) |
-| 00:45 | **mamadmasa010**: Dango Penguins (MFR) | **ballerin0cappuccin02**: Dragonfruit Fox (MFR) |
-| 00:45 | **ChillerTyr**: Werewolf (FR) | **ChaconV1**: Candyfloss Chick (R) |
-| 00:45 | **pedrobeteir0**: Giraffe (FR), Frost Dragon (FR) ×2, Owl (FR), Crow (FR), Pig (R), Ride-A-Pet Potion ×2, Honey | **guillemoran**: Frost Dragon (MFR) |
-| 00:45 | **XxKAM_DimochkaxXx**: Shetland Pony Dark Brown (NFR) | **the3reveng**: Ride-A-Pet Potion |
-| 00:45 | **ThegamerMC4**: Tealwood Monster | **Hope0904**: Tree Sasquatch ×2, Fire Foal |
-| 00:45 | **Ivannarblox**: Goose (MFR), Elephant (MFR), Goat (MFR), Glormy Leo (MFR), Meerkat (MFR), Kangaroo (MFR), 2022 Birthday Party Hat, Unicorn Horn ×2 | **alwyzchlqe**: Cryptid (MFR) |
-| 00:45 | **Stitchlover99111**: Kappakid (M), Strawberry Shortcake Bat Dragon Backpack | **Z0mb1e_R1ot**: Pupcicle (M) |
-| 00:45 | **adoptrade12**: Evil Rock (NR) | **UrStalactite**: Ride-A-Pet Potion ×4 |
+| 00:55 | **charniiiq**: Crystal Egg ×9 | **babibunn11**: Ride-A-Pet Potion |
+| 00:55 | **qkrbed**: Kangaroo (FR) | **zerotocupiddragon**: Candicorn (FR) |
+| 00:55 | **Orphixia**: Pupcake (N) | **dimon221221332**: Fly-A-Pet Potion |
+| 00:55 | **MICROCELE6BRITY**: Mechapup (MFR) | **adoptmegolden93**: Siamese Cat (MFR) |
+| 00:55 | **loafactory**: Samoyed (M), Bready Necklace | **the3reveng**: Dragonfruit Fox |
+| 00:55 | **Spartik20**: Lion (FR) | **StickyFingersP05**: Pig (FR), Fly-A-Pet Potion ×2 |
+| 00:55 | **hollistercustomer**: Irish Setter (M), Great Pyrenees | **dontpIaythetrack**: Ride-A-Pet Potion |
+| 00:55 | **loafactory**: Cerberus (NFR) | **Boo_kittykitty**: Ride-A-Pet Potion ×7 |
+| 00:55 | **CallMehJayGurl**: Panda (MFR), Steppe Lion (M) | **Clxidia_457**: Red Sand Dollar (MFR) |
+| 00:55 | **RealVeronnisaa**: Hooray ×2 | **Anna_swith**: Ride-A-Pet Potion |
+| 00:55 | **lou1slove**: Pupcicle (N), Black-Footed Ferret (N) | **vvxziii**: Schoolhouse Home |
+| 00:55 | **LvxlyCloudz**: Cryptid (NR) | **BR4Y4N1027**: Balloon Unicorn (FR), Alpaca (FR), Tiny Wings, Honey Badger (NR) |
+| 00:55 | **LuckyCoolisabella**: Chocolate Dutch Guinea Pig (MFR), Spring Bunny Hood | **ELTOCADORDEBUBIS**: Unicorn Horn, Rain Cloud Hat |
+| 00:55 | **for3verinlove**: Rainbow Maker | **LuckyCoolisabella**: Angel Wings, 2022 Birthday Party Hat, 2022 Birthday Party Horn |
+| 00:55 | **the3reveng**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 | **AsianIceCold**: Lava Dragon (NR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
