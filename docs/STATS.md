@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 10:31 UTC by the scrape workflow._
+_Updated 2026-12-02 10:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 10:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 81,283 | 2026-12-02T10:30 |
-| elve | 22 | 67,412 | 2026-12-02T10:31 |
+| amvgg | 22 | 81,816 | 2026-12-02T10:41 |
+| elve | 22 | 68,227 | 2026-12-02T10:40 |
 
-## AMVGG completed trades: 98,239 total
+## AMVGG completed trades: 98,254 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,408 |
+| 2026-12-02 | 1,423 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 10:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:30 | **charmiholding**: Chocolate Chip Bat Dragon (NFR) | **iblaci_1**: Evil Unicorn (FR) |
-| 10:30 | **adoptrade12**: Meerkat (NFR), Ranger Beaver (M), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **tsmovrol**: Cow (R) |
-| 10:30 | **AerialVix**: Evil Unicorn (FR), Turtle (NFR), Turtle (FR), Turtle (R), Mini Pig, Goose (FR), Cow (FR) ×2, Shrew (NFR), Kangaroo (FR), Fly-A-Pet Potion ×6 | **YTstaro**: Giraffe (FR) |
-| 10:30 | **lara_13xc**: Strawberry Shortcake Bat Dragon (FR), Sheeeeep (FR), Puffer Fish ×2, Yeti | **Nika_fox1611**: Grim Dragon (NFR) |
-| 10:30 | **Harper_Claw123**: Ballet Swan (F) | **Inganta07**: Fly-A-Pet Potion ×2 |
-| 10:30 | **IIIWatchTheMoon0**: Lion Cub | **snowdrift18**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Ram |
-| 10:30 | **Angelbatista_me2**: Shark Puppy, Red Dutch Guinea Pig | **kaneb246**: Unicorn (MFR) |
-| 10:30 | **boundedmoney**: Moose Calf (MFR) ×2 | **jetedispas212**: Haetyphoon (MFR) |
-| 10:30 | **sha4rn4_21**: Dragonfruit Fox | **syavcas**: Fly-A-Pet Potion |
-| 10:30 | **jurenemarj**: Stray Cat Dragon ×9 | **heladitoooUnU**: Ride-A-Pet Potion |
-| 10:30 | **TMDung20**: Candicorn (NR), Mini Pig (R) | **CoralTyHAHA**: Strawberry Shortcake Bat Dragon (NFR) |
-| 10:30 | **scarlett14644**: Chocolate Dutch Guinea Pig (R) | **AMINO4KA7U**: Reindeer (FR) |
-| 10:30 | **veraania9**: Latte Kitsune (FR) | **dnei30fast**: Ride-A-Pet Potion ×3 |
-| 10:30 | **snowdrift18**: Pig (FR), Goat (FR), Copycat (R), Ride-A-Pet Potion | **snkkis**: Grim Dragon (FR) |
-| 10:30 | **syavcas**: Ride-A-Pet Potion, Unicorn Ducky (N) | **sororityStarrr**: Harp Seal |
+| 10:41 | **justinepaje123**: Haetyphoon (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Dojuuuu1234**: Axolotl (MFR), Space Whale (MFR) |
+| 10:41 | **Egrassel_13**: Frost Fury (FR), Chocolate Dutch Guinea Pig, Pink Cat Ear Headphones, Sasquatch (F), Endangered Egg | **cherry_blast2**: Arctic Fox (FR) |
+| 10:41 | **Flower55Power0**: Japanese Snow Fairy (M), Ginger Cat (NR), Coconut Friend, Mr. Whiskerpips ×2 | **anaataccia**: Pain au Chat (N) |
+| 10:41 | **jurenemarj**: Sasquatch ×4, Blue Cat (M) | **joker7_77**: Ride-A-Pet Potion |
+| 10:41 | **richevilthug**: Alpaca (NFR), Cryptid (NFR), Winged Tiger (NFR) | **lofi_samuraii**: Alpaca (MFR) |
+| 10:41 | **1mochimiffy**: Goose (NFR) | **bloodymedsss**: Alpaca (FR), Siamese Cat, Unicorn Horn, Tiny Wings |
+| 10:41 | **11xyloo**: Haetyphoon (MFR), Hyena, Husky (R), Ballet Swan | **NathanPlayz83**: Rainbow Maker, Moose Calf (MFR) |
+| 10:41 | **syavcas**: Swan (R) | **Yumi_Rose8**: Ride-A-Pet Potion ×2 |
+| 10:41 | **Tuelucky13**: Ride-A-Pet Potion ×2 | **Harper_Claw123**: Arctic Hare (M) |
+| 10:41 | **elyyz_sen**: Winged Tiger (R) | **ohio_bag878**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 |
+| 10:41 | **Mukomi1888**: Arctic Reindeer (R), Ride-A-Pet Potion | **lyingsaints**: Arctic Reindeer (FR) |
+| 10:41 | **Jakeperry673**: Husky (N), Spring Bunny Hood | **fulIofgrace**: Moon Rabbit (M) |
+| 10:41 | **Lilyulya3**: Glyptodon (NR), Clownfish (NR) | **k_sybom**: Moose Calf |
+| 10:36 | **Inganta07**: Hooray ×5 | **Mm2_aha74**: Fly-A-Pet Potion |
+| 10:36 | **partypupuli**: Dalmatian (FR), Elephant (FR), Quokka (MFR) | **TradingInD**: Christmas Pudding Pup (MFR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
