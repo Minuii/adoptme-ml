@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 04:15 UTC by the scrape workflow._
+_Updated 2026-12-02 04:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 04:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 65,942 | 2026-12-02T04:15 |
-| elve | 22 | 48,235 | 2026-12-02T04:15 |
+| amvgg | 22 | 66,349 | 2026-12-02T04:25 |
+| elve | 22 | 48,955 | 2026-12-02T04:25 |
 
-## AMVGG completed trades: 97,487 total
+## AMVGG completed trades: 97,493 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 656 |
+| 2026-12-02 | 662 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,12 @@ _Updated 2026-12-02 04:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:25 | **alex_25girl333**: Alley Cat, Ride-A-Pet Potion, Silly Duck | **Itme_ving**: Copycat |
+| 04:25 | **itscatnoirpeople**: Ride-A-Pet Potion | **deadlylifty**: Crystal Egg ×18 |
+| 04:25 | **lizicast2323**: Copycat | **cbmelissa**: Pretty Pony, German Shepherd, Fly-A-Pet Potion |
+| 04:25 | **4stample**: Fairy Bat Dragon (NFR), Alley Cat (N), Pink Heart Glasses | **toybeau772**: Hedgehog (FR) |
+| 04:25 | **yeonjra2012**: French Fries Stroller, Kangaroo Stroller, Creator Rattle (Bethink), Anna Rattle, Creator Rattle (NewFissy), Marsh Plush, Octopus Plush, Reindeer Stroller | **meowyippee3001**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 04:25 | **zxczxcORRRR_1**: Strawberry Penguin (R), Happy Clam, Fly-A-Pet Potion, Ride-A-Pet Potion, Sushi Penguin, Red Sand Dollar | **ideaalive**: Border Collie (FR) |
 | 04:15 | **Zombx1ee**: Tiny Wings, Elephant (FR), Chocolate Dutch Guinea Pig, Ride-A-Pet Potion ×2 | **harpsealpaws**: Cabbit (FR) |
 | 04:15 | **wskdaks**: Happy Clam (MR) | **preppygurl_787**: Dango Penguins (MFR), Unicorn (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
 | 04:15 | **bolzani001111**: Haetyphoon ×15 | **xDxvil777**: Fairy Bat Dragon (FR) ×3 |
@@ -48,12 +54,6 @@ _Updated 2026-12-02 04:15 UTC by the scrape workflow._
 | 04:15 | **Xx_WRAITHINFERNOSONI**: Turtle (FR), Tortoiseshell Guinea Pig | **you_mybro9**: Strawberry Shortcake Bat Dragon (FR) |
 | 04:15 | **Xx_WRAITHINFERNOSONI**: Turtle (FR), Tortoiseshell Guinea Pig | **Inclemnc**: Strawberry Shortcake Bat Dragon (FR) |
 | 04:15 | **Bxumble_5**: Platypus (R), Cake Friend, Hamster (R) | **SaGEEVerlY1912**: Ride-A-Pet Potion ×4 |
-| 04:15 | **KenjixKobayashi**: Goldhorn (NR) | **CountryGalNumber1**: Fallow Deer (R) |
-| 04:15 | **iquivz4**: Emperor Gorilla (R), Pirate Ghost Capuchin Monkey (R), Siamese Cat, Crocodile (R), Pink Cat, Papa Moose (R), Leopard Shark (N), Meerkat (R) | **flex0mp**: Candyfloss Chick (NFR) |
-| 04:15 | **pvstel_mint**: Fly-A-Pet Potion | **snowdrift18**: Elf Hat |
-| 04:15 | **Diablita_kunxd20**: Cow (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **maexblooms**: Cabbit (FR), Pig (FR) |
-| 04:15 | **xxSharkyox**: Haetae (R) | **fungasytyy**: Rainbow Maker ×2 |
-| 04:15 | **AvaNari2010**: Pupcicle ×4, Toxic Kaijunior | **vryxsian**: Pupcicle (N) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
