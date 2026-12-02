@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 22:11 UTC by the scrape workflow._
+_Updated 2026-12-02 22:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 22:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 121,219 | 2026-12-02T22:11 |
-| elve | 22 | 109,088 | 2026-12-02T22:10 |
+| amvgg | 22 | 121,423 | 2026-12-02T22:15 |
+| elve | 22 | 109,124 | 2026-12-02T22:15 |
 
-## AMVGG completed trades: 100,792 total
+## AMVGG completed trades: 100,799 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 3,961 |
+| 2026-12-02 | 3,968 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,13 @@ _Updated 2026-12-02 22:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:15 | **LacienegaRodriguez20**: Rainbow Maker | **evescupid**: Dalmatian (FR) |
+| 22:15 | **0n1yAlaina**: Invisible Wings | **Whit3_Man52**: Ride-A-Pet Potion |
+| 22:15 | **haha1jin**: Haetyphoon (MFR), Albino Monkey (FR) | **Psychokiller204**: Haetae (R) |
+| 22:15 | **yuri10199**: Dragonfruit Fox (NFR), Dango Penguins, Slimingo (NR), 2022 Birthday Confetti Cannon, Spring Bunny Nose, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **f4nolian**: Yule Log Dog (MFR) |
+| 22:15 | **Lingling111206**: Shark Puppy, Ice Cream Cone Hat | **Doggylovertucker**: French Bulldog (M), Well, Actually Walrus Sticker, Pine Marten, Gingerbread Mouse |
+| 22:15 | **le0v4s**: Fairy Bat Dragon (FR), Dragonfruit Fox (R), Hermit Crab (NFR), Alley Cat, Ram, Rainbow Trout (M), Hooray, Clementine Owl, Boohoo (N), Tarantula (N), Pandaguin Glooptodog (N), Waffle Wyrm, Dracula Fish, Tan Chow-Chow, Pink Betta Fish, Electric Hornet (N), Ride-A-Pet Potion, Stray Cat Dragon | **AntekLeszko82918**: Strawberry Shortcake Bat Dragon (FR) |
+| 22:15 | **mariarita2000**: Orange Betta Fish | **AntekLeszko82918**: Ice Cube |
 | 22:11 | **sarchive27**: Munchkin Cat (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Crystal Egg | **CUT3_LITTLEbacon**: Strawberry Shortcake Bat Dragon (NFR) |
 | 22:11 | **desirevic**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
 | 22:11 | **Goodnews2013**: Pink Heart Glasses, Glamicorn Purse Pet | **Lda280**: Fly-A-Pet Potion |
@@ -47,13 +54,6 @@ _Updated 2026-12-02 22:11 UTC by the scrape workflow._
 | 22:11 | **youchi_nagi**: Halo ×2, Unicorn Horn, Rain Cloud Hat | **swirlsfawn**: Evil Unicorn (FR) |
 | 22:11 | **GalaxyCat_X5**: Stray Cat Dragon (MR), Dancing Dragon (R), Velocirooster | **s3mpai8**: Dango Penguins (NR) |
 | 22:11 | **elproXD_7v7**: Hooray ×5 | **IDFeelAnything**: Ride-A-Pet Potion ×2 |
-| 22:11 | **Leviodas**: Bunny Swirl (MR) | **xcloudyxsunshineanna**: Bauble Buddies (MFR), Bunny Swirl ×3 |
-| 22:11 | **Tyty81891**: Crystal Egg ×15 | **Artloverpaintlover**: Ride-A-Pet Potion |
-| 22:11 | **n0fxxl1ngs**: Hooray Pink Mega Neon Paint | **Ur_Aq4r1us**: Candy Flare Mega Neon Paint, Paint Sealer |
-| 22:11 | **zarmeowz**: Alley Cat (NR) | **cuteanya_7**: 2022 Birthday Party Horn |
-| 22:06 | **salman_SAD123**: Shark Puppy (NR) | **Imatellya1**: Mini Pig (FR) |
-| 22:06 | **2Freya222**: Christmas Pudding Pup, Ride-A-Pet Potion | **MImIka67958**: Ice Cream Cone Hat |
-| 22:06 | **l0tso0**: Hedgehog (FR), Toilet Stroller | **Imatellya1**: Sugar Glider (NFR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
