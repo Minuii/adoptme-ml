@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 12:56 UTC by the scrape workflow._
+_Updated 2026-12-02 13:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 12:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 89,019 | 2026-12-02T12:56 |
-| elve | 22 | 75,543 | 2026-12-02T12:55 |
+| amvgg | 22 | 89,280 | 2026-12-02T13:00 |
+| elve | 22 | 75,620 | 2026-12-02T13:01 |
 
-## AMVGG completed trades: 98,719 total
+## AMVGG completed trades: 98,723 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,888 |
+| 2026-12-02 | 1,892 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,10 @@ _Updated 2026-12-02 12:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:00 | **astraleashi**: Pain au Chat ×12 | **Cammy60033**: Ride-A-Pet Potion ×2 |
+| 13:00 | **zeejnaa**: Ghost (M) | **ikabackflip**: Fly-A-Pet Potion |
+| 13:00 | **smartcookiejuly**: Ride-A-Pet Potion ×2 | **Engla06301**: Dire Wolf (M) |
+| 13:00 | **kalil4456**: Husky | **Xxxxashhhh**: Fly-A-Pet Potion |
 | 12:56 | **astraleashi**: Pain au Chat ×12 | **6evesvokhaha**: Fly-A-Pet Potion |
 | 12:56 | **girluaintfoolingme**: Pupcicle (MR), Ride-A-Pet Potion | **K1MM007**: Pupcake (MFR) |
 | 12:56 | **OofitOlly**: Dango Penguins (MFR), Amami Rabbit (N), Moon Rabbit | **K1MM007**: Turtle (NFR) |
@@ -50,10 +54,6 @@ _Updated 2026-12-02 12:56 UTC by the scrape workflow._
 | 12:56 | **Yochi_GC**: Halloween White Mummy Cat (M) | **NNuWiIxxX_14**: Skelicorn (M) |
 | 12:56 | **Maybeimnotbig**: Vampire Dragon (R), Dango Penguins (NFR) | **plenik233**: Candicorn (FR) |
 | 12:56 | **alooshy123456789**: Fairy Bat Dragon (NFR), Munchkin Cat (NFR), Albino Monkey (FR), Fly-A-Pet Potion | **Leon555s5**: Haetae (FR) |
-| 12:56 | **zeejnaa**: St Bernard (MFR), Ice Cream Cone Hat | **ADDhfhfjyb_131**: Diamond King Penguin (NFR) |
-| 12:56 | **Slender202404**: Grim Dragon (FR) | **KatsuTatsuya**: Strawberry Tortle (R) |
-| 12:56 | **Viktoria_Animaton**: Fly-A-Pet Potion ×13 | **faikubjotch**: Fairy Bat Dragon (FR) |
-| 12:56 | **FrostyLife8382**: Ride-A-Pet Potion ×4 | **Leshka0304**: Gemstone Egg ×8 |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
