@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 08:11 UTC by the scrape workflow._
+_Updated 2026-12-02 08:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 08:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 75,358 | 2026-12-02T08:11 |
-| elve | 22 | 60,535 | 2026-12-02T08:10 |
+| amvgg | 22 | 75,564 | 2026-12-02T08:15 |
+| elve | 22 | 60,557 | 2026-12-02T08:15 |
 
-## AMVGG completed trades: 97,936 total
+## AMVGG completed trades: 97,938 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,105 |
+| 2026-12-02 | 1,107 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,8 @@ _Updated 2026-12-02 08:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:15 | **Sofiaeftychiou**: Clover Cow | **XxNice_vibessxX**: Chick |
+| 08:15 | **mymylamoo1**: Space Fleet House | **AlastorDanger**: Fly-A-Pet Potion |
 | 08:11 | **jahodalo**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion ×3 | **joakhidk129**: Fairy Bat Dragon (FR) |
 | 08:11 | **SAMASITOCKA55**: Ride-A-Pet Potion, Mummy Spider (M), Zodiac Minion Chick, Pandaguin Glooptodog (N) | **uBolra0**: Quetzalcoatl (NR), Mrs. Whiskerpips (NF), Fire Foal (N) |
 | 08:11 | **Diablita_kunxd20**: Burger Boots, Puddleducks Hood | **Aslie_17**: Ride-A-Pet Potion |
@@ -52,8 +54,6 @@ _Updated 2026-12-02 08:11 UTC by the scrape workflow._
 | 08:00 | **Swimguwin**: Mermicorn (FR) | **aiiqish**:  |
 | 08:00 | **lxceddream**: Dire Wolf (N) | **c_ischeese**: Dire Wolf ×6 |
 | 08:00 | **happyfluffy510**: Ride-A-Pet Potion ×2, Flash Weasel | **Bajjajajajkdks**: Fly-A-Pet Potion ×4 |
-| 08:00 | **C0PHYAK**: Turtle (NFR), Turtle (FR) ×5, Kangaroo (FR) ×3, Cow (R), Fly-A-Pet Potion ×2 | **enokipiki**: Frost Dragon (FR) |
-| 08:00 | **2nvkl**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **Xxxpandaxxxplayz**: Arctic Fox (R) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
