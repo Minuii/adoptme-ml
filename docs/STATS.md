@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-02 03:11 UTC by the scrape workflow._
+_Updated 2026-12-02 03:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 34 | 2026-11-11T1036Z | 2026-12-01T0316Z |
+| elve | 35 | 2026-11-11T1036Z | 2026-12-02T0315Z |
 | amvgg | 87 | 2026-11-11T1036Z | 2026-12-01T2115Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 63,190 | 2026-12-02T03:11 |
-| elve | 22 | 45,144 | 2026-12-02T03:10 |
+| amvgg | 22 | 63,368 | 2026-12-02T03:15 |
+| elve | 22 | 45,163 | 2026-12-02T03:15 |
 
-## AMVGG completed trades: 97,318 total
+## AMVGG completed trades: 97,327 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 487 |
+| 2026-12-02 | 496 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,41 +39,41 @@ _Updated 2026-12-02 03:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:15 | **miffy444444**: Chihuahua (M) | **yasminney1622**: Matcha Cat |
+| 03:15 | **c_ischeese**: Werewolf (NR), Elephant (NFR), German Shepherd (MFR), Arctic Fox (NR), Siamese Cat, Kangaroo (FR), Cuddly Candle (MFR), Kitty Bat (MFR), Brown Springer Spaniel (NR), Husky, Ghostly Cat (M) | **leruval**: Owl (FR) |
+| 03:15 | **atracttion**: Goose (NFR), Cow (N), Albino Monkey (NFR), Arctic Dusk Dragon (NFR), Naughty Mistletroll (NR), Flamingo (FR), Tilcayo (R), Fly-A-Pet Potion | **leruval**: Frost Dragon (FR) |
+| 03:15 | **kato020610**: 2D Doggy | **paldoalways34**: Crystal Egg ×18 |
+| 03:15 | **the1nonlyst4rz**: Haetyphoon (N), Chocolate Dutch Guinea Pig (MFR), Kangaroo (FR) | **yoncha77**: Alley Cat (MR), Unicorn Horn, Ride-A-Pet Potion ×3 |
+| 03:15 | **01_xPhysic**: Diamond King Penguin (MFR), Orchid Butterfly, Fly-A-Pet Potion, Ride-A-Pet Potion, Diamond King Penguin (R), Diamond King Penguin | **LeonardBass28273**: Crow (FR) |
+| 03:15 | **BulbyUnder**: Strawberry Shortcake Bat Dragon (FR) | **XxxWeirdoThingXxx**: Cow (FR), Ride-A-Pet Potion ×3 |
+| 03:15 | **Littlelily20201**: Strawberry Shortcake Bat Dragon (FR), Nessie (R), Arctic Fox (R), Stray Cat Dragon (M) | **eulien_37**: Arctic Reindeer (FR) |
+| 03:15 | **personal_stalker69**: Snowy Mammoth (MR) | **ZEK34COMODIN**: Fly-A-Pet Potion |
 | 03:11 | **hannawoo**: Dalmatian (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3, Frost Fury (FR), Snowball Pet (N) | **flex0mp**: Hedgehog (FR) |
 | 03:11 | **bearity02**: Frost Dragon (FR), Arctic Reindeer (NFR) | **Adissonnnnne**: Giraffe (FR) |
 | 03:11 | **lazycowbum2**: Squid, Purrowl (N), Orange Betta Fish (N) | **dosthttt**: Ride-A-Pet Potion |
 | 03:11 | **TRINITYYBESTIE**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion | **oo7446**: Kangaroo (FR) |
 | 03:11 | **Lenny_Isales777**: Kangaroo (FR), Fly-A-Pet Potion ×15 | **flex0mp**: Turtle (NFR) |
 | 03:11 | **VortexKrakenB248**: T-Rex (NFR) | **the3reveng**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 03:11 | **Puppylover227331**: Hooray Pink Mega Neon Paint | **Niruch_Bearly**: Ride-A-Pet Potion |
-| 03:11 | **ishibana0967**: Unicorn | **itsjustav1**: Ride-A-Pet Potion |
-| 03:11 | **Dateflud**: Praying Mantis, Grave Owl, Lionfish, Kelp Hunter, Nebula Snake | **SaGEEVerlY1912**: Ride-A-Pet Potion |
-| 03:11 | **Dateflud**: Panda | **itsjustav1**: Fly-A-Pet Potion |
-| 03:11 | **yari_rblx**: Haetae (FR), Candyfloss Chick (R), Tiny Wings | **Slughteer**: Crow (FR) |
-| 03:00 | **CloudAMs**: Crystal Egg ×18 | **Niruch_Bearly**: Ride-A-Pet Potion |
-| 03:00 | **starwcm**: Magic House Door | **ari_by2002**: Pupcicle |
-| 03:00 | **Qiqi_n**: Ride-A-Pet Potion ×2, Alley Cat (R) | **melynagamer3**: Groundhog (R) |
-| 03:00 | **Zombie_8803**: Haetae (FR), Border Collie (FR), Candyfloss Chick (R), Tiny Wings | **yari_rblx**: Balloon Unicorn (FR) |
 
-## Elvebredd value changes: 63,671 since 2023-09-16
+## Elvebredd value changes: 63,866 since 2023-09-16
 
 | When (UTC) | Item | Variant | Old | New |
 |---|---|---|---|---|
-| 2026-12-01 02:02 | Hooray | mega fly ride | 20.2 | 16.2 |
-| 2026-12-01 02:02 | Hooray | neon fly ride | 4.8 | 3.8 |
-| 2026-12-01 02:02 | Hooray | default no potion | 0.8 | 0.6 |
-| 2026-12-01 02:02 | Pupcicle | mega fly ride | 16.2 | 14 |
-| 2026-12-01 02:02 | Pupcicle | neon fly ride | 3.8 | 3.25 |
-| 2026-12-01 02:02 | Pupcicle | default no potion | 0.6 | 0.49 |
-| 2026-12-01 02:02 | Matcha Cat | mega fly ride | 140 | 136 |
-| 2026-12-01 02:02 | Matcha Cat | neon fly ride | 34 | 33 |
-| 2026-12-01 02:02 | Matcha Cat | default no potion | 7.25 | 7 |
-| 2026-12-01 02:02 | Pain au Chat | mega fly ride | 14.2 | 12.2 |
-| 2026-12-01 02:02 | Pain au Chat | neon fly ride | 3.3 | 2.8 |
-| 2026-12-01 02:02 | Pain au Chat | default no potion | 0.5 | 0.4 |
-| 2026-12-01 02:02 | Catte | mega fly ride | 24.4 | 23.2 |
-| 2026-12-01 02:02 | Catte | neon fly ride | 5.85 | 5.55 |
-| 2026-12-01 02:02 | Catte | default no potion | 1 | 0.95 |
+| 2026-12-02 02:39 | Hooray | mega fly ride | 16.2 | 12.2 |
+| 2026-12-02 02:39 | Hooray | neon fly ride | 3.8 | 2.8 |
+| 2026-12-02 02:39 | Hooray | default no potion | 0.6 | 0.4 |
+| 2026-12-02 02:39 | Thunderfisher | mega fly ride | 4 | 3 |
+| 2026-12-02 02:39 | Thunderfisher | neon fly ride | 1.1 | 0.9 |
+| 2026-12-02 02:39 | Thunderfisher | default no potion | 0.07 | 0.05 |
+| 2026-12-02 02:39 | Flash Weasel | mega fly ride | 114 | 110 |
+| 2026-12-02 02:39 | Flash Weasel | neon fly ride | 27 | 26 |
+| 2026-12-02 02:39 | Flash Weasel | default no potion | 5.5 | 5.25 |
+| 2026-12-02 02:39 | Haetyphoon | mega fly ride | 122 | 118 |
+| 2026-12-02 02:39 | Haetyphoon | neon fly ride | 29 | 28 |
+| 2026-12-02 02:39 | Haetyphoon | default no potion | 6 | 5.75 |
+| 2026-12-02 02:39 | Electric Hornet | mega fly ride | 7.5 | 4.75 |
+| 2026-12-02 02:39 | Electric Hornet | neon fly ride | 1.8 | 1.25 |
+| 2026-12-02 02:39 | Electric Hornet | default no potion | 0.2 | 0.1 |
 
 ## AMVGG value changes: 8,564 since 2026-06-02
 
