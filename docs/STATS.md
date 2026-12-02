@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 23:01 UTC by the scrape workflow._
+_Updated 2026-12-02 23:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 23:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 123,283 | 2026-12-02T23:00 |
-| elve | 22 | 111,776 | 2026-12-02T23:01 |
+| amvgg | 22 | 123,650 | 2026-12-02T23:11 |
+| elve | 22 | 112,548 | 2026-12-02T23:10 |
 
-## AMVGG completed trades: 100,924 total
+## AMVGG completed trades: 100,945 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 4,093 |
+| 2026-12-02 | 4,114 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 23:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:00 | **villatoro_17**: Ride-A-Pet Potion ×17, Fly-A-Pet Potion | **KBAC_KOLA0**: Flamingo (FR) |
-| 23:00 | **GpaSntsaisquoi**: Crow (FR), Unicorn (MFR) | **Blasiifer**: Parrot (FR) |
-| 23:00 | **trvst_mimi**: Evil Unicorn (FR), Tortuga de la Isla (FR) | **KelvinF569**: Turtle (MFR) |
-| 23:00 | **adoptmelover67684**: Candicorn (FR), Candicorn (R) | **sleepy_s0ren**: Goose |
-| 23:00 | **Imabarbiegurl_rawr**: Great Pyrenees (MFR), Ride-A-Pet Potion | **emsstradingg**: Moon Rabbit (MFR) |
-| 23:00 | **remona223**: Brown Bear (NR), Fly-A-Pet Potion ×2 | **xxiiamgueeniixx**: Kangaroo (FR) |
-| 23:00 | **Dream_HGVO20**: Ride-A-Pet Potion | **q0whil**: Cheesecake Hat, Human Feet Shoes, Ghost Hat, Glormy Backpack, Caticorn Rattle, Aberdeen Angus Box, Latte Motorcycle, Strawberry Toast Flying Disc |
-| 23:00 | **anutik_awesome**: Admin Abuse Egg ×2 | **hellin_flames**: Paint Sealer |
-| 23:00 | **verazzx700**: Cupcake Sprinkle Wings, Bone Wings | **Aslie_17**: Ride-A-Pet Potion |
-| 23:00 | **Janzirra**: Sugar Glider (NFR) | **laceylovesmaccies**: Strawberry Shortcake Bat Dragon (NFR) |
-| 23:00 | **nightskun**: Ride-A-Pet Potion, Tasmanian Tiger (M) | **oh_eql**: Cattuccino (M) |
-| 23:00 | **strawberrymilkxl1**: Silly Duck (N), Drake (N), Capybara (N), Black Panther (N), Rhino (N), Glyptodon (N) | **x_laureennx**: Mermicorn (FR) |
-| 23:00 | **Elwanizk**: Hooray, Pain au Chat ×2 | **Anna_swith**: Ride-A-Pet Potion |
-| 23:00 | **Leon555s5**: Hare, Chocolate Dutch Guinea Pig ×2 | **Pidilypops2nd**: Puptune (MR) |
-| 23:00 | **Ksu_sha12583**: Tree Sasquatch (MR), Ancient Dragon (FR), Bolt (N) | **the3reveng**: Fly-A-Pet Potion, Mochi Meow |
+| 23:11 | **harpsealpaws**: Candyfloss Chick (FR) | **AYEchiwawa24**: Wood Pigeon (N), Dango Penguins (N) |
+| 23:11 | **itsByte_hunter73**: Cow (FR), Cryptid (FR), Copycat, Harp Seal (N), Ride-A-Pet Potion | **xemerees**: African Wild Dog (FR) |
+| 23:11 | **XxBspGirliiixX**: Happy Duckling (MR) | **Not_livi27**: Gaelic Fae (NR), Pink Cat Ear Headphones |
+| 23:11 | **viviinlovewithcats**: Arctic Reindeer (FR) | **Slyctix**: Sugar Glider (R), Moon Rabbit (MR), Unicorn Backpack |
+| 23:11 | **Vkxilol**: Chocolate Dutch Guinea Pig (N), Ride-A-Pet Potion ×2 | **aria4567Adf**: Dango Penguins (N) |
+| 23:11 | **KazzuhaaAzz**: Lion Cub (MFR) | **its_Any60**: Haetyphoon (M) |
+| 23:11 | **bolzani001111**: Haetyphoon ×8 | **yeetimaheadout7**: Chocolate Chip Bat Dragon (FR) |
+| 23:11 | **Ezdduor**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **yeetimaheadout7**: Jester Dragon (MR) |
+| 23:11 | **pinky_96702**: German Shepherd (MFR) | **santielpro3434**: Scarebear (MFR) |
+| 23:11 | **no_anniaomg**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Natsuko_kirishima**: Frosty Glow Mega Neon Paint |
+| 23:11 | **atracttion**: Munchkin Cat (MFR), Ballet Swan (MFR), Blazing Lion (FR), Border Collie (MFR), Irish Water Spaniel (MFR), Cabbit (MFR), Lion Cub (MFR), Caterpillar (F) | **kaylamicmi**: Crow (MFR) |
+| 23:11 | **eeliasxcx**: Pink Betta Fish (N), Bee (R) | **gottloveemayaa**: Ride-A-Pet Potion |
+| 23:11 | **xitzlinda**: Great Pyrenees (NR), Pupcicle ×2 | **Khylynnjr**: Jester Dragon |
+| 23:06 | **teryyyrttgfy**: Cotton Candy Hat | **rainbown758**: Bready Necklace |
+| 23:06 | **cristal282816**: Goose, Orange Butterfly, Clownfish, Irish Elk, Traveling House | **avoidsinss**: Cow (FR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
