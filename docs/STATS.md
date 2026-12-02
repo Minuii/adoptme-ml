@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 06:55 UTC by the scrape workflow._
+_Updated 2026-12-02 07:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 06:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 72,296 | 2026-12-02T06:55 |
-| elve | 22 | 56,716 | 2026-12-02T06:55 |
+| amvgg | 22 | 72,515 | 2026-12-02T07:00 |
+| elve | 22 | 56,772 | 2026-12-02T07:01 |
 
-## AMVGG completed trades: 97,806 total
+## AMVGG completed trades: 97,818 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 975 |
+| 2026-12-02 | 987 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 06:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:00 | **F4TTYMCP4TTYS**: Chihuahua (M) | **xom6ie**: Indian Flying Fox (MR) |
+| 07:00 | **Lomoaro**: Flash Weasel (N), Siamese Cat (R), Tuxedo Cat (M) | **PixiePawsTrade**: Haetyphoon ×11 |
+| 07:00 | **xXcupcake012009**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Umoyaees**: Aussie Egg |
+| 07:00 | **0o0Username0o0**: Purrowl ×6 | **Herlyss08**: Purrowl (N) |
+| 07:00 | **Ethernaces**: Stray Cat Dragon ×16 | **Gamerqueen1255**: Pet Handler Pro Certificate |
+| 07:00 | **yeonjra2012**: Kraken Hat | **jennifer_ponyta**: Electric Hornet, Thunderfisher |
+| 07:00 | **luvyerh**: Fly-A-Pet Potion ×2, Platypus, Ride-A-Pet Potion ×2 | **jennifer_ponyta**: Pig |
+| 07:00 | **olddeathcore**: Turtle (NFR) | **WhiteBoy19**: Haetyphoon ×8, Ride-A-Pet Potion ×2 |
+| 07:00 | **endgame0551**: Giraffe (FR) | **sugar_lover61**: Evil Unicorn (FR), Flaming Fox (MFR), Kangaroo (NFR) ×2, Hot Doggo (R), Cabbit (R), Albino Monkey (FR), Elephant (FR), Ride-A-Pet Potion, Cow (FR) ×2, Pet Handler Pro Certificate ×7 |
+| 07:00 | **Inganta07**: Fly-A-Pet Potion | **lewim21**: Solaris |
+| 07:00 | **susu_wolki6**: Candicorn (R) | **bE33UbNK**: Frostbite Bear (FR) |
+| 07:00 | **Lilyulya3**: Ice Wolf (MFR) | **Omar2002548**: Goose (FR) |
 | 06:55 | **pizzupizzpro**: Diamond Hamster (MFR), Lavender Dragon (MFR), Water Rabbit (MFR) | **s1ltn0w**: Haetyphoon ×16 |
 | 06:50 | **alan_241295**: Tuxedo Cat (MR) | **WillowpillowpiggyWL**: Munchkin Cat, Leviathan (R), Pet Handler Pro Certificate ×2, Fly-A-Pet Potion, Chocolate Dutch Guinea Pig (R) |
 | 06:50 | **DioBrando_pidr**: Ride-A-Pet Potion ×7 | **diana08759**: Arctic Fox |
-| 06:50 | **bykoyn**: Turtle (FR), Shark Puppy, Sheeeeep (FR), Kangaroo (FR), Field Mouse (R), Shrew | **urfavqueen_period**: Golden Penguin (MFR), Crocodile (FR), Mini Schnauzer (MR), Hamster (MFR) |
-| 06:50 | **asdshfshs**: Candicorn (MFR) | **diswcordkitty**: Rainbow Maker, Cow (FR), 2022 Birthday Cake |
-| 06:45 | **phiilosology**: Red Dutch Guinea Pig | **DioBrando_pidr**: Ride-A-Pet Potion ×3 |
-| 06:45 | **gifghgdy0**: Fly-A-Pet Potion ×2 | **WhinyBuny**: Golden Walrus (N) |
-| 06:45 | **Xxwoman_welllll**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×3 | **berrixiea**: Border Collie (FR) |
-| 06:45 | **clumsibunsi**: Pain au Chat | **xZgoQqWnzzM**: Cherry Blossom Flower Sticker ×9 |
-| 06:45 | **clumsibunsi**: Pain au Chat | **xZgoQqWnzzM**: Cherry Blossom Flower Sticker ×9 |
-| 06:45 | **Ishkovboi2016**: Turtle (FR) | **Robloxians7j0j0f6h**: Fairy Bat Dragon (R) |
-| 06:45 | **peperonibltya**: Jester Dragon (FR), Ride-A-Pet Potion | **f4iry_eqmaxy**: Phantom Dragon (FR) |
-| 06:45 | **nyavisala**: Fairy Bat Dragon (FR) | **robertmyxa2281**: Turtle (FR), Fly-A-Pet Potion, Sushi Penguin |
-| 06:45 | **eicncn**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion | **QueenVfFlamec91**: Turtle (FR) |
-| 06:40 | **heeseungspookie**: Fly-A-Pet Potion, Goldhorn (R), Ice Golem (FR) | **bymxbym1**: Unicorn (NFR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
