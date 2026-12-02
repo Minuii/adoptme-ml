@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 07:25 UTC by the scrape workflow._
+_Updated 2026-12-02 07:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 07:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 73,539 | 2026-12-02T07:25 |
-| elve | 22 | 58,257 | 2026-12-02T07:25 |
+| amvgg | 22 | 73,746 | 2026-12-02T07:30 |
+| elve | 22 | 58,343 | 2026-12-02T07:31 |
 
-## AMVGG completed trades: 97,854 total
+## AMVGG completed trades: 97,869 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,023 |
+| 2026-12-02 | 1,038 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 07:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:25 | **olddeathcore**: Elephant (FR) | **darina_2011m**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×10 |
-| 07:25 | **Oakley1844**: Sugar Glider (NFR) | **maya201013s**: Strawberry Shortcake Bat Dragon (NFR) |
-| 07:25 | **lilmlp**: Ride-A-Pet Potion ×2 | **iNyandre**: Candy Hare |
-| 07:25 | **Venom_eshkeregg**: Copycat (R) | **maxkevin18**: Sea Turtle (MFR) |
-| 07:25 | **Allona0122**: Rainbow Maker, Goat, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Pancakes7240**: Strawberry Shortcake Bat Dragon (FR), Cabbit (FR) |
-| 07:25 | **Ingamay**: Gingerbread Mouse ×4, Pine Marten ×4, Scarlet Butterfly ×3, Roadrunner ×7 | **Kit_kat23271**: Birthday Butterfly 2023 (MR) |
-| 07:25 | **GagaPapa114**: Ghost (MFR) | **NotSweatyOnion**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 07:25 | **WAGN3R_2**: Candicorn | **popadastr000**: Albino Monkey (FR) |
-| 07:25 | **NotSweatyOnion**: Haetyphoon | **olddeathcore**: Ride-A-Pet Potion ×5 |
-| 07:25 | **Slivka_olivkas**: Candicorn (NFR), Candicorn (NR), Munchkin Cat (NFR), Arctic Fox | **iblaci_1**: Candicorn (MFR) |
-| 07:20 | **Robinesmino**: Crystal Egg ×16 | **Kit_kat23271**: Ride-A-Pet Potion |
-| 07:20 | **Shadx_1553**: Crow (FR) | **ffrr11222**: Mechapup (MFR) |
-| 07:20 | **Shadx_1553**: Crow (FR) | **ffrr11222**: Mechapup (MFR) |
-| 07:20 | **ffrr11222**: Frost Dragon (FR), Mini Pig (NFR), Kangaroo (MFR) | **Sienna_ig7**: Mechapup (MFR) ×3, Mechapup (NFR) |
-| 07:20 | **CC_CreepyClown11**: Siamese Cat (FR) | **PixiePawsTrade**: Strawberry Tortle |
+| 07:30 | **Ethernaces**: Stray Cat Dragon ×16 | **Gamerqueen1255**: Ride-A-Pet Potion ×2 |
+| 07:30 | **Robinesmino**: Crystal Egg ×16 | **Over1_thdtopskzstan**: Ride-A-Pet Potion |
+| 07:30 | **nfrparrotkonahack**: Caterpillar, Dango Penguins (MFR) | **CollectorVS12**: Strawberry Shortcake Bat Dragon (FR) |
+| 07:30 | **LechIkLarioP**: Dalmatian (FR), Munchkin Cat | **rotpargamer**: Cow, Cabbit (FR), Candicorn |
+| 07:30 | **Mirila_Kalila**: Choccybunny Box ×16 | **Aanasstassia**: Gemstone Egg |
+| 07:30 | **mgjgmwg**: Giant Panda (FR) | **tokiplayz_omila**: Goose ×3, Cow (FR), Dragonfruit Fox (NFR) |
+| 07:30 | **Corasils**: Frost Unicorn (FR), Latte Kitsune (FR), Ride-A-Pet Potion ×2 | **Xxfortnite401kxX**: Fairy Bat Dragon |
+| 07:30 | **sugar_lover61**: Peppermint Penguin (R), Peppermint Penguin, Mermicorn (FR), Blue Dog, Pet Handler Pro Certificate | **miruitzz**: Evil Unicorn (FR) |
+| 07:30 | **vrslztx0**: Red Dutch Guinea Pig | **Ilovdsonics**: Ride-A-Pet Potion ×3 |
+| 07:30 | **Ilovdsonics**: Strawberry Tortle (N), Tio De Nadal | **kaibodydump**: Amethyst Penguin (FR) |
+| 07:30 | **so_imJoys**: Pig (R), Chocolate Dutch Guinea Pig, Three Blind Mice | **Hikonik**: Silverback Gorilla (R), Fly-A-Pet Potion ×2, Emu (R) |
+| 07:30 | **jenyshkk**: Crystal Egg ×18 | **neversshy**: Ride-A-Pet Potion |
+| 07:30 | **Lizasi466**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Waq1uxx**: Pink Heart Glasses, Pink Cat Ear Headphones |
+| 07:30 | **Sigmas_babygirl**: Tortoiseshell Guinea Pig (NFR), Emperor Gorilla (NFR), Pirate Ghost Capuchin Monkey (FR), Tortoiseshell Guinea Pig, Jekyll Hydra (R) ×2, Jekyll Hydra | **uglyaaaron**: Owl (FR) |
+| 07:30 | **human4691236**: Strawberry Tortle (N) | **Janzirra**: Candyfloss Chick, Candicorn (FR), Unicorn (MFR), Gargoyle (MFR), Kitty Bat (MFR), Dragonfruit Fox (N), Copycat (R) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
