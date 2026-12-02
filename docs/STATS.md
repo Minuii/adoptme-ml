@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 11:56 UTC by the scrape workflow._
+_Updated 2026-12-02 12:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 11:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 85,610 | 2026-12-02T11:56 |
-| elve | 22 | 72,166 | 2026-12-02T11:55 |
+| amvgg | 22 | 85,896 | 2026-12-02T12:00 |
+| elve | 22 | 72,246 | 2026-12-02T12:01 |
 
-## AMVGG completed trades: 98,499 total
+## AMVGG completed trades: 98,522 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,668 |
+| 2026-12-02 | 1,691 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 11:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:56 | **Milusik777**: Cabbit (FR), Chihuahua, Pain au Chat, Pink Butterfly Wings, Rose Quartz Glow Mega Neon Paint, Pro Ghost Blaster | **megumi_isambitious**: Munchkin Cat (NFR) |
-| 11:56 | **eIIa_2908**: 2022 Birthday Party Hat, Unicorn Horn ×2 | **FruitcakeSEALS**: Rainbow Maker, Spring Bunny Feet |
-| 11:56 | **eIIa_2908**: 2022 Birthday Party Hat, Unicorn Horn ×2 | **FruitcakeSEALS**: Rainbow Maker, Spring Bunny Feet |
-| 11:56 | **ItsD3nx**: Turtle (FR), Axolotl (FR), Unicorn, Angus Cow (M), Diamond Unicorn, Diamond Dragon | **Licowera**: Fairy Bat Dragon (FR) |
-| 11:56 | **ixB4dVib3ssxi**: Rock Pigeon | **kelixnz**: Dotted Eggy |
-| 11:56 | **vcloss**: Mole (MFR), Tree Sasquatch (M) | **HONEYPLIS**: Royal Desert Egg |
-| 11:56 | **TTannakot**: Arctic Reindeer (NFR), Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR) ×2, Pink Cat (NFR), Cattuccino (M), Catte | **MiNa067789**: Frost Dragon (FR) |
-| 11:56 | **so_imJoys**: Fly-A-Pet Potion, Fairytale Egg ×2 | **alinka_lobabklna**: Pet Handler Pro Certificate |
-| 11:56 | **gxthNova**: Ride-A-Pet Potion ×4, Candicorn (FR), White Amazon (NFR), Frostclaw, Unicorn Ducky (N), Chihuahua | **iiStarlightVibesYT**: Fairy Bat Dragon (FR) |
-| 11:56 | **zensyah**: Strawberry Shortcake Bow, Unfortunate Eyelashes | **Patiaa2**: 2022 Birthday 5 Badge |
-| 11:56 | **Malina_90247**: Ride-A-Pet Potion ×2, Peacock (NFR) | **Musesmia**: Unicorn (NFR) |
-| 11:51 | **silver4silver**: Admin Abuse Egg ×7 | **hannae2021**: Slimingo Feather Teleporter |
-| 11:51 | **thre_1339**: Chihuahua (N) | **ThisIsntMyAcc9**: Pain au Chat (N) |
-| 11:51 | **hearltea**: Chocolate Chip Bat Dragon (NFR), Frostbite Bear, Ride-A-Pet Potion | **rhgkehgw**: Goat (MFR) |
-| 11:51 | **Qwerty6766721**: Golden Unicorn (FR) | **Crystal_xyts**: Chihuahua ×2 |
+| 12:00 | **i_wantnunu7**: Candicorn (NFR) | **TrxstedAinhoken**: Strawberry Shortcake Bat Dragon (FR) |
+| 12:00 | **Panda_thatslocal**: Puffin (FR), Ride-A-Pet Potion | **Alexisthekoala123**: Caelum Cervi |
+| 12:00 | **uczro**: Kookaburra ×5 | **sleepy_s0ren**: Bunny Swirl (MFR) |
+| 12:00 | **Mm2_aha74**: Axolotl (R), Dragonfruit Fox, Velocirooster, Lunar Ox (N), Sloth (R), Australian Kelpie (R), French Bulldog (NR), Rhino (R), Sea Angel (MFR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Magic House Door, Hooray ×2 | **lockefoo**: Fairy Bat Dragon (FR) |
+| 12:00 | **DaWsHa120**: Unicorn (NFR), Unicorn (MFR) | **nnseoi**: Unicorn Horn, Banana Hat |
+| 12:00 | **seek0300**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Pet Handler Pro Certificate | **K5kiaa**: Lion Cub (R) |
+| 12:00 | **w1lllww**: Strawberry Tortle | **foreverforethel**: Unicorn Horn |
+| 12:00 | **RyukkHolder**: Dango Penguins (MFR), Unicorn (MFR) | **ilovecookies21872**: Dalmatian (FR) |
+| 12:00 | **R_mane444**: Giraffe (NFR), Kangaroo (NFR), Werewolf (R), Elephant (FR) | **divineproblem**: Bat Dragon (FR) |
+| 12:00 | **Mia13sophie13**: Tuxedo Cat (MR), Dragonfruit Fox (NFR) | **piespix**: Zombie Wolf (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 12:00 | **xlorihia**: Strawberry Shortcake Bat Dragon (FR) | **Mich_200621**: Kangaroo (FR), German Shepherd (MFR), Yule Log Dog (R) |
+| 12:00 | **aIexswrIdd**: Ride-A-Pet Potion | **graham_kristofer**: Pain au Chat ×4 |
+| 12:00 | **xXcaxapokXx_off**: Red Squirrel, Sea Angel, Winter Fawn (N), Purrowl | **IIIWatchTheMoon0**: Ride-A-Pet Potion |
+| 12:00 | **rvvuuny**: Fairy Bat Dragon (FR) | **Unique_BunBunHeart**: Fly-A-Pet Potion ×14 |
+| 12:00 | **ivilin_04**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **Unique_BunBunHeart**: Goose (R) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
