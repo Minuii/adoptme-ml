@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 19:31 UTC by the scrape workflow._
+_Updated 2026-12-02 19:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 19:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 112,917 | 2026-12-02T19:30 |
-| elve | 22 | 99,213 | 2026-12-02T19:31 |
+| amvgg | 22 | 113,538 | 2026-12-02T19:41 |
+| elve | 22 | 100,102 | 2026-12-02T19:40 |
 
-## AMVGG completed trades: 100,225 total
+## AMVGG completed trades: 100,255 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 3,394 |
+| 2026-12-02 | 3,424 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 19:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:30 | **7angelicial**: Jekyll Hydra Animated Sticker | **ii_xcupid**: Fly-A-Pet Potion ×2 |
-| 19:30 | **elproXD_7v7**: Hooray ×2 | **Candron6**: Ride-A-Pet Potion |
-| 19:30 | **dasha_52363**: Tiny Wings | **Daria_PON1**: Fly-A-Pet Potion ×6 |
-| 19:30 | **soyelmas_capito132**: Fly-A-Pet Potion | **Puppylover227331**: Ride-A-Pet Potion, Octopus |
-| 19:30 | **Lewraynzz**: Halo, Pirate Ghost Capuchin Monkey (NFR), Turtle (FR), Candicorn, Hare (NR), Munchkin Cat (R), Goldhorn (R) | **sleepy_s0ren**: Pirate Ghost Capuchin Monkey (MFR) |
-| 19:27 | **cutesyxkai**: Mini Pig (MFR), Fly-A-Pet Potion ×2, Dango Penguins | **q1ww7xzx**: Cow (MFR), Cow (FR), Rainbow Maker, Cherry-On-Top, 2022 Birthday Cake, Unicorn Horn |
-| 19:27 | **elinaretee**: Crystal Egg ×5 | **katerina_ishchak**: Retired Egg ×4 |
-| 19:27 | **wskdaks**: Kangaroo (R), Ride-A-Pet Potion, Donut Stroller | **HAHAHAMUCHA**: Dragonfruit Fox (R), Matcha Cat (R), Shrew (R), Guardian Lion (R), Nutcracker Squirrel (MR) |
-| 19:27 | **YourBirthdayCharm**: Blue Ringed Octopus (MR) | **12kyanni12k**: Haetyphoon, Latte Kitsune, Pet Handler Pro Certificate, Scarecrow Box, Standard Capuchin Box |
-| 19:27 | **Svdanurrr**: Grim Dragon (FR), Latte Kitsune (NFR), Cheetah (NFR), Munchkin Cat (N), French Bulldog (MR), Pig (R), Skelicorn (MFR), Great Pyrenees (MFR), Arctic Dusk Dragon (FR), Fly-A-Pet Potion, Amami Rabbit | **akeks_74**: Haetae (FR) |
-| 19:27 | **grijfe8r**: Ride-A-Pet Potion ×2 | **Mr_iziponik**: Black Macaque (N) |
-| 19:27 | **ykaylx**: Christmas Pudding Pup (MFR), Christmas Pudding Pup (NR), Ride-A-Pet Potion | **ew_darsky**: Cryptid (FR) |
-| 19:27 | **krimpriiz**: Komodo Dragon, Sasquatch, Snorgle, Badger | **AiBike_2akk**: Christmas Pudding House |
-| 19:27 | **KotMonster7**: Dragonfruit Fox, Dango Penguins | **avokado_6001**: Fly-A-Pet Potion ×3 |
-| 19:27 | **Polinamasha123**: Haetyphoon | **Daria_PON1**: Fly-A-Pet Potion ×3 |
+| 19:36 | **ulikemylook**: Shadow Dragon (FR) | **addmeon_mymain**: Owl (NFR) |
+| 19:36 | **rainbown758**: Sailor Cap, Aviator Hat | **clqvdxyalt**: Pancake Stack |
+| 19:36 | **Artofwar_Darkxwolf17**: Hippogriff (F), Zebra ×4, Mexican Wolf, Pangolin, California Condor | **Esmiraks2014**: Ride-A-Pet Potion |
+| 19:36 | **AL1C3W0RLDD**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion | **vasek22112000**: Turtle (FR) |
+| 19:36 | **artem_rbz18**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion | **pivozkranu**: Kangaroo (FR) |
+| 19:36 | **mert3967**: Sakura Spirit (MFR) | **Adrirblxx**:  |
+| 19:36 | **Matsukoooooo**: Flamingo (R), Strawberry Penguin, Ring-Tailed Lemur | **oneloveus**: Cabbit (R) |
+| 19:36 | **noname777skibidi**: Cow (FR) | **getsdar**: Turtle (FR), Pig (FR) |
+| 19:36 | **lillianruth22hv**: Winged Tiger | **puppy_2011owo**: Spring Bunny Hood, Christmas Pudding Pup |
+| 19:36 | **Onionlover_07**: Strawberry Shortcake Bat Dragon (R), Rain Cloud Hat, Spring Bunny Hood, Bewitched Hat | **Whitecandy001**: Hyena (MFR) |
+| 19:36 | **StankFart_Jr**: Fly-A-Pet Potion, White Amazon | **getsdar**: Spring Bunny Nose |
+| 19:36 | **B282728**: Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR), Therapy Dog (M) | **Adoptmetakc**: Haetae (FR) |
+| 19:36 | **B282728**: Dalmatian (FR) | **Adoptmetakc**: Rainbow Maker |
+| 19:36 | **Chrysalsky**: Goose (NFR), Fly-A-Pet Potion ×2, Tiny Wings, Amami Rabbit (MFR), Jeff's Nametag | **Jillian_Clarice**: Alpaca (NFR) |
+| 19:36 | **B282728**: Arctic Reindeer (FR), Arctic Dusk Dragon (FR), Peachick (M) | **Adoptmetakc**: Rainbow Maker |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
