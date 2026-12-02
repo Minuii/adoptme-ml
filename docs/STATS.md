@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 15:01 UTC by the scrape workflow._
+_Updated 2026-12-02 15:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 15:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 96,048 | 2026-12-02T15:00 |
-| elve | 22 | 82,787 | 2026-12-02T15:01 |
+| amvgg | 22 | 96,607 | 2026-12-02T15:11 |
+| elve | 22 | 83,609 | 2026-12-02T15:10 |
 
-## AMVGG completed trades: 99,164 total
+## AMVGG completed trades: 99,166 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 2,333 |
+| 2026-12-02 | 2,335 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,8 @@ _Updated 2026-12-02 15:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 15:06 | **xiparo**: 2022 Birthday Party Hat | **scl4w**: Turtle (FR) |
+| 15:06 | **Darling_P416**: Kitty Biscuit ×2 | **ahopslzhhh**: Fly-A-Pet Potion |
 | 15:00 | **Gumy_Myka**: Hedgehog (FR) | **summerteigetje**: Dalmatian (FR) |
 | 15:00 | **200821dasha**: Pain au Chat (M), Gemstone Egg | **Lilla_Liya**: Cerberus (NFR) |
 | 15:00 | **FastestNeon**: Evil Unicorn (FR), Diamond Butterfly (NFR) | **AsianIceCold**: Frost Dragon (FR) |
@@ -52,8 +54,6 @@ _Updated 2026-12-02 15:01 UTC by the scrape workflow._
 | 15:00 | **lina200r**: Crow (NFR), Evil Unicorn (FR), Parrot (NFR), Cow (FR) ×2, Fly-A-Pet Potion, Ride-A-Pet Potion | **IsraaxD007**: Bat Dragon (FR), Spring Bunny Hood |
 | 15:00 | **MapleLull**: Ride-A-Pet Potion ×6 | **ChvrlieMorningstvr**: Fallow Deer (R) |
 | 15:00 | **l_i8ra7**: Ride-A-Pet Potion | **XxDxngerous_WishesxX**: Panda (FR) |
-| 15:00 | **K_s726**: Grim Dragon (MFR), Ride-A-Pet Potion | **NathanPlayz83**: Diamond Hummingbird (MFR), English Sheepdog (MFR), Diamond King Penguin, Husky (R), Giant Gold Scarab (MFR) |
-| 15:00 | **De4he8**: Unicorn | **SaGEEVerlY1912**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
