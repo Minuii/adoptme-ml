@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 02:31 UTC by the scrape workflow._
+_Updated 2026-12-02 02:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 02:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 61,495 | 2026-12-02T02:30 |
-| elve | 22 | 42,703 | 2026-12-02T02:31 |
+| amvgg | 22 | 61,905 | 2026-12-02T02:40 |
+| elve | 22 | 43,455 | 2026-12-02T02:40 |
 
-## AMVGG completed trades: 97,221 total
+## AMVGG completed trades: 97,251 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 390 |
+| 2026-12-02 | 420 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 02:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:30 | **HELL0J0SEPH**: Fairy Bat Dragon (FR), Siamese Cat (R) | **sebastien_bg2020**: Turtle (FR) ×2 |
-| 02:30 | **purinsitoelmejor**: Fly-A-Pet Potion | **pykizavertina**: Pet Handler Pro Certificate |
-| 02:30 | **bubbleaxolot**: Cerberus, Spring Bunny Nose, Propeller Hat, Pancake Stack, Red Dutch Guinea Pig | **Navaehocute**: 2022 Birthday Party Horn |
-| 02:30 | **Zak_0250**: Husky (NFR) | **iquivz4**: Dracula Parrot (MFR), Fly-A-Pet Potion |
-| 02:30 | **leewpy**: Haetyphoon | **iquivz4**: Spring Bunny Hood |
-| 02:30 | **rafaelousthecrazy**: Turtle, Fly-A-Pet Potion, Ride-A-Pet Potion, Purrowl (N), Thunderfisher (N), Snow Puma (R), Mummy Spider (N), Frankenfeline (M), Picnic Basket, Security Spotlight | **OMGATERGFF**: Fairy Bat Dragon (FR) |
-| 02:30 | **getzy4sh**: Rainbow Dragon | **Wockillzzz2**: Ride-A-Pet Potion ×3 |
-| 02:30 | **anisa_armyxx**: Parrot (FR) ×2 | **ANDY_245780**: Parrot (NFR) |
-| 02:25 | **jkha7**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 | **Cynor0x**: Polar Bear (NFR) |
-| 02:25 | **clalouetciedh**: Chocolate Dutch Guinea Pig (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **loncher183**: Cow (FR) |
-| 02:25 | **bolzani001111**: Haetyphoon ×10 | **quVare_PDF**: Arctic Reindeer (FR) |
-| 02:25 | **reserbadong2**: Cow (R), Matcha Cat | **karinating2**: Strawberry Shortcake Bat Dragon (FR) |
-| 02:25 | **MaxSpeeeed**: Kangaroo (FR) ×2 | **Ambiiixo**: Undead Jousting Horse (FR) |
-| 02:25 | **iquivz4**: Cryptid (FR), Diamond Egg | **KIWIGrbx**: Siamese Cat, Crocodile (R), Toaster Hat, Papa Moose (R), Emperor Gorilla (R), Gaelic Fae (N), Pirate Ghost Capuchin Monkey (R), Leopard Shark (N), Matcha Cat, Shrew, Meerkat (R), Unicorn Backpack, Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Dracula Parrot (MR) |
-| 02:25 | **Bananagranny05**: Ride-A-Pet Potion ×3 | **BIg_BoRdy**: Brown Bear |
+| 02:40 | **HGJohnson13**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **reserbadong2**: Turtle (R), Turtle |
+| 02:40 | **lowerbunny**: Fly-A-Pet Potion | **charlz130**: Chicken |
+| 02:40 | **PossiblyBilled369**: Owlbear (NR) | **hopia00**: Unicorn Horn |
+| 02:40 | **CloudAMs**: Crystal Egg ×18 | **lowerbunny**: Ride-A-Pet Potion |
+| 02:40 | **0o0Username0o0**: Bubblegeist (N), Bubblegeist | **Vortex_F1213**: Ride-A-Pet Potion |
+| 02:40 | **KingSantix05**: Shadow Dragon Ducky (NFR), Diamond Egg | **shviksa_V**: Stray Cat Dragon (M) |
+| 02:40 | **apples_oopp1**: Ash Zebra (N), Paint Sealer ×2 | **lovealleycats**: Fly-A-Pet Potion |
+| 02:40 | **leblancc99**: Strawberry Tortle ×2 | **kiki_chen321**: Candicorn (NFR) |
+| 02:40 | **clalouetciedh**: Dragonfly ×18 | **r0mmul4s**: Ride-A-Pet Potion |
+| 02:40 | **saverboy75**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **playcookieplay8576**: Unicorn (NFR) |
+| 02:40 | **blossopeony**: Snow Monkey, Spring Bunny Feet, Pink Heart Glasses | **KittyCrustalt2**: Panda (NFR) |
+| 02:40 | **TaimeKero**: Jester Dragon (NFR), Dango Penguins | **cHarMing_ActOr12**: Candyfloss Chick (FR) |
+| 02:40 | **oo7446**: Turtle (NFR), Kangaroo (FR), Fly-A-Pet Potion ×2 | **MaxSpeeeed**: Cow (NFR) |
+| 02:40 | **moonlarielle**: Cherub Chipmunk (M), Tuxedo Cat, Pupcicle, Pain au Chat | **Livxhze**: Fly-A-Pet Potion |
+| 02:40 | **ishibana0967**: Unicorn | **LovingZayn23**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
