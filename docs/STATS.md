@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 13:01 UTC by the scrape workflow._
+_Updated 2026-12-02 13:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 13:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 89,280 | 2026-12-02T13:00 |
-| elve | 22 | 75,620 | 2026-12-02T13:01 |
+| amvgg | 22 | 89,839 | 2026-12-02T13:11 |
+| elve | 22 | 76,476 | 2026-12-02T13:10 |
 
-## AMVGG completed trades: 98,723 total
+## AMVGG completed trades: 98,757 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,892 |
+| 2026-12-02 | 1,926 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 13:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:00 | **astraleashi**: Pain au Chat ×12 | **Cammy60033**: Ride-A-Pet Potion ×2 |
-| 13:00 | **zeejnaa**: Ghost (M) | **ikabackflip**: Fly-A-Pet Potion |
-| 13:00 | **smartcookiejuly**: Ride-A-Pet Potion ×2 | **Engla06301**: Dire Wolf (M) |
-| 13:00 | **kalil4456**: Husky | **Xxxxashhhh**: Fly-A-Pet Potion |
-| 12:56 | **astraleashi**: Pain au Chat ×12 | **6evesvokhaha**: Fly-A-Pet Potion |
-| 12:56 | **girluaintfoolingme**: Pupcicle (MR), Ride-A-Pet Potion | **K1MM007**: Pupcake (MFR) |
-| 12:56 | **OofitOlly**: Dango Penguins (MFR), Amami Rabbit (N), Moon Rabbit | **K1MM007**: Turtle (NFR) |
-| 12:56 | **kawaiMiku11**: Dancing Tube Hat, Latte Motorcycle | **catdegrat**: Ride-A-Pet Potion |
-| 12:56 | **Theonly_Naomi89**: Mermicorn (NR), Alpaca (R), Tiny Wings, Fly-A-Pet Potion, Ride-A-Pet Potion, Arctic Fox (R), Spring Bunny Feet | **Wildflower_461**: Dalmatian (NFR) |
-| 12:56 | **KatsuTatsuya**: Fairy Bat Dragon (FR) ×2, Cow (FR) ×5, Candicorn (NFR), Fly-A-Pet Potion ×2 | **Risefromdark**: Frost Dragon (FR) |
-| 12:56 | **Annieimnida123go**: Platypus (FR), Unicorn (NR), Ride-A-Pet Potion | **KatsuTatsuya**: Ice Cream Hermit Crab (N) |
-| 12:56 | **lildaminii**: Kangaroo (FR) | **Sofixiskiller**: Ride-A-Pet Potion ×18 |
-| 12:56 | **Yochi_GC**: Halloween White Mummy Cat (M) | **NNuWiIxxX_14**: Skelicorn (M) |
-| 12:56 | **Maybeimnotbig**: Vampire Dragon (R), Dango Penguins (NFR) | **plenik233**: Candicorn (FR) |
-| 12:56 | **alooshy123456789**: Fairy Bat Dragon (NFR), Munchkin Cat (NFR), Albino Monkey (FR), Fly-A-Pet Potion | **Leon555s5**: Haetae (FR) |
+| 13:11 | **Kit_tblmamymav1**: Puffin, Dango Penguins | **noor_san0**: Pain au Chat (M) |
+| 13:11 | **COWZaydenFox2020**: Munchkin Cat (R), Pupcicle, Head Chef, Gold Crown | **jefuhruddhfijf**: Tilcayo |
+| 13:11 | **FRE4KS4TN1GHT**: Kangaroo (MFR), Cabbit (FR) | **yanchik0067**: Arctic Reindeer (NFR) |
+| 13:11 | **auiciq_isp**: Toy Poodle (M), Ghostly Cat (MR) | **oh_eql**: Black Macaque (M) |
+| 13:11 | **pepapepa333**: Field Mouse, Caelum Cervi (R), Frost Unicorn (FR), Ride-A-Pet Potion | **L0VE_SPELLS**: Halo |
+| 13:11 | **Panda_Ice46**: Lava Dragon (MFR) | **Adrirblxx**: Siamese Cat (NFR) |
+| 13:11 | **Makertik_Not**: Cryptid (FR), Turtle (R) | **sharmine_langs**: Blazing Lion (R), Fly-A-Pet Potion |
+| 13:11 | **astraleashi**: Pain au Chat ×18 | **NotSweatyOnion**: Ride-A-Pet Potion ×3 |
+| 13:11 | **Blueberry_Storyy**: Parrot (FR), Meerkat (R), Cake Friend | **prorabik_krytou**: Cow (NFR), Jellyfish (NFR), Fairy Bat Dragon (FR), Christmas Pudding Pup (N), Border Collie |
+| 13:11 | **Liza10kis**: Frost Unicorn (FR) | **Serenadf13**: German Shepherd (MFR) |
+| 13:11 | **unknown_282012a**: Strawberry Tortle, Dragonfruit Fox | **lolacc1234567890**: Turtle (FR) |
+| 13:11 | **rayfofakawaii**: Dango Penguins (NFR), Fallow Deer (R), Count Slothula | **ChloeLovxly**: Candicorn |
+| 13:11 | **Preppy_malsie**: Hedgehog (MFR), Crow (FR), Cow (FR), Santa Hat, Ice Cream Cone Hat, Spring Bunny Hood, Strawberry Shortcake Bat Dragon (FR), Turtle (FR), Kangaroo (R) | **qsnmnn**: Crow (MFR) |
+| 13:11 | **264audrey**: Moon Rabbit | **Yamenzoj**: Snowball Pet |
+| 13:11 | **Alaska_rdx**: Cheesecake Hat, Corndog Mustache, Pink Butterfly Wings, Pink Hightops | **rewwii_u0**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
