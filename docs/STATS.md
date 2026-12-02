@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 20:31 UTC by the scrape workflow._
+_Updated 2026-12-02 20:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 20:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 116,122 | 2026-12-02T20:30 |
-| elve | 22 | 102,892 | 2026-12-02T20:31 |
+| amvgg | 22 | 116,691 | 2026-12-02T20:41 |
+| elve | 22 | 103,708 | 2026-12-02T20:40 |
 
-## AMVGG completed trades: 100,448 total
+## AMVGG completed trades: 100,466 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 3,617 |
+| 2026-12-02 | 3,635 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 20:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:30 | **3lla_ch3rryii**: Tiny Wings | **milkanaru2_13**: Toaster Hat |
-| 20:30 | **lilmlp**: Pretty Pony (MR) | **jypit0410j**: Candy Hare (NFR), Pet Handler Pro Certificate |
-| 20:30 | **millka11111111**: Glormy Dolphin (N) | **Fan_iNoobasya**: Fly-A-Pet Potion |
-| 20:30 | **darkknight_7681**: Strawberry Tortle ×10 | **Meho1234565**: Owl (FR) |
-| 20:30 | **chapa4ka579**: Therapy Dog ×8 | **Elmasinsano_392**: Ride-A-Pet Potion ×2 |
-| 20:30 | **Jasmine_officially1**: Woodpecker (N) ×3 | **Elmasinsano_392**: Ride-A-Pet Potion |
-| 20:30 | **ulikemylook**: Cow (R) ×2, Elephant (R), Pet Handler Pro Certificate | **GrumpDummy**: Sugar Glider (NFR) |
-| 20:30 | **joustin_89224**: Arctic Fox (R) | **pifi6667**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 |
-| 20:30 | **nuggets0162**: Pink Betta Fish, Amber Butterfly (N), Ehecatl (N), Penguin, Ginger Cat | **joustin_89224**: Ride-A-Pet Potion |
-| 20:30 | **Samantha_102969**: Copycat (R), Fallow Deer (R), Chocolate Chip Bat Dragon Backpack, Bat Wings, Ride-A-Pet Potion, Hamster (R), Galaxy Explorer Helmet | **LalayS2z**: Border Collie |
-| 20:30 | **Kurre0157**: Goose (FR), Panda (NR) | **SpinsStars_8**: Strawberry Shortcake Bat Dragon (FR) |
-| 20:30 | **getsdar**: Ride-A-Pet Potion | **Containeringranch**: Tuxedo Cat (R) |
-| 20:30 | **ploB_666**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×3 | **lotusbnnie**: Caterpillar (R) |
-| 20:30 | **tortoker2**: Ride-A-Pet Potion | **Masha_Caxarok70**: Gemstone Egg ×2 |
-| 20:30 | **sakunary_1328**: Narwhal (NR) | **Adore_IvaXx**: Ride-A-Pet Potion |
+| 20:41 | **claireg0402**: Candicorn (R), Candicorn | **sweetiescurse**: Goose |
+| 20:41 | **simlexz**: Cabbit, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Xxfortnite401kxX**: Cow |
+| 20:36 | **Ma_ngo15**: Pupcicle (MR) | **m4rt1nm5**: Arctic Fox (FR) |
+| 20:36 | **EmiliOnlyMyy**: Ermine (N) | **popadastr000**: Ride-A-Pet Potion |
+| 20:36 | **piixap**: Munchkin Cat (MFR), Siamese Cat | **bypalmas**: Cryptid (FR) |
+| 20:36 | **ExpertChipmunkPro**: Phantom Dragon (M) | **plushrafa**: Phantom Dragon (MFR) |
+| 20:36 | **camiilita_7w7**: Giant Panda (R) | **galaxy_moonster**: Candicorn (MFR), Kangaroo (FR), Bready Necklace |
+| 20:36 | **horusbo111**: Balloon Unicorn (FR) | **elvqann**: Cow (FR) ×3, Cow, Turtle (FR), Border Collie (R) |
+| 20:36 | **rabbid363**: Dalmatian (FR), Elephant (FR), Candyfloss Chick (NFR), Cow (NFR) | **xxjohnjokexx**: Owl (FR) |
+| 20:36 | **yk_xlea**: Cow (FR), Kangaroo (NFR), Ride-A-Pet Potion | **BABA_ZLATA09**: Cow (NFR) |
+| 20:36 | **fishymiss_y**: Count Slothula, Kitty Bat, Snow Cat (N) | **7ckyy**: Ride-A-Pet Potion |
+| 20:36 | **sirtimmy1234**: Cow (R), German Shepherd (MR), Unicorn Horn, Candyfloss Chick (FR), Albino Monkey (FR), Brown Bear (NFR), Border Collie (FR), Golden Jaguar (MR), Flaming Fox (NR), Shrew (R), German Shepherd (NR) | **Lda280**: Parrot (FR) |
+| 20:36 | **KnifeonKeys**: Glormy Leo (MFR), Red Dutch Guinea Pig (MFR), Nessie (MFR), Evil Unicorn, Brown Bear (MFR) | **starIastic**: Giraffe (FR) |
+| 20:36 | **justine_sauve**: Unicorn (NFR), Shiba Inu (N) | **Max_C0r3**: Sheeeeep |
+| 20:36 | **baby_demonakakj**: Llama (R) | **fjfjjdhnfnc**: Spring Bunny Feet, Mrs. Whiskerpips (R) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
