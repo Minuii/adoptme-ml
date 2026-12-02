@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 23:46 UTC by the scrape workflow._
+_Updated 2026-12-02 23:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 23:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 124,861 | 2026-12-02T23:45 |
-| elve | 22 | 114,219 | 2026-12-02T23:46 |
+| amvgg | 22 | 125,216 | 2026-12-02T23:55 |
+| elve | 22 | 114,976 | 2026-12-02T23:55 |
 
-## AMVGG completed trades: 101,031 total
+## AMVGG completed trades: 101,063 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 4,200 |
+| 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 23:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:45 | **YukiPlays_0**: Squid, Golden Unicorn, Clementine Owl, Rainbow Trout ×2, Praying Mantis, Momma Moose | **Aslie_17**: Ride-A-Pet Potion |
-| 23:45 | **inputw**: Dragonfruit Fox | **eme_isthebest**: Dango Penguins |
-| 23:45 | **margonikz**: Kangaroo (NFR), Peacock (FR), Ride-A-Pet Potion | **Flamingo101312**: Strawberry Shortcake Bat Dragon (FR) |
-| 23:45 | **monkeytacticxx**: Dumpling Friend Hat, Cherry Blossom Flower Sticker ×4 | **sleepysmi**: Ride-A-Pet Potion |
-| 23:45 | **elproXD_7v7**: Chihuahua ×7 | **dasha_kotik479**: Ride-A-Pet Potion ×2 |
-| 23:45 | **newj6rsey**: Purple Butterfly (MFR), Hare (MFR), Water Rabbit (MFR), Puffer Fish (MFR) | **playpretend2**: Shark Puppy (MFR) |
-| 23:45 | **no_xwifi1**: Jester Dragon (NFR) | **Loverliere4**: Ranger Beaver (M), Christmas Pudding Pup, Starfish (MR) |
-| 23:45 | **atracttion**: Moose Calf (MFR), Turtle (NFR), Dragonfruit Fox (MFR), Elephant (NR), Flaming Fox (MFR), Arctic Fox, Snow Monkey (MFR), Tombstone Ghostify | **kaylamicmi**: Cabbit (MFR) |
-| 23:45 | **Serperior_JoelW**: Shiver Wolf (MR), Sheeeeep (NFR), Kiwi (MFR), Werewolf (FR) | **4olandd**: Cow (NFR) |
-| 23:45 | **airascoolalt**: Shark Puppy Sticker, Rubber Ducky (M), Waffle Wyrm, Pomeranian, Thunderfisher | **Lda280**: Hopbop (M) |
-| 23:45 | **Whit3_Man52**: Fly-A-Pet Potion ×9 | **Uni_cQrn**: Tilcayo |
-| 23:40 | **Lda280**: Matcha Cat, Shrew, Zombie Buffalo, Hyena (R), Polar Bear, Dango Penguins | **Bob_xaBalHuk42**: Turtle (FR) |
-| 23:40 | **a1dennxq**: Fly-A-Pet Potion, Royal Egg ×4 | **Rubydxmn**: Ride-A-Pet Potion ×2 |
-| 23:40 | **nortonzBoxers**: German Shepherd (MFR) | **harpsealpaws**: Unicorn Horn |
-| 23:40 | **QueenFrostChill2005**: Goat (MFR) | **Myaltiscrazy08**: Queen Bee (MFR), Candy Cane Snail (MR), Cheetah (MFR), Green Butterfly (MFR) |
+| 23:55 | **k1s0k11**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
+| 23:55 | **Luo_yi1234567**: Fly-A-Pet Potion, Mochi Meow, Purrowl | **Queenayeshacutegirl**: Ride-A-Pet Potion ×2 |
+| 23:55 | **Rin_It0sh1DM**: Bee (N), Squid, Poodle (M), Dog (M), Pink Dog (N), Lunar Ox | **XzMonolds**: Fly-A-Pet Potion |
+| 23:55 | **Lolxdbraez**: Owl (FR) | **gunsuppressors**: Frost Unicorn (MFR) |
+| 23:55 | **jrlap53**: Arctic Dusk Dragon (NR) | **actinglikebrokendoll**: Frostbite Bear (FR) |
+| 23:55 | **cunlainy**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×10 | **QueenVfFlamec91**: Turtle (FR) |
+| 23:55 | **ReadyWest**: Cabbit (FR) | **NutsLovee**: Fly-A-Pet Potion ×15 |
+| 23:55 | **C0PHYAK**: Fly-A-Pet Potion ×12 | **QueenVfFlamec91**: Turtle (FR) |
+| 23:55 | **Fox2Fi**: Field Mouse (NFR), 2022 Birthday Cake, Polar Bear (NFR), Dragonfruit Fox (N), Panda (NR), Shark Puppy (R), Lion (R), Winged Tiger (R), 2022 Birthday Confetti Cannon, Ride-A-Pet Potion | **Sillyseal_026**: Blazing Lion (FR) |
+| 23:55 | **miserylit**: Amami Rabbit (MFR) | **syasyarizky112**: Latte Kitsune (N) |
+| 23:55 | **lola_swiet**: Ride-A-Pet Potion ×2, Hooray Pink Mega Neon Paint | **wavehrt**: Strawberry Clip, Flower Aura ×2, Strawberry Hat |
+| 23:55 | **ANNrocks15**: Siamese Cat (MFR), Sugar Glider (MFR), Hare (MFR), Rain Cloud Hat | **beatsvic**: African Wild Dog (NFR) |
+| 23:55 | **shodidodi**: German Shepherd | **pollito_conalioli222**: Mecha R4BBIT (N) |
+| 23:55 | **Eris_BiggestFan**: Munchkin Cat | **kionkion09**: Shark Puppy |
+| 23:55 | **slaughtervitaI**: Pain au Chat (M) | **N0TH1NG_toSSBD**: Matcha Cat (R) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
