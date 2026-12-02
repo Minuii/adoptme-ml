@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 09:01 UTC by the scrape workflow._
+_Updated 2026-12-02 09:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 09:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 77,388 | 2026-12-02T09:00 |
-| elve | 22 | 62,879 | 2026-12-02T09:01 |
+| amvgg | 22 | 77,866 | 2026-12-02T09:11 |
+| elve | 22 | 63,526 | 2026-12-02T09:10 |
 
-## AMVGG completed trades: 98,033 total
+## AMVGG completed trades: 98,052 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,202 |
+| 2026-12-02 | 1,221 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 09:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:00 | **Reyeyerafifp**: Fairy Bat Dragon (FR) | **zpdanila2**: Mermicorn (FR) |
-| 09:00 | **olddeathcore**: Ride-A-Pet Potion ×6 | **Reyeyerafifp**: Papa Moose |
-| 09:00 | **ii_aldrin20**: Cow (FR) | **user9461037**: Turtle (FR), Unicorn (NFR) ×2 |
-| 09:00 | **MilenkArtiom**: Balloon Unicorn (FR), Owl, Parrot, Haetae, Evil Unicorn (FR), Cow (NFR) | **AlinaAtRoblox**: Bat Dragon (FR) |
-| 09:00 | **vcloss**: Bat (MFR), Ox (MFR), Mouse (M) | **Omar2002548**: Red Crowned Crane (M) |
-| 09:00 | **vcloss**: Kelp Crewmate (MFR), Skelicorn (MR) | **Omar2002548**: Seagull (M) |
-| 09:00 | **anyuttkaaaa2**: Strawberry Shortcake Bat Dragon (FR) | **Alycialolpop1**: Turtle (FR), Arctic Fox (FR), Ride-A-Pet Potion ×2 |
-| 09:00 | **Omar2002548**: Fly-A-Pet Potion | **Eldrian06**: Invisible Wings |
-| 09:00 | **onaugust15**: Strawberry Shortcake Bat Dragon (FR) | **vqst4r**: Goose (FR) |
-| 09:00 | **Callme_Mary45**: Momma Moose (MR) | **N_YourLP11**: Fly-A-Pet Potion ×2 |
-| 09:00 | **henrissy0**: Gemstone Egg ×8 | **opopipipiop**: Dango Penguins ×2 |
-| 09:00 | **XXITS_BLUEXX0YT**: Red Squirrel (R) | **lucycofi**: Bunny Swirl (R) |
-| 09:00 | **ItzAina_JPN**: Ride-A-Pet Potion | **adoptrade12**: Oakee (M), Aye Aye (M) |
-| 09:00 | **mommy_vka123**: Border Collie, Chihuahua | **vfiffj574**: Hare, Ride-A-Pet Potion ×2, Lion Cub, Pancake Stack |
-| 09:00 | **addmysecondaccount**: Cake Friend, Chihuahua | **Yurika_Xleb**: Ride-A-Pet Potion |
+| 09:11 | **sjkshwiei**: Ride-A-Pet Potion, Pupcake | **Waq1uxx**: Lamb (R) |
+| 09:11 | **Katya_fruis**: Milk Choccybunny (M), Chihuahua ×2, Black-Footed Ferret, Stray Cat Dragon | **nounkiq**: Ride-A-Pet Potion |
+| 09:11 | **TheKindAndOnly**: Haetae (FR), Orchid Butterfly (FR), Fairy Bat Dragon (FR), Winged Tiger (R), 2022 Birthday Party Hat | **lockefoo**: Frost Dragon (FR), Fly-A-Pet Potion |
+| 09:11 | **lashayasadm**: Crow (FR), Ride-A-Pet Potion ×14 | **s_tvvrn**: Parrot (FR) |
+| 09:11 | **D_o0x5**: Ride-A-Pet Potion | **adorable_rhian**: Chocolate Chip Bat Dragon Backpack |
+| 09:11 | **dimetacrine**: Frostbite Bear (R) | **no_anniaomg**: Albino Monkey (R), Ride-A-Pet Potion ×2 |
+| 09:11 | **AngelsHarxx_Lilyluvz**: Owl (FR), Goose (NFR), Nessie (MFR), Chocolate Chip Bat Dragon (FR) | **sashalox13345**: Alpaca (MFR) |
+| 09:11 | **fghtdf8**: Purrowl ×2, Skelicorn ×2, Electric Hornet, Ehecatl, Toxic Kaijunior, Arctic Hare, Yellow Butterfly, Diamond Mahi Mahi ×3 | **Anapalu409**: Ride-A-Pet Potion |
+| 09:11 | **adoptmeplayerhi10**: Yule Log Dog (MFR), Kitty Bat (M) | **Holauwusoyley**: Strawberry Shortcake Bat Dragon (FR) |
+| 09:11 | **chongtah**: Huntsman Robin, Dragonfly, Swordfish ×3, Corgi ×3, Gold Mahi Mahi, Robot, Little Lamb, Crimson Cape, Snowy Mammoth, Toucan ×2, Poodle ×3 | **ZYZA_3800**: Pupcicle |
+| 09:11 | **pinkysworn**: Turtle (NFR), Fly-A-Pet Potion | **Markopolisen9**: Goat, Lion Cub (R), Strawberry Tortle, Matcha Cat |
+| 09:11 | **nightskun**: Horse (NFR), Tasmanian Tiger (N), Mexican Wolf (N), Admin Abuse Egg ×4, Pandaguin Glooptodog ×2, Caramelgeist ×3 | **Enjin0209**: Stray Cat Dragon (M) |
+| 09:11 | **qzeifnx_1**: Thunderfisher (M) | **dasha_123qwr**: Ride-A-Pet Potion |
+| 09:11 | **preppygurl_787**: Husky (MFR) | **Max_game751**: Chocolate Dutch Guinea Pig (MFR), Pancake Stack, Banana Hat |
+| 09:11 | **fiasmail**: Strawberry Tortle (R) | **Gybkabob593**: Albino Monkey (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2, 2021 Uplift Butterfly (NR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
