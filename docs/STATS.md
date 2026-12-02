@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 15:46 UTC by the scrape workflow._
+_Updated 2026-12-02 15:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 15:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 98,574 | 2026-12-02T15:45 |
-| elve | 22 | 85,513 | 2026-12-02T15:46 |
+| amvgg | 22 | 99,287 | 2026-12-02T15:56 |
+| elve | 22 | 86,416 | 2026-12-02T15:55 |
 
-## AMVGG completed trades: 99,331 total
+## AMVGG completed trades: 99,383 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 2,500 |
+| 2026-12-02 | 2,552 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 15:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:45 | **sxgarrXO**: Ride-A-Pet Potion, Bunny (M), Wailing Mr. Whiskerpips Sticker | **lovealleycats**: Spring Bunny Feet |
-| 15:45 | **gag_gaag**: Ballet Swan, Spring Bunny Nose, Ice Cream Cone Hat, Copycat (R), Toxic Kaijunior (MR) | **minv9a**: Jester Dragon (N), Tortuga de la Isla |
-| 15:45 | **mistlerolli**: Mini Pig (R), Rain Cloud Hat, Silverback Gorilla | **nic0l3xxe**: Fairy Bat Dragon (NFR) |
-| 15:41 | **lovesoursweet**: Fly-A-Pet Potion ×3 | **Just_Mattluo**: Unicorn (NFR) |
-| 15:41 | **love_cat6242**: Ride-A-Pet Potion ×2, Gemstone Egg | **nikysha009**: Dragonfruit Fox |
-| 15:41 | **rurueirueiieoeo**: Fly-A-Pet Potion | **Bekhan_omg**: Mummy Spider (M), Caramelgeist (M), Magic House Door |
-| 15:41 | **sunflower103512**: Turtle (R), Ram (NFR) | **pjpjash**: Fairy Bat Dragon (FR), Unicorn, White Chef Hat |
-| 15:41 | **asi_kurdin2010**: Chocolate Chip Bat Dragon (FR) | **EGG130820**: Peppermint Penguin (FR) |
-| 15:41 | **megasupper_profi**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×3, Pet Handler Pro Certificate ×2 | **azxpredxtorn**: Unicorn (MFR) |
-| 15:41 | **UmmBakrAlCali**: Pet Handler Pro Certificate | **ispilledmygut**: Alley Cat |
-| 15:41 | **bhiibhv**: Fly-A-Pet Potion, Corgi (N) | **ApexPrime09**: Ride-A-Pet Potion ×2 |
-| 15:41 | **eclipty5**: Toaster Hat | **TANSKlN**: Pet Handler Pro Certificate ×3 |
-| 15:41 | **BMWSHKA666**: Unicorn Stroller | **polinalollipolly**: Fly-A-Pet Potion |
-| 15:41 | **lov3inz**: Turtle (NFR), Copycat (NFR), Great Pyrenees (M), Ride-A-Pet Potion | **TANSKlN**: Cow (NFR) |
-| 15:41 | **Ryukyu7336**: Goat (MFR) | **bubbleaxolot**: Cryptid (FR) |
+| 15:56 | **bbkxrby**: Gaelic Fae (MFR), Cabbit, Tuxedo Cat (MFR), Amami Rabbit (MR), Ginger Cat (MFR), 2022 Birthday Confetti Cannon, Spring Bunny Hood, Fly-A-Pet Potion, Ride-A-Pet Potion | **Yakubiso**: Lion Cub (MFR) |
+| 15:56 | **ItzDoughnutWorld**: Leopard Cat (MR) | **SwiftKey12484**: Haetyphoon |
+| 15:56 | **lovealleycats**: Pudding Cat ×2 | **Secret_Secretov321**: Ride-A-Pet Potion |
+| 15:56 | **richadayn**: Ride-A-Pet Potion ×11 | **Basikdead**: Shark Puppy (FR) |
+| 15:56 | **TMDung20**: Cow (FR), Pain au Chat | **231dandy132**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
+| 15:56 | **evilbo444**: Fairy Bat Dragon (NFR), Vampire Dragon (NFR) ×4, Jester Dragon (NFR), Cabbit (FR), Kangaroo (FR), Kangaroo (R), Arctic Fox (FR) | **leruval**: Frost Dragon (FR) |
+| 15:56 | **colcolian**: Chocolate Dutch Guinea Pig (NR) | **natfrmct**: Red Dutch Guinea Pig ×2 |
+| 15:56 | **fartingpook367**: Lion Cub (R) | **Ilovedarya35**: Pain au Chat (M) |
+| 15:56 | **Roblox_Sophia112**: Ice Wolf, Red Fox (R) | **mills1xs**: Ride-A-Pet Potion ×2 |
+| 15:56 | **wxhappy**: Ride-A-Pet Potion | **flower_1851**: Gemstone Egg ×2 |
+| 15:56 | **bigmacburger_0**: Chihuahua (M) ×7 | **mamadmasa010**: Diamond Butterfly (FR), Ride-A-Pet Potion |
+| 15:56 | **Melodi17431**: 2021 Uplift Butterfly (MR), Ride-A-Pet Potion | **butterflieshi**: Harp Seal (NR) |
+| 15:56 | **olddeathcore**: Papa Moose (NR), Papa Moose ×12, Fly-A-Pet Potion ×4, Chocolate Dutch Guinea Pig | **lolcryabtit6767**: Papa Moose (MFR) |
+| 15:56 | **Qwexx0ll**: Frost Unicorn (NFR), Rainbow Maker, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **Xseji_js**: Haetae (FR) |
+| 15:56 | **archie_290**: Candyfloss Chick (FR), Cow (R) | **nyavisala**: Angel Wings, Turtle (FR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
