@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 12:11 UTC by the scrape workflow._
+_Updated 2026-12-02 12:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 12:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 86,527 | 2026-12-02T12:11 |
-| elve | 22 | 72,940 | 2026-12-02T12:10 |
+| amvgg | 22 | 86,772 | 2026-12-02T12:15 |
+| elve | 22 | 72,963 | 2026-12-02T12:15 |
 
-## AMVGG completed trades: 98,551 total
+## AMVGG completed trades: 98,565 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,720 |
+| 2026-12-02 | 1,734 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 12:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:15 | **xoxsasha0**: Ride-A-Pet Potion | **lemon82974**: Octopus (R) |
+| 12:15 | **serina123199**: Fairy Bat Dragon (FR), Arctic Fox | **tjyvvg**: Cow (FR) |
+| 12:15 | **Omgxx0x**: Cuddly Candle (FR) | **Juvellia_5**: Crystal Egg ×18 |
+| 12:15 | **hayleydgaf**: Tio De Nadal (FR) | **teddybear13842**: Tortoiseshell Guinea Pig |
+| 12:15 | **cyberwarriorsuper**: Siamese Cat (NFR) | **victoria_arianna3**: German Shepherd (MR), Spring Bunny Hood, Husky (NR), Copycat (NR) |
+| 12:15 | **Moommybirh**: Copycat, Gingerbread Hare, Inmate Capuchin Monkey | **ikabackflip**: Ride-A-Pet Potion ×4 |
+| 12:15 | **sigm1_1488**: Pig (R), Arctic Fox (R) | **slcwcup**: Candicorn (FR) |
+| 12:15 | **Lerunhi**: Puffin (NR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Leviodas**: Turtle (FR) |
+| 12:15 | **InxversedTimeiix**: Christmas Pudding House | **vcti05**: Fly-A-Pet Potion |
+| 12:15 | **InxversedTimeiix**: Christmas Pudding House | **4lenl0l**: Ride-A-Pet Potion |
+| 12:15 | **antilucqa**: Cupid Dragon (NFR) | **ADodyc1256**: Copycat (NFR), Jester Dragon (FR), Fly-A-Pet Potion |
+| 12:15 | **Darknesskiller2504**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **Helo_imonyouwalls**: Haetyphoon |
+| 12:15 | **Meowfeetkitten**: Stray Cat Dragon (MFR), Toucan (NF) | **ollxcq**: Vanilla Penguin (NFR) |
+| 12:15 | **princesz_sof1e**: Elf Hat, Elf Bandana, Festive Stocking Shoes | **nastvii3**: Fly-A-Pet Potion, Reindeer Stroller, Mighty Haetyphoon Animated Sticker ×2 |
 | 12:11 | **vasilisasorikova_12**: Ride-A-Pet Potion ×2 | **raeshiia**: Fly-A-Pet Potion |
-| 12:11 | **coqoqek**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×8, Tutu | **lockefoo**: Fairy Bat Dragon (FR) |
-| 12:11 | **SlL3NTHILL**: Evil Unicorn (FR), Ride-A-Pet Potion ×2, Mrs. Whiskerpips (N) | **GTXZR9_z**: Puffer Fish (MFR), Panda (MFR), Giant Blue Scarab (MFR), Coconut Friend (MFR), Coconut Friend (MR), King Bee (MFR), Turtle (FR) |
-| 12:11 | **RobloxUsersEqualHard**: Queen Bee (NFR), Dodo (NFR), Shark (NFR), Diamond Unicorn (NFR) | **SECRET_GAME03**: Turtle (FR) |
-| 12:11 | **bbkxrby**: Wild Boar (MFR) | **vcloss**: Yule Log Dog ×3, Tree Kangaroo ×4, Borhyaena Gigantica (M), Cockroach (MR), Mongoose (M), Flying Fish (MFR), Frogspawn (M), Ermine (M) |
-| 12:11 | **Moloko_2261**: Arctic Fox (FR), Kitsune (NFR) | **perolinhadoparaguai**: Lion (FR) |
-| 12:11 | **deadpo0l293**: Munchkin Cat | **Skellqus**: Dragonfruit Fox ×4 |
-| 12:11 | **hdhvsjosh**: Ride-A-Pet Potion ×2 | **iiFr0gs33**: Bunny Swirl (N) |
-| 12:11 | **Moloko_2261**: Arctic Fox (FR), Kitsune (NFR) | **perolinhadoparaguai**: Lion (FR) |
-| 12:11 | **human4691236**: Dalmatian (MFR), Parrot (FR), Chocolate Chip Bat Dragon (FR), Cherry-On-Top, Spring Bunny Hood | **R_mane444**: Bat Dragon (FR) |
-| 12:11 | **flanbum2**: Unicorn Ducky (N) ×2 | **Mukomi1888**: Ribbon Seal (N) |
-| 12:11 | **lockefoo**: Spring Bunny Hood, Spring Bunny Nose ×2 | **Uglyboy8295**: Ride-A-Pet Potion ×9 |
-| 12:11 | **gigel_sare97**: Sugar Glider (FR) | **gag_gaag**: Tortuga de la Isla (NFR), Ride-A-Pet Potion |
-| 12:11 | **daxalikee2001**: Mermicorn (R), Rhino | **Kety222222222**: Kangaroo (FR), Christmas Pudding Pup, Thunderfisher ×4 |
-| 12:11 | **Julia433_01**: Goat (MFR), Pet Handler Pro Certificate, Ride-A-Pet Potion ×3 | **Grasfar**: Lion Cub (MFR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
