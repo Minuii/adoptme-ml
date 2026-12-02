@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 13:11 UTC by the scrape workflow._
+_Updated 2026-12-02 13:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 13:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 89,839 | 2026-12-02T13:11 |
-| elve | 22 | 76,476 | 2026-12-02T13:10 |
+| amvgg | 22 | 90,061 | 2026-12-02T13:15 |
+| elve | 22 | 76,506 | 2026-12-02T13:15 |
 
-## AMVGG completed trades: 98,757 total
+## AMVGG completed trades: 98,762 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,926 |
+| 2026-12-02 | 1,931 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,11 @@ _Updated 2026-12-02 13:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:15 | **seb_ihhh**: Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **whiso_17**: Matcha Cat |
+| 13:15 | **starburstandevie**: Alpaca (R), Alpaca ×2, Water Rabbit (MFR), Munchkin Cat | **serafima271120**: Alpaca (NR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Gingerbread Mouse |
+| 13:15 | **catoqd**: Ballet Swan (NFR), Pupcicle (N) | **lockefoo**: Strawberry Tortle |
+| 13:15 | **Stefanie_est**: Arctic Dusk Dragon (FR) | **ikabackflip**: Fly-A-Pet Potion ×3 |
+| 13:15 | **galaxy_moonster**: Parrot | **APPUTHEKING123**: Crow (FR), Brown Bear (NFR) |
 | 13:11 | **Kit_tblmamymav1**: Puffin, Dango Penguins | **noor_san0**: Pain au Chat (M) |
 | 13:11 | **COWZaydenFox2020**: Munchkin Cat (R), Pupcicle, Head Chef, Gold Crown | **jefuhruddhfijf**: Tilcayo |
 | 13:11 | **FRE4KS4TN1GHT**: Kangaroo (MFR), Cabbit (FR) | **yanchik0067**: Arctic Reindeer (NFR) |
@@ -49,11 +54,6 @@ _Updated 2026-12-02 13:11 UTC by the scrape workflow._
 | 13:11 | **astraleashi**: Pain au Chat ×18 | **NotSweatyOnion**: Ride-A-Pet Potion ×3 |
 | 13:11 | **Blueberry_Storyy**: Parrot (FR), Meerkat (R), Cake Friend | **prorabik_krytou**: Cow (NFR), Jellyfish (NFR), Fairy Bat Dragon (FR), Christmas Pudding Pup (N), Border Collie |
 | 13:11 | **Liza10kis**: Frost Unicorn (FR) | **Serenadf13**: German Shepherd (MFR) |
-| 13:11 | **unknown_282012a**: Strawberry Tortle, Dragonfruit Fox | **lolacc1234567890**: Turtle (FR) |
-| 13:11 | **rayfofakawaii**: Dango Penguins (NFR), Fallow Deer (R), Count Slothula | **ChloeLovxly**: Candicorn |
-| 13:11 | **Preppy_malsie**: Hedgehog (MFR), Crow (FR), Cow (FR), Santa Hat, Ice Cream Cone Hat, Spring Bunny Hood, Strawberry Shortcake Bat Dragon (FR), Turtle (FR), Kangaroo (R) | **qsnmnn**: Crow (MFR) |
-| 13:11 | **264audrey**: Moon Rabbit | **Yamenzoj**: Snowball Pet |
-| 13:11 | **Alaska_rdx**: Cheesecake Hat, Corndog Mustache, Pink Butterfly Wings, Pink Hightops | **rewwii_u0**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
