@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 05:01 UTC by the scrape workflow._
+_Updated 2026-12-02 05:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 05:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 67,809 | 2026-12-02T05:00 |
-| elve | 22 | 50,570 | 2026-12-02T05:01 |
+| amvgg | 22 | 68,228 | 2026-12-02T05:11 |
+| elve | 22 | 51,263 | 2026-12-02T05:10 |
 
-## AMVGG completed trades: 97,565 total
+## AMVGG completed trades: 97,595 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 734 |
+| 2026-12-02 | 764 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 05:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:55 | **Lqvari**: Christmas Pudding Pup (MFR), Goose (NFR), Unicorn Horn | **Bravo_Avocado**: Alpaca (NFR), Cabbit (NFR), Fly-A-Pet Potion |
-| 04:55 | **kekpop76**: Ride-A-Pet Potion, Pet Handler Pro Certificate, Sweetheart Rat (N) | **XxDxngerous_WishesxX**: Brown Bear (R) |
-| 04:55 | **toniya2001**: Fly-A-Pet Potion | **summerdounut123**: Ice Cream Hermit Crab |
-| 04:55 | **FrontalSphere85**: Halloween Slime Mega Neon Paint, Hooray Pink Mega Neon Paint, Blue Boohoo Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Crimson Heatwave Mega Neon Paint, Gold Tiara, Pink Hightops | **Justlovetae**: Spring Bunny Hood |
-| 04:55 | **puchainela77**: Fly-A-Pet Potion | **aabeeyg**: Wood Pigeon |
-| 04:55 | **divineproblem**: Cow (FR) | **XZzJuhGlowZzX**: Siamese Cat (R) |
-| 04:55 | **AllimudinTzy**: Balloon Unicorn (NFR), Owl (FR) | **iangallagher_s1**: Bat Dragon (FR) |
-| 04:55 | **jairoandresvivasp**: Cow, Ride-A-Pet Potion ×4, Ballet Swan, Fly-A-Pet Potion | **Eltrollinow02010mm**: Strawberry Shortcake Bat Dragon (FR) |
-| 04:55 | **belindaguo25**: Arctic Reindeer (FR) ×2 | **Thecatonthemat8**: Cryptid (FR) |
-| 04:55 | **MonkeyMartlegend**: Ride-A-Pet Potion ×4 | **Lupums**: Jester Dragon |
-| 04:55 | **CrankyCrowx**: Crimson Heatwave Mega Neon Paint | **lkmsdfw**: Ride-A-Pet Potion |
-| 04:55 | **angel2970**: Mini Schnauzer (MR), French Bulldog (M), Fairy Bat Dragon (FR) ×2 | **GrindAccount_N1**: Copycat (MFR) |
-| 04:55 | **lkmsdfw**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **YISUSXZNC**: Arctic Fox (FR) ×4 |
-| 04:55 | **ya_slay5**: Strawberry Shortcake Bat Dragon (FR) | **alesa_ee**: Fairy Bat Dragon (R), Ride-A-Pet Potion ×10, Fly-A-Pet Potion ×2, Kiwi (R) |
-| 04:55 | **Inganta07**: Fly-A-Pet Potion | **Imsocuteandurnot6227**: Cerberus (R) |
+| 05:11 | **truxalot**: Fairy Bat Dragon (FR), Fly-A-Pet Potion ×7 | **Night_Harin**: Strawberry Shortcake Bat Dragon (FR) |
+| 05:11 | **nasttt210**: Ride-A-Pet Potion | **LLD_MM2**: Unicorn |
+| 05:11 | **iconicdollist**: Mechapup (MFR), Dragonfruit Fox (MFR), Zombie Buffalo (MFR), Candicorn (MFR), Toaster Hat | **DoughnutDucks**: Chocolate Chip Bat Dragon (MFR) |
+| 05:11 | **Local_bacon026**: Ride-A-Pet Potion, Ginger Cat (N), River Otter (N), Diamond Griffin | **moonkaser_yt1**: Kid Goat (MR) |
+| 05:11 | **cloudWavedog87**: Ride-A-Pet Potion ×6 | **Aslie_17**: Rice Cake Rabbit (M) |
+| 05:11 | **PixiePawsTrade**: Haetyphoon ×4 | **bloxfruitfromzerotoh**: Strawberry Tortle |
+| 05:11 | **KeimoKaiAlr**: Cryptid (FR) | **acc3m_400**: Haetyphoon ×18 |
+| 05:11 | **Cupidmoe**: Chocolate Chip Bat Dragon (FR) | **afks1eepys**: Kangaroo (FR) ×2 |
+| 05:11 | **bolzani001111**: Haetyphoon ×10 | **YasmelyRD**: Arctic Reindeer (FR) |
+| 05:06 | **neversshy**: Werewolf (NFR), Unicorn, Cotton Candy Hat | **tokiplayz_omila**: Peppermint Penguin (FR), Candicorn (FR) |
+| 05:06 | **xo_laas7**: Mermicorn (R) | **sebastiancinju**: Turtle (FR) |
+| 05:06 | **cbmelissa**: Fly-A-Pet Potion ×3 | **hjhjfjfjfy**: Copycat, Pretty Pony, Mexican Wolf (M), Therapy Dog, S'mores Stroller, Crystal Egg |
+| 05:06 | **Yumi_Rose8**: Ride-A-Pet Potion ×2 | **unicornsun_BD2**: Llama (R) |
+| 05:06 | **deadlylifty**: Swordfish (FR) | **BUS5ED**: Ride-A-Pet Potion |
+| 05:06 | **BUS5ED**: Puffer Fish | **inquireese**: Wyvern (FR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
