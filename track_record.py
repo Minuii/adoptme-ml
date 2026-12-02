@@ -1,4 +1,5 @@
 """Live track record of the daily forecasts (7, 30 and 90 days): score each day's calls once their days are over.
+Project: https://github.com/Minuii/adoptme-ml (site: https://minuii.github.io/adoptme-ml/)
 
     from track_record import record
     R = record(log_folder, snapshots, checked_at)   # build_site.py puts R into site/forecast.json (Stats tab)

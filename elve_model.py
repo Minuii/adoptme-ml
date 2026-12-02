@@ -1,5 +1,6 @@
 """Elve-only model: predict whether Elvebredd moves a pet variant's value up / flat / down over the next H days,
 using only Elvebredd's own change log (no AMVGG, no trades yet).
+Project: https://github.com/Minuii/adoptme-ml (site: https://minuii.github.io/adoptme-ml/)
 
     python elve_model.py            # build the panel, run the walk-forward test, write results/elve_model.md
     python elve_model.py ads        # same test on the months that have offers (trade listings), with and without the offer features

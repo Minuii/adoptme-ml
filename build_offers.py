@@ -1,4 +1,5 @@
 """Offers tab search: every item's trade offers from the last 30 days, one file per item (site/offers/<slug>.json).
+Project: https://github.com/Minuii/adoptme-ml (site: https://minuii.github.io/adoptme-ml/)
 
 Run after build_site.py (it reads site/data.json for the item names). Items only: no trader names or ids, no offer ids.
 A poster who lists the same offer more than once a day counts once (their newest listing). An item's busiest days are

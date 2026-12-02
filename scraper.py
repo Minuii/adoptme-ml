@@ -1,4 +1,5 @@
 """Snapshot Adopt Me data into data/ (plain files, committed to git by the GitHub Action).
+Project: https://github.com/Minuii/adoptme-ml (site: https://minuii.github.io/adoptme-ml/)
 
     python scraper.py values   # Elvebredd + AMVGG value lists -> data/values/<source>/<time>.json.gz
     python scraper.py trades   # AMVGG completed trades (page only shows the last ~100) -> data/trades/<day>.jsonl

@@ -1,4 +1,5 @@
 """Build the GitHub Pages value list: data/ -> site/data.json (git-ignored; the pages workflow runs this).
+Project: https://github.com/Minuii/adoptme-ml (site: https://minuii.github.io/adoptme-ml/)
 
     python build_site.py   # then open site/index.html through a local server: python -m http.server -d site
 """

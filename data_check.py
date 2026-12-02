@@ -1,4 +1,5 @@
 """Data checks: look for discrepancies between what the site shows, what the model uses and what the sources say.
+Project: https://github.com/Minuii/adoptme-ml (site: https://minuii.github.io/adoptme-ml/)
 
     python data_check.py        # after build_site.py; writes site/checks.json, prints a summary
 
