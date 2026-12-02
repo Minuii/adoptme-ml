@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 02:01 UTC by the scrape workflow._
+_Updated 2026-12-02 02:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 02:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 60,215 | 2026-12-02T02:00 |
-| elve | 22 | 41,128 | 2026-12-02T02:01 |
+| amvgg | 22 | 60,680 | 2026-12-02T02:10 |
+| elve | 22 | 41,824 | 2026-12-02T02:10 |
 
-## AMVGG completed trades: 97,139 total
+## AMVGG completed trades: 97,175 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 308 |
+| 2026-12-02 | 344 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 02:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:00 | **syasyarizky112**: Hamster (NFR), Ride-A-Pet Potion | **XDonaltroniskersonX**: Amami Rabbit (N) |
-| 02:00 | **Computerdude127**: Candicorn, Ride-A-Pet Potion | **wjsjdgbdjdjf**: Candicorn (FR) |
-| 02:00 | **1Biahsz_altx**: Retired Egg ×12 | **Ambiiixo**: Chihuahua |
-| 02:00 | **Anna_swith**: Frost Fury (FR), Matcha Cat, Dire Wolf (MFR), Pet Handler Pro Certificate | **krughatoxicoficial**: Candicorn (R) |
-| 02:00 | **maybenanaosaki**: Halo, Owlbear (NFR), Aurora Fox | **XxxWeirdoThingXxx**: Hare (MFR) |
-| 02:00 | **IamCool123Andunot**: Golden Jaguar (M) | **T0rturedSolaris**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
-| 02:00 | **letmefaceverify**: Arctic Fox (R) | **GalaxyCat_X5**: Fly-A-Pet Potion ×4 |
-| 02:00 | **pookie1917**: Orchid Butterfly (R) | **wx8zqxx**: Strawberry Tortle ×4 |
-| 02:00 | **Bruno_Games76**: Kangaroo (FR) | **Nayah206**: Ride-A-Pet Potion ×18 |
-| 02:00 | **hollistercustomer**: Bubblegeist ×7 | **sombwinhas**: Ride-A-Pet Potion |
-| 01:56 | **fromzerotoarcticfox**: Ride-A-Pet Potion, Poodle (N) | **Eldrian06**: S'mores Raccoon (R) |
-| 01:56 | **LovingZayn23**: Jester Dragon (FR) | **Expiredsprinkles13**: Unicorn (NFR) |
-| 01:56 | **SkaterPlayzQueen2016**: Rainbow Maker, 2022 Birthday Party Hat, Rain Cloud Hat, 2022 Birthday Confetti Cannon, Santa Hat | **IIIIIIIIIIIIllIlllll**: Pirate Ghost Capuchin Monkey (MFR) |
-| 01:56 | **Thesheeeeesh_god**: Cryptid, Polar Bear (MFR), Husky (MFR), Lion Cub (NR), Zombie Wolf (MFR), Cow (FR) ×2, Pig (NFR), Munchkin Cat (NFR), Mule (MFR) | **mamadmasa0111**: Giraffe (FR) |
-| 01:56 | **sleepingmelodies**: Bat (MFR) | **Balinaits**: Little Lamb (M) |
+| 02:10 | **human4691236**: Turtle (NFR), Evil Unicorn (FR), Elephant (R) | **modelosbuildyourdin**: Royal Mistletroll (N), Strawberry Tortle (N), Naughty Mistletroll (N), Lion (R) |
+| 02:10 | **Cat2_gir**: Unicorn Horn, Rain Cloud Hat, Tiny Wings | **kaylamicmi**: Dragonfruit Fox (M) |
+| 02:10 | **elgato34681**: Cow (FR) | **Kid26Jellyfish**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
+| 02:10 | **jandabi2006**: Fly-A-Pet Potion ×3 | **Sara22846**: Fallow Deer (R) |
+| 02:10 | **GalaxyCat_X5**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion | **EthanNovaZoom2024**: Pig (R) |
+| 02:10 | **fatnekoi**: Kiwi Kiwi ×9 | **Andres_agent**: Aussie Egg |
+| 02:10 | **kiraartemovna9**: Ride-A-Pet Potion | **ruru7783**: Hot Cocoa Stand |
+| 02:10 | **loncher183**: Mini Pig (FR) | **GalaxyCat_X5**: Cow (FR), Fly-A-Pet Potion ×3 |
+| 02:10 | **tallulahrosedayxx**: Chimera (MFR), Stray Cat Dragon (MFR), Glormy Crab (M), Kiwi Kiwi (N), Huntsman Robin (M), Mexican Wolf (M), Black-Footed Ferret (M), Gumball Caterpillar (M) | **i6so1**: Turtle (FR) |
+| 02:10 | **williamn14**: Stray Cat Dragon (M), Toaster Hat, Ride-A-Pet Potion ×2 | **Petterstranger**: Frostbite Bear (FR) |
+| 02:10 | **FiresMiress**: Frost Unicorn (R) ×2, Green-Chested Pheasant (FR) | **xpys20**: Strawberry Shortcake Bat Dragon (FR) |
+| 02:10 | **Andres_agent**: King Bee (MFR) | **alicelane6**: Fly-A-Pet Potion ×7 |
+| 02:10 | **dagam78**: Alpaca (FR) ×6, Alpaca ×6, Alpaca (R) ×6 | **M4RC0S_R0SSI2**: Owl (FR) ×2, Crow (FR) |
+| 02:10 | **atracttion**: Strawberry Tortle (FR) | **HelloKittyMR**: Turtle (FR) |
+| 02:10 | **Andres_agent**: Unicorn | **LovingZayn23**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
