@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 01:01 UTC by the scrape workflow._
+_Updated 2026-12-02 01:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 01:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 57,493 | 2026-12-02T01:00 |
-| elve | 22 | 37,885 | 2026-12-02T01:01 |
+| amvgg | 22 | 58,008 | 2026-12-02T01:11 |
+| elve | 22 | 38,669 | 2026-12-02T01:10 |
 
-## AMVGG completed trades: 96,976 total
+## AMVGG completed trades: 97,005 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 145 |
+| 2026-12-02 | 174 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 01:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:55 | **charniiiq**: Crystal Egg ×9 | **babibunn11**: Ride-A-Pet Potion |
-| 00:55 | **qkrbed**: Kangaroo (FR) | **zerotocupiddragon**: Candicorn (FR) |
-| 00:55 | **Orphixia**: Pupcake (N) | **dimon221221332**: Fly-A-Pet Potion |
-| 00:55 | **MICROCELE6BRITY**: Mechapup (MFR) | **adoptmegolden93**: Siamese Cat (MFR) |
-| 00:55 | **loafactory**: Samoyed (M), Bready Necklace | **the3reveng**: Dragonfruit Fox |
-| 00:55 | **Spartik20**: Lion (FR) | **StickyFingersP05**: Pig (FR), Fly-A-Pet Potion ×2 |
-| 00:55 | **hollistercustomer**: Irish Setter (M), Great Pyrenees | **dontpIaythetrack**: Ride-A-Pet Potion |
-| 00:55 | **loafactory**: Cerberus (NFR) | **Boo_kittykitty**: Ride-A-Pet Potion ×7 |
-| 00:55 | **CallMehJayGurl**: Panda (MFR), Steppe Lion (M) | **Clxidia_457**: Red Sand Dollar (MFR) |
-| 00:55 | **RealVeronnisaa**: Hooray ×2 | **Anna_swith**: Ride-A-Pet Potion |
-| 00:55 | **lou1slove**: Pupcicle (N), Black-Footed Ferret (N) | **vvxziii**: Schoolhouse Home |
-| 00:55 | **LvxlyCloudz**: Cryptid (NR) | **BR4Y4N1027**: Balloon Unicorn (FR), Alpaca (FR), Tiny Wings, Honey Badger (NR) |
-| 00:55 | **LuckyCoolisabella**: Chocolate Dutch Guinea Pig (MFR), Spring Bunny Hood | **ELTOCADORDEBUBIS**: Unicorn Horn, Rain Cloud Hat |
-| 00:55 | **for3verinlove**: Rainbow Maker | **LuckyCoolisabella**: Angel Wings, 2022 Birthday Party Hat, 2022 Birthday Party Horn |
-| 00:55 | **the3reveng**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 | **AsianIceCold**: Lava Dragon (NR) |
+| 01:11 | **Gglecyl0**: Fly-A-Pet Potion ×3 | **MiLkas_20111**: Unicorn (NFR) |
+| 01:11 | **Bpdans**: Paint Sealer ×16 | **the3reveng**: Ride-A-Pet Potion |
+| 01:11 | **Hungry_Sleppy**: Crow (FR), Owl, Winged Tiger (FR), Diamond Butterfly, Rain Cloud Hat | **mamadmasa010**: Frost Dragon (FR), Parrot (FR) |
+| 01:11 | **s6ythed**: Hedgehog (NFR) | **liiylvm**: Irish Water Spaniel (MFR), Border Collie (NFR), 2022 Birthday Cake, Royal Palace Spaniel (MFR), Unicorn (NR), Pet Handler Pro Certificate ×2, Ride-A-Pet Potion ×2, Stitches (M) |
+| 01:11 | **savhrtlocket**: Cabbit (R) | **9vvdx**: Siamese Cat (FR), Dugong (M), Dragonfruit Fox |
+| 01:11 | **B282728**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **XxsoftkittiesXxALT**: Copycat |
+| 01:06 | **luiscae3**: Spring Bunny Nose, Spring Bunny Feet, Rain Boots, Burger Boots, Propeller Hat, Banana Hat, Aviator Hat, Bready Necklace, Rain Hat, Cotton Candy Hat, Butter Knife | **yeetimaheadout7**: Caterpillar (FR) |
+| 01:06 | **chiiizit**: Ride-A-Pet Potion ×6 | **Highshock80**: Peachick (MFR) |
+| 01:06 | **svqh12**: Rainbow Maker | **Cynor0x**: Frostbite Bear (NFR) |
+| 01:06 | **Notztime**: Golden Hamster, Cuddly Candle | **LunitaJere**: Ride-A-Pet Potion |
+| 01:06 | **XxsoftkittiesXxALT**: Border Collie (FR), Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×2 | **OkoWkozz**: Siamese Cat (FR) |
+| 01:06 | **princesakarii**: Sea Slug, Ride-A-Pet Potion, Chocolate Dutch Guinea Pig | **mariaanno4**: Queen Bee (NFR) |
+| 01:06 | **Navilolp**: Crystal Egg ×18 | **babibunn11**: Ride-A-Pet Potion ×2 |
+| 01:06 | **NathanPlayz83**: Shark Puppy (MFR) | **bypalmas**: Dragonfruit Fox (MFR), Leviathan (MFR), Goose (FR), Candicorn (FR) |
+| 01:06 | **CrosS3dz**: Cupid Dragon (MFR), Glormy Leo (NFR), Dragonfruit Fox (NFR), Mini Schnauzer (MR), Puffin (NR), Sloth (MFR), Alley Cat (NFR), Mini Schnauzer (N), Gecko (MFR), Rain Cloud Hat, Spring Bunny Feet, Cuddly Candle (MR), Spring Bunny Nose, Werewolf (R), Arctic Dusk Dragon (FR), Gingerbread Reindeer (MR), Fly-A-Pet Potion ×2 | **theseller63**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
