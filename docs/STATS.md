@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 18:16 UTC by the scrape workflow._
+_Updated 2026-12-02 18:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 18:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 108,580 | 2026-12-02T18:15 |
-| elve | 22 | 94,959 | 2026-12-02T18:15 |
+| amvgg | 22 | 109,234 | 2026-12-02T18:26 |
+| elve | 22 | 95,757 | 2026-12-02T18:25 |
 
-## AMVGG completed trades: 99,902 total
+## AMVGG completed trades: 99,965 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 3,071 |
+| 2026-12-02 | 3,134 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 18:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:11 | **jayjay080309**: Evil Unicorn, Alpaca, Sugar Glider (R), Grim Dragon (R) | **feloniesz**: Balloon Unicorn (FR) |
-| 18:11 | **antinarqi**: Fairy Bat Dragon (FR), Fly-A-Pet Potion ×2 | **Sebasti_Xb**: Cabbit (FR) |
-| 18:11 | **Jazzaweena**: Frost Dragon (FR) | **MaxSpeeeed**: Owl (FR), Dalmatian (FR) |
-| 18:11 | **abscbngma123456**: Crystal Egg ×18 | **KennedyHilfiger**: Ride-A-Pet Potion |
-| 18:11 | **ADOPMEBAT5**: Cryptid (FR), Cow (FR), Turtle (FR) | **NomZixxx**: Parrot (FR) |
-| 18:11 | **Klaysi_flayra**: Eggnog Dog, Partridge, Mirai Moth, Rice Cake Rabbit, Sabertooth | **White_lady201**: Ride-A-Pet Potion |
-| 18:11 | **GiveRxvenAim**: Fly-A-Pet Potion, Choco Penguin | **IUwUHello_FriendUwUI**: Ride-A-Pet Potion ×2 |
-| 18:11 | **anekalubitnaruto**: Turtle (FR), Fly-A-Pet Potion, Peahen | **wwweeeruuu**: Cabbit |
-| 18:11 | **IIuvbr**: Crystal Egg ×15 | **shi1vyr**: Hooray Pink Mega Neon Paint |
-| 18:11 | **Beusooll**: Ride-A-Pet Potion | **maxwertaq**: Goldhorn (R) |
-| 18:11 | **PowersMia2955**: Cabbit (MFR), Rainbow Maker, Royal Palace Spaniel (MFR), Warthog (MR), Tuxedo Cat (R), Cotton Candy Hat | **510478**: Alpaca (MFR) |
-| 18:11 | **frozenVIK**: Biodome Home | **Moljpoy**: Fly-A-Pet Potion, Ride-A-Pet Potion, Hooray |
-| 18:11 | **Koshka_unicore**: Ride-A-Pet Potion ×2 | **AzamatR11**: Fly-A-Pet Potion, Little Lamb, Cracked Egg ×2 |
-| 18:11 | **Laktozik1**: Blue Boohoo Mega Neon Paint | **nokia23pop**: Admin Abuse Egg ×18 |
-| 18:11 | **Alexmaster0077**: Peahen (NFR), Mochi Meow (M) | **NoobToNorthernLands**: Matcha Cat |
+| 18:26 | **sailorguardain**: Christmas Pudding Pup (MFR), Dalmatian (FR) | **adoptmeplayerhi10**: Jekyll Hydra (NFR) |
+| 18:26 | **cutesyiza**: French Bulldog (MFR), White Sand Dollar (MFR) | **CoolSookieKing27**: Majestic Pony (MFR) |
+| 18:26 | **TheGamerNoob555Xd**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion | **asi_kurdin2010**: Turtle (FR) |
+| 18:26 | **atracttion**: Haetyphoon ×4 | **Dojuuuu1234**: Catte (M), Sloth (MFR) |
+| 18:26 | **Islaxluca**: Latte Kitsune ×2 | **Cecee1003**: Jester Dragon (R) |
+| 18:26 | **Islaxluca**: Vol. 2 Pets Plus Sticker Pack ×2 | **avoldence**: Hospital Home |
+| 18:26 | **na1s3_31**: Chocolate Chip Bat Dragon (NFR) ×2 | **Altaccfortrading_adm**: Balloon Unicorn (FR) |
+| 18:26 | **hollistercustomer**: Bubblegeist ×3, Boohoo (N), Retired Egg ×14 | **Anna_swith**: Ride-A-Pet Potion |
+| 18:26 | **roblox_user_8676283275**: German Shepherd (M), Frostbite Cub (MR), Ride-A-Pet Potion, Frostbite Cub | **K1teess**: Corn Doggo (MFR) |
+| 18:26 | **Elwanizk**: Pain au Chat ×2, Hooray | **Adop_mi03112**: Unicorn |
+| 18:26 | **Yakkuji**: Aussie Egg ×2 | **Xxxxashhhh**: Fly-A-Pet Potion ×5 |
+| 18:26 | **itspartytime097**: Crystal Egg ×15 | **Presentformery**: Ride-A-Pet Potion |
+| 18:26 | **dimon221221332**: Fly-A-Pet Potion | **Presentformery**: Purrowl ×18 |
+| 18:26 | **CoolSookieKing27**: Unicorn (MFR), Guardian Lion (MR) | **DijaBint2**: French Bulldog (MFR) |
+| 18:26 | **Willowstorm_WaCa**: Christmas Pudding Pup | **Luvlinet**: Coconut Friend, Unicorn ×2, Mr. Whiskerpips (N), Pudding Cat, Snowman (N), Kiwi Kiwi |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
