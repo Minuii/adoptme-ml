@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 08:56 UTC by the scrape workflow._
+_Updated 2026-12-02 09:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 08:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 77,190 | 2026-12-02T08:56 |
-| elve | 22 | 62,834 | 2026-12-02T08:55 |
+| amvgg | 22 | 77,388 | 2026-12-02T09:00 |
+| elve | 22 | 62,879 | 2026-12-02T09:01 |
 
-## AMVGG completed trades: 98,016 total
+## AMVGG completed trades: 98,033 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,185 |
+| 2026-12-02 | 1,202 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 08:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:51 | **Katya_fruis**: Pomeranian ×2, White Choccybunny, Granny Wolf (N), Arctic Hare, Kaijunior, Dragon, Christmas Spirit, Dire Wolf, Mochi Meow, Pain au Chat, Clumpty, Samoyed | **neversshy**: Ride-A-Pet Potion |
-| 08:51 | **Maayas_17alt1**: Mermicorn (NFR), Mini Pig (FR), Llama (MFR) | **nortonzBoxers**: Crow (FR) |
-| 08:51 | **rasediva**: Pet Handler Pro Certificate ×15, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **limohq**: Cow (FR) |
-| 08:51 | **olddeathcore**: Dango Penguins, Fly-A-Pet Potion | **loveunicorn111333**: Copycat |
-| 08:51 | **Inganta07**: Ride-A-Pet Potion | **sophiafushigurooo**: Dog (MFR) |
-| 08:51 | **itskayeeee**: Pet Handler Pro Certificate ×2 | **Inclemnc**: Ride-A-Pet Potion ×4 |
-| 08:51 | **yebooji**: Rainbow Maker, Ride-A-Pet Potion ×5, Dango Penguins | **squ_evder**: Strawberry Shortcake Bat Dragon (FR) |
-| 08:51 | **dammam_1234**: Copycat (NR), Fly-A-Pet Potion | **vvinks0ng**: Elephant (FR), Copycat (FR) |
-| 08:51 | **ashleenee_xo**: Sheeeeep (MFR), Ring-Tailed Lemur (MFR), Jellyfish (MFR), SSBD Beanie, Candicorn (NFR), Strawberry Tortle, Flaming Fox (MFR), Siamese Cat (MFR) | **Cherryblossom_01580**: Giant Panda (NFR) |
-| 08:51 | **watatatata022**: Strawberry Tortle ×5 | **Cherryblossom_01580**: Chocolate Chip Bat Dragon (NFR) |
-| 08:51 | **MyMain_Looking4Done**: Christmas Pudding Pup (MFR) ×2, Naga Dragon (MFR), Lamb (MFR), Turkey (MFR), Ballet Swan (MFR), Golden Rat (MFR), Robo Dog (MFR) | **Back2Nick**: Giraffe (FR) |
-| 08:51 | **Rainy_rarr**: Ride-A-Pet Potion | **narcissistic00**: Hooray ×3 |
-| 08:45 | **AlastorDanger**: Space Fleet House, Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×6, Strawberry Shortcake Bow, Nature's Crown, Llamalush Purse Pet, White Chef Hat | **c10nNeXx**: Fairy Bat Dragon (FR) |
-| 08:45 | **Anelchik_i**: Fly-A-Pet Potion ×10 | **QueenVfFlamec91**: Kangaroo (FR) |
-| 08:45 | **ARLEKIN4Ok1**: Admin Abuse Box, Retired Egg ×2 | **KxlKaii**: Paint Sealer |
+| 09:00 | **Reyeyerafifp**: Fairy Bat Dragon (FR) | **zpdanila2**: Mermicorn (FR) |
+| 09:00 | **olddeathcore**: Ride-A-Pet Potion ×6 | **Reyeyerafifp**: Papa Moose |
+| 09:00 | **ii_aldrin20**: Cow (FR) | **user9461037**: Turtle (FR), Unicorn (NFR) ×2 |
+| 09:00 | **MilenkArtiom**: Balloon Unicorn (FR), Owl, Parrot, Haetae, Evil Unicorn (FR), Cow (NFR) | **AlinaAtRoblox**: Bat Dragon (FR) |
+| 09:00 | **vcloss**: Bat (MFR), Ox (MFR), Mouse (M) | **Omar2002548**: Red Crowned Crane (M) |
+| 09:00 | **vcloss**: Kelp Crewmate (MFR), Skelicorn (MR) | **Omar2002548**: Seagull (M) |
+| 09:00 | **anyuttkaaaa2**: Strawberry Shortcake Bat Dragon (FR) | **Alycialolpop1**: Turtle (FR), Arctic Fox (FR), Ride-A-Pet Potion ×2 |
+| 09:00 | **Omar2002548**: Fly-A-Pet Potion | **Eldrian06**: Invisible Wings |
+| 09:00 | **onaugust15**: Strawberry Shortcake Bat Dragon (FR) | **vqst4r**: Goose (FR) |
+| 09:00 | **Callme_Mary45**: Momma Moose (MR) | **N_YourLP11**: Fly-A-Pet Potion ×2 |
+| 09:00 | **henrissy0**: Gemstone Egg ×8 | **opopipipiop**: Dango Penguins ×2 |
+| 09:00 | **XXITS_BLUEXX0YT**: Red Squirrel (R) | **lucycofi**: Bunny Swirl (R) |
+| 09:00 | **ItzAina_JPN**: Ride-A-Pet Potion | **adoptrade12**: Oakee (M), Aye Aye (M) |
+| 09:00 | **mommy_vka123**: Border Collie, Chihuahua | **vfiffj574**: Hare, Ride-A-Pet Potion ×2, Lion Cub, Pancake Stack |
+| 09:00 | **addmysecondaccount**: Cake Friend, Chihuahua | **Yurika_Xleb**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
