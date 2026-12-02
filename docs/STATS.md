@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 04:11 UTC by the scrape workflow._
+_Updated 2026-12-02 04:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 04:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 65,746 | 2026-12-02T04:11 |
-| elve | 22 | 48,208 | 2026-12-02T04:10 |
+| amvgg | 22 | 65,942 | 2026-12-02T04:15 |
+| elve | 22 | 48,235 | 2026-12-02T04:15 |
 
-## AMVGG completed trades: 97,467 total
+## AMVGG completed trades: 97,487 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 636 |
+| 2026-12-02 | 656 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 04:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:11 | **iquivz4**: Sushi Penguin, 2026 Birthday Butterfly (N) | **Inf3rn0a**: Ride-A-Pet Potion |
-| 04:11 | **Inganta07**: Fly-A-Pet Potion, Ride-A-Pet Potion | **catucata28**: Dancing Dragon (FR) |
-| 04:11 | **NathanPlayz83**: Dragonfruit Fox (MFR), Cow (FR), Prismatic Butterfly (MFR), Diamond King Penguin (R) | **acc3m_400**: Haetyphoon ×16 |
-| 04:11 | **agenthollydoom**: Strawberry Penguin, Puffer Fish | **heartyouforeva**: Sakura Spirit, Dango Penguins |
-| 04:11 | **animatownermile3**: Candicorn, Lion, Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×3 | **Jayjay09_G**: Strawberry Shortcake Bat Dragon (FR) |
-| 04:11 | **Ems090311**: Royal Mistletroll (R), Fly-A-Pet Potion | **kurumiuwy**: Puffin (NR) |
-| 04:11 | **Auziato25**: Ride-A-Pet Potion | **Luna_2010140**: Crystal Egg ×18 |
-| 04:11 | **fortradingwlol**: Giant Panda (NFR) | **cinnierollz**: Balloon Unicorn (NFR) |
-| 04:11 | **reserbadong2**: Ride-A-Pet Potion ×2, Alpaca (FR) | **alvarconXD**: Strawberry Shortcake Bat Dragon (FR) |
-| 04:11 | **sprinklelove159**: Arctic Reindeer (FR), Ride-A-Pet Potion | **alvarconXD**: Fairy Bat Dragon (FR), Fairy Bat Dragon (R) |
-| 04:11 | **sjvicho**: Cow | **xDxvil777**: Haetyphoon (N), Haetyphoon, Ballet Swan |
-| 04:11 | **Natali_20000**: Unicorn (MFR) ×2 | **alvarconXD**: Cabbit (FR) |
-| 04:06 | **derajsydjxjs**: Kiwi Kiwi, Pain au Chat | **moonkaser_yt1**: Ride-A-Pet Potion |
-| 04:06 | **HGJohnson13**: Parrot (NFR), Evil Unicorn (NFR), Evil Unicorn, Cryptid (FR), Dalmatian (FR), Hot Doggo (R), Candicorn (R) | **plushdandere**: Bat Dragon (FR) |
-| 04:06 | **SimplySushi4U**: Paint Sealer ×18 | **20O2_s**: Ride-A-Pet Potion |
+| 04:15 | **Zombx1ee**: Tiny Wings, Elephant (FR), Chocolate Dutch Guinea Pig, Ride-A-Pet Potion ×2 | **harpsealpaws**: Cabbit (FR) |
+| 04:15 | **wskdaks**: Happy Clam (MR) | **preppygurl_787**: Dango Penguins (MFR), Unicorn (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 04:15 | **bolzani001111**: Haetyphoon ×15 | **xDxvil777**: Fairy Bat Dragon (FR) ×3 |
+| 04:15 | **lyystaarrr**: Evil Unicorn (NFR), Toaster Hat, Fly-A-Pet Potion, Ride-A-Pet Potion | **Neskopookie**: Goose (NFR), Alpaca (NFR) |
+| 04:15 | **SaGEEVerlY1912**: Arctic Fox | **c_ischeese**: Lavender Dragon, Dango Penguins, Bunny Swirl ×7 |
+| 04:15 | **s6ythed**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate | **ItzKaizu7**: Gemstone Egg ×10 |
+| 04:15 | **Xx_WRAITHINFERNOSONI**: Turtle (FR), Tortoiseshell Guinea Pig | **you_mybro9**: Strawberry Shortcake Bat Dragon (FR) |
+| 04:15 | **Xx_WRAITHINFERNOSONI**: Turtle (FR), Tortoiseshell Guinea Pig | **Inclemnc**: Strawberry Shortcake Bat Dragon (FR) |
+| 04:15 | **Bxumble_5**: Platypus (R), Cake Friend, Hamster (R) | **SaGEEVerlY1912**: Ride-A-Pet Potion ×4 |
+| 04:15 | **KenjixKobayashi**: Goldhorn (NR) | **CountryGalNumber1**: Fallow Deer (R) |
+| 04:15 | **iquivz4**: Emperor Gorilla (R), Pirate Ghost Capuchin Monkey (R), Siamese Cat, Crocodile (R), Pink Cat, Papa Moose (R), Leopard Shark (N), Meerkat (R) | **flex0mp**: Candyfloss Chick (NFR) |
+| 04:15 | **pvstel_mint**: Fly-A-Pet Potion | **snowdrift18**: Elf Hat |
+| 04:15 | **Diablita_kunxd20**: Cow (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **maexblooms**: Cabbit (FR), Pig (FR) |
+| 04:15 | **xxSharkyox**: Haetae (R) | **fungasytyy**: Rainbow Maker ×2 |
+| 04:15 | **AvaNari2010**: Pupcicle ×4, Toxic Kaijunior | **vryxsian**: Pupcicle (N) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
