@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 22:16 UTC by the scrape workflow._
+_Updated 2026-12-02 22:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 22:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 121,423 | 2026-12-02T22:15 |
-| elve | 22 | 109,124 | 2026-12-02T22:15 |
+| amvgg | 22 | 121,876 | 2026-12-02T22:25 |
+| elve | 22 | 110,000 | 2026-12-02T22:25 |
 
-## AMVGG completed trades: 100,799 total
+## AMVGG completed trades: 100,833 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 3,968 |
+| 2026-12-02 | 4,002 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 22:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:15 | **LacienegaRodriguez20**: Rainbow Maker | **evescupid**: Dalmatian (FR) |
-| 22:15 | **0n1yAlaina**: Invisible Wings | **Whit3_Man52**: Ride-A-Pet Potion |
-| 22:15 | **haha1jin**: Haetyphoon (MFR), Albino Monkey (FR) | **Psychokiller204**: Haetae (R) |
-| 22:15 | **yuri10199**: Dragonfruit Fox (NFR), Dango Penguins, Slimingo (NR), 2022 Birthday Confetti Cannon, Spring Bunny Nose, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **f4nolian**: Yule Log Dog (MFR) |
-| 22:15 | **Lingling111206**: Shark Puppy, Ice Cream Cone Hat | **Doggylovertucker**: French Bulldog (M), Well, Actually Walrus Sticker, Pine Marten, Gingerbread Mouse |
-| 22:15 | **le0v4s**: Fairy Bat Dragon (FR), Dragonfruit Fox (R), Hermit Crab (NFR), Alley Cat, Ram, Rainbow Trout (M), Hooray, Clementine Owl, Boohoo (N), Tarantula (N), Pandaguin Glooptodog (N), Waffle Wyrm, Dracula Fish, Tan Chow-Chow, Pink Betta Fish, Electric Hornet (N), Ride-A-Pet Potion, Stray Cat Dragon | **AntekLeszko82918**: Strawberry Shortcake Bat Dragon (FR) |
-| 22:15 | **mariarita2000**: Orange Betta Fish | **AntekLeszko82918**: Ice Cube |
-| 22:11 | **sarchive27**: Munchkin Cat (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Crystal Egg | **CUT3_LITTLEbacon**: Strawberry Shortcake Bat Dragon (NFR) |
-| 22:11 | **desirevic**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
-| 22:11 | **Goodnews2013**: Pink Heart Glasses, Glamicorn Purse Pet | **Lda280**: Fly-A-Pet Potion |
-| 22:11 | **shainikss**: Fly-A-Pet Potion ×6 | **departedlifecrisis**: Ride-A-Pet Potion ×11 |
-| 22:11 | **velkomton**: Strawberry Shortcake Bat Dragon (FR), Velocirooster (NR), Fly-A-Pet Potion, Ride-A-Pet Potion, Water Moon Bear (N), Ocelot (M), Starfish (N) | **apple_juiceybox**: Dalmatian (FR) |
-| 22:11 | **youchi_nagi**: Halo ×2, Unicorn Horn, Rain Cloud Hat | **swirlsfawn**: Evil Unicorn (FR) |
-| 22:11 | **GalaxyCat_X5**: Stray Cat Dragon (MR), Dancing Dragon (R), Velocirooster | **s3mpai8**: Dango Penguins (NR) |
-| 22:11 | **elproXD_7v7**: Hooray ×5 | **IDFeelAnything**: Ride-A-Pet Potion ×2 |
+| 22:25 | **kqlaxz**: Toucan (MR) | **Luna_MasiuXolu**: Ride-A-Pet Potion ×2 |
+| 22:25 | **puchainela77**: Werewolf (R), Ride-A-Pet Potion | **justinepaje123**: Dango Penguins (N) ×2 |
+| 22:25 | **Anna_swith**: Golden Egg | **Simonegamer16pro**: Christmas Pudding House |
+| 22:25 | **Goodnews2013**: Hippo (M), Fly-A-Pet Potion | **Wildflower_461**: Arctic Fox (FR) |
+| 22:25 | **Sanster47**: Eggnog Hare ×2, Arctic Hare ×8 | **Zlota_Sofa**: Ride-A-Pet Potion |
+| 22:25 | **yeetimaheadout7**: Siamese Cat, Border Collie (R), Tiny Wings | **Imdelulu120**: Dragonfruit Fox (MFR) |
+| 22:25 | **MVS_Y3LLOW**: Shadow Dragon (MFR), Arctic Reindeer (FR), Kangaroo (FR), Cabbit (FR), Albino Monkey (FR) | **Squid_GamerS11**: Evil Unicorn (MFR) ×2, Owl (MFR) |
+| 22:25 | **soldmysoulz**: Pink Cat (MFR) | **pokoy_pokoy**: Honey Badger (MFR) |
+| 22:25 | **lupoouu2**: Candicorn (NFR) | **ii_xcupid**: Dango Penguins (MFR) |
+| 22:25 | **Elena_babi123**: Bat (MFR), Red Panda (MFR), Angus Cow (MFR), Shih Tzu (MR), Thunderfisher (M), Mexican Wolf (M), White Choccybunny (M), Puptune (NR), Skelebat (N), Royal Palace Spaniel (R), Fly-A-Pet Potion, Gingerbread Mansion, Rose Quartz Glow Mega Neon Paint, Bewitched Hat | **WraithOfTheDragons**: Arctic Dusk Dragon (NFR) |
+| 22:25 | **Est3lleluv**: Golden Unicorn | **LVNA_XVZ**: Glormy Crab |
+| 22:25 | **lemon_pizza1**: Seahorse | **Est3lleluv**: Christmas Pudding House |
+| 22:25 | **Elpepeexd2134**: Frost Dragon (FR), Shadow Dragon (FR) | **YunneDark**: Bat Dragon (FR) |
+| 22:25 | **detective_emilly**: Drake (NR), Lamb (NFR), Jester Dragon | **snepka_lovesy**: Elephant (FR) |
+| 22:25 | **Mnenormalno_0**: Kiwi Kiwi, Choco Penguin, Chihuahua, Ice Cube, Elasmosaurus, Electric Hornet ×2, Gumball Caterpillar, Persian Cat | **Aslie_17**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
