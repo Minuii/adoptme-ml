@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 01:15 UTC by the scrape workflow._
+_Updated 2026-12-02 01:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 01:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 58,197 | 2026-12-02T01:15 |
-| elve | 22 | 38,699 | 2026-12-02T01:15 |
+| amvgg | 22 | 58,697 | 2026-12-02T01:25 |
+| elve | 22 | 39,497 | 2026-12-02T01:25 |
 
-## AMVGG completed trades: 97,020 total
+## AMVGG completed trades: 97,044 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 189 |
+| 2026-12-02 | 213 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 01:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:15 | **IMAO_Kiy23ALT**: Jester Dragon (N) ×3 | **IamCool123Andunot**: Turtle (NFR) |
-| 01:15 | **charniiiq**: Crystal Egg ×9 | **babibunn11**: Ride-A-Pet Potion |
-| 01:15 | **cyptiaI**: White Chef Hat | **ChoclateCookie_Edits**: Unfortunate Eyelashes |
-| 01:15 | **kagurasgl0w**: Dango Penguins | **serspect**: Ride-A-Pet Potion ×2 |
-| 01:15 | **rafaelousthecrazy**: Admin Abuse Egg ×14, Admin Abuse Box ×4 | **glitterronmypawz**: Ride-A-Pet Potion |
-| 01:15 | **heartyouforeva**: Halloween Evil Dachshund (M), General Sheepdog (M) | **shocoleh**: Tortoiseshell Guinea Pig |
-| 01:15 | **divineproblem**: Frost Dragon (MFR), Unicorn Horn ×2, Great Pyrenees (MFR) | **Cinzsins**: Owl (NFR), Frost Dragon (NFR), Crow, Owl (FR), 2022 Birthday Cupcake Shoes |
-| 01:15 | **YumSleepy**: Fairy Bat Dragon (NFR), Copycat (NFR) | **Justlilian7**: Puffin (MFR) |
-| 01:15 | **sissycat_237**: Chocolate Chip Bat Dragon (NFR), Cow (FR), Arctic Reindeer, Albino Monkey (FR) | **DefonotMariaXOX**: Owl (FR) |
-| 01:15 | **mymelodyhehex**: Ghostly Cat (NR) | **Cattychiee**: Gemstone Egg ×2, Crystal Egg ×4 |
-| 01:15 | **akhikic**: Giant Panda (FR), Siamese Cat (NFR), Alpaca (R), Goose, Unicorn (MFR), Dango Penguins | **AutoTradeCommission**: Cow (MFR), Crocodile (F), Winged Tiger (FR), Turtle (FR) |
-| 01:15 | **tonysciela**: Ram | **AMM1CA**: Crystal Egg ×18 |
-| 01:15 | **Mskaelaniii**: Chocolate Chip Bat Dragon (FR), Arctic Dusk Dragon (MFR), Ice Cream Hermit Crab (N), Cake Friend (M), Ice Cream Hermit Crab | **daanz2**: Haetae (FR) |
-| 01:15 | **Sofyaestheticc**: Unicorn Horn, Enchanted Broomstick | **EmmaFlame548**: 2022 Birthday Cake |
-| 01:15 | **iliriano0**: Strawberry Shortcake Bat Dragon (FR) ×2, Fairy Bat Dragon (FR), Pupcicle (MFR) | **mamadmasa010**: Blazing Lion (FR) |
+| 01:25 | **Killua_kun02**: Strawberry Tortle ×10 | **tonyyy133378**: Owl (FR) |
+| 01:25 | **kkplaysrobox**: Parrot (NFR), Peppermint Penguin (FR) | **Paletazow**: Arctic Reindeer (MFR) |
+| 01:25 | **amvggAltAccount67**: Unicorn Horn, Lion Cub | **Andres_agent**: Monkey King (FR) |
+| 01:25 | **renjdudjdjjd**: Fly-A-Pet Potion, Pupcicle | **Oxxiaa**: Millionaire Mansion |
+| 01:25 | **Enggg0420**: Mighty Haetyphoon Animated Sticker | **Acorn0930**: Frostbite Bear and Cub Animated Sticker |
+| 01:25 | **EthanNovaZoom2024**: Shark Puppy (R) | **pretty_corpsed**: Ride-A-Pet Potion ×12 |
+| 01:20 | **AxelCruz266**: Crystal Egg ×18 | **luksxjw**: Ride-A-Pet Potion |
+| 01:20 | **azxpredxtorn**: Grim Dragon (FR) ×2, Siamese Cat, Kangaroo (FR) ×4, Turtle, Flamingo (R), Sugar Glider (R), Kangaroo (R) ×2, Turtle (FR), Ride-A-Pet Potion ×3 | **i6so1**: Frost Dragon (FR) |
+| 01:20 | **bolzani001111**: Haetyphoon ×8 | **gdyfczvxx**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:20 | **wx8zqxx**: Matcha Cat (NR), Ride-A-Pet Potion | **QueenNalaBala**: Strawberry Penguin (NR) |
+| 01:20 | **Lilyulya3**: Candicorn | **S0ul151**: Werewolf |
+| 01:20 | **8srwe**: Dalmatian (FR) | **uwokiia**: Cow (NFR) |
+| 01:20 | **bella94255**: Cabbit (R), Cow (FR) | **Iussier**: Black Macaque (M), Dire Wolf (M), Ginger Cat (MFR), Puptune (MR), Gecko (MFR), Mule (MFR) |
+| 01:20 | **Navilolp**: Crystal Egg ×18 | **babibunn11**: Pet Handler Pro Certificate |
+| 01:20 | **charniiiq**: Crystal Egg ×9 | **babibunn11**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
