@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 01:31 UTC by the scrape workflow._
+_Updated 2026-12-02 01:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 01:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 58,956 | 2026-12-02T01:30 |
-| elve | 22 | 39,553 | 2026-12-02T01:31 |
+| amvgg | 22 | 59,378 | 2026-12-02T01:40 |
+| elve | 22 | 40,246 | 2026-12-02T01:40 |
 
-## AMVGG completed trades: 97,056 total
+## AMVGG completed trades: 97,080 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 225 |
+| 2026-12-02 | 249 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 01:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:30 | **Kozumory**: Husky, Castle Hermit Crab (R), Snow Owl (NFR), Harp Seal | **Deamh_1**: Snow Owl (FR), Alicorn, Astronaut Gorilla, Baku, Berry Cool Cube, Golden Unicorn, Golden Hamster, Dragon ×3, Dragonfly, Green-Chested Pheasant, Influencer Gibbon, Stray Cat Dragon |
-| 01:30 | **0o0Username0o0**: Bubblegeist ×6 | **inudratfs123**: Ride-A-Pet Potion |
-| 01:30 | **meatbaos**: Alley Cat, Alpaca (R), Bunny Swirl (N) | **OMGATERGFF**: Goose (FR) |
-| 01:30 | **farcat77**: Fairy Bat Dragon (FR), Shark Puppy (FR) | **OMGATERGFF**: Alpaca (FR) |
-| 01:30 | **cbmelissa**: Ride-A-Pet Potion ×4 | **mimoiroblox1**: Copycat |
-| 01:30 | **GalaxyCat_X5**: Border Collie (NR) | **mimoiroblox1**: Peppermint Penguin (FR), Ride-A-Pet Potion ×3, Pancake Stack ×2 |
-| 01:30 | **cbmelissa**: Alicorn (M), Fly-A-Pet Potion | **Cosmo_syx**: Ride-A-Pet Potion ×4 |
-| 01:30 | **kittyrocksi**: Groundhog ×2, Rain Boots | **carloskittypoggy6272**: Stray Cat Dragon (MFR), Skelicorn (MFR) |
-| 01:30 | **saverboy75**: Alley Cat (NFR), Leopard Cat (N) | **jjanaaae**: Border Collie (FR) |
-| 01:30 | **AIanPIays**: Kitty Bat (MFR) ×2, Snow Owl (MFR), Kangaroo (FR), Ninja Monkey (R) | **caticaaa**: Arctic Reindeer (FR) |
-| 01:30 | **RosalinaUwU200**: Velocirooster (R) | **Anna_swith**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
-| 01:30 | **Riokukun13**: Dark Choccybunny (N), Mochi Meow (N) | **ventisnumb3r1fan**: Ride-A-Pet Potion |
-| 01:25 | **Killua_kun02**: Strawberry Tortle ×10 | **tonyyy133378**: Owl (FR) |
-| 01:25 | **kkplaysrobox**: Parrot (NFR), Peppermint Penguin (FR) | **Paletazow**: Arctic Reindeer (MFR) |
-| 01:25 | **amvggAltAccount67**: Unicorn Horn, Lion Cub | **Andres_agent**: Monkey King (FR) |
+| 01:40 | **ii_EternalWarning**: Vampire Dragon (FR), Bunny Swirl (MR) | **JuliaJull6**: Snowball Pet (MFR) |
+| 01:40 | **Robline83**: Rain Cloud Hat, Tiny Wings | **youchi_nagi**: Turtle (FR) |
+| 01:40 | **veIfyre**: Siamese Cat, Fly-A-Pet Potion | **JuliaJull6**: Frost Unicorn (FR) |
+| 01:40 | **st3fa74**: Arctic Dusk Dragon (NFR), Ride-A-Pet Potion ×4, Fly-A-Pet Potion, Golden Penguin (R) | **Girliejuststfu**: Turtle (FR) |
+| 01:40 | **quinniaqila**: Husky, Halloween Golden Mummy Cat (N), Wolf (NR), Silly Duck (R), Stray Cat Dragon (N), Purrowl (N), Water Moon Bear (R) | **Girliejuststfu**: Lion Cub (FR) |
+| 01:40 | **atracttion**: Fairy Bat Dragon | **bolzani001111**: Haetyphoon ×4 |
+| 01:40 | **AzamatR11**: Fly-A-Pet Potion ×17 | **elgato34681**: Cow (FR) |
+| 01:40 | **SHFVGJGVFTUFTVC**: Werewolf (FR), Dancing Dragon (FR), Red Dutch Guinea Pig, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **ysaazik_0**: Cabbit (FR) |
+| 01:40 | **catiecatsi**: Pet Handler Pro Certificate, Bready Necklace | **irais1e**: Spring Bunny Nose |
+| 01:40 | **Idktbhplsshush**: Black-Chested Pheasant (MFR) | **NathanPlayz83**: Velocirooster (MFR), Diamond Hamster (MFR), Leviathan (MFR), Candicorn (FR) |
+| 01:40 | **oocutxies**: Border Collie (FR), Dragonfruit Fox (N) | **Mika_Akkerman**: Harp Seal (MFR) |
+| 01:35 | **midkiIl**: Copycat (MFR), Fly-A-Pet Potion | **amvggaltaccxox**: Firefly (MFR), Wooly Rhino (MFR), Hawk (MFR), Cuddly Candle (MFR) |
+| 01:35 | **TwistedK1tty**: Kangaroo (FR), Fly-A-Pet Potion ×3 | **oo7446**: Turtle (FR) |
+| 01:35 | **Elliehehe16**: Munchkin Cat (MFR), Jester Dragon (NR) | **IamCool123Andunot**: Cryptid (FR) |
+| 01:35 | **adoptmeloverdude13**: Monkey King (R) | **amvggAltAccount67**: Zombie Buffalo ×2, Octopus (M) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
