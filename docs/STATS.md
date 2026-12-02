@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 16:31 UTC by the scrape workflow._
+_Updated 2026-12-02 16:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 16:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 101,667 | 2026-12-02T16:30 |
-| elve | 22 | 88,319 | 2026-12-02T16:31 |
+| amvgg | 22 | 102,374 | 2026-12-02T16:41 |
+| elve | 22 | 89,290 | 2026-12-02T16:40 |
 
-## AMVGG completed trades: 99,514 total
+## AMVGG completed trades: 99,546 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 2,683 |
+| 2026-12-02 | 2,715 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 16:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:30 | **Uquewyraursutsiydpug**: Rainbow Maker | **oatsit**: Unicorn Horn, 2022 Birthday Party Hat, Rain Cloud Hat, Fly-A-Pet Potion |
-| 16:30 | **mariuema**: Ancient Dragon | **Yaret_1424**: Shiba Inu |
-| 16:30 | **sosed1010**: Balloon Unicorn, Fly-A-Pet Potion, Cockroach | **JUBGEEEEEE**: Balloon Unicorn (FR) |
-| 16:30 | **naka_paka71**: Sugar Glider (R), Purple Heart Glasses | **morze68**: Candyfloss Chick (R), Leopard Shark (NR) |
-| 16:30 | **luvhtildaxx**: Giraffe (FR), Munchkin Cat (MFR), Harp Seal (MFR), Fly-A-Pet Potion | **ensayr21**: Owl (NFR) |
-| 16:30 | **Zzz_64671**: Ride-A-Pet Potion, Admin Abuse Egg ×2, Grinmoire | **xiparo**: Chihuahua ×4 |
-| 16:30 | **xiparo**: Chihuahua ×7, Admin Abuse Box | **kylemkaa0**: Fly-A-Pet Potion |
-| 16:30 | **jam0khurt**: Pupcake, Ride-A-Pet Potion ×5 | **ttupptorxd**: Caelum Cervi |
-| 16:30 | **upupupup1509**: Gibbon ×2, Monkey ×3, Rat, Zombie Chick ×2, Dingo (NR), Hermit Crab, Rodeo Bull ×2, Dog (NFR) | **Alisa_cool2005**: Fly-A-Pet Potion |
-| 16:30 | **TaPok228pon**: Brown Bear (R), Fly-A-Pet Potion | **1Wrgte**: Haetyphoon |
-| 16:30 | **Mrs_No0bss**: Hare (MR) | **jetedispas212**: Moose Calf (MFR) |
-| 16:30 | **GeneralPatrick_14**: Kangaroo (FR), Kangaroo (R) | **vikatopchik_00**: Cow (FR) |
-| 16:30 | **princess_pizzanice**: Pain au Chat ×4 | **renecyx**: Ride-A-Pet Potion |
-| 16:30 | **GetSorority**: Kangaroo (MFR), Kangaroo (FR), Crocodile (R), Crocodile ×2, Shark Puppy (R), Unicorn (NFR), Ghost Bunny (R), Cracked Egg | **GeneralPatrick_14**: Crow (FR) |
-| 16:30 | **GeneralPatrick_14**: Turtle (MFR) | **Helo_imonyouwalls**: Strawberry Shortcake Bat Dragon (FR) ×2 |
+| 16:41 | **matiBatian**: Snowball Pug (R), Classic Trade Stand | **Vika4ka20q**: Ride-A-Pet Potion |
+| 16:41 | **180TB**: Crystal Egg ×18 | **xXGamerCatXD**: Ride-A-Pet Potion |
+| 16:41 | **kuromi_BRD**: Fairy Bat Dragon (NFR), Munchkin Cat (N) ×3, Ice Cream Hermit Crab (MR), Kangaroo (NFR), Irish Water Spaniel (N), Cerberus (NFR) | **leruval**: Frost Dragon (FR) |
+| 16:41 | **dloxasteq2**: Fairy Bat Dragon (NFR) ×2, Fairy Bat Dragon (R) | **Lola242532**: Crow (FR) |
+| 16:41 | **oreocatking**: Eco Natural Earth House | **SoloMiraYT**: Fly-A-Pet Potion ×4 |
+| 16:41 | **Marcos_Starkp**: Strawberry Shortcake Bat Dragon (NFR), Fly-A-Pet Potion ×2 | **kirakin85**: Evil Unicorn (FR) |
+| 16:41 | **jose12345uwuxd**: Chocolate Chip Bat Dragon (FR), Phantom Dragon (R), Halloween White Ghost Dragon (FR) | **Okak_6752584**: Arctic Reindeer (FR) |
+| 16:41 | **magicmacy1**: Crimson Cape (N) | **obvits_asianaa**: Galapagos Sea Lion ×4, Black-Footed Ferret ×3 |
+| 16:41 | **amvggcomtrad**: Owl (FR), Fairy Bat Dragon (FR) ×2, Christmas Pudding Pup ×2 | **Zolombo7**: Frost Dragon (FR) |
+| 16:41 | **noob1962963**: Haetyphoon (MFR), Haetyphoon (M) | **D8RYY**: Owl (FR) |
+| 16:41 | **kI_Iaxx**: Lava Dragon | **Xxxxashhhh**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 16:41 | **st4rman_sl4ughter**: Kangaroo (FR) ×2 | **fhis64**: Kangaroo (NFR) |
+| 16:36 | **NanoAdoptme9**: Ride-A-Pet Potion ×2, Rain Hat | **beegrifa**: Spring Bunny Nose |
+| 16:36 | **obv1davs**: Siamese Cat (MFR) | **M4xophoneAMVGG**: Cow (NFR), Sugar Glider (FR), Ice Cream Cone Hat, Unicorn Horn, Tiny Wings |
+| 16:36 | **y0_0ntofu**: Pain au Chat ×2, Maine Coon | **kakasha_156**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
