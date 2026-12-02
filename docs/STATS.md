@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 12:41 UTC by the scrape workflow._
+_Updated 2026-12-02 12:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 12:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 88,143 | 2026-12-02T12:41 |
-| elve | 22 | 74,676 | 2026-12-02T12:40 |
+| amvgg | 22 | 88,394 | 2026-12-02T12:45 |
+| elve | 22 | 74,702 | 2026-12-02T12:46 |
 
-## AMVGG completed trades: 98,655 total
+## AMVGG completed trades: 98,658 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,824 |
+| 2026-12-02 | 1,827 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,9 @@ _Updated 2026-12-02 12:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:45 | **Kssisjhshshxhx**: Purrowl (M) | **LAHNLAHNLAHN**: Rat (M) |
+| 12:45 | **kica55**: Fly-A-Pet Potion | **milashka9869**: Skelicorn (M) |
+| 12:45 | **ingravved**: Dango Penguins, Love Letter, Strawberry Shortcake Bow, Growing Flower Hat, Pink Hightops | **Mystariy1564**: Hare |
 | 12:41 | **pe4enka457942**: Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion | **FliixisTir3d**: Mini Pig (FR) |
 | 12:41 | **dinner_bfisher568**: Christmas Pudding Pup (MFR), Snowball Pet (MFR) | **11xyloo**: Haetyphoon (MFR) |
 | 12:41 | **AsianIceCold**: Owl (FR), Cabbit (FR), Kangaroo (NFR) | **Jana_ashtetic**: Frost Dragon (FR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-02 12:41 UTC by the scrape workflow._
 | 12:41 | **SectorObsidian**: Cryptid (FR), Goose (R), Unicorn Horn, Tiny Wings, Unicorn Backpack | **sleepy_s0ren**: Parrot (FR) |
 | 12:41 | **pgo0BlockKnight**: Crystal Egg ×17 | **Irek3008**: Ride-A-Pet Potion |
 | 12:41 | **qkrbed**: Skelicorn (MFR) | **Yupiterd**: Fly-A-Pet Potion ×3 |
-| 12:41 | **pivozkranu**: Angus Cow (MFR), Albino Bat (R) | **esther3lla**: Ride-A-Pet Potion ×2 |
-| 12:41 | **botoxedbody**: Happy Duckling ×2 | **zxcCAXAPOK1337**: Ride-A-Pet Potion |
-| 12:41 | **faikubjotch**: Fairy Bat Dragon (NFR), Albino Monkey (FR) | **D7za1**: Copycat (MFR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
