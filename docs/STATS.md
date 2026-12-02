@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 06:11 UTC by the scrape workflow._
+_Updated 2026-12-02 06:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 06:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 70,623 | 2026-12-02T06:11 |
-| elve | 22 | 54,410 | 2026-12-02T06:10 |
+| amvgg | 22 | 70,806 | 2026-12-02T06:15 |
+| elve | 22 | 54,432 | 2026-12-02T06:15 |
 
-## AMVGG completed trades: 97,715 total
+## AMVGG completed trades: 97,726 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 884 |
+| 2026-12-02 | 895 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 06:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:15 | **kiti473938**: Mermicorn (FR) | **93l14527**: Tilcayo (FR) |
+| 06:15 | **0nlyMeBri**: Fly-A-Pet Potion | **choco_47k**: Bready Necklace ×2 |
+| 06:15 | **B282728**: Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR) | **Adoptmetakc**: Evil Unicorn (FR) |
+| 06:15 | **Lilyulya3**: Red Cardinal (NFR) | **Inganta07**: Ride-A-Pet Potion |
+| 06:15 | **Andres_agent**: Kiwi Kiwi ×9 | **ANNADOG444**: Fly-A-Pet Potion ×3 |
+| 06:15 | **0nlyMeBri**: Fly-A-Pet Potion | **choco_47k**: Bready Necklace ×2 |
+| 06:15 | **floppa_elgatu**: Sushi Penguin ×5 | **margini_mini**: Fly-A-Pet Potion |
+| 06:15 | **xtc_lolz**: Ride-A-Pet Potion | **deadlylifty**: Villain Gibbon, Three Blind Mice ×3, Purrowl ×4, Mochi Meow |
+| 06:15 | **phiilosology**: Skelicorn (M), Skelicorn (N), Skelicorn | **Secret_Secretov321**: Ride-A-Pet Potion ×3 |
+| 06:15 | **probably_ems**: Gecko (M) | **cxar_25**: Cute-A-Cabra (MFR), Ride-A-Pet Potion ×2 |
+| 06:15 | **KAMI_ASKA**: Fly-A-Pet Potion, Dango Penguins, Ride-A-Pet Potion ×3 | **ChillerTyr**: Christmas Pudding Pup |
 | 06:11 | **amogus228popl**: Cow (R), Goose (R), Pig (R) | **maxioro_135**: Christmas Pudding Pup (MFR) |
 | 06:06 | **skyeeeeeeeee_999**: Ride-A-Pet Potion ×13, Fly-A-Pet Potion ×5 | **QueenVfFlamec91**: Turtle (FR) |
 | 06:06 | **oo7446**: Shark Puppy (NR), Lion Cub, Fly-A-Pet Potion, Ride-A-Pet Potion | **bykoyn**: Turtle (NFR) |
 | 06:06 | **yomoiki**: Dalmatian (R), Unicorn (MFR) | **Mar_2os**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
-| 06:06 | **MoMtobias**: Royal Egg ×7 | **bekonlove28**: Retired Egg ×9 |
-| 06:06 | **Kozumory**: Vanilla Penguin (NR), Angus Cow (MFR) | **llLaylall14**: Haetyphoon |
-| 06:06 | **roblox_user_4753536563**: Arctic Fox (R) | **Robline83**: Fly-A-Pet Potion ×3, Dango Penguins |
-| 06:06 | **ilikecheese4evrduh1**: Dalmatian (FR) | **gracedlq**: Fairy Bat Dragon (N), Fly-A-Pet Potion |
-| 06:06 | **Dark_TruthTrustless**: Haetyphoon, Arctic Dusk Dragon (R) | **erorr1277**: Bauble Buddies (MR), Dango Penguins (R), Ride-A-Pet Potion ×2 |
-| 06:06 | **W1zeryy**: Christmas Pudding Pup, Sakura Spirit (R) | **Dark_TruthTrustless**: Caterpillar (R) |
-| 06:06 | **MommyMoofer**: Arctic Dusk Dragon | **Harmoniixx**: Maine Coon (M) |
-| 06:06 | **Caliscat22**: Unicorn (M) | **Dark_TruthTrustless**: Munchkin Cat (FR) |
-| 06:06 | **neljkfnljndSz**: Count Slothula (FR), Robot (N) | **Secret_Secretov321**: Ride-A-Pet Potion |
-| 06:06 | **EM4N1I**: Strawberry Shortcake Bat Dragon (MFR), 2022 Birthday Party Horn, Fly-A-Pet Potion, Ride-A-Pet Potion | **FaithSad18**: Strawberry Tortle (MFR) |
-| 06:06 | **oo7446**: Shark Puppy (FR) ×2 | **lkmsdfw**: Turtle (FR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
