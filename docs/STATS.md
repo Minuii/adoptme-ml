@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 21:15 UTC by the scrape workflow._
+_Updated 2026-12-02 21:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 21:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 118,492 | 2026-12-02T21:15 |
-| elve | 22 | 105,532 | 2026-12-02T21:15 |
+| amvgg | 22 | 119,009 | 2026-12-02T21:25 |
+| elve | 22 | 106,404 | 2026-12-02T21:25 |
 
-## AMVGG completed trades: 100,582 total
+## AMVGG completed trades: 100,604 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 3,751 |
+| 2026-12-02 | 3,773 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 21:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:15 | **dr1foreman**: Border Collie, Electric Tide Mega Neon Paint, Crossbow Grappling Hook | **GenePool0808**: Unicorn (MFR), Cherry Blossom Flower Sticker, Kelp Crewmate, Crimson Cape |
-| 21:15 | **Loveflowers871**: Owlbear (MFR), Crocodile, Border Collie (FR) | **L17LYR0S3**: Goat (MFR) |
-| 21:15 | **zrkerjr**: Retired Egg ×15 | **Omar2002548**: Turkey Plush |
-| 21:15 | **tink3rb3lld7**: Cow (FR), Lion Cub (R) | **Ella21_s**: Shark Puppy (NFR) |
-| 21:15 | **teryyyrttgfy**: Tiny Wings | **00Marina007**: Ride-A-Pet Potion ×10 |
-| 21:15 | **aden345683255**: Cow (FR) ×2, Siamese Cat, Kangaroo (FR), Elephant (NFR), Fly-A-Pet Potion | **marioxd_1252**: Crow (FR) |
-| 21:15 | **Lisa_1234029**: Husky, Red Dutch Guinea Pig | **Gachlove123456op**: Frost Fury (R) |
-| 21:15 | **IKSBmusicI**: Lava Wolf (R), Lava Wolf | **catucata28**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 21:15 | **michaellynch2002**: Dango Penguins | **milanchix_rar**: Ride-A-Pet Potion ×2 |
-| 21:15 | **elyiaox**: Cryptid (FR) ×2 | **hs07887**: Balloon Unicorn (FR), Alpaca (FR) |
-| 21:11 | **estrella_atziri**: Dragon (NF) | **gabrielcore123**: Ride-A-Pet Potion |
-| 21:11 | **pepapepa333**: Haetae (FR) | **C4K3YK1TTEN**: Arctic Reindeer (FR) ×2, Red Dutch Guinea Pig (NR), Pink Cat (FR), Ghost Bunny (NFR), Dango Penguins (R), Skelicorn (NR), Mummy Spider (M), Arctic Hare (N), Blue Jay (F), Mummy Spider (N), Irish Setter (N), Sea Turtle ×3, Stray Cat Dragon ×2, Caramelgeist (N) |
-| 21:11 | **Risefromdark**: Cow (FR) ×2, Grim Dragon, Candicorn (NFR), Kangaroo (FR), Fly-A-Pet Potion ×2 | **scylla1xc**: Crow (FR) |
-| 21:11 | **Anna_swith**: Fly-A-Pet Potion ×2, Pain au Chat | **blackaquamarine**: Phantom Dragon |
-| 21:11 | **THESERGIUKING**: Chihuahua ×7 | **basyatop12345**: Fly-A-Pet Potion |
+| 21:25 | **hijodefrutaXdd9**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion ×6 | **t1mskyy**: Cherry-On-Top |
+| 21:20 | **Nere_19000**: Goat (MFR), Amami Rabbit (MFR), Pretty Pony (MFR), Pomeranian (M) | **QueenFrostChill2005**: Irish Water Spaniel (MFR) |
+| 21:20 | **Its_love59**: Chocolate Chip Bat Dragon (FR), Lamb (FR) | **Ema_gatitos**: Strawberry Shortcake Bat Dragon (FR) |
+| 21:20 | **tink3rb3lld7**: Hare (NR) | **MashaZahar123**: Shark Puppy (FR) |
+| 21:20 | **YOKOZ303**: Catte | **Baconkingonlyx_x2**: Ride-A-Pet Potion |
+| 21:20 | **elproXD_7v7**: Hooray ×2 | **mlskogen**: Ride-A-Pet Potion |
+| 21:20 | **qxciine**: Matcha Cat, Puffer Fish (NFR), Pink Cat, Ride-A-Pet Potion | **R1sk2000**: Tilcayo |
+| 21:20 | **SweetMedicines**: Strawberry Shortcake Bat Dragon (MFR) | **s1nfularix**: Cryptid (FR), Sheeeeep (MFR), Candicorn (NFR), Dango Penguins (MFR), Toaster Hat, 2022 Birthday Cupcake Shoes, Vanilla Penguin (MR) |
+| 21:20 | **IKSBmusicI**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×12 | **LOVE_CEBA15**: Werewolf (R) |
+| 21:20 | **cloudysxdaa**: Chocolate Dutch Guinea Pig ×2 | **Leon555s5**: Fly-A-Pet Potion |
+| 21:20 | **Naye0n_z**: Turtle (NFR) | **DomieDum_Lol**: Dango Penguins (MFR) |
+| 21:20 | **notshino04**: Stray Cat Dragon ×5 | **silencer282**: Ride-A-Pet Potion |
+| 21:20 | **hollistercustomer**: Stray Cat Dragon ×18 | **notshino04**: Fly-A-Pet Potion |
+| 21:20 | **baby_brooke2007ban**: Ride-A-Pet Potion ×15, Fly-A-Pet Potion ×3 | **Ksenia_2844**: Strawberry Tortle |
+| 21:20 | **Tad4ch1**: Retired Egg ×18 | **Sanster47**: Thunderfisher ×7 |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
