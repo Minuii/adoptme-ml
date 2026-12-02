@@ -528,7 +528,7 @@ footer a { color: var(--muted); }
       <li>The two lists use different scales, so compare an item's value within one list.</li>
     </ul>
   </details>
-  <footer>Values from <a href="https://amvgg.com" rel="noopener">amvgg</a> and <a href="https://elvebredd.com" rel="noopener">Elvebredd</a>; pictures and item facts from <a href="https://www.playadopt.me/discover" rel="noopener">playadopt.me</a> (houses from amvgg). Not affiliated with Adopt Me, Uplift Games, amvgg or Elvebredd.</footer>
+  <footer><span id="credits">Values from <a href="https://amvgg.com" rel="noopener">amvgg</a> and <a href="https://elvebredd.com" rel="noopener">Elvebredd</a>; pictures and item facts from <a href="https://www.playadopt.me/discover" rel="noopener">playadopt.me</a> (houses from amvgg). Not affiliated with Adopt Me, Uplift Games, amvgg or Elvebredd.</span> · <a href="https://github.com/Minuii/adoptme-ml" rel="noopener">Source on GitHub</a></footer>
 </div>
 </div>
 
@@ -555,7 +555,7 @@ if (HIDE_SOURCES) {
     for (let n; (n = w.nextNode());) if (hit(n.data)) set(n);
   };
   document.querySelector("details")?.remove();   // "Where this data comes from"
-  document.querySelector("footer").textContent = "Not affiliated with Adopt Me or Uplift Games.";
+  document.querySelector("#credits").textContent = "Not affiliated with Adopt Me or Uplift Games.";
   document.querySelector(".brand small").textContent = "value tracker";
   document.querySelector('meta[name="description"]').content = "Adopt Me values from two lists side by side, with full value history.";
   fix(document.body);
