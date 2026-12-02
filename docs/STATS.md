@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 23:25 UTC by the scrape workflow._
+_Updated 2026-12-02 23:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 23:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 124,125 | 2026-12-02T23:25 |
-| elve | 22 | 113,339 | 2026-12-02T23:25 |
+| amvgg | 22 | 124,335 | 2026-12-02T23:30 |
+| elve | 22 | 113,399 | 2026-12-02T23:31 |
 
-## AMVGG completed trades: 100,991 total
+## AMVGG completed trades: 101,000 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 4,160 |
+| 2026-12-02 | 4,169 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 23:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:30 | **MATT_2011901**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **signature0500**: Pig (R) |
+| 23:30 | **leire_lamejor**: Cow (FR), Hot Doggo (FR), Fly-A-Pet Potion | **Gamechar1015**: Cow (NFR) |
+| 23:30 | **Sudbainajnxa120183**: Cabbit, 2022 Birthday Party Hat, 2022 Birthday Party Horn | **yygethhhhukkj**: Rainbow Maker |
+| 23:30 | **silvannah122**: Ride-A-Pet Potion, Pet Handler Pro Certificate, Undead Jousting Horse (FR), Count Slothula (R) | **NastyaMillkk**: Strawberry Shortcake Bat Dragon (FR) |
+| 23:30 | **NLin_126**: Strawberry Shortcake Bat Dragon (FR), Pirate Hermit Crab | **tatianachan1713**: Hot Doggo (FR) |
+| 23:30 | **1Biahsz_altx**: Pet Handler Pro Certificate | **asiagrace1**: Violet Friend (M) ×2 |
+| 23:30 | **crazi_kiid**: Ride-A-Pet Potion ×5 | **XxkfirxbushxX**: Giant Black Scarab (MFR) |
+| 23:30 | **ReadyWest**: Cabbit (FR) | **Vesailll**: Fly-A-Pet Potion ×15 |
+| 23:30 | **notsinclaires**: Yeti (MFR), Water Rabbit (MFR), Snowball Pet (MFR), Red Squirrel (MFR) | **JustMeYito**: Moose Calf (MFR) |
 | 23:25 | **mariagmia**: Bubblegeist, Purrowl, Gold Circle Glasses, Puppeteer Hand, Ghost Kitty Backpack, City Hat | **noemuik**: Ride-A-Pet Potion |
 | 23:25 | **ikamisatka**: Alpaca (FR) | **LoveMeganFromKatseye**: Tiny Wings, Sheeeeep, Munchkin Cat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Spring Bunny Nose |
 | 23:25 | **L1ttl3Mel0dyy**: Dalmatian, Strawberry Tortle, Glormy Hound (N), Unicorn (MR), Fly-A-Pet Potion, Ride-A-Pet Potion | **0bl1vixusx**: Chocolate Chip Bat Dragon (NFR) |
 | 23:25 | **foreverforethel**: Cow, Arctic Fox (FR) | **QUliaka**: Goose (FR), Goat |
 | 23:25 | **Elmasinsano_392**: Wyvern (N), Dotted Eggy (N), Chihuahua | **the3reveng**: Fly-A-Pet Potion |
 | 23:25 | **psycqrrl**: Rainbow Maker, Unicorn Horn, Grim Dragon, Jester Dragon, Copycat, Haetyphoon, Ring-Tailed Lemur, Ride-A-Pet Potion, Pet Handler Pro Certificate | **marioxd_1252**: Haetae |
-| 23:25 | **Iwish_440**: Admin Vision Glasses, Admin Vision Cap | **RAYANBacKU**: Pancake Stack |
-| 23:25 | **Happy_Dairz**: Ride-A-Pet Potion ×2 | **A1603_roblox**: Purrowl (M) |
-| 23:25 | **Angela019291**: Golden Lettuce ×3, Fly-A-Pet Potion ×7 | **Alana_enna22**: Strawberry Tortle |
-| 23:25 | **Z4Z4LORD**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
-| 23:25 | **Ice_Dragoin**: Ride-A-Pet Potion | **cheesecakelover47890**: Crystal Egg ×18 |
-| 23:25 | **EVGPOP90**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
-| 23:25 | **qeenofwolf101**: Llama (NFR), Stray Cat Dragon (M) | **midkiIl**: Toaster Hat |
-| 23:25 | **oliviaa_0872**: Fly-A-Pet Potion ×11 | **fhis64**: Unicorn Horn |
-| 23:25 | **Violeta_7u7R**: Ride-A-Pet Potion ×2 | **ObsessionnnO**: DJ Snooze (M) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
