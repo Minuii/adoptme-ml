@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 21:56 UTC by the scrape workflow._
+_Updated 2026-12-02 22:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 21:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 120,504 | 2026-12-02T21:56 |
-| elve | 22 | 108,162 | 2026-12-02T21:55 |
+| amvgg | 22 | 120,708 | 2026-12-02T22:00 |
+| elve | 22 | 108,253 | 2026-12-02T22:01 |
 
-## AMVGG completed trades: 100,746 total
+## AMVGG completed trades: 100,751 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 3,915 |
+| 2026-12-02 | 3,920 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,11 @@ _Updated 2026-12-02 21:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:00 | **pwupi_spwinkl**: Sheeeeep (NR), Gingerbread Mansion, Red Fox (N), Dinner Discourse Cat Sticker | **hugsformy_sisfinjaa**: Christmas Pudding Pup (NFR) |
+| 22:00 | **girly_girlrip**: Parrot (NFR) | **Cinzsins**: Tio De Nadal (MFR), Christmas Pudding Pup (MFR), Chocolate Dutch Guinea Pig (MFR), Candy Hare (NFR) |
+| 22:00 | **ItssimpliAva_YTalt9**: Cerberus (MFR) | **spectra1sin**: Munchkin Cat (N), Hammerhead Shark (N) |
+| 22:00 | **NotSweatyOnion**: Haetyphoon ×9, Ride-A-Pet Potion ×2 | **Ernozil**: Brown Bear (MFR) |
+| 22:00 | **VladSilenaX**: Strawberry Shortcake Bat Dragon (FR), Cow (FR), Sheeeeep (R), Dire Wolf (NFR), Magic House Door | **flora_Love8**: Hedgehog (FR) |
 | 21:56 | **Zaraza_Kahtan1**: Kangaroo (FR), Cuddly Candle (FR), Pandaguin Glooptodog (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion, Bobageist (M) | **M1n3_4everrrr**: Fairy Bat Dragon (R) |
 | 21:56 | **KBAC_KOLA0**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×10 | **crybabydoIl**: Flamingo (FR) |
 | 21:56 | **kirw_eqq**: Pilot Gull (M), Mummy Spider (M) | **Nayvna_n**: Ride-A-Pet Potion |
@@ -49,11 +54,6 @@ _Updated 2026-12-02 21:56 UTC by the scrape workflow._
 | 21:56 | **BaconLovesRbx60**: Border Collie (MFR), Mermicorn (NFR), Mermicorn ×6, Candyfloss Chick (FR) | **theseller63**: Giraffe (FR) |
 | 21:56 | **jurenemarj**: Bloodhound, Dilophosaurus, Woolly Mammoth ×2, Zombie Chick, Ermine | **a1dennxq**: Ride-A-Pet Potion |
 | 21:56 | **cbmelissa**: Horse (NR) | **no_xwifi1**: Fly-A-Pet Potion |
-| 21:56 | **zarmeowz**: Turtle (FR) | **robloxer_3614**: 2022 Birthday Party Hat |
-| 21:56 | **bablonek11**: Christmas Pudding Pup, Red Dutch Guinea Pig | **MrLancy17**: Arctic Fox |
-| 21:56 | **ALTAMERANO10**: Strawberry Shortcake Bat Dragon (FR) | **NotSweatyOnion**: Haetyphoon ×7 |
-| 21:56 | **HarleysQuinn000YT**: Moon Egg | **r0mmul4s**: Merhorse |
-| 21:56 | **irisjgh6**: Rain Cloud Hat | **Ye_amhere**: Toaster Hat, Moose Calf, Latte Kitsune |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
