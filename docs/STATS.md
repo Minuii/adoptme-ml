@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 20:41 UTC by the scrape workflow._
+_Updated 2026-12-02 20:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 20:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 116,691 | 2026-12-02T20:41 |
-| elve | 22 | 103,708 | 2026-12-02T20:40 |
+| amvgg | 22 | 116,924 | 2026-12-02T20:45 |
+| elve | 22 | 103,782 | 2026-12-02T20:46 |
 
-## AMVGG completed trades: 100,466 total
+## AMVGG completed trades: 100,476 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 3,635 |
+| 2026-12-02 | 3,645 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 20:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 20:45 | **YISUSXZNC**: Cow (FR) | **HardinScott854**: Fairy Bat Dragon (FR), Fly-A-Pet Potion ×5 |
+| 20:45 | **62_jamila**: Sushi Penguin, Gecko Ducky (N), Purrowl, Rainbow Stroller | **Bakugosnr1_glazer**: Llama (R) |
+| 20:45 | **Orphixia**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×2 | **abcdefg6457**: Dango Penguins (NR) |
+| 20:45 | **irusik_rbx0**: Paint Sealer ×4 | **SCARLETTSPUPS**: Ancient Dragon ×3 |
+| 20:45 | **lyingsaints**: Harp Seal (MR), Dango Penguins (N), Dango Penguins (R), Pig (FR) | **forto04111**: Candicorn (NR) |
+| 20:45 | **notsinclaires**: Panda (MFR), Yeti (MFR), Water Rabbit (MFR), Berry Cool Cube (MR) | **newj6rsey**: Hare (MFR) |
+| 20:45 | **dashavov2103**: Toy Monkey, Peachick, Chihuahua, Peach Owl, Firefighter Gibbon, Ranger Beaver, Clover Cow, Inmate Capuchin Monkey, Ladybug, Maine Coon, Winter Doe, Shiver Wolf, Summer Walrus, Cattuccino, Ghostly Cat, Kelp Raider, Golden Egg, Hamster | **Secret_Secretov321**: Ride-A-Pet Potion ×5 |
+| 20:45 | **P3nnyTheR4t**: Scarecrow Crow | **7ckyy**: Tarsier |
+| 20:45 | **Gnkhfcd**: Pain au Chat (N) ×15, Pain au Chat | **mariaanno4**: Kangaroo (FR) |
+| 20:45 | **splagoogle**: Golden Chow-Chow | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
 | 20:41 | **claireg0402**: Candicorn (R), Candicorn | **sweetiescurse**: Goose |
 | 20:41 | **simlexz**: Cabbit, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Xxfortnite401kxX**: Cow |
 | 20:36 | **Ma_ngo15**: Pupcicle (MR) | **m4rt1nm5**: Arctic Fox (FR) |
 | 20:36 | **EmiliOnlyMyy**: Ermine (N) | **popadastr000**: Ride-A-Pet Potion |
 | 20:36 | **piixap**: Munchkin Cat (MFR), Siamese Cat | **bypalmas**: Cryptid (FR) |
-| 20:36 | **ExpertChipmunkPro**: Phantom Dragon (M) | **plushrafa**: Phantom Dragon (MFR) |
-| 20:36 | **camiilita_7w7**: Giant Panda (R) | **galaxy_moonster**: Candicorn (MFR), Kangaroo (FR), Bready Necklace |
-| 20:36 | **horusbo111**: Balloon Unicorn (FR) | **elvqann**: Cow (FR) ×3, Cow, Turtle (FR), Border Collie (R) |
-| 20:36 | **rabbid363**: Dalmatian (FR), Elephant (FR), Candyfloss Chick (NFR), Cow (NFR) | **xxjohnjokexx**: Owl (FR) |
-| 20:36 | **yk_xlea**: Cow (FR), Kangaroo (NFR), Ride-A-Pet Potion | **BABA_ZLATA09**: Cow (NFR) |
-| 20:36 | **fishymiss_y**: Count Slothula, Kitty Bat, Snow Cat (N) | **7ckyy**: Ride-A-Pet Potion |
-| 20:36 | **sirtimmy1234**: Cow (R), German Shepherd (MR), Unicorn Horn, Candyfloss Chick (FR), Albino Monkey (FR), Brown Bear (NFR), Border Collie (FR), Golden Jaguar (MR), Flaming Fox (NR), Shrew (R), German Shepherd (NR) | **Lda280**: Parrot (FR) |
-| 20:36 | **KnifeonKeys**: Glormy Leo (MFR), Red Dutch Guinea Pig (MFR), Nessie (MFR), Evil Unicorn, Brown Bear (MFR) | **starIastic**: Giraffe (FR) |
-| 20:36 | **justine_sauve**: Unicorn (NFR), Shiba Inu (N) | **Max_C0r3**: Sheeeeep |
-| 20:36 | **baby_demonakakj**: Llama (R) | **fjfjjdhnfnc**: Spring Bunny Feet, Mrs. Whiskerpips (R) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
