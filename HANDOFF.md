@@ -94,6 +94,8 @@ Recall is low everywhere (the model calls few moves, but is right about half the
 
 ## Current state (2026-12-02)
 
+- **Neural network tested, rejected (2 Dec):** `elve_model.py nn` (top 100 pets, 30 d): a small MLP's top 20 gain +5.1% a month vs +13.0% for the site's boosting on the same rows, below repeat-last-change (+8.6%); averaging the two also hurts. See log.md, `results/nn_model_30d.md`.
+
 - **Frozen no-potion values (2 Dec):** no potion is also left out once fly ride has 2+ logged changes since its own last one (`UNTRACKED_TWIN_MOVES`; Amethyst Penguin 798 vs 120). 0.3% of rows; backtests not rerun. See log.md.
 
 - **Cleanup (1 Dec):** shared value-column maps and `NOT_ITEMS` live in `scraper.py`, forecast labels and flat bands in `track_record.py`; define new shared constants there, not per file. See log.md.

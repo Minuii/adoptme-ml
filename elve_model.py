@@ -16,6 +16,8 @@ Project: https://github.com/Minuii/adoptme-ml (site: https://minuii.github.io/ad
                                     # tested walk-forward -> results/size_model.md, plus results/forecast.csv for today
     python elve_model.py tiers [N]  # the site's model (offers + news), scored inside value tiers (<= 1, 1-10, 10-60, 60-100,
                                     # > 100) against repeat-last-change -> results/tiers_model.md
+    python elve_model.py nn [N]     # small neural network (MLP) vs gradient boosting on the TOP_PETS (default 100) dearest
+                                    # pets, offers + news features -> results/nn_model.md
     python elve_model.py forecast   # no test: train the offers + news classifier on every row with a known outcome and call
                                     # the newest day up / flat / down -> results/direction_<H>d.csv (the site shows it;
                                     # the daily forecast workflow runs H=30), and keeps a copy in results/forecast_log/<H>d/<day>.csv.gz
@@ -670,6 +672,68 @@ def forecast_main(df, feats, V, tag=""):
     print(f"{path}: {len(fc)} pet variants as of {newest.date()}; calls:", fc.call.value_counts().to_dict())
 
 
+TOP_PETS = int(os.environ.get("TOP_PETS", 100))
+
+
+def _mlp():
+    """Small neural network (scikit-learn MLP). Gaps get the training mean plus a "was missing" flag, as in _linear()."""
+    from sklearn.impute import SimpleImputer
+    from sklearn.neural_network import MLPClassifier
+    from sklearn.pipeline import make_pipeline
+    from sklearn.preprocessing import StandardScaler
+    return make_pipeline(SimpleImputer(strategy="mean", add_indicator=True), StandardScaler(),
+                         MLPClassifier(hidden_layer_sizes=(64, 32), alpha=1e-3, batch_size=512, learning_rate_init=1e-3,
+                                       max_iter=200, early_stopping=True, n_iter_no_change=10, random_state=0))
+
+
+def nn_main(df, feats, V, last):
+    """Neural network test on the TOP_PETS dearest pets (2026-12-02, the user's question). Each day the top pets are
+    ranked by their default no-potion value that day (data up to t only); all their predicted variants are tested.
+    Compared on the same test rows: the site's gradient boosting trained on every pet, boosting and a small MLP trained
+    on top-pet rows only, and the average of site boosting + MLP."""
+    dnp = V.xs("default no potion", level="label", axis=1)
+    rank = dnp.rank(axis=1, ascending=False, method="first").stack().rename("pet_rank").rename_axis(["day", "name"])
+    df = df.join(rank, on=["day", "name"])
+    data = df[df.y >= 0]
+    top = data.pet_rank <= TOP_PETS
+    months = sorted(data.day.dt.to_period("M").unique())
+    test_months = [m for m in months if m.start_time - pd.Timedelta(days=H) - data.day.min() >= pd.Timedelta(days=50)]
+    rows = []
+    for mo in test_months[-last:] if last else test_months:
+        in_mo = data.day.dt.to_period("M") == mo
+        test = data[in_mo & top]
+        cut = data.day < data[in_mo].day.min() - pd.Timedelta(days=H)
+        train_all, train_top = data[cut], data[cut & top]
+        preds = baselines(test)
+        f_all, f_top = varying(train_all, feats), varying(train_top, feats)
+        P_site = _classifier().fit(train_all[f_all].values, train_all.y.values).predict_proba(test[f_all].values)
+        preds["gradient boosting, all pets (site)"] = P_site
+        preds[f"gradient boosting, top {TOP_PETS} only"] = _classifier().fit(
+            train_top[f_top].values, train_top.y.values).predict_proba(test[f_top].values)
+        P_nn = _mlp().fit(train_top[f_top].values, train_top.y.values).predict_proba(test[f_top].values)
+        preds[f"neural net, top {TOP_PETS} only"] = P_nn
+        preds["average: site boosting + neural net"] = (P_site + P_nn) / 2
+        for name, P in preds.items():
+            rows.append(dict(month=str(mo), model=name, n_test=len(test), **scores(test.y.values, P, test)))
+        print(f"{mo}: train {len(train_all):,} rows ({len(train_top):,} top), test {len(test):,}", flush=True)
+    res = pd.DataFrame(rows)
+    out = f"nn_model{SUFFIX}"
+    OUT.mkdir(exist_ok=True)
+    res.to_csv(OUT / f"{out}_folds.csv", index=False)
+    summ = res.drop(columns=["month", "n_test"]).groupby("model", sort=False).mean()
+    pick_md, pick_cols = tables(res, summ)
+    md = [f"# Neural network vs gradient boosting, top {TOP_PETS} pets: {H}-day up/flat/down (offers + news features)\n",
+          f"_Window {V.index[0].date()} to {V.index[-1].date()}. Test rows: every predicted variant of the {TOP_PETS} pets "
+          f"with the highest default no-potion value that day, {res.month.nunique()} test months. Flat = move under "
+          f"{np.expm1(FLAT):.0%}. Neural net: scikit-learn MLP (64, 32), mean fill + missing flags, scaled, early stopping._\n",
+          summ.drop(columns=pick_cols[1:] + ["universe mean change"]).to_markdown(floatfmt=".3f"), *pick_md,
+          "\n\n## Per month: macro F1\n",
+          res.pivot(index="month", columns="model", values="macro F1").to_markdown(floatfmt=".3f")]
+    (OUT / f"{out}.md").write_text("\n".join(md), encoding="utf-8")
+    print(summ[["up precision", "down precision", "macro F1", "up avg precision", pick_cols[0], pick_cols[2],
+                "universe mean change"]].round(3).to_string())
+
+
 def site_model():
     """The model the site's forecast uses (forecast_main): gradient boosting, or logistic regression at 90 days."""
     return _linear() if H >= 90 else _classifier()
@@ -806,6 +870,11 @@ def main():
         base = [c for c in df.columns if c not in NOT_FEATURES]
         df, cols = add_groups(df, V, ("offers", "events"))
         calib_main(df, base + [c for cs in cols.values() for c in cs], last)
+        return
+    if mode == "nn":
+        base = [c for c in df.columns if c not in NOT_FEATURES]
+        df, cols = add_groups(df, V, ("offers", "events"))
+        nn_main(df, base + [c for cs in cols.values() for c in cs], V, last)
         return
     if mode == "tiers":
         base = [c for c in df.columns if c not in NOT_FEATURES]
