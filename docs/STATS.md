@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 17:56 UTC by the scrape workflow._
+_Updated 2026-12-02 18:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 17:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 107,373 | 2026-12-02T17:55 |
-| elve | 22 | 94,050 | 2026-12-02T17:55 |
+| amvgg | 22 | 107,706 | 2026-12-02T18:00 |
+| elve | 22 | 94,113 | 2026-12-02T18:01 |
 
-## AMVGG completed trades: 99,818 total
+## AMVGG completed trades: 99,821 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 2,987 |
+| 2026-12-02 | 2,990 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,9 @@ _Updated 2026-12-02 17:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 18:00 | **CC_CreepyClown11**: Strawberry Tortle (R), Alpaca (FR) | **quesidella**: Arctic Reindeer (FR) |
+| 18:00 | **ApexPrime09**: Cow (FR), Turtle (FR), Hot Doggo (R) ×2, Munchkin Cat (NR), Siamese Cat, Pink Cat (FR), Pig (FR), Cerberus (NFR) | **Dimash_bash**: Owl (FR) |
+| 18:00 | **hauntingmiq**: Stray Cat Dragon (M) | **chocolatebunny_14**: Tea Party Chair |
 | 17:56 | **Slim3_Inf3rno583**: Ballet Swan (MFR), Sugar Glider (R) | **xmikaeq**: Turtle (MFR) |
 | 17:56 | **Sasuke01919199**: Munchkin Cat (MFR), 2022 Birthday Cake, Unicorn Horn, Turtle (FR) | **xmikaeq**: Crow (FR) |
 | 17:56 | **fallfashionn**: Siamese Cat (FR) | **Caliscat22**: Ghost Dog (MFR), Jumpscare |
@@ -51,9 +54,6 @@ _Updated 2026-12-02 17:56 UTC by the scrape workflow._
 | 17:51 | **avokado_6001**: Ride-A-Pet Potion | **no_namebns06**: Crystal Egg ×18 |
 | 17:51 | **lera5132**: Strawberry Tortle | **OscarSantiss**: Kangaroo (FR) |
 | 17:51 | **carlo_pro28**: Siamese Cat (MFR), Munchkin Cat (NFR), Ice Cream Hermit Crab (MFR), Candicorn, Alpaca (R) | **MHE_HOPMg92**: Frost Dragon (FR) |
-| 17:51 | **Monkey80908banana**: Munchkin Cat, Border Collie | **departedlifecrisis**: Strawberry Tortle |
-| 17:51 | **veildesire**: African Wild Dog (FR), Cherry-On-Top, Owlbear | **Lpoopbxhe**: Tortoiseshell Guinea Pig (MFR) |
-| 17:51 | **Veronika1_9**: Evil Unicorn (FR), Dalmatian (R), Kangaroo (FR), Albino Monkey (FR), Meerkat | **viennasbaguette**: Owl (FR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
