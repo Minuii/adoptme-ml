@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 15:41 UTC by the scrape workflow._
+_Updated 2026-12-02 15:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 15:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 98,285 | 2026-12-02T15:41 |
-| elve | 22 | 85,440 | 2026-12-02T15:40 |
+| amvgg | 22 | 98,574 | 2026-12-02T15:45 |
+| elve | 22 | 85,513 | 2026-12-02T15:46 |
 
-## AMVGG completed trades: 99,328 total
+## AMVGG completed trades: 99,331 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 2,497 |
+| 2026-12-02 | 2,500 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,9 @@ _Updated 2026-12-02 15:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 15:45 | **sxgarrXO**: Ride-A-Pet Potion, Bunny (M), Wailing Mr. Whiskerpips Sticker | **lovealleycats**: Spring Bunny Feet |
+| 15:45 | **gag_gaag**: Ballet Swan, Spring Bunny Nose, Ice Cream Cone Hat, Copycat (R), Toxic Kaijunior (MR) | **minv9a**: Jester Dragon (N), Tortuga de la Isla |
+| 15:45 | **mistlerolli**: Mini Pig (R), Rain Cloud Hat, Silverback Gorilla | **nic0l3xxe**: Fairy Bat Dragon (NFR) |
 | 15:41 | **lovesoursweet**: Fly-A-Pet Potion ×3 | **Just_Mattluo**: Unicorn (NFR) |
 | 15:41 | **love_cat6242**: Ride-A-Pet Potion ×2, Gemstone Egg | **nikysha009**: Dragonfruit Fox |
 | 15:41 | **rurueirueiieoeo**: Fly-A-Pet Potion | **Bekhan_omg**: Mummy Spider (M), Caramelgeist (M), Magic House Door |
@@ -51,9 +54,6 @@ _Updated 2026-12-02 15:41 UTC by the scrape workflow._
 | 15:41 | **BMWSHKA666**: Unicorn Stroller | **polinalollipolly**: Fly-A-Pet Potion |
 | 15:41 | **lov3inz**: Turtle (NFR), Copycat (NFR), Great Pyrenees (M), Ride-A-Pet Potion | **TANSKlN**: Cow (NFR) |
 | 15:41 | **Ryukyu7336**: Goat (MFR) | **bubbleaxolot**: Cryptid (FR) |
-| 15:41 | **kita_karamelka**: Cow (FR) | **maxwertaq**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
-| 15:36 | **puchainela77**: Haetyphoon ×17, Fly-A-Pet Potion | **astarlingss**: Haetyphoon (MFR) |
-| 15:36 | **v6mpireeee**: Kangaroo (FR), Fly-A-Pet Potion ×7, Ride-A-Pet Potion, Fossil Egg | **fara_garant**: Cow (FR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
