@@ -945,6 +945,7 @@ function drawItem() {
     h("p", {}, h("b", {}, "Lines splitting apart: "), "the balance is shifting. Wanted up and offered down means people are holding on to it, " +
       "which often comes before a rise. Offered up and wanted down means people are dumping it, which often comes before a drop."),
     h("p", {}, "Compare with the pet's usual gap (popular pets are always wanted more), and look for a split that lasts 3–4 weeks, not one spike. " +
+      "Day shows the newest moves but is noisy (weekends differ, one busy trader shows up); Week smooths that out. " +
       "% is a share of all offers, so a big new release can pull every other pet down for a while. " +
       "A hint, not a promise: the forecast model already uses this, and it helps only a little."));
   charts.push([h("section", { class: "section" }, h("h2", {}, "Wanted vs offered"), demSum, demEl, demHelp), () => demandChart(demEl, it, demSum)]);
@@ -1456,12 +1457,13 @@ async function drawRecord() {
       "and the counts above include the same pet once for every day it was called: they are pet-days, not separate bets. " +
       "Judge the record over months, not days. Values come from this site's own checks of Elvebredd's list."), trial);
 }
-// ---- item page: wanted vs offered over time (site/demand.json, weekly counts from both sites' trade offers) ----
-// Each site's count is turned into a share of all that site's asks / offers that week (the sites were sampled at
-// different rates), then the two shares are averaged. A site's week is skipped when it holds too few offers.
+// ---- item page: wanted vs offered over time (site/demand.json, daily counts from both sites' trade offers) ----
+// Days are shown as they are or added up into weeks (Monday to Sunday). Each site's count is turned into a share of all
+// that site's asks / offers that day or week (the sites were sampled at
+// different rates), then the two shares are averaged. A site's day or week is skipped when it holds too few offers.
 let DEM;
-const DEM_MIN = 200;  // mentions a site needs in a week (on that side) before its share counts
-let demLines = { w: true, o: true }, demMode = "pct";  // which lines are shown; "pct" = share of all, "n" = count
+const DEM_MIN = { d: 100, w: 200 };  // mentions a site needs in a day / week (on that side) before its share counts
+let demLines = { w: true, o: true }, demMode = "pct", demStep = "w";  // demStep: "d" by day, "w" by week  // which lines are shown; "pct" = share of all, "n" = count
 // the chart's own dates (it no longer follows the value history's range): from 1 Oct 2026 by default, which is where
 // demand.json starts (earlier weeks were a thin sample); "" = no limit
 const DEM_DEFAULT_FROM = "2026-10-01";
@@ -1469,22 +1471,29 @@ let demFrom = DEM_DEFAULT_FROM, demTo = "";
 async function demandChart(el, it, sumEl) {
   if (!DEM) {
     el.replaceChildren(h("p", { class: "empty" }, "Loading…"));
-    try { DEM = await fetch("demand.json").then(r => r.json()); } catch { DEM = { weeks: [], items: {} }; }
+    try { DEM = await fetch("demand.json").then(r => r.json()); } catch { DEM = { days: [], items: {} }; }
     if (S.item !== it.name) return;
   }
-  const kind = isPet(it) ? S.var : "v", d = ((DEM.items || {})[it.name] || {})[kind] || {};
+  const kind = isPet(it) ? S.var : "v", raw = ((DEM.items || {})[it.name] || {})[kind] || {};
   const kindTxt = isPet(it) ? `${VAR[S.var]} ${it.name}, any potion` : it.name;
-  const wk = DEM.weeks.map(w => Date.parse(w + "T00:00Z"));
+  const days = (DEM.days || []).map(x => Date.parse(x + "T00:00Z")), byDay = demStep === "d";
+  // bucket of each day: the day itself, or the Monday starting its week
+  const start = byDay ? days : days.map(t => t - ((new Date(t).getUTCDay() + 6) % 7) * DAY);
+  const wk = [...new Set(start)], bi = new Map(wk.map((t, i) => [t, i])), step = (byDay ? 1 : 7) * DAY, unit = byDay ? "day" : "week";
+  const addUp = rows => { const out = {}; for (const [i, w, o] of rows) { const b = out[bi.get(start[i])] ||= [0, 0]; b[0] += w; b[1] += o; } return out; };
+  const totB = Object.fromEntries(["A", "E"].map(c => { const a = addUp(((DEM.tot || {})[c] || []).map((x, i) => [i, ...x])); return [c, wk.map((_, i) => a[i] || [0, 0])]; }));
+  const d = Object.fromEntries(Object.entries(raw).map(([c, rows]) => [c, Object.entries(addUp(rows)).map(([i, wo]) => [+i, ...wo])]));
+  const MIN = DEM_MIN[demStep];
   const r = [demFrom ? Date.parse(demFrom + "T00:00Z") : 0, demTo ? Date.parse(demTo + "T00:00Z") + DAY - 1 : Infinity];
   const share = (c, slot) => {  // week index -> share (0..1) for one site, or undefined
-    const out = {}, tot = (DEM.tot || {})[c] || [];
-    for (const [i, ...wo] of d[c] || []) if ((tot[i] || [])[slot] >= DEM_MIN) out[i] = wo[slot] / tot[i][slot];
-    // weeks the site was collected but this item wasn't mentioned count as 0
-    tot.forEach((t, i) => { if (t[slot] >= DEM_MIN && out[i] == null) out[i] = 0; });
+    const out = {}, tot = totB[c];
+    for (const [i, ...wo] of d[c] || []) if ((tot[i] || [])[slot] >= MIN) out[i] = wo[slot] / tot[i][slot];
+    // days / weeks the site was collected but this item wasn't mentioned count as 0
+    tot.forEach((t, i) => { if (t[slot] >= MIN && out[i] == null) out[i] = 0; });
     return out;
   };
   const count = (c, slot) => {  // week index -> this item's mentions on one site (0 in weeks the site was collected)
-    const out = {}, tot = (DEM.tot || {})[c] || [];
+    const out = {}, tot = totB[c];
     tot.forEach((t, i) => { if (t[slot] > 0) out[i] = 0; });
     for (const [i, ...wo] of d[c] || []) out[i] = wo[slot];
     return out;
@@ -1496,7 +1505,7 @@ async function demandChart(el, it, sumEl) {
   const sum = xs => { xs = xs.filter(x => x != null); return xs.length ? xs.reduce((a, b) => a + b, 0) : null; };
   const join = pct ? mean : sum;  // shares: both sites averaged; counts: both sites added up
   const pts = wk.map((t, i) => ({ t, i, w: join([S2.A[0][i], S2.E[0][i]]), o: join([S2.A[1][i], S2.E[1][i]]) }))
-    .filter(p => (p.w != null || p.o != null) && (!r || (p.t + 7 * DAY > r[0] && p.t <= r[1])));
+    .filter(p => (p.w != null || p.o != null) && (!r || (p.t + step > r[0] && p.t <= r[1])));
   const fmtV = v => v == null ? "–" : pct ? shareTxt(v) : Math.round(v).toLocaleString();
   const btn = (on, title, click, ...label) =>
     h("button", { "aria-pressed": String(on), title, onclick: () => { click(); demandChart(el, it, sumEl); } }, ...label);
@@ -1506,12 +1515,15 @@ async function demandChart(el, it, sumEl) {
       btn(demLines.w, "Show or hide the wanted line", () => { demLines.w = !demLines.w; }, dot("var(--up)"), "Wanted"),
       btn(demLines.o, "Show or hide the offered line", () => { demLines.o = !demLines.o; }, dot("var(--down)"), "Offered")),
     h("div", { class: "seg", role: "group", "aria-label": "Show as" },
-      btn(pct, "Share of all asks / offers that week (fair across sites and time)", () => { demMode = "pct"; }, "%"),
-      btn(!pct, "Number of asks / offers that week, both sites added up", () => { demMode = "n"; }, "Number")),
+      btn(pct, `Share of all asks / offers that ${unit} (fair across sites and time)`, () => { demMode = "pct"; }, "%"),
+      btn(!pct, `Number of asks / offers that ${unit}, both sites added up`, () => { demMode = "n"; }, "Number")),
+    h("div", { class: "seg", role: "group", "aria-label": "Step" },
+      btn(byDay, "One point per day (noisier, most useful for the last few weeks)", () => { demStep = "d"; }, "Day"),
+      btn(!byDay, "One point per week, Monday to Sunday", () => { demStep = "w"; }, "Week")),
     // dates: weeks that overlap From–To are shown
     ...[["From", demFrom, v => { demFrom = v; }], ["To", demTo, v => { demTo = v; }]].map(([lbl, v, set]) =>
       h("label", { class: "demdate" }, h("span", { class: "label" }, lbl), h("input", { class: "input", type: "date", value: v,
-        min: DEM.weeks[0] || DEM_DEFAULT_FROM, max: isoDay(NOW), onchange: e => { set(e.target.value); demandChart(el, it, sumEl); } }))),
+        min: (DEM.days || [])[0] || DEM_DEFAULT_FROM, max: isoDay(NOW), onchange: e => { set(e.target.value); demandChart(el, it, sumEl); } }))),
     demFrom !== DEM_DEFAULT_FROM || demTo ? h("button", { class: "btn", onclick: () => { demFrom = DEM_DEFAULT_FROM; demTo = ""; demandChart(el, it, sumEl); } }, "Reset dates") : "");
   const any = pts.some(p => p.w > 0 || p.o > 0);
   if (!any) {
@@ -1521,15 +1533,16 @@ async function demandChart(el, it, sumEl) {
     return;
   }
   el.style.minHeight = "";
-  const recent = pts.slice(-4), rw = mean(recent.map(p => p.w)), ro = mean(recent.map(p => p.o));
+  const recent = pts.slice(byDay ? -7 : -4), rw = mean(recent.map(p => p.w)), ro = mean(recent.map(p => p.o));
+  const last = byDay ? "Last 7 days" : "Last 4 weeks";
   sumEl.replaceChildren(controls, h("span", { class: "sub" }, pct
-    ? `${kindTxt}: the item's share of all asks or all offers each week, both sites averaged. Last 4 weeks: wanted ${fmtV(rw)}, ` +
+    ? `${kindTxt}: the item's share of all asks or all offers each ${unit}, both sites averaged. ${last}: wanted ${fmtV(rw)}, ` +
       `offered ${fmtV(ro)}` + (rw && ro ? ` (its share of asks is ${(rw / ro).toFixed(1)}× its share of offers).` : ".")
-    : `${kindTxt}: asks and offers counted each week, both sites added up (once per person per day). Last 4 weeks: ${fmtV(rw)} wanted, ` +
-      `${fmtV(ro)} offered a week. Counts also follow how many offers were collected (amvgg's in full only since 1 Dec 2026, about 6 times more), so use % to compare over time.`));
+    : `${kindTxt}: asks and offers counted each ${unit}, both sites added up (once per person per day). ${last}: ${fmtV(rw)} wanted, ` +
+      `${fmtV(ro)} offered a ${unit}. Counts also follow how many offers were collected (amvgg's in full only since 1 Dec 2026, about 6 times more), so use % to compare over time.`));
   const lines = [["w", "var(--up)", "Wanted"], ["o", "var(--down)", "Offered"]].filter(([k]) => demLines[k]);
   const hi = d3.max(pts, p => Math.max(...lines.map(([k]) => p[k] ?? 0))) || (pct ? 0.01 : 1);
-  const { svg, x, y, H, m, show } = frame(el, 240, [0, hi], d3.extent(pts, p => p.t), pct ? v => shareTxt(v) : d3.format("~s"), d3.utcFormat(pts.length > 20 ? "%b %Y" : "%-d %b"));
+  const { svg, x, y, H, m, show } = frame(el, 240, [0, hi], d3.extent(pts, p => p.t), pct ? v => shareTxt(v) : d3.format("~s"), d3.utcFormat(pts.length > 20 && !byDay ? "%b %Y" : "%-d %b"));
   for (const [k, col] of lines)
     svg.append("path").datum(pts).attr("fill", "none").style("stroke", col).attr("stroke-width", 2)
       .attr("d", d3.line().defined(p => p[k] != null).curve(d3.curveMonotoneX).x(p => x(p.t)).y(p => y(p[k])));
@@ -1539,8 +1552,8 @@ async function demandChart(el, it, sumEl) {
     .on("pointermove pointerdown", e => {
       const [px, py] = d3.pointer(e, el), p = pts[d3.leastIndex(pts, q => Math.abs(x(q.t) - px))];
       guide.attr("x1", x(p.t)).attr("x2", x(p.t)).attr("visibility", "visible");
-      const sofar = p.t + 7 * DAY > Date.parse(DEM.built) ? " (so far)" : "";  // the newest week isn't over yet
-      show(px, py, [`Week of ${d3.utcFormat("%-d %b %Y")(p.t)}${sofar}`, `Wanted: ${fmtV(p.w)}${pct ? " of all asks" : ""}`,
+      const sofar = p.t + step > Date.parse(DEM.built) ? " (so far)" : "";  // the newest day / week isn't over yet
+      show(px, py, [`${byDay ? "" : "Week of "}${d3.utcFormat(byDay ? "%a %-d %b %Y" : "%-d %b %Y")(p.t)}${sofar}`, `Wanted: ${fmtV(p.w)}${pct ? " of all asks" : ""}`,
         `Offered: ${fmtV(p.o)}${pct ? " of all offers" : ""}`, site("A", p.i), site("E", p.i)].filter(Boolean));
     })
     .on("pointerleave", () => { guide.attr("visibility", "hidden"); show(); });

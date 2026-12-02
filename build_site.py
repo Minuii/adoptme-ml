@@ -465,10 +465,10 @@ activity = {items[k]["name"]: {"t": dict(a["t"]), "n": a["n"], "o": {s: dict(v) 
 print(len(activity), "items with activity,", len(seen_ids), "trades,", ads_n, "offers,",
       round((SITE / "activity.json").stat().st_size / 1e6, 2), "MB")
 
-# ---- Item pages: how often an item is asked for vs offered over time, both sites, by week (site/demand.json) ----
-# Raw counts per week and per kind (normal / neon / mega, or "v" for non-pets) plus each site's weekly totals; the page
-# turns them into shares, because the sampling rate differs by site and period (Elve back to 2025-02, amvgg to
-# 2026-08-20, backfills sparser than the bot). As in features/ad_features.py, an item counts once per ad side and once
+# ---- Item pages: how often an item is asked for vs offered over time, both sites, by day (site/demand.json) ----
+# Raw counts per day and per kind (normal / neon / mega, or "v" for non-pets) plus each site's daily totals; the page
+# adds days up into weeks when asked to, and turns counts into shares, because the sampling rate differs by site and
+# period (Elve back to 2025-02, amvgg to 2026-08-20, backfills sparser than the bot, both raised on 2026-12-01). As in features/ad_features.py, an item counts once per ad side and once
 # per poster per day per side, so one person reposting all day doesn't count as many.
 def week_of(day):  # the Monday starting the ISO week of a "YYYY-MM-DD" day
     d = datetime.strptime(day, "%Y-%m-%d")
@@ -476,7 +476,7 @@ def week_of(day):  # the Monday starting the ISO week of a "YYYY-MM-DD" day
 
 
 DEM_FROM = week_of("2026-10-01")  # the chart starts in October 2026 (user request: earlier weeks are a thin sample)
-dem_n, dem_tot, posted, sighted, week_cache = Counter(), Counter(), set(), set(), {}
+dem_n, dem_tot, posted, sighted = Counter(), Counter(), set(), set()
 for src, code in (("amvgg", "A"), ("elve", "E")):
     for f in sorted((DATA / "ads" / src).glob("*/*.jsonl.gz")):
         # day folders are named YYYY-MM-DD, backfill files YYYY-MM: skip whole files from before the chart's first week
@@ -492,7 +492,6 @@ for src, code in (("amvgg", "A"), ("elve", "E")):
                     if (code, a["id"], a["t"]) in sighted:  # the bot and the backfill can both hold a sighting
                         continue
                     sighted.add((code, a["id"], a["t"]))
-                    wk = week_cache.get(day) or week_cache.setdefault(day, week_of(day))
                     who = a.get("owner") or ("ad", a["id"])
                     for side, slot in (("get", 0), ("give", 1)):  # 0 = wanted (asked for), 1 = offered
                         for k, v in {vk(*x.split("|", 1)) for x in a[side] if not x.startswith("#") and "|" in x}:
@@ -502,26 +501,26 @@ for src, code in (("amvgg", "A"), ("elve", "E")):
                             if (code, who, day, slot, k, kind) in posted:
                                 continue
                             posted.add((code, who, day, slot, k, kind))
-                            dem_n[k, kind, code, wk, slot] += 1
-                            dem_tot[code, wk, slot] += 1
+                            dem_n[k, kind, code, day, slot] += 1
+                            dem_tot[code, day, slot] += 1
         except (EOFError, OSError, json.JSONDecodeError):
             pass  # a file still being written: keep the lines read so far
 del posted, sighted
-dem_weeks = sorted(w for w in {w for _, w, _ in dem_tot} if w >= DEM_FROM)
-wi = {w: i for i, w in enumerate(dem_weeks)}
+dem_days = sorted(d for d in {d for _, d, _ in dem_tot} if d >= DEM_FROM)
+di = {d: i for i, d in enumerate(dem_days)}
 dem_items = defaultdict(lambda: defaultdict(lambda: defaultdict(dict)))
-for (k, kind, code, wk, slot), n in dem_n.items():
-    if wk not in wi:
+for (k, kind, code, day, slot), n in dem_n.items():
+    if day not in di:
         continue
-    dem_items[items[k]["name"]][kind][code].setdefault(wi[wk], [0, 0])[slot] = n
-demand = {"built": now.isoformat(timespec="minutes"), "weeks": dem_weeks,
-          # per site: [wanted mentions, offered mentions] of all items, per week
-          "tot": {c: [[dem_tot[c, w, 0], dem_tot[c, w, 1]] for w in dem_weeks] for c in ("A", "E")},
-          # per item, per kind, per site: [week index, wanted, offered] for weeks with any mention
+    dem_items[items[k]["name"]][kind][code].setdefault(di[day], [0, 0])[slot] = n
+demand = {"built": now.isoformat(timespec="minutes"), "days": dem_days,
+          # per site: [wanted mentions, offered mentions] of all items, per day
+          "tot": {c: [[dem_tot[c, d, 0], dem_tot[c, d, 1]] for d in dem_days] for c in ("A", "E")},
+          # per item, per kind, per site: [day index, wanted, offered] for days with any mention
           "items": {name: {kind: {c: [[i, *wo] for i, wo in sorted(d.items())] for c, d in by.items()} for kind, by in kinds.items()}
                     for name, kinds in dem_items.items()}}
 (SITE / "demand.json").write_text(json.dumps(demand, separators=(",", ":")), encoding="utf-8")
-print(len(demand["items"]), "items with offer history,", len(dem_weeks), "weeks,",
+print(len(demand["items"]), "items with offer history,", len(dem_days), "days,",
       round((SITE / "demand.json").stat().st_size / 1e6, 2), "MB")
 
 # ---- Trades tab (behind a code on the site): every completed amvgg trade, items only (no trader names or ids) ----
