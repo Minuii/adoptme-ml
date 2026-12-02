@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 02:41 UTC by the scrape workflow._
+_Updated 2026-12-02 02:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 02:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 61,905 | 2026-12-02T02:40 |
-| elve | 22 | 43,455 | 2026-12-02T02:40 |
+| amvgg | 22 | 62,072 | 2026-12-02T02:45 |
+| elve | 22 | 43,524 | 2026-12-02T02:46 |
 
-## AMVGG completed trades: 97,251 total
+## AMVGG completed trades: 97,258 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 420 |
+| 2026-12-02 | 427 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,13 @@ _Updated 2026-12-02 02:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:45 | **candyanbin_op**: Ride-A-Pet Potion ×16, Fly-A-Pet Potion | **lkmsdfw**: Kangaroo (FR) |
+| 02:45 | **tokiplayz_omila**: Goose | **Jadameigo**: Lion Cub (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 02:45 | **snoringkai**: Unicorn (NFR), Peach Owl (NR), Kiwi Kiwi (NFR), Halloween Golden Mummy Cat (NFR), White Choccybunny (MFR), Ms. Muffet (MFR), Dragon (NFR), Angus Calf (M), Beluga Whale (NFR), Dragon (NF), Black Tiger (N), Bunny (N), Angus Cow (N), Unicorn Ducky (N), Little Lamb (N) | **CloudyFalconpro4**: Strawberry Tortle |
+| 02:45 | **DuckyMuffinz**: Ride-A-Pet Potion | **LynaticaFan04**: Admin Abuse Egg ×18 |
+| 02:45 | **kalyahlovee**: Ride-A-Pet Potion | **LynaticaFan04**: Crystal Egg ×16 |
+| 02:45 | **themilkeywayz**: Ride-A-Pet Potion | **Hope0904**: Raccoon (N) |
+| 02:45 | **Demon_alternacc**: Border Collie (NFR), Ice Cream Cone Hat | **Jvlausy**: Peppermint Penguin (R), Frost Unicorn (R) |
 | 02:40 | **HGJohnson13**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **reserbadong2**: Turtle (R), Turtle |
 | 02:40 | **lowerbunny**: Fly-A-Pet Potion | **charlz130**: Chicken |
 | 02:40 | **PossiblyBilled369**: Owlbear (NR) | **hopia00**: Unicorn Horn |
@@ -47,13 +54,6 @@ _Updated 2026-12-02 02:41 UTC by the scrape workflow._
 | 02:40 | **KingSantix05**: Shadow Dragon Ducky (NFR), Diamond Egg | **shviksa_V**: Stray Cat Dragon (M) |
 | 02:40 | **apples_oopp1**: Ash Zebra (N), Paint Sealer ×2 | **lovealleycats**: Fly-A-Pet Potion |
 | 02:40 | **leblancc99**: Strawberry Tortle ×2 | **kiki_chen321**: Candicorn (NFR) |
-| 02:40 | **clalouetciedh**: Dragonfly ×18 | **r0mmul4s**: Ride-A-Pet Potion |
-| 02:40 | **saverboy75**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **playcookieplay8576**: Unicorn (NFR) |
-| 02:40 | **blossopeony**: Snow Monkey, Spring Bunny Feet, Pink Heart Glasses | **KittyCrustalt2**: Panda (NFR) |
-| 02:40 | **TaimeKero**: Jester Dragon (NFR), Dango Penguins | **cHarMing_ActOr12**: Candyfloss Chick (FR) |
-| 02:40 | **oo7446**: Turtle (NFR), Kangaroo (FR), Fly-A-Pet Potion ×2 | **MaxSpeeeed**: Cow (NFR) |
-| 02:40 | **moonlarielle**: Cherub Chipmunk (M), Tuxedo Cat, Pupcicle, Pain au Chat | **Livxhze**: Fly-A-Pet Potion |
-| 02:40 | **ishibana0967**: Unicorn | **LovingZayn23**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
