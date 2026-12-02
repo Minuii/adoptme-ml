@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 08:16 UTC by the scrape workflow._
+_Updated 2026-12-02 08:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 08:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 75,564 | 2026-12-02T08:15 |
-| elve | 22 | 60,557 | 2026-12-02T08:15 |
+| amvgg | 22 | 76,005 | 2026-12-02T08:25 |
+| elve | 22 | 61,231 | 2026-12-02T08:25 |
 
-## AMVGG completed trades: 97,938 total
+## AMVGG completed trades: 97,961 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,107 |
+| 2026-12-02 | 1,130 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 08:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:15 | **Sofiaeftychiou**: Clover Cow | **XxNice_vibessxX**: Chick |
-| 08:15 | **mymylamoo1**: Space Fleet House | **AlastorDanger**: Fly-A-Pet Potion |
-| 08:11 | **jahodalo**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion ×3 | **joakhidk129**: Fairy Bat Dragon (FR) |
-| 08:11 | **SAMASITOCKA55**: Ride-A-Pet Potion, Mummy Spider (M), Zodiac Minion Chick, Pandaguin Glooptodog (N) | **uBolra0**: Quetzalcoatl (NR), Mrs. Whiskerpips (NF), Fire Foal (N) |
-| 08:11 | **Diablita_kunxd20**: Burger Boots, Puddleducks Hood | **Aslie_17**: Ride-A-Pet Potion |
-| 08:11 | **hiwhat043**: Royal Aztec Egg ×2, Bunny Ear Tiara | **Rkuamgrh6**: Fly-A-Pet Potion |
-| 08:11 | **sleewipyy**: Candyfloss Chick (MFR), Tri-horned Treehopper (MFR) | **limesparklingwater2**: Mini Pig (MFR) |
-| 08:11 | **Coolchikkaa**: Eggnog Dog (MR), Mochi Meow (N) | **Givemeahugx**: Fly-A-Pet Potion ×4 |
-| 08:11 | **Themr_harlen0220**: Strawberry Tortle ×2, Bakeneko (MFR), Fly-A-Pet Potion ×3 | **ovwi928524at**: Arctic Reindeer (FR) |
-| 08:11 | **Inganta07**: Fly-A-Pet Potion | **UnicornAshAshley986**: Cerberus (R) |
-| 08:11 | **CloudyFalconpro4**: Dragonfruit Fox (MFR) ×6 | **rayo2018r**: Frost Dragon (FR) |
-| 08:00 | **MohamedAfj1**: Copycat (MR), Ornate Horned Frog (M), Ride-A-Pet Potion ×2 | **cinni_xx**: Jousting Horse (MFR), 2022 Birthday Party Hat |
-| 08:00 | **Swimguwin**: Mermicorn (FR) | **aiiqish**:  |
-| 08:00 | **lxceddream**: Dire Wolf (N) | **c_ischeese**: Dire Wolf ×6 |
-| 08:00 | **happyfluffy510**: Ride-A-Pet Potion ×2, Flash Weasel | **Bajjajajajkdks**: Fly-A-Pet Potion ×4 |
+| 08:25 | **0o0Username0o0**: Stray Cat Dragon (M) | **milk59012**: Ride-A-Pet Potion ×2, Tan Chow-Chow |
+| 08:25 | **Inganta07**: Fly-A-Pet Potion | **Fghxddjj**: Golden Penguin (FR) |
+| 08:25 | **gusiek222**: Giraffe (NFR), Owl (FR), Rainbow Maker, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **lovelyenvelopesz**: Frost Dragon (NFR), Shadow Dragon (FR) |
+| 08:25 | **AMINO4KA7U**: Turtle (FR) | **xnikcsooo**: Dango Penguins ×6, Dragonfruit Fox ×4 |
+| 08:25 | **LunaLuve_Good**: Chihuahua (M) | **mou_vtorou**: Pink Cat Ear Headphones, Strawberry Hat, Ice Cream Heels, Respectful Mustache, Butter Knife, Unicorn, Rock Pigeon (N) |
+| 08:25 | **XxxDonut_queenxxX100**: Cabbit (FR), Aussie Egg | **thatonebobalover4**: Goose (FR) |
+| 08:25 | **Artem_21a2**: Frost Dragon (FR) | **Ems090311**: Owl (FR), Undead Jousting Horse (FR), Alpaca, Pet Handler Pro Certificate, Leopard Cat (N) |
+| 08:25 | **neversshy**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
+| 08:25 | **7unziia**: Giant Panda (FR) ×2, Evil Unicorn (FR) | **21kStock**: Giraffe (FR) |
+| 08:25 | **franzaine**: French Bulldog (NR) | **Filbertkanesha**: Panda (NFR) |
+| 08:20 | **malnokeyo**: Balloon Unicorn (FR), Siamese Cat (R), Candyfloss Chick (FR) | **skib_ko14**: Owl (FR) |
+| 08:20 | **Etolvie**: Arctic Reindeer (FR), Lion Cub (NFR), Polar Bear (R) | **mxdmcrza**: Hedgehog (FR) |
+| 08:20 | **Dinkarrt**: Border Collie, Pig (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **wellnmls**: Cabbit (R) |
+| 08:20 | **botinok407**: Arctic Reindeer (FR), Dragonfruit Fox, Fly-A-Pet Potion | **smitanka_2666**: Cow (FR), Turtle (FR) |
+| 08:20 | **svetap112233**: Turtle (R) | **Anelchik_i**: Kangaroo (FR), Frost Fury (R) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
