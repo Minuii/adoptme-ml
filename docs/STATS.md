@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 14:25 UTC by the scrape workflow._
+_Updated 2026-12-02 14:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 14:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 93,955 | 2026-12-02T14:25 |
-| elve | 22 | 80,892 | 2026-12-02T14:25 |
+| amvgg | 22 | 94,246 | 2026-12-02T14:30 |
+| elve | 22 | 80,969 | 2026-12-02T14:31 |
 
-## AMVGG completed trades: 99,030 total
+## AMVGG completed trades: 99,035 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 2,199 |
+| 2026-12-02 | 2,204 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,11 @@ _Updated 2026-12-02 14:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 14:30 | **Jacks0nN30nBuild3r**: Purrowl (N), Stray Cat Dragon (N), Lunar Tiger (N), Caramelgeist (N), Alicorn, Skelicorn ×2, Unicorn Ducky (N), Red Panda | **Burnin_Nick**: Ride-A-Pet Potion |
+| 14:30 | **fran_74358**: Cow (FR), Frost Fury (R), Alley Cat, Cerberus (FR) | **Adoptmestocks3000**: Strawberry Shortcake Bat Dragon (FR) |
+| 14:30 | **DalePearson8409**: Pig, Christmas Pudding Pup (R), Arctic Fox, Goldhorn (R), Chocolate Dutch Guinea Pig | **ioio23ss**: Turtle (FR) |
+| 14:30 | **Ashley_roblooxplays**: Goose (R) | **LunaMoon_7YT**: Cow (FR) |
+| 14:30 | **caxarberdok**: Peahen (N), Count Slothula | **DioBrando_pidr**: Red Dutch Guinea Pig |
 | 14:25 | **lolcryabtit6767**: Kangaroo (NFR), Crocodile (NFR), Matcha Cat, Moose Calf, Fly-A-Pet Potion, Golden Chow-Chow, Pet Handler Pro Certificate, Naughty Mistletroll | **Feni_doberkon**: Sakura Spirit (MFR) |
 | 14:25 | **ReinMagne**: Candicorn (FR), Owlbear (R), Ballet Swan (R) | **Risefromdark**: Fairy Bat Dragon (FR) |
 | 14:25 | **Baba_klava2015**: Maine Coon, Choco Penguin, Indian Leopard, Ehecatl, Black-Footed Ferret, Stygian Owl, Pomeranian, Starfish | **avokado_6001**: Ride-A-Pet Potion |
@@ -49,11 +54,6 @@ _Updated 2026-12-02 14:25 UTC by the scrape workflow._
 | 14:25 | **Kriss_LOVE2637**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Chicken (R) | **MyStarPets1**: Flower Stroller, Cradle Stroller, Bunny Stroller |
 | 14:25 | **URSET_ROM4IK997**: Arctic Dusk Dragon (MFR) | **Weepy_Ray**: Dalmatian (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 14:20 | **MrsJane07**: Golden Hummingbird, Shiba Inu (NR) | **Ky0godo**: Ride-A-Pet Potion |
-| 14:20 | **Melia_2acc**: Ride-A-Pet Potion | **oh_eql**: Pain au Chat, Chihuahua, Crystal Egg ×7 |
-| 14:20 | **Dan_needsyou**: Turtle (R) | **mamawibi6772**: Royal Mistletroll (FR), Ride-A-Pet Potion ×3 |
-| 14:20 | **nuggets0162**: Christmas Pudding House | **katieplaysxyz**: Penguin |
-| 14:20 | **Jacks0nN30nBuild3r**: Chameleon, Count Slothula, Golden King Penguin, Golden King Penguin (R), Fossil Egg, Catte, Shiba Inu (M) | **VictoriaJYG**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 14:20 | **Xxamvgg089**: Meerkat (NFR), Platypus (NR), Kangaroo (R), Crocodile (R), Moon Rabbit (M), Spring Bunny Hood | **0ValueTo1001**: Copycat (MFR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
