@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 09:11 UTC by the scrape workflow._
+_Updated 2026-12-02 09:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 09:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 77,866 | 2026-12-02T09:11 |
-| elve | 22 | 63,526 | 2026-12-02T09:10 |
+| amvgg | 22 | 78,051 | 2026-12-02T09:15 |
+| elve | 22 | 63,529 | 2026-12-02T09:15 |
 
-## AMVGG completed trades: 98,052 total
+## AMVGG completed trades: 98,056 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,221 |
+| 2026-12-02 | 1,225 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,10 @@ _Updated 2026-12-02 09:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:15 | **mxdmcrza**: Lion Cub (NFR), Copycat, Polar Bear (R), Fly-A-Pet Potion ×4 | **tokki0000**: Elephant (NFR) |
+| 09:15 | **Adoptmefan0170**: Little Lamb (N) ×4 | **C1gv3rr**: Ride-A-Pet Potion |
+| 09:15 | **Mariyansofi**: Candicorn (R) | **anaataccia**: Alley Cat (NFR), Dango Penguins, Ride-A-Pet Potion |
+| 09:15 | **officsl_n0t**: Ride-A-Pet Potion ×6 | **lockefoo**: Christmas Spirit (MFR) |
 | 09:11 | **sjkshwiei**: Ride-A-Pet Potion, Pupcake | **Waq1uxx**: Lamb (R) |
 | 09:11 | **Katya_fruis**: Milk Choccybunny (M), Chihuahua ×2, Black-Footed Ferret, Stray Cat Dragon | **nounkiq**: Ride-A-Pet Potion |
 | 09:11 | **TheKindAndOnly**: Haetae (FR), Orchid Butterfly (FR), Fairy Bat Dragon (FR), Winged Tiger (R), 2022 Birthday Party Hat | **lockefoo**: Frost Dragon (FR), Fly-A-Pet Potion |
@@ -50,10 +54,6 @@ _Updated 2026-12-02 09:11 UTC by the scrape workflow._
 | 09:11 | **adoptmeplayerhi10**: Yule Log Dog (MFR), Kitty Bat (M) | **Holauwusoyley**: Strawberry Shortcake Bat Dragon (FR) |
 | 09:11 | **chongtah**: Huntsman Robin, Dragonfly, Swordfish ×3, Corgi ×3, Gold Mahi Mahi, Robot, Little Lamb, Crimson Cape, Snowy Mammoth, Toucan ×2, Poodle ×3 | **ZYZA_3800**: Pupcicle |
 | 09:11 | **pinkysworn**: Turtle (NFR), Fly-A-Pet Potion | **Markopolisen9**: Goat, Lion Cub (R), Strawberry Tortle, Matcha Cat |
-| 09:11 | **nightskun**: Horse (NFR), Tasmanian Tiger (N), Mexican Wolf (N), Admin Abuse Egg ×4, Pandaguin Glooptodog ×2, Caramelgeist ×3 | **Enjin0209**: Stray Cat Dragon (M) |
-| 09:11 | **qzeifnx_1**: Thunderfisher (M) | **dasha_123qwr**: Ride-A-Pet Potion |
-| 09:11 | **preppygurl_787**: Husky (MFR) | **Max_game751**: Chocolate Dutch Guinea Pig (MFR), Pancake Stack, Banana Hat |
-| 09:11 | **fiasmail**: Strawberry Tortle (R) | **Gybkabob593**: Albino Monkey (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2, 2021 Uplift Butterfly (NR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
