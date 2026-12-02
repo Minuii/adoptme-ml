@@ -67,6 +67,7 @@ MAIN = ["default no potion", "neon fly ride", "mega fly ride"]
 # dear pets' fly ride values up to date, the penny ones are the unreliable part.
 FR_FLOOR = float(os.environ.get("FR_FLOOR", 10))
 UNTRACKED_DAYS = 365  # a normal variant with no logged change this long, while its twin has some, is left out (features())
+UNTRACKED_TWIN_MOVES = 2  # no potion is left out once fly ride has this many logged changes since its own last one
 OUT = Path("results")
 
 
@@ -207,6 +208,15 @@ def features(V, nchg, rarity):
     tw_seen.columns = seen.columns
     is_fr = pd.Series([l == "default fly ride" for _, l in seen.columns], index=seen.columns)
     untracked |= is_fr & ~(seen >= tw_seen.fillna(-1))
+    # No potion the other way round: left out once fly ride has 2+ logged changes since no potion's last one. Elve then
+    # moves it on the list without logging (Amethyst Penguin, 2 Dec: no potion last logged 68 days back, fly ride 28
+    # times since; 798 rebuilt vs 120 real). On 2 Dec this hit only that pet; every other kept pet was at 0 or 1.
+    cum = nchg.cumsum()
+    tw_cum = cum.reindex(columns=pd.MultiIndex.from_tuples([(n, twin.get(l, l)) for n, l in cum.columns]))
+    tw_cum.columns = cum.columns
+    tw_after = tw_cum - tw_cum.where(nchg > 0).ffill().fillna(0)  # twin's changes since this variant's last one
+    is_np = pd.Series([l == "default no potion" for _, l in nchg.columns], index=nchg.columns)
+    untracked |= is_np & (tw_after >= UNTRACKED_TWIN_MOVES)
     u = untracked.stack(["name", "label"], future_stack=True).rename("untracked").rename_axis(["day", "name", "label"])
     df = df.join(u, on=["day", "name", "label"])
     df = df[~df.untracked.fillna(False).astype(bool)].drop(columns="untracked")

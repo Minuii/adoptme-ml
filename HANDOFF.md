@@ -4,7 +4,7 @@ For any AI (or person) picking this project up. It tells you what exists, what s
 The full history of every decision and finding is in `log.md` (newest at the bottom). **Add to `log.md` whenever you decide
 or find something**, and update the "Current state" and "Next steps" sections here when they change.
 
-_Last updated: 2026-12-01._
+_Last updated: 2026-12-02._
 
 ## What this project is
 
@@ -92,7 +92,9 @@ used the looser scoring:
 
 Recall is low everywhere (the model calls few moves, but is right about half the time). **30 days is the chosen horizon.**
 
-## Current state (2026-12-01)
+## Current state (2026-12-02)
+
+- **Frozen no-potion values (2 Dec):** no potion is also left out once fly ride has 2+ logged changes since its own last one (`UNTRACKED_TWIN_MOVES`; Amethyst Penguin 798 vs 120). 0.3% of rows; backtests not rerun. See log.md.
 
 - **Cleanup (1 Dec):** shared value-column maps and `NOT_ITEMS` live in `scraper.py`, forecast labels and flat bands in `track_record.py`; define new shared constants there, not per file. See log.md.
 
