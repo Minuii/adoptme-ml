@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 06:01 UTC by the scrape workflow._
+_Updated 2026-12-02 06:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 06:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 70,251 | 2026-12-02T06:00 |
-| elve | 22 | 53,741 | 2026-12-02T06:01 |
+| amvgg | 22 | 70,623 | 2026-12-02T06:11 |
+| elve | 22 | 54,410 | 2026-12-02T06:10 |
 
-## AMVGG completed trades: 97,698 total
+## AMVGG completed trades: 97,715 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 867 |
+| 2026-12-02 | 884 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 06:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:00 | **Rosalita4850**: Crocodile (FR), Copycat ×2, Velocirooster, Chocolate Dutch Guinea Pig, 2D Kitty, 2026 Birthday Butterfly (NFR), Nebula Snake (N), Ride-A-Pet Potion ×5, Fly-A-Pet Potion, Pet Handler Pro Certificate, Vol. 2 Pets Plus Sticker Pack ×2 | **xzuwehxd**: Strawberry Shortcake Bat Dragon (FR) |
-| 06:00 | **iamnoonetobehere**: Jellyfish, Ride-A-Pet Potion ×2 | **Candypuff831**: Shark Puppy (R) |
-| 06:00 | **Navilolp**: Crystal Egg ×18 | **Dorky_xxx**: Ride-A-Pet Potion ×2 |
-| 06:00 | **BreadPlayz20**: Candicorn (R), Ibex (N) | **Umoyaees**: Ride-A-Pet Potion ×10, Fly-A-Pet Potion ×2, Pancake Stack |
-| 06:00 | **deadlylifty**: Mochi Meow (N), Crimson Cape (N), Samoyed (N), Bobageist (N) | **neversshy**: Ride-A-Pet Potion |
-| 06:00 | **Themr_harlen0220**: Peppermint Penguin (FR), Christmas Pudding Pup (R) | **Mar_2os**: Strawberry Shortcake Bat Dragon (FR) |
-| 05:55 | **archie_290**: Tilcayo, Zombie Wolf (MFR), Mini Pig (FR), Aurora Fox (FR) | **ELVEAMVGGTRADER890**: Puffin (MFR) |
-| 05:55 | **watatatata022**: Strawberry Tortle ×5 | **Deryady**: Chocolate Chip Bat Dragon (NFR) |
-| 05:55 | **Hungry_Sleppy**: Hooray Pink Mega Neon Paint, Electric Tide Mega Neon Paint | **lxHatsunexl**: Solar Burst Mega Neon Paint |
-| 05:55 | **Annieimnida123go**: Goth Shoes | **Vicmat36**: Ride-A-Pet Potion ×4 |
-| 05:55 | **HGJohnson13**: Strawberry Shortcake Bat Dragon (R), Siamese Cat | **reserbadong2**: Jousting Horse (MFR) |
-| 05:55 | **ShxlyyXR**: Werewolf (MFR) | **puchainela77**: Copycat (MFR), Husky (MFR), Turtle (NFR) |
-| 05:55 | **Koshk_Anna4**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
-| 05:55 | **Xx_WRAITHINFERNOSONI**: Blazing Lion (FR) | **Vxtrs_Oyenz**: Chocolate Chip Bat Dragon (FR) ×3 |
-| 05:55 | **Sh1r0_23Lol**: Ghost (MR) | **llLaylall14**: Ginger Cat (MFR) |
+| 06:11 | **amogus228popl**: Cow (R), Goose (R), Pig (R) | **maxioro_135**: Christmas Pudding Pup (MFR) |
+| 06:06 | **skyeeeeeeeee_999**: Ride-A-Pet Potion ×13, Fly-A-Pet Potion ×5 | **QueenVfFlamec91**: Turtle (FR) |
+| 06:06 | **oo7446**: Shark Puppy (NR), Lion Cub, Fly-A-Pet Potion, Ride-A-Pet Potion | **bykoyn**: Turtle (NFR) |
+| 06:06 | **yomoiki**: Dalmatian (R), Unicorn (MFR) | **Mar_2os**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
+| 06:06 | **MoMtobias**: Royal Egg ×7 | **bekonlove28**: Retired Egg ×9 |
+| 06:06 | **Kozumory**: Vanilla Penguin (NR), Angus Cow (MFR) | **llLaylall14**: Haetyphoon |
+| 06:06 | **roblox_user_4753536563**: Arctic Fox (R) | **Robline83**: Fly-A-Pet Potion ×3, Dango Penguins |
+| 06:06 | **ilikecheese4evrduh1**: Dalmatian (FR) | **gracedlq**: Fairy Bat Dragon (N), Fly-A-Pet Potion |
+| 06:06 | **Dark_TruthTrustless**: Haetyphoon, Arctic Dusk Dragon (R) | **erorr1277**: Bauble Buddies (MR), Dango Penguins (R), Ride-A-Pet Potion ×2 |
+| 06:06 | **W1zeryy**: Christmas Pudding Pup, Sakura Spirit (R) | **Dark_TruthTrustless**: Caterpillar (R) |
+| 06:06 | **MommyMoofer**: Arctic Dusk Dragon | **Harmoniixx**: Maine Coon (M) |
+| 06:06 | **Caliscat22**: Unicorn (M) | **Dark_TruthTrustless**: Munchkin Cat (FR) |
+| 06:06 | **neljkfnljndSz**: Count Slothula (FR), Robot (N) | **Secret_Secretov321**: Ride-A-Pet Potion |
+| 06:06 | **EM4N1I**: Strawberry Shortcake Bat Dragon (MFR), 2022 Birthday Party Horn, Fly-A-Pet Potion, Ride-A-Pet Potion | **FaithSad18**: Strawberry Tortle (MFR) |
+| 06:06 | **oo7446**: Shark Puppy (FR) ×2 | **lkmsdfw**: Turtle (FR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
