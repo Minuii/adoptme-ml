@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 06:25 UTC by the scrape workflow._
+_Updated 2026-12-02 06:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 06:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 71,182 | 2026-12-02T06:25 |
-| elve | 22 | 55,209 | 2026-12-02T06:25 |
+| amvgg | 22 | 71,375 | 2026-12-02T06:30 |
+| elve | 22 | 55,266 | 2026-12-02T06:31 |
 
-## AMVGG completed trades: 97,754 total
+## AMVGG completed trades: 97,757 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 923 |
+| 2026-12-02 | 926 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,9 @@ _Updated 2026-12-02 06:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:30 | **wx8zqxx**: Rose Dragon (MFR), Flaming Fox (MR) | **Hiaddmebackpls9**: Many Mackerel (MFR) |
+| 06:30 | **Foomei4l1fe**: Tortuga de la Isla, Ice Cream Hermit Crab, Lynx | **minv9a**: Lion Cub |
+| 06:30 | **ccdbgt1**: Fly-A-Pet Potion | **ferxfermary**: Candy Hare |
 | 06:25 | **RownanHT26**: Jekyll Hydra (R) | **Legoknight222**: Cabbit (FR) |
 | 06:25 | **omlisage_amvgg**: Spring Bunny Hood, Rain Cloud Hat, Albino Monkey (FR) | **qwtalia**: Husky (MFR) |
 | 06:25 | **GeneralPatrick_14**: Strawberry Shortcake Bat Dragon (FR), Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (R) | **Todream2**: Owl (FR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-02 06:25 UTC by the scrape workflow._
 | 06:25 | **arturo7pose12345**: Mermicorn (R), Mummy Spider (M) | **daxalikee2001**: Kangaroo (FR), Ride-A-Pet Potion ×5 |
 | 06:25 | **MinhLovesFurriess**: Fly-A-Pet Potion ×13 | **TheEerthh**: Harp Seal (MFR) |
 | 06:25 | **antuco_tuco909**: Mini Pig (FR), Christmas Pudding Pup (MFR), Tiny Wings | **oocutxies**: Giant Panda (FR) |
-| 06:25 | **sandyneapolitancat**: Latte Kitsune (R), Gingerbread Mouse, Cozy Mistletroll | **mariaanno4**: Alley Cat (R) |
-| 06:25 | **deadlylifty**: Kid Goat (N), Ghost (N), Shiba Inu (NR) | **STAZ638**: Ride-A-Pet Potion |
-| 06:25 | **amalia_amy444**: Ox (NFR) | **Helooo_portugue**: Sushi Penguin |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
