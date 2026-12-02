@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 08:26 UTC by the scrape workflow._
+_Updated 2026-12-02 08:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 08:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 76,005 | 2026-12-02T08:25 |
-| elve | 22 | 61,231 | 2026-12-02T08:25 |
+| amvgg | 22 | 76,198 | 2026-12-02T08:30 |
+| elve | 22 | 61,311 | 2026-12-02T08:31 |
 
-## AMVGG completed trades: 97,961 total
+## AMVGG completed trades: 97,967 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,130 |
+| 2026-12-02 | 1,136 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,12 @@ _Updated 2026-12-02 08:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:30 | **bakedpotatochiips**: Ring-Tailed Lemur (MFR), Werewolf (R) | **arseniy_334412**: Strawberry Tortle (NR) |
+| 08:30 | **mentholdy**: Grim Dragon (FR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×5 | **Zak_0250**: Chocolate Chip Bat Dragon (FR) |
+| 08:30 | **kirrill112233**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **safiqa99**: Cow (FR) |
+| 08:30 | **adoptrade12**: Kangaroo (FR), Munchkin Cat, Fly-A-Pet Potion ×2, Pet Handler Pro Certificate, Ride-A-Pet Potion | **safiqa99**: Cow (FR) |
+| 08:30 | **c_ischeese**: Black-Footed Ferret ×9 | **Dash_2023crashh**: Nightmare Owl |
+| 08:30 | **sadlostbunnie**: Chihuahua ×4 | **Thomatheus12**: Ride-A-Pet Potion |
 | 08:25 | **0o0Username0o0**: Stray Cat Dragon (M) | **milk59012**: Ride-A-Pet Potion ×2, Tan Chow-Chow |
 | 08:25 | **Inganta07**: Fly-A-Pet Potion | **Fghxddjj**: Golden Penguin (FR) |
 | 08:25 | **gusiek222**: Giraffe (NFR), Owl (FR), Rainbow Maker, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **lovelyenvelopesz**: Frost Dragon (NFR), Shadow Dragon (FR) |
@@ -48,12 +54,6 @@ _Updated 2026-12-02 08:26 UTC by the scrape workflow._
 | 08:25 | **Artem_21a2**: Frost Dragon (FR) | **Ems090311**: Owl (FR), Undead Jousting Horse (FR), Alpaca, Pet Handler Pro Certificate, Leopard Cat (N) |
 | 08:25 | **neversshy**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
 | 08:25 | **7unziia**: Giant Panda (FR) ×2, Evil Unicorn (FR) | **21kStock**: Giraffe (FR) |
-| 08:25 | **franzaine**: French Bulldog (NR) | **Filbertkanesha**: Panda (NFR) |
-| 08:20 | **malnokeyo**: Balloon Unicorn (FR), Siamese Cat (R), Candyfloss Chick (FR) | **skib_ko14**: Owl (FR) |
-| 08:20 | **Etolvie**: Arctic Reindeer (FR), Lion Cub (NFR), Polar Bear (R) | **mxdmcrza**: Hedgehog (FR) |
-| 08:20 | **Dinkarrt**: Border Collie, Pig (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **wellnmls**: Cabbit (R) |
-| 08:20 | **botinok407**: Arctic Reindeer (FR), Dragonfruit Fox, Fly-A-Pet Potion | **smitanka_2666**: Cow (FR), Turtle (FR) |
-| 08:20 | **svetap112233**: Turtle (R) | **Anelchik_i**: Kangaroo (FR), Frost Fury (R) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
