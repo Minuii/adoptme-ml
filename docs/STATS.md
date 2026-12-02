@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 21:31 UTC by the scrape workflow._
+_Updated 2026-12-02 21:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 21:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 119,254 | 2026-12-02T21:30 |
-| elve | 22 | 106,474 | 2026-12-02T21:31 |
+| amvgg | 22 | 119,775 | 2026-12-02T21:41 |
+| elve | 22 | 107,250 | 2026-12-02T21:40 |
 
-## AMVGG completed trades: 100,641 total
+## AMVGG completed trades: 100,677 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 3,810 |
+| 2026-12-02 | 3,846 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 21:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:30 | **fatnekoi**: Kiwi Kiwi ×18 | **werreriss0**: Ride-A-Pet Potion ×9 |
-| 21:30 | **loncher183**: Chihuahua ×4, Pain au Chat | **sakunary_1328**: Chihuahua (N) |
-| 21:30 | **beatsvic**: Parrot (MFR), Flamingo (MFR), Haetyphoon (MFR), Flash Weasel (MFR), Jellyfish (MFR) ×3 | **nikolasitobbe**: African Wild Dog (MFR) |
-| 21:30 | **Mar_2os**: Fairy Bat Dragon (FR) ×2 | **COCUTE965**: Turtle (NFR), Ride-A-Pet Potion |
-| 21:30 | **TENTACO0L**: Tio De Nadal (MFR), Green Butterfly (MFR) | **wx8zqxx**: Tio De Nadal (M) |
-| 21:30 | **Ranitaisback**: Toasty Red Panda | **Rihana_changed**: Unfortunate Eyelashes |
-| 21:30 | **m0rbid_cat**: Hooray | **Jmpp766**: Pain au Chat ×2 |
-| 21:30 | **Alisjdfhh**: Onza (MR) | **meowchic0**: Fly-A-Pet Potion |
-| 21:30 | **jsjakakakakak64**: Shiver Wolf (MR) | **FeRicebear**: Black-Chested Pheasant |
-| 21:30 | **FeRicebear**: Copycat, Kelp Raider (N) | **iloveicecream34159**: Jester Dragon |
-| 21:30 | **crybabydoIl**: Ride-A-Pet Potion ×4 | **Bellawithbes32**: Copycat |
-| 21:30 | **dfwdragonfly**: Cryptid (FR), Toaster Hat, Tiny Wings, 2022 Birthday Confetti Cannon, Ice Cream Cone Hat, Spring Bunny Hood | **qqxqwe**: African Wild Dog (FR) |
-| 21:30 | **Meho1234565**: Border Collie (R), Border Collie, Hare (N) ×2, Red Squirrel (MFR), Pig (FR), Caelum Cervi (FR), Lion Cub | **AL_foK**: Strawberry Tortle ×4 |
-| 21:30 | **bleSSSed_sonechka**: Fly-A-Pet Potion, Pet Handler Pro Certificate, Ride-A-Pet Potion ×3 | **R1sk2000**: Pink Cat |
-| 21:30 | **TempeBuriq**: Ride-A-Pet Potion | **AddisonBeast563**: Pet Handler Pro Certificate |
+| 21:41 | **heeseungspookie**: Crow (FR), Lion, Corn Doggo (R) | **nas2007thebest**: Parrot (FR) |
+| 21:41 | **mariasnezinka**: Binturong (N) | **SpinsStars_8**: Ride-A-Pet Potion ×3 |
+| 21:41 | **Alisjdfhh**: Peppermint Penguin (NFR) | **departedlifecrisis**: Strawberry Tortle, Siamese Cat, Kangaroo (FR), 2022 Birthday Party Hat, Peppermint Penguin (FR) |
+| 21:36 | **Jana_tpx4**: Boohoo (M), Pupcake (R), Strawberry Shortcake Ducky (N) | **Kamila_33309**: Moose Calf (R) |
+| 21:36 | **Isevyra**: Crow (NFR), Prismatic Butterfly (NR) | **Ems090311**: Evil Unicorn (NFR), Crow (FR), Moonbeam Peacock |
+| 21:36 | **bazuka4876**: Tegu (M), Poodle (M), Rubber Ducky (M), Water Opossum (M) | **Leviodas**: Fly-A-Pet Potion |
+| 21:36 | **reserbadong2**: Frost Dragon (FR) | **CuddleCraver**: Amethyst Penguin (FR), Parrot (FR) |
+| 21:36 | **baby_brooke2007ban**: Kiwi Kiwi, Hooray | **McLovin_SuperLoser**: Ride-A-Pet Potion |
+| 21:36 | **Rose1616160**: Pet Handler Pro Certificate | **Devilss2010**: Ice Golem (R) |
+| 21:36 | **Rodrigoqj510**: Black Panther, Gargoyle | **l_i8ra7**: Fly-A-Pet Potion |
+| 21:36 | **PixiePawsTrade**: Haetyphoon ×8 | **Floraheartzu**: Strawberry Shortcake Bat Dragon (FR) |
+| 21:36 | **Max_C0r3**: Fairy Bat Dragon (FR) | **Adoptmestocks3000**: Turtle (FR) |
+| 21:36 | **xxxxproxxxx5500**: Copycat | **Adoptmestocks3000**: Lava Dragon (FR) |
+| 21:36 | **Aguiemiliano6**: Fairy Bat Dragon (FR) | **Papitascongaseosa_xD**: Royal Mistletroll (R), Harp Seal (N), Mushroom Friend (NR) |
+| 21:36 | **Frdvhev**: Owl (FR), Parrot (NFR) ×2, Haetae (FR), Mini Pig (NFR), Mini Pig (R), Cow (R), Fairy Bat Dragon (FR) ×3, Fairy Bat Dragon (R), Elephant (R), Arctic Fox (FR) | **akzoad**: Frost Dragon (MFR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
