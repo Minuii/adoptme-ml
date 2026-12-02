@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 22:26 UTC by the scrape workflow._
+_Updated 2026-12-02 22:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 22:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 121,876 | 2026-12-02T22:25 |
-| elve | 22 | 110,000 | 2026-12-02T22:25 |
+| amvgg | 22 | 122,121 | 2026-12-02T22:30 |
+| elve | 22 | 110,075 | 2026-12-02T22:31 |
 
-## AMVGG completed trades: 100,833 total
+## AMVGG completed trades: 100,855 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 4,002 |
+| 2026-12-02 | 4,024 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 22:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:25 | **kqlaxz**: Toucan (MR) | **Luna_MasiuXolu**: Ride-A-Pet Potion ×2 |
-| 22:25 | **puchainela77**: Werewolf (R), Ride-A-Pet Potion | **justinepaje123**: Dango Penguins (N) ×2 |
-| 22:25 | **Anna_swith**: Golden Egg | **Simonegamer16pro**: Christmas Pudding House |
-| 22:25 | **Goodnews2013**: Hippo (M), Fly-A-Pet Potion | **Wildflower_461**: Arctic Fox (FR) |
-| 22:25 | **Sanster47**: Eggnog Hare ×2, Arctic Hare ×8 | **Zlota_Sofa**: Ride-A-Pet Potion |
-| 22:25 | **yeetimaheadout7**: Siamese Cat, Border Collie (R), Tiny Wings | **Imdelulu120**: Dragonfruit Fox (MFR) |
-| 22:25 | **MVS_Y3LLOW**: Shadow Dragon (MFR), Arctic Reindeer (FR), Kangaroo (FR), Cabbit (FR), Albino Monkey (FR) | **Squid_GamerS11**: Evil Unicorn (MFR) ×2, Owl (MFR) |
-| 22:25 | **soldmysoulz**: Pink Cat (MFR) | **pokoy_pokoy**: Honey Badger (MFR) |
-| 22:25 | **lupoouu2**: Candicorn (NFR) | **ii_xcupid**: Dango Penguins (MFR) |
-| 22:25 | **Elena_babi123**: Bat (MFR), Red Panda (MFR), Angus Cow (MFR), Shih Tzu (MR), Thunderfisher (M), Mexican Wolf (M), White Choccybunny (M), Puptune (NR), Skelebat (N), Royal Palace Spaniel (R), Fly-A-Pet Potion, Gingerbread Mansion, Rose Quartz Glow Mega Neon Paint, Bewitched Hat | **WraithOfTheDragons**: Arctic Dusk Dragon (NFR) |
-| 22:25 | **Est3lleluv**: Golden Unicorn | **LVNA_XVZ**: Glormy Crab |
-| 22:25 | **lemon_pizza1**: Seahorse | **Est3lleluv**: Christmas Pudding House |
-| 22:25 | **Elpepeexd2134**: Frost Dragon (FR), Shadow Dragon (FR) | **YunneDark**: Bat Dragon (FR) |
-| 22:25 | **detective_emilly**: Drake (NR), Lamb (NFR), Jester Dragon | **snepka_lovesy**: Elephant (FR) |
-| 22:25 | **Mnenormalno_0**: Kiwi Kiwi, Choco Penguin, Chihuahua, Ice Cube, Elasmosaurus, Electric Hornet ×2, Gumball Caterpillar, Persian Cat | **Aslie_17**: Ride-A-Pet Potion ×2 |
+| 22:30 | **nightskun**: Silly Duck (NR) | **viksksq**: Pain au Chat (M) |
+| 22:30 | **shainikss**: Ride-A-Pet Potion | **wellnmls**: Brown Springer Spaniel |
+| 22:30 | **superfriendlyjaefro2**: Arctic Fox (R), Giant Anteater (R), Shark Puppy, Caterpillar (FR) | **kitty2019U**: Halo |
+| 22:30 | **choco_47k**: Fly-A-Pet Potion | **lera_573038**: Ketchup and Mustard Jetpack |
+| 22:30 | **iiiiSunnyvibesiiii**: Badger (M), Zodiac Minion Chick (NFR) | **rokotonew**: Fly-A-Pet Potion |
+| 22:30 | **tayspups**: Goat (MFR), Alley Cat (MFR), Mule (MFR), Merry Mistletroll (MFR) | **L_person21**: Fairy Bat Dragon (MFR) |
+| 22:30 | **DIOO_839**: Candicorn (NFR), Bobageist (N) | **dfsfsiofjisjigjierji**: Candicorn (R), Candicorn (FR), Spring Bunny Nose, Spring Bunny Feet ×2, Pink Cat Ear Headphones |
+| 22:30 | **superkawai260108**: Black Widow, Alicorn | **strawbsxlise**: Ride-A-Pet Potion |
+| 22:30 | **Anna_swith**: Hooray ×4, Chihuahua | **Roma_1234q**: Hooray (N) |
+| 22:30 | **VICTOR_AV01**: Cheetah (MFR), Moose Calf | **gag_gaag**: Kangaroo (FR), Turtle (FR) |
+| 22:30 | **flozzabozza07**: Flamingo (MFR), Arctic Fox (MFR), Shark (MFR), Pupcake (MFR), Jousting Horse (MFR), Pain au Chat (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **kaylamicmi**: Mini Pig (MFR) |
+| 22:30 | **GrEstbn**: Cracked Egg ×18 | **lxxwrsd**: Ancient Dragon |
+| 22:30 | **4evxer**: Mini Pig (NFR) | **Bravo_Avocado**: Goose (NFR), 2022 Birthday Party Hat |
+| 22:30 | **Elwanizk**: Hooray, Chihuahua ×2 | **Anna_swith**: Ride-A-Pet Potion |
+| 22:30 | **HAHAHAMUCHA**: Monkey King (MFR), Werewolf (MFR), Zombie Buffalo (MFR), Undead Jousting Horse (NFR) | **Amvgtrading5**: Hedgehog (MFR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
