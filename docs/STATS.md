@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 18:26 UTC by the scrape workflow._
+_Updated 2026-12-02 18:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 18:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 109,234 | 2026-12-02T18:26 |
-| elve | 22 | 95,757 | 2026-12-02T18:25 |
+| amvgg | 22 | 109,502 | 2026-12-02T18:30 |
+| elve | 22 | 95,824 | 2026-12-02T18:31 |
 
-## AMVGG completed trades: 99,965 total
+## AMVGG completed trades: 99,976 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 3,134 |
+| 2026-12-02 | 3,145 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 18:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 18:30 | **AstoDoncic**: Pain au Chat (M) ×2, Golden Lettuce, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **FoxyChanU3U**: Royal Mistletroll (FR) |
+| 18:30 | **baby_brooke2007ban**: Siamese Cat (FR) | **qsnmnn**: Strawberry Tortle |
+| 18:30 | **M7XX2007**: Gemstone Egg ×10, Fossil Egg | **Kageyami_Hoshigami**: Fly-A-Pet Potion ×3 |
+| 18:30 | **Altnummber_28**: Thinking Hat, Ride-A-Pet Potion ×2, Cheesecake Hat | **miniEcho24Walker**: Alley Cat, Tuxedo Cat |
+| 18:30 | **Fluffyc22**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **Nin00_lie**: Ballet Swan (FR) |
+| 18:30 | **minismudgepanda**: Muskrat (M) | **Keka_star24**: Pupcake |
+| 18:30 | **el_maroquino212**: Evil Unicorn (FR), Turtle (FR) ×2, Ride-A-Pet Potion | **karina0097162**: Crow (FR) |
+| 18:30 | **glccs_kitty**: Ride-A-Pet Potion ×2 | **shadnev**: Hooray (N) |
+| 18:30 | **Cosmo_syx**: Christmas Pudding Pup Bait | **silencieuse_x**: Frost Fury (FR) |
+| 18:30 | **Eva_EvaKBAC**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×9 | **Dasha_Olav**: Yeti (MFR) |
+| 18:30 | **Cosmo_syx**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×2 | **KEKS1TOP**: Arctic Fox (FR) |
 | 18:26 | **sailorguardain**: Christmas Pudding Pup (MFR), Dalmatian (FR) | **adoptmeplayerhi10**: Jekyll Hydra (NFR) |
 | 18:26 | **cutesyiza**: French Bulldog (MFR), White Sand Dollar (MFR) | **CoolSookieKing27**: Majestic Pony (MFR) |
 | 18:26 | **TheGamerNoob555Xd**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion | **asi_kurdin2010**: Turtle (FR) |
 | 18:26 | **atracttion**: Haetyphoon ×4 | **Dojuuuu1234**: Catte (M), Sloth (MFR) |
-| 18:26 | **Islaxluca**: Latte Kitsune ×2 | **Cecee1003**: Jester Dragon (R) |
-| 18:26 | **Islaxluca**: Vol. 2 Pets Plus Sticker Pack ×2 | **avoldence**: Hospital Home |
-| 18:26 | **na1s3_31**: Chocolate Chip Bat Dragon (NFR) ×2 | **Altaccfortrading_adm**: Balloon Unicorn (FR) |
-| 18:26 | **hollistercustomer**: Bubblegeist ×3, Boohoo (N), Retired Egg ×14 | **Anna_swith**: Ride-A-Pet Potion |
-| 18:26 | **roblox_user_8676283275**: German Shepherd (M), Frostbite Cub (MR), Ride-A-Pet Potion, Frostbite Cub | **K1teess**: Corn Doggo (MFR) |
-| 18:26 | **Elwanizk**: Pain au Chat ×2, Hooray | **Adop_mi03112**: Unicorn |
-| 18:26 | **Yakkuji**: Aussie Egg ×2 | **Xxxxashhhh**: Fly-A-Pet Potion ×5 |
-| 18:26 | **itspartytime097**: Crystal Egg ×15 | **Presentformery**: Ride-A-Pet Potion |
-| 18:26 | **dimon221221332**: Fly-A-Pet Potion | **Presentformery**: Purrowl ×18 |
-| 18:26 | **CoolSookieKing27**: Unicorn (MFR), Guardian Lion (MR) | **DijaBint2**: French Bulldog (MFR) |
-| 18:26 | **Willowstorm_WaCa**: Christmas Pudding Pup | **Luvlinet**: Coconut Friend, Unicorn ×2, Mr. Whiskerpips (N), Pudding Cat, Snowman (N), Kiwi Kiwi |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
