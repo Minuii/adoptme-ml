@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 07:46 UTC by the scrape workflow._
+_Updated 2026-12-02 07:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 07:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 74,328 | 2026-12-02T07:45 |
-| elve | 22 | 59,118 | 2026-12-02T07:46 |
+| amvgg | 22 | 74,726 | 2026-12-02T07:55 |
+| elve | 22 | 59,760 | 2026-12-02T07:55 |
 
-## AMVGG completed trades: 97,884 total
+## AMVGG completed trades: 97,915 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,053 |
+| 2026-12-02 | 1,084 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 07:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:45 | **Auds191102**: Haetyphoon ×16, Great Pyrenees (MFR) | **JasperCJ161**: Haetyphoon (MFR) |
-| 07:45 | **Lekssa**: Fairy Bat Dragon (FR) | **jdjfhfnxk**: Fly-A-Pet Potion ×14 |
-| 07:41 | **clwumsi**: Queen Bee (R), King Bee (R), King Bee | **LovingZayn23**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
-| 07:41 | **neversshy**: Unicorn ×2, Ride-A-Pet Potion ×2 | **LovingZayn23**: Unicorn (NFR) |
-| 07:41 | **Legion_Army15**: Hooray ×4 | **alicelane6**: Fly-A-Pet Potion |
-| 07:41 | **hellokittynumber7fan**: Count Slothula (M) | **iitrixieqts**: Hooray (M) |
-| 07:41 | **ush102738**: Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR) ×3 | **iblaci_1**: Owl (FR) |
-| 07:41 | **fyffddt5**: Ring-Tailed Lemur (R), Ride-A-Pet Potion | **Chinazeslove**: Frost Fury (FR) |
-| 07:41 | **n0vanne**: Burger Bear (N), Spring Bunny Nose, Bakeneko (M) | **Player2012_Kapa**: Tuxedo Cat (N) |
-| 07:41 | **JEROMENPI_1**: Tuxedo Cat | **jellofox2009**: Crystal Egg ×15 |
-| 07:41 | **cher_namagandaa**: Dragonfruit Fox ×2, Unicorn (NFR), Diamond Unicorn | **celzieva**: Pink Cat (FR), Ride-A-Pet Potion |
-| 07:41 | **Mimajjhu**: Kangaroo (FR), Elephant (FR) | **flora_Love8**: Goose (FR) |
-| 07:41 | **fairyqxfaee**: 2022 Birthday Party Hat, Owlbear (NFR), Spring Bunny Hood, Ride-A-Pet Potion | **maryaltacc_02**: Alley Cat (MFR) |
-| 07:41 | **Rodrigoqj510**: Crow (FR) | **heeseungspookie**: African Wild Dog, Black Panther, Ride-A-Pet Potion ×2 |
-| 07:41 | **AMINO4KA7U**: Pig (FR) | **amvgg_useonly**: Unicorn (FR), Dancing Dragon (FR), Dango Penguins (R), Tree Kangaroo (R) |
+| 07:55 | **vxd1on**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×3 | **Larch1k_rbx**: Candicorn (FR) |
+| 07:55 | **Kyla_Slater**: Munchkin Cat (M), Spring Bunny Nose, Ride-A-Pet Potion, Spring Bunny Hood, Shiba Inu (N), Ginger Cat (N) ×2, Diamond Griffin ×2, Dragonfly | **MyMain_Looking4Done**: Christmas Pudding Pup (MFR) |
+| 07:55 | **mymylamoo1**: Space Fleet House | **Minoquen**: Fly-A-Pet Potion |
+| 07:55 | **simply_tp**: Fairy Bat Dragon, Munchkin Cat, Goth Shoes | **YukiPlays_0**: Chocolate Chip Bat Dragon |
+| 07:55 | **deandrapisang**: Amami Rabbit (MR), Spring Bunny Hood | **cocse00**: Border Collie (R), Ride-A-Pet Potion |
+| 07:55 | **Kotik_22822883**: Owl (FR), Chocolate Chip Bat Dragon (FR), Alpaca (R) | **blue_skykurt**: Frost Dragon (FR) |
+| 07:55 | **MattDaniel067**: Mochi Meow (NFR) | **jakii_030**: Christmas Pudding Pup (MFR) |
+| 07:55 | **crack287458**: Strawberry Tortle ×4, Candicorn (R) | **arseniy_334412**: Evil Unicorn (FR) |
+| 07:55 | **Fernanditaaa_mtz**: Chocolate Dutch Guinea Pig (MFR) | **4olandd**: Corn Doggo (MFR) |
+| 07:55 | **xCharnee**: Cryptid (FR), Lamb (MFR), Fly-A-Pet Potion | **ADOPTME_BOT2143**: Siamese Cat (MFR) |
+| 07:55 | **tessadegroot2009**: Owl (NFR), Strawberry Tortle, Cow (FR), Flamingo (FR) | **Meho1234565**: Dalmatian (MFR) |
+| 07:55 | **Mimajjhu**: Kangaroo (FR), Fly-A-Pet Potion ×2 | **Koto2920**: Pig (NFR), Ride-A-Pet Potion |
+| 07:55 | **j4sp3r101**: Parrot (FR) | **playwitmeokk**: Balloon Unicorn (R) |
+| 07:55 | **lotiedoll**: Arctic Reindeer (FR), Parrot (FR) | **j4sp3r101**: Cryptid (NFR) |
+| 07:55 | **syavcas**: Floral Eggy ×3, Dotted Eggy ×6, Milk Choccybunny ×3, White Choccybunny ×3 | **Aslie_17**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
