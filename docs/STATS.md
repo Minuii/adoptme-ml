@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 11:41 UTC by the scrape workflow._
+_Updated 2026-12-02 11:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 11:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 84,812 | 2026-12-02T11:41 |
-| elve | 22 | 71,308 | 2026-12-02T11:40 |
+| amvgg | 22 | 85,050 | 2026-12-02T11:45 |
+| elve | 22 | 71,375 | 2026-12-02T11:46 |
 
-## AMVGG completed trades: 98,470 total
+## AMVGG completed trades: 98,475 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,639 |
+| 2026-12-02 | 1,644 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,11 @@ _Updated 2026-12-02 11:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:45 | **pauurft**: Groundhog (F) | **Julia433_01**: Ride-A-Pet Potion ×4 |
+| 11:45 | **BlgBUNNS_NARUTO**: Choco Penguin (N), Mrs. Whiskerpips (N) | **Ghost_ff213**: Capybara |
+| 11:45 | **kora_starlight**: Skelicorn (N), Crimson Cape ×3, Little Lamb, Granny Wolf (N), Clumpty (N), Budgie Witch (N), Pinkypillar (N) | **yebooji**: Ride-A-Pet Potion |
+| 11:45 | **kora_starlight**: Skelicorn (N), Crimson Cape ×3, Little Lamb, Clumpty (N), Granny Wolf (N), Budgie Witch (N), Princess Mare (N) | **yebooji**: Ride-A-Pet Potion |
+| 11:45 | **WHOISY4NAA**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **you_mybro9**: Christmas Pudding Pup (FR) |
 | 11:41 | **polinchhikk**: Fly-A-Pet Potion ×2 | **superkawai260108**: Millionaire Mansion |
 | 11:41 | **exceptep**: Great Pyrenees (MR) | **jeopldke**: Ride-A-Pet Potion ×12 |
 | 11:41 | **CME123TAHKA**: Pain au Chat ×2, Chihuahua ×2 | **avil_sweet4**: Ride-A-Pet Potion |
@@ -49,11 +54,6 @@ _Updated 2026-12-02 11:41 UTC by the scrape workflow._
 | 11:41 | **tw1nkle3788**: Shadow Dragon Ducky, Ice Moth Dragon, Seafoam Butterfly | **NotSunnyxMisty_1232**: Reindeer |
 | 11:41 | **SopiaKayla**: Otter, Brachiosaurus, Buffalo, Rodeo Bull, Ladybug, Grinmoire, Lunar White Tiger, Magma Moose ×2, Onza, Starfish, Starmite, Beaver, Clumpty, Red Panda | **pretty_corpsed**: Ride-A-Pet Potion |
 | 11:41 | **frrisstaill**: Ride-A-Pet Potion ×9 | **Niruch_Bearly**: Fly-A-Pet Potion ×5 |
-| 11:41 | **femaIetoji**: 2022 Birthday Party Hat | **I_KermitDEATH**: 2022 Birthday Cake |
-| 11:41 | **cocob4by**: Haetae (NR), Ride-A-Pet Potion, Fly-A-Pet Potion | **Liaaa_sukakucing**: Mini Pig (MFR), Unicorn Horn |
-| 11:41 | **Lekssa**: Cow (FR) ×2, Cow (R), Fairy Bat Dragon (FR), Turtle (FR), Pet Handler Pro Certificate | **Fracti0us**: Crow (FR) |
-| 11:41 | **ataraksuu**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **lkmsdfw**: Matcha Cat |
-| 11:41 | **Zoomek62**: Chihuahua (N), Corgi | **lkmsdfw**: Zombie Wolf (FR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
