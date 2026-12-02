@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 13:15 UTC by the scrape workflow._
+_Updated 2026-12-02 13:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 13:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 90,061 | 2026-12-02T13:15 |
-| elve | 22 | 76,506 | 2026-12-02T13:15 |
+| amvgg | 22 | 90,605 | 2026-12-02T13:25 |
+| elve | 22 | 77,327 | 2026-12-02T13:25 |
 
-## AMVGG completed trades: 98,762 total
+## AMVGG completed trades: 98,795 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,931 |
+| 2026-12-02 | 1,964 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 13:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:15 | **seb_ihhh**: Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **whiso_17**: Matcha Cat |
-| 13:15 | **starburstandevie**: Alpaca (R), Alpaca ×2, Water Rabbit (MFR), Munchkin Cat | **serafima271120**: Alpaca (NR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Gingerbread Mouse |
-| 13:15 | **catoqd**: Ballet Swan (NFR), Pupcicle (N) | **lockefoo**: Strawberry Tortle |
-| 13:15 | **Stefanie_est**: Arctic Dusk Dragon (FR) | **ikabackflip**: Fly-A-Pet Potion ×3 |
-| 13:15 | **galaxy_moonster**: Parrot | **APPUTHEKING123**: Crow (FR), Brown Bear (NFR) |
-| 13:11 | **Kit_tblmamymav1**: Puffin, Dango Penguins | **noor_san0**: Pain au Chat (M) |
-| 13:11 | **COWZaydenFox2020**: Munchkin Cat (R), Pupcicle, Head Chef, Gold Crown | **jefuhruddhfijf**: Tilcayo |
-| 13:11 | **FRE4KS4TN1GHT**: Kangaroo (MFR), Cabbit (FR) | **yanchik0067**: Arctic Reindeer (NFR) |
-| 13:11 | **auiciq_isp**: Toy Poodle (M), Ghostly Cat (MR) | **oh_eql**: Black Macaque (M) |
-| 13:11 | **pepapepa333**: Field Mouse, Caelum Cervi (R), Frost Unicorn (FR), Ride-A-Pet Potion | **L0VE_SPELLS**: Halo |
-| 13:11 | **Panda_Ice46**: Lava Dragon (MFR) | **Adrirblxx**: Siamese Cat (NFR) |
-| 13:11 | **Makertik_Not**: Cryptid (FR), Turtle (R) | **sharmine_langs**: Blazing Lion (R), Fly-A-Pet Potion |
-| 13:11 | **astraleashi**: Pain au Chat ×18 | **NotSweatyOnion**: Ride-A-Pet Potion ×3 |
-| 13:11 | **Blueberry_Storyy**: Parrot (FR), Meerkat (R), Cake Friend | **prorabik_krytou**: Cow (NFR), Jellyfish (NFR), Fairy Bat Dragon (FR), Christmas Pudding Pup (N), Border Collie |
-| 13:11 | **Liza10kis**: Frost Unicorn (FR) | **Serenadf13**: German Shepherd (MFR) |
+| 13:20 | **MashaUbiwaschka**: Ride-A-Pet Potion | **FrostPixel5930**: Crystal Egg ×18 |
+| 13:20 | **king813448**: Gorilla (M), 2026 Birthday Butterfly (M), Ant (M), Sheepdog Ducky (M), Snow Monkey | **MashaUbiwaschka**: Pet Handler Pro Certificate ×2 |
+| 13:20 | **MashaUbiwaschka**: Ride-A-Pet Potion | **Tiltedtyler2012**: Crystal Egg ×18 |
+| 13:20 | **amaekii**: Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR), Fairy Bat Dragon (NFR) ×2 | **Oneran0**: Balloon Unicorn (FR) |
+| 13:20 | **astraleashi**: Pain au Chat ×12 | **vikis_rbeix**: Fly-A-Pet Potion |
+| 13:20 | **catoqd**: Christmas Pudding Pup (NR) | **yeetimaheadout7**: Strawberry Tortle |
+| 13:20 | **mgjgmwg**: Goose, Turtle (FR), Kangaroo (R), Kangaroo (FR) ×2, Shark Puppy, Pig (FR), Arctic Fox (FR), Pink Cat, Ride-A-Pet Potion ×3 | **vasek22112000**: Crow (FR) |
+| 13:20 | **Zarinka564**: Fairy Bat Dragon (FR) | **POUTjno1**: Jester Dragon (NFR) |
+| 13:20 | **IIzmemories**: Arctic Reindeer (FR), Tio De Nadal (NFR), Copycat, Sheeeeep (NFR), Scarecrow Cat (NFR) | **prettykittybows**: Vampire Dragon (MFR), Siamese Cat (NFR) |
+| 13:20 | **kshwjlr**: Pig (FR), Fairy Bat Dragon (FR) | **innaa_1230**: Cow (FR) |
+| 13:20 | **cya_adoptmechallange**: Santa Hat | **DVCFMJBJ**: Unicorn (NFR), Fly-A-Pet Potion |
+| 13:20 | **astraleashi**: Pain au Chat ×6 | **ratatyu345gg**: Ride-A-Pet Potion |
+| 13:20 | **qwertyy_xx01**: Gemstone Egg | **iifrxstrated**: Crystal Egg ×9 |
+| 13:20 | **minu_0YT**: Chocolate Dutch Guinea Pig | **BIg_BoRdy**: Happy Duckling ×4 |
+| 13:20 | **dsxrve**: Munchkin Cat (MFR), Cow (FR) ×2, Tilcayo | **Loveflowers871**: Parrot (FR), Arctic Fox (FR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
