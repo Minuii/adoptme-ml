@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 13:56 UTC by the scrape workflow._
+_Updated 2026-12-02 14:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 13:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 92,269 | 2026-12-02T13:56 |
-| elve | 22 | 79,163 | 2026-12-02T13:55 |
+| amvgg | 22 | 92,503 | 2026-12-02T14:00 |
+| elve | 22 | 79,244 | 2026-12-02T14:01 |
 
-## AMVGG completed trades: 98,920 total
+## AMVGG completed trades: 98,928 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 2,089 |
+| 2026-12-02 | 2,097 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,14 @@ _Updated 2026-12-02 13:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 14:00 | **mika_24583**: Fly-A-Pet Potion ×2, Propeller Hat | **Viphiel**: Ice Cream Cone Hat |
+| 14:00 | **ratatyu345gg**: Haetyphoon, Huntsman Robin ×2 | **wingeses**: Haetyphoon |
+| 14:00 | **camie_k1tty**: Black-Footed Ferret | **belovez_21**: Retired Egg ×6 |
+| 14:00 | **PH_HYPER**: Aurora Fox (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **SantyGamer_4592**: Frost Unicorn (FR), Blue Dog (NR), Kangaroo (FR) |
+| 14:00 | **Marines_Natalia**: Ride-A-Pet Potion | **pollitocon_papa3405**: Capricorn (R) |
+| 14:00 | **HaiiTchteru**: Pandaguin Glooptodog (N), Clumpty (N), Caramelgeist (N), Rabbit (N) | **esther3lla**: Burger Bear |
+| 14:00 | **PARAZITKA14888**: Cotton Candy Hat, Chocolate Dutch Guinea Pig | **Anna_ba280**: Ride-A-Pet Potion ×2 |
+| 14:00 | **s1ltn0w**: Vampire Dragon (MFR), Grim Dragon (FR) | **Add_yummygummi12**: Kangaroo (MFR), Blue Dog (NFR) |
 | 13:56 | **eifjrjjdcidu**: Strawberry Tortle ×2 | **prorabik_krytou**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion |
 | 13:56 | **renecyx**: Ride-A-Pet Potion | **kqlaxz**: Stray Cat Dragon ×10 |
 | 13:56 | **Grace123jpol7**: Turtle (NFR), Harp Seal (MFR), Dragonfruit Fox ×16 | **daran_waren**: Cryptid (FR) |
@@ -46,14 +54,6 @@ _Updated 2026-12-02 13:56 UTC by the scrape workflow._
 | 13:56 | **sjkshwiei**: Fly-A-Pet Potion, Ride-A-Pet Potion | **shainikss**: Dragonfruit Fox (FR) |
 | 13:56 | **Katty12101**: Fly-A-Pet Potion, Ride-A-Pet Potion | **sabisca04**: Corn Doggo (FR) |
 | 13:56 | **Rtifjgkdclka**: Many Mackerel | **FadedG_G**: Ride-A-Pet Potion ×5 |
-| 13:56 | **Xnixht**: Chihuahua (N), Pro Ghost Blaster | **zfjsfitst55**: Fly-A-Pet Potion |
-| 13:56 | **Skellqus**: Dragonfruit Fox ×3 | **nikysha009**: Christmas Pudding Pup (R) |
-| 13:56 | **Tiktak6803**: Sushi Penguin (F), Skelicorn (N) | **Nasterfay**: T-Rex (R) |
-| 13:56 | **ylyzacanete**: Candicorn (R) | **Pikmi228205**: Arctic Dusk Dragon (NFR), Fly-A-Pet Potion ×2 |
-| 13:56 | **hdhvsjosh**: Ride-A-Pet Potion ×2 | **dababis35**: Brachiosaurus (M) |
-| 13:56 | **madara123ee**: Kangaroo (FR) | **pillyboiintown**: Jester Dragon (NFR) |
-| 13:56 | **jam0khurt**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion | **Literally_5555**: Munchkin Cat |
-| 13:56 | **Thebossoflaughter**: Pupcicle | **amvlttlefawn**: Crystal Egg ×9 |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
