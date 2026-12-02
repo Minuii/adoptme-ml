@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 02:25 UTC by the scrape workflow._
+_Updated 2026-12-02 02:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 02:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 61,290 | 2026-12-02T02:25 |
-| elve | 22 | 42,639 | 2026-12-02T02:25 |
+| amvgg | 22 | 61,495 | 2026-12-02T02:30 |
+| elve | 22 | 42,703 | 2026-12-02T02:31 |
 
-## AMVGG completed trades: 97,213 total
+## AMVGG completed trades: 97,221 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 382 |
+| 2026-12-02 | 390 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,14 @@ _Updated 2026-12-02 02:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:30 | **HELL0J0SEPH**: Fairy Bat Dragon (FR), Siamese Cat (R) | **sebastien_bg2020**: Turtle (FR) ×2 |
+| 02:30 | **purinsitoelmejor**: Fly-A-Pet Potion | **pykizavertina**: Pet Handler Pro Certificate |
+| 02:30 | **bubbleaxolot**: Cerberus, Spring Bunny Nose, Propeller Hat, Pancake Stack, Red Dutch Guinea Pig | **Navaehocute**: 2022 Birthday Party Horn |
+| 02:30 | **Zak_0250**: Husky (NFR) | **iquivz4**: Dracula Parrot (MFR), Fly-A-Pet Potion |
+| 02:30 | **leewpy**: Haetyphoon | **iquivz4**: Spring Bunny Hood |
+| 02:30 | **rafaelousthecrazy**: Turtle, Fly-A-Pet Potion, Ride-A-Pet Potion, Purrowl (N), Thunderfisher (N), Snow Puma (R), Mummy Spider (N), Frankenfeline (M), Picnic Basket, Security Spotlight | **OMGATERGFF**: Fairy Bat Dragon (FR) |
+| 02:30 | **getzy4sh**: Rainbow Dragon | **Wockillzzz2**: Ride-A-Pet Potion ×3 |
+| 02:30 | **anisa_armyxx**: Parrot (FR) ×2 | **ANDY_245780**: Parrot (NFR) |
 | 02:25 | **jkha7**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 | **Cynor0x**: Polar Bear (NFR) |
 | 02:25 | **clalouetciedh**: Chocolate Dutch Guinea Pig (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **loncher183**: Cow (FR) |
 | 02:25 | **bolzani001111**: Haetyphoon ×10 | **quVare_PDF**: Arctic Reindeer (FR) |
@@ -46,14 +54,6 @@ _Updated 2026-12-02 02:25 UTC by the scrape workflow._
 | 02:25 | **MaxSpeeeed**: Kangaroo (FR) ×2 | **Ambiiixo**: Undead Jousting Horse (FR) |
 | 02:25 | **iquivz4**: Cryptid (FR), Diamond Egg | **KIWIGrbx**: Siamese Cat, Crocodile (R), Toaster Hat, Papa Moose (R), Emperor Gorilla (R), Gaelic Fae (N), Pirate Ghost Capuchin Monkey (R), Leopard Shark (N), Matcha Cat, Shrew, Meerkat (R), Unicorn Backpack, Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Dracula Parrot (MR) |
 | 02:25 | **Bananagranny05**: Ride-A-Pet Potion ×3 | **BIg_BoRdy**: Brown Bear |
-| 02:25 | **hellohoomans987**: Goose (FR), Siamese Cat (NFR), Fairy Bat Dragon (FR), Cabbit (R), Munchkin Cat (NR), Munchkin Cat (N), Harp Seal (MFR), Tortoiseshell Guinea Pig (R), Leopard Shark, Candy Cane Snail (NR) | **MsAmarylIis**: Cryptid (NFR) |
-| 02:25 | **bolzani001111**: Haetyphoon ×8 | **bakon_589**: Chocolate Chip Bat Dragon (FR) |
-| 02:25 | **hdhvsjosh**: Ride-A-Pet Potion | **nastvii3**: Snowball Pug (N) |
-| 02:25 | **Yasaas13**: Cabbit (NFR), 2022 Birthday Cake, Rain Cloud Hat, Fly-A-Pet Potion | **StankFart_Jr**: Alpaca (NFR), Ice Cream Cone Hat |
-| 02:25 | **XZ_Snip3rsAAlphaGARa**: Cattuccino (M) | **alicelane6**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 02:25 | **pelotocino320jdjej**: Astronaut Gorilla | **BIg_BoRdy**: Ride-A-Pet Potion |
-| 02:25 | **1ovelyymae**: Mini Pig, Hot Doggo (FR), French Bulldog (M), Gemstone Egg, Candy Hare, Polar Bear | **jakii_030**: Arctic Fox (MFR) |
-| 02:25 | **Syriktt**: Skelicorn (N) | **ari_by2002**: Classic Trade Stand |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
