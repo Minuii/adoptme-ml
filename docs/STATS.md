@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 02:11 UTC by the scrape workflow._
+_Updated 2026-12-02 02:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 02:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 60,680 | 2026-12-02T02:10 |
-| elve | 22 | 41,824 | 2026-12-02T02:10 |
+| amvgg | 22 | 60,884 | 2026-12-02T02:15 |
+| elve | 22 | 41,859 | 2026-12-02T02:15 |
 
-## AMVGG completed trades: 97,175 total
+## AMVGG completed trades: 97,195 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 344 |
+| 2026-12-02 | 364 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 02:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:10 | **human4691236**: Turtle (NFR), Evil Unicorn (FR), Elephant (R) | **modelosbuildyourdin**: Royal Mistletroll (N), Strawberry Tortle (N), Naughty Mistletroll (N), Lion (R) |
-| 02:10 | **Cat2_gir**: Unicorn Horn, Rain Cloud Hat, Tiny Wings | **kaylamicmi**: Dragonfruit Fox (M) |
-| 02:10 | **elgato34681**: Cow (FR) | **Kid26Jellyfish**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
-| 02:10 | **jandabi2006**: Fly-A-Pet Potion ×3 | **Sara22846**: Fallow Deer (R) |
-| 02:10 | **GalaxyCat_X5**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion | **EthanNovaZoom2024**: Pig (R) |
-| 02:10 | **fatnekoi**: Kiwi Kiwi ×9 | **Andres_agent**: Aussie Egg |
-| 02:10 | **kiraartemovna9**: Ride-A-Pet Potion | **ruru7783**: Hot Cocoa Stand |
-| 02:10 | **loncher183**: Mini Pig (FR) | **GalaxyCat_X5**: Cow (FR), Fly-A-Pet Potion ×3 |
-| 02:10 | **tallulahrosedayxx**: Chimera (MFR), Stray Cat Dragon (MFR), Glormy Crab (M), Kiwi Kiwi (N), Huntsman Robin (M), Mexican Wolf (M), Black-Footed Ferret (M), Gumball Caterpillar (M) | **i6so1**: Turtle (FR) |
-| 02:10 | **williamn14**: Stray Cat Dragon (M), Toaster Hat, Ride-A-Pet Potion ×2 | **Petterstranger**: Frostbite Bear (FR) |
-| 02:10 | **FiresMiress**: Frost Unicorn (R) ×2, Green-Chested Pheasant (FR) | **xpys20**: Strawberry Shortcake Bat Dragon (FR) |
-| 02:10 | **Andres_agent**: King Bee (MFR) | **alicelane6**: Fly-A-Pet Potion ×7 |
-| 02:10 | **dagam78**: Alpaca (FR) ×6, Alpaca ×6, Alpaca (R) ×6 | **M4RC0S_R0SSI2**: Owl (FR) ×2, Crow (FR) |
-| 02:10 | **atracttion**: Strawberry Tortle (FR) | **HelloKittyMR**: Turtle (FR) |
-| 02:10 | **Andres_agent**: Unicorn | **LovingZayn23**: Ride-A-Pet Potion |
+| 02:15 | **alicelane6**: Albino Monkey (FR) | **GalaxyCat_X5**: Fly-A-Pet Potion ×8, Dog |
+| 02:15 | **gulgulu11**: Undead Jousting Horse (FR), Jester Dragon ×2, Ride-A-Pet Potion | **Ambiiixo**: Strawberry Shortcake Bat Dragon (FR) |
+| 02:15 | **Bobothatdudehaha**: Frost Unicorn (FR), Ride-A-Pet Potion | **tonyyy133378**: Strawberry Tortle |
+| 02:15 | **Lerunhi**: Pink Betta Fish (MFR) | **AutoTradeCommission**: Fly-A-Pet Potion ×4 |
+| 02:15 | **disparadact**: Strawberry Tortle (R), Pet Handler Pro Certificate, Ride-A-Pet Potion | **piinkttape**: Pelican |
+| 02:15 | **Jollyfun213**: Owl (NFR) | **divineproblem**: Frost Dragon (NFR), Cow (FR) |
+| 02:15 | **Mcdonaldsofaustralia**: Cow (FR) ×3 | **divineproblem**: Cryptid (FR) |
+| 02:15 | **bolzani001111**: Haetyphoon ×5 | **Rodneyisthebest49**: Fairy Bat Dragon (FR) |
+| 02:15 | **neversshy**: Cabbit (FR), Border Collie (R), Dango Penguins (NR), Tiny Wings, Pig (R), Pupcake (MR), Glyptodon (MR), Christmas Spirit (MFR), Unicorn (NFR), Spring Bunny Hood, Spring Bunny Feet | **mamadmasa0111**: Cryptid (FR) |
+| 02:15 | **ItzKaizu7**: Retired Egg ×4 | **BrianaMeyer50**: Glyptodon Ducky (N) |
+| 02:15 | **milkanaru2_13**: Rainbow Maker | **ekitten9934**: Alpaca ×2, Pet Handler Pro Certificate |
+| 02:15 | **FREDEK0100**: Field Mouse (MFR), Tiny Wings | **urfvzzsam**: Sheeeeep (MFR) |
+| 02:15 | **modelosbuildyourdin**: Strawberry Tortle ×2 | **leblancc99**: Mini Pig (FR) |
+| 02:15 | **mymylamoo1**: Space Fleet House | **SanAndres404**: Ride-A-Pet Potion ×2 |
+| 02:15 | **dahhoodieway1**: Kangaroo (NFR), African Wild Dog (FR), Fly-A-Pet Potion | **heartyouforeva**: Evil Unicorn (NFR) |
 
 ## Elvebredd value changes: 63,671 since 2023-09-16
 
