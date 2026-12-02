@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 19:46 UTC by the scrape workflow._
+_Updated 2026-12-02 19:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 19:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 113,763 | 2026-12-02T19:45 |
-| elve | 22 | 100,191 | 2026-12-02T19:46 |
+| amvgg | 22 | 114,317 | 2026-12-02T19:56 |
+| elve | 22 | 101,039 | 2026-12-02T19:55 |
 
-## AMVGG completed trades: 100,277 total
+## AMVGG completed trades: 100,332 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 3,446 |
+| 2026-12-02 | 3,501 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 19:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:45 | **Mirila_Kalila**: Fairy Bat Dragon (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×8 | **PrismStoneheart**: Strawberry Shortcake Bat Dragon (FR), Snow Cloud Wings |
-| 19:45 | **CoolSookieKing27**: Ice Cream Hermit Crab (MFR) | **TANSKlN**: Husky (MFR) |
-| 19:45 | **bloodymedsss**: Fly-A-Pet Potion, Cabbit (FR) | **kayleigh_glitter**: Snow Monkey (MFR) |
-| 19:45 | **usingforamvgg44**: Cow (FR) | **QUliaka**: Candicorn (FR), Border Collie (FR), Fly-A-Pet Potion |
-| 19:45 | **Mashaismybest**: Slime (N), Gold Tiara | **Amvgg_2357**: Leopard Shark (NR) |
-| 19:45 | **reserbadong2**: Goose (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **Rena06012**: Strawberry Shortcake Bat Dragon (FR) |
-| 19:45 | **MilkzzzxD**: Copycat | **elproXD_7v7**: Ride-A-Pet Potion ×4 |
-| 19:45 | **MNSATO_CAH**: Ride-A-Pet Potion ×2, Choco Penguin (N) | **SuesserPolarbaer**: Millionaire Mansion |
-| 19:45 | **Ilovedarya35**: Hooray ×7 | **mikki_lovv**: Ride-A-Pet Potion ×2 |
-| 19:45 | **allotoi000**: Ruddy Duck (M) | **favmisty**: Retired Egg ×18 |
-| 19:45 | **SCARLETTSPUPS**: Giant Panda (FR), Haetae, Cryptid, Unicorn Horn, Tiny Wings, Ice Cream Cone Hat ×2 | **TANSKlN**: Alpaca (MFR) |
-| 19:45 | **Elmasinsano_392**: Dotted Eggy (NF), Dotted Eggy, Lunar White Tiger | **Aslie_17**: Ride-A-Pet Potion |
-| 19:45 | **231dandy132**: Strawberry Shortcake Bat Dragon (FR) | **2illiberal**: Kangaroo (NFR) |
-| 19:45 | **NotSweatyOnion**: Haetyphoon ×3, Ride-A-Pet Potion | **bisogoj**: Kangaroo (R) |
-| 19:45 | **vivvlly**: Ride-A-Pet Potion ×2 | **4532Piggy**: Thinking Hat, Cotton Candy Hat |
+| 19:56 | **Luc4r14141**: Evil Unicorn (FR), Cow (FR), Werewolf (FR), Ride-A-Pet Potion | **ldfeeode**: Crow (FR) |
+| 19:56 | **ulikemylook**: Frost Dragon (NFR), Hedgehog (FR), Fairy Bat Dragon (FR) | **GUGUBA_GAMER2009**: Shadow Dragon (FR) |
+| 19:56 | **Tryingtogetafrican**: Turtle (FR), Copycat (R) ×2, Ride-A-Pet Potion ×2 | **RitaLox_010**: Strawberry Shortcake Bat Dragon (FR) |
+| 19:56 | **chapa4ka579**: Musk Ox ×9 | **MiLkas_20111**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 19:56 | **vivvlly**: Ride-A-Pet Potion | **LoveMeganFromKatseye**: Butter Knife |
+| 19:56 | **KanskjeMatilde**: Goose (NFR), Goose (FR), Cow (FR), Arctic Fox (NFR) | **dayn_okda12**: Balloon Unicorn (FR) |
+| 19:56 | **ALISA_QWEEN2**: Koala (R), Count Slothula | **Betii_20**: Ride-A-Pet Potion |
+| 19:56 | **LubieJescMagnez**: Waffle Wyrm (R), Pudding Cat | **YOKOZ303**: Count Slothula |
+| 19:56 | **AliceAvokadi**: Pupcicle (MFR), Kitty Bat (NFR) | **NotSweatyOnion**: Haetyphoon ×2, Fly-A-Pet Potion |
+| 19:56 | **Hello_Kitty2o22**: Magma Moose (NFR), Postie Van | **0000000itachi0000000**: Fly-A-Pet Potion |
+| 19:56 | **iloleta_pro23**: Shark (R), Stegosaurus (NR) | **XSad_CharaX**: Ride-A-Pet Potion ×2 |
+| 19:56 | **zxissw**: Elephant (R), Shark Puppy (FR), Matcha Cat, Dango Penguins, Kraken (NFR), Diamond Unicorn (N) | **aguana450**: Strawberry Shortcake Bat Dragon (FR) |
+| 19:56 | **djdjjdjdj239**: Copycat | **crybabydoIl**: Ride-A-Pet Potion ×4 |
+| 19:56 | **Padla_rt**: Arctic Fox (R), Lion (FR) | **Tweety1703**: Strawberry Tortle (R) |
+| 19:56 | **Erizien**: Strawberry Shortcake Bat Dragon (FR), Werewolf (NR), Shark Puppy (R) | **ruinedbleeded**: Strawberry Shortcake Bat Dragon (NFR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
