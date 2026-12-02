@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 16:26 UTC by the scrape workflow._
+_Updated 2026-12-02 16:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 16:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 101,322 | 2026-12-02T16:25 |
-| elve | 22 | 88,240 | 2026-12-02T16:25 |
+| amvgg | 22 | 101,667 | 2026-12-02T16:30 |
+| elve | 22 | 88,319 | 2026-12-02T16:31 |
 
-## AMVGG completed trades: 99,478 total
+## AMVGG completed trades: 99,514 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 2,647 |
+| 2026-12-02 | 2,683 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 16:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:25 | **IUwUHello_FriendUwUI**: Fly-A-Pet Potion ×3 | **MayKris16**: Frost Fury (FR) |
-| 16:25 | **JUNIOR_PRO1297**: Peppermint Penguin (FR), Unicorn | **Lerunhi**: Cow (FR) |
-| 16:25 | **closestIovetoheaven**: Blazing Lion (NFR), Haetae (NFR), Phantom Dragon (NFR), Giant Anteater (R), Lion Cub, Sheeeeep (R), Pancake Stack, Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **luisgamer7467**: Cryptid (MFR) |
-| 16:25 | **kiff_shik**: Cow (NFR), Pet Handler Pro Certificate ×3, Alley Cat, Ride-A-Pet Potion | **1nikaroctik**: Sugar Glider (NFR) |
-| 16:25 | **1994_Speed**: Admin Vision Cap | **Kvas_028473**: Musk Ox (N) |
-| 16:25 | **AllDogsIsSmart**: Strawberry Tortle, Ride-A-Pet Potion, Dragonfruit Fox (FR) | **Broshkarrrr**: Turtle (FR) |
-| 16:25 | **obvmelwi**: Sushi Penguin (MFR), Kangaroo (FR) | **sugaraxoltlover**: Queen Bee (MFR) |
-| 16:25 | **sleepysocks7**: Border Collie (MFR), Ghost Dog (MFR) | **regalarmealgo12**: Balloon Unicorn (FR) |
-| 16:25 | **joustin_89224**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×8 | **Yukitooo123**: Tilcayo |
-| 16:25 | **Josuwu892**: Pet Handler Pro Certificate | **UTU_DianaA**: Ride-A-Pet Potion ×2 |
-| 16:25 | **arturo7pose12345**: Kangaroo (FR) | **Xxxxashhhh**: Pet Handler Pro Certificate ×9 |
-| 16:25 | **A1d3n_L1ve**: Galapagos Sea Lion (M) | **Yamenzoj**: Pain au Chat |
-| 16:25 | **QueenFrostChill2005**: Mini Pig (MFR), Summer Walrus (MFR), Pupcicle (N) | **Itzzpoppsss**: Blue Dog (MFR), Pig (MFR), Irish Water Spaniel (MFR) |
-| 16:25 | **eifjrjjdcidu**: Strawberry Tortle ×2 | **qsnmnn**: Strawberry Shortcake Bat Dragon (FR) |
-| 16:25 | **Miyakox1**: Chocolate Dutch Guinea Pig (M), Snowball Pug (MFR), Copycat (R) | **Xxaddyson1xX**: Strawberry Shortcake Bat Dragon (FR) |
+| 16:30 | **Uquewyraursutsiydpug**: Rainbow Maker | **oatsit**: Unicorn Horn, 2022 Birthday Party Hat, Rain Cloud Hat, Fly-A-Pet Potion |
+| 16:30 | **mariuema**: Ancient Dragon | **Yaret_1424**: Shiba Inu |
+| 16:30 | **sosed1010**: Balloon Unicorn, Fly-A-Pet Potion, Cockroach | **JUBGEEEEEE**: Balloon Unicorn (FR) |
+| 16:30 | **naka_paka71**: Sugar Glider (R), Purple Heart Glasses | **morze68**: Candyfloss Chick (R), Leopard Shark (NR) |
+| 16:30 | **luvhtildaxx**: Giraffe (FR), Munchkin Cat (MFR), Harp Seal (MFR), Fly-A-Pet Potion | **ensayr21**: Owl (NFR) |
+| 16:30 | **Zzz_64671**: Ride-A-Pet Potion, Admin Abuse Egg ×2, Grinmoire | **xiparo**: Chihuahua ×4 |
+| 16:30 | **xiparo**: Chihuahua ×7, Admin Abuse Box | **kylemkaa0**: Fly-A-Pet Potion |
+| 16:30 | **jam0khurt**: Pupcake, Ride-A-Pet Potion ×5 | **ttupptorxd**: Caelum Cervi |
+| 16:30 | **upupupup1509**: Gibbon ×2, Monkey ×3, Rat, Zombie Chick ×2, Dingo (NR), Hermit Crab, Rodeo Bull ×2, Dog (NFR) | **Alisa_cool2005**: Fly-A-Pet Potion |
+| 16:30 | **TaPok228pon**: Brown Bear (R), Fly-A-Pet Potion | **1Wrgte**: Haetyphoon |
+| 16:30 | **Mrs_No0bss**: Hare (MR) | **jetedispas212**: Moose Calf (MFR) |
+| 16:30 | **GeneralPatrick_14**: Kangaroo (FR), Kangaroo (R) | **vikatopchik_00**: Cow (FR) |
+| 16:30 | **princess_pizzanice**: Pain au Chat ×4 | **renecyx**: Ride-A-Pet Potion |
+| 16:30 | **GetSorority**: Kangaroo (MFR), Kangaroo (FR), Crocodile (R), Crocodile ×2, Shark Puppy (R), Unicorn (NFR), Ghost Bunny (R), Cracked Egg | **GeneralPatrick_14**: Crow (FR) |
+| 16:30 | **GeneralPatrick_14**: Turtle (MFR) | **Helo_imonyouwalls**: Strawberry Shortcake Bat Dragon (FR) ×2 |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
