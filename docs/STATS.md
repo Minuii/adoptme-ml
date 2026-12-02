@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 09:56 UTC by the scrape workflow._
+_Updated 2026-12-02 10:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 09:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 79,704 | 2026-12-02T09:56 |
-| elve | 22 | 65,743 | 2026-12-02T09:55 |
+| amvgg | 22 | 79,943 | 2026-12-02T10:00 |
+| elve | 22 | 65,797 | 2026-12-02T10:01 |
 
-## AMVGG completed trades: 98,159 total
+## AMVGG completed trades: 98,161 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,328 |
+| 2026-12-02 | 1,330 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,8 @@ _Updated 2026-12-02 09:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:00 | **M4xophoneAMVGG**: Alley Cat (MFR) | **I5UYU5**: Turtle (FR), Happy Clam (NR), Velocirooster ×2, Spring Bunny Nose |
+| 10:00 | **Mostlydumb123**: Koi Carp | **Gillit_ariii**: Armadillo (N) |
 | 09:56 | **Inganta07**: Fly-A-Pet Potion ×3 | **Hippo_meow67**: Frost Fury (FR) |
 | 09:56 | **Milk_147017**: Ballet Swan | **Gabbie_L0L**: Fly-A-Pet Potion ×2 |
 | 09:56 | **ki_ra201345**: Kangaroo, Crocodile (FR), Ride-A-Pet Potion ×5 | **zzingzzing090221**: Cow (FR) |
@@ -52,8 +54,6 @@ _Updated 2026-12-02 09:56 UTC by the scrape workflow._
 | 09:56 | **Mukomi1888**: Starfish | **CallMehEllia**: Retired Egg ×4 |
 | 09:56 | **Mukomi1888**: Puma (N) | **CallMehEllia**: Retired Egg ×9 |
 | 09:56 | **wx8zqxx**: Peppermint Penguin (R) ×3, Moonbeam Peacock (R), Ballet Swan | **md5scPlu45**: Hare (MFR), Polar Bear (MFR) |
-| 09:56 | **ReadyWest**: Stray Cat Dragon ×16 | **kwiklik_klik**: Ride-A-Pet Potion ×2 |
-| 09:56 | **blvdpawzi**: Dalmatian (FR), Chocolate Chip Bat Dragon Backpack | **apple_juiceybox**: Cabbit (FR), Arctic Fox (NFR), 2022 Birthday Party Hat |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
