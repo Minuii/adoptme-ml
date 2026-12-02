@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 07:31 UTC by the scrape workflow._
+_Updated 2026-12-02 07:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 07:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 73,746 | 2026-12-02T07:30 |
-| elve | 22 | 58,343 | 2026-12-02T07:31 |
+| amvgg | 22 | 74,125 | 2026-12-02T07:41 |
+| elve | 22 | 59,052 | 2026-12-02T07:40 |
 
-## AMVGG completed trades: 97,869 total
+## AMVGG completed trades: 97,882 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 1,038 |
+| 2026-12-02 | 1,051 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,21 +39,21 @@ _Updated 2026-12-02 07:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:41 | **clwumsi**: Queen Bee (R), King Bee (R), King Bee | **LovingZayn23**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 07:41 | **neversshy**: Unicorn ×2, Ride-A-Pet Potion ×2 | **LovingZayn23**: Unicorn (NFR) |
+| 07:41 | **Legion_Army15**: Hooray ×4 | **alicelane6**: Fly-A-Pet Potion |
+| 07:41 | **hellokittynumber7fan**: Count Slothula (M) | **iitrixieqts**: Hooray (M) |
+| 07:41 | **ush102738**: Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR) ×3 | **iblaci_1**: Owl (FR) |
+| 07:41 | **fyffddt5**: Ring-Tailed Lemur (R), Ride-A-Pet Potion | **Chinazeslove**: Frost Fury (FR) |
+| 07:41 | **n0vanne**: Burger Bear (N), Spring Bunny Nose, Bakeneko (M) | **Player2012_Kapa**: Tuxedo Cat (N) |
+| 07:41 | **JEROMENPI_1**: Tuxedo Cat | **jellofox2009**: Crystal Egg ×15 |
+| 07:41 | **cher_namagandaa**: Dragonfruit Fox ×2, Unicorn (NFR), Diamond Unicorn | **celzieva**: Pink Cat (FR), Ride-A-Pet Potion |
+| 07:41 | **Mimajjhu**: Kangaroo (FR), Elephant (FR) | **flora_Love8**: Goose (FR) |
+| 07:41 | **fairyqxfaee**: 2022 Birthday Party Hat, Owlbear (NFR), Spring Bunny Hood, Ride-A-Pet Potion | **maryaltacc_02**: Alley Cat (MFR) |
+| 07:41 | **Rodrigoqj510**: Crow (FR) | **heeseungspookie**: African Wild Dog, Black Panther, Ride-A-Pet Potion ×2 |
+| 07:41 | **AMINO4KA7U**: Pig (FR) | **amvgg_useonly**: Unicorn (FR), Dancing Dragon (FR), Dango Penguins (R), Tree Kangaroo (R) |
 | 07:30 | **Ethernaces**: Stray Cat Dragon ×16 | **Gamerqueen1255**: Ride-A-Pet Potion ×2 |
 | 07:30 | **Robinesmino**: Crystal Egg ×16 | **Over1_thdtopskzstan**: Ride-A-Pet Potion |
-| 07:30 | **nfrparrotkonahack**: Caterpillar, Dango Penguins (MFR) | **CollectorVS12**: Strawberry Shortcake Bat Dragon (FR) |
-| 07:30 | **LechIkLarioP**: Dalmatian (FR), Munchkin Cat | **rotpargamer**: Cow, Cabbit (FR), Candicorn |
-| 07:30 | **Mirila_Kalila**: Choccybunny Box ×16 | **Aanasstassia**: Gemstone Egg |
-| 07:30 | **mgjgmwg**: Giant Panda (FR) | **tokiplayz_omila**: Goose ×3, Cow (FR), Dragonfruit Fox (NFR) |
-| 07:30 | **Corasils**: Frost Unicorn (FR), Latte Kitsune (FR), Ride-A-Pet Potion ×2 | **Xxfortnite401kxX**: Fairy Bat Dragon |
-| 07:30 | **sugar_lover61**: Peppermint Penguin (R), Peppermint Penguin, Mermicorn (FR), Blue Dog, Pet Handler Pro Certificate | **miruitzz**: Evil Unicorn (FR) |
-| 07:30 | **vrslztx0**: Red Dutch Guinea Pig | **Ilovdsonics**: Ride-A-Pet Potion ×3 |
-| 07:30 | **Ilovdsonics**: Strawberry Tortle (N), Tio De Nadal | **kaibodydump**: Amethyst Penguin (FR) |
-| 07:30 | **so_imJoys**: Pig (R), Chocolate Dutch Guinea Pig, Three Blind Mice | **Hikonik**: Silverback Gorilla (R), Fly-A-Pet Potion ×2, Emu (R) |
-| 07:30 | **jenyshkk**: Crystal Egg ×18 | **neversshy**: Ride-A-Pet Potion |
-| 07:30 | **Lizasi466**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Waq1uxx**: Pink Heart Glasses, Pink Cat Ear Headphones |
-| 07:30 | **Sigmas_babygirl**: Tortoiseshell Guinea Pig (NFR), Emperor Gorilla (NFR), Pirate Ghost Capuchin Monkey (FR), Tortoiseshell Guinea Pig, Jekyll Hydra (R) ×2, Jekyll Hydra | **uglyaaaron**: Owl (FR) |
-| 07:30 | **human4691236**: Strawberry Tortle (N) | **Janzirra**: Candyfloss Chick, Candicorn (FR), Unicorn (MFR), Gargoyle (MFR), Kitty Bat (MFR), Dragonfruit Fox (N), Copycat (R) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
