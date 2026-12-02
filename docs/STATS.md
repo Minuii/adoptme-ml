@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-02 05:56 UTC by the scrape workflow._
+_Updated 2026-12-02 06:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-02 05:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 22 | 70,065 | 2026-12-02T05:55 |
-| elve | 22 | 53,685 | 2026-12-02T05:55 |
+| amvgg | 22 | 70,251 | 2026-12-02T06:00 |
+| elve | 22 | 53,741 | 2026-12-02T06:01 |
 
-## AMVGG completed trades: 97,692 total
+## AMVGG completed trades: 97,698 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-02 | 861 |
+| 2026-12-02 | 867 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
@@ -39,6 +39,12 @@ _Updated 2026-12-02 05:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:00 | **Rosalita4850**: Crocodile (FR), Copycat ×2, Velocirooster, Chocolate Dutch Guinea Pig, 2D Kitty, 2026 Birthday Butterfly (NFR), Nebula Snake (N), Ride-A-Pet Potion ×5, Fly-A-Pet Potion, Pet Handler Pro Certificate, Vol. 2 Pets Plus Sticker Pack ×2 | **xzuwehxd**: Strawberry Shortcake Bat Dragon (FR) |
+| 06:00 | **iamnoonetobehere**: Jellyfish, Ride-A-Pet Potion ×2 | **Candypuff831**: Shark Puppy (R) |
+| 06:00 | **Navilolp**: Crystal Egg ×18 | **Dorky_xxx**: Ride-A-Pet Potion ×2 |
+| 06:00 | **BreadPlayz20**: Candicorn (R), Ibex (N) | **Umoyaees**: Ride-A-Pet Potion ×10, Fly-A-Pet Potion ×2, Pancake Stack |
+| 06:00 | **deadlylifty**: Mochi Meow (N), Crimson Cape (N), Samoyed (N), Bobageist (N) | **neversshy**: Ride-A-Pet Potion |
+| 06:00 | **Themr_harlen0220**: Peppermint Penguin (FR), Christmas Pudding Pup (R) | **Mar_2os**: Strawberry Shortcake Bat Dragon (FR) |
 | 05:55 | **archie_290**: Tilcayo, Zombie Wolf (MFR), Mini Pig (FR), Aurora Fox (FR) | **ELVEAMVGGTRADER890**: Puffin (MFR) |
 | 05:55 | **watatatata022**: Strawberry Tortle ×5 | **Deryady**: Chocolate Chip Bat Dragon (NFR) |
 | 05:55 | **Hungry_Sleppy**: Hooray Pink Mega Neon Paint, Electric Tide Mega Neon Paint | **lxHatsunexl**: Solar Burst Mega Neon Paint |
@@ -48,12 +54,6 @@ _Updated 2026-12-02 05:56 UTC by the scrape workflow._
 | 05:55 | **Koshk_Anna4**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
 | 05:55 | **Xx_WRAITHINFERNOSONI**: Blazing Lion (FR) | **Vxtrs_Oyenz**: Chocolate Chip Bat Dragon (FR) ×3 |
 | 05:55 | **Sh1r0_23Lol**: Ghost (MR) | **llLaylall14**: Ginger Cat (MFR) |
-| 05:55 | **podoMAX**: Frosty Glow Mega Neon Paint, Paint Sealer | **sithusari346**: Blue Boohoo Mega Neon Paint |
-| 05:55 | **Frog_coco2020**: Hero Gibbon (NFR), Harp Seal (NR), Butter Knife | **Santywut1**: Turtle (FR) |
-| 05:55 | **gongseni**: Fly-A-Pet Potion | **tyjei736**: Ride-A-Pet Potion ×2 |
-| 05:55 | **Andres_agent**: Kiwi Kiwi ×3 | **antilucqa**: Fly-A-Pet Potion |
-| 05:55 | **Fylaure**: Alpaca | **jdjcnfjdjxfjfjxjcj**: Jekyll Hydra (FR) |
-| 05:55 | **Tyatya03**: Vampire Dragon (NFR) | **XxCloudyMinaxX**: Fairy Bat Dragon (FR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
