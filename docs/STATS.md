@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 12:31 UTC by the scrape workflow._
+_Updated 2026-12-03 12:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 12:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 101,359 | 2026-12-03T12:30 |
-| elve | 23 | 118,992 | 2026-12-03T12:31 |
+| amvgg | 23 | 101,849 | 2026-12-03T12:41 |
+| elve | 23 | 119,827 | 2026-12-03T12:40 |
 
-## AMVGG completed trades: 102,740 total
+## AMVGG completed trades: 102,771 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 1,677 |
+| 2026-12-03 | 1,708 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 12:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:30 | **Krisps16**: Giant Panda, Cryptid (FR), Elephant (FR) | **jihyun_al2**: Frost Dragon (FR) |
-| 12:30 | **Maelleblush**: Ride-A-Pet Potion ×6 | **lockefoo**: Stray Cat Dragon (NR), Mochi Meow (NR), Pomeranian (NR), Persian Cat (N), Black Moon Bear (N) ×2, Ginger Cat (N), Snowy Mammoth (N), Irish Setter (M), Gummy Guana (M) |
-| 12:30 | **strqwb3rriies**: Angel Wings, Ice Cream Hermit Crab (NFR), Hare ×2 | **Loveflowers871**: Majestic Pony (MFR) |
-| 12:30 | **Alana_enna22**: Snow Cat ×18 | **kietashka**: Alicorn |
-| 12:30 | **L17LYR0S3**: Goat (MFR) | **Loveflowers871**: Fallow Deer (MFR), Harp Seal (MFR) |
-| 12:30 | **darr1erbxxs**: Fly-A-Pet Potion | **MyStarPets1**: Pet Handler Pro Certificate |
-| 12:30 | **Loveflowers871**: Tilcayo, Fly-A-Pet Potion, Meerkat | **poshol_naxouPwP**: Fairy Bat Dragon |
-| 12:30 | **kora_starlight**: Tuxedo Cat, Electric Hornet ×2 | **Maelleblush**: Ride-A-Pet Potion |
-| 12:30 | **coqoqek**: Siamese Cat (FR) | **BELLABELLINHABELLA1**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Kangaroo (FR), Fossa (NR) |
-| 12:30 | **michaellynch2002**: Ride-A-Pet Potion ×6 | **olddeathcore**: Frost Fury (FR) |
-| 12:30 | **OwlJuicy**: Arctic Fox, Mochi Meow ×2, Huntsman Robin, Chameleon | **realasi0**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Pet Handler Pro Certificate, Unicorn |
-| 12:30 | **cattastic12321**: Gemstone Egg, Ice Moth Dragon, Tealwood Monster | **tortoker2**: Ride-A-Pet Potion |
-| 12:30 | **HyperGrip2184**: Cow (R) | **MOPKOBKA_055**: Chocolate Chip Bat Dragon (FR) |
-| 12:30 | **yuyu_beaxh**: Fanghorn Tortoise (M) | **account01980**: Ride-A-Pet Potion ×4 |
-| 12:30 | **miamyp4ik**: Fleur De Ice (NFR) | **ritoxkqw**: Ride-A-Pet Potion ×2 |
+| 12:36 | **Cosmo_syx**: Turtle (NFR), Fly-A-Pet Potion | **WhinyBuny**: Elephant (FR), Pig (FR), Frost Fury (FR) ×3, Unicorn (NR) |
+| 12:36 | **dhdgnldhk**: Arctic Reindeer (FR), Pig (R), Arctic Fox (R), Polar Bear, Platypus, Dancing Dragon (FR), Llama, Sea Turtle (NR), Fossil Egg | **Exx_mexUnU**: Evil Unicorn (FR) |
+| 12:36 | **Pringels_630**: Fairytale Egg ×2 | **zzzzzxxxxxwr9**: Tarantula |
+| 12:36 | **Ira4ka_1234**: Candicorn (R), Glacier Kitsune (FR), Harp Seal (R), Ride-A-Pet Potion ×3 | **SonyaLegends**: Turtle (FR) |
+| 12:36 | **triangulaamv**: Parrot (FR), African Wild Dog (FR), Dalmatian (FR), Unicorn Horn | **bernabe198**: Giraffe (FR) |
+| 12:36 | **hamurasha**: Sloth (MFR) | **wths1n**: Ride-A-Pet Potion ×7 |
+| 12:36 | **getzy4sh**: Diamond King Penguin | **Gabo_XD202**: Ride-A-Pet Potion ×2 |
+| 12:36 | **cxar_25**: Phantom Dragon (FR) | **Gabo_XD202**: Fly-A-Pet Potion ×3 |
+| 12:36 | **upupupup1509**: Giant Black Scarab ×10, Gingerbread Mouse ×3, Green Amazon ×2 | **Gabo_XD202**: Fly-A-Pet Potion |
+| 12:36 | **ew_darsky**: Christmas Pudding Pup (MFR) | **Yanzz_3329**: Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR) |
+| 12:36 | **pe4enka457942**: Axolotl (MFR), Cherry Blossom Flower Sticker | **GTXZR9_z**: Peacock (MFR) |
+| 12:36 | **Ti_rubolanutella034**: Ride-A-Pet Potion ×4 | **Angel_020601**: Polar Bear |
+| 12:36 | **DIOO_839**: Alpaca (R) | **horusbo111**: Cabbit (FR), Ride-A-Pet Potion ×2, Unicorn |
+| 12:36 | **f4v_s0ph1e**: Cryptid (FR), Mini Pig (R), Majestic Pony (MR) | **SimJaeRoo**: Balloon Unicorn (FR) |
+| 12:36 | **sgtdcdtf**: Unicorn (NFR) | **the3reveng**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
