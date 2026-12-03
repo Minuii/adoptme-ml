@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 13:11 UTC by the scrape workflow._
+_Updated 2026-12-03 13:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 13:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 103,410 | 2026-12-03T13:11 |
-| elve | 23 | 121,574 | 2026-12-03T13:10 |
+| amvgg | 23 | 103,651 | 2026-12-03T13:15 |
+| elve | 23 | 121,591 | 2026-12-03T13:15 |
 
-## AMVGG completed trades: 102,867 total
+## AMVGG completed trades: 102,902 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 1,804 |
+| 2026-12-03 | 1,839 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 13:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:11 | **tteokbqkki**: Mythic Egg ×4 | **TTZombeymaudado**: Fly-A-Pet Potion |
-| 13:11 | **Dasha_Olav**: Rain Cloud Hat, Spring Bunny Hood, Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×8 | **Larryy7890**: Mini Pig (FR) |
-| 13:11 | **nuggets0162**: Drake (MR) | **adri_an9878**: Kangaroo (FR) |
-| 13:11 | **KOMOVI9990**: Cryptid (R) | **testingthingsidunno**: Pink Cat (NFR), Polar Bear (NFR), Happy Duckling (M), Vermilion Butterfly (M), Punk Pony (M), Haetyphoon, Seafoam Butterfly (M), Ice Cube (MFR), Tuxedo Cat (N), Mistletroll (MR), Chihuahua (MR), Cupid Dragon (NFR), Ghostly Cat (MR) |
-| 13:11 | **YOKOZ303**: Arctic Fox (FR) | **Fiujdloslah875**: Fly-A-Pet Potion ×5 |
-| 13:11 | **BMWSHKA666**: Ballet Swan (FR) | **Yumi_Rose8**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
-| 13:11 | **xiparo**: Pain au Chat ×18 | **9Bunny6498**: Chihuahua ×18 |
-| 13:11 | **xiparo**: Pain au Chat ×4 | **jasminesep16**: Ride-A-Pet Potion |
-| 13:11 | **xXDestroyerCatXx**: Frostbite Bear (FR), Kookaburra (NFR) | **0hvv4lX**: Bat Dragon Cuddle Animated Sticker |
-| 13:11 | **SoloGhost442149**: Golden Albatross (R), Huntsman Robin ×3 | **gabrielcore123**: Ride-A-Pet Potion |
-| 13:11 | **chapa4ka579**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **gray05man**: Cow (FR) |
-| 13:11 | **addmysecondaccount**: Siamese Cat, Jumpscare | **ezzzzyy3**: Siamese Cat |
-| 13:11 | **21kStock**: Candy Cannon | **sleepy_s0ren**: Evil Unicorn (NFR) |
-| 13:11 | **SoloGhost442149**: German Shepherd | **vladmir175**: Ride-A-Pet Potion |
-| 13:11 | **4mihka24**: Peppermint Penguin (R), Ride-A-Pet Potion | **povelitel_kyni228**: Peppermint Penguin (FR) |
+| 13:15 | **lercheeg1234**: Ballet Swan (NFR) | **Macky9975**: Kangaroo (FR) |
+| 13:15 | **Paimonde**: Candicorn | **LemonKoiFish**: Moon Rabbit (M), Bready Necklace, Burger Boots |
+| 13:15 | **sjak696**: Alicorn, Bubblegeist ×2, Diamond Mahi Mahi, Glormy Crab, Temple Friend | **gabrielcore123**: Ride-A-Pet Potion |
+| 13:15 | **raccoonybaloony**: Crystal Egg ×18 | **Angel_rainmonster**: Fly-A-Pet Potion |
+| 13:15 | **nishiinoyaaaa**: Turtle (FR) ×2, Pig (R) | **HeartAquarius**: Dalmatian (FR) |
+| 13:15 | **klylUa**: Unicorn, Ride-A-Pet Potion | **AsianIceCold**: Dragonfruit Fox |
+| 13:15 | **RobloxSamuelPlays**: Giraffe (FR), Balloon Unicorn (FR) ×9 | **amvggs_alt**: Panda Cap ×2 |
+| 13:15 | **M4DDIESGLOW**: Burger Bear (M), Bunny Swirl (M), Maine Coon (M) | **drapionplayer193**: Sushi Penguin (MFR) |
+| 13:15 | **mlpenjoyerminilop**: Robo Dog (R), Golden Griffin (R) | **FRIK_RR**: Ride-A-Pet Potion |
+| 13:15 | **sollyvilid**: Haetyphoon (M) ×2, Royal Mistletroll (MFR), Cabbit (MFR) ×2, Panda Cap, Hot Doggo (MFR), Giant Panda (FR), Giant Panda (R), Parrot (FR) ×2, Frost Dragon (FR) ×2 | **amvggs_alt**: Shadow Dragon (M) |
+| 13:15 | **21kStock**: Candy Cannon | **4evxer**: Evil Unicorn (NFR) |
+| 13:15 | **luvyerh**: Cow (FR) | **Katya_1922**: Crocodile (FR), Lion (R), Ride-A-Pet Potion ×5, Fly-A-Pet Potion |
+| 13:15 | **RealVeronnisaa**: Basic Egg ×18 | **TTZombeymaudado**: Retired Egg ×18 |
+| 13:15 | **SoloGhost442149**: Bunny Swirl, Chihuahua, Pain au Chat | **Kir4kaa**: Ride-A-Pet Potion |
+| 13:15 | **scamthe_poor**: Ride-A-Pet Potion | **webbnite**: Burger Boots |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
