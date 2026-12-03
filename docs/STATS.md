@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 11:56 UTC by the scrape workflow._
+_Updated 2026-12-03 12:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 11:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 99,604 | 2026-12-03T11:56 |
-| elve | 23 | 117,343 | 2026-12-03T11:55 |
+| amvgg | 23 | 99,844 | 2026-12-03T12:00 |
+| elve | 23 | 117,399 | 2026-12-03T12:01 |
 
-## AMVGG completed trades: 102,622 total
+## AMVGG completed trades: 102,628 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 1,559 |
+| 2026-12-03 | 1,565 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,6 +39,12 @@ _Updated 2026-12-03 11:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:00 | **erickproari**: Mr. Whiskerpips ×2 | **vikis_rbeix**: Ride-A-Pet Potion |
+| 12:00 | **Sobbingari**: Ice Cream Hermit Crab (NFR), Spring Bunny Feet | **ZLA_KAZKA**: Christmas Pudding Pup ×2 |
+| 12:00 | **XzSkaterzqSnarerqFla**: Dango Penguins ×3 | **Callme_Mary45**: Snowball Pug (M) |
+| 12:00 | **Vitamirka**: Pain au Chat ×8 | **0FpyKtiK0**: Ride-A-Pet Potion ×2 |
+| 12:00 | **irusik_rbx0**: Ride-A-Pet Potion | **mewcorex**: Bat Backpack, Unfortunate Eyelashes, Red & Yellow Beads |
+| 12:00 | **diiszzm**: Border Collie (R), Border Collie, Kangaroo (FR), Crocodile (FR), Ride-A-Pet Potion ×5 | **gTheGamerProYTg**: Dalmatian (FR) |
 | 11:56 | **Baran0danadoptme**: Zodiac Minion Chick (MR) | **Gnkhfcd**: Pain au Chat (N) ×3 |
 | 11:56 | **rejectwed**: Border Collie (MFR), Copycat | **Artyrtik_GG**: Parrot (FR) |
 | 11:56 | **Foxywolf908**: German Shepherd (N) | **Zmme_x**: Vanilla Penguin (N) |
@@ -48,12 +54,6 @@ _Updated 2026-12-03 11:56 UTC by the scrape workflow._
 | 11:56 | **Simonegamer16pro**: Purrowl ×2, Stray Cat Dragon, Hummingbird, Icy Porcupine, Pomeranian, Tarsier, Ermine, Hammerhead Shark | **Adoptmestocks3000**: Ride-A-Pet Potion |
 | 11:56 | **getzy4sh**: Chicken (FR) | **Allyanaph124**: Ride-A-Pet Potion ×2 |
 | 11:56 | **safiqa99**: Kangaroo (FR) | **the3reveng**: Ride-A-Pet Potion ×18 |
-| 11:56 | **gusionuser0921338**: Frost Unicorn (MFR) | **nenadlry4**: Owl (FR) |
-| 11:56 | **LoriDreamy123**: Crow (FR), Cow (FR), Kangaroo (FR), Border Collie (FR), Cake Friend (MFR), Munchkin Cat, Scarebear (NR), Unicorn (NFR), Jester Dragon (R), Hare, Sunglider (NFR), Happy Duckling (N), Fly-A-Pet Potion ×2, Spring Bunny Feet, Lamb (R), Banana Hat, Chef Hat | **ElFanan_Asser**: Frost Dragon (FR) |
-| 11:56 | **xxjohnjokexx**: Royal Mistletroll | **Layanzuhair2020**: Glormy Leo (NFR) |
-| 11:56 | **human4691236**: Strawberry Shortcake Bat Dragon (FR), Strawberry Tortle, Mini Pig (FR), Matcha Cat (R) | **Larryy7890**: Cryptid (FR) |
-| 11:56 | **pizzalol1007**: Ride-A-Pet Potion | **TaisiyaMilashka**: Crystal Egg ×18 |
-| 11:56 | **only4_tt**: Lava Wolf (N) | **GUODTIK**: Scarebear (NR), Shadow Dragon Ducky (NR), Stray Cat Dragon (N) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
