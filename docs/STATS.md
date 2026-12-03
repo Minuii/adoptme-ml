@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 21:01 UTC by the scrape workflow._
+_Updated 2026-12-03 21:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 21:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 130,503 | 2026-12-03T21:00 |
-| elve | 23 | 148,752 | 2026-12-03T21:01 |
+| amvgg | 23 | 131,062 | 2026-12-03T21:11 |
+| elve | 23 | 149,579 | 2026-12-03T21:10 |
 
-## AMVGG completed trades: 104,678 total
+## AMVGG completed trades: 104,689 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 3,615 |
+| 2026-12-03 | 3,626 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 21:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 21:11 | **youchi_nagi**: Border Collie (FR) | **xhvz_m**: Rain Cloud Hat |
+| 21:11 | **distraughthoughts**: Ride-A-Pet Potion ×4 | **elproXD_7v7**: Pain au Chat ×16 |
+| 21:11 | **Goodnews2013**: Fool Egg | **f0lkl0r5**: Ride-A-Pet Potion |
+| 21:11 | **puchainela77**: Haetyphoon ×5 | **Kika123xdddd**: Cerberus (MFR) |
+| 21:11 | **Ryukyu7336**: Arctic Dusk Dragon (MFR), Turtle (FR), King Bee (NFR), Cherry-On-Top | **Illitfofasbr2**: Cryptid (FR) |
+| 21:11 | **jwiebebeokr**: Cow (R), Shark Puppy (NFR), Siamese Cat (FR), Tiny Wings, Diamond Hummingbird | **boundedmoney**: Haetyphoon (MFR) |
+| 21:11 | **Alexnaza82**: Chihuahua (N), Chihuahua | **awita_92729**: Fly-A-Pet Potion |
+| 21:11 | **lilmlp**: Eggnog Hare (MR), Arctic Hare (M), Alicorn ×4 | **wths1n**: Ride-A-Pet Potion ×6 |
+| 21:11 | **Baba_klava2015**: Bunny Swirl, Pain au Chat | **slaught3rxz**: Ride-A-Pet Potion |
+| 21:11 | **ydenarohka10**: Jester Dragon | **Tatka123nej**: Spring Bunny Hood |
+| 21:11 | **XikriZz**: Munchkin Cat (NFR) | **ShadowMoonPCAcc**: Cabbit (FR), Fly-A-Pet Potion |
 | 21:00 | **xaoichaanx**: Dragonfruit Fox | **pinky_96702**: Kitty Bat (N) |
 | 21:00 | **blahblud**: Strawberry Shortcake Bat Dragon (FR) | **andresmidasfortnite**: Cow (FR) |
 | 21:00 | **Jvlausy**: Ride-A-Pet Potion ×4, Retired Egg ×6 | **megijagraube**: Owlbear |
 | 21:00 | **vivian_miblox250820**: Dragonfruit Fox | **Frizabrkk**: Dango Penguins |
-| 21:00 | **Sweet_Butter1049**: Flash Weasel | **iellyzavt**: Haetyphoon |
-| 21:00 | **MistletoeMeg**: Hooray Pink Mega Neon Paint, Puptune | **galaxy_moonster**: Bready Necklace |
-| 21:00 | **Puddingxcutoy**: Rainbow Maker | **ii_xcupid**: Dango Penguins (MFR), Unicorn Horn |
-| 21:00 | **ZGraysonMaxFoxs**: Dragonfruit Fox | **Hugchamb**: Fly-A-Pet Potion |
-| 21:00 | **Viktoria_11942**: Fly-A-Pet Potion ×7, Siamese Cat, Alpaca (R) | **t1mskyy**: Rainbow Maker |
-| 21:00 | **princess_pizzanice**: Pupcicle ×2, Mouse | **kiborg_ubiytsa16**: Ride-A-Pet Potion |
-| 21:00 | **dimon221221332**: Kiwi Kiwi ×18 | **batton0955**: Ride-A-Pet Potion ×10 |
-| 21:00 | **faiiryqzc**: Pet Handler Pro Certificate | **CuentaFake_84**: Mermicorn Animated Sticker, Strawberry Shortcake Bat Dragon Sticker |
-| 21:00 | **elproXD_7v7**: Ride-A-Pet Potion ×4 | **CuentaFake_84**: Arctic Dusk Dragon |
-| 21:00 | **Laura_ja1230**: Giant Black Scarab (MFR) | **sunnycap8**: Magma Moose (NFR) |
-| 21:00 | **HeartsForEli_1406**: Jester Dragon (NFR), Spring Bunny Hood, Cotton Candy Hat, Butter Knife, Tutu | **lobotozest**: Ram (MFR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
