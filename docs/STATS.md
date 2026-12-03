@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 21:31 UTC by the scrape workflow._
+_Updated 2026-12-03 21:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 21:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 132,008 | 2026-12-03T21:30 |
-| elve | 23 | 150,557 | 2026-12-03T21:31 |
+| amvgg | 23 | 132,510 | 2026-12-03T21:41 |
+| elve | 23 | 151,333 | 2026-12-03T21:40 |
 
-## AMVGG completed trades: 104,763 total
+## AMVGG completed trades: 104,821 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 3,700 |
+| 2026-12-03 | 3,758 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 21:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:30 | **Z0mb1e_R1ot**: Kappakid (M) | **mk1qez**: Scarecrow Horse (M), Burger Boots |
-| 21:30 | **dfwdragonfly**: Giant Panda (FR), 2022 Birthday Cupcake Shoes, Pancake Stack | **JustMeYito**: Parrot (FR) |
-| 21:30 | **Ilyastyconne**: Phantom Dragon | **Anna_swith**: Ride-A-Pet Potion ×4, Fairytale Castle |
-| 21:30 | **Demonized_Bagel**: Modern Mansion | **09yaroslava2506**: Ride-A-Pet Potion ×2 |
-| 21:30 | **Ems090311**: Ring-Tailed Lemur (MFR), Prismatic Butterfly (NR) | **GrindAccount_N1**: Shrew (MFR) |
-| 21:30 | **malinaaa489**: Halloween Slime Mega Neon Paint | **Ibsaa_na**: Hooray Pink Mega Neon Paint |
-| 21:25 | **s1ltn0w**: Dragonfruit Fox (FR), Frost Phoenix (R), Aestus | **lisathefunnypig**: Chocolate Dutch Guinea Pig (N) |
-| 21:25 | **clihello**: Goose, Diamond Albatross | **H0LLYSHAUL**: Cow (FR) |
-| 21:25 | **lIIIllIllllIIIIIIII**: Dragonfruit Fox ×2, Ride-A-Pet Potion | **Baba_klava2015**: Harp Seal (N) |
-| 21:25 | **realestfrfr7**: 2026 Birthday Butterfly (M) ×15 | **Sleepy_Sonya112**: Ride-A-Pet Potion ×5 |
-| 21:25 | **realestfrfr7**: Ginger Cat (M) | **maxim2511top**: Ride-A-Pet Potion |
-| 21:25 | **xXcaxapokXx_off**: Gemstone Egg, Count Slothula, Cozy Mistletroll | **abbyissocool_lol**: Ride-A-Pet Potion |
-| 21:25 | **paulvibesss**: Amethyst Penguin (R) | **Vika_Sitnik**: Pink Cat (MFR) |
-| 21:25 | **Skuppetov02**: Hamster (NFR), Jacobin Pigeon (M) | **Yumi_Rose8**: Fly-A-Pet Potion |
-| 21:25 | **myMain_neonhaetae**: Parrot (NFR) | **Stilver**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR) ×4, Chocolate Chip Bat Dragon (FR), Hedgehog (FR) |
+| 21:41 | **rasyanoobbacon**: Chihuahua (M) ×3, Burger Boots | **XLoyaltystars**: 2022 Birthday Cake |
+| 21:41 | **200821dasha**: Peppermint Penguin, Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Burger Bear | **toastysalt04**: Goose (FR) |
+| 21:41 | **foreverforethel**: Hare | **Khadiheart**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 21:41 | **ruinedbleeded**: Admin Abuse Egg ×18 | **elllxsee**: Ride-A-Pet Potion |
+| 21:41 | **milana_sharky**: Fly-A-Pet Potion | **hrt_s0ulz**: Flaming Fox |
+| 21:41 | **TrvstedEmX**: Pain au Chat ×7 | **klee3616**: Fly-A-Pet Potion |
+| 21:41 | **hrt_s0ulz**: Puffin (NFR) | **Sofyaestheticc**: Golden Gift |
+| 21:41 | **gamingwithabby8787**: Winged Tiger (MFR), Undead Jousting Horse (MFR), Giant Panda (FR), Fool Egg ×3, Ocean Egg | **nikolasitobbe**: Giant Panda (NFR), Frostbite Bear (MFR), Unicorn Horn |
+| 21:41 | **Osakana63**: Growing Flower Hat, RB Battles Trophy Hat, Purrowl (N), Spider Crab ×2 | **lalasagnasburosa**: Mighty Haetyphoon Animated Sticker, Soulfire Animated Sticker |
+| 21:41 | **closestIovetoheaven**: Chihuahua (M), Haetyphoon, Leviathan, Ride-A-Pet Potion | **Katya_1922**: Rain Cloud Hat |
+| 21:41 | **wxhappy**: Chihuahua (M) | **renalavani**: Ride-A-Pet Potion ×5 |
+| 21:41 | **3LL1SV1BE**: Tealwood Monster (R), Christmas Spirit (NR) | **Pulluptotheparty_760**: Vanilla Penguin |
+| 21:41 | **xiparo**: Pain au Chat ×16 | **Veinlxz**: Fly-A-Pet Potion ×2 |
+| 21:41 | **Lilu2383**: African Wild Dog, Alpaca | **Violetsrose0**: Balloon Unicorn (FR) |
+| 21:36 | **Ghxstlyr1n**: Tree Kangaroo | **iimochicafe**: Penguin (NFR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
