@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 06:46 UTC by the scrape workflow._
+_Updated 2026-12-03 06:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 06:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 86,681 | 2026-12-03T06:45 |
-| elve | 23 | 101,663 | 2026-12-03T06:46 |
+| amvgg | 23 | 87,136 | 2026-12-03T06:55 |
+| elve | 23 | 102,315 | 2026-12-03T06:55 |
 
-## AMVGG completed trades: 101,889 total
+## AMVGG completed trades: 101,924 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 826 |
+| 2026-12-03 | 861 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 06:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:45 | **Lingling111206**: Giant Anteater (MFR), Polar Bear (NFR) | **CUP1DSFRI3ND**: Dragonfruit Fox (MFR), Giant Anteater (N), Chocolate Dutch Guinea Pig (MFR), Sugar Glider, Water Rabbit (MFR) |
-| 06:45 | **Rgdannii256**: Owl (FR), Munchkin Cat, Ride-A-Pet Potion ×2 | **realisabella46**: Cow (MFR) |
-| 06:45 | **Hxunted_lv**: Siamese Cat, Fly-A-Pet Potion, Cat Backpack | **liolio1305**: Pig (R), Cupid Dragon (FR), Ride-A-Pet Potion, Unicorn (R), Pet Handler Pro Certificate, 2D Kitty |
-| 06:45 | **QwQ_oreog**: Ram (MFR), Fallow Deer (NFR), Candicorn, Angus Calf (MFR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate, Puffer Fish, Chihuahua ×4, Cotton Candy Hat | **Slimeswaztaken44**: Sugar Glider (NFR) |
-| 06:45 | **Kvammletitraketa**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
-| 06:45 | **Mochi_Bunno**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
-| 06:45 | **ottxotoxoxtotx**: Tree Kangaroo | **ChouXLori**: Harp Seal, Ranger Beaver |
-| 06:45 | **angelbvnnis**: 2022 Birthday Party Hat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **alicex3x3**: Angel Wings |
-| 06:45 | **Vitamirka**: Dango Penguins | **Koshechkina102**: Ride-A-Pet Potion ×2 |
-| 06:45 | **YVIKUSYBEE**: Peppermint Penguin, Ride-A-Pet Potion, Cherub Chipmunk (R), Christmas Pudding Pup (FR), Strawberry Shortcake Ducky (R) | **1TS_N4T3**: Mini Pig (FR) |
-| 06:45 | **XUnknown_nameless**: Ride-A-Pet Potion ×3 | **yayaunicorne166**: Hare |
-| 06:40 | **LolaThePrincess54321**: Ride-A-Pet Potion | **littlefelonies**: Magma Snail (N) |
-| 06:36 | **Polinamasha123**: Kitsune (NFR), Police Cap | **Yumi_Rose8**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 06:36 | **ContentOtter9075**: Groundhog (MFR), Fly-A-Pet Potion ×2 | **skywxIkerr**: Latte Kitsune (MFR), Majestic Pony (MFR) |
-| 06:36 | **ccdbgt1**: Fly-A-Pet Potion | **diana08759**: Lamb |
+| 06:55 | **k1s0k11**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
+| 06:55 | **Vitamirka**: Dragonfruit Fox | **cbmelissa**: Ride-A-Pet Potion ×2 |
+| 06:55 | **Roble_2023**: Haetyphoon (NFR) | **faikubjotch**: Fairy Bat Dragon (FR) |
+| 06:55 | **spl1tzgaming002**: Dango Penguins ×12 | **solitudeandsilence**: Fairy Bat Dragon (FR) |
+| 06:50 | **Alisa_cool2005**: Dingo (NR) | **XxDxngerous_WishesxX**: Ride-A-Pet Potion |
+| 06:50 | **veraveric300**: Frost Fury (R), Wolf (NR), Golden Griffin (R), Robin | **Rimenyi**: Arctic Fox |
+| 06:50 | **clalouetciedh**: Ancient Dragon ×18 | **rslynxq**: Chocolate Dutch Guinea Pig |
+| 06:50 | **daz1shi**: Ride-A-Pet Potion | **lBlackForestCookiel**: Little Lamb (M) |
+| 06:50 | **Polinamasha123**: Unicorn (NFR), Rose Dragon (FR), Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×4 | **getsdar**: Flamingo (FR) |
+| 06:50 | **D1o_w**: Copycat (N), Jester Dragon, Lava Dragon | **xoggie**: Haetyphoon (N) |
+| 06:50 | **elionadinda**: Muskrat (M) ×2 | **uliiamiqw**: Ride-A-Pet Potion |
+| 06:50 | **Tone_ton2**: Bubblegeist, Bobageist ×2, King Penguin, Ladybug, Lunar White Tiger, Hydra, Bee, Clumpty (N), Budgie Witch (N) | **uliiamiqw**: Ride-A-Pet Potion |
+| 06:50 | **xEpiphxnny**: Hedgehog (FR), Dragonfruit Fox | **Kvammletitraketa**: Fairy Bat Dragon (FR) ×3 |
+| 06:50 | **unicorn_queen90919**: Ice Cream Hermit Crab | **BIg_BoRdy**: Ride-A-Pet Potion ×2 |
+| 06:50 | **Bunnyhopps068**: Pet Handler Pro Certificate ×8, Ride-A-Pet Potion | **Alexdarkness_1**: Tortoiseshell Guinea Pig |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
