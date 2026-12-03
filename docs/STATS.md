@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 03:25 UTC by the scrape workflow._
+_Updated 2026-12-03 03:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 03:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 79,045 | 2026-12-03T03:25 |
-| elve | 23 | 91,782 | 2026-12-03T03:25 |
+| amvgg | 23 | 79,232 | 2026-12-03T03:30 |
+| elve | 23 | 91,866 | 2026-12-03T03:31 |
 
-## AMVGG completed trades: 101,508 total
+## AMVGG completed trades: 101,540 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 445 |
+| 2026-12-03 | 477 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 03:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:20 | **patriciaspetz**: Yeti (MFR), Golden Jaguar (MFR) | **RichEar188212**: Black Macaque (MFR), Rain Cloud Hat |
-| 03:20 | **RealVeronnisaa**: Basic Egg ×18 | **BR4Y4N1027**: Retired Egg ×11 |
-| 03:20 | **Katya_fruis**: Turtle (FR), Fly-A-Pet Potion | **rxsilverr**: Sugar Glider (FR) |
-| 03:20 | **Inganta07**: Fly-A-Pet Potion | **Hookwyx**: Cerberus (R) |
-| 03:20 | **NaJaemin120**: Pig, Count Slothula, Chihuahua ×2, Ginger Cat (N) | **0kHailie**: Jellyfish (R) |
-| 03:20 | **Gabo_XD202**: Fly-A-Pet Potion, Sugar Skull Potion | **xosleepybunny**: Axolotl (NR) |
-| 03:20 | **angel2970**: Candicorn (R), Candicorn, Albino Monkey (FR), Lion (R), Silverback Gorilla (R) ×2, Silverback Gorilla ×2, Christmas Pudding Pup (NFR), Unicorn Horn ×2, Ice Cream Cone Hat ×2, Siamese Cat, Munchkin Cat (N), Tiny Wings | **kittencute_gamerXD**: Owl (FR) |
-| 03:20 | **therianlove2**: Mermicorn (FR), Ride-A-Pet Potion ×4, Pain au Chat, Peahen | **Kinder_Pal**: Angel Wings |
-| 03:20 | **abdoosaad**: 2022 Birthday Party Hat | **iixuml**: Tiny Wings, Chihuahua (MFR), Mochi Meow (MFR) |
-| 03:20 | **WhoLeTheDogsOut10**: Ride-A-Pet Potion | **Shebby7771**: Unicorn |
-| 03:20 | **BlueHairandTinyLegs**: Balloon Unicorn (FR), Unicorn Horn, Tiny Wings, Fallow Deer (FR), Fly-A-Pet Potion, Cabbit (R) | **flweersaritaa**: Cabbit (NFR), Cow (FR), Alpaca (FR), Chocolate Dutch Guinea Pig (MFR), Alpaca (R), Skelicorn, Little Lamb (N), Fallow Deer (NFR) |
-| 03:20 | **CuentaFake_84**: Alpaca (R), Spring Bunny Hood | **katlenlost**: Chocolate Chip Bat Dragon (FR) |
-| 03:20 | **elproXD_7v7**: Chihuahua ×18 | **MatiXD12306**: Ride-A-Pet Potion ×5 |
-| 03:20 | **blight_shine00**: Unicorn ×9 | **SaGEEVerlY1912**: Ride-A-Pet Potion ×9 |
-| 03:20 | **RegisteredPyromaniac**: Haetae (FR), Grim Dragon, Ballet Swan, Fly-A-Pet Potion ×2 | **Lerunhi**: Crow (FR) |
+| 03:30 | **Inganta07**: Hooray ×5 | **ItzAina_JPN**: Skelicorn (M) |
+| 03:30 | **szvitorr**: Strawberry Shortcake Bat Dragon (FR) | **Graveluv_xx**: Mini Pig (FR) |
+| 03:30 | **vBRAND0Nv**: Alpaca (NFR), Cow (FR) | **Motor_board**: African Wild Dog (R) |
+| 03:30 | **atracttion**: Copycat (N), Retired Egg ×4, Admin Abuse Egg ×8 | **snyyyp**: Copycat (NR) |
+| 03:30 | **Inganta07**: Fly-A-Pet Potion, Ride-A-Pet Potion, Count Slothula | **Shebby7771**: Unicorn (N) |
+| 03:30 | **GuiltyHeart_4**: Copycat (MFR), Dango Penguins (MFR) | **Fourcast008**: Diamond Amazon (MFR) |
+| 03:30 | **nami7870**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
+| 03:30 | **lkmsdfw**: Ride-A-Pet Potion ×2 | **L_person21**: Pumpkin Carriage |
+| 03:30 | **dsiX35**: Ride-A-Pet Potion | **fenekitfixismymain**: Axolotl (R) |
+| 03:30 | **Arnoud_08**: Blue Dog (NFR), Munchkin Cat (NFR), Angel Wings | **calampianojames**: Haetyphoon (MFR) |
+| 03:30 | **megasupper_profi**: Turtle (FR), Kitty Biscuit ×4, Ride-A-Pet Potion | **Kc_siris**: Cabbit (FR) |
+| 03:30 | **jess222091**: Siamese Cat (NFR) | **Xseji_js**: Frost Unicorn (NFR) |
+| 03:30 | **RealVeronnisaa**: Basic Egg ×16 | **Catyuushy**: Retired Egg ×10 |
+| 03:30 | **admtradeonly**: Arctic Fox (R) | **XxLowkey_KenixX**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
+| 03:30 | **RyukkHolder**: Dalmatian (FR) ×2 | **1Shiikigamii6**: Haetae (FR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
