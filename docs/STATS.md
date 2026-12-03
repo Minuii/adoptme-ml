@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 05:46 UTC by the scrape workflow._
+_Updated 2026-12-03 05:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 05:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 84,298 | 2026-12-03T05:45 |
-| elve | 23 | 98,703 | 2026-12-03T05:46 |
+| amvgg | 23 | 84,760 | 2026-12-03T05:55 |
+| elve | 23 | 99,395 | 2026-12-03T05:55 |
 
-## AMVGG completed trades: 101,777 total
+## AMVGG completed trades: 101,794 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 714 |
+| 2026-12-03 | 731 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 05:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:41 | **heartxiaojun**: Munchkin Cat (MFR), Honey Badger (MFR), Unicorn Ducky (M), Bready Necklace, Fly-A-Pet Potion | **theseller63**: Fairy Bat Dragon (MFR) |
-| 05:41 | **NoCakeXD**: Fly-A-Pet Potion ×9 | **BreadPlayz20**: Copycat (N) |
-| 05:41 | **pinky_96702**: Firefly (MFR) | **Dobbyplok**: Toy Monkey (MFR) |
-| 05:41 | **bolzani001111**: Flash Weasel ×16 | **salchipapa_2649**: Hedgehog (FR) |
-| 05:41 | **2illiberal**: Chocolate Chip Bat Dragon (FR) | **manuaxolotyorignl**: Kangaroo (NFR) |
-| 05:41 | **lyydhjd**: Skunk (M), Dango Penguins (N), Dragonfruit Fox (NR), Leopard Cat (M), Glacier Kitsune (R) | **chxrl_ott3**: Chocolate Chip Bat Dragon (FR) |
-| 05:41 | **k1s0k11**: Fly-A-Pet Potion, Shetland Pony White | **kiselkalala**: Ride-A-Pet Potion ×2 |
-| 05:41 | **mhmmbrooke**: Peppermint Penguin | **Chxssxn**: Lion Cub (NR) |
-| 05:41 | **k1s0k11**: Ride-A-Pet Potion | **9Bunny6498**: Crystal Egg ×18 |
-| 05:41 | **9Bunny6498**: Chihuahua ×5 | **tarrace_house**: Ride-A-Pet Potion |
-| 05:41 | **lovelyenvelopesz**: Cryptid (NR) | **Mimismila8**: Balloon Unicorn (FR), Rainbow Maker |
-| 05:41 | **Cinzsins**: Arctic Reindeer (FR) | **MILK_666997**: Turtle (NFR) |
-| 05:41 | **kaylamicmi**: Fairy Bat Dragon (FR) | **bolzani001111**: Flash Weasel ×5 |
-| 05:41 | **is_Hector**: Fairy Bat Dragon (MFR) | **nikiph9w**: Balloon Unicorn (FR) |
-| 05:41 | **w3rtvv**: Ride-A-Pet Potion | **9Bunny6498**: Crystal Egg ×18 |
+| 05:50 | **realgeibot**: Dalmatian (FR), Dango Penguins (NR) | **Aidemi57**: Strawberry Shortcake Bat Dragon (FR) ×2 |
+| 05:50 | **minusponda**: Christmas Pudding Pup (MFR), Fairy Bat Dragon (FR), Ride-A-Pet Potion, Bready Necklace | **YakarKizBanuu**: Blazing Lion (FR) |
+| 05:50 | **ghostlynautilus**: Dango Penguins ×9 | **Orphixia**: Unicorn (MFR), Toaster Hat |
+| 05:50 | **V1XM01**: Clownfish (M) | **ChouXLori**: Clover Cow (M) |
+| 05:50 | **0FILIP08**: Crystal Egg ×18 | **Orphixia**: Ride-A-Pet Potion ×2 |
+| 05:50 | **derajsydjxjs**: Crystal Egg ×18 | **Orphixia**: Fly-A-Pet Potion |
+| 05:50 | **Terranese**: Fly-A-Pet Potion, Ride-A-Pet Potion | **klee3616**: Velocirooster |
+| 05:50 | **dollhomestead**: Candicorn (NFR), Dalmatian (FR), Spring Bunny Nose, Pink Cat Ear Headphones | **forever_summerxx**: Mini Pig (NFR) |
+| 05:50 | **camiilita_7w7**: Turtle (R), Chocolate Chip Bat Dragon Backpack | **flonn_2013**: Siamese Cat (R), Skele-Rex (NFR) |
+| 05:50 | **TwistedK1tty**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion | **brhs088**: Turtle (FR) |
+| 05:50 | **Cinzsins**: Arctic Reindeer (FR) | **wuwuheeh1**: Turtle (NFR) |
+| 05:50 | **Honeyloveyou78**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×6, Boohoo (M) | **Starry_Gazin**: Arctic Reindeer (FR) |
+| 05:50 | **Manggo_Pie40**: Kangaroo (FR) | **mamabirdkiller**: Ride-A-Pet Potion ×17 |
+| 05:50 | **catvlq**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Sebbtttx**: Schoolhouse Home |
+| 05:50 | **191919y2**: Ghostly Cat (FR), Ancient Dragon, Diamond Dragon, Purrowl | **UitrorRen97**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
