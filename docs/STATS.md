@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 16:41 UTC by the scrape workflow._
+_Updated 2026-12-03 16:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 16:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 115,218 | 2026-12-03T16:41 |
-| elve | 23 | 133,975 | 2026-12-03T16:40 |
+| amvgg | 23 | 115,483 | 2026-12-03T16:45 |
+| elve | 23 | 134,024 | 2026-12-03T16:46 |
 
-## AMVGG completed trades: 103,687 total
+## AMVGG completed trades: 103,701 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 2,624 |
+| 2026-12-03 | 2,638 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 16:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 16:45 | **22medaa**: Moose Calf | **cheesecakelover47890**: Golden Lettuce, Well, Actually Walrus Sticker, Round Fallow Deer Sticker |
+| 16:45 | **AnitaGame08**: Pain au Chat (M) | **hanb3ki**: Fly-A-Pet Potion ×3 |
+| 16:45 | **Butyeli**: Evil Unicorn (FR), Turtle (FR) | **PRODAZA_STARPETS**: Candicorn (MFR) |
+| 16:45 | **chapa4ka579**: Pain au Chat ×4 | **Shara_xxS**: Ride-A-Pet Potion |
+| 16:45 | **JustMeYito**: Alley Cat (MFR) ×2, Alley Cat (NR), Snowball Pet (MFR), S'mores Raccoon (MR), Skelicorn (M) | **adoptmegolden93**: African Wild Dog (FR), Ride-A-Pet Potion ×2 |
+| 16:45 | **Tuti89975**: Pig (FR), Pig (R), Pig, Ride-A-Pet Potion ×6 | **luvyerh**: Cow (FR) |
+| 16:45 | **t0tengraber**: Pet Handler Pro Certificate | **Fanat_Doda20**: Fly-A-Pet Potion |
+| 16:45 | **i_slaybruh**: Goose (R), Peppermint Penguin (FR), Flamingo (FR), 2022 Birthday Cake, Arctic Fox (FR) | **CrazyTrKerem54**: Cryptid (FR) |
+| 16:45 | **DioBrando_pidr**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3, Gemstone Egg | **Goodnews2013**: Arctic Fox (FR) |
+| 16:45 | **Vika_Milaha9**: Zombie Wolf (MFR) | **lalasocute_12**: Fairy Bat Dragon |
+| 16:45 | **Gamerqueen1255**: Haetyphoon ×7 | **Ernozil**: French Bulldog (MFR), Rain Cloud Hat, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 16:45 | **Ernozil**: Owlbear (MFR) | **Amvggtrad3r**: Haetyphoon ×16 |
+| 16:45 | **torivfr**: Zombie Wolf | **CheeseThePug2**: Singularity Beetle (N), Jumping Spider (N), Unicorn Ducky (N) |
+| 16:45 | **Cherry_25053**: Shark Puppy | **abdjolianabd1**: Munchkin Cat |
 | 16:41 | **kurokchka**: Strawberry Tortle (FR) | **Kdksjdjskwme**: Frost Unicorn (FR), Ride-A-Pet Potion |
-| 16:41 | **THOLING1232**: Dalmatian (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Christmas Pudding Pup (R) | **di44ri**: Cow (FR) ×2 |
-| 16:41 | **LATAloKPO**: Evil Unicorn (NFR), Strawberry Shortcake Bat Dragon (NFR), Arctic Reindeer (FR), Fairy Bat Dragon (FR), Puffin (NFR), Great Pyrenees (MFR) | **ADMTRADING72**: Hot Doggo (MFR) |
-| 16:41 | **CMETAHKA_13535**: Unicorn (MFR), Pupcake (MFR) | **pjpjash**: Turtle (R) |
-| 16:41 | **cxar_25**: Fly-A-Pet Potion ×8 | **Psychokiller204**: Albino Monkey (FR) |
-| 16:41 | **notAvaParker**: Winged Tiger (MFR), Candy Hare (MFR), Matcha Cat, Ride-A-Pet Potion | **JasperCJ161**: Tortuga de la Isla (MFR), Haetyphoon (MFR) |
-| 16:41 | **dff590**: Dragonfruit Fox (R), Fly-A-Pet Potion ×4 | **CantLoginaa**: Pig (FR) |
-| 16:41 | **Lumina20265**: Ride-A-Pet Potion | **K5R9M**: Crystal Egg ×18 |
-| 16:41 | **AL1C3W0RLDD**: Dalmatian (R) | **Lizyn4kaa**: Fairy Bat Dragon (FR), Kangaroo (FR), Dragonfruit Fox (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion, Pet Handler Pro Certificate, Caramelgeist (M), Chihuahua ×2, Golden Unicorn, Pro Ghost Blaster, Classic Trade Stand, Canine Cruiser, Bready Necklace, Wizard Caravan |
-| 16:41 | **Puppylover227331**: Swan | **Myobap**: Fly-A-Pet Potion |
-| 16:41 | **DrendyRobLox**: Stray Cat Dragon ×8 | **Bunny_189659**: Ride-A-Pet Potion |
-| 16:41 | **ReadyWest**: Maine Coon (N) | **Bunny_189659**: Ride-A-Pet Potion ×2 |
-| 16:41 | **Amy_LazyMaybe**: Ground Sloth (MR), Waffle Wyrm (M), Alicorn, Purrowl | **FA11THx**: Jester Dragon |
-| 16:41 | **0bjectl3x**: Hooray Pink Mega Neon Paint | **mgodson6**: Amethyst Skies Mega Neon Paint |
-| 16:41 | **jrlap53**: Shrew (NR), Brown Bear (R) | **12ksxmplyii**: Turtle (FR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
