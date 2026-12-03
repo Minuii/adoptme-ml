@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 07:25 UTC by the scrape workflow._
+_Updated 2026-12-03 07:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 07:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 88,294 | 2026-12-03T07:25 |
-| elve | 23 | 103,709 | 2026-12-03T07:25 |
+| amvgg | 23 | 88,501 | 2026-12-03T07:30 |
+| elve | 23 | 103,771 | 2026-12-03T07:31 |
 
-## AMVGG completed trades: 101,962 total
+## AMVGG completed trades: 101,977 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 899 |
+| 2026-12-03 | 914 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 07:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:20 | **mewcorex**: Biodome Home | **sanya281228**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 07:20 | **happyboy_car**: Owl (FR), Evil Unicorn (FR), Hooray | **bob4_boy**: Strawberry Tortle (MFR) |
-| 07:20 | **SirPaulMcCartney4**: Candicorn | **ChillerTyr**: Ride-A-Pet Potion ×15 |
-| 07:20 | **Meff_10100**: Sweetheart Rat (FR) | **i111kwm**: Ride-A-Pet Potion |
-| 07:20 | **nastia7845lover**: Fairy Bat Dragon (FR) | **Bajjajajajkdks**: Dango Penguins ×13 |
-| 07:20 | **StinkyNadine**: Yeti, Armadillo (N) | **l0v3_k1raa4**: Binturong |
-| 07:20 | **Ilovdsonics**: Christmas Spirit (N), White Chef Hat, Pupcicle, Science Hat | **esther3lla**: Fly-A-Pet Potion |
-| 07:11 | **AMINO4KA7U**: Dango Penguins ×3 | **natfrmct**: Rainbow Dragon (FR), Kitty Bat (NFR) |
-| 07:11 | **Vernite_chat0**: Ride-A-Pet Potion ×2 | **CAXAPOK_1122332**: Turkey (FR) |
-| 07:11 | **bolzani001111**: Haetyphoon ×8 | **stars4zep**: Chocolate Chip Bat Dragon (FR) |
-| 07:11 | **kawaiMiku11**: Black Kite, Lunar White Tiger, Red Crowned Crane, Sasquatch, Ermine, Gecko Ducky (N), Electric Hornet, Woodpecker, Arctic Tern, Persian Cat, Gold Mahi Mahi | **Cookie_lover13232**: Ride-A-Pet Potion |
-| 07:11 | **Marwani_lol**: Christmas Pudding Pup (MFR), Royal Corgi (MFR), Yule Log Dog (MFR), Harp Seal (M), French Bulldog (M), Royal Corgi (N) | **idontknowman981**: Owl (FR) |
-| 07:11 | **Herlyss08**: Mecha R4BBIT, Black Kite | **x4AEM**: Chocolate Dutch Guinea Pig |
-| 07:11 | **looperhole2**: Balloon Unicorn (FR) ×3, Giant Panda (FR), Pink Cat (R), Spring Bunny Hood, Fly-A-Pet Potion, Ride-A-Pet Potion | **disapp6ar**: Giraffe (FR), Goose (MFR) |
-| 07:11 | **WhinyBuny**: Hooray Pink Mega Neon Paint, Blue Cat Ear Headphones, Mrs. Whiskerpips (N) | **Itz_CoffeeMochi**: Fly-A-Pet Potion |
+| 07:30 | **Kartkiirus**: Groundhog (MFR) | **unapologetic0_o**: Polar Bear (MFR), Mule (MFR) |
+| 07:30 | **Ilovdsonics**: Werewolf (FR), Velocirooster (R), Pancake Stack | **archie_290**: Fairy Bat Dragon (FR) |
+| 07:30 | **UitrorRen97**: Ride-A-Pet Potion ×4 | **SAS7225**: Unicorn ×4 |
+| 07:30 | **Ilovdsonics**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **ihaveacrushk02**: Cow (FR) |
+| 07:30 | **SprayzXDD1**: Unicorn | **Cindy_overhere0205**: Ride-A-Pet Potion |
+| 07:30 | **worthsneak**: Undead Jousting Horse (FR), Honey Badger (NR), Alpaca, Goose (FR), Hot Doggo (R) | **x4AEM**: Balloon Unicorn (FR) |
+| 07:30 | **NotGreatParrot**: Evil Unicorn (FR), Hedgehog (FR), Goldhorn (NFR) | **lina200r**: Parrot (FR) |
+| 07:30 | **kawaiMiku11**: Admin Vision Cap | **MorpekoMuncher**: Ride-A-Pet Potion |
+| 07:30 | **adoptrade12**: Ermine (N), Rubber Ducky (M), Burger Bear (R) | **kisiduff**: Fly-A-Pet Potion |
+| 07:30 | **reysabrita**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **adoptrade12**: Pig (FR) |
+| 07:30 | **simplyr0saa**: Rain Cloud Hat, Cockroach (MR) | **hell00kittyy0000**: 2022 Birthday Cupcake Shoes |
+| 07:30 | **littlefelonies**: Squid (N), Pain au Chat (N) | **bloodwolfcub**: Pet Handler Pro Certificate ×2 |
+| 07:30 | **acexhello100**: Zombie Chick (MR) | **AndresPatato**: Ride-A-Pet Potion ×3 |
+| 07:30 | **TherealTanzia**: Frostbite Bear (FR) | **escupirv**: Mini Schnauzer (M) |
+| 07:30 | **Crystal_xyts**: Alicorn (R) | **UnicornKitycorns**: Chihuahua |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
