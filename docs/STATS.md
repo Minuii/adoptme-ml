@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 15:11 UTC by the scrape workflow._
+_Updated 2026-12-03 15:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 15:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 109,765 | 2026-12-03T15:11 |
-| elve | 23 | 128,420 | 2026-12-03T15:10 |
+| amvgg | 23 | 110,027 | 2026-12-03T15:15 |
+| elve | 23 | 128,450 | 2026-12-03T15:16 |
 
-## AMVGG completed trades: 103,347 total
+## AMVGG completed trades: 103,370 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 2,284 |
+| 2026-12-03 | 2,307 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 15:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:11 | **PARAZITKA14888**: Spring Bunny Nose | **stasplay9074**: Hare |
-| 15:11 | **jayden190614**: Crocodile (NFR) | **Moon_Cloud609859**: Strawberry Shortcake Bat Dragon (FR) |
-| 15:11 | **Katya_1922**: Undead Jousting Horse (R) | **stargerthings_fan198**: Peppermint Penguin (FR), Ride-A-Pet Potion |
-| 15:11 | **MckDull**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
-| 15:11 | **Jorge4985**: Border Collie (R) | **Strawwbry_bb**: Ice Cream Hermit Crab (N), Dancing Dragon (R), Rainbow Dragon (FR) |
-| 15:11 | **Gabo_XD202**: Ride-A-Pet Potion, Count Slothula | **Bunny_101767**: Chef Gorilla |
-| 15:11 | **BoisCrossing**: Sushi Penguin | **daran_waren**: Cherry Blossom Flower Sticker ×17, Soulfire Animated Sticker |
-| 15:11 | **SOFIA_HAN7**: Sweetheart Rat (MFR) | **LisaRuby2**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion |
-| 15:11 | **Iiiii_vvvvv1**: Turtle (FR) | **gh0sty_life0**: Strawberry Tortle (FR) |
-| 15:11 | **Polina0_queen9**: Turtle (FR) ×4, Llama (R), Pet Handler Pro Certificate, Ride-A-Pet Potion | **AnimeQDHHH1**: Evil Unicorn (FR) |
-| 15:11 | **adoptrade12**: Copycat (NR), Ride-A-Pet Potion | **katya165858**: Candyfloss Chick (FR) |
-| 15:11 | **Elwanizk**: Hooray, Pain au Chat, Chihuahua | **Zutory_BestSimp**: Ride-A-Pet Potion |
-| 15:11 | **Dian_Babybunny**: Fairy Bat Dragon (FR), Turtle (NFR), Turtle (FR), Unicorn (FR) | **fara_garant**: Evil Unicorn (FR) |
-| 15:11 | **PixiePawsTrade**: Strawberry Tortle ×2 | **XKR1ST1NAxxx**: Strawberry Shortcake Bat Dragon (FR) |
-| 15:11 | **Xxxxashhhh**: Pet Handler Pro Certificate ×16 | **KENMMA_1016**: Cow (FR) |
+| 15:15 | **regina_12z**: Fly-A-Pet Potion | **tdhdhshjeh**: Snow Owl (FR) |
+| 15:15 | **EmeraIdEire**: Unicorn (MFR), Latte Kitsune (R), Kitty Bat (NR), Ride-A-Pet Potion | **aumanpu**: Kangaroo (FR) |
+| 15:15 | **LightningCheetah2451**: English Sheepdog, Chick | **kiril_8123**: Ride-A-Pet Potion |
+| 15:15 | **228_AUDITOR66**: Watery Wings, Purple & Green Beads, Yellow Designer Backpack, Chick Backpack, Fantastical Wings, Postie Van, Stocked Santa Sleigh, Festive Wagon | **kiril_8123**: Ride-A-Pet Potion |
+| 15:15 | **MITKOVX**: Goose (FR), Jellyfish (NFR), Cow (FR) ×2, Peppermint Penguin (FR) ×2, Thinking Hat | **Callebbuchila**: Owl (FR) |
+| 15:15 | **Inezrx**: Cryptid (FR) ×2 | **ruinedbleeded**: Crow (FR), Werewolf (NR), Nessie (FR), Cupid Dragon (R), Fly-A-Pet Potion |
+| 15:15 | **elvifae**: Sushi Penguin | **9zllmm**: Pupcicle ×2 |
+| 15:15 | **snowdrift18**: Christmas Pudding Pup | **CMETANKA_H24**: Tri-horned Treehopper (R) |
+| 15:15 | **awwweyui**: Hooray | **mimimusasusu**: Ride-A-Pet Potion |
+| 15:15 | **wave2enzo**: Unicorn (MFR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2, Chocolate Dutch Guinea Pig | **Trumba95**: Fairy Bat Dragon (FR) |
+| 15:15 | **lilmlp**: Ride-A-Pet Potion ×10 | **Clounifesob**: Munchkin Cat |
+| 15:15 | **Milasf41**: Chocolate Chip Bat Dragon (FR) | **FurryMangle8783**: Cow (FR) |
+| 15:15 | **VvK1e**: Fly-A-Pet Potion | **TEODOR_FUR**: Lamb (R) |
+| 15:15 | **wrixcte**: Tegu (M), Garden Snake (M), California Condor (M) | **chebiakk**: Fly-A-Pet Potion |
+| 15:15 | **xxBrooke_Pinkxx**: Chocolate Chip Bat Dragon (FR), Arctic Fox (FR), Burger Bear (MR), Copycat, Sloth (MR) | **gag_gaag**: Dalmatian (FR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
