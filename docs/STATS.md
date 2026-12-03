@@ -1,20 +1,20 @@
 # Collected data
 
-_Updated 2026-12-03 16:11 UTC by the scrape workflow._
+_Updated 2026-12-03 16:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 37 | 2026-11-11T1036Z | 2026-12-03T0215Z |
-| amvgg | 89 | 2026-11-11T1036Z | 2026-12-02T1816Z |
+| amvgg | 90 | 2026-11-11T1036Z | 2026-12-03T1616Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 113,206 | 2026-12-03T16:11 |
-| elve | 23 | 132,035 | 2026-12-03T16:10 |
+| amvgg | 23 | 113,471 | 2026-12-03T16:15 |
+| elve | 23 | 132,054 | 2026-12-03T16:15 |
 
 ## AMVGG completed trades: 103,561 total
 
@@ -75,22 +75,22 @@ _Updated 2026-12-03 16:11 UTC by the scrape workflow._
 | 2026-12-03 01:13 | Orchid Butterfly | neon fly ride | 428 | 425 |
 | 2026-12-03 01:13 | Orchid Butterfly | default fly ride | 112 | 110 |
 
-## AMVGG value changes: 8,588 since 2026-06-02
+## AMVGG value changes: 8,617 since 2026-06-02
 
 | When (UTC) | Item | Changes |
 |---|---|---|
-| 2026-12-02 15:52 | Rainbow Maker | Item 0.41 → 0.415 |
-| 2026-12-02 15:52 | Tortoiseshell Guinea Pig | Regular 0.0925 → 0.0875, Neon 0.37 → 0.35, Mega 1.5 → 1.425 |
-| 2026-12-02 15:45 | African Wild Dog | Regular 0.97 → 0.98, Neon 3.425 → 3.45 |
-| 2026-12-02 15:44 | Balloon Unicorn | Regular 1.115 → 1.14, Neon 3.76 → 3.82 |
-| 2026-12-02 15:39 | Cryptid | Regular 0.66 → 0.685, Neon 1.56 → 1.6, Mega 5.7 → 5.775, Mega demand Medium → High |
-| 2026-12-02 15:35 | Royal Mistletroll | Regular 0.1275 → 0.12, Neon 0.51 → 0.485, Mega 2.05 → 1.95 |
-| 2026-12-02 15:35 | Frost Unicorn | Neon 0.4 → 0.38, Mega 1.575 → 1.5 |
-| 2026-12-02 15:34 | Yule Log Dog | Regular 0.0135 → 0.013, Neon 0.055 → 0.0525, Mega 0.22 → 0.21 |
-| 2026-12-02 15:33 | Owlbear | Regular 0.035 → 0.0355, Neon 0.14 → 0.1425, Mega 0.56 → 0.57 |
-| 2026-12-02 15:33 | Fallow Deer | Regular 0.035 → 0.0355, Neon 0.135 → 0.1375, Mega 0.54 → 0.55 |
-| 2026-12-02 15:32 | Peppermint Penguin | Mega 2.55 → 2.525 |
-| 2026-12-02 15:32 | Hot Doggo | Mega 2.55 → 2.5 |
-| 2026-12-02 15:30 | Christmas Pudding Pup | Regular 0.045 → 0.044, Neon 0.16 → 0.1525, Mega 0.64 → 0.61 |
-| 2026-12-02 15:29 | Puffin | Regular 0.0365 → 0.0355, Neon 0.1475 → 0.1425, Mega 0.59 → 0.57 |
-| 2026-12-02 15:29 | Matcha Cat | Regular 0.0485 → 0.0475, Neon 0.195 → 0.19, Mega 0.78 → 0.76 |
+| 2026-12-03 16:07 | Rainbow Maker | Item 0.415 → 0.42 |
+| 2026-12-03 16:03 | African Wild Dog | Regular 0.98 → 0.99, Neon 3.45 → 3.47 |
+| 2026-12-03 16:03 | Balloon Unicorn | Regular 1.14 → 1.165, Neon 3.82 → 3.88 |
+| 2026-12-03 15:59 | Puffin | Regular 0.0355 → 0.035, Neon 0.1425 → 0.14, Mega 0.57 → 0.56 |
+| 2026-12-03 15:58 | Velocirooster | Regular 0.039 → 0.0385, Neon 0.1575 → 0.155, Mega 0.63 → 0.62 |
+| 2026-12-03 15:56 | Cryptid | Regular 0.685 → 0.71, Neon 1.6 → 1.65, Mega 5.775 → 5.875 |
+| 2026-12-03 15:53 | Peppermint Penguin | Mega 2.525 → 2.5 |
+| 2026-12-03 15:53 | Hot Doggo | Mega 2.5 → 2.475 |
+| 2026-12-03 15:51 | Tio De Nadal | Regular 0.0825 → 0.0775, Neon 0.335 → 0.315, Mega 1.35 → 1.275 |
+| 2026-12-03 15:50 | Tortoiseshell Guinea Pig | Regular 0.0875 → 0.08, Neon 0.35 → 0.32, Mega 1.425 → 1.3 |
+| 2026-12-03 15:48 | Royal Mistletroll | Regular 0.12 → 0.1175, Neon 0.485 → 0.47, Mega 1.95 → 1.9 |
+| 2026-12-03 15:47 | Arctic Dusk Dragon | Neon 0.115 → 0.1125, Mega 0.44 → 0.43 |
+| 2026-12-03 15:44 | Amethyst Penguin | Regular 0.69 → 0.66, Neon 2.8 → 2.675, Mega 11.5 → 10.9 |
+| 2026-12-03 15:43 | Frostbite Bear | Regular 0.11 → 0.105, Neon 0.4 → 0.39, Mega 1.575 → 1.525 |
+| 2026-12-03 15:42 | Frost Unicorn | Regular 0.14 → 0.135, Neon 0.38 → 0.36, Mega 1.5 → 1.425 |
