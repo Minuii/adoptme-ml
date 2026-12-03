@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 17:26 UTC by the scrape workflow._
+_Updated 2026-12-03 17:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 17:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 117,938 | 2026-12-03T17:25 |
-| elve | 23 | 136,585 | 2026-12-03T17:25 |
+| amvgg | 23 | 118,257 | 2026-12-03T17:30 |
+| elve | 23 | 136,662 | 2026-12-03T17:31 |
 
-## AMVGG completed trades: 103,848 total
+## AMVGG completed trades: 103,894 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 2,785 |
+| 2026-12-03 | 2,831 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 17:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:25 | **1w1kulka1w1**: Sugar Glider (FR), Sugar Glider (R), Sugar Glider, Unicorn Horn ×2, Tiny Wings, Tree Kangaroo (NR), Rain Cloud Hat, Propeller Hat, Banana Hat | **ixslzz**: Crow |
-| 17:25 | **bolzani001111**: Haetyphoon ×10 | **queenyelii_22**: Arctic Reindeer (FR) |
-| 17:25 | **itsnottt_mexx**: Paint Sealer ×4, Halloween Slime Mega Neon Paint | **Speeddrawaccaount2**: Ride-A-Pet Potion |
-| 17:25 | **zznlix127**: Mini Pig (FR) | **Iriziko**: Munchkin Cat (NR), Koi Carp (M), Ride-A-Pet Potion ×2 |
-| 17:25 | **Kvas_028473**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion | **qsnmnn**: Candicorn (R) |
-| 17:25 | **MEMEelgatito**: Farm Egg, Copycat, Crescent Moon Car, Ride-A-Pet Potion, Pet Handler Pro Certificate | **R2tti**: Copycat (MFR) |
-| 17:25 | **umaicitian**: Turtle (R), Candicorn (R), Cozy Cabin, Toyshop House, Biodome Home, Skele-Rex (FR), Sea Skeleton Panda (NR), Gemstone Egg, Gingerbread Mansion | **dasha_1612008**: Arctic Reindeer (FR) |
-| 17:25 | **sweetiestbunnie**: Dragonfruit Fox (MFR) | **lmao_fyp**: Ram (MFR), Water Rabbit (MFR) |
-| 17:25 | **it_isMushu**: Retired Egg ×18 | **esther3lla**: Burger Bear |
-| 17:25 | **sunday0_01**: Angus Bull (MR) | **vkav00**: Ride-A-Pet Potion ×5 |
-| 17:25 | **realuseris_sh191125**: Frost Unicorn (MFR), Giant Blue Scarab (N), Koala (N) | **prorabik_krytou**: Dango Penguins (MFR), Latte Kitsune (MFR), Ice Cream Hermit Crab (MFR), Flaming Fox (NFR), Pink Cat (FR), Toaster Hat, Christmas Pudding Pup (FR), Tri-horned Treehopper, Velocirooster, Ranger Beaver (NFR), Royal Corgi (FR), 2022 Birthday Party Horn |
-| 17:25 | **sonyaxxvc**: Ride-A-Pet Potion | **itsnottt_mexx**: Paint Sealer ×18 |
-| 17:25 | **Imanotstars**: Alicorn (N), Golden Unicorn (N) | **Hey_Dant123**: Ride-A-Pet Potion |
-| 17:25 | **saturnestee**: Cabbit (MFR), Moose Calf (MFR) | **besttielover**: Peppermint Penguin (MFR) |
-| 17:25 | **WalkingOnWater_Hynjn**: Tilcayo | **67hvttestchip**: Christmas Pudding Pup (N) |
+| 17:30 | **xDxvil777**: Neon White Scooter, Spring Bunny Feet | **sunday0_01**: Ride-A-Pet Potion ×4 |
+| 17:30 | **svtoruuz**: Chocolate Dutch Guinea Pig (MFR), White Sand Dollar (MFR), Golden Penguin (MFR) | **Sandy_56780**: Munchkin Cat (MFR) |
+| 17:30 | **Esikiiomuru**: Mini Pig (FR), Peppermint Penguin (FR), Siamese Cat (FR), Phantom Dragon (R), Haetyphoon | **sc3n31k1d**: Cryptid (FR) |
+| 17:30 | **chapa4ka579**: Canadian Goose ×3 | **diiorrvi**: Ride-A-Pet Potion |
+| 17:30 | **SiIver_Spec**: Cerberus (NFR), Cactus Friend (NR), Velocirooster | **Halaaa7397**: Candicorn (R) |
+| 17:30 | **fabilikesyoux**: Goth Shoes, Spring Bunny Feet, Chocolate Dutch Guinea Pig | **meowieboogie**: Harp Seal (N) |
+| 17:30 | **55lvr**: Ride-A-Pet Potion | **Cowa_437**: Heart Bow, Star Sunglasses, Eaten Donut |
+| 17:30 | **userfin3**: Castle Hermit Crab ×4, Bloodhound | **dianka_roblox0**: Castle Hermit Crab (N) |
+| 17:30 | **D3ATH5521**: Goldhorn (R) | **n0fxxl1ngs**: Ride-A-Pet Potion |
+| 17:30 | **SaGEEVerlY1912**: Unicorn | **hello_511x**: Ride-A-Pet Potion |
+| 17:30 | **Camthemm**: Owl (FR), Candy Cannon, Farm Egg | **jellyfish1248396**: Frost Dragon (NFR) |
+| 17:30 | **girl_scouts192**: Parrot (FR), Chocolate Dutch Guinea Pig (NFR) | **Cloudyxxvibezzz545**: Strawberry Shortcake Bat Dragon (FR) ×5 |
+| 17:30 | **AL1C3W0RLDD**: Fly-A-Pet Potion ×11, Pet Handler Pro Certificate, Ride-A-Pet Potion | **MoS0salKaaa_66**: Turtle (FR) |
+| 17:30 | **as3r4phsz**: Field Mouse (MFR), Polar Bear (MFR) ×2, Raccoon (MFR) | **kaibodydump**: Bush Elephant (MFR) |
+| 17:30 | **cattastic12321**: Jousting Horse (R), Scarebear (R) | **HeizolRetri**: Haetyphoon |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
