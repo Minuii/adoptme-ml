@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 02:56 UTC by the scrape workflow._
+_Updated 2026-12-03 03:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 02:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 77,994 | 2026-12-03T02:55 |
-| elve | 23 | 90,314 | 2026-12-03T02:55 |
+| amvgg | 23 | 78,164 | 2026-12-03T03:00 |
+| elve | 23 | 90,382 | 2026-12-03T03:01 |
 
-## AMVGG completed trades: 101,457 total
+## AMVGG completed trades: 101,465 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 394 |
+| 2026-12-03 | 402 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,6 +39,14 @@ _Updated 2026-12-03 02:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:00 | **Local_bacon026**: Ride-A-Pet Potion | **pretty_corpsed**: Bakeneko (M) |
+| 03:00 | **bab0chkaaa**: Strawberry Tortle, Ride-A-Pet Potion | **dopssssssssssssssss**: Arctic Fox (NFR) |
+| 03:00 | **ghostaIsz**: Strawberry Tortle (NFR), Pet Handler Pro Certificate ×2 | **Floraheartzu**: Sugar Glider (NFR), Border Collie (R) |
+| 03:00 | **venomnevoo**: Border Collie (MFR) | **TANSKlN**: Peppermint Penguin (NFR), Mini Pig (FR) |
+| 03:00 | **Luna_SanUwuUvu**: Peppermint Penguin (R), Fly-A-Pet Potion | **AngelKattyOwO**: Alpaca (FR) |
+| 03:00 | **thekyiomst**: Winter Fawn (MR), Angus Calf (M), Gold Mahi Mahi (M), Rat (N) | **zfjsfitst55**: Sweetheart Rat (M) |
+| 03:00 | **TradeMehOnMahMain**: Lava Dragon (NFR) | **T_TheJester**: Frost Phoenix (NFR) |
+| 03:00 | **noemihgvgv**: Retired Egg ×16, Crystal Egg ×2 | **C4K3YK1TTEN**: Paint Sealer, Santa's Bow, Yellow Designer Backpack, Dragonfly |
 | 02:55 | **Culimundimulo**: Chocolate Chip Bat Dragon Backpack | **Niaelinor1**: Ride-A-Pet Potion |
 | 02:55 | **billyjeansnotmyluver**: Chocolate Dutch Guinea Pig (NR), Swan (N) | **vikwpy**: Border Collie (R) |
 | 02:55 | **realgeibot**: Tilcayo (FR), Candicorn (NFR) | **Lozzza030**: Dalmatian (FR) |
@@ -46,14 +54,6 @@ _Updated 2026-12-03 02:56 UTC by the scrape workflow._
 | 02:55 | **tradingg_account**: Fly-A-Pet Potion | **fromzerotoarcticfox**: Pet Handler Pro Certificate |
 | 02:55 | **Marilynbrandt662**: Cryptid (FR), Shark Puppy (MFR), Midnight Dragon (NFR), Fly-A-Pet Potion | **kaylamicmi**: Frost Dragon (FR) |
 | 02:55 | **noname777skibidi**: Dragonfruit Fox (NFR), Arctic Fox, Sushi Penguin ×2 | **Mikeoten0923**: Strawberry Tortle |
-| 02:55 | **elproXD_7v7**: Kiwi Kiwi ×4 | **Y20F2**: Ride-A-Pet Potion ×2 |
-| 02:55 | **isabella68078**: Frost Dragon (FR), Grim Dragon (NFR) | **nikolasitobbe**: Cabbit (MFR) |
-| 02:55 | **Inganta07**: Ride-A-Pet Potion | **BR4Y4N1027**: Puffer Fish |
-| 02:55 | **angelinagggcbh**: Ice Cube (N) ×2, Pink Dog (N) | **Cat_gun18**: Ride-A-Pet Potion |
-| 02:55 | **xx_sunny2003**: Polar Bear, Count Slothula (N) | **Cat_gun18**: Ice Cream Cone Hat |
-| 02:55 | **rxsilverr**: Arctic Reindeer (FR) | **the_flopis**: Sugar Glider (FR) |
-| 02:55 | **Culimundimulo**: Jiggly Jerboa (N), Electric Hornet ×2, Rubber Ducky (N) ×2, Glormy Crab, Flying Fairy, Christmas Spirit, Flower Aura | **DrinklngMilk**: Ride-A-Pet Potion |
-| 02:55 | **gettingnewjeans**: Parrot (FR), Great Pyrenees (MR) | **roblox_user_8741108891**: Werewolf (MFR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
