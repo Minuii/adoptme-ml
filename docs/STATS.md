@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 18:46 UTC by the scrape workflow._
+_Updated 2026-12-03 18:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 18:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 123,120 | 2026-12-03T18:45 |
-| elve | 23 | 140,947 | 2026-12-03T18:46 |
+| amvgg | 23 | 123,779 | 2026-12-03T18:56 |
+| elve | 23 | 141,669 | 2026-12-03T18:55 |
 
-## AMVGG completed trades: 104,156 total
+## AMVGG completed trades: 104,222 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 3,093 |
+| 2026-12-03 | 3,159 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 18:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:41 | **Darmay_y**: Ride-A-Pet Potion ×6 | **Artemis63747**: Frost Fury (FR) |
-| 18:41 | **Milk_147017**: Pink Cat (NFR) | **piano29th**: 2022 Birthday Party Horn, Ice Cream Cone Hat, Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 18:41 | **fasfa0**: Three Blind Mice, Golden Unicorn, Golden Dragon, Ancient Dragon, Dragonfly, Toucan, Ginger Cat | **3FFEGREEG**: Ride-A-Pet Potion |
-| 18:41 | **kriiiisa4891**: Crystal Egg ×3 | **mysscat2020**: Paint Sealer ×2 |
-| 18:41 | **Nezuro_tyan**: Irish Water Spaniel (MFR), Jester Dragon (N), Peppermint Penguin, Black Springer Spaniel (NR) | **realuseris_sh191125**: Cow (FR), Ring-Tailed Lemur (NFR), Puffin (NR), Shark Puppy (NFR), Crocodile (NFR), Lamb (NR), Cheetah (NR), Arctic Fox (NFR) |
-| 18:41 | **asi_kurdin2010**: Pupcake ×2 | **Tigrlutim**: Ride-A-Pet Potion |
-| 18:41 | **kostia329068**: Pig (FR), Velocirooster, Ride-A-Pet Potion ×3 | **add1wxDDD**: Werewolf (R) |
-| 18:41 | **Ksusha_broooooo**: Hooray Pink Mega Neon Paint | **mcfloatp**: Halloween Slime Mega Neon Paint |
-| 18:41 | **Mimismila8**: Candyfloss Chick (NFR), Cow, Cow (FR), Spring Bunny Hood, Fly-A-Pet Potion | **XiuLi1234**: Giant Panda (FR) |
-| 18:41 | **EnricoB2008**: Shark Puppy (R), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×3 | **Sofya3285**: Turtle (FR) |
-| 18:41 | **Kipko_52**: Red Squirrel (MFR), Violet Butterfly (NR) | **Fix00_5**: Werewolf (FR) |
-| 18:41 | **starktyi**: Fly-A-Pet Potion | **Bebra_2265**: Pupcicle (N) |
-| 18:41 | **ssosena**: Clover Cow (MR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×11 | **adoptmel781**: Frost Unicorn (FR) |
-| 18:41 | **Aggr0berlin**: Icy Porcupine (M), Ice Golem, Indian Leopard (N) | **x4AEM**: Glacier Kitsune |
-| 18:41 | **scrossgirl**: Summer Walrus (N), Cute-A-Cabra (N) | **FuryMoon29021**: Pain au Chat ×6, Ice Cube |
+| 18:56 | **Jiji_sidi**: Reindeer (N) | **Mukomi1888**: Dragonfruit Fox, Great Pyrenees, Choccybunny Box |
+| 18:56 | **goodvibez_forlife**: Latte Kitsune (MFR), Swan (NFR), Snowball Pug (MR) | **DeDokUkraine_TOP**: Jousting Horse (MFR) |
+| 18:56 | **ScarsTacet**: Giraffe (R) | **Hailey_iwjs**: Parrot (R), Cabbit (NR), Mini Pig (R) ×2, Turtle (R), Cow (FR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
+| 18:56 | **ssceneury**: Red Dutch Guinea Pig (MFR), Chocolate Dutch Guinea Pig (MFR), 2022 Birthday Party Horn | **Joycline2013**: Alpaca (NFR) |
+| 18:56 | **Babielily1**: Cabbit (NFR), Unicorn Horn, Spring Bunny Hood | **zarmeowz**: Mini Pig (NFR) |
+| 18:56 | **StormRiderMax9**: Dango Penguins (MFR) | **zarmeowz**: Unicorn Horn, 2022 Birthday Party Hat |
+| 18:56 | **dimon221221332**: Kiwi Kiwi ×18 | **OOzzZz33**: Ride-A-Pet Potion ×10 |
+| 18:56 | **elproXD_7v7**: Ride-A-Pet Potion ×4 | **Anxlptori**: Arctic Dusk Dragon |
+| 18:56 | **Furryinreallaif**: Cryptid (NFR), Spring Bunny Hood, Ride-A-Pet Potion | **Brok3n_Clocks**: Strawberry Shortcake Bat Dragon (MFR) |
+| 18:56 | **realestfrfr7**: Toucan (M) ×7 | **Navilolp**: Ride-A-Pet Potion ×6 |
+| 18:56 | **maktraher5678**: Admin Vision Cap | **Lord_Ryleh**: Pet Handler Pro Certificate |
+| 18:56 | **Milk_147017**: Cherub Chipmunk (MR) | **LotusEr11**: Ride-A-Pet Potion |
+| 18:56 | **gorevqx**: Border Collie (R) | **xo1qn**: Snowball Pet (MFR) |
+| 18:51 | **Tyty81891**: Ride-A-Pet Potion | **K5R9M**: Crystal Egg ×18 |
+| 18:51 | **12emanuel07**: Ancient Dragon ×2, Alicorn | **Tottenhamnw**: Rubber Ducky Box ×9 |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
