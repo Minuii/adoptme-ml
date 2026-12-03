@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 12:01 UTC by the scrape workflow._
+_Updated 2026-12-03 12:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 12:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 99,844 | 2026-12-03T12:00 |
-| elve | 23 | 117,399 | 2026-12-03T12:01 |
+| amvgg | 23 | 100,398 | 2026-12-03T12:11 |
+| elve | 23 | 118,157 | 2026-12-03T12:10 |
 
-## AMVGG completed trades: 102,628 total
+## AMVGG completed trades: 102,675 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 1,565 |
+| 2026-12-03 | 1,612 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 12:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:00 | **erickproari**: Mr. Whiskerpips ×2 | **vikis_rbeix**: Ride-A-Pet Potion |
-| 12:00 | **Sobbingari**: Ice Cream Hermit Crab (NFR), Spring Bunny Feet | **ZLA_KAZKA**: Christmas Pudding Pup ×2 |
-| 12:00 | **XzSkaterzqSnarerqFla**: Dango Penguins ×3 | **Callme_Mary45**: Snowball Pug (M) |
-| 12:00 | **Vitamirka**: Pain au Chat ×8 | **0FpyKtiK0**: Ride-A-Pet Potion ×2 |
-| 12:00 | **irusik_rbx0**: Ride-A-Pet Potion | **mewcorex**: Bat Backpack, Unfortunate Eyelashes, Red & Yellow Beads |
-| 12:00 | **diiszzm**: Border Collie (R), Border Collie, Kangaroo (FR), Crocodile (FR), Ride-A-Pet Potion ×5 | **gTheGamerProYTg**: Dalmatian (FR) |
-| 11:56 | **Baran0danadoptme**: Zodiac Minion Chick (MR) | **Gnkhfcd**: Pain au Chat (N) ×3 |
-| 11:56 | **rejectwed**: Border Collie (MFR), Copycat | **Artyrtik_GG**: Parrot (FR) |
-| 11:56 | **Foxywolf908**: German Shepherd (N) | **Zmme_x**: Vanilla Penguin (N) |
-| 11:56 | **noxberrys**: Munchkin Cat (MR) | **wx8zqxx**: Jester Dragon (MFR) |
-| 11:56 | **Adoptmestocks3000**: Border Collie (NR), Love Bird (M), Blue Cat Ear Headphones, Chef Hat | **Julia433_01**: Sugar Glider (R), Siamese Cat (R) |
-| 11:56 | **dimon221221332**: Kangaroo (FR) | **Adoptmestocks3000**: Copycat ×4 |
-| 11:56 | **Simonegamer16pro**: Purrowl ×2, Stray Cat Dragon, Hummingbird, Icy Porcupine, Pomeranian, Tarsier, Ermine, Hammerhead Shark | **Adoptmestocks3000**: Ride-A-Pet Potion |
-| 11:56 | **getzy4sh**: Chicken (FR) | **Allyanaph124**: Ride-A-Pet Potion ×2 |
-| 11:56 | **safiqa99**: Kangaroo (FR) | **the3reveng**: Ride-A-Pet Potion ×18 |
+| 12:11 | **zxl0106**: Ride-A-Pet Potion | **esmeralda2597**: Urban Egg |
+| 12:11 | **lockefoo**: Super Saru (MFR), Golden Jaguar (MFR), Clover Cow (MFR), Clownfish (N), Easter Bunny (N), Lunar Tiger (N), Dog | **Malina1915**: Cow (FR) |
+| 12:11 | **Nasty_7392**: Strawberry Shortcake Bat Dragon (FR) | **PixiePawsTrade**: Cow (FR) |
+| 12:11 | **maddiea1982**: Chihuahua (M), Pupcake (R) | **Emomusiclad21**: Husky (N) |
+| 12:11 | **HeartAquarius**: Sloth (NFR) | **narcissistic00**: Ride-A-Pet Potion |
+| 12:11 | **Frisk_undertaleSoul7**: Black Panther (R), Ermine (N) | **l_i8ra7**: Fly-A-Pet Potion |
+| 12:11 | **lockefoo**: Yule Log Dog (MFR), Chocolate Dutch Guinea Pig (MFR), Goldhorn (MFR), Orange Butterfly (MFR), Unicorn (MFR), Frostclaw (MFR), St Bernard (MFR), Zodiac Minion Chick (MFR), Sea Angel (MFR), Kappakid (MFR), Orange Betta Fish (MFR), Sakura Spirit (NFR), Ballet Swan (NFR), Haetyphoon (NFR), Winged Tiger (R), Werewolf (FR), Happy Duckling (M), Undead Elk (M) | **leruval**: Frost Dragon (FR) |
+| 12:11 | **Leon334087**: Chocolate Dutch Guinea Pig (MR), Giant Gold Scarab (R), Velocirooster | **Artyrtik_GG**: Chocolate Chip Bat Dragon (FR) |
+| 12:11 | **shh228763**: Cobra (FR) | **qO_Opli**: Ride-A-Pet Potion |
+| 12:11 | **iloleta_pro23**: Water Moon Bear (NR), Monkey (NR) | **qO_Opli**: Ride-A-Pet Potion ×2 |
+| 12:11 | **elisethefireninja**: Little Lamb (NR), Shiba Inu (N), Toucan (N), Dragon | **so_funnylike**: Ride-A-Pet Potion |
+| 12:11 | **SimJaeRoo**: Majestic Pony (MR) | **Ivyswrld1**: Mini Pig (FR) |
+| 12:11 | **wx8zqxx**: Cow (FR), 2022 Birthday Party Hat | **WhinyBuny**: Cupid Dragon (NFR) ×2 |
+| 12:11 | **your3mystump0**: Polar Bear, Spring Bunny Feet | **DinnieLildina**: Copycat |
+| 12:11 | **Zam0cek**: Shadow Dragon Ducky, Lunar White Tiger (R), Electric Hornet ×4, Mouse (NR), Purrowl, Dragonfly, Cocoadile (R), Arctic Hare | **booluqx**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
