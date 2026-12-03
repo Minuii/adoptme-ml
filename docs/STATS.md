@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 03:31 UTC by the scrape workflow._
+_Updated 2026-12-03 03:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 03:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 79,232 | 2026-12-03T03:30 |
-| elve | 23 | 91,866 | 2026-12-03T03:31 |
+| amvgg | 23 | 79,571 | 2026-12-03T03:40 |
+| elve | 23 | 92,705 | 2026-12-03T03:40 |
 
-## AMVGG completed trades: 101,540 total
+## AMVGG completed trades: 101,560 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 477 |
+| 2026-12-03 | 497 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 03:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:30 | **Inganta07**: Hooray ×5 | **ItzAina_JPN**: Skelicorn (M) |
-| 03:30 | **szvitorr**: Strawberry Shortcake Bat Dragon (FR) | **Graveluv_xx**: Mini Pig (FR) |
-| 03:30 | **vBRAND0Nv**: Alpaca (NFR), Cow (FR) | **Motor_board**: African Wild Dog (R) |
-| 03:30 | **atracttion**: Copycat (N), Retired Egg ×4, Admin Abuse Egg ×8 | **snyyyp**: Copycat (NR) |
-| 03:30 | **Inganta07**: Fly-A-Pet Potion, Ride-A-Pet Potion, Count Slothula | **Shebby7771**: Unicorn (N) |
-| 03:30 | **GuiltyHeart_4**: Copycat (MFR), Dango Penguins (MFR) | **Fourcast008**: Diamond Amazon (MFR) |
-| 03:30 | **nami7870**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
-| 03:30 | **lkmsdfw**: Ride-A-Pet Potion ×2 | **L_person21**: Pumpkin Carriage |
-| 03:30 | **dsiX35**: Ride-A-Pet Potion | **fenekitfixismymain**: Axolotl (R) |
-| 03:30 | **Arnoud_08**: Blue Dog (NFR), Munchkin Cat (NFR), Angel Wings | **calampianojames**: Haetyphoon (MFR) |
-| 03:30 | **megasupper_profi**: Turtle (FR), Kitty Biscuit ×4, Ride-A-Pet Potion | **Kc_siris**: Cabbit (FR) |
-| 03:30 | **jess222091**: Siamese Cat (NFR) | **Xseji_js**: Frost Unicorn (NFR) |
-| 03:30 | **RealVeronnisaa**: Basic Egg ×16 | **Catyuushy**: Retired Egg ×10 |
-| 03:30 | **admtradeonly**: Arctic Fox (R) | **XxLowkey_KenixX**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
-| 03:30 | **RyukkHolder**: Dalmatian (FR) ×2 | **1Shiikigamii6**: Haetae (FR) |
+| 03:40 | **Lerunhi**: Fly-A-Pet Potion, Ride-A-Pet Potion ×8 | **Thecatonthemat8**: Pig (FR) |
+| 03:40 | **zjnxhdn**: Cabbit (R), Propeller Hat, Bready Necklace | **Jollyfun213**: Alpaca (R) |
+| 03:40 | **GeneralPatrick_14**: Strawberry Shortcake Bat Dragon (FR) ×2, Mermicorn (FR) | **Hookwyx**: Munchkin Cat (MFR), Phoenix (NFR), Ninja Monkey (NFR), Ram, Slime, Vanilla Penguin (R), Kitty Bat (M), Primal Kaijunior (NR), Phoenix |
+| 03:40 | **ALONSOYT1214**: Kangaroo (NFR), Jellyfish (NFR) | **Aliya_nothere**: Hedgehog (FR) |
+| 03:40 | **flowleyv1**: Peppermint Penguin (FR), Puffer Fish (MFR) | **FliixisTir3d**: Chocolate Chip Bat Dragon (FR) |
+| 03:40 | **Deamh_1**: Ring-Tailed Lemur (R), Hamster (MR), Moon Rabbit (M), Sado Mole (M), Harp Seal, Alien Eyes Hat, Shih Tzu (MR) | **abdoosaad**: Turtle (FR), Pet Handler Pro Certificate |
+| 03:40 | **k1s0k11**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
+| 03:40 | **sleepysmi**: Crocodile, Velocirooster (FR), Wolf (MFR), Fly-A-Pet Potion | **exceptep**: Chocolate Dutch Guinea Pig (M) |
+| 03:40 | **Mahaderae**: Matcha Cat (R) | **Xxxxashhhh**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 03:40 | **Slughteer**: Candyfloss Chick (R), Kangaroo (R), Tiny Wings | **99FEDDED**: Arctic Reindeer (FR) |
+| 03:40 | **goodvibez_forlife**: Cheetah (MFR), Christmas Pudding Pup (MFR), Hare (MFR), Latte Kitsune (MFR), Mule (MFR), French Bulldog (MFR), Binturong (MFR), Hippo (MFR), Swan (NFR), Ribbon Seal (MFR), Snowball Pug (M) | **globoxsz**:  |
+| 03:40 | **cristal282816**: Cow (FR) ×2, Cow (R), Cow | **Addicook13456**: Giant Panda (FR) |
+| 03:40 | **enchxntedwhispers**: Haetyphoon, Count Slothula | **hjhjfjfjfy**: Haetyphoon |
+| 03:40 | **whereisrikka**: Unicorn Horn, Slime (N), Mrs. Whiskerpips (M), Cozy Mistletroll (M), Mexican Wolf (M) | **Kenia_pgg1**: Cabbit (R) |
+| 03:40 | **Harleigh82**: Polar Bear (R), Sakura Spirit (NFR), Velocirooster, Copycat, Pupcake (N), Ride-A-Pet Potion ×5 | **kaylamicmi**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
