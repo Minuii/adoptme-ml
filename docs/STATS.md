@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 06:15 UTC by the scrape workflow._
+_Updated 2026-12-03 06:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 06:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 85,503 | 2026-12-03T06:15 |
-| elve | 23 | 100,189 | 2026-12-03T06:15 |
+| amvgg | 23 | 85,906 | 2026-12-03T06:25 |
+| elve | 23 | 100,874 | 2026-12-03T06:25 |
 
-## AMVGG completed trades: 101,840 total
+## AMVGG completed trades: 101,865 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 777 |
+| 2026-12-03 | 802 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 06:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:15 | **bolzani001111**: Flash Weasel ×5 | **krimpriiz**: Turtle (FR) |
-| 06:15 | **llxnn1**: Bat Dragon (FR), Peppermint Penguin (NFR), Hedgehog (FR) | **zizen090911**: Crow (MFR) |
-| 06:15 | **raccoonybaloony**: Crystal Egg ×15 | **bigstinkyfoot3**: Ride-A-Pet Potion |
-| 06:15 | **ReadyWest**: Fly-A-Pet Potion ×6 | **TRINITYYBESTIE**: Ride-A-Pet Potion ×11 |
-| 06:15 | **Star_Margarine9**: Fairy Bat Dragon (FR), Ride-A-Pet Potion ×5 | **xdParad1se**: Cabbit (FR) |
-| 06:15 | **ParrotHarry1**: Fly-A-Pet Potion ×10 | **as_ishere**: Kangaroo (FR), Ride-A-Pet Potion |
-| 06:15 | **raccoonybaloony**: Crystal Egg ×18 | **iMaL_S3R**: Fly-A-Pet Potion |
-| 06:15 | **CatandDog1328**: Pig (F), Pig, Irish Water Spaniel | **camiilita_7w7**: Turtle (R), Ride-A-Pet Potion |
-| 06:15 | **AutoTradeCommission**: Fairy Bat Dragon (FR), Haetae (FR), Haetae (R) | **Lem0n_org**: Frost Dragon (FR) |
-| 06:15 | **Babielily1**: 2022 Birthday Party Hat, 2022 Birthday Party Horn, Ride-A-Pet Potion | **HaramiHUN**: Unicorn Horn, 2022 Birthday Cupcake Shoes |
-| 06:15 | **MILITH_2**: Arctic Fox (FR), Ride-A-Pet Potion | **lkmsdfw**: Munchkin Cat |
-| 06:15 | **Belva0603**: Jester Dragon (FR), Pet Handler Pro Certificate | **Leon555s5**: Christmas Pudding Pup (R) |
-| 06:15 | **Callme_Mary45**: Fly-A-Pet Potion ×3 | **Goodnews2013**: Ride-A-Pet Potion ×5, Gemstone Egg |
-| 06:15 | **R4kert**: Mermicorn (FR), Siamese Cat, Bush Elephant (FR), Ride-A-Pet Potion ×6 | **white_trix**: Arctic Dusk Dragon (MFR) |
-| 06:15 | **rosalina0423**: Alpaca, Pancake Stack | **Waddles_Leona**: Munchkin Cat (NFR) |
+| 06:25 | **YTKA_StrayKids**: Pain au Chat, Clumpty (N), Diamond Griffin, Golden Unicorn, White Choccybunny (N), Parakeet (N), Three Blind Mice, Diamond Mahi Mahi, Golden Griffin | **Taygansocute114**: Ride-A-Pet Potion |
+| 06:25 | **exlopal**: 2022 Birthday Party Hat, Santa Hat | **hijodefrutaXdd9**: Cherry-On-Top |
+| 06:25 | **exlopal**: 2022 Birthday Party Hat, Santa Hat, Cat | **hijodefrutaXdd9**: Cherry-On-Top |
+| 06:25 | **TRINITYYBESTIE**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion | **Vitamirka**: Kangaroo (FR) |
+| 06:25 | **marriedtodazaiosamu**: Fly-A-Pet Potion | **littlefelonies**: Kiwi Kiwi, Musk Ox, Pain au Chat, Chihuahua, Choco Penguin |
+| 06:25 | **krimpriiz**: Sugar Glider (FR), Candicorn (NR), Ride-A-Pet Potion | **bolzani001111**: Flash Weasel ×13 |
+| 06:25 | **JAJAJAN9199**: Chocolate Dutch Guinea Pig ×16, Propeller Hat, Fly-A-Pet Potion | **Tusk_xxd**: Chocolate Dutch Guinea Pig (MFR) |
+| 06:25 | **BlueNeonSuper**: Ride-A-Pet Potion | **Manga11998**: Magic House Door |
+| 06:25 | **invalid1970**: King Bee (NFR), Ride-A-Pet Potion ×3 | **Ryukyu7336**: Ring-Tailed Lemur (FR) |
+| 06:25 | **valentinaajuwu**: Candicorn (NR), Ride-A-Pet Potion | **Fingar7177**: Strawberry Tortle ×2 |
+| 06:25 | **Brooklyn_Ohio**: Ride-A-Pet Potion, Toy Poodle | **Robinesmino**: Crystal Egg ×18 |
+| 06:25 | **tipatyan2005**: Werewolf (FR), Amethyst Skies Mega Neon Paint | **FliixisTir3d**: Puffer Fish (MFR) |
+| 06:25 | **Slushyunicorn0**: Rose Dragon (MFR), Ram (MFR) | **joee123514**: Field Mouse (MFR) |
+| 06:25 | **Inganta07**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **hijodefrutaXdd9**: Santa Hat |
+| 06:25 | **iiiPinkyBlossomx**: Ride-A-Pet Potion | **BlueSakura9310**: French Bulldog |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
