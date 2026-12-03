@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 15:56 UTC by the scrape workflow._
+_Updated 2026-12-03 16:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 15:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 112,307 | 2026-12-03T15:56 |
-| elve | 23 | 131,146 | 2026-12-03T15:55 |
+| amvgg | 23 | 112,585 | 2026-12-03T16:00 |
+| elve | 23 | 131,231 | 2026-12-03T16:01 |
 
-## AMVGG completed trades: 103,469 total
+## AMVGG completed trades: 103,521 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 2,406 |
+| 2026-12-03 | 2,458 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 15:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:51 | **TMDung20**: Ride-A-Pet Potion ×3 | **Nyxthearcticfloof**: Arctic Dusk Dragon |
-| 15:51 | **roksie12n**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **panDima37**: Arctic Fox (R) |
-| 15:51 | **JavierWH**: Turtle, Pet Handler Pro Certificate | **Itzz_Hannah56**: Fairy Bat Dragon (FR) |
-| 15:51 | **Snickers_prodigy**: Pain au Chat ×4 | **lovealleycats**: Ride-A-Pet Potion |
-| 15:51 | **karamelka486**: Winged Tiger (FR), Bunch Of Balloons | **Xxxxashhhh**: Fly-A-Pet Potion ×6 |
-| 15:51 | **zainabz23**: Giraffe (FR), Peppermint Penguin (R), Christmas Pudding Pup (NR), Arctic Dusk Dragon (NFR), Cake Friend (MR) | **00iAngell**: Frost Dragon (NFR) |
-| 15:51 | **cet010909**: Jester Dragon (R) | **3FFEGREEG**: Ride-A-Pet Potion ×5 |
-| 15:51 | **roniroblox102030**: Strawberry Tortle (M), Albino Monkey (MFR), Cupid Dragon (MFR), Dragonfruit Fox (MFR), Flaming Fox (MFR), Copycat (MR), Hero Gibbon (MFR) | **joee123514**: Bat Dragon (FR) |
-| 15:51 | **lilmlp**: Bunny Swirl (MR) | **zidan90lox2**: Groundhog, Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 15:51 | **regina_12z**: Fly-A-Pet Potion | **KTOTO90036**: Unicorn (FR) |
-| 15:51 | **alsushkss**: Hedgehog (FR), Dalmatian (FR), Kangaroo (R) | **WeirdKage**: Crow (FR) |
-| 15:51 | **xXlovelykylXx**: Crystal Egg ×15 | **persikk12401**: Ride-A-Pet Potion |
-| 15:51 | **KENMMA_1016**: Choco Penguin (N), Slimingo | **Hsjshshsh_6**: Ride-A-Pet Potion |
-| 15:51 | **kyhsxk**: Dango Penguins (MFR), Strawberry Shortcake Bat Dragon (FR), Pink Cat (FR), Christmas Pudding Pup (FR), Pomeranian (M), Evil Basilisk (N), Woolly Mammoth (N), Gemstone Egg, Koala, Panda | **prorabik_krytou**: Amethyst Penguin (FR) |
-| 15:51 | **MiNa067789**: Strawberry Shortcake Bat Dragon (FR), Pupcicle (M), Chihuahua (N) ×2, Dire Wolf (N) | **desfikks**: Arctic Reindeer (R) |
+| 16:00 | **KENMMA_1016**: Bauble Buddies (M) | **pmpjmg1**: Ride-A-Pet Potion ×4 |
+| 16:00 | **abbcccom**: Pain au Chat | **EasterPig2007**: Fleur De Ice |
+| 16:00 | **iloleta_pro23**: Slug (MR) | **pmpjmg1**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 16:00 | **GeneralPatrick_14**: Haetyphoon ×7 | **LJH5747**: Cow (FR) |
+| 16:00 | **Or_7y**: Owl (FR), Frost Unicorn | **maks06062000**: Cow (MFR) |
+| 16:00 | **HeyCrystals**: Sheeeeep (FR), Dirty Ducky (M), Harp Seal | **k1s0k11**: Pupcake (MFR) |
+| 16:00 | **Yanfei_adept**: Pupcake (R) | **Sofikssss83**: Fly-A-Pet Potion |
+| 16:00 | **vvinks0ng**: Alley Cat, Fly-A-Pet Potion ×3, Tuxedo Cat (N) | **Jiminzo4**: Alley Cat (N) |
+| 16:00 | **queenyelii_22**: Dragonfruit Fox | **KENMMA_1016**: Pet Handler Pro Certificate |
+| 16:00 | **KENMMA_1016**: Ice Cream Hermit Crab | **Xxxxashhhh**: Fly-A-Pet Potion |
+| 16:00 | **CbonLesPates1**: Ice Cream Cone Hat, Spring Bunny Feet, Jeff's Nametag | **unicornsparkles0926**: Toaster Hat |
+| 16:00 | **ShxlyyXR**: Shiver Wolf (MFR), Moose Calf | **Vanthoria**: Tiny Wings, Dire Wolf (MFR) |
+| 16:00 | **Enjin0209**: Ride-A-Pet Potion ×18 | **SamXweirdo**: Strawberry Tortle (FR) |
+| 16:00 | **Pia31589**: Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Turtle (FR) | **VegaPhonki**: Evil Unicorn (FR) |
+| 16:00 | **minoriyx**: Hedgehog (FR), Hot Doggo (FR), Hot Doggo (R), Cow (FR) ×2, Tortuga de la Isla (NFR), Siamese Cat (FR), Caterpillar (R), Halloween White Ghost Dragon (FR), Dragonfruit Fox | **Vallriena**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
