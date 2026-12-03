@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 07:01 UTC by the scrape workflow._
+_Updated 2026-12-03 07:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 07:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 87,313 | 2026-12-03T07:00 |
-| elve | 23 | 102,364 | 2026-12-03T07:01 |
+| amvgg | 23 | 87,713 | 2026-12-03T07:11 |
+| elve | 23 | 103,006 | 2026-12-03T07:10 |
 
-## AMVGG completed trades: 101,936 total
+## AMVGG completed trades: 101,955 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 873 |
+| 2026-12-03 | 892 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 07:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:00 | **Meff_10100**: Dragon (R), Golden Dragon (F) | **AndresPatato**: Ride-A-Pet Potion |
-| 07:00 | **Omar2002548**: Tiny Wings | **Z1NCHES**: Queen Bee (NFR) |
-| 07:00 | **FALSE_RAINBOW**: Kangaroo (FR), Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×3 | **CAXAPOK_1122332**: Goose (FR) |
-| 07:00 | **smooike**: Crystal Egg ×18 | **Bleustar36746**: Ride-A-Pet Potion |
-| 07:00 | **leasllss**: Wyvern (FR) | **the3reveng**: Ride-A-Pet Potion |
-| 07:00 | **Hxunted_lv**: Siamese Cat, Fly-A-Pet Potion ×2, Icy Porcupine (N), Paint Sealer | **AgaT_Wayy**: Werewolf (R), Moose Calf (R), Dragonfruit Fox, Ride-A-Pet Potion |
-| 07:00 | **Meff_10100**: Dragon (R), Golden Dragon (F), Swordfish (R) | **the3reveng**: Ride-A-Pet Potion |
-| 07:00 | **0mimiberry**: Fairy Bat Dragon (FR), Werewolf (FR) | **teddybear13842**: Arctic Reindeer (FR) |
-| 07:00 | **smooike**: Crystal Egg ×18 | **raraa_cute61**: Ride-A-Pet Potion |
-| 07:00 | **Allieiiiwiw**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
-| 07:00 | **Cocicka272**: Zombie Buffalo, Ride-A-Pet Potion | **vombat218**: Christmas Pudding Pup |
-| 07:00 | **so_imJoys**: Dragonfruit Fox | **Sakura_Chan2803**: Fly-A-Pet Potion, Stygian Owl (N) |
-| 06:55 | **k1s0k11**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
-| 06:55 | **Vitamirka**: Dragonfruit Fox | **cbmelissa**: Ride-A-Pet Potion ×2 |
-| 06:55 | **Roble_2023**: Haetyphoon (NFR) | **faikubjotch**: Fairy Bat Dragon (FR) |
+| 07:11 | **AMINO4KA7U**: Dango Penguins ×3 | **natfrmct**: Rainbow Dragon (FR), Kitty Bat (NFR) |
+| 07:11 | **Vernite_chat0**: Ride-A-Pet Potion ×2 | **CAXAPOK_1122332**: Turkey (FR) |
+| 07:11 | **bolzani001111**: Haetyphoon ×8 | **stars4zep**: Chocolate Chip Bat Dragon (FR) |
+| 07:11 | **kawaiMiku11**: Black Kite, Lunar White Tiger, Red Crowned Crane, Sasquatch, Ermine, Gecko Ducky (N), Electric Hornet, Woodpecker, Arctic Tern, Persian Cat, Gold Mahi Mahi | **Cookie_lover13232**: Ride-A-Pet Potion |
+| 07:11 | **Marwani_lol**: Christmas Pudding Pup (MFR), Royal Corgi (MFR), Yule Log Dog (MFR), Harp Seal (M), French Bulldog (M), Royal Corgi (N) | **idontknowman981**: Owl (FR) |
+| 07:11 | **Herlyss08**: Mecha R4BBIT, Black Kite | **x4AEM**: Chocolate Dutch Guinea Pig |
+| 07:11 | **looperhole2**: Balloon Unicorn (FR) ×3, Giant Panda (FR), Pink Cat (R), Spring Bunny Hood, Fly-A-Pet Potion, Ride-A-Pet Potion | **disapp6ar**: Giraffe (FR), Goose (MFR) |
+| 07:11 | **WhinyBuny**: Hooray Pink Mega Neon Paint, Blue Cat Ear Headphones, Mrs. Whiskerpips (N) | **Itz_CoffeeMochi**: Fly-A-Pet Potion |
+| 07:11 | **catsr0dina**: Fairy Bat Dragon (FR) | **PinkCow_018**: 2022 Birthday Party Hat, Ride-A-Pet Potion |
+| 07:11 | **MmOo_2013**: Fly-A-Pet Potion ×7, Siamese Cat (R), Ride-A-Pet Potion | **crybabydoIl**: Hot Doggo |
+| 07:06 | **Caxarok_45641**: Fly-A-Pet Potion | **alhida040**: Axolotl (FR) |
+| 07:06 | **thealo41**: Unicorn | **littlefelonies**: Sushi Penguin |
+| 07:06 | **xTrxstedCodee**: Strawberry Shortcake Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (FR), Siamese Cat, Dragonfruit Fox | **Inclemnc**: Parrot (FR), Phantom Dragon |
+| 07:06 | **kyrianalol**: Matcha Cat, Dango Penguins (NR) | **user9461037**: Albino Monkey (FR) |
+| 07:06 | **Juuul77**: Turtle (FR) | **camiilita_7w7**: 2022 Birthday Party Hat |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
