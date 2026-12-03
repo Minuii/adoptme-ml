@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 05:11 UTC by the scrape workflow._
+_Updated 2026-12-03 05:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 05:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 82,892 | 2026-12-03T05:11 |
-| elve | 23 | 97,198 | 2026-12-03T05:10 |
+| amvgg | 23 | 83,082 | 2026-12-03T05:15 |
+| elve | 23 | 97,218 | 2026-12-03T05:15 |
 
-## AMVGG completed trades: 101,699 total
+## AMVGG completed trades: 101,723 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 636 |
+| 2026-12-03 | 660 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 05:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:11 | **Light_Moon8461**: Christmas Pudding Pup (NR), Frostbite Bear | **Meho1234565**: Cow (FR) |
-| 05:11 | **Dasha1_Star**: Ride-A-Pet Potion | **xiparo**: Chihuahua ×4 |
-| 05:11 | **trertyyuuiiiiuuute**: Cryptid (NFR), Owl (FR), Orchid Butterfly (FR), Munchkin Cat (NR) | **pedrobeteir0**: Shadow Dragon (FR) |
-| 05:11 | **notsinclaires**: Orange Butterfly (MR), Karate Gorilla (MFR), Snowball Pet (MFR) | **Iuvsxc**: Tree Kangaroo (MFR) |
-| 05:11 | **012e0122**: Turtle (FR), Ride-A-Pet Potion | **TiffanyKimberIy**: Monkey King (FR) |
-| 05:11 | **kawaiMiku11**: Puffin | **reysabrita**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
-| 05:11 | **swordrebellion**: Schoolhouse Home | **Giggles91714**: Pet Handler Pro Certificate |
-| 05:11 | **w3rtvv**: Ride-A-Pet Potion ×4, Thunderfisher (N), Zebra (N) | **adoptmefanqwerty1**: Spring Bunny Hood |
-| 05:11 | **addmysecondaccount**: Alpaca (R), Hooray | **xyudrocher666**: Siamese Cat (R), Tiny Wings, Ride-A-Pet Potion |
-| 05:11 | **vAdiosAsherv**: German Shepherd (MFR), French Bulldog (MFR) | **OBVHAILE**: Strawberry Shortcake Bat Dragon (FR) |
-| 05:06 | **teryyyrttgfy**: Gingerbread Mansion | **Pillina_90**: Aviator Hat |
-| 05:06 | **teryyyrttgfy**: Rain Boots, Eco Brown Hiking Backpack, Lava Lamp Hat, Butter Knife | **ordinarythingsx**: Tiny Wings |
-| 04:55 | **kaylamicmi**: Bat Dragon (FR) | **vAdiosAsherv**: Border Collie (MFR), Blue Dog (MFR), Mechapup (MFR), Irish Water Spaniel (MFR), Corn Doggo (MFR), Royal Corgi (MFR), Husky (MFR), Pupcake (MFR), Copycat (MFR), Toy Poodle (MFR) |
-| 04:55 | **Sp1nd_sh**: Cerberus (MFR) | **winis3003**: Tilcayo (FR), Haetyphoon, Ride-A-Pet Potion |
-| 04:55 | **milkanaru2_13**: Alpaca (FR) | **horusbo111**: Cow (FR) |
+| 05:15 | **peppeRBXx**: Hooray | **Xiarra_lovieesss**: Gemstone Egg |
+| 05:15 | **OBVHAILE**: Burger Boots | **MckDull**: Ride-A-Pet Potion |
+| 05:15 | **UNLIMITET01**: Pet Handler Pro Certificate | **delfin_aestetik**: Chihuahua (N) |
+| 05:15 | **kaylamicmi**: Chocolate Chip Bat Dragon (FR) | **vAdiosAsherv**: English Sheepdog (MFR), Great Pyrenees (MFR), Snowball Pug (MFR) |
+| 05:15 | **celee_vent4s**: Fly-A-Pet Potion ×5 | **RaxDel3**: Ride-A-Pet Potion ×9 |
+| 05:15 | **milkanaru2_13**: Ride-A-Pet Potion, Alpaca, Fly-A-Pet Potion | **horusbo111**: Hot Doggo (R) |
+| 05:15 | **zaneyhrts**: Cow (FR) | **Ladyromijuri**: Alpaca (FR) |
+| 05:15 | **fatnekoi**: Kiwi Kiwi ×2 | **DwWsHZ_2003**: Ride-A-Pet Potion |
+| 05:15 | **Fantasticgameyy**: Alpaca (FR) ×17, Rainbow Maker | **Noob_saber000**: Balloon Unicorn (NFR) |
+| 05:15 | **jayden8903va**: Ring-Tailed Lemur (NR) | **chickenspeltbad**: Ballet Swan (N) |
+| 05:15 | **4zuuk1**: Haetae (FR) ×2, Alpaca (R), Sushi Penguin (M), Mule (M), Highland Cow (MR), Christmas Pudding Pup ×2, Halo, Tiny Wings, Ice Cream Cone Hat, Water Rabbit (N) | **kaibodydump**: Haetae (NFR) |
+| 05:15 | **kitigamelove**: Mochi Meow (MR), Angus Calf (M), Dire Wolf (MR), Ginger Cat (M), Pomeranian (M), Thorny Devil (MFR), River Otter (M), Ermine (M), Snow Leopard (MR) | **abdoosaad**: German Shepherd (MFR), Copter Hat |
+| 05:15 | **itzz_faraa**: Majestic Pony (R) | **vxmpxiee**: Pupcicle ×4 |
+| 05:15 | **004FAscend004**: Giraffe (FR), Farm Egg | **theseller63**: Frost Dragon (NFR) |
+| 05:15 | **bolzani001111**: Flash Weasel ×8 | **gabBNS67**: Chocolate Chip Bat Dragon (FR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
