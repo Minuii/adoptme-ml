@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 14:26 UTC by the scrape workflow._
+_Updated 2026-12-03 14:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 14:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 107,487 | 2026-12-03T14:25 |
-| elve | 23 | 125,758 | 2026-12-03T14:25 |
+| amvgg | 23 | 107,721 | 2026-12-03T14:30 |
+| elve | 23 | 125,830 | 2026-12-03T14:31 |
 
-## AMVGG completed trades: 103,162 total
+## AMVGG completed trades: 103,170 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 2,099 |
+| 2026-12-03 | 2,107 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,6 +39,14 @@ _Updated 2026-12-03 14:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 14:30 | **kutochka6767**: Unicorn (NFR), Happy Duckling (MFR), Gumball Caterpillar (N), Ride-A-Pet Potion, Fly-A-Pet Potion | **drewsy234yolo**: Kangaroo (FR) |
+| 14:30 | **profrog117**: Pain au Chat (M), Mermaid Mansion, Ride-A-Pet Potion | **ottxotoxoxtotx**: Harp Seal (N) |
+| 14:30 | **1mpactOO**: Ride-A-Pet Potion | **K5R9M**: Crystal Egg ×18 |
+| 14:30 | **carlo_pro28**: Owl (FR), Mini Schnauzer (MFR), Kangaroo (FR), Flamingo (FR) | **sara5mohamad**: Frost Dragon (FR) |
+| 14:30 | **APPUTHEKING123**: Parrot (FR), Fly-A-Pet Potion ×4 | **Maria_lutskia**: Balloon Unicorn (FR) |
+| 14:30 | **Enjin0209**: Velocirooster, Dingo (MFR), Fanghorn Tortoise (NR) | **Constancee_Starr**: Kitty Bat (MFR) |
+| 14:30 | **O30anna03O**: Sloth ×4, Sea Turtle | **Kir4kaa**: Ride-A-Pet Potion |
+| 14:30 | **UnikittyQwQ_l**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
 | 14:25 | **xXlovelykylXx**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
 | 14:25 | **method611491**: Goose (MFR) ×2, Blue Dog (NFR), Fly-A-Pet Potion | **neo_master4**: Giraffe (FR), Frost Dragon (FR) |
 | 14:25 | **irisjgh6**: Blazing Lion (FR), Pet Handler Pro Certificate, Fly-A-Pet Potion, Ride-A-Pet Potion | **flopa12294**: Haetae (FR) |
@@ -46,14 +54,6 @@ _Updated 2026-12-03 14:26 UTC by the scrape workflow._
 | 14:25 | **idctbf11**: Goose (FR), Happy Duckling (MFR), Pet Handler Pro Certificate | **al_isa122**: Dango Penguins (MFR) |
 | 14:25 | **BruceZpx**: Dango Penguins | **Chickenman23961**: Ride-A-Pet Potion ×2 |
 | 14:25 | **wolf20302035**: Unicorn Horn, Ride-A-Pet Potion ×4 | **Pupsidupsi2**: Turtle (FR) |
-| 14:25 | **altforamvgg_x**: Snow Puma (N), Parakeet (N), Granny Wolf (N) ×2, Budgie Witch (N), Princess Mare (N), Forest Sprite (M), Ms. Muffet (N) | **pon231984**: Ride-A-Pet Potion |
-| 14:25 | **is_akulka**: Cow, Ride-A-Pet Potion ×2 | **wxainhxz**: Strawberry Shortcake Bat Dragon (FR) |
-| 14:25 | **quietlyangel**: Gaelic Fae (MFR), Candy Hare (MFR), Yeti (MFR) | **Alexa183199**: Field Mouse (MFR) |
-| 14:25 | **Cubarsi31_27**: Ermine (MR), Momma Moose (M) | **goals721**: Diamond Amazon |
-| 14:25 | **jhon_20119**: Alley Cat (N), Fly-A-Pet Potion, Ride-A-Pet Potion | **ftoehskb**: Border Collie |
-| 14:25 | **Krevetka1057**: Ride-A-Pet Potion | **K5R9M**: Crystal Egg ×18 |
-| 14:25 | **vrslztx0**: Catte, Ermine | **chebiakk**: Ride-A-Pet Potion |
-| 14:25 | **lilitmilashka**: Alicorn ×4 | **3FFEGREEG**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
