@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 07:31 UTC by the scrape workflow._
+_Updated 2026-12-03 07:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 07:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 88,501 | 2026-12-03T07:30 |
-| elve | 23 | 103,771 | 2026-12-03T07:31 |
+| amvgg | 23 | 88,894 | 2026-12-03T07:41 |
+| elve | 23 | 104,400 | 2026-12-03T07:40 |
 
-## AMVGG completed trades: 101,977 total
+## AMVGG completed trades: 102,009 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 914 |
+| 2026-12-03 | 946 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 07:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:30 | **Kartkiirus**: Groundhog (MFR) | **unapologetic0_o**: Polar Bear (MFR), Mule (MFR) |
-| 07:30 | **Ilovdsonics**: Werewolf (FR), Velocirooster (R), Pancake Stack | **archie_290**: Fairy Bat Dragon (FR) |
-| 07:30 | **UitrorRen97**: Ride-A-Pet Potion ×4 | **SAS7225**: Unicorn ×4 |
-| 07:30 | **Ilovdsonics**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **ihaveacrushk02**: Cow (FR) |
-| 07:30 | **SprayzXDD1**: Unicorn | **Cindy_overhere0205**: Ride-A-Pet Potion |
-| 07:30 | **worthsneak**: Undead Jousting Horse (FR), Honey Badger (NR), Alpaca, Goose (FR), Hot Doggo (R) | **x4AEM**: Balloon Unicorn (FR) |
-| 07:30 | **NotGreatParrot**: Evil Unicorn (FR), Hedgehog (FR), Goldhorn (NFR) | **lina200r**: Parrot (FR) |
-| 07:30 | **kawaiMiku11**: Admin Vision Cap | **MorpekoMuncher**: Ride-A-Pet Potion |
-| 07:30 | **adoptrade12**: Ermine (N), Rubber Ducky (M), Burger Bear (R) | **kisiduff**: Fly-A-Pet Potion |
-| 07:30 | **reysabrita**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **adoptrade12**: Pig (FR) |
-| 07:30 | **simplyr0saa**: Rain Cloud Hat, Cockroach (MR) | **hell00kittyy0000**: 2022 Birthday Cupcake Shoes |
-| 07:30 | **littlefelonies**: Squid (N), Pain au Chat (N) | **bloodwolfcub**: Pet Handler Pro Certificate ×2 |
-| 07:30 | **acexhello100**: Zombie Chick (MR) | **AndresPatato**: Ride-A-Pet Potion ×3 |
-| 07:30 | **TherealTanzia**: Frostbite Bear (FR) | **escupirv**: Mini Schnauzer (M) |
-| 07:30 | **Crystal_xyts**: Alicorn (R) | **UnicornKitycorns**: Chihuahua |
+| 07:41 | **Kktr690**: Arctic Reindeer (FR) | **danik_rytik**: Turtle (NFR), Ride-A-Pet Potion ×3 |
+| 07:41 | **Kirikocutie8**: Fly-A-Pet Potion, Aurora Fox (R), Pain au Chat | **alexgameminecraft**: Leopard Shark (N) |
+| 07:41 | **77iixll**: Turtle (FR), Ride-A-Pet Potion, Bat Backpack, Fishbone Badge | **Ambiiixo**: Fairy Bat Dragon (FR) |
+| 07:41 | **ikamisatka**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Pupcake | **Kirikocutie8**: Spring Bunny Hood |
+| 07:41 | **Kirikocutie8**: Flaming Fox (NR), Chihuahua | **isains12**: Spring Bunny Hood ×2 |
+| 07:41 | **K1MM007**: Siamese Cat (FR), 2022 Birthday Party Hat | **Miyakox1**: Haetyphoon ×9 |
+| 07:41 | **Cindy_overhere0205**: Glyptodon Ducky (N), Nebula Snake, Sabertooth, Thorny Devil, St Bernard | **Mich_200621**: Strawberry Clip |
+| 07:41 | **pinksanriopIushy**: Field Mouse (MFR), German Shepherd (M) | **11xyloo**: Haetyphoon (M) |
+| 07:41 | **MILK_666997**: Frost Unicorn (FR), Frostbite Bear, Fly-A-Pet Potion | **ki_ra201345**: Chocolate Chip Bat Dragon (FR) |
+| 07:41 | **jandabi2006**: Fly-A-Pet Potion ×3 | **dntwnabinluv**: Fallow Deer (R) |
+| 07:41 | **minusponda**: Field Mouse (NR) | **aiiquicid**: Dragonfruit Fox (N), Munchkin Cat (R), Nurse Shark (M) |
+| 07:41 | **Lerunhi**: Indian Flying Fox (MR) | **kawaiMiku11**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 07:41 | **ianahold**: Strawberry Shortcake Bat Dragon (FR) | **Dona1234535**: Strawberry Shortcake Bat Dragon |
+| 07:36 | **3L1EE**: Tortoiseshell Guinea Pig (MFR), Pancake Stack, Pet Handler Pro Certificate, Ride-A-Pet Potion | **YakarKizBanuu**: Owl (FR) |
+| 07:36 | **XxIgor_OfficialxX**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×11, Wolf (NR), Waffle Wyrm (NR) | **BokLam**: Arctic Reindeer (FR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
