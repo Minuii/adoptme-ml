@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 05:31 UTC by the scrape workflow._
+_Updated 2026-12-03 05:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 05:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 83,700 | 2026-12-03T05:31 |
-| elve | 23 | 97,904 | 2026-12-03T05:31 |
+| amvgg | 23 | 84,137 | 2026-12-03T05:41 |
+| elve | 23 | 98,660 | 2026-12-03T05:41 |
 
-## AMVGG completed trades: 101,746 total
+## AMVGG completed trades: 101,777 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 683 |
+| 2026-12-03 | 714 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 05:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:25 | **Pvdinxxss**: Shark Puppy (MFR), Spring Bunny Hood, Jester Dragon (FR) | **alicehe0601**: Cryptid (FR), Candicorn (NFR) |
-| 05:25 | **antilucqa**: Fly-A-Pet Potion ×3 | **liza_moreloll**: Jester Dragon (FR) |
-| 05:25 | **lovinme_arii**: Shadow Dragon (MF), Mini Pig (FR) | **pawthetiic**: Shadow Dragon (MFR), Ring-Tailed Lemur (MFR), Rainbow Maker |
-| 05:25 | **Tryingtogetafrican**: Silverback Gorilla (FR), Zombie Chick (MFR), Many Mackerel, Choco Penguin (MR), Queen Bee (FR), Fly-A-Pet Potion, 2D Kitty (R), 2022 Uplift Butterfly (NR), Ride-A-Pet Potion ×4, Yeti (R) | **Thatgirlluly**: Cow (R) |
-| 05:25 | **ulya_vf**: Fly-A-Pet Potion | **qwertyy_xx01**: Elf Hat |
-| 05:25 | **candicorn24hrs**: Pudding Cat, Starfish (N) | **Unicorn_fan22123**: Squid |
-| 05:25 | **Arthur_SugarGlider**: Arctic Fox (MFR), Pancake Stack, Blue Cat Ear Headphones | **kurkuma757**: Groundhog (MFR) |
-| 05:25 | **muhuwn**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **0o0Username0o0**: Bubblegeist (M) |
-| 05:20 | **reivcxza**: Border Collie, Haetyphoon ×2 | **XxLipton_LemonxX**: Siamese Cat (R) |
-| 05:20 | **abdoosaad**: Cow (FR) | **Emma_playzls**: Bloodhound (MFR), Choco Penguin (MFR), Waffle Wyrm (MFR), Mochi Meow (MFR), Sea Turtle (MFR), Stray Cat Dragon (MFR), Easter Bunny (M), Purrowl (M), Australian Kelpie (NFR) |
-| 05:20 | **Flaming_aquas**: Retired Egg ×18 | **iiiistyloneiiii**: Hooray Pink Mega Neon Paint |
-| 05:20 | **eeduardo101019**: Glider | **alicex3x3**: Dragonfruit Fox |
-| 05:20 | **Koto2920**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **SprayzXDD1**: Alicorn (MFR) |
-| 05:20 | **cazzy123abc**: Cow (FR) | **Sanster47**: Diamond Amazon (N), Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×3 |
-| 05:20 | **C4COC1T3ALT**: Shadow Dragon (FR), Chocolate Chip Bat Dragon (FR), 2022 Birthday Cake, 2022 Birthday Confetti Cannon, Hamster (NR), White Choccybunny (N), Strawberry Shortcake Bow, Black Designer Backpack | **BubblegumLifeStyle**: Dalmatian (MFR) |
+| 05:41 | **heartxiaojun**: Munchkin Cat (MFR), Honey Badger (MFR), Unicorn Ducky (M), Bready Necklace, Fly-A-Pet Potion | **theseller63**: Fairy Bat Dragon (MFR) |
+| 05:41 | **NoCakeXD**: Fly-A-Pet Potion ×9 | **BreadPlayz20**: Copycat (N) |
+| 05:41 | **pinky_96702**: Firefly (MFR) | **Dobbyplok**: Toy Monkey (MFR) |
+| 05:41 | **bolzani001111**: Flash Weasel ×16 | **salchipapa_2649**: Hedgehog (FR) |
+| 05:41 | **2illiberal**: Chocolate Chip Bat Dragon (FR) | **manuaxolotyorignl**: Kangaroo (NFR) |
+| 05:41 | **lyydhjd**: Skunk (M), Dango Penguins (N), Dragonfruit Fox (NR), Leopard Cat (M), Glacier Kitsune (R) | **chxrl_ott3**: Chocolate Chip Bat Dragon (FR) |
+| 05:41 | **k1s0k11**: Fly-A-Pet Potion, Shetland Pony White | **kiselkalala**: Ride-A-Pet Potion ×2 |
+| 05:41 | **mhmmbrooke**: Peppermint Penguin | **Chxssxn**: Lion Cub (NR) |
+| 05:41 | **k1s0k11**: Ride-A-Pet Potion | **9Bunny6498**: Crystal Egg ×18 |
+| 05:41 | **9Bunny6498**: Chihuahua ×5 | **tarrace_house**: Ride-A-Pet Potion |
+| 05:41 | **lovelyenvelopesz**: Cryptid (NR) | **Mimismila8**: Balloon Unicorn (FR), Rainbow Maker |
+| 05:41 | **Cinzsins**: Arctic Reindeer (FR) | **MILK_666997**: Turtle (NFR) |
+| 05:41 | **kaylamicmi**: Fairy Bat Dragon (FR) | **bolzani001111**: Flash Weasel ×5 |
+| 05:41 | **is_Hector**: Fairy Bat Dragon (MFR) | **nikiph9w**: Balloon Unicorn (FR) |
+| 05:41 | **w3rtvv**: Ride-A-Pet Potion | **9Bunny6498**: Crystal Egg ×18 |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
