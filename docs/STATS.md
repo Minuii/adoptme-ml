@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 06:31 UTC by the scrape workflow._
+_Updated 2026-12-03 06:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 06:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 86,109 | 2026-12-03T06:30 |
-| elve | 23 | 100,920 | 2026-12-03T06:31 |
+| amvgg | 23 | 86,508 | 2026-12-03T06:40 |
+| elve | 23 | 101,600 | 2026-12-03T06:40 |
 
-## AMVGG completed trades: 101,865 total
+## AMVGG completed trades: 101,878 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 802 |
+| 2026-12-03 | 815 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 06:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:40 | **LolaThePrincess54321**: Ride-A-Pet Potion | **littlefelonies**: Magma Snail (N) |
+| 06:36 | **Polinamasha123**: Kitsune (NFR), Police Cap | **Yumi_Rose8**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 06:36 | **ContentOtter9075**: Groundhog (MFR), Fly-A-Pet Potion ×2 | **skywxIkerr**: Latte Kitsune (MFR), Majestic Pony (MFR) |
+| 06:36 | **ccdbgt1**: Fly-A-Pet Potion | **diana08759**: Lamb |
+| 06:36 | **ccdbgt1**: Fly-A-Pet Potion | **diana08759**: Lamb |
+| 06:36 | **eggyburger2640**: Pupcake, Bubblegeist, Dimension Drifter (N), Cake Friend, Peacock (FR), Ride-A-Pet Potion | **vvxziii**: Toyshop House |
+| 06:36 | **OliviaStar0134**: Alley Cat (MR), Copycat (NFR) | **joee123514**: Fairy Bat Dragon (R), Dragonfruit Fox (MFR) |
+| 06:36 | **Xa_0qw**: Zombie Buffalo (FR), Ride-A-Pet Potion ×3 | **wonhotimes**: Arctic Fox (R) |
+| 06:36 | **Slay_47573**: Munchkin Cat (R), Pink Designer Backpack | **camiilita_7w7**: Pig, Ride-A-Pet Potion ×2 |
+| 06:36 | **idk_oofy1377**: Fly-A-Pet Potion ×3, Diamond Lavender, Hare, Leopard Shark | **cutorkitten**: Pig (FR) |
+| 06:36 | **megasupper_profi**: Parrot (FR), Fly-A-Pet Potion ×5 | **BreadPlayz20**: Balloon Unicorn (FR) |
+| 06:36 | **bolzani001111**: Flash Weasel ×10 | **lockefoo**: Candicorn (NFR) |
+| 06:36 | **ensayr21**: Flamingo (NFR), Flamingo (R) ×2, Cow (R) ×2, Ballet Swan (N), Lion (NFR), Blue Dog (FR), Pink Cat (FR), Giant Anteater (N) | **atracttion**: Frost Dragon (FR) |
 | 06:25 | **YTKA_StrayKids**: Pain au Chat, Clumpty (N), Diamond Griffin, Golden Unicorn, White Choccybunny (N), Parakeet (N), Three Blind Mice, Diamond Mahi Mahi, Golden Griffin | **Taygansocute114**: Ride-A-Pet Potion |
 | 06:25 | **exlopal**: 2022 Birthday Party Hat, Santa Hat | **hijodefrutaXdd9**: Cherry-On-Top |
-| 06:25 | **exlopal**: 2022 Birthday Party Hat, Santa Hat, Cat | **hijodefrutaXdd9**: Cherry-On-Top |
-| 06:25 | **TRINITYYBESTIE**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion | **Vitamirka**: Kangaroo (FR) |
-| 06:25 | **marriedtodazaiosamu**: Fly-A-Pet Potion | **littlefelonies**: Kiwi Kiwi, Musk Ox, Pain au Chat, Chihuahua, Choco Penguin |
-| 06:25 | **krimpriiz**: Sugar Glider (FR), Candicorn (NR), Ride-A-Pet Potion | **bolzani001111**: Flash Weasel ×13 |
-| 06:25 | **JAJAJAN9199**: Chocolate Dutch Guinea Pig ×16, Propeller Hat, Fly-A-Pet Potion | **Tusk_xxd**: Chocolate Dutch Guinea Pig (MFR) |
-| 06:25 | **BlueNeonSuper**: Ride-A-Pet Potion | **Manga11998**: Magic House Door |
-| 06:25 | **invalid1970**: King Bee (NFR), Ride-A-Pet Potion ×3 | **Ryukyu7336**: Ring-Tailed Lemur (FR) |
-| 06:25 | **valentinaajuwu**: Candicorn (NR), Ride-A-Pet Potion | **Fingar7177**: Strawberry Tortle ×2 |
-| 06:25 | **Brooklyn_Ohio**: Ride-A-Pet Potion, Toy Poodle | **Robinesmino**: Crystal Egg ×18 |
-| 06:25 | **tipatyan2005**: Werewolf (FR), Amethyst Skies Mega Neon Paint | **FliixisTir3d**: Puffer Fish (MFR) |
-| 06:25 | **Slushyunicorn0**: Rose Dragon (MFR), Ram (MFR) | **joee123514**: Field Mouse (MFR) |
-| 06:25 | **Inganta07**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **hijodefrutaXdd9**: Santa Hat |
-| 06:25 | **iiiPinkyBlossomx**: Ride-A-Pet Potion | **BlueSakura9310**: French Bulldog |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
