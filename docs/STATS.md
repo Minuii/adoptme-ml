@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 09:01 UTC by the scrape workflow._
+_Updated 2026-12-03 09:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 09:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 91,968 | 2026-12-03T09:00 |
-| elve | 23 | 108,020 | 2026-12-03T09:01 |
+| amvgg | 23 | 92,360 | 2026-12-03T09:11 |
+| elve | 23 | 108,667 | 2026-12-03T09:10 |
 
-## AMVGG completed trades: 102,159 total
+## AMVGG completed trades: 102,185 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 1,096 |
+| 2026-12-03 | 1,122 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 09:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:00 | **Snickers_prodigy**: Pain au Chat ×5 | **u1zn07w**: Ride-A-Pet Potion |
-| 09:00 | **xXcaxapokXx_off**: Kitty Biscuit, Bubblegeist | **gamingwithfika2019**: Ride-A-Pet Potion |
-| 09:00 | **ViktorJopin**: Pain au Chat ×2, Hooray | **gamingwithfika2019**: Ride-A-Pet Potion |
-| 09:00 | **xXxDaria_xXx**: Fairy Bat Dragon (FR) | **irodasadykova22**: Mermicorn (FR) |
-| 09:00 | **BGsimAcc1**: Fairy Bat Dragon (FR) | **qwertldq**: Fly-A-Pet Potion ×14 |
-| 09:00 | **lockefoo**: Fly-A-Pet Potion ×17 | **eifjrjjdcidu**: Dragonfruit Fox ×17 |
-| 09:00 | **faikubjotch**: Jousting Horse (NR), Evil Rock (M), Tortoiseshell Guinea Pig, Golden Albatross (MR), Albino Bat (MFR), Moonbeam Peacock, Queen Bee (NFR), English Sheepdog (NR), Kitty Bat (NFR), Pink Dog (MR), Peahen, Elephant (FR) | **leruval**: Evil Unicorn (FR) |
-| 09:00 | **Jerti_0**: Rainbow Maker, Ice Cream Cone Hat, Ride-A-Pet Potion, Fly-A-Pet Potion, Munchkin Cat, Ram (MR), Spring Bunny Hood, Cotton Candy Hat, Tiny Wings | **azxpredxtorn**: Alpaca (NFR) |
-| 09:00 | **fairyqxfaee**: Alpaca (NFR), Angel Wings, Fly-A-Pet Potion | **azxpredxtorn**: Giant Panda (FR) |
-| 09:00 | **namra2538**: Fairytale Egg ×3 | **CATCORN_AMINA**: Dragon |
-| 09:00 | **wx8zqxx**: Haetyphoon ×16, Red Dutch Guinea Pig | **brighteilish**: Frostbite Bear (R), Frostbite Bear ×2, Cow (R), Unicorn (MFR), Pig (FR) |
-| 09:00 | **spwinkllfetti**: Slime, Slime (FR) | **Yamajyjopyvazelinov1**: Ride-A-Pet Potion ×4 |
-| 09:00 | **Slay_47573**: Ancient Dragon, Purrowl ×2, Admin Abuse Egg ×3, Golden Griffin, Dragonfly, Diamond Mahi Mahi, Easter Bunny, Golden Unicorn, Lemonade Stand | **TUA_Kamy05**: Ride-A-Pet Potion |
-| 09:00 | **Simonegamer16pro**: Diamond Dragon ×3, Ehecatl ×3, Robot ×3, Abyssinian Cat ×3, Tarantula ×3, Jumping Spider ×3 | **TUA_Kamy05**: Ride-A-Pet Potion |
-| 09:00 | **tarrace_house**: Paint Sealer ×12 | **tyjei736**: Fly-A-Pet Potion |
+| 09:11 | **GUODTIK**: Jester Dragon (NFR) | **KotMonster7**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
+| 09:11 | **Vitamirka**: Pain au Chat ×8 | **tyjei736**: Ride-A-Pet Potion ×2 |
+| 09:11 | **Vitamirka**: Chihuahua ×8 | **tyjei736**: Ride-A-Pet Potion ×2 |
+| 09:11 | **loiol1004**: Ice Saber, Slimingo Feather Teleporter, Whoopee Cushion, Celebration Firework Launcher, Staff Ingredient, Magic House Door, Classic Trade Stand, Pro Ghost Blaster | **lemon55001**: Ride-A-Pet Potion ×5 |
+| 09:11 | **mzrxxq**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
+| 09:11 | **iaMatthieu1**: Polar Bear (MFR), Ride-A-Pet Potion ×5 | **littyamelia**: Santa Hat ×9 |
+| 09:11 | **keissitojf**: Rainbow Stroller | **dnei30fast**: Ride-A-Pet Potion |
+| 09:11 | **ise_0889**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
+| 09:11 | **shh228763**: Cerberus (FR) | **bermido80**: Fly-A-Pet Potion |
+| 09:11 | **c_ischeese**: Giant Panda (R), Haetae (R), Spring Bunny Feet, Goth Shoes, Bunny Swirl | **67hvttestchip**: Goose (NFR), Cow (FR) ×2, Goose (R), Cabbit (FR), Unicorn Horn, 2022 Birthday Party Horn, Harp Seal (MFR) |
+| 09:11 | **koalla647**: Chocolate Chip Bat Dragon (FR), Peppermint Penguin (FR), Frost Fury (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **BlockJvBuilderKvRock**: Hedgehog (FR) |
+| 09:11 | **ise_0889**: Ride-A-Pet Potion | **milk59012**: Crystal Egg ×18 |
+| 09:11 | **atshejehej**: Dango Penguins (NFR) | **luvkingsley**: Ice Golem (NFR) |
+| 09:11 | **lilitmilashka**: Alicorn ×4 | **TUA_Kamy05**: Ride-A-Pet Potion |
+| 09:11 | **raccoonybaloony**: Crystal Egg ×15 | **Phoeb3_Chan**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
