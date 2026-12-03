@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 17:46 UTC by the scrape workflow._
+_Updated 2026-12-03 17:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 17:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 119,206 | 2026-12-03T17:45 |
-| elve | 23 | 137,517 | 2026-12-03T17:46 |
+| amvgg | 23 | 119,937 | 2026-12-03T17:56 |
+| elve | 23 | 138,385 | 2026-12-03T17:55 |
 
-## AMVGG completed trades: 103,955 total
+## AMVGG completed trades: 103,970 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 2,892 |
+| 2026-12-03 | 2,907 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 17:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:45 | **K5R9M**: Crystal Egg ×18 | **LizaTomura15**: Ride-A-Pet Potion |
-| 17:45 | **LizaTomura15**: Chihuahua ×3, Puptune | **calvita682**: Ride-A-Pet Potion |
-| 17:45 | **y54DV8GruREVhA**: Crystal Egg ×18 | **LizaTomura15**: Ride-A-Pet Potion |
-| 17:45 | **Ush_8044**: Chocolate Chip Bat Dragon | **milk59012**: Fairy Bat Dragon (FR), Toy Poodle (M), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
-| 17:45 | **ayeeeAva**: Mini Pig | **nekostachie**: Hot Doggo (FR), Ride-A-Pet Potion |
-| 17:45 | **shelinase**: Evil Chickatrice (N), Cassowary (N) | **mzrxxq**: Robo Dog (R) |
-| 17:45 | **hoschakaI**: Bat Dragon (FR) | **sigma232411**: Frost Dragon (FR) ×3, Albino Monkey (FR) |
-| 17:45 | **hoschakaI**: Giraffe (MFR) | **natesctrl**: Frost Dragon (FR) ×6, Frost Dragon (R), Frost Dragon, Owl |
-| 17:45 | **cattastic12321**: Giant Anteater, Pig (R) | **NotSweatyOnion**: Haetyphoon ×3 |
-| 17:45 | **ihaveahusxandx**: Cerberus (FR), Copycat (R), Ride-A-Pet Potion ×2 | **TOY_BONIE1916**: Majestic Pony (N) |
-| 17:45 | **stasa_90l**: Skelicorn (M), Fly-A-Pet Potion ×3 | **TOY_BONIE1916**: Arctic Fox (R) |
-| 17:45 | **bellaabaraaa**: Red Panda Ducky (M), 2D Kitty, Chocolate Chow-Chow | **JONZAL_HUMAN**: Pet Handler Pro Certificate |
-| 17:45 | **kiska_890890**: Mini Pig (FR), Lamb, Chocolate Dutch Guinea Pig (N), Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Sloth (R) | **horusbo111**: Arctic Reindeer (FR) |
-| 17:45 | **ssosena**: Ride-A-Pet Potion | **roblox_wert34**: Harp Seal |
-| 17:45 | **NinjaRoblox_12345**: Cow (FR), Ice Cream Cone Hat, Tiny Wings, Premium Monkey Box, Fly-A-Pet Potion ×3, Panda Pal, Teddy Skele, Golden Gift | **JONZAL_HUMAN**: Evil Unicorn (FR) |
+| 17:56 | **xiparo**: Pain au Chat ×13 | **isabelleloures**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 17:56 | **AlphaSkySilv3r2016**: Fly-A-Pet Potion ×5, Pet Handler Pro Certificate | **xxlKometalxx**: Munchkin Cat (R) |
+| 17:56 | **CrazyTrKerem54**: Cryptid (FR), King Bee (NFR), Gumball Caterpillar (M) ×2 | **kossshkameow**: Haetae (FR) |
+| 17:56 | **ikabackflip**: Strawberry Shortcake Bat Dragon (FR) | **Inclemnc**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
+| 17:56 | **Shanslaaaaaaay**: Retired Egg ×12 | **kittykornlovebird**: Chihuahua |
+| 17:56 | **nik_chikss**: Emberlight, Dragonfly | **Lolcec_74**: Snow Owl |
+| 17:51 | **kisiduff**: Fly-A-Pet Potion | **polinchhikk**: Pink Dog (M), Blue Cat (M), Badger (M) |
+| 17:51 | **volkodav0069**: Spring Bunny Hood, Chihuahua | **Hxunted_lv**: Dragonfruit Fox, Corn Doggo, Harp Seal |
+| 17:51 | **Taimuchii**: Bunny Swirl (MFR) | **DoN0tDisturbbb**:  |
+| 17:51 | **Taimuchii**: Bunny Swirl (MFR) | **DoN0tDisturbbb**:  |
+| 17:51 | **Tena_IsPeakfr**: Harp Seal (MFR) ×2, Water Rabbit (MFR) ×2, 2022 Birthday Party Horn, Amami Rabbit (MFR), Amami Rabbit (MR), Tiny Wings ×2 | **ixslzz**: Cryptid (R), Sugar Glider (FR), Propeller Hat |
+| 17:51 | **calismeshep**: Gemstone Egg ×2 | **xiparo**: Chihuahua ×3 |
+| 17:51 | **olivyeshkina2**: Strawberry Shortcake Bat Dragon (FR) | **patotective41**: Cow (FR) |
+| 17:51 | **ekitten9934**: Peppermint Penguin | **KIWIGrbx**: Shark Puppy, Lion Cub, Hare, Chocolate Dutch Guinea Pig, Harp Seal, Christmas Pudding Pup, Happy Clam, Ride-A-Pet Potion, Sushi Penguin |
+| 17:51 | **Dygabdl**: Pink Dog (M) | **k1s0k11**: Crystal Egg ×9 |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
