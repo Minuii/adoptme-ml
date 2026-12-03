@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 13:01 UTC by the scrape workflow._
+_Updated 2026-12-03 13:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 13:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 102,850 | 2026-12-03T13:00 |
-| elve | 23 | 120,724 | 2026-12-03T13:01 |
+| amvgg | 23 | 103,410 | 2026-12-03T13:11 |
+| elve | 23 | 121,574 | 2026-12-03T13:10 |
 
-## AMVGG completed trades: 102,847 total
+## AMVGG completed trades: 102,867 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 1,784 |
+| 2026-12-03 | 1,804 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 13:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:00 | **tarrace_house**: Paint Sealer ×12 | **cinni_xx**: Fly-A-Pet Potion |
-| 13:00 | **CloudAMs**: Crystal Egg ×18 | **ise_0889**: Ride-A-Pet Potion |
-| 13:00 | **angelicdreamyv**: S'mores Raccoon | **MNSATO_CAH**: Ride-A-Pet Potion |
-| 13:00 | **Killua_kun02**: Strawberry Tortle ×15 | **fakeaccountfortr**: Frost Dragon (FR) |
-| 13:00 | **Mukomi1888**: Frozen Penguin | **TTZombeymaudado**: Retired Egg ×6 |
-| 13:00 | **Hanakai46**: Sugar Glider (MFR), Strawberry Tortle (R), Dango Penguins (NFR) | **f4nolian**: Crow (NFR) |
-| 13:00 | **Aggr0berlin**: Cherub Chipmunk (M), Chick, Choco Penguin | **Egrassel_13**: Sunrise Duckling |
-| 13:00 | **dev_sde**: Irish Setter (M), Count Slothula | **uliiamiqw**: Ride-A-Pet Potion |
-| 13:00 | **Mm2_aha74**: Red Panda (MFR), Arctic Fox (R), Moon Rabbit (NR), Water Rabbit (NR), Snowball Pet (NFR), Happy Duckling (NFR), General Sheepdog (R), Swan (R), Frostbite Cub, Halloween White Skeleton Dog, Beaver (N), Orangutan (N) | **oeih61**: Fairy Bat Dragon (FR) |
-| 13:00 | **xluvr3nYT**: Flamingo (FR) | **divya_pro2011**: Unicorn Horn |
-| 13:00 | **CloudyFalconpro4**: Dragonfruit Fox (MFR) ×6 | **leruval**: Frost Dragon (FR) |
-| 13:00 | **Ddwkfmr**: Happy Duckling (MFR) | **Holicomoestas2323**: Pig (FR) |
-| 12:55 | **SoloGhost442149**: Christmas Pudding Pup | **ffdsfdjftyj**: Ride-A-Pet Potion ×5 |
-| 12:55 | **polenka027**: Turtle (FR), Kangaroo (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **TulipPetal_1**: Turtle (NFR) |
-| 12:55 | **artem_rbz18**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **mp4xylo**: Arctic Dusk Dragon (FR) |
+| 13:11 | **tteokbqkki**: Mythic Egg ×4 | **TTZombeymaudado**: Fly-A-Pet Potion |
+| 13:11 | **Dasha_Olav**: Rain Cloud Hat, Spring Bunny Hood, Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×8 | **Larryy7890**: Mini Pig (FR) |
+| 13:11 | **nuggets0162**: Drake (MR) | **adri_an9878**: Kangaroo (FR) |
+| 13:11 | **KOMOVI9990**: Cryptid (R) | **testingthingsidunno**: Pink Cat (NFR), Polar Bear (NFR), Happy Duckling (M), Vermilion Butterfly (M), Punk Pony (M), Haetyphoon, Seafoam Butterfly (M), Ice Cube (MFR), Tuxedo Cat (N), Mistletroll (MR), Chihuahua (MR), Cupid Dragon (NFR), Ghostly Cat (MR) |
+| 13:11 | **YOKOZ303**: Arctic Fox (FR) | **Fiujdloslah875**: Fly-A-Pet Potion ×5 |
+| 13:11 | **BMWSHKA666**: Ballet Swan (FR) | **Yumi_Rose8**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 13:11 | **xiparo**: Pain au Chat ×18 | **9Bunny6498**: Chihuahua ×18 |
+| 13:11 | **xiparo**: Pain au Chat ×4 | **jasminesep16**: Ride-A-Pet Potion |
+| 13:11 | **xXDestroyerCatXx**: Frostbite Bear (FR), Kookaburra (NFR) | **0hvv4lX**: Bat Dragon Cuddle Animated Sticker |
+| 13:11 | **SoloGhost442149**: Golden Albatross (R), Huntsman Robin ×3 | **gabrielcore123**: Ride-A-Pet Potion |
+| 13:11 | **chapa4ka579**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **gray05man**: Cow (FR) |
+| 13:11 | **addmysecondaccount**: Siamese Cat, Jumpscare | **ezzzzyy3**: Siamese Cat |
+| 13:11 | **21kStock**: Candy Cannon | **sleepy_s0ren**: Evil Unicorn (NFR) |
+| 13:11 | **SoloGhost442149**: German Shepherd | **vladmir175**: Ride-A-Pet Potion |
+| 13:11 | **4mihka24**: Peppermint Penguin (R), Ride-A-Pet Potion | **povelitel_kyni228**: Peppermint Penguin (FR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
