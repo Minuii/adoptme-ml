@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 12:11 UTC by the scrape workflow._
+_Updated 2026-12-03 12:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 12:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 100,398 | 2026-12-03T12:11 |
-| elve | 23 | 118,157 | 2026-12-03T12:10 |
+| amvgg | 23 | 100,583 | 2026-12-03T12:15 |
+| elve | 23 | 118,175 | 2026-12-03T12:15 |
 
-## AMVGG completed trades: 102,675 total
+## AMVGG completed trades: 102,681 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 1,612 |
+| 2026-12-03 | 1,618 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,6 +39,12 @@ _Updated 2026-12-03 12:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:15 | **AmvggPi0n41K**: Dango Penguins (MFR), 2022 Birthday Party Hat, Ride-A-Pet Potion | **Aodpwsnwo**: Hedgehog (FR) |
+| 12:15 | **DefinitelyNotCha6**: Pink Cat Ear Headphones, Rain Hat | **PREPPY_ROBLOXWORLD1**: Fly-A-Pet Potion |
+| 12:15 | **Just_Mattluo**: Golden Dragon (R), Stray Cat Dragon (N), Bloodhound (N), Skelicorn (N) | **Maelleblush**: Ride-A-Pet Potion ×2 |
+| 12:15 | **dawg1723**: Strawberry Shortcake Bat Dragon (MFR), Chocolate Chip Bat Dragon (MFR), Bald Eagle (MFR) | **Serenadf13**: Bat Dragon (FR) |
+| 12:15 | **Dante_13Kartzm565612**: Fly-A-Pet Potion ×4 | **flower_1851**: Cupid Dragon (FR) |
+| 12:15 | **00099hh1**: Arctic Reindeer (FR) | **kulveqq**: Cow (FR) ×2, Fly-A-Pet Potion ×2 |
 | 12:11 | **zxl0106**: Ride-A-Pet Potion | **esmeralda2597**: Urban Egg |
 | 12:11 | **lockefoo**: Super Saru (MFR), Golden Jaguar (MFR), Clover Cow (MFR), Clownfish (N), Easter Bunny (N), Lunar Tiger (N), Dog | **Malina1915**: Cow (FR) |
 | 12:11 | **Nasty_7392**: Strawberry Shortcake Bat Dragon (FR) | **PixiePawsTrade**: Cow (FR) |
@@ -48,12 +54,6 @@ _Updated 2026-12-03 12:11 UTC by the scrape workflow._
 | 12:11 | **lockefoo**: Yule Log Dog (MFR), Chocolate Dutch Guinea Pig (MFR), Goldhorn (MFR), Orange Butterfly (MFR), Unicorn (MFR), Frostclaw (MFR), St Bernard (MFR), Zodiac Minion Chick (MFR), Sea Angel (MFR), Kappakid (MFR), Orange Betta Fish (MFR), Sakura Spirit (NFR), Ballet Swan (NFR), Haetyphoon (NFR), Winged Tiger (R), Werewolf (FR), Happy Duckling (M), Undead Elk (M) | **leruval**: Frost Dragon (FR) |
 | 12:11 | **Leon334087**: Chocolate Dutch Guinea Pig (MR), Giant Gold Scarab (R), Velocirooster | **Artyrtik_GG**: Chocolate Chip Bat Dragon (FR) |
 | 12:11 | **shh228763**: Cobra (FR) | **qO_Opli**: Ride-A-Pet Potion |
-| 12:11 | **iloleta_pro23**: Water Moon Bear (NR), Monkey (NR) | **qO_Opli**: Ride-A-Pet Potion ×2 |
-| 12:11 | **elisethefireninja**: Little Lamb (NR), Shiba Inu (N), Toucan (N), Dragon | **so_funnylike**: Ride-A-Pet Potion |
-| 12:11 | **SimJaeRoo**: Majestic Pony (MR) | **Ivyswrld1**: Mini Pig (FR) |
-| 12:11 | **wx8zqxx**: Cow (FR), 2022 Birthday Party Hat | **WhinyBuny**: Cupid Dragon (NFR) ×2 |
-| 12:11 | **your3mystump0**: Polar Bear, Spring Bunny Feet | **DinnieLildina**: Copycat |
-| 12:11 | **Zam0cek**: Shadow Dragon Ducky, Lunar White Tiger (R), Electric Hornet ×4, Mouse (NR), Purrowl, Dragonfly, Cocoadile (R), Arctic Hare | **booluqx**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
