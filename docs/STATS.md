@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 22:46 UTC by the scrape workflow._
+_Updated 2026-12-03 22:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 22:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 135,475 | 2026-12-03T22:45 |
-| elve | 23 | 154,701 | 2026-12-03T22:46 |
+| amvgg | 23 | 135,949 | 2026-12-03T22:56 |
+| elve | 23 | 155,434 | 2026-12-03T22:55 |
 
-## AMVGG completed trades: 105,026 total
+## AMVGG completed trades: 105,069 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 3,963 |
+| 2026-12-03 | 4,006 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 22:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:45 | **123quavk**: Cheetah (R) | **mk1qez**: Dragonfruit Fox |
-| 22:45 | **0ABX7**: Cryptid (FR), Binturong (MR) | **Dessertsandfoods**: Haetae (FR) |
-| 22:45 | **kurkyma1amykruk**: Frost Unicorn (R) | **dadjio6alt**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×2 |
-| 22:45 | **Sameterryy**: Ballet Swan | **dadjio6alt**: Fly-A-Pet Potion ×2 |
-| 22:45 | **itzzdxavid**: Arctic Reindeer (NFR) ×2, Dalmatian (FR), Monkey King (R) | **Zolombo7**: Frost Dragon (FR) |
-| 22:45 | **Tuti89975**: Frost Dragon (FR) ×3, Kangaroo (FR) | **ra3Iy**: Bat Dragon (FR) |
-| 22:45 | **ContentOtter9075**: Gumball Caterpillar (M) | **is_Hector**: Ride-A-Pet Potion |
-| 22:45 | **Vladi5rt9**: Arctic Reindeer (NFR) | **Thechosen891**: Chocolate Chip Bat Dragon (NFR) |
-| 22:45 | **vivicacke17**: Cow (FR) | **boyangirlxd**: Strawberry Shortcake Bat Dragon (FR) |
-| 22:41 | **realestfrfr7**: Chocolate Dutch Guinea Pig ×6 | **tyjei736**: Ride-A-Pet Potion ×7 |
-| 22:41 | **trapledy31**: Caramelgeist (M) ×2 | **chebiakk**: Ride-A-Pet Potion |
-| 22:41 | **xXcraziXx2**: Goose (FR) | **Lerochka_5457**: Chocolate Chip Bat Dragon (FR) |
-| 22:41 | **ugor1985**: Lion Cub (MFR), Shark Puppy (FR) | **Loveflowers871**: Hare (MFR), Harp Seal (MFR), Ice Cream Hermit Crab (NFR), Goose (R), Hare |
-| 22:41 | **trapledy31**: Pupcicle ×3 | **xikell**: Ride-A-Pet Potion |
-| 22:41 | **sparklepepper5**: Frost Dragon (FR) | **vdkskull**: Strawberry Tortle ×16 |
+| 22:56 | **MohamedAfj1**: Jousting Horse (MFR), 2022 Birthday Party Hat, Rain Cloud Hat ×2, Golden Hamster (MFR), Halloween Black Axe Guitar Accessory | **Lewraynzz**: Pirate Ghost Capuchin Monkey (MFR) |
+| 22:56 | **wavehrt**: Rainbow Maker, Shark (NR), Brown Bear (NFR), Fly-A-Pet Potion ×5 | **ItsNickk310**: Owlbear (MFR) |
+| 22:56 | **leafing_sprouts**: Ride-A-Pet Potion | **Bush_Cat0**: Pirate Ship House |
+| 22:56 | **Bush_Cat0**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
+| 22:56 | **FrontalSphere85**: Parrot (FR), Unicorn Horn, Spring Bunny Hood ×2, Toaster Hat, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Julia433_01**: Owl (FR) |
+| 22:56 | **Micx_ss**: Flaming Fox (MFR), Irish Water Spaniel (N), Shiver Wolf (M), Pain au Chat (MFR) | **HRIIIS616**: Munchkin Cat (MFR) |
+| 22:56 | **charmiholding**: Chocolate Chip Bat Dragon (NFR), Fly-A-Pet Potion ×5 | **CamilliSousa67**: Turtle (MFR) |
+| 22:56 | **elproXD_7v7**: Fly-A-Pet Potion ×2 | **R4kert**: Copycat |
+| 22:56 | **str4wberry_blues**: Glacier Moth (MFR), Shark Puppy (NFR), Pig (R) | **Vicky_200804**: Candicorn (MFR) |
+| 22:56 | **jxzhsxhp**: Fly-A-Pet Potion | **KatsuTatsuya**: Mochi Meow (M) |
+| 22:56 | **SZAismyworld0**: Ride-A-Pet Potion ×3 | **AiBike_2akk**: Dragonfruit Fox |
+| 22:56 | **2creme1sucre**: Latte Kitsune (R) | **heladitoooUnU**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 22:56 | **Hunatere**: Haetae (FR), Skelicorn | **MageoGamerDode**: Candicorn (MFR) |
+| 22:56 | **6arixia**: Rainbow Maker, 2022 Birthday Party Hat, 2022 Birthday Cake, Unicorn Backpack, Rain Cloud Hat, Unicorn Horn, Pancake Stack, Ride-A-Pet Potion | **Pidilypops2nd**: Hot Doggo (FR), Goose (FR), Cabbit (FR), Sugar Glider (FR), Bush Elephant (R), Shark Puppy (R) |
+| 22:56 | **boundedmoney**: Diamond Hummingbird | **Ems090311**: Ride-A-Pet Potion, Fly-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
