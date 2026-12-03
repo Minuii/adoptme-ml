@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 10:41 UTC by the scrape workflow._
+_Updated 2026-12-03 10:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 10:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 96,193 | 2026-12-03T10:41 |
-| elve | 23 | 113,215 | 2026-12-03T10:40 |
+| amvgg | 23 | 96,344 | 2026-12-03T10:45 |
+| elve | 23 | 113,272 | 2026-12-03T10:46 |
 
-## AMVGG completed trades: 102,374 total
+## AMVGG completed trades: 102,396 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 1,311 |
+| 2026-12-03 | 1,333 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 10:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:41 | **Mac1251727**: Mushroom Friend, Maneki-Neko, Three Blind Mice, Huntsman Robin | **Lianana53**: Fly-A-Pet Potion |
-| 10:36 | **galaxy_moonster**: Diamond Butterfly (FR), Spring Bunny Hood | **stayter213**: Alley Cat (MFR) |
-| 10:36 | **pastelirosdekawaiki**: Shrew (MFR) | **nic0l3xxe**: Red Dutch Guinea Pig (MFR) |
-| 10:36 | **milka_140320**: Many Mackerel (NR) | **IconsChew**: Turtle (FR) |
-| 10:36 | **erickproari**: Mr. Whiskerpips ×2 | **Kvetka198**: Ride-A-Pet Potion |
-| 10:36 | **Reset40437434**: Ride-A-Pet Potion ×7 | **souIeaterxx**: Christmas Pudding Pup (FR) |
-| 10:36 | **adorbxmike**: Ride-A-Pet Potion, Chick Backpack | **Navilolp**: Cold Cube (NFR) |
-| 10:36 | **raeshiia**: Latte Kitsune (NFR) | **Mintsunooi**: 2022 Birthday Party Horn |
-| 10:36 | **Baby_CuteJenny**: Albino Bat, Bunny Swirl | **ll_90dfhj**: Kiwi |
-| 10:36 | **GAMER_HAIFA**: Ride-A-Pet Potion ×6 | **eifjrjjdcidu**: Dragonfruit Fox ×3 |
-| 10:36 | **nabozari112**: Velocirooster (NR) | **NoobToNorthernLands**: Frost Unicorn (FR) |
-| 10:36 | **YoshiNightmare**: Werewolf (NFR) | **formalepoch**: Sugar Glider, Sugar Glider (R) |
-| 10:36 | **K1MM007**: Halloween Evil Dachshund (MFR), Strawberry Penguin | **itsLevi_storm697**: Haetyphoon ×3 |
-| 10:36 | **m1xa_0**: Hot Doggo (MFR) | **fanegorakrida2014**: Hot Doggo (R) ×3, Hot Doggo ×2, Hot Doggo (NFR), Candicorn (NFR), Candicorn (FR), Ride-A-Pet Potion, Candicorn (R) ×2 |
-| 10:36 | **Alaska_rdx**: Corgi ×8, Ginger Cat ×9 | **EJ_vbz**: Ride-A-Pet Potion |
+| 10:45 | **suniisw**: Tiny Wings | **SpinsStars_8**: Pig (FR) |
+| 10:45 | **dammam_1234**: Fly-A-Pet Potion | **Dinulya81**: Corn Doggo |
+| 10:45 | **Mochi_Bunno**: Puppeteer Hand, Retired Egg ×3 | **esther3lla**: White Chef Hat |
+| 10:45 | **Shanslaaaaaaay**: Retired Egg ×12 | **wiqxos**: Chihuahua |
+| 10:45 | **oh_eql**: Ride-A-Pet Potion ×2 | **esther3lla**: Fly-A-Pet Potion, Orangutan (N), Black Rhino (N) |
+| 10:45 | **NeonPixel79687**: Throwback Egg ×18 | **Yanadanilova12**: Three Blind Mice |
+| 10:45 | **demidemi444**: Kitsune (MFR) | **xXziaGirlzX**: Tasmanian Devil (MFR) |
+| 10:45 | **Navilolp**: Mochi Meow (N), Golden Griffin | **Yurika_Xleb**: Ride-A-Pet Potion |
+| 10:45 | **Yiiinn3**: Evil Unicorn (FR) | **PRODAZA_STARPETS**: Harp Seal (MFR), Mini Schnauzer (MFR), Tuxedo Cat (MFR), Binturong (MFR), King Bee (MFR), Tuxedo Cat (N), Green Amazon (MR) |
+| 10:45 | **Shanslaaaaaaay**: Retired Egg ×12 | **buriedxc0rpse**: Chihuahua |
+| 10:45 | **xiparo**: Chihuahua ×18 | **RENZSOMERA**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 10:45 | **Malinamyn**: Angus Bull, Fire Mare, English Sheepdog (R) | **MapleLull**: Ride-A-Pet Potion |
+| 10:45 | **luvyerh**: Flamingo (R) | **pifi6667**: Arctic Fox (R), Pig (R), Lamb (R) |
+| 10:45 | **luvyerh**: Spring Bunny Hood | **CantLoginaa**: Ride-A-Pet Potion ×4 |
+| 10:45 | **kica55**: Fly-A-Pet Potion | **Girliejuststfu**: Skelicorn (M) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
