@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 15:16 UTC by the scrape workflow._
+_Updated 2026-12-03 15:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 15:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 110,027 | 2026-12-03T15:15 |
-| elve | 23 | 128,450 | 2026-12-03T15:16 |
+| amvgg | 23 | 110,635 | 2026-12-03T15:26 |
+| elve | 23 | 129,345 | 2026-12-03T15:25 |
 
-## AMVGG completed trades: 103,370 total
+## AMVGG completed trades: 103,402 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 2,307 |
+| 2026-12-03 | 2,339 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 15:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:15 | **regina_12z**: Fly-A-Pet Potion | **tdhdhshjeh**: Snow Owl (FR) |
-| 15:15 | **EmeraIdEire**: Unicorn (MFR), Latte Kitsune (R), Kitty Bat (NR), Ride-A-Pet Potion | **aumanpu**: Kangaroo (FR) |
-| 15:15 | **LightningCheetah2451**: English Sheepdog, Chick | **kiril_8123**: Ride-A-Pet Potion |
-| 15:15 | **228_AUDITOR66**: Watery Wings, Purple & Green Beads, Yellow Designer Backpack, Chick Backpack, Fantastical Wings, Postie Van, Stocked Santa Sleigh, Festive Wagon | **kiril_8123**: Ride-A-Pet Potion |
-| 15:15 | **MITKOVX**: Goose (FR), Jellyfish (NFR), Cow (FR) ×2, Peppermint Penguin (FR) ×2, Thinking Hat | **Callebbuchila**: Owl (FR) |
-| 15:15 | **Inezrx**: Cryptid (FR) ×2 | **ruinedbleeded**: Crow (FR), Werewolf (NR), Nessie (FR), Cupid Dragon (R), Fly-A-Pet Potion |
-| 15:15 | **elvifae**: Sushi Penguin | **9zllmm**: Pupcicle ×2 |
-| 15:15 | **snowdrift18**: Christmas Pudding Pup | **CMETANKA_H24**: Tri-horned Treehopper (R) |
-| 15:15 | **awwweyui**: Hooray | **mimimusasusu**: Ride-A-Pet Potion |
-| 15:15 | **wave2enzo**: Unicorn (MFR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2, Chocolate Dutch Guinea Pig | **Trumba95**: Fairy Bat Dragon (FR) |
-| 15:15 | **lilmlp**: Ride-A-Pet Potion ×10 | **Clounifesob**: Munchkin Cat |
-| 15:15 | **Milasf41**: Chocolate Chip Bat Dragon (FR) | **FurryMangle8783**: Cow (FR) |
-| 15:15 | **VvK1e**: Fly-A-Pet Potion | **TEODOR_FUR**: Lamb (R) |
-| 15:15 | **wrixcte**: Tegu (M), Garden Snake (M), California Condor (M) | **chebiakk**: Fly-A-Pet Potion |
-| 15:15 | **xxBrooke_Pinkxx**: Chocolate Chip Bat Dragon (FR), Arctic Fox (FR), Burger Bear (MR), Copycat, Sloth (MR) | **gag_gaag**: Dalmatian (FR) |
+| 15:26 | **Mochi_Bunno**: Crystal Egg ×15 | **84382g**: Ride-A-Pet Potion |
+| 15:26 | **HoliviaGold**: Spring Bunny Hood | **l1uvxiq**: Pet Handler Pro Certificate ×2 |
+| 15:26 | **Thomasgregory107**: Werewolf (FR) ×2, Magma Snail (MR) | **gogo549**: Strawberry Tortle ×2 |
+| 15:26 | **bloodymedsss**: Mini Pig (FR), Sugar Glider (FR) ×2, Cabbit (FR), Winged Tiger (FR), Caterpillar | **karamelka486**: Arctic Dusk Dragon (MFR), Ring-Tailed Lemur (MFR) |
+| 15:26 | **UnicornGamer5381**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **itemhouse1**: Arctic Dusk Dragon (R) |
+| 15:26 | **blackcupkakeuwu**: Ermine (N) | **darkl0bby21**: Choco Penguin (N) |
+| 15:26 | **Michaeltolony**: Toucan | **meow_Bnaa**: Ginger Cat |
+| 15:26 | **yolopie236**: Solaris Animated Sticker, Soulfire Animated Sticker ×2 | **jaundita23**: Mighty Haetyphoon Animated Sticker |
+| 15:26 | **Vqmpstqrry**: Kangaroo (MFR), Pancake Stack | **cUtE_Nefelh**: Munchkin Cat (MFR) |
+| 15:26 | **iyann_arl**: Dragonfruit Fox ×16 | **margini_mini**: Fairy Bat Dragon (R), Arctic Fox (R), Ride-A-Pet Potion |
+| 15:26 | **healthytoenailheehee**: Rain Boots, Amami Rabbit | **clqvdxyalt**: Sailor Cap |
+| 15:26 | **Speeddrawaccaount2**: Cow (FR) ×2, Ride-A-Pet Potion ×3 | **AlinchikKin**: Cow (NFR) |
+| 15:26 | **you35o**: Dango Penguins ×15 | **viksksq**: Alpaca (FR) |
+| 15:26 | **AADAM233**: Hooray Pink Mega Neon Paint, Ruddy Duck (M) | **werreriss0**: Candyfloss Mega Neon Paint |
+| 15:26 | **w3rtvv**: Chihuahua, Hooray, Diamond Griffin, Golden Unicorn, Dragonfly, Toucan, Ginger Cat, Crimson Cape | **morgen67svo**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
