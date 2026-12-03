@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 02:26 UTC by the scrape workflow._
+_Updated 2026-12-03 02:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 02:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 76,909 | 2026-12-03T02:25 |
-| elve | 23 | 88,656 | 2026-12-03T02:25 |
+| amvgg | 23 | 77,095 | 2026-12-03T02:30 |
+| elve | 23 | 88,726 | 2026-12-03T02:31 |
 
-## AMVGG completed trades: 101,402 total
+## AMVGG completed trades: 101,409 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 339 |
+| 2026-12-03 | 346 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,6 +39,13 @@ _Updated 2026-12-03 02:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:30 | **Justamexuwu**: Turtle (NFR) | **isaa5332**: Arctic Reindeer (FR) |
+| 02:30 | **skibididumb015**: Unicorn Horn | **Itsnotmaary**: Candicorn (FR), Banana Hat, Bready Necklace |
+| 02:30 | **Sasukepro800**: Parrot (FR), Lion | **Zane_0455**: Balloon Unicorn (FR) |
+| 02:30 | **fandeainu4**: Werewolf (FR), Fallow Deer (R), Moose Calf (R), Chocolate Chip Bat Dragon Backpack | **keepitcommin267**: Cabbit (FR) |
+| 02:30 | **VioIetSouls**: Cow (FR), Ride-A-Pet Potion | **PandaWarsPlayz**: Strawberry Shortcake Bat Dragon (FR) |
+| 02:30 | **puppiesxpawws**: Jellyfish (MFR), Ice Cream Cone Hat | **IconsChew**: African Wild Dog |
+| 02:30 | **obv1manya**: Evil Unicorn (FR), Hare (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **CloudyFalconpro4**: Mini Pig (NFR) |
 | 02:25 | **noemihgvgv**: Strawberry Shortcake Bow, Santa's Bow, Heart Lock Necklace | **AubreyxBuilds**: Ride-A-Pet Potion |
 | 02:25 | **clumhsy**: Pupcake (MFR), Harp Seal (NR), Cherub Chipmunk (N), Ocelot (N), Sneak Weasel (N), Shih Tzu (N), Clumpty (N), Gumball Caterpillar (N), Starfish (FR), Kappakid (R), Toasty Red Panda (N), Fly-A-Pet Potion | **XiuLi1234**: Unicorn Horn |
 | 02:25 | **kaibodydump**: Alpaca (MFR), Spring Bunny Hood, Fly-A-Pet Potion ×2 | **1vkx3**: Haetae (NFR) |
@@ -47,13 +54,6 @@ _Updated 2026-12-03 02:26 UTC by the scrape workflow._
 | 02:25 | **abdoosaad**: Shark Puppy (R) | **che12young**: Corn Doggo (FR), Unicorn (NR), Spring Bunny Hood, Pupcake |
 | 02:25 | **1l9v3_u**: Shadow Dragon (FR), Frost Dragon (NFR), Strawberry Shortcake Bat Dragon (FR), Halo | **Mamafalcon17**: Bat Dragon (FR), Balloon Unicorn (FR) ×2 |
 | 02:25 | **admtradeonly**: Ride-A-Pet Potion | **Edwinisme4th**: Shiver Wolf (R) |
-| 02:25 | **Patricialxser**: Jumpscare, Glyptodon Ducky, Granny Wolf, Clumpty | **xxlazypiggyxx**: Lunar Tiger |
-| 02:25 | **mawifa123**: Turtle (FR) | **the3reveng**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion |
-| 02:25 | **arielel_elfirfiicf**: Chihuahua ×17 | **191919y2**: Ride-A-Pet Potion ×4 |
-| 02:25 | **qkrbed**: Arctic Fox (FR) | **XxLowkey_KenixX**: Fly-A-Pet Potion ×5 |
-| 02:25 | **Orphixia**: Bat (MFR) | **kietashka**: Ride-A-Pet Potion ×3 |
-| 02:25 | **Merjaine**: Catte (MFR) | **Paipapaprapaa**: Tilcayo |
-| 02:25 | **Inganta07**: Ride-A-Pet Potion | **QnJuegaEstoEn2025**: Scarebear |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
