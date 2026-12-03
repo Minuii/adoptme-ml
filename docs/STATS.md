@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 16:56 UTC by the scrape workflow._
+_Updated 2026-12-03 17:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 16:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 116,138 | 2026-12-03T16:56 |
-| elve | 23 | 134,823 | 2026-12-03T16:55 |
+| amvgg | 23 | 116,421 | 2026-12-03T17:00 |
+| elve | 23 | 134,900 | 2026-12-03T17:01 |
 
-## AMVGG completed trades: 103,748 total
+## AMVGG completed trades: 103,754 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 2,685 |
+| 2026-12-03 | 2,691 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,6 +39,12 @@ _Updated 2026-12-03 16:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 17:00 | **samir123445457**: Hedgehog (FR), Ride-A-Pet Potion, Fly-A-Pet Potion | **rubioOnYTalt1**: Haetyphoon ×13 |
+| 17:00 | **menacegrl**: Winged Tiger (FR) | **hjhjfjfjfy**: Haetyphoon, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 17:00 | **Bubblesby_bailey1234**: Ride-A-Pet Potion ×5, Golden Bone, Happy Duckling | **valya45667iy553445**: Strawberry Clip, Flower Beret, Ghost Kitty Backpack, Bunny Ear Tiara, Festive Antlers, Red & Yellow Beads, Purple & Green Beads, Hare Box, Duckling Box, Easter Eggy Box, Halloween Chick Box, Standard Gibbon Box, Kelp Raider Box, Spider Gift, Aberdeen Angus Box, Choccybunny Box, Rubber Ducky Box, Poltergeist Box |
+| 17:00 | **luvvr4him**: Yellow Butterfly (N), Pink Dog (N) | **Omar2002548**: Mochi Meow Tumble Animated Sticker |
+| 17:00 | **morze68**: Mini Pig (R) | **exlopal**: Cherry-On-Top, Dragonfruit Fox (N), Unicorn Backpack ×2 |
+| 17:00 | **Rubydxmn**: Owlbear | **VvK1e**: Ride-A-Pet Potion ×4, Crystal Egg ×4 |
 | 16:56 | **mk1qez**: Owl (FR), Ice Cream Cone Hat | **3L1EE**: Balloon Unicorn (FR), Hot Doggo (FR) |
 | 16:56 | **black5786t**: Turtle (FR), Lion (R) | **Sofya3285**: Hot Doggo (FR) |
 | 16:56 | **Ethtown123**: Nessie (MFR), Christmas Pudding Pup (NR), Fly-A-Pet Potion | **myladygototheriptide**: Christmas Pudding Pup (MFR), 2022 Birthday Cupcake Shoes |
@@ -48,12 +54,6 @@ _Updated 2026-12-03 16:56 UTC by the scrape workflow._
 | 16:56 | **LaymushkaUwU**: Pet Handler Pro Certificate | **ferxfermary**: Dire Wolf (M) |
 | 16:56 | **atracttion**: Strawberry Shortcake Bat Dragon (FR) ×2, Cow, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **NotSweatyOnion**: Astronaut Gorilla (MFR), Red Squirrel (MFR), Pretty Pony (MFR), Brown Bear (MFR) |
 | 16:56 | **SierraPlayzADM**: Retired Egg ×15 | **AMREGGIO**: Chameleon |
-| 16:56 | **nxilln**: Arctic Reindeer (FR), Fly-A-Pet Potion | **w4nd3ringG0d**: Dango Penguins (MFR), Spring Bunny Hood |
-| 16:56 | **Elf_Deme**: Bathtub, Fly-A-Pet Potion ×2 | **JONZAL_HUMAN**: Toaster Hat |
-| 16:56 | **Amvgg_2357**: Fairy Bat Dragon (FR) | **skdjq89**: Shark Puppy, Lion Cub, Christmas Pudding Pup, Snow Monkey, Leopard Shark, Strawberry Shortcake Bow |
-| 16:56 | **milkwars**: Giraffe (FR), Haetae (NR), Candicorn (NFR), Munchkin Cat | **cocob4by**: Bat Dragon (FR) |
-| 16:56 | **jason75_0**: Dalmatian, Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR), Arctic Dusk Dragon (NR), Latte Kitsune (NR), Ice Cream Cone Hat, Fly-A-Pet Potion ×2 | **Siraj6118**: Frost Dragon (FR) |
-| 16:56 | **sweetpinkcryptid**: Arctic Reindeer (NFR), Brown Bear (NR) | **didjdjdhdhdj**: Strawberry Shortcake Bat Dragon ×3 |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
