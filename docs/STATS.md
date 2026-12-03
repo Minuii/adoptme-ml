@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 02:31 UTC by the scrape workflow._
+_Updated 2026-12-03 02:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 02:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 77,095 | 2026-12-03T02:30 |
-| elve | 23 | 88,726 | 2026-12-03T02:31 |
+| amvgg | 23 | 77,491 | 2026-12-03T02:40 |
+| elve | 23 | 89,492 | 2026-12-03T02:40 |
 
-## AMVGG completed trades: 101,409 total
+## AMVGG completed trades: 101,440 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 346 |
+| 2026-12-03 | 377 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 02:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:30 | **Justamexuwu**: Turtle (NFR) | **isaa5332**: Arctic Reindeer (FR) |
-| 02:30 | **skibididumb015**: Unicorn Horn | **Itsnotmaary**: Candicorn (FR), Banana Hat, Bready Necklace |
-| 02:30 | **Sasukepro800**: Parrot (FR), Lion | **Zane_0455**: Balloon Unicorn (FR) |
-| 02:30 | **fandeainu4**: Werewolf (FR), Fallow Deer (R), Moose Calf (R), Chocolate Chip Bat Dragon Backpack | **keepitcommin267**: Cabbit (FR) |
-| 02:30 | **VioIetSouls**: Cow (FR), Ride-A-Pet Potion | **PandaWarsPlayz**: Strawberry Shortcake Bat Dragon (FR) |
-| 02:30 | **puppiesxpawws**: Jellyfish (MFR), Ice Cream Cone Hat | **IconsChew**: African Wild Dog |
-| 02:30 | **obv1manya**: Evil Unicorn (FR), Hare (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **CloudyFalconpro4**: Mini Pig (NFR) |
-| 02:25 | **noemihgvgv**: Strawberry Shortcake Bow, Santa's Bow, Heart Lock Necklace | **AubreyxBuilds**: Ride-A-Pet Potion |
-| 02:25 | **clumhsy**: Pupcake (MFR), Harp Seal (NR), Cherub Chipmunk (N), Ocelot (N), Sneak Weasel (N), Shih Tzu (N), Clumpty (N), Gumball Caterpillar (N), Starfish (FR), Kappakid (R), Toasty Red Panda (N), Fly-A-Pet Potion | **XiuLi1234**: Unicorn Horn |
-| 02:25 | **kaibodydump**: Alpaca (MFR), Spring Bunny Hood, Fly-A-Pet Potion ×2 | **1vkx3**: Haetae (NFR) |
-| 02:25 | **AzamatR11**: Unicorn (MFR) | **hugonyang**: Ride-A-Pet Potion ×14 |
-| 02:25 | **poshol_naxouPwP**: Fairy Bat Dragon (R), Fly-A-Pet Potion ×2 | **Angelika_13V**: Tilcayo, Red Dutch Guinea Pig (FR), Pomeranian (MFR), Cat (MFR), Cat (MR), Dragonfruit Fox (R) |
-| 02:25 | **abdoosaad**: Shark Puppy (R) | **che12young**: Corn Doggo (FR), Unicorn (NR), Spring Bunny Hood, Pupcake |
-| 02:25 | **1l9v3_u**: Shadow Dragon (FR), Frost Dragon (NFR), Strawberry Shortcake Bat Dragon (FR), Halo | **Mamafalcon17**: Bat Dragon (FR), Balloon Unicorn (FR) ×2 |
-| 02:25 | **admtradeonly**: Ride-A-Pet Potion | **Edwinisme4th**: Shiver Wolf (R) |
+| 02:40 | **Inganta07**: Fly-A-Pet Potion ×3 | **atracttion**: Frost Fury (FR) |
+| 02:40 | **eliismellyy**: Tilcayo, Chihuahua | **qxciine**: Tilcayo (R) |
+| 02:40 | **NaJaemin120**: Rainbow Dragon (NFR), Unicorn | **Angelllbee098**: Unicorn (MFR) |
+| 02:40 | **fatnekoi**: Kiwi Kiwi ×2 | **badygirl098**: Ride-A-Pet Potion |
+| 02:40 | **Ashley_roblooxplays**: Strawberry Shortcake Bat Dragon (FR) | **Skygui777**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 02:40 | **Marilynbrandt662**: Border Collie (MFR), Munchkin Cat (MR), Sakura Spirit (NR) | **atracttion**: Frost Dragon (FR) |
+| 02:40 | **mawifa123**: Werewolf (FR) | **the3reveng**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
+| 02:40 | **AbbyIzCoOl1**: Parrot (FR) | **Alviann09**: Cryptid (FR), Unicorn Horn, Tiny Wings, Rain Cloud Hat |
+| 02:40 | **ath_ria**: Panda (F), Stygian Owl (N), Corgi (N) | **Romeu_1978**: Panda (FR) |
+| 02:40 | **lkmsdfw**: Ride-A-Pet Potion ×3 | **loiol1004**: Homeing Rocket, Dance Arcade Stand, Marshmallow Stand, Premium Camping Tent, Premium Fire Pit, Moon Viewing Bench |
+| 02:40 | **L11L1A**: Strawberry Tortle, Pancake Stack, Pink Heart Glasses | **Janzirra**: Fairy Bat Dragon (FR) |
+| 02:40 | **Inganta07**: Ride-A-Pet Potion | **QnJuegaEstoEn2025**: Harp Seal |
+| 02:40 | **isabellahdv2011**: Cotton Candy Hat, Onza, Little Lamb | **Mitsubakim**: Thinking Hat |
+| 02:35 | **admtradeonly**: Strawberry Tortle | **Jellybeans_8789**: Crocodile (R), Cow Calf (MR) |
+| 02:35 | **Alessandro_00019**: Fairy Bat Dragon (MFR), Goose (NFR) | **TANSKlN**: Grim Dragon (MFR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
