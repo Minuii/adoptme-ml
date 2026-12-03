@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 22:11 UTC by the scrape workflow._
+_Updated 2026-12-03 22:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 22:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 133,896 | 2026-12-03T22:11 |
-| elve | 23 | 152,981 | 2026-12-03T22:10 |
+| amvgg | 23 | 134,108 | 2026-12-03T22:15 |
+| elve | 23 | 153,015 | 2026-12-03T22:15 |
 
-## AMVGG completed trades: 104,928 total
+## AMVGG completed trades: 104,930 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 3,865 |
+| 2026-12-03 | 3,867 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,6 +39,8 @@ _Updated 2026-12-03 22:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:15 | **sweetestkitticorn**: Cat Plush | **Catcakes648**: Octopus Plush, Classic Trade Stand |
+| 22:15 | **jojamojap**: Cow (FR), Ride-A-Pet Potion | **PandaCheezez**: Kangaroo (NFR) |
 | 22:11 | **12emanuel07**: Count Slothula | **AN7LY**: Rubber Ducky Box ×12 |
 | 22:11 | **qwelxzz**: Border Collie, Fly-A-Pet Potion ×8, Ride-A-Pet Potion, Pet Handler Pro Certificate | **nfrmikey1**: Cabbit (R) |
 | 22:11 | **ItsMe_JuneSigh**: Skunk (N) | **xikell**: Ride-A-Pet Potion |
@@ -52,8 +54,6 @@ _Updated 2026-12-03 22:11 UTC by the scrape workflow._
 | 22:06 | **6moshi9**: Ride-A-Pet Potion | **wxhappy**: Chihuahua ×4 |
 | 22:06 | **xxcutekawaiigirlpoox**: Turtle (FR), 2022 Birthday Party Horn | **fwthaclout**: Fly-A-Pet Potion ×16, Ride-A-Pet Potion ×2 |
 | 22:06 | **Sweet_spr**: Cow (R) | **Artyrtik_GG**: Strawberry Shortcake Bat Dragon |
-| 22:06 | **ImANiceDude_J**: Hot Doggo (NFR), Shark Puppy, Copycat, Candicorn, Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **odetied**: Giant Panda (FR) |
-| 22:06 | **disapp6ar**: Crow (FR), Fly-A-Pet Potion | **2011vidar123**: Crow |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
