@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 03:41 UTC by the scrape workflow._
+_Updated 2026-12-03 03:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 03:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 79,571 | 2026-12-03T03:40 |
-| elve | 23 | 92,705 | 2026-12-03T03:40 |
+| amvgg | 23 | 79,729 | 2026-12-03T03:45 |
+| elve | 23 | 92,778 | 2026-12-03T03:46 |
 
-## AMVGG completed trades: 101,560 total
+## AMVGG completed trades: 101,563 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 497 |
+| 2026-12-03 | 500 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,6 +39,9 @@ _Updated 2026-12-03 03:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:45 | **krxadm3**: Crystal Egg ×18 | **vaIxhrtz**: Ride-A-Pet Potion |
+| 03:45 | **jayden_5757xx**: Chocolate Dutch Guinea Pig (N) | **glxss1ngf4iry**: Gingerbread Reindeer (M) |
+| 03:45 | **robertmyxa2281**: Princess Capuchin Monkey (F) | **duckz4life2011**: Ride-A-Pet Potion |
 | 03:40 | **Lerunhi**: Fly-A-Pet Potion, Ride-A-Pet Potion ×8 | **Thecatonthemat8**: Pig (FR) |
 | 03:40 | **zjnxhdn**: Cabbit (R), Propeller Hat, Bready Necklace | **Jollyfun213**: Alpaca (R) |
 | 03:40 | **GeneralPatrick_14**: Strawberry Shortcake Bat Dragon (FR) ×2, Mermicorn (FR) | **Hookwyx**: Munchkin Cat (MFR), Phoenix (NFR), Ninja Monkey (NFR), Ram, Slime, Vanilla Penguin (R), Kitty Bat (M), Primal Kaijunior (NR), Phoenix |
@@ -51,9 +54,6 @@ _Updated 2026-12-03 03:41 UTC by the scrape workflow._
 | 03:40 | **Slughteer**: Candyfloss Chick (R), Kangaroo (R), Tiny Wings | **99FEDDED**: Arctic Reindeer (FR) |
 | 03:40 | **goodvibez_forlife**: Cheetah (MFR), Christmas Pudding Pup (MFR), Hare (MFR), Latte Kitsune (MFR), Mule (MFR), French Bulldog (MFR), Binturong (MFR), Hippo (MFR), Swan (NFR), Ribbon Seal (MFR), Snowball Pug (M) | **globoxsz**:  |
 | 03:40 | **cristal282816**: Cow (FR) ×2, Cow (R), Cow | **Addicook13456**: Giant Panda (FR) |
-| 03:40 | **enchxntedwhispers**: Haetyphoon, Count Slothula | **hjhjfjfjfy**: Haetyphoon |
-| 03:40 | **whereisrikka**: Unicorn Horn, Slime (N), Mrs. Whiskerpips (M), Cozy Mistletroll (M), Mexican Wolf (M) | **Kenia_pgg1**: Cabbit (R) |
-| 03:40 | **Harleigh82**: Polar Bear (R), Sakura Spirit (NFR), Velocirooster, Copycat, Pupcake (N), Ride-A-Pet Potion ×5 | **kaylamicmi**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
