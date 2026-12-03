@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 14:31 UTC by the scrape workflow._
+_Updated 2026-12-03 14:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 14:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 107,721 | 2026-12-03T14:30 |
-| elve | 23 | 125,830 | 2026-12-03T14:31 |
+| amvgg | 23 | 108,217 | 2026-12-03T14:41 |
+| elve | 23 | 126,659 | 2026-12-03T14:40 |
 
-## AMVGG completed trades: 103,170 total
+## AMVGG completed trades: 103,186 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 2,107 |
+| 2026-12-03 | 2,123 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 14:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:30 | **kutochka6767**: Unicorn (NFR), Happy Duckling (MFR), Gumball Caterpillar (N), Ride-A-Pet Potion, Fly-A-Pet Potion | **drewsy234yolo**: Kangaroo (FR) |
-| 14:30 | **profrog117**: Pain au Chat (M), Mermaid Mansion, Ride-A-Pet Potion | **ottxotoxoxtotx**: Harp Seal (N) |
-| 14:30 | **1mpactOO**: Ride-A-Pet Potion | **K5R9M**: Crystal Egg ×18 |
-| 14:30 | **carlo_pro28**: Owl (FR), Mini Schnauzer (MFR), Kangaroo (FR), Flamingo (FR) | **sara5mohamad**: Frost Dragon (FR) |
-| 14:30 | **APPUTHEKING123**: Parrot (FR), Fly-A-Pet Potion ×4 | **Maria_lutskia**: Balloon Unicorn (FR) |
-| 14:30 | **Enjin0209**: Velocirooster, Dingo (MFR), Fanghorn Tortoise (NR) | **Constancee_Starr**: Kitty Bat (MFR) |
-| 14:30 | **O30anna03O**: Sloth ×4, Sea Turtle | **Kir4kaa**: Ride-A-Pet Potion |
-| 14:30 | **UnikittyQwQ_l**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
-| 14:25 | **xXlovelykylXx**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
-| 14:25 | **method611491**: Goose (MFR) ×2, Blue Dog (NFR), Fly-A-Pet Potion | **neo_master4**: Giraffe (FR), Frost Dragon (FR) |
-| 14:25 | **irisjgh6**: Blazing Lion (FR), Pet Handler Pro Certificate, Fly-A-Pet Potion, Ride-A-Pet Potion | **flopa12294**: Haetae (FR) |
-| 14:25 | **BruceZpx**: Dragonfruit Fox | **vladmir175**: Ride-A-Pet Potion ×2 |
-| 14:25 | **idctbf11**: Goose (FR), Happy Duckling (MFR), Pet Handler Pro Certificate | **al_isa122**: Dango Penguins (MFR) |
-| 14:25 | **BruceZpx**: Dango Penguins | **Chickenman23961**: Ride-A-Pet Potion ×2 |
-| 14:25 | **wolf20302035**: Unicorn Horn, Ride-A-Pet Potion ×4 | **Pupsidupsi2**: Turtle (FR) |
+| 14:41 | **kjm_5741**: Ranger Beaver, Gecko ×2, Irish Elk, Glyptodon ×3, Halloween White Skeleton Dog, Longhorn Cow, St Bernard, Sweetheart Rat, Seagull, Kelp Hunter, Ghost Chick | **Baran0danadoptme**: Fly-A-Pet Potion ×2 |
+| 14:41 | **makcik_sakinah30**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
+| 14:41 | **yangese**: Parrot (FR), Crow (R), Crow (FR), Evil Unicorn (FR) ×2, Giant Panda (FR), Kangaroo (R) | **L11L1A**: Bat Dragon (FR) |
+| 14:41 | **Zuminkikiki**: Ride-A-Pet Potion | **diupzp**: Eggnog Dog (R), Hamster |
+| 14:41 | **EVGPOP90**: Ride-A-Pet Potion | **rilmyyin**: Crystal Egg ×18 |
+| 14:41 | **0bjectl3x**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Ashley_roblooxplays**: Unicorn (NFR) |
+| 14:41 | **Nizarx_xmha**: Balloon Unicorn (R), African Wild Dog (FR) | **Y0Y4LUV**: Border Collie (MFR), Cow (FR) ×2, Cabbit (NFR), Elephant (FR) |
+| 14:41 | **BruceZpx**: Dragonfruit Fox | **lzxsre**: Ride-A-Pet Potion ×2 |
+| 14:41 | **v6mpireeee**: Dragonfruit Fox | **christine103010**: Ride-A-Pet Potion ×2 |
+| 14:41 | **4lt_042**: Koala, Summer Walrus, Wolf, 2021 Uplift Butterfly, Snow Leopard, Oryx, Wren (N), Dire Wolf, Rodeo Bull, Walrus (N), Snowman, Ibis, Orange Betta Fish, Blue Jay, Momma Moose, Australian Kelpie, Pine Marten, Pain au Chat | **Mango_tango5832**: Ride-A-Pet Potion ×3 |
+| 14:41 | **Beusooll**: Dango Penguins (MFR) | **kjm_5741**: Frost Fury, Siamese Cat (R), Frostbite Bear (R), Dango Penguins, Fly-A-Pet Potion |
+| 14:41 | **summerteigetje**: Thorny Devil (M) | **MapleLull**: Ride-A-Pet Potion ×2 |
+| 14:41 | **herosan83**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **LJH09815**: Cow (FR) |
+| 14:41 | **getzy4sh**: Giant Anteater | **sjkshwiei**: Ride-A-Pet Potion ×7 |
+| 14:41 | **sjkshwiei**: Fallow Deer | **1tsbraii**: Santa Hat |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
