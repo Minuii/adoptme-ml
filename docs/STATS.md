@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 00:15 UTC by the scrape workflow._
+_Updated 2026-12-03 00:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 00:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 71,549 | 2026-12-03T00:15 |
-| elve | 23 | 81,300 | 2026-12-03T00:15 |
+| amvgg | 23 | 71,956 | 2026-12-03T00:25 |
+| elve | 23 | 82,106 | 2026-12-03T00:25 |
 
-## AMVGG completed trades: 101,107 total
+## AMVGG completed trades: 101,127 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 44 |
+| 2026-12-03 | 64 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 00:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:15 | **krxadm3**: Crystal Egg ×18 | **werreriss0**: Ride-A-Pet Potion |
-| 00:15 | **chocolbos**: Irish Water Spaniel (MFR) | **yuyu_tik**: Cherry-On-Top, 2022 Birthday Confetti Cannon ×2, Spring Bunny Hood ×2, Unicorn Horn, Halloween Evil Dachshund (M), Rain Cloud Hat, Groundhog, Owlbear, Ballet Swan, Shark Puppy (FR), Propeller Hat, Ice Cream Hermit Crab, Naughty Mistletroll, Cerberus (R), Banana Hat, Scarebear |
-| 00:15 | **Slimeswaztaken44**: Pet Handler Pro Certificate ×2 | **mrsyxlv**: Fly-A-Pet Potion ×2 |
-| 00:15 | **bolzani001111**: Strawberry Tortle ×14 | **lildaminii**: Frost Dragon (FR) |
-| 00:15 | **lildaminii**: Bat Dragon (FR) | **kuromi_BRD**: Frost Dragon (FR) ×3 |
-| 00:15 | **chr1zzxx**: Fallow Deer (R), Fallow Deer ×2, Tiny Wings, Silly Duck | **ilove_demi123**: Golden Rat (MFR) |
-| 00:11 | **aumanpu**: Sloth (N) | **the3reveng**: Ride-A-Pet Potion, Emu ×2 |
-| 00:11 | **BALLERINA_EMI**: Hooray ×2, Chihuahua ×2, Pain au Chat ×2, Donkey (N) | **luffygodxd23**: Ride-A-Pet Potion ×2 |
-| 00:11 | **12M060**: Catte (N), Wolf (NR), Stitches (M), Unicorn, Catte | **chxmtt**: Arctic Fox (R) |
-| 00:11 | **bunnszi**: Shark Puppy (MFR) | **cutezxnat**: Alpaca (NFR), Cabbit |
-| 00:11 | **Themr_harlen0220**: Violet Friend (MFR) | **Dulix16**: Fly-A-Pet Potion |
-| 00:11 | **pinkypop22222**: Arctic Reindeer (FR), Alpaca, Chocolate Dutch Guinea Pig (N) | **quVare_PDF**: Hedgehog (FR) |
-| 00:11 | **reserbadong2**: Alpaca (FR) | **Xxitzyaqueen_kiyah**: Strawberry Shortcake Bat Dragon |
-| 00:11 | **unicornflower815**: Lamb (MFR) | **TT_0qwerty45**: Yule Log Dog (MFR) |
-| 00:11 | **xv1oh**: Moon Rabbit (MR), Irish Elk (MFR), Ice Cream Hermit Crab (R) | **unicornflower815**: Ram (MFR) |
+| 00:25 | **Kanistt**: Fairytale Egg ×18 | **ath_ria**: Retired Egg ×18 |
+| 00:25 | **mzhxmed**: Albino Monkey (FR) | **im_faith2200**: Elephant (R) |
+| 00:25 | **im_faith2200**: Sugar Glider (R) | **roblox_avocado1235**: Mule (MFR) |
+| 00:25 | **Laila_playz2012**: Haetae (FR), Blazing Lion (R) ×2, Hawk (MR), Fly-A-Pet Potion, Golden Penguin (FR), Haetyphoon, Golden Rat (FR), Shark (FR) | **hanb3ki**: Frost Dragon (FR), Evil Unicorn (FR) |
+| 00:25 | **revalley**: Pancake Stack | **Ricardojimenezelpro**: Copter Hat |
+| 00:25 | **ReadyWest**: Cabbit (FR) | **VvK1e**: Fly-A-Pet Potion ×15 |
+| 00:25 | **Themr_harlen0220**: Owlbear (R) | **VvK1e**: Ride-A-Pet Potion ×5 |
+| 00:25 | **j3hr5**: Cow (R) | **sww_tea**: Chocolate Chip Bat Dragon (FR) |
+| 00:25 | **aabeeyg**: Amami Rabbit (MR) | **lovealleycats**: Ride-A-Pet Potion ×10 |
+| 00:25 | **Loservamplol**: Hot Doggo (MFR), Haetyphoon, Propeller Hat | **pacho_229**: Peppermint Penguin (MFR) |
+| 00:25 | **pupgenderr**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion | **rotpargamer**: Fairy Bat Dragon (R), Border Collie (FR) |
+| 00:25 | **camiilita_7w7**: Pelican | **jsjakakakakak64**: Bush Elephant, Dire Wolf (M), Koala (MFR), Maine Coon (NR), 2021 Uplift Butterfly (N) |
+| 00:25 | **6arixia**: Ice Wolf (NFR), Tortuga de la Isla | **tokki0000**: Elephant (FR) |
+| 00:25 | **elizabeth_circus1228**: Fairy Bat Dragon (FR) ×2 | **is_akulka**: Peppermint Penguin (R), Border Collie (R), Fly-A-Pet Potion |
+| 00:25 | **Brooklyn_Ohio**: Tuxedo Cat, Kiwi Kiwi | **MoonintheEarth_Luna**: Crystal Egg ×18 |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
