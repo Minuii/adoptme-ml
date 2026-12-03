@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 07:56 UTC by the scrape workflow._
+_Updated 2026-12-03 08:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 07:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 89,518 | 2026-12-03T07:55 |
-| elve | 23 | 105,171 | 2026-12-03T07:55 |
+| amvgg | 23 | 89,760 | 2026-12-03T08:00 |
+| elve | 23 | 105,221 | 2026-12-03T08:01 |
 
-## AMVGG completed trades: 102,041 total
+## AMVGG completed trades: 102,042 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 978 |
+| 2026-12-03 | 979 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,6 +39,7 @@ _Updated 2026-12-03 07:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:00 | **ki_ra201345**: Mrs. Whiskerpips (NFR), Fly-A-Pet Potion | **Yumi_Rose8**: Ride-A-Pet Potion ×3 |
 | 07:55 | **morze68**: Fly-A-Pet Potion ×2 | **MaleAakarshMale**: Copycat |
 | 07:55 | **ki_ra201345**: Snowman (N), Mistletroll (N) | **jauzyp**: Ride-A-Pet Potion |
 | 07:55 | **human4691236**: Pelican, Turtle (FR), Albino Monkey (FR), Ride-A-Pet Potion | **hiaaleen**: Hedgehog (FR) |
@@ -53,7 +54,6 @@ _Updated 2026-12-03 07:56 UTC by the scrape workflow._
 | 07:50 | **dntwnabinluv**: Caelum Cervi (NFR), Tanuki (M) | **Weepy_Ray**: Munchkin Cat (NFR) |
 | 07:50 | **minnelave**: Turtle (NFR), Shark Puppy (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6 | **m00ns_milk**: Cow (NFR) |
 | 07:50 | **AMINO4KA7U**: Dalmatian (FR) | **vlv_var1kiz1488868**: Kangaroo (FR), Polar Bear (NR), Snowball Pug (NR), Unicorn, Ride-A-Pet Potion, Frostbite Cub (R), Fly-A-Pet Potion ×12 |
-| 07:50 | **missy_Artz**: Dalmatian (FR) | **dragonruby45**: Hare (MFR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
