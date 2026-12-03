@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 14:46 UTC by the scrape workflow._
+_Updated 2026-12-03 14:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 14:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 108,464 | 2026-12-03T14:45 |
-| elve | 23 | 126,748 | 2026-12-03T14:46 |
+| amvgg | 23 | 108,979 | 2026-12-03T14:56 |
+| elve | 23 | 127,512 | 2026-12-03T14:55 |
 
-## AMVGG completed trades: 103,198 total
+## AMVGG completed trades: 103,266 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 2,135 |
+| 2026-12-03 | 2,203 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 14:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:45 | **lxcvies**: Black Springer Spaniel (MFR) ×2, Brown Springer Spaniel (MFR), Amami Rabbit (M) | **Yiiinn3**: Gaelic Fae (MFR), Golden Penguin (MFR) |
-| 14:45 | **pollito_conalioli222**: Gaelic Fae (MFR), Christmas Pudding Pup (NFR), Ballet Swan (NFR), Snowball Pet (MFR) | **fahrodupencheng**: Christmas Pudding Pup (MFR) |
-| 14:45 | **CoolSookieKing27**: Glormy Hound (MFR), Glormy Leo (MFR), Velocirooster (NFR) | **TANSKlN**: Velocirooster (MFR) |
-| 14:45 | **soycutesiono**: Peppermint Penguin (FR), Cabbit (R), Alley Cat, Fly-A-Pet Potion, Love Bird (N), Lynx (R) | **aliir1875**: Dalmatian (FR) |
-| 14:45 | **wessdqp**: Crow (FR), Dragonfruit Fox (NR), Dragonfruit Fox, Ride-A-Pet Potion | **jess222091**: Parrot (FR) |
-| 14:45 | **EVGPOP90**: Ride-A-Pet Potion | **LunaPlaysYOO**: Crystal Egg ×18 |
-| 14:45 | **soycutesiono**: Brown Springer Spaniel (MFR), Copycat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **magicalxmoon**: Cabbit (R) |
-| 14:45 | **kittykornlovebird**: Kakapo | **LisaRuby2**: Black Tiger |
-| 14:45 | **MoMtobias**: Hospital Home | **Moonlust02**: Fly-A-Pet Potion |
-| 14:45 | **syavcas**: Red Squirrel, Frog, Pine Marten | **pretty_corpsed**: Ride-A-Pet Potion |
-| 14:45 | **Jungkook12647**: Rhino | **gabrielcore123**: Ride-A-Pet Potion |
-| 14:45 | **Vanthoria**: Kitty Bat (MFR) | **jauzyp**: Tiny Wings |
-| 14:41 | **kjm_5741**: Ranger Beaver, Gecko ×2, Irish Elk, Glyptodon ×3, Halloween White Skeleton Dog, Longhorn Cow, St Bernard, Sweetheart Rat, Seagull, Kelp Hunter, Ghost Chick | **Baran0danadoptme**: Fly-A-Pet Potion ×2 |
-| 14:41 | **makcik_sakinah30**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
-| 14:41 | **yangese**: Parrot (FR), Crow (R), Crow (FR), Evil Unicorn (FR) ×2, Giant Panda (FR), Kangaroo (R) | **L11L1A**: Bat Dragon (FR) |
+| 14:56 | **Sharkie0020**: Dragonfruit Fox (N) | **ayiobwae**: Tiny Wings |
+| 14:56 | **Mxziloia**: Unicorn (NFR) | **poly0950**: Ride-A-Pet Potion ×5 |
+| 14:56 | **d3d3d89**: Kangaroo (FR), Frost Fury (F) | **ii_aldrin20**: Turtle (FR) |
+| 14:56 | **d3d3d89**: Golden Rat (FR) | **the3reveng**: Fly-A-Pet Potion |
+| 14:56 | **atracttion**: Hedgehog, Sugar Glider (FR) | **Gumy_Myka**: Strawberry Shortcake Bat Dragon (FR) ×2, Cow |
+| 14:56 | **ishibana0967**: Unicorn | **melynagamer3**: Ride-A-Pet Potion |
+| 14:56 | **iloleta_pro23**: Bee (NR), Tan Chow-Chow (NR) | **hqapui**: Fly-A-Pet Potion |
+| 14:56 | **roblox_lemon02OU**: Shadow Dragon Animated Sticker | **Jungkook12647**: Ride-A-Pet Potion |
+| 14:56 | **OPTIMYS032**: Crocodile (NFR) | **jayden190614**: Goose (FR) |
+| 14:56 | **xplr_165**: Mermicorn (R), Candicorn (R) ×3, Vampire Dragon, Aussie Egg ×2, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **OPTIMYS032**: Cryptid (FR) |
+| 14:56 | **maruchancute4**: Leopard Cat | **st4r_0070**: Snowball Pug |
+| 14:56 | **Sigmas_babygirl**: Siamese Cat | **Akeem8903133333**: Unicorn Horn |
+| 14:56 | **adopme2acute**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
+| 14:56 | **Pulseq3Void63Echo174**: Squid, Chocolate Chow-Chow, Chameleon ×2, Skelicorn ×3 | **Little_mau08**: Leviathan |
+| 14:56 | **TwiXq0**: Lion Cub (FR), Fly-A-Pet Potion ×2 | **upykbn**: Pig (FR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
