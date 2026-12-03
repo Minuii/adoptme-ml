@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 19:26 UTC by the scrape workflow._
+_Updated 2026-12-03 19:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 19:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 125,588 | 2026-12-03T19:25 |
-| elve | 23 | 143,531 | 2026-12-03T19:25 |
+| amvgg | 23 | 125,871 | 2026-12-03T19:30 |
+| elve | 23 | 143,574 | 2026-12-03T19:31 |
 
-## AMVGG completed trades: 104,325 total
+## AMVGG completed trades: 104,373 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 3,262 |
+| 2026-12-03 | 3,310 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 19:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:20 | **elproXD_7v7**: Pain au Chat ×18 | **aangelss11**: Ride-A-Pet Potion, Fly-A-Pet Potion ×2 |
-| 19:20 | **realestfrfr7**: Orca (M) | **DANIELJE56**: Ride-A-Pet Potion |
-| 19:20 | **beearc_c**: Fly-A-Pet Potion ×15 | **Mylittlecrushfrom**: Cabbit (FR) |
-| 19:20 | **Erickztt16**: Arctic Fox (NR), Fly-A-Pet Potion | **timetabled236**: Owlbear (NFR) |
-| 19:20 | **stars4zep**: Punk Pony (M), Astronaut Gorilla (MFR), Pretty Pony (MFR) | **NotSweatyOnion**: Haetyphoon ×8 |
-| 19:20 | **ZGraysonMaxFoxs**: Dragonfruit Fox | **AzamatR11**: Fly-A-Pet Potion |
-| 19:20 | **Samira_pro10**: Soulfire Animated Sticker | **ALT_ZARA6**: Mini Pig Sticker |
-| 19:20 | **hellin_flames**: Snow Cat ×9 | **AmypolarFoxyYT2**: Admin Abuse Egg ×9 |
-| 19:20 | **tteokbqkki**: Mythic Egg ×2 | **altaccount02037**: Ride-A-Pet Potion |
-| 19:20 | **bunnszi**: Chocolate Chip Bat Dragon (FR), Munchkin Cat (FR), Pet Handler Pro Certificate | **Jfjdjdjdjyk**: Siamese Cat, Cabbit (R) |
-| 19:20 | **Nika_Roblox16stars**: Albino Bat (FR) | **melynagamer3**: Ride-A-Pet Potion |
-| 19:20 | **tteokbqkki**: Mythic Egg ×4 | **Vika4ka20q**: Fly-A-Pet Potion |
-| 19:20 | **BMWSHKA666**: Candicorn (MFR) | **gag_gaag**: Mini Pig (FR), Kangaroo (NFR), Candicorn (FR), Arctic Fox (NFR), Moonbeam Peacock |
-| 19:20 | **fitt04_08**: Peppermint Penguin (R) | **karamelka486**: Turtle (FR), Fly-A-Pet Potion ×4 |
-| 19:20 | **lolpopmomuse**: Evil Unicorn (FR), Shrew (NFR), Fly-A-Pet Potion, Happy Duckling (N) | **stevenplayslikebacon**: Haetae (FR) |
+| 19:30 | **gjacisko67**: Happy Duckling (N) | **0kHailie**: Dango Penguins |
+| 19:30 | **bubbleaxolot**: Frost Fury (MFR), Latte Kitsune (MFR), Husky (MFR), Halo | **EkinArda_26557**: Border Collie (MFR) |
+| 19:30 | **Goodnews2013**: Bobageist (MR), Gemstone Egg | **DANIELJE56**: Ride-A-Pet Potion ×2 |
+| 19:30 | **Andy_kj8**: Retired Egg ×18 | **GAMER_HAIFA**: Starfish (N) |
+| 19:30 | **Julesknocker12**: Ice Cream Hermit Crab (MFR), Castle Hermit Crab (MFR) | **ljwempire777**: Panda (MFR), Brown Springer Spaniel (MFR), Red Squirrel (MFR), Galapagos Sea Lion (M), Gummy Guana (M), Mexican Wolf (M), Glyptodon Ducky (M), Sheepdog Ducky (M), 2026 Birthday Butterfly (M) |
+| 19:30 | **5kHxll**: Ride-A-Pet Potion ×5 | **ekitten9934**: Christmas Pudding Pup |
+| 19:30 | **cannotaffordme**: Meerkat, Frost Fury, Meerkat (R) | **MiLkas_20111**: Toaster Hat |
+| 19:30 | **YOKOZ303**: Albino Monkey | **Galaxy_Magda02**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×3 |
+| 19:30 | **Uquewyraursutsiydpug**: Sugar Glider (MFR), Unicorn Horn, Candicorn (NFR), Rain Cloud Hat, Toaster Hat | **giafine**: Alpaca (MFR), Rainbow Stroller |
+| 19:30 | **Arasherzad804**: African Wild Dog (FR), Ride-A-Pet Potion ×2, Christmas Pudding Pup, King Bee (NFR), S'mores Raccoon (N) | **comptetrade121**: Parrot (FR) |
+| 19:30 | **smartcookiejuly**: Ride-A-Pet Potion ×2 | **R_NIKTO4**: Chocolate Dutch Guinea Pig |
+| 19:30 | **Haiao92i**: Tiny Wings | **werreriss0**: Santa Hat, Fly-A-Pet Potion |
+| 19:30 | **BMWSHKA666**: Mini Pig (FR) | **GAV_6066**: 2022 Birthday Party Hat, Tiny Wings, Ride-A-Pet Potion ×5 |
+| 19:30 | **Koshka_unicore**: Ride-A-Pet Potion | **Adoxsus2**: Flower Beret, Pink Hightops, Human Feet Shoes |
+| 19:30 | **LiekeLuvsWillow**: Australian Kelpie (R), Mexican Wolf (R), Parakeet (NR), Beluga Whale (NR), Shiba Inu (NFR), Stray Cat Dragon (NR) | **sarifley**: Puffin |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
