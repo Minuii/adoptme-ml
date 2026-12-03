@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 18:56 UTC by the scrape workflow._
+_Updated 2026-12-03 19:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 18:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 123,779 | 2026-12-03T18:56 |
-| elve | 23 | 141,669 | 2026-12-03T18:55 |
+| amvgg | 23 | 124,068 | 2026-12-03T19:00 |
+| elve | 23 | 141,735 | 2026-12-03T19:01 |
 
-## AMVGG completed trades: 104,222 total
+## AMVGG completed trades: 104,242 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 3,159 |
+| 2026-12-03 | 3,179 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 18:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:56 | **Jiji_sidi**: Reindeer (N) | **Mukomi1888**: Dragonfruit Fox, Great Pyrenees, Choccybunny Box |
-| 18:56 | **goodvibez_forlife**: Latte Kitsune (MFR), Swan (NFR), Snowball Pug (MR) | **DeDokUkraine_TOP**: Jousting Horse (MFR) |
-| 18:56 | **ScarsTacet**: Giraffe (R) | **Hailey_iwjs**: Parrot (R), Cabbit (NR), Mini Pig (R) ×2, Turtle (R), Cow (FR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
-| 18:56 | **ssceneury**: Red Dutch Guinea Pig (MFR), Chocolate Dutch Guinea Pig (MFR), 2022 Birthday Party Horn | **Joycline2013**: Alpaca (NFR) |
-| 18:56 | **Babielily1**: Cabbit (NFR), Unicorn Horn, Spring Bunny Hood | **zarmeowz**: Mini Pig (NFR) |
-| 18:56 | **StormRiderMax9**: Dango Penguins (MFR) | **zarmeowz**: Unicorn Horn, 2022 Birthday Party Hat |
-| 18:56 | **dimon221221332**: Kiwi Kiwi ×18 | **OOzzZz33**: Ride-A-Pet Potion ×10 |
-| 18:56 | **elproXD_7v7**: Ride-A-Pet Potion ×4 | **Anxlptori**: Arctic Dusk Dragon |
-| 18:56 | **Furryinreallaif**: Cryptid (NFR), Spring Bunny Hood, Ride-A-Pet Potion | **Brok3n_Clocks**: Strawberry Shortcake Bat Dragon (MFR) |
-| 18:56 | **realestfrfr7**: Toucan (M) ×7 | **Navilolp**: Ride-A-Pet Potion ×6 |
-| 18:56 | **maktraher5678**: Admin Vision Cap | **Lord_Ryleh**: Pet Handler Pro Certificate |
-| 18:56 | **Milk_147017**: Cherub Chipmunk (MR) | **LotusEr11**: Ride-A-Pet Potion |
-| 18:56 | **gorevqx**: Border Collie (R) | **xo1qn**: Snowball Pet (MFR) |
-| 18:51 | **Tyty81891**: Ride-A-Pet Potion | **K5R9M**: Crystal Egg ×18 |
-| 18:51 | **12emanuel07**: Ancient Dragon ×2, Alicorn | **Tottenhamnw**: Rubber Ducky Box ×9 |
+| 19:00 | **Katya_1922**: White Sand Dollar (MFR), Ride-A-Pet Potion | **JENKINS_296**: Siamese Cat (FR) |
+| 19:00 | **Alya_13card**: Weevil (NR) | **77iixll**: Classic Trade Stand |
+| 19:00 | **FunnyCatus25**: Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion | **rurueirueiieoeo**: Kangaroo (NFR) |
+| 19:00 | **natfrmct**: Shark Puppy (R), Banana Hat | **Milk_147017**: 2022 Birthday Party Horn |
+| 19:00 | **bolzani001111**: Haetyphoon ×10 | **tgtgtgtg6339**: Arctic Reindeer (FR) |
+| 19:00 | **Ameera_109**: Dragonfruit Fox ×4, Ride-A-Pet Potion | **Angelbatista_me2**: Dragonfruit Fox (NR) |
+| 19:00 | **ALTAMERANO10**: Haetyphoon ×9, Fly-A-Pet Potion ×4 | **Kvammletitraketa**: Dalmatian (FR) |
+| 19:00 | **s1ltn0w**: Sugar Glider (FR), Ice Cream Cone Hat | **souIsIostt**: Candy Hare (MFR) |
+| 19:00 | **elproXD_7v7**: Hooray ×5 | **nika_dfs2**: Ride-A-Pet Potion ×2 |
+| 19:00 | **gabolskie**: Frost Dragon (FR) | **ava13970**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Owl |
+| 19:00 | **JUNIOR_PRO1297**: Balloon Unicorn (FR) | **AL0HALILYY**: Hot Doggo, Peppermint Penguin, Goose (FR), Goose (R), Ride-A-Pet Potion ×3, Cow (FR) |
+| 19:00 | **Unavailablepersonn0**: Shark Puppy (R) | **Notrudegirl124**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3 |
+| 19:00 | **iiam_nikiii**: Fly-A-Pet Potion | **kristinkamal3**: Ride-A-Pet Potion ×2 |
+| 19:00 | **eeliasxcx**: Pain au Chat ×4 | **Pewciall**: Ride-A-Pet Potion |
+| 19:00 | **Traderieeeeeeeee1**: Chocolate Chip Bat Dragon (FR) | **KAPMA2022**: Fairy Bat Dragon (R), Spring Bunny Hood ×2 |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
