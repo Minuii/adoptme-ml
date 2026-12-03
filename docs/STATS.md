@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 23:01 UTC by the scrape workflow._
+_Updated 2026-12-03 23:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 23:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 136,155 | 2026-12-03T23:00 |
-| elve | 23 | 155,484 | 2026-12-03T23:01 |
+| amvgg | 23 | 136,600 | 2026-12-03T23:11 |
+| elve | 23 | 156,326 | 2026-12-03T23:10 |
 
-## AMVGG completed trades: 105,069 total
+## AMVGG completed trades: 105,107 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 4,006 |
+| 2026-12-03 | 4,044 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 23:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:56 | **MohamedAfj1**: Jousting Horse (MFR), 2022 Birthday Party Hat, Rain Cloud Hat ×2, Golden Hamster (MFR), Halloween Black Axe Guitar Accessory | **Lewraynzz**: Pirate Ghost Capuchin Monkey (MFR) |
-| 22:56 | **wavehrt**: Rainbow Maker, Shark (NR), Brown Bear (NFR), Fly-A-Pet Potion ×5 | **ItsNickk310**: Owlbear (MFR) |
-| 22:56 | **leafing_sprouts**: Ride-A-Pet Potion | **Bush_Cat0**: Pirate Ship House |
-| 22:56 | **Bush_Cat0**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
-| 22:56 | **FrontalSphere85**: Parrot (FR), Unicorn Horn, Spring Bunny Hood ×2, Toaster Hat, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Julia433_01**: Owl (FR) |
-| 22:56 | **Micx_ss**: Flaming Fox (MFR), Irish Water Spaniel (N), Shiver Wolf (M), Pain au Chat (MFR) | **HRIIIS616**: Munchkin Cat (MFR) |
-| 22:56 | **charmiholding**: Chocolate Chip Bat Dragon (NFR), Fly-A-Pet Potion ×5 | **CamilliSousa67**: Turtle (MFR) |
-| 22:56 | **elproXD_7v7**: Fly-A-Pet Potion ×2 | **R4kert**: Copycat |
-| 22:56 | **str4wberry_blues**: Glacier Moth (MFR), Shark Puppy (NFR), Pig (R) | **Vicky_200804**: Candicorn (MFR) |
-| 22:56 | **jxzhsxhp**: Fly-A-Pet Potion | **KatsuTatsuya**: Mochi Meow (M) |
-| 22:56 | **SZAismyworld0**: Ride-A-Pet Potion ×3 | **AiBike_2akk**: Dragonfruit Fox |
-| 22:56 | **2creme1sucre**: Latte Kitsune (R) | **heladitoooUnU**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 22:56 | **Hunatere**: Haetae (FR), Skelicorn | **MageoGamerDode**: Candicorn (MFR) |
-| 22:56 | **6arixia**: Rainbow Maker, 2022 Birthday Party Hat, 2022 Birthday Cake, Unicorn Backpack, Rain Cloud Hat, Unicorn Horn, Pancake Stack, Ride-A-Pet Potion | **Pidilypops2nd**: Hot Doggo (FR), Goose (FR), Cabbit (FR), Sugar Glider (FR), Bush Elephant (R), Shark Puppy (R) |
-| 22:56 | **boundedmoney**: Diamond Hummingbird | **Ems090311**: Ride-A-Pet Potion, Fly-A-Pet Potion ×2 |
+| 23:11 | **fa_yp**: Fly-A-Pet Potion ×3, Cheetah | **Tyatya03**: Swan (NR) |
+| 23:11 | **Ryxnisgoofy3**: Strawberry Shortcake Bat Dragon (FR) ×2, Parrot (FR), Strawberry Shortcake Bat Dragon (R), Goose (FR), Stray Cat Dragon (M), Fly-A-Pet Potion, Ride-A-Pet Potion | **salman_SAD123**: Frost Dragon (FR), Cow (F) |
+| 23:06 | **cookiequeen0598**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **Tyatya03**: Pig (R) |
+| 23:06 | **Cat_gun18**: Purrowl ×2, Pink Dog (N) | **qwertyuiopasa245**: Zodiac Minion Chick |
+| 23:06 | **desperate6014**: Christmas Pudding House | **hellourkitty08**: Crystal Egg ×2 |
+| 23:06 | **iggyblox0nYT**: Dragonfruit Fox ×18 | **branquinha_1817**: Dango Penguins ×18 |
+| 23:06 | **coolboy2029_123**: Evil Unicorn (FR) | **Hikonik**: Albino Monkey (NFR), Kangaroo (NFR), Kitsune (MFR), Ice Cream Hermit Crab (NFR) |
+| 23:06 | **aleguz12130**: Count Slothula | **femininelook**: Emberlight |
+| 23:06 | **Scarrscarrscar**: Kitty Bat (M), Bunny Swirl (M), Cutlass | **dazaiizz_7**: English Sheepdog (MFR) |
+| 23:06 | **disapp6ar**: Bat Dragon (FR), Frost Unicorn (MFR) | **guillemoran**: Crow (MFR) |
+| 23:06 | **TrvstedEmX**: Pain au Chat ×7 | **D4NG_40**: Fly-A-Pet Potion |
+| 23:06 | **viksksq**: Elephant | **jaja1234opp3**: Matcha Cat, Ring-Tailed Lemur (FR), Copycat |
+| 23:06 | **lennyhv**: Dire Wolf (M), Dimension Drifter (R), Purrowl, Cozy Mistletroll | **stich_life1234**: Dire Wolf (MR) |
+| 23:06 | **Xxuser873**: Ballet Swan (MFR) | **obv1kylxx**: Queen Bee (MFR), Golden Rat (MFR), Peacock (MFR) |
+| 23:06 | **JustMeYito**: Dragonfruit Fox | **AiBike_2akk**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
