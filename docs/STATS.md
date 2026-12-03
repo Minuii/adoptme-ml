@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 03:55 UTC by the scrape workflow._
+_Updated 2026-12-03 04:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 03:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 80,059 | 2026-12-03T03:55 |
-| elve | 23 | 93,482 | 2026-12-03T03:55 |
+| amvgg | 23 | 80,248 | 2026-12-03T04:00 |
+| elve | 23 | 93,534 | 2026-12-03T04:01 |
 
-## AMVGG completed trades: 101,581 total
+## AMVGG completed trades: 101,586 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 518 |
+| 2026-12-03 | 523 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,6 +39,11 @@ _Updated 2026-12-03 03:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:00 | **Allieiiiwiw**: Copycat | **itsByte_hunter73**: Jester Dragon |
+| 04:00 | **anaataccia**: Siamese Cat (FR), Abyssinian Cat (NFR), Coconut Friend, Pain au Chat (N), Mr. Whiskerpips | **itsByte_hunter73**: Turtle (FR) |
+| 04:00 | **reserbadong2**: Strawberry Shortcake Bat Dragon (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Noob_saber000**: Amethyst Penguin |
+| 04:00 | **12emanuel07**: Count Slothula, Persian Cat | **iiiPinkyBlossomx**: Rubber Ducky Box ×18 |
+| 04:00 | **Aliya_nothere**: Corn Doggo (NFR), Cabbit, Sugar Glider, Ballet Swan | **abdoosaad**: Shark Puppy (NR), Amami Rabbit (MR), Pretty Pony (MFR) |
 | 03:55 | **Sofi02575**: Frost Dragon (FR), Pretty Pony (MFR), Sushi Penguin (MFR), Spring Bunny Hood | **isabella68078**: Cabbit (MFR) |
 | 03:55 | **Hirohitoh3**: Kangaroo (R) | **BYLER4096**: Ride-A-Pet Potion ×18 |
 | 03:55 | **Katsu_Yoon**: Blue Butterfly (N), Ice Moth Dragon, Undead Elk (R) | **the3reveng**: Ride-A-Pet Potion |
@@ -49,11 +54,6 @@ _Updated 2026-12-03 03:55 UTC by the scrape workflow._
 | 03:55 | **prorabik_krytou**: Mule (MFR), Christmas Egg, Mule (NR), Christmas Pudding Pup Bait ×2, Puffer Fish (NR), Ballet Swan (FR), Meerkat (R), English Sheepdog (NR), Dango Penguins ×4, Binturong (N) | **ashlvyyi**: Amethyst Penguin (FR) |
 | 03:50 | **zephyrgoatt**: Monkey King Crown ×2, Strawberry Shortcake Bow | **Lheonna5**: Fly-A-Pet Potion ×2 |
 | 03:50 | **zephyrgoatt**: Lion Cub | **Xxxxashhhh**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 03:50 | **Denade3**: Lamb (F), Candy Hare | **raeshiia**: Ride-A-Pet Potion ×3 |
-| 03:50 | **Brooklyn_Ohio**: Pig (NR) | **Yasaas13**: Unicorn Horn |
-| 03:50 | **mgodson6**: Chocolate Chip Bat Dragon (FR), Rain Cloud Hat | **psxwer**: Turtle (NFR) |
-| 03:50 | **0kHailie**: Pig | **holixd489632**: Vanilla Penguin (NR), Dango Penguins (R), Cattuccino (N) |
-| 03:50 | **Lluvvmiles**: Rainbow Maker, Munchkin Cat (NR), Unicorn Horn | **Lavend67r67**: Alpaca (NFR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
