@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 10:15 UTC by the scrape workflow._
+_Updated 2026-12-03 10:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 10:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 95,028 | 2026-12-03T10:15 |
-| elve | 23 | 111,682 | 2026-12-03T10:15 |
+| amvgg | 23 | 95,465 | 2026-12-03T10:25 |
+| elve | 23 | 112,442 | 2026-12-03T10:25 |
 
-## AMVGG completed trades: 102,338 total
+## AMVGG completed trades: 102,350 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 1,275 |
+| 2026-12-03 | 1,287 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 10:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:20 | **Kiisu1904**: Peppermint Penguin (MFR), Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (FR) | **copyvoting**: Frost Dragon (NFR) |
+| 10:20 | **Axmed_228188**: Magic House Door, Hotdog Stand, Bolt (N) | **sjskskwkkwkw**: Ride-A-Pet Potion |
+| 10:20 | **SVS_88888**: Cupid Dragon (FR) | **raeshiia**: Arctic Fox |
+| 10:20 | **lianaady**: Fly-A-Pet Potion ×5 | **eifjrjjdcidu**: Dragonfruit Fox ×5 |
+| 10:20 | **ZockerCelina_20**: Evil Unicorn (FR) | **jW54gJY35h6pO7X9N722**: Mini Pig (FR), Turtle (FR), Mermicorn (FR), Munchkin Cat (FR) |
+| 10:20 | **LeenHF02**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×10 | **Angelbatista_me2**: Turtle (FR) |
+| 10:20 | **kartoshka_spogriba**: Dragonfruit Fox ×2, Copycat, Unicorn, Polar Bear (R), Chihuahua (N), Coconut Friend (N), Brachiosaurus (N), Ride-A-Pet Potion | **Groyidd_gg**: Elephant (FR) |
+| 10:20 | **1264Foxs**: Fly-A-Pet Potion | **werreriss0**: Hooray Pink Mega Neon Paint, Ride-A-Pet Potion |
+| 10:20 | **CoolSookieKing27**: Tortoiseshell Guinea Pig (MFR) | **Alviann09**: Parrot (FR) |
+| 10:20 | **Asi_niki**: Unicorn Zombie Ponycycle, Halloween Black Ponycycle | **Groyidd_gg**: Ride-A-Pet Potion |
+| 10:20 | **Pewciall**: Shadow Dragon Ducky (M) | **DirectorRobby**: Bready Necklace ×2, Burger Boots, Butter Knife ×2, Rain Hat |
+| 10:20 | **HOONMINLIXGYU**: Spring Bunny Hood, Ride-A-Pet Potion | **DirectorRobby**: Propeller Hat, Rain Boots, Burger Boots |
 | 10:15 | **boyjoker12345678**: Strawberry Shortcake Bat Dragon (FR) | **AseesCr7GoesBoom**: Strawberry Tortle ×2 |
 | 10:15 | **SaRa654396**: Peppermint Penguin (NFR), Peppermint Penguin (FR), Purrowl | **w3rtvv**: Crow (FR) |
 | 10:15 | **w3rtvv**: Strawberry Shortcake Bat Dragon (NFR), Bunny Swirl (NR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Hopbop (M) | **Sofia0001d**: Crow (FR) |
-| 10:15 | **GamingKgirl**: Ride-A-Pet Potion ×6, Crystal Egg ×8 | **MD3398**: Matcha Cat (R) |
-| 10:15 | **BOLK_998**: Fly-A-Pet Potion ×6 | **eifjrjjdcidu**: Dragonfruit Fox ×6 |
-| 10:15 | **1iik_0**: Balloon Unicorn (FR), Parrot (FR), Blazing Lion (FR), Dalmatian (FR), African Wild Dog (FR), Hot Doggo (FR), Turtle (FR), Arctic Reindeer (FR) ×2, Jellyfish | **BeMines_Baby6**: Bat Dragon (FR) |
-| 10:15 | **suniisw**: Turtle (FR) ×2 | **sladdy83**: Arctic Reindeer (FR) |
-| 10:15 | **w3rtvv**: Ride-A-Pet Potion | **selenawow665**: Hopbop (M) |
-| 10:15 | **42xNsA**: Copycat (R) ×2, Copycat ×2 | **Itwillworkouttrust1**: Haetyphoon ×3 |
-| 10:15 | **Kayao41**: Latte Kitsune (NR), Mummy Spider (M) | **MarieSvensson**: Tarsier (M), Copycat |
-| 10:15 | **Fayba42123**: Pig (R), Jester Dragon (FR), Humbug (MF), Red Squirrel (R), Scarlet Butterfly (R), Choco Penguin (R), White Amazon, Kitty Bat, Amami Rabbit, Tarantula (M), Zebra (M), Fly-A-Pet Potion | **Katosik11212**: Turtle (FR) |
-| 10:15 | **tteokbqkki**: Mythic Egg ×4 | **dasha_123qwr**: Fly-A-Pet Potion |
-| 10:15 | **angelbunis**: Christmas Pudding House | **MYSELFISURSELF11**: Ride-A-Pet Potion |
-| 10:15 | **adoptrade12**: Fly-A-Pet Potion ×3 | **blossopeony**: Hydra (M), Waffle Wyrm (M) |
-| 10:11 | **SleepyRusteye**: Paint Sealer, Pupcicle | **GGsara0**: Snowball Pug |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
