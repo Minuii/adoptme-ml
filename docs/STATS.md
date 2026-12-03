@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 17:56 UTC by the scrape workflow._
+_Updated 2026-12-03 18:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 17:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 119,937 | 2026-12-03T17:56 |
-| elve | 23 | 138,385 | 2026-12-03T17:55 |
+| amvgg | 23 | 120,264 | 2026-12-03T18:00 |
+| elve | 23 | 138,446 | 2026-12-03T18:01 |
 
-## AMVGG completed trades: 103,970 total
+## AMVGG completed trades: 104,025 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 2,907 |
+| 2026-12-03 | 2,962 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 17:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:56 | **xiparo**: Pain au Chat ×13 | **isabelleloures**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 17:56 | **AlphaSkySilv3r2016**: Fly-A-Pet Potion ×5, Pet Handler Pro Certificate | **xxlKometalxx**: Munchkin Cat (R) |
-| 17:56 | **CrazyTrKerem54**: Cryptid (FR), King Bee (NFR), Gumball Caterpillar (M) ×2 | **kossshkameow**: Haetae (FR) |
-| 17:56 | **ikabackflip**: Strawberry Shortcake Bat Dragon (FR) | **Inclemnc**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
-| 17:56 | **Shanslaaaaaaay**: Retired Egg ×12 | **kittykornlovebird**: Chihuahua |
-| 17:56 | **nik_chikss**: Emberlight, Dragonfly | **Lolcec_74**: Snow Owl |
-| 17:51 | **kisiduff**: Fly-A-Pet Potion | **polinchhikk**: Pink Dog (M), Blue Cat (M), Badger (M) |
-| 17:51 | **volkodav0069**: Spring Bunny Hood, Chihuahua | **Hxunted_lv**: Dragonfruit Fox, Corn Doggo, Harp Seal |
-| 17:51 | **Taimuchii**: Bunny Swirl (MFR) | **DoN0tDisturbbb**:  |
-| 17:51 | **Taimuchii**: Bunny Swirl (MFR) | **DoN0tDisturbbb**:  |
-| 17:51 | **Tena_IsPeakfr**: Harp Seal (MFR) ×2, Water Rabbit (MFR) ×2, 2022 Birthday Party Horn, Amami Rabbit (MFR), Amami Rabbit (MR), Tiny Wings ×2 | **ixslzz**: Cryptid (R), Sugar Glider (FR), Propeller Hat |
-| 17:51 | **calismeshep**: Gemstone Egg ×2 | **xiparo**: Chihuahua ×3 |
-| 17:51 | **olivyeshkina2**: Strawberry Shortcake Bat Dragon (FR) | **patotective41**: Cow (FR) |
-| 17:51 | **ekitten9934**: Peppermint Penguin | **KIWIGrbx**: Shark Puppy, Lion Cub, Hare, Chocolate Dutch Guinea Pig, Harp Seal, Christmas Pudding Pup, Happy Clam, Ride-A-Pet Potion, Sushi Penguin |
-| 17:51 | **Dygabdl**: Pink Dog (M) | **k1s0k11**: Crystal Egg ×9 |
+| 18:00 | **quietlyangel**: English Sheepdog (MFR), Happy Duckling (MR) | **ise_0889**: Copycat ×6 |
+| 18:00 | **228Caesar_Zeppeli**: Cow (FR) | **pupavak1**: Strawberry Shortcake Bat Dragon (FR) |
+| 18:00 | **xiparo**: Pain au Chat ×15 | **0UwUCuteGirlUwU0**: Ride-A-Pet Potion ×4 |
+| 18:00 | **ILoveCatsss800**: Unicorn Horn, Dango Penguins (NFR) | **Brais33**: Cherry-On-Top |
+| 18:00 | **stzrena**: Ride-A-Pet Potion ×4 | **sonik_xlp**: Dragonfruit Fox ×2 |
+| 18:00 | **mandasd34**: Shiba Inu, Red Panda, Orca, Tawny Frogmouth, Tasmanian Tiger ×2, Ground Sloth ×2, Narwhal, Sasquatch, Bat, Crab, Kakapo ×2, Ghost, Bandicoot ×3 | **Mary_202401**: Ride-A-Pet Potion |
+| 18:00 | **W1zeryy**: Polar Bear (FR) | **sjkshwiei**: Dango Penguins, Ride-A-Pet Potion ×2 |
+| 18:00 | **Xxxxashhhh**: Evil Unicorn (FR), Owl (FR), Grim Dragon (FR), Grim Dragon (R), Cow (FR), Fairy Bat Dragon (FR) ×3, Frost Unicorn (FR), Turtle (FR), Blue Dog (R), Shark Puppy, Dango Penguins (NR), Caterpillar (R), Winged Tiger (FR) ×2 | **starcode_slowww**: Shadow Dragon (FR) |
+| 18:00 | **glorimin21**: Sushi Penguin, Temple Friend | **sjkshwiei**: Ride-A-Pet Potion |
+| 18:00 | **Milk_147017**: Ride-A-Pet Potion ×2 | **Shiky388**: Fly-A-Pet Potion |
+| 18:00 | **Anna_swith**: Pet Handler Pro Certificate ×2, Chihuahua | **Aglaya878**: Phantom Dragon |
+| 18:00 | **kolbasca_top**: Golden Dragon, Huntsman Robin, Diamond Mahi Mahi, Starfish ×2, Ginger Cat ×2, Grinmoire, Swordfish, Hooray | **Shara_xxS**: Ride-A-Pet Potion |
+| 18:00 | **Wildflower_461**: Shiba Inu (M), Black Rhino (M) | **kisiduff**: Ride-A-Pet Potion |
+| 18:00 | **LOL_140152**: Chihuahua, Thunderfisher (N) | **adoptmecantusee1234**: Hooray |
+| 18:00 | **QnJuegaEstoEn2025**: Thunderfisher (M) ×2, Butter Knife | **HohohDed54**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
