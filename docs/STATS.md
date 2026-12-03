@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 09:46 UTC by the scrape workflow._
+_Updated 2026-12-03 09:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 09:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 93,829 | 2026-12-03T09:45 |
-| elve | 23 | 110,162 | 2026-12-03T09:46 |
+| amvgg | 23 | 94,218 | 2026-12-03T09:55 |
+| elve | 23 | 110,840 | 2026-12-03T09:55 |
 
-## AMVGG completed trades: 102,263 total
+## AMVGG completed trades: 102,274 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 1,200 |
+| 2026-12-03 | 1,211 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 09:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:55 | **adoptrade12**: Crow (FR), Ride-A-Pet Potion | **vikis_rbeix**: Crow |
+| 09:55 | **meowieboogie**: Frost Fury (FR) | **Alexkiska123**: Mrs. Whiskerpips (MFR) |
+| 09:55 | **angelbunis**: Christmas Pudding House | **cringzing1234**: Ride-A-Pet Potion |
+| 09:55 | **HITMANH2WO**: Pink Cat Ear Headphones, Banana Hat | **ChillerTyr**: Dango Penguins |
+| 09:55 | **CeRHIMON**: Chocolate Dutch Guinea Pig | **Aniks712**: Fly-A-Pet Potion |
+| 09:55 | **blackaquamarine**: Fly-A-Pet Potion | **Suro_16**: Pet Handler Pro Certificate |
+| 09:55 | **DefinitelyNotCha6**: Pumpkin | **ula12579**: Fly-A-Pet Potion ×5 |
+| 09:55 | **Cat_123840**: Tanuki (N), Gemstone Egg | **Crepycloudy6**: Snowball Pet (FR) |
+| 09:55 | **jsjakakakakak64**: Coyote (MFR), Halloween White Ghost Dragon (R) | **Angelbatista_me2**: Canadian Goose (MFR) |
+| 09:55 | **antilucqa**: 2022 Birthday Cupcake Shoes, Jester Dragon | **Deamh_1**: Unicorn Horn |
+| 09:50 | **tytyty_1357937**: Many Mackerel (NFR) | **NoCakeXD**: Fairy Bat Dragon (FR) |
 | 09:45 | **Mika_Akkerman**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Werewolves_74**: Velocirooster |
 | 09:45 | **flora_Love8**: Strawberry Shortcake Bat Dragon (FR), Cow (FR), Sheeeeep (R) | **hauntedbyhisdreams**: Hedgehog (FR) |
 | 09:45 | **bolzani001111**: Haetyphoon ×13 | **GeneralPatrick_14**: Dalmatian (FR) |
 | 09:41 | **slasabi**: Ride-A-Pet Potion, Fly-A-Pet Potion | **catsmiledog**: Millionaire Mansion |
-| 09:41 | **Crystal_xyts**: Fly-A-Pet Potion ×18 | **URSET_ROM4IK997**: Cow (FR) |
-| 09:41 | **macarena2210**: Dalmatian (FR) | **human4691236**: Gargoyle (MFR), Puffer Fish (MFR), King Bee (MFR) |
-| 09:41 | **flexerky**: Pink Cat (NR), Pig (R) | **Yourfav_PeRsOn33**: Cow (FR) |
-| 09:41 | **oh_eql**: Ghostly Cat (MR) | **NNuWiIxxX_14**: Halloween White Mummy Cat (M), Fly-A-Pet Potion, Mahi Mahi (N) |
-| 09:41 | **eifjrjjdcidu**: Dragonfruit Fox ×9 | **Andres_agent**: Fly-A-Pet Potion ×9 |
-| 09:41 | **Vika_AMYGYCIK**: Hedgehog | **Evelina_2008w**: Mini Pig, Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×3 |
-| 09:41 | **Dlemma78**: Peppermint Penguin (FR), Snowman (M), Bubblegeist (M) | **kaien12322**: Strawberry Shortcake Bat Dragon (FR) |
-| 09:36 | **wx8zqxx**: Hare (MFR), Ice Cream Hermit Crab (MFR), Ballet Swan (MFR), Flaming Fox (MFR) | **Manheehj_123**: Cow (MFR) |
-| 09:36 | **CodmYbc_Kyanma**: Chipmunk (MFR), Emberlight (MFR), Red Squirrel (MFR), Pain au Chat (N) | **kariinpo**: Slime (MFR) |
-| 09:36 | **eifjrjjdcidu**: Dragonfruit Fox ×12 | **happyfluffy510**: Fly-A-Pet Potion ×12 |
-| 09:36 | **23ironn**: African Wild Dog (FR), Ride-A-Pet Potion | **D4NG_40**: Crow (FR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
