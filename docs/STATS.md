@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 22:01 UTC by the scrape workflow._
+_Updated 2026-12-03 22:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 22:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 133,447 | 2026-12-03T22:00 |
-| elve | 23 | 152,209 | 2026-12-03T22:01 |
+| amvgg | 23 | 133,896 | 2026-12-03T22:11 |
+| elve | 23 | 152,981 | 2026-12-03T22:10 |
 
-## AMVGG completed trades: 104,887 total
+## AMVGG completed trades: 104,928 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 3,824 |
+| 2026-12-03 | 3,865 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 22:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:00 | **Kety222222222**: Cabbit (R), Mermicorn (R), Goose (FR), Ride-A-Pet Potion | **petar13alo**: Goose (NFR) |
-| 22:00 | **AYTLOON**: Ride-A-Pet Potion ×4, Happy Duckling (MFR) | **gyarugya0**: Brown Bear (NFR) |
-| 22:00 | **IsraaxD007**: Owl (NFR), Owl (FR), Balloon Unicorn (FR), Ice Cream Cone Hat | **cottoncakesYT**: Cryptid (MFR) |
-| 22:00 | **takemichiismywaify**: Dragonfruit Fox (M) | **v_hollowed**: Unicorn Horn, Thinking Hat, Spring Bunny Hood, French Bulldog (M) |
-| 22:00 | **emaz_1000**: Polar Bear (NFR), Fly-A-Pet Potion ×2 | **Okokrandomalt**: Candicorn (FR) |
-| 22:00 | **hensij3n**: Kangaroo (NFR), Pancake Stack | **gatita_garrita0**: Mini Pig |
-| 22:00 | **Cindy_overhere0205**: Ms. Muffet (N), Zebra ×4, California Condor, Caramelgeist ×2 | **akima123939**: Strawberry Toast Flying Disc |
-| 22:00 | **Indigo_Erin**: Happy Clam (MFR), Matcha Cat (N) | **sweetn6thing**: Cabbit (NFR) |
-| 22:00 | **atracttion**: Cow (R), Fly-A-Pet Potion | **bolzani001111**: Flash Weasel ×8 |
-| 22:00 | **morze68**: Alley Cat ×2, Hare (R), Hare, Christmas Pudding Pup (R), Ladybug (MR), Harp Seal ×3, Moon Rabbit, English Sheepdog (R), Moon Rabbit (NR), Fly-A-Pet Potion | **miaxadoptme4**: Alpaca (FR) |
-| 22:00 | **3JoY_K0teYk4**: Werewolf (FR), Red Dutch Guinea Pig (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Itz_CoffeeMochi**: Strawberry Shortcake Bat Dragon (FR) |
-| 22:00 | **MyStarPets1**: Flower Stroller, Reindeer Stroller | **Harl3y_1sAclown**: Ride-A-Pet Potion |
-| 22:00 | **BravePanda4432**: Crystal Egg ×18 | **cocomdskmm**: Ride-A-Pet Potion |
-| 22:00 | **Flydershaa**: Ghost Bunny | **sussiecute12**: Drake |
-| 22:00 | **JasperCJ161**: Cow (FR), Peppermint Penguin, Fairy Bat Dragon (FR), Grim Dragon (F), Velocirooster (N), Pig (NR), Matcha Cat | **Clixlionbc**: Pelican (N), Alley Cat (MR), Super Saru Animated Sticker |
+| 22:11 | **12emanuel07**: Count Slothula | **AN7LY**: Rubber Ducky Box ×12 |
+| 22:11 | **qwelxzz**: Border Collie, Fly-A-Pet Potion ×8, Ride-A-Pet Potion, Pet Handler Pro Certificate | **nfrmikey1**: Cabbit (R) |
+| 22:11 | **ItsMe_JuneSigh**: Skunk (N) | **xikell**: Ride-A-Pet Potion |
+| 22:11 | **Altacct3_3**: Tiny Wings | **pawmmiziix**: Munchkin Cat |
+| 22:11 | **xiakusu**: Balloon Unicorn (MFR), Shadow Dragon (FR) | **MrsHazelGamesRBX**: Giant Panda (MFR), Rainbow Maker |
+| 22:06 | **elproXD_7v7**: Ride-A-Pet Potion ×8 | **Ake_hack**: Copycat, Jester Dragon |
+| 22:06 | **Itsjustthevibez**: African Wild Dog (FR) | **Slughteer**: Cryptid (FR), Arctic Reindeer (FR) |
+| 22:06 | **kietashka**: Alicorn ×18 | **oxoglockz**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 22:06 | **ViktorJopin**: Ride-A-Pet Potion | **BravePanda4432**: Crystal Egg ×18 |
+| 22:06 | **hdudfnfi**: Ride-A-Pet Potion | **BravePanda4432**: Crystal Egg ×18 |
+| 22:06 | **6moshi9**: Ride-A-Pet Potion | **wxhappy**: Chihuahua ×4 |
+| 22:06 | **xxcutekawaiigirlpoox**: Turtle (FR), 2022 Birthday Party Horn | **fwthaclout**: Fly-A-Pet Potion ×16, Ride-A-Pet Potion ×2 |
+| 22:06 | **Sweet_spr**: Cow (R) | **Artyrtik_GG**: Strawberry Shortcake Bat Dragon |
+| 22:06 | **ImANiceDude_J**: Hot Doggo (NFR), Shark Puppy, Copycat, Candicorn, Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **odetied**: Giant Panda (FR) |
+| 22:06 | **disapp6ar**: Crow (FR), Fly-A-Pet Potion | **2011vidar123**: Crow |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
