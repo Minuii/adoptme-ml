@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 10:56 UTC by the scrape workflow._
+_Updated 2026-12-03 11:02 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 10:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 96,845 | 2026-12-03T10:56 |
-| elve | 23 | 114,135 | 2026-12-03T10:55 |
+| amvgg | 23 | 97,114 | 2026-12-03T11:01 |
+| elve | 23 | 114,170 | 2026-12-03T11:02 |
 
-## AMVGG completed trades: 102,408 total
+## AMVGG completed trades: 102,416 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 1,345 |
+| 2026-12-03 | 1,353 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,6 +39,14 @@ _Updated 2026-12-03 10:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:00 | **armenialove25**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5 | **horusbo111**: Shark Puppy (R) |
+| 11:00 | **Nazar_5555589**: Cow (NFR) | **BMWSHKA666**: Rainbow Maker, Ride-A-Pet Potion ×8 |
+| 11:00 | **wragom_fikk**: Chocolate Dutch Guinea Pig, Count Slothula | **Nastya68718**: Fly-A-Pet Potion |
+| 11:00 | **Azumi1627**: Jester Dragon (R), Guardian Lion (R) | **Odaa12345673**: Jester Dragon (FR) |
+| 11:00 | **whereismyl0ver**: Bobageist (M) | **graham_kristofer**: Crystal Egg ×17 |
+| 11:00 | **painforjes**: Cow (FR), Golden Lettuce | **bread99883**: Strawberry Shortcake Bat Dragon (FR) |
+| 11:00 | **robloxer_3614**: Elf Shoes, Elf Bandana, Candy Cane (Pet Wear) | **cute_babess**: Ice Cream Heels |
+| 11:00 | **elproXD_7v7**: Vol. 2 Pets Plus Sticker Pack ×2, Ride-A-Pet Potion ×15 | **DrkeeYT**: Arctic Dusk Dragon (NFR) |
 | 10:56 | **Not_livi27**: German Shepherd (MFR), Catte (MFR) | **Aero_Rafa**: Black Chow-Chow (MFR), Vermilion Butterfly (MFR) |
 | 10:51 | **karamelka486**: Border Collie (R), Fly-A-Pet Potion ×3 | **fl1xs288**: Unicorn Horn |
 | 10:51 | **CrosS3dz**: Cow (FR) ×6, Turtle (FR), Mini Pig (R) | **niummada12349**: Frost Dragon (FR) |
@@ -46,14 +54,6 @@ _Updated 2026-12-03 10:56 UTC by the scrape workflow._
 | 10:51 | **irishazu_2014**: Flaming Fox, Island Tarsier (M), Golden Hamster, Ginger Cat (NR), Chipmunk ×2, Hamster (R), Chihuahua ×4, Hippo, Sea Turtle, Easter Bunny | **chaluvxely**: Giant Anteater |
 | 10:51 | **abcdefg6457**: Golden Corn | **iipicklette**: Ride-A-Pet Potion |
 | 10:51 | **no_namebns06**: Golden Penguin (R), Chocolate Dutch Guinea Pig, Catte, Eggnog Dog (R), Hamster | **diupzp**: Ride-A-Pet Potion ×4 |
-| 10:51 | **karamelka486**: Alpaca (NR), Alpaca (R) ×2, Alpaca, Turtle (FR), Turtle (R), 2022 Birthday Party Hat, Flamingo, Kangaroo (FR) ×2, Ride-A-Pet Potion | **Artem_21a2**: Parrot (NFR) |
-| 10:51 | **Valen84532**: Ride-A-Pet Potion ×14, Pet Handler Pro Certificate | **missy_Artz**: Elephant (FR) |
-| 10:51 | **Lqvari**: Alpaca (NFR) | **zarmeowz**: Unicorn Horn, Cherry-On-Top ×2, Toaster Hat, Ice Cream Cone Hat, Tiny Wings ×2 |
-| 10:51 | **nxilln**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Tortle ×2, Turtle (FR) | **bigolgooglyeyescap**: Dalmatian (NFR) |
-| 10:51 | **DylanNeon233227**: Parrot (FR), Peppermint Penguin (FR) ×2, Kangaroo (FR), Frostbite Bear (FR) | **10kx_xk10**: Frost Dragon (FR) |
-| 10:45 | **suniisw**: Tiny Wings | **SpinsStars_8**: Pig (FR) |
-| 10:45 | **dammam_1234**: Fly-A-Pet Potion | **Dinulya81**: Corn Doggo |
-| 10:45 | **Mochi_Bunno**: Puppeteer Hand, Retired Egg ×3 | **esther3lla**: White Chef Hat |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
