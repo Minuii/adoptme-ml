@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 17:31 UTC by the scrape workflow._
+_Updated 2026-12-03 17:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 17:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 118,257 | 2026-12-03T17:30 |
-| elve | 23 | 136,662 | 2026-12-03T17:31 |
+| amvgg | 23 | 118,940 | 2026-12-03T17:41 |
+| elve | 23 | 137,462 | 2026-12-03T17:40 |
 
-## AMVGG completed trades: 103,894 total
+## AMVGG completed trades: 103,936 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 2,831 |
+| 2026-12-03 | 2,873 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 17:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:30 | **xDxvil777**: Neon White Scooter, Spring Bunny Feet | **sunday0_01**: Ride-A-Pet Potion ×4 |
-| 17:30 | **svtoruuz**: Chocolate Dutch Guinea Pig (MFR), White Sand Dollar (MFR), Golden Penguin (MFR) | **Sandy_56780**: Munchkin Cat (MFR) |
-| 17:30 | **Esikiiomuru**: Mini Pig (FR), Peppermint Penguin (FR), Siamese Cat (FR), Phantom Dragon (R), Haetyphoon | **sc3n31k1d**: Cryptid (FR) |
-| 17:30 | **chapa4ka579**: Canadian Goose ×3 | **diiorrvi**: Ride-A-Pet Potion |
-| 17:30 | **SiIver_Spec**: Cerberus (NFR), Cactus Friend (NR), Velocirooster | **Halaaa7397**: Candicorn (R) |
-| 17:30 | **fabilikesyoux**: Goth Shoes, Spring Bunny Feet, Chocolate Dutch Guinea Pig | **meowieboogie**: Harp Seal (N) |
-| 17:30 | **55lvr**: Ride-A-Pet Potion | **Cowa_437**: Heart Bow, Star Sunglasses, Eaten Donut |
-| 17:30 | **userfin3**: Castle Hermit Crab ×4, Bloodhound | **dianka_roblox0**: Castle Hermit Crab (N) |
-| 17:30 | **D3ATH5521**: Goldhorn (R) | **n0fxxl1ngs**: Ride-A-Pet Potion |
-| 17:30 | **SaGEEVerlY1912**: Unicorn | **hello_511x**: Ride-A-Pet Potion |
-| 17:30 | **Camthemm**: Owl (FR), Candy Cannon, Farm Egg | **jellyfish1248396**: Frost Dragon (NFR) |
-| 17:30 | **girl_scouts192**: Parrot (FR), Chocolate Dutch Guinea Pig (NFR) | **Cloudyxxvibezzz545**: Strawberry Shortcake Bat Dragon (FR) ×5 |
-| 17:30 | **AL1C3W0RLDD**: Fly-A-Pet Potion ×11, Pet Handler Pro Certificate, Ride-A-Pet Potion | **MoS0salKaaa_66**: Turtle (FR) |
-| 17:30 | **as3r4phsz**: Field Mouse (MFR), Polar Bear (MFR) ×2, Raccoon (MFR) | **kaibodydump**: Bush Elephant (MFR) |
-| 17:30 | **cattastic12321**: Jousting Horse (R), Scarebear (R) | **HeizolRetri**: Haetyphoon |
+| 17:41 | **wavehrt**: Shark Puppy (FR) | **qwzyen**: Munchkin Cat, Ride-A-Pet Potion ×3 |
+| 17:41 | **Cutepatate088**: Owl (FR), Crow (FR) | **FiresMiress**: Orchid Butterfly (NFR) |
+| 17:41 | **Milk_147017**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **so_imJoys**: Strawberry Penguin |
+| 17:41 | **AL1C3W0RLDD**: Pet Handler Pro Certificate ×6, Ride-A-Pet Potion ×2 | **Rates_54**: Crocodile (FR) |
+| 17:41 | **Eceuni**: Elephant (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **aleks2u**: Werewolf (R) |
+| 17:41 | **Villeda_Z**: Ride-A-Pet Potion ×2 | **Iittlx**: Dango Penguins |
+| 17:41 | **koorqn**: Ride-A-Pet Potion | **Aglaya878**: Bee (NFR) |
+| 17:41 | **adoptmeuser2747482**: Cozy Mistletroll (N) | **esther3lla**: Retired Egg ×18 |
+| 17:41 | **sonyaxxvc**: Ride-A-Pet Potion | **SaGEEVerlY1912**: Irish Setter ×18 |
+| 17:41 | **Itsyagirlmia68**: Tiny Wings, 2022 Birthday Party Horn | **PARAZITKA14888**: 2022 Birthday Cake |
+| 17:41 | **Koala_ql**: Tortoiseshell Guinea Pig, Husky, Fly-A-Pet Potion, Ride-A-Pet Potion | **tobirama20202009**: Kangaroo (R) |
+| 17:41 | **Cheeky_Chops221**: Rubber Ducky ×18 | **ari_by2002**: Chick |
+| 17:41 | **LJH5747**: Cow (FR) ×2 | **unurin11**: Strawberry Shortcake Bat Dragon (FR) ×2 |
+| 17:41 | **aumanpu**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Lizyn4kaa**: Unicorn (NFR) |
+| 17:41 | **Ranitaisback**: Blue Boohoo Mega Neon Paint, Rotating Periscope | **iixdani784**: Hooray Pink Mega Neon Paint |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
