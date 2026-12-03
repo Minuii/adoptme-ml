@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 06:01 UTC by the scrape workflow._
+_Updated 2026-12-03 06:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 06:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 84,944 | 2026-12-03T06:00 |
-| elve | 23 | 99,446 | 2026-12-03T06:01 |
+| amvgg | 23 | 85,328 | 2026-12-03T06:11 |
+| elve | 23 | 100,165 | 2026-12-03T06:10 |
 
-## AMVGG completed trades: 101,794 total
+## AMVGG completed trades: 101,824 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 731 |
+| 2026-12-03 | 761 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 06:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:50 | **realgeibot**: Dalmatian (FR), Dango Penguins (NR) | **Aidemi57**: Strawberry Shortcake Bat Dragon (FR) ×2 |
-| 05:50 | **minusponda**: Christmas Pudding Pup (MFR), Fairy Bat Dragon (FR), Ride-A-Pet Potion, Bready Necklace | **YakarKizBanuu**: Blazing Lion (FR) |
-| 05:50 | **ghostlynautilus**: Dango Penguins ×9 | **Orphixia**: Unicorn (MFR), Toaster Hat |
-| 05:50 | **V1XM01**: Clownfish (M) | **ChouXLori**: Clover Cow (M) |
-| 05:50 | **0FILIP08**: Crystal Egg ×18 | **Orphixia**: Ride-A-Pet Potion ×2 |
-| 05:50 | **derajsydjxjs**: Crystal Egg ×18 | **Orphixia**: Fly-A-Pet Potion |
-| 05:50 | **Terranese**: Fly-A-Pet Potion, Ride-A-Pet Potion | **klee3616**: Velocirooster |
-| 05:50 | **dollhomestead**: Candicorn (NFR), Dalmatian (FR), Spring Bunny Nose, Pink Cat Ear Headphones | **forever_summerxx**: Mini Pig (NFR) |
-| 05:50 | **camiilita_7w7**: Turtle (R), Chocolate Chip Bat Dragon Backpack | **flonn_2013**: Siamese Cat (R), Skele-Rex (NFR) |
-| 05:50 | **TwistedK1tty**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion | **brhs088**: Turtle (FR) |
-| 05:50 | **Cinzsins**: Arctic Reindeer (FR) | **wuwuheeh1**: Turtle (NFR) |
-| 05:50 | **Honeyloveyou78**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×6, Boohoo (M) | **Starry_Gazin**: Arctic Reindeer (FR) |
-| 05:50 | **Manggo_Pie40**: Kangaroo (FR) | **mamabirdkiller**: Ride-A-Pet Potion ×17 |
-| 05:50 | **catvlq**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Sebbtttx**: Schoolhouse Home |
-| 05:50 | **191919y2**: Ghostly Cat (FR), Ancient Dragon, Diamond Dragon, Purrowl | **UitrorRen97**: Ride-A-Pet Potion |
+| 06:06 | **enchxntedwhispers**: Cute-A-Cabra (MR) | **Kawaiicookie_87**: Ride-A-Pet Potion ×4 |
+| 06:06 | **kiselkalala**: Ride-A-Pet Potion ×2 | **Duyerafghjk9993**: Fly-A-Pet Potion |
+| 06:06 | **tvgirl63**: Strawberry Shortcake Bat Dragon (FR) | **CantLoginaa**: Goose (FR) |
+| 06:06 | **GMHppap**: Amethyst Penguin (R) | **vitito57**: Strawberry Shortcake Bat Dragon (FR) ×2, Turtle (FR) |
+| 06:06 | **BUS5ED**: Lynx | **is_akulka**: Jacobin Pigeon (NR), Diamond Mahi Mahi |
+| 06:06 | **LOLEEPOPER9876**: Munchkin Cat (MFR), Retired Egg | **Idkk_0426**: Owlbear (MFR) |
+| 06:06 | **Tornmyh3art**: Copycat (N), Ride-A-Pet Potion, Platypus | **BreadPlayz20**: Unicorn Horn |
+| 06:06 | **Elmasinsano_392**: Ride-A-Pet Potion | **tingkin09**: Axolotl |
+| 06:06 | **soohtingstar**: Fly-A-Pet Potion ×2 | **tingkin09**: Jousting Horse (FR) |
+| 06:06 | **PinkiePieLoverr0**: Puffin (MFR) | **nastixoo**: Hedgehog (FR) |
+| 06:06 | **forever_summerxx**: Munchkin Cat (MR), Dalmatian (FR), Rainbow Maker, Ride-A-Pet Potion | **bouncyboba8**: Strawberry Shortcake Bat Dragon (NFR), Cabbit (NFR), Cow (R) |
+| 06:06 | **karasikshop_20028**: Jellyfish (FR), Frostbite Bear, Frost Unicorn (FR), Fly-A-Pet Potion ×2 | **MILK_666997**: Arctic Reindeer (FR) |
+| 06:06 | **mango_robloxx101**: Alpaca (R) ×2 | **Luna_SanUwuUvu**: Rainbow Maker |
+| 06:06 | **Themr_harlen0220**: Ride-A-Pet Potion ×5 | **iampibble20101**: Christmas Pudding Pup |
+| 06:06 | **P1nkteeth**: Siamese Cat (NFR), Dragonfruit Fox (NFR), Pupcake (MFR) | **Brooklyn13177**: Fairy Bat Dragon (NFR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
