@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 11:02 UTC by the scrape workflow._
+_Updated 2026-12-03 11:12 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 11:02 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 97,114 | 2026-12-03T11:01 |
-| elve | 23 | 114,170 | 2026-12-03T11:02 |
+| amvgg | 23 | 97,624 | 2026-12-03T11:12 |
+| elve | 23 | 114,944 | 2026-12-03T11:12 |
 
-## AMVGG completed trades: 102,416 total
+## AMVGG completed trades: 102,474 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 1,353 |
+| 2026-12-03 | 1,411 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 11:02 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:00 | **armenialove25**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5 | **horusbo111**: Shark Puppy (R) |
-| 11:00 | **Nazar_5555589**: Cow (NFR) | **BMWSHKA666**: Rainbow Maker, Ride-A-Pet Potion ×8 |
-| 11:00 | **wragom_fikk**: Chocolate Dutch Guinea Pig, Count Slothula | **Nastya68718**: Fly-A-Pet Potion |
-| 11:00 | **Azumi1627**: Jester Dragon (R), Guardian Lion (R) | **Odaa12345673**: Jester Dragon (FR) |
-| 11:00 | **whereismyl0ver**: Bobageist (M) | **graham_kristofer**: Crystal Egg ×17 |
-| 11:00 | **painforjes**: Cow (FR), Golden Lettuce | **bread99883**: Strawberry Shortcake Bat Dragon (FR) |
-| 11:00 | **robloxer_3614**: Elf Shoes, Elf Bandana, Candy Cane (Pet Wear) | **cute_babess**: Ice Cream Heels |
-| 11:00 | **elproXD_7v7**: Vol. 2 Pets Plus Sticker Pack ×2, Ride-A-Pet Potion ×15 | **DrkeeYT**: Arctic Dusk Dragon (NFR) |
-| 10:56 | **Not_livi27**: German Shepherd (MFR), Catte (MFR) | **Aero_Rafa**: Black Chow-Chow (MFR), Vermilion Butterfly (MFR) |
-| 10:51 | **karamelka486**: Border Collie (R), Fly-A-Pet Potion ×3 | **fl1xs288**: Unicorn Horn |
-| 10:51 | **CrosS3dz**: Cow (FR) ×6, Turtle (FR), Mini Pig (R) | **niummada12349**: Frost Dragon (FR) |
-| 10:51 | **Polina0_queen9**: 2022 Birthday Party Hat | **coqoqek**: Turtle (FR) |
-| 10:51 | **irishazu_2014**: Flaming Fox, Island Tarsier (M), Golden Hamster, Ginger Cat (NR), Chipmunk ×2, Hamster (R), Chihuahua ×4, Hippo, Sea Turtle, Easter Bunny | **chaluvxely**: Giant Anteater |
-| 10:51 | **abcdefg6457**: Golden Corn | **iipicklette**: Ride-A-Pet Potion |
-| 10:51 | **no_namebns06**: Golden Penguin (R), Chocolate Dutch Guinea Pig, Catte, Eggnog Dog (R), Hamster | **diupzp**: Ride-A-Pet Potion ×4 |
+| 11:12 | **itsme_claire000**: Snowman (N) | **Nayvna_n**: Ride-A-Pet Potion |
+| 11:12 | **flower_1851**: Basilisk (R), Axolotl (R), Cobra (R), Bee (FR), White Amazon | **Ha_nmy4**: Fly-A-Pet Potion ×2 |
+| 11:12 | **adorbxmike**: Ice Cream Hermit Crab | **VvK1e**: Chocolate Dutch Guinea Pig |
+| 11:12 | **Jdjdnx269**: Yule Log Dog (MFR), Chocolate Dutch Guinea Pig (MFR), Sakura Spirit (NFR), Orange Butterfly (MFR), Unicorn (MFR), Happy Duckling (M) | **lockefoo**: Undead Jousting Horse (NFR) |
+| 11:12 | **Gavrysha_2011**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×9 | **roblox_user_3388877842**: Siamese Cat (FR) |
+| 11:12 | **luvyerh**: Ride-A-Pet Potion ×15, Fly-A-Pet Potion | **Gavrysha_2011**: Kangaroo (R) |
+| 11:12 | **Stela_ax**: Polar Bear (R) | **sxmplyfalie**: Brown Bear (R) |
+| 11:12 | **islandicsinger**: Peppermint Penguin (NR), Frostbite Bear (NFR), Fly-A-Pet Potion ×2, Pig (R) | **rkdwlgh0104**: Balloon Unicorn (FR) |
+| 11:12 | **sxmplyfalie**: Christmas Pudding House | **Souharik_9**: Sandbox Island, Racetrack House |
+| 11:12 | **so_imJoys**: Pupcicle (N) | **mi5ty_y**: Pet Handler Pro Certificate |
+| 11:12 | **Simonegamer16pro**: Mrs. Whiskerpips, Onza, Ginger Cat, Blue Jay, Koi Carp, Tree Sasquatch, Turtle Doves, Thorny Devil, Gummy Guana, Crab, Muskrat, Show Pony, Snow Cat ×3, Parakeet ×3 | **xikell**: Ride-A-Pet Potion |
+| 11:12 | **Xxsunflower_watherxX**: Purrowl (N), Little Lamb (N) | **11kiradog**: Ride-A-Pet Potion |
+| 11:12 | **lockefoo**: Slime (MR), Fly-A-Pet Potion, Lunar Ox (N), Cattuccino (N), Fire Stallion (N) | **Lim_Mellon**: Cow (FR) |
+| 11:12 | **XAxelX88**: Strawberry Tortle, Lava Dragon (FR) | **Feni_doberkon**: 2022 Birthday Cake |
+| 11:12 | **Killua_kun02**: Strawberry Tortle ×2 | **eliasjosh8**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
