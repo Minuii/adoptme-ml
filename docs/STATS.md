@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 08:25 UTC by the scrape workflow._
+_Updated 2026-12-03 08:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 08:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 90,678 | 2026-12-03T08:25 |
-| elve | 23 | 106,556 | 2026-12-03T08:25 |
+| amvgg | 23 | 90,871 | 2026-12-03T08:30 |
+| elve | 23 | 106,588 | 2026-12-03T08:31 |
 
-## AMVGG completed trades: 102,093 total
+## AMVGG completed trades: 102,101 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 1,030 |
+| 2026-12-03 | 1,038 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,6 +39,14 @@ _Updated 2026-12-03 08:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:30 | **eifjrjjdcidu**: Dragonfruit Fox | **Las_name7**: Ride-A-Pet Potion ×2 |
+| 08:30 | **pktyce**: Fly-A-Pet Potion ×7 | **Crystal_xyts**: Ride-A-Pet Potion ×13 |
+| 08:30 | **raccoonybaloony**: Crystal Egg ×15 | **Nico78_C**: Ride-A-Pet Potion |
+| 08:30 | **mewcorex**: Bone Wings, Chick Backpack, Back Taco, Ghost Kitty Backpack, Sack of Cash, Unfortunate Eyelashes, Pink Hightops, Gingerbread Wings, Candy Cane Wings, Burger Bun Hat, Bunny Ear Tiara, Red & Yellow Beads ×3 | **lemon55001**: Ride-A-Pet Potion ×4 |
+| 08:30 | **Simonegamer16pro**: Little Lamb (N), Red Panda (N), Ribbon Seal (N), Show Pony (N), Icy Porcupine, Ginger Cat, Magma Moose, Orca, Snowy Mammoth | **pizzalol1007**: Ride-A-Pet Potion |
+| 08:30 | **CrazyMrsPop**: Ride-A-Pet Potion ×6 | **ReinMagne**: Haetyphoon |
+| 08:30 | **ilikecheese4evrduh1**: Cat (N) ×2, Dog (N), Mouse (N), Ant (N), Ms. Muffet (N), California Condor (N) ×2, Puma (N), Pinkypillar (N), Tegu (N) ×2, Jacobin Pigeon (N), Tree Frog (N), Corgi (N), Red Panda (N), Caramelgeist (N), Gumball Caterpillar (N) | **ArtemSer2008**: Ride-A-Pet Potion |
+| 08:30 | **deandrapisang**: Chihuahua ×4 | **tyjei736**: Ride-A-Pet Potion |
 | 08:25 | **euyd0**: Fool Egg | **iloleta_pro23**: Ride-A-Pet Potion |
 | 08:25 | **DALZIM06**: Jekyll Hydra, Kangaroo (FR), Jester Dragon (R), Fly-A-Pet Potion, Pet Handler Pro Certificate, Golden Lettuce, Ride-A-Pet Potion ×3 | **Geo4EverLul**: Fairy Bat Dragon (NFR) |
 | 08:25 | **camiilita_7w7**: Turtle (FR), Bush Elephant, Elephant (FR), Border Collie, Winged Tiger (FR), Munchkin Cat (R), Pig (F), Munchkin Cat, Fallow Deer (FR), Irish Water Spaniel, Koala (MFR), Christmas Pudding Pup, Skele-Rex (NFR), Frost Fury (FR), Spring Bunny Hood, Ice Wolf (FR), Dragonfruit Fox (R), Fly-A-Pet Potion | **leruval**: Parrot (FR) |
@@ -46,14 +54,6 @@ _Updated 2026-12-03 08:25 UTC by the scrape workflow._
 | 08:25 | **YukiPlays_0**: Cow (N), Goose (FR), Cow (FR), Frost Unicorn, Dragonfruit Fox, Ride-A-Pet Potion ×4, Mochi Meow (N), Halloween Blue Scorpion, Halloween Black Mummy Cat, Stingray | **Usuario30x**: Parrot (FR) |
 | 08:25 | **Vitamirka**: Pain au Chat ×8 | **michasia332**: Ride-A-Pet Potion ×2 |
 | 08:25 | **deltatheranga**: Giant Panda (R), Ride-A-Pet Potion | **method611491**: Rainbow Maker, Goose ×2, Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Spring Bunny Hood ×2 |
-| 08:25 | **viksksq**: Silly Duck (NR) | **Polina0_queen9**: Pupcicle (NFR), Pet Handler Pro Certificate |
-| 08:25 | **xiparo**: Chihuahua ×7 | **Muha1234alo**: Fly-A-Pet Potion |
-| 08:25 | **Vitamirka**: Chihuahua ×8 | **tyjei736**: Ride-A-Pet Potion ×2 |
-| 08:25 | **Nikolka5290**: Pancake Stack | **ibitehm**: Ride-A-Pet Potion ×2 |
-| 08:25 | **zianagirls**: Dalmatian (FR), Ride-A-Pet Potion | **pearlyskiies**: Fairy Bat Dragon (FR), Alley Cat (NFR), Hamster (MFR), Arctic Dusk Dragon (R), Unicorn (NR), Striped Eggy (NR), Swan (R), Mr. Whiskerpips (N), Chihuahua (N), Tanuki (N), Clover Cow (N), Nebula Snake (N), Spring Bunny Hood, Butter Knife, Strawberry Shortcake Bow |
-| 08:25 | **ArturPro0193**: Ride-A-Pet Potion | **s6tzx**: Puffer Fish |
-| 08:25 | **pizzalol1007**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×2 | **azxpredxtorn**: Snow Monkey (NR) |
-| 08:25 | **SoftyGirl371**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×13 | **BudakBaran7**: Turtle (R) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
