@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 08:01 UTC by the scrape workflow._
+_Updated 2026-12-03 08:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 08:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 89,760 | 2026-12-03T08:00 |
-| elve | 23 | 105,221 | 2026-12-03T08:01 |
+| amvgg | 23 | 90,176 | 2026-12-03T08:11 |
+| elve | 23 | 105,892 | 2026-12-03T08:10 |
 
-## AMVGG completed trades: 102,042 total
+## AMVGG completed trades: 102,073 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 979 |
+| 2026-12-03 | 1,010 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:00 | **ki_ra201345**: Mrs. Whiskerpips (NFR), Fly-A-Pet Potion | **Yumi_Rose8**: Ride-A-Pet Potion ×3 |
-| 07:55 | **morze68**: Fly-A-Pet Potion ×2 | **MaleAakarshMale**: Copycat |
-| 07:55 | **ki_ra201345**: Snowman (N), Mistletroll (N) | **jauzyp**: Ride-A-Pet Potion |
-| 07:55 | **human4691236**: Pelican, Turtle (FR), Albino Monkey (FR), Ride-A-Pet Potion | **hiaaleen**: Hedgehog (FR) |
-| 07:55 | **FroztedCook31**: Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion | **R_20009**: Goose (FR) |
-| 07:55 | **djrdjsjh333**: Arctic Fox (FR) | **rotee51**: Glormy Hound (NFR) |
-| 07:55 | **Lerunhi**: Cabbit (NFR), Lion Cub (NFR), Turtle (FR), Albino Monkey (FR), Border Collie (R) | **HOCOKKU**: Parrot (FR) |
-| 07:50 | **Meow_kiti01**: Ride-A-Pet Potion ×18 | **BruceZpx**: Werewolf (FR) |
-| 07:50 | **vinceplayz_78**: Lava Dragon (MFR) | **Chuchubook19**: Diamond Butterfly (FR) |
-| 07:50 | **s4sunaruu7**: Golden Penguin, Pain au Chat, Puppeteer Hand, Huntsman Robin | **0BV1SADPT**: Pirate Ship House |
-| 07:50 | **cocob4by**: Tree Kangaroo (MFR), Glormy Hound (MFR), Tiny Wings, Bready Necklace, Fly-A-Pet Potion | **Hi_heart011**: Fallow Deer (MFR) |
-| 07:50 | **kestrelamvgg**: Munchkin Cat | **Milena_girl686**: Ride-A-Pet Potion ×9 |
-| 07:50 | **dntwnabinluv**: Caelum Cervi (NFR), Tanuki (M) | **Weepy_Ray**: Munchkin Cat (NFR) |
-| 07:50 | **minnelave**: Turtle (NFR), Shark Puppy (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6 | **m00ns_milk**: Cow (NFR) |
-| 07:50 | **AMINO4KA7U**: Dalmatian (FR) | **vlv_var1kiz1488868**: Kangaroo (FR), Polar Bear (NR), Snowball Pug (NR), Unicorn, Ride-A-Pet Potion, Frostbite Cub (R), Fly-A-Pet Potion ×12 |
+| 08:11 | **1264Foxs**: Cryptid (FR) | **galaxygirlzara02**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
+| 08:11 | **HITMANH2WO**: Arctic Fox (R), Polar Bear | **raraa_cute61**: Dango Penguins (NFR) |
+| 08:11 | **Vitamirka**: Pain au Chat ×8 | **pizzalol1007**: Ride-A-Pet Potion ×2 |
+| 08:11 | **Alana2K201**: Pet Handler Pro Certificate | **Bunnymelkday**: Sailor Cap |
+| 08:11 | **kylebarcebas1**: Bat Wings, Halloween White Skull Hat | **sisitv12345**: Ride-A-Pet Potion |
+| 08:11 | **floppa_elgatu**: Skelicorn ×9, Mochi Meow | **raeshiia**: Ride-A-Pet Potion |
+| 08:11 | **morze68**: Ride-A-Pet Potion ×9 | **krosha_linhih**: Bunny Swirl (MFR) |
+| 08:11 | **Whit3_Man52**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion, Pain au Chat | **Kvas_028473**: Jester Dragon (NR) |
+| 08:11 | **sa0irse_5**: Border Collie | **sngmn148**: Goat (FR), Copycat, Pupcake (N) ×2 |
+| 08:11 | **MyNameIsKennnnn**: Kangaroo (NFR) | **Mimajjhu**: Goose (FR) |
+| 08:11 | **DragonjJDusta107130**: Copycat | **Itwillworkouttrust1**: Dragonfruit Fox ×2 |
+| 08:11 | **Usuario30x**: Kangaroo (FR), Turtle (R), Turtle (FR), Cow (R), Peppermint Penguin, Siamese Cat (R), Albino Monkey (FR) | **vixxi05**: Parrot (FR), Fly-A-Pet Potion |
+| 08:11 | **LORDZ_999**: Punk Pony (MR) | **alina39482**: Shadow Dragon Ducky (MR) |
+| 08:11 | **3mm1_Cat**: Arctic Dusk Dragon (MFR), Chocolate Dutch Guinea Pig (MFR), Golden Rat (MFR), Fairy Bat Dragon (FR), German Shepherd (M), Moon Rabbit (MFR), Great Pyrenees (M), Happy Duckling (MR), Gecko (MFR), Tasmanian Devil (MR), Solaris (N), Grave Owl (MR), Fairy Bat Dragon (R), Ballet Swan | **leruval**: Frost Dragon (FR) |
+| 08:06 | **Lenchen115**: Cake Friend (MR) | **ELL4SV1BEY**: Mecha Meow (MFR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
