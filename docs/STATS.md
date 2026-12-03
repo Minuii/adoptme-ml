@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 09:31 UTC by the scrape workflow._
+_Updated 2026-12-03 09:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 09:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 93,217 | 2026-12-03T09:30 |
-| elve | 23 | 109,382 | 2026-12-03T09:31 |
+| amvgg | 23 | 93,665 | 2026-12-03T09:41 |
+| elve | 23 | 110,103 | 2026-12-03T09:40 |
 
-## AMVGG completed trades: 102,243 total
+## AMVGG completed trades: 102,260 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 1,180 |
+| 2026-12-03 | 1,197 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 09:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:30 | **neversshy**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
-| 09:30 | **viksksq**: Dango Penguins ×2 | **BruceZpx**: Dragonfruit Fox ×2 |
-| 09:30 | **unicorntimedabeast**: Vanilla Penguin | **getsdar**: Ride-A-Pet Potion |
-| 09:30 | **PARAZITKA14888**: Tarantula (M) | **joustin_89224**: Ride-A-Pet Potion |
-| 09:30 | **Roviii263**: Kangaroo (FR), Ninja Monkey (NFR), Rainbow Dragon | **Geo4EverLul**: Fairy Bat Dragon (FR) |
-| 09:30 | **c_ischeese**: Starfish ×6 | **Popa67742**: Starfish (N) |
-| 09:30 | **sona8253**: Ant (N), Oakee Knight (N), Glyptodon Ducky (N), Kakapo (N), Galapagos Sea Lion (N), Purrowl (N), Garden Snake (N), Rainbow Trout (N), Robot (N), Gumball Caterpillar | **getsdar**: Ride-A-Pet Potion |
-| 09:30 | **Yukitooo123**: Ride-A-Pet Potion | **maxymiteolindo78**: Phoenix (R) |
-| 09:30 | **M1NKIY**: Arctic Fox, Santa Hat, Tortuga de la Isla (FR), Silverback Gorilla (R), Christmas Pudding Pup (R), Harp Seal (NFR), Dodo (NFR), Lion Cub, Hummingbird (MFR), Tortuga de la Isla (R), Haetyphoon ×2, Frost Fury (FR) ×2, Harp Seal (NR), Chicken (NR), Sakura Spirit (R) | **leruval**: Evil Unicorn (FR) |
-| 09:30 | **xiparo**: Pain au Chat ×4 | **0_sewerly**: Ride-A-Pet Potion |
-| 09:30 | **shh228763**: Ratatoskr (M) | **getsdar**: Ride-A-Pet Potion |
-| 09:30 | **LIAXMLV**: Chocolate Dutch Guinea Pig (M), Ice Cream Hermit Crab (N), Alley Cat | **rwtncrpzs**: Ice Cream Hermit Crab (MFR) |
-| 09:30 | **AKI10PLAY**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×4, Pet Handler Pro Certificate ×2 | **Yukitooo123**: Tilcayo |
-| 09:30 | **xiparo**: Chihuahua ×8 | **Anaka1728**: Fly-A-Pet Potion |
-| 09:30 | **no_namebns06**: Cupid Dragon (FR), Ice Golem | **Yukitooo123**: Dango Penguins ×4 |
+| 09:41 | **slasabi**: Ride-A-Pet Potion, Fly-A-Pet Potion | **catsmiledog**: Millionaire Mansion |
+| 09:41 | **Crystal_xyts**: Fly-A-Pet Potion ×18 | **URSET_ROM4IK997**: Cow (FR) |
+| 09:41 | **macarena2210**: Dalmatian (FR) | **human4691236**: Gargoyle (MFR), Puffer Fish (MFR), King Bee (MFR) |
+| 09:41 | **flexerky**: Pink Cat (NR), Pig (R) | **Yourfav_PeRsOn33**: Cow (FR) |
+| 09:41 | **oh_eql**: Ghostly Cat (MR) | **NNuWiIxxX_14**: Halloween White Mummy Cat (M), Fly-A-Pet Potion, Mahi Mahi (N) |
+| 09:41 | **eifjrjjdcidu**: Dragonfruit Fox ×9 | **Andres_agent**: Fly-A-Pet Potion ×9 |
+| 09:41 | **Vika_AMYGYCIK**: Hedgehog | **Evelina_2008w**: Mini Pig, Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×3 |
+| 09:41 | **Dlemma78**: Peppermint Penguin (FR), Snowman (M), Bubblegeist (M) | **kaien12322**: Strawberry Shortcake Bat Dragon (FR) |
+| 09:36 | **wx8zqxx**: Hare (MFR), Ice Cream Hermit Crab (MFR), Ballet Swan (MFR), Flaming Fox (MFR) | **Manheehj_123**: Cow (MFR) |
+| 09:36 | **CodmYbc_Kyanma**: Chipmunk (MFR), Emberlight (MFR), Red Squirrel (MFR), Pain au Chat (N) | **kariinpo**: Slime (MFR) |
+| 09:36 | **eifjrjjdcidu**: Dragonfruit Fox ×12 | **happyfluffy510**: Fly-A-Pet Potion ×12 |
+| 09:36 | **23ironn**: African Wild Dog (FR), Ride-A-Pet Potion | **D4NG_40**: Crow (FR) |
+| 09:36 | **tsmovrol**: Alpaca (FR), Ranger Beaver (M), Fly-A-Pet Potion, Ride-A-Pet Potion | **GGsara0**: Cabbit (FR), Candicorn (FR) |
+| 09:36 | **LORDZ_999**: Swan (MFR) | **T0LMU**: Yule Log Dog (MFR) |
+| 09:36 | **eifjrjjdcidu**: Dragonfruit Fox ×6 | **LYIZA_1976**: Fly-A-Pet Potion ×6 |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
