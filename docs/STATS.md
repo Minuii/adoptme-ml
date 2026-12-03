@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-03 01:11 UTC by the scrape workflow._
+_Updated 2026-12-03 01:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 35 | 2026-11-11T1036Z | 2026-12-02T0315Z |
+| elve | 36 | 2026-11-11T1036Z | 2026-12-03T0115Z |
 | amvgg | 89 | 2026-11-11T1036Z | 2026-12-02T1816Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 73,823 | 2026-12-03T01:11 |
-| elve | 23 | 84,445 | 2026-12-03T01:10 |
+| amvgg | 23 | 73,973 | 2026-12-03T01:15 |
+| elve | 23 | 84,478 | 2026-12-03T01:15 |
 
-## AMVGG completed trades: 101,227 total
+## AMVGG completed trades: 101,230 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 164 |
+| 2026-12-03 | 167 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,6 +39,9 @@ _Updated 2026-12-03 01:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:15 | **ii_martaGamer18**: Pain au Chat (N) ×4 | **DANIELJE56**: Arctic Dusk Dragon (FR) |
+| 01:15 | **Antonipes**: Rose Dragon (MFR) | **Edgar_vega0**: Arctic Dusk Dragon (MFR) |
+| 01:15 | **atracttion**: Queen Bee (MFR), Peppermint Penguin (R), Matcha Cat (NFR), Zombie Wolf (MR) ×2, Moon Rabbit (M), Coconut Friend (MFR), Tasmanian Devil (M), Pupcake (MR), Ostrich (MFR), Hippo (M), Eggnog Dog (M), Leopard Cat (MR), Chihuahua (M), Ghostly Cat (MFR), Kage Crow (MFR), Sunglider (MR), Nessie (NFR) | **theseller63**: Frost Dragon (FR) |
 | 01:11 | **MELUVVVUNIIICORN**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
 | 01:11 | **smooike**: Crystal Egg ×18 | **hanako_1360**: Ride-A-Pet Potion |
 | 01:11 | **nikolasitobbe**: Monkey King (MFR), Angel Wings | **Potato_potatoes100**: Groundhog (MFR), Velocirooster (MFR), Giant Anteater (MFR), Candicorn (MFR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-03 01:11 UTC by the scrape workflow._
 | 01:11 | **ambiguating**: Wood Pigeon (N), Cherry Blossom Hang Glider, Pet Handler Pro Certificate, Fire Foal (M) | **harpsealpaws**: Elephant (FR) |
 | 01:11 | **the3reveng**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion | **girafferel**: Sakura Spirit (R), Albino Bat (NFR) |
 | 01:11 | **D8RYY**: Flamingo (FR) | **Lerunhi**: Fly-A-Pet Potion ×10 |
-| 01:11 | **smooike**: Crystal Egg ×18 | **shokaatt**: Ride-A-Pet Potion |
-| 01:11 | **elproXD_7v7**: Pain au Chat ×18 | **shokaatt**: Ride-A-Pet Potion ×5 |
-| 01:11 | **Bomba333555777**: Paint Sealer ×9 | **Jaeebirddd**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
