@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 20:01 UTC by the scrape workflow._
+_Updated 2026-12-03 20:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 20:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 127,510 | 2026-12-03T20:00 |
-| elve | 23 | 145,146 | 2026-12-03T20:01 |
+| amvgg | 23 | 128,070 | 2026-12-03T20:11 |
+| elve | 23 | 146,108 | 2026-12-03T20:11 |
 
-## AMVGG completed trades: 104,471 total
+## AMVGG completed trades: 104,517 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 3,408 |
+| 2026-12-03 | 3,454 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 20:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:00 | **Vilka08353**: Siamese Cat (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Cattuccino, Gemstone Egg, Caramelgeist (N), Jacobin Pigeon (N), Shih Tzu (N) | **minilifealu**: Fairy Bat Dragon (FR) |
-| 20:00 | **fatnekoi**: Chihuahua ×10 | **0kHailie**: Dango Penguins |
-| 20:00 | **TheGreenRedBull1508**: Wren (M) | **Draculauraeh**: DJ Snooze, Kelp Raider, Thorny Devil, Dolphin, Mistletroll ×2, Liger, Robin, Winter Fawn, Cockroach, Walrus, Dire Wolf, Shetland Pony Dark Brown, Tarantula |
-| 20:00 | **Styliferouss**: Dragonfruit Fox | **arik_135**: Fly-A-Pet Potion, Glyptodon |
-| 20:00 | **estrella_atziri**: Modern Mansion | **FiresMiress**: Ride-A-Pet Potion |
-| 20:00 | **lizoshka9203**: Brown Bear, Ride-A-Pet Potion, Strawberry Shortcake Bow, Rainbow Dragon Hat, Chick Backpack, Ice Cream Heels, Purple & Green Beads, Red & Yellow Beads, Dog Backpack | **rilaxlly**: Fallow Deer |
-| 20:00 | **jkha7**: Jellyfish (R), Purple Heart Glasses, Bready Necklace, Picnic Basket, Chick Hat, Human Feet Shoes, Puppeteer Hand, Rotating Periscope | **cami_97625**: Goth Shoes, Spring Bunny Hood, Pink Heart Glasses, Butter Knife, White Chef Hat, Invisible Wings |
-| 20:00 | **Hazzxvx**: Christmas Pudding House | **wn1xrss**: Pupcicle |
-| 20:00 | **lxcvies**: Moon Rabbit (N) | **Lianana53**: Pet Handler Pro Certificate |
-| 20:00 | **mashka_star03**: Crow (FR), Crow (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion, Caterpillar, Winged Horse (NFR) | **karamelka486**: Owl (NFR) |
-| 20:00 | **sweetiestbunnie**: Rainbow Maker, Water Rabbit (MFR) | **Ethtown123**: Christmas Pudding Pup (MFR) |
-| 20:00 | **xiparo**: Chihuahua ×2 | **maseerisa**: Pupcicle |
-| 20:00 | **ugor1985**: Merhorse (MFR) | **wths1n**: Ride-A-Pet Potion ×5 |
-| 20:00 | **phisho7is**: Ride-A-Pet Potion | **bunnszi**: Capybara |
-| 20:00 | **YasmelyRD**: Snow Monkey (MFR), Lion | **aliyah_v2**: Dalmatian (FR) |
+| 20:11 | **mandasd34**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **sjak696**: Fallow Deer (R) |
+| 20:11 | **mandasd34**: Hamster, Icy Porcupine, Nautilus, Snowy Mammoth, Tree Sasquatch, Ice Cube, Halloween White Mummy Cat, Dilophosaurus, Merhorse, Water Opossum, Winter Fawn, Walrus | **55lvr**: Ride-A-Pet Potion |
+| 20:11 | **Hye_Asari**: Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (FR) | **lxzfoxysx**: Haetae (FR) |
+| 20:11 | **Holauwusoyley**: Kangaroo (NFR) | **Hye_Asari**: Chocolate Chip Bat Dragon (FR) |
+| 20:11 | **Bonbon_Vivi**: Coconut Friend (NR), Star Sunglasses | **Leon555s5**: Pet Handler Pro Certificate |
+| 20:11 | **ab7ssal**: Pet Handler Pro Certificate ×11, Ride-A-Pet Potion | **AvaChill202262**: German Shepherd (MFR), Chocolate Dutch Guinea Pig ×2 |
+| 20:11 | **D3ATH_KADY**: Thunderfisher (N), Starfish, Toucan, Little Lamb, Chick Backpack | **Rofodifigofo**: Kiwi Kiwi |
+| 20:11 | **popadastr000**: Rock (MR) | **ikabackflip**: Fly-A-Pet Potion ×2 |
+| 20:11 | **For3verNico**: Ride-A-Pet Potion, Fly-A-Pet Potion | **elproXD_7v7**: Pain au Chat ×11 |
+| 20:11 | **Hugchamb**: Fly-A-Pet Potion ×5 | **Mashqoo67**: Munchkin Cat |
+| 20:11 | **JustMeYito**: Dragonfruit Fox | **AiBike_2akk**: Ride-A-Pet Potion ×2 |
+| 20:11 | **nic0lly0125**: Happy Clam (FR), Polar Bear | **Cvhretujhhgia**: Fallow Deer (FR) |
+| 20:11 | **kstatar2020**: Kitsune (R), Golden Hamster | **pretty_corpsed**: Fly-A-Pet Potion |
+| 20:11 | **iiovey3nnii**: Caterpillar (MFR), Matcha Cat (MFR), Water Rabbit (MFR) | **Aslanyxa1**: Strawberry Tortle (MFR) |
+| 20:11 | **kylemkaa0**: Fly-A-Pet Potion | **pretty_corpsed**: Dire Wolf (M) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
