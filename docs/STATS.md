@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 14:41 UTC by the scrape workflow._
+_Updated 2026-12-03 14:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 14:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 108,217 | 2026-12-03T14:41 |
-| elve | 23 | 126,659 | 2026-12-03T14:40 |
+| amvgg | 23 | 108,464 | 2026-12-03T14:45 |
+| elve | 23 | 126,748 | 2026-12-03T14:46 |
 
-## AMVGG completed trades: 103,186 total
+## AMVGG completed trades: 103,198 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 2,123 |
+| 2026-12-03 | 2,135 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 14:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 14:45 | **lxcvies**: Black Springer Spaniel (MFR) ×2, Brown Springer Spaniel (MFR), Amami Rabbit (M) | **Yiiinn3**: Gaelic Fae (MFR), Golden Penguin (MFR) |
+| 14:45 | **pollito_conalioli222**: Gaelic Fae (MFR), Christmas Pudding Pup (NFR), Ballet Swan (NFR), Snowball Pet (MFR) | **fahrodupencheng**: Christmas Pudding Pup (MFR) |
+| 14:45 | **CoolSookieKing27**: Glormy Hound (MFR), Glormy Leo (MFR), Velocirooster (NFR) | **TANSKlN**: Velocirooster (MFR) |
+| 14:45 | **soycutesiono**: Peppermint Penguin (FR), Cabbit (R), Alley Cat, Fly-A-Pet Potion, Love Bird (N), Lynx (R) | **aliir1875**: Dalmatian (FR) |
+| 14:45 | **wessdqp**: Crow (FR), Dragonfruit Fox (NR), Dragonfruit Fox, Ride-A-Pet Potion | **jess222091**: Parrot (FR) |
+| 14:45 | **EVGPOP90**: Ride-A-Pet Potion | **LunaPlaysYOO**: Crystal Egg ×18 |
+| 14:45 | **soycutesiono**: Brown Springer Spaniel (MFR), Copycat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **magicalxmoon**: Cabbit (R) |
+| 14:45 | **kittykornlovebird**: Kakapo | **LisaRuby2**: Black Tiger |
+| 14:45 | **MoMtobias**: Hospital Home | **Moonlust02**: Fly-A-Pet Potion |
+| 14:45 | **syavcas**: Red Squirrel, Frog, Pine Marten | **pretty_corpsed**: Ride-A-Pet Potion |
+| 14:45 | **Jungkook12647**: Rhino | **gabrielcore123**: Ride-A-Pet Potion |
+| 14:45 | **Vanthoria**: Kitty Bat (MFR) | **jauzyp**: Tiny Wings |
 | 14:41 | **kjm_5741**: Ranger Beaver, Gecko ×2, Irish Elk, Glyptodon ×3, Halloween White Skeleton Dog, Longhorn Cow, St Bernard, Sweetheart Rat, Seagull, Kelp Hunter, Ghost Chick | **Baran0danadoptme**: Fly-A-Pet Potion ×2 |
 | 14:41 | **makcik_sakinah30**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
 | 14:41 | **yangese**: Parrot (FR), Crow (R), Crow (FR), Evil Unicorn (FR) ×2, Giant Panda (FR), Kangaroo (R) | **L11L1A**: Bat Dragon (FR) |
-| 14:41 | **Zuminkikiki**: Ride-A-Pet Potion | **diupzp**: Eggnog Dog (R), Hamster |
-| 14:41 | **EVGPOP90**: Ride-A-Pet Potion | **rilmyyin**: Crystal Egg ×18 |
-| 14:41 | **0bjectl3x**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Ashley_roblooxplays**: Unicorn (NFR) |
-| 14:41 | **Nizarx_xmha**: Balloon Unicorn (R), African Wild Dog (FR) | **Y0Y4LUV**: Border Collie (MFR), Cow (FR) ×2, Cabbit (NFR), Elephant (FR) |
-| 14:41 | **BruceZpx**: Dragonfruit Fox | **lzxsre**: Ride-A-Pet Potion ×2 |
-| 14:41 | **v6mpireeee**: Dragonfruit Fox | **christine103010**: Ride-A-Pet Potion ×2 |
-| 14:41 | **4lt_042**: Koala, Summer Walrus, Wolf, 2021 Uplift Butterfly, Snow Leopard, Oryx, Wren (N), Dire Wolf, Rodeo Bull, Walrus (N), Snowman, Ibis, Orange Betta Fish, Blue Jay, Momma Moose, Australian Kelpie, Pine Marten, Pain au Chat | **Mango_tango5832**: Ride-A-Pet Potion ×3 |
-| 14:41 | **Beusooll**: Dango Penguins (MFR) | **kjm_5741**: Frost Fury, Siamese Cat (R), Frostbite Bear (R), Dango Penguins, Fly-A-Pet Potion |
-| 14:41 | **summerteigetje**: Thorny Devil (M) | **MapleLull**: Ride-A-Pet Potion ×2 |
-| 14:41 | **herosan83**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **LJH09815**: Cow (FR) |
-| 14:41 | **getzy4sh**: Giant Anteater | **sjkshwiei**: Ride-A-Pet Potion ×7 |
-| 14:41 | **sjkshwiei**: Fallow Deer | **1tsbraii**: Santa Hat |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
