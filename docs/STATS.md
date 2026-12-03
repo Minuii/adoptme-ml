@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 08:56 UTC by the scrape workflow._
+_Updated 2026-12-03 09:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 08:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 91,756 | 2026-12-03T08:55 |
-| elve | 23 | 107,978 | 2026-12-03T08:55 |
+| amvgg | 23 | 91,968 | 2026-12-03T09:00 |
+| elve | 23 | 108,020 | 2026-12-03T09:01 |
 
-## AMVGG completed trades: 102,142 total
+## AMVGG completed trades: 102,159 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 1,079 |
+| 2026-12-03 | 1,096 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 08:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:55 | **clockworkvalet**: 2022 Birthday Cake | **raeshiia**: Tiny Wings ×2 |
-| 08:55 | **JTBCTR**: Ride-A-Pet Potion ×15, Fly-A-Pet Potion | **Ruperto_1297**: Werewolf |
-| 08:55 | **wx8zqxx**: Strawberry Penguin (MFR) ×2, Munchkin Cat, Ride-A-Pet Potion ×2 | **Siraj6118**: Frost Dragon (FR) |
-| 08:55 | **BMWSHKA666**: Pain au Chat ×3 | **tyjei736**: Ride-A-Pet Potion |
-| 08:55 | **Jellybeans_8789**: Strawberry Tortle, Head Chef, Fly-A-Pet Potion, Spring Bunny Feet, Ride-A-Pet Potion | **lololog741**: Bush Elephant, Honey Badger (R) |
-| 08:55 | **skyfovaa**: Candicorn (NFR), Matcha Cat, Copycat, Electric Hornet, Donut Stroller | **MrToy40**: Arctic Reindeer (FR) |
-| 08:55 | **merealt55**: Fly-A-Pet Potion | **lnH3II**: Dodo (FR) |
-| 08:55 | **kendrito_garcia**: Giraffe (FR), Spring Bunny Feet | **gh0steddsoull**: Frost Dragon (FR), Haetae (FR) |
-| 08:50 | **actinglikebrokendoll**: Ranger Beaver (N), Arctic Dusk Dragon (NR) | **Mary_Andrev1213**: Frost Fury (NFR), Frost Fury (FR) |
-| 08:50 | **xMaddieglolx**: Ice Cream Heels, Burger Bun Hat, Purple Heart Glasses | **zarixh_ray**: Jeff's Nametag |
-| 08:50 | **Frs_88xx**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×4 | **adoptrade12**: Kangaroo (FR) |
-| 08:50 | **adorbxmike**: Gumball Caterpillar (N), Mole (N), Badger (N), Stitches (N), Pain au Chat | **u1zn07w**: Ride-A-Pet Potion |
-| 08:50 | **sha4rn4_21**: Dragonfruit Fox | **villatoro_17**: Pet Handler Pro Certificate |
-| 08:50 | **wx8zqxx**: Harp Seal (MFR), Unicorn Horn, Husky (MR), Latte Kitsune (MFR), Moose Calf (MFR), Jester Dragon (MFR), Yeti (MFR), Ride-A-Pet Potion | **maryaltacc_02**: Frost Dragon (FR) |
-| 08:50 | **arianagrenadee74**: Ride-A-Pet Potion ×18 | **ecliwpsxze**: Kangaroo (FR) |
+| 09:00 | **Snickers_prodigy**: Pain au Chat ×5 | **u1zn07w**: Ride-A-Pet Potion |
+| 09:00 | **xXcaxapokXx_off**: Kitty Biscuit, Bubblegeist | **gamingwithfika2019**: Ride-A-Pet Potion |
+| 09:00 | **ViktorJopin**: Pain au Chat ×2, Hooray | **gamingwithfika2019**: Ride-A-Pet Potion |
+| 09:00 | **xXxDaria_xXx**: Fairy Bat Dragon (FR) | **irodasadykova22**: Mermicorn (FR) |
+| 09:00 | **BGsimAcc1**: Fairy Bat Dragon (FR) | **qwertldq**: Fly-A-Pet Potion ×14 |
+| 09:00 | **lockefoo**: Fly-A-Pet Potion ×17 | **eifjrjjdcidu**: Dragonfruit Fox ×17 |
+| 09:00 | **faikubjotch**: Jousting Horse (NR), Evil Rock (M), Tortoiseshell Guinea Pig, Golden Albatross (MR), Albino Bat (MFR), Moonbeam Peacock, Queen Bee (NFR), English Sheepdog (NR), Kitty Bat (NFR), Pink Dog (MR), Peahen, Elephant (FR) | **leruval**: Evil Unicorn (FR) |
+| 09:00 | **Jerti_0**: Rainbow Maker, Ice Cream Cone Hat, Ride-A-Pet Potion, Fly-A-Pet Potion, Munchkin Cat, Ram (MR), Spring Bunny Hood, Cotton Candy Hat, Tiny Wings | **azxpredxtorn**: Alpaca (NFR) |
+| 09:00 | **fairyqxfaee**: Alpaca (NFR), Angel Wings, Fly-A-Pet Potion | **azxpredxtorn**: Giant Panda (FR) |
+| 09:00 | **namra2538**: Fairytale Egg ×3 | **CATCORN_AMINA**: Dragon |
+| 09:00 | **wx8zqxx**: Haetyphoon ×16, Red Dutch Guinea Pig | **brighteilish**: Frostbite Bear (R), Frostbite Bear ×2, Cow (R), Unicorn (MFR), Pig (FR) |
+| 09:00 | **spwinkllfetti**: Slime, Slime (FR) | **Yamajyjopyvazelinov1**: Ride-A-Pet Potion ×4 |
+| 09:00 | **Slay_47573**: Ancient Dragon, Purrowl ×2, Admin Abuse Egg ×3, Golden Griffin, Dragonfly, Diamond Mahi Mahi, Easter Bunny, Golden Unicorn, Lemonade Stand | **TUA_Kamy05**: Ride-A-Pet Potion |
+| 09:00 | **Simonegamer16pro**: Diamond Dragon ×3, Ehecatl ×3, Robot ×3, Abyssinian Cat ×3, Tarantula ×3, Jumping Spider ×3 | **TUA_Kamy05**: Ride-A-Pet Potion |
+| 09:00 | **tarrace_house**: Paint Sealer ×12 | **tyjei736**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
