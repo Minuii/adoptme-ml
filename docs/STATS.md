@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 04:46 UTC by the scrape workflow._
+_Updated 2026-12-03 04:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 04:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 81,972 | 2026-12-03T04:45 |
-| elve | 23 | 95,811 | 2026-12-03T04:46 |
+| amvgg | 23 | 82,301 | 2026-12-03T04:55 |
+| elve | 23 | 96,527 | 2026-12-03T04:55 |
 
-## AMVGG completed trades: 101,669 total
+## AMVGG completed trades: 101,687 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 606 |
+| 2026-12-03 | 624 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 04:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:45 | **bolzani001111**: Flash Weasel ×9 | **kaylamicmi**: Chocolate Chip Bat Dragon (FR) |
-| 04:45 | **orionbomb**: Frost Fury (FR), Dragonfruit Fox (FR), Dragonfruit Fox | **LalayS2z**: Blue Dog (FR) |
-| 04:45 | **Estrella_LissetteT**: Wolf (MR), Chocolate Dutch Guinea Pig | **kaylamicmi**: Ride-A-Pet Potion ×6 |
-| 04:45 | **Babielily1**: Angel Wings, Ride-A-Pet Potion, Fly-A-Pet Potion | **Jellybeans_8789**: Goose |
-| 04:45 | **bundledbatss**: Ride-A-Pet Potion, Fly-A-Pet Potion, French Bulldog | **BlueSakura9310**: Waffle Wyrm (MFR) |
-| 04:45 | **Xxketi_playzxX**: Chocolate Chip Bat Dragon (FR) | **lilia_bane**: Cow (FR) |
-| 04:45 | **PugpunterZev**: Cow (NFR), Ride-A-Pet Potion ×2, Tutu, Back Taco, Chipmunk, Eaten Donut, Toy Poodle | **Brooklyn_Ohio**: Goose (FR), 2022 Birthday Cake, Unicorn Horn |
-| 04:45 | **lxcidvst**: Purrowl, Gumball Caterpillar (N) ×2 | **Angell_2246**: Alicorn (N) |
-| 04:41 | **katieplaysxyz**: Siamese Cat (MFR), Dragonfruit Fox (N) ×3, Dragonfruit Fox | **XxSelena01Xx**: Giant Panda (FR), Harp Seal (MFR), Candicorn (NFR) |
-| 04:41 | **BreadPlayz20**: Crow (FR) | **Zane_0455**: African Wild Dog (FR) |
-| 04:41 | **waevi1sss**: Zombie Wolf | **Reyeyerafifp**: Husky Sled |
-| 04:41 | **klaythomp08**: Sugar Glider (MFR), Spring Bunny Feet | **amvggtradesalt**: Black-Chested Pheasant (MFR), Hare (MFR), Happy Clam (MFR) |
-| 04:41 | **vivvlly**: Halo, Ermine (M), Ice Cream Cone Hat, Spring Bunny Hood, Bready Necklace, Butter Knife | **parurusgoat**: Siamese Cat (NFR) |
-| 04:41 | **ijebcb9**: Parrot (NFR) | **Artem_21a2**: Frost Dragon (FR), Undead Jousting Horse (FR), Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×5, Ring-Tailed Lemur (FR), Meerkat (R) |
-| 04:41 | **Lerunhi**: Pet Handler Pro Certificate ×8 | **Sirswagalishsus**: Fly-A-Pet Potion ×8 |
+| 04:55 | **kaylamicmi**: Bat Dragon (FR) | **vAdiosAsherv**: Border Collie (MFR), Blue Dog (MFR), Mechapup (MFR), Irish Water Spaniel (MFR), Corn Doggo (MFR), Royal Corgi (MFR), Husky (MFR), Pupcake (MFR), Copycat (MFR), Toy Poodle (MFR) |
+| 04:55 | **Sp1nd_sh**: Cerberus (MFR) | **winis3003**: Tilcayo (FR), Haetyphoon, Ride-A-Pet Potion |
+| 04:55 | **milkanaru2_13**: Alpaca (FR) | **horusbo111**: Cow (FR) |
+| 04:55 | **Omar2002548**: Queen Bee (NFR) ×3, Queen Bee (N), Queen Bee (FR), Naga Dragon | **electrolytia**: Queen Bee (MFR) |
+| 04:55 | **celee_vent4s**: Strawberry Shortcake Bat Dragon (FR) | **Sirswagalishsus**: Fly-A-Pet Potion ×18 |
+| 04:55 | **JAJAJAN9199**: Chocolate Dutch Guinea Pig (MFR), Turtle (FR), Mermicorn (R), Tio De Nadal (N), Shrew (NFR), Flamingo | **leruval**: Parrot (FR) |
+| 04:55 | **TheGamerNoob555Xd**: Turtle (R), Burger Boots, Bat Wings | **VanillaxxFrappy**: Mermicorn (FR) |
+| 04:55 | **kee4687**: Chihuahua ×4 | **helenathehayhay**: Danger Egg |
+| 04:55 | **lxvesloves**: Strawberry Shortcake Bat Dragon (NFR), Gaelic Fae (MFR), German Shepherd (MR), Caterpillar (R), Strawberry Penguin | **leruval**: Parrot (FR) |
+| 04:55 | **nevaehthefirst10**: Elephant (R), Shark Puppy (R), Christmas Pudding Pup (FR), Lynx (NR), Chocolate Dutch Guinea Pig, Great Pyrenees | **jasminesep16**: Strawberry Shortcake Bat Dragon (FR) |
+| 04:55 | **RaxDel3**: Fly-A-Pet Potion ×7, Nature's Crown | **hisforeverndalways**: Polar Bear (NFR) |
+| 04:55 | **Mitskibidi_279**: Stitches (M), Shoebill (M) | **Ryandelpozo28**: S'mores Raccoon ×2 |
+| 04:55 | **kee4687**: Chihuahua ×15 | **7H3ST**: Copycat |
+| 04:50 | **Hungry_Sleppy**: Hooray Pink Mega Neon Paint, Purple Heart Glasses, Dirty Ducky ×2 | **Ryandelpozo28**: Campfire Stories Mega Neon Paint |
+| 04:50 | **MELUVVVUNIIICORN**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
