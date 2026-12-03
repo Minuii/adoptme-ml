@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 12:41 UTC by the scrape workflow._
+_Updated 2026-12-03 12:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 12:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 101,849 | 2026-12-03T12:41 |
-| elve | 23 | 119,827 | 2026-12-03T12:40 |
+| amvgg | 23 | 102,055 | 2026-12-03T12:45 |
+| elve | 23 | 119,896 | 2026-12-03T12:46 |
 
-## AMVGG completed trades: 102,771 total
+## AMVGG completed trades: 102,801 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 1,708 |
+| 2026-12-03 | 1,738 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 12:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:36 | **Cosmo_syx**: Turtle (NFR), Fly-A-Pet Potion | **WhinyBuny**: Elephant (FR), Pig (FR), Frost Fury (FR) ×3, Unicorn (NR) |
-| 12:36 | **dhdgnldhk**: Arctic Reindeer (FR), Pig (R), Arctic Fox (R), Polar Bear, Platypus, Dancing Dragon (FR), Llama, Sea Turtle (NR), Fossil Egg | **Exx_mexUnU**: Evil Unicorn (FR) |
-| 12:36 | **Pringels_630**: Fairytale Egg ×2 | **zzzzzxxxxxwr9**: Tarantula |
-| 12:36 | **Ira4ka_1234**: Candicorn (R), Glacier Kitsune (FR), Harp Seal (R), Ride-A-Pet Potion ×3 | **SonyaLegends**: Turtle (FR) |
-| 12:36 | **triangulaamv**: Parrot (FR), African Wild Dog (FR), Dalmatian (FR), Unicorn Horn | **bernabe198**: Giraffe (FR) |
-| 12:36 | **hamurasha**: Sloth (MFR) | **wths1n**: Ride-A-Pet Potion ×7 |
-| 12:36 | **getzy4sh**: Diamond King Penguin | **Gabo_XD202**: Ride-A-Pet Potion ×2 |
-| 12:36 | **cxar_25**: Phantom Dragon (FR) | **Gabo_XD202**: Fly-A-Pet Potion ×3 |
-| 12:36 | **upupupup1509**: Giant Black Scarab ×10, Gingerbread Mouse ×3, Green Amazon ×2 | **Gabo_XD202**: Fly-A-Pet Potion |
-| 12:36 | **ew_darsky**: Christmas Pudding Pup (MFR) | **Yanzz_3329**: Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR) |
-| 12:36 | **pe4enka457942**: Axolotl (MFR), Cherry Blossom Flower Sticker | **GTXZR9_z**: Peacock (MFR) |
-| 12:36 | **Ti_rubolanutella034**: Ride-A-Pet Potion ×4 | **Angel_020601**: Polar Bear |
-| 12:36 | **DIOO_839**: Alpaca (R) | **horusbo111**: Cabbit (FR), Ride-A-Pet Potion ×2, Unicorn |
-| 12:36 | **f4v_s0ph1e**: Cryptid (FR), Mini Pig (R), Majestic Pony (MR) | **SimJaeRoo**: Balloon Unicorn (FR) |
-| 12:36 | **sgtdcdtf**: Unicorn (NFR) | **the3reveng**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 12:45 | **molqrx**: Retired Egg ×4 | **Hell0_kitty7v7xd**: Purrowl |
+| 12:45 | **jsjakakakakak64**: Jester Dragon (FR) | **raeshiia**: Owlbear |
+| 12:45 | **EHSTASAMKAS**: Ride-A-Pet Potion, Huntsman Robin (N) | **Elouisepanda**: Amami Rabbit ×3 |
+| 12:45 | **maxi_musen12**: Little Lamb | **Yamaiscuteforme**: Ladybug |
+| 12:45 | **aliir1875**: Fairy Bat Dragon (NFR) | **cloudie_snowy0005**: Dalmatian (FR) |
+| 12:45 | **Thomatheus12**: Sushi Penguin | **Kartkiirus**: Ride-A-Pet Potion |
+| 12:45 | **the3reveng**: Blue Ringed Octopus (MR), Seafoam Butterfly (MFR), Koala (MFR), Hummingbird (MFR), Monkey (MFR), Fly-A-Pet Potion | **king813448**: Chocolate Chip Bat Dragon (FR) |
+| 12:45 | **Rosi_oke**: Kangaroo (FR) | **sleepy_s0ren**: Candy Hare (NFR) |
+| 12:45 | **ChillerTyr**: Rain Cloud Hat, Munchkin Cat | **syasyarizky112**: Mermicorn (FR) |
+| 12:45 | **giantstep33333**: Cryptid (FR), Goose (FR), Sugar Glider (FR) | **playwitmeokk**: Parrot (FR), Ride-A-Pet Potion, Fly-A-Pet Potion ×2 |
+| 12:45 | **cutiemoonplalmira**: Lion (FR), Zombie Wolf (N) | **lera5132**: Kangaroo (FR), Fairytale Egg ×17 |
+| 12:45 | **beatsvic**: Candyfloss Chick (MFR) | **funfwetticake**: Many Mackerel (MFR), Rhino (MFR), Dragonfruit Fox (MFR), Majestic Pony (MFR), Flaming Fox (MFR), Llama (MFR) |
+| 12:45 | **cxar_25**: Fairy Bat Dragon (FR) | **Whit3_Man52**: Fly-A-Pet Potion ×13 |
+| 12:45 | **benju_16**: Jester Dragon (R), Strawberry Shortcake Bow, Santa's Bow | **Chxssxn**: Copycat (R) |
+| 12:45 | **antilucqa**: Jester Dragon (NFR), Jester Dragon (FR) | **sleepy_s0ren**: Unicorn Horn |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
