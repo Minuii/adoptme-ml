@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 18:31 UTC by the scrape workflow._
+_Updated 2026-12-03 18:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 18:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 122,225 | 2026-12-03T18:30 |
-| elve | 23 | 140,122 | 2026-12-03T18:31 |
+| amvgg | 23 | 122,885 | 2026-12-03T18:41 |
+| elve | 23 | 140,879 | 2026-12-03T18:40 |
 
-## AMVGG completed trades: 104,121 total
+## AMVGG completed trades: 104,156 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 3,058 |
+| 2026-12-03 | 3,093 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 18:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:25 | **ksenia_unicorn67**: Cryptid (FR), Alpaca (R), Goose, Pupcake (N), Pet Handler Pro Certificate ×2 | **admtradeonly**: Balloon Unicorn (FR) |
-| 18:25 | **Zlota_Sofa**: Turtle (NFR), Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×4 | **yayo_2019**: Cow (NFR) |
-| 18:25 | **PINKNATI4**: Crocodile (NFR) ×3, Owlbear (NFR), Tortoiseshell Guinea Pig (R) | **TiffanytOffcial**: Crocodile (MFR) |
-| 18:25 | **zielona0_3**: Fly-A-Pet Potion, Dracula Parrot (N), Ancient Dragon (N), Frogspawn (N) | **1weektoccbdyt**: Space Fleet House |
-| 18:25 | **iiiiSunnyvibesiiii**: Dodo (NFR), Ice Cube (MFR), Unicorn Ducky (MFR), Badger (M) | **Lady_unicorn3807**: Christmas Pudding Pup (R), Latte Kitsune (R), Skele-Rex (FR), Skele-Rex ×3 |
-| 18:25 | **ekitten9934**: Fly-A-Pet Potion ×3, Cattuccino (N) | **Mizumi_yiku**: Ride-A-Pet Potion ×6 |
-| 18:25 | **m1lxnav**: Ice Cube (M) | **MapleLull**: Fly-A-Pet Potion |
-| 18:25 | **Xxxxashhhh**: Pet Handler Pro Certificate ×10 | **yeetimaheadout7**: Frost Unicorn (FR) |
-| 18:25 | **Gabriel100li**: Cabbit (NFR), Rainbow Maker, Kangaroo (NFR) | **Vika_Sitnik**: Evil Unicorn (NFR) |
-| 18:25 | **quazza2**: Cake Friend (R) | **SaGEEVerlY1912**: Apple Owl |
-| 18:25 | **queenyelii_22**: Haetyphoon | **boyuancool123**: Ride-A-Pet Potion ×5 |
-| 18:25 | **xvizzy11**: Fly-A-Pet Potion ×17, Tuxedo Cat | **fitt04_08**: Cow (FR) |
-| 18:25 | **crown12256**: African Wild Dog (R) | **23ironn**: Crow (FR) |
-| 18:25 | **puppy_2011owo**: Winged Tiger | **f4nolian**: Easter Bunny (MFR), Spring Bunny Nose, Dango Penguins, Ride-A-Pet Potion |
-| 18:25 | **0MsEvil**: Ice Cream Cone Hat, Pupcicle (N), Golden Ladybug | **picugtvpriviegucii**: Pig (R) |
+| 18:41 | **Darmay_y**: Ride-A-Pet Potion ×6 | **Artemis63747**: Frost Fury (FR) |
+| 18:41 | **Milk_147017**: Pink Cat (NFR) | **piano29th**: 2022 Birthday Party Horn, Ice Cream Cone Hat, Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 18:41 | **fasfa0**: Three Blind Mice, Golden Unicorn, Golden Dragon, Ancient Dragon, Dragonfly, Toucan, Ginger Cat | **3FFEGREEG**: Ride-A-Pet Potion |
+| 18:41 | **kriiiisa4891**: Crystal Egg ×3 | **mysscat2020**: Paint Sealer ×2 |
+| 18:41 | **Nezuro_tyan**: Irish Water Spaniel (MFR), Jester Dragon (N), Peppermint Penguin, Black Springer Spaniel (NR) | **realuseris_sh191125**: Cow (FR), Ring-Tailed Lemur (NFR), Puffin (NR), Shark Puppy (NFR), Crocodile (NFR), Lamb (NR), Cheetah (NR), Arctic Fox (NFR) |
+| 18:41 | **asi_kurdin2010**: Pupcake ×2 | **Tigrlutim**: Ride-A-Pet Potion |
+| 18:41 | **kostia329068**: Pig (FR), Velocirooster, Ride-A-Pet Potion ×3 | **add1wxDDD**: Werewolf (R) |
+| 18:41 | **Ksusha_broooooo**: Hooray Pink Mega Neon Paint | **mcfloatp**: Halloween Slime Mega Neon Paint |
+| 18:41 | **Mimismila8**: Candyfloss Chick (NFR), Cow, Cow (FR), Spring Bunny Hood, Fly-A-Pet Potion | **XiuLi1234**: Giant Panda (FR) |
+| 18:41 | **EnricoB2008**: Shark Puppy (R), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×3 | **Sofya3285**: Turtle (FR) |
+| 18:41 | **Kipko_52**: Red Squirrel (MFR), Violet Butterfly (NR) | **Fix00_5**: Werewolf (FR) |
+| 18:41 | **starktyi**: Fly-A-Pet Potion | **Bebra_2265**: Pupcicle (N) |
+| 18:41 | **ssosena**: Clover Cow (MR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×11 | **adoptmel781**: Frost Unicorn (FR) |
+| 18:41 | **Aggr0berlin**: Icy Porcupine (M), Ice Golem, Indian Leopard (N) | **x4AEM**: Glacier Kitsune |
+| 18:41 | **scrossgirl**: Summer Walrus (N), Cute-A-Cabra (N) | **FuryMoon29021**: Pain au Chat ×6, Ice Cube |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
