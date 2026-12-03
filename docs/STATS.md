@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 01:55 UTC by the scrape workflow._
+_Updated 2026-12-03 02:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 01:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 75,636 | 2026-12-03T01:55 |
-| elve | 23 | 87,023 | 2026-12-03T01:55 |
+| amvgg | 23 | 75,871 | 2026-12-03T02:00 |
+| elve | 23 | 87,128 | 2026-12-03T02:01 |
 
-## AMVGG completed trades: 101,330 total
+## AMVGG completed trades: 101,344 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 267 |
+| 2026-12-03 | 281 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 01:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:00 | **kittenslovetunaa**: Cherry-On-Top | **strqwb3rriies**: Angel Wings |
+| 02:00 | **Honeyloveyou78**: Boohoo (M), Jumpscare (M) | **rokotonew**: Fly-A-Pet Potion |
+| 02:00 | **1tsbraii**: Spring Bunny Hood | **DwWsHZ_2003**: Ride-A-Pet Potion ×4 |
+| 02:00 | **shizetoi**: Dragonfruit Fox | **dnei30fast**: Ride-A-Pet Potion ×2 |
+| 02:00 | **eliasjosh8**: Dalmatian | **Thecatonthemat8**: Strawberry Shortcake Bat Dragon (FR), Fairy Bat Dragon (R) |
+| 02:00 | **qeenofwolf101**: Shiver Wolf (MFR), Great Pyrenees (MFR) | **1vkx3**: Panda (MFR), Glyptodon (MFR) |
+| 02:00 | **nami7870**: Dragonfruit Fox ×9 | **dnei30fast**: Ride-A-Pet Potion ×18 |
+| 02:00 | **HeartsForEli_1406**: Respectful Mustache ×2 | **Lda280**: Fly-A-Pet Potion |
+| 02:00 | **araamhola**: Aussie Egg ×5 | **VortexKrakenB248**: Turtle (FR) |
+| 02:00 | **rhituaIls**: Cow (NFR), Halo, Unicorn Horn | **araamhola**: Arctic Reindeer (NFR) |
+| 02:00 | **DrinklngMilk**: Ride-A-Pet Potion ×2, Fossil Egg, Pumpkin Carriage | **L_person21**: Drake (N) |
+| 02:00 | **WeAreTheStars_3**: Ride-A-Pet Potion ×4, Crystal Egg ×10 | **Queenayeshacutegirl**: Dragonfruit Fox ×2 |
+| 02:00 | **Lerunhi**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×8 | **sophzuki16**: Mermicorn (FR) |
+| 02:00 | **Ambiiixo**: Kangaroo (FR), Candicorn (R), Fly-A-Pet Potion, Banana Hat, Spring Bunny Hood, Chocolate Dutch Guinea Pig | **Yakubiso**: Albino Monkey (NFR) |
 | 01:50 | **purplectionist**: Ballet Swan | **BubbleGumSplashplays**: Ride-A-Pet Potion ×4 |
-| 01:50 | **ALONSOYT1214**: Peppermint Penguin (FR), Cryptid (FR), Ride-A-Pet Potion, Blue Cat Ear Headphones, Mrs. Whiskerpips (MR) | **flowleyv1**: Giant Panda (FR) |
-| 01:50 | **soysauceskie**: Cabbit (N), Shark Puppy (R) | **betrayuI**: Chocolate Chip Bat Dragon (NFR) |
-| 01:50 | **vivicacke17**: Cow (R) | **Dababychip**: Chocolate Chip Bat Dragon (FR) |
-| 01:50 | **DeyaBu2010**: Urban Egg, Southeast Asia Egg, Pain au Chat, Chihuahua | **badygirl098**: Fly-A-Pet Potion |
-| 01:50 | **fatnekoi**: Pain au Chat ×9 | **0kHailie**: Dango Penguins |
-| 01:50 | **elproXD_7v7**: Pain au Chat ×15 | **OBVIADDS**: Ride-A-Pet Potion ×4 |
-| 01:50 | **iampibble1234562**: Many Mackerel (N) | **wx8zqxx**: Lion (R), 2022 Birthday Confetti Cannon |
-| 01:50 | **zxl0106**: Turtle (FR) | **the3reveng**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×14 |
-| 01:50 | **atracttion**: Alpaca (R) ×2, Cow, Munchkin Cat (NR) ×2, Lion Cub (NFR), Kangaroo (FR) ×3, Albino Monkey (FR), Dragonfruit Fox (NFR), Neon White Skateboard | **Zolombo7**: Frost Dragon (FR) |
-| 01:50 | **hansgideoncchristia**: Cow (NFR) | **yayo_2019**: Arctic Reindeer (FR) ×2 |
-| 01:50 | **c_ischeese**: Cow (FR), Cherry-On-Top, 2022 Birthday Party Hat, 2022 Birthday Cake, Mini Pig (FR), Goose, Siamese Cat, Arctic Fox, Bunny Swirl (MR) ×2, Ice Cream Cone Hat, Santa Hat, Rainbow Maker, Spring Bunny Nose, Bready Necklace | **natixezq**: Goose (MFR) |
-| 01:50 | **prettykittybows**: Tio De Nadal (NFR), Sakura Spirit (NFR) | **acc3m_400**: Siamese Cat (NR), Copycat |
-| 01:45 | **aavqaii**: Candy Hare (MFR), Pet Handler Pro Certificate ×2 | **fhis64**: S'mores Raccoon (MFR), Irish Elk (MFR), Frostbite Cub (MR) |
-| 01:45 | **hamurasha**: Strawberry Shortcake Bat Dragon (FR) ×4, Kangaroo (R) | **reserbadong2**: Parrot (FR) |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
