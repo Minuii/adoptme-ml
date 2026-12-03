@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 23:31 UTC by the scrape workflow._
+_Updated 2026-12-03 23:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 23:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 137,358 | 2026-12-03T23:30 |
-| elve | 23 | 157,182 | 2026-12-03T23:31 |
+| amvgg | 23 | 137,737 | 2026-12-03T23:40 |
+| elve | 23 | 157,805 | 2026-12-03T23:40 |
 
-## AMVGG completed trades: 105,167 total
+## AMVGG completed trades: 105,197 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 4,104 |
+| 2026-12-03 | 4,134 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 23:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:30 | **cutezxnat**: Shark Puppy (MFR) | **kaylamicmi**: Irish Water Spaniel (MFR) |
-| 23:30 | **Krisps16**: Arctic Fox (NR), Pig | **lkmsdfw**: Cabbit (FR) |
-| 23:30 | **lipton_milksh**: Cow (R), Cabbit (R), Cabbit (FR), Maine Coon (NR), Maine Coon (N), Fly-A-Pet Potion ×2, Pet Handler Pro Certificate, Classic Trade Stand | **Mcdonaldsofaustralia**: Evil Unicorn (FR) |
-| 23:30 | **noob1962963**: Haetyphoon (M) | **cattastic12321**: Evil Unicorn (FR) |
-| 23:30 | **Brownieswirl115**: Hare (MFR), Alley Cat (MFR), Brown Bear (MFR) | **IconsChew**: Turtle (FR) ×3, Cow (FR), Kangaroo (FR), Kangaroo (R) ×2 |
-| 23:30 | **Shanslaaaaaaay**: Retired Egg ×9 | **zhanglexiuxan**: Peachick |
-| 23:30 | **zjgdhw**: Squid, Peach Owl, Winged Horse (R), Villain Gibbon, Monkey (NR) | **fewwral_sing**: Ghost Dog (NR) |
-| 23:30 | **Ryvex_SK**: Toaster Hat | **tteokbqkki**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3, Pet Handler Pro Certificate |
-| 23:30 | **1o5_aa**: Ride-A-Pet Potion | **BravePanda4432**: Crystal Egg ×18 |
-| 23:30 | **AIexPIaysRBX**: Copycat (NFR) | **JustMeYito**: Flamingo (FR) |
-| 23:30 | **IsraaxD007**: Cryptid (MFR) | **Kooprxz44**: Shadow Dragon (FR), Frost Dragon (FR), Turtle (NFR), Rain Cloud Hat |
-| 23:30 | **TrvstedEmX**: Pain au Chat ×7 | **klee3616**: Fly-A-Pet Potion |
-| 23:30 | **M1n3_4everrrr**: Cuddly Candle (FR) | **vladmir175**: Ride-A-Pet Potion |
-| 23:30 | **fjnalgirl**: Arctic Reindeer (NFR) | **allotoi000**: Chocolate Chip Bat Dragon (NFR) |
-| 23:30 | **s1nfularix**: Arctic Reindeer (FR) | **kaylamicmi**: Tio De Nadal (NFR) |
+| 23:40 | **fadinqxxxrosies**: Chocolate Chip Bat Dragon (FR) | **1TSSEF**: Turtle (FR), Pig, Hamster (NFR) |
+| 23:40 | **adrianepastelito**: Cryptid (FR), Strawberry Shortcake Bat Dragon (FR), Siamese Cat, Fly-A-Pet Potion ×2 | **Panda_Ice46**: Parrot (FR) |
+| 23:40 | **cynxcephalus**: Royal Fairytale Egg ×2 | **Hearts4taylor48**: Shadow Dragon Ducky |
+| 23:40 | **BrianaMeyer50**: Patchy Bear (N) | **Exleer**: Retired Egg ×7 |
+| 23:40 | **Berryavenueslag**: Rainbow Maker, Flamingo (R), Lion (R), 2022 Birthday Confetti Cannon, Golden Ladybug (MFR), Golden Penguin (NFR), Spring Bunny Hood, Pancake Stack, Unicorn (NFR), Lunar Moon Bear (NR), Halloween White Skeleton Dog (NFR) | **kaylamicmi**: Shark Puppy (MFR) |
+| 23:40 | **itsmeRa3lyn**: Ride-A-Pet Potion | **Lynn_LostHerMainAcc**: Frosty Glow Mega Neon Paint |
+| 23:40 | **goodvwbes**: Frost Dragon (FR) ×2, Turtle (FR), Dragonfruit Fox ×2 | **Kipperlekangaroo**: Shadow Dragon (FR) |
+| 23:40 | **Leon334087**: Strawberry Shortcake Bat Dragon (FR) | **AXOLOTLLOVE2012**:  |
+| 23:40 | **go_awayyl**: Shiver Wolf (M) | **Scarrscarrscar**: Indian Flying Fox (M), Fossa (MR) |
+| 23:40 | **BravePanda4432**: Crystal Egg ×18 | **UnikittyQwQ_l**: Ride-A-Pet Potion |
+| 23:40 | **elproXD_7v7**: Pain au Chat ×15 | **remona223**: Fly-A-Pet Potion ×2 |
+| 23:40 | **diana08759**: Water Opossum (M), Sushi Penguin, Ride-A-Pet Potion | **Luzelena_Moon**: Cattuccino (M) |
+| 23:40 | **marr_foxx**: Cabbit (FR), Spring Bunny Nose, Ride-A-Pet Potion | **Allyanaph124**: Chocolate Chip Bat Dragon (FR) |
+| 23:40 | **mxrshhll**: Shark Puppy, Flaming Fox (N), Jester Dragon | **cosa_azul**: Grim Dragon (FR) |
+| 23:40 | **xezviii**: Border Collie (MFR) | **pedrobeteir0**: Giraffe Backpack, Giraffe Hat, 2022 Birthday Cupcake Shoes, 2022 Birthday Cake |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
