@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 05:01 UTC by the scrape workflow._
+_Updated 2026-12-03 05:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 05:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 82,489 | 2026-12-03T05:00 |
-| elve | 23 | 96,565 | 2026-12-03T05:01 |
+| amvgg | 23 | 82,892 | 2026-12-03T05:11 |
+| elve | 23 | 97,198 | 2026-12-03T05:10 |
 
-## AMVGG completed trades: 101,687 total
+## AMVGG completed trades: 101,699 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 624 |
+| 2026-12-03 | 636 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 05:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:11 | **Light_Moon8461**: Christmas Pudding Pup (NR), Frostbite Bear | **Meho1234565**: Cow (FR) |
+| 05:11 | **Dasha1_Star**: Ride-A-Pet Potion | **xiparo**: Chihuahua ×4 |
+| 05:11 | **trertyyuuiiiiuuute**: Cryptid (NFR), Owl (FR), Orchid Butterfly (FR), Munchkin Cat (NR) | **pedrobeteir0**: Shadow Dragon (FR) |
+| 05:11 | **notsinclaires**: Orange Butterfly (MR), Karate Gorilla (MFR), Snowball Pet (MFR) | **Iuvsxc**: Tree Kangaroo (MFR) |
+| 05:11 | **012e0122**: Turtle (FR), Ride-A-Pet Potion | **TiffanyKimberIy**: Monkey King (FR) |
+| 05:11 | **kawaiMiku11**: Puffin | **reysabrita**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
+| 05:11 | **swordrebellion**: Schoolhouse Home | **Giggles91714**: Pet Handler Pro Certificate |
+| 05:11 | **w3rtvv**: Ride-A-Pet Potion ×4, Thunderfisher (N), Zebra (N) | **adoptmefanqwerty1**: Spring Bunny Hood |
+| 05:11 | **addmysecondaccount**: Alpaca (R), Hooray | **xyudrocher666**: Siamese Cat (R), Tiny Wings, Ride-A-Pet Potion |
+| 05:11 | **vAdiosAsherv**: German Shepherd (MFR), French Bulldog (MFR) | **OBVHAILE**: Strawberry Shortcake Bat Dragon (FR) |
+| 05:06 | **teryyyrttgfy**: Gingerbread Mansion | **Pillina_90**: Aviator Hat |
+| 05:06 | **teryyyrttgfy**: Rain Boots, Eco Brown Hiking Backpack, Lava Lamp Hat, Butter Knife | **ordinarythingsx**: Tiny Wings |
 | 04:55 | **kaylamicmi**: Bat Dragon (FR) | **vAdiosAsherv**: Border Collie (MFR), Blue Dog (MFR), Mechapup (MFR), Irish Water Spaniel (MFR), Corn Doggo (MFR), Royal Corgi (MFR), Husky (MFR), Pupcake (MFR), Copycat (MFR), Toy Poodle (MFR) |
 | 04:55 | **Sp1nd_sh**: Cerberus (MFR) | **winis3003**: Tilcayo (FR), Haetyphoon, Ride-A-Pet Potion |
 | 04:55 | **milkanaru2_13**: Alpaca (FR) | **horusbo111**: Cow (FR) |
-| 04:55 | **Omar2002548**: Queen Bee (NFR) ×3, Queen Bee (N), Queen Bee (FR), Naga Dragon | **electrolytia**: Queen Bee (MFR) |
-| 04:55 | **celee_vent4s**: Strawberry Shortcake Bat Dragon (FR) | **Sirswagalishsus**: Fly-A-Pet Potion ×18 |
-| 04:55 | **JAJAJAN9199**: Chocolate Dutch Guinea Pig (MFR), Turtle (FR), Mermicorn (R), Tio De Nadal (N), Shrew (NFR), Flamingo | **leruval**: Parrot (FR) |
-| 04:55 | **TheGamerNoob555Xd**: Turtle (R), Burger Boots, Bat Wings | **VanillaxxFrappy**: Mermicorn (FR) |
-| 04:55 | **kee4687**: Chihuahua ×4 | **helenathehayhay**: Danger Egg |
-| 04:55 | **lxvesloves**: Strawberry Shortcake Bat Dragon (NFR), Gaelic Fae (MFR), German Shepherd (MR), Caterpillar (R), Strawberry Penguin | **leruval**: Parrot (FR) |
-| 04:55 | **nevaehthefirst10**: Elephant (R), Shark Puppy (R), Christmas Pudding Pup (FR), Lynx (NR), Chocolate Dutch Guinea Pig, Great Pyrenees | **jasminesep16**: Strawberry Shortcake Bat Dragon (FR) |
-| 04:55 | **RaxDel3**: Fly-A-Pet Potion ×7, Nature's Crown | **hisforeverndalways**: Polar Bear (NFR) |
-| 04:55 | **Mitskibidi_279**: Stitches (M), Shoebill (M) | **Ryandelpozo28**: S'mores Raccoon ×2 |
-| 04:55 | **kee4687**: Chihuahua ×15 | **7H3ST**: Copycat |
-| 04:50 | **Hungry_Sleppy**: Hooray Pink Mega Neon Paint, Purple Heart Glasses, Dirty Ducky ×2 | **Ryandelpozo28**: Campfire Stories Mega Neon Paint |
-| 04:50 | **MELUVVVUNIIICORN**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
