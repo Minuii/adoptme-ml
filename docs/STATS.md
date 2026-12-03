@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 10:11 UTC by the scrape workflow._
+_Updated 2026-12-03 10:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 10:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 94,836 | 2026-12-03T10:11 |
-| elve | 23 | 111,660 | 2026-12-03T10:10 |
+| amvgg | 23 | 95,028 | 2026-12-03T10:15 |
+| elve | 23 | 111,682 | 2026-12-03T10:15 |
 
-## AMVGG completed trades: 102,324 total
+## AMVGG completed trades: 102,338 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 1,261 |
+| 2026-12-03 | 1,275 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 10:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:15 | **boyjoker12345678**: Strawberry Shortcake Bat Dragon (FR) | **AseesCr7GoesBoom**: Strawberry Tortle ×2 |
+| 10:15 | **SaRa654396**: Peppermint Penguin (NFR), Peppermint Penguin (FR), Purrowl | **w3rtvv**: Crow (FR) |
+| 10:15 | **w3rtvv**: Strawberry Shortcake Bat Dragon (NFR), Bunny Swirl (NR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Hopbop (M) | **Sofia0001d**: Crow (FR) |
+| 10:15 | **GamingKgirl**: Ride-A-Pet Potion ×6, Crystal Egg ×8 | **MD3398**: Matcha Cat (R) |
+| 10:15 | **BOLK_998**: Fly-A-Pet Potion ×6 | **eifjrjjdcidu**: Dragonfruit Fox ×6 |
+| 10:15 | **1iik_0**: Balloon Unicorn (FR), Parrot (FR), Blazing Lion (FR), Dalmatian (FR), African Wild Dog (FR), Hot Doggo (FR), Turtle (FR), Arctic Reindeer (FR) ×2, Jellyfish | **BeMines_Baby6**: Bat Dragon (FR) |
+| 10:15 | **suniisw**: Turtle (FR) ×2 | **sladdy83**: Arctic Reindeer (FR) |
+| 10:15 | **w3rtvv**: Ride-A-Pet Potion | **selenawow665**: Hopbop (M) |
+| 10:15 | **42xNsA**: Copycat (R) ×2, Copycat ×2 | **Itwillworkouttrust1**: Haetyphoon ×3 |
+| 10:15 | **Kayao41**: Latte Kitsune (NR), Mummy Spider (M) | **MarieSvensson**: Tarsier (M), Copycat |
+| 10:15 | **Fayba42123**: Pig (R), Jester Dragon (FR), Humbug (MF), Red Squirrel (R), Scarlet Butterfly (R), Choco Penguin (R), White Amazon, Kitty Bat, Amami Rabbit, Tarantula (M), Zebra (M), Fly-A-Pet Potion | **Katosik11212**: Turtle (FR) |
+| 10:15 | **tteokbqkki**: Mythic Egg ×4 | **dasha_123qwr**: Fly-A-Pet Potion |
+| 10:15 | **angelbunis**: Christmas Pudding House | **MYSELFISURSELF11**: Ride-A-Pet Potion |
+| 10:15 | **adoptrade12**: Fly-A-Pet Potion ×3 | **blossopeony**: Hydra (M), Waffle Wyrm (M) |
 | 10:11 | **SleepyRusteye**: Paint Sealer, Pupcicle | **GGsara0**: Snowball Pug |
-| 10:11 | **maxi_musen12**: Naughty Mistletroll (MFR) | **PrismaticRio**: Chocolate Chip Bat Dragon (FR) |
-| 10:11 | **INeverrCap**: Ride-A-Pet Potion ×5 | **Wacky_Wobbler419**: Sheeeeep |
-| 10:11 | **Jdjdnx269**: Cow, Sugar Glider (FR), Kangaroo (FR), Shark Puppy, Owlbear (R), Munchkin Cat (R), Shrew (R), Ride-A-Pet Potion ×2, Sushi Penguin (R) | **chosty9994**: Cryptid (FR) |
-| 10:11 | **ataraksuu**: Fly-A-Pet Potion | **fqlfyfujdyj**: Harp Seal, Chihuahua, Pupcicle |
-| 10:11 | **Aggr0berlin**: Granny Wolf (M), Great Pyrenees, Grinmoire (M) | **Gabri3lRock3tBuild3r**: Golden Chow-Chow |
-| 10:11 | **Chiikaaae**: Stitches (M) | **badygirl098**: Fly-A-Pet Potion |
-| 10:11 | **cowlol898**: Chocolate Chip Bat Dragon | **dalmatianarchives**: Dragonfruit Fox ×16 |
-| 10:11 | **NotGreatParrot**: Glormy Leo (MFR), Cow (FR), Turtle (FR), Werewolf (R), Spring Bunny Hood | **megamatchacat**: Crow (R) |
-| 10:11 | **Caveneural5982**: Honey Badger (NFR) | **tsmovrol**: Siamese Cat (FR) |
-| 10:11 | **Tree092109**: Fly-A-Pet Potion ×10 | **09tz7**: Ride-A-Pet Potion ×18 |
-| 10:11 | **Plauer_P**: Ride-A-Pet Potion ×2 | **angelbunis**: Snow Owl (FR) |
-| 10:11 | **CarlTheGoodGamer**: Arctic Fox (NFR), Halloween Golden Mummy Cat (MFR) | **Angelbatista_me2**: Matcha Cat (NFR) |
-| 10:11 | **uqxiyeol**: Ride-A-Pet Potion | **SaRa654396**: Pain au Chat ×3 |
-| 10:11 | **vivvlly**: Leopard Cat (M), Ride-A-Pet Potion | **Dizzzzzyyyyy_0**: Ice Cream Cone Hat |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
