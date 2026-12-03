@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 21:26 UTC by the scrape workflow._
+_Updated 2026-12-03 21:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 21:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 131,752 | 2026-12-03T21:25 |
-| elve | 23 | 150,502 | 2026-12-03T21:25 |
+| amvgg | 23 | 132,008 | 2026-12-03T21:30 |
+| elve | 23 | 150,557 | 2026-12-03T21:31 |
 
-## AMVGG completed trades: 104,757 total
+## AMVGG completed trades: 104,763 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 3,694 |
+| 2026-12-03 | 3,700 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,6 +39,12 @@ _Updated 2026-12-03 21:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 21:30 | **Z0mb1e_R1ot**: Kappakid (M) | **mk1qez**: Scarecrow Horse (M), Burger Boots |
+| 21:30 | **dfwdragonfly**: Giant Panda (FR), 2022 Birthday Cupcake Shoes, Pancake Stack | **JustMeYito**: Parrot (FR) |
+| 21:30 | **Ilyastyconne**: Phantom Dragon | **Anna_swith**: Ride-A-Pet Potion ×4, Fairytale Castle |
+| 21:30 | **Demonized_Bagel**: Modern Mansion | **09yaroslava2506**: Ride-A-Pet Potion ×2 |
+| 21:30 | **Ems090311**: Ring-Tailed Lemur (MFR), Prismatic Butterfly (NR) | **GrindAccount_N1**: Shrew (MFR) |
+| 21:30 | **malinaaa489**: Halloween Slime Mega Neon Paint | **Ibsaa_na**: Hooray Pink Mega Neon Paint |
 | 21:25 | **s1ltn0w**: Dragonfruit Fox (FR), Frost Phoenix (R), Aestus | **lisathefunnypig**: Chocolate Dutch Guinea Pig (N) |
 | 21:25 | **clihello**: Goose, Diamond Albatross | **H0LLYSHAUL**: Cow (FR) |
 | 21:25 | **lIIIllIllllIIIIIIII**: Dragonfruit Fox ×2, Ride-A-Pet Potion | **Baba_klava2015**: Harp Seal (N) |
@@ -48,12 +54,6 @@ _Updated 2026-12-03 21:26 UTC by the scrape workflow._
 | 21:25 | **paulvibesss**: Amethyst Penguin (R) | **Vika_Sitnik**: Pink Cat (MFR) |
 | 21:25 | **Skuppetov02**: Hamster (NFR), Jacobin Pigeon (M) | **Yumi_Rose8**: Fly-A-Pet Potion |
 | 21:25 | **myMain_neonhaetae**: Parrot (NFR) | **Stilver**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR) ×4, Chocolate Chip Bat Dragon (FR), Hedgehog (FR) |
-| 21:25 | **karamelka486**: Evil Unicorn (FR), Cabbit (FR), 2022 Birthday Cake | **nas2007thebest**: Crow (FR) |
-| 21:25 | **marioxd_1252**: Cow (FR), Pig (R), Pig, Jellyfish (R), Fly-A-Pet Potion, Count Slothula | **luvyerh**: Rainbow Maker |
-| 21:25 | **drakocomico2**: Munchkin Cat (NR), Cabbit, Candicorn (FR), Border Collie (R), Jellyfish (FR), Winged Tiger (FR), Ride-A-Pet Potion | **lili270811**: Cryptid (FR) |
-| 21:25 | **llxtyla**: Peach Owl (MFR), King Bee (MFR), Binturong (MFR) | **D8RYY**: Dragonfruit Fox (MFR) |
-| 21:25 | **itsss_Angellx**: Owlbear (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **wavehrt**: Owlbear (M) |
-| 21:25 | **itsss_Angellx**: Owlbear (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **wavehrt**: Owlbear (M) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
