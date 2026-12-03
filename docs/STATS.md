@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 20:26 UTC by the scrape workflow._
+_Updated 2026-12-03 20:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 20:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 128,821 | 2026-12-03T20:25 |
-| elve | 23 | 146,969 | 2026-12-03T20:25 |
+| amvgg | 23 | 129,091 | 2026-12-03T20:30 |
+| elve | 23 | 147,042 | 2026-12-03T20:31 |
 
-## AMVGG completed trades: 104,552 total
+## AMVGG completed trades: 104,588 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 3,489 |
+| 2026-12-03 | 3,525 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 20:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:20 | **dragonferdi**: Alpaca (NFR), Cabbit (NFR) | **gutisena**: Haetae (FR), Dragonfruit Fox (MFR), Unicorn Horn, Tiny Wings |
-| 20:20 | **SillyxLILYY**: Giant Panda (FR), Alpaca (R), Siamese Cat (R), Sugar Glider (R) | **otonite7**: Owl (FR) |
-| 20:20 | **TMDung20**: Turtle (MFR), Crocodile (NFR), Arctic Fox | **gutisena**: Crow (FR) |
-| 20:20 | **amvgg_acc7**: Hot Doggo (MFR), Goth Shoes | **kayaZaniewska**: Peppermint Penguin (MFR) |
-| 20:20 | **ItIsJustRose**: Sushi Penguin | **jorgee_roblox7**: Happy Duckling, Shadow Dragon Ducky, Pupcicle |
-| 20:20 | **jorgee_roblox7**: Happy Duckling, Shadow Dragon Ducky | **Popa67742**: Ride-A-Pet Potion |
-| 20:20 | **abbhjsxjnsijs**: Fly-A-Pet Potion, Ride-A-Pet Potion ×8 | **karamelka486**: Caterpillar |
-| 20:20 | **BlackCatPro_11**: Golden Ladybug (R), Ride-A-Pet Potion | **Veraca2900**: Sloth (NFR) |
-| 20:20 | **rebell_czz**: Cryptid (FR) | **Altaccfortrading_adm**: Chocolate Chip Bat Dragon (NFR) |
-| 20:20 | **lovealleycats**: Subzero Popsicle Bait ×5, Shiver Cone Bait ×2 | **wrawixx**: Ride-A-Pet Potion |
-| 20:20 | **Zarinka564**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion, Bear Hood ×3, Founder's Crown | **CuentaFake_84**: Strawberry Shortcake Bat Dragon (FR) |
-| 20:20 | **kylebarcebas1**: Pink Heart Glasses ×2, Ice Cream Heels | **DRA25466**: Ride-A-Pet Potion ×3 |
-| 20:20 | **VillEvern**: Dragonfruit Fox | **Frizabrkk**: Dango Penguins |
-| 20:20 | **Kotosonoha**: Sakura Spirit (NFR), Snow Monkey (MFR), Candicorn (NFR), Munchkin Cat (NR), Kitsune (MFR), Red Dutch Guinea Pig, Fly-A-Pet Potion | **Zolombo7**: Crow (FR) |
-| 20:20 | **0tohero_rahul**: Ride-A-Pet Potion | **BravePanda4432**: Crystal Egg ×18 |
+| 20:30 | **shyghouIs**: Chocolate Dutch Guinea Pig (N) | **ugor1985**: Ride-A-Pet Potion ×6 |
+| 20:30 | **Oceanblvd1**: Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (NFR), Fairy Bat Dragon (NFR), Fairy Bat Dragon | **10Tonia10**: Frost Dragon (FR) |
+| 20:30 | **atracttion**: Harp Seal (N) | **lIIIllIllllIIIIIIII**: Unicorn (NFR) |
+| 20:30 | **bolzani001111**: Strawberry Tortle | **werssi_4**: Kangaroo (FR) |
+| 20:30 | **JONZAL_HUMAN**: Guardian Lion (NFR), Dragonfruit Fox, Chicken | **heart2jian**: Golden Penguin (NFR) |
+| 20:30 | **Spralliiig**: Vol. 2 Pets Plus Sticker Pack | **Lekssa**: Ride-A-Pet Potion |
+| 20:30 | **YukiPlays_0**: Cow (FR), Peppermint Penguin (FR), Peppermint Penguin, Turtle (FR), Siamese Cat (FR), Candicorn (R), Candicorn, Shark Puppy (FR), Lava Dragon (FR), Golden Lettuce, Dango Penguins, Fly-A-Pet Potion, Ride-A-Pet Potion ×4, Pain au Chat (N), Kitty Bat | **LiekeLuvsWillow**: Owl (FR) |
+| 20:30 | **The1AndOnlyClyde**: Lion Cub (MFR), Irish Water Spaniel (MFR), Hyena (MFR), Tortoiseshell Guinea Pig (NFR), Chocolate Dutch Guinea Pig (MFR), Peach Owl (NFR) | **TANSKlN**: Mini Pig (MFR) |
+| 20:30 | **PinkiePieLoverr0**: Hedgehog (FR) | **aaxxllas**: Cow (FR) ×2 |
+| 20:30 | **dilfincek2020**: Fairy Bat Dragon (FR), Unicorn (N), Unicorn, Chihuahua (N), Chihuahua | **luvkingsley**: Peppermint Penguin (FR) |
+| 20:30 | **laserlucafeboy**: Frosty Glow Mega Neon Paint, Amethyst Skies Mega Neon Paint | **H3ik00**: Ride-A-Pet Potion, Pink Cat Ear Headphones |
+| 20:30 | **eclipty5**: Cryptid (FR), Pink Cat (NFR), Strawberry Tortle, Unicorn Horn | **TANSKlN**: African Wild Dog |
+| 20:30 | **werlianess**: Vampire Dragon (R), Phantom Dragon (R), Dancing Dragon (R), Jester Dragon (R), Lava Dragon (R) | **RainBOW_Vam47**: Fairy Bat Dragon (FR) |
+| 20:30 | **GiveRxvenAim**: Unicorn (NFR) | **ShadowMoonPCAcc**: Owlbear (R) |
+| 20:30 | **KotMonster7**: Maine Coon (R) | **rogerxmilanka**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
