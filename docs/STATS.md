@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 04:11 UTC by the scrape workflow._
+_Updated 2026-12-03 04:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 04:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 80,656 | 2026-12-03T04:11 |
-| elve | 23 | 94,190 | 2026-12-03T04:10 |
+| amvgg | 23 | 80,832 | 2026-12-03T04:15 |
+| elve | 23 | 94,221 | 2026-12-03T04:15 |
 
-## AMVGG completed trades: 101,598 total
+## AMVGG completed trades: 101,610 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 535 |
+| 2026-12-03 | 547 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 04:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:15 | **DarkGriffin9635**: Balloon Unicorn (R) | **c4tissi**: Cryptid (FR), Siamese Cat (R), Unicorn Horn, Candicorn (R), Fly-A-Pet Potion |
+| 04:15 | **fefepandapro**: Alpaca (NR) | **LuxuryxDxrk**: Peppermint Penguin (NFR) |
+| 04:15 | **Allieiiiwiw**: Catte (R) | **glxss1ngf4iry**: Ride-A-Pet Potion |
+| 04:15 | **lolo247243**: Albino Monkey (FR), Elf Hat, Golden King Penguin (R) | **the3reveng**: Ride-A-Pet Potion ×18 |
+| 04:15 | **iiiPinkyBlossomx**: Ride-A-Pet Potion ×14, Kangaroo (FR) | **zxl0106**: Cow (FR) |
+| 04:15 | **BreadPlayz20**: Alpaca ×5, Spring Bunny Nose | **VRG0TH**: African Wild Dog (FR) |
+| 04:15 | **antuco_tuco909**: Peppermint Penguin (NFR), Cow (FR), Monkey King (R), S'mores Raccoon (MFR), Tiny Wings | **Meho1234565**: Owl (FR) |
+| 04:15 | **lmLestrange**: Copycat | **roblox_user_3098542231**: Biodome Home |
+| 04:15 | **Irisxbunnyy**: Copycat (NFR), Spring Bunny Hood, Unicorn Backpack, Propeller Hat, Ice Cream Cone Hat | **kaylamicmi**: Strawberry Shortcake Bat Dragon (FR) |
+| 04:15 | **nabozari112**: Fly-A-Pet Potion ×4 | **ParrotHarry1**: Ride-A-Pet Potion ×7 |
+| 04:15 | **sori2013m**: Cow (FR) | **L_person21**: Peppermint Penguin (FR), Ride-A-Pet Potion |
+| 04:15 | **DioBrando_pidr**: Arctic Fox (FR) | **XxLowkey_KenixX**: Fly-A-Pet Potion ×5 |
 | 04:11 | **Sunnyvice**: Evil Unicorn (FR), Shark Puppy (NR), Fly-A-Pet Potion ×6 | **xo_laas7**: Crow (FR) |
 | 04:11 | **6arixia**: Catte (N) | **midkiIl**: Spring Bunny Hood |
 | 04:11 | **Floraheartzu**: Candicorn (NFR), Flaming Fox (MR), Border Collie (R) | **kaylamicmi**: Strawberry Shortcake Bat Dragon (NFR), Pupcake (N) |
-| 04:11 | **Vacia_m78**: Walrus (N), Scarlet Butterfly ×2 | **Elmasinsano_392**: Ride-A-Pet Potion |
-| 04:11 | **Noa_N15**: Giant Panda (NR), Fly-A-Pet Potion ×5 | **pxrczl**: Balloon Unicorn (NFR) |
-| 04:11 | **Vavixxx01p**: Fly-A-Pet Potion ×3 | **iMaL_S3R**: Christmas Pudding Pup |
-| 04:11 | **psycqrrl**: Spring Bunny Hood | **vmp1regrll**: Toyshop House |
-| 04:11 | **milkanaru2_13**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×7 | **R4kert**: Border Collie |
-| 04:11 | **Fionaa_0099**: Turtle (R) | **umaicitian**: Jellyfish (R), Tortuga de la Isla (R), Unicorn (NFR), Ghost Bunny (NF) |
-| 04:11 | **SharkuKy_Trades**: Candicorn (FR), Candicorn (R), Butter Knife | **BlueHairandTinyLegs**: Cow (FR) |
-| 04:11 | **xvizzy11**: Pet Handler Pro Certificate, Catte | **Milkcold123**: Golden Lettuce |
-| 04:11 | **JUNIOR_PRO1297**: Goose (R) | **lolNoooiu**: Werewolf (FR), Candicorn (FR) |
-| 04:00 | **Allieiiiwiw**: Copycat | **itsByte_hunter73**: Jester Dragon |
-| 04:00 | **anaataccia**: Siamese Cat (FR), Abyssinian Cat (NFR), Coconut Friend, Pain au Chat (N), Mr. Whiskerpips | **itsByte_hunter73**: Turtle (FR) |
-| 04:00 | **reserbadong2**: Strawberry Shortcake Bat Dragon (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Noob_saber000**: Amethyst Penguin |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
