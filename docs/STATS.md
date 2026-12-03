@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 01:15 UTC by the scrape workflow._
+_Updated 2026-12-03 01:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 01:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 73,973 | 2026-12-03T01:15 |
-| elve | 23 | 84,478 | 2026-12-03T01:15 |
+| amvgg | 23 | 74,359 | 2026-12-03T01:25 |
+| elve | 23 | 85,272 | 2026-12-03T01:25 |
 
-## AMVGG completed trades: 101,230 total
+## AMVGG completed trades: 101,235 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 167 |
+| 2026-12-03 | 172 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,6 +39,11 @@ _Updated 2026-12-03 01:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:20 | **YoSouYcaro**: Haetyphoon | **Girliejuststfu**: Phantom Dragon (FR) |
+| 01:20 | **YasmelyRD**: Dalmatian (FR) | **ANONIMAMENTE_TEC**: Cow (FR), Siamese Cat (FR) |
+| 01:20 | **KatsuTatsuya**: Frost Dragon (FR), Chocolate Dutch Guinea Pig (MR), Munchkin Cat (MFR), Skele-Rex (NFR), Goldhorn (NFR) | **Meho1234565**: Giraffe (FR) |
+| 01:20 | **littlefelonies**: Irish Setter ×2, Gumball Caterpillar ×2 | **lalasagnasburosa**: Black-Footed Ferret (N) |
+| 01:20 | **cherry_blast2**: Ride-A-Pet Potion | **irusik_rbx0**: Paint Sealer ×18 |
 | 01:15 | **ii_martaGamer18**: Pain au Chat (N) ×4 | **DANIELJE56**: Arctic Dusk Dragon (FR) |
 | 01:15 | **Antonipes**: Rose Dragon (MFR) | **Edgar_vega0**: Arctic Dusk Dragon (MFR) |
 | 01:15 | **atracttion**: Queen Bee (MFR), Peppermint Penguin (R), Matcha Cat (NFR), Zombie Wolf (MR) ×2, Moon Rabbit (M), Coconut Friend (MFR), Tasmanian Devil (M), Pupcake (MR), Ostrich (MFR), Hippo (M), Eggnog Dog (M), Leopard Cat (MR), Chihuahua (M), Ghostly Cat (MFR), Kage Crow (MFR), Sunglider (MR), Nessie (NFR) | **theseller63**: Frost Dragon (FR) |
@@ -49,11 +54,6 @@ _Updated 2026-12-03 01:15 UTC by the scrape workflow._
 | 01:11 | **shizetoi**: Fly-A-Pet Potion ×4, Pig (FR) | **Loverliere4**: Kangaroo (R) |
 | 01:11 | **bob4_boy**: Haetyphoon (MFR), Kangaroo (NFR), Binturong (MR), Fly-A-Pet Potion ×2 | **tradingg_account**: Parrot (FR) |
 | 01:11 | **kaibodydump**: Sugar Glider (MFR), Honey Badger (MFR) | **Cristoferpro73739**: Alpaca (MFR), Rain Cloud Hat |
-| 01:11 | **sadlostbunnie**: Pain au Chat ×8 | **shokaatt**: Ride-A-Pet Potion ×2 |
-| 01:11 | **Say0ri_oo**: Pig (NFR) | **Princess_AllisonJ**: Siamese Cat |
-| 01:11 | **ambiguating**: Wood Pigeon (N), Cherry Blossom Hang Glider, Pet Handler Pro Certificate, Fire Foal (M) | **harpsealpaws**: Elephant (FR) |
-| 01:11 | **the3reveng**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion | **girafferel**: Sakura Spirit (R), Albino Bat (NFR) |
-| 01:11 | **D8RYY**: Flamingo (FR) | **Lerunhi**: Fly-A-Pet Potion ×10 |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
