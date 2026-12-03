@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 23:11 UTC by the scrape workflow._
+_Updated 2026-12-03 23:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 23:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 136,600 | 2026-12-03T23:11 |
-| elve | 23 | 156,326 | 2026-12-03T23:10 |
+| amvgg | 23 | 136,763 | 2026-12-03T23:15 |
+| elve | 23 | 156,352 | 2026-12-03T23:15 |
 
-## AMVGG completed trades: 105,107 total
+## AMVGG completed trades: 105,122 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 4,044 |
+| 2026-12-03 | 4,059 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 23:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:11 | **fa_yp**: Fly-A-Pet Potion ×3, Cheetah | **Tyatya03**: Swan (NR) |
-| 23:11 | **Ryxnisgoofy3**: Strawberry Shortcake Bat Dragon (FR) ×2, Parrot (FR), Strawberry Shortcake Bat Dragon (R), Goose (FR), Stray Cat Dragon (M), Fly-A-Pet Potion, Ride-A-Pet Potion | **salman_SAD123**: Frost Dragon (FR), Cow (F) |
-| 23:06 | **cookiequeen0598**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **Tyatya03**: Pig (R) |
-| 23:06 | **Cat_gun18**: Purrowl ×2, Pink Dog (N) | **qwertyuiopasa245**: Zodiac Minion Chick |
-| 23:06 | **desperate6014**: Christmas Pudding House | **hellourkitty08**: Crystal Egg ×2 |
-| 23:06 | **iggyblox0nYT**: Dragonfruit Fox ×18 | **branquinha_1817**: Dango Penguins ×18 |
-| 23:06 | **coolboy2029_123**: Evil Unicorn (FR) | **Hikonik**: Albino Monkey (NFR), Kangaroo (NFR), Kitsune (MFR), Ice Cream Hermit Crab (NFR) |
-| 23:06 | **aleguz12130**: Count Slothula | **femininelook**: Emberlight |
-| 23:06 | **Scarrscarrscar**: Kitty Bat (M), Bunny Swirl (M), Cutlass | **dazaiizz_7**: English Sheepdog (MFR) |
-| 23:06 | **disapp6ar**: Bat Dragon (FR), Frost Unicorn (MFR) | **guillemoran**: Crow (MFR) |
-| 23:06 | **TrvstedEmX**: Pain au Chat ×7 | **D4NG_40**: Fly-A-Pet Potion |
-| 23:06 | **viksksq**: Elephant | **jaja1234opp3**: Matcha Cat, Ring-Tailed Lemur (FR), Copycat |
-| 23:06 | **lennyhv**: Dire Wolf (M), Dimension Drifter (R), Purrowl, Cozy Mistletroll | **stich_life1234**: Dire Wolf (MR) |
-| 23:06 | **Xxuser873**: Ballet Swan (MFR) | **obv1kylxx**: Queen Bee (MFR), Golden Rat (MFR), Peacock (MFR) |
-| 23:06 | **JustMeYito**: Dragonfruit Fox | **AiBike_2akk**: Ride-A-Pet Potion ×2 |
+| 23:15 | **itzme_Mochiforever**: Skelicorn ×3 | **kietashka**: Alicorn ×3 |
+| 23:15 | **qzxes4r**: Gecko | **abbyissocool_lol**: Gemstone Egg |
+| 23:15 | **Will0w_LIGHT2021**: Parrot (MFR), Crocodile (FR) | **Markopolisen9**: Aurora Fox (MFR), Latte Kitsune (MFR), Gaelic Fae (MFR), French Bulldog (MFR), Skele-Rex (MFR), Alley Cat (MFR), Kangaroo (NFR), Cow (MFR), Hare (MFR), Wooly Rhino (MFR), Cherry-On-Top, Kookaburra (MFR), Lion Cub (MFR), Pupcake (MFR), Cow (FR), Fly-A-Pet Potion, Leviathan (M) |
+| 23:15 | **pawvprint**: Catte | **Kate_official121**: Binturong |
+| 23:15 | **xf4wnskull**: Shiver Wolf (MR) | **dwstartertomainchal**: Indian Flying Fox (MFR) |
+| 23:15 | **Koshka_unicore**: Frost Fury (FR) | **keoss1579**: Pet Handler Pro Certificate ×3 |
+| 23:15 | **mk1qez**: Pet Handler Pro Certificate | **fries2like**: Fly-A-Pet Potion |
+| 23:15 | **mira112709**: Winter Doe ×9 | **pinkysworn**: Ride-A-Pet Potion |
+| 23:15 | **BALLERINA_EMI**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
+| 23:15 | **Vark00024**: Ride-A-Pet Potion, Sakura Spirit (FR) | **Dunkinhailey**: Fly-A-Pet Potion ×4 |
+| 23:15 | **TrapitaAlexa**: Owl (FR), Toaster Hat, Fly-A-Pet Potion | **pxrczl**: Siamese Cat (MFR), Meerkat (MFR) |
+| 23:15 | **LiekeLuvsWillow**: Munchkin Cat (NR) | **Sleepy_Woorm**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion ×6 |
+| 23:15 | **Hanae5558**: Hedgehog (FR) | **lilia_bane**: Mermicorn (NFR) |
+| 23:15 | **cheekymonkey0126**: Paint Sealer, Retired Egg ×4, Admin Abuse Egg ×4, Endangered Egg ×2 | **Hearts4taylor48**: Ghost (N) |
+| 23:15 | **realestfrfr7**: Copycat ×2 | **R4kert**: Fly-A-Pet Potion ×4 |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
