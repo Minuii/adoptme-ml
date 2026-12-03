@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 09:11 UTC by the scrape workflow._
+_Updated 2026-12-03 09:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 09:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 92,360 | 2026-12-03T09:11 |
-| elve | 23 | 108,667 | 2026-12-03T09:10 |
+| amvgg | 23 | 92,560 | 2026-12-03T09:15 |
+| elve | 23 | 108,695 | 2026-12-03T09:15 |
 
-## AMVGG completed trades: 102,185 total
+## AMVGG completed trades: 102,188 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 1,122 |
+| 2026-12-03 | 1,125 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,6 +39,9 @@ _Updated 2026-12-03 09:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:15 | **i111kwm**: Border Collie (R), Pig (R), Munchkin Cat, French Bulldog (NFR) | **linnl1ve**: Strawberry Shortcake Bat Dragon (FR) |
+| 09:15 | **woofwizz**: Munchkin Cat (MFR), Ghostly Cat (M) | **florence_23111**: Christmas Pudding Pup (MFR) |
+| 09:15 | **Keona_Zoy**: Siamese Cat (FR) | **Meff_10100**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×14 |
 | 09:11 | **GUODTIK**: Jester Dragon (NFR) | **KotMonster7**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
 | 09:11 | **Vitamirka**: Pain au Chat ×8 | **tyjei736**: Ride-A-Pet Potion ×2 |
 | 09:11 | **Vitamirka**: Chihuahua ×8 | **tyjei736**: Ride-A-Pet Potion ×2 |
@@ -51,9 +54,6 @@ _Updated 2026-12-03 09:11 UTC by the scrape workflow._
 | 09:11 | **c_ischeese**: Giant Panda (R), Haetae (R), Spring Bunny Feet, Goth Shoes, Bunny Swirl | **67hvttestchip**: Goose (NFR), Cow (FR) ×2, Goose (R), Cabbit (FR), Unicorn Horn, 2022 Birthday Party Horn, Harp Seal (MFR) |
 | 09:11 | **koalla647**: Chocolate Chip Bat Dragon (FR), Peppermint Penguin (FR), Frost Fury (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **BlockJvBuilderKvRock**: Hedgehog (FR) |
 | 09:11 | **ise_0889**: Ride-A-Pet Potion | **milk59012**: Crystal Egg ×18 |
-| 09:11 | **atshejehej**: Dango Penguins (NFR) | **luvkingsley**: Ice Golem (NFR) |
-| 09:11 | **lilitmilashka**: Alicorn ×4 | **TUA_Kamy05**: Ride-A-Pet Potion |
-| 09:11 | **raccoonybaloony**: Crystal Egg ×15 | **Phoeb3_Chan**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
