@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 16:16 UTC by the scrape workflow._
+_Updated 2026-12-03 16:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 16:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 113,471 | 2026-12-03T16:15 |
-| elve | 23 | 132,054 | 2026-12-03T16:15 |
+| amvgg | 23 | 114,225 | 2026-12-03T16:26 |
+| elve | 23 | 133,035 | 2026-12-03T16:25 |
 
-## AMVGG completed trades: 103,561 total
+## AMVGG completed trades: 103,606 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 2,498 |
+| 2026-12-03 | 2,543 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 16:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:11 | **jaeynene**: Glormy Crab | **kesoshipsimuslipai**: Black Tiger |
-| 16:11 | **NightStar975**: S'mores Raccoon | **getsdar**: Ride-A-Pet Potion |
-| 16:11 | **xiparo**: Chihuahua ×4 | **meller_salltt**: Chocolate Chip Bat Dragon Backpack |
-| 16:11 | **ingravved**: Kiwi Kiwi, Hooray, Boohoo ×2, Orangutan (N) | **rewwii_u0**: Ride-A-Pet Potion |
-| 16:11 | **shainikss**: Velocirooster (NR) | **aliir1875**: Fly-A-Pet Potion ×11 |
-| 16:11 | **LolaThePrincess54321**: Ride-A-Pet Potion | **NaLuJoa2**: Trapdoor Snail (N) |
-| 16:11 | **Pipuka0104**: Dragonfruit Fox (R), Cupid Dragon, Ride-A-Pet Potion | **reysabrita**: Pig (R) |
-| 16:11 | **Cristoferpro73739**: Cupid Dragon (MFR) | **Eddensss**: Cryptid (FR) |
-| 16:11 | **snyyyp**: Kangaroo, Fly-A-Pet Potion | **Cheeky_Chops221**: Kangaroo (FR) |
-| 16:11 | **TulipPetal_1**: Kangaroo (R), Crocodile (R) | **Itzz_Hannah56**: Peppermint Penguin (R) |
-| 16:11 | **xZgoQqWnzzM**: Ride-A-Pet Potion, Chihuahua (R), Pain au Chat | **Bembi_Flowers**: Pet Handler Pro Certificate |
-| 16:11 | **glotznd_1324**: Chocolate Chip Bat Dragon (FR), Sheeeeep (R) | **clementinepuffs**: Dragonfruit Fox (MFR) |
-| 16:11 | **vvinks0ng**: Copycat (NR), Ride-A-Pet Potion | **snyyyp**: Copycat (NFR) |
-| 16:11 | **Nora24JustPixelEmber**: Fly-A-Pet Potion | **kietashka**: Hooray ×4 |
-| 16:11 | **Omar2002548**: Gingerbread Mansion | **Sofia1278458**: Admin Abuse Egg ×18 |
+| 16:26 | **prettypink123a**: Gingerbread Mansion | **Lytik_Listik**: Ride-A-Pet Potion |
+| 16:26 | **loveFire900**: Sasquatch (M), Pomeranian (M) | **feelinlovable**: Dango Penguins ×2 |
+| 16:26 | **Im_DonntKnow**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **xiparo**: Chihuahua ×18 |
+| 16:26 | **GamingKgirl**: Ride-A-Pet Potion ×7 | **ugor1985**: Matcha Cat (FR) |
+| 16:26 | **k1s0k11**: Fly-A-Pet Potion ×2, Crystal Egg ×5 | **esther3lla**: Ride-A-Pet Potion ×4 |
+| 16:26 | **XxBspGirliiixX**: Chihuahua (M), Arctic Fox | **Goodnews2013**: Toasty Red Panda (MFR), Bauble Buddies (NR), Yule Log Dog, Scarecrow Cat (N), Sushi Penguin |
+| 16:26 | **PARAZITKA14888**: Gaelic Fae (N), Copycat, Dango Penguins, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **tokki0000**: Kangaroo (FR) |
+| 16:26 | **telovechek**: Great Pyrenees, Chihuahua, Stray Cat Dragon | **A_A3193**: Ride-A-Pet Potion |
+| 16:26 | **qzeifnx_1**: Balloon Unicorn (R), Cabbit (R), Grim Dragon (R), Kangaroo (FR), Candicorn (R), Jester Dragon (FR), Arctic Dusk Dragon (FR), Copycat, Golden Ladybug, Kitty Bat | **M4RC0S_R0SSI2**: Frost Dragon (FR) |
+| 16:21 | **luvyerh**: Silly Duck (NR) | **purestbny**: Ride-A-Pet Potion ×6 |
+| 16:21 | **Dasha1_Star**: Pig (NFR), Unicorn (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Aghsgehsn**: Mini Pig (R) |
+| 16:21 | **Nana_OsakiBiggestfan**: French Bulldog (R), Snowball Pet (R) | **Sofa_1s7**: Red Dutch Guinea Pig (R) |
+| 16:21 | **nikita_dobryachok**: Red Dutch Guinea Pig, Chocolate Dutch Guinea Pig, Fairytale Egg, Granny Wolf | **getsdar**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 16:21 | **milk59012**: Dragonfruit Fox (R), Ride-A-Pet Potion ×2 | **KFCBIRD_5**: Spring Bunny Hood |
+| 16:21 | **M1cahsWRLD**: Fly-A-Pet Potion, Admin Abuse Egg ×13 | **crzx_lrx**: Dango Penguins |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
