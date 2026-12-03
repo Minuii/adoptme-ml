@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 15:26 UTC by the scrape workflow._
+_Updated 2026-12-03 15:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 15:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 110,635 | 2026-12-03T15:26 |
-| elve | 23 | 129,345 | 2026-12-03T15:25 |
+| amvgg | 23 | 110,927 | 2026-12-03T15:30 |
+| elve | 23 | 129,401 | 2026-12-03T15:31 |
 
-## AMVGG completed trades: 103,402 total
+## AMVGG completed trades: 103,411 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 2,339 |
+| 2026-12-03 | 2,348 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 15:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 15:30 | **abscbngma123456**: Crystal Egg ×18 | **sanihka42**: Ride-A-Pet Potion |
+| 15:30 | **lzxsre**: Munchkin Cat (R), Pumpkin Friend | **MemeAethetic**: Bunny Swirl (N) ×3, Ride-A-Pet Potion, Bunny Swirl ×7 |
+| 15:30 | **chapa4ka579**: Glyptodon ×8 | **mzrxxq**: Fly-A-Pet Potion |
+| 15:30 | **lilmlp**: Merhorse (MFR), Pancake Stack | **ugor1985**: Groundhog |
+| 15:30 | **chapa4ka579**: Musk Ox ×6 | **lovealleycats**: Ride-A-Pet Potion ×2 |
+| 15:30 | **deathhrosee**: Aestus (MFR), Aestus (MF), Aestus (MR), Axolotl (MFR), Ride-A-Pet Potion | **YOLO_ENERGY1**: Siamese Cat (NR), Turtle (NFR) ×2 |
+| 15:30 | **cofe2_rbx**: Hedgehog (FR), Blue Dog (R) | **lilitmilashka**: Strawberry Tortle (N), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 15:30 | **TempeBuriq**: Candyfloss Mega Neon Paint | **lxHatsunexl**: Blue Boohoo Mega Neon Paint |
+| 15:30 | **Xxfortnite401kxX**: Puffer Fish (MFR) | **Callmehjolly3**: Ram (MFR) |
 | 15:26 | **Mochi_Bunno**: Crystal Egg ×15 | **84382g**: Ride-A-Pet Potion |
 | 15:26 | **HoliviaGold**: Spring Bunny Hood | **l1uvxiq**: Pet Handler Pro Certificate ×2 |
 | 15:26 | **Thomasgregory107**: Werewolf (FR) ×2, Magma Snail (MR) | **gogo549**: Strawberry Tortle ×2 |
 | 15:26 | **bloodymedsss**: Mini Pig (FR), Sugar Glider (FR) ×2, Cabbit (FR), Winged Tiger (FR), Caterpillar | **karamelka486**: Arctic Dusk Dragon (MFR), Ring-Tailed Lemur (MFR) |
 | 15:26 | **UnicornGamer5381**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **itemhouse1**: Arctic Dusk Dragon (R) |
 | 15:26 | **blackcupkakeuwu**: Ermine (N) | **darkl0bby21**: Choco Penguin (N) |
-| 15:26 | **Michaeltolony**: Toucan | **meow_Bnaa**: Ginger Cat |
-| 15:26 | **yolopie236**: Solaris Animated Sticker, Soulfire Animated Sticker ×2 | **jaundita23**: Mighty Haetyphoon Animated Sticker |
-| 15:26 | **Vqmpstqrry**: Kangaroo (MFR), Pancake Stack | **cUtE_Nefelh**: Munchkin Cat (MFR) |
-| 15:26 | **iyann_arl**: Dragonfruit Fox ×16 | **margini_mini**: Fairy Bat Dragon (R), Arctic Fox (R), Ride-A-Pet Potion |
-| 15:26 | **healthytoenailheehee**: Rain Boots, Amami Rabbit | **clqvdxyalt**: Sailor Cap |
-| 15:26 | **Speeddrawaccaount2**: Cow (FR) ×2, Ride-A-Pet Potion ×3 | **AlinchikKin**: Cow (NFR) |
-| 15:26 | **you35o**: Dango Penguins ×15 | **viksksq**: Alpaca (FR) |
-| 15:26 | **AADAM233**: Hooray Pink Mega Neon Paint, Ruddy Duck (M) | **werreriss0**: Candyfloss Mega Neon Paint |
-| 15:26 | **w3rtvv**: Chihuahua, Hooray, Diamond Griffin, Golden Unicorn, Dragonfly, Toucan, Ginger Cat, Crimson Cape | **morgen67svo**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
