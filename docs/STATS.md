@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 02:15 UTC by the scrape workflow._
+_Updated 2026-12-03 02:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 02:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 76,479 | 2026-12-03T02:15 |
-| elve | 23 | 87,932 | 2026-12-03T02:15 |
+| amvgg | 23 | 76,909 | 2026-12-03T02:25 |
+| elve | 23 | 88,656 | 2026-12-03T02:25 |
 
-## AMVGG completed trades: 101,381 total
+## AMVGG completed trades: 101,402 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 318 |
+| 2026-12-03 | 339 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 02:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:15 | **stitchedeyesholder**: Alpaca (NFR), Tiny Wings, Fly-A-Pet Potion | **Enzo_Gamer12367**: Rainbow Maker ×2 |
-| 02:15 | **aumanpu**: Cuddly Candle (FR), Gemstone Egg, Toucan, Red Panda, Retired Egg ×3, Blue Butterfly ×4 | **XxLowkey_KenixX**: Fly-A-Pet Potion |
-| 02:15 | **KOT_PonUwU**: Ice Cream Heels, Ghost Kitty Backpack, Heart Bow, Bear Hood, Chick Hat, Unfortunate Eyelashes, Galaxy Explorer Helmet ×3 | **xqczvhe3rts**: Ride-A-Pet Potion ×3 |
-| 02:15 | **Neroushi**: Waffle Wyrm (M) | **remusand_dora**: Scorching Kaijunior |
-| 02:15 | **parrot_carrotys**: Strawberry Tortle, Winged Tiger, Ice Cream Hermit Crab (N), Pancake Stack | **wave2enzo**: Strawberry Shortcake Bat Dragon (FR) |
-| 02:15 | **xqczvhe3rts**: Aussie Egg | **amxpayt1**: Stray Cat Dragon (M) |
-| 02:15 | **Desired_Nightmare**: Ride-A-Pet Potion | **cakeymakeup101**: Pets Plus Sticker Pack |
-| 02:15 | **MoMtobias**: Mini Pig (FR), Cow (R), Ride-A-Pet Potion | **alina39482**: Rainbow Maker, Ice Cream Cone Hat, Spring Bunny Hood |
-| 02:15 | **Ap1calypse**: Skelicorn (M), Stray Cat Dragon (M) | **Piranhasbiteu**: Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 |
-| 02:15 | **Lovely_Kitty309**: Candy Hare (FR) | **Piranhasbiteu**: Chihuahua ×7 |
-| 02:15 | **Lovely_Kitty309**: Candy Hare (FR) | **Piranhasbiteu**: Chihuahua ×6 |
-| 02:15 | **iloleta_pro23**: Singularity Beetle (NR), Monkey (NR) | **KOMOVI9990**: Fly-A-Pet Potion |
-| 02:15 | **mvikasaa**: Candicorn | **2kDisappointment**: Fly-A-Pet Potion ×9 |
-| 02:15 | **Cosmo_syx**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Foodiephia1234**: Frost Fury (R) |
-| 02:15 | **IzRaiaUwUZaia**: Munchkin Cat (MFR) | **strawberrycornettos**: Fallow Deer (MFR) |
+| 02:25 | **noemihgvgv**: Strawberry Shortcake Bow, Santa's Bow, Heart Lock Necklace | **AubreyxBuilds**: Ride-A-Pet Potion |
+| 02:25 | **clumhsy**: Pupcake (MFR), Harp Seal (NR), Cherub Chipmunk (N), Ocelot (N), Sneak Weasel (N), Shih Tzu (N), Clumpty (N), Gumball Caterpillar (N), Starfish (FR), Kappakid (R), Toasty Red Panda (N), Fly-A-Pet Potion | **XiuLi1234**: Unicorn Horn |
+| 02:25 | **kaibodydump**: Alpaca (MFR), Spring Bunny Hood, Fly-A-Pet Potion ×2 | **1vkx3**: Haetae (NFR) |
+| 02:25 | **AzamatR11**: Unicorn (MFR) | **hugonyang**: Ride-A-Pet Potion ×14 |
+| 02:25 | **poshol_naxouPwP**: Fairy Bat Dragon (R), Fly-A-Pet Potion ×2 | **Angelika_13V**: Tilcayo, Red Dutch Guinea Pig (FR), Pomeranian (MFR), Cat (MFR), Cat (MR), Dragonfruit Fox (R) |
+| 02:25 | **abdoosaad**: Shark Puppy (R) | **che12young**: Corn Doggo (FR), Unicorn (NR), Spring Bunny Hood, Pupcake |
+| 02:25 | **1l9v3_u**: Shadow Dragon (FR), Frost Dragon (NFR), Strawberry Shortcake Bat Dragon (FR), Halo | **Mamafalcon17**: Bat Dragon (FR), Balloon Unicorn (FR) ×2 |
+| 02:25 | **admtradeonly**: Ride-A-Pet Potion | **Edwinisme4th**: Shiver Wolf (R) |
+| 02:25 | **Patricialxser**: Jumpscare, Glyptodon Ducky, Granny Wolf, Clumpty | **xxlazypiggyxx**: Lunar Tiger |
+| 02:25 | **mawifa123**: Turtle (FR) | **the3reveng**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion |
+| 02:25 | **arielel_elfirfiicf**: Chihuahua ×17 | **191919y2**: Ride-A-Pet Potion ×4 |
+| 02:25 | **qkrbed**: Arctic Fox (FR) | **XxLowkey_KenixX**: Fly-A-Pet Potion ×5 |
+| 02:25 | **Orphixia**: Bat (MFR) | **kietashka**: Ride-A-Pet Potion ×3 |
+| 02:25 | **Merjaine**: Catte (MFR) | **Paipapaprapaa**: Tilcayo |
+| 02:25 | **Inganta07**: Ride-A-Pet Potion | **QnJuegaEstoEn2025**: Scarebear |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
