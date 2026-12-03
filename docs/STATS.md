@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 04:15 UTC by the scrape workflow._
+_Updated 2026-12-03 04:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 04:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 80,832 | 2026-12-03T04:15 |
-| elve | 23 | 94,221 | 2026-12-03T04:15 |
+| amvgg | 23 | 81,202 | 2026-12-03T04:25 |
+| elve | 23 | 95,014 | 2026-12-03T04:25 |
 
-## AMVGG completed trades: 101,610 total
+## AMVGG completed trades: 101,628 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 547 |
+| 2026-12-03 | 565 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,21 +39,21 @@ _Updated 2026-12-03 04:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:15 | **DarkGriffin9635**: Balloon Unicorn (R) | **c4tissi**: Cryptid (FR), Siamese Cat (R), Unicorn Horn, Candicorn (R), Fly-A-Pet Potion |
-| 04:15 | **fefepandapro**: Alpaca (NR) | **LuxuryxDxrk**: Peppermint Penguin (NFR) |
-| 04:15 | **Allieiiiwiw**: Catte (R) | **glxss1ngf4iry**: Ride-A-Pet Potion |
-| 04:15 | **lolo247243**: Albino Monkey (FR), Elf Hat, Golden King Penguin (R) | **the3reveng**: Ride-A-Pet Potion ×18 |
-| 04:15 | **iiiPinkyBlossomx**: Ride-A-Pet Potion ×14, Kangaroo (FR) | **zxl0106**: Cow (FR) |
-| 04:15 | **BreadPlayz20**: Alpaca ×5, Spring Bunny Nose | **VRG0TH**: African Wild Dog (FR) |
-| 04:15 | **antuco_tuco909**: Peppermint Penguin (NFR), Cow (FR), Monkey King (R), S'mores Raccoon (MFR), Tiny Wings | **Meho1234565**: Owl (FR) |
-| 04:15 | **lmLestrange**: Copycat | **roblox_user_3098542231**: Biodome Home |
-| 04:15 | **Irisxbunnyy**: Copycat (NFR), Spring Bunny Hood, Unicorn Backpack, Propeller Hat, Ice Cream Cone Hat | **kaylamicmi**: Strawberry Shortcake Bat Dragon (FR) |
-| 04:15 | **nabozari112**: Fly-A-Pet Potion ×4 | **ParrotHarry1**: Ride-A-Pet Potion ×7 |
-| 04:15 | **sori2013m**: Cow (FR) | **L_person21**: Peppermint Penguin (FR), Ride-A-Pet Potion |
-| 04:15 | **DioBrando_pidr**: Arctic Fox (FR) | **XxLowkey_KenixX**: Fly-A-Pet Potion ×5 |
-| 04:11 | **Sunnyvice**: Evil Unicorn (FR), Shark Puppy (NR), Fly-A-Pet Potion ×6 | **xo_laas7**: Crow (FR) |
-| 04:11 | **6arixia**: Catte (N) | **midkiIl**: Spring Bunny Hood |
-| 04:11 | **Floraheartzu**: Candicorn (NFR), Flaming Fox (MR), Border Collie (R) | **kaylamicmi**: Strawberry Shortcake Bat Dragon (NFR), Pupcake (N) |
+| 04:25 | **Buymh**: Chihuahua ×4 | **nic0l3xxe**: Ride-A-Pet Potion |
+| 04:25 | **Themr_harlen0220**: Strawberry Shortcake Bat Dragon (FR), Happy Duckling (MR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Bleustar36746**: Arctic Reindeer (FR) |
+| 04:25 | **nosy80578**: Ride-A-Pet Potion ×18 | **demid_stonov**: Tilcayo (R) |
+| 04:25 | **ROSSEANYELYm**: Ride-A-Pet Potion ×3, Choco Penguin (N) | **corney125**: English Sheepdog (NR) |
+| 04:25 | **fatnekoi**: Kiwi Kiwi ×2 | **DANIELJE56**: Ride-A-Pet Potion |
+| 04:25 | **horusbo111**: Balloon Unicorn (FR) | **BLADEBALL2205**: Hot Doggo (R), Hot Doggo, Cow (FR) ×2, Alpaca, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 04:20 | **TheKindAndOnly**: Frost Dragon (FR) | **MangoJuiceRB**: Arctic Reindeer (FR) ×4, Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR) |
+| 04:20 | **derajsydjxjs**: Crystal Egg ×18 | **iMaL_S3R**: Fly-A-Pet Potion |
+| 04:20 | **maxioro_135**: Dalmatian (R), Cabbit, Copycat | **L_person21**: Hot Doggo, Pelican (FR), Pelican |
+| 04:20 | **roseygamergurl8**: Corn Doggo (NR), Kitty Bat (NFR), Angus Bull (N), 2022 Birthday Confetti Drape | **VIX0IN**: Robo Dog (M) |
+| 04:20 | **nucIearseasonss**: Ride-A-Pet Potion ×9 | **ReadyWest**: Fly-A-Pet Potion ×5 |
+| 04:20 | **admtradeonly**: Fly-A-Pet Potion, Ride-A-Pet Potion | **AccountForTradeee**: Cattuccino (N), Onza (M), Zombie Wolf, Maine Coon |
+| 04:20 | **Sirswagalishsus**: Fly-A-Pet Potion ×9 | **antilucqa**: Werewolf (FR) |
+| 04:20 | **ContentOtter9075**: Lavender Dragon (R) | **badygirl098**: Ride-A-Pet Potion ×2 |
+| 04:20 | **liofe1**: Halloween Evil Dachshund, Highland Cow, Golden Unicorn, Pain au Chat, Komodo Dragon | **SiennaVyx**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
