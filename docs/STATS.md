@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 00:11 UTC by the scrape workflow._
+_Updated 2026-12-03 00:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-03 00:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 71,370 | 2026-12-03T00:11 |
-| elve | 23 | 81,279 | 2026-12-03T00:10 |
+| amvgg | 23 | 71,549 | 2026-12-03T00:15 |
+| elve | 23 | 81,300 | 2026-12-03T00:15 |
 
-## AMVGG completed trades: 101,101 total
+## AMVGG completed trades: 101,107 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-03 | 38 |
+| 2026-12-03 | 44 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
@@ -39,6 +39,12 @@ _Updated 2026-12-03 00:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:15 | **krxadm3**: Crystal Egg ×18 | **werreriss0**: Ride-A-Pet Potion |
+| 00:15 | **chocolbos**: Irish Water Spaniel (MFR) | **yuyu_tik**: Cherry-On-Top, 2022 Birthday Confetti Cannon ×2, Spring Bunny Hood ×2, Unicorn Horn, Halloween Evil Dachshund (M), Rain Cloud Hat, Groundhog, Owlbear, Ballet Swan, Shark Puppy (FR), Propeller Hat, Ice Cream Hermit Crab, Naughty Mistletroll, Cerberus (R), Banana Hat, Scarebear |
+| 00:15 | **Slimeswaztaken44**: Pet Handler Pro Certificate ×2 | **mrsyxlv**: Fly-A-Pet Potion ×2 |
+| 00:15 | **bolzani001111**: Strawberry Tortle ×14 | **lildaminii**: Frost Dragon (FR) |
+| 00:15 | **lildaminii**: Bat Dragon (FR) | **kuromi_BRD**: Frost Dragon (FR) ×3 |
+| 00:15 | **chr1zzxx**: Fallow Deer (R), Fallow Deer ×2, Tiny Wings, Silly Duck | **ilove_demi123**: Golden Rat (MFR) |
 | 00:11 | **aumanpu**: Sloth (N) | **the3reveng**: Ride-A-Pet Potion, Emu ×2 |
 | 00:11 | **BALLERINA_EMI**: Hooray ×2, Chihuahua ×2, Pain au Chat ×2, Donkey (N) | **luffygodxd23**: Ride-A-Pet Potion ×2 |
 | 00:11 | **12M060**: Catte (N), Wolf (NR), Stitches (M), Unicorn, Catte | **chxmtt**: Arctic Fox (R) |
@@ -48,12 +54,6 @@ _Updated 2026-12-03 00:11 UTC by the scrape workflow._
 | 00:11 | **reserbadong2**: Alpaca (FR) | **Xxitzyaqueen_kiyah**: Strawberry Shortcake Bat Dragon |
 | 00:11 | **unicornflower815**: Lamb (MFR) | **TT_0qwerty45**: Yule Log Dog (MFR) |
 | 00:11 | **xv1oh**: Moon Rabbit (MR), Irish Elk (MFR), Ice Cream Hermit Crab (R) | **unicornflower815**: Ram (MFR) |
-| 00:11 | **staceylo12**: Frost Fury (FR), Christmas Pudding Pup | **dnei30fast**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 |
-| 00:11 | **mayl_soft**: Purple Butterfly (N), Purple Butterfly, Pumpkin Friend (N) | **TrapitaAlexa**: Albino Monkey (FR) |
-| 00:11 | **lightskinbaddie4560**: Hamster (MR), Llama (NR), Arctic Dusk Dragon (NR), Pupcake (NR), Puffer Fish | **zombiifangs**: Peppermint Penguin (R) |
-| 00:11 | **Angel_cute1339**: Toy Poodle (MR), Ride-A-Pet Potion ×2 | **gwhosted66**: Sloth (MFR) |
-| 00:11 | **Ggtradaccount**: Arctic Fox (FR) | **fhis64**: Irish Water Spaniel (R) |
-| 00:06 | **Tomas_will18**: Admin Abuse Egg ×18 | **Browniebearxo**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 63,866 since 2023-09-16
 
