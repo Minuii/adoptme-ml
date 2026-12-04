@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 15:26 UTC by the scrape workflow._
+_Updated 2026-12-04 15:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 15:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 110,570 | 2026-12-04T15:25 |
-| elve | 24 | 126,712 | 2026-12-04T15:25 |
+| amvgg | 24 | 110,898 | 2026-12-04T15:30 |
+| elve | 24 | 126,803 | 2026-12-04T15:31 |
 
-## AMVGG completed trades: 107,707 total
+## AMVGG completed trades: 107,722 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 2,494 |
+| 2026-12-04 | 2,509 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 15:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:26 | **sonik_xlp**: Dragonfruit Fox ×3 | **blackaquamarine**: Ride-A-Pet Potion ×6 |
-| 15:26 | **Vluxbuy**: Yule Log Dog (NFR), Fly-A-Pet Potion ×2 | **kaas_kindjesss**: Tiny Wings |
-| 15:26 | **jeangot19**: Crystal Egg ×15 | **Lena228477**: Ride-A-Pet Potion |
-| 15:26 | **wragom_fikk**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion | **poplif15**: Kangaroo (FR) |
-| 15:26 | **M7XX2007**: Owl (FR), Frost Unicorn (NFR), Mr. Whiskerpips (MR) | **alimohamd00**: Frost Dragon (FR) |
-| 15:26 | **Snoxs545**: Parrot (FR), Turtle (R), Sugar Glider (F), Sugar Glider, Tio De Nadal (R), Midnight Dragon (FR), Frost Fury (FR), Dancing Dragon (FR), Pupcake (N), Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **alimohamd00**: Frost Dragon (FR) |
-| 15:26 | **LJH5747**: Cow (FR) | **jungkookmykookie4**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
-| 15:26 | **twlovrr**: Sea Slug (NFR), Tiny Wings | **mwchieou**: Turtle (NFR) |
-| 15:26 | **alipolinax**: Gila Monster ×4, Halloween Black Mummy Cat ×4, Halloween Blue Scorpion ×4, Hermit Crab ×2, Kaijunior ×4 | **polinalollipolly**: Ride-A-Pet Potion |
-| 15:26 | **Cosmo_syx**: Latte Kitsune (NFR) | **Lerunhi**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 |
-| 15:26 | **Keona_Zoy**: Pig (R) | **Cosmo_syx**: Ride-A-Pet Potion ×9 |
-| 15:26 | **yeetimaheadout7**: Bunny Swirl (MFR), Ghost Bunny (MFR), Tiny Wings ×2, Cake Friend (MR), Great Pyrenees (M), Gingerbread Reindeer (MR), 2022 Birthday Party Hat, 2022 Birthday Cake | **robloxnaomi3**: Haetae (FR), Spring Bunny Hood |
-| 15:26 | **regina_12z**: Cow (FR) | **zmija13**: Strawberry Shortcake Bat Dragon (FR) |
-| 15:26 | **0nnlyDani**: Angus Cow (MFR), Lavender Dragon | **getsdar**: Ride-A-Pet Potion ×3 |
-| 15:26 | **qwwx_ll**: 2022 Birthday Cake, Ride-A-Pet Potion | **UNLIMITET01**: Fairy Bat Dragon (F) |
+| 15:30 | **polina_bombGirl**: Lion (FR) | **ithGrts_tt**: Munchkin Cat (FR), Fly-A-Pet Potion |
+| 15:30 | **dollie_vx**: Strawberry Shortcake Bat Dragon (MFR) | **4qbxania**: Bush Elephant (MFR), Unicorn Horn, Munchkin Cat (MFR), Ice Cream Cone Hat |
+| 15:30 | **is_Hector**: Pet Handler Pro Certificate, Unicorn (R) | **VvK1e**: Ride-A-Pet Potion ×3 |
+| 15:30 | **millka11111111**: Fly-A-Pet Potion ×5, Pet Handler Pro Certificate, Ride-A-Pet Potion ×12 | **lovelyenvelopesz**: Turtle (FR) |
+| 15:30 | **marchthenewest**: Frostbite Bear, Fly-A-Pet Potion | **0_0ship21**: Haetyphoon ×3 |
+| 15:30 | **deathhrosee**: Unicorn ×2 | **you35o**: Dango Penguins |
+| 15:30 | **thepootypooty**: Paint Sealer ×13 | **MHowlrock523**: Ride-A-Pet Potion |
+| 15:30 | **is_Hector**: Turtle (FR), Pig (R), Fly-A-Pet Potion, Pet Handler Pro Certificate ×2, Ride-A-Pet Potion | **melynagamer3**: Mini Pig (FR) |
+| 15:30 | **Sigmas_babygirl**: Munchkin Cat (R) | **raeshiia**: Tiny Wings |
+| 15:30 | **h3artsform3_Jul3s**: Panda (MFR), Spring Bunny Feet | **wx8zqxx**: Sushi Penguin (M) |
+| 15:30 | **adoptmel781**: Ride-A-Pet Potion | **lovealleycats**: Magic House Door |
+| 15:30 | **picucurt123456**: Dragonfruit Fox ×4 | **samuelcrak265**: Reindeer (FR), Fallow Deer (R) |
+| 15:30 | **Lillyjoanne123**: Ring-Tailed Lemur | **Itwillworkouttrust1**: Haetyphoon |
+| 15:30 | **wxhappy**: Pain au Chat ×5 | **kaow_1901**: Ride-A-Pet Potion |
+| 15:30 | **Fox_Amira1**: Ride-A-Pet Potion, Granny Wolf (N), Parakeet (N), 2026 Birthday Butterfly (N) | **Kyza_222222223**: Naga Dragon (FR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
