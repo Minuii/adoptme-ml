@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 19:41 UTC by the scrape workflow._
+_Updated 2026-12-04 19:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 19:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 127,484 | 2026-12-04T19:41 |
-| elve | 24 | 141,705 | 2026-12-04T19:40 |
+| amvgg | 24 | 127,740 | 2026-12-04T19:45 |
+| elve | 24 | 141,756 | 2026-12-04T19:46 |
 
-## AMVGG completed trades: 108,812 total
+## AMVGG completed trades: 108,825 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 3,599 |
+| 2026-12-04 | 3,612 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 19:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 19:45 | **Blazemaster12345667**: Strawberry Shortcake Bat Dragon (NFR), Cabbit (R), Cabbit | **OMGITSMACKENZIE6**: Owl (FR) |
+| 19:45 | **GetCursedMwah**: Ocelot, Ms. Muffet, Gold Mahi Mahi, Orangutan, Cat, Ant | **karla_qq**: Paint Sealer |
+| 19:45 | **mamabirdkiller**: Cow (NFR) | **mym1s11**: Turtle (FR) ×2 |
+| 19:45 | **arwatiso**: Cow, Elephant (R), Ride-A-Pet Potion ×3 | **rachel1707vp**: Dalmatian (FR) |
+| 19:45 | **mamabirdkiller**: Lion Cub (MFR) | **Farki085**: Peppermint Penguin (R), Cow (FR), Elephant (FR), Crocodile (R), Shark Puppy (FR) |
+| 19:45 | **arwatiso**: Count Slothula ×2, Tulip Stroller, Swan Stroller | **nisudh**: Ride-A-Pet Potion |
+| 19:45 | **RILEYxXcutegamer**: Evil Unicorn (FR), Mermicorn (NR), Rainbow Maker, Werewolf (NFR), Cow (FR), Peppermint Penguin (R), Mermicorn (FR), Turtle (FR), Werewolf (R), Ghost Bunny (MFR), Halloween White Ghost Dragon (NFR), Crocodile (FR), Tiny Wings, Owlbear, Brown Springer Spaniel (N), Fly-A-Pet Potion ×2, Dango Penguins | **akzoad**: Owl (NFR) |
+| 19:45 | **arwatiso**: Admin Vision Glasses, Elf Hat, Fly-A-Pet Potion, Ride-A-Pet Potion ×10 | **cami_97625**: Elephant (R) |
+| 19:45 | **xxxxproxxxx5500**: Dragonfruit Fox | **quesidella**: Reindeer (FR) |
+| 19:45 | **lolo247243**: Candicorn (R) | **lili270811**: Ride-A-Pet Potion ×13, Fly-A-Pet Potion |
+| 19:45 | **desirevic**: Giraffe, Frost Dragon, Parrot, Ride-A-Pet Potion, Fly-A-Pet Potion | **misswoodhouseyear1**: Bat Dragon |
+| 19:45 | **lolo247243**: Ride-A-Pet Potion ×6, Unicorn Ducky (N) | **maliah798**: Turkey (R), Rhino (R), Shiba Inu (NFR), Hippogriff (FR), Hippogriff |
+| 19:45 | **Straightxvibezz**: Ballet Swan, Swan, Dango Penguins, Chocolate Dutch Guinea Pig, Sheeeeep (R), Cheetah, Blue Cat Ear Headphones, Kiwi Kiwi, Leopard Shark, Ride-A-Pet Potion ×5 | **SELLERMM2STARPETS**: Turtle |
 | 19:41 | **St4r1890241**: Crimson Cape (M) ×2, Froggy Stroller ×2 | **LYIZA_1976**: Pet Handler Pro Certificate |
 | 19:41 | **alina39482**: Ride-A-Pet Potion ×2 | **Dan_g259**: Dire Wolf (M) |
-| 19:41 | **PixiePawsTrade**: Dragonfruit Fox | **waruKosh**: Ride-A-Pet Potion ×2 |
-| 19:41 | **FrostyLife8382**: Fly-A-Pet Potion | **sakurasun228**: Skelicorn (M) |
-| 19:41 | **Gabri3lRock3tBuild3r**: Wolf (N), Chick, Therapy Dog | **hunniieebunn**: Fly-A-Pet Potion |
-| 19:41 | **Minita_Enanita0**: Cracked Egg ×18 | **12M060**: Eggnog Hare |
-| 19:41 | **Vxentrix**: Kiwi Kiwi ×3 | **BANNYflacka34**: Pet Handler Pro Certificate |
-| 19:41 | **FadedG_G**: Munchkin Cat (FR), Moon Rabbit, Ghostly Cat (N) | **iiNaomi_YTBR**: Alley Cat (NFR) |
-| 19:41 | **XxhoneylunaxXx**: Chihuahua (M) | **Lpoopbxhe**: Copycat, Ride-A-Pet Potion ×2 |
-| 19:41 | **fatnekoi**: Pain au Chat ×9 | **iiNaomi_YTBR**: Gemstone Egg ×3 |
-| 19:41 | **BigM4k67**: Cryptid (FR), Ride-A-Pet Potion | **MAKS_TOKS2**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Cow (FR), Dragonfruit Fox, Fly-A-Pet Potion ×3 |
-| 19:41 | **XxwizzizxX**: Jellyfish (R) | **cutecookylover**: Ride-A-Pet Potion ×11 |
-| 19:41 | **xiparo**: Pain au Chat ×14 | **v4niiela**: Fly-A-Pet Potion ×2 |
-| 19:41 | **naganusantara11**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **yeetimaheadout7**: Flash Weasel |
-| 19:41 | **bolzani001111**: Strawberry Tortle ×2, Haetyphoon | **g_mamiqwert**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
