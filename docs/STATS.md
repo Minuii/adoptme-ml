@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 20:41 UTC by the scrape workflow._
+_Updated 2026-12-04 20:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 20:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 130,988 | 2026-12-04T20:41 |
-| elve | 24 | 144,966 | 2026-12-04T20:40 |
+| amvgg | 24 | 131,250 | 2026-12-04T20:45 |
+| elve | 24 | 145,045 | 2026-12-04T20:46 |
 
-## AMVGG completed trades: 109,079 total
+## AMVGG completed trades: 109,081 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 3,866 |
+| 2026-12-04 | 3,868 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,6 +39,8 @@ _Updated 2026-12-04 20:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 20:45 | **Kozinak_k**: Kangaroo (NFR), Goose (R), Siamese Cat (FR), Siamese Cat (R) | **fefepandapro**: Cryptid (FR) |
+| 20:45 | **opply_pop**: Tortoiseshell Guinea Pig (NFR), Bush Elephant (NFR), Jousting Horse (NFR), Strawberry Tortle (FR) | **bunniteacuparty**: Peppermint Penguin (NFR) |
 | 20:41 | **Pink_BananBean**: Ride-A-Pet Potion ×2 | **BLACK_LK11**: Black Scooter |
 | 20:41 | **Mnenormalno_0**: Ride-A-Pet Potion | **putridiecro**: Halloween Slime Mega Neon Paint, Humbug (N) |
 | 20:41 | **Elmasinsano_392**: Dango Penguins (N) | **No_puede19**: Dragonfruit Fox (N) |
@@ -52,8 +54,6 @@ _Updated 2026-12-04 20:41 UTC by the scrape workflow._
 | 20:41 | **grijfe8r**: Yellow Butterfly (MR) | **kiborg_ubiytsa16**: Ride-A-Pet Potion ×2, Pupcicle ×2 |
 | 20:41 | **kelixnz**: Bee | **peepyplops**: Retired Egg ×18 |
 | 20:41 | **kelixnz**: Narwhal | **chainedinchina**: Fairytale Egg ×18 |
-| 20:41 | **kelixnz**: Clementine Owl | **milashka9869**: Royal Egg ×18 |
-| 20:41 | **Mrs_No0bss**: Jellyfish (MFR), Aestus (MFR) | **MICROCELE6BRITY**: Werewolf (MFR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
