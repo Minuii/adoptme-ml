@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 05:41 UTC by the scrape workflow._
+_Updated 2026-12-04 05:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 05:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 82,134 | 2026-12-04T05:41 |
-| elve | 24 | 95,501 | 2026-12-04T05:40 |
+| amvgg | 24 | 82,292 | 2026-12-04T05:45 |
+| elve | 24 | 95,563 | 2026-12-04T05:46 |
 
-## AMVGG completed trades: 105,963 total
+## AMVGG completed trades: 105,967 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 750 |
+| 2026-12-04 | 754 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,6 +39,10 @@ _Updated 2026-12-04 05:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:45 | **MarOsoYTortuga**: Groundhog | **OBV1JUL7**: Toyshop House |
+| 05:45 | **wx8zqxx**: Chihuahua (M) ×3, 2022 Birthday Party Hat, Hamster (MFR) | **xClouxyi**: Alley Cat (MFR) |
+| 05:45 | **wskdaks**: Frost Dragon (FR), Fly-A-Pet Potion ×8, Ride-A-Pet Potion | **AsianIceCold**: Owl (FR), Mini Pig (FR), Mini Pig (R) |
+| 05:45 | **gifghgdy0**: Brown Bear (NFR) | **dababis35**: Purrowl (M), Partridge (M), Winter Doe (M), Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 05:36 | **robloxer_3614**: Turtle (FR), Munchkin Cat (R), Fossil Egg | **Amvgg_2357**: Head Chef, Lion Cub, Leopard Shark, Fly-A-Pet Potion, Goat (R), Shark Puppy, Great Pyrenees (N) |
 | 05:36 | **Guttedpanzer**: Copycat (N), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Sneak Weasel (M), Starfish (N), Pupcicle, Pandaguin Glooptodog (N), Little Lamb (N) | **TANSKlN**: Fairy Bat Dragon |
 | 05:36 | **cattastic12321**: Velocirooster (MFR), Rain Cloud Hat | **mimi143451**: Puffin (MFR), Strawberry Tortle, Husky, Fly-A-Pet Potion, Cobra (FR) |
@@ -50,10 +54,6 @@ _Updated 2026-12-04 05:41 UTC by the scrape workflow._
 | 05:36 | **Sunflower_Play235**: Munchkin Cat, Dango Penguins | **Heartqueenlalalala**: Crocodile |
 | 05:36 | **ItssLizz00**: Arctic Reindeer (MFR), Hedgehog (NFR), Candicorn (MFR), Winged Tiger (MFR), Dango Penguins (M), Ice Cream Hermit Crab (MFR), Dragonfruit Fox (MFR), Snow Monkey (MFR), Ram (MFR), Kiwi (MR) | **lolobarakat1033**: Crow (MFR) |
 | 05:36 | **caroesel**: Werewolf (MFR), French Bulldog (MFR) | **lolobarakat1033**: Owl (FR) |
-| 05:36 | **crnzqn**: Crow (MFR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Arctic Fox (FR) | **lolobarakat1033**: Shadow Dragon (NFR) |
-| 05:36 | **bayroncol**: Velocirooster (R), Ballet Swan (R), Jester Dragon, Snow Monkey, Majestic Pony, Ride-A-Pet Potion ×3, Spring Bunny Hood, Chef Hat | **shwriiimp**: Tortuga de la Isla (NFR) |
-| 05:30 | **Desired_Nightmare**: Paint Sealer ×14 | **myuserisen1ove**: Zombie Wolf |
-| 05:30 | **100PercentWinRateHax**: Ride-A-Pet Potion ×5 | **LovingZayn23**: Haetyphoon |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
