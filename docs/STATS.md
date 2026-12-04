@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 01:41 UTC by the scrape workflow._
+_Updated 2026-12-04 01:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 01:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 72,100 | 2026-12-04T01:41 |
-| elve | 24 | 83,366 | 2026-12-04T01:40 |
+| amvgg | 24 | 72,295 | 2026-12-04T01:45 |
+| elve | 24 | 83,431 | 2026-12-04T01:45 |
 
-## AMVGG completed trades: 105,450 total
+## AMVGG completed trades: 105,469 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 237 |
+| 2026-12-04 | 256 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 01:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:41 | **KanskjeMatilde**: Ribcage Carriage | **wrawixx**: Ride-A-Pet Potion |
-| 01:41 | **0kHailie**: Raccoon (N), Squid (R) | **hyejinixx_5**: Tarsier, Count Slothula, Catte |
-| 01:41 | **Yasaas13**: Goose (NFR), Spring Bunny Nose | **powerof_theM**: Goose (FR), Alpaca (FR), Sugar Glider (FR) |
-| 01:41 | **angexIIaa**: Admin Abuse Egg ×13 | **robloxiana_79943**: Bolt (M), Blue Butterfly |
-| 01:41 | **akhikic**: Giant Panda (R) | **Kota_soka**: Siamese Cat (MFR) |
-| 01:41 | **IsraaxD007**: Frost Dragon (FR), Turtle (NFR), Rain Cloud Hat | **salman_SAD123**: Parrot (FR) ×2, Fly-A-Pet Potion |
-| 01:41 | **lolololol_maxarooroo**: Velocirooster (MFR), Rain Cloud Hat | **cattastic12321**: Haetyphoon (MFR) |
-| 01:41 | **Moqqiz**: Rain Cloud Hat | **kaylamicmi**: Flash Weasel ×3 |
-| 01:41 | **nelll1e**: Silverback Gorilla | **Aisyzxu**: Matcha Cat |
-| 01:41 | **bloodymedsss**: Cabbit (R), Sugar Glider (R), Border Collie | **Hxunted_lv**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
-| 01:41 | **bolzani001111**: Dragonfruit Fox ×4 | **werreriss0**: Ride-A-Pet Potion ×8 |
-| 01:41 | **canvrilita2**: Purrowl | **ipol_lpd**: Bison |
-| 01:41 | **wxhappy**: Kiwi Kiwi ×4 | **Moondolllescent7**: Fly-A-Pet Potion |
-| 01:41 | **ataraksuu**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Chihuahua | **Moondolllescent7**: Matcha Cat |
-| 01:41 | **starswirl_64**: Ride-A-Pet Potion | **CoastLune**: Crystal Egg ×18 |
+| 01:45 | **Bpdans**: Paint Sealer ×16 | **omeIody**: Ride-A-Pet Potion |
+| 01:45 | **Elwanizk**: Hooray, Pain au Chat, Chihuahua | **coleenplays234**: Ride-A-Pet Potion |
+| 01:45 | **ehheheeehehehejeejej**: Frost Unicorn (MFR), Aurora Fox (MFR) | **elchris2008**: Frost Dragon (FR) |
+| 01:45 | **ShxlyyXR**: Ride-A-Pet Potion, Gingerbread Mansion | **Janewillnever**: Pet Handler Pro Certificate |
+| 01:45 | **aveilqaa**: Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR) | **bloodymedsss**: Halo, Tiny Wings, 2022 Birthday Cake |
+| 01:45 | **2025adoptmepetsuwu**: Red Squirrel (MFR), Capybara (MFR) | **RREN_XOXO**: Golden Chow-Chow (MFR) |
+| 01:45 | **hakunaMathea32**: Sushi Penguin (MFR), Great Pyrenees (MFR), Cherry-On-Top, Glacier Kitsune (NFR), Ride-A-Pet Potion, Unicorn | **Daisy60576**: Copycat (MFR) |
+| 01:45 | **incisingg**: Mini Pig (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **mi5ty_y**: 2022 Birthday Party Hat, Turtle (FR) |
+| 01:45 | **princess_pizzanice**: Pupcicle ×2 | **Janewillnever**: Ride-A-Pet Potion |
+| 01:45 | **narmeowmeow**: Candicorn, Ride-A-Pet Potion ×2, Bunny Swirl, S'mores Raccoon, Pupcicle, Amami Rabbit, Pink Heart Glasses, Puppeteer Hand, Shetland Pony Light Brown, Easter Bunny, Admin Abuse Egg ×6, Royal Fairytale Egg | **tonyyy133378**: Fairy Bat Dragon (R) |
+| 01:45 | **JONZAL_HUMAN**: Evil Unicorn (FR), Octopus (NR), Great Pyrenees (N), Red Squirrel (FR) | **imLiahh**: Golden Gift ×5 |
+| 01:45 | **yeetimaheadout7**: Haetyphoon ×5, Fly-A-Pet Potion, Ride-A-Pet Potion | **menacegrl**: Chocolate Dutch Guinea Pig (MFR) |
+| 01:45 | **AndresPatato**: Paint Sealer ×14 | **no_xwifi1**: Ride-A-Pet Potion |
+| 01:45 | **monibadoobee**: Bat Dragon (NFR) | **daniaqat2010**: Balloon Unicorn (MFR) |
+| 01:45 | **elproXD_7v7**: Pain au Chat ×15 | **XiuLi1234**: Pet Handler Pro Certificate ×2 |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
