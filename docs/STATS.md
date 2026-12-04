@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 17:31 UTC by the scrape workflow._
+_Updated 2026-12-04 17:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 17:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 119,018 | 2026-12-04T17:30 |
-| elve | 24 | 133,890 | 2026-12-04T17:31 |
+| amvgg | 24 | 119,694 | 2026-12-04T17:41 |
+| elve | 24 | 134,778 | 2026-12-04T17:40 |
 
-## AMVGG completed trades: 108,266 total
+## AMVGG completed trades: 108,297 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 3,053 |
+| 2026-12-04 | 3,084 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 17:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:30 | **oh_eql**: Fly-A-Pet Potion ×3, Purrowl (R), Ratatoskr (N) | **Polina0_queen9**: Silly Duck (NR) |
-| 17:30 | **sadlostbunnie**: Kiwi Kiwi ×2 | **Krevetka1057**: Ride-A-Pet Potion |
-| 17:30 | **jellyfish1248396**: Tio De Nadal (MFR) | **ArdaEOYT**: Diamond Butterfly (NFR), Aussie Egg, Copycat |
-| 17:30 | **Yumi_Rose8**: Fly-A-Pet Potion ×2 | **mile38051**: Lava Dragon (FR) |
-| 17:30 | **Moqqiz**: Cow (NFR), Goose (FR) | **ScarsTacet**: Peppermint Penguin (FR), Peppermint Penguin (R), Mini Pig (R), Fly-A-Pet Potion, Retired Egg ×14 |
-| 17:30 | **ugor1985**: Parrot (FR) | **o0Alpaka0o**: Evil Unicorn (FR), Goose (FR), Fairy Bat Dragon (FR), Alley Cat (R) |
-| 17:30 | **KnifeonKeys**: Siamese Cat (N), Copycat, Jester Dragon (FR), Haetyphoon | **no_name12345654321**: Hedgehog (FR) |
-| 17:30 | **CMETANKA_H24**: Admin Vision Glasses | **missdashalike2007**: Fly-A-Pet Potion |
-| 17:30 | **stasplay9074**: Fly-A-Pet Potion ×4 | **xFloerviex**: Pig |
-| 17:30 | **kI_Iaxx**: Unicorn (NFR) | **slip_1010**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 17:30 | **mimi5618**: Ride-A-Pet Potion | **xXEth4n_666Xx**: Mermaid Mansion |
-| 17:30 | **Dashah_2**: Polar Bear, Gemstone Egg | **mitsuri_w5**: Fly-A-Pet Potion ×2 |
-| 17:30 | **kaibodydump**: Mermicorn (NFR), Nessie (MFR), Alpaca (MFR), Alpaca (FR), Happy Clam (MFR), Fly-A-Pet Potion ×2, Peppermint Penguin (NFR), Polar Bear (MFR), Unicorn Backpack | **minilifealu**: Bat Dragon (FR) |
-| 17:30 | **Shadx_1553**: Owl (FR), Ride-A-Pet Potion | **baby009YT**: Grim Dragon (MFR) |
-| 17:30 | **san_b116**: Haetae (R), Siamese Cat (NFR), Cow (FR), Frostbite Bear (R), Sakura Spirit (FR), Cow, Frostbite Bear | **WhiteJackk4**: Frost Dragon (FR) |
+| 17:41 | **JustMeYito**: 2022 Birthday Cupcake Shoes, Unicorn Horn, Ice Cream Cone Hat | **boundedmoney**: Amami Rabbit (MFR), Moon Rabbit (MR), French Bulldog (MFR), Ride-A-Pet Potion |
+| 17:41 | **amvgtrading1232**: Crow (FR) ×2, Evil Unicorn (FR), Chocolate Chip Bat Dragon (FR) | **Shadx_1553**: Alpaca (MFR) |
+| 17:41 | **ishibana0967**: Kangaroo (FR), Ride-A-Pet Potion ×11 | **EthanNovaZoom2024**: Alpaca (R) |
+| 17:41 | **vivvlly**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Adopt_LAFI**: Copycat |
+| 17:41 | **Zaraza_Kahtan1**: Albino Bat, Cattuccino | **so_imJoys**: Purrowl (N) |
+| 17:41 | **Mar_2os**: Fairy Bat Dragon (FR), Christmas Pudding Pup (R), Ranger Beaver (N) | **Artofwar_Darkxwolf17**: Turtle (R), Ice Cream Cone Hat |
+| 17:41 | **parrot_carrotys**: Siamese Cat ×2 | **maxioro_135**: Arctic Reindeer (FR) |
+| 17:41 | **LvxlyCloudz**: Strawberry Shortcake Bat Dragon (FR), Goth Shoes | **lockefoo**: Flash Weasel ×8 |
+| 17:41 | **winis3003**: Cerberus (MFR) | **cami_97625**: Cherry-On-Top, Fly-A-Pet Potion |
+| 17:41 | **bolzani001111**: Flash Weasel ×4 | **LvxlyCloudz**: Kangaroo (FR) |
+| 17:41 | **Basikdead**: Gemstone Egg, Chihuahua ×2, Water Rabbit, Robin, Swordfish (N) | **vvaryaa58AaS**: Fly-A-Pet Potion |
+| 17:41 | **loafactory**: Sunglider (MR), Skelicorn (MFR) | **xXNarynaryXx**: Tiny Wings |
+| 17:41 | **herhhccl**: Fly-A-Pet Potion ×9, Frost Fury (NFR), Ride-A-Pet Potion ×4 | **regina_12z**: Strawberry Shortcake Bat Dragon (FR) |
+| 17:41 | **NokadotakAU3U**: Mecha Meow (NR) | **prettvlie**: Mecha Meow (N) |
+| 17:41 | **Doshi_Wtapkax**: Peppermint Penguin (R) | **thhtnnv**: Siamese Cat (FR), Aussie Egg ×2 |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
