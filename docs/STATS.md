@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-03 23:56 UTC by the scrape workflow._
+_Updated 2026-12-04 00:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,13 +13,14 @@ _Updated 2026-12-03 23:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 23 | 138,298 | 2026-12-03T23:55 |
-| elve | 23 | 158,646 | 2026-12-03T23:55 |
+| amvgg | 24 | 67,706 | 2026-12-04T00:00 |
+| elve | 24 | 78,159 | 2026-12-04T00:01 |
 
-## AMVGG completed trades: 105,213 total
+## AMVGG completed trades: 105,243 total
 
 | Day (UTC) | Trades |
 |---|---|
+| 2026-12-04 | 30 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -33,27 +34,26 @@ _Updated 2026-12-03 23:56 UTC by the scrape workflow._
 | 2026-11-23 | 4,425 |
 | 2026-11-22 | 5,929 |
 | 2026-11-21 | 5,509 |
-| 2026-11-20 | 4,106 |
 
 ### Latest 15
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:55 | **chickennugget97511**: Ride-A-Pet Potion | **BALLERINA_EMI**: Paint Sealer ×18 |
-| 23:55 | **Iussier**: Cow (FR), Cabbit (FR), Werewolf | **Dddfhjnk**: Hedgehog (FR) |
-| 23:55 | **quesidella**: Balloon Unicorn (FR) | **IconsChew**: Hare (MFR), Alley Cat (MFR), Brown Bear (MFR), Ice Cream Cone Hat, Royal Palace Spaniel (MR) |
-| 23:55 | **EuSuntArisBro**: Phantom Dragon (NFR), Haetyphoon | **AltAccountForAmvgg**: Fairy Bat Dragon (FR) |
-| 23:55 | **dnei30fast**: Ride-A-Pet Potion | **BravePanda4432**: Crystal Egg ×18 |
-| 23:55 | **bolzani001111**: Dragonfruit Fox ×18 | **remona223**: Fly-A-Pet Potion ×18 |
-| 23:55 | **nikysha009**: Werewolf (R), Arctic Fox (FR), Ride-A-Pet Potion | **Itz_CoffeeMochi**: Sugar Glider (FR) |
-| 23:55 | **fwthaclout**: Giraffe (FR), Turtle (FR), Ride-A-Pet Potion ×3 | **missy_Artz**: Frost Dragon (FR), Crow (FR) |
-| 23:51 | **GTXZR9_z**: Turtle (NFR), Kangaroo (NFR), Kangaroo (FR) ×3, Turtle (FR), Ride-A-Pet Potion | **op_con0**: Parrot (FR) |
-| 23:51 | **sinskin99**: Crow | **disapp6ar**: Crow (FR), Ride-A-Pet Potion |
-| 23:51 | **LiekeLuvsWillow**: Cow | **dasharrrka**: Ride-A-Pet Potion ×11, Fly-A-Pet Potion ×3, Unicorn (MFR), Pet Handler Pro Certificate |
-| 23:51 | **mk1qez**: Rain Cloud Hat, Ride-A-Pet Potion | **Night_Shadow0912**: Glormy Leo (N) |
-| 23:51 | **AzamatR11**: Fly-A-Pet Potion ×2, Stray Cat Dragon, Dragonfly, Granny Wolf (N) | **xisaa_sr**: Unicorn ×4 |
-| 23:51 | **adoptrade12**: Fly-A-Pet Potion ×5 | **AIexPIaysRBX**: Axolotl (NFR), Dodo (NFR) |
-| 23:51 | **raeshiia**: Ride-A-Pet Potion ×15 | **LiekeLuvsWillow**: Candicorn (R) |
+| 00:00 | **LiekeLuvsWillow**: Golden Unicorn (MFR) | **kaylamicmi**: Ride-A-Pet Potion ×4 |
+| 00:00 | **Kristi111l**: Balloon Unicorn (FR), African Wild Dog, Peppermint Penguin (R), Candyfloss Chick, Tree Kangaroo (NFR), Pet Handler Pro Certificate | **missy_Artz**: Giraffe (FR) |
+| 00:00 | **ixclvoudy**: Chocolate Chip Bat Dragon (FR) | **D7za1**: Turtle (FR), Pink Cat (FR) |
+| 00:00 | **piepie_243**: Unicorn Horn, Fly-A-Pet Potion ×8, Ride-A-Pet Potion | **Balbiii_Vb**: Chocolate Chip Bat Dragon (F) |
+| 00:00 | **zuczeknaobiad**: Cryptid (FR), Cow, Strawberry Shortcake Bat Dragon, Cabbit, Siamese Cat | **adrianepastelito**: Owl (FR) |
+| 00:00 | **XxDxngerous_WishesxX**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion | **Fan_deJennaO**: Cheetah (NFR) |
+| 00:00 | **is_Hector**: Cabbit (R), Ride-A-Pet Potion ×2, T-Rex, Corn Doggo, Cerberus (FR) | **harpsealpaws**: Chocolate Chip Bat Dragon (FR) |
+| 00:00 | **elproXD_7v7**: Pain au Chat ×18 | **Chikity19**: Ride-A-Pet Potion ×5 |
+| 00:00 | **BravePanda4432**: Crystal Egg ×18 | **euphsenie**: Ride-A-Pet Potion |
+| 00:00 | **obvironie**: Blazing Lion (FR), Cow (FR) | **demogigogi**: Haetae (FR), Turtle (FR) |
+| 00:00 | **Mr_flower3**: Alley Cat (MFR), Ice Cream Cone Hat | **ugor1985**: Hare (MFR), Pancake Stack |
+| 00:00 | **vcxitb_new**: Bat Dragon (MFR), Winged Tiger (MFR), Haetae (FR) | **C4TSARECUTEEEE**: Giant Panda (MFR), African Wild Dog (MFR), Balloon Unicorn (MFR) |
+| 00:00 | **cami160313**: White Chef Hat | **Elouisepanda**: Rain Hat |
+| 00:00 | **Aliceinw0nderland_33**: Ride-A-Pet Potion ×2 | **Lida_UO**: Stitches (M) |
+| 00:00 | **MILITH_2**: Pupcicle | **fries2like**: Flower Power Duckling |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
