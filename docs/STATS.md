@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 04:41 UTC by the scrape workflow._
+_Updated 2026-12-04 04:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 04:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 79,732 | 2026-12-04T04:40 |
-| elve | 24 | 92,497 | 2026-12-04T04:40 |
+| amvgg | 24 | 79,931 | 2026-12-04T04:45 |
+| elve | 24 | 92,544 | 2026-12-04T04:46 |
 
-## AMVGG completed trades: 105,846 total
+## AMVGG completed trades: 105,860 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 633 |
+| 2026-12-04 | 647 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 04:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:45 | **xezviii**: Chocolate Chip Bat Dragon (MFR), Halo, Tiny Wings | **nikiph9w**: Alpaca (MFR) |
+| 04:45 | **Marilynbrandt662**: Dango Penguins (MFR), Arctic Dusk Dragon (M), Puffin (MFR), Hive Backpack, Frostbite Bear ×2 | **Siraj6118**: Frost Dragon (FR) |
+| 04:45 | **mvikasaa**: Frost Dragon (FR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **deathhrosee**: Parrot (FR), Cow (FR), Goose ×2, Candicorn (R) |
+| 04:45 | **Dvsphxria**: Christmas Pudding Pup, Owlbear, Haetyphoon, Ride-A-Pet Potion ×8 | **wjredmind**: Fairy Bat Dragon |
+| 04:45 | **0kHailie**: Kappakid, Penguin | **9Bunny6498**: Pain au Chat |
+| 04:45 | **0kHailie**: Red Squirrel | **9Bunny6498**: Pain au Chat ×2 |
+| 04:45 | **Chikity19**: Pain au Chat (M) | **9Bunny6498**: Pain au Chat ×18 |
+| 04:45 | **Chikity19**: 2022 Birthday Party Horn, Fly-A-Pet Potion | **Iuvsxc**: Karate Gorilla (MFR) |
+| 04:45 | **LovingZayn23**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion, King Bee | **NerdeoKy**: Haetyphoon |
+| 04:45 | **mambysx**: Ride-A-Pet Potion | **Ems090311**: Angus Cow (M), White Choccybunny (M) |
+| 04:45 | **Anelchik_i**: Frost Unicorn (MFR), Fly-A-Pet Potion | **TANSKlN**: Fairy Bat Dragon (MFR), Turtle (FR) |
+| 04:45 | **GenePool0808**: Cabbit (R) | **Pancakes7240**: Unicorn Horn, Goat, Ride-A-Pet Potion ×2 |
+| 04:45 | **Bellawithbes32**: Jousting Horse (MFR), Turtle (FR), Lava Dragon (NFR), Pancake Stack, Fly-A-Pet Potion | **Backupdoinky**: Evil Unicorn (FR) |
+| 04:45 | **Zuffsa12**: Alpaca (R), Fly-A-Pet Potion | **rainthatxx**: Cow (FR) |
 | 04:40 | **xXDestroyerCatXx**: Fairy Bat Dragon (MFR), Dalmatian (FR), Cow (FR), Gingerbread Mouse (MFR), Rice Cake Rabbit (MFR) | **Siraj6118**: Frost Dragon (FR) |
-| 04:40 | **XBoba_FruitX**: Toyshop House | **Flo_tine**: Halo |
-| 04:40 | **kaien12322**: Strawberry Shortcake Bat Dragon (FR), Count Slothula | **ydoch1213**: Fairy Bat Dragon (FR), Jellyfish (FR), Pretty Pony (NR) |
-| 04:40 | **michaellynch2002**: Ride-A-Pet Potion ×6 | **mimirules21**: Frost Fury (FR) |
-| 04:40 | **TanK_Uw0O**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Pig (FR) | **rainthatxx**: Hedgehog (FR) |
-| 04:40 | **Rin_ItoshiWGamer**: African Wild Dog (FR), Dalmatian (FR), Arctic Reindeer (FR), Pig (R), Lion Cub (FR) | **giraffe3815**: Frost Dragon (FR), Orca (M) |
-| 04:40 | **harpsealpaws**: Moose Calf (MR) | **AMELIESFABXO**: Llama (MFR), Binturong (MFR) |
-| 04:40 | **Lda280**: Munchkin Cat (NFR) | **n1qsh**: Moon Rabbit (MFR), Rain Cloud Hat, Ride-A-Pet Potion ×2 |
-| 04:40 | **Asiz0994**: Ride-A-Pet Potion | **El_t1ntero**: Pupcicle, Count Slothula |
-| 04:40 | **deandrapisang**: Border Collie (R), Chihuahua ×2 | **Lda280**: Spring Bunny Hood ×2, Spring Bunny Nose, Spring Bunny Feet ×2 |
-| 04:40 | **Ashley_roblooxplays**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion | **vivicacke17**: Cow (FR) |
-| 04:40 | **BUS5ED**: Fly-A-Pet Potion | **iiLxy_MoonStxr**: Golden Dragon (FR), Poodle (NR), Gorilla (R), Rabbit (R) |
-| 04:40 | **veilcryn**: Cow (FR) ×4, Rain Cloud Hat ×3, Candicorn (FR), Spring Bunny Hood, Ride-A-Pet Potion ×3 | **endgame0551**: Owl (FR) |
-| 04:40 | **raccoonybaloony**: Crystal Egg ×15 | **tyjei736**: Ride-A-Pet Potion |
-| 04:40 | **x30lyxkt**: Ride-A-Pet Potion, Kitty Biscuit | **the3reveng**: Frog (NR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
