@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 07:25 UTC by the scrape workflow._
+_Updated 2026-12-04 07:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 07:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 86,402 | 2026-12-04T07:25 |
-| elve | 24 | 100,706 | 2026-12-04T07:25 |
+| amvgg | 24 | 86,603 | 2026-12-04T07:30 |
+| elve | 24 | 100,753 | 2026-12-04T07:31 |
 
-## AMVGG completed trades: 106,181 total
+## AMVGG completed trades: 106,195 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 968 |
+| 2026-12-04 | 982 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 07:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:30 | **woofwizz**: Christmas Pudding Pup (MFR), Spring Bunny Nose | **maybenanaosaki**: Strawberry Shortcake Bat Dragon (NFR) |
+| 07:30 | **millka11111111**: Golden Dragon (FR), Dragon, Admin Abuse Box ×7 | **LovingZayn23**: Ride-A-Pet Potion |
+| 07:30 | **AutoTradeCommission**: Hot Doggo (R), Ride-A-Pet Potion | **dr1foreman**: Cow (FR), Moose Calf |
+| 07:30 | **dababis35**: Winter 2024 Sticker Pack ×18 | **AlexIsPrettyCutie**: Chihuahua ×2 |
+| 07:30 | **fefepandapro**: Peppermint Penguin (NFR) | **Ari_Blays**: Cryptid (FR) |
+| 07:30 | **anaataccia**: Turtle (FR), Ride-A-Pet Potion ×3 | **Midwak_CECRET**: Sugar Glider (FR) |
+| 07:30 | **bolzani001111**: Haetyphoon ×9 | **nastaxyilox**: Strawberry Shortcake Bat Dragon (FR) |
+| 07:30 | **1lydanielcaesar**: Strawberry Shortcake Bat Dragon (FR), Arctic Reindeer (R), Shark Puppy (R) | **0mimiberry**: Orchid Butterfly |
+| 07:30 | **LoveMeganFromKatseye**: Flamingo (FR), Candicorn (FR), Spring Bunny Hood, Pancake Stack, Fly-A-Pet Potion ×3 | **Awertea17**: Siamese Cat (NFR) |
+| 07:30 | **adoptmel781**: 2022 Birthday Cake | **6arixia**: Red Dutch Guinea Pig (NFR), Spring Bunny Hood |
+| 07:30 | **xiparo**: Pain au Chat ×8 | **klee3616**: Fly-A-Pet Potion |
+| 07:30 | **BUS5ED**: Ride-A-Pet Potion, Candy Corn Hat | **kirrill112233**: Halloween White Skeleton Dog (R), Hamster (R) |
+| 07:30 | **JuniorGok**: Cupid Dragon (R), Tortuga de la Isla (F), Christmas Pudding Pup | **shwriiimp**: Kangaroo (FR) |
+| 07:30 | **angelicvvx**: Christmas Pudding House | **Bl00dySku11y**: Dire Wolf |
 | 07:25 | **oksana3y**: Poodle (M), Admin Abuse Box ×2 | **apriliyze**: Hooray |
-| 07:25 | **0078_Toxic**: Werewolf (R), Rose Dragon | **persephyns**: Strawberry Tortle |
-| 07:25 | **kivvsy06**: Candicorn (FR), Shark Puppy (R), Frost Fury (FR) | **Uluana_960**: Cow (FR) |
-| 07:25 | **Mexicoisthebest64**: Flaming Fox (MFR), Dragonfruit Fox (MFR), Pancake Stack | **naynaycloud3**: Munchkin Cat (MFR) |
-| 07:25 | **woofwizz**: Copycat, Shetland Pony Dark Brown (M) | **ginorisu343**: Chick (MR) |
-| 07:25 | **RebornToPlayRoblox**: Lion Cub (R) | **Azxley**: Ride-A-Pet Potion ×7 |
-| 07:25 | **RebornToPlayRoblox**: Alley Cat | **LovingZayn23**: Ride-A-Pet Potion ×3 |
-| 07:25 | **Itzz_Leonie453**: Ermine (MR) | **Rates_54**: Ride-A-Pet Potion ×4 |
-| 07:25 | **Youmyrii**: Peppermint Penguin (FR), Candyfloss Chick (FR), Kangaroo (FR) | **Katya_fruis**: Cow (NFR) |
-| 07:25 | **ReadyWest**: Fly-A-Pet Potion ×6 | **AzamatR11**: Ride-A-Pet Potion ×11 |
-| 07:25 | **Unosecz**: Goth Shoes ×2 | **echindled**: Santa Hat |
-| 07:20 | **Joey10_tt**: Dango Penguins (MFR) | **jrlap53**: Dragonfruit Fox (MFR) |
-| 07:20 | **foreverforethel**: Turtle (R), Tio De Nadal (FR), Fly-A-Pet Potion | **flower_1851**: Goose (R) |
-| 07:20 | **XxrstarsrxX20**: Octopus | **AlexIsPrettyCutie**: Mexican Wolf ×9 |
-| 07:20 | **millesww777**: Pupcake (N), Dilophosaurus | **Yumi_Rose8**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
