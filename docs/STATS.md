@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 05:31 UTC by the scrape workflow._
+_Updated 2026-12-04 05:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 05:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 81,692 | 2026-12-04T05:30 |
-| elve | 24 | 94,764 | 2026-12-04T05:31 |
+| amvgg | 24 | 82,134 | 2026-12-04T05:41 |
+| elve | 24 | 95,501 | 2026-12-04T05:40 |
 
-## AMVGG completed trades: 105,950 total
+## AMVGG completed trades: 105,963 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 737 |
+| 2026-12-04 | 750 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 05:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:36 | **robloxer_3614**: Turtle (FR), Munchkin Cat (R), Fossil Egg | **Amvgg_2357**: Head Chef, Lion Cub, Leopard Shark, Fly-A-Pet Potion, Goat (R), Shark Puppy, Great Pyrenees (N) |
+| 05:36 | **Guttedpanzer**: Copycat (N), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Sneak Weasel (M), Starfish (N), Pupcicle, Pandaguin Glooptodog (N), Little Lamb (N) | **TANSKlN**: Fairy Bat Dragon |
+| 05:36 | **cattastic12321**: Velocirooster (MFR), Rain Cloud Hat | **mimi143451**: Puffin (MFR), Strawberry Tortle, Husky, Fly-A-Pet Potion, Cobra (FR) |
+| 05:36 | **pree1_yesh1**: Kangaroo (R) | **CELO_MAR**: Ride-A-Pet Potion ×18 |
+| 05:36 | **L_person21**: Aussie Egg, Parrot (FR), Elephant (R), Cerberus (R) | **Snajehehuwwu**: Crow (FR), Crocodile (N) |
+| 05:36 | **Mashasuper_368**: Dark Choccybunny (N) ×2, Mexican Wolf (M), Gold Mahi Mahi (N), Parakeet (M) | **rasediva**: Fly-A-Pet Potion |
+| 05:36 | **TheKindAndOnly**: Hedgehog (FR), Vanilla Penguin (NFR), Strawberry Tortle | **Neskopookie**: Arctic Reindeer (NFR) |
+| 05:36 | **lollipopleah7861**: Longhorn Cow (MFR) | **AndresPatato**: Ride-A-Pet Potion ×6 |
+| 05:36 | **Sunflower_Play235**: Munchkin Cat, Dango Penguins | **Heartqueenlalalala**: Crocodile |
+| 05:36 | **ItssLizz00**: Arctic Reindeer (MFR), Hedgehog (NFR), Candicorn (MFR), Winged Tiger (MFR), Dango Penguins (M), Ice Cream Hermit Crab (MFR), Dragonfruit Fox (MFR), Snow Monkey (MFR), Ram (MFR), Kiwi (MR) | **lolobarakat1033**: Crow (MFR) |
+| 05:36 | **caroesel**: Werewolf (MFR), French Bulldog (MFR) | **lolobarakat1033**: Owl (FR) |
+| 05:36 | **crnzqn**: Crow (MFR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Arctic Fox (FR) | **lolobarakat1033**: Shadow Dragon (NFR) |
+| 05:36 | **bayroncol**: Velocirooster (R), Ballet Swan (R), Jester Dragon, Snow Monkey, Majestic Pony, Ride-A-Pet Potion ×3, Spring Bunny Hood, Chef Hat | **shwriiimp**: Tortuga de la Isla (NFR) |
 | 05:30 | **Desired_Nightmare**: Paint Sealer ×14 | **myuserisen1ove**: Zombie Wolf |
 | 05:30 | **100PercentWinRateHax**: Ride-A-Pet Potion ×5 | **LovingZayn23**: Haetyphoon |
-| 05:30 | **Allieiiiwiw**: Retired Egg ×5 | **koiiiqx**: Alicorn |
-| 05:30 | **midnight_marshie**: Count Slothula (R), Pet Handler Pro Certificate | **nwksuv**: Ride-A-Pet Potion ×2 |
-| 05:30 | **ndjJidjfhbnmnbvbmfg**: Jester Dragon (NFR) | **movy2954**: Werewolf (FR) |
-| 05:30 | **Panda_Ice46**: Cryptid (FR) | **SaRa654396**: Jester Dragon (M), Kangaroo (NFR), Tiny Wings |
-| 05:30 | **Ritzu_CX**: Bolt (N), Princess Mare (N), Budgie Witch (N) | **gamingwithfika2019**: Mochi Meow ×2 |
-| 05:30 | **Tomatoxxxblizzard**: Strawberry Shortcake Bat Dragon (FR) ×4 | **Leexhomin3**: Crow (FR) |
-| 05:30 | **bwunnifection**: Zombie Wolf (MFR), Ride-A-Pet Potion ×2 | **lemon55001**: Vampire Dragon (NFR) |
-| 05:30 | **stich_life1234**: Dire Wolf (M), Sloth (F), Dimension Drifter (R) | **LumDayy**: Zombie Chick (M) |
-| 05:25 | **xDxvil777**: Pet Handler Pro Certificate ×3 | **juanitox646566**: Fly-A-Pet Potion ×3 |
-| 05:25 | **sombwinhas**: Cherry-On-Top, Tiny Wings | **CoralTyHAHA**: Mini Pig (FR) |
-| 05:25 | **belleabadoobe**: Chick Hat, Unicorn (N), Unicorn Ducky (M) | **naomisheree200_alt2**: Spring Bunny Hood |
-| 05:25 | **iamnoonetobehere**: Pupcicle, Hippo, Cake Friend, Flower Power Duckling | **rasediva**: Fly-A-Pet Potion |
-| 05:25 | **Kooprxz44**: Cryptid (MFR), Dalmatian (FR) | **L0VE4MIRA**: Bat Dragon (FR), African Wild Dog (FR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
