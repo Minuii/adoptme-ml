@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 05:25 UTC by the scrape workflow._
+_Updated 2026-12-04 05:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 05:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 81,492 | 2026-12-04T05:25 |
-| elve | 24 | 94,721 | 2026-12-04T05:25 |
+| amvgg | 24 | 81,692 | 2026-12-04T05:30 |
+| elve | 24 | 94,764 | 2026-12-04T05:31 |
 
-## AMVGG completed trades: 105,940 total
+## AMVGG completed trades: 105,950 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 727 |
+| 2026-12-04 | 737 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 05:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:30 | **Desired_Nightmare**: Paint Sealer ×14 | **myuserisen1ove**: Zombie Wolf |
+| 05:30 | **100PercentWinRateHax**: Ride-A-Pet Potion ×5 | **LovingZayn23**: Haetyphoon |
+| 05:30 | **Allieiiiwiw**: Retired Egg ×5 | **koiiiqx**: Alicorn |
+| 05:30 | **midnight_marshie**: Count Slothula (R), Pet Handler Pro Certificate | **nwksuv**: Ride-A-Pet Potion ×2 |
+| 05:30 | **ndjJidjfhbnmnbvbmfg**: Jester Dragon (NFR) | **movy2954**: Werewolf (FR) |
+| 05:30 | **Panda_Ice46**: Cryptid (FR) | **SaRa654396**: Jester Dragon (M), Kangaroo (NFR), Tiny Wings |
+| 05:30 | **Ritzu_CX**: Bolt (N), Princess Mare (N), Budgie Witch (N) | **gamingwithfika2019**: Mochi Meow ×2 |
+| 05:30 | **Tomatoxxxblizzard**: Strawberry Shortcake Bat Dragon (FR) ×4 | **Leexhomin3**: Crow (FR) |
+| 05:30 | **bwunnifection**: Zombie Wolf (MFR), Ride-A-Pet Potion ×2 | **lemon55001**: Vampire Dragon (NFR) |
+| 05:30 | **stich_life1234**: Dire Wolf (M), Sloth (F), Dimension Drifter (R) | **LumDayy**: Zombie Chick (M) |
 | 05:25 | **xDxvil777**: Pet Handler Pro Certificate ×3 | **juanitox646566**: Fly-A-Pet Potion ×3 |
 | 05:25 | **sombwinhas**: Cherry-On-Top, Tiny Wings | **CoralTyHAHA**: Mini Pig (FR) |
 | 05:25 | **belleabadoobe**: Chick Hat, Unicorn (N), Unicorn Ducky (M) | **naomisheree200_alt2**: Spring Bunny Hood |
 | 05:25 | **iamnoonetobehere**: Pupcicle, Hippo, Cake Friend, Flower Power Duckling | **rasediva**: Fly-A-Pet Potion |
 | 05:25 | **Kooprxz44**: Cryptid (MFR), Dalmatian (FR) | **L0VE4MIRA**: Bat Dragon (FR), African Wild Dog (FR) |
-| 05:25 | **90andproud**: Balloon Unicorn (FR) ×2, Fly-A-Pet Potion, Siamese Cat, 2022 Birthday Party Horn, Ride-A-Pet Potion ×2 | **Zombie_8803**: Giraffe (FR) |
-| 05:25 | **Demon_alternacc**: Border Collie, Water Rabbit (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Bat Backpack | **saykitty012312_bby**: Cow (FR) |
-| 05:25 | **Inganta07**: Dragonfruit Fox | **Lianana53**: Aestus |
-| 05:25 | **Miley_zzz**: Ride-A-Pet Potion | **Allieiiiwiw**: Christmas Pudding House |
-| 05:25 | **Lemonz_Die**: Emberlight (N), Clementine Owl (N), Ride-A-Pet Potion, Purrowl | **alexgameminecraft**: Jester Dragon |
-| 05:25 | **DoughnutDucks**: Mechapup (MFR), Zombie Buffalo (MFR), Munchkin Cat (N), Candicorn (MFR), Dragonfruit Fox (MFR), Matcha Cat (N), Toaster Hat | **Hikonik**: Blazing Lion (NFR) |
-| 05:25 | **xGoldxzhimingX**: Snow Owl (NFR), Snow Owl (NR), Winged Horse (NFR), Unicorn (NR), Capricorn (NFR), Shark Puppy (R), Arctic Fox (R) ×2, Panda Pal | **anyonecanwish**: Turtle (NFR) |
-| 05:20 | **FernandoPro_789**: Chihuahua (N) | **dababis35**: Winter 2024 Sticker Pack ×18 |
-| 05:20 | **GraveDesecrator**: Candicorn (MFR), Cabbit (MFR), Giant Anteater (MFR), Candicorn | **lakkalexis1237**: Balloon Unicorn (NFR) |
-| 05:20 | **fefepandapro**: Cryptid (NR), Pet Handler Pro Certificate | **amaekii**: Mini Pig (NFR), Peppermint Penguin (NFR), Munchkin Cat (N) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
