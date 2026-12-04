@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 17:01 UTC by the scrape workflow._
+_Updated 2026-12-04 17:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 17:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 117,029 | 2026-12-04T17:00 |
-| elve | 24 | 132,041 | 2026-12-04T17:01 |
+| amvgg | 24 | 117,775 | 2026-12-04T17:11 |
+| elve | 24 | 132,908 | 2026-12-04T17:11 |
 
-## AMVGG completed trades: 108,141 total
+## AMVGG completed trades: 108,176 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 2,928 |
+| 2026-12-04 | 2,963 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 17:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:00 | **AltForGgg1**: Ghost (N) | **faebnny**: Mule Baskets |
-| 17:00 | **oh_eql**: Fly-A-Pet Potion | **3anyda_xd**: Unicorn ×2 |
-| 17:00 | **admtradeonly**: Dragonfruit Fox (N) | **Burntydog**: Fly-A-Pet Potion ×6 |
-| 17:00 | **LIVlNGCORPSE**: Fly-A-Pet Potion | **luvyerh**: Pancake Stack |
-| 17:00 | **EthanNovaZoom2024**: Munchkin Cat ×2 | **nariseaq**: Ride-A-Pet Potion ×18 |
-| 17:00 | **bananaket619**: Tilcayo, Chocolate Dutch Guinea Pig (N) | **AMOANICOLE78**: Siamese Cat (FR) |
-| 17:00 | **chvk_caxapok56**: Sunrise Duckling (R), Gingerbread Mansion, Cotton Candy Hat, Paint Sealer | **ludmila_xdhs**: Soccer Stadium |
-| 17:00 | **luvvr4him**: Cherry Blossom Tree Sticker ×11, Cherry Blossom Flower Sticker ×3, Mochi Meow Tumble Animated Sticker, Soulfire Animated Sticker ×2, Frostbite Bear and Cub Animated Sticker | **Secret_Secretov321**: Fly-A-Pet Potion, Stitches (N) |
-| 17:00 | **FemkeWo**: Mrs. Whiskerpips (M) | **giovvanna7423**: Dango Penguins |
-| 17:00 | **lollipopleah7861**: Ride-A-Pet Potion | **Alina_02445**: Brown Springer Spaniel |
-| 17:00 | **makcik_sakinah30**: Fly-A-Pet Potion, Crystal Egg ×17 | **UwUErIkUwV**: Bunny Swirl (N) |
-| 17:00 | **aye_Lipa**: Rainbow Maker, Mini Pig (FR), Toaster Hat | **sarchive27**: Cryptid (FR) |
-| 17:00 | **iwannabeyours6456**: Ginger Cat, Gingerbread Mouse, Praying Mantis | **snickerss_gg**: Chihuahua |
-| 17:00 | **IconsChew**: Blazing Lion | **gogo549**: Moonbeam Butterfly (MFR), Swan (MFR), Ram (MFR), Siamese Cat |
-| 17:00 | **BMWSHKA666**: Spring Bunny Feet ×2 | **Limwning**: Ride-A-Pet Potion ×3 |
+| 17:11 | **SkaterPlayzQueen2016**: Mini Pig (FR), Peppermint Penguin, Alpaca (R), Frost Unicorn (FR), Kangaroo (FR), Kangaroo (R), Many Mackerel (R) | **jdjcnfjdjxfjfjxjcj**: Parrot (FR) |
+| 17:11 | **Honeymochi_oo**: Flaming Fox (MFR), Kangaroo (NFR), Cabbit (R), Vanilla Penguin (MFR) | **Shadx_1553**: Candicorn (MFR) |
+| 17:11 | **AMOANICOLE78**: Candicorn | **Phonichan1**: Tilcayo |
+| 17:11 | **Phonichan1**: Christmas Pudding Pup (NFR), Pig (R) | **BriellaJazara2013**: Cabbit |
+| 17:11 | **Santywut1**: Chocolate Chip Bat Dragon (FR) | **Kety222222222**: 2022 Birthday Party Horn, Tiny Wings, Pancake Stack, Fly-A-Pet Potion ×3, Pet Handler Pro Certificate |
+| 17:11 | **Youdi_off**: Fly-A-Pet Potion | **Commontoicepiercer06**: Butter Knife, Bready Necklace |
+| 17:11 | **IconsChew**: Albino Monkey (MFR) | **Gooblin_trool**: Elephant (MFR) |
+| 17:11 | **flower_1851**: Hot Doggo (FR), Kangaroo (NFR), Turtle (FR) ×2, Kangaroo (FR) ×2, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Lerixiss**: Parrot (FR) |
+| 17:11 | **lkmsdfw**: Goose (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **6arixia**: Cow (FR), Cabbit (FR), Sugar Glider (FR) |
+| 17:11 | **xRenyyi**: Elf Hat | **lol_662720**: Pet Handler Pro Certificate |
+| 17:11 | **Alphaaaa_12**: Arctic Fox (NFR), Frost Unicorn (FR) | **Agnesa_hamster1**: Strawberry Shortcake Bat Dragon (FR), Arctic Fox |
+| 17:11 | **lQw0kss**: Chihuahua ×8 | **11Bysinka11**: Chipmunk (N), Eggnog Dog |
+| 17:11 | **rei_victimX**: Hooray, Count Slothula | **Delyanee**: Chocolate Chip Bat Dragon Backpack |
+| 17:11 | **jdjcnfjdjxfjfjxjcj**: Kangaroo (FR), Kangaroo (R) | **FiresMiress**: Cow (FR) |
+| 17:11 | **rainthatxx**: Cow (FR), Turtle (FR), Majestic Pony (MFR) | **FiresMiress**: Evil Unicorn (FR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
