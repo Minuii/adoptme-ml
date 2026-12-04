@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 01:46 UTC by the scrape workflow._
+_Updated 2026-12-04 01:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 01:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 72,295 | 2026-12-04T01:45 |
-| elve | 24 | 83,431 | 2026-12-04T01:45 |
+| amvgg | 24 | 72,748 | 2026-12-04T01:55 |
+| elve | 24 | 84,087 | 2026-12-04T01:55 |
 
-## AMVGG completed trades: 105,469 total
+## AMVGG completed trades: 105,474 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 256 |
+| 2026-12-04 | 261 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,6 +39,11 @@ _Updated 2026-12-04 01:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:55 | **rowdync**: Strawberry Penguin (R), Ride-A-Pet Potion | **Edwinisme4th**: Sakura Spirit (R), Kiwi Kiwi (N) |
+| 01:55 | **IamCool123Andunot**: Papa Moose (MFR), Cupid Dragon (NFR), Candicorn (R), Rose Dragon (NR), Goth Shoes, Fly-A-Pet Potion | **NathanPlayz83**: Winged Tiger (MFR) |
+| 01:50 | **strwbairys**: Sea Slug, Kangaroo, Alpaca (R), Strawberry Shortcake Bat Dragon (FR), Copycat, Jester Dragon, Ride-A-Pet Potion ×2, Christmas Pudding Pup, Pet Handler Pro Certificate ×2 | **Inclemnc**: Haetyphoon (MFR) |
+| 01:50 | **elproXD_7v7**: Pain au Chat ×11 | **looter_love**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 01:50 | **lifestyle1312**: Candicorn (MFR), Gaelic Fae (NFR) | **Loveflowers871**: Dalmatian (FR), Dalmatian (R), Fairy Bat Dragon |
 | 01:45 | **Bpdans**: Paint Sealer ×16 | **omeIody**: Ride-A-Pet Potion |
 | 01:45 | **Elwanizk**: Hooray, Pain au Chat, Chihuahua | **coleenplays234**: Ride-A-Pet Potion |
 | 01:45 | **ehheheeehehehejeejej**: Frost Unicorn (MFR), Aurora Fox (MFR) | **elchris2008**: Frost Dragon (FR) |
@@ -49,11 +54,6 @@ _Updated 2026-12-04 01:46 UTC by the scrape workflow._
 | 01:45 | **incisingg**: Mini Pig (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **mi5ty_y**: 2022 Birthday Party Hat, Turtle (FR) |
 | 01:45 | **princess_pizzanice**: Pupcicle ×2 | **Janewillnever**: Ride-A-Pet Potion |
 | 01:45 | **narmeowmeow**: Candicorn, Ride-A-Pet Potion ×2, Bunny Swirl, S'mores Raccoon, Pupcicle, Amami Rabbit, Pink Heart Glasses, Puppeteer Hand, Shetland Pony Light Brown, Easter Bunny, Admin Abuse Egg ×6, Royal Fairytale Egg | **tonyyy133378**: Fairy Bat Dragon (R) |
-| 01:45 | **JONZAL_HUMAN**: Evil Unicorn (FR), Octopus (NR), Great Pyrenees (N), Red Squirrel (FR) | **imLiahh**: Golden Gift ×5 |
-| 01:45 | **yeetimaheadout7**: Haetyphoon ×5, Fly-A-Pet Potion, Ride-A-Pet Potion | **menacegrl**: Chocolate Dutch Guinea Pig (MFR) |
-| 01:45 | **AndresPatato**: Paint Sealer ×14 | **no_xwifi1**: Ride-A-Pet Potion |
-| 01:45 | **monibadoobee**: Bat Dragon (NFR) | **daniaqat2010**: Balloon Unicorn (MFR) |
-| 01:45 | **elproXD_7v7**: Pain au Chat ×15 | **XiuLi1234**: Pet Handler Pro Certificate ×2 |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
