@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 06:56 UTC by the scrape workflow._
+_Updated 2026-12-04 07:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 06:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 85,035 | 2026-12-04T06:55 |
-| elve | 24 | 99,245 | 2026-12-04T06:55 |
+| amvgg | 24 | 85,283 | 2026-12-04T07:00 |
+| elve | 24 | 99,305 | 2026-12-04T07:01 |
 
-## AMVGG completed trades: 106,115 total
+## AMVGG completed trades: 106,130 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 902 |
+| 2026-12-04 | 917 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 06:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:55 | **Diego805503**: Fly-A-Pet Potion ×10, Pet Handler Pro Certificate ×8 | **LJH5747**: Cow (FR) |
-| 06:55 | **Ashdorae**: Cow, Fly-A-Pet Potion, Ride-A-Pet Potion | **LJH5747**: Strawberry Shortcake Bat Dragon (FR) |
-| 06:55 | **swaroff**: Malaysian Tapir (MR) | **bajsungen62**: Bunny (M), Malaysian Tapir (M) |
-| 06:55 | **Pebble_llShelly**: Pet Handler Pro Certificate | **Elizaveta_Ptotshaya**: Dragonfruit Fox |
-| 06:55 | **Demon_alternacc**: Latte Kitsune (NFR), Copycat (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **michu23angmk**: Turtle (FR) |
-| 06:55 | **kailaplays44**: Strawberry Tortle | **AYTLOON**: Water Rabbit (MFR) |
-| 06:55 | **Lynn_n77**: Ride-A-Pet Potion | **00iAngell**: Cherry Blossom Flower Sticker ×18 |
-| 06:55 | **BulbyUnder**: Unicorn, Caramelgeist (N) | **Bushra_Rocket8678**: Ride-A-Pet Potion |
-| 06:55 | **pinponkgoku2**: Pet Handler Pro Certificate, Ride-A-Pet Potion ×4 | **gingerlove4333**: Ice Cream Cone Hat |
-| 06:55 | **raccoonybaloony**: Crystal Egg ×14 | **Margo_LoveRoblox**: Ride-A-Pet Potion |
-| 06:55 | **Youdi_off**: Pet Handler Pro Certificate ×3 | **xXKan_CanadaXx**: Frost Fury (FR) |
-| 06:55 | **eeliasxcx**: Pain au Chat ×12 | **puIs9r**: Ride-A-Pet Potion ×3 |
-| 06:55 | **azxpredxtorn**: Cryptid (R) | **sweetpinkcryptid**: Strawberry Shortcake Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (R), Pupcicle (N) ×2 |
-| 06:55 | **XxArmy_UvUxX**: Pain au Chat (MFR) | **derajsydjxjs**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
-| 06:50 | **Jungkook12647**: Chihuahua (N) ×3, Ginger Cat (M), Mighty Haetyphoon Animated Sticker, Hooray Pink Mega Neon Paint, Burger Bun Hat, Chihuahua ×4 | **NothingtoCowAdoptm24**: Munchkin Cat |
+| 07:00 | **Inganta07**: Dragonfruit Fox | **lisathefunnypig**: Aestus |
+| 07:00 | **Marvinski023**: Strawberry Shortcake Bat Dragon (FR), Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (FR), Munchkin Cat (NFR) | **erorr1277**: Balloon Unicorn (FR) |
+| 07:00 | **camiilita_7w7**: Tri-horned Treehopper, Pupcicle | **abby_43219**: Tortuga de la Isla (R) |
+| 07:00 | **xezviii**: Strawberry Tortle (MFR) | **sparklepepper5**: Strawberry Tortle ×15, Strawberry Tortle (FR) |
+| 07:00 | **erorr1277**: Crocodile (R) | **qkrbed**: Snow Monkey (NFR), Fly-A-Pet Potion |
+| 07:00 | **looperhole2**: Orchid Butterfly (R), Harp Seal (MFR) | **TANSKlN**: Cryptid (FR) |
+| 07:00 | **Vannesa45123**: Stray Cat Dragon (M) | **tokiplayz_omila**: Ride-A-Pet Potion ×2, Quokka |
+| 07:00 | **SanzHarua**: Micro Car, Rubber Ducky | **Teddy1456gamer**: Gummy Biplane |
+| 07:00 | **Whit3_Man52**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion | **TAG0HI**: Tilcayo |
+| 07:00 | **daizzy009**: Chimera (N) | **Yumi_Rose8**: Ride-A-Pet Potion ×2 |
+| 07:00 | **irishka6677**: Burger Boots, Liger, Coyote, Galaxy Explorer Helmet | **Aurorahn**: Angus Calf (M) |
+| 07:00 | **sanihka42**: Ride-A-Pet Potion | **BravePanda4432**: Crystal Egg ×18 |
+| 07:00 | **flower_1851**: Fairy Bat Dragon (R) | **Janzirra**: Turtle (R) |
+| 07:00 | **hoschakaI**: African Wild Dog (NFR), Haetae (NFR), Blazing Lion (NFR), Cryptid (FR), Cow (NFR), Parrot (FR), Owl (FR) | **ALTACCOUNT1333475**: Bat Dragon (NFR) |
+| 07:00 | **pinky_96702**: Shrew (MFR), Scarebear (MFR) | **Janzirra**: Vampire Dragon (MFR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
