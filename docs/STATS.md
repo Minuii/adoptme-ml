@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 05:55 UTC by the scrape workflow._
+_Updated 2026-12-04 06:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 05:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 82,685 | 2026-12-04T05:55 |
-| elve | 24 | 96,312 | 2026-12-04T05:55 |
+| amvgg | 24 | 82,896 | 2026-12-04T06:00 |
+| elve | 24 | 96,365 | 2026-12-04T06:01 |
 
-## AMVGG completed trades: 105,996 total
+## AMVGG completed trades: 106,002 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 783 |
+| 2026-12-04 | 789 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,6 +39,12 @@ _Updated 2026-12-04 05:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:00 | **rainpitiquen15**: Cow, Butter Knife | **nic0l3xxe**: Slime (NFR), Chihuahua (M) ×2, Sakura Spirit, Polar Bear, Brown Bear |
+| 06:00 | **pinkpetpuppy**: Christmas Pudding Pup | **kalil4456**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 06:00 | **si0ro**: 2022 Birthday Cake, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **ashplayingrobloxwith**: 2022 Birthday Confetti Cannon ×2 |
+| 06:00 | **helpy112019**: Ride-A-Pet Potion ×5, Thunderfisher, Electric Hornet | **itzelqueen222**: Puffin |
+| 06:00 | **tatianachan1713**: Chocolate Chip Bat Dragon (FR), Munchkin Cat (NFR), Jester Dragon (NFR), Ride-A-Pet Potion, Bloodhound (MR) | **human4691236**: Munchkin Cat (MFR) |
+| 06:00 | **antuco_tuco909**: Cuddly Candle (NR), Ride-A-Pet Potion, Mighty Haetyphoon Animated Sticker, Alien Eyes Hat, Skelicorn (N) | **dreamingxmaddiee**: Santa Hat |
 | 05:55 | **Imnot_pawslur**: Cheetah (N), Burger Bear ×2, Winged Horse, S'mores Raccoon | **DidIJustMakeThisAcc**: Pupcicle (M) |
 | 05:55 | **Harp_seaaal**: Jester Dragon (FR) | **Ashery_Kun**: Arctic Dusk Dragon (FR) |
 | 05:55 | **Enjin0209**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **Lilyulya3**: 2021 Uplift Butterfly (MFR) |
@@ -48,12 +54,6 @@ _Updated 2026-12-04 05:55 UTC by the scrape workflow._
 | 05:55 | **moonvboba**: Toy Poodle (M), White Amazon | **Giyou_Tomoko**: Fly-A-Pet Potion |
 | 05:55 | **ff_lysmqww**: Fly-A-Pet Potion ×17 | **Ixshsea**: Alpaca (FR) |
 | 05:55 | **ohinam**: Grim Dragon | **cikobaik1**: Fly-A-Pet Potion ×11 |
-| 05:55 | **MatchaL0veer**: Toaster Hat, Golden Penguin, Sunglider ×2 | **Noyniya**: Moose Calf (NR) |
-| 05:55 | **Haipookie26**: Gemstone Egg, Dolphin (N) | **lolo247243**: Ride-A-Pet Potion |
-| 05:50 | **DA_RealRio2**: Ratatoskr (M) | **adoptMee628n**: Ride-A-Pet Potion |
-| 05:50 | **7H3ST**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **dagam78**: Cow (FR) |
-| 05:50 | **pillowmommy**: 2022 Birthday Cake, Ride-A-Pet Potion | **Irewuisz**: Unicorn Horn, Burger Boots, Rain Boots |
-| 05:50 | **Lqvari**: Alpaca (R), Goose (FR), Cherry-On-Top, Tiny Wings, Fly-A-Pet Potion ×3 | **quesodrilo**: Goat (MFR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
