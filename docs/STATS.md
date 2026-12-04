@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 03:46 UTC by the scrape workflow._
+_Updated 2026-12-04 03:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 03:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 77,424 | 2026-12-04T03:45 |
-| elve | 24 | 89,457 | 2026-12-04T03:46 |
+| amvgg | 24 | 77,877 | 2026-12-04T03:55 |
+| elve | 24 | 90,170 | 2026-12-04T03:55 |
 
-## AMVGG completed trades: 105,724 total
+## AMVGG completed trades: 105,748 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 511 |
+| 2026-12-04 | 535 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 03:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:45 | **Win234323**: Munchkin Cat | **leoo_iiO**: Copycat |
-| 03:45 | **Whit3_Man52**: Fly-A-Pet Potion ×4 | **lxtwxzz**: Jester Dragon ×2 |
-| 03:45 | **6kenziee**: Alicorn, Golden Griffin ×2, Golden Unicorn, Bolt ×2, Thunderfisher ×2, Metal Ox, Blue Butterfly, Tan Chow-Chow, Gumball Caterpillar ×2, Gold Mahi Mahi | **adoppme42**: Ride-A-Pet Potion |
-| 03:45 | **rerey431**: Strawberry Shortcake Ducky, Triple Stroller, River, Blue Whale, Orca | **supersuslik0408**: Ride-A-Pet Potion |
-| 03:45 | **RavenzGhostT0T**: Orchid Butterfly (FR), Panda (MFR), Pine Marten (MFR) | **T0rturedSolaris**: Blazing Lion (FR) |
-| 03:45 | **AlguienBl**: Hedgehog (FR), Turtle (FR), Ride-A-Pet Potion ×2 | **EzraM00nPixel15**: Cryptid (R) |
-| 03:35 | **iiiPinkyBlossomx**: Ghost Bunny (R), Ghost Bunny | **ItsxCloud5**: Dragonfruit Fox, Burger Bear |
-| 03:35 | **dagam78**: Cow (FR) | **Kyza_222222223**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
-| 03:35 | **primeranikilo**: Peppermint Penguin (NFR), Cabbit (FR), Alpaca (FR), Fairy Bat Dragon (FR), Ice Cream Hermit Crab (NR) | **Oneran0**: Owl (FR) |
-| 03:35 | **cutezxnat**: Haetyphoon (M) | **Sealeoxs**: Dango Penguins (MFR), Cabbit (R), Angel Wings |
-| 03:35 | **PandaWarsPlayz**: Shadow Dragon (NFR), Ride-A-Pet Potion | **deimisaa**: Giraffe (NFR), Owl, Haetae (R), Candicorn (NR) |
-| 03:35 | **UnicornpowerAZAalt**: Ride-A-Pet Potion, Pupcicle | **Antonipes**: Crystal Egg ×18 |
-| 03:35 | **veilcryn**: Blue Ringed Octopus, Red Squirrel, Hamster | **wjredmind**: Ride-A-Pet Potion |
-| 03:35 | **veilcryn**: Cake Friend, Black Macaque | **wjredmind**: Ride-A-Pet Potion |
-| 03:35 | **CantLoginaa**: Snorgle (M) | **poshol_naxouPwP**: Ride-A-Pet Potion |
+| 03:55 | **cookielife126**: Moose Calf, Chocolate Dutch Guinea Pig | **robloxismy13threas0n**: Pet Handler Pro Certificate ×2 |
+| 03:55 | **sergiosalom**: Lava Wolf (MFR) | **FoxyChanU3U**: Lava Wolf (M) |
+| 03:55 | **snowdrift18**: Kangaroo (R) | **camiilita_7w7**: Jester Dragon (FR), Copycat, Mushroom Friend, Dragonfruit Fox, Goldhorn, Chihuahua, Scarebear (R), Fly-A-Pet Potion ×2 |
+| 03:55 | **Brooklyn_Ohio**: 2022 Birthday Party Horn | **Moondolllescent7**: Pain au Chat (M), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 03:55 | **eom64060**: Cow (FR) | **xXDestroyerCatXx**: SSBD Beanie |
+| 03:55 | **1irxms9**: Goose (NFR), Cow (R), Siamese Cat (FR), Christmas Pudding Pup (NFR), Ballet Swan (NFR) | **demogigogi**: Balloon Unicorn (FR) |
+| 03:55 | **c_ischeese**: Albino Gorilla (NR), Dragonfruit Fox (N) | **josuecres16**: Kangaroo (FR) |
+| 03:55 | **Ilovefortnighttehe**: Space Whale (MR), Glyptodon (MFR) | **josuecres16**: Kangaroo |
+| 03:55 | **h1sluhvr**: Pig (N), Dango Penguins | **AMOANICOLE78**: Tilcayo |
+| 03:55 | **inputw**: Giraffe (NFR) | **one1uvs_altx2**: Peppermint Penguin (MFR), 2022 Birthday Cake, Cherry-On-Top, Chocolate Chip Bat Dragon (MFR), Candicorn |
+| 03:55 | **aqorawoof**: Frost Dragon (F), Dalmatian (R), 2026 Birthday Butterfly (M) | **xXDestroyerCatXx**: Strawberry Shortcake Bat Dragon (MFR) |
+| 03:55 | **MyStarPets1**: Llama Plush, Chocolate Bunny Balloon, Ice Cream Plush, Octopus Plush, Donut Rattle, Noob Balloon | **magic_shop134043**: Rain Hat, Chocolate Chip Bat Dragon Backpack, Burger Boots |
+| 03:55 | **aangelss11**: Moose Calf (MFR) | **cutezxnat**: Angel Wings, Lynx (MFR), Dragonfruit Fox (NFR), Kitty Biscuit |
+| 03:55 | **HelloXPwassup**: Cupid Dragon (MFR) | **Killkillmaster2345**: Cryptid (FR) |
+| 03:50 | **0kHailie**: Leopard Cat | **apples_oopp1**: Pain au Chat |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
