@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 06:46 UTC by the scrape workflow._
+_Updated 2026-12-04 06:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 06:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 84,619 | 2026-12-04T06:45 |
-| elve | 24 | 98,528 | 2026-12-04T06:46 |
+| amvgg | 24 | 85,035 | 2026-12-04T06:55 |
+| elve | 24 | 99,245 | 2026-12-04T06:55 |
 
-## AMVGG completed trades: 106,090 total
+## AMVGG completed trades: 106,115 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 877 |
+| 2026-12-04 | 902 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 06:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:45 | **Midwak_CECRET**: Siamese Cat (FR), Ride-A-Pet Potion ×5 | **itemhouse1**: Albino Monkey (FR), Frost Fury (FR), Fly-A-Pet Potion ×3 |
-| 06:45 | **ketikvin55**: Crimson Cape (N), Clumpty (N), Zebra (N), Japanese Snow Fairy (N), Sheepdog Ducky (N), Budgie Witch (N), Ms. Muffet (N), Ant (N), Golden Unicorn, Blue Whale, Lammergeier | **jellyfish1248396**: Ride-A-Pet Potion |
-| 06:45 | **yhsjchanel**: Cryptid (NFR), Cryptid (FR) | **BLADEBALL2205**: Balloon Unicorn (FR) ×2 |
-| 06:45 | **strawberrymilkxl1**: Pet Handler Pro Certificate ×13 | **Youdi_off**: Mermicorn (FR) |
-| 06:45 | **jinccs_7**: Ride-A-Pet Potion, Ice Cream Heels, Gold Tiara | **deadpo0l293**: Dragonfruit Fox |
-| 06:45 | **shrekssmart**: Glormy Dolphin (M), Ride-A-Pet Potion | **littlefelonies**: Ranger Beaver (N), Halloween Evil Dachshund (N), Pink Betta Fish (N), Hummingbird (N), Snowman (N), Orange Betta Fish (N), Stitches (N), Bobageist |
-| 06:45 | **kulithecat**: Ride-A-Pet Potion ×4 | **xsashax666**: Ballet Swan |
-| 06:45 | **0kHailie**: Narwhal (N) | **the3reveng**: Pain au Chat ×2 |
-| 06:45 | **momongaiepilled**: Shadow Dragon (FR), Cloud Car | **hiwhat043**: Balloon Unicorn (NFR) |
-| 06:45 | **funsashamen**: Choco Penguin (N), Thunderfisher (N) | **mymylamoo1**: Ride-A-Pet Potion |
-| 06:45 | **hijodefrutaXdd9**: Electric Hornet | **Nico78_C**: Retired Egg ×3 |
-| 06:45 | **Moqqiz**: Pig (FR) | **reixylz_8**: Fly-A-Pet Potion, Ride-A-Pet Potion ×8 |
-| 06:40 | **wxhappy**: Chihuahua ×5 | **Nico78_C**: Unicorn |
-| 06:40 | **reivcxza**: Fly-A-Pet Potion ×2 | **DirectorRobby**: Sandwich Hat, Chef Hat |
-| 06:40 | **ojerico432**: Bat Dragon (FR), Meerkat (MFR) | **ljwempire777**: Cryptid (MFR) |
+| 06:55 | **Diego805503**: Fly-A-Pet Potion ×10, Pet Handler Pro Certificate ×8 | **LJH5747**: Cow (FR) |
+| 06:55 | **Ashdorae**: Cow, Fly-A-Pet Potion, Ride-A-Pet Potion | **LJH5747**: Strawberry Shortcake Bat Dragon (FR) |
+| 06:55 | **swaroff**: Malaysian Tapir (MR) | **bajsungen62**: Bunny (M), Malaysian Tapir (M) |
+| 06:55 | **Pebble_llShelly**: Pet Handler Pro Certificate | **Elizaveta_Ptotshaya**: Dragonfruit Fox |
+| 06:55 | **Demon_alternacc**: Latte Kitsune (NFR), Copycat (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **michu23angmk**: Turtle (FR) |
+| 06:55 | **kailaplays44**: Strawberry Tortle | **AYTLOON**: Water Rabbit (MFR) |
+| 06:55 | **Lynn_n77**: Ride-A-Pet Potion | **00iAngell**: Cherry Blossom Flower Sticker ×18 |
+| 06:55 | **BulbyUnder**: Unicorn, Caramelgeist (N) | **Bushra_Rocket8678**: Ride-A-Pet Potion |
+| 06:55 | **pinponkgoku2**: Pet Handler Pro Certificate, Ride-A-Pet Potion ×4 | **gingerlove4333**: Ice Cream Cone Hat |
+| 06:55 | **raccoonybaloony**: Crystal Egg ×14 | **Margo_LoveRoblox**: Ride-A-Pet Potion |
+| 06:55 | **Youdi_off**: Pet Handler Pro Certificate ×3 | **xXKan_CanadaXx**: Frost Fury (FR) |
+| 06:55 | **eeliasxcx**: Pain au Chat ×12 | **puIs9r**: Ride-A-Pet Potion ×3 |
+| 06:55 | **azxpredxtorn**: Cryptid (R) | **sweetpinkcryptid**: Strawberry Shortcake Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (R), Pupcicle (N) ×2 |
+| 06:55 | **XxArmy_UvUxX**: Pain au Chat (MFR) | **derajsydjxjs**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
+| 06:50 | **Jungkook12647**: Chihuahua (N) ×3, Ginger Cat (M), Mighty Haetyphoon Animated Sticker, Hooray Pink Mega Neon Paint, Burger Bun Hat, Chihuahua ×4 | **NothingtoCowAdoptm24**: Munchkin Cat |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
