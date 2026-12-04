@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 14:56 UTC by the scrape workflow._
+_Updated 2026-12-04 15:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 14:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 108,597 | 2026-12-04T14:56 |
-| elve | 24 | 124,953 | 2026-12-04T14:55 |
+| amvgg | 24 | 108,874 | 2026-12-04T15:00 |
+| elve | 24 | 125,024 | 2026-12-04T15:01 |
 
-## AMVGG completed trades: 107,582 total
+## AMVGG completed trades: 107,594 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 2,369 |
+| 2026-12-04 | 2,381 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 14:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 15:00 | **kaibodydump**: Haetae (N) | **xRenyyi**: Alpaca (MFR) |
+| 15:00 | **LaymushkaUwU**: Pet Handler Pro Certificate | **Anna_Anna22800**: Dire Wolf (M) |
+| 15:00 | **vlados_krash**: Tilcayo, Fly-A-Pet Potion | **cirocrack2020**: Arctic Fox (R), Pupcake (NR), Rose Dragon (R), Seahorse (MFR), Sasquatch (M) |
+| 15:00 | **madislimeg**: Haetyphoon ×4, Ride-A-Pet Potion | **K1MM007**: Guardian Lion (MFR), Dragonfruit Fox ×2 |
+| 15:00 | **alipolinax**: Onza ×3, Pomeranian ×3, Ibis ×4, Orange Betta Fish ×4, Sea Angel ×2, River Otter ×2 | **sjkshwiei**: Ride-A-Pet Potion |
+| 15:00 | **Kira9975335**: Axolotl (FR) | **melynagamer3**: Fly-A-Pet Potion |
+| 15:00 | **XSASUKEXNARUTOXKIBA**: Majestic Pony (MFR), Great Pyrenees (MFR), Happy Duckling (MFR), Partridge (MFR), Koala (MR), Waffle Wyrm (MR), Ghost Wolf (M), Wildfire Hawk (NFR), Merry Mistletroll (NR), Winter Doe (NR), Maine Coon (MR), Pomeranian (M), Copycat | **vyqwaint0870**: Arctic Reindeer (NFR) |
+| 15:00 | **Chocolate_crush10**: Panda Pal, Spring Bunny Hood, Aurora Fox | **Meow12milo**: Tiny Wings |
+| 15:00 | **Lozi_loz**: Tri-horned Treehopper | **pinkysworn**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 15:00 | **trythisrye8**: Peppermint Penguin (NR), Peppermint Penguin (NFR), Copycat | **shadowxxx14jl**: Peppermint Penguin (R) ×5, Mini Pig (FR), Cow (FR), Ride-A-Pet Potion |
+| 15:00 | **231dandy132**: Kangaroo (NFR), Octopus (R) | **Lila_Chanbibi**: Crocodile (NFR) |
+| 15:00 | **sunday0_01**: Gecko (MR), Ride-A-Pet Potion ×2 | **mell0rxs**: Headless Horse (MR) |
 | 14:56 | **stargerthings_fan198**: Christmas Pudding Pup, Peppermint Penguin (R) | **Vannyneyleyy**: Candicorn (N) |
 | 14:56 | **kaas_kindjesss**: Snowball Pug (MFR), Onza (M), Thinking Hat, Slimingo Feather Teleporter, Shadow Dragon Animated Sticker | **smduglyho67**: Ice Wolf (NFR) |
 | 14:56 | **xXTeaganBreeXx**: Fly-A-Pet Potion ×18 | **Miner_Beast34**: Cow (FR) |
-| 14:56 | **loiol1004**: Kelp Crewmate ×3, Snorgle ×5, Yellow-Lipped Sea Krait ×3, Sado Mole (N), Sado Mole ×2, Ratatoskr, Show Pony ×2, Piranha | **Lozi_loz**: Ride-A-Pet Potion |
-| 14:56 | **Lerunhi**: Fly-A-Pet Potion ×10 | **AIexPIaysRBX**: Flamingo (FR) |
-| 14:56 | **LolaThePrincess54321**: Great Pyrenees (MFR) | **CoastLune**: Crocodile (FR) |
-| 14:56 | **admamvgg1**: Fly-A-Pet Potion, Butter Knife | **CHS119**: Cattuccino (M) |
-| 14:56 | **wellnmls**: Candicorn (R), Vanilla Penguin | **MinaraEto**: Pig (FR), Dango Penguins (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 14:56 | **cryptidrebound**: Red Crowned Crane, Pomeranian, Crystal Egg, Toxic Kaijunior ×2, Cherub Chipmunk ×2, Turtle Doves ×6, Tree Sasquatch ×2, Tarantula ×2, Punk Pony | **polinalollipolly**: Ride-A-Pet Potion |
-| 14:56 | **obriganhik_l**: Ride-A-Pet Potion | **nika663491**: Cat (NR), Orca (R), Golden Griffin, Purrowl, Endangered Egg ×3, Diamond Griffin, Orangutan (N) |
-| 14:56 | **vaporeonxD300**: Dango Penguins (R) ×2 | **Hewdry**: Jester Dragon (FR) |
-| 14:56 | **maria_256535**: Berry Cool Cube (FR) | **getsdar**: Ride-A-Pet Potion |
-| 14:56 | **Harry_Stopme**: Dragonfruit Fox (N) ×3, Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 | **neq1xi**: Strawberry Shortcake Bat Dragon (FR) |
-| 14:56 | **LiekeLuvsWillow**: Papa Moose (NR) | **kaylamicmi**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×8 |
-| 14:56 | **LiekeLuvsWillow**: Evil Unicorn (FR) | **Amvgg_Amvggg**: Mini Pig (FR), Kangaroo (NFR), Dango Penguins ×10, Fly-A-Pet Potion, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
