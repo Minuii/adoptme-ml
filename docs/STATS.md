@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 13:01 UTC by the scrape workflow._
+_Updated 2026-12-04 13:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 13:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 101,638 | 2026-12-04T13:00 |
-| elve | 24 | 117,893 | 2026-12-04T13:01 |
+| amvgg | 24 | 102,211 | 2026-12-04T13:11 |
+| elve | 24 | 118,638 | 2026-12-04T13:10 |
 
-## AMVGG completed trades: 107,061 total
+## AMVGG completed trades: 107,126 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 1,848 |
+| 2026-12-04 | 1,913 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 13:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:00 | **k1rmiss**: Candicorn | **Sofixzz122**: Tilcayo |
-| 13:00 | **ILOvEuMops**: Owl (FR), Haetae (FR) ×2, Blazing Lion | **Trixcaughtlackin**: Shadow Dragon (FR) |
-| 13:00 | **formalepoch**: Werewolf (NFR) | **Cboyd112010**: Bush Elephant (NFR) |
-| 13:00 | **woofwizz**: Vampire Dragon (NFR), Chick (MR) | **Frost90white**: Cerberus (MFR) |
-| 13:00 | **nraleci**: Ram (NFR) | **califxrmula**: Ride-A-Pet Potion ×7 |
-| 12:56 | **Cutepatate088**: Parrot (FR) | **azxpredxtorn**: Strawberry Penguin (MFR), Business Monkey (MFR), Munchkin Cat (R), Puffin, Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 12:56 | **missy_Artz**: Chocolate Dutch Guinea Pig (MFR), Ram (MFR), Pig (FR), Tree Kangaroo (NFR), Tiny Wings | **taekkaun**: Munchkin Cat (MFR) |
-| 12:56 | **pjpjash**: Fly-A-Pet Potion, Copycat (R) | **wldnsdlrnldudna**: Goth Shoes, Skeleton Winged Glider, Cotton Candy Hat, King Bee |
-| 12:56 | **bacon092631**: Dango Penguins (M), Dragonfruit Fox (M) | **Totallynot_meng**: Munchkin Cat (MFR) |
-| 12:56 | **noob1962963**: Haetyphoon ×6, Flash Weasel ×6 | **hukiss_i**: Rainbow Maker |
-| 12:56 | **blackcupkakeuwu**: Lion Cub (NFR), St Bernard | **tifany_kats**: Owlbear (NR), Frost Fury (R), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 12:56 | **roblox_user_8676283275**: Giraffe Backpack, Arctic Fox (R) | **sashalox13345**: Rainbow Maker |
-| 12:56 | **YumitsuLol**: Purrowl (N) | **bbkxrby**: Choccybunny Box ×18 |
-| 12:56 | **azxpredxtorn**: Latte Kitsune (MFR), Scorching Kaijunior (MFR) | **TANSKlN**: Haetyphoon (MFR) |
-| 12:56 | **hiyuki_404**: Siamese Cat (FR) | **hygra0**: Matcha Cat, Glormy Leo (NR) |
+| 13:11 | **wolf20302035**: Cherry-On-Top | **HAH_me99**: Unicorn (MFR), Hare (NFR), Ride-A-Pet Potion |
+| 13:11 | **suzy072211**: Owl (FR) | **sleepy_s0ren**: Siamese Cat (MFR), Alley Cat (MFR) |
+| 13:11 | **shadnev**: Cabbit (R), Ride-A-Pet Potion, Moose Calf | **tnnniio**: Peppermint Penguin |
+| 13:11 | **2illiberal**: Lava Dragon (NFR), Baku (MR), Kitty Bat (MFR), Axolotl (NFR), Narwhal (MR), Pain au Chat (N), Chihuahua (N), Ride-A-Pet Potion ×3 | **3mm1_Cat**: Arctic Reindeer (FR) |
+| 13:11 | **vmpiahs**: Fly-A-Pet Potion, Ride-A-Pet Potion | **henamilinxoml**: Fleur De Ice (NFR) |
+| 13:11 | **Kety222222222**: Munchkin Cat (NR) | **murdered_girl100**: Chocolate Chip Bat Dragon (FR) |
+| 13:11 | **rasediva**: Pet Handler Pro Certificate | **nasttt210**: Mrs. Whiskerpips (M) |
+| 13:11 | **iaintgettinghacked_0**: Candyfloss Chick (R), Moon Rabbit (MR) | **boundedmoney**: Chocolate Dutch Guinea Pig (MFR), Ride-A-Pet Potion |
+| 13:11 | **DIOO_839**: Fly-A-Pet Potion ×18 | **AzamatR11**: Cow (FR) |
+| 13:11 | **alipolinax**: Royal Fairytale Egg ×2, Magma Snail ×4, Mrs. Whiskerpips ×2 | **iiskye_0**: Ride-A-Pet Potion |
+| 13:11 | **yk_xlea**: Kangaroo (NFR) ×3 | **azxpredxtorn**: Haetyphoon (MFR) |
+| 13:11 | **MatchaL0veer**: Halo | **Kety222222222**: Munchkin Cat (NFR), Ride-A-Pet Potion, Bunny Swirl |
+| 13:11 | **nainalt5**: Pain au Chat ×2, Chihuahua ×3, Elasmosaurus, Blue Ringed Octopus, Indian Flying Fox, Halloween White Skeleton Dog, Clownfish ×2, Rice Cake Rabbit, Sloth, Pudding Cat, Albatross, Catte, Green Amazon, Giant Black Scarab | **zeejnaa**: Koi Carp (MFR) |
+| 13:11 | **Mama_mama978**: Forest Sprite (M) | **UnUcreepy**: Glormy Crab, Summer Walrus |
+| 13:11 | **SirCartier410**: Pterodactyl (MFR), Australian Kelpie (MFR), Emu (MFR), Seahorse (MFR), Narwhal (MFR), Merhorse (MFR), Lunar Ox (MFR) | **icegabs**: Grim Dragon (FR), Fly-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
