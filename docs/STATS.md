@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 08:15 UTC by the scrape workflow._
+_Updated 2026-12-04 08:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 08:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 88,457 | 2026-12-04T08:15 |
-| elve | 24 | 103,038 | 2026-12-04T08:15 |
+| amvgg | 24 | 88,877 | 2026-12-04T08:25 |
+| elve | 24 | 103,782 | 2026-12-04T08:25 |
 
-## AMVGG completed trades: 106,303 total
+## AMVGG completed trades: 106,314 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 1,090 |
+| 2026-12-04 | 1,101 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 08:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:20 | **WGHIEJ80**: Guardian Lion (NR), Cerberus (MFR), Dodo (FR), Latte Kitsune (FR), Tilcayo | **Kvammletitraketa**: Fairy Bat Dragon (NFR) |
+| 08:20 | **eifjrjjdcidu**: Fly-A-Pet Potion ×18 | **Agro_Shkolnik3**: Strawberry Shortcake Bat Dragon (FR) |
+| 08:20 | **Nastenka_roblox12345**: Christmas Pudding Pup, Jousting Horse (R), Reindeer (FR) | **quesidella**: Bauble Buddies (MFR) |
+| 08:20 | **7H3ST**: Strawberry Tortle, Fly-A-Pet Potion | **lokin2145**: Kangaroo (FR) |
+| 08:20 | **Inganta07**: Dragonfruit Fox | **LovingZayn23**: Snow Monkey |
+| 08:20 | **deandrapisang**: Spring Bunny Feet | **faebnny**: Tutu, Rain Hat, Eaten Donut, Chick Hat |
+| 08:20 | **MemeAethetic**: Munchkin Cat (R) | **xyza_starsmonica**: Dango Penguins ×6 |
+| 08:20 | **karnaval545**: Cow (FR) | **Thatscute18**: Alpaca (R), Ride-A-Pet Potion, Pet Handler Pro Certificate |
+| 08:20 | **pyetrogamer2345**: Cryptid (FR) | **IkbenKrisje**: Blazing Lion (FR) |
+| 08:20 | **Diego805503**: Candicorn, Fly-A-Pet Potion ×2, Pet Handler Pro Certificate ×2, Horse | **LiptonP13**: Turtle (R) |
+| 08:20 | **nic0l3xxe**: Cow (FR), Ride-A-Pet Potion | **delcavjk**: Strawberry Shortcake Bat Dragon (FR) |
 | 08:15 | **addmysecondaccount**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
 | 08:15 | **gyrex111**: Cabbit (FR) | **Ananananmeme**: Aussie Egg ×6 |
 | 08:15 | **Anxbetwen**: Dragonfruit Fox ×2 | **002Jayy**: Dango Penguins ×2 |
 | 08:15 | **sandraaxyx**: Sugar Glider (FR), Giant Anteater (R), 2D Kitty | **dollhomestead**: Strawberry Shortcake Bat Dragon (FR) |
-| 08:15 | **NotSweatyOnion**: Flash Weasel ×8 | **Demon_alternacc**: Cow (FR), Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 08:15 | **vvqGphcQ01wDXV**: Dragonfruit Fox ×18 | **dadjio6alt**: Pet Handler Pro Certificate ×18 |
-| 08:15 | **eeliasxcx**: Pain au Chat ×4 | **CCAikihiro**: Ride-A-Pet Potion |
-| 08:15 | **alina39482**: Pet Handler Pro Certificate | **azxpredxtorn**: Dire Wolf (M) |
-| 08:15 | **ohinam**: Hot Doggo (FR) | **flower_1851**: Fly-A-Pet Potion ×18 |
-| 08:15 | **hdudfnfi**: Fly-A-Pet Potion | **azxpredxtorn**: Dire Wolf (M) |
-| 08:15 | **azxpredxtorn**: Alley Cat (NR), Flaming Fox (NR), Ice Cream Cone Hat, Zombie Buffalo, Owlbear | **mxrgan66**: Strawberry Shortcake Bat Dragon (FR) |
-| 08:15 | **Rital_qwqm**: Alley Cat (NFR), Husky (NFR), Spring Bunny Nose, Strawberry Clip | **mxrgan66**: Honey Badger (NFR) |
-| 08:15 | **f11wersit**: Happy Duckling (MFR) | **o2iXD_two**: Ride-A-Pet Potion ×10 |
-| 08:15 | **ohinam**: Cabbit (FR) | **AgaT_Wayy**: Fly-A-Pet Potion ×16 |
-| 08:11 | **hi8186571**: Mochi Meow ×5 | **Nayvna_n**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
