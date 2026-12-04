@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 11:46 UTC by the scrape workflow._
+_Updated 2026-12-04 11:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 11:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 97,724 | 2026-12-04T11:45 |
-| elve | 24 | 113,998 | 2026-12-04T11:46 |
+| amvgg | 24 | 98,226 | 2026-12-04T11:56 |
+| elve | 24 | 114,617 | 2026-12-04T11:55 |
 
-## AMVGG completed trades: 106,840 total
+## AMVGG completed trades: 106,855 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 1,627 |
+| 2026-12-04 | 1,642 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 11:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:45 | **NoRiskNoFun_12**: Arctic Reindeer (FR) | **Xz_CookiezrFlickerEr**: Strawberry Shortcake Bat Dragon (FR), Frog (N), Yeti (N), Arctic Fox (R) |
-| 11:45 | **molqrx**: Retired Egg ×4 | **lisl109**: Purrowl |
-| 11:45 | **luna_timide28**: Fly-A-Pet Potion | **iiLxy_MoonStxr**: Dragon (NFR), Chihuahua, Wolf |
-| 11:41 | **xxjohnjokexx**: Shrew (NFR) | **Ariqnale**: Kangaroo (FR) |
-| 11:41 | **syasyarizky112**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 | **miuehla**: Spring Bunny Hood, Pancake Stack, Jeff's Nametag, Butter Knife, Cotton Candy Hat |
-| 11:41 | **madislimeg**: Lion Cub (MFR), Haetyphoon (MFR), Caelum Cervi (MFR), Honey Badger (MFR), Velocirooster (MFR), Ring-Tailed Lemur (MFR), Rose Dragon (MFR), Hare (MFR), Flaming Fox (MFR), Tree Kangaroo (MFR), Gaelic Fae (MFR) | **XxkfirxbushxX**: Bat Dragon (FR) |
-| 11:41 | **Geo4EverLul**: Dragonfruit Fox ×4 | **doidinha52349k**: Ride-A-Pet Potion ×8 |
-| 11:41 | **Stxrrynight0303**: Crystal Egg ×6 | **Siaaxq0**: Glamicorn Purse Pet |
-| 11:41 | **NekitPolyakov18**: Dragonfruit Fox, Waffle Wyrm (R) | **Kimyoungha0302**: Turtle Doves (NR), Golden Hummingbird (R), Blossom Snake (NR) |
-| 11:41 | **skyeeeeeeeee_999**: Dragonfruit Fox ×9 | **doidinha52349k**: Ride-A-Pet Potion ×18 |
-| 11:41 | **ohinam**: Chocolate Chip Bat Dragon (FR) | **Quizzaff**: Fly-A-Pet Potion ×18 |
-| 11:41 | **Gglecyl0**: Catte, Jester Dragon, Spring Bunny Feet | **sunday0_01**: Frost Fury (FR) |
-| 11:41 | **ingravved**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×5 | **NNuWiIxxX_14**: Siamese Cat (R) |
-| 11:41 | **z1xun8**: Fly-A-Pet Potion | **xiparo**: Pet Handler Pro Certificate |
-| 11:41 | **Gglecyl0**: Ride-A-Pet Potion ×6 | **KyraPidgorn**: Frost Fury (FR) |
+| 11:56 | **dark_princess6660**: Fallow Deer (R), Harp Seal ×3 | **n0tl1ia**: Arctic Fox (R) |
+| 11:56 | **wowohaha17**: Swan (N), Ride-A-Pet Potion | **NNuWiIxxX_14**: Swan (NFR) |
+| 11:56 | **alipolinax**: Scarecrow Horse (N), Starhopper, Steppe Lion, Tree Sasquatch (N), Violet Friend ×2 | **hdhvsjosh**: Ride-A-Pet Potion |
+| 11:56 | **HE4RTS_4CECE**: Candicorn (NFR), Fly-A-Pet Potion | **sh9qi**: Cheetah (MFR) |
+| 11:56 | **adoptmeholderboang**: Evil Unicorn (FR), Turtle (FR) ×2, Fly-A-Pet Potion | **potbee59**: Crow (FR) |
+| 11:56 | **Only_elias08**: Frost Dragon (MFR), Peppermint Penguin (R) | **RhodesyMate16**: Hedgehog (MFR), Dalmatian (MFR) |
+| 11:56 | **ysaazik_0**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Mal252678**: Copycat |
+| 11:51 | **roblox_user_8676283275**: Giant Gold Scarab (MFR) | **fahrodupencheng**: Munchkin Cat (MFR) |
+| 11:51 | **xiparo**: Pain au Chat ×18 | **dnei30fast**: Fly-A-Pet Potion ×2 |
+| 11:51 | **Mydebes**: Jester Dragon (NFR), Pupcicle | **tytyty_1357937**: Kangaroo (FR) |
+| 11:51 | **Crystal_andLisa**: Goose (NFR), Rainbow Maker, Ice Cream Cone Hat | **HE4RTS_4CECE**: Giant Panda (FR), Water Rabbit (MR) |
+| 11:51 | **doritosandfrenchfry**: Peppermint Penguin (MFR), Mini Pig (MFR), Royal Corgi (MFR), Ride-A-Pet Potion | **ijustwannatradeo**: Giraffe (NFR) |
+| 11:51 | **Tofu66891**: Werewolf (NFR), Tio De Nadal | **lii_iiza**: Dalmatian (FR) |
+| 11:51 | **funsashamen**: Turtle (R), Kangaroo (FR), Ride-A-Pet Potion ×6, Chimera | **Muchnoe228**: Turtle (NFR) |
+| 11:51 | **beatsvic**: Crow (MFR), Candyfloss Chick (MFR), Sugar Glider (MFR), Albino Monkey (MFR), Flaming Fox (MFR) | **RhodesyMate16**: Balloon Unicorn (MFR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
