@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 00:46 UTC by the scrape workflow._
+_Updated 2026-12-04 00:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 00:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 69,848 | 2026-12-04T00:45 |
-| elve | 24 | 80,378 | 2026-12-04T00:46 |
+| amvgg | 24 | 70,303 | 2026-12-04T00:56 |
+| elve | 24 | 81,189 | 2026-12-04T00:55 |
 
-## AMVGG completed trades: 105,335 total
+## AMVGG completed trades: 105,350 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 122 |
+| 2026-12-04 | 137 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 00:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:41 | **shodidodi**: Bobageist, Bubblegeist, Caramelgeist, Ruddy Duck (N), Sneak Weasel, Pandaguin Glooptodog ×2, Mummy Spider ×4, Black Dog, Paint Sealer, Bat, Stygian Hang Glider, Japanese Snow Fairy, Clumpty, Endangered Egg | **Isabellathe1123**: Ride-A-Pet Potion |
-| 00:41 | **Tiltedtyler2012**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×5 | **bolzani001111**: Dragonfruit Fox ×9 |
-| 00:41 | **NathanPlayz83**: Diamond King Penguin (MFR), Lion (FR) | **zeejnaa**: Red Dutch Guinea Pig (MFR) |
-| 00:41 | **snoopycutiesf**: Harp Seal (MR) | **v_hollowed**: Puffer Fish (M), White Chef Hat ×2, Rain Hat ×2 |
-| 00:41 | **Brooklyn_Ohio**: Hooray ×2, Puptune | **Lumina20265**: Ride-A-Pet Potion |
-| 00:41 | **biq_at222**: Bush Elephant (FR), Ride-A-Pet Potion ×2 | **Seemydescfortrade**: French Bulldog (MFR) |
-| 00:41 | **AdoptmeFeinTrades**: 2022 Birthday Party Horn | **lqcedluvinq**: Cobra (MFR) |
-| 00:41 | **MOGGYJAM**: Retired Egg ×12 | **cute547903**: Pain au Chat |
-| 00:41 | **daisyflowrrz**: Haetyphoon | **amalia_amy444**: Copycat (FR) |
-| 00:41 | **yeetimaheadout7**: Slime (MFR) | **leftmyhoodie**: Chocolate Dutch Guinea Pig (MFR) |
-| 00:41 | **StankFart_Jr**: Copycat (MFR), Snow Monkey (MFR), 2022 Birthday Cake | **Shadx_1553**: Giant Panda (FR) |
-| 00:41 | **Sverra**: Amethyst Skies Mega Neon Paint, Pain au Chat | **nesslixi**: Hooray Pink Mega Neon Paint |
-| 00:41 | **nesslixi**: Amethyst Skies Mega Neon Paint | **z3rodayer**: Frosty Glow Mega Neon Paint |
-| 00:41 | **insano_6678**: Matcha Cat (FR), Sushi Penguin | **XxlillylovenatureXx**: Arctic Fox (R) |
-| 00:41 | **AsianIceCold**: Parrot (FR), Evil Unicorn (FR) | **mimoiroblox1**: Owl (FR), Border Collie (NR), Santa Hat, Tiny Wings, Ride-A-Pet Potion ×2 |
+| 00:51 | **allotoi000**: Forest Sprite (M) | **Littleunicorn_6795**: Retired Egg ×18 |
+| 00:51 | **hellin_flames**: Otter ×18 | **Buflinne**: Admin Abuse Egg ×9 |
+| 00:51 | **Jorge4985**: Jekyll Hydra, Peppermint Penguin, Grim Dragon (R), Candyfloss Chick, Pig (R) | **Jana_ashtetic**: Cryptid (FR) |
+| 00:51 | **theking_56yt**: Balloon Unicorn (R), Ride-A-Pet Potion | **Hikonik**: Cryptid (FR), Kangaroo (NFR), Peppermint Penguin (FR) |
+| 00:51 | **Andresito1246789**: Owl (FR), African Wild Dog (FR), 2022 Birthday Party Hat, Goose, Mini Pig, Tiny Wings | **mgodson6**: Jekyll Hydra (MFR) |
+| 00:51 | **Lexixbxba**: Giraffe (NFR) | **higuysitskobe**: Frost Dragon (NFR), Shark Puppy (MFR), Tiny Wings, Giant Anteater (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 00:51 | **ChilicheeseONtopss**: Elephant (FR) | **xsp0d3**: Rain Cloud Hat, Chocolate Dutch Guinea Pig |
+| 00:51 | **elproXD_7v7**: Pain au Chat ×7 | **RainBOW_Vam47**: Fly-A-Pet Potion |
+| 00:51 | **CEMEH_HOCKOB**: Merhorse (M), Pupcicle | **Sleepy_Sonya112**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 00:51 | **AltAccForNeblio**: Ride-A-Pet Potion | **CEMEH_HOCKOB**: Candyfloss Mega Neon Paint |
+| 00:51 | **Zutory_BestSimp**: Alley Cat | **HanjiwwAlt**: Pupcicle (NFR) |
+| 00:51 | **iluvpuppyyy**: Cryptid (MFR), Kangaroo (FR), Silverback Gorilla | **FloriasUgc**: Strawberry Shortcake Bat Dragon (MFR), Chocolate Chip Bat Dragon (MFR), Fairy Bat Dragon (MFR) |
+| 00:51 | **Scar_3090**: Snow Monkey (M), Dragonfruit Fox ×4, Ride-A-Pet Potion | **Kui_Yeager**: Dragonfruit Fox (MR) |
+| 00:51 | **Inclemnc**: Strawberry Shortcake Bat Dragon (FR) | **Aliomo4051**: Haetyphoon ×7 |
+| 00:51 | **molqrx**: Retired Egg ×4 | **zoy_zauce4life**: Purrowl |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
