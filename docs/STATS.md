@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 08:01 UTC by the scrape workflow._
+_Updated 2026-12-04 08:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 08:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 87,906 | 2026-12-04T08:00 |
-| elve | 24 | 102,304 | 2026-12-04T08:01 |
+| amvgg | 24 | 88,272 | 2026-12-04T08:11 |
+| elve | 24 | 103,020 | 2026-12-04T08:10 |
 
-## AMVGG completed trades: 106,259 total
+## AMVGG completed trades: 106,289 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 1,046 |
+| 2026-12-04 | 1,076 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:00 | **poly0950**: Ride-A-Pet Potion ×5 | **lisathefunnypig**: Aussie Egg |
-| 08:00 | **Yakkuji**: Christmas Pudding Pup (R) | **Chelavek_pauka**: Ride-A-Pet Potion ×6 |
-| 08:00 | **edadeop8**: Velocirooster, Chocolate Dutch Guinea Pig, Chihuahua | **nuggets0162**: Wooly Rhino (N) |
-| 08:00 | **mankaccmiraevb13**: Ride-A-Pet Potion ×3, Siamese Cat (R) | **itemhouse1**: Turtle (FR) |
-| 08:00 | **Ilovefortnighttehe**: Shark Puppy (N), Alien Eyes Hat | **zianagirls**: Dango Penguins (M) |
-| 08:00 | **viviadoptme18**: Dalmatian (FR), Cabbit (R) | **l0v3pure**: Blazing Lion |
-| 08:00 | **Yakkuji**: Sugar Glider (FR), Fly-A-Pet Potion ×4 | **Iriziko**: Jellyfish (NR) |
-| 08:00 | **ReadyWest**: Sea Angel ×7 | **Fayba42123**: Ride-A-Pet Potion |
-| 08:00 | **zee55510**: Snow Monkey, Chocolate Dutch Guinea Pig | **LovingZayn23**: Ride-A-Pet Potion ×3 |
-| 07:55 | **bbbbbbbbbbbbbbiuu**: Balloon Unicorn (FR), Haetae (FR) | **DeviousScorpioYT**: Strawberry Shortcake Bat Dragon (MFR) |
-| 07:55 | **queenofindia123**: Turtle (FR), Swan (NFR), Ride-A-Pet Potion | **stqrvee**: Peppermint Penguin (FR) |
-| 07:55 | **madislimeg**: Ancient Dragon (MR) | **dadjio6alt**: Ride-A-Pet Potion ×2 |
-| 07:55 | **missy_Artz**: Peppermint Penguin (R), Candyfloss Chick, Water Moon Bear, Vulture, Crystal Egg | **kotenokoops**: Pig (FR), Spring Bunny Hood, Kangaroo (NFR) |
-| 07:55 | **Xaiverbiggy**: Strawberry Shortcake Bat Dragon (MFR), Cabbit (MFR), Siamese Cat (MFR), Naughty Mistletroll (MFR), Polar Bear (MFR), Pink Cat (MFR), Tilcayo (FR), Fly-A-Pet Potion ×4, Pet Handler Pro Certificate ×4 | **TANSKlN**: Alpaca (MFR), Balloon Unicorn (NFR) |
-| 07:55 | **sneganii**: Chocolate Chip Bat Dragon Backpack, Unicorn (R), Pain au Chat, Chihuahua | **llkkiop12345**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 08:11 | **hi8186571**: Mochi Meow ×5 | **Nayvna_n**: Ride-A-Pet Potion |
+| 08:11 | **Almaz_Creamy**: Dragonfruit Fox ×3 | **chlo333_alt**: Matcha Cat |
+| 08:11 | **DreamWalker_47**: Jellyfish (R) | **Almaz_Creamy**: Matcha Cat, Red Dutch Guinea Pig |
+| 08:11 | **milkshake2_024**: Picnic Basket, Puppeteer Hand | **GamingKgirl**: Shadow Rider |
+| 08:11 | **KyraPidgorn**: Hedgehog (FR) | **U_sulla**: Cow (NFR) |
+| 08:11 | **Mskaelaniii**: Turtle (NFR), Dango Penguins (MR), Kangaroo (FR) | **dw4rkz**: Unicorn Horn ×2, Rain Cloud Hat, Tiny Wings, Ice Cream Cone Hat, Cherry Blossom Hang Glider, Spring Bunny Hood ×3, Unicorn Backpack, Spring Bunny Nose ×2, Spring Bunny Feet, Red Dutch Guinea Pig |
+| 08:11 | **dogieburn**: Ride-A-Pet Potion | **Baddiebadussey**: Manta Ray (N) |
+| 08:11 | **L_person21**: Fairy Bat Dragon (FR) | **jtdyc13**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion |
+| 08:11 | **vilenaplatonova**: Fly-A-Pet Potion | **xiparo**: Chihuahua ×7 |
+| 08:06 | **bunniegifs_x**: Bush Elephant (FR) | **k1tt3n_mp4**: Unicorn (MFR), Spring Bunny Feet, French Bulldog |
+| 08:06 | **human4691236**: Munchkin Cat (NFR), Snowball Pet (NR) | **uanaaaaa_6653**: Strawberry Shortcake Bat Dragon (FR) |
+| 08:06 | **ChezFX**: Pig (FR), Ride-A-Pet Potion | **hi8186571**: Jellyfish (FR) |
+| 08:06 | **beatsvic**: Hare (MFR), Llama (MFR), Rain Cloud Hat | **RBstela**: Haetyphoon (MFR) |
+| 08:06 | **gidrent**: Woolly Mammoth, Bat, Chocolate Labrador (N), Stegosaurus, Ground Sloth, Tasmanian Tiger, Persian Cat, Pomeranian, Garden Snake, Crimson Cape, Granny Wolf (N), Ladybug, Swordfish, Orca | **xikell**: Ride-A-Pet Potion |
+| 08:06 | **adoptmegolden93**: Cryptid (FR) | **1lydanielcaesar**: Strawberry Shortcake Bat Dragon (FR) ×3 |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
