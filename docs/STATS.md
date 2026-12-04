@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 15:41 UTC by the scrape workflow._
+_Updated 2026-12-04 15:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 15:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 111,619 | 2026-12-04T15:41 |
-| elve | 24 | 127,636 | 2026-12-04T15:40 |
+| amvgg | 24 | 111,906 | 2026-12-04T15:45 |
+| elve | 24 | 127,695 | 2026-12-04T15:46 |
 
-## AMVGG completed trades: 107,748 total
+## AMVGG completed trades: 107,789 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 2,535 |
+| 2026-12-04 | 2,576 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 15:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:36 | **meiikoraa**: Slimingo (N) | **Callme_Mary45**: Fly-A-Pet Potion |
-| 15:36 | **wowohaha17**: Ride-A-Pet Potion ×2 | **stworage**: Fly-A-Pet Potion, Hooray |
-| 15:36 | **Callme_Mary45**: Fly-A-Pet Potion | **GAV_6066**: Pupcicle (N) |
-| 15:36 | **niceplayeruwu**: Ride-A-Pet Potion | **CEMEH_HOCKOB**: Hare Box |
-| 15:36 | **niceplayeruwu**: Ride-A-Pet Potion | **CEMEH_HOCKOB**: Hare Box |
-| 15:36 | **Ems090311**: Fly-A-Pet Potion ×2 | **yujikinn**: Lava Wolf (R), Kiwi Kiwi |
-| 15:36 | **NVMLAURAU**: Cow (MFR), Giant Panda (R), Glormy Hound (MFR), Glormy Leo (MFR), Cabbit (NFR), Lamb (MFR) | **Cinzsins**: Giant Panda (NFR) |
-| 15:36 | **Kipko_52**: Pet Handler Pro Certificate ×4, Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **Larryy7890**: Rain Cloud Hat |
-| 15:36 | **VibingMelly**: Frost Unicorn (NFR), Chocolate Chip Bat Dragon (NFR), Mini Pig (R), Ice Cream Cone Hat | **Oliver20717**: Frost Dragon (FR), Cat |
-| 15:36 | **Kety222222222**: Munchkin Cat (NR), Fly-A-Pet Potion | **murdered_girl100**: Chocolate Chip Bat Dragon (FR) |
-| 15:36 | **diss0c1at1on**: Kangaroo (FR), Unicorn, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×11 | **Vitek_228666**: Cow (FR) |
-| 15:36 | **Vitek_228666**: Turtle | **ponchikshark9**: Candyfloss Chick (R), Ride-A-Pet Potion ×3 |
-| 15:36 | **Bluetikto_k**: Ram (MFR) | **AdoptMe_tillowl**: Owlbear (NFR) |
-| 15:36 | **syavcas**: Pine Marten ×3, Momma Moose, Pomeranian ×2, Eggnog Hare | **Fylaure**: Ride-A-Pet Potion |
-| 15:36 | **muniradypa**: Halloween White Skeleton Dog ×4 | **bloomysweetea**: Ride-A-Pet Potion |
+| 15:45 | **Devilss2010**: Ice Golem (F) | **PLS_COMOON1**: Fly-A-Pet Potion |
+| 15:45 | **cher_namagandaa**: Fly-A-Pet Potion | **daanz2**: Pet Handler Pro Certificate |
+| 15:45 | **Pansito_Kun0**: Crow (FR) | **bob4_boy**: Haetyphoon (MFR), Mighty Haetyphoon Animated Sticker, Haetyphoon (NFR), Haetyphoon (FR), Black Widow (NFR) |
+| 15:45 | **nunnulee_012310**: Hedgehog (FR) | **Klikkledo**: Candicorn (NFR), Christmas Pudding Pup (NR) |
+| 15:45 | **MyStarPets1**: Kangaroo Stroller, Pumpkin Stroller, Elephant Stroller, Strawberry Stroller, Reindeer Stroller, Banana Stroller, Hatched Egg Stroller, Swan Stroller, Scarebear Stroller, Balloon Stroller | **Groyidd_gg**: Fly-A-Pet Potion ×2 |
+| 15:45 | **CC_CreepyClown11**: Budgie Witch (M) | **MyStarPets1**: Skull Drum |
+| 15:45 | **Liptonss34256**: Ride-A-Pet Potion, Cat (NR) | **MyStarPets1**: Chicken (R) |
+| 15:45 | **Scar_3090**: Leopard Shark (MFR) | **faebnny**: Giant Anteater (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4, Red Fox (MFR), Many Mackerel |
+| 15:45 | **9vvdx**: Goose (NFR) | **rainthatxx**: Sugar Glider, Goose (R) |
+| 15:45 | **h4_cd**: Pet Handler Pro Certificate | **boundedmoney**: Alicorn (M) |
+| 15:45 | **LeapingTheSun**: Dalmatian (FR), Siamese Cat | **1heartst4rz**: Hedgehog (FR) |
+| 15:45 | **Milk_147017**: Ice Cream Cone Hat, Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet ×4, Banana Hat ×2 | **BMWSHKA666**: Fly-A-Pet Potion ×12 |
+| 15:45 | **RealVeronnisaa**: Basic Egg ×5 | **latajah140**: Retired Egg ×5 |
+| 15:45 | **2semechka**: Unicorn (FR) | **Bullka997**: Cerberus (FR) |
+| 15:45 | **derka_love**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Flaming Fox, Burger Boots | **Cosmo_syx**: Pudding Cat (MFR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
