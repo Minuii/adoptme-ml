@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 20:16 UTC by the scrape workflow._
+_Updated 2026-12-04 20:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 20:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 129,474 | 2026-12-04T20:15 |
-| elve | 24 | 143,432 | 2026-12-04T20:15 |
+| amvgg | 24 | 130,071 | 2026-12-04T20:25 |
+| elve | 24 | 144,194 | 2026-12-04T20:25 |
 
-## AMVGG completed trades: 108,946 total
+## AMVGG completed trades: 109,008 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 3,733 |
+| 2026-12-04 | 3,795 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 20:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:11 | **W1llow8te**: Flash Weasel (MFR), Leopard Cat (MR), Chihuahua (MR), Ballet Swan (MFR), Jester Dragon | **amvgg_acc7**: Siamese Cat (MFR), Flaming Fox (MFR), S'mores Raccoon (MFR) |
-| 20:11 | **KUTU_KET06**: Budgie Witch (M), Eggnog Dog | **wrixcte**: Ride-A-Pet Potion |
-| 20:11 | **Aliomo4051**: Arctic Reindeer | **bunniehop2012**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×4 |
-| 20:11 | **xcamillaomax**: Bubblegeist | **RenaPaluta**: Rice Cake Rabbit |
-| 20:11 | **FiresMiress**: Ride-A-Pet Potion | **Ch3rry_L1f3**: Samoyed (M) |
-| 20:11 | **dairymilk_111**: Monkey King (FR) | **Skygui777**: Sugar Glider (R) |
-| 20:11 | **florence_23111**: Strawberry Shortcake Bat Dragon (FR) | **Robline83**: Peppermint Penguin (FR), Husky (R) |
-| 20:11 | **x01pm**: Sushi Penguin (MFR), German Shepherd (MFR), Frost Phoenix (NFR), Indian Leopard (M) | **MICROCELE6BRITY**: Latte Kitsune (MFR) |
-| 20:11 | **henrissy0**: Ride-A-Pet Potion, Skelicorn (NF), Pterodactyl (NR), King Bee (R), Lunar Tiger (NR), Dragon (R) | **moonkaser_yt1**: Black Rhino (NR), Red Panda (NR), Hydra (NR), Bullfrog (NR), Ginger Cat (NR), Snorgle (NR), Buffalo (NR), Parakeet (NR) |
-| 20:11 | **The1AndOnlyClyde**: Hot Doggo (NFR), Albino Monkey (MFR), Munchkin Cat (MFR), Velocirooster (MFR) | **PrismaticRio**: Alpaca (MFR) |
-| 20:11 | **Katiebloxgaming2026**: Partridge (MR) | **isabella68078**: Ride-A-Pet Potion ×6 |
-| 20:11 | **xchansrighteyelashx**: Strawberry Shortcake Bat Dragon (NFR) ×2, Bunny Swirl (MR), Christmas Pudding Pup Bait, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **Katiebloxgaming2026**: Balloon Unicorn (FR) |
-| 20:11 | **ataraksuu**: Fly-A-Pet Potion | **daanz2**: Dango Penguins |
-| 20:11 | **sona6839**: Frostbite Bear (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Mr. Whiskerpips (MR), Pandaguin Glooptodog (M) | **CAXAPOKmrgx**: Turtle (FR) |
-| 20:11 | **CAXAPOKmrgx**: Grim Dragon (FR), Bunny Swirl (N) | **RobWOLF36loxa**: Turtle (FR) |
+| 20:25 | **dara11111_7**: Frost Unicorn (FR) | **cakezieeee**: Candicorn (FR) |
+| 20:25 | **Kitti_59350**: Toy Poodle (N), Water Rabbit, Lunar White Tiger, Oakee Knight, Little Lamb | **Vikakelera**: Fly-A-Pet Potion |
+| 20:25 | **xyna68**: Gemstone Egg ×4 | **FrostyLife8382**: Ride-A-Pet Potion ×2 |
+| 20:25 | **FurryMangle8783**: Dragonfruit Fox (FR), Dragonfruit Fox ×16 | **Adelina3007**: Jester Dragon (NFR) ×2, Jester Dragon |
+| 20:25 | **atracttion**: Haetyphoon (M), Toxic Kaijunior (M), Kaijunior (M) | **Blazemaster12345667**: Undead Jousting Horse (FR), Drake (MFR), Cow (FR), Llama (NFR), Flaming Fox (NR), Spring Bunny Nose |
+| 20:25 | **Zauka195**: Siamese Cat, Ride-A-Pet Potion ×2 | **kwrst4r**: 2022 Birthday Party Hat |
+| 20:25 | **Bits_rbx**: Ballet Swan | **R4kert**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
+| 20:25 | **AyoS3B**: Pupcake, Ladybug, Roadrunner | **Alians2111jeje**: Cherry Blossom Tree Sticker ×9, Cherry Blossom Flower Sticker ×9 |
+| 20:25 | **C0PHYAK**: Ride-A-Pet Potion ×18 | **lildaminii**: Kangaroo (FR) |
+| 20:25 | **AlphaTaToxicv1047**: Ride-A-Pet Potion, Fly-A-Pet Potion | **Boreykee222**: Shiver Wolf (NR) |
+| 20:25 | **Insxfferabl3**: Tealwood Monster, Beluga Whale (N) | **Alians2111jeje**: Cherry Blossom Flower Sticker ×9, Cherry Blossom Tree Sticker ×9 |
+| 20:25 | **ArianaFly1ng_p00f**: Copycat (N), Sakura Spirit (FR), Sakura Spirit (R), Nessie (FR), Sheeeeep | **archie_290**: Chocolate Chip Bat Dragon (FR) |
+| 20:25 | **zpro_jumpeur**: Dragonfruit Fox ×17 | **RBstela**: Cow (FR) |
+| 20:25 | **CELKAPOPKA**: Dragon (NFR) | **00iAngell**: Fly-A-Pet Potion |
+| 20:25 | **jojamojap**: Chihuahua ×4 | **Sxnny_Kylie**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
