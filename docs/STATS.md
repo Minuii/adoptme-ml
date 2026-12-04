@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 15:56 UTC by the scrape workflow._
+_Updated 2026-12-04 16:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 15:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 112,642 | 2026-12-04T15:56 |
-| elve | 24 | 128,478 | 2026-12-04T15:55 |
+| amvgg | 24 | 112,956 | 2026-12-04T16:00 |
+| elve | 24 | 128,551 | 2026-12-04T16:01 |
 
-## AMVGG completed trades: 107,819 total
+## AMVGG completed trades: 107,867 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 2,606 |
+| 2026-12-04 | 2,654 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 15:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:56 | **ALENKA56M**: Ride-A-Pet Potion | **latajah140**: Pet Handler Pro Certificate |
-| 15:56 | **FouWait1**: Mini Pig, Cow (R), Fairy Bat Dragon (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **roblox_user_9047853614**: Evil Unicorn (FR) |
-| 15:56 | **CydoneiQuartz**: Fly-A-Pet Potion ×18 | **dogsier02**: Cow (R) |
-| 15:56 | **ZzzTrades7**: Diamond Butterfly (FR) | **NotSweatyOnion**: Haetyphoon ×8, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
-| 15:56 | **NotSweatyOnion**: Haetyphoon | **sunday0_01**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 15:56 | **dieforthelasttime**: Dango Penguins (M), Toasty Red Panda, Albatross, Count Slothula, Hamster | **tokiplayz_omila**: Dango Penguins (MFR) |
-| 15:56 | **wxhappy**: Pain au Chat ×16 | **MckDull**: Ride-A-Pet Potion ×3 |
-| 15:56 | **wxhappy**: Pain au Chat ×9 | **dhirums**: Fly-A-Pet Potion |
-| 15:56 | **realestfrfr7**: Firefighter Gibbon (M), Gold Mahi Mahi (M), Black-Footed Ferret (M) | **Tyyyyy_tyy1**: Ride-A-Pet Potion ×3 |
-| 15:56 | **Bruno_Games76**: Shiver Cone Bait, Subzero Popsicle Bait | **robzi2pozzi2**: Japan Egg |
-| 15:56 | **Syzmnshxcm**: Copycat (NFR), Ride-A-Pet Potion ×2 | **sweetbwunnii**: Glormy Dolphin (MFR), Cozy Mistletroll (MFR), Lynx (MFR) |
-| 15:56 | **Milk_147017**: Ride-A-Pet Potion ×3, Cozy Mistletroll (R) | **alipolinax**: Fly-A-Pet Potion ×2 |
-| 15:56 | **DV8WYBF8YWS**: Bunny Swirl (MFR) | **Sawelii111**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion, Kiwi Kiwi, Chihuahua ×2, Pain au Chat ×2 |
-| 15:56 | **D00dle_C4t**: Christmas Pudding Pup (MFR), Cabbit (MFR) | **Tildurvildurhajkalas**: Peppermint Penguin (MFR) |
-| 15:56 | **rotpargamer**: Mochi Meow (M) ×2 | **chebiakk**: Ride-A-Pet Potion ×4 |
+| 16:00 | **xKo4kax**: Fly-A-Pet Potion ×12, Pig (FR), Ride-A-Pet Potion | **Vitek_228666**: Cow (FR) |
+| 16:00 | **killerman_xd1**: Fly-A-Pet Potion ×12 | **piripitiflautica2309**: Turtle (FR) |
+| 16:00 | **Kc_siris**: Cabbit (FR) | **jsisjs582**:  |
+| 16:00 | **matcha4ever67**: Ride-A-Pet Potion ×2 | **sonik_xlp**: Dragonfruit Fox |
+| 16:00 | **xxjohnjokexx**: Frost Dragon (FR), Evil Unicorn (FR), Evil Unicorn (R), Kangaroo (FR) | **karl_koto**: Owl (NFR) |
+| 16:00 | **Pyps_lol7**: Fairy Bat Dragon (FR) | **mhdX_X**: Turtle (FR) |
+| 16:00 | **Milk_147017**: Indian Leopard (MFR) | **kokklol_666**: Ride-A-Pet Potion ×5 |
+| 16:00 | **Ggyyuhhhj**: Halloween Slime Mega Neon Paint, Unicorn Leash, Bone Wings, RB Battles Trophy Hat, Snow Cloud Wings, Orangutan (N), Milk Choccybunny (N), Waffle Wyrm, Fossa, Mrs. Whiskerpips, Mouse (N), Bobageist ×2 | **Dashechka168**: Ride-A-Pet Potion ×2 |
+| 16:00 | **iaintgettinghacked_0**: Amami Rabbit, Cat (M), Rubber Ducky (M) | **chiefkeezzf**: Alien Eyes Hat |
+| 16:00 | **EXP1R55D**: Dango Penguins ×12 | **remona223**: Dragonfruit Fox ×12 |
+| 16:00 | **Evaaster**: Border Collie (NFR) | **0bliviousMel**: Goose (FR) |
+| 16:00 | **yiiiiiiiiiiboooop**: Dango Penguins (NR), Dragonfruit Fox ×3, Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×5 | **kiwiwkeq**: Strawberry Shortcake Bat Dragon (FR) |
+| 16:00 | **addmeon_mymain**: Bat Dragon (FR), Kangaroo (NFR), Turtle (R), Ride-A-Pet Potion | **IsraaxD007**: Frost Dragon (FR), Shadow Dragon (FR), Turtle (NFR) |
+| 16:00 | **GorobetsZP**: Siamese Cat, Bunny Swirl (MFR), Ride-A-Pet Potion | **3mm1_Cat**: Cabbit (FR) |
+| 16:00 | **U_uogty**: Paint Sealer ×7 | **SweetBubblyRina30**: Gemstone Egg |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
