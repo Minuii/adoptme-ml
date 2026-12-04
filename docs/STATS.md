@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 16:56 UTC by the scrape workflow._
+_Updated 2026-12-04 17:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 16:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 116,705 | 2026-12-04T16:56 |
-| elve | 24 | 131,974 | 2026-12-04T16:55 |
+| amvgg | 24 | 117,029 | 2026-12-04T17:00 |
+| elve | 24 | 132,041 | 2026-12-04T17:01 |
 
-## AMVGG completed trades: 108,108 total
+## AMVGG completed trades: 108,141 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 2,895 |
+| 2026-12-04 | 2,928 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 16:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:56 | **Vitek_228666**: Arctic Fox | **sjkshwiei**: Ride-A-Pet Potion ×7 |
-| 16:56 | **makcik_sakinah30**: Puffin | **sjkshwiei**: Ride-A-Pet Potion ×3 |
-| 16:56 | **kkbghlpk**: Ride-A-Pet Potion ×8 | **Sonya1020104**: Fallow Deer (FR) |
-| 16:56 | **Acakrojsm**: Tortuga de la Isla (R) | **pmpjmg1**: Pet Handler Pro Certificate ×3 |
-| 16:56 | **alipolinax**: Rabbit (N), Nurse Shark (N), Sea Skeleton Panda (N), Urchin (N), Jiggly Jerboa (N), Praying Mantis, Black Moon Bear ×2, Chanekeh ×4 | **Dashechka168**: Ride-A-Pet Potion |
-| 16:56 | **Lolxdbraez**: Giant Panda (FR), Arctic Fox (FR) | **Sonya1020104**: Strawberry Shortcake Bat Dragon (FR) ×2, Dalmatian |
-| 16:56 | **Mia13sophie13**: Chocolate Chip Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon | **ang3lxo30**: Cryptid (FR) |
-| 16:56 | **FrostyLife8382**: Ride-A-Pet Potion | **AwitaDeLimonn110**: Gemstone Egg ×2 |
-| 16:56 | **Klaysi_flayra**: Christmas Future Egg, Zodiac Minion Chick, Wolf, Bee | **Vikakelera**: Ride-A-Pet Potion |
-| 16:56 | **Realunbothrd**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 | **nastysa14888**: Munchkin Cat (FR) |
-| 16:56 | **Isevyra**: Unicorn (NR), Alicorn (MR), Shetland Pony Light Brown (R) | **dreamcatchers091**: Pupcake (M) |
-| 16:56 | **barYAxD**: Raccoon (MR), Puffin (R), Hare, Chocolate Dutch Guinea Pig | **Syzmnshxcm**: Pupcicle (MFR) |
-| 16:56 | **Lizyn4kaa**: Cow (FR) | **Tigrlutim**: Fly-A-Pet Potion ×7, Pet Handler Pro Certificate ×2, Ride-A-Pet Potion ×8, Arctic Fox (FR) |
-| 16:56 | **alimohamd00**: Hot Doggo (MFR), Fairy Bat Dragon (FR) | **LIRPICKdragon2022**: Giraffe (FR), Spring Bunny Hood |
-| 16:56 | **CME123TAHKA**: Purrowl ×11 | **Jup1ter5**: Ride-A-Pet Potion |
+| 17:00 | **AltForGgg1**: Ghost (N) | **faebnny**: Mule Baskets |
+| 17:00 | **oh_eql**: Fly-A-Pet Potion | **3anyda_xd**: Unicorn ×2 |
+| 17:00 | **admtradeonly**: Dragonfruit Fox (N) | **Burntydog**: Fly-A-Pet Potion ×6 |
+| 17:00 | **LIVlNGCORPSE**: Fly-A-Pet Potion | **luvyerh**: Pancake Stack |
+| 17:00 | **EthanNovaZoom2024**: Munchkin Cat ×2 | **nariseaq**: Ride-A-Pet Potion ×18 |
+| 17:00 | **bananaket619**: Tilcayo, Chocolate Dutch Guinea Pig (N) | **AMOANICOLE78**: Siamese Cat (FR) |
+| 17:00 | **chvk_caxapok56**: Sunrise Duckling (R), Gingerbread Mansion, Cotton Candy Hat, Paint Sealer | **ludmila_xdhs**: Soccer Stadium |
+| 17:00 | **luvvr4him**: Cherry Blossom Tree Sticker ×11, Cherry Blossom Flower Sticker ×3, Mochi Meow Tumble Animated Sticker, Soulfire Animated Sticker ×2, Frostbite Bear and Cub Animated Sticker | **Secret_Secretov321**: Fly-A-Pet Potion, Stitches (N) |
+| 17:00 | **FemkeWo**: Mrs. Whiskerpips (M) | **giovvanna7423**: Dango Penguins |
+| 17:00 | **lollipopleah7861**: Ride-A-Pet Potion | **Alina_02445**: Brown Springer Spaniel |
+| 17:00 | **makcik_sakinah30**: Fly-A-Pet Potion, Crystal Egg ×17 | **UwUErIkUwV**: Bunny Swirl (N) |
+| 17:00 | **aye_Lipa**: Rainbow Maker, Mini Pig (FR), Toaster Hat | **sarchive27**: Cryptid (FR) |
+| 17:00 | **iwannabeyours6456**: Ginger Cat, Gingerbread Mouse, Praying Mantis | **snickerss_gg**: Chihuahua |
+| 17:00 | **IconsChew**: Blazing Lion | **gogo549**: Moonbeam Butterfly (MFR), Swan (MFR), Ram (MFR), Siamese Cat |
+| 17:00 | **BMWSHKA666**: Spring Bunny Feet ×2 | **Limwning**: Ride-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
