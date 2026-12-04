@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 04:56 UTC by the scrape workflow._
+_Updated 2026-12-04 05:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 04:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 80,352 | 2026-12-04T04:55 |
-| elve | 24 | 93,191 | 2026-12-04T04:55 |
+| amvgg | 24 | 80,535 | 2026-12-04T05:00 |
+| elve | 24 | 93,254 | 2026-12-04T05:01 |
 
-## AMVGG completed trades: 105,878 total
+## AMVGG completed trades: 105,900 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 665 |
+| 2026-12-04 | 687 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 04:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:55 | **worriorcatfan36**: Tilcayo, Frost Fury (F), Crystal Egg ×3 | **Oneran0**: Fairy Bat Dragon (FR) |
-| 04:55 | **vvqGphcQ01wDXV**: Dragonfruit Fox ×18 | **Xxxxashhhh**: Pet Handler Pro Certificate ×18 |
-| 04:55 | **vvqGphcQ01wDXV**: Dango Penguins ×18 | **Xxxxashhhh**: Pet Handler Pro Certificate ×18 |
-| 04:55 | **vvqGphcQ01wDXV**: Dango Penguins ×18 | **Xxxxashhhh**: Fly-A-Pet Potion ×18 |
-| 04:55 | **129x956**: Haetyphoon (MR), Toy Monkey (MFR), Musk Ox (MFR), Yeti (MFR) | **josuecres16**: Sea Slug (MFR) |
-| 04:55 | **corney125**: Cake Friend (N), Ride-A-Pet Potion ×3 | **Zutory_BestSimp**: Haetyphoon |
-| 04:55 | **MMR_2384**: Diamond Ladybug (R) | **Cl1ff_33**: Axolotl (FR) |
-| 04:55 | **0kHailie**: Glormy Crab, Ginger Cat | **itsvaleriaotz**: Water Moon Bear |
-| 04:55 | **marcelaxvxd**: Onza (M), Rainbow Trout (M), Cocoadile (M), Bunny (M), Lunar Moon Bear, Diamond Dragon | **Christmas67026**: Choco Penguin (M) |
-| 04:55 | **lkmsdfw**: Cow (FR) | **preppygurl_787**: Shark Puppy (FR), Munchkin Cat, Arctic Fox, Shrew |
-| 04:55 | **dejaboo_o**: Unicorn (NR), Ride-A-Pet Potion | **lisathefunnypig**: Moose Calf ×2 |
-| 04:55 | **jeangot19**: Crystal Egg ×15 | **sanaapea**: Ride-A-Pet Potion |
-| 04:55 | **fatnekoi**: Pain au Chat ×3 | **avil_sweet4**: Gemstone Egg |
-| 04:55 | **MaNoLoxd1590**: Irish Elk (MFR), Ermine (MFR), Sasquatch (MFR) | **splagoogle**: Tuxedo Cat (MFR) |
-| 04:55 | **rybdsey**: Christmas Pudding Pup | **Dunkinhailey**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 05:00 | **xxpiratekillxx**: Arctic Fox (MFR), Goldhorn (MR), Owlbear, Aestus (R) | **cutezxnat**: Silverback Gorilla (MFR) |
+| 05:00 | **jeangot19**: Crystal Egg ×15 | **sanaapea**: Ride-A-Pet Potion |
+| 05:00 | **LUISMATEO3112**: Ride-A-Pet Potion | **jayleeni1234**: Kitty Bat, Chihuahua |
+| 05:00 | **adrianepastelito**: Pupcake (MFR), Munchkin Cat, Ride-A-Pet Potion | **CinxxdyO1**: Kangaroo (FR) |
+| 05:00 | **deathhrosee**: Owl (FR), Siamese Cat (NR), Moon Rabbit (MR), Pet Handler Pro Certificate | **Siraj6118**: Frost Dragon (FR) |
+| 05:00 | **NotSweatyOnion**: Haetyphoon ×9, Pain au Chat | **Tates1ush**: Arctic Reindeer (FR) |
+| 05:00 | **Iobotomyd**: Giraffe (FR), Munchkin Cat (MR), Turtle (NFR), Dragonfruit Fox (MFR), Majestic Pony (MFR), Strawberry Shortcake Bat Dragon (FR), Cow (FR) ×3, Turtle (FR), Fairy Bat Dragon (R), Harp Seal (MR), Kangaroo (FR), Kangaroo, Frost Fury (NFR), Crocodile (R) | **Kooprxz44**: Parrot (MFR) |
+| 05:00 | **aurawlii**: Owl (FR), Shark Puppy (NFR), Alpaca (R), Shark Puppy (FR) | **VurAlAbi**: Frost Dragon (FR), Catte (M) |
+| 05:00 | **iamnoonetobehere**: Picnic Basket, Pain au Chat ×3 | **rawrvampy**: Ride-A-Pet Potion |
+| 05:00 | **jjjkboy7**: Strawberry Tortle, Lion Cub (FR) | **kakasha010290**: Fairy Bat Dragon (FR) |
+| 05:00 | **XiaoFaye1433**: Kangaroo (NFR) | **Callebbuchila**: Jellyfish (NFR) |
+| 05:00 | **heavilydream**: Crystal Egg ×10 | **kasya_q1**: Gemstone Egg |
+| 05:00 | **Lololoska1258**: Tree Kangaroo (R) | **sam204058**: Sunrise Hang Glider, Classic Trade Stand, Mighty Haetyphoon Animated Sticker |
+| 05:00 | **L_person21**: Goat (MFR) | **pinkslime12345678**: Dragonfruit Fox (MFR), Alley Cat (MFR), Black Macaque (MFR), Momma Moose (MFR), Cotton Candy Hat |
+| 05:00 | **F4TTYMCP4TTYS**: Caterpillar (R) | **visceralXD**: Giant Anteater (R), Samoyed (M), Snowball Pet (R) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
