@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 21:46 UTC by the scrape workflow._
+_Updated 2026-12-04 21:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 21:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 134,589 | 2026-12-04T21:45 |
-| elve | 24 | 148,399 | 2026-12-04T21:46 |
+| amvgg | 24 | 135,150 | 2026-12-04T21:55 |
+| elve | 24 | 149,100 | 2026-12-04T21:55 |
 
-## AMVGG completed trades: 109,378 total
+## AMVGG completed trades: 109,405 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 4,165 |
+| 2026-12-04 | 4,192 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 21:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:45 | **TomatoKetchup1999**: Cabbit (NFR), Ride-A-Pet Potion | **1TZM3K4T**: Goose (NFR) |
-| 21:45 | **silenceddfeelings**: Munchkin Cat (FR), Retired Egg | **Bluetikto_k**: Dragonfruit Fox (NFR) |
-| 21:45 | **yygethhhhukkj**: Moose Calf, Dragonfruit Fox (F), Copycat, Black-Chested Pheasant (FR), Lion, Tri-horned Treehopper (NR), Giant Anteater (NR), Shark Puppy | **disapp6ar**: Haetyphoon (MFR) |
-| 21:45 | **pairofdogs2018**: Rainbow Maker | **sweetn6thing**: Giraffe Backpack |
-| 21:45 | **Ira4ka11**: Golden Dragon (N), Zebra (M), Ant (N) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 21:45 | **bolzani001111**: Strawberry Tortle ×2, Haetyphoon ×2 | **Animedefense152**: Strawberry Shortcake Bat Dragon (FR) |
-| 21:45 | **Itz_MythicalBeauty**: Dragonfruit Fox (N), Pet Handler Pro Certificate ×2 | **cami_97625**: Border Collie |
-| 21:45 | **21kxDarned**: Haetae (NFR), Crow (NFR), Winged Tiger (NFR), Tortuga de la Isla (NFR), Sugar Glider (R), Diamond Egg | **danicevfra**: Bat Dragon (FR) |
-| 21:45 | **wavehrt**: Bee (R), Bee (N), Ride-A-Pet Potion ×2 | **CookieGothic**: Rose Dragon |
-| 21:45 | **AMELIESFABXO**: Rainbow Maker, 2022 Birthday Party Hat | **Sasuke01919199**: Sakura Spirit (MFR) |
-| 21:45 | **AmaBarbiGirl_666**: Pink Cat Ear Headphones, Butter Knife, Flower Beret, Pink Designer Backpack, Heart Bow, White Chef Hat, Picnic Basket, Glamicorn Purse Pet, Llamalush Purse Pet, Corndog Mustache, Love Letter, Gingerbread Wings | **xsokeksikaolkrimfumr**: Copycat (FR) |
-| 21:45 | **Maryha0243**: Fly-A-Pet Potion ×11 | **Zzz_64671**: Pig (NFR) |
-| 21:41 | **sanctvfy**: Balloon Unicorn (FR) | **lockefoo**: Strawberry Tortle ×11 |
-| 21:41 | **isaa5332**: Arctic Reindeer (FR), Spring Bunny Hood, Pancake Stack, Cotton Candy Hat, Strawberry Clip, Strawberry Shortcake Bow, Santa's Bow, Strawberry Toast Flying Disc, Pink Butterfly Wings, Eaten Donut, Gold Tiara, Gold Circle Glasses, Pink Hightops ×4, Purple Heart Glasses, Gingerbread Wings | **Jellybean07122**: Dalmatian (FR) |
-| 21:41 | **mistik2401**: Peppermint Penguin (FR), Fly-A-Pet Potion | **gk0809**: Strawberry Shortcake Bat Dragon (FR) |
+| 21:55 | **Biscvidi29**: Unicorn (NR) | **zyl0ttie_0rr**: Ride-A-Pet Potion ×4 |
+| 21:55 | **1tsbraii**: Fallow Deer, Three Blind Mice (R) | **Adoptmestocks3000**: Husky ×3 |
+| 21:55 | **CandyBear373**: Cute-A-Cabra (M) | **LollipopandCandy0101**: Ride-A-Pet Potion ×3 |
+| 21:55 | **lypsi0**: Turtle (FR), Fly-A-Pet Potion ×2, Frost Fury (F) | **foovva**: Cow (FR) |
+| 21:55 | **Klaysi_flayra**: Skelicorn (R), Diamond Mahi Mahi, Golden Unicorn, Ancient Dragon, Ibex, Indian Leopard, Mecha R4BBIT, Ocelot ×2, Shetland Pony Dark Brown | **Lda280**: Ride-A-Pet Potion |
+| 21:55 | **W1NT3R_991224**: Haetae (FR), Toaster Hat, Strawberry Hat | **AlinaAW16**: Border Collie (NFR) ×2, 2022 Birthday Party Hat, 2022 Birthday Cake, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 21:55 | **puravida456789**: Cryptid (FR), Goose | **Chikity19**: Crow (FR) |
+| 21:50 | **xDxvil777**: Slimingo Feather Teleporter | **linacat203793**: Ride-A-Pet Potion |
+| 21:50 | **Hel_a1na**: Goose (NFR), Unicorn Horn | **Cupidschokehold5**: Cryptid (R) |
+| 21:50 | **Glockcode17**: Zombie Buffalo (NFR), Queen Bee (MFR), Shark (MFR), King Bee (MFR), Toy Monkey (NFR) | **luis_juega5**: Chocolate Chip Bat Dragon (NFR) |
+| 21:50 | **Cupidschokehold5**: Ice Cream Heels, Gaelic Fae | **VirKa_SUPER2**: Ranger Beaver (N) |
+| 21:50 | **escupirv**: Haetyphoon (R) | **sunnycap8**: Ride-A-Pet Potion ×6 |
+| 21:50 | **kizuumie**: Candicorn (NFR), Sheeeeep | **Cupidschokehold5**: Mini Schnauzer (MFR), Happy Clam (NR), Queen Bee (NFR) |
+| 21:50 | **Cupidschokehold5**: Dango Penguins (FR), Shark Puppy, Spring Bunny Nose, Spring Bunny Feet ×2 | **Suhovi_Andre**: Mini Schnauzer (MFR) |
+| 21:50 | **beabadubiia2026amvgg**: Velvet Fuchsia Mega Neon Paint | **roblox_user_2357474083**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
