@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 22:15 UTC by the scrape workflow._
+_Updated 2026-12-04 22:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 22:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 136,136 | 2026-12-04T22:15 |
-| elve | 24 | 149,997 | 2026-12-04T22:15 |
+| amvgg | 24 | 136,638 | 2026-12-04T22:25 |
+| elve | 24 | 150,794 | 2026-12-04T22:25 |
 
-## AMVGG completed trades: 109,481 total
+## AMVGG completed trades: 109,495 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 4,268 |
+| 2026-12-04 | 4,282 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 22:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:20 | **avoidsinss**: Turtle (FR), Matcha Cat (R), Matcha Cat | **dasharrrka**: Goose (R) |
+| 22:20 | **WhyAreYouSoooDumb**: Wyvern (MFR) | **the3reveng**: Fly-A-Pet Potion ×3 |
+| 22:20 | **jorja_nataliax**: Frost Dragon (FR), Fly-A-Pet Potion | **Miki_Anna7**: Cryptid (NFR), 2022 Birthday Cupcake Shoes |
+| 22:20 | **LxvinqLevi**: Chihuahua ×3 | **Gileyna8**: Pain au Chat ×3 |
+| 22:20 | **Kachan_kun123321**: Ride-A-Pet Potion ×3, Tree Kangaroo | **manuaxolotyorignl**: Copycat |
+| 22:20 | **tipatyan2005**: Blue Boohoo Mega Neon Paint | **Puppylover227331**: Tropical Surge Mega Neon Paint |
+| 22:20 | **iamnoonetobehere**: Jellyfish (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **mgodson6**: Mini Pig |
+| 22:20 | **Personmimi**: Ride-A-Pet Potion | **W1Ri3KI**: Woodland Egg ×2 |
+| 22:20 | **Honeymochi_oo**: Emperor Gorilla (MFR), Latte Kitsune (MFR), Cloud Car, Queen Bee (MFR), German Shepherd (MFR), Pandaguin Glooptodog (MFR) | **nikolasitobbe**: Mechapup (MFR), Diamond Amazon (MFR), Ice Cream Cone Hat |
+| 22:20 | **the3reveng**: Fly-A-Pet Potion ×8, Easter Bunny | **pinkysworn**: Pet Handler Pro Certificate ×8 |
+| 22:20 | **pelotocino320jdjej**: Dimension Drifter (N) | **pinkysworn**: Ride-A-Pet Potion |
+| 22:20 | **Kssu_ya13**: Turtle (FR), Pig (FR) | **no_name12345654321**: Cow (FR) |
+| 22:20 | **wqingss**: Pupcicle, Chocolate Dutch Guinea Pig | **iisunflower_sunyy**: Purrowl (M) |
+| 22:20 | **Madisonlove_you**: Border Collie (R) | **melinaftu**: Crocodile (FR) |
 | 22:15 | **Dark_angeliqop**: Ride-A-Pet Potion ×2 | **JONZAL_HUMAN**: Pet Handler Pro Certificate |
-| 22:15 | **potbee59**: Cow (NFR), Cow (FR), Kangaroo (NFR), Fly-A-Pet Potion ×2, Dango Penguins, Ride-A-Pet Potion ×3 | **Xoxobtw0**: Crow (FR) |
-| 22:15 | **WhinyBuny**: Halloween White Skeleton Dog (M) | **SuperIndo_123**: Spring Bunny Hood |
-| 22:15 | **daanz2**: Ride-A-Pet Potion ×15, Purrowl, Poodle (M) | **LalayS2z**: Albino Monkey (FR) |
-| 22:15 | **qSaori**: Parrot (FR), Rainbow Dragon (R), Slimingo, Kitty Biscuit ×2 | **Cinzsins**: Parrot |
-| 22:15 | **LiFoMeX_XXO**: Ride-A-Pet Potion | **BravePanda4432**: Crystal Egg ×18 |
-| 22:15 | **disapp6ar**: Haetyphoon (MFR) | **mariellastarpets**: Honey Badger (MFR) |
-| 22:15 | **TobyThe_TransKid**: Frog | **MissLadybug611**: Feesh |
-| 22:15 | **cuthbertbean**: Hot Doggo (MFR), Frostbite Cub (MFR) | **Sealeoxs**: Tri-horned Treehopper (MFR), Hare (MFR), Dragonfruit Fox (MFR), Kookaburra (MFR), Wood Pigeon (MFR), Tree Kangaroo (MFR), Lamb (MFR), Frostbite Bear ×2 |
-| 22:15 | **Aggr0berlin**: 2021 Uplift Butterfly, 2026 Birthday Butterfly (M), Alicorn (N) | **uire_45**: Capricorn |
-| 22:15 | **S0farbXx**: Alpaca | **Orange_Sunlights**: Nessie (FR), Rose Dragon (FR), Reindeer (FR), Brown Bear, Royal Corgi, Glormy Hound, Kookaburra, Hare, Alley Cat, Summer Straw Hat |
-| 22:15 | **SyndromGG**: Dragonfruit Fox | **Wolfiee_222**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 22:15 | **mayl_soft**: Kangaroo (R), Moose Calf | **vfiffj574**: Strawberry Shortcake Ducky (MFR), Cupid Dragon (R), Bald Eagle, Ms. Muffet (M) |
-| 22:15 | **Leichisme3**: Sheeeeep (MFR) | **itz_dancer5496**: Alley Cat (MFR), Dragonfruit Fox (MFR) |
-| 22:15 | **QuantumPandaPlayz93**: Strawberry Tortle ×6, Fly-A-Pet Potion | **PR0BMEMO**: Haetyphoon (M) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
