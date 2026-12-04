@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 02:55 UTC by the scrape workflow._
+_Updated 2026-12-04 03:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 02:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 75,357 | 2026-12-04T02:55 |
-| elve | 24 | 87,242 | 2026-12-04T02:55 |
+| amvgg | 24 | 75,567 | 2026-12-04T03:00 |
+| elve | 24 | 87,284 | 2026-12-04T03:01 |
 
-## AMVGG completed trades: 105,629 total
+## AMVGG completed trades: 105,636 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 416 |
+| 2026-12-04 | 423 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,6 +39,13 @@ _Updated 2026-12-04 02:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:00 | **HONEYPLIS**: Dalmatian (FR), Tree Sasquatch (M), Mole (MFR), Axolotl (FR), Robo Dog (R), Panda (FR), Fossil Egg, Japan Egg, Royal Palace Spaniel (FR), Dodo (R), Copycat | **oekjxbdbdbdbfbdnk**: Hedgehog (FR) |
+| 03:00 | **P0LTERGEISST**: Ride-A-Pet Potion ×18 | **KIWIGrbx**: Frost Unicorn |
+| 03:00 | **lovqink1ttyy**: Dire Wolf (M) | **Mallow_07737**: Snow Monkey |
+| 03:00 | **MRP611**: Peppermint Penguin (FR) | **shailalovesjesus**: Chocolate Chip Bat Dragon (FR) |
+| 03:00 | **rinata467728**: Moonbeam Butterfly (MFR), Cerberus (MFR), Unicorn, Kitty Bat (MFR), Mr. Whiskerpips (M), Binturong (MFR) | **11xyloo**: Haetyphoon (MFR) |
+| 03:00 | **miffy444444**: Chihuahua (M) | **Mallow_07737**: Matcha Cat |
+| 03:00 | **22_jaydenx**: Flying Fairy, Pink Butterfly Wings, Bunny Ear Tiara, Chick Backpack | **alexita1_11**: Ride-A-Pet Potion |
 | 02:55 | **mi5ty_y**: Strawberry Shortcake Bat Dragon (FR), Giant Anteater (NR) | **theoverlookplayer**: Red Dutch Guinea Pig (MFR) |
 | 02:55 | **Ohkayii**: Bunny Swirl (MFR), Copycat (FR), Shiver Wolf (NFR), Dire Wolf (MFR), Poodle (MF), Robot (M), Rainbow Stroller, Bready Necklace, Cotton Candy Hat ×2, Hooray Pink Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Amethyst Skies Mega Neon Paint, Unfortunate Eyelashes, Eaten Donut, Stitches (N), White Chef Hat, Slimingo Feather Teleporter | **xsokeksikaolkrimfumr**: Strawberry Shortcake Bat Dragon (FR) |
 | 02:55 | **Lina138977**: Ride-A-Pet Potion ×3 | **electrolytia**: Happy Clam |
@@ -47,13 +54,6 @@ _Updated 2026-12-04 02:55 UTC by the scrape workflow._
 | 02:55 | **Imhernyunot**: Christmas Pudding Pup (NFR), Santa Hat | **COCUTE965**: Fairy Bat Dragon (FR) |
 | 02:55 | **16y97**: Ride-A-Pet Potion ×2 | **michaellynch2002**: Dango Penguins |
 | 02:55 | **julabr126**: Christmas Egg | **sonik_xlp**: Dragonfruit Fox ×11 |
-| 02:55 | **escupirv**: Pink Betta Fish (MFR) | **Jakegameing142**: Frosty Glow Mega Neon Paint, Blue Boohoo Mega Neon Paint, Halloween Slime Mega Neon Paint, Candyfloss Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Tropical Surge Mega Neon Paint, Velvet Fuchsia Mega Neon Paint, Electric Tide Mega Neon Paint, Candy Flare Mega Neon Paint |
-| 02:55 | **loiol1004**: Trapdoor Snail ×2, Vulture ×2, Slug (N), Slug ×4, Warthog ×3, Wolf ×2, Bandicoot, Armadillo ×3 | **PoisonIvyThorn**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 02:55 | **12M060**: Arctic Fox (R) | **Liry_55**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 |
-| 02:55 | **michaellynch2002**: Dango Penguins ×2 | **Pashok_q**: Ride-A-Pet Potion ×4 |
-| 02:55 | **michaellynch2002**: Ride-A-Pet Potion ×6 | **7H3ST**: Frost Fury (FR) |
-| 02:55 | **ASSASINPRINCE101**: Cryptid (MFR) | **FORSTAKEN9168242**: Frostbite Bear (MFR) ×4 |
-| 02:55 | **addisonaebersold**: Elephant (R), Polar Bear (NFR), Fly-A-Pet Potion ×2 | **Mnenormalno_0**: Chocolate Chip Bat Dragon (FR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
