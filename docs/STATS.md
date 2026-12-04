@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 17:56 UTC by the scrape workflow._
+_Updated 2026-12-04 18:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 17:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 120,612 | 2026-12-04T17:56 |
-| elve | 24 | 135,738 | 2026-12-04T17:55 |
+| amvgg | 24 | 120,930 | 2026-12-04T18:00 |
+| elve | 24 | 135,799 | 2026-12-04T18:01 |
 
-## AMVGG completed trades: 108,388 total
+## AMVGG completed trades: 108,390 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 3,175 |
+| 2026-12-04 | 3,177 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,6 +39,8 @@ _Updated 2026-12-04 17:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 18:00 | **pktyce**: Pain au Chat (N), Snowman ×2, Arctic Hare | **vvaryaa58AaS**: Fly-A-Pet Potion |
+| 18:00 | **Youtube_kuyang**: Slimingo, Ride-A-Pet Potion ×2 | **Callme_Mary45**: Candy Cane Snail (N) |
 | 17:56 | **sjkshwiei**: Lion Cub (R) | **bell_flowers**: Ride-A-Pet Potion ×8 |
 | 17:56 | **NokadotakAU3U**: Ride-A-Pet Potion | **naturespiano**: Paint Sealer ×18 |
 | 17:56 | **roblox_user_4753536563**: Arctic Fox (R) | **Rahee_2244**: Golden Tortoise Beetle (MFR), Polar Bear (R), Vanilla Penguin (R), Wyvern (F), Tan Chow-Chow (R), Nutcracker Squirrel (R) |
@@ -52,8 +54,6 @@ _Updated 2026-12-04 17:56 UTC by the scrape workflow._
 | 17:56 | **cuteanya_7**: Cabbit (FR), Summer Walrus (N) | **dingusthelingustwin**: Owlbear ×2, Dire Wolf (MR), Unicorn Horn |
 | 17:56 | **soldmysoulz**: Ride-A-Pet Potion, Chihuahua | **iimochicafe**: Tree Kangaroo |
 | 17:56 | **wxhappy**: Fly-A-Pet Potion, Chihuahua ×2 | **LizaTomura15**: Snow Monkey |
-| 17:56 | **8srwe**: Gemstone Egg | **KaiSevyn**: Pupcake |
-| 17:56 | **dejaboo_o**: Haetyphoon (R) ×2, Chocolate Dutch Guinea Pig (R) | **escupirv**: Moose Calf (NFR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
