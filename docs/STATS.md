@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 19:15 UTC by the scrape workflow._
+_Updated 2026-12-04 19:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 19:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 125,776 | 2026-12-04T19:15 |
-| elve | 24 | 140,040 | 2026-12-04T19:15 |
+| amvgg | 24 | 126,475 | 2026-12-04T19:25 |
+| elve | 24 | 140,934 | 2026-12-04T19:25 |
 
-## AMVGG completed trades: 108,702 total
+## AMVGG completed trades: 108,746 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 3,489 |
+| 2026-12-04 | 3,533 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 19:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:15 | **NekitPolyakov18**: Kitty Bat (R), Golden Hummingbird (R) | **ataraksuu**: Fly-A-Pet Potion |
-| 19:15 | **lesasham1**: Gemstone Egg, Jacobin Pigeon (M), Kiwi Kiwi | **Alisenok010**: Fly-A-Pet Potion |
-| 19:15 | **Masha_milashka67**: Albino Monkey (R) | **Galaxy_Magda02**: Fly-A-Pet Potion, Ride-A-Pet Potion ×13 |
-| 19:15 | **XxBxd_TomboyxX**: Ride-A-Pet Potion | **cj_hndsm**: Paint Sealer ×12 |
-| 19:15 | **cj_hndsm**: Paint Sealer ×4 | **vvsxlxx**: Crystal Egg ×5 |
-| 19:15 | **Omar2002548**: Lava Dragon (R), Castle Hermit Crab (N) | **R4kert**: Copycat |
-| 19:11 | **Win234323**: Dragonfruit Fox | **Pantera1kool**: Ride-A-Pet Potion ×2 |
-| 19:11 | **Oliver20717**: Crow | **sophsroblocxacc2**: Turtle (FR) ×3, Cabbit (FR), Cow (FR), Elephant (FR) |
-| 19:11 | **no_name12345654321**: Peppermint Penguin (R), Fly-A-Pet Potion | **michasia332**: Cow (FR) |
-| 19:11 | **ffghududifuu0**: Copycat (R), Zombie Wolf (R), Snowball Pet (R) | **S0ul151**: Lion Cub (R) |
-| 19:11 | **mhdX_X**: Turtle (FR) | **cirocrack2020**: Fairy Bat Dragon (FR) |
-| 19:11 | **sugar_lover61**: Gaelic Fae (NR), Punk Pony (MFR), Fly-A-Pet Potion ×2 | **JekaMix_Tank**: Werewolf (FR) |
-| 19:11 | **Vitamirka**: Pain au Chat ×8 | **Laylab12335**: Ride-A-Pet Potion ×2 |
-| 19:11 | **squishmallowfunsie**: Spring Bunny Hood, Unicorn ×3, Fly-A-Pet Potion, Diamond King Penguin, Gemstone Egg, Frosty Glow Mega Neon Paint | **latajah140**: Unicorn (M) |
-| 19:11 | **AltAccForNeblio**: Gemstone Egg ×2, Gorilla | **wxhappy**: Pain au Chat ×6 |
+| 19:25 | **personal_stalker69**: Unicorn Horn, Hippogriff (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Vol. 2 Pets Plus Sticker Pack, Gemstone Egg | **uak_o**: Copycat (NR) |
+| 19:25 | **jetedispas212**: Dragonfruit Fox (MFR) | **XL4IL4_FGYX**: German Shepherd (MFR), Tiny Wings, Pupcake (MR), Sloth (MFR) |
+| 19:25 | **5kHxll**: Siamese Cat | **Siren_AriaBlaze**: Aussie Egg ×4 |
+| 19:25 | **Olivia_luvsyou19**: Pain au Chat | **MrsJane07**: Mirai Moth |
+| 19:25 | **shyfaint**: Cupid Dragon (MFR) | **nikolasitobbe**: Flash Weasel (MFR), Winged Tiger, Pancake Stack |
+| 19:25 | **pxrczl**: Blazing Lion (NFR), Haetae (NFR) | **ArdaEOYT**: Bat Dragon (FR), Copycat, Spring Bunny Hood |
+| 19:25 | **Panda_Ice46**: Owl | **matiasclavereria**: Balloon Unicorn (FR), Fairy Bat Dragon (FR) |
+| 19:25 | **panda_Selma**: Lunar Tiger (R), Sloth (R) | **MuhaTrade**: Ride-A-Pet Potion |
+| 19:25 | **jeangot19**: Crystal Egg ×15 | **jeniferpop503**: Ride-A-Pet Potion |
+| 19:25 | **KXNlol**: Happy Duckling, Gecko, Glyptodon, Bloodhound, Cute-A-Cabra, Choco Penguin | **wi0qwi**: Fly-A-Pet Potion |
+| 19:25 | **regina_12z**: Winged Tiger (MFR) | **camiilita_7w7**: Parrot (FR) |
+| 19:25 | **beaaarr2**: Mini Schnauzer (MFR), Gecko (MR), Harp Seal (MR), Crocodile (FR), Flamingo (FR), Elephant (FR) | **TANSKlN**: Evil Unicorn (FR) |
+| 19:25 | **jdssd33**: Turtle (R), Turtle (FR), Cow (FR), Candicorn, Candicorn (R), Cerberus (NFR), Chocolate Dutch Guinea Pig (N), Christmas Pudding Pup (FR), Fly-A-Pet Potion, Pig | **otonite7**: Giant Panda (FR) |
+| 19:25 | **Bl31Z_01**: Ride-A-Pet Potion ×5 | **Lizyn4kaa**: Ballet Swan (FR) |
+| 19:25 | **Dedhjn8**: Fly-A-Pet Potion ×2, Deinonychus, Blue Cat (M) | **jellyfish1248396**: Copycat |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
