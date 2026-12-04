@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 02:25 UTC by the scrape workflow._
+_Updated 2026-12-04 02:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 02:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 74,028 | 2026-12-04T02:25 |
-| elve | 24 | 85,773 | 2026-12-04T02:25 |
+| amvgg | 24 | 74,258 | 2026-12-04T02:30 |
+| elve | 24 | 85,817 | 2026-12-04T02:31 |
 
-## AMVGG completed trades: 105,534 total
+## AMVGG completed trades: 105,557 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 321 |
+| 2026-12-04 | 344 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 02:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:20 | **looter_love**: Ride-A-Pet Potion | **jellofox2009**: Crystal Egg ×15 |
-| 02:20 | **melontcrts**: Fly-A-Pet Potion ×2 | **vvqGphcQ01wDXV**: Dragonfruit Fox ×2 |
-| 02:20 | **elproXD_7v7**: Ride-A-Pet Potion ×4 | **stargxldani**: Jester Dragon |
-| 02:20 | **tim9ka_99**: Sugar Glider (FR), Matcha Cat, Catte (NR) | **Jdisoskdjdbd**: Strawberry Shortcake Bat Dragon (FR) |
-| 02:20 | **hiyuki_404**: Hare | **3mm1_Cat**: Dragonfruit Fox (R) |
-| 02:20 | **pawariiexd**: Blue Neon Snowboard, Neon Black Skateboard | **Itz_CoffeeMochi**: Cozy Cabin |
-| 02:20 | **Computerdude127**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion | **Wockillzzz2**: Candyfloss Chick |
-| 02:20 | **elproXD_7v7**: Pain au Chat ×15 | **b_unis**: Fly-A-Pet Potion ×2 |
-| 02:20 | **ycuspamacc6**: Butter Knife, White Chef Hat, 2022 Birthday 5 Badge | **robloxticouplo**: Ride-A-Pet Potion ×2 |
-| 02:20 | **TUA_Kamy05**: Lion Cub (R), Crystal Egg | **CuentaFake_84**: Ride-A-Pet Potion ×7 |
-| 02:20 | **TUA_Kamy05**: Shark Puppy (FR) | **cotoncanew**: Ride-A-Pet Potion ×12 |
-| 02:20 | **bleSSSed_sonechka**: Fly-A-Pet Potion ×2 | **JONZAL_HUMAN**: S'mores Raccoon (N) |
-| 02:20 | **starwcm**: Moon Rabbit | **JONZAL_HUMAN**: Reindeer |
-| 02:20 | **vvqGphcQ01wDXV**: Dango Penguins ×3, Dragonfruit Fox ×2 | **Anxbetwen**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 |
-| 02:20 | **NothingtoCowAdoptm24**: Cryptid (FR), Pet Handler Pro Certificate, Pain au Chat (N), Mr. Whiskerpips (N) | **luiscae3**: Haetae |
+| 02:30 | **DefinitelyNotCha6**: Bunny Stroller, Rainbow Stroller, Kangaroo Stroller, Reindeer Stroller ×2, Wheelbarrow Stroller, Cauldron Stroller ×2, Banana Stroller, Hatched Egg Stroller ×2, Triple Stroller ×5, Car Stroller, Double Stroller | **XxLowkey_KenixX**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 02:30 | **vwxsmv**: Goose (R) | **DONT_BEPICKY0**: Corn Doggo (NFR), Cherry-On-Top |
+| 02:30 | **K0qwry**: Persian Cat (MR) | **RTV8V**: Skelicorn (M) |
+| 02:30 | **frisk_gamer099**: Ride-A-Pet Potion | **Imhernyunot**: Stitches (M) |
+| 02:30 | **bolzani001111**: Dragonfruit Fox ×9 | **heladitoooUnU**: Fly-A-Pet Potion ×9 |
+| 02:30 | **veilcryn**: Dragonfruit Fox ×2 | **iuniblak0**: Ride-A-Pet Potion ×4 |
+| 02:30 | **stzrena**: Golden Lettuce | **k1s0k11**: Pet Handler Pro Certificate |
+| 02:30 | **blackaquamarine**: Strawberry Shortcake Bat Dragon (FR) | **iloleta_pro23**: Haetyphoon ×7 |
+| 02:30 | **nortonzBoxers**: Mermicorn (NFR) | **Lluvvmiles**: Rainbow Maker |
+| 02:30 | **BillCipherLover1st**: Strawberry Shortcake Bat Dragon (FR) | **blackaquamarine**: Pet Handler Pro Certificate ×14, Alley Cat (R) |
+| 02:30 | **V3ndetta_3**: Hot Doggo (MFR), Arctic Reindeer (FR) | **pacho_229**: Alpaca (MFR) |
+| 02:30 | **iiiPinkyBlossomx**: Crystal Egg ×15 | **ellielielielieee**: Ride-A-Pet Potion |
+| 02:30 | **jeangot19**: Crystal Egg ×15 | **jani_yyo**: Ride-A-Pet Potion |
+| 02:30 | **Xxxxashhhh**: Pet Handler Pro Certificate ×11, Ride-A-Pet Potion | **rU27na**: Turtle (FR) |
+| 02:30 | **Goodnews2013**: Ride-A-Pet Potion ×17, Naughty Mistletroll | **Xxxxashhhh**: Fly-A-Pet Potion ×10 |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
