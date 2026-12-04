@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 11:01 UTC by the scrape workflow._
+_Updated 2026-12-04 11:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 11:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 95,495 | 2026-12-04T11:00 |
-| elve | 24 | 111,700 | 2026-12-04T11:01 |
+| amvgg | 24 | 96,039 | 2026-12-04T11:11 |
+| elve | 24 | 112,518 | 2026-12-04T11:10 |
 
-## AMVGG completed trades: 106,690 total
+## AMVGG completed trades: 106,731 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 1,477 |
+| 2026-12-04 | 1,518 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 11:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:00 | **fatnekoi**: Chihuahua ×10 | **vryxsian**: Dango Penguins |
-| 11:00 | **Egorgoric13**: Spring Bunny Hood, Dango Penguins ×2, Golden Penguin (R), Pancake Stack ×2, Fly-A-Pet Potion ×2 | **liah_bm123456**: Candyfloss Chick (R) |
-| 10:56 | **MATT_2011901**: Chihuahua, Cattuccino | **princessjulietah**: Police Cap |
-| 10:56 | **vellmeen**: Rock (MFR) | **ki_ra201345**: Ride-A-Pet Potion ×4 |
-| 10:56 | **LORDZ_999**: Choco Penguin (MFR) | **genirli**: Giant Black Scarab (MFR) |
-| 10:56 | **maryaadoptik**: Dragonfly, Alicorn, Purrowl | **Stormy_303**: Purple Heart Glasses |
-| 10:56 | **1con1c_wowow**: Hare (NR) | **galaxygamer_legen**: Caterpillar (FR) |
-| 10:56 | **xMoon_289**: Fly-A-Pet Potion, Snowy Mammoth | **riana2004cute**: Ride-A-Pet Potion ×2 |
-| 10:56 | **superrcricchio**: Gingerbread Reindeer (R), Ehecatl (N), Chanekeh (N) | **justnot_medude**: Black Springer Spaniel |
-| 10:56 | **diupzp**: Skele-Rex (FR) | **Yumi_Rose8**: Fly-A-Pet Potion |
-| 10:56 | **Dashechka168**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×14 | **AsianIceCold**: Field Mouse (NR) |
-| 10:56 | **lilmlp**: Kitty Bat (N), Sneak Weasel (M), Diamond Mahi Mahi, Rubber Ducky (M), Fire Stallion, Skelicorn ×2, Chihuahua ×2 | **Leviodas**: Ride-A-Pet Potion ×3 |
-| 10:56 | **anachat3**: Sunglider (NR), Ocelot (M) | **keonhoquequito**: Flaming Fox (R) |
-| 10:56 | **roachwithaknife**: Coconut Friend | **littyamelia**: Skunk, Snowball Pug |
-| 10:56 | **strawberrymilkxl1**: Mermicorn (FR) ×3, Ride-A-Pet Potion ×4 | **zxcCAXAPOK1337**: Mermicorn (NFR) |
+| 11:11 | **Chelavek_pauka**: Count Slothula, Gemstone Egg | **Gamer7w7z**: Ride-A-Pet Potion |
+| 11:11 | **CloudyFalconpro4**: Haetyphoon (MFR) ×3 | **AnDrEy_PrOKiLlEr**: Frost Dragon (FR) |
+| 11:11 | **Xxsunflower_watherxX**: Chihuahua (NFR) | **Yumi_Rose8**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 11:11 | **Dumbhead104**: Rat, Standard Gibbon Box | **Prinssxlq**: Chihuahua |
+| 11:11 | **diupzp**: Ermine (MFR) | **MelodyMoonPlay**: Fly-A-Pet Potion ×3 |
+| 11:11 | **milanakim12**: Chicken (NFR) | **deadrailsking310**: Sheeeeep |
+| 11:11 | **vh4unted**: Crow (FR), Blazing Lion (FR) | **pecrylover123**: Frost Dragon (FR) |
+| 11:11 | **melyywz**: Strawberry Shortcake Bat Dragon (FR), Turtle (FR) | **pecrylover123**: Dalmatian (FR) |
+| 11:11 | **elproXD_7v7**: Pain au Chat ×7 | **mosimosix**: Fly-A-Pet Potion |
+| 11:11 | **SleepySxturnn**: Werewolf (R), Snowball Pet (MR) | **Aninh48a**: Fairy Bat Dragon (FR), Fly-A-Pet Potion ×2 |
+| 11:11 | **vvqGphcQ01wDXV**: Dragonfruit Fox ×18 | **karas_mihail**: Fly-A-Pet Potion ×18 |
+| 11:11 | **Nasty_7392**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×3 | **rfhggtfg1**: Candicorn (R) |
+| 11:11 | **vvqGphcQ01wDXV**: Dango Penguins ×18 | **karas_mihail**: Fly-A-Pet Potion ×18 |
+| 11:11 | **eliycara**: Copycat (NR) | **Geo4EverLul**: Dango Penguins (NR), Dragonfruit Fox (N) |
+| 11:11 | **lhfshkg**: Fly-A-Pet Potion ×18 | **U_sulla**: Cow (FR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
