@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 14:31 UTC by the scrape workflow._
+_Updated 2026-12-04 14:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 14:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 107,023 | 2026-12-04T14:30 |
-| elve | 24 | 123,179 | 2026-12-04T14:31 |
+| amvgg | 24 | 107,721 | 2026-12-04T14:41 |
+| elve | 24 | 124,045 | 2026-12-04T14:40 |
 
-## AMVGG completed trades: 107,427 total
+## AMVGG completed trades: 107,504 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 2,214 |
+| 2026-12-04 | 2,291 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 14:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:25 | **Kirikocutie8**: Ride-A-Pet Potion | **Arsiy51**:  |
-| 14:25 | **Terranese**: Ride-A-Pet Potion | **alipolinax**: Count Slothula ×3 |
-| 14:20 | **Emmapallino**: Honey Badger (MFR), Kangaroo (FR) | **TT_0qwerty45**: Peppermint Penguin (NFR) |
-| 14:20 | **AlphaTaToxicv1047**: Fly-A-Pet Potion ×4 | **shyb_0yalt**: Mecha R4BBIT (MFR) |
-| 14:20 | **MiNa067789**: Lion Cub (MFR), Arctic Reindeer (NFR), Munchkin Cat (MFR), Strawberry Shortcake Bat Dragon (NFR) ×2, Arctic Reindeer (R), Cow (FR), Mule (MFR) | **sigmaizzmailovvvv2**: Shadow Dragon (FR) |
-| 14:20 | **faebnny**: Cow (MFR), Dango Penguins (MR), 2022 Birthday Party Horn, Ride-A-Pet Potion | **sigmaizzmailovvvv2**: Candyfloss Chick (MFR) |
-| 14:20 | **whereismyl0ver**: Tan Chow-Chow, Retired Egg ×6 | **avil_sweet4**: Pain au Chat |
-| 14:20 | **many_go3**: Panda (FR), Red Squirrel (R), Leopard Cat (FR), Kitty Bat (R), Kitty Bat, Ride-A-Pet Potion, Monkey (FR) | **xXNarynaryXx**: Frost Fury (FR) |
-| 14:20 | **Lera2013002**: Frost Fury (FR), Unicorn (MFR), Little Lamb (MR) | **Cherryblossom_01580**: Kangaroo (FR) |
-| 14:20 | **henrissy0**: Pig | **kokklol_666**: Ride-A-Pet Potion ×8 |
-| 14:20 | **ojerico432**: Cow (NFR), Alley Cat (MFR), Munchkin Cat (NFR), Fallow Deer (NFR), Crocodile (FR), Mini Pig (FR), Unicorn Horn, Jellyfish | **meisluvadoptme**: Frost Dragon (FR) |
-| 14:20 | **Lekssa**: Japanese Snow Fairy (M), Pterodactyl (N) | **msjenejok8**: Ride-A-Pet Potion |
-| 14:20 | **beetifuIaIa**: Chihuahua, Pupcicle | **shailene1234567**: Pretty Pony |
-| 14:20 | **pinkven0mrockst4r**: Dragonfruit Fox ×18 | **hharrietq**: Mini Pig |
-| 14:20 | **pepapepa333**: Arctic Fox, Santa Hat, Premium Gibbon Box, Bat Box, Strawberry Shortcake Bow, 1000 Bucks Silk Bag, Spring Bunny Feet | **Pohler3**: Tilcayo |
+| 14:41 | **luvyerh**: Owl (FR) | **xxjohnjokexx**: Cow (FR) ×3, Peppermint Penguin (R), Elephant (FR), Lion (FR), Pig (FR), Crocodile (R), Elephant (R) |
+| 14:41 | **xxvrainn**: Hooray ×4, Ride-A-Pet Potion ×3, Purrowl (N) ×4 | **maxi_musen12**: Tortuga de la Isla (FR) |
+| 14:41 | **abbhjsxjnsijs**: Siamese Cat, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **ensayr21**: Harp Seal (MFR) |
+| 14:41 | **Risefromdark**: Cow (FR) ×2, Kangaroo (NFR), Diamond Butterfly (FR), Fly-A-Pet Potion ×2 | **stella_37731**: Crow (FR) |
+| 14:41 | **axltzz0**: Toaster Hat | **mournrasoir**: Tiny Wings |
+| 14:41 | **Mitribuyyo**: Christmas Pudding Pup (NFR), Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 | **pouvvwa123456**: Fairy Bat Dragon (FR) |
+| 14:41 | **Yukitooo123**: Ride-A-Pet Potion | **sussiecute12**: Axolotl (R) |
+| 14:41 | **lumirethlet**: Pet Handler Pro Certificate, Evil Basilisk | **so_imJoys**: Snow Monkey (F) |
+| 14:41 | **lianaady**: Monkey (NR) | **sussiecute12**: Ride-A-Pet Potion |
+| 14:41 | **ShakeRetired**: Pain au Chat ×3 | **Vannyneyleyy**: Gemstone Egg |
+| 14:41 | **Groyidd_gg**: Copycat (NFR), Ride-A-Pet Potion | **Sociable_EG**: Turtle (FR) |
+| 14:41 | **Youdi_off**: Fly-A-Pet Potion ×6 | **daanz2**: Frost Fury (FR) ×2 |
+| 14:41 | **kI_Iaxx**: Sushi Penguin (NR) | **ProPro2021**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 14:41 | **vahnpot**: Harp Seal (MFR), Spring Bunny Hood, Jousting Horse, Spring Bunny Feet | **isabella68078**: Corn Doggo (MFR) |
+| 14:41 | **Avue_203**: Fly-A-Pet Potion ×2 | **Mizumi_yiku**: Winter Fawn (MR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
