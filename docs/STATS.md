@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 09:15 UTC by the scrape workflow._
+_Updated 2026-12-04 09:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 09:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 90,855 | 2026-12-04T09:15 |
-| elve | 24 | 106,050 | 2026-12-04T09:15 |
+| amvgg | 24 | 91,324 | 2026-12-04T09:25 |
+| elve | 24 | 106,797 | 2026-12-04T09:25 |
 
-## AMVGG completed trades: 106,426 total
+## AMVGG completed trades: 106,461 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 1,213 |
+| 2026-12-04 | 1,248 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 09:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:11 | **muhawrr**: Throwback Egg ×12 | **florzinha182007**: Choco Penguin |
-| 09:11 | **Xxsunflower_watherxX**: Hopbop (M), Chick | **Vikakelera**: Fly-A-Pet Potion |
-| 09:11 | **Heinora_L**: Dog (MR), Jacobin Pigeon (M) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 09:11 | **fashiongirl_2013**: Dango Penguins ×2, Diamond Griffin | **Ebanko_rblx**: Flash Weasel |
-| 09:11 | **PuhonaBeri**: Owl (FR) ×3, Evil Unicorn (FR) ×2 | **toypokemo8**: Bat Dragon (FR) |
-| 09:11 | **joeyharri12**: Arctic Reindeer (MFR) | **HopeIWinTheLottery**: Cow (FR) ×5, Parrot (FR), Turtle (FR) ×2, Blue Dog, Elf Hat, Pink Cat Ear Headphones |
-| 09:11 | **wowwow454545**: Candicorn (R) | **haerin_1024**: Copycat ×4 |
-| 09:11 | **Strict_Mysteryalt4**: Copycat ×2 | **HopeIWinTheLottery**: Munchkin Cat (FR) |
-| 09:11 | **xisaa_sr**: Unicorn ×4 | **AzamatR11**: Fly-A-Pet Potion ×2 |
-| 09:11 | **ToxicTwinzzzzz**: Santa Hat | **qlltm**: Strawberry Shortcake Bat Dragon Backpack, Tree Sasquatch (N), Ribbon Seal (M) |
-| 09:11 | **K_KLOPQ**: Bat Dragon (FR), Blue Dog (R), Ice Cream Cone Hat | **Elpepeexd2134**: Parrot (MFR) |
-| 09:11 | **xikell**: Fly-A-Pet Potion | **kourabies31415**: Winged Horse (FR), Clover Cow (R) |
-| 09:11 | **poly0950**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **escupirv**: Aussie Egg |
-| 09:11 | **RebornToPlayRoblox**: Pig (R) | **roksie12n**: Ride-A-Pet Potion ×10 |
-| 09:11 | **poly0950**: Ride-A-Pet Potion | **Joey10_tt**: Thinking Hat |
+| 09:25 | **Traderieeeeeeeee1**: Flaming Fox (MFR), Pet Handler Pro Certificate | **renovatinng**: Unicorn Horn, Rain Cloud Hat, Spring Bunny Nose |
+| 09:25 | **sanihka42**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
+| 09:25 | **killerman_xd1**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **SpinsStars_8**: Jester Dragon (FR) |
+| 09:25 | **Josuwu892**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
+| 09:25 | **recos0401**: Ballet Swan (MFR), Fly-A-Pet Potion | **Scfterqx**: Nessie (MFR) |
+| 09:25 | **pivozkranu**: Albino Monkey (FR) | **Sofya3285**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×6 |
+| 09:25 | **AmberStarKB**: Pig (FR) ×3, Fly-A-Pet Potion, Squid (R) | **luvyerh**: Cow (FR) |
+| 09:25 | **TulipPetal_1**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **SpinsStars_8**: Unicorn (NFR) |
+| 09:25 | **flower_1851**: Fly-A-Pet Potion ×7 | **zeejnaa**: Lion (FR) |
+| 09:25 | **jsspiscis_2802**: Haetyphoon (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **larisochka_gudeeva98**: Evil Unicorn (FR) |
+| 09:20 | **KakaxauLOL**: Dragonfruit Fox (R) | **Catapula594**: Amethyst Skies Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Candyfloss Mega Neon Paint, Classic Trade Stand |
+| 09:20 | **elcob65**: Gemstone Egg ×8 | **FrostyLife8382**: Fly-A-Pet Potion ×2 |
+| 09:20 | **jam0khurt**: Ride-A-Pet Potion ×4 | **FantimeFoxy229**: Polar Bear (FR) |
+| 09:20 | **ImJessieVv**: Kangaroo (FR), Haetyphoon (FR) | **rxsilverr**: Fairy Bat Dragon (FR) |
+| 09:20 | **vikaaa0aaaa**: Crystal Egg ×18 | **XxhoneylunaxXx**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
