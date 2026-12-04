@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 03:55 UTC by the scrape workflow._
+_Updated 2026-12-04 04:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 03:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 77,877 | 2026-12-04T03:55 |
-| elve | 24 | 90,170 | 2026-12-04T03:55 |
+| amvgg | 24 | 78,101 | 2026-12-04T04:00 |
+| elve | 24 | 90,231 | 2026-12-04T04:01 |
 
-## AMVGG completed trades: 105,748 total
+## AMVGG completed trades: 105,752 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 535 |
+| 2026-12-04 | 539 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,6 +39,10 @@ _Updated 2026-12-04 03:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:00 | **D1SREU**: Flamingo (FR) | **themudwizard**: Ride-A-Pet Potion ×18 |
+| 04:00 | **ush102738**: Strawberry Shortcake Bat Dragon (FR) ×2, Arctic Reindeer (FR), Shrew (NR), Puffin (NR), Ram (NR), Fly-A-Pet Potion | **leruval**: Parrot (FR) |
+| 04:00 | **puchainela77**: Dragonfruit Fox ×9 | **tyjei736**: Dango Penguins ×9 |
+| 04:00 | **ContentOtter9075**: Waffle Wyrm (M) | **supersuslik0408**: Fly-A-Pet Potion |
 | 03:55 | **cookielife126**: Moose Calf, Chocolate Dutch Guinea Pig | **robloxismy13threas0n**: Pet Handler Pro Certificate ×2 |
 | 03:55 | **sergiosalom**: Lava Wolf (MFR) | **FoxyChanU3U**: Lava Wolf (M) |
 | 03:55 | **snowdrift18**: Kangaroo (R) | **camiilita_7w7**: Jester Dragon (FR), Copycat, Mushroom Friend, Dragonfruit Fox, Goldhorn, Chihuahua, Scarebear (R), Fly-A-Pet Potion ×2 |
@@ -50,10 +54,6 @@ _Updated 2026-12-04 03:55 UTC by the scrape workflow._
 | 03:55 | **h1sluhvr**: Pig (N), Dango Penguins | **AMOANICOLE78**: Tilcayo |
 | 03:55 | **inputw**: Giraffe (NFR) | **one1uvs_altx2**: Peppermint Penguin (MFR), 2022 Birthday Cake, Cherry-On-Top, Chocolate Chip Bat Dragon (MFR), Candicorn |
 | 03:55 | **aqorawoof**: Frost Dragon (F), Dalmatian (R), 2026 Birthday Butterfly (M) | **xXDestroyerCatXx**: Strawberry Shortcake Bat Dragon (MFR) |
-| 03:55 | **MyStarPets1**: Llama Plush, Chocolate Bunny Balloon, Ice Cream Plush, Octopus Plush, Donut Rattle, Noob Balloon | **magic_shop134043**: Rain Hat, Chocolate Chip Bat Dragon Backpack, Burger Boots |
-| 03:55 | **aangelss11**: Moose Calf (MFR) | **cutezxnat**: Angel Wings, Lynx (MFR), Dragonfruit Fox (NFR), Kitty Biscuit |
-| 03:55 | **HelloXPwassup**: Cupid Dragon (MFR) | **Killkillmaster2345**: Cryptid (FR) |
-| 03:50 | **0kHailie**: Leopard Cat | **apples_oopp1**: Pain au Chat |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
