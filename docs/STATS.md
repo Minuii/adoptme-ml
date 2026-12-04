@@ -1,20 +1,20 @@
 # Collected data
 
-_Updated 2026-12-04 02:11 UTC by the scrape workflow._
+_Updated 2026-12-04 02:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 37 | 2026-11-11T1036Z | 2026-12-03T0215Z |
+| elve | 38 | 2026-11-11T1036Z | 2026-12-04T0215Z |
 | amvgg | 92 | 2026-11-11T1036Z | 2026-12-03T1915Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 73,402 | 2026-12-04T02:11 |
-| elve | 24 | 84,954 | 2026-12-04T02:10 |
+| amvgg | 24 | 73,592 | 2026-12-04T02:15 |
+| elve | 24 | 84,978 | 2026-12-04T02:15 |
 
 ## AMVGG completed trades: 105,519 total
 
@@ -55,25 +55,25 @@ _Updated 2026-12-04 02:11 UTC by the scrape workflow._
 | 02:11 | **keiralovatt302**: Field Mouse (R), Ride-A-Pet Potion | **werewolfloverzz**: Flash Weasel |
 | 02:11 | **ihyMellyy**: Arctic Reindeer (FR) | **Kui_Yeager**: Dragonfruit Fox (MFR) |
 
-## Elvebredd value changes: 63,952 since 2023-09-16
+## Elvebredd value changes: 64,039 since 2023-09-16
 
 | When (UTC) | Item | Variant | Old | New |
 |---|---|---|---|---|
-| 2026-12-03 01:13 | Amethyst Penguin | mega fly ride | 2042 | 2010 |
-| 2026-12-03 01:13 | Amethyst Penguin | neon fly ride | 498 | 490 |
-| 2026-12-03 01:13 | Amethyst Penguin | default fly ride | 122 | 120 |
-| 2026-12-03 01:13 | Strawberry Tortle | mega fly ride | 460 | 436 |
-| 2026-12-03 01:13 | Strawberry Tortle | neon fly ride | 113 | 107 |
-| 2026-12-03 01:13 | Strawberry Tortle | default no potion | 27 | 25.5 |
-| 2026-12-03 01:13 | Tortoiseshell Guinea Pig | mega fly ride | 262 | 242 |
-| 2026-12-03 01:13 | Tortoiseshell Guinea Pig | neon fly ride | 65 | 60 |
-| 2026-12-03 01:13 | Tortoiseshell Guinea Pig | default no potion | 15 | 14 |
-| 2026-12-03 01:13 | Cryptid | mega fly ride | 1040 | 1050 |
-| 2026-12-03 01:13 | Cryptid | neon fly ride | 285 | 290 |
-| 2026-12-03 01:13 | Cryptid | default fly ride | 121 | 124 |
-| 2026-12-03 01:13 | Mermicorn | default no potion | 28.5 | 29 |
-| 2026-12-03 01:13 | Orchid Butterfly | neon fly ride | 428 | 425 |
-| 2026-12-03 01:13 | Orchid Butterfly | default fly ride | 112 | 110 |
+| 2026-12-04 01:28 | Hooray Pink Mega Neon Paint | default no potion | - | 1 |
+| 2026-12-04 01:28 | Tilcayo | mega fly ride | 400 | 392 |
+| 2026-12-04 01:28 | Tilcayo | neon fly ride | 96 | 94 |
+| 2026-12-04 01:28 | Tilcayo | default no potion | 22.5 | 22 |
+| 2026-12-04 01:28 | Copycat | mega fly ride | 86 | 94 |
+| 2026-12-04 01:28 | Copycat | neon fly ride | 21 | 23 |
+| 2026-12-04 01:28 | Copycat | default no potion | 4.25 | 5 |
+| 2026-12-04 01:28 | Gemstone Egg | default no potion | 0.6 | 0.55 |
+| 2026-12-04 01:28 | Amethyst Penguin | mega fly ride | 2010 | 1950 |
+| 2026-12-04 01:28 | Amethyst Penguin | neon fly ride | 490 | 480 |
+| 2026-12-04 01:28 | Amethyst Penguin | default fly ride | 120 | 119 |
+| 2026-12-04 01:28 | Matcha Cat | mega fly ride | 136 | 132 |
+| 2026-12-04 01:28 | Matcha Cat | neon fly ride | 33 | 32 |
+| 2026-12-04 01:28 | Matcha Cat | default no potion | 7 | 6.75 |
+| 2026-12-04 01:28 | Strawberry Tortle | mega fly ride | 436 | 396 |
 
 ## AMVGG value changes: 8,617 since 2026-06-02
 
