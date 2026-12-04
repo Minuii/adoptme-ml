@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 11:56 UTC by the scrape workflow._
+_Updated 2026-12-04 12:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 11:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 98,226 | 2026-12-04T11:56 |
-| elve | 24 | 114,617 | 2026-12-04T11:55 |
+| amvgg | 24 | 98,459 | 2026-12-04T12:00 |
+| elve | 24 | 114,679 | 2026-12-04T12:01 |
 
-## AMVGG completed trades: 106,855 total
+## AMVGG completed trades: 106,887 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 1,642 |
+| 2026-12-04 | 1,674 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 11:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:56 | **dark_princess6660**: Fallow Deer (R), Harp Seal ×3 | **n0tl1ia**: Arctic Fox (R) |
-| 11:56 | **wowohaha17**: Swan (N), Ride-A-Pet Potion | **NNuWiIxxX_14**: Swan (NFR) |
-| 11:56 | **alipolinax**: Scarecrow Horse (N), Starhopper, Steppe Lion, Tree Sasquatch (N), Violet Friend ×2 | **hdhvsjosh**: Ride-A-Pet Potion |
-| 11:56 | **HE4RTS_4CECE**: Candicorn (NFR), Fly-A-Pet Potion | **sh9qi**: Cheetah (MFR) |
-| 11:56 | **adoptmeholderboang**: Evil Unicorn (FR), Turtle (FR) ×2, Fly-A-Pet Potion | **potbee59**: Crow (FR) |
-| 11:56 | **Only_elias08**: Frost Dragon (MFR), Peppermint Penguin (R) | **RhodesyMate16**: Hedgehog (MFR), Dalmatian (MFR) |
-| 11:56 | **ysaazik_0**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Mal252678**: Copycat |
-| 11:51 | **roblox_user_8676283275**: Giant Gold Scarab (MFR) | **fahrodupencheng**: Munchkin Cat (MFR) |
-| 11:51 | **xiparo**: Pain au Chat ×18 | **dnei30fast**: Fly-A-Pet Potion ×2 |
-| 11:51 | **Mydebes**: Jester Dragon (NFR), Pupcicle | **tytyty_1357937**: Kangaroo (FR) |
-| 11:51 | **Crystal_andLisa**: Goose (NFR), Rainbow Maker, Ice Cream Cone Hat | **HE4RTS_4CECE**: Giant Panda (FR), Water Rabbit (MR) |
-| 11:51 | **doritosandfrenchfry**: Peppermint Penguin (MFR), Mini Pig (MFR), Royal Corgi (MFR), Ride-A-Pet Potion | **ijustwannatradeo**: Giraffe (NFR) |
-| 11:51 | **Tofu66891**: Werewolf (NFR), Tio De Nadal | **lii_iiza**: Dalmatian (FR) |
-| 11:51 | **funsashamen**: Turtle (R), Kangaroo (FR), Ride-A-Pet Potion ×6, Chimera | **Muchnoe228**: Turtle (NFR) |
-| 11:51 | **beatsvic**: Crow (MFR), Candyfloss Chick (MFR), Sugar Glider (MFR), Albino Monkey (MFR), Flaming Fox (MFR) | **RhodesyMate16**: Balloon Unicorn (MFR) |
+| 12:00 | **diana08759**: Ride-A-Pet Potion ×5 | **dovalyu**: Gargoyle (NFR) |
+| 12:00 | **1xintres1**: Dragonfruit Fox, Chihuahua | **lilit17908**: Pancake Stack |
+| 12:00 | **EmiliOnlyMyy**: Ride-A-Pet Potion | **MISCHANYA1890**: Chihuahua, White Amazon, Amber Butterfly (N) |
+| 12:00 | **NeonGamerStar20**: Parrot (NFR) | **yuri_dragon32**: Cryptid (NFR), Goose (FR), Angel Wings |
+| 12:00 | **xiparo**: Pain au Chat ×16, Chihuahua ×2 | **zeejnaa**: Fly-A-Pet Potion ×2 |
+| 12:00 | **realestfrfr7**: Golden Jaguar (MFR) | **p001torich**: Ride-A-Pet Potion ×8 |
+| 12:00 | **Name_robloxx02**: Magpie (M), Blue Cat (M) | **AKI10PLAY**: Ride-A-Pet Potion |
+| 12:00 | **AKI10PLAY**: Copycat | **lananikuu1**: Ride-A-Pet Potion ×4 |
+| 12:00 | **lovelyenvelopesz**: Frost Dragon (FR), Owl (FR) | **HarrowAgent**: Frost Dragon (NFR), Ride-A-Pet Potion ×2 |
+| 12:00 | **koshawzxc**: Pain au Chat ×3, Royal Egg ×4 | **matveikaka31**: Ride-A-Pet Potion |
+| 12:00 | **nfrmikey1**: Chihuahua ×4 | **kanao_kakaoxD**: Ride-A-Pet Potion |
+| 12:00 | **dgfhdrfthgh**: Frost Fury (NFR), Reindeer (NFR), Fly-A-Pet Potion | **AllDogsIsSmart**: Kangaroo (FR) |
+| 12:00 | **fayesweet13**: Raccoon (MR) | **VavilovaEvgesha2012**: Snow Owl (NFR) |
+| 12:00 | **Geo4EverLul**: Tortoiseshell Guinea Pig (R) | **stevejrrrrr**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
+| 12:00 | **elproXD_7v7**: Chihuahua ×12 | **kanao_kakaoxD**: Fly-A-Pet Potion, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
