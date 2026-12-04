@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-04 19:11 UTC by the scrape workflow._
+_Updated 2026-12-04 19:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 38 | 2026-11-11T1036Z | 2026-12-04T0215Z |
-| amvgg | 96 | 2026-11-11T1036Z | 2026-12-04T1716Z |
+| amvgg | 97 | 2026-11-11T1036Z | 2026-12-04T1915Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 125,520 | 2026-12-04T19:11 |
-| elve | 24 | 140,024 | 2026-12-04T19:11 |
+| amvgg | 24 | 125,776 | 2026-12-04T19:15 |
+| elve | 24 | 140,040 | 2026-12-04T19:15 |
 
-## AMVGG completed trades: 108,696 total
+## AMVGG completed trades: 108,702 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 3,483 |
+| 2026-12-04 | 3,489 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,6 +39,12 @@ _Updated 2026-12-04 19:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 19:15 | **NekitPolyakov18**: Kitty Bat (R), Golden Hummingbird (R) | **ataraksuu**: Fly-A-Pet Potion |
+| 19:15 | **lesasham1**: Gemstone Egg, Jacobin Pigeon (M), Kiwi Kiwi | **Alisenok010**: Fly-A-Pet Potion |
+| 19:15 | **Masha_milashka67**: Albino Monkey (R) | **Galaxy_Magda02**: Fly-A-Pet Potion, Ride-A-Pet Potion ×13 |
+| 19:15 | **XxBxd_TomboyxX**: Ride-A-Pet Potion | **cj_hndsm**: Paint Sealer ×12 |
+| 19:15 | **cj_hndsm**: Paint Sealer ×4 | **vvsxlxx**: Crystal Egg ×5 |
+| 19:15 | **Omar2002548**: Lava Dragon (R), Castle Hermit Crab (N) | **R4kert**: Copycat |
 | 19:11 | **Win234323**: Dragonfruit Fox | **Pantera1kool**: Ride-A-Pet Potion ×2 |
 | 19:11 | **Oliver20717**: Crow | **sophsroblocxacc2**: Turtle (FR) ×3, Cabbit (FR), Cow (FR), Elephant (FR) |
 | 19:11 | **no_name12345654321**: Peppermint Penguin (R), Fly-A-Pet Potion | **michasia332**: Cow (FR) |
@@ -48,12 +54,6 @@ _Updated 2026-12-04 19:11 UTC by the scrape workflow._
 | 19:11 | **Vitamirka**: Pain au Chat ×8 | **Laylab12335**: Ride-A-Pet Potion ×2 |
 | 19:11 | **squishmallowfunsie**: Spring Bunny Hood, Unicorn ×3, Fly-A-Pet Potion, Diamond King Penguin, Gemstone Egg, Frosty Glow Mega Neon Paint | **latajah140**: Unicorn (M) |
 | 19:11 | **AltAccForNeblio**: Gemstone Egg ×2, Gorilla | **wxhappy**: Pain au Chat ×6 |
-| 19:11 | **makarzilla225**: Fly-A-Pet Potion ×2 | **CAXAROK_CMETAHKA5623**: Millionaire Mansion |
-| 19:11 | **mariagmia**: Gemstone Egg, Purrowl ×5, Dragonfly | **vvaryaa58AaS**: Ride-A-Pet Potion |
-| 19:11 | **booluqx**: Ride-A-Pet Potion ×4 | **STARZ_159**: Arctic Dusk Dragon (R) |
-| 19:11 | **peachidrop**: Fly-A-Pet Potion | **Alexnaza82**: Christmas Pudding House |
-| 19:11 | **Vitamirka**: Kiwi Kiwi ×2 | **sunday0_01**: Ride-A-Pet Potion |
-| 19:11 | **guillemoran**: Owl (FR), Rainbow Maker | **IDFeelAnything**: Strawberry Tortle (MFR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
