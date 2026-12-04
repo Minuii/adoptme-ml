@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 12:56 UTC by the scrape workflow._
+_Updated 2026-12-04 13:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 12:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 101,362 | 2026-12-04T12:56 |
-| elve | 24 | 117,817 | 2026-12-04T12:55 |
+| amvgg | 24 | 101,638 | 2026-12-04T13:00 |
+| elve | 24 | 117,893 | 2026-12-04T13:01 |
 
-## AMVGG completed trades: 107,056 total
+## AMVGG completed trades: 107,061 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 1,843 |
+| 2026-12-04 | 1,848 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,6 +39,11 @@ _Updated 2026-12-04 12:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:00 | **k1rmiss**: Candicorn | **Sofixzz122**: Tilcayo |
+| 13:00 | **ILOvEuMops**: Owl (FR), Haetae (FR) ×2, Blazing Lion | **Trixcaughtlackin**: Shadow Dragon (FR) |
+| 13:00 | **formalepoch**: Werewolf (NFR) | **Cboyd112010**: Bush Elephant (NFR) |
+| 13:00 | **woofwizz**: Vampire Dragon (NFR), Chick (MR) | **Frost90white**: Cerberus (MFR) |
+| 13:00 | **nraleci**: Ram (NFR) | **califxrmula**: Ride-A-Pet Potion ×7 |
 | 12:56 | **Cutepatate088**: Parrot (FR) | **azxpredxtorn**: Strawberry Penguin (MFR), Business Monkey (MFR), Munchkin Cat (R), Puffin, Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
 | 12:56 | **missy_Artz**: Chocolate Dutch Guinea Pig (MFR), Ram (MFR), Pig (FR), Tree Kangaroo (NFR), Tiny Wings | **taekkaun**: Munchkin Cat (MFR) |
 | 12:56 | **pjpjash**: Fly-A-Pet Potion, Copycat (R) | **wldnsdlrnldudna**: Goth Shoes, Skeleton Winged Glider, Cotton Candy Hat, King Bee |
@@ -49,11 +54,6 @@ _Updated 2026-12-04 12:56 UTC by the scrape workflow._
 | 12:56 | **YumitsuLol**: Purrowl (N) | **bbkxrby**: Choccybunny Box ×18 |
 | 12:56 | **azxpredxtorn**: Latte Kitsune (MFR), Scorching Kaijunior (MFR) | **TANSKlN**: Haetyphoon (MFR) |
 | 12:56 | **hiyuki_404**: Siamese Cat (FR) | **hygra0**: Matcha Cat, Glormy Leo (NR) |
-| 12:56 | **KidzPlayzYT20**: Unicorn (FR) | **Human2005b**: Shadow Dragon Ducky (FR) |
-| 12:56 | **smartfor_Alex**: Fly-A-Pet Potion | **love_eweide**: Pet Handler Pro Certificate |
-| 12:56 | **jeonmarlay97**: Ride-A-Pet Potion | **fewwral_sing**: Snow Owl |
-| 12:56 | **Cedar43094**: King Bee (R) | **laki912013**:  |
-| 12:56 | **chapa4ka579**: Pain au Chat ×8 | **girlgameraaaaaaa**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
