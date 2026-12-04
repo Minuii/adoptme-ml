@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 08:56 UTC by the scrape workflow._
+_Updated 2026-12-04 09:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 08:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 90,007 | 2026-12-04T08:55 |
-| elve | 24 | 105,244 | 2026-12-04T08:55 |
+| amvgg | 24 | 90,210 | 2026-12-04T09:00 |
+| elve | 24 | 105,311 | 2026-12-04T09:01 |
 
-## AMVGG completed trades: 106,378 total
+## AMVGG completed trades: 106,401 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 1,165 |
+| 2026-12-04 | 1,188 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 08:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:55 | **MaRgOsHa201299**: Ride-A-Pet Potion | **hehehe_4563**: Gemstone Egg ×2 |
-| 08:55 | **StockEja4**: Crystal Egg ×18 | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 08:50 | **cofe2_rbx**: Arctic Dusk Dragon (F), Unicorn (NFR), Ocean Egg, 2026 Birthday Butterfly (M) | **Red_Spider228**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 |
-| 08:50 | **oh_eql**: Chocolate Dutch Guinea Pig, Black Chow-Chow, Oakee Wizard (N), Frozen Penguin (N), Chihuahua | **dikarii13**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 08:50 | **R_VYATE**: Great Pyrenees, Irish Elk, Christmas Future Egg, Therapy Dog, Toy Poodle, Choco Penguin, Nutcracker Squirrel, Spider Gift, Cotton Candy Stand, Duck Floatie, Frostbite Bear and Cub Animated Sticker, Marsh Plush, Donut Stroller, Thunderfisher (N), Elf Shoes | **dikarii13**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 08:50 | **babidjon_nasral**: Ride-A-Pet Potion ×2 | **xXKan_CanadaXx**: Pet Handler Pro Certificate |
-| 08:50 | **ReadyWest**: Fly-A-Pet Potion ×6 | **flower_1851**: Ride-A-Pet Potion ×11 |
-| 08:50 | **K_KLOPQ**: Cryptid (M) | **ljwempire777**: Bat Dragon (FR), Buzzing Honeypot Hat |
-| 08:50 | **eeliasxcx**: Chihuahua ×8 | **f11wersit**: Ride-A-Pet Potion ×2 |
-| 08:50 | **rasediva**: Fly-A-Pet Potion | **LilyTheMoon00**: Dire Wolf (M) |
-| 08:50 | **rasediva**: Pet Handler Pro Certificate ×15, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Kirpich518**: Strawberry Shortcake Bat Dragon (FR) |
-| 08:50 | **jeangot19**: Crystal Egg ×15 | **armenialove25**: Ride-A-Pet Potion |
-| 08:50 | **xiparo**: Pain au Chat ×9 | **zeejnaa**: Fly-A-Pet Potion |
-| 08:50 | **TrvstedEmX**: Pain au Chat ×7 | **Bunny_6817**: Fly-A-Pet Potion |
-| 08:50 | **marioxd_1252**: Strawberry Tortle, Border Collie (R) | **Irma16k**: Alpaca (R) |
+| 09:00 | **azxpredxtorn**: Werewolf (R), Candicorn, Ride-A-Pet Potion | **rotpargamer**: Strawberry Shortcake Bat Dragon (FR) |
+| 09:00 | **Oliviangyy**: Goose (R), Snow Monkey (MFR), 2022 Birthday Cake, 2022 Birthday Cupcake Shoes, Dango Penguins, Wood Pigeon, Chocolate Dutch Guinea Pig, Fly-A-Pet Potion, Ride-A-Pet Potion | **fefepandapro**: Peppermint Penguin (NFR) |
+| 09:00 | **nikiph9w**: Fairy Bat Dragon (MFR), Nessie (MFR), Halo, Cherry-On-Top | **coocof6**: Strawberry Shortcake Bat Dragon (MFR) |
+| 09:00 | **FoodLoverz073**: Yule Log Dog | **Mukomi1888**: Ride-A-Pet Potion |
+| 09:00 | **milk_milkrd8**: Red Squirrel (NFR), Royal Corgi | **metelitsa1234**: Eco Natural Earth House |
+| 09:00 | **xxjohnjokexx**: Grim Dragon (FR) | **bisogoj**: Siamese Cat (FR) |
+| 09:00 | **abbcccom**: Jester Dragon (F), Alley Cat | **SanAndres404**: Strawberry Penguin |
+| 09:00 | **valor_6f4**: Alpaca (NR) ×2 | **blackycikobombom**: Cryptid (FR) ×2 |
+| 09:00 | **xiparo**: Pain au Chat ×18 | **Krevetka1057**: Fly-A-Pet Potion ×2 |
+| 09:00 | **itsme_zanana**: Crystal Egg ×5 | **ctblxs**: Gecko |
+| 09:00 | **Psychokiller204**: Fly-A-Pet Potion ×3 | **Ebanko_rblx**: Copycat, Solar Burst Mega Neon Paint |
+| 09:00 | **lkmsdfw**: Cow (FR), Fly-A-Pet Potion | **Itme_ving**: Crocodile (FR), Shark Puppy (FR), Munchkin Cat |
+| 09:00 | **Deamh_1**: Dragonfruit Fox (MFR), Tiny Wings ×2, Unicorn Horn ×2, Spring Bunny Feet, Pet Handler Pro Certificate | **Dinkarrt**: Cryptid (FR) |
+| 09:00 | **zavenhaym**: Hedgehog (FR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (R), Kangaroo (R) | **simpledimpl1931**: Crow (FR) |
+| 09:00 | **michaellynch2002**: Kiwi Kiwi ×4 | **ihavesomuchbestie**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
