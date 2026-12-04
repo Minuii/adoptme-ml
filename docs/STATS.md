@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 08:46 UTC by the scrape workflow._
+_Updated 2026-12-04 08:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 08:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 89,611 | 2026-12-04T08:45 |
-| elve | 24 | 104,511 | 2026-12-04T08:45 |
+| amvgg | 24 | 90,007 | 2026-12-04T08:55 |
+| elve | 24 | 105,244 | 2026-12-04T08:55 |
 
-## AMVGG completed trades: 106,363 total
+## AMVGG completed trades: 106,378 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 1,150 |
+| 2026-12-04 | 1,165 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 08:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:40 | **Gavrysha_2011**: Ride-A-Pet Potion ×2 | **Callme_Mary45**: Fly-A-Pet Potion |
-| 08:40 | **huyichan9130**: Budgie Witch ×3 | **XianYunLove**: Muskrat ×2 |
-| 08:40 | **loiol1004**: Tawny Frogmouth (N), Therapy Dog (N), Angler Fish ×2, Banded Palm Civet ×3, Borhyaena Gigantica ×4, Chickatrice ×2, Dolphin ×2, Fossa, Rock Pigeon ×2 | **EJ_vbz**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 08:40 | **loiol1004**: Blue Butterfly, Bluebottle Fly, Coyote ×6, Flying Fish, Ground Sloth, Garden Snake ×2, Liger, Hopbop ×5 | **EJ_vbz**: Fly-A-Pet Potion |
-| 08:36 | **The_Mery24**: 2D Kitty, Fairytale Egg ×6 | **ProGleb15**: Ride-A-Pet Potion |
-| 08:36 | **sleepy_s0ren**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×5, Queen Bee (NFR), Copycat | **ProGleb15**: Kangaroo (NFR) |
-| 08:36 | **Lux0u**: Dango Penguins (MFR), Goose (R) | **human4691236**: Hedgehog (FR), Copycat |
-| 08:36 | **ReadyWest**: Fly-A-Pet Potion ×6 | **Ilovdsonics**: Ride-A-Pet Potion ×11 |
-| 08:36 | **Demon_alternacc**: Kangaroo (FR) | **NotSweatyOnion**: Flash Weasel ×4 |
-| 08:36 | **Deamh_1**: Mini Pig (R) | **bab0chkaaa**: Unicorn Horn ×2, Pink Instant Camera |
-| 08:36 | **Bebraroom4ik**: Munchkin Cat (NFR) | **artem_rbz18**: Pig (FR), Candicorn (FR), Fly-A-Pet Potion ×2 |
-| 08:36 | **Youdi_off**: Cow (R) | **VLADA_GAME10**: Fly-A-Pet Potion ×17 |
-| 08:36 | **RebornToPlayRoblox**: Dango Penguins (FR) | **sjkshwiei**: Ride-A-Pet Potion ×3 |
-| 08:36 | **L_person21**: Kangaroo (NR), Unicorn | **zpro_jumpeur**: Dango Penguins ×16 |
-| 08:36 | **cofe2_rbx**: General Sheepdog (N), Golden King Penguin, Glormy Dolphin, Dimension Drifter | **love151444**: Ride-A-Pet Potion ×2 |
+| 08:55 | **MaRgOsHa201299**: Ride-A-Pet Potion | **hehehe_4563**: Gemstone Egg ×2 |
+| 08:55 | **StockEja4**: Crystal Egg ×18 | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 08:50 | **cofe2_rbx**: Arctic Dusk Dragon (F), Unicorn (NFR), Ocean Egg, 2026 Birthday Butterfly (M) | **Red_Spider228**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 |
+| 08:50 | **oh_eql**: Chocolate Dutch Guinea Pig, Black Chow-Chow, Oakee Wizard (N), Frozen Penguin (N), Chihuahua | **dikarii13**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 08:50 | **R_VYATE**: Great Pyrenees, Irish Elk, Christmas Future Egg, Therapy Dog, Toy Poodle, Choco Penguin, Nutcracker Squirrel, Spider Gift, Cotton Candy Stand, Duck Floatie, Frostbite Bear and Cub Animated Sticker, Marsh Plush, Donut Stroller, Thunderfisher (N), Elf Shoes | **dikarii13**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 08:50 | **babidjon_nasral**: Ride-A-Pet Potion ×2 | **xXKan_CanadaXx**: Pet Handler Pro Certificate |
+| 08:50 | **ReadyWest**: Fly-A-Pet Potion ×6 | **flower_1851**: Ride-A-Pet Potion ×11 |
+| 08:50 | **K_KLOPQ**: Cryptid (M) | **ljwempire777**: Bat Dragon (FR), Buzzing Honeypot Hat |
+| 08:50 | **eeliasxcx**: Chihuahua ×8 | **f11wersit**: Ride-A-Pet Potion ×2 |
+| 08:50 | **rasediva**: Fly-A-Pet Potion | **LilyTheMoon00**: Dire Wolf (M) |
+| 08:50 | **rasediva**: Pet Handler Pro Certificate ×15, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Kirpich518**: Strawberry Shortcake Bat Dragon (FR) |
+| 08:50 | **jeangot19**: Crystal Egg ×15 | **armenialove25**: Ride-A-Pet Potion |
+| 08:50 | **xiparo**: Pain au Chat ×9 | **zeejnaa**: Fly-A-Pet Potion |
+| 08:50 | **TrvstedEmX**: Pain au Chat ×7 | **Bunny_6817**: Fly-A-Pet Potion |
+| 08:50 | **marioxd_1252**: Strawberry Tortle, Border Collie (R) | **Irma16k**: Alpaca (R) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
