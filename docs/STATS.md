@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 16:26 UTC by the scrape workflow._
+_Updated 2026-12-04 16:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 16:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 114,678 | 2026-12-04T16:25 |
-| elve | 24 | 130,115 | 2026-12-04T16:25 |
+| amvgg | 24 | 114,953 | 2026-12-04T16:30 |
+| elve | 24 | 130,188 | 2026-12-04T16:31 |
 
-## AMVGG completed trades: 107,950 total
+## AMVGG completed trades: 107,982 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 2,737 |
+| 2026-12-04 | 2,769 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 16:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:25 | **Bebra_15016**: Gumball Caterpillar (M) | **qzxes4r**: Ride-A-Pet Potion |
-| 16:25 | **GirlyPlaysGlitter**: Unicorn Horn | **dethxhellgrl**: Rain Cloud Hat, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
-| 16:25 | **Dark_angeliqop**: Peppermint Penguin (R), Turtle (FR), Arctic Fox (R), Fairy Bat Dragon (FR), Arctic Fox (FR), Arctic Fox | **blizzardZ_GamingYT**: Pink Cat (MFR), Aussie Egg |
-| 16:25 | **bbylolabunny**: Munchkin Cat (MFR), Fairy Bat Dragon (NFR), Chocolate Chip Bat Dragon (FR) ×5 | **blizzardZ_GamingYT**: Frost Dragon (NFR) |
-| 16:25 | **s1ltn0w**: Cupid Dragon (R) | **xmarlarx**: Chocolate Dutch Guinea Pig (N) |
-| 16:25 | **ALTAMERANO10**: Ram (NFR) | **Lerunhi**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 16:25 | **Vitamirka**: Kiwi Kiwi ×4 | **St4r1890241**: Ride-A-Pet Potion ×2 |
-| 16:25 | **savvi027**: Matcha Cat | **cirocrack2020**: Fly-A-Pet Potion ×3 |
-| 16:25 | **LenaFofis130**: Copycat, Happy Clam, Mighty Haetyphoon Animated Sticker | **DNF_17**: Irish Water Spaniel |
-| 16:25 | **fishtaili**: Hooray, Catte, Frog (R), Mochi Meow | **xXNarynaryXx**: Dragonfruit Fox |
-| 16:25 | **Vitek_228666**: Crocodile (R) | **pinkblossom215**: Ride-A-Pet Potion ×13 |
-| 16:25 | **feliandfio**: Ride-A-Pet Potion | **wsgxlucyy**: Gemstone Egg ×2 |
-| 16:25 | **FrostyLife8382**: Ride-A-Pet Potion | **REBEKA_5176**: Gemstone Egg ×2 |
-| 16:25 | **AcuteRasberry**: Christmas Pudding House | **kylemkaa0**: Purrowl ×4 |
-| 16:20 | **DodyThePro54**: Little Lamb (N) | **Robloxian613444997**: Retired Egg ×8 |
+| 16:30 | **Hehehe_5557771**: Japanese Snow Fairy (M), Orangutan (N), Fire Foal (N), Angus Calf (N) | **uliiamiqw**: Ride-A-Pet Potion |
+| 16:30 | **UnikittyQwQ_l**: Turtle, Cow (R) | **Secondcutestcatever**: Hare (MFR) |
+| 16:30 | **DianaOs_12**: Gingerbread Mansion, Fairytale Egg ×17 | **BluemoonandRedsun55**: Unicorn |
+| 16:30 | **mankaccmiraevb13**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion ×6, Christmas Pudding Pup (R) | **Vitek_228666**: Cow (R) |
+| 16:30 | **black_wolf946s**: Border Collie (FR) | **y4mzzi**: Ring-Tailed Lemur (FR), Lion Cub (FR), Ermine (M), Irish Setter (NR) |
+| 16:30 | **SussyKidsRBLX**: Balloon Unicorn (FR), Matcha Cat (NR) | **kotenokoops**: Arctic Fox (MFR), Snow Monkey (MFR), Cow (R), Elephant (FR), Peppermint Penguin (R), Fly-A-Pet Potion |
+| 16:30 | **butterfly46butter**: Gemstone Egg | **vcti05**: Pupcicle |
+| 16:30 | **Moon_Cloud609859**: Jester Dragon (FR) | **Ksusha_broooooo**: Aussie Egg |
+| 16:30 | **oh_eql**: Ride-A-Pet Potion | **Imanotstars**: Dragon ×3, Dark Choccybunny, Purrowl ×2, Diamond Mahi Mahi, Dragonfly, Black Rhino (N), Donkey (N), Diamond Dragon |
+| 16:30 | **Wraith_Cyber322**: Retired Egg ×18 | **IDFeelAnything**: 2022 Birthday 5 Badge |
+| 16:30 | **flex0mp**: Evil Unicorn (FR) | **Skygui777**: Strawberry Shortcake Bat Dragon (NFR) |
+| 16:30 | **galleta2015789**: T-Rex (NR), Shrew, Pet Handler Pro Certificate, Turkey, Cerberus, Harp Seal, Unicorn, Guardian Lion (FR), Yeti, Binturong, Pupcicle (N), Count Slothula | **VvK1e**: Elephant (FR) |
+| 16:30 | **SjaakMarte98**: Crystal Egg ×18 | **Kir4kaa**: Tuxedo Cat |
+| 16:30 | **iamnoonetobehere**: Fly-A-Pet Potion ×3, Dragonfruit Fox | **M1cahsWRLD**: Strawberry Penguin (FR) |
+| 16:30 | **GalaxyCat_X5**: Kangaroo (NFR), Cow (FR), Cow (R), Pig (FR) | **Yashizure**: Cryptid (FR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
