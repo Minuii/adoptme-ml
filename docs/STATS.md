@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 13:16 UTC by the scrape workflow._
+_Updated 2026-12-04 13:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 13:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 102,493 | 2026-12-04T13:15 |
-| elve | 24 | 118,655 | 2026-12-04T13:15 |
+| amvgg | 24 | 103,152 | 2026-12-04T13:26 |
+| elve | 24 | 119,450 | 2026-12-04T13:25 |
 
-## AMVGG completed trades: 107,126 total
+## AMVGG completed trades: 107,175 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 1,913 |
+| 2026-12-04 | 1,962 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 13:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:11 | **wolf20302035**: Cherry-On-Top | **HAH_me99**: Unicorn (MFR), Hare (NFR), Ride-A-Pet Potion |
-| 13:11 | **suzy072211**: Owl (FR) | **sleepy_s0ren**: Siamese Cat (MFR), Alley Cat (MFR) |
-| 13:11 | **shadnev**: Cabbit (R), Ride-A-Pet Potion, Moose Calf | **tnnniio**: Peppermint Penguin |
-| 13:11 | **2illiberal**: Lava Dragon (NFR), Baku (MR), Kitty Bat (MFR), Axolotl (NFR), Narwhal (MR), Pain au Chat (N), Chihuahua (N), Ride-A-Pet Potion ×3 | **3mm1_Cat**: Arctic Reindeer (FR) |
-| 13:11 | **vmpiahs**: Fly-A-Pet Potion, Ride-A-Pet Potion | **henamilinxoml**: Fleur De Ice (NFR) |
-| 13:11 | **Kety222222222**: Munchkin Cat (NR) | **murdered_girl100**: Chocolate Chip Bat Dragon (FR) |
-| 13:11 | **rasediva**: Pet Handler Pro Certificate | **nasttt210**: Mrs. Whiskerpips (M) |
-| 13:11 | **iaintgettinghacked_0**: Candyfloss Chick (R), Moon Rabbit (MR) | **boundedmoney**: Chocolate Dutch Guinea Pig (MFR), Ride-A-Pet Potion |
-| 13:11 | **DIOO_839**: Fly-A-Pet Potion ×18 | **AzamatR11**: Cow (FR) |
-| 13:11 | **alipolinax**: Royal Fairytale Egg ×2, Magma Snail ×4, Mrs. Whiskerpips ×2 | **iiskye_0**: Ride-A-Pet Potion |
-| 13:11 | **yk_xlea**: Kangaroo (NFR) ×3 | **azxpredxtorn**: Haetyphoon (MFR) |
-| 13:11 | **MatchaL0veer**: Halo | **Kety222222222**: Munchkin Cat (NFR), Ride-A-Pet Potion, Bunny Swirl |
-| 13:11 | **nainalt5**: Pain au Chat ×2, Chihuahua ×3, Elasmosaurus, Blue Ringed Octopus, Indian Flying Fox, Halloween White Skeleton Dog, Clownfish ×2, Rice Cake Rabbit, Sloth, Pudding Cat, Albatross, Catte, Green Amazon, Giant Black Scarab | **zeejnaa**: Koi Carp (MFR) |
-| 13:11 | **Mama_mama978**: Forest Sprite (M) | **UnUcreepy**: Glormy Crab, Summer Walrus |
-| 13:11 | **SirCartier410**: Pterodactyl (MFR), Australian Kelpie (MFR), Emu (MFR), Seahorse (MFR), Narwhal (MFR), Merhorse (MFR), Lunar Ox (MFR) | **icegabs**: Grim Dragon (FR), Fly-A-Pet Potion ×3 |
+| 13:26 | **oh_eql**: Ride-A-Pet Potion, Pain au Chat, Thunderfisher (N) | **ironeddie1**: Toasty Red Panda (N) |
+| 13:26 | **arik_135**: Firefly (R) | **FRIK_RR**: Ride-A-Pet Potion |
+| 13:26 | **raccoonybaloony**: Crystal Egg ×15 | **axyelax**: Ride-A-Pet Potion |
+| 13:26 | **y2vsheh2_0**: Candyfloss Chick (FR) | **lokin2145**: Candicorn (FR), Ride-A-Pet Potion ×2 |
+| 13:26 | **sasha_574611**: Chocolate Chip Bat Dragon Backpack, Pink Butterfly Wings, Purple Heart Glasses, Pink Hightops, Dog Backpack | **xxlKometalxx**: Pet Handler Pro Certificate |
+| 13:26 | **loiol1004**: Partridge ×2, Rooster ×3, Skunk ×2, Kiwi (N), Rat (N), Australian Kelpie, Black Moon Bear, Bloodhound ×2, Narwhal ×2, Oryx, Rodeo Bull, Tanuki | **zeejnaa**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 13:26 | **Sameterryy**: Turtle (NFR), Cow (FR), Cow (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 | **Trixcaughtlackin**: Haetae (FR) |
+| 13:26 | **TRH_JIAN**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×3 | **sasha_574611**: Kangaroo (FR) |
+| 13:26 | **alipolinax**: Stegosaurus (N), Warthog ×2, Milk Choccybunny ×4, Mrs. Whiskerpips ×4, Oakee Knight | **00iAngell**: Ride-A-Pet Potion |
+| 13:26 | **gxthNova**: Arctic Dusk Dragon (R) | **elproXD_7v7**: Fly-A-Pet Potion ×2 |
+| 13:26 | **jobebentot**: Unicorn | **Z0mb1e_R1ot**: Ride-A-Pet Potion |
+| 13:26 | **wxhappy**: Crystal Egg ×18 | **leonsbrawlstarsa1**: Ride-A-Pet Potion |
+| 13:26 | **gxthNova**: Ride-A-Pet Potion ×6 | **eifjrjjdcidu**: Dragonfruit Fox ×3 |
+| 13:26 | **WillmyFF**: Ride-A-Pet Potion ×10, Fly-A-Pet Potion ×2, Pet Handler Pro Certificate | **raeshiia**: Rain Cloud Hat |
+| 13:26 | **NooB_BooN1001**: Fly-A-Pet Potion, Octopus (MR) | **lypsi0**: Frost Unicorn (R) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
