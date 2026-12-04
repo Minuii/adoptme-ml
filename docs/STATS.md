@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 15:46 UTC by the scrape workflow._
+_Updated 2026-12-04 15:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 15:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 111,906 | 2026-12-04T15:45 |
-| elve | 24 | 127,695 | 2026-12-04T15:46 |
+| amvgg | 24 | 112,642 | 2026-12-04T15:56 |
+| elve | 24 | 128,478 | 2026-12-04T15:55 |
 
-## AMVGG completed trades: 107,789 total
+## AMVGG completed trades: 107,819 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 2,576 |
+| 2026-12-04 | 2,606 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 15:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:45 | **Devilss2010**: Ice Golem (F) | **PLS_COMOON1**: Fly-A-Pet Potion |
-| 15:45 | **cher_namagandaa**: Fly-A-Pet Potion | **daanz2**: Pet Handler Pro Certificate |
-| 15:45 | **Pansito_Kun0**: Crow (FR) | **bob4_boy**: Haetyphoon (MFR), Mighty Haetyphoon Animated Sticker, Haetyphoon (NFR), Haetyphoon (FR), Black Widow (NFR) |
-| 15:45 | **nunnulee_012310**: Hedgehog (FR) | **Klikkledo**: Candicorn (NFR), Christmas Pudding Pup (NR) |
-| 15:45 | **MyStarPets1**: Kangaroo Stroller, Pumpkin Stroller, Elephant Stroller, Strawberry Stroller, Reindeer Stroller, Banana Stroller, Hatched Egg Stroller, Swan Stroller, Scarebear Stroller, Balloon Stroller | **Groyidd_gg**: Fly-A-Pet Potion ×2 |
-| 15:45 | **CC_CreepyClown11**: Budgie Witch (M) | **MyStarPets1**: Skull Drum |
-| 15:45 | **Liptonss34256**: Ride-A-Pet Potion, Cat (NR) | **MyStarPets1**: Chicken (R) |
-| 15:45 | **Scar_3090**: Leopard Shark (MFR) | **faebnny**: Giant Anteater (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4, Red Fox (MFR), Many Mackerel |
-| 15:45 | **9vvdx**: Goose (NFR) | **rainthatxx**: Sugar Glider, Goose (R) |
-| 15:45 | **h4_cd**: Pet Handler Pro Certificate | **boundedmoney**: Alicorn (M) |
-| 15:45 | **LeapingTheSun**: Dalmatian (FR), Siamese Cat | **1heartst4rz**: Hedgehog (FR) |
-| 15:45 | **Milk_147017**: Ice Cream Cone Hat, Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet ×4, Banana Hat ×2 | **BMWSHKA666**: Fly-A-Pet Potion ×12 |
-| 15:45 | **RealVeronnisaa**: Basic Egg ×5 | **latajah140**: Retired Egg ×5 |
-| 15:45 | **2semechka**: Unicorn (FR) | **Bullka997**: Cerberus (FR) |
-| 15:45 | **derka_love**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Flaming Fox, Burger Boots | **Cosmo_syx**: Pudding Cat (MFR) |
+| 15:56 | **ALENKA56M**: Ride-A-Pet Potion | **latajah140**: Pet Handler Pro Certificate |
+| 15:56 | **FouWait1**: Mini Pig, Cow (R), Fairy Bat Dragon (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **roblox_user_9047853614**: Evil Unicorn (FR) |
+| 15:56 | **CydoneiQuartz**: Fly-A-Pet Potion ×18 | **dogsier02**: Cow (R) |
+| 15:56 | **ZzzTrades7**: Diamond Butterfly (FR) | **NotSweatyOnion**: Haetyphoon ×8, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 15:56 | **NotSweatyOnion**: Haetyphoon | **sunday0_01**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 15:56 | **dieforthelasttime**: Dango Penguins (M), Toasty Red Panda, Albatross, Count Slothula, Hamster | **tokiplayz_omila**: Dango Penguins (MFR) |
+| 15:56 | **wxhappy**: Pain au Chat ×16 | **MckDull**: Ride-A-Pet Potion ×3 |
+| 15:56 | **wxhappy**: Pain au Chat ×9 | **dhirums**: Fly-A-Pet Potion |
+| 15:56 | **realestfrfr7**: Firefighter Gibbon (M), Gold Mahi Mahi (M), Black-Footed Ferret (M) | **Tyyyyy_tyy1**: Ride-A-Pet Potion ×3 |
+| 15:56 | **Bruno_Games76**: Shiver Cone Bait, Subzero Popsicle Bait | **robzi2pozzi2**: Japan Egg |
+| 15:56 | **Syzmnshxcm**: Copycat (NFR), Ride-A-Pet Potion ×2 | **sweetbwunnii**: Glormy Dolphin (MFR), Cozy Mistletroll (MFR), Lynx (MFR) |
+| 15:56 | **Milk_147017**: Ride-A-Pet Potion ×3, Cozy Mistletroll (R) | **alipolinax**: Fly-A-Pet Potion ×2 |
+| 15:56 | **DV8WYBF8YWS**: Bunny Swirl (MFR) | **Sawelii111**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion, Kiwi Kiwi, Chihuahua ×2, Pain au Chat ×2 |
+| 15:56 | **D00dle_C4t**: Christmas Pudding Pup (MFR), Cabbit (MFR) | **Tildurvildurhajkalas**: Peppermint Penguin (MFR) |
+| 15:56 | **rotpargamer**: Mochi Meow (M) ×2 | **chebiakk**: Ride-A-Pet Potion ×4 |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
