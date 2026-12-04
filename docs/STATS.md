@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 03:41 UTC by the scrape workflow._
+_Updated 2026-12-04 03:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 03:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 77,209 | 2026-12-04T03:40 |
-| elve | 24 | 89,410 | 2026-12-04T03:40 |
+| amvgg | 24 | 77,424 | 2026-12-04T03:45 |
+| elve | 24 | 89,457 | 2026-12-04T03:46 |
 
-## AMVGG completed trades: 105,718 total
+## AMVGG completed trades: 105,724 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 505 |
+| 2026-12-04 | 511 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,6 +39,12 @@ _Updated 2026-12-04 03:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:45 | **Win234323**: Munchkin Cat | **leoo_iiO**: Copycat |
+| 03:45 | **Whit3_Man52**: Fly-A-Pet Potion ×4 | **lxtwxzz**: Jester Dragon ×2 |
+| 03:45 | **6kenziee**: Alicorn, Golden Griffin ×2, Golden Unicorn, Bolt ×2, Thunderfisher ×2, Metal Ox, Blue Butterfly, Tan Chow-Chow, Gumball Caterpillar ×2, Gold Mahi Mahi | **adoppme42**: Ride-A-Pet Potion |
+| 03:45 | **rerey431**: Strawberry Shortcake Ducky, Triple Stroller, River, Blue Whale, Orca | **supersuslik0408**: Ride-A-Pet Potion |
+| 03:45 | **RavenzGhostT0T**: Orchid Butterfly (FR), Panda (MFR), Pine Marten (MFR) | **T0rturedSolaris**: Blazing Lion (FR) |
+| 03:45 | **AlguienBl**: Hedgehog (FR), Turtle (FR), Ride-A-Pet Potion ×2 | **EzraM00nPixel15**: Cryptid (R) |
 | 03:35 | **iiiPinkyBlossomx**: Ghost Bunny (R), Ghost Bunny | **ItsxCloud5**: Dragonfruit Fox, Burger Bear |
 | 03:35 | **dagam78**: Cow (FR) | **Kyza_222222223**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
 | 03:35 | **primeranikilo**: Peppermint Penguin (NFR), Cabbit (FR), Alpaca (FR), Fairy Bat Dragon (FR), Ice Cream Hermit Crab (NR) | **Oneran0**: Owl (FR) |
@@ -48,12 +54,6 @@ _Updated 2026-12-04 03:41 UTC by the scrape workflow._
 | 03:35 | **veilcryn**: Blue Ringed Octopus, Red Squirrel, Hamster | **wjredmind**: Ride-A-Pet Potion |
 | 03:35 | **veilcryn**: Cake Friend, Black Macaque | **wjredmind**: Ride-A-Pet Potion |
 | 03:35 | **CantLoginaa**: Snorgle (M) | **poshol_naxouPwP**: Ride-A-Pet Potion |
-| 03:35 | **wodyslol**: Chocolate Dutch Guinea Pig (M) | **cinammoroll_bun**: Puffer Fish (MFR), Ride-A-Pet Potion, Thinking Hat, Spring Bunny Feet |
-| 03:35 | **werreriss0**: Sushi Penguin | **supersuslik0408**: Ride-A-Pet Potion |
-| 03:35 | **rainthatxx**: Turtle (FR) ×2, Turtle (NFR), Kangaroo (R) | **Mskaelaniii**: Alpaca (NFR) |
-| 03:35 | **MAD1_FR**: Dragonfruit Fox (MFR), Kitsune (MFR) | **Lifeispainz**: Brown Bear (MFR) |
-| 03:35 | **Liaaa_sukakucing**: Haetae (NFR) | **Potato_potatoes100**: Bush Elephant (MFR), Groundhog (MFR), Munchkin Cat (MFR), Angel Wings |
-| 03:35 | **vctester1231**: Balloon Unicorn (NFR) | **Scoups_mylife**: Owl (NFR), Cow (FR), Alpaca (FR), 2022 Birthday Party Hat |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
