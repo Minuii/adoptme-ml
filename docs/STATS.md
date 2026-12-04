@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 12:01 UTC by the scrape workflow._
+_Updated 2026-12-04 12:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 12:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 98,459 | 2026-12-04T12:00 |
-| elve | 24 | 114,679 | 2026-12-04T12:01 |
+| amvgg | 24 | 98,964 | 2026-12-04T12:11 |
+| elve | 24 | 115,506 | 2026-12-04T12:11 |
 
-## AMVGG completed trades: 106,887 total
+## AMVGG completed trades: 106,908 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 1,674 |
+| 2026-12-04 | 1,695 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 12:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:00 | **diana08759**: Ride-A-Pet Potion ×5 | **dovalyu**: Gargoyle (NFR) |
-| 12:00 | **1xintres1**: Dragonfruit Fox, Chihuahua | **lilit17908**: Pancake Stack |
-| 12:00 | **EmiliOnlyMyy**: Ride-A-Pet Potion | **MISCHANYA1890**: Chihuahua, White Amazon, Amber Butterfly (N) |
-| 12:00 | **NeonGamerStar20**: Parrot (NFR) | **yuri_dragon32**: Cryptid (NFR), Goose (FR), Angel Wings |
-| 12:00 | **xiparo**: Pain au Chat ×16, Chihuahua ×2 | **zeejnaa**: Fly-A-Pet Potion ×2 |
-| 12:00 | **realestfrfr7**: Golden Jaguar (MFR) | **p001torich**: Ride-A-Pet Potion ×8 |
-| 12:00 | **Name_robloxx02**: Magpie (M), Blue Cat (M) | **AKI10PLAY**: Ride-A-Pet Potion |
-| 12:00 | **AKI10PLAY**: Copycat | **lananikuu1**: Ride-A-Pet Potion ×4 |
-| 12:00 | **lovelyenvelopesz**: Frost Dragon (FR), Owl (FR) | **HarrowAgent**: Frost Dragon (NFR), Ride-A-Pet Potion ×2 |
-| 12:00 | **koshawzxc**: Pain au Chat ×3, Royal Egg ×4 | **matveikaka31**: Ride-A-Pet Potion |
-| 12:00 | **nfrmikey1**: Chihuahua ×4 | **kanao_kakaoxD**: Ride-A-Pet Potion |
-| 12:00 | **dgfhdrfthgh**: Frost Fury (NFR), Reindeer (NFR), Fly-A-Pet Potion | **AllDogsIsSmart**: Kangaroo (FR) |
-| 12:00 | **fayesweet13**: Raccoon (MR) | **VavilovaEvgesha2012**: Snow Owl (NFR) |
-| 12:00 | **Geo4EverLul**: Tortoiseshell Guinea Pig (R) | **stevejrrrrr**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
-| 12:00 | **elproXD_7v7**: Chihuahua ×12 | **kanao_kakaoxD**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 12:06 | **Sharkpuppytofrost**: Cow (FR) | **nfrmikey1**: Fly-A-Pet Potion ×14 |
+| 12:06 | **RealVeronnisaa**: Basic Egg ×18 | **CristalZu5**: Retired Egg ×18 |
+| 12:06 | **alipolinax**: Winter Fawn ×4, Mistletroll ×4, Possum ×4, Snow Leopard, Snowman | **crytihaamm**: Ride-A-Pet Potion |
+| 12:06 | **BeMines_Baby6**: Blazing Lion (FR) | **nfrmikey1**: Goose (FR), Unicorn Horn, Halo, Kangaroo (R), Fly-A-Pet Potion ×3 |
+| 12:06 | **molqrx**: Amami Rabbit (MFR) | **Hasiiiiiiiiiiiii**: Malaysian Tapir (M), Chihuahua (M) |
+| 12:06 | **abbhjsxjnsijs**: Alpaca, Ride-A-Pet Potion ×6, Fly-A-Pet Potion | **nraleci**: Shark Puppy (NFR) |
+| 12:06 | **brrrparaim**: Arctic Reindeer (FR) | **BokLam**: Cow (FR), Fly-A-Pet Potion ×5, Waffle Wyrm (NR) |
+| 12:06 | **ivybrown_idk**: Peacock (FR) | **pinkblossom215**: Ride-A-Pet Potion |
+| 12:06 | **xiparo**: Chihuahua ×18 | **kanao_kakaoxD**: Fly-A-Pet Potion ×2 |
+| 12:06 | **ysaazik_0**: Ride-A-Pet Potion ×4 | **henrissy0**: Copycat |
+| 12:06 | **BMWSHKA666**: Fly-A-Pet Potion ×10 | **daran_waren**: Unicorn Horn |
+| 12:06 | **posd442**: Cow (FR) ×2, Sugar Glider (FR), Pig (FR), Kangaroo (FR), 2022 Birthday Party Hat | **hanb3ki**: Giant Panda (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 12:06 | **somebody_Xfife**: Ride-A-Pet Potion, Tan Chow-Chow (M) | **Zlota_Sofa**: Kappakid (M) |
+| 12:06 | **CloudAMs**: Crystal Egg ×18 | **HeygirlyMochi**: Ride-A-Pet Potion |
+| 12:06 | **stunnanoneotherx**: Magic Girl Wings, Llama (MFR) | **kittencute_gamerXD**: Arctic Reindeer (FR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
