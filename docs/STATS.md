@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 23:31 UTC by the scrape workflow._
+_Updated 2026-12-04 23:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 23:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 139,512 | 2026-12-04T23:30 |
-| elve | 24 | 154,249 | 2026-12-04T23:31 |
+| amvgg | 24 | 139,969 | 2026-12-04T23:41 |
+| elve | 24 | 155,090 | 2026-12-04T23:40 |
 
-## AMVGG completed trades: 109,713 total
+## AMVGG completed trades: 109,752 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 4,500 |
+| 2026-12-04 | 4,539 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 23:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:30 | **Aeonne1380**: Evil Unicorn (NFR), Strawberry Shortcake Bat Dragon (NFR) | **21kStock**: Frost Dragon (FR) |
-| 23:30 | **Reinkoshix**: Ride-A-Pet Potion ×10, Fly-A-Pet Potion | **lockefoo**: Goth Shoes, Spring Bunny Nose ×2, Butter Knife, Magic House Door, Bat Backpack, Flower Beret, Corndog Mustache, White Chef Hat, Pain au Chat |
-| 23:30 | **hdhvdyjx**: Unicorn | **evilchu666**: Sushi Penguin |
-| 23:30 | **Yasaas13**: Ride-A-Pet Potion ×2 | **Taehyung_1983**: Spring Bunny Nose |
-| 23:30 | **madz_a07**: Cabbit (FR), Rainbow Maker | **sleepy_s0ren**: Cabbit (NFR) |
-| 23:30 | **alipolinax**: Banana Car, Yellow Taxi Cab, Snowmobile | **12emanuel07**: Ride-A-Pet Potion |
-| 23:30 | **kofiok_sweet**: Cow (R) | **AdisekPiv**: Border Collie, Cupid Dragon (FR), Caelum Cervi (FR), Ride-A-Pet Potion ×4, Dire Wolf (M) |
-| 23:30 | **DidIJustMakeThisAcc**: Kraken, Skelicorn ×2, Fennec Fox (N) ×3, Tree Frog (N), Purrowl, Mahi Mahi (N) ×2 | **Tuuu_Madreee2**: Ride-A-Pet Potion |
-| 23:30 | **nabozari112**: Kangaroo (R) | **signature0500**: Fly-A-Pet Potion ×9 |
-| 23:30 | **Drxg0n_Slxsh**: Candicorn (NFR), Ice Cream Cone Hat | **rei_victimX**: Goose, 2022 Birthday Confetti Cannon |
-| 23:30 | **hs3231**: Chihuahua ×4, Mushroom Friend, Ladybug, Hero Mask, Duck Floatie, Back Taco | **nwksuv**: Fly-A-Pet Potion |
-| 23:30 | **marrento070i**: Kangaroo (FR), Kangaroo (R) | **mm2pokypka**: Strawberry Shortcake Bat Dragon (FR) |
-| 23:25 | **rose_eunchae2**: Strawberry Shortcake Bat Dragon (FR) | **NotSweatyOnion**: Haetyphoon ×6 |
-| 23:25 | **NOTyELL1S**: Parrot (FR), Candicorn (R) | **snwopii**: Balloon Unicorn (FR) |
-| 23:25 | **nabozari112**: Kangaroo (FR) | **anihao17**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
+| 23:41 | **kencanaindah**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **yeetimaheadout7**: Winged Tiger (FR) |
+| 23:41 | **Trixcaughtlackin**: Haetyphoon (M) | **myipdk**: Cow (FR) ×3 |
+| 23:41 | **ZozoPingvin**: Frost Unicorn (R), Ring-Tailed Lemur (N), Pet Handler Pro Certificate | **Yousmellewlol1**: Strawberry Shortcake Bat Dragon (FR) |
+| 23:41 | **realestfrfr7**: Lunar White Tiger (M) | **Amirdl**: Ride-A-Pet Potion ×2 |
+| 23:41 | **BrianaMeyer50**: Black Tiger (N), 2026 Birthday Butterfly (N), Puma (N), Ant (N) | **jadepatry**: Retired Egg ×10 |
+| 23:41 | **Itscassiehere1**: Chocolate Dutch Guinea Pig (M), Cake Friend (MR), Pet Handler Pro Certificate | **Will0w_LIGHT2021**: Dragonfruit Fox (MFR) |
+| 23:41 | **QnJuegaEstoEn2025**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×3, Pet Handler Pro Certificate | **3mm1_Cat**: Winged Tiger (R) |
+| 23:41 | **iiiPinkyBlossomx**: Crystal Egg ×15 | **cherriiedkiity**: Ride-A-Pet Potion |
+| 23:41 | **Coke_Jay**: Ride-A-Pet Potion, Fly-A-Pet Potion | **no_xwifi1**: Horse (NR) |
+| 23:41 | **RBstela**: Red Dutch Guinea Pig (MFR) | **QuietGocat**: Husky (MFR), Strawberry Shortcake Bat Dragon (FR) |
+| 23:41 | **saturnestee**: Giant Gold Scarab | **pinkysworn**: Ride-A-Pet Potion ×5 |
+| 23:41 | **Smookgans**: Fly-A-Pet Potion ×4 | **Ilovdsonics**: Santa Hat |
+| 23:41 | **Cutie_wolfie20**: Matcha Cat, Nessie (FR), Nessie (R), Shark Puppy (R), Mongoose (M), Pet Handler Pro Certificate | **kurtilicouss**: Cabbit (FR) |
+| 23:41 | **ahiddenbody**: Pet Handler Pro Certificate ×5, Pupcicle ×2, Amethyst Skies Mega Neon Paint | **harpsealpaws**: Dragonfruit Fox (NR) |
+| 23:41 | **regalarmealgo12**: Balloon Unicorn | **Alviann09**: Orchid Butterfly (FR), Turtle (FR) ×2, Candicorn (FR) ×2, Crocodile (FR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
