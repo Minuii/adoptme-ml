@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 02:31 UTC by the scrape workflow._
+_Updated 2026-12-04 02:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 02:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 74,258 | 2026-12-04T02:30 |
-| elve | 24 | 85,817 | 2026-12-04T02:31 |
+| amvgg | 24 | 74,739 | 2026-12-04T02:40 |
+| elve | 24 | 86,454 | 2026-12-04T02:40 |
 
-## AMVGG completed trades: 105,557 total
+## AMVGG completed trades: 105,590 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 344 |
+| 2026-12-04 | 377 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 02:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:30 | **DefinitelyNotCha6**: Bunny Stroller, Rainbow Stroller, Kangaroo Stroller, Reindeer Stroller ×2, Wheelbarrow Stroller, Cauldron Stroller ×2, Banana Stroller, Hatched Egg Stroller ×2, Triple Stroller ×5, Car Stroller, Double Stroller | **XxLowkey_KenixX**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 02:30 | **vwxsmv**: Goose (R) | **DONT_BEPICKY0**: Corn Doggo (NFR), Cherry-On-Top |
-| 02:30 | **K0qwry**: Persian Cat (MR) | **RTV8V**: Skelicorn (M) |
-| 02:30 | **frisk_gamer099**: Ride-A-Pet Potion | **Imhernyunot**: Stitches (M) |
-| 02:30 | **bolzani001111**: Dragonfruit Fox ×9 | **heladitoooUnU**: Fly-A-Pet Potion ×9 |
-| 02:30 | **veilcryn**: Dragonfruit Fox ×2 | **iuniblak0**: Ride-A-Pet Potion ×4 |
-| 02:30 | **stzrena**: Golden Lettuce | **k1s0k11**: Pet Handler Pro Certificate |
-| 02:30 | **blackaquamarine**: Strawberry Shortcake Bat Dragon (FR) | **iloleta_pro23**: Haetyphoon ×7 |
-| 02:30 | **nortonzBoxers**: Mermicorn (NFR) | **Lluvvmiles**: Rainbow Maker |
-| 02:30 | **BillCipherLover1st**: Strawberry Shortcake Bat Dragon (FR) | **blackaquamarine**: Pet Handler Pro Certificate ×14, Alley Cat (R) |
-| 02:30 | **V3ndetta_3**: Hot Doggo (MFR), Arctic Reindeer (FR) | **pacho_229**: Alpaca (MFR) |
-| 02:30 | **iiiPinkyBlossomx**: Crystal Egg ×15 | **ellielielielieee**: Ride-A-Pet Potion |
-| 02:30 | **jeangot19**: Crystal Egg ×15 | **jani_yyo**: Ride-A-Pet Potion |
-| 02:30 | **Xxxxashhhh**: Pet Handler Pro Certificate ×11, Ride-A-Pet Potion | **rU27na**: Turtle (FR) |
-| 02:30 | **Goodnews2013**: Ride-A-Pet Potion ×17, Naughty Mistletroll | **Xxxxashhhh**: Fly-A-Pet Potion ×10 |
+| 02:40 | **elchris2008**: Aurora Fox (MFR), Crow (FR), Cow (R), 2022 Birthday 5 Badge ×2, Ride-A-Pet Potion | **lemon55001**: Frost Dragon (FR) |
+| 02:40 | **jacksluhvr**: Chocolate Chip Bat Dragon (FR), Mini Pig (FR), Christmas Pudding Pup (MFR), Puffin (MFR), Pupcicle (MFR), Leopard Shark (MFR), Peachick (MFR) | **disapp6ar**: Royal Mistletroll (MFR) |
+| 02:40 | **lawlfreak**: Tilcayo (NR) | **ActuallyAcelin**: Tortoiseshell Guinea Pig (NFR) |
+| 02:40 | **alyssaistuffyy**: Arctic Fox | **axsrepis1999**: Pink Cat (R) |
+| 02:40 | **COCUTE965**: Santa Hat | **paralyticdemon**: Matcha Cat, Ride-A-Pet Potion |
+| 02:40 | **M4DDIESGLOW**: Munchkin Cat (MFR) | **jellycatmar**: Owlbear (MFR) |
+| 02:40 | **cxar_25**: Giraffe (FR), Munchkin Cat (MFR), Turtle (FR) | **taekkaun**: Owl (NFR) |
+| 02:40 | **Buymh**: Chihuahua ×4 | **skibidiswag85**: Ride-A-Pet Potion |
+| 02:40 | **jorja_nataliax**: Pig (R), Candy Cane Snail | **wqingss**: Polar Bear, Chihuahua (M) |
+| 02:40 | **alwyzchlqe**: Rain Cloud Hat, 2022 Birthday Party Hat | **jorja_nataliax**: Diamond Hamster (MFR) |
+| 02:40 | **matiasclavereria**: Evil Unicorn (FR), Cow (FR), Cow (R) ×2, Pig (FR) | **modelosbuildyourdin**: Owl (FR), Fly-A-Pet Potion ×2 |
+| 02:40 | **puchainela77**: Unicorn (MFR), Ride-A-Pet Potion | **Loverliere4**: Copycat (R) ×2, Spring Bunny Hood |
+| 02:40 | **Superfish_71**: Ice Moth Dragon | **Sarahi23685**: Pain au Chat |
+| 02:40 | **KingSantix05**: Chocolate Chip Bat Dragon (NFR) | **vcxitb_new**: Owlbear (MFR) |
+| 02:40 | **incisingg**: Mini Pig (R) | **Pony_salvaje7u77**: Kangaroo (FR), Unicorn Horn, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
