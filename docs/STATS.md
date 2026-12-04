@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 22:01 UTC by the scrape workflow._
+_Updated 2026-12-04 22:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 22:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 135,406 | 2026-12-04T22:00 |
-| elve | 24 | 149,156 | 2026-12-04T22:01 |
+| amvgg | 24 | 135,920 | 2026-12-04T22:11 |
+| elve | 24 | 149,967 | 2026-12-04T22:10 |
 
-## AMVGG completed trades: 109,427 total
+## AMVGG completed trades: 109,464 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 4,214 |
+| 2026-12-04 | 4,251 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 22:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:00 | **PatoPollo7777**: Ranger Beaver (NR), Crystal Egg ×2 | **sunnycap8**: Ride-A-Pet Potion ×3 |
-| 22:00 | **lexifox513**: Queen Bee (MFR), Harp Seal (MFR) | **richtopoorsofiahajam**: Happy Clam (MFR) |
-| 22:00 | **Sao_024**: Ride-A-Pet Potion | **LacieiiAltAcc**: Admin Abuse Egg ×18 |
-| 22:00 | **livelycouture**: Giant Anteater (NFR), Ride-A-Pet Potion ×2 | **aitana_aiii**: Cow (FR) |
-| 22:00 | **xxxxproxxxx5500**: Kangaroo, Candicorn (R), Dragonfruit Fox ×2 | **Katya_1922**: Kangaroo (FR) ×2 |
-| 22:00 | **Zlota_Sofa**: Blazing Lion (FR) | **Yashizure**: Cryptid (FR) |
-| 22:00 | **chicle1993**: Mini Pig (R) | **lizicast2323**: Fairy Bat Dragon (FR), Sugar Axolotl (FR) |
-| 22:00 | **hs3231**: Panda (R), Sloth (R), Clover Cow (R) | **the3reveng**: Fly-A-Pet Potion |
-| 22:00 | **MarOsoYTortuga**: Retired Egg ×8, Ride-A-Pet Potion | **marderina0**: Space Fleet House |
-| 22:00 | **LightningCheetah2451**: Ride-A-Pet Potion | **ADORBSXREMY**: Crystal Egg ×18 |
-| 22:00 | **ui13ya**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **gugu_1580**: Arctic Fox (R), Hydra (R) |
-| 22:00 | **Mas0n_Playz7339**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **linacat203793**: Matcha Cat |
-| 22:00 | **archie_290**: Turtle (FR) ×4, Siamese Cat (FR) | **thegiddys14**: Haetae (FR) |
-| 22:00 | **UhChip**: Giant Anteater (MFR) | **roblox_user_8676283275**: Giant Anteater (N), Rainbow Maker, Corn Doggo (MFR) |
-| 22:00 | **Xavit_860**: Dango Penguins (MFR) | **Lem0n_org**: Candy Hare (MFR) |
+| 22:11 | **stxrzzz_z2**: Golden Unicorn (N) | **delfin_aestetik**: Chihuahua |
+| 22:11 | **Cupidschokehold5**: Goose (NFR), Aurora Fox (NFR) | **Im_mda12**: Mini Pig (NFR) |
+| 22:11 | **fortunefrog**: Evil Unicorn (FR), Goose (FR), Elephant, Albino Monkey (R) | **LiekeLuvsWillow**: Parrot (FR) |
+| 22:11 | **bluebell2241**: Jester Dragon (NR) | **REALjaylarp**: Arctic Dusk Dragon (NFR) |
+| 22:11 | **cutesyghali**: 2022 Birthday Party Hat, Hot Doggo (FR), Tiny Wings, Crocodile (FR), Ride-A-Pet Potion | **Arracheurdetacos224**: Velocirooster (MFR) |
+| 22:11 | **Secondcutestcatever**: African Wild Dog (R), Ride-A-Pet Potion | **MARIAina_1**: African Wild Dog (FR) |
+| 22:11 | **KirbyCubee**: Diamond Amazon (NFR), Diamond Butterfly (NFR), Dragonfruit Fox (MR), Rainbow Maker, Siamese Cat (NR), Harp Seal (MFR), Ram (NR) | **Shhdhehdneirjndnd**: Alpaca (MFR) |
+| 22:11 | **Foradopmetrades**: Albino Monkey (FR), Matcha Cat, Shark Puppy (R), Hooray Pink Mega Neon Paint | **W1llow8te**: Chocolate Chip Bat Dragon (FR) |
+| 22:11 | **hii_itsari3**: Balloon Unicorn (NFR), Giant Panda, 2022 Birthday Confetti Cannon, 2022 Birthday Party Horn, Arctic Fox | **sashanneontop**: Giraffe (NFR) |
+| 22:11 | **no_anniaomg**: Kangaroo (FR) ×2, Unicorn (N) | **Fonseca_235**: Strawberry Shortcake Bat Dragon (FR) |
+| 22:11 | **aveilqaa**: Siamese Cat (MFR), Munchkin Cat (MFR), Axolotl (MFR), Unicorn Horn | **giraffe3815**: Frost Dragon (FR) |
+| 22:11 | **BiglolipopOne**: Axolotl, Ice Moth Dragon | **Syzmnshxcm**: Stray Cat Dragon (NR), Ribbon Seal (N) |
+| 22:11 | **mitsuri_w5**: Fly-A-Pet Potion | **poortorichday32**: Muskrat (M), Milk Choccybunny (MR) |
+| 22:11 | **bolzani001111**: Strawberry Tortle ×4 | **MeRlie_YT**: Hedgehog (FR) |
+| 22:11 | **wrixcte**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **putridiecro**: Ghostly Cat (M), Dire Wolf (M) ×2, Halloween Evil Dachshund (N) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
