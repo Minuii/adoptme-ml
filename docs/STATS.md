@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 10:25 UTC by the scrape workflow._
+_Updated 2026-12-04 10:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 10:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 93,887 | 2026-12-04T10:25 |
-| elve | 24 | 110,123 | 2026-12-04T10:25 |
+| amvgg | 24 | 94,127 | 2026-12-04T10:30 |
+| elve | 24 | 110,180 | 2026-12-04T10:31 |
 
-## AMVGG completed trades: 106,586 total
+## AMVGG completed trades: 106,601 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 1,373 |
+| 2026-12-04 | 1,388 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 10:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:25 | **Headless_143**: Wolpertinger (R), Koi Carp (F), Ms. Muffet (M) | **Tanay_789**: Ride-A-Pet Potion |
-| 10:25 | **bunny_buni4**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Chihuahua | **Fox_XfriendX**: Haetyphoon |
-| 10:25 | **PIasticTree**: Candicorn (NFR) | **eifjrjjdcidu**: Flash Weasel ×8 |
-| 10:25 | **kacang0106**: Pig, Kangaroo (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **dasharrrka**: Cow (R) |
-| 10:25 | **Halloween_Goat**: Fly-A-Pet Potion ×2 | **mika_lili19**: Velocirooster |
-| 10:25 | **fhfy4fgues**: Fly-A-Pet Potion ×14 | **marikram201**: Fairy Bat Dragon (FR) |
-| 10:25 | **Geo4EverLul**: Dango Penguins | **c1aud_t2**: Ride-A-Pet Potion ×2 |
-| 10:25 | **Katya_fruis**: Fly-A-Pet Potion, Ride-A-Pet Potion ×5 | **drakeoffc_moimyzh**: Arctic Fox |
-| 10:25 | **mincutetop1tg**: Crimson Heatwave Mega Neon Paint | **MzticalParadize**: Ride-A-Pet Potion |
-| 10:15 | **Keona_Zoy**: Turtle (FR) | **Gavrysha_2011**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×12 |
-| 10:15 | **tingkin09**: Shark Puppy (R), Ice Cream Cone Hat, Copycat (R), Platypus (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2, Banana Hat, Aviator Hat, Flower Monocle, Flower Beret | **zianagirls**: Shark Puppy (N) |
-| 10:15 | **435Nurenfatehah**: Ride-A-Pet Potion ×15 | **tnnniio**: Werewolf (FR) |
-| 10:15 | **anihao17**: Fly-A-Pet Potion ×17 | **Ixshsea**: Cow (FR) |
-| 10:15 | **Killua_kun02**: Strawberry Tortle ×16 | **lockefoo**: Frost Dragon (FR) |
-| 10:15 | **igarek656**: Candicorn (FR), Velocirooster, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×9 | **TMDung20**: Chocolate Chip Bat Dragon (FR) |
+| 10:30 | **daran_waren**: Hooray Pink Mega Neon Paint ×4 | **incisingg**: Ride-A-Pet Potion ×3 |
+| 10:30 | **Cinzsins**: Giant Anteater (MFR), Velocirooster (MFR), Ring-Tailed Lemur (MFR), Ice Cream Hermit Crab (MFR), Cerberus (MFR), Cow (MFR) | **onlysiennaxc**: Giant Panda (NFR), Jellyfish (NR), Red Dutch Guinea Pig, Ice Cream Hermit Crab |
+| 10:30 | **taburetkablo**: Elephant (R), Fly-A-Pet Potion | **Sadvams**: Kangaroo (R) |
+| 10:30 | **werreriss0**: Fly-A-Pet Potion ×5, Tiny Wings | **Geo4EverLul**: Dango Penguins ×9 |
+| 10:30 | **meliso4ka8049**: Ride-A-Pet Potion, Starfish | **DanielgamerXD125**: Goldhorn, Moon Egg |
+| 10:30 | **xXGamerCatXD**: Pig (R) | **Oliviakitti3003**: Fly-A-Pet Potion, Pet Handler Pro Certificate ×3, Ride-A-Pet Potion, Admin Abuse Egg ×4 |
+| 10:30 | **eifjrjjdcidu**: Flash Weasel ×3 | **irodasadykova22**: Ride-A-Pet Potion ×12 |
+| 10:30 | **milka4567890134**: Ladybug (R), Bat (R), Blossom Snake (R), Corgi, Electric Hornet, Little Lamb, Starfish, Shiba Inu, Toucan, Swordfish | **l1ka_m1**: Fly-A-Pet Potion |
+| 10:30 | **Meiilia5**: Turtle (NFR), Brown Springer Spaniel | **rellacc5**: Turtle (FR) ×2 |
+| 10:30 | **xiparo**: Pain au Chat ×9 | **nfrmikey1**: Fly-A-Pet Potion |
+| 10:30 | **stzrena**: Ride-A-Pet Potion ×2 | **L3G3NDPROG4M1NG**: Majestic Pony (R) |
+| 10:30 | **luvyerh**: Cow (FR) | **EHSTASAMKAS**: Crocodile (FR), Elephant (FR), Fly-A-Pet Potion ×2 |
+| 10:30 | **spl1tzgaming002**: Dango Penguins ×17 | **immimi36**: Cow (FR) |
+| 10:30 | **Scaravfx**: Jousting Horse (R) | **WillowpillowpiggyWL**: Goth Shoes |
+| 10:30 | **werreriss0**: Ride-A-Pet Potion ×2 | **DioBrando_pidr**: Dragonfruit Fox |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
