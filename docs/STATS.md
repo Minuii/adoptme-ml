@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 12:11 UTC by the scrape workflow._
+_Updated 2026-12-04 12:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 12:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 98,964 | 2026-12-04T12:11 |
-| elve | 24 | 115,506 | 2026-12-04T12:11 |
+| amvgg | 24 | 99,161 | 2026-12-04T12:15 |
+| elve | 24 | 115,535 | 2026-12-04T12:15 |
 
-## AMVGG completed trades: 106,908 total
+## AMVGG completed trades: 106,935 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 1,695 |
+| 2026-12-04 | 1,722 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 12:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:06 | **Sharkpuppytofrost**: Cow (FR) | **nfrmikey1**: Fly-A-Pet Potion ×14 |
-| 12:06 | **RealVeronnisaa**: Basic Egg ×18 | **CristalZu5**: Retired Egg ×18 |
-| 12:06 | **alipolinax**: Winter Fawn ×4, Mistletroll ×4, Possum ×4, Snow Leopard, Snowman | **crytihaamm**: Ride-A-Pet Potion |
-| 12:06 | **BeMines_Baby6**: Blazing Lion (FR) | **nfrmikey1**: Goose (FR), Unicorn Horn, Halo, Kangaroo (R), Fly-A-Pet Potion ×3 |
-| 12:06 | **molqrx**: Amami Rabbit (MFR) | **Hasiiiiiiiiiiiii**: Malaysian Tapir (M), Chihuahua (M) |
-| 12:06 | **abbhjsxjnsijs**: Alpaca, Ride-A-Pet Potion ×6, Fly-A-Pet Potion | **nraleci**: Shark Puppy (NFR) |
-| 12:06 | **brrrparaim**: Arctic Reindeer (FR) | **BokLam**: Cow (FR), Fly-A-Pet Potion ×5, Waffle Wyrm (NR) |
-| 12:06 | **ivybrown_idk**: Peacock (FR) | **pinkblossom215**: Ride-A-Pet Potion |
-| 12:06 | **xiparo**: Chihuahua ×18 | **kanao_kakaoxD**: Fly-A-Pet Potion ×2 |
-| 12:06 | **ysaazik_0**: Ride-A-Pet Potion ×4 | **henrissy0**: Copycat |
-| 12:06 | **BMWSHKA666**: Fly-A-Pet Potion ×10 | **daran_waren**: Unicorn Horn |
-| 12:06 | **posd442**: Cow (FR) ×2, Sugar Glider (FR), Pig (FR), Kangaroo (FR), 2022 Birthday Party Hat | **hanb3ki**: Giant Panda (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 12:06 | **somebody_Xfife**: Ride-A-Pet Potion, Tan Chow-Chow (M) | **Zlota_Sofa**: Kappakid (M) |
-| 12:06 | **CloudAMs**: Crystal Egg ×18 | **HeygirlyMochi**: Ride-A-Pet Potion |
-| 12:06 | **stunnanoneotherx**: Magic Girl Wings, Llama (MFR) | **kittencute_gamerXD**: Arctic Reindeer (FR) |
+| 12:15 | **atracttion**: Flamingo (R) | **ComWhil**: Mini Schnauzer (MFR) |
+| 12:15 | **alipolinax**: Winter Fawn ×4, Mistletroll ×4, Oakee (N), Rock Pigeon (N) | **GGaabbiiii_7**: Ride-A-Pet Potion |
+| 12:15 | **zznlix127**: Koi Carp (M) | **Torporxx**: Fly-A-Pet Potion, Pet Handler Pro Certificate, Kitty Biscuit |
+| 12:15 | **Enjin0209**: Halloween White Ghost Dragon (FR), Hawk (N), Mexican Wolf (N), Tasmanian Tiger (N), Oakee (N), Alicorn (N) | **franceswachtt**: Solaris (N) |
+| 12:15 | **ratonsita12309**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **mitsuri_w5**: Unicorn (NR) |
+| 12:15 | **ratonsita12309**: Fly-A-Pet Potion ×3 | **mitsuri_w5**: Unicorn (NFR) |
+| 12:15 | **wavetoearth_hi**: Tuxedo Cat (NFR) | **adoptmel781**: Puffin (R), Retired Egg ×7 |
+| 12:15 | **Hereo_85**: Giant Panda (FR), Kangaroo (FR), Albino Monkey (FR), Ride-A-Pet Potion ×3 | **Star_Lord010**: Balloon Unicorn (FR) |
+| 12:15 | **urfavilaxx**: Dango Penguins, Ride-A-Pet Potion | **c0l1sh**: Aurora Fox |
+| 12:15 | **HappyBrenda44**: Angel Wings, Halo, Goth Shoes | **sleepy_s0ren**: Arctic Dusk Dragon (MFR) |
+| 12:15 | **regina_12z**: Frost Fury (R) | **ghoststealsouls**: Fallow Deer |
+| 12:15 | **TMDung20**: Velocirooster | **matveikaka31**: Ride-A-Pet Potion ×5 |
+| 12:15 | **Syzmnshxcm**: Shark Puppy (NFR) | **Ccrumbcat**: Copycat (NFR), Snow Owl (NFR), Pupcicle (MFR) |
+| 12:15 | **lovealleycats**: Ride-A-Pet Potion | **MISCHANYA1890**: Chihuahua ×3, Yellow Designer Backpack, Candy Cane (Pet Wear) |
+| 12:15 | **kee4687**: Ride-A-Pet Potion | **TOASTER_17362**: Bunny Swirl |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
