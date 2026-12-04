@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 01:02 UTC by the scrape workflow._
+_Updated 2026-12-04 01:12 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 01:02 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 70,519 | 2026-12-04T01:01 |
-| elve | 24 | 81,252 | 2026-12-04T01:01 |
+| amvgg | 24 | 70,902 | 2026-12-04T01:11 |
+| elve | 24 | 81,987 | 2026-12-04T01:11 |
 
-## AMVGG completed trades: 105,372 total
+## AMVGG completed trades: 105,383 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 159 |
+| 2026-12-04 | 170 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 01:02 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:11 | **glotznd_1324**: Dragonfruit Fox (MFR), Eaten Donut, Back Taco | **Irewuisz**: Latte Kitsune (MFR) |
+| 01:11 | **marr_foxx**: Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion | **Ush_8044**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:11 | **gatitos_quesitos**: Cryptid (FR) | **Kety222222222**: Candyfloss Chick (R), Candicorn (R), Border Collie, Munchkin Cat, Lion Cub (FR), Strawberry Penguin (FR), Siamese Cat, Ram (N), Munchkin Cat (FR) |
+| 01:11 | **M4RC0S_R0SSI2**: Alpaca (R) | **BillCipherLover1st**: Pet Handler Pro Certificate ×14, Nebula Snake (M), Unicorn (R), Alley Cat (R), Ride-A-Pet Potion |
+| 01:11 | **iamfoxy2008**: Shrew, Ride-A-Pet Potion | **EricCasper**: Haetyphoon |
+| 01:11 | **2rigolo2**: Frost Unicorn (MFR) ×2, Candicorn (MFR), Sugar Glider (FR) | **claire78234**: Dalmatian (MFR) |
+| 01:11 | **Puppylover227331**: Hooray Pink Mega Neon Paint | **higuysitskobe**: Ride-A-Pet Potion |
+| 01:11 | **Wolfpaws653**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **hannahsfaeriixo**: Pupcicle ×7 |
+| 01:11 | **gamingwithfika2019**: Cow (FR) ×3, Cow, Kangaroo (FR) | **arshiapurva**: Crow (FR) |
+| 01:11 | **L0VEKARS0N**: Fossil Egg, Berry Cool Cube | **Reveknalt1**: Hooray Pink Mega Neon Paint |
+| 01:06 | **elproXD_7v7**: Pain au Chat ×18 | **sparklepepper5**: Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate |
 | 01:01 | **JONZAL_HUMAN**: Harp Seal (N) | **wonheexiie**: Harp Seal, Bunny Plush, Criosphinx, Flower Power Duckling, Caticorn Rattle, Squid Plush, Quokka, Chihuahua ×2, Black-Footed Ferret (N), Crystal Egg ×4 |
 | 01:01 | **slushymynoobs**: Frost Dragon (FR), Goat (NFR), Harp Seal (MFR) | **TANSKlN**: Sugar Glider (MFR) |
 | 01:01 | **MiNa067789**: Cattuccino (M) | **Anna_swith**: Pet Handler Pro Certificate |
 | 01:01 | **Omar2002548**: Happy Clam (M) | **obvangelica**: Arctic Dusk Dragon (MFR) |
-| 01:01 | **marr_foxx**: Hooray Pink Mega Neon Paint, Velvet Fuchsia Mega Neon Paint, Chihuahua | **Seancarlosd**: Fly-A-Pet Potion |
-| 01:01 | **bakedpotatochiips**: Christmas Pudding Pup (NR), Ice Cream Cone Hat | **Kalli98K**: Goat (NFR) |
-| 01:01 | **erickproari**: Mr. Whiskerpips ×2 | **tinarxsee**: Ride-A-Pet Potion |
-| 01:01 | **fefepandapro**: Mochi Meow (N) ×2, Ride-A-Pet Potion, Gingerbread Reindeer (R) | **Robloxian613444997**: Mochi Meow (M) |
-| 01:01 | **123No_Name123456**: Royal Egg ×6 | **ElPanita_Brawl**: Moon Egg |
-| 01:01 | **ineedasnag**: Dalmatian (FR), Dalmatian (R), Toaster Hat, Arctic Fox (R) | **Loveflowers871**: Alpaca (NFR) |
-| 01:01 | **bunnyhopmadness**: Albino Monkey (MFR) | **flozzabozza07**: Dragonfruit Fox (MFR), Silverback Gorilla (MFR), Sandwich Hat, Winter Fawn (MFR), Eggnog Dog (MFR), Golden Jaguar (MFR) |
-| 01:01 | **JUNIOR_PRO1297**: Peppermint Penguin | **FiresMiress**: Cabbit (FR), Ride-A-Pet Potion |
-| 01:01 | **robloxamze35**: Dragonfruit Fox (MFR), Ride-A-Pet Potion ×2 | **D8RYY**: Turtle (NFR) |
-| 01:01 | **Zutory_BestSimp**: Pain au Chat (N), Catte, Chihuahua, Caramelgeist (M) | **uak_o**: Mecha R4BBIT (N), Ice Cube (N), Gibbon (N), Black Moon Bear (N), White Choccybunny (M), Pupcicle |
-| 01:01 | **playpretend2**: Purple Butterfly (MFR), Water Rabbit (MFR) | **NathanPlayz83**: Red Dutch Guinea Pig (MFR) |
 
 ## Elvebredd value changes: 63,952 since 2023-09-16
 
