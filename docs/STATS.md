@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 10:56 UTC by the scrape workflow._
+_Updated 2026-12-04 11:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 10:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 95,270 | 2026-12-04T10:56 |
-| elve | 24 | 111,655 | 2026-12-04T10:55 |
+| amvgg | 24 | 95,495 | 2026-12-04T11:00 |
+| elve | 24 | 111,700 | 2026-12-04T11:01 |
 
-## AMVGG completed trades: 106,688 total
+## AMVGG completed trades: 106,690 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 1,475 |
+| 2026-12-04 | 1,477 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,6 +39,8 @@ _Updated 2026-12-04 10:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:00 | **fatnekoi**: Chihuahua ×10 | **vryxsian**: Dango Penguins |
+| 11:00 | **Egorgoric13**: Spring Bunny Hood, Dango Penguins ×2, Golden Penguin (R), Pancake Stack ×2, Fly-A-Pet Potion ×2 | **liah_bm123456**: Candyfloss Chick (R) |
 | 10:56 | **MATT_2011901**: Chihuahua, Cattuccino | **princessjulietah**: Police Cap |
 | 10:56 | **vellmeen**: Rock (MFR) | **ki_ra201345**: Ride-A-Pet Potion ×4 |
 | 10:56 | **LORDZ_999**: Choco Penguin (MFR) | **genirli**: Giant Black Scarab (MFR) |
@@ -52,8 +54,6 @@ _Updated 2026-12-04 10:56 UTC by the scrape workflow._
 | 10:56 | **anachat3**: Sunglider (NR), Ocelot (M) | **keonhoquequito**: Flaming Fox (R) |
 | 10:56 | **roachwithaknife**: Coconut Friend | **littyamelia**: Skunk, Snowball Pug |
 | 10:56 | **strawberrymilkxl1**: Mermicorn (FR) ×3, Ride-A-Pet Potion ×4 | **zxcCAXAPOK1337**: Mermicorn (NFR) |
-| 10:56 | **lockefoo**: Strawberry Tortle ×7 | **USER261022**: Haetae (FR) |
-| 10:56 | **iloveeflowerzz**: Cabbit (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Lovely_Kitty309**: Alpaca (FR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
