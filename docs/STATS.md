@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 06:31 UTC by the scrape workflow._
+_Updated 2026-12-04 06:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 06:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 84,052 | 2026-12-04T06:30 |
-| elve | 24 | 97,858 | 2026-12-04T06:31 |
+| amvgg | 24 | 84,471 | 2026-12-04T06:40 |
+| elve | 24 | 98,474 | 2026-12-04T06:40 |
 
-## AMVGG completed trades: 106,053 total
+## AMVGG completed trades: 106,078 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 840 |
+| 2026-12-04 | 865 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 06:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:30 | **MatchaL0veer**: Picnic Basket | **oceanxxvv**: Retired Egg ×18 |
-| 06:30 | **MatchaL0veer**: Elf Bandana | **oceanxxvv**: Retired Egg ×12 |
-| 06:20 | **vdkskull**: Ride-A-Pet Potion, Chihuahua, Cattuccino | **rawrvampy**: Chocolate Dutch Guinea Pig |
-| 06:20 | **jessie4isaac**: Fly-A-Pet Potion | **XxkylaxX_Cutee**: Gaelic Fae |
-| 06:20 | **Ems090311**: Fly-A-Pet Potion, Ride-A-Pet Potion | **derajsydjxjs**: Pain au Chat ×3, Hooray ×3, Chihuahua ×3 |
-| 06:20 | **mohamed84ll**: Candicorn (R), Candicorn, 2022 Birthday Party Horn, Count Slothula ×2, Kiwi, Dinner Discourse Cat Sticker | **historicaldiamond101**: Arctic Reindeer (FR) |
-| 06:20 | **ssuinzx**: Kangaroo (R), Fly-A-Pet Potion ×2 | **rhyleceliz**: Siamese Cat (R) |
-| 06:20 | **Presley36549**: Evil Unicorn (FR), Werewolf (NFR) | **olddeathcore**: Nessie (MFR), Jousting Horse (MFR) |
-| 06:20 | **BMWSHKA666**: 2022 Birthday Party Hat | **lili270811**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion |
-| 06:20 | **Ferrxwq**: Unicorn Horn, Latte Kitsune (NFR), Fly-A-Pet Potion ×2 | **Demon_alternacc**: Peppermint Penguin (FR) |
-| 06:20 | **highdecor**: Balloon Unicorn (NFR) | **Sashley_fox168**: Crow (FR), Siamese Cat (MFR), Cabbit (NFR), Strawberry Cupcake Shoes, Rainbow Maker, Caterpillar |
-| 06:20 | **carlo_pro28**: Haetae (FR), Haetae (R), Blazing Lion (R), Lion Cub (MFR), Crow (FR), Parrot (FR), Goose | **W1NT3R_991224**: Bat Dragon (FR) |
-| 06:20 | **Geekedwrld**: Shark Puppy, Pupcicle (M) | **rxy3e**: Candicorn (R) |
-| 06:20 | **RebornToPlayRoblox**: Pet Handler Pro Certificate | **trvallx**: Ride-A-Pet Potion ×2 |
-| 06:20 | **Ruperto_1297**: Candicorn (R) | **lolo247243**: Ride-A-Pet Potion ×14, Fly-A-Pet Potion |
+| 06:40 | **wxhappy**: Chihuahua ×5 | **Nico78_C**: Unicorn |
+| 06:40 | **reivcxza**: Fly-A-Pet Potion ×2 | **DirectorRobby**: Sandwich Hat, Chef Hat |
+| 06:40 | **ojerico432**: Bat Dragon (FR), Meerkat (MFR) | **ljwempire777**: Cryptid (MFR) |
+| 06:40 | **smartcookiejuly**: Fly-A-Pet Potion ×6 | **reivcxza**: Toaster Hat |
+| 06:40 | **pinkpetpuppy**: Goose (NFR) | **R6RV**: Sugar Glider (R), Rainbow Maker |
+| 06:40 | **derajsydjxjs**: Golden Griffin, Ancient Dragon, Diamond Mahi Mahi ×2, Diamond Dragon ×2, Huntsman Robin, Golden Unicorn ×2 | **heladitoooUnU**: Ride-A-Pet Potion |
+| 06:40 | **BMWSHKA666**: Fly-A-Pet Potion | **littlefelonies**: Strawberry Shortcake Bow, Pink Designer Backpack, Love Letter, Cheesecake Hat, Purple & Green Beads, Red & Yellow Beads, Gold Circle Glasses |
+| 06:40 | **Xlavaxgurl123**: Unicorn | **akima123939**: Ride-A-Pet Potion |
+| 06:40 | **Dona1234535**: Cabbit (FR), Jester Dragon, Pupcicle (N), Tree Sasquatch (N) | **pearlyskiies**: Strawberry Shortcake Bat Dragon (FR) |
+| 06:40 | **mashhona**: Mochi Meow, Choco Penguin, Milk Choccybunny (N), White Choccybunny, Chihuahua, Mrs. Whiskerpips, Black-Footed Ferret, Ocelot (N), Mexican Wolf, Arctic Hare, Water Opossum, RGB UFO | **Apelsinko42**: Ride-A-Pet Potion |
+| 06:40 | **avishisvishis2**: Jellyfish (R), Jellyfish, Spring Bunny Feet | **Deamh_1**: Candicorn (FR), Ice Golem (FR) |
+| 06:40 | **hazeravendark2020**: Hedgehog (FR), Arctic Fox | **KyraPidgorn**: Cow (NFR) |
+| 06:40 | **eeliasxcx**: Chihuahua ×4 | **lexytttm22**: Ride-A-Pet Potion |
+| 06:40 | **linushech**: RGB UFO, Amethyst Skies Mega Neon Paint, Winter Fawn (N) | **Ashdorae**: Ride-A-Pet Potion |
+| 06:40 | **Moqqiz**: Mini Pig (NFR) | **rxy3e**: Cow (NFR), Goose (R) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
