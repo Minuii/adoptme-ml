@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 12:26 UTC by the scrape workflow._
+_Updated 2026-12-04 12:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 12:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 99,664 | 2026-12-04T12:25 |
-| elve | 24 | 116,221 | 2026-12-04T12:25 |
+| amvgg | 24 | 99,937 | 2026-12-04T12:30 |
+| elve | 24 | 116,283 | 2026-12-04T12:31 |
 
-## AMVGG completed trades: 106,953 total
+## AMVGG completed trades: 106,957 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 1,740 |
+| 2026-12-04 | 1,744 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,6 +39,10 @@ _Updated 2026-12-04 12:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:30 | **lixqwsii**: Turtle (FR), Ant (N), Purrowl | **generalphysicss**: Fairy Bat Dragon (FR) |
+| 12:30 | **Lera_laivkusa**: Kangaroo (R), Ride-A-Pet Potion ×6 | **Zeyqvz**: Fairy Bat Dragon (R) |
+| 12:30 | **PixiePawsTrade**: Dragonfruit Fox | **Danila121219**: Ride-A-Pet Potion ×2 |
+| 12:30 | **smartes1230**: Haetyphoon ×16 | **JxsYBe**: Mermicorn (NFR), Munchkin Cat (R), Thorny Devil (M), Emperor Shrimp (MR), Kirin (MR) |
 | 12:25 | **Literally_5555**: Frost Fury (FR) | **nariseaq**: Ride-A-Pet Potion ×6 |
 | 12:25 | **incisingg**: Fly-A-Pet Potion ×8 | **vcti05**: Rain Cloud Hat |
 | 12:25 | **Shirozena**: Jester Dragon (M) | **WraithOfTheDragons**: Fairy Bat Dragon (NFR) |
@@ -50,10 +54,6 @@ _Updated 2026-12-04 12:26 UTC by the scrape workflow._
 | 12:25 | **alipolinax**: Mongoose ×4, Kid Goat (N), Japanese Snow Fairy (N), Ground Sloth (N), Chick | **avakad_kilaka**: Ride-A-Pet Potion |
 | 12:25 | **cookieuxblox**: Candicorn (NFR), Candicorn (R) | **Miqaima_3**: Fairy Bat Dragon (NFR) |
 | 12:25 | **privetiloxev**: Monkey (NR), Ghost Wolf (N), Crystal Egg, Admin Abuse Egg | **ItIsEisha**: Ride-A-Pet Potion |
-| 12:25 | **Adoptmestocks3000**: Ride-A-Pet Potion | **Kir4kaa**: Bunny Swirl |
-| 12:25 | **dimon221221332**: Fly-A-Pet Potion ×4 | **Nasha1ra**: Husky (N) |
-| 12:25 | **000_leo**: Arctic Fox (R), Indian Flying Fox (MFR), Emberlight (MFR), Ram (N) | **savynaxdijbxj35**: Chocolate Chip Bat Dragon (FR) |
-| 12:25 | **Cmetanka14ca**: Pig (FR), Pig (R) ×2, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **luvyerh**: Cow (FR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
