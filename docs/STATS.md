@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 04:11 UTC by the scrape workflow._
+_Updated 2026-12-04 04:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 04:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 78,515 | 2026-12-04T04:11 |
-| elve | 24 | 91,035 | 2026-12-04T04:10 |
+| amvgg | 24 | 78,691 | 2026-12-04T04:15 |
+| elve | 24 | 91,058 | 2026-12-04T04:15 |
 
-## AMVGG completed trades: 105,776 total
+## AMVGG completed trades: 105,781 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 563 |
+| 2026-12-04 | 568 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,6 +39,11 @@ _Updated 2026-12-04 04:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:15 | **ZZZZ_ZETA**: Frost Unicorn (FR), Solaris (N) | **NoobToNorthernLands**: Slime (MR) |
+| 04:15 | **re_eee0**: Turtle (FR) | **adoptmeholderboang**: Fairy Bat Dragon (FR) |
+| 04:15 | **Kui_Yeager**: Dragonfruit Fox (MFR), Pancake Stack, Elf Hat | **elffycomb361112**: Alley Cat (MR) |
+| 04:15 | **iiFr0gs33**: Ride-A-Pet Potion | **K5R9M**: Crystal Egg ×18 |
+| 04:15 | **Sytinely**: Copycat | **100PercentWinRateHax**: Dango Penguins ×2 |
 | 04:11 | **stoiiq**: German Shepherd (MFR) | **fewwral_sing**: Yeti (MFR), Chihuahua, Fly-A-Pet Potion ×2, Cattuccino (N) |
 | 04:11 | **maximishereyk1**: Arctic Reindeer (FR), Chocolate Chip Bat Dragon (FR), Chocolate Chip Bat Dragon (R), Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR) ×4, Dalmatian (FR), Snowball Pet (NR) ×2, Frostbite Bear | **Rin_ItoshiWGamer**: Giraffe (FR) |
 | 04:11 | **KikinLuvvv**: Haetae (R) | **puppydog31523**: SSBD Sunnies |
@@ -49,11 +54,6 @@ _Updated 2026-12-04 04:11 UTC by the scrape workflow._
 | 04:11 | **BUS5ED**: Butter Knife ×2, Cotton Candy Hat ×2, Alien Eyes Hat, Popsicle Stroller | **AllisonD1357**: Ride-A-Pet Potion ×4 |
 | 04:11 | **nekoDoraemon**: Royal Palace Spaniel (MFR) | **3LL1SV1BE**: Bunny Swirl (MFR) |
 | 04:06 | **Dartinome**: Jimothy | **lxHatsunexl**: Grim Dragon Sticker, Evil Unicorn Sticker |
-| 04:06 | **FuryMoon29021**: Ride-A-Pet Potion ×3, Dragonfruit Fox, Summer Walrus (N), Cute-A-Cabra (N), Toasty Red Panda, Giant Black Scarab, Clownfish | **camiilita_7w7**: Husky (NR) |
-| 04:06 | **alessgamer25**: Cow (NFR) | **Riikka_Takanashiii**: Christmas Pudding Pup (MFR) |
-| 04:06 | **L_person21**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion | **escupirv**: Haetyphoon ×2 |
-| 04:06 | **xxSharkyox**: Frost Dragon (FR) | **mj123abc4**: Blazing Lion (FR) ×2, Cow (FR) |
-| 04:06 | **LoL22221364**: Blue Boohoo Mega Neon Paint | **stezsm**: Hooray Pink Mega Neon Paint |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
