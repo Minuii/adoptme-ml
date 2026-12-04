@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 13:56 UTC by the scrape workflow._
+_Updated 2026-12-04 14:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 13:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 104,927 | 2026-12-04T13:56 |
-| elve | 24 | 121,301 | 2026-12-04T13:55 |
+| amvgg | 24 | 105,227 | 2026-12-04T14:00 |
+| elve | 24 | 121,367 | 2026-12-04T14:01 |
 
-## AMVGG completed trades: 107,311 total
+## AMVGG completed trades: 107,329 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 2,098 |
+| 2026-12-04 | 2,116 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 13:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:56 | **BravePanda4432**: Crystal Egg ×17 | **Lily0426448711**: Ride-A-Pet Potion |
-| 13:56 | **Ryukyu7336**: Ride-A-Pet Potion | **BravePanda4432**: Crystal Egg ×18 |
-| 13:56 | **pecrylover123**: Cow (FR), Owlbear (R) | **ooohhff85**: Turtle (FR), Tiny Wings, Ghost (MFR) |
-| 13:56 | **minvvaw**: Kangaroo (FR), Ermine (MFR), Chihuahua (M), Ride-A-Pet Potion, Fly-A-Pet Potion ×2, Stray Cat Dragon (M) | **Kristyjunio_r**: Chocolate Chip Bat Dragon (FR) |
-| 13:56 | **xTrxstedCodee**: Eggnog Hare (R), Pandaguin Glooptodog ×4, Jumpscare (N), Electric Hornet, Chihuahua ×2 | **xikell**: Ride-A-Pet Potion |
-| 13:56 | **TheKindAndOnly**: Dango Penguins (M) ×4 | **faikubjotch**: Parrot (FR) |
-| 13:56 | **xiparo**: Chihuahua ×4 | **AubreyxBuilds**: Ride-A-Pet Potion |
-| 13:56 | **vale4ka_382**: Dark Choccybunny (N), Bison (N), Pilot Gull (N) | **Martinotschka**: Ride-A-Pet Potion |
-| 13:56 | **Merjaine**: Kangaroo (FR), Fly-A-Pet Potion ×10 | **FeRicebear**: Hot Doggo (FR) |
-| 13:56 | **XzSkaterzqSnarerqFla**: Dango Penguins ×2 | **bunnydolliezzx**: Mochi Meow (MFR) |
-| 13:56 | **wsxzzq0**: Parrot (FR), Turtle (FR), Pig (R), Unicorn (R), Pet Handler Pro Certificate ×2, Fly-A-Pet Potion, Ride-A-Pet Potion | **is_Hector**: Owl (FR) |
-| 13:56 | **XzSkaterzqSnarerqFla**: Dango Penguins ×3 | **AllDogsIsSmart**: Reindeer (NFR) |
-| 13:56 | **Robillionnaire**: Cabbit (MFR) | **Cherryblossom_01580**: Diamond Butterfly (NFR), Haetae |
-| 13:56 | **ovwi928524at**: Pangolin (M), Black-Footed Ferret (M) | **svetap112233**: Fly-A-Pet Potion |
-| 13:56 | **milagros56467**: Chocolate Chip Bat Dragon (FR) | **Dinonugget23099**: Goose (R) |
+| 14:00 | **poopisthebestl0l**: Cryptid (FR), Great Pyrenees (NR), Red Squirrel (NR) | **sd_pgi**: Sugar Glider (R), Alpaca, Cabbit, Cow |
+| 14:00 | **kee4687**: Chihuahua ×4 | **Vodaleyka**: Urban Egg |
+| 14:00 | **11kiradog**: Fly-A-Pet Potion | **summerteigetje**: Mrs. Whiskerpips (M) |
+| 14:00 | **RyukkHolder**: Werewolf (FR), Goat (R), Werewolf | **I_dontApeople**: Dango Penguins (MFR) |
+| 14:00 | **killerman_xd1**: Dango Penguins ×2, Ride-A-Pet Potion | **Z0mb1e_R1ot**: Unicorn (NFR) |
+| 14:00 | **gogo549**: Strawberry Tortle (FR), Jester Dragon | **GOBNO104T**: Turtle (FR) |
+| 14:00 | **adoptmegolden93**: Kangaroo (NFR) | **Kirpich518**: Strawberry Shortcake Bat Dragon (FR) |
+| 14:00 | **NotSweatyOnion**: Haetyphoon ×7, Fly-A-Pet Potion | **marchthenewest**: Queen Bee (MFR) |
+| 14:00 | **Fernanditaaa_mtz**: Alley Cat (N), Fly-A-Pet Potion, Ketchup and Mustard Jetpack, Pink Cat Ear Headphones, 2D Doggy, Magic House Door | **Amelia_rikk**: Peach Owl (MFR) |
+| 14:00 | **miyuki0_5**: Silverback Gorilla (R) | **I_KermitDEATH**: Lion Cub |
+| 14:00 | **Pidilypops2nd**: 2022 Birthday Cake, 2022 Birthday Party Hat | **TheGamerNoob555Xd**: Angel Wings, Propeller Hat, Rain Boots, White Chef Hat, Dragonfruit Fox (N) |
+| 14:00 | **jusyourlocalanimefan**: Strawberry Shortcake Bat Dragon (FR), Peachick (M), Angus Calf (M) | **gogo549**: Strawberry Tortle ×2 |
+| 14:00 | **bubbleaxolot**: Chicken (NFR) | **nanilluc**: Koi Carp (MFR) |
+| 14:00 | **ironeddie1**: Squid ×4, Admin Abuse Egg ×2 | **zeejnaa**: Fly-A-Pet Potion |
+| 14:00 | **royalrobloxianplazz**: Ride-A-Pet Potion, Sea Angel (N) | **aliir1875**: Bakeneko (MR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
