@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 06:25 UTC by the scrape workflow._
+_Updated 2026-12-04 06:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 06:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 83,867 | 2026-12-04T06:25 |
-| elve | 24 | 97,811 | 2026-12-04T06:25 |
+| amvgg | 24 | 84,052 | 2026-12-04T06:30 |
+| elve | 24 | 97,858 | 2026-12-04T06:31 |
 
-## AMVGG completed trades: 106,051 total
+## AMVGG completed trades: 106,053 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 838 |
+| 2026-12-04 | 840 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,6 +39,8 @@ _Updated 2026-12-04 06:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:30 | **MatchaL0veer**: Picnic Basket | **oceanxxvv**: Retired Egg ×18 |
+| 06:30 | **MatchaL0veer**: Elf Bandana | **oceanxxvv**: Retired Egg ×12 |
 | 06:20 | **vdkskull**: Ride-A-Pet Potion, Chihuahua, Cattuccino | **rawrvampy**: Chocolate Dutch Guinea Pig |
 | 06:20 | **jessie4isaac**: Fly-A-Pet Potion | **XxkylaxX_Cutee**: Gaelic Fae |
 | 06:20 | **Ems090311**: Fly-A-Pet Potion, Ride-A-Pet Potion | **derajsydjxjs**: Pain au Chat ×3, Hooray ×3, Chihuahua ×3 |
@@ -52,8 +54,6 @@ _Updated 2026-12-04 06:25 UTC by the scrape workflow._
 | 06:20 | **Geekedwrld**: Shark Puppy, Pupcicle (M) | **rxy3e**: Candicorn (R) |
 | 06:20 | **RebornToPlayRoblox**: Pet Handler Pro Certificate | **trvallx**: Ride-A-Pet Potion ×2 |
 | 06:20 | **Ruperto_1297**: Candicorn (R) | **lolo247243**: Ride-A-Pet Potion ×14, Fly-A-Pet Potion |
-| 06:20 | **booluqx**: Fly-A-Pet Potion ×7, Pet Handler Pro Certificate, Ride-A-Pet Potion | **L_person21**: Arctic Dusk Dragon (NFR) |
-| 06:20 | **Kotik_22822883**: Jester Hat, Bewitched Hat | **IbblM0nster**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
