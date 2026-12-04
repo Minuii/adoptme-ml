@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 22:25 UTC by the scrape workflow._
+_Updated 2026-12-04 22:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 22:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 136,638 | 2026-12-04T22:25 |
-| elve | 24 | 150,794 | 2026-12-04T22:25 |
+| amvgg | 24 | 136,857 | 2026-12-04T22:30 |
+| elve | 24 | 150,860 | 2026-12-04T22:31 |
 
-## AMVGG completed trades: 109,495 total
+## AMVGG completed trades: 109,527 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 4,282 |
+| 2026-12-04 | 4,314 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 22:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:20 | **avoidsinss**: Turtle (FR), Matcha Cat (R), Matcha Cat | **dasharrrka**: Goose (R) |
-| 22:20 | **WhyAreYouSoooDumb**: Wyvern (MFR) | **the3reveng**: Fly-A-Pet Potion ×3 |
-| 22:20 | **jorja_nataliax**: Frost Dragon (FR), Fly-A-Pet Potion | **Miki_Anna7**: Cryptid (NFR), 2022 Birthday Cupcake Shoes |
-| 22:20 | **LxvinqLevi**: Chihuahua ×3 | **Gileyna8**: Pain au Chat ×3 |
-| 22:20 | **Kachan_kun123321**: Ride-A-Pet Potion ×3, Tree Kangaroo | **manuaxolotyorignl**: Copycat |
-| 22:20 | **tipatyan2005**: Blue Boohoo Mega Neon Paint | **Puppylover227331**: Tropical Surge Mega Neon Paint |
-| 22:20 | **iamnoonetobehere**: Jellyfish (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **mgodson6**: Mini Pig |
-| 22:20 | **Personmimi**: Ride-A-Pet Potion | **W1Ri3KI**: Woodland Egg ×2 |
-| 22:20 | **Honeymochi_oo**: Emperor Gorilla (MFR), Latte Kitsune (MFR), Cloud Car, Queen Bee (MFR), German Shepherd (MFR), Pandaguin Glooptodog (MFR) | **nikolasitobbe**: Mechapup (MFR), Diamond Amazon (MFR), Ice Cream Cone Hat |
-| 22:20 | **the3reveng**: Fly-A-Pet Potion ×8, Easter Bunny | **pinkysworn**: Pet Handler Pro Certificate ×8 |
-| 22:20 | **pelotocino320jdjej**: Dimension Drifter (N) | **pinkysworn**: Ride-A-Pet Potion |
-| 22:20 | **Kssu_ya13**: Turtle (FR), Pig (FR) | **no_name12345654321**: Cow (FR) |
-| 22:20 | **wqingss**: Pupcicle, Chocolate Dutch Guinea Pig | **iisunflower_sunyy**: Purrowl (M) |
-| 22:20 | **Madisonlove_you**: Border Collie (R) | **melinaftu**: Crocodile (FR) |
-| 22:15 | **Dark_angeliqop**: Ride-A-Pet Potion ×2 | **JONZAL_HUMAN**: Pet Handler Pro Certificate |
+| 22:30 | **grichonzo**: Strawberry Shortcake Bat Dragon (FR), Frost Fury (FR), Mono-Moped, Dogmobile, Pumpkin Carriage, Halloween Black Ponycycle, Husky Sled, Bubble Car, Prince Carriage, Yellow Taxi Cab, Banana Car, Unicorn Zombie Ponycycle, Douglas, Axel, Choo Choo Train, Shadow Dragon Skateboard, Imagination Box, Ribcage Carriage | **Itz_CoffeeMochi**: Arctic Reindeer (FR) |
+| 22:30 | **xMelihhh21**: Blue Dog (NFR), Snow Leopard (MFR) | **MaskedJacke**: Christmas Pudding Pup (MFR) |
+| 22:30 | **UnicornStar8102**: Solaris, Aestus (R) | **RoseGold_101010**: Ride-A-Pet Potion ×5 |
+| 22:30 | **Antolaly**: Burger Bear ×2 | **a1dennxq**: Crystal Egg ×18 |
+| 22:30 | **UnicornStar8102**: S'mores Raccoon (N) | **sunnycap8**: Ride-A-Pet Potion ×4 |
+| 22:30 | **FiresMiress**: Siamese Cat, Unicorn ×2, Unicorn (R), Tutu | **kurokchka**: Turtle (R) |
+| 22:30 | **cutesyghali**: Mini Pig (MFR) | **jaceisdabest1012**: Shark Puppy (MFR), Groundhog (MFR), Moose Calf (MFR), Alley Cat (MFR), Latte Kitsune (MFR), 2022 Birthday Party Horn |
+| 22:30 | **OmegaRider_D4**: Frog (MFR) | **swaroff**: Chocolate Dutch Guinea Pig (N) |
+| 22:30 | **DarkgvLightA82**: Balloon Unicorn (FR), Arctic Reindeer (FR) | **Dusha010101**: Owl (FR), Dragonfruit Fox (NFR), Pet Handler Pro Certificate, Fly-A-Pet Potion ×2 |
+| 22:30 | **1LYMathilde**: Chihuahua (MFR), Mini Schnauzer (MFR), Flamingo (FR), Orca (MFR) | **spiderman_12x3**: Alley Cat (MFR) |
+| 22:30 | **ImANiceDude_J**: Giant Panda (FR), Cow (FR), French Bulldog (MFR) | **0n1yAlaina**: Shark Puppy (MFR), Flamingo (NFR) |
+| 22:30 | **sanctvfy**: Ice Cream Cone Hat, Ride-A-Pet Potion ×7, Fly-A-Pet Potion | **QuantumPandaPlayz93**: Strawberry Tortle |
+| 22:30 | **xKo4kax**: Alicorn ×3, Purrowl, Thunderfisher (N), Parakeet (N), Granny Wolf (N), Electric Hornet, Mouse (N), Corgi, Crimson Cape, Little Lamb, Swordfish ×3, Robot, Clumpty ×2 | **EsyaS13**: Ride-A-Pet Potion |
+| 22:30 | **SHAIRA_QUIZY**: Chocolate Dutch Guinea Pig | **sube14567**: Lamb |
+| 22:30 | **Shaneeiiie**: Fly-A-Pet Potion, Purrowl | **Yurishi_Kashigava**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
