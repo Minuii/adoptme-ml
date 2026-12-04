@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 14:41 UTC by the scrape workflow._
+_Updated 2026-12-04 14:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 14:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 107,721 | 2026-12-04T14:41 |
-| elve | 24 | 124,045 | 2026-12-04T14:40 |
+| amvgg | 24 | 107,967 | 2026-12-04T14:45 |
+| elve | 24 | 124,144 | 2026-12-04T14:46 |
 
-## AMVGG completed trades: 107,504 total
+## AMVGG completed trades: 107,534 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 2,291 |
+| 2026-12-04 | 2,321 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 14:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:41 | **luvyerh**: Owl (FR) | **xxjohnjokexx**: Cow (FR) ×3, Peppermint Penguin (R), Elephant (FR), Lion (FR), Pig (FR), Crocodile (R), Elephant (R) |
-| 14:41 | **xxvrainn**: Hooray ×4, Ride-A-Pet Potion ×3, Purrowl (N) ×4 | **maxi_musen12**: Tortuga de la Isla (FR) |
-| 14:41 | **abbhjsxjnsijs**: Siamese Cat, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **ensayr21**: Harp Seal (MFR) |
-| 14:41 | **Risefromdark**: Cow (FR) ×2, Kangaroo (NFR), Diamond Butterfly (FR), Fly-A-Pet Potion ×2 | **stella_37731**: Crow (FR) |
-| 14:41 | **axltzz0**: Toaster Hat | **mournrasoir**: Tiny Wings |
-| 14:41 | **Mitribuyyo**: Christmas Pudding Pup (NFR), Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 | **pouvvwa123456**: Fairy Bat Dragon (FR) |
-| 14:41 | **Yukitooo123**: Ride-A-Pet Potion | **sussiecute12**: Axolotl (R) |
-| 14:41 | **lumirethlet**: Pet Handler Pro Certificate, Evil Basilisk | **so_imJoys**: Snow Monkey (F) |
-| 14:41 | **lianaady**: Monkey (NR) | **sussiecute12**: Ride-A-Pet Potion |
-| 14:41 | **ShakeRetired**: Pain au Chat ×3 | **Vannyneyleyy**: Gemstone Egg |
-| 14:41 | **Groyidd_gg**: Copycat (NFR), Ride-A-Pet Potion | **Sociable_EG**: Turtle (FR) |
-| 14:41 | **Youdi_off**: Fly-A-Pet Potion ×6 | **daanz2**: Frost Fury (FR) ×2 |
-| 14:41 | **kI_Iaxx**: Sushi Penguin (NR) | **ProPro2021**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 14:41 | **vahnpot**: Harp Seal (MFR), Spring Bunny Hood, Jousting Horse, Spring Bunny Feet | **isabella68078**: Corn Doggo (MFR) |
-| 14:41 | **Avue_203**: Fly-A-Pet Potion ×2 | **Mizumi_yiku**: Winter Fawn (MR) |
+| 14:45 | **Yukitooo123**: Dango Penguins ×2 | **ThePurple_Milk**: Guardian Lion (F), Guardian Lion (R), T-Rex (R), Unicorn |
+| 14:45 | **TizMasterGeneral**: Evil Unicorn (FR), Kangaroo (FR), Munchkin Cat (FR), Pig (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Liza10kis**: Giant Panda (FR) |
+| 14:45 | **myxxmi**: Alpaca ×2 | **marlenciaaa**: Sugar Glider (R), Unicorn Horn, Rain Cloud Hat |
+| 14:45 | **lkmsdfw**: Cabbit (FR) | **vivalavida_syhek**: Pig (R), Arctic Fox (FR), Arctic Fox (R), Fly-A-Pet Potion |
+| 14:45 | **kI_Iaxx**: Slimingo (N) | **meiikoraa**: Fly-A-Pet Potion |
+| 14:45 | **Heretobuyqw**: Flamingo (FR) | **Smileydreamx21**: Copycat (NR) |
+| 14:45 | **XzSkaterzqSnarerqFla**: Dango Penguins ×3 | **Xgamingwith_billiex**: Wyvern (MFR) |
+| 14:45 | **XzSkaterzqSnarerqFla**: Dango Penguins ×3 | **traetrae785**: Santa Hat |
+| 14:45 | **ro295614dix**: Field Mouse (FR), Dragonfruit Fox, Maine Coon (R), Ghostly Cat (R) | **Koshka_unicore**: Arctic Fox (FR) |
+| 14:45 | **dghhh45900**: Fly-A-Pet Potion ×18 | **wxollii**: Cow (FR) |
+| 14:45 | **alexandmartinareg**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6 | **masloboynay**: 2022 Birthday Party Horn |
+| 14:45 | **Sameterryy**: Ride-A-Pet Potion | **nuggets0162**: Bobageist (N), Ginger Cat (N), Pomeranian (N), Gummy Guana (N), Chihuahua |
+| 14:45 | **alipolinax**: Brown Bear (FR) | **getsdar**: Ride-A-Pet Potion ×4 |
+| 14:45 | **Callme_Mary45**: Ride-A-Pet Potion ×2 | **Xyulo_ebanoe00**: Shiver Wolf (N) |
+| 14:45 | **xnikcsooo**: Chocolate Chip Bat Dragon (FR) ×2, Golden Ladybug (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **bloodymedsss**: Hare (MFR), Caterpillar |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
