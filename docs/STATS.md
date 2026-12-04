@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 18:01 UTC by the scrape workflow._
+_Updated 2026-12-04 18:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 18:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 120,930 | 2026-12-04T18:00 |
-| elve | 24 | 135,799 | 2026-12-04T18:01 |
+| amvgg | 24 | 121,580 | 2026-12-04T18:11 |
+| elve | 24 | 136,500 | 2026-12-04T18:10 |
 
-## AMVGG completed trades: 108,390 total
+## AMVGG completed trades: 108,434 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 3,177 |
+| 2026-12-04 | 3,221 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 18:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:00 | **pktyce**: Pain au Chat (N), Snowman ×2, Arctic Hare | **vvaryaa58AaS**: Fly-A-Pet Potion |
-| 18:00 | **Youtube_kuyang**: Slimingo, Ride-A-Pet Potion ×2 | **Callme_Mary45**: Candy Cane Snail (N) |
-| 17:56 | **sjkshwiei**: Lion Cub (R) | **bell_flowers**: Ride-A-Pet Potion ×8 |
-| 17:56 | **NokadotakAU3U**: Ride-A-Pet Potion | **naturespiano**: Paint Sealer ×18 |
-| 17:56 | **roblox_user_4753536563**: Arctic Fox (R) | **Rahee_2244**: Golden Tortoise Beetle (MFR), Polar Bear (R), Vanilla Penguin (R), Wyvern (F), Tan Chow-Chow (R), Nutcracker Squirrel (R) |
-| 17:56 | **hellokid8203**: Spinning Cat Animated Sticker, Fly-A-Pet Potion ×2 | **Isevyra**: 2022 Birthday Party Horn, Moonbeam Peacock |
-| 17:56 | **Masha231391**: Spring Bunny Hood | **Twiks095**: Ride-A-Pet Potion ×4 |
-| 17:56 | **Vxxtykorx**: Waffle Wyrm (MR), Ride-A-Pet Potion | **cool_player4324**: Arctic Dusk Dragon (FR) |
-| 17:56 | **kukisand_cream**: Spring Bunny Hood, Haetyphoon (N), Ride-A-Pet Potion | **robloxnaomi3**: 2022 Birthday Cake, Bunny Swirl (MR) |
-| 17:56 | **mk1qez**: Kangaroo (R) | **Secondcutestcatever**: Glormy Leo (NFR) |
-| 17:56 | **luvyerh**: Nessie (FR) | **getsdar**: Ride-A-Pet Potion ×5 |
-| 17:56 | **Diego805503**: Strawberry Shortcake Bat Dragon (FR) ×2, Cow (FR) ×2, Frost Fury, Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **KnifeonKeys**: Crow (FR) |
-| 17:56 | **cuteanya_7**: Cabbit (FR), Summer Walrus (N) | **dingusthelingustwin**: Owlbear ×2, Dire Wolf (MR), Unicorn Horn |
-| 17:56 | **soldmysoulz**: Ride-A-Pet Potion, Chihuahua | **iimochicafe**: Tree Kangaroo |
-| 17:56 | **wxhappy**: Fly-A-Pet Potion, Chihuahua ×2 | **LizaTomura15**: Snow Monkey |
+| 18:11 | **C0PHYAK**: Pet Handler Pro Certificate ×9, Ride-A-Pet Potion ×9 | **xxppzziiff0033**: Sugar Glider (FR) |
+| 18:11 | **desirevic**: Ride-A-Pet Potion | **RiderDarkw5113**: Crystal Egg ×18 |
+| 18:11 | **artem_rbz18**: Love Bird (N) | **Mica6g3**: Ride-A-Pet Potion |
+| 18:11 | **MoronicKat_the7th**: Guardian Lion (R) | **BlackCatNuri**: Kelp Captain |
+| 18:11 | **lipton_milksh**: Yeti, Maine Coon, Thunderfisher ×6, Corgi ×2, Robot ×3, Parakeet ×5 | **Mnenormalno_0**: Fly-A-Pet Potion |
+| 18:11 | **roblox_user_4753536563**: Fly-A-Pet Potion | **Thresh_1234**: Dire Wolf (M) |
+| 18:11 | **Koshka_Alinka8**: Glormy Dolphin (MR) | **oh_eql**: Silly Duck (NR) |
+| 18:11 | **poke_balz**: Green Butterfly (NFR), Black Chow-Chow (MFR) | **Yourlocalbreadshore**: Green Butterfly (MFR) |
+| 18:11 | **rixen5353**: Nessie (R), Phoenix | **starla605**: Haetyphoon (FR) |
+| 18:11 | **1mpactOO**: Velocirooster, Amami Rabbit (N) ×2 | **mm2FORever374**: Amami Rabbit (M) |
+| 18:11 | **CloudAMs**: Crystal Egg ×18 | **ProTylerRr**: Ride-A-Pet Potion |
+| 18:11 | **idktobehonestkj**: Strawberry Shortcake Bat Dragon (FR) | **rixen5353**: Jekyll Hydra, Ride-A-Pet Potion |
+| 18:11 | **Itz_irchik2**: Fly-A-Pet Potion | **kotik_lapochka4**: Dango Penguins |
+| 18:11 | **kalil4456**: Christmas Pudding Pup | **Flower_OOC**: Fly-A-Pet Potion, Reindeer, Bunny Swirl ×3 |
+| 18:11 | **Mar_2os**: Fairy Bat Dragon (NFR) ×2, Peppermint Penguin (FR) | **FeetASoarusTheFallen**: Crow (FR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
