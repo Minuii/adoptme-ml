@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 09:01 UTC by the scrape workflow._
+_Updated 2026-12-04 09:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 09:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 90,210 | 2026-12-04T09:00 |
-| elve | 24 | 105,311 | 2026-12-04T09:01 |
+| amvgg | 24 | 90,638 | 2026-12-04T09:11 |
+| elve | 24 | 106,007 | 2026-12-04T09:10 |
 
-## AMVGG completed trades: 106,401 total
+## AMVGG completed trades: 106,426 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 1,188 |
+| 2026-12-04 | 1,213 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 09:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:00 | **azxpredxtorn**: Werewolf (R), Candicorn, Ride-A-Pet Potion | **rotpargamer**: Strawberry Shortcake Bat Dragon (FR) |
-| 09:00 | **Oliviangyy**: Goose (R), Snow Monkey (MFR), 2022 Birthday Cake, 2022 Birthday Cupcake Shoes, Dango Penguins, Wood Pigeon, Chocolate Dutch Guinea Pig, Fly-A-Pet Potion, Ride-A-Pet Potion | **fefepandapro**: Peppermint Penguin (NFR) |
-| 09:00 | **nikiph9w**: Fairy Bat Dragon (MFR), Nessie (MFR), Halo, Cherry-On-Top | **coocof6**: Strawberry Shortcake Bat Dragon (MFR) |
-| 09:00 | **FoodLoverz073**: Yule Log Dog | **Mukomi1888**: Ride-A-Pet Potion |
-| 09:00 | **milk_milkrd8**: Red Squirrel (NFR), Royal Corgi | **metelitsa1234**: Eco Natural Earth House |
-| 09:00 | **xxjohnjokexx**: Grim Dragon (FR) | **bisogoj**: Siamese Cat (FR) |
-| 09:00 | **abbcccom**: Jester Dragon (F), Alley Cat | **SanAndres404**: Strawberry Penguin |
-| 09:00 | **valor_6f4**: Alpaca (NR) ×2 | **blackycikobombom**: Cryptid (FR) ×2 |
-| 09:00 | **xiparo**: Pain au Chat ×18 | **Krevetka1057**: Fly-A-Pet Potion ×2 |
-| 09:00 | **itsme_zanana**: Crystal Egg ×5 | **ctblxs**: Gecko |
-| 09:00 | **Psychokiller204**: Fly-A-Pet Potion ×3 | **Ebanko_rblx**: Copycat, Solar Burst Mega Neon Paint |
-| 09:00 | **lkmsdfw**: Cow (FR), Fly-A-Pet Potion | **Itme_ving**: Crocodile (FR), Shark Puppy (FR), Munchkin Cat |
-| 09:00 | **Deamh_1**: Dragonfruit Fox (MFR), Tiny Wings ×2, Unicorn Horn ×2, Spring Bunny Feet, Pet Handler Pro Certificate | **Dinkarrt**: Cryptid (FR) |
-| 09:00 | **zavenhaym**: Hedgehog (FR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (R), Kangaroo (R) | **simpledimpl1931**: Crow (FR) |
-| 09:00 | **michaellynch2002**: Kiwi Kiwi ×4 | **ihavesomuchbestie**: Ride-A-Pet Potion ×2 |
+| 09:11 | **muhawrr**: Throwback Egg ×12 | **florzinha182007**: Choco Penguin |
+| 09:11 | **Xxsunflower_watherxX**: Hopbop (M), Chick | **Vikakelera**: Fly-A-Pet Potion |
+| 09:11 | **Heinora_L**: Dog (MR), Jacobin Pigeon (M) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 09:11 | **fashiongirl_2013**: Dango Penguins ×2, Diamond Griffin | **Ebanko_rblx**: Flash Weasel |
+| 09:11 | **PuhonaBeri**: Owl (FR) ×3, Evil Unicorn (FR) ×2 | **toypokemo8**: Bat Dragon (FR) |
+| 09:11 | **joeyharri12**: Arctic Reindeer (MFR) | **HopeIWinTheLottery**: Cow (FR) ×5, Parrot (FR), Turtle (FR) ×2, Blue Dog, Elf Hat, Pink Cat Ear Headphones |
+| 09:11 | **wowwow454545**: Candicorn (R) | **haerin_1024**: Copycat ×4 |
+| 09:11 | **Strict_Mysteryalt4**: Copycat ×2 | **HopeIWinTheLottery**: Munchkin Cat (FR) |
+| 09:11 | **xisaa_sr**: Unicorn ×4 | **AzamatR11**: Fly-A-Pet Potion ×2 |
+| 09:11 | **ToxicTwinzzzzz**: Santa Hat | **qlltm**: Strawberry Shortcake Bat Dragon Backpack, Tree Sasquatch (N), Ribbon Seal (M) |
+| 09:11 | **K_KLOPQ**: Bat Dragon (FR), Blue Dog (R), Ice Cream Cone Hat | **Elpepeexd2134**: Parrot (MFR) |
+| 09:11 | **xikell**: Fly-A-Pet Potion | **kourabies31415**: Winged Horse (FR), Clover Cow (R) |
+| 09:11 | **poly0950**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **escupirv**: Aussie Egg |
+| 09:11 | **RebornToPlayRoblox**: Pig (R) | **roksie12n**: Ride-A-Pet Potion ×10 |
+| 09:11 | **poly0950**: Ride-A-Pet Potion | **Joey10_tt**: Thinking Hat |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
