@@ -1,20 +1,20 @@
 # Collected data
 
-_Updated 2026-12-04 20:11 UTC by the scrape workflow._
+_Updated 2026-12-04 20:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 38 | 2026-11-11T1036Z | 2026-12-04T0215Z |
-| amvgg | 97 | 2026-11-11T1036Z | 2026-12-04T1915Z |
+| amvgg | 98 | 2026-11-11T1036Z | 2026-12-04T2016Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 129,240 | 2026-12-04T20:11 |
-| elve | 24 | 143,418 | 2026-12-04T20:11 |
+| amvgg | 24 | 129,474 | 2026-12-04T20:15 |
+| elve | 24 | 143,432 | 2026-12-04T20:15 |
 
 ## AMVGG completed trades: 108,946 total
 
