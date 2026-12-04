@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 15:31 UTC by the scrape workflow._
+_Updated 2026-12-04 15:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 15:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 110,898 | 2026-12-04T15:30 |
-| elve | 24 | 126,803 | 2026-12-04T15:31 |
+| amvgg | 24 | 111,619 | 2026-12-04T15:41 |
+| elve | 24 | 127,636 | 2026-12-04T15:40 |
 
-## AMVGG completed trades: 107,722 total
+## AMVGG completed trades: 107,748 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 2,509 |
+| 2026-12-04 | 2,535 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 15:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:30 | **polina_bombGirl**: Lion (FR) | **ithGrts_tt**: Munchkin Cat (FR), Fly-A-Pet Potion |
-| 15:30 | **dollie_vx**: Strawberry Shortcake Bat Dragon (MFR) | **4qbxania**: Bush Elephant (MFR), Unicorn Horn, Munchkin Cat (MFR), Ice Cream Cone Hat |
-| 15:30 | **is_Hector**: Pet Handler Pro Certificate, Unicorn (R) | **VvK1e**: Ride-A-Pet Potion ×3 |
-| 15:30 | **millka11111111**: Fly-A-Pet Potion ×5, Pet Handler Pro Certificate, Ride-A-Pet Potion ×12 | **lovelyenvelopesz**: Turtle (FR) |
-| 15:30 | **marchthenewest**: Frostbite Bear, Fly-A-Pet Potion | **0_0ship21**: Haetyphoon ×3 |
-| 15:30 | **deathhrosee**: Unicorn ×2 | **you35o**: Dango Penguins |
-| 15:30 | **thepootypooty**: Paint Sealer ×13 | **MHowlrock523**: Ride-A-Pet Potion |
-| 15:30 | **is_Hector**: Turtle (FR), Pig (R), Fly-A-Pet Potion, Pet Handler Pro Certificate ×2, Ride-A-Pet Potion | **melynagamer3**: Mini Pig (FR) |
-| 15:30 | **Sigmas_babygirl**: Munchkin Cat (R) | **raeshiia**: Tiny Wings |
-| 15:30 | **h3artsform3_Jul3s**: Panda (MFR), Spring Bunny Feet | **wx8zqxx**: Sushi Penguin (M) |
-| 15:30 | **adoptmel781**: Ride-A-Pet Potion | **lovealleycats**: Magic House Door |
-| 15:30 | **picucurt123456**: Dragonfruit Fox ×4 | **samuelcrak265**: Reindeer (FR), Fallow Deer (R) |
-| 15:30 | **Lillyjoanne123**: Ring-Tailed Lemur | **Itwillworkouttrust1**: Haetyphoon |
-| 15:30 | **wxhappy**: Pain au Chat ×5 | **kaow_1901**: Ride-A-Pet Potion |
-| 15:30 | **Fox_Amira1**: Ride-A-Pet Potion, Granny Wolf (N), Parakeet (N), 2026 Birthday Butterfly (N) | **Kyza_222222223**: Naga Dragon (FR) |
+| 15:36 | **meiikoraa**: Slimingo (N) | **Callme_Mary45**: Fly-A-Pet Potion |
+| 15:36 | **wowohaha17**: Ride-A-Pet Potion ×2 | **stworage**: Fly-A-Pet Potion, Hooray |
+| 15:36 | **Callme_Mary45**: Fly-A-Pet Potion | **GAV_6066**: Pupcicle (N) |
+| 15:36 | **niceplayeruwu**: Ride-A-Pet Potion | **CEMEH_HOCKOB**: Hare Box |
+| 15:36 | **niceplayeruwu**: Ride-A-Pet Potion | **CEMEH_HOCKOB**: Hare Box |
+| 15:36 | **Ems090311**: Fly-A-Pet Potion ×2 | **yujikinn**: Lava Wolf (R), Kiwi Kiwi |
+| 15:36 | **NVMLAURAU**: Cow (MFR), Giant Panda (R), Glormy Hound (MFR), Glormy Leo (MFR), Cabbit (NFR), Lamb (MFR) | **Cinzsins**: Giant Panda (NFR) |
+| 15:36 | **Kipko_52**: Pet Handler Pro Certificate ×4, Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **Larryy7890**: Rain Cloud Hat |
+| 15:36 | **VibingMelly**: Frost Unicorn (NFR), Chocolate Chip Bat Dragon (NFR), Mini Pig (R), Ice Cream Cone Hat | **Oliver20717**: Frost Dragon (FR), Cat |
+| 15:36 | **Kety222222222**: Munchkin Cat (NR), Fly-A-Pet Potion | **murdered_girl100**: Chocolate Chip Bat Dragon (FR) |
+| 15:36 | **diss0c1at1on**: Kangaroo (FR), Unicorn, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×11 | **Vitek_228666**: Cow (FR) |
+| 15:36 | **Vitek_228666**: Turtle | **ponchikshark9**: Candyfloss Chick (R), Ride-A-Pet Potion ×3 |
+| 15:36 | **Bluetikto_k**: Ram (MFR) | **AdoptMe_tillowl**: Owlbear (NFR) |
+| 15:36 | **syavcas**: Pine Marten ×3, Momma Moose, Pomeranian ×2, Eggnog Hare | **Fylaure**: Ride-A-Pet Potion |
+| 15:36 | **muniradypa**: Halloween White Skeleton Dog ×4 | **bloomysweetea**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
