@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-04 16:11 UTC by the scrape workflow._
+_Updated 2026-12-04 16:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 38 | 2026-11-11T1036Z | 2026-12-04T0215Z |
-| amvgg | 94 | 2026-11-11T1036Z | 2026-12-04T1515Z |
+| amvgg | 95 | 2026-11-11T1036Z | 2026-12-04T1615Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 113,651 | 2026-12-04T16:11 |
-| elve | 24 | 129,380 | 2026-12-04T16:10 |
+| amvgg | 24 | 113,984 | 2026-12-04T16:15 |
+| elve | 24 | 129,396 | 2026-12-04T16:15 |
 
-## AMVGG completed trades: 107,916 total
+## AMVGG completed trades: 107,919 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 2,703 |
+| 2026-12-04 | 2,706 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,6 +39,9 @@ _Updated 2026-12-04 16:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 16:15 | **arwatiso**: Snow Owl, Pain au Chat ×2 | **savvi027**: Ride-A-Pet Potion |
+| 16:15 | **kica55**: Skelicorn (M), Ancient Dragon, Purrowl, Grinmoire (N), Mahi Mahi (N), Parakeet (N) | **waruKosh**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 16:15 | **Anelchik_i**: Turtle (FR), Jester Dragon (FR), Fly-A-Pet Potion ×3 | **getsdar**: Cow (FR) |
 | 16:11 | **MOR_COVUSHA**: Squid, Fly-A-Pet Potion | **GAV_6066**: Dragonfruit Fox (R) |
 | 16:11 | **Vica10_Amie**: Pupcicle ×4 | **Lunaknagg**: Solaris |
 | 16:11 | **Hxnnah_zahra**: Unicorn (NR) | **natsskq**: Jester Dragon |
@@ -51,9 +54,6 @@ _Updated 2026-12-04 16:11 UTC by the scrape workflow._
 | 16:11 | **ba1zhanovaa**: Ride-A-Pet Potion, Ginger Cat, Paint Sealer | **estrella_atziri**: Sushi Penguin (R) |
 | 16:11 | **Liza10kis**: Candicorn (FR), Candicorn | **nikita_dobryachok**: Cow |
 | 16:11 | **vextvz**: Rose Quartz Glow Mega Neon Paint, Retired Egg ×5 | **Catapula594**: Blue Boohoo Mega Neon Paint |
-| 16:11 | **Flyffycowboy**: Haetyphoon (MFR), Panda (R), Unicorn ×2 | **idontknowman981**: Christmas Pudding Pup (MFR), Chihuahua (MR), Harp Seal (MFR) |
-| 16:11 | **ArdaEOYT**: Crow (NFR), Kangaroo (NFR) | **iigr1z2ly**: Peppermint Penguin (MFR) |
-| 16:11 | **vladmir175**: German Shepherd (NR), Groundhog, Dragonfruit Fox, Aussie Egg, Cuddly Candle (FR), Australian Kelpie (F) | **dsusdsa_9**: Christmas Pudding Pup (NR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
