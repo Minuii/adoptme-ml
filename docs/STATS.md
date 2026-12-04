@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 23:26 UTC by the scrape workflow._
+_Updated 2026-12-04 23:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 23:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 139,301 | 2026-12-04T23:25 |
-| elve | 24 | 154,210 | 2026-12-04T23:25 |
+| amvgg | 24 | 139,512 | 2026-12-04T23:30 |
+| elve | 24 | 154,249 | 2026-12-04T23:31 |
 
-## AMVGG completed trades: 109,701 total
+## AMVGG completed trades: 109,713 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 4,488 |
+| 2026-12-04 | 4,500 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 23:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:30 | **Aeonne1380**: Evil Unicorn (NFR), Strawberry Shortcake Bat Dragon (NFR) | **21kStock**: Frost Dragon (FR) |
+| 23:30 | **Reinkoshix**: Ride-A-Pet Potion ×10, Fly-A-Pet Potion | **lockefoo**: Goth Shoes, Spring Bunny Nose ×2, Butter Knife, Magic House Door, Bat Backpack, Flower Beret, Corndog Mustache, White Chef Hat, Pain au Chat |
+| 23:30 | **hdhvdyjx**: Unicorn | **evilchu666**: Sushi Penguin |
+| 23:30 | **Yasaas13**: Ride-A-Pet Potion ×2 | **Taehyung_1983**: Spring Bunny Nose |
+| 23:30 | **madz_a07**: Cabbit (FR), Rainbow Maker | **sleepy_s0ren**: Cabbit (NFR) |
+| 23:30 | **alipolinax**: Banana Car, Yellow Taxi Cab, Snowmobile | **12emanuel07**: Ride-A-Pet Potion |
+| 23:30 | **kofiok_sweet**: Cow (R) | **AdisekPiv**: Border Collie, Cupid Dragon (FR), Caelum Cervi (FR), Ride-A-Pet Potion ×4, Dire Wolf (M) |
+| 23:30 | **DidIJustMakeThisAcc**: Kraken, Skelicorn ×2, Fennec Fox (N) ×3, Tree Frog (N), Purrowl, Mahi Mahi (N) ×2 | **Tuuu_Madreee2**: Ride-A-Pet Potion |
+| 23:30 | **nabozari112**: Kangaroo (R) | **signature0500**: Fly-A-Pet Potion ×9 |
+| 23:30 | **Drxg0n_Slxsh**: Candicorn (NFR), Ice Cream Cone Hat | **rei_victimX**: Goose, 2022 Birthday Confetti Cannon |
+| 23:30 | **hs3231**: Chihuahua ×4, Mushroom Friend, Ladybug, Hero Mask, Duck Floatie, Back Taco | **nwksuv**: Fly-A-Pet Potion |
+| 23:30 | **marrento070i**: Kangaroo (FR), Kangaroo (R) | **mm2pokypka**: Strawberry Shortcake Bat Dragon (FR) |
 | 23:25 | **rose_eunchae2**: Strawberry Shortcake Bat Dragon (FR) | **NotSweatyOnion**: Haetyphoon ×6 |
 | 23:25 | **NOTyELL1S**: Parrot (FR), Candicorn (R) | **snwopii**: Balloon Unicorn (FR) |
 | 23:25 | **nabozari112**: Kangaroo (FR) | **anihao17**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
-| 23:25 | **waruKosh**: Ride-A-Pet Potion ×6 | **3mm1_Cat**: Dragonfruit Fox ×3 |
-| 23:25 | **escupirv**: Hot Doggo, Dragonfruit Fox ×4, Ride-A-Pet Potion | **preppygurl_787**: Dragonfruit Fox (MFR) |
-| 23:25 | **no_name12345654321**: Mini Pig (FR), Pig (FR), Jellyfish | **Max_C0r3**: Peppermint Penguin (FR), Flamingo (FR), Cupid Dragon (R), Ride-A-Pet Potion |
-| 23:25 | **higuysitskobe**: Silverback Gorilla (MFR), Turtle (MFR) ×2 | **Fire_fly8870**: Chocolate Chip Bat Dragon (MFR) |
-| 23:25 | **PH_HYPER**: Cryptid (FR), Goose (FR), Werewolf, Albino Gorilla (NR), Ice Cream Cone Hat, Fly-A-Pet Potion ×2 | **Hikonik**: Balloon Unicorn (FR) |
-| 23:25 | **trecnor**: Grim Dragon, Gaelic Fae (R) | **Linci182**: Flamingo (FR), Business Monkey (N) |
-| 23:25 | **Aliomo4051**: Haetyphoon ×9, Classic Trade Stand | **jalchipapa_4AkT**: Arctic Reindeer |
-| 23:25 | **Milka_Milk87**: Cow (FR), Turtle (FR), Dango Penguins ×3, Fly-A-Pet Potion | **Ryko_RT**: Dalmatian (FR) |
-| 23:25 | **abbhjsxjnsijs**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **yusufcanadac7**: Frost Fury (R) |
-| 23:25 | **Boypizza132**: Munchkin Cat, Pig, Frost Unicorn (R) | **Pvnk_0x**: Cow (FR) |
-| 23:25 | **daanz2**: Fly-A-Pet Potion ×3 | **hs3231**: Cotton Candy Hat, Puppeteer Hand, Puddleducks Hood, Culinary Wizard Hat, Elf Hat, Gold Fairy Crown, Glider, Amethyst Skies Mega Neon Paint, Dance Arcade Stand, Cotton Candy Stand, Classic Trade Stand |
-| 23:25 | **XxOmgItsFrankie**: Balloon Unicorn (FR), Peppermint Penguin | **JasperCJ161**: Frost Unicorn (MFR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
