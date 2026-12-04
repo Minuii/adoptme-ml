@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-04 17:11 UTC by the scrape workflow._
+_Updated 2026-12-04 17:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 38 | 2026-11-11T1036Z | 2026-12-04T0215Z |
-| amvgg | 95 | 2026-11-11T1036Z | 2026-12-04T1615Z |
+| amvgg | 96 | 2026-11-11T1036Z | 2026-12-04T1716Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 117,775 | 2026-12-04T17:11 |
-| elve | 24 | 132,908 | 2026-12-04T17:11 |
+| amvgg | 24 | 118,052 | 2026-12-04T17:15 |
+| elve | 24 | 132,930 | 2026-12-04T17:15 |
 
-## AMVGG completed trades: 108,176 total
+## AMVGG completed trades: 108,180 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 2,963 |
+| 2026-12-04 | 2,967 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,6 +39,10 @@ _Updated 2026-12-04 17:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 17:15 | **hygra0**: Siamese Cat (FR) | **thhtnnv**: Fairy Bat Dragon (FR) |
+| 17:15 | **Its_marmeladka0003**: Jacobin Pigeon (M) ×2 | **Tenshi_Neeshi**: Ride-A-Pet Potion |
+| 17:15 | **ilovecatz_334**: Dragonfruit Fox | **Lotusnaceae**: Snow Monkey |
+| 17:15 | **oda_dozaa037**: Turtle (FR) | **lynaaa12067**: Sugar Glider (R) |
 | 17:11 | **SkaterPlayzQueen2016**: Mini Pig (FR), Peppermint Penguin, Alpaca (R), Frost Unicorn (FR), Kangaroo (FR), Kangaroo (R), Many Mackerel (R) | **jdjcnfjdjxfjfjxjcj**: Parrot (FR) |
 | 17:11 | **Honeymochi_oo**: Flaming Fox (MFR), Kangaroo (NFR), Cabbit (R), Vanilla Penguin (MFR) | **Shadx_1553**: Candicorn (MFR) |
 | 17:11 | **AMOANICOLE78**: Candicorn | **Phonichan1**: Tilcayo |
@@ -50,10 +54,6 @@ _Updated 2026-12-04 17:11 UTC by the scrape workflow._
 | 17:11 | **lkmsdfw**: Goose (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **6arixia**: Cow (FR), Cabbit (FR), Sugar Glider (FR) |
 | 17:11 | **xRenyyi**: Elf Hat | **lol_662720**: Pet Handler Pro Certificate |
 | 17:11 | **Alphaaaa_12**: Arctic Fox (NFR), Frost Unicorn (FR) | **Agnesa_hamster1**: Strawberry Shortcake Bat Dragon (FR), Arctic Fox |
-| 17:11 | **lQw0kss**: Chihuahua ×8 | **11Bysinka11**: Chipmunk (N), Eggnog Dog |
-| 17:11 | **rei_victimX**: Hooray, Count Slothula | **Delyanee**: Chocolate Chip Bat Dragon Backpack |
-| 17:11 | **jdjcnfjdjxfjfjxjcj**: Kangaroo (FR), Kangaroo (R) | **FiresMiress**: Cow (FR) |
-| 17:11 | **rainthatxx**: Cow (FR), Turtle (FR), Majestic Pony (MFR) | **FiresMiress**: Evil Unicorn (FR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
