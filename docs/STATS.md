@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 07:11 UTC by the scrape workflow._
+_Updated 2026-12-04 07:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 07:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 85,742 | 2026-12-04T07:11 |
-| elve | 24 | 99,977 | 2026-12-04T07:10 |
+| amvgg | 24 | 85,948 | 2026-12-04T07:15 |
+| elve | 24 | 99,996 | 2026-12-04T07:15 |
 
-## AMVGG completed trades: 106,130 total
+## AMVGG completed trades: 106,155 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 917 |
+| 2026-12-04 | 942 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 07:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:00 | **Inganta07**: Dragonfruit Fox | **lisathefunnypig**: Aestus |
-| 07:00 | **Marvinski023**: Strawberry Shortcake Bat Dragon (FR), Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (FR), Munchkin Cat (NFR) | **erorr1277**: Balloon Unicorn (FR) |
-| 07:00 | **camiilita_7w7**: Tri-horned Treehopper, Pupcicle | **abby_43219**: Tortuga de la Isla (R) |
-| 07:00 | **xezviii**: Strawberry Tortle (MFR) | **sparklepepper5**: Strawberry Tortle ×15, Strawberry Tortle (FR) |
-| 07:00 | **erorr1277**: Crocodile (R) | **qkrbed**: Snow Monkey (NFR), Fly-A-Pet Potion |
-| 07:00 | **looperhole2**: Orchid Butterfly (R), Harp Seal (MFR) | **TANSKlN**: Cryptid (FR) |
-| 07:00 | **Vannesa45123**: Stray Cat Dragon (M) | **tokiplayz_omila**: Ride-A-Pet Potion ×2, Quokka |
-| 07:00 | **SanzHarua**: Micro Car, Rubber Ducky | **Teddy1456gamer**: Gummy Biplane |
-| 07:00 | **Whit3_Man52**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion | **TAG0HI**: Tilcayo |
-| 07:00 | **daizzy009**: Chimera (N) | **Yumi_Rose8**: Ride-A-Pet Potion ×2 |
-| 07:00 | **irishka6677**: Burger Boots, Liger, Coyote, Galaxy Explorer Helmet | **Aurorahn**: Angus Calf (M) |
-| 07:00 | **sanihka42**: Ride-A-Pet Potion | **BravePanda4432**: Crystal Egg ×18 |
-| 07:00 | **flower_1851**: Fairy Bat Dragon (R) | **Janzirra**: Turtle (R) |
-| 07:00 | **hoschakaI**: African Wild Dog (NFR), Haetae (NFR), Blazing Lion (NFR), Cryptid (FR), Cow (NFR), Parrot (FR), Owl (FR) | **ALTACCOUNT1333475**: Bat Dragon (NFR) |
-| 07:00 | **pinky_96702**: Shrew (MFR), Scarebear (MFR) | **Janzirra**: Vampire Dragon (MFR) |
+| 07:15 | **Rosamelposte**: Christmas Pudding Pup (R), Cow (R), Goose (R) | **rinochka_rebekka**: Hedgehog (R) |
+| 07:15 | **bolzani001111**: Haetyphoon ×9 | **hjhjfjfjfy**: Chocolate Chip Bat Dragon (FR) |
+| 07:15 | **adoptrade12**: Lion (R) | **Veronika_ppphc**: Fly-A-Pet Potion ×7 |
+| 07:15 | **Yumi_Rose8**: Fly-A-Pet Potion ×2 | **Thresh_1234**: Lava Dragon (FR) |
+| 07:15 | **lkmsdfw**: Cow (FR), Fly-A-Pet Potion | **gag_gaag**: Arctic Fox (FR), Crocodile (R), Lion (R) |
+| 07:15 | **sydwun_quang**: Parrot (NFR) | **10kx_xk10**: Parrot (FR) ×2 |
+| 07:15 | **wx8zqxx**: Cow (R) | **Magic_1234nya**: Dragonfruit Fox (NR), Dragonfruit Fox (N), Kookaburra (NFR), Chihuahua ×4, Drake, Chick |
+| 07:15 | **noyneim_Robloxca**: Phoenix (NR), Prismatic Butterfly (NR) | **AutoTradeCommission**: Fly-A-Pet Potion ×6 |
+| 07:15 | **Smoothiecookie1234**: Balloon Unicorn (MFR), Candicorn (N), Goose (FR), 2022 Birthday Party Hat, 2022 Birthday Party Horn | **myuserisen1ove**: Bat Dragon (NFR) |
+| 07:15 | **syifathe_cute**: Ginger Cat (MR), Pupcake (MR) | **iitrixieqts**: Burger Bear (MR) |
+| 07:15 | **Lynn_LostHerMainAcc**: Strawberry Shortcake Bat Dragon (FR), Golden Jaguar (M), Ride-A-Pet Potion | **Joey10_tt**: Dragonfruit Fox (MFR) |
+| 07:15 | **Keirywkzxn**: Cow (MFR), Harp Seal (MFR), Sushi Penguin (M), Dango Penguins (M), Ballet Swan (N), S'mores Raccoon (MR), 2022 Birthday Party Hat, 2022 Birthday Party Horn | **Qliteuuy**: Strawberry Tortle (M) |
+| 07:15 | **PARAZITKA14888**: Retired Egg ×12 | **V4mpviix**: Chameleon |
+| 07:15 | **maliah798**: Ride-A-Pet Potion ×4, Walrus Box, Halloween Chick Box | **carenjell1**: Haetyphoon |
+| 07:15 | **CAXAPOK_1122332**: Turtle (FR) | **Fracti0us**: 2022 Birthday Party Hat |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
