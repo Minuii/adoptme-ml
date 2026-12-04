@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 08:31 UTC by the scrape workflow._
+_Updated 2026-12-04 08:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 08:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 89,062 | 2026-12-04T08:30 |
-| elve | 24 | 103,848 | 2026-12-04T08:31 |
+| amvgg | 24 | 89,430 | 2026-12-04T08:40 |
+| elve | 24 | 104,461 | 2026-12-04T08:40 |
 
-## AMVGG completed trades: 106,344 total
+## AMVGG completed trades: 106,363 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 1,131 |
+| 2026-12-04 | 1,150 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 08:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:30 | **loiol1004**: Bullfrog (N), Bullfrog, Sandfish ×5, Urchin ×2, Tasmanian Tiger ×2, Wolpertinger ×3, Walrus ×3, Sunflower Friend | **Funny_Olia12**: Ride-A-Pet Potion |
-| 08:30 | **Inganta07**: Dragonfruit Fox | **StfvNat**: Capybara ×2 |
-| 08:30 | **ohinam**: Cow (FR) | **NastyaMillkk**: Fly-A-Pet Potion ×18 |
-| 08:30 | **bhiibhv**: Fly-A-Pet Potion | **LovingZayn23**: Ride-A-Pet Potion ×2 |
-| 08:30 | **kus_mawwe**: Ice Cream Hermit Crab, Count Slothula, 2D Kitty | **CONWAR108**: Ram |
-| 08:30 | **Thomatheus12**: Influencer Gibbon, Kiwi Kiwi, Criosphinx | **batton0955**: Ride-A-Pet Potion ×2 |
-| 08:30 | **artem_rbz18**: Fly-A-Pet Potion ×15, Ride-A-Pet Potion ×3 | **Hinibi1**: Alpaca (FR) |
-| 08:30 | **Gabriel100li**: Frost Dragon (FR), Evil Unicorn (NFR), Candicorn | **plasfreerb**: Frost Dragon (NFR) |
-| 08:30 | **meibel_psycho**: Christmas Egg, Elephant (R), Fly-A-Pet Potion ×2 | **Amvgg_2357**: Turtle (FR), Kangaroo (FR) |
-| 08:30 | **foovva**: Kangaroo (FR) | **TulipPetal_1**: Fly-A-Pet Potion ×9 |
-| 08:30 | **SOAPpenup_2025**: Chocolate Dutch Guinea Pig (MFR), Cake Friend (M), Burger Bear (MR), Leopard Cat (MR), Maine Coon (M) | **haerin_1024**: Jester Dragon (MFR) |
-| 08:30 | **BravePanda4432**: Crystal Egg ×17 | **xaoichaanx**: Ride-A-Pet Potion |
-| 08:30 | **Ilovdsonics**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **llkkiop12345**: Cow (FR) |
-| 08:30 | **maxioro_135**: Cryptid (FR), Mermicorn, Praying Mantis | **Iriziko**: Mini Pig (FR), Hot Doggo, Goose (R), Sugar Glider (FR) |
-| 08:30 | **kisa_alisa038**: Strawberry Shortcake Bat Dragon (FR), Fairy Bat Dragon (FR), Pig (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **human4691236**: Hedgehog (FR) |
+| 08:40 | **Gavrysha_2011**: Ride-A-Pet Potion ×2 | **Callme_Mary45**: Fly-A-Pet Potion |
+| 08:40 | **huyichan9130**: Budgie Witch ×3 | **XianYunLove**: Muskrat ×2 |
+| 08:40 | **loiol1004**: Tawny Frogmouth (N), Therapy Dog (N), Angler Fish ×2, Banded Palm Civet ×3, Borhyaena Gigantica ×4, Chickatrice ×2, Dolphin ×2, Fossa, Rock Pigeon ×2 | **EJ_vbz**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 08:40 | **loiol1004**: Blue Butterfly, Bluebottle Fly, Coyote ×6, Flying Fish, Ground Sloth, Garden Snake ×2, Liger, Hopbop ×5 | **EJ_vbz**: Fly-A-Pet Potion |
+| 08:36 | **The_Mery24**: 2D Kitty, Fairytale Egg ×6 | **ProGleb15**: Ride-A-Pet Potion |
+| 08:36 | **sleepy_s0ren**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×5, Queen Bee (NFR), Copycat | **ProGleb15**: Kangaroo (NFR) |
+| 08:36 | **Lux0u**: Dango Penguins (MFR), Goose (R) | **human4691236**: Hedgehog (FR), Copycat |
+| 08:36 | **ReadyWest**: Fly-A-Pet Potion ×6 | **Ilovdsonics**: Ride-A-Pet Potion ×11 |
+| 08:36 | **Demon_alternacc**: Kangaroo (FR) | **NotSweatyOnion**: Flash Weasel ×4 |
+| 08:36 | **Deamh_1**: Mini Pig (R) | **bab0chkaaa**: Unicorn Horn ×2, Pink Instant Camera |
+| 08:36 | **Bebraroom4ik**: Munchkin Cat (NFR) | **artem_rbz18**: Pig (FR), Candicorn (FR), Fly-A-Pet Potion ×2 |
+| 08:36 | **Youdi_off**: Cow (R) | **VLADA_GAME10**: Fly-A-Pet Potion ×17 |
+| 08:36 | **RebornToPlayRoblox**: Dango Penguins (FR) | **sjkshwiei**: Ride-A-Pet Potion ×3 |
+| 08:36 | **L_person21**: Kangaroo (NR), Unicorn | **zpro_jumpeur**: Dango Penguins ×16 |
+| 08:36 | **cofe2_rbx**: General Sheepdog (N), Golden King Penguin, Glormy Dolphin, Dimension Drifter | **love151444**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
