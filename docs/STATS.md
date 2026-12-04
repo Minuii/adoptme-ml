@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 08:11 UTC by the scrape workflow._
+_Updated 2026-12-04 08:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 08:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 88,272 | 2026-12-04T08:11 |
-| elve | 24 | 103,020 | 2026-12-04T08:10 |
+| amvgg | 24 | 88,457 | 2026-12-04T08:15 |
+| elve | 24 | 103,038 | 2026-12-04T08:15 |
 
-## AMVGG completed trades: 106,289 total
+## AMVGG completed trades: 106,303 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 1,076 |
+| 2026-12-04 | 1,090 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 08:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:15 | **addmysecondaccount**: Ride-A-Pet Potion | **smooike**: Crystal Egg ×18 |
+| 08:15 | **gyrex111**: Cabbit (FR) | **Ananananmeme**: Aussie Egg ×6 |
+| 08:15 | **Anxbetwen**: Dragonfruit Fox ×2 | **002Jayy**: Dango Penguins ×2 |
+| 08:15 | **sandraaxyx**: Sugar Glider (FR), Giant Anteater (R), 2D Kitty | **dollhomestead**: Strawberry Shortcake Bat Dragon (FR) |
+| 08:15 | **NotSweatyOnion**: Flash Weasel ×8 | **Demon_alternacc**: Cow (FR), Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 08:15 | **vvqGphcQ01wDXV**: Dragonfruit Fox ×18 | **dadjio6alt**: Pet Handler Pro Certificate ×18 |
+| 08:15 | **eeliasxcx**: Pain au Chat ×4 | **CCAikihiro**: Ride-A-Pet Potion |
+| 08:15 | **alina39482**: Pet Handler Pro Certificate | **azxpredxtorn**: Dire Wolf (M) |
+| 08:15 | **ohinam**: Hot Doggo (FR) | **flower_1851**: Fly-A-Pet Potion ×18 |
+| 08:15 | **hdudfnfi**: Fly-A-Pet Potion | **azxpredxtorn**: Dire Wolf (M) |
+| 08:15 | **azxpredxtorn**: Alley Cat (NR), Flaming Fox (NR), Ice Cream Cone Hat, Zombie Buffalo, Owlbear | **mxrgan66**: Strawberry Shortcake Bat Dragon (FR) |
+| 08:15 | **Rital_qwqm**: Alley Cat (NFR), Husky (NFR), Spring Bunny Nose, Strawberry Clip | **mxrgan66**: Honey Badger (NFR) |
+| 08:15 | **f11wersit**: Happy Duckling (MFR) | **o2iXD_two**: Ride-A-Pet Potion ×10 |
+| 08:15 | **ohinam**: Cabbit (FR) | **AgaT_Wayy**: Fly-A-Pet Potion ×16 |
 | 08:11 | **hi8186571**: Mochi Meow ×5 | **Nayvna_n**: Ride-A-Pet Potion |
-| 08:11 | **Almaz_Creamy**: Dragonfruit Fox ×3 | **chlo333_alt**: Matcha Cat |
-| 08:11 | **DreamWalker_47**: Jellyfish (R) | **Almaz_Creamy**: Matcha Cat, Red Dutch Guinea Pig |
-| 08:11 | **milkshake2_024**: Picnic Basket, Puppeteer Hand | **GamingKgirl**: Shadow Rider |
-| 08:11 | **KyraPidgorn**: Hedgehog (FR) | **U_sulla**: Cow (NFR) |
-| 08:11 | **Mskaelaniii**: Turtle (NFR), Dango Penguins (MR), Kangaroo (FR) | **dw4rkz**: Unicorn Horn ×2, Rain Cloud Hat, Tiny Wings, Ice Cream Cone Hat, Cherry Blossom Hang Glider, Spring Bunny Hood ×3, Unicorn Backpack, Spring Bunny Nose ×2, Spring Bunny Feet, Red Dutch Guinea Pig |
-| 08:11 | **dogieburn**: Ride-A-Pet Potion | **Baddiebadussey**: Manta Ray (N) |
-| 08:11 | **L_person21**: Fairy Bat Dragon (FR) | **jtdyc13**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion |
-| 08:11 | **vilenaplatonova**: Fly-A-Pet Potion | **xiparo**: Chihuahua ×7 |
-| 08:06 | **bunniegifs_x**: Bush Elephant (FR) | **k1tt3n_mp4**: Unicorn (MFR), Spring Bunny Feet, French Bulldog |
-| 08:06 | **human4691236**: Munchkin Cat (NFR), Snowball Pet (NR) | **uanaaaaa_6653**: Strawberry Shortcake Bat Dragon (FR) |
-| 08:06 | **ChezFX**: Pig (FR), Ride-A-Pet Potion | **hi8186571**: Jellyfish (FR) |
-| 08:06 | **beatsvic**: Hare (MFR), Llama (MFR), Rain Cloud Hat | **RBstela**: Haetyphoon (MFR) |
-| 08:06 | **gidrent**: Woolly Mammoth, Bat, Chocolate Labrador (N), Stegosaurus, Ground Sloth, Tasmanian Tiger, Persian Cat, Pomeranian, Garden Snake, Crimson Cape, Granny Wolf (N), Ladybug, Swordfish, Orca | **xikell**: Ride-A-Pet Potion |
-| 08:06 | **adoptmegolden93**: Cryptid (FR) | **1lydanielcaesar**: Strawberry Shortcake Bat Dragon (FR) ×3 |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
