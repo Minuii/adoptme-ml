@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 22:46 UTC by the scrape workflow._
+_Updated 2026-12-04 22:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 22:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 137,577 | 2026-12-04T22:45 |
-| elve | 24 | 151,672 | 2026-12-04T22:46 |
+| amvgg | 24 | 138,039 | 2026-12-04T22:55 |
+| elve | 24 | 152,493 | 2026-12-04T22:55 |
 
-## AMVGG completed trades: 109,584 total
+## AMVGG completed trades: 109,616 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 4,371 |
+| 2026-12-04 | 4,403 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 22:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:45 | **nothingtossbd367**: Puffin, Gemstone Egg, Chef Hat, Husky | **Noragamix11**: Ice Wolf, Shiver Wolf, Silly Duck, Sushi Penguin, Onza (M), Coyote (N) |
-| 22:45 | **lildaminii**: Hedgehog (NFR) | **Wregannn**: Strawberry Tortle ×12 |
-| 22:45 | **sorrwed**: Fairy Bat Dragon (FR) | **UNLIMITET01**: 2022 Birthday Cake |
-| 22:45 | **1qeers**: Dango Penguins (MFR), Fly-A-Pet Potion | **UltraSwiftbunnyboyTV**: Elephant (NFR) |
-| 22:45 | **Maybeimnotbig**: Tuxedo Cat (MR) | **irisjgh6**: Candicorn (R) |
-| 22:45 | **ll2Sc**: Arctic Fox (FR), Arctic Fox, Emperor Gorilla (FR), Sea Slug, Lava Wolf ×4 | **anyway_097**: Crocodile (NFR) |
-| 22:45 | **AKI10PLAY**: Tilcayo, Frost Fury (FR) | **MasaKo_disc**: Turtle |
-| 22:45 | **souIeaterxx**: Phantom Dragon | **diiv_iine**: Count Slothula ×10 |
-| 22:45 | **iiSadMango**: Elephant (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **alwjd57423**: Siamese Cat (FR) |
-| 22:45 | **nikysha009**: Ride-A-Pet Potion ×3 | **elproXD_7v7**: Pain au Chat ×12 |
-| 22:45 | **heavilydream**: Crystal Egg ×9 | **kristiano12345_1**: Gemstone Egg |
-| 22:45 | **itz_dancer5496**: Ballet Swan (MFR), Dango Penguins (MFR), Albino Monkey (FR) | **dxmpleseonho**: Siamese Cat (MFR) |
-| 22:45 | **Moqqiz**: Ride-A-Pet Potion ×6 | **SAS7225**: Unicorn ×6 |
-| 22:41 | **iiiPinkyBlossomx**: Crystal Egg ×15 | **Nevaeh_sxfte**: Ride-A-Pet Potion |
-| 22:41 | **elproXD_7v7**: Pain au Chat ×18 | **VIKSOJI**: Ride-A-Pet Potion, Fly-A-Pet Potion ×2 |
+| 22:55 | **peachidrop**: Harp Seal (MFR), Great Pyrenees (MR) | **amvggalt1**: Husky (MR) |
+| 22:55 | **amalkay20**: African Wild Dog (FR), Cow (FR) | **sleepy_s0ren**: Balloon Unicorn (FR) |
+| 22:55 | **eom64060**: Cow (R), Pig (R) | **TANSKlN**: Giraffe Hat |
+| 22:51 | **is_Hector**: Angus Cow (M), Munchkin Cat (NR) | **msllorygirl2002**: Alpaca (R) |
+| 22:51 | **luis_juega5**: Toy Monkey (NFR) | **TibetanMotor5122**: Haetyphoon |
+| 22:51 | **XxTiaDaFarofaxX**: Ride-A-Pet Potion, Fly-A-Pet Potion ×8 | **luis_juega5**: Candicorn |
+| 22:51 | **VPOUY0231**: Peppermint Penguin (R), Turtle (FR), Pig (NR), Candicorn (FR), Elephant (FR), Fairy Bat Dragon (FR), Flamingo (R), Leopard Shark | **XSamxggX**: Crow (FR) |
+| 22:51 | **bolzani001111**: Haetyphoon ×14 | **RBstela**: Hedgehog (FR) |
+| 22:51 | **archie_290**: Chocolate Chip Bat Dragon Backpack, Strawberry Shortcake Bat Dragon Backpack, Spring Bunny Hood, Spring Bunny Nose | **Glockcode17**: Rain Cloud Hat |
+| 22:51 | **carolzinhac2009**: Catte (N) | **princess_pizzanice**: Ride-A-Pet Potion ×3 |
+| 22:51 | **Blueskii987**: Mole, Hopbop (N), 2021 Uplift Butterfly, Wren, Woolly Mammoth, Amber Butterfly, Skelebat, Maine Coon, Choco Penguin | **siotmin**: Catte |
+| 22:51 | **Masmfidoskak**: Ice Cream Truck | **12emanuel07**: Snowball Pet |
+| 22:51 | **hs3231**: Velocirooster | **princess_pizzanice**: Fly-A-Pet Potion ×2 |
+| 22:51 | **zensyah**: Ice Cream Cone Hat, Spring Bunny Hood, Ride-A-Pet Potion ×2 | **Xx6mentos9xX**: 2022 Birthday Party Horn |
+| 22:51 | **tearia_03**: Unicorn Horn, Tiny Wings | **Yasaas13**: Angel Wings |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
