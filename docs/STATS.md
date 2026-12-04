@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-04 18:11 UTC by the scrape workflow._
+_Updated 2026-12-04 18:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-04 18:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 24 | 121,580 | 2026-12-04T18:11 |
-| elve | 24 | 136,500 | 2026-12-04T18:10 |
+| amvgg | 24 | 121,899 | 2026-12-04T18:15 |
+| elve | 24 | 136,528 | 2026-12-04T18:15 |
 
-## AMVGG completed trades: 108,434 total
+## AMVGG completed trades: 108,458 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-04 | 3,221 |
+| 2026-12-04 | 3,245 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
 | 2026-12-01 | 4,236 |
@@ -39,21 +39,21 @@ _Updated 2026-12-04 18:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:11 | **C0PHYAK**: Pet Handler Pro Certificate ×9, Ride-A-Pet Potion ×9 | **xxppzziiff0033**: Sugar Glider (FR) |
-| 18:11 | **desirevic**: Ride-A-Pet Potion | **RiderDarkw5113**: Crystal Egg ×18 |
-| 18:11 | **artem_rbz18**: Love Bird (N) | **Mica6g3**: Ride-A-Pet Potion |
-| 18:11 | **MoronicKat_the7th**: Guardian Lion (R) | **BlackCatNuri**: Kelp Captain |
-| 18:11 | **lipton_milksh**: Yeti, Maine Coon, Thunderfisher ×6, Corgi ×2, Robot ×3, Parakeet ×5 | **Mnenormalno_0**: Fly-A-Pet Potion |
-| 18:11 | **roblox_user_4753536563**: Fly-A-Pet Potion | **Thresh_1234**: Dire Wolf (M) |
-| 18:11 | **Koshka_Alinka8**: Glormy Dolphin (MR) | **oh_eql**: Silly Duck (NR) |
-| 18:11 | **poke_balz**: Green Butterfly (NFR), Black Chow-Chow (MFR) | **Yourlocalbreadshore**: Green Butterfly (MFR) |
-| 18:11 | **rixen5353**: Nessie (R), Phoenix | **starla605**: Haetyphoon (FR) |
-| 18:11 | **1mpactOO**: Velocirooster, Amami Rabbit (N) ×2 | **mm2FORever374**: Amami Rabbit (M) |
-| 18:11 | **CloudAMs**: Crystal Egg ×18 | **ProTylerRr**: Ride-A-Pet Potion |
-| 18:11 | **idktobehonestkj**: Strawberry Shortcake Bat Dragon (FR) | **rixen5353**: Jekyll Hydra, Ride-A-Pet Potion |
-| 18:11 | **Itz_irchik2**: Fly-A-Pet Potion | **kotik_lapochka4**: Dango Penguins |
-| 18:11 | **kalil4456**: Christmas Pudding Pup | **Flower_OOC**: Fly-A-Pet Potion, Reindeer, Bunny Swirl ×3 |
-| 18:11 | **Mar_2os**: Fairy Bat Dragon (NFR) ×2, Peppermint Penguin (FR) | **FeetASoarusTheFallen**: Crow (FR) |
+| 18:15 | **CrosS3dz**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **poortorich231211**: Count Slothula (M) |
+| 18:15 | **0mimiberry**: Shark Puppy (R) | **SweetieStrawberryw**: Munchkin Cat (FR) |
+| 18:15 | **cherrymoon4441**: Icey Aura, Ice Cream Heels | **Xvostya14012008**: Fly-A-Pet Potion |
+| 18:15 | **Lacecov**: Aurora Fox (MFR), Latte Kitsune (MFR) | **Lem0n_org**: Haetae (FR) |
+| 18:15 | **bloomysweetea**: Fly-A-Pet Potion ×2 | **xiparo**: Happy Clam |
+| 18:15 | **XxNotbreaxX**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Rhino (NR), Hamster (NR), Pet Handler Pro Certificate, Kitty Biscuit, Deinonychus (M), Golden Griffin | **zheka_12311**: Elephant |
+| 18:15 | **TiffanytOffcial**: Haetyphoon ×16, Polar Bear (NFR), Dragonfruit Fox (NFR) | **kukisand_cream**: Haetyphoon (MFR) |
+| 18:15 | **ryoalaz**: Blue Cat Ear Headphones, Bat Backpack, Firey Aura, Pink Designer Backpack, Purple Heart Glasses, Chick Hat, Bear Hood | **akkumalt**: Ride-A-Pet Potion ×2 |
+| 18:15 | **JollyReindeerr**: Strawberry Shortcake Bat Dragon (FR) | **sanspyrusxd**: Sugar Glider (R), Sakura Spirit (FR), Dragonfruit Fox |
+| 18:15 | **KUTU_KET06**: Toucan (N), Granny Wolf (N), Orangutan (N), Pilot Gull (N), Budgie Witch (N), Caramelgeist (N), Kakapo (N), Oakee (N) ×3, Donkey (N) | **isabelleloures**: Ride-A-Pet Potion |
+| 18:15 | **elproXD_7v7**: Chihuahua ×16 | **varikela7**: Ride-A-Pet Potion ×4 |
+| 18:15 | **KUTU_KET06**: Peahen, Muskrat (R) | **varikela7**: Ride-A-Pet Potion |
+| 18:15 | **yeuksyrudtry56**: Strawberry Shortcake Bat Dragon (FR) | **botoxedbody**: Fly-A-Pet Potion ×18 |
+| 18:15 | **jeangot19**: Crystal Egg ×15 | **Daria_PON1**: Ride-A-Pet Potion |
+| 18:15 | **galaxy_moonster**: Ratatoskr (M), Tree Frog (M), Brachiosaurus (M) | **roblox_user_4753536563**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
