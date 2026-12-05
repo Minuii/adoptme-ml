@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 23:45 UTC by the scrape workflow._
+_Updated 2026-12-05 23:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 23:45 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 167,297 | 2026-12-05T23:45 |
+| elve | 25 | 168,323 | 2026-12-05T23:55 |
 
-## AMVGG completed trades: 116,000 total
+## AMVGG completed trades: 116,048 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 6,206 |
+| 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 23:45 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:40 | **yougoobalink**: Hot Doggo (MFR) | **Shadx_1553**: Arctic Reindeer (MFR), Rainbow Maker |
-| 23:40 | **iiLxonav**: Siamese Cat (MFR), Strawberry Shortcake Bat Dragon (FR) | **reserbadong2**: Parrot (FR) |
-| 23:40 | **miffysbread**: Tiny Wings, Propeller Hat, Ride-A-Pet Potion | **AD0RBSMARI**: Unicorn (MFR) |
-| 23:40 | **redlandrover110**: Wood Pigeon | **Elmasinsano_392**: Fly-A-Pet Potion |
-| 23:40 | **anrulesz**: Chihuahua | **eliixpups**: Toasty Red Panda |
-| 23:40 | **Bluetikto_k**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **XxxMila_xxx01**: Polar Bear (R) |
-| 23:40 | **Snajehehuwwu**: Cow (FR) | **we_WorstFan**: Turtle (R), Pig (R), Pet Handler Pro Certificate |
-| 23:40 | **Vixxiei**: Samoyed (MFR), River Otter (MFR), Little Lamb (MFR), Stygian Owl (MFR), Boohoo (M), Ratatoskr (M) | **IUwUHello_FriendUwUI**: Pig (FR) |
-| 23:40 | **4evxer**: Slime (MFR), Mule (MFR), Candyfloss Chick (FR) | **jajalovesya123**: Ring-Tailed Lemur (MFR) |
-| 23:40 | **n1ght_bvg**: Kitty Bat (R), Chihuahua ×2, Urban Egg | **Hell0_kitty7v7xd**: Dango Penguins |
-| 23:40 | **ANDTAG**: Dango Penguins (M) | **micaelakdkdn**: Strawberry Hatchlings, Momma Moose (M), Koi Carp (M), Glormy Leo (FR), Happy Duckling (MFR) |
-| 23:40 | **closestIovetoheaven**: Kitsune (FR), Sunglider | **Sasha_CAXAROK**: Rat (NFR) |
-| 23:40 | **Enzo_Gamer12367**: Tiny Wings | **Shibit0O**: Copycat (R), Copycat |
-| 23:40 | **Addmymainpls2332**: Tarsier (MFR), Albino Bat (MFR), Great Pyrenees (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **Lovescows100**: Flaming Fox (MFR) |
-| 23:40 | **Poppycatplays909**: Haetyphoon (MFR) | **Chuchubook19**: Strawberry Hatchlings (NFR) |
+| 23:55 | **Florxdream**: Aviator Hat | **Le_Mew0**: Ride-A-Pet Potion |
+| 23:55 | **marsel_bananov**: Albino Monkey (FR), Frost Fury (R) ×2 | **dollxx_zz**: Fairy Bat Dragon (FR) |
+| 23:55 | **bunniidollyy**: Fly-A-Pet Potion | **apriliyze**: Dango Penguins |
+| 23:55 | **realuseris_sh191125**: Lavender Dragon (MFR) | **fluffyunicorns_932**: Brown Bear (NFR), Binturong (MFR), Haetyphoon |
+| 23:55 | **Shadx_1553**: Balloon Unicorn | **ValikLapochka**: Shrew (MFR), Honey Badger (MFR) |
+| 23:55 | **Gigs194**: Strawberry Hatchlings | **GrindAccountOnly26**: Strawberry Tortle |
+| 23:55 | **Catlove6988**: Frost Dragon (FR), Cryptid (NFR), Alpaca (NFR), Cow (FR), Peppermint Penguin (FR), Strawberry Hatchlings ×7, 2022 Birthday Cupcake Shoes, Chocolate Dutch Guinea Pig | **drewsy234yolo**: Bat Dragon (FR) |
+| 23:55 | **klaudiakotki8**: Balloon Unicorn (FR) | **gabsotuff**: Aurora Fox (MFR), Flaming Fox (MFR), Candy Hare (MFR), Lynx (MFR) |
+| 23:55 | **Minoquen**: Unicorn (R) | **llkkiop12345**: Ride-A-Pet Potion |
+| 23:55 | **Hanae5558**: Strawberry Tortle | **bradlyiscool1234567**: Strawberry Hatchlings |
+| 23:55 | **belovez_21**: Moose Calf (NFR), Ice Cream Cone Hat, Fly-A-Pet Potion ×2, Harp Seal, Pupcicle | **magetearsx**: Harp Seal (MFR) |
+| 23:55 | **fleetokyo**: Peppermint Penguin (FR) ×2 | **AD0RBSMARI**: Unicorn Horn, 2022 Birthday Cupcake Shoes, Tiny Wings, Candicorn |
+| 23:55 | **valor_6f4**: Crystal Egg ×9, Reindeer Plush ×2, Paint Sealer ×3 | **f4iry_eqmaxy**: Ride-A-Pet Potion |
+| 23:55 | **Karina765317**: Ride-A-Pet Potion | **Solomia_en2**: Ezo Flying Squirrel ×2 |
+| 23:55 | **bunnyhopmadness**: Flaming Fox (MFR), Catte (MFR), Puffer Fish (MFR), Chef Gorilla (MFR), Spring Bunny Feet, Snow Monkey | **OmegaRider_D4**: Goat (MFR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
