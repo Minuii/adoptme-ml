@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 10:01 UTC by the scrape workflow._
+_Updated 2026-12-05 10:10 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 10:01 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 112,179 | 2026-12-05T10:01 |
+| elve | 25 | 112,997 | 2026-12-05T10:10 |
 
-## AMVGG completed trades: 111,466 total
+## AMVGG completed trades: 111,511 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 1,672 |
+| 2026-12-05 | 1,717 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 10:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:00 | **sorry0_04**: Lemonade Stand | **Queqnwo**: Love Letter |
-| 10:00 | **Sarancha899**: Snowball Pug (NR) | **Gnl_ll**: Fly-A-Pet Potion |
-| 10:00 | **plasfreerb**: Shadow Dragon (MFR), Shadow Dragon (NFR), Cow (FR) ×2 | **Masnbobasn**: Bat Dragon (NFR), Giraffe (NFR), Frost Dragon (MFR) |
-| 10:00 | **nastixx_voice**: Pig (FR), Nautilus (NFR), Ride-A-Pet Potion, Elasmosaurus | **Darkdemon_55555**: Crocodile (FR) |
-| 10:00 | **Imcute10088**: Hedgehog (FR) | **FHJGHNGMHMKNJ**: Cow (R), Cow |
-| 10:00 | **llminju**: Chocolate Dutch Guinea Pig, Caramelgeist | **TomatoKetchup1999**: German Shepherd |
-| 10:00 | **O30anna03O**: Hooray ×3, Garden Egg | **You_kwin666**: Ride-A-Pet Potion |
-| 10:00 | **jobebentot**: Fly-A-Pet Potion | **emi_xxq1**: Dragonfruit Fox |
-| 10:00 | **I_GIRL9112**: Tuxedo Cat | **diaryentrys**: Ride-A-Pet Potion |
-| 10:00 | **I_GIRL9112**: Chihuahua, Pupcake | **Caveenx**: Ride-A-Pet Potion |
-| 10:00 | **B282728**: Copycat (NR), Copycat (N) | **joonesfm55**: Strawberry Shortcake Bat Dragon (FR) |
-| 10:00 | **yanchik0067**: Candyfloss Chick (R), Fly-A-Pet Potion, Pet Handler Pro Certificate | **d3d3d89**: Pig (FR), Christmas Pudding Pup (FR), Lion Cub |
-| 10:00 | **morze68**: Giraffe (FR), Alley Cat (NFR), Moose Calf (FR), Copycat, Ride-A-Pet Potion | **traumabruises**: Frost Dragon (FR), Giant Panda (FR) |
-| 10:00 | **ImScared7690**: Siamese Cat (NFR) | **FxyyyyyQ**: Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR) |
-| 10:00 | **Katrinaisthebest4**: Evil Unicorn (FR) | **The_Mery24**: Kangaroo (NFR) ×2, Frostbite Bear, Irish Water Spaniel (FR), Dragonfruit Fox ×2, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 10:10 | **0XbluehuskyX0**: Kangaroo (FR) ×2 | **M7XX2007**: Aussie Egg ×7 |
+| 10:10 | **Elliot_3205**: Sakura Spirit (FR), Fly-A-Pet Potion ×2 | **dasha_1612008**: Cozy Cabin |
+| 10:10 | **Fox2Fi**: Turtle (FR) ×5, Mini Pig (NFR), Cow (FR) ×2, Peppermint Penguin (R), Alpaca (FR), Fairy Bat Dragon (FR) ×2, 2022 Birthday Cake, Silly Duck (NR), Kangaroo (FR), Cabbit (FR) ×2, Unicorn Horn | **akzoad**: Frost Dragon (FR) ×2 |
+| 10:10 | **rr11nSk**: Owlbear (R), Pink Cat Ear Headphones | **seek0300**: Rose Dragon (R), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 10:10 | **Lda280**: Skelicorn (R), Starfish (NR) | **AliceCat3129**: Ride-A-Pet Potion |
+| 10:10 | **Koshka_Alinka8**: 2021 Uplift Butterfly (MR) | **Over1_thdtopskzstan**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 10:10 | **WhinyBuny**: Arctic Fox (NFR) | **alinka_1248yiir**: 2022 Birthday Cake |
+| 10:10 | **Illitfofasbr2**: Fairy Bat Dragon (FR) | **elcob65**: Haetyphoon ×4 |
+| 10:10 | **Xyulo_ebanoe00**: Ride-A-Pet Potion ×2 | **7mlkcz**: Pet Handler Pro Certificate |
+| 10:10 | **raccoonybaloony**: Crystal Egg ×15 | **snuppiduppi123**: Ride-A-Pet Potion |
+| 10:10 | **rerey431**: Ride-A-Pet Potion, Chihuahua ×3, Rubber Ducky (N) | **XzMonolds**: Fly-A-Pet Potion |
+| 10:10 | **daxalikee2001**: Siamese Cat (FR) | **asi_kurdin2010**: Kangaroo (FR), Ride-A-Pet Potion ×4 |
+| 10:10 | **alipolinax**: Capuchin Monkey ×4, Kelp Raider ×3, Orange Betta Fish ×2, Poison Dart Frog ×2, Woodpecker ×2, Zombie Chick ×4 | **pinkysworn**: Ride-A-Pet Potion |
+| 10:10 | **ahi2316**: Peppermint Penguin (R), Ride-A-Pet Potion ×2, Catte, Fanghorn Tortoise | **kupah145**: Goose (R) |
+| 10:10 | **lockefoo**: Australian Kelpie, Bird of Paradise, Merhorse ×3, Narwhal, Nebula Snake ×2, Winter Fawn | **themudwizard**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
