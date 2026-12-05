@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 12:40 UTC by the scrape workflow._
+_Updated 2026-12-05 12:45 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 12:40 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 122,111 | 2026-12-05T12:40 |
+| elve | 25 | 122,182 | 2026-12-05T12:45 |
 
-## AMVGG completed trades: 112,151 total
+## AMVGG completed trades: 112,173 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 2,357 |
+| 2026-12-05 | 2,379 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 12:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:40 | **rwtncrpzs**: Capricorn (MFR), Puffer Fish (MFR) | **prittiEmEm**: Majestic Pony (MFR) |
-| 12:40 | **foovva**: Kangaroo (FR) | **leonbravlstars228**: Frost Fury (FR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
-| 12:40 | **foovva**: Kangaroo (FR) | **valya45667iy553445**: Frost Fury (FR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
-| 12:40 | **KIVALI_006**: Pancake Stack | **zznlix127**: Pupcicle (N), Violet Friend (M), Merry Mistletroll |
-| 12:40 | **cute_123hellyeah**: Werewolf (FR) | **Katya_1922**: Kangaroo |
-| 12:40 | **Bamboleylo2026**: Dancing Dragon (R), Rainbow Dragon (F) | **Over1_thdtopskzstan**: Fly-A-Pet Potion ×3 |
-| 12:40 | **diss0c1at1on**: Red Panda (N) ×4, Thunderfisher, Zebra ×4, Admin Abuse Egg ×2 | **Stopan820**: Ride-A-Pet Potion |
-| 12:40 | **cutesydals**: Fly-A-Pet Potion | **haerin_1024**: Pain au Chat ×7 |
-| 12:40 | **CME123TAHKA**: Purrowl ×12 | **Mnenormalno_0**: Ride-A-Pet Potion |
-| 12:40 | **Kayterise**: Copycat (R), Meerkat (R), Coyote (M), Bakeneko (M), Count Slothula (N), Golden Hamster (N) | **kittykyo77**: Tiny Wings |
-| 12:40 | **Legendaryyyloversss**: Silverback Gorilla, Jester Dragon, Unicorn (N), Frost Fury (R), Hooray | **yRafah_Bloxinha**: Kangaroo (FR) |
-| 12:40 | **KatsuTatsuya**: Candicorn (R), Crocodile (R), Platypus (FR), Fly-A-Pet Potion | **Yiju0225**: Cow (FR) |
-| 12:40 | **Vika4ka20q**: Crystal Egg ×9 | **Dizzzzzyyyyy_0**: Cherub Chipmunk (M) |
-| 12:40 | **Nasty_7392**: Gemstone Egg ×2 | **FrostyLife8382**: Ride-A-Pet Potion |
-| 12:40 | **Evelina22super**: Gemstone Egg, Purrowl (N) | **sofa_malinka**: Ride-A-Pet Potion |
+| 12:45 | **itssuu_k**: Sushi Penguin (MFR) | **cookie_worId1**: Fallow Deer (NR), Red Dutch Guinea Pig |
+| 12:45 | **proestmuneeb853**: Dragonfruit Fox ×17 | **mk1qez**: Halo |
+| 12:45 | **aabeeyg**: Kappakid (M), Flower Power Duckling (MR) | **varmitrof**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
+| 12:45 | **Paparpizza6**: Sheeeeep (R) | **Wockillzzz2**: Fly-A-Pet Potion ×3 |
+| 12:45 | **proestmuneeb853**: Dragonfruit Fox ×11 | **Elmasinsano_392**: 2022 Birthday Cake |
+| 12:45 | **proestmuneeb853**: Dragonfruit Fox ×14 | **mk1qez**: Angel Wings |
+| 12:45 | **Monarchwyaate**: Hedgehog (FR), Chocolate Chip Bat Dragon (FR), Chocolate Chip Bat Dragon (R), Peppermint Penguin (R), Diamond Butterfly (FR), Jousting Horse (MFR), Munchkin Cat (FR), Halo ×2, Cherry-On-Top, Unicorn Horn ×2, 2022 Birthday Party Hat, 2022 Birthday Confetti Cannon | **L17LYR0S3**: Alpaca (MFR) |
+| 12:45 | **Elina54226**: Goat (MFR), Arctic Reindeer (FR) | **toypokemo8**: Crow (FR) |
+| 12:45 | **SkaterPlayzQueen2016**: Haetae (NFR), Honey Badger (MFR), Siamese Cat, Werewolf (R), Jester Dragon (NR), Candicorn, Jekyll Hydra Animated Sticker | **yuyu_tik**: Shadow Dragon (FR) |
+| 12:45 | **beaaarr2**: Cow (FR), Fly-A-Pet Potion | **affecting**: Hot Doggo (FR) |
+| 12:45 | **KIVALI_006**: Pupcicle (N) | **Lxdyxx**: Ride-A-Pet Potion ×2 |
+| 12:45 | **4qvssz**: Christmas Pudding Pup (MFR), Pretty Pony (MFR) | **Jwadd32**: Pink Cat (MFR) |
+| 12:45 | **kayaZaniewska**: Jellyfish (MFR), French Bulldog (MFR) | **sirtimmy1234**: Lion (MFR) |
+| 12:45 | **Gglecyl0**: Ride-A-Pet Potion ×5 | **lkmsdfw**: Unicorn (NFR) |
+| 12:45 | **charlenebeij**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **lkmsdfw**: Unicorn (NFR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
