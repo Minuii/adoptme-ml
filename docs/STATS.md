@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 02:15 UTC by the scrape workflow._
+_Updated 2026-12-05 02:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 02:15 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 85,438 | 2026-12-05T02:15 |
+| elve | 25 | 86,233 | 2026-12-05T02:24 |
 
-## AMVGG completed trades: 110,166 total
+## AMVGG completed trades: 110,197 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 372 |
+| 2026-12-05 | 403 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 02:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:15 | **Bacon_Pro019287**: Dalmatian (R), Fly-A-Pet Potion ×2 | **Ambiiixo**: Arctic Dusk Dragon (M) |
-| 02:15 | **Bacon_Pro019287**: Kangaroo (FR), Dragonfruit Fox (NFR), Strawberry Tortle | **Mari05038**: Dalmatian (FR) |
-| 02:15 | **robloxiana_79943**: Pupcake (NFR), Cotton Candy Hat, Pink Cat Ear Headphones | **didi_qwqq**: Flash Weasel |
-| 02:15 | **1l9v3_u**: Unicorn | **Nevaeh_sxfte**: Crystal Egg ×18 |
-| 02:15 | **Kipperlekangaroo**: Cake Friend (MR) | **yeetimaheadout7**: Blue Ringed Octopus (MFR) |
-| 02:15 | **itswhereisleah20**: Munchkin Cat (FR), Ride-A-Pet Potion | **Omqitzchloe123**: Shark Puppy (FR) |
-| 02:15 | **LightningCheetah2451**: Black Panther, Red Fox, Rat, Bat, Chick Plush | **meiikoraa**: Shark |
-| 02:15 | **Dulix16**: Goose (FR) | **Ihateschoollllfrrf**: Strawberry Shortcake Bat Dragon (FR) |
-| 02:15 | **zephyrgoatt**: Pancake Stack, Rain Hat | **Babielily1**: Ride-A-Pet Potion ×3 |
-| 02:15 | **livelycouture**: Rose Dragon (NR), Ride-A-Pet Potion ×4, Gingerbread Hare | **yasukie7u7**: Panda (MFR) |
-| 02:15 | **kukisand_cream**: Candicorn (NR), Dragonfruit Fox (M) | **Goldieismydoge**: Fairy Bat Dragon (NFR), Arctic Fox (FR), Ride-A-Pet Potion ×4, Strawberry Penguin (FR), Great Pyrenees (NFR), Beluga Whale (M) |
-| 02:15 | **daanz2**: Unicorn (MR) | **loco3u5**: Dragonfruit Fox ×4, Boohoo (M), Pomeranian (M), Fly-A-Pet Potion, Ride-A-Pet Potion, Purple Heart Glasses, Pink Butterfly Wings, Love Letter, Mystic Wing Crown, Basic Egg ×6 |
-| 02:11 | **Lenny_Isales777**: Unicorn (MFR), Ride-A-Pet Potion ×2, Burger Boots | **Muichiro_Tokito21098**: Candicorn (FR) |
-| 02:11 | **xXlovelykylXx**: Crystal Egg ×15 | **Nevaeh_sxfte**: Ride-A-Pet Potion |
-| 02:11 | **cristal282816**: Fly-A-Pet Potion, Husky (N), Cow (FR), Sugar Glider (FR), Cryptid (FR) | **lockefoo**: Balloon Unicorn (FR) |
+| 02:25 | **EGOATHENOOB**: Evil Chickatrice (N), Orangutan (N), Parakeet (N), Camel (N), Orca, Red Panda, Robot | **M4kCh3z**: Fly-A-Pet Potion |
+| 02:25 | **aeiiqxo**: Dalmatian (FR), Chocolate Chip Bat Dragon (FR) | **amvggtradingalt9**: Jellyfish (MFR) |
+| 02:25 | **Shebby7771**: Malaysian Tapir (N) | **Doggylovertucker**: Tree Decorating Animated Sticker |
+| 02:25 | **fenekitfixismymain**: Candyfloss Mega Neon Paint | **mylacecorset**: Ride-A-Pet Potion |
+| 02:25 | **LightningCheetah2451**: Ride-A-Pet Potion ×5 | **agemgfx5**: Copycat |
+| 02:25 | **edgarsroblox2013**: Haetyphoon, Ride-A-Pet Potion | **LightningCheetah2451**: Golden Lettuce ×3 |
+| 02:25 | **16y97**: Fly-A-Pet Potion | **itzPrimrose_playz**: Bauble Buddies, Bunny Swirl |
+| 02:25 | **JxsYBe**: Haetyphoon, Elf Bandana, Admin Abuse Egg ×2 | **XxalbertoxX353**: Haetyphoon |
+| 02:25 | **Z4Z4LORD**: Ride-A-Pet Potion | **v4mphiraaa**: Crystal Egg ×18 |
+| 02:25 | **femaIetoji**: Fly-A-Pet Potion, Count Slothula | **Robert_mila**: Pet Handler Pro Certificate |
+| 02:25 | **Whit3_Man52**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion | **flex0mp**: Tilcayo |
+| 02:25 | **eeliasxcx**: Pain au Chat ×4 | **sunnyxmistyfanlikeu**: Ride-A-Pet Potion |
+| 02:25 | **YourHealthy**: Polar Bear, Retired Egg ×5 | **hauntedhorrorz**: Brown Bear |
+| 02:25 | **Jean_20354**: Wild Boar | **kagurasgl0w**: Ride-A-Pet Potion |
+| 02:25 | **Mya_strawberryz**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×4 | **CheryRaindeerPlayzYT**: Strawberry Tortle |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
