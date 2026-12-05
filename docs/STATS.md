@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 08:55 UTC by the scrape workflow._
+_Updated 2026-12-05 09:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 08:55 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 108,479 | 2026-12-05T08:55 |
+| elve | 25 | 108,546 | 2026-12-05T09:01 |
 
-## AMVGG completed trades: 111,254 total
+## AMVGG completed trades: 111,284 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 1,460 |
+| 2026-12-05 | 1,490 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 08:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:55 | **keannOmg**: Bat Dragon (FR), Peppermint Penguin, Cabbit (FR), Munchkin Cat ×2 | **idoiabaneada**: Cryptid (MFR) |
-| 08:55 | **TulipPetal_1**: Owl (FR) | **Hel_a1na**: Cow (NFR), Mini Pig (FR), Cow (FR), Cow, Arctic Fox (NR), Fly-A-Pet Potion, Ride-A-Pet Potion, Silly Duck, Coyote (NR) |
-| 08:55 | **frjn9**: Balloon Unicorn (FR) | **uandmeforever8**: Cabbit (FR), Goose (FR), Cow (FR), Lion (FR), Mini Pig (FR), Pig (FR), Border Collie (R) |
-| 08:55 | **lolmeits_lisa2**: Fly-A-Pet Potion | **Hazeon29**: Beluga Whale (M), Clumpty (M), Rubber Ducky (M) |
-| 08:55 | **Trixcaughtlackin**: Haetae (R) | **XxCiasto_xX**: Cow (NFR), Werewolf (R) ×2, Border Collie, Ride-A-Pet Potion |
-| 08:55 | **l1delx**: Pupcake (MFR), Mini Pig (R), Amami Rabbit (MFR), Toaster Hat, Tiny Wings | **TT_0qwerty45**: Zombie Buffalo (MFR) |
-| 08:55 | **bwunnifection**: Pain au Chat, Ride-A-Pet Potion, Chihuahua, Choco Penguin | **h_nobody**: Elf Hat |
-| 08:55 | **bgfjm6fytfthfjytjkhb**: Meerkat (MFR), Gaelic Fae (MFR) | **CrosS3dz**: Flash Weasel (M), Tasmanian Devil (MR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate |
-| 08:55 | **UltraSwiftbunnyboyTV**: Fly-A-Pet Potion | **KTOTO90036**: Pain au Chat ×6 |
-| 08:55 | **twoMammy8**: Fly-A-Pet Potion, Pet Handler Pro Certificate ×2, Ride-A-Pet Potion | **isabella68078**: Puptune (MFR) |
-| 08:55 | **Tradeaccountonlycris**: 2022 Birthday Cake, Ride-A-Pet Potion, Spring Bunny Feet, Spring Bunny Hood | **DealinsColins**: Angel Wings |
-| 08:55 | **pinponkgoku2**: Undead Jousting Horse (FR) | **juliet_32E**: Cow (FR) |
-| 08:55 | **yanchik0067**: Goose | **Icecrymmxm**: Border Collie (FR), Munchkin Cat (R), Pink Cat, Christmas Pudding Pup |
-| 08:55 | **Kamila675270**: Kangaroo (FR), Arctic Fox (FR) | **lkmsdfw**: Mermicorn (FR) |
-| 08:55 | **LieuweGeerte07**: Hooray ×9 | **GamingKgirl**: Ride-A-Pet Potion ×3 |
+| 09:00 | **Hayohow**: Little Lamb (N), Clumpty (N), Granny Wolf (N), Princess Mare (N), Budgie Witch (N) ×2, Poodle (N), Ms. Muffet (N), Pinkypillar (N), Onza, Robot, Granny Wolf, Orangutan, Parakeet, Zebra, Muskrat, Camel, Poodle | **Hakura3320**: Ride-A-Pet Potion |
+| 09:00 | **Yupiterd**: Crystal Egg ×12 | **CBO_LABYBY**: Ride-A-Pet Potion |
+| 09:00 | **mizukipup**: Unicorn Horn | **kitik199**: French Bulldog (MFR) |
+| 09:00 | **amvggholder**: Dragonfruit Fox ×18 | **Yasaas13**: Dragonfruit Fox (M) |
+| 09:00 | **iqoix0_lsq**: Badger (M), Sneak Weasel (M), Aye Aye (M) | **alinalantop**: Fly-A-Pet Potion |
+| 09:00 | **mambysx**: Stray Cat Dragon (M) | **xluvvmel**: Ribbon Seal (M), Ride-A-Pet Potion, Gummy Guana (M) |
+| 09:00 | **paulvibesss**: Flamingo (MFR), Cow (MFR), Turtle (MFR), Pink Cat (MFR), Kangaroo (MFR), Ice Cream Hermit Crab (MFR), Flaming Fox (MFR), Fly-A-Pet Potion | **xluvvmel**: Bat Dragon (FR) |
+| 09:00 | **Pensil6310**: Boohoo (F), Ancient Dragon, Skelicorn (N) | **Hey_Dant123**: Ride-A-Pet Potion |
+| 09:00 | **princesscakeslice**: Fly-A-Pet Potion, Ride-A-Pet Potion ×4, Bandicoot (NR), Chihuahua | **melissska04**: Sakura Spirit (FR) |
+| 09:00 | **traumabruises**: Tuxedo Cat (MFR), Dango Penguins (N), Werewolf (FR), Winged Horse (NFR), Skunk (M) | **NOBIIIEEE11**: Alley Cat (MFR) |
+| 09:00 | **vikab_229**: Haetyphoon ×3, Gemstone Egg | **MiA1285r2**: Bush Elephant (FR) |
+| 09:00 | **Arracheurdetacos224**: Irish Elk (M), Maine Coon (MR), Yeti (NR), Great Pyrenees (NR), Bunny Swirl (N), Birthday Butterfly 2023 (MR) | **startadm0**: T-Rex (MFR) |
+| 09:00 | **08catman07**: Albino Monkey (FR) | **Manggo_Pie40**: Dragonfruit Fox ×8 |
+| 09:00 | **08catman07**: Yeti (MFR), Fly-A-Pet Potion ×2 | **Polinka1234337**: Groundhog (NFR) |
+| 09:00 | **loxuz0**: Ride-A-Pet Potion ×10 | **08catman07**: Haetyphoon ×2 |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
