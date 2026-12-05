@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 13:10 UTC by the scrape workflow._
+_Updated 2026-12-05 13:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 13:10 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 124,093 | 2026-12-05T13:10 |
+| elve | 25 | 124,106 | 2026-12-05T13:15 |
 
-## AMVGG completed trades: 112,270 total
+## AMVGG completed trades: 112,312 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 2,476 |
+| 2026-12-05 | 2,518 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 13:10 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:05 | **amiaaaa20**: Cow (FR) | **CheeseThePug2**: Strawberry Shortcake Bat Dragon (FR) |
-| 13:05 | **elproXD_7v7**: Pain au Chat ×16 | **Arialt395**: Fly-A-Pet Potion ×2 |
-| 13:05 | **meoon903**: Blazing Lion (NFR) | **Cinzsins**: Cow (MFR), Munchkin Cat (MFR), Rainbow Maker, Jester Dragon (M), Ice Cream Cone Hat |
-| 13:05 | **AlphaTaToxicv1047**: Unicorn Horn | **xyza_starsmonica**: 2022 Birthday Cupcake Shoes, Fly-A-Pet Potion |
-| 13:05 | **PARAZITKA14888**: Ride-A-Pet Potion, Dango Penguins ×2 | **lemon82974**: Copycat |
-| 13:05 | **elproXD_7v7**: Pain au Chat ×18 | **panDima37**: Ride-A-Pet Potion, Fly-A-Pet Potion ×2 |
-| 13:05 | **admgrind67**: Giraffe (FR) | **Hailey_iwjs**: Frost Dragon (FR), Turtle (NFR), Cow (NFR) |
-| 13:05 | **Polina0_queen9**: Kangaroo (MFR), Kangaroo (NFR), Border Collie (R), Border Collie, Crocodile (R), Pet Handler Pro Certificate, Fly-A-Pet Potion, Golden Petunia ×2 | **akzoad**: Parrot (FR) |
-| 13:05 | **sjkshwiei**: Ride-A-Pet Potion ×2, Chihuahua | **Zydac1**: Moose Calf |
-| 13:05 | **Valery_Unicorn2011**: Cryptid (R) | **rU27na**: Candicorn (MFR) |
-| 13:05 | **RiderDarkw5113**: Crystal Egg ×18 | **nexqine**: Ride-A-Pet Potion |
-| 13:05 | **180TB**: Kiwi Kiwi ×4 | **Kajsa0203**: Fly-A-Pet Potion |
-| 13:05 | **skyeeeeeeeee_999**: Christmas Pudding Pup | **fzxfrf**: Ride-A-Pet Potion ×4 |
-| 13:05 | **roblox_Sean5000**: Pink Cat Ear Headphones, Rain Boots | **cazzy123abc**: Pet Handler Pro Certificate |
-| 13:05 | **deceasedbvnn1**: Mule (N), Cattuccino (N) | **doIluv**: Goat |
+| 13:15 | **Siaaxq0**: Eaten Donut, Llamalush Purse Pet, Tractor, Sandbox Island, Hover Stroller, Puppeteer Hand | **bunnydolliezzx**: Crystal Egg ×18 |
+| 13:15 | **SyndromGG**: Jacobin Pigeon (M), Jiggly Jerboa (M) | **helloiam_spongebob**: Ride-A-Pet Potion |
+| 13:15 | **Deadpool9016555555**: Arctic Fox (NFR), Strawberry Tortle, Ride-A-Pet Potion | **KirbyCubee**: Dango Penguins (M) |
+| 13:15 | **w3rtvv**: Ride-A-Pet Potion, Border Collie (R), Fly-A-Pet Potion | **Endlesspurplequirl**: Elephant (FR), White Chef Hat |
+| 13:15 | **Stephanie58241**: Turtle (FR) ×5, Turtle (R), Ride-A-Pet Potion | **NiauArom**: African Wild Dog (FR) |
+| 13:15 | **kelixnz**: Cold Cube | **XxCielo_bobaxX**: Fairytale Egg ×18 |
+| 13:15 | **Mari05038**: Fairy Bat Dragon (FR) | **virlyvirly8**: Dango Penguins ×13 |
+| 13:15 | **Aheli135**: Monkey King (FR), Candicorn (FR), Tilcayo, Ice Wolf (NFR) | **Aghsgehsn**: Mini Pig, Alpaca (R) |
+| 13:15 | **svyatik2505**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate, Ride-A-Pet Potion | **MiLkas_20111**: Copycat (FR) |
+| 13:15 | **elianjo6**: Strawberry Tortle | **Traderieeeeeeeee1**: Rain Cloud Hat |
+| 13:15 | **Accusxed**: Strawberry Shortcake Bat Dragon (FR) | **human4691236**: Chocolate Dutch Guinea Pig (MR), Fly-A-Pet Potion, Pet Handler Pro Certificate, Ride-A-Pet Potion |
+| 13:15 | **kisauuw**: Candicorn (FR), Ninja Monkey (NFR), Chameleon | **avlxdk**: Turtle (FR) |
+| 13:15 | **yuri_dragon32**: Parrot (NFR), Cabbit (MFR), Parrot (FR), Copycat ×2, Copycat (R), Alicorn (MR) | **lunacolombiana33**: Bat Dragon (FR) |
+| 13:15 | **Mama_mama978**: Koala (NR), Kiwi Kiwi | **Spartik20**: Pet Handler Pro Certificate |
+| 13:15 | **Mcdonaldsofaustralia**: Siamese Cat (N) | **imperson_trustme**: Turtle (NFR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
