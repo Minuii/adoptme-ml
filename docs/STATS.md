@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-05 18:10 UTC by the scrape workflow._
+_Updated 2026-12-05 18:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 39 | 2026-11-11T1036Z | 2026-12-05T0315Z |
-| amvgg | 102 | 2026-11-11T1036Z | 2026-12-05T1715Z |
+| elve | 40 | 2026-11-11T1036Z | 2026-12-05T1815Z |
+| amvgg | 103 | 2026-11-11T1036Z | 2026-12-05T1815Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 142,665 | 2026-12-05T18:10 |
+| elve | 25 | 142,693 | 2026-12-05T18:15 |
 
-## AMVGG completed trades: 113,752 total
+## AMVGG completed trades: 113,783 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 3,958 |
+| 2026-12-05 | 3,989 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 18:10 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:10 | **kittycake5550**: Polar Bear (NR), Munchkin Cat, Groundhog, Fly-A-Pet Potion, Elf Hat, 2022 Birthday 5 Badge | **Bff20839**: Munchkin Cat (NFR) |
-| 18:10 | **XzJellyjHCryptizX197**: Fly-A-Pet Potion ×15, Pet Handler Pro Certificate ×2 | **Nutellagua**: Cabbit (FR) |
-| 18:10 | **gg986gg**: Squirrel Car, High Heel Stroller | **Cayna_Da28**: Hovertible |
-| 18:10 | **aydachan200311**: Pet Handler Pro Certificate | **Bubblesby_bailey1234**: Ride-A-Pet Potion ×2 |
-| 18:10 | **snyyyp**: Kangaroo, Fly-A-Pet Potion | **MoMtobias**: Kangaroo (FR) |
-| 18:10 | **Ez50**: Frost Unicorn (R), Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **Akeem8903133333**: Turtle (FR) |
-| 18:10 | **Nezuko_tojiru**: Field Mouse (MFR) | **renscutealt**: Munchkin Cat (MFR), Ride-A-Pet Potion |
-| 18:10 | **yanchik0067**: Frost Dragon (FR) | **rayseol0101**: Strawberry Shortcake Bat Dragon (FR) ×2, Cow (FR) ×4, Arctic Fox (FR), Elephant, Pig (FR), Fairy Bat Dragon |
-| 18:10 | **Tone_ton2**: Ginger Cat (N), Starfish (N) | **Tree092109**: Classic Trade Stand |
-| 18:10 | **foovva**: Fly-A-Pet Potion ×3 | **DarinaP_14**: Frost Fury (FR) |
-| 18:10 | **aabeeyg**: Fly-A-Pet Potion ×16, Ride-A-Pet Potion | **DarinaP_14**: Halo |
-| 18:10 | **LiFoMeX_XXO**: Ride-A-Pet Potion, Ancient Dragon | **varlesw**: Crystal Egg ×18 |
-| 18:10 | **mashkavvvvvvv**: Turtle (R), Kangaroo | **Ari_Blays**: Strawberry Shortcake Bat Dragon (FR) |
-| 18:10 | **ShAdow_Blue2021**: Christmas Pudding Pup (NR), Kangaroo (FR) ×2 | **MaybeBluebell**: Dalmatian (FR) |
-| 18:10 | **millmellll**: Ride-A-Pet Potion | **alinnkes**: Pupcake (R) |
+| 18:15 | **BMWSHKA666**: Spring Bunny Hood, Spring Bunny Feet | **lHisashi**: Ride-A-Pet Potion ×6 |
+| 18:15 | **BR4Y4N1027**: Shark Puppy | **w1shingw3llI**: Glormy Hound (NFR), Brown Bear |
+| 18:15 | **CelesteGalax679**: Evil Unicorn (FR), Crocodile (FR), Polar Bear (R), Tuxedo Cat | **jebh82ok**: Cryptid (FR) |
+| 18:15 | **safiro021**: Golden Lettuce ×2, Shiver Wolf (N), Pet Handler Pro Certificate | **RobinGriffith63867**: Shiver Wolf (M) |
+| 18:15 | **TaPok228pon**: Turtle (FR) | **anihao17**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×12 |
+| 18:15 | **mqzgurllz**: Dragonfruit Fox ×7, Chocolate Dutch Guinea Pig, Ride-A-Pet Potion | **Zyniathebaddie1**: Candicorn (R) |
+| 18:15 | **Long_Ice866265**: Fly-A-Pet Potion, Ride-A-Pet Potion, Pain au Chat | **FlyToTheSaturn**: Polar Bear |
+| 18:15 | **zephyrgoatt**: Unicorn Horn ×2, Tiny Wings, Ride-A-Pet Potion ×7 | **Babielily1**: Halo, 2022 Birthday Party Hat |
+| 18:15 | **muniradypa**: Pain au Chat ×5 | **Long_Ice866265**: Ride-A-Pet Potion |
+| 18:15 | **Sonya73p**: Fly-A-Pet Potion ×5 | **Crying_ShadowDragon**: Tiny Wings |
+| 18:15 | **Slyctix**: Water Rabbit (MFR) | **MICROCELE6BRITY**: Haetyphoon ×4 |
+| 18:15 | **xean1zm**: Haetyphoon, Mahi Mahi (N) | **Martinotschka**: Haetyphoon |
+| 18:15 | **zarwiik**: Mule | **Long_Ice866265**: Ride-A-Pet Potion |
+| 18:15 | **rvlixrisa**: Ginger Cat (MFR) | **dprd22**: Ride-A-Pet Potion ×3 |
+| 18:15 | **domireighnmykie**: Basic Egg ×8 | **Chloesome2**: Purrowl ×2 |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
