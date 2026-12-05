@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 18:25 UTC by the scrape workflow._
+_Updated 2026-12-05 18:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 18:25 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 143,802 | 2026-12-05T18:24 |
+| elve | 25 | 143,917 | 2026-12-05T18:31 |
 
-## AMVGG completed trades: 113,837 total
+## AMVGG completed trades: 113,873 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 4,043 |
+| 2026-12-05 | 4,079 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 18:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:25 | **bloodiedstar**: Arctic Dusk Dragon (MFR) ×2, Arctic Dusk Dragon (NFR) ×2, Arctic Dusk Dragon (R) ×3 | **Lamicollghggghj**: Frost Dragon (FR) |
-| 18:25 | **ataraksuu**: Ride-A-Pet Potion ×2 | **apriliyze**: Fly-A-Pet Potion, Puptune |
-| 18:25 | **Aminapro111222**: Ice Wolf (R), Irish Setter (MFR), Lava Wolf (R), Diamond Ladybug (R), Phoenix (R), Goldhorn (R), Capricorn (R) ×2, Golden Ladybug (R), Red Squirrel (R), Ice Moth Dragon (R), Sunglider (R), Sloth (R) ×2, Drake, Zombie Wolf ×2 | **oneloveus**: Kangaroo (FR) |
-| 18:25 | **woman_6767767**: Ride-A-Pet Potion | **WoWcup_cakeWoW**: Festive Beard, Pink Butterfly Wings |
-| 18:25 | **arqvve1**: Ride-A-Pet Potion ×5 | **Beew0rm**: Feesh (M) |
-| 18:25 | **malnokeyo**: Ride-A-Pet Potion, Blazing Lion (R) | **looperhole2**: Cryptid (FR) |
-| 18:25 | **snyyyp**: Kangaroo, Fly-A-Pet Potion | **Wrjttenletters**: Kangaroo (FR) |
-| 18:25 | **katseaz**: Cow (NFR), Candicorn (R) | **veiqxz_x**: Arctic Reindeer (NFR) |
-| 18:25 | **Zarinka564**: Royal Mistletroll (NFR) | **liah_bm123456**: Strawberry Shortcake Bat Dragon (FR), Kangaroo (R), Aurora Fox (FR) |
-| 18:25 | **SpaceCadetSleepy**: Jester Dragon (FR), Bready Necklace, Aurora Fox (R), Glormy Leo (FR), Pupcicle, Arctic Dusk Dragon (FR) | **Lerunhi**: Strawberry Hatchlings |
-| 18:25 | **Dragon_blood2006**: Ride-A-Pet Potion | **just_eeyore**: Admin Abuse Egg ×18 |
-| 18:25 | **elzqxr1**: Bauble Buddies (MFR) | **blake_shortie**: Puptune (MFR) |
-| 18:25 | **avishisvishis2**: Candicorn (FR) | **67hvttestchip**: Tilcayo (R) |
-| 18:25 | **sunvenC**: Ride-A-Pet Potion | **Janewillnever**: Cerberus |
-| 18:25 | **stefkazzz**: Border Collie (R) ×2, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **Melina16l**: Peppermint Penguin (FR) |
+| 18:30 | **Telantric_05**: Werewolf (FR) | **addmeon_mymain**: Frostbite Bear, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 |
+| 18:30 | **claire78234**: Toaster Hat ×2 | **emily_2912**: Unicorn Horn |
+| 18:30 | **ptichka86**: Turtle (R) | **snowdrift18**: Arctic Fox (R), Frost Fury (FR), Jester Dragon (FR) |
+| 18:30 | **Kvas_028473**: Dragonfruit Fox | **1Meow_838995**: Fly-A-Pet Potion |
+| 18:30 | **1Meow_838995**: Paint Sealer, Classic Trade Stand | **GPOX0T**: Cotton Candy Stand |
+| 18:30 | **iamfoxy2008**: Siamese Cat (R) | **KemmasRoblox**: Strawberry Hatchlings |
+| 18:30 | **Akeem8903133333**: Fly-A-Pet Potion, Kangaroo Stroller | **ataraksuu**: Ride-A-Pet Potion ×2 |
+| 18:30 | **lopy686**: Hedgehog (FR) | **zxronao**: Strawberry Shortcake Bat Dragon (FR) |
+| 18:30 | **huskyhuggy**: Tilcayo, Flash Weasel (R) | **hauntingmiq**: Strawberry Hatchlings |
+| 18:30 | **jebh82ok**: Evil Unicorn (FR), Crocodile (FR), Ride-A-Pet Potion | **looperhole2**: Cryptid (FR) |
+| 18:30 | **qsnmnn**: Fly-A-Pet Potion, Ride-A-Pet Potion ×5 | **blake_shortie**: Bauble Buddies (MFR) |
+| 18:30 | **potbee59**: Crow (FR) | **brotherspuad101**: Mini Pig (NFR), Turtle (FR), Copycat (R), Copycat ×2, Pet Handler Pro Certificate, Unicorn (R), Chocolate Dutch Guinea Pig, Ride-A-Pet Potion ×2 |
+| 18:30 | **wxhappy**: Crystal Egg ×12 | **Lumina20265**: Gemstone Egg |
+| 18:30 | **Esmaexavfc**: Giraffe (FR), Owl (FR), Turtle (MFR), Flamingo (R), Munchkin Cat (FR), Fallow Deer (NR), Unicorn (MFR), Yeti (M) | **akzoad**: Giraffe (NFR) |
+| 18:30 | **itsLevi_storm697**: Dango Penguins ×14 | **o8ayn**: Harp Seal (MFR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
