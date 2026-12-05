@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 11:46 UTC by the scrape workflow._
+_Updated 2026-12-05 11:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 11:46 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 118,614 | 2026-12-05T11:45 |
+| elve | 25 | 119,489 | 2026-12-05T11:55 |
 
-## AMVGG completed trades: 111,917 total
+## AMVGG completed trades: 111,938 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 2,123 |
+| 2026-12-05 | 2,144 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 11:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:45 | **kaosereyvichit**: Ride-A-Pet Potion | **Figny_tupay**: Shark |
-| 11:45 | **xXziaGirlzX**: Burning Bunny (MFR), Indian Flying Fox (MFR) | **Persephonesv**: Halloween White Ghost Dragon (NFR) |
-| 11:45 | **ssaiito**: Paint Sealer ×13 | **amendnenenen**: Ride-A-Pet Potion |
-| 11:45 | **ChannChaa0**: Golden Dragon, Galapagos Sea Lion (NR) | **Bl00di3d_canines**: Retired Egg ×17 |
-| 11:45 | **Ilovedarya35**: Kangaroo (FR), Flamingo (FR), Winged Tiger (R), Red Dutch Guinea Pig, Dango Penguins, Dragonfruit Fox, Polar Bear (R), Glacier Moth | **Girliejuststfu**: Rainbow Maker |
-| 11:45 | **starswirl_64**: Glyptodon ×4 | **Paifrennnn**: Ride-A-Pet Potion |
-| 11:45 | **Itz_CoffeeMochi**: Brown Bear | **Girliejuststfu**: Alley Cat (FR) |
-| 11:45 | **akeks_74**: Sugar Glider, Ride-A-Pet Potion | **Mrs_tomat1**: Candyfloss Chick (FR), Pink Cat (R) |
-| 11:45 | **Milk_Roblox3001**: Little Lamb (NR), Penguin (R), Admin Abuse Egg | **CMETAHA_2012RR**: Ride-A-Pet Potion |
-| 11:45 | **tutu70956**: Kangaroo (FR), Shark Puppy (FR), Arctic Fox (R), Cat | **Groyidd_gg**: Strawberry Shortcake Bat Dragon (FR) |
-| 11:45 | **345_Dasha345**: Ride-A-Pet Potion | **noyneim_Robloxca**: Pupcicle ×3 |
-| 11:45 | **coqoqek**: River, Muskrat (N), Caramelgeist (N), Thunderfisher (N) | **NarrowFanofdantdm**: Ride-A-Pet Potion |
-| 11:45 | **Stephanie58241**: Arctic Dusk Dragon (FR), Ghost Dog (NFR) | **grijfe8r**: Ride-A-Pet Potion ×8 |
-| 11:45 | **KirbyCubee**: Spinosaurus (MFR), Pain au Chat (MFR) | **arcticm0nkii**: Rain Cloud Hat, Golden Hummingbird (MFR) |
-| 11:45 | **Fiujdloslah875**: Fly-A-Pet Potion ×4 | **loiol1004**: Bunny Swirl (M) |
+| 11:50 | **iiovey3nnii**: Christmas Pudding Pup (MFR) | **dadjio6alt**: Dragonfruit Fox (MFR), Sushi Penguin (MFR) |
+| 11:50 | **PotaxioGirlUwU**: Gemstone Egg | **dadjio6alt**: Crystal Egg ×8 |
+| 11:50 | **Trumba95**: Jester Dragon ×2 | **pmpjmg1**: Ride-A-Pet Potion ×7 |
+| 11:50 | **Milk_Roblox3001**: Vanilla Penguin | **Martinotschka**: Ride-A-Pet Potion |
+| 11:50 | **alipolinax**: Mongoose ×4, Kid Goat ×4, Beluga Whale ×4, Blue Butterfly ×4, Bali Starling ×2 | **mesherinmaz**: Ride-A-Pet Potion |
+| 11:50 | **Rose1616160**: Fly-A-Pet Potion | **Boo_kittykitty**: Goldhorn |
+| 11:50 | **Name_robloxx02**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **0Neizvestnost0**: Arctic Dusk Dragon (FR) |
+| 11:50 | **White_Xx81**: Elf Hat | **lexifox513**: Ride-A-Pet Potion ×3 |
+| 11:50 | **lzxsre**: Apple Owl, Snowy Mammoth (N) | **Vikakelera**: Ride-A-Pet Potion |
+| 11:50 | **VelenoDiVipera**: Rainbow Dragon (NFR) | **bongsea**: Ride-A-Pet Potion ×13 |
+| 11:50 | **mangomonsterlove**: Nautilus (MFR) | **DewrattlSR**: Gemstone Egg ×18 |
+| 11:50 | **mangomonsterlove**: Nautilus (MFR) | **DewrattlSR**: Gemstone Egg ×18 |
+| 11:50 | **tr4d3s_adoptnew**: Crow (FR), Ride-A-Pet Potion | **jake_andrew417**: African Wild Dog (FR) |
+| 11:50 | **DalePearson8409**: Frost Unicorn (FR) | **Alexmaster0077**: Kangaroo (FR) |
+| 11:50 | **emi_xxq1**: Dragonfruit Fox | **Fayba42123**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
