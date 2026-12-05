@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-05 19:10 UTC by the scrape workflow._
+_Updated 2026-12-05 19:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 40 | 2026-11-11T1036Z | 2026-12-05T1815Z |
-| amvgg | 103 | 2026-11-11T1036Z | 2026-12-05T1815Z |
+| amvgg | 104 | 2026-11-11T1036Z | 2026-12-05T1915Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 147,549 | 2026-12-05T19:10 |
+| elve | 25 | 147,590 | 2026-12-05T19:15 |
 
-## AMVGG completed trades: 114,182 total
+## AMVGG completed trades: 114,242 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 4,388 |
+| 2026-12-05 | 4,448 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 19:10 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:10 | **GifannyPlay**: Blazing Lion (NFR), Ride-A-Pet Potion, Cherry-On-Top | **Reiko_Hokori**: Cabbit (MFR), Border Collie (MFR) |
-| 19:10 | **70millllll**: Dalmatian (FR), Peppermint Penguin (FR), Unicorn Horn | **s0larzxxxx**: Owlbear (MFR) |
-| 19:10 | **Anastasika_agent**: Haetyphoon (N) | **100PercentWinRateHax**: Strawberry Hatchlings |
-| 19:10 | **dasha_52363**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion | **sjskbdbsnsks**: Strawberry Hatchlings |
-| 19:10 | **Mitsuri_Chan0w**: Burger Bear ×4, Bobageist ×2 | **aloha_xea**: Burger Bear (N) |
-| 19:10 | **xiparo**: Pain au Chat ×18 | **fndmskskMa**: Aussie Egg |
-| 19:10 | **ValentinoHilld**: Golden King Penguin (MFR), Mecha Meow (MFR), Emberlight (MFR), Golden Jaguar (MFR), Castle Hermit Crab (MFR), Gecko (MFR), Koala (MFR), Green Amazon (MFR), Ghostly Cat (MFR) | **Ameera_109**: Flash Weasel (M) |
-| 19:10 | **ilovebelleblossom**: Strawberry Hatchlings (N), Turtle, Turtle (R) | **jetedispas212**: Haetae (FR) |
-| 19:10 | **xas3llx**: Happy Clam (N), Spring Bunny Hood, Propeller Hat | **it_isMushu**: Siamese Cat (R) |
-| 19:10 | **getsdar**: Strawberry Hatchlings ×2, Pet Handler Pro Certificate, Ride-A-Pet Potion | **lolppp0vld**: Cow (FR) |
-| 19:10 | **M7XX2007**: Evil Unicorn (FR), 2022 Birthday Party Horn, Albino Monkey (FR), Mirai Moth (MR), Blossom Snake (MFR), Leopard Cat (MR), Punk Pony (M) | **W1NT3R_991224**: Crow (FR) |
-| 19:10 | **lifetiger4**: Strawberry Shortcake Bat Dragon (FR), 2022 Birthday Cake | **Militaryi_CorTak**: Fairy Bat Dragon (NFR) |
-| 19:10 | **amiaaaa20**: Strawberry Hatchlings ×4 | **ittz_astro**: Hedgehog (FR) |
-| 19:10 | **iratcowews**: Parrot (NFR) | **summerg6mes**: African Wild Dog (FR), Balloon Unicorn (FR) |
-| 19:10 | **Klaysi_flayra**: Ride-A-Pet Potion ×17 | **karnaval545**: Strawberry Hatchlings |
+| 19:15 | **El_t1ntero**: Dango Penguins (NFR), Unicorn (NR), Unicorn (NFR) | **pinkblossom215**: Strawberry Hatchlings |
+| 19:15 | **alluresion**: Rainbow Maker, Shiba Inu (N) | **Spookysquid7**: Dango Penguins (MFR), Munchkin Cat (N) |
+| 19:15 | **kitvez**: Sushi Penguin (MFR) | **FRIK_RR**: Strawberry Hatchlings |
+| 19:15 | **Veraca2900**: Fly-A-Pet Potion ×9 | **rycnqdq**: Strawberry Hatchlings |
+| 19:15 | **caxarok_ponosik52**: Samoyed (M) | **sr1mi**: Ride-A-Pet Potion ×2 |
+| 19:15 | **irlaugust13**: Strawberry Tortle | **Browniebearxo**: Strawberry Hatchlings |
+| 19:15 | **QueenFrostChill2005**: Owlbear (MFR) | **UltraSwiftbunnyboyTV**: Field Mouse (MFR), Pain au Chat ×9, Frostclaw ×2 |
+| 19:15 | **Mikeys_petspider129**: Field Mouse (MFR) | **UltraSwiftbunnyboyTV**: Munchkin Cat (MFR) |
+| 19:15 | **ContingencyQueenXM**: Shetland Pony Light Brown (MFR), Munchkin Cat | **Ayoo_Lara**: Strawberry Hatchlings |
+| 19:15 | **zeejnaa**: 2022 Birthday Cake, Fly-A-Pet Potion | **Sarah_dzalg**: Giant Gold Scarab (NFR) |
+| 19:15 | **qmadvv**: Strawberry Hatchlings, Fly-A-Pet Potion ×2, Monkey (M) | **KidzPlayzYT20**: Siamese Cat (FR) |
+| 19:15 | **Sp1nd_sh**: Ice Cream Cone Hat, Tiny Wings, Puffin | **belovez_21**: Strawberry Hatchlings (FR) |
+| 19:15 | **Mikeys_petspider129**: Unicorn Ducky (MFR) | **xXmango_cocoXx**: Dark Choccybunny, Purrowl ×2, Three Blind Mice ×2, Huntsman Robin, Ancient Dragon ×2, Easter Bunny, Skelicorn, Mochi Meow, Dragonfly, Diamond Mahi Mahi |
+| 19:15 | **pon38_34**: Ninja Monkey, Huntsman Robin, Golden Griffin | **Kitty_1b**: Snow Monkey |
+| 19:15 | **h1sluhvr**: Diamond Hamster (NR), Red Dutch Guinea Pig, Arctic Fox | **Copyology**: Strawberry Hatchlings |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
