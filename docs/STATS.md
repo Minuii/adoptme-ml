@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 23:25 UTC by the scrape workflow._
+_Updated 2026-12-05 23:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 23:25 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 166,162 | 2026-12-05T23:24 |
+| elve | 25 | 166,244 | 2026-12-05T23:31 |
 
-## AMVGG completed trades: 115,936 total
+## AMVGG completed trades: 115,956 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 6,142 |
+| 2026-12-05 | 6,162 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 23:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:25 | **martins10530**: Cow (FR) | **josuebogarr**: Strawberry Hatchlings (FR), Strawberry Hatchlings, Pet Handler Pro Certificate |
-| 23:25 | **KaRoLiNa12play13**: Fly-A-Pet Potion, Ride-A-Pet Potion | **AXAXAXAXAXAXAAXAXXA5**: Ezo Flying Squirrel (N) |
-| 23:25 | **Caba7Senpai**: Ride-A-Pet Potion ×9 | **1vkx3**: Flash Weasel (FR) ×2 |
-| 23:25 | **sofialan152**: Sea Slug (N), Cabbit (FR), Meerkat (NFR), Candicorn (FR), Lion (R), Pig, Ice Cream Cone Hat, Sushi Penguin (NR), Hare ×4, Pancake Stack, Fly-A-Pet Potion, Dango Penguins (R), Dango Penguins, Ring-Tailed Lemur (R), Butter Knife | **starfire_33334**: African Wild Dog (FR) |
-| 23:25 | **dessertsanddrinks**: Siamese Cat (FR) | **Rok_sadina**: Strawberry Hatchlings (FR), Pig |
-| 23:25 | **Nik6329c**: Strawberry Hatchlings (R) | **1vkx3**: Haetyphoon ×3 |
-| 23:25 | **gTheGamerProYTg**: Strawberry Hatchlings ×7 | **Seyrina24**: Jekyll Hydra (N) |
-| 23:25 | **LA1M1KY**: Border Collie (R), Munchkin Cat (FR), Ride-A-Pet Potion ×3, Goth Shoes | **camiilita_7w7**: Munchkin Cat (NFR) |
-| 23:25 | **Allieiiiwiw**: Ezo Flying Squirrel ×2, Parakeet | **llkkiop12345**: Ride-A-Pet Potion |
-| 23:25 | **Coolestpersoneverrr5**: Glormy Dolphin (N) | **Natsuko_kirishima**: Gingerbread Mansion |
-| 23:25 | **doyoumissmyloveyet**: Kangaroo (NFR), German Shepherd (NFR) | **frillrotdoll**: Candicorn (NFR) |
-| 23:25 | **xX23kliezXx**: Peppermint Penguin (NFR), Hare (NR), Elf Hat, Lion Cub | **VICTOR_AV01**: Giant Anteater (MFR) |
-| 23:25 | **cvpi4dsalt**: Chocolate Dutch Guinea Pig | **K5R9M**: Crystal Egg ×18 |
-| 23:25 | **glitterqueen374**: Cow (FR) | **stasplay9074**: Husky (MFR), Ride-A-Pet Potion |
-| 23:25 | **sweetiestbunnie**: 2022 Birthday Confetti Cannon | **fjfjjdhnfnc**: 2022 Birthday Party Horn |
+| 23:30 | **inputw**: Cryptid (FR) | **TomatoKetchup1999**: Alpaca (NFR), Ride-A-Pet Potion, Amami Rabbit |
+| 23:30 | **Princes_GirlCool**: Kangaroo (FR) | **forto04111**: Unicorn (NR), Unicorn (N), Unicorn ×4, Fallow Deer (R), Ride-A-Pet Potion |
+| 23:30 | **XOU1Y**: Mecha R4BBIT | **jessica020705**: Hooray |
+| 23:30 | **Amy_hhd**: Peppermint Penguin, Purrowl ×2 | **02_iiiSofi**: Cow |
+| 23:30 | **AndresPatato**: Clockwork Mouse (M) ×2 | **Diamondprinces32**: Ride-A-Pet Potion ×2 |
+| 23:30 | **zwxiaa**: Clockwork Mouse ×18 | **Diamondprinces32**: Ride-A-Pet Potion |
+| 23:30 | **bosianna4**: Wooly Rhino | **BKDKforever730**: Crystal Egg ×18 |
+| 23:30 | **RANDYRENO_ALT**: Christmas Pudding Pup, Peppermint Penguin (FR), Chocolate Dutch Guinea Pig (R) | **Papitascongaseosa_xD**: Phantom Dragon (NFR), Alley Cat (NFR), Bald Eagle |
+| 23:30 | **Dabdaribatelol**: Frost Unicorn (NFR), Strawberry Hatchlings ×5 | **maestroYTZ**: Cryptid (FR) |
+| 23:30 | **Doro4ka0015**: Boohoo ×4, Bobageist, Stitches ×3, Corgi ×3 | **xtb_AlphaAceCore**: Gemstone Egg |
+| 23:30 | **er_xlt2**: Strawberry Hatchlings (NFR), Candicorn (FR) | **darkhorseistheone**: Chocolate Chip Bat Dragon (NFR) |
+| 23:30 | **viktoriapotrivay**: Fly-A-Pet Potion, Pet Handler Pro Certificate | **Harp_seaaal**: Haetyphoon |
+| 23:30 | **shymochabunny**: Cobra | **sunnyLooney**: Squid |
+| 23:30 | **aangelfangs**: Cow (FR), Great Pyrenees (MFR), Jester Dragon (FR), Golden Unicorn (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion, Alpaca (R), Swan, Unicorn Horn, Ice Cream Cone Hat, Spring Bunny Hood, Ginger Cat (NFR), Velocirooster (R), Silly Duck | **4URANZ3**: Haetae (FR) |
+| 23:30 | **ALEASN2907**: Mini Pig, Strawberry Hatchlings, Amami Rabbit (NR), Boohoo (M) | **fleetokyo**: Dalmatian |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
