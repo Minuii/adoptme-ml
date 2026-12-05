@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 00:11 UTC by the scrape workflow._
+_Updated 2026-12-05 00:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-05 00:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 25 | 73,812 | 2026-12-05T00:11 |
-| elve | 25 | 78,578 | 2026-12-05T00:10 |
+| amvgg | 25 | 73,992 | 2026-12-05T00:15 |
+| elve | 25 | 78,599 | 2026-12-05T00:15 |
 
-## AMVGG completed trades: 109,823 total
+## AMVGG completed trades: 109,831 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 29 |
+| 2026-12-05 | 37 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,6 +39,14 @@ _Updated 2026-12-05 00:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:15 | **Sofia_RUS2002**: Tree Kangaroo, Halloween White Skeleton Dog | **4NG3L_6839**: Alley Cat |
+| 00:15 | **yeetimaheadout7**: Candicorn (MFR), Hare, Ride-A-Pet Potion | **cherrymoon4441**: Strawberry Penguin (MFR) |
+| 00:15 | **ebatka1**: Rainbow Maker | **local_waffIe**: Dragonfruit Fox (MFR) |
+| 00:15 | **daisyflowrrz**: Angus Cow ×3, Fairytale Egg ×2 | **latajah140**: Paint Sealer ×9 |
+| 00:15 | **xJI_CHx**: Dango Penguins | **SaGEEVerlY1912**: Fly-A-Pet Potion |
+| 00:15 | **frjn9**: Cryptid (NFR) | **remona223**: Cow (FR) ×7 |
+| 00:15 | **frjn9**: Cryptid (NFR) | **remona223**: Cow (FR) ×7 |
+| 00:15 | **omgcoolsoph**: Pet Handler Pro Certificate, Irish Elk (N), German Shepherd | **GlimmerRose27**: Spring Bunny Hood |
 | 00:11 | **iiSadMango**: Koala (R), Admin Abuse Egg ×7 | **dimon221221332**: Ride-A-Pet Potion |
 | 00:06 | **Veroni4o33**: Werewolf (R), Winged Tiger (FR), Ride-A-Pet Potion | **yeetimaheadout7**: Flash Weasel ×3, Flash Weasel (FR) ×2 |
 | 00:06 | **Culimundimulo**: Diamond Egg, Puptune, Mochi Meow ×2, Black Moon Bear, Clownfish | **wrawixx**: Ride-A-Pet Potion |
@@ -46,14 +54,6 @@ _Updated 2026-12-05 00:11 UTC by the scrape workflow._
 | 00:06 | **Gabriele143love**: Pig (R), Pig | **luis_juega5**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×10 |
 | 00:06 | **danyatop99**: Strawberry Shortcake Bat Dragon (FR), Turtle (FR), Fairy Bat Dragon (FR), Ride-A-Pet Potion | **Catalina124680a**: Strawberry Shortcake Bat Dragon (NFR) |
 | 00:06 | **lera5132**: Fly-A-Pet Potion | **App1e_ju1c33**: Unicorn ×2 |
-| 00:06 | **aloneiremgamer**: Ancient Dragon | **md5scPlu45**: Retired Egg ×3 |
-| 00:06 | **wldnsdlrnldudna**: Cherry-On-Top, Skele-Rex (NFR), Zombie Wolf (N), Diamond Albatross | **mk1qez**: Dragonfruit Fox (M) |
-| 00:06 | **sonik_xlp**: Dragonfruit Fox ×17 | **sells896**: Cow (FR) |
-| 00:06 | **UnLego_Inocente**: Grim Dragon | **luis_juega5**: Zombie Buffalo (NFR) |
-| 00:06 | **Sksisisisiskskjssja**: Onza (NR), Cat (MR) | **Secret_Secretov321**: Ride-A-Pet Potion |
-| 00:06 | **coolsers28**: Ride-A-Pet Potion ×6 | **Angelbatista_me2**: Coyote (MFR) |
-| 00:06 | **kirw_eqq**: Bison (M), Thunderfisher (N) | **Robert_mila**: Ride-A-Pet Potion |
-| 00:06 | **Joryiyyy**: Ride-A-Pet Potion ×6, Fly-A-Pet Potion, Dango Penguins | **iDontKnowYou89844**: Munchkin Cat |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
