@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 23:01 UTC by the scrape workflow._
+_Updated 2026-12-05 23:10 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 23:01 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 164,127 | 2026-12-05T23:01 |
+| elve | 25 | 165,135 | 2026-12-05T23:10 |
 
-## AMVGG completed trades: 115,796 total
+## AMVGG completed trades: 115,848 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 6,002 |
+| 2026-12-05 | 6,054 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 23:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:00 | **gongseni**: Strawberry Hatchlings, Fly-A-Pet Potion | **1vrl0l**: Elephant (FR) |
-| 23:00 | **XxkfirxbushxX**: Haetyphoon (N) | **aioqjwde93**: Strawberry Hatchlings (FR) |
-| 22:55 | **mlmilmcm**: Bunny Swirl (N) | **snack4132**: Pupcicle (N) |
-| 22:55 | **annavik56**: Ride-A-Pet Potion ×3, Gemstone Egg ×2, Purrowl ×2 | **Kir4kaa**: Pet Handler Pro Certificate ×2 |
-| 22:55 | **Robloxian19039878**: Strawberry Hatchlings | **XxkfirxbushxX**: Haetyphoon (N) |
-| 22:55 | **yagami_light171**: Arctic Dusk Dragon (NFR) | **Sofiaeftychiou**: Strawberry Hatchlings |
-| 22:55 | **Gabi_armyeblink**: Ezo Flying Squirrel (N) | **KaRoLiNa12play13**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 22:55 | **elchris2008**: Strawberry Hatchlings (M) | **Vickersplays**: Undead Jousting Horse (FR), Cow (R), Jekyll Hydra (R), Turtle (NFR) ×2, Turtle (R), Werewolf (FR), Kangaroo |
-| 22:55 | **EEVADISTA**: Swan (NFR), Pet Handler Pro Certificate, Fly-A-Pet Potion | **xXSmol_Dino**: Strawberry Hatchlings |
-| 22:55 | **amandastetic77**: Strawberry Hatchlings ×3 | **Reterirbair1989**: Siamese Cat (NFR) |
-| 22:55 | **pynezca_love**: Strawberry Hatchlings, Samoyed (NR) | **Vickersplays**: Kangaroo (R) |
-| 22:55 | **iiSadMango**: Unicorn Horn, Ice Cream Cone Hat ×2, Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×8 | **LoveMeganFromKatseye**: Siamese Cat (NFR) |
-| 22:55 | **remdoesntsleep**: Kiwi Kiwi, Squid | **soniks554**: Ride-A-Pet Potion |
-| 22:55 | **Robloxian19039878**: Haetyphoon ×3, Purrowl | **Spongebobgivingbirth**: Strawberry Hatchlings |
-| 22:55 | **ningnity**: Goat (MFR), Munchkin Cat | **caxar_ok2351**: Cryptid (FR) |
+| 23:10 | **keoss1579**: Strawberry Hatchlings (FR), Ride-A-Pet Potion | **Africangreylover1**: Kangaroo (FR) |
+| 23:10 | **keoss1579**: Strawberry Hatchlings | **peaxhymxmo**: Bush Elephant (R) |
+| 23:10 | **Ameera_109**: Dango Penguins (R) | **kittykornlovebird**: Ride-A-Pet Potion ×2 |
+| 23:10 | **netburner247**: Fallow Deer (R), Owlbear (FR), Dragonfruit Fox (R), Corn Doggo, Unicorn Ducky | **mychemgeek**: Strawberry Hatchlings |
+| 23:10 | **AlastorDanger**: Fairy Bat Dragon (FR) | **Strang3rL30**: Kangaroo (FR), Jester Dragon, Rose Dragon (R) |
+| 23:10 | **ylv1x**: Ezo Flying Squirrel | **KaRoLiNa12play13**: Snowball Pet |
+| 23:10 | **YXxFanxXY**: Haetyphoon ×4 | **36k_vibezzzzz12newac**: Kangaroo (FR) |
+| 23:10 | **el_juli2000**: Alley Cat | **Pretty_P2011**: Naga Dragon (FR), French Bulldog |
+| 23:10 | **TT_0qwerty45**: Matcha Cat (MFR), Turkey (MFR), Mule (MFR), Scarebear (MFR), Ram (MFR), Yeti (MFR), Amami Rabbit (MFR), Royal Palace Spaniel (MFR) | **drewsy234yolo**: Frost Dragon (FR) |
+| 23:10 | **Ezra_Rush201712**: Ride-A-Pet Potion, Crystal Egg ×15 | **TrixieLulamoon41**: Fly-A-Pet Potion |
+| 23:10 | **Shadowinthedark456**: Green Amazon (MR), Burger Bear (M), Great Pyrenees (MR) | **ollxcq**: Strawberry Hatchlings (FR) |
+| 23:10 | **starIastic**: Pain au Chat (MFR) | **BillCipherLover1st**: Cozy Cabin |
+| 23:10 | **FrostyLife8382**: Ride-A-Pet Potion | **icysnow150**: Gemstone Egg ×2 |
+| 23:10 | **martypecora**: Diamond Ladybug, Queen Bee, Golden Penguin, Count Slothula (N), Frog (NR), Wolf (N), Alley Cat (R), Snow Monkey, Slime | **deathp1ts**: Strawberry Hatchlings |
+| 23:10 | **GalaxyCat_X5**: Tutu, Back Taco | **bodnarec**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
