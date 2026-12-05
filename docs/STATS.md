@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 09:31 UTC by the scrape workflow._
+_Updated 2026-12-05 09:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 09:31 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 110,335 | 2026-12-05T09:31 |
+| elve | 25 | 111,153 | 2026-12-05T09:40 |
 
-## AMVGG completed trades: 111,387 total
+## AMVGG completed trades: 111,402 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 1,593 |
+| 2026-12-05 | 1,608 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 09:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:30 | **MISCHANYA1890**: Ride-A-Pet Potion, Capricorn (R) | **Crystal_andLisa**: Apple Owl, Glyptodon Ducky (M), Amami Rabbit, Alicorn ×2, Crystal Egg |
-| 09:30 | **samesame1279**: Evil Unicorn (FR) | **traumabruises**: Honey Badger (MFR) |
-| 09:30 | **Rose1616160**: Fly-A-Pet Potion ×2 | **Puddingxcutoy**: Gaelic Fae (R), Snow Monkey |
-| 09:30 | **berry_karie**: Alpaca | **kroko182**: Cabbit (FR), Rain Boots |
-| 09:30 | **Crystal_xyts**: Fly-A-Pet Potion | **iccsk_y**: Dragonfruit Fox |
-| 09:30 | **Aheli135**: Munchkin Cat (FR) | **love_eelleenn**: Irish Water Spaniel (R), Alley Cat, Black Springer Spaniel (R) |
-| 09:30 | **Aslyloving123**: Dango Penguins, Mushroom Friend, Kiwi Kiwi, S'mores Raccoon | **ugl4st3phan**: Ride-A-Pet Potion ×4 |
-| 09:30 | **00099hh1**: Lion (FR), Bready Necklace | **ndjJidjfhbnmnbvbmfg**: Unicorn (MFR) |
-| 09:30 | **Allieiiiwiw**: Retired Egg ×5 | **Mukomi1888**: Alicorn |
-| 09:30 | **natawwix**: Fly-A-Pet Potion ×4 | **blight_shine00**: Unicorn ×8 |
-| 09:30 | **natawwix**: Fly-A-Pet Potion ×3 | **blight_shine00**: Unicorn ×6 |
-| 09:30 | **diuci8**: Clementine Owl | **akima123939**: Indian Leopard |
-| 09:30 | **llminju**: Thunderfisher ×2, Dragonfly ×2 | **booluqx**: River Otter |
-| 09:30 | **FlyToTheSaturn**: Monkey (FR), Ox (N), Crab, Hermit Crab ×2, Toucan (R), Merhorse, Rabbit (R), Sunflower Friend, Deinonychus, Dingo ×2, Rock, Bandicoot, Garden Snake, Ground Sloth | **mesherinmaz**: Fly-A-Pet Potion |
-| 09:30 | **Niinmh754**: Fly-A-Pet Potion | **adorable_rhian**: Hooray Pink Mega Neon Paint, Blue Boohoo Mega Neon Paint |
+| 09:40 | **FlyToTheSaturn**: Sock Chew Toy ×2, Kangaroo Pogo ×2, Sleigh Bells Rattle ×2, Santa Rattle, Dragon Balloon ×2, Banana Plush, Heart Balloon, Turkey Plush, Cookie Dough Plush ×3, Candle | **XianYunLove**: Fly-A-Pet Potion |
+| 09:40 | **Puddingxcutoy**: Llama (R) | **FAEEETYP**: Ride-A-Pet Potion ×2 |
+| 09:40 | **vikatopchik_00**: Balloon Unicorn (FR), Shrew, Pancake Stack, Spring Bunny Nose, Ride-A-Pet Potion, Ocelot (M) | **Anabellasilva2**: Parrot (FR), Sugar Glider (FR) |
+| 09:40 | **vfiffj574**: Kangaroo (FR), Kangaroo (R), Velocirooster ×2, Ride-A-Pet Potion ×2, Halloween Slime Mega Neon Paint | **kxrinavsp**: Turtle (NFR) |
+| 09:40 | **adoptrade12**: Shrew (NFR) | **SadieVangShort**: Fly-A-Pet Potion ×12 |
+| 09:40 | **jess222091**: African Wild Dog, Fly-A-Pet Potion | **nathyfr1**: Crow (FR) |
+| 09:40 | **NotSweatyOnion**: Kangaroo, Arctic Dusk Dragon (FR) | **verzlove68**: Haetyphoon (N) |
+| 09:40 | **makaka_girls0**: Border Collie (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Glormy Crab | **Piffy4653**: Kangaroo (R) |
+| 09:40 | **Cevlo2**: Crocodile (R), Arctic Fox (FR), Goldhorn (R), Fly-A-Pet Potion | **VULL317**: Turtle (FR) |
+| 09:40 | **apriliyze**: Cow (FR), Cow (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Poodle (M) | **TwistedK1tty**: Cow (NFR) |
+| 09:40 | **hanjenny8**: Candicorn (R) | **Acorn_24446**: Dango Penguins ×10 |
+| 09:40 | **Wansabana**: Dango Penguins ×16 | **Acorn_24446**: Chocolate Chip Bat Dragon (FR) |
+| 09:40 | **Noah1k1n**: Cow (R), Unicorn (R), Kangaroo (FR), Mighty Haetyphoon Animated Sticker | **wraithstorm2010yt**: Dalmatian (FR) |
+| 09:40 | **KANET_GIRL**: Shadow Dragon Ducky (R), Pupcicle, DJ Snooze, Cattuccino | **SIGMA_WOME516**: DJ Snooze (FR) |
+| 09:40 | **M4elle4**: Christmas Pudding Pup | **angel_647222**: Unicorn (NFR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
