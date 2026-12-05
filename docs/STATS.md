@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 16:55 UTC by the scrape workflow._
+_Updated 2026-12-05 17:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 16:55 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 138,405 | 2026-12-05T16:55 |
+| elve | 25 | 138,489 | 2026-12-05T17:01 |
 
-## AMVGG completed trades: 113,467 total
+## AMVGG completed trades: 113,494 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 3,673 |
+| 2026-12-05 | 3,700 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 16:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:55 | **Lerunhi**: Shark (NFR), Pirate Hermit Crab (NR), Unicorn (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **qvsxia**: Kangaroo (FR) |
-| 16:55 | **luis_juega5**: Fallow Deer (N), Black Springer Spaniel (MFR), Solaris | **lilliesautumn**: Mini Pig |
-| 16:55 | **Monkey80908banana**: Strawberry Tortle, Border Collie, Ice Cream Hermit Crab, Harp Seal | **margini_mini**: Siamese Cat, Munchkin Cat |
-| 16:55 | **Silv_ry**: Balloon Unicorn (FR), Cryptid (FR), Kangaroo (FR), Spring Bunny Hood ×3 | **KanskjeMatilde**: Parrot (NFR) |
-| 16:55 | **Mirag307Blastc**: Cryptid (FR), Ride-A-Pet Potion ×2 | **margini_mini**: Candicorn (FR), Albino Monkey (FR), Strawberry Tortle, Turtle (FR), Kangaroo (FR), Werewolf (FR) |
-| 16:55 | **LiFoMeX_XXO**: Pain au Chat ×4 | **T0rturedSolaris**: Ride-A-Pet Potion |
-| 16:55 | **wolfje51**: Copycat (NFR) | **Paipapaprapaa**: Copycat (N), Fly-A-Pet Potion |
-| 16:55 | **x2Avav**: Copycat (NFR), Dragonfruit Fox (NFR), Slimingo (MFR), Frog (MFR), Glormy Dolphin (MR), Silly Duck (N), Meerkat (FR), Fly-A-Pet Potion ×2 | **Tiipawz**: Cow (NFR) |
-| 16:55 | **AmvggPi0n41K**: Leopard Shark (MFR), Orange Butterfly (MFR), Cow Calf (MFR) | **Tiipawz**: Dalmatian (FR) |
-| 16:55 | **CEMEH_HOCKOB**: Chihuahua ×4 | **T0rturedSolaris**: Ride-A-Pet Potion |
-| 16:55 | **im_a1star4**: Fly-A-Pet Potion, Dracula Parrot | **Dashweflyyy**: Golden Lettuce |
-| 16:55 | **fito2385**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×11 | **Dino4ka_56**: Fairy Bat Dragon (FR) |
-| 16:55 | **Whit3_Man52**: Ride-A-Pet Potion, Pain au Chat | **mcfloatp**: Ruff, Strawberry Clip |
-| 16:55 | **elglha**: Ballet Swan (R), Haetyphoon, Copycat (R) | **z1ooam**: Border Collie (R) |
-| 16:55 | **Ameera_109**: Dragonfruit Fox ×4, Clownfish ×2 | **aliir1875**: Husky (NR) |
+| 17:00 | **ShadyPalmTrees**: Cryptid (FR) | **gogosicavesela1**: Chocolate Chip Bat Dragon (NFR), Strawberry Tortle, Fly-A-Pet Potion |
+| 17:00 | **nolosew22445**: Haetyphoon | **CalvinGwenBob**: Copycat |
+| 17:00 | **Egorgoric13**: Snow Owl (R) | **ikabackflip**: Ride-A-Pet Potion |
+| 17:00 | **Egorgoric13**: Axolotl (R) | **ikabackflip**: Ride-A-Pet Potion |
+| 17:00 | **Silkyhand**: Fly-A-Pet Potion ×3 | **MiLkas_20111**: Copycat |
+| 17:00 | **xXVeryCuteCowXx**: Cow (FR) | **yuioedf**: Goose (R) |
+| 17:00 | **niyashimo**: Frostbite Bear (FR) | **frergthadfe**: Shark (NFR), Haetyphoon (R), Ride-A-Pet Potion ×2 |
+| 17:00 | **kfyhdr**: Peppermint Penguin (FR), Ride-A-Pet Potion ×2 | **TurochkaGG**: Chocolate Chip Bat Dragon (FR) |
+| 17:00 | **XSamxggX**: Turtle (FR) | **Nikash_g4**: Fly-A-Pet Potion, Ride-A-Pet Potion ×4, Kangaroo (FR) |
+| 17:00 | **SUAA_MYLOVE**: Mini Pig (R) | **impsycho1234im**: Strawberry Shortcake Bat Dragon (FR) |
+| 17:00 | **amvgg_trades0**: African Wild Dog (FR), Frost Unicorn (NFR) | **anekalubitnaruto**: Bush Elephant (MFR) |
+| 17:00 | **Hello_G3abs**: Phantom Dragon, Jiggly Jerboa (M), Milk Choccybunny (M), Snow Cloud Wings | **0_0ship21**: Haetyphoon |
+| 17:00 | **s0larzxxxx**: Frost Fury (MFR), Dragonfruit Fox (MFR), Mini Pig (FR), 2022 Birthday Party Hat ×2, 2022 Birthday Cake | **alimohamd00**: Owl (FR) |
+| 17:00 | **Savvium**: Spinosaurus, Stray Cat Dragon | **Noyniya**: Ride-A-Pet Potion |
+| 17:00 | **XxhoneylunaxXx**: Ride-A-Pet Potion ×6, Squid | **Kvas_028473**: Dragonfruit Fox ×4 |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
