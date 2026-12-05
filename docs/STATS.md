@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 01:01 UTC by the scrape workflow._
+_Updated 2026-12-05 01:10 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 01:01 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 81,205 | 2026-12-05T01:01 |
+| elve | 25 | 81,990 | 2026-12-05T01:10 |
 
-## AMVGG completed trades: 109,961 total
+## AMVGG completed trades: 110,001 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 167 |
+| 2026-12-05 | 207 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 01:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:00 | **Zutory_BestSimp**: Pupcicle ×5 | **vryxsian**: Pupcicle (N) |
-| 01:00 | **kourabies31415**: Kangaroo (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Snow Puma (NFR), Paint Sealer ×3 | **kitty_cat5335**: Turtle (FR) |
-| 01:00 | **Carmelia7800**: Winter Buck | **kawaiMiku11**: Soulfire Animated Sticker, Purrowl, Rhino Beetle, Black Marlin, Pandaguin Glooptodog, Swordfish, Caramelgeist, Mahi Mahi |
-| 01:00 | **DunayWolf**: Fly-A-Pet Potion ×3 | **Katenka167**: Chicken (NFR) |
-| 00:55 | **arttupppa**: Evil Unicorn (MFR), 2022 Birthday Party Hat | **Flick_Pixel2010**: Shadow Dragon (FR), Frost Unicorn (NFR), Grim Dragon (NFR) |
-| 00:55 | **glorimin21**: Unicorn ×2, Ibis | **AN4AAA4A4**: Fly-A-Pet Potion |
-| 00:55 | **Zombie_8803**: Siamese Cat | **Laendkuwhfiwhhfkjwh**: Tree Kangaroo (NFR), Tree Kangaroo (NR), Tree Kangaroo, Ride-A-Pet Potion ×2 |
-| 00:55 | **EthanNovaZoom2024**: Crocodile (R) | **AutoTradeCommission**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×2 |
-| 00:55 | **itzzdxavid**: Balloon Unicorn (FR), Golden King Penguin (NR) | **is_Hector**: Parrot (FR), Kangaroo (FR) |
-| 00:55 | **hexyhexx**: Turtle (FR), Scarebear (MFR), Swordfish (MF) | **TT_0qwerty45**: Arctic Reindeer (FR) |
-| 00:55 | **catik56392**: Border Collie (R) | **ilovesweets1234584**: Candicorn (R) |
-| 00:55 | **daisiepawss**: Amber Butterfly (M) | **guten_14**: Ride-A-Pet Potion |
-| 00:55 | **Heybolloboom**: Haetae (NFR) | **leftmyhoodie**: Pink Cat (MFR), Happy Clam (MFR), Hare (MFR), Gaelic Fae (MFR), Golden Chow-Chow (MFR), Chocolate Dutch Guinea Pig (MFR), Toy Monkey (MFR), Majestic Pony (MFR), Bunny Swirl (MR) |
-| 00:55 | **yeetimaheadout7**: Strawberry Tortle, Ride-A-Pet Potion | **zanesab2**: Candicorn (R), Harp Seal |
-| 00:55 | **Zutory_BestSimp**: Zombie Wolf (R), Vanilla Penguin (R) | **holixd489632**: Cattuccino (M) |
+| 01:10 | **XxZaedxxs**: Stray Cat Dragon (M) | **helloiam_spongebob**: Fly-A-Pet Potion |
+| 01:10 | **hahabro_wutup**: Chocolate Chip Bat Dragon (MFR), Arctic Fox, Tortuga de la Isla (R), Toaster Hat | **starrykniightt**: Arctic Fox (MFR), Dalmatian (NFR), Groundhog (MFR), Alley Cat (MR), 2022 Birthday Party Hat |
+| 01:10 | **YoungLes1**: Bat Dragon (FR) | **NaLuJoa2**: Balloon Unicorn (FR), Haetae (FR), Crow (FR), Owlbear (MFR), Lion Cub (MFR), Christmas Pudding Pup (MFR), Alpaca (R), 2022 Birthday Party Hat, Unicorn Horn, Brown Bear (NFR) |
+| 01:10 | **dimon221221332**: Ride-A-Pet Potion ×11 | **GiaxKam**: Unicorn (M) |
+| 01:10 | **iiiPinkyBlossomx**: Crystal Egg ×15 | **Browniebearxo**: Ride-A-Pet Potion |
+| 01:10 | **LORDZ_999**: Husky (MFR) | **kingyaya1480**: Yule Log Dog (MFR) |
+| 01:10 | **Xx6mentos9xX**: Kangaroo (NFR), Frost Unicorn (R), Albino Monkey (FR) | **JackpotEntity**: Hedgehog (FR) |
+| 01:10 | **0MGXALIS**: Ice Cream Hermit Crab (MFR), Golden Penguin (MFR), Mule (MFR), Blue Ringed Octopus (MFR), Sweetheart Rat (MFR) | **zeejnaa**: Lion Cub (MFR) |
+| 01:10 | **iiiPinkyBlossomx**: Crystal Egg ×15 | **isundxys**: Ride-A-Pet Potion |
+| 01:10 | **diamondwillow00**: Admin Abuse Egg ×16 | **Catapula594**: Hooray Pink Mega Neon Paint |
+| 01:10 | **Sksisisisiskskjssja**: Red Dutch Guinea Pig | **Ilovdsonics**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 01:10 | **puredl0vee**: Arctic Reindeer (MFR) | **SmallestMascot**: Frost Dragon (FR) |
+| 01:10 | **isaiasPROfs**: Arctic Dusk Dragon (FR), Diamond Hummingbird, Ghost Dog (NR), Ghost (MR) | **kaien12322**: Frostbite Bear |
+| 01:10 | **marsel_bananov**: Cupid Dragon (NFR), Shark Puppy (R) | **Boo_kittykitty**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:10 | **Maryha0243**: Turtle (FR) | **SirCartier410**: Fly-A-Pet Potion ×13 |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
