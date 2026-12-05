@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 11:40 UTC by the scrape workflow._
+_Updated 2026-12-05 11:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 11:40 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 118,554 | 2026-12-05T11:40 |
+| elve | 25 | 118,614 | 2026-12-05T11:45 |
 
-## AMVGG completed trades: 111,888 total
+## AMVGG completed trades: 111,917 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 2,094 |
+| 2026-12-05 | 2,123 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 11:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:40 | **lemon55001**: Fly-A-Pet Potion | **loiol1004**: Fire Mare (N), Classic Teapot (N) |
-| 11:40 | **grijfe8r**: Dragonfruit Fox | **catoqd**: Ride-A-Pet Potion ×2 |
-| 11:40 | **svetap112233**: Ride-A-Pet Potion | **Goodnews2013**: Little Lamb (M) |
-| 11:40 | **Bluethekittem**: Albino Gorilla (NFR), Llama (NR), Sushi Penguin (N), King Bee (NR) | **andzdza**: Cloud Car |
-| 11:40 | **HeizolRetri**: Mighty Haetyphoon Animated Sticker ×4 | **lilliebooz**: Fly-A-Pet Potion |
-| 11:40 | **Swan_Couture**: Hare (MFR), Snowball Pug (MFR) | **courtney201010**: Hedgehog (FR) |
-| 11:40 | **pluniae**: Peachick | **molqrx**: Retired Egg ×18 |
-| 11:40 | **themudwizard**: Ride-A-Pet Potion | **Dasha_melody123**: Toasty Red Panda (F) |
-| 11:40 | **FatCaseOOh**: Pandaguin Glooptodog (M), Poodle (MR) | **XzMonolds**: Fly-A-Pet Potion |
-| 11:40 | **faebnny**: Candyfloss Chick (MFR), 2022 Birthday Cake, Ride-A-Pet Potion | **cutesyghali**: Goose (MFR) |
-| 11:40 | **iiceylnx**: Crow (FR) | **sirtimmy1234**: Peppermint Penguin (NFR), Cow (R), Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 11:40 | **AltAdoptMe891**: Tortuga de la Isla (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×7 | **wldnsdlrnldudna**: Kangaroo (FR) |
-| 11:40 | **neversshy**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Pet Handler Pro Certificate | **Stephanie58241**: Arctic Fox (FR) |
-| 11:40 | **altfortrades222**: Ride-A-Pet Potion ×4, Invisible Wings | **Anabellasilva2**: Shrew |
-| 11:40 | **silvergrillx**: Rainbow Maker, Halo, Candyfloss Chick, Spring Bunny Nose | **lockefoo**: Cryptid (FR) |
+| 11:45 | **kaosereyvichit**: Ride-A-Pet Potion | **Figny_tupay**: Shark |
+| 11:45 | **xXziaGirlzX**: Burning Bunny (MFR), Indian Flying Fox (MFR) | **Persephonesv**: Halloween White Ghost Dragon (NFR) |
+| 11:45 | **ssaiito**: Paint Sealer ×13 | **amendnenenen**: Ride-A-Pet Potion |
+| 11:45 | **ChannChaa0**: Golden Dragon, Galapagos Sea Lion (NR) | **Bl00di3d_canines**: Retired Egg ×17 |
+| 11:45 | **Ilovedarya35**: Kangaroo (FR), Flamingo (FR), Winged Tiger (R), Red Dutch Guinea Pig, Dango Penguins, Dragonfruit Fox, Polar Bear (R), Glacier Moth | **Girliejuststfu**: Rainbow Maker |
+| 11:45 | **starswirl_64**: Glyptodon ×4 | **Paifrennnn**: Ride-A-Pet Potion |
+| 11:45 | **Itz_CoffeeMochi**: Brown Bear | **Girliejuststfu**: Alley Cat (FR) |
+| 11:45 | **akeks_74**: Sugar Glider, Ride-A-Pet Potion | **Mrs_tomat1**: Candyfloss Chick (FR), Pink Cat (R) |
+| 11:45 | **Milk_Roblox3001**: Little Lamb (NR), Penguin (R), Admin Abuse Egg | **CMETAHA_2012RR**: Ride-A-Pet Potion |
+| 11:45 | **tutu70956**: Kangaroo (FR), Shark Puppy (FR), Arctic Fox (R), Cat | **Groyidd_gg**: Strawberry Shortcake Bat Dragon (FR) |
+| 11:45 | **345_Dasha345**: Ride-A-Pet Potion | **noyneim_Robloxca**: Pupcicle ×3 |
+| 11:45 | **coqoqek**: River, Muskrat (N), Caramelgeist (N), Thunderfisher (N) | **NarrowFanofdantdm**: Ride-A-Pet Potion |
+| 11:45 | **Stephanie58241**: Arctic Dusk Dragon (FR), Ghost Dog (NFR) | **grijfe8r**: Ride-A-Pet Potion ×8 |
+| 11:45 | **KirbyCubee**: Spinosaurus (MFR), Pain au Chat (MFR) | **arcticm0nkii**: Rain Cloud Hat, Golden Hummingbird (MFR) |
+| 11:45 | **Fiujdloslah875**: Fly-A-Pet Potion ×4 | **loiol1004**: Bunny Swirl (M) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
