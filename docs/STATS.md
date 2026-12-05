@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 19:45 UTC by the scrape workflow._
+_Updated 2026-12-05 19:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 19:45 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 150,138 | 2026-12-05T19:45 |
+| elve | 25 | 151,156 | 2026-12-05T19:55 |
 
-## AMVGG completed trades: 114,478 total
+## AMVGG completed trades: 114,569 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 4,684 |
+| 2026-12-05 | 4,775 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 19:45 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:45 | **inquireese**: Maneki-Neko, Snow Leopard ×2, Deinonychus | **INJVR1ES**: Hooray Pink Mega Neon Paint |
-| 19:45 | **sports_Comet**: Strawberry Hatchlings | **veryyronny**: Ezo Flying Squirrel (N) |
-| 19:45 | **Fox_XfriendX**: Border Collie, Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **grijfe8r**: Strawberry Hatchlings |
-| 19:45 | **thre_1339**: Pain au Chat (N) ×3, Pain au Chat ×4 | **Flower_iwaizumi**: Goldfish (MFR) |
-| 19:45 | **dasha_52363**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion | **serafima271120**: Strawberry Hatchlings |
-| 19:45 | **ksenia_warrior8**: Fly-A-Pet Potion ×4 | **IWantofFeelAlive**: Spring Bunny Feet, Spring Bunny Hood |
-| 19:45 | **Mmoooon_wwh1sp**: Fly-A-Pet Potion, Clockwork Mouse (N) ×2 | **dieforthelasttime**: Ride-A-Pet Potion ×2 |
-| 19:45 | **jellyfish1248396**: Hot Doggo (FR), Tilcayo, Golden Walrus (MFR), S'mores Raccoon (NF) | **Jean_20354**: Strawberry Hatchlings (NFR) |
-| 19:45 | **artem287473**: Strawberry Hatchlings ×3, Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate | **Sofia7432b**: Dalmatian (FR) |
-| 19:45 | **werreriss0**: Spring Bunny Hood ×2, Spring Bunny Nose ×2, Golden Lettuce, Mighty Haetyphoon Animated Sticker | **ST4R_OMGXD**: Strawberry Hatchlings |
-| 19:45 | **PinkyNaw**: Fallow Deer (NFR), Unicorn (NFR), Chihuahua (M), Ride-A-Pet Potion | **U9l9y**: Cabbit (FR) |
-| 19:45 | **lera5132**: Ride-A-Pet Potion ×6 | **TAN_CAMPDVAH**: Goat |
-| 19:45 | **lol1010la**: Ride-A-Pet Potion, Pain au Chat ×4 | **Ming_rm**: Fly-A-Pet Potion |
-| 19:45 | **Kitti_59350**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion ×2 | **IWantofFeelAlive**: Turtle (FR) |
-| 19:45 | **Jollyfun213**: Burger Bear (NR), Panda (FR) | **Shara_xxS**: Ride-A-Pet Potion ×4 |
+| 19:55 | **CatNoirq11**: Pet Handler Pro Certificate, Fly-A-Pet Potion | **Filip_7784**: Shooting Star Board |
+| 19:55 | **ssosena**: Strawberry Hatchlings, Ride-A-Pet Potion ×5 | **cher_namagandaa**: Arctic Fox (NFR) |
+| 19:55 | **inyiuhf**: Peach Owl (NFR), Irish Elk (M), Cute-A-Cabra (MR), Mistletroll (M) | **sugarsaltacc2_0**: Strawberry Hatchlings |
+| 19:55 | **Tates1ush**: Giraffe (NFR), Giant Panda (NFR), Unicorn Horn, Turtle (NFR) | **The1AndOnlyClyde**: Parrot (NFR), Mini Pig (MFR), Border Collie (MFR), Alpaca (MFR), Rainbow Maker, Giraffe Hat, Giraffe Backpack |
+| 19:55 | **Ynxds**: Alpaca (R), Dragonfruit Fox, Dango Penguins, Count Slothula (N), Kiwi Kiwi | **RoseGold_101010**: Goose |
+| 19:55 | **irishazu_2014**: Ezo Flying Squirrel ×2 | **linksss12401**: Ride-A-Pet Potion |
+| 19:55 | **roblox_user_4753536563**: Fly-A-Pet Potion ×8 | **Tirxdv**: Strawberry Hatchlings |
+| 19:55 | **qwwertmjf**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×3 | **heartyouforeva**: Strawberry Hatchlings |
+| 19:55 | **hh666ww**: Ride-A-Pet Potion ×4, Spring Bunny Hood, Little Lamb (NR), Cattuccino (N), Cotton Candy Hat, Ezo Flying Squirrel | **Peach_flower108**: Strawberry Hatchlings |
+| 19:55 | **Hokky_q**: Fly-A-Pet Potion ×9 | **darina_2011m**: Candicorn (FR) |
+| 19:55 | **partechistes97**: Clover Cow (M) | **roblox_user_4753536563**: Ride-A-Pet Potion ×3 |
+| 19:55 | **medxlla**: Pet Handler Pro Certificate | **kokklol_666**: Ride-A-Pet Potion ×2 |
+| 19:55 | **parfaitsugarruwu**: Unicorn Horn | **polina_bombGirl**: Strawberry Hatchlings |
+| 19:55 | **GiraffeFTW**: Kitty Bat (MR) | **dazaiizz_7**: Bunny Swirl (M) |
+| 19:55 | **jsjakakakakak64**: 2021 Uplift Butterfly (N) | **FRIK_RR**: Ostrich (R) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
