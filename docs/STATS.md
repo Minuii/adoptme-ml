@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 13:31 UTC by the scrape workflow._
+_Updated 2026-12-05 13:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 13:31 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 124,953 | 2026-12-05T13:31 |
+| elve | 25 | 125,787 | 2026-12-05T13:40 |
 
-## AMVGG completed trades: 112,377 total
+## AMVGG completed trades: 112,430 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 2,583 |
+| 2026-12-05 | 2,636 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 13:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:30 | **arcticm0nkii**: Cerberus (MFR), Mecha Meow (MFR) | **atracttion**: Dragonfruit Fox (MFR) |
-| 13:30 | **1Thebigbossboy**: Crow (FR), Cryptid (FR), Haetae (FR), Balloon Unicorn (FR), Owlbear (MFR), Copycat (NFR), Candicorn (NFR), Unicorn Horn, Tiny Wings, Toaster Hat, Ice Cream Cone Hat, Water Rabbit (MFR), Moon Rabbit (MR), Amami Rabbit (MFR), Silly Duck (MR) | **Jdjdnx269**: Bat Dragon (FR) |
-| 13:30 | **admegghatcher8**: Ride-A-Pet Potion ×5 | **Gabriele143love**: Lamb (FR), Harp Seal ×2 |
-| 13:30 | **AMOANICOLE78**: Scorching Kaijunior (NR) | **Whit3_Man52**: Fly-A-Pet Potion ×5 |
-| 13:30 | **mariagmia**: Gemstone Egg, Purrowl ×6, Ancient Dragon | **itsme_claire000**: Ride-A-Pet Potion |
-| 13:30 | **KirbyCubee**: Unicorn (MFR), Chocolate Dutch Guinea Pig (N) | **igvxruu**: Unicorn Horn |
-| 13:30 | **FrostyLife8382**: Ride-A-Pet Potion | **larisa2363**: Gemstone Egg ×2 |
-| 13:25 | **milka_947536**: Balloon Unicorn (FR), Mini Pig (R), Goose (FR), Cabbit (FR), Siamese Cat (R), Candyfloss Chick (R), Border Collie (FR), Shark Puppy (FR), Munchkin Cat (R), Munchkin Cat, Bunny Swirl (MR), Snowball Pug (MR), Hospital Home | **akzoad**: Giraffe (FR) |
-| 13:25 | **666foad**: Elephant (MFR), Hippo (MR) | **katcat_gamer**: Border Collie (MFR) |
-| 13:25 | **sseoyyaaa**: Ride-A-Pet Potion ×2, Pet Handler Pro Certificate | **WuWravenWuW**: Millionaire Mansion |
-| 13:25 | **379x397**: Siamese Cat (FR), Stray Cat Dragon (M) | **RobloxFanNastya44346**: Turtle (FR) |
-| 13:25 | **Casley_rbx**: Cow (FR), Turtle (FR), Siamese Cat (R), Candyfloss Chick (R), Arctic Fox (R), Copycat, Fly-A-Pet Potion | **amiaaaa20**: Cryptid (FR) |
-| 13:25 | **Sofxg4**: Stray Cat Dragon (N) ×2, Ride-A-Pet Potion | **esther3lla**: Dango Penguins |
-| 13:25 | **lashayasadm**: Ride-A-Pet Potion ×5 | **SheilaPlays12**: Haetyphoon |
-| 13:25 | **missy_Artz**: Crow (FR) | **Mcdonaldsofaustralia**: African Wild Dog (FR) |
+| 13:40 | **derek_wap**: Jousting Horse (NFR) | **binkyengizmo**: Glormy Leo (NR) |
+| 13:40 | **Noyniya**: Ride-A-Pet Potion ×9, Chipmunk | **gyqquio**: Burger Bear (M) |
+| 13:40 | **zpro_jumpeur**: Dango Penguins ×14 | **Lasagnalover391**: Fairy Bat Dragon (FR) |
+| 13:40 | **KAK_Molo**: Pupcicle (N) ×3 | **viksksq**: Chihuahua (N) ×3 |
+| 13:40 | **Lewraynzz**: Crow, Candicorn (NFR), Vanilla Penguin | **Jdjdnx269**: Balloon Unicorn (FR), Ice Cream Cone Hat, Fly-A-Pet Potion, Santa Hat |
+| 13:40 | **zombiebrain_bleh**: Frost Dragon (FR), Winged Tiger (MFR), Border Collie (MFR), Peppermint Penguin (NFR), Halo, Alpaca, Angel Wings ×2, Sailor Cap | **sashalox13345**: Bat Dragon (FR), Unicorn Horn |
+| 13:40 | **Euiwieii**: Sakura Spirit (FR) | **Dasha0Liza1**: Christmas Pudding Pup (FR) |
+| 13:40 | **Tree092109**: Fly-A-Pet Potion ×10 | **AzamatR11**: Ride-A-Pet Potion ×18 |
+| 13:40 | **Yfyhyfi**: Ride-A-Pet Potion ×7, Shetland Pony Light Brown | **Goodnews2013**: Arctic Fox |
+| 13:40 | **2nvkl**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **Goodnews2013**: Arctic Fox (R) |
+| 13:40 | **j3hr5**: Spring Bunny Hood, Fly-A-Pet Potion ×8 | **NutsLovee**: Unicorn Horn |
+| 13:40 | **holliberi2003**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **wths1n**: Haetyphoon (FR) |
+| 13:40 | **KatsuTatsuya**: Frost Dragon (FR), Cabbit (R), Kangaroo (FR), Turtle (NFR), Cow (FR) | **Hailey_iwjs**: Giraffe (FR), Fly-A-Pet Potion ×3 |
+| 13:40 | **LiamSWC**: Candicorn (NFR), 2022 Birthday Party Hat, Candyfloss Chick (FR), 2022 Birthday Cupcake Shoes, Rain Cloud Hat | **akzoad**: Cryptid (FR) |
+| 13:40 | **DidIJustMakeThisAcc**: Turtle Doves (N), Birthday Butterfly 2024 (N), Bullfrog (N), Urchin (N) | **Vikakelera**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
