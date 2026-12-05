@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 11:31 UTC by the scrape workflow._
+_Updated 2026-12-05 11:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 11:31 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 117,619 | 2026-12-05T11:30 |
+| elve | 25 | 118,554 | 2026-12-05T11:40 |
 
-## AMVGG completed trades: 111,834 total
+## AMVGG completed trades: 111,888 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 2,040 |
+| 2026-12-05 | 2,094 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 11:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:30 | **grijfe8r**: Ride-A-Pet Potion ×18 | **lzxsre**: Dragonfruit Fox ×9 |
-| 11:30 | **HMH_520**: Elephant (R), Pig (F), Arctic Fox, Puffin | **1harining**: Strawberry Shortcake Bat Dragon (FR) |
-| 11:30 | **ljwempire777**: Groundhog (MFR), Pancake Stack | **starrykniightt**: Zombie Wolf (MFR), Toaster Hat, Shark Puppy (NFR), Tortuga de la Isla (R), Vampire Dragon (R) |
-| 11:30 | **diss0c1at1on**: Monkey (NR), Sloth (R), Samoyed (N), Milk Choccybunny (N), Admin Abuse Egg ×3 | **Vikakelera**: Fly-A-Pet Potion |
-| 11:30 | **TrvstedEmX**: Pain au Chat ×8 | **Pinky_Darckling**: Fly-A-Pet Potion |
-| 11:30 | **l4nwhl**: Berry Cool Cube (N) | **XSad_CharaX**: Fly-A-Pet Potion |
-| 11:30 | **tinerisarat**: Budgie Witch (M), Cattuccino (N), Princess Mare (N) ×2 | **xMooncalfx**: Ride-A-Pet Potion |
-| 11:30 | **diego20731**: African Wild Dog (FR), Turtle (FR), T-Rex (NR), Icey Aura | **sveta01_01**: Winged Tiger (MFR) |
-| 11:30 | **Nola1234512345**: Squid (N), Maneki-Neko (N), Dire Wolf (N), Malaysian Tapir (N) | **Charli_Tapo4ek**: Glyptodon (M) |
-| 11:30 | **AltForGgg1**: Dragonfruit Fox (MFR), Cherry-On-Top, Leopard Cat (MFR) | **amvgg_acc7**: Ballet Swan (MFR) |
-| 11:30 | **OwO98759**: Arctic Dusk Dragon (NFR), Gingerbread Reindeer, Happy Duckling, Snow Monkey, Cheetah | **ylyzacanete**: Frostbite Bear, Strawberry Penguin |
-| 11:30 | **atracttion**: Flash Weasel (M) | **Lilsx10x**: Tree Kangaroo (MFR), Firefly (MFR), Violet Butterfly (MFR) |
-| 11:30 | **MapleLull**: Cow (FR), Polar Bear | **28qVibezz**: Strawberry Shortcake Bat Dragon (FR) |
-| 11:30 | **hoya9906ss**: Fairy Bat Dragon (R), Naga Dragon (FR) | **tytyty_1357937**: Turtle (FR) |
-| 11:30 | **Auds191102**: Groundhog (MFR), Tuxedo Cat (MFR), Rain Cloud Hat, Unicorn Horn | **itsnotv343**: Siamese Cat (MFR) |
+| 11:40 | **lemon55001**: Fly-A-Pet Potion | **loiol1004**: Fire Mare (N), Classic Teapot (N) |
+| 11:40 | **grijfe8r**: Dragonfruit Fox | **catoqd**: Ride-A-Pet Potion ×2 |
+| 11:40 | **svetap112233**: Ride-A-Pet Potion | **Goodnews2013**: Little Lamb (M) |
+| 11:40 | **Bluethekittem**: Albino Gorilla (NFR), Llama (NR), Sushi Penguin (N), King Bee (NR) | **andzdza**: Cloud Car |
+| 11:40 | **HeizolRetri**: Mighty Haetyphoon Animated Sticker ×4 | **lilliebooz**: Fly-A-Pet Potion |
+| 11:40 | **Swan_Couture**: Hare (MFR), Snowball Pug (MFR) | **courtney201010**: Hedgehog (FR) |
+| 11:40 | **pluniae**: Peachick | **molqrx**: Retired Egg ×18 |
+| 11:40 | **themudwizard**: Ride-A-Pet Potion | **Dasha_melody123**: Toasty Red Panda (F) |
+| 11:40 | **FatCaseOOh**: Pandaguin Glooptodog (M), Poodle (MR) | **XzMonolds**: Fly-A-Pet Potion |
+| 11:40 | **faebnny**: Candyfloss Chick (MFR), 2022 Birthday Cake, Ride-A-Pet Potion | **cutesyghali**: Goose (MFR) |
+| 11:40 | **iiceylnx**: Crow (FR) | **sirtimmy1234**: Peppermint Penguin (NFR), Cow (R), Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 11:40 | **AltAdoptMe891**: Tortuga de la Isla (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×7 | **wldnsdlrnldudna**: Kangaroo (FR) |
+| 11:40 | **neversshy**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Pet Handler Pro Certificate | **Stephanie58241**: Arctic Fox (FR) |
+| 11:40 | **altfortrades222**: Ride-A-Pet Potion ×4, Invisible Wings | **Anabellasilva2**: Shrew |
+| 11:40 | **silvergrillx**: Rainbow Maker, Halo, Candyfloss Chick, Spring Bunny Nose | **lockefoo**: Cryptid (FR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
