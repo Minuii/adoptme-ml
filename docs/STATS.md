@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 21:01 UTC by the scrape workflow._
+_Updated 2026-12-05 21:10 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 21:01 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 155,369 | 2026-12-05T21:01 |
+| elve | 25 | 156,432 | 2026-12-05T21:10 |
 
-## AMVGG completed trades: 115,054 total
+## AMVGG completed trades: 115,119 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 5,260 |
+| 2026-12-05 | 5,325 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 21:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:00 | **Ambiiixo**: Flamingo (R), Alley Cat (NFR), Christmas Pudding Pup, Ride-A-Pet Potion | **RBLX_sophiaOmg**: Hot Doggo (FR) |
-| 21:00 | **Summer_pookie11**: Strawberry Hatchlings | **RandomPersonx626x**: Rain Cloud Hat |
-| 21:00 | **Kids_535353**: Ride-A-Pet Potion, Indian Leopard | **Mrs_tomat1**: White Chef Hat, Purple Heart Glasses, Chick Backpack, Love Letter |
-| 21:00 | **raindow_ivan**: Parrot (FR), Turtle (FR), Winged Tiger, Hammerhead Shark (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **3mm1_Cat**: Owl (FR) |
-| 21:00 | **bay_urbae**: Kangaroo (FR), Unicorn (NFR), Dango Penguins (R), Turkey (FR), Koala (FR), Sloth (FR) | **31kViskiliNoodle**: Fairy Bat Dragon (FR) |
-| 21:00 | **model_kisses**: Ride-A-Pet Potion ×2 | **noobek8282**: Teddy Bear Friend (M) |
-| 21:00 | **The1AndOnlyClyde**: Giraffe (NFR), Bat Dragon (NFR), Arctic Reindeer (FR), Halo | **strawberry560976**: Giraffe (MFR), Hot Doggo (MFR) |
-| 21:00 | **twinkbeater101**: Ballet Swan (N) | **Pierrot_gav**: 2022 Birthday Cupcake Shoes |
-| 21:00 | **Eliaam0_0**: Pancake Stack | **noobek8282**: Ride-A-Pet Potion ×2 |
-| 21:00 | **XIMENA_KAWAII8**: Zombie Buffalo (F) | **Catyy1123**: Zombie Buffalo (R) |
-| 21:00 | **Bl31Z_01**: Jester Dragon, Red Dutch Guinea Pig | **cepitx7058**: Copycat (FR), Ride-A-Pet Potion |
-| 21:00 | **MaxxieThePuppy**: Grim Dragon (FR) | **Rains_YT**: Siamese Cat (FR) |
-| 21:00 | **Lost_Cvpid**: Fly-A-Pet Potion | **Ami_Mixed**: Ride-A-Pet Potion ×2 |
-| 21:00 | **Nastya_Mihalyk**: Arctic Fox (R) | **luvyerh**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 |
-| 21:00 | **josuebogarr**: Unicorn Horn | **SpiritualMary10**: Strawberry Hatchlings (FR), Pet Handler Pro Certificate |
+| 21:10 | **julabr126**: Candicorn | **v1may1v**: Strawberry Hatchlings (R) |
+| 21:10 | **NataliaisaMB2020**: Unicorn Horn, Propeller Hat | **exlopal**: 2022 Birthday Party Hat |
+| 21:10 | **Olivia_luvsyou19**: Cake Friend (MFR) | **CutesyMaddieee**: Strawberry Hatchlings |
+| 21:10 | **PixiePawsTrade**: Haetyphoon | **MiLka_112A**: Ezo Flying Squirrel (N) |
+| 21:10 | **WellOne123**: Strawberry Tortle | **mili8xxz_bro**: Strawberry Hatchlings |
+| 21:10 | **kitik199**: Black Macaque (MFR), Blue Ringed Octopus (MFR) | **Qyung_1**: Sushi Penguin (MFR) |
+| 21:10 | **frozenVIK**: Mochi Meow (R), Chameleon, Wolf, Shadow Dragon Ducky, Stray Cat Dragon, Skelicorn, Hooray, Rainbow Stroller, Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2, Husky (R), Octopus (R) | **Katya_1922**: Strawberry Hatchlings |
+| 21:10 | **Herbert_Hoo**: Fly-A-Pet Potion ×2, Chocolate Dutch Guinea Pig | **love151444**: Ratatoskr (MFR) |
+| 21:10 | **zpro_jumpeur**: Cow (FR), Fairy Bat Dragon (FR) | **KENZINMARS**: Strawberry Hatchlings ×4 |
+| 21:10 | **jeangot19**: Crystal Egg ×15 | **Nevaeh_sxfte**: Ride-A-Pet Potion |
+| 21:10 | **Omar2002548**: Violet Butterfly (N) | **GL0SSY3V1BES**: Copycat |
+| 21:10 | **Kjghkkl51**: Strawberry Hatchlings | **Andresjuega002**: Candicorn |
+| 21:10 | **koto_roblou**: Pig, Christmas Pudding Pup, Ride-A-Pet Potion, Pupcicle | **Poor_2rich20267**: Strawberry Hatchlings |
+| 21:10 | **ocsunu_4587**: Strawberry Hatchlings, Munchkin Cat | **FRIK_RR**: Fairy Bat Dragon (FR) |
+| 21:10 | **plushrafa**: Merry Mistletroll (MR) | **COSMIC_STAR362**: Cupid Dragon (FR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
