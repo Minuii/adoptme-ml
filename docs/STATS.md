@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 17:15 UTC by the scrape workflow._
+_Updated 2026-12-05 17:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 17:15 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 139,264 | 2026-12-05T17:15 |
+| elve | 25 | 139,919 | 2026-12-05T17:24 |
 
-## AMVGG completed trades: 113,555 total
+## AMVGG completed trades: 113,587 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 3,761 |
+| 2026-12-05 | 3,793 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 17:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:15 | **Artem_21a2**: Strawberry Tortle, Ride-A-Pet Potion ×4, Cryptid | **lotvsec**: Cow (FR), Cow (R), Kangaroo (NFR), Peppermint Penguin (R) |
-| 17:15 | **whosliae**: Ride-A-Pet Potion, Pet Handler Pro Certificate, Fly-A-Pet Potion | **mito_ffx**: Copycat |
-| 17:15 | **adoptmeuser2747482**: Super Jetpack | **podoMAX**: Siamese Cat |
-| 17:15 | **maks06062000**: Ant (NR), Water Opossum (R) | **JuniorGok**: Ride-A-Pet Potion |
-| 17:15 | **GamerJazmin_Sofi123**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×6 | **Veronika_ppphc**: Werewolf (FR) |
-| 17:15 | **Xvzlyy**: Moon Rabbit (N), Chocolate Dutch Guinea Pig | **0ali_ice0**: Field Mouse |
-| 17:15 | **Altaccountamvgg1**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Bogdaha955**: Jester Dragon (FR) |
-| 17:15 | **kenzuhie**: Jousting Horse (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×4, Spring Bunny Hood, Spring Bunny Feet | **MmeCharfeddine**: Owlbear (NR) |
-| 17:15 | **aLiEnGiRl_e**: Black Moon Bear (NR) | **SillySausage707**: Ride-A-Pet Potion |
-| 17:15 | **Cxrruptxd_Wxxbs**: Fallow Deer (N), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **luis_juega5**: Fairy Bat Dragon (FR) |
-| 17:15 | **Malina1915**: Fly-A-Pet Potion ×5 | **maani123123**: Pig (R) |
-| 17:15 | **wxhappy**: Crystal Egg ×18 | **zznlix127**: Unicorn |
-| 17:15 | **IWantofFeelAlive**: Ride-A-Pet Potion ×17 | **ILuvRobl0xS0Much**: Kangaroo (R) |
-| 17:15 | **Syzmnshxcm**: Kangaroo (FR), Lynx (MFR), Kitsune (NFR) | **maktraher5678**: Irish Water Spaniel (NFR), Fly-A-Pet Potion, Pet Handler Pro Certificate |
-| 17:15 | **Aikoluuv**: Mini Pig (MFR), Dodo (MFR) | **neo_master4**: Giraffe (FR) |
+| 17:25 | **BlockJvBuilderKvRock**: Turtle (FR) ×4, Crocodile, Catte (N), Spring Bunny Feet | **pepapepa333**: Blazing Lion (FR) |
+| 17:25 | **4NTR1X**: Blazing Lion (FR), Chihuahua, Fairytale Egg ×2, Bat Dragon Sticker | **looperhole2**: Cryptid (FR) |
+| 17:25 | **horusbo111**: Alpaca (FR) | **XxlambadguyxX**: Cabbit (FR) |
+| 17:25 | **nevaletugo**: Owlbear (NR), Shark Puppy (R), Pig, Shrew (R) | **Itz_korblox78**: Arctic Reindeer (FR) |
+| 17:25 | **james342121**: Royal Palace Spaniel (NFR) | **jes_mejesie1**: Snowball Pet (MFR) |
+| 17:25 | **james342121**: Partridge (MFR) | **jes_mejesie1**: Puptune (MFR), Clover Cow (NFR) |
+| 17:25 | **jayden_5757xx**: Matcha Cat | **10_10fing**: Strawberry Shortcake Bat Dragon Backpack |
+| 17:25 | **grijfe8r**: Dragonfruit Fox ×4 | **0MoonlitXMeadow0**: Ride-A-Pet Potion ×7 |
+| 17:25 | **10_10fing**: Ballet Swan (R), Matcha Cat, Red Dutch Guinea Pig, Koala (MFR), Chipmunk (MR), Love Bird (MR), Chicken (R), Mrs. Whiskerpips (M), Winged Horse (NR), Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **J3LLY4H0LDer**: Latte Kitsune (MFR) |
+| 17:25 | **rawr_123459**: Munchkin Cat (R) | **unirkx**: Copycat ×2 |
+| 17:25 | **Fallingblossomzz8**: Jumping Spider (M), Tarantula (M) | **sugarsaltacc2_0**: Pet Handler Pro Certificate |
+| 17:25 | **d3d3d89**: Alicorn (R), Alicorn, Maneki-Neko | **R4kert**: Ride-A-Pet Potion |
+| 17:25 | **cannotaffordme**: Ride-A-Pet Potion, Grim Dragon (R) | **SxgarDaizy**: Quad Stroller, Heart Stroller, GoKart |
+| 17:25 | **cannotaffordme**: Haetae (FR) | **claire78234**: Candicorn (MFR) |
+| 17:20 | **lovenewjeans98**: Owlbear (NFR), Shrew (NR), Shark Puppy (R), Cow, Candicorn, Caterpillar, Chocolate Dutch Guinea Pig, Spring Bunny Feet | **maxioro_135**: Peppermint Penguin (NFR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
