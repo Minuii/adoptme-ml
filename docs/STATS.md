@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 21:55 UTC by the scrape workflow._
+_Updated 2026-12-05 22:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 21:55 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 159,711 | 2026-12-05T21:55 |
+| elve | 25 | 159,802 | 2026-12-05T22:01 |
 
-## AMVGG completed trades: 115,422 total
+## AMVGG completed trades: 115,440 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 5,628 |
+| 2026-12-05 | 5,646 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 21:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:55 | **valebluesnowwolfy**: Fly-A-Pet Potion, Kitty Biscuit | **1xintres1**: Flaming Fox |
-| 21:55 | **lenny2748**: Owl (FR), Kangaroo (FR) | **plooosn**: Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (NFR), Frost Fury (FR), Candyfloss Chick (R) |
-| 21:55 | **tripp1504**: Pupcicle, Gecko, Stray Cat Dragon | **tsmovrol**: Ezo Flying Squirrel, Teddy Bear Friend, Clockwork Mouse |
-| 21:55 | **rose_eunchae2**: Fly-A-Pet Potion ×7 | **MISSISSIPPI20096**: Strawberry Hatchlings |
-| 21:55 | **modelosbuildyourdin**: Cow (FR), Cow (R) ×2, Turtle (FR), Siamese Cat (FR), Elephant (R), Ride-A-Pet Potion ×2 | **samesame1279**: Parrot (FR) |
-| 21:55 | **rose_eunchae2**: Balloon Unicorn (FR) | **TrueGemz**: Strawberry Hatchlings ×11 |
-| 21:55 | **BillCipherLover1st**: Cheetah (NR), Pig | **kaylamicmi**: Candicorn (FR) |
-| 21:55 | **remona223**: Balloon Unicorn (FR), Unicorn Horn ×2, Goose (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×9 | **ssillymizukii**: Frost Dragon (FR) |
-| 21:55 | **only4_tt**: Ezo Flying Squirrel ×2 | **llkkiop12345**: Ride-A-Pet Potion |
-| 21:55 | **thes1llyg00s3**: Chihuahua (MR), Pain au Chat (M), Count Slothula (M) | **aryyqv**: Frost Unicorn (FR) |
-| 21:55 | **ivybrown_idk**: Strawberry Hatchlings (FR) ×2, Strawberry Hatchlings | **cirocrack2020**: Dango Penguins (MFR) |
-| 21:55 | **nikolasitobbe**: Owlbear (MFR), 2022 Birthday Confetti Cannon | **iqneya**: Tri-horned Treehopper (MFR) |
-| 21:55 | **picucurt123456**: Coconut Friend (MR) | **mikepower240508**: Fallow Deer (R) |
-| 21:55 | **DereckyWili**: Cryptid | **ChrisLikesAdoptMe**: Strawberry Shortcake Bat Dragon (NFR), Rain Cloud Hat |
-| 21:55 | **pinky_96702**: Cryptid (FR), Chocolate Chip Bat Dragon (FR), Catte | **MatthewTheJitAlt**: African Wild Dog (FR) |
+| 22:00 | **Herbert_Hoo**: Strawberry Hatchlings | **bani27728**: Haetyphoon, Steppe Lion (M), Christmas Pudding House |
+| 22:00 | **Ema_gatitos**: Teddy Bear Friend (M) | **lxngingheart**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 22:00 | **Malina8491**: Hooray Pink Mega Neon Paint, Campfire Stories Mega Neon Paint | **llkkiop12345**: Ride-A-Pet Potion ×2 |
+| 22:00 | **sleepy_s0ren**: African Wild Dog (R) | **MrLancy17**: Turtle (NFR) ×2, Cow (FR), Turtle (FR) |
+| 22:00 | **0hhNatalia**: Ride-A-Pet Potion | **BravePanda4432**: Crystal Egg ×18 |
+| 22:00 | **mimi143451**: Dalmatian (FR), Strawberry Tortle ×3, Candicorn (R) ×4, Rain Cloud Hat | **t1mskyy**: Balloon Unicorn (FR) |
+| 22:00 | **Bibble3126**: Owl (FR), Hedgehog (R), Flamingo (NR), Candyfloss Chick (MFR), Bush Elephant (MFR), Kangaroo (MFR), Shark Puppy (MFR), Lion Cub (MFR), Ring-Tailed Lemur (MFR), Peppermint Penguin (FR), Rose Dragon (NFR) | **666foad**: Frost Dragon (MFR) |
+| 22:00 | **Girlypopgirl_56**: Frost Fury (R), Strawberry Hatchlings, Jester Dragon (R), Unicorn (NFR) | **lvsisqa**: Cabbit |
+| 22:00 | **aIexswrIdd**: Cherry-On-Top, Ezo Flying Squirrel | **FiresMiress**: Strawberry Hatchlings ×2 |
+| 22:00 | **Avlyxa**: Ezo Flying Squirrel ×2 | **hojujuonabeat**: Ride-A-Pet Potion |
+| 22:00 | **noobek8282**: Ezo Flying Squirrel ×2 | **llkkiop12345**: Ride-A-Pet Potion |
+| 22:00 | **AlexeyS763**: Ezo Flying Squirrel | **rblx_teegs**: Ride-A-Pet Potion |
+| 22:00 | **KsuKsuVzlomali**: Naughty Mistletroll (NR), Ermine (M) | **Orb1t1ng**: Strawberry Hatchlings |
+| 22:00 | **justinboylol1**: Honey Badger (NFR) | **Cozyyhurts**: Strawberry Hatchlings, Dragonfruit Fox (N) |
+| 22:00 | **mathislovly**: Candicorn (NFR) | **Justin_qvp**: Frost Phoenix (MFR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
