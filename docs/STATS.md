@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 21:40 UTC by the scrape workflow._
+_Updated 2026-12-05 21:45 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 21:40 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 158,603 | 2026-12-05T21:40 |
+| elve | 25 | 158,685 | 2026-12-05T21:45 |
 
-## AMVGG completed trades: 115,321 total
+## AMVGG completed trades: 115,365 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 5,527 |
+| 2026-12-05 | 5,571 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 21:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:40 | **s1m4kk**: Stygian Owl ×2 | **ItzSlima**: Angus Calf |
-| 21:40 | **dollzxzw**: Choco Penguin, Skelicorn, Teddy Bear Friend, Clockwork Mouse ×2, Toucan, Black Rhino, Blue Cat, Diamond Mahi Mahi, Ginger Cat, Little Lamb, Orca, Boohoo, Mexican Wolf, Shih Tzu, Galapagos Sea Lion, Glyptodon Ducky, Jumpscare | **svekoc**: Ezo Flying Squirrel |
-| 21:40 | **karamelka486**: Dragonfruit Fox ×3 | **v4niiela**: Fly-A-Pet Potion ×3 |
-| 21:40 | **s1nfularix**: Frostbite Bear, Platypus | **angel1cdqll**: Strawberry Hatchlings |
-| 21:40 | **Anastasika_agent**: Haetyphoon ×3, Crystal Egg | **z4ni_X**: Frostbite Bear (R) |
-| 21:40 | **Random1513**: Paint Sealer ×18 | **z3rodayer**: Ride-A-Pet Potion |
-| 21:40 | **ItzSlima**: Ezo Flying Squirrel ×3 | **rblx_teegs**: Fly-A-Pet Potion |
-| 21:40 | **Kalasara0**: Diamond Unicorn, Alicorn, Ancient Dragon, Thunderfisher (N), Pangolin (N) | **brissauski**: Unicorn |
-| 21:40 | **milksima6767**: Dango Penguins | **tulipa100000**: Chocolate Dutch Guinea Pig |
-| 21:40 | **ToMMoT_07**: Rainbow Maker | **FanDeBrawlStars2022**: Strawberry Hatchlings (NFR) |
-| 21:40 | **snowdrift18**: Turtle (R) | **Mary1235175**: Fairy Bat Dragon (FR) |
-| 21:40 | **lvingonu**: Strawberry Hatchlings, Ride-A-Pet Potion | **100PercentWinRateHax**: Strawberry Tortle |
-| 21:40 | **sports_Comet**: Strawberry Hatchlings ×2 | **Layli811**: Scarebear (MFR) |
-| 21:40 | **marktusya**: Alpaca (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Praying Mantis | **Aunt_Rachel7**: Chocolate Chip Bat Dragon (FR) |
-| 21:40 | **cuttIef1sh**: Haetyphoon, Ride-A-Pet Potion | **Tokio_hotel12085**: Haetyphoon (FR) |
+| 21:45 | **Machaddkkj**: Pain au Chat (N), Ezo Flying Squirrel | **Ashleigh_HE123**: Fly-A-Pet Potion |
+| 21:45 | **Esikiiomuru**: Ride-A-Pet Potion | **svekoc**: Ezo Flying Squirrel, Teddy Bear Friend ×4, Clockwork Mouse ×4 |
+| 21:45 | **yeetimaheadout7**: Chocolate Chip Bat Dragon (NFR) | **okapiprincess**: Mini Pig (R), Harp Seal (MFR), Moon Rabbit (MFR), Unicorn Horn, Spring Bunny Hood |
+| 21:45 | **sonix_xxxx21**: Owl (R) | **RileyforSure28**: Balloon Unicorn (FR), 2022 Birthday Party Hat |
+| 21:45 | **PREPPY_ROBLOXWORLD1**: Shark Puppy (R) | **cookie228432**: Strawberry Hatchlings |
+| 21:45 | **arrozconleche1234648**: Munchkin Cat, Groundhog, Dragonfruit Fox | **heart2jian**: Strawberry Hatchlings (FR) |
+| 21:45 | **Mommy_pro01**: Bee (NR), Buffalo (R), Clockwork Mouse (N) ×3, Teddy Bear Friend (N), Ezo Flying Squirrel ×2, Fly-A-Pet Potion ×6 | **Plebplayer7**: Strawberry Hatchlings |
+| 21:45 | **Vichka_Official**: Ride-A-Pet Potion | **Shawdie17**: Ezo Flying Squirrel ×2 |
+| 21:45 | **CopperIsBald**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Galaxywolfie72**: Brown Bear |
+| 21:45 | **SadieVangShort**: Kangaroo (FR) | **Moqqiz**: Hyena (NFR), Ride-A-Pet Potion ×2 |
+| 21:45 | **alipolinax**: Milk Choccybunny ×4, Narwhal (N), Brachiosaurus (N), Hopbop (N) | **Sonykirl**: Ride-A-Pet Potion |
+| 21:45 | **leyre444444**: Strawberry Hatchlings, Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×5, Pupcake (NR) | **llamacorngirl24**: Cabbit (R) |
+| 21:45 | **v4niiela**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **lHisashi**: Chocolate Dutch Guinea Pig ×2, Llama |
+| 21:45 | **Nasty_7392**: Cow (FR), Sheeeeep | **Miyakox1**: Strawberry Shortcake Bat Dragon (FR) |
+| 21:45 | **lHisashi**: Cow | **Mxstygon**: Peppermint Penguin (R), Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
