@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 21:31 UTC by the scrape workflow._
+_Updated 2026-12-05 21:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 21:31 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 157,559 | 2026-12-05T21:30 |
+| elve | 25 | 158,603 | 2026-12-05T21:40 |
 
-## AMVGG completed trades: 115,231 total
+## AMVGG completed trades: 115,321 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 5,437 |
+| 2026-12-05 | 5,527 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 21:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:30 | **Chetradesxd**: Chihuahua, Pupcicle, Pain au Chat, Frostbite Cub (R), Choco Penguin, Cattuccino | **Nastya198632**: Pet Handler Pro Certificate |
-| 21:30 | **Vegetasggacc2**: Frost Dragon (FR), Strawberry Hatchlings (NFR) | **otonite7**: Tilcayo (MFR) |
-| 21:30 | **FiresMiress**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion, Strawberry Hatchlings | **barbysboy05**: Grim Dragon (FR) |
-| 21:30 | **bodnarec**: Pink Betta Fish (MR), King Bee (NFR) | **startadm0**: Ride-A-Pet Potion ×7 |
-| 21:30 | **blatyrel**: Frost Dragon (FR), Strawberry Hatchlings (MFR), Strawberry Hatchlings ×4 | **1dayto100dayrich09**: Balloon Unicorn (NFR) |
-| 21:30 | **s_tvvrn**: Ezo Flying Squirrel ×2 | **llkkiop12345**: Ride-A-Pet Potion |
-| 21:30 | **DreamTeamL0ve**: Strawberry Hatchlings ×3, Goose, Mini Pig (R), Cabbit | **adriel_24k**: Giant Panda (FR) |
-| 21:30 | **Kittttty000**: Moon Rabbit, Kitty Bat (MR), Fly-A-Pet Potion, Cake Friend | **lrayrayl22**: Cake Friend (M) |
-| 21:30 | **misaa_nam**: Sushi Penguin, Pangolin (N) | **lera5132**: Ride-A-Pet Potion |
-| 21:30 | **YOKOZ303**: Ezo Flying Squirrel | **rblx_teegs**: Ride-A-Pet Potion |
-| 21:30 | **yeetimaheadout7**: Balloon Unicorn (FR), Spring Bunny Hood, Siamese Cat | **rvvuuny**: Owl (FR) |
-| 21:30 | **mateofelisunu**: Arctic Fox | **RENZSOMERA**: Choco Penguin (MFR), Pet Handler Pro Certificate |
-| 21:30 | **puppiestarzzZ**: Strawberry Hatchlings, Cloud Car | **bloxfruitfromzerotoh**: Tuxedo Cat (MFR), Ranger Beaver (MFR), Koala (MFR) |
-| 21:30 | **goofy_bro20**: Unicorn Horn, Fly-A-Pet Potion | **exlopal**: 2022 Birthday Party Hat |
-| 21:30 | **realicequeen77**: Tiny Wings, Frostbite Cub (MR), Fairy Bat Dragon (FR), Ride-A-Pet Potion | **jellyfish1248396**: Strawberry Hatchlings ×3 |
+| 21:40 | **s1m4kk**: Stygian Owl ×2 | **ItzSlima**: Angus Calf |
+| 21:40 | **dollzxzw**: Choco Penguin, Skelicorn, Teddy Bear Friend, Clockwork Mouse ×2, Toucan, Black Rhino, Blue Cat, Diamond Mahi Mahi, Ginger Cat, Little Lamb, Orca, Boohoo, Mexican Wolf, Shih Tzu, Galapagos Sea Lion, Glyptodon Ducky, Jumpscare | **svekoc**: Ezo Flying Squirrel |
+| 21:40 | **karamelka486**: Dragonfruit Fox ×3 | **v4niiela**: Fly-A-Pet Potion ×3 |
+| 21:40 | **s1nfularix**: Frostbite Bear, Platypus | **angel1cdqll**: Strawberry Hatchlings |
+| 21:40 | **Anastasika_agent**: Haetyphoon ×3, Crystal Egg | **z4ni_X**: Frostbite Bear (R) |
+| 21:40 | **Random1513**: Paint Sealer ×18 | **z3rodayer**: Ride-A-Pet Potion |
+| 21:40 | **ItzSlima**: Ezo Flying Squirrel ×3 | **rblx_teegs**: Fly-A-Pet Potion |
+| 21:40 | **Kalasara0**: Diamond Unicorn, Alicorn, Ancient Dragon, Thunderfisher (N), Pangolin (N) | **brissauski**: Unicorn |
+| 21:40 | **milksima6767**: Dango Penguins | **tulipa100000**: Chocolate Dutch Guinea Pig |
+| 21:40 | **ToMMoT_07**: Rainbow Maker | **FanDeBrawlStars2022**: Strawberry Hatchlings (NFR) |
+| 21:40 | **snowdrift18**: Turtle (R) | **Mary1235175**: Fairy Bat Dragon (FR) |
+| 21:40 | **lvingonu**: Strawberry Hatchlings, Ride-A-Pet Potion | **100PercentWinRateHax**: Strawberry Tortle |
+| 21:40 | **sports_Comet**: Strawberry Hatchlings ×2 | **Layli811**: Scarebear (MFR) |
+| 21:40 | **marktusya**: Alpaca (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Praying Mantis | **Aunt_Rachel7**: Chocolate Chip Bat Dragon (FR) |
+| 21:40 | **cuttIef1sh**: Haetyphoon, Ride-A-Pet Potion | **Tokio_hotel12085**: Haetyphoon (FR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
