@@ -1,12 +1,12 @@
 # Collected data
 
-_Updated 2026-12-05 03:10 UTC by the scrape workflow._
+_Updated 2026-12-05 03:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 38 | 2026-11-11T1036Z | 2026-12-04T0215Z |
+| elve | 39 | 2026-11-11T1036Z | 2026-12-05T0315Z |
 | amvgg | 99 | 2026-11-11T1036Z | 2026-12-04T2215Z |
 
 ## Offers (trade listings) collected by the bot
@@ -14,13 +14,13 @@ _Updated 2026-12-05 03:10 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 88,899 | 2026-12-05T03:10 |
+| elve | 25 | 88,935 | 2026-12-05T03:15 |
 
-## AMVGG completed trades: 110,311 total
+## AMVGG completed trades: 110,316 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 517 |
+| 2026-12-05 | 522 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,6 +39,11 @@ _Updated 2026-12-05 03:10 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:15 | **BethAnnie831**: Munchkin Cat, Tilcayo (R) | **clwumsi**: Sugar Glider (FR) |
+| 03:15 | **cvpi4dsalt**: Honey Badger (MFR), Candicorn (NFR) | **j2v73r**: Jellyfish (MFR) |
+| 03:15 | **nayjiizx1**: 2022 Birthday 5 Badge | **64Doll**: Paint Sealer ×4 |
+| 03:15 | **iluvmybfem**: Dalmatian (FR) | **Ambiiixo**: Brown Bear (MFR) |
+| 03:15 | **imran112188**: Goat (R), Christmas Pudding Pup (R), Candyfloss Chick (FR), Fly-A-Pet Potion ×3, Mini Pig (FR) | **loooloooemon1234**: Munchkin Cat (MFR) |
 | 03:10 | **santii_css**: Cow (FR), Arctic Dusk Dragon (MR), T-Rex (NFR), Jeff's Nametag, Banana Hat, Spring Bunny Feet | **lockefoo**: Haetyphoon (MFR) |
 | 03:10 | **NataliaisaMB2020**: Rain Cloud Hat, Spring Bunny Hood | **Aquillzx1**: 2022 Birthday Cupcake Shoes |
 | 03:10 | **incisingg**: Balloon Unicorn (FR) | **1vkx3**: Cryptid (FR), Rainbow Maker, Fly-A-Pet Potion, Ride-A-Pet Potion |
@@ -49,31 +54,26 @@ _Updated 2026-12-05 03:10 UTC by the scrape workflow._
 | 03:10 | **kkwrss**: Red Dutch Guinea Pig | **iisxddxy**: Easter Bunny (MR) |
 | 03:10 | **shark_bro100**: Phoenix (NFR), Unicorn (N) | **Rip_mutz**: Pig |
 | 03:10 | **GH0ULCANDY**: Pupcake ×2 | **IzZidHc**: S'mores Raccoon |
-| 03:10 | **mdmdnkevsjsvaj**: Dango Penguins (M), Ride-A-Pet Potion ×2 | **sweetestmatchialatte**: Dango Penguins (MFR) |
-| 03:10 | **jurenemarj**: 2026 Birthday Butterfly ×18 | **eulgiii**: Ride-A-Pet Potion |
-| 03:10 | **Aguiemiliano6**: Royal Mistletroll (R), Majestic Pony | **Danic999pvz2**: Tilcayo |
-| 03:06 | **MatchaL0veer**: Munchkin Cat (NFR), Moose Calf (NFR), Ride-A-Pet Potion | **1aleishakym**: Border Collie (NR), Hamster (MR), Koala (R) |
-| 03:06 | **somebody_Xfife**: Tan Chow-Chow (FR), Dotted Eggy (N) | **SelfL0vktwt**: Ride-A-Pet Potion |
 
-## Elvebredd value changes: 64,039 since 2023-09-16
+## Elvebredd value changes: 64,193 since 2023-09-16
 
 | When (UTC) | Item | Variant | Old | New |
 |---|---|---|---|---|
-| 2026-12-04 01:28 | Hooray Pink Mega Neon Paint | default no potion | - | 1 |
-| 2026-12-04 01:28 | Tilcayo | mega fly ride | 400 | 392 |
-| 2026-12-04 01:28 | Tilcayo | neon fly ride | 96 | 94 |
-| 2026-12-04 01:28 | Tilcayo | default no potion | 22.5 | 22 |
-| 2026-12-04 01:28 | Copycat | mega fly ride | 86 | 94 |
-| 2026-12-04 01:28 | Copycat | neon fly ride | 21 | 23 |
-| 2026-12-04 01:28 | Copycat | default no potion | 4.25 | 5 |
-| 2026-12-04 01:28 | Gemstone Egg | default no potion | 0.6 | 0.55 |
-| 2026-12-04 01:28 | Amethyst Penguin | mega fly ride | 2010 | 1950 |
-| 2026-12-04 01:28 | Amethyst Penguin | neon fly ride | 490 | 480 |
-| 2026-12-04 01:28 | Amethyst Penguin | default fly ride | 120 | 119 |
-| 2026-12-04 01:28 | Matcha Cat | mega fly ride | 136 | 132 |
-| 2026-12-04 01:28 | Matcha Cat | neon fly ride | 33 | 32 |
-| 2026-12-04 01:28 | Matcha Cat | default no potion | 7 | 6.75 |
-| 2026-12-04 01:28 | Strawberry Tortle | mega fly ride | 436 | 396 |
+| 2026-12-05 03:10 | Hooray | mega fly ride | 12.2 | 10 |
+| 2026-12-05 03:10 | Hooray | neon fly ride | 2.8 | 2.3 |
+| 2026-12-05 03:10 | Hooray | default no potion | 0.4 | 0.3 |
+| 2026-12-05 03:10 | Pupcicle | mega fly ride | 14 | 12.2 |
+| 2026-12-05 03:10 | Pupcicle | neon fly ride | 3.25 | 2.8 |
+| 2026-12-05 03:10 | Pupcicle | default no potion | 0.49 | 0.4 |
+| 2026-12-05 03:10 | Flash Weasel | mega fly ride | 110 | 104 |
+| 2026-12-05 03:10 | Flash Weasel | neon fly ride | 26 | 25 |
+| 2026-12-05 03:10 | Haetyphoon | mega fly ride | 118 | 112 |
+| 2026-12-05 03:10 | Haetyphoon | neon fly ride | 28 | 27 |
+| 2026-12-05 03:10 | Copycat | mega fly ride | 94 | 100 |
+| 2026-12-05 03:10 | Copycat | neon fly ride | 23 | 25 |
+| 2026-12-05 03:10 | Copycat | default no potion | 5 | 5.5 |
+| 2026-12-05 03:10 | Strawberry Tortle | mega fly ride | 396 | 348 |
+| 2026-12-05 03:10 | Strawberry Tortle | neon fly ride | 97 | 85 |
 
 ## AMVGG value changes: 8,694 since 2026-06-02
 
