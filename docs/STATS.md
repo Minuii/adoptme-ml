@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 20:10 UTC by the scrape workflow._
+_Updated 2026-12-05 20:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 20:10 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 152,261 | 2026-12-05T20:10 |
+| elve | 25 | 152,298 | 2026-12-05T20:15 |
 
-## AMVGG completed trades: 114,678 total
+## AMVGG completed trades: 114,720 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 4,884 |
+| 2026-12-05 | 4,926 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 20:10 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:10 | **tobiasbiou**: Candicorn (FR), Ghost Dog | **summerdounut123**: Werewolf |
-| 20:10 | **chaluvxely**: Sakura Spirit (NFR) | **ava13970**: Tiny Wings, Dango Penguins (NR), Alley Cat, Red Sand Dollar (F) |
-| 20:10 | **WhinyBuny**: Cryptid (R), Strawberry Hatchlings (N) | **poshol_naxouPwP**: Tilcayo (N) ×2, Candicorn (R) |
-| 20:10 | **kwonTzy**: Giraffe (FR), Grim Dragon (R), Jester Dragon (FR), Ride-A-Pet Potion | **Lefty43434**: Balloon Unicorn (FR), Haetae, Blazing Lion |
-| 20:10 | **sunFoxoxx**: Turtle (NFR), Ride-A-Pet Potion ×5, Fly-A-Pet Potion, Well, Actually Walrus Sticker | **Yahx4xEvr**: Giraffe Backpack |
-| 20:10 | **bigmacburger_0**: Fly-A-Pet Potion ×17 | **SadieVangShort**: Strawberry Hatchlings (FR), Strawberry Hatchlings |
-| 20:10 | **arwatiso**: Count Slothula, Pupcicle, Tulip Stroller, Swan Stroller | **valentinaemmz**: Ride-A-Pet Potion |
-| 20:10 | **cringzing1234**: Catte | **kittenF87**: Ezo Flying Squirrel |
-| 20:10 | **ahmemax934exe**: Balloon Unicorn (FR), Turtle (FR) | **reiikell**: Owl (FR) |
-| 20:10 | **itsLevi_storm697**: Strawberry Tortle, Dog | **Mxstygon**: Strawberry Hatchlings |
-| 20:10 | **yanchik0067**: Kangaroo (NFR) | **Alonscx0_472**: Strawberry Shortcake Bat Dragon (FR) |
-| 20:10 | **Kaiisxe**: Ezo Flying Squirrel ×3 | **PixiePawsTrade**: Ride-A-Pet Potion ×2 |
-| 20:10 | **Agyra11**: Prismatic Butterfly (FR) | **llkkiop12345**: Ride-A-Pet Potion ×2 |
-| 20:10 | **Kety222222222**: Red Dutch Guinea Pig (NFR), Ride-A-Pet Potion | **axuerilyt**: Toaster Hat, Dango Penguins (N) |
-| 20:10 | **dayn_okda12**: Pet Handler Pro Certificate | **porce1ainndollzx**: Dire Wolf (M) |
+| 20:15 | **Ayoo_Lara**: Strawberry Hatchlings, Dirty Ducky (M) | **aliir1875**: Velocirooster (NR) |
+| 20:15 | **Mmm15k5**: Frost Unicorn (R) | **tynokc**: Strawberry Hatchlings (R) |
+| 20:15 | **bunnibakes**: Red Squirrel (MFR), Jekyll Hydra | **xx_sunny2003**: Candyfloss Chick (FR), Christmas Pudding Pup (NFR) |
+| 20:15 | **Wizard_6321**: Crow (FR), Alpaca (NFR), Halo, 2022 Birthday Party Hat, Alpaca ×2, Alpaca (R), Siamese Cat (R), Kangaroo (FR), Werewolf (FR), 2022 Birthday Cupcake Shoes | **Xxskibidy67**: Owl (NFR) |
+| 20:15 | **samesame1279**: Siamese Cat, Fly-A-Pet Potion ×2 | **beyondevade**: Strawberry Hatchlings ×2 |
+| 20:15 | **Wansabana**: Strawberry Hatchlings ×2, Dragonfruit Fox | **blushbyelle**: Chocolate Chip Bat Dragon (FR) |
+| 20:15 | **Scphiaaxbxdcr**: Strawberry Hatchlings, Moon Rabbit (MR) | **gansito556**: Cabbit (FR) |
+| 20:15 | **Mxstygon**: Strawberry Hatchlings, Aurora Fox (R) | **Knorbating**: Kangaroo (FR) |
+| 20:15 | **nani67ok**: Evil Unicorn (R) | **kotya112735**: Strawberry Shortcake Bat Dragon (NFR) |
+| 20:15 | **1Biahsz_altx**: Pet Handler Pro Certificate | **carlinhos_CH**: Ride-A-Pet Potion ×2 |
+| 20:15 | **erikastqrr**: Ride-A-Pet Potion | **kristiano12345_1**: Ezo Flying Squirrel ×2 |
+| 20:15 | **cannotaffordme**: Turtle | **XOBVSJAZIONX**: Magic Girl Wings |
+| 20:15 | **Lost_Cvpid**: Pet Handler Pro Certificate | **ZombifiedMarco**: Ride-A-Pet Potion ×2 |
+| 20:15 | **Euiwieii**: Evil Unicorn (FR), Christmas Pudding Pup (FR), Frost Fury (FR), Fly-A-Pet Potion, Golden Lettuce, Jester Dragon (FR) | **snyyyp**: Cryptid (FR) |
+| 20:15 | **sweettailzx**: Strawberry Hatchlings ×2, Jester Dragon | **MatsukiMakima**: Dragonfruit Fox (MFR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
