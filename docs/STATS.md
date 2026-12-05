@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 01:15 UTC by the scrape workflow._
+_Updated 2026-12-05 01:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 01:15 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 82,010 | 2026-12-05T01:15 |
+| elve | 25 | 82,825 | 2026-12-05T01:24 |
 
-## AMVGG completed trades: 110,001 total
+## AMVGG completed trades: 110,050 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 207 |
+| 2026-12-05 | 256 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 01:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:10 | **XxZaedxxs**: Stray Cat Dragon (M) | **helloiam_spongebob**: Fly-A-Pet Potion |
-| 01:10 | **hahabro_wutup**: Chocolate Chip Bat Dragon (MFR), Arctic Fox, Tortuga de la Isla (R), Toaster Hat | **starrykniightt**: Arctic Fox (MFR), Dalmatian (NFR), Groundhog (MFR), Alley Cat (MR), 2022 Birthday Party Hat |
-| 01:10 | **YoungLes1**: Bat Dragon (FR) | **NaLuJoa2**: Balloon Unicorn (FR), Haetae (FR), Crow (FR), Owlbear (MFR), Lion Cub (MFR), Christmas Pudding Pup (MFR), Alpaca (R), 2022 Birthday Party Hat, Unicorn Horn, Brown Bear (NFR) |
-| 01:10 | **dimon221221332**: Ride-A-Pet Potion ×11 | **GiaxKam**: Unicorn (M) |
-| 01:10 | **iiiPinkyBlossomx**: Crystal Egg ×15 | **Browniebearxo**: Ride-A-Pet Potion |
-| 01:10 | **LORDZ_999**: Husky (MFR) | **kingyaya1480**: Yule Log Dog (MFR) |
-| 01:10 | **Xx6mentos9xX**: Kangaroo (NFR), Frost Unicorn (R), Albino Monkey (FR) | **JackpotEntity**: Hedgehog (FR) |
-| 01:10 | **0MGXALIS**: Ice Cream Hermit Crab (MFR), Golden Penguin (MFR), Mule (MFR), Blue Ringed Octopus (MFR), Sweetheart Rat (MFR) | **zeejnaa**: Lion Cub (MFR) |
-| 01:10 | **iiiPinkyBlossomx**: Crystal Egg ×15 | **isundxys**: Ride-A-Pet Potion |
-| 01:10 | **diamondwillow00**: Admin Abuse Egg ×16 | **Catapula594**: Hooray Pink Mega Neon Paint |
-| 01:10 | **Sksisisisiskskjssja**: Red Dutch Guinea Pig | **Ilovdsonics**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 01:10 | **puredl0vee**: Arctic Reindeer (MFR) | **SmallestMascot**: Frost Dragon (FR) |
-| 01:10 | **isaiasPROfs**: Arctic Dusk Dragon (FR), Diamond Hummingbird, Ghost Dog (NR), Ghost (MR) | **kaien12322**: Frostbite Bear |
-| 01:10 | **marsel_bananov**: Cupid Dragon (NFR), Shark Puppy (R) | **Boo_kittykitty**: Strawberry Shortcake Bat Dragon (FR) |
-| 01:10 | **Maryha0243**: Turtle (FR) | **SirCartier410**: Fly-A-Pet Potion ×13 |
+| 01:25 | **Auds191102**: Border Collie (MFR) | **mybunipaws**: Unicorn Horn, Angel Wings, Glormy Hound (MFR), Llama (MFR), Cheetah (MFR) |
+| 01:25 | **donnotinteract**: Tree Kangaroo (NR) | **Oldmantinkletoes**: Arctic Fox (R) |
+| 01:25 | **XxwizzizxX**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion, Unicorn | **PIasticTree**: Diamond Hamster (NFR) |
+| 01:25 | **Sksisisisiskskjssja**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×3 | **higuysitskobe**: Candicorn (FR) |
+| 01:25 | **nas2007thebest**: Toasty Red Panda (N), Nautilus | **Alinxq0**: Fly-A-Pet Potion |
+| 01:25 | **tokki0000**: Flamingo (FR) | **sugarchxrryy**: Ring-Tailed Lemur (NFR) |
+| 01:25 | **ihaveahusxandx**: Mighty Haetyphoon Animated Sticker | **Inv_Soooya**: Tree Decorating Animated Sticker |
+| 01:25 | **Caveneural5982**: Shark Puppy (NR) | **Animedefense152**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:25 | **Animedefense152**: Cow (FR), Ride-A-Pet Potion | **Imcute10088**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:25 | **Sksisisisiskskjssja**: Purrowl (NR), Koala (FR) | **XzMonolds**: Fly-A-Pet Potion |
+| 01:25 | **stella_1bym**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Lira_1354**: Chihuahua (N) ×2 |
+| 01:25 | **chxlsy17**: Ride-A-Pet Potion, Pro Ghost Blaster, Bolt (M) | **XzMonolds**: Pet Handler Pro Certificate |
+| 01:25 | **candelina299**: Peahen, Snowman, Diamond Griffin | **agemgfx5**: Ride-A-Pet Potion |
+| 01:25 | **lollipopleah7861**: Ride-A-Pet Potion | **Sasuke01919199**: Orange Butterfly |
+| 01:25 | **Sksisisisiskskjssja**: Merhorse (NFR), Angus Bull (R) | **XzMonolds**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
