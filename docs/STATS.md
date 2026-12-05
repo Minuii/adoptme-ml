@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 15:45 UTC by the scrape workflow._
+_Updated 2026-12-05 15:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 15:45 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 133,462 | 2026-12-05T15:45 |
+| elve | 25 | 134,393 | 2026-12-05T15:55 |
 
-## AMVGG completed trades: 113,064 total
+## AMVGG completed trades: 113,113 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 3,270 |
+| 2026-12-05 | 3,319 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 15:45 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:45 | **3anyda_xd**: Cow (FR), Fly-A-Pet Potion, Tasmanian Tiger (MFR), Bee (F) | **itemhouse1**: Goose (FR) |
-| 15:45 | **softiemitsuya**: Great Pyrenees (MR), Dango Penguins, Ride-A-Pet Potion | **Countmeowww**: Moon Rabbit (MFR) |
-| 15:45 | **Cookieswarsie33**: Chocolate Dutch Guinea Pig (MFR), Wood Pigeon (MFR), Munchkin Cat (FR), Spring Bunny Hood | **otonite7**: Haetyphoon (MFR) |
-| 15:45 | **katieplaysxyz**: Blazing Lion (FR), Hedgehog (FR), Evil Unicorn (FR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Solaris (MFR), Turtle (FR) ×2 | **ArdaEOYT**: Blazing Lion (NFR) |
-| 15:45 | **AmAmHardi**: Solaris (NFR), Haetyphoon | **nastaxyilox**: Happy Clam (N) |
-| 15:45 | **aoqweza**: Ride-A-Pet Potion, Kiwi Kiwi | **loiol1004**: Angus Bull (N), Tealwood Monster ×6 |
-| 15:45 | **Koshka_unicore**: Ride-A-Pet Potion | **Doggylovertucker**: Tree Decorating Animated Sticker |
-| 15:45 | **Lori_frit**: Ocelot (MR), Ocelot (M) | **love_anime12393**: Fly-A-Pet Potion |
-| 15:45 | **elproXD_7v7**: Pain au Chat ×16 | **L3mon_Pl4ys**: Ride-A-Pet Potion ×4 |
-| 15:45 | **eivylia**: Ghost (M) | **milyqwll**: Choco Penguin (NR) |
-| 15:45 | **fIuorines**: Peppermint Penguin (FR), Giraffe Hat | **4116coolguy**: Hedgehog (FR) |
-| 15:45 | **llxllie_love1**: Onza, Angus Calf, Badger, Bee, Icy Porcupine, Grinmoire, Dragonfly, Purrowl, Sneak Weasel, Rabbit, Tan Chow-Chow, Unicorn Ducky, Red Panda, Bat (F), Rainbow Trout, Snow Cat, Shih Tzu | **shadow999453**: Ride-A-Pet Potion |
-| 15:45 | **dzomyblv**: Unicorn (FR), Lynx | **Vikakelera**: Pet Handler Pro Certificate |
-| 15:45 | **powerof_theM**: Mermicorn (FR) | **itz_ckaM1441**: German Shepherd (MFR), Fly-A-Pet Potion ×2 |
-| 15:45 | **dulcedeleche03114**: Sushi Penguin, Chihuahua, Pupcicle, Pain au Chat | **Picklenovel**: Pancake Stack |
+| 15:55 | **AVAPAWSXO**: Copycat (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **AIexPIaysRBX**: Cow (FR), Sugar Glider (FR), Flamingo (FR), Unicorn Horn, Dragonfruit Fox (N) |
+| 15:55 | **Djdjyehsk**: Copycat | **TomatoKetchup1999**: Jester Dragon (FR) |
+| 15:55 | **TYTkuza2**: Kangaroo (FR) | **the3reveng**: Ride-A-Pet Potion ×18 |
+| 15:55 | **j3hr5**: Unicorn Horn, Kangaroo (R) | **liah_bm123456**: Chocolate Chip Bat Dragon (FR) |
+| 15:55 | **uiiwiizer**: Dragonfly ×12 | **mariam9339**: Ride-A-Pet Potion |
+| 15:55 | **Mapbzumvfty1**: Mini Schnauzer (MFR) | **LIAXMLV**: French Bulldog (MFR) |
+| 15:55 | **hariusaa**: Border Collie (MFR) | **aedmeloshatepage**: Husky (MFR), Vanilla Penguin (MFR), Tuxedo Cat (MFR), Catte (MFR), Water Rabbit (MFR), Ghost Dog (MFR), Golden Hamster (MFR), Hamster (MFR) |
+| 15:55 | **abscbngma123456**: Crystal Egg ×18 | **Bubblesby_bailey1234**: Ride-A-Pet Potion |
+| 15:55 | **Knorbating**: Turtle (R) | **Ksyusna461**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Kangaroo (FR), Samoyed (M) |
+| 15:55 | **Lerunhi**: Lavender Dragon (NR) | **Sqxier**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 |
+| 15:55 | **Anastasika_agent**: Unicorn Horn | **samir123445457**: Haetyphoon ×4 |
+| 15:55 | **KotMonster7**: Fly-A-Pet Potion ×13 | **Sakura_smazi**: Turtle (FR) |
+| 15:55 | **Tino_g0mez**: Christmas Pudding Pup (MFR) | **Alinorwx**: Hedgehog (FR) |
+| 15:55 | **XxIgor_OfficialxX**: Dalmatian (FR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×7 | **FeRicebear**: Hedgehog (FR) |
+| 15:55 | **iklerka7228**: Hedgehog (FR), Arctic Reindeer (FR), Cow (FR), Turtle (FR), Kangaroo (FR) ×2 | **FeRicebear**: Owl (FR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
