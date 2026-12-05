@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 07:10 UTC by the scrape workflow._
+_Updated 2026-12-05 07:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 07:10 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 102,312 | 2026-12-05T07:10 |
+| elve | 25 | 102,343 | 2026-12-05T07:15 |
 
-## AMVGG completed trades: 110,939 total
+## AMVGG completed trades: 110,944 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 1,145 |
+| 2026-12-05 | 1,150 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,6 +39,11 @@ _Updated 2026-12-05 07:10 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:15 | **GraveDesecrator**: Cryptid (NR), Border Collie (NR), Harp Seal (MFR) | **Megalodon_026**: Cabbit (MFR) |
+| 07:15 | **nabozari112**: Siamese Cat | **BMWSHKA666**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×15 |
+| 07:15 | **ashlullabi**: Cryptid (FR) | **Amvggtrad3r**: Honey Badger (MFR) |
+| 07:15 | **Thefouroses**: Fly-A-Pet Potion, Mochi Meow | **deadlylifty**: Pet Handler Pro Certificate |
+| 07:15 | **carlo_pro28**: Goose (R) | **noyneim_Robloxca**: Fly-A-Pet Potion ×18 |
 | 07:10 | **Hearts4Jay108**: Owlbear (FR), Pancake Stack, Pupcicle | **yTka2937_2akk**: Pupcicle (M) |
 | 07:10 | **RiderDarkw5113**: Crystal Egg ×18 | **aryari_notfound**: Ride-A-Pet Potion |
 | 07:10 | **Fernando_13146**: Copycat (R), Sea Slug | **FouWait1**: Matcha Cat (R), Dragonfruit Fox ×2, Fly-A-Pet Potion, Ride-A-Pet Potion |
@@ -49,11 +54,6 @@ _Updated 2026-12-05 07:10 UTC by the scrape workflow._
 | 07:10 | **Moon_lxght94**: Kangaroo (FR) | **Yochi_GC**: Werewolf (FR) |
 | 07:10 | **Elve_ii**: Castle Hermit Crab (MFR), Leopard Cat (MFR) | **Enek630**: Kangaroo (FR) |
 | 07:10 | **Habin_two**: Albino Gorilla (FR), Snow Owl (FR), Dragonfruit Fox (R) | **Tishka202040**: Frost Fury (FR) |
-| 07:10 | **iluvmangoes_z**: Dog Backpack, Bunny Ear Tiara, Rotating Periscope | **sleep_k1ttxy**: Tutu |
-| 07:10 | **deftgytq**: Pet Handler Pro Certificate ×9, Ride-A-Pet Potion ×6 | **piripitiflautica2309**: Turtle (FR) |
-| 07:10 | **deftgytq**: Pet Handler Pro Certificate ×9, Ride-A-Pet Potion ×5 | **piripitiflautica2309**: Turtle (FR) |
-| 07:10 | **deftgytq**: Pet Handler Pro Certificate ×9, Ride-A-Pet Potion ×6 | **piripitiflautica2309**: Turtle (FR) |
-| 07:10 | **S30u1x**: Chocolate Chip Bat Dragon (FR) | **human4691236**: Fairy Bat Dragon (FR), Tiny Wings |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
