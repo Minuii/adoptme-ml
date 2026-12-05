@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 06:01 UTC by the scrape workflow._
+_Updated 2026-12-05 06:10 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 06:01 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 98,313 | 2026-12-05T06:01 |
+| elve | 25 | 99,125 | 2026-12-05T06:10 |
 
-## AMVGG completed trades: 110,750 total
+## AMVGG completed trades: 110,786 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 956 |
+| 2026-12-05 | 992 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 06:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:00 | **Akrwnkp_0**: Dango Penguins (N) | **Melaniemartinezst42**: Chocolate Dutch Guinea Pig (NFR) |
-| 06:00 | **fluffyunicorns_932**: Copycat (MFR), Merry Mistletroll (MFR), Fly-A-Pet Potion | **Jean_20354**: Silverback Gorilla (MFR) |
-| 06:00 | **I_beach88222**: Bloodhound, Bunny, Ghost Wolf, Puma, Fennec Fox, Tanuki, Armadillo, Dugong, Stegosaurus, Bullfrog, Tasmanian Tiger, Classic Teapot, Zebra, Shetland Pony Dark Brown, Camel, Mahi Mahi, Cat, Mouse | **16y97**: Ride-A-Pet Potion |
-| 06:00 | **plenik233**: Albino Monkey (R), Frostbite Bear (FR), Ice Cream Cone Hat | **Masonplays497**: Strawberry Shortcake Bat Dragon (FR) |
-| 06:00 | **Themr_harlen0220**: Cow (FR), Ride-A-Pet Potion | **Trixcaughtlackin**: Kangaroo (NFR) |
-| 06:00 | **nehemiasOriz**: Cow (FR) ×2 | **queenyelii_22**: Strawberry Tortle ×3, Haetyphoon ×2, Pancake Stack, Ride-A-Pet Potion ×5 |
-| 06:00 | **PolkaCaat**: Dire Wolf (MFR), Dragonfruit Fox | **DanaRoblox_YT**: Flash Weasel |
-| 06:00 | **aneliqxs**: Strawberry Tortle (FR), Arctic Dusk Dragon (NR) | **GabrielXx548**: Strawberry Shortcake Bat Dragon |
-| 06:00 | **Arsha_13**: Crystal Egg ×18 | **Laktozik1**: Ride-A-Pet Potion |
-| 06:00 | **Cyxaruk_9877**: Cabbit (R), Dodo (NFR) | **kittykyo77**: Cow (FR) |
-| 06:00 | **IvAntiiill8970**: Candicorn (FR) | **Yakubiso**: Fly-A-Pet Potion ×9 |
-| 06:00 | **Mommy_pro01**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **luis_juega5**: Pig |
-| 06:00 | **Polinka1234337**: Fly-A-Pet Potion | **trades8372**: Sushi Penguin, Hamster |
-| 06:00 | **3yntkl**: Shark Puppy, Ride-A-Pet Potion | **0MoonlitXMeadow0**: Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Unicorn Backpack |
-| 06:00 | **Kitty_027019**: Arctic Dusk Dragon (R), Alley Cat (NR) | **Piffy4653**: Elephant |
+| 06:10 | **prorabik_krytou**: Arctic Dusk Dragon (MFR) | **Arizonauwu1450**: Turtle (FR), Candicorn (FR), Candicorn (R), Magic House Door, Double Stroller, Glamicorn Purse Pet, Llamalush Purse Pet, Gemstone Egg |
+| 06:10 | **Youbrokemesilently**: Kiwi Kiwi ×3 | **Koshechkina102**: Fly-A-Pet Potion |
+| 06:10 | **Kagem1_rbx**: Cabbit (FR), Harp Seal (MR), Bunny Swirl (MFR), Munchkin Cat, Owlbear, Fly-A-Pet Potion ×4 | **charli_fan49**: Chocolate Chip Bat Dragon (NFR) |
+| 06:10 | **mo2752401**: Mini Pig (R), Pain au Chat (N) | **albbays**: Mini Pig (FR) |
+| 06:10 | **Hiimassr**: Cattuccino ×18 | **Meho1234565**: Fly-A-Pet Potion |
+| 06:10 | **pinkytedslovie**: Mr. Whiskerpips (N), Mrs. Whiskerpips ×4 | **booluqx**: Ride-A-Pet Potion ×2 |
+| 06:10 | **08catman07**: Crocodile | **gfg545yhhgh56i**: Haetyphoon ×2, Brown Bear (FR) |
+| 06:10 | **Arsha_13**: Crystal Egg ×18 | **Terranese**: Ride-A-Pet Potion |
+| 06:10 | **24kk_Zayyy**: Ride-A-Pet Potion | **9Bunny6498**: Crystal Egg ×18 |
+| 06:10 | **S30u1x**: Chocolate Chip Bat Dragon (FR) | **human4691236**: Candicorn, Albino Monkey (FR), Ride-A-Pet Potion |
+| 06:10 | **xhappyxdayx**: Arctic Fox | **Masha231391**: Dragonfruit Fox ×4 |
+| 06:10 | **higuysitskobe**: Cryptid (FR), Unicorn Horn | **dedene123r32**: Shark Puppy (MFR) |
+| 06:10 | **RebornToPlayRoblox**: Arctic Fox | **nshsiaj_1345**: Ride-A-Pet Potion ×8 |
+| 06:10 | **Robleis_JAJA79**: Arctic Fox, Chihuahua | **Masha231391**: Chihuahua (MR) |
+| 06:10 | **sonik_xlp**: Dragonfruit Fox ×2 | **Masha231391**: Ride-A-Pet Potion ×4 |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
