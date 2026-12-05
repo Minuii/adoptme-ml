@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 04:31 UTC by the scrape workflow._
+_Updated 2026-12-05 04:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 04:31 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 93,358 | 2026-12-05T04:30 |
+| elve | 25 | 94,137 | 2026-12-05T04:40 |
 
-## AMVGG completed trades: 110,519 total
+## AMVGG completed trades: 110,535 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 725 |
+| 2026-12-05 | 741 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 04:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:30 | **azxpredxtorn**: Meerkat (NR) | **ndjJidjfhbnmnbvbmfg**: Werewolf (FR) |
-| 04:30 | **Kaneki_Damba**: Irish Setter (MFR) | **llkkiop12345**: Fly-A-Pet Potion |
-| 04:30 | **Valen84532**: Capybara (MFR), Pet Handler Pro Certificate, Ride-A-Pet Potion ×5, Pink Instant Camera, Easter Egg Friends ×2, Nest of Eggs | **caligirl5625**: Yule Log Dog (MFR) |
-| 04:30 | **AiBike_2akk**: Dragonfruit Fox (N) ×3, Dragonfruit Fox, Ride-A-Pet Potion | **meowluvsmochi**: Werewolf (FR), Unicorn Horn |
-| 04:30 | **Y00SELIN**: Munchkin Cat (NR) | **dolliekittera**: Cabbit (FR) |
-| 04:30 | **jasIineee**: African Wild Dog (FR), Angel Wings | **nekostachie**: Giant Panda (FR), Mini Pig (R) |
-| 04:30 | **whossizzybee**: Candyfloss Chick (NFR), Tiny Wings | **cheekyxbean**: Cabbit (NFR) |
-| 04:30 | **Computerdude127**: Badger (M) | **krxadm3**: Crystal Egg ×12 |
-| 04:30 | **pinponkgoku2**: Strawberry Tortle (FR) | **Banana32248**: Werewolf (FR) |
-| 04:30 | **cxar_25**: Albino Monkey (FR), Turtle (FR) | **Fibe32**: Mini Pig (FR), Ride-A-Pet Potion |
-| 04:30 | **eliasjosh8**: Chocolate Dutch Guinea Pig, Chipmunk (R) | **EricCasper**: Dango Penguins |
-| 04:30 | **milotaikgamer**: Cow (MFR), Turtle (R) ×2, Hot Doggo (NFR), Flamingo (FR) | **youlocalrats1**: Mini Pig (MFR) |
-| 04:30 | **Shaneeiiie**: Ride-A-Pet Potion ×3 | **10stitchlover10**: Christmas Spirit (MR) |
-| 04:25 | **Smookgans**: Fly-A-Pet Potion, Chef Gorilla | **zephyrgoatt**: Elf Hat |
-| 04:25 | **CharleneLikeDucks**: Dragonfruit Fox (MFR) | **yeetimaheadout7**: Dragonfruit Fox ×16, Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 04:40 | **PICOpro876**: Admin Vision Wings | **67skibiditoiletpp**: Fly-A-Pet Potion |
+| 04:40 | **gxthNova**: Caterpillar (R), Pet Handler Pro Certificate ×2, Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Zombie Wolf (NR) | **fox997130**: Fairy Bat Dragon (FR) |
+| 04:40 | **mo2752401**: Ride-A-Pet Potion, Kakapo (M) | **Yukzih**: Pirate Ship House |
+| 04:40 | **sweetn6thing**: Alpaca (FR), Goose (R), Kangaroo (R) | **dolyxlily**: Haetyphoon (MFR) |
+| 04:40 | **oda_dozaa037**: Kangaroo (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Cloudystars2210**: Pig (NFR) |
+| 04:40 | **kk1a777**: Fairy Bat Dragon (MFR), Snow Monkey (MR) | **TD_ROJOS**: Frost Unicorn (MFR) |
+| 04:40 | **azaz06w11**: Cryptid (FR) | **Auds191102**: Fallow Deer (MFR), Unicorn Horn |
+| 04:40 | **4qvssz**: Silverback Gorilla (MFR) | **USERR65005**: Halo ×2, 2022 Birthday Cake ×2 |
+| 04:40 | **Cupidmoe**: Arctic Reindeer (FR), Count Slothula | **DanielgamerXD125**: Flamingo (FR), Turtle (FR) |
+| 04:40 | **Ksu_sha12583**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2, Pupcicle (N), Peachick (N), Husky (R), Christmas Pudding House, Puppeteer Hand, Love Letter, Ghost Hat, Gingerbread Mansion | **gdyfczvxx**: Frostbite Bear |
+| 04:35 | **Xxpittie_heroxX**: Pupcicle (N), Unicorn (N), Pet Handler Pro Certificate, Unicorn, Dragonfruit Fox, Cattuccino (N) | **j2v73r**: Arctic Fox (FR) |
+| 04:35 | **gold08108**: Gingerbread Mansion | **thegatchaqueen67**: Fairytale Castle |
+| 04:35 | **lavignejark**: Flamingo (R) | **yeetimaheadout7**: S'mores Raccoon (M) |
+| 04:35 | **piripitiflautica2309**: Cow (FR) | **Wolfiee_222**: Pet Handler Pro Certificate ×18 |
+| 04:35 | **athena92life**: Tiny Wings, Tree Kangaroo (MR), Fly-A-Pet Potion | **kaliforniaaaaaz**: Latte Kitsune (MFR), Unfortunate Eyelashes |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
