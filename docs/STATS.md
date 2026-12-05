@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 11:25 UTC by the scrape workflow._
+_Updated 2026-12-05 11:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 11:25 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 117,544 | 2026-12-05T11:24 |
+| elve | 25 | 117,619 | 2026-12-05T11:30 |
 
-## AMVGG completed trades: 111,807 total
+## AMVGG completed trades: 111,834 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 2,013 |
+| 2026-12-05 | 2,040 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 11:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:25 | **xXxLunightxXx**: Ride-A-Pet Potion, Brown Bear (R), Jester Dragon, Polar Bear (R), Priceless Shrimp | **Persephonesv**: Rainbow Dragon (NFR) |
-| 11:25 | **chebiakk**: Fly-A-Pet Potion | **loiol1004**: Pilot Gull (M), River Otter (M), Red Panda Ducky (M) |
-| 11:25 | **Persephonesv**: Fairy Bat Dragon (FR) | **LoveeSpongeBob**: Werewolf, Ride-A-Pet Potion ×7 |
-| 11:25 | **TrvstedEmX**: Pain au Chat ×8 | **rerey431**: Fly-A-Pet Potion |
-| 11:25 | **fIuorines**: Peppermint Penguin (MFR), 2022 Birthday Cake | **Baconboyneedsrbx1000**: Frost Dragon (FR), Rainbow Maker, Giraffe Hat, Rain Cloud Hat |
-| 11:25 | **partechistes97**: Kiwi (MR) | **Sparkod36**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion |
-| 11:25 | **LieuweGeerte07**: Hooray ×8 | **Pinky_Darckling**: Ride-A-Pet Potion ×2 |
-| 11:25 | **imacutelittlebunni**: Giraffe (FR), Border Collie | **hanb3ki**: Giraffe |
-| 11:25 | **Nasty_7392**: Ride-A-Pet Potion ×2 | **8qgdiw9**: Dragonfruit Fox |
-| 11:25 | **purestbny**: Silly Duck (NR) | **AliceCat3129**: Ride-A-Pet Potion, Fly-A-Pet Potion ×3 |
-| 11:25 | **Xcrazy_dackX**: Evil Unicorn (FR) | **cazzy123abc**: Frostbite Bear (R) ×5, Frostbite Bear ×2, Munchkin Cat (FR), Ride-A-Pet Potion |
-| 11:25 | **DesiredVaIentines**: Pet Handler Pro Certificate ×16, Ride-A-Pet Potion | **Malina1915**: Gaelic Fae (MR) |
-| 11:25 | **gSeoul**: Tree Kangaroo, Sweetheart Rat, Jumpscare (N) | **Vikakelera**: Pet Handler Pro Certificate |
-| 11:25 | **Pepsixoxloverr**: Happy Duckling (N), Crystal Egg ×9 | **1o5_aa**: Pet Handler Pro Certificate |
-| 11:25 | **Whit3_Man52**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×2 | **AASDRT_II**: Tilcayo |
+| 11:30 | **grijfe8r**: Ride-A-Pet Potion ×18 | **lzxsre**: Dragonfruit Fox ×9 |
+| 11:30 | **HMH_520**: Elephant (R), Pig (F), Arctic Fox, Puffin | **1harining**: Strawberry Shortcake Bat Dragon (FR) |
+| 11:30 | **ljwempire777**: Groundhog (MFR), Pancake Stack | **starrykniightt**: Zombie Wolf (MFR), Toaster Hat, Shark Puppy (NFR), Tortuga de la Isla (R), Vampire Dragon (R) |
+| 11:30 | **diss0c1at1on**: Monkey (NR), Sloth (R), Samoyed (N), Milk Choccybunny (N), Admin Abuse Egg ×3 | **Vikakelera**: Fly-A-Pet Potion |
+| 11:30 | **TrvstedEmX**: Pain au Chat ×8 | **Pinky_Darckling**: Fly-A-Pet Potion |
+| 11:30 | **l4nwhl**: Berry Cool Cube (N) | **XSad_CharaX**: Fly-A-Pet Potion |
+| 11:30 | **tinerisarat**: Budgie Witch (M), Cattuccino (N), Princess Mare (N) ×2 | **xMooncalfx**: Ride-A-Pet Potion |
+| 11:30 | **diego20731**: African Wild Dog (FR), Turtle (FR), T-Rex (NR), Icey Aura | **sveta01_01**: Winged Tiger (MFR) |
+| 11:30 | **Nola1234512345**: Squid (N), Maneki-Neko (N), Dire Wolf (N), Malaysian Tapir (N) | **Charli_Tapo4ek**: Glyptodon (M) |
+| 11:30 | **AltForGgg1**: Dragonfruit Fox (MFR), Cherry-On-Top, Leopard Cat (MFR) | **amvgg_acc7**: Ballet Swan (MFR) |
+| 11:30 | **OwO98759**: Arctic Dusk Dragon (NFR), Gingerbread Reindeer, Happy Duckling, Snow Monkey, Cheetah | **ylyzacanete**: Frostbite Bear, Strawberry Penguin |
+| 11:30 | **atracttion**: Flash Weasel (M) | **Lilsx10x**: Tree Kangaroo (MFR), Firefly (MFR), Violet Butterfly (MFR) |
+| 11:30 | **MapleLull**: Cow (FR), Polar Bear | **28qVibezz**: Strawberry Shortcake Bat Dragon (FR) |
+| 11:30 | **hoya9906ss**: Fairy Bat Dragon (R), Naga Dragon (FR) | **tytyty_1357937**: Turtle (FR) |
+| 11:30 | **Auds191102**: Groundhog (MFR), Tuxedo Cat (MFR), Rain Cloud Hat, Unicorn Horn | **itsnotv343**: Siamese Cat (MFR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
