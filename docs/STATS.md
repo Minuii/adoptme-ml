@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 06:25 UTC by the scrape workflow._
+_Updated 2026-12-05 06:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 06:25 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 99,872 | 2026-12-05T06:24 |
+| elve | 25 | 99,929 | 2026-12-05T06:30 |
 
-## AMVGG completed trades: 110,803 total
+## AMVGG completed trades: 110,817 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 1,009 |
+| 2026-12-05 | 1,023 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 06:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:30 | **wyqudwhjahwd**: Crystal Egg ×5 | **LieuweGeerte07**: Hooray |
+| 06:30 | **Notmyaccount2803**: Celebrity Mansion, Mighty Haetyphoon Animated Sticker | **mo2752401**: Millionaire Mansion |
+| 06:30 | **Inganta07**: Fly-A-Pet Potion ×2 | **haerin_1024**: Jester Dragon |
+| 06:30 | **xqczvhe3rts**: Flaming Fox (MFR) | **addmymain62**: Panda (MFR), Moon Rabbit (MFR), Shooting Star Board |
+| 06:30 | **magetearsx**: Rain Cloud Hat, Tiny Wings | **GABYPLAZES**: Harp Seal (MFR) |
+| 06:30 | **okt_24102011**: Paint Sealer ×7 | **c_ischeese**: Pangolin ×9 |
+| 06:30 | **Erickztt16**: Owlbear (NR) | **XxAcie_ArtistxX**: Copycat (NR) |
+| 06:30 | **Slim3_Inf3rno583**: Frost Dragon (FR), Owl (FR) | **sen_goku123**: Strawberry Shortcake Bat Dragon (FR) ×4, Chocolate Chip Bat Dragon (FR) ×8, Chocolate Chip Bat Dragon (R) |
+| 06:30 | **ByteU2Crimson3**: Goose (NR) | **PixiePawsTrade**: Haetyphoon ×16 |
+| 06:30 | **jjjerrke12**: Turtle (MFR), Evil Unicorn (FR), Dango Penguins (M), Frostbite Cub (MFR), Strawberry Penguin (R), Chocolate Dutch Guinea Pig (N), Copycat (R), Christmas Pudding Pup, Naga Dragon (NFR), Frost Fury, Glyptodon (NFR), Halloween Black Axe Guitar Accessory, Husky, French Bulldog (FR), Banana Hat | **vctester1231**: Strawberry Tortle (MFR) |
+| 06:30 | **Ashdorae**: Crystal Egg ×18 | **daz1shi**: Ride-A-Pet Potion |
+| 06:30 | **holliberi2003**: Fly-A-Pet Potion | **Roblox_IsLife77**: Elf Hat |
+| 06:30 | **grijfe8r**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **n0thingthatsall**: Christmas Pudding Pup |
+| 06:30 | **spl1tzgaming002**: Dragonfruit Fox ×17 | **meowieboogie**: Cow (FR) |
 | 06:25 | **Shade2560**: Border Collie (FR), Arctic Dusk Dragon (FR), S'mores Raccoon (NFR), Polar Bear (FR), Red Dutch Guinea Pig (R), Vanilla Penguin, Bunny Swirl, Ride-A-Pet Potion ×2, Snow Cone Stand, Hotdog Stand, Pro Ghost Blaster, Pumpkin Stroller, Chick Backpack, Candy Cane Wings | **klee_qi**: Strawberry Shortcake Bat Dragon (FR) |
-| 06:20 | **Auds191102**: Cryptid (FR), Angel Wings | **Sasuke01919199**: Siamese Cat (MFR) |
-| 06:20 | **VvK1e**: Baku (R) | **XBlaze777_x**: Ride-A-Pet Potion |
-| 06:20 | **loiol1004**: Burger Bear ×6, Ranger Beaver ×4, Pupcake ×2, Tuxedo Cat, S'mores Raccoon, Cake Friend ×4 | **rasediva**: Fly-A-Pet Potion, Ride-A-Pet Potion ×8 |
-| 06:20 | **scythe_thenumber38**: Unicorn Horn, Elephant (NFR), Dragonfruit Fox (MFR), Ice Golem (MFR), Chocolate Dutch Guinea Pig (M), Skele-Rex (N), Bat Dragon Cuddle Animated Sticker ×2 | **Boypizza132**: Frostbite Bear (MFR) |
-| 06:20 | **puIs9r**: Fly-A-Pet Potion ×17 | **XBlaze777_x**: Jekyll Hydra (FR) |
-| 06:15 | **puchainela77**: Goldhorn, 2D Doggy | **ItzAina_JPN**: Alley Cat |
-| 06:15 | **Adopttrade670**: Cherub Chipmunk (R), Zodiac Minion Chick (R), Poodle (N), Mouse (N) | **AndresPatato**: Ride-A-Pet Potion |
-| 06:15 | **bab0chkaaa**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion | **ksu2012089**: Unicorn Horn |
-| 06:15 | **LieuweGeerte07**: Hooray ×9 | **puIs9r**: Ride-A-Pet Potion ×3 |
-| 06:15 | **sugaraxoltlover**: Ice Cream Hermit Crab, Husky, Binturong (N), Llama (R), Yeti (R), Ride-A-Pet Potion | **Spamforchristmas2**: Tasmanian Devil (MFR) |
-| 06:15 | **Mason04onlyMaddiePar**: Haetyphoon | **Lqnaaz**: Ride-A-Pet Potion ×5 |
-| 06:15 | **CloudAMs**: Crystal Egg ×18 | **iiFr0gs33**: Ride-A-Pet Potion |
-| 06:15 | **jayden190614**: Velocirooster | **luvvscupcakies**: Spring Bunny Hood |
-| 06:15 | **Satanistka007**: Gecko (N) | **charli_fan49**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
