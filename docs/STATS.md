@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 16:40 UTC by the scrape workflow._
+_Updated 2026-12-05 16:45 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 16:40 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 137,458 | 2026-12-05T16:40 |
+| elve | 25 | 137,529 | 2026-12-05T16:45 |
 
-## AMVGG completed trades: 113,380 total
+## AMVGG completed trades: 113,402 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 3,586 |
+| 2026-12-05 | 3,608 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 16:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:40 | **DoraTloveroblox**: Gemstone Egg ×2 | **ded_valera9586**: Ride-A-Pet Potion |
-| 16:40 | **Unicornqueen030320**: Well, Actually Walrus Sticker | **Peso2Dollar**: Hedgehog (FR) |
-| 16:40 | **Miko_and89**: Jester Dragon | **melynagamer3**: Fly-A-Pet Potion ×2 |
-| 16:40 | **LolaThePrincess54321**: Well, Actually Walrus Sticker | **Unicornqueen030320**: Llama Plush |
-| 16:40 | **lolo_gils**: Dango Penguins (MFR), Crocodile (R), Swan (NR), Shrew (R) | **arinka1off**: Hedgehog (FR) |
-| 16:40 | **YOKOZ303**: Pterodactyl (MF) | **Nola1234512345**: Ride-A-Pet Potion ×4 |
-| 16:40 | **werreriss0**: Ginger Cat (N), Sneak Weasel (N), Camel (N), Shiba Inu (R), Ghost Wolf (R), Chihuahua | **veronica_999ik**: Ride-A-Pet Potion |
-| 16:40 | **deftomiauu**: Tuxedo Cat, Chihuahua, Pain au Chat, Gemstone Egg | **stressedoll**: Rain Boots |
-| 16:40 | **haloptes**: Pelican | **l0tso0**: Turtle (FR), Ride-A-Pet Potion ×2 |
-| 16:40 | **Girl_love951**: Gemstone Egg ×2 | **sonik_xlp**: Ride-A-Pet Potion |
-| 16:40 | **Juuul77**: Mochi Meow (M) | **sashahgftuijh**: Ride-A-Pet Potion ×2 |
-| 16:40 | **Vannyneyleyy**: Gemstone Egg | **CEMEH_HOCKOB**: Pain au Chat ×2 |
-| 16:40 | **cxltwaste**: Unicorn Horn ×3, Copycat (MFR), Chocolate Dutch Guinea Pig | **Tay_yayallday**: Border Collie (MFR) |
-| 16:40 | **nyanchalantpup**: Mini Pig (R) | **Clounifesob**: German Shepherd (MFR), Unicorn Horn |
-| 16:40 | **Lazykingufc**: Phoenix (MFR), Hydra (MFR), Monkey (MFR) | **0Neizvestnost0**: Slime (MFR) |
+| 16:45 | **luvrivx**: Alley Cat | **AltAccForNeblio**: Gemstone Egg, Pain au Chat ×4, Ride-A-Pet Potion |
+| 16:45 | **Ykcharlesduh**: Dragonfruit Fox (N), Frostbite Bear and Cub Animated Sticker, Well, Actually Walrus Sticker, Sweetheart Rat, Highland Cow, Sea Angel | **123quavk**: Tasmanian Devil (M), Dragonfruit Fox |
+| 16:45 | **UknownUserrx**: Arctic Fox (R), Dragonfruit Fox (NR), Moose Calf (NR), Vampire Dragon (FR), Unicorn (N), Great Pyrenees, Toasty Red Panda (NR), Dango Penguins, Winged Horse (FR), Ginger Cat (NR), Ice Moth Dragon (R), Gumball Caterpillar (N), Ginger Cat (N) | **Nastya_Mihalyk**: Arctic Reindeer (FR) |
+| 16:45 | **trade11759**: Purrowl, Admin Abuse Egg ×2, Count Slothula, Diamond Dragon (N), Paint Sealer | **11Anime_Love1**: Ride-A-Pet Potion |
+| 16:45 | **CuteCorgi37**: Turtle (FR), Fire Stallion (N) | **SweetieFoxReaI**: Christmas Pudding Pup (R) ×2, Tree Kangaroo (NFR), Groundhog (F), Ride-A-Pet Potion |
+| 16:45 | **Lolxdbraez**: Haetyphoon (NR) | **kupah145**: Fairy Bat Dragon (R) |
+| 16:45 | **rokcu_y2k**: Balloon Unicorn (FR), Fly-A-Pet Potion ×2 | **jypit0410j**: Evil Unicorn (NFR) |
+| 16:45 | **AndreaCrazedFangirl**: Ride-A-Pet Potion | **Loverliere4**: Sneak Weasel (M) |
+| 16:45 | **DKCMH172848**: Balloon Unicorn (FR), Cabbit (FR) | **rokcu_y2k**: Owl (FR) |
+| 16:45 | **PVIC124**: Alpaca (FR), Ride-A-Pet Potion | **Kotik_22822883**: Cow (FR) |
+| 16:45 | **samir123445457**: Haetyphoon (NFR), Haetyphoon (N) ×2, Haetyphoon | **Fxnggx2**: Christmas Pudding Pup (MFR) |
+| 16:45 | **eyeofrahismymom**: Haetyphoon (MFR) | **Jucky_jakey**: Field Mouse (MFR), Werewolf (FR) |
+| 16:45 | **Tasha_bineiman**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2, Dragonfruit Fox | **0Neizvestnost0**: Bunny Swirl (M) |
+| 16:45 | **zpro_jumpeur**: Dango Penguins ×14 | **disparadact**: Turtle (FR) |
+| 16:45 | **linytaaaaa5aa**: Aurora Fox (NFR) | **hejdjdjdjdjjsj0**: Elephant (FR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
