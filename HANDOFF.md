@@ -94,6 +94,8 @@ Recall is low everywhere (the model calls few moves, but is right about half the
 
 ## Current state (2026-12-05)
 
+- **Toys and pet wear (5 Dec):** too few item-by-item value changes to forecast (log.md); the Stats tab tracks the top 20 of each instead (values, changes, sparkline, trades, wanted / offered).
+
 - **amvgg offers blocked, then capped (5 Dec):** amvgg's offers API shows a Cloudflare check since ~01:00 UTC (scrape runs fail at `health`). Jung allowed 3x the original load, so the bot now fetches at most 4 pages per poll (~1,150 requests a day; peaks sampled). Collection resumes when amvgg lets the bot through; don't work around the check. `health` doesn't fail on amvgg offers meanwhile (`HEALTH_PAUSED` in `scraper.py`): **empty it once access is back.** See log.md.
 
 - **Neural network tested, rejected (2 Dec):** `elve_model.py nn` (top 100 pets, 30 d): a small MLP's top 20 gain +5.1% a month vs +13.0% for the site's boosting on the same rows, below repeat-last-change (+8.6%); averaging the two also hurts. See log.md, `results/nn_model_30d.md`.

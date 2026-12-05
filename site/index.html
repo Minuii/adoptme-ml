@@ -508,6 +508,7 @@ footer a { color: var(--muted); }
       <p class="note">The collector checks amvgg's completed trades every 15 minutes. The page only holds the last 15–30 minutes of trades, so a missed run leaves a dip.</p>
     </section>
     <section class="section" id="mosttraded"></section>
+    <section class="section" id="topother"></section>
     <section class="section"><h2>Most often revalued, last 90 days</h2><div class="tablewrap"><table id="busy"></table></div></section>
     <section class="section" id="checks"></section>
   </section>
@@ -1338,6 +1339,7 @@ async function drawStats() {
   };
   $("#busy").replaceChildren(...bars(STATS.busy_90d.map(([nm, e, a]) => [nm, e, a, e + a]), [0, 1, 2, 3], ["Item", "Elvebredd", "amvgg", "Total"], 3));
   drawTraded();
+  drawTopOther();
   drawChecks();
 }
 // ---- Stats tab: most traded items by period (site/traded.json, completed amvgg trades) ----
@@ -1386,6 +1388,53 @@ async function drawTraded(rowsOnly = false) {
     h("p", { class: "note" }, "A trade counts once per item, whichever side it is on. Share = the share of all trades that period that include the item. " +
       "\"vs previous\" compares that share with the period before, so it isn't thrown off by how many trades were collected. " +
       `Trades are collected from ${dateTxt(TRD.first + "T00:00")}. Tap an item to open it.`));
+}
+// ---- Stats tab: top 20 toys and pet wear by Elvebredd value (data.json + activity.json). Tracking only: no forecast,
+// their values change too rarely, mostly in list-wide relists (log.md, 5 Dec) ----
+let topCat = "toys";
+async function drawTopOther() {
+  const box = $("#topother");
+  if (!ACT) { try { await loadAct(); } catch {} }
+  const rows = DATA.items.filter(i => i.cat === topCat && value(i, "E") != null).sort((a, b) => value(b, "E") - value(a, "E")).slice(0, 20);
+  const chg = (it, s, d) => { const p = change(it, s, d, "v"); return p == null ? h("span", { class: "dim" }, "–") : h("span", { class: pctCls(p) }, pctTxt(p)); };
+  const last = it => { const hs = histFor(it, "E", "v").hst; return hs?.length ? ago(hs.at(-1)[0]) : "–"; };
+  const spark = it => {  // Elvebredd value over the last year
+    const cut = NOW - 365 * DAY, hs = (histFor(it, "E", "v").hst || []).map(([t, v]) => [ts(t), v]);
+    let pts = hs.filter(([t]) => t >= cut);
+    const before = hs.filter(([t]) => t < cut).at(-1);
+    if (before) pts = [[cut, before[1]], ...pts];
+    if (!pts.length) return h("span", { class: "dim" }, "–");
+    pts.push([NOW, value(it, "E", "v")]);
+    const x = d3.scaleLinear([pts[0][0], NOW], [1, 89]), y = d3.scaleLinear(d3.extent(pts, p => p[1]), [21, 3]);
+    const path = d3.line().curve(d3.curveStepAfter).x(p => x(p[0])).y(p => y(p[1]))(pts);
+    const s = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    s.setAttribute("width", 90); s.setAttribute("height", 24); s.setAttribute("aria-hidden", "true");
+    const pa = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    pa.setAttribute("d", path); pa.setAttribute("fill", "none"); pa.setAttribute("stroke", "var(--elve)"); pa.setAttribute("stroke-width", "1.5");
+    s.append(pa); return s;
+  };
+  const act = it => {
+    const a = ACT?.items[it.name]; if (!ACT) return ["–", "–"];
+    const o = a?.o || {}, want = ["A", "E"].reduce((n, s) => n + ((o[s] || {}).v?.[1] || 0), 0), off = ["A", "E"].reduce((n, s) => n + ((o[s] || {}).v?.[0] || 0), 0);
+    return [(a?.n ?? Object.values(a?.t || {}).reduce((x, y) => x + y, 0)).toLocaleString(),
+      h("span", {}, h("b", {}, want.toLocaleString()), h("span", { class: "dim" }, " / " + off.toLocaleString()))];
+  };
+  const heads = ["#", "Item", "Elvebredd", "30 d", "1 y", "Last year", "Last change", "amvgg", "30 d", "Trades, 7 d", "Wanted / offered, 7 d"];
+  box.replaceChildren(h("h2", {}, "Top 20 toys and pet wear"),
+    h("div", { class: "rtoggles" }, h("div", { class: "seg", role: "group", "aria-label": "Kind of item" },
+      [["toys", "Toys"], ["pet wear", "Pet wear"]].map(([v, l]) => h("button", { "aria-pressed": String(topCat === v), onclick: () => { topCat = v; drawTopOther(); } }, l)))),
+    h("div", { class: "tablewrap" }, h("table", {},
+      h("thead", {}, h("tr", {}, heads.map((t, i) => h("th", { class: i === 1 || i === 5 ? "" : "num" }, t)))),
+      h("tbody", {}, rows.map((it, i) => { const [tr, wo] = act(it);
+        return h("tr", { class: "click", tabindex: 0, onclick: () => openItem(it), onkeydown: e => { if (e.key === "Enter") openItem(it); } },
+          h("td", { class: "num dim" }, i + 1), h("td", {}, h("span", { class: "nm" }, icon(it), it.name)),
+          h("td", { class: "num" }, fmt(value(it, "E", "v"))), h("td", { class: "num" }, chg(it, "E", 30)), h("td", { class: "num" }, chg(it, "E", 365)),
+          h("td", {}, spark(it)), h("td", { class: "num", style: "white-space:nowrap;color:var(--muted)" }, last(it)),
+          h("td", { class: "num" }, fmt(value(it, "A", "v"))), h("td", { class: "num" }, chg(it, "A", 30)),
+          h("td", { class: "num" }, tr), h("td", { class: "num" }, wo)); })))),
+    h("p", { class: "note" }, "The 20 most valuable on Elvebredd's list, with each list's value and change, the last year of Elvebredd's value, " +
+      "completed amvgg trades and offers that want / offer the item (both sites) in the last 7 days. Tracking only: these values change too " +
+      "rarely, and mostly in list-wide updates, for a forecast. Tap an item to open it."));
 }
 // ---- Stats tab: data checks (site/checks.json, written by data_check.py on every site build) ----
 async function drawChecks() {
