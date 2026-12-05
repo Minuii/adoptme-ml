@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 14:40 UTC by the scrape workflow._
+_Updated 2026-12-05 14:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 14:40 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 129,402 | 2026-12-05T14:40 |
+| elve | 25 | 129,509 | 2026-12-05T14:45 |
 
-## AMVGG completed trades: 112,727 total
+## AMVGG completed trades: 112,785 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 2,933 |
+| 2026-12-05 | 2,991 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 14:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:35 | **Vikakelera**: Ride-A-Pet Potion | **gamingwithfika2019**: Crystal Egg ×18 |
-| 14:35 | **itsVarik_official**: Ride-A-Pet Potion | **pollito_conalioli222**: French Bulldog |
-| 14:35 | **AidenbuildsBlox868**: Cupid Dragon (R), Llama (R), Pet Handler Pro Certificate | **StarQueenMelody**: Pig (FR) |
-| 14:35 | **nolosew22445**: Haetyphoon | **kittyangela23**: Copycat (R) |
-| 14:35 | **jayceeneedprofit**: Hooray ×2 | **uire_45**: Ride-A-Pet Potion |
-| 14:35 | **bffmade**: Cow (FR), Black Springer Spaniel (MFR), 2022 Birthday Party Hat, French Bulldog (NFR) | **alxx_250**: Arctic Reindeer (NFR) |
-| 14:35 | **Calughm**: Unicorn (MFR) | **ThePrincessGamerYTC**: Ride-A-Pet Potion ×13 |
-| 14:35 | **the3reveng**: Ride-A-Pet Potion ×11 | **Giodg2006**: Seabed Creeper (M) |
-| 14:35 | **Gglecyl0**: Ride-A-Pet Potion, Spring Bunny Hood | **lkmsdfw**: Unicorn (NFR) |
-| 14:35 | **4nciz**: Crow (FR), Bee (MFR) | **prithvirocksforever**: African Wild Dog (FR) |
-| 14:35 | **RAiishiN3**: Pupcicle ×2 | **paldoalways34**: Crystal Egg ×12 |
-| 14:35 | **jauzyp**: Hot Doggo (FR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **divinedollieee**: Mini Pig (FR) |
-| 14:35 | **fluxadm**: Cryptid (FR), Kangaroo (FR) | **jebh82ok**: Haetae (FR), Pig (R) |
-| 14:35 | **3anyda_xd**: Fly-A-Pet Potion ×16, Arctic Dusk Dragon (FR) | **martins10530**: Cow (FR) |
-| 14:35 | **BUBA_BOBAlov**: Eggnog Dog, Dire Wolf (N) | **Noyniya**: Ride-A-Pet Potion |
+| 14:45 | **gffhgdg_1**: Lava Dragon (FR), Lava Racer, Snow Puma (R), Nature's Crown, Donut Stroller, Royal Fairytale Egg, Festive Antlers, Pirate Hat & Friend | **3FFEGREEG**: Sakura Spirit (FR) |
+| 14:45 | **llxllie_love1**: Kangaroo (FR) | **Paipapaprapaa**: Dragonfruit Fox ×4, Dango Penguins ×6 |
+| 14:45 | **llxllie_love1**: Glormy Crab, Rabbit, Clownfish, Skunk, Golden Griffin, Dragon, Momma Moose, Christmas Spirit, Blue Whale | **jauzyp**: Ride-A-Pet Potion |
+| 14:45 | **cazzy123abc**: Frostbite Bear (MFR), Field Mouse (MFR), Chocolate Dutch Guinea Pig (MFR), Unicorn Horn, 2022 Birthday Cake | **francii123417**: Hot Doggo (MFR), Spring Bunny Hood |
+| 14:45 | **llxllie_love1**: 2D Kitty, Koala | **pinkytedslovie**: Ride-A-Pet Potion |
+| 14:45 | **pesnyaups9**: Candyfloss Chick (MFR), Irish Water Spaniel (N), Harp Seal (MR), Choco Penguin | **cazzy123abc**: Crow (NFR), Spring Bunny Hood |
+| 14:45 | **Zzz_64671**: Cow (FR) ×2, Ride-A-Pet Potion ×4 | **ScarsTacet**: Cow (NFR) |
+| 14:45 | **seismikk**: Maneki-Neko (MFR), Striped Eggy (MFR), Spring Bunny Hood | **nicollasparaense**: Diamond Ladybug (MFR) |
+| 14:45 | **Nastya_367367**: St Bernard (MFR), Pet Handler Pro Certificate, Ride-A-Pet Potion | **Tayalinch3**: Pig (FR) |
+| 14:45 | **UwUmaks0v0**: Shrew (R), Ride-A-Pet Potion | **TpaBa_2458**: Velocirooster, Boohoo (M) |
+| 14:45 | **lexifox513**: Binturong (MFR) | **Sav2717amvgg**: Snowball Pet (MFR) |
+| 14:45 | **morze68**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 | **fjfjjdhnfnc**: 2022 Birthday Party Horn |
+| 14:45 | **carlothegemer_ph**: Crow (FR), Rock (MFR), Ride-A-Pet Potion ×9 | **jauzyp**: Parrot (FR) |
+| 14:45 | **ChillerTyr**: Pet Handler Pro Certificate ×2 | **Mashaismybest**: Fly-A-Pet Potion ×2, Llamalush Purse Pet |
+| 14:45 | **nastaxyilox**: Strawberry Tortle | **Ksenia_Spyro**: Golden Walrus (NR), Brown Bear (NR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
