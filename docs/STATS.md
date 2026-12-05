@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-05 22:10 UTC by the scrape workflow._
+_Updated 2026-12-05 22:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 41 | 2026-11-11T1036Z | 2026-12-05T2115Z |
-| amvgg | 105 | 2026-11-11T1036Z | 2026-12-05T2115Z |
+| amvgg | 106 | 2026-11-11T1036Z | 2026-12-05T2215Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 160,827 | 2026-12-05T22:10 |
+| elve | 25 | 160,856 | 2026-12-05T22:15 |
 
-## AMVGG completed trades: 115,535 total
+## AMVGG completed trades: 115,557 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 5,741 |
+| 2026-12-05 | 5,763 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 22:10 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:10 | **Panda_Ice46**: Crow (R) | **LUXUFY**: Strawberry Hatchlings ×10 |
-| 22:10 | **Panda_Ice46**: Parrot | **sugarsaltacc2_0**: Strawberry Hatchlings ×11 |
-| 22:10 | **luninh512**: Tasmanian Devil | **Kxxxkx782**: Crystal Egg ×9 |
-| 22:10 | **RAT1_7**: Unicorn Horn | **The1AndOnlyClyde**: Strawberry Hatchlings ×2 |
-| 22:10 | **altforamvgg_x**: Retired Egg ×12 | **lxceddream**: Unfortunate Eyelashes |
-| 22:10 | **micca_0996**: Koi Carp (M), Winter Fawn (MR) | **ELIXER_38**: Bunny Swirl (MR) |
-| 22:10 | **simplyr0saa**: Peppermint Penguin (MFR), 2022 Birthday Cupcake Shoes, Harp Seal, Chocolate Dutch Guinea Pig, Easter Bunny (M) | **xxSoftiee_xx**: Alpaca (MFR) |
-| 22:10 | **aqngevl**: Unicorn Horn, Rain Cloud Hat | **xx_sunny2003**: Halo |
-| 22:10 | **PixiePawsTrade**: Ride-A-Pet Potion, Fly-A-Pet Potion | **Luc4r14141**: Ezo Flying Squirrel (N) |
-| 22:10 | **ben_ren0**: Ezo Flying Squirrel ×2 | **rblx_teegs**: Ride-A-Pet Potion |
-| 22:10 | **Koshka_unicore**: Fly-A-Pet Potion | **ben_ren0**: Mochi Meow Tumble Animated Sticker, Mexican Wolf (M) |
-| 22:10 | **EkinArda_26557**: Frost Fury (MFR), Latte Kitsune (MFR), Husky (MFR), Halo | **drewsy234yolo**: Border Collie (MFR) |
-| 22:10 | **Vale4ka_381**: Blue Whale ×2, Ancient Dragon, Ginger Cat, Black-Footed Ferret, Badger, Beaver, Shoebill, Ms. Muffet (N), Ms. Muffet, Galapagos Sea Lion | **alisha5050x**: Ride-A-Pet Potion |
-| 22:10 | **yagami_light171**: Highland Cow (N) | **wh0slvvnie**: Fly-A-Pet Potion |
-| 22:10 | **pinkie_piee232**: Alley Cat (R), Latte Kitsune (R), Ice Cream Hermit Crab, English Sheepdog (NFR), Goldhorn (R), Monkey (M), French Fries Stroller | **kauwixz**: Strawberry Tortle |
+| 22:15 | **hello545246797**: Owlbear (MFR) | **maya201013s**: Munchkin Cat (MFR), Spring Bunny Feet, Fly-A-Pet Potion |
+| 22:15 | **shainikss**: Ride-A-Pet Potion | **cari_heart**: Brown Springer Spaniel |
+| 22:15 | **sarahang3la**: Strawberry Hatchlings ×12 | **Leexhomin3**: Balloon Unicorn (FR) |
+| 22:15 | **iiSadMango**: Cryptid | **PsychoWithDream**: Goose (R), Goose, Alpaca (R), Ice Cream Cone Hat, Fly-A-Pet Potion ×3 |
+| 22:15 | **AlphaTaToxicv1047**: Unicorn Horn | **FelonatedFawn**: 2022 Birthday Cupcake Shoes, Bready Necklace |
+| 22:15 | **Art84em**: Strawberry Hatchlings, Ride-A-Pet Potion ×3 | **fndmskskMa**: Kangaroo (FR) |
+| 22:15 | **BraveRobin727730**: Lunar Moon Bear (NFR) | **xikell**: Ride-A-Pet Potion ×2 |
+| 22:15 | **livelycouture**: Happy Duckling (MR) | **Alyssa_diamonds**: Bunny Swirl (M) |
+| 22:15 | **lyeinjune**: Candicorn (FR) | **xXxjoongixXx**: Strawberry Hatchlings |
+| 22:15 | **Hamishdogecool**: Cherry-On-Top, 2022 Birthday Party Hat, 2022 Birthday Party Horn | **tessatimbits**: Rainbow Maker |
+| 22:15 | **genesisgameryt504**: Polar Bear | **Abi_Softy**: Teddy Bear Friend (M) |
+| 22:15 | **Diaja2345**: Strawberry Hatchlings | **MascaKeith17**: Ride-A-Pet Potion, Pet Handler Pro Certificate, Cozy Mistletroll (M), Kappakid (MR), Boohoo (M), Sour Glider, Magic House Door, Pumpkin Stroller, Royal Carriage, Rubber Ducky Box ×2, Slimingo Feather Teleporter, Mochi Meow ×2, Sea Turtle |
+| 22:15 | **ADDIEISCHEAP**: Cow (FR), Turtle (NFR), Kangaroo (FR), Siamese Cat (R), Candicorn (R), Munchkin Cat (R), Ride-A-Pet Potion | **Xnixht**: Crow (FR) |
+| 22:15 | **Fxderchen2**: Ezo Flying Squirrel | **PookiePlayzADM**: Teddy Bear Friend ×9 |
+| 22:15 | **xchainsawz**: Copycat | **xikell**: Christmas Pudding Pup, Teddy Bear Friend |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
