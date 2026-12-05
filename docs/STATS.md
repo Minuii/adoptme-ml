@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 02:46 UTC by the scrape workflow._
+_Updated 2026-12-05 02:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 02:46 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 87,239 | 2026-12-05T02:45 |
+| elve | 25 | 88,008 | 2026-12-05T02:55 |
 
-## AMVGG completed trades: 110,257 total
+## AMVGG completed trades: 110,275 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 463 |
+| 2026-12-05 | 481 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 02:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:45 | **AlphaTaToxicv1047**: Kangaroo (FR) | **skvirtik7tx**: 2022 Birthday Cupcake Shoes |
-| 02:45 | **infallriver**: Alpaca (R), French Bulldog (NFR) | **Limonka1378**: Goose (FR) |
-| 02:45 | **GalaxyTurtle959**: Ride-A-Pet Potion | **StockEja4**: Crystal Egg ×18 |
-| 02:45 | **kacang0106**: Unicorn (NFR) | **killerman_xd1**: Ride-A-Pet Potion ×5 |
-| 02:45 | **Josh_amm**: Owlbear, Nessie (R), Fairy Bat Dragon (R), Dango Penguins | **Myanmeowi**: Alpaca (R) |
-| 02:45 | **raccoonybaloony**: Crystal Egg ×15 | **MISCHANYA1890**: Ride-A-Pet Potion |
-| 02:45 | **Killua_kun02**: Frost Dragon (FR) | **azxpredxtorn**: Strawberry Shortcake Bat Dragon (FR) ×7 |
-| 02:45 | **Robloxrules_1014**: Ride-A-Pet Potion ×2 | **10stitchlover10**: Gingerbread Reindeer (NR) |
-| 02:45 | **fewwral_sing**: Jumpscare (N), Pangolin (M) | **helloiam_spongebob**: Ride-A-Pet Potion |
-| 02:45 | **RebornToPlayRoblox**: Grinmoire (M) | **helloiam_spongebob**: Ride-A-Pet Potion |
-| 02:45 | **Zutory_BestSimp**: Pandaguin Glooptodog (M), Black Moon Bear (N) | **helloiam_spongebob**: Ride-A-Pet Potion |
-| 02:45 | **buang2oo**: Kangaroo (R) | **FiresMiress**: Fly-A-Pet Potion ×9 |
-| 02:45 | **Puppylover227331**: Hooray Pink Mega Neon Paint ×2 | **Minoquen**: Ride-A-Pet Potion ×2 |
-| 02:45 | **buang2oo**: Shark Puppy | **Jared0C4T**: Fly-A-Pet Potion ×6 |
-| 02:45 | **buang2oo**: Cow (R), Fly-A-Pet Potion ×5 | **minchi606**: Kangaroo (FR), Turtle (FR) |
+| 02:50 | **younost101001**: Fairy Bat Dragon (R) | **pegasusunicorn00**: Frost Fury (NFR), Christmas Spirit (NFR), Stray Cat Dragon (NFR), Snow Owl (FR), Momma Moose, Pain au Chat, Witch's Caravan, Halloween 2024 Sticker Pack, State Fair Sticker Pack ×3, Candicorn Sticker ×2, Cocoadile Sticker, Gingerbread Mansion, Christmas Pudding House, Strawberry Stroller, Postie Van |
+| 02:50 | **j2v73r**: Goose (FR), Cow (FR), Turtle (FR) ×2, Candyfloss Chick (R) | **aeiiqxo**: Jellyfish (MFR) |
+| 02:50 | **evescupid**: Cryptid (FR) ×2, Ice Cream Cone Hat | **Cristoferpro73739**: Owlbear (MFR), Siamese Cat (MFR) |
+| 02:50 | **elproXD_7v7**: Pain au Chat ×7 | **cutesydals**: Fly-A-Pet Potion |
+| 02:50 | **Avlyxa**: Owl (FR) | **is_Hector**: Balloon Unicorn (FR), Turtle (R), Fly-A-Pet Potion |
+| 02:50 | **Xxskibidy67**: Parrot (FR) | **Ems090311**: Undead Jousting Horse (NFR), Cabbit (R), Fly-A-Pet Potion ×2, Kiwi Kiwi, Tortoiseshell Guinea Pig (R) |
+| 02:50 | **NoahRift5224**: Tortuga de la Isla (MFR) | **fluffyunicorns_932**: Ring-Tailed Lemur (MFR), Maneki-Neko (MFR) |
+| 02:50 | **Edwinisme4th**: Fly-A-Pet Potion, Ride-A-Pet Potion | **zzingzzing090221**: Dango Penguins (FR) |
+| 02:50 | **czosnek00**: Cow (R) | **MallyaFFka**: Chocolate Chip Bat Dragon (FR) |
+| 02:50 | **seb_ihhh**: Ride-A-Pet Potion ×6 | **Itz_CoffeeMochi**: Frost Fury (FR) |
+| 02:50 | **sailorguardain**: Field Mouse (MFR) | **sweetn6thing**: Christmas Pudding Pup (MFR) |
+| 02:50 | **monsterdiedoll**: Panda (MFR), Ride-A-Pet Potion ×2 | **Coralmnm**: Unicorn Horn |
+| 02:50 | **lkmsdfw**: Cabbit (R) | **stefkazzz**: Arctic Fox (FR), Arctic Fox (R), Arctic Fox, Fly-A-Pet Potion |
+| 02:50 | **Hanakai46**: Arctic Reindeer (FR), Kangaroo (FR), Swan (NR) | **lolo_gils**: Hedgehog (FR) |
+| 02:50 | **Desired_Nightmare**: Chihuahua | **rainbow72679**: Retired Egg ×18 |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
