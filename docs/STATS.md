@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 20:15 UTC by the scrape workflow._
+_Updated 2026-12-05 20:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 20:15 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 152,298 | 2026-12-05T20:15 |
+| elve | 25 | 153,327 | 2026-12-05T20:24 |
 
-## AMVGG completed trades: 114,720 total
+## AMVGG completed trades: 114,772 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 4,926 |
+| 2026-12-05 | 4,978 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 20:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:15 | **Ayoo_Lara**: Strawberry Hatchlings, Dirty Ducky (M) | **aliir1875**: Velocirooster (NR) |
-| 20:15 | **Mmm15k5**: Frost Unicorn (R) | **tynokc**: Strawberry Hatchlings (R) |
-| 20:15 | **bunnibakes**: Red Squirrel (MFR), Jekyll Hydra | **xx_sunny2003**: Candyfloss Chick (FR), Christmas Pudding Pup (NFR) |
-| 20:15 | **Wizard_6321**: Crow (FR), Alpaca (NFR), Halo, 2022 Birthday Party Hat, Alpaca ×2, Alpaca (R), Siamese Cat (R), Kangaroo (FR), Werewolf (FR), 2022 Birthday Cupcake Shoes | **Xxskibidy67**: Owl (NFR) |
-| 20:15 | **samesame1279**: Siamese Cat, Fly-A-Pet Potion ×2 | **beyondevade**: Strawberry Hatchlings ×2 |
-| 20:15 | **Wansabana**: Strawberry Hatchlings ×2, Dragonfruit Fox | **blushbyelle**: Chocolate Chip Bat Dragon (FR) |
-| 20:15 | **Scphiaaxbxdcr**: Strawberry Hatchlings, Moon Rabbit (MR) | **gansito556**: Cabbit (FR) |
-| 20:15 | **Mxstygon**: Strawberry Hatchlings, Aurora Fox (R) | **Knorbating**: Kangaroo (FR) |
-| 20:15 | **nani67ok**: Evil Unicorn (R) | **kotya112735**: Strawberry Shortcake Bat Dragon (NFR) |
-| 20:15 | **1Biahsz_altx**: Pet Handler Pro Certificate | **carlinhos_CH**: Ride-A-Pet Potion ×2 |
-| 20:15 | **erikastqrr**: Ride-A-Pet Potion | **kristiano12345_1**: Ezo Flying Squirrel ×2 |
-| 20:15 | **cannotaffordme**: Turtle | **XOBVSJAZIONX**: Magic Girl Wings |
-| 20:15 | **Lost_Cvpid**: Pet Handler Pro Certificate | **ZombifiedMarco**: Ride-A-Pet Potion ×2 |
-| 20:15 | **Euiwieii**: Evil Unicorn (FR), Christmas Pudding Pup (FR), Frost Fury (FR), Fly-A-Pet Potion, Golden Lettuce, Jester Dragon (FR) | **snyyyp**: Cryptid (FR) |
-| 20:15 | **sweettailzx**: Strawberry Hatchlings ×2, Jester Dragon | **MatsukiMakima**: Dragonfruit Fox (MFR) |
+| 20:25 | **ddollheart**: Haetae (FR), Parrot (FR), Goose (NFR) | **elchris2008**: Frost Dragon (FR), Albino Monkey (NFR), Cow (R), Peppermint Penguin |
+| 20:25 | **MoMtobias**: Kangaroo | **elchris2008**: Strawberry Hatchlings |
+| 20:25 | **moonkaser_yt1**: Kangaroo (FR) | **Fernando07_14**: Strawberry Hatchlings (FR) |
+| 20:25 | **l_nUvUn**: Dango Penguins (N), Pupcicle (M), Fly-A-Pet Potion | **Ch3rry_L1f3**: Strawberry Hatchlings |
+| 20:25 | **kuromi_BRD**: Sprout Snail (R), Ride-A-Pet Potion ×2 | **SayakaMih**: Liger (M) |
+| 20:25 | **IHaveAPusheenPlushie**: Munchkin Cat (R), Ride-A-Pet Potion, Fly-A-Pet Potion | **Vx1llan2**: Hare (NFR) |
+| 20:25 | **aliir1875**: Dragonfruit Fox, Patchy Bear (MR), Clockwork Mouse (N) | **St4r_4ljfe**: Ezo Flying Squirrel (N) |
+| 20:25 | **meowmeowkittyyuh**: Strawberry Hatchlings (R), Arctic Fox (FR) | **Abdulazizm_2011**: Fairy Bat Dragon (FR) |
+| 20:25 | **139ps**: Frost Unicorn | **00iAngell**: Strawberry Hatchlings |
+| 20:25 | **iigr1z2ly**: Kangaroo (NFR) | **Babielily1**: Unicorn Horn, 2022 Birthday Confetti Cannon |
+| 20:25 | **elcob65**: Dango Penguins, Dragonfruit Fox | **narcicil654**: Fly-A-Pet Potion ×2 |
+| 20:25 | **Gonzpro5858**: Fly-A-Pet Potion ×9 | **octopuswithsy1**: Candicorn (FR) |
+| 20:25 | **YYYO0L**: Spring Bunny Hood | **polinchhikk**: Ride-A-Pet Potion ×4 |
+| 20:25 | **eepyyjulie**: Frost Dragon (FR), Cozy Mistletroll (MFR) | **Unknown05150**: Strawberry Hatchlings (MFR) |
+| 20:25 | **Olivia_luvsyou19**: Hooray (N) | **AstroLoverXoX**: Hooray, Chihuahua ×2, Ride-A-Pet Potion, Maine Coon |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
