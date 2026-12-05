@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 04:10 UTC by the scrape workflow._
+_Updated 2026-12-05 04:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 04:10 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 92,525 | 2026-12-05T04:10 |
+| elve | 25 | 92,553 | 2026-12-05T04:15 |
 
-## AMVGG completed trades: 110,474 total
+## AMVGG completed trades: 110,480 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 680 |
+| 2026-12-05 | 686 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,6 +39,12 @@ _Updated 2026-12-05 04:10 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:15 | **0mgxsunnyyy**: Ride-A-Pet Potion | **rrstockxadm**: Crystal Egg ×18 |
+| 04:15 | **rrstockxadm**: Crystal Egg ×18 | **paedyn_kai7**: Ride-A-Pet Potion |
+| 04:15 | **ramzi0097**: Ride-A-Pet Potion | **rrstockxadm**: Crystal Egg ×18 |
+| 04:15 | **pinkyupup35**: Balloon Unicorn (FR), Border Collie (R), Arctic Fox (FR), Snowball Pug (M) | **flower_1851**: Owl (FR) |
+| 04:15 | **jvvide**: Arctic Dusk Dragon (R), Polar Bear (FR) | **lkmsdfw**: Haetyphoon (FR) |
+| 04:15 | **ValentinoHilld**: Cabbit (MFR), Goldhorn (MFR) | **disapp6ar**: Haetyphoon (MFR), Jousting Horse (MFR), Wood Pigeon (MFR), Cerberus (MFR), Polar Bear (MFR), Hare (MFR) |
 | 04:10 | **Eltrollinow02010mm**: Parrot (FR), Glacier Kitsune (NFR), Frost Fury (FR), Zombie Buffalo, Jester Dragon, Slimingo (MR) | **ImtheOGplug34**: Owl (FR) |
 | 04:10 | **Lilsx10x**: Axolotl (MFR), Chocolate Dutch Guinea Pig (MFR), German Shepherd (MFR) ×2, Swan (MFR), Firefly (MFR), Apple Owl (MFR), Golden Walrus (MFR), Puffer Fish (MFR), Goldhorn (MFR), Sushi Penguin (MFR), Golden Walrus (MR) | **Eddensss**: Strawberry Tortle (MFR) |
 | 04:10 | **raccoonybaloony**: Crystal Egg ×15 | **vaIxhrtz**: Ride-A-Pet Potion |
@@ -48,12 +54,6 @@ _Updated 2026-12-05 04:10 UTC by the scrape workflow._
 | 04:10 | **doidinha52349k**: Ride-A-Pet Potion ×8 | **xXNarynaryXx**: Dango Penguins ×4 |
 | 04:10 | **Soe457389**: Cabbit (NFR), Baku (MFR), Berry Cool Cube (FR), Frostbite Cub (FR), Golden Jaguar (FR), Happy Duckling (FR), Shiver Wolf (MFR) | **Xx_Alex1046**: French Bulldog (MFR), Snowball Pet (MFR), Burger Bear (MFR), Pupcicle (MFR), Dire Wolf (MFR), Mrs. Whiskerpips (MFR), Mr. Whiskerpips (MFR) |
 | 04:10 | **ssyymm006**: Criosphinx (MFR), Frostbite Cub (MFR), Bloodhound (MFR), Starfish (MFR), Crocodile (FR) | **Jellybean07122**: Arctic Reindeer (FR) |
-| 04:10 | **xReal_LiptonX**: Fly-A-Pet Potion, Angus Calf | **PennyNakahara**: Ride-A-Pet Potion ×2 |
-| 04:10 | **MatchaL0veer**: Rain Cloud Hat, Rain Hat, Fishbone Badge | **Vampxx2449**: Werewolf |
-| 04:10 | **sunnyflowerys**: Unicorn (MR), Leopard Cat (MR), Mochi Meow (M) | **daanz2**: Zombie Wolf (MR) |
-| 04:10 | **xTrxstedCodee**: Fly-A-Pet Potion, Chihuahua ×3 | **CalixsAltgaming**: Pet Handler Pro Certificate |
-| 04:10 | **Boypizza132**: Ice Cream Hermit Crab (MFR), Queen Bee (MFR), Munchkin Cat (NR), Fairy Bat Dragon (FR), Candyfloss Chick (FR), French Bulldog (MR), Albino Monkey (R), Lion (R), Munchkin Cat, Shadow Dragon Ducky (M), Scarlet Butterfly (MR), St Bernard (MR) | **hansgideoncchristia**: Frostbite Bear (MFR) |
-| 04:10 | **nice2306_alt**: Stray Cat Dragon ×15 | **vdlad9875**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
