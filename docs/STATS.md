@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 03:01 UTC by the scrape workflow._
+_Updated 2026-12-05 03:10 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 03:01 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 88,090 | 2026-12-05T03:01 |
+| elve | 25 | 88,899 | 2026-12-05T03:10 |
 
-## AMVGG completed trades: 110,275 total
+## AMVGG completed trades: 110,311 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 481 |
+| 2026-12-05 | 517 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 03:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:50 | **younost101001**: Fairy Bat Dragon (R) | **pegasusunicorn00**: Frost Fury (NFR), Christmas Spirit (NFR), Stray Cat Dragon (NFR), Snow Owl (FR), Momma Moose, Pain au Chat, Witch's Caravan, Halloween 2024 Sticker Pack, State Fair Sticker Pack ×3, Candicorn Sticker ×2, Cocoadile Sticker, Gingerbread Mansion, Christmas Pudding House, Strawberry Stroller, Postie Van |
-| 02:50 | **j2v73r**: Goose (FR), Cow (FR), Turtle (FR) ×2, Candyfloss Chick (R) | **aeiiqxo**: Jellyfish (MFR) |
-| 02:50 | **evescupid**: Cryptid (FR) ×2, Ice Cream Cone Hat | **Cristoferpro73739**: Owlbear (MFR), Siamese Cat (MFR) |
-| 02:50 | **elproXD_7v7**: Pain au Chat ×7 | **cutesydals**: Fly-A-Pet Potion |
-| 02:50 | **Avlyxa**: Owl (FR) | **is_Hector**: Balloon Unicorn (FR), Turtle (R), Fly-A-Pet Potion |
-| 02:50 | **Xxskibidy67**: Parrot (FR) | **Ems090311**: Undead Jousting Horse (NFR), Cabbit (R), Fly-A-Pet Potion ×2, Kiwi Kiwi, Tortoiseshell Guinea Pig (R) |
-| 02:50 | **NoahRift5224**: Tortuga de la Isla (MFR) | **fluffyunicorns_932**: Ring-Tailed Lemur (MFR), Maneki-Neko (MFR) |
-| 02:50 | **Edwinisme4th**: Fly-A-Pet Potion, Ride-A-Pet Potion | **zzingzzing090221**: Dango Penguins (FR) |
-| 02:50 | **czosnek00**: Cow (R) | **MallyaFFka**: Chocolate Chip Bat Dragon (FR) |
-| 02:50 | **seb_ihhh**: Ride-A-Pet Potion ×6 | **Itz_CoffeeMochi**: Frost Fury (FR) |
-| 02:50 | **sailorguardain**: Field Mouse (MFR) | **sweetn6thing**: Christmas Pudding Pup (MFR) |
-| 02:50 | **monsterdiedoll**: Panda (MFR), Ride-A-Pet Potion ×2 | **Coralmnm**: Unicorn Horn |
-| 02:50 | **lkmsdfw**: Cabbit (R) | **stefkazzz**: Arctic Fox (FR), Arctic Fox (R), Arctic Fox, Fly-A-Pet Potion |
-| 02:50 | **Hanakai46**: Arctic Reindeer (FR), Kangaroo (FR), Swan (NR) | **lolo_gils**: Hedgehog (FR) |
-| 02:50 | **Desired_Nightmare**: Chihuahua | **rainbow72679**: Retired Egg ×18 |
+| 03:10 | **santii_css**: Cow (FR), Arctic Dusk Dragon (MR), T-Rex (NFR), Jeff's Nametag, Banana Hat, Spring Bunny Feet | **lockefoo**: Haetyphoon (MFR) |
+| 03:10 | **NataliaisaMB2020**: Rain Cloud Hat, Spring Bunny Hood | **Aquillzx1**: 2022 Birthday Cupcake Shoes |
+| 03:10 | **incisingg**: Balloon Unicorn (FR) | **1vkx3**: Cryptid (FR), Rainbow Maker, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 03:10 | **zephyrgoatt**: Jester Dragon | **rfhggtfg1**: Fly-A-Pet Potion ×2 |
+| 03:10 | **gore9874**: Royal Palace Spaniel (MFR), Pinkypillar (M), Ride-A-Pet Potion | **ShadowMoonPCAcc**: Bunny Swirl (MFR) |
+| 03:10 | **lomlyaaa**: Shark Puppy (MFR) | **bypalmas**: Yule Log Dog (MFR), Tree Kangaroo (MFR), Alley Cat (MFR), Binturong (MFR) |
+| 03:10 | **fwthaclout**: Haetae (FR), Cow (FR), Turtle (R) | **c4tissi**: Balloon Unicorn (R) |
+| 03:10 | **kkwrss**: Red Dutch Guinea Pig | **iisxddxy**: Easter Bunny (MR) |
+| 03:10 | **shark_bro100**: Phoenix (NFR), Unicorn (N) | **Rip_mutz**: Pig |
+| 03:10 | **GH0ULCANDY**: Pupcake ×2 | **IzZidHc**: S'mores Raccoon |
+| 03:10 | **mdmdnkevsjsvaj**: Dango Penguins (M), Ride-A-Pet Potion ×2 | **sweetestmatchialatte**: Dango Penguins (MFR) |
+| 03:10 | **jurenemarj**: 2026 Birthday Butterfly ×18 | **eulgiii**: Ride-A-Pet Potion |
+| 03:10 | **Aguiemiliano6**: Royal Mistletroll (R), Majestic Pony | **Danic999pvz2**: Tilcayo |
+| 03:06 | **MatchaL0veer**: Munchkin Cat (NFR), Moose Calf (NFR), Ride-A-Pet Potion | **1aleishakym**: Border Collie (NR), Hamster (MR), Koala (R) |
+| 03:06 | **somebody_Xfife**: Tan Chow-Chow (FR), Dotted Eggy (N) | **SelfL0vktwt**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
