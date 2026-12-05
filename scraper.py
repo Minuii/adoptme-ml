@@ -291,6 +291,11 @@ def sync_amvgg_updates():
     print(f"amvgg updates: {len(new)} new")
 
 
+# Collectors health() reports but doesn't fail on. AMVGG offers: amvgg's offers API has been behind a Cloudflare check
+# since 2026-12-05 ~01:00 UTC; remove it from here once amvgg lets the bot through again.
+HEALTH_PAUSED = {"AMVGG offers"}
+
+
 def health():
     """Exit 1 if a collector has gone quiet. Offer and news failures are only printed (they must not block trades and
     values), and a page-layout change can leave a collector running but finding nothing; this is what notices."""
@@ -315,9 +320,10 @@ def health():
               ("news posts", hours(max((n for n in news if n), default=None)), 21 * 24)]
     late = [(name, age, limit) for name, age, limit in checks if age is None or age > limit]
     for name, age, limit in checks:
-        print(f"{'LATE' if (name, age, limit) in late else 'ok  '} {name}: newest is "
-              f"{'missing' if age is None else f'{age:.1f} h old'} (limit {limit} h)")
-    if late:
+        tag = "LATE" if (name, age, limit) in late else "ok  "
+        print(f"{tag} {name}: newest is {'missing' if age is None else f'{age:.1f} h old'} (limit {limit} h)"
+              + (" [paused: not failing the run]" if name in HEALTH_PAUSED else ""))
+    if any(name not in HEALTH_PAUSED for name, _, _ in late):
         sys.exit(1)
 
 
