@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 19:15 UTC by the scrape workflow._
+_Updated 2026-12-05 19:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 19:15 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 147,590 | 2026-12-05T19:15 |
+| elve | 25 | 148,786 | 2026-12-05T19:25 |
 
-## AMVGG completed trades: 114,242 total
+## AMVGG completed trades: 114,318 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 4,448 |
+| 2026-12-05 | 4,524 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 19:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:15 | **El_t1ntero**: Dango Penguins (NFR), Unicorn (NR), Unicorn (NFR) | **pinkblossom215**: Strawberry Hatchlings |
-| 19:15 | **alluresion**: Rainbow Maker, Shiba Inu (N) | **Spookysquid7**: Dango Penguins (MFR), Munchkin Cat (N) |
-| 19:15 | **kitvez**: Sushi Penguin (MFR) | **FRIK_RR**: Strawberry Hatchlings |
-| 19:15 | **Veraca2900**: Fly-A-Pet Potion ×9 | **rycnqdq**: Strawberry Hatchlings |
-| 19:15 | **caxarok_ponosik52**: Samoyed (M) | **sr1mi**: Ride-A-Pet Potion ×2 |
-| 19:15 | **irlaugust13**: Strawberry Tortle | **Browniebearxo**: Strawberry Hatchlings |
-| 19:15 | **QueenFrostChill2005**: Owlbear (MFR) | **UltraSwiftbunnyboyTV**: Field Mouse (MFR), Pain au Chat ×9, Frostclaw ×2 |
-| 19:15 | **Mikeys_petspider129**: Field Mouse (MFR) | **UltraSwiftbunnyboyTV**: Munchkin Cat (MFR) |
-| 19:15 | **ContingencyQueenXM**: Shetland Pony Light Brown (MFR), Munchkin Cat | **Ayoo_Lara**: Strawberry Hatchlings |
-| 19:15 | **zeejnaa**: 2022 Birthday Cake, Fly-A-Pet Potion | **Sarah_dzalg**: Giant Gold Scarab (NFR) |
-| 19:15 | **qmadvv**: Strawberry Hatchlings, Fly-A-Pet Potion ×2, Monkey (M) | **KidzPlayzYT20**: Siamese Cat (FR) |
-| 19:15 | **Sp1nd_sh**: Ice Cream Cone Hat, Tiny Wings, Puffin | **belovez_21**: Strawberry Hatchlings (FR) |
-| 19:15 | **Mikeys_petspider129**: Unicorn Ducky (MFR) | **xXmango_cocoXx**: Dark Choccybunny, Purrowl ×2, Three Blind Mice ×2, Huntsman Robin, Ancient Dragon ×2, Easter Bunny, Skelicorn, Mochi Meow, Dragonfly, Diamond Mahi Mahi |
-| 19:15 | **pon38_34**: Ninja Monkey, Huntsman Robin, Golden Griffin | **Kitty_1b**: Snow Monkey |
-| 19:15 | **h1sluhvr**: Diamond Hamster (NR), Red Dutch Guinea Pig, Arctic Fox | **Copyology**: Strawberry Hatchlings |
+| 19:25 | **GAMER_HAIFA**: Ballet Swan (R), Copycat ×2, Ballet Swan | **b_cky992011**: Strawberry Hatchlings |
+| 19:25 | **nalu101008**: Strawberry Hatchlings ×2 | **Blueboi308**: Strawberry Shortcake Bat Dragon (FR) |
+| 19:25 | **shur00u**: Peppermint Penguin (R) | **Milky_love92**: Cow (R) |
+| 19:25 | **mk1qez**: Unicorn (MFR) | **sleep_k1ttxy**: Strawberry Hatchlings |
+| 19:25 | **Its_Anneshaira**: Ride-A-Pet Potion ×5 | **lkmsdfw**: Unicorn (NFR) |
+| 19:25 | **Sonuscha2014**: Clockwork Mouse (M), Lionfish (N) | **llkkiop12345**: Ride-A-Pet Potion |
+| 19:25 | **xXLixoradkaXx**: Paint Sealer ×7 | **Sharkymalarky7650**: Retired Egg ×18 |
+| 19:25 | **Qoewli**: Mr. Whiskerpips (FR), Strawberry Clip | **Secret_Secretov321**: Ride-A-Pet Potion |
+| 19:25 | **sonik_xlp**: Dragonfruit Fox | **Meg_T7**: Turtle Doves (M) |
+| 19:25 | **QuantumPandaPlayz93**: Ice Cream Cone Hat, Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×2 | **o277o**: Strawberry Hatchlings |
+| 19:25 | **alipolinax**: Albatross, Bee (N), Black Kite ×2, Clementine Owl, Deinonychus, Ghost Chick | **0n1yAlaina**: Ride-A-Pet Potion |
+| 19:25 | **alipolinax**: Seafoam Butterfly ×2, Seagull, Shadow Dragon Ducky, Snowball Pug, Sloth | **0n1yAlaina**: Ride-A-Pet Potion |
+| 19:25 | **SleepySxturnn**: Clockwork Mouse (M), Hooray Pink Mega Neon Paint | **Le_Mew0**: Dragonfruit Fox |
+| 19:25 | **71bad**: Munchkin Cat, Silverback Gorilla | **sleep_k1ttxy**: Strawberry Hatchlings |
+| 19:25 | **4532Piggy**: Alpaca (FR) | **isa4eternity**: Siamese Cat (R), Copycat, Jester Dragon, Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
