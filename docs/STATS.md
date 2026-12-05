@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 15:31 UTC by the scrape workflow._
+_Updated 2026-12-05 15:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 15:31 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 132,446 | 2026-12-05T15:31 |
+| elve | 25 | 133,360 | 2026-12-05T15:40 |
 
-## AMVGG completed trades: 112,993 total
+## AMVGG completed trades: 113,029 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 3,199 |
+| 2026-12-05 | 3,235 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 15:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:30 | **james342121**: Phoenix (MFR) | **jes_mejesie1**: Shark (MFR) |
-| 15:30 | **raccoonybaloony**: Crystal Egg ×17 | **Abigailat_hwehe**: Ride-A-Pet Potion |
-| 15:30 | **so_imJoys**: Fly-A-Pet Potion | **tsmovrol**: Pet Handler Pro Certificate |
-| 15:30 | **james342121**: Blossom Snake (MFR) | **jes_mejesie1**: Steppe Lion (MFR) |
-| 15:30 | **daanz2**: Dragonfruit Fox ×2 | **lol_662720**: Fly-A-Pet Potion ×2 |
-| 15:30 | **loveyy232**: Ancient Dragon (R), Glormy Dolphin | **thorbali2121**: Glormy Dolphin (R) |
-| 15:30 | **sophiemakaka123**: Nessie (R), Ride-A-Pet Potion | **ylyzacanete**: Sheeeeep (R) |
-| 15:30 | **Liz4kar1**: Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion | **agro231s5**: Strawberry Shortcake Bat Dragon (FR) |
-| 15:30 | **Nola1234512345**: Phoenix (N), Kitty Bat (N) | **tradeaccountjov**: Deinonychus (MFR) |
-| 15:30 | **Erickztt16**: Dango Penguins ×2 | **diaryentrys**: Fly-A-Pet Potion ×2 |
-| 15:30 | **sophiemakaka123**: Border Collie (R), Copycat (R) | **thes1llyg00s3**: Munchkin Cat (FR), Owlbear (R), Bunny Swirl (NR), Dire Wolf (N) |
-| 15:30 | **keiralovatt302**: Ice Cream Cone Hat | **xluvvmel**: Stegosaurus (MFR), Burger Boots, Mochi Meow (NR) |
-| 15:30 | **Fish_Fish148i8**: Shetland Pony Light Brown, Baku | **pinkytedslovie**: Ride-A-Pet Potion |
-| 15:30 | **Fish_Fish148i8**: Shetland Pony Light Brown, Maneki-Neko | **pinkytedslovie**: Ride-A-Pet Potion |
-| 15:30 | **mikimimi_7**: Evil Unicorn (FR), Snow Monkey (MFR), Snow Monkey (R), Snow Monkey ×2, Fly-A-Pet Potion, Ride-A-Pet Potion, Harp Seal ×4 | **Alex949472**: Crow (FR) |
+| 15:40 | **Vexspera**: Spring Bunny Hood, Corn Doggo (FR), Chick Backpack | **x01pm**: Haetyphoon (FR) |
+| 15:40 | **naldz_5828**: Nessie (MFR), Polar Bear (MFR) | **bob4_boy**: Haetyphoon (MFR), Haetyphoon (MR) |
+| 15:40 | **NokadotakAU3U**: Ride-A-Pet Potion ×5 | **CMETAHKA_09547**: Owlbear |
+| 15:40 | **batton0955**: Fly-A-Pet Potion ×18 | **mayaeryjjrreyw6**: Cow (FR) |
+| 15:40 | **daanz2**: Dragonfruit Fox | **Jorge4985**: Pet Handler Pro Certificate |
+| 15:35 | **BStune**: Tri-horned Treehopper (M) | **Cristoferpro73739**: Midnight Dragon (MFR), Santa Hat |
+| 15:35 | **werreriss0**: Kiwi Kiwi ×6 | **sunday0_01**: Fly-A-Pet Potion ×2 |
+| 15:35 | **Keona_Zoy**: Fly-A-Pet Potion | **DioBrando_pidr**: Dragonfruit Fox |
+| 15:35 | **Yanovska222**: Alpaca (R), Pink Cat Ear Headphones, Back Taco | **vlasto4ka0**: Cow (R) |
+| 15:35 | **nolosew22445**: Haetyphoon, Mochi Meow | **AliceAvokadi**: Haetyphoon |
+| 15:35 | **xDarkdem0nboyx**: Werewolf (N), Fairy Bat Dragon, Christmas Pudding Pup | **XxkfirxbushxX**: Velocirooster (MFR) |
+| 15:35 | **SOFIA_HAN7**: Turtle (R) | **Nio8568**: 2022 Birthday Party Hat |
+| 15:35 | **Elf_Deme**: Donut Throw Toy, Heart Plushie | **Aslie_17**: Ride-A-Pet Potion |
+| 15:35 | **Gaonasun123**: Fairy Bat Dragon (FR), Royal Mistletroll (R) | **liah_bm123456**: Goose (FR), Fly-A-Pet Potion ×2 |
+| 15:35 | **Nik6329c**: Fly-A-Pet Potion | **enotukotik**: Happy Duckling (N) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
