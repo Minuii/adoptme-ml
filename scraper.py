@@ -442,7 +442,8 @@ def write_stats():
 
 
 # ---- trade ads ("I give X, I want Y" listings) ----
-# AMVGG: /api/trades pages backwards in time with a cursor, so every ad can be collected (owner approved).
+# AMVGG: /api/trades pages backwards in time with a cursor (owner approved; since 2026-12-05 at most 3x the original
+#   ~384 requests a day, see sync_amvgg_ads).
 # Elvebredd: /api/recent-listings. Page 0 = the 50 most recently posted or auto-renewed listings (~5 per second),
 #   deeper offsets = archive sorted by last update, oldest first. Only sampling is feasible. robots.txt disallows /api;
 #   use approved by David (head value manager) on 2026-11-11, and up to 15x the original ~240 requests a day (3,600) on
@@ -495,10 +496,12 @@ def recent_ads(source):
             for l in gzip.decompress(f.read_bytes()).decode().splitlines()]
 
 
-def sync_amvgg_ads(max_pages=60):
-    """Every AMVGG ad posted since the newest one stored: pages back (100 per page, the API's maximum) until it
-    reaches it. At peak ~200 ads/min are posted, so a 5-minute gap is ~10 pages. Until 2026-12-01 this stopped at
-    4 pages, which kept only the newest ~2.5 minutes of each 15 (about 1 ad in 6)."""
+def sync_amvgg_ads(max_pages=4):
+    """AMVGG ads posted since the newest one stored: pages back (100 per page, the API's maximum) until it reaches it,
+    at most max_pages. Request limit: amvgg (Jung) allowed 3x the original load on 2026-12-05. Originally 4 pages
+    once per 15-minute run (~384 requests a day); now 4 pages in each of the run's 3 polls, 12 a run, ~1,150 a day.
+    At peak ~200 ads/min are posted (a 5-minute gap is ~10 pages), so peaks are sampled, quiet hours complete.
+    From 2026-12-01 to 12-05 it paged back up to 60 pages (every ad), until amvgg put the API behind a Cloudflare check."""
     last = max((a["t"] for a in recent_ads("amvgg")), default=None)
     ads, cursor = [], None
     for p in range(max_pages):

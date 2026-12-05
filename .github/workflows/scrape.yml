@@ -65,7 +65,7 @@ jobs:
             python3 scraper.py elve-ads-wait || echo "elve offer poll $i failed"
             left=$(( 285 - ($(date +%s) - start) )); [ $left -gt 0 ] && sleep $left
             python3 scraper.py trades || echo "trade poll $i failed"
-            # amvgg offers too (~200 a minute at peak): every 5 minutes keeps each catch-up to ~10 pages
+            # amvgg offers too: at most 4 pages a poll, 12 a run (~1,150 requests a day; Jung allowed 3x the old ~384)
             python3 scraper.py amvgg-ads || echo "offer poll $i failed"
           done
           python3 scraper.py stats

@@ -4,7 +4,7 @@ For any AI (or person) picking this project up. It tells you what exists, what s
 The full history of every decision and finding is in `log.md` (newest at the bottom). **Add to `log.md` whenever you decide
 or find something**, and update the "Current state" and "Next steps" sections here when they change.
 
-_Last updated: 2026-12-02._
+_Last updated: 2026-12-05._
 
 ## What this project is
 
@@ -59,7 +59,7 @@ Top level: the six programs the bot, the site build and Kaggle run by name (`scr
 
 - **Git:** the bot commits `data:` every 15 minutes. Always `git pull --rebase origin main` before you push (plain `git pull --rebase` fails here: "Cannot rebase onto multiple branches"). Other AI sessions may be working in the repo at the same time, so check `git log origin/main` before adding a log entry. `data/**/*.jsonl` uses `merge=union`, so dedupe on id when loading.
 - **Commit identity:** the repo uses the GitHub no-reply email. Don't commit with a personal email.
-- **Permissions:** Elvebredd's robots.txt disallows `/api`. Its head value manager (David) approved using the trade listings, and on 2026-12-01 up to 15x the original ~240 requests a day (3,600 a day; the bot makes ~3,300). Stay under that, and don't add new Elve `/api` collectors without asking. AMVGG and playadopt.me are fine.
+- **Permissions:** Elvebredd's robots.txt disallows `/api`. Its head value manager (David) approved using the trade listings, and on 2026-12-01 up to 15x the original ~240 requests a day (3,600 a day; the bot makes ~3,300). Stay under that, and don't add new Elve `/api` collectors without asking. amvgg (Jung) allowed 3x the original load on 2026-12-05: at most ~1,150 offer-feed requests a day (4 pages per poll, 3 polls a run); its offers API has been behind a Cloudflare check since 5 Dec ~01:00 UTC, never try to get around it. playadopt.me is fine.
 - **Wording:** write "amvgg" in lowercase in everything people read (site, README); the user prefers it. Code names and these notes can stay as they are.
 - **Site privacy:** the site shows aggregates and items only. No trader names or ids on the site (raw data in the repo is public, which the user accepted).
 - **Name matching:** always go through `scraper.item_key()` and `elve_canonical()`. Sites differ in case, accents, "The", and typos (`NAME_ALIASES`).
@@ -92,7 +92,9 @@ used the looser scoring:
 
 Recall is low everywhere (the model calls few moves, but is right about half the time). **30 days is the chosen horizon.**
 
-## Current state (2026-12-02)
+## Current state (2026-12-05)
+
+- **amvgg offers blocked, then capped (5 Dec):** amvgg's offers API shows a Cloudflare check since ~01:00 UTC (scrape runs fail at `health`). Jung allowed 3x the original load, so the bot now fetches at most 4 pages per poll (~1,150 requests a day; peaks sampled). Collection resumes when amvgg lets the bot through; don't work around the check. See log.md.
 
 - **Neural network tested, rejected (2 Dec):** `elve_model.py nn` (top 100 pets, 30 d): a small MLP's top 20 gain +5.1% a month vs +13.0% for the site's boosting on the same rows, below repeat-last-change (+8.6%); averaging the two also hurts. See log.md, `results/nn_model_30d.md`.
 
