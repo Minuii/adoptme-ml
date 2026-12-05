@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 11:01 UTC by the scrape workflow._
+_Updated 2026-12-05 11:10 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 11:01 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 115,733 | 2026-12-05T11:01 |
+| elve | 25 | 116,627 | 2026-12-05T11:10 |
 
-## AMVGG completed trades: 111,732 total
+## AMVGG completed trades: 111,766 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 1,938 |
+| 2026-12-05 | 1,972 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 11:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:00 | **boundedmoney**: Dango Penguins | **Angel_020601**: Fly-A-Pet Potion |
-| 11:00 | **LilMorgie**: Deinonychus (N), Dilophosaurus (N), Stitches (N), Irish Setter (N), Stegosaurus (N), Albino Bat (N), Ghost (NR), Great Pyrenees (N), 2026 Birthday Butterfly (M), Blue Cat (N), Pangolin (M), Donkey (N), Fly-A-Pet Potion | **lemon55001**: Pig (R) |
-| 11:00 | **zarwiik**: Mr. Whiskerpips (N), Mrs. Whiskerpips (N) | **Kirya0504**: Fly-A-Pet Potion |
-| 11:00 | **itsLevi_storm697**: Pain au Chat ×2 | **shailene1234567**: Pupcicle |
-| 11:00 | **jebh82ok**: Frostbite Bear (NR), Albino Monkey (FR), Elephant (R), Cow (FR), Arctic Fox | **polina838e**: Haetae (FR) |
-| 11:00 | **Aghsgehsn**: Cow (FR), Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **potbee59**: Mini Pig |
-| 11:00 | **pwowkiq**: Flamingo (R) | **ANNADOG444**: Fly-A-Pet Potion ×10 |
-| 11:00 | **Crystal_xyts**: Chihuahua ×4 | **Hakura3320**: Ride-A-Pet Potion |
-| 11:00 | **JONZAL_HUMAN**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Criosphinx | **Grin900**: Witches Wand ×5 |
-| 11:00 | **bolzani001111**: Dragonfruit Fox ×18 | **gejacthg**: Strawberry Shortcake Bat Dragon (FR) |
-| 11:00 | **larissambst**: Bunny Swirl (NFR), Dango Penguins | **WHOISY4NAA**: Christmas Pudding Pup |
-| 11:00 | **tr4d3s_adoptnew**: Crow | **snowdrift18**: Crow (FR), Ride-A-Pet Potion |
-| 11:00 | **iiellysw**: Kid Goat (M) | **MapleLull**: Ride-A-Pet Potion |
-| 11:00 | **VelenoDiVipera**: Fly-A-Pet Potion ×4 | **XzMonolds**: Pet Handler Pro Certificate ×4 |
-| 11:00 | **Yourgrandadpullsfr**: Parrot (FR), Crow (FR), Owl (FR), Chocolate Chip Bat Dragon (FR), Skunk (M), Corgi (M), Sneak Weasel (M), Ocelot (M), Ride-A-Pet Potion, Fly-A-Pet Potion | **akzoad**: Shadow Dragon (FR) |
+| 11:10 | **Qwexx0ll**: Mini Pig (FR), Goose (R), Cow (FR), Alpaca (FR), Kangaroo (FR), Albino Monkey (FR), Candicorn, Latte Kitsune (NR), Fly-A-Pet Potion | **akzoad**: Owl (FR) |
+| 11:10 | **LABUBUTRON6767**: Grim Dragon (NFR), 2022 Birthday Party Horn | **FlowerPower3033**: Jester Dragon (MFR) |
+| 11:10 | **Maryha0243**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion | **QueenVfFlamec91**: Turtle (FR) |
+| 11:10 | **elcob65**: Haetyphoon | **Quizzaff**: Ballet Swan (FR) |
+| 11:10 | **boundedmoney**: Ice Cream Hermit Crab (MFR), Elephant, Chocolate Dutch Guinea Pig (MFR), Fly-A-Pet Potion ×2 | **Erika124234**: Field Mouse (MFR) |
+| 11:10 | **Quizzaff**: Candicorn (FR), Candicorn | **safeinthebuble**: Chocolate Chip Bat Dragon (FR) |
+| 11:10 | **Marie_00672**: Polar Bear (MFR), Dango Penguins (MFR), Owlbear (MFR), Kangaroo (FR) | **akzoad**: Owl (FR) |
+| 11:10 | **Arracheurdetacos224**: Reindeer (MFR), Shadow Dragon Ducky (NR), Blossom Snake (NFR), Kid Goat (MFR), Shiver Wolf (NR), Ride-A-Pet Potion | **m0chalka_1**: Shark (MFR) |
+| 11:10 | **Robloxian613444997**: Binturong | **xv3mpirezZ**: Chihuahua |
+| 11:10 | **sestrionki**: Ginger Cat (N), Unicorn Ducky, Milk Choccybunny, Bolt (N), Mummy Spider (N), Stitches (N), Bobageist (N), Diamond Dragon | **goofyafs**: Ride-A-Pet Potion |
+| 11:10 | **Milk_Roblox3001**: Deinonychus (R), Sunglider, Admin Abuse Egg ×3, Retired Egg | **Fox_micro9311**: Ride-A-Pet Potion |
+| 11:10 | **ST4R_OMGXD**: Ride-A-Pet Potion | **xMooncalfx**: Candy Cane Snail |
+| 11:10 | **flears_brai**: Haetyphoon ×9 | **Angelicvanillaf_wns**: Frost Fury (MFR) |
+| 11:10 | **ElFigogioALT**: Fairy Bat Dragon (FR) | **Altformhself**: Ram (MFR) |
+| 11:10 | **Felix71_34**: Pain au Chat (N) | **kakashk2335**: Pain au Chat ×5 |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
