@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 05:01 UTC by the scrape workflow._
+_Updated 2026-12-05 05:10 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 05:01 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 95,099 | 2026-12-05T05:01 |
+| elve | 25 | 95,776 | 2026-12-05T05:10 |
 
-## AMVGG completed trades: 110,593 total
+## AMVGG completed trades: 110,621 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 799 |
+| 2026-12-05 | 827 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 05:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:00 | **Xiaoisreal188**: Crow (FR), Cryptid (FR), Goth Shoes, Tea Party Set, Ride-A-Pet Potion ×2, Wolf Box, Hare Box | **tkmbfr**: Frost Dragon (FR) |
-| 05:00 | **tkmbfr**: Crow (FR), Cryptid (FR) | **mooneclipse260113**: Frost Dragon (FR) |
-| 05:00 | **Ilovebordercollie129**: Fairy Bat Dragon (FR), Turtle (FR), Grim Dragon (FR), Werewolf (NR), Kitty Bat (MR), Jester Dragon, Fly-A-Pet Potion ×5, Golden Tortoise Beetle (MR), Dodo (NR), German Shepherd (N), Kitty Bat (NFR), Unicorn Horn, Copycat, Latte Kitsune (N) | **TD_ROJOS**: Fairy Bat Dragon (MFR) |
-| 05:00 | **BreadPlayz20**: Owl (FR) | **RamonaTolete**: African Wild Dog (FR) |
-| 05:00 | **vBRAND0Nv**: Owlbear (MFR), Owlbear (NFR) | **Cristoferpro73739**: Cryptid (FR) |
-| 05:00 | **ZZZZ_ZETA**: Pupcicle ×4 | **kiM_Cl0uds**: Pupcicle (N) |
-| 05:00 | **Edgar_vega0**: Snow Monkey (MR) | **lockefoo**: Frog (MFR), Ermine (MFR), Penguin (MFR), Quokka (MR), Hippo (MR), Sea Turtle (MR) |
-| 05:00 | **iiFr0gs33**: Ride-A-Pet Potion | **9Bunny6498**: Crystal Egg ×18 |
-| 05:00 | **0kHailie**: Cuddly Candle (R) | **9Bunny6498**: Pain au Chat ×3 |
-| 05:00 | **9Bunny6498**: Chihuahua ×10 | **Vqmpstqrry**: Fly-A-Pet Potion |
-| 05:00 | **0Rxven_Dexd0**: Cryptid (FR), Cherry-On-Top, Munchkin Cat (MFR), Giant Anteater (NR) | **poperfections**: Cryptid (NFR) |
-| 05:00 | **SiennaVyx**: Ring-Tailed Lemur (R), Pain au Chat, Chihuahua | **Vasilisa_srt**: Copycat |
-| 05:00 | **wolff_12341**: Candyfloss Mega Neon Paint | **Minoquen**: Ride-A-Pet Potion |
-| 05:00 | **unicorn_queen90919**: Santa Hat | **cami_97625**: Ride-A-Pet Potion ×6 |
-| 05:00 | **holliberi2003**: Candyfloss Mega Neon Paint | **c10nNeXx**: Frosty Glow Mega Neon Paint |
+| 05:10 | **azxpredxtorn**: Candicorn, Candyfloss Chick (R) | **elowzie**: Strawberry Shortcake Bat Dragon (FR) |
+| 05:10 | **yeetimaheadout7**: Werewolf (R) | **pinponkgoku2**: Candicorn (FR) |
+| 05:10 | **KatmOOn216**: Turtle (NFR), Elephant (NFR) | **NoobToNorthernLands**: Copycat (MFR) |
+| 05:10 | **vlados_krash**: Kangaroo (R) | **polina675pro**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
+| 05:10 | **kelixnz**: Cattuccino | **iLuvS4nrio**: Retired Egg ×18 |
+| 05:10 | **RANDYRENO_ALT**: Grim Dragon (FR) | **sswadi**: Fly-A-Pet Potion ×10, Pet Handler Pro Certificate ×2 |
+| 05:10 | **ADOPTMEXXX92**: Goose (FR), Cow (FR), Cupid Dragon (R), Fallow Deer, Red Dutch Guinea Pig, Burger Bear (N) | **Elliehehe16**: Lion Cub (NFR), Arctic Fox (NFR), Arctic Fox (R), Lion Cub (R), Ram (NR), Unicorn (NR), Brown Bear, Alley Cat (R), Dragonfruit Fox, Majestic Pony (R), Dango Penguins, Horse |
+| 05:10 | **Themr_harlen0220**: Fly-A-Pet Potion ×18 | **Rose1616160**: Cow (FR) |
+| 05:10 | **flower_1851**: Fairy Bat Dragon (FR) | **ROBOZVN**: Turtle (FR) |
+| 05:10 | **Groyidd_gg**: Evil Unicorn (FR), Turtle (FR), Fairy Bat Dragon (FR), Fly-A-Pet Potion ×15 | **flower_1851**: Balloon Unicorn (FR) |
+| 05:10 | **arwatiso**: Cow, Elephant (R), Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **xean1zm**: Dalmatian (FR) |
+| 05:10 | **Inganta07**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **tuffboii2017**: Copycat |
+| 05:10 | **GifannyPlay**: Balloon Unicorn (NFR), Rain Cloud Hat | **XXIYAXX_123**: Blazing Lion (NFR), African Wild Dog (FR) |
+| 05:06 | **uzoth99463**: Gingerbread Mouse | **Nevaeh_sxfte**: Crystal Egg ×4 |
+| 05:06 | **kdkejwjsjd**: Strawberry Plushie Rider, SSBD Beanie, Giraffe Backpack | **KikinLuvvv**: Queen Bee Slippers, Buzzing Honeypot Hat, Hive Backpack |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
