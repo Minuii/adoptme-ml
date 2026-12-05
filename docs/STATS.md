@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 10:15 UTC by the scrape workflow._
+_Updated 2026-12-05 10:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 10:15 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 113,015 | 2026-12-05T10:15 |
+| elve | 25 | 113,861 | 2026-12-05T10:24 |
 
-## AMVGG completed trades: 111,525 total
+## AMVGG completed trades: 111,570 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 1,731 |
+| 2026-12-05 | 1,776 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 10:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:15 | **GeneralPatrick_14**: Cow (FR) ×3, Cow (R), Strawberry Tortle, Border Collie (NR), Haetyphoon ×6, Kitty Bat (M), General Sheepdog (MFR), Irish Elk (M), Frost Fury (FR), Golden Penguin (NFR), Ninja Monkey (NFR) | **akzoad**: Frost Dragon (FR) |
-| 10:15 | **StellaRayaRoblox**: Pig, Ride-A-Pet Potion, Hummingbird (NFR), Ghostly Cat (N), Show Pony (NR), Cow Calf (N), Skelebat (N), Purrowl ×2 | **lemon55001**: Great Pyrenees (MFR) |
-| 10:15 | **Joey10_tt**: Pet Handler Pro Certificate | **iiN044**: Ride-A-Pet Potion ×2 |
-| 10:15 | **Ynxds**: Alpaca (R), Ride-A-Pet Potion ×4 | **5689kgf02**: Strawberry Shortcake Bat Dragon (FR) |
-| 10:15 | **kagurasgl0w**: Alpaca (NR) | **Bridgetpppp9**: Mini Pig (FR), Mini Pig, Copycat (R), Strawberry Tortle (R), Spring Bunny Hood, Pancake Stack, Fly-A-Pet Potion ×3 |
-| 10:15 | **Mommy_pro01**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate ×2 | **lomlyaaa**: Pig |
-| 10:15 | **Lipton_L12**: Pig (FR), Fly-A-Pet Potion ×2, Pet Handler Pro Certificate, Ride-A-Pet Potion ×8 | **Aghsgehsn**: Turtle (FR) |
-| 10:15 | **KufoXD**: Cow (NFR) | **KiaXias**: Kangaroo (FR), Pig (R), Mermicorn (R), Shark Puppy, Giant Anteater, Dire Wolf (M) |
-| 10:15 | **CloudAMs**: Crystal Egg ×18 | **Pandora_xsx2**: Ride-A-Pet Potion |
-| 10:15 | **v6mpireeee**: Lion (R), Fly-A-Pet Potion ×3 | **C0xaPOL**: Kangaroo (FR) |
-| 10:15 | **William_17735**: Field Mouse (MFR), Jester Dragon | **xo1qn**: Munchkin Cat (MFR) |
-| 10:15 | **345_Dasha345**: Ride-A-Pet Potion, Fly-A-Pet Potion | **Yumi_Nyan**: Pupcicle ×6 |
-| 10:15 | **Foomei4l1fe**: Caelum Cervi (F) | **bananage_07**: Christmas Pudding Pup (R) |
-| 10:15 | **Crystal_xyts**: Hare | **The_Firkaa**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 10:10 | **0XbluehuskyX0**: Kangaroo (FR) ×2 | **M7XX2007**: Aussie Egg ×7 |
+| 10:25 | **00iAngell**: Ride-A-Pet Potion, Emu (N), Stegosaurus (N) | **XSad_CharaX**: Fly-A-Pet Potion |
+| 10:25 | **kumyky844**: Crystal Egg ×18 | **valor_6f4**: Ride-A-Pet Potion |
+| 10:25 | **iamnoonetobehere**: Fly-A-Pet Potion ×2, Shark Puppy, Ride-A-Pet Potion | **Itz_CoffeeMochi**: Elephant (R) |
+| 10:25 | **adoptmeuser2747482**: Golden Hamster | **dianadonatlove**: Retired Egg ×18 |
+| 10:25 | **BiroBiroSzidi**: Cattuccino, Purrowl | **WuemmelingL**: Ermine |
+| 10:25 | **0xxSkyYTxx0**: Cabbit (R) | **lolppp0vld**: Dragonfruit Fox (N) ×2, Dragonfruit Fox ×4 |
+| 10:25 | **I_KermitDEATH**: Unicorn (MFR), Ice Cream Hermit Crab, Ride-A-Pet Potion | **Baki_bns8**: Candicorn (R) |
+| 10:25 | **elcob65**: Haetyphoon ×3 | **Xxsunflower_watherxX**: Strawberry Tortle |
+| 10:25 | **cofe2_rbx**: Red Dutch Guinea Pig (NR), Ride-A-Pet Potion ×2 | **iluvLfromdnote**: Kangaroo (FR) |
+| 10:25 | **hdhvsjosh**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **xaoichaanx**: Kitty Bat (N), Pupcicle (NR) |
+| 10:25 | **azxpredxtorn**: Haetyphoon (MFR) ×2 | **z1_u1**: Frostbite Bear (MFR) |
+| 10:20 | **jokerako28**: Tiny Wings, Fly-A-Pet Potion, Ride-A-Pet Potion | **ii_aldrin20**: Lion (R) |
+| 10:20 | **VLADkAURAINDOV**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×16 |
+| 10:20 | **Computerdude127**: Ride-A-Pet Potion ×11 | **Manggo_Pie40**: Shark Puppy |
+| 10:20 | **Caveneural5982**: Tortuga de la Isla (NFR) | **stasplay9074**: Siamese Cat (FR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
