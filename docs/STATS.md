@@ -1,20 +1,20 @@
 # Collected data
 
-_Updated 2026-12-05 21:10 UTC by the scrape workflow._
+_Updated 2026-12-05 21:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 40 | 2026-11-11T1036Z | 2026-12-05T1815Z |
-| amvgg | 104 | 2026-11-11T1036Z | 2026-12-05T1915Z |
+| elve | 41 | 2026-11-11T1036Z | 2026-12-05T2115Z |
+| amvgg | 105 | 2026-11-11T1036Z | 2026-12-05T2115Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 156,432 | 2026-12-05T21:10 |
+| elve | 25 | 156,464 | 2026-12-05T21:15 |
 
 ## AMVGG completed trades: 115,119 total
 
@@ -55,30 +55,34 @@ _Updated 2026-12-05 21:10 UTC by the scrape workflow._
 | 21:10 | **ocsunu_4587**: Strawberry Hatchlings, Munchkin Cat | **FRIK_RR**: Fairy Bat Dragon (FR) |
 | 21:10 | **plushrafa**: Merry Mistletroll (MR) | **COSMIC_STAR362**: Cupid Dragon (FR) |
 
-## Elvebredd value changes: 64,193 since 2023-09-16
+## Elvebredd value changes: 64,382 since 2023-09-16
 
 | When (UTC) | Item | Variant | Old | New |
 |---|---|---|---|---|
-| 2026-12-05 03:10 | Hooray | mega fly ride | 12.2 | 10 |
-| 2026-12-05 03:10 | Hooray | neon fly ride | 2.8 | 2.3 |
-| 2026-12-05 03:10 | Hooray | default no potion | 0.4 | 0.3 |
-| 2026-12-05 03:10 | Pupcicle | mega fly ride | 14 | 12.2 |
-| 2026-12-05 03:10 | Pupcicle | neon fly ride | 3.25 | 2.8 |
-| 2026-12-05 03:10 | Pupcicle | default no potion | 0.49 | 0.4 |
-| 2026-12-05 03:10 | Flash Weasel | mega fly ride | 110 | 104 |
-| 2026-12-05 03:10 | Flash Weasel | neon fly ride | 26 | 25 |
-| 2026-12-05 03:10 | Haetyphoon | mega fly ride | 118 | 112 |
-| 2026-12-05 03:10 | Haetyphoon | neon fly ride | 28 | 27 |
-| 2026-12-05 03:10 | Copycat | mega fly ride | 94 | 100 |
-| 2026-12-05 03:10 | Copycat | neon fly ride | 23 | 25 |
-| 2026-12-05 03:10 | Copycat | default no potion | 5 | 5.5 |
-| 2026-12-05 03:10 | Strawberry Tortle | mega fly ride | 396 | 348 |
-| 2026-12-05 03:10 | Strawberry Tortle | neon fly ride | 97 | 85 |
+| 2026-12-05 20:36 | Teddy Bear Friend | mega fly ride | - | 3.5 |
+| 2026-12-05 20:36 | Teddy Bear Friend | mega no potion | - | 2 |
+| 2026-12-05 20:36 | Teddy Bear Friend | neon fly ride | - | 1 |
+| 2026-12-05 20:36 | Teddy Bear Friend | neon no potion | - | 0.45 |
+| 2026-12-05 20:36 | Teddy Bear Friend | default fly ride | - | 0.51 |
+| 2026-12-05 20:36 | Teddy Bear Friend | default no potion | - | 0.06 |
+| 2026-12-05 20:36 | Clockwork Mouse | mega fly ride | - | 2.4 |
+| 2026-12-05 20:36 | Clockwork Mouse | mega no potion | - | 0.9 |
+| 2026-12-05 20:36 | Clockwork Mouse | neon fly ride | - | 0.75 |
+| 2026-12-05 20:36 | Clockwork Mouse | neon no potion | - | 0.2 |
+| 2026-12-05 20:36 | Clockwork Mouse | default fly ride | - | 0.48 |
+| 2026-12-05 20:36 | Clockwork Mouse | default no potion | - | 0.03 |
+| 2026-12-05 20:36 | Ezo Flying Squirrel | mega fly ride | - | 10 |
+| 2026-12-05 20:36 | Ezo Flying Squirrel | mega no potion | - | 7.5 |
+| 2026-12-05 20:36 | Ezo Flying Squirrel | neon fly ride | - | 2.3 |
 
-## AMVGG value changes: 8,739 since 2026-06-02
+## AMVGG value changes: 8,743 since 2026-06-02
 
 | When (UTC) | Item | Changes |
 |---|---|---|
+| 2026-12-05 21:09 | Velocirooster | Regular 0.0355 → 0.0325, Neon 0.1425 → 0.13, Mega 0.57 → 0.52 |
+| 2026-12-05 20:44 | Haetyphoon | Regular 0.04 → 0.0335, Neon 0.16 → 0.135, Mega 0.64 → 0.54 |
+| 2026-12-05 20:41 | Flash Weasel | Regular 0.036 → 0.031, Neon 0.145 → 0.125, Mega 0.58 → 0.5 |
+| 2026-12-05 20:35 | Strawberry Hatchlings | Regular 0.12 → 0.1075, Neon 0.5 → 0.45, Mega 2.05 → 1.85 |
 | 2026-12-05 15:49 | Rainbow Maker | Item 0.425 → 0.43 |
 | 2026-12-05 15:49 | Tilcayo | Regular demand High → Medium, Neon demand High → Medium, Mega demand High → Medium |
 | 2026-12-05 15:48 | Tortoiseshell Guinea Pig | Regular 0.0725 → 0.0675, Neon 0.29 → 0.27, Mega 1.175 → 1.1 |
@@ -90,7 +94,3 @@ _Updated 2026-12-05 21:10 UTC by the scrape workflow._
 | 2026-12-05 15:41 | Dalmatian | Neon 1 → 0.975, Mega 3.8 → 3.75 |
 | 2026-12-05 15:40 | Hedgehog | Neon 1.35 → 1.325, Mega 5.075 → 5.025 |
 | 2026-12-05 15:37 | Catte | Regular 0.00925 → 0.009, Neon 0.0325 → 0.03, Mega 0.13 → 0.12 |
-| 2026-12-05 15:37 | Matcha Cat | Regular 0.046 → 0.045, Neon 0.185 → 0.18, Mega 0.74 → 0.72 |
-| 2026-12-05 15:35 | Candy Cane Snail | Regular 0.0065 → 0.00675, Neon 0.0165 → 0.0175, Mega 0.065 → 0.07 |
-| 2026-12-05 15:34 | Kiwi Kiwi | Regular 0.008 → 0.0075, Neon 0.025 → 0.0225, Mega 0.1 → 0.09 |
-| 2026-12-05 15:33 | Pupcicle | Regular 0.00675 → 0.0065, Neon 0.0175 → 0.015, Mega 0.07 → 0.06 |
