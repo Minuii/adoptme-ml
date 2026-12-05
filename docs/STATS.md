@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 05:55 UTC by the scrape workflow._
+_Updated 2026-12-05 06:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 05:55 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 98,257 | 2026-12-05T05:55 |
+| elve | 25 | 98,313 | 2026-12-05T06:01 |
 
-## AMVGG completed trades: 110,732 total
+## AMVGG completed trades: 110,750 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 938 |
+| 2026-12-05 | 956 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 05:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:55 | **Yasaas13**: Alpaca (MFR), Ride-A-Pet Potion ×6 | **LuxuryxDxrk**: Alpaca (NR), Candicorn (MFR), Munchkin Cat (M), Ballet Swan (NFR), Candicorn (NFR), Candicorn (FR) |
-| 05:55 | **aluetial**: Ride-A-Pet Potion | **raccoonybaloony**: Crystal Egg ×18 |
-| 05:55 | **Aliomo4051**: Cupid Dragon | **Mikeoten0923**: Frost Fury (FR), Pain au Chat |
-| 05:55 | **sxgarrXO**: 2026 Birthday Butterfly (M), Glyptodon Ducky (M), Jiggly Jerboa (M) | **FrostedDandelions**: Ride-A-Pet Potion |
-| 05:55 | **frjn9**: Lion Cub (MFR) | **madislimeg**: Shark Puppy (FR), Cabbit (FR), Turtle (FR), Peppermint Penguin (R), Crocodile (R) |
-| 05:55 | **frjn9**: Balloon Unicorn | **M4RC0S_R0SSI2**: Cow (FR) ×5 |
-| 05:55 | **Shadx_1553**: Balloon Unicorn (FR) ×2, Cow (FR), Balloon Unicorn | **frjn9**: Balloon Unicorn (NFR), Cracked Egg |
-| 05:55 | **LavaSaber476**: Owlbear (MFR) | **corvet20000**: Candicorn (R), Candyfloss Chick (FR), Flamingo (R), Cow (FR), Human Feet Shoes |
-| 05:50 | **Eldrian06**: Unicorn (MFR), Ride-A-Pet Potion ×4 | **kiorama13**: Kangaroo (FR) |
-| 05:50 | **Boba_Tea2708**: Mochi Meow (M) | **cheesecakelover47890**: Pet Handler Pro Certificate |
-| 05:50 | **SierraPlayzADM**: Retired Egg ×15 | **aurorafox679**: Chameleon |
-| 05:50 | **Arsha_13**: Crystal Egg ×18 | **mister_bunny33xd**: Ride-A-Pet Potion |
-| 05:50 | **HMH_520**: Strawberry Tortle, Christmas Pudding Pup (R), Shrew (F), Fleur De Ice (NFR), Husky ×2 | **kaikikaikiplayz**: Strawberry Shortcake Bat Dragon (R) |
-| 05:50 | **Spooky_Aniyah**: Crow, Elephant | **chosty9994**: Parrot (FR) |
-| 05:50 | **PIasticTree**: Fly-A-Pet Potion ×8 | **stargerthings_fan198**: Dango Penguins ×8, Ride-A-Pet Potion |
+| 06:00 | **Akrwnkp_0**: Dango Penguins (N) | **Melaniemartinezst42**: Chocolate Dutch Guinea Pig (NFR) |
+| 06:00 | **fluffyunicorns_932**: Copycat (MFR), Merry Mistletroll (MFR), Fly-A-Pet Potion | **Jean_20354**: Silverback Gorilla (MFR) |
+| 06:00 | **I_beach88222**: Bloodhound, Bunny, Ghost Wolf, Puma, Fennec Fox, Tanuki, Armadillo, Dugong, Stegosaurus, Bullfrog, Tasmanian Tiger, Classic Teapot, Zebra, Shetland Pony Dark Brown, Camel, Mahi Mahi, Cat, Mouse | **16y97**: Ride-A-Pet Potion |
+| 06:00 | **plenik233**: Albino Monkey (R), Frostbite Bear (FR), Ice Cream Cone Hat | **Masonplays497**: Strawberry Shortcake Bat Dragon (FR) |
+| 06:00 | **Themr_harlen0220**: Cow (FR), Ride-A-Pet Potion | **Trixcaughtlackin**: Kangaroo (NFR) |
+| 06:00 | **nehemiasOriz**: Cow (FR) ×2 | **queenyelii_22**: Strawberry Tortle ×3, Haetyphoon ×2, Pancake Stack, Ride-A-Pet Potion ×5 |
+| 06:00 | **PolkaCaat**: Dire Wolf (MFR), Dragonfruit Fox | **DanaRoblox_YT**: Flash Weasel |
+| 06:00 | **aneliqxs**: Strawberry Tortle (FR), Arctic Dusk Dragon (NR) | **GabrielXx548**: Strawberry Shortcake Bat Dragon |
+| 06:00 | **Arsha_13**: Crystal Egg ×18 | **Laktozik1**: Ride-A-Pet Potion |
+| 06:00 | **Cyxaruk_9877**: Cabbit (R), Dodo (NFR) | **kittykyo77**: Cow (FR) |
+| 06:00 | **IvAntiiill8970**: Candicorn (FR) | **Yakubiso**: Fly-A-Pet Potion ×9 |
+| 06:00 | **Mommy_pro01**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **luis_juega5**: Pig |
+| 06:00 | **Polinka1234337**: Fly-A-Pet Potion | **trades8372**: Sushi Penguin, Hamster |
+| 06:00 | **3yntkl**: Shark Puppy, Ride-A-Pet Potion | **0MoonlitXMeadow0**: Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Unicorn Backpack |
+| 06:00 | **Kitty_027019**: Arctic Dusk Dragon (R), Alley Cat (NR) | **Piffy4653**: Elephant |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
