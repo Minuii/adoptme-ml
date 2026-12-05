@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 20:01 UTC by the scrape workflow._
+_Updated 2026-12-05 20:10 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 20:01 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 151,260 | 2026-12-05T20:01 |
+| elve | 25 | 152,261 | 2026-12-05T20:10 |
 
-## AMVGG completed trades: 114,612 total
+## AMVGG completed trades: 114,678 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 4,818 |
+| 2026-12-05 | 4,884 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 20:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:00 | **pe4enka457942**: Strawberry Tortle (R), Frost Fury (FR), Moose Calf, Ride-A-Pet Potion | **tur_1max**: Fairy Bat Dragon (FR) |
-| 20:00 | **kayy0776**: Strawberry Hatchlings, Roadrunner (N) | **71bad**: Strawberry Hatchlings |
-| 20:00 | **Margoshesss**: Cupid Dragon (FR), Frost Fury (FR), Goldhorn (NR), Solaris (FR), S'mores Raccoon (N), Halloween Evil Dachshund (FR), Yule Log Dog, Chimera (N) | **Darlinginus3**: Cupid Dragon (NFR) |
-| 20:00 | **yusuprosito**: Flash Weasel | **fleetokyo**: Arctic Reindeer (FR) |
-| 20:00 | **mandasd34**: Count Slothula (R), Ghostly Cat | **Furryinreallaif**: Ride-A-Pet Potion |
-| 20:00 | **sports_Comet**: Strawberry Hatchlings | **Dragronfruitt_fox**: Clockwork Mouse (M) |
-| 20:00 | **kayy0776**: Flaming Fox (NR), Flaming Fox (N) | **7ckyy**: Strawberry Hatchlings |
-| 20:00 | **Bubblyy_Bugg**: Cow (R) | **cute_123hellyeah**: Strawberry Hatchlings ×2 |
-| 20:00 | **mms_119**: Crocodile (FR), Rainbow Dragon | **7ckyy**: Strawberry Hatchlings |
-| 20:00 | **iixdani784**: Hooray Pink Mega Neon Paint | **ZombifiedMarco**: Ride-A-Pet Potion |
-| 20:00 | **laura2miru**: Frost Phoenix (MFR), Red Squirrel (MR), Violet Butterfly (MR), Ride-A-Pet Potion ×5 | **ZombifiedMarco**: Field Mouse (MFR) |
-| 20:00 | **Olimp090**: Pet Handler Pro Certificate | **123amyt123**: Clockwork Mouse (M) ×2 |
-| 20:00 | **lacedribbns**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings ×2 | **Glitchy3125**: Strawberry Hatchlings (N) |
-| 20:00 | **Olimp090**: Ride-A-Pet Potion | **AHHA6281**: Clockwork Mouse (M) |
-| 20:00 | **alipolinax**: Emperor Shrimp, Moonpine (N), Sasquatch, Sneak Weasel (N), Subzero Scorpion, Winter Fawn ×3, Arctic Hare ×2, Bat | **RoseGold_101010**: Ride-A-Pet Potion |
+| 20:10 | **tobiasbiou**: Candicorn (FR), Ghost Dog | **summerdounut123**: Werewolf |
+| 20:10 | **chaluvxely**: Sakura Spirit (NFR) | **ava13970**: Tiny Wings, Dango Penguins (NR), Alley Cat, Red Sand Dollar (F) |
+| 20:10 | **WhinyBuny**: Cryptid (R), Strawberry Hatchlings (N) | **poshol_naxouPwP**: Tilcayo (N) ×2, Candicorn (R) |
+| 20:10 | **kwonTzy**: Giraffe (FR), Grim Dragon (R), Jester Dragon (FR), Ride-A-Pet Potion | **Lefty43434**: Balloon Unicorn (FR), Haetae, Blazing Lion |
+| 20:10 | **sunFoxoxx**: Turtle (NFR), Ride-A-Pet Potion ×5, Fly-A-Pet Potion, Well, Actually Walrus Sticker | **Yahx4xEvr**: Giraffe Backpack |
+| 20:10 | **bigmacburger_0**: Fly-A-Pet Potion ×17 | **SadieVangShort**: Strawberry Hatchlings (FR), Strawberry Hatchlings |
+| 20:10 | **arwatiso**: Count Slothula, Pupcicle, Tulip Stroller, Swan Stroller | **valentinaemmz**: Ride-A-Pet Potion |
+| 20:10 | **cringzing1234**: Catte | **kittenF87**: Ezo Flying Squirrel |
+| 20:10 | **ahmemax934exe**: Balloon Unicorn (FR), Turtle (FR) | **reiikell**: Owl (FR) |
+| 20:10 | **itsLevi_storm697**: Strawberry Tortle, Dog | **Mxstygon**: Strawberry Hatchlings |
+| 20:10 | **yanchik0067**: Kangaroo (NFR) | **Alonscx0_472**: Strawberry Shortcake Bat Dragon (FR) |
+| 20:10 | **Kaiisxe**: Ezo Flying Squirrel ×3 | **PixiePawsTrade**: Ride-A-Pet Potion ×2 |
+| 20:10 | **Agyra11**: Prismatic Butterfly (FR) | **llkkiop12345**: Ride-A-Pet Potion ×2 |
+| 20:10 | **Kety222222222**: Red Dutch Guinea Pig (NFR), Ride-A-Pet Potion | **axuerilyt**: Toaster Hat, Dango Penguins (N) |
+| 20:10 | **dayn_okda12**: Pet Handler Pro Certificate | **porce1ainndollzx**: Dire Wolf (M) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
