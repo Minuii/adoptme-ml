@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 15:55 UTC by the scrape workflow._
+_Updated 2026-12-05 16:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 15:55 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 134,393 | 2026-12-05T15:55 |
+| elve | 25 | 134,477 | 2026-12-05T16:01 |
 
-## AMVGG completed trades: 113,113 total
+## AMVGG completed trades: 113,146 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 3,319 |
+| 2026-12-05 | 3,352 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 15:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:55 | **AVAPAWSXO**: Copycat (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **AIexPIaysRBX**: Cow (FR), Sugar Glider (FR), Flamingo (FR), Unicorn Horn, Dragonfruit Fox (N) |
-| 15:55 | **Djdjyehsk**: Copycat | **TomatoKetchup1999**: Jester Dragon (FR) |
-| 15:55 | **TYTkuza2**: Kangaroo (FR) | **the3reveng**: Ride-A-Pet Potion ×18 |
-| 15:55 | **j3hr5**: Unicorn Horn, Kangaroo (R) | **liah_bm123456**: Chocolate Chip Bat Dragon (FR) |
-| 15:55 | **uiiwiizer**: Dragonfly ×12 | **mariam9339**: Ride-A-Pet Potion |
-| 15:55 | **Mapbzumvfty1**: Mini Schnauzer (MFR) | **LIAXMLV**: French Bulldog (MFR) |
-| 15:55 | **hariusaa**: Border Collie (MFR) | **aedmeloshatepage**: Husky (MFR), Vanilla Penguin (MFR), Tuxedo Cat (MFR), Catte (MFR), Water Rabbit (MFR), Ghost Dog (MFR), Golden Hamster (MFR), Hamster (MFR) |
-| 15:55 | **abscbngma123456**: Crystal Egg ×18 | **Bubblesby_bailey1234**: Ride-A-Pet Potion |
-| 15:55 | **Knorbating**: Turtle (R) | **Ksyusna461**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Kangaroo (FR), Samoyed (M) |
-| 15:55 | **Lerunhi**: Lavender Dragon (NR) | **Sqxier**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 |
-| 15:55 | **Anastasika_agent**: Unicorn Horn | **samir123445457**: Haetyphoon ×4 |
-| 15:55 | **KotMonster7**: Fly-A-Pet Potion ×13 | **Sakura_smazi**: Turtle (FR) |
-| 15:55 | **Tino_g0mez**: Christmas Pudding Pup (MFR) | **Alinorwx**: Hedgehog (FR) |
-| 15:55 | **XxIgor_OfficialxX**: Dalmatian (FR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×7 | **FeRicebear**: Hedgehog (FR) |
-| 15:55 | **iklerka7228**: Hedgehog (FR), Arctic Reindeer (FR), Cow (FR), Turtle (FR), Kangaroo (FR) ×2 | **FeRicebear**: Owl (FR) |
+| 16:00 | **keissitojf**: Mini Pig (FR), Sugar Glider (FR), Cabbit (FR) | **weddingalbum**: Chocolate Chip Bat Dragon (NFR) |
+| 16:00 | **EJ_vbz**: Ride-A-Pet Potion | **Ky0godo**: Shiba Inu (NR), Golden Hummingbird |
+| 16:00 | **Erickztt16**: Fly-A-Pet Potion ×3 | **mariaanno4**: Copycat (R) |
+| 16:00 | **abscbngma123456**: Crystal Egg ×18 | **swaroff**: Ride-A-Pet Potion |
+| 16:00 | **daisiepawss**: Ocelot (M) | **Pr3ppyL1vFor3ver**: Ride-A-Pet Potion |
+| 16:00 | **IROBINSHARK1**: Tilcayo ×2, Fly-A-Pet Potion, Ride-A-Pet Potion ×7 | **yayo_2019**: Turtle (NFR) |
+| 16:00 | **himary626**: Clownfish (MFR) | **hadleyg2010**: Mr. Whiskerpips (M) |
+| 16:00 | **ThePurple_Milk**: Mini Pig (FR) | **cutesyknopa**: Owlbear (NFR), Candicorn (FR) |
+| 16:00 | **GPGalayxigirl**: Angus Cow (N), Purrowl | **Commontoicepiercer06**: Orbweaver Glider |
+| 16:00 | **loiol1004**: Kage Crow (N), Kage Crow, Undead Elk, Zombie Chick ×2, Skelebat, Ghost Wolf ×3, Black Dog | **gggpppgggppp1**: Ride-A-Pet Potion ×2 |
+| 16:00 | **artem_rbz18**: Rainbow Maker, Cherry-On-Top, 2022 Birthday Party Hat, Unicorn Horn, 2022 Birthday Party Horn, Toaster Hat, Tiny Wings, Munchkin Cat, Ride-A-Pet Potion | **uskewjjw**: Balloon Unicorn (FR) |
+| 16:00 | **OMGITSMACKENZIE6**: DJ Snooze (MFR), Fly-A-Pet Potion | **Cute_tiffanyg**: Lion Cub |
+| 16:00 | **6arixia**: Owlbear (NFR), 2022 Birthday Cake, Flaming Fox (MFR) | **Lilly_Pops1**: Cabbit (NFR) |
+| 16:00 | **Shadowmoon_light1**: Chocolate Labrador (N), Admin Abuse Egg | **GPGalayxigirl**: Jiggly Jerboa (N) |
+| 16:00 | **Stephanie58241**: 2022 Birthday Party Hat, 2022 Birthday Cake, Tiny Wings, Toaster Hat, Ice Cream Cone Hat ×3, Spring Bunny Hood ×3, Cabbit (R), Cow (R) | **Mx1shu**: African Wild Dog (FR), Tiny Wings |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
