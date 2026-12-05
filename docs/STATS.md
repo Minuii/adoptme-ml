@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 10:46 UTC by the scrape workflow._
+_Updated 2026-12-05 10:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 10:46 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 114,824 | 2026-12-05T10:46 |
+| elve | 25 | 115,669 | 2026-12-05T10:55 |
 
-## AMVGG completed trades: 111,646 total
+## AMVGG completed trades: 111,697 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 1,852 |
+| 2026-12-05 | 1,903 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 10:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:45 | **beasty_boi256**: Cerberus (MFR) | **cxbvnniz**: Chocolate Dutch Guinea Pig (MFR) |
-| 10:45 | **LIRPICKdragon2022**: Catte | **Sxnny_Kylie**: Candy Flare Mega Neon Paint |
-| 10:45 | **Wildflower_461**: Burger Bear (N) | **Navilolp**: Fly-A-Pet Potion |
-| 10:45 | **Navilolp**: Ride-A-Pet Potion | **Dygabdl**: Crystal Egg ×17 |
-| 10:45 | **milka_947536**: Cow (FR), Ice Cream Cone Hat | **radata_453**: Mini Pig (R) |
-| 10:45 | **bolzani001111**: Dragonfruit Fox ×5 | **kI_Iaxx**: Fly-A-Pet Potion ×5 |
-| 10:45 | **bolzani001111**: Dragonfruit Fox ×7 | **BlockJvBuilderKvRock**: Fly-A-Pet Potion ×7 |
-| 10:45 | **G4bituka**: Candicorn, Crocodile (R), Lion Cub (FR) | **Cowa_437**: Strawberry Shortcake Bat Dragon (FR) |
-| 10:45 | **bolzani001111**: Dango Penguins ×9 | **lovesoursweet**: Candicorn (FR) |
-| 10:45 | **azxpredxtorn**: Frostbite Bear (MFR) | **dloxasteq2**: Bush Elephant (MFR) |
-| 10:45 | **hdhvsjosh**: Ride-A-Pet Potion ×4 | **loiol1004**: Ghostly Cat (M) |
-| 10:45 | **0NekimNick0**: Fly-A-Pet Potion | **loiol1004**: Cherub Chipmunk (M), Irish Setter (M), Ruddy Duck (M) |
-| 10:45 | **0NekimNick0**: Fly-A-Pet Potion | **loiol1004**: Patchy Bear (M), Storm Condor (M) |
-| 10:45 | **Xxkhadijax0**: Pain au Chat ×10, Clementine Owl, Yellow Butterfly | **DENISDENIS34223**: Ride-A-Pet Potion ×3 |
-| 10:45 | **ataraksuu**: Kiwi Kiwi ×3, Pain au Chat ×2 | **melstroy67676767676**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 10:55 | **Traderieeeeeeeee1**: Strawberry Tortle | **Niruch_Bearly**: Fly-A-Pet Potion ×9 |
+| 10:55 | **Cutesyelli0**: Spring Bunny Hood | **0nlyMeBri**: Ride-A-Pet Potion ×4 |
+| 10:55 | **Nere_19000**: Retired Egg ×12 | **pluniae**: Cattuccino |
+| 10:55 | **joshsawsy**: Fly-A-Pet Potion | **elltill4**: Dragon (NFR) |
+| 10:55 | **Ami_IAN3**: Lion Cub (MFR), Rain Cloud Hat | **mariellastarpets**: Diamond Amazon (MFR) |
+| 10:55 | **11Anime_Love1**: Tuxedo Cat, Count Slothula | **pinkysworn**: Pet Handler Pro Certificate |
+| 10:55 | **yblxssomz**: Ride-A-Pet Potion | **Joryiyyy**: Paint Sealer ×18 |
+| 10:55 | **NotSweatyOnion**: Lamb ×2 | **pinkysworn**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 10:55 | **Roblox_Sophia112**: Border Collie, Fallow Deer, Ride-A-Pet Potion ×3 | **yblxssomz**: Siamese Cat |
+| 10:55 | **dinuha99**: Ride-A-Pet Potion ×8, Purrowl, Diamond Mahi Mahi, Crystal Egg ×2, Granny Wolf (N), Bobageist, Orca, Ginger Cat, Pomeranian | **vdlad9875**: Arctic Fox (R) |
+| 10:55 | **3mm1_Cat**: Chocolate Dutch Guinea Pig (M), Grim Dragon (R), Arctic Fox (NFR), Octopus (MFR), Puffin (NR), Lava Dragon (NFR) ×2, Dragonfruit Fox (N), Bunny Swirl (MFR), Husky (N), Zombie Wolf (NR), Frost Fury (FR), Jester Dragon (FR), Christmas Pudding Pup Bait, Christmas Pudding Pup, Ghost Bunny (NR), Jester Dragon, Goth Shoes | **akzoad**: Owl (FR) |
+| 10:55 | **Puddingxcutoy**: Arctic Fox (FR), Arctic Fox (R), Ride-A-Pet Potion | **lkmsdfw**: Kangaroo (FR) |
+| 10:55 | **regina_12z**: Fly-A-Pet Potion ×3 | **vdlad9875**: Fallow Deer (R) |
+| 10:55 | **TryTank730**: Frost Dragon (FR), Crow (FR), Arctic Reindeer (FR), Chocolate Chip Bat Dragon (FR), Cow (FR), Arctic Dusk Dragon (NFR), Frostbite Bear (R), Pig (R) | **akzoad**: Shadow Dragon (FR) |
+| 10:55 | **rainthatxx**: Balloon Unicorn | **shn_nq1**: Strawberry Shortcake Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (FR) ×2, Spring Bunny Hood, Ride-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
