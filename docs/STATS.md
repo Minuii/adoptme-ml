@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 12:55 UTC by the scrape workflow._
+_Updated 2026-12-05 13:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 12:55 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 123,066 | 2026-12-05T12:55 |
+| elve | 25 | 123,159 | 2026-12-05T13:01 |
 
-## AMVGG completed trades: 112,216 total
+## AMVGG completed trades: 112,243 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 2,422 |
+| 2026-12-05 | 2,449 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 12:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:55 | **3anyda_xd**: Ride-A-Pet Potion ×6 | **XSad_CharaX**: Fly-A-Pet Potion ×3 |
-| 12:55 | **Rose1616160**: Border Collie, Ride-A-Pet Potion | **bisogoj**: Frostbite Bear |
-| 12:55 | **MeatDoners**: Shadow Dragon (NFR) | **Fox2Fi**: Balloon Unicorn (FR), Unicorn Horn ×3, 2022 Birthday Party Horn, Pig (R), Goth Shoes, Fly-A-Pet Potion ×6, Cabbit (R), Hyena (FR), Frost Dragon (FR) ×3 |
-| 12:55 | **alipolinax**: Bunny ×4, Jumpscare ×3, Monkey ×4, Red Cardinal ×4, Stegosaurus ×2, Velociraptor (N) | **the3reveng**: Ride-A-Pet Potion |
-| 12:55 | **hi8186571**: Mochi Meow ×5 | **2008_Milou2**: Ride-A-Pet Potion |
-| 12:55 | **amaekii**: Giraffe (FR), Cryptid (FR), Border Collie (MFR), Goose (FR) ×2, Platypus (NFR), Burger Bear (M) | **akzoad**: Giraffe (NFR) |
-| 12:55 | **ICanT_SE33**: Flash Weasel | **uak_o**: Field Mouse |
-| 12:55 | **summerdounut123**: Snow Owl (FR), Nautilus (R), Dango Penguins | **AgaT_Wayy**: Ride-A-Pet Potion ×4 |
-| 12:55 | **luvyerh**: Pig, Ride-A-Pet Potion ×2 | **dulko69670000**: Pig (FR) |
-| 12:55 | **Nickym_2012**: Turtle, Rain Cloud Hat, Golden Jaguar (MFR), Onza (N) | **x01pm**: Turtle (NFR) |
-| 12:55 | **Luggy_mayro00**: Ermine (N), Bat (N) | **EmiliOnlyMyy**: Ride-A-Pet Potion |
-| 12:55 | **PrisonLifePro106**: Turtle (FR) | **SOFIA_HAN7**: Fairy Bat Dragon (FR) |
-| 12:55 | **1Lesorub0**: Orca (N), Three Blind Mice, Fly-A-Pet Potion | **Nora_56881**: Llama (R) |
-| 12:55 | **asi_kurdin2010**: Fallow Deer (MFR), Peppermint Penguin, Siamese Cat (FR), Ride-A-Pet Potion ×10, Spring Bunny Feet, Frostclaw (N), Otter (FR), Christmas Pudding House | **ETM_TOPG**: Crow (FR) |
-| 12:55 | **0Neizvestnost0**: Ride-A-Pet Potion ×18 | **Hirohitoh3**: Pain au Chat (M), Pterodactyl (MF) ×2, Hydra (MFR), Purrowl (N) |
+| 13:00 | **HuGe_123cAt**: Tuxedo Cat (N) | **AmaBarbiGirl_666**: Zombie Wolf |
+| 13:00 | **WhinyBuny**: Starfish (NR), Tealwood Monster (R) | **chozabretto859**: Ride-A-Pet Potion |
+| 13:00 | **mitsuri_w5**: Ride-A-Pet Potion | **Icecrymmxm**: White Choccybunny (M) |
+| 13:00 | **mitsuri_w5**: Ride-A-Pet Potion | **loiol1004**: Cherub Chipmunk (M) |
+| 13:00 | **Mel0_170**: Alley Cat (NFR) | **akeks_74**: Cheetah (NFR), Pet Handler Pro Certificate |
+| 13:00 | **Damlae07**: Water Rabbit (M), Burger Bear (M), Tasmanian Devil (MFR), Quokka (MR), Momma Moose (MR), Golden Penguin (MFR), Tiny Wings | **drewsy234yolo**: Munchkin Cat (MFR) |
+| 13:00 | **Tradeaccountonlycris**: Angel Wings | **jauzyp**: 2022 Birthday Cake, Pancake Stack, Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 13:00 | **0xxSkyYTxx0**: Dragonfruit Fox (N) | **mqzgurllz**: Dragonfruit Fox ×5 |
+| 13:00 | **Vitek_228666**: Candicorn (R) | **AgaT_Wayy**: Ride-A-Pet Potion ×16 |
+| 13:00 | **BaPBaPa_im**: Alicorn (R), Skelicorn ×2, Stray Cat Dragon | **Ewil_uw**: Ride-A-Pet Potion |
+| 13:00 | **sysstemofadownn**: Unicorn | **Ewil_uw**: Steppe Lion ×4 |
+| 13:00 | **hayleydoescheer**: Skelicorn (N), Muskrat (N), Pinkypillar (N) ×2 | **Ewil_uw**: Pupcicle |
+| 13:00 | **lvqmpyx**: Peppermint Penguin | **human4691236**: Jester Dragon (NFR), Hyena (NR) |
+| 13:00 | **TaniaQQQQQQQ**: Longhorn Cow (NR), Sloth (R) | **typol1235y6**: Ride-A-Pet Potion ×2 |
+| 13:00 | **loiol1004**: Ash Zebra ×3, Show Pony (N) ×2, Beluga Whale ×10 | **EJ_vbz**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
