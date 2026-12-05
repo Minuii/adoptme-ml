@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 20:41 UTC by the scrape workflow._
+_Updated 2026-12-05 20:45 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 20:41 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 154,279 | 2026-12-05T20:38 |
+| elve | 25 | 154,347 | 2026-12-05T20:45 |
 
-## AMVGG completed trades: 114,881 total
+## AMVGG completed trades: 114,916 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 5,087 |
+| 2026-12-05 | 5,122 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 20:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:41 | **Kyza_222222223**: Super Saru (NR) | **nishynoyaismine**: Ride-A-Pet Potion ×3 |
-| 20:41 | **kayy0776**: Strawberry Hatchlings, Spring Bunny Feet | **sssssalll1**: Strawberry Hatchlings |
-| 20:41 | **cofe2_rbx**: Strawberry Shortcake Bat Dragon (NFR), Fire Mare (MR) | **Demonic_WereBat**: Evil Unicorn (FR) |
-| 20:41 | **bedcutepinky23**: Strawberry Hatchlings | **cheeseinnatcho1**: Wolf (MFR), Dire Wolf (MR), Shiver Wolf (MR) |
-| 20:41 | **mandasd34**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×7 | **danilxxx06_pop**: Pig (FR) |
-| 20:41 | **dccdles**: Strawberry Hatchlings (NFR) | **FRAD_s**: Strawberry Hatchlings ×4, Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 20:41 | **raven_rampag**: Black Springer Spaniel (N), Black Springer Spaniel, Gaelic Fae, Candy Hare (R), White Amazon, Frostbite Cub, Ice Cream Hermit Crab, Ram, Puffer Fish, Puffin, Red Sand Dollar, Royal Corgi, Husky | **NICKLEMEILLEUR3**: Unicorn Horn |
-| 20:41 | **TradeMehOnMahMain**: Christmas Pudding House | **16kubqx**: Glormy Crab |
-| 20:41 | **kora_milk79**: Ermine (M), Cat | **madison_19113**: Fly-A-Pet Potion, Rabbit (MR) |
-| 20:41 | **Kaiisxe**: Chihuahua ×3 | **mx_xsey**: Ride-A-Pet Potion |
-| 20:41 | **Shawdie17**: Fly-A-Pet Potion ×5 | **margini_mini**: Dragonfruit Fox ×5 |
-| 20:41 | **Ambiiixo**: Dalmatian (R), Hooray ×2 | **BibbleFairy_9**: Brown Bear (MFR) |
-| 20:41 | **Tirzah7**: Pig (R), Ride-A-Pet Potion, Polar Bear | **Itsme_Anna2000**: Strawberry Hatchlings |
-| 20:41 | **Lqvari**: Bush Elephant (MFR) | **TROPICALXGIA**: Strawberry Penguin (MFR), Ballet Swan (MFR) |
-| 20:41 | **mananinal**: Ride-A-Pet Potion ×2 | **hoyuwy21**: Fly-A-Pet Potion, Crystal Egg ×7 |
+| 20:45 | **Drxg0n_Slxsh**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Goose, Munchkin Cat (FR) | **prun_es**: Siamese Cat (NFR) |
+| 20:45 | **gyrex111**: Dalmatian (FR) | **lxngingheart**: Strawberry Hatchlings ×4 |
+| 20:45 | **M4RC0S_R0SSI2**: Strawberry Hatchlings, Ride-A-Pet Potion, Fly-A-Pet Potion, Unicorn (R) | **selenae2200**: Turtle (FR) |
+| 20:45 | **ni1zuua**: Ride-A-Pet Potion | **dwyames**: Dumpling Friend Hat |
+| 20:45 | **Piffy4653**: Border Collie (R), Frost Fury (FR), Beaver (R) | **ThornHBDeltaRBQueen1**: Strawberry Hatchlings (FR) |
+| 20:45 | **luvyerh**: Cow (FR) | **White_Xx81**: Ride-A-Pet Potion, Crocodile (R), Pig (FR), Pig (F) |
+| 20:45 | **evoletopps**: Arctic Dusk Dragon (NFR), Chocolate Dutch Guinea Pig (NFR) | **Caliscat22**: Siamese Cat (FR) |
+| 20:45 | **Cheoeden**: Pain au Chat ×4 | **emsstradingg**: Ride-A-Pet Potion |
+| 20:45 | **seruzeni**: Ride-A-Pet Potion | **psychpwppy**: Clockwork Mouse (M) |
+| 20:45 | **TaPok228pon**: Ride-A-Pet Potion ×7, Turtle (FR) | **EthanNovaZoom2024**: Alpaca |
+| 20:45 | **Fidelia2131415**: Cactus Friend (R), Octopus (R) | **marketkaaa_11**: Ezo Flying Squirrel ×3 |
+| 20:45 | **bunniscope**: Cabbit (FR), Fairy Bat Dragon (FR), Unicorn Horn, Strawberry Hatchlings (FR), Peppermint Penguin (FR), Easter Bunny (MFR) | **t1mskyy**: Haetae (FR) |
+| 20:45 | **roblox_user_4753536563**: Lava Dragon (R), Unicorn (NFR), Ride-A-Pet Potion ×2, Clover Cow (M), Dire Wolf (M) | **Gostevaviktor1**: Strawberry Hatchlings |
+| 20:45 | **lercheeg1234**: Kangaroo (FR) ×2 | **Bathroomtown78**: Strawberry Shortcake Bat Dragon (FR) |
+| 20:45 | **karamelka486**: Goldhorn (NFR) | **Gostevaviktor1**: Unicorn (NFR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
