@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 16:45 UTC by the scrape workflow._
+_Updated 2026-12-05 16:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 16:45 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 137,529 | 2026-12-05T16:45 |
+| elve | 25 | 138,405 | 2026-12-05T16:55 |
 
-## AMVGG completed trades: 113,402 total
+## AMVGG completed trades: 113,467 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 3,608 |
+| 2026-12-05 | 3,673 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 16:45 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:45 | **luvrivx**: Alley Cat | **AltAccForNeblio**: Gemstone Egg, Pain au Chat ×4, Ride-A-Pet Potion |
-| 16:45 | **Ykcharlesduh**: Dragonfruit Fox (N), Frostbite Bear and Cub Animated Sticker, Well, Actually Walrus Sticker, Sweetheart Rat, Highland Cow, Sea Angel | **123quavk**: Tasmanian Devil (M), Dragonfruit Fox |
-| 16:45 | **UknownUserrx**: Arctic Fox (R), Dragonfruit Fox (NR), Moose Calf (NR), Vampire Dragon (FR), Unicorn (N), Great Pyrenees, Toasty Red Panda (NR), Dango Penguins, Winged Horse (FR), Ginger Cat (NR), Ice Moth Dragon (R), Gumball Caterpillar (N), Ginger Cat (N) | **Nastya_Mihalyk**: Arctic Reindeer (FR) |
-| 16:45 | **trade11759**: Purrowl, Admin Abuse Egg ×2, Count Slothula, Diamond Dragon (N), Paint Sealer | **11Anime_Love1**: Ride-A-Pet Potion |
-| 16:45 | **CuteCorgi37**: Turtle (FR), Fire Stallion (N) | **SweetieFoxReaI**: Christmas Pudding Pup (R) ×2, Tree Kangaroo (NFR), Groundhog (F), Ride-A-Pet Potion |
-| 16:45 | **Lolxdbraez**: Haetyphoon (NR) | **kupah145**: Fairy Bat Dragon (R) |
-| 16:45 | **rokcu_y2k**: Balloon Unicorn (FR), Fly-A-Pet Potion ×2 | **jypit0410j**: Evil Unicorn (NFR) |
-| 16:45 | **AndreaCrazedFangirl**: Ride-A-Pet Potion | **Loverliere4**: Sneak Weasel (M) |
-| 16:45 | **DKCMH172848**: Balloon Unicorn (FR), Cabbit (FR) | **rokcu_y2k**: Owl (FR) |
-| 16:45 | **PVIC124**: Alpaca (FR), Ride-A-Pet Potion | **Kotik_22822883**: Cow (FR) |
-| 16:45 | **samir123445457**: Haetyphoon (NFR), Haetyphoon (N) ×2, Haetyphoon | **Fxnggx2**: Christmas Pudding Pup (MFR) |
-| 16:45 | **eyeofrahismymom**: Haetyphoon (MFR) | **Jucky_jakey**: Field Mouse (MFR), Werewolf (FR) |
-| 16:45 | **Tasha_bineiman**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2, Dragonfruit Fox | **0Neizvestnost0**: Bunny Swirl (M) |
-| 16:45 | **zpro_jumpeur**: Dango Penguins ×14 | **disparadact**: Turtle (FR) |
-| 16:45 | **linytaaaaa5aa**: Aurora Fox (NFR) | **hejdjdjdjdjjsj0**: Elephant (FR) |
+| 16:55 | **Lerunhi**: Shark (NFR), Pirate Hermit Crab (NR), Unicorn (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **qvsxia**: Kangaroo (FR) |
+| 16:55 | **luis_juega5**: Fallow Deer (N), Black Springer Spaniel (MFR), Solaris | **lilliesautumn**: Mini Pig |
+| 16:55 | **Monkey80908banana**: Strawberry Tortle, Border Collie, Ice Cream Hermit Crab, Harp Seal | **margini_mini**: Siamese Cat, Munchkin Cat |
+| 16:55 | **Silv_ry**: Balloon Unicorn (FR), Cryptid (FR), Kangaroo (FR), Spring Bunny Hood ×3 | **KanskjeMatilde**: Parrot (NFR) |
+| 16:55 | **Mirag307Blastc**: Cryptid (FR), Ride-A-Pet Potion ×2 | **margini_mini**: Candicorn (FR), Albino Monkey (FR), Strawberry Tortle, Turtle (FR), Kangaroo (FR), Werewolf (FR) |
+| 16:55 | **LiFoMeX_XXO**: Pain au Chat ×4 | **T0rturedSolaris**: Ride-A-Pet Potion |
+| 16:55 | **wolfje51**: Copycat (NFR) | **Paipapaprapaa**: Copycat (N), Fly-A-Pet Potion |
+| 16:55 | **x2Avav**: Copycat (NFR), Dragonfruit Fox (NFR), Slimingo (MFR), Frog (MFR), Glormy Dolphin (MR), Silly Duck (N), Meerkat (FR), Fly-A-Pet Potion ×2 | **Tiipawz**: Cow (NFR) |
+| 16:55 | **AmvggPi0n41K**: Leopard Shark (MFR), Orange Butterfly (MFR), Cow Calf (MFR) | **Tiipawz**: Dalmatian (FR) |
+| 16:55 | **CEMEH_HOCKOB**: Chihuahua ×4 | **T0rturedSolaris**: Ride-A-Pet Potion |
+| 16:55 | **im_a1star4**: Fly-A-Pet Potion, Dracula Parrot | **Dashweflyyy**: Golden Lettuce |
+| 16:55 | **fito2385**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×11 | **Dino4ka_56**: Fairy Bat Dragon (FR) |
+| 16:55 | **Whit3_Man52**: Ride-A-Pet Potion, Pain au Chat | **mcfloatp**: Ruff, Strawberry Clip |
+| 16:55 | **elglha**: Ballet Swan (R), Haetyphoon, Copycat (R) | **z1ooam**: Border Collie (R) |
+| 16:55 | **Ameera_109**: Dragonfruit Fox ×4, Clownfish ×2 | **aliir1875**: Husky (NR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
