@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 06:15 UTC by the scrape workflow._
+_Updated 2026-12-05 06:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 06:15 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 99,149 | 2026-12-05T06:15 |
+| elve | 25 | 99,872 | 2026-12-05T06:24 |
 
-## AMVGG completed trades: 110,797 total
+## AMVGG completed trades: 110,803 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 1,003 |
+| 2026-12-05 | 1,009 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,6 +39,12 @@ _Updated 2026-12-05 06:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:25 | **Shade2560**: Border Collie (FR), Arctic Dusk Dragon (FR), S'mores Raccoon (NFR), Polar Bear (FR), Red Dutch Guinea Pig (R), Vanilla Penguin, Bunny Swirl, Ride-A-Pet Potion ×2, Snow Cone Stand, Hotdog Stand, Pro Ghost Blaster, Pumpkin Stroller, Chick Backpack, Candy Cane Wings | **klee_qi**: Strawberry Shortcake Bat Dragon (FR) |
+| 06:20 | **Auds191102**: Cryptid (FR), Angel Wings | **Sasuke01919199**: Siamese Cat (MFR) |
+| 06:20 | **VvK1e**: Baku (R) | **XBlaze777_x**: Ride-A-Pet Potion |
+| 06:20 | **loiol1004**: Burger Bear ×6, Ranger Beaver ×4, Pupcake ×2, Tuxedo Cat, S'mores Raccoon, Cake Friend ×4 | **rasediva**: Fly-A-Pet Potion, Ride-A-Pet Potion ×8 |
+| 06:20 | **scythe_thenumber38**: Unicorn Horn, Elephant (NFR), Dragonfruit Fox (MFR), Ice Golem (MFR), Chocolate Dutch Guinea Pig (M), Skele-Rex (N), Bat Dragon Cuddle Animated Sticker ×2 | **Boypizza132**: Frostbite Bear (MFR) |
+| 06:20 | **puIs9r**: Fly-A-Pet Potion ×17 | **XBlaze777_x**: Jekyll Hydra (FR) |
 | 06:15 | **puchainela77**: Goldhorn, 2D Doggy | **ItzAina_JPN**: Alley Cat |
 | 06:15 | **Adopttrade670**: Cherub Chipmunk (R), Zodiac Minion Chick (R), Poodle (N), Mouse (N) | **AndresPatato**: Ride-A-Pet Potion |
 | 06:15 | **bab0chkaaa**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion | **ksu2012089**: Unicorn Horn |
@@ -48,12 +54,6 @@ _Updated 2026-12-05 06:15 UTC by the scrape workflow._
 | 06:15 | **CloudAMs**: Crystal Egg ×18 | **iiFr0gs33**: Ride-A-Pet Potion |
 | 06:15 | **jayden190614**: Velocirooster | **luvvscupcakies**: Spring Bunny Hood |
 | 06:15 | **Satanistka007**: Gecko (N) | **charli_fan49**: Fly-A-Pet Potion |
-| 06:15 | **malinaaa489**: Giant Panda (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Duckling Box, Pancake Stack, Hooray Pink Mega Neon Paint | **L_person21**: Crow (FR) |
-| 06:15 | **loiol1004**: Halloween Evil Dachshund ×5, Halloween White Mummy Cat ×4, Marabou Stork, Dracula Fish (N), Dracula Fish ×2, Rock ×5 | **16y97**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 06:10 | **prorabik_krytou**: Arctic Dusk Dragon (MFR) | **Arizonauwu1450**: Turtle (FR), Candicorn (FR), Candicorn (R), Magic House Door, Double Stroller, Glamicorn Purse Pet, Llamalush Purse Pet, Gemstone Egg |
-| 06:10 | **Youbrokemesilently**: Kiwi Kiwi ×3 | **Koshechkina102**: Fly-A-Pet Potion |
-| 06:10 | **Kagem1_rbx**: Cabbit (FR), Harp Seal (MR), Bunny Swirl (MFR), Munchkin Cat, Owlbear, Fly-A-Pet Potion ×4 | **charli_fan49**: Chocolate Chip Bat Dragon (NFR) |
-| 06:10 | **mo2752401**: Mini Pig (R), Pain au Chat (N) | **albbays**: Mini Pig (FR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
