@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 04:55 UTC by the scrape workflow._
+_Updated 2026-12-05 05:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 04:55 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 95,046 | 2026-12-05T04:55 |
+| elve | 25 | 95,099 | 2026-12-05T05:01 |
 
-## AMVGG completed trades: 110,578 total
+## AMVGG completed trades: 110,593 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 784 |
+| 2026-12-05 | 799 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 04:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:55 | **veraveric300**: Cow (FR), Panda (NFR) | **hanb3ki**: Kangaroo (NFR), Shark (FR) |
-| 04:55 | **sinskin99**: Frost Unicorn (R), Arctic Fox (R) | **jiaIinnn**: Mermicorn (FR) |
-| 04:55 | **incisingg**: Crow (FR), Turtle (FR), Fly-A-Pet Potion, Spring Bunny Hood | **M4RC0S_R0SSI2**: Balloon Unicorn (R) |
-| 04:55 | **BianquitaPietra**: Zebra (NR) | **johnpatricktasunci16**: Crystal Egg ×9 |
-| 04:55 | **xitzlinda**: Ride-A-Pet Potion ×4 | **johnpatricktasunci16**: Dango Penguins ×2 |
-| 04:55 | **Justforamvgg_0**: Spring Bunny Hood, Long Ermine Sticker | **kierraotheracc2**: Zodiac Minion Chick (M) |
-| 04:55 | **Jorge4985**: Evil Unicorn (FR) | **youchi_nagi**: Mini Pig (FR), Alpaca, Siamese Cat (FR), Harp Seal, Fly-A-Pet Potion, Pet Handler Pro Certificate, Ride-A-Pet Potion |
-| 04:55 | **zephyrgoatt**: Groundhog, Rain Hat ×2 | **CalixsAltgaming**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
-| 04:55 | **coqoqek**: Ride-A-Pet Potion ×13 | **ReadyWest**: Fly-A-Pet Potion ×7 |
-| 04:55 | **Vampxx2449**: Halo | **nekostachie**: Angel Wings, Spring Bunny Nose, Bready Necklace |
-| 04:55 | **rkdwlgh0104**: King Bee (MFR), Starhopper (M), Monkey (M), Dragonfruit Fox ×2 | **Kalli98K**: Grim Dragon (FR) |
-| 04:55 | **K1teess**: Frostbite Cub (MR) | **xTigrillo06**: Pupcicle (MR) |
-| 04:55 | **LingLing_froggie2**: Kaijunior (R) | **nekostachie**: Crystal Egg ×5, Retired Egg |
-| 04:55 | **abbyissocool_lol**: Crystal Egg ×7 | **Florxdream**: Musk Ox |
-| 04:55 | **estrella_atziri**: Chocolate Dutch Guinea Pig (R) | **Frosty_Sugar7**: Ride-A-Pet Potion, Gemstone Egg |
+| 05:00 | **Xiaoisreal188**: Crow (FR), Cryptid (FR), Goth Shoes, Tea Party Set, Ride-A-Pet Potion ×2, Wolf Box, Hare Box | **tkmbfr**: Frost Dragon (FR) |
+| 05:00 | **tkmbfr**: Crow (FR), Cryptid (FR) | **mooneclipse260113**: Frost Dragon (FR) |
+| 05:00 | **Ilovebordercollie129**: Fairy Bat Dragon (FR), Turtle (FR), Grim Dragon (FR), Werewolf (NR), Kitty Bat (MR), Jester Dragon, Fly-A-Pet Potion ×5, Golden Tortoise Beetle (MR), Dodo (NR), German Shepherd (N), Kitty Bat (NFR), Unicorn Horn, Copycat, Latte Kitsune (N) | **TD_ROJOS**: Fairy Bat Dragon (MFR) |
+| 05:00 | **BreadPlayz20**: Owl (FR) | **RamonaTolete**: African Wild Dog (FR) |
+| 05:00 | **vBRAND0Nv**: Owlbear (MFR), Owlbear (NFR) | **Cristoferpro73739**: Cryptid (FR) |
+| 05:00 | **ZZZZ_ZETA**: Pupcicle ×4 | **kiM_Cl0uds**: Pupcicle (N) |
+| 05:00 | **Edgar_vega0**: Snow Monkey (MR) | **lockefoo**: Frog (MFR), Ermine (MFR), Penguin (MFR), Quokka (MR), Hippo (MR), Sea Turtle (MR) |
+| 05:00 | **iiFr0gs33**: Ride-A-Pet Potion | **9Bunny6498**: Crystal Egg ×18 |
+| 05:00 | **0kHailie**: Cuddly Candle (R) | **9Bunny6498**: Pain au Chat ×3 |
+| 05:00 | **9Bunny6498**: Chihuahua ×10 | **Vqmpstqrry**: Fly-A-Pet Potion |
+| 05:00 | **0Rxven_Dexd0**: Cryptid (FR), Cherry-On-Top, Munchkin Cat (MFR), Giant Anteater (NR) | **poperfections**: Cryptid (NFR) |
+| 05:00 | **SiennaVyx**: Ring-Tailed Lemur (R), Pain au Chat, Chihuahua | **Vasilisa_srt**: Copycat |
+| 05:00 | **wolff_12341**: Candyfloss Mega Neon Paint | **Minoquen**: Ride-A-Pet Potion |
+| 05:00 | **unicorn_queen90919**: Santa Hat | **cami_97625**: Ride-A-Pet Potion ×6 |
+| 05:00 | **holliberi2003**: Candyfloss Mega Neon Paint | **c10nNeXx**: Frosty Glow Mega Neon Paint |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
