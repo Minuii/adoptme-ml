@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 22:01 UTC by the scrape workflow._
+_Updated 2026-12-05 22:10 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 22:01 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 159,802 | 2026-12-05T22:01 |
+| elve | 25 | 160,827 | 2026-12-05T22:10 |
 
-## AMVGG completed trades: 115,440 total
+## AMVGG completed trades: 115,535 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 5,646 |
+| 2026-12-05 | 5,741 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 22:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:00 | **Herbert_Hoo**: Strawberry Hatchlings | **bani27728**: Haetyphoon, Steppe Lion (M), Christmas Pudding House |
-| 22:00 | **Ema_gatitos**: Teddy Bear Friend (M) | **lxngingheart**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 22:00 | **Malina8491**: Hooray Pink Mega Neon Paint, Campfire Stories Mega Neon Paint | **llkkiop12345**: Ride-A-Pet Potion ×2 |
-| 22:00 | **sleepy_s0ren**: African Wild Dog (R) | **MrLancy17**: Turtle (NFR) ×2, Cow (FR), Turtle (FR) |
-| 22:00 | **0hhNatalia**: Ride-A-Pet Potion | **BravePanda4432**: Crystal Egg ×18 |
-| 22:00 | **mimi143451**: Dalmatian (FR), Strawberry Tortle ×3, Candicorn (R) ×4, Rain Cloud Hat | **t1mskyy**: Balloon Unicorn (FR) |
-| 22:00 | **Bibble3126**: Owl (FR), Hedgehog (R), Flamingo (NR), Candyfloss Chick (MFR), Bush Elephant (MFR), Kangaroo (MFR), Shark Puppy (MFR), Lion Cub (MFR), Ring-Tailed Lemur (MFR), Peppermint Penguin (FR), Rose Dragon (NFR) | **666foad**: Frost Dragon (MFR) |
-| 22:00 | **Girlypopgirl_56**: Frost Fury (R), Strawberry Hatchlings, Jester Dragon (R), Unicorn (NFR) | **lvsisqa**: Cabbit |
-| 22:00 | **aIexswrIdd**: Cherry-On-Top, Ezo Flying Squirrel | **FiresMiress**: Strawberry Hatchlings ×2 |
-| 22:00 | **Avlyxa**: Ezo Flying Squirrel ×2 | **hojujuonabeat**: Ride-A-Pet Potion |
-| 22:00 | **noobek8282**: Ezo Flying Squirrel ×2 | **llkkiop12345**: Ride-A-Pet Potion |
-| 22:00 | **AlexeyS763**: Ezo Flying Squirrel | **rblx_teegs**: Ride-A-Pet Potion |
-| 22:00 | **KsuKsuVzlomali**: Naughty Mistletroll (NR), Ermine (M) | **Orb1t1ng**: Strawberry Hatchlings |
-| 22:00 | **justinboylol1**: Honey Badger (NFR) | **Cozyyhurts**: Strawberry Hatchlings, Dragonfruit Fox (N) |
-| 22:00 | **mathislovly**: Candicorn (NFR) | **Justin_qvp**: Frost Phoenix (MFR) |
+| 22:10 | **Panda_Ice46**: Crow (R) | **LUXUFY**: Strawberry Hatchlings ×10 |
+| 22:10 | **Panda_Ice46**: Parrot | **sugarsaltacc2_0**: Strawberry Hatchlings ×11 |
+| 22:10 | **luninh512**: Tasmanian Devil | **Kxxxkx782**: Crystal Egg ×9 |
+| 22:10 | **RAT1_7**: Unicorn Horn | **The1AndOnlyClyde**: Strawberry Hatchlings ×2 |
+| 22:10 | **altforamvgg_x**: Retired Egg ×12 | **lxceddream**: Unfortunate Eyelashes |
+| 22:10 | **micca_0996**: Koi Carp (M), Winter Fawn (MR) | **ELIXER_38**: Bunny Swirl (MR) |
+| 22:10 | **simplyr0saa**: Peppermint Penguin (MFR), 2022 Birthday Cupcake Shoes, Harp Seal, Chocolate Dutch Guinea Pig, Easter Bunny (M) | **xxSoftiee_xx**: Alpaca (MFR) |
+| 22:10 | **aqngevl**: Unicorn Horn, Rain Cloud Hat | **xx_sunny2003**: Halo |
+| 22:10 | **PixiePawsTrade**: Ride-A-Pet Potion, Fly-A-Pet Potion | **Luc4r14141**: Ezo Flying Squirrel (N) |
+| 22:10 | **ben_ren0**: Ezo Flying Squirrel ×2 | **rblx_teegs**: Ride-A-Pet Potion |
+| 22:10 | **Koshka_unicore**: Fly-A-Pet Potion | **ben_ren0**: Mochi Meow Tumble Animated Sticker, Mexican Wolf (M) |
+| 22:10 | **EkinArda_26557**: Frost Fury (MFR), Latte Kitsune (MFR), Husky (MFR), Halo | **drewsy234yolo**: Border Collie (MFR) |
+| 22:10 | **Vale4ka_381**: Blue Whale ×2, Ancient Dragon, Ginger Cat, Black-Footed Ferret, Badger, Beaver, Shoebill, Ms. Muffet (N), Ms. Muffet, Galapagos Sea Lion | **alisha5050x**: Ride-A-Pet Potion |
+| 22:10 | **yagami_light171**: Highland Cow (N) | **wh0slvvnie**: Fly-A-Pet Potion |
+| 22:10 | **pinkie_piee232**: Alley Cat (R), Latte Kitsune (R), Ice Cream Hermit Crab, English Sheepdog (NFR), Goldhorn (R), Monkey (M), French Fries Stroller | **kauwixz**: Strawberry Tortle |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
