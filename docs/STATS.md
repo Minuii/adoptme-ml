@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 15:25 UTC by the scrape workflow._
+_Updated 2026-12-05 15:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 15:25 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 132,352 | 2026-12-05T15:24 |
+| elve | 25 | 132,446 | 2026-12-05T15:31 |
 
-## AMVGG completed trades: 112,975 total
+## AMVGG completed trades: 112,993 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 3,181 |
+| 2026-12-05 | 3,199 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 15:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:20 | **Glockcode17**: Halloween Golden Mummy Cat (MR), Sasquatch (M), Spring Bunny Hood | **lemon55001**: King Bee (NFR), Queen Bee (NFR) |
-| 15:20 | **Kssu_ya13**: Chameleon, Baku | **DreamWalker_47**: Ride-A-Pet Potion |
-| 15:20 | **slaydivaa12345678**: Siamese Cat (FR), Bunny Swirl (NR), Ginger Cat (MFR), Mrs. Whiskerpips (M), Muskrat (M), Fly-A-Pet Potion ×2, Pink Butterfly Wings, Pink Designer Backpack, Pink Hightops | **thyrrone1**: Cow (FR) |
-| 15:20 | **GalaxyCat_X5**: Dango Penguins (NR), Tiny Wings ×2, Fly-A-Pet Potion, Dango Penguins, Ride-A-Pet Potion | **thyrrone1**: Cow (FR) |
-| 15:20 | **rokcu_y2k**: Cow (FR), Sugar Glider (FR), Balloon Unicorn (FR), Siamese Cat (R), Fly-A-Pet Potion | **it_isMushu**: Frost Dragon (FR) |
-| 15:20 | **GTXZR9_z**: Turtle (FR), Crocodile (NFR), Elephant (NR), Sugar Glider (R), Peppermint Penguin, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate | **wskdaks**: Parrot (FR) |
-| 15:20 | **L_na820**: Haetyphoon ×4, Lunar Ox (M), Orca (N) | **AliceAvokadi**: Haetyphoon (N) |
-| 15:20 | **ThatTh1rdPers0n**: Mochi Meow (N), Glyptodon Ducky (NR), Mouse (N), Thunderfisher ×2 | **11Anime_Love1**: Ride-A-Pet Potion |
-| 15:20 | **llxllie_love1**: Ancient Dragon, Snowball Pug, Sloth, Irish Elk, Puma, Snow Cat, Diamond Dragon, Little Lamb, Oakee | **Melia_2acc**: Ride-A-Pet Potion |
-| 15:20 | **XXxNikoxXXYT1**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×3, Kitty Biscuit | **tsmovrol**: Munchkin Cat |
-| 15:20 | **Alexey_Vi**: Balloon Unicorn (FR), Candicorn (R), Ride-A-Pet Potion | **Saintixo**: Owl |
-| 15:20 | **aqorawoof**: Turtle (FR), Amber Butterfly (MFR) | **the3reveng**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×9 |
-| 15:20 | **anelyoda**: Octopus (MFR) | **sweetbwunnii**: Bush Elephant (FR) |
-| 15:20 | **obv1manya**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **Itme_ving**: Border Collie (R) |
-| 15:20 | **MoDRic_4255**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Kakashka_lelele8**: Arctic Dusk Dragon (FR) |
+| 15:30 | **james342121**: Phoenix (MFR) | **jes_mejesie1**: Shark (MFR) |
+| 15:30 | **raccoonybaloony**: Crystal Egg ×17 | **Abigailat_hwehe**: Ride-A-Pet Potion |
+| 15:30 | **so_imJoys**: Fly-A-Pet Potion | **tsmovrol**: Pet Handler Pro Certificate |
+| 15:30 | **james342121**: Blossom Snake (MFR) | **jes_mejesie1**: Steppe Lion (MFR) |
+| 15:30 | **daanz2**: Dragonfruit Fox ×2 | **lol_662720**: Fly-A-Pet Potion ×2 |
+| 15:30 | **loveyy232**: Ancient Dragon (R), Glormy Dolphin | **thorbali2121**: Glormy Dolphin (R) |
+| 15:30 | **sophiemakaka123**: Nessie (R), Ride-A-Pet Potion | **ylyzacanete**: Sheeeeep (R) |
+| 15:30 | **Liz4kar1**: Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion | **agro231s5**: Strawberry Shortcake Bat Dragon (FR) |
+| 15:30 | **Nola1234512345**: Phoenix (N), Kitty Bat (N) | **tradeaccountjov**: Deinonychus (MFR) |
+| 15:30 | **Erickztt16**: Dango Penguins ×2 | **diaryentrys**: Fly-A-Pet Potion ×2 |
+| 15:30 | **sophiemakaka123**: Border Collie (R), Copycat (R) | **thes1llyg00s3**: Munchkin Cat (FR), Owlbear (R), Bunny Swirl (NR), Dire Wolf (N) |
+| 15:30 | **keiralovatt302**: Ice Cream Cone Hat | **xluvvmel**: Stegosaurus (MFR), Burger Boots, Mochi Meow (NR) |
+| 15:30 | **Fish_Fish148i8**: Shetland Pony Light Brown, Baku | **pinkytedslovie**: Ride-A-Pet Potion |
+| 15:30 | **Fish_Fish148i8**: Shetland Pony Light Brown, Maneki-Neko | **pinkytedslovie**: Ride-A-Pet Potion |
+| 15:30 | **mikimimi_7**: Evil Unicorn (FR), Snow Monkey (MFR), Snow Monkey (R), Snow Monkey ×2, Fly-A-Pet Potion, Ride-A-Pet Potion, Harp Seal ×4 | **Alex949472**: Crow (FR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
