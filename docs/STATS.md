@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 22:55 UTC by the scrape workflow._
+_Updated 2026-12-05 23:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 22:55 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 164,030 | 2026-12-05T22:55 |
+| elve | 25 | 164,127 | 2026-12-05T23:01 |
 
-## AMVGG completed trades: 115,794 total
+## AMVGG completed trades: 115,796 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 6,000 |
+| 2026-12-05 | 6,002 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,6 +39,8 @@ _Updated 2026-12-05 22:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:00 | **gongseni**: Strawberry Hatchlings, Fly-A-Pet Potion | **1vrl0l**: Elephant (FR) |
+| 23:00 | **XxkfirxbushxX**: Haetyphoon (N) | **aioqjwde93**: Strawberry Hatchlings (FR) |
 | 22:55 | **mlmilmcm**: Bunny Swirl (N) | **snack4132**: Pupcicle (N) |
 | 22:55 | **annavik56**: Ride-A-Pet Potion ×3, Gemstone Egg ×2, Purrowl ×2 | **Kir4kaa**: Pet Handler Pro Certificate ×2 |
 | 22:55 | **Robloxian19039878**: Strawberry Hatchlings | **XxkfirxbushxX**: Haetyphoon (N) |
@@ -52,8 +54,6 @@ _Updated 2026-12-05 22:55 UTC by the scrape workflow._
 | 22:55 | **remdoesntsleep**: Kiwi Kiwi, Squid | **soniks554**: Ride-A-Pet Potion |
 | 22:55 | **Robloxian19039878**: Haetyphoon ×3, Purrowl | **Spongebobgivingbirth**: Strawberry Hatchlings |
 | 22:55 | **ningnity**: Goat (MFR), Munchkin Cat | **caxar_ok2351**: Cryptid (FR) |
-| 22:55 | **Bushra_Rocket8678**: Fly-A-Pet Potion ×3 | **Elfwomen246**: Fallow Deer (R) |
-| 22:55 | **Player2012_Kapa**: Ride-A-Pet Potion | **LiamBlock8ir**: Crystal Egg ×18 |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
