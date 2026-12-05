@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 23:10 UTC by the scrape workflow._
+_Updated 2026-12-05 23:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 23:10 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 165,135 | 2026-12-05T23:10 |
+| elve | 25 | 165,164 | 2026-12-05T23:15 |
 
-## AMVGG completed trades: 115,848 total
+## AMVGG completed trades: 115,858 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 6,054 |
+| 2026-12-05 | 6,064 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 23:10 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:15 | **styIesavvy**: Ride-A-Pet Potion | **K5R9M**: Crystal Egg ×12 |
+| 23:15 | **quesodrilo**: Unicorn Horn, Fly-A-Pet Potion | **mizukipup**: Siamese Cat (FR) |
+| 23:15 | **elizasacai**: Shark Puppy (R) | **Kety222222222**: Frostbite Bear |
+| 23:15 | **shikuli_lolka**: Flamingo (FR), Border Collie (FR) | **TulipPetal_1**: Cow (FR) |
+| 23:15 | **Lisalove_398**: Ride-A-Pet Potion ×2 | **Le_Mew0**: Schoolhouse Home |
+| 23:15 | **aristonamar231**: Strawberry Hatchlings, Fly-A-Pet Potion ×2 | **Robloxian19039878**: Haetyphoon (N) |
+| 23:15 | **chaipeter**: Ride-A-Pet Potion, Polar Bear | **EricCasper**: Haetyphoon |
+| 23:15 | **Evantime2525**: Elf Hat, Cake Friend (N), Pink Heart Glasses | **C4K3YK1TTEN**: Head Chef |
+| 23:15 | **SayakaMih**: Crocodile (FR) | **EvelynDi0r**: Polar Bear (NFR) |
+| 23:15 | **Rosy_Moon82Alt**: Turtle | **elchris2008**: Strawberry Hatchlings |
 | 23:10 | **keoss1579**: Strawberry Hatchlings (FR), Ride-A-Pet Potion | **Africangreylover1**: Kangaroo (FR) |
 | 23:10 | **keoss1579**: Strawberry Hatchlings | **peaxhymxmo**: Bush Elephant (R) |
 | 23:10 | **Ameera_109**: Dango Penguins (R) | **kittykornlovebird**: Ride-A-Pet Potion ×2 |
 | 23:10 | **netburner247**: Fallow Deer (R), Owlbear (FR), Dragonfruit Fox (R), Corn Doggo, Unicorn Ducky | **mychemgeek**: Strawberry Hatchlings |
 | 23:10 | **AlastorDanger**: Fairy Bat Dragon (FR) | **Strang3rL30**: Kangaroo (FR), Jester Dragon, Rose Dragon (R) |
-| 23:10 | **ylv1x**: Ezo Flying Squirrel | **KaRoLiNa12play13**: Snowball Pet |
-| 23:10 | **YXxFanxXY**: Haetyphoon ×4 | **36k_vibezzzzz12newac**: Kangaroo (FR) |
-| 23:10 | **el_juli2000**: Alley Cat | **Pretty_P2011**: Naga Dragon (FR), French Bulldog |
-| 23:10 | **TT_0qwerty45**: Matcha Cat (MFR), Turkey (MFR), Mule (MFR), Scarebear (MFR), Ram (MFR), Yeti (MFR), Amami Rabbit (MFR), Royal Palace Spaniel (MFR) | **drewsy234yolo**: Frost Dragon (FR) |
-| 23:10 | **Ezra_Rush201712**: Ride-A-Pet Potion, Crystal Egg ×15 | **TrixieLulamoon41**: Fly-A-Pet Potion |
-| 23:10 | **Shadowinthedark456**: Green Amazon (MR), Burger Bear (M), Great Pyrenees (MR) | **ollxcq**: Strawberry Hatchlings (FR) |
-| 23:10 | **starIastic**: Pain au Chat (MFR) | **BillCipherLover1st**: Cozy Cabin |
-| 23:10 | **FrostyLife8382**: Ride-A-Pet Potion | **icysnow150**: Gemstone Egg ×2 |
-| 23:10 | **martypecora**: Diamond Ladybug, Queen Bee, Golden Penguin, Count Slothula (N), Frog (NR), Wolf (N), Alley Cat (R), Snow Monkey, Slime | **deathp1ts**: Strawberry Hatchlings |
-| 23:10 | **GalaxyCat_X5**: Tutu, Back Taco | **bodnarec**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
