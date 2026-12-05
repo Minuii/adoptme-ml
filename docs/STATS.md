@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 12:01 UTC by the scrape workflow._
+_Updated 2026-12-05 12:10 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 12:01 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 119,546 | 2026-12-05T12:01 |
+| elve | 25 | 120,386 | 2026-12-05T12:10 |
 
-## AMVGG completed trades: 111,986 total
+## AMVGG completed trades: 112,014 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 2,192 |
+| 2026-12-05 | 2,220 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 12:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:00 | **grijfe8r**: Guardian Lion (NFR) | **Yoyoitsyourboikai**: Ride-A-Pet Potion ×4 |
-| 12:00 | **Angel_020601**: Fly-A-Pet Potion | **Yoyoitsyourboikai**: Dango Penguins |
-| 12:00 | **blexberrie_alt**: Field Mouse (R) | **R_chopppz**: Ride-A-Pet Potion ×5 |
-| 12:00 | **sweetbwunnii**: Goldhorn (MFR), Pancake Stack, Chihuahua | **lockefoo**: Zombie Wolf (MFR) |
-| 12:00 | **iisunflower_sunyy**: Fly-A-Pet Potion, Winter Fawn (N) | **AviiFie**: Black Dog (M) |
-| 12:00 | **ycygxycychc**: Flash Weasel (M), Flash Weasel | **alt_dontadd9**: Latte Kitsune (MFR) ×2 |
-| 12:00 | **TMDung20**: Halo | **Say0ri_oo**: Cow (FR) |
-| 12:00 | **muniradypa**: Pain au Chat ×15 | **DENISDENIS34223**: Ride-A-Pet Potion ×3 |
-| 12:00 | **Auds191102**: Panda (MFR) | **blake_shortie**: Kiwi (MFR) |
-| 12:00 | **bigmacburger_0**: Chihuahua (M) ×6 | **flears_brai**: Haetyphoon ×7, Fly-A-Pet Potion |
-| 12:00 | **bigmacburger_0**: Chihuahua (M) ×9 | **flears_brai**: Haetyphoon ×11 |
-| 12:00 | **LiamBlock8ir**: Crystal Egg ×15 | **bigstinkyfoot3**: Unicorn |
-| 12:00 | **Fahjiko_543017**: Undead Jousting Horse (FR) | **cofe2_rbx**: Werewolf (R) ×2 |
-| 12:00 | **vcti05**: Siamese Cat, Banana Hat | **Minita_Enanita0**: Siamese Cat (R) |
-| 12:00 | **radkiitty**: Quokka (NR) | **kumyky844**: Crystal Egg ×18 |
+| 12:10 | **alipolinax**: Shetland Pony Dark Brown ×4, Sneak Weasel ×4, Zombie Chick ×4, Cute-A-Cabra ×4, Humbug (N) | **naccwen**: Ride-A-Pet Potion |
+| 12:10 | **Inganta07**: Fly-A-Pet Potion | **lordbeam31**: Golden Penguin (FR) |
+| 12:10 | **Fiujdloslah875**: Ride-A-Pet Potion, Flower Wagon | **Sameterryy**: Christmas Future Egg ×2 |
+| 12:10 | **No_R3gretz**: Velocirooster (MFR), Velocirooster (M) ×11, Shadow Dragon (FR) | **myMain_neonhaetae**: Owl (MFR) |
+| 12:10 | **Stephanie58241**: Peppermint Penguin (FR), Mini Pig (R), Goose (FR), Cow (FR) ×2, Goose (R) ×2, Cow (R), Hot Doggo (R), Siamese Cat, Hot Doggo, Fly-A-Pet Potion, Ride-A-Pet Potion | **horusbo111**: Giraffe (FR) |
+| 12:10 | **Zzz_64671**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×3 | **sprivdella**: Albino Monkey (FR) |
+| 12:10 | **l1ka_m1**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **loiol1004**: Halloween Black Mummy Cat, Stitches (M), DJ Snooze (M), Ghostly Cat (N), Ghostly Cat, Slimingo, Kitty Bat, Lava Dragon |
+| 12:10 | **bolzani001111**: Haetyphoon ×16 | **Ameera_109**: Chocolate Chip Bat Dragon (FR) ×2 |
+| 12:10 | **bolzani001111**: Haetyphoon ×8 | **hipnotizwd**: Candicorn (NFR) |
+| 12:10 | **bolzani001111**: Haetyphoon ×7 | **Laurinha_cake**: Chocolate Chip Bat Dragon (FR) |
+| 12:10 | **MerceritL**: Douglas, Yellow Taxi Cab, Santa Copter | **Youalreadyknowme803**: Ride-A-Pet Potion |
+| 12:10 | **l1uvxiq**: Well, Actually Walrus Sticker | **LisaRuby2**: Cattuccino (N) |
+| 12:10 | **zpro_jumpeur**: Dango Penguins ×14 | **spojIfed**: Turtle (FR) |
+| 12:10 | **elliy5792**: Irish Water Spaniel (MFR), Golden Penguin (MFR), Fly-A-Pet Potion, Pink Cat Ear Headphones, Spring Bunny Feet | **Adrirblxx**: Sakura Spirit (MFR), Nessie (MFR) |
+| 12:10 | **realmp10007**: Cryptid (FR), Harp Seal (M), Tiny Wings, Ride-A-Pet Potion ×2 | **SwampMonster15**: African Wild Dog (FR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
