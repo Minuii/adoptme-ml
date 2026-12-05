@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 06:10 UTC by the scrape workflow._
+_Updated 2026-12-05 06:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 06:10 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 99,125 | 2026-12-05T06:10 |
+| elve | 25 | 99,149 | 2026-12-05T06:15 |
 
-## AMVGG completed trades: 110,786 total
+## AMVGG completed trades: 110,797 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 992 |
+| 2026-12-05 | 1,003 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 06:10 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:15 | **puchainela77**: Goldhorn, 2D Doggy | **ItzAina_JPN**: Alley Cat |
+| 06:15 | **Adopttrade670**: Cherub Chipmunk (R), Zodiac Minion Chick (R), Poodle (N), Mouse (N) | **AndresPatato**: Ride-A-Pet Potion |
+| 06:15 | **bab0chkaaa**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion | **ksu2012089**: Unicorn Horn |
+| 06:15 | **LieuweGeerte07**: Hooray ×9 | **puIs9r**: Ride-A-Pet Potion ×3 |
+| 06:15 | **sugaraxoltlover**: Ice Cream Hermit Crab, Husky, Binturong (N), Llama (R), Yeti (R), Ride-A-Pet Potion | **Spamforchristmas2**: Tasmanian Devil (MFR) |
+| 06:15 | **Mason04onlyMaddiePar**: Haetyphoon | **Lqnaaz**: Ride-A-Pet Potion ×5 |
+| 06:15 | **CloudAMs**: Crystal Egg ×18 | **iiFr0gs33**: Ride-A-Pet Potion |
+| 06:15 | **jayden190614**: Velocirooster | **luvvscupcakies**: Spring Bunny Hood |
+| 06:15 | **Satanistka007**: Gecko (N) | **charli_fan49**: Fly-A-Pet Potion |
+| 06:15 | **malinaaa489**: Giant Panda (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Duckling Box, Pancake Stack, Hooray Pink Mega Neon Paint | **L_person21**: Crow (FR) |
+| 06:15 | **loiol1004**: Halloween Evil Dachshund ×5, Halloween White Mummy Cat ×4, Marabou Stork, Dracula Fish (N), Dracula Fish ×2, Rock ×5 | **16y97**: Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 06:10 | **prorabik_krytou**: Arctic Dusk Dragon (MFR) | **Arizonauwu1450**: Turtle (FR), Candicorn (FR), Candicorn (R), Magic House Door, Double Stroller, Glamicorn Purse Pet, Llamalush Purse Pet, Gemstone Egg |
 | 06:10 | **Youbrokemesilently**: Kiwi Kiwi ×3 | **Koshechkina102**: Fly-A-Pet Potion |
 | 06:10 | **Kagem1_rbx**: Cabbit (FR), Harp Seal (MR), Bunny Swirl (MFR), Munchkin Cat, Owlbear, Fly-A-Pet Potion ×4 | **charli_fan49**: Chocolate Chip Bat Dragon (NFR) |
 | 06:10 | **mo2752401**: Mini Pig (R), Pain au Chat (N) | **albbays**: Mini Pig (FR) |
-| 06:10 | **Hiimassr**: Cattuccino ×18 | **Meho1234565**: Fly-A-Pet Potion |
-| 06:10 | **pinkytedslovie**: Mr. Whiskerpips (N), Mrs. Whiskerpips ×4 | **booluqx**: Ride-A-Pet Potion ×2 |
-| 06:10 | **08catman07**: Crocodile | **gfg545yhhgh56i**: Haetyphoon ×2, Brown Bear (FR) |
-| 06:10 | **Arsha_13**: Crystal Egg ×18 | **Terranese**: Ride-A-Pet Potion |
-| 06:10 | **24kk_Zayyy**: Ride-A-Pet Potion | **9Bunny6498**: Crystal Egg ×18 |
-| 06:10 | **S30u1x**: Chocolate Chip Bat Dragon (FR) | **human4691236**: Candicorn, Albino Monkey (FR), Ride-A-Pet Potion |
-| 06:10 | **xhappyxdayx**: Arctic Fox | **Masha231391**: Dragonfruit Fox ×4 |
-| 06:10 | **higuysitskobe**: Cryptid (FR), Unicorn Horn | **dedene123r32**: Shark Puppy (MFR) |
-| 06:10 | **RebornToPlayRoblox**: Arctic Fox | **nshsiaj_1345**: Ride-A-Pet Potion ×8 |
-| 06:10 | **Robleis_JAJA79**: Arctic Fox, Chihuahua | **Masha231391**: Chihuahua (MR) |
-| 06:10 | **sonik_xlp**: Dragonfruit Fox ×2 | **Masha231391**: Ride-A-Pet Potion ×4 |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
