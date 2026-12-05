@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 02:31 UTC by the scrape workflow._
+_Updated 2026-12-05 02:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 02:31 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 86,303 | 2026-12-05T02:30 |
+| elve | 25 | 87,162 | 2026-12-05T02:40 |
 
-## AMVGG completed trades: 110,197 total
+## AMVGG completed trades: 110,234 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 403 |
+| 2026-12-05 | 440 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 02:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:25 | **EGOATHENOOB**: Evil Chickatrice (N), Orangutan (N), Parakeet (N), Camel (N), Orca, Red Panda, Robot | **M4kCh3z**: Fly-A-Pet Potion |
-| 02:25 | **aeiiqxo**: Dalmatian (FR), Chocolate Chip Bat Dragon (FR) | **amvggtradingalt9**: Jellyfish (MFR) |
-| 02:25 | **Shebby7771**: Malaysian Tapir (N) | **Doggylovertucker**: Tree Decorating Animated Sticker |
-| 02:25 | **fenekitfixismymain**: Candyfloss Mega Neon Paint | **mylacecorset**: Ride-A-Pet Potion |
-| 02:25 | **LightningCheetah2451**: Ride-A-Pet Potion ×5 | **agemgfx5**: Copycat |
-| 02:25 | **edgarsroblox2013**: Haetyphoon, Ride-A-Pet Potion | **LightningCheetah2451**: Golden Lettuce ×3 |
-| 02:25 | **16y97**: Fly-A-Pet Potion | **itzPrimrose_playz**: Bauble Buddies, Bunny Swirl |
-| 02:25 | **JxsYBe**: Haetyphoon, Elf Bandana, Admin Abuse Egg ×2 | **XxalbertoxX353**: Haetyphoon |
-| 02:25 | **Z4Z4LORD**: Ride-A-Pet Potion | **v4mphiraaa**: Crystal Egg ×18 |
-| 02:25 | **femaIetoji**: Fly-A-Pet Potion, Count Slothula | **Robert_mila**: Pet Handler Pro Certificate |
-| 02:25 | **Whit3_Man52**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion | **flex0mp**: Tilcayo |
-| 02:25 | **eeliasxcx**: Pain au Chat ×4 | **sunnyxmistyfanlikeu**: Ride-A-Pet Potion |
-| 02:25 | **YourHealthy**: Polar Bear, Retired Egg ×5 | **hauntedhorrorz**: Brown Bear |
-| 02:25 | **Jean_20354**: Wild Boar | **kagurasgl0w**: Ride-A-Pet Potion |
-| 02:25 | **Mya_strawberryz**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×4 | **CheryRaindeerPlayzYT**: Strawberry Tortle |
+| 02:35 | **MoMtobias**: Rainbow Maker, Turtle (NFR) ×2, Mini Pig, 2022 Birthday Party Hat, Ice Cream Cone Hat, Spring Bunny Hood, Peppermint Penguin, Diamond King Penguin | **giozioll327**: Frost Dragon (FR) |
+| 02:35 | **NinjaRoblox_12345**: Safari Egg, Werewolf (MFR), Chocolate Chip Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR), Strawberry Shortcake Bat Dragon (R), Evil Unicorn (FR), Candy Cannon, Flying Broomstick, Blue Egg, Mini Pig (FR), Monkey King (FR), Shark Puppy (NR), Fairy Bat Dragon (FR) ×2, Ghost Vehicle, Egg Stroller | **amvggtradingalt9**: Shadow Dragon (NFR) |
+| 02:35 | **NaLuJoa2**: Baku, Golden Dragon ×2, Golden Unicorn ×2, Golden Griffin ×2 | **Nik6329c**: Ride-A-Pet Potion |
+| 02:35 | **Shebby7771**: Mighty Haetyphoon Animated Sticker, Fairy Bat Dragon Sticker, Soulfire Animated Sticker | **tepenlangto**: Ride-A-Pet Potion |
+| 02:35 | **mariarita2000**: Snow Owl | **Ariiscraxy**: Drake |
+| 02:35 | **Kipperlekangaroo**: Ride-A-Pet Potion, Fly-A-Pet Potion | **nyavisala**: Sushi Penguin, King Bee, Chimera, Squid |
+| 02:35 | **dududdhdjdhd**: 2022 Birthday Confetti Cannon, Pancake Stack, Goth Shoes, 2022 Birthday Party Horn | **Alex_oop82**: Cherry-On-Top |
+| 02:35 | **LightningCheetah2451**: Harp Seal | **sithusari346**: Unicorn |
+| 02:35 | **kendrito_garcia**: Happy Clam (MR), Unicorn (MFR), Spring Bunny Feet | **iiSimplyxSkyexx**: Mermicorn (NFR) |
+| 02:35 | **NafeezaClarissa**: Sea Skeleton Panda (N), Lunar Tiger (N), Stray Cat Dragon | **eun0095**: Bunny Plush |
+| 02:35 | **sailorguardain**: Giant Panda (MFR) | **goldenlovesyouu**: Balloon Unicorn (MFR), Hot Doggo (MFR), Field Mouse (MFR), Unicorn Horn |
+| 02:35 | **CME123TAHKA**: Purrowl ×11 | **Abvisse**: Ride-A-Pet Potion |
+| 02:35 | **SaiTheShogun**: Slimingo (NR), Ride-A-Pet Potion ×8 | **hqapui**: Pig (FR) |
+| 02:35 | **rBx_SnOWl**: Turkey (NR), Many Mackerel | **Justlilian7**: Tortoiseshell Guinea Pig, Fly-A-Pet Potion |
+| 02:35 | **seb_ihhh**: Ride-A-Pet Potion ×6 | **Justlilian7**: Frost Fury (FR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
