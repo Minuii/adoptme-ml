@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 19:55 UTC by the scrape workflow._
+_Updated 2026-12-05 20:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 19:55 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 151,156 | 2026-12-05T19:55 |
+| elve | 25 | 151,260 | 2026-12-05T20:01 |
 
-## AMVGG completed trades: 114,569 total
+## AMVGG completed trades: 114,612 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 4,775 |
+| 2026-12-05 | 4,818 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 19:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:55 | **CatNoirq11**: Pet Handler Pro Certificate, Fly-A-Pet Potion | **Filip_7784**: Shooting Star Board |
-| 19:55 | **ssosena**: Strawberry Hatchlings, Ride-A-Pet Potion ×5 | **cher_namagandaa**: Arctic Fox (NFR) |
-| 19:55 | **inyiuhf**: Peach Owl (NFR), Irish Elk (M), Cute-A-Cabra (MR), Mistletroll (M) | **sugarsaltacc2_0**: Strawberry Hatchlings |
-| 19:55 | **Tates1ush**: Giraffe (NFR), Giant Panda (NFR), Unicorn Horn, Turtle (NFR) | **The1AndOnlyClyde**: Parrot (NFR), Mini Pig (MFR), Border Collie (MFR), Alpaca (MFR), Rainbow Maker, Giraffe Hat, Giraffe Backpack |
-| 19:55 | **Ynxds**: Alpaca (R), Dragonfruit Fox, Dango Penguins, Count Slothula (N), Kiwi Kiwi | **RoseGold_101010**: Goose |
-| 19:55 | **irishazu_2014**: Ezo Flying Squirrel ×2 | **linksss12401**: Ride-A-Pet Potion |
-| 19:55 | **roblox_user_4753536563**: Fly-A-Pet Potion ×8 | **Tirxdv**: Strawberry Hatchlings |
-| 19:55 | **qwwertmjf**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×3 | **heartyouforeva**: Strawberry Hatchlings |
-| 19:55 | **hh666ww**: Ride-A-Pet Potion ×4, Spring Bunny Hood, Little Lamb (NR), Cattuccino (N), Cotton Candy Hat, Ezo Flying Squirrel | **Peach_flower108**: Strawberry Hatchlings |
-| 19:55 | **Hokky_q**: Fly-A-Pet Potion ×9 | **darina_2011m**: Candicorn (FR) |
-| 19:55 | **partechistes97**: Clover Cow (M) | **roblox_user_4753536563**: Ride-A-Pet Potion ×3 |
-| 19:55 | **medxlla**: Pet Handler Pro Certificate | **kokklol_666**: Ride-A-Pet Potion ×2 |
-| 19:55 | **parfaitsugarruwu**: Unicorn Horn | **polina_bombGirl**: Strawberry Hatchlings |
-| 19:55 | **GiraffeFTW**: Kitty Bat (MR) | **dazaiizz_7**: Bunny Swirl (M) |
-| 19:55 | **jsjakakakakak64**: 2021 Uplift Butterfly (N) | **FRIK_RR**: Ostrich (R) |
+| 20:00 | **pe4enka457942**: Strawberry Tortle (R), Frost Fury (FR), Moose Calf, Ride-A-Pet Potion | **tur_1max**: Fairy Bat Dragon (FR) |
+| 20:00 | **kayy0776**: Strawberry Hatchlings, Roadrunner (N) | **71bad**: Strawberry Hatchlings |
+| 20:00 | **Margoshesss**: Cupid Dragon (FR), Frost Fury (FR), Goldhorn (NR), Solaris (FR), S'mores Raccoon (N), Halloween Evil Dachshund (FR), Yule Log Dog, Chimera (N) | **Darlinginus3**: Cupid Dragon (NFR) |
+| 20:00 | **yusuprosito**: Flash Weasel | **fleetokyo**: Arctic Reindeer (FR) |
+| 20:00 | **mandasd34**: Count Slothula (R), Ghostly Cat | **Furryinreallaif**: Ride-A-Pet Potion |
+| 20:00 | **sports_Comet**: Strawberry Hatchlings | **Dragronfruitt_fox**: Clockwork Mouse (M) |
+| 20:00 | **kayy0776**: Flaming Fox (NR), Flaming Fox (N) | **7ckyy**: Strawberry Hatchlings |
+| 20:00 | **Bubblyy_Bugg**: Cow (R) | **cute_123hellyeah**: Strawberry Hatchlings ×2 |
+| 20:00 | **mms_119**: Crocodile (FR), Rainbow Dragon | **7ckyy**: Strawberry Hatchlings |
+| 20:00 | **iixdani784**: Hooray Pink Mega Neon Paint | **ZombifiedMarco**: Ride-A-Pet Potion |
+| 20:00 | **laura2miru**: Frost Phoenix (MFR), Red Squirrel (MR), Violet Butterfly (MR), Ride-A-Pet Potion ×5 | **ZombifiedMarco**: Field Mouse (MFR) |
+| 20:00 | **Olimp090**: Pet Handler Pro Certificate | **123amyt123**: Clockwork Mouse (M) ×2 |
+| 20:00 | **lacedribbns**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings ×2 | **Glitchy3125**: Strawberry Hatchlings (N) |
+| 20:00 | **Olimp090**: Ride-A-Pet Potion | **AHHA6281**: Clockwork Mouse (M) |
+| 20:00 | **alipolinax**: Emperor Shrimp, Moonpine (N), Sasquatch, Sneak Weasel (N), Subzero Scorpion, Winter Fawn ×3, Arctic Hare ×2, Bat | **RoseGold_101010**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
