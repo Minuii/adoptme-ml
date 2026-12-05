@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 10:40 UTC by the scrape workflow._
+_Updated 2026-12-05 10:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 10:40 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 114,750 | 2026-12-05T10:40 |
+| elve | 25 | 114,824 | 2026-12-05T10:46 |
 
-## AMVGG completed trades: 111,626 total
+## AMVGG completed trades: 111,646 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 1,832 |
+| 2026-12-05 | 1,852 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 10:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:40 | **kumyky844**: Crystal Egg ×18 | **MinnieLadyYT**: Ride-A-Pet Potion |
-| 10:40 | **Gamerzofia46**: Zodiac Minion Chick (N), Mrs. Whiskerpips (N), Frostbite Cub (R) | **c0ba4kin**: Fly-A-Pet Potion |
-| 10:40 | **stolengratitude**: Glormy Leo, Halloween White Skull Hat | **amogus_228q**: Jekyll Hydra Animated Sticker |
-| 10:40 | **RNG_mrOwO**: Strawberry Tortle, Flash Weasel, Dango Penguins ×2, Haetyphoon | **mariasnezinka**: Turtle (FR) |
-| 10:40 | **2nvkl**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 | **Caxarok_Milanka**: Arctic Fox (FR) |
-| 10:40 | **zianagirls**: Cherub Chipmunk (N) | **Mizumi_yiku**: Chickatrice |
-| 10:40 | **Cutesyelli6**: Ride-A-Pet Potion ×3, Aye Aye (MR) | **Klaysi_flayra**: Momma Moose (MR) |
-| 10:40 | **EnderliOff**: Zeopod (M) | **lemon55001**: Fly-A-Pet Potion |
-| 10:40 | **dogsier02**: Fly-A-Pet Potion ×6, Candicorn (FR), Frost Fury (FR) | **Paulinchen0409**: Cow (FR) |
-| 10:40 | **snowdrift18**: Chocolate Chip Bat Dragon (FR), Grim Dragon (FR), Tilcayo, Werewolf (FR), Jester Dragon (NFR), Crocodile (R), Rainbow Dragon (NFR), Frost Phoenix (NFR), Pupcicle (N), Dragonfruit Fox | **akzoad**: Crow (FR) |
-| 10:40 | **Biscvidi29**: Sakura Spirit (F) | **Dimaitsme9Nazar**: Ride-A-Pet Potion ×5 |
-| 10:40 | **Vxxtykorx**: Patchy Bear (M), Aye Aye (M), Muskrat (M) | **NastyRu2022**: Fly-A-Pet Potion |
-| 10:40 | **remysdairey**: Chocolate Dutch Guinea Pig | **jazmins_corner**: Chihuahua ×4 |
-| 10:40 | **MiLkas_20111**: Ride-A-Pet Potion ×4 | **loiol1004**: Ghostly Cat (M) |
-| 10:40 | **gigigiguhuhuh**: Frostbite Bear (R), Strawberry Tortle | **Pohler3**: Turtle (FR) |
+| 10:45 | **beasty_boi256**: Cerberus (MFR) | **cxbvnniz**: Chocolate Dutch Guinea Pig (MFR) |
+| 10:45 | **LIRPICKdragon2022**: Catte | **Sxnny_Kylie**: Candy Flare Mega Neon Paint |
+| 10:45 | **Wildflower_461**: Burger Bear (N) | **Navilolp**: Fly-A-Pet Potion |
+| 10:45 | **Navilolp**: Ride-A-Pet Potion | **Dygabdl**: Crystal Egg ×17 |
+| 10:45 | **milka_947536**: Cow (FR), Ice Cream Cone Hat | **radata_453**: Mini Pig (R) |
+| 10:45 | **bolzani001111**: Dragonfruit Fox ×5 | **kI_Iaxx**: Fly-A-Pet Potion ×5 |
+| 10:45 | **bolzani001111**: Dragonfruit Fox ×7 | **BlockJvBuilderKvRock**: Fly-A-Pet Potion ×7 |
+| 10:45 | **G4bituka**: Candicorn, Crocodile (R), Lion Cub (FR) | **Cowa_437**: Strawberry Shortcake Bat Dragon (FR) |
+| 10:45 | **bolzani001111**: Dango Penguins ×9 | **lovesoursweet**: Candicorn (FR) |
+| 10:45 | **azxpredxtorn**: Frostbite Bear (MFR) | **dloxasteq2**: Bush Elephant (MFR) |
+| 10:45 | **hdhvsjosh**: Ride-A-Pet Potion ×4 | **loiol1004**: Ghostly Cat (M) |
+| 10:45 | **0NekimNick0**: Fly-A-Pet Potion | **loiol1004**: Cherub Chipmunk (M), Irish Setter (M), Ruddy Duck (M) |
+| 10:45 | **0NekimNick0**: Fly-A-Pet Potion | **loiol1004**: Patchy Bear (M), Storm Condor (M) |
+| 10:45 | **Xxkhadijax0**: Pain au Chat ×10, Clementine Owl, Yellow Butterfly | **DENISDENIS34223**: Ride-A-Pet Potion ×3 |
+| 10:45 | **ataraksuu**: Kiwi Kiwi ×3, Pain au Chat ×2 | **melstroy67676767676**: Fly-A-Pet Potion, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
