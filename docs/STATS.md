@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 18:55 UTC by the scrape workflow._
+_Updated 2026-12-05 19:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 18:55 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 146,262 | 2026-12-05T18:55 |
+| elve | 25 | 146,376 | 2026-12-05T19:01 |
 
-## AMVGG completed trades: 114,076 total
+## AMVGG completed trades: 114,080 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 4,282 |
+| 2026-12-05 | 4,286 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,6 +39,10 @@ _Updated 2026-12-05 18:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 19:00 | **KiraChalaya**: Ring-Tailed Lemur (MFR) | **noaboa678**: Haetyphoon (N) ×2, Haetyphoon ×8 |
+| 19:00 | **sjionnsch**: Hot Doggo (R), Goose (R), Siamese Cat (FR), Tiny Wings, Bready Necklace, Aviator Hat, Arctic Fox | **peperonibltya**: Cryptid |
+| 19:00 | **Gabriele143love**: Vanilla Penguin (MFR), Sushi Penguin (MFR), Dragonfruit Fox (MFR), Great Pyrenees (MFR), Arctic Fox (FR), Clementine Owl (M) ×2 | **Siraj6118**: Cryptid (FR) |
+| 19:00 | **vTrxstxd3**: S'mores Raccoon (MR) | **summerdounut123**: Strawberry Hatchlings |
 | 18:55 | **Hellopeople1923k**: Cow (MFR), Elf Hat | **remona223**: Balloon Unicorn (FR), Unicorn Horn ×2 |
 | 18:55 | **niivce**: Candicorn (R) | **USER261022**: Strawberry Hatchlings |
 | 18:55 | **irlaugust13**: Strawberry Hatchlings (FR), Santa Hat, Elf Hat | **mistfulmemorie**: Strawberry Tortle ×2 |
@@ -50,10 +54,6 @@ _Updated 2026-12-05 18:55 UTC by the scrape workflow._
 | 18:55 | **parmiv**: Turtle (MFR) | **COOK_hani**: Chocolate Chip Bat Dragon (FR) |
 | 18:55 | **gugus12446**: Candyfloss Chick (R) | **miha040211**: Strawberry Hatchlings, Ride-A-Pet Potion |
 | 18:55 | **kelixnz**: Albatross | **kittywera5465**: Retired Egg ×18 |
-| 18:55 | **Roxannaerica**: Seabed Creeper, Clementine Owl, Pink Betta Fish, Orca | **a1dennxq**: Ride-A-Pet Potion |
-| 18:55 | **Youmyrii**: Strawberry Hatchlings, Ride-A-Pet Potion | **arukcha_0**: Hare (N), Lamb (NR) |
-| 18:55 | **peqchsxftiee**: Dragonfruit Fox (N), Bunny Swirl (M), 2022 Birthday Party Horn, Fly-A-Pet Potion | **lastingkisses**: Peppermint Penguin |
-| 18:55 | **R0gue_Cha0s165**: Alpaca (FR) ×2, Mini Pig (R), Pig (F), Ride-A-Pet Potion | **Opsequl**: Alpaca (NFR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
