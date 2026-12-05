@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 06:31 UTC by the scrape workflow._
+_Updated 2026-12-05 06:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 06:31 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 99,929 | 2026-12-05T06:30 |
+| elve | 25 | 100,585 | 2026-12-05T06:40 |
 
-## AMVGG completed trades: 110,817 total
+## AMVGG completed trades: 110,853 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 1,023 |
+| 2026-12-05 | 1,059 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 06:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:30 | **wyqudwhjahwd**: Crystal Egg ×5 | **LieuweGeerte07**: Hooray |
-| 06:30 | **Notmyaccount2803**: Celebrity Mansion, Mighty Haetyphoon Animated Sticker | **mo2752401**: Millionaire Mansion |
-| 06:30 | **Inganta07**: Fly-A-Pet Potion ×2 | **haerin_1024**: Jester Dragon |
-| 06:30 | **xqczvhe3rts**: Flaming Fox (MFR) | **addmymain62**: Panda (MFR), Moon Rabbit (MFR), Shooting Star Board |
-| 06:30 | **magetearsx**: Rain Cloud Hat, Tiny Wings | **GABYPLAZES**: Harp Seal (MFR) |
-| 06:30 | **okt_24102011**: Paint Sealer ×7 | **c_ischeese**: Pangolin ×9 |
-| 06:30 | **Erickztt16**: Owlbear (NR) | **XxAcie_ArtistxX**: Copycat (NR) |
-| 06:30 | **Slim3_Inf3rno583**: Frost Dragon (FR), Owl (FR) | **sen_goku123**: Strawberry Shortcake Bat Dragon (FR) ×4, Chocolate Chip Bat Dragon (FR) ×8, Chocolate Chip Bat Dragon (R) |
-| 06:30 | **ByteU2Crimson3**: Goose (NR) | **PixiePawsTrade**: Haetyphoon ×16 |
-| 06:30 | **jjjerrke12**: Turtle (MFR), Evil Unicorn (FR), Dango Penguins (M), Frostbite Cub (MFR), Strawberry Penguin (R), Chocolate Dutch Guinea Pig (N), Copycat (R), Christmas Pudding Pup, Naga Dragon (NFR), Frost Fury, Glyptodon (NFR), Halloween Black Axe Guitar Accessory, Husky, French Bulldog (FR), Banana Hat | **vctester1231**: Strawberry Tortle (MFR) |
-| 06:30 | **Ashdorae**: Crystal Egg ×18 | **daz1shi**: Ride-A-Pet Potion |
-| 06:30 | **holliberi2003**: Fly-A-Pet Potion | **Roblox_IsLife77**: Elf Hat |
-| 06:30 | **grijfe8r**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **n0thingthatsall**: Christmas Pudding Pup |
-| 06:30 | **spl1tzgaming002**: Dragonfruit Fox ×17 | **meowieboogie**: Cow (FR) |
-| 06:25 | **Shade2560**: Border Collie (FR), Arctic Dusk Dragon (FR), S'mores Raccoon (NFR), Polar Bear (FR), Red Dutch Guinea Pig (R), Vanilla Penguin, Bunny Swirl, Ride-A-Pet Potion ×2, Snow Cone Stand, Hotdog Stand, Pro Ghost Blaster, Pumpkin Stroller, Chick Backpack, Candy Cane Wings | **klee_qi**: Strawberry Shortcake Bat Dragon (FR) |
+| 06:40 | **addmeon_mymain**: Flamingo (R), Bush Elephant, Fly-A-Pet Potion | **josuebogarr**: Goose (FR) |
+| 06:40 | **lilianorre**: Ride-A-Pet Potion | **Aghsgehsn**: 2022 Birthday 5 Badge |
+| 06:40 | **eeliasxcx**: Chihuahua ×4 | **Paifrennnn**: Ride-A-Pet Potion |
+| 06:40 | **jokerako28**: Siamese Cat (FR), Midnight Dragon (R) | **cazzy123abc**: Snowball Pug (MFR), Santa Hat, Ice Cream Cone Hat, Pig |
+| 06:40 | **Wansabana**: Dragonfruit Fox ×18 | **AsianIceCold**: Chocolate Chip Bat Dragon (FR) |
+| 06:40 | **Lapiseroch2**: Kookaburra (MFR), Silly Duck (MFR), White Sand Dollar (MFR) | **olddeathcore**: Copycat (MFR) |
+| 06:40 | **rasediva**: Pet Handler Pro Certificate ×4, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×11 | **piripitiflautica2309**: Turtle (FR) |
+| 06:40 | **flower_1851**: Werewolf | **NoobToNorthernLands**: Fly-A-Pet Potion ×9 |
+| 06:40 | **Haipookie26**: Shadow Rider, Cocoadile (NR) | **hellokids6pp**: Ride-A-Pet Potion |
+| 06:40 | **Uliana000334**: Pancake Stack ×11 | **winis3003**: Cherry-On-Top |
+| 06:40 | **CLKN0808**: Siamese Cat (R), Elephant (FR), Ride-A-Pet Potion, Ladybug (N) | **SyndromGG**: Mini Pig |
+| 06:40 | **bakedpotatochiips**: Waffle Wyrm (M) | **lxHatsunexl**: Hooray Pink Mega Neon Paint, Candy Flare Mega Neon Paint |
+| 06:40 | **lxHatsunexl**: Crimson Heatwave Mega Neon Paint, Hooray Pink Mega Neon Paint | **Dashweflyyy**: Wooly Rhino, Pupcake |
+| 06:40 | **olddeathcore**: Toy Monkey (MFR), Spinosaurus (MR), Black Widow (MFR), T-Rex (MFR), Black Panther (MFR), Tuxedo Cat (MR), Ghost Dog (MFR), Orange Butterfly (MFR), Cuddly Candle (MFR), Burger Boots | **addmymain62**: Ring-Tailed Lemur (MFR), Red Dutch Guinea Pig (MFR), Sushi Penguin (MFR) |
+| 06:40 | **raccoonybaloony**: Crystal Egg ×17 | **VLADkAURAINDOV**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
