@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 17:25 UTC by the scrape workflow._
+_Updated 2026-12-05 17:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 17:25 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 139,919 | 2026-12-05T17:24 |
+| elve | 25 | 139,957 | 2026-12-05T17:30 |
 
-## AMVGG completed trades: 113,587 total
+## AMVGG completed trades: 113,594 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 3,793 |
+| 2026-12-05 | 3,800 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,6 +39,13 @@ _Updated 2026-12-05 17:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 17:30 | **Artem_21a2**: Cabbit (FR), Pig (NFR), Elephant (R), Arctic Fox (FR), Midnight Dragon (FR), Silverback Gorilla (R), Caelum Cervi (R), Nessie (R), Phantom Dragon, Dragonfruit Fox (FR), Happy Duckling (R), Cryptid (FR), Kangaroo (FR), Flamingo, Spring Bunny Hood, Ride-A-Pet Potion | **Siraj6118**: Frost Dragon (FR) |
+| 17:30 | **wirlieben_KIWIS**: Cryptid (FR), Rainbow Maker, African Painted Dog Sticker | **H0LLYSHAUL**: Balloon Unicorn (FR) |
+| 17:30 | **q1ww7xzx**: Mini Pig (MFR), Ice Cream Cone Hat, Pancake Stack | **Msmsmsmsjmsmsm8**: Moose Calf (MFR), Rainbow Maker, Cherry-On-Top, Cow (MFR), 2022 Birthday Cupcake Shoes, Chocolate Dutch Guinea Pig (N) |
+| 17:30 | **LeapingTheSun**: Cryptid (FR), Cow (FR), Copycat | **corgicat122**: Crow (FR) |
+| 17:30 | **Meiilia5**: Kangaroo (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×4, Rice Cake Rabbit, Eggnog Hare, White Choccybunny, Mochi Meow | **Seyrina24**: Turtle (FR) |
+| 17:30 | **olkzya**: Lion (FR), Dragonfruit Fox | **AtselFTF**: Rain Cloud Hat |
+| 17:30 | **rodernodiamond**: Frost Dragon (FR), Dalmatian (R), Border Collie, Ride-A-Pet Potion ×2 | **wherearewenow5**: Crow (NFR) |
 | 17:25 | **BlockJvBuilderKvRock**: Turtle (FR) ×4, Crocodile, Catte (N), Spring Bunny Feet | **pepapepa333**: Blazing Lion (FR) |
 | 17:25 | **4NTR1X**: Blazing Lion (FR), Chihuahua, Fairytale Egg ×2, Bat Dragon Sticker | **looperhole2**: Cryptid (FR) |
 | 17:25 | **horusbo111**: Alpaca (FR) | **XxlambadguyxX**: Cabbit (FR) |
@@ -47,13 +54,6 @@ _Updated 2026-12-05 17:25 UTC by the scrape workflow._
 | 17:25 | **james342121**: Partridge (MFR) | **jes_mejesie1**: Puptune (MFR), Clover Cow (NFR) |
 | 17:25 | **jayden_5757xx**: Matcha Cat | **10_10fing**: Strawberry Shortcake Bat Dragon Backpack |
 | 17:25 | **grijfe8r**: Dragonfruit Fox ×4 | **0MoonlitXMeadow0**: Ride-A-Pet Potion ×7 |
-| 17:25 | **10_10fing**: Ballet Swan (R), Matcha Cat, Red Dutch Guinea Pig, Koala (MFR), Chipmunk (MR), Love Bird (MR), Chicken (R), Mrs. Whiskerpips (M), Winged Horse (NR), Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **J3LLY4H0LDer**: Latte Kitsune (MFR) |
-| 17:25 | **rawr_123459**: Munchkin Cat (R) | **unirkx**: Copycat ×2 |
-| 17:25 | **Fallingblossomzz8**: Jumping Spider (M), Tarantula (M) | **sugarsaltacc2_0**: Pet Handler Pro Certificate |
-| 17:25 | **d3d3d89**: Alicorn (R), Alicorn, Maneki-Neko | **R4kert**: Ride-A-Pet Potion |
-| 17:25 | **cannotaffordme**: Ride-A-Pet Potion, Grim Dragon (R) | **SxgarDaizy**: Quad Stroller, Heart Stroller, GoKart |
-| 17:25 | **cannotaffordme**: Haetae (FR) | **claire78234**: Candicorn (MFR) |
-| 17:20 | **lovenewjeans98**: Owlbear (NFR), Shrew (NR), Shark Puppy (R), Cow, Candicorn, Caterpillar, Chocolate Dutch Guinea Pig, Spring Bunny Feet | **maxioro_135**: Peppermint Penguin (NFR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
