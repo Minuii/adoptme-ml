@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 12:45 UTC by the scrape workflow._
+_Updated 2026-12-05 12:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 12:45 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 122,182 | 2026-12-05T12:45 |
+| elve | 25 | 123,066 | 2026-12-05T12:55 |
 
-## AMVGG completed trades: 112,173 total
+## AMVGG completed trades: 112,216 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 2,379 |
+| 2026-12-05 | 2,422 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 12:45 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:45 | **itssuu_k**: Sushi Penguin (MFR) | **cookie_worId1**: Fallow Deer (NR), Red Dutch Guinea Pig |
-| 12:45 | **proestmuneeb853**: Dragonfruit Fox ×17 | **mk1qez**: Halo |
-| 12:45 | **aabeeyg**: Kappakid (M), Flower Power Duckling (MR) | **varmitrof**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
-| 12:45 | **Paparpizza6**: Sheeeeep (R) | **Wockillzzz2**: Fly-A-Pet Potion ×3 |
-| 12:45 | **proestmuneeb853**: Dragonfruit Fox ×11 | **Elmasinsano_392**: 2022 Birthday Cake |
-| 12:45 | **proestmuneeb853**: Dragonfruit Fox ×14 | **mk1qez**: Angel Wings |
-| 12:45 | **Monarchwyaate**: Hedgehog (FR), Chocolate Chip Bat Dragon (FR), Chocolate Chip Bat Dragon (R), Peppermint Penguin (R), Diamond Butterfly (FR), Jousting Horse (MFR), Munchkin Cat (FR), Halo ×2, Cherry-On-Top, Unicorn Horn ×2, 2022 Birthday Party Hat, 2022 Birthday Confetti Cannon | **L17LYR0S3**: Alpaca (MFR) |
-| 12:45 | **Elina54226**: Goat (MFR), Arctic Reindeer (FR) | **toypokemo8**: Crow (FR) |
-| 12:45 | **SkaterPlayzQueen2016**: Haetae (NFR), Honey Badger (MFR), Siamese Cat, Werewolf (R), Jester Dragon (NR), Candicorn, Jekyll Hydra Animated Sticker | **yuyu_tik**: Shadow Dragon (FR) |
-| 12:45 | **beaaarr2**: Cow (FR), Fly-A-Pet Potion | **affecting**: Hot Doggo (FR) |
-| 12:45 | **KIVALI_006**: Pupcicle (N) | **Lxdyxx**: Ride-A-Pet Potion ×2 |
-| 12:45 | **4qvssz**: Christmas Pudding Pup (MFR), Pretty Pony (MFR) | **Jwadd32**: Pink Cat (MFR) |
-| 12:45 | **kayaZaniewska**: Jellyfish (MFR), French Bulldog (MFR) | **sirtimmy1234**: Lion (MFR) |
-| 12:45 | **Gglecyl0**: Ride-A-Pet Potion ×5 | **lkmsdfw**: Unicorn (NFR) |
-| 12:45 | **charlenebeij**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **lkmsdfw**: Unicorn (NFR) |
+| 12:55 | **3anyda_xd**: Ride-A-Pet Potion ×6 | **XSad_CharaX**: Fly-A-Pet Potion ×3 |
+| 12:55 | **Rose1616160**: Border Collie, Ride-A-Pet Potion | **bisogoj**: Frostbite Bear |
+| 12:55 | **MeatDoners**: Shadow Dragon (NFR) | **Fox2Fi**: Balloon Unicorn (FR), Unicorn Horn ×3, 2022 Birthday Party Horn, Pig (R), Goth Shoes, Fly-A-Pet Potion ×6, Cabbit (R), Hyena (FR), Frost Dragon (FR) ×3 |
+| 12:55 | **alipolinax**: Bunny ×4, Jumpscare ×3, Monkey ×4, Red Cardinal ×4, Stegosaurus ×2, Velociraptor (N) | **the3reveng**: Ride-A-Pet Potion |
+| 12:55 | **hi8186571**: Mochi Meow ×5 | **2008_Milou2**: Ride-A-Pet Potion |
+| 12:55 | **amaekii**: Giraffe (FR), Cryptid (FR), Border Collie (MFR), Goose (FR) ×2, Platypus (NFR), Burger Bear (M) | **akzoad**: Giraffe (NFR) |
+| 12:55 | **ICanT_SE33**: Flash Weasel | **uak_o**: Field Mouse |
+| 12:55 | **summerdounut123**: Snow Owl (FR), Nautilus (R), Dango Penguins | **AgaT_Wayy**: Ride-A-Pet Potion ×4 |
+| 12:55 | **luvyerh**: Pig, Ride-A-Pet Potion ×2 | **dulko69670000**: Pig (FR) |
+| 12:55 | **Nickym_2012**: Turtle, Rain Cloud Hat, Golden Jaguar (MFR), Onza (N) | **x01pm**: Turtle (NFR) |
+| 12:55 | **Luggy_mayro00**: Ermine (N), Bat (N) | **EmiliOnlyMyy**: Ride-A-Pet Potion |
+| 12:55 | **PrisonLifePro106**: Turtle (FR) | **SOFIA_HAN7**: Fairy Bat Dragon (FR) |
+| 12:55 | **1Lesorub0**: Orca (N), Three Blind Mice, Fly-A-Pet Potion | **Nora_56881**: Llama (R) |
+| 12:55 | **asi_kurdin2010**: Fallow Deer (MFR), Peppermint Penguin, Siamese Cat (FR), Ride-A-Pet Potion ×10, Spring Bunny Feet, Frostclaw (N), Otter (FR), Christmas Pudding House | **ETM_TOPG**: Crow (FR) |
+| 12:55 | **0Neizvestnost0**: Ride-A-Pet Potion ×18 | **Hirohitoh3**: Pain au Chat (M), Pterodactyl (MF) ×2, Hydra (MFR), Purrowl (N) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
