@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 01:25 UTC by the scrape workflow._
+_Updated 2026-12-05 01:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 01:25 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 82,825 | 2026-12-05T01:24 |
+| elve | 25 | 82,893 | 2026-12-05T01:30 |
 
-## AMVGG completed trades: 110,050 total
+## AMVGG completed trades: 110,066 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 256 |
+| 2026-12-05 | 272 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 01:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:25 | **Auds191102**: Border Collie (MFR) | **mybunipaws**: Unicorn Horn, Angel Wings, Glormy Hound (MFR), Llama (MFR), Cheetah (MFR) |
-| 01:25 | **donnotinteract**: Tree Kangaroo (NR) | **Oldmantinkletoes**: Arctic Fox (R) |
-| 01:25 | **XxwizzizxX**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion, Unicorn | **PIasticTree**: Diamond Hamster (NFR) |
-| 01:25 | **Sksisisisiskskjssja**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×3 | **higuysitskobe**: Candicorn (FR) |
-| 01:25 | **nas2007thebest**: Toasty Red Panda (N), Nautilus | **Alinxq0**: Fly-A-Pet Potion |
-| 01:25 | **tokki0000**: Flamingo (FR) | **sugarchxrryy**: Ring-Tailed Lemur (NFR) |
-| 01:25 | **ihaveahusxandx**: Mighty Haetyphoon Animated Sticker | **Inv_Soooya**: Tree Decorating Animated Sticker |
-| 01:25 | **Caveneural5982**: Shark Puppy (NR) | **Animedefense152**: Strawberry Shortcake Bat Dragon (FR) |
-| 01:25 | **Animedefense152**: Cow (FR), Ride-A-Pet Potion | **Imcute10088**: Strawberry Shortcake Bat Dragon (FR) |
-| 01:25 | **Sksisisisiskskjssja**: Purrowl (NR), Koala (FR) | **XzMonolds**: Fly-A-Pet Potion |
-| 01:25 | **stella_1bym**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Lira_1354**: Chihuahua (N) ×2 |
-| 01:25 | **chxlsy17**: Ride-A-Pet Potion, Pro Ghost Blaster, Bolt (M) | **XzMonolds**: Pet Handler Pro Certificate |
-| 01:25 | **candelina299**: Peahen, Snowman, Diamond Griffin | **agemgfx5**: Ride-A-Pet Potion |
-| 01:25 | **lollipopleah7861**: Ride-A-Pet Potion | **Sasuke01919199**: Orange Butterfly |
-| 01:25 | **Sksisisisiskskjssja**: Merhorse (NFR), Angus Bull (R) | **XzMonolds**: Fly-A-Pet Potion |
+| 01:30 | **LightningCheetah2451**: Chihuahua, Pro Ghost Blaster | **xUnknown789**: Boohoo (N) |
+| 01:30 | **siesie09_x**: Candicorn (R), Munchkin Cat, Dango Penguins, Elf Hat | **lkmsdfw**: Cabbit (FR) |
+| 01:30 | **NathanPlayz83**: Cryptid (FR), Glormy Leo (MFR) | **podotrain**: Munchkin Cat (MFR), Munchkin Cat (MR), Fly-A-Pet Potion ×2, Ice Cream Cone Hat, Ride-A-Pet Potion |
+| 01:30 | **xStrawberrieys**: Chocolate Dutch Guinea Pig (N) | **xdlennonYT123**: Pudding Cat (M) |
+| 01:30 | **LoidBolton**: German Shepherd (M) | **PlanetExpr3ss**: Winged Horse (MFR) |
+| 01:30 | **Sksisisisiskskjssja**: Bee (NR), Black Chow-Chow (R), Ground Sloth (N) | **XzMonolds**: Fly-A-Pet Potion |
+| 01:30 | **skib_ko14**: Chocolate Dutch Guinea Pig (NR), Christmas Pudding Pup (R), Pancake Stack, Bready Necklace, Tutu, Strawberry Shortcake Bow, Purple Heart Glasses | **muIadeptt**: Kangaroo (FR) |
+| 01:30 | **PrismaticRio**: Velocirooster (MFR), 2022 Birthday Party Hat | **ilovepanda026**: Cryptid (FR) |
+| 01:30 | **Shinoburose_2**: Turtle (R) | **SOFIA_HAN7**: Fallow Deer (NFR) |
+| 01:30 | **Caveneural5982**: Jellyfish (NFR) | **KitKat_435**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:30 | **puchainela77**: Diamond Hummingbird, Diamond Albatross (R), Diamond Albatross, Glacier Kitsune (R), Wooly Rhino, 2D Doggy | **wjredmind**: Albino Monkey (FR), Ride-A-Pet Potion ×2 |
+| 01:30 | **pvinkydoll**: Jellyfish (MFR) | **Hdisvrisbeidnsns**: Siamese Cat (MFR) |
+| 01:30 | **jeIIyouus**: African Wild Dog (FR) | **Xz_ToxicjDSparksDWar**: Cryptid (FR), Hot Doggo (R), Siamese Cat (FR) |
+| 01:30 | **seb_ihhh**: Ride-A-Pet Potion ×6 | **irusik_rbx0**: Frost Fury (FR) |
+| 01:30 | **Gileyna8**: Glormy Leo (FR) | **Kanna_san2014**: Cake Friend (NFR) |
 
 ## Elvebredd value changes: 64,039 since 2023-09-16
 
