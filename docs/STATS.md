@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 08:01 UTC by the scrape workflow._
+_Updated 2026-12-05 08:10 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 08:01 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 105,024 | 2026-12-05T08:01 |
+| elve | 25 | 105,866 | 2026-12-05T08:10 |
 
-## AMVGG completed trades: 111,062 total
+## AMVGG completed trades: 111,076 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 1,268 |
+| 2026-12-05 | 1,282 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:05 | **sswadi**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×11 | **Fernando_13146**: Grim Dragon (FR) |
+| 08:05 | **nskwlp0**: Crow (NFR) | **bunniscs**: Orchid Butterfly (NFR) |
+| 08:05 | **3anyda_xd**: Mermaid Mansion | **Nuanyyy28**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 08:05 | **jrlap53**: Ice Cube (N) ×2, Kakapo (N) | **ikabackflip**: Ride-A-Pet Potion |
+| 08:05 | **CodmYbc_Kyanma**: Deinonychus ×6, Sabertooth | **r0mmul4s**: Ride-A-Pet Potion |
+| 08:05 | **loiol1004**: English Sheepdog, Kelp Raider, Ox ×4, Gila Monster ×8, Red Cardinal ×4 | **ponsv2020**: Fly-A-Pet Potion |
+| 08:05 | **llanprolol1**: Balloon Unicorn (FR), Turtle (FR) | **Artem_21a2**: Owl (FR) |
+| 08:05 | **optzqas**: Candicorn (FR) | **dogsier02**: Fly-A-Pet Potion ×9 |
+| 08:05 | **Super_beliy**: Ride-A-Pet Potion ×5 | **whos_menad**: Chihuahua (M) |
+| 08:05 | **vanyapro3697**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **soda_rew5**: Silverback Gorilla (R) |
+| 08:05 | **leonbravlstars228**: Cabbit (NR), Cow (NFR), Unicorn Horn, Lion Cub | **Kartkiirus**: Balloon Unicorn (FR) |
+| 08:05 | **bolzani001111**: Strawberry Tortle ×14 | **cute_123hellyeah**: Owl (FR) |
+| 08:05 | **kawaiMiku11**: Griffin (R), Candy Corn Hat, Pomeranian, Corgi, Chanekeh | **goofyafs**: Ride-A-Pet Potion |
+| 08:05 | **01_xPhysic**: Dalmatian (R), Ride-A-Pet Potion ×3 | **TaisiyaMilashka**: Cow (FR), 2022 Birthday Cake |
 | 08:00 | **Justforamvgg_0**: Border Collie (R), Ride-A-Pet Potion, Spring Bunny Nose | **Caxarok_45641**: Haetyphoon ×3 |
-| 08:00 | **soniklox4**: Crow (FR), Ride-A-Pet Potion | **gamingwithfika2019**: African Wild Dog (FR) |
-| 08:00 | **ValentinoHilld**: Puffer Fish (MFR), Dodo (MFR), T-Rex (MFR), Panda (MFR), Yeti (MFR), White Amazon (MFR), Cuddly Candle (MFR), Pretty Pony (MFR), Super Saru (MFR), Influencer Gibbon (MFR), Princess Capuchin Monkey (MFR), Kitsune (MFR) | **smartes1230**: Silly Duck (MFR), Glacier Moth (MFR), Velocirooster (MFR), Ride-A-Pet Potion ×2 |
-| 08:00 | **KeNry_As2**: Strawberry Tortle (R), Fly-A-Pet Potion | **Janzirra**: Flamingo (FR) |
-| 08:00 | **1tz_Miki**: Glormy Dolphin (NR) | **faebnny**: Ruff, Halloween White Skull Hat, Fishbone Badge |
-| 08:00 | **G4sl1ghting**: Ghost (MFR) | **xXNarynaryXx**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 08:00 | **FouWait1**: Elephant (R), Sea Slug | **artemRSTARR12**: Turtle (FR) |
-| 08:00 | **DrendyRobLox**: Fly-A-Pet Potion | **porce1ainndollzx**: Pet Handler Pro Certificate |
-| 08:00 | **luvnxt**: Toaster Hat | **itIbIush**: Tiny Wings |
-| 08:00 | **logiecool2548**: Sloth (MFR) | **GOPNIK_05055**: Ride-A-Pet Potion ×5 |
-| 08:00 | **Krasotka1060**: Thunderfisher | **Katspookiebear67**: Admin Abuse Box ×14 |
-| 08:00 | **littyamelia**: Round Fallow Deer Sticker | **Katspookiebear67**: Retired Egg ×18 |
-| 08:00 | **Nixkuu**: Giraffe (FR), Black Panther (MFR), Pet Handler Pro Certificate | **sugar_lover61**: Lion Cub (MFR), Winged Tiger (NFR), Candicorn (NFR) ×2, Cow (R), Winged Tiger (FR), Undead Jousting Horse (FR), Diamond Butterfly (FR), Mini Pig (FR) |
-| 08:00 | **diss0c1at1on**: Spring Bunny Hood | **W1Ri3KI**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
-| 08:00 | **hii_itsari3**: Shadow Dragon (FR), Cryptid (FR), Turtle (NFR), Cow (FR), Peppermint Penguin (FR), Cabbit (FR), Kangaroo (R), Unicorn Horn ×2, Ice Cream Cone Hat | **Donnieninja13**: Cryptid (MFR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
