@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 14:01 UTC by the scrape workflow._
+_Updated 2026-12-05 14:10 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 14:01 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 126,674 | 2026-12-05T14:01 |
+| elve | 25 | 127,511 | 2026-12-05T14:10 |
 
-## AMVGG completed trades: 112,523 total
+## AMVGG completed trades: 112,545 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 2,729 |
+| 2026-12-05 | 2,751 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 14:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:00 | **danilxxx06_pop**: Chestnut Glyptodon (M), Forest Sprite (N), Grinmoire (N), Caramelgeist (N), Pinkypillar (N), Purrowl, Three Blind Mice, Ginger Cat, Little Lamb ×9 | **Secret_Secretov321**: Ride-A-Pet Potion |
-| 14:00 | **rkfkcldepjfdie**: Cow | **jokerako28**: Pig (FR) ×3 |
-| 14:00 | **MOhamedkmsll**: Sheeeeep (MFR), Fallow Deer (MFR), Alley Cat (MFR), Albino Monkey (FR) | **alimohamd00**: Owl (FR), Turtle (FR), Turtle (R) |
-| 14:00 | **leuanais**: Rain Cloud Hat, Border Collie (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Naya446678**: Hedgehog (FR) |
-| 14:00 | **Dimadyra00**: Bat Dragon (FR) ×2, Mini Pig (R), Cow (R) ×2, Turtle (FR), Elephant | **hanb3ki**: Balloon Unicorn (MFR), Arctic Fox (R) |
-| 14:00 | **BLACKGLITTERKITTY**: Balloon Unicorn (FR) ×3, Balloon Unicorn (R) ×2 | **Dimadyra00**: Bat Dragon (FR) |
-| 14:00 | **happyhaleigh707**: Fairy Bat Dragon (R), Ice Wolf (R) | **PrisonLifePro106**: Turtle (FR) |
-| 14:00 | **piano29th**: Sushi Penguin (NFR), Jousting Horse (NR) | **Katya_1922**: Werewolf (FR) |
-| 14:00 | **tresh_blin12**: Gummy Guana (N), Mummy Spider (N) ×2, Pomeranian, Golden Egg, Dire Wolf | **agemgfx5**: Ride-A-Pet Potion |
-| 14:00 | **Lida_UO**: Fallow Deer | **MonicaWazowski**: Ride-A-Pet Potion ×6, Butter Knife |
-| 14:00 | **itsme_claire000**: Gemstone Egg ×2 | **FrostyLife8382**: Ride-A-Pet Potion |
-| 14:00 | **AzamatR11**: Peppermint Penguin | **i_loveyouye**: Fly-A-Pet Potion ×17 |
-| 14:00 | **1Thebigbossboy**: Owl (FR), Balloon Unicorn (FR), Haetae (FR), African Wild Dog (FR), Cryptid (FR), Unicorn Horn, Happy Duckling (MFR), Flower Power Duckling (MFR), Rain Cloud Hat, Spring Bunny Hood | **Ob3sityPhobia**: Bat Dragon (FR) |
-| 14:00 | **CloudAMs**: Crystal Egg ×18 | **luvmi1w0k**: Ride-A-Pet Potion |
-| 14:00 | **zeejnaa**: Chocolate Dutch Guinea Pig (MFR), Blue Ringed Octopus (MFR), Ram (MFR) | **Iovefromeva**: Red Dutch Guinea Pig (MFR) |
+| 14:10 | **jauzyp**: Turtle (FR) ×2, Fairy Bat Dragon (FR), Kangaroo (R), Kitty Bat (MFR) | **gamermarius134**: Evil Unicorn (FR) |
+| 14:10 | **teA_cUpPs4**: Dragonfruit Fox (N), Albino Bat | **obvangelica**: Dragonfruit Fox (NR) |
+| 14:10 | **hellin_flames**: Fly-A-Pet Potion | **Ez50**: Shark (R), Butter Knife |
+| 14:10 | **LalayS2z**: Arctic Fox (R) | **Fanat_Doda20**: Ride-A-Pet Potion ×9 |
+| 14:10 | **dwnqy**: Vol. 2 Pets Plus Sticker Pack | **kh6rin**: Ride-A-Pet Potion |
+| 14:10 | **Saji_Ls**: Crystal Egg ×18 | **Tofifi_1214**: Ride-A-Pet Potion |
+| 14:10 | **Saji_Ls**: Unicorn | **kumyky844**: Crystal Egg ×16 |
+| 14:10 | **Saji_Ls**: Frostclaw, Mushroom Friend, Bubblegeist | **agemgfx5**: Ride-A-Pet Potion |
+| 14:10 | **fartwilly_4**: Ride-A-Pet Potion, Butter Knife | **Ez50**: Slime |
+| 14:10 | **you35o**: Chihuahua (MR) | **oqenlove**: Fly-A-Pet Potion ×4 |
+| 14:10 | **SuperMagicFaith**: Jacobin Pigeon (M), Mummy Spider (M), Glyptodon Ducky (M), Sheepdog Ducky (M), Cocoadile (N), 2026 Birthday Butterfly (N) | **helloiam_spongebob**: Ride-A-Pet Potion ×2 |
+| 14:10 | **ruk4_bl0od**: Black Chow-Chow (N) | **anika_plant**: Ride-A-Pet Potion ×2 |
+| 14:10 | **Kocta223**: Sprout Snail (N) | **anika_plant**: Ride-A-Pet Potion |
+| 14:10 | **URSET_ROM4IK997**: Ride-A-Pet Potion | **Paifrennnn**: Crystal Egg ×18 |
+| 14:10 | **liofe1**: King Penguin, Moon Rabbit, Pain au Chat | **LaymushkaUwU**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
