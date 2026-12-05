@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-05 16:10 UTC by the scrape workflow._
+_Updated 2026-12-05 16:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 39 | 2026-11-11T1036Z | 2026-12-05T0315Z |
-| amvgg | 100 | 2026-11-11T1036Z | 2026-12-05T1515Z |
+| amvgg | 101 | 2026-11-11T1036Z | 2026-12-05T1615Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 135,464 | 2026-12-05T16:10 |
+| elve | 25 | 135,502 | 2026-12-05T16:15 |
 
-## AMVGG completed trades: 113,201 total
+## AMVGG completed trades: 113,229 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 3,407 |
+| 2026-12-05 | 3,435 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 16:10 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:10 | **Lasagnalover391**: Irish Water Spaniel, Ride-A-Pet Potion | **Joey10_tt**: Golden Jaguar (M) |
-| 16:10 | **xulqupi**: Owl (NFR), Cow (FR), Elephant (FR), Border Collie | **prismat_e**: Balloon Unicorn (NFR) |
-| 16:10 | **sultan123idk**: Hedgehog (FR) | **Pau_006b**: Christmas Pudding Pup (MFR) |
-| 16:10 | **vwampirebitealt**: Ring-Tailed Lemur | **itzPrimrose_playz**: Dragonfruit Fox ×2 |
-| 16:10 | **savynaxdijbxj35**: Arctic Fox (R) | **Ixvee_amelia**: Bunny Swirl (M) |
-| 16:10 | **Bunnymelkday**: Goldenrod Flower | **ava13970**: Polar Bear, Pet Handler Pro Certificate, Fly-A-Pet Potion |
-| 16:10 | **cazzy123abc**: Strawberry Tortle (M) | **TheKindAndOnly**: Parrot (FR), Grim Dragon (R), Kangaroo (FR), Fly-A-Pet Potion ×7, Strawberry Tortle, Dragonfruit Fox ×6 |
-| 16:10 | **DrendyRobLox**: Stray Cat Dragon ×16 | **ilja_25**: Ride-A-Pet Potion ×2 |
-| 16:10 | **samir123445457**: Haetyphoon ×4 | **YourBirthdayCharm**: Kangaroo (FR) |
-| 16:10 | **Lori_frit**: Fly-A-Pet Potion ×3 | **xMoon_289**: Chihuahua (M) |
-| 16:05 | **aydachan200311**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Vvvb5ol**: Unicorn (NFR) |
-| 16:05 | **qwzyen**: Jekyll Hydra (FR), Ride-A-Pet Potion ×3 | **iratcowews**: Strawberry Shortcake Bat Dragon (FR) |
-| 16:05 | **horusbo111**: Alpaca (FR) | **divya_pro2011**: Cabbit (FR) |
-| 16:05 | **trusttake**: Bunny Swirl ×4, Fossa | **LIAXMLV**: Bunny Swirl (N) |
-| 16:05 | **TrvstedEmX**: Pain au Chat ×8 | **robloxlove0399**: Fly-A-Pet Potion |
+| 16:15 | **Z0mb1e_R1ot**: Spring Bunny Nose | **hejdjdjdjdjjsj0**: Dango Penguins (R) |
+| 16:15 | **hayleydgaf**: Peppermint Penguin (R), Happy Duckling (MR) | **veraveric300**: Strawberry Shortcake Bat Dragon (FR) |
+| 16:15 | **Nikash_g4**: Mermicorn Animated Sticker | **Aslie_17**: Ride-A-Pet Potion |
+| 16:15 | **dashe4kavbb**: Fly-A-Pet Potion ×17 | **Elena657492**: Cow |
+| 16:15 | **qkrbed**: Giraffe (FR) | **YTSpirit_beyond**: Balloon Unicorn (FR) ×2, 2022 Birthday Cake, Frost Fury (FR), Ride-A-Pet Potion ×2 |
+| 16:15 | **LittleGloryScarlett**: Jester Dragon (FR) | **conputeer**: Phoenix (NFR) |
+| 16:15 | **UnLego_Inocente**: Mini Schnauzer ×2, Puffer Fish (R), Bunny Swirl, Officer Gibbon (M) | **LIAXMLV**: Koi Carp (MFR) |
+| 16:15 | **disapp6ar**: Haetyphoon (MFR) | **Eddensss**: Skelicorn (M), Tealwood Monster (MR), Pet Handler Pro Certificate, Gingerbread Reindeer (MFR), Highland Cow (MFR), Bunny Swirl (MFR), Great Pyrenees (MFR), Frostclaw (MFR), Rose Dragon (N), Gingerbread Mouse (MR), Frost Fury (FR), Copycat, Clover Cow (MR) |
+| 16:15 | **bhiibhv**: Fly-A-Pet Potion ×2 | **darixww2**: Unicorn (NR) |
+| 16:15 | **M4r1_4nn**: Candicorn (FR) | **orio7555**: Frost Unicorn (FR) |
+| 16:15 | **Katya_1922**: Fly-A-Pet Potion ×2, Giant Anteater | **s_snoupyy**: Amami Rabbit (MR) |
+| 16:15 | **Ebonyaqt**: Strawberry Tortle (MFR) | **beatrizbianchi**: Cryptid (NFR) |
+| 16:15 | **cofe2_rbx**: Rock (NFR), Shadow Dragon Ducky (N), Kid Goat (M) | **Vikakelera**: Fly-A-Pet Potion ×2 |
+| 16:15 | **sarina**: Bee ×2, Dire Wolf (N), Ladybug (R), Pomeranian (R) | **phreccyPLAYS**: Unicorn |
+| 16:15 | **diss0c1at1on**: Pain au Chat ×4, Ginger Cat | **Maririna777**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
@@ -75,22 +75,22 @@ _Updated 2026-12-05 16:10 UTC by the scrape workflow._
 | 2026-12-05 03:10 | Strawberry Tortle | mega fly ride | 396 | 348 |
 | 2026-12-05 03:10 | Strawberry Tortle | neon fly ride | 97 | 85 |
 
-## AMVGG value changes: 8,716 since 2026-06-02
+## AMVGG value changes: 8,739 since 2026-06-02
 
 | When (UTC) | Item | Changes |
 |---|---|---|
-| 2026-12-05 15:14 | Arctic Dusk Dragon | Neon 0.105 → 0.1025, Mega 0.42 → 0.4 |
-| 2026-12-05 15:12 | Fallow Deer | Regular 0.0375 → 0.04, Neon 0.145 → 0.15, Mega 0.58 → 0.6 |
-| 2026-12-05 15:11 | Harp Seal | Regular 0.012 → 0.013 |
-| 2026-12-05 15:11 | Yule Log Dog | Regular 0.013 → 0.0125, Neon 0.0525 → 0.05, Mega 0.21 → 0.2 |
-| 2026-12-05 15:10 | Husky | Regular 0.015 → 0.014, Neon 0.06 → 0.0575, Mega 0.24 → 0.23 |
-| 2026-12-05 15:10 | Copycat | Regular 0.0375 → 0.039, Neon 0.14 → 0.145, Mega 0.56 → 0.58 |
-| 2026-12-05 15:09 | Christmas Pudding Pup Bait | Item 0.035 → 0.0325 |
-| 2026-12-05 15:09 | Christmas Pudding Pup | Regular 0.04 → 0.0375, Neon 0.13 → 0.1225, Mega 0.52 → 0.49 |
-| 2026-12-05 15:08 | Puffin | Regular 0.0335 → 0.0325, Neon 0.135 → 0.13, Mega 0.54 → 0.52 |
-| 2026-12-05 15:07 | Frost Unicorn | Regular 0.13 → 0.12, Neon 0.34 → 0.33, Mega 1.35 → 1.3 |
-| 2026-12-05 15:07 | Frostbite Bear | Regular 0.0975 → 0.0875, Neon 0.37 → 0.335, Mega 1.45 → 1.325 |
-| 2026-12-05 15:06 | Velocirooster | Regular 0.0375 → 0.0355, Neon 0.15 → 0.1425, Mega 0.6 → 0.57 |
-| 2026-12-05 15:04 | Dango Penguins | Regular 0.0175 → 0.016, Neon 0.07 → 0.065, Mega 0.28 → 0.26 |
-| 2026-12-05 15:04 | Dragonfruit Fox | Regular 0.0185 → 0.0175, Neon 0.075 → 0.07, Mega 0.3 → 0.28 |
-| 2026-12-05 15:03 | Strawberry Tortle | Regular 0.125 → 0.11, Neon 0.5 → 0.44, Mega 2 → 1.76 |
+| 2026-12-05 15:49 | Rainbow Maker | Item 0.425 → 0.43 |
+| 2026-12-05 15:49 | Tilcayo | Regular demand High → Medium, Neon demand High → Medium, Mega demand High → Medium |
+| 2026-12-05 15:48 | Tortoiseshell Guinea Pig | Regular 0.0725 → 0.0675, Neon 0.29 → 0.27, Mega 1.175 → 1.1 |
+| 2026-12-05 15:47 | Amethyst Penguin | Regular 0.66 → 0.64, Neon 2.675 → 2.6, Mega 10.9 → 10.6 |
+| 2026-12-05 15:44 | Haetyphoon | Regular 0.045 → 0.04, Neon 0.18 → 0.16, Mega 0.72 → 0.64 |
+| 2026-12-05 15:44 | Flash Weasel | Regular 0.04 → 0.036, Neon 0.16 → 0.145, Mega 0.64 → 0.58 |
+| 2026-12-05 15:43 | Siamese Cat | Mega 0.92 → 0.93 |
+| 2026-12-05 15:42 | Arctic Reindeer | Mega 1.975 → 1.95 |
+| 2026-12-05 15:41 | Dalmatian | Neon 1 → 0.975, Mega 3.8 → 3.75 |
+| 2026-12-05 15:40 | Hedgehog | Neon 1.35 → 1.325, Mega 5.075 → 5.025 |
+| 2026-12-05 15:37 | Catte | Regular 0.00925 → 0.009, Neon 0.0325 → 0.03, Mega 0.13 → 0.12 |
+| 2026-12-05 15:37 | Matcha Cat | Regular 0.046 → 0.045, Neon 0.185 → 0.18, Mega 0.74 → 0.72 |
+| 2026-12-05 15:35 | Candy Cane Snail | Regular 0.0065 → 0.00675, Neon 0.0165 → 0.0175, Mega 0.065 → 0.07 |
+| 2026-12-05 15:34 | Kiwi Kiwi | Regular 0.008 → 0.0075, Neon 0.025 → 0.0225, Mega 0.1 → 0.09 |
+| 2026-12-05 15:33 | Pupcicle | Regular 0.00675 → 0.0065, Neon 0.0175 → 0.015, Mega 0.07 → 0.06 |
