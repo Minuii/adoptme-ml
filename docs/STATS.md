@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 09:15 UTC by the scrape workflow._
+_Updated 2026-12-05 09:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 09:15 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 109,438 | 2026-12-05T09:15 |
+| elve | 25 | 110,272 | 2026-12-05T09:24 |
 
-## AMVGG completed trades: 111,326 total
+## AMVGG completed trades: 111,350 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 1,532 |
+| 2026-12-05 | 1,556 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 09:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:15 | **Wansabana**: Dragonfruit Fox ×18 | **j3hr5**: Chocolate Chip Bat Dragon (FR) |
-| 09:15 | **AidenbuildsBlox868**: Cow Calf (N), Frogspawn (NR) | **ventisnumb3r1fan**: Fly-A-Pet Potion |
-| 09:15 | **shinyyespeon**: Haetyphoon (MFR) | **Paipapaprapaa**: Copycat (MFR) |
-| 09:15 | **ponosebanu**: Strawberry Shortcake Bat Dragon (FR), Maneki-Neko (MFR) | **Kety222222222**: Arctic Reindeer (FR) |
-| 09:15 | **nastaxyilox**: Moonbeam Peacock (NFR), Lion Cub (NFR), White Skateboard, Black Scooter | **joindoekx**: Arctic Reindeer (FR), Goose (R) |
-| 09:15 | **MajikAlt2000**: Tilcayo, Polar Bear (N), Silly Duck (N), Fly-A-Pet Potion, Ride-A-Pet Potion ×5 | **mila_liasa2**: Arctic Reindeer (FR) |
-| 09:15 | **s0larzxxxx**: Werewolf, Velocirooster | **wjredmind**: Unicorn Horn |
-| 09:15 | **caroesel**: Tree Kangaroo (MFR) | **iccsk_y**: Dragonfruit Fox (M) |
-| 09:15 | **spl1tzgaming002**: Dragonfruit Fox ×13 | **mqzgurllz**: Turtle (FR) |
-| 09:15 | **NemoBemo2007**: Corn Doggo (MFR), Brown Springer Spaniel (MFR), Rain Cloud Hat, Shiver Wolf (MFR), Chipmunk (MR), Skunk (MFR), Seabed Creeper (M) | **lockefoo**: Haetyphoon (MFR) |
-| 09:15 | **Sssilivia**: Cow (R) | **spl1tzgaming002**: Dragonfruit Fox ×18 |
-| 09:15 | **TheGreenRedBull1508**: Bunny Swirl (R) | **kaow_1901**: Chihuahua (R) |
-| 09:15 | **margini_mini**: Fairy Bat Dragon (FR) | **PrisonLifePro106**: Kangaroo (FR), Hare, Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 09:15 | **Sofik_oc**: Amethyst Penguin (R) | **SA1NTG0RE**: Fairy Bat Dragon (FR), Cow (N) |
-| 09:15 | **mitsuri_w5**: Ride-A-Pet Potion | **urm4mx**: Cherub Chipmunk (M) |
+| 09:25 | **Xvillaxdkz**: Bat Dragon (FR), Happy Duckling (MFR) | **omlisage_amvgg**: Giraffe (FR), Parrot (NFR), Albino Monkey (FR), Crocodile (NFR), Mini Pig (FR), Goat (N) |
+| 09:25 | **Kety222222222**: Rainbow Maker, Jellyfish (FR), Munchkin Cat, Kitty Bat (MR) | **Kagem1_rbx**: Chocolate Chip Bat Dragon (NFR) |
+| 09:25 | **angelbvnnis**: Border Collie | **neshlio**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×7 |
+| 09:25 | **Robloxiana4o3q0j2e**: Candicorn | **HRIIIS616**: Shiver Wolf (M), Fly-A-Pet Potion, Ride-A-Pet Potion ×4 |
+| 09:25 | **TT_0qwerty45**: Velocirooster (MFR), Mini Pig (R), Haetyphoon ×3 | **prorabik_krytou**: Christmas Pudding Pup (MFR), Ram (MFR), Spring Bunny Hood, Werewolf (R), Spring Bunny Nose, Frostbite Bear, Pancake Stack, Bready Necklace |
+| 09:25 | **ew78omg**: Ride-A-Pet Potion ×5 | **FAEEETYP**: Copycat (R) |
+| 09:25 | **mambysx**: Ride-A-Pet Potion | **maryamcin**: Gumball Caterpillar (M) |
+| 09:25 | **fghbsdbjypsfjd**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **jauzyp**: Arctic Dusk Dragon (F) |
+| 09:20 | **JDJENBESN**: Crocodile (R) | **soni39729**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×9 |
+| 09:20 | **desfikks**: Chihuahua (N) | **sqqe45**: Ride-A-Pet Potion |
+| 09:20 | **TomatoKetchup1999**: Goose (NFR) | **r0mmul4s**: Cabbit (NFR), Ride-A-Pet Potion ×6, Dimension Drifter (R) |
+| 09:20 | **lippis_123**: Mule (N) | **NotSweatyOnion**: Haetyphoon |
+| 09:20 | **Lerixiss**: Hot Doggo (FR), Fly-A-Pet Potion ×2 | **Goose520178**: Mini Pig (FR) |
+| 09:20 | **GhostFusion70965**: Pain au Chat ×4 | **ventisnumb3r1fan**: Ride-A-Pet Potion |
+| 09:20 | **Yasaas13**: Ballet Swan (NFR), Ride-A-Pet Potion | **yanchik0067**: 2022 Birthday Cake |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
