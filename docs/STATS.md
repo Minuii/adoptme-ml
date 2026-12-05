@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 06:45 UTC by the scrape workflow._
+_Updated 2026-12-05 06:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 06:45 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 100,649 | 2026-12-05T06:45 |
+| elve | 25 | 101,489 | 2026-12-05T06:55 |
 
-## AMVGG completed trades: 110,870 total
+## AMVGG completed trades: 110,893 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 1,076 |
+| 2026-12-05 | 1,099 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 06:45 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:45 | **sarina**: Rosy Maple Moth (N) | **Z1NCHES**: Unicorn |
-| 06:45 | **Z1NCHES**: Seabed Creeper, White Choccybunny (N), Ms. Muffet (N) | **leesoyul11111111**: Ride-A-Pet Potion |
-| 06:45 | **CloudAMs**: Crystal Egg ×18 | **aryari_notfound**: Ride-A-Pet Potion |
-| 06:45 | **Y4N_D3V**: Unicorn Horn | **Noob12368f**: Toaster Hat, Spring Bunny Hood, Pancake Stack, Bready Necklace, Butter Knife |
-| 06:45 | **Emillysnowcat6**: Samoyed (N), Aviator Hat, Icey Aura, Pirate Hat | **mealuyli**: Cerberus (R) |
-| 06:45 | **cxar_25**: Mini Pig (FR) | **Aghsgehsn**: Turtle (FR), Elephant (F), Ride-A-Pet Potion |
-| 06:45 | **spl1tzgaming002**: Dragonfruit Fox ×13 | **the_gido9fan2**: Turtle (FR) |
-| 06:45 | **Jiiionloopj**: Brown Bear (MFR), Fly-A-Pet Potion | **Lingling111206**: Sugar Glider, German Shepherd (MFR), Chihuahua (MR) |
-| 06:45 | **rainthatxx**: Frost Unicorn (NFR), Pig (R) | **SoImSoda**: Flamingo (NFR) |
-| 06:45 | **lolcryabtit6767**: French Bulldog (MR), Koi Carp (MFR), Unicorn Backpack | **LIAXMLV**: Chocolate Dutch Guinea Pig (M) |
-| 06:45 | **odinthorra1**: Harp Seal, Pain au Chat | **iiAsquate**: Corn Doggo |
-| 06:45 | **Mainmaickovi**: Retired Egg ×18 | **Aesthetic_Mexico**: Chihuahua |
-| 06:45 | **dashe4kavbb**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×6 | **XxsoftkittiesXxALT**: Fairy Bat Dragon (FR) |
-| 06:45 | **morerias**: Werewolf (FR), Cerberus, Spring Bunny Nose, 2022 Birthday Confetti Drape, Chicken Hat, Ride-A-Pet Potion | **aiiquicid**: Copycat (N) |
-| 06:45 | **AsianIceCold**: Dragonfruit Fox | **danyypizza121**: Ride-A-Pet Potion ×2 |
+| 06:55 | **noob1962963**: Dragonfruit Fox (M) | **Tomatoxxxblizzard**: Unicorn Horn ×2 |
+| 06:55 | **derajsydjxjs**: Pain au Chat (MFR) | **Yakubiso**: Fly-A-Pet Potion ×5 |
+| 06:55 | **diss0c1at1on**: Orange Betta Fish ×3, Swordfish ×3, Corgi, Pomeranian, Robot ×2, Camel, Caramelgeist, Motorized Sofa, Purrowl ×2, Admin Abuse Egg ×3 | **lolo247243**: Ride-A-Pet Potion |
+| 06:55 | **FlyToTheSaturn**: Business Monkey, Bee, Ginger Cat (R), Koala, Orca, Black-Footed Ferret, Lunar White Tiger, Shiba Inu ×2, Salamander, Ghost Wolf, Emu | **TocaSummerplayz**: Fly-A-Pet Potion |
+| 06:55 | **zing9290**: Strawberry Shortcake Bat Dragon (FR), Pig (R), Panda (NFR), Snowball Pet (NFR), Snowball Pet (R), Snowball Pet | **Trixcaughtlackin**: Dalmatian (FR) |
+| 06:55 | **dababis35**: Winter 2024 Sticker Pack ×18 | **Shebby7771**: Ride-A-Pet Potion |
+| 06:55 | **iamnoonetobehere**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **karas_mihail**: Shark Puppy |
+| 06:55 | **Itz_CoffeeMochi**: Shark Puppy (R) | **Alexmaster0077**: Alley Cat (N) |
+| 06:55 | **chokitoxszw**: Sushi Penguin (M), Phantom Dragon (N), Puptune (MFR), Butter Knife | **isabella68078**: Dragonfruit Fox (MFR) |
+| 06:55 | **CloudAMs**: Crystal Egg ×18 | **Veraca2900**: Ride-A-Pet Potion |
+| 06:55 | **LieuweGeerte07**: Hooray ×6 | **stargxldani**: Ride-A-Pet Potion ×2 |
+| 06:55 | **bolzani001111**: Strawberry Tortle ×3, Haetyphoon | **Pupppy457**: Dalmatian (FR) |
+| 06:55 | **johnmenard78**: Crow (NFR), Fairy Bat Dragon (FR) | **12x4600**: Balloon Unicorn (FR) ×2 |
+| 06:55 | **dababis35**: Winter 2024 Sticker Pack ×18 | **Shebby7771**: Ride-A-Pet Potion |
+| 06:55 | **ifwcuteboyzz**: Alley Cat (MFR), Diamond Hamster (MFR), White Sand Dollar (MFR), Vanilla Penguin (MFR), Flamingo (FR), Owlbear (NR), Sakura Spirit, Pancake Stack | **usern0t_found03**: Balloon Unicorn (FR) |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
