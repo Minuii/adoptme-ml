@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 03:55 UTC by the scrape workflow._
+_Updated 2026-12-05 04:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 03:55 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 91,592 | 2026-12-05T03:55 |
+| elve | 25 | 91,661 | 2026-12-05T04:01 |
 
-## AMVGG completed trades: 110,438 total
+## AMVGG completed trades: 110,439 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 644 |
+| 2026-12-05 | 645 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,6 +39,7 @@ _Updated 2026-12-05 03:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:00 | **curemysorrowsq**: Panda (MR), Ride-A-Pet Potion, Fly-A-Pet Potion | **Floraheartzu**: Lion, Giant Anteater |
 | 03:55 | **jurenemarj**: Stray Cat Dragon ×8 | **Gamerqueen1255**: Ride-A-Pet Potion |
 | 03:55 | **Erickztt16**: Owlbear (NFR) | **Zephyren2k**: Copycat (NFR) |
 | 03:55 | **jakethenoob009**: Fly-A-Pet Potion ×6 | **GalaxyCat_X5**: Frostbite Bear |
@@ -53,7 +54,6 @@ _Updated 2026-12-05 03:55 UTC by the scrape workflow._
 | 03:55 | **tarrace_house**: Paint Sealer ×7 | **PennyNakahara**: Ride-A-Pet Potion |
 | 03:55 | **fewwral_sing**: Crimson Cape (M), Ghost Wolf (N) | **goaztis**: Ride-A-Pet Potion |
 | 03:55 | **wskdaks**: Turtle (FR), Dango Penguins (MFR), Ride-A-Pet Potion | **HUGONITEYT99999**: Arctic Fox (FR) ×2, Dragonfruit Fox (MFR), Fly-A-Pet Potion, Pet Handler Pro Certificate |
-| 03:55 | **vvqGphcQ01wDXV**: Dragonfruit Fox ×18 | **luxsdomain**: Fly-A-Pet Potion ×18 |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
