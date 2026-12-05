@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-05 14:10 UTC by the scrape workflow._
+_Updated 2026-12-05 14:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-05 14:10 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 76,218 | 2026-12-05T01:00 |
-| elve | 25 | 127,511 | 2026-12-05T14:10 |
+| elve | 25 | 127,539 | 2026-12-05T14:15 |
 
-## AMVGG completed trades: 112,545 total
+## AMVGG completed trades: 112,604 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-05 | 2,751 |
+| 2026-12-05 | 2,810 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
@@ -39,21 +39,21 @@ _Updated 2026-12-05 14:10 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:10 | **jauzyp**: Turtle (FR) ×2, Fairy Bat Dragon (FR), Kangaroo (R), Kitty Bat (MFR) | **gamermarius134**: Evil Unicorn (FR) |
-| 14:10 | **teA_cUpPs4**: Dragonfruit Fox (N), Albino Bat | **obvangelica**: Dragonfruit Fox (NR) |
-| 14:10 | **hellin_flames**: Fly-A-Pet Potion | **Ez50**: Shark (R), Butter Knife |
-| 14:10 | **LalayS2z**: Arctic Fox (R) | **Fanat_Doda20**: Ride-A-Pet Potion ×9 |
-| 14:10 | **dwnqy**: Vol. 2 Pets Plus Sticker Pack | **kh6rin**: Ride-A-Pet Potion |
-| 14:10 | **Saji_Ls**: Crystal Egg ×18 | **Tofifi_1214**: Ride-A-Pet Potion |
-| 14:10 | **Saji_Ls**: Unicorn | **kumyky844**: Crystal Egg ×16 |
-| 14:10 | **Saji_Ls**: Frostclaw, Mushroom Friend, Bubblegeist | **agemgfx5**: Ride-A-Pet Potion |
-| 14:10 | **fartwilly_4**: Ride-A-Pet Potion, Butter Knife | **Ez50**: Slime |
-| 14:10 | **you35o**: Chihuahua (MR) | **oqenlove**: Fly-A-Pet Potion ×4 |
-| 14:10 | **SuperMagicFaith**: Jacobin Pigeon (M), Mummy Spider (M), Glyptodon Ducky (M), Sheepdog Ducky (M), Cocoadile (N), 2026 Birthday Butterfly (N) | **helloiam_spongebob**: Ride-A-Pet Potion ×2 |
-| 14:10 | **ruk4_bl0od**: Black Chow-Chow (N) | **anika_plant**: Ride-A-Pet Potion ×2 |
-| 14:10 | **Kocta223**: Sprout Snail (N) | **anika_plant**: Ride-A-Pet Potion |
-| 14:10 | **URSET_ROM4IK997**: Ride-A-Pet Potion | **Paifrennnn**: Crystal Egg ×18 |
-| 14:10 | **liofe1**: King Penguin, Moon Rabbit, Pain au Chat | **LaymushkaUwU**: Ride-A-Pet Potion |
+| 14:15 | **klee_qi**: Strawberry Shortcake Bat Dragon (FR), Dragonfly (N) | **Ikefjiwcdncdiwjndwc**: Goose |
+| 14:15 | **nikolasitobbe**: Strawberry Tortle (MFR) ×3, Diamond Hummingbird (MFR), Black-Chested Pheasant (MFR), Mermicorn (MFR), Velocirooster (MR) | **beatsvic**: Haetae (MFR) |
+| 14:15 | **Account_for9acount**: Strawberry Tortle | **vlados_krash**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 |
+| 14:15 | **Zaraza_Kahtan1**: Gemstone Egg ×2, Ride-A-Pet Potion | **sonik_xlp**: Dragonfruit Fox |
+| 14:15 | **xfqiryxliightx**: White Amazon (MFR), Squid (MFR), King Penguin (MFR) | **shamarcoo13**: Harp Seal (MFR) |
+| 14:15 | **Icecrymmxm**: Diamond Hummingbird | **olddeathcore**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 14:15 | **HOCOKKU**: Ride-A-Pet Potion ×2, Yellow-Lipped Sea Krait (F) | **xdParad1se**: Kiwi Kiwi, Ms. Muffet (M), Kakapo (M), Black Widow, Huntsman Robin |
+| 14:15 | **s1m4kk**: Kiwi Kiwi, Glormy Crab, Choco Penguin | **meller_salltt**: Ride-A-Pet Potion |
+| 14:15 | **milasha_5557**: Irish Water Spaniel (NFR) | **bananage_07**: Gaelic Fae (MFR) |
+| 14:15 | **tamednleashed**: Crow (FR), Fly-A-Pet Potion ×2 | **realuseris_sh191125**: Lion Cub (NR), Candicorn (NFR), Mini Pig, Siamese Cat (FR), Rose Dragon (NFR), Toaster Hat |
+| 14:15 | **liofe1**: Narwhal ×2, Amami Rabbit, Nebula Snake, Unfortunate Eyelashes | **HOCOKKU**: Ride-A-Pet Potion |
+| 14:15 | **serafima271120**: Mighty Haetyphoon Animated Sticker, Koi Carp, Caramelgeist (N) | **gamingwithfika2019**: Ride-A-Pet Potion |
+| 14:15 | **narishiko**: Choco Penguin, Giant Black Scarab, Black Kite, Angus Calf, Waffle Wyrm, Pomeranian (N), Admin Abuse Egg ×4, Turtle Doves (N) | **morgen67svo**: Ride-A-Pet Potion |
+| 14:15 | **Felix912118**: Dalmatian (FR), Chocolate Chip Bat Dragon (FR), Mermicorn (FR), Ride-A-Pet Potion ×3 | **TomMarvoloRiddllee**: Cryptid (FR) |
+| 14:15 | **frx_kingdu13**: Cow (FR), Crocodile (R), Arctic Fox (FR), Fly-A-Pet Potion ×4 | **trade11759**: Rainbow Maker |
 
 ## Elvebredd value changes: 64,193 since 2023-09-16
 
