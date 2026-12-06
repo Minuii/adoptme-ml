@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 16:40 UTC by the scrape workflow._
+_Updated 2026-12-06 16:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 16:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 19,722 | 2026-12-06T16:40 |
-| elve | 26 | 158,527 | 2026-12-06T16:40 |
+| amvgg | 26 | 19,977 | 2026-12-06T16:45 |
+| elve | 26 | 158,608 | 2026-12-06T16:46 |
 
-## AMVGG completed trades: 121,025 total
+## AMVGG completed trades: 121,046 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 4,977 |
+| 2026-12-06 | 4,998 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 16:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:40 | **Koala_ql**: Fly-A-Pet Potion, Dragonfruit Fox (NFR), Micro Car, Purrowl | **HuskyRuslan**: Blue Ringed Octopus (MFR) |
-| 16:40 | **Exunoiq**: Candicorn (MR), Siamese Cat (MFR), Lion Cub (MFR), French Bulldog (M) | **Sssilivia**: Mini Pig (MFR) |
-| 16:40 | **Nellisxl**: Ride-A-Pet Potion, Cat (NR), Ms. Muffet (N), Thunderfisher (N) | **Unicornexplosion15**: Christmas Spirit (NFR) |
-| 16:40 | **Melthusian**: Pet Handler Pro Certificate, Strawberry Hatchlings (R), Ride-A-Pet Potion | **Cocoplayzyt012**: Werewolf |
-| 16:40 | **xissi111**: Siamese Cat (R) | **luvyerh**: Munchkin Cat (R), Hare, Munchkin Cat |
-| 16:40 | **purestfairy**: Clockwork Mouse (M) | **valentinaajuwu**: Ride-A-Pet Potion |
-| 16:40 | **ggppyurt77j**: Clockwork Mouse (M) | **valentinaajuwu**: Ride-A-Pet Potion |
-| 16:40 | **fluffybunny686809**: Chocolate Dutch Guinea Pig (NFR), Shrew | **Fataldave32**: Strawberry Hatchlings |
-| 16:40 | **katieplaysxyz**: Fly-A-Pet Potion | **ShakeRetired**: Ezo Flying Squirrel ×12 |
-| 16:40 | **loulabies**: Ride-A-Pet Potion, Fly-A-Pet Potion | **gag_gaag**: Frostbite Bear and Cub Animated Sticker, Pretty Please Snowball Sticker, Slothula Transformation Animated Sticker, Triple Stroller, Unfortunate Eyelashes, Slimingo Feather Teleporter |
-| 16:40 | **glbfutb**: Cow (MFR), Hot Doggo (FR), Hot Doggo (R), Sugar Glider (R), Kangaroo (FR), Kangaroo (R), Cow (FR) | **faikubjotch**: Cryptid (FR) ×2, Cryptid (R), Mermicorn (R), Candicorn (R) |
-| 16:40 | **CrazyAlt516**: Owlbear (MR), Turtle (NFR), Mini Pig (FR), Cow (FR) | **otonite7**: Owl (FR) |
-| 16:35 | **Alinxq0**: Siamese Cat (NFR) | **Traderieeeeeeeee1**: Angel Wings, Vampire Dragon (NR) |
-| 16:35 | **NayeonEatsBricksAlt**: Strawberry Shortcake Ducky | **AdoptMeIsTheBest8139**:  |
-| 16:35 | **cutesyyxharleyss**: Ride-A-Pet Potion, Fly-A-Pet Potion ×2 | **Petsimx991100**: Chihuahua (M) |
+| 16:45 | **Kocta223**: Ezo Flying Squirrel, Diamond Griffin ×2, Golden Griffin, Ancient Dragon ×2, Pandaguin Glooptodog (N), Ginger Cat ×2, Orangutan, Clumpty | **glam_his**: Ride-A-Pet Potion |
+| 16:45 | **snowdrift18**: Christmas Pudding Pup, Birthday Butterfly 2024 (MR), Boohoo (M), Rhino, Ram, Stygian Owl (MR), River Otter (M) | **drakeoffc_moimyzh**: Crocodile (FR) |
+| 16:45 | **nighttrvedsss**: Ride-A-Pet Potion ×2 | **wenny6775**: Ezo Flying Squirrel (NR) |
+| 16:45 | **millka11111111**: Royal Capuchin Monkey (R) | **D3RPYBLOK4LIFE**: Ride-A-Pet Potion |
+| 16:45 | **sofhi786**: Kitty Bat (MFR), Shark Puppy (R), Ride-A-Pet Potion ×8 | **drakeoffc_moimyzh**: Goose |
+| 16:45 | **Zeryjin**: Kangaroo (FR), Pig (FR), Ride-A-Pet Potion ×5 | **luvyerh**: Cow (FR) |
+| 16:45 | **yukie0906**: Corn Doggo | **ventas_sofi**: Fly-A-Pet Potion |
+| 16:45 | **xxXXLucky_LucyXXxx**: Clockwork Mouse (M) | **ms_kusa0**: Ride-A-Pet Potion |
+| 16:45 | **bubbleaxolot**: African Wild Dog (FR), Alley Cat (MFR), Tuxedo Cat (MR), Mule (MFR), Albino Bat (MFR), Arctic Fox (NR) | **bellaplaysadoptme_ew**: Lion Cub (MFR), Jellyfish (MFR), Irish Water Spaniel (NFR), Ride-A-Pet Potion ×3, Mule, Chocolate Dutch Guinea Pig, Highland Cow (NR) |
+| 16:45 | **XxKAM_DimochkaxXx**: Strawberry Shortcake Bat Dragon (FR) ×2, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6 | **cutexqimike**: Evil Unicorn (FR) |
+| 16:45 | **sssssalll1**: Strawberry Hatchlings | **Ixl0stxmy_acc0unt**: Werewolf (FR) |
+| 16:45 | **Pipkaaaa7**: Clockwork Mouse (M) | **agavniiiiu**: Ride-A-Pet Potion |
+| 16:45 | **EricCasper**: Puffer Fish (NR), Halloween White Mummy Cat (NR), Leprechaun Hat, Ice Cream Heels, Black-Chested Pheasant | **Lda280**: Werewolf (FR) |
+| 16:45 | **sona_8t**: Clockwork Mouse (M) | **valentinaajuwu**: Ride-A-Pet Potion |
+| 16:45 | **Lisa2009frw**: Werewolf (R), Tan Chow-Chow (M) | **Katya_1922**: Ballet Swan (NFR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
