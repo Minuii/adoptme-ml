@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 19:11 UTC by the scrape workflow._
+_Updated 2026-12-06 19:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 19:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 27,081 | 2026-12-06T19:11 |
-| elve | 26 | 169,012 | 2026-12-06T19:10 |
+| amvgg | 26 | 27,331 | 2026-12-06T19:15 |
+| elve | 26 | 169,053 | 2026-12-06T19:15 |
 
-## AMVGG completed trades: 122,112 total
+## AMVGG completed trades: 122,150 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 6,064 |
+| 2026-12-06 | 6,102 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 19:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:11 | **The_Mery24**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **XLilyL0veX**: Sakura Spirit (FR) |
-| 19:11 | **Nutella214365**: Ezo Flying Squirrel ×8 | **Heart52019**: Ride-A-Pet Potion ×2 |
-| 19:11 | **AryaOreoNugget5**: Strawberry Hatchlings, Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Strawberry Hatchlings (R) | **love444lanii_0**: Munchkin Cat (NFR) |
-| 19:11 | **lolppp0vld**: Angel Wings, 2022 Birthday Confetti Cannon, Ghostly Cat (M), Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×2 | **s0larzxxxx**: Dalmatian (FR) |
-| 19:11 | **milkyehh**: Matcha Cat (FR) | **Skayzra**: Fallow Deer (FR) |
-| 19:11 | **samira_B2013**: Ride-A-Pet Potion ×4, Matcha Cat (R), Arctic Fox (R), Polar Bear (R) | **ghoststealsouls**: Siamese Cat (R) |
-| 19:11 | **addmeon_mymain**: Parrot (FR), Cow (NFR), Cow (FR) | **Unicornfav_animal**: Frost Dragon (FR), Ride-A-Pet Potion ×2 |
-| 19:11 | **killerman_xd1**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **polkanya0**: Frost Fury (FR) |
-| 19:11 | **Hubxciak**: Arctic Fox (R), Cheetah (NFR), Kangaroo (FR), Aussie Egg ×5 | **mk1qez**: Hyena (MFR) |
-| 19:06 | **ZolotayKoshechka**: Clockwork Mouse (N) | **kassunne**: Clockwork Mouse ×6 |
-| 19:06 | **Smartchick7822**: Strawberry Shortcake Bat Dragon (NR), Pet Handler Pro Certificate ×3, Ride-A-Pet Potion | **Vikitoria19590**: Evil Unicorn (FR) |
-| 19:06 | **aumanpu**: Cobra (FR) | **Heart52019**: Ride-A-Pet Potion |
-| 19:06 | **Wazabbis**: Phoenix (R), Slug | **kassunne**: Ezo Flying Squirrel ×2 |
-| 19:06 | **Water_ballll**: Dragonfruit Fox (MFR) | **strwbiiiess**: Candicorn (NFR) |
-| 19:06 | **izumii_yuna**: Ezo Flying Squirrel ×3 | **mira0541**: Purrowl (N) ×2 |
+| 19:15 | **Mewtwo223489**: Stygian Owl (N) | **InxversedTimeiix**: Ezo Flying Squirrel |
+| 19:15 | **hmmhh8**: Puffin (MFR), Velocirooster (MFR), Siamese Cat (FR) | **AnnaxSpannax**: Border Collie (MFR) |
+| 19:15 | **KnifeonKeys**: Crow (FR), Toaster Hat | **ImANiceDude_J**: Border Collie (MFR) |
+| 19:15 | **elproXD_7v7**: Ezo Flying Squirrel ×12 | **1rlcalicocritter**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 19:15 | **firegrumpjaw**: Fly-A-Pet Potion ×2, Strawberry Hatchlings (R) | **Itz_irchik2**: Werewolf (FR) |
+| 19:15 | **NataliaisaMB2020**: Happy Duckling (N) | **onlyy_anaas**: Cerberus (FR) |
+| 19:15 | **rokotonew**: Ride-A-Pet Potion ×2 | **pinkypop68**: Mochi Meow (M) |
+| 19:15 | **M7A3YA1PLANET**: Sheeeeep, Alley Cat (FR), Ride-A-Pet Potion | **jsjakakakakak64**: Canadian Goose (MFR) |
+| 19:15 | **XoL_Xp**: Fairy Bat Dragon (FR) ×2, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **vanyakokoen**: Dalmatian (FR) |
+| 19:15 | **h3arts4banana**: Crow (FR) | **disgIory**: Goat (MFR), Puffer Fish (MR), Unicorn Horn |
+| 19:15 | **baysan59**: Cow (NFR), Border Collie, Peppermint Penguin (FR), Fly-A-Pet Potion | **cristal282816**: Cryptid (FR) |
+| 19:15 | **vanyakokoen**: Pet Handler Pro Certificate ×2, Alley Cat | **nastya104969**: Copycat (R) |
+| 19:15 | **vanyakokoen**: Balloon Unicorn (FR), Ride-A-Pet Potion, Alley Cat (R) | **moff24**: Chocolate Chip Bat Dragon (NFR) |
+| 19:15 | **24xJoys**: Copycat, Ride-A-Pet Potion | **chickirizz**: Ezo Flying Squirrel (M) |
+| 19:15 | **gingerbean134456**: Strawberry Shortcake Bat Dragon (FR), Zombie Wolf (N), Ride-A-Pet Potion ×4, Glyptodon | **ANGEL_127689000**: Turtle ×2 |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
