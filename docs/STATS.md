@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 06:55 UTC by the scrape workflow._
+_Updated 2026-12-06 07:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 06:55 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 118,670 | 2026-12-06T06:55 |
+| elve | 26 | 118,773 | 2026-12-06T07:01 |
 
-## AMVGG completed trades: 117,715 total
+## AMVGG completed trades: 117,717 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 1,667 |
+| 2026-12-06 | 1,669 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,6 +39,8 @@ _Updated 2026-12-06 06:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:00 | **x2Avav**: Blue Ringed Octopus (MFR), Pig (R), Dodo (NFR), Phoenix (NR), Jester Dragon | **Darkdemon_55555**: Cow (FR) |
+| 07:00 | **xzktoxzk**: Unicorn Horn | **dnei30fast**: Pet Handler Pro Certificate ×2, Strawberry Hatchlings, Ride-A-Pet Potion |
 | 06:55 | **Endlesspurplequirl**: Praying Mantis, Stray Cat Dragon, Pain au Chat | **Crystalcyncyn**: Snow Cat (M) |
 | 06:55 | **honeydew_pancakes101**: Retired Egg ×2 | **latajah140**: Teddy Bear Friend |
 | 06:55 | **slivka_76**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion | **246808532olp**: Pig (FR) |
@@ -52,8 +54,6 @@ _Updated 2026-12-06 06:55 UTC by the scrape workflow._
 | 06:55 | **Vanlyzn30**: Ezo Flying Squirrel ×12 | **honeydew_pancakes101**: Ride-A-Pet Potion ×3 |
 | 06:55 | **KOMOVI9990**: Arctic Tern (F), Headless Horseman's Biplane | **wrawixx**: Ride-A-Pet Potion |
 | 06:55 | **LunarPixel7418**: Ezo Flying Squirrel (M), Ezo Flying Squirrel | **xiakusu**: Rain Cloud Hat |
-| 06:55 | **PandaWarsPlayz**: Cabbit (FR), Nessie (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **ksenia2011_33**: Chocolate Chip Bat Dragon (FR) |
-| 06:55 | **1lx_1O**: Ride-A-Pet Potion ×2 | **H08ni**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
