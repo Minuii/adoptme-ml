@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 13:56 UTC by the scrape workflow._
+_Updated 2026-12-06 14:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 13:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 10,913 | 2026-12-06T13:55 |
-| elve | 26 | 147,052 | 2026-12-06T13:55 |
+| amvgg | 26 | 11,186 | 2026-12-06T14:00 |
+| elve | 26 | 147,144 | 2026-12-06T14:01 |
 
-## AMVGG completed trades: 119,904 total
+## AMVGG completed trades: 119,971 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 3,856 |
+| 2026-12-06 | 3,923 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 13:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:55 | **NaJaemin120**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **GOPNIK_05055**: Albino Bat (MFR) |
-| 13:55 | **sonik_xlp**: Dango Penguins | **AncientLady2**: Chocolate Dutch Guinea Pig |
-| 13:55 | **iiEvenstar**: Dragonfruit Fox | **UnicornKitycorns**: German Shepherd |
-| 13:55 | **ronnieisrxnnie**: Fly-A-Pet Potion ×4, Chihuahua (N), Hippo, Borhyaena Gigantica, Momma Moose | **kakashk2335**: Arctic Fox (FR) |
-| 13:55 | **rkfkcldepjfdie**: Cow (FR), Golden Rat (NFR) | **Oliver20717**: Pig (FR), Pig (R), Arctic Fox (FR), Arctic Fox (R) |
-| 13:55 | **kylemkaa0**: Chocolate Dutch Guinea Pig | **Paipapaprapaa**: Pain au Chat ×8 |
-| 13:55 | **superkawai260108**: Fly-A-Pet Potion, Glormy Crab | **Spicinachos**: Ride-A-Pet Potion ×2 |
-| 13:55 | **Ww_ded123**: Strawberry Hatchlings | **VANYA228744**: Arctic Fox (FR) |
-| 13:55 | **Thecupofkindness**: Catte (MFR) | **Princessrubyrose6**: Black Springer Spaniel (MFR) |
-| 13:55 | **hotta_whp**: Pain au Chat ×6, Chihuahua, Brown Springer Spaniel, Count Slothula, Peachick ×3, Brown-Chested Pheasant ×2, Clownfish, Green Amazon (F), Bee ×2 | **Flower_iwaizumi**: Latte Kitsune (NR) |
-| 13:55 | **chapihop2**: Fairy Bat Dragon (FR), Turtle (FR), Alpaca (R) ×3 | **MohamedAmine4Ever**: Giant Panda (FR) |
-| 13:55 | **Aghsgehsn**: Amethyst Penguin (FR) | **littie_demon0**: Goose (NFR) |
-| 13:55 | **fqshiondiary**: Velocirooster (MFR), Dango Penguins (M), Mule (MFR), Frostbite Cub (MFR) | **yougoobalink**: Shark Puppy (MFR) |
-| 13:55 | **Naastya67820**: Unicorn, Golden Unicorn | **AzamatR11**: Ride-A-Pet Potion |
-| 13:55 | **Sergegorely8866**: Fairy Bat Dragon (FR) | **PolikSolik**: Strawberry Hatchlings ×2 |
+| 14:00 | **do1letta**: Fly-A-Pet Potion ×10 | **grijfe8r**: Kangaroo (FR) |
+| 14:00 | **sona8253**: Ghost (NR), Show Pony (N), Onza (N) | **super_dishik**: Ride-A-Pet Potion |
+| 14:00 | **ml1sh_4ka**: Sandbox Island | **Arsenbka_7**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 14:00 | **roblox_user_8741108891**: Frost Dragon (MFR) | **fazekermit312**: Diamond Butterfly (MFR), Mechapup (MFR), Elephant (MFR), Lion Cub (MFR), Orchid Butterfly (R), Candicorn (NFR) ×2, Flamingo (R) |
+| 14:00 | **q0wix05**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion ×2 | **Dewiiiks**: Siamese Cat (FR) |
+| 14:00 | **Vika_fortrading**: Fly-A-Pet Potion ×2 | **AsianIceCold**: Dire Wolf (M) ×2 |
+| 14:00 | **Clounifesob**: Halo, Angel Wings, Fly-A-Pet Potion | **yfr234s**: Cow (FR), Elephant (FR), Lion (FR) |
+| 14:00 | **Aggr0berlin**: Singularity Beetle, Singularity Pisces (R), Slimingo | **BOLK_998**: Capricorn |
+| 14:00 | **xy_hmayy**: Crystal Egg ×18 | **eywa_2410**: Kitsune (FR) |
+| 14:00 | **Anastasika_agent**: Border Collie | **lili270811**: Strawberry Hatchlings, Ride-A-Pet Potion |
+| 14:00 | **chapa4ka579**: Canadian Goose ×3 | **Lenaczq**: Ride-A-Pet Potion |
+| 14:00 | **Valera_YoY**: Count Slothula (R), Ginger Cat (N) | **Ash_lim1303**: Ride-A-Pet Potion |
+| 14:00 | **gutisena**: Pet Handler Pro Certificate | **Mila_qwe6**: Admin Vision Cap |
+| 14:00 | **sona8253**: Octopus (F) | **ZEDE_stick**: Ride-A-Pet Potion |
+| 14:00 | **Abyy_101010**: Candicorn, Fly-A-Pet Potion | **lazypandagirl6**: Snowball Pet (FR), Alley Cat (R), Nessie (R), Happy Duckling (NR), Fallow Deer (R), Bunny Swirl (N) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
