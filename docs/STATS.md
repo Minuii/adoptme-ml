@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 20:41 UTC by the scrape workflow._
+_Updated 2026-12-06 20:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 20:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 31,237 | 2026-12-06T20:40 |
-| elve | 26 | 175,080 | 2026-12-06T20:40 |
+| amvgg | 26 | 31,460 | 2026-12-06T20:45 |
+| elve | 26 | 175,167 | 2026-12-06T20:46 |
 
-## AMVGG completed trades: 122,706 total
+## AMVGG completed trades: 122,757 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 6,658 |
+| 2026-12-06 | 6,709 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 20:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:40 | **jw0xii**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×2, Cheesecake Hat | **86L0iL0i89**: Arctic Fox (R) |
-| 20:40 | **GAV_6066**: Pink Cat (R) | **Lon02lon**: Giant Anteater (R) |
-| 20:40 | **stich_life1234**: Strawberry Hatchlings | **cookie8fox**: Ride-A-Pet Potion ×13 |
-| 20:40 | **aumanpu**: Glormy Crab, Huntsman Robin, Mochi Meow, Purrowl, Zodiac Minion Chick, Chihuahua, Amber Butterfly (N), Seahorse, Paint Sealer ×3, Clockwork Mouse (N), Muskrat ×2, Tree Frog | **pwaranoiia**: Ride-A-Pet Potion |
-| 20:40 | **Anastasika_agent**: Strawberry Hatchlings | **aeddddcf**: Royal Mistletroll |
-| 20:40 | **wths1n**: Water Opossum (M), Sneak Weasel (MR) | **6evesvokhaha**: Fly-A-Pet Potion |
-| 20:40 | **xas3llx**: Arctic Fox (R) | **zoe_mew119**: Strawberry Hatchlings |
-| 20:40 | **Glope200**: Muskrat (MFR), Thunderfisher (N), Alicorn | **c0ba4kin**: Ezo Flying Squirrel ×3 |
-| 20:40 | **Altforme559**: Rose Dragon (FR) | **getsdar**: Ride-A-Pet Potion ×4 |
-| 20:40 | **barrensoulzz**: Fly-A-Pet Potion, Mini Pig (FR), Peppermint Penguin (FR), Turtle (FR), Kangaroo (FR), Shark Puppy (FR), Arctic Fox (R), Giant Anteater, Border Collie (R) | **EcommonSense**: African Wild Dog (FR) |
-| 20:40 | **wths1n**: Little Lamb (M), Ocelot (M), Rabbit (M), Cat (M), Snow Cat (M) | **Secret_Secretov321**: Ride-A-Pet Potion ×2 |
-| 20:40 | **15xAuroa**: Fly-A-Pet Potion | **ichignko**: Dragonfruit Fox (R) |
-| 20:40 | **itz_abi134**: Fossa (M), Ermine (M) | **Sillyseal_026**: French Bulldog (N) |
-| 20:40 | **monkeycutebow**: Dalmatian (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6, Pet Handler Pro Certificate | **Al4nnah**: Shadow Dragon (FR) |
-| 20:40 | **irusik_rbx0**: Skelicorn (M) | **claimedbyjessica**: Fly-A-Pet Potion |
+| 20:45 | **bedcutepinky23**: Ezo Flying Squirrel ×5 | **ponchikshark9**: Ride-A-Pet Potion |
+| 20:45 | **Flaptzyy_16**: Dango Penguins ×4, Dragonfruit Fox ×3 | **ilovemysercan**: Strawberry Hatchlings |
+| 20:45 | **zoe_mew119**: Mermicorn (R), Goose, Border Collie, Candicorn (R), Grim Dragon (FR) ×2, Pet Handler Pro Certificate, Arctic Fox (R), Pupcake (NR) | **Oliver20717**: Giant Panda (R) |
+| 20:45 | **ThisIsntMyAcc9**: 2022 Birthday Party Hat, Rain Cloud Hat, Tiny Wings | **LUDDE2011SE**: Dalmatian (FR) |
+| 20:45 | **katieplaysxyz**: Fly-A-Pet Potion | **chapa4ka579**: Ezo Flying Squirrel ×10 |
+| 20:45 | **SieunOoOo0**: Ride-A-Pet Potion | **Angelbatista_me2**: Ezo Flying Squirrel ×4 |
+| 20:45 | **PixiePawsTrade**: Dragonfruit Fox ×8 | **AN4AAA4A4**: Strawberry Hatchlings |
+| 20:45 | **0biosly**: Crow (FR), Evil Unicorn (FR), Cerberus (MFR) | **Pelusa_gamer12**: Arctic Reindeer (MFR) |
+| 20:45 | **sIqughtered**: Hedgehog (NFR), Ride-A-Pet Potion ×2 | **cuteheqrtz**: Owl (FR) |
+| 20:45 | **vcloss**: Zombie Chick (M), Cute-A-Cabra (M), Scarecrow Horse (M), Red Cardinal (MR), Candy Hare, Ride-A-Pet Potion | **0_1cactus20**: Longhorn Cow (M) |
+| 20:45 | **laufeyylove**: Polar Bear (N), Kitsune | **Cookie_girl7563**: Strawberry Hatchlings |
+| 20:45 | **dolginlao**: Strawberry Hatchlings, Ezo Flying Squirrel (N), Ride-A-Pet Potion | **eczlipse_2k**: Kangaroo (FR) |
+| 20:45 | **s0larzxxxx**: Ezo Flying Squirrel (N) | **Navilolp**: Ride-A-Pet Potion |
+| 20:45 | **Im_aHallucination**: Pig (N), Shrew | **logyin_8**: Strawberry Hatchlings ×2 |
+| 20:45 | **By_millsjos**: Ezo Flying Squirrel (M) | **Dian5410**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
