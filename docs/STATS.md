@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 07:31 UTC by the scrape workflow._
+_Updated 2026-12-06 07:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 07:31 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 120,851 | 2026-12-06T07:31 |
+| elve | 26 | 121,800 | 2026-12-06T07:40 |
 
-## AMVGG completed trades: 117,810 total
+## AMVGG completed trades: 117,905 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 1,762 |
+| 2026-12-06 | 1,857 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 07:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:30 | **KOqin10**: Kitsune (MFR), Ride-A-Pet Potion | **DesiredVaIentines**: Strawberry Hatchlings (R) |
-| 07:20 | **SecretAlliance0**: Halloween Slime Mega Neon Paint, Ride-A-Pet Potion | **funbunicake**: Fly-A-Pet Potion |
-| 07:20 | **Vacia_m78**: Beluga Whale (MR), Mrs. Whiskerpips | **Yuwu_gh0st**: Capuchin Monkey (MR) |
-| 07:20 | **zxl0106**: Ride-A-Pet Potion, Throwback Egg | **GagaPapa114**: Ezo Flying Squirrel ×3 |
-| 07:20 | **qw0wxx_ii**: Strawberry Hatchlings | **curemysorrowsq**: Lion, Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 07:20 | **kumyky844**: Ezo Flying Squirrel ×3 | **Ratscoffeee**: Ride-A-Pet Potion |
-| 07:20 | **Lenasunshine10**: Ermine (MR) | **oceanxxvv**: Bready Necklace, Strawberry Shortcake Bow, Jeff's Nametag |
-| 07:20 | **HuGe_123cAt**: Fairy Bat Dragon (FR) | **Rebecca_Zam2022**: Werewolf (FR), Fly-A-Pet Potion ×3 |
-| 07:20 | **zxl0106**: Cow (FR) | **Gavrysha_2011**: Turtle (FR), Ride-A-Pet Potion ×9 |
-| 07:20 | **Jean_20354**: Polar Bear (MFR), Naughty Mistletroll (MFR), Frost Phoenix (MFR), S'mores Raccoon (NF), Golden Walrus (MFR), Hero Mask, Golden Walrus Crown, Mighty Haetyphoon Animated Sticker, Police Cap, City Hat | **Roma_1234q**: Crow (FR) |
-| 07:20 | **its_vasilyk**: Kangaroo (FR), Hare, Ezo Flying Squirrel ×2 | **grijfe8r**: Siamese Cat (R) |
-| 07:20 | **ChillerTyr**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion | **HuGe_123cAt**: Fairy Bat Dragon (FR) |
-| 07:20 | **uriK_0627**: Copycat (R), Mirai Moth (MR), Bee (NR), Kaijunior (NR), White Chef Hat ×2, Jacobin Pigeon (M), Classic Trade Stand | **enchxntedwhispers**: Strawberry Hatchlings |
-| 07:20 | **XNicroyX**: 2022 Birthday Party Horn, Pig (FR), Boohoo (MFR) | **preppygurl_787**: Fairy Bat Dragon (FR) |
-| 07:20 | **feliandfio**: Ride-A-Pet Potion | **fertelizer09i**: Gemstone Egg ×2 |
+| 07:40 | **Pinky_Darckling**: Ride-A-Pet Potion | **MISCHANYA1890**: Pain au Chat ×5 |
+| 07:40 | **Wheojwojwjs**: Purrowl, Huntsman Robin, Ancient Dragon, Squid, Crimson Cape (N), Granny Wolf (N), Ocelot (N) | **Dhurka_3541**: Ride-A-Pet Potion |
+| 07:40 | **meowieboogie**: Dragonfruit Fox ×18 | **Sunnysuu3**: Cow (FR) |
+| 07:40 | **efhing37**: Phoenix (R), Chihuahua (R), Admin Abuse Egg | **Y0ur0nlyFavor1teGirl**: Chocolate Dutch Guinea Pig (R) |
+| 07:40 | **tarsbulba001**: Unicorn (MFR) | **Jtamz096**: Strawberry Hatchlings (FR) |
+| 07:40 | **Iluvmyself356**: Fairytale Egg ×18 | **swunolytji**: Criosphinx |
+| 07:40 | **getzy4sh**: Stegosaurus (NR), Jacobin Pigeon (M) | **zvixyrn**: Fly-A-Pet Potion |
+| 07:40 | **rasediva**: Pet Handler Pro Certificate | **ANNA_HINATA23**: Bunny Swirl |
+| 07:40 | **gyrex111**: Evil Unicorn (FR) | **Preppypig027**: Strawberry Hatchlings ×8 |
+| 07:40 | **t1mskyy**: Crow (FR) | **gyrex111**: Strawberry Hatchlings ×10 |
+| 07:40 | **arsenio_aj**: Hot Doggo (R) | **1vkx3**: Strawberry Hatchlings (FR) ×2, Haetyphoon (FR) |
+| 07:40 | **Kir4kaa**: Ride-A-Pet Potion | **FeMiDaArinochka**: Pain au Chat (N) |
+| 07:40 | **Panda_Ice46**: Fairy Bat Dragon (FR), Turtle (FR) | **TrvstedEmX**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×4, Stray Cat Dragon (M) |
+| 07:40 | **faikubjotch**: Hippo (NFR) | **bodnarec**: Ride-A-Pet Potion ×2 |
+| 07:40 | **l1ngenrr**: Quokka (R), Eggnog Dog, Dugong | **Pandalovedogss**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
