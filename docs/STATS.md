@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 01:31 UTC by the scrape workflow._
+_Updated 2026-12-06 01:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 01:31 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 96,443 | 2026-12-06T01:31 |
+| elve | 26 | 97,321 | 2026-12-06T01:40 |
 
-## AMVGG completed trades: 116,462 total
+## AMVGG completed trades: 116,515 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 414 |
+| 2026-12-06 | 467 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 01:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:30 | **cya_adoptmechallange**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **tete_no**: Unicorn (NFR) |
-| 01:30 | **Yasaas13**: Ride-A-Pet Potion ×2, Spring Bunny Feet | **Mafers_890**: Spring Bunny Hood |
-| 01:30 | **LunitaJere**: Jester Dragon (FR), Black Springer Spaniel (N), Bunny Swirl (N), Horse (F), Horse (R), Flaming Fox, Moonbeam Butterfly, S'mores Raccoon | **lockefoo**: Strawberry Hatchlings |
-| 01:30 | **zeusgray24**: Balloon Unicorn (FR), African Wild Dog (FR) | **yeetimaheadout7**: Owl (FR), Cryptid (FR) |
-| 01:30 | **Ryukyu7336**: Catte ×2, Chihuahua, Tuxedo Cat ×4 | **SuperIndo_123**: Pancake Stack ×2 |
-| 01:30 | **ladypaig**: Cozy Cabin | **rose_eunchae2**: Strawberry Hatchlings |
-| 01:30 | **NataliaisaMB2020**: 2022 Birthday Cake, Siamese Cat (FR) | **weddingalbum**: Mini Pig (FR) |
-| 01:30 | **holixd489632**: Sakura Spirit (FR), Frost Fury, Clover Cow (M) | **amvggtradingalt9**: Strawberry Hatchlings |
-| 01:30 | **JustinMtz0210**: Frost Unicorn (FR), Mechapup (FR) | **Omar2002548**: Turtle (FR) |
-| 01:30 | **Georgy30015**: Blazing Lion (FR), River Otter | **6767meow6767uwu**: Cryptid (FR) |
-| 01:30 | **Juanhnsm**: Cow (FR), Cryptid (FR) ×2 | **Rosi_oke**: Frost Dragon (FR) |
-| 01:30 | **flowleyv1**: Strawberry Tortle (R) | **Luz_inuzuka**: Strawberry Hatchlings |
-| 01:30 | **CIU2004**: Moonbeam Butterfly (NR), Fly-A-Pet Potion ×2, Alicorn, Sea Turtle, Bobageist | **realuseris_sh191125**: Shark Puppy (R) |
-| 01:30 | **kaylamicmi**: Strawberry Tortle, Platypus, Ride-A-Pet Potion ×2 | **Sakura_monoclez**: Bunny Swirl (MR), Alley Cat (NFR) |
-| 01:30 | **Fox_3670**: Chinese Lantern, Royal Corgi (N), Llamalush Purse Pet | **SkaterPlayzQueen2016**: Strawberry Hatchlings |
+| 01:40 | **TheEnd487**: Yule Log Dog (R) | **GamerJazmin_Sofi123**: Ride-A-Pet Potion |
+| 01:40 | **iixdani784**: Evil Unicorn (FR), Strawberry Shortcake Bat Dragon (FR), Copycat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4, Royal Moon Egg ×2 | **arshiapurva**: Crow (FR) |
+| 01:40 | **mhdX_X**: Turtle (FR) | **MOCHI_BOBA908**: Fairy Bat Dragon (FR) |
+| 01:40 | **dpp292alt**: Strawberry Hatchlings | **roblox_user_1255444678**: Candicorn |
+| 01:40 | **cvpi4dsalt**: Bubblegeist | **GamerJazmin_Sofi123**: Teddy Bear Friend ×2 |
+| 01:40 | **s6ythed**: Fly-A-Pet Potion, Ride-A-Pet Potion | **stzrena**: Ezo Flying Squirrel (N) |
+| 01:40 | **riskyaccts**: Husky (NR), Bee (NFR), Kiwi Kiwi, Blue Boohoo Mega Neon Paint, Ketchup and Mustard Jetpack, Ghost Kitty Backpack, Kraken Hat, Rose Petal Carriage, Shetland Pony White, Top Hat, Eaten Donut | **Piggypig711**: Strawberry Hatchlings |
+| 01:40 | **harpsealpaws**: Latte Kitsune (MFR) | **Ethtown123**: Water Rabbit (MFR), Dango Penguins (N), Alley Cat (NR), 2022 Birthday Party Horn |
+| 01:40 | **kxtrennn**: Alpaca (NFR), Unicorn Horn, Corn Doggo (NFR), Spring Bunny Nose, Spring Bunny Hood, Pancake Stack, Spring Bunny Feet, Cotton Candy Hat, Copycat (NFR) | **NanoAdoptme9**: Balloon Unicorn (R) |
+| 01:40 | **shortcakeredberry**: Alpaca (FR), Owlbear (FR) | **sylviaawsomes9**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:40 | **flex0mp**: Strawberry Tortle | **JONZAL_HUMAN**: Strawberry Hatchlings |
+| 01:40 | **Ashtonlollol1234**: Ice Cream Hermit Crab (MFR), Chocolate Dutch Guinea Pig (MFR), Lamb (MFR), Blue Ringed Octopus (MFR) | **painkissed**: Goat (MFR) |
+| 01:40 | **CuteCorgi37**: Kitty Bat (MR) | **Ruozis_BG**: Pupcicle (MR) |
+| 01:40 | **Ruozis_BG**: Copycat (NFR) | **MrFizzyFish**: Jester Dragon (NFR) |
+| 01:40 | **babibunn11**: Peppermint Penguin (NFR), Goat (MFR), Strawberry Tortle (N) | **ValikLapochka**: Strawberry Hatchlings (MFR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
