@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 08:31 UTC by the scrape workflow._
+_Updated 2026-12-06 08:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 08:31 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 124,830 | 2026-12-06T08:31 |
+| elve | 26 | 125,810 | 2026-12-06T08:40 |
 
-## AMVGG completed trades: 118,120 total
+## AMVGG completed trades: 118,148 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 2,072 |
+| 2026-12-06 | 2,100 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 08:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:30 | **Nastikstanos_2018**: Turtle (FR) | **patriciaspetz**: Black Macaque (MR), Rain Cloud Hat |
-| 08:30 | **elyyz_sen**: Halloween Evil Dachshund (MR) | **Amnada202199**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 08:30 | **34Kotenok9**: Green Amazon, Halloween Black Mummy Cat ×2, Monkey, Snowman, Onza, Chameleon | **FufuFluffyFlowi**: Ride-A-Pet Potion |
-| 08:30 | **BMWSHKA666**: Spring Bunny Hood, Fly-A-Pet Potion, Ride-A-Pet Potion ×13 | **sleepysmi**: Unicorn Horn |
-| 08:30 | **Lenchen115**: Binturong (MFR), Tree Kangaroo (R) | **Yochi_GC**: Werewolf (FR) |
-| 08:30 | **jam0khurt**: Ride-A-Pet Potion ×3 | **zzingzzing090221**: Polar Bear |
-| 08:30 | **CCUR2E**: Chickatrice (N), Wyvern (FR) | **valentinaemmz**: Ride-A-Pet Potion |
-| 08:30 | **Mewtwo223489**: Diamond Griffin (R) | **der_ivan45**: Ezo Flying Squirrel |
-| 08:30 | **Vanlyzn30**: Ezo Flying Squirrel ×8 | **Cowa_437**: Ride-A-Pet Potion ×2 |
-| 08:30 | **Polinamasha123**: Witch Hat, Pink Butterfly Wings | **KAKOiTO_KB**: Ride-A-Pet Potion |
-| 08:30 | **pickle_pookii**: Easter 2020 Egg | **sofa474689**: Paint Sealer ×18 |
-| 08:30 | **lili270811**: Glormy Leo (R) | **Darknesskiller2504**: Fly-A-Pet Potion ×2 |
-| 08:30 | **lili270811**: Maine Coon (R) | **oksana_tank501**: Ride-A-Pet Potion |
-| 08:30 | **Vitamirka**: Kiwi Kiwi ×6 | **itz_nastyalik**: Ride-A-Pet Potion ×3 |
-| 08:30 | **rizz3nd**: Strawberry Shortcake Bow, Teddy Bear Friend (N) | **hisforeverndalways**: Ride-A-Pet Potion |
+| 08:35 | **AllHallowEvening**: Groundhog | **mychemgeek**: French Bulldog (NR) |
+| 08:35 | **rr3llyya**: Chihuahua ×14, Ezo Flying Squirrel | **neevckbb**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 08:35 | **Epic777378**: Elephant (FR) | **twixxiss1**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Munchkin Cat, Burger Bear, Count Slothula |
+| 08:35 | **Myanmeowi**: Shark Puppy (NR) | **Eugenia873**: Arctic Fox (NFR), Jester Dragon (NFR) |
+| 08:35 | **Mochi_Bunno**: Unicorn | **notoliviamembex**: Crystal Egg ×18 |
+| 08:35 | **Evelina22super**: Dotted Eggy (MR) | **the3reveng**: Ride-A-Pet Potion ×2 |
+| 08:35 | **1kweezzee**: Albino Gorilla (R) | **Ixshsea**: Fly-A-Pet Potion |
+| 08:35 | **hunterwarrior378**: Werewolf (FR) ×9, Chocolate Dutch Guinea Pig ×3 | **kamiqwees**: Parrot (FR) |
+| 08:35 | **Trolly_115**: Ride-A-Pet Potion | **quiite_potato**: Ezo Flying Squirrel ×2 |
+| 08:35 | **TrvstedEmX**: Turtle (FR) | **ksuwexi12**: Siamese Cat (FR), Fly-A-Pet Potion |
+| 08:35 | **Cyber_Duck089**: Ice Wolf (R) | **LYIZA_1976**: Pet Handler Pro Certificate |
+| 08:35 | **kumyky844**: Ezo Flying Squirrel ×3, Fairytale Egg | **zee55510**: Ride-A-Pet Potion |
+| 08:35 | **goddess_godcatreal**: Chocolate Dutch Guinea Pig (N), Chocolate Dutch Guinea Pig ×2, Stray Cat Dragon (N), Skelicorn (N) ×2, Rain Cloud Hat, Banana Hat ×2, Bready Necklace, Ice Cream Heels | **Lucika5hun**: Chocolate Dutch Guinea Pig (MR) |
+| 08:35 | **Vallriena**: Strawberry Shortcake Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (NFR), Candyfloss Chick (FR) | **ImNotKesnielGaming**: Owl (FR) |
+| 08:35 | **foovva**: Turtle (FR) | **Dariadieblabka**: Kangaroo (FR), Frost Fury (FR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
