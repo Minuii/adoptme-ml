@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 11:15 UTC by the scrape workflow._
+_Updated 2026-12-06 11:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 11:15 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 135,987 | 2026-12-06T11:15 |
+| elve | 26 | 136,968 | 2026-12-06T11:24 |
 
-## AMVGG completed trades: 118,900 total
+## AMVGG completed trades: 118,978 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 2,852 |
+| 2026-12-06 | 2,930 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 11:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:15 | **gigAntiC_annA**: Mochi Meow, Little Lamb ×4, Mrs. Whiskerpips (N), Toasty Red Panda, Nutcracker Squirrel, Water Opossum | **KOMOVI9990**: Ride-A-Pet Potion |
-| 11:15 | **puguh_15**: Ezo Flying Squirrel ×3 | **archivebni**: Ride-A-Pet Potion |
-| 11:10 | **AyiGamerUwu**: Teddy Bear Friend | **Komo4ek_IIIePsTu**: Angus Calf |
-| 11:10 | **Cristal2792**: Chihuahua ×3 | **new_model55**: Ride-A-Pet Potion |
-| 11:10 | **Hasiiiiiiiiiiiii**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Owl | **xiangche**: Balloon Unicorn (FR), Cow (FR) |
-| 11:10 | **Basilisk345s**: Ezo Flying Squirrel ×2 | **Meijsan117**: Ride-A-Pet Potion |
-| 11:10 | **awhjulia2**: Frost Dragon (MFR), Unicorn (MFR) | **fazekermit312**: Bat Dragon (FR), Frost Dragon (NFR), Ice Cream Cone Hat |
-| 11:10 | **kyovd1r**: Strawberry Shortcake Bat Dragon (FR) | **AUTOINPUT**: Candicorn (NFR) |
-| 11:10 | **xXYoshikyXx**: Ride-A-Pet Potion ×18 | **Vitek_228666**: Candyfloss Chick (FR) |
-| 11:10 | **stayter213**: Mini Pig ×3 | **Moqqiz**: Mini Pig (NFR), Pig (FR) |
-| 11:10 | **inquireese**: Ride-A-Pet Potion ×2, Cassowary | **snowfres**: Amami Rabbit (N) |
-| 11:10 | **miuehla**: Dragon (NR) | **Izzlili_Roblox**: Waffle Wyrm (N), Mexican Wolf (M) |
-| 11:10 | **lili270811**: Polar Bear | **mistletwirl**: Fly-A-Pet Potion ×2 |
-| 11:10 | **Jtamz096**: Kangaroo (R) ×2 | **IsraaxD007**: Strawberry Hatchlings ×3 |
-| 11:10 | **bongsea**: Elephant (FR), Shark Puppy (FR), Ride-A-Pet Potion ×7 | **Bismuth234**: Pink Cat (NFR) |
+| 11:25 | **dev_sde**: Admin Vision Glasses | **arcticm0nkii**: Fly-A-Pet Potion |
+| 11:25 | **Satanistka007**: Ezo Flying Squirrel ×4 | **kunneshc**: Ride-A-Pet Potion ×2 |
+| 11:25 | **EpicGirlCzEee1**: Wood Pigeon | **Money_Momy539**: Unicorn, Unfortunate Eyelashes |
+| 11:25 | **Estelonga2**: Siamese Cat (NR), Goose (R) | **Y2LK4Z**: Strawberry Shortcake Bat Dragon (NFR) |
+| 11:25 | **cher_namagandaa**: Arctic Fox (NFR), Ride-A-Pet Potion ×2, Ezo Flying Squirrel ×2 | **XxxAngelzzz019xxX**: Fairy Bat Dragon (FR) |
+| 11:25 | **stich_life1234**: Fly-A-Pet Potion ×3 | **Lolaa_chn**: Ride-A-Pet Potion ×5 |
+| 11:25 | **caxarok_ponosik52**: Siamese Cat (R), Munchkin Cat, Giant Anteater, Lion Cub (R), Propeller Hat | **iiEvenstar**: Turtle (NFR) |
+| 11:25 | **Lutos200999**: Ride-A-Pet Potion, Kitty Biscuit | **klylUa**: Mule |
+| 11:25 | **DeniBosuer**: Gingerbread Mansion, Thunderfisher (N) | **Viktoria_11942**: Ezo Flying Squirrel |
+| 11:25 | **lkmsdfw**: Owl (FR) | **thesuperkid0**: Cryptid (FR), Goose (FR), Cow (FR), Elephant (FR) |
+| 11:25 | **trecnor**: Strawberry Hatchlings ×7, Kangaroo (R), Ride-A-Pet Potion | **t1mskyy**: Haetae (FR) |
+| 11:25 | **Ale_Nugget9**: Hot Doggo (FR) | **pooby428**: Strawberry Hatchlings (FR), Munchkin Cat (FR) |
+| 11:25 | **cn0704_1**: Arctic Fox (R), Lamb | **Gloria_Star03**: Arctic Fox (FR) |
+| 11:25 | **skywxIkerr**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×6 | **yagami_light171**: Rain Cloud Hat |
+| 11:25 | **kisauuw**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×5, Bready Necklace | **KOT_229922**: Border Collie (R) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
