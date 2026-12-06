@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 16:31 UTC by the scrape workflow._
+_Updated 2026-12-06 16:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 16:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 19,212 | 2026-12-06T16:30 |
-| elve | 26 | 157,629 | 2026-12-06T16:31 |
+| amvgg | 26 | 19,722 | 2026-12-06T16:40 |
+| elve | 26 | 158,527 | 2026-12-06T16:40 |
 
-## AMVGG completed trades: 120,968 total
+## AMVGG completed trades: 121,025 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 4,920 |
+| 2026-12-06 | 4,977 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 16:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:30 | **Altaccountamvgg1**: Jester Dragon (FR) | **NIKO7830153738**: Ride-A-Pet Potion ×5 |
-| 16:30 | **Lumina20265**: Ride-A-Pet Potion | **coolgamerx111**: Scarebear |
-| 16:30 | **startadm0**: Haetyphoon (R), Kappakid, Steppe Lion | **edadeop8**: Jester Dragon |
-| 16:30 | **GLOB4L_W4RM1NG**: Easter Egg Friends | **pnkstrzfy**: Crystal Egg ×9 |
-| 16:30 | **zxl0106**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **coolgamerx111**: Polar Bear (R) |
-| 16:30 | **peachyrei_8**: Arctic Dusk Dragon (NFR) | **vmpiahs**: Strawberry Hatchlings (FR) |
-| 16:30 | **ItzSlima**: Fly-A-Pet Potion | **onyx11414**: Kitty Biscuit, Ride-A-Pet Potion |
-| 16:30 | **veiqxz_x**: Cow (NFR) | **olibia72981**:  |
-| 16:30 | **starting_over0983**: Angel Wings | **lypsi0**: Turtle (FR), Fly-A-Pet Potion ×2 |
-| 16:30 | **Milk_Roblox3001**: Ride-A-Pet Potion, Admin Abuse Egg, Purrowl, Retired Egg ×8 | **hheekiee**: Ezo Flying Squirrel ×5 |
-| 16:30 | **510478**: Christmas Pudding Pup (MFR), Pet Handler Pro Certificate | **Presentformery**: Rainbow Maker |
-| 16:30 | **kutedrakeuwu**: Strawberry Hatchlings (N), Ride-A-Pet Potion | **Presentformery**: Strawberry Hatchlings (NFR) |
-| 16:30 | **linksss12401**: Ezo Flying Squirrel ×8 | **cirocrack2020**: Fly-A-Pet Potion |
-| 16:30 | **dangy_gorunfish**: Ride-A-Pet Potion | **sssouleatr**: Lava Wolf |
-| 16:30 | **xCemalSad**: Phoenix (R), Golden Griffin (R), Metal Ox, Ride-A-Pet Potion ×2, Diamond Mahi Mahi | **FRIK_RR**: Ancient Dragon (MFR) |
+| 16:40 | **Koala_ql**: Fly-A-Pet Potion, Dragonfruit Fox (NFR), Micro Car, Purrowl | **HuskyRuslan**: Blue Ringed Octopus (MFR) |
+| 16:40 | **Exunoiq**: Candicorn (MR), Siamese Cat (MFR), Lion Cub (MFR), French Bulldog (M) | **Sssilivia**: Mini Pig (MFR) |
+| 16:40 | **Nellisxl**: Ride-A-Pet Potion, Cat (NR), Ms. Muffet (N), Thunderfisher (N) | **Unicornexplosion15**: Christmas Spirit (NFR) |
+| 16:40 | **Melthusian**: Pet Handler Pro Certificate, Strawberry Hatchlings (R), Ride-A-Pet Potion | **Cocoplayzyt012**: Werewolf |
+| 16:40 | **xissi111**: Siamese Cat (R) | **luvyerh**: Munchkin Cat (R), Hare, Munchkin Cat |
+| 16:40 | **purestfairy**: Clockwork Mouse (M) | **valentinaajuwu**: Ride-A-Pet Potion |
+| 16:40 | **ggppyurt77j**: Clockwork Mouse (M) | **valentinaajuwu**: Ride-A-Pet Potion |
+| 16:40 | **fluffybunny686809**: Chocolate Dutch Guinea Pig (NFR), Shrew | **Fataldave32**: Strawberry Hatchlings |
+| 16:40 | **katieplaysxyz**: Fly-A-Pet Potion | **ShakeRetired**: Ezo Flying Squirrel ×12 |
+| 16:40 | **loulabies**: Ride-A-Pet Potion, Fly-A-Pet Potion | **gag_gaag**: Frostbite Bear and Cub Animated Sticker, Pretty Please Snowball Sticker, Slothula Transformation Animated Sticker, Triple Stroller, Unfortunate Eyelashes, Slimingo Feather Teleporter |
+| 16:40 | **glbfutb**: Cow (MFR), Hot Doggo (FR), Hot Doggo (R), Sugar Glider (R), Kangaroo (FR), Kangaroo (R), Cow (FR) | **faikubjotch**: Cryptid (FR) ×2, Cryptid (R), Mermicorn (R), Candicorn (R) |
+| 16:40 | **CrazyAlt516**: Owlbear (MR), Turtle (NFR), Mini Pig (FR), Cow (FR) | **otonite7**: Owl (FR) |
+| 16:35 | **Alinxq0**: Siamese Cat (NFR) | **Traderieeeeeeeee1**: Angel Wings, Vampire Dragon (NR) |
+| 16:35 | **NayeonEatsBricksAlt**: Strawberry Shortcake Ducky | **AdoptMeIsTheBest8139**:  |
+| 16:35 | **cutesyyxharleyss**: Ride-A-Pet Potion, Fly-A-Pet Potion ×2 | **Petsimx991100**: Chihuahua (M) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
