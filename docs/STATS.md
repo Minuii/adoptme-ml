@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 05:31 UTC by the scrape workflow._
+_Updated 2026-12-06 05:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 05:31 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 112,539 | 2026-12-06T05:31 |
+| elve | 26 | 113,532 | 2026-12-06T05:40 |
 
-## AMVGG completed trades: 117,379 total
+## AMVGG completed trades: 117,428 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 1,331 |
+| 2026-12-06 | 1,380 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 05:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:25 | **deafjaideyyy**: Flamingo (R), Flamingo (FR), Cow (FR) | **Nik6329c**: Haetyphoon (MFR) |
-| 05:25 | **Lilylayla250x**: Christmas Pudding House, Premium Sticker Pack, Frostbite Bear and Cub Animated Sticker, Chihuahua | **Mikegurl727**: Mermaid Mansion |
-| 05:25 | **admtradeonly**: Moose Calf (R) | **pizzatree5**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 05:25 | **IzeaEboy**: Cabbit (FR), Strawberry Hatchlings | **iitzjosi**: Strawberry Shortcake Bat Dragon (FR) |
-| 05:25 | **AltAdoptMe891**: Turtle (FR), Border Collie (FR), Siamese Cat (N) | **pizzatree5**: Strawberry Shortcake Bat Dragon (NFR) |
-| 05:25 | **spakle3222**: Candicorn, Kangaroo (R), Pet Handler Pro Certificate | **motioun**: Cow (FR) |
-| 05:25 | **Koreanfood_girl**: Ezo Flying Squirrel ×3 | **c0ba4kin**: Ride-A-Pet Potion |
-| 05:25 | **inquireese**: Pet Handler Pro Certificate | **AVAO_120201**: Ride-A-Pet Potion ×2 |
-| 05:25 | **ALM0STLOGAN**: Strawberry Hatchlings, Ride-A-Pet Potion | **Trading_Avmgg**: Rain Cloud Hat |
-| 05:25 | **proud_q1**: Ride-A-Pet Potion ×2 | **Sakura22222334**: Pet Handler Pro Certificate |
-| 05:25 | **kaidealt2**: Frost Dragon (FR), Ballet Swan, Frost Fury (R), Dango Penguins | **vupxric**: Balloon Unicorn (FR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Alpaca (R) |
-| 05:25 | **Vanlyzn30**: Ezo Flying Squirrel ×4 | **meller_salltt**: Ride-A-Pet Potion |
-| 05:25 | **retal891**: Angus Cow (MFR) | **Kesa12_Kesa34**: Ezo Flying Squirrel ×2 |
-| 05:25 | **sharon09XD9**: Candicorn | **1vkx3**: Strawberry Hatchlings (FR) |
-| 05:25 | **th8th8th800**: Ride-A-Pet Potion ×15 | **igaao**: Strawberry Hatchlings (FR) |
+| 05:40 | **Nevaeh_sxfte**: Crystal Egg ×18 | **Xx20NoAh**: Black Springer Spaniel |
+| 05:40 | **ImAkirra**: Happy Duckling (MFR) | **lowkeyjustfay**: Black Chow-Chow (MFR) |
+| 05:40 | **Vacia_m78**: Squid, Paint Sealer | **G3t_jynxT8**: Bison (M) |
+| 05:40 | **julesdastar1**: Strawberry Hatchlings | **blushfulblxssom**: Unicorn Cycle, Mono-Moped, Horse Cycle, Dogmobile, Bat Box ×2, Dragon Train |
+| 05:40 | **Mutated_Oof**: Karate Gorilla (MR), Toaster Hat | **AL0HALILYY**: Unicorn Horn |
+| 05:40 | **sandycheeksmovie03**: Balloon Unicorn (FR), Harp Seal (MR), Dragonfruit Fox, Pink Cat Ear Headphones, Cotton Candy Hat, Burger Boots, Thinking Hat, Ice Cream Heels | **Sarah72042**: Owl (FR) |
+| 05:40 | **13kdiino**: Haetae (FR), Kangaroo (MFR) | **ALM0STLOGAN**: Frost Unicorn (MFR) |
+| 05:40 | **Vanlyzn30**: Ezo Flying Squirrel ×4 | **elanite12**: Ride-A-Pet Potion |
+| 05:40 | **desiredcupcakee**: Haetyphoon (M), Jester Dragon (MFR), Red Dutch Guinea Pig (NFR), Unicorn Horn, Ice Cream Cone Hat | **JasperCJ161**: Frostbite Bear (MFR) |
+| 05:40 | **kaylamicmi**: Kangaroo (R) | **OscarSantiss**: Drake (MR) |
+| 05:40 | **lolppp0vld**: Undead Jousting Horse (FR) | **Imhispatato**: Cow (FR) |
+| 05:40 | **IconsChew**: Mini Pig (FR), Cherry-On-Top ×2, 2022 Birthday Cupcake Shoes, Kangaroo (R) | **Altqueen166**: Crocodile (MFR) |
+| 05:40 | **Ikanmasku**: Strawberry Hatchlings ×2 | **lkmsdfw**: Turtle (FR) |
+| 05:40 | **Vanlyzn30**: Ezo Flying Squirrel ×16 | **ansophiaq**: Ride-A-Pet Potion ×4 |
+| 05:40 | **syavcas**: Arctic Hare, Bat, Liger ×2, Maleo Bird, Mongoose ×2, Kid Goat, Nutcracker Squirrel | **melynagamer3**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
