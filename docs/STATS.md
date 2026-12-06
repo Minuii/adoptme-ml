@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 10:15 UTC by the scrape workflow._
+_Updated 2026-12-06 10:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 10:15 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 131,986 | 2026-12-06T10:15 |
+| elve | 26 | 132,864 | 2026-12-06T10:24 |
 
-## AMVGG completed trades: 118,629 total
+## AMVGG completed trades: 118,690 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 2,581 |
+| 2026-12-06 | 2,642 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 10:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:15 | **Furryinreallaif**: German Shepherd | **l_ewes**: Ride-A-Pet Potion |
-| 10:15 | **Xg_12399**: Haetae (R), Peppermint Penguin (R) | **EcommonSense**: African Wild Dog (FR) |
-| 10:15 | **CEMEH_HOCKOB**: Ride-A-Pet Potion | **lo0vyyu**: Crystal Egg ×17 |
-| 10:15 | **Floppybunny_4662**: Cow (FR), Green-Chested Pheasant (N) | **saturnaligator**: Glormy Hound (NFR), Mule (MFR) |
-| 10:15 | **Ixshsea**: Sushi Penguin (NFR), Sushi Penguin (N) ×2, Fly-A-Pet Potion ×2 | **pacetes41**: Tortoiseshell Guinea Pig (R), Tortoiseshell Guinea Pig |
-| 10:15 | **DefinitelyNotCha6**: Banana Car, Bee Shuttle, Choo Choo Train, Dogmobile, Donut Cycle, Hoverboard, SUV, Santa's Sleigh ×2, Traveling House, Unicorn Cycle, Witch's Caravan, Clown Car, Ice Queen Sleigh ×2, Camper Van ×2, Festive Wagon | **nothingtossbd367**: Fly-A-Pet Potion ×4 |
-| 10:15 | **KIVALI_006**: Warthog (MFR) | **Vickersplays**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 10:15 | **Monalin879**: Spring Bunny Hood ×2, Unicorn Backpack, Spring Bunny Feet, Pancake Stack ×2 | **A1TWASH3R3**: Unicorn Horn |
-| 10:15 | **elliema_4**: Meerkat (MFR), Clownfish (MR) | **nehaplayz_yt4**: Ballet Swan (MFR) |
-| 10:15 | **AdecamRaymond**: Ezo Flying Squirrel ×3 | **Sweet_Butter1049**: Ride-A-Pet Potion |
-| 10:15 | **kxcllvs**: Ride-A-Pet Potion ×5 | **Slushyunicorn0**: Owlbear (FR) |
-| 10:15 | **ArdaEOYT**: Mermicorn (MFR), Mermicorn (NFR) | **M3ikho**: Peppermint Penguin (MFR) |
-| 10:15 | **1BaconSusMacy**: Giant Gold Scarab (NFR), Moose Calf (NFR), Pineapple Owl (NFR), Red Dutch Guinea Pig (NFR), Unicorn (MFR) | **Berryvision_fan**: Candyfloss Chick (NFR) |
-| 10:15 | **cofe2_rbx**: Sushi Penguin (N) | **thalia_timothy**: Ezo Flying Squirrel (N) ×2 |
-| 10:15 | **vmpiahs**: Strawberry Hatchlings | **RoBin_So5**: Ezo Flying Squirrel (MFR) |
+| 10:25 | **LOS_GARZA1**: Lion (FR), Kangaroo (FR) | **ALEX_SEG400**: Alpaca (FR) |
+| 10:25 | **lilianorre**: Rain Cloud Hat | **Baba_klava2015**: Fly-A-Pet Potion ×8 |
+| 10:25 | **Filip_7784**: Mini Pig (NFR) | **Luna_9263**: Pelican (NFR) |
+| 10:25 | **iiNicolewii**: Harp Seal (M) | **lalafan966**: Unicorn Horn |
+| 10:25 | **Alex_0v02004**: Skunk (M) | **Kvammletitraketa**: Ezo Flying Squirrel ×7 |
+| 10:25 | **Veronika_17371**: Turtle (FR), Kangaroo (R) | **yagami_light171**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4, Cow |
+| 10:25 | **BladeBallplayerATE**: Mecha Meow (MR) | **Charlie_damilo101**: Fly-A-Pet Potion ×5 |
+| 10:25 | **Tree092109**: Ride-A-Pet Potion | **Kirachka1006**: Panda |
+| 10:25 | **enchxntedwhispers**: Ride-A-Pet Potion ×2, White Chef Hat | **Fankast227**: Ezo Flying Squirrel (N) |
+| 10:25 | **YOKOZ303**: Thunderfisher (M) | **blak_co7**: Ride-A-Pet Potion |
+| 10:25 | **ally_28901**: Pet Handler Pro Certificate | **Oceane_chicalinda**: Shetland Pony Dark Brown (M) |
+| 10:25 | **MiLaNa06588**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 | **Melina16l**: Border Collie (R) |
+| 10:25 | **yeetimaheadout7**: Zombie Wolf (NFR), Halloween Evil Dachshund (N) | **zzzzzxxxxxwr9**: Reindeer (NF), Fly-A-Pet Potion, Pet Handler Pro Certificate |
+| 10:25 | **Noahisthebestaltx**: Strawberry Hatchlings (N) | **varmitrof**: Dragonfruit Fox (MFR), Drake (MFR), Admin Vision Cap |
+| 10:25 | **a1dennxq**: Pumpkin Friend (N) | **5A2here**: Pumpkin Friend ×3 |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
