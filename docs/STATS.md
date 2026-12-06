@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 10:25 UTC by the scrape workflow._
+_Updated 2026-12-06 10:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 10:25 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 132,864 | 2026-12-06T10:24 |
+| elve | 26 | 132,949 | 2026-12-06T10:31 |
 
-## AMVGG completed trades: 118,690 total
+## AMVGG completed trades: 118,692 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 2,642 |
+| 2026-12-06 | 2,644 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,6 +39,8 @@ _Updated 2026-12-06 10:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:30 | **quazza2**: Fly-A-Pet Potion ×2 | **Dimadyra00**: Jester Dragon |
+| 10:30 | **Pebble_llShelly**: Water Rabbit (MFR) | **CAXAROK202494**: Munchkin Cat |
 | 10:25 | **LOS_GARZA1**: Lion (FR), Kangaroo (FR) | **ALEX_SEG400**: Alpaca (FR) |
 | 10:25 | **lilianorre**: Rain Cloud Hat | **Baba_klava2015**: Fly-A-Pet Potion ×8 |
 | 10:25 | **Filip_7784**: Mini Pig (NFR) | **Luna_9263**: Pelican (NFR) |
@@ -52,8 +54,6 @@ _Updated 2026-12-06 10:25 UTC by the scrape workflow._
 | 10:25 | **ally_28901**: Pet Handler Pro Certificate | **Oceane_chicalinda**: Shetland Pony Dark Brown (M) |
 | 10:25 | **MiLaNa06588**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 | **Melina16l**: Border Collie (R) |
 | 10:25 | **yeetimaheadout7**: Zombie Wolf (NFR), Halloween Evil Dachshund (N) | **zzzzzxxxxxwr9**: Reindeer (NF), Fly-A-Pet Potion, Pet Handler Pro Certificate |
-| 10:25 | **Noahisthebestaltx**: Strawberry Hatchlings (N) | **varmitrof**: Dragonfruit Fox (MFR), Drake (MFR), Admin Vision Cap |
-| 10:25 | **a1dennxq**: Pumpkin Friend (N) | **5A2here**: Pumpkin Friend ×3 |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
