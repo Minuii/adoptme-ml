@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 16:25 UTC by the scrape workflow._
+_Updated 2026-12-06 16:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 16:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 18,943 | 2026-12-06T16:25 |
-| elve | 26 | 157,541 | 2026-12-06T16:25 |
+| amvgg | 26 | 19,212 | 2026-12-06T16:30 |
+| elve | 26 | 157,629 | 2026-12-06T16:31 |
 
-## AMVGG completed trades: 120,928 total
+## AMVGG completed trades: 120,968 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 4,880 |
+| 2026-12-06 | 4,920 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 16:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:25 | **RipQT_LY1**: Ride-A-Pet Potion, Chocolate Chow-Chow | **momy_aboba0**: Gingerbread Reindeer (FR) |
-| 16:25 | **943049209d**: Cabbit (R), Ride-A-Pet Potion, Chihuahua ×2 | **love_eelleenn**: Candicorn (R), Munchkin Cat (FR), Unicorn (N) |
-| 16:25 | **AltForGgg1**: Lava Wolf (MFR), Crocodile (R) | **smccon007**: Mule (MR), German Shepherd (MFR) |
-| 16:25 | **mx_xsey**: Ride-A-Pet Potion ×4, Chihuahua ×2, Rain Boots | **Artofwar_Darkxwolf17**: Mochi Meow (MFR) |
-| 16:25 | **1qwerty6709**: Velocirooster (MFR), Puffin (MFR), Dragonfruit Fox (MFR) | **namerb11**: Albino Monkey (MFR) |
-| 16:25 | **Markadrianblox**: Cattuccino (MR) | **sicklosergirl**: Pet Handler Pro Certificate, Ride-A-Pet Potion |
-| 16:25 | **TheBiggestBigBack109**: Strawberry Shortcake Bat Dragon (NFR), Hare (MFR) | **mesherinmaz**: Owlbear (MFR), Dango Penguins (MFR), Pupcicle (MFR) |
-| 16:25 | **eupfdiva**: Zombie Wolf | **Tortik08e8**: Ride-A-Pet Potion |
-| 16:25 | **selene_ladelgadaxd**: Fly-A-Pet Potion, Standard Gorilla Box | **s0ul1n1**: Alley Cat |
-| 16:25 | **Millionsrr**: Chocolate Chip Bat Dragon (FR), Spring Bunny Hood, Fly-A-Pet Potion, Candy Flare Mega Neon Paint | **oxvivv**: Arctic Reindeer (FR) |
-| 16:25 | **Gamerqueen1255**: Ezo Flying Squirrel ×17, Ride-A-Pet Potion | **s0ul1n1**: Puptune (MFR) |
-| 16:25 | **brqddz**: Giraffe (FR) ×2, Frost Dragon (FR), Parrot (FR), African Wild Dog (FR), Evil Unicorn (FR) ×3, Kangaroo (FR), Hare | **AMILIA_CANDY**: Blazing Lion (MFR) |
-| 16:25 | **ben_ren0**: Strawberry Shortcake Bat Dragon (NFR) | **tokyozxvi**: Blazing Lion (FR) |
-| 16:25 | **Liliia_FunGames**: Jester Dragon (NFR) | **codeinovnay**: Strawberry Hatchlings (FR) |
-| 16:25 | **GeneralPatrick_14**: Sugar Axolotl (MFR) | **demogigogi**: Blazing Lion (FR) |
+| 16:30 | **Altaccountamvgg1**: Jester Dragon (FR) | **NIKO7830153738**: Ride-A-Pet Potion ×5 |
+| 16:30 | **Lumina20265**: Ride-A-Pet Potion | **coolgamerx111**: Scarebear |
+| 16:30 | **startadm0**: Haetyphoon (R), Kappakid, Steppe Lion | **edadeop8**: Jester Dragon |
+| 16:30 | **GLOB4L_W4RM1NG**: Easter Egg Friends | **pnkstrzfy**: Crystal Egg ×9 |
+| 16:30 | **zxl0106**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **coolgamerx111**: Polar Bear (R) |
+| 16:30 | **peachyrei_8**: Arctic Dusk Dragon (NFR) | **vmpiahs**: Strawberry Hatchlings (FR) |
+| 16:30 | **ItzSlima**: Fly-A-Pet Potion | **onyx11414**: Kitty Biscuit, Ride-A-Pet Potion |
+| 16:30 | **veiqxz_x**: Cow (NFR) | **olibia72981**:  |
+| 16:30 | **starting_over0983**: Angel Wings | **lypsi0**: Turtle (FR), Fly-A-Pet Potion ×2 |
+| 16:30 | **Milk_Roblox3001**: Ride-A-Pet Potion, Admin Abuse Egg, Purrowl, Retired Egg ×8 | **hheekiee**: Ezo Flying Squirrel ×5 |
+| 16:30 | **510478**: Christmas Pudding Pup (MFR), Pet Handler Pro Certificate | **Presentformery**: Rainbow Maker |
+| 16:30 | **kutedrakeuwu**: Strawberry Hatchlings (N), Ride-A-Pet Potion | **Presentformery**: Strawberry Hatchlings (NFR) |
+| 16:30 | **linksss12401**: Ezo Flying Squirrel ×8 | **cirocrack2020**: Fly-A-Pet Potion |
+| 16:30 | **dangy_gorunfish**: Ride-A-Pet Potion | **sssouleatr**: Lava Wolf |
+| 16:30 | **xCemalSad**: Phoenix (R), Golden Griffin (R), Metal Ox, Ride-A-Pet Potion ×2, Diamond Mahi Mahi | **FRIK_RR**: Ancient Dragon (MFR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
