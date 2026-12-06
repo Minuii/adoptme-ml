@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 22:31 UTC by the scrape workflow._
+_Updated 2026-12-06 22:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 22:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 36,079 | 2026-12-06T22:30 |
-| elve | 26 | 182,284 | 2026-12-06T22:31 |
+| amvgg | 26 | 36,487 | 2026-12-06T22:40 |
+| elve | 26 | 183,219 | 2026-12-06T22:40 |
 
-## AMVGG completed trades: 123,294 total
+## AMVGG completed trades: 123,358 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 7,246 |
+| 2026-12-06 | 7,310 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 22:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:25 | **KanskjeMatilde**: Owlbear (NFR), Kangaroo (FR), Fly-A-Pet Potion | **AL1C3W0RLDD**: Mini Pig (FR) |
-| 22:25 | **juniorelpepe27**: Mini Pig (FR), Goose (FR), Cabbit (FR), Tiny Wings | **incisingg**: Cryptid (FR) |
-| 22:25 | **sweetlittlegf**: Strawberry Hatchlings, Strawberry Shortcake Bat Dragon Backpack, Fly-A-Pet Potion | **SonAmyshiperfanOwO**: Unicorn Horn |
-| 22:25 | **Cate_2588**: Silverback Gorilla (MFR), Yeti (MFR) | **cuthbertbean**: Gaelic Fae (MFR), Ring-Tailed Lemur (MFR) |
-| 22:25 | **glbfutb**: Chocolate Dutch Guinea Pig (N) | **Greenville753**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 |
-| 22:25 | **maayanweis**: Alpaca, Siamese Cat (NFR), Ride-A-Pet Potion ×3 | **Hikonik**: Munchkin Cat (MFR) |
-| 22:25 | **Avlyxa**: Strawberry Tortle (FR), Strawberry Hatchlings, Fly-A-Pet Potion | **horusbo111**: Cabbit (FR) |
-| 22:25 | **XzNovaLoDragonOzX53**: Turtle (FR), Jousting Horse (R) | **Fur0kan_344**: Golden Rat (MFR), Ride-A-Pet Potion ×4 |
-| 22:25 | **TomatoKetchup1999**: Shark Puppy (R), Ride-A-Pet Potion, Fly-A-Pet Potion | **Chicken_Drumsticksss**: Border Collie (FR) |
-| 22:25 | **ni1zuua**: Owlbear (R), Goat (R), Pupcake, Rose Quartz Glow Mega Neon Paint | **Geekbobelealt**: Alley Cat (NFR) |
-| 22:25 | **lqxyii**: Christmas Pudding Pup (MFR), Baku (MFR) | **amvggtradingalt9**: Puffin (MFR) |
-| 22:25 | **Sergegorely8866**: Turtle (FR) | **fifi_kikie**: Strawberry Hatchlings ×2 |
-| 22:25 | **TheKindAndOnly**: Strawberry Hatchlings, Munchkin Cat (R), Flash Weasel, Propeller Hat, Spring Bunny Nose, Pet Handler Pro Certificate | **AL1C3W0RLDD**: Sugar Glider (FR) |
-| 22:25 | **phojn14**: Cake Friend | **clearlythorn**: Crystal Egg ×11 |
-| 22:25 | **tabanhhghsbsjd**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion | **Culimundimulo**: Turtle (FR), Siamese Cat (R) |
+| 22:40 | **Vaynebaby**: Cryptid (R), Cow (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3, Snow Monkey, Snowball Pet, Pineapple Owl, Ice Cube (MR), Red Panda (MR), Winter Fawn (M), Moonbeam Butterfly, Rainbow Stroller, Super Saru, Berry Cool Cube | **KatmOOn216**: Balloon Unicorn (FR) |
+| 22:40 | **frasle**: Balloon Unicorn (FR), Sugar Glider (FR) | **Holahola3469**: Owl (FR) |
+| 22:40 | **joincupcakie**: Alpaca (MFR) | **francii123417**: Hot Doggo (MFR), 2022 Birthday Cupcake Shoes, Ezo Flying Squirrel (MFR), Spring Bunny Feet, Spring Bunny Nose |
+| 22:40 | **Ari_Blays**: Flamingo (NFR), 2022 Birthday Confetti Cannon | **milkwars**: Majestic Pony (MFR), Swan (MFR) |
+| 22:40 | **yk_xinn**: Ride-A-Pet Potion | **Reveknalt1**: Mermaid Splash Mega Neon Paint |
+| 22:40 | **Nik6329c**: Fly-A-Pet Potion | **camila_louca220**: Dragonfruit Fox |
+| 22:40 | **S24k_lanae**: Retired Egg ×2 | **sergiosalom**: Clockwork Mouse |
+| 22:40 | **beatsvic**: Candyfloss Chick (FR) | **Adopteme5312**: Sushi Penguin (MFR) |
+| 22:40 | **otonite7**: Giraffe (NFR), Frost Dragon (FR), Frost Unicorn (MFR), Cow (M), Jellyfish (MFR), Copycat (MFR) ×5, Owlbear (MFR), Owlbear (MR), Rainbow Maker, Arctic Dusk Dragon (MFR), Pig | **Marilynbrandt662**: Giraffe (MFR) |
+| 22:40 | **Batmangal4eva**: Dalmatian (FR), Arctic Fox | **AUTOINPUT**: Strawberry Hatchlings (NFR) |
+| 22:40 | **Jemmajustslayy**: Mermicorn, Coconut Friend (R), Skelicorn (R) | **youare_DYRA**: Turtle (FR) |
+| 22:40 | **camie_k1tty**: Diamond Mahi Mahi ×5 | **Kitty_1b**: Diamond Mahi Mahi (N) |
+| 22:40 | **izrsem**: Cherry Blossom Hang Glider | **FereVse**: Spring Bunny Hood |
+| 22:40 | **10maya_140311**: Royal Corgi (MFR) | **gag_gaag**: Brown Springer Spaniel (MFR), Elephant (R), Ride-A-Pet Potion |
+| 22:40 | **bebra56348**: Copycat | **XxNekito_KawaiiixX2**: Dango Penguins ×2 |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
