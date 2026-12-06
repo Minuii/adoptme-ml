@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 11:46 UTC by the scrape workflow._
+_Updated 2026-12-06 11:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 11:46 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 138,063 | 2026-12-06T11:45 |
+| elve | 26 | 138,889 | 2026-12-06T11:55 |
 
-## AMVGG completed trades: 119,089 total
+## AMVGG completed trades: 119,137 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 3,041 |
+| 2026-12-06 | 3,089 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 11:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:40 | **Gamerqueen1255**: Ezo Flying Squirrel ×17, Fly-A-Pet Potion | **oxuisu**: Bunny Swirl (M), Spring Bunny Hood |
-| 11:40 | **Alliexxzc**: Unicorn (N), Ride-A-Pet Potion | **Bamboleylo2026**: Ezo Flying Squirrel (N) ×2 |
-| 11:40 | **catboytoji4**: Strawberry Penguin | **miha040211**: Heart Potion |
-| 11:40 | **zachzifish**: Parrot (FR), Crow (FR), Evil Unicorn (FR), Happy Clam (MR), Goose (FR), Mini Pig (FR), Alpaca | **K1MM007**: Balloon Unicorn (NFR) |
-| 11:40 | **Zarinka564**: Shrew (R) | **asharmyforlifs**: Fly-A-Pet Potion ×3 |
-| 11:40 | **Army_9290**: Hare | **Khadiheart**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 11:40 | **Bluberry040**: Ride-A-Pet Potion ×18 | **Cosmo_syx**: Kangaroo (FR) |
-| 11:40 | **dovalyu**: T-Rex (NFR) | **asharmyforlifs**: Fly-A-Pet Potion ×3 |
-| 11:40 | **soul1nquestion**: Black Macaque (MFR), Pet Handler Pro Certificate, Butter Knife, Catte | **limesparklingwater2**: Super Saru (MFR) |
-| 11:40 | **cutestbrunettes**: Black Springer Spaniel (MFR), Puffer Fish (MR) | **Khadiheart**: Ice Cream Hermit Crab (MFR) |
-| 11:40 | **S1ck_Rabb1t**: Ezo Flying Squirrel ×2 | **Ugcihdi**: Ride-A-Pet Potion |
-| 11:40 | **Drawingqccount**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Pet Handler Pro Certificate | **Cosmo_syx**: Dango Penguins (N) |
-| 11:40 | **Valopraa**: Owl (FR), Gecko Ducky (M) | **Dovakhiin1205**: Strawberry Shortcake Bat Dragon (FR), Arctic Reindeer (NFR), Hedgehog (FR), Siamese Cat (FR) |
-| 11:40 | **Krevetka1057**: Badger (M), Muskrat (M) | **kxcllvs**: Fly-A-Pet Potion |
-| 11:40 | **CEMEH_HOCKOB**: Fly-A-Pet Potion, Ride-A-Pet Potion, Chameleon ×16 | **Evgen_128**: Toaster Hat |
+| 11:55 | **Dumbhead104**: Water Opossum (M) | **kraket127**: Ride-A-Pet Potion |
+| 11:55 | **the_gido9fan2**: Lion (FR), Pig (FR) | **flower_1851**: Turtle (FR) |
+| 11:55 | **MrsJane07**: Toucan (R), Gold Mahi Mahi (N), Diamond Mahi Mahi, Golden Griffin, Pain au Chat, Winter Fawn | **Oh_Ferrrrran**: Ride-A-Pet Potion |
+| 11:55 | **adoptmegurl52113**: Peppermint Penguin (NFR), Ghostly Cat (M), Cerberus (R) | **francii123417**: Field Mouse (MFR), 2022 Birthday Cake, Unicorn Horn |
+| 11:55 | **Cookie_cat20201**: Lynx (MFR) | **GUODTIK**: Strawberry Hatchlings |
+| 11:55 | **gigigiguhuhuh**: Turtle (FR), Fly-A-Pet Potion ×2 | **kuklajulek1**: Strawberry Hatchlings ×2 |
+| 11:55 | **bella102935**: Ice Cream Cone Hat, Dango Penguins | **Roble_2023**: Husky (N) |
+| 11:55 | **Tinkerbell_pop**: Strawberry Shortcake Bat Dragon (FR), Ezo Flying Squirrel | **LoveeSpongeBob**: Chocolate Chip Bat Dragon (FR), Ezo Flying Squirrel (N) |
+| 11:55 | **Mialove_cat1**: Shiba Inu (NR) | **Hika65405**: Ezo Flying Squirrel ×2 |
+| 11:55 | **bella102935**: Dragonfruit Fox, Ride-A-Pet Potion | **evescupid**: Husky, Flower Power Duckling |
+| 11:55 | **FunDayDwH**: Dango Penguins ×4, Vanilla Penguin | **0STEP0SIS**: Dango Penguins (N) |
+| 11:55 | **angelicpretti**: Rainbow Maker | **charmiholding**: Strawberry Hatchlings (NFR) |
+| 11:55 | **Polinka1234337**: Shark Puppy, Black Macaque, Yeti, Snowball Pet, Panda, Black Springer Spaniel, Water Rabbit, Peach Owl, Grave Owl, Horse, Pupcake, Pink Betta Fish, Penguin, Sushi Penguin, Husky, Hamster, Great Pyrenees, Pink Heart Glasses | **kupah145**: Sushi Penguin (MFR) |
+| 11:55 | **pinkytedslovie**: Ride-A-Pet Potion | **Shoping2022**: Shiver Wolf, Chameleon, Sweetheart Rat |
+| 11:55 | **maxito_elprouy**: Strawberry Hatchlings (N), Siamese Cat (FR), Frost Unicorn (R), Border Collie, Kitty Biscuit | **BlockJvBuilderKvRock**: Blazing Lion (FR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
