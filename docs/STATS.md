@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 06:01 UTC by the scrape workflow._
+_Updated 2026-12-06 06:10 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 06:01 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 114,578 | 2026-12-06T06:01 |
+| elve | 26 | 115,515 | 2026-12-06T06:10 |
 
-## AMVGG completed trades: 117,487 total
+## AMVGG completed trades: 117,521 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 1,439 |
+| 2026-12-06 | 1,473 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 06:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:00 | **FlyToTheSaturn**: Panda Pal, Staff Ingredient, Magic House Door, Discosplosion, Unicorn Leash, Octopus Plush, Marsh Plush, Polar Bear Plush, Axe Rattle, Money Rattle, Turkey Plush, Cookie Dough Plush ×3, Banana Pogo ×2, Balloons, Candle | **Crystaljunes**: Fly-A-Pet Potion ×4 |
-| 06:00 | **Youdi_off**: Ride-A-Pet Potion ×2 | **arisheee86**: Unicorn ×2 |
-| 06:00 | **clalouetciedh**: Dragonfruit Fox ×4 | **ikabackflip**: Fly-A-Pet Potion ×4 |
-| 06:00 | **Kateice157**: Balloon Unicorn (FR), Chocolate Chip Bat Dragon (NFR) | **kaylamicmi**: Frost Dragon (FR) |
-| 06:00 | **illfindmyselfaremedy**: Cow (FR), Alley Cat | **rip18082010**: Dango Penguins (MFR) |
-| 06:00 | **mambysx**: Ride-A-Pet Potion | **Amaradise**: Samoyed (M) |
-| 06:00 | **kawiilkris**: Fly-A-Pet Potion ×2 | **ninjalegend894**: Mermaid Mansion |
-| 06:00 | **zovrza**: Hedgehog (FR) | **captaincream74**: Hedgehog |
-| 06:00 | **zovrza**: African Wild Dog (FR), Spring Bunny Feet, Ride-A-Pet Potion | **iaMatthieu1**: African Wild Dog |
-| 06:00 | **zovrza**: Giant Panda (FR) | **Sofia0001d**: Giant Panda |
-| 06:00 | **Z1NCHES**: Mini Pig (FR), Ride-A-Pet Potion | **Sharpie_pies**: Kangaroo (FR), Turtle (FR) |
-| 06:00 | **Thecatonthemat8**: Ezo Flying Squirrel ×16, Paint Sealer ×2 | **illfindmyselfaremedy**: Shark Puppy (R) |
-| 06:00 | **PrisonLifePro106**: Chicken (MFR) | **33cruze**: Turtle (FR) |
-| 06:00 | **Clxntneau1**: Dango Penguins ×3 | **Gomor_2016**: Arctic Dusk Dragon (R) |
-| 05:55 | **Vanlyzn30**: Ezo Flying Squirrel ×4 | **immimi36**: Ride-A-Pet Potion |
+| 06:10 | **vupxric**: Frost Dragon (FR), Hedgehog (FR), Ring-Tailed Lemur (MFR), Harp Seal (MFR), Chocolate Dutch Guinea Pig (MFR), Unicorn Horn, Frost Fury (R), Ballet Swan | **3LL1SV1BE**: Owl (NFR) |
+| 06:10 | **Vanlyzn30**: Ezo Flying Squirrel ×8 | **wrawixx**: Ride-A-Pet Potion ×2 |
+| 06:10 | **zxl0106**: Ride-A-Pet Potion | **kluomsi**: Teddy Bear Friend ×17 |
+| 06:10 | **heyzendaya**: French Bulldog | **DidIJustMakeThisAcc**: Ride-A-Pet Potion |
+| 06:10 | **Bajjajajajkdks**: Fly-A-Pet Potion ×2 | **LieuweGeerte07**: Hooray ×10 |
+| 06:10 | **Elmasinsano_392**: Clover Cow (NR), Easter Bunny ×2 | **Nik6329c**: Fly-A-Pet Potion |
+| 06:10 | **c0ba4kin**: Ezo Flying Squirrel ×2 | **El_t1ntero**: Ride-A-Pet Potion |
+| 06:10 | **reixylz_8**: Goose (FR), Cabbit (FR), Tutu, Glamicorn Purse Pet, Jeff's Nametag, Puddleducks Hood | **isaa5332**: Hedgehog (FR) |
+| 06:10 | **JasperCJ161**: Candy Hare (MFR), Great Pyrenees (MFR), Peach Owl (MFR), Guardian Lion (MFR), Happy Duckling (MR) | **cutezxnat**: Many Mackerel (MFR) |
+| 06:10 | **Gomor_2016**: Dango Penguins | **xXNarynaryXx**: Husky |
+| 06:10 | **inquireese**: Fly-A-Pet Potion ×3, Pet Handler Pro Certificate ×4 | **quinniaqila**: Rain Cloud Hat |
+| 06:05 | **HuGe_123cAt**: Fly-A-Pet Potion ×7, Fossil Egg | **BlockJvBuilderKvRock**: Ride-A-Pet Potion ×13 |
+| 06:05 | **arrozconleche1234648**: Ride-A-Pet Potion | **cinnnaabun**: Harp Seal |
+| 06:05 | **100PercentWinRateHax**: Strawberry Tortle, Strawberry Hatchlings ×6, Harp Seal (N), Ghostly Cat (M), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Catte, Golden Hamster, Pupcicle, Rainbow Trout (M), Oakee Wizard (N), Emberlight | **lockefoo**: Evil Unicorn (FR) |
+| 06:05 | **whosliae**: Fly-A-Pet Potion ×2, Chocolate Dutch Guinea Pig | **cxlliomiaw**: Jester Dragon (FR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
