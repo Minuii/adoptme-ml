@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 08:40 UTC by the scrape workflow._
+_Updated 2026-12-06 08:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 08:40 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 125,810 | 2026-12-06T08:40 |
+| elve | 26 | 125,887 | 2026-12-06T08:46 |
 
-## AMVGG completed trades: 118,148 total
+## AMVGG completed trades: 118,193 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 2,100 |
+| 2026-12-06 | 2,145 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 08:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:35 | **AllHallowEvening**: Groundhog | **mychemgeek**: French Bulldog (NR) |
-| 08:35 | **rr3llyya**: Chihuahua ×14, Ezo Flying Squirrel | **neevckbb**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 08:35 | **Epic777378**: Elephant (FR) | **twixxiss1**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Munchkin Cat, Burger Bear, Count Slothula |
-| 08:35 | **Myanmeowi**: Shark Puppy (NR) | **Eugenia873**: Arctic Fox (NFR), Jester Dragon (NFR) |
-| 08:35 | **Mochi_Bunno**: Unicorn | **notoliviamembex**: Crystal Egg ×18 |
-| 08:35 | **Evelina22super**: Dotted Eggy (MR) | **the3reveng**: Ride-A-Pet Potion ×2 |
-| 08:35 | **1kweezzee**: Albino Gorilla (R) | **Ixshsea**: Fly-A-Pet Potion |
-| 08:35 | **hunterwarrior378**: Werewolf (FR) ×9, Chocolate Dutch Guinea Pig ×3 | **kamiqwees**: Parrot (FR) |
-| 08:35 | **Trolly_115**: Ride-A-Pet Potion | **quiite_potato**: Ezo Flying Squirrel ×2 |
-| 08:35 | **TrvstedEmX**: Turtle (FR) | **ksuwexi12**: Siamese Cat (FR), Fly-A-Pet Potion |
-| 08:35 | **Cyber_Duck089**: Ice Wolf (R) | **LYIZA_1976**: Pet Handler Pro Certificate |
-| 08:35 | **kumyky844**: Ezo Flying Squirrel ×3, Fairytale Egg | **zee55510**: Ride-A-Pet Potion |
-| 08:35 | **goddess_godcatreal**: Chocolate Dutch Guinea Pig (N), Chocolate Dutch Guinea Pig ×2, Stray Cat Dragon (N), Skelicorn (N) ×2, Rain Cloud Hat, Banana Hat ×2, Bready Necklace, Ice Cream Heels | **Lucika5hun**: Chocolate Dutch Guinea Pig (MR) |
-| 08:35 | **Vallriena**: Strawberry Shortcake Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (NFR), Candyfloss Chick (FR) | **ImNotKesnielGaming**: Owl (FR) |
-| 08:35 | **foovva**: Turtle (FR) | **Dariadieblabka**: Kangaroo (FR), Frost Fury (FR) |
+| 08:45 | **cuteanya_7**: Pupcake (N) | **Adoptme_tradingalt5**: Happy Duckling (N) |
+| 08:45 | **aannyy09twoaccount**: Tri-horned Treehopper | **Ixshsea**: Fly-A-Pet Potion ×3 |
+| 08:45 | **chantking0910**: Balloon Unicorn (FR), Flamingo (FR) | **blackwing429**: Parrot (FR), Cow (FR) |
+| 08:45 | **BIg_BoRdy**: Snow Monkey (MFR), Happy Duckling (MFR), Strawberry Hatchlings, Fly-A-Pet Potion ×2 | **Kailaffie**: Christmas Pudding Pup (MFR) |
+| 08:45 | **lili270811**: Dalmatian (FR) | **ImInYourCloset_Hi1**: Chocolate Chip Bat Dragon (FR), Strawberry Hatchlings, Arctic Dusk Dragon (FR) |
+| 08:45 | **SOuLKeY61**: Pink Butterfly Wings, Gold Tiara | **daxalikee2001**: Triple Stroller |
+| 08:45 | **aydachan200311**: Ride-A-Pet Potion ×7 | **wths1n**: Fly-A-Pet Potion ×4 |
+| 08:45 | **Sypex612**: Sushi Penguin (MFR), Ballet Swan (MFR), Unicorn Horn | **luisgamer7467**: Papa Moose (MFR) |
+| 08:45 | **Sypex612**: Haetae (FR) | **luisgamer7467**: Papa Moose (MFR) |
+| 08:45 | **silvergrillx**: Sugar Glider (MFR), Spring Bunny Feet | **sweetang4ll**: Cryptid (NFR), Peppermint Penguin (R), Unicorn Horn |
+| 08:45 | **Sypex612**: Kookaburra (MFR), Glacier Kitsune (MFR) | **pinky_96702**: Caelum Cervi (MFR) |
+| 08:45 | **LORDZ_999**: French Bulldog (MFR) | **charli_fan49**: Black Panther (MFR) |
+| 08:45 | **Kristija071**: Strawberry Hatchlings | **RNG_mrOwO**: Strawberry Tortle |
+| 08:45 | **xXOmq_Ellen123xX**: Sugar Glider (FR), Bush Elephant (FR), Munchkin Cat (FR), Chihuahua (MFR) | **flowleyv1**: Rainbow Maker |
+| 08:45 | **cofe2_rbx**: Ride-A-Pet Potion, Fly-A-Pet Potion | **syavcas**: Ezo Flying Squirrel (N) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
