@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 14:46 UTC by the scrape workflow._
+_Updated 2026-12-06 14:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 14:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 13,664 | 2026-12-06T14:45 |
-| elve | 26 | 150,318 | 2026-12-06T14:46 |
+| amvgg | 26 | 14,220 | 2026-12-06T14:55 |
+| elve | 26 | 151,250 | 2026-12-06T14:55 |
 
-## AMVGG completed trades: 120,245 total
+## AMVGG completed trades: 120,309 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 4,197 |
+| 2026-12-06 | 4,261 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 14:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:45 | **K3llian_3**: Chocolate Dutch Guinea Pig (MR), Munchkin Cat, Pig (R), Castle Hermit Crab (M) | **MARYM3E**: Dalmatian (FR) |
-| 14:45 | **aliir1875**: Strawberry Hatchlings | **Gonzpro5858**: Fly-A-Pet Potion ×9 |
-| 14:45 | **Wriothesleysy**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×8 | **Kety222222222**: Frostbite Bear (FR) |
-| 14:45 | **itspponcaci**: Golden Jaguar, Red Squirrel | **caxarok_ponosik52**: Great Pyrenees |
-| 14:45 | **aestethic_boba12**: Tiny Wings, Pancake Stack | **LoveMeganFromKatseye**: Shiver Wolf (R), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 |
-| 14:45 | **dilanfabian13**: Rhino (NFR) | **AVAO_120201**: Pet Handler Pro Certificate ×2 |
-| 14:45 | **MashaUbiwaschka**: Ride-A-Pet Potion | **9Bunny6498**: Crystal Egg ×18 |
-| 14:45 | **Scarrscarrscar**: Moose Calf (MR), Albino Bat (MFR), Chihuahua (M) | **bubbleaxolot**: Binturong (MR), Great Pyrenees (M), Sweetheart Rat (MFR), Catte (M), General Sheepdog (MFR), Toy Poodle (MR), Peach Owl (N) |
-| 14:45 | **Rongirl02**: Munchkin Cat, Copycat, Fly-A-Pet Potion, Munchkin Cat (R) | **im_espiamba2010**: Sugar Glider (R) |
-| 14:45 | **phuongbons4**: Strawberry Hatchlings, Count Slothula ×2 | **pqpq_aa**: Candicorn |
-| 14:45 | **deadpo0l293**: Ride-A-Pet Potion ×3 | **sophiemakaka123**: Bunny Swirl (NR) |
-| 14:45 | **kathlike82210**: Giraffe (NFR), Giant Panda (NFR), Chocolate Chip Bat Dragon (MFR) | **Paletazow**: Bat Dragon (FR) ×2 |
-| 14:45 | **lhfshkg**: Ride-A-Pet Potion ×16, Fly-A-Pet Potion | **zzingzzing090221**: Kangaroo (FR) |
-| 14:40 | **GamerJazmin_Sofi123**: Little Lamb (M), Donkey (M), Squid, Diamond Mahi Mahi | **hahatyn2024**: Pet Handler Pro Certificate |
-| 14:40 | **bloxfruitfromzerotoh**: Vampire Dragon (NFR), Ballet Swan (NR) | **garinha_500**: Haetyphoon ×15 |
+| 14:55 | **9ouoiucdr5**: 2021 Uplift Butterfly, Chihuahua, Ice Cube, Dilophosaurus, Boohoo | **carinaMaria20191**: Electric Tide Mega Neon Paint |
+| 14:55 | **narcicil654**: African Wild Dog, Candicorn (FR) | **OMGITSMACKENZIE6**: Parrot (FR) |
+| 14:55 | **n_iaromienk2010**: Ride-A-Pet Potion ×15 | **krot_bo11**: Candicorn (R) |
+| 14:55 | **AzamatR11**: Kangaroo (FR) | **Baba_klava2015**: Fly-A-Pet Potion ×10 |
+| 14:55 | **vorvara161**: Ride-A-Pet Potion ×3, Dango Penguins (NR), Husky (R) | **dipxiiid**: Strawberry Hatchlings |
+| 14:55 | **TpaBa_2458**: Ghost Bunny (R), Peach Owl | **R4kert**: Fly-A-Pet Potion |
+| 14:55 | **xXxjoongixXx**: Candyfloss Chick (FR), Candicorn (FR), Ride-A-Pet Potion ×2 | **Dan_g259**: Hot Doggo (FR) |
+| 14:55 | **AXOLOTL_LOVE2547**: Candicorn | **pinkytedslovie**: Strawberry Hatchlings, Pet Handler Pro Certificate |
+| 14:55 | **Epatt9**: Strawberry Hatchlings | **ilovemysercan**: Ezo Flying Squirrel (M), Teddy Bear Friend (M), Clockwork Mouse (M) |
+| 14:55 | **MISCHANYA1890**: Ezo Flying Squirrel (N) ×2, Ezo Flying Squirrel | **lalsakjsja**: Haetyphoon, Retired Egg ×2 |
+| 14:55 | **xbunniiihops**: Latte Kitsune (NFR) | **lapotaxie_ECM**: Merry Mistletroll (MFR), Ride-A-Pet Potion, Chihuahua (N), Pain au Chat |
+| 14:55 | **tinder325**: Fly-A-Pet Potion | **yMMSy**: Chihuahua (N) |
+| 14:55 | **mammamiamim**: Arctic Fox (FR), Ride-A-Pet Potion, Purrowl (N), Hooray Pink Mega Neon Paint, Electric Tide Mega Neon Paint, Sushi Penguin, Glormy Dolphin, Mistletroll (M), Cattuccino (N) | **tinder325**: Arctic Dusk Dragon (NFR) |
+| 14:55 | **TrvstedEmX**: Ezo Flying Squirrel ×9 | **purelygraced**: Fly-A-Pet Potion |
+| 14:55 | **opkvbdw**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion | **crisfarug**: Kangaroo (FR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
