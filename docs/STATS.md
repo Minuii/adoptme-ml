@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 18:15 UTC by the scrape workflow._
+_Updated 2026-12-06 18:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 18:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 24,408 | 2026-12-06T18:15 |
-| elve | 26 | 164,846 | 2026-12-06T18:15 |
+| amvgg | 26 | 24,922 | 2026-12-06T18:25 |
+| elve | 26 | 165,835 | 2026-12-06T18:25 |
 
-## AMVGG completed trades: 121,696 total
+## AMVGG completed trades: 121,797 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 5,648 |
+| 2026-12-06 | 5,749 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 18:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:15 | **Mashka02015**: Count Slothula, Aye Aye (M) | **cdghfdgjjfh576**: Chameleon |
-| 18:15 | **dungeondragons_11**: Happy Duckling (N), Kid Goat (M) | **Ww_ded123**: Clockwork Mouse (N), Ezo Flying Squirrel ×2, Teddy Bear Friend |
-| 18:15 | **LieuweGeerte07**: Ezo Flying Squirrel (N) ×8 | **melondebbieoliver**: Ride-A-Pet Potion ×6 |
-| 18:15 | **0BV1IL0LAA**: Chocolate Chip Bat Dragon (FR) ×2 | **BR0OKBLOODPOP**: Peppermint Penguin (FR), Cow (FR) |
-| 18:15 | **DuckyMuffinz**: Mermaid Splash Mega Neon Paint | **hkkjskdkksk**: Crystal Egg ×18 |
-| 18:15 | **JanaJanjoon11**: Dango Penguins (NFR), Dango Penguins ×2, Chihuahua, Pain au Chat, Dragonfruit Fox | **aumanpu**: Strawberry Tortle |
-| 18:15 | **Zoomek62**: Tiny Wings, Ride-A-Pet Potion | **DawnL9Lighti9Chill19**: Sea Slug (R), Spring Bunny Nose |
-| 18:15 | **Meskinas360**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate, Ride-A-Pet Potion ×5 | **jjnijoy7tc**: Pig (FR) |
-| 18:15 | **Kipko_52**: 2022 Birthday Party Hat | **sh4doww_xx**: Turtle (FR) |
-| 18:15 | **Brooklyn_Ohio**: Ride-A-Pet Potion, Eaten Donut | **vupxric**: Dango Penguins |
-| 18:15 | **villa1603**: Unicorn Ducky | **ayka_aylin29**: Retired Egg ×6 |
-| 18:11 | **ll_90dfhj**: Ride-A-Pet Potion | **Qu33nDQCrimsonO19932**: Guardian Lion (R) |
-| 18:11 | **Lumina20265**: Copycat, Field Mouse, Ballet Swan, Haetyphoon, Lunar Moon Bear (MFR) | **faikubjotch**: Strawberry Hatchlings ×2 |
-| 18:11 | **LillySilly_Yy**: Caterpillar (FR) | **BellaxDerp**: Winged Tiger |
-| 18:11 | **Qwexx0ll**: Mini Pig (FR), Cow (R), Cabbit (FR), Munchkin Cat, Fly-A-Pet Potion | **glbfutb**: Cryptid (FR) |
+| 18:25 | **4kmakeyourday**: Hot Doggo (NFR), Strawberry Hatchlings | **Melisaver123**: Mini Pig (N) |
+| 18:25 | **galaxytab12345**: Strawberry Hatchlings ×2 | **glbfutb**: Cabbit (FR) |
+| 18:25 | **AccountMadeIn20242**: Tiny Wings, Pupcake (MR) | **haylie90kmkh**: Rain Cloud Hat |
+| 18:25 | **Thebossoflaughter**: Mini Pig (N), Cow Loves This Sticker | **Melisaver123**: Goat (MFR) |
+| 18:25 | **Klaysi_flayra**: Ride-A-Pet Potion ×8 | **pearlyskiies**: Dango Penguins (NR) |
+| 18:25 | **MersuJanhir13**: Owlbear (MFR) | **mhmmbrooke**: Moose Calf (MFR), Lamb (MFR), French Bulldog (NR) |
+| 18:25 | **lola46209**: Fly-A-Pet Potion, Stray Cat Dragon (M) | **ghbdtnbr1234**: Ezo Flying Squirrel (N) |
+| 18:25 | **SadiSadie3**: Mini Pig (R), Mini Pig, Tiny Wings, Spring Bunny Hood, Ride-A-Pet Potion ×4 | **toniya2001**: Evil Unicorn (FR) |
+| 18:25 | **Little_Skuz**: T-Rex (NR) | **21Luciaunicornio**: Arctic Dusk Dragon (FR) |
+| 18:25 | **asdwqaojheiu1238**: Chocolate Dutch Guinea Pig (MFR), Ice Golem (FR) | **Cud1es**: SSBD Beanie |
+| 18:25 | **AlesyaFox228**: Clockwork Mouse (M), Ezo Flying Squirrel, Boohoo (N) | **dian_diW**: Ride-A-Pet Potion |
+| 18:25 | **loserr_blxssoms**: Frost Unicorn (MFR), Strawberry Hatchlings (N) | **ice_ido**: Owl (FR) |
+| 18:25 | **RoseHibiscus182**: Cow (R), Irish Elk | **xXVeryCuteCowXx**: Harp Seal (MR), Pig (R) |
+| 18:25 | **0bjectl3x**: Pancake Stack | **CheetahT126**: Ride-A-Pet Potion, Pet Handler Pro Certificate |
+| 18:25 | **lane89033**: Ride-A-Pet Potion ×2 | **dian_diW**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
