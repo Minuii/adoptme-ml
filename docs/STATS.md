@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 20:46 UTC by the scrape workflow._
+_Updated 2026-12-06 20:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 20:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 31,460 | 2026-12-06T20:45 |
-| elve | 26 | 175,167 | 2026-12-06T20:46 |
+| amvgg | 26 | 31,904 | 2026-12-06T20:55 |
+| elve | 26 | 176,105 | 2026-12-06T20:55 |
 
-## AMVGG completed trades: 122,757 total
+## AMVGG completed trades: 122,806 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 6,709 |
+| 2026-12-06 | 6,758 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 20:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:45 | **bedcutepinky23**: Ezo Flying Squirrel ×5 | **ponchikshark9**: Ride-A-Pet Potion |
-| 20:45 | **Flaptzyy_16**: Dango Penguins ×4, Dragonfruit Fox ×3 | **ilovemysercan**: Strawberry Hatchlings |
-| 20:45 | **zoe_mew119**: Mermicorn (R), Goose, Border Collie, Candicorn (R), Grim Dragon (FR) ×2, Pet Handler Pro Certificate, Arctic Fox (R), Pupcake (NR) | **Oliver20717**: Giant Panda (R) |
-| 20:45 | **ThisIsntMyAcc9**: 2022 Birthday Party Hat, Rain Cloud Hat, Tiny Wings | **LUDDE2011SE**: Dalmatian (FR) |
-| 20:45 | **katieplaysxyz**: Fly-A-Pet Potion | **chapa4ka579**: Ezo Flying Squirrel ×10 |
-| 20:45 | **SieunOoOo0**: Ride-A-Pet Potion | **Angelbatista_me2**: Ezo Flying Squirrel ×4 |
-| 20:45 | **PixiePawsTrade**: Dragonfruit Fox ×8 | **AN4AAA4A4**: Strawberry Hatchlings |
-| 20:45 | **0biosly**: Crow (FR), Evil Unicorn (FR), Cerberus (MFR) | **Pelusa_gamer12**: Arctic Reindeer (MFR) |
-| 20:45 | **sIqughtered**: Hedgehog (NFR), Ride-A-Pet Potion ×2 | **cuteheqrtz**: Owl (FR) |
-| 20:45 | **vcloss**: Zombie Chick (M), Cute-A-Cabra (M), Scarecrow Horse (M), Red Cardinal (MR), Candy Hare, Ride-A-Pet Potion | **0_1cactus20**: Longhorn Cow (M) |
-| 20:45 | **laufeyylove**: Polar Bear (N), Kitsune | **Cookie_girl7563**: Strawberry Hatchlings |
-| 20:45 | **dolginlao**: Strawberry Hatchlings, Ezo Flying Squirrel (N), Ride-A-Pet Potion | **eczlipse_2k**: Kangaroo (FR) |
-| 20:45 | **s0larzxxxx**: Ezo Flying Squirrel (N) | **Navilolp**: Ride-A-Pet Potion |
-| 20:45 | **Im_aHallucination**: Pig (N), Shrew | **logyin_8**: Strawberry Hatchlings ×2 |
-| 20:45 | **By_millsjos**: Ezo Flying Squirrel (M) | **Dian5410**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 20:55 | **Lynn_n77**: Fly-A-Pet Potion | **iimarai3**: Flaming Fox |
+| 20:55 | **myska36**: Cabbit (NFR), Bush Elephant (NFR), Strawberry Shortcake Bat Dragon (FR), Owlbear (NFR), Copycat (NFR), Kangaroo (R), Candicorn, Goat (R), Ring-Tailed Lemur (R), Harp Seal (NR), Leopard Shark (N), 2022 Birthday Party Hat, Unicorn Horn, Rain Cloud Hat, Ride-A-Pet Potion ×2, Spring Bunny Nose | **bernabe198**: Crow (NFR) |
+| 20:55 | **ashmartinez641**: Wing Hang Glider | **Konzeqt**: Pet Handler Pro Certificate |
+| 20:55 | **ZTKY98**: Turtle (FR) ×2 | **cryptickittyx**: Great Pyrenees (MFR), Candicorn, Elephant (R), Cattuccino (MFR) |
+| 20:55 | **growagaeden54**: Elephant | **pollosmvg3**: Strawberry Hatchlings |
+| 20:55 | **sqniroo**: Mexican Wolf (MR) | **Kisa_Mika8**: Mexican Wolf (M) |
+| 20:55 | **Yuli_gamer127**: Alpaca (NFR) | **putridiecro**: Cryptid (FR) |
+| 20:55 | **MICROCELE6BRITY**: Pet Handler Pro Certificate | **orla_elizabethx**: Majestic Pony |
+| 20:55 | **Scar_3090**: Arctic Dusk Dragon (MFR) | **outmovezz**: Dango Penguins (MFR), Water Rabbit (M), Harp Seal (N) |
+| 20:55 | **Papitascongaseosa_xD**: Rainbow Maker, Unicorn Horn, Santa Hat, Koi Carp (MR), Chocolate Dutch Guinea Pig | **M4RC0S_R0SSI6**: Alpaca (R), Alpaca ×2 |
+| 20:55 | **regina_12z**: Fly-A-Pet Potion | **eva4ka23443**: Vanilla Penguin (FR) |
+| 20:55 | **Vicloqe**: Tilcayo (R) | **rus_tam06**: Strawberry Hatchlings |
+| 20:55 | **Super_UnicornoPia**: Candicorn | **PR0BMEMO**: Strawberry Hatchlings |
+| 20:55 | **M4RC0S_R0SSI6**: Alpaca (R), Alpaca ×2 | **Papitascongaseosa_xD**: Rainbow Maker, Unicorn Horn, Santa Hat, Koi Carp (MR), Chocolate Dutch Guinea Pig |
+| 20:55 | **Strawluvs_alt2**: Siamese Cat (R), Shark Puppy | **sassukkii**: Alpaca (FR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
