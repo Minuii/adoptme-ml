@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 00:15 UTC by the scrape workflow._
+_Updated 2026-12-06 00:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 00:15 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 91,692 | 2026-12-06T00:15 |
+| elve | 26 | 92,643 | 2026-12-06T00:24 |
 
-## AMVGG completed trades: 116,095 total
+## AMVGG completed trades: 116,178 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 47 |
+| 2026-12-06 | 130 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 00:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:06 | **Lilybeans_2012**: Crocodile, Santa's Sleigh, Festive Deliveries Sleigh, Tulip Stroller | **shizetoi**: Strawberry Hatchlings |
-| 00:06 | **xpys20**: Strawberry Shortcake Bat Dragon (NR), Dalmatian (FR) | **vnessiia**: Owl (FR) |
-| 00:06 | **TheShadoSamurai**: Tilcayo | **archivebni**: Werewolf (FR) |
-| 00:06 | **nita_xx0**: Pain au Chat (N) | **Sxnny_Kylie**: Butter Knife, White Chef Hat, Unfortunate Eyelashes |
-| 00:06 | **SoyMeiGacha**: Munchkin Cat (FR), Goth Shoes, Ride-A-Pet Potion | **maemaemaely**: Strawberry Hatchlings, Gemstone Egg |
-| 00:06 | **Ameera_109**: Dragonfruit Fox | **dumme_kiwi**: Ride-A-Pet Potion ×2 |
-| 00:06 | **Mypetsonic13**: Ride-A-Pet Potion | **Yoyoitsyourboikai**: Drake |
-| 00:06 | **hbvgfhjvsbvvbhcv5**: Ride-A-Pet Potion | **Yoyoitsyourboikai**: Christmas Spirit (N) |
-| 00:06 | **ii_ant4x20c**: Ghost Bunny, Ghost Bunny (R), Marsh Plush ×4, Ghost Bunny (F), Banana Plush, Pet Handler Pro Certificate | **bu_altacct727**: Santa Hat |
-| 00:06 | **Vacia_m78**: Albino Bat, Bunny (N), Penguin, Chestnut Glyptodon, Shetland Pony Dark Brown, Pinkypillar (N), Thunderfisher | **viktoriapotrivay**: Ride-A-Pet Potion |
-| 00:06 | **adoptmejourney83**: Strawberry Hatchlings | **dollxx_zz**: Glacier Kitsune (R), Fly-A-Pet Potion, Pet Handler Pro Certificate ×3, Santa Throne, Ride-A-Pet Potion, River Otter (M) |
-| 00:06 | **MarcusTradesAMVGG**: Cryptid (FR), Strawberry Hatchlings | **maestroYTZ**: Orchid Butterfly (FR), Frost Unicorn (NFR) |
-| 00:06 | **so_imJoys**: Turtle, Snow Monkey (N), Fly-A-Pet Potion, Ride-A-Pet Potion | **Jvlausy**: Cow (FR) |
-| 00:06 | **Aownzis**: Hippogriff (MFR), Pupcicle (MR), Peahen (M) | **aisksiakamxmxdm**: Dragonfruit Fox (MFR) |
-| 00:06 | **add1wxDDD**: Strawberry Shortcake Bat Dragon (FR) | **Flamedemonwolfdark**: Strawberry Hatchlings ×4 |
+| 00:25 | **pupscristian**: Frostbite Bear (MFR), Ring-Tailed Lemur (MFR), Sushi Penguin (MFR), Unicorn Horn | **JasperCJ161**: Pirate Ghost Capuchin Monkey (MFR), Jellyfish (MFR), Ice Cream Cone Hat |
+| 00:25 | **strwbmia**: Giant Panda (FR) | **Ifrbedyingouthere**: Strawberry Hatchlings (NFR) ×2 |
+| 00:25 | **cesar_tv1**: Kitsune (MFR), Ice Golem (FR), Phoenix (NFR), Pupcake (M), Reindeer (NFR), Angus Bull (M), Koala (N), Panda (FR) | **ice_ido**: Strawberry Hatchlings ×2 |
+| 00:25 | **chipsyZdupy183**: Dragonfruit Fox (MFR), 2022 Birthday Party Hat | **Jucky_jakey**: Christmas Pudding Pup (MFR) |
+| 00:25 | **chipsyZdupy183**: Dragonfruit Fox (MFR), 2022 Birthday Party Hat | **Jucky_jakey**: Christmas Pudding Pup (MFR) |
+| 00:25 | **rycnqdq**: S'mores Raccoon (MFR) | **Jucky_jakey**: Strawberry Hatchlings |
+| 00:25 | **sofia_sofiko**: Harp Seal, Drake | **beijalio**: Hare |
+| 00:25 | **Robloxian19039878**: Dalmatian (FR) | **madareju**: Strawberry Hatchlings ×4 |
+| 00:25 | **lovezgerthy**: Chickatrice (N) | **Player2012_Kapa**: Ezo Flying Squirrel |
+| 00:25 | **Altqueen166**: Glacier Moth (MFR) | **Barborich10**: Caelum Cervi (MFR) |
+| 00:25 | **soy_unesterilx**: Werewolf (R), Fly-A-Pet Potion | **ivanastral**: Unicorn Horn |
+| 00:25 | **elvebreddUser1**: Strawberry Hatchlings (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Lewraynzz**: Kangaroo (FR) |
+| 00:25 | **Aleksandra_huyrem**: Fairy Bat Dragon (FR) | **tonyyy133378**: Monkey King (FR) |
+| 00:25 | **crisfarug**: Siamese Cat (FR) | **minalocatuliiiiii**: Strawberry Hatchlings (FR), Pink Cat (FR) |
+| 00:25 | **luis_juega5**: Fly-A-Pet Potion ×6 | **kansoo4**: Strawberry Hatchlings |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
