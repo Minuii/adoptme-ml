@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 07:25 UTC by the scrape workflow._
+_Updated 2026-12-06 07:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 07:25 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 120,759 | 2026-12-06T07:24 |
+| elve | 26 | 120,851 | 2026-12-06T07:31 |
 
-## AMVGG completed trades: 117,809 total
+## AMVGG completed trades: 117,810 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 1,761 |
+| 2026-12-06 | 1,762 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,6 +39,7 @@ _Updated 2026-12-06 07:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:30 | **KOqin10**: Kitsune (MFR), Ride-A-Pet Potion | **DesiredVaIentines**: Strawberry Hatchlings (R) |
 | 07:20 | **SecretAlliance0**: Halloween Slime Mega Neon Paint, Ride-A-Pet Potion | **funbunicake**: Fly-A-Pet Potion |
 | 07:20 | **Vacia_m78**: Beluga Whale (MR), Mrs. Whiskerpips | **Yuwu_gh0st**: Capuchin Monkey (MR) |
 | 07:20 | **zxl0106**: Ride-A-Pet Potion, Throwback Egg | **GagaPapa114**: Ezo Flying Squirrel ×3 |
@@ -53,7 +54,6 @@ _Updated 2026-12-06 07:25 UTC by the scrape workflow._
 | 07:20 | **uriK_0627**: Copycat (R), Mirai Moth (MR), Bee (NR), Kaijunior (NR), White Chef Hat ×2, Jacobin Pigeon (M), Classic Trade Stand | **enchxntedwhispers**: Strawberry Hatchlings |
 | 07:20 | **XNicroyX**: 2022 Birthday Party Horn, Pig (FR), Boohoo (MFR) | **preppygurl_787**: Fairy Bat Dragon (FR) |
 | 07:20 | **feliandfio**: Ride-A-Pet Potion | **fertelizer09i**: Gemstone Egg ×2 |
-| 07:20 | **deathhrosee**: Strawberry Tortle | **aumanpu**: Unicorn (MFR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
