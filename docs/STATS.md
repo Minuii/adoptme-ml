@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 16:15 UTC by the scrape workflow._
+_Updated 2026-12-06 16:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 16:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 18,432 | 2026-12-06T16:15 |
-| elve | 26 | 156,502 | 2026-12-06T16:15 |
+| amvgg | 26 | 18,943 | 2026-12-06T16:25 |
+| elve | 26 | 157,541 | 2026-12-06T16:25 |
 
-## AMVGG completed trades: 120,804 total
+## AMVGG completed trades: 120,928 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 4,756 |
+| 2026-12-06 | 4,880 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 16:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:11 | **QuestionTraderie**: Bald Eagle (MFR) | **Back2Nick**: Harp Seal (MFR), Christmas Egg, Vanilla Penguin (MFR), Naga Dragon (MFR), Robo Dog (MFR), Maneki-Neko (MFR) |
-| 16:11 | **devchunya**: Strawberry Tortle, Fallow Deer (R) | **REALjaylarp**: Werewolf |
-| 16:11 | **dora_nyaf**: Parrot (R), Arctic Fox (R), Lion Cub (R), Ride-A-Pet Potion | **M4xx45**: Balloon Unicorn (FR) |
-| 16:11 | **HyperGrip2184**: Cow (R) | **Heretobuyqw**: Chocolate Chip Bat Dragon (FR) |
-| 16:11 | **magnol1a4**: Ride-A-Pet Potion | **cookiesenpai977727**: Ezo Flying Squirrel (N) |
-| 16:11 | **ddff_j**: Strawberry Hatchlings (NR) | **Vickersplays**: Dalmatian (FR) |
-| 16:11 | **Emophasegirl**: Christmas Pudding House | **HeyCrystals**: Vol. 2 Pets Plus Sticker Pack |
-| 16:11 | **01iixEndii**: Dragonfruit Fox (MFR), Arctic Dusk Dragon (MFR) | **TengiJ1**: Copycat (M), Dango Penguins |
-| 16:11 | **TrvstedEmX**: Ezo Flying Squirrel ×9 | **aleeyah51092**: Fly-A-Pet Potion |
-| 16:11 | **nikita_dobryachok**: Turtle (FR), Ice Cream Cone Hat, Fly-A-Pet Potion, Ride-A-Pet Potion | **Kipperlekangaroo**: Cow (FR) |
-| 16:11 | **ItzAina_JPN**: Leopard Cat, Eggnog Dog, Ezo Flying Squirrel | **YourM4n_Bill**: Teddy Bear Friend ×10 |
-| 16:11 | **xxlKometalxx**: Gemstone Egg | **Zoewiiiiiii**: Ezo Flying Squirrel ×2 |
-| 16:11 | **angeelmatt**: Golden Lettuce | **cuttIef1sh**: Hospital Home |
-| 16:11 | **MinatozakiShiro**: Alley Cat (R) | **battlefort2013**: Haetyphoon (R) |
-| 16:11 | **nellik_karomelik**: Kangaroo (FR) ×2, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **JONZAL_HUMAN**: Chocolate Chip Bat Dragon (FR) |
+| 16:25 | **RipQT_LY1**: Ride-A-Pet Potion, Chocolate Chow-Chow | **momy_aboba0**: Gingerbread Reindeer (FR) |
+| 16:25 | **943049209d**: Cabbit (R), Ride-A-Pet Potion, Chihuahua ×2 | **love_eelleenn**: Candicorn (R), Munchkin Cat (FR), Unicorn (N) |
+| 16:25 | **AltForGgg1**: Lava Wolf (MFR), Crocodile (R) | **smccon007**: Mule (MR), German Shepherd (MFR) |
+| 16:25 | **mx_xsey**: Ride-A-Pet Potion ×4, Chihuahua ×2, Rain Boots | **Artofwar_Darkxwolf17**: Mochi Meow (MFR) |
+| 16:25 | **1qwerty6709**: Velocirooster (MFR), Puffin (MFR), Dragonfruit Fox (MFR) | **namerb11**: Albino Monkey (MFR) |
+| 16:25 | **Markadrianblox**: Cattuccino (MR) | **sicklosergirl**: Pet Handler Pro Certificate, Ride-A-Pet Potion |
+| 16:25 | **TheBiggestBigBack109**: Strawberry Shortcake Bat Dragon (NFR), Hare (MFR) | **mesherinmaz**: Owlbear (MFR), Dango Penguins (MFR), Pupcicle (MFR) |
+| 16:25 | **eupfdiva**: Zombie Wolf | **Tortik08e8**: Ride-A-Pet Potion |
+| 16:25 | **selene_ladelgadaxd**: Fly-A-Pet Potion, Standard Gorilla Box | **s0ul1n1**: Alley Cat |
+| 16:25 | **Millionsrr**: Chocolate Chip Bat Dragon (FR), Spring Bunny Hood, Fly-A-Pet Potion, Candy Flare Mega Neon Paint | **oxvivv**: Arctic Reindeer (FR) |
+| 16:25 | **Gamerqueen1255**: Ezo Flying Squirrel ×17, Ride-A-Pet Potion | **s0ul1n1**: Puptune (MFR) |
+| 16:25 | **brqddz**: Giraffe (FR) ×2, Frost Dragon (FR), Parrot (FR), African Wild Dog (FR), Evil Unicorn (FR) ×3, Kangaroo (FR), Hare | **AMILIA_CANDY**: Blazing Lion (MFR) |
+| 16:25 | **ben_ren0**: Strawberry Shortcake Bat Dragon (NFR) | **tokyozxvi**: Blazing Lion (FR) |
+| 16:25 | **Liliia_FunGames**: Jester Dragon (NFR) | **codeinovnay**: Strawberry Hatchlings (FR) |
+| 16:25 | **GeneralPatrick_14**: Sugar Axolotl (MFR) | **demogigogi**: Blazing Lion (FR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
