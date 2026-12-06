@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 22:55 UTC by the scrape workflow._
+_Updated 2026-12-06 23:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 22:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 37,164 | 2026-12-06T22:55 |
-| elve | 26 | 184,291 | 2026-12-06T22:55 |
+| amvgg | 26 | 37,371 | 2026-12-06T23:00 |
+| elve | 26 | 184,367 | 2026-12-06T23:01 |
 
-## AMVGG completed trades: 123,412 total
+## AMVGG completed trades: 123,431 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 7,364 |
+| 2026-12-06 | 7,383 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 22:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:55 | **wyhsbshe**: Goose (NFR), Monkey King (R), Sneak Weasel (MR) | **Rarajajarara**: Blazing Lion (FR) |
-| 22:55 | **b3yzzs**: Strawberry Hatchlings ×10 | **rainthatxx**: Candicorn (MFR) |
-| 22:55 | **wwafawdwg_70**: Strawberry Hatchlings | **kavsjauah0**: Unicorn (M) |
-| 22:55 | **Lynx12609**: Balloon Unicorn (FR), Cabbit (R) | **closethedoorbruh**: Owl (FR) |
-| 22:55 | **infrxmniiq**: Sugar Glider (NFR) | **Hikonik**: Cow (FR), Harp Seal (M), Unicorn Horn |
-| 22:55 | **Megan_megab**: Snowman (M) | **musiicals**: Fly-A-Pet Potion ×2 |
-| 22:55 | **kyovd1r**: Golden Rat (MFR), White Scooter, White Skateboard, White Snowboard, Phoenix (NFR) | **12emanuel07**: Turtle (FR) |
-| 22:55 | **EthanNovaZoom2024**: Crystal Egg ×18 | **Lixxxvy**: Ride-A-Pet Potion |
-| 22:55 | **RipTimesX**: Jousting Horse (MFR) | **RyukkHolder**: Unicorn Horn ×2, Spring Bunny Nose ×2, Ice Cream Cone Hat |
-| 22:55 | **Cuteis_cupcake**: Ring-Tailed Lemur, Royal Palace Spaniel | **ariadna_grey**: Groundhog |
-| 22:55 | **Mel0_170**: Siamese Cat (NFR) | **blushbyelle**: Dalmatian (FR) |
-| 22:55 | **Literallystardust**: Chocolate Dutch Guinea Pig (MFR) | **Iman_Kazemi007**: Cabbit (FR) |
-| 22:55 | **3nvymp3**: Dragonfruit Fox (MFR), Panda (MFR), Lamb (MFR), Owlbear (NFR), Chocolate Dutch Guinea Pig (MFR), Munchkin Cat (NFR), Pain au Chat (M), Pain au Chat (N) ×2 | **BigHeavens**: Balloon Unicorn (R) |
-| 22:55 | **sebbyepic0106**: Crystal Egg ×18 | **getmobilethings**: Ride-A-Pet Potion |
-| 22:55 | **deathhrosee**: Fly-A-Pet Potion ×8, Vanilla Penguin (NR), Pain au Chat (M) | **munchiells**: Harp Seal (MFR) |
+| 23:00 | **stefkazzz**: Pig (FR) | **AviiFie**: Munchkin Cat (R) |
+| 23:00 | **GrindAccount_N1**: Chihuahua (MFR), Koi Carp (M), Choco Penguin (M), Seahorse (M), Pink Betta Fish (M), French Bulldog (M) | **puglvr1**: Velocirooster (MFR) |
+| 23:00 | **kaliforniaaaaaz**: Tiny Wings | **pinponkgoku2**: Pain au Chat (MFR), Cattuccino (M), Chick Hat |
+| 23:00 | **vitya2785**: Shark Puppy (NR) | **lolguythe5**: Fairy Bat Dragon (FR), Strawberry Tortle (R), Ride-A-Pet Potion |
+| 23:00 | **lili270811**: Alpaca (R) | **AriaPlayz_Roblox3**: Siamese Cat (FR), Pig (FR) |
+| 23:00 | **xaoichaanx**: Shark Puppy | **Urfavorite1225**: Strawberry Hatchlings |
+| 23:00 | **0_0ship21**: Frost Unicorn (FR), Ballet Swan (NFR), Royal Mistletroll (F), Ballet Swan, Aussie Egg | **j2v73r**: Haetyphoon (MFR) |
+| 23:00 | **miemie0010**: Fly-A-Pet Potion ×8 | **ratatyu345gg**: Rose Dragon (NFR) |
+| 23:00 | **fatnekoi**: Kiwi Kiwi ×5 | **ZupkaPomidorowa12344**: Chocolate Dutch Guinea Pig |
+| 23:00 | **dumme_kiwi**: Halo, Siamese Cat (FR), Copycat (N), Ride-A-Pet Potion ×2 | **kreker0900**: Aurora Fox (MFR) |
+| 23:00 | **horusbo111**: Cabbit (FR) | **0_0ship21**: Strawberry Hatchlings (R), Strawberry Tortle, Fly-A-Pet Potion |
+| 23:00 | **sssssalll1**: Strawberry Hatchlings | **sofiapopup**: Strawberry Tortle |
+| 23:00 | **x_Violetphx**: Bush Elephant (FR), Crocodile (FR) | **Ka0ru_obr73**: Kangaroo (FR), Winged Tiger (R), Ride-A-Pet Potion, Leviathan |
+| 23:00 | **BOEHKOMAT_6451**: Goose (NFR), Peppermint Penguin (FR), Munchkin Cat (NFR), Siamese Cat, Ride-A-Pet Potion | **simonless56**: Balloon Unicorn (FR) |
+| 23:00 | **70daysofsuffering**: Shadow Dragon (NFR), Royal Corgi | **inputw**: Hedgehog (MFR), Alpaca (MFR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
