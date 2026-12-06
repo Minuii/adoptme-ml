@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 08:15 UTC by the scrape workflow._
+_Updated 2026-12-06 08:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 08:15 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 123,839 | 2026-12-06T08:15 |
+| elve | 26 | 124,731 | 2026-12-06T08:24 |
 
-## AMVGG completed trades: 118,023 total
+## AMVGG completed trades: 118,067 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 1,975 |
+| 2026-12-06 | 2,019 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 08:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:15 | **ThePurple_Milk**: Candyfloss Chick (R) | **niyashimo**: Spring Bunny Hood, Dango Penguins (NR), Fly-A-Pet Potion, Field Mouse |
-| 08:15 | **luvyerh**: Cow (FR) | **L_person21**: Pig (FR) ×2, Pig (R), Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 08:15 | **XxArmy_UvUxX**: Cabbit (FR), Ride-A-Pet Potion, Fly-A-Pet Potion ×2 | **itemhouse1**: Cow (FR) |
-| 08:10 | **faikubjotch**: Golden Rat (MFR) | **RaxDel3**: Fly-A-Pet Potion ×12 |
-| 08:10 | **TheNoobJaylan**: Cabbit (FR), Unicorn (NR) | **mdmdnkevsjsvaj**: Chocolate Chip Bat Dragon (FR) |
-| 08:10 | **Rexnnora**: Dango Penguins (M), Dango Penguins (N) | **Bleustar36746**: Strawberry Shortcake Bat Dragon (FR) |
-| 08:10 | **faikubjotch**: Black Macaque (MR) | **Vc_shiho**: Fly-A-Pet Potion ×5 |
-| 08:10 | **Itz_irchik2**: Fly-A-Pet Potion | **unicorn_cute12132**: Dragonfruit Fox |
-| 08:10 | **pacetes41**: Arctic Dusk Dragon (FR) | **XianYunLove**: Christmas Pudding Pup (R) |
-| 08:10 | **Tottenhamnw**: Summer Walrus | **jiejllianray**: Therapy Dog |
-| 08:10 | **Itz_CoffeeMochi**: Crocodile (R), Wood Pigeon | **cyxaruk_lix**: Alley Cat, Pupcake (MFR), Happy Clam (R) |
-| 08:10 | **Vanlyzn30**: Ezo Flying Squirrel ×8 | **chicken_kaka7w7**: Ride-A-Pet Potion ×2 |
-| 08:10 | **Lapiseroch2**: Copycat (MFR) | **anngee**: Ring-Tailed Lemur (MFR), Border Collie (FR) |
-| 08:10 | **Panda_Ice46**: Turtle (FR), Hot Doggo (FR), Turtle (R), Kangaroo (FR) | **0n0oke**: Strawberry Shortcake Bat Dragon (FR) ×2, Fairy Bat Dragon (FR) |
-| 08:10 | **ifififidk**: Fly-A-Pet Potion ×9 | **astra_ww8**: Strawberry Hatchlings (FR) |
+| 08:20 | **Noobshere_1**: Christmas Pudding Pup (NFR), Dango Penguins (NFR), Pancake Stack | **illfindmyselfaremedy**: Dango Penguins (MFR) |
+| 08:20 | **Dasamant7**: Cow (FR) ×3, Turtle (NFR), Fairy Bat Dragon (FR), Flamingo (FR), Pig (FR) | **MAMA_20804**: Owl (FR) |
+| 08:20 | **izzyxovibe**: Strawberry Hatchlings ×4, Cerberus (FR) | **TravisFrost0**: Strawberry Hatchlings (N) |
+| 08:20 | **Itz_irchik2**: Turtle (FR), Fly-A-Pet Potion | **NotSweatyOnion**: Haetyphoon ×5 |
+| 08:20 | **u_rwx1**: Strawberry Hatchlings, Stray Cat Dragon (M), Corn Doggo, Chihuahua | **Itz_irchik2**: Werewolf (FR) |
+| 08:20 | **bgmfan_556**: Christmas Pudding Pup (NR) | **OBVIMILLSxx**: Strawberry Hatchlings |
+| 08:20 | **pizza96783355**: Strawberry Hatchlings | **OBVIMILLSxx**: Strawberry Tortle (FR) |
+| 08:20 | **A_A3193**: Fairy Bat Dragon (FR), Fly-A-Pet Potion ×4, Pet Handler Pro Certificate | **lole_001**: Cow (FR) |
+| 08:20 | **karamelka486**: Cow (FR), Pet Handler Pro Certificate ×2, Fly-A-Pet Potion ×2 | **kira67sol**: Copycat (NFR), Copycat (NR) |
+| 08:20 | **Halseyrs**: Ride-A-Pet Potion ×12 | **Ovb1_ella**: Lion |
+| 08:20 | **RNG_mrOwO**: Strawberry Tortle ×2 | **alexgameminecraft**: Strawberry Hatchlings ×2 |
+| 08:20 | **Baltic027**: Ezo Flying Squirrel (N) | **syavcas**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 08:20 | **inmate_1334**: Dragonfruit Fox | **v1neessa**: Ride-A-Pet Potion ×2 |
+| 08:20 | **cat_lover14q**: Jester Dragon (MFR), Black Widow (NR), Ride-A-Pet Potion ×2 | **joee123514**: Hero Gibbon (MFR) |
+| 08:20 | **fierce238173**: Candicorn (NR), Crocodile (FR), Ram (NR), Pig (NR), Binturong (MFR), Cat | **olddeathcore**: Copycat (MFR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
