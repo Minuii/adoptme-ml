@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 12:40 UTC by the scrape workflow._
+_Updated 2026-12-06 12:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 12:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 6,362 | 2026-12-06T12:40 |
-| elve | 26 | 141,889 | 2026-12-06T12:40 |
+| amvgg | 26 | 6,680 | 2026-12-06T12:45 |
+| elve | 26 | 141,965 | 2026-12-06T12:46 |
 
-## AMVGG completed trades: 119,408 total
+## AMVGG completed trades: 119,448 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 3,360 |
+| 2026-12-06 | 3,400 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 12:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:40 | **ExpertChipmunkPro**: Albino Monkey (MFR), Parrot (FR), Aurora Fox (MFR), Phantom Dragon (MFR), Cow (NFR), Jousting Horse (MFR), Alley Cat (MFR), Chef Gorilla (MFR), Coyote (M) | **scarIetashes**: Diamond Butterfly (MFR) |
-| 12:40 | **ViperOfTheUnderworld**: Elephant (NFR) | **lxnqalt**: Strawberry Hatchlings ×3 |
-| 12:40 | **gamereldark_YT**: Blue Betta Fish, Musk Ox | **babyaIxdr**: Ride-A-Pet Potion |
-| 12:40 | **bubbleyish**: Werewolf (R) | **babyaIxdr**: Candicorn (FR) |
-| 12:40 | **nastxxs12**: Black Springer Spaniel, Chihuahua | **babyaIxdr**: Ride-A-Pet Potion |
-| 12:40 | **summerdounut123**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion | **lypsi0**: Cerberus (NFR), Cerberus (R) |
-| 12:40 | **sleepysyamz**: Strawberry Hatchlings ×2, Ride-A-Pet Potion, Chihuahua (N), Pupcicle (N) | **horik329**: Munchkin Cat (NFR) |
-| 12:40 | **Marilynbrandt662**: Owl (FR), Strawberry Hatchlings ×2, Frostbite Bear, Lavender Dragon (N), Strawberry Shortcake Bat Dragon Backpack, Santa Hat, Unicorn Backpack ×2, Fly-A-Pet Potion | **Kety222222222**: Frost Dragon (FR) |
-| 12:40 | **Venus_pl4n3t**: French Bulldog | **randomname0266_21**: Alien Eyes Hat |
-| 12:40 | **bwunnifection**: Kangaroo (NFR), Goat | **1nlouv**: Goat (NFR), Border Collie, Ride-A-Pet Potion ×2 |
-| 12:40 | **Katrinaisthebest4**: Kangaroo (FR) | **indigogymnast12**: Strawberry Hatchlings (R), Platypus, Silly Duck |
-| 12:40 | **V1RTU3LL0**: Armadillo (MR) | **Wockillzzz2**: Fly-A-Pet Potion |
-| 12:40 | **gingercats12adoptme**: Fly-A-Pet Potion | **jcHNpK5I0hU3Bp**: Ezo Flying Squirrel ×9 |
-| 12:40 | **wths1n**: Prism Snake (M), Koi Carp (MR) | **Bamboleylo2026**: Ezo Flying Squirrel (N) ×3 |
-| 12:40 | **lili95640**: Red Sand Dollar, Puppeteer Hand | **TAYA_CYXAPUK**: Ride-A-Pet Potion |
+| 12:45 | **lQw0kss**: Ezo Flying Squirrel (N) ×14 | **lockefoo**: Sugar Glider (FR) |
+| 12:45 | **Speeddrawaccaount2**: Owl (NFR), Cow (NFR) | **IM4NNEX0**: Dalmatian (MFR) |
+| 12:45 | **Sleepw4lk_0**: Ride-A-Pet Potion | **lo0vyyu**: Crystal Egg ×18 |
+| 12:45 | **holliberi2003**: Kangaroo (FR) | **zhqwexq**: Strawberry Hatchlings (FR), Fly-A-Pet Potion ×2 |
+| 12:45 | **ItzLivi1**: Strawberry Hatchlings, Happy Duckling (MR), Fly-A-Pet Potion, Pomeranian (N) | **Fishechkaaaaa**: Fairy Bat Dragon (FR) |
+| 12:45 | **marx20153**: Ride-A-Pet Potion ×2 | **jhowk29**: Candy Hare (R) |
+| 12:45 | **SYSKINA**: Sugar Glider (R), Fly-A-Pet Potion ×2 | **jw0xii**: Cabbit (FR) |
+| 12:45 | **mk1qez**: Ride-A-Pet Potion | **Manggo_Pie40**: Ezo Flying Squirrel ×4 |
+| 12:45 | **rasediva**: Fly-A-Pet Potion ×2 | **Manggo_Pie40**: Ezo Flying Squirrel ×15 |
+| 12:45 | **avakad_kilaka**: Clockwork Mouse (M) | **wths1n**: Ride-A-Pet Potion |
+| 12:45 | **vorvara161**: Christmas Pudding Pup, Harp Seal (NR) | **Imcute10088**: Strawberry Hatchlings |
+| 12:45 | **snezzhook**: Fly-A-Pet Potion | **3uneo**: Ride-A-Pet Potion ×2 |
+| 12:45 | **SoftyGirl371**: Halloween White Skeleton Dog (N), Shetland Pony Light Brown | **Willowstorm_WaCa**: Fly-A-Pet Potion |
+| 12:45 | **sotka_no**: Cow (FR), Munchkin Cat (FR), Ride-A-Pet Potion ×2 | **BigGirlieOu0**: Arctic Reindeer (FR) |
+| 12:45 | **Serenadf13**: Koala (NR) | **Catapula594**: Crimson Heatwave Mega Neon Paint, Blue Boohoo Mega Neon Paint |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
