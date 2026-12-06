@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 15:46 UTC by the scrape workflow._
+_Updated 2026-12-06 15:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 15:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 16,852 | 2026-12-06T15:45 |
-| elve | 26 | 154,493 | 2026-12-06T15:46 |
+| amvgg | 26 | 17,374 | 2026-12-06T15:55 |
+| elve | 26 | 155,452 | 2026-12-06T15:55 |
 
-## AMVGG completed trades: 120,592 total
+## AMVGG completed trades: 120,689 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 4,544 |
+| 2026-12-06 | 4,641 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 15:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:40 | **Trixcaughtlackin**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **L0LLunarX**: Santa Hat |
-| 15:40 | **v1rulence**: Alpaca (FR), Cabbit (FR), Unicorn Horn, 2022 Birthday Cake, Border Collie (R) | **AhHU0**: Cryptid (FR) |
-| 15:40 | **Inv_Soooya**: Fly-A-Pet Potion, Ride-A-Pet Potion | **camiilita_7w7**: Haetyphoon |
-| 15:40 | **iimarai3**: Ride-A-Pet Potion, Cake Friend | **JuniorGok**: Dragonfruit Fox |
-| 15:40 | **MomOG9615**: Strawberry Hatchlings, Pupcicle | **HoliviaGold**: Strawberry Tortle |
-| 15:40 | **KatyaStar0606**: Fairy Bat Dragon (FR), Christmas Pudding Pup | **GiveRxvenAim**: Strawberry Hatchlings, Strawberry Tortle |
-| 15:40 | **kennybear2009**: Cow (NFR), Turtle (FR) | **veracoat**: Tri-horned Treehopper (MFR) |
-| 15:40 | **Miasgossping**: Flash Weasel, Pancake Stack, Ride-A-Pet Potion | **Reesha_tm**: Lamb (NR) |
-| 15:40 | **Ash_lim1303**: Tuxedo Cat (NFR), Ice Cream Cone Hat, Pancake Stack | **4ssure**: Strawberry Hatchlings |
-| 15:40 | **raya1325416**: Cabbit (R), Ride-A-Pet Potion | **limesparklingwater2**: Yeti (MFR), Black Macaque (MFR), Pet Handler Pro Certificate |
-| 15:40 | **cotoncolector**: Flash Weasel | **rose_eunchae2**: Haetyphoon |
-| 15:40 | **limesparklingwater2**: Butter Knife | **LiFoMeX_XXO**: Chocolate Chip Bat Dragon Backpack |
-| 15:40 | **ShineBrightLikeAFiam**: Grave Owl (MFR), Pupcicle (MR), Pain au Chat (MFR), Narwhal (MFR), Dolphin (MFR), Pupcicle (N), Cow Calf (N) ×3 | **limesparklingwater2**: Dango Penguins (MFR) |
-| 15:40 | **Sebbtttx**: Ezo Flying Squirrel ×5 | **Ashley616_XD**: Ride-A-Pet Potion |
-| 15:40 | **KanskjeMatilde**: Leviathan | **Ka0ru_obr73**: Ride-A-Pet Potion |
+| 15:55 | **julabr126**: Cabbit (R) | **RBLX_sophiaOmg**: Strawberry Hatchlings (R) ×2 |
+| 15:55 | **mrxic2**: Candicorn (MFR), Shark Puppy (R), Shark Puppy (NFR) | **daran_waren**: Balloon Unicorn (FR) |
+| 15:55 | **selene_ladelgadaxd**: Crow (FR), Hedgehog, Kangaroo (FR), Rose Dragon (NFR), Ice Wolf, Fly-A-Pet Potion, Ride-A-Pet Potion, Paint Sealer ×2 | **Frdvhev**: Frost Dragon (FR) |
+| 15:55 | **baby_brooke2007ban**: Dango Penguins ×4, Ezo Flying Squirrel ×2, Alicorn ×2, Ancient Dragon | **MemeAethetic**: Dango Penguins ×4 |
+| 15:55 | **B282728**: Unicorn (NFR), Therapy Dog (M), Strawberry Shortcake Bat Dragon Backpack | **Adoptmetakc**: Ghost Dog (M) |
+| 15:55 | **lapotaxie_ECM**: Dragonfruit Fox (MFR), Tilcayo, Border Collie (R), Latte Kitsune (NFR), Fly-A-Pet Potion ×2 | **goodvibez_forlife**: Munchkin Cat (MFR) |
+| 15:55 | **B282728**: Strawberry Shortcake Bat Dragon (FR), Dalmatian (FR), Strawberry Shortcake Bat Dragon Backpack | **Adoptmetakc**: Giant Panda (FR) |
+| 15:55 | **B282728**: Cryptid (FR) | **Adoptmetakc**: Rainbow Maker, Strawberry Shortcake Bat Dragon (FR) |
+| 15:55 | **ahi2316**: Santa Hat | **O71Mythical**: Ice Cream Cone Hat |
+| 15:55 | **zanika_1234**: Munchkin Cat, Pancake Stack, Chihuahua, Kiwi Kiwi, Leopard Cat | **dipxiiid**: Strawberry Hatchlings |
+| 15:55 | **Phoenixfire_plaz**: Chocolate Dutch Guinea Pig (MFR), Ghost Dog (MFR) | **itz_dancer5496**: Cheetah (MFR) |
+| 15:55 | **Simonegamer16pro**: Ezo Flying Squirrel ×4, Purrowl | **Milk_Roblox3001**: Happy Duckling (FR) |
+| 15:55 | **raya1325416**: Bush Elephant (R), Candyfloss Chick (R) | **Akiskis_caxap**: Irish Water Spaniel (NFR), Pink Cat Ear Headphones, Star Sunglasses, Chick Backpack |
+| 15:55 | **Ilovedarya35**: Werewolf (R) | **cherrymoon4441**: Santa Hat, Sheeeeep (R), Frost Fury (R) |
+| 15:55 | **sopakami_15**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion | **Milk_Roblox3001**: Pain au Chat (MFR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
