@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 04:15 UTC by the scrape workflow._
+_Updated 2026-12-06 04:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 04:15 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 107,666 | 2026-12-06T04:15 |
+| elve | 26 | 108,545 | 2026-12-06T04:24 |
 
-## AMVGG completed trades: 117,122 total
+## AMVGG completed trades: 117,146 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 1,074 |
+| 2026-12-06 | 1,098 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 04:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:15 | **kiril201abc**: Purrowl ×11, Ride-A-Pet Potion | **12M060**: Fly-A-Pet Potion |
-| 04:15 | **100PercentWinRateHax**: Strawberry Hatchlings ×4 | **kambingterrgolek**: Strawberry Tortle ×4 |
-| 04:15 | **LucaG9999**: African Wild Dog (FR) ×2, Cow (FR) | **xXDestroyerCatXx**: Frost Dragon (FR), Goose (FR) |
-| 04:15 | **ShadowYTW**: Tilcayo | **n0th1ngt0_crow**: Kangaroo (FR) |
-| 04:15 | **J4DEDUHH**: Fly-A-Pet Potion ×2 | **ilovemysercan**: Ezo Flying Squirrel (N) |
-| 04:15 | **hhhauntedddd**: S'mores Raccoon (MFR), Binturong (MFR), Great Pyrenees (MFR), Horse (MFR), Moose Calf, Chocolate Dutch Guinea Pig | **kaylamicmi**: Jousting Horse (MFR) |
-| 04:15 | **WAGN3R_2**: Royal Mistletroll (FR) | **lee_ppdrae**: Crocodile (FR), Fly-A-Pet Potion |
-| 04:15 | **NoobToNorthernLands**: Pig (N) | **admtradeonly**: Fly-A-Pet Potion ×11 |
-| 04:15 | **kumyky844**: Crystal Egg ×18 | **Frenchfries123356**: Ride-A-Pet Potion |
-| 04:15 | **aelileey**: Burger Bear | **Lovebunny_131**: Ezo Flying Squirrel |
-| 04:15 | **electrolytia**: Cow (MFR), Balloon Unicorn (FR) | **danicevfra**: Alpaca (MFR) |
-| 04:15 | **V4MPIR3_OP**: Ride-A-Pet Potion | **ukekieran**: Reindeer |
-| 04:15 | **karl_koto**: Evil Unicorn (FR), Strawberry Hatchlings | **E_RockLOVE123**: Cryptid (FR) |
-| 04:15 | **Ameera_109**: Dragonfruit Fox (MFR), Dango Penguins (R) | **xlexymariexx**: Arctic Reindeer (FR) |
-| 04:15 | **KelvinF569**: Kitty Bat (MFR), Owlbear (R), Bewitched Hat | **Ikefjiwcdncdiwjndwc**: Strawberry Hatchlings |
+| 04:20 | **theking_56yt**: Strawberry Hatchlings (FR), Ride-A-Pet Potion | **Chai_qii**: Werewolf (FR) |
+| 04:20 | **MarOsoYTortuga**: Retired Egg ×5, Ride-A-Pet Potion | **0o0Username0o0**: Bubblegeist ×7 |
+| 04:20 | **livelycouture**: Nautilus (MFR), Munchkin Cat, Spring Bunny Hood, Hare (R), Ride-A-Pet Potion | **Coconut_playz1010**: Fairy Bat Dragon (FR) |
+| 04:20 | **UnLego_Inocente**: Kitty Bat, Winter Buck, Floral Eggy (N), Lamb (R), Puptune, Christmas Spirit ×4, Dilophosaurus (N), Gorilla (NR), Skelebat, Temple Friend ×2, Aztec Egg | **mariaanno4**: Rhino (NFR) |
+| 04:20 | **Ilovdsonics**: Fly-A-Pet Potion ×14, Pet Handler Pro Certificate ×4 | **Ksusha_broooooo**: Undead Jousting Horse (FR) |
+| 04:20 | **Adoptme_prety**: African Wild Dog (FR) ×2, Undead Jousting Horse (R), Turtle (FR), Glacier Kitsune (NFR), Pet Handler Pro Certificate, Fly-A-Pet Potion, Ride-A-Pet Potion | **theonepiece4659**: Giraffe (FR) |
+| 04:20 | **Z1NCHES**: Black-Footed Ferret (M) | **h4_cd**: Ride-A-Pet Potion |
+| 04:20 | **YUMIIMOTHZZ**: Nessie (R) | **seovbei**: Ezo Flying Squirrel (N), Ezo Flying Squirrel ×2 |
+| 04:20 | **dudakwai244**: Strawberry Hatchlings (FR) ×2 | **Emilka_Bloger**: Turtle (FR) |
+| 04:20 | **acc3m_400**: Haetyphoon ×4 | **camilatv129**: Strawberry Hatchlings |
+| 04:20 | **pacetes41**: Jester Dragon (NFR) | **lee_ppdrae**: Royal Mistletroll (FR) |
+| 04:20 | **itspartytime097**: Crystal Egg ×18 | **musiicals**: Fly-A-Pet Potion |
+| 04:20 | **mia123alic**: Retired Egg ×18 | **ppomkoo**: Hooray Pink Mega Neon Paint |
+| 04:20 | **kys_luvyou**: Winged Horse (MFR) | **azxpredxtorn**: Strawberry Hatchlings |
+| 04:20 | **Cup1dss_h34rt**: Christmas Pudding Pup (MFR), Happy Duckling (NR) | **K1teess**: Cow (NFR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
