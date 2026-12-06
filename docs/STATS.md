@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 05:01 UTC by the scrape workflow._
+_Updated 2026-12-06 05:10 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 05:01 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 110,564 | 2026-12-06T05:01 |
+| elve | 26 | 111,433 | 2026-12-06T05:10 |
 
-## AMVGG completed trades: 117,286 total
+## AMVGG completed trades: 117,334 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 1,238 |
+| 2026-12-06 | 1,286 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 05:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:00 | **cowicutesy**: Cow (NFR) | **CalixsAltgaming**: Christmas Pudding Pup (MFR) |
-| 05:00 | **Lovey_altacc9**: Border Collie | **sailoviv**: Ezo Flying Squirrel (M) |
-| 05:00 | **Cubito_Games**: Arctic Fox (NFR) | **Pokerheart5621**: Siamese Cat (R) |
-| 05:00 | **TrvstedEmX**: Pain au Chat ×10 | **nhannahbanana**: Fly-A-Pet Potion |
-| 05:00 | **sisitv12345**: Golden Jaguar (N) | **obisimp0**: Bunny Swirl (N) |
-| 05:00 | **HeartsForEli_1406**: Teddy Bear Friend (N), Clockwork Mouse (N) | **XianYunLove**: Ezo Flying Squirrel |
-| 05:00 | **YourLocalCorndog**: Goose | **CutieMocha11366**: Chocolate Chip Bat Dragon (FR) |
-| 05:00 | **haha1jin**: Goose, Fly-A-Pet Potion | **iamnoonetobehere**: Goose (FR) |
-| 05:00 | **starstruckeclipse**: Mermaid Mansion, Sea Turtle (M) | **Number1_bkdkshipper**: Christmas Pudding Pup |
-| 05:00 | **C2222BA**: Arctic Fox (R) | **soytradeadoraadopt**: Matcha Cat, Ride-A-Pet Potion ×2 |
-| 05:00 | **zxl0106**: Ride-A-Pet Potion, Retired Egg | **maiisitaaaw**: Ezo Flying Squirrel ×3 |
-| 05:00 | **AseesCr7GoesBoom**: Strawberry Tortle ×11 | **sungeunim**: Frost Dragon (FR) |
-| 05:00 | **limohq**: Dragonfruit Fox ×17 | **93l14527**: Cow (FR) |
-| 05:00 | **Omar2002548**: Grim Dragon (R) | **Crystalcyncyn**: Grim Dragon |
-| 05:00 | **elyyz_sen**: Dango Penguins (NFR) | **Yakubiso**: Fly-A-Pet Potion ×5 |
+| 05:10 | **chefbeardardee2**: Cattuccino (MFR) | **maya201013s**: Spring Bunny Hood |
+| 05:10 | **SalsabilaMoon11**: Glormy Crab ×2, Corgi (N) | **Desired_Nightmare**: Paint Sealer ×4 |
+| 05:10 | **eusocan**: Fly-A-Pet Potion | **SyndromGG**: Glider |
+| 05:10 | **OBV_095**: Candicorn (R), Ride-A-Pet Potion | **gamingwithfika2019**: S'mores Raccoon (M) |
+| 05:10 | **kagurasgl0w**: Bready Necklace | **tiffany8902iq0jwua**: Chocolate Dutch Guinea Pig |
+| 05:10 | **VICTOR_AV01**: Candicorn (NFR), Polar Bear (R) | **XxClaraxX010**: Kangaroo (NFR), Pig (R) |
+| 05:10 | **Dragongaiming011**: Pupcicle (MFR) | **fluttershyqueenpony**: Ice Wolf (NFR) |
+| 05:10 | **0mimiberry**: Hooray, Pain au Chat | **XxAcie_ArtistxX**: Arctic Hare (N) |
+| 05:10 | **ukekieran**: Ezo Flying Squirrel, Teddy Bear Friend ×4, Clockwork Mouse ×4 | **Stony_PlayzYT**: Ride-A-Pet Potion |
+| 05:10 | **jurenemarj**: Dracula Fish (N), Dracula Fish, Dolphin, Chickatrice, Red Cardinal, Stegosaurus | **Coolkid22337095**: Ride-A-Pet Potion |
+| 05:10 | **MahaUbivaha323567**: Hot Doggo (R), Shark Puppy, Werewolf, Werewolf (FR), Ostrich (MR) | **kaylamicmi**: Owlbear (MFR) |
+| 05:10 | **xo_islaplays**: Irish Water Spaniel (R), Snowball Pet (R), Mrs. Whiskerpips (M), Cotton Candy Hat, Squid (R), Astronaut Gorilla (R) | **Lovelylifex04**: Strawberry Hatchlings |
+| 05:10 | **jellyous194**: Ride-A-Pet Potion | **Klaysi_flayra**: Panda (R) |
+| 05:10 | **nraleci**: Ride-A-Pet Potion ×13, Corgi | **lolcryabtit6767**: Strawberry Hatchlings |
+| 05:10 | **hoyuwy21**: Fly-A-Pet Potion, Crystal Egg ×6 | **Hi_itssAva**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
