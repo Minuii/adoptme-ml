@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 02:40 UTC by the scrape workflow._
+_Updated 2026-12-06 02:45 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 02:40 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 101,511 | 2026-12-06T02:40 |
+| elve | 26 | 101,594 | 2026-12-06T02:45 |
 
-## AMVGG completed trades: 116,756 total
+## AMVGG completed trades: 116,771 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 708 |
+| 2026-12-06 | 723 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 02:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:40 | **LamasbonitaNatalia**: Ride-A-Pet Potion | **jinglergirl**: Chocolate Dutch Guinea Pig |
-| 02:40 | **wjredmind**: Frostbite Bear, Velocirooster, Corn Doggo, Corn Doggo (R), Chocolate Dutch Guinea Pig ×2, Bready Necklace | **camilatv129**: Tortoiseshell Guinea Pig (FR), 2022 Birthday Confetti Cannon |
-| 02:40 | **seovbei**: Cherub Chipmunk ×10 | **Katarinakuzn**: Ezo Flying Squirrel |
-| 02:40 | **Laendkuwhfiwhhfkjwh**: Irish Water Spaniel, Pink Betta Fish (N) | **camiilita_7w7**: Lion Cub, Bready Necklace, Tuxedo Cat |
-| 02:40 | **HeartsFor_Doves**: Unicorn (NFR) | **pisapopakakashecki**: Ezo Flying Squirrel ×8 |
-| 02:40 | **QueenFrostChill2005**: Pretty Pony (MFR), Amami Rabbit (MFR) | **MersuJanhir13**: Diamond Ladybug (MFR) |
-| 02:40 | **cotte_czs**: Swan (NR), Ice Cream Cone Hat, Ride-A-Pet Potion | **XOMGXELLIEXO**: Strawberry Hatchlings |
-| 02:40 | **uczro**: Sushi Penguin | **Roma_1234q**: Alicorn ×7 |
-| 02:40 | **Diversage**: Strawberry Shortcake Bat Dragon (FR) ×3, Ice Cream Cone Hat | **MatthewTheJitAlt**: Cryptid (FR) |
-| 02:40 | **princess_pizzanice**: Ice Cream Cone Hat ×3, Spring Bunny Hood ×3, Kitty Biscuit | **Yiju0225**: Cow (FR) |
-| 02:40 | **percelobesme**: Chocolate Chip Bat Dragon (FR) | **edgarsroblox2013**: Strawberry Tortle ×2 |
-| 02:40 | **genesisgameryt504**: Werewolf | **Mnryyrm**: Ezo Flying Squirrel (M) |
-| 02:40 | **peachmango_41**: Dango Penguins (R), Unicorn, Scarlet Butterfly ×3 | **hisory348**: Polar Bear (R) |
-| 02:40 | **Rosesarered_123432**: Corn Doggo | **VictoriaJYG**: Ride-A-Pet Potion ×2 |
-| 02:40 | **l1ngenrr**: Frost Fury (R) | **milesgabrie12**: Ride-A-Pet Potion, Fly-A-Pet Potion ×2 |
+| 02:45 | **Ffoxy2407**: Strawberry Hatchlings, Fly-A-Pet Potion, Ride-A-Pet Potion | **zhaidsito8**: Kangaroo (FR) |
+| 02:45 | **Stormcom3tBlu3**: Cow (FR) | **flasguim**: Strawberry Hatchlings ×3 |
+| 02:45 | **zayyeene**: Munchkin Cat (N) | **Maritza_seok**: Strawberry Hatchlings ×2 |
+| 02:45 | **BR0OKBLOODPOP**: Catte | **Elianatrustedd**: Crystal Egg ×12 |
+| 02:45 | **benju_16**: Sushi Penguin, Ezo Flying Squirrel, Purrowl, Stitches ×3, Boohoo ×4 | **Cher_love13**: Dango Penguins |
+| 02:45 | **bolzani001111**: Dragonfruit Fox ×8 | **defnotririx**: Strawberry Hatchlings |
+| 02:45 | **Wijansncndiekd**: Balloon Unicorn (R), Balloon Unicorn (FR), Haetae (FR), Cow (R), Cow (FR), Candyfloss Chick, Ride-A-Pet Potion, Ancient Dragon | **NanoAdoptme9**: Shadow Dragon (FR) |
+| 02:45 | **jimni13300**: Strawberry Hatchlings | **knorwiq**: Border Collie |
+| 02:45 | **DrakeoTheRuler2021**: Chocolate Chip Bat Dragon (FR), Chocolate Chip Bat Dragon (R), Hot Doggo, Arctic Reindeer (FR), Cow (R), Fairy Bat Dragon (FR) | **nexqine**: Owl (FR) |
+| 02:45 | **Lost_Wizarddd**: Pig | **lemonadexx1**: Purrowl (MFR) |
+| 02:45 | **azxpredxtorn**: Santa Hat, Aussie Egg, Fly-A-Pet Potion, Astronaut Gorilla | **Diec19Nuevec**: Strawberry Hatchlings |
+| 02:45 | **XZzJuhGlowZzX**: Tiny Wings | **Litty9294**: Strawberry Hatchlings |
+| 02:45 | **riskyaccts**: Jousting Horse (NFR) | **EAILABCD**: Munchkin Cat (FR) |
+| 02:45 | **elproXD_7v7**: Ride-A-Pet Potion ×5 | **cxlliomiaw**: Sakura Spirit |
+| 02:45 | **pizzatree5**: Diamond Butterfly (FR), Dalmatian (FR), Border Collie | **mvikasaa**: Strawberry Shortcake Bat Dragon (NFR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
