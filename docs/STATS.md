@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 03:31 UTC by the scrape workflow._
+_Updated 2026-12-06 03:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 03:31 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 104,721 | 2026-12-06T03:30 |
+| elve | 26 | 105,650 | 2026-12-06T03:40 |
 
-## AMVGG completed trades: 116,931 total
+## AMVGG completed trades: 116,981 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 883 |
+| 2026-12-06 | 933 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 03:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:30 | **abdoosaad**: Turtle (FR) | **lockefoo**: Pig (FR), Jester Dragon (FR) ×2, Christmas Pudding Pup |
-| 03:30 | **akeks_74**: Balloon Unicorn (FR), Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Ride-A-Pet Potion | **ThatgirlAyano**: Dalmatian (FR), Cow (FR), Alpaca (FR), Crocodile (FR), Kangaroo (FR), Goose (FR) |
-| 03:30 | **nottaylorsacc**: Balloon Unicorn (FR), Cryptid (FR), Pet Handler Pro Certificate | **Jhonell_ROBLOX**: Frost Dragon (FR) |
-| 03:30 | **happyfluffy510**: Strawberry Hatchlings | **CUP1DST4RSL0VE**: Rain Cloud Hat |
-| 03:30 | **Angelbatista_me2**: Cabbit | **trythisrye8**: Latte Kitsune (NR), Drake (MR), Blue Whale (MFR) |
-| 03:30 | **kaylamicmi**: Dango Penguins (MFR), Moose Calf (NR), Ride-A-Pet Potion ×2 | **longletterstoyou**: Lava Wolf (MFR), S'mores Raccoon (MFR) |
-| 03:30 | **TheAquaGamer515**: Evil Unicorn, Strawberry Shortcake Bat Dragon (MFR), Ride-A-Pet Potion, Frost Fury (FR) | **Add1smama**: Frost Dragon (NFR) |
-| 03:30 | **100PercentWinRateHax**: Burger Bear (N) | **Kali_girl790**: Fly-A-Pet Potion |
-| 03:30 | **ninjalegend894**: Shark Puppy (FR), Pink Cat, Border Collie ×2, Rose Dragon (FR), Harp Seal (NR), Munchkin Cat (NR), Mermicorn (FR), Alley Cat (MR), Unicorn (NFR) | **ImtheOGplug34**: Parrot (FR) |
-| 03:30 | **brighteilish**: Flying Broomstick, Silverback Gorilla (FR), Velocirooster, Chicken (R) | **kwonTzy**: Strawberry Tortle ×4 |
-| 03:30 | **Spooky_Aniyah**: Goose, Lava Dragon (MFR), Pet Handler Pro Certificate | **kwonTzy**: Hedgehog (FR) |
-| 03:30 | **kwonTzy**: Frost Dragon (FR) | **AseesCr7GoesBoom**: Strawberry Tortle ×14 |
-| 03:30 | **deprssdgirls**: Haetae (FR) | **qqxichan**: Mini Pig (FR), Cabbit (FR), Goose (FR), Fly-A-Pet Potion, Shark Puppy (FR) |
-| 03:30 | **Bravo_Avocado**: Groundhog (MFR), Cattuccino (M) | **aanngelicss**: Cabbit (NFR) |
-| 03:30 | **MrRibu**: Ride-A-Pet Potion ×10 | **LalayS2z**: Caterpillar |
+| 03:40 | **GamingKgirl**: Fly-A-Pet Potion | **ukekieran**: Ezo Flying Squirrel ×3 |
+| 03:40 | **kumyky844**: Crystal Egg ×18 | **I0wgz**: Ride-A-Pet Potion |
+| 03:40 | **desirevic**: Ride-A-Pet Potion | **rrstockxadm**: Crystal Egg ×18 |
+| 03:40 | **ItsMe_JuneSigh**: Pumpkin Friend (N), Headless Horse (N) | **luvli3y**: S'mores Raccoon (N) |
+| 03:40 | **isle_123123**: Dalmatian (FR), Cow (F), Turtle (FR), Fallow Deer | **iggy19375**: Cryptid (FR) |
+| 03:40 | **aelileey**: Toaster Hat, Spring Bunny Hood | **dnei30fast**: Strawberry Hatchlings |
+| 03:40 | **Peyton_kitty1010**: Ermine (MR) | **lolghwy3**: Dango Penguins ×2 |
+| 03:40 | **Anelchik_i**: Owl (FR), Strawberry Hatchlings (R) | **qwepeejay123**: Cow (MFR) |
+| 03:35 | **mcd0isb3tter4**: Strawberry Shortcake Bat Dragon (MFR) | **Ilikebeyonce1717**: Crow (NFR) |
+| 03:35 | **xXUlpianoBediaXx**: Ginger Cat (N) | **stressedoll**: Heart Bow |
+| 03:35 | **elproXD_7v7**: Hooray ×7 | **mousasonic**: Fly-A-Pet Potion |
+| 03:35 | **xd_xd3493**: Lava Wolf (NFR), Velocirooster, Fly-A-Pet Potion, Ride-A-Pet Potion | **AutoHasRisen**: Strawberry Hatchlings |
+| 03:35 | **LvxlyCloudz**: Alley Cat | **ilovemysercan**: Ezo Flying Squirrel ×3 |
+| 03:35 | **benjamin123benjamin1**: Chocolate Chip Bat Dragon (FR) | **XxkfirxbushxX**: Dragonfruit Fox (MFR) |
+| 03:35 | **add1wxDDD**: Strawberry Hatchlings ×3 | **ClxudsandRxin**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
