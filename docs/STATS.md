@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 05:40 UTC by the scrape workflow._
+_Updated 2026-12-06 05:45 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 05:40 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 113,532 | 2026-12-06T05:40 |
+| elve | 26 | 113,629 | 2026-12-06T05:45 |
 
-## AMVGG completed trades: 117,428 total
+## AMVGG completed trades: 117,430 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 1,380 |
+| 2026-12-06 | 1,382 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,6 +39,8 @@ _Updated 2026-12-06 05:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:45 | **Cowa_437**: Crocodile (R), Lion Cub (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 | **Fan_Bogatyrat**: Alpaca (FR) |
+| 05:45 | **smartes1230**: Haetyphoon ×16 | **Elmanpoopyslay**: Velocirooster (MFR), 2022 Birthday Party Horn |
 | 05:40 | **Nevaeh_sxfte**: Crystal Egg ×18 | **Xx20NoAh**: Black Springer Spaniel |
 | 05:40 | **ImAkirra**: Happy Duckling (MFR) | **lowkeyjustfay**: Black Chow-Chow (MFR) |
 | 05:40 | **Vacia_m78**: Squid, Paint Sealer | **G3t_jynxT8**: Bison (M) |
@@ -52,8 +54,6 @@ _Updated 2026-12-06 05:40 UTC by the scrape workflow._
 | 05:40 | **lolppp0vld**: Undead Jousting Horse (FR) | **Imhispatato**: Cow (FR) |
 | 05:40 | **IconsChew**: Mini Pig (FR), Cherry-On-Top ×2, 2022 Birthday Cupcake Shoes, Kangaroo (R) | **Altqueen166**: Crocodile (MFR) |
 | 05:40 | **Ikanmasku**: Strawberry Hatchlings ×2 | **lkmsdfw**: Turtle (FR) |
-| 05:40 | **Vanlyzn30**: Ezo Flying Squirrel ×16 | **ansophiaq**: Ride-A-Pet Potion ×4 |
-| 05:40 | **syavcas**: Arctic Hare, Bat, Liger ×2, Maleo Bird, Mongoose ×2, Kid Goat, Nutcracker Squirrel | **melynagamer3**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
