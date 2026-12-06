@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 07:10 UTC by the scrape workflow._
+_Updated 2026-12-06 07:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 07:10 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 119,756 | 2026-12-06T07:10 |
+| elve | 26 | 119,796 | 2026-12-06T07:15 |
 
-## AMVGG completed trades: 117,773 total
+## AMVGG completed trades: 117,789 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 1,725 |
+| 2026-12-06 | 1,741 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 07:10 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:10 | **Z1NCHES**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Pet Handler Pro Certificate | **matejs75**: Frostclaw (MFR) |
-| 07:10 | **Jiren132451**: Blazing Lion (R) | **sanwew1555**: Cryptid (FR) |
-| 07:10 | **formalepoch**: Sugar Glider, Sugar Glider (R) | **joindoekx**: Werewolf (NFR) |
-| 07:10 | **LunarPixel7418**: Werewolf (R), Werewolf | **EdiotBake**: Strawberry Hatchlings ×2, Ride-A-Pet Potion ×3, Fly-A-Pet Potion |
-| 07:10 | **GetCursedMwah**: Mistletroll | **LeaykLua**: Bubblegeist |
-| 07:10 | **jake_andrew417**: African Wild Dog (FR), Lion (R), Ride-A-Pet Potion | **yeahimswagyeah**: Parrot (FR) |
-| 07:10 | **Lovely_bug123458**: Strawberry Hatchlings (R) | **Youdi_off**: Strawberry Hatchlings |
-| 07:10 | **Vampxx2449**: Ezo Flying Squirrel ×12, Ezo Flying Squirrel (N), Silly Duck | **theonepiece4659**: Ezo Flying Squirrel (M) |
-| 07:10 | **Sonic39322**: Strawberry Shortcake Bat Dragon (FR) ×2, Arctic Fox (FR), Arctic Fox (R) | **Kaziee233**: Cabbit (NFR) |
-| 07:10 | **EVGPOP90**: Dragonfruit Fox | **ii_Quinns**: Pet Handler Pro Certificate |
-| 07:10 | **Boypizza132**: Matcha Cat (N), German Shepherd (MR), Arctic Dusk Dragon (NFR), Dragonfruit Fox (NFR), Shadow Dragon Ducky (M), Zombie Wolf (NFR), Longhorn Cow (M), Emu (MFR), Clover Cow (M), Love Bird (M), Steppe Lion (MR), Skele-Rex (N), Drake (N), Momma Moose (MR), Golden Hamster (NR), Dirty Ducky (M), Dragonfruit Fox, Banana Hat | **camiilita_7w7**: Jekyll Hydra (NFR) |
-| 07:10 | **lockefoo**: Strawberry Hatchlings, Ezo Flying Squirrel ×3 | **Princess_Kourtney900**: Happy Clam (NR), Ride-A-Pet Potion ×2 |
-| 07:10 | **alhida040**: Copycat (NFR), Cow (R), Haetae (FR) | **LuxuryxDxrk**: Balloon Unicorn (FR) |
-| 07:10 | **munchaskyworld**: Chocolate Chip Bat Dragon (NFR), Border Collie (FR), Fly-A-Pet Potion | **herosan83**: Cryptid (FR) |
-| 07:10 | **Willow_byers07**: Golden Lettuce | **DYBRA0808**: Ezo Flying Squirrel (N) |
+| 07:15 | **camiilita_7w7**: Moon Rabbit (MFR) | **iiNicolewii**: Dragonfruit Fox (NR), Panda (NFR) |
+| 07:15 | **cUtE_Nefelh**: Tri-horned Treehopper, Copycat, Green Butterfly (R), Elf Hat, Banana Hat | **Ilovedarya35**: Platypus (NFR) |
+| 07:15 | **us3r1415**: Ice Moth Dragon (N) | **NottDeshaKesha**: Beaver (M), Pilot Gull (M), Dracula Fish (M) |
+| 07:15 | **mistlerolli**: Rainbow Maker, Alpaca (R), Frost Fury (NFR), Aestus (NFR), Zombie Buffalo, Silverback Gorilla, Matcha Cat (F), Spring Bunny Hood, Pancake Stack | **L_person21**: Dalmatian (NFR) |
+| 07:15 | **tifany_kats**: Fly-A-Pet Potion, Pro Ghost Blaster, Cheesecake Hat | **HIOWOIH_1**: Flash Weasel (R) |
+| 07:15 | **faikubjotch**: Pupcake (MFR) | **H08ni**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
+| 07:15 | **rkfkcldepjfdie**: Mini Pig (FR) | **IWantofFeelAlive**: Pig (R) ×4 |
+| 07:15 | **vh4ampia**: Bluebottle Fly (M), Mahi Mahi (M), Kaijunior (MFR), Tasmanian Devil (NR), Violet Friend (M), Sunflower Friend (M), Pilot Gull (M), Monkey (N), Alicorn, Berry Cool Cube, Quetzalcoatl (NR), Skelicorn (M), Stygian Owl (M) ×2 | **Kvammletitraketa**: Strawberry Hatchlings |
+| 07:15 | **chozabretto859**: Tealwood Monster (R), Starfish (NR) | **MuhaTrade**: Ride-A-Pet Potion |
+| 07:15 | **syavcas**: Hippo ×3 | **DidIJustMakeThisAcc**: Ride-A-Pet Potion |
+| 07:15 | **x3DTON**: Endangered Egg ×18 | **BUNNYWY011**: Pupcicle |
+| 07:15 | **HuGe_123cAt**: Ride-A-Pet Potion | **ldfeeode**: Crimson Heatwave Mega Neon Paint |
+| 07:15 | **LumDayy**: Ancient Dragon (NR) | **forso_manyacc**: Cuddly Candle (R) |
+| 07:15 | **faikubjotch**: Blue Boohoo Mega Neon Paint, Blue Cat Ear Headphones, Badger (M), Rose Quartz Glow Mega Neon Paint, Velvet Fuchsia Mega Neon Paint, Jiggly Jerboa (M), Flower Power Duckling, Three Blind Mice, Skelicorn | **llkkiop12345**: Fly-A-Pet Potion ×2 |
+| 07:15 | **AnyaPorggon**: Silly Duck (N), Flying Cloud, Shih Tzu (NR), Rosy Maple Moth (N), Lunar White Tiger (N), Beluga Whale (M), Dog (MR), Easter Bunny (M), Princess Mare (N), Forest Sprite (N), Budgie Witch (N), 2026 Birthday Butterfly (N), Milk Choccybunny (N) | **lockefoo**: Strawberry Hatchlings |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
