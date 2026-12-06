@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 09:15 UTC by the scrape workflow._
+_Updated 2026-12-06 09:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 09:15 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 127,935 | 2026-12-06T09:15 |
+| elve | 26 | 128,907 | 2026-12-06T09:24 |
 
-## AMVGG completed trades: 118,327 total
+## AMVGG completed trades: 118,360 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 2,279 |
+| 2026-12-06 | 2,312 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 09:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:15 | **itz_nastyalik**: Ezo Flying Squirrel | **LeoOmega201118**: Crystal Egg ×9 |
-| 09:15 | **Piffy4653**: Clockwork Mouse (M) | **mldcjvk1983**: Ride-A-Pet Potion |
-| 09:15 | **PRODAZA_STARPETS**: Hare (MFR), Cow (FR), Turtle (FR), Super Jetpack, Kangaroo (R), Happy Duckling (MFR) | **Angelika_13V**: Border Collie (MFR), Pet Handler Pro Certificate |
-| 09:15 | **Angelika_13V**: Red Squirrel (R) | **ff_lysmqww**: Yellow Instant Camera |
-| 09:15 | **oksana3y**: Arctic Fox, Frost Fury (FR), Shih Tzu (N), Water Moon Bear, Toy Poodle | **jimni13300**: Border Collie |
-| 09:15 | **darr1erbxxs**: Elephant (FR) | **Elfwomen246**: Yeti (MFR) |
-| 09:15 | **Ezra_Rush201712**: Crystal Egg ×17 | **savxxkknn**: Ride-A-Pet Potion |
-| 09:15 | **CrazyDasha910**: Ezo Flying Squirrel ×2 | **ario_na01**: Pupcicle (N) |
-| 09:15 | **ImNotKesnielGaming**: Mini Pig (FR) | **bloxfruitfromzerotoh**: Strawberry Shortcake Bat Dragon (FR) |
-| 09:15 | **mhelx05**: Parrot (FR), Turtle (FR), Unicorn (NFR), Unicorn (N), Lion Cub, Ride-A-Pet Potion ×2, Dango Penguins | **fanksushavoro**: Owl (FR) |
-| 09:15 | **givinguponroblox**: Mini Pig | **awhxx_Sophiaa**: Strawberry Shortcake Bat Dragon (FR) |
-| 09:15 | **DuckyMuffinz**: Mermaid Splash Mega Neon Paint | **awhxx_Sophiaa**: Admin Abuse Egg ×18 |
-| 09:15 | **Vanlyzn30**: Ezo Flying Squirrel ×12 | **Mikael_busk**: Ride-A-Pet Potion ×3 |
-| 09:15 | **nalht8e**: Siamese Cat (FR) | **meIaniefr**: Strawberry Hatchlings, Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 09:15 | **Violetsrose0**: Arctic Reindeer (N) | **YoungLes1**: Alpaca (R), Turtle (NFR), 2022 Birthday Party Hat, Unicorn Horn |
+| 09:25 | **iix_Y4ki**: Chihuahua ×4 | **CulturalPhiilistine**: Ezo Flying Squirrel ×2 |
+| 09:25 | **iix_Y4ki**: Momma Moose, Water Moon Bear | **J3LLY4H0LDer**: Ezo Flying Squirrel |
+| 09:25 | **emoboiilestatxx**: Floating Hand Stroller | **jam0khurt**: Ride-A-Pet Potion |
+| 09:25 | **Lekssa**: Ice Cream Hermit Crab (NR) | **Ann_Catherine2007**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
+| 09:25 | **iloleta_pro23**: Red Fox (NR) | **hellokids6pp**: Ride-A-Pet Potion |
+| 09:25 | **kakaroto200183**: Albino Monkey (FR), Velocirooster, Fly-A-Pet Potion ×2, Amethyst Skies Mega Neon Paint | **rblxxels**: Turtle (FR) |
+| 09:25 | **G3t_jynxT8**: Ride-A-Pet Potion ×4 | **sadlostbunnie**: Ezo Flying Squirrel ×16 |
+| 09:25 | **jsjakakakakak64**: Bready Necklace, Butter Knife ×2 | **TMDung20**: Swan (R) |
+| 09:25 | **ImBrokee_0**: Ride-A-Pet Potion ×2 | **kI_Iaxx**: Mochi Meow (M) |
+| 09:25 | **kacang0106**: Frostbite Bear ×3, Ride-A-Pet Potion | **He_odtam**: Goose (R) |
+| 09:25 | **milashca925**: Candicorn (FR) | **VavilovaEvgesha2012**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×4 |
+| 09:25 | **kumyky844**: Ezo Flying Squirrel ×3 | **66mint_99**: Ride-A-Pet Potion |
+| 09:25 | **cat_2025641**: Alley Cat (MFR), Candicorn (NFR), Mini Pig (R), Hot Doggo (R), Shark Puppy, Fly-A-Pet Potion | **Woolshula_TOP**: Balloon Unicorn (FR) |
+| 09:25 | **Diablita_kunxd20**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×8 | **polina_2288766**: 2022 Birthday Party Horn |
+| 09:20 | **yagami_light171**: Hedgehog, Fly-A-Pet Potion | **alis777589**: Turtle, Kangaroo (FR), Rain Cloud Hat, Candicorn |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
