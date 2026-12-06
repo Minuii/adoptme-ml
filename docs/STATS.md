@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 04:25 UTC by the scrape workflow._
+_Updated 2026-12-06 04:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 04:25 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 108,545 | 2026-12-06T04:24 |
+| elve | 26 | 108,615 | 2026-12-06T04:31 |
 
-## AMVGG completed trades: 117,146 total
+## AMVGG completed trades: 117,170 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 1,098 |
+| 2026-12-06 | 1,122 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 04:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:20 | **theking_56yt**: Strawberry Hatchlings (FR), Ride-A-Pet Potion | **Chai_qii**: Werewolf (FR) |
-| 04:20 | **MarOsoYTortuga**: Retired Egg ×5, Ride-A-Pet Potion | **0o0Username0o0**: Bubblegeist ×7 |
-| 04:20 | **livelycouture**: Nautilus (MFR), Munchkin Cat, Spring Bunny Hood, Hare (R), Ride-A-Pet Potion | **Coconut_playz1010**: Fairy Bat Dragon (FR) |
-| 04:20 | **UnLego_Inocente**: Kitty Bat, Winter Buck, Floral Eggy (N), Lamb (R), Puptune, Christmas Spirit ×4, Dilophosaurus (N), Gorilla (NR), Skelebat, Temple Friend ×2, Aztec Egg | **mariaanno4**: Rhino (NFR) |
-| 04:20 | **Ilovdsonics**: Fly-A-Pet Potion ×14, Pet Handler Pro Certificate ×4 | **Ksusha_broooooo**: Undead Jousting Horse (FR) |
-| 04:20 | **Adoptme_prety**: African Wild Dog (FR) ×2, Undead Jousting Horse (R), Turtle (FR), Glacier Kitsune (NFR), Pet Handler Pro Certificate, Fly-A-Pet Potion, Ride-A-Pet Potion | **theonepiece4659**: Giraffe (FR) |
-| 04:20 | **Z1NCHES**: Black-Footed Ferret (M) | **h4_cd**: Ride-A-Pet Potion |
-| 04:20 | **YUMIIMOTHZZ**: Nessie (R) | **seovbei**: Ezo Flying Squirrel (N), Ezo Flying Squirrel ×2 |
-| 04:20 | **dudakwai244**: Strawberry Hatchlings (FR) ×2 | **Emilka_Bloger**: Turtle (FR) |
-| 04:20 | **acc3m_400**: Haetyphoon ×4 | **camilatv129**: Strawberry Hatchlings |
-| 04:20 | **pacetes41**: Jester Dragon (NFR) | **lee_ppdrae**: Royal Mistletroll (FR) |
-| 04:20 | **itspartytime097**: Crystal Egg ×18 | **musiicals**: Fly-A-Pet Potion |
-| 04:20 | **mia123alic**: Retired Egg ×18 | **ppomkoo**: Hooray Pink Mega Neon Paint |
-| 04:20 | **kys_luvyou**: Winged Horse (MFR) | **azxpredxtorn**: Strawberry Hatchlings |
-| 04:20 | **Cup1dss_h34rt**: Christmas Pudding Pup (MFR), Happy Duckling (NR) | **K1teess**: Cow (NFR) |
+| 04:30 | **jorja_nataliax**: Giant Panda (FR), Cryptid (FR), Ice Cream Cone Hat | **Azure_Vision38**: Balloon Unicorn (FR), Rainbow Maker, Unicorn Horn |
+| 04:30 | **Cowa_437**: Albino Bat (FR) | **melynagamer3**: Ride-A-Pet Potion |
+| 04:30 | **mdz_1219**: Blazing Lion (FR), Goose (FR) | **arrozcondee**: Crow (FR) |
+| 04:30 | **Zeyndhan**: Ride-A-Pet Potion | **Koreanfood_girl**: Ezo Flying Squirrel ×2 |
+| 04:30 | **Kytsrw10**: Golden Penguin (NFR), Moose Calf (N) | **kaylamicmi**: Kangaroo (FR) |
+| 04:30 | **baldi_baddie**: Love Bird (N) | **Kennrette**: Unicorn |
+| 04:30 | **lmSoPure**: Dragonfruit Fox (MFR), Sushi Penguin (MFR) | **kaylamicmi**: Arctic Dusk Dragon (MFR) |
+| 04:30 | **Luhvcherry67**: Strawberry Shortcake Bow, Picnic Basket | **zad2930**: Ride-A-Pet Potion |
+| 04:30 | **knowledgeablescars**: Strawberry Hatchlings ×2 | **acc3m_400**: Haetyphoon ×8 |
+| 04:30 | **maya201013s**: Candyfloss Chick, 2022 Birthday Cupcake Shoes, Pancake Stack, Bready Necklace | **akeks_74**: Strawberry Hatchlings ×3 |
+| 04:30 | **xWendy_xDx**: Blue Whale (M), Majestic Pony, Hippogriff, Gingerbread Reindeer (N), Bunny Swirl (N), Dango Penguins, Burger Boots, Alien Eyes Hat, Flower Beret, Tutu, Flower Monocle, Fire Mare, Fire Stallion, Vanilla Penguin (R), Chimney Hat | **lockefoo**: Strawberry Hatchlings |
+| 04:30 | **seensoonamvgg**: Turtle (MFR), Pet Handler Pro Certificate ×2, Orange Butterfly, Peach Owl | **GigiSP222**: Lion Cub (MFR) |
+| 04:30 | **Klaysi_flayra**: Sea Angel, Raccoon, Zombie Chick, Ancient Dragon, Skelicorn, Stray Cat Dragon, Mochi Meow, Merhorse, Toxic Kaijunior, Cattuccino, Scarecrow Horse | **DwWsHZ_2003**: Ride-A-Pet Potion |
+| 04:30 | **yeetimaheadout7**: Strawberry Hatchlings, Ride-A-Pet Potion, Rain Hat | **ReinMagne**: Border Collie (FR) |
+| 04:30 | **Isaic12335**: Unicorn Horn | **oocutxies**: French Bulldog (MFR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
