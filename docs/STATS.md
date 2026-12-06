@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 17:11 UTC by the scrape workflow._
+_Updated 2026-12-06 17:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 17:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 21,251 | 2026-12-06T17:11 |
-| elve | 26 | 160,686 | 2026-12-06T17:10 |
+| amvgg | 26 | 21,493 | 2026-12-06T17:15 |
+| elve | 26 | 160,714 | 2026-12-06T17:15 |
 
-## AMVGG completed trades: 121,254 total
+## AMVGG completed trades: 121,301 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 5,206 |
+| 2026-12-06 | 5,253 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 17:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:11 | **Itss_zariee**: Rainbow Maker ×2, Monkey King | **Trading2883388382**: Crow (FR) |
-| 17:11 | **Lera_Diana540**: Stray Cat Dragon (NFR) | **Aslie_17**: Ride-A-Pet Potion |
-| 17:11 | **Happy_Dairz**: Ride-A-Pet Potion ×2 | **BlgBUNNS_NARUTO**: Purrowl (M) |
-| 17:11 | **1rvinn_x4xa**: Turtle (FR) ×2, Tiny Wings, Spring Bunny Hood ×2, Ice Cream Cone Hat | **vanillawwu**: Cow (NFR) |
-| 17:11 | **Yone_sl**: Drake, Golden Unicorn | **Itz_loxins**: Ride-A-Pet Potion |
-| 17:11 | **inputw**: Frostbite Bear | **palin_Kitti**: Strawberry Hatchlings |
-| 17:11 | **pusheen83210**: German Shepherd (MR) | **XApple_BabbleX**: Chihuahua (M), S'mores Raccoon (M), 2026 Birthday Butterfly (M), Kakapo (M), Aye Aye (M), California Condor (M), Muskrat (M) |
-| 17:11 | **chapa4ka579**: Ezo Flying Squirrel ×4 | **Milk_Roblox3001**: Ride-A-Pet Potion |
-| 17:11 | **rycnqdq**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×5 | **943049209d**: Munchkin Cat (FR) |
-| 17:11 | **AzamatR11**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **Kirachka1006**: Cow (FR) |
-| 17:11 | **foramvgg8**: Evil Unicorn (MFR), Undead Jousting Horse (MFR), Jekyll Hydra (MFR), Mule (MR) | **Cinzsins**: Owl (MR) |
-| 17:11 | **jannajojo20142**: Gemstone Egg ×2, Robot | **kojixxcxx**: Ride-A-Pet Potion |
-| 17:11 | **lo0vyyu**: Crystal Egg ×18 | **kojixxcxx**: Ride-A-Pet Potion |
-| 17:11 | **lizicast2323**: Puffin, Bready Necklace | **manzanin049**: Spring Bunny Nose, Ice Wolf |
-| 17:11 | **zxl0106**: Ride-A-Pet Potion | **kojixxcxx**: Ezo Flying Squirrel ×3 |
+| 17:15 | **kateightx**: Cabbit (MFR), Honey Badger (MFR), Rainbow Maker, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate | **WeArentLiving**: Frost Dragon (NFR) |
+| 17:15 | **Petsimx991100**: Christmas Pudding Pup (MFR), Bush Elephant (NFR) | **Trading_4ccount2**: Cryptid (FR) |
+| 17:15 | **Nikolfamely7**: Frost Dragon (FR) | **urstrulykaar1**: Cryptid (NFR), Spring Bunny Hood, Spring Bunny Feet |
+| 17:15 | **DoughnutDucks**: Ride-A-Pet Potion | **Memes_forthesoulalt**: Burger Boots |
+| 17:15 | **Unikoll66**: Dango Penguins ×2 | **starktyi**: Ride-A-Pet Potion ×3 |
+| 17:15 | **namerb11**: Octopus (MFR) | **kaylamicmi**: Kangaroo (FR) |
+| 17:15 | **MiaxLia_preppy**: Snowball Pug (M), Heart Hoverboard, Ezo Flying Squirrel, Clockwork Mouse, Admin Abuse Egg ×5 | **scamthe_poor**: Ezo Flying Squirrel (M) |
+| 17:15 | **Ameera_109**: French Bulldog (N), Dragonfruit Fox | **09tz7**: Bauble Buddies (MFR) |
+| 17:15 | **ZoeMicro5874**: Ezo Flying Squirrel ×18 | **avaovrdrive**: Ride-A-Pet Potion ×3 |
+| 17:15 | **fervarix**: Frostbite Bear, Fly-A-Pet Potion | **inputw**: Strawberry Hatchlings |
+| 17:15 | **ForestFamily1214**: Bat Dragon (FR) | **ArdaEOYT**: Strawberry Shortcake Bat Dragon (MFR), Chocolate Chip Bat Dragon (MFR), Strawberry Shortcake Bat Dragon (FR) |
+| 17:15 | **NoniNones1**: Frost Fury (FR) | **mjay_alt02**: Aussie Egg |
+| 17:15 | **cutik_04**: Cow (R) ×2 | **pinky_96702**: Christmas Pudding Pup (MFR) |
+| 17:15 | **katieplaysxyz**: Fly-A-Pet Potion | **PetrGamer14**: Ezo Flying Squirrel ×10 |
+| 17:15 | **Emillysnowcat6**: Pomeranian ×2, Ancient Dragon, Preppy Capuchin Monkey, Monkey | **Dinkarrt**: Strawberry Stroller |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
