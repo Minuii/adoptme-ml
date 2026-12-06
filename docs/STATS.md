@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 08:55 UTC by the scrape workflow._
+_Updated 2026-12-06 09:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 08:55 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 126,829 | 2026-12-06T08:55 |
+| elve | 26 | 126,910 | 2026-12-06T09:01 |
 
-## AMVGG completed trades: 118,238 total
+## AMVGG completed trades: 118,246 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 2,190 |
+| 2026-12-06 | 2,198 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,6 +39,14 @@ _Updated 2026-12-06 08:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:00 | **Aero_Rafa**: Turtle (NFR) | **adoptme_109439**: Strawberry Hatchlings ×4 |
+| 09:00 | **karamelka486**: Fly-A-Pet Potion ×18 | **FrostPixel5930**: Cow (FR) |
+| 09:00 | **Aheli135**: Cryptid (FR), Kangaroo (FR), Lion (FR), Irish Water Spaniel, 2022 Birthday Cake, Shrew | **sneganii**: Balloon Unicorn (FR) |
+| 09:00 | **yaneidianaya**: Deinonychus (MFR) | **zzlobin5**: Frost Fury (FR) |
+| 09:00 | **seolgicat**: Border Collie (R) | **TulipPetal_1**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 |
+| 09:00 | **Youbrokemesilently**: Bready Necklace, Butter Knife | **GamingKgirl**: Fly-A-Pet Potion |
+| 09:00 | **PixiePawsTrade**: Dragonfruit Fox | **daridaridari222**: Fly-A-Pet Potion |
+| 09:00 | **Jilliantbh**: Crow (FR), Cow (FR), Werewolf (FR), Pancake Stack | **uehkkgfcg**: Owl |
 | 08:55 | **cicikaka67**: Fly-A-Pet Potion ×3 | **YRTEWQSFPI**: Arctic Dusk Dragon (FR) |
 | 08:55 | **aydachan200311**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Umoyaees**: Aussie Egg |
 | 08:55 | **GeneralPatrick_14**: Haetyphoon ×7 | **Dj_Linny**: Strawberry Hatchlings ×2 |
@@ -46,14 +54,6 @@ _Updated 2026-12-06 08:55 UTC by the scrape workflow._
 | 08:55 | **stargerthings_fan198**: Dango Penguins (MFR), Pet Handler Pro Certificate, Tuxedo Cat (MFR), Ram (MR), Happy Duckling (MR), Alicorn (MFR) | **Butterflycanfly24u**: Evil Unicorn (FR) |
 | 08:55 | **MEROM030**: Blue Cat Ear Headphones ×2 | **sithusari346**: Ride-A-Pet Potion |
 | 08:55 | **kelixnz**: Choco Penguin | **di44ri**: Fairytale Egg ×18 |
-| 08:55 | **kumyky844**: Ezo Flying Squirrel ×3, Cracked Egg | **Haiealysososo**: Ride-A-Pet Potion |
-| 08:55 | **milk59012**: Ezo Flying Squirrel ×2 | **sw4g_wonhee**: Harp Seal |
-| 08:55 | **Ami4ka_zzz**: Stegosaurus (F), Ancient Dragon, Golden Unicorn, Dragonfly, Crimson Cape, Robot, Little Lamb, Corgi, Camel (N), Mouse (N), Clumpty, Swordfish | **owl_pokl**: Ride-A-Pet Potion |
-| 08:55 | **kumyky844**: Ezo Flying Squirrel ×6 | **Tanyha_656**: Ride-A-Pet Potion ×2 |
-| 08:55 | **Eugenia873**: Strawberry Hatchlings, Copycat | **0n0oke**: Kangaroo (FR) |
-| 08:55 | **bubbleyish**: Strawberry Hatchlings | **RNG_mrOwO**: Strawberry Tortle |
-| 08:55 | **luvyerh**: Cow (FR) | **Hikonik**: Pig (R), Pig (FR), Arctic Fox (FR), Ride-A-Pet Potion ×3, Fly-A-Pet Potion |
-| 08:55 | **luvyerh**: Cow (FR) | **sera679002**: Crocodile (FR), Lion, Pig (FR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
