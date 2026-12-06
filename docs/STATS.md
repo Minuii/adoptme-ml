@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 17:46 UTC by the scrape workflow._
+_Updated 2026-12-06 17:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 17:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 22,970 | 2026-12-06T17:45 |
-| elve | 26 | 162,784 | 2026-12-06T17:46 |
+| amvgg | 26 | 23,482 | 2026-12-06T17:55 |
+| elve | 26 | 163,763 | 2026-12-06T17:55 |
 
-## AMVGG completed trades: 121,474 total
+## AMVGG completed trades: 121,559 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 5,426 |
+| 2026-12-06 | 5,511 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 17:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:40 | **blu3berr1z_areBlu3**: Cabbit (FR), Malaysian Tapir (N) | **selene_ladelgadaxd**: Border Collie (FR), Candy Hare (N), Goat (R), Unicorn (N) |
-| 17:40 | **miyuki0_5**: Lion Cub, Unicorn (N) | **OBVIMILLSxx**: Munchkin Cat |
-| 17:40 | **Zaraza_Kahtan1**: Ezo Flying Squirrel (N) | **DANIELJE56**: Ride-A-Pet Potion |
-| 17:40 | **RomannumeraloneOffic**: Clockwork Mouse ×2 | **iouopkpro3**: Admin Abuse Egg ×2 |
-| 17:40 | **mythical_gamezz**: Munchkin Cat (NR), Ride-A-Pet Potion | **LunaLuve_Good**: Alpaca (R) |
-| 17:40 | **yukie0906**: Polar Bear (NR) | **dnei30fast**: Fly-A-Pet Potion ×7 |
-| 17:40 | **Jake504pro**: Balloon Unicorn (NFR) | **wakeuptofly**: Shadow Dragon (FR) |
-| 17:40 | **FRIK_RR**: Zebra (NR), Ezo Flying Squirrel ×2 | **MilanaGrande4**: Ride-A-Pet Potion |
-| 17:40 | **LUDDE2011SE**: Christmas Pudding Pup (NFR), Unicorn Horn | **sstrwberri1**: Shark Puppy (NFR) |
-| 17:40 | **wodyslol**: Super Saru (M) | **obv1zaylie**: Strawberry Hatchlings, Ride-A-Pet Potion |
-| 17:40 | **Marvinski023**: Cabbit (NFR), Spring Bunny Hood | **Lucasdragenfly**: Rainbow Maker, Cabbit |
-| 17:40 | **chapa4ka579**: Ezo Flying Squirrel ×5 | **Browniebearxo**: Ride-A-Pet Potion |
-| 17:40 | **Yahx4xEvr**: Jekyll Hydra, Turtle (FR) | **picachupro10**: Strawberry Hatchlings ×4 |
-| 17:40 | **adynn12**: Goose (FR) | **akeks_74**: Strawberry Hatchlings ×3 |
-| 17:40 | **Papitascongaseosa_xD**: Fly-A-Pet Potion | **zinniiiez**: Ride-A-Pet Potion ×2 |
+| 17:50 | **el_maroquino212**: Platypus | **DILANCASTIEL1**: Fly-A-Pet Potion ×2 |
+| 17:50 | **Spongebobgivingbirth**: Dragonfruit Fox ×6 | **7hualian**: Strawberry Hatchlings |
+| 17:50 | **Sonya73p**: Unfortunate Eyelashes ×2, White Chef Hat | **exlopal**: Onza (MFR) |
+| 17:50 | **Inv_Soooya**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **dasha_1612008**: Toyshop House |
+| 17:50 | **samitoXcrak**: Copycat, Penguin (MR), Water Rabbit (N), Ride-A-Pet Potion | **Ferxdcrrr**: Strawberry Hatchlings |
+| 17:50 | **chapa4ka579**: Ezo Flying Squirrel ×10 | **Yahx4xEvr**: Pet Handler Pro Certificate |
+| 17:50 | **Dinkarrt**: Chocolate Dutch Guinea Pig (R) | **dian_diW**: Fly-A-Pet Potion |
+| 17:50 | **milkyway162011**: Haetyphoon, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Hii_meow13ue**: Frost Fury (FR) |
+| 17:50 | **elchris2008**: Owlbear (MFR), Cow (R) ×2, Peppermint Penguin (R), Jekyll Hydra (R), Undead Jousting Horse (R), Werewolf | **p0xompurin**: Frost Dragon (FR) |
+| 17:50 | **pepapepa333**: Blazing Lion (FR), Frost Fury (MFR), Dango Penguins (MFR), Turtle (FR) ×4, Crocodile, Catte (N), Spring Bunny Feet, Cherry-On-Top, Cow, 2022 Birthday Party Hat | **elchris2008**: Giraffe (FR) |
+| 17:50 | **kittycatkathy7523**: Dango Penguins (MFR), Matcha Cat (NFR), Amami Rabbit (MR) | **vrtual_hweart**: Christmas Pudding Pup (MFR) |
+| 17:50 | **bloxfruitfromzerotoh**: Mini Pig (R) | **Mary_mxdx**: Strawberry Hatchlings (FR), 2022 Birthday Party Hat, Spring Bunny Hood |
+| 17:50 | **Kipko_52**: Zombie Wolf (MFR) | **bloodymedsss**: 2022 Birthday Party Hat |
+| 17:50 | **El_t1ntero**: Cow (FR) | **hannahs4lifer**: Strawberry Hatchlings ×3 |
+| 17:50 | **NoobMxtek**: Siamese Cat (MFR), Strawberry Shortcake Bat Dragon (FR) | **niktaw01**: Puffin (MFR), Field Mouse (MFR), Frost Phoenix (MFR), Spring Bunny Feet, Flash Weasel |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
