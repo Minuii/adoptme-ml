@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 13:01 UTC by the scrape workflow._
+_Updated 2026-12-06 13:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 13:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 7,613 | 2026-12-06T13:00 |
-| elve | 26 | 142,946 | 2026-12-06T13:01 |
+| amvgg | 26 | 8,242 | 2026-12-06T13:11 |
+| elve | 26 | 143,898 | 2026-12-06T13:10 |
 
-## AMVGG completed trades: 119,545 total
+## AMVGG completed trades: 119,588 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 3,497 |
+| 2026-12-06 | 3,540 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 13:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:00 | **kyle_A1T**: Hot Doggo | **CAMOCBET**: Goose (R) |
-| 13:00 | **Flesh1z4635**: Arctic Fox (FR) | **topssgf5**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
-| 13:00 | **chapa4ka579**: Glyptodon ×8 | **xXDreamqcloudsXx**: Ride-A-Pet Potion ×2 |
-| 13:00 | **0wxSz**: Pet Handler Pro Certificate | **ConfettiBaker**: Fly-A-Pet Potion |
-| 13:00 | **sehoois_girl**: Amethyst Penguin (FR) | **GeneralPatrick_14**: Strawberry Hatchlings ×6 |
-| 13:00 | **bolzani001111**: Haetyphoon ×4 | **kavsjauah0**: Strawberry Hatchlings |
-| 13:00 | **hipizzaok123**: Strawberry Hatchlings ×3 | **reserbadong2**: Candicorn (NFR) |
-| 13:00 | **antilucqa**: Albino Bat (MFR), Bat (MFR) | **Gu_chek**: Strawberry Hatchlings |
-| 13:00 | **Eva994494**: Strawberry Hatchlings, Ride-A-Pet Potion | **flears_brai**: Strawberry Tortle |
-| 13:00 | **Sugarland1512**: Strawberry Hatchlings | **Shzxvr**: Strawberry Tortle |
-| 13:00 | **KyCT_AltAcc**: Hot Doggo (R), Amami Rabbit (N) | **Ana_princess2013**: Strawberry Shortcake Bat Dragon (FR) |
-| 13:00 | **Fylaure**: Goose (R) | **nicolasGNG432**: Giant Anteater, Goat, Arctic Fox (R), Haetyphoon ×2, Sakura Spirit (R), Ride-A-Pet Potion |
-| 13:00 | **Markopolisen9**: Strawberry Tortle, Lynx (MFR), Border Collie (R), Crocodile (FR), Jester Dragon (NR), Sakura Spirit (NFR), Hare (N), Sunrise Duckling (MR), Diamond Unicorn (MFR), Winter Buck (MR), Pupcicle (MFR), Gaelic Fae (N), Toasty Red Panda (M), Swan (N), Chocolate Dutch Guinea Pig (MR), Jousting Horse (MFR), Matcha Cat (FR) | **Siraj6118**: Frost Dragon (FR) |
-| 13:00 | **Junjyungg**: Ride-A-Pet Potion | **XLOPKAxWT**: Hot Cocoa Stand |
-| 13:00 | **miruitzz**: Chef Hat | **ally_28901**: Cake Friend |
+| 13:11 | **wafer_vi**: Fly-A-Pet Potion ×4 | **Ebanko_rblx**: Arctic Fox |
+| 13:11 | **iIovearabella**: Unicorn (MFR) | **Angelbatista_me2**: Strawberry Hatchlings |
+| 13:11 | **not_bety1**: Summer Walrus | **AquaOceanGames**: Christmas Pudding House |
+| 13:11 | **Ninayams**: Ice Cube, Ms. Muffet (N) | **AquaOceanGames**: Christmas Pudding House |
+| 13:11 | **Enjin0209**: Haetyphoon ×3, Dog | **ilovemysercan**: Strawberry Hatchlings |
+| 13:11 | **StinkyNadine**: Great Pyrenees | **trusttake**: Ibex, Ostrich |
+| 13:11 | **0Neizvestnost0**: Ezo Flying Squirrel ×5 | **lockefoo**: Ezo Flying Squirrel (N) |
+| 13:11 | **Kvas_028473**: Cow (FR) | **LEPA_PUBKA**:  |
+| 13:11 | **affecting**: Choco Penguin (R), Jumpscare, Ezo Flying Squirrel ×2, Admin Abuse Egg ×6 | **Tone_ton2**: Ride-A-Pet Potion |
+| 13:11 | **CatNoirq11**: Ride-A-Pet Potion ×2 | **kot_3405923**: Pet Handler Pro Certificate |
+| 13:11 | **kylemkaa0**: Chocolate Dutch Guinea Pig | **thalia_timothy**: Ezo Flying Squirrel (N) |
+| 13:11 | **Artemidw**: King Bee (MFR), Snowman (NFR) | **AKI10PLAY**: Ezo Flying Squirrel (MFR) |
+| 13:11 | **elcob65**: Fly-A-Pet Potion ×12 | **Roma_1234q**: Turtle (FR) |
+| 13:11 | **LLLOOLL1111**: Classic Trade Stand, Magic House Door, Stygian Hang Glider ×2, Orbweaver Glider | **super_dishik**: Fly-A-Pet Potion |
+| 13:11 | **florence_23111**: Ice Cream Hermit Crab (MFR), Kangaroo (NFR), Cow, Husky (R) | **ysaazik_0**: Goat (MFR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
