@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 23:11 UTC by the scrape workflow._
+_Updated 2026-12-06 23:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 23:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 37,813 | 2026-12-06T23:10 |
-| elve | 26 | 185,279 | 2026-12-06T23:10 |
+| amvgg | 26 | 38,029 | 2026-12-06T23:15 |
+| elve | 26 | 185,311 | 2026-12-06T23:15 |
 
-## AMVGG completed trades: 123,492 total
+## AMVGG completed trades: 123,519 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 7,444 |
+| 2026-12-06 | 7,471 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 23:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:10 | **Vicky92022u8**: Cow (R), Munchkin Cat (R), Flash Weasel | **roblox_user_5833242066**: Arctic Reindeer (FR) |
-| 23:10 | **sports_Comet**: Strawberry Hatchlings | **l0v3_k1raa4**: Ezo Flying Squirrel (N) |
-| 23:10 | **no_xwifi1**: Candy Cane Snail (N) | **werreriss0**: Catte ×3 |
-| 23:10 | **Mikaylamareex**: Dango Penguins ×3 | **chapa4ka579**: Ezo Flying Squirrel ×13 |
-| 23:10 | **akeks_74**: Strawberry Hatchlings ×2 | **the3reveng**: Turtle (FR) |
-| 23:10 | **mehmetrex41**: Fly-A-Pet Potion ×2 | **xtentacion148**: Haetyphoon (FR) |
-| 23:10 | **AdrianaMolaMas**: Peppermint Penguin (FR), Unicorn (MFR) | **Ameera_109**: Arctic Reindeer (FR) |
-| 23:10 | **Dahom_Bili**: Owl (FR), Cow ×2 | **HeyMainAccGotDeleted**: Frost Dragon (FR) |
-| 23:10 | **rainthatxx**: Evil Unicorn (FR) | **unicornconfetti29**: Strawberry Hatchlings ×7, Fly-A-Pet Potion ×3 |
-| 23:10 | **Katya_1922**: Fly-A-Pet Potion ×18 | **bl0xby**: Cow (FR) |
-| 23:10 | **angxxxel_441**: Hot Doggo (MFR), Munchkin Cat (N) | **lauraqueijobr198**: Giraffe (FR) |
-| 23:10 | **aestumi**: Balloon Unicorn (FR) | **HE4RTluvss**: African Wild Dog (FR), 2022 Birthday Cake, Jester Dragon (R) |
-| 23:10 | **fozzypop2007**: Unicorn ×2, Alicorn | **Cutelover3579**: Pet Handler Pro Certificate |
-| 23:10 | **ICholestrol**: Fire Foal ×7, Gumball Caterpillar ×5, Waffle Wyrm ×6 | **the3reveng**: Ride-A-Pet Potion |
-| 23:10 | **ansophiaq**: Fly-A-Pet Potion ×6 | **astra_ww8**: Strawberry Hatchlings |
+| 23:15 | **Syzmnshxcm**: Ride-A-Pet Potion | **Bow_trader**: Halloween Hotel, Love Letter, Growing Flower Hat |
+| 23:15 | **Siyunmeow**: Cattuccino (N), Ride-A-Pet Potion ×4, Pet Handler Pro Certificate ×3 | **KorumaThan**: Tiny Wings |
+| 23:15 | **anjelitodelcielopet**: Sheeeeep (R), Ride-A-Pet Potion | **isabella68078**: Goat (R) |
+| 23:15 | **SantAA_x**: Unicorn, Ride-A-Pet Potion | **gggpppgggppp1**: Fly-A-Pet Potion |
+| 23:15 | **AreyT907**: Ride-A-Pet Potion ×6, S'mores Raccoon | **NutsLovee**: Chocolate Dutch Guinea Pig (N) |
+| 23:15 | **elchris2008**: Balloon Unicorn (FR), Turtle (FR), Ride-A-Pet Potion | **gabolskie**: Owl (FR) |
+| 23:15 | **DieSahne014**: Ride-A-Pet Potion ×2 | **Angelbatista_me2**: Harp Seal |
+| 23:15 | **ze_lolkityqueen**: Arctic Fox (R), Unicorn (NFR) | **akeks_74**: Strawberry Hatchlings |
+| 23:15 | **phoniex_20103**: Pig | **ploB_666**: Harp Seal (NFR) |
+| 23:15 | **0sit0legendari0**: Haetae (FR), Blazing Lion (FR), Goose (FR), Hot Doggo (R), Hot Doggo, Mermicorn | **lauraqueijobr198**: Hot Doggo (MFR) |
+| 23:15 | **cristopher17165**: Ezo Flying Squirrel ×5 | **Vel3vet_yes**: Ride-A-Pet Potion |
+| 23:15 | **Doggylovertucker**: Goose (NFR) | **Hikonik**: Cheetah (MFR), Rain Cloud Hat, Peppermint Penguin (FR) |
+| 23:15 | **Cluvdi4**: Giant Panda (FR), Rainbow Maker ×2 | **Merlimrs**: Frost Dragon (FR) |
+| 23:15 | **1TheRoboBro1**: Retired Egg ×12 | **GucciGJCR7**: Punk Pony |
+| 23:15 | **archie_290**: Chocolate Chip Bat Dragon (FR) | **ssillymizukii**: Unicorn Horn ×2 |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
