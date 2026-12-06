@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 00:25 UTC by the scrape workflow._
+_Updated 2026-12-06 00:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 00:25 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 92,643 | 2026-12-06T00:24 |
+| elve | 26 | 92,719 | 2026-12-06T00:31 |
 
-## AMVGG completed trades: 116,178 total
+## AMVGG completed trades: 116,200 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 130 |
+| 2026-12-06 | 152 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 00:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:25 | **pupscristian**: Frostbite Bear (MFR), Ring-Tailed Lemur (MFR), Sushi Penguin (MFR), Unicorn Horn | **JasperCJ161**: Pirate Ghost Capuchin Monkey (MFR), Jellyfish (MFR), Ice Cream Cone Hat |
-| 00:25 | **strwbmia**: Giant Panda (FR) | **Ifrbedyingouthere**: Strawberry Hatchlings (NFR) ×2 |
-| 00:25 | **cesar_tv1**: Kitsune (MFR), Ice Golem (FR), Phoenix (NFR), Pupcake (M), Reindeer (NFR), Angus Bull (M), Koala (N), Panda (FR) | **ice_ido**: Strawberry Hatchlings ×2 |
-| 00:25 | **chipsyZdupy183**: Dragonfruit Fox (MFR), 2022 Birthday Party Hat | **Jucky_jakey**: Christmas Pudding Pup (MFR) |
-| 00:25 | **chipsyZdupy183**: Dragonfruit Fox (MFR), 2022 Birthday Party Hat | **Jucky_jakey**: Christmas Pudding Pup (MFR) |
-| 00:25 | **rycnqdq**: S'mores Raccoon (MFR) | **Jucky_jakey**: Strawberry Hatchlings |
-| 00:25 | **sofia_sofiko**: Harp Seal, Drake | **beijalio**: Hare |
-| 00:25 | **Robloxian19039878**: Dalmatian (FR) | **madareju**: Strawberry Hatchlings ×4 |
-| 00:25 | **lovezgerthy**: Chickatrice (N) | **Player2012_Kapa**: Ezo Flying Squirrel |
-| 00:25 | **Altqueen166**: Glacier Moth (MFR) | **Barborich10**: Caelum Cervi (MFR) |
-| 00:25 | **soy_unesterilx**: Werewolf (R), Fly-A-Pet Potion | **ivanastral**: Unicorn Horn |
-| 00:25 | **elvebreddUser1**: Strawberry Hatchlings (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Lewraynzz**: Kangaroo (FR) |
-| 00:25 | **Aleksandra_huyrem**: Fairy Bat Dragon (FR) | **tonyyy133378**: Monkey King (FR) |
-| 00:25 | **crisfarug**: Siamese Cat (FR) | **minalocatuliiiiii**: Strawberry Hatchlings (FR), Pink Cat (FR) |
-| 00:25 | **luis_juega5**: Fly-A-Pet Potion ×6 | **kansoo4**: Strawberry Hatchlings |
+| 00:30 | **Youdi_off**: Candyfloss Mega Neon Paint | **Minoquen**: Ride-A-Pet Potion |
+| 00:30 | **xDuhhItsChloex**: Leopard Cat (M), Shrew (R), Chocolate Dutch Guinea Pig (N), Red Dutch Guinea Pig, Ride-A-Pet Potion | **bella102935**: Unicorn Horn |
+| 00:30 | **Wt_Falynn2092**: Water Rabbit (M), Moon Rabbit (M), Amami Rabbit (M) | **bella102935**: Strawberry Shortcake Bat Dragon (FR) |
+| 00:30 | **iiPrincessMaryii12**: Fly-A-Pet Potion | **themudwizard**: Scarlet Butterfly ×3 |
+| 00:30 | **zow_98alt**: Chocolate Chip Bat Dragon (R) | **1luvchloeee**: Jellyfish (NFR) |
+| 00:30 | **zow_98alt**: Lynx (MFR) | **Yayay8387**: Jester Dragon (NFR) |
+| 00:30 | **Xxgh0stlxX**: Cabbit (FR), Bunny Swirl (M) | **AltAccountForAmvgg**: Strawberry Shortcake Bat Dragon (FR) |
+| 00:30 | **eyeofrahismymom**: Field Mouse (MFR), 2022 Birthday Party Horn | **davidcool1678900**: Strawberry Shortcake Bat Dragon (NFR) |
+| 00:30 | **Banana32248**: Strawberry Hatchlings (R) | **Foradopmetrades**: Strawberry Tortle (FR) |
+| 00:30 | **BR4Y4N1027**: Parrot (FR), Shark Puppy, Glormy Hound (NFR), Cotton Candy Hat | **Queenayeshacutegirl**: Evil Unicorn (NFR) |
+| 00:30 | **ItzEliAftn**: Haetyphoon (R), Flash Weasel (R), Dango Penguins, Crystal Egg ×15 | **HamFam1090**: Strawberry Hatchlings |
+| 00:30 | **euprism**: Ride-A-Pet Potion, Zombie Chick (N), Poodle (N) | **Rose1616160**: Fly-A-Pet Potion |
+| 00:30 | **Clxntneau1**: Dango Penguins ×3 | **Joey10_tt**: Arctic Dusk Dragon |
+| 00:30 | **Kaiisxe**: Rain Hat | **oceanxxvv**: Paint Sealer ×5 |
+| 00:30 | **iisakurarblx**: Owl (FR) | **xDuhhItsChloex**: Balloon Unicorn (FR), Unicorn Horn, Strawberry Shortcake Bow, Chocolate Dutch Guinea Pig (N), Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
