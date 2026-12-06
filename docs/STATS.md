@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 21:11 UTC by the scrape workflow._
+_Updated 2026-12-06 21:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 21:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 32,551 | 2026-12-06T21:10 |
-| elve | 26 | 176,968 | 2026-12-06T21:10 |
+| amvgg | 26 | 32,798 | 2026-12-06T21:15 |
+| elve | 26 | 176,995 | 2026-12-06T21:15 |
 
-## AMVGG completed trades: 122,910 total
+## AMVGG completed trades: 122,935 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 6,862 |
+| 2026-12-06 | 6,887 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 21:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:10 | **deathhrosee**: Pig (NFR), Candicorn, Hippo (M), Tuxedo Cat (N) | **t1mskyy**: Turtle (NFR) |
-| 21:10 | **varmitrof**: Ride-A-Pet Potion ×2 | **Night_Fr0st464**: Ezo Flying Squirrel ×16 |
-| 21:10 | **OMGYURI_OG**: Fly-A-Pet Potion | **DefinitelyNotCha6**: Hoverboard, Santa's Sleigh, Tiffany |
-| 21:10 | **idklikemy67**: Cake Friend (MR), Pupcake (MR) | **camiilita_7w7**: German Shepherd (MR) |
-| 21:10 | **cvpi4dsalt**: Chocolate Dutch Guinea Pig | **xiparo**: Ezo Flying Squirrel ×8 |
-| 21:10 | **cvpi4dsalt**: Fire Mare ×2 | **lovelygirlheha**: Ezo Flying Squirrel |
-| 21:10 | **horusbo111**: Goose (R) | **dumme_kiwi**: Strawberry Tortle, Tilcayo (FR) |
-| 21:10 | **wn1xrss**: Christmas Pudding Pup (R), Fly-A-Pet Potion | **0arigamer**: Tortuga de la Isla (FR) |
-| 21:10 | **candicorn24hrs**: Crystal Egg, Dragonfly, Cattuccino | **Abricos_loveQwQ**: Chihuahua |
-| 21:10 | **xoggie**: Strawberry Tortle (NFR) | **xiivra**: Strawberry Hatchlings (NFR) |
-| 21:10 | **AlanBerrola1230**: Balloon Unicorn (FR), Strawberry Hatchlings, Corn Doggo (NFR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Dragonfruit Fox, Spring Bunny Nose, Spring Bunny Feet | **pollosmvg3**: Owl |
-| 21:10 | **vaporeonxD300**: African Wild Dog (FR), Midnight Dragon (FR), Dancing Dragon (FR), Fly-A-Pet Potion, Rainbow Stroller | **Ashbaby306**: Parrot (FR) |
-| 21:10 | **cutezxnat**: Gaelic Fae (MFR), 2022 Birthday Party Hat, 2022 Birthday Cake, Panda (MFR), Red Squirrel (MFR), Blue Ringed Octopus (MFR), Spring Bunny Hood, Happy Duckling (MR), Arctic Dusk Dragon | **orderingtacos**: Jellyfish (MFR), Elf Hat |
-| 21:10 | **EthanNovaZoom2024**: Crystal Egg ×6 | **noemihgvgv**: Retired Egg ×18 |
-| 21:10 | **OceanXSeas_YT**: Arctic Dusk Dragon (MFR) | **2i2al**: Strawberry Hatchlings (R), Strawberry Hatchlings ×3 |
+| 21:15 | **pookie1917**: Werewolf (FR), Border Collie (FR), German Shepherd (N) | **UltraCircuit506**: Cow (FR) |
+| 21:15 | **Luc4r14141**: Werewolf (FR) | **Animeislife_27**: Ride-A-Pet Potion ×17 |
+| 21:15 | **wths1n**: Turtle Doves (M), Dog (M), Zebra (M) | **MilothefoxYT56**: Fly-A-Pet Potion |
+| 21:15 | **ploB_666**: Candyfloss Mega Neon Paint, Hooray Pink Mega Neon Paint | **Kisa_Mika8**: Ice Cream Hermit Crab |
+| 21:15 | **FrostPixel5930**: Cow (FR) | **anihao17**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
+| 21:15 | **dquispe1984**: Strawberry Hatchlings (NFR) | **teofiloxxl**: Velocirooster (MFR) |
+| 21:15 | **autumngrace777**: Fly-A-Pet Potion | **kokakola_lol1937**: Ezo Flying Squirrel (N) |
+| 21:15 | **roseygamergurl8**: Propeller Hat, Rain Boots | **HOCOKKU**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
+| 21:15 | **kanao_kakaoxD**: Fly-A-Pet Potion | **louisalovesspurs**: Cradle Stroller |
+| 21:15 | **iiiPinkyBlossomx**: Crystal Egg ×15 | **xd4rkluvx**: Ride-A-Pet Potion |
+| 21:15 | **sarifley**: Alley Cat | **gensuhaxx**: Pterodactyl (N), Ground Sloth (N), Ehecatl (N), Show Pony (NR), Blue Whale (N) |
+| 21:15 | **Will0w_LIGHT2021**: Arctic Reindeer (FR) | **xd4rkluvx**: Latte Kitsune (MFR), Zombie Buffalo (FR), Jester Dragon (R), Fly-A-Pet Potion |
+| 21:15 | **Adopacount**: Dragonfruit Fox (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **xd4rkluvx**: Arctic Reindeer (FR) |
+| 21:15 | **Ruperto_1297**: Crystal Egg ×18 | **Khylynnjr**: Ride-A-Pet Potion |
+| 21:15 | **peachfuzz545**: Goose (R), Scorching Kaijunior (NR), Fire Stallion (N), Fire Mare (N), Ancient Dragon (N), English Sheepdog (N) | **UNGRYBAD0**: Dragonfruit Fox (MFR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
