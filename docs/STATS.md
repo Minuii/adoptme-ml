@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 20:55 UTC by the scrape workflow._
+_Updated 2026-12-06 21:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 20:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 31,904 | 2026-12-06T20:55 |
-| elve | 26 | 176,105 | 2026-12-06T20:55 |
+| amvgg | 26 | 32,119 | 2026-12-06T21:00 |
+| elve | 26 | 176,176 | 2026-12-06T21:01 |
 
-## AMVGG completed trades: 122,806 total
+## AMVGG completed trades: 122,847 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 6,758 |
+| 2026-12-06 | 6,799 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 20:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:55 | **Lynn_n77**: Fly-A-Pet Potion | **iimarai3**: Flaming Fox |
-| 20:55 | **myska36**: Cabbit (NFR), Bush Elephant (NFR), Strawberry Shortcake Bat Dragon (FR), Owlbear (NFR), Copycat (NFR), Kangaroo (R), Candicorn, Goat (R), Ring-Tailed Lemur (R), Harp Seal (NR), Leopard Shark (N), 2022 Birthday Party Hat, Unicorn Horn, Rain Cloud Hat, Ride-A-Pet Potion ×2, Spring Bunny Nose | **bernabe198**: Crow (NFR) |
-| 20:55 | **ashmartinez641**: Wing Hang Glider | **Konzeqt**: Pet Handler Pro Certificate |
-| 20:55 | **ZTKY98**: Turtle (FR) ×2 | **cryptickittyx**: Great Pyrenees (MFR), Candicorn, Elephant (R), Cattuccino (MFR) |
-| 20:55 | **growagaeden54**: Elephant | **pollosmvg3**: Strawberry Hatchlings |
-| 20:55 | **sqniroo**: Mexican Wolf (MR) | **Kisa_Mika8**: Mexican Wolf (M) |
-| 20:55 | **Yuli_gamer127**: Alpaca (NFR) | **putridiecro**: Cryptid (FR) |
-| 20:55 | **MICROCELE6BRITY**: Pet Handler Pro Certificate | **orla_elizabethx**: Majestic Pony |
-| 20:55 | **Scar_3090**: Arctic Dusk Dragon (MFR) | **outmovezz**: Dango Penguins (MFR), Water Rabbit (M), Harp Seal (N) |
-| 20:55 | **Papitascongaseosa_xD**: Rainbow Maker, Unicorn Horn, Santa Hat, Koi Carp (MR), Chocolate Dutch Guinea Pig | **M4RC0S_R0SSI6**: Alpaca (R), Alpaca ×2 |
-| 20:55 | **regina_12z**: Fly-A-Pet Potion | **eva4ka23443**: Vanilla Penguin (FR) |
-| 20:55 | **Vicloqe**: Tilcayo (R) | **rus_tam06**: Strawberry Hatchlings |
-| 20:55 | **Super_UnicornoPia**: Candicorn | **PR0BMEMO**: Strawberry Hatchlings |
-| 20:55 | **M4RC0S_R0SSI6**: Alpaca (R), Alpaca ×2 | **Papitascongaseosa_xD**: Rainbow Maker, Unicorn Horn, Santa Hat, Koi Carp (MR), Chocolate Dutch Guinea Pig |
-| 20:55 | **Strawluvs_alt2**: Siamese Cat (R), Shark Puppy | **sassukkii**: Alpaca (FR) |
+| 21:00 | **ecwybi**: Strawberry Hatchlings, Fly-A-Pet Potion, Gemstone Egg, Ride-A-Pet Potion | **aIexswrIdd**: Kangaroo (R) |
+| 21:00 | **layla_Marie456**: Fly-A-Pet Potion | **claimedbyjessica**: Dango Penguins |
+| 21:00 | **Only_N04hh**: Fairy Bat Dragon (NFR) | **aries_uuuu1**: Strawberry Hatchlings ×5 |
+| 21:00 | **Sarah_dzalg**: Siamese Cat (N) | **Olivia_kitty111**: Alpaca, Siamese Cat (R) |
+| 21:00 | **M0wkaChan**: Arctic Fox (NFR), Blue Ringed Octopus, Chihuahua | **me11stroy1**: Siamese Cat (FR) |
+| 21:00 | **HOCOKKU**: Ride-A-Pet Potion ×2 | **wths1n**: Clockwork Mouse (M), 2026 Birthday Butterfly (M), Red Panda (M) |
+| 21:00 | **iiSimply_bear**: Tiny Wings, Chihuahua (MFR), Pain au Chat (MFR), Matcha Cat, Propeller Hat | **pickle_pookii**: Slime (MFR) |
+| 21:00 | **NoahRift5224**: Giant Gold Scarab (MFR) | **gag_gaag**: Glacier Moth (MFR), Bunny Swirl (MFR), Unfortunate Eyelashes, Hare |
+| 21:00 | **add1wxDDD**: Werewolf (FR), Werewolf (R), Ride-A-Pet Potion | **kehlani544**: Cow (FR) |
+| 21:00 | **DavlatkisK**: African Wild Dog (FR) | **potbee59**: Mini Pig (NFR), Cow (FR) |
+| 21:00 | **zephyrgoatt**: Ride-A-Pet Potion | **Dazai_osamis**:  |
+| 21:00 | **Veraca2900**: Ride-A-Pet Potion | **saharok_12356**: Crystal Egg ×17 |
+| 21:00 | **only4_tt**: Ride-A-Pet Potion ×2 | **Ronica_alt123**: Propeller Hat |
+| 21:00 | **Veraca2900**: Fly-A-Pet Potion | **sbsuneba1**: Ride-A-Pet Potion, Gemstone Egg ×2 |
+| 21:00 | **abscbngma123456**: Crystal Egg ×18 | **Veraca2900**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
