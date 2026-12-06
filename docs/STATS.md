@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 02:45 UTC by the scrape workflow._
+_Updated 2026-12-06 02:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 02:45 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 101,594 | 2026-12-06T02:45 |
+| elve | 26 | 102,632 | 2026-12-06T02:55 |
 
-## AMVGG completed trades: 116,771 total
+## AMVGG completed trades: 116,791 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 723 |
+| 2026-12-06 | 743 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 02:45 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:45 | **Ffoxy2407**: Strawberry Hatchlings, Fly-A-Pet Potion, Ride-A-Pet Potion | **zhaidsito8**: Kangaroo (FR) |
-| 02:45 | **Stormcom3tBlu3**: Cow (FR) | **flasguim**: Strawberry Hatchlings ×3 |
-| 02:45 | **zayyeene**: Munchkin Cat (N) | **Maritza_seok**: Strawberry Hatchlings ×2 |
-| 02:45 | **BR0OKBLOODPOP**: Catte | **Elianatrustedd**: Crystal Egg ×12 |
-| 02:45 | **benju_16**: Sushi Penguin, Ezo Flying Squirrel, Purrowl, Stitches ×3, Boohoo ×4 | **Cher_love13**: Dango Penguins |
-| 02:45 | **bolzani001111**: Dragonfruit Fox ×8 | **defnotririx**: Strawberry Hatchlings |
-| 02:45 | **Wijansncndiekd**: Balloon Unicorn (R), Balloon Unicorn (FR), Haetae (FR), Cow (R), Cow (FR), Candyfloss Chick, Ride-A-Pet Potion, Ancient Dragon | **NanoAdoptme9**: Shadow Dragon (FR) |
-| 02:45 | **jimni13300**: Strawberry Hatchlings | **knorwiq**: Border Collie |
-| 02:45 | **DrakeoTheRuler2021**: Chocolate Chip Bat Dragon (FR), Chocolate Chip Bat Dragon (R), Hot Doggo, Arctic Reindeer (FR), Cow (R), Fairy Bat Dragon (FR) | **nexqine**: Owl (FR) |
-| 02:45 | **Lost_Wizarddd**: Pig | **lemonadexx1**: Purrowl (MFR) |
-| 02:45 | **azxpredxtorn**: Santa Hat, Aussie Egg, Fly-A-Pet Potion, Astronaut Gorilla | **Diec19Nuevec**: Strawberry Hatchlings |
-| 02:45 | **XZzJuhGlowZzX**: Tiny Wings | **Litty9294**: Strawberry Hatchlings |
-| 02:45 | **riskyaccts**: Jousting Horse (NFR) | **EAILABCD**: Munchkin Cat (FR) |
-| 02:45 | **elproXD_7v7**: Ride-A-Pet Potion ×5 | **cxlliomiaw**: Sakura Spirit |
-| 02:45 | **pizzatree5**: Diamond Butterfly (FR), Dalmatian (FR), Border Collie | **mvikasaa**: Strawberry Shortcake Bat Dragon (NFR) |
+| 02:50 | **Xerophyz**: Hedgehog (FR), Kangaroo (FR), Fly-A-Pet Potion, Golden Griffin | **bl4cksst4r**: Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR) |
+| 02:50 | **notreal_angelazz**: Ezo Flying Squirrel, Golden Dragon | **syavcas**: Crystal Egg ×12 |
+| 02:50 | **gonewiththesln**: Border Collie (R), Tree Kangaroo (NFR) | **sh4doww_xx**: Ghost Bunny (MFR) |
+| 02:50 | **Emma_playzls**: Peppermint Penguin (FR), Amami Rabbit (N), Shih Tzu (M), Snow Cat (M), Hooray Pink Mega Neon Paint | **Fraise_Owa**: Dango Penguins (MR) |
+| 02:50 | **Legion_Army15**: Strawberry Hatchlings ×2, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **El_t1ntero**: Cow (FR) |
+| 02:50 | **T0RTUZ**: Ice Cream Cone Hat, Dragonfruit Fox (N) | **melzinha_2472**: Border Collie (FR) |
+| 02:50 | **w1shingw3llI**: Midnight Dragon (FR), Red Dutch Guinea Pig (R) | **vanevalles**: Arctic Fox (FR) |
+| 02:50 | **qzeifnx_1**: Kiwi Kiwi | **chhgjgfsd**: Ezo Flying Squirrel |
+| 02:50 | **REAL_W0rld1st**: Cow (NFR), Strawberry Shortcake Bat Dragon (FR) ×3, Hedgehog (FR), Hedgehog, Dalmatian (FR), Chocolate Chip Bat Dragon (FR), Grim Dragon (R) | **nikiph9w**: Alpaca (MFR) |
+| 02:50 | **xqt00w**: Alley Cat (NFR) | **neversshy**: Strawberry Hatchlings |
+| 02:50 | **Pia_ditzon**: Christmas Pudding Pup, Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 | **lolcryabtit6767**: Strawberry Hatchlings |
+| 02:50 | **xzlunxa_16**: Fly-A-Pet Potion ×3, Chocolate Chip Bat Dragon Backpack | **Chashka_Soka**: Prismatic Butterfly (NR) |
+| 02:50 | **smartes1230**: Balloon Unicorn (FR), Spring Bunny Hood | **deathhrosee**: Aestus (MFR) ×2, 2022 Birthday Party Hat, Aestus (M), Unicorn Horn, Lynx (MR), Slimingo (MR) |
+| 02:50 | **nivi_pops123**: Harp Seal | **VEE_MICWEEZER**: Ride-A-Pet Potion ×2 |
+| 02:50 | **itspartytime097**: Crystal Egg ×15 | **msgarcia4**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
