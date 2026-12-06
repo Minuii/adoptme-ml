@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 15:25 UTC by the scrape workflow._
+_Updated 2026-12-06 15:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 15:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 15,803 | 2026-12-06T15:25 |
-| elve | 26 | 153,353 | 2026-12-06T15:25 |
+| amvgg | 26 | 16,077 | 2026-12-06T15:30 |
+| elve | 26 | 153,447 | 2026-12-06T15:31 |
 
-## AMVGG completed trades: 120,505 total
+## AMVGG completed trades: 120,559 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 4,457 |
+| 2026-12-06 | 4,511 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 15:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:25 | **sebbyepic0106**: Crystal Egg ×18 | **Bubblesby_bailey1234**: Ride-A-Pet Potion |
-| 15:25 | **Elianatrustedd**: Crystal Egg ×17 | **jsjsjsjsjsoaiw**: Unicorn |
-| 15:25 | **kumyky844**: Ezo Flying Squirrel ×4, Fairytale Egg | **faiiryqzc**: Ride-A-Pet Potion |
-| 15:25 | **kiaabibi**: Pancake Stack | **iojnk238**: Pet Handler Pro Certificate |
-| 15:25 | **imLiahh**: Red Squirrel (FR), Octopus (NR), Great Pyrenees (N), Red Squirrel | **Red_Spider228**: Ride-A-Pet Potion ×8 |
-| 15:25 | **Sebbtttx**: Ezo Flying Squirrel ×5 | **Alfonso12889**: Ride-A-Pet Potion |
-| 15:25 | **Elik_402**: Siamese Cat (R) | **TrvstedEmX**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion |
-| 15:25 | **mochiemokaa**: Tanuki (R) | **Daydreamer_143**: Ezo Flying Squirrel ×2 |
-| 15:25 | **tessatimbits**: Frost Fury (FR) | **Anastasia_Shado**: Aussie Egg |
-| 15:25 | **Ibsaa_na**: Strawberry Hatchlings ×2, Candicorn | **seungiihv**: Strawberry Shortcake Bat Dragon (FR) |
-| 15:25 | **LieuweGeerte07**: Ezo Flying Squirrel (N) ×8 | **Luna_2010140**: Ride-A-Pet Potion ×6 |
-| 15:25 | **DawnL9Lighti9Chill19**: Sea Slug (R), Copycat, Dragonfruit Fox | **remona223**: Christmas Pudding Pup (N) |
-| 15:25 | **keke2020ki**: Arctic Reindeer (NFR), Turtle (FR) ×2, Turtle (NFR) | **remona223**: Parrot (FR) |
-| 15:25 | **Chicken_Drumsticksss**: Crystal Egg ×15 | **Josirene31**: Ride-A-Pet Potion |
-| 15:25 | **alohaxk1w1**: Goose (FR), Skunk (MR) | **DeMa154632**: Flaming Fox (MFR), Chocolate Dutch Guinea Pig |
+| 15:30 | **Lana_339**: Cow (NFR), Tree Kangaroo (MFR), Goose (R), Fairy Bat Dragon (FR), Leopard Shark (N), Ride-A-Pet Potion ×13 | **nomnomwiii**: Balloon Unicorn (FR) |
+| 15:30 | **036daylan**: Dragonfruit Fox | **villa1603**: Ezo Flying Squirrel ×9 |
+| 15:30 | **DijaBint2**: Lynx (MR) | **dodonsndnds**: Snowball Pet (MFR) |
+| 15:30 | **m0fui**: Munchkin Cat | **rblx_mask**: Harp Seal (NR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 15:30 | **L11L1A**: Wood Pigeon (M), Glacier Kitsune (NR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Moon Rabbit (MR) | **extrawds**: Hedgehog (FR) |
+| 15:30 | **Mashaismybest**: Crystal Egg ×7, Cuddly Candle | **ALTUSHKA_802**: Ride-A-Pet Potion |
+| 15:30 | **lapulisra**: Harp Seal (MR), Chocolate Dutch Guinea Pig (R) | **Dinkarrt**: Bunny Swirl (MFR), Toaster Hat, Shrew (FR) |
+| 15:30 | **Laendkuwhfiwhhfkjwh**: Christmas Pudding Pup (NR), Hammerhead Shark (M), Flying Fish (MFR), Sushi Penguin (N), Bready Necklace, Vanilla Penguin | **kamariana920**: Lion Cub (N) |
+| 15:30 | **irvan34154**: Giraffe (NFR), Candicorn (MFR) | **Hasannaveed2**: Cryptid (MFR) |
+| 15:30 | **Zeryjin**: Ice Wolf (FR) | **dagydag**: Ride-A-Pet Potion ×2 |
+| 15:30 | **ddeonuml**: Rainbow Maker, Unicorn Horn, Burger Bear (M) | **mimoiroblox1**: Halo, 2022 Birthday Party Hat, Tiny Wings, Butter Knife, 2022 Birthday Cupcake Shoes |
+| 15:30 | **sofia_sofiko**: Bush Elephant (NFR), Unicorn Horn, Cabbit (FR), Ride-A-Pet Potion | **Tri08146**: Alpaca (NFR) |
+| 15:30 | **Thecupofkindness**: Black Springer Spaniel (MFR) | **XxUwUElaBellaxX**: Brown Springer Spaniel (MFR) |
+| 15:30 | **Lroha7**: Ice Cream Cone Hat | **Tosya33339**: Phantom Dragon (R), Majestic Pony, Ermine |
+| 15:30 | **viktoriapotrivay**: Ice Cube (M) | **LaymushkaUwU**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
