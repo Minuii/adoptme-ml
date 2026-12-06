@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 15:01 UTC by the scrape workflow._
+_Updated 2026-12-06 15:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 15:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 14,484 | 2026-12-06T15:00 |
-| elve | 26 | 151,334 | 2026-12-06T15:01 |
+| amvgg | 26 | 15,026 | 2026-12-06T15:11 |
+| elve | 26 | 152,308 | 2026-12-06T15:10 |
 
-## AMVGG completed trades: 120,309 total
+## AMVGG completed trades: 120,397 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 4,261 |
+| 2026-12-06 | 4,349 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 15:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:55 | **9ouoiucdr5**: 2021 Uplift Butterfly, Chihuahua, Ice Cube, Dilophosaurus, Boohoo | **carinaMaria20191**: Electric Tide Mega Neon Paint |
-| 14:55 | **narcicil654**: African Wild Dog, Candicorn (FR) | **OMGITSMACKENZIE6**: Parrot (FR) |
-| 14:55 | **n_iaromienk2010**: Ride-A-Pet Potion ×15 | **krot_bo11**: Candicorn (R) |
-| 14:55 | **AzamatR11**: Kangaroo (FR) | **Baba_klava2015**: Fly-A-Pet Potion ×10 |
-| 14:55 | **vorvara161**: Ride-A-Pet Potion ×3, Dango Penguins (NR), Husky (R) | **dipxiiid**: Strawberry Hatchlings |
-| 14:55 | **TpaBa_2458**: Ghost Bunny (R), Peach Owl | **R4kert**: Fly-A-Pet Potion |
-| 14:55 | **xXxjoongixXx**: Candyfloss Chick (FR), Candicorn (FR), Ride-A-Pet Potion ×2 | **Dan_g259**: Hot Doggo (FR) |
-| 14:55 | **AXOLOTL_LOVE2547**: Candicorn | **pinkytedslovie**: Strawberry Hatchlings, Pet Handler Pro Certificate |
-| 14:55 | **Epatt9**: Strawberry Hatchlings | **ilovemysercan**: Ezo Flying Squirrel (M), Teddy Bear Friend (M), Clockwork Mouse (M) |
-| 14:55 | **MISCHANYA1890**: Ezo Flying Squirrel (N) ×2, Ezo Flying Squirrel | **lalsakjsja**: Haetyphoon, Retired Egg ×2 |
-| 14:55 | **xbunniiihops**: Latte Kitsune (NFR) | **lapotaxie_ECM**: Merry Mistletroll (MFR), Ride-A-Pet Potion, Chihuahua (N), Pain au Chat |
-| 14:55 | **tinder325**: Fly-A-Pet Potion | **yMMSy**: Chihuahua (N) |
-| 14:55 | **mammamiamim**: Arctic Fox (FR), Ride-A-Pet Potion, Purrowl (N), Hooray Pink Mega Neon Paint, Electric Tide Mega Neon Paint, Sushi Penguin, Glormy Dolphin, Mistletroll (M), Cattuccino (N) | **tinder325**: Arctic Dusk Dragon (NFR) |
-| 14:55 | **TrvstedEmX**: Ezo Flying Squirrel ×9 | **purelygraced**: Fly-A-Pet Potion |
-| 14:55 | **opkvbdw**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion | **crisfarug**: Kangaroo (FR) |
+| 15:11 | **Zaraza_Kahtan1**: Bakeneko (M) | **h4_cd**: Ride-A-Pet Potion |
+| 15:11 | **KebapciHasann**: Cryptid (FR), Fly-A-Pet Potion ×2 | **xxjohnjokexx**: Cabbit (NFR), Goose (FR) |
+| 15:11 | **C0PHYAK**: Ride-A-Pet Potion | **Koshka_Alinka8**: Snow Owl |
+| 15:11 | **lane89033**: Tealwood Monster (N), Eggnog Hare, Therapy Dog, River Otter, Stygian Owl | **MakiraLive**: Ride-A-Pet Potion |
+| 15:11 | **LieuweGeerte07**: Ezo Flying Squirrel (N) ×4 | **MapleLull**: Ride-A-Pet Potion ×3 |
+| 15:11 | **Lissqu0**: Diamond Griffin ×2, Pain au Chat ×2, Alicorn | **sunsetsunshinemrs**: Ride-A-Pet Potion |
+| 15:11 | **aestumi**: Paint Sealer | **Micx_ss**: Purrowl |
+| 15:11 | **abdoosaad**: Elephant (R) | **M1NKIY**: Snowball Pug (MR), Puptune (MR), Arctic Dusk Dragon (FR) |
+| 15:11 | **kjm_5741**: Werewolf (FR), S'mores Raccoon ×4, Amami Rabbit (M), Violet Butterfly | **mistyraerae10**: Peppermint Penguin (FR) |
+| 15:11 | **invalid1970**: Brown Bear (N) | **nanilluc**: Strawberry Hatchlings (FR) |
+| 15:11 | **purelygraced**: Ride-A-Pet Potion | **0Real_Sirnik0**: Ezo Flying Squirrel ×4 |
+| 15:11 | **serafima271120**: Candicorn (R) | **S3rennx**: Munchkin Cat, Strawberry Penguin |
+| 15:11 | **dff590**: Arctic Fox (R), Munchkin Cat (R), Ride-A-Pet Potion ×6 | **milzz7e_247**: Turtle (FR) |
+| 15:11 | **daikinnw1**: Crocodile (R), Ride-A-Pet Potion ×4 | **OliviaTusja**: Reindeer (MFR) |
+| 15:11 | **iuvzjules**: Jester Dragon (FR), Midnight Dragon (FR), Ride-A-Pet Potion ×2 | **Darmay_y**: Strawberry Hatchlings |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
