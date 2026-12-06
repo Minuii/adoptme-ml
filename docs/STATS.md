@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 14:41 UTC by the scrape workflow._
+_Updated 2026-12-06 14:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 14:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 13,394 | 2026-12-06T14:40 |
-| elve | 26 | 150,230 | 2026-12-06T14:40 |
+| amvgg | 26 | 13,664 | 2026-12-06T14:45 |
+| elve | 26 | 150,318 | 2026-12-06T14:46 |
 
-## AMVGG completed trades: 120,232 total
+## AMVGG completed trades: 120,245 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 4,184 |
+| 2026-12-06 | 4,197 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 14:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 14:45 | **K3llian_3**: Chocolate Dutch Guinea Pig (MR), Munchkin Cat, Pig (R), Castle Hermit Crab (M) | **MARYM3E**: Dalmatian (FR) |
+| 14:45 | **aliir1875**: Strawberry Hatchlings | **Gonzpro5858**: Fly-A-Pet Potion ×9 |
+| 14:45 | **Wriothesleysy**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×8 | **Kety222222222**: Frostbite Bear (FR) |
+| 14:45 | **itspponcaci**: Golden Jaguar, Red Squirrel | **caxarok_ponosik52**: Great Pyrenees |
+| 14:45 | **aestethic_boba12**: Tiny Wings, Pancake Stack | **LoveMeganFromKatseye**: Shiver Wolf (R), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 |
+| 14:45 | **dilanfabian13**: Rhino (NFR) | **AVAO_120201**: Pet Handler Pro Certificate ×2 |
+| 14:45 | **MashaUbiwaschka**: Ride-A-Pet Potion | **9Bunny6498**: Crystal Egg ×18 |
+| 14:45 | **Scarrscarrscar**: Moose Calf (MR), Albino Bat (MFR), Chihuahua (M) | **bubbleaxolot**: Binturong (MR), Great Pyrenees (M), Sweetheart Rat (MFR), Catte (M), General Sheepdog (MFR), Toy Poodle (MR), Peach Owl (N) |
+| 14:45 | **Rongirl02**: Munchkin Cat, Copycat, Fly-A-Pet Potion, Munchkin Cat (R) | **im_espiamba2010**: Sugar Glider (R) |
+| 14:45 | **phuongbons4**: Strawberry Hatchlings, Count Slothula ×2 | **pqpq_aa**: Candicorn |
+| 14:45 | **deadpo0l293**: Ride-A-Pet Potion ×3 | **sophiemakaka123**: Bunny Swirl (NR) |
+| 14:45 | **kathlike82210**: Giraffe (NFR), Giant Panda (NFR), Chocolate Chip Bat Dragon (MFR) | **Paletazow**: Bat Dragon (FR) ×2 |
+| 14:45 | **lhfshkg**: Ride-A-Pet Potion ×16, Fly-A-Pet Potion | **zzingzzing090221**: Kangaroo (FR) |
 | 14:40 | **GamerJazmin_Sofi123**: Little Lamb (M), Donkey (M), Squid, Diamond Mahi Mahi | **hahatyn2024**: Pet Handler Pro Certificate |
 | 14:40 | **bloxfruitfromzerotoh**: Vampire Dragon (NFR), Ballet Swan (NR) | **garinha_500**: Haetyphoon ×15 |
-| 14:40 | **Flo_tine**: Ezo Flying Squirrel ×10 | **eywa_2410**: Fly-A-Pet Potion ×2 |
-| 14:40 | **B3_rryx**: Rainbow Maker, Ride-A-Pet Potion | **giafine**: Strawberry Hatchlings, Unicorn Horn, 2022 Birthday Cake, Munchkin Cat |
-| 14:40 | **ari_nouu**: Munchkin Cat, Matcha Cat, Ride-A-Pet Potion | **amogys1124**: Strawberry Hatchlings (FR) |
-| 14:40 | **Tal1a_andth3st4rs**: Zombie Buffalo | **Army_9290**: Spring Bunny Hood |
-| 14:40 | **realuseris_sh191125**: German Shepherd (F) | **SecretlyRage**: Fly-A-Pet Potion |
-| 14:40 | **ItzAina_JPN**: Binturong, Ranger Beaver, Happy Duckling, Nautilus | **Appelkruimell**: Ezo Flying Squirrel ×6 |
-| 14:40 | **noahiix5**: Dragonfruit Fox ×4, Red Dutch Guinea Pig (R), Red Dutch Guinea Pig | **Youdi_off**: Strawberry Hatchlings |
-| 14:40 | **itzme_froggey**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **NotSweatyOnion**: Ezo Flying Squirrel (N) ×4 |
-| 14:40 | **hygra0**: Retired Egg | **Xxql1aqXx**: Tegu ×2 |
-| 14:40 | **bittermeIody**: Ride-A-Pet Potion ×3 | **jorgehjrgjthjf357**: Ezo Flying Squirrel (N) ×2 |
-| 14:40 | **soul_17340**: Cabbit (NFR) | **Babielily1**: Unicorn Horn, 2022 Birthday Cake, 2022 Birthday Cupcake Shoes, Elf Hat, Tiny Wings |
-| 14:40 | **Msmsmsmsjmsmsm8**: Fairy Bat Dragon (MFR), Ice Cream Cone Hat | **MADmohamed_110**: Winged Tiger (MFR) |
-| 14:40 | **leyre444444**: Border Collie (FR), Hare (NFR), Fly-A-Pet Potion ×3 | **aestethic_boba12**: Alpaca (FR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
