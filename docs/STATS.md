@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 21:15 UTC by the scrape workflow._
+_Updated 2026-12-06 21:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 21:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 32,798 | 2026-12-06T21:15 |
-| elve | 26 | 176,995 | 2026-12-06T21:15 |
+| amvgg | 26 | 33,259 | 2026-12-06T21:25 |
+| elve | 26 | 177,986 | 2026-12-06T21:25 |
 
-## AMVGG completed trades: 122,935 total
+## AMVGG completed trades: 122,982 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 6,887 |
+| 2026-12-06 | 6,934 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 21:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:15 | **pookie1917**: Werewolf (FR), Border Collie (FR), German Shepherd (N) | **UltraCircuit506**: Cow (FR) |
-| 21:15 | **Luc4r14141**: Werewolf (FR) | **Animeislife_27**: Ride-A-Pet Potion ×17 |
-| 21:15 | **wths1n**: Turtle Doves (M), Dog (M), Zebra (M) | **MilothefoxYT56**: Fly-A-Pet Potion |
-| 21:15 | **ploB_666**: Candyfloss Mega Neon Paint, Hooray Pink Mega Neon Paint | **Kisa_Mika8**: Ice Cream Hermit Crab |
-| 21:15 | **FrostPixel5930**: Cow (FR) | **anihao17**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
-| 21:15 | **dquispe1984**: Strawberry Hatchlings (NFR) | **teofiloxxl**: Velocirooster (MFR) |
-| 21:15 | **autumngrace777**: Fly-A-Pet Potion | **kokakola_lol1937**: Ezo Flying Squirrel (N) |
-| 21:15 | **roseygamergurl8**: Propeller Hat, Rain Boots | **HOCOKKU**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
-| 21:15 | **kanao_kakaoxD**: Fly-A-Pet Potion | **louisalovesspurs**: Cradle Stroller |
-| 21:15 | **iiiPinkyBlossomx**: Crystal Egg ×15 | **xd4rkluvx**: Ride-A-Pet Potion |
-| 21:15 | **sarifley**: Alley Cat | **gensuhaxx**: Pterodactyl (N), Ground Sloth (N), Ehecatl (N), Show Pony (NR), Blue Whale (N) |
-| 21:15 | **Will0w_LIGHT2021**: Arctic Reindeer (FR) | **xd4rkluvx**: Latte Kitsune (MFR), Zombie Buffalo (FR), Jester Dragon (R), Fly-A-Pet Potion |
-| 21:15 | **Adopacount**: Dragonfruit Fox (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **xd4rkluvx**: Arctic Reindeer (FR) |
-| 21:15 | **Ruperto_1297**: Crystal Egg ×18 | **Khylynnjr**: Ride-A-Pet Potion |
-| 21:15 | **peachfuzz545**: Goose (R), Scorching Kaijunior (NR), Fire Stallion (N), Fire Mare (N), Ancient Dragon (N), English Sheepdog (N) | **UNGRYBAD0**: Dragonfruit Fox (MFR) |
+| 21:25 | **caxarberdok**: Ride-A-Pet Potion | **eivylia**: Hummingbird (N) |
+| 21:25 | **katieplaysxyz**: Fly-A-Pet Potion | **ShakeRetired**: Ezo Flying Squirrel ×10 |
+| 21:25 | **123Itz_Charlotte**: Retired Egg ×8 | **Nastya356536**: Paint Sealer ×4 |
+| 21:25 | **tacomischief**: Gemstone Egg | **Nastya356536**: Purrowl (N), Purrowl |
+| 21:25 | **XxwizzizxX**: Ride-A-Pet Potion ×2 | **HelloKitty_pop92**: Pineapple Owl |
+| 21:25 | **Manga11998**: Eggnog Dog, Pain au Chat, Bunny (N) ×2 | **HelloKitty_pop92**: Magic House Door |
+| 21:25 | **itsByte_hunter73**: Copycat, Dragonfruit Fox, Cattuccino (M), Ride-A-Pet Potion | **chrmbunnie**: Dragonfruit Fox (NFR) |
+| 21:25 | **IsraaxD007**: Parrot (NFR), Parrot (FR) | **Krismasterdang**: Owl (NFR) |
+| 21:25 | **HOWABOUT_NoORYesIDC**: Strawberry Shortcake Bat Dragon (FR) | **Vitalina2384**: Strawberry Hatchlings (N) |
+| 21:25 | **gh0steddsoull**: Haetae, Strawberry Hatchlings ×2 | **hellokittyjosi**: Giant Panda (FR) |
+| 21:25 | **AnnaAzanovicn**: Velocirooster | **SOFIA_HAN7**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 21:25 | **qlltm**: Border Collie, Strawberry Tortle, Fly-A-Pet Potion ×2 | **horusbo111**: Cabbit (FR) |
+| 21:25 | **tutia142582**: Owlbear (FR) | **LaLas_2009**: Christmas Spirit ×2, Ice Moth Dragon, Stray Cat Dragon (N), Three Blind Mice (N), White Amazon ×2, Queen Bee, Tealwood Monster, Mochi Meow ×2, Alicorn (N) |
+| 21:25 | **xaoichaanx**: Strawberry Shortcake Bat Dragon (FR) | **camiilita_7w7**: Shark Puppy, Irish Water Spaniel, Dragonfruit Fox (NFR), Munchkin Cat (FR) |
+| 21:25 | **Rryiiaaaoo**: Unicorn Horn | **xx_sunny2003**: Pain au Chat (M), Ermine (MR), Toaster Hat, Pupcicle (N) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
