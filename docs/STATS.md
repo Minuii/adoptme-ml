@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 21:01 UTC by the scrape workflow._
+_Updated 2026-12-06 21:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 21:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 32,119 | 2026-12-06T21:00 |
-| elve | 26 | 176,176 | 2026-12-06T21:01 |
+| amvgg | 26 | 32,551 | 2026-12-06T21:10 |
+| elve | 26 | 176,968 | 2026-12-06T21:10 |
 
-## AMVGG completed trades: 122,847 total
+## AMVGG completed trades: 122,910 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 6,799 |
+| 2026-12-06 | 6,862 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 21:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:00 | **ecwybi**: Strawberry Hatchlings, Fly-A-Pet Potion, Gemstone Egg, Ride-A-Pet Potion | **aIexswrIdd**: Kangaroo (R) |
-| 21:00 | **layla_Marie456**: Fly-A-Pet Potion | **claimedbyjessica**: Dango Penguins |
-| 21:00 | **Only_N04hh**: Fairy Bat Dragon (NFR) | **aries_uuuu1**: Strawberry Hatchlings ×5 |
-| 21:00 | **Sarah_dzalg**: Siamese Cat (N) | **Olivia_kitty111**: Alpaca, Siamese Cat (R) |
-| 21:00 | **M0wkaChan**: Arctic Fox (NFR), Blue Ringed Octopus, Chihuahua | **me11stroy1**: Siamese Cat (FR) |
-| 21:00 | **HOCOKKU**: Ride-A-Pet Potion ×2 | **wths1n**: Clockwork Mouse (M), 2026 Birthday Butterfly (M), Red Panda (M) |
-| 21:00 | **iiSimply_bear**: Tiny Wings, Chihuahua (MFR), Pain au Chat (MFR), Matcha Cat, Propeller Hat | **pickle_pookii**: Slime (MFR) |
-| 21:00 | **NoahRift5224**: Giant Gold Scarab (MFR) | **gag_gaag**: Glacier Moth (MFR), Bunny Swirl (MFR), Unfortunate Eyelashes, Hare |
-| 21:00 | **add1wxDDD**: Werewolf (FR), Werewolf (R), Ride-A-Pet Potion | **kehlani544**: Cow (FR) |
-| 21:00 | **DavlatkisK**: African Wild Dog (FR) | **potbee59**: Mini Pig (NFR), Cow (FR) |
-| 21:00 | **zephyrgoatt**: Ride-A-Pet Potion | **Dazai_osamis**:  |
-| 21:00 | **Veraca2900**: Ride-A-Pet Potion | **saharok_12356**: Crystal Egg ×17 |
-| 21:00 | **only4_tt**: Ride-A-Pet Potion ×2 | **Ronica_alt123**: Propeller Hat |
-| 21:00 | **Veraca2900**: Fly-A-Pet Potion | **sbsuneba1**: Ride-A-Pet Potion, Gemstone Egg ×2 |
-| 21:00 | **abscbngma123456**: Crystal Egg ×18 | **Veraca2900**: Ride-A-Pet Potion |
+| 21:10 | **deathhrosee**: Pig (NFR), Candicorn, Hippo (M), Tuxedo Cat (N) | **t1mskyy**: Turtle (NFR) |
+| 21:10 | **varmitrof**: Ride-A-Pet Potion ×2 | **Night_Fr0st464**: Ezo Flying Squirrel ×16 |
+| 21:10 | **OMGYURI_OG**: Fly-A-Pet Potion | **DefinitelyNotCha6**: Hoverboard, Santa's Sleigh, Tiffany |
+| 21:10 | **idklikemy67**: Cake Friend (MR), Pupcake (MR) | **camiilita_7w7**: German Shepherd (MR) |
+| 21:10 | **cvpi4dsalt**: Chocolate Dutch Guinea Pig | **xiparo**: Ezo Flying Squirrel ×8 |
+| 21:10 | **cvpi4dsalt**: Fire Mare ×2 | **lovelygirlheha**: Ezo Flying Squirrel |
+| 21:10 | **horusbo111**: Goose (R) | **dumme_kiwi**: Strawberry Tortle, Tilcayo (FR) |
+| 21:10 | **wn1xrss**: Christmas Pudding Pup (R), Fly-A-Pet Potion | **0arigamer**: Tortuga de la Isla (FR) |
+| 21:10 | **candicorn24hrs**: Crystal Egg, Dragonfly, Cattuccino | **Abricos_loveQwQ**: Chihuahua |
+| 21:10 | **xoggie**: Strawberry Tortle (NFR) | **xiivra**: Strawberry Hatchlings (NFR) |
+| 21:10 | **AlanBerrola1230**: Balloon Unicorn (FR), Strawberry Hatchlings, Corn Doggo (NFR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Dragonfruit Fox, Spring Bunny Nose, Spring Bunny Feet | **pollosmvg3**: Owl |
+| 21:10 | **vaporeonxD300**: African Wild Dog (FR), Midnight Dragon (FR), Dancing Dragon (FR), Fly-A-Pet Potion, Rainbow Stroller | **Ashbaby306**: Parrot (FR) |
+| 21:10 | **cutezxnat**: Gaelic Fae (MFR), 2022 Birthday Party Hat, 2022 Birthday Cake, Panda (MFR), Red Squirrel (MFR), Blue Ringed Octopus (MFR), Spring Bunny Hood, Happy Duckling (MR), Arctic Dusk Dragon | **orderingtacos**: Jellyfish (MFR), Elf Hat |
+| 21:10 | **EthanNovaZoom2024**: Crystal Egg ×6 | **noemihgvgv**: Retired Egg ×18 |
+| 21:10 | **OceanXSeas_YT**: Arctic Dusk Dragon (MFR) | **2i2al**: Strawberry Hatchlings (R), Strawberry Hatchlings ×3 |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
