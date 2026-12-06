@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 01:25 UTC by the scrape workflow._
+_Updated 2026-12-06 01:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 01:25 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 96,380 | 2026-12-06T01:24 |
+| elve | 26 | 96,443 | 2026-12-06T01:31 |
 
-## AMVGG completed trades: 116,417 total
+## AMVGG completed trades: 116,462 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 369 |
+| 2026-12-06 | 414 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 01:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:25 | **KengerDripBox**: Fairy Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR), Copycat (FR) | **Jiren132451**: Evil Unicorn (FR) |
-| 01:25 | **Vegueta32354rt4**: Ezo Flying Squirrel ×3 | **yayo_2019**: Fly-A-Pet Potion |
-| 01:25 | **blibliblooblop**: Fly-A-Pet Potion | **Harp_seaaal**: Pet Handler Pro Certificate |
-| 01:25 | **wxhappy**: Crystal Egg ×18 | **ProTylerRr**: Ride-A-Pet Potion |
-| 01:25 | **iiPrincessMaryii12**: Fly-A-Pet Potion | **addmymain62**: Praying Mantis ×4 |
-| 01:20 | **CuteGirDaniela**: Goose (R), Fly-A-Pet Potion | **lczhhgqi**: Strawberry Shortcake Bat Dragon (R) |
-| 01:20 | **Obsidian7600**: Dalmatian (MFR), Shadow Dragon (FR), Frost Dragon (FR), African Wild Dog (NFR) | **Shadx_1553**: Blazing Lion (MFR), Dalmatian (NFR) |
-| 01:20 | **Ghsib_Sfs**: Kitty Bat | **Layzee2013**: Ride-A-Pet Potion |
-| 01:20 | **svqh12**: African Wild Dog (FR), Fairy Bat Dragon (FR), Diamond Hamster (FR) | **TwistedK1tty**: Balloon Unicorn (FR) |
-| 01:20 | **FruitcakeSEALS**: Hot Doggo (R), Rain Cloud Hat, Spring Bunny Hood, Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Boohoo (N) | **sanaapea**: Rainbow Maker |
-| 01:20 | **veiqxz_x**: Strawberry Hatchlings (MFR) | **san_b116**: Frost Dragon (FR) |
-| 01:20 | **elproXD_7v7**: Pain au Chat ×18 | **lotusbnnie**: Ride-A-Pet Potion ×5 |
-| 01:20 | **UNGRYBAD0**: Balloon Unicorn (FR) | **KBNHKA1246**: Goose (FR), Cow (FR) ×2, Peppermint Penguin (R) ×2, Ride-A-Pet Potion, Arctic Fox (FR) |
-| 01:20 | **podoMAX**: Ezo Flying Squirrel (R), Love Letter | **iiSimplyxSkyexx**: Ride-A-Pet Potion |
-| 01:20 | **aksof11**: Granny Wolf (NR), Ant (M), Caramelgeist (N), Golden Unicorn, Jumpscare | **jiyounnyang**: Ride-A-Pet Potion |
+| 01:30 | **cya_adoptmechallange**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **tete_no**: Unicorn (NFR) |
+| 01:30 | **Yasaas13**: Ride-A-Pet Potion ×2, Spring Bunny Feet | **Mafers_890**: Spring Bunny Hood |
+| 01:30 | **LunitaJere**: Jester Dragon (FR), Black Springer Spaniel (N), Bunny Swirl (N), Horse (F), Horse (R), Flaming Fox, Moonbeam Butterfly, S'mores Raccoon | **lockefoo**: Strawberry Hatchlings |
+| 01:30 | **zeusgray24**: Balloon Unicorn (FR), African Wild Dog (FR) | **yeetimaheadout7**: Owl (FR), Cryptid (FR) |
+| 01:30 | **Ryukyu7336**: Catte ×2, Chihuahua, Tuxedo Cat ×4 | **SuperIndo_123**: Pancake Stack ×2 |
+| 01:30 | **ladypaig**: Cozy Cabin | **rose_eunchae2**: Strawberry Hatchlings |
+| 01:30 | **NataliaisaMB2020**: 2022 Birthday Cake, Siamese Cat (FR) | **weddingalbum**: Mini Pig (FR) |
+| 01:30 | **holixd489632**: Sakura Spirit (FR), Frost Fury, Clover Cow (M) | **amvggtradingalt9**: Strawberry Hatchlings |
+| 01:30 | **JustinMtz0210**: Frost Unicorn (FR), Mechapup (FR) | **Omar2002548**: Turtle (FR) |
+| 01:30 | **Georgy30015**: Blazing Lion (FR), River Otter | **6767meow6767uwu**: Cryptid (FR) |
+| 01:30 | **Juanhnsm**: Cow (FR), Cryptid (FR) ×2 | **Rosi_oke**: Frost Dragon (FR) |
+| 01:30 | **flowleyv1**: Strawberry Tortle (R) | **Luz_inuzuka**: Strawberry Hatchlings |
+| 01:30 | **CIU2004**: Moonbeam Butterfly (NR), Fly-A-Pet Potion ×2, Alicorn, Sea Turtle, Bobageist | **realuseris_sh191125**: Shark Puppy (R) |
+| 01:30 | **kaylamicmi**: Strawberry Tortle, Platypus, Ride-A-Pet Potion ×2 | **Sakura_monoclez**: Bunny Swirl (MR), Alley Cat (NFR) |
+| 01:30 | **Fox_3670**: Chinese Lantern, Royal Corgi (N), Llamalush Purse Pet | **SkaterPlayzQueen2016**: Strawberry Hatchlings |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
