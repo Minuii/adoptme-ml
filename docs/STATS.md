@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 04:31 UTC by the scrape workflow._
+_Updated 2026-12-06 04:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 04:31 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 108,615 | 2026-12-06T04:31 |
+| elve | 26 | 109,615 | 2026-12-06T04:40 |
 
-## AMVGG completed trades: 117,170 total
+## AMVGG completed trades: 117,204 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 1,122 |
+| 2026-12-06 | 1,156 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 04:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:30 | **jorja_nataliax**: Giant Panda (FR), Cryptid (FR), Ice Cream Cone Hat | **Azure_Vision38**: Balloon Unicorn (FR), Rainbow Maker, Unicorn Horn |
-| 04:30 | **Cowa_437**: Albino Bat (FR) | **melynagamer3**: Ride-A-Pet Potion |
-| 04:30 | **mdz_1219**: Blazing Lion (FR), Goose (FR) | **arrozcondee**: Crow (FR) |
-| 04:30 | **Zeyndhan**: Ride-A-Pet Potion | **Koreanfood_girl**: Ezo Flying Squirrel ×2 |
-| 04:30 | **Kytsrw10**: Golden Penguin (NFR), Moose Calf (N) | **kaylamicmi**: Kangaroo (FR) |
-| 04:30 | **baldi_baddie**: Love Bird (N) | **Kennrette**: Unicorn |
-| 04:30 | **lmSoPure**: Dragonfruit Fox (MFR), Sushi Penguin (MFR) | **kaylamicmi**: Arctic Dusk Dragon (MFR) |
-| 04:30 | **Luhvcherry67**: Strawberry Shortcake Bow, Picnic Basket | **zad2930**: Ride-A-Pet Potion |
-| 04:30 | **knowledgeablescars**: Strawberry Hatchlings ×2 | **acc3m_400**: Haetyphoon ×8 |
-| 04:30 | **maya201013s**: Candyfloss Chick, 2022 Birthday Cupcake Shoes, Pancake Stack, Bready Necklace | **akeks_74**: Strawberry Hatchlings ×3 |
-| 04:30 | **xWendy_xDx**: Blue Whale (M), Majestic Pony, Hippogriff, Gingerbread Reindeer (N), Bunny Swirl (N), Dango Penguins, Burger Boots, Alien Eyes Hat, Flower Beret, Tutu, Flower Monocle, Fire Mare, Fire Stallion, Vanilla Penguin (R), Chimney Hat | **lockefoo**: Strawberry Hatchlings |
-| 04:30 | **seensoonamvgg**: Turtle (MFR), Pet Handler Pro Certificate ×2, Orange Butterfly, Peach Owl | **GigiSP222**: Lion Cub (MFR) |
-| 04:30 | **Klaysi_flayra**: Sea Angel, Raccoon, Zombie Chick, Ancient Dragon, Skelicorn, Stray Cat Dragon, Mochi Meow, Merhorse, Toxic Kaijunior, Cattuccino, Scarecrow Horse | **DwWsHZ_2003**: Ride-A-Pet Potion |
-| 04:30 | **yeetimaheadout7**: Strawberry Hatchlings, Ride-A-Pet Potion, Rain Hat | **ReinMagne**: Border Collie (FR) |
-| 04:30 | **Isaic12335**: Unicorn Horn | **oocutxies**: French Bulldog (MFR) |
+| 04:40 | **RipQT_LY1**: Lava Dragon (FR) | **cxlliomiaw**: Ride-A-Pet Potion ×3 |
+| 04:40 | **trade11759**: Chocolate Dutch Guinea Pig (R), Llama (R), Dango Penguins (R) | **ikabackflip**: Fly-A-Pet Potion ×3 |
+| 04:40 | **StanRayBaby**: Strawberry Hatchlings ×3, Ride-A-Pet Potion, Pet Handler Pro Certificate | **KOqin10**: Strawberry Shortcake Bat Dragon (FR) |
+| 04:40 | **Sara707852**: Blazing Lion (FR) | **Pancakes7240**: Cryptid (FR) |
+| 04:40 | **PHJ_ANGEL**: Pain au Chat ×3 | **ilovebaddies689**: Ride-A-Pet Potion |
+| 04:40 | **100PercentWinRateHax**: Fly-A-Pet Potion ×4, Penguin (NFR), Candy Hare ×2, Shadow Dragon Ducky (N), Ride-A-Pet Potion ×2 | **dnei30fast**: Strawberry Hatchlings |
+| 04:40 | **Darknesskiller2504**: Turtle (FR) | **Jakegameing142**: Jousting Horse (NFR), Jester Dragon (FR), Fly-A-Pet Potion ×2 |
+| 04:40 | **4URANZ3**: Hedgehog (FR), Unicorn Horn | **reybooo1223333**: Dalmatian (FR), Mini Pig (R) |
+| 04:40 | **ciqsaftersx**: Unicorn (MFR) | **lockefoo**: Strawberry Hatchlings |
+| 04:40 | **Spamforchristmas2**: Shrew (MFR) | **26xkaru**: Field Mouse (MFR) |
+| 04:40 | **littlefelonies**: Kiwi Kiwi (N), Squid (N), Glormy Dolphin (NFR), Glormy Dolphin (NR), Bubblegeist (N) ×2, Peachick (N) ×2, Japanese Snow Fairy (M), Black-Footed Ferret (N) | **m0rbid_cat**: Albino Bat (MFR), Dire Wolf (M) |
+| 04:40 | **jorja_nataliax**: Bat Box | **kotiosif**: Paint Sealer ×13 |
+| 04:40 | **Familylovelea**: Cabbit (FR) | **jungkookmykookie4**: Sugar Glider (FR), Ride-A-Pet Potion |
+| 04:40 | **luvv4xeo**: Bunny Swirl (MR), Cake Friend, Oakee Knight (N) | **elffycomb361112**: Gecko (M), Elf Hat |
+| 04:40 | **Kvas_028473**: Strawberry Penguin, Pig (FR) | **cuteanya_7**: Candicorn (FR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
