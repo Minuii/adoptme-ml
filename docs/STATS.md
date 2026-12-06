@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 21:46 UTC by the scrape workflow._
+_Updated 2026-12-06 21:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 21:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 34,101 | 2026-12-06T21:45 |
-| elve | 26 | 179,148 | 2026-12-06T21:46 |
+| amvgg | 26 | 34,539 | 2026-12-06T21:55 |
+| elve | 26 | 180,138 | 2026-12-06T21:55 |
 
-## AMVGG completed trades: 123,095 total
+## AMVGG completed trades: 123,135 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 7,047 |
+| 2026-12-06 | 7,087 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 21:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:45 | **sussybaka88859**: Fly-A-Pet Potion | **bedcutepinky23**: Ezo Flying Squirrel ×9 |
-| 21:45 | **AzamatR11**: Fly-A-Pet Potion ×2 | **cowlol898**: Unicorn (NR) |
-| 21:45 | **elproXD_7v7**: Hooray ×7 | **luksxjw**: Ride-A-Pet Potion ×2 |
-| 21:45 | **C0PHYAK**: Strawberry Penguin, Catte (N), Pig (R), Pig, Arctic Dusk Dragon (FR), Fly-A-Pet Potion ×2 | **FiresMiress**: Cow (FR) |
-| 21:45 | **ako_milkyanime**: Snow Monkey (R), Ice Wolf (R), Magma Snail, Pupcicle, Persian Cat, Pine Marten | **qwertyuiopasa245**: Ezo Flying Squirrel (N) ×3 |
-| 21:45 | **jaeynene**: Strawberry Hatchlings, S'mores Raccoon, 2D Kitty | **FiresMiress**: Strawberry Hatchlings (FR) |
-| 21:45 | **Gabsssbabxx**: Mermicorn (MFR), Mermicorn ×4, Grim Dragon (MFR) | **FiresMiress**: Undead Jousting Horse (FR) ×13, Undead Jousting Horse (R) ×5 |
-| 21:45 | **luckyy591**: Ezo Flying Squirrel (N) | **linxzcss**: Ezo Flying Squirrel ×6 |
-| 21:45 | **kxil_008**: Grim Dragon (FR) | **D3RPYBLOK4LIFE**: Pet Handler Pro Certificate ×11 |
-| 21:45 | **hoschakaI**: Balloon Unicorn (NFR), Cow (MFR), Fairy Bat Dragon (FR) | **kaylamicmi**: Frost Dragon (FR) ×3 |
-| 21:45 | **aumanpu**: Fly-A-Pet Potion ×4, Dragonfruit Fox | **logyin_8**: Pig (R) |
-| 21:45 | **Kingfam90**: Munchkin Cat, Ride-A-Pet Potion | **Rose1616160**: Munchkin Cat (FR) |
-| 21:45 | **TherealKongewow**: African Wild Dog (MFR) | **Alana2K201**: Bat Dragon, Balloon Unicorn (NFR), Owl, Rainbow Maker |
-| 21:45 | **zxzx_eliza**: Caramelgeist (N) | **ceyikaro**: Crystal Egg ×2 |
-| 21:45 | **Da44ikXD**: Arctic Fox (FR), Gargoyle (R), Pupcake, Chihuahua, Leaf Hat, Pink Hightops | **Sxnnygel**: Strawberry Hatchlings |
+| 21:55 | **Izzy_leony**: Arctic Fox (NFR) | **2lthl**:  |
+| 21:55 | **KrsteInaiI**: Gingerbread Mansion, Chihuahua ×2 | **10Zenya_20**: Ride-A-Pet Potion |
+| 21:55 | **tr4d3s_adoptnew**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×8, Pet Handler Pro Certificate | **RBstela**: Candyfloss Chick |
+| 21:55 | **71bad**: Strawberry Hatchlings, Ride-A-Pet Potion, Red Dutch Guinea Pig | **Itz_irchik2**: Werewolf (R) |
+| 21:55 | **Ari_Blays**: Brown Bear (NR), Kangaroo, Candyfloss Chick, Unicorn Horn, Kangaroo (NFR) | **starofthe555**: Mini Pig (NFR) |
+| 21:55 | **71bad**: Frost Unicorn | **Bubblesby_bailey1234**: Strawberry Hatchlings, Desert Egg, Flower Power Duckling, Ride-A-Pet Potion |
+| 21:55 | **King_Dark100120**: Turtle (NFR), Tree Kangaroo (MFR), Panda (MFR) | **cuthbertbean**: Chocolate Chip Bat Dragon (NFR) |
+| 21:55 | **Goffrua3**: Peppermint Penguin (NFR), Frost Unicorn (FR), Arctic Fox, Arctic Dusk Dragon | **catloverr0108**: Giant Panda (R) |
+| 21:55 | **Auds191102**: Candicorn (MFR) | **cuthbertbean**: Diamond Hamster (MFR), Alley Cat (MFR), Peppermint Penguin (R) |
+| 21:55 | **MichealjacksonHEHEE9**: Ride-A-Pet Potion ×2, Burger Bear (N) | **Maayas_17alt1**: Platypus |
+| 21:55 | **rvvuuny**: Fly-A-Pet Potion ×5 | **lumm2mi**: Arctic Fox (FR) |
+| 21:55 | **esyl_isang3ll2**: Siamese Cat (FR) | **RobinGriffith63867**: Strawberry Hatchlings (FR), Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 |
+| 21:55 | **mor_2346**: Cow (MFR) | **meg2270**: Jellyfish (MFR), Dragonfruit Fox (M), Siamese Cat (FR), Unicorn Horn, Goat, Dango Penguins |
+| 21:55 | **sweetsugrbunni**: 2022 Birthday Cake ×2 | **TANSKlN**: Royal Corgi (MFR) |
+| 21:55 | **HeartsForEli_1406**: Ram (MFR) | **SkaterPlayzQueen2016**: 2022 Birthday Cupcake Shoes, Chinese Lantern |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
