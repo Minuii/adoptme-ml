@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 11:55 UTC by the scrape workflow._
+_Updated 2026-12-06 12:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 11:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 138,889 | 2026-12-06T11:55 |
+| amvgg | 26 | 3,464 | 2026-12-06T12:00 |
+| elve | 26 | 138,974 | 2026-12-06T12:01 |
 
-## AMVGG completed trades: 119,137 total
+## AMVGG completed trades: 119,191 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 3,089 |
+| 2026-12-06 | 3,143 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 11:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:55 | **Dumbhead104**: Water Opossum (M) | **kraket127**: Ride-A-Pet Potion |
-| 11:55 | **the_gido9fan2**: Lion (FR), Pig (FR) | **flower_1851**: Turtle (FR) |
-| 11:55 | **MrsJane07**: Toucan (R), Gold Mahi Mahi (N), Diamond Mahi Mahi, Golden Griffin, Pain au Chat, Winter Fawn | **Oh_Ferrrrran**: Ride-A-Pet Potion |
-| 11:55 | **adoptmegurl52113**: Peppermint Penguin (NFR), Ghostly Cat (M), Cerberus (R) | **francii123417**: Field Mouse (MFR), 2022 Birthday Cake, Unicorn Horn |
-| 11:55 | **Cookie_cat20201**: Lynx (MFR) | **GUODTIK**: Strawberry Hatchlings |
-| 11:55 | **gigigiguhuhuh**: Turtle (FR), Fly-A-Pet Potion ×2 | **kuklajulek1**: Strawberry Hatchlings ×2 |
-| 11:55 | **bella102935**: Ice Cream Cone Hat, Dango Penguins | **Roble_2023**: Husky (N) |
-| 11:55 | **Tinkerbell_pop**: Strawberry Shortcake Bat Dragon (FR), Ezo Flying Squirrel | **LoveeSpongeBob**: Chocolate Chip Bat Dragon (FR), Ezo Flying Squirrel (N) |
-| 11:55 | **Mialove_cat1**: Shiba Inu (NR) | **Hika65405**: Ezo Flying Squirrel ×2 |
-| 11:55 | **bella102935**: Dragonfruit Fox, Ride-A-Pet Potion | **evescupid**: Husky, Flower Power Duckling |
-| 11:55 | **FunDayDwH**: Dango Penguins ×4, Vanilla Penguin | **0STEP0SIS**: Dango Penguins (N) |
-| 11:55 | **angelicpretti**: Rainbow Maker | **charmiholding**: Strawberry Hatchlings (NFR) |
-| 11:55 | **Polinka1234337**: Shark Puppy, Black Macaque, Yeti, Snowball Pet, Panda, Black Springer Spaniel, Water Rabbit, Peach Owl, Grave Owl, Horse, Pupcake, Pink Betta Fish, Penguin, Sushi Penguin, Husky, Hamster, Great Pyrenees, Pink Heart Glasses | **kupah145**: Sushi Penguin (MFR) |
-| 11:55 | **pinkytedslovie**: Ride-A-Pet Potion | **Shoping2022**: Shiver Wolf, Chameleon, Sweetheart Rat |
-| 11:55 | **maxito_elprouy**: Strawberry Hatchlings (N), Siamese Cat (FR), Frost Unicorn (R), Border Collie, Kitty Biscuit | **BlockJvBuilderKvRock**: Blazing Lion (FR) |
+| 12:00 | **bunsieO_O**: Pet Handler Pro Certificate, Ice Cream Heels | **hahatyn2024**: Stray Cat Dragon (M) |
+| 12:00 | **hawkmytuahimtherizz**: 2022 Birthday Cake, 2022 Birthday Cupcake Shoes, Angel Wings, Rain Cloud Hat, Unicorn Horn, Cherry-On-Top | **ziasantos12**: Cryptid, Unicorn Horn |
+| 12:00 | **TeddyBear20q**: Brown Springer Spaniel (MFR), Koi Carp ×4, Shadow Dragon Ducky (MR), Count Slothula (N) | **XxUwUElaBellaxX**: Harp Seal (MFR) |
+| 12:00 | **loveFire900**: Arctic Reindeer (NFR), Turtle (FR) | **Ishabns01**: Cryptid (R) |
+| 12:00 | **funbunicake**: Chihuahua (M), Pain au Chat (M) | **astearoids**: Tiny Wings |
+| 12:00 | **gingercats12adoptme**: Fly-A-Pet Potion | **LeviBlock20**: Ezo Flying Squirrel ×7 |
+| 12:00 | **123zik13**: Fly-A-Pet Potion | **grijfe8r**: Pet Handler Pro Certificate |
+| 12:00 | **Dennya_2013**: Clockwork Mouse (M) | **joesy220**: Ride-A-Pet Potion |
+| 12:00 | **hdjsxllsk**: Arctic Dusk Dragon (FR) | **cHarMing_ActOr12**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 12:00 | **seb_ihhh**: Ezo Flying Squirrel ×4 | **faiiryqzc**: Ride-A-Pet Potion |
+| 12:00 | **ivybrown_idk**: Strawberry Hatchlings ×2, Fly-A-Pet Potion | **bedcutepinky23**: Chocolate Dutch Guinea Pig (MR) |
+| 12:00 | **Niruch_Bearly**: Cow (FR), Bunny Swirl (MFR), Hamster (M), Rainbow Maker, 2022 Birthday Party Horn, Strawberry Hatchlings, Fly-A-Pet Potion ×3 | **Fidelia2131415**: Giant Panda (FR) |
+| 12:00 | **unki_swagerr**: Crow (FR) | **oo7446**: Cow (NR), Cow (FR) ×2, Fly-A-Pet Potion ×6 |
+| 12:00 | **CrankyCrowx**: Ride-A-Pet Potion, Crystal Egg ×4 | **galaxy_moonster**: Banana Hat |
+| 12:00 | **galaxy_moonster**: 2022 Birthday Cake, Spring Bunny Hood | **6utszz**: Cherry-On-Top |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
