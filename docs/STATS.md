@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 08:10 UTC by the scrape workflow._
+_Updated 2026-12-06 08:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 08:10 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 123,813 | 2026-12-06T08:10 |
+| elve | 26 | 123,839 | 2026-12-06T08:15 |
 
-## AMVGG completed trades: 118,020 total
+## AMVGG completed trades: 118,023 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 1,972 |
+| 2026-12-06 | 1,975 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,6 +39,9 @@ _Updated 2026-12-06 08:10 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:15 | **ThePurple_Milk**: Candyfloss Chick (R) | **niyashimo**: Spring Bunny Hood, Dango Penguins (NR), Fly-A-Pet Potion, Field Mouse |
+| 08:15 | **luvyerh**: Cow (FR) | **L_person21**: Pig (FR) ×2, Pig (R), Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 08:15 | **XxArmy_UvUxX**: Cabbit (FR), Ride-A-Pet Potion, Fly-A-Pet Potion ×2 | **itemhouse1**: Cow (FR) |
 | 08:10 | **faikubjotch**: Golden Rat (MFR) | **RaxDel3**: Fly-A-Pet Potion ×12 |
 | 08:10 | **TheNoobJaylan**: Cabbit (FR), Unicorn (NR) | **mdmdnkevsjsvaj**: Chocolate Chip Bat Dragon (FR) |
 | 08:10 | **Rexnnora**: Dango Penguins (M), Dango Penguins (N) | **Bleustar36746**: Strawberry Shortcake Bat Dragon (FR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-06 08:10 UTC by the scrape workflow._
 | 08:10 | **Lapiseroch2**: Copycat (MFR) | **anngee**: Ring-Tailed Lemur (MFR), Border Collie (FR) |
 | 08:10 | **Panda_Ice46**: Turtle (FR), Hot Doggo (FR), Turtle (R), Kangaroo (FR) | **0n0oke**: Strawberry Shortcake Bat Dragon (FR) ×2, Fairy Bat Dragon (FR) |
 | 08:10 | **ifififidk**: Fly-A-Pet Potion ×9 | **astra_ww8**: Strawberry Hatchlings (FR) |
-| 08:10 | **Tottenhamnw**: Fairytale Egg ×3 | **CATCORN_AMINA**: Huntsman Robin |
-| 08:10 | **Karina765317**: Fly-A-Pet Potion | **kumyky844**: Ezo Flying Squirrel ×5 |
-| 08:10 | **Klaysi_flayra**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion, Stray Cat Dragon | **syavcas**: Christmas Pudding Pup, Lynx |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
