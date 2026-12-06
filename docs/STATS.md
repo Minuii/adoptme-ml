@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 23:15 UTC by the scrape workflow._
+_Updated 2026-12-06 23:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 23:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 38,029 | 2026-12-06T23:15 |
-| elve | 26 | 185,311 | 2026-12-06T23:15 |
+| amvgg | 26 | 38,439 | 2026-12-06T23:25 |
+| elve | 26 | 186,314 | 2026-12-06T23:25 |
 
-## AMVGG completed trades: 123,519 total
+## AMVGG completed trades: 123,562 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 7,471 |
+| 2026-12-06 | 7,514 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 23:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:15 | **Syzmnshxcm**: Ride-A-Pet Potion | **Bow_trader**: Halloween Hotel, Love Letter, Growing Flower Hat |
-| 23:15 | **Siyunmeow**: Cattuccino (N), Ride-A-Pet Potion ×4, Pet Handler Pro Certificate ×3 | **KorumaThan**: Tiny Wings |
-| 23:15 | **anjelitodelcielopet**: Sheeeeep (R), Ride-A-Pet Potion | **isabella68078**: Goat (R) |
-| 23:15 | **SantAA_x**: Unicorn, Ride-A-Pet Potion | **gggpppgggppp1**: Fly-A-Pet Potion |
-| 23:15 | **AreyT907**: Ride-A-Pet Potion ×6, S'mores Raccoon | **NutsLovee**: Chocolate Dutch Guinea Pig (N) |
-| 23:15 | **elchris2008**: Balloon Unicorn (FR), Turtle (FR), Ride-A-Pet Potion | **gabolskie**: Owl (FR) |
-| 23:15 | **DieSahne014**: Ride-A-Pet Potion ×2 | **Angelbatista_me2**: Harp Seal |
-| 23:15 | **ze_lolkityqueen**: Arctic Fox (R), Unicorn (NFR) | **akeks_74**: Strawberry Hatchlings |
-| 23:15 | **phoniex_20103**: Pig | **ploB_666**: Harp Seal (NFR) |
-| 23:15 | **0sit0legendari0**: Haetae (FR), Blazing Lion (FR), Goose (FR), Hot Doggo (R), Hot Doggo, Mermicorn | **lauraqueijobr198**: Hot Doggo (MFR) |
-| 23:15 | **cristopher17165**: Ezo Flying Squirrel ×5 | **Vel3vet_yes**: Ride-A-Pet Potion |
-| 23:15 | **Doggylovertucker**: Goose (NFR) | **Hikonik**: Cheetah (MFR), Rain Cloud Hat, Peppermint Penguin (FR) |
-| 23:15 | **Cluvdi4**: Giant Panda (FR), Rainbow Maker ×2 | **Merlimrs**: Frost Dragon (FR) |
-| 23:15 | **1TheRoboBro1**: Retired Egg ×12 | **GucciGJCR7**: Punk Pony |
-| 23:15 | **archie_290**: Chocolate Chip Bat Dragon (FR) | **ssillymizukii**: Unicorn Horn ×2 |
+| 23:25 | **alipolinax**: Red Squirrel (R) | **ihate_cheese277**: Ride-A-Pet Potion |
+| 23:25 | **riskyactss**: Cryptid (FR), Tilcayo | **Steffi_lxy**: Strawberry Shortcake Bat Dragon (FR) ×2, 2022 Birthday Party Hat, Cow (R) |
+| 23:25 | **millieisswaggy**: Frostbite Cub (MR), Christmas Pudding Pup | **Aikoo_OwO**: Strawberry Hatchlings |
+| 23:25 | **gemetar588**: Ezo Flying Squirrel ×9 | **Kahmitt**: Ride-A-Pet Potion |
+| 23:25 | **kenzuhie**: Elephant (FR), Giant Anteater (FR) | **gojoismyfav26**: Fairy Bat Dragon (FR) |
+| 23:25 | **santielpro3434**: Ride-A-Pet Potion | **beabadubiia2026amvgg**: Amethyst Skies Mega Neon Paint |
+| 23:25 | **adorbscassidy**: Fallow Deer (R), Pupcake | **YourPhysicaltest**: Swan (NR) |
+| 23:25 | **OMGITSMACKENZIE6**: African Wild Dog (FR) | **flanconleche40**: Cryptid (FR), Spring Bunny Nose, Spring Bunny Hood, Border Collie, Bush Elephant (R) |
+| 23:25 | **Terranese**: Ezo Flying Squirrel ×2, Crystal Egg ×2, Ezo Flying Squirrel (N) | **alipolinax**: Fly-A-Pet Potion |
+| 23:25 | **gensuhaxx**: Turtle (FR), Pig (FR), Pet Handler Pro Certificate, Ride-A-Pet Potion | **nikita_dobryachok**: Peppermint Penguin (FR), Fly-A-Pet Potion ×2 |
+| 23:25 | **AyiGamerUwu**: Black Tiger (M) | **ihate_cheese277**: Ride-A-Pet Potion |
+| 23:25 | **sweetn6thing**: Parrot (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **cottonellyyy**: Balloon Unicorn (FR) |
+| 23:25 | **kofiok_sweet**: Ride-A-Pet Potion ×2 | **lili270811**: Admin Vision Cap |
+| 23:25 | **Cwqxlly**: Ride-A-Pet Potion ×15, Fly-A-Pet Potion, Capricorn, Strawberry Shortcake Ducky | **KADJDIS**: Tuxedo Cat (MFR) |
+| 23:25 | **cristopher17165**: Ezo Flying Squirrel (M) ×2 | **Aztecboo911**: Strawberry Hatchlings |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
