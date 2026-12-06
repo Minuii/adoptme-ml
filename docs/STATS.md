@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 08:25 UTC by the scrape workflow._
+_Updated 2026-12-06 08:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 08:25 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 124,731 | 2026-12-06T08:24 |
+| elve | 26 | 124,830 | 2026-12-06T08:31 |
 
-## AMVGG completed trades: 118,067 total
+## AMVGG completed trades: 118,120 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 2,019 |
+| 2026-12-06 | 2,072 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 08:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:20 | **Noobshere_1**: Christmas Pudding Pup (NFR), Dango Penguins (NFR), Pancake Stack | **illfindmyselfaremedy**: Dango Penguins (MFR) |
-| 08:20 | **Dasamant7**: Cow (FR) ×3, Turtle (NFR), Fairy Bat Dragon (FR), Flamingo (FR), Pig (FR) | **MAMA_20804**: Owl (FR) |
-| 08:20 | **izzyxovibe**: Strawberry Hatchlings ×4, Cerberus (FR) | **TravisFrost0**: Strawberry Hatchlings (N) |
-| 08:20 | **Itz_irchik2**: Turtle (FR), Fly-A-Pet Potion | **NotSweatyOnion**: Haetyphoon ×5 |
-| 08:20 | **u_rwx1**: Strawberry Hatchlings, Stray Cat Dragon (M), Corn Doggo, Chihuahua | **Itz_irchik2**: Werewolf (FR) |
-| 08:20 | **bgmfan_556**: Christmas Pudding Pup (NR) | **OBVIMILLSxx**: Strawberry Hatchlings |
-| 08:20 | **pizza96783355**: Strawberry Hatchlings | **OBVIMILLSxx**: Strawberry Tortle (FR) |
-| 08:20 | **A_A3193**: Fairy Bat Dragon (FR), Fly-A-Pet Potion ×4, Pet Handler Pro Certificate | **lole_001**: Cow (FR) |
-| 08:20 | **karamelka486**: Cow (FR), Pet Handler Pro Certificate ×2, Fly-A-Pet Potion ×2 | **kira67sol**: Copycat (NFR), Copycat (NR) |
-| 08:20 | **Halseyrs**: Ride-A-Pet Potion ×12 | **Ovb1_ella**: Lion |
-| 08:20 | **RNG_mrOwO**: Strawberry Tortle ×2 | **alexgameminecraft**: Strawberry Hatchlings ×2 |
-| 08:20 | **Baltic027**: Ezo Flying Squirrel (N) | **syavcas**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 08:20 | **inmate_1334**: Dragonfruit Fox | **v1neessa**: Ride-A-Pet Potion ×2 |
-| 08:20 | **cat_lover14q**: Jester Dragon (MFR), Black Widow (NR), Ride-A-Pet Potion ×2 | **joee123514**: Hero Gibbon (MFR) |
-| 08:20 | **fierce238173**: Candicorn (NR), Crocodile (FR), Ram (NR), Pig (NR), Binturong (MFR), Cat | **olddeathcore**: Copycat (MFR) |
+| 08:30 | **Nastikstanos_2018**: Turtle (FR) | **patriciaspetz**: Black Macaque (MR), Rain Cloud Hat |
+| 08:30 | **elyyz_sen**: Halloween Evil Dachshund (MR) | **Amnada202199**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 08:30 | **34Kotenok9**: Green Amazon, Halloween Black Mummy Cat ×2, Monkey, Snowman, Onza, Chameleon | **FufuFluffyFlowi**: Ride-A-Pet Potion |
+| 08:30 | **BMWSHKA666**: Spring Bunny Hood, Fly-A-Pet Potion, Ride-A-Pet Potion ×13 | **sleepysmi**: Unicorn Horn |
+| 08:30 | **Lenchen115**: Binturong (MFR), Tree Kangaroo (R) | **Yochi_GC**: Werewolf (FR) |
+| 08:30 | **jam0khurt**: Ride-A-Pet Potion ×3 | **zzingzzing090221**: Polar Bear |
+| 08:30 | **CCUR2E**: Chickatrice (N), Wyvern (FR) | **valentinaemmz**: Ride-A-Pet Potion |
+| 08:30 | **Mewtwo223489**: Diamond Griffin (R) | **der_ivan45**: Ezo Flying Squirrel |
+| 08:30 | **Vanlyzn30**: Ezo Flying Squirrel ×8 | **Cowa_437**: Ride-A-Pet Potion ×2 |
+| 08:30 | **Polinamasha123**: Witch Hat, Pink Butterfly Wings | **KAKOiTO_KB**: Ride-A-Pet Potion |
+| 08:30 | **pickle_pookii**: Easter 2020 Egg | **sofa474689**: Paint Sealer ×18 |
+| 08:30 | **lili270811**: Glormy Leo (R) | **Darknesskiller2504**: Fly-A-Pet Potion ×2 |
+| 08:30 | **lili270811**: Maine Coon (R) | **oksana_tank501**: Ride-A-Pet Potion |
+| 08:30 | **Vitamirka**: Kiwi Kiwi ×6 | **itz_nastyalik**: Ride-A-Pet Potion ×3 |
+| 08:30 | **rizz3nd**: Strawberry Shortcake Bow, Teddy Bear Friend (N) | **hisforeverndalways**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
