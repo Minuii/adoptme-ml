@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 11:10 UTC by the scrape workflow._
+_Updated 2026-12-06 11:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 11:10 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 135,964 | 2026-12-06T11:10 |
+| elve | 26 | 135,987 | 2026-12-06T11:15 |
 
-## AMVGG completed trades: 118,898 total
+## AMVGG completed trades: 118,900 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 2,850 |
+| 2026-12-06 | 2,852 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,6 +39,8 @@ _Updated 2026-12-06 11:10 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:15 | **gigAntiC_annA**: Mochi Meow, Little Lamb ×4, Mrs. Whiskerpips (N), Toasty Red Panda, Nutcracker Squirrel, Water Opossum | **KOMOVI9990**: Ride-A-Pet Potion |
+| 11:15 | **puguh_15**: Ezo Flying Squirrel ×3 | **archivebni**: Ride-A-Pet Potion |
 | 11:10 | **AyiGamerUwu**: Teddy Bear Friend | **Komo4ek_IIIePsTu**: Angus Calf |
 | 11:10 | **Cristal2792**: Chihuahua ×3 | **new_model55**: Ride-A-Pet Potion |
 | 11:10 | **Hasiiiiiiiiiiiii**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Owl | **xiangche**: Balloon Unicorn (FR), Cow (FR) |
@@ -52,8 +54,6 @@ _Updated 2026-12-06 11:10 UTC by the scrape workflow._
 | 11:10 | **lili270811**: Polar Bear | **mistletwirl**: Fly-A-Pet Potion ×2 |
 | 11:10 | **Jtamz096**: Kangaroo (R) ×2 | **IsraaxD007**: Strawberry Hatchlings ×3 |
 | 11:10 | **bongsea**: Elephant (FR), Shark Puppy (FR), Ride-A-Pet Potion ×7 | **Bismuth234**: Pink Cat (NFR) |
-| 11:10 | **lypsi0**: Jekyll Hydra (R) | **Emillysnowcat6**: Cerberus (NFR) ×2, Cerberus (FR) ×2, Cerberus (R), Cerberus, Spring Bunny Nose, Propeller Hat, Villain Gibbon, Toy Monkey ×2, Business Monkey, Black Macaque, Gorilla (M), Lunar Tiger (M), Snow Owl, Axolotl, Super Saru |
-| 11:10 | **Summer_pookie11**: Alpaca (NFR), 2022 Birthday Cake, Spring Bunny Hood | **galaxy_moonster**: Giant Panda (FR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
