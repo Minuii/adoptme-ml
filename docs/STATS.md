@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 22:46 UTC by the scrape workflow._
+_Updated 2026-12-06 22:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 22:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 36,721 | 2026-12-06T22:45 |
-| elve | 26 | 183,296 | 2026-12-06T22:46 |
+| amvgg | 26 | 37,164 | 2026-12-06T22:55 |
+| elve | 26 | 184,291 | 2026-12-06T22:55 |
 
-## AMVGG completed trades: 123,373 total
+## AMVGG completed trades: 123,412 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 7,325 |
+| 2026-12-06 | 7,364 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 22:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:45 | **gabsotuff**: Brown Bear (MFR) | **Nizarx_xmha**: Mechapup (NFR), Elephant (FR) |
-| 22:45 | **KanskjeMatilde**: Mini Pig (FR), Border Collie (R), Arctic Dusk Dragon (N) | **vevsssss_0**: Hedgehog (FR) |
-| 22:45 | **aryari_notfound**: Ezo Flying Squirrel ×2 | **ceyikaro**: Crystal Egg ×18 |
-| 22:45 | **HiOuO121**: Strawberry Hatchlings, Pain au Chat ×2 | **iiKiibored**: Copycat (R), Spring Bunny Hood, Pet Handler Pro Certificate, Leopard Cat (N) |
-| 22:45 | **Not_Graxe**: Fly-A-Pet Potion ×5, Urban Egg | **Reveknalt1**: Candyfloss Mega Neon Paint, Campfire Stories Mega Neon Paint, Halloween Slime Mega Neon Paint, Blue Boohoo Mega Neon Paint, Mermaid Splash Mega Neon Paint, Hooray Pink Mega Neon Paint, Crimson Heatwave Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Tropical Surge Mega Neon Paint, Velvet Fuchsia Mega Neon Paint, Candy Flare Mega Neon Paint, Amethyst Skies Mega Neon Paint, Electric Tide Mega Neon Paint |
-| 22:45 | **Sanster47**: Crow (NFR), Cow (FR) | **16kmfh**: Balloon Unicorn (FR) ×2, Dodo (NFR), Unicorn (N) |
-| 22:45 | **t1mskyy**: African Wild Dog (FR) | **lunaacuna60**: Strawberry Hatchlings ×6, Kangaroo (FR) ×3, Mechapup (R), Dango Penguins (NR), Ride-A-Pet Potion |
-| 22:45 | **Kachan_kun123321**: Tree Kangaroo (FR), Cherub Chipmunk (M), Teddy Bear Friend | **sakotfzg**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 22:45 | **hayleydgaf**: Copycat, Shiver Wolf, Pupcake | **Diamond161012**: Moose Calf ×2 |
-| 22:45 | **mira112709**: Cow (FR) | **ami_47030**: Strawberry Hatchlings ×3 |
-| 22:45 | **Extraalt_forval**: French Bulldog (MFR), Giant Panda (NFR) | **scrossgirl**: Cryptid (NFR), Giant Panda (FR), Cryptid (FR), Candicorn (NFR), Ram (MFR) |
-| 22:45 | **ask0lw**: Hooray, Ezo Flying Squirrel | **XxTaooxX**: Bunny Swirl |
-| 22:45 | **SkylNSniperD138872**: Ezo Flying Squirrel ×16 | **XxTaooxX**: Matcha Cat |
-| 22:45 | **anihao17**: Cow (FR) ×7, Turtle (FR) | **t1mskyy**: Frost Dragon (FR) |
-| 22:45 | **bibi04ep**: 2022 Birthday Cake, Banana Hat, Ice Cream Cone Hat | **wonderunicorn2019**: Cherry-On-Top |
+| 22:55 | **wyhsbshe**: Goose (NFR), Monkey King (R), Sneak Weasel (MR) | **Rarajajarara**: Blazing Lion (FR) |
+| 22:55 | **b3yzzs**: Strawberry Hatchlings ×10 | **rainthatxx**: Candicorn (MFR) |
+| 22:55 | **wwafawdwg_70**: Strawberry Hatchlings | **kavsjauah0**: Unicorn (M) |
+| 22:55 | **Lynx12609**: Balloon Unicorn (FR), Cabbit (R) | **closethedoorbruh**: Owl (FR) |
+| 22:55 | **infrxmniiq**: Sugar Glider (NFR) | **Hikonik**: Cow (FR), Harp Seal (M), Unicorn Horn |
+| 22:55 | **Megan_megab**: Snowman (M) | **musiicals**: Fly-A-Pet Potion ×2 |
+| 22:55 | **kyovd1r**: Golden Rat (MFR), White Scooter, White Skateboard, White Snowboard, Phoenix (NFR) | **12emanuel07**: Turtle (FR) |
+| 22:55 | **EthanNovaZoom2024**: Crystal Egg ×18 | **Lixxxvy**: Ride-A-Pet Potion |
+| 22:55 | **RipTimesX**: Jousting Horse (MFR) | **RyukkHolder**: Unicorn Horn ×2, Spring Bunny Nose ×2, Ice Cream Cone Hat |
+| 22:55 | **Cuteis_cupcake**: Ring-Tailed Lemur, Royal Palace Spaniel | **ariadna_grey**: Groundhog |
+| 22:55 | **Mel0_170**: Siamese Cat (NFR) | **blushbyelle**: Dalmatian (FR) |
+| 22:55 | **Literallystardust**: Chocolate Dutch Guinea Pig (MFR) | **Iman_Kazemi007**: Cabbit (FR) |
+| 22:55 | **3nvymp3**: Dragonfruit Fox (MFR), Panda (MFR), Lamb (MFR), Owlbear (NFR), Chocolate Dutch Guinea Pig (MFR), Munchkin Cat (NFR), Pain au Chat (M), Pain au Chat (N) ×2 | **BigHeavens**: Balloon Unicorn (R) |
+| 22:55 | **sebbyepic0106**: Crystal Egg ×18 | **getmobilethings**: Ride-A-Pet Potion |
+| 22:55 | **deathhrosee**: Fly-A-Pet Potion ×8, Vanilla Penguin (NR), Pain au Chat (M) | **munchiells**: Harp Seal (MFR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
