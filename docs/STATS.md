@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 05:45 UTC by the scrape workflow._
+_Updated 2026-12-06 05:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 05:45 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 113,629 | 2026-12-06T05:45 |
+| elve | 26 | 114,511 | 2026-12-06T05:55 |
 
-## AMVGG completed trades: 117,430 total
+## AMVGG completed trades: 117,473 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 1,382 |
+| 2026-12-06 | 1,425 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 05:45 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:45 | **Cowa_437**: Crocodile (R), Lion Cub (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 | **Fan_Bogatyrat**: Alpaca (FR) |
-| 05:45 | **smartes1230**: Haetyphoon ×16 | **Elmanpoopyslay**: Velocirooster (MFR), 2022 Birthday Party Horn |
-| 05:40 | **Nevaeh_sxfte**: Crystal Egg ×18 | **Xx20NoAh**: Black Springer Spaniel |
-| 05:40 | **ImAkirra**: Happy Duckling (MFR) | **lowkeyjustfay**: Black Chow-Chow (MFR) |
-| 05:40 | **Vacia_m78**: Squid, Paint Sealer | **G3t_jynxT8**: Bison (M) |
-| 05:40 | **julesdastar1**: Strawberry Hatchlings | **blushfulblxssom**: Unicorn Cycle, Mono-Moped, Horse Cycle, Dogmobile, Bat Box ×2, Dragon Train |
-| 05:40 | **Mutated_Oof**: Karate Gorilla (MR), Toaster Hat | **AL0HALILYY**: Unicorn Horn |
-| 05:40 | **sandycheeksmovie03**: Balloon Unicorn (FR), Harp Seal (MR), Dragonfruit Fox, Pink Cat Ear Headphones, Cotton Candy Hat, Burger Boots, Thinking Hat, Ice Cream Heels | **Sarah72042**: Owl (FR) |
-| 05:40 | **13kdiino**: Haetae (FR), Kangaroo (MFR) | **ALM0STLOGAN**: Frost Unicorn (MFR) |
-| 05:40 | **Vanlyzn30**: Ezo Flying Squirrel ×4 | **elanite12**: Ride-A-Pet Potion |
-| 05:40 | **desiredcupcakee**: Haetyphoon (M), Jester Dragon (MFR), Red Dutch Guinea Pig (NFR), Unicorn Horn, Ice Cream Cone Hat | **JasperCJ161**: Frostbite Bear (MFR) |
-| 05:40 | **kaylamicmi**: Kangaroo (R) | **OscarSantiss**: Drake (MR) |
-| 05:40 | **lolppp0vld**: Undead Jousting Horse (FR) | **Imhispatato**: Cow (FR) |
-| 05:40 | **IconsChew**: Mini Pig (FR), Cherry-On-Top ×2, 2022 Birthday Cupcake Shoes, Kangaroo (R) | **Altqueen166**: Crocodile (MFR) |
-| 05:40 | **Ikanmasku**: Strawberry Hatchlings ×2 | **lkmsdfw**: Turtle (FR) |
+| 05:55 | **Vanlyzn30**: Ezo Flying Squirrel ×4 | **immimi36**: Ride-A-Pet Potion |
+| 05:55 | **ImBrokee_0**: Fly-A-Pet Potion, Ride-A-Pet Potion | **arisheee86**: Blue Whale (MR) |
+| 05:55 | **ImBrokee_0**: Unicorn Horn | **Malina1915**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×8 |
+| 05:55 | **arisheee86**: Copycat ×2 | **HOFIISNUKR**: Reindeer (NFR), Count Slothula (R), Walrus (FR), Count Slothula, Samoyed (NR), Alicorn (R), Dragonfly (R), Rhino Beetle (R), Armadillo (R), Black Rhino (R), Stray Cat Dragon, Orangutan (R), Three Blind Mice, Electric Hornet ×2, Fire Foal, Icey Aura |
+| 05:55 | **JAJAJAN9199**: Fly-A-Pet Potion ×10 | **AzamatR11**: Kangaroo (FR) |
+| 05:55 | **Turoiseplaysz**: Drake (NFR), Tea Party Chair, Silverback Gorilla (R), Fly-A-Pet Potion | **4ssure**: Strawberry Hatchlings |
+| 05:55 | **dreamingxmaddiee**: Unicorn (NR) | **candipoquer1532**: Yeti, Boohoo (M), Burger Bear (N) |
+| 05:55 | **candipoquer1532**: Ghost Bunny (R), Cozy Mistletroll (N) | **ikabackflip**: Fly-A-Pet Potion |
+| 05:55 | **hannawoo**: Strawberry Hatchlings (R) | **Niruch_Bearly**: Ezo Flying Squirrel ×18 |
+| 05:55 | **Peppermint623**: Stygian Owl (M) ×2 | **Secret_Secretov321**: Ride-A-Pet Potion |
+| 05:55 | **diedindxsire**: Lion Cub (MFR), Cow (MFR) | **kaibodydump**: Balloon Unicorn, Giant Panda (FR) |
+| 05:55 | **12kyanni12k**: Hare (MFR), Husky (MFR) | **olddeathcore**: Copycat (MFR) |
+| 05:55 | **Vanlyzn30**: Ezo Flying Squirrel ×12 | **immimi36**: Ride-A-Pet Potion ×3 |
+| 05:55 | **Amaya10809**: Emberlight | **ky10_o**: Ride-A-Pet Potion |
+| 05:55 | **Andres_agent**: Dragonfruit Fox ×4, Urban Egg, Jumpscare (M), Peahen | **amvggAltAccount67**: Strawberry Hatchlings |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
