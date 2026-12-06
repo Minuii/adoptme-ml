@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 04:55 UTC by the scrape workflow._
+_Updated 2026-12-06 05:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 04:55 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 110,488 | 2026-12-06T04:55 |
+| elve | 26 | 110,564 | 2026-12-06T05:01 |
 
-## AMVGG completed trades: 117,254 total
+## AMVGG completed trades: 117,286 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 1,206 |
+| 2026-12-06 | 1,238 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 04:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:55 | **BANNY_KROLIK8**: Meerkat, Lionfish (N) | **Loikin_Vika029**: German Shepherd (N) |
-| 04:55 | **kamariana920**: Strawberry Hatchlings | **mindflaree**: Caterpillar (FR) |
-| 04:55 | **XxElmmzxX**: Turtle (FR), Fly-A-Pet Potion | **tishpretty**: Strawberry Hatchlings ×2, Dog |
-| 04:55 | **fairyqxfaee**: Balloon Unicorn (FR) | **nichebunnys**: Winged Tiger (MFR) |
-| 04:55 | **kaylamicmi**: Aestus (MFR), Dragonfruit Fox (MFR), Clover Cow (M) | **boaazqx**: Owlbear (MFR) |
-| 04:55 | **yebooji**: Admin Abuse Egg ×2 | **illfindmyselfaremedy**: Purrowl |
-| 04:55 | **layloves112**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
-| 04:55 | **Grebbiella**: Strawberry Hatchlings | **K1teess**: Ranger Beaver (MFR), Happy Duckling (NR) |
-| 04:55 | **K1teess**: Hippo (MFR), Spring Bunny Hood, Spring Bunny Feet | **Edgar_vega0**: Strawberry Hatchlings |
-| 04:55 | **melalt111**: Chocolate Dutch Guinea Pig, Canadian Goose | **Spongebobgivingbirth**: Dragonfruit Fox |
-| 04:55 | **Spongebobgivingbirth**: Dragonfruit Fox ×7 | **fattermcfatson**: Strawberry Hatchlings |
-| 04:55 | **elyyz_sen**: Dracula Parrot (MR) | **lemon55001**: Fly-A-Pet Potion ×3 |
-| 04:55 | **chiefkeezzf**: Puffin (NFR) | **ssillymizukii**: Unicorn Horn |
-| 04:55 | **DelusionalXD3**: Astronaut Gorilla (FR), Ride-A-Pet Potion ×2, Catte | **wqingss**: Spring Bunny Hood |
-| 04:55 | **Spamforchristmas2**: Alpaca (MFR) | **RapidGalaxies**: Caterpillar (MFR), Moonbeam Peacock (MFR), Majestic Pony (MFR) |
+| 05:00 | **cowicutesy**: Cow (NFR) | **CalixsAltgaming**: Christmas Pudding Pup (MFR) |
+| 05:00 | **Lovey_altacc9**: Border Collie | **sailoviv**: Ezo Flying Squirrel (M) |
+| 05:00 | **Cubito_Games**: Arctic Fox (NFR) | **Pokerheart5621**: Siamese Cat (R) |
+| 05:00 | **TrvstedEmX**: Pain au Chat ×10 | **nhannahbanana**: Fly-A-Pet Potion |
+| 05:00 | **sisitv12345**: Golden Jaguar (N) | **obisimp0**: Bunny Swirl (N) |
+| 05:00 | **HeartsForEli_1406**: Teddy Bear Friend (N), Clockwork Mouse (N) | **XianYunLove**: Ezo Flying Squirrel |
+| 05:00 | **YourLocalCorndog**: Goose | **CutieMocha11366**: Chocolate Chip Bat Dragon (FR) |
+| 05:00 | **haha1jin**: Goose, Fly-A-Pet Potion | **iamnoonetobehere**: Goose (FR) |
+| 05:00 | **starstruckeclipse**: Mermaid Mansion, Sea Turtle (M) | **Number1_bkdkshipper**: Christmas Pudding Pup |
+| 05:00 | **C2222BA**: Arctic Fox (R) | **soytradeadoraadopt**: Matcha Cat, Ride-A-Pet Potion ×2 |
+| 05:00 | **zxl0106**: Ride-A-Pet Potion, Retired Egg | **maiisitaaaw**: Ezo Flying Squirrel ×3 |
+| 05:00 | **AseesCr7GoesBoom**: Strawberry Tortle ×11 | **sungeunim**: Frost Dragon (FR) |
+| 05:00 | **limohq**: Dragonfruit Fox ×17 | **93l14527**: Cow (FR) |
+| 05:00 | **Omar2002548**: Grim Dragon (R) | **Crystalcyncyn**: Grim Dragon |
+| 05:00 | **elyyz_sen**: Dango Penguins (NFR) | **Yakubiso**: Fly-A-Pet Potion ×5 |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
