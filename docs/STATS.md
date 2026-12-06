@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 18:31 UTC by the scrape workflow._
+_Updated 2026-12-06 18:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 18:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 25,157 | 2026-12-06T18:30 |
-| elve | 26 | 165,895 | 2026-12-06T18:31 |
+| amvgg | 26 | 25,627 | 2026-12-06T18:41 |
+| elve | 26 | 166,839 | 2026-12-06T18:40 |
 
-## AMVGG completed trades: 121,805 total
+## AMVGG completed trades: 121,931 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 5,757 |
+| 2026-12-06 | 5,883 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 18:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:30 | **OBSESSI0NSESS1ON**: Kangaroo | **stellefromthestars**: Strawberry Tortle |
-| 18:30 | **Ajbojoapple**: Chocolate Chip Bat Dragon (MFR) | **yuri_dragon32**: Strawberry Shortcake Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (FR) ×6 |
-| 18:30 | **LawnJordans**: Ride-A-Pet Potion | **EthanNovaZoom2024**: Crystal Egg ×18 |
-| 18:30 | **CryptKit_zy**: Moon Rabbit ×2, Oakee (N) | **0ali_ice0**: Chocolate Dutch Guinea Pig |
-| 18:30 | **EthanNovaZoom2024**: Crystal Egg ×18 | **alexgameminecraft**: Ride-A-Pet Potion |
-| 18:30 | **zheka_12311**: Red Squirrel (R), Golden Griffin | **milk59012**: Catte |
-| 18:30 | **ice_ido**: Owl (FR), Ride-A-Pet Potion, Elasmosaurus (R) | **Galaxy_Magda02**: Owl |
-| 18:30 | **Emrald3242**: Parrot (FR), Grim Dragon (FR) | **4evxer**: Balloon Unicorn (FR) |
-| 18:25 | **4kmakeyourday**: Hot Doggo (NFR), Strawberry Hatchlings | **Melisaver123**: Mini Pig (N) |
-| 18:25 | **galaxytab12345**: Strawberry Hatchlings ×2 | **glbfutb**: Cabbit (FR) |
-| 18:25 | **AccountMadeIn20242**: Tiny Wings, Pupcake (MR) | **haylie90kmkh**: Rain Cloud Hat |
-| 18:25 | **Thebossoflaughter**: Mini Pig (N), Cow Loves This Sticker | **Melisaver123**: Goat (MFR) |
-| 18:25 | **Klaysi_flayra**: Ride-A-Pet Potion ×8 | **pearlyskiies**: Dango Penguins (NR) |
-| 18:25 | **MersuJanhir13**: Owlbear (MFR) | **mhmmbrooke**: Moose Calf (MFR), Lamb (MFR), French Bulldog (NR) |
-| 18:25 | **lola46209**: Fly-A-Pet Potion, Stray Cat Dragon (M) | **ghbdtnbr1234**: Ezo Flying Squirrel (N) |
+| 18:41 | **seraphsdreams**: Border Collie (MFR), Chocolate Dutch Guinea Pig (MFR), Spring Bunny Hood | **ChubbyPandaCakee**: Hedgehog (NFR) |
+| 18:41 | **yukie0906**: Dragonfruit Fox | **Xdesriedbeyy**: Fly-A-Pet Potion |
+| 18:41 | **loxxaoon**: Dragonfruit Fox | **Xdesriedbeyy**: Ride-A-Pet Potion ×2 |
+| 18:41 | **ilovemysercan**: Strawberry Hatchlings, Dragonfruit Fox | **flears_brai**: Haetyphoon ×4 |
+| 18:41 | **so_imJoys**: Matcha Cat, Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **ivybrown_idk**: Catte (MFR) |
+| 18:41 | **privilegedgoblin**: Dragonfruit Fox | **dreamsofapoet**: Ride-A-Pet Potion ×3 |
+| 18:41 | **TulipPetal_1**: Ride-A-Pet Potion | **ewzlee**: Zombie Wolf |
+| 18:41 | **xTheStitchx**: Ride-A-Pet Potion, Chocolate Chow-Chow | **obvits_asianaa**: Swan |
+| 18:41 | **gimanhii**: Crocodile (NFR), Candicorn (FR), Mule (MFR), Puffer Fish (MFR), Shiver Wolf (MFR), Crocodile, Pupcake (MFR), Bunny Swirl (MFR), Great Pyrenees (MFR) | **theseller63**: Parrot (FR) |
+| 18:41 | **Venus_pl4n3t**: Red Dutch Guinea Pig, Chocolate Dutch Guinea Pig | **selfisolationist**: Spring Bunny Hood |
+| 18:41 | **AMVGGACCINFOLLOWING**: Spring Bunny Hood, Spring Bunny Feet, Ride-A-Pet Potion ×2, Dragonfruit Fox, Pain au Chat ×6, Chihuahua ×4 | **fearlessgloria123**: Strawberry Hatchlings |
+| 18:41 | **sebastiancinju**: Mermicorn (R), Goose, King Bee (MFR) | **ninjalegend894**: Haetyphoon (MFR) |
+| 18:41 | **Pinki211212**: Munchkin Cat (NFR), Peppermint Penguin | **louisalovesspurs**: Fairy Bat Dragon (NFR) |
+| 18:41 | **Pinki211212**: African Wild Dog (FR) | **blushbyelle**: Strawberry Shortcake Bat Dragon (NFR), Munchkin Cat (NFR), Peppermint Penguin |
+| 18:41 | **toniya2001**: Mini Pig, Ride-A-Pet Potion ×2 | **jatikat**: Mini Pig (FR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
