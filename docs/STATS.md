@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 12:16 UTC by the scrape workflow._
+_Updated 2026-12-06 12:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 12:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 4,610 | 2026-12-06T12:15 |
-| elve | 26 | 139,965 | 2026-12-06T12:15 |
+| amvgg | 26 | 5,333 | 2026-12-06T12:25 |
+| elve | 26 | 140,912 | 2026-12-06T12:25 |
 
-## AMVGG completed trades: 119,268 total
+## AMVGG completed trades: 119,341 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 3,220 |
+| 2026-12-06 | 3,293 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 12:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:15 | **mooyakko**: Mermicorn (MFR) | **KebapciHasann**: Mermicorn (M) |
-| 12:15 | **ilovepennypickle**: Dalmatian (FR), Ruddy Duck (M), Ezo Flying Squirrel ×2, Bubblegeist (N), Bubblegeist ×2 | **CUTE_120617**: Cow (FR), Peppermint Penguin (FR) |
-| 12:15 | **Zaraza_Kahtan1**: Bakeneko (M) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 12:15 | **bella102935**: St Bernard (MFR), Red Dutch Guinea Pig | **XxGh0stNs4tan_Ax3lxX**: Flaming Fox (NR) |
-| 12:15 | **lo0vyyu**: Crystal Egg ×18 | **15_shuhua0**: Ride-A-Pet Potion |
-| 12:15 | **krot_bo11**: Ride-A-Pet Potion ×7, Lava Dragon (FR), Dancing Dragon (FR), Puptune (NFR) | **columbariums**: Candicorn |
-| 12:15 | **Naynyeee**: Mini Pig (NFR), Turtle (FR), Kangaroo (NFR), Strawberry Penguin (R) | **theseller63**: Balloon Unicorn (FR) |
-| 12:15 | **olivyeshkina2**: Clockwork Mouse (M) | **Tanyha_656**: Ride-A-Pet Potion |
-| 12:15 | **Rose1616160**: Fly-A-Pet Potion, Ride-A-Pet Potion | **soy_unesterilx**: Lava Dragon |
-| 12:15 | **Bits_rbx**: Ride-A-Pet Potion ×5 | **LeviBlock20**: Ezo Flying Squirrel (M) |
-| 12:15 | **mewbpl**: Rain Cloud Hat | **Edgar_vega0**: Sheeeeep (R), Copycat (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
-| 12:15 | **jayden190614**: 2022 Birthday Cake, Rain Cloud Hat, Ice Cream Cone Hat | **Kjsggjb**: Strawberry Shortcake Bat Dragon (FR) |
-| 12:15 | **jcHNpK5I0hU3Bp**: Ezo Flying Squirrel ×8 | **abrei2**: Fly-A-Pet Potion |
-| 12:15 | **cutesytesss**: Goose (MFR) ×2, Candyfloss Chick (MFR), Frost Dragon (FR) ×2 | **v1qwui**: Owl (MFR) |
-| 12:15 | **Imcute10088**: Cabbit (R) | **657Sash**: Siamese Cat (FR), 2D Doggy, Ride-A-Pet Potion, Fly-A-Pet Potion, Dragonfruit Fox |
+| 12:25 | **heptt4**: Ginger Cat (NFR) ×3, Ginger Cat (MFR), Ginger Cat (N) ×3 | **Xxsunflower_watherxX**: Fly-A-Pet Potion ×4 |
+| 12:25 | **Sternchen28076**: Fairytale Egg, Cracked Egg ×8 | **super_dishik**: Retired Egg ×5 |
+| 12:25 | **Heartz4_alizee**: Werewolf (R) | **Jast2Monika**: Ride-A-Pet Potion ×17 |
+| 12:25 | **s1nvix**: Teddy Bear Friend ×4, Clockwork Mouse ×4 | **Hotdog3mats**: Cherry Blossom Tree Sticker ×9 |
+| 12:25 | **emy34158**: Chef Hat | **sunday0_01**: Ezo Flying Squirrel ×3 |
+| 12:25 | **mdmdnkevsjsvaj**: Strawberry Hatchlings (NFR), Midnight Dragon (FR), Lion (FR), Frost Fury (NFR), Ride-A-Pet Potion | **XY_TAOvesk**: Evil Unicorn (FR) |
+| 12:25 | **pinkblossom215**: Unicorn (NFR) | **Mikeoten0923**: Axolotl (NR) |
+| 12:25 | **serafima271120**: Pet Handler Pro Certificate, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **iiEvenstar**: Munchkin Cat |
+| 12:25 | **AbelhaBee_0**: Harp Seal (MFR) | **myalovespenguinz**: Peppermint Penguin (FR) |
+| 12:25 | **jetedispas212**: Flash Weasel | **HamFam1090**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 12:25 | **Donnieninja13**: Cryptid (FR) ×2, Turtle (NFR), Cow (FR), Kangaroo (FR) | **kiorama13**: Crow (NFR) |
+| 12:25 | **Mochikiep**: Ride-A-Pet Potion ×5 | **Stephanie58241**: Haetyphoon (FR) |
+| 12:25 | **Trixcaughtlackin**: Cow (FR), Kangaroo (FR), Ride-A-Pet Potion | **Avg_nimka**: Dalmatian (FR) |
+| 12:25 | **emily66676741**: Dragonfruit Fox (N), Dragonfruit Fox ×2, Chocolate Dutch Guinea Pig | **Moodiecorn**: Strawberry Hatchlings |
+| 12:25 | **soul1nquestion**: Crocodile (R) | **pig_pepaz2**: Dango Penguins (NR), Water Rabbit (N), Chihuahua ×2 |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
