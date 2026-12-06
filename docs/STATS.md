@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 13:25 UTC by the scrape workflow._
+_Updated 2026-12-06 13:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 13:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 9,163 | 2026-12-06T13:25 |
-| elve | 26 | 144,920 | 2026-12-06T13:25 |
+| amvgg | 26 | 9,481 | 2026-12-06T13:30 |
+| elve | 26 | 145,011 | 2026-12-06T13:31 |
 
-## AMVGG completed trades: 119,690 total
+## AMVGG completed trades: 119,713 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 3,642 |
+| 2026-12-06 | 3,665 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 13:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:20 | **etern4lfoodsyum**: Burger Bear (M) | **MiLkas_20111**: Ezo Flying Squirrel ×8, Pet Handler Pro Certificate ×3 |
-| 13:20 | **bwunnifection**: Ride-A-Pet Potion, Fly-A-Pet Potion ×2 | **ilonka_128**: Cute-A-Cabra (MFR) |
-| 13:20 | **kaiser1097**: Chocolate Dutch Guinea Pig (MFR), Arctic Fox (MFR), Shark Puppy (FR) | **namii_oppa7**: Candicorn (MFR) |
-| 13:20 | **Yukitooo123**: Ezo Flying Squirrel ×5 | **MHE_HUEVO1**: Ride-A-Pet Potion |
-| 13:20 | **seb_ihhh**: Ezo Flying Squirrel ×4 | **Evelyy_na**: Ride-A-Pet Potion |
-| 13:20 | **LilyLOLMaster1211**: Rain Cloud Hat | **olcia_4444**: Bush Elephant (FR) |
-| 13:20 | **gracecos_iscool**: Strawberry Hatchlings, Red Panda | **AlphaTaToxicv1047**: Pig, Pancake Stack, Snowball Pug (NFR) |
-| 13:20 | **muhuwn**: Strawberry Hatchlings ×4 | **Artemidw**: Hare (MFR) |
-| 13:20 | **xmikaeq**: Strawberry Penguin (NFR), Albino Monkey (NFR), 2022 Birthday Party Hat, Tiny Wings, Brown Springer Spaniel (MFR) | **NoobToNorthernLands**: Strawberry Penguin (MFR) |
-| 13:20 | **GOPNIK_05055**: Polar Bear (FR) | **jimni13300**: Ride-A-Pet Potion ×4 |
-| 13:20 | **kkirugi0228**: Unicorn (M) | **acaciu666**: Pig (FR) |
-| 13:20 | **Trixcaughtlackin**: Werewolf (R), Cow (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×6 | **hiyuki_404**: Rainbow Maker |
-| 13:20 | **LieuweGeerte07**: Chihuahua ×8 | **KIVALI_006**: Ride-A-Pet Potion ×2 |
-| 13:20 | **Backupdoinky**: Christmas Pudding Pup | **jimni13300**: Ride-A-Pet Potion ×4 |
-| 13:20 | **obvxjames**: Frost Dragon (FR) ×2, Owl (FR), Hot Doggo (R) | **cutesyxkai**: Alpaca (MFR), Peppermint Penguin (MFR) |
+| 13:30 | **kulveqq**: Arctic Reindeer (FR), Peppermint Penguin (NR), Copycat (N) | **lionine159**: Balloon Unicorn (FR) |
+| 13:30 | **IUwUHello_FriendUwUI**: Peppermint Penguin (FR) | **YYYO0L**: Turtle (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×6 |
+| 13:30 | **5kHxll**: Flamingo (FR) | **flower_1851**: Ride-A-Pet Potion ×17, Fly-A-Pet Potion |
+| 13:30 | **Masnbobasn**: Frost Dragon (NFR), Frost Dragon (FR), Parrot (FR), Evil Unicorn (FR), Owl (FR) | **plasfreerb**: Shadow Dragon (NFR), Candyfloss Chick (NFR), Count Slothula (MFR) |
+| 13:30 | **kourabies31415**: Kangaroo (FR) ×2 | **Youdi_off**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 13:30 | **s_tvvrn**: Cattuccino (M), T-Rex (N), Rock Pigeon (M), Ride-A-Pet Potion ×5 | **Koshka_Alinka8**: Catte (M) |
+| 13:30 | **MISCHANYA1890**: Ezo Flying Squirrel ×3 | **sjak696**: Ride-A-Pet Potion |
+| 13:30 | **aceofmea**: Toasty Red Panda (M) | **2M1K0**: Inmate Capuchin Monkey (MFR) |
+| 13:30 | **dazaiizz_7**: Sugar Glider (FR), Fallow Deer (R), Siamese Cat | **iaMatthieu1**: Siamese Cat (NFR) |
+| 13:30 | **Vetersfan**: Strawberry Shortcake Bat Dragon (FR), Cabbit (FR), Candicorn (R), German Shepherd (NR), English Sheepdog (NR), Dire Wolf (MR), Giant Anteater (R), Meerkat (FR), Hare (R), Dragonfruit Fox, Goldhorn (R), Kitty Bat (R) | **NutsLovee**: Cryptid (FR) |
+| 13:30 | **ilovepennypickle**: Cow (FR), Peppermint Penguin (FR) | **samir123445457**: Hedgehog (FR) |
+| 13:30 | **flears_brai**: Strawberry Tortle | **toyBat_dragon**: Strawberry Hatchlings |
+| 13:30 | **kavsjauah0**: Ezo Flying Squirrel (M) ×2 | **IMAO_Kiy23ALT**: Glacier Kitsune (NR) |
+| 13:30 | **HuGe_123cAt**: Ride-A-Pet Potion, Punk Pony | **A1waysB0r3d**: Zombie Wolf |
+| 13:30 | **bolzani001111**: Dango Penguins ×8 | **isaiahswife67**: Strawberry Hatchlings |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
