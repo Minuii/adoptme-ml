@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 23:25 UTC by the scrape workflow._
+_Updated 2026-12-06 23:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 23:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 38,439 | 2026-12-06T23:25 |
-| elve | 26 | 186,314 | 2026-12-06T23:25 |
+| amvgg | 26 | 38,645 | 2026-12-06T23:30 |
+| elve | 26 | 186,401 | 2026-12-06T23:31 |
 
-## AMVGG completed trades: 123,562 total
+## AMVGG completed trades: 123,582 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 7,514 |
+| 2026-12-06 | 7,534 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 23:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:25 | **alipolinax**: Red Squirrel (R) | **ihate_cheese277**: Ride-A-Pet Potion |
-| 23:25 | **riskyactss**: Cryptid (FR), Tilcayo | **Steffi_lxy**: Strawberry Shortcake Bat Dragon (FR) ×2, 2022 Birthday Party Hat, Cow (R) |
-| 23:25 | **millieisswaggy**: Frostbite Cub (MR), Christmas Pudding Pup | **Aikoo_OwO**: Strawberry Hatchlings |
-| 23:25 | **gemetar588**: Ezo Flying Squirrel ×9 | **Kahmitt**: Ride-A-Pet Potion |
-| 23:25 | **kenzuhie**: Elephant (FR), Giant Anteater (FR) | **gojoismyfav26**: Fairy Bat Dragon (FR) |
-| 23:25 | **santielpro3434**: Ride-A-Pet Potion | **beabadubiia2026amvgg**: Amethyst Skies Mega Neon Paint |
-| 23:25 | **adorbscassidy**: Fallow Deer (R), Pupcake | **YourPhysicaltest**: Swan (NR) |
-| 23:25 | **OMGITSMACKENZIE6**: African Wild Dog (FR) | **flanconleche40**: Cryptid (FR), Spring Bunny Nose, Spring Bunny Hood, Border Collie, Bush Elephant (R) |
-| 23:25 | **Terranese**: Ezo Flying Squirrel ×2, Crystal Egg ×2, Ezo Flying Squirrel (N) | **alipolinax**: Fly-A-Pet Potion |
-| 23:25 | **gensuhaxx**: Turtle (FR), Pig (FR), Pet Handler Pro Certificate, Ride-A-Pet Potion | **nikita_dobryachok**: Peppermint Penguin (FR), Fly-A-Pet Potion ×2 |
-| 23:25 | **AyiGamerUwu**: Black Tiger (M) | **ihate_cheese277**: Ride-A-Pet Potion |
-| 23:25 | **sweetn6thing**: Parrot (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **cottonellyyy**: Balloon Unicorn (FR) |
-| 23:25 | **kofiok_sweet**: Ride-A-Pet Potion ×2 | **lili270811**: Admin Vision Cap |
-| 23:25 | **Cwqxlly**: Ride-A-Pet Potion ×15, Fly-A-Pet Potion, Capricorn, Strawberry Shortcake Ducky | **KADJDIS**: Tuxedo Cat (MFR) |
-| 23:25 | **cristopher17165**: Ezo Flying Squirrel (M) ×2 | **Aztecboo911**: Strawberry Hatchlings |
+| 23:30 | **myuserisen1ove**: Rose Dragon (MFR), Candicorn (N) | **mariellastarpets**: Copycat (MFR) |
+| 23:30 | **iiFr0gs33**: Pain au Chat (N) ×2 | **Cartooncitas**: Ride-A-Pet Potion ×2 |
+| 23:30 | **lynnelizaa**: Ride-A-Pet Potion, Kitty Biscuit | **Vel3vet_yes**: Pet Handler Pro Certificate |
+| 23:30 | **toybeau772**: Winter Doe (MFR), Mongoose (M), Ice Cream Cone Hat, Gorilla (M), Orange Betta Fish (M), Tarantula (M), Show Pony (MR), Velociraptor (M), River Otter (M), Mexican Wolf (MR), Red Panda (M), Water Opossum (M) | **charli_fan49**: Harp Seal (MR) |
+| 23:30 | **gemetar588**: Ezo Flying Squirrel ×18 | **MHE_HUEVO1**: Ride-A-Pet Potion ×2 |
+| 23:30 | **IMTHEBESTOFTHEBeST46**: Candicorn (R), Frostbite Bear (R) | **FiresMiress**: Strawberry Hatchlings ×2 |
+| 23:30 | **Socuteness779**: Lion Cub (MFR), Spring Bunny Hood ×2 | **Addmymainpls2332**: Copycat (MFR), Halo |
+| 23:30 | **Lunaclan116**: Dalmatian (FR) | **aitana_aiii**: Shark Puppy (FR), Mini Pig (FR) |
+| 23:30 | **giraffe3815**: Balloon Unicorn (FR), Candicorn (R), Capybara (MFR) | **thesuperkid0**: Owl (FR) |
+| 23:30 | **bestfriend373737**: Field Mouse (NFR), Propeller Hat | **Femaleslimetoo**: Honey Badger (NFR) |
+| 23:30 | **NotSweatyOnion**: Ezo Flying Squirrel (M), Fly-A-Pet Potion | **pqrriss**: Dragonfruit Fox (N) |
+| 23:30 | **adopt_nutella**: Ranger Beaver (MR) | **NotSweatyOnion**: Fly-A-Pet Potion ×4 |
+| 23:30 | **veronica_0342**: Winged Tiger (MFR), Strawberry Hatchlings (N) ×2 | **OBVIADDS**: Arctic Reindeer (MFR) |
+| 23:30 | **camie_k1tty**: Diamond Mahi Mahi ×5 | **Kitty_1b**: Diamond Mahi Mahi (N) |
+| 23:30 | **eom64060**: Strawberry Hatchlings ×2, Unicorn Horn | **Cutie_wolfie20**: Cow (FR), Ride-A-Pet Potion ×5 |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
