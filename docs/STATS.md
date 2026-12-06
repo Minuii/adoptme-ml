@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 19:46 UTC by the scrape workflow._
+_Updated 2026-12-06 19:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 19:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 28,763 | 2026-12-06T19:45 |
-| elve | 26 | 171,176 | 2026-12-06T19:46 |
+| amvgg | 26 | 29,241 | 2026-12-06T19:55 |
+| elve | 26 | 172,182 | 2026-12-06T19:55 |
 
-## AMVGG completed trades: 122,323 total
+## AMVGG completed trades: 122,446 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 6,275 |
+| 2026-12-06 | 6,398 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 19:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:40 | **fressdil**: Parrot (F) | **quackung**: Cryptid (FR), Fairy Bat Dragon (FR), Fairy Bat Dragon (R) |
-| 19:40 | **Cosmo_syx**: Parrot (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Krismasterdang**: Elephant (R), Pig ×2, Turtle (FR), Mini Pig (FR), Goose (FR), Cow (FR) |
-| 19:40 | **Ariezra65**: Happy Clam (MFR), Puffer Fish (MFR), Slime (MFR), Highland Cow (MR), Red Squirrel (MFR), Ride-A-Pet Potion, Spring Bunny Hood | **1nikaroctik**: Jellyfish (MFR) |
-| 19:40 | **tutia142582**: Alley Cat, Ginger Cat (N) | **stargazer051208**: Dire Stag (NR) |
-| 19:40 | **ssonx0**: Water Rabbit (N), Dango Penguins, Kiwi Kiwi, Dodo (R), Maneki-Neko, Ride-A-Pet Potion ×2, Red Squirrel, Kitty Bat, Pupcicle | **laycakees**: Pig (FR) |
-| 19:40 | **VANYA228744**: Unicorn (MFR), Narwhal (MFR) | **pickle_pookii**: Candicorn |
-| 19:40 | **Izzumpio**: Peppermint Penguin (FR) | **Muchnoe228**: Turtle (FR), Fly-A-Pet Potion ×4 |
-| 19:40 | **Lefty43434**: Balloon Unicorn (FR) ×2, Fly-A-Pet Potion ×2, Jester Dragon (FR), Dragonfruit Fox (MFR) | **Ilovedarya35**: Giraffe, Copycat |
-| 19:40 | **riskyactss**: Haetyphoon ×4, Frostbite Bear, Silverback Gorilla, Tri-horned Treehopper | **Cubarsi31_27**: Haetyphoon (N), Strawberry Penguin, Munchkin Cat (R), Moon Rabbit (N) |
-| 19:40 | **ollymolly41**: Strawberry Penguin, Cabbit (FR) | **Meteiste00**: Goose (FR) |
-| 19:40 | **DawnL9Lighti9Chill19**: Sea Slug (NR), Giant Anteater (NR) | **phiilosology**: Christmas Pudding Pup (MFR) |
-| 19:40 | **LIKE90_6**: Turtle (FR), Candicorn (FR), Arctic Dusk Dragon (FR), Catte | **Jorge4985**: Mini Pig (FR) |
-| 19:40 | **elproXD_7v7**: Hooray ×7 | **vwampirebitealt**: Fly-A-Pet Potion |
-| 19:40 | **heloy_kotiki**: Chameleon, Robo Dog | **XSad_CharaX**: Ride-A-Pet Potion |
-| 19:40 | **wths1n**: Bee (MFR) | **Tree092109**: Ride-A-Pet Potion ×4 |
+| 19:55 | **wenday2212**: Pupcicle (M), Harp Seal (N), Spring Bunny Hood | **outmovezz**: Rain Cloud Hat |
+| 19:55 | **eggandyhaha**: Dalmatian (FR), Turtle (FR) | **divineproblem**: Goat (MFR) |
+| 19:55 | **Alya_13card**: Dimension Drifter, Bobageist | **kylemkaa0**: Classic Trade Stand |
+| 19:55 | **NovaNeon80588**: Ride-A-Pet Potion ×6 | **86L0iL0i89**: Frost Fury (FR) |
+| 19:55 | **Mama_mama978**: Glormy Dolphin (MFR), Munchkin Cat (R) | **lu_chan02**: Lion (R), Lava Dragon (FR) |
+| 19:55 | **liofe1**: Chick Backpack, Blue Cat Ear Headphones, Bready Necklace | **DellaxKenneth**: Fly-A-Pet Potion |
+| 19:55 | **txt7294**: Spring Bunny Hood | **Lady_unicorn3807**: Ride-A-Pet Potion ×4 |
+| 19:55 | **ifrit_3**: Ride-A-Pet Potion | **Nbcgxttdxf**: Gummy Guana (M) |
+| 19:55 | **Cosmo_syx**: Fly-A-Pet Potion ×7 | **fwthaclout**: Frost Fury (NFR) |
+| 19:55 | **justtseleneee**: Crow (NFR), Candyfloss Chick (NFR), Werewolf (NFR), Tiny Wings, Polar Bear, Brown Bear | **0MGITSADD1E**: Frost Dragon (NFR) |
+| 19:55 | **Love_O756**: Frost Phoenix (MFR) | **foodieking2**: Crocodile (NFR) |
+| 19:55 | **XZ_XZ9**: Goldhorn (NFR) | **Urfavorite1225**: Ride-A-Pet Potion ×6 |
+| 19:55 | **Mochi_Bunno**: Huntsman Robin (N) | **1shho0n**: Purrowl (N) |
+| 19:55 | **NosySamieloveDev**: S'mores Raccoon (M) | **Cosmo_syx**: Fly-A-Pet Potion ×9 |
+| 19:55 | **Im_kuromifan**: Unicorn Horn | **xxSilence_IsBetterxx**: Pig (NFR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
