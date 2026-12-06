@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 14:01 UTC by the scrape workflow._
+_Updated 2026-12-06 14:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-06 14:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 26 | 11,186 | 2026-12-06T14:00 |
-| elve | 26 | 147,144 | 2026-12-06T14:01 |
+| amvgg | 26 | 11,740 | 2026-12-06T14:10 |
+| elve | 26 | 148,120 | 2026-12-06T14:10 |
 
-## AMVGG completed trades: 119,971 total
+## AMVGG completed trades: 119,994 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 3,923 |
+| 2026-12-06 | 3,946 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 14:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:00 | **do1letta**: Fly-A-Pet Potion ×10 | **grijfe8r**: Kangaroo (FR) |
-| 14:00 | **sona8253**: Ghost (NR), Show Pony (N), Onza (N) | **super_dishik**: Ride-A-Pet Potion |
-| 14:00 | **ml1sh_4ka**: Sandbox Island | **Arsenbka_7**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 14:00 | **roblox_user_8741108891**: Frost Dragon (MFR) | **fazekermit312**: Diamond Butterfly (MFR), Mechapup (MFR), Elephant (MFR), Lion Cub (MFR), Orchid Butterfly (R), Candicorn (NFR) ×2, Flamingo (R) |
-| 14:00 | **q0wix05**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion ×2 | **Dewiiiks**: Siamese Cat (FR) |
-| 14:00 | **Vika_fortrading**: Fly-A-Pet Potion ×2 | **AsianIceCold**: Dire Wolf (M) ×2 |
-| 14:00 | **Clounifesob**: Halo, Angel Wings, Fly-A-Pet Potion | **yfr234s**: Cow (FR), Elephant (FR), Lion (FR) |
-| 14:00 | **Aggr0berlin**: Singularity Beetle, Singularity Pisces (R), Slimingo | **BOLK_998**: Capricorn |
-| 14:00 | **xy_hmayy**: Crystal Egg ×18 | **eywa_2410**: Kitsune (FR) |
-| 14:00 | **Anastasika_agent**: Border Collie | **lili270811**: Strawberry Hatchlings, Ride-A-Pet Potion |
-| 14:00 | **chapa4ka579**: Canadian Goose ×3 | **Lenaczq**: Ride-A-Pet Potion |
-| 14:00 | **Valera_YoY**: Count Slothula (R), Ginger Cat (N) | **Ash_lim1303**: Ride-A-Pet Potion |
-| 14:00 | **gutisena**: Pet Handler Pro Certificate | **Mila_qwe6**: Admin Vision Cap |
-| 14:00 | **sona8253**: Octopus (F) | **ZEDE_stick**: Ride-A-Pet Potion |
-| 14:00 | **Abyy_101010**: Candicorn, Fly-A-Pet Potion | **lazypandagirl6**: Snowball Pet (FR), Alley Cat (R), Nessie (R), Happy Duckling (NR), Fallow Deer (R), Bunny Swirl (N) |
+| 14:10 | **14barbara64100**: Chihuahua ×4, Retired Egg ×12 | **saltysugrr**: Chihuahua (N) |
+| 14:10 | **qzeifnx_1**: Christmas Pudding Pup (FR) | **Tilcayo01**: Ride-A-Pet Potion ×6 |
+| 14:10 | **lillygames_xx**: Aestus (NR) | **and_dogcat**: Arctic Fox |
+| 14:10 | **Emillysnowcat6**: Jekyll Hydra (R), Scarebear, Kid Goat (M), Mouse (MR), Mouse (M), Thinking Hat, Chameleon, Buttoned Ushanka, Snowball Pug, Count Slothula, Picnic Basket, Rain Hat, Jester Hat | **AMOANICOLE78**: Peppermint Penguin (FR) |
+| 14:10 | **cute_babess**: Jumpscare (N) | **lipton_000140**: Peachick |
+| 14:10 | **Alyssa_diamonds**: Happy Duckling (MR) | **1lyorlaith**: Strawberry Hatchlings |
+| 14:10 | **ViperOfTheUnderworld**: Irish Water Spaniel (NFR), Puptune (MR) | **austin_1230003**: Strawberry Hatchlings ×3 |
+| 14:10 | **gag_tradeacc**: Fly-A-Pet Potion ×3 | **Angelbatista_me2**: Unicorn (NFR) |
+| 14:10 | **xosleepybunny**: Strawberry Tortle, Zombie Wolf (N) | **yana_KTOTO67**: Frost Unicorn (FR) |
+| 14:10 | **angelicdreamyv**: Munchkin Cat, Ride-A-Pet Potion ×3 | **serafima271120**: Strawberry Hatchlings |
+| 14:10 | **Niloyaaboba**: Jester Dragon (NFR), Ranger Beaver (MR) | **iv2yec**: Harp Seal (MFR) |
+| 14:06 | **CAMOCBET**: Hot Doggo, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 | **Wriothesleysy**: Arctic Reindeer (FR) |
+| 14:06 | **SweetieStrawberryw**: Strawberry Tortle (FR), Frost Fury (R), Dragonfruit Fox (R), Dango Penguins, Aviator Hat | **XxSumayyaNoorxX**: Turtle (R) |
+| 14:06 | **Lotusnaceae**: Dango Penguins, Chihuahua | **Yurika_Xleb**: Pet Handler Pro Certificate |
+| 14:06 | **SimpleClothingH0lder**: Ram (NFR), Owl (FR), Frostbite Bear | **ariesdesire**: Strawberry Tortle (MFR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
