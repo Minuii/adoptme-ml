@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-06 03:01 UTC by the scrape workflow._
+_Updated 2026-12-06 03:10 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -14,13 +14,13 @@ _Updated 2026-12-06 03:01 UTC by the scrape workflow._
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
 | amvgg | 25 | 3,064 | 2026-12-05T01:00 |
-| elve | 26 | 102,702 | 2026-12-06T03:01 |
+| elve | 26 | 103,707 | 2026-12-06T03:10 |
 
-## AMVGG completed trades: 116,821 total
+## AMVGG completed trades: 116,863 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-06 | 773 |
+| 2026-12-06 | 815 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
@@ -39,21 +39,21 @@ _Updated 2026-12-06 03:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:00 | **lockefoo**: Owl (FR), Frost Fury (FR) | **fleurotic**: Strawberry Hatchlings (MFR) |
-| 03:00 | **xezviii**: Fly-A-Pet Potion | **mikimays2001**: Anna Rattle |
-| 03:00 | **100PercentWinRateHax**: Happy Duckling (N) | **DellaxKenneth**: Fly-A-Pet Potion |
-| 03:00 | **Violet_Moon11AG**: Tilcayo (N) | **002ENVY**: Tilcayo, Strawberry Hatchlings ×4 |
-| 03:00 | **baby_bloomz**: Strawberry Hatchlings, Burger Bear (N), Ride-A-Pet Potion | **100PercentWinRateHax**: Strawberry Tortle |
-| 03:00 | **maya201013s**: Goose, Ride-A-Pet Potion | **tuff_turt**: Candyfloss Chick, 2022 Birthday Cupcake Shoes |
-| 03:00 | **micaelakdkdn**: Lamb (NR), Dango Penguins, Glamicorn Purse Pet, Mr. Whiskerpips ×8, Pink Dog (M), Blue Cat (M), Ginger Cat (M), Hooray Pink Mega Neon Paint, Fairytale Egg ×3 | **dnei30fast**: Strawberry Hatchlings |
-| 03:00 | **derek_wap**: Goose (R) | **sanaapea**: Hot Doggo (R) |
-| 03:00 | **kangminss**: Turtle (FR) | **xXCloudyXxFloralXx**: Ezo Flying Squirrel (MFR) |
-| 03:00 | **MainAccount_ju64738**: Cryptid, Admin Abuse Egg | **is_Hector**: Cryptid (R) |
-| 03:00 | **juanxdlolbpro23424**: Frostbite Bear, Flash Weasel, Bolt (M) | **Mylady2456**: Strawberry Hatchlings (FR) |
-| 03:00 | **dayn_okda12**: Groundhog (R), Berry Cool Cube (FR), Ride-A-Pet Potion ×6, Pet Handler Pro Certificate, Peregrine Falcon (NR) | **akeks_74**: Strawberry Hatchlings |
-| 03:00 | **AsawaNi_Tsukii**: Crow (FR), Unicorn Horn, Chipmunk (MR), Scarebear | **AL0HALILYY**: Balloon Unicorn (FR) |
-| 03:00 | **remona223**: Frost Dragon (FR), Cattuccino (MR), Fly-A-Pet Potion, Halloween White Skull Hat | **akeks_74**: Cow (FR) ×7, Cow |
-| 03:00 | **sports_Comet**: Strawberry Hatchlings | **Ffoxy2407**: Teddy Bear Friend (M) |
+| 03:10 | **pupfetiii**: Goose (R), Winged Tiger (FR), Caelum Cervi, Bready Necklace | **Frenchfries123356**: Dalmatian (FR) |
+| 03:10 | **egmizie8**: Goldhorn (MFR), Alley Cat (NR), Mushroom Friend (NR), Ride-A-Pet Potion, Chihuahua (FR) | **0MGXNIA**: Strawberry Shortcake Bat Dragon (FR) |
+| 03:10 | **hellokid8203**: Dango Penguins ×3, Matcha Cat, Ride-A-Pet Potion ×2 | **summerxmisty68**: Strawberry Hatchlings (R) |
+| 03:10 | **NathanPlayz83**: Haetyphoon (MFR) | **Nik6329c**: Strawberry Hatchlings (NFR) |
+| 03:10 | **hellokid8203**: Matcha Cat, Dango Penguins ×3, Ride-A-Pet Potion ×2 | **Litty9294**: Strawberry Hatchlings |
+| 03:10 | **corney125**: Bakeneko (M) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 03:10 | **ilove_demi123**: Haetyphoon (M), Zombie Wolf (NFR), Skelebat (M), Merry Mistletroll (NFR) | **cathxdral**: Owlbear (MFR) |
+| 03:10 | **Ashdorae**: Crystal Egg ×18 | **Teddyklao**: Ride-A-Pet Potion |
+| 03:10 | **shadowmillk_cookie19**: Kangaroo (NFR) | **FxnGxrly**: Strawberry Hatchlings ×4 |
+| 03:10 | **PlayOfHappy**: Hooray Pink Mega Neon Paint, Ride-A-Pet Potion | **Adopacount**: Fly-A-Pet Potion |
+| 03:10 | **apples_oopp1**: Ruff | **koukibuddy**: Tutu |
+| 03:10 | **diamondwillow00**: Skelicorn (MFR), Stray Cat Dragon (M), Shark (MFR) | **edie_4ka**: Strawberry Hatchlings ×2 |
+| 03:10 | **AlluringMomenti**: Dragonfruit Fox ×7 | **ii_Quinns**: Strawberry Hatchlings |
+| 03:10 | **xXSmol_Dino**: Cerberus (R), Pupcicle (N) | **ilovemysercan**: Ezo Flying Squirrel ×3, Ezo Flying Squirrel (R) |
+| 03:10 | **yygethhhhukkj**: Cryptid (FR), Moose Calf (MFR), Shark Puppy (NR), Fallow Deer (MFR), Copycat (NFR) | **Arcyyicyy**: Cabbit (MFR) |
 
 ## Elvebredd value changes: 64,382 since 2023-09-16
 
