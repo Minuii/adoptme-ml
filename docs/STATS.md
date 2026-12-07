@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 02:31 UTC by the scrape workflow._
+_Updated 2026-12-07 02:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 02:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 42,575 | 2026-12-07T02:30 |
-| elve | 27 | 107,992 | 2026-12-07T02:31 |
+| amvgg | 27 | 42,982 | 2026-12-07T02:40 |
+| elve | 27 | 108,858 | 2026-12-07T02:40 |
 
-## AMVGG completed trades: 124,187 total
+## AMVGG completed trades: 124,227 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 476 |
+| 2026-12-07 | 516 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 02:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:30 | **MaxSpeeeed**: Goose (FR) | **atracttion**: Undead Jousting Horse (FR) |
-| 02:30 | **maybeperspective**: Fly-A-Pet Potion ×3 | **Luna_2010140**: Jester Dragon (FR) |
-| 02:30 | **DZDgamer_Dave**: Parrot (FR) | **IceCreak2021**: Crow (FR), Crocodile (FR), Love Bird (M) |
-| 02:25 | **Ira_20086**: Ride-A-Pet Potion | **lo0vyyu**: Crystal Egg ×18 |
-| 02:25 | **Shanks_xd056**: Pig (R), Unicorn (NR), Ride-A-Pet Potion ×3 | **CEMEH_HOCKOB**: Candicorn |
-| 02:25 | **Mahaderae**: Dragonfruit Fox (N), Alley Cat (N), Pupcicle | **LoriDreamy123**: Aurora Fox (NFR) |
-| 02:25 | **soy_prohalc**: Ghostly Cat (M) | **RsGhostKillz**: Polar Bear (R) |
-| 02:25 | **itsbeaspeciale**: Balloon Unicorn (FR) ×2, Cryptid (FR), Munchkin Cat (N), Unicorn Horn ×2, Rain Cloud Hat ×2 | **510478**: Balloon Unicorn (NFR) |
-| 02:25 | **Omar2002548**: Kangaroo (FR), Lava Dragon (FR), Sushi Penguin | **jigandemastro10**: Grim Dragon |
-| 02:25 | **Bunniixkayy**: Giant Panda (MFR) | **Addmymainpls2332**: Balloon Unicorn (MFR), Unicorn Horn, Angel Wings, Halo, Mini Pig (MFR) |
-| 02:25 | **Xxxcottoncandyxx223**: Balloon Unicorn (FR), Werewolf (FR), Strawberry Hatchlings (NFR), Shrew ×2, Ride-A-Pet Potion | **ima_clockyall**: Frost Dragon (FR) |
-| 02:25 | **cristopher17165**: Ezo Flying Squirrel ×10 | **sleepysyamz**: Fly-A-Pet Potion |
-| 02:25 | **Lianana53**: Ezo Flying Squirrel (M) ×2 | **sleepysyamz**: Strawberry Hatchlings |
-| 02:25 | **happynow5656**: Cerberus (NFR), Candy Hare (NFR), Majestic Pony (NR), Badger (M) | **iloleta_pro23**: Harp Seal (MFR) |
-| 02:20 | **Mypetsonic13**: Ride-A-Pet Potion | **Ronica_alt123**: Wild Boar |
+| 02:40 | **Itsmeh_Ashley17**: Cryptid, Fly-A-Pet Potion, Alpaca (R), Goat (NFR), Ride-A-Pet Potion ×2 | **Zombie_8803**: Balloon Unicorn (FR) |
+| 02:40 | **GalaxyCat_X5**: Chocolate Chip Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (FR) | **cuteheqrtz**: Giant Panda (FR) |
+| 02:40 | **Riikka_Takanashiii**: Parrot (NFR), Goth Shoes ×2 | **kaylamicmi**: Cryptid (NFR), Cow (NFR) |
+| 02:40 | **zpro_jumpeur**: Ezo Flying Squirrel ×18 | **polina_bombGirl**: Fly-A-Pet Potion ×2 |
+| 02:40 | **26Babaribu**: Octopus (NFR) | **camiilita_7w7**: Gargoyle (NFR) |
+| 02:40 | **stzrena**: Ride-A-Pet Potion | **skyeeeeeeeee_999**: Ezo Flying Squirrel ×4 |
+| 02:40 | **AmiyahW32**: Corgi (NR), Turtle Doves (N), Galapagos Sea Lion (N) | **hkjdgkvjvjcgs**: Ride-A-Pet Potion |
+| 02:40 | **tradingg_account**: Copycat (MFR) ×2, Cow (FR), Strawberry Tortle | **bob4_boy**: Strawberry Tortle (MFR) |
+| 02:40 | **YoungLes1**: Balloon Unicorn (FR), Crow (FR), Maine Coon (M), Spring Bunny Hood | **Hi_itssAva**: Crow (NFR) |
+| 02:40 | **sotaegi**: Strawberry Shortcake Bat Dragon Backpack, Paint Sealer ×4, Snowball Launcher | **jayden_5757xx**: Harp Seal (NFR) |
+| 02:40 | **lunalovebug70**: Brown Springer Spaniel, Gingerbread Reindeer, Chihuahua ×2, Hamster, Koi Carp | **naka_paka71**: Dango Penguins (R) |
+| 02:40 | **dnei30fast**: Fly-A-Pet Potion | **LucaG9999**: Dango Penguins (R) |
+| 02:40 | **AngelsHarxx_Lilyluvz**: Alpaca (MFR) | **isabff_yt**: Giraffe (FR) |
+| 02:40 | **Baldbaddie316**: Giraffe (FR), Strawberry Shortcake Bat Dragon (FR), Turtle (FR), Kangaroo (FR), Strawberry Hatchlings, Dango Penguins (R), Chihuahua (M), Unicorn (M) | **isabff_yt**: Owl (NFR) |
+| 02:40 | **Cookie_PlaysYT3**: Fairytale Egg ×13 | **tutia142582**: Ezo Flying Squirrel |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
