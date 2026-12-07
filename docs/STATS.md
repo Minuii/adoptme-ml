@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 13:41 UTC by the scrape workflow._
+_Updated 2026-12-07 13:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 13:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 65,609 | 2026-12-07T13:40 |
-| elve | 27 | 148,661 | 2026-12-07T13:40 |
+| amvgg | 27 | 65,792 | 2026-12-07T13:45 |
+| elve | 27 | 148,752 | 2026-12-07T13:46 |
 
-## AMVGG completed trades: 126,182 total
+## AMVGG completed trades: 126,218 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 2,471 |
+| 2026-12-07 | 2,507 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 13:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:36 | **B3_rryx**: 2022 Birthday Cake, Ride-A-Pet Potion | **ucancallmerumy_0**: Unicorn Horn, Alley Cat (R) |
-| 13:36 | **a90127**: Clumpty (N) | **iluch6q**: Little Lamb ×3 |
-| 13:36 | **Margoshesss**: Hawk (R), Squid | **Rawyoubro11**: Ride-A-Pet Potion |
-| 13:36 | **0MGXALIS**: Dango Penguins (MFR) | **addmymain62**: Super Saru (MFR), Blue Ringed Octopus (MFR) |
-| 13:36 | **elchakalit_0**: Spring Bunny Hood, Ride-A-Pet Potion, Hamster (NR) | **Meowieieie_0**: Santa Hat |
-| 13:36 | **muniradypa**: Rhino ×2 | **gggpppgggppp1**: Ride-A-Pet Potion ×2 |
-| 13:36 | **muniradypa**: Rhino | **gggpppgggppp1**: Ride-A-Pet Potion |
-| 13:36 | **Realemmarbx83**: Goose (FR) | **xk1roxx**: Cow (FR), Fly-A-Pet Potion ×2 |
-| 13:36 | **Dimash_bash**: Frost Dragon (FR), Parrot (FR), Hot Doggo (R) | **xkurt_prox**: Frost Dragon (NFR) |
-| 13:36 | **o8ayn**: Canadian Goose (MR) | **noob1962963**: Ezo Flying Squirrel ×17, Ride-A-Pet Potion |
-| 13:36 | **SwiLilEmmaArmyGaming**: Milk Choccybunny ×9, Cracked Egg ×9 | **Koala11gamer**: Alicorn |
-| 13:36 | **AnnaAzanovicn**: Frost Fury (FR) ×3, Kangaroo (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6, Swan (R) | **Cosmo_syx**: Turtle (NFR) |
-| 13:36 | **zx_dt3**: Haetyphoon ×8 | **versaiIless**: Mermicorn (FR) |
-| 13:36 | **Shynisocool**: Balloon Unicorn (FR), Cryptid (FR), Unicorn Horn, Pet Handler Pro Certificate | **diorrqts**: Mermicorn (MFR), 2022 Birthday Party Horn |
-| 13:36 | **v6mpireeee**: Cow (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×6 | **Maryha0243**: Turtle (FR), Turtle (R), Boohoo (N) |
+| 13:45 | **lumina2015**: Strawberry Hatchlings | **ASASIN_CAC**: Frost Fury (NFR) |
+| 13:45 | **margonikz**: Lion (FR), Candicorn (R), Elephant (FR), Ride-A-Pet Potion ×2 | **LoriDreamy123**: Turtle (NFR) |
+| 13:45 | **GreenIguanaNeon**: Dalmatian (FR) | **Elal2932**: Strawberry Hatchlings (NFR) |
+| 13:45 | **Anngeel_L**: Turtle (FR), Fly-A-Pet Potion ×6 | **Siren_AriaBlaze**: Cow (FR) |
+| 13:45 | **Gogomybbb**: Flamingo (FR), Crocodile (FR), Koala (MFR), Raccoon (M), Pink Cat Ear Headphones, Ride-A-Pet Potion, Unicorn, Strawberry Shortcake Bow, Balloon Stroller, Glamicorn Purse Pet, Llamalush Purse Pet, Puppeteer Hand, Purple Heart Glasses, Unfortunate Eyelashes, Santa's Bow, Elf Shoes, Candy Cane Wings, Gingerbread Reindeer | **tutritam174**: Dalmatian (FR) |
+| 13:45 | **mochi_noob815**: Fly-A-Pet Potion, Tuxedo Cat (N) | **myAccountKLASSHO_MHE**: Christmas Pudding Pup |
+| 13:45 | **itsbeaspeciale**: Rain Cloud Hat, 2022 Birthday Party Horn | **jess222091**: Cherry-On-Top |
+| 13:45 | **Roblox_IsLife77**: Happy Clam (N) | **france11106**: Strawberry Hatchlings (R) |
+| 13:45 | **noob1962963**: Ezo Flying Squirrel ×17, Ride-A-Pet Potion | **Josuwu892**: Ezo Flying Squirrel (M) |
+| 13:45 | **muniradypa**: Rhino | **gggpppgggppp1**: Ride-A-Pet Potion |
+| 13:45 | **0MGITSADD1E**: Kaijunior (M), Mistletroll (M) | **x4AEM**: Haetyphoon |
+| 13:45 | **CuppysCupcake**: Strawberry Hatchlings | **U_sulla**: Border Collie |
+| 13:45 | **ammadOwO2**: Crocodile (NR), Kangaroo (NFR), Ballet Swan (N) | **ArdaEOYT**: Copycat (MFR) |
+| 13:45 | **zxl0106**: Ride-A-Pet Potion ×3, Royal Egg | **Appelkruimell**: Ezo Flying Squirrel (M) |
+| 13:45 | **itsmelinap**: Golden Unicorn | **sllwexx**: Ezo Flying Squirrel |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
