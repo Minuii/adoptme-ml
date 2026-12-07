@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 18:11 UTC by the scrape workflow._
+_Updated 2026-12-07 18:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 18:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 75,764 | 2026-12-07T18:11 |
-| elve | 27 | 167,081 | 2026-12-07T18:10 |
+| amvgg | 27 | 75,945 | 2026-12-07T18:15 |
+| elve | 27 | 167,123 | 2026-12-07T18:15 |
 
-## AMVGG completed trades: 127,631 total
+## AMVGG completed trades: 127,666 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 3,920 |
+| 2026-12-07 | 3,955 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 18:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:11 | **Viktoria_11942**: Gumball Caterpillar (M) | **maxim2511top**: Ride-A-Pet Potion |
-| 18:11 | **v1qwui**: Goose (MFR), Candicorn (FR), Candicorn, Ram (MFR), Rain Cloud Hat | **Blossomgloooom**: Mini Pig (MFR) |
-| 18:11 | **KPKabize**: Ezo Flying Squirrel (M) | **llkkiop12345**: Ride-A-Pet Potion ×3 |
-| 18:11 | **aluveqq**: Dotted Eggy (NR) | **Aslie_17**: Ride-A-Pet Potion |
-| 18:11 | **paulitaaks**: African Wild Dog (R) | **FrostedDandelions**: Giant Panda (FR), 2022 Birthday Confetti Cannon, Pancake Stack |
-| 18:11 | **TwistedK1tty**: Candicorn (N), Candicorn ×3, Flamingo (FR), Ice Moth Dragon (MFR) | **Inclemnc**: Cryptid (FR) |
-| 18:11 | **AseesCr7GoesBoom**: Strawberry Tortle ×14 | **Tuti89975**: Balloon Unicorn (FR) |
-| 18:11 | **sugar_lover61**: Alpaca (NFR), Turtle (NFR), Snow Monkey (MFR), Rosy Maple Moth (N) | **pesnyaups9**: Owl (FR) |
-| 18:11 | **Iluvxpumkinxitsevaaa**: Copycat, Toaster Hat, Dragonfruit Fox, Fly-A-Pet Potion | **teddycutie7**: Werewolf (FR) |
-| 18:11 | **elproXD_7v7**: Hooray ×4 | **FlySandwich**: Ride-A-Pet Potion |
-| 18:11 | **funsashamen**: Mummy Spider (M), Princess Mare (M), Temple Friend | **mort_love7**: Ride-A-Pet Potion |
-| 18:11 | **Lekssa**: Grim Dragon (FR) | **Elfwomen246**: Fly-A-Pet Potion ×11 |
-| 18:11 | **mort_love7**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×6, Yule Log Dog (R), Thunderfisher (M) | **NotSweatyOnion**: Strawberry Tortle (R) |
-| 18:11 | **Mirila_Kalila**: Caramelgeist (M), Ocelot (M), Purrowl (N), Black-Footed Ferret (N) | **mort_love7**: Fly-A-Pet Potion |
-| 18:11 | **pearlyskiies**: Dragonfruit Fox (N) ×2 | **Omar2002548**: Rain Cloud Hat |
+| 18:15 | **yBunny_x**: Matcha Cat, Happy Duckling, Purrowl | **xftl12**: Matcha Cat |
+| 18:15 | **19kvejnuusq**: Shiba Inu (MFR), Ancient Dragon (N), Blue Whale (N), Diamond Unicorn ×2, Diamond Dragon, Golden Egg, Ride-A-Pet Potion, Alicorn ×2 | **eusouajully1**: Alicorn (MFR) |
+| 18:15 | **Ashdorae**: Ride-A-Pet Potion ×16 | **Sonya73p**: Candicorn (R) |
+| 18:15 | **shrek_20240**: Crystal Egg ×15 | **Larryy7890**: Ride-A-Pet Potion |
+| 18:15 | **ApexPrime09**: Strawberry Hatchlings (M), Parrot (FR), Kangaroo (FR), Copycat, Fly-A-Pet Potion | **guillemoran**: Giraffe (FR) |
+| 18:15 | **Lekssa**: Frostbite Bear (FR) | **Cevlo2**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
+| 18:15 | **KiraCat_2009**: Spring Bunny Hood | **ixslzz**: Ride-A-Pet Potion ×4 |
+| 18:15 | **martins10530**: Cow (FR), Fly-A-Pet Potion | **its_asyyyya**: Tilcayo, Kangaroo (FR) |
+| 18:15 | **KiraCat_2009**: Pupcicle, Pink Hightops, Heart Bow | **LostKeksik**: Ride-A-Pet Potion |
+| 18:15 | **muniradypa**: Sunrise Duckling ×2 | **Elmasinsano_392**: Ride-A-Pet Potion |
+| 18:15 | **roby_pinco**: Unicorn (R), Unicorn, Golden Penguin (R), Propeller Hat, Thinking Hat | **Lenny_Isales777**: Chocolate Dutch Guinea Pig (N) |
+| 18:15 | **Kvas_028473**: Dragonfruit Fox | **Likooi6**: Fly-A-Pet Potion |
+| 18:15 | **pechenkaFLY**: Elephant (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **flampitz**: Candyfloss Chick (FR) |
+| 18:15 | **Cccookiecatt**: French Bulldog (MFR), 2022 Birthday Party Horn, Pet Handler Pro Certificate | **skullgirls0510**: Halo |
+| 18:15 | **GlitchWolf787**: Blossom Snake (N) ×4, Amami Rabbit | **DV8WYBF8YWS**: Blossom Snake (M) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
