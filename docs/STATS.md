@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 21:11 UTC by the scrape workflow._
+_Updated 2026-12-07 21:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 21:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 82,061 | 2026-12-07T21:11 |
-| elve | 27 | 177,915 | 2026-12-07T21:10 |
+| amvgg | 27 | 82,271 | 2026-12-07T21:15 |
+| elve | 27 | 178,004 | 2026-12-07T21:16 |
 
-## AMVGG completed trades: 128,477 total
+## AMVGG completed trades: 128,505 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 4,766 |
+| 2026-12-07 | 4,794 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 21:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:11 | **Bia_salgadin**: Irish Water Spaniel (MFR), Guardian Lion (MFR), Velocirooster, Pupcicle ×2 | **zeejnaa**: Honey Badger (MFR), Velocirooster (MR) |
-| 21:11 | **l1ngenrr**: Green-Chested Pheasant, Mahi Mahi (N), Clockwork Mouse (N), Kid Goat (N), Orca (N) | **Mariyansofi**: Ride-A-Pet Potion |
-| 21:11 | **daanz2**: Fly-A-Pet Potion, Ride-A-Pet Potion, Maneki-Neko | **Pokerheart5621**: Super Saru (NR) |
-| 21:11 | **Altaccountamvgg1**: Hyena (R) | **minismudgepanda**: Fly-A-Pet Potion, Pet Handler Pro Certificate |
-| 21:11 | **Girliejuststfu**: Kangaroo (R) | **Tyeis_XX**: Frost Unicorn (FR) |
-| 21:11 | **skyeeeeeeeee_999**: Sushi Penguin | **Mariyansofi**: Ride-A-Pet Potion |
-| 21:11 | **Ayoo_Lara**: Ride-A-Pet Potion | **alipolinax**: Sloth, Bolt (N), Clockwork Mouse, Ezo Flying Squirrel ×2, Fire Foal ×2, Mrs. Whiskerpips, Pangolin (N), Sneak Weasel (N), Thunderfisher (N), 2026 Birthday Butterfly ×4 |
-| 21:11 | **El_t1ntero**: Hedgehog (FR), Ride-A-Pet Potion | **Antolaly**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings ×2 |
-| 21:11 | **bvnniidollz**: Giant Anteater (M), Munchkin Cat (M), Alley Cat (MFR), Ride-A-Pet Potion | **Fredka0100**: Cryptid (NR), Toaster Hat |
-| 21:11 | **Fujoshisixseven**: Head Chef | **Ii_Katya205**: Pet Handler Pro Certificate, Fly-A-Pet Potion ×2 |
-| 21:11 | **guiltfilles**: Albino Monkey (R) | **evixxs444**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2, Jester Dragon (R), Hooray, Unicorn (R) |
-| 21:11 | **Alexc1223344**: Pancake Stack | **9Bunny6498**: Ezo Flying Squirrel ×6 |
-| 21:11 | **Dima_98909**: Strawberry Tortle | **kiswyzx**: Dango Penguins ×9 |
-| 21:11 | **AseesCr7GoesBoom**: Strawberry Tortle, Unicorn ×4, Ride-A-Pet Potion ×2 | **Dima_98909**: Unicorn Horn |
-| 21:11 | **awhjulia2**: Fallow Deer (MFR), Snowball Pet (MFR) | **ann1vers4ry**: Polar Bear (MFR), Alley Cat (MR) |
+| 21:15 | **LieuweGeerte07**: Ezo Flying Squirrel (N) ×4 | **Dian5410**: Ride-A-Pet Potion ×3 |
+| 21:15 | **llauurie**: Chihuahua ×3, Chocolate Dutch Guinea Pig, Pomeranian ×2 | **TTZombeymaudado**: Pet Handler Pro Certificate |
+| 21:15 | **yukixs_kenyusk**: Cabbit (FR), Strawberry Hatchlings (FR) | **DesignedRose**: Chocolate Chip Bat Dragon (FR) |
+| 21:15 | **wolllll11**: Shiba Inu ×2, Crimson Cape | **kaze_19364**: Retired Egg ×9 |
+| 21:15 | **kokoliam17**: Candicorn (MFR), Candicorn (FR) ×2, Candicorn ×4 | **AseesCr7GoesBoom**: Strawberry Tortle (MFR) |
+| 21:15 | **diego20731**: Owl (FR), Ride-A-Pet Potion | **AseesCr7GoesBoom**: Strawberry Tortle ×18 |
+| 21:15 | **Dylan_87485**: Many Mackerel (NFR) | **Xxfortnite401kxX**: Grim Dragon (FR) |
+| 21:15 | **N0ELSV1BE**: Mummy Spider ×2, Peachick, Otter (N), Abyssinian Cat | **MusiaPushin**: Paint Sealer ×4 |
+| 21:15 | **Chikenburger2354**: Gemstone Egg | **Mia_kat1810**: Christmas Pudding House |
+| 21:15 | **frecalsplogeok9**: Mule | **ceyikaro**: Crystal Egg ×18 |
+| 21:15 | **Ush_8044**: Cryptid (FR) | **Iuminqs**: Alpaca (NFR) |
+| 21:15 | **JollyReindeerr**: Siamese Cat (NFR), Siamese Cat (N), Goose (R), Alpaca ×2, Sugar Glider (R) | **HRIIIS616**: Alpaca (NR), Mini Pig (NFR), Ride-A-Pet Potion ×3 |
+| 21:15 | **TTZombeymaudado**: Fly-A-Pet Potion, Scarecrow Crow | **zephyrgoatt**: Chocolate Dutch Guinea Pig, 2022 Birthday 5 Badge |
+| 21:15 | **kxrinavsp**: Strawberry Hatchlings ×2, Ginger Cat (MFR) | **xXxLittle_girlx**: Copycat (NFR), Copycat |
+| 21:15 | **Noahisthebestaltx**: Pancake Stack, Angus Cow (M) | **Lekssa**: Dango Penguins ×2 |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
