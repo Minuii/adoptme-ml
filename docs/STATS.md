@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 01:40 UTC by the scrape workflow._
+_Updated 2026-12-07 01:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 01:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 40,688 | 2026-12-07T01:40 |
-| elve | 27 | 105,016 | 2026-12-07T01:40 |
+| amvgg | 27 | 40,894 | 2026-12-07T01:45 |
+| elve | 27 | 105,096 | 2026-12-07T01:46 |
 
-## AMVGG completed trades: 124,030 total
+## AMVGG completed trades: 124,062 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 319 |
+| 2026-12-07 | 351 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 01:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:40 | **0MGXALIS**: Ice Cream Hermit Crab (MFR) | **129x956**: Apple Owl (MFR), Influencer Gibbon (MFR) |
-| 01:40 | **Angelbatista_me2**: Border Collie | **jayleigh_bugg**: Strawberry Hatchlings (FR) |
-| 01:40 | **camryeeno**: Blazing Lion (FR) | **L_person21**: Grim Dragon (FR), Siamese Cat (R), Candicorn (FR), Werewolf (R), Jekyll Hydra (FR) |
-| 01:40 | **MaxSpeeeed**: Bush Elephant (MFR), Goat (MFR), Orchid Butterfly (FR) | **North_weastt**: Giraffe (FR) |
-| 01:40 | **Seach3l_1**: Elephant, Kiwi Kiwi, Ride-A-Pet Potion | **h1sluhvr**: Candicorn |
-| 01:40 | **006Erpolin666**: Unicorn (N) | **Frs_88xx**: Ezo Flying Squirrel ×12 |
-| 01:40 | **mhdX_X**: Turtle (FR) | **blaezi19**: Fairy Bat Dragon (FR) |
-| 01:40 | **Paulo_killer2351k**: Crystal Egg ×18 | **Terranese**: Ride-A-Pet Potion |
-| 01:40 | **lamacory**: Cow, Turtle (FR), Dragonfruit Fox ×2, Fly-A-Pet Potion ×2 | **elliegrindingxx**: Hedgehog (FR) |
-| 01:40 | **aylacool45**: Unicorn Horn, 2022 Birthday Party Horn, Candicorn (FR) | **Idiolyn**: Siamese Cat (NR) |
-| 01:40 | **cristopher17165**: Ezo Flying Squirrel (M) ×2 | **dojejebegsid**: Strawberry Tortle |
-| 01:40 | **HeartsForEli_1406**: 2022 Birthday Cupcake Shoes, Ezo Flying Squirrel ×5, Pink Butterfly Wings | **ClxudsandRxin**: Unicorn Horn |
-| 01:40 | **skyilmi**: Mini Schnauzer (NFR) | **bxbyz_m0odz**: Groundhog (R) |
-| 01:40 | **ugor1985**: Hot Doggo (R) | **ssillymizukii**: Goose (FR) |
-| 01:40 | **Sabanaoepd9**: Dalmatian (NFR) | **y2kur4nus**: Giant Panda (FR) |
+| 01:45 | **Maryha0243**: Turtle (FR), Ride-A-Pet Potion ×11 | **luis_juega5**: Kangaroo (NFR) |
+| 01:45 | **Catracha82828291**: Drake (NR), Unicorn ×2 | **Nik6329c**: Ezo Flying Squirrel (M) |
+| 01:45 | **xKiki_bearx**: Ezo Flying Squirrel (M) ×2 | **Angelllbee098**: Strawberry Hatchlings |
+| 01:45 | **XxwizzizxX**: Border Collie | **Kitelia1**: Dancing Dragon (F), Copycat (R), Fly-A-Pet Potion, Husky, Dango Penguins, Blue Betta Fish |
+| 01:45 | **Trixcaughtlackin**: Pig (R) | **Fairy_Demon190**: Frost Fury (FR), Ballet Swan |
+| 01:45 | **ImNotKesnielGaming**: Turtle (NFR) | **Angelbatista_me2**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:45 | **Melaniemartinezst42**: Ride-A-Pet Potion | **ameenah567**: Retired Egg ×18 |
+| 01:45 | **4LVSR**: Giant Panda (FR) | **baysan59**: Blazing Lion (FR), Elephant (R) ×2 |
+| 01:45 | **jeklooni**: Parrot (MFR) | **disapp6ar**: Haetyphoon (M) ×14 |
+| 01:45 | **otiV43**: Fly-A-Pet Potion, Ride-A-Pet Potion, Koi Carp, Retired Egg ×3 | **gdyfczvxx**: Velocirooster |
+| 01:45 | **preppygurl_787**: Strawberry Hatchlings, Husky (NFR) | **HeartsForEli_1406**: Unicorn Horn |
+| 01:45 | **babyseal_x84asdOwO**: Scarebear (NFR) | **CukiekawaiiYT**: Ezo Flying Squirrel (NFR) |
+| 01:45 | **Valopraa**: Candicorn | **Arespress**: Fly-A-Pet Potion ×10 |
+| 01:45 | **Hikonik**: Blue Ringed Octopus (MFR), Red Squirrel (MFR), Ride-A-Pet Potion | **Kinl3ann**: Fairy Bat Dragon (FR) |
+| 01:45 | **tutia142582**: Japanese Snow Fairy (MR) | **hkjdgkvjvjcgs**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
