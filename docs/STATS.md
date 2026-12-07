@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 13:25 UTC by the scrape workflow._
+_Updated 2026-12-07 13:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 13:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 65,093 | 2026-12-07T13:25 |
-| elve | 27 | 147,769 | 2026-12-07T13:25 |
+| amvgg | 27 | 65,286 | 2026-12-07T13:30 |
+| elve | 27 | 147,861 | 2026-12-07T13:31 |
 
-## AMVGG completed trades: 126,109 total
+## AMVGG completed trades: 126,146 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 2,398 |
+| 2026-12-07 | 2,435 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 13:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:20 | **2kDisappointment**: Strawberry Hatchlings ×4 | **100p_artist**: Dalmatian |
-| 13:20 | **feelmen666**: Strawberry Hatchlings, Fly-A-Pet Potion, Ride-A-Pet Potion, Munchkin Cat (R) | **miss_momm99**: Turtle (R), Ride-A-Pet Potion ×4 |
-| 13:20 | **Irinka717**: Retired Egg ×6 | **Robloxiana4o3q0j2e**: Ezo Flying Squirrel |
-| 13:20 | **Vladi5rt9**: Chocolate Chip Bat Dragon (NFR), Cabbit (FR) | **Keswdddeee**: Fairy Bat Dragon (NFR) ×2 |
-| 13:20 | **rainthatxx**: Balloon Unicorn, Ballet Swan, Jester Dragon | **VITTOBUG1**: Evil Unicorn (NFR) |
-| 13:20 | **gamermarius134**: Chocolate Dutch Guinea Pig (M) ×2, Turtle (FR) ×2, Lion (NFR), Fly-A-Pet Potion ×2 | **theseller63**: Crow (FR) |
-| 13:20 | **milana90618**: Golden Lettuce | **A1d3n_L1ve**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 13:20 | **tico0100**: Chihuahua ×16 | **loveyy232**: Dragonfruit Fox |
-| 13:20 | **Julesknocker12**: Ride-A-Pet Potion | **feliandfio**: Ezo Flying Squirrel ×10 |
-| 13:20 | **XxIslasmiler**: Ride-A-Pet Potion, Strawberry Hatchlings (R), Chick (R) | **Caba7Senpai**: Flash Weasel ×6 |
-| 13:20 | **zykgjmnzdhDgjzrky**: Chocolate Chip Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR) ×3, Ride-A-Pet Potion, Pro Ghost Blaster, Ezo Flying Squirrel, Ice Cream Plush, Snowball Launcher, Witch's Caravan | **3SLYOUSSEF**: Frost Dragon (FR) |
-| 13:20 | **XxBloXxBb**: S'mores Raccoon (N), Snowball Pug (N) | **Vampii_000**: Snowball Pug (M) |
-| 13:20 | **Gabirelinha_eu**: Ezo Flying Squirrel (N) | **Cboyd112010**: Chocolate Dutch Guinea Pig |
-| 13:20 | **brookxx44**: Strawberry Hatchlings, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **roblox_user_9559902919**: Tilcayo (FR) |
-| 13:20 | **Sunflower_Play235**: Hot Doggo (R) | **Paifrennnn**: Goose (FR) |
+| 13:30 | **MR_Wuolf**: Strawberry Hatchlings (R) | **tico0100**: Strawberry Tortle, Dragonfruit Fox |
+| 13:30 | **Tellaannas**: Fairytale Egg ×18 | **Robloxiana4o3q0j2e**: Ezo Flying Squirrel ×2 |
+| 13:30 | **faikubjotch**: Firefighter Gibbon (NR) | **Rawyoubro11**: Ride-A-Pet Potion |
+| 13:30 | **Mikeys_petspider129**: Dango Penguins (MFR) | **youngmi363**: Chocolate Dutch Guinea Pig (MFR) |
+| 13:30 | **Tellaannas**: Fairytale Egg ×18 | **Robloxiana4o3q0j2e**: Ezo Flying Squirrel ×3 |
+| 13:30 | **norag0u**: Kiwi Kiwi, Milk Choccybunny (M) | **rats4449**: Ride-A-Pet Potion |
+| 13:30 | **GeneralPatrick_14**: Dragonfruit Fox ×8 | **laylaangel1309**: Strawberry Hatchlings |
+| 13:30 | **ghostlynautilus**: Silly Duck (MFR) | **AL1C3W0RLDD**: Fly-A-Pet Potion ×16 |
+| 13:30 | **LoriDreamy123**: Owl (FR) | **varmitrof**: Turtle (FR), Candicorn (FR), Candicorn ×4, Munchkin Cat (R) ×2, Pig (NFR), Arctic Fox (NFR), Tortuga de la Isla (R), Sheeeeep, Candicorn (R), Gaelic Fae (NFR) |
+| 13:30 | **CloudAMs**: Ezo Flying Squirrel ×11 | **llkkiop12345**: Ride-A-Pet Potion |
+| 13:30 | **rabbits48484**: Frost Dragon (FR), Cow (MFR) | **Potato_potatoes100**: Undead Jousting Horse (MFR) |
+| 13:30 | **Malkzxy**: Crystal Egg ×18 | **aestethic_boba12**: Ride-A-Pet Potion |
+| 13:30 | **cookiesenpai977727**: Elephant (R) | **axiilkaa**: Strawberry Hatchlings (FR), Hooray (N) |
+| 13:30 | **AlinchikKin**: Kaijunior (M) | **the_ann021**: Ride-A-Pet Potion |
+| 13:30 | **savxxkknn**: Clockwork Mouse (M) | **llkkiop12345**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
