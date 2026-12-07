@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 18:01 UTC by the scrape workflow._
+_Updated 2026-12-07 18:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 18:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 75,351 | 2026-12-07T18:00 |
-| elve | 27 | 166,140 | 2026-12-07T18:01 |
+| amvgg | 27 | 75,764 | 2026-12-07T18:11 |
+| elve | 27 | 167,081 | 2026-12-07T18:10 |
 
-## AMVGG completed trades: 127,554 total
+## AMVGG completed trades: 127,631 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 3,843 |
+| 2026-12-07 | 3,920 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 18:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:00 | **Elmasinsano_392**: Ezo Flying Squirrel ×5 | **Dede_7dede**: Ezo Flying Squirrel (N) |
-| 18:00 | **AvnxteV2**: Grim Dragon (NFR), Turtle (NFR), Skele-Rex (MFR), Lava Dragon (NFR), Frost Fury (NFR), Strawberry Tortle, Strawberry Shortcake Bat Dragon (NFR) | **joeking223200**: Frost Dragon (FR) |
-| 18:00 | **lerasryuefj**: Crystal Egg ×14, Moon Egg ×2 | **snowdrift18**: Ride-A-Pet Potion |
-| 18:00 | **ZoeMicro5874**: Ezo Flying Squirrel ×18 | **shlakoblu**: Ride-A-Pet Potion ×3 |
-| 18:00 | **Smookgans**: Cow (FR), Cow, Fairy Bat Dragon (FR), Sugar Glider (R) | **quVare_PDF**: Cryptid (FR) |
-| 18:00 | **Benjy_toby7**: Ghost Bunny (NFR) | **bibi04ep**: Gold Crown, Bready Necklace |
-| 18:00 | **Lambretasa**: Retired Egg ×5 | **0o0Username0o0**: Bubblegeist |
-| 17:55 | **lo_12047**: Glormy Leo (FR) | **aloeeveraxd**: Ezo Flying Squirrel (MF) |
-| 17:55 | **AmaBarbiGirl_666**: Balloon Unicorn Sticker, Hot Doggo Sticker, Gold Circle Glasses | **Josirene31**: Mochi Meow Tumble Animated Sticker |
-| 17:55 | **bablonek11**: Ram | **getsdar**: Ride-A-Pet Potion |
-| 17:55 | **Amy_lee1239**: Siamese Cat (R), Chipmunk (N) | **orion_m1b**: Fallow Deer (NFR) |
-| 17:55 | **FlyToTheSaturn**: Celebrity Mansion | **myloveduko**: Fly-A-Pet Potion |
-| 17:55 | **ILOVE_ROBLOXMOMMY**: Tiny Wings ×2, Ice Cream Cone Hat, Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet | **HANAEAYMENN**: Cow (FR) |
-| 17:55 | **mzrxxq**: Ride-A-Pet Potion | **shrek_20240**: Crystal Egg ×18 |
-| 17:55 | **is_Hector**: Kangaroo (FR), Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×4, Pet Handler Pro Certificate | **kourabies31415**: Cow (FR) |
+| 18:11 | **Viktoria_11942**: Gumball Caterpillar (M) | **maxim2511top**: Ride-A-Pet Potion |
+| 18:11 | **v1qwui**: Goose (MFR), Candicorn (FR), Candicorn, Ram (MFR), Rain Cloud Hat | **Blossomgloooom**: Mini Pig (MFR) |
+| 18:11 | **KPKabize**: Ezo Flying Squirrel (M) | **llkkiop12345**: Ride-A-Pet Potion ×3 |
+| 18:11 | **aluveqq**: Dotted Eggy (NR) | **Aslie_17**: Ride-A-Pet Potion |
+| 18:11 | **paulitaaks**: African Wild Dog (R) | **FrostedDandelions**: Giant Panda (FR), 2022 Birthday Confetti Cannon, Pancake Stack |
+| 18:11 | **TwistedK1tty**: Candicorn (N), Candicorn ×3, Flamingo (FR), Ice Moth Dragon (MFR) | **Inclemnc**: Cryptid (FR) |
+| 18:11 | **AseesCr7GoesBoom**: Strawberry Tortle ×14 | **Tuti89975**: Balloon Unicorn (FR) |
+| 18:11 | **sugar_lover61**: Alpaca (NFR), Turtle (NFR), Snow Monkey (MFR), Rosy Maple Moth (N) | **pesnyaups9**: Owl (FR) |
+| 18:11 | **Iluvxpumkinxitsevaaa**: Copycat, Toaster Hat, Dragonfruit Fox, Fly-A-Pet Potion | **teddycutie7**: Werewolf (FR) |
+| 18:11 | **elproXD_7v7**: Hooray ×4 | **FlySandwich**: Ride-A-Pet Potion |
+| 18:11 | **funsashamen**: Mummy Spider (M), Princess Mare (M), Temple Friend | **mort_love7**: Ride-A-Pet Potion |
+| 18:11 | **Lekssa**: Grim Dragon (FR) | **Elfwomen246**: Fly-A-Pet Potion ×11 |
+| 18:11 | **mort_love7**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×6, Yule Log Dog (R), Thunderfisher (M) | **NotSweatyOnion**: Strawberry Tortle (R) |
+| 18:11 | **Mirila_Kalila**: Caramelgeist (M), Ocelot (M), Purrowl (N), Black-Footed Ferret (N) | **mort_love7**: Fly-A-Pet Potion |
+| 18:11 | **pearlyskiies**: Dragonfruit Fox (N) ×2 | **Omar2002548**: Rain Cloud Hat |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
