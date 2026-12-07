@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 21:46 UTC by the scrape workflow._
+_Updated 2026-12-07 21:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 21:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 83,335 | 2026-12-07T21:45 |
-| elve | 27 | 179,742 | 2026-12-07T21:46 |
+| amvgg | 27 | 83,704 | 2026-12-07T21:55 |
+| elve | 27 | 180,615 | 2026-12-07T21:55 |
 
-## AMVGG completed trades: 128,656 total
+## AMVGG completed trades: 128,696 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 4,945 |
+| 2026-12-07 | 4,985 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 21:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:45 | **TD_Juanjo89**: Strawberry Hatchlings (R) ×2, Ghost Bunny (NR) | **DeWoChKa_2282280**: Undead Jousting Horse (FR) |
-| 21:45 | **002002002LE0**: Violet Butterfly (MFR), Liger (MFR), Red Dutch Guinea Pig, Shiba Inu (MFR) | **lmao_fyp**: Albino Gorilla (MFR) |
-| 21:45 | **Little_n0te**: Alpaca (R), Spring Bunny Hood | **NovalolCH**: Goose |
-| 21:45 | **ruuwyiii**: Alpaca (NR), Mini Pig (NFR) | **panchovilla326**: Strawberry Hatchlings (M) |
-| 21:45 | **Tyyyyy_tyy1**: Star Sunglasses | **draike_tzu8262**: Retired Egg ×9 |
-| 21:45 | **Tyyyyy_tyy1**: Purple Heart Glasses | **draike_tzu8262**: Retired Egg ×9 |
-| 21:45 | **mk1qez**: Munchkin Cat (NR) | **Al4nnah**: Strawberry Hatchlings (F), Golden Jaguar (MR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 |
-| 21:45 | **baby_brooke2007ban**: Hooray, Ezo Flying Squirrel ×4, Chihuahua ×2 | **bunnyfrog2012**: Ride-A-Pet Potion |
-| 21:45 | **diana_012414**: Ezo Flying Squirrel ×2 | **qtsxblings**: Water Rabbit |
-| 21:45 | **Kiocore**: Shark (R) | **quietlyangel**: Eggnog Dog ×4 |
-| 21:45 | **vampixxx00**: Dalmatian (FR), Mini Pig (FR) | **Rich_MenBv**: Sheeeeep (MFR) |
-| 21:45 | **XxxTalizxxx**: Bee (NFR) | **cherr1en**: Ride-A-Pet Potion |
-| 21:45 | **Ririlewis67**: Chocolate Dutch Guinea Pig (MR) | **qzxes4r**: Strawberry Hatchlings |
-| 21:45 | **Pancakes7240**: Honey Badger (MFR), Puffin (MFR) | **uwvyuu**: Cryptid (FR), Siamese Cat (NFR) |
-| 21:45 | **el_maroquino212**: Waffle Wyrm (M) | **AER0NZ1X**: Fly-A-Pet Potion ×2 |
+| 21:55 | **yagami_light171**: Fly-A-Pet Potion | **pecrylover123**: Ride-A-Pet Potion ×2 |
+| 21:55 | **SugarCookieGirly33**: Ride-A-Pet Potion ×4 | **TehMostDepressedGirl**: Ballet Swan |
+| 21:55 | **Gabriele143love**: Kangaroo (R), Red Dutch Guinea Pig (NR), Tilcayo, Christmas Pudding Pup (NFR), Zombie Wolf (MFR), Dango Penguins (N), Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×2 | **OMGATERGFF**: Cryptid (FR) |
+| 21:55 | **ni1zuua**: Lynx (MR), Tarsier (MFR) | **cirocrack2020**: Toaster Hat, Pain au Chat (M), Spring Bunny Hood, Narwhal (MR) |
+| 21:55 | **Polina0_queen9**: Ballet Swan (F) | **SugarCookieGirly33**: Ride-A-Pet Potion ×4 |
+| 21:55 | **adorespoppyx**: Queen Bee (MFR), Dragonfruit Fox (MFR), Black Springer Spaniel (MFR), Snowball Pet (MFR) | **cuthbertbean**: Sheeeeep (MFR) |
+| 21:55 | **cirocrack2020**: Fly-A-Pet Potion | **9Bunny6498**: Ezo Flying Squirrel ×18 |
+| 21:55 | **Shxdow_scxobs**: Shadow Dragon Ducky (N), Shadow Dragon Ducky ×2 | **Jorge4985**: Pet Handler Pro Certificate |
+| 21:55 | **marvinsdxe**: Cryptid | **sleepy_s0ren**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
+| 21:55 | **adorespoppyx**: Silly Duck (MFR), Gecko (MFR), Vampire Dragon | **Kam_cios626**: Queen Bee (MFR) |
+| 21:55 | **sjkshwiei**: Pig (FR) | **hi8186571**: Ride-A-Pet Potion ×10 |
+| 21:55 | **muniradypa**: Halloween Evil Dachshund ×4 | **Jorge4985**: Ride-A-Pet Potion |
+| 21:55 | **Fredka0100**: Latte Kitsune (MFR), Spring Bunny Nose | **qlltm**: Unicorn Horn, Rain Cloud Hat, Toaster Hat |
+| 21:55 | **mk1qez**: Cotton Candy Hat | **lxngingheart**: Ride-A-Pet Potion |
+| 21:55 | **0n1yAlaina**: Crystal Egg ×5 | **Simonegamer16pro**: Officer Gibbon, Black Moon Bear, Gorilla |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
