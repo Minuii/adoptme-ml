@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 04:25 UTC by the scrape workflow._
+_Updated 2026-12-07 04:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 04:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 46,727 | 2026-12-07T04:25 |
-| elve | 27 | 115,561 | 2026-12-07T04:25 |
+| amvgg | 27 | 46,886 | 2026-12-07T04:30 |
+| elve | 27 | 115,612 | 2026-12-07T04:31 |
 
-## AMVGG completed trades: 124,547 total
+## AMVGG completed trades: 124,554 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 836 |
+| 2026-12-07 | 843 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,6 +39,13 @@ _Updated 2026-12-07 04:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:30 | **Night_Fr0st464**: Fly-A-Pet Potion, Ezo Flying Squirrel | **wowohaha17**: Ride-A-Pet Potion ×2 |
+| 04:30 | **PolarBear63829**: Strawberry Hatchlings (R) | **binxandlynx**: 2022 Birthday Confetti Cannon |
+| 04:30 | **NottJaffeth**: Cryptid (R) | **maddiegirl10121**: Goose (NR), Christmas Pudding Pup (NFR), Tiny Wings, Pancake Stack |
+| 04:30 | **T1PSYANGEL**: Fly-A-Pet Potion ×3 | **Aplushii**: Copycat |
+| 04:30 | **elliegrindingxx**: Border Collie (MFR), Spring Bunny Feet | **129x956**: Hedgehog (R), Blue Dog (NFR), Candicorn (R), Owlbear (NFR), Quokka (MR) |
+| 04:30 | **irlaugust13**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×6 | **MissAshantiDiorrr**: Unicorn Horn |
+| 04:30 | **iiiPinkyBlossomx**: Crystal Egg ×15 | **maybeperspective**: Ride-A-Pet Potion |
 | 04:25 | **Orchid_sketch**: Strawberry Hatchlings (NFR), Chameleon (MFR) | **valentinaajuwu**: Haetyphoon (MFR) |
 | 04:25 | **Orchid_sketch**: Flamingo (NFR), Kangaroo (NFR), Kangaroo (FR) | **Nastikstanos_2018**: Goat (MFR) |
 | 04:25 | **emiliachanowo**: Strawberry Hatchlings (N), Flamingo (NFR), Kangaroo (NFR) | **Orchid_sketch**: Crow (FR) |
@@ -47,13 +54,6 @@ _Updated 2026-12-07 04:25 UTC by the scrape workflow._
 | 04:25 | **MatthewTheJitAlt**: Cryptid (FR) | **AMOANICOLE78**: Strawberry Shortcake Bat Dragon (NFR) |
 | 04:25 | **escupirv**: Unicorn Horn, Pancake Stack, Ice Cream Cone Hat | **Noob12368f**: Cherry-On-Top |
 | 04:25 | **T1PSYANGEL**: Candy Hare, Ram, German Shepherd, Silly Duck | **EllaUnicorn5631**: Copycat |
-| 04:25 | **Glitchy3125**: Owl (FR) | **Dddfhjnk**: Evil Unicorn (FR), Strawberry Shortcake Bat Dragon (NFR) |
-| 04:25 | **Tottenhamnw**: Frost Fury (FR) | **Fedukova777**: Many Mackerel (FR) |
-| 04:25 | **hiyuki_404**: Ride-A-Pet Potion ×2 | **xSxaz00**: Alley Cat |
-| 04:25 | **wolff_12341**: Ride-A-Pet Potion | **adrncldrn**: Emu (NR) |
-| 04:25 | **tokki0000**: Kappakid (M) | **the3reveng**: Fly-A-Pet Potion ×2 |
-| 04:25 | **Night_Fr0st464**: Ezo Flying Squirrel ×10 | **gamerAlLiSOn1**: Ride-A-Pet Potion ×2 |
-| 04:25 | **DefinitelyNotCha6**: Gingerbread Reindeer, Momma Moose, Pupcicle, Snowball Pug ×2, Stitches | **lolo247243**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
