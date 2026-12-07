@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 08:15 UTC by the scrape workflow._
+_Updated 2026-12-07 08:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 08:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 54,610 | 2026-12-07T08:15 |
-| elve | 27 | 128,942 | 2026-12-07T08:15 |
+| amvgg | 27 | 54,973 | 2026-12-07T08:25 |
+| elve | 27 | 129,781 | 2026-12-07T08:25 |
 
-## AMVGG completed trades: 125,134 total
+## AMVGG completed trades: 125,142 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 1,423 |
+| 2026-12-07 | 1,431 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,6 +39,14 @@ _Updated 2026-12-07 08:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:25 | **haggynionn**: Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **TaniaQQQQQQQ**: Sheeeeep (R), Buffalo (N), Mouse (N), Gemstone Egg, Paint Sealer |
+| 08:25 | **Telantric_05**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Frostbite Bear | **Lee_angel666**: Tilcayo (FR) |
+| 08:25 | **Mika_Akkerman**: Chocolate Chip Bat Dragon (NFR), Munchkin Cat | **Aslyloving123**: Haetae (FR) |
+| 08:25 | **L_person21**: Border Collie (R), Crocodile (R) ×2, Frostbite Bear (R), Crocodile ×2, Winged Tiger (R), Shark Puppy, Matcha Cat (F), Caterpillar ×2, Jellyfish (R), Pig (R), Pig, Dragonfruit Fox (N) ×2, Silverback Gorilla, Zombie Buffalo | **yanchik0067**: Balloon Unicorn (FR) |
+| 08:25 | **PuhonaBeri**: Giraffe (FR), Cow (FR), Ice Cream Cone Hat | **neliadaaa**: Parrot (FR), Frost Dragon (FR) |
+| 08:25 | **xezviii**: Dango Penguins (MR) | **elcob65**: Ezo Flying Squirrel (M) ×5 |
+| 08:25 | **Krasotka1060**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×5, Thunderfisher (N) | **Akeem8903133333**: Arctic Reindeer (FR) |
+| 08:25 | **Krasotka1060**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×5 | **Akeem8903133333**: Arctic Reindeer (FR) |
 | 08:15 | **bisogoj**: Cow (R) | **ymniy_natasha**: Frost Unicorn (FR) ×2 |
 | 08:15 | **Tusk_xxd**: Dango Penguins (MFR), Ride-A-Pet Potion, Goth Shoes | **ileeleluis**: Dragonfruit Fox (MFR) |
 | 08:15 | **Notmyrealuser_hahaha**: Tuxedo Cat (N) | **lija799**: Shark (R), White Sand Dollar (R), Praying Mantis (N), Nurse Shark (N) |
@@ -46,14 +54,6 @@ _Updated 2026-12-07 08:15 UTC by the scrape workflow._
 | 08:15 | **magicmacy1**: Cookie Dough Plush | **zianagirls**: Slimingo Feather Teleporter |
 | 08:15 | **bigstar19901**: Ezo Flying Squirrel ×7 | **RavenOcean_2012**: Ride-A-Pet Potion |
 | 08:15 | **HUGONITEYT99999**: Goat | **Xxxxashhhh**: Ride-A-Pet Potion ×6 |
-| 08:15 | **Girldontplaywithme42**: Cattuccino (MFR) | **amxpayt1**: Ezo Flying Squirrel (M) |
-| 08:15 | **anrulesz**: Husky | **Xxxxashhhh**: Fly-A-Pet Potion |
-| 08:15 | **EmmaAleksandr**: Siamese Cat (FR), Frost Fury (FR) | **Akeem8903133333**: Sugar Glider (FR) |
-| 08:15 | **Sandra_Gav**: Kangaroo (FR), Cow (FR), Pancake Stack | **Arisha32000**: Dalmatian (FR) |
-| 08:15 | **Wt_Falynn2092**: Fairy Bat Dragon (FR), Border Collie, Spring Bunny Hood | **Angelbatista_me2**: Chocolate Chip Bat Dragon (FR) |
-| 08:15 | **Yukitooo123**: Ride-A-Pet Potion ×2 | **gsgfksdhsflh2**: Lamb (R) |
-| 08:15 | **moonnlightqqz**: Rainbow Maker, Spring Bunny Hood | **dirppyunicorn**: Strawberry Hatchlings (NFR), Strawberry Hatchlings |
-| 08:15 | **StarQueenMelody**: Burger Boots | **sailoviv**: Ezo Flying Squirrel ×4 |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
