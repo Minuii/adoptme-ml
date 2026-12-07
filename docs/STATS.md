@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 15:31 UTC by the scrape workflow._
+_Updated 2026-12-07 15:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 15:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 69,589 | 2026-12-07T15:30 |
-| elve | 27 | 155,942 | 2026-12-07T15:31 |
+| amvgg | 27 | 69,956 | 2026-12-07T15:41 |
+| elve | 27 | 156,965 | 2026-12-07T15:40 |
 
-## AMVGG completed trades: 126,743 total
+## AMVGG completed trades: 126,797 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 3,032 |
+| 2026-12-07 | 3,086 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 15:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:30 | **MashmallowKitt**: Crystal Egg ×18 | **sjak696**: Ride-A-Pet Potion |
-| 15:30 | **ninja847310**: Peppermint Penguin | **kittykyo77**: Dango Penguins, Cerberus, Latte Kitsune, Crocodile (R), Arctic Fox (R), Pet Handler Pro Certificate, Latte Kitsune (FR) |
-| 15:30 | **chrylxa**: Evil Unicorn (FR), Border Collie (R), Fly-A-Pet Potion | **NutsLovee**: Cryptid (FR) |
-| 15:30 | **Shadow177755**: Strawberry Hatchlings | **smg4pro777**: Fly-A-Pet Potion ×6 |
-| 15:30 | **lili270811**: Fallow Deer (NFR), Pig (FR), Ride-A-Pet Potion | **darrylin_mendz**: Jellyfish (NFR) |
-| 15:30 | **knowledgeablescars**: Peachick (MR), Peacock | **CrazyDasha910**: Ezo Flying Squirrel (M) |
-| 15:30 | **Kagem1_rbx**: Goat (MFR), Rainbow Maker | **IzeaEboy**: Balloon Unicorn (FR) |
-| 15:30 | **hiyoo689**: Sakura Spirit | **boundedmoney**: Admin Vision Glasses, Admin Vision Cap, Ride-A-Pet Potion |
-| 15:30 | **luvyerh**: Flamingo (R), Ride-A-Pet Potion | **Cloudsxshay**: Candyfloss Chick (FR) |
-| 15:30 | **Meho1234565**: Unicorn Horn, Ride-A-Pet Potion ×5 | **ice_ido**: Turtle (FR) |
-| 15:30 | **Noahisthebestaltx**: Koala (NR) | **Gxnein**: Dango Penguins |
-| 15:30 | **Spirallzilla**: Strawberry Shortcake Bat Dragon (FR) | **KanskjeMatilde**: Mini Pig (FR) |
-| 15:30 | **ZolotayKoshechka**: Paint Sealer | **Dasha123DA12**: Teddy Bear Friend ×2 |
-| 15:25 | **OlenaBros**: Ezo Flying Squirrel ×8 | **Th3y1uv_vanessa**: Ride-A-Pet Potion |
-| 15:25 | **EthanNovaZoom2024**: Candyfloss Chick (R) | **thescriptofficials**: Ride-A-Pet Potion ×18 |
+| 15:41 | **XxSonuaXx_Boo2**: Arctic Dusk Dragon (NFR) | **Warner_555**: Strawberry Hatchlings (FR) |
+| 15:41 | **FiveDays7**: Flamingo (FR) | **TwistedK1tty**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion |
+| 15:41 | **xiparo**: Kiwi Kiwi ×13 | **imfriedyesfriedlol**: Fly-A-Pet Potion ×2 |
+| 15:41 | **chapa4ka579**: Halloween White Skeleton Dog ×8 | **imfriedyesfriedlol**: Fly-A-Pet Potion |
+| 15:41 | **gongseni**: Hoverboard | **imfriedyesfriedlol**: Ride-A-Pet Potion |
+| 15:41 | **fvnyman**: Strawberry Shortcake Bat Dragon (FR), Peppermint Penguin (FR), Candicorn (FR), Arctic Fox (R), Ride-A-Pet Potion ×2 | **looperhole2**: Strawberry Shortcake Bat Dragon (NFR) |
+| 15:41 | **mayl_soft**: Bald Eagle, Jester Dragon (R), Ride-A-Pet Potion | **ZxCkenji**: Strawberry Hatchlings |
+| 15:41 | **onlyybambii**: African Wild Dog (FR) | **kaibodydump**: Siamese Cat (M) |
+| 15:41 | **Viphiel**: Ride-A-Pet Potion | **Giodg2006**: Solar Burst Mega Neon Paint |
+| 15:41 | **tradingtogoodpetz**: Arctic Reindeer (FR), Dango Penguins (MFR), Munchkin Cat (MFR), Goose (FR), Husky (MFR), Frostbite Bear (R), Happy Duckling (MFR), Pupcicle (MFR), Polar Bear | **3SLYOUSSEF**: Frost Dragon (FR) |
+| 15:41 | **Computerdude127**: Ride-A-Pet Potion ×18 | **jeni_jen02**: Candyfloss Chick |
+| 15:41 | **CloudAMs**: Ezo Flying Squirrel ×18 | **KinaToons**: Ride-A-Pet Potion |
+| 15:41 | **EpicR0cketLi0n**: Parrot (FR), Arctic Fox (MFR) | **ise_0889**: Owl (FR), Cow (FR) |
+| 15:41 | **maani123123**: Fly-A-Pet Potion, Retired Egg ×5 | **villatoro_17**: Ride-A-Pet Potion ×2 |
+| 15:41 | **Elve_ii**: African Wild Dog (FR), 2022 Birthday Party Hat ×2, Ice Cream Cone Hat | **dianka_roblox0**: Owl (FR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
