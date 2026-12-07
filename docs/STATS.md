@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 14:56 UTC by the scrape workflow._
+_Updated 2026-12-07 15:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 14:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 68,261 | 2026-12-07T14:55 |
-| elve | 27 | 153,747 | 2026-12-07T14:55 |
+| amvgg | 27 | 68,439 | 2026-12-07T15:00 |
+| elve | 27 | 153,839 | 2026-12-07T15:01 |
 
-## AMVGG completed trades: 126,588 total
+## AMVGG completed trades: 126,590 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 2,877 |
+| 2026-12-07 | 2,879 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,6 +39,8 @@ _Updated 2026-12-07 14:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 15:00 | **feliandfio**: Ezo Flying Squirrel ×9 | **iloveicecream23669**: Ride-A-Pet Potion |
+| 15:00 | **XxkylaxX_Cutee**: Crab (MR) | **lecapri_seum**: Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 14:55 | **limohq**: Copycat (MFR), Ride-A-Pet Potion ×4 | **Sei_7S**: Evil Unicorn (FR) |
 | 14:55 | **jeangot19**: Fly-A-Pet Potion | **llowkeymarii**: Space Whale (N) |
 | 14:55 | **Cheeky_Chops221**: Cow (FR) | **brumgildav**: Kangaroo (FR), Brown Bear (NFR), Ride-A-Pet Potion |
@@ -52,8 +54,6 @@ _Updated 2026-12-07 14:56 UTC by the scrape workflow._
 | 14:55 | **Chadreedpalmares07**: Hedgehog (R) | **cloveyt_gaming**: Aurora Fox (MFR) |
 | 14:55 | **MashmallowKitt**: Crystal Egg ×18 | **3FFEGREEG**: Ride-A-Pet Potion |
 | 14:55 | **savxxkknn**: Ratatoskr (MR) | **xaoichaanx**: Ride-A-Pet Potion |
-| 14:55 | **silky_moonx0**: Strawberry Shortcake Bat Dragon (FR) | **Lovely_Kitty309**: Cow (R), Munchkin Cat, Fly-A-Pet Potion |
-| 14:55 | **flex0mp**: Rainbow Maker | **Bismuth234**: Hot Doggo (FR), Shark Puppy (FR) ×2 |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
