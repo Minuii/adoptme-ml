@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 10:01 UTC by the scrape workflow._
+_Updated 2026-12-07 10:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 10:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 58,113 | 2026-12-07T10:00 |
-| elve | 27 | 134,970 | 2026-12-07T10:01 |
+| amvgg | 27 | 58,478 | 2026-12-07T10:11 |
+| elve | 27 | 135,727 | 2026-12-07T10:10 |
 
-## AMVGG completed trades: 125,389 total
+## AMVGG completed trades: 125,413 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 1,678 |
+| 2026-12-07 | 1,702 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 10:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:00 | **pesnyaups9**: Frost Fury (MFR), Ride-A-Pet Potion ×3 | **Timurchik155**: Turtle (NFR) |
-| 10:00 | **mhdX_X**: Turtle (FR) | **BlackFireTheRabbit10**: Fairy Bat Dragon (FR) |
-| 10:00 | **Sawaydaog**: 2022 Birthday Cake, Pain au Chat (M), Spring Bunny Hood | **ilaflufffan**: Chocolate Dutch Guinea Pig (MFR) |
-| 10:00 | **3E3X3**: Strawberry Hatchlings ×4, Turtle (FR) | **alexsa_cute2**: Hedgehog (FR) |
-| 10:00 | **shuilvszu**: Mini Pig (FR) | **Miffy_yyyy**: Strawberry Hatchlings ×3 |
-| 10:00 | **MashmallowKitt**: Ezo Flying Squirrel ×16 | **vvaryaa58AaS**: Fly-A-Pet Potion |
-| 10:00 | **margini_mini**: Cryptid (R), Cow, Siamese Cat (FR), Turtle (FR), Border Collie | **dhdudhdydydy**: Balloon Unicorn (FR), Kangaroo (NFR) |
-| 10:00 | **ViperOfTheUnderworld**: Pig (R), Great Pyrenees (NFR), Choco Penguin (N) | **desiredbunbunny**: Strawberry Hatchlings |
-| 10:00 | **Lurxell**: Kangaroo (FR) ×2, Cabbit (FR), Siamese Cat (FR), Arctic Fox (NFR), Candicorn (R), Elephant (R), Pig (FR), Strawberry Hatchlings | **bobghoj**: Parrot (FR) |
-| 10:00 | **hefeltsafe**: Ride-A-Pet Potion | **JuniorGok**: Ezo Flying Squirrel ×7 |
-| 10:00 | **Froggiixii**: Balloon Unicorn (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **vika000rrr**: Parrot (FR), Candyfloss Chick (FR) |
-| 09:55 | **Legaspi_Jhonrey**: Dragonfruit Fox ×8 | **Miffy_yyyy**: Strawberry Hatchlings |
-| 09:55 | **tarrace_house**: Ride-A-Pet Potion | **shrek_20240**: Dango Penguins |
-| 09:55 | **CairyValen**: Tree Decorating Animated Sticker, Shadow Dragon Ducky, Strawberry Shortcake Ducky | **Vikakelera**: Ride-A-Pet Potion |
-| 09:55 | **DrendyRobLox**: Ezo Flying Squirrel ×15 | **ventisnumb3r1fan**: Pet Handler Pro Certificate |
+| 10:11 | **cookierushii**: Kangaroo (NFR) | **karas_mihail**: Dragonfruit Fox (MFR) |
+| 10:11 | **kioko1228**: Frost Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (FR) | **plasfreerb**: Frost Dragon (NFR), Goose (NFR), Kangaroo (FR) |
+| 10:11 | **yusufcanadac7**: Queen Bee (FR), Pet Handler Pro Certificate, Ride-A-Pet Potion ×3 | **Vesailll**: Silverback Gorilla |
+| 10:11 | **Artem_21a2**: Mermicorn (R) | **zacmiene**: Turtle (FR) |
+| 10:11 | **Maxshop307**: Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **231dandy132**: Frost Fury (FR) |
+| 10:11 | **purestfairy**: Arctic Fox (R), Black Moon Bear (M) | **elionadinda**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 |
+| 10:11 | **Minnieql**: Ride-A-Pet Potion ×6 | **polina_miskaa**: Copycat (FR) |
+| 10:11 | **ViperOfTheUnderworld**: Munchkin Cat, Field Mouse | **nolosew22445**: Strawberry Hatchlings |
+| 10:11 | **karamelka486**: Hot Doggo (R), Peppermint Penguin (R) ×2, Turtle (FR), Kangaroo (FR) | **3E3X3**: Giant Panda (FR) |
+| 10:11 | **jebh82ok**: Pet Handler Pro Certificate, Squid | **vi_ka795**: Alley Cat |
+| 10:11 | **biblebuild_lover**: Dirty Ducky (N), Glyptodon Ducky (N), Sheepdog Ducky (N), Gecko Ducky (N), Unicorn Ducky (N), Sheepdog Ducky ×2, Unicorn Ducky ×2, Ruddy Duck | **walking_creep1**: Ride-A-Pet Potion |
+| 10:11 | **100PercentWinRateHax**: Golden Lettuce | **realpdrilla1**: Ride-A-Pet Potion ×2 |
+| 10:11 | **traumabruises**: Alley Cat (MFR), Chocolate Dutch Guinea Pig (MFR) | **Mintiecorn**: Strawberry Hatchlings (NFR), Strawberry Hatchlings, Shrew, Alley Cat, Ride-A-Pet Potion |
+| 10:06 | **66mint_99**: Fly-A-Pet Potion | **fr_alex8**: Hooray ×3 |
+| 10:06 | **terezabatrin**: Hot Doggo (R) | **Sharifah_faeyzah234**: Goose (R) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
