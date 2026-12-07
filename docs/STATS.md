@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 19:11 UTC by the scrape workflow._
+_Updated 2026-12-07 19:34 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 19:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 78,161 | 2026-12-07T19:11 |
-| elve | 27 | 171,157 | 2026-12-07T19:10 |
+| amvgg | 27 | 78,361 | 2026-12-07T19:34 |
+| elve | 27 | 171,188 | 2026-12-07T19:34 |
 
-## AMVGG completed trades: 127,922 total
+## AMVGG completed trades: 128,023 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 4,211 |
+| 2026-12-07 | 4,312 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 19:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:11 | **Goodnews2013**: Fly-A-Pet Potion ×17, Banana Hat | **Xx_HunterLegendPixel**: Cow (FR) |
-| 19:11 | **bRaInRoTriTuAlAcC32**: Chocolate Chip Bat Dragon (NFR), Cabbit (NFR), Chocolate Chip Bat Dragon (FR), Kangaroo (FR) ×2 | **lucaMT967**: Frost Dragon (FR) |
-| 19:11 | **wafer_vi**: Frost Fury (R) | **W1Ri3KI**: Copycat |
-| 19:11 | **LieuweGeerte07**: Ezo Flying Squirrel (M) ×2 | **llkkiop12345**: Ride-A-Pet Potion ×6 |
-| 19:11 | **lildaminii**: Goose (R) | **Reset26566741**: Strawberry Hatchlings ×3 |
-| 19:11 | **zykgjmnzdhDgjzrky**: Frost Dragon (FR), Ride-A-Pet Potion, Thunderfisher (N), Milk Choccybunny (N), Shiba Inu (N) | **axmeliealt**: Strawberry Shortcake Bat Dragon (FR), Cryptid (FR) ×2 |
-| 19:11 | **zakyboy200909**: Ride-A-Pet Potion, Unicorn | **rbxnastyw**: River Otter (MR) |
-| 19:11 | **ALKASHKA_pon0**: Mrs. Whiskerpips (M) | **UnicornKitycorns**: Elf Hat |
-| 19:11 | **Makimaoff**: Retired Egg ×6 | **S4rc4st1cs1**: Milk Choccybunny (N) |
-| 19:11 | **cwstza**: Dalmatian (FR) ×2, Chocolate Chip Bat Dragon (FR) | **SpinsStars_8**: Dalmatian (NFR) |
-| 19:11 | **MayMayMayGirl**: Red Dutch Guinea Pig (R), Red Dutch Guinea Pig | **robios_225**: Goat (FR) |
-| 19:11 | **ysaazik_0**: Giant Panda (R) | **HONEYPLIS**: Hedgehog (FR), Candyfloss Chick (NFR) |
-| 19:11 | **danya_krash8**: Goose (FR), Cow (FR), Cryptid | **xxsettttttttt**: Parrot (FR), Polar Bear (FR), Arctic Fox, Pig (R) |
-| 19:11 | **OlaPL5432151**: Goat (MFR), Dragonfruit Fox (MFR), Cerberus (MFR), Leopard Shark (MFR) | **Thorniquelis**: Owl (FR) |
-| 19:11 | **XxlambadguyxX**: Alpaca | **flampitz**: Cabbit, Ride-A-Pet Potion ×2, Mrs. Whiskerpips (M) |
+| 19:34 | **itz_viro44ka**: Tiny Wings, Ice Cream Cone Hat | **sou_curuja**: Elephant (FR) |
+| 19:34 | **puchainela77**: Zombie Buffalo (FR), Ride-A-Pet Potion | **no_name12345654321**: Spring Bunny Hood, Pancake Stack |
+| 19:34 | **fierce238173**: Strawberry Shortcake Bat Dragon (NFR) | **KanskjeMatilde**: Strawberry Shortcake Bat Dragon (FR) ×2, Turtle (FR) |
+| 19:34 | **KimikoYuka**: Strawberry Hatchlings (N), Pig (FR), Ride-A-Pet Potion | **Iambear2309**: Cow (NFR) |
+| 19:34 | **Firevun213**: Ghost Chick (M) | **noyneim_Robloxca**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 19:34 | **axiilkaa**: Candicorn (NFR), Elephant (R) | **iiSadMango**: Dalmatian (FR) |
+| 19:34 | **MikeNotMike0**: Hammerhead Shark (M) | **Dash_2023crashh**: Pet Handler Pro Certificate |
+| 19:34 | **bubblepeak_off**: Siamese Cat (FR), Pig (FR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **Iuvjei**: Arctic Reindeer (FR) |
+| 19:34 | **cazador_deitems8**: Meerkat (MFR) | **SR082314**: Moose Calf (MFR) |
+| 19:34 | **raya1325416**: Goat (NR), Tortuga de la Isla (NR), Unicorn Horn, 2022 Birthday Cupcake Shoes, Crocodile (FR), Lion (FR), Munchkin Cat (FR), Pig (R) | **EkinArda_26557**: Irish Water Spaniel (MFR) |
+| 19:34 | **s0larzxxxx**: Unicorn Horn | **peysergirl**: Strawberry Hatchlings ×2 |
+| 19:34 | **asanlorenzo**: Ride-A-Pet Potion | **chefbeardardee2**: Snow Owl, Festive Light Crown |
+| 19:34 | **FacundoSor09**: Shiba Inu (N), Easter Bunny (N), Cocoadile (N), Snow Puma (N), Cat (N), Angus Bull | **Ouch12345673**: Ride-A-Pet Potion |
+| 19:34 | **lera5132**: Lion (FR) | **luvyerh**: Lion, Fly-A-Pet Potion |
+| 19:34 | **chrmbunnie**: Dragonfruit Fox | **Bt7604**: Lamb (R) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
