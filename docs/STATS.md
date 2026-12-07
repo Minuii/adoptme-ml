@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 22:16 UTC by the scrape workflow._
+_Updated 2026-12-07 22:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 22:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 84,395 | 2026-12-07T22:15 |
-| elve | 27 | 181,698 | 2026-12-07T22:16 |
+| amvgg | 27 | 84,734 | 2026-12-07T22:25 |
+| elve | 27 | 182,590 | 2026-12-07T22:25 |
 
-## AMVGG completed trades: 128,782 total
+## AMVGG completed trades: 128,826 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 5,071 |
+| 2026-12-07 | 5,115 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 22:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:15 | **xHelen_Martax**: Snowball Pet (N), Yule Log Dog | **loveyy232**: Dragonfruit Fox ×2 |
-| 22:15 | **iamamazinglalalal**: Rice Cake Rabbit (MR), Dire Wolf (M) | **Syzmnshxcm**: Glormy Dolphin (MFR) |
-| 22:15 | **K1MM007**: Hare (MFR), Reindeer (MFR) | **ItsNickk310**: Puffer Fish (MFR), Raccoon (MFR), Vanilla Penguin (MFR), Brown Springer Spaniel (MFR) |
-| 22:15 | **Lunacom_70**: Ride-A-Pet Potion ×2 | **dollsspell2**: Fly-A-Pet Potion |
-| 22:15 | **katieplaysxyz**: Balloon Unicorn (FR), African Wild Dog (FR), Cryptid (NFR) | **Leebetterthenyou**: Shadow Dragon (FR), SSBD Beanie |
-| 22:15 | **daanz2**: Fly-A-Pet Potion ×10, Admin Vision Wings, Pet Handler Pro Certificate ×2, Chihuahua (NR), Husky, Bready Necklace, Butter Knife, Gemstone Egg | **qzxes4r**: Chocolate Dutch Guinea Pig (MR) |
-| 22:15 | **blacklabloverio**: Cabbit (NFR), Frost Dragon (FR), Balloon Unicorn (FR), Ring-Tailed Lemur (MFR), Red Dutch Guinea Pig, Shrew | **lyeinjune**: Balloon Unicorn (NFR), Peppermint Penguin (FR) |
-| 22:15 | **Thecupofkindness**: Fly-A-Pet Potion | **9Bunny6498**: Ezo Flying Squirrel ×18 |
-| 22:15 | **Naianora**: Bat Dragon, 2022 Birthday Cupcake Shoes, Halloween White Skull Hat, Thunderfisher (M) | **Shhdhehdneirjndnd**: Dalmatian (MFR), Aurora Fox (MFR), Nessie (MFR), Dango Penguins (MFR), Dragonfruit Fox (MR), Ring-Tailed Lemur (MFR) |
-| 22:15 | **bigstar19902**: Ezo Flying Squirrel ×11 | **Hii1234320**: Ride-A-Pet Potion |
-| 22:15 | **Night_Fr0st464**: Ezo Flying Squirrel ×16 | **KALEIGHTHEPANDA12**: Pet Handler Pro Certificate ×2 |
-| 22:15 | **yoongi_mrrymi**: Parrot (FR) | **xXDestroyerCatXx**: Rainbow Maker ×2, Rain Cloud Hat, Unicorn Horn, Burger Boots |
-| 22:15 | **Ashdorae**: Crystal Egg ×18 | **dollsspell2**: Ride-A-Pet Potion |
-| 22:15 | **s1ltn0w**: Tortoiseshell Guinea Pig (MFR) | **otonite7**: Shark Puppy (MFR), Rain Cloud Hat, Border Collie |
-| 22:15 | **Maryha0243**: Ezo Flying Squirrel ×2 | **mylifeisgood_123453**: Ride-A-Pet Potion |
+| 22:25 | **adoptrade12**: Border Collie (M) | **Fxnggx2**: Parrot (FR) |
+| 22:25 | **jerseygirl8055**: Pet Handler Pro Certificate | **lqcebvnni**: Ezo Flying Squirrel ×18 |
+| 22:25 | **dor1404**: Bat Dragon (FR) | **lba_fofe**: Frost Dragon (FR) ×3 |
+| 22:25 | **Shhdhehdneirjndnd**: Parrot (MFR), Balloon Unicorn (NFR), Frostbite Bear (NFR), Frost Fury (MFR) | **brad33b**: Owl (MFR) |
+| 22:25 | **nikolasitobbe**: African Wild Dog, Velocirooster (MFR) ×2 | **elbel_707**: Frost Dragon (FR) |
+| 22:25 | **Samyrai_258**: Cow (R), Strawberry Hatchlings (R) | **simplyy_z4y**: Arctic Reindeer (FR) |
+| 22:25 | **elle6454**: Ride-A-Pet Potion | **chhgjgfsd**: Clockwork Mouse (M) |
+| 22:25 | **antiisociaall**: Matcha Cat (R), Dragonfruit Fox | **kindrgrten0_o**: Ice Cream Cone Hat |
+| 22:25 | **BonieeUwUJxHv**: Husky (MFR), Spring Bunny Feet | **kaylamicmi**: Munchkin Cat (FR), Pig, Emperor Gorilla (R), Silverback Gorilla (R), Ride-A-Pet Potion |
+| 22:25 | **ZOliverTurboz**: Strawberry Shortcake Bat Dragon (FR), Goose (R), Peppermint Penguin (R), Elephant (R), Strawberry Hatchlings (FR), Lion (FR), Lion (R), Tortoiseshell Guinea Pig (FR), Christmas Pudding Pup (FR), Arctic Reindeer (FR), Mini Pig | **vampire2169**: Frost Dragon (FR) |
+| 22:25 | **P50**: Crystal Egg ×2 | **lalzvs**: Choco Penguin |
+| 22:25 | **atracttion**: African Wild Dog (R), Elephant | **tiasdiaryx**: Balloon Unicorn (FR) |
+| 22:25 | **MLGs4vage**: African Wild Dog (R) | **sparkle1time**: Cryptid (FR), Peppermint Penguin (FR) |
+| 22:25 | **Lostinseoulcityy**: Mule, Black Springer Spaniel, Panda | **Russian_pepa12780**: Skelicorn (M) |
+| 22:25 | **TheRat_590**: Strawberry Hatchlings, Pig | **lilianorre**: Werewolf (FR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
