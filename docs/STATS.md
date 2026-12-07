@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 13:55 UTC by the scrape workflow._
+_Updated 2026-12-07 14:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 13:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 66,166 | 2026-12-07T13:55 |
-| elve | 27 | 149,603 | 2026-12-07T13:55 |
+| amvgg | 27 | 66,339 | 2026-12-07T14:00 |
+| elve | 27 | 149,709 | 2026-12-07T14:01 |
 
-## AMVGG completed trades: 126,257 total
+## AMVGG completed trades: 126,296 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 2,546 |
+| 2026-12-07 | 2,585 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 13:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:55 | **Cinnimonrollkawaiii**: Meerkat, Sheeeeep, Lamb, Harp Seal, Latte Kitsune | **Sophia_1239878**: Strawberry Hatchlings |
-| 13:55 | **L3yxa1**: Dragonfruit Fox (M), Toaster Hat | **lumina2015**: Mini Pig (FR) |
-| 13:55 | **noob1962963**: Ezo Flying Squirrel ×17, Ride-A-Pet Potion | **Rossella154**: Ezo Flying Squirrel (M) |
-| 13:55 | **mewwanna7**: Royal Palace Spaniel (R), Huntsman Robin ×2, Flower Beret | **chapa4ka579**: Ezo Flying Squirrel ×6 |
-| 13:55 | **hannahsfaeriixo**: Pet Handler Pro Certificate ×5, Fly-A-Pet Potion, Snowball Pug | **AmAmHardi**: Strawberry Hatchlings |
-| 13:55 | **MiLkas_20111**: Cabbit (R), Corn Doggo (NR), Eggnog Dog (M) | **milk59012**: Chocolate Chip Bat Dragon (FR) |
-| 13:55 | **enchantedxmira**: Polar Bear (MFR), Golden Hamster (MFR), Strawberry Hatchlings | **otonite7**: Red Dutch Guinea Pig (MFR) |
-| 13:55 | **cutetel350**: Ezo Flying Squirrel (N) ×3 | **chillguydxrk**: Fly-A-Pet Potion |
-| 13:55 | **euyd0**: Polar Bear (R) | **princesanaliz**: Ride-A-Pet Potion ×3 |
-| 13:55 | **lxIEllaBellaIxl**: Milk Choccybunny (M), Cocoadile (M) | **ItzAina_JPN**: Hooray, Love Bird, Ghostly Cat, Goldfish, Samoyed |
-| 13:50 | **Xxxxashhhh**: Pet Handler Pro Certificate ×12 | **Dino4ka_56**: Turtle (FR) |
-| 13:50 | **st4rman_sl4ughter**: Kangaroo (NFR) | **Ob3sityPhobia**: Dango Penguins (MFR) |
-| 13:50 | **avakad_kilaka**: Maine Coon (N) | **Lekssa**: Ride-A-Pet Potion |
-| 13:50 | **Hueueihicwbcbgjgu**: Pupcicle (N) | **Itz_loxins**: Ride-A-Pet Potion |
-| 13:50 | **inhinakn**: Puffer Fish | **JuniorGok**: Ride-A-Pet Potion |
+| 14:00 | **uthfuj15**: African Wild Dog, Balloon Unicorn (FR) | **HopeIWinTheLottery**: Parrot (NFR), Spring Bunny Nose |
+| 14:00 | **lunalovebug70**: Owl (FR), Turtle (FR) | **vikatopchik_00**: Balloon Unicorn (FR), Goose (FR), Shark Puppy, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 14:00 | **Arisha32000**: Pancake Stack | **Dodo_DelRey**: Alley Cat |
+| 14:00 | **trustliars**: Bat Dragon (FR) | **idctbf11**: Shadow Dragon (FR), Parrot (FR), Puffer Fish (MFR), Siamese Cat, Unicorn Horn, Spring Bunny Hood, Moon Rabbit (MFR), Pretty Pony (MFR), Ride-A-Pet Potion |
+| 14:00 | **muniradypa**: Chihuahua ×6 | **Slonik590**: Ride-A-Pet Potion |
+| 14:00 | **xenovyjay**: Ride-A-Pet Potion, Pain au Chat | **ZEBRA_TOP654**: Clockwork Mouse (M) |
+| 14:00 | **Ilovdsonics**: Fly-A-Pet Potion ×16, Ride-A-Pet Potion | **helisabet_fabi20**: Alpaca |
+| 14:00 | **CloudAMs**: Ezo Flying Squirrel ×11 | **vara_pomidorka**: Ride-A-Pet Potion |
+| 14:00 | **ObxiouslyEllicia**: Mini Pig (FR), Goose (R), Flamingo (FR), Fly-A-Pet Potion ×2 | **nnnettolll**: Evil Unicorn (FR) |
+| 14:00 | **kasandra2102**: Peach Owl (MFR) | **HE4RTS_4LIZ**: Candyfloss Chick (FR) |
+| 14:00 | **FIRSTMYTHICBEE_0**: Unicorn (MFR), Strawberry Hatchlings | **neliadaaa**: Cow (FR) |
+| 14:00 | **Lxdyxx**: Copycat | **jtdyc13**: Ride-A-Pet Potion ×4, Red Panda (NR) |
+| 14:00 | **desiredpups**: Cozy Cabin, Millionaire Mansion, Chocolate Dutch Guinea Pig (R) | **GainnizDizzy**: Strawberry Hatchlings |
+| 14:00 | **Preppy_chloe213**: Strawberry Hatchlings | **b1beHw4tzurnim**: Dango Penguins ×8 |
+| 14:00 | **I_AlexisAgi**: Water Moon Bear | **Robloxiana4o3q0j2e**: Ezo Flying Squirrel |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
