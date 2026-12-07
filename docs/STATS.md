@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 23:11 UTC by the scrape workflow._
+_Updated 2026-12-07 23:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 23:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 86,299 | 2026-12-07T23:11 |
-| elve | 27 | 185,621 | 2026-12-07T23:10 |
+| amvgg | 27 | 86,483 | 2026-12-07T23:15 |
+| elve | 27 | 185,694 | 2026-12-07T23:16 |
 
-## AMVGG completed trades: 128,938 total
+## AMVGG completed trades: 128,960 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 5,227 |
+| 2026-12-07 | 5,249 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 23:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:11 | **Shebby7771**: Ezo Flying Squirrel ×4, Paint Sealer ×4 | **hello_oliya**: Ezo Flying Squirrel (N) |
-| 23:11 | **Janzirra**: Evil Unicorn (FR) ×2, Turtle (NFR), Fairy Bat Dragon (R), Werewolf (FR) | **IamCool123Andunot**: Frost Dragon |
-| 23:11 | **NNansnsmsjcndn**: Rain Cloud Hat, Unicorn Horn | **yuyu_tik**: Goose |
-| 23:11 | **fatnekoi**: Strawberry Tortle | **Sleepaaholic**: Strawberry Hatchlings |
-| 23:11 | **tradingg_account**: Candicorn (MFR), Candicorn (NFR) ×2, Strawberry Tortle, Munchkin Cat (R) | **ItssimpliAva_YTalt9**: Strawberry Tortle (MFR) |
-| 23:11 | **chapa4ka579**: Fly-A-Pet Potion ×5 | **puchainela77**: Dango Penguins ×7 |
-| 23:11 | **moop1234321**: Werewolf (NFR) | **lalzvs**: Strawberry Shortcake Bat Dragon (FR) |
-| 23:11 | **cutepandafluffye**: Meerkat (MFR), Werewolf (NFR), Aestus (MFR) | **Angelbatista_me2**: Balloon Unicorn (FR) |
-| 23:11 | **Segzee_Bij**: Cryptid (FR), Cryptid (R) | **Bigmamayoyo6**: Strawberry Tortle (MR) |
-| 23:11 | **baby_brooke2007ban**: Dragonfruit Fox (N) ×2, Dragonfruit Fox, Dango Penguins (N), Dango Penguins ×6, Ride-A-Pet Potion ×3 | **Ghxstlyr1n**: Dragonfruit Fox (M) |
-| 23:11 | **SadiSadie3**: Evil Unicorn (FR), Strawberry Hatchlings, Fly-A-Pet Potion | **Kenneth2_5o**: Cryptid (FR) |
-| 23:06 | **VictoriaJYG**: Candy Hare | **Lunacom_70**: Fly-A-Pet Potion |
-| 23:06 | **129x956**: Copycat (MFR) | **NotSerpentine**: Field Mouse (MFR) |
-| 23:06 | **Gnkhfcd**: Kiwi Kiwi ×18 | **batton0955**: Ride-A-Pet Potion ×9 |
-| 23:06 | **add1wxDDD**: Strawberry Hatchlings ×3 | **holasoylucas3002**: Chocolate Chip Bat Dragon (FR) |
+| 23:15 | **styleem0**: Strawberry Shortcake Bat Dragon (NFR), Pig (MFR) | **angelsik_Q**: Owl (FR) |
+| 23:15 | **yagami_light171**: Copycat | **Gatitaunicornio10111**: Ride-A-Pet Potion ×6 |
+| 23:15 | **XxalbertoxX353**: Snowball Pug (MR) | **345_Dasha345**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion |
+| 23:15 | **MmeCharfeddine**: Alpaca (R) | **kailaplays44**: Sweetheart Rat (MFR), Sugar Glider (FR) |
+| 23:15 | **puchainela77**: Dango Penguins, Dragonfruit Fox, Pink Cat Ear Headphones | **Antonipes**: Jester Dragon |
+| 23:15 | **itskayeeee**: Candicorn (FR), Ride-A-Pet Potion ×7 | **Kathlyne450000**: Turtle (FR) |
+| 23:15 | **Lpoopbxhe**: Hedgehog (FR), Cow, Polar Bear (NFR), Chihuahua (M) | **Angelbatista_me2**: Cryptid (FR) |
+| 23:15 | **angelsssfounderr**: Frostbite Bear (R) ×2, Toaster Hat, Nessie (FR), Queen Bee | **samuelcrak265**: Strawberry Hatchlings ×3 |
+| 23:15 | **VictoriaMoon117**: Emu, Koala, Frog, Monkey ×2 | **matemilh**: Ride-A-Pet Potion |
+| 23:15 | **0BV1SADPT**: Cryptid (R), Evil Unicorn (FR), Toaster Hat | **Ima_touchyu**: Owl (FR), Kangaroo (FR) |
+| 23:15 | **Sabanaoepd9**: Frost Dragon (FR) ×3 | **faizanbhai1**: Bat Dragon (FR) |
+| 23:15 | **ivybrown_idk**: Christmas Pudding Pup (MFR) | **BxbblesRxses**: Fairy Bat Dragon (NFR) |
+| 23:15 | **maddy_maee08**: Cow (MFR) | **summerg6mes**: Hot Doggo (NFR), Cow (NFR), 2022 Birthday Cake ×2 |
+| 23:15 | **mimoiroblox1**: Cow (NFR), Dalmatian (FR), Cabbit (FR), Lion Cub (NFR), Siamese Cat (R) | **jArYnAa**: Owl (FR) |
+| 23:15 | **zyl0ttie_0rr**: Pink Cat Ear Headphones | **lyymenaas**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
