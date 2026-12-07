@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 20:40 UTC by the scrape workflow._
+_Updated 2026-12-07 20:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 20:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 80,986 | 2026-12-07T20:40 |
-| elve | 27 | 175,984 | 2026-12-07T20:40 |
+| amvgg | 27 | 81,179 | 2026-12-07T20:45 |
+| elve | 27 | 176,068 | 2026-12-07T20:46 |
 
-## AMVGG completed trades: 128,353 total
+## AMVGG completed trades: 128,389 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 4,642 |
+| 2026-12-07 | 4,678 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 20:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:40 | **AlinaAW16**: Ezo Flying Squirrel ×6 | **DellaxKenneth**: Ride-A-Pet Potion |
-| 20:40 | **KanskjeMatilde**: Owl (FR), 2022 Birthday Party Hat | **dloxasteq2**: Strawberry Shortcake Bat Dragon (NFR) ×2 |
-| 20:40 | **fresas7261**: Bee (NFR), River Otter (M) | **getsdar**: Fly-A-Pet Potion |
-| 20:40 | **Joelzoz**: Frost Dragon (NFR), Crow (NFR), Christmas Egg, Elf Hat | **SpongyBobbyTheBest**: Bat Dragon (FR) |
-| 20:40 | **memorialbells**: Elephant (NFR), Elephant (R), Candicorn (R) ×2, Candicorn, Munchkin Cat (N), Munchkin Cat, Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **akzoad**: Crow (FR) |
-| 20:40 | **ellagamesbloxPlaysSw**: Spring Bunny Hood | **memorialbells**: Pain au Chat (M) |
-| 20:40 | **crema_gelida0wO**: Strawberry Hatchlings | **pablopro072006**: Strawberry Tortle |
-| 20:40 | **hubob58boss**: Fly-A-Pet Potion | **rebipiu**: Pet Handler Pro Certificate |
-| 20:40 | **0bjectl3x**: Ride-A-Pet Potion ×2, Cattuccino (M), Kitty Biscuit, Ezo Flying Squirrel | **Halaaa7397**: Copycat |
-| 20:40 | **dh67axzdsfgsw**: African Wild Dog (FR) | **Woolshula_TOP**: Giant Panda (FR) |
-| 20:40 | **sugar_lover61**: Dancing Dragon (NFR), Frost Fury (NFR), Copycat, Dango Penguins, Ride-A-Pet Potion | **AmeliaCottonCandy1**: Cow (FR) |
-| 20:40 | **SweettSunsett**: Hare | **itzz_Keys**: Pet Handler Pro Certificate |
-| 20:40 | **linksss12401**: Ezo Flying Squirrel ×18 | **Im_aniconicdiva**: Pet Handler Pro Certificate |
-| 20:40 | **ZolotayKoshechka**: Zombie Wolf (NR), Gingerbread Mansion, Motorized Sofa, RGB Monster Truck | **cutekitty_pusheencat**: Love Bird (MFR) |
-| 20:40 | **Ar0neo**: Black Rhino (N), Merhorse (NR), Milk Choccybunny (N) | **MapleLull**: Ride-A-Pet Potion |
+| 20:45 | **Koriits_6**: Turtle (FR), Strawberry Shortcake Bat Dragon (FR) | **ssvsdl**: Strawberry Hatchlings (NFR) |
+| 20:45 | **polina_miskaa**: Fly-A-Pet Potion, Bready Necklace | **Zarinka564**: Lamb (FR) |
+| 20:45 | **Cocicka272**: Ride-A-Pet Potion | **trapledy31**: Unicorn Ducky (M) |
+| 20:45 | **Prosto2300**: Lynx (NFR), Chipmunk (NR), Maine Coon (NR), Brown Springer Spaniel (R), Robin (NR), Pumpkin Friend (N) | **mk1qez**: Pig (FR) |
+| 20:45 | **lolcryabtit6767**: Turtle (R), Goose, Hero Gibbon, Fly-A-Pet Potion, Ride-A-Pet Potion | **elproXD_7v7**: Jester Dragon (MFR) |
+| 20:45 | **Gabriele143love**: Swan (NR) | **daanz2**: Fly-A-Pet Potion ×4 |
+| 20:45 | **12emanuel07**: Cupid Dragon (R) | **eeliasxcx**: Chihuahua (M), Dango Penguins ×2 |
+| 20:45 | **elproXD_7v7**: Ride-A-Pet Potion ×4 | **Soso4ka004**: Rose Dragon (R) |
+| 20:45 | **yukie0906**: Dragonfruit Fox | **SZAismyworld0**: Fly-A-Pet Potion |
+| 20:45 | **Kine76**: Munchkin Cat (R) | **loucaaqui**: Shark Puppy (R) |
+| 20:45 | **luvyerh**: Cow (FR) | **Ella116Gisela**: Elephant (FR), Elephant (R), Happy Clam |
+| 20:45 | **x_hayden7**: Dragonfruit Fox (FR) | **Gutx17**: Alley Cat (FR) |
+| 20:45 | **OJC_Star45**: Ride-A-Pet Potion ×6 | **Soso4ka004**: Goat (R) |
+| 20:45 | **ammadOwO2**: Evil Unicorn (FR), Kangaroo (NFR) ×2, Cow (FR), Dango Penguins (M) ×2 | **lucaMT967**: Frost Dragon (FR) |
+| 20:45 | **ContentOtter9075**: Chocolate Dutch Guinea Pig (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Bubah05**: Turkey (MFR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
