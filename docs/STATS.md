@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 16:25 UTC by the scrape workflow._
+_Updated 2026-12-07 16:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 16:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 71,712 | 2026-12-07T16:25 |
-| elve | 27 | 159,954 | 2026-12-07T16:25 |
+| amvgg | 27 | 71,900 | 2026-12-07T16:30 |
+| elve | 27 | 160,026 | 2026-12-07T16:31 |
 
-## AMVGG completed trades: 127,003 total
+## AMVGG completed trades: 127,077 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 3,292 |
+| 2026-12-07 | 3,366 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 16:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:25 | **Bluetikto_k**: Giant Anteater (NR) | **grievingpup**: Cabbit (FR) |
-| 16:25 | **skylavioletmills**: Burger Bun Hat, Ginger Cat (R) | **gyov_2008**: Ezo Flying Squirrel ×4 |
-| 16:25 | **tguerx**: Fly-A-Pet Potion ×18 | **000_M4TI4S**: Cow (FR) |
-| 16:25 | **0912x09**: Crystal Egg ×18 | **xaoichaanx**: Ride-A-Pet Potion |
-| 16:25 | **Flower55Power0**: Mrs. Whiskerpips (N) | **5star_laylla**: Retired Egg ×18 |
-| 16:25 | **Flower55Power0**: Turtle Doves (N) | **5star_laylla**: Retired Egg ×12 |
-| 16:25 | **CloudAMs**: Crystal Egg ×18 | **AnnDean2005**: Ride-A-Pet Potion |
-| 16:25 | **smooike**: Ezo Flying Squirrel ×12 | **toxica990066**: Ride-A-Pet Potion |
-| 16:25 | **bbunzie2**: Ezo Flying Squirrel ×6 | **Tanyha_656**: Ezo Flying Squirrel (N) |
-| 16:25 | **prosamuel1232**: Cow (FR) ×2 | **amiaaaa20**: Hedgehog (FR) |
-| 16:25 | **Maryha0243**: Lion Cub (NFR), Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×7 | **caxar_ok2351**: Strawberry Hatchlings (N) |
-| 16:25 | **KnifeonKeys**: Parrot (NFR), Jester Dragon (MFR), Grim Dragon (NFR), Black-Chested Pheasant (NFR), Snow Monkey (MR), Husky (MFR), Owlbear (NFR), Ballet Swan (N), Jester Dragon (NR), Ice Golem (NFR), Unicorn Horn, Pig (R), Papa Moose (NR), Happy Duckling (MFR), Munchkin Cat (MFR), Crocodile (NFR), Admin Vision Cap, Ride-A-Pet Potion | **AvaCometfish961**: Bat Dragon (FR) |
-| 16:25 | **JenYasha46475**: Kangaroo (FR), Fly-A-Pet Potion, Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 | **arinni397**: Turtle (FR) |
-| 16:25 | **tumulator**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×2 | **itzNir12345**: Grim Dragon (FR) |
-| 16:25 | **ben_ren0**: Alley Cat (FR) | **Giodg2006**: Ride-A-Pet Potion ×3 |
+| 16:30 | **CloudAMs**: Crystal Egg ×18 | **Bubblesby_bailey1234**: Ride-A-Pet Potion |
+| 16:30 | **Lqvari**: Harp Seal (MFR), Winged Tiger (MFR), Ride-A-Pet Potion | **nekostachie**: Parrot (FR), Unicorn Horn, Cherry-On-Top |
+| 16:30 | **iispvv**: Many Mackerel | **hunter_56010**: Ezo Flying Squirrel ×15 |
+| 16:30 | **Mika_Akkerman**: Haetae (FR), Candicorn | **DarinaP_14**: Cow (FR) ×2, Cow (R), Pig (FR), Spring Bunny Hood, Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×5, Rattlesnake (M) |
+| 16:30 | **Robloxiana_xxx2011**: Ezo Flying Squirrel ×7 | **aloeeveraxd**: Ezo Flying Squirrel (N) |
+| 16:30 | **lwxst4r**: Tuxedo Cat | **kylemkaa0**: Catte |
+| 16:30 | **lolololol_maxarooroo**: Cow (FR) ×2, Purple Butterfly (NFR) | **T0LMU**: Glacier Moth (MFR) |
+| 16:30 | **luusky29glow**: Parrot (FR), Tiny Wings, Pet Handler Pro Certificate | **mintyaltacount12**: Fairy Bat Dragon (MFR) |
+| 16:30 | **dumbbboy1234**: Cow (FR) | **Bismuth234**: Pet Handler Pro Certificate ×15 |
+| 16:30 | **79Angelz**: Frost Dragon (NFR) | **loserr_blxssoms**: Balloon Unicorn (FR) ×2, Goose (NFR), Strawberry Hatchlings ×2 |
+| 16:30 | **SharkuKy_Trades**: Cow (FR), Haetyphoon ×2 | **zzingzzing090221**: Goose (FR) |
+| 16:30 | **Tonkapalonka2209**: Ghost Chick (N) | **Lunaaa1691**: Ride-A-Pet Potion |
+| 16:30 | **LOS_GARZA1**: Alpaca (FR), Pink Cat Ear Headphones | **Sharifah_faeyzah234**: Hot Doggo (R) |
+| 16:30 | **Izzy_Elephant2012**: Harp Seal (MFR) | **addmymain62**: Ezo Flying Squirrel (MFR), Moon Rabbit (MFR) |
+| 16:30 | **Hungry_Sleppy**: Mini Pig (NFR), Chocolate Chip Bat Dragon (FR) | **activexchxrli**: Cabbit (NFR), Rainbow Maker |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
