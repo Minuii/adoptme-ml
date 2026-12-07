@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 22:46 UTC by the scrape workflow._
+_Updated 2026-12-07 22:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 22:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 85,435 | 2026-12-07T22:45 |
-| elve | 27 | 183,591 | 2026-12-07T22:46 |
+| amvgg | 27 | 85,753 | 2026-12-07T22:55 |
+| elve | 27 | 184,553 | 2026-12-07T22:55 |
 
-## AMVGG completed trades: 128,877 total
+## AMVGG completed trades: 128,909 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 5,166 |
+| 2026-12-07 | 5,198 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 22:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:45 | **Ruperto_1297**: Crystal Egg ×18 | **Dangermousefan0**: Ride-A-Pet Potion |
-| 22:45 | **yanuaoop1234**: Kitty Bat (N) | **Dangermousefan0**: Fly-A-Pet Potion |
-| 22:45 | **abscbngma123456**: Crystal Egg ×18 | **Dangermousefan0**: Ride-A-Pet Potion |
-| 22:45 | **iklerka7228**: Zombie Wolf | **getsdar**: Ride-A-Pet Potion |
-| 22:45 | **Gabri3lRock3tBuild3r**: Golden Ladybug (R) | **mariaanno4**: Peach Owl |
-| 22:45 | **pinponkgoku2**: Ghostly Cat (M), Fly-A-Pet Potion | **Rosy_Moon82Alt**: Ice Cream Cone Hat |
-| 22:45 | **elchris2008**: Dango Penguins (N), Catte (N), Velocirooster | **Solo_0792**: 2022 Birthday Party Horn |
-| 22:45 | **Dlemma78**: Frost Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Unicorn (NR), Strawberry Hatchlings (R) | **HeyMainAccGotDeleted**: Parrot (NFR) |
-| 22:45 | **dustup34**: Parrot (R) | **rose_eunchae2**: Strawberry Hatchlings ×12 |
-| 22:45 | **NotSweatyOnion**: Dragonfruit Fox ×3 | **ded_llliii228**: Fly-A-Pet Potion ×2 |
-| 22:45 | **Monicaj72833**: Angel Wings, 2022 Birthday Party Hat, Cow (R) ×3, Cow (FR) ×3, Elephant (R) | **M4RC0S_R0SSI6**: Parrot (FR), Goose (R), Goose (FR), Unicorn Horn, Crocodile |
-| 22:45 | **i_loveyouye**: Peppermint Penguin, Alley Cat (R), Fly-A-Pet Potion ×5 | **Torika_Chan15**: Chocolate Chip Bat Dragon (FR) |
-| 22:45 | **hulk432197**: Strawberry Hatchlings, Polar Bear (R), Ride-A-Pet Potion | **Ilove_meandme1239**: Kangaroo (FR) |
-| 22:45 | **xlexymariexx**: Alpaca (NFR) | **kjm_5741**: Fallow Deer (MFR), Unicorn Horn, Spring Bunny Hood |
-| 22:45 | **Chickengigi6**: Elephant (FR), Kangaroo (FR) | **Nosequeponermetq**: Cow (FR) |
+| 22:55 | **nishiinoyaaaa**: Jester Dragon, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Dango Penguins | **3FFEGREEG**: Strawberry Hatchlings |
+| 22:55 | **kocotha**: Goth Shoes | **kenzuhie**: Fly-A-Pet Potion ×2 |
+| 22:55 | **lgobysky**: Cow (FR) ×4, Cow (NFR), Elephant (FR), Goose, Pig (R) | **leblancc99**: Frost Dragon (FR) |
+| 22:55 | **dh67axzdsfgsw**: African Wild Dog (NFR), Cryptid (N), Alpaca (NFR) | **kaibodydump**: Cryptid (MFR) |
+| 22:55 | **serspect**: Flamingo | **jsjakakakakak64**: Dragonfruit Fox (NFR), Sheeeeep, Alley Cat (FR), Alley Cat (R) |
+| 22:55 | **AmberEatsChocolate**: Strawberry Hatchlings ×4 | **Poliehxo**: Arctic Reindeer (FR) |
+| 22:55 | **CuentaFake_84**: Mini Pig (F), Ride-A-Pet Potion | **kiff_shik**: Candicorn, Albino Monkey (FR), Tortuga de la Isla (R), Field Mouse (R) |
+| 22:55 | **guillemoran**: Giraffe (FR), Owl (FR) ×2, Kangaroo (FR) | **SpongyBobbyTheBest**: Bat Dragon (FR) |
+| 22:55 | **Maryyxflowerr**: Ride-A-Pet Potion | **dashay5585**: Vanilla Penguin |
+| 22:55 | **Maryyxflowerr**: Fly-A-Pet Potion ×6 | **KsuKsuVzlomali**: Ride-A-Pet Potion ×11 |
+| 22:55 | **melchipo**: Goose (FR) | **realuseris_sh191125**: Ring-Tailed Lemur (N), Bush Elephant (R), Fly-A-Pet Potion, Burger Boots |
+| 22:55 | **vanteluvstaee**: Golden Lettuce, Pet Handler Pro Certificate, Vol. 2 Pets Plus Sticker Pack | **MarOsoYTortuga**: Toyshop House |
+| 22:55 | **GlimmerRose27**: Ride-A-Pet Potion ×3 | **Meongoriginal**: S'mores Raccoon (N) |
+| 22:55 | **alhida040**: Count Slothula, General Sheepdog | **9Bunny6498**: Ezo Flying Squirrel (N) |
+| 22:55 | **djwestie**: Water Rabbit (MFR), Amami Rabbit (M), Ride-A-Pet Potion | **j3ll0k1tt13**: Rain Cloud Hat, Tiny Wings |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
