@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 13:01 UTC by the scrape workflow._
+_Updated 2026-12-07 13:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 13:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 64,219 | 2026-12-07T13:00 |
-| elve | 27 | 145,980 | 2026-12-07T13:01 |
+| amvgg | 27 | 64,583 | 2026-12-07T13:11 |
+| elve | 27 | 146,883 | 2026-12-07T13:10 |
 
-## AMVGG completed trades: 126,014 total
+## AMVGG completed trades: 126,050 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 2,303 |
+| 2026-12-07 | 2,339 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 13:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:00 | **Papitascongaseosa_xD**: Garden Egg, Moon Egg, Aztec Egg | **paldoalways34**: Ride-A-Pet Potion |
-| 13:00 | **tyuthkf**: Cupid Dragon (R) | **Xxxxashhhh**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 13:00 | **h1srelis1**: Tuxedo Cat | **savxxkknn**: Ride-A-Pet Potion |
-| 13:00 | **ghostlynautilus**: Candicorn | **irishka6677**: Catte (M) |
-| 13:00 | **theseller63**: Owl (MFR), Owl (FR) | **002ENVY**: Strawberry Hatchlings (MFR), Frost Dragon (FR), Balloon Unicorn (R), Balloon Unicorn (FR), African Wild Dog (FR), Haetae (FR), Giant Panda (FR), Arctic Reindeer (NFR), Blazing Lion (FR), Werewolf (NFR), Irish Water Spaniel (MFR), Tilcayo |
-| 13:00 | **Lorenlsalone**: Sea Slug (MFR) | **Angelbatista_me2**: African Wild Dog (FR) |
-| 13:00 | **usrnessa**: Giant Panda (FR), Sugar Glider | **tw1nkle3788**: African Wild Dog (FR) |
-| 13:00 | **superstarleanne**: Cabbit (MFR), Siamese Cat (MFR) | **Arcyyicyy**: Alpaca (MFR), Rainbow Maker |
-| 13:00 | **hrxvye**: High Heel Stroller, Catapult Stroller, Crate Stroller | **pypsi_345**: Chihuahua |
-| 13:00 | **hanb3ki**: Mini Pig (N), Queen Bee (MFR), Tilcayo (R), Arctic Reindeer (FR), King Bee (MFR), Border Collie ×2, Nebula Snake (MFR), Slimingo (MR), Dirty Ducky (M), Chameleon (NR) | **theseller63**: Frost Dragon (FR) |
-| 13:00 | **DottysAltx**: Giant Anteater (MFR), Chocolate Dutch Guinea Pig (MFR), Ride-A-Pet Potion | **Lemonadesweer1**: Werewolf (MFR) |
-| 13:00 | **fluxadm**: Astronaut Gorilla (MFR), Sushi Penguin (N), Fly-A-Pet Potion | **Lemonadesweer1**: Cow (FR) |
-| 13:00 | **EmiliaLuciaMaus**: Chocolate Dutch Guinea Pig (N), Ezo Flying Squirrel (M) | **Avriannao7**: Cake Friend (MFR) |
-| 13:00 | **kivechx**: Diamond Dragon, Chihuahua, Dire Wolf (R), Pupcicle | **Dhurka_3541**: Ride-A-Pet Potion |
-| 13:00 | **NutsLovee**: Buttoned Ushanka | **130898owo**: Santa's Bow |
+| 13:11 | **n0thingthatsall**: Shark Puppy (FR), Arctic Fox (R), Copycat (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **flower_1851**: Cow (FR) |
+| 13:11 | **HRIIIS616**: Water Rabbit (N) | **catgirlhaha19**: Ride-A-Pet Potion ×3 |
+| 13:11 | **xk1roxx**: Tiny Wings | **Dinkarrt**: Fly-A-Pet Potion ×5 |
+| 13:11 | **tico0100**: Chihuahua ×18 | **Nikolka5290**: Dango Penguins |
+| 13:11 | **C4COC1T3ALT**: Parrot (NFR), Evil Unicorn (FR), Hedgehog, Toaster Hat | **Penny_isa2**: Owl (NFR) |
+| 13:11 | **GoldenRiftBlade22**: Gaelic Fae (MFR), Moon Rabbit (MFR), Blue Ringed Octopus (MFR), Chocolate Dutch Guinea Pig (MFR), Malaysian Tapir (MFR) | **O71Mythical**: Munchkin Cat (MFR), Great Pyrenees (MFR) |
+| 13:11 | **miley_robloxgod**: Cabbit (FR) ×3 | **0x_lunaaa980**: Cabbit (NFR), Goat |
+| 13:11 | **Yourgrandadpullsfr**: Candy Hare (N), S'mores Raccoon (R) | **lunalovebug70**: Candy Hare (NFR) |
+| 13:11 | **catcarved**: Christmas Pudding Pup (NFR) | **AzamatR11**: Strawberry Hatchlings, Fly-A-Pet Potion ×2 |
+| 13:11 | **elproXD_7v7**: Pain au Chat ×9 | **zqwuhl**: Fly-A-Pet Potion |
+| 13:11 | **seb_ihhh**: Ride-A-Pet Potion ×6 | **lipton_000140**: Frost Fury (FR) |
+| 13:11 | **AcuteRasberry**: Admin Abuse Box ×3 | **EllieeMayy13**: Crystal Egg ×2 |
+| 13:11 | **AMINO4KA7U**: Fly-A-Pet Potion | **Roble_2023**: Candy Hare (R) |
+| 13:11 | **scyo_lysc**: Chihuahua | **YTKA_StrayKids**: Ezo Flying Squirrel |
+| 13:06 | **feliandfio**: Ezo Flying Squirrel ×17 | **addmymain62**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
