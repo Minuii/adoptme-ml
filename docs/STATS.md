@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 08:41 UTC by the scrape workflow._
+_Updated 2026-12-07 08:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 08:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 55,487 | 2026-12-07T08:41 |
-| elve | 27 | 130,659 | 2026-12-07T08:40 |
+| amvgg | 27 | 55,633 | 2026-12-07T08:45 |
+| elve | 27 | 130,727 | 2026-12-07T08:46 |
 
-## AMVGG completed trades: 125,185 total
+## AMVGG completed trades: 125,192 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 1,474 |
+| 2026-12-07 | 1,481 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,6 +39,13 @@ _Updated 2026-12-07 08:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:45 | **Caxapok_02453**: Kangaroo (FR) | **polina_2288766**: Shark Puppy (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 |
+| 08:45 | **lkmsdfw**: Cryptid (NFR), Arctic Fox (R) | **funbunicake**: Balloon Unicorn (FR), Cow (FR), Candicorn ×3 |
+| 08:45 | **rivefran26**: Strawberry Hatchlings | **1vkx3**: Flash Weasel ×4 |
+| 08:45 | **sherifffries3**: Arctic Fox (FR) | **xJI_CHx**: Sea Slug (FR) |
+| 08:45 | **candypuffball**: Alpaca (NFR), Fly-A-Pet Potion ×2 | **TomatoKetchup1999**: Honey Badger (MFR), Border Collie (FR), Fallow Deer (R) |
+| 08:45 | **liwoletta**: Sugar Glider (FR), Unicorn Horn, Copycat (R) | **coolguy192459**: Strawberry Hatchlings (NFR) |
+| 08:45 | **Gillit_ariii**: Dragonfruit Fox, Pain au Chat | **cherxcxlb**: Glormy Hound (R) |
 | 08:41 | **pacetes41**: Copycat | **pinkb6ws**: Christmas Pudding Pup |
 | 08:41 | **jam0khurt**: Fly-A-Pet Potion, Ride-A-Pet Potion ×8 | **darincha1595**: Munchkin Cat (R) |
 | 08:41 | **0mimiberry**: Ride-A-Pet Potion | **xiparo**: Ezo Flying Squirrel ×6 |
@@ -47,13 +54,6 @@ _Updated 2026-12-07 08:41 UTC by the scrape workflow._
 | 08:41 | **Moon_lxght94**: Caramelgeist ×4, Ant (N) | **Damian_XdinaryHeroes**: Christmas Pudding House |
 | 08:41 | **Lem0n_org**: Ride-A-Pet Potion ×5 | **Mm2_aha74**: Copycat |
 | 08:41 | **bigstar19901**: Ezo Flying Squirrel ×7 | **jauzyp**: Ride-A-Pet Potion |
-| 08:41 | **002Jayy**: Diamond Butterfly, Jellyfish (R), Kangaroo (FR) | **shhakirraaaa**: Cow (NFR) |
-| 08:41 | **matcha4ever67**: Owl (FR) | **Itsyagirlmia68**: African Wild Dog, 2022 Birthday Cake, Cow (FR) |
-| 08:41 | **xXVan1lopaXx**: Unicorn, Hovertible | **carlou245**: Pirate Ship House |
-| 08:41 | **Milashka_sasha9**: Border Collie (R), Fly-A-Pet Potion, Butter Knife | **safeinthebuble**: Candicorn (R) |
-| 08:41 | **Babielily1**: 2022 Birthday Cake, Fly-A-Pet Potion, Ride-A-Pet Potion | **Th3y1uv_vanessa**: Mermicorn (FR) |
-| 08:41 | **wskdaks**: Jester Dragon (R), Matcha Cat (R), Shark Puppy (R), Ride-A-Pet Potion | **elcob65**: Ezo Flying Squirrel (M) ×3, Fly-A-Pet Potion |
-| 08:41 | **KsuKsuVzlomali**: Field Mouse (R), Squid | **haggynionn**: Ride-A-Pet Potion ×5 |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
