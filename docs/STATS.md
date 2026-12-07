@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 01:11 UTC by the scrape workflow._
+_Updated 2026-12-07 01:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 01:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 39,489 | 2026-12-07T01:11 |
-| elve | 27 | 103,047 | 2026-12-07T01:10 |
+| amvgg | 27 | 39,661 | 2026-12-07T01:15 |
+| elve | 27 | 103,067 | 2026-12-07T01:15 |
 
-## AMVGG completed trades: 123,953 total
+## AMVGG completed trades: 123,972 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 242 |
+| 2026-12-07 | 261 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 01:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:11 | **add1wxDDD**: Strawberry Hatchlings, Matcha Cat | **BaconxPoorll**: Kangaroo (FR) |
-| 01:11 | **TMDung20**: Ride-A-Pet Potion ×10 | **Mochi_isthebestdogo**: Strawberry Hatchlings |
-| 01:11 | **Theoneandonly_Oscar1**: Solaris, Pretty Pony, Fly-A-Pet Potion, Ride-A-Pet Potion, Rose Dragon (R), Apple Owl, Koi Carp, Choco Penguin, Little Lamb (N), Nebula Snake (N), Admin Vision Glasses | **otiV43**: Strawberry Hatchlings |
-| 01:11 | **Bufordtea**: Christmas Pudding House | **Ashtonlollol1234**: Crystal Egg ×12 |
-| 01:11 | **XzNovaLoDragonOzX53**: Fly-A-Pet Potion ×2, Alicorn (R) | **uak_o**: Ghost (N), Prism Snake (N), Garden Snake (N), Basilisk (N), Sea Skeleton Panda (N), Rat (NR) |
-| 01:11 | **i_jured**: Strawberry Hatchlings (MFR) | **4evxer**: Irish Water Spaniel (MFR) |
-| 01:11 | **candychocolatier**: Ezo Flying Squirrel (MFR) ×3 | **NotSweatyOnion**: Strawberry Hatchlings |
-| 01:11 | **Shadx_1553**: Orchid Butterfly (NFR), Owl (FR), Fly-A-Pet Potion ×2, 2022 Birthday Party Horn | **1mpactOO**: Shadow Dragon (FR) |
-| 01:11 | **UrLove_Brynne**: Ram (MFR), Pain au Chat (MFR), Ocelot (M), Ride-A-Pet Potion ×4, Chihuahua (N), 2021 Uplift Butterfly (N), Goldhorn (R), Scarecrow Cat (N) | **myaemi83**: Strawberry Shortcake Bat Dragon (FR) |
-| 01:11 | **Jacksan_14**: Christmas Pudding Pup, Cattuccino (M), Ice Cream Cone Hat | **syforion**: Strawberry Hatchlings |
-| 01:11 | **Lqvari**: Diamond Griffin ×10 | **katerina_ishchak**: Ride-A-Pet Potion |
-| 01:11 | **Angelbatista_me2**: African Wild Dog (FR), Capybara (MFR) | **1lydanielcaesar**: Balloon Unicorn (FR) |
-| 01:11 | **1lydanielcaesar**: Capybara (MFR), Elephant, Shrew (FR), Ride-A-Pet Potion | **crazystupidlove78**: Cow (FR), Tiny Wings |
-| 01:11 | **mellyhosten042782**: Peppermint Penguin (MFR), Unicorn Horn, Glormy Hound (MR), Spring Bunny Hood | **Tates1ush**: Border Collie (MFR), Balloon Unicorn (FR), Corn Doggo (MFR), Alley Cat (MFR) |
-| 01:11 | **TrvstedEmX**: Ezo Flying Squirrel ×10 | **RobloxMea2009**: Fly-A-Pet Potion |
+| 01:15 | **Cinzsins**: Vampire Dragon (MFR) | **RN_26**: Arctic Dusk Dragon (MFR), Turtle (FR), Unicorn (MFR), Pig (R), Matcha Cat (R), Ride-A-Pet Potion |
+| 01:15 | **yfr234s**: Fly-A-Pet Potion ×3, Pet Handler Pro Certificate, Ride-A-Pet Potion ×3 | **raeshiia**: Pig (FR) |
+| 01:15 | **mynameisvenese**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion | **ggjshw2**: Elephant (FR) |
+| 01:15 | **Shzxvr**: Unicorn ×10 | **Unicorncupcake_4life**: Strawberry Hatchlings |
+| 01:15 | **Cutesyelli0**: Sugar Glider (FR), Mini Pig (FR), 2022 Birthday Party Horn | **iloveadoptm547**: Meerkat (MFR) |
+| 01:15 | **EM4N1I**: Candicorn (MFR), Lion Cub (MFR), Copycat (MFR), Snowball Pet (MFR), Dragonfruit Fox (MFR) | **Islaxluca**: Mini Pig (MFR) |
+| 01:15 | **drj8kC816**: Jellyfish (MFR), Owlbear (MFR), Dango Penguins (MFR), Strawberry Hatchlings | **jayleigh_bugg**: Frost Dragon (FR) |
+| 01:15 | **curomi3413**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 | **fifi_kikie**: Strawberry Hatchlings |
+| 01:15 | **NummieNummiegirl**: Strawberry Hatchlings, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **A1d3n_L1ve**: Pig (NFR) |
+| 01:15 | **lavamanos88**: Pain au Chat (N) | **Jimmyfish350**: Ride-A-Pet Potion |
+| 01:15 | **awita_92729**: Christmas Pudding Pup (N) | **mm2onlytrading**: Strawberry Hatchlings, Pet Handler Pro Certificate |
+| 01:15 | **xilawn2023**: Fly-A-Pet Potion, Ride-A-Pet Potion | **love_eelleenn**: Dragonfly (NR), Chick (FR), Mushroom Friend (R), Pandaguin Glooptodog ×3 |
+| 01:15 | **CloudAMs**: Ezo Flying Squirrel ×18 | **wrawixx**: Ride-A-Pet Potion ×2 |
+| 01:15 | **Jinxz0222**: Christmas Pudding Pup (R) | **OMGITSMACKENZIE6**: Spring Bunny Hood |
+| 01:15 | **cristopher17165**: Ezo Flying Squirrel (M) ×2 | **MHE_HUEVO1**: Strawberry Hatchlings |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
