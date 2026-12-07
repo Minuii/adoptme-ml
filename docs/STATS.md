@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 01:46 UTC by the scrape workflow._
+_Updated 2026-12-07 01:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 01:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 40,894 | 2026-12-07T01:45 |
-| elve | 27 | 105,096 | 2026-12-07T01:46 |
+| amvgg | 27 | 41,245 | 2026-12-07T01:55 |
+| elve | 27 | 106,064 | 2026-12-07T01:55 |
 
-## AMVGG completed trades: 124,062 total
+## AMVGG completed trades: 124,066 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 351 |
+| 2026-12-07 | 355 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,6 +39,10 @@ _Updated 2026-12-07 01:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:55 | **Solo_0792**: Toasty Red Panda ×4, Cake Friend | **Aslie_17**: Toasty Red Panda (N) |
+| 01:55 | **cosa_azul**: Ride-A-Pet Potion ×16, Spring Bunny Nose, Golden Bone | **sweettsundae**: Scarebear (MFR) |
+| 01:55 | **Sprinxgle1**: Dalmatian (FR) | **dkkdddydddu**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings (FR) |
+| 01:55 | **Paulo_killer2351k**: Crystal Egg ×18 | **badmannblonde**: Ride-A-Pet Potion |
 | 01:45 | **Maryha0243**: Turtle (FR), Ride-A-Pet Potion ×11 | **luis_juega5**: Kangaroo (NFR) |
 | 01:45 | **Catracha82828291**: Drake (NR), Unicorn ×2 | **Nik6329c**: Ezo Flying Squirrel (M) |
 | 01:45 | **xKiki_bearx**: Ezo Flying Squirrel (M) ×2 | **Angelllbee098**: Strawberry Hatchlings |
@@ -50,10 +54,6 @@ _Updated 2026-12-07 01:46 UTC by the scrape workflow._
 | 01:45 | **jeklooni**: Parrot (MFR) | **disapp6ar**: Haetyphoon (M) ×14 |
 | 01:45 | **otiV43**: Fly-A-Pet Potion, Ride-A-Pet Potion, Koi Carp, Retired Egg ×3 | **gdyfczvxx**: Velocirooster |
 | 01:45 | **preppygurl_787**: Strawberry Hatchlings, Husky (NFR) | **HeartsForEli_1406**: Unicorn Horn |
-| 01:45 | **babyseal_x84asdOwO**: Scarebear (NFR) | **CukiekawaiiYT**: Ezo Flying Squirrel (NFR) |
-| 01:45 | **Valopraa**: Candicorn | **Arespress**: Fly-A-Pet Potion ×10 |
-| 01:45 | **Hikonik**: Blue Ringed Octopus (MFR), Red Squirrel (MFR), Ride-A-Pet Potion | **Kinl3ann**: Fairy Bat Dragon (FR) |
-| 01:45 | **tutia142582**: Japanese Snow Fairy (MR) | **hkjdgkvjvjcgs**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
