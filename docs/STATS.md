@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 05:25 UTC by the scrape workflow._
+_Updated 2026-12-07 05:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 05:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 48,739 | 2026-12-07T05:25 |
-| elve | 27 | 119,040 | 2026-12-07T05:25 |
+| amvgg | 27 | 48,911 | 2026-12-07T05:30 |
+| elve | 27 | 119,123 | 2026-12-07T05:31 |
 
-## AMVGG completed trades: 124,700 total
+## AMVGG completed trades: 124,721 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 989 |
+| 2026-12-07 | 1,010 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 05:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:20 | **Lost_Wizarddd**: Fairy Bat Dragon (NFR) | **henrydanger667272**: Strawberry Hatchlings (NFR) |
-| 05:20 | **mariaanno4**: Unicorn (MFR) | **bless77777**: Chihuahua (M), Cattuccino (M), Panda (NFR), Apple Owl ×2, Koala, Chocolate Dutch Guinea Pig, Penguin |
-| 05:20 | **uhlinn**: Border Collie (FR), Fly-A-Pet Potion | **TheXpepparoni**: Elephant (FR) |
-| 05:20 | **Shadow177755**: Fly-A-Pet Potion ×2 | **reysabrita**: Jester Dragon |
-| 05:20 | **evxniicsvv**: Zombie Buffalo (MFR) | **sebastiancinju**: Haetyphoon (MFR) |
-| 05:20 | **najla777777**: 2022 Birthday Party Hat | **Arcyyicyy**: Copycat (NFR) |
-| 05:20 | **Xx_Alex1046**: Pupcicle (MFR) | **cristopher17165**: Ezo Flying Squirrel (M), Fly-A-Pet Potion |
-| 05:20 | **13lego_city**: Undead Jousting Horse (FR) ×2, Undead Jousting Horse (R), Shark Puppy, Ride-A-Pet Potion ×7 | **ammadOwO2**: Cryptid (FR) |
-| 05:20 | **iiNaomi_YTBR**: Munchkin Cat (FR), Dire Wolf (MR), Admin Abuse Egg | **Sawyer4LifeJaxon**: Ride-A-Pet Potion, Border Collie |
-| 05:20 | **rip_marco12309**: Frost Dragon (FR), 2022 Birthday Party Horn, Christmas Pudding Pup, Husky, Count Slothula (N) | **13lego_city**: Arctic Reindeer (MFR) |
-| 05:20 | **xzvurw**: Stray Cat Dragon (M) | **cirocrack2020**: Dango Penguins |
-| 05:20 | **Itz_Fluttershy12345**: Frost Phoenix | **Xxxxashhhh**: Fly-A-Pet Potion |
-| 05:20 | **is_Hector**: Halloween White Ghost Dragon (FR), Brown Bear (R), Dragonfruit Fox, Cow Calf (N) ×2, Ride-A-Pet Potion ×5, Latte Kitsune, Spring Bunny Nose | **rip_kauaX99**: Turtle (R) |
-| 05:20 | **bolzani001111**: Haetyphoon ×3 | **rip_kauaX99**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×3 |
-| 05:20 | **Kuboyasu_saiki**: Unicorn, Shih Tzu (M) | **rip_kauaX99**: Fly-A-Pet Potion |
+| 05:30 | **uehkkgfcg**: Cryptid (FR), Cow (FR), Werewolf (R), Pancake Stack, Fly-A-Pet Potion | **xyudrocher666**: Balloon Unicorn (FR) |
+| 05:30 | **MaxxieThePuppy**: Unicorn (MFR), Ice Moth Dragon (MFR), Goat (FR) | **jotiixh**: Cupid Dragon (NFR) |
+| 05:30 | **DENVERYOURSS**: Arctic Reindeer (FR), Turtle (NFR) | **mvqiie**: Strawberry Shortcake Bat Dragon (NFR) |
+| 05:30 | **revzaos**: Crow (FR), Cow (FR) | **NummieNummiegirl**: Balloon Unicorn (FR), Toaster Hat |
+| 05:30 | **realmarkayy**: Cow | **Z1NCHES**: Angel Wings |
+| 05:30 | **gold08108**: Fossa (MFR), Cake Friend (NFR) | **darina_2011m**: Fly-A-Pet Potion ×3 |
+| 05:30 | **Roble_2023**: Strawberry Hatchlings (R), Jester Dragon, Ice Cream Cone Hat | **reysabrita**: Jekyll Hydra (R) |
+| 05:30 | **cutiepieloly12**: Puptune, Penguin | **Xval_68**: Unfortunate Eyelashes |
+| 05:30 | **stellepretty**: Ezo Flying Squirrel (N) ×3 | **zxry_f0**: Fly-A-Pet Potion |
+| 05:30 | **s_coki**: Strawberry Shortcake Bat Dragon (FR), Strawberry Shortcake Bat Dragon (R), Chocolate Chip Bat Dragon (FR) ×2, Fairy Bat Dragon (R) | **UpscaleBar**: Owl (FR) |
+| 05:30 | **sweetie_pi48**: Panda (FR) | **zxry_f0**: Peach Owl, Squid |
+| 05:30 | **Magic_1234nya**: Purrowl ×10 | **NaFerNey_01**: Ride-A-Pet Potion |
+| 05:30 | **serspect**: Alpaca (NFR), Arctic Fox (NFR), Glacier Kitsune, Honey Badger ×2 | **maybenanaosaki**: Groundhog (MFR), Christmas Pudding Pup (MFR) |
+| 05:30 | **MEGAWARRIOR254**: Chocolate Chip Bat Dragon (FR), Seahorse (MFR), Ranger Beaver (N) | **Hikonik**: Phoenix (MFR), Sushi Penguin (MFR) |
+| 05:30 | **rvlixrisa**: Arctic Fox | **Xxxxashhhh**: Pet Handler Pro Certificate ×4 |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
