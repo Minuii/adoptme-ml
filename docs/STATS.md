@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 23:01 UTC by the scrape workflow._
+_Updated 2026-12-07 23:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 23:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 85,959 | 2026-12-07T23:00 |
-| elve | 27 | 184,631 | 2026-12-07T23:01 |
+| amvgg | 27 | 86,299 | 2026-12-07T23:11 |
+| elve | 27 | 185,621 | 2026-12-07T23:10 |
 
-## AMVGG completed trades: 128,909 total
+## AMVGG completed trades: 128,938 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 5,198 |
+| 2026-12-07 | 5,227 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 23:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:55 | **nishiinoyaaaa**: Jester Dragon, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Dango Penguins | **3FFEGREEG**: Strawberry Hatchlings |
-| 22:55 | **kocotha**: Goth Shoes | **kenzuhie**: Fly-A-Pet Potion ×2 |
-| 22:55 | **lgobysky**: Cow (FR) ×4, Cow (NFR), Elephant (FR), Goose, Pig (R) | **leblancc99**: Frost Dragon (FR) |
-| 22:55 | **dh67axzdsfgsw**: African Wild Dog (NFR), Cryptid (N), Alpaca (NFR) | **kaibodydump**: Cryptid (MFR) |
-| 22:55 | **serspect**: Flamingo | **jsjakakakakak64**: Dragonfruit Fox (NFR), Sheeeeep, Alley Cat (FR), Alley Cat (R) |
-| 22:55 | **AmberEatsChocolate**: Strawberry Hatchlings ×4 | **Poliehxo**: Arctic Reindeer (FR) |
-| 22:55 | **CuentaFake_84**: Mini Pig (F), Ride-A-Pet Potion | **kiff_shik**: Candicorn, Albino Monkey (FR), Tortuga de la Isla (R), Field Mouse (R) |
-| 22:55 | **guillemoran**: Giraffe (FR), Owl (FR) ×2, Kangaroo (FR) | **SpongyBobbyTheBest**: Bat Dragon (FR) |
-| 22:55 | **Maryyxflowerr**: Ride-A-Pet Potion | **dashay5585**: Vanilla Penguin |
-| 22:55 | **Maryyxflowerr**: Fly-A-Pet Potion ×6 | **KsuKsuVzlomali**: Ride-A-Pet Potion ×11 |
-| 22:55 | **melchipo**: Goose (FR) | **realuseris_sh191125**: Ring-Tailed Lemur (N), Bush Elephant (R), Fly-A-Pet Potion, Burger Boots |
-| 22:55 | **vanteluvstaee**: Golden Lettuce, Pet Handler Pro Certificate, Vol. 2 Pets Plus Sticker Pack | **MarOsoYTortuga**: Toyshop House |
-| 22:55 | **GlimmerRose27**: Ride-A-Pet Potion ×3 | **Meongoriginal**: S'mores Raccoon (N) |
-| 22:55 | **alhida040**: Count Slothula, General Sheepdog | **9Bunny6498**: Ezo Flying Squirrel (N) |
-| 22:55 | **djwestie**: Water Rabbit (MFR), Amami Rabbit (M), Ride-A-Pet Potion | **j3ll0k1tt13**: Rain Cloud Hat, Tiny Wings |
+| 23:11 | **Shebby7771**: Ezo Flying Squirrel ×4, Paint Sealer ×4 | **hello_oliya**: Ezo Flying Squirrel (N) |
+| 23:11 | **Janzirra**: Evil Unicorn (FR) ×2, Turtle (NFR), Fairy Bat Dragon (R), Werewolf (FR) | **IamCool123Andunot**: Frost Dragon |
+| 23:11 | **NNansnsmsjcndn**: Rain Cloud Hat, Unicorn Horn | **yuyu_tik**: Goose |
+| 23:11 | **fatnekoi**: Strawberry Tortle | **Sleepaaholic**: Strawberry Hatchlings |
+| 23:11 | **tradingg_account**: Candicorn (MFR), Candicorn (NFR) ×2, Strawberry Tortle, Munchkin Cat (R) | **ItssimpliAva_YTalt9**: Strawberry Tortle (MFR) |
+| 23:11 | **chapa4ka579**: Fly-A-Pet Potion ×5 | **puchainela77**: Dango Penguins ×7 |
+| 23:11 | **moop1234321**: Werewolf (NFR) | **lalzvs**: Strawberry Shortcake Bat Dragon (FR) |
+| 23:11 | **cutepandafluffye**: Meerkat (MFR), Werewolf (NFR), Aestus (MFR) | **Angelbatista_me2**: Balloon Unicorn (FR) |
+| 23:11 | **Segzee_Bij**: Cryptid (FR), Cryptid (R) | **Bigmamayoyo6**: Strawberry Tortle (MR) |
+| 23:11 | **baby_brooke2007ban**: Dragonfruit Fox (N) ×2, Dragonfruit Fox, Dango Penguins (N), Dango Penguins ×6, Ride-A-Pet Potion ×3 | **Ghxstlyr1n**: Dragonfruit Fox (M) |
+| 23:11 | **SadiSadie3**: Evil Unicorn (FR), Strawberry Hatchlings, Fly-A-Pet Potion | **Kenneth2_5o**: Cryptid (FR) |
+| 23:06 | **VictoriaJYG**: Candy Hare | **Lunacom_70**: Fly-A-Pet Potion |
+| 23:06 | **129x956**: Copycat (MFR) | **NotSerpentine**: Field Mouse (MFR) |
+| 23:06 | **Gnkhfcd**: Kiwi Kiwi ×18 | **batton0955**: Ride-A-Pet Potion ×9 |
+| 23:06 | **add1wxDDD**: Strawberry Hatchlings ×3 | **holasoylucas3002**: Chocolate Chip Bat Dragon (FR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
