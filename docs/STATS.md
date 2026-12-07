@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 16:41 UTC by the scrape workflow._
+_Updated 2026-12-07 16:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 16:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 72,279 | 2026-12-07T16:40 |
-| elve | 27 | 160,963 | 2026-12-07T16:40 |
+| amvgg | 27 | 72,449 | 2026-12-07T16:45 |
+| elve | 27 | 161,053 | 2026-12-07T16:46 |
 
-## AMVGG completed trades: 127,148 total
+## AMVGG completed trades: 127,162 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 3,437 |
+| 2026-12-07 | 3,451 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 16:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 16:45 | **elkadev499499**: Crystal Egg ×18 | **UltimateLionMantis**: Ride-A-Pet Potion |
+| 16:45 | **SANANELANISMIMDEN_LA**: Frost Dragon (FR) ×2 | **Athvik_T**: Crow (NFR), Owl (FR) |
+| 16:45 | **gggpppgggppp1**: Headless Horse, Mrs. Whiskerpips ×2 | **Noyniya**: Ride-A-Pet Potion |
+| 16:45 | **CloudAMs**: Crystal Egg ×18 | **clarisse_tubeuse**: Ride-A-Pet Potion |
+| 16:45 | **blackaquamarine**: Turtle (FR), Grim Dragon (FR), Pupcake (MFR) | **Aodpwsnwo**: Strawberry Shortcake Bat Dragon (FR) |
+| 16:45 | **Aodpwsnwo**: Frostbite Bear (R), Ballet Swan, Red Dutch Guinea Pig, Ride-A-Pet Potion | **ellah_foxy**: Owlbear (NR) |
+| 16:45 | **quietlyangel**: Goat (MFR) ×2, Copycat (MFR) ×2, Hare (MFR) ×2, Polar Bear (MFR), Moose Calf (MFR), Golden Chow-Chow (MFR), Gaelic Fae (MFR), Swan (MFR) ×2, Cherry-On-Top, 2022 Birthday Cake, Dango Penguins (NR) | **IIIIIIIIIIIIllIlllll**: Bat Dragon (FR) |
+| 16:45 | **iiLxy_MoonStxr**: Blazing Lion (FR) | **3mm1_Cat**: Cryptid (FR) |
+| 16:45 | **optibulbulprides**: Kangaroo (FR), Ride-A-Pet Potion | **Alessandro_00019**: Frost Unicorn (FR), Pain au Chat (MR) |
+| 16:45 | **Zzz_64671**: Admin Abuse Egg ×3 | **hollycashy123**: Ezo Flying Squirrel |
+| 16:45 | **elliegrindingxx**: Owl (FR), Turtle (FR), Strawberry Shortcake Bat Dragon (FR), Turtle (R), Kangaroo (FR), Candicorn (R), Lion (FR), Blue Dog (R), Peppermint Penguin (NFR) | **GrumpDummy**: Frost Dragon (NFR) |
+| 16:45 | **tacomischief**: Cryptid, Ride-A-Pet Potion, Gingerbread Mouse (N) | **mk1qez**: Cryptid (FR) |
+| 16:45 | **CelesteGalax679**: Ride-A-Pet Potion ×3 | **Hoshikaq**: Hare |
+| 16:45 | **pusheen_gatitoo**: Moonbeam Peacock (FR), Flash Weasel, Lamb (R) | **weshle008**: Strawberry Hatchlings (FR) |
 | 16:40 | **sanihka42**: Ride-A-Pet Potion | **rilmyyin**: Crystal Egg ×18 |
-| 16:40 | **BlueZee76370**: Fly-A-Pet Potion ×5 | **MashaPlayTimes**: Munchkin Cat |
-| 16:40 | **beaaarr2**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5, Rock Pigeon | **Baby87902**: Tree Kangaroo (NFR) |
-| 16:40 | **FruitcakeSEALS**: African Wild Dog (FR) ×2, Cryptid (FR) | **galaxy_moonster**: Lion Cub (MFR), 2022 Birthday Cake, Unicorn Horn, Peppermint Penguin (NFR), Chocolate Dutch Guinea Pig (MFR), Cherry-On-Top, Rain Cloud Hat, 2022 Birthday Confetti Cannon, Toaster Hat, Chocolate Chow-Chow (MFR), Crocodile, Happy Duckling (MFR), Propeller Hat, Spring Bunny Nose, Strawberry Hat, 2022 Birthday 5 Badge, Fly-A-Pet Potion ×2 |
-| 16:40 | **N0T_ASQ1T**: Peppermint Penguin (NFR), Mini Pig (FR), Gecko (MR) | **lina200r**: Parrot (FR) |
-| 16:40 | **osunz0**: Werewolf (NFR), Unicorn Horn, Halloween White Ghost Dragon (NFR) | **Kyrae_onatirade**: Sugar Glider (NFR) |
-| 16:40 | **yxueeq**: Strawberry Shortcake Bat Dragon (FR) | **UoUwhat**:  |
-| 16:40 | **GabrielHeYuxuan769**: Ezo Flying Squirrel ×12 | **Liverpool_Rules2009**: Ride-A-Pet Potion |
-| 16:40 | **gggpppgggppp1**: Thunderfisher (M) | **Robert_mila**: Ride-A-Pet Potion |
-| 16:40 | **gggpppgggppp1**: Ezo Flying Squirrel ×6, Count Slothula | **A_A3193**: Ride-A-Pet Potion |
-| 16:40 | **baconboykindly**: Pandaguin Glooptodog (M), Robot (MR) | **vaerinka**: Axolotl (FR) |
-| 16:40 | **7ha0x**: Pain au Chat (M) | **chickirizz**: Ezo Flying Squirrel (M) |
-| 16:40 | **ushnaia**: Mini Pig (R), Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **benju_16**: Strawberry Shortcake Bat Dragon (FR) |
-| 16:40 | **feliandfio**: Ezo Flying Squirrel ×12 | **valentinaemmz**: Ride-A-Pet Potion |
-| 16:40 | **XiaoFaye1433**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **Bamboleylo2026**: Candy Hare (NR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
