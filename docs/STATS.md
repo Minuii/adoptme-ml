@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 04:55 UTC by the scrape workflow._
+_Updated 2026-12-07 05:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 04:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 47,688 | 2026-12-07T04:55 |
-| elve | 27 | 117,334 | 2026-12-07T04:55 |
+| amvgg | 27 | 47,849 | 2026-12-07T05:00 |
+| elve | 27 | 117,395 | 2026-12-07T05:01 |
 
-## AMVGG completed trades: 124,624 total
+## AMVGG completed trades: 124,638 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 913 |
+| 2026-12-07 | 927 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 04:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:00 | **skyeeeeeeeee_999**: Ezo Flying Squirrel (N) | **gamerAlLiSOn1**: Ride-A-Pet Potion |
+| 05:00 | **DrendyRobLox**: Stray Cat Dragon ×16, Crystal Egg ×2 | **kittiecandisoph**: Ride-A-Pet Potion ×2 |
+| 05:00 | **aqorawoof**: Dalmatian (FR), Turkey (MFR), Goose, Jester Dragon (NFR), Kangaroo (MFR) | **JasperCJ161**: Winged Tiger (MFR), Golden Chow-Chow (MFR) |
+| 05:00 | **san_b116**: Balloon Unicorn (FR), Cabbit (FR), Alpaca, Siamese Cat, Ice Cream Cone Hat, Copycat | **kjjwwws**: Frost Dragon (FR) |
+| 05:00 | **8475058**: White Sand Dollar (MFR) | **maybenanaosaki**: Binturong (MR), Haetyphoon, Spring Bunny Nose |
+| 05:00 | **is_Hector**: Fly-A-Pet Potion, Gemstone Egg | **musiicals**: Latte Kitsune |
+| 05:00 | **qirwsxx**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion | **ii_xuytr**: Christmas Pudding Pup (R) |
+| 05:00 | **moneysobig67676**: Ezo Flying Squirrel (M) | **l0rsn**: Ride-A-Pet Potion ×3 |
+| 05:00 | **giyuutomioka1958**: Lion (R), Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **jeIIyouus**: Kangaroo (R) |
+| 05:00 | **obvits_asianaa**: White Chef Hat, Eaten Donut | **addy_cat100**: Raccoon (R) |
+| 05:00 | **Whitemen5323**: Zombie Wolf (MFR) | **kaylamicmi**: Turtle (FR) |
+| 05:00 | **MarsiuuDP3**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×7 | **antilucqa**: Strawberry Hatchlings |
+| 05:00 | **TwelpREAL**: Goat (MFR), Kangaroo (FR), Giant Anteater (R) | **SU4PY_1**: Giant Anteater (MFR) |
+| 05:00 | **XxwizzizxX**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Pain au Chat ×4 | **youwannagomeblad**: Giant Anteater |
 | 04:55 | **Haipookie26**: Frog (R), Dango Penguins | **Jkuroma**: Ride-A-Pet Potion ×2 |
-| 04:55 | **xDxvil777**: Ride-A-Pet Potion ×3 | **idktobehonestkj**: Ezo Flying Squirrel (N) ×4 |
-| 04:55 | **xDxvil777**: Ride-A-Pet Potion ×2 | **idktobehonestkj**: Ezo Flying Squirrel (N) ×3 |
-| 04:55 | **h3artsform3_Jul3s**: Ezo Flying Squirrel ×4, Corgi, Toucan, Ginger Cat, Crimson Cape, Ehecatl | **Umoyaees**: Ezo Flying Squirrel (N) |
-| 04:55 | **Umoyaees**: Halloween Black Axe Guitar Accessory | **Eyekon4life_meganxo**: Ezo Flying Squirrel (N) |
-| 04:55 | **is_Hector**: Dragonfruit Fox ×4 | **limesparklingwater2**: Cow Calf (N) ×2, Ride-A-Pet Potion ×5 |
-| 04:55 | **MyAltAcc10109**: Cryptid, Turtle (FR), Arctic Fox, Tortoiseshell Guinea Pig, Ride-A-Pet Potion, Pet Handler Pro Certificate | **rkdwlgh0104**: African Wild Dog (FR) |
-| 04:55 | **Belen7267**: Strawberry Hatchlings, Jester Dragon (R) | **rinochka_rebekka**: Candicorn (R) |
-| 04:55 | **beth_tam10ALT**: Goat (MFR), Munchkin Cat (MFR), 2022 Birthday Cake, Pain au Chat (M) | **Sawaydaog**: Cow (MFR) |
-| 04:55 | **Headless_143**: Pain au Chat ×6 | **86L0iL0i89**: Ride-A-Pet Potion |
-| 04:55 | **12emanuel07**: Turtle (FR) ×2, Arctic Fox | **XPEH_VAM1**: Dalmatian (FR) |
-| 04:55 | **smartes1230**: Dango Penguins ×3, Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×3 | **limesparklingwater2**: Grave Owl (MFR), Narwhal (MFR), Dolphin (MFR) |
-| 04:55 | **Ilovedarya35**: Christmas Pudding Pup (NR) | **limesparklingwater2**: Pain au Chat (MFR), Pupcicle (MR), Cow Calf (N), Dire Wolf (N) |
-| 04:50 | **daanz2**: Strawberry Hatchlings, Border Collie | **Renn112218**: Kangaroo (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
-| 04:50 | **whosliae**: Fly-A-Pet Potion ×2, Ice Golem (R) | **musiicals**: Copycat (FR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
