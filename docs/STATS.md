@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 05:46 UTC by the scrape workflow._
+_Updated 2026-12-07 05:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 05:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 49,427 | 2026-12-07T05:45 |
-| elve | 27 | 120,084 | 2026-12-07T05:46 |
+| amvgg | 27 | 49,765 | 2026-12-07T05:55 |
+| elve | 27 | 120,950 | 2026-12-07T05:55 |
 
-## AMVGG completed trades: 124,754 total
+## AMVGG completed trades: 124,785 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 1,043 |
+| 2026-12-07 | 1,074 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 05:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:45 | **AmiyahW32**: Shark Puppy (FR), Ride-A-Pet Potion ×5, Fly-A-Pet Potion | **moral608**: Kangaroo (FR) |
-| 05:45 | **dpp292alt**: Arctic Fox (FR) | **rvlixrisa**: Ezo Flying Squirrel (MFR) |
-| 05:45 | **Maryy20563**: Ezo Flying Squirrel ×4 | **ikabackflip**: Ride-A-Pet Potion |
-| 05:40 | **lesasham1**: Ezo Flying Squirrel (N) | **Lily_190421**: Chocolate Dutch Guinea Pig |
-| 05:40 | **ALTAMERANO10**: Strawberry Hatchlings ×3 | **ViperOfTheUnderworld**: Chocolate Chip Bat Dragon (FR) |
-| 05:40 | **Insano_V48**: Snow Monkey (NR), Jester Dragon (R), Lion Cub | **Sxnny_Kylie**: Kangaroo (FR) |
-| 05:40 | **oo7446**: Kangaroo (NFR), Kangaroo (R) ×2, Cow (FR) | **004FAscend004**: Turtle (MFR) |
-| 05:40 | **Bianca65821**: Mythic Egg | **iiiPinkyBlossomx**: Crystal Egg ×7 |
-| 05:40 | **Killkillmaster2345**: Owlbear (MFR) | **Cinzsins**: Jousting Horse (MFR), Goldhorn (MR) |
-| 05:40 | **Trixcaughtlackin**: Copycat (R), Fly-A-Pet Potion | **musiicals**: Ice Golem (R), Ice Wolf, Polar Bear (R) |
-| 05:40 | **Mashka02015**: Chameleon, Mexican Wolf (N), Stygian Owl (N), Ezo Flying Squirrel, Granny Wolf (N), Princess Mare (N), Pinkypillar (N), Ms. Muffet (N), Purrowl | **Renn112218**: Ride-A-Pet Potion |
-| 05:40 | **toypokemo8**: Evil Unicorn (FR) | **SavannyTheGreatz**: Strawberry Shortcake Bat Dragon (FR) ×2 |
-| 05:40 | **iiiPinkyBlossomx**: Crystal Egg ×15 | **cxastlez**: Ride-A-Pet Potion |
-| 05:40 | **elpepexunu0**: Halloween White Ghost Dragon (FR) | **Xxxxashhhh**: Fly-A-Pet Potion ×2 |
-| 05:40 | **luvyerh**: Cow (FR) | **elchris2008**: Crocodile, Lion, Ride-A-Pet Potion ×6, Fly-A-Pet Potion ×2 |
+| 05:55 | **JASMlNFL**: Ram (R), Husky | **sweet_pinkyy00**: Ezo Flying Squirrel (N) |
+| 05:55 | **CTALUHHH**: Fly-A-Pet Potion ×16, Ride-A-Pet Potion ×2 | **GUODTIK**: Cow |
+| 05:55 | **CloudAMs**: Ezo Flying Squirrel ×16 | **coralthefishh**: Fly-A-Pet Potion |
+| 05:55 | **JuhGameerzinhah**: Hot Doggo, Matcha Cat, Pretty Pony (N), Pet Handler Pro Certificate | **AMOANICOLE78**: Strawberry Shortcake Bat Dragon |
+| 05:55 | **gag_gaag**: Copycat (NR) | **Raymond_6575**: Candicorn (R), Copycat (FR) |
+| 05:55 | **iklerka7228**: Owl (FR) ×2, Haetae (NFR), Pig (FR), Arctic Fox (FR) ×2 | **manon_meretreal**: Bat Dragon (FR) |
+| 05:55 | **BLACKCAT202015**: Arctic Dusk Dragon (R) | **Xxxxashhhh**: Fly-A-Pet Potion ×2 |
+| 05:55 | **Zarinka564**: Ride-A-Pet Potion | **CAXAROK2015052**: Unicorn (R) |
+| 05:55 | **HUGONITEYT99999**: Strawberry Hatchlings ×3, Dog | **ChclleqYT**: Cow (FR) |
+| 05:55 | **Pusheen_unicorn118**: Owl (FR), Balloon Unicorn (FR) ×2, Rain Cloud Hat | **reiikell**: Balloon Unicorn (NFR) |
+| 05:55 | **Angelbatista_me2**: Ezo Flying Squirrel ×8 | **sdjfjhrfkesjdfjs**: Dragonfruit Fox |
+| 05:55 | **CloudAMs**: Ezo Flying Squirrel ×18 | **Pandalovedogss**: Ride-A-Pet Potion ×2 |
+| 05:55 | **lucky123_751**: Dragonfruit Fox (M), Candicorn ×2, Strawberry Tortle | **sebastiancinju**: Zombie Buffalo (MFR) |
+| 05:55 | **lucky123_751**: Cryptid, Cryptid (FR) | **syooie**: Munchkin Cat (MFR), Velocirooster (MFR), Dragonfruit Fox (MFR), 2022 Birthday Cake, Unicorn Horn ×4 |
+| 05:55 | **elgato34681**: Dango Penguins ×4 | **Pandalovedogss**: Ezo Flying Squirrel ×18 |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
