@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 14:15 UTC by the scrape workflow._
+_Updated 2026-12-07 14:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 14:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 66,863 | 2026-12-07T14:15 |
-| elve | 27 | 150,735 | 2026-12-07T14:15 |
+| amvgg | 27 | 67,230 | 2026-12-07T14:25 |
+| elve | 27 | 151,676 | 2026-12-07T14:25 |
 
-## AMVGG completed trades: 126,357 total
+## AMVGG completed trades: 126,415 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 2,646 |
+| 2026-12-07 | 2,704 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 14:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:11 | **L0rD1306**: Hamster (NR) | **Viphiel**: Ride-A-Pet Potion |
-| 14:11 | **open_5242**: Fly-A-Pet Potion, Cattuccino (N) | **za_Donbasss2014**: Pet Handler Pro Certificate |
-| 14:11 | **milk59012**: Eggnog Dog (M), Corn Doggo (NR) | **ikabackflip**: Strawberry Hatchlings |
-| 14:11 | **pizzalol1007**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
-| 14:11 | **Maryha0243**: Dango Penguins, Pupcicle, Mochi Meow (N) ×2, Chihuahua | **cutik_04**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 14:11 | **krxadm3**: Crystal Egg ×18 | **ProTylerRr**: Ride-A-Pet Potion |
-| 14:11 | **UvU_cat23**: Emu (MFR), Velocirooster, Harp Seal, Ride-A-Pet Potion, 2D Kitty, 2D Doggy | **lqcebvnni**: Strawberry Tortle |
-| 14:11 | **PARAZITKA14888**: Red Dutch Guinea Pig (FR) | **fominloxx**: Ride-A-Pet Potion ×4 |
-| 14:11 | **Vannesa45123**: Irish Water Spaniel (MFR), Undead Jousting Horse (FR) | **roblox_user_8741108891**: Giant Panda (R), Cherry-On-Top |
-| 14:11 | **TimmyWasXD**: Golden Tortoise Beetle (R) | **Rawyoubro11**: Ride-A-Pet Potion |
-| 14:11 | **MiLkas_20111**: Leopard Cat (M), Coyote (MR), Liger (MFR), Snow Leopard (M), Ghostly Cat (M), Ghost Dog (NR), Ghost Dog (N), Dire Wolf (M), Hippo (N), Ratatoskr (M), Onza (M) | **Darkdemon_55555**: Cow (FR) |
-| 14:11 | **zyl0ttie_0rr**: Spring Bunny Hood, Unicorn (NFR) | **dh67axzdsfgsw**: Pig (R) |
-| 14:11 | **31kDracoMalfoyFan**: Caelum Cervi, Glamicorn Purse Pet | **Pohler3**: Dango Penguins, Spring Bunny Feet, Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 14:11 | **jxzhsxhp**: Munchkin Cat (NR), Fly-A-Pet Potion ×6 | **MawY143**: Mini Pig (R) |
-| 14:11 | **sashalox13345**: Winged Tiger (MFR), Albino Monkey (R), Toaster Hat | **roblox_user_8741108891**: Owl (FR) |
+| 14:20 | **c4xpy**: Arctic Reindeer (NFR), Jousting Horse (NFR), Ezo Flying Squirrel (M) ×2, Chocolate Dutch Guinea Pig, Rain Cloud Hat | **EHSTASAMKAS**: Haetae (FR) |
+| 14:20 | **astraleashi**: Hooray ×6 | **JTBCTR**: Ride-A-Pet Potion |
+| 14:20 | **mhdX_X**: Ride-A-Pet Potion, Turtle (FR) | **camila12_234**: Fairy Bat Dragon (FR) |
+| 14:20 | **franek1234444444**: Haetyphoon, Dragonfruit Fox, Chihuahua ×4 | **hfgjxstuts**: Copycat |
+| 14:20 | **Dinkarrt**: Toaster Hat | **Diana_play137**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion |
+| 14:20 | **Gu_chek**: Balloon Unicorn (FR), Strawberry Shortcake Bat Dragon (FR) | **dashavov2103**: Cryptid (FR), Evil Unicorn (FR), Fly-A-Pet Potion |
+| 14:20 | **darincha1595**: Hare | **CelesteGalax679**: Ride-A-Pet Potion ×3 |
+| 14:20 | **TMDung20**: Turtle (NFR) | **Butterfly_Sweety123**: Turtle (FR) ×2 |
+| 14:20 | **tessadegroot2009**: Bat Dragon (FR) ×7, Bat Dragon, Giraffe (FR), Evil Unicorn (NFR) | **faizanbhai1**: Bat Dragon (NFR), Crow (MFR), Shadow Dragon (NFR) ×2, Cryptid (MFR) ×2, Jekyll Hydra (MFR) |
+| 14:20 | **theonenonlye06**: Frost Dragon (FR), Cabbit (NFR), Peppermint Penguin (FR), Latte Kitsune (NFR) | **botoxedbody**: Giraffe (FR) |
+| 14:20 | **1ILYYYROX**: Spring Bunny Hood | **KindFord8218**: Toyshop House |
+| 14:20 | **jdawgzx**: Lava Dragon (MFR), Latte Kitsune (MFR), German Shepherd (MFR), Catte (MFR), Scarlet Butterfly (MFR) | **biq_at222**: Shark Puppy (MFR) |
+| 14:20 | **PaintingRainbows221**: Dalmatian (FR) | **lucialbl1230**: Flamingo (NFR) |
+| 14:20 | **qinariaa1**: Owl (FR) | **Xxskibidy67**: Balloon Unicorn (FR), Undead Jousting Horse (R), Fly-A-Pet Potion ×2 |
+| 14:20 | **itsbeaspeciale**: Giant Panda (FR) ×2 | **Shadx_1553**: Cryptid (NFR), Unicorn Horn |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
