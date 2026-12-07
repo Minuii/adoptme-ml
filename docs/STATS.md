@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 19:46 UTC by the scrape workflow._
+_Updated 2026-12-07 19:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 19:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 78,925 | 2026-12-07T19:45 |
-| elve | 27 | 172,134 | 2026-12-07T19:46 |
+| amvgg | 27 | 79,330 | 2026-12-07T19:55 |
+| elve | 27 | 173,045 | 2026-12-07T19:55 |
 
-## AMVGG completed trades: 128,080 total
+## AMVGG completed trades: 128,117 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 4,369 |
+| 2026-12-07 | 4,406 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 19:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:44 | **coocof6**: Haetyphoon (MFR), Rain Cloud Hat | **Raymon_exe**: Candyfloss Chick (NR) |
-| 19:44 | **blvvyiiskiies**: Christmas Pudding Pup (NFR), Slime (N), Chocolate Dutch Guinea Pig (N), Head Chef | **elliemjxo1**: Chocolate Dutch Guinea Pig (MFR) |
-| 19:44 | **lamiiskittenx**: Strawberry Hatchlings | **hugsformy_sisfinjaa**: Red Dutch Guinea Pig (N) |
-| 19:44 | **67ITSGONNABENOW**: Tilcayo (R), Siamese Cat (R), Werewolf (NFR), Cabbit (R) | **Angelbatista_me2**: Cryptid (FR) |
-| 19:44 | **clumsibunsi**: Pain au Chat ×2 | **Alians2111jeje**: Cherry Blossom Flower Sticker ×18 |
-| 19:44 | **robloxer_3614**: Catte | **GUODTIK**: Rock (N) |
-| 19:44 | **Halaaa7397**: Irish Water Spaniel (R), Black Chow-Chow | **robloxer_3614**: Copycat, Happy Clam |
-| 19:44 | **XxmioxX98**: Cozy Cabin | **llkkiop12345**: Ride-A-Pet Potion ×6 |
-| 19:44 | **ittlshynom**: Field Mouse (MFR) | **HannaMontanasing**: Copycat (MFR) |
-| 19:44 | **itz_ChenJianYan9**: 2022 Birthday Party Hat, Arctic Fox (R) | **Limonka1378**: Alpaca (R) |
-| 19:44 | **daria_a1230**: Purrowl | **isundxys**: Cattuccino |
-| 19:44 | **puchainela77**: Irish Water Spaniel (R), Caelum Cervi (FR), Ride-A-Pet Potion ×2 | **justinepaje123**: Rose Dragon (NR) |
-| 19:44 | **PugpunterZev**: Unicorn Horn, Cow (FR), Rainbow Maker | **pesnyaups9**: Alpaca (NFR), Spring Bunny Hood |
-| 19:44 | **kumyky844**: Ezo Flying Squirrel ×16 | **xf4wnskull**: Fly-A-Pet Potion |
-| 19:44 | **yukie0906**: Fly-A-Pet Potion | **ViscaBarca_44**: Ride-A-Pet Potion ×2 |
+| 19:55 | **ks_sofi7**: Unicorn | **Lon02lon**: Mochi Meow (NR) |
+| 19:55 | **T0LMU**: Cupid Dragon ×2, Aurora Fox, Phantom Dragon (R), Chocolate Dutch Guinea Pig (NR), Unicorn Backpack, Pet Handler Pro Certificate | **Hinibi1**: Cow (FR) |
+| 19:55 | **LoverAnn_78**: Fly-A-Pet Potion | **milesgabrie12**: Shadow Dragon Ducky (N), Admin Abuse Egg ×5 |
+| 19:55 | **isabff_yt**: Parrot (FR), Alpaca (NFR) ×2, Alley Cat (MFR), Siamese Cat (NR), Gorilla (MR), Ride-A-Pet Potion | **KnifeonKeys**: Owl (NFR) |
+| 19:55 | **Angelicvanillaf_wns**: Flaming Fox | **Lera_670989**: Ezo Flying Squirrel (N) |
+| 19:55 | **lleyysfty**: Chihuahua ×5 | **avryeu**: Ride-A-Pet Potion |
+| 19:55 | **momitopretty**: Waffle Wyrm ×4, 2D Box, Admin Abuse Box | **dreamingxmaddiee**: Waffle Wyrm (N) |
+| 19:55 | **ViscaBarca_44**: Cow (NFR) | **onyx11414**: Cabbit (FR), Cow (FR), Fly-A-Pet Potion ×3, Hooray Pink Mega Neon Paint |
+| 19:55 | **SonicLif3**: Pet Handler Pro Certificate, Ride-A-Pet Potion | **gggpppgggppp1**: Cattuccino (M) |
+| 19:55 | **CloudyFalconpro4**: Dragonfruit Fox (MFR) ×7 | **akzoad**: Owl (FR) |
+| 19:55 | **Emo234527**: Glacier Moth | **Samuelpro0748**: Ride-A-Pet Potion ×3 |
+| 19:55 | **elproXD_7v7**: Hooray ×8 | **star_mo0ney**: Pet Handler Pro Certificate |
+| 19:55 | **star_mo0ney**: Pet Handler Pro Certificate | **elproXD_7v7**: Hooray ×8 |
+| 19:55 | **ittlshynom**: Copycat (MFR), Pancake Stack | **KazzuhaaAzz**: Goose (NFR) |
+| 19:55 | **heartvgracee**: Sushi Penguin | **KittyMiyMiy**: Ezo Flying Squirrel ×7 |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
