@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 08:31 UTC by the scrape workflow._
+_Updated 2026-12-07 08:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 08:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 55,143 | 2026-12-07T08:30 |
-| elve | 27 | 129,849 | 2026-12-07T08:31 |
+| amvgg | 27 | 55,487 | 2026-12-07T08:41 |
+| elve | 27 | 130,659 | 2026-12-07T08:40 |
 
-## AMVGG completed trades: 125,159 total
+## AMVGG completed trades: 125,185 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 1,448 |
+| 2026-12-07 | 1,474 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 08:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:30 | **Zues_Potter**: African Wild Dog (FR) | **robocapter123**: Strawberry Hatchlings ×11 |
-| 08:30 | **robocapter123**: Strawberry Hatchlings ×4 | **Zues_Potter**: Strawberry Shortcake Bat Dragon (FR) |
-| 08:30 | **Ihatefakefreinds765**: Shark Puppy (FR), Pig (FR), Pig ×2 | **MallyaFFka**: Chocolate Chip Bat Dragon (FR) |
-| 08:30 | **fluffyunicorns_932**: Albino Monkey (MFR), Sakura Spirit (MFR), Caelum Cervi (MFR) | **Manheehj_123**: Majestic Pony (MR), Flaming Fox (MFR), Gaelic Fae (MFR), Lamb (MFR), Diamond Ladybug (MFR), Ram (MFR), Green Butterfly (MFR), White Sand Dollar (MFR), German Shepherd (MFR), Diamond Hamster (MFR) |
-| 08:30 | **b1beHw4tzurnim**: Dango Penguins ×8 | **gh0steddsoull**: Strawberry Hatchlings |
-| 08:30 | **tokki0000**: Ice Wolf | **Xxxxashhhh**: Fly-A-Pet Potion |
-| 08:30 | **foreverbelief**: Parrot (FR), Candicorn (NFR), Strawberry Shortcake Bat Dragon (FR), Pig (R), Pancake Stack | **AwhxXiu**: Cryptid (NFR) |
-| 08:30 | **Stela_ax**: Naga Dragon (FR), Cuddly Candle (R) | **baconboykindly**: Swan (FR) |
-| 08:30 | **Mimajjhu**: Kangaroo (NFR), Cow (FR), Fly-A-Pet Potion | **EcommonSense**: Cow (NFR) |
-| 08:30 | **DefinitelyNotCha6**: Aztec Egg ×5, Lunar Gold Tiger ×2, Metal Ox ×4, Moon Egg ×6, Zodiac Minion Egg | **wrawixx**: Ride-A-Pet Potion ×3 |
-| 08:30 | **Elmasinsano_392**: Ride-A-Pet Potion, Ezo Flying Squirrel | **Zukosaysloveurself**: Harp Seal |
-| 08:30 | **Imoi716**: English Sheepdog | **robloxer_3614**: Hooray |
-| 08:30 | **sofia_love121213**: Candicorn (FR) | **bad4ikboy228**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×4 |
-| 08:30 | **DrendyRobLox**: Stray Cat Dragon ×8 | **Cindysaccount39**: Ride-A-Pet Potion |
-| 08:30 | **L3G3NDPROG4M1NG**: Bready Necklace | **natsskq**: Chicken |
+| 08:41 | **pacetes41**: Copycat | **pinkb6ws**: Christmas Pudding Pup |
+| 08:41 | **jam0khurt**: Fly-A-Pet Potion, Ride-A-Pet Potion ×8 | **darincha1595**: Munchkin Cat (R) |
+| 08:41 | **0mimiberry**: Ride-A-Pet Potion | **xiparo**: Ezo Flying Squirrel ×6 |
+| 08:41 | **Violetsrose0**: Alpaca (NFR), Arctic Fox (R), Pig (R) | **HRIIIS616**: Goose (NFR), Mini Pig (FR) |
+| 08:41 | **babka_arabka0**: Halloween Black Ponycycle, Chihuahua, Undead Elk, Bat (N) | **Noyniya**: Ride-A-Pet Potion |
+| 08:41 | **Moon_lxght94**: Caramelgeist ×4, Ant (N) | **Damian_XdinaryHeroes**: Christmas Pudding House |
+| 08:41 | **Lem0n_org**: Ride-A-Pet Potion ×5 | **Mm2_aha74**: Copycat |
+| 08:41 | **bigstar19901**: Ezo Flying Squirrel ×7 | **jauzyp**: Ride-A-Pet Potion |
+| 08:41 | **002Jayy**: Diamond Butterfly, Jellyfish (R), Kangaroo (FR) | **shhakirraaaa**: Cow (NFR) |
+| 08:41 | **matcha4ever67**: Owl (FR) | **Itsyagirlmia68**: African Wild Dog, 2022 Birthday Cake, Cow (FR) |
+| 08:41 | **xXVan1lopaXx**: Unicorn, Hovertible | **carlou245**: Pirate Ship House |
+| 08:41 | **Milashka_sasha9**: Border Collie (R), Fly-A-Pet Potion, Butter Knife | **safeinthebuble**: Candicorn (R) |
+| 08:41 | **Babielily1**: 2022 Birthday Cake, Fly-A-Pet Potion, Ride-A-Pet Potion | **Th3y1uv_vanessa**: Mermicorn (FR) |
+| 08:41 | **wskdaks**: Jester Dragon (R), Matcha Cat (R), Shark Puppy (R), Ride-A-Pet Potion | **elcob65**: Ezo Flying Squirrel (M) ×3, Fly-A-Pet Potion |
+| 08:41 | **KsuKsuVzlomali**: Field Mouse (R), Squid | **haggynionn**: Ride-A-Pet Potion ×5 |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
