@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 02:25 UTC by the scrape workflow._
+_Updated 2026-12-07 02:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 02:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 42,389 | 2026-12-07T02:25 |
-| elve | 27 | 107,909 | 2026-12-07T02:25 |
+| amvgg | 27 | 42,575 | 2026-12-07T02:30 |
+| elve | 27 | 107,992 | 2026-12-07T02:31 |
 
-## AMVGG completed trades: 124,184 total
+## AMVGG completed trades: 124,187 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 473 |
+| 2026-12-07 | 476 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,6 +39,9 @@ _Updated 2026-12-07 02:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:30 | **MaxSpeeeed**: Goose (FR) | **atracttion**: Undead Jousting Horse (FR) |
+| 02:30 | **maybeperspective**: Fly-A-Pet Potion ×3 | **Luna_2010140**: Jester Dragon (FR) |
+| 02:30 | **DZDgamer_Dave**: Parrot (FR) | **IceCreak2021**: Crow (FR), Crocodile (FR), Love Bird (M) |
 | 02:25 | **Ira_20086**: Ride-A-Pet Potion | **lo0vyyu**: Crystal Egg ×18 |
 | 02:25 | **Shanks_xd056**: Pig (R), Unicorn (NR), Ride-A-Pet Potion ×3 | **CEMEH_HOCKOB**: Candicorn |
 | 02:25 | **Mahaderae**: Dragonfruit Fox (N), Alley Cat (N), Pupcicle | **LoriDreamy123**: Aurora Fox (NFR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-07 02:25 UTC by the scrape workflow._
 | 02:25 | **Lianana53**: Ezo Flying Squirrel (M) ×2 | **sleepysyamz**: Strawberry Hatchlings |
 | 02:25 | **happynow5656**: Cerberus (NFR), Candy Hare (NFR), Majestic Pony (NR), Badger (M) | **iloleta_pro23**: Harp Seal (MFR) |
 | 02:20 | **Mypetsonic13**: Ride-A-Pet Potion | **Ronica_alt123**: Wild Boar |
-| 02:20 | **KyKypy3Hblu**: Security Spotlight ×2, Ocelot (M), Unfortunate Eyelashes | **Ronica_alt123**: Ride-A-Pet Potion |
-| 02:20 | **lovealleycats**: Tan Chow-Chow (N) | **Ronica_alt123**: Ride-A-Pet Potion |
-| 02:20 | **CloudAMs**: Ezo Flying Squirrel ×16 | **is_Hector**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
