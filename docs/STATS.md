@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 07:41 UTC by the scrape workflow._
+_Updated 2026-12-07 07:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 07:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 53,403 | 2026-12-07T07:40 |
-| elve | 27 | 127,004 | 2026-12-07T07:40 |
+| amvgg | 27 | 53,596 | 2026-12-07T07:45 |
+| elve | 27 | 127,062 | 2026-12-07T07:46 |
 
-## AMVGG completed trades: 125,033 total
+## AMVGG completed trades: 125,051 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 1,322 |
+| 2026-12-07 | 1,340 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 07:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:36 | **kneesurgeryreminder**: Unicorn (N) | **xiparo**: Waffle Wyrm (M), Ezo Flying Squirrel (N) ×2 |
-| 07:36 | **dunkrow2564**: Fly-A-Pet Potion | **feliandfio**: Ezo Flying Squirrel ×16 |
-| 07:36 | **dunkrow2564**: Fly-A-Pet Potion | **trustliars**: Ezo Flying Squirrel ×12 |
-| 07:36 | **YerlyDiSar45**: Ezo Flying Squirrel ×6 | **hannawoo**: Ride-A-Pet Potion |
-| 07:36 | **talilols**: Dragonfruit Fox, Gemstone Egg | **NastiGora**: Dragonfruit Fox |
-| 07:36 | **Omar2002548**: Copycat (N), Mouse (M), Fire Foal ×16 | **marinajey**: Copycat (N) |
-| 07:36 | **xiparo**: Ezo Flying Squirrel ×18 | **elle6454**: Fly-A-Pet Potion, Ride-A-Pet Potion, Dog |
-| 07:36 | **Spongebobgivingbirth**: Dragonfruit Fox ×7 | **Frog1234ds**: Strawberry Hatchlings |
-| 07:36 | **ImNotKesnielGaming**: Alley Cat (MR) | **gimanhii**: Strawberry Shortcake Bat Dragon (FR) |
-| 07:30 | **Spongebobgivingbirth**: Dragonfruit Fox ×14 | **10kxkaash**: Strawberry Hatchlings ×2 |
-| 07:30 | **stich_life1234**: Ezo Flying Squirrel ×11 | **Sakura_monoclez**: Sloth (N), Frog (NR) |
-| 07:30 | **LlLITHH_00**: Crystal Egg ×18 | **eeliasxcx**: Ride-A-Pet Potion |
-| 07:30 | **Lordjayyq**: Lunar Gold Tiger (NFR), Skelicorn (NFR), Guardian Lion (R), Mushroom Friend (R) | **TheGodx555**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 07:30 | **Ambiiixo**: Rainbow Maker | **iigr1z2ly**: Cow (FR) ×2 |
-| 07:30 | **evade95737**: Gemstone Egg, Pomeranian (N), Orca (N) | **Lordjayyq**: Ride-A-Pet Potion |
+| 07:45 | **ise_0889**: Crow (NFR), Owl (FR) | **penideater**: Owl (NFR), Cow (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Ram, Dragonfly ×12 |
+| 07:45 | **TomatoKetchup1999**: Tiny Wings | **idkwhyimdointhis6**: Shark Puppy (R) |
+| 07:45 | **AzamatR11**: Ride-A-Pet Potion ×9, Cracked Egg | **k1s0k11**: Fly-A-Pet Potion ×4, Pet Handler Pro Certificate |
+| 07:45 | **H08ni**: Owl (FR), Turtle (FR), Drake (MFR), Albino Monkey (R), Jousting Horse (NFR), Scarlet Butterfly (MR), Love Bird (MFR), Punk Pony (M), Angus Bull (M), Puffer Fish (N), Malaysian Tapir (MR), Red Dutch Guinea Pig, Mrs. Whiskerpips (MR), Gorilla (MR), Fly-A-Pet Potion, Pet Handler Pro Certificate ×2, Ride-A-Pet Potion | **xXfoxygirlfanXx**: Parrot (NFR) |
+| 07:45 | **alexx_0r0**: Pig (R) | **CUTE_120617**: Strawberry Hatchlings |
+| 07:45 | **b1beHw4tzurnim**: Dango Penguins ×8 | **Jennie_Unxiee**: Strawberry Hatchlings |
+| 07:45 | **muniradypa**: Sunrise Duckling ×2 | **Noyniya**: Ride-A-Pet Potion |
+| 07:45 | **goresgae**: Frost Fury (FR) | **miny_cz1**: Sushi Penguin (NFR) |
+| 07:45 | **gyov_2008**: Ezo Flying Squirrel ×9 | **Noyniya**: Ride-A-Pet Potion |
+| 07:45 | **CircutTheProtogen**: Balloon Unicorn (FR) | **002ENVY**: Turtle (FR), Unicorn Horn ×2, Spring Bunny Hood, Fly-A-Pet Potion, Ride-A-Pet Potion, Tiny Wings, Rainbow Maker, Cherry-On-Top |
+| 07:45 | **milka2137396**: Cabbit (NFR) | **Altdenis2538**: Sugar Glider (NFR), Snow Cloud Wings, Ride-A-Pet Potion |
+| 07:45 | **Minniestar_21**: Strawberry Hatchlings ×2, Strawberry Penguin, Aurora Fox (R), Ride-A-Pet Potion ×3 | **moonvboba**: Candicorn (NFR) |
+| 07:45 | **GeneralPatrick_14**: Strawberry Hatchlings ×9 | **ImNotKesnielGaming**: Cryptid (FR) |
+| 07:45 | **Mjames_2010**: Silverback Gorilla (R), Frostbite Bear and Cub Animated Sticker | **MM2_CNMA**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Pet Handler Pro Certificate |
+| 07:45 | **Dhurka_3541**: Hooray | **coolkidd9641**: Endangered Egg ×13 |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
