@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 17:11 UTC by the scrape workflow._
+_Updated 2026-12-07 17:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 17:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 73,420 | 2026-12-07T17:11 |
-| elve | 27 | 163,039 | 2026-12-07T17:10 |
+| amvgg | 27 | 73,591 | 2026-12-07T17:15 |
+| elve | 27 | 163,059 | 2026-12-07T17:15 |
 
-## AMVGG completed trades: 127,295 total
+## AMVGG completed trades: 127,335 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 3,584 |
+| 2026-12-07 | 3,624 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 17:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:11 | **4nciz**: Cow (FR), Cow, Turtle (FR), Kangaroo (FR) | **Hinibi1**: Cryptid (FR) |
-| 17:11 | **heptt4**: Owl (FR), Dalmatian (FR), Fly-A-Pet Potion ×7 | **Gyubeanz**: Frost Dragon (FR) |
-| 17:11 | **shrek_20240**: Crystal Egg ×15 | **shop_accaunt**: Ride-A-Pet Potion |
-| 17:11 | **Malinoviy_BubleTea3**: Pig (FR), Arctic Fox (R) | **IWantofFeelAlive**: Kangaroo (R) |
-| 17:11 | **Emidance14**: Ice Cream Cone Hat, Rain Boots, Spring Bunny Nose, Spring Bunny Feet, Banana Hat, Bready Necklace, Cotton Candy Hat, Strawberry Clip, Back Taco, Rain Hat, Chef Hat, 2022 Birthday 5 Badge, Pancake Stack, Butter Knife | **KAPMA2022**: Owlbear (NFR) |
-| 17:11 | **talilols**: Bobageist ×3, Dragonfruit Fox | **jaytrstd**: Dragonfruit Fox |
-| 17:11 | **GamingKgirl**: Fly-A-Pet Potion | **9Bunny6498**: Ezo Flying Squirrel ×18 |
-| 17:11 | **superstarleanne**: Alpaca (MFR), Goose (NFR), 2022 Birthday Cake ×2, Tiny Wings ×2, Ice Cream Cone Hat ×2, Cow Calf (MFR) | **1mpactOO**: Shadow Dragon (FR) |
-| 17:11 | **beabadbxxbies**: 2022 Birthday Confetti Cannon | **CAMOCBET**: 2022 Birthday Party Horn |
-| 17:11 | **ac5npi**: Sushi Penguin, Temple Friend, Dragonfly | **yaroslavshepon**: Ride-A-Pet Potion |
-| 17:11 | **honeybiscuits24**: Strawberry Hatchlings | **Cocothecoconut_977**: Rain Cloud Hat |
-| 17:11 | **1nlouv**: Strawberry Hatchlings, Happy Clam, Copycat, Prismatic Butterfly | **AMINO4KA7U**: Siamese Cat (R) |
-| 17:11 | **wwuxus**: Copycat (R), Dancing Dragon (FR), Snowball Pug (R) | **Derymo20**: Arctic Fox (R) |
-| 17:11 | **Santiwantiiiiii**: Toy Monkey (R) | **gyov_2008**: Ezo Flying Squirrel (N), Ezo Flying Squirrel ×3 |
-| 17:11 | **azucar4574l**: Turkey (R) | **jaytrstd**: Dragonfruit Fox |
+| 17:15 | **smooike**: Ezo Flying Squirrel ×12 | **Noyniya**: Ride-A-Pet Potion |
+| 17:15 | **gbhdnnv090**: Christmas Pudding Pup (NR), Fly-A-Pet Potion, Ride-A-Pet Potion | **fluttershyqueenpony**: Candicorn (FR) |
+| 17:15 | **TradingInD**: Frostbite Cub (MFR) | **Leviio0**: Peachick (M), Clover Cow (MFR), Fly-A-Pet Potion |
+| 17:15 | **astraleashi**: Hooray ×6 | **Sofixiskiller**: Ride-A-Pet Potion |
+| 17:15 | **astraleashi**: Hooray ×12 | **rayofsunsean**: Ride-A-Pet Potion ×2 |
+| 17:15 | **VictoriaMoon117**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Ksenia_2844**: Jester Dragon (FR) |
+| 17:15 | **Cheeky_Chops221**: Turtle (FR) ×2, Turtle (R), Kangaroo (FR), Kangaroo, Albino Monkey (FR), Elephant (FR), Brown Bear (NFR), Happy Duckling (MR) | **akzoad**: Parrot (FR) |
+| 17:15 | **Its_marmeladka0003**: Crystal Egg ×18 | **Fox_micro9311**: Ride-A-Pet Potion |
+| 17:15 | **MNJKLIPP**: Haetyphoon (NR), Peppermint Penguin (FR), Copycat, Ride-A-Pet Potion ×2 | **KFCBIRD_5**: Haetyphoon (MFR) |
+| 17:15 | **XxkfirxbushxX**: Kangaroo (MFR), Cerberus (MFR), Mule (MFR) ×2 | **fussycuss27**: Albino Monkey (MFR), Pancake Stack |
+| 17:15 | **kiraaqqw**: Ezo Flying Squirrel ×8 | **CreamPuff12879**: Ride-A-Pet Potion |
+| 17:15 | **feliandfio**: Ezo Flying Squirrel ×18 | **Azzyyzz_23**: Fly-A-Pet Potion |
+| 17:15 | **beaaarr2**: Cryptid (FR), Glormy Leo (NFR), Honey Badger (N), Tree Kangaroo (NFR), Ride-A-Pet Potion | **shelli_giff**: Parrot (FR) |
+| 17:15 | **narishiko**: Ride-A-Pet Potion, Stingray (N) | **itsme_claire000**: Love Letter, White Chef Hat, Butter Knife |
+| 17:15 | **Pelusa_gamer12**: Mochi Meow ×7 | **SirenElips**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
