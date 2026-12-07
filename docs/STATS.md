@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 04:11 UTC by the scrape workflow._
+_Updated 2026-12-07 04:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 04:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 46,191 | 2026-12-07T04:11 |
-| elve | 27 | 114,625 | 2026-12-07T04:10 |
+| amvgg | 27 | 46,359 | 2026-12-07T04:15 |
+| elve | 27 | 114,650 | 2026-12-07T04:15 |
 
-## AMVGG completed trades: 124,515 total
+## AMVGG completed trades: 124,527 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 804 |
+| 2026-12-07 | 816 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 04:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:15 | **Irislikesyoufr**: Owlbear | **libertad1103**: Spring Bunny Hood |
+| 04:15 | **zxl0106**: Ride-A-Pet Potion ×3 | **janatahla18**: Ezo Flying Squirrel (M) |
+| 04:15 | **martifox14**: Husky (R), 2022 Birthday Party Horn | **Nik6329c**: Strawberry Hatchlings (R) |
+| 04:15 | **0mg187**: Kiwi Kiwi | **themudwizard**: Ezo Flying Squirrel ×2 |
+| 04:15 | **MateoMario56**: Gemstone Egg | **paldoalways34**: Crystal Egg ×8 |
+| 04:15 | **Cubito_Games**: Hooray | **themudwizard**: Ezo Flying Squirrel |
+| 04:15 | **Asher_DaDumbo1**: Cherry Blossom Flower Sticker ×9 | **Babycook378**: Ezo Flying Squirrel |
+| 04:15 | **Ruperto_1297**: Fly-A-Pet Potion ×9 | **itskayeeee**: Ride-A-Pet Potion ×16 |
+| 04:15 | **ReadyWest**: Fly-A-Pet Potion ×6 | **luis_juega5**: Ride-A-Pet Potion ×11 |
+| 04:15 | **josuebogarr**: Chocolate Chip Bat Dragon (FR) | **ajslater421**: Strawberry Hatchlings ×4 |
+| 04:15 | **zpro_jumpeur**: Ezo Flying Squirrel ×18 | **everyonehatesmeWHYME**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 04:15 | **86L0iL0i89**: Golden Penguin (NFR) | **JONZAL_HUMAN**: Ride-A-Pet Potion ×7 |
 | 04:11 | **isabelle757683**: Pelican (FR), Pet Handler Pro Certificate | **jrlap53**: Arctic Fox (R), Goat (FR), Crocodile (R) |
 | 04:11 | **Unavailablepersonn0**: Munchkin Cat (NFR), Fly-A-Pet Potion | **amberlyn011**: Cow (FR) |
 | 04:11 | **aIexswrIdd**: Cryptid (R), Siamese Cat (R), Strawberry Hatchlings | **XGiveMeUrFoodX**: Giant Panda (FR) |
-| 04:11 | **Wijansncndiekd**: Chocolate Drop | **zxl0106**: Ride-A-Pet Potion ×2 |
-| 04:11 | **lulu_yippe**: Candicorn (R) ×2, Dragonfruit Fox, Flaming Fox ×2, Munchkin Cat, Mr. Whiskerpips, Mrs. Whiskerpips | **katie_cutepoortorich**: Strawberry Shortcake Bat Dragon (FR) |
-| 04:11 | **CarlTheGoodGamer**: Cow (R), Frost Fury (FR), Field Mouse (FR) | **HOUSEPARTY9809**: Arctic Reindeer (FR) |
-| 04:11 | **CultOfMeep**: Goldhorn (NFR), Pupcicle (M), Ride-A-Pet Potion | **AL0HALILYY**: Strawberry Hatchlings |
-| 04:11 | **DoughnutDucks**: Dragonfruit Fox (NFR), Golden Bone | **katie_cutepoortorich**: Tiny Wings |
-| 04:11 | **Hey_itsmeluis**: Ice Golem (MFR) | **soytradeadoraadopt**: Dango Penguins (MFR) |
-| 04:11 | **August0hey**: Choco Penguin (N) | **dahoody2k3**: Ride-A-Pet Potion |
-| 04:11 | **hijodefrutaXdd9**: Christmas Pudding House | **AngiWano**: Guardian Lion |
-| 04:11 | **kammalammal**: Cow (FR) | **elchris2008**: Dango Penguins (M) |
-| 04:11 | **hijodefrutaXdd9**: Ride-A-Pet Potion ×3 | **AngiWano**: Spring Bunny Hood |
-| 04:11 | **hijodefrutaXdd9**: Rainbow Maker, 2022 Birthday Party Hat, 2022 Birthday Confetti Cannon, Guardian Lion (FR), Guardian Lion (R) ×2, Jester Dragon (N), Blue Jay (N) | **AngiWano**: Candicorn (MFR) |
-| 04:11 | **Hungry_Sleppy**: Cryptid (NFR), Copycat | **antuco_tuco909**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
