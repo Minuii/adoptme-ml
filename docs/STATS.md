@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 05:11 UTC by the scrape workflow._
+_Updated 2026-12-07 05:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 05:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 48,209 | 2026-12-07T05:10 |
-| elve | 27 | 118,176 | 2026-12-07T05:10 |
+| amvgg | 27 | 48,384 | 2026-12-07T05:15 |
+| elve | 27 | 118,213 | 2026-12-07T05:15 |
 
-## AMVGG completed trades: 124,680 total
+## AMVGG completed trades: 124,681 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 969 |
+| 2026-12-07 | 970 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,6 +39,7 @@ _Updated 2026-12-07 05:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:15 | **user183847274**: Arctic Reindeer (FR), Dodo (MFR), Turtle, Ghost (MR), Tree Sasquatch (MR), Ride-A-Pet Potion, Campfire Stories Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Amethyst Skies Mega Neon Paint, Micro Car, Huntsman Robin | **RoseGold_101010**: Arctic Reindeer (NFR) |
 | 05:10 | **Shadow177755**: Fly-A-Pet Potion ×2 | **flower_1851**: Jester Dragon |
 | 05:10 | **CUP1DSFRI3ND**: Fly-A-Pet Potion | **xMooncalfx**: Pet Handler Pro Certificate |
 | 05:10 | **Jasmineast081**: Balloon Unicorn (N), African Wild Dog (FR), Shark Puppy (NFR) | **Xxskibidy67**: Giraffe (NFR) |
@@ -53,7 +54,6 @@ _Updated 2026-12-07 05:11 UTC by the scrape workflow._
 | 05:10 | **Altaccountamvgg1**: Fly-A-Pet Potion, Pancake Stack | **musiicals**: Owlbear |
 | 05:10 | **CoastLune**: S'mores Raccoon (MFR), Ghost Dog (MFR) | **Aliya_nothere**: Ram (MFR), Pupcake (MR) |
 | 05:10 | **janatahla18**: Ezo Flying Squirrel (N) ×2 | **PR1M3L3AF**: Ride-A-Pet Potion |
-| 05:10 | **XxHeartsfor_IzzyxX3**: Pretty Pony (MFR) | **iiFr0gs33**: Cake Friend (MFR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
