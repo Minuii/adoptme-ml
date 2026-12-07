@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 02:01 UTC by the scrape workflow._
+_Updated 2026-12-07 02:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 02:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 41,440 | 2026-12-07T02:00 |
-| elve | 27 | 106,136 | 2026-12-07T02:01 |
+| amvgg | 27 | 41,831 | 2026-12-07T02:11 |
+| elve | 27 | 106,995 | 2026-12-07T02:10 |
 
-## AMVGG completed trades: 124,097 total
+## AMVGG completed trades: 124,137 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 386 |
+| 2026-12-07 | 426 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 02:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:00 | **Seancarlosd**: Balloon Unicorn (FR), Rainbow Maker, Cabbit (FR) | **baysan59**: Giant Panda (FR), Cryptid (FR), Ice Cream Cone Hat |
-| 02:00 | **Maryha0243**: Ezo Flying Squirrel ×2 | **Mamaabear440**: Ride-A-Pet Potion |
-| 02:00 | **Hellopeople1923k**: Giraffe (FR) | **urstrulykaar1**: Peppermint Penguin (MFR), 2022 Birthday Cake |
-| 02:00 | **ZZZZ_ZETA**: Dango Penguins (MFR), Hot Doggo (R), Slime (MR), Tri-horned Treehopper (MFR) | **lemon55001**: Owl (FR) |
-| 02:00 | **camiilita_7w7**: Strawberry Hatchlings, Samoyed (M), Ride-A-Pet Potion ×2, Clownfish | **Humoriiiist**: Candicorn (R) |
-| 02:00 | **lo0vyyu**: Crystal Egg ×18 | **ING3NU0US**: Ride-A-Pet Potion |
-| 02:00 | **PixiePawsTrade**: Dragonfruit Fox ×8 | **NikoTheCatLoverHere**: Strawberry Hatchlings |
-| 02:00 | **P0LTERGEISST**: Ride-A-Pet Potion | **Paulo_killer2351k**: Crystal Egg ×18 |
-| 02:00 | **is_Hector**: Horse And Carriage, Hermit Crab (MR) | **wavehrt**: Goat |
-| 02:00 | **santii_css**: Strawberry Shortcake Bat Dragon (FR), Arctic Reindeer (FR), Queen Bee (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **hanb3ki**: Strawberry Penguin (MFR) |
-| 02:00 | **Maexnzz**: Harp Seal (N), Peahen, Chihuahua | **camiilita_7w7**: Zombie Wolf (NFR) |
-| 02:00 | **01xfzv**: Slime (R) | **V1v1dcor3**: Fly-A-Pet Potion |
-| 02:00 | **skyilmi**: Sushi Penguin, Kiwi, Cake Friend, Sunrise Duckling, Kitty Bat (R), Happy Duckling, Bunny Swirl, Koala (R) ×2, Pupcicle, Frog (R), Chihuahua, Clownfish, Strawberry Shortcake Ducky, Praying Mantis, Amami Rabbit ×2, Flower Power Duckling | **Kali_girl790**: Munchkin Cat |
-| 02:00 | **2kDisappointment**: Haetae (FR), Dalmatian (FR) | **Angelbatista_me2**: Balloon Unicorn (FR) |
-| 02:00 | **fqshiondiary**: Lion Cub (MFR), Sheeeeep (MFR), Groundhog (MFR), Pink Heart Glasses | **buunniiwuunnii**: Bush Elephant (MFR), Matcha Cat (MFR) |
+| 02:11 | **blvvyiiskiies**: Strawberry Shortcake Bat Dragon Backpack, Cattuccino (N) | **jayden_5757xx**: Chocolate Dutch Guinea Pig (N) |
+| 02:11 | **Yone_sl**: Golden Walrus (NR) | **WeiYing_Editor**: Ride-A-Pet Potion ×4 |
+| 02:11 | **sophie_x0xo**: Maine Coon (MR) | **Lianana53**: Crystal Egg ×18 |
+| 02:11 | **Halaaa7397**: Fly-A-Pet Potion ×4 | **ClxudsandRxin**: Irish Water Spaniel (R) |
+| 02:11 | **Kailaffie**: Mini Pig (FR), Cow (FR), Sugar Glider, Turtle (FR), Strawberry Hatchlings, Cerberus (NFR), Spring Bunny Hood | **MaxSpeeeed**: Crow (FR) |
+| 02:11 | **Xx_lxmwXx**: Bunny Swirl (MFR) | **Loverliere4**: Snowball Pug (M), Pet Handler Pro Certificate |
+| 02:11 | **Xx_lxmwXx**: Skelicorn | **Bika_1234886**: Paint Sealer |
+| 02:11 | **rainthatxx**: Christmas Pudding Pup (MFR) | **SubtoDeathlySword**: Strawberry Hatchlings ×5 |
+| 02:11 | **Lolbaddie1205**: Cow (FR), Narwhal (MFR) | **Lizzosugai**: Slime (MFR), Shadow Dragon Ducky (MFR) |
+| 02:11 | **Lvrsbrii**: Albino Monkey (MFR) | **Cutesyy_jara**: Strawberry Hatchlings (MFR) |
+| 02:11 | **Yuqikwqk**: Pancake Stack | **icedmatchayummy**: Chocolate Dutch Guinea Pig ×2 |
+| 02:11 | **ButterMjlk**: Mochi Meow (N), Admin Abuse Egg ×3, Ezo Flying Squirrel | **KAIRA_5882**: Sushi Penguin |
+| 02:11 | **Heartz4_alizee**: Hooray Pink Mega Neon Paint, Velvet Fuchsia Mega Neon Paint | **KAIRA_5882**: Candyfloss Mega Neon Paint |
+| 02:11 | **add1wxDDD**: Strawberry Hatchlings ×4 | **ImNotKesnielGaming**: Strawberry Shortcake Bat Dragon (FR) |
+| 02:11 | **Ashtonlollol1234**: Queen Bee (MFR) | **you35o**: Alpaca (FR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
