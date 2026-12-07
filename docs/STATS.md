@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 07:31 UTC by the scrape workflow._
+_Updated 2026-12-07 07:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 07:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 53,087 | 2026-12-07T07:30 |
-| elve | 27 | 126,229 | 2026-12-07T07:31 |
+| amvgg | 27 | 53,403 | 2026-12-07T07:40 |
+| elve | 27 | 127,004 | 2026-12-07T07:40 |
 
-## AMVGG completed trades: 125,024 total
+## AMVGG completed trades: 125,033 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 1,313 |
+| 2026-12-07 | 1,322 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 07:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:36 | **kneesurgeryreminder**: Unicorn (N) | **xiparo**: Waffle Wyrm (M), Ezo Flying Squirrel (N) ×2 |
+| 07:36 | **dunkrow2564**: Fly-A-Pet Potion | **feliandfio**: Ezo Flying Squirrel ×16 |
+| 07:36 | **dunkrow2564**: Fly-A-Pet Potion | **trustliars**: Ezo Flying Squirrel ×12 |
+| 07:36 | **YerlyDiSar45**: Ezo Flying Squirrel ×6 | **hannawoo**: Ride-A-Pet Potion |
+| 07:36 | **talilols**: Dragonfruit Fox, Gemstone Egg | **NastiGora**: Dragonfruit Fox |
+| 07:36 | **Omar2002548**: Copycat (N), Mouse (M), Fire Foal ×16 | **marinajey**: Copycat (N) |
+| 07:36 | **xiparo**: Ezo Flying Squirrel ×18 | **elle6454**: Fly-A-Pet Potion, Ride-A-Pet Potion, Dog |
+| 07:36 | **Spongebobgivingbirth**: Dragonfruit Fox ×7 | **Frog1234ds**: Strawberry Hatchlings |
+| 07:36 | **ImNotKesnielGaming**: Alley Cat (MR) | **gimanhii**: Strawberry Shortcake Bat Dragon (FR) |
 | 07:30 | **Spongebobgivingbirth**: Dragonfruit Fox ×14 | **10kxkaash**: Strawberry Hatchlings ×2 |
 | 07:30 | **stich_life1234**: Ezo Flying Squirrel ×11 | **Sakura_monoclez**: Sloth (N), Frog (NR) |
 | 07:30 | **LlLITHH_00**: Crystal Egg ×18 | **eeliasxcx**: Ride-A-Pet Potion |
 | 07:30 | **Lordjayyq**: Lunar Gold Tiger (NFR), Skelicorn (NFR), Guardian Lion (R), Mushroom Friend (R) | **TheGodx555**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
 | 07:30 | **Ambiiixo**: Rainbow Maker | **iigr1z2ly**: Cow (FR) ×2 |
 | 07:30 | **evade95737**: Gemstone Egg, Pomeranian (N), Orca (N) | **Lordjayyq**: Ride-A-Pet Potion |
-| 07:30 | **alina39482**: Musk Ox (M) | **OnlyMeOlia**: Fly-A-Pet Potion ×4 |
-| 07:30 | **FrostedCake20**: Candicorn (FR), Arctic Dusk Dragon (FR), Dragonfruit Fox ×8 | **AzamatR11**: Cow (FR) |
-| 07:30 | **gag_tradeacc**: Ezo Flying Squirrel (M) ×3 | **azxpredxtorn**: Strawberry Hatchlings |
-| 07:30 | **kourabies31415**: Lion (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **ADOPTME_TRADER0510**: Kangaroo (FR) |
-| 07:30 | **Trxpz_hxr**: Strawberry Hatchlings, Pupcicle | **GainnizDizzy**: Strawberry Hatchlings |
-| 07:30 | **Shynisocool**: Cabbit (MFR), Chocolate Chip Bat Dragon (FR), Strawberry Hatchlings | **ThatgirlAyano**: Balloon Unicorn (FR) ×2 |
-| 07:30 | **aur32321**: Ezo Flying Squirrel (N) ×4 | **ashlullabi**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
-| 07:30 | **unapologetic0_o**: Shark (MFR), Toy Monkey (MFR), Skele-Rex (MFR), T-Rex (MFR), Business Monkey (MFR), Pumpkin Friend (MFR) | **mawifa123**: Goat (MFR) |
-| 07:30 | **deprssdgirls**: Goose (FR), Giant Anteater (R), 2022 Birthday Cake | **Hikonik**: Strawberry Shortcake Bat Dragon (FR), Pupcake (N), Munchkin Cat (R) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
