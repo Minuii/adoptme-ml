@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 05:31 UTC by the scrape workflow._
+_Updated 2026-12-07 05:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 05:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 48,911 | 2026-12-07T05:30 |
-| elve | 27 | 119,123 | 2026-12-07T05:31 |
+| amvgg | 27 | 49,245 | 2026-12-07T05:40 |
+| elve | 27 | 120,007 | 2026-12-07T05:40 |
 
-## AMVGG completed trades: 124,721 total
+## AMVGG completed trades: 124,751 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 1,010 |
+| 2026-12-07 | 1,040 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 05:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:30 | **uehkkgfcg**: Cryptid (FR), Cow (FR), Werewolf (R), Pancake Stack, Fly-A-Pet Potion | **xyudrocher666**: Balloon Unicorn (FR) |
-| 05:30 | **MaxxieThePuppy**: Unicorn (MFR), Ice Moth Dragon (MFR), Goat (FR) | **jotiixh**: Cupid Dragon (NFR) |
-| 05:30 | **DENVERYOURSS**: Arctic Reindeer (FR), Turtle (NFR) | **mvqiie**: Strawberry Shortcake Bat Dragon (NFR) |
-| 05:30 | **revzaos**: Crow (FR), Cow (FR) | **NummieNummiegirl**: Balloon Unicorn (FR), Toaster Hat |
-| 05:30 | **realmarkayy**: Cow | **Z1NCHES**: Angel Wings |
-| 05:30 | **gold08108**: Fossa (MFR), Cake Friend (NFR) | **darina_2011m**: Fly-A-Pet Potion ×3 |
-| 05:30 | **Roble_2023**: Strawberry Hatchlings (R), Jester Dragon, Ice Cream Cone Hat | **reysabrita**: Jekyll Hydra (R) |
-| 05:30 | **cutiepieloly12**: Puptune, Penguin | **Xval_68**: Unfortunate Eyelashes |
-| 05:30 | **stellepretty**: Ezo Flying Squirrel (N) ×3 | **zxry_f0**: Fly-A-Pet Potion |
-| 05:30 | **s_coki**: Strawberry Shortcake Bat Dragon (FR), Strawberry Shortcake Bat Dragon (R), Chocolate Chip Bat Dragon (FR) ×2, Fairy Bat Dragon (R) | **UpscaleBar**: Owl (FR) |
-| 05:30 | **sweetie_pi48**: Panda (FR) | **zxry_f0**: Peach Owl, Squid |
-| 05:30 | **Magic_1234nya**: Purrowl ×10 | **NaFerNey_01**: Ride-A-Pet Potion |
-| 05:30 | **serspect**: Alpaca (NFR), Arctic Fox (NFR), Glacier Kitsune, Honey Badger ×2 | **maybenanaosaki**: Groundhog (MFR), Christmas Pudding Pup (MFR) |
-| 05:30 | **MEGAWARRIOR254**: Chocolate Chip Bat Dragon (FR), Seahorse (MFR), Ranger Beaver (N) | **Hikonik**: Phoenix (MFR), Sushi Penguin (MFR) |
-| 05:30 | **rvlixrisa**: Arctic Fox | **Xxxxashhhh**: Pet Handler Pro Certificate ×4 |
+| 05:40 | **lesasham1**: Ezo Flying Squirrel (N) | **Lily_190421**: Chocolate Dutch Guinea Pig |
+| 05:40 | **ALTAMERANO10**: Strawberry Hatchlings ×3 | **ViperOfTheUnderworld**: Chocolate Chip Bat Dragon (FR) |
+| 05:40 | **Insano_V48**: Snow Monkey (NR), Jester Dragon (R), Lion Cub | **Sxnny_Kylie**: Kangaroo (FR) |
+| 05:40 | **oo7446**: Kangaroo (NFR), Kangaroo (R) ×2, Cow (FR) | **004FAscend004**: Turtle (MFR) |
+| 05:40 | **Bianca65821**: Mythic Egg | **iiiPinkyBlossomx**: Crystal Egg ×7 |
+| 05:40 | **Killkillmaster2345**: Owlbear (MFR) | **Cinzsins**: Jousting Horse (MFR), Goldhorn (MR) |
+| 05:40 | **Trixcaughtlackin**: Copycat (R), Fly-A-Pet Potion | **musiicals**: Ice Golem (R), Ice Wolf, Polar Bear (R) |
+| 05:40 | **Mashka02015**: Chameleon, Mexican Wolf (N), Stygian Owl (N), Ezo Flying Squirrel, Granny Wolf (N), Princess Mare (N), Pinkypillar (N), Ms. Muffet (N), Purrowl | **Renn112218**: Ride-A-Pet Potion |
+| 05:40 | **toypokemo8**: Evil Unicorn (FR) | **SavannyTheGreatz**: Strawberry Shortcake Bat Dragon (FR) ×2 |
+| 05:40 | **iiiPinkyBlossomx**: Crystal Egg ×15 | **cxastlez**: Ride-A-Pet Potion |
+| 05:40 | **elpepexunu0**: Halloween White Ghost Dragon (FR) | **Xxxxashhhh**: Fly-A-Pet Potion ×2 |
+| 05:40 | **luvyerh**: Cow (FR) | **elchris2008**: Crocodile, Lion, Ride-A-Pet Potion ×6, Fly-A-Pet Potion ×2 |
+| 05:40 | **SalsabilaMoon11**: Binturong | **pankrasiia**: Paint Sealer ×9 |
+| 05:40 | **Legion_Army15**: Chihuahua ×9, Ride-A-Pet Potion | **Itzz_Lizzy09**: Shadow Dragon Ducky (M) |
+| 05:40 | **gamerAlLiSOn1**: Aurora Fox (MFR), Rainbow Maker, Tiny Wings, Ice Cream Cone Hat, Strawberry Hatchlings | **ice_ido**: Border Collie (MFR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
