@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 21:16 UTC by the scrape workflow._
+_Updated 2026-12-07 21:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 21:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 82,271 | 2026-12-07T21:15 |
-| elve | 27 | 178,004 | 2026-12-07T21:16 |
+| amvgg | 27 | 82,632 | 2026-12-07T21:25 |
+| elve | 27 | 178,765 | 2026-12-07T21:25 |
 
-## AMVGG completed trades: 128,505 total
+## AMVGG completed trades: 128,559 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 4,794 |
+| 2026-12-07 | 4,848 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 21:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:15 | **LieuweGeerte07**: Ezo Flying Squirrel (N) ×4 | **Dian5410**: Ride-A-Pet Potion ×3 |
-| 21:15 | **llauurie**: Chihuahua ×3, Chocolate Dutch Guinea Pig, Pomeranian ×2 | **TTZombeymaudado**: Pet Handler Pro Certificate |
-| 21:15 | **yukixs_kenyusk**: Cabbit (FR), Strawberry Hatchlings (FR) | **DesignedRose**: Chocolate Chip Bat Dragon (FR) |
-| 21:15 | **wolllll11**: Shiba Inu ×2, Crimson Cape | **kaze_19364**: Retired Egg ×9 |
-| 21:15 | **kokoliam17**: Candicorn (MFR), Candicorn (FR) ×2, Candicorn ×4 | **AseesCr7GoesBoom**: Strawberry Tortle (MFR) |
-| 21:15 | **diego20731**: Owl (FR), Ride-A-Pet Potion | **AseesCr7GoesBoom**: Strawberry Tortle ×18 |
-| 21:15 | **Dylan_87485**: Many Mackerel (NFR) | **Xxfortnite401kxX**: Grim Dragon (FR) |
-| 21:15 | **N0ELSV1BE**: Mummy Spider ×2, Peachick, Otter (N), Abyssinian Cat | **MusiaPushin**: Paint Sealer ×4 |
-| 21:15 | **Chikenburger2354**: Gemstone Egg | **Mia_kat1810**: Christmas Pudding House |
-| 21:15 | **frecalsplogeok9**: Mule | **ceyikaro**: Crystal Egg ×18 |
-| 21:15 | **Ush_8044**: Cryptid (FR) | **Iuminqs**: Alpaca (NFR) |
-| 21:15 | **JollyReindeerr**: Siamese Cat (NFR), Siamese Cat (N), Goose (R), Alpaca ×2, Sugar Glider (R) | **HRIIIS616**: Alpaca (NR), Mini Pig (NFR), Ride-A-Pet Potion ×3 |
-| 21:15 | **TTZombeymaudado**: Fly-A-Pet Potion, Scarecrow Crow | **zephyrgoatt**: Chocolate Dutch Guinea Pig, 2022 Birthday 5 Badge |
-| 21:15 | **kxrinavsp**: Strawberry Hatchlings ×2, Ginger Cat (MFR) | **xXxLittle_girlx**: Copycat (NFR), Copycat |
-| 21:15 | **Noahisthebestaltx**: Pancake Stack, Angus Cow (M) | **Lekssa**: Dango Penguins ×2 |
+| 21:25 | **alipolinax**: Cotton Candy Stand, Hotdog Stand, Snow Cone Stand ×2 | **Thesheeeeesh_god**: Ride-A-Pet Potion |
+| 21:25 | **Vel3vet_yes**: Strawberry Hatchlings ×2 | **cheyatdey05**: Turtle (FR) |
+| 21:25 | **KimikoYuka**: Strawberry Hatchlings ×4 | **queenmaria0808**: Strawberry Hatchlings (NFR) |
+| 21:25 | **dkkdddydddu**: Strawberry Hatchlings (FR), Strawberry Hatchlings | **MaxxieThePuppy**: Siamese Cat (FR) |
+| 21:25 | **critiyana**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Candicorn | **maxi_musen12**: Shrew (NR) |
+| 21:25 | **ktchamdaan**: Turtle (NFR), Turtle (FR), Cow (FR), Candicorn (R) | **Illitfofasbr2**: Haetae (FR) |
+| 21:25 | **El1kTT**: Strawberry Hatchlings (FR), Alicorn (N) | **playshugerpup**: Unicorn (MFR) |
+| 21:25 | **Pancakes7240**: Tortuga de la Isla (MFR), Rainbow Maker | **MARSSUNDAE**: Honey Badger (MFR), Puffin (MFR) |
+| 21:25 | **lirancraft**: Cow (FR) | **DragonjJDusta107130**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×10, Dragonfruit Fox (N) |
+| 21:25 | **Honey_Bear902**: Copycat, Bunny Swirl (MR), Flaming Fox (FR) | **luli_DECADENCIA**: Strawberry Hatchlings (FR) |
+| 21:25 | **zerotocupiddragon**: Cabbit (FR) | **Foradopmetrades**: Peppermint Penguin (FR) |
+| 21:25 | **ItzLivi1**: Fairy Bat Dragon (FR) | **GOPNIK_05055**: Candicorn (FR), Fly-A-Pet Potion ×4 |
+| 21:25 | **vivvlly**: Copycat | **Ksysha0204**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 21:25 | **Katya_fruis**: Balloon Unicorn (FR) | **princessypoop**: Giant Panda (FR), Cow |
+| 21:25 | **Brooklyn_Ohio**: Cow (NFR), Siamese Cat (FR), Dango Penguins ×4, Ride-A-Pet Potion | **dadjio6alt**: Evil Unicorn (FR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
