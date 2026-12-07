@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 15:15 UTC by the scrape workflow._
+_Updated 2026-12-07 15:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 15:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 69,012 | 2026-12-07T15:15 |
-| elve | 27 | 154,826 | 2026-12-07T15:15 |
+| amvgg | 27 | 69,391 | 2026-12-07T15:25 |
+| elve | 27 | 155,852 | 2026-12-07T15:25 |
 
-## AMVGG completed trades: 126,659 total
+## AMVGG completed trades: 126,730 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 2,948 |
+| 2026-12-07 | 3,019 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 15:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:15 | **Caliscat22**: Fly-A-Pet Potion | **edgythey**: Dragonfruit Fox (R) |
-| 15:15 | **IshAshtly**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **love_73659**: Sakura Spirit (FR) |
-| 15:15 | **gamercaty6**: Strawberry Hatchlings, Scarebear | **Ksania3320**: Crocodile (R) |
-| 15:15 | **Antonnyalexander2009**: Owl (R), 2022 Birthday Cupcake Shoes | **lockefoo**: Cow (MFR) |
-| 15:15 | **Lizzaa77**: Fly-A-Pet Potion | **nloxri**: Ice Wolf |
-| 15:15 | **LacriMosa_11**: Strawberry Shortcake Bat Dragon (R), Arctic Fox, Lion Cub (FR), Fly-A-Pet Potion, Boohoo | **Krevetka1057**: Dalmatian (R) |
-| 15:15 | **11Anime_Love1**: Cow (NFR), Cabbit (FR) | **Hello_dor2323**: Evil Unicorn (FR) |
-| 15:15 | **kourabies31415**: Christmas Pudding Pup | **smooike**: Ride-A-Pet Potion ×5 |
-| 15:15 | **Cheeky_Chops221**: Peppermint Penguin (FR), Kangaroo (FR), Albino Monkey (R), Spring Bunny Hood, Ride-A-Pet Potion | **affecting**: Cow (NFR) |
-| 15:15 | **YerlyDiSar45**: Ezo Flying Squirrel ×6 | **RocketV2699**: Drake |
-| 15:15 | **hiyoo689**: Strawberry Hatchlings (NFR), Copycat (NR) | **ZzzTrades7**: Jester Dragon (MFR), Sakura Spirit, Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 15:15 | **Pudding1288**: Sunflower Friend (M), Violet Friend (M) | **XxLipton_LemonxX**: Ride-A-Pet Potion |
-| 15:15 | **RennatsyraCX**: Dragonfruit Fox (NR), Dragonfruit Fox (N) ×2 | **yeetimaheadout7**: Grim Dragon (FR) |
-| 15:11 | **evvelxy**: Balloon Unicorn (FR), Lunar Moon Bear (N) | **MandelaAdoptMe**: Parrot (FR), Crocodile |
-| 15:11 | **xaviel_8**: Alicorn ×5 | **yougoobalink**: Ride-A-Pet Potion |
+| 15:25 | **OlenaBros**: Ezo Flying Squirrel ×8 | **Th3y1uv_vanessa**: Ride-A-Pet Potion |
+| 15:25 | **EthanNovaZoom2024**: Candyfloss Chick (R) | **thescriptofficials**: Ride-A-Pet Potion ×18 |
+| 15:25 | **Whitemen5323**: Lion (FR), Border Collie ×2, Ride-A-Pet Potion | **Miner_Beast34**: Mini Pig |
+| 15:25 | **JulieYeo_1234**: Fairytale Egg ×16 | **s6tzx**: Ezo Flying Squirrel |
+| 15:25 | **pluniae**: Cattuccino | **officalyogurt_cherry**: Retired Egg ×18 |
+| 15:25 | **poly0950**: Ride-A-Pet Potion | **s6tzx**: Thinking Hat |
+| 15:25 | **euyd0**: Strawberry Shortcake Bat Dragon Backpack | **3FFEGREEG**: Ride-A-Pet Potion ×6 |
+| 15:25 | **s6tzx**: Chocolate Dutch Guinea Pig, Pupcake | **vanistillhere**: Fly-A-Pet Potion |
+| 15:25 | **honeydew_pancakes101**: Ice Cream Cone Hat | **elchakalit_0**: Dango Penguins ×3 |
+| 15:25 | **wjredmind**: Werewolf, Fly-A-Pet Potion, Ride-A-Pet Potion, Hare | **SilaEnte**: Ring-Tailed Lemur (R), Happy Clam, Owlbear (FR), Flaming Fox (NFR) |
+| 15:25 | **guilhermin89**: Ring-Tailed Lemur (NR), Happy Duckling (MFR), Brown Bear (NFR), Green-Chested Pheasant (MFR), Pirate Hermit Crab (NR), Evil Unicorn (FR), Fairy Bat Dragon (FR), Groundhog (NR) | **theseller63**: Owl (FR), Ride-A-Pet Potion |
+| 15:25 | **SparkDriftPix3lat3d2**: Cow (FR), Ride-A-Pet Potion ×3 | **sonya_li747**: Goose (FR) |
+| 15:25 | **MashmallowKitt**: Ezo Flying Squirrel ×8 | **Kyla_hell789**: Ride-A-Pet Potion |
+| 15:25 | **danilxxx06_pop**: Kiwi Kiwi ×2, Scarecrow Crow, Chihuahua | **IsaKatze3001**: Ride-A-Pet Potion |
+| 15:25 | **cutiemoonplalmira**: Pretty Pony (MR) | **cakilla28**: Moon Rabbit (MFR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
