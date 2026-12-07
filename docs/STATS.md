@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 06:41 UTC by the scrape workflow._
+_Updated 2026-12-07 06:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 06:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 51,317 | 2026-12-07T06:40 |
-| elve | 27 | 123,629 | 2026-12-07T06:40 |
+| amvgg | 27 | 51,494 | 2026-12-07T06:45 |
+| elve | 27 | 123,686 | 2026-12-07T06:46 |
 
-## AMVGG completed trades: 124,890 total
+## AMVGG completed trades: 124,903 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 1,179 |
+| 2026-12-07 | 1,192 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 06:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:45 | **Tanay_789**: Strawberry Shortcake Bow | **4mihka24**: Pain au Chat ×2 |
+| 06:45 | **MatthewTheJitAlt**: Cryptid (FR) | **Bex0100**: Strawberry Shortcake Bat Dragon (NFR) |
+| 06:45 | **vivi_ivyyy**: Gecko Ducky, Red Panda Ducky, Glyptodon Ducky, Rubber Ducky ×2 | **SipeSipuli**: Blue Cat ×3 |
+| 06:45 | **ItsMehCrystalPlays**: Retired Egg ×18 | **0o0Username0o0**: Bubblegeist ×3 |
+| 06:45 | **Pineapple67051**: Giraffe (FR) | **ivrquiz**: Cryptid (NFR), Cryptid (FR) |
+| 06:45 | **zpro_jumpeur**: Ezo Flying Squirrel ×18 | **kakasha_156**: Ride-A-Pet Potion ×2 |
+| 06:45 | **loiol1004**: Hermit Crab (NR), Hermit Crab ×3, Mole ×5 | **Noyniya**: Ride-A-Pet Potion |
+| 06:45 | **shiromeowi**: Pet Handler Pro Certificate | **headshotw0**: Festive Stocking Shoes, Popsicle Stroller, Puppy Plush, Elf Plush, Strawberry Toast Flying Disc |
+| 06:45 | **Jeheon07**: Dango Penguins (MFR), Phoenix (MFR), Fly-A-Pet Potion ×2 | **camiilita_7w7**: Strawberry Hatchlings (NFR) |
+| 06:45 | **muniradypa**: Happy Duckling, Sunrise Duckling | **Noyniya**: Ride-A-Pet Potion |
+| 06:45 | **V1RTU3LL0**: Owl (NFR), Royal Palace Spaniel (MR), Golden Lettuce, Ride-A-Pet Potion ×4 | **Z1NCHES**: Parrot (NFR), Crow (FR), Cow (R) |
+| 06:45 | **katie_cutepoortorich**: Candicorn (R), Latte Kitsune (NFR), Dragonfruit Fox (NFR) | **daisyhiiibu**: Chocolate Chip Bat Dragon (FR) |
+| 06:45 | **Shayreen1234**: Pancake Stack, Glider | **Elmasinsano_392**: Lynx (N) |
 | 06:40 | **Salteggs15**: Chocolate Dutch Guinea Pig ×2, Moose Calf (N) | **DRA25466**: Strawberry Hatchlings |
 | 06:40 | **pl4t0n1c_b00m**: Fly-A-Pet Potion ×6, Pink Cat (R) | **flears_brai**: Haetyphoon ×4 |
-| 06:40 | **killerman_xd1**: Haetyphoon ×3 | **labis3446**: Strawberry Hatchlings |
-| 06:40 | **littlshylover**: Ride-A-Pet Potion, Fossil Egg, Urban Egg, Ocean Egg | **ShadowlUEl**: Pancake Stack |
-| 06:40 | **hello_oliya**: Jellyfish (R) | **stich_life1234**: Munchkin Cat |
-| 06:36 | **Wraith_Cyber322**: Retired Egg ×18 | **XOBVSJAZIONX**: Blue Cat Ear Headphones |
-| 06:36 | **0Neizvestnost0**: Ram (FR), Retired Egg ×12 | **rasediva**: Fly-A-Pet Potion |
-| 06:36 | **elpepexunu0**: Fairy Bat Dragon (FR) | **CookieBawn**: Fly-A-Pet Potion ×13 |
-| 06:36 | **Hungry_Sleppy**: Siamese Cat, Unicorn Horn, Rain Cloud Hat, 2022 Birthday Party Horn, Tiny Wings, Munchkin Cat, Copycat (N) | **PugpunterZev**: Mini Pig (NFR) |
-| 06:36 | **jake_andrew417**: Werewolf (MFR), Scarebear (MFR) | **AaronsAltAcc223**: Frost Unicorn (MFR) |
-| 06:36 | **sarahang3la**: Snorgle (M), Beluga Whale (M) | **Alphaaaa_12**: Ezo Flying Squirrel ×8 |
-| 06:36 | **KimViki**: Ezo Flying Squirrel (N), Clockwork Mouse (N), Clockwork Mouse ×3, Golden Egg, Orangutan (N), Stitches, Cattuccino, Mahi Mahi (N) | **ii_kiiv**: Chocolate Dutch Guinea Pig, Ride-A-Pet Potion |
-| 06:36 | **dffcgcfyvg1**: Haetyphoon (FR) | **DreamyDevilina**: Fly-A-Pet Potion ×2, Gemstone Egg |
-| 06:36 | **adriel_24k**: Strawberry Hatchlings (NR) | **camiilita_7w7**: Cherry-On-Top, Pink Cat, Goat, Ballet Swan, Harp Seal (N), Pink Heart Glasses, Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 06:36 | **IIlllllIIllllIIIll**: Tiny Wings ×2, Spring Bunny Hood | **hawkmytuahimtherizz**: 2022 Birthday Party Hat |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
