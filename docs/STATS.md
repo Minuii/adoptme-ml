@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 21:56 UTC by the scrape workflow._
+_Updated 2026-12-07 22:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 21:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 83,704 | 2026-12-07T21:55 |
-| elve | 27 | 180,615 | 2026-12-07T21:55 |
+| amvgg | 27 | 83,880 | 2026-12-07T22:00 |
+| elve | 27 | 180,694 | 2026-12-07T22:01 |
 
-## AMVGG completed trades: 128,696 total
+## AMVGG completed trades: 128,706 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 4,985 |
+| 2026-12-07 | 4,995 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 21:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:00 | **ste1rd**: Fly-A-Pet Potion | **XxBroke_LolxX**: Pet Handler Pro Certificate |
+| 22:00 | **add1wxDDD**: Strawberry Hatchlings ×3, Ride-A-Pet Potion ×2 | **brooke_cook26**: Chocolate Chip Bat Dragon (FR) |
+| 22:00 | **erickproari**: Mr. Whiskerpips ×2 | **sSad859**: Ride-A-Pet Potion |
+| 22:00 | **No_R3gretz**: Happy Clam (MFR), Chocolate Dutch Guinea Pig (MFR), Billy Goat (MR) | **atracttion**: Silverback Gorilla (M) |
+| 22:00 | **kBaC_9l6**: Siamese Cat (N) | **lxngingheart**: Strawberry Hatchlings ×5 |
+| 22:00 | **xXVeryCuteCowXx**: Nessie (MFR) | **sweetn6thing**: Rainbow Maker, Tiny Wings |
+| 22:00 | **ni1zuua**: Reindeer, Cotton Candy Hat, Ride-A-Pet Potion | **TESTACC1114_0**: Cattuccino (M) |
+| 22:00 | **Syzmnshxcm**: Owlbear (NFR) | **VONMANDY**: Arctic Fox, Snow Monkey (NR), Velocirooster, Haetyphoon |
+| 22:00 | **Dima_98909**: Rain Cloud Hat | **firegrumpjaw**: Dango Penguins ×11 |
+| 22:00 | **Hedgehogo12**: Ride-A-Pet Potion | **9Bunny6498**: Ezo Flying Squirrel ×9 |
 | 21:55 | **yagami_light171**: Fly-A-Pet Potion | **pecrylover123**: Ride-A-Pet Potion ×2 |
 | 21:55 | **SugarCookieGirly33**: Ride-A-Pet Potion ×4 | **TehMostDepressedGirl**: Ballet Swan |
 | 21:55 | **Gabriele143love**: Kangaroo (R), Red Dutch Guinea Pig (NR), Tilcayo, Christmas Pudding Pup (NFR), Zombie Wolf (MFR), Dango Penguins (N), Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×2 | **OMGATERGFF**: Cryptid (FR) |
 | 21:55 | **ni1zuua**: Lynx (MR), Tarsier (MFR) | **cirocrack2020**: Toaster Hat, Pain au Chat (M), Spring Bunny Hood, Narwhal (MR) |
 | 21:55 | **Polina0_queen9**: Ballet Swan (F) | **SugarCookieGirly33**: Ride-A-Pet Potion ×4 |
-| 21:55 | **adorespoppyx**: Queen Bee (MFR), Dragonfruit Fox (MFR), Black Springer Spaniel (MFR), Snowball Pet (MFR) | **cuthbertbean**: Sheeeeep (MFR) |
-| 21:55 | **cirocrack2020**: Fly-A-Pet Potion | **9Bunny6498**: Ezo Flying Squirrel ×18 |
-| 21:55 | **Shxdow_scxobs**: Shadow Dragon Ducky (N), Shadow Dragon Ducky ×2 | **Jorge4985**: Pet Handler Pro Certificate |
-| 21:55 | **marvinsdxe**: Cryptid | **sleepy_s0ren**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
-| 21:55 | **adorespoppyx**: Silly Duck (MFR), Gecko (MFR), Vampire Dragon | **Kam_cios626**: Queen Bee (MFR) |
-| 21:55 | **sjkshwiei**: Pig (FR) | **hi8186571**: Ride-A-Pet Potion ×10 |
-| 21:55 | **muniradypa**: Halloween Evil Dachshund ×4 | **Jorge4985**: Ride-A-Pet Potion |
-| 21:55 | **Fredka0100**: Latte Kitsune (MFR), Spring Bunny Nose | **qlltm**: Unicorn Horn, Rain Cloud Hat, Toaster Hat |
-| 21:55 | **mk1qez**: Cotton Candy Hat | **lxngingheart**: Ride-A-Pet Potion |
-| 21:55 | **0n1yAlaina**: Crystal Egg ×5 | **Simonegamer16pro**: Officer Gibbon, Black Moon Bear, Gorilla |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
