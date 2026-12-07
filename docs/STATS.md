@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 01:31 UTC by the scrape workflow._
+_Updated 2026-12-07 01:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 01:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 40,279 | 2026-12-07T01:30 |
-| elve | 27 | 104,062 | 2026-12-07T01:31 |
+| amvgg | 27 | 40,688 | 2026-12-07T01:40 |
+| elve | 27 | 105,016 | 2026-12-07T01:40 |
 
-## AMVGG completed trades: 124,013 total
+## AMVGG completed trades: 124,030 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 302 |
+| 2026-12-07 | 319 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 01:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:30 | **C0AT_GUYY**: Arctic Reindeer (FR), Munchkin Cat (MFR), Munchkin Cat (NR), Jousting Horse (MFR), 2022 Birthday Cake, 2022 Birthday Party Hat, Angel Wings | **blushbyelle**: Arctic Reindeer (MFR), Ice Cream Cone Hat |
-| 01:30 | **reserbadong2**: Cryptid (NFR) | **literallygummy**: Unicorn Horn, Mini Pig (FR), Rainbow Maker, 2022 Birthday Party Horn, Tiny Wings, Ice Cream Cone Hat, Alpaca (NFR), Spring Bunny Hood |
-| 01:30 | **PixiePawsTrade**: Dragonfruit Fox ×8 | **haylie90kmkh**: Strawberry Hatchlings |
-| 01:30 | **cokolinnooo**: Bunny Swirl (NR), Cattuccino (N) | **hyatigidig**: Bunny Swirl (NFR) |
-| 01:30 | **Computerdude127**: Shark Puppy | **cotoncanew**: Ride-A-Pet Potion ×14 |
-| 01:30 | **Paulo_killer2351k**: Crystal Egg ×18 | **hdhvdyjx**: Ride-A-Pet Potion |
-| 01:30 | **deathhrosee**: Turtle (NFR), 2022 Birthday Party Horn, Pet Handler Pro Certificate | **elchris2008**: Cherry-On-Top, Halo |
-| 01:30 | **nucIearseasonss**: Copycat (MFR), Velocirooster (MFR), Rain Cloud Hat, Frostbite Bear | **Reizo_08**: Balloon Unicorn (FR) |
-| 01:30 | **stxrm_m1ss1ng**: Happy Clam (NFR), Moose Calf | **sleepy_s0ren**: Jester Dragon (NFR) |
-| 01:30 | **Tellaannas**: Fairytale Egg ×11 | **cat20112027**: Ezo Flying Squirrel |
-| 01:30 | **adoptme4lyyfe**: Flamingo, Lion (FR) | **Lozzza030**: Peppermint Penguin (FR) |
-| 01:30 | **unicorncraftdiy**: Fly-A-Pet Potion | **jackrobb24**: Dango Penguins |
-| 01:30 | **Winterfame1225**: Black-Footed Ferret (MR) | **Vikakelera**: Ride-A-Pet Potion |
-| 01:30 | **alexgameminecraft**: Candicorn (FR), Cuddly Candle | **xXgweeii**: Werewolf (FR) |
-| 01:30 | **1shho0n**: Munchkin Cat, Moon Rabbit (N), Guardian Lion (R) | **mm2onlytrading**: Strawberry Hatchlings |
+| 01:40 | **0MGXALIS**: Ice Cream Hermit Crab (MFR) | **129x956**: Apple Owl (MFR), Influencer Gibbon (MFR) |
+| 01:40 | **Angelbatista_me2**: Border Collie | **jayleigh_bugg**: Strawberry Hatchlings (FR) |
+| 01:40 | **camryeeno**: Blazing Lion (FR) | **L_person21**: Grim Dragon (FR), Siamese Cat (R), Candicorn (FR), Werewolf (R), Jekyll Hydra (FR) |
+| 01:40 | **MaxSpeeeed**: Bush Elephant (MFR), Goat (MFR), Orchid Butterfly (FR) | **North_weastt**: Giraffe (FR) |
+| 01:40 | **Seach3l_1**: Elephant, Kiwi Kiwi, Ride-A-Pet Potion | **h1sluhvr**: Candicorn |
+| 01:40 | **006Erpolin666**: Unicorn (N) | **Frs_88xx**: Ezo Flying Squirrel ×12 |
+| 01:40 | **mhdX_X**: Turtle (FR) | **blaezi19**: Fairy Bat Dragon (FR) |
+| 01:40 | **Paulo_killer2351k**: Crystal Egg ×18 | **Terranese**: Ride-A-Pet Potion |
+| 01:40 | **lamacory**: Cow, Turtle (FR), Dragonfruit Fox ×2, Fly-A-Pet Potion ×2 | **elliegrindingxx**: Hedgehog (FR) |
+| 01:40 | **aylacool45**: Unicorn Horn, 2022 Birthday Party Horn, Candicorn (FR) | **Idiolyn**: Siamese Cat (NR) |
+| 01:40 | **cristopher17165**: Ezo Flying Squirrel (M) ×2 | **dojejebegsid**: Strawberry Tortle |
+| 01:40 | **HeartsForEli_1406**: 2022 Birthday Cupcake Shoes, Ezo Flying Squirrel ×5, Pink Butterfly Wings | **ClxudsandRxin**: Unicorn Horn |
+| 01:40 | **skyilmi**: Mini Schnauzer (NFR) | **bxbyz_m0odz**: Groundhog (R) |
+| 01:40 | **ugor1985**: Hot Doggo (R) | **ssillymizukii**: Goose (FR) |
+| 01:40 | **Sabanaoepd9**: Dalmatian (NFR) | **y2kur4nus**: Giant Panda (FR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
