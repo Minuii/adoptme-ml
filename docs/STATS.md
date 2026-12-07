@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 12:56 UTC by the scrape workflow._
+_Updated 2026-12-07 13:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 12:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 64,068 | 2026-12-07T12:55 |
-| elve | 27 | 145,922 | 2026-12-07T12:55 |
+| amvgg | 27 | 64,219 | 2026-12-07T13:00 |
+| elve | 27 | 145,980 | 2026-12-07T13:01 |
 
-## AMVGG completed trades: 125,985 total
+## AMVGG completed trades: 126,014 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 2,274 |
+| 2026-12-07 | 2,303 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 12:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:55 | **Doggylovertucker**: Goose (NFR) | **cosa_azul**: Hot Doggo (FR), Unicorn Horn, Cow (FR) |
-| 12:55 | **Shots_oj**: Tilcayo (FR) | **KTVBD123**: Kangaroo (FR) |
-| 12:55 | **itsbeaspeciale**: Cryptid (FR) | **TheKindAndOnly**: Dango Penguins (M) ×4, Ride-A-Pet Potion |
-| 12:55 | **pankrasiia**: Paint Sealer ×15 | **rblxxels**: Ride-A-Pet Potion |
-| 12:55 | **si_altconsida67**: Kangaroo (NFR), Fly-A-Pet Potion ×2 | **Hanae5558**: Kangaroo (FR) ×2, Ride-A-Pet Potion ×2 |
-| 12:55 | **Kachan_kun123321**: Orange Betta Fish (M), Kid Goat (MR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **CharaSouls521**: Tiny Wings |
-| 12:55 | **vcloss**: Fly-A-Pet Potion ×11 | **Ilovdsonics**: Tilcayo |
-| 12:55 | **Petsimx991100**: Crystal Egg ×18 | **booluqx**: Ride-A-Pet Potion |
-| 12:55 | **alesa_ee**: Ride-A-Pet Potion | **raccoonybaloony**: Crystal Egg ×18 |
-| 12:55 | **L0VINGLISSA**: Maine Coon (M) | **BerryClownSoda**: Ride-A-Pet Potion ×4 |
-| 12:55 | **Baby87902**: Grim Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **8xrii1**: Turtle (FR) |
-| 12:55 | **soska10104**: Mule (MR), Binturong ×2 | **stella_1bym**: Unicorn (MFR), Leopard Cat (MFR), Spring Bunny Hood, Pink Cat Ear Headphones |
-| 12:55 | **Yourgrandadpullsfr**: Turtle (NFR), Arctic Reindeer (FR), Snow Monkey (MR), Dragonfruit Fox (MFR), Vanilla Penguin (MFR), Harp Seal (MR), Kangaroo (NFR), Dango Penguins (NFR), Cow (NFR), Mochi Meow (MR) | **theseller63**: Crow (NFR) |
-| 12:55 | **Cosmo_syx**: Harp Seal (NR) | **Kurapikx_Kxrta**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 12:55 | **Lyn_me1**: Fly-A-Pet Potion | **beabadubiia2026amvgg**: Hooray Pink Mega Neon Paint, Mermaid Splash Mega Neon Paint |
+| 13:00 | **Papitascongaseosa_xD**: Garden Egg, Moon Egg, Aztec Egg | **paldoalways34**: Ride-A-Pet Potion |
+| 13:00 | **tyuthkf**: Cupid Dragon (R) | **Xxxxashhhh**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 13:00 | **h1srelis1**: Tuxedo Cat | **savxxkknn**: Ride-A-Pet Potion |
+| 13:00 | **ghostlynautilus**: Candicorn | **irishka6677**: Catte (M) |
+| 13:00 | **theseller63**: Owl (MFR), Owl (FR) | **002ENVY**: Strawberry Hatchlings (MFR), Frost Dragon (FR), Balloon Unicorn (R), Balloon Unicorn (FR), African Wild Dog (FR), Haetae (FR), Giant Panda (FR), Arctic Reindeer (NFR), Blazing Lion (FR), Werewolf (NFR), Irish Water Spaniel (MFR), Tilcayo |
+| 13:00 | **Lorenlsalone**: Sea Slug (MFR) | **Angelbatista_me2**: African Wild Dog (FR) |
+| 13:00 | **usrnessa**: Giant Panda (FR), Sugar Glider | **tw1nkle3788**: African Wild Dog (FR) |
+| 13:00 | **superstarleanne**: Cabbit (MFR), Siamese Cat (MFR) | **Arcyyicyy**: Alpaca (MFR), Rainbow Maker |
+| 13:00 | **hrxvye**: High Heel Stroller, Catapult Stroller, Crate Stroller | **pypsi_345**: Chihuahua |
+| 13:00 | **hanb3ki**: Mini Pig (N), Queen Bee (MFR), Tilcayo (R), Arctic Reindeer (FR), King Bee (MFR), Border Collie ×2, Nebula Snake (MFR), Slimingo (MR), Dirty Ducky (M), Chameleon (NR) | **theseller63**: Frost Dragon (FR) |
+| 13:00 | **DottysAltx**: Giant Anteater (MFR), Chocolate Dutch Guinea Pig (MFR), Ride-A-Pet Potion | **Lemonadesweer1**: Werewolf (MFR) |
+| 13:00 | **fluxadm**: Astronaut Gorilla (MFR), Sushi Penguin (N), Fly-A-Pet Potion | **Lemonadesweer1**: Cow (FR) |
+| 13:00 | **EmiliaLuciaMaus**: Chocolate Dutch Guinea Pig (N), Ezo Flying Squirrel (M) | **Avriannao7**: Cake Friend (MFR) |
+| 13:00 | **kivechx**: Diamond Dragon, Chihuahua, Dire Wolf (R), Pupcicle | **Dhurka_3541**: Ride-A-Pet Potion |
+| 13:00 | **NutsLovee**: Buttoned Ushanka | **130898owo**: Santa's Bow |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
