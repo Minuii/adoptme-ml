@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 01:01 UTC by the scrape workflow._
+_Updated 2026-12-07 01:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 01:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 39,145 | 2026-12-07T01:00 |
-| elve | 27 | 102,195 | 2026-12-07T01:01 |
+| amvgg | 27 | 39,489 | 2026-12-07T01:11 |
+| elve | 27 | 103,047 | 2026-12-07T01:10 |
 
-## AMVGG completed trades: 123,923 total
+## AMVGG completed trades: 123,953 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 212 |
+| 2026-12-07 | 242 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 01:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:00 | **9fr4356**: Balloon Unicorn (NFR), Bat Dragon (FR), Mini Pig (MFR) | **AstroAngxlic**: Balloon Unicorn (MFR) |
-| 01:00 | **laeiona**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Hatchlings (N) | **ZafiY_hay**: Dalmatian (NFR) |
-| 01:00 | **i_jured**: Frostbite Bear (MFR), Fallow Deer (MFR), French Bulldog (MFR), Spring Bunny Hood, Spring Bunny Feet | **Masonplays497**: Strawberry Hatchlings (MFR) |
-| 01:00 | **BaconxPoorll**: Turtle (FR), Pet Handler Pro Certificate | **personadel20011**: Strawberry Hatchlings ×2 |
-| 01:00 | **BaconxPoorll**: Fairy Bat Dragon (FR), Ride-A-Pet Potion | **mdz_1219**: Strawberry Hatchlings ×2 |
-| 01:00 | **Xohy_veroniky**: Flamingo (R) | **2lthl**: Candyfloss Chick (R) |
-| 01:00 | **Ash196cool**: Chihuahua (M), Magic House Door, Blue Boohoo Mega Neon Paint, Classic Trade Stand | **cristopher17165**: Ezo Flying Squirrel (M) |
-| 01:00 | **Justpeacfullyhigh**: Crow, Hedgehog (R), Arctic Reindeer (FR), Copycat, Polar Bear | **zzingzzing090221**: Frost Dragon (FR) |
-| 01:00 | **iiPrincessMaryii12**: Robin (MFR) | **Desired_Us3rn4m3**: Burger Bear ×2 |
-| 01:00 | **fatnekoi**: Kiwi Kiwi ×5 | **Bow_trader**: Chocolate Dutch Guinea Pig |
-| 01:00 | **towngameplaysiiii3**: Unicorn, Mighty Haetyphoon Animated Sticker | **Yasaas13**: Ride-A-Pet Potion |
-| 01:00 | **IzRaiaUwUZaia**: Turtle (NFR), Turtle (FR) | **GI4MMAGL4SMX0**: Cow (NFR) |
-| 01:00 | **ROSSEANYELYm**: Strawberry Tortle (NR) | **Xxxpandaxxxplayz**: Strawberry Tortle ×4 |
-| 01:00 | **qSaori**: Ezo Flying Squirrel ×7 | **strawberrixmilkii**: Ride-A-Pet Potion ×2 |
-| 01:00 | **bedcutepinky23**: Ezo Flying Squirrel ×10 | **strawberrixmilkii**: Pet Handler Pro Certificate |
+| 01:11 | **add1wxDDD**: Strawberry Hatchlings, Matcha Cat | **BaconxPoorll**: Kangaroo (FR) |
+| 01:11 | **TMDung20**: Ride-A-Pet Potion ×10 | **Mochi_isthebestdogo**: Strawberry Hatchlings |
+| 01:11 | **Theoneandonly_Oscar1**: Solaris, Pretty Pony, Fly-A-Pet Potion, Ride-A-Pet Potion, Rose Dragon (R), Apple Owl, Koi Carp, Choco Penguin, Little Lamb (N), Nebula Snake (N), Admin Vision Glasses | **otiV43**: Strawberry Hatchlings |
+| 01:11 | **Bufordtea**: Christmas Pudding House | **Ashtonlollol1234**: Crystal Egg ×12 |
+| 01:11 | **XzNovaLoDragonOzX53**: Fly-A-Pet Potion ×2, Alicorn (R) | **uak_o**: Ghost (N), Prism Snake (N), Garden Snake (N), Basilisk (N), Sea Skeleton Panda (N), Rat (NR) |
+| 01:11 | **i_jured**: Strawberry Hatchlings (MFR) | **4evxer**: Irish Water Spaniel (MFR) |
+| 01:11 | **candychocolatier**: Ezo Flying Squirrel (MFR) ×3 | **NotSweatyOnion**: Strawberry Hatchlings |
+| 01:11 | **Shadx_1553**: Orchid Butterfly (NFR), Owl (FR), Fly-A-Pet Potion ×2, 2022 Birthday Party Horn | **1mpactOO**: Shadow Dragon (FR) |
+| 01:11 | **UrLove_Brynne**: Ram (MFR), Pain au Chat (MFR), Ocelot (M), Ride-A-Pet Potion ×4, Chihuahua (N), 2021 Uplift Butterfly (N), Goldhorn (R), Scarecrow Cat (N) | **myaemi83**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:11 | **Jacksan_14**: Christmas Pudding Pup, Cattuccino (M), Ice Cream Cone Hat | **syforion**: Strawberry Hatchlings |
+| 01:11 | **Lqvari**: Diamond Griffin ×10 | **katerina_ishchak**: Ride-A-Pet Potion |
+| 01:11 | **Angelbatista_me2**: African Wild Dog (FR), Capybara (MFR) | **1lydanielcaesar**: Balloon Unicorn (FR) |
+| 01:11 | **1lydanielcaesar**: Capybara (MFR), Elephant, Shrew (FR), Ride-A-Pet Potion | **crazystupidlove78**: Cow (FR), Tiny Wings |
+| 01:11 | **mellyhosten042782**: Peppermint Penguin (MFR), Unicorn Horn, Glormy Hound (MR), Spring Bunny Hood | **Tates1ush**: Border Collie (MFR), Balloon Unicorn (FR), Corn Doggo (MFR), Alley Cat (MFR) |
+| 01:11 | **TrvstedEmX**: Ezo Flying Squirrel ×10 | **RobloxMea2009**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
