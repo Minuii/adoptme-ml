@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 09:41 UTC by the scrape workflow._
+_Updated 2026-12-07 09:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 09:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 57,448 | 2026-12-07T09:40 |
-| elve | 27 | 134,030 | 2026-12-07T09:40 |
+| amvgg | 27 | 57,618 | 2026-12-07T09:45 |
+| elve | 27 | 134,093 | 2026-12-07T09:46 |
 
-## AMVGG completed trades: 125,330 total
+## AMVGG completed trades: 125,332 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 1,619 |
+| 2026-12-07 | 1,621 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,6 +39,8 @@ _Updated 2026-12-07 09:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:45 | **KiaXias**: Blue Ringed Octopus (M), Happy Duckling (M), Merry Mistletroll (M), Longhorn Cow (M), Count Slothula (MR), Wolf (M) | **foramvggonlyy**: Scorching Kaijunior (MFR) |
+| 09:45 | **O510oo**: Strawberry Hatchlings ×3, Brachiosaurus (MR), Waffle Wyrm (M), Dragonfly (NFR) | **TMDung20**: Kangaroo (NFR) |
 | 09:40 | **MsGurl_48**: Chocolate Dutch Guinea Pig (N), Goat (FR) | **unki_swagerr**: Arctic Fox, Ring-Tailed Lemur, German Shepherd, S'mores Raccoon |
 | 09:40 | **marishechkaiii**: Strawberry Shortcake Bat Dragon (R), Ride-A-Pet Potion | **TheKindAndOnly**: Mini Pig (FR) |
 | 09:40 | **wspste**: Munchkin Cat (MFR) ×2 | **flora_Love8**: Balloon Unicorn (FR) |
@@ -52,8 +54,6 @@ _Updated 2026-12-07 09:41 UTC by the scrape workflow._
 | 09:40 | **milanka192100**: Alicorn | **h4shtagswagg**: Crystal Egg ×2 |
 | 09:40 | **NutsLovee**: Candicorn (R), Munchkin Cat ×2, Fly-A-Pet Potion ×4, Pet Handler Pro Certificate | **birdbo00**: Strawberry Shortcake Bat Dragon (FR) |
 | 09:40 | **shainikss**: Fly-A-Pet Potion, Ride-A-Pet Potion | **NotSweatyOnion**: Reindeer (N) |
-| 09:40 | **ChallengeTO_5k**: Crimson Cape (N), Mrs. Whiskerpips (N), Zebra (N), Muskrat (N) | **11kiradog**: Ride-A-Pet Potion |
-| 09:40 | **hefeltsafe**: Teddy Bear Friend (M) | **xiparo**: Ezo Flying Squirrel ×3 |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
