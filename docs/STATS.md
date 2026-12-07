@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 08:55 UTC by the scrape workflow._
+_Updated 2026-12-07 09:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 08:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 55,971 | 2026-12-07T08:55 |
-| elve | 27 | 131,501 | 2026-12-07T08:55 |
+| amvgg | 27 | 56,133 | 2026-12-07T09:00 |
+| elve | 27 | 131,559 | 2026-12-07T09:01 |
 
-## AMVGG completed trades: 125,212 total
+## AMVGG completed trades: 125,215 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 1,501 |
+| 2026-12-07 | 1,504 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,6 +39,9 @@ _Updated 2026-12-07 08:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:00 | **Icecrymmxm**: Gecko, Amami Rabbit, Sloth | **Elmasinsano_392**: Ride-A-Pet Potion |
+| 09:00 | **hs3231**: Huntsman Robin, Pain au Chat, Sabertooth, St Bernard, Nutcracker Squirrel, Prism Snake, Pterodactyl, Pudding Cat, Rat, Red Fox, Sasquatch ×2, Seahorse ×2 | **Shynisocool**: Fly-A-Pet Potion |
+| 09:00 | **nothingtossbd367**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5 | **DefinitelyNotCha6**: Half Egg Stroller, Duck Stroller, Rainbow Stroller, Kangaroo Stroller ×2, Popsicle Stroller ×3, French Fries Stroller ×2, Flower Stroller ×2, Reindeer Stroller, Banana Stroller ×2, Dog House Stroller ×3 |
 | 08:55 | **natixezq**: S'mores Raccoon (MFR), Santa Hat | **ylyzacanete**: Fairy Bat Dragon (FR) |
 | 08:55 | **sandrew429**: Strawberry Hatchlings | **natixezq**: Strawberry Tortle |
 | 08:55 | **Fylaure**: Ride-A-Pet Potion ×2 | **Maya44hl**: Halloween Black Axe Guitar Accessory |
@@ -51,9 +54,6 @@ _Updated 2026-12-07 08:55 UTC by the scrape workflow._
 | 08:55 | **fefepandapro**: Fly-A-Pet Potion | **birdbo00**: Pupcicle (N), Mrs. Whiskerpips (N) |
 | 08:55 | **amvggaltaccxox**: Bat Dragon (FR) | **ilovenoahx1**: Chocolate Chip Bat Dragon (FR), Balloon Unicorn (FR), Giant Panda, Aestus (MFR), Candicorn (NFR), Goose (MFR), Rain Cloud Hat, 2022 Birthday Party Hat, 2022 Birthday Cake, Ice Cream Cone Hat, Candicorn, Brown Bear (NR), Count Slothula (M) |
 | 08:55 | **spl1tzgaming002**: Dragonfruit Fox ×16 | **L_person21**: Fairy Bat Dragon (FR) |
-| 08:55 | **Zukosaysloveurself**: Ride-A-Pet Potion ×2 | **hunter_56010**: Ezo Flying Squirrel ×14 |
-| 08:55 | **arisslovers**: Chocolate Dutch Guinea Pig (MR), Bunny Swirl (M), Spring Bunny Hood | **Lov3ly_Zaria**: Dragonfruit Fox (MFR) |
-| 08:55 | **lol1010la**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **XzBlad3v7Craz33zX**: Owlbear |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
