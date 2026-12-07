@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 23:16 UTC by the scrape workflow._
+_Updated 2026-12-07 23:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 23:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 86,483 | 2026-12-07T23:15 |
-| elve | 27 | 185,694 | 2026-12-07T23:16 |
+| amvgg | 27 | 86,833 | 2026-12-07T23:26 |
+| elve | 27 | 186,621 | 2026-12-07T23:25 |
 
-## AMVGG completed trades: 128,960 total
+## AMVGG completed trades: 129,018 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 5,249 |
+| 2026-12-07 | 5,307 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 23:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:15 | **styleem0**: Strawberry Shortcake Bat Dragon (NFR), Pig (MFR) | **angelsik_Q**: Owl (FR) |
-| 23:15 | **yagami_light171**: Copycat | **Gatitaunicornio10111**: Ride-A-Pet Potion ×6 |
-| 23:15 | **XxalbertoxX353**: Snowball Pug (MR) | **345_Dasha345**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion |
-| 23:15 | **MmeCharfeddine**: Alpaca (R) | **kailaplays44**: Sweetheart Rat (MFR), Sugar Glider (FR) |
-| 23:15 | **puchainela77**: Dango Penguins, Dragonfruit Fox, Pink Cat Ear Headphones | **Antonipes**: Jester Dragon |
-| 23:15 | **itskayeeee**: Candicorn (FR), Ride-A-Pet Potion ×7 | **Kathlyne450000**: Turtle (FR) |
-| 23:15 | **Lpoopbxhe**: Hedgehog (FR), Cow, Polar Bear (NFR), Chihuahua (M) | **Angelbatista_me2**: Cryptid (FR) |
-| 23:15 | **angelsssfounderr**: Frostbite Bear (R) ×2, Toaster Hat, Nessie (FR), Queen Bee | **samuelcrak265**: Strawberry Hatchlings ×3 |
-| 23:15 | **VictoriaMoon117**: Emu, Koala, Frog, Monkey ×2 | **matemilh**: Ride-A-Pet Potion |
-| 23:15 | **0BV1SADPT**: Cryptid (R), Evil Unicorn (FR), Toaster Hat | **Ima_touchyu**: Owl (FR), Kangaroo (FR) |
-| 23:15 | **Sabanaoepd9**: Frost Dragon (FR) ×3 | **faizanbhai1**: Bat Dragon (FR) |
-| 23:15 | **ivybrown_idk**: Christmas Pudding Pup (MFR) | **BxbblesRxses**: Fairy Bat Dragon (NFR) |
-| 23:15 | **maddy_maee08**: Cow (MFR) | **summerg6mes**: Hot Doggo (NFR), Cow (NFR), 2022 Birthday Cake ×2 |
-| 23:15 | **mimoiroblox1**: Cow (NFR), Dalmatian (FR), Cabbit (FR), Lion Cub (NFR), Siamese Cat (R) | **jArYnAa**: Owl (FR) |
-| 23:15 | **zyl0ttie_0rr**: Pink Cat Ear Headphones | **lyymenaas**: Pet Handler Pro Certificate |
+| 23:26 | **Elmasinsano_392**: Bee ×3, Bat ×3, Ghost Wolf ×3, Granny Wolf ×4, Summer Walrus, Walrus (N) | **iDontKnowYou89844**: Fly-A-Pet Potion |
+| 23:26 | **vwampirebitealt**: Flaming Fox | **senpaipounder54**: Violet Butterfly |
+| 23:26 | **EthanNovaZoom2024**: Munchkin Cat (FR) | **AgaT_Wayy**: Ride-A-Pet Potion ×11 |
+| 23:26 | **ninjalegend894**: Peppermint Penguin (R) ×2, Peppermint Penguin, Alpaca, Cabbit (FR), Cabbit (R), Turtle (FR), Vampire Dragon (NFR), Cherry-On-Top | **Xx_WRAITHINFERNOSONI**: Frost Dragon (FR) |
+| 23:26 | **cwttikttn**: Ghostly Cat (MR), Kappakid (M), Mochi Meow (MFR), Poodle (M) ×2, Muskrat (M), Ghost Bunny (NR) | **awita_92729**: 2022 Birthday Cupcake Shoes |
+| 23:26 | **Danic999pvz2**: Cryptid (R), Jester Dragon, Rose Dragon, Latte Kitsune | **munchaskyworld**: Haetae (FR) |
+| 23:26 | **Danic999pvz2**: Cryptid (R), Fairy Bat Dragon (FR), Strawberry Hatchlings (FR) | **leonel89038**: African Wild Dog (FR) |
+| 23:26 | **Y20F2**: Turtle (FR) | **Ali3n_grlz**: Strawberry Hatchlings ×3 |
+| 23:26 | **Danic999pvz2**: Cryptid (R) | **bigmacburger_0**: Amethyst Penguin (FR) |
+| 23:26 | **Hellopeople1923k**: Frost Dragon (FR) | **Potato_potatoes100**: Fairy Bat Dragon (MFR), Rainbow Maker, 2022 Birthday Party Hat |
+| 23:26 | **elkadev499499**: Crystal Egg ×18 | **Danik12Gooo14**: Ride-A-Pet Potion |
+| 23:26 | **Doggylovertucker**: Ice Cream Cone Hat ×2 | **7H3ST**: Lion (R) |
+| 23:26 | **amorypez**: Cattuccino (M) | **Tizi_123Witi2**: Pet Handler Pro Certificate |
+| 23:26 | **iiStxberryMilkx**: Cryptid (NFR), Pancake Stack ×2, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **donnotinteract**: Frost Dragon (FR) |
+| 23:26 | **zizua1s**: Skelicorn (N), Stray Cat Dragon (N) | **Burnin_Nick**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
