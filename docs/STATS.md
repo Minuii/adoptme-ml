@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 17:41 UTC by the scrape workflow._
+_Updated 2026-12-07 17:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 17:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 74,522 | 2026-12-07T17:41 |
-| elve | 27 | 165,030 | 2026-12-07T17:40 |
+| amvgg | 27 | 74,738 | 2026-12-07T17:45 |
+| elve | 27 | 165,106 | 2026-12-07T17:46 |
 
-## AMVGG completed trades: 127,431 total
+## AMVGG completed trades: 127,472 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 3,720 |
+| 2026-12-07 | 3,761 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 17:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:41 | **The_Mery24**: Groundhog (NR), Dango Penguins | **lilliesautumn**: Fallow Deer (N) |
-| 17:41 | **Ebonyaqt**: Hot Doggo (MFR), Fallow Deer (MFR), Matcha Cat (NFR), Siamese Cat, Water Rabbit (MFR) | **KinaToons**: African Wild Dog (NFR) |
-| 17:41 | **phuongbons4**: Ride-A-Pet Potion ×2 | **0o0Username0o0**: Flash Weasel |
-| 17:41 | **hisforeverndalways**: Ride-A-Pet Potion ×2, Galaxy Explorer Helmet | **Viphiel**: Propeller Hat |
-| 17:41 | **emi28na**: Husky (MFR) | **TT_PHOENIX228**: Cerberus (MFR) |
-| 17:41 | **irisjgh6**: Turtle (FR) | **affecting**: Tiny Wings, Albino Monkey (R) |
-| 17:41 | **Silverisme2004**: Ezo Flying Squirrel (N) ×4 | **00z_u**: Fly-A-Pet Potion |
-| 17:41 | **ximblim123**: Amethyst Penguin (FR), Orchid Butterfly (FR), Cerberus (MFR), Cryptid (FR), Chocolate Dutch Guinea Pig (NR), Fly-A-Pet Potion | **theseller63**: Crow (NFR) |
-| 17:41 | **its_huixi**: Strawberry Shortcake Bat Dragon (FR) ×2, Unicorn (MFR), S'mores Raccoon (N) | **WhinyBuny**: Strawberry Shortcake Bat Dragon (NFR) |
-| 17:41 | **rokcu_y2k**: Owl (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **bunny_splash4**: Balloon Unicorn (FR), Cow (FR) |
-| 17:41 | **zxc_ph0enix**: Frost Fury, Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **fluttershyqueenpony**: Strawberry Hatchlings |
-| 17:41 | **adrianepastelito**: Parrot (FR), Pet Handler Pro Certificate ×2 | **GOLDEN_BANGTAN456**: Balloon Unicorn (FR) |
-| 17:41 | **lkmkhhj**: Unicorn, Sushi Penguin, Purrowl ×2 | **Softy_Tree**: Ride-A-Pet Potion ×2 |
-| 17:41 | **cutesyiza**: Nessie (MFR), Frostbite Cub (MFR), Spring Bunny Hood, Drake | **adoresxnance**: Matcha Cat (MFR) |
-| 17:41 | **Liaehgdnigwvhgsl**: General Sheepdog | **9Bunny6498**: Ezo Flying Squirrel ×2 |
+| 17:45 | **Silverisme2004**: Ezo Flying Squirrel (N) ×2, Ezo Flying Squirrel ×2 | **grechka_083**: Ride-A-Pet Potion |
+| 17:45 | **GabrielHeYuxuan769**: Crystal Egg ×18 | **shrek_20240**: Ride-A-Pet Potion |
+| 17:45 | **giraffe584**: Kangaroo (R) ×2, Kangaroo (FR) ×2, Turtle (FR), Siamese Cat (R), Crocodile (R), Zombie Buffalo (FR), Lion, Pig (R), Elephant (R) | **akzoad**: Balloon Unicorn (FR) |
+| 17:45 | **cherzlolz**: Haetyphoon, Dodo (MFR), Spring Bunny Nose, Goth Shoes, Ride-A-Pet Potion | **3mm1_Cat**: Harp Seal (MR) |
+| 17:45 | **TotokaLychee**: Jellyfish (MFR), Cow (FR) | **l0tso0**: Balloon Unicorn (FR) |
+| 17:45 | **noahiix5**: Fly-A-Pet Potion | **drapionplayer193**: Pink Heart Glasses |
+| 17:45 | **quVare_PDF**: Blazing Lion (FR) | **KuyenTime**: Cryptid (FR) |
+| 17:45 | **Lunatssu**: Dango Penguins | **Givemeahugx**: Ride-A-Pet Potion |
+| 17:45 | **sonyaxxvc**: Ride-A-Pet Potion | **CC_CreepyClown11**: Paint Sealer ×18 |
+| 17:45 | **AlinaAW16**: Ride-A-Pet Potion | **smooike**: Ezo Flying Squirrel ×12 |
+| 17:45 | **xiparo**: Hooray ×12 | **so_funnylike**: Ride-A-Pet Potion ×2 |
+| 17:45 | **Speeddrawaccaount2**: Strawberry Penguin (R), Midnight Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Elfwomen246**: Yeti (MFR) |
+| 17:45 | **yukie0906**: Dragonfruit Fox | **footerch**: Fly-A-Pet Potion |
+| 17:45 | **Galapogus7**: Fallow Deer (F), Chicken (NFR) | **LUVS3MELON**: Pig (FR) |
+| 17:45 | **sunflower103512**: French Bulldog | **getsdar**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
