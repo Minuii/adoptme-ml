@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 05:01 UTC by the scrape workflow._
+_Updated 2026-12-07 05:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 05:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 47,849 | 2026-12-07T05:00 |
-| elve | 27 | 117,395 | 2026-12-07T05:01 |
+| amvgg | 27 | 48,209 | 2026-12-07T05:10 |
+| elve | 27 | 118,176 | 2026-12-07T05:10 |
 
-## AMVGG completed trades: 124,638 total
+## AMVGG completed trades: 124,680 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 927 |
+| 2026-12-07 | 969 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 05:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:00 | **skyeeeeeeeee_999**: Ezo Flying Squirrel (N) | **gamerAlLiSOn1**: Ride-A-Pet Potion |
-| 05:00 | **DrendyRobLox**: Stray Cat Dragon ×16, Crystal Egg ×2 | **kittiecandisoph**: Ride-A-Pet Potion ×2 |
-| 05:00 | **aqorawoof**: Dalmatian (FR), Turkey (MFR), Goose, Jester Dragon (NFR), Kangaroo (MFR) | **JasperCJ161**: Winged Tiger (MFR), Golden Chow-Chow (MFR) |
-| 05:00 | **san_b116**: Balloon Unicorn (FR), Cabbit (FR), Alpaca, Siamese Cat, Ice Cream Cone Hat, Copycat | **kjjwwws**: Frost Dragon (FR) |
-| 05:00 | **8475058**: White Sand Dollar (MFR) | **maybenanaosaki**: Binturong (MR), Haetyphoon, Spring Bunny Nose |
-| 05:00 | **is_Hector**: Fly-A-Pet Potion, Gemstone Egg | **musiicals**: Latte Kitsune |
-| 05:00 | **qirwsxx**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion | **ii_xuytr**: Christmas Pudding Pup (R) |
-| 05:00 | **moneysobig67676**: Ezo Flying Squirrel (M) | **l0rsn**: Ride-A-Pet Potion ×3 |
-| 05:00 | **giyuutomioka1958**: Lion (R), Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **jeIIyouus**: Kangaroo (R) |
-| 05:00 | **obvits_asianaa**: White Chef Hat, Eaten Donut | **addy_cat100**: Raccoon (R) |
-| 05:00 | **Whitemen5323**: Zombie Wolf (MFR) | **kaylamicmi**: Turtle (FR) |
-| 05:00 | **MarsiuuDP3**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×7 | **antilucqa**: Strawberry Hatchlings |
-| 05:00 | **TwelpREAL**: Goat (MFR), Kangaroo (FR), Giant Anteater (R) | **SU4PY_1**: Giant Anteater (MFR) |
-| 05:00 | **XxwizzizxX**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Pain au Chat ×4 | **youwannagomeblad**: Giant Anteater |
-| 04:55 | **Haipookie26**: Frog (R), Dango Penguins | **Jkuroma**: Ride-A-Pet Potion ×2 |
+| 05:10 | **Shadow177755**: Fly-A-Pet Potion ×2 | **flower_1851**: Jester Dragon |
+| 05:10 | **CUP1DSFRI3ND**: Fly-A-Pet Potion | **xMooncalfx**: Pet Handler Pro Certificate |
+| 05:10 | **Jasmineast081**: Balloon Unicorn (N), African Wild Dog (FR), Shark Puppy (NFR) | **Xxskibidy67**: Giraffe (NFR) |
+| 05:10 | **Lapiseroch2**: Nautilus (MFR), Canadian Goose (MFR), Gecko (MR), Fly-A-Pet Potion ×2 | **KING_TROLLYT0**: Cerberus (MFR) |
+| 05:10 | **samael_12z**: Strawberry Hatchlings, Gingerbread Sleigh, Pet Handler Pro Certificate | **elgato34681**: Tilcayo |
+| 05:10 | **axxturelzv**: Balloon Unicorn (FR), Farm Egg, Alley Cat (MFR) | **LuvDollyyy**: Cryptid (NFR) |
+| 05:10 | **tfulff10**: Ezo Flying Squirrel (M), Fly-A-Pet Potion, Ezo Flying Squirrel (N) | **reykasan16**: Frost Fury (FR), Halloween White Ghost Dragon (FR) |
+| 05:10 | **Inganta07**: Fly-A-Pet Potion ×3 | **flower_1851**: Copycat |
+| 05:10 | **Isi_5574**: Bunny Swirl (N), Ride-A-Pet Potion ×2 | **larissambst**: Christmas Pudding Pup |
+| 05:10 | **zephyrgoatt**: Leprechaun Hat, Rain Hat, Cracked Egg | **86L0iL0i89**: Ride-A-Pet Potion |
+| 05:10 | **R_chopppz**: Alley Cat, Fly-A-Pet Potion | **piperthecat90**: Field Mouse |
+| 05:10 | **Altaccountamvgg1**: Fly-A-Pet Potion, Pancake Stack | **musiicals**: Owlbear |
+| 05:10 | **CoastLune**: S'mores Raccoon (MFR), Ghost Dog (MFR) | **Aliya_nothere**: Ram (MFR), Pupcake (MR) |
+| 05:10 | **janatahla18**: Ezo Flying Squirrel (N) ×2 | **PR1M3L3AF**: Ride-A-Pet Potion |
+| 05:10 | **XxHeartsfor_IzzyxX3**: Pretty Pony (MFR) | **iiFr0gs33**: Cake Friend (MFR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
