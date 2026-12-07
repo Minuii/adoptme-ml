@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 13:11 UTC by the scrape workflow._
+_Updated 2026-12-07 13:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 13:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 64,583 | 2026-12-07T13:11 |
-| elve | 27 | 146,883 | 2026-12-07T13:10 |
+| amvgg | 27 | 64,738 | 2026-12-07T13:15 |
+| elve | 27 | 146,919 | 2026-12-07T13:15 |
 
-## AMVGG completed trades: 126,050 total
+## AMVGG completed trades: 126,077 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 2,339 |
+| 2026-12-07 | 2,366 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 13:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:11 | **n0thingthatsall**: Shark Puppy (FR), Arctic Fox (R), Copycat (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **flower_1851**: Cow (FR) |
-| 13:11 | **HRIIIS616**: Water Rabbit (N) | **catgirlhaha19**: Ride-A-Pet Potion ×3 |
-| 13:11 | **xk1roxx**: Tiny Wings | **Dinkarrt**: Fly-A-Pet Potion ×5 |
-| 13:11 | **tico0100**: Chihuahua ×18 | **Nikolka5290**: Dango Penguins |
-| 13:11 | **C4COC1T3ALT**: Parrot (NFR), Evil Unicorn (FR), Hedgehog, Toaster Hat | **Penny_isa2**: Owl (NFR) |
-| 13:11 | **GoldenRiftBlade22**: Gaelic Fae (MFR), Moon Rabbit (MFR), Blue Ringed Octopus (MFR), Chocolate Dutch Guinea Pig (MFR), Malaysian Tapir (MFR) | **O71Mythical**: Munchkin Cat (MFR), Great Pyrenees (MFR) |
-| 13:11 | **miley_robloxgod**: Cabbit (FR) ×3 | **0x_lunaaa980**: Cabbit (NFR), Goat |
-| 13:11 | **Yourgrandadpullsfr**: Candy Hare (N), S'mores Raccoon (R) | **lunalovebug70**: Candy Hare (NFR) |
-| 13:11 | **catcarved**: Christmas Pudding Pup (NFR) | **AzamatR11**: Strawberry Hatchlings, Fly-A-Pet Potion ×2 |
-| 13:11 | **elproXD_7v7**: Pain au Chat ×9 | **zqwuhl**: Fly-A-Pet Potion |
-| 13:11 | **seb_ihhh**: Ride-A-Pet Potion ×6 | **lipton_000140**: Frost Fury (FR) |
-| 13:11 | **AcuteRasberry**: Admin Abuse Box ×3 | **EllieeMayy13**: Crystal Egg ×2 |
-| 13:11 | **AMINO4KA7U**: Fly-A-Pet Potion | **Roble_2023**: Candy Hare (R) |
-| 13:11 | **scyo_lysc**: Chihuahua | **YTKA_StrayKids**: Ezo Flying Squirrel |
-| 13:06 | **feliandfio**: Ezo Flying Squirrel ×17 | **addmymain62**: Fly-A-Pet Potion |
+| 13:15 | **LIFE_XD514**: Elephant (FR), Toucan (M), Ride-A-Pet Potion | **lmao_fyp**: Kangaroo (FR) |
+| 13:15 | **tico0100**: Chihuahua ×18 | **Angelbatista_me2**: Dragonfruit Fox |
+| 13:15 | **djshdei_11**: Fairy Bat Dragon (FR), Alley Cat (FR), Ride-A-Pet Potion, Catte (N), Mrs. Whiskerpips (M) | **Robert_mila**: Chocolate Chip Bat Dragon (FR) |
+| 13:15 | **elproXD_7v7**: Ride-A-Pet Potion ×5 | **7yasmin10**: Copycat |
+| 13:15 | **8srwe**: Velocirooster, Gemstone Egg | **Blzr_xr**: Jester Dragon |
+| 13:15 | **KiaXias**: Polar Bear (M), Brown Bear (M), Hare (MFR), Leopard Cat (MFR), Ballet Swan (MR), Tarsier (MR), Latte Kitsune (MFR), Rain Cloud Hat | **MazeRunner_Qeen**: Crow (NFR) |
+| 13:15 | **Mharkie162**: Squid ×2, Chameleon | **youngmi363**: Ride-A-Pet Potion |
+| 13:15 | **136t2**: Turtle (FR) | **qwerk2222**: Fly-A-Pet Potion ×13 |
+| 13:15 | **alexsteadh**: Bat Dragon (FR) | **ljwempire777**: Balloon Unicorn (FR), Giant Panda (NFR), Orchid Butterfly (FR) |
+| 13:15 | **Seyrina24**: Ride-A-Pet Potion ×2 | **iiSimplyxSkyexx**: Spring Bunny Feet |
+| 13:15 | **obvmelwi**: Mini Pig (MFR), Ice Cream Cone Hat | **q1ww7xzx**: Cow (MFR), Rainbow Maker, Cherry-On-Top, Moose Calf (MFR), Unicorn Horn, Fly-A-Pet Potion |
+| 13:15 | **zzingzzing090221**: Crow | **SheggyOne**: Goose (FR), Dalmatian (FR) ×2 |
+| 13:15 | **h1srelis1**: Cow (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4, Crab (NFR), Black Moon Bear (NFR) | **Hellchoose**: Fairy Bat Dragon (FR), Siamese Cat (FR) |
+| 13:15 | **Legaspi_Jhonrey**: Dragonfruit Fox ×8 | **AzamatR11**: Strawberry Hatchlings |
+| 13:15 | **AMINO4KA7U**: Kangaroo (FR) | **nuggets0162**: Corn Doggo (NFR), Tortuga de la Isla (FR), Arctic Dusk Dragon (R) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
