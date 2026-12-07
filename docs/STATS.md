@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 14:01 UTC by the scrape workflow._
+_Updated 2026-12-07 14:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 14:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 66,339 | 2026-12-07T14:00 |
-| elve | 27 | 149,709 | 2026-12-07T14:01 |
+| amvgg | 27 | 66,682 | 2026-12-07T14:11 |
+| elve | 27 | 150,712 | 2026-12-07T14:10 |
 
-## AMVGG completed trades: 126,296 total
+## AMVGG completed trades: 126,357 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 2,585 |
+| 2026-12-07 | 2,646 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 14:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:00 | **uthfuj15**: African Wild Dog, Balloon Unicorn (FR) | **HopeIWinTheLottery**: Parrot (NFR), Spring Bunny Nose |
-| 14:00 | **lunalovebug70**: Owl (FR), Turtle (FR) | **vikatopchik_00**: Balloon Unicorn (FR), Goose (FR), Shark Puppy, Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 14:00 | **Arisha32000**: Pancake Stack | **Dodo_DelRey**: Alley Cat |
-| 14:00 | **trustliars**: Bat Dragon (FR) | **idctbf11**: Shadow Dragon (FR), Parrot (FR), Puffer Fish (MFR), Siamese Cat, Unicorn Horn, Spring Bunny Hood, Moon Rabbit (MFR), Pretty Pony (MFR), Ride-A-Pet Potion |
-| 14:00 | **muniradypa**: Chihuahua ×6 | **Slonik590**: Ride-A-Pet Potion |
-| 14:00 | **xenovyjay**: Ride-A-Pet Potion, Pain au Chat | **ZEBRA_TOP654**: Clockwork Mouse (M) |
-| 14:00 | **Ilovdsonics**: Fly-A-Pet Potion ×16, Ride-A-Pet Potion | **helisabet_fabi20**: Alpaca |
-| 14:00 | **CloudAMs**: Ezo Flying Squirrel ×11 | **vara_pomidorka**: Ride-A-Pet Potion |
-| 14:00 | **ObxiouslyEllicia**: Mini Pig (FR), Goose (R), Flamingo (FR), Fly-A-Pet Potion ×2 | **nnnettolll**: Evil Unicorn (FR) |
-| 14:00 | **kasandra2102**: Peach Owl (MFR) | **HE4RTS_4LIZ**: Candyfloss Chick (FR) |
-| 14:00 | **FIRSTMYTHICBEE_0**: Unicorn (MFR), Strawberry Hatchlings | **neliadaaa**: Cow (FR) |
-| 14:00 | **Lxdyxx**: Copycat | **jtdyc13**: Ride-A-Pet Potion ×4, Red Panda (NR) |
-| 14:00 | **desiredpups**: Cozy Cabin, Millionaire Mansion, Chocolate Dutch Guinea Pig (R) | **GainnizDizzy**: Strawberry Hatchlings |
-| 14:00 | **Preppy_chloe213**: Strawberry Hatchlings | **b1beHw4tzurnim**: Dango Penguins ×8 |
-| 14:00 | **I_AlexisAgi**: Water Moon Bear | **Robloxiana4o3q0j2e**: Ezo Flying Squirrel |
+| 14:11 | **L0rD1306**: Hamster (NR) | **Viphiel**: Ride-A-Pet Potion |
+| 14:11 | **open_5242**: Fly-A-Pet Potion, Cattuccino (N) | **za_Donbasss2014**: Pet Handler Pro Certificate |
+| 14:11 | **milk59012**: Eggnog Dog (M), Corn Doggo (NR) | **ikabackflip**: Strawberry Hatchlings |
+| 14:11 | **pizzalol1007**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
+| 14:11 | **Maryha0243**: Dango Penguins, Pupcicle, Mochi Meow (N) ×2, Chihuahua | **cutik_04**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 14:11 | **krxadm3**: Crystal Egg ×18 | **ProTylerRr**: Ride-A-Pet Potion |
+| 14:11 | **UvU_cat23**: Emu (MFR), Velocirooster, Harp Seal, Ride-A-Pet Potion, 2D Kitty, 2D Doggy | **lqcebvnni**: Strawberry Tortle |
+| 14:11 | **PARAZITKA14888**: Red Dutch Guinea Pig (FR) | **fominloxx**: Ride-A-Pet Potion ×4 |
+| 14:11 | **Vannesa45123**: Irish Water Spaniel (MFR), Undead Jousting Horse (FR) | **roblox_user_8741108891**: Giant Panda (R), Cherry-On-Top |
+| 14:11 | **TimmyWasXD**: Golden Tortoise Beetle (R) | **Rawyoubro11**: Ride-A-Pet Potion |
+| 14:11 | **MiLkas_20111**: Leopard Cat (M), Coyote (MR), Liger (MFR), Snow Leopard (M), Ghostly Cat (M), Ghost Dog (NR), Ghost Dog (N), Dire Wolf (M), Hippo (N), Ratatoskr (M), Onza (M) | **Darkdemon_55555**: Cow (FR) |
+| 14:11 | **zyl0ttie_0rr**: Spring Bunny Hood, Unicorn (NFR) | **dh67axzdsfgsw**: Pig (R) |
+| 14:11 | **31kDracoMalfoyFan**: Caelum Cervi, Glamicorn Purse Pet | **Pohler3**: Dango Penguins, Spring Bunny Feet, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 14:11 | **jxzhsxhp**: Munchkin Cat (NR), Fly-A-Pet Potion ×6 | **MawY143**: Mini Pig (R) |
+| 14:11 | **sashalox13345**: Winged Tiger (MFR), Albino Monkey (R), Toaster Hat | **roblox_user_8741108891**: Owl (FR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
