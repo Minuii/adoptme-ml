@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 06:46 UTC by the scrape workflow._
+_Updated 2026-12-07 06:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 06:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 51,494 | 2026-12-07T06:45 |
-| elve | 27 | 123,686 | 2026-12-07T06:46 |
+| amvgg | 27 | 51,862 | 2026-12-07T06:55 |
+| elve | 27 | 124,399 | 2026-12-07T06:55 |
 
-## AMVGG completed trades: 124,903 total
+## AMVGG completed trades: 124,946 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 1,192 |
+| 2026-12-07 | 1,235 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 06:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:45 | **Tanay_789**: Strawberry Shortcake Bow | **4mihka24**: Pain au Chat ×2 |
-| 06:45 | **MatthewTheJitAlt**: Cryptid (FR) | **Bex0100**: Strawberry Shortcake Bat Dragon (NFR) |
-| 06:45 | **vivi_ivyyy**: Gecko Ducky, Red Panda Ducky, Glyptodon Ducky, Rubber Ducky ×2 | **SipeSipuli**: Blue Cat ×3 |
-| 06:45 | **ItsMehCrystalPlays**: Retired Egg ×18 | **0o0Username0o0**: Bubblegeist ×3 |
-| 06:45 | **Pineapple67051**: Giraffe (FR) | **ivrquiz**: Cryptid (NFR), Cryptid (FR) |
-| 06:45 | **zpro_jumpeur**: Ezo Flying Squirrel ×18 | **kakasha_156**: Ride-A-Pet Potion ×2 |
-| 06:45 | **loiol1004**: Hermit Crab (NR), Hermit Crab ×3, Mole ×5 | **Noyniya**: Ride-A-Pet Potion |
-| 06:45 | **shiromeowi**: Pet Handler Pro Certificate | **headshotw0**: Festive Stocking Shoes, Popsicle Stroller, Puppy Plush, Elf Plush, Strawberry Toast Flying Disc |
-| 06:45 | **Jeheon07**: Dango Penguins (MFR), Phoenix (MFR), Fly-A-Pet Potion ×2 | **camiilita_7w7**: Strawberry Hatchlings (NFR) |
-| 06:45 | **muniradypa**: Happy Duckling, Sunrise Duckling | **Noyniya**: Ride-A-Pet Potion |
-| 06:45 | **V1RTU3LL0**: Owl (NFR), Royal Palace Spaniel (MR), Golden Lettuce, Ride-A-Pet Potion ×4 | **Z1NCHES**: Parrot (NFR), Crow (FR), Cow (R) |
-| 06:45 | **katie_cutepoortorich**: Candicorn (R), Latte Kitsune (NFR), Dragonfruit Fox (NFR) | **daisyhiiibu**: Chocolate Chip Bat Dragon (FR) |
-| 06:45 | **Shayreen1234**: Pancake Stack, Glider | **Elmasinsano_392**: Lynx (N) |
-| 06:40 | **Salteggs15**: Chocolate Dutch Guinea Pig ×2, Moose Calf (N) | **DRA25466**: Strawberry Hatchlings |
-| 06:40 | **pl4t0n1c_b00m**: Fly-A-Pet Potion ×6, Pink Cat (R) | **flears_brai**: Haetyphoon ×4 |
+| 06:55 | **zpro_jumpeur**: Ezo Flying Squirrel ×18 | **Frs_88xx**: Ride-A-Pet Potion ×2 |
+| 06:55 | **Yourgrandadpullsfr**: 2022 Birthday Party Hat, 2022 Birthday Party Horn, Rain Cloud Hat ×2, Spring Bunny Hood, Ice Cream Cone Hat ×2, Tiny Wings ×2, Toaster Hat ×2 | **Tunishe1112**: Haetae (FR) |
+| 06:55 | **feliandfio**: Ezo Flying Squirrel ×9 | **milka_cyyc**: Ride-A-Pet Potion |
+| 06:55 | **Violetsrose0**: Cow (FR) | **cristal282816**: Unicorn Horn, Border Collie, Fly-A-Pet Potion |
+| 06:55 | **azxpredxtorn**: Strawberry Hatchlings ×3 | **eshatewariifan**: Frostbite Cub (MR), Polar Bear (NFR), Tiny Wings, Ride-A-Pet Potion ×4, Samoyed (M) |
+| 06:55 | **Blaue_rosee**: Desert Egg | **eheg072**: Paint Sealer ×4 |
+| 06:55 | **untwil**: Turtle (FR), Fly-A-Pet Potion | **ice_ido**: Monkey King (FR) |
+| 06:55 | **Scarlet337_TT**: Dragonfruit Fox | **kolbasca_top**: Fly-A-Pet Potion |
+| 06:55 | **Uglyboy8295**: 2022 Birthday Cake, 2022 Birthday Party Horn, Spring Bunny Nose, Fly-A-Pet Potion | **princesssugarbunni**: Hot Doggo (FR) |
+| 06:55 | **Imabeehehe300**: Haetyphoon | **katie_cutepoortorich**: Ride-A-Pet Potion, Pet Handler Pro Certificate |
+| 06:55 | **NatBaduwu**: Cake Friend | **itzPrimrose_playz**: Candy Cane Snail |
+| 06:55 | **Ilovdsonics**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **Ypaosan123**: Strawberry Hatchlings |
+| 06:55 | **XxwizzizxX**: Ride-A-Pet Potion ×6, Dango Penguins, Husky, Blue Betta Fish, Count Slothula ×2 | **kotikbossans**: Black-Chested Pheasant |
+| 06:55 | **Ilovdsonics**: Tiny Wings, Spring Bunny Feet | **R_yutaa**: Strawberry Hatchlings |
+| 06:55 | **muniradypa**: Happy Duckling, Sunrise Duckling | **Noyniya**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
