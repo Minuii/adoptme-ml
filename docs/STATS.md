@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 03:15 UTC by the scrape workflow._
+_Updated 2026-12-07 03:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 03:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 44,259 | 2026-12-07T03:15 |
-| elve | 27 | 110,895 | 2026-12-07T03:15 |
+| amvgg | 27 | 44,636 | 2026-12-07T03:25 |
+| elve | 27 | 111,853 | 2026-12-07T03:25 |
 
-## AMVGG completed trades: 124,318 total
+## AMVGG completed trades: 124,370 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 607 |
+| 2026-12-07 | 659 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 03:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:11 | **PixiePawsTrade**: Dragonfruit Fox ×8 | **L_person21**: Strawberry Hatchlings |
-| 03:11 | **add1wxDDD**: Strawberry Hatchlings ×5, Arctic Reindeer (FR), Munchkin Cat (R) | **marioxd_1252**: Cryptid (R) |
-| 03:11 | **mayangel_67**: African Wild Dog (FR) | **Rainbowunicorn5303**: Cryptid (FR), Alpaca (FR), Fly-A-Pet Potion |
-| 03:11 | **abbyissocool_lol**: Crystal Egg ×5 | **Hey_itsmeluis**: Sprout Snail |
-| 03:11 | **azxpredxtorn**: Cabbit, Alpaca (FR) | **addbeaty_queen473**: Strawberry Hatchlings ×5 |
-| 03:11 | **whoscrxsz**: Ezo Flying Squirrel (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **SOMbaddi26**: Strawberry Hatchlings (FR) |
-| 03:11 | **AnnetteCosta53**: French Bulldog (N), Field Mouse (FR), Red Dutch Guinea Pig, French Bulldog | **WonnyIroha**: Strawberry Hatchlings |
-| 03:11 | **Henwy_cake**: Fairy Bat Dragon (FR) | **Iluvcatstheyarekool**: Strawberry Hatchlings ×2 |
-| 03:11 | **Moon_Cloud609859**: Frostbite Bear (FR) | **dnei30fast**: Strawberry Hatchlings |
-| 03:11 | **i111kwm**: Goose (R) | **Isi_5574**: Candyfloss Chick (R), Shark Puppy (R), Happy Clam, Cheetah, Ride-A-Pet Potion ×2 |
-| 03:11 | **XxDraco_GamerboyxX21**: Onza (MR), Hopbop (M) | **Hikonik**: Skelebat (M) |
-| 03:11 | **l0lek_meow**: Kid Goat (N), Cattuccino | **mintiwx**: Moonlight Moth |
-| 03:11 | **510478**: Balloon Unicorn (R), Balloon Unicorn (FR), Cryptid (FR), Halo, Rain Cloud Hat | **hmmhh8**: African Wild Dog (NFR) |
-| 03:11 | **giraffe3815**: Balloon Unicorn (FR) ×2, Peppermint Penguin (R), Maine Coon (MFR), Field Mouse (R), Zombie Wolf (N) | **ceclia_GoldDragon**: Giraffe (FR) |
-| 03:11 | **Shadow177755**: Fly-A-Pet Potion ×2 | **sqniroo**: Jester Dragon |
+| 03:25 | **haggynionn**: Ride-A-Pet Potion | **honiipi**: Pupcake (FR) |
+| 03:25 | **RileyforSure28**: Balloon Unicorn (FR), Evil Unicorn (FR), Goat (MFR) | **roblox_user_8741108891**: Giraffe (FR) |
+| 03:25 | **nastvii3**: Dalmatian (FR) | **honiipi**: Sugar Glider (NFR) |
+| 03:25 | **TMDung20**: Strawberry Hatchlings, Fly-A-Pet Potion | **0_0ship21**: Strawberry Hatchlings (FR) |
+| 03:25 | **janatahla18**: Ezo Flying Squirrel ×8 | **Aesthetic_Mexico**: Ride-A-Pet Potion |
+| 03:25 | **TrvstedEmX**: Ezo Flying Squirrel ×10 | **MISCHANYA1890**: Fly-A-Pet Potion |
+| 03:25 | **reiikell**: Balloon Unicorn (FR) ×2, Unicorn Horn, Rain Cloud Hat, Ride-A-Pet Potion | **angelicpretti**: Alpaca (MFR) |
+| 03:25 | **mariianyel**: Ezo Flying Squirrel (M) ×3 | **dnei30fast**: Strawberry Hatchlings |
+| 03:25 | **CEMEH_HOCKOB**: Pig (R) | **sassukkii**: Ride-A-Pet Potion ×9 |
+| 03:25 | **Reizo_08**: Copycat (MFR), Frostbite Bear, Rain Cloud Hat | **giafine**: Cryptid (FR) |
+| 03:25 | **isayno150**: Evil Unicorn (FR), Dalmatian (R), Crocodile | **Jtamz096**: Parrot (FR) |
+| 03:25 | **Mewtwo223489**: Chihuahua | **Elodie_Funny**: Ezo Flying Squirrel |
+| 03:25 | **YARDANNNN**: Balloon Unicorn (FR), Parrot (FR), Goose, Rain Cloud Hat | **Notmain_accountfrr**: Giraffe (FR) |
+| 03:25 | **Mufubunny**: Cerberus (MFR), Sushi Penguin (MFR), Binturong (MFR), Glyptodon (MFR) | **Solo_0792**: Rainbow Maker |
+| 03:25 | **Mewtwo223489**: Royal Desert Egg | **J3LLY4H0LDer**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
