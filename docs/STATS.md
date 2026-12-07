@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 18:41 UTC by the scrape workflow._
+_Updated 2026-12-07 18:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 18:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 76,967 | 2026-12-07T18:40 |
-| elve | 27 | 169,129 | 2026-12-07T18:40 |
+| amvgg | 27 | 77,174 | 2026-12-07T18:45 |
+| elve | 27 | 169,198 | 2026-12-07T18:46 |
 
-## AMVGG completed trades: 127,784 total
+## AMVGG completed trades: 127,822 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 4,073 |
+| 2026-12-07 | 4,111 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 18:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:36 | **pp_ooyyu**: Dalmatian (FR) | **yfuffyd_yfdyy**: Mini Pig (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
-| 18:36 | **PolinaCatLoveRoblox**: Turtle (NFR) | **Melina16l**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×5, Cow (FR) |
-| 18:36 | **anyto4ka_ss**: Great Pyrenees | **Elmasinsano_392**: Ezo Flying Squirrel (N) |
-| 18:36 | **yukie0906**: Mrs. Whiskerpips (M) | **kidnewf**: Fly-A-Pet Potion |
-| 18:36 | **siskaeqka23456**: Strawberry Hatchlings | **KindFord8218**: Dragonfruit Fox (N), Spring Bunny Hood |
-| 18:36 | **ViperOfTheUnderworld**: King Bee (MFR) | **samuelcrak265**: Strawberry Hatchlings |
-| 18:36 | **Cowa_437**: Cabbit | **flampitz**: Elephant (FR), Fallow Deer (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
-| 18:36 | **rubenevauwu**: Crow (FR), Turtle (FR) ×2, Kangaroo (FR), Flamingo (R), Cow (NFR), Fly-A-Pet Potion ×4, Goose (FR), Kangaroo (NFR), Evil Unicorn (FR), Ride-A-Pet Potion ×3 | **MallyaFFka**: Owl (NFR) |
-| 18:36 | **rainthatxx**: Shark Puppy (MFR) | **zwombiixz**: Strawberry Hatchlings ×11 |
-| 18:36 | **ViperOfTheUnderworld**: Meerkat (MFR) | **Laylab12335**: Strawberry Hatchlings ×6 |
-| 18:36 | **ShakeRetired**: Dragonfruit Fox ×2 | **MoozyBear100**: Ride-A-Pet Potion ×3 |
-| 18:36 | **j3ll0k1tt13**: Angus Cow (M), Angus Calf (N) | **uuukabzhxj78**: Ride-A-Pet Potion |
-| 18:36 | **yukie0906**: Dragonfruit Fox | **MoozyBear100**: Fly-A-Pet Potion |
-| 18:36 | **Yuri33023**: Flash Weasel (FR), Haetyphoon | **Lambretasa**: Gemstone Egg ×11 |
-| 18:36 | **Ira_20086**: Ride-A-Pet Potion ×2 | **Dinkarrt**: Pet Handler Pro Certificate |
+| 18:45 | **blue_skykurt**: Dango Penguins ×10 | **RBLX_Towerq**: Tilcayo |
+| 18:45 | **mrxic2**: Unicorn Horn, Ice Cream Cone Hat | **bestfriend373737**: Lion Cub (NFR) |
+| 18:45 | **jasesoma**: Undead Jousting Horse (NFR) | **GrusFavMinion76**: Chocolate Chip Bat Dragon (NFR) |
+| 18:45 | **chapa4ka579**: St Bernard ×8 | **Khadiheart**: Fly-A-Pet Potion |
+| 18:45 | **Khadiheart**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
+| 18:45 | **CloudAMs**: Crystal Egg ×18 | **Khadiheart**: Ride-A-Pet Potion |
+| 18:45 | **hs3231**: Dragonfly ×2, Lunar Gold Tiger, Bee, Clownfish ×5, Deinonychus ×2, Orca ×4 | **Khadiheart**: Fly-A-Pet Potion |
+| 18:45 | **foovva**: Kangaroo (FR) | **Anime_Masha09**: Frost Fury (FR) ×3 |
+| 18:45 | **xiparo**: Cow (R) | **RealKrispyKris**: Strawberry Hatchlings ×3 |
+| 18:45 | **foovva**: Kangaroo (FR) | **Anime_Masha09**: Frost Fury (FR) ×3 |
+| 18:45 | **Lewraynzz**: Cryptid (FR), Rainbow Maker, Strawberry Tortle (NFR), Dango Penguins (MFR), Matcha Cat (NFR), Kangaroo (FR), Halo, Sugar Axolotl (R), Phoenix (NFR), Skele-Rex (NFR), Guardian Lion (NFR) ×2, Aurora Fox (FR), Snow Owl (NR), King Bee (NFR), Robo Dog (NR), Haetyphoon, Fly-A-Pet Potion | **theseller63**: Giraffe (FR) |
+| 18:45 | **getmobilethings**: Diamond Griffin, Golden Griffin | **MAGY_PANDA**: Pain au Chat |
+| 18:45 | **mint_ack**: Royal Mistletroll, Mighty Haetyphoon Animated Sticker | **bre_luvsyou**: Merry Mistletroll (MFR), Ghostly Cat (M), Ghost (MR) |
+| 18:45 | **liban8914**: Halo, Urban Egg | **Sonya73p**: Cow (R) |
+| 18:45 | **Yukitooo123**: Ride-A-Pet Potion ×2 | **darincha1595**: Lamb (R) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
