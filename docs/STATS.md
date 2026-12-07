@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 09:15 UTC by the scrape workflow._
+_Updated 2026-12-07 09:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 09:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 56,610 | 2026-12-07T09:15 |
-| elve | 27 | 132,387 | 2026-12-07T09:15 |
+| amvgg | 27 | 56,959 | 2026-12-07T09:25 |
+| elve | 27 | 133,206 | 2026-12-07T09:25 |
 
-## AMVGG completed trades: 125,266 total
+## AMVGG completed trades: 125,281 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 1,555 |
+| 2026-12-07 | 1,570 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 09:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:15 | **rushiab0ingboin**: Ezo Flying Squirrel (N) | **peysergirl**: Ride-A-Pet Potion |
-| 09:15 | **DrendyRobLox**: Crystal Egg ×15 | **Hanna_2411**: Ride-A-Pet Potion |
-| 09:15 | **SmallestMascot**: Cow (FR) | **Hanna_2411**: Goose (FR) |
-| 09:15 | **Hanna_2411**: Balloon Unicorn (FR), Strawberry Shortcake Bat Dragon (FR) | **Dy1an9898**: Parrot (FR) |
-| 09:15 | **nikadance286**: Pet Handler Pro Certificate | **MashmallowKitt**: Ezo Flying Squirrel ×14 |
-| 09:15 | **v1neessa**: Squid, Diamond Dragon, Golden Unicorn, Blue Whale | **sleep_k1ttxy**: Monkey (R) |
-| 09:15 | **pankrasiia**: Triple Stroller, Froggy Stroller | **akima123939**: Heart Lock Necklace |
-| 09:15 | **Koreanfood_girl**: Fly-A-Pet Potion ×2 | **Calloway1738**: Shiver Wolf (N), Pupcake (N) |
-| 09:15 | **pouvvwa123456**: Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate, Chocolate Dutch Guinea Pig | **LAWENX09**: Sakura Spirit (FR) |
-| 09:15 | **JuniorGok**: Ezo Flying Squirrel ×8 | **20me29**: Ride-A-Pet Potion |
-| 09:15 | **mitskipearl0**: Copycat | **SAS7225**: Unicorn ×5 |
-| 09:15 | **luna_ilostmyacc9**: Cattuccino ×2, Galaxy Explorer Helmet, Soulfire Animated Sticker ×2, Candicorn Sticker, Badger (N) | **themudwizard**: Ezo Flying Squirrel ×3 |
-| 09:15 | **iiiPinkyBlossomx**: Crystal Egg ×15 | **larissambst**: Ride-A-Pet Potion |
-| 09:15 | **birdbo00**: Slime (MFR), Space Whale (MR) | **Twinklingstar30**: Strawberry Shortcake Bat Dragon (FR) |
-| 09:15 | **demidemi444**: Strawberry Shortcake Bat Dragon (FR), Count Slothula ×2 | **annoying9310**: Strawberry Hatchlings ×3 |
+| 09:25 | **samitoXcrak**: Strawberry Hatchlings | **Peppermint623**: Strawberry Hatchlings (R) |
+| 09:25 | **cute_01814**: Tilcayo, Aurora Fox (R), Mule (R), Husky (R), Ride-A-Pet Potion | **Koto2920**: Turtle (FR) |
+| 09:25 | **qirwsxx**: Turtle (FR), Christmas Pudding Pup (R), Ride-A-Pet Potion, Classic Trade Stand, Little Lamb (NR), 2021 Uplift Butterfly (NR), Winged Horse (R), Alicorn, Diamond Mahi Mahi, Ezo Flying Squirrel ×4 | **Koto2920**: Cow (FR) |
+| 09:25 | **naeciy**: Unicorn (MR) | **Cosmo_syx**: Ride-A-Pet Potion ×11 |
+| 09:25 | **Reizo_08**: Velocirooster (MFR) | **buniiscIe**: Dalmatian (FR) |
+| 09:25 | **qwerk2222**: Ride-A-Pet Potion ×13 | **Yukitooo123**: Fly-A-Pet Potion ×7 |
+| 09:25 | **cbmelissa**: Shadow Dragon (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×7 | **raunatasraf**: Giraffe (FR), Evil Unicorn (FR), Cow, Unicorn Horn ×3 |
+| 09:25 | **xiparo**: Ezo Flying Squirrel ×14 | **animelover_51**: Snow Monkey (R) |
+| 09:25 | **wuishdwqkjsh**: Ride-A-Pet Potion | **DioBrando_pidr**: Ezo Flying Squirrel ×2, Clockwork Mouse ×4, Teddy Bear Friend ×4 |
+| 09:25 | **darincha1595**: Balloon Unicorn (FR) | **akhikic**: Parrot (FR), Crocodile (F), Cattuccino (N) |
+| 09:25 | **RoboshiRobot**: Ghost Dog (N) | **oh_eql**: Amami Rabbit (NFR) |
+| 09:25 | **bigstar19902**: Ezo Flying Squirrel ×9 | **gggpppgggppp1**: Ride-A-Pet Potion |
+| 09:25 | **eliyitas2405**: Kangaroo (R), Pig (R), Pupcake (MFR), Strawberry Penguin (FR), Unicorn (NFR), Fly-A-Pet Potion ×3, Sunrise Duckling (FR), Thunderfisher (M), Ride-A-Pet Potion ×3 | **aestethic_boba12**: Strawberry Shortcake Bat Dragon (FR) |
+| 09:25 | **Tree092109**: Ride-A-Pet Potion | **xdollysorrow_izzyx5x**: Panda |
+| 09:25 | **b1beHw4tzurnim**: Dango Penguins ×8 | **laylaangel1309**: Strawberry Hatchlings |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
