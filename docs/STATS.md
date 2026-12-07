@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 12:15 UTC by the scrape workflow._
+_Updated 2026-12-07 12:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 12:15 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 62,627 | 2026-12-07T12:15 |
-| elve | 27 | 143,095 | 2026-12-07T12:15 |
+| amvgg | 27 | 62,991 | 2026-12-07T12:25 |
+| elve | 27 | 144,008 | 2026-12-07T12:25 |
 
-## AMVGG completed trades: 125,835 total
+## AMVGG completed trades: 125,843 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 2,124 |
+| 2026-12-07 | 2,132 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,6 +39,14 @@ _Updated 2026-12-07 12:15 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:25 | **Legaspi_Jhonrey**: Dragonfruit Fox ×8 | **Pupppy457**: Strawberry Hatchlings |
+| 12:25 | **regina_12z**: Fly-A-Pet Potion | **adioplkew**: Snow Owl (FR) |
+| 12:25 | **16y97**: Ride-A-Pet Potion | **meelaniSA**: Pudding Cat, Happy Duckling |
+| 12:25 | **L_person21**: Kangaroo (FR) ×2, Kangaroo (NFR), Ballet Swan, Gaelic Fae (FR), Fly-A-Pet Potion ×2 | **Moon_Cloud609859**: Kangaroo (MFR) |
+| 12:25 | **asiriys1**: Peppermint Penguin (R), Peppermint Penguin, Siamese Cat | **TempeBuriq**: Cabbit (NFR) |
+| 12:25 | **Thepoke_ghost**: Great Pyrenees (MFR), Bunny Swirl | **Shidari03**: Strawberry Hatchlings |
+| 12:25 | **tw1nkle3788**: Frost Dragon (FR), Ride-A-Pet Potion ×3 | **Athvik_T**: Chocolate Chip Bat Dragon (NFR), African Wild Dog (FR), Kangaroo (FR) |
+| 12:25 | **stxrm_m1ss1ng**: Puptune (MR), Mrs. Whiskerpips (MR), Dire Wolf (MR) | **raeshiia**: Tiny Wings |
 | 12:15 | **lockefoo**: Werewolf, Candicorn, Munchkin Cat, Mechapup, Many Mackerel (R), Frost Fury (R), Sheeeeep ×2, Nessie (R), Zombie Buffalo, Jester Dragon (R) ×2, Glormy Leo (R), Ice Wolf (R), Majestic Pony, Flaming Fox, Dango Penguins, Slime (R) | **3SLYOUSSEF**: Evil Unicorn (FR) |
 | 12:15 | **Auds191102**: Chef Gorilla (MFR), Moon Rabbit (MFR) | **cakilla28**: Majestic Pony (MFR) |
 | 12:15 | **Jeffery12484**: German Shepherd (MFR) | **DanaRoblox_YT**: German Shepherd (NFR), Strawberry Hatchlings, Pet Handler Pro Certificate |
@@ -46,14 +54,6 @@ _Updated 2026-12-07 12:15 UTC by the scrape workflow._
 | 12:15 | **pearlyskiies**: Bready Necklace, Chick Hat, Flying Fairy | **Klustervish**: Ride-A-Pet Potion |
 | 12:15 | **23_MALG**: Santa Hat, Toaster Hat | **Meowieieie_0**: 2022 Birthday Confetti Cannon |
 | 12:15 | **avryeu**: Strawberry Shortcake Bat Dragon (R), Quokka (N) | **XxNekito_KawaiiixX2**: Mini Pig (FR) |
-| 12:15 | **TieWearer34**: Fly-A-Pet Potion, Ride-A-Pet Potion | **anyway_097**: Toucan (MFR) |
-| 12:15 | **regina_12z**: Cow (FR) | **dnei30fast**: Fly-A-Pet Potion ×18 |
-| 12:15 | **rerey431**: Ride-A-Pet Potion, Fly-A-Pet Potion, Mighty Haetyphoon Animated Sticker, Chihuahua, Toucan ×2 | **alterego_nori9255**: Jester Dragon |
-| 12:15 | **Yochi_GC**: Mexican Wolf (M), Alicorn (N), Black-Footed Ferret (M), Endangered Egg ×3 | **dnei30fast**: Fly-A-Pet Potion |
-| 12:15 | **vipeeer67**: Unicorn (R) ×2, Catte (R), Gumball Caterpillar (N) | **dnei30fast**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
-| 12:15 | **kenzsasleep**: Goose (NR) | **dylanmarley28**: Fallow Deer (MFR) |
-| 12:15 | **wragom_fikk**: Cabbit (NR), Dodo (MFR) | **dylanmarley28**: Evil Unicorn (FR) |
-| 12:15 | **itsnotmbg**: Glormy Crab ×9 | **fqlfyfujdyj**: Apple Owl |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
