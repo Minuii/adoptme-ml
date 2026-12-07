@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 11:11 UTC by the scrape workflow._
+_Updated 2026-12-07 11:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 11:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 60,504 | 2026-12-07T11:11 |
-| elve | 27 | 139,393 | 2026-12-07T11:10 |
+| amvgg | 27 | 60,655 | 2026-12-07T11:15 |
+| elve | 27 | 139,419 | 2026-12-07T11:15 |
 
-## AMVGG completed trades: 125,609 total
+## AMVGG completed trades: 125,613 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 1,898 |
+| 2026-12-07 | 1,902 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,6 +39,10 @@ _Updated 2026-12-07 11:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:15 | **just_monika1137**: Ezo Flying Squirrel | **lexiroblox3333**: Burger Bear |
+| 11:15 | **star_adelina**: Balloon Unicorn (FR), Fly-A-Pet Potion ×3, Siamese Cat | **shykissed**: Owl (FR) |
+| 11:15 | **purple_girlX09**: Caterpillar | **bunnysqys**: Winged Tiger |
+| 11:15 | **bunnysqys**: Copycat | **zxl0106**: Ride-A-Pet Potion ×6 |
 | 11:11 | **Xxsunflower_watherxX**: Bat (MFR) | **Fan_Bogatyrat**: Fly-A-Pet Potion ×2 |
 | 11:11 | **funbunicake**: Chihuahua ×2 | **scr_6am**: Tanuki ×2 |
 | 11:11 | **OG_Kylen44840**: Cryptid (R), Copycat, Chihuahua ×2 | **tonyyy133378**: Haetae (FR) |
@@ -50,10 +54,6 @@ _Updated 2026-12-07 11:11 UTC by the scrape workflow._
 | 11:11 | **Sharpie_pies**: Cryptid (FR) | **Diablita_kunxd20**: Mini Pig (FR), Candicorn (FR) ×2, Candicorn (R), Fly-A-Pet Potion, 2022 Birthday Party Horn, Tiny Wings |
 | 11:11 | **miruitzz**: Sugar Glider (R) | **Smookgans**: Sugar Glider, Burger Bear |
 | 11:11 | **Lemonadesweer1**: Hare (MFR), Ram (MFR), Chef Gorilla (MFR), Panda (MFR) | **Auds191102**: Munchkin Cat (MFR), Diamond Hamster (MFR) |
-| 11:11 | **quVare_PDF**: Strawberry Shortcake Bat Dragon (FR), Peppermint Penguin (FR), Candicorn (FR), Ride-A-Pet Potion ×3, Unicorn, Shadow Dragon Ducky (M), Pterodactyl Wings, Bat Backpack, Classic Trade Stand | **mastermvp135**: Evil Unicorn (FR) |
-| 11:11 | **neversshy**: Purrowl (NR) | **johnpatricktasunci16**: Crystal Egg ×18 |
-| 11:11 | **Milalola45alt**: Soccer Stadium | **johnpatricktasunci16**: Crystal Egg ×18 |
-| 11:11 | **qwertyy_xx01**: Squid | **johnpatricktasunci16**: Crystal Egg ×8 |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
