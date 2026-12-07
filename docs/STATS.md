@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 17:56 UTC by the scrape workflow._
+_Updated 2026-12-07 18:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 17:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 75,147 | 2026-12-07T17:55 |
-| elve | 27 | 166,058 | 2026-12-07T17:55 |
+| amvgg | 27 | 75,351 | 2026-12-07T18:00 |
+| elve | 27 | 166,140 | 2026-12-07T18:01 |
 
-## AMVGG completed trades: 127,547 total
+## AMVGG completed trades: 127,554 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 3,836 |
+| 2026-12-07 | 3,843 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,6 +39,13 @@ _Updated 2026-12-07 17:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 18:00 | **Elmasinsano_392**: Ezo Flying Squirrel ×5 | **Dede_7dede**: Ezo Flying Squirrel (N) |
+| 18:00 | **AvnxteV2**: Grim Dragon (NFR), Turtle (NFR), Skele-Rex (MFR), Lava Dragon (NFR), Frost Fury (NFR), Strawberry Tortle, Strawberry Shortcake Bat Dragon (NFR) | **joeking223200**: Frost Dragon (FR) |
+| 18:00 | **lerasryuefj**: Crystal Egg ×14, Moon Egg ×2 | **snowdrift18**: Ride-A-Pet Potion |
+| 18:00 | **ZoeMicro5874**: Ezo Flying Squirrel ×18 | **shlakoblu**: Ride-A-Pet Potion ×3 |
+| 18:00 | **Smookgans**: Cow (FR), Cow, Fairy Bat Dragon (FR), Sugar Glider (R) | **quVare_PDF**: Cryptid (FR) |
+| 18:00 | **Benjy_toby7**: Ghost Bunny (NFR) | **bibi04ep**: Gold Crown, Bready Necklace |
+| 18:00 | **Lambretasa**: Retired Egg ×5 | **0o0Username0o0**: Bubblegeist |
 | 17:55 | **lo_12047**: Glormy Leo (FR) | **aloeeveraxd**: Ezo Flying Squirrel (MF) |
 | 17:55 | **AmaBarbiGirl_666**: Balloon Unicorn Sticker, Hot Doggo Sticker, Gold Circle Glasses | **Josirene31**: Mochi Meow Tumble Animated Sticker |
 | 17:55 | **bablonek11**: Ram | **getsdar**: Ride-A-Pet Potion |
@@ -47,13 +54,6 @@ _Updated 2026-12-07 17:56 UTC by the scrape workflow._
 | 17:55 | **ILOVE_ROBLOXMOMMY**: Tiny Wings ×2, Ice Cream Cone Hat, Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet | **HANAEAYMENN**: Cow (FR) |
 | 17:55 | **mzrxxq**: Ride-A-Pet Potion | **shrek_20240**: Crystal Egg ×18 |
 | 17:55 | **is_Hector**: Kangaroo (FR), Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×4, Pet Handler Pro Certificate | **kourabies31415**: Cow (FR) |
-| 17:55 | **Mitribuyyo**: Ride-A-Pet Potion, Electric Hornet, Thunderfisher ×2, Crystal Egg, Admin Abuse Egg ×2 | **Hello_dor2323**: Clockwork Mouse (M) |
-| 17:55 | **gggpppgggppp1**: Bolt (M), Jacobin Pigeon (M) | **CreamPuff12879**: Ride-A-Pet Potion |
-| 17:55 | **AMHopbop**: Ezo Flying Squirrel (M) | **PR1M3L3AF**: Ride-A-Pet Potion ×3 |
-| 17:55 | **little_lady140**: Chocolate Chip Bat Dragon (NFR) | **princess_pizzanice**: Strawberry Shortcake Bat Dragon (NFR) |
-| 17:55 | **abdoosaad**: Turtle (FR) | **snowdrift18**: Skelicorn (MFR), Stray Cat Dragon (MFR), Dire Wolf (MR), Thunderfisher (MFR), Shadow Dragon Ducky (NFR), Jacobin Pigeon (MFR), Pet Handler Pro Certificate, Ride-A-Pet Potion ×2, Pupcicle, Fly-A-Pet Potion |
-| 17:55 | **AlfaCat111**: Teddy Bear Friend (N), Jacobin Pigeon (M) | **aleguz12130**: Classic Trade Stand |
-| 17:55 | **chebiakk**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **ucancallmerumy_0**: Strawberry Hatchlings |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
