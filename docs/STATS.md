@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 01:55 UTC by the scrape workflow._
+_Updated 2026-12-07 02:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 01:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 41,245 | 2026-12-07T01:55 |
-| elve | 27 | 106,064 | 2026-12-07T01:55 |
+| amvgg | 27 | 41,440 | 2026-12-07T02:00 |
+| elve | 27 | 106,136 | 2026-12-07T02:01 |
 
-## AMVGG completed trades: 124,066 total
+## AMVGG completed trades: 124,097 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 355 |
+| 2026-12-07 | 386 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 01:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:55 | **Solo_0792**: Toasty Red Panda ×4, Cake Friend | **Aslie_17**: Toasty Red Panda (N) |
-| 01:55 | **cosa_azul**: Ride-A-Pet Potion ×16, Spring Bunny Nose, Golden Bone | **sweettsundae**: Scarebear (MFR) |
-| 01:55 | **Sprinxgle1**: Dalmatian (FR) | **dkkdddydddu**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings (FR) |
-| 01:55 | **Paulo_killer2351k**: Crystal Egg ×18 | **badmannblonde**: Ride-A-Pet Potion |
-| 01:45 | **Maryha0243**: Turtle (FR), Ride-A-Pet Potion ×11 | **luis_juega5**: Kangaroo (NFR) |
-| 01:45 | **Catracha82828291**: Drake (NR), Unicorn ×2 | **Nik6329c**: Ezo Flying Squirrel (M) |
-| 01:45 | **xKiki_bearx**: Ezo Flying Squirrel (M) ×2 | **Angelllbee098**: Strawberry Hatchlings |
-| 01:45 | **XxwizzizxX**: Border Collie | **Kitelia1**: Dancing Dragon (F), Copycat (R), Fly-A-Pet Potion, Husky, Dango Penguins, Blue Betta Fish |
-| 01:45 | **Trixcaughtlackin**: Pig (R) | **Fairy_Demon190**: Frost Fury (FR), Ballet Swan |
-| 01:45 | **ImNotKesnielGaming**: Turtle (NFR) | **Angelbatista_me2**: Strawberry Shortcake Bat Dragon (FR) |
-| 01:45 | **Melaniemartinezst42**: Ride-A-Pet Potion | **ameenah567**: Retired Egg ×18 |
-| 01:45 | **4LVSR**: Giant Panda (FR) | **baysan59**: Blazing Lion (FR), Elephant (R) ×2 |
-| 01:45 | **jeklooni**: Parrot (MFR) | **disapp6ar**: Haetyphoon (M) ×14 |
-| 01:45 | **otiV43**: Fly-A-Pet Potion, Ride-A-Pet Potion, Koi Carp, Retired Egg ×3 | **gdyfczvxx**: Velocirooster |
-| 01:45 | **preppygurl_787**: Strawberry Hatchlings, Husky (NFR) | **HeartsForEli_1406**: Unicorn Horn |
+| 02:00 | **Seancarlosd**: Balloon Unicorn (FR), Rainbow Maker, Cabbit (FR) | **baysan59**: Giant Panda (FR), Cryptid (FR), Ice Cream Cone Hat |
+| 02:00 | **Maryha0243**: Ezo Flying Squirrel ×2 | **Mamaabear440**: Ride-A-Pet Potion |
+| 02:00 | **Hellopeople1923k**: Giraffe (FR) | **urstrulykaar1**: Peppermint Penguin (MFR), 2022 Birthday Cake |
+| 02:00 | **ZZZZ_ZETA**: Dango Penguins (MFR), Hot Doggo (R), Slime (MR), Tri-horned Treehopper (MFR) | **lemon55001**: Owl (FR) |
+| 02:00 | **camiilita_7w7**: Strawberry Hatchlings, Samoyed (M), Ride-A-Pet Potion ×2, Clownfish | **Humoriiiist**: Candicorn (R) |
+| 02:00 | **lo0vyyu**: Crystal Egg ×18 | **ING3NU0US**: Ride-A-Pet Potion |
+| 02:00 | **PixiePawsTrade**: Dragonfruit Fox ×8 | **NikoTheCatLoverHere**: Strawberry Hatchlings |
+| 02:00 | **P0LTERGEISST**: Ride-A-Pet Potion | **Paulo_killer2351k**: Crystal Egg ×18 |
+| 02:00 | **is_Hector**: Horse And Carriage, Hermit Crab (MR) | **wavehrt**: Goat |
+| 02:00 | **santii_css**: Strawberry Shortcake Bat Dragon (FR), Arctic Reindeer (FR), Queen Bee (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **hanb3ki**: Strawberry Penguin (MFR) |
+| 02:00 | **Maexnzz**: Harp Seal (N), Peahen, Chihuahua | **camiilita_7w7**: Zombie Wolf (NFR) |
+| 02:00 | **01xfzv**: Slime (R) | **V1v1dcor3**: Fly-A-Pet Potion |
+| 02:00 | **skyilmi**: Sushi Penguin, Kiwi, Cake Friend, Sunrise Duckling, Kitty Bat (R), Happy Duckling, Bunny Swirl, Koala (R) ×2, Pupcicle, Frog (R), Chihuahua, Clownfish, Strawberry Shortcake Ducky, Praying Mantis, Amami Rabbit ×2, Flower Power Duckling | **Kali_girl790**: Munchkin Cat |
+| 02:00 | **2kDisappointment**: Haetae (FR), Dalmatian (FR) | **Angelbatista_me2**: Balloon Unicorn (FR) |
+| 02:00 | **fqshiondiary**: Lion Cub (MFR), Sheeeeep (MFR), Groundhog (MFR), Pink Heart Glasses | **buunniiwuunnii**: Bush Elephant (MFR), Matcha Cat (MFR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
