@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 16:01 UTC by the scrape workflow._
+_Updated 2026-12-07 16:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 16:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 70,742 | 2026-12-07T16:00 |
-| elve | 27 | 158,075 | 2026-12-07T16:01 |
+| amvgg | 27 | 71,137 | 2026-12-07T16:11 |
+| elve | 27 | 159,057 | 2026-12-07T16:10 |
 
-## AMVGG completed trades: 126,879 total
+## AMVGG completed trades: 126,948 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 3,168 |
+| 2026-12-07 | 3,237 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 16:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:56 | **66mint_99**: Candicorn, Shiver Wolf (MR) | **DANGER_ZONE998**: Strawberry Hatchlings, Strawberry Hatchlings (FR) |
-| 15:56 | **add1wxDDD**: Strawberry Hatchlings ×2 | **rose_eunchae2**: Fairy Bat Dragon (FR) |
-| 15:56 | **keiraff55**: Polar Bear, Ride-A-Pet Potion ×10 | **3uneo**: Polar Bear (NR) |
-| 15:56 | **mournrasoir**: Bat Dragon, 2022 Birthday Cupcake Shoes, 2022 Birthday Confetti Cannon, Rain Cloud Hat | **Naianora**: Cryptid (MFR) |
-| 15:56 | **is_Hector**: Ezo Flying Squirrel ×12, Mouse | **imfriedyesfriedlol**: Ride-A-Pet Potion |
-| 15:56 | **irisjgh6**: Cryptid (NFR), Tiny Wings | **weddingalbum**: Frost Dragon (FR) |
-| 15:56 | **adoptmehelp147**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **noyneim_Robloxca**: Copycat |
-| 15:56 | **bbunzie2**: Ezo Flying Squirrel ×6 | **Zzz_64671**: Ezo Flying Squirrel (N) |
-| 15:56 | **amvggholder**: Frostbite Bear (R), Rain Hat | **riisil1**: Ride-A-Pet Potion ×7, Scarlet Butterfly (MFR) |
-| 15:56 | **cute_123hellyeah**: Kangaroo (FR), Candicorn (R) | **princess_pizzanice**: Cow (FR) |
-| 15:56 | **werreriss0**: Strawberry Clip | **leonsbrawlstarsa1**: Retired Egg ×18 |
-| 15:56 | **buniiscIe**: Halloween White Skeleton Dog (N), Amami Rabbit, Clownfish, Stray Cat Dragon, Ms. Muffet (N), Ox (N), Flaming Zebra, Pink Betta Fish, Chameleon, Scarlet Butterfly, Clover Cow, Hummingbird, Praying Mantis, Lammergeier, Crimson Cape | **p001torich**: Spring Bunny Hood |
-| 15:56 | **euprism**: Crystal Egg ×18 | **matemilh**: Ride-A-Pet Potion |
-| 15:56 | **Manheehj_123**: Pineapple Owl (MFR), Frostbite Cub (MFR), Frog (MFR), Clover Cow (N), Ride-A-Pet Potion ×2 | **clairextdi**: Owlbear (MFR) |
-| 15:56 | **blindforIove**: Hot Doggo (MFR), Christmas Pudding Pup (MFR), Dimorphodon (MFR) | **Sealeoxs**: Undead Jousting Horse (MFR) |
+| 16:11 | **Eris_BiggestFan**: Hooray (MFR) | **Ddwkfmr**: Matcha Cat |
+| 16:11 | **Britney_luvxxx**: Arctic Fox, Arctic Dusk Dragon (FR), Squid (NR) | **isxwseenen**: Strawberry Hatchlings (R) |
+| 16:11 | **strawbrrykiss**: Cupid Dragon (NFR), Dragonfruit Fox | **nulldurchzwei**: Cabbit |
+| 16:11 | **7lynz2**: Paint Sealer ×18 | **Itzz_Lizzy09**: Ride-A-Pet Potion |
+| 16:11 | **chapa4ka579**: Fly-A-Pet Potion ×16, Pet Handler Pro Certificate ×2 | **3uneo**: Cow (FR) |
+| 16:11 | **Itzz_Lizzy09**: Tutu, Ride-A-Pet Potion | **Angelbatista_me2**: Chihuahua ×7 |
+| 16:11 | **xm1ssheavnx**: Pet Handler Pro Certificate ×2 | **elproXD_7v7**: Pain au Chat ×16 |
+| 16:11 | **0_o11UwU**: Fairy Bat Dragon (FR), Ride-A-Pet Potion, Sabertooth (R) | **cjay_pogi**: Strawberry Hatchlings (FR), Strawberry Hatchlings |
+| 16:11 | **luis_juega5**: Turtle (FR) | **wspdnj**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×10 |
+| 16:11 | **httpsdiegoh**: Haetyphoon, Rose Dragon (F), Dango Penguins, Ride-A-Pet Potion | **Musashxx**: Giant Cheetah Mount |
+| 16:11 | **shrek_20240**: Crystal Egg ×15 | **LDRMoneyPowerGlory**: Ride-A-Pet Potion |
+| 16:11 | **monkeycutebow**: Ride-A-Pet Potion ×8, Pet Handler Pro Certificate, Kitty Biscuit | **keoss1579**: Pig (FR) |
+| 16:11 | **Kittyqueen052411**: Arctic Reindeer (FR) | **MarudaSmerf**:  |
+| 16:11 | **ximblim123**: Bat Dragon (FR) | **hypehyep**: Grim Dragon (MFR), Balloon Unicorn (FR), Orchid Butterfly (FR), Amethyst Penguin (FR), Cerberus (MFR), Cryptid (FR), Haetae (R), Stray Cat Dragon (MFR), Fly-A-Pet Potion, Skelicorn (MFR), Water Moon Bear (MR), Chocolate Dutch Guinea Pig (NR), Villain Gibbon (M), Kaijunior (M), Goldhorn (NFR) |
+| 16:11 | **kel1xxxx**: Haetyphoon, Cerberus | **songtettgpor**: Copycat |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
