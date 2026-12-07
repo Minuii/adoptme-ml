@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 19:01 UTC by the scrape workflow._
+_Updated 2026-12-07 19:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 19:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 77,776 | 2026-12-07T19:00 |
-| elve | 27 | 170,216 | 2026-12-07T19:01 |
+| amvgg | 27 | 78,161 | 2026-12-07T19:11 |
+| elve | 27 | 171,157 | 2026-12-07T19:10 |
 
-## AMVGG completed trades: 127,902 total
+## AMVGG completed trades: 127,922 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 4,191 |
+| 2026-12-07 | 4,211 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 19:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:00 | **Shhdhehdneirjndnd**: Ezo Flying Squirrel (M), Fly-A-Pet Potion, Ride-A-Pet Potion | **crwtualxx**: Ice Cream Cone Hat |
-| 19:00 | **dfsfsiofjisjigjierji**: Dragonfruit Fox ×3 | **GUODTIK**: Spinosaurus (N) |
-| 19:00 | **Luvs_puppys458**: Dalmatian (FR), Werewolf (FR) | **2kDisappointment**: Hedgehog (FR) |
-| 19:00 | **xiangche**: Owl | **FiresMiress**: Grim Dragon (MFR) |
-| 19:00 | **Black_rain246**: Jacobin Pigeon (N), Teddy Bear Friend (M) | **Damian_XdinaryHeroes**: Slime |
-| 19:00 | **Lennon_Limon**: Arctic Fox (R), Ride-A-Pet Potion ×2 | **farcat77**: Munchkin Cat |
-| 19:00 | **b1beHw4tzurnim**: Dango Penguins ×8 | **Night30098**: Strawberry Hatchlings |
-| 19:00 | **jazminvera112**: Goldhorn (MFR), Cattuccino (M), Spring Bunny Nose | **KinaToons**: Matcha Cat (NFR) |
-| 19:00 | **XBlaze777_x**: Cow (FR), Kangaroo (NFR), Strawberry Tortle (NFR) | **DarinaP_14**: Haetae (FR) |
-| 19:00 | **isaiahswife67**: Strawberry Tortle | **Leshka0304**: Strawberry Hatchlings |
-| 19:00 | **DefinitelyNotCha6**: Zebra (R), Mouse (NR), Bandicoot (N), Beluga Whale (N), Buffalo (N), Cat (N) ×2, Dog (N), Rubber Ducky (N) ×4, Stingray (N) ×2, Robin (FR), Ant (R), Cat (R), Garden Snake (R) | **SelfL0vktwt**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 19:00 | **xqsli0**: Strawberry Hatchlings ×2, Haetyphoon (N) | **Sarahisthegoat51**: Flaming Fox (MFR), 2022 Birthday 5 Badge |
-| 19:00 | **Berryavenueslag**: Shark Puppy (NFR) ×3, 2022 Birthday Cake | **ihyMellyy**: Shark Puppy (MFR) |
-| 19:00 | **ElevensStorage**: Fly-A-Pet Potion ×3 | **Cowa_437**: Fallow Deer (R) |
-| 19:00 | **SkaterPlayzQueen2016**: Halo, Unicorn Horn, 2022 Birthday Party Hat ×3, Cherry-On-Top | **edithsbazinga**: Elephant (MFR) |
+| 19:11 | **Goodnews2013**: Fly-A-Pet Potion ×17, Banana Hat | **Xx_HunterLegendPixel**: Cow (FR) |
+| 19:11 | **bRaInRoTriTuAlAcC32**: Chocolate Chip Bat Dragon (NFR), Cabbit (NFR), Chocolate Chip Bat Dragon (FR), Kangaroo (FR) ×2 | **lucaMT967**: Frost Dragon (FR) |
+| 19:11 | **wafer_vi**: Frost Fury (R) | **W1Ri3KI**: Copycat |
+| 19:11 | **LieuweGeerte07**: Ezo Flying Squirrel (M) ×2 | **llkkiop12345**: Ride-A-Pet Potion ×6 |
+| 19:11 | **lildaminii**: Goose (R) | **Reset26566741**: Strawberry Hatchlings ×3 |
+| 19:11 | **zykgjmnzdhDgjzrky**: Frost Dragon (FR), Ride-A-Pet Potion, Thunderfisher (N), Milk Choccybunny (N), Shiba Inu (N) | **axmeliealt**: Strawberry Shortcake Bat Dragon (FR), Cryptid (FR) ×2 |
+| 19:11 | **zakyboy200909**: Ride-A-Pet Potion, Unicorn | **rbxnastyw**: River Otter (MR) |
+| 19:11 | **ALKASHKA_pon0**: Mrs. Whiskerpips (M) | **UnicornKitycorns**: Elf Hat |
+| 19:11 | **Makimaoff**: Retired Egg ×6 | **S4rc4st1cs1**: Milk Choccybunny (N) |
+| 19:11 | **cwstza**: Dalmatian (FR) ×2, Chocolate Chip Bat Dragon (FR) | **SpinsStars_8**: Dalmatian (NFR) |
+| 19:11 | **MayMayMayGirl**: Red Dutch Guinea Pig (R), Red Dutch Guinea Pig | **robios_225**: Goat (FR) |
+| 19:11 | **ysaazik_0**: Giant Panda (R) | **HONEYPLIS**: Hedgehog (FR), Candyfloss Chick (NFR) |
+| 19:11 | **danya_krash8**: Goose (FR), Cow (FR), Cryptid | **xxsettttttttt**: Parrot (FR), Polar Bear (FR), Arctic Fox, Pig (R) |
+| 19:11 | **OlaPL5432151**: Goat (MFR), Dragonfruit Fox (MFR), Cerberus (MFR), Leopard Shark (MFR) | **Thorniquelis**: Owl (FR) |
+| 19:11 | **XxlambadguyxX**: Alpaca | **flampitz**: Cabbit, Ride-A-Pet Potion ×2, Mrs. Whiskerpips (M) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
