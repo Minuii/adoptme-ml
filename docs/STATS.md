@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 02:55 UTC by the scrape workflow._
+_Updated 2026-12-07 03:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 02:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 43,546 | 2026-12-07T02:55 |
-| elve | 27 | 109,880 | 2026-12-07T02:55 |
+| amvgg | 27 | 43,725 | 2026-12-07T03:00 |
+| elve | 27 | 109,935 | 2026-12-07T03:01 |
 
-## AMVGG completed trades: 124,249 total
+## AMVGG completed trades: 124,260 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 538 |
+| 2026-12-07 | 549 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 02:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:00 | **Vexvzr**: Ride-A-Pet Potion | **gigAntiC_annA**: Badger (M), Milk Choccybunny (M) |
+| 03:00 | **luis_juega5**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×5 | **EthanNovaZoom2024**: Turtle (FR) |
+| 03:00 | **TrvstedEmX**: Ezo Flying Squirrel ×10 | **santi57974**: Fly-A-Pet Potion |
+| 03:00 | **megenta_meme**: Giant Panda (FR), Goose (NFR) | **stitchedeyesholder**: Cryptid (FR) ×2 |
+| 03:00 | **FacundoSor09**: Guardian Lion (FR) | **Andy_kj8**: Ride-A-Pet Potion |
+| 03:00 | **GalaxyCat_X5**: Shark Puppy (FR) ×2, Majestic Pony (NR), Ride-A-Pet Potion | **lilzola81289**: Cow (FR) |
+| 03:00 | **TempeBuriq**: Strawberry Hatchlings | **lilzola81289**: Tilcayo |
+| 03:00 | **K1razSolar**: Ezo Flying Squirrel ×6 | **Mharkie162**: Ride-A-Pet Potion |
+| 03:00 | **Jtamz096**: Strawberry Tortle, Ride-A-Pet Potion | **dnei30fast**: Strawberry Hatchlings |
+| 03:00 | **JIJIUWAUWA**: S'mores Raccoon (MFR), Pancake Stack | **hehitsmeouch**: 2022 Birthday Cake |
+| 03:00 | **janatahla18**: Ezo Flying Squirrel ×8 | **ventisnumb3r1fan**: Ride-A-Pet Potion |
 | 02:50 | **fqshiondiary**: Albino Monkey (MFR), Nessie (MFR), Count Slothula (M), Snowball Pug (M), Silverback Gorilla (M) | **atracttion**: Shark Puppy (MFR), Border Collie (MFR), Ice Cream Hermit Crab (MFR), Ice Cream Cone Hat |
 | 02:50 | **litounicorns**: Strawberry Shortcake Bat Dragon (NFR), Turtle (NFR), Cow (NFR), Lamb (NFR), Happy Clam (NR), Strawberry Shortcake Bat Dragon | **24k_kimmmm**: Frost Dragon (FR) |
 | 02:50 | **atracttion**: Border Collie (MFR), Shark Puppy (MFR), Alley Cat (MFR) | **fqshiondiary**: Albino Monkey (MFR), Silverback Gorilla (MFR), Nessie (MFR) |
 | 02:50 | **itsElijahpanda821**: Chihuahua (M), Chihuahua ×17 | **nevaehthefirst10**: Strawberry Hatchlings |
-| 02:50 | **cutepetitenoah**: Dalmatian (FR) | **Eugenia873**: Turtle (FR) ×2, Unicorn (NFR) |
-| 02:50 | **ThatgirlAyano**: Harp Seal (M) | **GOLDFISHE103**: Strawberry Hatchlings, Pupcake (M), Spring Bunny Feet |
-| 02:50 | **xXxPinapleQueenxXx**: Dalmatian (FR), Munchkin Cat | **gavinmrgoon**: Goose (FR), Turtle (FR) |
-| 02:50 | **frogan55**: Strawberry Hatchlings ×3, Alley Cat (MFR), Caterpillar | **rainthatxx**: Monkey King (NFR) |
-| 02:50 | **zpro_jumpeur**: Ezo Flying Squirrel ×18 | **ventisnumb3r1fan**: Ride-A-Pet Potion ×3 |
-| 02:50 | **002ENVY**: Rainbow Maker, 2022 Birthday Cake, Hedgehog (FR), Unicorn Horn, Albino Monkey | **1lydanielcaesar**: Balloon Unicorn (FR), Tiny Wings |
-| 02:50 | **cazzy123abc**: Blazing Lion (FR), Orchid Butterfly (R), Orchid Butterfly (FR), Owlbear (MFR), Christmas Pudding Pup (MFR), Arctic Dusk Dragon (MFR), Dragonfruit Fox (MR), Undead Jousting Horse (NFR), Sugar Axolotl (MFR), Cerberus (MFR), Kangaroo (FR) | **elchris2008**: Bat Dragon (FR), Spring Bunny Hood, Ride-A-Pet Potion |
-| 02:50 | **Angelbatista_me2**: Strawberry Hatchlings (FR) | **FerdiExc**: Dragonfruit Fox ×9 |
-| 02:50 | **139ps**: Kitsune, Kitty Bat, Angus Bull, Chocolate Chow-Chow, Cobra, Dimension Drifter, Dragon (N), Guardian Lion | **StanleyHayden5**: Jester Dragon |
-| 02:50 | **Shadow177755**: Strawberry Hatchlings | **Yuri33023**: Fly-A-Pet Potion ×6 |
-| 02:50 | **Shadow177755**: Strawberry Hatchlings | **hannahsfaeriixo**: Fly-A-Pet Potion ×8 |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
