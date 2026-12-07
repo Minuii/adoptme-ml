@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 22:01 UTC by the scrape workflow._
+_Updated 2026-12-07 22:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 22:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 83,880 | 2026-12-07T22:00 |
-| elve | 27 | 180,694 | 2026-12-07T22:01 |
+| amvgg | 27 | 84,226 | 2026-12-07T22:11 |
+| elve | 27 | 181,605 | 2026-12-07T22:10 |
 
-## AMVGG completed trades: 128,706 total
+## AMVGG completed trades: 128,737 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 4,995 |
+| 2026-12-07 | 5,026 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 22:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:00 | **ste1rd**: Fly-A-Pet Potion | **XxBroke_LolxX**: Pet Handler Pro Certificate |
-| 22:00 | **add1wxDDD**: Strawberry Hatchlings ×3, Ride-A-Pet Potion ×2 | **brooke_cook26**: Chocolate Chip Bat Dragon (FR) |
-| 22:00 | **erickproari**: Mr. Whiskerpips ×2 | **sSad859**: Ride-A-Pet Potion |
-| 22:00 | **No_R3gretz**: Happy Clam (MFR), Chocolate Dutch Guinea Pig (MFR), Billy Goat (MR) | **atracttion**: Silverback Gorilla (M) |
-| 22:00 | **kBaC_9l6**: Siamese Cat (N) | **lxngingheart**: Strawberry Hatchlings ×5 |
-| 22:00 | **xXVeryCuteCowXx**: Nessie (MFR) | **sweetn6thing**: Rainbow Maker, Tiny Wings |
-| 22:00 | **ni1zuua**: Reindeer, Cotton Candy Hat, Ride-A-Pet Potion | **TESTACC1114_0**: Cattuccino (M) |
-| 22:00 | **Syzmnshxcm**: Owlbear (NFR) | **VONMANDY**: Arctic Fox, Snow Monkey (NR), Velocirooster, Haetyphoon |
-| 22:00 | **Dima_98909**: Rain Cloud Hat | **firegrumpjaw**: Dango Penguins ×11 |
-| 22:00 | **Hedgehogo12**: Ride-A-Pet Potion | **9Bunny6498**: Ezo Flying Squirrel ×9 |
-| 21:55 | **yagami_light171**: Fly-A-Pet Potion | **pecrylover123**: Ride-A-Pet Potion ×2 |
-| 21:55 | **SugarCookieGirly33**: Ride-A-Pet Potion ×4 | **TehMostDepressedGirl**: Ballet Swan |
-| 21:55 | **Gabriele143love**: Kangaroo (R), Red Dutch Guinea Pig (NR), Tilcayo, Christmas Pudding Pup (NFR), Zombie Wolf (MFR), Dango Penguins (N), Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×2 | **OMGATERGFF**: Cryptid (FR) |
-| 21:55 | **ni1zuua**: Lynx (MR), Tarsier (MFR) | **cirocrack2020**: Toaster Hat, Pain au Chat (M), Spring Bunny Hood, Narwhal (MR) |
-| 21:55 | **Polina0_queen9**: Ballet Swan (F) | **SugarCookieGirly33**: Ride-A-Pet Potion ×4 |
+| 22:06 | **preciseme**: Tio De Nadal (R) | **daanz2**: Fly-A-Pet Potion ×5 |
+| 22:06 | **unicorn_gliters12**: Polar Bear (R), Chihuahua (NR), Matcha Cat (R) | **daanz2**: Fly-A-Pet Potion ×5 |
+| 22:06 | **bablonek11**: Arctic Fox, Shrew (R), Dragonfruit Fox (N) | **kirkifiedngl**: Candicorn (FR) |
+| 22:06 | **beabadubiia2026amvgg**: Mermaid Splash Mega Neon Paint, Admin Abuse Egg | **xGracie_1234x**: Ride-A-Pet Potion |
+| 22:06 | **blackcherrybooom**: Cabbit (NFR), Toaster Hat | **hensij3n**: Goose (NFR), Fly-A-Pet Potion, Pet Handler Pro Certificate |
+| 22:06 | **Local_bacon026**: Skunk (MFR) | **usuaria_1008291928**: Malaysian Tapir (MFR), White Chef Hat, Peachick, Seahorse |
+| 22:06 | **elchris2008**: Undead Jousting Horse (FR), Grim Dragon (FR) ×2, Turtle (R), Werewolf (R) | **DesignedRose**: Cryptid (FR) |
+| 22:06 | **Mnenormalno_0**: Kangaroo (FR), Red Panda (R), Metal Ox (R) | **trapledy31**: Arctic Fox (FR), Happy Clam (R), Ring-Tailed Lemur, Fly-A-Pet Potion ×2 |
+| 22:06 | **usuaria_1008291928**: Peppermint Penguin (FR), Koala (R), Skunk (MFR) | **roblox_user_2916790281**: Candicorn (NR) |
+| 22:06 | **ivybrown_idk**: Ride-A-Pet Potion | **JulianKHV**: Candyfloss Mega Neon Paint |
+| 22:06 | **iamamazinglalalal**: Phantom Dragon (MFR), Ghost Dog (MFR) | **Will0w_LIGHT2021**: Copycat (MFR) |
+| 22:06 | **itsxxazra**: Goat (FR) | **Thecupofkindness**: Water Rabbit ×5 |
+| 22:06 | **RealVeronnisaa**: Pain au Chat, Chihuahua, Bunny Swirl, Catte, Burning Bunny, Fanghorn Tortoise, Halloween White Skeleton Dog, Pink Betta Fish, Lionfish, Ornate Horned Frog, Cattuccino ×4, Kappakid, Rat, Halloween White Mummy Cat, Kelp Raider | **itsxxazra**: Pain au Chat (MFR) |
+| 22:06 | **traert4**: Water Opossum (M), Purrowl ×2 | **Dhurka_3541**: Ride-A-Pet Potion |
+| 22:06 | **Arieonalt67**: Goose (NFR) | **Sugarfly502**: Copycat (MFR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
