@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 06:11 UTC by the scrape workflow._
+_Updated 2026-12-07 06:15 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 06:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 50,304 | 2026-12-07T06:11 |
-| elve | 27 | 121,854 | 2026-12-07T06:10 |
+| amvgg | 27 | 50,479 | 2026-12-07T06:15 |
+| elve | 27 | 121,890 | 2026-12-07T06:15 |
 
-## AMVGG completed trades: 124,806 total
+## AMVGG completed trades: 124,822 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 1,095 |
+| 2026-12-07 | 1,111 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 06:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:11 | **lindarocksaff**: Fly-A-Pet Potion | **BMWSHKA666**: Silly Duck (R) |
-| 06:11 | **najla777777**: Rainbow Maker, 2022 Birthday Confetti Cannon, Toaster Hat, Ride-A-Pet Potion ×3 | **gag_gaag**: Copycat (MFR) |
-| 06:11 | **dreamingxmaddiee**: Christmas Pudding Pup (R) | **reykasan16**: Rose Dragon (R), Chocolate Dutch Guinea Pig (R) |
-| 06:11 | **stellepretty**: Ezo Flying Squirrel ×16 | **Boiledfoott**: Fly-A-Pet Potion |
-| 06:11 | **cya_adoptmechallange**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **guilhermin89**: Unicorn (NFR) |
-| 06:11 | **CloudAMs**: Ezo Flying Squirrel ×18 | **Ynxds**: Ride-A-Pet Potion ×2 |
-| 06:11 | **1vkx3**: Strawberry Hatchlings ×3, Giant Anteater | **Messy_Raccoon**: Winged Tiger (NFR) |
-| 06:11 | **TheGodx555**: Ride-A-Pet Potion ×14 | **sleezyzzx**: Strawberry Hatchlings (FR) |
-| 06:11 | **Shaneeiiie**: Ride-A-Pet Potion, Ancient Dragon | **muniradypa**: Sunrise Duckling ×2 |
-| 06:11 | **recoverafterawhile**: Ride-A-Pet Potion ×3, Spring Bunny Nose, Golden Bone | **DoughnutDucks**: Mule (NR) |
-| 06:11 | **Marilynbrandt662**: Strawberry Hatchlings (MFR), Fairy Bat Dragon (FR) | **Jeheon07**: Frost Dragon (FR) |
-| 06:11 | **kaylamicmi**: Strawberry Hatchlings (FR) | **Jeheon07**: Snowball Pet (MFR), Fly-A-Pet Potion |
-| 06:11 | **Pineapple67051**: Ring-Tailed Lemur (NFR) | **miicxza**: Tilcayo |
-| 06:11 | **LoL22221364**: Haetyphoon, Great Pyrenees (N), Pudding Cat (N), Skelicorn (M), Cattuccino (M) | **x4AEM**: Strawberry Hatchlings |
-| 06:11 | **clarisse_tubeuse**: Lynx (M), Pancake Stack | **samuelcrak265**: Strawberry Hatchlings (FR) |
+| 06:15 | **xUser378x**: Tiny Wings, Ride-A-Pet Potion, Butter Knife ×2, Catte | **ii_aldrin20**: Blue Ringed Octopus (MFR) |
+| 06:15 | **spl1tzgaming002**: Dragonfruit Fox ×16 | **BIBIVIDI54**: Turtle (FR) |
+| 06:15 | **spl1tzgaming002**: Dragonfruit Fox ×8 | **FrostedCake20**: Strawberry Hatchlings |
+| 06:15 | **21luck45**: Turtle (FR), Ride-A-Pet Potion | **spl1tzgaming002**: Dragonfruit Fox ×15 |
+| 06:15 | **elcob65**: Ezo Flying Squirrel (M) ×3, Fly-A-Pet Potion | **Inclemnc**: Grim Dragon (FR) |
+| 06:15 | **michaellynch2002**: Pet Handler Pro Certificate, Dango Penguins | **xxddwql**: Glormy Dolphin (NR), Cake Friend (NR) |
+| 06:15 | **gabsotuff**: Ice Cream Hermit Crab (MFR) | **stegosaurs_4**: Mechapup (NFR), Bunny Swirl (N), Dango Penguins, Amami Rabbit |
+| 06:15 | **namenlos_2**: Ram (R) | **Luna5980414**: Flaming Fox |
+| 06:15 | **namenlos_2**: Gemstone Egg | **icwupcakee**: Skelicorn (N) |
+| 06:15 | **1auraunicorn**: Christmas Pudding Pup (R), Moose Calf, Rock (MFR) | **iloleta_pro23**: Majestic Pony (NR) |
+| 06:15 | **sshanao_o**: Toasty Red Panda (N) | **jsjsjsjsjsoaiw**: Hooray Pink Mega Neon Paint |
+| 06:15 | **CloudAMs**: Ezo Flying Squirrel ×18 | **coralthefishh**: Ride-A-Pet Potion ×2 |
+| 06:15 | **MatchaL0veer**: Corndog Mustache | **solitudeandsilence**: Retired Egg ×18 |
+| 06:15 | **musiicals**: Skelicorn, Stray Cat Dragon, Count Slothula, Pupcicle, Cattuccino (N), Pandaguin Glooptodog (N), Mexican Wolf (N), Sunflower Friend (N), Donkey (N), 2026 Birthday Butterfly (N), Snowy Mammoth, Crimson Cape | **XOBVSJAZIONX**: Fly-A-Pet Potion |
+| 06:15 | **fvhbvfbhv**: Mini Pig (FR) | **Pablo1_trades**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
