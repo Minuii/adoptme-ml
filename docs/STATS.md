@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 22:26 UTC by the scrape workflow._
+_Updated 2026-12-07 22:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 22:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 84,734 | 2026-12-07T22:25 |
-| elve | 27 | 182,590 | 2026-12-07T22:25 |
+| amvgg | 27 | 84,913 | 2026-12-07T22:30 |
+| elve | 27 | 182,618 | 2026-12-07T22:30 |
 
-## AMVGG completed trades: 128,826 total
+## AMVGG completed trades: 128,839 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 5,115 |
+| 2026-12-07 | 5,128 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 22:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:30 | **iiplxzmx_alt**: Cryptid (MFR), Frost Dragon (FR), Crow (FR), African Wild Dog (FR) ×2, Cryptid (FR), Jungle Egg | **Lauvinjaa**: Balloon Unicorn (MFR) |
+| 22:30 | **preppygurl_787**: Strawberry Hatchlings ×2, Fly-A-Pet Potion, Ride-A-Pet Potion | **Barbaralvesantos**: Sugar Glider |
+| 22:30 | **L_person21**: Kangaroo (FR), Aussie Egg, Spring Bunny Hood, Scarecrow Box, Pony Box | **Eugenia873**: Black Springer Spaniel (MFR), Red Dutch Guinea Pig, Pet Handler Pro Certificate ×2, Fly-A-Pet Potion ×2 |
+| 22:30 | **babysealfoot**: Pupcicle (MFR), Dingo (MR), Fly-A-Pet Potion | **swatter1inc**: Strawberry Hatchlings |
+| 22:30 | **adrncldrn**: Hooray Pink Mega Neon Paint | **Lwysivdkqohskzv**: Ride-A-Pet Potion |
+| 22:30 | **kindrgrten0_o**: Matcha Cat (R) | **NotSweatyOnion**: Dragonfruit Fox ×3 |
+| 22:30 | **awesomedudeblah**: Golden Plantain, Golden Egg, Golden Dragon, Dragonfly, Nightmare Owl, Pupcicle | **chugun1253**: Cake Friend |
+| 22:30 | **Natsuko_kirishima**: Strawberry Hatchlings, Fly-A-Pet Potion ×11 | **fara_garant**: Cow (R) |
+| 22:30 | **wolfzahn2001**: Latte Kitsune (MFR) | **angelsssfounderr**: Dragonfruit Fox (MFR), Chameleon (MR) |
+| 22:30 | **o8ayn**: Harp Seal (MFR), Dango Penguins (M), Count Slothula (M), Spring Bunny Hood | **RainbowStar8932**: Christmas Pudding Pup (MFR) |
+| 22:30 | **Xxstupid_boyXx2**: White Amazon (MFR), Meerkat (R) | **eirdizz**: Flamingo (R) |
+| 22:30 | **0Neizvestnost0**: S'mores Raccoon (N) | **gojoismyfav26**: Fly-A-Pet Potion ×2 |
+| 22:30 | **Xxsunflower_watherxX**: Ginger Cat (NFR) | **milotaikgamer**: Fly-A-Pet Potion |
 | 22:25 | **adoptrade12**: Border Collie (M) | **Fxnggx2**: Parrot (FR) |
 | 22:25 | **jerseygirl8055**: Pet Handler Pro Certificate | **lqcebvnni**: Ezo Flying Squirrel ×18 |
-| 22:25 | **dor1404**: Bat Dragon (FR) | **lba_fofe**: Frost Dragon (FR) ×3 |
-| 22:25 | **Shhdhehdneirjndnd**: Parrot (MFR), Balloon Unicorn (NFR), Frostbite Bear (NFR), Frost Fury (MFR) | **brad33b**: Owl (MFR) |
-| 22:25 | **nikolasitobbe**: African Wild Dog, Velocirooster (MFR) ×2 | **elbel_707**: Frost Dragon (FR) |
-| 22:25 | **Samyrai_258**: Cow (R), Strawberry Hatchlings (R) | **simplyy_z4y**: Arctic Reindeer (FR) |
-| 22:25 | **elle6454**: Ride-A-Pet Potion | **chhgjgfsd**: Clockwork Mouse (M) |
-| 22:25 | **antiisociaall**: Matcha Cat (R), Dragonfruit Fox | **kindrgrten0_o**: Ice Cream Cone Hat |
-| 22:25 | **BonieeUwUJxHv**: Husky (MFR), Spring Bunny Feet | **kaylamicmi**: Munchkin Cat (FR), Pig, Emperor Gorilla (R), Silverback Gorilla (R), Ride-A-Pet Potion |
-| 22:25 | **ZOliverTurboz**: Strawberry Shortcake Bat Dragon (FR), Goose (R), Peppermint Penguin (R), Elephant (R), Strawberry Hatchlings (FR), Lion (FR), Lion (R), Tortoiseshell Guinea Pig (FR), Christmas Pudding Pup (FR), Arctic Reindeer (FR), Mini Pig | **vampire2169**: Frost Dragon (FR) |
-| 22:25 | **P50**: Crystal Egg ×2 | **lalzvs**: Choco Penguin |
-| 22:25 | **atracttion**: African Wild Dog (R), Elephant | **tiasdiaryx**: Balloon Unicorn (FR) |
-| 22:25 | **MLGs4vage**: African Wild Dog (R) | **sparkle1time**: Cryptid (FR), Peppermint Penguin (FR) |
-| 22:25 | **Lostinseoulcityy**: Mule, Black Springer Spaniel, Panda | **Russian_pepa12780**: Skelicorn (M) |
-| 22:25 | **TheRat_590**: Strawberry Hatchlings, Pig | **lilianorre**: Werewolf (FR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
