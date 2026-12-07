@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 03:46 UTC by the scrape workflow._
+_Updated 2026-12-07 03:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 03:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 45,315 | 2026-12-07T03:45 |
-| elve | 27 | 112,886 | 2026-12-07T03:46 |
+| amvgg | 27 | 45,691 | 2026-12-07T03:55 |
+| elve | 27 | 113,743 | 2026-12-07T03:55 |
 
-## AMVGG completed trades: 124,413 total
+## AMVGG completed trades: 124,450 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 702 |
+| 2026-12-07 | 739 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 03:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:45 | **alexgameminecraft**: Werewolf (FR), Fly-A-Pet Potion | **kawaiMiku11**: Pig (N) |
-| 03:45 | **Spongebobgivingbirth**: Strawberry Hatchlings | **ByteU2Crimson3**: Haetyphoon ×4 |
-| 03:45 | **Mortal_Hook41144**: Ezo Flying Squirrel ×9 | **Dorky_xxx**: Fly-A-Pet Potion |
-| 03:45 | **lo0vyyu**: Crystal Egg ×18 | **pmpjmg1**: Ride-A-Pet Potion |
-| 03:45 | **aveilqaa**: Christmas Pudding Pup (MFR), Chocolate Dutch Guinea Pig (MFR), French Bulldog (MR), Ride-A-Pet Potion ×3 | **Avi_22345**: Candicorn (MFR) |
-| 03:45 | **Sh1r0_23Lol**: Haetyphoon | **maybenanaosaki**: Mistletroll (NR), Fly-A-Pet Potion |
-| 03:40 | **Themr_harlen0220**: Turtle (FR) | **Reid_elvenao**: Fairy Bat Dragon (FR) |
-| 03:40 | **WeirdKage**: Giant Panda (NFR), Rainbow Maker, Strawberry Hatchlings | **liscatarina_santos**: Evil Unicorn (MFR) |
-| 03:40 | **Solo_0792**: Toasty Red Panda ×4, Cake Friend | **blazerbabay**: Toasty Red Panda (N) |
-| 03:40 | **L_person21**: Frost Phoenix (MFR), Peppermint Penguin (FR) ×2, Siamese Cat, Ride-A-Pet Potion | **EmmaFlame548**: Haetae (FR) |
-| 03:40 | **stepidystep**: Fly-A-Pet Potion ×13, Pet Handler Pro Certificate ×3, Unicorn (N) | **kecoze**: Munchkin Cat (NR), Spring Bunny Hood |
-| 03:40 | **Enjin0209**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Ilove_meandme1239**: Jester Dragon (FR) |
-| 03:40 | **ZephyrW**: Strawberry Hatchlings ×9, Strawberry Hatchlings (FR), Strawberry Hatchlings (R), Cow (FR), Fly-A-Pet Potion ×6 | **lildaminii**: Owl (FR) |
-| 03:40 | **allotoi000**: Shadow Dragon (FR), Owl (FR), Strawberry Hatchlings ×5 | **lildaminii**: Bat Dragon (FR) |
-| 03:40 | **Iluvcatstheyarekool**: Fairy Bat Dragon (FR) | **12emanuel07**: Turtle (FR) |
+| 03:50 | **Mortal_Hook41144**: Ezo Flying Squirrel ×5 | **The_officia1brat**: Ride-A-Pet Potion |
+| 03:50 | **MLOK_VIP**: Owl, Siamese Cat (R), Rain Cloud Hat, Spring Bunny Feet | **001_iiFelx00**: Hedgehog (FR), Hedgehog (R), Dalmatian (FR) ×2 |
+| 03:50 | **angelkittyyy444**: Giant Panda (FR), Snow Monkey (MFR), Harp Seal (MFR) | **Avi_22345**: Owl (FR) |
+| 03:50 | **EthanNovaZoom2024**: Crystal Egg ×18 | **sanaapea**: Ride-A-Pet Potion |
+| 03:50 | **Aimep3apesta**: Turtle (FR), Latte Kitsune (NFR), Tiny Wings, Munchkin Cat, Ride-A-Pet Potion ×3, Pet Handler Pro Certificate ×2, Stray Cat Dragon (MFR), Ladybug (N), Tropical Surge Mega Neon Paint | **katie_cutepoortorich**: Cow (FR) ×2 |
+| 03:50 | **STAZ638**: Paint Sealer ×6 | **podoMAX**: Mexican Wolf (M) |
+| 03:50 | **bRaInRoTriTuAlAcC32**: Goose (MFR), Goose (FR), Fairy Bat Dragon (NFR) | **reiikell**: Owl (FR), Balloon Unicorn (FR), 2022 Birthday Cupcake Shoes |
+| 03:50 | **OceanicWav3ss**: Majestic Pony (NFR) | **INZD7**: Ezo Flying Squirrel ×18 |
+| 03:50 | **x30lyxkt**: Tiny Wings | **maddy_maee08**: Ride-A-Pet Potion ×10 |
+| 03:50 | **loiol1004**: Clover Cow ×6 | **Mincraftwomanfor10**: Ride-A-Pet Potion |
+| 03:50 | **Vacia_m78**: Ride-A-Pet Potion | **tulipa100000**: Kitty Bat |
+| 03:50 | **rainthatxx**: Alley Cat (MFR) | **Connieboo60p**: Strawberry Hatchlings ×4 |
+| 03:50 | **DrendyRobLox**: Stray Cat Dragon ×8, Crystal Egg | **tutia142582**: Ride-A-Pet Potion |
+| 03:50 | **aumanpu**: Fly-A-Pet Potion ×6 | **Spwrinklebun**: Unicorn (MR) |
+| 03:50 | **rosez29099**: White Amazon (MFR), Space Whale (MR), Love Bird (MFR), Puptune (MFR), Chihuahua (MR) | **Rjgotracks10**: Cheetah (MFR) |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
