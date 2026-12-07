@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 12:31 UTC by the scrape workflow._
+_Updated 2026-12-07 12:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 12:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 63,144 | 2026-12-07T12:30 |
-| elve | 27 | 144,081 | 2026-12-07T12:31 |
+| amvgg | 27 | 63,493 | 2026-12-07T12:41 |
+| elve | 27 | 145,006 | 2026-12-07T12:40 |
 
-## AMVGG completed trades: 125,852 total
+## AMVGG completed trades: 125,929 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 2,141 |
+| 2026-12-07 | 2,218 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 12:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:30 | **LieuweGeerte07**: Ezo Flying Squirrel (N) ×3 | **avokado_6001**: Ride-A-Pet Potion ×2 |
-| 12:30 | **Legaspi_Jhonrey**: Dragonfruit Fox ×8 | **demidemi444**: Strawberry Hatchlings |
-| 12:30 | **tico0100**: Strawberry Tortle, Dango Penguins | **demidemi444**: Strawberry Hatchlings |
-| 12:30 | **unki_swagerr**: Sugar Glider (NFR), Cow (NR) | **AsianIceCold**: Crow (FR) |
-| 12:30 | **KENMMA_1016**: Frosty Glow Mega Neon Paint, Rose Quartz Glow Mega Neon Paint | **shymochabunny**: Fly-A-Pet Potion |
-| 12:30 | **tico0100**: Pain au Chat ×18 | **egxdwow**: Dragonfruit Fox |
-| 12:30 | **CheetahZapz**: Hero Gibbon, Haetyphoon | **egxdwow**: Mongoose (MFR) |
-| 12:30 | **kid1ssi**: Fly-A-Pet Potion | **XxLuna037xX**: Ice Golem (FR) |
-| 12:30 | **Tree092109**: Aussie Egg ×8, Ride-A-Pet Potion | **Zuffsa12**: Strawberry Hatchlings ×3 |
-| 12:25 | **Legaspi_Jhonrey**: Dragonfruit Fox ×8 | **Pupppy457**: Strawberry Hatchlings |
-| 12:25 | **regina_12z**: Fly-A-Pet Potion | **adioplkew**: Snow Owl (FR) |
-| 12:25 | **16y97**: Ride-A-Pet Potion | **meelaniSA**: Pudding Cat, Happy Duckling |
-| 12:25 | **L_person21**: Kangaroo (FR) ×2, Kangaroo (NFR), Ballet Swan, Gaelic Fae (FR), Fly-A-Pet Potion ×2 | **Moon_Cloud609859**: Kangaroo (MFR) |
-| 12:25 | **asiriys1**: Peppermint Penguin (R), Peppermint Penguin, Siamese Cat | **TempeBuriq**: Cabbit (NFR) |
-| 12:25 | **Thepoke_ghost**: Great Pyrenees (MFR), Bunny Swirl | **Shidari03**: Strawberry Hatchlings |
+| 12:41 | **Dinkarrt**: Fly-A-Pet Potion, Maine Coon | **U_sulla**: Ride-A-Pet Potion ×2 |
+| 12:41 | **flower_1851**: Kangaroo (FR), Cow (R), Owlbear (FR) | **nastaxyilox**: Mini Pig (R), Elephant (FR) |
+| 12:41 | **mm2_veryprolol**: Candicorn (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Catte | **Xyzxelle**: Turtle |
+| 12:41 | **MashmallowKitt**: Ezo Flying Squirrel ×8 | **arik_135**: Ride-A-Pet Potion |
+| 12:41 | **Posi_tive777**: Haetyphoon | **loiol1004**: Fly-A-Pet Potion ×2 |
+| 12:41 | **bigstar19902**: Ezo Flying Squirrel ×11 | **aoqweza**: Ride-A-Pet Potion |
+| 12:41 | **addmymain62**: Pupcicle (MFR) | **flears_brai**: Fly-A-Pet Potion ×5 |
+| 12:41 | **a_r1a0**: Puptune (N) | **lashen_dreamll**: Ride-A-Pet Potion |
+| 12:41 | **16y97**: Pet Handler Pro Certificate | **f0rstarp**: Ride-A-Pet Potion ×2 |
+| 12:41 | **Chenalvalintina**: Harp Seal (N) | **hiyuki_404**: Field Mouse (R) |
+| 12:41 | **kivechx**: Latte Kitsune (FR) | **Fiujdloslah875**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 12:41 | **cowlol898**: Diamond Unicorn (N), Fly-A-Pet Potion ×12, Ride-A-Pet Potion ×2 | **uiiwiizer**: Pink Cat (NFR) |
+| 12:41 | **bxllaashh**: Ride-A-Pet Potion | **rrstockxadm**: Crystal Egg ×18 |
+| 12:41 | **mayl_soft**: Arctic Fox (R) | **mysik_p0m**: Peachick (MFR), Rose Dragon, Unicorn (FR) |
+| 12:41 | **floricica_0502**: Candicorn (FR) | **aleen_20s**: 2022 Birthday Confetti Cannon, Spring Bunny Hood |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
