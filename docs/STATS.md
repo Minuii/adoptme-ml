@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 16:56 UTC by the scrape workflow._
+_Updated 2026-12-07 17:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 16:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 72,839 | 2026-12-07T16:55 |
-| elve | 27 | 161,995 | 2026-12-07T16:55 |
+| amvgg | 27 | 73,049 | 2026-12-07T17:00 |
+| elve | 27 | 162,075 | 2026-12-07T17:01 |
 
-## AMVGG completed trades: 127,225 total
+## AMVGG completed trades: 127,263 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 3,514 |
+| 2026-12-07 | 3,552 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 16:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:55 | **PlatonYushkevich2009**: Evil Unicorn (FR) ×2, Ice Cream Cone Hat | **mynameisvenese**: Owl (FR) |
-| 16:55 | **alina39482**: Fly-A-Pet Potion ×10, Pet Handler Pro Certificate | **AzamatR11**: Unicorn Horn, Cotton Candy Hat |
-| 16:55 | **unikorn505y**: Arctic Reindeer (FR), Candyfloss Chick (FR), Fairy Bat Dragon (R), Peppermint Penguin (FR), Fly-A-Pet Potion, Pet Handler Pro Certificate | **anyonecanwish**: Haetae (FR) |
-| 16:55 | **Mitskibidi_279**: Cow (NFR), Munchkin Cat (NR), Strawberry Hatchlings, Banana Hat, Strawberry Hat | **mk1qez**: Cryptid |
-| 16:55 | **gyov_2008**: Ezo Flying Squirrel ×11 | **Noyniya**: Ride-A-Pet Potion |
-| 16:55 | **EcommonSense**: Mini Pig (FR), Ride-A-Pet Potion | **xk1roxx**: Goose (FR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2 |
-| 16:55 | **serafima271120**: Munchkin Cat (NR), Candicorn | **y4nnei**: Strawberry Shortcake Bat Dragon (FR) |
-| 16:55 | **Tigrlutim**: Cow (FR), Crocodile (FR), Christmas Pudding Pup (R), Ride-A-Pet Potion | **Lui_Yuri7**: Dalmatian (FR) |
-| 16:55 | **qqwix29**: Grim Dragon (R), Werewolf (FR), Kangaroo (FR) | **im_faith2200**: Hare (MFR) |
-| 16:55 | **PlatonYushkevich2009**: Hedgehog (FR), Fairy Bat Dragon (R), Fairy Bat Dragon (FR) | **ImInYourCloset_Hi1**: Parrot (FR) |
-| 16:55 | **hihihihihihihahahah2**: Kangaroo (FR) | **cat_2025641**: Fly-A-Pet Potion ×3, Pet Handler Pro Certificate ×3, Ride-A-Pet Potion ×7 |
-| 16:55 | **smooike**: Ezo Flying Squirrel ×12 | **klelopokjh**: Ride-A-Pet Potion |
-| 16:55 | **mayl_soft**: Strawberry Hatchlings | **SamSunny3234**: Strawberry Tortle |
-| 16:55 | **LvxlyCloudz**: Strawberry Shortcake Bat Dragon (NFR), Flash Weasel (N) | **Marie_00672**: Lion Cub (MFR) |
-| 16:55 | **Lumina20265**: Gemstone Egg ×7 | **SashaBel29**: Flash Weasel |
+| 17:00 | **Apocosi10268**: Toaster Hat | **10kxkaash**: Tiny Wings |
+| 17:00 | **clarisse_tubeuse**: Fly-A-Pet Potion ×4 | **TwistedK1tty**: Ride-A-Pet Potion ×7 |
+| 17:00 | **KIWIGrbx**: Jeff's Nametag ×2, Love Letter | **souIeaterxx**: Ride-A-Pet Potion ×3 |
+| 17:00 | **AdamBawaaneh6**: Turtle (FR), Kangaroo (FR), Elephant (FR) | **Cheeky_Chops221**: Turtle (NFR), Meerkat, Hare (R), Papa Moose |
+| 17:00 | **deafjaideyyy**: Strawberry Hatchlings (NFR), Ballet Swan (NFR), Skele-Rex (MFR), Great Pyrenees (MR), Toy Poodle (MR) | **Unknown_em123**: Goat (MFR) |
+| 17:00 | **XxLipton_LemonxX**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 | **kivechx**: Munchkin Cat (FR) |
+| 17:00 | **GabrielHeYuxuan769**: Crystal Egg ×18 | **ALTUSHKA_80**: Ride-A-Pet Potion |
+| 17:00 | **ojerico432**: Ice Cream Hermit Crab (MR) | **ooooomalemone**: Candicorn (NR) |
+| 17:00 | **xzuwehxd**: Sugar Glider (R), Crocodile (FR), Copycat | **SashaaXD0**: Chocolate Chip Bat Dragon (FR) |
+| 17:00 | **mymelodyhehex**: Goldfish | **Cupcake_cousin12346**: Raccoon |
+| 17:00 | **djrjdjcjfjjfjfir**: Fallow Deer (MFR), Tiny Wings, Spring Bunny Hood, Munchkin Cat | **Ebonyaqt**: Alpaca (NFR) |
+| 17:00 | **hubob58boss**: Caramelgeist (M) | **ylyzacanete**: Classic Trade Stand |
+| 17:00 | **mm2profi417**: Stray Cat Dragon (NR) | **valentinaemmz**: Ride-A-Pet Potion |
+| 17:00 | **RomannumeraloneOffic**: Zodiac Minion Chick (R), Fire Foal (R), Puppeteer Hand | **SelfL0vktwt**: Ride-A-Pet Potion |
+| 17:00 | **is_Hector**: Ezo Flying Squirrel ×17, SUV | **mihsa42tr1**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
