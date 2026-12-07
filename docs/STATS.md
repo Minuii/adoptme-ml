@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 00:55 UTC by the scrape workflow._
+_Updated 2026-12-07 01:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 00:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 38,955 | 2026-12-07T00:55 |
-| elve | 27 | 102,147 | 2026-12-07T00:55 |
+| amvgg | 27 | 39,145 | 2026-12-07T01:00 |
+| elve | 27 | 102,195 | 2026-12-07T01:01 |
 
-## AMVGG completed trades: 123,897 total
+## AMVGG completed trades: 123,923 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 186 |
+| 2026-12-07 | 212 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 00:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:55 | **thesuperkid0**: Balloon Unicorn (FR), Hedgehog (FR), Capybara (MFR) | **iqneya**: Frost Dragon (FR) |
-| 00:55 | **lajoaqui280**: Balloon Unicorn (NFR), Balloon Unicorn (R) | **Backupdoinky**: Crow (NFR), Alpaca (MFR), Cow (FR) |
-| 00:55 | **0Neizvestnost0**: Strawberry Hatchlings | **ponypony0972**: Halloween Evil Dachshund (MR), Haetyphoon, Octopus, Mushroom Friend |
-| 00:55 | **036daylan**: Dragonfruit Fox | **chapa4ka579**: Ezo Flying Squirrel ×9 |
-| 00:55 | **fatnekoi**: Kiwi Kiwi ×4 | **Papitascongaseosa_xD**: Chocolate Dutch Guinea Pig |
-| 00:55 | **036daylan**: Dragonfruit Fox, Gingerbread Reindeer | **chapa4ka579**: Ezo Flying Squirrel ×9 |
-| 00:55 | **lisalixzahablueback**: Stray Cat Dragon (M) | **Fur0kan_344**: Ride-A-Pet Potion ×2 |
-| 00:55 | **Nyhxiaaa**: Ride-A-Pet Potion ×2 | **jigandemastro10**: Pet Handler Pro Certificate |
-| 00:55 | **NummieNummiegirl**: Tilcayo (R) | **Yiyi_4589**: Strawberry Hatchlings |
-| 00:55 | **Cosmo_syx**: Turtle (FR) | **ninjalegend894**: Unicorn (MFR), Pig (FR) |
-| 00:55 | **swagstermags**: Frost Dragon (FR), Elephant (R), Spring Bunny Nose, Spring Bunny Feet | **HolaestimadasPepos**: Balloon Unicorn (FR), Goose (NFR), Unicorn Horn |
-| 00:55 | **rosekerline**: Munchkin Cat (N), Munchkin Cat, Spring Bunny Hood, Ride-A-Pet Potion ×2 | **amvggtradingalt9**: Egg Stroller |
-| 00:55 | **Deliksa_com**: Arctic Reindeer (FR), Fairy Bat Dragon (FR), Arctic Fox | **yeetimaheadout7**: Cow (NFR) |
-| 00:55 | **AmiyahW32**: Quetzalcoatl, Tealwood Monster ×2, Sea Turtle, Japanese Snow Fairy (MR), Robin (N) | **tutia142582**: Fly-A-Pet Potion |
-| 00:55 | **HUGONITEYT99999**: Strawberry Hatchlings ×2 | **UpscaleBar**: Cow (FR) |
+| 01:00 | **9fr4356**: Balloon Unicorn (NFR), Bat Dragon (FR), Mini Pig (MFR) | **AstroAngxlic**: Balloon Unicorn (MFR) |
+| 01:00 | **laeiona**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Hatchlings (N) | **ZafiY_hay**: Dalmatian (NFR) |
+| 01:00 | **i_jured**: Frostbite Bear (MFR), Fallow Deer (MFR), French Bulldog (MFR), Spring Bunny Hood, Spring Bunny Feet | **Masonplays497**: Strawberry Hatchlings (MFR) |
+| 01:00 | **BaconxPoorll**: Turtle (FR), Pet Handler Pro Certificate | **personadel20011**: Strawberry Hatchlings ×2 |
+| 01:00 | **BaconxPoorll**: Fairy Bat Dragon (FR), Ride-A-Pet Potion | **mdz_1219**: Strawberry Hatchlings ×2 |
+| 01:00 | **Xohy_veroniky**: Flamingo (R) | **2lthl**: Candyfloss Chick (R) |
+| 01:00 | **Ash196cool**: Chihuahua (M), Magic House Door, Blue Boohoo Mega Neon Paint, Classic Trade Stand | **cristopher17165**: Ezo Flying Squirrel (M) |
+| 01:00 | **Justpeacfullyhigh**: Crow, Hedgehog (R), Arctic Reindeer (FR), Copycat, Polar Bear | **zzingzzing090221**: Frost Dragon (FR) |
+| 01:00 | **iiPrincessMaryii12**: Robin (MFR) | **Desired_Us3rn4m3**: Burger Bear ×2 |
+| 01:00 | **fatnekoi**: Kiwi Kiwi ×5 | **Bow_trader**: Chocolate Dutch Guinea Pig |
+| 01:00 | **towngameplaysiiii3**: Unicorn, Mighty Haetyphoon Animated Sticker | **Yasaas13**: Ride-A-Pet Potion |
+| 01:00 | **IzRaiaUwUZaia**: Turtle (NFR), Turtle (FR) | **GI4MMAGL4SMX0**: Cow (NFR) |
+| 01:00 | **ROSSEANYELYm**: Strawberry Tortle (NR) | **Xxxpandaxxxplayz**: Strawberry Tortle ×4 |
+| 01:00 | **qSaori**: Ezo Flying Squirrel ×7 | **strawberrixmilkii**: Ride-A-Pet Potion ×2 |
+| 01:00 | **bedcutepinky23**: Ezo Flying Squirrel ×10 | **strawberrixmilkii**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
