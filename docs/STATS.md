@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 12:46 UTC by the scrape workflow._
+_Updated 2026-12-07 12:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 12:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 63,685 | 2026-12-07T12:45 |
-| elve | 27 | 145,079 | 2026-12-07T12:46 |
+| amvgg | 27 | 64,068 | 2026-12-07T12:55 |
+| elve | 27 | 145,922 | 2026-12-07T12:55 |
 
-## AMVGG completed trades: 125,936 total
+## AMVGG completed trades: 125,985 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 2,225 |
+| 2026-12-07 | 2,274 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 12:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:45 | **BLACKCAT202015**: Fly-A-Pet Potion, Cattuccino, Black Moon Bear | **darya_mayoff**: Ride-A-Pet Potion ×2 |
-| 12:45 | **safir_va**: Retired Egg ×12 | **Duskberrr**: Ezo Flying Squirrel |
-| 12:45 | **faikubjotch**: Red Dutch Guinea Pig (N) | **WeiYing_Editor**: Fly-A-Pet Potion ×8 |
-| 12:45 | **cutetel350**: Ezo Flying Squirrel (N) ×2 | **arik_135**: Ride-A-Pet Potion |
-| 12:45 | **jake_andrew417**: Campfire Stories Mega Neon Paint, Cobra (R) | **malinaaa489**: Frosty Glow Mega Neon Paint |
-| 12:45 | **mior5183**: Rainbow Dragon, Golden Chow-Chow, Toy Monkey ×3 | **LilyLOLMaster1211**: Caelum Cervi (FR) |
-| 12:45 | **juliszxy**: Quokka (NR) | **BottleOfWindexLover**: Solar Burst Mega Neon Paint, Amethyst Skies Mega Neon Paint |
-| 12:41 | **Dinkarrt**: Fly-A-Pet Potion, Maine Coon | **U_sulla**: Ride-A-Pet Potion ×2 |
-| 12:41 | **flower_1851**: Kangaroo (FR), Cow (R), Owlbear (FR) | **nastaxyilox**: Mini Pig (R), Elephant (FR) |
-| 12:41 | **mm2_veryprolol**: Candicorn (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Catte | **Xyzxelle**: Turtle |
-| 12:41 | **MashmallowKitt**: Ezo Flying Squirrel ×8 | **arik_135**: Ride-A-Pet Potion |
-| 12:41 | **Posi_tive777**: Haetyphoon | **loiol1004**: Fly-A-Pet Potion ×2 |
-| 12:41 | **bigstar19902**: Ezo Flying Squirrel ×11 | **aoqweza**: Ride-A-Pet Potion |
-| 12:41 | **addmymain62**: Pupcicle (MFR) | **flears_brai**: Fly-A-Pet Potion ×5 |
-| 12:41 | **a_r1a0**: Puptune (N) | **lashen_dreamll**: Ride-A-Pet Potion |
+| 12:55 | **Doggylovertucker**: Goose (NFR) | **cosa_azul**: Hot Doggo (FR), Unicorn Horn, Cow (FR) |
+| 12:55 | **Shots_oj**: Tilcayo (FR) | **KTVBD123**: Kangaroo (FR) |
+| 12:55 | **itsbeaspeciale**: Cryptid (FR) | **TheKindAndOnly**: Dango Penguins (M) ×4, Ride-A-Pet Potion |
+| 12:55 | **pankrasiia**: Paint Sealer ×15 | **rblxxels**: Ride-A-Pet Potion |
+| 12:55 | **si_altconsida67**: Kangaroo (NFR), Fly-A-Pet Potion ×2 | **Hanae5558**: Kangaroo (FR) ×2, Ride-A-Pet Potion ×2 |
+| 12:55 | **Kachan_kun123321**: Orange Betta Fish (M), Kid Goat (MR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **CharaSouls521**: Tiny Wings |
+| 12:55 | **vcloss**: Fly-A-Pet Potion ×11 | **Ilovdsonics**: Tilcayo |
+| 12:55 | **Petsimx991100**: Crystal Egg ×18 | **booluqx**: Ride-A-Pet Potion |
+| 12:55 | **alesa_ee**: Ride-A-Pet Potion | **raccoonybaloony**: Crystal Egg ×18 |
+| 12:55 | **L0VINGLISSA**: Maine Coon (M) | **BerryClownSoda**: Ride-A-Pet Potion ×4 |
+| 12:55 | **Baby87902**: Grim Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **8xrii1**: Turtle (FR) |
+| 12:55 | **soska10104**: Mule (MR), Binturong ×2 | **stella_1bym**: Unicorn (MFR), Leopard Cat (MFR), Spring Bunny Hood, Pink Cat Ear Headphones |
+| 12:55 | **Yourgrandadpullsfr**: Turtle (NFR), Arctic Reindeer (FR), Snow Monkey (MR), Dragonfruit Fox (MFR), Vanilla Penguin (MFR), Harp Seal (MR), Kangaroo (NFR), Dango Penguins (NFR), Cow (NFR), Mochi Meow (MR) | **theseller63**: Crow (NFR) |
+| 12:55 | **Cosmo_syx**: Harp Seal (NR) | **Kurapikx_Kxrta**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 12:55 | **Lyn_me1**: Fly-A-Pet Potion | **beabadubiia2026amvgg**: Hooray Pink Mega Neon Paint, Mermaid Splash Mega Neon Paint |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
