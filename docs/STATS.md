@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 02:40 UTC by the scrape workflow._
+_Updated 2026-12-07 02:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 02:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 42,982 | 2026-12-07T02:40 |
-| elve | 27 | 108,858 | 2026-12-07T02:40 |
+| amvgg | 27 | 43,163 | 2026-12-07T02:45 |
+| elve | 27 | 108,913 | 2026-12-07T02:46 |
 
-## AMVGG completed trades: 124,227 total
+## AMVGG completed trades: 124,231 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 516 |
+| 2026-12-07 | 520 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,6 +39,10 @@ _Updated 2026-12-07 02:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:45 | **pairofdogs2018**: Candicorn (MFR), Frost Fury (MFR) | **4evxer**: Parrot (FR) |
+| 02:45 | **Zombie_8803**: Balloon Unicorn (FR) | **kirrill112233**: Siamese Cat (NFR), Diamond Butterfly (FR), Mini Pig (FR), Alpaca, Spring Bunny Hood, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 02:45 | **T1PSYANGEL**: Kangaroo (FR), Fly-A-Pet Potion ×2 | **thyum_56**: Copycat (NFR) |
+| 02:45 | **Lolbaddie1205**: Turtle (FR) | **Dasupergamer193**: Wolf (MR), Partridge (MR), Mr. Whiskerpips (MR), Birthday Butterfly 2024 (MR), Patchy Bear (M), Stygian Owl (M), Fly-A-Pet Potion |
 | 02:40 | **Itsmeh_Ashley17**: Cryptid, Fly-A-Pet Potion, Alpaca (R), Goat (NFR), Ride-A-Pet Potion ×2 | **Zombie_8803**: Balloon Unicorn (FR) |
 | 02:40 | **GalaxyCat_X5**: Chocolate Chip Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (FR) | **cuteheqrtz**: Giant Panda (FR) |
 | 02:40 | **Riikka_Takanashiii**: Parrot (NFR), Goth Shoes ×2 | **kaylamicmi**: Cryptid (NFR), Cow (NFR) |
@@ -50,10 +54,6 @@ _Updated 2026-12-07 02:40 UTC by the scrape workflow._
 | 02:40 | **YoungLes1**: Balloon Unicorn (FR), Crow (FR), Maine Coon (M), Spring Bunny Hood | **Hi_itssAva**: Crow (NFR) |
 | 02:40 | **sotaegi**: Strawberry Shortcake Bat Dragon Backpack, Paint Sealer ×4, Snowball Launcher | **jayden_5757xx**: Harp Seal (NFR) |
 | 02:40 | **lunalovebug70**: Brown Springer Spaniel, Gingerbread Reindeer, Chihuahua ×2, Hamster, Koi Carp | **naka_paka71**: Dango Penguins (R) |
-| 02:40 | **dnei30fast**: Fly-A-Pet Potion | **LucaG9999**: Dango Penguins (R) |
-| 02:40 | **AngelsHarxx_Lilyluvz**: Alpaca (MFR) | **isabff_yt**: Giraffe (FR) |
-| 02:40 | **Baldbaddie316**: Giraffe (FR), Strawberry Shortcake Bat Dragon (FR), Turtle (FR), Kangaroo (FR), Strawberry Hatchlings, Dango Penguins (R), Chihuahua (M), Unicorn (M) | **isabff_yt**: Owl (NFR) |
-| 02:40 | **Cookie_PlaysYT3**: Fairytale Egg ×13 | **tutia142582**: Ezo Flying Squirrel |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
