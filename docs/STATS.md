@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 11:01 UTC by the scrape workflow._
+_Updated 2026-12-07 11:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-07 11:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 60,170 | 2026-12-07T11:00 |
-| elve | 27 | 138,499 | 2026-12-07T11:01 |
+| amvgg | 27 | 60,504 | 2026-12-07T11:11 |
+| elve | 27 | 139,393 | 2026-12-07T11:10 |
 
-## AMVGG completed trades: 125,590 total
+## AMVGG completed trades: 125,609 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-07 | 1,879 |
+| 2026-12-07 | 1,898 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
 | 2026-12-04 | 4,581 |
@@ -39,21 +39,21 @@ _Updated 2026-12-07 11:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:00 | **XzSkaterzqSnarerqFla**: Dango Penguins ×2 | **svft_mell0w**: Unicorn Backpack |
-| 11:00 | **dnei30fast**: Chocolate Dutch Guinea Pig (MR) | **svft_mell0w**: Silly Duck (MFR) |
-| 11:00 | **Phoenix_Goddess0**: Astronaut Gorilla (R) | **Ixshsea**: Fly-A-Pet Potion |
-| 11:00 | **iisakurarblx**: Crocodile (F), Shark Puppy (R) | **alexgameminecraft**: Fairy Bat Dragon (FR) |
-| 11:00 | **AsianIceCold**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **Icnobbadisalt**: Cow (FR) |
-| 11:00 | **Legaspi_Jhonrey**: Dragonfruit Fox ×8 | **SohaPoopSlays**: Strawberry Hatchlings |
-| 11:00 | **Amvgg_Amvggg**: Cabbit (R), Ride-A-Pet Potion ×4 | **miley_robloxgod**: Cow (FR) |
-| 11:00 | **paulvibesss**: Crow (FR) | **sleepy_s0ren**: Copycat (MFR), Hare (MFR) |
-| 11:00 | **josedaylight2**: Arctic Reindeer (FR), Pig | **zzingzzing090221**: Dalmatian (FR) |
-| 11:00 | **meller_salltt**: Pain au Chat ×2, Chihuahua ×2 | **purestfairy**: Super Saru |
-| 11:00 | **Chicken_Drumsticksss**: Crystal Egg ×15 | **ItzMackenzieLol910**: Ride-A-Pet Potion |
-| 11:00 | **Hyunjinnnnnnnn143_h**: Cow (FR) | **kkbghlpk**: Ezo Flying Squirrel (M) ×4, Dragonfruit Fox ×9 |
-| 11:00 | **truxalot**: Fly-A-Pet Potion ×18 | **Icnobbadisalt**: Cow (FR) |
-| 11:00 | **Ilovdsonics**: Fly-A-Pet Potion ×18 | **Icnobbadisalt**: Cow (FR) |
-| 11:00 | **Nvllixy**: Pink Cat Ear Headphones, White Chef Hat | **siesie09_x**: Fly-A-Pet Potion |
+| 11:11 | **Xxsunflower_watherxX**: Bat (MFR) | **Fan_Bogatyrat**: Fly-A-Pet Potion ×2 |
+| 11:11 | **funbunicake**: Chihuahua ×2 | **scr_6am**: Tanuki ×2 |
+| 11:11 | **OG_Kylen44840**: Cryptid (R), Copycat, Chihuahua ×2 | **tonyyy133378**: Haetae (FR) |
+| 11:11 | **aye_Lipa**: Mini Pig, Goose (R), Alpaca (R), Munchkin Cat | **Jadameigo**: Cryptid (FR) |
+| 11:11 | **VillEvern**: Fly-A-Pet Potion, Crystal Egg ×2 | **funsashamen**: Pet Handler Pro Certificate |
+| 11:11 | **ILove_OR3OS**: Crystal Egg ×6 | **getmobilethings**: Canadian Goose |
+| 11:11 | **AsianIceCold**: Ride-A-Pet Potion ×16 | **renleaf090640**: Candicorn (FR) |
+| 11:11 | **BLACKCAT202015**: Arctic Dusk Dragon (R) | **Xxxxashhhh**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
+| 11:11 | **Sharpie_pies**: Cryptid (FR) | **Diablita_kunxd20**: Mini Pig (FR), Candicorn (FR) ×2, Candicorn (R), Fly-A-Pet Potion, 2022 Birthday Party Horn, Tiny Wings |
+| 11:11 | **miruitzz**: Sugar Glider (R) | **Smookgans**: Sugar Glider, Burger Bear |
+| 11:11 | **Lemonadesweer1**: Hare (MFR), Ram (MFR), Chef Gorilla (MFR), Panda (MFR) | **Auds191102**: Munchkin Cat (MFR), Diamond Hamster (MFR) |
+| 11:11 | **quVare_PDF**: Strawberry Shortcake Bat Dragon (FR), Peppermint Penguin (FR), Candicorn (FR), Ride-A-Pet Potion ×3, Unicorn, Shadow Dragon Ducky (M), Pterodactyl Wings, Bat Backpack, Classic Trade Stand | **mastermvp135**: Evil Unicorn (FR) |
+| 11:11 | **neversshy**: Purrowl (NR) | **johnpatricktasunci16**: Crystal Egg ×18 |
+| 11:11 | **Milalola45alt**: Soccer Stadium | **johnpatricktasunci16**: Crystal Egg ×18 |
+| 11:11 | **qwertyy_xx01**: Squid | **johnpatricktasunci16**: Crystal Egg ×8 |
 
 ## Elvebredd value changes: 64,455 since 2023-09-16
 
