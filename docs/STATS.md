@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 03:01 UTC by the scrape workflow._
+_Updated 2026-12-08 03:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 03:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 58,398 | 2026-12-08T03:00 |
-| elve | 28 | 103,029 | 2026-12-08T03:01 |
+| amvgg | 28 | 58,729 | 2026-12-08T03:10 |
+| elve | 28 | 103,936 | 2026-12-08T03:10 |
 
-## AMVGG completed trades: 129,630 total
+## AMVGG completed trades: 129,669 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 534 |
+| 2026-12-08 | 573 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 03:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:00 | **elproXD_7v7**: Kiwi Kiwi ×5 | **TocaSummerplayz**: Fly-A-Pet Potion |
-| 03:00 | **abscbngma123456**: Ezo Flying Squirrel ×18 | **llkkiop12345**: Ride-A-Pet Potion |
-| 03:00 | **lc_09x**: Giant Anteater (MFR), Field Mouse (MFR), Unicorn Horn, Rain Cloud Hat, Tiny Wings ×2, Propeller Hat ×2, Thinking Hat, Burger Boots ×2 | **lockefoo**: Frost Dragon (FR) |
-| 03:00 | **kaayyla000**: Kiwi Kiwi ×3 | **iuniblak0**: Fly-A-Pet Potion |
-| 03:00 | **Cinamonroll_1uwu**: Strawberry Hatchlings (NFR), German Shepherd (MFR) | **0BV1J3NN1E**: Red Dutch Guinea Pig (MFR) |
-| 03:00 | **realuseris_sh191125**: Lynx (NFR), Toy Poodle (MFR), Lynx (N), Haetyphoon | **v_hollowed**: Water Rabbit (MR), Red Sand Dollar |
-| 03:00 | **atracttion**: Dango Penguins (M), Ride-A-Pet Potion | **0STEP0SIS**: Dango Penguins (N) ×2, Dango Penguins ×9, Red Dutch Guinea Pig, Dragonfruit Fox |
-| 03:00 | **Aslyloving123**: Rainbow Dragon (FR), Prismatic Butterfly (R), Peacock (FR), Guardian Lion (FR) | **Yumi_Rose8**: Ride-A-Pet Potion ×7 |
-| 03:00 | **aninhakawaiiUwU13**: Retired Egg ×18 | **vikafull8**: Patchy Bear (M) |
-| 03:00 | **palimben203**: Black Chow-Chow, Red Panda Ducky (M) | **oh_eql**: Ride-A-Pet Potion |
-| 03:00 | **Yumi_Rose8**: Fly-A-Pet Potion | **Chicken_Drumsticksss**: Bauble Buddies (N) |
-| 03:00 | **AxelCruz266**: Crystal Egg ×18 | **Official_Izachar3**: Ride-A-Pet Potion |
-| 03:00 | **xLovey_Doveyyx**: Cute-A-Cabra (MFR) | **Desired_Nightmare**: Cotton Candy Hat, Unicorn Backpack |
-| 03:00 | **Samqui2010**: Gemstone Egg | **paldoalways34**: Crystal Egg ×9 |
-| 03:00 | **0BV1SADPT**: Kangaroo (R) | **dloxasteq2**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×2 |
+| 03:10 | **rose_eunchae2**: Strawberry Tortle ×12 | **eydgdtdfsg**: Balloon Unicorn (FR) |
+| 03:10 | **rhian_nn08**: Chef Hat | **lockefoo**: Thinking Hat |
+| 03:10 | **DarkLightopq**: Kangaroo (NFR), Candicorn (MFR) | **Kevintoboiz**: Crow (FR) |
+| 03:10 | **MohamedAfj1**: Pirate Ghost Capuchin Monkey (MFR), Phantom Dragon (MFR), Red Dutch Guinea Pig (MFR) | **kaylamicmi**: Border Collie (MFR), Kangaroo (MFR), Kelp Captain (MFR), Respectful Mustache |
+| 03:10 | **kjm_5741**: Pupcicle (M), Axolotl (FR) | **TheKing_0145**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Trapdoor Snail (M) |
+| 03:06 | **yeltrah09**: Castle Hermit Crab, Ride-A-Pet Potion | **Jimmyfish350**: Gemstone Egg ×2 |
+| 03:06 | **ixclvoudy**: Strawberry Shortcake Bat Dragon (FR), Cabbit (R), Dango Penguins (NFR), Grim Dragon (FR), Choco Penguin (MR), Dark Choccybunny (M), Sunglider (NFR), Ride-A-Pet Potion, Unicorn (N) | **GiveRxvenAim**: Cryptid (FR) |
+| 03:06 | **Moch1xv**: French Bulldog (R), Bready Necklace, Spring Bunny Feet, Strawberry Clip | **adoptmealt123xoxo**: Spring Bunny Hood |
+| 03:06 | **Shebby7771**: Ezo Flying Squirrel (N) ×4, Paint Sealer ×2, Winter 2024 Sticker Pack ×4 | **illfindmyselfaremedy**: Ezo Flying Squirrel (M) |
+| 03:06 | **abscbngma123456**: Ezo Flying Squirrel ×18 | **IH3ARTJaden**: Ride-A-Pet Potion |
+| 03:06 | **katieplaysxyz**: Puffer Fish (M) | **Rylo122414**: Siamese Cat |
+| 03:06 | **carlothegemer_ph**: Shark Puppy (MFR), Strawberry Hatchlings (R), Chihuahua (M), Cake Friend (N) | **Slushyunicorn0**: Crow (FR) |
+| 03:06 | **abdoosaad**: Sugar Glider | **therookiefan_22**: Cake Friend (MR), Puptune (MR), Snowman (MR), Penguin (MR) |
+| 03:06 | **CloudAMs**: Ezo Flying Squirrel ×18 | **GainnizDizzy**: Ride-A-Pet Potion |
+| 03:06 | **Ackosender**: Fly-A-Pet Potion ×3 | **iirxmq**: Chocolate Egg, Chocolate Drop |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
