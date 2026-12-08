@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 15:16 UTC by the scrape workflow._
+_Updated 2026-12-08 15:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 15:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 83,211 | 2026-12-08T15:15 |
-| elve | 28 | 146,699 | 2026-12-08T15:16 |
+| amvgg | 28 | 83,616 | 2026-12-08T15:26 |
+| elve | 28 | 147,618 | 2026-12-08T15:25 |
 
-## AMVGG completed trades: 131,959 total
+## AMVGG completed trades: 131,980 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 2,863 |
+| 2026-12-08 | 2,884 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 15:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:15 | **hotociara**: Ezo Flying Squirrel ×4, Teddy Bear Friend ×6, Clockwork Mouse ×6 | **Howdypeeps12345**: Ride-A-Pet Potion |
-| 15:15 | **skyeszhi**: Pink Cat (FR), Happy Duckling (NR) | **Milim7Nava**: Pig (FR) |
-| 15:15 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12 | **bad_boss1235**: Ride-A-Pet Potion |
-| 15:15 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12, Fairytale Egg | **bad_boss1235**: Ride-A-Pet Potion |
-| 15:15 | **pankeksgg2345**: Candyfloss Chick (R) | **Wer_lau**: Siamese Cat |
-| 15:15 | **Microvains**: Fly-A-Pet Potion ×3 | **Meowmeoowssss**: Unicorn (NFR) |
-| 15:15 | **icupcakecandy1001**: Ram ×2, Boohoo (N) | **joylia2091**: Alley Cat |
-| 15:15 | **lafierafelina_uwu**: Chocolate Chip Bat Dragon (FR) | **jakii_030**: SSBD Beanie |
-| 15:15 | **DefinitelyNotCha6**: Golden Bone, Banana Car ×3, Witch's Caravan ×2, Clown Car ×2, Ice Queen Sleigh ×3, Stocked Santa Sleigh ×2 | **Aminapro111222**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 15:15 | **dogykatty1001**: Chocolate Dutch Guinea Pig (NR), Chocolate Dutch Guinea Pig, Cattuccino (MR), Skelicorn (MFR), Jester Dragon (FR), Nightmare Owl (NFR), Unicorn Backpack, Persian Cat (M), Frog (R) | **lockefoo**: Strawberry Hatchlings ×2 |
-| 15:15 | **Rence834**: Tuxedo Cat (R), Snowball Pug, Chick ×2 | **16y97**: Fly-A-Pet Potion |
-| 15:15 | **gxvupx**: Chick (MFR), Dango Penguins (NR), Triceratops (N) | **Dungeon_QuestNoobic**: Strawberry Hatchlings (FR) |
-| 15:15 | **Naianora**: Sushi Penguin ×2 | **chebiakk**: Fly-A-Pet Potion |
-| 15:15 | **cutexqimike**: Strawberry Shortcake Bat Dragon (FR) ×4 | **Hello_555819**: Owl (FR), Fly-A-Pet Potion ×4 |
-| 15:15 | **diorrqts**: Dragonfruit Fox | **herhhccl**: Fly-A-Pet Potion |
+| 15:26 | **180TB**: Kiwi Kiwi ×4 | **eicncn**: Fly-A-Pet Potion |
+| 15:21 | **carolinadereiNA23**: Goat (FR), Llama (FR), Dango Penguins, Dragonfruit Fox, Ride-A-Pet Potion, St Bernard (N), Prism Snake (N), Pilot Gull (N), Burger Bear (R) | **shwriiimp**: Groundhog (NR) |
+| 15:21 | **Nevaeh_sxfte**: Fly-A-Pet Potion, Chocolate Chow-Chow | **xhachachagel**: Ride-A-Pet Potion ×2 |
+| 15:21 | **KinaToons**: Copycat | **lawersdcc**: Ride-A-Pet Potion ×5 |
+| 15:21 | **Baby87902**: Kitty Bat (MR), Brown Bear ×2, Fly-A-Pet Potion ×2 | **Leshawna32**: Kangaroo (FR) |
+| 15:21 | **teryyyrttgfy**: Blazing Lion (FR) | **kaylamicmi**: Cryptid (FR) |
+| 15:21 | **dacha_123561**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion | **Lem0n_org**: Munchkin Cat (R) |
+| 15:21 | **snkqna**: Hot Doggo (FR), Fly-A-Pet Potion, Tarsier (MR), Unicorn (NFR) | **Turoiseplaysz**: Werewolf (NFR) |
+| 15:21 | **YOKOZ303**: Shiver Wolf (N) | **JojothePrincess291**: Ride-A-Pet Potion ×2 |
+| 15:21 | **Lisalove_398**: Pig (R), Shrew, Toyshop House | **Mm2fzjs**: Strawberry Hatchlings, Jester Dragon |
+| 15:21 | **XPrettyGAL20**: Haetyphoon | **Psychokiller204**: Ride-A-Pet Potion ×3 |
+| 15:21 | **Hanelo1909**: Dragonfruit Fox (MFR) | **Girlieisagirlnow**: Cabbit (FR) |
+| 15:21 | **raccoonybaloony**: Crystal Egg ×18 | **dollsspell2**: Ride-A-Pet Potion |
+| 15:21 | **DefinitelyNotCha6**: Toucan (FR), Ginger Cat (R), Horse (R), Koala (R), Koala (F), Ladybug (R), Lunar Ox (R), Panda (F), Red Squirrel (R) ×2, Sloth (R), Sloth (F), Toy Monkey (F), Rat (R), Bunny (R), Orangutan (R), Rabbit (F), Woodpecker (F) | **Renn112218**: Fly-A-Pet Potion ×5 |
+| 15:21 | **ordinarythingsx**: Hooray ×2 | **Kisa236156**: Ezo Flying Squirrel ×4 |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
