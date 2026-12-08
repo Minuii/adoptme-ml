@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 14:26 UTC by the scrape workflow._
+_Updated 2026-12-08 14:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 14:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 81,493 | 2026-12-08T14:25 |
-| elve | 28 | 143,839 | 2026-12-08T14:25 |
+| amvgg | 28 | 81,639 | 2026-12-08T14:30 |
+| elve | 28 | 143,869 | 2026-12-08T14:31 |
 
-## AMVGG completed trades: 131,699 total
+## AMVGG completed trades: 131,751 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 2,603 |
+| 2026-12-08 | 2,655 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 14:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:21 | **lemur_live**: Three Blind Mice (NR) | **Paifrennnn**: Ride-A-Pet Potion |
-| 14:21 | **obv1kylxx**: Dango Penguins ×16, Eggnog Hare (M) | **sobsbnni**: Dango Penguins (MFR) |
-| 14:21 | **margounicorn585**: Ice Golem (FR) | **followmyfollowing0**: Ride-A-Pet Potion ×2 |
-| 14:21 | **Ducko_heh**: Thunderfisher (M), Thunderfisher (N), Admin Abuse Egg ×3, Admin Abuse Box ×3 | **kltynsmm**: Dango Penguins |
-| 14:15 | **jeonmarlay97**: Ride-A-Pet Potion | **sorrowpage**: Dire Stag |
-| 14:15 | **Damon_Crowly**: French Bulldog (M), Goth Shoes, White Chef Hat | **cami_97625**: Unicorn Horn |
-| 14:15 | **tutia142582**: Butter Knife, Invisible Wings | **Qwertyni07**: Cuddly Candle, Scarecrow Crow, Purrowl (N), Little Lamb (N), Golden Unicorn, Stray Cat Dragon, Scarecrow Horse, Mrs. Whiskerpips, Capuchin Monkey, Ginger Cat, Thunderfisher, Black-Footed Ferret |
-| 14:15 | **Kiki68313**: 2022 Birthday Party Horn | **lumina2015**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3 |
-| 14:15 | **foodieking2**: Giant Panda (FR), Cow (FR), Peppermint Penguin (FR), Crocodile (FR) ×4, Chocolate Dutch Guinea Pig (N), Ice Moth Dragon (NFR) | **LoriDreamy123**: Frost Dragon (FR) |
-| 14:15 | **behwead**: Dango Penguins | **danaerabiosa**: Sushi Penguin, Burger Bear |
-| 14:15 | **amvggacc_tra**: Choco Penguin (NFR) | **getsdar**: Ride-A-Pet Potion |
-| 14:15 | **Frodj_xd**: Ride-A-Pet Potion | **sedrasabah**: Ezo Flying Squirrel (N) |
-| 14:15 | **phisho7is**: Gingerbread Mansion, Christmas Pudding House | **sedrasabah**: Ride-A-Pet Potion |
-| 14:15 | **ShadowITA5**: Ride-A-Pet Potion ×3 | **Xcrazy_dackX**: Hooray ×16 |
-| 14:15 | **zxl0106**: Ride-A-Pet Potion ×3 | **ShadowITA5**: Ezo Flying Squirrel (M) |
+| 14:30 | **dianadonatlove**: Bolt (N), Budgie Witch (M), Caramelgeist (N), Lobster (R) | **Paifrennnn**: Ride-A-Pet Potion |
+| 14:30 | **Lilu2383**: Balloon Unicorn (FR) | **prorabik_krytou**: Cryptid (FR), Strawberry Hatchlings ×2, Ride-A-Pet Potion ×2, Turtle (FR) |
+| 14:30 | **diana08759**: Strawberry Hatchlings (FR), Ezo Flying Squirrel (M) | **buriedxc0rpse**: Tilcayo |
+| 14:30 | **BALLERINA_EMI**: Paint Sealer ×18 | **Jaeebirddd**: Ride-A-Pet Potion |
+| 14:30 | **vampixxx00**: Panda, Water Rabbit, Moon Rabbit, Red Squirrel, Tarsier, Mecha Meow, Giant Blue Scarab, Koala, Goldfish, Gorilla | **Copyology**: Peahen (NR) |
+| 14:30 | **H0LLYSHAUL**: Count Slothula (MR), Werewolf (FR) | **Karishaa_6**: Turtle (FR) |
+| 14:30 | **ABJ_207Xx**: Turtle (FR), Scarebear (NR), Ballet Swan, Chameleon (N), Stray Cat Dragon (N) | **Karishaa_6**: Cow (FR) |
+| 14:30 | **dianadonatlove**: Chameleon, Diamond Unicorn, Castle Hermit Crab | **SwiLilEmmaArmyGaming**: Ride-A-Pet Potion |
+| 14:30 | **Sweet_Butter1049**: Thunderfisher ×7 | **Naye0n_z**: Crystal Egg ×6 |
+| 14:30 | **Alco_1234**: Arctic Fox (FR), Emu (NR), Yeti | **0wqixxse**: Pig (FR) |
+| 14:30 | **dianadonatlove**: Stygian Owl (N), St Bernard, Toucan (N), Sloth, Royal Palace Spaniel, Persian Cat | **Secret_Secretov321**: Ride-A-Pet Potion |
+| 14:30 | **Moa_spelar1234**: Glyptodon Ducky (M), Ocelot (M) | **Secret_Secretov321**: Ride-A-Pet Potion |
+| 14:30 | **aatxlla**: Strawberry Hatchlings | **Toy_DogGirl**: Emberlight (M), White Amazon (N), Ride-A-Pet Potion |
+| 14:30 | **seb_ihhh**: Ezo Flying Squirrel ×18 | **bunnynose2014**: Ride-A-Pet Potion |
+| 14:30 | **darkknight_7681**: Giraffe (FR), Parrot (FR), Koala (MFR) | **guillemoran**: Frost Dragon (FR), Frost Dragon |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
