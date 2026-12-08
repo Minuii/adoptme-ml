@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 07:25 UTC by the scrape workflow._
+_Updated 2026-12-08 07:30 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 07:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 67,633 | 2026-12-08T07:25 |
-| elve | 28 | 118,957 | 2026-12-08T07:25 |
+| amvgg | 28 | 67,807 | 2026-12-08T07:30 |
+| elve | 28 | 118,997 | 2026-12-08T07:30 |
 
-## AMVGG completed trades: 130,367 total
+## AMVGG completed trades: 130,394 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,271 |
+| 2026-12-08 | 1,298 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 07:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:20 | **HaramiHUN**: Chicken (NFR), Ghostly Cat (MR), Ermine (M), Cattuccino (M), Spring Bunny Hood | **wizngs**: Unicorn Horn |
-| 07:20 | **el_juli2000**: Ride-A-Pet Potion ×4, Skelicorn | **imperson_trustme**: Polar Bear (FR) |
-| 07:20 | **3mm1_Cat**: Spring Bunny Hood ×2, Spring Bunny Nose, Spring Bunny Feet, St Bernard | **kierraotheracc2**: Hare (NFR) |
-| 07:20 | **INeverrCap**: Ride-A-Pet Potion ×4 | **15k_vampsky**: Ring-Tailed Lemur |
-| 07:20 | **Lunaaazsed**: Strawberry Hatchlings | **CalixsAltgaming**: Fly-A-Pet Potion ×2, Flaming Fox (N) |
-| 07:20 | **elcob65**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **lockefoo**: Strawberry Hatchlings |
-| 07:20 | **ZenaSuguru_Get0**: Grim Dragon (FR) | **cookie8fox**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×6 |
-| 07:20 | **GPGalayxigirl**: Shih Tzu (N) | **P50**: Ant ×6 |
-| 07:20 | **vampixxx00**: Golden Rat (R), Purple Heart Glasses, Seagull | **cutiepieloly12**: Gorilla (M) |
-| 07:20 | **bolzani001111**: Haetyphoon ×17 | **iamnotafan12345**: Chocolate Chip Bat Dragon (FR) |
-| 07:20 | **Haipookie26**: Chocolate Dutch Guinea Pig | **mysja8891**: Ride-A-Pet Potion |
-| 07:20 | **H4ppy_147**: Ride-A-Pet Potion | **Chicken_Drumsticksss**: Crystal Egg ×18 |
-| 07:20 | **GAV_6066**: Kookaburra (NR) | **MayMayMayGirl**: Brown Springer Spaniel (NR), Ram, Ice Cream Hermit Crab, Pet Handler Pro Certificate, Queen Bee (R) |
-| 07:20 | **Rolypolyyy_o**: Fallow Deer | **blueberrypiee_505**:  |
-| 07:20 | **vampixxx00**: Gorilla (M), Purple Heart Glasses, Star Sunglasses ×2, Pink Designer Backpack, Burger Bun Hat, Galaxy Explorer Helmet, Pink Hightops, Kelp Crewmate | **folkhappy1ove**: Kelp Hunter (M) |
+| 07:30 | **Queenisbest_oh**: Ride-A-Pet Potion | **pinkypop68**: Violet Friend (M) |
+| 07:30 | **harpsealpaws**: 2022 Birthday Party Horn ×2, 2022 Birthday Confetti Cannon ×2, Pancake Stack, 2022 Birthday Cupcake Shoes, Spring Bunny Nose, Binturong (MFR), Pet Handler Pro Certificate ×7, Alley Cat (NR) | **ItsBrooklynBrookXo**: Peppermint Penguin (NFR) |
+| 07:30 | **foovva**: Fly-A-Pet Potion ×3 | **Cl1ff_33**: Frost Fury (FR) |
+| 07:30 | **123zik13**: Turtle (NFR), Cow (FR) | **Themr_harlen0220**: Kangaroo (MFR) |
+| 07:30 | **beatsvic**: Albino Monkey (NFR) | **cookie8fox**: Strawberry Tortle (FR), Strawberry Tortle ×2 |
+| 07:30 | **Ashdorae**: Crystal Egg ×18 | **Veraca2900**: Ride-A-Pet Potion |
+| 07:30 | **wanityhah**: Chihuahua ×3, Ride-A-Pet Potion | **CulturalPhiilistine**: Dragonfruit Fox |
+| 07:30 | **darkknight_7681**: Strawberry Tortle | **SEBY6105**: Strawberry Hatchlings |
+| 07:30 | **Aggr0berlin**: Sea Turtle (M), Shadow Dragon Ducky, Shark | **columbariums**: Velocirooster |
+| 07:30 | **CookieDuckTheIII**: Strawberry Shortcake Bat Dragon (FR), Fairy Bat Dragon (FR) | **1luvchloeee**: Cow (NFR) |
+| 07:30 | **HMH_520**: Ride-A-Pet Potion ×5, Brown Bear (FR) | **el_juli2000**: Sea Slug (FR) |
+| 07:30 | **YerlyDiSar45**: Ezo Flying Squirrel ×18 | **porce1ainndollzx**: Fly-A-Pet Potion |
+| 07:30 | **Artem_21a2**: Parrot (NFR), Kangaroo (FR), Ride-A-Pet Potion | **Cuteis_cupcake**: Balloon Unicorn (FR) ×2, Groundhog |
+| 07:30 | **I_TheHonoredOne**: Burger Bear (N), Burger Bear ×12 | **Belen7267**: Copycat ×2 |
+| 07:30 | **P50**: Crystal Egg ×11 | **v4lzs0**: Chocolate Chow-Chow |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
