@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 22:40 UTC by the scrape workflow._
+_Updated 2026-12-08 22:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 22:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 99,689 | 2026-12-08T22:40 |
-| elve | 28 | 175,396 | 2026-12-08T22:40 |
+| amvgg | 28 | 99,859 | 2026-12-08T22:45 |
+| elve | 28 | 175,482 | 2026-12-08T22:46 |
 
-## AMVGG completed trades: 133,798 total
+## AMVGG completed trades: 133,799 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 4,702 |
+| 2026-12-08 | 4,703 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,6 +39,7 @@ _Updated 2026-12-08 22:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:45 | **lGlV3UP**: Frost Fury (FR) | **yurichan10235**: Shrew (FR) |
 | 22:40 | **P50**: Christmas Pudding Pup ×3, Diamond Egg | **wjredmind**: Frostbite Bear, Diamond Hamster, Fly-A-Pet Potion |
 | 22:40 | **GhostyShrimp_YT**: Jekyll Hydra (NFR) | **1LYFIREX0**: Arctic Dusk Dragon (MFR), Owlbear (NFR), Many Mackerel (N) |
 | 22:40 | **27k_angell**: Frost Dragon (FR), Cryptid (FR), Arctic Fox (R), Propeller Hat | **21kStock**: Giraffe (FR) |
@@ -53,7 +54,6 @@ _Updated 2026-12-08 22:40 UTC by the scrape workflow._
 | 22:40 | **RoBin_So5**: Tilcayo (NFR), Candicorn (NFR), Ezo Flying Squirrel (M) ×2, Dragonfruit Fox ×4 | **Solallow**: Undead Jousting Horse (NFR) |
 | 22:40 | **hipizzaok123**: Crystal Egg ×18 | **NummieNummiegirl**: Ride-A-Pet Potion |
 | 22:40 | **Krokkiik**: Dalmatian (FR), Frostbite Bear (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Pet Handler Pro Certificate | **C0okie_girl08**: Hedgehog (FR) |
-| 22:40 | **neromiis**: Ride-A-Pet Potion ×2 | **kittymunicorn**: Ezo Flying Squirrel (N) ×4 |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
