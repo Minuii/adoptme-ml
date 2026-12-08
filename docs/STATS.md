@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 15:41 UTC by the scrape workflow._
+_Updated 2026-12-08 15:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 15:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 84,209 | 2026-12-08T15:40 |
-| elve | 28 | 148,597 | 2026-12-08T15:40 |
+| amvgg | 28 | 84,400 | 2026-12-08T15:45 |
+| elve | 28 | 148,695 | 2026-12-08T15:46 |
 
-## AMVGG completed trades: 132,042 total
+## AMVGG completed trades: 132,057 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 2,946 |
+| 2026-12-08 | 2,961 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 15:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:40 | **Brxtvnny**: Pig (FR), Fly-A-Pet Potion ×8 | **sleepysmi**: Turtle (FR) |
-| 15:40 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12, Basic Egg | **Renn112218**: Ride-A-Pet Potion |
-| 15:40 | **Elena_reitman872**: Flash Weasel, Ranger Beaver | **rose_eunchae2**: Haetyphoon |
-| 15:40 | **Lili_euphoria**: Lunar Gold Tiger (NFR), Guardian Lion (FR) | **Brxtvnny**: Ride-A-Pet Potion ×3 |
-| 15:40 | **Dr9iser**: Spring Bunny Hood, Ride-A-Pet Potion ×2 | **swietx**: Ice Cream Cone Hat |
-| 15:40 | **sveonghyeon**: Ezo Flying Squirrel ×18 | **xXnachtpfoteXx**: Ride-A-Pet Potion |
-| 15:40 | **bq1r_35**: Dragonfruit Fox | **kimsihht**: Ride-A-Pet Potion ×2 |
-| 15:40 | **Zranoob**: Ezo Flying Squirrel (M) | **llkkiop12345**: Ride-A-Pet Potion ×3 |
-| 15:40 | **folkhappy1ove**: Ice Cream Cone Hat | **liah_bm123456**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 15:40 | **hipizzaok123**: Crystal Egg ×18 | **Nevaeh_sxfte**: Ride-A-Pet Potion |
-| 15:35 | **ButterflyAcquired**: Stygian Owl (MR), Gumball Caterpillar (M), White Choccybunny (M), Black Rhino (M), Japanese Snow Fairy (MR) | **kanao_kakaoxD**: Chihuahua (M) |
-| 15:35 | **ii_aldrin20**: Copycat | **nic0lly0125**: Unicorn (NFR) |
-| 15:35 | **xxxMs_kiraxxx**: Harp Seal, Christmas Spirit (R), Chihuahua, Hooray | **roxanne_Lol563**: Dango Penguins (FR) |
-| 15:35 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×11 | **SeekRinn**: Ride-A-Pet Potion |
-| 15:35 | **Sksisisisiskskjssja**: Catte, Forest Sprite (M) | **vvaryaa58AaS**: Ride-A-Pet Potion |
+| 15:45 | **slivka_76**: Arctic Fox, Pig (FR), Fly-A-Pet Potion | **llkkiop12345**: Flamingo (FR) |
+| 15:45 | **LumDayy**: Nessie (R), Yellow Designer Backpack | **XxXPanda_Gamer586**: Christmas Pudding Pup (R) |
+| 15:45 | **Kurre0157**: Parrot (FR), Strawberry Shortcake Bat Dragon (FR), Kangaroo (NFR), Elephant | **jesus_yt299**: Frost Dragon (FR) |
+| 15:45 | **Esenia1aaa**: Cupid Dragon (MFR) | **ise_0889**: Fallow Deer (MFR), Polar Bear (NFR), Copycat |
+| 15:45 | **Sksisisisiskskjssja**: Griffin (FR) | **hikinkop123**: Ride-A-Pet Potion |
+| 15:45 | **KinaToons**: Count Slothula (NFR) | **Shara_xxS**: Ride-A-Pet Potion ×2 |
+| 15:45 | **SiamsKt**: Slimingo (MR), Ride-A-Pet Potion | **nerkym_life1331**: Pig (R) |
+| 15:45 | **janil123m**: Elephant (FR), Crocodile (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Bunny Swirl | **Aminapro111222**: Kangaroo (NFR) |
+| 15:45 | **worthsneak**: Ride-A-Pet Potion ×3 | **zzsegundozz**: Spring Bunny Hood |
+| 15:45 | **Florxdream**: Bready Necklace | **valeriavillalpando23**: Ride-A-Pet Potion |
+| 15:45 | **Pidilypops2nd**: Fairy Bat Dragon (FR), Mermicorn (R), Candyfloss Chick (R), Border Collie, Winged Tiger (FR), Shark Puppy, Kangaroo (FR), Pink Cat, Copycat, Ring-Tailed Lemur (R), Brown Bear (FR), Polar Bear (FR), Moose Calf, Dragonfruit Fox, Hare, Glormy Hound | **VvK1e**: Crow (FR) |
+| 15:45 | **ni1zuua**: Christmas Pudding Pup (NFR), Scarecrow Cat (MFR), Sweetheart Rat (MFR), Tan Chow-Chow (M) | **joS2MASTER**: Alpaca (FR) |
+| 15:45 | **MartinCPacc3**: Ezo Flying Squirrel ×16 | **linksss12401**: Ride-A-Pet Potion |
+| 15:45 | **AUTOINPUT**: Matcha Cat | **MHE_HUEVO1**: Admin Vision Wings, Admin Vision Glasses, Admin Vision Cap |
+| 15:45 | **hdheuedu6**: Strawberry Hatchlings (NR) | **MelissaSteve13**: Mini Pig, Ride-A-Pet Potion, Strawberry Hatchlings |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
