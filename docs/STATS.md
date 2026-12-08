@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 01:01 UTC by the scrape workflow._
+_Updated 2026-12-08 01:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 01:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 53,925 | 2026-12-08T01:00 |
-| elve | 28 | 94,962 | 2026-12-08T01:01 |
+| amvgg | 28 | 54,337 | 2026-12-08T01:11 |
+| elve | 28 | 95,867 | 2026-12-08T01:10 |
 
-## AMVGG completed trades: 129,294 total
+## AMVGG completed trades: 129,332 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 198 |
+| 2026-12-08 | 236 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 01:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:00 | **Robloxiant7s9h4u0b**: Fire Stallion ×2 | **MINICHIPS2345**: Clockwork Mouse ×5 |
-| 01:00 | **blackaquamarine**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **patasconqueso242**: Strawberry Tortle |
-| 01:00 | **Ar0neo**: Milk Choccybunny (N) ×8, Pinkypillar (N) ×5, Thunderfisher ×3, Pomeranian ×2 | **dnei30fast**: Ride-A-Pet Potion |
-| 01:00 | **TheNxxnQueen**: Snowball Pug (MFR) | **scoobydoo3452**: Ezo Flying Squirrel (M) ×2 |
-| 01:00 | **Dr3mi4000**: Black Springer Spaniel (MFR), Panda (NFR) | **samuelcrak265**: Strawberry Hatchlings ×2 |
-| 01:00 | **Alasks15**: Dragonfruit Fox (NFR), Copycat (R) | **lilbugnumber1**: Strawberry Hatchlings (FR) |
-| 01:00 | **ALTACCOUNTTT435**: Ezo Flying Squirrel ×15 | **Elmasinsano_392**: Ride-A-Pet Potion |
-| 01:00 | **aden345683255**: Balloon Unicorn (FR), Alpaca (R), Werewolf (FR), Sheeeeep (R) | **CamilleandJustina100**: Cryptid (FR), Cryptid (R) |
-| 01:00 | **1an4hn**: Little Lamb ×4, Clumpty ×3 | **vryxsian**: Little Lamb (N) |
-| 01:00 | **koorqn**: Ibex (NR) | **stitchisntpreppy**: Ride-A-Pet Potion |
-| 01:00 | **Xx_WRAITHINFERNOSONI**: Turtle (FR) | **sweetn6thing**: Siamese Cat (FR) |
-| 01:00 | **VICTOR_AV01**: Balloon Unicorn (FR), Cryptid (NFR), Arctic Fox (NFR), Halo, Candicorn | **2dragondudes3**: Giraffe (FR), Cryptid |
-| 01:00 | **luis_juega5**: Ride-A-Pet Potion ×11 | **dnei30fast**: Fly-A-Pet Potion ×6 |
-| 00:50 | **Pancakes7240**: Cryptid (FR) | **yuiisigoodboy**: 2022 Birthday Party Hat ×2, Unicorn Horn ×2, 2022 Birthday Confetti Cannon, Spring Bunny Hood ×2, Spring Bunny Nose, Goth Shoes |
-| 00:50 | **FruityDaSooty**: Leopard Cat (M) | **elproXD_7v7**: Hooray ×12 |
+| 01:11 | **Noob12368f**: Unicorn Horn, Respectful Mustache, Pink Designer Backpack | **CamilleandJustina100**: Werewolf (FR), Copycat |
+| 01:11 | **lolcryabtit6767**: Goose, Siamese Cat (R) | **GiveMeOverpay**: Halloween White Ghost Dragon (MFR) |
+| 01:11 | **XxNekito_KawaiiixX2**: Fly-A-Pet Potion ×18 | **mk1qez**: Cow (FR) |
+| 01:11 | **Sydney6k**: Blue Cat (M), Pink Dog (M) | **paldoalways34**: Crystal Egg ×18 |
+| 01:06 | **klllnlllk**: Cow (R), Strawberry Hatchlings, Ride-A-Pet Potion ×2 | **1Nikto_TwT**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:06 | **AlexTheTrusted**: Ride-A-Pet Potion | **Dog_MomJas**: Robo Dog (FR) |
+| 01:06 | **XxxWaffleChanxxX**: Hooray Pink Mega Neon Paint | **Lovley_000**: Mermaid Splash Mega Neon Paint |
+| 01:06 | **Hhto123**: Ride-A-Pet Potion | **staranglehope3**: Purrowl ×8 |
+| 01:06 | **snicktor**: Owl (FR), Hot Doggo (FR), Sugar Glider (R) | **Zolombo7**: Frost Dragon (FR) |
+| 01:06 | **0021xv**: Crocodile (NFR), Pig (FR) | **Sneakypillar**: Arctic Reindeer (FR) |
+| 01:06 | **1luvchloeee**: Kangaroo (FR), Pig (R), Arctic Fox (R), Leopard Shark | **Agustin_xd2009**: Alpaca (FR) |
+| 01:06 | **Yiyi_4589**: Werewolf, Strawberry Hatchlings (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Leexhomin3**: Cow (FR) |
+| 01:06 | **PrisonLifePro106**: Turtle (FR) | **Imrahmirthegreat9**: Fairy Bat Dragon (FR) |
+| 01:06 | **elba_llenato**: Kirin (MFR) | **XxStrawberry_MintxX**: Blue Boohoo Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Tropical Surge Mega Neon Paint |
+| 01:06 | **tiger12345wow**: Jester Dragon | **dnei30fast**: Fly-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
