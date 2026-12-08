@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 16:16 UTC by the scrape workflow._
+_Updated 2026-12-08 16:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 16:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 85,527 | 2026-12-08T16:15 |
-| elve | 28 | 150,621 | 2026-12-08T16:16 |
+| amvgg | 28 | 85,888 | 2026-12-08T16:26 |
+| elve | 28 | 151,526 | 2026-12-08T16:25 |
 
-## AMVGG completed trades: 132,232 total
+## AMVGG completed trades: 132,254 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 3,136 |
+| 2026-12-08 | 3,158 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 16:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:15 | **serafima271120**: Bubblegeist, Chameleon, Dragonfly ×2, Glormy Dolphin | **tuti_frutiplay2020**: Ride-A-Pet Potion |
-| 16:15 | **karagolgeTR10**: Dalmatian (FR), Hot Doggo (R), Cow (FR), Vampire Dragon (R), Lion Cub (R), Silverback Gorilla (R), Shrew (R), Dragonfruit Fox (FR), Blue Cat Ear Headphones | **kxil_008**: Crow (FR) |
-| 16:15 | **faikubjotch**: Cryptid (R), Ride-A-Pet Potion | **1vdred1**: Blazing Lion (FR) |
-| 16:15 | **pypsi_345**: Christmas Pudding Pup (R), Halloween White Ghost Dragon (FR), Dire Wolf (MR), Skele-Rex (R), Chicken, Ride-A-Pet Potion | **Kaziee233**: Strawberry Hatchlings (FR) |
-| 16:15 | **veroNIKA_star016**: Alpaca (R) | **AmelkaByczk**: Flamingo (R), Crocodile (FR) |
-| 16:15 | **AsianIceCold**: Binturong (MFR), Ostrich (MFR) | **Fishechkaaaaa**: Turtle (FR) |
-| 16:15 | **Vaikyri3x**: Shadow Dragon (NFR), Haetyphoon | **ZzzTrades7**: Chocolate Chip Bat Dragon (MFR), Owl (FR), Crow (FR), Grim Dragon (MFR), Hedgehog (R), Strawberry Hatchlings (NFR), Jekyll Hydra (R) |
-| 16:15 | **GHALA704**: Polar Bear, Meerkat (NR), 2D Doggy | **Komo4ek_IIIePsTu**: Strawberry Hatchlings ×2 |
-| 16:15 | **Cats_95600**: Harp Seal, Capybara, Purrowl | **NanoAdoptme9**: Alley Cat |
-| 16:15 | **fyku5555**: Strawberry Hatchlings | **eregen011**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
-| 16:15 | **ElliIresa868**: Strawberry Shortcake Bat Dragon (R), Fairy Bat Dragon | **Akyluna126**: Hedgehog |
-| 16:15 | **cutetel350**: Ezo Flying Squirrel (N) ×3 | **Naastya67820**: Ride-A-Pet Potion |
-| 16:15 | **Kit_tblmamymav1**: Alpaca (FR), Border Collie (R) | **foreverbelief**: Siamese Cat (FR) ×2 |
-| 16:15 | **getsdar**: Spring Bunny Hood | **diorrqts**: Fly-A-Pet Potion ×2, Stygian Owl (M) |
-| 16:15 | **tytufrytii29**: Lion Cub (MFR), Chocolate Dutch Guinea Pig (M), Stygian Owl (MFR), Blue Cat Ear Headphones, Pink Cat Ear Headphones | **malaikaiscute1**: Goat (MFR), Tree Kangaroo (MFR) |
+| 16:26 | **Callme_Mary45**: Fly-A-Pet Potion | **MrsCinnamonrolll**: Pet Handler Pro Certificate |
+| 16:26 | **Tena_IsPeakfr**: Rain Cloud Hat, Tiny Wings, 2022 Birthday 5 Badge | **onyx11414**: Dragonfruit Fox (N) ×3, Dragonfruit Fox, Ride-A-Pet Potion, Chocolate Dutch Guinea Pig |
+| 16:26 | **pinkysworn**: Ride-A-Pet Potion ×3 | **PalletEI20**: Glormy Leo |
+| 16:26 | **pinkysworn**: Pet Handler Pro Certificate ×2, Fly-A-Pet Potion | **gggpppgggppp1**: Aestus, Puffer Fish, Frost Phoenix (R) |
+| 16:26 | **kk1a777**: Irish Water Spaniel (R) | **Fan_Bogatyrat**: Lion Cub (FR) |
+| 16:26 | **aleen_20s**: Dragonfruit Fox | **sassukkii**: Pet Handler Pro Certificate |
+| 16:26 | **Shashlichok_pts**: Crystal Egg ×18 | **dollsspell2**: Ride-A-Pet Potion |
+| 16:26 | **Klaysi_flayra**: Dog (R), Bunny (NR), Eggnog Dog, Thunderfisher (N) | **16y97**: Ride-A-Pet Potion |
+| 16:26 | **Polinamasha123**: Fly-A-Pet Potion ×2, Golden Unicorn, Bubblegeist, Winter Doe | **salfetka_manetka**: Rose Dragon (FR) |
+| 16:26 | **herede_legeng2**: Strawberry Tortle (FR), Clover Cow | **Twishhex291**: Strawberry Hatchlings |
+| 16:26 | **Klaysi_flayra**: Arctic Hare, Purrowl, Huntsman Robin, Three Blind Mice, Easter Bunny, Stray Cat Dragon, Skelicorn, Glormy Crab, Basilisk, Diamond Dragon | **utyryuto**: Ride-A-Pet Potion |
+| 16:26 | **Keona_Zoy**: Frost Fury (FR) | **poly0950**: Ride-A-Pet Potion ×6 |
+| 16:26 | **ToxicwrIdx**: Crystal Egg ×18 | **JEROMENPI_1**: Ride-A-Pet Potion |
+| 16:26 | **Keona_Zoy**: Candicorn | **azxpredxtorn**: Strawberry Hatchlings |
+| 16:26 | **xXVeryCuteCowXx**: Pain au Chat | **x_tikixc**: Retired Egg ×16 |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
