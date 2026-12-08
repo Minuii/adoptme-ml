@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 06:26 UTC by the scrape workflow._
+_Updated 2026-12-08 06:30 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 06:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 65,548 | 2026-12-08T06:25 |
-| elve | 28 | 115,358 | 2026-12-08T06:25 |
+| amvgg | 28 | 65,741 | 2026-12-08T06:30 |
+| elve | 28 | 115,384 | 2026-12-08T06:30 |
 
-## AMVGG completed trades: 130,230 total
+## AMVGG completed trades: 130,237 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,134 |
+| 2026-12-08 | 1,141 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,6 +39,13 @@ _Updated 2026-12-08 06:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:30 | **is_Hector**: Ride-A-Pet Potion | **hunter_56010**: Ezo Flying Squirrel ×16 |
+| 06:30 | **hunter_56010**: Ezo Flying Squirrel ×9 | **ydjb51409**: Ride-A-Pet Potion |
+| 06:30 | **hunter_56010**: Ezo Flying Squirrel ×18 | **polar_bear807**: Fly-A-Pet Potion |
+| 06:30 | **aiikorii**: Bready Necklace, Butter Knife | **Pandalovedogss**: Dango Penguins |
+| 06:30 | **aveilqaa**: Giant Panda (MFR), Sushi Penguin (MFR) | **xxRemialt2**: Bat Dragon (NFR), Giraffe (R) |
+| 06:30 | **lapochka_120**: Strawberry Tortle (F) | **syddeknee**: Strawberry Hatchlings (FR) |
+| 06:30 | **XxlambadguyxX**: Dragonfruit Fox (N), Pet Handler Pro Certificate | **ionpawhs**: Tiny Wings |
 | 06:25 | **amazon_duckhead**: Panda (MFR) | **Addmymainpls2332**: Dango Penguins, Moon Rabbit (N), Pancake Stack, Spring Bunny Hood, Ice Cream Cone Hat |
 | 06:25 | **SwiLilEmmaArmyGaming**: Cracked Egg ×9 | **chamwuah**: Mochi Meow |
 | 06:25 | **sxspicion_alt**: Dragonfruit Fox | **officalyogurt_cherry**: Fly-A-Pet Potion |
@@ -47,13 +54,6 @@ _Updated 2026-12-08 06:26 UTC by the scrape workflow._
 | 06:25 | **Haipookie26**: Robo Dog (NFR) | **LenkaaaC**: Ride-A-Pet Potion ×3 |
 | 06:25 | **Haipookie26**: Scarebear (NFR) | **Yumi_Rose8**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
 | 06:25 | **myself_shri**: Strawberry Hatchlings, Admin Abuse Egg ×2 | **LumiiX4**: Strawberry Tortle |
-| 06:25 | **jaytrstd**: Dodo (FR) | **Yumi_Rose8**: Fly-A-Pet Potion |
-| 06:25 | **ninjalegend894**: Chocolate Chip Bat Dragon (MFR), Evil Unicorn (FR), Kangaroo (R), Sea Turtle (MFR), Jester Dragon, Copycat | **NeonGamerStar20**: Shadow Dragon (FR) |
-| 06:25 | **KatmoChrists**: Red Dutch Guinea Pig (MR), Halo, Tiny Wings | **cxar_25**: Hot Doggo (N) |
-| 06:25 | **Sonia02092008**: Ride-A-Pet Potion | **AxelCruz266**: Crystal Egg ×18 |
-| 06:25 | **caxarberdok**: Fly-A-Pet Potion ×9, Pet Handler Pro Certificate ×9 | **Angel816288**: Cow (FR) |
-| 06:25 | **Vexvzr**: Ride-A-Pet Potion | **myBestiVlad2380**: Sushi Penguin, Golden Unicorn |
-| 06:25 | **AzamatR11**: Dragonfruit Fox | **jaytrstd**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
