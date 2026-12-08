@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 02:16 UTC by the scrape workflow._
+_Updated 2026-12-08 02:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 02:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 56,811 | 2026-12-08T02:15 |
-| elve | 28 | 100,023 | 2026-12-08T02:16 |
+| amvgg | 28 | 57,186 | 2026-12-08T02:25 |
+| elve | 28 | 100,944 | 2026-12-08T02:25 |
 
-## AMVGG completed trades: 129,513 total
+## AMVGG completed trades: 129,546 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 417 |
+| 2026-12-08 | 450 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 02:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:15 | **angelkittyyy444**: Cow (FR), Turtle (FR) | **Quizzaff**: Strawberry Shortcake Bat Dragon (FR) |
-| 02:15 | **phxvbe**: Strawberry Tortle (NFR), Strawberry Hatchlings (NFR), Strawberry Hatchlings ×2 | **amvggtradingalt9**: Peppermint Penguin (NFR) |
-| 02:15 | **sweetlittlegf**: Llamalush Purse Pet, White Chef Hat | **hola03912**: Glamicorn Purse Pet |
-| 02:15 | **elproXD_7v7**: Kiwi Kiwi ×7 | **Detectiveunicornio09**: Ride-A-Pet Potion ×3 |
-| 02:15 | **Angelbatista_me2**: Cryptid (FR) | **ima_clockyall**: Strawberry Shortcake Bat Dragon (FR), Cow (FR), Strawberry Penguin (NFR) |
-| 02:15 | **00dolls**: Kiwi Kiwi ×2 | **NotCoffeeJellyYT**: Ride-A-Pet Potion |
-| 02:15 | **nikita_dobryachok**: Arctic Fox (FR), Ride-A-Pet Potion ×7 | **zzingzzing090221**: Elephant (FR) |
-| 02:15 | **vupxric**: Owl (NFR), Owl (FR), Brown Bear (MFR), Spring Bunny Hood | **kennybear2009**: Giraffe (NFR) |
-| 02:15 | **clearlythorn**: Chihuahua ×2, Cattuccino (N), Ezo Flying Squirrel, Dire Wolf | **kmlmikll13**: Ride-A-Pet Potion |
-| 02:15 | **camila_louca220**: Red Squirrel (MFR), Lunar White Tiger (MR), Moonpine (M) | **your_angelbby**: Binturong (MFR) |
-| 02:15 | **bolacha5638**: Hot Doggo (FR), Cow (FR) | **Oliviais_best0**: Cow (NFR) |
-| 02:15 | **nraleci**: Sushi Penguin (MFR), Admin Vision Wings | **kayzilea**: Strawberry Hatchlings ×2 |
-| 02:15 | **Shadow177755**: Strawberry Hatchlings | **azxpredxtorn**: Fly-A-Pet Potion ×6 |
-| 02:15 | **Angel816288**: Frost Fury (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Gemstone Egg, Squid | **santii_css**: Haetyphoon (MFR) |
-| 02:15 | **DarkLightopq**: Cryptid (FR), Dango Penguins (NFR) | **xXXxL4V3NDERxXXx**: Candicorn (MFR) |
+| 02:25 | **lWeirdPhyscol**: Cow (NFR), Cow (FR), Goose (FR), Sugar Glider (R) | **Moqqiz**: Mini Pig (FR) ×4 |
+| 02:25 | **CloudAMs**: Ezo Flying Squirrel ×16 | **sofiacrack_XDYT**: Fly-A-Pet Potion |
+| 02:25 | **V1v1dcor3**: Fly-A-Pet Potion | **sofiacrack_XDYT**: Dragonfruit Fox |
+| 02:25 | **Shadow177755**: Strawberry Tortle | **sofiacrack_XDYT**: Fly-A-Pet Potion ×6 |
+| 02:25 | **exercxm**: African Wild Dog (FR) | **Hellopeople1923k**: Rainbow Maker ×2, Spring Bunny Hood |
+| 02:25 | **SkaterPlayzQueen2016**: Admin Vision Glasses, Admin Vision Cap, Admin Vision Wings, Sandwich Hat ×2, Dragon Breath Animated Sticker, Pancake Stack ×2, Shadow Dragon Animated Sticker ×2, Panda Pal, Ice Wolf | **xXDestroyerCatXx**: 2022 Birthday Cake |
+| 02:25 | **PixiePawsTrade**: Dango Penguins ×9 | **24hr_adoptme0**: Strawberry Hatchlings |
+| 02:25 | **kxcllvs**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6 | **cherriiedkiity**: Pig (FR) |
+| 02:25 | **TwistedK1tty**: Cow (NFR), Meerkat (NFR), Cow (FR), Unicorn Horn, Cow Calf (MR) | **Spooky_Aniyah**: Crow (FR) |
+| 02:25 | **Ar0neo**: Mighty Haetyphoon Animated Sticker, Ox Box | **SantyGamer_4592**: Ride-A-Pet Potion |
+| 02:25 | **learningtosettIe**: Cabbit (FR), Hare (NFR), Lynx (NR) | **dquispe1984**: Caterpillar (NFR) |
+| 02:20 | **Jhonell_ROBLOX**: Fly-A-Pet Potion ×2 | **meg2270**: Shooting Star Board |
+| 02:20 | **PartyBratJaylaaaa**: Rose Dragon (NR) | **Megalodon_026**: Owlbear (NR) |
+| 02:20 | **8qgdiw9**: Three Blind Mice ×10 | **Cloudy_xxxlex**: Ride-A-Pet Potion |
+| 02:20 | **LOLEEPOPER9876**: Cotton Candy Hat, 2D Box, Retired Egg | **KitKat_435**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
