@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 11:40 UTC by the scrape workflow._
+_Updated 2026-12-08 11:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 11:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 75,910 | 2026-12-08T11:40 |
-| elve | 28 | 133,462 | 2026-12-08T11:40 |
+| amvgg | 28 | 76,073 | 2026-12-08T11:45 |
+| elve | 28 | 133,525 | 2026-12-08T11:46 |
 
-## AMVGG completed trades: 131,091 total
+## AMVGG completed trades: 131,116 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,995 |
+| 2026-12-08 | 2,020 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 11:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:40 | **seb_ihhh**: Ezo Flying Squirrel ×18 | **gggpppgggppp1**: Ride-A-Pet Potion |
-| 11:40 | **thankosbigbang**: Bush Elephant (MFR), Rainbow Maker | **Ethtown123**: Cryptid (NFR) |
-| 11:40 | **Sh4d1w3**: Cryptid (FR), Evil Unicorn (FR), Cow (FR), Turtle (FR) | **lkmsdfw**: Frost Dragon (FR) |
-| 11:40 | **yamahalmao**: Fly-A-Pet Potion, Ride-A-Pet Potion | **elproXD_7v7**: Hooray ×12 |
-| 11:40 | **LieuweGeerte07**: Ezo Flying Squirrel (M) ×5 | **Spongebobgivingbirth**: Strawberry Hatchlings |
-| 11:40 | **NOBODYknows_1100**: Majestic Pony (MFR) | **palimben203**: Strawberry Tortle (FR), Strawberry Tortle ×2, Fly-A-Pet Potion |
-| 11:40 | **Oudommm**: Strawberry Hatchlings | **yaseminxqqs**:  |
-| 11:40 | **imxsyc**: Retired Egg ×3 | **michalovescatz**: Crystal Egg |
-| 11:40 | **luvkingsley**: Goose | **1Nikto_TwT**: Cow (FR), Pet Handler Pro Certificate |
-| 11:40 | **kk33kzq**: Peppermint Penguin (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **kshwjlr**: Mini Pig (R) |
-| 11:40 | **GabrielHeYuxuan769**: Ezo Flying Squirrel ×18 | **izumii_yuna**: Ride-A-Pet Potion |
-| 11:40 | **Amvgg_nul**: Dango Penguins (R), Rhino (N) | **Applceider**: Dango Penguins (N) |
-| 11:40 | **carl1982uei**: Peppermint Penguin (FR), Candicorn (FR), Admin Vision Wings, Classic Trade Stand | **pluma_elgato2**: Strawberry Shortcake Bat Dragon (FR) |
-| 11:40 | **nikita_dobryachok**: Ride-A-Pet Potion ×5 | **XNotSarahRobloxX**: Copycat (R) |
-| 11:40 | **sleepy_s0ren**: Pirate Hermit Crab | **pinkysworn**: Ride-A-Pet Potion |
+| 11:45 | **kawaiMiku11**: Pet Handler Pro Certificate | **zxcbaidenq**: Fly-A-Pet Potion |
+| 11:45 | **bytsaremyfavourute**: Sea Slug (MFR), Moose Calf (MFR), Flaming Fox (MR), Mule | **cxltwaste**: Munchkin Cat (MFR), Ballet Swan (MFR) ×2 |
+| 11:45 | **Ritylik_breynrot**: Ice Golem (NR) | **Yumi_Rose8**: Fly-A-Pet Potion ×2 |
+| 11:45 | **PixiePawsTrade**: Dango Penguins ×9 | **GhostlyBeess**: Strawberry Hatchlings |
+| 11:45 | **0NekimNick0**: Fly-A-Pet Potion, Ride-A-Pet Potion | **awim123**: Nurse Shark (M) ×5 |
+| 11:45 | **Marjorievirgo**: Kitsune (MFR), Irish Water Spaniel (R) | **2illiberal**: Jester Dragon (NFR) |
+| 11:45 | **Tree092109**: Fly-A-Pet Potion ×10 | **NotSweatyOnion**: Ride-A-Pet Potion ×18 |
+| 11:45 | **Lisaliaa11626111**: Hedgehog (R) | **obv1joini**: Mini Pig (FR), Yeti (MFR), Hare, Pet Handler Pro Certificate, Hospital Home, Ride-A-Pet Potion ×3, Hippogriff (FR) |
+| 11:45 | **paulvibesss**: Cow (MFR), Turtle (MFR), Pink Cat (MFR), Kangaroo (MFR), Ice Cream Hermit Crab (MFR), Flaming Fox (MFR), Flamingo (MFR), Honey Badger (FR), Ride-A-Pet Potion | **zephyrgoatt**: Bat Dragon (FR) |
+| 11:45 | **kacang0106**: Candicorn (FR), Candicorn, Copycat, Peacock (F), Fly-A-Pet Potion | **getsdar**: Mini Pig |
+| 11:45 | **jojamojap**: Kitty Biscuit ×2 | **Kirachka1006**: Fly-A-Pet Potion |
+| 11:45 | **M7XX2007**: Rainbow Dragon (MFR), Turtle (R) ×2, Fly-A-Pet Potion, Ride-A-Pet Potion | **roblox_user_8741108891**: Evil Unicorn (FR) |
+| 11:45 | **ryoalaz**: Ride-A-Pet Potion | **thenoobsmanyo**: Unicorn, Retired Egg ×2 |
+| 11:45 | **Evelyy_na**: Water Rabbit (MFR), Firefly (MFR) | **PH_HYPER**: Queen Bee (MFR) |
+| 11:45 | **Elve_ii**: Cryptid (FR) ×2, Mini Pig (R) | **taekkaun**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
