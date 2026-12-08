@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 20:55 UTC by the scrape workflow._
+_Updated 2026-12-08 21:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 20:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 96,083 | 2026-12-08T20:55 |
-| elve | 28 | 168,604 | 2026-12-08T20:55 |
+| amvgg | 28 | 96,262 | 2026-12-08T21:00 |
+| elve | 28 | 168,665 | 2026-12-08T21:01 |
 
-## AMVGG completed trades: 133,420 total
+## AMVGG completed trades: 133,433 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 4,324 |
+| 2026-12-08 | 4,337 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 20:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 21:00 | **elifanaekinci**: Fly-A-Pet Potion ×3 | **lili270811**: Pet Handler Pro Certificate ×3 |
+| 21:00 | **RainyssBestie**: Cabbit (MFR), Goose (MFR), Dango Penguins (MFR), Rain Cloud Hat ×2, Unicorn Horn, Tiny Wings | **XxlambadguyxX**: Hedgehog (MFR) |
+| 21:00 | **mertvxzss**: Kiwi Kiwi ×9 | **M1ekyfxzz**: Ride-A-Pet Potion ×4 |
+| 21:00 | **LoVe_1999A**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **alex999036**: Cryptid (FR) |
+| 21:00 | **Danila121219**: Ride-A-Pet Potion ×17 | **HuGe_123cAt**: Kangaroo (R) |
+| 21:00 | **Psngra**: Strawberry Shortcake Bat Dragon (FR), Frost Dragon (FR) ×2 | **FelixUwUCute**: Shadow Dragon (FR) |
+| 21:00 | **tytden333**: Clockwork Mouse (M), Cobra (FR) | **Fytiona**: Fly-A-Pet Potion |
+| 21:00 | **elhonoodle**: Alpaca (R), Ride-A-Pet Potion | **Ashtonlollol1234**: Alpaca (FR) |
+| 21:00 | **Amvggtradingmx2l**: Mrs. Whiskerpips (N), Pangolin (N), Robot (N), Rubber Ducky (N) ×2, Parakeet (N), Galapagos Sea Lion (N) | **Fytiona**: Ride-A-Pet Potion |
+| 21:00 | **Marwaxadoptme**: Pancake Stack, Ride-A-Pet Potion, Ezo Flying Squirrel ×5 | **kansoo4**: Spring Bunny Hood |
+| 21:00 | **Marwaxadoptme**: Pancake Stack, Ride-A-Pet Potion, Ezo Flying Squirrel ×5 | **kansoo4**: Spring Bunny Hood |
+| 21:00 | **s0larzxxxx**: Naughty Mistletroll | **Lucy_Pandacornlove**: Ride-A-Pet Potion |
+| 21:00 | **Julia433_01**: African Wild Dog (FR), Fly-A-Pet Potion | **altvtrxsted**: Cryptid (FR), Mini Pig |
 | 20:55 | **mylolovescats**: Moon Rabbit (M), Red Dutch Guinea Pig (R), Red Dutch Guinea Pig | **ni1zuua**: Pudding Cat (M), Skunk (MFR), Tanuki (M), Pet Handler Pro Certificate |
 | 20:55 | **SrtaWendyCute**: Bready Necklace | **kroko182**: White Chef Hat, Pink Designer Backpack |
-| 20:55 | **Itz_likis**: Jester Dragon (R), Jester Dragon | **Bajjajajajkdks**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 |
-| 20:55 | **lili270811**: Strawberry Hatchlings (R) | **Bajjajajajkdks**: Fly-A-Pet Potion ×6 |
-| 20:55 | **hubob58boss**: Cobra (F), Magic House Door, Chameleon | **Pipkaaaa7**: Pet Handler Pro Certificate |
-| 20:55 | **PandaL0St0rmyV**: Mermicorn (MFR), Giant Panda (FR) | **gag_gaag**: Alpaca (MFR), Ice Cream Hermit Crab (MR), Bunny Swirl (MFR) |
-| 20:55 | **shrek_20240**: Crystal Egg ×15 | **Pipkaaaa7**: Ride-A-Pet Potion |
-| 20:55 | **paldoalways34**: Crystal Egg ×18 | **Pipkaaaa7**: Black Panther (R) |
-| 20:55 | **choco543210**: Strawberry Shortcake Bat Dragon (FR), Arctic Dusk Dragon (NR), Christmas Pudding Pup, Jester Dragon | **Oliver20717**: Goose, Peppermint Penguin (FR) |
-| 20:55 | **karamelka486**: Phoenix (NR) | **so_morangone**: Unicorn (NFR) |
-| 20:55 | **saltysugrr**: Brown Bear (NFR), Rabbit (M) | **Anexa99**: Yeti (MFR) |
-| 20:55 | **1ullabylace**: Starfish (N), Pomeranian (N), Ancient Dragon, Sea Turtle, Retired Egg ×2 | **Anexa99**: Shiver Wolf |
-| 20:55 | **amvgg_acc7**: Fairy Bat Dragon (R) | **Dragonlegend2130**: Vanilla Penguin (MFR) |
-| 20:50 | **Vicloqe**: Strawberry Hatchlings ×13, Strawberry Hatchlings (F) | **mxkeys**: Parrot (FR) |
-| 20:50 | **Obsidcho6172**: Arctic Reindeer (R), Kangaroo (NFR), Jester Dragon (FR), Jester Dragon, Fly-A-Pet Potion ×11, Ride-A-Pet Potion ×3 | **ang3licbwnni**: Cryptid |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
