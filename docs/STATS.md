@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 14:31 UTC by the scrape workflow._
+_Updated 2026-12-08 14:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 14:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 81,639 | 2026-12-08T14:30 |
-| elve | 28 | 143,869 | 2026-12-08T14:31 |
+| amvgg | 28 | 81,980 | 2026-12-08T14:41 |
+| elve | 28 | 144,772 | 2026-12-08T14:40 |
 
-## AMVGG completed trades: 131,751 total
+## AMVGG completed trades: 131,803 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 2,655 |
+| 2026-12-08 | 2,707 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 14:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:30 | **dianadonatlove**: Bolt (N), Budgie Witch (M), Caramelgeist (N), Lobster (R) | **Paifrennnn**: Ride-A-Pet Potion |
-| 14:30 | **Lilu2383**: Balloon Unicorn (FR) | **prorabik_krytou**: Cryptid (FR), Strawberry Hatchlings ×2, Ride-A-Pet Potion ×2, Turtle (FR) |
-| 14:30 | **diana08759**: Strawberry Hatchlings (FR), Ezo Flying Squirrel (M) | **buriedxc0rpse**: Tilcayo |
-| 14:30 | **BALLERINA_EMI**: Paint Sealer ×18 | **Jaeebirddd**: Ride-A-Pet Potion |
-| 14:30 | **vampixxx00**: Panda, Water Rabbit, Moon Rabbit, Red Squirrel, Tarsier, Mecha Meow, Giant Blue Scarab, Koala, Goldfish, Gorilla | **Copyology**: Peahen (NR) |
-| 14:30 | **H0LLYSHAUL**: Count Slothula (MR), Werewolf (FR) | **Karishaa_6**: Turtle (FR) |
-| 14:30 | **ABJ_207Xx**: Turtle (FR), Scarebear (NR), Ballet Swan, Chameleon (N), Stray Cat Dragon (N) | **Karishaa_6**: Cow (FR) |
-| 14:30 | **dianadonatlove**: Chameleon, Diamond Unicorn, Castle Hermit Crab | **SwiLilEmmaArmyGaming**: Ride-A-Pet Potion |
-| 14:30 | **Sweet_Butter1049**: Thunderfisher ×7 | **Naye0n_z**: Crystal Egg ×6 |
-| 14:30 | **Alco_1234**: Arctic Fox (FR), Emu (NR), Yeti | **0wqixxse**: Pig (FR) |
-| 14:30 | **dianadonatlove**: Stygian Owl (N), St Bernard, Toucan (N), Sloth, Royal Palace Spaniel, Persian Cat | **Secret_Secretov321**: Ride-A-Pet Potion |
-| 14:30 | **Moa_spelar1234**: Glyptodon Ducky (M), Ocelot (M) | **Secret_Secretov321**: Ride-A-Pet Potion |
-| 14:30 | **aatxlla**: Strawberry Hatchlings | **Toy_DogGirl**: Emberlight (M), White Amazon (N), Ride-A-Pet Potion |
-| 14:30 | **seb_ihhh**: Ezo Flying Squirrel ×18 | **bunnynose2014**: Ride-A-Pet Potion |
-| 14:30 | **darkknight_7681**: Giraffe (FR), Parrot (FR), Koala (MFR) | **guillemoran**: Frost Dragon (FR), Frost Dragon |
+| 14:41 | **YTKA_StrayKids**: Peachick | **Naye0n_z**: Admin Abuse Egg ×3 |
+| 14:41 | **camiilita_7w7**: Ram (MR), Ram (M), Sushi Penguin (MFR), Spring Bunny Hood, Jester Dragon (NR) | **fluffyunicorns_932**: Copycat (MFR) |
+| 14:41 | **SUPER_GORL01**: Ocean Egg, Mythic Egg, Panda, Penguin, Bee | **Lekssa**: Ride-A-Pet Potion ×2 |
+| 14:41 | **Zirylsegovia**: Dango Penguins (NFR), Dango Penguins (N) ×2, Dango Penguins ×4, Dragonfruit Fox ×2 | **supremo_12311**: Dango Penguins (MFR) |
+| 14:41 | **jeangot19**: Christmas Pudding House, Crystal Egg | **LOLYYY_FT**: Ride-A-Pet Potion |
+| 14:41 | **wxhappy**: Ezo Flying Squirrel ×18 | **Error_606384**: Unicorn |
+| 14:41 | **EjenHarley**: Kangaroo (NFR), Crocodile (FR), Pig (FR), Munchkin Cat, Chinese Lantern | **rebipiu**: Cow (NFR) |
+| 14:41 | **Kisa_Alisa679**: Mahi Mahi (M), Blue Jay (N), Purple & Green Beads | **yudaswoiew**: Ride-A-Pet Potion |
+| 14:41 | **Tyeis_XX**: Burger Boots, Dilophosaurus | **Someone2483852**: Ride-A-Pet Potion |
+| 14:41 | **Someone2483852**: Ride-A-Pet Potion | **BravePanda4432**: Crystal Egg ×18 |
+| 14:41 | **86love_angel12**: Ride-A-Pet Potion ×2 | **nidakaw123**: Huntsman Robin (M) |
+| 14:41 | **lIIIllIllllIIIIIIII**: Dragonfruit Fox, Dango Penguins, Ezo Flying Squirrel ×4 | **HamFam1090**: Chocolate Dutch Guinea Pig ×3 |
+| 14:41 | **KsuKsuVzlomali**: Fly-A-Pet Potion ×9 | **Yukitooo123**: Tilcayo |
+| 14:41 | **basyatop12345**: Chihuahua | **M1ekyfxzz**: Maine Coon |
+| 14:41 | **Copyology**: Turtle (FR) | **Fahjiko_543017**: Fairy Bat Dragon (FR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
