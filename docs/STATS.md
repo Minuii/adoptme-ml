@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 10:30 UTC by the scrape workflow._
+_Updated 2026-12-08 10:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 10:30 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 73,669 | 2026-12-08T10:30 |
-| elve | 28 | 129,057 | 2026-12-08T10:30 |
+| amvgg | 28 | 73,995 | 2026-12-08T10:40 |
+| elve | 28 | 129,840 | 2026-12-08T10:40 |
 
-## AMVGG completed trades: 130,849 total
+## AMVGG completed trades: 130,888 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,753 |
+| 2026-12-08 | 1,792 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 10:30 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:25 | **FIRSTMYTHICBEE_0**: Angus Cow (M), Ribbon Seal (M), River Otter (M), Mahi Mahi (MR), Nutcracker Squirrel (NFR), Princess Mare (M), Flying Fish (MR), Milk Choccybunny (M), Griffin (R), Purrowl (N), Alicorn (N), Dragonfly (N) | **kristina1234tina**: Kitty Bat (M) |
-| 10:25 | **remaininsoul**: Retired Egg ×4 | **Mimajjhu**: Ezo Flying Squirrel |
-| 10:25 | **wwxhss**: Fly-A-Pet Potion ×17 | **lkmsdfw**: Peppermint Penguin (FR) |
-| 10:25 | **wuwsweet**: Back Taco, Glamicorn Purse Pet, Llamalush Purse Pet | **Twiks095**: Ride-A-Pet Potion |
-| 10:25 | **DeyzziXD**: Ezo Flying Squirrel ×13 | **Kahmitt**: Ride-A-Pet Potion |
-| 10:25 | **fr_alex8**: Ezo Flying Squirrel ×10 | **djwestie**: Ride-A-Pet Potion |
-| 10:25 | **leesoyul11111111**: Ride-A-Pet Potion | **minyard_monster**: Moonbeam Butterfly |
-| 10:25 | **itsnotv343**: Polar Bear (MFR) | **Nayra2011crak**: Chocolate Dutch Guinea Pig (MFR), Chocolate Chow-Chow (MFR), Toaster Hat |
-| 10:25 | **Vitamirka**: Kiwi Kiwi ×3 | **bebra_nastya666**: Ride-A-Pet Potion |
-| 10:25 | **Pastel_Loom**: Great Pyrenees (MFR), Kangaroo (NFR) | **Kxxr9**: Strawberry Hatchlings (NFR) |
-| 10:25 | **sombraninja809**: Fly-A-Pet Potion | **svetap112233**: Ezo Flying Squirrel (N) ×4 |
-| 10:25 | **roblox_user_1554000708**: Strawberry Stroller, Duck Floatie | **l0lek_meow**: Ride-A-Pet Potion |
-| 10:25 | **Waq1uxx**: Bunny Swirl (MFR) | **daanz2**: Glormy Leo (FR), Snowball Pet (NFR), Fly-A-Pet Potion |
-| 10:25 | **Mimajjhu**: Camel ×9 | **ZEBRA_TOP654**: Retired Egg ×4 |
-| 10:25 | **MorYta87**: Cabbit (FR), Harp Seal | **TrvstedEmX**: Undead Jousting Horse (FR) |
+| 10:40 | **AlphaTaToxicv1047**: Ride-A-Pet Potion ×6 | **folkhappy1ove**: Matcha Cat |
+| 10:40 | **mira112709**: Winter Doe ×5 | **ugl4st3phan**: Musk Ox |
+| 10:40 | **l0tso0**: Jellyfish (MFR), Pelican (R), Banana Hat | **sashalox13345**: Parrot (FR) |
+| 10:40 | **flower_1851**: Crocodile (R), Lion (FR), Arctic Fox, Fly-A-Pet Potion, Ride-A-Pet Potion | **Youdi_off**: Goose (FR) |
+| 10:40 | **U_sulla**: Cow (R), Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **ksenia_unicorn67**: Strawberry Hatchlings ×3 |
+| 10:40 | **forgottenbyhim**: Ride-A-Pet Potion ×4 | **Zokar359**: Unicorn (NR) |
+| 10:40 | **Koto2920**: Tilcayo | **HoopedGrade9285**: Strawberry Hatchlings (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 10:40 | **Roonnioo**: Winter Doe (M) | **11kiradog**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 10:40 | **getsdar**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **linksss12401**: Rose Dragon (R) |
+| 10:40 | **PH_HYPER**: Admin Vision Cap | **lakaishaisthebest**: Fly-A-Pet Potion |
+| 10:40 | **Yumi_Rose8**: Pet Handler Pro Certificate | **clearlythorn**: Bauble Buddies (N) |
+| 10:40 | **11Bysinka11**: Lion Cub, Moon Rabbit, Burger Bear, Bunny Swirl, Brown Springer Spaniel, Ride-A-Pet Potion, Spring Bunny Hood, Bready Necklace | **nuggets0162**: Happy Clam (NR) |
+| 10:40 | **bigstar19902**: Ezo Flying Squirrel ×9 | **EVEEPUPPY0**: Ride-A-Pet Potion |
+| 10:40 | **tysuayzh**: Highland Cow (N) | **getsdar**: Ride-A-Pet Potion |
+| 10:40 | **kxcllvs**: Crow (FR), Pig (FR), Goth Shoes | **adoptmeholderboang**: Parrot (FR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
