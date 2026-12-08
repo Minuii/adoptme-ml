@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 04:25 UTC by the scrape workflow._
+_Updated 2026-12-08 04:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 04:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 61,293 | 2026-12-08T04:25 |
-| elve | 28 | 108,342 | 2026-12-08T04:25 |
+| amvgg | 28 | 61,473 | 2026-12-08T04:30 |
+| elve | 28 | 108,371 | 2026-12-08T04:30 |
 
-## AMVGG completed trades: 129,916 total
+## AMVGG completed trades: 129,934 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 820 |
+| 2026-12-08 | 838 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 04:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:25 | **Mhtrading**: African Wild Dog (FR) | **JAJAJAN9199**: Siamese Cat (MFR) |
-| 04:25 | **xXDestroyerCatXx**: Nessie (MFR) ×2 | **4evxer**: Crow (FR) |
-| 04:25 | **pixela_2022**: Burning Bunny | **XoI_LOVEoX**: Paint Sealer ×4 |
-| 04:25 | **adobongtinola1209**: Aussie Egg ×2 | **poly0950**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 |
-| 04:25 | **bunnie_stormiee**: Bunny Swirl (MR) | **Itwillworkouttrust1**: Ezo Flying Squirrel (M), Dango Penguins ×2 |
-| 04:25 | **Detectiveunicornio09**: Owlbear (R) | **rotpargamer**: Ride-A-Pet Potion ×5 |
-| 04:25 | **ILoveCheeseYaey**: African Wild Dog (FR), Alpaca, 2022 Birthday Cake, Candicorn (R), Border Collie (R), Munchkin Cat (R) ×2, Pet Handler Pro Certificate ×2 | **Layla999_gamer**: Cryptid (NFR) |
-| 04:25 | **Yourgrandadpullsfr**: Pancake Stack, Half Egg Stroller | **ponchik_3721**: Goth Shoes |
-| 04:25 | **SonicBjjx**: Strawberry Hatchlings | **Dima_98909**: Dango Penguins ×9 |
-| 04:25 | **DanielgamerXD125**: Kangaroo (NFR) | **jebiilerium**: Kangaroo (FR) ×2 |
-| 04:25 | **Lda280**: Turtle, Brown Bear (NFR) | **pearlyskiies**: Goose (FR) |
-| 04:25 | **MatchaL0veer**: Hamster (MR), Goat (R), Pupcicle | **kindrgrten0_o**: Tiny Wings |
-| 04:25 | **palimben203**: Cerberus (FR) | **Sirswagalishsus**: Fly-A-Pet Potion |
-| 04:25 | **amvggtradesxniz**: Fallow Deer (MFR), Dango Penguins | **SR082314**: Sheeeeep (MFR) |
-| 04:20 | **Computerdude127**: Ride-A-Pet Potion ×10 | **LalayS2z**: Shark Puppy |
+| 04:30 | **KAGURACHAN1234**: Ride-A-Pet Potion, Dinner Discourse Cat Sticker | **crzx_lrx**: Jeff's Nametag |
+| 04:30 | **Urfavorite1225**: Jester Dragon (R), Goldhorn (NFR) | **cinnamonndoll**: Arctic Fox (FR) |
+| 04:30 | **Dinonugget23099**: Cow (FR) | **CUTE_120617**: Haetyphoon ×5 |
+| 04:30 | **asIIIMfzLUE**: Blue Dog (MFR), Pink Cat (MFR), Strawberry Hatchlings (NFR), Goldhorn (MFR) | **lina200r**: Strawberry Hatchlings (MFR) |
+| 04:30 | **lina200r**: African Wild Dog (FR), Hedgehog (R), Giant Cheetah Mount | **WeArentLiving**: Strawberry Hatchlings (MFR) |
+| 04:30 | **ELVEAMVGGTRADER890**: Cryptid (FR), Unicorn Horn, 2022 Birthday Confetti Cannon, 2022 Birthday Party Horn, Evil Unicorn (FR) | **unstableloves**: Fairy Bat Dragon (NFR), Turtle (NFR), Lion (NFR), Pig (NFR), Fairy Bat Dragon (FR), Fairy Bat Dragon (R), Kangaroo (FR) ×2 |
+| 04:30 | **AvokadoJFKfanat**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×9 | **piripitiflautica2309**: Turtle (FR) |
+| 04:30 | **Luluheidisugurray**: Rainbow Dragon (NR), Ride-A-Pet Potion | **startadm0**: Crocodile |
+| 04:30 | **bcbytoy**: Parrot (FR) | **robloxnaomi3**: Balloon Unicorn (FR) |
+| 04:30 | **bonak631**: Ezo Flying Squirrel ×18 | **dolliekittera**: Fly-A-Pet Potion |
+| 04:30 | **m1xa_0**: Mini Pig (NR), Ride-A-Pet Potion ×5, Haetyphoon | **katcat_gamer**: Peppermint Penguin (NFR) |
+| 04:30 | **Gonzpro5858**: Ride-A-Pet Potion | **hunter_56010**: Ezo Flying Squirrel ×17 |
+| 04:30 | **LuxuryxDxrk**: Haetae (FR), Sugar Glider (NR), Mermicorn (NFR), Cow (R), Strawberry Penguin (NFR), Copycat (NFR), Unicorn Horn, Candicorn (FR), Shark Puppy (FR) | **North_weastt**: Jekyll Hydra (MFR) |
+| 04:30 | **azxpredxtorn**: Strawberry Hatchlings ×2 | **mikzenn1**: Strawberry Penguin ×2, Giant Anteater ×2 |
+| 04:30 | **sleezyzzx**: Ride-A-Pet Potion ×14, Pet Handler Pro Certificate ×3 | **Lola242532**: Kangaroo (FR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
