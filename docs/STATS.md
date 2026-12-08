@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 09:56 UTC by the scrape workflow._
+_Updated 2026-12-08 10:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 09:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 72,602 | 2026-12-08T09:55 |
-| elve | 28 | 127,332 | 2026-12-08T09:55 |
+| amvgg | 28 | 72,750 | 2026-12-08T10:00 |
+| elve | 28 | 127,398 | 2026-12-08T10:01 |
 
-## AMVGG completed trades: 130,749 total
+## AMVGG completed trades: 130,766 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,653 |
+| 2026-12-08 | 1,670 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 09:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:55 | **Gu_chek**: Alpaca (N), 2022 Birthday Cake, Tiny Wings, Fly-A-Pet Potion, Happy Duckling | **ljwempire777**: Siamese Cat (MFR) |
-| 09:55 | **lockefoo**: Strawberry Hatchlings ×2 | **addmymainaccountokay**: Turtle (FR) |
-| 09:55 | **crucifhy**: Christmas Pudding Pup (NFR), Dragonfruit Fox | **Chuyaria3**: Copycat (NFR) |
-| 09:55 | **Lili131808**: Ride-A-Pet Potion ×10 | **Sirswagalishsus**: Fly-A-Pet Potion ×5 |
-| 09:55 | **st4rrysushi**: Toy Monkey, Panda, Fanghorn Tortoise, Pink Betta Fish | **AngChild**: Ride-A-Pet Potion ×2 |
-| 09:55 | **wonheexiie**: Flying Fairy, Dragon, Royal Fairytale Egg ×2 | **v3esoul**: Crystal Egg ×11 |
-| 09:55 | **Amvggacc0**: Fly-A-Pet Potion | **Markadrianblox**: Ride-A-Pet Potion ×2 |
-| 09:55 | **rerey431**: Dango Penguins ×2, Beaver (N), Poodle (N), Galapagos Sea Lion (N) | **MISCHANYA1890**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 09:55 | **DrendyRobLox**: Stray Cat Dragon ×8 | **karakyla20**: Ride-A-Pet Potion |
-| 09:55 | **inhinakn**: 2026 Birthday Butterfly (M) | **bunnyfrog2012**: Ride-A-Pet Potion |
-| 09:55 | **icupcakecandy1001**: Alley Cat | **folkhappy1ove**: Llama (FR) |
-| 09:55 | **hello392919**: Ezo Flying Squirrel ×12 | **Menininha_gamer123**: Ride-A-Pet Potion |
-| 09:55 | **llowkeymarii**: Nutcracker Squirrel (N) | **Anime4ever50**: Ride-A-Pet Potion |
-| 09:55 | **5689kgf02**: Crocodile (FR), Shark Puppy, Ride-A-Pet Potion | **Polinaket0909**: Kangaroo (R), Lava Wolf (NR) |
-| 09:55 | **usuaria_1008291928**: Rainbow Trout (N), Stygian Owl (M), Purrowl (N), Gorilla, Karate Gorilla (R) | **MakiraLive**: Fly-A-Pet Potion |
+| 10:00 | **FruitcakeSEALS**: Chocolate Dutch Guinea Pig (MFR), Chocolate Chow-Chow (MFR), Happy Duckling (MFR), Cherry-On-Top, Toaster Hat, Spring Bunny Nose, Strawberry Hat, 2022 Birthday 5 Badge | **Nayra2011crak**: Honey Badger (MFR) |
+| 10:00 | **QMekaa354**: Arctic Dusk Dragon (R) | **RayyD3nn**: Fly-A-Pet Potion ×2 |
+| 10:00 | **l4vcina**: Fairytale Egg ×9 | **kid1ssi**: Paint Sealer |
+| 10:00 | **abscbngma123456**: Ezo Flying Squirrel ×18 | **gggpppgggppp1**: Ride-A-Pet Potion |
+| 10:00 | **adoptmel781**: Pain au Chat ×6 | **Galaxy_Princess8908**: Ride-A-Pet Potion |
+| 10:00 | **robloxer_3614**: Irish Water Spaniel (R) | **blu3berr1z_areBlu3**: Candy Hare (N) |
+| 10:00 | **Aliya_nothere**: S'mores Raccoon (MFR) | **Niruch_Bearly**: Sakura Spirit (NFR) |
+| 10:00 | **Lili131808**: Chihuahua (N), Wolf | **Koto2920**: Ride-A-Pet Potion |
+| 10:00 | **akitoyerszx**: Bunny (MR) | **Koto2920**: Ride-A-Pet Potion |
+| 10:00 | **ugor1985**: Sea Turtle, Alicorn, Squid, Ancient Dragon | **josselynix**: Ride-A-Pet Potion |
+| 10:00 | **sk1ttels4**: Strawberry Shortcake Bat Dragon (FR) | **HBT_5o5n6bcsjk**: Fairy Bat Dragon (FR), Pig (NFR) |
+| 10:00 | **Lavender_queen00**: Cryptid (FR), Cabbit (NFR), Strawberry Hatchlings ×2 | **terrylonsoyjerry**: Royal Mistletroll (MFR) |
+| 10:00 | **kaayyla000**: Peppermint Penguin (FR), Hare, Dragonfruit Fox | **chhcciijjjkk**: Munchkin Cat (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 10:00 | **louy_tm1**: Blossom Snake (NR) | **Tris_someone**: Fly-A-Pet Potion |
+| 10:00 | **prithvirocksforever**: Kangaroo (R), Ride-A-Pet Potion ×3 | **fenekitfixismymain**: Toaster Hat ×2 |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
