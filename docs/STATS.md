@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 09:46 UTC by the scrape workflow._
+_Updated 2026-12-08 09:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 09:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 72,291 | 2026-12-08T09:45 |
-| elve | 28 | 126,558 | 2026-12-08T09:46 |
+| amvgg | 28 | 72,602 | 2026-12-08T09:55 |
+| elve | 28 | 127,332 | 2026-12-08T09:55 |
 
-## AMVGG completed trades: 130,697 total
+## AMVGG completed trades: 130,749 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,601 |
+| 2026-12-08 | 1,653 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 09:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:40 | **CloudAMs**: Ezo Flying Squirrel ×18 | **yagami_light171**: Ride-A-Pet Potion |
-| 09:40 | **bxtterflii_lxvez**: Ocelot (M) | **zee55510**: 2026 Birthday Butterfly (M) |
-| 09:40 | **hunter_56010**: Ezo Flying Squirrel ×13, Catte, Squid | **opkvbdw**: Ride-A-Pet Potion |
-| 09:40 | **itsbeaspeciale**: Dango Penguins (M) | **crystalwitchhealer**: Unicorn Horn, Pet Handler Pro Certificate, Red Dutch Guinea Pig, Chocolate Dutch Guinea Pig |
-| 09:40 | **Ch3ryl2021**: Ride-A-Pet Potion | **XxxDonut_queenxxX100**: Respectful Mustache |
-| 09:40 | **Light_Moon8461**: Munchkin Cat (N), Mermicorn, Copycat (N), Frost Unicorn, Strawberry Tortle (FR), Candy Hare (NR), Moonbeam Butterfly (N), Shrew, Arctic Hare (M), Cherub Chipmunk (M) | **lockefoo**: Chocolate Chip Bat Dragon (NFR) |
-| 09:40 | **tutpickk**: Dango Penguins ×9 | **laylaangel1309**: Strawberry Hatchlings |
-| 09:40 | **llowkeymarii**: Pupcake (N) | **Yumi_Rose8**: Fly-A-Pet Potion |
-| 09:40 | **4l3x3nd3r**: Cerberus (MFR), Octopus (MFR), Fly-A-Pet Potion ×4 | **100PercentWinRateHax**: Strawberry Hatchlings (NFR) |
-| 09:40 | **cya_adoptmechallange**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×3 | **wwxhss**: Frost Fury (NFR) |
-| 09:40 | **ihategate123**: Munchkin Cat (R) | **MixyyPlays**: Ezo Flying Squirrel (M) |
-| 09:30 | **roblox_lemon02OU**: Ride-A-Pet Potion ×2 | **linksss12401**: Ezo Flying Squirrel ×16 |
-| 09:30 | **flower_1851**: Brown Springer Spaniel (FR) | **JuniorGok**: Fly-A-Pet Potion |
-| 09:30 | **Xxsunflower_watherxX**: Spinosaurus (NFR) | **Tris_someone**: Fly-A-Pet Potion ×3 |
-| 09:30 | **tutpickk**: Dango Penguins ×9 | **igaao**: Strawberry Hatchlings |
+| 09:55 | **Gu_chek**: Alpaca (N), 2022 Birthday Cake, Tiny Wings, Fly-A-Pet Potion, Happy Duckling | **ljwempire777**: Siamese Cat (MFR) |
+| 09:55 | **lockefoo**: Strawberry Hatchlings ×2 | **addmymainaccountokay**: Turtle (FR) |
+| 09:55 | **crucifhy**: Christmas Pudding Pup (NFR), Dragonfruit Fox | **Chuyaria3**: Copycat (NFR) |
+| 09:55 | **Lili131808**: Ride-A-Pet Potion ×10 | **Sirswagalishsus**: Fly-A-Pet Potion ×5 |
+| 09:55 | **st4rrysushi**: Toy Monkey, Panda, Fanghorn Tortoise, Pink Betta Fish | **AngChild**: Ride-A-Pet Potion ×2 |
+| 09:55 | **wonheexiie**: Flying Fairy, Dragon, Royal Fairytale Egg ×2 | **v3esoul**: Crystal Egg ×11 |
+| 09:55 | **Amvggacc0**: Fly-A-Pet Potion | **Markadrianblox**: Ride-A-Pet Potion ×2 |
+| 09:55 | **rerey431**: Dango Penguins ×2, Beaver (N), Poodle (N), Galapagos Sea Lion (N) | **MISCHANYA1890**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 09:55 | **DrendyRobLox**: Stray Cat Dragon ×8 | **karakyla20**: Ride-A-Pet Potion |
+| 09:55 | **inhinakn**: 2026 Birthday Butterfly (M) | **bunnyfrog2012**: Ride-A-Pet Potion |
+| 09:55 | **icupcakecandy1001**: Alley Cat | **folkhappy1ove**: Llama (FR) |
+| 09:55 | **hello392919**: Ezo Flying Squirrel ×12 | **Menininha_gamer123**: Ride-A-Pet Potion |
+| 09:55 | **llowkeymarii**: Nutcracker Squirrel (N) | **Anime4ever50**: Ride-A-Pet Potion |
+| 09:55 | **5689kgf02**: Crocodile (FR), Shark Puppy, Ride-A-Pet Potion | **Polinaket0909**: Kangaroo (R), Lava Wolf (NR) |
+| 09:55 | **usuaria_1008291928**: Rainbow Trout (N), Stygian Owl (M), Purrowl (N), Gorilla, Karate Gorilla (R) | **MakiraLive**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
