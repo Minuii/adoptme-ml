@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 16:31 UTC by the scrape workflow._
+_Updated 2026-12-08 16:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 16:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 86,072 | 2026-12-08T16:30 |
-| elve | 28 | 151,547 | 2026-12-08T16:30 |
+| amvgg | 28 | 86,438 | 2026-12-08T16:40 |
+| elve | 28 | 152,467 | 2026-12-08T16:40 |
 
-## AMVGG completed trades: 132,274 total
+## AMVGG completed trades: 132,323 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 3,178 |
+| 2026-12-08 | 3,227 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 16:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:30 | **Robloksersha666piska**: Halloween Slime Mega Neon Paint, Hooray Pink Mega Neon Paint, Blue Boohoo Mega Neon Paint | **Adrirblxx**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 16:30 | **qwzyen**: Munchkin Cat (R), Lion Cub, Chocolate Dutch Guinea Pig ×2, Ride-A-Pet Potion | **iamfoxy2008**: Unicorn Horn |
-| 16:30 | **H08ni**: Strawberry Hatchlings (R) | **Nick_on1Ipad**: Shiba Inu (M), Black Moon Bear (M), Shetland Pony Dark Brown (M), Hermit Crab (M), Patchy Bear (M), Blue Butterfly (M), Frankenfeline (M), Show Pony (M), Dimorphodon (NFR) |
-| 16:30 | **TrvstedEmX**: Chihuahua ×10 | **strwberian**: Fly-A-Pet Potion |
-| 16:30 | **Yumi_Rose8**: Pet Handler Pro Certificate ×2 | **Crying_ShadowDragon**: Lava Dragon (FR) |
-| 16:30 | **dollsspell2**: Zombie Chick (M) | **recoverafterawhile**: Ride-A-Pet Potion ×3 |
-| 16:30 | **GENIFFGAMER**: Alpaca (R) | **12anastasiya2008**: Strawberry Hatchlings (FR) ×2 |
-| 16:30 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12 | **Wwwaaa_681**: Ride-A-Pet Potion |
-| 16:30 | **Zage_16**: Black Panther (N) | **XxITzAli_xX**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 16:30 | **Tusk_xxd**: 2022 Birthday Cupcake Shoes, Dango Penguins | **Adim255**: Sushi Penguin (MFR) |
-| 16:30 | **Veronika_17371**: Cow | **Katarinamartino**: Turtle (FR), Christmas Pudding Pup, Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 16:30 | **wtvalex1991**: Owl (NFR), Dalmatian (FR), Tiny Wings | **Sashley_fox168**: Giant Panda (NR) |
-| 16:30 | **InxversedTimeiix**: Fairytale Egg ×6 | **Kop_akdza**: Ezo Flying Squirrel |
-| 16:30 | **Leaf_Pawzzz**: Unicorn Horn, Pet Handler Pro Certificate, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **L_person21**: Dango Penguins (M) |
-| 16:30 | **BuenosDias1111**: Chocolate Chip Bat Dragon (MFR), Kangaroo (R), Ride-A-Pet Potion ×2 | **StevenIguana38**: Strawberry Shortcake Bat Dragon (MFR), Peppermint Penguin (R), Cow (R) |
+| 16:40 | **Shadow177755**: Strawberry Hatchlings | **wssind**: Jester Dragon ×3 |
+| 16:40 | **MohamedAfj1**: Jester Dragon (MFR), Albino Monkey (FR), Kid Goat (MFR) | **belligoalbellingham1**: Kangaroo (MFR) |
+| 16:40 | **Skott165**: Gemstone Egg, Glormy Crab | **elliotjeje1**: Classic Trade Stand |
+| 16:40 | **cosxihY**: Mermicorn | **gtaumalesgrind**: Dango Penguins ×18 |
+| 16:40 | **namerb11**: Undead Jousting Horse (NFR) | **Scfterqx**: Cryptid (FR), Fly-A-Pet Potion ×2 |
+| 16:40 | **Angelicvanillaf_wns**: Haetyphoon ×4, Brown Springer Spaniel | **Justforamvgg_0**: Haetyphoon (N) |
+| 16:40 | **karakyla20**: Three Blind Mice | **Luha900**: Diamond Mahi Mahi |
+| 16:40 | **so_imJoys**: Siamese Cat (NR) | **bunnszi**: Alpaca (R), Kangaroo (FR) |
+| 16:40 | **Kaiisxe**: Crystal Egg ×18 | **dollsspell2**: Ride-A-Pet Potion |
+| 16:40 | **Naastya67820**: Ezo Flying Squirrel (N) | **x_tikixc**: Retired Egg ×15 |
+| 16:40 | **L_person21**: Pig (NFR), Polar Bear | **Svezaa_bulka**: Mule (MR) |
+| 16:40 | **Naru60027**: Kangaroo (FR), Strawberry Penguin (F) | **TheLegendaryCode**: Strawberry Hatchlings ×2 |
+| 16:40 | **altmityanitsa**: Goose (FR) | **Jimmytron15**: German Shepherd (MFR), Fly-A-Pet Potion ×2, Strawberry Hatchlings |
+| 16:40 | **horsefan66666**: Balloon Unicorn | **lover_nastya00**: Cryptid (FR), Chocolate Chip Bat Dragon (FR), Dragonfruit Fox |
+| 16:40 | **shodidodi**: Burger Bun Hat, Hovertible, Thunderfisher ×3 | **LOL_140152**: Admin Abuse Egg ×15 |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
