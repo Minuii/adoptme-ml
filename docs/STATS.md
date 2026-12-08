@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 08:11 UTC by the scrape workflow._
+_Updated 2026-12-08 08:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 08:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 69,208 | 2026-12-08T08:11 |
-| elve | 28 | 121,642 | 2026-12-08T08:10 |
+| amvgg | 28 | 69,386 | 2026-12-08T08:15 |
+| elve | 28 | 121,710 | 2026-12-08T08:16 |
 
-## AMVGG completed trades: 130,488 total
+## AMVGG completed trades: 130,490 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,392 |
+| 2026-12-08 | 1,394 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,6 +39,8 @@ _Updated 2026-12-08 08:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:15 | **defn0t_aris**: Werewolf (R), Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 | **Poor_Kermit95**: Copycat (NR) |
+| 08:15 | **TheKindAndOnly**: Dragonfruit Fox (M) ×2 | **venuslvx**: Fairy Bat Dragon (NFR) |
 | 08:11 | **gyov_2008**: Ezo Flying Squirrel ×15 | **Mr_iziponik**: Ride-A-Pet Potion |
 | 08:11 | **elcob65**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **DANGER_ZONE998**: Strawberry Hatchlings |
 | 08:11 | **P50**: Crystal Egg ×16 | **bobamilkshake**: Tuxedo Cat |
@@ -52,8 +54,6 @@ _Updated 2026-12-08 08:11 UTC by the scrape workflow._
 | 08:11 | **SuzanaX0**: Dango Penguins | **sovtlyx**: Gemstone Egg ×3 |
 | 08:11 | **happyfluffy510**: Harp Seal (NR), Feesh (MFR) | **sovtlyx**: Rain Cloud Hat |
 | 08:11 | **AlinaAW16**: Arctic Fox (R) | **biancccaagimenez**: Pupcake (MR) |
-| 08:11 | **puchainela77**: Werewolf (FR), Rainbow Dragon (NFR) | **escupirv**: Cherry-On-Top |
-| 08:11 | **aleguz12130**: Paint Sealer ×7 | **willow_angel1k**: Tuxedo Cat |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
