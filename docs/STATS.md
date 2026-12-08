@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 04:01 UTC by the scrape workflow._
+_Updated 2026-12-08 04:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 04:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 60,429 | 2026-12-08T04:00 |
-| elve | 28 | 106,687 | 2026-12-08T04:01 |
+| amvgg | 28 | 60,792 | 2026-12-08T04:10 |
+| elve | 28 | 107,437 | 2026-12-08T04:10 |
 
-## AMVGG completed trades: 129,830 total
+## AMVGG completed trades: 129,867 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 734 |
+| 2026-12-08 | 771 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 04:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:55 | **flex0mp**: Grim Dragon (R) | **hkjdgkvjvjcgs**: Ride-A-Pet Potion ×18 |
-| 03:55 | **synvlle**: Bunny Swirl (N), Red Dutch Guinea Pig, Spring Bunny Hood, Pancake Stack, Strawberry Hat | **AN4AAA4A4**: Strawberry Hatchlings |
-| 03:55 | **clearlythorn**: Haetyphoon, Chihuahua, Ladybug | **columbariums**: Velocirooster |
-| 03:55 | **abdoosaad**: Fly-A-Pet Potion ×2 | **lilladybug430**: Cute-A-Cabra (MR) |
-| 03:55 | **pacetes41**: Jellyfish, Christmas Pudding Pup (NR) | **Suppel_0**: Matcha Cat (NFR) |
-| 03:55 | **abscbngma123456**: Ezo Flying Squirrel ×18 | **clearlythorn**: Ride-A-Pet Potion |
-| 03:55 | **Xx_WRAITHINFERNOSONI**: Turtle (R) | **camiilita_7w7**: Siamese Cat (FR) |
-| 03:55 | **faeriiful**: Snowball Pug (MR), Pupcake ×2 | **KaiSevyn**: Ezo Flying Squirrel (MFR) |
-| 03:55 | **archie_290**: Respectful Mustache, Chocolate Dutch Guinea Pig (MR), Ride-A-Pet Potion | **xlexymariexx**: Peppermint Penguin (R) |
-| 03:55 | **SwiLilEmmaArmyGaming**: Rubber Ducky ×4, Milk Choccybunny ×4 | **MINICHIPS2345**: Angus Calf |
-| 03:55 | **iuytghjbnm**: Dalmatian | **habi_20062**: Strawberry Hatchlings ×4 |
-| 03:55 | **Waiti1ng**: Phantom Dragon (MFR), Unicorn Horn, Tiny Wings, Haetyphoon ×4 | **awesotter**: Goat (MFR) |
-| 03:55 | **jxzhsxhp**: Fly-A-Pet Potion | **Cookie_Monster95322**: Mochi Meow (M) |
-| 03:55 | **blue_skykurt**: Ezo Flying Squirrel ×18 | **krixstxine**: Ride-A-Pet Potion |
-| 03:55 | **Lunaclan116**: Goose (FR) | **itspartytime097**: Goose |
+| 04:10 | **Yourgrandadpullsfr**: Haetae (FR), Dragonfruit Fox (MFR), Zombie Wolf (MR) | **earth2starnyy**: Winged Tiger (MFR) |
+| 04:06 | **abdoosaad**: Candicorn (FR) | **camiilita_7w7**: Arctic Dusk Dragon (FR), Gargoyle (FR), Bunny Swirl (R), S'mores Raccoon, German Shepherd, Dragonfruit Fox (R), Bat (MFR), Jousting Horse (R) |
+| 04:06 | **Megalodon_026**: Candicorn | **cutepandafluffye**: Lava Dragon (NFR), Pet Handler Pro Certificate |
+| 04:06 | **11Anime_Love1**: Shark Puppy (R) ×2 | **snyyyp**: Copycat (NFR) |
+| 04:06 | **icecreamsetmeli**: Parrot (NFR), Giant Panda, African Wild Dog (R), Dalmatian (FR), Pig (FR), Chocolate Chip Bat Dragon (R), Sugar Glider, Caterpillar (FR), Siamese Cat (N), Mini Pig (R) | **teofiloxxl**: Giraffe (NFR) |
+| 04:06 | **Defo_qi**: Bat Dragon (FR), Frost Dragon (FR), Owl (FR) | **21kStock**: Frost Dragon (MFR) |
+| 04:06 | **tutpickk**: Dango Penguins ×9 | **zwmpire**: Strawberry Hatchlings |
+| 04:06 | **Lixxxvy**: Lion Cub (NFR) | **luis_juega5**: Fly-A-Pet Potion ×14 |
+| 04:06 | **LuvDolletteYt**: Dango Penguins (R), Dango Penguins ×17 | **Higidoneee**: Shark Puppy (N) |
+| 04:06 | **TMDung20**: Ride-A-Pet Potion | **krixstxine**: Chocolate Dutch Guinea Pig |
+| 04:06 | **MrToy40**: Bat Dragon (R) | **kaylamicmi**: Frost Dragon (FR) ×3 |
+| 04:06 | **atracttion**: Candicorn (NFR) ×2, Strawberry Hatchlings (NR), Peppermint Penguin (FR), Cow, Turtle (FR) ×2, Kangaroo (FR) | **Zolombo7**: Frost Dragon (FR) |
+| 04:06 | **exlopal**: Rain Cloud Hat, Tiny Wings | **d_1strik**: Siamese Cat |
+| 04:06 | **cutieiscute1357**: Cryptid (FR), Kangaroo (FR), Kangaroo (R) | **arialovegodrule**: African Wild Dog (FR) |
+| 04:06 | **zachzifish**: Balloon Unicorn (NFR) | **ILikePenguins94**: Cryptid (FR), Cryptid (R), Cryptid, African Wild Dog, Groundhog (MFR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
