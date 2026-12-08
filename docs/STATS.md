@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 13:25 UTC by the scrape workflow._
+_Updated 2026-12-08 13:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 13:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 79,400 | 2026-12-08T13:25 |
-| elve | 28 | 140,007 | 2026-12-08T13:25 |
+| amvgg | 28 | 79,576 | 2026-12-08T13:30 |
+| elve | 28 | 140,041 | 2026-12-08T13:30 |
 
-## AMVGG completed trades: 131,500 total
+## AMVGG completed trades: 131,506 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 2,404 |
+| 2026-12-08 | 2,410 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,6 +39,12 @@ _Updated 2026-12-08 13:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:30 | **sufferingtogether**: Icey Aura | **yudaswoiew**: Ezo Flying Squirrel ×8 |
+| 13:30 | **HangManHannah98**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **rastafarismo10**: Chinese Lantern |
+| 13:30 | **honeydew_pancakes101**: Retired Egg ×6 | **BlockJvBuilderKvRock**: Teddy Bear Friend ×3 |
+| 13:30 | **0nlyMeBri**: Ride-A-Pet Potion ×3, Chick Backpack, Chick Hat, Summer Walrus Sunhat, Easter Egg Friends | **alyaeryna**: Spring Bunny Hood |
+| 13:30 | **7ha0x**: Turtle (FR) | **akeks_74**: Strawberry Hatchlings ×2 |
+| 13:30 | **Iwish_440**: Urchin (M) | **Kitty_meowed4**: Cow Calf (N) |
 | 13:25 | **8qgdiw9**: Three Blind Mice ×11 | **xilawn2023**: Ride-A-Pet Potion |
 | 13:25 | **qwe11223393**: Giant Panda (FR), Arctic Fox (R) | **you35o**: African Wild Dog (FR) |
 | 13:25 | **bigstar19902**: Ezo Flying Squirrel ×18 | **nere3can18**: Ride-A-Pet Potion |
@@ -48,12 +54,6 @@ _Updated 2026-12-08 13:25 UTC by the scrape workflow._
 | 13:25 | **oren20050**: Golden Lettuce ×11, Corgi (M) | **ghostlynautilus**: Fly-A-Pet Potion ×15 |
 | 13:25 | **Jakey_Makeyy**: Kangaroo (FR) ×2 | **Youdi_off**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 13:25 | **Bismuth234**: Cryptid (NFR), Border Collie | **ayanyyka**: Frost Dragon (FR) |
-| 13:25 | **iamnotafan12345**: Haetyphoon, Ice Moth Dragon (R) | **Yumi_Rose8**: Ride-A-Pet Potion, Pet Handler Pro Certificate |
-| 13:25 | **fluffyunicorns_932**: Candicorn (FR), Moon Rabbit (M), Shiver Wolf (MR) | **c00kie_l0l1**: Wood Pigeon (MFR) |
-| 13:25 | **MaxiMi_s**: Ms. Muffet (MR), Golden Dragon (NR) | **so_funnylike**: Hooray (N), Ezo Flying Squirrel |
-| 13:25 | **cutesyyxharleyss**: Puffer Fish | **Scphiaaxbxdcr**: Ezo Flying Squirrel ×9 |
-| 13:25 | **cutetel350**: Ezo Flying Squirrel (N) ×5 | **m4ssacr3d**: Fly-A-Pet Potion |
-| 13:25 | **v77lz**: Pancake Stack, Hooray | **cookie228432**: Fly-A-Pet Potion, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
