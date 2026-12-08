@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 14:16 UTC by the scrape workflow._
+_Updated 2026-12-08 14:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 14:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 81,129 | 2026-12-08T14:15 |
-| elve | 28 | 142,920 | 2026-12-08T14:16 |
+| amvgg | 28 | 81,493 | 2026-12-08T14:25 |
+| elve | 28 | 143,839 | 2026-12-08T14:25 |
 
-## AMVGG completed trades: 131,695 total
+## AMVGG completed trades: 131,699 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 2,599 |
+| 2026-12-08 | 2,603 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,6 +39,10 @@ _Updated 2026-12-08 14:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 14:21 | **lemur_live**: Three Blind Mice (NR) | **Paifrennnn**: Ride-A-Pet Potion |
+| 14:21 | **obv1kylxx**: Dango Penguins ×16, Eggnog Hare (M) | **sobsbnni**: Dango Penguins (MFR) |
+| 14:21 | **margounicorn585**: Ice Golem (FR) | **followmyfollowing0**: Ride-A-Pet Potion ×2 |
+| 14:21 | **Ducko_heh**: Thunderfisher (M), Thunderfisher (N), Admin Abuse Egg ×3, Admin Abuse Box ×3 | **kltynsmm**: Dango Penguins |
 | 14:15 | **jeonmarlay97**: Ride-A-Pet Potion | **sorrowpage**: Dire Stag |
 | 14:15 | **Damon_Crowly**: French Bulldog (M), Goth Shoes, White Chef Hat | **cami_97625**: Unicorn Horn |
 | 14:15 | **tutia142582**: Butter Knife, Invisible Wings | **Qwertyni07**: Cuddly Candle, Scarecrow Crow, Purrowl (N), Little Lamb (N), Golden Unicorn, Stray Cat Dragon, Scarecrow Horse, Mrs. Whiskerpips, Capuchin Monkey, Ginger Cat, Thunderfisher, Black-Footed Ferret |
@@ -50,10 +54,6 @@ _Updated 2026-12-08 14:16 UTC by the scrape workflow._
 | 14:15 | **phisho7is**: Gingerbread Mansion, Christmas Pudding House | **sedrasabah**: Ride-A-Pet Potion |
 | 14:15 | **ShadowITA5**: Ride-A-Pet Potion ×3 | **Xcrazy_dackX**: Hooray ×16 |
 | 14:15 | **zxl0106**: Ride-A-Pet Potion ×3 | **ShadowITA5**: Ezo Flying Squirrel (M) |
-| 14:15 | **ShadowITA5**: Lion Cub (MFR), Shrew (MFR), Christmas Pudding Pup (MFR), Snow Monkey (MFR) | **Cinzsins**: Strawberry Hatchlings (MFR) |
-| 14:15 | **Baby87902**: Arctic Fox (NFR), Ride-A-Pet Potion ×4 | **sk1ttels4**: Fairy Bat Dragon (FR) |
-| 14:15 | **Ovel0856**: Sea Angel (MFR) | **Bruhzoeww**: Fly-A-Pet Potion ×3 |
-| 14:15 | **P50**: Crystal Egg ×5 | **Reyeyerafifp**: Evil Basilisk |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
