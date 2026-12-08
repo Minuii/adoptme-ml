@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 14:46 UTC by the scrape workflow._
+_Updated 2026-12-08 14:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 14:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 82,148 | 2026-12-08T14:45 |
-| elve | 28 | 144,852 | 2026-12-08T14:46 |
+| amvgg | 28 | 82,517 | 2026-12-08T14:56 |
+| elve | 28 | 145,672 | 2026-12-08T14:55 |
 
-## AMVGG completed trades: 131,838 total
+## AMVGG completed trades: 131,854 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 2,742 |
+| 2026-12-08 | 2,758 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 14:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:45 | **22veils**: Thorny Devil (MFR), Fly-A-Pet Potion ×2, Chef Hat, Ride-A-Pet Potion ×3 | **kanIIkor**: Robo Dog (MFR) |
-| 14:45 | **amvggacc_tra**: Leopard Shark | **getsdar**: Ride-A-Pet Potion |
-| 14:45 | **Yatziel017**: Strawberry Hatchlings | **jxxj395**: Ride-A-Pet Potion ×6, Fly-A-Pet Potion ×3 |
-| 14:45 | **claru_cla535**: Strawberry Hatchlings, Ride-A-Pet Potion | **Alina_02445**: Border Collie |
-| 14:45 | **kulveqq**: 2022 Birthday Party Hat, Unicorn Horn, 2022 Birthday Party Horn, Toaster Hat, Pink Cat Ear Headphones, Blue Cat Ear Headphones | **Gabriele143love**: Hedgehog (FR) |
-| 14:45 | **L_person21**: Balloon Unicorn (FR), Silverback Gorilla, Fly-A-Pet Potion, Sloth (R) | **varmitrof**: Rainbow Maker, Cryptid (FR) |
-| 14:45 | **Whit3_Man52**: Fly-A-Pet Potion ×7 | **meliodas999q**: Tilcayo |
-| 14:45 | **2J00Ne9**: Indian Flying Fox (MFR), Ride-A-Pet Potion ×4 | **reysabrita**: Cozy Cabin |
-| 14:45 | **Megalodon_026**: Meerkat (FR), Fly-A-Pet Potion | **laxwyxl**: Sakura Spirit (FR) |
-| 14:45 | **spacekitten163**: Ride-A-Pet Potion ×2, Mermicorn (FR), Zombie Wolf (NFR) | **pacetes41**: Goat (NFR) |
-| 14:45 | **divaa_queennn**: Fairy Bat Dragon (NFR) | **FRAD_s**: Strawberry Hatchlings (NFR) |
-| 14:45 | **Legoknight222**: Dalmatian (FR) | **Zlata_031120**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×2 |
-| 14:45 | **XxElmmzxX**: Kangaroo (FR) | **daxalikee2001**: Dragonfruit Fox ×2, Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×4 |
-| 14:45 | **whatevag1rl**: Ezo Flying Squirrel (N), Chocolate Dutch Guinea Pig, Chihuahua, Alien Eyes Hat, Bunny Ear Tiara, Peachick (N) | **divaa_queennn**: Snowball Pug (M) |
-| 14:45 | **AmberEatsChocolate**: Strawberry Shortcake Bat Dragon (FR) | **aries_uuuu1**: Strawberry Hatchlings ×5 |
+| 14:55 | **shortlows**: Subzero Scorpion | **MoonintheEarth_Luna**: Bunch Of Balloons |
+| 14:55 | **Adoptmestocks3000**: Ride-A-Pet Potion, Fly-A-Pet Potion | **shortlows**: Snow Monkey |
+| 14:55 | **LunaAqua5849**: 2022 Birthday Cake, Unicorn Horn, Rain Cloud Hat | **pecrylover123**: Flash Weasel (MFR) |
+| 14:55 | **FanaticaLLllll**: Orchid Butterfly | **pecrylover123**: Haetyphoon (MFR), Dango Penguins (MFR) |
+| 14:55 | **UnBotheredQueenAnna**: Jellyfish (MFR), Jellyfish | **DakotaTed**: Siamese Cat (MFR) |
+| 14:55 | **123No_Name123456**: Monkey (MFR) | **followmyfollowing0**: Ride-A-Pet Potion ×4 |
+| 14:55 | **ETM_TOPG**: Arctic Fox (NR), Pink Cat (NFR), Unicorn Horn | **Santywut1**: Christmas Pudding Pup (MFR) |
+| 14:55 | **ssabinxx42**: Elephant (R), Crocodile (FR), Fly-A-Pet Potion ×10 | **lockefoo**: Chocolate Chip Bat Dragon (FR) |
+| 14:55 | **hunterwarrior378**: Strawberry Shortcake Bat Dragon (FR), Cabbit (FR), Goose, Ride-A-Pet Potion ×2 | **lockefoo**: Strawberry Shortcake Bat Dragon (NFR) |
+| 14:55 | **avuiqi**: Sushi Penguin, Peach Owl | **rerey431**: Teddy Bear Friend (M) |
+| 14:55 | **gggpppgggppp1**: Cake Friend | **SolcherBv**: Ride-A-Pet Potion |
+| 14:55 | **Microvains**: Fly-A-Pet Potion ×3 | **topssgf5**: Owlbear (R) |
+| 14:55 | **xJI_CHx**: Werewolf (FR), Glormy Leo (NR) | **urprincess_ava**: Peppermint Penguin (FR) |
+| 14:55 | **Ulia2555**: Lava Wolf (R), Slime, Zombie Wolf (R), Shadow Dragon Ducky (R), Teddy Bear Friend, Clockwork Mouse (N) | **NoobToNorthernLands**: Christmas Pudding Pup |
+| 14:55 | **adoptmeholderboang**: Crow (FR), Pig (FR), Goose (FR), Goth Shoes | **Zolombo7**: Owl (FR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
