@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 04:31 UTC by the scrape workflow._
+_Updated 2026-12-08 04:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 04:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 61,473 | 2026-12-08T04:30 |
-| elve | 28 | 108,371 | 2026-12-08T04:30 |
+| amvgg | 28 | 61,827 | 2026-12-08T04:40 |
+| elve | 28 | 109,177 | 2026-12-08T04:40 |
 
-## AMVGG completed trades: 129,934 total
+## AMVGG completed trades: 129,964 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 838 |
+| 2026-12-08 | 868 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 04:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:30 | **KAGURACHAN1234**: Ride-A-Pet Potion, Dinner Discourse Cat Sticker | **crzx_lrx**: Jeff's Nametag |
-| 04:30 | **Urfavorite1225**: Jester Dragon (R), Goldhorn (NFR) | **cinnamonndoll**: Arctic Fox (FR) |
-| 04:30 | **Dinonugget23099**: Cow (FR) | **CUTE_120617**: Haetyphoon ×5 |
-| 04:30 | **asIIIMfzLUE**: Blue Dog (MFR), Pink Cat (MFR), Strawberry Hatchlings (NFR), Goldhorn (MFR) | **lina200r**: Strawberry Hatchlings (MFR) |
-| 04:30 | **lina200r**: African Wild Dog (FR), Hedgehog (R), Giant Cheetah Mount | **WeArentLiving**: Strawberry Hatchlings (MFR) |
-| 04:30 | **ELVEAMVGGTRADER890**: Cryptid (FR), Unicorn Horn, 2022 Birthday Confetti Cannon, 2022 Birthday Party Horn, Evil Unicorn (FR) | **unstableloves**: Fairy Bat Dragon (NFR), Turtle (NFR), Lion (NFR), Pig (NFR), Fairy Bat Dragon (FR), Fairy Bat Dragon (R), Kangaroo (FR) ×2 |
-| 04:30 | **AvokadoJFKfanat**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×9 | **piripitiflautica2309**: Turtle (FR) |
-| 04:30 | **Luluheidisugurray**: Rainbow Dragon (NR), Ride-A-Pet Potion | **startadm0**: Crocodile |
-| 04:30 | **bcbytoy**: Parrot (FR) | **robloxnaomi3**: Balloon Unicorn (FR) |
-| 04:30 | **bonak631**: Ezo Flying Squirrel ×18 | **dolliekittera**: Fly-A-Pet Potion |
-| 04:30 | **m1xa_0**: Mini Pig (NR), Ride-A-Pet Potion ×5, Haetyphoon | **katcat_gamer**: Peppermint Penguin (NFR) |
-| 04:30 | **Gonzpro5858**: Ride-A-Pet Potion | **hunter_56010**: Ezo Flying Squirrel ×17 |
-| 04:30 | **LuxuryxDxrk**: Haetae (FR), Sugar Glider (NR), Mermicorn (NFR), Cow (R), Strawberry Penguin (NFR), Copycat (NFR), Unicorn Horn, Candicorn (FR), Shark Puppy (FR) | **North_weastt**: Jekyll Hydra (MFR) |
-| 04:30 | **azxpredxtorn**: Strawberry Hatchlings ×2 | **mikzenn1**: Strawberry Penguin ×2, Giant Anteater ×2 |
-| 04:30 | **sleezyzzx**: Ride-A-Pet Potion ×14, Pet Handler Pro Certificate ×3 | **Lola242532**: Kangaroo (FR) |
+| 04:40 | **EthanNovaZoom2024**: Toaster Hat ×2 | **fenekitfixismymain**: Ride-A-Pet Potion ×18 |
+| 04:40 | **iateradium**: Fly-A-Pet Potion ×2 | **AltCristinaCuba29**: Ezo Flying Squirrel (M) |
+| 04:40 | **Akk_tikyou**: Ride-A-Pet Potion | **blue_skykurt**: Ezo Flying Squirrel ×18 |
+| 04:40 | **laira123830**: Rainbow Maker, Mini Pig (FR), Ride-A-Pet Potion | **Alexalwayscomeback_5**: Cryptid (FR) |
+| 04:40 | **Ashdorae**: Crystal Egg ×18 | **Allieiiiwiw**: Ride-A-Pet Potion |
+| 04:40 | **Dimash_bash**: Turtle (FR), Turtle (R) | **kawaiipenguin9**: Turtle (NFR) |
+| 04:40 | **kawaiipenguin9**: Turtle (NFR) | **Roma_1234q**: Turtle (FR) ×2 |
+| 04:40 | **frosttedcrumbcake**: Sushi Penguin (MR), Rain Cloud Hat, Toasty Red Panda (MR), Toaster Hat, Ice Cream Cone Hat | **idkwhybut18**: Strawberry Hatchlings (NFR) |
+| 04:40 | **ittlshynom**: Sunglider (MR) | **SantyGamer_4592**: Ride-A-Pet Potion ×6 |
+| 04:40 | **apprehensing**: Peppermint Penguin (MFR) | **Marilynbrandt662**: Giant Panda (FR), Cryptid (FR) ×2 |
+| 04:40 | **piripitiflautica2309**: Turtle (FR) | **yeetimaheadout7**: Pet Handler Pro Certificate ×12 |
+| 04:40 | **megamind123924**: Shiver Wolf | **wjsjdgbdjdjf**: Castle Hermit Crab |
+| 04:40 | **kalil4456**: Bunny Swirl ×3 | **Fiujdloslah875**: Fly-A-Pet Potion |
+| 04:40 | **shortygirl2010**: Groundhog (NFR), Chihuahua (NR), Ride-A-Pet Potion | **Avaa_12347**: Fallow Deer (NFR) |
+| 04:40 | **AlphaTaToxicv1047**: Mermicorn (FR) | **kaylamicmi**: Strawberry Hatchlings ×2 |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
