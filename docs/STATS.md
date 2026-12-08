@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 06:01 UTC by the scrape workflow._
+_Updated 2026-12-08 06:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 06:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 64,660 | 2026-12-08T06:00 |
-| elve | 28 | 113,666 | 2026-12-08T06:01 |
+| amvgg | 28 | 65,020 | 2026-12-08T06:11 |
+| elve | 28 | 114,385 | 2026-12-08T06:10 |
 
-## AMVGG completed trades: 130,159 total
+## AMVGG completed trades: 130,184 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,063 |
+| 2026-12-08 | 1,088 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 06:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:55 | **ellielielielieee**: Balloon Unicorn (FR), Unicorn Horn, Rain Cloud Hat, Tiny Wings, Ice Cream Cone Hat, Cherry Blossom Hang Glider, Spring Bunny Hood ×3, Unicorn Backpack, Red Dutch Guinea Pig, Spring Bunny Nose ×2, Spring Bunny Feet | **dw4rkz**: Cryptid (NFR) |
-| 05:55 | **alwyzchlqe**: Blue Egg | **bob4_boy**: Golden Chow-Chow (MFR) |
-| 05:55 | **Pancakes7240**: 2022 Birthday Party Hat ×2, Unicorn Horn, 2022 Birthday Confetti Cannon, Goth Shoes, Peppermint Penguin (FR), Cow (R), Spring Bunny Hood, Ride-A-Pet Potion | **Motor_board**: Siamese Cat (MR), Munchkin Cat (R) |
-| 05:55 | **haski1girl**: River Otter (M), Shetland Pony Dark Brown (M) | **Dazzling_hazel**: Cattuccino (M) |
-| 05:55 | **ellielielielieee**: Balloon Unicorn (FR) | **Sashley_fox168**: Giant Panda (FR), Unicorn Horn |
-| 05:55 | **tutpickk**: Dango Penguins ×9 | **caxarberdok**: Strawberry Hatchlings |
-| 05:55 | **Lynn_n77**: Ride-A-Pet Potion ×2 | **DeepIn_YourSolace**: Flaming Fox |
-| 05:55 | **youngmi363**: Ride-A-Pet Potion | **hunter_56010**: Ezo Flying Squirrel ×18 |
-| 05:55 | **euyd0**: Cherry Blossom Hang Glider | **104636419274492**: Ride-A-Pet Potion ×5 |
-| 05:55 | **Vika4ka20q**: Hooray, Huntsman Robin, Golden Griffin | **Jansel1500**: Well, Actually Walrus Sticker |
-| 05:55 | **vivvlly**: Red Dutch Guinea Pig (NR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **AutoHasRisen**: Unicorn Horn |
-| 05:55 | **cxar_25**: Hedgehog (FR), Dalmatian (FR), Cow (FR), Sheeeeep (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **leaguillermo0122**: Parrot (FR) |
-| 05:55 | **wskdaks**: Frost Dragon (FR), Fly-A-Pet Potion ×5 | **fabulouslyfearsome**: Crow (FR), Hedgehog (FR), Dalmatian (FR), Fallow Deer |
-| 05:55 | **malinaaa489**: Stocked Santa Sleigh | **Kat_t0y**: Christmas Pudding House |
-| 05:55 | **shyb_0yalt**: Turtle (NFR) ×2, Fly-A-Pet Potion ×2, Pancake Stack | **kyrriereyes**: Evil Unicorn (FR) |
+| 06:11 | **VictoriaDimond12345**: Fly-A-Pet Potion | **MiluiMaaa**: Capricorn (FR) |
+| 06:11 | **LoriDreamy123**: Dalmatian (FR), Cow (FR) ×2, Peppermint Penguin (FR), Cow, Cabbit (FR), Cabbit (R), Pelican, Turtle (FR), Fairy Bat Dragon (FR), Siamese Cat (FR), Siamese Cat, Kangaroo (FR), Kangaroo, Pig (FR) | **giafine**: Owl (FR), Owl |
+| 06:11 | **sandycheeksmovie03**: Fly-A-Pet Potion, White Chef Hat | **katie_cutepoortorich**: Pet Handler Pro Certificate |
+| 06:11 | **YerlyDiSar45**: Ezo Flying Squirrel ×18 | **wowohaha17**: Fly-A-Pet Potion, Basic Egg |
+| 06:11 | **YerlyDiSar45**: Ezo Flying Squirrel ×18 | **wowohaha17**: Fly-A-Pet Potion, Fairytale Egg |
+| 06:06 | **Floraheartzu**: Strawberry Hatchlings ×4, Ride-A-Pet Potion, Brown Bear | **hollistercustomer**: Strawberry Hatchlings (N) |
+| 06:06 | **euyd0**: Fool Egg | **Paifrennnn**: Ride-A-Pet Potion |
+| 06:06 | **Koshka_unicore**: Strawberry Hatchlings | **Inclemnc**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
+| 06:06 | **amvggacc33**: Lamb (MFR), Happy Duckling (MFR) | **ELL4SV1BEY**: Majestic Pony (MFR) |
+| 06:06 | **SHishiiizi**: Goose (FR), Goose, Siamese Cat (R), Ride-A-Pet Potion, Swan (R), Swan, French Bulldog ×2 | **shn_nq1**: Cryptid (FR) |
+| 06:06 | **deathp1ts**: Matcha Cat (NFR), Cabbit (R), 2022 Birthday Party Hat, 2022 Birthday Party Horn, Border Collie (FR), Sheeeeep (R), Sheeeeep | **LEODAGOATT710**: Cryptid (FR) |
+| 06:06 | **IamGenesis11**: Dragonfruit Fox ×9 | **Deadpool9016555555**: Strawberry Hatchlings |
+| 06:06 | **electrolytia**: Tilcayo, Silverback Gorilla, Copycat, Ride-A-Pet Potion | **nolosew22445**: Slime (M) |
+| 06:06 | **tradingg_account**: Strawberry Tortle (M), Ride-A-Pet Potion | **Dayann_39**: Strawberry Tortle (MFR) |
+| 06:06 | **yu_yuene**: Pet Handler Pro Certificate | **BernardJustin11**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
