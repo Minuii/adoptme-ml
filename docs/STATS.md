@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 11:01 UTC by the scrape workflow._
+_Updated 2026-12-08 11:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 11:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 74,617 | 2026-12-08T11:00 |
-| elve | 28 | 130,906 | 2026-12-08T11:01 |
+| amvgg | 28 | 74,950 | 2026-12-08T11:11 |
+| elve | 28 | 131,655 | 2026-12-08T11:10 |
 
-## AMVGG completed trades: 130,946 total
+## AMVGG completed trades: 130,989 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,850 |
+| 2026-12-08 | 1,893 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 11:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:55 | **Malina8491**: Mermaid Splash Mega Neon Paint, Blue Boohoo Mega Neon Paint, Fairytale Egg ×3, Retired Egg ×2 | **pawmmiziix**: Fly-A-Pet Potion |
-| 10:55 | **varvar1304**: Fly-A-Pet Potion, Ride-A-Pet Potion ×5 | **Cloudyxiiaqx**: Irish Water Spaniel |
-| 10:55 | **senpaimeow67**: Field Mouse (MFR), Chocolate Dutch Guinea Pig (MFR) | **iaintgettinghacked_0**: Cryptid (FR) |
-| 10:55 | **ojioac**: Fly-A-Pet Potion | **wivvyxly**: Pancake Stack |
-| 10:55 | **varvar1304**: Tilcayo | **246808532olp**: Werewolf (FR) |
-| 10:55 | **mariagrigoryan1**: Ride-A-Pet Potion | **beetifuIaIa**: Crystal Egg ×18 |
-| 10:55 | **Idk_justmeloll**: Teddy Bear Friend (M), Fly-A-Pet Potion | **Only_4me2**: Reindeer (NFR) |
-| 10:55 | **AlphaTaToxicv1047**: Harp Seal (NR) | **aitana_aiii**: Matcha Cat |
-| 10:55 | **swaggprinces2016**: Water Rabbit (N), Bunny Swirl ×2 | **dogieburn**: Pet Handler Pro Certificate, Bunny Swirl (N) |
-| 10:55 | **Cattychiee**: Ezo Flying Squirrel ×18 | **123Itz_Charlotte**: Sushi Penguin |
-| 10:55 | **Sksisisisiskskjssja**: Cerberus (FR) | **getsdar**: Fly-A-Pet Potion |
-| 10:55 | **123Itz_Charlotte**: Retired Egg ×4 | **Ciara2104_8th**: Starfish ×2 |
-| 10:55 | **AlphaTaToxicv1047**: Hamster (MFR), Astronaut Gorilla (NFR) | **itsZoestream610**: Strawberry Hatchlings |
-| 10:55 | **TaniaQQQQQQQ**: Paint Sealer ×7, Phoenix Sticker, Winged Horse Sticker | **chubbygingercats**: Ride-A-Pet Potion |
-| 10:55 | **Samqui2010**: Toyshop House | **miss_peachysquad**: Ride-A-Pet Potion ×4 |
+| 11:11 | **raccoonybaloony**: Crystal Egg ×14 | **eywa_2410**: Ride-A-Pet Potion |
+| 11:11 | **melstroy67676767676**: Pet Handler Pro Certificate ×13, Ride-A-Pet Potion | **moonl1ghtJest3r**: Sugar Glider (R) |
+| 11:11 | **alexgameminecraft**: Strawberry Hatchlings | **PixiePawsTrade**: Dango Penguins ×9 |
+| 11:11 | **inquireese**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate ×2, Pink Cat, Ride-A-Pet Potion ×7 | **iiadorbsxcoco**: 2022 Birthday Cake |
+| 11:11 | **mikeymonje**: Dango Penguins (MFR), Brown Bear (NFR) | **rip_mysocialspace**: Strawberry Hatchlings (NFR) |
+| 11:11 | **MIMIYUH286**: Fairy Bat Dragon (FR) | **Kalasara0**: Candicorn (FR), Strawberry Hatchlings |
+| 11:11 | **ovwi928524at**: Burger Bear (MR) | **R3alBznix**: Strawberry Hatchlings (R) |
+| 11:06 | **yanchik0067**: Flamingo (R), Ride-A-Pet Potion | **rbxnastyw**: Dancing Dragon (FR), Lava Dragon (R), Frost Fury (R), Christmas Pudding Pup (FR), Hare (R) |
+| 11:06 | **vikaaa0aaaa**: Pupcicle | **jokerako28**: Pink Butterfly Wings |
+| 11:06 | **wskdaks**: Frost Dragon (FR), Turtle (FR) | **kacang0106**: Parrot (FR), Goose (R), Cow (FR) ×2, Pig (R), Arctic Fox (R), Pet Handler Pro Certificate, Ride-A-Pet Potion ×3 |
+| 11:06 | **ItssimpliAva_YTalt9**: Puffer Fish | **irusik_rbx0**: Paint Sealer ×13 |
+| 11:06 | **pol1_z0**: T-Rex (R) | **Yumi_Rose8**: Ride-A-Pet Potion |
+| 11:06 | **villatoro_17**: Pet Handler Pro Certificate ×4, Fly-A-Pet Potion, Ride-A-Pet Potion | **001pelmen100**: Pig (FR) |
+| 11:06 | **myBestiVlad2380**: Christmas Pudding Pup ×3 | **yanchik0067**: Ride-A-Pet Potion ×12 |
+| 11:06 | **apples_oopp1**: Ponytail | **irusik_rbx0**: Paint Sealer ×6 |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
