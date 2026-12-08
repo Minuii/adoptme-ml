@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 13:40 UTC by the scrape workflow._
+_Updated 2026-12-08 13:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 13:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 79,886 | 2026-12-08T13:40 |
-| elve | 28 | 140,945 | 2026-12-08T13:40 |
+| amvgg | 28 | 80,056 | 2026-12-08T13:45 |
+| elve | 28 | 141,034 | 2026-12-08T13:46 |
 
-## AMVGG completed trades: 131,545 total
+## AMVGG completed trades: 131,568 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 2,449 |
+| 2026-12-08 | 2,472 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 13:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:40 | **AADAM233**: Candicorn ×2, Zombie Wolf (MR), Kitty Bat (MFR) | **kreker0900**: Strawberry Hatchlings (NFR), Butter Knife |
-| 13:40 | **Meowieieie_0**: Chocolate Dutch Guinea Pig (N) | **DreamNightStar2**: Ice Cream Cone Hat |
-| 13:40 | **prorabik_krytou**: Cryptid (FR), Unicorn Horn, Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Moonbeam Peacock (R) | **aIyv_v**: Crow (FR) |
-| 13:40 | **Rains_YT**: Border Collie (R) | **HAPYTO_CAXAPOK**: Shark Puppy, Fly-A-Pet Potion |
-| 13:40 | **guchi_puchi95**: Ride-A-Pet Potion, Japan Egg | **8qgdiw9**: Harp Seal |
-| 13:40 | **LoriDreamy123**: Owl | **Crystal_34530**: Crow (FR), 2022 Birthday Party Hat, Ballet Swan (NFR), Fly-A-Pet Potion ×2, Pet Handler Pro Certificate, Ride-A-Pet Potion ×5 |
-| 13:40 | **Tifteli9**: Ride-A-Pet Potion ×4 | **milesgabrie12**: Fly-A-Pet Potion ×2, Choco Penguin ×2 |
-| 13:40 | **diorrqts**: Dragonfruit Fox ×2 | **KXNlol**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 13:40 | **peperonibltya**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
-| 13:40 | **melany123re1**: Strawberry Hatchlings, Lion Cub (FR), Unicorn (MFR), Spring Bunny Feet, Jester Dragon (FR) | **Miner_Beast34**: Siamese Cat (R) |
-| 13:40 | **joS2MASTER**: Caelum Cervi (MFR) | **sugaraxoltlover**: Goose (NR), Turtle (R) |
-| 13:40 | **U_sulla**: Owl (NFR) | **kaibodydump**: Frost Dragon (NFR), Fly-A-Pet Potion, Cabbit (R) |
-| 13:40 | **vivizzian**: Snow Leopard | **sugaraxoltlover**: Ezo Flying Squirrel, Teddy Bear Friend |
-| 13:40 | **Xellomm2**: Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (NFR), Fairy Bat Dragon (FR), Turtle (R), Kangaroo (R), Strawberry Hatchlings, Polar Bear (MFR), Arctic Reindeer (FR), Frost Unicorn (FR) | **lockefoo**: Giraffe (FR) |
-| 13:40 | **TrxstedAinhoken**: Parrot (FR), Kangaroo (NFR) | **milkiisoftycut**: Christmas Pudding Pup (MFR) ×3 |
+| 13:45 | **DinnieLildina**: Cryptid (FR), Fly-A-Pet Potion | **MatchaL0veer**: Border Collie, Munchkin Cat (MFR), Tiny Wings, Shark Puppy (R) |
+| 13:45 | **66mint_99**: Pet Handler Pro Certificate | **jusyourlocalanimefan**: Teddy Bear Friend (M), Clockwork Mouse (M) |
+| 13:45 | **Xdsopamarucha23**: Border Collie (FR) | **sasha_574611**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion |
+| 13:45 | **KatsuTatsuya**: Fly-A-Pet Potion ×3 | **RaxDel3**: Dodo (NFR) |
+| 13:45 | **Seiyakung_TV**: Werewolf (FR) | **Lolca20089**: Jester Dragon (NFR) |
+| 13:45 | **Hanna_2411**: Arctic Fox (R) | **gojosleftshoe01**: Cupid Dragon (FR) |
+| 13:45 | **Sksisisisiskskjssja**: Bee (MFR) | **KatsuTatsuya**: Fly-A-Pet Potion ×2 |
+| 13:45 | **gggpppgggppp1**: Ratatoskr (M) | **hdhvsjosh**: Ride-A-Pet Potion |
+| 13:45 | **AParentsAccountt**: Pet Handler Pro Certificate | **Yumi_Rose8**: Fly-A-Pet Potion |
+| 13:45 | **moonlightnovax**: Strawberry Shortcake Bat Dragon Backpack | **PixiePawsTrade**: Haetyphoon ×2 |
+| 13:45 | **doungkk**: Ride-A-Pet Potion | **olena357437**: Fissy Skateboard |
+| 13:45 | **doungkk**: Ride-A-Pet Potion | **olena357437**: Fidget Skateboard |
+| 13:45 | **vipbratz0**: Angus Calf (N) | **g1ulywash3re_lol**: Rainbow Dragon Hat |
+| 13:45 | **HudaSp3ctralRunn3r40**: Strawberry Shortcake Bat Dragon (R), Shark Puppy | **jxasicypookie**: Puffin (MFR) |
+| 13:45 | **lc_09x**: Field Mouse (MFR) | **sleepy_s0ren**: Kangaroo (MFR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
