@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 09:16 UTC by the scrape workflow._
+_Updated 2026-12-08 09:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 09:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 71,334 | 2026-12-08T09:15 |
-| elve | 28 | 124,959 | 2026-12-08T09:16 |
+| amvgg | 28 | 71,647 | 2026-12-08T09:25 |
+| elve | 28 | 125,736 | 2026-12-08T09:25 |
 
-## AMVGG completed trades: 130,626 total
+## AMVGG completed trades: 130,659 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,530 |
+| 2026-12-08 | 1,563 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 09:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:11 | **Fmadfs**: Dragonfruit Fox (R) | **ReoPoji**: Ride-A-Pet Potion ×2 |
-| 09:11 | **BMWSHKA666**: Cryptid (FR), Pancake Stack ×2, Spring Bunny Nose | **Hueueihicwbcbgjgu**: Candicorn (MFR) |
-| 09:11 | **sorrowpage**: Ride-A-Pet Potion | **Lemonxnwn**: Chihuahua ×6 |
-| 09:11 | **aruunitaa**: River ×2 | **Frs_88xx**: Ride-A-Pet Potion |
-| 09:11 | **hiyuki_404**: Candyfloss Chick (FR), Werewolf (R), Ride-A-Pet Potion | **5689kgf02**: Goose (FR) |
-| 09:11 | **Viloids1067**: Alpaca (NFR), Bunny Swirl (NR), S'mores Raccoon (N), Ride-A-Pet Potion, Winged Horse (FR) | **varmitrof**: Candicorn (MFR) |
-| 09:11 | **wxollii**: Fly-A-Pet Potion ×2 | **ImANiceDude_J**: Koi Carp (M) |
-| 09:11 | **leaguillermo0122**: Giraffe (FR) | **dollxx_zz**: Cryptid (FR) ×2, Cryptid (R), Jester Dragon (NFR), Candicorn (R), Kangaroo (FR) |
-| 09:11 | **prsahdc**: Dalmatian (FR), Dragonfruit Fox (FR), Gemstone Egg, Royal Fairytale Egg, Black-Footed Ferret (N), Ms. Muffet (M), Kitty Bat, Little Lamb (N), Purrowl, Christmas Spirit | **nic0l3xxe**: Strawberry Hatchlings (NFR) |
-| 09:11 | **cspy_ww**: Strawberry Shortcake Bat Dragon (R) | **xjamiebond**: Strawberry Hatchlings ×2, Strawberry Hatchlings (R) |
-| 09:11 | **Mufubunny**: Kitty Bat (MFR), General Sheepdog (MFR) | **raeshiia**: Rain Cloud Hat |
-| 09:11 | **optibulbulprides**: Copycat (NFR) | **PandaHazeSkater2018**: Turtle (FR) |
-| 09:11 | **Xnixht**: Siamese Cat (R), Ride-A-Pet Potion | **egg_eggy1234**: Siamese Cat (FR) |
-| 09:11 | **sweetpinkcryptid**: Strawberry Hatchlings, Stray Cat Dragon (N) | **kishabyea**: Strawberry Hatchlings |
-| 09:00 | **AsawaNi_Tsukii**: Cabbit (FR), Zombie Wolf, Ram | **TulipPetal_1**: Peppermint Penguin (FR) |
+| 09:25 | **GHALA704**: Unicorn Horn, Alley Cat, Pink Cat Ear Headphones | **Xx_lxmwXx**: Fallow Deer (NFR) |
+| 09:25 | **Auroraiiou_1**: Happy Duckling (MR), Harp Seal | **806abby**: Arctic Fox (FR), Fly-A-Pet Potion |
+| 09:25 | **Gillit_ariii**: Dragonfruit Fox | **Betman0097**: Candy Hare |
+| 09:25 | **harpsealpaws**: Unicorn Horn, Peppermint Penguin (NFR) | **Clngybunnii**: Christmas Pudding Pup (MFR), Munchkin Cat (MFR) |
+| 09:25 | **Timur_djan15**: Mushroom Friend (NR) | **Yumi_Rose8**: Ride-A-Pet Potion ×3 |
+| 09:25 | **wi0qwi**: Garden Snake (NR), Chanekeh (N), Shetland Pony Dark Brown, Mistletroll, Blue Butterfly | **Redfewk**: Ride-A-Pet Potion |
+| 09:25 | **Yumi_Rose8**: Ride-A-Pet Potion ×2 | **CalixsAltgaming**: Harp Seal (R) |
+| 09:25 | **CoolSomeboy38**: Ezo Flying Squirrel ×16 | **kanIIkor**: Fly-A-Pet Potion |
+| 09:25 | **xiparo**: Hooray ×5 | **rwonin**: Ride-A-Pet Potion |
+| 09:25 | **yanchik0067**: Arctic Reindeer (R) | **gjeijke132**: Alpaca (FR), Arctic Fox (R), Frost Fury (FR), Red Squirrel (R) |
+| 09:25 | **Itz_irchik2**: Werewolf (FR) | **FunnyCorpze**: Haetyphoon ×7 |
+| 09:25 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12 | **karakyla20**: Ride-A-Pet Potion |
+| 09:25 | **zyl0ttie_0rr**: Arctic Fox (R), Arctic Dusk Dragon (R), White Sand Dollar | **SuperIndo_123**: Crocodile (R) |
+| 09:25 | **SubtoDeathlySword**: Giant Panda (FR), Christmas Pudding Pup (MFR), Strawberry Hatchlings | **lockefoo**: Owl (FR) |
+| 09:25 | **Chossaae**: Ezo Flying Squirrel (N) ×3 | **avokado_6001**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
