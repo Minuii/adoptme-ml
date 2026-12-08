@@ -291,9 +291,9 @@ def sync_amvgg_updates():
     print(f"amvgg updates: {len(new)} new")
 
 
-# Collectors health() reports but doesn't fail on. AMVGG offers: amvgg's offers API has been behind a Cloudflare check
-# since 2026-12-05 ~01:00 UTC; remove it from here once amvgg lets the bot through again.
-HEALTH_PAUSED = {"AMVGG offers"}
+# Collectors health() reports but doesn't fail on (e.g. while a site blocks the bot). Empty when all are expected to work.
+# AMVGG offers was here 2026-12-05 to 12-08 (Cloudflare check on amvgg's offers API; access back 12-06 ~12:00 UTC).
+HEALTH_PAUSED = set()
 
 
 def health():

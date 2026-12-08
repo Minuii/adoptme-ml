@@ -96,7 +96,9 @@ Recall is low everywhere (the model calls few moves, but is right about half the
 
 - **Toys and pet wear (5 Dec):** too few item-by-item value changes to forecast (log.md); the Stats tab tracks the top 20 of each instead (values, changes, sparkline, trades, wanted / offered).
 
-- **amvgg offers blocked, then capped (5 Dec):** amvgg's offers API shows a Cloudflare check since ~01:00 UTC (scrape runs fail at `health`). Jung allowed 3x the original load, so the bot now fetches at most 4 pages per poll (~1,150 requests a day; peaks sampled). Collection resumes when amvgg lets the bot through; don't work around the check. `health` doesn't fail on amvgg offers meanwhile (`HEALTH_PAUSED` in `scraper.py`): **empty it once access is back.** See log.md.
+- **amvgg offers blocked, then capped (5 Dec):** amvgg's offers API showed a Cloudflare check from 5 Dec ~01:00 to 6 Dec ~12:00 UTC (no offers in between). Jung allowed 3x the original load, so the bot now fetches at most 4 pages per poll (~1,150 requests a day; peaks sampled, ~4-minute gaps at busy hours). Never work around such a check. `HEALTH_PAUSED` in `scraper.py` is empty again since 8 Dec, so an amvgg outage fails the run again.
+
+- **Offers check, 1–7 Dec (8 Dec, log.md):** per day amvgg ~70k offers with no gaps (2–4 Dec, before the cap), Elvebredd ~70–86k (~15x). Offer features shifted only a little: Elve's rarest third of pets moved *up* (median +0.46 `want_7`, about half a normal weekly swing), amvgg unchanged; scaling `SMOOTH` doesn't help. Pages build ~2.7 min (was ~1.4), `site/offers` 157 MB (likely ~400 MB once 30 full days).
 
 - **Neural network tested, rejected (2 Dec):** `elve_model.py nn` (top 100 pets, 30 d): a small MLP's top 20 gain +5.1% a month vs +13.0% for the site's boosting on the same rows, below repeat-last-change (+8.6%); averaging the two also hurts. See log.md, `results/nn_model_30d.md`.
 
