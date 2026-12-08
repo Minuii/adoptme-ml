@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 12:16 UTC by the scrape workflow._
+_Updated 2026-12-08 12:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 12:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 77,087 | 2026-12-08T12:15 |
-| elve | 28 | 135,462 | 2026-12-08T12:16 |
+| amvgg | 28 | 77,406 | 2026-12-08T12:25 |
+| elve | 28 | 136,253 | 2026-12-08T12:25 |
 
-## AMVGG completed trades: 131,202 total
+## AMVGG completed trades: 131,229 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 2,106 |
+| 2026-12-08 | 2,133 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 12:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:15 | **Lacey_looloo124**: Turtle (FR) | **PrisonLifePro106**: Strawberry Hatchlings ×2, Ride-A-Pet Potion ×2 |
-| 12:15 | **zzzzzxxxxxwr9**: Llama (FR), Mighty Haetyphoon Animated Sticker, Admin Abuse Egg | **PrisonLifePro106**: Hare |
-| 12:15 | **PrisonLifePro106**: Strawberry Hatchlings ×2, Ride-A-Pet Potion | **piripitiflautica2309**: Turtle (FR) |
-| 12:15 | **Sofia7432b**: Tilcayo (R) ×2 | **5689kgf02**: Goose (R) |
-| 12:15 | **yuumiuro**: Ghostly Cat (N), Pupcake (R) | **admtradeonly**: Fly-A-Pet Potion |
-| 12:15 | **yaseminxqqs**: Latte Kitsune, Cattuccino (N) ×2, Chameleon, Alicorn, Tuxedo Cat, Pupcicle, Snowball Pug, Peahen, Matcha Cat, Stitches (M), Amber Butterfly (M) | **cutik_04**: Strawberry Hatchlings |
-| 12:15 | **Hellopeople1923k**: Parrot (NFR), Frost Dragon (FR), Cryptid (FR) ×2, Spring Bunny Hood | **1Thebigbossboy**: Bat Dragon (FR) |
-| 12:15 | **ghostlynautilus**: Giant Anteater (NR) | **adoptmel781**: Fly-A-Pet Potion ×16 |
-| 12:15 | **zee55510**: Corgi (N) | **kivechx**: Stray Cat Dragon ×2 |
-| 12:15 | **343fghdtyu**: Samoyed (M), Clockwork Mouse ×16 | **123817cide**: Dango Penguins (R) |
-| 12:15 | **Jayden_3N7**: Ride-A-Pet Potion, Lynx, Mrs. Whiskerpips (N) | **11kiradog**: Fly-A-Pet Potion |
-| 12:15 | **bigstar19902**: Ezo Flying Squirrel ×16 | **ilove_milkywayss**: Ride-A-Pet Potion |
-| 12:15 | **Megansuperwales**: Mini Pig (FR), Vanilla Penguin (NR), Chihuahua | **Cloudsxshay**: Strawberry Shortcake Bat Dragon (FR) |
-| 12:15 | **MegaChile_ClockyKii**: Frostbite Bear (R), Fly-A-Pet Potion, Sea Slug (R) | **Milana_zxo4**: Candyfloss Chick (R) |
-| 12:15 | **AlinaPrimaBalerina**: Chocolate Dutch Guinea Pig | **l0v3y0u_o**: Kitty Biscuit |
+| 12:25 | **aabeeyg**: Fly-A-Pet Potion ×15, Ride-A-Pet Potion ×3 | **Urpookie_Ria**: Halo |
+| 12:25 | **AwhxAla**: Tiny Wings, Rain Boots | **SpinsStars_8**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 |
+| 12:25 | **pillyboiintown**: Crow (NFR) | **Moa_spelar1234**: Frost Dragon (FR), Rainbow Maker |
+| 12:25 | **GalaxyCat_X5**: Fairy Bat Dragon (FR), Fly-A-Pet Potion ×3, Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 | **rainbown758**: Cow (FR) |
+| 12:25 | **Realunbothrd**: Cryptid (FR), Sugar Glider (FR), Aye Aye (M) | **liza25liza12**: Giant Panda |
+| 12:25 | **aestethic_boba12**: Rain Cloud Hat, Goth Shoes | **Ii_Katya205**: Clover Cow (MR), Samoyed (MR), Ride-A-Pet Potion ×5, Pet Handler Pro Certificate ×2, Fly-A-Pet Potion, Kiwi Kiwi |
+| 12:25 | **unki_swagerr**: Brown Springer Spaniel (NFR), Orange Butterfly, Christmas Future Egg, Happy Duckling, Musk Ox, Albino Bat, Bat (R), Pain au Chat, Pink Betta Fish, Merry Mistletroll, Catte | **aestethic_boba12**: Chocolate Dutch Guinea Pig (NFR) |
+| 12:25 | **Baby87902**: Cactus Friend (NFR) | **Yumi_Rose8**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 12:25 | **Mama_mama978**: Cow, Turtle (FR), Candyfloss Chick (R), Glacier Kitsune (R), Ride-A-Pet Potion | **starfire_33334**: Ring-Tailed Lemur (MFR) |
+| 12:21 | **Henwy_cake**: Cow (FR), Cat | **sightcanbehere**: Strawberry Hatchlings ×3 |
+| 12:21 | **Sw4ggyhhs**: Owl (FR), Fallow Deer (NR), Happy Clam, Slime (R) | **lionine159**: Cryptid (FR) ×2 |
+| 12:21 | **dontbeaskedfor2**: Chocolate Dutch Guinea Pig, Ride-A-Pet Potion, Clownfish | **GHALA704**: Hare |
+| 12:21 | **Goose520178**: Wild Boar, Pupcake, Tarsier | **16y97**: Pet Handler Pro Certificate |
+| 12:21 | **Sksisisisiskskjssja**: Zombie Chick (NR) | **JIAFEIM7**: Ride-A-Pet Potion |
+| 12:21 | **TrvstedEmX**: Chihuahua ×11 | **warghoo**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
