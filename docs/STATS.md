@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 05:40 UTC by the scrape workflow._
+_Updated 2026-12-08 05:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 05:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 63,950 | 2026-12-08T05:40 |
-| elve | 28 | 112,730 | 2026-12-08T05:40 |
+| amvgg | 28 | 64,126 | 2026-12-08T05:45 |
+| elve | 28 | 112,819 | 2026-12-08T05:46 |
 
-## AMVGG completed trades: 130,124 total
+## AMVGG completed trades: 130,126 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,028 |
+| 2026-12-08 | 1,030 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,6 +39,8 @@ _Updated 2026-12-08 05:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:45 | **xxl0vexX5**: Goose (FR), Snow Monkey (MR), Rain Cloud Hat | **qiuxli**: Goose (NFR) |
+| 05:45 | **Inclemnc**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **GebZzi_Elite**: Unicorn (NFR) |
 | 05:40 | **dagydag**: Turtle (FR), Mochi Meow (N) | **M4RC0S_R0SSI6**: Fairy Bat Dragon (FR) |
 | 05:40 | **SecretlyRage**: Cryptid (FR) ×2, Strawberry Shortcake Bat Dragon (FR), Shark Puppy (R) | **marioxd_1252**: Frost Dragon (FR) |
 | 05:40 | **sinalizadores**: Phantom Dragon (FR), Jester Dragon (R), Ride-A-Pet Potion | **Zak_0250**: Strawberry Hatchlings |
@@ -52,8 +54,6 @@ _Updated 2026-12-08 05:40 UTC by the scrape workflow._
 | 05:35 | **TTTwinst**: Kid Goat (MR) | **AMM1CA**: Swan (F) |
 | 05:35 | **Layla999_gamer**: African Wild Dog (FR), Cryptid (FR), Alpaca, Candicorn (R), Border Collie (R), Munchkin Cat (R) ×2, 2022 Birthday Cake, Copycat (NFR) | **chubbygingercats**: Giraffe (FR) |
 | 05:35 | **4cosha**: Latte Kitsune (MFR), Dragonfruit Fox | **kaylamicmi**: Turtle (NFR) |
-| 05:35 | **EmmettR238**: Owl (FR), Ride-A-Pet Potion | **elchris2008**: Cow (FR) ×2, Goose (R), Elephant (NFR), Turtle (FR), Cow |
-| 05:35 | **0STEP0SIS**: Ezo Flying Squirrel ×5, Temple Friend | **draike_tzu8262**: Ezo Flying Squirrel (N) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
