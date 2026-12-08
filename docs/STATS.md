@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 17:30 UTC by the scrape workflow._
+_Updated 2026-12-08 17:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 17:30 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 88,409 | 2026-12-08T17:30 |
-| elve | 28 | 155,431 | 2026-12-08T17:30 |
+| amvgg | 28 | 88,814 | 2026-12-08T17:40 |
+| elve | 28 | 156,366 | 2026-12-08T17:40 |
 
-## AMVGG completed trades: 132,546 total
+## AMVGG completed trades: 132,598 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 3,450 |
+| 2026-12-08 | 3,502 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 17:30 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:30 | **rurueirueiieoeo**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **wssind**: Border Collie |
-| 17:30 | **1Biahsz_altx**: Fly-A-Pet Potion ×9 | **Katosik_708962**: Candicorn (FR) |
-| 17:30 | **herosan83**: Strawberry Hatchlings | **altaltaltllt**: Ride-A-Pet Potion ×10 |
-| 17:30 | **Kvas_028473**: Cow (FR), Pig, Goat (R), Ride-A-Pet Potion | **adioplkew**: Strawberry Shortcake Bat Dragon (FR) |
-| 17:30 | **LovelyGirl23033**: Vanilla Penguin (MFR), Happy Duckling (MFR), Puptune (MFR), Gecko (MR) | **f1aming0Xx**: Latte Kitsune (MFR) |
-| 17:30 | **lovesoursweet**: Alpaca | **you35o**: Tiny Wings ×3 |
-| 17:30 | **clairextdi**: Shark Puppy (MFR), Rain Cloud Hat | **gorevqx**: Alley Cat (MFR), Majestic Pony (MFR), Candy Hare (MFR) |
-| 17:30 | **no_anniaomg**: Owlbear (MFR), Goose (R), Toaster Hat | **kurkuma757**: Haetae (FR) |
-| 17:30 | **Sealeoxs**: Goat (MFR), Jester Dragon | **JasperCJ161**: Tortuga de la Isla (MFR), 2022 Birthday Party Horn |
-| 17:30 | **DefinitelyNotCha6**: Sock Chew Toy, Horse Plush, Marsh Plush, Elf Plush, Heart Balloon, Gift Throw Toy, Caticorn Rattle ×2, Candle, Cookie Dough Plush, Banana Plush, Turkey Plush, Santa Rattle, Ice Cream Plush, Dragon Balloon ×2, Balloons, Fancy Balloon | **Tree092109**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 17:30 | **KyKypy3Hblu**: Christmas Pudding Pup, Squid (FR), Ride-A-Pet Potion ×5 | **daanz2**: Strawberry Hatchlings |
-| 17:30 | **Chiikaaae**: Thunderfisher ×16, Purrowl ×2 | **Lauri_000000**: Thunderfisher (M) |
-| 17:30 | **aziatka_247**: Fly-A-Pet Potion ×5, Red Squirrel (R) | **YOKOZ303**: Ride-A-Pet Potion ×10 |
-| 17:30 | **Fatimafayegaming**: Bewitched Hat, Glamicorn Purse Pet, Llamalush Purse Pet, Star Sunglasses, Purple Heart Glasses, Candy Cane (Pet Wear), Chick Hat, Flying Fairy, Pink Hightops, Gold Circle Glasses, Cat Backpack, Rainbow Dragon Hat | **DellaxKenneth**: Ride-A-Pet Potion ×3 |
-| 17:30 | **wonderunicorn2019**: Many Mackerel, Ride-A-Pet Potion ×4, Pet Handler Pro Certificate | **irisjgh6**: Shark Puppy (R) |
+| 17:35 | **Oakley1844**: Hedgehog (FR) | **princessypoop**: Copycat (MFR) |
+| 17:35 | **Ray238z**: Haetae (FR), Goose ×2 | **haittt_am65**: Hedgehog (NFR) |
+| 17:35 | **samuelcrak265**: Strawberry Hatchlings ×2, Fly-A-Pet Potion | **Nick_on1Ipad**: Fairy Bat Dragon (FR) |
+| 17:35 | **Lorraine_thepopgirl**: Cryptid (FR) | **Timurchik155**: Strawberry Shortcake Bat Dragon (FR) ×2 |
+| 17:35 | **venomshabezbantika**: Christmas Pudding Pup (R), Kitty Biscuit | **soda_rew5**: Frost Fury (R) |
+| 17:35 | **elproXD_7v7**: Hooray ×12 | **Browniebearxo**: Ride-A-Pet Potion ×3 |
+| 17:35 | **claireg0402**: Mermicorn | **thgink03**: Strawberry Hatchlings ×2 |
+| 17:35 | **ShadowBluWulf**: Amami Rabbit (N) | **kora_milk79**: Alley Cat |
+| 17:35 | **xxxxproxxxx5500**: Ezo Flying Squirrel (M) ×2 | **ORUO_love**: Arctic Dusk Dragon (FR) |
+| 17:35 | **angxxxel_441**: Lamb (NFR), Brown Bear (R) | **pikish_5**: Alley Cat (N) |
+| 17:35 | **GHALA704**: Ride-A-Pet Potion ×2 | **guchi_puchi95**: Fly-A-Pet Potion |
+| 17:35 | **karamelka486**: Latte Kitsune (NFR) | **jkha7**: Fly-A-Pet Potion ×6 |
+| 17:35 | **nad1neAlt**: Chocolate Dutch Guinea Pig (N) | **sxmhrv**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×2 |
+| 17:35 | **crzx_lrx**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **epvshka**: Copycat |
+| 17:35 | **lkmkhhj**: Fire Mare (FR), Fire Stallion (NR), Ride-A-Pet Potion | **taisia_94812**: Flash Weasel |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
