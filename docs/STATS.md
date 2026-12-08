@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 18:40 UTC by the scrape workflow._
+_Updated 2026-12-08 18:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 18:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 91,127 | 2026-12-08T18:40 |
-| elve | 28 | 160,165 | 2026-12-08T18:40 |
+| amvgg | 28 | 91,307 | 2026-12-08T18:45 |
+| elve | 28 | 160,212 | 2026-12-08T18:46 |
 
-## AMVGG completed trades: 132,885 total
+## AMVGG completed trades: 132,919 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 3,789 |
+| 2026-12-08 | 3,823 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 18:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:40 | **velqik**: Ride-A-Pet Potion | **gtaumalesgrind**: Ezo Flying Squirrel ×18 |
-| 18:40 | **gtaumalesgrind**: Ezo Flying Squirrel ×16 | **nmilovax**: Ride-A-Pet Potion |
-| 18:40 | **gtaumalesgrind**: Ezo Flying Squirrel ×16 | **UTU_DianaA**: Yeti |
-| 18:40 | **desiredpups**: SSBD Beanie | **deprivedlove**: Strawberry Hatchlings ×4 |
-| 18:40 | **caxarberdok**: Pet Handler Pro Certificate ×5, Fly-A-Pet Potion ×13 | **op_con0**: Cow (FR) |
-| 18:40 | **yanchik0067**: Pink Cat (R) | **Angels_201071**: Frost Fury (FR), Ride-A-Pet Potion |
-| 18:40 | **op_con0**: Kangaroo (NFR) | **WGHIEJ80**: Pig (R), Chihuahua (MFR), Phoenix (NFR), Guardian Lion (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Choco Penguin (MFR) |
-| 18:40 | **Amvggacc0**: Goat | **cutie_kittyq**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 |
-| 18:40 | **MartinCPacc3**: Ezo Flying Squirrel ×16 | **Koshka_Alinka8**: Ride-A-Pet Potion |
-| 18:40 | **kanao_kakaoxD**: Ride-A-Pet Potion | **ayo0xlara**: Heart Plushie, Heart Balloon, Easter Bunny Plush |
-| 18:40 | **DuckyMuffinz**: Ride-A-Pet Potion | **keissitojf**: Crystal Egg ×18 |
-| 18:40 | **just_monika1137**: Cow (R), Pig (NFR), Shrew (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2, Unicorn, Leviathan, 2D Kitty (R) | **op_con0**: Cow (NFR) |
-| 18:40 | **lionine159**: Cryptid (NFR), Strawberry Hatchlings, Strawberry Tortle | **mcd0isb3tter4**: Frost Dragon (FR) |
-| 18:40 | **Amm_lizza**: Ghost Bunny (R) | **getsdar**: Ride-A-Pet Potion |
-| 18:40 | **mypinktiaraa**: Pet Handler Pro Certificate | **pankrasiia**: Paint Sealer ×18 |
+| 18:45 | **Katya_1922**: Ride-A-Pet Potion ×18 | **EcommonSense**: Kangaroo (FR) |
+| 18:45 | **00Marina007**: Kangaroo (FR), Strawberry Hatchlings | **cIubicaruss**: Munchkin Cat (NFR) |
+| 18:45 | **yanxirb**: Rose Dragon (NR), Winged Tiger, Pig (R), Arctic Fox, Lion Cub (R), Aussie Egg, Rose Dragon (R), Polar Bear (R), Brown Bear (R), Aestus, Maine Coon (M), Mule | **op_con0**: Cow (NFR) |
+| 18:45 | **op_con0**: Platypus, Platypus (R), Alley Cat, Cactus Friend (NFR), Lavender Dragon ×2, Aestus | **Yumi_Rose8**: Ride-A-Pet Potion ×17 |
+| 18:45 | **MaxxieThePuppy**: Strawberry Hatchlings (FR), Strawberry Hatchlings | **gracywvx**: Siamese Cat (R) |
+| 18:45 | **pavonaco**: Alpaca (R) | **CHS119**: Llama (MFR) |
+| 18:45 | **elproXD_7v7**: Ride-A-Pet Potion ×3 | **guilhermin89**: Dancing Dragon (R) |
+| 18:45 | **Nazar_5555589**: Jungle Egg, Farm Egg, Caelum Cervi (FR) | **0Systems**: Parrot |
+| 18:45 | **lenny2748**: Strawberry Shortcake Bat Dragon (NFR), Alpaca (R), Pet Handler Pro Certificate | **LoriDreamy123**: Crow, Ride-A-Pet Potion |
+| 18:45 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12 | **AzalinkaMalinka02**: Ride-A-Pet Potion |
+| 18:45 | **s0larzxxxx**: Fly-A-Pet Potion ×6 | **NotSweatyOnion**: Ride-A-Pet Potion ×11 |
+| 18:45 | **s0larzxxxx**: Jester Dragon, Fly-A-Pet Potion | **gtaumalesgrind**: Dango Penguins (N) |
+| 18:45 | **millionmoloko**: Goose (R), Shark Puppy (FR), Fly-A-Pet Potion | **Cheeky_Chops221**: Strawberry Shortcake Bat Dragon (FR) |
+| 18:45 | **pesnyaups9**: Mermicorn (NFR), Shark Puppy (NR), Caelum Cervi, Ride-A-Pet Potion | **Brais33**: Haetae (R) |
+| 18:45 | **ConcaveFixture5065**: Ride-A-Pet Potion ×15, Pet Handler Pro Certificate | **Adoptmestocks3000**: Werewolf (FR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
