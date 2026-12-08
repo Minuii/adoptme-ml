@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 12:56 UTC by the scrape workflow._
+_Updated 2026-12-08 13:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 12:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 78,415 | 2026-12-08T12:55 |
-| elve | 28 | 138,133 | 2026-12-08T12:55 |
+| amvgg | 28 | 78,586 | 2026-12-08T13:00 |
+| elve | 28 | 138,195 | 2026-12-08T13:01 |
 
-## AMVGG completed trades: 131,377 total
+## AMVGG completed trades: 131,386 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 2,281 |
+| 2026-12-08 | 2,290 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 12:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:00 | **fatpigcorn5**: Kitty Bat (NFR), Ride-A-Pet Potion ×7 | **luvly_xio**: Kitty Bat (MFR) |
+| 13:00 | **daiisykitty**: Bunny Swirl, Alicorn ×2 | **Lilonemous**: Unicorn |
+| 13:00 | **millionmoloko**: Lion (FR), Elephant (R), Shark Puppy (FR), Nebula Snake (MFR), Slime (N) | **di44ri**: Dalmatian (FR) |
+| 13:00 | **rhian_nn08**: Cotton Candy Hat, White Chef Hat, Burger Bun Hat | **estry_alas**: Pink Heart Glasses ×2 |
+| 13:00 | **AdoptMe_noob087**: Solaris | **getsdar**: Ride-A-Pet Potion |
+| 13:00 | **mollee_qq**: Hot Doggo (R), Pig (R), Pig, Blue Dog (FR), Ghost Wolf (M), Strawberry Hatchlings, Snowball Pet (R), Arctic Dusk Dragon (R), Glormy Leo (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **kuromi_BRD**: Evil Unicorn (FR) |
+| 13:00 | **Markadrianblox**: Strawberry Shortcake Bat Dragon (NFR) | **Mika_Akkerman**: Goose (NFR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 |
+| 13:00 | **raccoonybaloony**: Crystal Egg ×18 | **Lily0426448711**: Ride-A-Pet Potion |
+| 13:00 | **krxadm3**: Crystal Egg ×18 | **Lily0426448711**: Ride-A-Pet Potion |
 | 12:55 | **KindFord8218**: Dragonfruit Fox ×2, Christmas Pudding House | **daxalikee2001**: Pink Butterfly Wings, Gold Tiara, Ezo Flying Squirrel, Teddy Bear Friend, Clockwork Mouse ×3, Ride-A-Pet Potion, Chef Hat, Security Spotlight, Paint Sealer |
 | 12:55 | **Slender202404**: Munchkin Cat (MFR), Ride-A-Pet Potion ×3, Toaster Hat | **Marat120m**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
 | 12:55 | **sashalox13345**: Cow (FR) ×2, Rainbow Maker, Turtle (FR), Chocolate Dutch Guinea Pig (N) | **rosekitten321**: Parrot (FR) |
 | 12:55 | **cu1tebun**: Strawberry Hatchlings | **Its_marmeladka0003**: Ride-A-Pet Potion ×7, Magic House Door, Pet Handler Pro Certificate, Ezo Flying Squirrel (N), Pupcicle |
 | 12:55 | **Kaylyn_xj**: Banana Hat | **Noobastik_TV3**: Chocolate Dutch Guinea Pig |
 | 12:55 | **didjdjdhdhdj**: Dalmatian (R), Arctic Reindeer (NFR), Arctic Reindeer, Undead Jousting Horse, Candicorn (R), Shark Puppy, Frostbite Bear, Brown Bear (NR) | **Riikka_Takanashiii**: Cryptid (NFR) |
-| 12:55 | **AdoptMe_noob087**: Turtle (FR) | **kotplayer333**: Pink Cat, Blue Dog, Horse (FR), Panda (FR), Griffin (NFR) |
-| 12:55 | **Red_Spider228**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×7, Pet Handler Pro Certificate | **Sleepw4lk_0**: Werewolf (R) |
-| 12:55 | **A_thena09**: Cow, Pupcicle ×2 | **Pranu145**: Goose |
-| 12:55 | **robloxer_3614**: Candy Hare (N), Majestic Pony (R), Toilet Stroller | **INTPJiwoo**: Munchkin Cat (R) |
-| 12:55 | **bunnilinix**: Rose Petal Carriage, Daisymobile, Princess Carriage, Hoverboard, Squirrel Car, Dolphin Cruiser, Jester Hat, Rain Hat, Strawberry Shortcake Bow, Clownfish, Green Amazon, Highland Cow, Peachick, Skunk, Puptune, Scarlet Butterfly, Quokka, Penguin | **0MP7D1AR7SX00**: Unicorn Cycle |
-| 12:55 | **phonky_phonkacc2**: Copycat (R) | **pinkb6ws**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 12:55 | **Dylan_87485**: Mochi Meow (MFR), Snow Cone Stand | **CAXAROK2015052**: Jester Dragon (FR) |
-| 12:55 | **yangese**: Chocolate Chip Bat Dragon (NFR), Munchkin Cat (MFR), Hedgehog (FR), Strawberry Shortcake Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (FR), Goose, Turtle (FR), Cabbit (FR), Polar Bear (NFR) | **artloveraa1**: Shadow Dragon (FR) |
-| 12:55 | **Dpisfrost0**: Owl (NFR) | **artloveraa1**: Owl (FR), Parrot (FR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Pet Handler Pro Certificate ×2 |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
