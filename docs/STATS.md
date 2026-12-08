@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 14:41 UTC by the scrape workflow._
+_Updated 2026-12-08 14:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 14:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 81,980 | 2026-12-08T14:41 |
-| elve | 28 | 144,772 | 2026-12-08T14:40 |
+| amvgg | 28 | 82,148 | 2026-12-08T14:45 |
+| elve | 28 | 144,852 | 2026-12-08T14:46 |
 
-## AMVGG completed trades: 131,803 total
+## AMVGG completed trades: 131,838 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 2,707 |
+| 2026-12-08 | 2,742 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 14:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:41 | **YTKA_StrayKids**: Peachick | **Naye0n_z**: Admin Abuse Egg ×3 |
-| 14:41 | **camiilita_7w7**: Ram (MR), Ram (M), Sushi Penguin (MFR), Spring Bunny Hood, Jester Dragon (NR) | **fluffyunicorns_932**: Copycat (MFR) |
-| 14:41 | **SUPER_GORL01**: Ocean Egg, Mythic Egg, Panda, Penguin, Bee | **Lekssa**: Ride-A-Pet Potion ×2 |
-| 14:41 | **Zirylsegovia**: Dango Penguins (NFR), Dango Penguins (N) ×2, Dango Penguins ×4, Dragonfruit Fox ×2 | **supremo_12311**: Dango Penguins (MFR) |
-| 14:41 | **jeangot19**: Christmas Pudding House, Crystal Egg | **LOLYYY_FT**: Ride-A-Pet Potion |
-| 14:41 | **wxhappy**: Ezo Flying Squirrel ×18 | **Error_606384**: Unicorn |
-| 14:41 | **EjenHarley**: Kangaroo (NFR), Crocodile (FR), Pig (FR), Munchkin Cat, Chinese Lantern | **rebipiu**: Cow (NFR) |
-| 14:41 | **Kisa_Alisa679**: Mahi Mahi (M), Blue Jay (N), Purple & Green Beads | **yudaswoiew**: Ride-A-Pet Potion |
-| 14:41 | **Tyeis_XX**: Burger Boots, Dilophosaurus | **Someone2483852**: Ride-A-Pet Potion |
-| 14:41 | **Someone2483852**: Ride-A-Pet Potion | **BravePanda4432**: Crystal Egg ×18 |
-| 14:41 | **86love_angel12**: Ride-A-Pet Potion ×2 | **nidakaw123**: Huntsman Robin (M) |
-| 14:41 | **lIIIllIllllIIIIIIII**: Dragonfruit Fox, Dango Penguins, Ezo Flying Squirrel ×4 | **HamFam1090**: Chocolate Dutch Guinea Pig ×3 |
-| 14:41 | **KsuKsuVzlomali**: Fly-A-Pet Potion ×9 | **Yukitooo123**: Tilcayo |
-| 14:41 | **basyatop12345**: Chihuahua | **M1ekyfxzz**: Maine Coon |
-| 14:41 | **Copyology**: Turtle (FR) | **Fahjiko_543017**: Fairy Bat Dragon (FR) |
+| 14:45 | **22veils**: Thorny Devil (MFR), Fly-A-Pet Potion ×2, Chef Hat, Ride-A-Pet Potion ×3 | **kanIIkor**: Robo Dog (MFR) |
+| 14:45 | **amvggacc_tra**: Leopard Shark | **getsdar**: Ride-A-Pet Potion |
+| 14:45 | **Yatziel017**: Strawberry Hatchlings | **jxxj395**: Ride-A-Pet Potion ×6, Fly-A-Pet Potion ×3 |
+| 14:45 | **claru_cla535**: Strawberry Hatchlings, Ride-A-Pet Potion | **Alina_02445**: Border Collie |
+| 14:45 | **kulveqq**: 2022 Birthday Party Hat, Unicorn Horn, 2022 Birthday Party Horn, Toaster Hat, Pink Cat Ear Headphones, Blue Cat Ear Headphones | **Gabriele143love**: Hedgehog (FR) |
+| 14:45 | **L_person21**: Balloon Unicorn (FR), Silverback Gorilla, Fly-A-Pet Potion, Sloth (R) | **varmitrof**: Rainbow Maker, Cryptid (FR) |
+| 14:45 | **Whit3_Man52**: Fly-A-Pet Potion ×7 | **meliodas999q**: Tilcayo |
+| 14:45 | **2J00Ne9**: Indian Flying Fox (MFR), Ride-A-Pet Potion ×4 | **reysabrita**: Cozy Cabin |
+| 14:45 | **Megalodon_026**: Meerkat (FR), Fly-A-Pet Potion | **laxwyxl**: Sakura Spirit (FR) |
+| 14:45 | **spacekitten163**: Ride-A-Pet Potion ×2, Mermicorn (FR), Zombie Wolf (NFR) | **pacetes41**: Goat (NFR) |
+| 14:45 | **divaa_queennn**: Fairy Bat Dragon (NFR) | **FRAD_s**: Strawberry Hatchlings (NFR) |
+| 14:45 | **Legoknight222**: Dalmatian (FR) | **Zlata_031120**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×2 |
+| 14:45 | **XxElmmzxX**: Kangaroo (FR) | **daxalikee2001**: Dragonfruit Fox ×2, Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×4 |
+| 14:45 | **whatevag1rl**: Ezo Flying Squirrel (N), Chocolate Dutch Guinea Pig, Chihuahua, Alien Eyes Hat, Bunny Ear Tiara, Peachick (N) | **divaa_queennn**: Snowball Pug (M) |
+| 14:45 | **AmberEatsChocolate**: Strawberry Shortcake Bat Dragon (FR) | **aries_uuuu1**: Strawberry Hatchlings ×5 |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
