@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 15:01 UTC by the scrape workflow._
+_Updated 2026-12-08 15:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 15:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 82,673 | 2026-12-08T15:00 |
-| elve | 28 | 145,759 | 2026-12-08T15:01 |
+| amvgg | 28 | 83,047 | 2026-12-08T15:11 |
+| elve | 28 | 146,618 | 2026-12-08T15:10 |
 
-## AMVGG completed trades: 131,893 total
+## AMVGG completed trades: 131,933 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 2,797 |
+| 2026-12-08 | 2,837 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 15:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:00 | **Eva_JenYAsha11**: Strawberry Hatchlings | **capslockaha**: Border Collie |
-| 15:00 | **ninjalegend894**: Dragonfruit Fox (M) ×9, Ezo Flying Squirrel | **mcd0isb3tter4**: Frost Dragon (FR) |
-| 15:00 | **PolinaCatLoveRoblox**: Halloween Blue Scorpion (MFR) | **mms_119**: Pupcicle (N) |
-| 15:00 | **weoiuds**: Pet Handler Pro Certificate ×9 | **OnlyMeNinik**: Ride-A-Pet Potion ×17 |
-| 15:00 | **TojiTheFroq**: Fly-A-Pet Potion ×13, Spring Bunny Hood, Butter Knife | **dfwdragonfly**: Jekyll Hydra (FR) |
-| 15:00 | **cutorkitten**: Ballet Swan (FR) | **Ladyy_Foxxx**: Red Dutch Guinea Pig |
-| 15:00 | **Frs_88xx**: Hooray ×10 | **itz_SANDY6**: Fly-A-Pet Potion |
-| 15:00 | **mengkorngs01**: Panda (FR) | **afissamuzfirah**: Fly-A-Pet Potion |
-| 15:00 | **Sksisisisiskskjssja**: Dragon (NR), Snow Owl (R), Alicorn | **afissamuzfirah**: Fly-A-Pet Potion |
-| 15:00 | **Chicken_Drumsticksss**: Crystal Egg ×15 | **Meongoriginal**: Ride-A-Pet Potion |
-| 15:00 | **Urpookie_Ria**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **m1yaaau**: Head Chef |
-| 15:00 | **Wea4ka3**: Fly-A-Pet Potion, Ride-A-Pet Potion ×5, Silverback Gorilla (R) | **amiaaaa20**: Crocodile (R) |
-| 15:00 | **LeedleX_X**: Cryptid (FR) | **samanxyxy2**: Turtle (NFR), Kangaroo (FR), Goose (R), Caterpillar (R) |
-| 15:00 | **cya_adoptmechallange**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **LeedleX_X**: Unicorn (NFR) |
-| 15:00 | **Ella116Gisela**: Cryptid (R), Shark Puppy | **venom_556704**: Haetae (FR) |
+| 15:11 | **Maksib47**: Caramelgeist, Bolt | **GagaPapa114**: Thunderfisher |
+| 15:11 | **BALLERINA_EMI**: Kiwi Kiwi ×4, Squid, Primal Kaijunior, Bubblegeist, Diamond Dragon, Glormy Crab, Skelicorn, Lynx, Huntsman Robin, Three Blind Mice | **Klaysi_flayra**: Ride-A-Pet Potion ×4 |
+| 15:11 | **mira112709**: Mythic Egg ×2 | **Miner_Beast34**: Ride-A-Pet Potion |
+| 15:11 | **mandasd34**: Mule ×2 | **sjkshwiei**: Ride-A-Pet Potion ×2, Chihuahua, Skunk |
+| 15:11 | **llanprolol1**: Giant Anteater (R) | **ImXav1er_0**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 |
+| 15:11 | **cyptiaI**: Fossil Egg | **Miner_Beast34**: Ride-A-Pet Potion |
+| 15:11 | **anihao17**: Frost Dragon (FR) ×2, Shrew (NFR), Tortuga de la Isla, Golden Lettuce | **chaxvznn**: Shadow Dragon (FR) |
+| 15:11 | **amiaaaa20**: Strawberry Hatchlings (NR) | **Arnoud_08**: Chocolate Chip Bat Dragon (FR) |
+| 15:11 | **pacetes41**: Mermicorn (FR) | **lalalou2223**: Fallow Deer (NFR) |
+| 15:11 | **lovpiix**: Unicorn (NFR), Velocirooster, Ride-A-Pet Potion, Bready Necklace, Gingerbread Reindeer (FR), Peacock, Icy Porcupine (N), Momma Moose, Ms. Muffet (M), Angus Cow, Ghost Wolf, Jumpscare (N), Rabbit (N), Bunny (N), Water Opossum | **lvenoook1**: Strawberry Hatchlings |
+| 15:11 | **xiparo**: Dragonfruit Fox ×8 | **Losiinq_Chloe**: Strawberry Hatchlings |
+| 15:11 | **dontUdare0610**: Nessie (R), Copycat (R), Ride-A-Pet Potion, Count Slothula, Tuxedo Cat (R), Burger Bear, Unicorn, Thunderfisher (N), Pro Ghost Blaster, Happy Duckling, Dolphin (N), Diamond Unicorn | **rip_kauaX99**: Elephant (R) |
+| 15:11 | **Meskinas360**: Crocodile (FR), Flamingo (R), Undead Jousting Horse (FR) | **AmelkaByczk**: Mini Pig (FR), Owlbear (NR), Fly-A-Pet Potion |
+| 15:11 | **Komo4ek_IIIePsTu**: Ranger Beaver (MFR) | **valentinaajuwu**: Chameleon (MFR) |
+| 15:11 | **Avinashd3**: Dalmatian (MFR), Albino Monkey (FR) | **Taylorisamazing127**: Shadow Dragon (FR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
