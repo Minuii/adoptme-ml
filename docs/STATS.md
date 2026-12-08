@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 20:26 UTC by the scrape workflow._
+_Updated 2026-12-08 20:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 20:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 95,022 | 2026-12-08T20:25 |
-| elve | 28 | 166,698 | 2026-12-08T20:25 |
+| amvgg | 28 | 95,177 | 2026-12-08T20:30 |
+| elve | 28 | 166,740 | 2026-12-08T20:30 |
 
-## AMVGG completed trades: 133,277 total
+## AMVGG completed trades: 133,297 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 4,181 |
+| 2026-12-08 | 4,201 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 20:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:25 | **p_awth**: Balloon Unicorn (NFR), Groundhog (MFR), Candicorn (MFR), Cherry-On-Top, Cow, Rain Cloud Hat | **rosesarelovely20**: Bat Dragon (FR) |
-| 20:25 | **s0larzxxxx**: Dango Penguins (N) ×2 | **DRA25466**: Fly-A-Pet Potion ×6 |
-| 20:21 | **xxxxxxxx01010108**: Fly-A-Pet Potion, Bolt (N) | **Luna_MasiuXolu**: Ride-A-Pet Potion ×2 |
-| 20:21 | **Itzcr2la**: Rose Quartz Glow Mega Neon Paint, Tuxedo Cat | **pluniae**: Candyfloss Mega Neon Paint |
-| 20:21 | **dhdgnldhk**: Evil Unicorn (FR), Santa Hat, Rhino, Hare, Wolf (N), Golden Tortoise Beetle (N) | **pepapepa333**: Cryptid (FR) |
-| 20:21 | **Fidelia2131415**: Axolotl (FR) | **cheekuisdabest**: Ezo Flying Squirrel ×2 |
-| 20:21 | **no_xwifi1**: Crystal Egg ×18 | **OOzzZz33**: Ride-A-Pet Potion |
-| 20:21 | **xaoichaanx**: Firefly (R) | **hjjbvrg**: Kitty Bat (R) |
-| 20:21 | **OJC_Star45**: Ride-A-Pet Potion ×15 | **Aminapro111222**: Fly-A-Pet Potion ×8 |
-| 20:21 | **seb_ihhh**: Ride-A-Pet Potion ×6 | **SOFIA_HAN7**: Frost Fury (FR) |
-| 20:21 | **vikaaxi1**: Strawberry Hatchlings (FR), Shark Puppy (FR) | **latuk_1119**: Fairy Bat Dragon (FR) |
-| 20:21 | **Whit3_Man52**: Fly-A-Pet Potion | **jaytrstd**: Turkey (R) |
-| 20:21 | **C4rla_WasTaken**: Count Slothula ×6 | **lesasham1**: Fly-A-Pet Potion |
-| 20:21 | **Brooklyn_Ohio**: Unicorn Horn ×2 | **kittyarchivies**: Cow (FR), Ride-A-Pet Potion ×5 |
-| 20:21 | **SayuPaw**: Ride-A-Pet Potion | **mxruth01**: Crystal Egg ×18 |
+| 20:30 | **denizaglioo**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×6 | **9mikoo9**: Werewolf (FR) |
+| 20:30 | **amvggtradesxniz**: Munchkin Cat (MFR), Panda (MFR) | **TralaZuza**: Fallow Deer (MFR) |
+| 20:30 | **V1RTU3LL0**: Crow (FR), Fly-A-Pet Potion | **mushroomsaremyfav2**: Alpaca (R), Peppermint Penguin, Unicorn Horn, Peppermint Penguin (R), Turtle (FR), Kangaroo (FR) |
+| 20:30 | **CloudAMs**: Crystal Egg ×18 | **XKR1ST1NAxxx**: Ride-A-Pet Potion |
+| 20:30 | **dashe4kavbb**: Fly-A-Pet Potion ×16 | **meller_salltt**: Chocolate Dutch Guinea Pig (MFR) |
+| 20:30 | **MegaJady**: Pancake Stack, Wooly Rhino | **yuinacompteban**: Shadow Wings |
+| 20:30 | **abdoosaad**: Cow (FR) | **3mm1_Cat**: Snowball Pug (MR), Jester Dragon (FR), Groundhog (R), Burger Bear, Pupcake (M), Field Mouse, Dire Wolf (M), Sunglider (NFR), Waffle Wyrm (M), Spring Bunny Feet |
+| 20:30 | **Kartkiirus**: Ride-A-Pet Potion ×2 | **Yumi_Rose8**: Fly-A-Pet Potion |
+| 20:30 | **aaliyahsadm**: Chocolate Dutch Guinea Pig (MFR) | **Artemidw**: Lion Cub (NFR), Mochi Meow (M) |
+| 20:30 | **MatiRocki**: Strawberry Hatchlings, Ride-A-Pet Potion | **Alexalwayscomeback_5**: Lion (FR) |
+| 20:30 | **iiSadMango**: Duckling Box, Angus Cow (M), Marsh Plush, Gingerbread Reindeer, Paint Sealer | **Robert_mila**: Ride-A-Pet Potion ×2 |
+| 20:30 | **Dinkarrt**: Ride-A-Pet Potion | **unicorntimedabeast**: Vanilla Penguin |
+| 20:30 | **ictor550789**: Fly-A-Pet Potion | **CherryxBloom72**: Pet Handler Pro Certificate |
+| 20:30 | **lildaminii**: Strawberry Shortcake Bat Dragon (FR) | **Poppy_KAG**: Strawberry Hatchlings ×5 |
+| 20:30 | **Im_maxandpets**: Copycat (FR), Ermine (NR), Galapagos Sea Lion (MR), Ghostly Cat (NR), Chihuahua ×3, Hooray ×3, Boohoo (N), Water Opossum (N), Golden Dragon, Sea Turtle | **CherryxBloom72**: Strawberry Hatchlings (R) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
