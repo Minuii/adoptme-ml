@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 09:26 UTC by the scrape workflow._
+_Updated 2026-12-08 09:30 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 09:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 71,647 | 2026-12-08T09:25 |
-| elve | 28 | 125,736 | 2026-12-08T09:25 |
+| amvgg | 28 | 71,797 | 2026-12-08T09:30 |
+| elve | 28 | 125,765 | 2026-12-08T09:30 |
 
-## AMVGG completed trades: 130,659 total
+## AMVGG completed trades: 130,686 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,563 |
+| 2026-12-08 | 1,590 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 09:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:25 | **GHALA704**: Unicorn Horn, Alley Cat, Pink Cat Ear Headphones | **Xx_lxmwXx**: Fallow Deer (NFR) |
-| 09:25 | **Auroraiiou_1**: Happy Duckling (MR), Harp Seal | **806abby**: Arctic Fox (FR), Fly-A-Pet Potion |
-| 09:25 | **Gillit_ariii**: Dragonfruit Fox | **Betman0097**: Candy Hare |
-| 09:25 | **harpsealpaws**: Unicorn Horn, Peppermint Penguin (NFR) | **Clngybunnii**: Christmas Pudding Pup (MFR), Munchkin Cat (MFR) |
-| 09:25 | **Timur_djan15**: Mushroom Friend (NR) | **Yumi_Rose8**: Ride-A-Pet Potion ×3 |
-| 09:25 | **wi0qwi**: Garden Snake (NR), Chanekeh (N), Shetland Pony Dark Brown, Mistletroll, Blue Butterfly | **Redfewk**: Ride-A-Pet Potion |
-| 09:25 | **Yumi_Rose8**: Ride-A-Pet Potion ×2 | **CalixsAltgaming**: Harp Seal (R) |
-| 09:25 | **CoolSomeboy38**: Ezo Flying Squirrel ×16 | **kanIIkor**: Fly-A-Pet Potion |
-| 09:25 | **xiparo**: Hooray ×5 | **rwonin**: Ride-A-Pet Potion |
-| 09:25 | **yanchik0067**: Arctic Reindeer (R) | **gjeijke132**: Alpaca (FR), Arctic Fox (R), Frost Fury (FR), Red Squirrel (R) |
-| 09:25 | **Itz_irchik2**: Werewolf (FR) | **FunnyCorpze**: Haetyphoon ×7 |
-| 09:25 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12 | **karakyla20**: Ride-A-Pet Potion |
-| 09:25 | **zyl0ttie_0rr**: Arctic Fox (R), Arctic Dusk Dragon (R), White Sand Dollar | **SuperIndo_123**: Crocodile (R) |
-| 09:25 | **SubtoDeathlySword**: Giant Panda (FR), Christmas Pudding Pup (MFR), Strawberry Hatchlings | **lockefoo**: Owl (FR) |
-| 09:25 | **Chossaae**: Ezo Flying Squirrel (N) ×3 | **avokado_6001**: Fly-A-Pet Potion |
+| 09:30 | **roblox_lemon02OU**: Ride-A-Pet Potion ×2 | **linksss12401**: Ezo Flying Squirrel ×16 |
+| 09:30 | **flower_1851**: Brown Springer Spaniel (FR) | **JuniorGok**: Fly-A-Pet Potion |
+| 09:30 | **Xxsunflower_watherxX**: Spinosaurus (NFR) | **Tris_someone**: Fly-A-Pet Potion ×3 |
+| 09:30 | **tutpickk**: Dango Penguins ×9 | **igaao**: Strawberry Hatchlings |
+| 09:30 | **1264Foxs**: Harp Seal (N) | **wths1n**: Fly-A-Pet Potion ×3 |
+| 09:30 | **Elpepeexd2134**: Fly-A-Pet Potion | **Appelkruimell**: Ancient Dragon (M) |
+| 09:30 | **fygramvgg**: Lion Cub (MFR), Puffer Fish (MFR) ×2, Yeti (MFR), Dragonfruit Fox (N), Blue Ringed Octopus (MR), Black Macaque (MFR) | **Yuikncaas**: Owl (FR) |
+| 09:30 | **Tolsti131**: Wolpertinger (NR) | **candyocean_1**: Sasquatch (N), Wolpertinger (N) |
+| 09:30 | **ldfeeode**: 2D Box ×3, Royal Fairytale Egg ×2, Tanuki, Throwback Egg ×3 | **hkjdgkvjvjcgs**: Ride-A-Pet Potion |
+| 09:30 | **moonlightnovax**: Strawberry Tortle (R) | **sweetlilk64**: Haetyphoon ×4 |
+| 09:30 | **DeyzziXD**: Ezo Flying Squirrel ×10 | **ilgattonelcamino**: Ride-A-Pet Potion |
+| 09:30 | **Yumi_Rose8**: Ride-A-Pet Potion ×2 | **derka_love**: Flaming Fox (R) |
+| 09:30 | **Tanya52005**: Ride-A-Pet Potion | **Wherears**: King Bee (FR) |
+| 09:30 | **Julee_Lov**: Turtle (FR), Giant Anteater, Fly-A-Pet Potion | **carl1982uei**: Alpaca |
+| 09:30 | **seb_ihhh**: Ezo Flying Squirrel ×18 | **MakiraLive**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
