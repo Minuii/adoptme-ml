@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 00:55 UTC by the scrape workflow._
+_Updated 2026-12-08 01:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 00:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 53,716 | 2026-12-08T00:55 |
-| elve | 28 | 94,868 | 2026-12-08T00:55 |
+| amvgg | 28 | 53,925 | 2026-12-08T01:00 |
+| elve | 28 | 94,962 | 2026-12-08T01:01 |
 
-## AMVGG completed trades: 129,281 total
+## AMVGG completed trades: 129,294 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 185 |
+| 2026-12-08 | 198 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 00:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:00 | **Robloxiant7s9h4u0b**: Fire Stallion ×2 | **MINICHIPS2345**: Clockwork Mouse ×5 |
+| 01:00 | **blackaquamarine**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **patasconqueso242**: Strawberry Tortle |
+| 01:00 | **Ar0neo**: Milk Choccybunny (N) ×8, Pinkypillar (N) ×5, Thunderfisher ×3, Pomeranian ×2 | **dnei30fast**: Ride-A-Pet Potion |
+| 01:00 | **TheNxxnQueen**: Snowball Pug (MFR) | **scoobydoo3452**: Ezo Flying Squirrel (M) ×2 |
+| 01:00 | **Dr3mi4000**: Black Springer Spaniel (MFR), Panda (NFR) | **samuelcrak265**: Strawberry Hatchlings ×2 |
+| 01:00 | **Alasks15**: Dragonfruit Fox (NFR), Copycat (R) | **lilbugnumber1**: Strawberry Hatchlings (FR) |
+| 01:00 | **ALTACCOUNTTT435**: Ezo Flying Squirrel ×15 | **Elmasinsano_392**: Ride-A-Pet Potion |
+| 01:00 | **aden345683255**: Balloon Unicorn (FR), Alpaca (R), Werewolf (FR), Sheeeeep (R) | **CamilleandJustina100**: Cryptid (FR), Cryptid (R) |
+| 01:00 | **1an4hn**: Little Lamb ×4, Clumpty ×3 | **vryxsian**: Little Lamb (N) |
+| 01:00 | **koorqn**: Ibex (NR) | **stitchisntpreppy**: Ride-A-Pet Potion |
+| 01:00 | **Xx_WRAITHINFERNOSONI**: Turtle (FR) | **sweetn6thing**: Siamese Cat (FR) |
+| 01:00 | **VICTOR_AV01**: Balloon Unicorn (FR), Cryptid (NFR), Arctic Fox (NFR), Halo, Candicorn | **2dragondudes3**: Giraffe (FR), Cryptid |
+| 01:00 | **luis_juega5**: Ride-A-Pet Potion ×11 | **dnei30fast**: Fly-A-Pet Potion ×6 |
 | 00:50 | **Pancakes7240**: Cryptid (FR) | **yuiisigoodboy**: 2022 Birthday Party Hat ×2, Unicorn Horn ×2, 2022 Birthday Confetti Cannon, Spring Bunny Hood ×2, Spring Bunny Nose, Goth Shoes |
 | 00:50 | **FruityDaSooty**: Leopard Cat (M) | **elproXD_7v7**: Hooray ×12 |
-| 00:50 | **siesie09_x**: Cabbit (NFR), Unicorn Horn, Irish Water Spaniel, Spring Bunny Nose, Ride-A-Pet Potion | **sww_tea**: Alpaca (NFR) |
-| 00:50 | **xtb_AlphaAceCore**: Paint Sealer | **Rital_qwqm**: Bobageist ×2 |
-| 00:50 | **strawb3rry_220**: Axolotl (R), Alicorn | **logyin_8**: Dragonfruit Fox |
-| 00:50 | **yebooji**: Siamese Cat (FR), Unicorn (MFR), Pretty Pony (NFR), Pupcake (NFR), Gumball Caterpillar (MR) | **IsGodGat**: Strawberry Shortcake Bat Dragon (FR) |
-| 00:50 | **itsbeaspeciale**: Nessie (MFR), 2022 Birthday Party Hat, Rain Cloud Hat, Pancake Stack | **Ush_8044**: Haetae (FR) |
-| 00:50 | **dr1foreman**: Cryptid (FR), Ride-A-Pet Potion | **dumme_kiwi**: Alpaca (NFR) |
-| 00:50 | **c00kie_l0l1**: Ram (MFR), Ride-A-Pet Potion ×3 | **axiokowi**: Vampire Dragon (NFR) |
-| 00:50 | **Expiredsprinkles13**: Pilot Gull (M) | **XxBspGirliiixX**: Ezo Flying Squirrel ×2 |
-| 00:50 | **Hiiibyeee298**: Balloon Unicorn (FR), Cabbit (FR), Lion Cub (R), Dango Penguins (M), Dango Penguins (N) ×2, Harp Seal (N), Christmas Pudding Pup, Clementine Owl (M), Fly-A-Pet Potion, Strawberry Shortcake Bow, Purple Heart Glasses, Eaten Donut, Pink Butterfly Wings, Choco Penguin (M) | **meisluvadoptme**: Frost Dragon (FR) |
-| 00:50 | **unipupssi**: Leopard Cat, Gecko | **jsvngou**: Binturong |
-| 00:50 | **Angelbatista_me2**: Werewolf (NFR) ×2, Kookaburra (NFR), Arctic Dusk Dragon (FR) | **theseller63**: Cryptid (FR) |
-| 00:50 | **Kyrae_onatirade**: Dragonfruit Fox (N) ×3, Dragonfruit Fox ×4, Cattuccino ×2 | **hellofriendnicetome**: Dragonfruit Fox (M) |
-| 00:50 | **happyfluffy510**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×5 | **Gatitaunicornio10111**: Rain Cloud Hat |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
