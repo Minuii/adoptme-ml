@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 23:11 UTC by the scrape workflow._
+_Updated 2026-12-08 23:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 23:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 100,594 | 2026-12-08T23:11 |
-| elve | 28 | 177,333 | 2026-12-08T23:10 |
+| amvgg | 28 | 100,773 | 2026-12-08T23:15 |
+| elve | 28 | 177,433 | 2026-12-08T23:16 |
 
-## AMVGG completed trades: 133,878 total
+## AMVGG completed trades: 133,899 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 4,782 |
+| 2026-12-08 | 4,803 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 23:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:11 | **oso_toilet**: Orchid Butterfly (R) | **ToMuchCats22**: Shark Puppy (NFR), Undead Jousting Horse (FR), Hare (NR), Pink Cat Ear Headphones, Ice Cream Hermit Crab, Sasquatch (NFR) |
-| 23:11 | **onyx11414**: Fly-A-Pet Potion, Ride-A-Pet Potion ×5 | **azxpredxtorn**: Dragonfruit Fox (N) |
-| 23:11 | **Potato_potatoes100**: Strawberry Hatchlings (MFR), Ballet Swan (MFR), Jekyll Hydra (NR), Aurora Fox (MFR), Royal Mistletroll | **EGY_a7med1**: Owl (NFR) |
-| 23:11 | **kishabyea**: Cattuccino | **themudwizard**: Ezo Flying Squirrel ×2 |
-| 23:11 | **talilols**: Dragonfruit Fox, Mummy Spider ×3, Black Kite | **Elmasinsano_392**: Dragonfruit Fox |
-| 23:11 | **talilols**: Dragonfruit Fox, Kelp Hunter, Pomeranian | **Elmasinsano_392**: Dragonfruit Fox |
-| 23:06 | **00dolls**: Solar Burst Mega Neon Paint | **ddqnii**: Ride-A-Pet Potion |
-| 23:06 | **jiggle_wiggle132**: Fly-A-Pet Potion | **wths1n**: Ride-A-Pet Potion ×2 |
-| 23:06 | **feliyammr**: Fly-A-Pet Potion | **wths1n**: Ride-A-Pet Potion ×2 |
-| 23:06 | **jiggle_wiggle132**: Fly-A-Pet Potion ×2 | **wths1n**: Ride-A-Pet Potion ×4 |
-| 23:06 | **v4lhrtt**: Candicorn (NFR), Gecko (MFR) | **Vicloqe**: Strawberry Hatchlings ×4 |
-| 23:06 | **overboiled_jolmust**: Strawberry Shortcake Bat Dragon (MFR), Chocolate Chip Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (NFR), Goose (NFR) | **zafe28**: Frost Dragon (FR), Undead Jousting Horse (MFR), Munchkin Cat (NFR) |
-| 23:06 | **EmxraldL0L**: Unicorn | **chugun1253**: Ride-A-Pet Potion |
-| 23:06 | **NAHOYAKAWATA1237**: Mermicorn (NFR), Halloween White Ghost Dragon | **obvangelica**: Ballet Swan (MFR) |
-| 23:06 | **Noyniya**: Woolly Mammoth (N), Bison (N) | **iuniblak0**: Ride-A-Pet Potion |
+| 23:15 | **BadBabyRyRy9**: Werewolf (FR), Cherry-On-Top | **JustMeYito**: Blue Egg |
+| 23:15 | **Urf4v_earthling**: Tortuga de la Isla (MFR), Lion Cub (MFR), 2022 Birthday Party Horn, Hare (MFR), Copycat (MFR), Chocolate Dutch Guinea Pig (M) | **Thebossoflaughter**: Winged Tiger (MFR), Shark Puppy (MFR), Ring-Tailed Lemur (MFR) |
+| 23:15 | **gyov_2008**: Crystal Egg ×18 | **mlskogen**: Ride-A-Pet Potion |
+| 23:15 | **WeAreTheStars_3**: Strawberry Hatchlings ×3 | **incursura**: Cow (FR) |
+| 23:15 | **AnaPugYT**: Ride-A-Pet Potion | **Chicken_Drumsticksss**: Crystal Egg ×18 |
+| 23:15 | **GloomyBoo67**: Golden Albatross (R) | **SierraPlayzADM**: Retired Egg ×16, Sunglider |
+| 23:15 | **HeartsForEli_1406**: Burger Boots | **themudwizard**: Ezo Flying Squirrel (N), Ezo Flying Squirrel ×2 |
+| 23:15 | **mlbpuppy**: Pet Handler Pro Certificate | **KitKat_435**: Ride-A-Pet Potion ×2 |
+| 23:15 | **milagra_phoenix**: Dragonfruit Fox, Ride-A-Pet Potion ×2 | **fruiitycatss**: Ballet Swan |
+| 23:15 | **lilmlp**: Unicorn Horn ×2 | **Violetsrose0**: Jellyfish (R), Sugar Glider |
+| 23:15 | **Danielereydelmundo**: Munchkin Cat (FR), Lava Dragon (R) | **bleedquiet**: Strawberry Hatchlings (FR) |
+| 23:15 | **lba_fofe**: Frost Dragon (FR) ×2, Evil Unicorn (FR) | **21kStock**: Parrot (NFR) ×2 |
+| 23:15 | **GorobetsZP**: Grim Dragon (FR) | **01xfzv**: Kangaroo (FR), Ride-A-Pet Potion |
+| 23:15 | **Lisanka_pon**: Ride-A-Pet Potion ×6 | **prensesecya**: Frost Fury (FR) |
+| 23:15 | **iklerka7228**: Walrus, Sado Mole, Robin, Kid Goat, Hopbop, Dirty Ducky, Magpie, Ocelot ×2, Kelp Raider, Chanekeh ×2, Castle Hermit Crab, Waffle Wyrm | **pinkysworn**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
