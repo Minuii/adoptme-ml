@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 10:01 UTC by the scrape workflow._
+_Updated 2026-12-08 10:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 10:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 72,750 | 2026-12-08T10:00 |
-| elve | 28 | 127,398 | 2026-12-08T10:01 |
+| amvgg | 28 | 73,049 | 2026-12-08T10:11 |
+| elve | 28 | 128,145 | 2026-12-08T10:10 |
 
-## AMVGG completed trades: 130,766 total
+## AMVGG completed trades: 130,788 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,670 |
+| 2026-12-08 | 1,692 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 10:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:00 | **FruitcakeSEALS**: Chocolate Dutch Guinea Pig (MFR), Chocolate Chow-Chow (MFR), Happy Duckling (MFR), Cherry-On-Top, Toaster Hat, Spring Bunny Nose, Strawberry Hat, 2022 Birthday 5 Badge | **Nayra2011crak**: Honey Badger (MFR) |
-| 10:00 | **QMekaa354**: Arctic Dusk Dragon (R) | **RayyD3nn**: Fly-A-Pet Potion ×2 |
-| 10:00 | **l4vcina**: Fairytale Egg ×9 | **kid1ssi**: Paint Sealer |
-| 10:00 | **abscbngma123456**: Ezo Flying Squirrel ×18 | **gggpppgggppp1**: Ride-A-Pet Potion |
-| 10:00 | **adoptmel781**: Pain au Chat ×6 | **Galaxy_Princess8908**: Ride-A-Pet Potion |
-| 10:00 | **robloxer_3614**: Irish Water Spaniel (R) | **blu3berr1z_areBlu3**: Candy Hare (N) |
-| 10:00 | **Aliya_nothere**: S'mores Raccoon (MFR) | **Niruch_Bearly**: Sakura Spirit (NFR) |
-| 10:00 | **Lili131808**: Chihuahua (N), Wolf | **Koto2920**: Ride-A-Pet Potion |
-| 10:00 | **akitoyerszx**: Bunny (MR) | **Koto2920**: Ride-A-Pet Potion |
-| 10:00 | **ugor1985**: Sea Turtle, Alicorn, Squid, Ancient Dragon | **josselynix**: Ride-A-Pet Potion |
-| 10:00 | **sk1ttels4**: Strawberry Shortcake Bat Dragon (FR) | **HBT_5o5n6bcsjk**: Fairy Bat Dragon (FR), Pig (NFR) |
-| 10:00 | **Lavender_queen00**: Cryptid (FR), Cabbit (NFR), Strawberry Hatchlings ×2 | **terrylonsoyjerry**: Royal Mistletroll (MFR) |
-| 10:00 | **kaayyla000**: Peppermint Penguin (FR), Hare, Dragonfruit Fox | **chhcciijjjkk**: Munchkin Cat (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 10:00 | **louy_tm1**: Blossom Snake (NR) | **Tris_someone**: Fly-A-Pet Potion |
-| 10:00 | **prithvirocksforever**: Kangaroo (R), Ride-A-Pet Potion ×3 | **fenekitfixismymain**: Toaster Hat ×2 |
+| 10:11 | **Ilvyrue**: Cryptid (FR), Owl (FR), Giant Anteater (MFR), Giraffe Hat, Unicorn Horn, Spring Bunny Hood | **hiddenssouls**: Owl (NFR) |
+| 10:11 | **Sosoooosososs**: Cryptid (FR), Kangaroo (FR), Flamingo (R) | **mylifewouldmatter**: African Wild Dog (FR) |
+| 10:11 | **sweetie_pi48**: King Penguin (F), Shiver Wolf | **AcuteRasberry**: 2D Kitty |
+| 10:11 | **cpenk3211**: Ice Cream Cone Hat | **bubbleyish**: Fly-A-Pet Potion ×3 |
+| 10:11 | **lockefoo**: Giant Anteater (MFR), Field Mouse (MFR), Moose Calf (MFR) | **JerryTheBaddest1**: Frost Dragon (FR) |
+| 10:11 | **lakaishaisthebest**: Pink Hightops, Flying Fairy, Candy Corn Hat, Kid Goat (N), Stitches (N), Albatross, Skelicorn, Stray Cat Dragon, Ancient Dragon | **XzBlad3v7Craz33zX**: Banana Hat |
+| 10:11 | **yearstay**: Bunny Swirl, Cozy Mistletroll, Hummingbird, Koala (R), Chipmunk | **hihihihihi66984**: Bunny Swirl (N) |
+| 10:11 | **ballerin0cappuccin02**: Frost Fury (NFR), Sushi Penguin (MFR) | **ilovegachav3**: Cow (FR) |
+| 10:11 | **andro012233**: Cryptid (FR) | **uwvyuu**: Puffin (MFR), Cow (FR) |
+| 10:11 | **niceplayeruwu**: Ride-A-Pet Potion | **lisa_80517**: Duckling Box |
+| 10:11 | **s_ixu**: Candyfloss Chick | **Ilovdsonics**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
+| 10:11 | **clearlythorn**: Pupcicle, Pain au Chat | **Island_Fan914**: Pupcake |
+| 10:11 | **wskdaks**: Candicorn (R) | **Not_CupcakeCrystal**: Frost Fury (FR), Unicorn (NR), Dango Penguins ×2, Fly-A-Pet Potion, Pet Handler Pro Certificate |
+| 10:11 | **Ri3verr**: Rain Cloud Hat, Frostbite Bear and Cub Animated Sticker | **pecrylover123**: Dragonfruit Fox ×10 |
+| 10:11 | **folkhappy1ove**: Alley Cat | **getsdar**: Pancake Stack |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
