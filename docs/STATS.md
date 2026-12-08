@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 00:01 UTC by the scrape workflow._
+_Updated 2026-12-08 00:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 00:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 51,361 | 2026-12-08T00:00 |
-| elve | 28 | 90,881 | 2026-12-08T00:01 |
+| amvgg | 28 | 51,779 | 2026-12-08T00:11 |
+| elve | 28 | 91,940 | 2026-12-08T00:10 |
 
-## AMVGG completed trades: 129,107 total
+## AMVGG completed trades: 129,160 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 11 |
+| 2026-12-08 | 64 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 00:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:00 | **rupevick**: Crow (FR), Lion (FR), Ride-A-Pet Potion | **Spooky_Aniyah**: Parrot (FR) |
-| 00:00 | **Tildurvildurhajkalas**: Latte Kitsune (MFR), Snow Monkey (MFR), 2022 Birthday Party Hat, Tiny Wings | **Ush_8044**: Alpaca (NFR) |
-| 00:00 | **emiliachanowo**: Cow (FR) ×2, Turtle (FR) | **Mari05038**: Evil Unicorn (FR) |
-| 00:00 | **Belinka_200**: Evil Unicorn (FR), Cow (FR), Frostbite Bear (R), Christmas Pudding Pup (R), Ride-A-Pet Potion ×12, Fly-A-Pet Potion | **Mari05038**: Parrot (FR) |
-| 00:00 | **iellyzavt**: Frostbite Bear and Cub Animated Sticker | **LeLegirltheboss**: Slothula Transformation Animated Sticker |
-| 00:00 | **Ush_8044**: Latte Kitsune (MFR), Snow Monkey (MFR), 2022 Birthday Party Hat, Tiny Wings, Toy Poodle (M) | **kaylamicmi**: Haetae (FR) |
-| 00:00 | **zzingzzing090221**: Cow (FR) | **glbfutb**: Fly-A-Pet Potion ×18 |
-| 00:00 | **hallel1240**: Bat Dragon (FR) | **guillemoran**: Crow (FR), Parrot (NFR), Parrot (FR), Turtle (FR), African Wild Dog (FR) |
-| 00:00 | **P50**: Golden Lettuce, Mole (M) | **oh_eql**: Moon Rabbit (NFR) |
-| 00:00 | **Melocotonrancio**: Unicorn | **RaposoBtB**: Sushi Penguin |
-| 00:00 | **Lurora17**: Aussie Egg | **Jhonell_ROBLOX**: Guardian Lion (NFR) |
-| 23:50 | **RosalinaUwU200**: Ride-A-Pet Potion ×18 | **Vickykun123lo**: Kangaroo (FR) |
-| 23:50 | **UltttraHamsterGang**: Ranger Beaver (MFR) | **gabsotuff**: Strawberry Hatchlings |
-| 23:50 | **Bex0100**: Copycat (MFR) ×3 | **0vjake**: Frost Dragon (FR) |
-| 23:50 | **Fr0stVen0mLava199038**: Llama (MFR), Emperor Gorilla (R), Strawberry Hatchlings | **4evxer**: Strawberry Hatchlings (NFR) |
+| 00:11 | **dumme_kiwi**: Giant Panda (FR), Border Collie (MFR), Halo, Aurora Fox (MFR), Goose (R), Ride-A-Pet Potion ×3 | **Ems090311**: Balloon Unicorn (FR), Alpaca (NFR), Parrot (FR) |
+| 00:11 | **sarifley**: Pancake Stack | **XxXPanda_Gamer586**: Solaris (FR) |
+| 00:11 | **dimon221221332**: Ezo Flying Squirrel (M) | **iuniblak0**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 00:11 | **awita_92729**: Tiny Wings, Great Pyrenees (MR), Kappakid (M) | **thayla_karin3**: Goat (NR) |
+| 00:11 | **SammyTwT**: Candicorn (FR) | **glbfutb**: Christmas Pudding Pup (NFR), Ride-A-Pet Potion |
+| 00:11 | **elproXD_7v7**: Hooray ×12 | **Lumina20265**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 00:11 | **cutetel350**: Ezo Flying Squirrel ×13 | **Poliehxo**: Ride-A-Pet Potion |
+| 00:11 | **00dolls**: Kiwi Kiwi ×4 | **iuniblak0**: Pet Handler Pro Certificate |
+| 00:11 | **Mewwmemmemddmdms**: Evil Unicorn (FR), Ride-A-Pet Potion | **AL1C3W0RLDD**: Crocodile (FR) ×2, Crocodile (R), Flamingo (R), Kangaroo (FR), Sugar Glider |
+| 00:11 | **iluvmybfem**: Goose | **Rakiysha1**: Unicorn Horn, Spring Bunny Hood, Tiny Wings |
+| 00:11 | **Rakiysha1**: Bready Necklace | **sujokei**: German Shepherd |
+| 00:11 | **xxsunnydayzxxOwO**: Giant Panda (FR) | **aitana_aiii**: Alley Cat (MFR), Harp Seal (MFR), Flaming Fox (MFR), French Bulldog (MFR) |
+| 00:11 | **kyovd1r**: Strawberry Hatchlings, Strawberry Hatchlings (R) | **Kaiser15LUCKYspins**: Turtle (FR) |
+| 00:11 | **Mjplayz_am**: Owl (FR), Frostbite Bear (NFR), Frostbite Bear (N) | **sleepy_s0ren**: Frost Dragon (FR) |
+| 00:11 | **Mcdonaldsofaustralia**: Owl (FR) | **kaylamicmi**: Turtle (MFR), Turtle (NFR), Turtle (NR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
