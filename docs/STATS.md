@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 09:01 UTC by the scrape workflow._
+_Updated 2026-12-08 09:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 09:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 70,847 | 2026-12-08T09:00 |
-| elve | 28 | 124,193 | 2026-12-08T09:01 |
+| amvgg | 28 | 71,194 | 2026-12-08T09:10 |
+| elve | 28 | 124,903 | 2026-12-08T09:10 |
 
-## AMVGG completed trades: 130,612 total
+## AMVGG completed trades: 130,626 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,516 |
+| 2026-12-08 | 1,530 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 09:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:11 | **Fmadfs**: Dragonfruit Fox (R) | **ReoPoji**: Ride-A-Pet Potion ×2 |
+| 09:11 | **BMWSHKA666**: Cryptid (FR), Pancake Stack ×2, Spring Bunny Nose | **Hueueihicwbcbgjgu**: Candicorn (MFR) |
+| 09:11 | **sorrowpage**: Ride-A-Pet Potion | **Lemonxnwn**: Chihuahua ×6 |
+| 09:11 | **aruunitaa**: River ×2 | **Frs_88xx**: Ride-A-Pet Potion |
+| 09:11 | **hiyuki_404**: Candyfloss Chick (FR), Werewolf (R), Ride-A-Pet Potion | **5689kgf02**: Goose (FR) |
+| 09:11 | **Viloids1067**: Alpaca (NFR), Bunny Swirl (NR), S'mores Raccoon (N), Ride-A-Pet Potion, Winged Horse (FR) | **varmitrof**: Candicorn (MFR) |
+| 09:11 | **wxollii**: Fly-A-Pet Potion ×2 | **ImANiceDude_J**: Koi Carp (M) |
+| 09:11 | **leaguillermo0122**: Giraffe (FR) | **dollxx_zz**: Cryptid (FR) ×2, Cryptid (R), Jester Dragon (NFR), Candicorn (R), Kangaroo (FR) |
+| 09:11 | **prsahdc**: Dalmatian (FR), Dragonfruit Fox (FR), Gemstone Egg, Royal Fairytale Egg, Black-Footed Ferret (N), Ms. Muffet (M), Kitty Bat, Little Lamb (N), Purrowl, Christmas Spirit | **nic0l3xxe**: Strawberry Hatchlings (NFR) |
+| 09:11 | **cspy_ww**: Strawberry Shortcake Bat Dragon (R) | **xjamiebond**: Strawberry Hatchlings ×2, Strawberry Hatchlings (R) |
+| 09:11 | **Mufubunny**: Kitty Bat (MFR), General Sheepdog (MFR) | **raeshiia**: Rain Cloud Hat |
+| 09:11 | **optibulbulprides**: Copycat (NFR) | **PandaHazeSkater2018**: Turtle (FR) |
+| 09:11 | **Xnixht**: Siamese Cat (R), Ride-A-Pet Potion | **egg_eggy1234**: Siamese Cat (FR) |
+| 09:11 | **sweetpinkcryptid**: Strawberry Hatchlings, Stray Cat Dragon (N) | **kishabyea**: Strawberry Hatchlings |
 | 09:00 | **AsawaNi_Tsukii**: Cabbit (FR), Zombie Wolf, Ram | **TulipPetal_1**: Peppermint Penguin (FR) |
-| 09:00 | **Ghxstlyr1n**: Owlbear, German Shepherd (N) | **florence_23111**: Dragonfruit Fox, Dango Penguins ×4, Ride-A-Pet Potion, Hamster, Dire Wolf ×4 |
-| 09:00 | **TulipPetal_1**: Peppermint Penguin (FR) | **w1w1w_1010**: Cow (FR) |
-| 09:00 | **serina123199**: Cryptid (FR), Cow (FR), Ride-A-Pet Potion | **Monarchwyaate**: African Wild Dog (FR) |
-| 09:00 | **Hearts4Jay108**: Harp Seal, Chihuahua, Stitches (N), Dire Wolf, Ezo Flying Squirrel | **folkhappy1ove**: Shiver Wolf (R), Chocolate Dutch Guinea Pig |
-| 09:00 | **vivvlly**: African Wild Dog (R) | **Monarchwyaate**: Crow (FR) |
-| 09:00 | **Markadrianblox**: Arctic Hare (M) | **folkhappy1ove**: Fly-A-Pet Potion |
-| 09:00 | **folkhappy1ove**: Crystal Egg ×18 | **Diona_0703**: Ride-A-Pet Potion |
-| 09:00 | **6_zeb**: Crow (FR), Arctic Reindeer (FR), Arctic Fox (FR), Pet Handler Pro Certificate, Stygian Owl (M) | **mae_loveuwu**: Owl (FR) |
-| 09:00 | **j_dy0810**: Dango Penguins (MFR), Ride-A-Pet Potion ×5 | **LOUIZELLI2**: Goose (FR) |
-| 09:00 | **gosha_sovkaA**: Cryptid (FR), Strawberry Shortcake Bat Dragon (FR) | **c_ischeese**: Parrot (FR) |
-| 09:00 | **erickproari**: Ezo Flying Squirrel ×16 | **123817cide**:  |
-| 09:00 | **Aghsgehsn**: Turtle (FR), Turtle (NFR), Mermicorn (FR), Ride-A-Pet Potion ×4, Pig (FR) | **rkdwlgh0104**: Cryptid |
-| 09:00 | **dedene123r32**: Turtle (NFR), Fly-A-Pet Potion ×3 | **gwskcn**: Dalmatian (FR) |
-| 09:00 | **Firefrtho12**: Chocolate Chip Bat Dragon (FR) ×10, Strawberry Shortcake Bat Dragon (FR) ×2 | **Ajbojoapple**: Shadow Dragon (FR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
