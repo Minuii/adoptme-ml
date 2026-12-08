@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 08:01 UTC by the scrape workflow._
+_Updated 2026-12-08 08:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 08:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 68,872 | 2026-12-08T08:00 |
-| elve | 28 | 120,810 | 2026-12-08T08:01 |
+| amvgg | 28 | 69,208 | 2026-12-08T08:11 |
+| elve | 28 | 121,642 | 2026-12-08T08:10 |
 
-## AMVGG completed trades: 130,464 total
+## AMVGG completed trades: 130,488 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,368 |
+| 2026-12-08 | 1,392 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:00 | **sw4ggy_kat1**: Ride-A-Pet Potion | **gogolchmogol82**: 2D Kitty, Cattuccino (N) |
-| 08:00 | **Celestialdoggi**: Cryptid (FR), Copycat (NR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Candicorn (FR) | **SmonHrra**: Giant Panda (R) |
-| 08:00 | **muniradypa**: Kangaroo (R) | **Wolde899**: Strawberry Hatchlings, Copycat |
-| 08:00 | **lemonadexx1**: Candicorn (NFR) | **kva3626**: Strawberry Shortcake Bat Dragon (FR) |
-| 08:00 | **M7XX2007**: Giant Panda (FR), Unicorn Horn, Fly-A-Pet Potion | **lucaMT967**: Parrot (FR) |
-| 08:00 | **a1ondrxa**: Balloon Unicorn (NFR), 2022 Birthday Cake, 2022 Birthday Cupcake Shoes, Unicorn Backpack | **adxornatx**: Giant Panda (NFR) |
-| 08:00 | **dturuyrufnnytd**: Giant Panda (NFR) | **adxornatx**: Balloon Unicorn (NFR), 2022 Birthday Cake |
-| 08:00 | **XValt1X**: Pet Handler Pro Certificate, Ratatoskr (N) | **DrendyRobLox**: Ride-A-Pet Potion ×2 |
-| 08:00 | **margini_mini**: Winged Tiger (NFR), Ice Cream Hermit Crab, Harp Seal | **LORDOFKITTENS1**: Turtle (NFR) |
-| 08:00 | **whosliae**: Fly-A-Pet Potion, Ride-A-Pet Potion ×7 | **Fmadfs**: Arctic Fox (R) |
-| 08:00 | **Nikolfamely7**: Spring Bunny Hood | **milesgabrie12**: Fly-A-Pet Potion ×2 |
-| 08:00 | **Crazy_Wolfien**: Majestic Pony (MFR), Papa Moose | **megamatchacat**: Fairy Bat Dragon, Turtle (FR) |
-| 08:00 | **Icecream567436**: Fly-A-Pet Potion ×5 | **axsrepis1999**: Arctic Fox (FR) |
-| 07:55 | **StormRiderMax9**: Capricorn (MFR), Cerberus (MFR), Diamond Unicorn (MFR), Octopus (MFR), Magma Snail (MFR), Golden Unicorn (MFR), Giant Blue Scarab (MFR) ×2, Indian Flying Fox (MR), Nautilus (MR) | **luxsdomain**: Cryptid (FR) |
-| 07:55 | **Rd2wmo0n**: Capricorn (MFR), Cerberus (MFR), Octopus (MFR), Snow Owl (MFR), Diamond Unicorn (MFR), Giant Blue Scarab (MFR) ×2, Nautilus (MR), Indian Flying Fox (MR), Magma Snail (MFR), Golden Unicorn (MFR) | **StormRiderMax9**: Cryptid (FR) |
+| 08:11 | **gyov_2008**: Ezo Flying Squirrel ×15 | **Mr_iziponik**: Ride-A-Pet Potion |
+| 08:11 | **elcob65**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **DANGER_ZONE998**: Strawberry Hatchlings |
+| 08:11 | **P50**: Crystal Egg ×16 | **bobamilkshake**: Tuxedo Cat |
+| 08:11 | **smooike**: Ezo Flying Squirrel ×12 | **Chancey_Kawaii**: Ride-A-Pet Potion |
+| 08:11 | **vampixxx00**: Clockwork Mouse (M) | **Ilove_meandme1239**: Ride-A-Pet Potion |
+| 08:11 | **Diaryofawimpykis3**: Chocolate Chip Bat Dragon (FR), Goose (FR), Grim Dragon (FR), Majestic Pony (NFR) | **Chenruanfu3**: Cryptid (FR) |
+| 08:11 | **dungeondragons_11**: Reindeer (FR) | **Sunflower_Play235**: Ezo Flying Squirrel ×9 |
+| 08:11 | **APPUTHEKING123**: Cryptid (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×7 | **Dan_g259**: Haetae (FR) |
+| 08:11 | **chiliwillyre**: Golden Lettuce | **Ali_12xx1**: Ezo Flying Squirrel ×17 |
+| 08:11 | **myBestiVlad2380**: Electric Tide Mega Neon Paint ×2, Halloween Slime Mega Neon Paint ×2 | **Headless_143**: Ride-A-Pet Potion ×2, Ezo Flying Squirrel ×4 |
+| 08:11 | **SuzanaX0**: Dango Penguins | **sovtlyx**: Gemstone Egg ×3 |
+| 08:11 | **happyfluffy510**: Harp Seal (NR), Feesh (MFR) | **sovtlyx**: Rain Cloud Hat |
+| 08:11 | **AlinaAW16**: Arctic Fox (R) | **biancccaagimenez**: Pupcake (MR) |
+| 08:11 | **puchainela77**: Werewolf (FR), Rainbow Dragon (NFR) | **escupirv**: Cherry-On-Top |
+| 08:11 | **aleguz12130**: Paint Sealer ×7 | **willow_angel1k**: Tuxedo Cat |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
