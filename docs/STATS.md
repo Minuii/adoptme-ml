@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 21:46 UTC by the scrape workflow._
+_Updated 2026-12-08 21:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 21:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 97,772 | 2026-12-08T21:45 |
-| elve | 28 | 171,539 | 2026-12-08T21:46 |
+| amvgg | 28 | 98,122 | 2026-12-08T21:55 |
+| elve | 28 | 172,427 | 2026-12-08T21:55 |
 
-## AMVGG completed trades: 133,593 total
+## AMVGG completed trades: 133,619 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 4,497 |
+| 2026-12-08 | 4,523 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 21:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:45 | **hello_minamee**: Cabbit (FR) | **EatingYallFlopsUp**: Fairy Bat Dragon (FR) |
-| 21:45 | **00dolls**: Ride-A-Pet Potion ×2 | **belleG7**: Bunny Swirl (N) |
-| 21:45 | **Great_lizik7**: Arctic Dusk Dragon (F), Strawberry Clip | **getsdar**: Ride-A-Pet Potion ×4 |
-| 21:45 | **islandicsinger**: Fly-A-Pet Potion ×5 | **Fluffbxiii25**: Pupcake (MFR) |
-| 21:45 | **millk_coko**: Balloon Unicorn (FR), Fly-A-Pet Potion | **shadowlol12783**: Parrot (FR) |
-| 21:45 | **P50**: Crystal Egg ×8 | **frostibunii**: Kelp Raider, Kelp Crewmate, Ground Sloth (N) |
-| 21:45 | **milasha_5557**: Happy Duckling (MFR), Tortuga de la Isla (FR), Fly-A-Pet Potion, Pet Handler Pro Certificate | **painkissed**: Puffer Fish (MFR) |
-| 21:45 | **Lewraynzz**: Albino Monkey (NFR) | **drewsy234yolo**: Chocolate Chip Bat Dragon (FR) |
-| 21:45 | **hellnahcae**: Ride-A-Pet Potion | **gtaumalesgrind**: Ezo Flying Squirrel ×16 |
-| 21:45 | **yolopie236**: Giraffe (MFR) | **Valenchdd2**: Balloon Unicorn (MFR), Alpaca (MFR), Sea Slug (MFR), Field Mouse (MFR) |
-| 21:45 | **vivicacke17**: Australian Kelpie, Ghost Wolf (N) | **lisl109**: Australian Kelpie (R) |
-| 21:45 | **Junoixxe**: Clockwork Mouse (M) | **vvsxlxx**: Ride-A-Pet Potion |
-| 21:45 | **No_R3gretz**: Copycat (MFR), Brown Bear (NFR) | **galaxy_moonster**: Silverback Gorilla (MFR) |
-| 21:45 | **Sameterryy**: Hoverboard, Choo Choo Train, Candy Camper | **jyw516**: Ride-A-Pet Potion |
-| 21:45 | **lilmlp**: Polar Bear (R), Ride-A-Pet Potion, Pet Handler Pro Certificate | **Zhiruha321**: Sheeeeep |
+| 21:51 | **plushrafa**: Summer Straw Hat, Back Taco, Premium Sticker Pack, Standard Gibbon Box | **mo2752401**: Fly-A-Pet Potion |
+| 21:51 | **CrazyDasha910**: Ezo Flying Squirrel (M) | **angelictulipz**: Fallow Deer (R) |
+| 21:51 | **lifetiger4**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Cabbit (FR), Rain Cloud Hat | **VXZLIQX**: Giant Panda (FR) |
+| 21:51 | **LIKEEffdd**: Strawberry Shortcake Bat Dragon (R), Ride-A-Pet Potion | **Nik6329c**: Strawberry Shortcake Bat Dragon (FR) |
+| 21:51 | **zeejnaa**: Guardian Lion (MFR), Candyfloss Chick (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **ise_0889**: Lavender Dragon (MFR) |
+| 21:51 | **CrosS3dz**: Alpaca (MFR) | **4dwesiree**: Alpaca (NFR), Red Dutch Guinea Pig (MFR), Owlbear (MFR), Munchkin Cat (MFR), Cabbit (R), Amami Rabbit (MFR), Easter Bunny (MFR) |
+| 21:51 | **Noahisthebestaltx**: Parrot (MFR), Kangaroo (NFR), Evil Unicorn (FR), Drake (MFR), Unicorn Horn | **ArizonaxBoba**: Crow (MFR) |
+| 21:51 | **pepapepa333**: Kangaroo (FR) | **Billy_Bonsik1**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion, Alicorn, Robot |
+| 21:51 | **userfin3**: Ram (MFR), Aye Aye (M) | **toilet_toe**: Candyfloss Chick (FR), Vampire Dragon (FR) |
+| 21:51 | **crack287458**: Unicorn Horn | **ems_backup9**: Strawberry Hatchlings ×2 |
+| 21:51 | **boundedmoney**: Pain au Chat, Admin Vision Wings | **Mamaoooo22**: Fly-A-Pet Potion |
+| 21:51 | **shrimpy8970**: Strawberry Hatchlings | **24Kcoolvib67**: Giant Cheetah Mount |
+| 21:51 | **alex999036**: Chocolate Chip Bat Dragon (FR), Rain Cloud Hat, Goth Shoes, Propeller Hat ×2, Elf Hat, Spring Bunny Hood | **DIOO_839**: Candyfloss Chick (NFR) |
+| 21:51 | **kekeasd1**: Robo Dog (R), Australian Kelpie (R), Halloween White Skeleton Dog (R) | **booluqx**: Fly-A-Pet Potion |
+| 21:51 | **no_anniaomg**: African Wild Dog (FR), Pet Handler Pro Certificate, Fly-A-Pet Potion, Ride-A-Pet Potion | **unbdercontaine**: Giraffe Backpack, Giraffe Hat ×2, Unicorn Horn |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
