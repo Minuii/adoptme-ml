@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 12:11 UTC by the scrape workflow._
+_Updated 2026-12-08 12:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 12:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 76,909 | 2026-12-08T12:11 |
-| elve | 28 | 135,388 | 2026-12-08T12:10 |
+| amvgg | 28 | 77,087 | 2026-12-08T12:15 |
+| elve | 28 | 135,462 | 2026-12-08T12:16 |
 
-## AMVGG completed trades: 131,179 total
+## AMVGG completed trades: 131,202 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 2,083 |
+| 2026-12-08 | 2,106 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 12:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:06 | **MapleLull**: Unicorn (NFR), Frost Fury (FR), Bunny Swirl (M), Nautilus (FR), Business Monkey (NFR), Ninja Monkey (R) | **wskdaks**: Turtle (FR) |
-| 12:06 | **Youdi_off**: Kangaroo (FR) | **gggpppgggppp1**: Ride-A-Pet Potion ×18 |
-| 12:06 | **KlennXP**: Unicorn | **yourslouie**: Ride-A-Pet Potion |
-| 12:06 | **M1ekyfxzz**: Tiny Wings | **AzamatR11**: Ride-A-Pet Potion ×9 |
-| 12:06 | **euprism**: Crystal Egg ×18 | **tytyruzixs**: Ride-A-Pet Potion |
-| 12:06 | **TaniaQQQQQQQ**: Cotton Candy Hat, Bready Necklace, Admin Abuse Egg ×2 | **hunterwarrior378**: Fly-A-Pet Potion |
-| 12:06 | **zeejnaa**: Irish Water Spaniel (MFR), Rain Cloud Hat, Ride-A-Pet Potion | **sleepysmi**: Alley Cat (MFR), Tree Kangaroo (MFR), Rainbow Maker |
-| 12:06 | **FiveDays7**: Sheeeeep (FR) | **hunterwarrior378**: Ride-A-Pet Potion ×6 |
-| 12:06 | **jam0khurt**: Gingerbread Reindeer, Puptune, Purrowl | **16y97**: Ride-A-Pet Potion |
-| 12:06 | **clarisse_tubeuse**: Ride-A-Pet Potion | **M1ekyfxzz**: Crystal Egg ×18 |
-| 12:06 | **millesww777**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×11 | **TYTkuza2**: Kangaroo (FR) |
-| 12:06 | **sleepy_s0ren**: Mono-Moped | **Yumi_Rose8**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 12:06 | **wskdaks**: Turtle (FR) | **namlas_200**: Lion (FR), Munchkin Cat (R), Ride-A-Pet Potion |
-| 12:06 | **CUTE_120617**: Cow (FR) | **Sharkpuppytofrost**: Golden Chow-Chow (M), Fly-A-Pet Potion |
-| 12:06 | **Furryinreallaif**: Pain au Chat ×6, Ezo Flying Squirrel ×3 | **0UwUCuteGirlUwU0**: Ride-A-Pet Potion |
+| 12:15 | **Lacey_looloo124**: Turtle (FR) | **PrisonLifePro106**: Strawberry Hatchlings ×2, Ride-A-Pet Potion ×2 |
+| 12:15 | **zzzzzxxxxxwr9**: Llama (FR), Mighty Haetyphoon Animated Sticker, Admin Abuse Egg | **PrisonLifePro106**: Hare |
+| 12:15 | **PrisonLifePro106**: Strawberry Hatchlings ×2, Ride-A-Pet Potion | **piripitiflautica2309**: Turtle (FR) |
+| 12:15 | **Sofia7432b**: Tilcayo (R) ×2 | **5689kgf02**: Goose (R) |
+| 12:15 | **yuumiuro**: Ghostly Cat (N), Pupcake (R) | **admtradeonly**: Fly-A-Pet Potion |
+| 12:15 | **yaseminxqqs**: Latte Kitsune, Cattuccino (N) ×2, Chameleon, Alicorn, Tuxedo Cat, Pupcicle, Snowball Pug, Peahen, Matcha Cat, Stitches (M), Amber Butterfly (M) | **cutik_04**: Strawberry Hatchlings |
+| 12:15 | **Hellopeople1923k**: Parrot (NFR), Frost Dragon (FR), Cryptid (FR) ×2, Spring Bunny Hood | **1Thebigbossboy**: Bat Dragon (FR) |
+| 12:15 | **ghostlynautilus**: Giant Anteater (NR) | **adoptmel781**: Fly-A-Pet Potion ×16 |
+| 12:15 | **zee55510**: Corgi (N) | **kivechx**: Stray Cat Dragon ×2 |
+| 12:15 | **343fghdtyu**: Samoyed (M), Clockwork Mouse ×16 | **123817cide**: Dango Penguins (R) |
+| 12:15 | **Jayden_3N7**: Ride-A-Pet Potion, Lynx, Mrs. Whiskerpips (N) | **11kiradog**: Fly-A-Pet Potion |
+| 12:15 | **bigstar19902**: Ezo Flying Squirrel ×16 | **ilove_milkywayss**: Ride-A-Pet Potion |
+| 12:15 | **Megansuperwales**: Mini Pig (FR), Vanilla Penguin (NR), Chihuahua | **Cloudsxshay**: Strawberry Shortcake Bat Dragon (FR) |
+| 12:15 | **MegaChile_ClockyKii**: Frostbite Bear (R), Fly-A-Pet Potion, Sea Slug (R) | **Milana_zxo4**: Candyfloss Chick (R) |
+| 12:15 | **AlinaPrimaBalerina**: Chocolate Dutch Guinea Pig | **l0v3y0u_o**: Kitty Biscuit |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
