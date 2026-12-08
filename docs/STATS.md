@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 07:16 UTC by the scrape workflow._
+_Updated 2026-12-08 07:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 07:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 67,268 | 2026-12-08T07:15 |
-| elve | 28 | 118,094 | 2026-12-08T07:16 |
+| amvgg | 28 | 67,633 | 2026-12-08T07:25 |
+| elve | 28 | 118,957 | 2026-12-08T07:25 |
 
-## AMVGG completed trades: 130,348 total
+## AMVGG completed trades: 130,367 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,252 |
+| 2026-12-08 | 1,271 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 07:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:11 | **arvenout**: Border Collie, Pink Cat Ear Headphones, Duckling Box | **lisa_80517**: Christmas Pudding Pup (NFR) |
-| 07:11 | **fluffyunicorns_932**: Candicorn (MFR) | **Agnes_Tachyon20077**: Candicorn (NFR) ×3, Wolf (MFR) |
-| 07:11 | **neonrxse**: Cryptid (FR), 2022 Birthday Cake, Unicorn Horn | **alsushkss**: Crow (FR) |
-| 07:11 | **JinYgamer33**: Cabbit, Cow (FR) | **thesef4ngs**: Tiny Wings, Strawberry Hatchlings (FR), Strawberry Hatchlings, Grim Dragon (FR), Ride-A-Pet Potion ×2 |
-| 07:11 | **elchris2008**: Owlbear (MFR), Turtle (FR), 2022 Birthday Party Hat, Cabbit (FR), Rain Cloud Hat, Turtle (R) | **o0Baby_Boy0o**: Owl (FR) |
-| 07:11 | **melstroy67676767676**: Pet Handler Pro Certificate ×18 | **so_imJoys**: Fly-A-Pet Potion ×18 |
-| 07:11 | **TrvstedEmX**: Hooray ×10 | **dian_diW**: Fly-A-Pet Potion |
-| 07:11 | **Xax5901**: Stingray (MF) | **Frs_88xx**: Ride-A-Pet Potion |
-| 07:11 | **gatorade1234563**: Haetyphoon (MR) | **Jassychi**: Harp Seal (MR), 2022 Birthday Cupcake Shoes, Strawberry Hatchlings ×2, Santa Hat |
-| 07:11 | **Spartik20**: Dalmatian (FR), Pet Handler Pro Certificate ×2, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5 | **JackpotEntity**: Hedgehog (FR) |
-| 07:11 | **xxpiratekillxx**: Silverback Gorilla (MFR), Ice Cream Cone Hat | **Legaspi_Jhonrey**: Cryptid (R) |
-| 07:11 | **Frdvhev**: Balloon Unicorn (FR) ×2, Alpaca (NFR), Siamese Cat (NR), Siamese Cat (FR), Rain Cloud Hat, Brown Bear (NR) | **Limonka1378**: Shadow Dragon (FR) |
-| 07:11 | **Vibesz_Edits**: Cryptid (FR) ×3, Cryptid (R) ×2, Copycat (R), Copycat, Honey Badger | **Frdvhev**: Shadow Dragon (FR) |
-| 07:11 | **unicorncraftdiy**: Ride-A-Pet Potion ×2 | **myAccountKLASSHO_MHE**: Slime |
-| 07:11 | **angela_umerez4**: Frost Dragon (NFR) | **Jdjdnx269**: Cryptid (FR) ×3, Cryptid (R), Meerkat, Happy Clam, Velocirooster, Drake (NR), Matcha Cat, Dango Penguins, Dragonfruit Fox, Vanilla Penguin, Unicorn, Yeti (R), Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 07:20 | **HaramiHUN**: Chicken (NFR), Ghostly Cat (MR), Ermine (M), Cattuccino (M), Spring Bunny Hood | **wizngs**: Unicorn Horn |
+| 07:20 | **el_juli2000**: Ride-A-Pet Potion ×4, Skelicorn | **imperson_trustme**: Polar Bear (FR) |
+| 07:20 | **3mm1_Cat**: Spring Bunny Hood ×2, Spring Bunny Nose, Spring Bunny Feet, St Bernard | **kierraotheracc2**: Hare (NFR) |
+| 07:20 | **INeverrCap**: Ride-A-Pet Potion ×4 | **15k_vampsky**: Ring-Tailed Lemur |
+| 07:20 | **Lunaaazsed**: Strawberry Hatchlings | **CalixsAltgaming**: Fly-A-Pet Potion ×2, Flaming Fox (N) |
+| 07:20 | **elcob65**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **lockefoo**: Strawberry Hatchlings |
+| 07:20 | **ZenaSuguru_Get0**: Grim Dragon (FR) | **cookie8fox**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×6 |
+| 07:20 | **GPGalayxigirl**: Shih Tzu (N) | **P50**: Ant ×6 |
+| 07:20 | **vampixxx00**: Golden Rat (R), Purple Heart Glasses, Seagull | **cutiepieloly12**: Gorilla (M) |
+| 07:20 | **bolzani001111**: Haetyphoon ×17 | **iamnotafan12345**: Chocolate Chip Bat Dragon (FR) |
+| 07:20 | **Haipookie26**: Chocolate Dutch Guinea Pig | **mysja8891**: Ride-A-Pet Potion |
+| 07:20 | **H4ppy_147**: Ride-A-Pet Potion | **Chicken_Drumsticksss**: Crystal Egg ×18 |
+| 07:20 | **GAV_6066**: Kookaburra (NR) | **MayMayMayGirl**: Brown Springer Spaniel (NR), Ram, Ice Cream Hermit Crab, Pet Handler Pro Certificate, Queen Bee (R) |
+| 07:20 | **Rolypolyyy_o**: Fallow Deer | **blueberrypiee_505**:  |
+| 07:20 | **vampixxx00**: Gorilla (M), Purple Heart Glasses, Star Sunglasses ×2, Pink Designer Backpack, Burger Bun Hat, Galaxy Explorer Helmet, Pink Hightops, Kelp Crewmate | **folkhappy1ove**: Kelp Hunter (M) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
