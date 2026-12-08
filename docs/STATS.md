@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 15:56 UTC by the scrape workflow._
+_Updated 2026-12-08 16:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 15:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 84,780 | 2026-12-08T15:55 |
-| elve | 28 | 149,609 | 2026-12-08T15:55 |
+| amvgg | 28 | 84,940 | 2026-12-08T16:00 |
+| elve | 28 | 149,666 | 2026-12-08T16:01 |
 
-## AMVGG completed trades: 132,128 total
+## AMVGG completed trades: 132,148 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 3,032 |
+| 2026-12-08 | 3,052 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 15:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:55 | **bwunnifection**: Scarecrow Horse (N), Scarecrow Horse ×4, Ezo Flying Squirrel ×3 | **p001torich**: Ride-A-Pet Potion |
-| 15:55 | **ToxicwrIdx**: Crystal Egg ×18 | **Sasha_Tokarenko**: Ride-A-Pet Potion |
-| 15:55 | **Visezkx**: Sweetheart Rat (M), Ride-A-Pet Potion, Snowman | **xllil_44**: Sakura Spirit (R), S'mores Raccoon |
-| 15:55 | **Askllv_7**: Pig (R) | **suzuya_juzovv**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
-| 15:55 | **gtaumalesgrind**: Dango Penguins ×14 | **a_ac3yy**: Tilcayo, Spring Bunny Hood, Chef Hat |
-| 15:55 | **SeekRinn**: Tio De Nadal | **gtaumalesgrind**: Dango Penguins ×7 |
-| 15:55 | **nightgamerz101**: Ezo Flying Squirrel (N) ×4 | **swaggysallzzyyy**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 15:55 | **AmelkaByczk**: Skunk (M) | **Jaeebirddd**: Koi Carp (M) |
-| 15:55 | **MageoGamerDode**: Matcha Cat (FR), Dragonfruit Fox, Angus Calf (MFR), Bunny (MFR) | **adohwa_3**: Strawberry Hatchlings |
-| 15:55 | **Sonics_2060**: Latte Kitsune (R), Snowball Pet (R) | **JuniorGok**: Ride-A-Pet Potion ×4 |
-| 15:55 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12, Throwback Egg | **morgen67svo**: Ride-A-Pet Potion |
-| 15:55 | **uskewjjw**: 2022 Birthday Party Hat, Copycat (NFR), Unicorn Horn, 2022 Birthday Party Horn, Happy Duckling (MFR), Toaster Hat, Tiny Wings, Munchkin Cat, Pupcake | **oleg_go820582**: Strawberry Shortcake Bat Dragon (NFR) |
-| 15:55 | **yunyaaf**: Arctic Reindeer (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Onza (M) | **krovavaya_lyna**: Strawberry Shortcake Bat Dragon (FR) |
-| 15:55 | **rkdwlgh0104**: Turtle (NFR) | **sfy_bibi2**: Mini Pig (FR) |
-| 15:51 | **Bia_salgadin**: Cabbit (FR) | **Scphiaaxbxdcr**: 2022 Birthday Party Hat, Spring Bunny Hood, Mr. Whiskerpips (N) |
+| 16:00 | **sveonghyeon**: Ezo Flying Squirrel ×18 | **morgen67svo**: Ride-A-Pet Potion |
+| 16:00 | **Nastya_Knopa57**: Chocolate Chip Bat Dragon (NFR), Strawberry Hatchlings (NFR), Strawberry Hatchlings (FR) | **hs07887**: Parrot (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 |
+| 16:00 | **Shashlichok_pts**: Crystal Egg ×18 | **1536_4**: Ride-A-Pet Potion |
+| 16:00 | **seb_ihhh**: Ezo Flying Squirrel ×16 | **VakinhaSaturniha**: Ride-A-Pet Potion |
+| 16:00 | **eicncn**: Kiwi Kiwi ×2 | **DiEsE_Lei129**: Ride-A-Pet Potion |
+| 16:00 | **QwQ_oreog**: Fly-A-Pet Potion, Mouse (N) | **FRIEND_FRIEND5**: Pet Handler Pro Certificate |
+| 16:00 | **ObsessedBunnyGirl**: Bat Dragon (FR), Chihuahua (N), Haetyphoon, Unicorn Horn, Ice Cream Cone Hat, Spring Bunny Hood, Pancake Stack, Spring Bunny Feet, Jeff's Nametag, Donut Cycle | **1dayto100dayrich09**: Cryptid (MFR) |
+| 16:00 | **zee55510**: Ezo Flying Squirrel ×18 | **gggwwwqqqk**: Ride-A-Pet Potion |
+| 16:00 | **zee55510**: Volcanic Rhino (NFR) | **Oliver20717**: Ride-A-Pet Potion ×4 |
+| 16:00 | **0_Jaexx**: Candyfloss Chick (FR) | **Oliver20717**: Grim Dragon (FR) |
+| 16:00 | **Obv_Skylar0**: Warthog ×2, Rat, Space Whale | **denizaglioo**: Cuddly Candle |
+| 16:00 | **polinawzzz**: Classic Trade Stand, Gemstone Egg, Retired Egg | **12emmily**: Ride-A-Pet Potion |
+| 16:00 | **emmass255**: Milk Choccybunny (M), Bobageist, Skelicorn | **0BVX1EMIS**: Lynx |
+| 16:00 | **Arsenbka_7**: Kitsune (FR) | **getsdar**: Ride-A-Pet Potion |
+| 16:00 | **Baltic027**: Unicorn ×2 | **Oliver20717**: Unicorn (FR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
