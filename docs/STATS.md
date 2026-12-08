@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-07 23:56 UTC by the scrape workflow._
+_Updated 2026-12-08 00:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,13 +13,14 @@ _Updated 2026-12-07 23:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 27 | 87,890 | 2026-12-07T23:55 |
-| elve | 27 | 188,731 | 2026-12-07T23:55 |
+| amvgg | 28 | 51,361 | 2026-12-08T00:00 |
+| elve | 28 | 90,881 | 2026-12-08T00:01 |
 
-## AMVGG completed trades: 129,096 total
+## AMVGG completed trades: 129,107 total
 
 | Day (UTC) | Trades |
 |---|---|
+| 2026-12-08 | 11 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -33,27 +34,26 @@ _Updated 2026-12-07 23:56 UTC by the scrape workflow._
 | 2026-11-27 | 4,681 |
 | 2026-11-26 | 3,990 |
 | 2026-11-25 | 4,271 |
-| 2026-11-24 | 4,037 |
 
 ### Latest 15
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:00 | **rupevick**: Crow (FR), Lion (FR), Ride-A-Pet Potion | **Spooky_Aniyah**: Parrot (FR) |
+| 00:00 | **Tildurvildurhajkalas**: Latte Kitsune (MFR), Snow Monkey (MFR), 2022 Birthday Party Hat, Tiny Wings | **Ush_8044**: Alpaca (NFR) |
+| 00:00 | **emiliachanowo**: Cow (FR) ×2, Turtle (FR) | **Mari05038**: Evil Unicorn (FR) |
+| 00:00 | **Belinka_200**: Evil Unicorn (FR), Cow (FR), Frostbite Bear (R), Christmas Pudding Pup (R), Ride-A-Pet Potion ×12, Fly-A-Pet Potion | **Mari05038**: Parrot (FR) |
+| 00:00 | **iellyzavt**: Frostbite Bear and Cub Animated Sticker | **LeLegirltheboss**: Slothula Transformation Animated Sticker |
+| 00:00 | **Ush_8044**: Latte Kitsune (MFR), Snow Monkey (MFR), 2022 Birthday Party Hat, Tiny Wings, Toy Poodle (M) | **kaylamicmi**: Haetae (FR) |
+| 00:00 | **zzingzzing090221**: Cow (FR) | **glbfutb**: Fly-A-Pet Potion ×18 |
+| 00:00 | **hallel1240**: Bat Dragon (FR) | **guillemoran**: Crow (FR), Parrot (NFR), Parrot (FR), Turtle (FR), African Wild Dog (FR) |
+| 00:00 | **P50**: Golden Lettuce, Mole (M) | **oh_eql**: Moon Rabbit (NFR) |
+| 00:00 | **Melocotonrancio**: Unicorn | **RaposoBtB**: Sushi Penguin |
+| 00:00 | **Lurora17**: Aussie Egg | **Jhonell_ROBLOX**: Guardian Lion (NFR) |
 | 23:50 | **RosalinaUwU200**: Ride-A-Pet Potion ×18 | **Vickykun123lo**: Kangaroo (FR) |
 | 23:50 | **UltttraHamsterGang**: Ranger Beaver (MFR) | **gabsotuff**: Strawberry Hatchlings |
 | 23:50 | **Bex0100**: Copycat (MFR) ×3 | **0vjake**: Frost Dragon (FR) |
 | 23:50 | **Fr0stVen0mLava199038**: Llama (MFR), Emperor Gorilla (R), Strawberry Hatchlings | **4evxer**: Strawberry Hatchlings (NFR) |
-| 23:50 | **Avoxzzz**: Peppermint Penguin (NFR) | **4evxer**: Cryptid (FR) |
-| 23:50 | **itsbeaspeciale**: 2022 Birthday Confetti Cannon, Rain Cloud Hat, Strawberry Shortcake Bat Dragon Backpack | **kindrgrten0_o**: Peppermint Penguin (R) |
-| 23:50 | **Nevaeh_sxfte**: Crystal Egg ×13 | **sliperyslopess**: Mushroom Friend |
-| 23:50 | **Floresz771**: Clockwork Mouse (M) | **Unknown_em123**: Ride-A-Pet Potion |
-| 23:50 | **Pancakes7240**: Cryptid (FR) | **quVare_PDF**: Strawberry Shortcake Bat Dragon (FR), Cow (R), Peppermint Penguin (FR), Ride-A-Pet Potion ×2 |
-| 23:50 | **Trixcaughtlackin**: Jester Dragon (FR), Ballet Swan, Ride-A-Pet Potion, Fly-A-Pet Potion ×4 | **Queen_Scarlet195**: Aurora Fox (FR), Glacier Kitsune (R), Frost Phoenix (N) |
-| 23:50 | **sobbingcvrpse**: Christmas Pudding Pup (MFR), Unicorn Horn | **natfrmct**: Munchkin Cat (MR) |
-| 23:50 | **fussycuss27**: Mule (MFR), Polar Bear | **L_person21**: Dango Penguins (MR) |
-| 23:50 | **Evqnesce**: Vulture | **luzz_45637827**: Ezo Flying Squirrel |
-| 23:50 | **Fxnggx2**: Frostbite Bear (MFR) | **Valenchdd2**: Many Mackerel (MFR), 2022 Birthday Party Horn, Dragon (M) |
-| 23:50 | **altforamvgg_x**: Shark Puppy (FR), Ride-A-Pet Potion | **chickenspeltbad**: Alley Cat (NFR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
