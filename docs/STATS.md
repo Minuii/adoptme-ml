@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 14:01 UTC by the scrape workflow._
+_Updated 2026-12-08 14:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 14:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 80,603 | 2026-12-08T14:00 |
-| elve | 28 | 142,003 | 2026-12-08T14:01 |
+| amvgg | 28 | 80,971 | 2026-12-08T14:11 |
+| elve | 28 | 142,847 | 2026-12-08T14:10 |
 
-## AMVGG completed trades: 131,623 total
+## AMVGG completed trades: 131,676 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 2,527 |
+| 2026-12-08 | 2,580 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 14:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:01 | **elproXD_7v7**: Kiwi Kiwi ×5 | **C00KIE_0w0**: Fly-A-Pet Potion |
-| 14:01 | **CloudAMs**: Ezo Flying Squirrel ×18 | **Kir4kaa**: Ride-A-Pet Potion |
-| 14:01 | **fghbsdbjypsfjd**: Candicorn, Queen Bee (NFR) | **muerdemelosmisterios**: Fairy Bat Dragon (FR) |
-| 14:01 | **t1mskyy**: African Wild Dog (FR) | **KimikoYuka**: Strawberry Hatchlings ×11 |
-| 14:01 | **YerlyDiSar45**: Ezo Flying Squirrel ×18 | **bunnynose2014**: Ride-A-Pet Potion ×2 |
-| 14:01 | **gojosleftshoe01**: Arctic Fox (R), Ride-A-Pet Potion, Zombie Wolf | **mommy_vka123**: Munchkin Cat |
-| 14:01 | **Diegox_Prime2245**: Undead Jousting Horse (FR) | **Meskinas360**: Cabbit (FR) |
-| 14:01 | **raccoonybaloony**: Crystal Egg ×18 | **Callme_Mary45**: Ride-A-Pet Potion |
-| 14:01 | **Kaiisxe**: Crystal Egg ×18 | **Lizapro20041507**: Ride-A-Pet Potion |
-| 14:01 | **lolcryabtit6767**: Chocolate Dutch Guinea Pig (M) | **xGracie_1234x**: Bald Eagle (NR) |
-| 14:01 | **raccoonybaloony**: Crystal Egg ×18 | **1fun_12fun**: Ride-A-Pet Potion |
-| 14:01 | **margounicorn585**: Chameleon (N) | **bae_hyeinie**: Fly-A-Pet Potion |
-| 14:01 | **Ezyien_vhy**: Glacier Kitsune (FR), Pig (FR), Irish Water Spaniel (R) | **Lolca20089**: Werewolf (FR), Panda (NFR) |
-| 14:01 | **iiAsquate**: Golden Penguin (FR) | **bae_hyeinie**: Fly-A-Pet Potion |
-| 14:01 | **TrvstedEmX**: Chihuahua ×10 | **smhrkoms**: Fly-A-Pet Potion |
+| 14:11 | **zpro_jumpeur**: Ezo Flying Squirrel (N) ×18 | **ELLAISBANNED2**: Fallow Deer (FR) |
+| 14:11 | **CloudAMs**: Ezo Flying Squirrel ×18 | **imbetter_wqo**: Ride-A-Pet Potion |
+| 14:11 | **marigabi98**: Grim Dragon (FR), Fly-A-Pet Potion, Dodo (F), Hydra (FR) | **lalka31e**: Turtle (FR) |
+| 14:11 | **BALLERINA_EMI**: Fanghorn Tortoise, Orca ×2, Starfish, Toucan ×2, Robot ×2, Swordfish, Gold Mahi Mahi, Grinmoire ×5, Snowy Mammoth, Gumball Caterpillar, Crimson Cape | **bad_boss1235**: Squid |
+| 14:11 | **Cboyd112010**: Lava Wolf (NR) | **thesef4ngs**: Goth Shoes, Pancake Stack, Chocolate Dutch Guinea Pig |
+| 14:11 | **cxar_25**: Halo, Ride-A-Pet Potion | **Bismuth234**: Cow (FR) |
+| 14:11 | **Xenonymous11**: Silverback Gorilla (FR), Silverback Gorilla | **cjay_pogi**: Strawberry Hatchlings |
+| 14:11 | **yanxirb**: Winged Tiger (R), Tri-horned Treehopper (R), Black Springer Spaniel | **yxvhchcgxyf_1234**: Candicorn (FR) |
+| 14:11 | **Malinoviy_BubleTea3**: Tilcayo (R), Munchkin Cat | **flears_brai**: Ezo Flying Squirrel (M) ×12 |
+| 14:11 | **cjay_pogi**: Strawberry Hatchlings (FR), Strawberry Hatchlings ×2 | **g0reheartz**: Chocolate Chip Bat Dragon (FR) |
+| 14:11 | **raindow_ivan**: Blazing Lion (FR) | **overboiled_jolmust**: Cryptid (FR) |
+| 14:11 | **gogo549**: Fairy Bat Dragon (FR) | **cjay_pogi**: Strawberry Hatchlings ×2, Ride-A-Pet Potion |
+| 14:11 | **Swaggy_982**: Irish Setter (M), Bobageist (N), Tan Chow-Chow | **poliwwhka**: Hooray Pink Mega Neon Paint |
+| 14:11 | **Cute_CocoMouse**: Dalmatian (FR), Chihuahua (N), Clementine Owl (N) | **hudware**: Shark Puppy (NR), Werewolf (FR) |
+| 14:11 | **gogo549**: Goose | **clearlythorn**: Strawberry Hatchlings ×3 |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
