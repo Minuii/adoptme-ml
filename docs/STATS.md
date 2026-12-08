@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 10:16 UTC by the scrape workflow._
+_Updated 2026-12-08 10:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 10:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 73,228 | 2026-12-08T10:15 |
-| elve | 28 | 128,201 | 2026-12-08T10:16 |
+| amvgg | 28 | 73,512 | 2026-12-08T10:25 |
+| elve | 28 | 129,022 | 2026-12-08T10:25 |
 
-## AMVGG completed trades: 130,821 total
+## AMVGG completed trades: 130,849 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,725 |
+| 2026-12-08 | 1,753 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 10:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:15 | **maks06062000**: Ride-A-Pet Potion | **raccoonybaloony**: Crystal Egg ×18 |
-| 10:15 | **nawfa_1212**: Goose (FR), Shark Puppy (R), Dango Penguins, Ride-A-Pet Potion ×5 | **cyrus1nfecting**: Dalmatian (FR) |
-| 10:15 | **disparadact**: Copycat (MR), Copycat (MFR), Sugar Glider (FR) | **taekkaun**: Owl (FR) |
-| 10:15 | **klaythomp08**: Copycat (M), Jester Dragon (MR) | **LilithCGEye**: Honey Badger (MFR), Arctic Dusk Dragon (MFR) |
-| 10:15 | **XqJUZ0qX**: Fly-A-Pet Potion, Muskrat (MFR), Cocoadile (M), Irish Setter (N), Retired Egg ×14 | **nonooo1717**: Scarebear (N) |
-| 10:15 | **wskdaks**: Candicorn (FR) | **personal_stalker69**: Pig (FR), Frost Fury (FR), Ride-A-Pet Potion |
-| 10:15 | **Y0seFDarLin**: Peppermint Penguin (FR), Strawberry Hatchlings (F), Fly-A-Pet Potion ×5 | **NekitPolyakov18**: Strawberry Shortcake Bat Dragon (FR) |
-| 10:15 | **Whitemen5323**: Strawberry Hatchlings ×8, Fairy Bat Dragon (FR), Turtle (FR) | **t1mskyy**: African Wild Dog (FR) |
-| 10:15 | **VictoriaJYG**: Ranger Beaver | **amina1245089**: Gemstone Egg |
-| 10:15 | **Lola242532**: Turtle (FR), Kangaroo (FR), Candicorn (FR), 2022 Birthday Party Hat, Fly-A-Pet Potion ×3 | **klaythomp08**: Copycat (MFR) |
-| 10:15 | **zombi_Meow67**: Mistletroll (FR) | **Paifrennnn**: Ride-A-Pet Potion |
-| 10:15 | **DeyzziXD**: Ezo Flying Squirrel ×13 | **Sunflower_Play235**: Ride-A-Pet Potion |
-| 10:15 | **J43R0M3**: Cow (FR), Cabbit (R), Owl (FR) | **wuvcandy**: Frost Dragon (FR) |
-| 10:15 | **EHSTASAMKAS**: Unicorn Horn, Pig (R) | **dayanchikv**: Angel Wings |
-| 10:15 | **thea1s**: Unicorn (NFR) | **afissamuzfirah**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion |
+| 10:25 | **FIRSTMYTHICBEE_0**: Angus Cow (M), Ribbon Seal (M), River Otter (M), Mahi Mahi (MR), Nutcracker Squirrel (NFR), Princess Mare (M), Flying Fish (MR), Milk Choccybunny (M), Griffin (R), Purrowl (N), Alicorn (N), Dragonfly (N) | **kristina1234tina**: Kitty Bat (M) |
+| 10:25 | **remaininsoul**: Retired Egg ×4 | **Mimajjhu**: Ezo Flying Squirrel |
+| 10:25 | **wwxhss**: Fly-A-Pet Potion ×17 | **lkmsdfw**: Peppermint Penguin (FR) |
+| 10:25 | **wuwsweet**: Back Taco, Glamicorn Purse Pet, Llamalush Purse Pet | **Twiks095**: Ride-A-Pet Potion |
+| 10:25 | **DeyzziXD**: Ezo Flying Squirrel ×13 | **Kahmitt**: Ride-A-Pet Potion |
+| 10:25 | **fr_alex8**: Ezo Flying Squirrel ×10 | **djwestie**: Ride-A-Pet Potion |
+| 10:25 | **leesoyul11111111**: Ride-A-Pet Potion | **minyard_monster**: Moonbeam Butterfly |
+| 10:25 | **itsnotv343**: Polar Bear (MFR) | **Nayra2011crak**: Chocolate Dutch Guinea Pig (MFR), Chocolate Chow-Chow (MFR), Toaster Hat |
+| 10:25 | **Vitamirka**: Kiwi Kiwi ×3 | **bebra_nastya666**: Ride-A-Pet Potion |
+| 10:25 | **Pastel_Loom**: Great Pyrenees (MFR), Kangaroo (NFR) | **Kxxr9**: Strawberry Hatchlings (NFR) |
+| 10:25 | **sombraninja809**: Fly-A-Pet Potion | **svetap112233**: Ezo Flying Squirrel (N) ×4 |
+| 10:25 | **roblox_user_1554000708**: Strawberry Stroller, Duck Floatie | **l0lek_meow**: Ride-A-Pet Potion |
+| 10:25 | **Waq1uxx**: Bunny Swirl (MFR) | **daanz2**: Glormy Leo (FR), Snowball Pet (NFR), Fly-A-Pet Potion |
+| 10:25 | **Mimajjhu**: Camel ×9 | **ZEBRA_TOP654**: Retired Egg ×4 |
+| 10:25 | **MorYta87**: Cabbit (FR), Harp Seal | **TrvstedEmX**: Undead Jousting Horse (FR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
