@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 02:31 UTC by the scrape workflow._
+_Updated 2026-12-08 02:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 02:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 57,360 | 2026-12-08T02:30 |
-| elve | 28 | 100,988 | 2026-12-08T02:30 |
+| amvgg | 28 | 57,715 | 2026-12-08T02:40 |
+| elve | 28 | 101,920 | 2026-12-08T02:40 |
 
-## AMVGG completed trades: 129,546 total
+## AMVGG completed trades: 129,585 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 450 |
+| 2026-12-08 | 489 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 02:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:25 | **lWeirdPhyscol**: Cow (NFR), Cow (FR), Goose (FR), Sugar Glider (R) | **Moqqiz**: Mini Pig (FR) ×4 |
-| 02:25 | **CloudAMs**: Ezo Flying Squirrel ×16 | **sofiacrack_XDYT**: Fly-A-Pet Potion |
-| 02:25 | **V1v1dcor3**: Fly-A-Pet Potion | **sofiacrack_XDYT**: Dragonfruit Fox |
-| 02:25 | **Shadow177755**: Strawberry Tortle | **sofiacrack_XDYT**: Fly-A-Pet Potion ×6 |
-| 02:25 | **exercxm**: African Wild Dog (FR) | **Hellopeople1923k**: Rainbow Maker ×2, Spring Bunny Hood |
-| 02:25 | **SkaterPlayzQueen2016**: Admin Vision Glasses, Admin Vision Cap, Admin Vision Wings, Sandwich Hat ×2, Dragon Breath Animated Sticker, Pancake Stack ×2, Shadow Dragon Animated Sticker ×2, Panda Pal, Ice Wolf | **xXDestroyerCatXx**: 2022 Birthday Cake |
-| 02:25 | **PixiePawsTrade**: Dango Penguins ×9 | **24hr_adoptme0**: Strawberry Hatchlings |
-| 02:25 | **kxcllvs**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6 | **cherriiedkiity**: Pig (FR) |
-| 02:25 | **TwistedK1tty**: Cow (NFR), Meerkat (NFR), Cow (FR), Unicorn Horn, Cow Calf (MR) | **Spooky_Aniyah**: Crow (FR) |
-| 02:25 | **Ar0neo**: Mighty Haetyphoon Animated Sticker, Ox Box | **SantyGamer_4592**: Ride-A-Pet Potion |
-| 02:25 | **learningtosettIe**: Cabbit (FR), Hare (NFR), Lynx (NR) | **dquispe1984**: Caterpillar (NFR) |
-| 02:20 | **Jhonell_ROBLOX**: Fly-A-Pet Potion ×2 | **meg2270**: Shooting Star Board |
-| 02:20 | **PartyBratJaylaaaa**: Rose Dragon (NR) | **Megalodon_026**: Owlbear (NR) |
-| 02:20 | **8qgdiw9**: Three Blind Mice ×10 | **Cloudy_xxxlex**: Ride-A-Pet Potion |
-| 02:20 | **LOLEEPOPER9876**: Cotton Candy Hat, 2D Box, Retired Egg | **KitKat_435**: Ride-A-Pet Potion |
+| 02:40 | **kBaC_9l6**: Strawberry Hatchlings (N), Strawberry Shortcake Bat Dragon (R), Strawberry Hatchlings | **Dyghjhhf**: Cryptid (FR) |
+| 02:40 | **aitana_aiii**: Hamster (NFR) | **Yumi_Rose8**: Fly-A-Pet Potion |
+| 02:40 | **MGMlovesanimals03**: Frost Dragon (FR) | **atracttion**: Copycat (MFR), Dragonfruit Fox (MFR), Cow (NFR), Goat (NR), Chocolate Dutch Guinea Pig (MFR), Alley Cat (NFR) |
+| 02:40 | **Aslyloving123**: Mule (NR), Penguin (FR) | **Z1NCHES**: Ride-A-Pet Potion ×6 |
+| 02:40 | **lemon55001**: Frost Dragon (FR), Cow (R), Many Mackerel (N), Hummingbird (NFR), Polar Bear (R), Sloth (R) | **ssylvya**: Sea Slug (MFR), Tio De Nadal (MFR) |
+| 02:40 | **Yumi_Rose8**: Pet Handler Pro Certificate | **Icec0ldwat3r**: Frog (NFR) |
+| 02:40 | **1batmancute16**: Puppeteer Hand | **cutiexjunnie**: Galaxy Explorer Helmet |
+| 02:40 | **princesanaliz**: Dango Penguins, Guardian Lion, Choco Penguin, Tiffany, Unicorn Zombie Ponycycle | **Melaniemartinezst42**: Bee (MFR) |
+| 02:40 | **kaylamicmi**: Turtle (FR), Candyfloss Chick (FR), Shoebill (MR) | **XxxMila_xxx01**: Kangaroo (FR), Kangaroo (R), Fly-A-Pet Potion ×5 |
+| 02:40 | **is_Hector**: Cow (FR), Dodo (FR), Lynx (R) | **holasoyzuri_yt**: Alpaca, Aurora Fox (R), White Chef Hat |
+| 02:40 | **Madi_Gamer365**: Velocirooster | **s3mpai8**: Dragonfruit Fox ×2 |
+| 02:40 | **M1ekyfxzz**: Diamond Unicorn ×2 | **startadm0**: Kiwi Kiwi |
+| 02:40 | **Sarahisthegoat51**: Strawberry Hatchlings (NFR), Unicorn Horn, Tiny Wings, Mexican Wolf (MR) | **ilovemysel_189**: Orchid Butterfly (FR) |
+| 02:40 | **tomito_bebe121**: Retired Egg ×18 | **chugun1253**: Happy Duckling |
+| 02:40 | **awhmace**: Dirty Ducky (M) | **Frs_88xx**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
