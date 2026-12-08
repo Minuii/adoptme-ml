@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 03:40 UTC by the scrape workflow._
+_Updated 2026-12-08 03:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 03:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 59,772 | 2026-12-08T03:40 |
-| elve | 28 | 105,758 | 2026-12-08T03:40 |
+| amvgg | 28 | 59,940 | 2026-12-08T03:45 |
+| elve | 28 | 105,812 | 2026-12-08T03:46 |
 
-## AMVGG completed trades: 129,761 total
+## AMVGG completed trades: 129,786 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 665 |
+| 2026-12-08 | 690 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 03:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:40 | **tico0100**: Strawberry Tortle, Dango Penguins | **VendettaSlayerYt**: Strawberry Hatchlings |
-| 03:40 | **Omar2002548**: Grim Dragon (F) | **u_rwx1**: Grim Dragon |
-| 03:40 | **KiaXias**: Candyfloss Chick (MFR), Cow (NFR) | **alwyzchlqe**: Strawberry Shortcake Bat Dragon (MFR) |
-| 03:40 | **jsjakakakakak64**: Amami Rabbit (M), Patchy Bear (MR) | **Y4r3tzy09**: Chicken (NR), Ghost Chick (M) |
-| 03:40 | **metangsusu**: Strawberry Hatchlings, Brown Bear, Pet Handler Pro Certificate, Fly-A-Pet Potion, Onza (M) | **Nxdya_1439**: Siamese Cat |
-| 03:40 | **Itsyagirlmia68**: Balloon Unicorn (FR), Spring Bunny Feet, Silverback Gorilla, Pink Cat Ear Headphones | **robloxnaomi3**: Cryptid (FR), Harp Seal (MFR), Puffer Fish (MFR), Unicorn Horn |
-| 03:40 | **VillEvern**: Chocolate Dutch Guinea Pig | **crybabydoIl**: Silly Duck |
-| 03:40 | **carlo_pro28**: Crystal Egg ×15 | **XOBVSJAZIONX**: Ride-A-Pet Potion |
-| 03:40 | **phloximus**: Cupid Dragon (MFR), Arctic Dusk Dragon (MFR), Phantom Dragon (MFR), Unicorn Horn, Tiny Wings | **Waiti1ng**: Frost Dragon (FR) |
-| 03:40 | **Lunaclan116**: Strawberry Shortcake Bat Dragon (FR), Arctic Reindeer (FR) | **Cinzsins**: Strawberry Shortcake Bat Dragon, Arctic Reindeer |
-| 03:40 | **abscbngma123456**: Ezo Flying Squirrel ×18 | **XxNikollxX5**: Ride-A-Pet Potion |
-| 03:40 | **iixuml**: Tiny Wings ×3, 2022 Birthday Party Hat, Unicorn Horn, Munchkin Cat, Ezo Flying Squirrel (M) | **OG_Kylen44840**: Owlbear (MFR) |
-| 03:40 | **Youtube_kuyang**: Balloon Unicorn (FR) | **quVare_PDF**: Dragonfruit Fox (M) ×6 |
-| 03:40 | **XOMGXELLIEXO**: Flash Weasel (N), Shark Puppy (R), Swan (NR), Chocolate Dutch Guinea Pig | **Lynn_n77**: Lamb (MFR) |
-| 03:35 | **maximishereyk1**: Dalmatian (FR), Cow (FR), Balloon Unicorn (R), Strawberry Hatchlings (FR) | **meisluvadoptme**: Frost Dragon (FR) |
+| 03:45 | **Noahisthebestaltx**: Red Fox, Sasquatch | **sindineroxx**: Heart Balloon |
+| 03:45 | **10TAQUET10**: Ride-A-Pet Potion ×16 | **Vickykun123lo**: Kangaroo (FR) |
+| 03:45 | **TrvstedEmX**: Chihuahua ×10 | **Detectiveunicornio09**: Fly-A-Pet Potion |
+| 03:45 | **CuentaFake_84**: Goose, Ride-A-Pet Potion | **samael_12z**: Alpaca (FR), Christmas Pudding Pup |
+| 03:45 | **12emanuel07**: Dog | **fabulouslyfearsome**: Cracked Egg |
+| 03:45 | **Ashdorae**: Crystal Egg ×18 | **BadyGirl1001**: Ride-A-Pet Potion |
+| 03:45 | **Lunaclan116**: Chocolate Chip Bat Dragon (FR) | **zzrubx**: Chocolate Chip Bat Dragon |
+| 03:45 | **pursel23**: Pupcicle | **AlexIsPrettyCutie**: Paint Sealer ×5 |
+| 03:45 | **MrUGCfashion**: Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Kangaroo (R) | **mendaciousm**: Cryptid (FR) |
+| 03:45 | **gialuvie**: Mini Pig (FR), Alpaca (FR), Caterpillar (NR), Border Collie, Pancake Stack, Moon Rabbit (NR), Zombie Wolf, White Sand Dollar, Merry Mistletroll (M), Cake Friend (N), Chef Gorilla, Peach Owl, Feesh, Goldfish, Royal Palace Spaniel (R), Hummingbird, Karate Gorilla, Mirai Moth | **ice_ido**: Giant Panda |
+| 03:45 | **CoffinzCorpse**: Skelicorn (M) | **Lindaunicornio30990**: Stray Cat Dragon (M) |
+| 03:45 | **tutpickk**: Dango Penguins ×9 | **laylaangel1309**: Strawberry Hatchlings |
+| 03:45 | **coffeebeanworld**: Dango Penguins, Dragonfruit Fox | **jaljoha**: Lava Dragon |
+| 03:45 | **luxsdomain**: Cryptid (R) | **Spongebobgivingbirth**: Strawberry Hatchlings ×8, Strawberry Hatchlings (FR), Dragonfruit Fox |
+| 03:45 | **addisonaebersold**: Ride-A-Pet Potion | **Malkzxy**: Crystal Egg ×18 |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
