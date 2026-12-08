@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 03:30 UTC by the scrape workflow._
+_Updated 2026-12-08 03:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 03:30 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 59,413 | 2026-12-08T03:30 |
-| elve | 28 | 104,922 | 2026-12-08T03:30 |
+| amvgg | 28 | 59,772 | 2026-12-08T03:40 |
+| elve | 28 | 105,758 | 2026-12-08T03:40 |
 
-## AMVGG completed trades: 129,738 total
+## AMVGG completed trades: 129,761 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 642 |
+| 2026-12-08 | 665 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 03:30 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:30 | **UmaGam3rQualquer**: Dragonfruit Fox | **ii_Quinns**: Pet Handler Pro Certificate |
-| 03:30 | **LoveRancee**: Catte | **itzPrimrose_playz**: Frog, Ezo Flying Squirrel |
-| 03:30 | **Fork1n_LewisKenz0**: Chihuahua (N), Gemstone Egg ×2 | **UhChip**: Fly-A-Pet Potion, 2x Bucks Potion |
-| 03:30 | **itzme_Mochiforever**: Hamster (M), Happy Duckling, Pupcicle | **Moonlight_333321**: Hamster (MR) |
-| 03:30 | **beth_tam10ALT**: Cow (MFR), Alpaca (NR), Unicorn Horn, Great Pyrenees (MFR), Tiny Wings, Toaster Hat, Christmas Pudding Pup, Unicorn Backpack, Fly-A-Pet Potion, Ride-A-Pet Potion, Pink Heart Glasses | **isabff_yt**: Alpaca (MR) |
-| 03:30 | **OhPapiNgh**: Retired Egg ×4 | **Scarletdni**: Ezo Flying Squirrel |
-| 03:30 | **tico0100**: Strawberry Tortle, Dango Penguins | **deftomiauu**: Strawberry Hatchlings |
-| 03:30 | **DZDgamer_Dave**: Golden Ladybug (R), Emberlight, Gecko ×2 | **Elmasinsano_392**: Pet Handler Pro Certificate |
-| 03:30 | **CloudAMs**: Ezo Flying Squirrel ×18 | **Bubblesby_bailey1234**: Ride-A-Pet Potion |
-| 03:30 | **Lexi_31825**: Alley Cat (MFR) | **yeetimaheadout7**: Dragonfruit Fox (MFR) |
-| 03:30 | **rennaa_0**: Siamese Cat (MFR) | **IzeaEboy**: Shark Puppy (MFR), Munchkin Cat |
-| 03:25 | **Enzo_Gamer12367**: Copycat (R), Copycat, Fly-A-Pet Potion | **aristonamar231**: Strawberry Hatchlings |
-| 03:25 | **MOONLITSONATA_08**: Frost Fury (FR), Arctic Fox, Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Shiba Inu (N) | **flower_1851**: Elephant (FR) |
-| 03:25 | **2i2al**: Bat Dragon (FR), Mirai Moth (MR), Grave Owl (MFR), Triceratops (MR), Ruddy Duck (MR), Copycat (R) | **sarahtalksstuff**: Parrot (MFR) |
-| 03:25 | **wenny_blurw**: Latte Kitsune (MFR) | **hmmhh8**: Cerberus (MFR), Lynx (MFR) |
+| 03:40 | **tico0100**: Strawberry Tortle, Dango Penguins | **VendettaSlayerYt**: Strawberry Hatchlings |
+| 03:40 | **Omar2002548**: Grim Dragon (F) | **u_rwx1**: Grim Dragon |
+| 03:40 | **KiaXias**: Candyfloss Chick (MFR), Cow (NFR) | **alwyzchlqe**: Strawberry Shortcake Bat Dragon (MFR) |
+| 03:40 | **jsjakakakakak64**: Amami Rabbit (M), Patchy Bear (MR) | **Y4r3tzy09**: Chicken (NR), Ghost Chick (M) |
+| 03:40 | **metangsusu**: Strawberry Hatchlings, Brown Bear, Pet Handler Pro Certificate, Fly-A-Pet Potion, Onza (M) | **Nxdya_1439**: Siamese Cat |
+| 03:40 | **Itsyagirlmia68**: Balloon Unicorn (FR), Spring Bunny Feet, Silverback Gorilla, Pink Cat Ear Headphones | **robloxnaomi3**: Cryptid (FR), Harp Seal (MFR), Puffer Fish (MFR), Unicorn Horn |
+| 03:40 | **VillEvern**: Chocolate Dutch Guinea Pig | **crybabydoIl**: Silly Duck |
+| 03:40 | **carlo_pro28**: Crystal Egg ×15 | **XOBVSJAZIONX**: Ride-A-Pet Potion |
+| 03:40 | **phloximus**: Cupid Dragon (MFR), Arctic Dusk Dragon (MFR), Phantom Dragon (MFR), Unicorn Horn, Tiny Wings | **Waiti1ng**: Frost Dragon (FR) |
+| 03:40 | **Lunaclan116**: Strawberry Shortcake Bat Dragon (FR), Arctic Reindeer (FR) | **Cinzsins**: Strawberry Shortcake Bat Dragon, Arctic Reindeer |
+| 03:40 | **abscbngma123456**: Ezo Flying Squirrel ×18 | **XxNikollxX5**: Ride-A-Pet Potion |
+| 03:40 | **iixuml**: Tiny Wings ×3, 2022 Birthday Party Hat, Unicorn Horn, Munchkin Cat, Ezo Flying Squirrel (M) | **OG_Kylen44840**: Owlbear (MFR) |
+| 03:40 | **Youtube_kuyang**: Balloon Unicorn (FR) | **quVare_PDF**: Dragonfruit Fox (M) ×6 |
+| 03:40 | **XOMGXELLIEXO**: Flash Weasel (N), Shark Puppy (R), Swan (NR), Chocolate Dutch Guinea Pig | **Lynn_n77**: Lamb (MFR) |
+| 03:35 | **maximishereyk1**: Dalmatian (FR), Cow (FR), Balloon Unicorn (R), Strawberry Hatchlings (FR) | **meisluvadoptme**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
