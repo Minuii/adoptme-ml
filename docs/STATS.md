@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 02:11 UTC by the scrape workflow._
+_Updated 2026-12-08 02:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 02:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 56,609 | 2026-12-08T02:10 |
-| elve | 28 | 99,957 | 2026-12-08T02:10 |
+| amvgg | 28 | 56,811 | 2026-12-08T02:15 |
+| elve | 28 | 100,023 | 2026-12-08T02:16 |
 
-## AMVGG completed trades: 129,493 total
+## AMVGG completed trades: 129,513 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 397 |
+| 2026-12-08 | 417 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 02:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:11 | **sinskin99**: Kangaroo (FR), Copycat (R), Ride-A-Pet Potion, Fly-A-Pet Potion | **CuentaFake_84**: Pelican (FR) |
-| 02:11 | **feliandfio**: Ezo Flying Squirrel ×10 | **piero_yt100**: Ride-A-Pet Potion |
-| 02:11 | **is_Hector**: Kangaroo (FR), Candicorn (FR) | **welove_deborah**: Cow (FR) |
-| 02:11 | **Zukosaysloveurself**: Clockwork Mouse (N) ×3 | **Ivanzolochevsky7**: Ezo Flying Squirrel |
-| 02:11 | **candy12cool12**: Strawberry Hatchlings (FR), Strawberry Hatchlings | **Shayreen1234**: Fairy Bat Dragon (FR) |
-| 02:11 | **Backupdoinky**: Balloon Unicorn (NFR), Frostbite Bear (R) | **glbfutb**: Shadow Dragon (FR) |
-| 02:11 | **quVare_PDF**: Winged Tiger (NFR), Turtle (NFR), Strawberry Hatchlings (NFR), Candicorn (FR), Ride-A-Pet Potion ×2 | **babibunn11**: Balloon Unicorn (FR) |
-| 02:11 | **Patricialxser**: Pain au Chat | **Elmasinsano_392**: Ezo Flying Squirrel |
-| 02:11 | **sindineroxx**: Unicorn (N) | **smoopysalad327**: Dango Penguins ×2 |
-| 02:11 | **elproXD_7v7**: Ezo Flying Squirrel ×16 | **6767meow6767uwu**: Fly-A-Pet Potion ×2 |
-| 02:11 | **lemcnix**: Rainbow Maker, Pancake Stack, Unicorn Cycle | **mk1qez**: Cow (NFR) |
-| 02:11 | **xvPotatomuncher1**: Siamese Cat (FR), Munchkin Cat (NFR), Flaming Fox (FR), Strawberry Hatchlings (N), Rose Dragon (R), Christmas Pudding Pup (R), Pupcake (N), Pupcicle (N), Goldhorn (NFR), Copycat, Dire Wolf (M), Corn Doggo, Harp Seal, Flash Weasel, Bunny Swirl (M), Dango Penguins | **itsByte_hunter73**: African Wild Dog (FR) |
-| 02:11 | **MateoMario56**: Copycat (R) | **HyunjinFROMLOONA2027**: Ride-A-Pet Potion ×5 |
-| 02:11 | **lWeirdPhyscol**: Candyfloss Chick (MFR) | **SkaterPlayzQueen2016**: Cow (NFR), Mini Pig (FR), Hot Doggo (FR), Goose (FR), Cow (FR), Peppermint Penguin (FR), Fairy Bat Dragon (FR), Ride-A-Pet Potion |
-| 01:55 | **fatlotto**: Hedgehog (R) | **AireynfaithBitaizar**: Fairy Bat Dragon (NFR), Ride-A-Pet Potion ×4, Fly-A-Pet Potion |
+| 02:15 | **angelkittyyy444**: Cow (FR), Turtle (FR) | **Quizzaff**: Strawberry Shortcake Bat Dragon (FR) |
+| 02:15 | **phxvbe**: Strawberry Tortle (NFR), Strawberry Hatchlings (NFR), Strawberry Hatchlings ×2 | **amvggtradingalt9**: Peppermint Penguin (NFR) |
+| 02:15 | **sweetlittlegf**: Llamalush Purse Pet, White Chef Hat | **hola03912**: Glamicorn Purse Pet |
+| 02:15 | **elproXD_7v7**: Kiwi Kiwi ×7 | **Detectiveunicornio09**: Ride-A-Pet Potion ×3 |
+| 02:15 | **Angelbatista_me2**: Cryptid (FR) | **ima_clockyall**: Strawberry Shortcake Bat Dragon (FR), Cow (FR), Strawberry Penguin (NFR) |
+| 02:15 | **00dolls**: Kiwi Kiwi ×2 | **NotCoffeeJellyYT**: Ride-A-Pet Potion |
+| 02:15 | **nikita_dobryachok**: Arctic Fox (FR), Ride-A-Pet Potion ×7 | **zzingzzing090221**: Elephant (FR) |
+| 02:15 | **vupxric**: Owl (NFR), Owl (FR), Brown Bear (MFR), Spring Bunny Hood | **kennybear2009**: Giraffe (NFR) |
+| 02:15 | **clearlythorn**: Chihuahua ×2, Cattuccino (N), Ezo Flying Squirrel, Dire Wolf | **kmlmikll13**: Ride-A-Pet Potion |
+| 02:15 | **camila_louca220**: Red Squirrel (MFR), Lunar White Tiger (MR), Moonpine (M) | **your_angelbby**: Binturong (MFR) |
+| 02:15 | **bolacha5638**: Hot Doggo (FR), Cow (FR) | **Oliviais_best0**: Cow (NFR) |
+| 02:15 | **nraleci**: Sushi Penguin (MFR), Admin Vision Wings | **kayzilea**: Strawberry Hatchlings ×2 |
+| 02:15 | **Shadow177755**: Strawberry Hatchlings | **azxpredxtorn**: Fly-A-Pet Potion ×6 |
+| 02:15 | **Angel816288**: Frost Fury (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Gemstone Egg, Squid | **santii_css**: Haetyphoon (MFR) |
+| 02:15 | **DarkLightopq**: Cryptid (FR), Dango Penguins (NFR) | **xXXxL4V3NDERxXXx**: Candicorn (MFR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
