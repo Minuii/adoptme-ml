@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 18:01 UTC by the scrape workflow._
+_Updated 2026-12-08 18:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 18:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 89,565 | 2026-12-08T18:00 |
-| elve | 28 | 157,417 | 2026-12-08T18:01 |
+| amvgg | 28 | 89,934 | 2026-12-08T18:11 |
+| elve | 28 | 158,308 | 2026-12-08T18:10 |
 
-## AMVGG completed trades: 132,709 total
+## AMVGG completed trades: 132,739 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 3,613 |
+| 2026-12-08 | 3,643 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 18:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:00 | **karamelka486**: Halloween White Ghost Dragon (NFR) | **BlockJvBuilderKvRock**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion |
-| 18:00 | **GabrielHeYuxuan769**: Ezo Flying Squirrel ×18 | **caxopoklol0**: Ride-A-Pet Potion |
-| 18:00 | **Wint3rPawz**: Rabbit (N) ×4, Retired Egg ×14 | **hellofriendnicetome**: Rabbit (M) |
-| 18:00 | **Lin68873**: Kangaroo (FR), Diamond Hamster (FR) | **jamescarlos61**: Shooting Star Board, Horse And Carriage, Dragon Train, Enchanted Broomstick, Rabbit Helicopter, Flying Cloud |
-| 18:00 | **sofiiiiiaka**: Ride-A-Pet Potion | **pikmon4ik**: Crystal Egg ×18 |
-| 18:00 | **hanako_1360**: Strawberry Tortle (FR) | **soytradeadoraadopt**: Strawberry Hatchlings (FR) |
-| 18:00 | **Sonya73p**: 2022 Birthday Party Hat | **Fredka0100**: Unicorn Horn, Spring Bunny Hood |
-| 18:00 | **yeetimaheadout7**: Candicorn (R) ×5, Candicorn ×3, Candicorn (F), Candicorn (FR), Peppermint Penguin | **cutexqimike**: Owl (FR) |
-| 18:00 | **Dash_2023crashh**: French Bulldog (M), Aurora Fox | **yeetimaheadout7**: Copycat (N) |
-| 18:00 | **MeRlie_YT**: Strawberry Tortle ×2, Haetyphoon | **pixiiglitter19**: Cabbit (FR) |
-| 18:00 | **Yzoox7**: Mini Schnauzer (MFR), Ride-A-Pet Potion | **xTrxstedCodee**: Kangaroo (FR) |
-| 18:00 | **serafima271120**: Goose (FR), Velocirooster (N), Cerberus (NFR) | **lalka31e**: Strawberry Shortcake Bat Dragon (FR) |
-| 18:00 | **APPUTHEKING123**: Evil Unicorn (FR) ×2 | **suspension000_bro**: Owl (FR) |
-| 18:00 | **bigstar19902**: Ezo Flying Squirrel ×15 | **cirocrack2020**: Ride-A-Pet Potion |
-| 18:00 | **lxceddream**: Munchkin Cat, Strawberry Tortle | **polly234lite**: 2022 Birthday Cake |
+| 18:11 | **OnlinePoliceTroller**: Flamingo (FR), Latte Kitsune | **AMOANICOLE78**: Siamese Cat (R) |
+| 18:11 | **gtaumalesgrind**: Ezo Flying Squirrel ×18 | **kkaatEEe2**: Ride-A-Pet Potion |
+| 18:11 | **starpets67098**: Merry Mistletroll, Samoyed (N) ×2, Cozy Mistletroll ×2, Mistletroll | **0livetre3s**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 18:11 | **Fxlrmt**: Strawberry Shortcake Bat Dragon (FR), Kangaroo (FR) | **prokilers7**: Hedgehog (FR) |
+| 18:11 | **yukie0906**: Solaris (R) | **axsrepis1999**: Fly-A-Pet Potion |
+| 18:11 | **Simonegamer16pro**: Chocolate Chow-Chow, Tan Chow-Chow (R) | **Moodiecorn**: Ride-A-Pet Potion |
+| 18:11 | **wuiebitte**: Dalmatian (FR), Bush Elephant (NFR), Unicorn (MFR) | **drewsy234yolo**: Alpaca (NFR) |
+| 18:11 | **Tunishe1112**: Spring Bunny Hood | **Mondi_3011**: Golden Lettuce ×2 |
+| 18:11 | **titi2399903**: Copycat ×2, Groundhog (N), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Zlota_Sofa**: Husky (MFR) |
+| 18:11 | **Iman_Kazemi007**: Emperor Gorilla (MFR) | **JasperCJ161**: Nessie (MFR), Christmas Pudding Pup (MFR) |
+| 18:11 | **hollistercustomer**: Gingerbread Mansion, Fire Mare, Shetland Pony Dark Brown (N), Pretty Pony, Crystal Egg ×6, Retired Egg ×8 | **EmmaShad0wRider4737**: Fly-A-Pet Potion |
+| 18:11 | **Priskona0**: African Wild Dog (FR), Cherry-On-Top | **NoobMxtek**: Chocolate Chip Bat Dragon (NFR), Chocolate Chip Bat Dragon (FR) |
+| 18:11 | **gtaumalesgrind**: Ezo Flying Squirrel ×13 | **xTrxstedCodee**: Kiwi Kiwi ×2 |
+| 18:11 | **diorrqts**: Indian Leopard (N), Unicorn Ducky (N) | **Strawbxrry_Chxco**: Ride-A-Pet Potion |
+| 18:11 | **AcuteRasberry**: Villain Gibbon, Cattuccino, Urchin, Ibis, Gibbon (N), Shetland Pony Dark Brown, Beluga Whale, Retired Egg ×2 | **Strawbxrry_Chxco**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
