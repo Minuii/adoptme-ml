@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 12:30 UTC by the scrape workflow._
+_Updated 2026-12-08 12:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 12:30 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 77,540 | 2026-12-08T12:30 |
-| elve | 28 | 136,287 | 2026-12-08T12:30 |
+| amvgg | 28 | 77,846 | 2026-12-08T12:40 |
+| elve | 28 | 137,144 | 2026-12-08T12:40 |
 
-## AMVGG completed trades: 131,251 total
+## AMVGG completed trades: 131,293 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 2,155 |
+| 2026-12-08 | 2,197 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 12:30 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:30 | **elproXD_7v7**: Pain au Chat ×9 | **GuiberPolo**: Aestus |
-| 12:30 | **varvar1304**: Puffer Fish, Ghost Bunny | **swietx**: Snow Monkey |
-| 12:30 | **Xax5901**: Ride-A-Pet Potion ×5, Chihuahua | **avlxdk**: Frost Fury (R) |
-| 12:30 | **Mashka02015**: Ox Box ×4 | **qwhtzo**: Ride-A-Pet Potion |
-| 12:30 | **GabrielHeYuxuan769**: Ezo Flying Squirrel ×18 | **qwhtzo**: Ride-A-Pet Potion |
-| 12:30 | **leaguillermo0122**: Cupid Dragon (MFR), Silverback Gorilla (R), Shadow Dragon Ducky (M) | **IamCool123Andunot**: Evil Unicorn (FR), Werewolf (FR) |
-| 12:30 | **firefly_rainbowlett**: Dragonfruit Fox (M), Starfish (MFR) | **poke_balz**: Dragonfruit Fox (MFR) |
-| 12:30 | **lemur_live**: Alicorn (NR), Glyptodon Ducky (N), Pilot Gull (N) | **tutu70956**: Ride-A-Pet Potion |
-| 12:30 | **ViperOfTheUnderworld**: Dimorphodon (MFR) | **1qwerty6709**: Strawberry Hatchlings |
-| 12:30 | **Nastikstanos_2018**: Cow (FR), Ride-A-Pet Potion | **GalaxyCat_X5**: Munchkin Cat, Tiny Wings, Crocodile (FR), Ride-A-Pet Potion ×2 |
-| 12:30 | **feliandfio**: Fly-A-Pet Potion ×6 | **lyian_arata22**: Ride-A-Pet Potion ×11 |
-| 12:30 | **CarlSimp2s**: Peppermint Penguin (MFR), Hare (MFR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Dragonfruit Fox (MFR), Puffer Fish (MFR), Chocolate Dutch Guinea Pig (M) | **veildesire**: Shadow Dragon (FR) |
-| 12:30 | **DragonClaw7314**: Black-Chested Pheasant (MFR) | **veildesire**: Balloon Unicorn (FR), Tiny Wings |
-| 12:30 | **Lisaliaa11626111**: Great Pyrenees (MR) | **Thorniquelis**: Black Macaque (MR), Hospital Home |
-| 12:30 | **DontTryToHackMe_Alt**: Candicorn, Arctic Fox (R), Jester Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **iaMatthieu1**: Cabbit (R) |
+| 12:40 | **AmvggPi0n41K**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **Xcrazy_dackX**: Hooray ×16 |
+| 12:40 | **euyd0**: Fool Egg | **kqwuezi**: Ride-A-Pet Potion |
+| 12:40 | **Clounifesob**: Aurora Fox (NFR), Fly-A-Pet Potion ×3 | **HEYGUYS169**: Turtle (FR) |
+| 12:40 | **sherifffries3**: Balloon Unicorn (R), Hot Doggo (FR), Candyfloss Chick (FR) | **iiLxy_MoonStxr**: Cryptid (FR) ×2, Ride-A-Pet Potion ×3 |
+| 12:40 | **Allvooddo**: Canadian Goose (NR), Canadian Goose (N) | **vika777120**: Ride-A-Pet Potion ×4 |
+| 12:40 | **ldfeeode**: Fly-A-Pet Potion, Ride-A-Pet Potion ×11 | **Midwak_CECRET**: Strawberry Hatchlings (FR) |
+| 12:40 | **Tea_Teica245**: Gemstone Egg | **paldoalways34**: Crystal Egg ×8 |
+| 12:35 | **mister_bunny33xd**: Gemstone Egg | **elodiehk**: Pupcake |
+| 12:35 | **shn_nq1**: Copycat, Kelp Raider, Ibex | **elodiehk**: Copycat |
+| 12:35 | **euprism**: Ride-A-Pet Potion | **TradeMehOnMahMain**: Panda (R) |
+| 12:35 | **Nvllixy**: Spring Bunny Nose | **Urpookie_Ria**: Ride-A-Pet Potion ×3 |
+| 12:35 | **Luna_4124**: Strawberry Shortcake Bat Dragon, Ride-A-Pet Potion | **add1wxDDD**: Strawberry Hatchlings ×4 |
+| 12:35 | **pinkysworn**: Ride-A-Pet Potion ×2, Kiwi Kiwi | **SyndromGG**: Diamond King Penguin |
+| 12:35 | **sleepysmi**: Lion | **st4rrysushi**: Flower Power Duckling, Pretty Pony, Puffer Fish, Seabed Creeper, Snowball Pet, Water Rabbit, Moon Rabbit, Wood Pigeon, English Sheepdog, Ghost Dog, Great Pyrenees, Happy Duckling, Hippo, Husky, Mule, Kiwi, Rice Cake Rabbit, Ringmaster Gibbon |
+| 12:35 | **xXCreamy_starXx0**: Leopard Shark (NFR) | **KOMOVI9990**: Fly-A-Pet Potion ×4 |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
