@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 06:11 UTC by the scrape workflow._
+_Updated 2026-12-08 06:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 06:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 65,020 | 2026-12-08T06:11 |
-| elve | 28 | 114,385 | 2026-12-08T06:10 |
+| amvgg | 28 | 65,211 | 2026-12-08T06:15 |
+| elve | 28 | 114,453 | 2026-12-08T06:16 |
 
-## AMVGG completed trades: 130,184 total
+## AMVGG completed trades: 130,197 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,088 |
+| 2026-12-08 | 1,101 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 06:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:15 | **CloudAMs**: Crystal Egg ×18 | **God_123415241**: Ride-A-Pet Potion |
+| 06:15 | **BaconxPoorll**: Strawberry Shortcake Bat Dragon (FR) | **lacedribbns**: Strawberry Hatchlings (N) |
+| 06:15 | **Not_moose8**: Hare (NFR), Alley Cat (NFR), 2022 Birthday Cake, Snow Monkey (NFR), Ermine (MR), Spring Bunny Nose | **kierraotheracc2**: Angel Wings, Halo |
+| 06:15 | **Not_moose8**: Pain au Chat (M), Ride-A-Pet Potion | **I1ous**: Boohoo (MR) |
+| 06:15 | **P50**: Crystal Egg ×5 | **amvgg_useonly**: Halloween White Skeleton Dog |
+| 06:15 | **Kenny_thealien**: Dragonfruit Fox (N), Chocolate Dutch Guinea Pig (M), Puffer Fish (M) | **AaronsAltAcc223**: Haetyphoon (MFR) |
+| 06:15 | **AaronsAltAcc223**: Fallow Deer (MFR), Alley Cat (MFR) | **leaguillermo0122**: Crocodile (MFR) |
+| 06:15 | **muniradypa**: Rhino ×3 | **Renn112218**: Ride-A-Pet Potion ×3 |
+| 06:15 | **Zak_0250**: Siamese Cat (MFR), Cabbit (FR), Phantom Dragon (R), Jester Dragon (MFR), Red Dutch Guinea Pig, Unicorn Horn | **BaconxPoorll**: Frost Dragon (FR) |
+| 06:15 | **TheKindAndOnly**: Dragonfruit Fox (M) ×2 | **Ferrxwq**: Strawberry Shortcake Bat Dragon (FR) |
+| 06:15 | **Bismuth234**: Unicorn Horn, Tiny Wings, Alley Cat (NR), Pet Handler Pro Certificate ×2 | **happytradingstrawb**: Strawberry Shortcake Bat Dragon (FR) |
+| 06:15 | **chamwuah**: Grim Dragon (FR), Ride-A-Pet Potion | **starswirl_64**: Fairy Bat Dragon (FR) |
+| 06:15 | **Frs_88xx**: Fly-A-Pet Potion | **XxFansTohProDanixX**: Ride-A-Pet Potion ×2 |
 | 06:11 | **VictoriaDimond12345**: Fly-A-Pet Potion | **MiluiMaaa**: Capricorn (FR) |
 | 06:11 | **LoriDreamy123**: Dalmatian (FR), Cow (FR) ×2, Peppermint Penguin (FR), Cow, Cabbit (FR), Cabbit (R), Pelican, Turtle (FR), Fairy Bat Dragon (FR), Siamese Cat (FR), Siamese Cat, Kangaroo (FR), Kangaroo, Pig (FR) | **giafine**: Owl (FR), Owl |
-| 06:11 | **sandycheeksmovie03**: Fly-A-Pet Potion, White Chef Hat | **katie_cutepoortorich**: Pet Handler Pro Certificate |
-| 06:11 | **YerlyDiSar45**: Ezo Flying Squirrel ×18 | **wowohaha17**: Fly-A-Pet Potion, Basic Egg |
-| 06:11 | **YerlyDiSar45**: Ezo Flying Squirrel ×18 | **wowohaha17**: Fly-A-Pet Potion, Fairytale Egg |
-| 06:06 | **Floraheartzu**: Strawberry Hatchlings ×4, Ride-A-Pet Potion, Brown Bear | **hollistercustomer**: Strawberry Hatchlings (N) |
-| 06:06 | **euyd0**: Fool Egg | **Paifrennnn**: Ride-A-Pet Potion |
-| 06:06 | **Koshka_unicore**: Strawberry Hatchlings | **Inclemnc**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
-| 06:06 | **amvggacc33**: Lamb (MFR), Happy Duckling (MFR) | **ELL4SV1BEY**: Majestic Pony (MFR) |
-| 06:06 | **SHishiiizi**: Goose (FR), Goose, Siamese Cat (R), Ride-A-Pet Potion, Swan (R), Swan, French Bulldog ×2 | **shn_nq1**: Cryptid (FR) |
-| 06:06 | **deathp1ts**: Matcha Cat (NFR), Cabbit (R), 2022 Birthday Party Hat, 2022 Birthday Party Horn, Border Collie (FR), Sheeeeep (R), Sheeeeep | **LEODAGOATT710**: Cryptid (FR) |
-| 06:06 | **IamGenesis11**: Dragonfruit Fox ×9 | **Deadpool9016555555**: Strawberry Hatchlings |
-| 06:06 | **electrolytia**: Tilcayo, Silverback Gorilla, Copycat, Ride-A-Pet Potion | **nolosew22445**: Slime (M) |
-| 06:06 | **tradingg_account**: Strawberry Tortle (M), Ride-A-Pet Potion | **Dayann_39**: Strawberry Tortle (MFR) |
-| 06:06 | **yu_yuene**: Pet Handler Pro Certificate | **BernardJustin11**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
