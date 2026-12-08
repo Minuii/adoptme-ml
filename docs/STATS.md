@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 08:46 UTC by the scrape workflow._
+_Updated 2026-12-08 08:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 08:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 70,346 | 2026-12-08T08:45 |
-| elve | 28 | 123,390 | 2026-12-08T08:46 |
+| amvgg | 28 | 70,683 | 2026-12-08T08:55 |
+| elve | 28 | 124,129 | 2026-12-08T08:55 |
 
-## AMVGG completed trades: 130,559 total
+## AMVGG completed trades: 130,589 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,463 |
+| 2026-12-08 | 1,493 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 08:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:45 | **foreverbelief**: Strawberry Shortcake Bat Dragon (NFR) | **LovYavaYT**: Strawberry Shortcake Bat Dragon (FR) ×2, Arctic Fox (FR) |
-| 08:45 | **yagami_light171**: Ride-A-Pet Potion | **seaottersalt239**: Little Lamb (M) |
-| 08:45 | **foreverbelief**: Cabbit (FR) | **stepidystep**: Siamese Cat (FR), Ride-A-Pet Potion, Fly-A-Pet Potion ×3, Pet Handler Pro Certificate |
-| 08:45 | **preppygirlyalt12**: Ezo Flying Squirrel ×4 | **ylaaylala**: Pupcicle |
-| 08:45 | **milotaikgamer**: Alpaca (NFR), Grim Dragon (N) | **Kuro_895**: Parrot (FR) |
-| 08:45 | **pwearlesscent**: Hedgehog (MFR), Dalmatian (MFR), Strawberry Shortcake Bat Dragon (MFR), Peppermint Penguin (MFR), Goose (MFR), Happy Clam (MFR) | **Avinashd3**: Giraffe (MFR) |
-| 08:45 | **adliamrissa**: Hedgehog (FR), Pig (R) | **incisingg**: Goose (R), Candicorn (NR), Fly-A-Pet Potion |
-| 08:45 | **DelfiChanYT6**: Shark Puppy (R), White Chef Hat, Picnic Basket, Rain Hat, Pretty Please Snowball Sticker, Cow Loves This Sticker, Chick Backpack | **Kitty_meowed4**: Strawberry Hatchlings |
-| 08:45 | **Snowdrop279**: Ride-A-Pet Potion, Ezo Flying Squirrel ×17 | **Appelkruimell**: Ezo Flying Squirrel (M) |
-| 08:45 | **kvqcx**: Alpaca (NFR) | **bears_loveme**: Copycat ×5, Copycat (N) |
-| 08:45 | **milotaikgamer**: Werewolf (R), Strawberry Hatchlings, Ginger Cat | **littlemaimad_8**: Cerberus (MFR) |
-| 08:45 | **ihavealongkukubird6**: Strawberry Shortcake Bat Dragon (FR), Ice Cream Cone Hat | **Ferrxwq**: Dragonfruit Fox (M) ×2 |
-| 08:45 | **getsdar**: Pet Handler Pro Certificate, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **eivylia**: Leopard Cat (N), Australian Kelpie (N), Frogspawn (N), Birthday Butterfly 2023 (N), Emperor Shrimp (N), Bee (N), Aye Aye (N), Patchy Bear (N), Stegosaurus (N), Yellow-Lipped Sea Krait (N), Show Pony (N), Bandicoot (N), Chick (N), Blue Cat (N), Sunflower Friend (N), Violet Friend (N) |
-| 08:45 | **TomatoKetchup1999**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×2 | **millesww777**: Border Collie |
-| 08:45 | **AABC_DH**: Candicorn (R) | **PrisonLifePro106**: Strawberry Hatchlings, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 08:55 | **Knneyoii**: Arctic Dusk Dragon (MFR) | **blushbyelle**: Siamese Cat (NFR) |
+| 08:55 | **ylaaylala**: Ezo Flying Squirrel (N), Frozen Penguin (R) | **avokado_6001**: Ride-A-Pet Potion |
+| 08:55 | **seb_ihhh**: Ezo Flying Squirrel ×18 | **ylaaylala**: Ride-A-Pet Potion |
+| 08:55 | **ryoalaz**: Heart Bow | **YoichiYukimura099**: Pupcicle |
+| 08:55 | **Mrs_tomat1**: Sugar Glider (FR) | **qooqaar**: Strawberry Hatchlings (FR), Strawberry Hatchlings |
+| 08:55 | **Osakana63**: Rubber Ducky ×18 | **P50**: Little Lamb ×6 |
+| 08:55 | **qzeifnx_1**: Amami Rabbit (FR) | **bobian108**: Ride-A-Pet Potion |
+| 08:55 | **PixiePawsTrade**: Dango Penguins ×9 | **yingyangwolf859**: Strawberry Hatchlings |
+| 08:55 | **Ilovdsonics**: Kookaburra (NR) ×2 | **GAV_6066**: Unicorn Horn |
+| 08:55 | **hallghostdragonfan**: Turtle (FR), Kangaroo, Irish Water Spaniel (R) | **Ilovdsonics**: Turtle (NFR) |
+| 08:55 | **kyte219**: Sakura Spirit (MFR) | **IzeaEboy**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Ring-Tailed Lemur, Munchkin Cat (MFR) |
+| 08:55 | **CEMEH_HOCKOB**: Santa Hat, Squid | **nikita_dobryachok**: Ride-A-Pet Potion ×7 |
+| 08:55 | **Nikolfamely7**: Hedgehog (R), Fly-A-Pet Potion ×2 | **Ambiiixo**: Cow (FR) ×2 |
+| 08:55 | **meller_salltt**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Monuoka**: Standard Capuchin Box ×7 |
+| 08:55 | **Valery_Unicorn2011**: Cryptid (FR), Undead Jousting Horse (R), Cozy Cabin | **VikaK123456A**: African Wild Dog (FR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
