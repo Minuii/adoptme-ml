@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 04:11 UTC by the scrape workflow._
+_Updated 2026-12-08 04:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 04:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 60,792 | 2026-12-08T04:10 |
-| elve | 28 | 107,437 | 2026-12-08T04:10 |
+| amvgg | 28 | 60,965 | 2026-12-08T04:15 |
+| elve | 28 | 107,520 | 2026-12-08T04:16 |
 
-## AMVGG completed trades: 129,867 total
+## AMVGG completed trades: 129,892 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 771 |
+| 2026-12-08 | 796 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 04:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:10 | **Yourgrandadpullsfr**: Haetae (FR), Dragonfruit Fox (MFR), Zombie Wolf (MR) | **earth2starnyy**: Winged Tiger (MFR) |
-| 04:06 | **abdoosaad**: Candicorn (FR) | **camiilita_7w7**: Arctic Dusk Dragon (FR), Gargoyle (FR), Bunny Swirl (R), S'mores Raccoon, German Shepherd, Dragonfruit Fox (R), Bat (MFR), Jousting Horse (R) |
-| 04:06 | **Megalodon_026**: Candicorn | **cutepandafluffye**: Lava Dragon (NFR), Pet Handler Pro Certificate |
-| 04:06 | **11Anime_Love1**: Shark Puppy (R) ×2 | **snyyyp**: Copycat (NFR) |
-| 04:06 | **icecreamsetmeli**: Parrot (NFR), Giant Panda, African Wild Dog (R), Dalmatian (FR), Pig (FR), Chocolate Chip Bat Dragon (R), Sugar Glider, Caterpillar (FR), Siamese Cat (N), Mini Pig (R) | **teofiloxxl**: Giraffe (NFR) |
-| 04:06 | **Defo_qi**: Bat Dragon (FR), Frost Dragon (FR), Owl (FR) | **21kStock**: Frost Dragon (MFR) |
-| 04:06 | **tutpickk**: Dango Penguins ×9 | **zwmpire**: Strawberry Hatchlings |
-| 04:06 | **Lixxxvy**: Lion Cub (NFR) | **luis_juega5**: Fly-A-Pet Potion ×14 |
-| 04:06 | **LuvDolletteYt**: Dango Penguins (R), Dango Penguins ×17 | **Higidoneee**: Shark Puppy (N) |
-| 04:06 | **TMDung20**: Ride-A-Pet Potion | **krixstxine**: Chocolate Dutch Guinea Pig |
-| 04:06 | **MrToy40**: Bat Dragon (R) | **kaylamicmi**: Frost Dragon (FR) ×3 |
-| 04:06 | **atracttion**: Candicorn (NFR) ×2, Strawberry Hatchlings (NR), Peppermint Penguin (FR), Cow, Turtle (FR) ×2, Kangaroo (FR) | **Zolombo7**: Frost Dragon (FR) |
-| 04:06 | **exlopal**: Rain Cloud Hat, Tiny Wings | **d_1strik**: Siamese Cat |
-| 04:06 | **cutieiscute1357**: Cryptid (FR), Kangaroo (FR), Kangaroo (R) | **arialovegodrule**: African Wild Dog (FR) |
-| 04:06 | **zachzifish**: Balloon Unicorn (NFR) | **ILikePenguins94**: Cryptid (FR), Cryptid (R), Cryptid, African Wild Dog, Groundhog (MFR) |
+| 04:15 | **yuumiuro**: Brown Bear | **Melaniemartinezst42**: Ride-A-Pet Potion ×4 |
+| 04:15 | **Girliejuststfu**: Werewolf (R) ×2, Arctic Fox (R), Goat (R), Ice Cream Hermit Crab (R), Red Squirrel (MFR), Dingo (MFR), Strawberry Tortle (FR) | **ice_ido**: Christmas Pudding Pup (MFR) |
+| 04:15 | **Ggtradaccount**: Shadow Dragon (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 | **Galapogus7**: Parrot (NFR), Cryptid (FR) ×2, Cabbit (FR) |
+| 04:15 | **antiisociaall**: Red Dutch Guinea Pig (R), Chocolate Dutch Guinea Pig (R), Sushi Penguin, Dango Penguins, Flash Weasel (R), Black Panther, Robo Dog (FR), Gingerbread Reindeer (R), Blue Ringed Octopus (R) | **Lingling111206**: Toaster Hat |
+| 04:15 | **iggy19375**: Dalmatian (FR), Cow (F), Turtle (FR), Peppermint Penguin (R), Hare (NR), Phoenix (NR), Golden Rat (NFR) | **notiamjhom**: Parrot (FR) |
+| 04:15 | **Dinonugget23099**: Strawberry Shortcake Bat Dragon (FR), Kiwi Kiwi (N) ×3 | **justinepaje123**: Werewolf (FR) ×2, Werewolf (R) |
+| 04:15 | **Aimep3apesta**: Pudding Cat (N) | **Kitty5645129**: Fly-A-Pet Potion |
+| 04:15 | **yukie0906**: Polar Bear | **Kitty5645129**: Fly-A-Pet Potion ×2 |
+| 04:15 | **absent_228**: Fairy Bat Dragon (FR) | **GH_4F**: Siamese Cat (FR) |
+| 04:15 | **J3SuS_139**: Dragonfruit Fox (N), Kitty Bat (R) | **Queenplab**: Jellyfish (R) |
+| 04:15 | **rastafarismo10**: Cow (NFR), Fly-A-Pet Potion ×2 | **vivi291206**: Dalmatian (FR), 2022 Birthday Party Hat |
+| 04:15 | **muniradypa**: Chihuahua ×6 | **alecmyer1309**: Ride-A-Pet Potion |
+| 04:15 | **rastafarismo10**: Evil Unicorn (FR) | **rtdfhfs124**: Dalmatian (FR), Siamese Cat, Kangaroo (FR), Pink Cat (FR), Dire Wolf (M) |
+| 04:15 | **mycorydoras**: Strawberry Shortcake Bat Dragon (FR), Strawberry Tortle, Burger Bear (M), Glyptodon (MFR) ×2, Dango Penguins | **rastafarismo10**: Candyfloss Chick (NFR) |
+| 04:15 | **x_laureennx**: Crystal Egg ×18 | **CalixsAltgaming**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
