@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 01:40 UTC by the scrape workflow._
+_Updated 2026-12-08 01:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 01:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 55,473 | 2026-12-08T01:40 |
-| elve | 28 | 97,820 | 2026-12-08T01:40 |
+| amvgg | 28 | 55,679 | 2026-12-08T01:45 |
+| elve | 28 | 97,895 | 2026-12-08T01:46 |
 
-## AMVGG completed trades: 129,431 total
+## AMVGG completed trades: 129,455 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 335 |
+| 2026-12-08 | 359 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 01:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:40 | **XxLittleLeoxX1**: Unicorn Horn, 2022 Birthday Party Hat, Rain Cloud Hat, 2022 Birthday Cupcake Shoes, Angel Wings | **BotchedKourtney**: Buzzing Honeypot Hat |
-| 01:40 | **Gabriele143love**: Dango Penguins, Kiwi Kiwi | **x4AEM**: Fly-A-Pet Potion |
-| 01:40 | **FreyaX0xo7**: Dango Penguins (MFR), Dragonfruit Fox (MFR), Candicorn | **tra56410**: Munchkin Cat (MFR) |
-| 01:40 | **CalvinGwenBob**: Giant Anteater (NFR), 2022 Birthday Party Hat | **jwiebebeokr**: Haetyphoon (MFR) |
-| 01:40 | **ugor1985**: Cryptid (FR), Goose (FR) | **BatDragon_Cutie**: Crow (FR) |
-| 01:40 | **BatDragon_Cutie**: Cow (MFR) | **4evxer**: Cryptid (FR) |
-| 01:40 | **LightningCheetah2451**: Amami Rabbit, Water Rabbit | **Elmasinsano_392**: Ride-A-Pet Potion |
-| 01:40 | **LightningCheetah2451**: Amami Rabbit (N) | **Elmasinsano_392**: Fly-A-Pet Potion |
-| 01:40 | **LightningCheetah2451**: Ride-A-Pet Potion | **Nikolka5290**: Crystal Egg ×18 |
-| 01:40 | **Sasha_CAXAROK**: Strawberry Hatchlings (NFR), Alley Cat (NFR), Spring Bunny Hood | **Ladurapr45**: Munchkin Cat (MR) |
-| 01:40 | **CEMEH_HOCKOB**: Chihuahua ×3 | **Ladurapr45**: Crystal Egg ×18 |
-| 01:40 | **luckyy591**: Gemstone Egg ×3 | **Ladurapr45**: Chocolate Dutch Guinea Pig |
-| 01:40 | **Dreamyxhaloo**: Angus Calf (N), Cold Cube (N), Corgi (N) | **x4AEM**: Ride-A-Pet Potion |
-| 01:40 | **donnotinteract**: Candicorn (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **1s2ll**: Siamese Cat (R) |
-| 01:40 | **1s2ll**: Strawberry Hatchlings ×2, Copycat, Chocolate Dutch Guinea Pig, Candy Hare | **n1ght_bvg**: Dango Penguins (MFR) |
+| 01:45 | **ensayr21**: Tortoiseshell Guinea Pig (R) | **chocoobunniii**: Strawberry Hatchlings |
+| 01:45 | **David43672**: Strawberry Shortcake Bat Dragon (FR), Groundhog (R), Arctic Fox (FR), Alpaca | **AIexPIaysRBX**: Copycat (MFR) |
+| 01:45 | **cya_adoptmechallange**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **aumanpu**: Frost Fury (NFR) |
+| 01:45 | **PandaL0St0rmyV**: Chick (NFR) | **elproXD_7v7**: Hooray ×6 |
+| 01:45 | **UnicornKitycorns**: Kitty Bat (NR) | **Cephalopup**: Peachick ×12 |
+| 01:45 | **EthanNovaZoom2024**: Alpaca | **purinsitoelmejor**: Pet Handler Pro Certificate ×15 |
+| 01:45 | **iiWitchyMae**: Arctic Reindeer (FR), Ride-A-Pet Potion | **Svetllana2d**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:45 | **yeetimaheadout7**: Leopard Cat (MFR), Maine Coon (MFR), Cow Calf (MR), Ride-A-Pet Potion | **lalka31e**: 2022 Birthday Cake |
+| 01:45 | **lvrptv**: St Bernard (MR), Tree Kangaroo ×3 | **firegrumpjaw**: Strawberry Hatchlings |
+| 01:45 | **Laurencxxxxxxx**: Candyfloss Chick (FR), Pig (R) | **inquireese**: Lion Cub (NFR) |
+| 01:45 | **Dianosha06**: Dango Penguins, Ballet Swan (FR) | **cutorkitten**: Papa Moose (FR) |
+| 01:45 | **ansophiaq**: Tiny Wings | **Iisaya_9**: Fly-A-Pet Potion ×5 |
+| 01:45 | **emaclin34**: Goat (NR), Alley Cat (NR), Munchkin Cat | **iiSimplyxSkyexx**: Mini Pig (FR) |
+| 01:45 | **Yumi_Rose8**: Fly-A-Pet Potion ×2 | **Angelbatista_me2**: Lava Dragon (FR) |
+| 01:45 | **KAGURACHAN1234**: Ride-A-Pet Potion ×2, Pupcicle (N) | **columbariums**: Haetyphoon |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
