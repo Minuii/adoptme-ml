@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 18:46 UTC by the scrape workflow._
+_Updated 2026-12-08 18:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 18:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 91,307 | 2026-12-08T18:45 |
-| elve | 28 | 160,212 | 2026-12-08T18:46 |
+| amvgg | 28 | 91,684 | 2026-12-08T18:55 |
+| elve | 28 | 161,124 | 2026-12-08T18:55 |
 
-## AMVGG completed trades: 132,919 total
+## AMVGG completed trades: 132,958 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 3,823 |
+| 2026-12-08 | 3,862 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 18:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:45 | **Katya_1922**: Ride-A-Pet Potion ×18 | **EcommonSense**: Kangaroo (FR) |
-| 18:45 | **00Marina007**: Kangaroo (FR), Strawberry Hatchlings | **cIubicaruss**: Munchkin Cat (NFR) |
-| 18:45 | **yanxirb**: Rose Dragon (NR), Winged Tiger, Pig (R), Arctic Fox, Lion Cub (R), Aussie Egg, Rose Dragon (R), Polar Bear (R), Brown Bear (R), Aestus, Maine Coon (M), Mule | **op_con0**: Cow (NFR) |
-| 18:45 | **op_con0**: Platypus, Platypus (R), Alley Cat, Cactus Friend (NFR), Lavender Dragon ×2, Aestus | **Yumi_Rose8**: Ride-A-Pet Potion ×17 |
-| 18:45 | **MaxxieThePuppy**: Strawberry Hatchlings (FR), Strawberry Hatchlings | **gracywvx**: Siamese Cat (R) |
-| 18:45 | **pavonaco**: Alpaca (R) | **CHS119**: Llama (MFR) |
-| 18:45 | **elproXD_7v7**: Ride-A-Pet Potion ×3 | **guilhermin89**: Dancing Dragon (R) |
-| 18:45 | **Nazar_5555589**: Jungle Egg, Farm Egg, Caelum Cervi (FR) | **0Systems**: Parrot |
-| 18:45 | **lenny2748**: Strawberry Shortcake Bat Dragon (NFR), Alpaca (R), Pet Handler Pro Certificate | **LoriDreamy123**: Crow, Ride-A-Pet Potion |
-| 18:45 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12 | **AzalinkaMalinka02**: Ride-A-Pet Potion |
-| 18:45 | **s0larzxxxx**: Fly-A-Pet Potion ×6 | **NotSweatyOnion**: Ride-A-Pet Potion ×11 |
-| 18:45 | **s0larzxxxx**: Jester Dragon, Fly-A-Pet Potion | **gtaumalesgrind**: Dango Penguins (N) |
-| 18:45 | **millionmoloko**: Goose (R), Shark Puppy (FR), Fly-A-Pet Potion | **Cheeky_Chops221**: Strawberry Shortcake Bat Dragon (FR) |
-| 18:45 | **pesnyaups9**: Mermicorn (NFR), Shark Puppy (NR), Caelum Cervi, Ride-A-Pet Potion | **Brais33**: Haetae (R) |
-| 18:45 | **ConcaveFixture5065**: Ride-A-Pet Potion ×15, Pet Handler Pro Certificate | **Adoptmestocks3000**: Werewolf (FR) |
+| 18:55 | **7H3ST**: Dodo (R) | **Its_niginax**: Leopard Cat (R) |
+| 18:55 | **zee55510**: Ocelot (M), Jacobin Pigeon (N), Skelicorn, Shih Tzu (N), Beaver (N), Pinkypillar (N), Ms. Muffet (N) | **GPOX0T**: Ride-A-Pet Potion |
+| 18:55 | **DuckyMuffinz**: Ride-A-Pet Potion, Cracked Egg | **Chicken_Drumsticksss**: Crystal Egg ×18 |
+| 18:55 | **gyov_2008**: Ezo Flying Squirrel ×15 | **Flower_iwaizumi**: Ride-A-Pet Potion |
+| 18:55 | **Lolxdbraez**: Jungle Egg, Admin Abuse Egg ×17 | **alexsteadh**: Phantom Dragon (MFR) |
+| 18:55 | **TaniaQQQQQQQ**: Ride-A-Pet Potion | **gtaumalesgrind**: Ezo Flying Squirrel ×18 |
+| 18:55 | **gyov_2008**: Ride-A-Pet Potion | **gtaumalesgrind**: Ezo Flying Squirrel ×18 |
+| 18:55 | **Mr_verschollen**: Arctic Reindeer (FR), Ride-A-Pet Potion | **Nosequeponermetq**: Strawberry Shortcake Bat Dragon (FR) |
+| 18:55 | **gyov_2008**: Ezo Flying Squirrel ×15 | **yagami_light171**: Ride-A-Pet Potion |
+| 18:55 | **Dumbhead104**: Urchin (N) | **arrianaxq34**: Quokka |
+| 18:55 | **chrxmaxc**: Strawberry Hatchlings | **Nayra2011crak**: Spring Bunny Hood, Spring Bunny Nose, Pancake Stack, Pink Cat Ear Headphones, Sushi Penguin |
+| 18:55 | **DuckyMuffinz**: Ride-A-Pet Potion | **tomateamelie**: Admin Abuse Egg ×18 |
+| 18:55 | **pollito_conalioli222**: Siamese Cat (MFR), Candicorn | **roblox10hii79**: Balloon Unicorn (FR) |
+| 18:55 | **Liksirk**: Pet Handler Pro Certificate ×5 | **jigandemastro10**: Pig (FR) |
+| 18:55 | **8xrii1**: Candicorn (FR), Frost Fury (FR) | **mawifa123**: Skele-Rex (MFR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
