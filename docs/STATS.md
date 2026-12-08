@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 18:26 UTC by the scrape workflow._
+_Updated 2026-12-08 18:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 18:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 90,543 | 2026-12-08T18:25 |
-| elve | 28 | 159,246 | 2026-12-08T18:25 |
+| amvgg | 28 | 90,729 | 2026-12-08T18:30 |
+| elve | 28 | 159,286 | 2026-12-08T18:30 |
 
-## AMVGG completed trades: 132,821 total
+## AMVGG completed trades: 132,838 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 3,725 |
+| 2026-12-08 | 3,742 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 18:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:25 | **paulvibesss**: Frost Dragon (FR), Fly-A-Pet Potion ×2 | **atracttion**: Jellyfish (MFR), Happy Clam (MFR), Puffer Fish (MFR), Moonbeam Butterfly (MFR) |
-| 18:25 | **darincha1595**: Pet Handler Pro Certificate | **KeepSabr**: Fly-A-Pet Potion |
-| 18:25 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×11 | **Ariannie201cow**: Ride-A-Pet Potion |
-| 18:25 | **fatnekoi**: Dango Penguins ×4 | **gggpppgggppp1**: Ride-A-Pet Potion ×5 |
-| 18:25 | **bigstar19902**: Ezo Flying Squirrel ×16 | **califxrmula**: Ride-A-Pet Potion |
-| 18:25 | **karamelka486**: Fly-A-Pet Potion ×18 | **Icnobbadisalt**: Cow (FR) |
-| 18:25 | **KiradiebesteUnU**: Tiny Wings, Ride-A-Pet Potion ×2 | **crzx_lrx**: Strawberry Hatchlings |
-| 18:25 | **obv1crocsinn**: Crocodile (FR), Pig (FR) | **anyutka56**: Mermicorn (R) |
-| 18:25 | **Icnobbadisalt**: Cow (FR) | **qkrbed**: Fly-A-Pet Potion ×18 |
-| 18:25 | **foovva**: Peppermint Penguin (FR) | **Sideret0rt0**: Kangaroo (FR), Frost Fury (FR) ×2, Fly-A-Pet Potion |
-| 18:25 | **gidrent**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion ×3 | **Icnobbadisalt**: Turtle (FR) |
-| 18:25 | **Nikita_berg003**: Strawberry Hatchlings ×2 | **ProstoMonya**: Fly-A-Pet Potion ×12 |
-| 18:25 | **Lem0n_org**: Flaming Fox (MFR), Ride-A-Pet Potion ×15 | **Katya_1922**: Strawberry Shortcake Bat Dragon (FR) |
-| 18:25 | **Amm_lizza**: Evil Basilisk (R), Zodiac Minion Chick (R) | **AndresPatato**: Ride-A-Pet Potion |
-| 18:25 | **phonky_phonkacc2**: Dragonfruit Fox, Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **JiminLovelysBTS**: Unicorn (NFR) |
+| 18:30 | **Computerdude127**: Muskrat (M) | **the3reveng**: Crystal Egg ×9 |
+| 18:30 | **yaquelin0127**: Kappakid (N) | **the3reveng**: Ride-A-Pet Potion |
+| 18:30 | **AutoHasRisen**: Turtle (FR) | **anneth1801**: Siamese Cat (FR) |
+| 18:30 | **Amm_lizza**: Red Squirrel (R), Snow Cat (NR) | **Aggr0berlin**: Ride-A-Pet Potion |
+| 18:30 | **0bjectl3x**: Burger Bear (NR), Platypus, Ice Cream Cone Hat | **Pvnk_0x**: Toaster Hat, Spring Bunny Feet |
+| 18:30 | **tula4322212**: Kangaroo (FR) | **Youbrokemesilently**: Cupid Dragon (FR), Field Mouse, Moose Calf, Bready Necklace ×2, Butter Knife ×2, Rain Hat |
+| 18:30 | **Amm_lizza**: Firefly (R) | **xaoichaanx**: Ride-A-Pet Potion |
+| 18:30 | **zznlix127**: Pomeranian ×4, Bobageist ×4, Ginger Cat | **the3reveng**: Crystal Egg ×6 |
+| 18:30 | **GamerMarty06_yt**: Pig (FR), Pig (R), Crocodile (R), Ride-A-Pet Potion ×2 | **luvyerh**: Cow (FR) |
+| 18:30 | **WhinyBuny**: Cabbit (MFR) | **cxltwaste**: Strawberry Shortcake Bat Dragon (FR) ×3, Arctic Reindeer (R), Mini Pig (FR), Cow (FR), Flaming Fox (MR), Ride-A-Pet Potion ×6, Seabed Creeper (MR) |
+| 18:30 | **08catman07**: Papa Moose (R) | **AmvggPi0n41K**: Dango Penguins ×5 |
+| 18:30 | **ben_ren0**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (R), Frost Fury (NFR), Jekyll Hydra Animated Sticker, Glider, Fly-A-Pet Potion ×3, Flying Cloud, Ride-A-Pet Potion ×6, Unicorn, Magic House Door, Mighty Haetyphoon Animated Sticker | **Midwak_CECRET**: Owl (FR) |
+| 18:30 | **yeetimaheadout7**: Lion (NFR), Turtle (NFR), Pig (FR), Kangaroo (FR), Spring Bunny Hood, Fly-A-Pet Potion, Ride-A-Pet Potion | **marioxd_1252**: Haetae (FR) |
+| 18:30 | **Yumi_Rose8**: Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate | **girlfails**: Mr. Whiskerpips (M) |
+| 18:30 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12, Cracked Egg | **08catman07**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
