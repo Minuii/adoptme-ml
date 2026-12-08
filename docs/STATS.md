@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 08:16 UTC by the scrape workflow._
+_Updated 2026-12-08 08:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 08:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 69,386 | 2026-12-08T08:15 |
-| elve | 28 | 121,710 | 2026-12-08T08:16 |
+| amvgg | 28 | 69,714 | 2026-12-08T08:25 |
+| elve | 28 | 122,477 | 2026-12-08T08:25 |
 
-## AMVGG completed trades: 130,490 total
+## AMVGG completed trades: 130,505 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,394 |
+| 2026-12-08 | 1,409 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 08:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:15 | **defn0t_aris**: Werewolf (R), Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 | **Poor_Kermit95**: Copycat (NR) |
-| 08:15 | **TheKindAndOnly**: Dragonfruit Fox (M) ×2 | **venuslvx**: Fairy Bat Dragon (NFR) |
-| 08:11 | **gyov_2008**: Ezo Flying Squirrel ×15 | **Mr_iziponik**: Ride-A-Pet Potion |
-| 08:11 | **elcob65**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **DANGER_ZONE998**: Strawberry Hatchlings |
-| 08:11 | **P50**: Crystal Egg ×16 | **bobamilkshake**: Tuxedo Cat |
-| 08:11 | **smooike**: Ezo Flying Squirrel ×12 | **Chancey_Kawaii**: Ride-A-Pet Potion |
-| 08:11 | **vampixxx00**: Clockwork Mouse (M) | **Ilove_meandme1239**: Ride-A-Pet Potion |
-| 08:11 | **Diaryofawimpykis3**: Chocolate Chip Bat Dragon (FR), Goose (FR), Grim Dragon (FR), Majestic Pony (NFR) | **Chenruanfu3**: Cryptid (FR) |
-| 08:11 | **dungeondragons_11**: Reindeer (FR) | **Sunflower_Play235**: Ezo Flying Squirrel ×9 |
-| 08:11 | **APPUTHEKING123**: Cryptid (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×7 | **Dan_g259**: Haetae (FR) |
-| 08:11 | **chiliwillyre**: Golden Lettuce | **Ali_12xx1**: Ezo Flying Squirrel ×17 |
-| 08:11 | **myBestiVlad2380**: Electric Tide Mega Neon Paint ×2, Halloween Slime Mega Neon Paint ×2 | **Headless_143**: Ride-A-Pet Potion ×2, Ezo Flying Squirrel ×4 |
-| 08:11 | **SuzanaX0**: Dango Penguins | **sovtlyx**: Gemstone Egg ×3 |
-| 08:11 | **happyfluffy510**: Harp Seal (NR), Feesh (MFR) | **sovtlyx**: Rain Cloud Hat |
-| 08:11 | **AlinaAW16**: Arctic Fox (R) | **biancccaagimenez**: Pupcake (MR) |
+| 08:20 | **natixezq**: Bunny Swirl (MR), Jousting Horse (R), Bready Necklace | **snyyyp**: Strawberry Hatchlings |
+| 08:20 | **Snoookerss**: Hedgehog (R), Little Lamb (N) | **trippi065**: Cabbit (FR), Kangaroo (FR), Arctic Fox, Elf Hat, Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3, Moon Rabbit |
+| 08:20 | **P50**: Crystal Egg ×14 | **rotpargamer**: Chocolate Chow-Chow, Prism Snake, Waffle Wyrm |
+| 08:20 | **yagami_light171**: Ride-A-Pet Potion | **Yamaiscuteforme**: Little Lamb (M) |
+| 08:20 | **summerg6mes**: Unicorn (MFR), Latte Kitsune (NFR), Toy Poodle (MR) | **isabelathe_gwapa**: Strawberry Penguin (NFR) |
+| 08:20 | **Bamboleylo2026**: Koi Carp (MR), Prism Snake (M) | **lemon55001**: Fly-A-Pet Potion ×5 |
+| 08:20 | **hensij3n**: Cryptid (FR) | **777pawzz**: Mini Pig (FR), 2022 Birthday Party Hat, Chihuahua (M) |
+| 08:20 | **vryxsian**: Ezo Flying Squirrel ×6 | **dungeondragons_11**: Jacobin Pigeon (M), Pudding Cat |
+| 08:20 | **vryxsian**: Teddy Bear Friend ×8 | **dungeondragons_11**: Count Slothula |
+| 08:20 | **Militaryi_CorTak**: Cow (R), Zombie Wolf, Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **crits_5566**: Arctic Reindeer (FR) |
+| 08:20 | **prorabik_krytou**: Cryptid (FR), Copycat, Fly-A-Pet Potion, Giant Blue Scarab (N) | **Diablita_kunxd20**: Strawberry Hatchlings (NR), Mini Pig (FR), Turtle (FR) |
+| 08:20 | **PrisonLifePro106**: Strawberry Hatchlings ×2, Ride-A-Pet Potion | **Uhhikida**: Turtle (FR) |
+| 08:20 | **Frs_88xx**: Fly-A-Pet Potion ×4 | **ItsBrooklynBrookXo**: Pet Handler Pro Certificate ×4 |
+| 08:20 | **Ilovdsonics**: Ride-A-Pet Potion ×15 | **Sirswagalishsus**: Fly-A-Pet Potion ×8 |
+| 08:20 | **Artyrtik_GG**: Siamese Cat (FR) | **stepidystep**: Dragonfruit Fox ×14 |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
