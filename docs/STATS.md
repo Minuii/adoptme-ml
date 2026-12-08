@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 01:46 UTC by the scrape workflow._
+_Updated 2026-12-08 01:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 01:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 55,679 | 2026-12-08T01:45 |
-| elve | 28 | 97,895 | 2026-12-08T01:46 |
+| amvgg | 28 | 56,074 | 2026-12-08T01:55 |
+| elve | 28 | 98,829 | 2026-12-08T01:55 |
 
-## AMVGG completed trades: 129,455 total
+## AMVGG completed trades: 129,479 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 359 |
+| 2026-12-08 | 383 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 01:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:45 | **ensayr21**: Tortoiseshell Guinea Pig (R) | **chocoobunniii**: Strawberry Hatchlings |
-| 01:45 | **David43672**: Strawberry Shortcake Bat Dragon (FR), Groundhog (R), Arctic Fox (FR), Alpaca | **AIexPIaysRBX**: Copycat (MFR) |
-| 01:45 | **cya_adoptmechallange**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **aumanpu**: Frost Fury (NFR) |
-| 01:45 | **PandaL0St0rmyV**: Chick (NFR) | **elproXD_7v7**: Hooray ×6 |
-| 01:45 | **UnicornKitycorns**: Kitty Bat (NR) | **Cephalopup**: Peachick ×12 |
-| 01:45 | **EthanNovaZoom2024**: Alpaca | **purinsitoelmejor**: Pet Handler Pro Certificate ×15 |
-| 01:45 | **iiWitchyMae**: Arctic Reindeer (FR), Ride-A-Pet Potion | **Svetllana2d**: Strawberry Shortcake Bat Dragon (FR) |
-| 01:45 | **yeetimaheadout7**: Leopard Cat (MFR), Maine Coon (MFR), Cow Calf (MR), Ride-A-Pet Potion | **lalka31e**: 2022 Birthday Cake |
-| 01:45 | **lvrptv**: St Bernard (MR), Tree Kangaroo ×3 | **firegrumpjaw**: Strawberry Hatchlings |
-| 01:45 | **Laurencxxxxxxx**: Candyfloss Chick (FR), Pig (R) | **inquireese**: Lion Cub (NFR) |
-| 01:45 | **Dianosha06**: Dango Penguins, Ballet Swan (FR) | **cutorkitten**: Papa Moose (FR) |
-| 01:45 | **ansophiaq**: Tiny Wings | **Iisaya_9**: Fly-A-Pet Potion ×5 |
-| 01:45 | **emaclin34**: Goat (NR), Alley Cat (NR), Munchkin Cat | **iiSimplyxSkyexx**: Mini Pig (FR) |
-| 01:45 | **Yumi_Rose8**: Fly-A-Pet Potion ×2 | **Angelbatista_me2**: Lava Dragon (FR) |
-| 01:45 | **KAGURACHAN1234**: Ride-A-Pet Potion ×2, Pupcicle (N) | **columbariums**: Haetyphoon |
+| 01:55 | **fatlotto**: Hedgehog (R) | **AireynfaithBitaizar**: Fairy Bat Dragon (NFR), Ride-A-Pet Potion ×4, Fly-A-Pet Potion |
+| 01:55 | **kumasfavv**: Cow (FR), Zombie Wolf (MFR) | **Yashizure**: Strawberry Hatchlings (NFR) |
+| 01:55 | **rotpargamer**: Jekyll Hydra (FR), Kangaroo (FR), Werewolf (R), Fly-A-Pet Potion ×2, Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×3 | **PH_HYPER**: Cryptid (FR) |
+| 01:55 | **Ar0neo**: Spider Crab (NR) | **x4AEM**: Ride-A-Pet Potion |
+| 01:55 | **j3hr5**: Clockwork Mouse (M), Clockwork Mouse (N) | **lxytheia**: Ride-A-Pet Potion |
+| 01:55 | **luis_juega5**: Alpaca (R) | **kittyarchivies**: Turtle (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
+| 01:55 | **Jimmyfish350**: Ride-A-Pet Potion, Rat (N) | **starryy_possum**: Chocolate Dutch Guinea Pig |
+| 01:55 | **Kaiisxe**: Strawberry Tortle | **xxvrainn**: Frostbite Cub (MR) |
+| 01:55 | **kammalammal**: Strawberry Hatchlings | **xxvrainn**: Strawberry Tortle |
+| 01:55 | **dumme_kiwi**: Parrot (FR), Munchkin Cat, Ride-A-Pet Potion ×2 | **littlecookie0926**: Balloon Unicorn (FR) |
+| 01:55 | **ZoroBulletsx**: Shadow Dragon (NFR), Candyfloss Chick (NFR), Shark Puppy (NFR) | **Hyp3rTurtle29**: Giraffe (NFR), Frost Dragon (NFR), Kitty Bat (MFR) |
+| 01:55 | **milkixis1**: Cabbit (R), Ride-A-Pet Potion | **kammalammal**: Alpaca |
+| 01:55 | **xXfayridreamXx**: Tilcayo, Ice Cream Cone Hat | **Panda_Ice46**: Zombie Wolf (MFR) |
+| 01:55 | **roblox_user_4760334055**: Clockwork Mouse (M), Admin Abuse Egg | **litetita01207**: Chocolate Dutch Guinea Pig |
+| 01:55 | **kammalammal**: Ride-A-Pet Potion, Chocolate Dutch Guinea Pig | **Angelbatista_me2**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
