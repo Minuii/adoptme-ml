@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 06:30 UTC by the scrape workflow._
+_Updated 2026-12-08 06:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 06:30 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 65,741 | 2026-12-08T06:30 |
-| elve | 28 | 115,384 | 2026-12-08T06:30 |
+| amvgg | 28 | 66,106 | 2026-12-08T06:40 |
+| elve | 28 | 116,161 | 2026-12-08T06:40 |
 
-## AMVGG completed trades: 130,237 total
+## AMVGG completed trades: 130,263 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,141 |
+| 2026-12-08 | 1,167 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 06:30 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:30 | **is_Hector**: Ride-A-Pet Potion | **hunter_56010**: Ezo Flying Squirrel ×16 |
-| 06:30 | **hunter_56010**: Ezo Flying Squirrel ×9 | **ydjb51409**: Ride-A-Pet Potion |
-| 06:30 | **hunter_56010**: Ezo Flying Squirrel ×18 | **polar_bear807**: Fly-A-Pet Potion |
-| 06:30 | **aiikorii**: Bready Necklace, Butter Knife | **Pandalovedogss**: Dango Penguins |
-| 06:30 | **aveilqaa**: Giant Panda (MFR), Sushi Penguin (MFR) | **xxRemialt2**: Bat Dragon (NFR), Giraffe (R) |
-| 06:30 | **lapochka_120**: Strawberry Tortle (F) | **syddeknee**: Strawberry Hatchlings (FR) |
-| 06:30 | **XxlambadguyxX**: Dragonfruit Fox (N), Pet Handler Pro Certificate | **ionpawhs**: Tiny Wings |
-| 06:25 | **amazon_duckhead**: Panda (MFR) | **Addmymainpls2332**: Dango Penguins, Moon Rabbit (N), Pancake Stack, Spring Bunny Hood, Ice Cream Cone Hat |
-| 06:25 | **SwiLilEmmaArmyGaming**: Cracked Egg ×9 | **chamwuah**: Mochi Meow |
-| 06:25 | **sxspicion_alt**: Dragonfruit Fox | **officalyogurt_cherry**: Fly-A-Pet Potion |
-| 06:25 | **TheKindAndOnly**: Ice Golem (FR) | **Yumi_Rose8**: Fly-A-Pet Potion |
-| 06:25 | **XXroblox_rosie**: Evil Rock (R) | **hulk432197**: Pupcake (R) |
-| 06:25 | **Haipookie26**: Robo Dog (NFR) | **LenkaaaC**: Ride-A-Pet Potion ×3 |
-| 06:25 | **Haipookie26**: Scarebear (NFR) | **Yumi_Rose8**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 06:25 | **myself_shri**: Strawberry Hatchlings, Admin Abuse Egg ×2 | **LumiiX4**: Strawberry Tortle |
+| 06:40 | **Legion_Army15**: Dragonfruit Fox | **DisneySideMilli**: Fly-A-Pet Potion |
+| 06:40 | **Helloisyassououyas**: Owlbear (MFR), Chipmunk (MR) | **addmysecondaccount**: Copycat (MFR) |
+| 06:40 | **NastyaCat_Play2**: African Wild Dog, Lamb (NFR) | **Ryccka_Ya**: Crow (FR) |
+| 06:40 | **vvxziii**: Strawberry Hatchlings | **llkkiop12345**: Ride-A-Pet Potion ×11 |
+| 06:40 | **lauralindafofa453**: Lion Cub (R) | **inhinakn**: Dango Penguins (N) |
+| 06:40 | **AzamatR11**: Kangaroo (FR) | **the_gido9fan2**: Fly-A-Pet Potion ×10 |
+| 06:40 | **PadTheUsedFhock**: Fly-A-Pet Potion | **st4rrysushi**: Bunny Swirl (N) |
+| 06:40 | **bolzani001111**: Flash Weasel ×3, Haetyphoon ×11, Strawberry Tortle | **Cjoas88**: Arctic Reindeer (FR) |
+| 06:40 | **wths1n**: Chestnut Glyptodon (M), Poodle (M) ×2, Donkey (M) ×2 | **XzMonolds**: Fly-A-Pet Potion |
+| 06:40 | **YerlyDiSar45**: Ezo Flying Squirrel ×18 | **xxRemialt2**: Fly-A-Pet Potion |
+| 06:40 | **amiaaaa20**: Ride-A-Pet Potion ×10, Fly-A-Pet Potion | **crzx_lrx**: Strawberry Hatchlings |
+| 06:40 | **Monksy374**: Indian Flying Fox (MFR) | **Alexia_7506**: Ezo Flying Squirrel (MR) |
+| 06:40 | **gggpppgggppp1**: Ibis (N), Gorilla (N), Dotted Eggy (N), Gummy Guana (N), Granny Wolf (N), Orangutan (N) ×3 | **qinariaa1**: Ride-A-Pet Potion |
+| 06:40 | **FerdiExc**: Dragonfruit Fox ×18 | **Spongebobgivingbirth**: Strawberry Hatchlings ×2 |
+| 06:40 | **is_Hector**: Ezo Flying Squirrel ×15 | **abrei2**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
