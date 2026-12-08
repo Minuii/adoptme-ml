@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 19:46 UTC by the scrape workflow._
+_Updated 2026-12-08 19:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 19:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 93,533 | 2026-12-08T19:45 |
-| elve | 28 | 164,042 | 2026-12-08T19:46 |
+| amvgg | 28 | 93,896 | 2026-12-08T19:55 |
+| elve | 28 | 164,873 | 2026-12-08T19:55 |
 
-## AMVGG completed trades: 133,156 total
+## AMVGG completed trades: 133,187 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 4,060 |
+| 2026-12-08 | 4,091 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 19:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:45 | **glowdin**: California Condor (M), Kirin (NR) | **Hauntefied**: Unicorn |
-| 19:45 | **santii_css**: Arctic Reindeer (FR), Chocolate Chip Bat Dragon (FR) ×2, Cow (FR), Fairy Bat Dragon | **Speeddrawaccaount2**: Strawberry Penguin (MFR), Rose Dragon (MFR) |
-| 19:45 | **tessadegroot2009**: Shadow Dragon (NFR), Crow (FR) ×2, Jousting Horse (MFR), Rain Cloud Hat, Spring Bunny Hood, Banana Hat, Ride-A-Pet Potion | **Shhdhehdneirjndnd**: Owl (MFR) |
-| 19:45 | **ZolotayKoshechka**: Teddy Bear Friend ×16 | **Kachan_kun123321**: Teddy Bear Friend (N) ×3 |
-| 19:45 | **str4lvvnie**: Ezo Flying Squirrel (N) | **L_myf4v**: Ezo Flying Squirrel ×6 |
-| 19:45 | **towerlove_gg**: Strawberry Hatchlings (FR), Strawberry Hatchlings (R) | **Anika_Isaeva**: Turtle (FR) |
-| 19:45 | **larisochka_gudeeva98**: Kangaroo (FR) ×7, Kitty Bat (M), Matcha Cat (R), Matcha Cat, Latte Kitsune | **sleepy_s0ren**: Crow (FR) |
-| 19:45 | **luis_juega5**: Pet Handler Pro Certificate | **5neverland**: Fly-A-Pet Potion |
-| 19:45 | **cazzy123abc**: Balloon Unicorn (MFR), Lion Cub (MFR), Copycat (R) | **Just_Kerri4nnnnn**: Bat Dragon (NFR) |
-| 19:45 | **Kitti_59350**: English Sheepdog (NR), Solaris (FR), Dire Wolf (MR), Ride-A-Pet Potion ×3 | **AKI10PLAY**: Strawberry Hatchlings |
-| 19:45 | **UnLego_Inocente**: French Bulldog ×2, Influencer Gibbon, Golden Unicorn, Kitty Bat | **themudwizard**: Ride-A-Pet Potion ×3 |
-| 19:45 | **kissntellsi**: Goat (MFR), Polar Bear (MFR) | **GioR7z**: African Wild Dog (R) |
-| 19:45 | **FurryMangle8783**: Jester Dragon (NFR) ×2, Jester Dragon | **FiresMiress**: Solaris (MFR) |
-| 19:45 | **hipizzaok123**: Crystal Egg ×18 | **AnitaGame08**: Ride-A-Pet Potion |
-| 19:45 | **yoursocksstink2**: Jellyfish, Ride-A-Pet Potion ×2, White Chef Hat, Balloon Dog, Bat Backpack, Deinonychus (R), Count Slothula | **Wolfcolina**: Border Collie (R) |
+| 19:55 | **awvanibbg**: Mini Pig (R) | **bunnszi**: Mini Pig |
+| 19:55 | **valeriacordeiiro**: Arctic Reindeer (NFR) | **elchris2008**: Owlbear (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 19:55 | **Vannyneyleyy**: Maneki-Neko | **Kachan_kun123321**: Teddy Bear Friend (N) ×2 |
+| 19:55 | **hi8186571**: Mochi Meow ×5 | **hiiiii7456**: Ride-A-Pet Potion |
+| 19:55 | **AzamatR11**: Arctic Fox (FR) | **FiresMiress**: Fly-A-Pet Potion ×5 |
+| 19:55 | **ipodlace**: Octopus (R) | **Nikolka5290**: Crystal Egg ×18 |
+| 19:55 | **MzticalParadize**: Aurora Fox (MFR), Scorching Kaijunior (MR), Influencer Gibbon (MR), Yule Log Dog (MFR) | **Shhdhehdneirjndnd**: Tortoiseshell Guinea Pig (MFR) |
+| 19:55 | **mawifa123**: Mermicorn (FR) | **gavinmrgoon**: Turtle (FR) |
+| 19:55 | **add1wxDDD**: Sheeeeep (MFR), Frostbite Bear (R) | **AlphagEBlastiEBacon1**: Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR) |
+| 19:55 | **Ii_Katya205**: Munchkin Cat (MFR), Puffer Fish (MFR), Toaster Hat, Head Chef, Ride-A-Pet Potion | **yeetimaheadout7**: Haetae (FR) |
+| 19:55 | **NotSweatyOnion**: Prismatic Butterfly (NR), Firefly (N) | **DellaxKenneth**: Ride-A-Pet Potion ×10 |
+| 19:55 | **marr4729**: Bat Dragon (FR), Haetae (FR), Balloon Unicorn (FR), Spring Bunny Hood | **Shhdhehdneirjndnd**: Shadow Dragon (NFR) |
+| 19:55 | **Dasha122456777**: Dragonfruit Fox ×17 | **Piper_pig130408**: Dragonfruit Fox (M) |
+| 19:55 | **Notrealacc12324**: Mini Pig (FR), Peppermint Penguin (FR), Turtle (NFR) ×2, Turtle (R), Kangaroo (NFR) ×3, Bush Elephant, Elephant (R), Lion (R), Shark Puppy (FR), Pig (R), Panda (MFR) | **Adopacount**: Strawberry Shortcake Bat Dragon (MFR) |
+| 19:55 | **XxKawaiKiraxX**: Hare (NR) | **pluma_elgato2**: Strawberry Hatchlings (FR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
