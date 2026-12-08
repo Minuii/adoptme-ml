@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-08 22:25 UTC by the scrape workflow._
+_Updated 2026-12-08 22:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 44 | 2026-11-11T1036Z | 2026-12-07T2330Z |
-| amvgg | 114 | 2026-11-11T1036Z | 2026-12-08T1631Z |
+| amvgg | 115 | 2026-11-11T1036Z | 2026-12-08T2230Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 99,185 | 2026-12-08T22:25 |
-| elve | 28 | 174,443 | 2026-12-08T22:25 |
+| amvgg | 28 | 99,357 | 2026-12-08T22:30 |
+| elve | 28 | 174,471 | 2026-12-08T22:30 |
 
-## AMVGG completed trades: 133,747 total
+## AMVGG completed trades: 133,754 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 4,651 |
+| 2026-12-08 | 4,658 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,6 +39,13 @@ _Updated 2026-12-08 22:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:30 | **kaibodydump**: Dango Penguins (M) | **squidthem**: Unicorn Horn |
+| 22:30 | **snyyyp**: Fallow Deer (R), Werewolf (FR), Bunny Swirl (MR), Ice Cream Cone Hat | **awwaay1**: Goose (FR) |
+| 22:30 | **puchainela77**: Werewolf | **mitskipearl0**: Elephant, Lavender Dragon, Mini Schnauzer |
+| 22:30 | **Marilynbrandt662**: Dango Penguins (MFR) | **ai_kko**: Strawberry Hatchlings ×2 |
+| 22:30 | **CahayaTimurBarat**: Ezo Flying Squirrel ×16 | **dasha_123qwr**: Ride-A-Pet Potion |
+| 22:30 | **Thebossoflaughter**: French Bulldog (MFR) | **Vqmpstqrry**: Unicorn Horn |
+| 22:30 | **LaZy_PoPtArTs**: Matcha Cat (MFR), Halloween White Ghost Dragon (MFR) | **Markopolisen9**: Siamese Cat (MFR) |
 | 22:25 | **SussySanji5**: Pupcake (MR), Koi Carp (M) | **3mm1_Cat**: Tasmanian Devil (M), Winter Fawn (MR), Thinking Hat |
 | 22:25 | **foxylive2012**: Cow (FR), Pink Cat (FR) | **Matsukoooooo**: Mini Pig (FR) |
 | 22:25 | **triisarahtoopz**: Strawberry Hatchlings | **fanmha09**: Ezo Flying Squirrel (M), Stitches (M), Ride-A-Pet Potion, Tuxedo Cat, Pupcicle (N), Teddy Bear Friend (M), Bready Necklace, Cotton Candy Hat, Butter Knife, Heart Bow |
@@ -47,13 +54,6 @@ _Updated 2026-12-08 22:25 UTC by the scrape workflow._
 | 22:25 | **elproXD_7v7**: Hooray ×16 | **Lumina20265**: Ride-A-Pet Potion ×4 |
 | 22:25 | **malinaaa489**: Werewolf (FR) | **Panda_thatslocal**: Strawberry Hatchlings (FR), Christmas Pudding Pup (FR) |
 | 22:25 | **August_lizard1217**: Munchkin Cat (NFR), Tilcayo, Shrew (FR) | **ismellbecausestink7**: Dalmatian (FR) |
-| 22:25 | **jesus_yt299**: Owl | **Shadx_1553**: Chocolate Chip Bat Dragon (FR), Crow (FR) |
-| 22:25 | **1LYFIREX0**: Blazing Lion (FR), Royal Mistletroll | **KXNlol**: Turtle (NFR) ×2, Owlbear (NFR), Chocolate Dutch Guinea Pig (NFR) |
-| 22:25 | **itsbeaspeciale**: Tiny Wings | **whoshelii**: Ranger Beaver (MR) |
-| 22:25 | **alon3_thr3eatalt**: Fairytale Egg ×5, Pupcicle, Golden Egg, Peahen, Tuxedo Cat ×2 | **FLEEt_LL**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 22:25 | **XikriZz**: Cow (FR) | **Mishabears1**:  |
-| 22:25 | **prokilers7**: Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Arctic Reindeer (FR), Chocolate Chip Bat Dragon (FR), Goose (FR), Jekyll Hydra (FR), Cabbit (FR), Cow (FR), Candicorn (FR), Strawberry Tortle | **l7y**: Shadow Dragon (NFR) |
-| 22:25 | **lilmlp**: Cow (FR) | **SaRa654396**: Caterpillar, Red Dutch Guinea Pig, Tiny Wings, Ice Cream Cone Hat |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
