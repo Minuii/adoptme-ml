@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 06:16 UTC by the scrape workflow._
+_Updated 2026-12-08 06:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 06:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 65,211 | 2026-12-08T06:15 |
-| elve | 28 | 114,453 | 2026-12-08T06:16 |
+| amvgg | 28 | 65,548 | 2026-12-08T06:25 |
+| elve | 28 | 115,358 | 2026-12-08T06:25 |
 
-## AMVGG completed trades: 130,197 total
+## AMVGG completed trades: 130,230 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 1,101 |
+| 2026-12-08 | 1,134 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 06:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:15 | **CloudAMs**: Crystal Egg ×18 | **God_123415241**: Ride-A-Pet Potion |
-| 06:15 | **BaconxPoorll**: Strawberry Shortcake Bat Dragon (FR) | **lacedribbns**: Strawberry Hatchlings (N) |
-| 06:15 | **Not_moose8**: Hare (NFR), Alley Cat (NFR), 2022 Birthday Cake, Snow Monkey (NFR), Ermine (MR), Spring Bunny Nose | **kierraotheracc2**: Angel Wings, Halo |
-| 06:15 | **Not_moose8**: Pain au Chat (M), Ride-A-Pet Potion | **I1ous**: Boohoo (MR) |
-| 06:15 | **P50**: Crystal Egg ×5 | **amvgg_useonly**: Halloween White Skeleton Dog |
-| 06:15 | **Kenny_thealien**: Dragonfruit Fox (N), Chocolate Dutch Guinea Pig (M), Puffer Fish (M) | **AaronsAltAcc223**: Haetyphoon (MFR) |
-| 06:15 | **AaronsAltAcc223**: Fallow Deer (MFR), Alley Cat (MFR) | **leaguillermo0122**: Crocodile (MFR) |
-| 06:15 | **muniradypa**: Rhino ×3 | **Renn112218**: Ride-A-Pet Potion ×3 |
-| 06:15 | **Zak_0250**: Siamese Cat (MFR), Cabbit (FR), Phantom Dragon (R), Jester Dragon (MFR), Red Dutch Guinea Pig, Unicorn Horn | **BaconxPoorll**: Frost Dragon (FR) |
-| 06:15 | **TheKindAndOnly**: Dragonfruit Fox (M) ×2 | **Ferrxwq**: Strawberry Shortcake Bat Dragon (FR) |
-| 06:15 | **Bismuth234**: Unicorn Horn, Tiny Wings, Alley Cat (NR), Pet Handler Pro Certificate ×2 | **happytradingstrawb**: Strawberry Shortcake Bat Dragon (FR) |
-| 06:15 | **chamwuah**: Grim Dragon (FR), Ride-A-Pet Potion | **starswirl_64**: Fairy Bat Dragon (FR) |
-| 06:15 | **Frs_88xx**: Fly-A-Pet Potion | **XxFansTohProDanixX**: Ride-A-Pet Potion ×2 |
-| 06:11 | **VictoriaDimond12345**: Fly-A-Pet Potion | **MiluiMaaa**: Capricorn (FR) |
-| 06:11 | **LoriDreamy123**: Dalmatian (FR), Cow (FR) ×2, Peppermint Penguin (FR), Cow, Cabbit (FR), Cabbit (R), Pelican, Turtle (FR), Fairy Bat Dragon (FR), Siamese Cat (FR), Siamese Cat, Kangaroo (FR), Kangaroo, Pig (FR) | **giafine**: Owl (FR), Owl |
+| 06:25 | **amazon_duckhead**: Panda (MFR) | **Addmymainpls2332**: Dango Penguins, Moon Rabbit (N), Pancake Stack, Spring Bunny Hood, Ice Cream Cone Hat |
+| 06:25 | **SwiLilEmmaArmyGaming**: Cracked Egg ×9 | **chamwuah**: Mochi Meow |
+| 06:25 | **sxspicion_alt**: Dragonfruit Fox | **officalyogurt_cherry**: Fly-A-Pet Potion |
+| 06:25 | **TheKindAndOnly**: Ice Golem (FR) | **Yumi_Rose8**: Fly-A-Pet Potion |
+| 06:25 | **XXroblox_rosie**: Evil Rock (R) | **hulk432197**: Pupcake (R) |
+| 06:25 | **Haipookie26**: Robo Dog (NFR) | **LenkaaaC**: Ride-A-Pet Potion ×3 |
+| 06:25 | **Haipookie26**: Scarebear (NFR) | **Yumi_Rose8**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 06:25 | **myself_shri**: Strawberry Hatchlings, Admin Abuse Egg ×2 | **LumiiX4**: Strawberry Tortle |
+| 06:25 | **jaytrstd**: Dodo (FR) | **Yumi_Rose8**: Fly-A-Pet Potion |
+| 06:25 | **ninjalegend894**: Chocolate Chip Bat Dragon (MFR), Evil Unicorn (FR), Kangaroo (R), Sea Turtle (MFR), Jester Dragon, Copycat | **NeonGamerStar20**: Shadow Dragon (FR) |
+| 06:25 | **KatmoChrists**: Red Dutch Guinea Pig (MR), Halo, Tiny Wings | **cxar_25**: Hot Doggo (N) |
+| 06:25 | **Sonia02092008**: Ride-A-Pet Potion | **AxelCruz266**: Crystal Egg ×18 |
+| 06:25 | **caxarberdok**: Fly-A-Pet Potion ×9, Pet Handler Pro Certificate ×9 | **Angel816288**: Cow (FR) |
+| 06:25 | **Vexvzr**: Ride-A-Pet Potion | **myBestiVlad2380**: Sushi Penguin, Golden Unicorn |
+| 06:25 | **AzamatR11**: Dragonfruit Fox | **jaytrstd**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
