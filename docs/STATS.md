@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-08 00:16 UTC by the scrape workflow._
+_Updated 2026-12-08 00:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-08 00:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 28 | 51,985 | 2026-12-08T00:15 |
-| elve | 28 | 92,037 | 2026-12-08T00:16 |
+| amvgg | 28 | 52,431 | 2026-12-08T00:25 |
+| elve | 28 | 93,031 | 2026-12-08T00:25 |
 
-## AMVGG completed trades: 129,171 total
+## AMVGG completed trades: 129,200 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-08 | 75 |
+| 2026-12-08 | 104 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
 | 2026-12-05 | 6,254 |
@@ -39,21 +39,21 @@ _Updated 2026-12-08 00:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:15 | **hallel1240**: Goose (R), African Wild Dog (FR), Turtle (FR) | **blackwing429**: Owl (FR) |
-| 00:15 | **mastergirl_vicci**: Unicorn, Unicorn (NFR) | **EduardaVeilmont**: Christmas Pudding Pup (FR) |
-| 00:15 | **littlshylover**: Zombie Buffalo (MFR), Unicorn (MR) | **Rarajajarara**: Fallow Deer (MFR) |
-| 00:15 | **yooboiijerry**: Dalmatian (NFR), Pancake Stack, Bready Necklace, Jeff's Nametag, Alicorn, Dragonfly, Ancient Dragon, Round Fallow Deer Sticker | **NINJ4YT2**: African Wild Dog (FR) |
-| 00:15 | **add1wxDDD**: Strawberry Hatchlings (NFR) | **holaquetalgente63**: Strawberry Shortcake Bat Dragon (FR) |
-| 00:15 | **asphyxiqa**: Stray Cat Dragon ×16, Penguin (R), Dirty Ducky (N) | **capuchino_12121**: Stray Cat Dragon (M) |
-| 00:15 | **deftomiauu**: Dragonfruit Fox (NFR), Tiny Wings, Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate | **itsxxazra**: Turtle (FR) |
-| 00:15 | **YerlyDiSar45**: Ezo Flying Squirrel ×18 | **LeLegirltheboss**: Ride-A-Pet Potion ×2 |
-| 00:15 | **savxxkknn**: Ride-A-Pet Potion | **Lianana53**: Tuxedo Cat |
-| 00:15 | **Sarahi_lytzi**: Stray Cat Dragon ×2, Kitsune (R), Cat (M), Skelicorn (N), German Shepherd, Ezo Flying Squirrel, Unicorn, Bubblegeist, Retired Egg ×8, Flying Fairy | **HOCOKKU**: Haetyphoon (R) |
-| 00:15 | **ellaaustin222**: Chihuahua ×2 | **ceyikaro**: Crystal Egg ×18 |
-| 00:11 | **dumme_kiwi**: Giant Panda (FR), Border Collie (MFR), Halo, Aurora Fox (MFR), Goose (R), Ride-A-Pet Potion ×3 | **Ems090311**: Balloon Unicorn (FR), Alpaca (NFR), Parrot (FR) |
-| 00:11 | **sarifley**: Pancake Stack | **XxXPanda_Gamer586**: Solaris (FR) |
-| 00:11 | **dimon221221332**: Ezo Flying Squirrel (M) | **iuniblak0**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 00:11 | **awita_92729**: Tiny Wings, Great Pyrenees (MR), Kappakid (M) | **thayla_karin3**: Goat (NR) |
+| 00:25 | **szoozin**: Copycat (NFR), Candicorn (R), Shark Puppy, Spring Bunny Hood | **ADodyc1256**: Cow (FR), Kangaroo (FR) |
+| 00:25 | **lykeal_cat85**: Dalmatian (FR), King Bee (N), Fly-A-Pet Potion, Jacobin Pigeon (M), Skelicorn (N) ×4 | **mimi143451**: Velocirooster (MFR) |
+| 00:25 | **paldoalways34**: Crystal Egg ×9 | **paticioestreya1**: Burger Bear |
+| 00:25 | **Shayreen1234**: Arctic Fox (R), Dragonfruit Fox ×2, Ghost Chick (N) ×2 | **AutoHasRisen**: Strawberry Hatchlings |
+| 00:25 | **CrosS3dz**: Strawberry Hatchlings ×8, Strawberry Hatchlings (R), Strawberry Hatchlings (FR), Goose (FR) ×2, Goose, Cow | **meisluvadoptme**: Frost Dragon (FR) |
+| 00:25 | **Alexandra12robloxrob**: Chef Gorilla (N), Chocolate Dutch Guinea Pig (N) | **AutoHasRisen**: Strawberry Hatchlings |
+| 00:25 | **Dj_Linny**: Chocolate Dutch Guinea Pig (MFR), Yule Log Dog (MR), Cerberus (MFR), Strawberry Hatchlings ×2 | **kaylamicmi**: Cryptid (FR) |
+| 00:25 | **XxRobellalightxX**: Winged Tiger, Pain au Chat (M), Ride-A-Pet Potion, Fly-A-Pet Potion, Dino Truck | **Robleis_JAJA79**: Tilcayo |
+| 00:25 | **XxRobellalightxX**: Ride-A-Pet Potion | **Ashwasgon3**: Christmas Pudding House ×5 |
+| 00:25 | **XxRobellalightxX**: Ribcage Carriage | **113NazhyOwO**: Christmas Pudding House |
+| 00:25 | **h1sluhvr**: Bat Dragon (FR) | **deathhrosee**: African Wild Dog, Balloon Unicorn (FR), Mini Pig (NFR), Goose (R), Owlbear (MFR), Frostbite Bear (MFR), Cryptid (R) |
+| 00:25 | **NovalolCH**: Mini Pig (FR), Goose (FR) | **shailalovesjesus**: Candyfloss Chick (NFR), Toaster Hat |
+| 00:25 | **cutetel350**: Ezo Flying Squirrel ×18 | **Adotmebou2**: Pet Handler Pro Certificate |
+| 00:25 | **Floraheartzu**: Haetyphoon ×4, Pet Handler Pro Certificate, Ride-A-Pet Potion | **MHE_HUEVO1**: Strawberry Hatchlings |
+| 00:25 | **Madk1d_202**: Strawberry Shortcake Bat Dragon (FR), Frog (NFR) | **AmpMininelXx**: Arctic Reindeer (R) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
