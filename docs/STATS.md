@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 08:55 UTC by the scrape workflow._
+_Updated 2026-12-09 09:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 08:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 68,531 | 2026-12-09T08:55 |
-| elve | 29 | 119,575 | 2026-12-09T08:55 |
+| amvgg | 29 | 68,670 | 2026-12-09T09:00 |
+| elve | 29 | 119,644 | 2026-12-09T09:01 |
 
-## AMVGG completed trades: 135,306 total
+## AMVGG completed trades: 135,330 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 1,265 |
+| 2026-12-09 | 1,289 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 08:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:55 | **amvggacc_tra**: Crow (NFR), Cow (R), Munchkin Cat, Ride-A-Pet Potion ×14, Fly-A-Pet Potion | **Jasmineast081**: Giraffe (FR) |
-| 08:55 | **Ayoo_Lara**: Dango Penguins ×5 | **IWantBGSPets1234**: Sushi Penguin (N), Chimera (NR) |
-| 08:55 | **O71Mythical**: Chocolate Dutch Guinea Pig (MFR), Chihuahua (MFR) | **rowdync**: Panda (MFR), Tuxedo Cat (MR), Pink Cat Ear Headphones |
-| 08:55 | **DuckyMuffinz**: Ride-A-Pet Potion, Cracked Egg | **ToxicwrIdx**: Crystal Egg ×18 |
-| 08:55 | **ArmaniPlays34**: Candicorn (R) | **imperson_trustme**: Elephant (R) |
-| 08:55 | **skkur6s**: Candicorn, Dango Penguins (NR), Spring Bunny Hood, Spring Bunny Nose, Dragonfruit Fox ×2, Spring Bunny Feet, Maine Coon (MR), Cattuccino (M) | **Xerophyz**: Candicorn (NFR) |
-| 08:55 | **TrvstedEmX**: Hooray ×10 | **Girl_love951**: Fly-A-Pet Potion |
-| 08:55 | **hello_oliya**: Angel Wings, Pet Handler Pro Certificate | **Leen124577**: Unicorn Horn, Tiny Wings |
-| 08:55 | **atracttion**: Owl (MFR), Emperor Gorilla (NFR), Fairy Bat Dragon (FR) ×3 | **Itsyourgirlxann**: African Wild Dog (MFR) |
-| 08:55 | **Kittykate5537**: Ride-A-Pet Potion | **floxe00**: Harp Seal |
-| 08:55 | **meme45110**: Jester Dragon, Flaming Fox (NR) | **floxe00**: Strawberry Hatchlings |
-| 08:55 | **DuckyMuffinz**: Ride-A-Pet Potion, Cracked Egg | **ToxicwrIdx**: Crystal Egg ×18 |
-| 08:50 | **Naastya67820**: Ezo Flying Squirrel (N) | **cypirr**: Retired Egg ×15 |
-| 08:50 | **fwspDania**: Giant Panda (FR), Rainbow Maker, Flash Weasel (MFR), Dragonfruit Fox (NFR) | **spwinkllfetti**: Cryptid (NFR) |
-| 08:50 | **NotSweatyOnion**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **qkrbed**: Gargoyle (NR), Metal Ox (NR) |
+| 09:00 | **star_adelina**: Candicorn, Ride-A-Pet Potion | **rycnqdq**: Fly-A-Pet Potion ×9 |
+| 09:00 | **C2222BA**: Cow (R), Pig (FR) | **sunnieFlow**: Strawberry Hatchlings ×4 |
+| 09:00 | **zvfyfyf**: Mochi Meow (M) ×2 | **wragom_fikk**: Ring-Tailed Lemur |
+| 09:00 | **Cosmo_syx**: Kangaroo (FR) ×2 | **vika777120**: Munchkin Cat, Shark Puppy (R), Pink Cat (FR), Frost Fury (FR), Ride-A-Pet Potion |
+| 09:00 | **Inganta07**: Fly-A-Pet Potion ×2, Hotdog Stand | **Cl1ff_33**: Halloween White Ghost Dragon (FR) |
+| 09:00 | **Cosmo_syx**: Kangaroo (FR) | **Zuffsa12**: Aussie Egg ×3, Fly-A-Pet Potion ×2 |
+| 09:00 | **boundedmoney**: Papa Moose (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **ZzzTrades7**: Mini Pig (R), Cow (FR), Siamese Cat (R), Great Pyrenees (MFR), Crocodile (R) |
+| 09:00 | **Cosmo_syx**: Kangaroo (FR) | **Fix00_5**: Fly-A-Pet Potion ×10 |
+| 09:00 | **anekalubitnaruto**: Owlbear (MFR) | **R_mane444**: Munchkin Cat (MFR), Spring Bunny Hood |
+| 09:00 | **Inganta07**: Ride-A-Pet Potion | **raeshiia**: Rhino |
+| 09:00 | **isabelle757683**: Werewolf | **choihardlyknowher**: Glormy Leo (NFR) |
+| 09:00 | **kambingterrgolek**: Dragonfruit Fox ×16 | **cutiepwushie**: Strawberry Hatchlings ×2 |
+| 09:00 | **Dasha_Olav**: Cryptid (R), Owl (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×6 | **hauntedbyhisdreams**: Crow (NFR) |
+| 09:00 | **peachiebunniii**: Prismatic Butterfly (N) | **rewwii_u0**: Fly-A-Pet Potion ×3 |
+| 09:00 | **angACM_M0**: Strawberry Hatchlings, Ballet Swan, Chihuahua (NR), Alicorn (R), Unicorn Ducky (N), Glyptodon Ducky (N) ×2 | **Itz_irchik2**: Werewolf (FR) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
