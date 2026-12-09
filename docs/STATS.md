@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 01:40 UTC by the scrape workflow._
+_Updated 2026-12-09 01:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 01:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 54,643 | 2026-12-09T01:40 |
-| elve | 29 | 95,683 | 2026-12-09T01:40 |
+| amvgg | 29 | 54,814 | 2026-12-09T01:45 |
+| elve | 29 | 95,747 | 2026-12-09T01:46 |
 
-## AMVGG completed trades: 134,341 total
+## AMVGG completed trades: 134,350 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 300 |
+| 2026-12-09 | 309 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 01:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:45 | **flea0510**: Chihuahua (MFR), Chocolate Dutch Guinea Pig | **dollczn**: Count Slothula (MFR) |
+| 01:45 | **AMOANICOLE78**: Goose (NFR), Spring Bunny Hood | **PrettyEmilia16**: Evil Unicorn (FR) |
+| 01:45 | **sweet_bawls**: Pink Cat (FR), Dango Penguins, Rain Cloud Hat | **lapulisra**: Dango Penguins (M) |
+| 01:45 | **kora_starlight**: Boohoo (N), Thunderfisher (N), Teddy Bear Friend (N) ×2, Pinkypillar (N), Ms. Muffet (N) | **traumabruises**: Ride-A-Pet Potion |
+| 01:45 | **uthfuj15**: Ride-A-Pet Potion | **sveonghyeon**: Ezo Flying Squirrel ×18 |
+| 01:45 | **Theguruguruslay**: Evil Unicorn (FR) | **BLOXBURGHAKER123**: Arctic Reindeer (R), Sakura Spirit (R), Arctic Reindeer (FR) |
+| 01:45 | **Charlie_not6**: Bready Necklace | **HeartsForEli_1406**: Respectful Mustache |
+| 01:45 | **puchainela77**: Strawberry Shortcake Bat Dragon (MFR), Aurora Fox (MFR), Shark Puppy (NR), 2022 Birthday Party Horn, Ice Cream Cone Hat | **kennybear2009**: Owl (NFR) |
+| 01:45 | **exlopal**: Arctic Fox (MFR) | **puchainela77**: Rainbow Maker, Chocolate Dutch Guinea Pig |
 | 01:35 | **deathhrosee**: African Wild Dog (NFR), Balloon Unicorn | **thesuperkid0**: Alpaca (MFR), Frost Dragon (FR) |
 | 01:35 | **OphelieQueen17**: Ride-A-Pet Potion | **Chicken_Drumsticksss**: Crystal Egg ×18 |
 | 01:35 | **MattDaniel067**: Sushi Penguin, Crystal Egg | **FANLISATU400**: Flash Weasel |
 | 01:35 | **xtremelock20113**: Velocirooster, Papa Moose, Ride-A-Pet Potion, Fly-A-Pet Potion | **August_lizard1217**: Strawberry Hatchlings |
 | 01:35 | **9fr4356**: Bat Dragon (FR), Giraffe, Chocolate Chip Bat Dragon (MFR), Kangaroo (FR), Arctic Reindeer (FR), Siamese Cat (R), Munchkin Cat (MR), Alpaca (MFR), Rain Cloud Hat, Majestic Pony (MFR) | **cazzy123abc**: Giant Panda (MFR) |
 | 01:35 | **thgink03**: Dango Penguins ×9 | **lxngingheart**: Strawberry Hatchlings |
-| 01:35 | **disapp6ar**: Shark Puppy (MFR), Zombie Wolf (MFR), Ride-A-Pet Potion | **Hosikoooooo**: Balloon Unicorn |
-| 01:35 | **OscarSantiss**: Giant Anteater (NFR), Kangaroo (FR), Ride-A-Pet Potion | **aaliyahsadm**: Siamese Cat (NFR) |
-| 01:35 | **AngelKattyOwO**: Candicorn (NFR) | **Wofpiecake**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion |
-| 01:35 | **Thelastguest2656**: Retired Egg ×18 | **17_jony**: Wolf |
-| 01:35 | **dnei30fast**: Ride-A-Pet Potion ×2, Dragon ×2 | **mandasd34**: Haetyphoon |
-| 01:35 | **elproXD_7v7**: Kiwi Kiwi ×5 | **dnei30fast**: Fly-A-Pet Potion |
-| 01:35 | **Axelltooonpro12**: Strawberry Shortcake Bat Dragon (NFR) ×4 | **elhonoodle**: Owl (NFR) |
-| 01:35 | **sweetlilk64**: Haetyphoon (NFR), Strawberry Tortle (R) | **zzzzzxxxxxwr9**: Fairy Bat Dragon (FR) |
-| 01:35 | **q7ulv**: Goldhorn (MFR), Lamb (MR), Unicorn (N) | **Eggcat123Me**: Dalmatian (FR) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
