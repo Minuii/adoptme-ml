@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 04:01 UTC by the scrape workflow._
+_Updated 2026-12-09 04:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 04:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 59,320 | 2026-12-09T04:00 |
-| elve | 29 | 103,942 | 2026-12-09T04:01 |
+| amvgg | 29 | 59,635 | 2026-12-09T04:11 |
+| elve | 29 | 104,712 | 2026-12-09T04:10 |
 
-## AMVGG completed trades: 134,688 total
+## AMVGG completed trades: 134,699 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 647 |
+| 2026-12-09 | 658 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 04:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:06 | **fluffyunicorns_932**: Tortuga de la Isla (MFR), Lava Wolf (MFR) | **Marshmellow_Wolf528**: Sugar Axolotl (MFR) |
+| 04:06 | **is_Hector**: Ride-A-Pet Potion ×2 | **02_iiiSofi**: Stray Cat Dragon (M) |
+| 04:06 | **MADmohamed_110**: Jousting Horse (MFR), Cryptid (FR), Turkey (NFR) | **kayzilea**: Winged Tiger (MFR) |
+| 04:06 | **molqrx**: Fallow Deer (NR), Ride-A-Pet Potion | **p001torich**: Fallow Deer (N) |
+| 04:06 | **TwistedK1tty**: Arctic Fox (R), Ride-A-Pet Potion | **AAAAAimstream**: Naughty Mistletroll (NFR) |
+| 04:06 | **seb_ihhh**: Ezo Flying Squirrel (MFR) | **Soccergirl52397**: Strawberry Hatchlings |
+| 04:06 | **XxGumXDropxX**: Bush Elephant (R) | **cookierushii**: Elephant (FR) |
+| 04:06 | **Pancakes7240**: Strawberry Hatchlings (MR) | **pinksanriopIushy**: Dragonfruit Fox (MFR), Rainbow Maker ×2, Tiny Wings ×2 |
+| 04:06 | **YerlyDiSar45**: Ezo Flying Squirrel ×18 | **queenmaddie_pesta**: Fly-A-Pet Potion |
+| 04:06 | **NikoTheCatLoverHere**: Strawberry Hatchlings | **Dulix16**: Dango Penguins ×8 |
+| 04:06 | **Ashdorae**: Fly-A-Pet Potion ×6 | **Girliejuststfu**: Caterpillar (FR) |
 | 04:00 | **gergre582**: Frost Dragon (NFR), Black-Chested Pheasant, Spring Bunny Hood | **ChiRey90**: Chocolate Chip Bat Dragon (NFR), Owl (FR), Parrot (FR) |
 | 04:00 | **deathhrosee**: Fly-A-Pet Potion, Robot | **MISCHANYA1890**: Dango Penguins, Galapagos Sea Lion (N), Retired Egg ×2 |
 | 04:00 | **emmy2baked**: Strawberry Shortcake Bat Dragon (FR), Kangaroo (NFR), Prismatic Butterfly (MFR), Cake Friend (M), Golden Jaguar (MR), Scarebear (NR), Frost Fury (FR), Ice Cream Cone Hat | **LoriDreamy123**: Crow |
 | 04:00 | **naivcepup**: Cryptid (FR), Ride-A-Pet Potion ×2, Clockwork Mouse (M), Ezo Flying Squirrel ×4 | **Sl1m_shAdsy**: Jekyll Hydra (NFR) |
-| 04:00 | **piripitiflautica2309**: Turtle (FR) | **Kyrae_onatirade**: Strawberry Hatchlings ×2, Ride-A-Pet Potion |
-| 04:00 | **chaluvxely**: Fly-A-Pet Potion, Ride-A-Pet Potion ×9 | **Eldrian06**: Binturong, Black Macaque, Giant Blue Scarab, Grave Owl, Green Amazon, Pretty Pony, Puffer Fish, Pink Betta Fish, Zombie Wolf ×2, Great Pyrenees, Leopard Cat ×3, Moon Rabbit, Love Bird, Pudding Cat (N) |
-| 04:00 | **Losiinq_Chloe**: Christmas Pudding Pup, Moon Rabbit | **hremli1631**: Dragonfruit Fox ×2, Chocolate Dutch Guinea Pig |
-| 04:00 | **iuniblak0**: Hawk (NFR) | **seccheck200**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 04:00 | **h3ArtS_4aL1c3**: Peachick | **Wolfie_GAcha00**: Mochi Meow |
-| 04:00 | **gongseni**: Great Pyrenees (R) | **melynagamer3**: Ride-A-Pet Potion |
-| 04:00 | **jandelmodded09**: Snow Owl (R) | **melynagamer3**: Ride-A-Pet Potion |
-| 04:00 | **asdwqaojheiu1238**: Copycat (NFR) | **unicornprincess9cn**: Rain Cloud Hat, Spring Bunny Hood, Pink Cat Ear Headphones, 2022 Birthday Confetti Drape, Wyvern (R), Chef Hat |
-| 04:00 | **fwairytwaIe**: Chocolate Chip Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (R), Kangaroo (FR), Shark Puppy (NFR), Fly-A-Pet Potion | **Darkvega11**: Parrot (FR), Arctic Reindeer (FR) |
-| 04:00 | **be10yshev**: Parrot (FR), Cow (NFR), Cow (FR), Chocolate Chip Bat Dragon (FR) ×2, Kangaroo (FR) | **fwairytwaIe**: Arctic Reindeer (MFR) |
-| 04:00 | **8qgdiw9**: Chihuahua ×5, Three Blind Mice ×2 | **Vexvzr**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
