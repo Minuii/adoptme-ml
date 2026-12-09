@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 03:31 UTC by the scrape workflow._
+_Updated 2026-12-09 03:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 03:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 58,316 | 2026-12-09T03:30 |
-| elve | 29 | 102,200 | 2026-12-09T03:30 |
+| amvgg | 29 | 58,690 | 2026-12-09T03:40 |
+| elve | 29 | 103,004 | 2026-12-09T03:40 |
 
-## AMVGG completed trades: 134,618 total
+## AMVGG completed trades: 134,642 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 577 |
+| 2026-12-09 | 601 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 03:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:25 | **vlv_var1kiz1488868**: Clementine Owl (N), Peachick (N), Green Amazon (N) | **08catman07**: Fly-A-Pet Potion |
-| 03:25 | **l0rsn**: Pet Handler Pro Certificate, Ride-A-Pet Potion | **08catman07**: Haetyphoon |
-| 03:25 | **Sl1m_shAdsy**: Mermicorn (R), Fairy Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (R), Fairy Bat Dragon (R), Fly-A-Pet Potion | **incisingg**: Mini Pig (NFR), Mini Pig (FR) |
-| 03:25 | **anq5la**: Ride-A-Pet Potion | **LittleNightmaresu_u**: Strawberry Clip, Flower Beret |
-| 03:25 | **qxkeiskio**: Christmas Pudding Pup (MFR) | **em0ollie**: Strawberry Hatchlings (NFR), Strawberry Hatchlings |
-| 03:25 | **Starrhilton**: Fairy Bat Dragon (NFR), Tortoiseshell Guinea Pig, Shrew | **alex999036**: Candyfloss Chick (NFR) |
-| 03:25 | **notiamenxi**: 2D Doggy | **malak_ahmed321**: 2D Kitty, Ghostly Cat |
-| 03:25 | **DrendyRobLox**: Stray Cat Dragon ×16 | **LondieeebearAlt**: Pet Handler Pro Certificate |
-| 03:25 | **meller_salltt**: Fly-A-Pet Potion ×3 | **KiLoProKH007**: Clover Cow (MR) |
-| 03:25 | **GabrielHeYuxuan769**: Ezo Flying Squirrel ×18 | **AutoHasRisen**: Ride-A-Pet Potion |
-| 03:25 | **NaJaemin120**: Zombie Chick (MR), Gecko (M), Ride-A-Pet Potion | **Christmas67026**: Pineapple Owl (NR) |
-| 03:25 | **maximishereyk1**: Mini Pig (MFR), Tiny Wings | **PandaL0St0rmyV**: Alpaca (MFR) |
-| 03:25 | **wx8zqxx**: Halo, Rain Cloud Hat, Unicorn Horn ×2, Rainbow Maker ×2, Ice Cream Cone Hat | **Leen124577**: Cryptid (NFR) |
-| 03:20 | **gh4ghufi8**: Undead Elk (N) | **xao_li17**: Cannon Stroller |
-| 03:20 | **wx8zqxx**: Giraffe Hat | **blackaquamarine**: Turtle (FR), Great Pyrenees (MFR), Fly-A-Pet Potion |
+| 03:40 | **elcob65**: Fly-A-Pet Potion ×6 | **Babyofy5**: Strawberry Hatchlings |
+| 03:40 | **Shynisocool**: Sea Turtle (M), Dire Wolf (M), Birthday Butterfly 2024 (M), Onza (M) ×2, Starfish (M), Gumball Caterpillar (M), Black-Footed Ferret (M), Little Lamb (M) | **raeshiia**: Ride-A-Pet Potion ×12 |
+| 03:40 | **Banquitogamer025**: Chocolate Dutch Guinea Pig (N) | **Altaccountamvgg1**: Ride-A-Pet Potion ×6 |
+| 03:40 | **cinnamonndoll**: Gemstone Egg | **Baki_bns8**: Crystal Egg ×8 |
+| 03:40 | **hmmhh8**: Mini Pig (MFR) | **rabbits48484**: Shark Puppy (MFR), Nessie (MFR) ×2, Ballet Swan (MFR) |
+| 03:40 | **Losiinq_Chloe**: Black Springer Spaniel, Moon Rabbit | **xxmoyzz**: Dragonfruit Fox |
+| 03:40 | **Boypizza132**: Chocolate Dutch Guinea Pig (N) | **Shebby7771**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Moon Rabbit |
+| 03:40 | **iloveadoptm547**: Wing Hang Glider | **min_chie13**: Ketchup and Mustard Jetpack |
+| 03:40 | **valentinaajuwu**: Ride-A-Pet Potion ×2 | **shark_bro100**: Pet Handler Pro Certificate |
+| 03:40 | **aumanpu**: Frost Fury (FR) | **dnei30fast**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 03:40 | **Boogee11**: Dango Penguins (N), Catte (N), Pet Handler Pro Certificate ×2, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **laycakees**: Panda (MFR) |
+| 03:40 | **Aliya_nothere**: Munchkin Cat (MFR) | **naivelittlebunnie**: Munchkin Cat (NFR), Fallow Deer (NFR), Chocolate Dutch Guinea Pig (MFR) |
+| 03:40 | **TwelpREAL**: Blue Butterfly Wings | **pankrasiia**: Hooray Pink Mega Neon Paint |
+| 03:40 | **NAKIU12**: Purrowl ×4, Shiver Wolf | **pankrasiia**: Paint Sealer ×10 |
+| 03:40 | **rwonin**: Amami Rabbit (MR), Moon Rabbit (MR), Leopard Cat (M), Red Dutch Guinea Pig | **Girliejuststfu**: Alpaca (FR) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
