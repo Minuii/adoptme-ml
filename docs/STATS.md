@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 14:16 UTC by the scrape workflow._
+_Updated 2026-12-09 14:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 14:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 78,460 | 2026-12-09T14:15 |
-| elve | 29 | 138,357 | 2026-12-09T14:16 |
+| amvgg | 29 | 78,773 | 2026-12-09T14:25 |
+| elve | 29 | 139,216 | 2026-12-09T14:25 |
 
-## AMVGG completed trades: 136,146 total
+## AMVGG completed trades: 136,212 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 2,105 |
+| 2026-12-09 | 2,171 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 14:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:15 | **muniradypa**: Rhino | **XSad_CharaX**: Ride-A-Pet Potion |
-| 14:15 | **Arcyyicyy**: Siamese Cat (N) | **1nAriannah**: Strawberry Shortcake Bat Dragon (FR) |
-| 14:15 | **hs3231**: Evil Rock, Feesh, Gecko ×2, Gorilla | **mk1qez**: Fly-A-Pet Potion |
-| 14:15 | **kiadump_0**: Lion Cub (FR), Fallow Deer (R) | **whisb3**: Strawberry Hatchlings (R) |
-| 14:15 | **is_Hector**: Ride-A-Pet Potion | **sheeppei**: Little Lamb (M) |
-| 14:11 | **aIexswrIdd**: 2021 Uplift Butterfly | **beetifuIaIa**: Crystal Egg ×3 |
-| 14:11 | **loiol1004**: Strawberry Shortcake Ducky (N) ×2, Strawberry Shortcake Ducky ×4, Aye Aye ×5, Ghost ×3 | **sos_lolka1**: Ride-A-Pet Potion ×3 |
-| 14:11 | **Enxisl**: Pain au Chat ×5 | **melondebbieoliver**: Ride-A-Pet Potion |
-| 14:11 | **alora_xx2**: Balloon Unicorn (FR), Turtle (NFR) | **cantcompetewither**: Cow (FR) ×2, Strawberry Shortcake Bat Dragon (FR), Cabbit (NFR) |
-| 14:11 | **cya_adoptmechallange**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **poposopapiso**: Frost Fury (NFR) |
-| 14:11 | **whoshelii**: Ride-A-Pet Potion ×3 | **Angelbatista_me2**: Seabed Creeper (N) |
-| 14:11 | **grets_offical**: Tilcayo (R) | **Pascal_TangE**: Werewolf (FR) |
-| 14:11 | **k1ttyluvvnz**: Spring Bunny Feet, Monkey King Crown | **lamasbrainrotpro**: Stegosaurus (MR) |
-| 14:11 | **MyMain_Looking4Done**: Happy Clam (MFR) | **wenny_blurw**: Glormy Hound (MFR), Rose Dragon (NFR), Dimorphodon (MFR), Ice Cream Cone Hat |
-| 14:11 | **cat_03366**: Turtle (FR), Fallow Deer (FR), Toy Rescue Helicopter, Ride-A-Pet Potion ×2 | **Doshi_Wtapkax**: Cow (FR) |
+| 14:25 | **VON_200977**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **Trixcaughtlackin**: Strawberry Hatchlings |
+| 14:25 | **altothirdacc**: Dragonfruit Fox (MFR) | **zakytakynooob**: Axolotl (MFR), Frostbite Cub (MFR) |
+| 14:25 | **mira112709**: Jousting Horse (MFR) | **H3RR0L**: Dalmatian (FR) |
+| 14:25 | **Crxppy_Weirdo**: Strawberry Penguin (R), Mrs. Whiskerpips (NR), Propeller Hat, Rain Hat, Candyfloss Mega Neon Paint | **AL1C3W0RLDD**: Strawberry Hatchlings |
+| 14:25 | **no_anniaomg**: Unicorn Horn, Frost Fury (FR) | **st4rrysushi**: Siamese Cat (FR) |
+| 14:25 | **archivebni**: Tilcayo (N), Tilcayo, Unicorn Horn | **scoobydoo8435**: Alpaca (NFR) |
+| 14:25 | **tallulahrosedayxx**: Ezo Flying Squirrel ×16 | **darjkpi**: Ride-A-Pet Potion |
+| 14:25 | **getsdar**: Ride-A-Pet Potion ×2, Admin Abuse Egg | **logiyafa**: Hare |
+| 14:25 | **scoobydoo8435**: Alpaca (NFR) | **archivebni**: Tilcayo (N), Tilcayo |
+| 14:25 | **LieuweGeerte07**: Dragonfruit Fox ×9 | **super_duper67697**: Ride-A-Pet Potion ×9 |
+| 14:25 | **Angelbatista_me2**: 2022 Birthday Party Hat, Rain Cloud Hat | **itsbeaspeciale**: Cabbit (FR), Spring Bunny Nose ×2 |
+| 14:25 | **So5fi2009**: Strawberry Penguin, Polar Bear (FR), German Shepherd | **Jethief123**: Strawberry Hatchlings |
+| 14:25 | **simply_tp**: Sea Slug, 2022 Birthday Confetti Cannon, Jeff's Nametag, Ghostly Cat (M) | **dnei30fast**: Strawberry Hatchlings ×2 |
+| 14:25 | **xiparo**: Dragonfruit Fox ×17 | **Desir3dsphinx**: Strawberry Hatchlings ×2 |
+| 14:25 | **Anya547491**: Pancake Stack | **fufutfufutrer**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
