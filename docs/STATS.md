@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 06:26 UTC by the scrape workflow._
+_Updated 2026-12-09 06:30 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 06:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 63,929 | 2026-12-09T06:25 |
-| elve | 29 | 111,916 | 2026-12-09T06:25 |
+| amvgg | 29 | 64,096 | 2026-12-09T06:30 |
+| elve | 29 | 111,937 | 2026-12-09T06:30 |
 
-## AMVGG completed trades: 134,994 total
+## AMVGG completed trades: 135,003 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 953 |
+| 2026-12-09 | 962 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 06:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:30 | **sweetestx_v**: Candicorn (NFR), Chocolate Chip Bat Dragon (FR) | **manipulatorx_v**: Sugar Glider (NFR) |
+| 06:30 | **Holder6826282**: Chocolate Dutch Guinea Pig (MFR) ×2, Red Squirrel (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Cuddly Candle | **thisismyaltjane7**: Meerkat (MFR) |
+| 06:30 | **atracttion**: Frost Dragon (FR) ×3, Chocolate Chip Bat Dragon (FR), Mechapup (R) | **AseesCr7GoesBoom**: Strawberry Tortle (M) ×4 |
+| 06:30 | **adoptme347878**: Ratatoskr (M), Mistletroll (M), Beluga Whale (M), Winter Fawn (M), Milk Choccybunny (M), Ghost Wolf (N) | **kronl10**: Ride-A-Pet Potion ×7 |
+| 06:30 | **birdbo00**: Shark Puppy (NFR), Strawberry Shortcake Bat Dragon (FR) | **Ksysq3**: Cabbit (NFR) |
+| 06:30 | **GHALA704**: Pig | **Midwak_CECRET**: Bunny Swirl (M) |
+| 06:30 | **PRODAZA_STARPETS**: Evil Unicorn (FR), Royal Corgi (R), Ride-A-Pet Potion | **L_person21**: Red Dutch Guinea Pig (MFR), Kangaroo (NFR) |
+| 06:30 | **polina838e**: Flamingo (R), Duck Floatie | **DwsLol123**: Bush Elephant (R), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 06:30 | **Naastya67820**: Ezo Flying Squirrel (N) | **recoverafterawhile**: Retired Egg ×15 |
 | 06:25 | **P50**: Dango Penguins, Crystal Egg ×3 | **felipe189554**: Singularity Beetle (NFR) |
 | 06:25 | **puchainela77**: Owl (NFR) | **tokiplayz_omila**: Orchid Butterfly (FR) ×2, Goat (NR), Lion Cub (MFR), Many Mackerel (N), Pig (N), Crocodile (NFR), Werewolf (NFR), Jester Dragon (NR), Silverback Gorilla (NFR) |
 | 06:25 | **zpro_jumpeur**: Ezo Flying Squirrel (N) ×18 | **Rainbowunicornlee**: Pig (FR) |
 | 06:25 | **Duality_RBLX**: Dango Penguins, Ride-A-Pet Potion | **Calabaza070720**: Dango Penguins |
 | 06:25 | **theking_56yt**: Cryptid (FR) ×2, Vampire Dragon (FR), Kangaroo (NFR) | **Iammnessz**: Frost Dragon (FR) |
 | 06:25 | **LeonaLeonci23**: Ruddy Duck (MR) | **Fatimafayegaming**: Ride-A-Pet Potion |
-| 06:25 | **Ynxds**: Pet Handler Pro Certificate ×13, Fly-A-Pet Potion ×4 | **carolzinhac2009**: Alpaca (R) |
-| 06:25 | **bigstar19902**: Ezo Flying Squirrel ×18 | **Cruxiczs**: Ride-A-Pet Potion |
-| 06:25 | **chawivy**: Retired Egg ×2 | **zoeylyn1**: Ancient Dragon |
-| 06:25 | **sissycat_237**: Haetae (FR), Evil Unicorn (FR), Candyfloss Chick (NFR) | **Holder6826282**: Tombstone Ghostify, Kangaroo (NFR), Cow (FR), Evil Unicorn (NFR) |
-| 06:25 | **Youbrokemesilently**: Three Blind Mice ×4 | **fenekitfixismymain**: Classic Trade Stand |
-| 06:25 | **XxDraco_GamerboyxX21**: Irish Setter (M), Cherub Chipmunk (M), Gummy Guana (M) | **yuujchaan**: Fly-A-Pet Potion |
-| 06:25 | **tw116nks**: Chocolate Chip Bat Dragon (FR), Crow (NFR), Goose, Cow (FR), Sakura Spirit (NFR), Moon Rabbit (MR), Munchkin Cat (R), Capricorn (FR), S'mores Raccoon, Ride-A-Pet Potion ×2 | **nadiaaa1234565**: Owl (NFR) |
-| 06:15 | **brianna689796**: Zombie Wolf (FR) | **blight_shine00**: Bunny (MFR) |
-| 06:15 | **shadowlol12783**: Werewolf (FR), Strawberry Hatchlings | **yagami_light171**: Turtle (FR) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
