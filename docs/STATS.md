@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 19:46 UTC by the scrape workflow._
+_Updated 2026-12-09 19:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 19:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 90,251 | 2026-12-09T19:45 |
-| elve | 29 | 159,836 | 2026-12-09T19:46 |
+| amvgg | 29 | 90,566 | 2026-12-09T19:55 |
+| elve | 29 | 160,805 | 2026-12-09T19:55 |
 
-## AMVGG completed trades: 137,400 total
+## AMVGG completed trades: 137,450 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 3,359 |
+| 2026-12-09 | 3,409 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 19:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:45 | **fungasytyy**: Strawberry Hatchlings (NFR), Strawberry Hatchlings (N), Frostbite Bear (R), Pet Handler Pro Certificate ×2 | **kosemxaep**: Cryptid (FR) |
-| 19:45 | **Cosmo_syx**: Parrot (FR) | **Goffrua3**: Arctic Dusk Dragon, Glacier Kitsune, Christmas Pudding Pup (R), Fallow Deer, Christmas Pudding Pup (F), Frost Fury (R), Chihuahua (M), Pig (R), Tiny Wings, Border Collie, Evil Unicorn (FR), Ride-A-Pet Potion |
-| 19:45 | **CloudAMs**: Ezo Flying Squirrel ×18 | **StrawberryKiitten**: Ride-A-Pet Potion ×2 |
-| 19:45 | **q_culvs**: Binturong (MFR), Yeti (MFR) | **KirbyCubee**: Violet Butterfly (MFR) |
-| 19:45 | **jam0khurt**: Lobster, Clownfish, Bat, Bloodhound | **igvxruu**: Ride-A-Pet Potion |
-| 19:45 | **tr4d3s_adoptnew**: Strawberry Shortcake Bat Dragon (FR), Strawberry Shortcake Bat Dragon, Sugar Glider (FR), Red Dutch Guinea Pig (R), Toaster Hat, Fly-A-Pet Potion ×2 | **vampire2169**: Crow (FR) |
-| 19:45 | **AlinaAW16**: Ezo Flying Squirrel ×9 | **XAddieLoveX08**: Ride-A-Pet Potion |
-| 19:40 | **Laktozik1**: Ride-A-Pet Potion ×13 | **cutemoonya**: Fly-A-Pet Potion ×7 |
-| 19:40 | **bg7366374**: Strawberry Hatchlings ×3 | **Angelbatista_me2**: Slime (MFR) |
-| 19:40 | **muniradypa**: Rhino ×2 | **lxnxlyXfrxvxr**: Ride-A-Pet Potion ×2 |
-| 19:40 | **hensij3n**: Strawberry Shortcake Bat Dragon (R), Strawberry Shortcake Bat Dragon, Ride-A-Pet Potion, Sushi Penguin | **L3K0J0**: Strawberry Shortcake Bat Dragon (FR) ×2 |
-| 19:40 | **C0PHYAK**: Purple Butterfly (N) | **WuWravenWuW**: Ride-A-Pet Potion ×11 |
-| 19:40 | **XzJellyjHCryptizX197**: Fly-A-Pet Potion | **nikwqq_a**: Unicorn (FR) |
-| 19:40 | **MrToy40**: Frost Dragon (FR) ×8, Kangaroo (MFR), Polar Bear (NFR) | **hoschakaI**: Giraffe (MFR) |
-| 19:40 | **Cheeky_Chops221**: Storm Condor, Toucan ×2, Abyssinian Cat ×5, White Choccybunny ×3, Amber Butterfly ×4, Lunar White Tiger, Waffle Wyrm, Bison | **Lanniebird58**: Frog |
+| 19:55 | **muniradypa**: Sunrise Duckling ×4 | **Vikakelera**: Ride-A-Pet Potion ×2 |
+| 19:55 | **XDCookie234**: Blue Ringed Octopus (NR) | **HighWay_ToN**: Ride-A-Pet Potion ×3 |
+| 19:55 | **lukasio90**: Dirty Ducky (M) | **juunxxg**: Pet Handler Pro Certificate |
+| 19:55 | **s0larzxxxx**: Border Collie, Hippo (M), Ride-A-Pet Potion | **Fernanditaaa_mtz**: Sushi Penguin (MFR) |
+| 19:55 | **raya1325416**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Nvllixy**: Pink Cat Ear Headphones, Pink Heart Glasses |
+| 19:55 | **Cloud_Lady111**: Mermicorn (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 | **e_034908**: Cow (FR) |
+| 19:55 | **awkward1852**: Sushi Penguin ×3 | **NightStar975**: Ghost Dog (N) |
+| 19:55 | **memorialbells**: Shadow Dragon (FR), Polar Bear (NFR), Fly-A-Pet Potion ×8 | **J00icyfruitsnacks**: Owl (FR), Giraffe (FR) |
+| 19:55 | **n0fxxl1ngs**: Hooray Pink Mega Neon Paint | **Puppylover227331**: Rose Quartz Glow Mega Neon Paint |
+| 19:55 | **2lanii**: Rainbow Maker, Unicorn Horn ×2, Red Dutch Guinea Pig | **babibunn11**: Mini Pig (NFR) |
+| 19:55 | **fluffyunicorns_932**: Sushi Penguin (MFR), Jester Dragon (NR) | **olddeathcore**: Lavender Dragon (MFR) |
+| 19:55 | **GENBENTLY**: Arctic Reindeer (NFR), Munchkin Cat (NFR), Unicorn Horn, Dancing Dragon (NR), Latte Kitsune (NFR), Toaster Hat, Pain au Chat (MFR), Spring Bunny Hood, Polar Bear, Pet Handler Pro Certificate ×2, Fly-A-Pet Potion, Ride-A-Pet Potion, Dark Choccybunny (M), Winter Fawn (M), Feesh (N) | **Zolombo7**: Owl (FR) |
+| 19:55 | **miaplayer6717**: Hot Doggo (MFR), Fallow Deer (MFR) | **mightysquishy25**: Mermicorn (MFR), Shark Puppy (MFR) |
+| 19:50 | **civaz011**: Balloon Unicorn (FR), Cabbit (FR), Brown Bear (NFR) | **enmaanl0**: Owl (FR) |
+| 19:50 | **LPPlay42302**: Pink Betta Fish (M) | **samuelcrak265**: Fly-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
