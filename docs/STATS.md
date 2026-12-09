@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 20:25 UTC by the scrape workflow._
+_Updated 2026-12-09 20:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 20:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 91,692 | 2026-12-09T20:25 |
-| elve | 29 | 162,702 | 2026-12-09T20:25 |
+| amvgg | 29 | 91,872 | 2026-12-09T20:30 |
+| elve | 29 | 162,736 | 2026-12-09T20:30 |
 
-## AMVGG completed trades: 137,593 total
+## AMVGG completed trades: 137,618 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 3,552 |
+| 2026-12-09 | 3,577 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 20:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:25 | **RainBOW_Vam47**: Rubber Ducky (N), Donkey (N), Camel (N), Black Rhino (N) ×3, Pink Dog (N), Thunderfisher (N) ×2 | **lantongzp**: Ride-A-Pet Potion |
-| 20:25 | **NanoAdoptme9**: Ice Cream Hermit Crab (NFR) | **imfriedyesfriedlol**: Ride-A-Pet Potion ×10 |
-| 20:25 | **adoptme_trader417**: Tiny Wings, Head Chef | **XxrenolovexX1**: Candicorn |
-| 20:25 | **Tunishe1112**: Toasty Red Panda ×3 | **imfriedyesfriedlol**: Ride-A-Pet Potion |
-| 20:25 | **Omar2002548**: Frostbite Bear (R) | **Carmelia7800**: Strawberry Hatchlings |
-| 20:25 | **traumabruises**: 2022 Birthday Party Hat | **Dinkarrt**: Toaster Hat, Tiny Wings |
-| 20:25 | **zheka_12311**: Ride-A-Pet Potion ×6, Fly-A-Pet Potion ×4, Pet Handler Pro Certificate ×2 | **FLEEt_LL**: Kangaroo (FR) |
-| 20:25 | **awkward1852**: Ancient Dragon, Angus Bull, Blue Whale, Fire Stallion ×3, Glormy Crab, Metal Ox | **lantongzp**: Ride-A-Pet Potion |
-| 20:25 | **hbvgfhjvsbvvbhcv5**: Ride-A-Pet Potion ×8 | **Letizia00000000**: Strawberry Hatchlings |
-| 20:25 | **muniradypa**: Zombie Wolf | **getsdar**: Ride-A-Pet Potion |
-| 20:25 | **Maryha0243**: Ballet Swan (R) | **iiValerblx**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 20:25 | **AxelCruz266**: Crystal Egg ×15 | **BFF_fluf**: Unicorn |
-| 20:25 | **Navilolp**: Bakeneko (M) | **richevilthug**: Pet Handler Pro Certificate |
-| 20:25 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12, Endangered Egg | **lantongzp**: Ride-A-Pet Potion |
-| 20:25 | **Maryha0243**: Astronaut Gorilla | **f1lenrazE**: Scarebear (R) |
+| 20:30 | **prorabik_krytou**: Chocolate Chip Bat Dragon (NFR) | **Kitty_15lols**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Strawberry Hatchlings, Jester Dragon, Copycat, Chocolate Dutch Guinea Pig, Fly-A-Pet Potion |
+| 20:30 | **248autumn**: Christmas Pudding Pup (MFR) | **Bia_salgadin**: Velocirooster (MR) |
+| 20:30 | **karamelka486**: Ride-A-Pet Potion, Butter Knife | **24k3Mp**: Fly-A-Pet Potion |
+| 20:30 | **Fernanditaaa_mtz**: Phoenix (FR), Kappakid (MR), Kitty Bat | **startadm0**: Pink Betta Fish (MR) |
+| 20:30 | **ddolls1nss**: Crow (MFR), Balloon Unicorn (FR), Bat Dragon (FR), Sugar Glider (MFR), Kangaroo (FR), Candicorn (FR) | **MrToy40**: Giraffe (MFR) |
+| 20:30 | **fabrielpanapro**: Shiver Wolf (NR), Golden Chow-Chow | **Katrinaisthebest4**: Rose Dragon |
+| 20:30 | **Haipookie26**: Fly-A-Pet Potion ×5 | **kourabies31415**: Pig (R) |
+| 20:30 | **giozioll327**: Unicorn Horn, Evil Unicorn (FR), Cow (NFR), Rainbow Maker, Mini Pig (FR), Wood Pigeon | **Dimantelu12**: Mermicorn (MFR) |
+| 20:30 | **Baba_klava2015**: Cow (R) | **fifififibab**: Turtle (FR), Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×3 |
+| 20:30 | **adoptmegrind222929**: Honey Badger (MFR) | **weddingalbum**: Cabbit (NR), Tiny Wings |
+| 20:30 | **francii123417**: Unicorn Horn, Honey Badger (MFR) | **adoptmegrind222929**: Peppermint Penguin (NFR), Spring Bunny Feet |
+| 20:30 | **Tasya_creeper**: Fairy Bat Dragon (FR), Ride-A-Pet Potion ×6, Rubber Ducky (M) | **s1ipknotlov3r**: Cabbit (FR) |
+| 20:30 | **muniradypa**: Kiwi Kiwi ×5 | **melondebbieoliver**: Fly-A-Pet Potion |
+| 20:30 | **AETHTETIC_GIRL90**: Bunny Swirl, Dodo (R), Halloween White Skeleton Dog | **lipton_milksh**: Pet Handler Pro Certificate |
+| 20:30 | **LeapingTheSun**: 2022 Birthday Party Hat, Cryptid (FR), Albino Monkey (R) | **pushenn112**: African Wild Dog (FR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
