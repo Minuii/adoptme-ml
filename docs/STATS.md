@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 14:01 UTC by the scrape workflow._
+_Updated 2026-12-09 14:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 14:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 78,007 | 2026-12-09T14:00 |
-| elve | 29 | 137,464 | 2026-12-09T14:01 |
+| amvgg | 29 | 78,303 | 2026-12-09T14:10 |
+| elve | 29 | 138,287 | 2026-12-09T14:10 |
 
-## AMVGG completed trades: 136,102 total
+## AMVGG completed trades: 136,141 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 2,061 |
+| 2026-12-09 | 2,100 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 14:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:00 | **EricCasper**: Dancing Dragon (NR), Glacier Kitsune (R) | **Siren_AriaBlaze**: Candicorn (FR) |
-| 14:00 | **Billy_Bonsik1**: Kangaroo (FR) | **AwPloPlo**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×2 |
-| 14:00 | **Bob_xaBalHuk42**: Polar Bear | **itsxian012**: Puffin |
-| 14:00 | **Pollito_conpap1308**: Strawberry Hatchlings, Munchkin Cat (R), Dragonfruit Fox, Puppeteer Hand, Pain au Chat | **Its_besty0**: Siamese Cat |
-| 14:00 | **kylemkaa0**: Matcha Cat, Copycat | **lavvflow**: Strawberry Hatchlings |
-| 14:00 | **ParentJosiah**: Dalmatian (FR), Turtle (NFR) ×2, Fairy Bat Dragon (FR) | **Ameliexki**: Parrot (FR) |
-| 14:00 | **Vitalins310**: Pig | **FiresMiress**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
-| 14:00 | **Niruch_Bearly**: Turtle (FR) | **m0chalka_1**: Sakura Spirit (NFR), Dragonfruit Fox |
-| 14:00 | **kaien12322**: Arctic Reindeer (FR), Ghost Dog (NR), Ghost (MR) | **Lottiecake080**: Alley Cat (MR) |
-| 14:00 | **Miligwqs**: Giraffe (FR), Cow (FR) ×2, Chihuahua (MR), Strawberry Hatchlings (R) | **LoriDreamy123**: Frost Dragon (NFR) |
-| 14:00 | **BrookePopzs**: Crocodile (R) | **dashe4kavbb**: Alley Cat (NFR) |
-| 14:00 | **Lottiecake080**: Arctic Reindeer (FR), Fossil Egg, Kitsune (FR) | **ritvarsburevicss**: Chocolate Chip Bat Dragon (FR), Blue Dog (FR) |
-| 14:00 | **atracttion**: Copycat (MFR), Copycat (M), 2022 Birthday Cake, 2022 Birthday Party Hat, Spring Bunny Hood | **FavvLori**: Peppermint Penguin (NFR) ×2 |
-| 14:00 | **M4elle4**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **Zlota_Sofa**: Strawberry Hatchlings |
-| 14:00 | **ploB_666**: Modern Mansion | **Likooi6**: Ride-A-Pet Potion |
+| 14:11 | **aIexswrIdd**: 2021 Uplift Butterfly | **beetifuIaIa**: Crystal Egg ×3 |
+| 14:11 | **loiol1004**: Strawberry Shortcake Ducky (N) ×2, Strawberry Shortcake Ducky ×4, Aye Aye ×5, Ghost ×3 | **sos_lolka1**: Ride-A-Pet Potion ×3 |
+| 14:11 | **Enxisl**: Pain au Chat ×5 | **melondebbieoliver**: Ride-A-Pet Potion |
+| 14:11 | **alora_xx2**: Balloon Unicorn (FR), Turtle (NFR) | **cantcompetewither**: Cow (FR) ×2, Strawberry Shortcake Bat Dragon (FR), Cabbit (NFR) |
+| 14:11 | **cya_adoptmechallange**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **poposopapiso**: Frost Fury (NFR) |
+| 14:11 | **whoshelii**: Ride-A-Pet Potion ×3 | **Angelbatista_me2**: Seabed Creeper (N) |
+| 14:11 | **grets_offical**: Tilcayo (R) | **Pascal_TangE**: Werewolf (FR) |
+| 14:11 | **k1ttyluvvnz**: Spring Bunny Feet, Monkey King Crown | **lamasbrainrotpro**: Stegosaurus (MR) |
+| 14:11 | **MyMain_Looking4Done**: Happy Clam (MFR) | **wenny_blurw**: Glormy Hound (MFR), Rose Dragon (NFR), Dimorphodon (MFR), Ice Cream Cone Hat |
+| 14:11 | **cat_03366**: Turtle (FR), Fallow Deer (FR), Toy Rescue Helicopter, Ride-A-Pet Potion ×2 | **Doshi_Wtapkax**: Cow (FR) |
+| 14:11 | **Melia_2acc**: Alpaca (NFR), Harp Seal (MFR), Fly-A-Pet Potion | **foxylover_8220**: Giant Panda (FR) |
+| 14:11 | **clarisse_tubeuse**: Gemstone Egg ×2 | **Dani_Motanu101**: Ride-A-Pet Potion |
+| 14:11 | **timurstar67**: Cow (R) | **durrface**: Peppermint Penguin (R) |
+| 14:11 | **VaniaTheGypsi**: Ride-A-Pet Potion | **tallulahrosedayxx**: Ezo Flying Squirrel ×13 |
+| 14:11 | **TT_0qwerty45**: Candy Cannon | **sugaraxoltlover**: Ice Cream Hermit Crab (MFR), Binturong (MFR), Haetae (FR), Elephant (R), Gold Crown |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
