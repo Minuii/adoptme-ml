@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 01:31 UTC by the scrape workflow._
+_Updated 2026-12-09 01:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 01:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 54,274 | 2026-12-09T01:30 |
-| elve | 29 | 94,790 | 2026-12-09T01:30 |
+| amvgg | 29 | 54,643 | 2026-12-09T01:40 |
+| elve | 29 | 95,683 | 2026-12-09T01:40 |
 
-## AMVGG completed trades: 134,325 total
+## AMVGG completed trades: 134,341 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 284 |
+| 2026-12-09 | 300 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 01:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:30 | **leoncitoUwU12345**: Strawberry Hatchlings (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **lautyrd5**: Werewolf (FR) |
-| 01:30 | **op_con0**: Albino Monkey (FR) | **Vanitas_Death**: Goat (R), Halloween White Ghost Dragon (R), Peacock (R), Axolotl (R), Panda (FR), Leopard Shark (R), Horse (R) |
-| 01:30 | **pinkluvvrx1**: Strawberry Hatchlings, Harp Seal (F) | **winner_iskingg**: Pupcicle (M), Ezo Flying Squirrel (M) |
-| 01:30 | **CloudAMs**: Ezo Flying Squirrel ×16 | **winner_iskingg**: Fly-A-Pet Potion |
-| 01:30 | **winner_iskingg**: Bald Eagle (NR) | **x2Avav**: Harp Seal (MFR), Ride-A-Pet Potion |
-| 01:30 | **mdz_1219**: Fairy Bat Dragon (FR), Candicorn | **raccoonybaloony**: Goose (FR) |
-| 01:30 | **pillyboiintown**: Unicorn (MFR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Chocolate Dutch Guinea Pig | **llanprolol1**: Owlbear (NFR) |
-| 01:30 | **puchainela77**: Strawberry Shortcake Bat Dragon (FR) ×2, Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **AIexPIaysRBX**: Aurora Fox (MFR), Alpaca, Groundhog (R), Arctic Fox (R) |
-| 01:30 | **xx_xxbummrr**: Ride-A-Pet Potion ×4 | **Cat_gun18**: Fly-A-Pet Potion ×2, Ezo Flying Squirrel ×6 |
-| 01:30 | **sunnieFlow**: Strawberry Hatchlings ×5 | **MishikiTheKiwi**: Strawberry Shortcake Bat Dragon (FR) |
-| 01:30 | **sightcanbehere**: Strawberry Hatchlings ×3 | **op_con0**: Cow (FR) |
-| 01:30 | **Glowbyz1**: Turkey, Crystal Egg ×2, Gemstone Egg | **idontknowman981**: Amami Rabbit (N) |
-| 01:30 | **jeaanoop**: Ride-A-Pet Potion | **elproXD_7v7**: Hooray ×4 |
-| 01:30 | **Mushroom_girl1629**: Strawberry Hatchlings, Harp Seal, Chocolate Dutch Guinea Pig | **chickennugget97511**: Chocolate Dutch Guinea Pig (N) ×2 |
-| 01:30 | **1seov**: Owl (NFR), Zombie Buffalo (NFR) | **Cherryblossom_01580**: African Wild Dog (NFR) |
+| 01:35 | **deathhrosee**: African Wild Dog (NFR), Balloon Unicorn | **thesuperkid0**: Alpaca (MFR), Frost Dragon (FR) |
+| 01:35 | **OphelieQueen17**: Ride-A-Pet Potion | **Chicken_Drumsticksss**: Crystal Egg ×18 |
+| 01:35 | **MattDaniel067**: Sushi Penguin, Crystal Egg | **FANLISATU400**: Flash Weasel |
+| 01:35 | **xtremelock20113**: Velocirooster, Papa Moose, Ride-A-Pet Potion, Fly-A-Pet Potion | **August_lizard1217**: Strawberry Hatchlings |
+| 01:35 | **9fr4356**: Bat Dragon (FR), Giraffe, Chocolate Chip Bat Dragon (MFR), Kangaroo (FR), Arctic Reindeer (FR), Siamese Cat (R), Munchkin Cat (MR), Alpaca (MFR), Rain Cloud Hat, Majestic Pony (MFR) | **cazzy123abc**: Giant Panda (MFR) |
+| 01:35 | **thgink03**: Dango Penguins ×9 | **lxngingheart**: Strawberry Hatchlings |
+| 01:35 | **disapp6ar**: Shark Puppy (MFR), Zombie Wolf (MFR), Ride-A-Pet Potion | **Hosikoooooo**: Balloon Unicorn |
+| 01:35 | **OscarSantiss**: Giant Anteater (NFR), Kangaroo (FR), Ride-A-Pet Potion | **aaliyahsadm**: Siamese Cat (NFR) |
+| 01:35 | **AngelKattyOwO**: Candicorn (NFR) | **Wofpiecake**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion |
+| 01:35 | **Thelastguest2656**: Retired Egg ×18 | **17_jony**: Wolf |
+| 01:35 | **dnei30fast**: Ride-A-Pet Potion ×2, Dragon ×2 | **mandasd34**: Haetyphoon |
+| 01:35 | **elproXD_7v7**: Kiwi Kiwi ×5 | **dnei30fast**: Fly-A-Pet Potion |
+| 01:35 | **Axelltooonpro12**: Strawberry Shortcake Bat Dragon (NFR) ×4 | **elhonoodle**: Owl (NFR) |
+| 01:35 | **sweetlilk64**: Haetyphoon (NFR), Strawberry Tortle (R) | **zzzzzxxxxxwr9**: Fairy Bat Dragon (FR) |
+| 01:35 | **q7ulv**: Goldhorn (MFR), Lamb (MR), Unicorn (N) | **Eggcat123Me**: Dalmatian (FR) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
