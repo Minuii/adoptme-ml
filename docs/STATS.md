@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 00:30 UTC by the scrape workflow._
+_Updated 2026-12-09 00:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 00:30 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 52,109 | 2026-12-09T00:30 |
-| elve | 29 | 91,094 | 2026-12-09T00:30 |
+| amvgg | 29 | 52,482 | 2026-12-09T00:40 |
+| elve | 29 | 91,842 | 2026-12-09T00:40 |
 
-## AMVGG completed trades: 134,160 total
+## AMVGG completed trades: 134,200 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 119 |
+| 2026-12-09 | 159 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 00:30 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:30 | **chapa4ka579**: Musk Ox ×17, Gecko | **Cheeky_Chops221**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 00:30 | **BuenosDias1111**: Hedgehog (FR), Fairy Bat Dragon (FR), Peppermint Penguin (NFR), Candyfloss Chick (NFR) | **fwthaclout**: Frost Dragon (FR), Arctic Fox (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 00:30 | **mandasd34**: Zombie Wolf | **getsdar**: Ride-A-Pet Potion |
-| 00:30 | **Girliejuststfu**: Halloween Golden Mummy Cat (N) | **MoonintheEarth_Luna**: Paint Sealer ×9 |
-| 00:30 | **Galaxy_Princess8908**: Christmas Pudding Pup ×2, Ride-A-Pet Potion ×2 | **Girliejuststfu**: Munchkin Cat (FR) |
-| 00:30 | **magzwy**: Rainbow Maker, Hare | **kaylamicmi**: Red Dutch Guinea Pig (MFR) |
-| 00:30 | **XccarrottX**: Fly-A-Pet Potion | **elproXD_7v7**: Pet Handler Pro Certificate |
-| 00:30 | **Colossious**: Pet Handler Pro Certificate ×2 | **elproXD_7v7**: Hooray ×16 |
-| 00:30 | **l0ve1y_br00k**: Frost Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Rainbow Maker, Strawberry Hatchlings | **C0okie_girl08**: Giraffe (FR) |
-| 00:30 | **Diablita_kunxd20**: Arctic Reindeer (FR), Dalmatian (FR), Fly-A-Pet Potion | **rodriiiii_xd**: Evil Unicorn (FR) |
-| 00:30 | **TrvstedEmX**: Chihuahua ×10 | **Vexvzr**: Fly-A-Pet Potion |
-| 00:30 | **KazzuhaaAzz**: Haetyphoon (MFR) | **juunxxg**: Latte Kitsune (MFR) |
-| 00:30 | **chapa4ka579**: Gecko ×6, Admin Abuse Egg | **fluffybunniii8**: Fly-A-Pet Potion |
-| 00:30 | **diana6363773**: Sakura Spirit (FR), Phantom Dragon (FR), Dodo (NFR) | **pupgenderr**: Candicorn (FR) |
-| 00:25 | **beblessed037**: Lion (R) | **Just_Izzy03**: Strawberry Hatchlings, Ride-A-Pet Potion |
+| 00:40 | **gyov_2008**: Ezo Flying Squirrel ×15 | **Maria_Azucar**: Ride-A-Pet Potion |
+| 00:40 | **Brattygurl15**: Sushi Penguin | **RainBOW_Vam47**: Pupcicle, Pain au Chat ×3 |
+| 00:40 | **jobenroy123456**: Crow (NFR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Goose, Cow (FR), Sakura Spirit (NFR), Moon Rabbit (MR), Munchkin Cat (R), Ride-A-Pet Potion ×7, 2022 Birthday Cake, Fly-A-Pet Potion, Wood Pigeon | **tw116nks**: Shadow Dragon (FR) |
+| 00:40 | **dizzydxys**: Moose Calf (MFR), Shrew (NFR), Gingerbread Reindeer (MR), Chef Hat, Shrew | **goodvibez_forlife**: Field Mouse (MFR) |
+| 00:40 | **MHE_HUEVO1**: Strawberry Hatchlings, Fly-A-Pet Potion ×2 | **Just_Izzy03**: Tilcayo |
+| 00:40 | **YEETAmelia2012**: Mochi Meow, Gargoyle, Unicorn Ducky | **Betman0097**: Unicorn |
+| 00:40 | **AMOANICOLE78**: Strawberry Shortcake Bat Dragon (FR), Strawberry Shortcake Bat Dragon, Chocolate Chip Bat Dragon (FR) | **ludmila07935**: Parrot (FR) |
+| 00:40 | **luis_juega5**: Fly-A-Pet Potion ×18 | **kiorama13**: Kangaroo (NFR) |
+| 00:40 | **lavamanos88**: Bat Dragon (FR) | **lollllll6883**: Cryptid (MFR) |
+| 00:40 | **Niki_tosik22855**: Strawberry Hatchlings | **Oakley1844**: Pig (FR) |
+| 00:40 | **iiiiSunnyvibesiiii**: Ice Cube (MFR), Unicorn Ducky (MFR) | **ALESKINS4U**: Dango Penguins (NR) |
+| 00:40 | **werreriss0**: Ride-A-Pet Potion | **ToxicwrIdx**: Crystal Egg ×18 |
+| 00:40 | **Shadow177755**: Strawberry Hatchlings | **qeewl0**: Fly-A-Pet Potion ×6 |
+| 00:40 | **sharmine_langs**: Ride-A-Pet Potion | **sveonghyeon**: Ezo Flying Squirrel ×18 |
+| 00:40 | **Pewciall**: Ride-A-Pet Potion | **sveonghyeon**: Ezo Flying Squirrel ×12 |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
