@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 22:26 UTC by the scrape workflow._
+_Updated 2026-12-09 22:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 22:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 95,780 | 2026-12-09T22:26 |
-| elve | 29 | 169,990 | 2026-12-09T22:25 |
+| amvgg | 29 | 95,938 | 2026-12-09T22:30 |
+| elve | 29 | 170,033 | 2026-12-09T22:30 |
 
-## AMVGG completed trades: 138,060 total
+## AMVGG completed trades: 138,076 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 4,019 |
+| 2026-12-09 | 4,035 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 22:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:26 | **jaredxplayzzaltacc**: Birthday Butterfly 2023 (MR), Vermilion Butterfly (M), 2022 Uplift Butterfly (MR), Green Butterfly (NR) | **tintedblush**: Rain Cloud Hat |
-| 22:26 | **karamelka486**: Classic Trade Stand, Pro Ghost Blaster, Love Letter | **Janewillnever**: Ride-A-Pet Potion |
-| 22:26 | **1Biahsz_altx**: Ride-A-Pet Potion, Fairytale Egg ×8 | **elifanaekinci**: River Otter (M) |
-| 22:26 | **aaixqc**: Urban Egg ×4, Danger Egg | **r0mmul4s**: Ride-A-Pet Potion ×4 |
-| 22:26 | **Snakeattake123**: Strawberry Hatchlings | **Bajjajajajkdks**: Ride-A-Pet Potion ×6, Fly-A-Pet Potion ×3 |
-| 22:26 | **kindrgrten0_o**: Cryptid (FR), 2022 Birthday Party Hat | **yyllusion**: Field Mouse (MFR), Dragonfruit Fox (M), Moon Rabbit (M) |
-| 22:26 | **thegiddys14**: Bat Dragon (FR), Flamingo (FR) | **XxkfirxbushxX**: Shadow Dragon (FR), Frost Dragon (FR) |
-| 22:26 | **P50**: Crystal Egg ×18 | **lexswerv**: Sushi Penguin, Storm Condor, Nurse Shark, Stitches |
-| 22:26 | **choosenleaf**: Cabbit (FR), Fly-A-Pet Potion | **nnsmq12**: Cow (FR) |
-| 22:26 | **fungasytyy**: Strawberry Hatchlings (FR), Strawberry Hatchlings ×5, Kangaroo (NFR), Fly-A-Pet Potion | **thesef4ngs**: Evil Unicorn (FR) |
-| 22:26 | **elliemjxo1**: Unicorn Horn, Cherry-On-Top, Head Chef | **BIg_BoRdy**: Christmas Pudding Pup (MFR) |
-| 22:26 | **Countmeowww**: Brown Bear (MFR), Halo, Christmas Pudding Pup | **gfg545yhhgh56i**: Majestic Pony (MFR), Unicorn Horn, Arctic Fox (R), Candicorn |
-| 22:26 | **pearlyhazee**: Chocolate Dutch Guinea Pig | **kozuuren**: Swan |
-| 22:26 | **Koshka_unicore**: Fly-A-Pet Potion | **HBrine_1109**: Ponytail, Flower Beret, Corndog Mustache, Love Letter, Cheesecake Hat |
-| 22:26 | **Hello_kitty231545**: Dire Wolf (M), Onza (F) | **LaymushkaUwU**: Ride-A-Pet Potion ×2 |
+| 22:30 | **Krismasterdang**: Turtle (MFR), Arctic Reindeer, Copycat, Haetae (FR), Mini Pig (NFR), Pet Handler Pro Certificate, Ride-A-Pet Potion | **lookmyprofile61**: Giraffe (FR) |
+| 22:30 | **KazzuhaaAzz**: Latte Kitsune (MFR) | **Loveflowers871**: Candy Hare (MFR) |
+| 22:30 | **SparkDriftPix3lat3d2**: Diamond Hummingbird, Candicorn (FR), Fly-A-Pet Potion ×2 | **0Neizvestnost0**: Turtle (FR) |
+| 22:30 | **Vannyneyleyy**: Lunar Moon Bear | **Babycook378**: Chihuahua ×2 |
+| 22:30 | **RBstela**: Diamond King Penguin (NFR), Diamond King Penguin (NR) | **nikolasitobbe**: 2022 Birthday Party Hat |
+| 22:30 | **XbubleteaXcow**: Mexican Wolf (N) | **Nicoleta_Andreea666**: Retired Egg ×4 |
+| 22:30 | **snowdrift18**: Ride-A-Pet Potion ×2 | **August_lizard1217**: Velocirooster |
+| 22:30 | **micca_0996**: Unicorn (MFR), Ride-A-Pet Potion ×2 | **Blasiifer**: Candicorn (R) |
+| 22:30 | **TheAlrRat**: Latte Kitsune (NFR) | **danielcaesarb**: Winged Tiger |
+| 22:30 | **JJ_LazyAF**: Galapagos Sea Lion ×8, Black-Footed Ferret ×2, Admin Abuse Egg ×2 | **P50**: Pangolin ×6 |
+| 22:30 | **ElDilancop**: Arctic Reindeer (FR), Cow (FR) | **Ella21_s**: Chocolate Chip Bat Dragon (FR), Cabbit (R) |
+| 22:30 | **CuteGirDaniela**: Frost Unicorn (R), Unicorn Horn, Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **Destellosolarhz**: Mini Pig (FR) |
+| 22:30 | **vjhjskh456**: Gibbon (N), Cattuccino (N), Chocolate Dutch Guinea Pig, Lunar Gold Tiger | **Vikakelera**: Ride-A-Pet Potion ×2 |
+| 22:30 | **krxadm3**: Crystal Egg ×18 | **Artloverpaintlover**: Ride-A-Pet Potion, Crystal Egg |
+| 22:30 | **MINICHIPS2345**: Clockwork Mouse ×12 | **toybeau772**: Gummy Guana (M) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
