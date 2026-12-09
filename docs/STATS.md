@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 23:11 UTC by the scrape workflow._
+_Updated 2026-12-09 23:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 23:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 97,245 | 2026-12-09T23:11 |
-| elve | 29 | 172,933 | 2026-12-09T23:10 |
+| amvgg | 29 | 97,389 | 2026-12-09T23:15 |
+| elve | 29 | 173,016 | 2026-12-09T23:16 |
 
-## AMVGG completed trades: 138,205 total
+## AMVGG completed trades: 138,216 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 4,164 |
+| 2026-12-09 | 4,175 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 23:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:15 | **abdoosaad**: Hyena | **UNALO0ON**: S'mores Raccoon, Cake Friend, Burger Bear, Fleur De Ice (R) |
+| 23:15 | **m4j3st1c_z3r1**: Bunny Swirl, Chihuahua, Clementine Owl, Clownfish ×2 | **dnei30fast**: Ride-A-Pet Potion |
+| 23:15 | **Queenie121254**: Chocolate Dutch Guinea Pig (MFR) | **5fr_osty**: Dragonfruit Fox (MFR) |
+| 23:15 | **mankaccmiraevb13**: 2022 Birthday Cake, Rain Cloud Hat | **bbkxrby**: Christmas Pudding Pup (NFR), Unicorn Horn, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 23:15 | **wikasais**: Chocolate Chip Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (R) | **OscarSantiss**: Parrot (FR) |
+| 23:15 | **edithsbazinga**: Halo | **prettypink123a**: 2022 Birthday Cake |
+| 23:15 | **Siena713**: Pandaguin Glooptodog | **prettypink123a**: Badger |
+| 23:15 | **DrkeeYT**: Pet Handler Pro Certificate | **XxNikollxX5**: Snowball Pug (NFR) |
+| 23:15 | **edithsbazinga**: Owl (MFR), Candyfloss Chick (MFR), Ice Cream Cone Hat | **nikolasitobbe**: Balloon Unicorn (MFR) |
+| 23:15 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12 | **thyum_56**: Ride-A-Pet Potion |
+| 23:15 | **lovelygirlheha**: Strawberry Shortcake Bat Dragon (NFR), Rain Cloud Hat, Harp Seal (N) | **cuteheqrtz**: Balloon Unicorn (FR) |
 | 23:11 | **stefkazzz**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3, Pet Handler Pro Certificate | **xxmastercroxX2**: Pig (FR) |
 | 23:11 | **Ilyastyconne**: Turtle (NFR) | **acac2c**: Chocolate Chip Bat Dragon (FR) |
 | 23:11 | **Odd_One357**: Ride-A-Pet Potion | **cinnamonndoll**: Hooray Pink Mega Neon Paint |
 | 23:11 | **morze68**: Owlbear (MFR), Brown Bear (MFR), Candy Hare (MFR), Harp Seal (MFR), Harp Seal (M), Moon Rabbit (MFR), Unicorn (MFR), Shark Puppy, Spring Bunny Hood, Ride-A-Pet Potion | **3SLYOUSSEF**: Frost Dragon (FR) |
-| 23:11 | **Billy_Bonsik1**: Fly-A-Pet Potion ×8 | **0kayGhoul**: Candicorn (FR) |
-| 23:11 | **DrkeeYT**: Pet Handler Pro Certificate | **putridiecro**: Sneak Weasel (N), Samoyed (N), Snowman (N), Skunk (N) |
-| 23:11 | **BALLERINA_EMI**: Paint Sealer ×18 | **xezviii**: Crystal Egg ×18 |
-| 23:11 | **1lydanielcaesar**: Jester Dragon (NFR), Shark Puppy (FR) | **Adorbsxste1la**: Munchkin Cat (NFR) |
-| 23:11 | **MatinBoring**: Strawberry Shortcake Bat Dragon (NFR), Rainbow Maker, Harp Seal (MFR) | **blackcherrybooom**: Cryptid (NFR) |
-| 23:11 | **floppa_elgatu**: Duck Floatie, Rubber Ducks, Ghost Kitty Backpack | **clearlythorn**: Ride-A-Pet Potion |
-| 23:11 | **MrToy40**: Giraffe (FR), Crow (FR) | **Flutterieshyy**: Frost Dragon (FR) ×2 |
-| 23:11 | **XxEmi144xX**: Beehive House | **Cat_gun18**: Ezo Flying Squirrel ×2 |
-| 23:11 | **Simonegamer16pro**: Narwhal | **molqrx**: Crystal Egg ×3 |
-| 23:11 | **Markopolisen9**: Owl, Blazing Lion (FR), Cabbit (N), Cow (N), Ballet Swan (MFR), Flamingo (NFR), Halloween White Ghost Dragon (MFR), Black-Chested Pheasant (N), Frost Unicorn (N), Ice Cream Hermit Crab (MR), Goose, Golden Chow-Chow (MFR), Cow (R), Lion Cub (N), Siamese Cat, Nessie (N), Zombie Wolf (M), Cupid Dragon (N) | **IDFeelAnything**: Crow (MFR) |
-| 23:11 | **Jmpp766**: Purrowl | **yuyuyulili123456**: Angus Cow (N) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
