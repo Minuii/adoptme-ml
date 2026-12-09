@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 11:01 UTC by the scrape workflow._
+_Updated 2026-12-09 11:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 11:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 72,294 | 2026-12-09T11:00 |
-| elve | 29 | 126,428 | 2026-12-09T11:01 |
+| amvgg | 29 | 72,601 | 2026-12-09T11:11 |
+| elve | 29 | 127,292 | 2026-12-09T11:10 |
 
-## AMVGG completed trades: 135,564 total
+## AMVGG completed trades: 135,583 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 1,523 |
+| 2026-12-09 | 1,542 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 11:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:00 | **Aslanyxa1**: Candyfloss Chick (NFR), Dango Penguins (MFR), 2022 Birthday Party Hat, Copycat ×2 | **bffmade**: Pink Cat (MFR), Shark Puppy (NFR) |
-| 11:00 | **Leafiieee**: Sheepdog Ducky (M), Gecko Ducky (M), California Condor (M), Diamond Dragon (N) | **MiluiMaaa**: Fly-A-Pet Potion |
-| 11:00 | **Gdgcxhggg**: Ride-A-Pet Potion ×18 | **N0vaC0r3cPV0rt3xu126**: Kangaroo (FR) |
-| 11:00 | **Baki_bns8**: Crystal Egg ×18 | **beatsvic**: Chocolate Dutch Guinea Pig |
-| 11:00 | **Cutie_wolfie20**: Unicorn Horn, Sugar Glider, Flamingo (R), Candicorn (R), Seahorse (MR), Ride-A-Pet Potion | **DinnieLildina**: Munchkin Cat (MFR) |
-| 11:00 | **Honeymoney522**: Mule (MFR) | **poortorichday32**: Pretty Pony ×6, Binturong ×8, Axolotl, Candy Cane Snail ×2, Papa Moose (R) |
-| 11:00 | **RBstela**: Dark Choccybunny, Diamond Dragon, Diamond Griffin, Diamond Mahi Mahi, Dragonfly, Fire Stallion, Golden Griffin, Golden Unicorn ×2, Three Blind Mice ×3 | **jejejrfdrdv**: Ride-A-Pet Potion |
-| 11:00 | **xStrawberrieys**: Chocolate Dutch Guinea Pig (NR), Clockwork Mouse (M) | **katya_dura781**: Pupcake (M) |
-| 11:00 | **Yakkuji**: Frost Fury (FR) | **DashaUWU321466**: Rose Dragon (FR) |
-| 11:00 | **o277o**: Ice Cream Cone Hat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×9, Sandwich Hat ×2 | **Gu_chek**: Unicorn Horn |
-| 11:00 | **Lingling111206**: Sugar Glider (NFR), Glormy Leo (MFR), 2022 Birthday Party Hat, Tiny Wings | **PRODAZA_STARPETS**: Red Dutch Guinea Pig (MFR), Brown Bear (MFR), Halloween White Ghost Dragon (MFR), Spring Bunny Hood |
-| 10:55 | **itz_smurf1k**: Flamingo (R), Lion (FR), Pig, Pig (FR) | **romoko_00**: Strawberry Shortcake Bat Dragon (FR) |
-| 10:55 | **KiriK_87**: Frost Unicorn (FR), Polar Bear | **0mimiberry**: Unicorn Horn |
-| 10:55 | **PetstockACC**: Ice Cream Heels | **clementinepuffs**: Ride-A-Pet Potion |
-| 10:55 | **Heartedfll**: Candicorn | **ll2Sc**: Pig (R), Jester Dragon (FR), Silly Duck (F) |
+| 11:11 | **Sirswagalishsus**: Ride-A-Pet Potion ×5, Strawberry Hatchlings (FR) | **vika777120**: Kangaroo (FR) |
+| 11:11 | **Vitamirka**: Kiwi Kiwi ×6, Dango Penguins ×3 | **hkjdgkvjvjcgs**: Ride-A-Pet Potion ×6 |
+| 11:11 | **lavrikkiti**: Honey Badger, Fly-A-Pet Potion, Ride-A-Pet Potion | **ananas10040**: Winged Tiger |
+| 11:11 | **Baki_bns8**: Crystal Egg ×18 | **XOBVSJAZIONX**: Dango Penguins |
+| 11:11 | **zuhaib1poorsus**: Balloon Unicorn (NFR), 2022 Birthday Party Horn | **myipdk**: Shadow Dragon (FR) |
+| 11:06 | **Frank82048**: Retired Egg ×5 | **staranglehope3**: Snow Cat ×10 |
+| 11:06 | **Blak_popa**: Strawberry Shortcake Bat Dragon (FR), Gingerbread Mansion | **Mcdonaldsofaustralia**: Dalmatian |
+| 11:06 | **itemhouse1**: Kangaroo (FR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **freshmanXD120**: Cabbit (FR) |
+| 11:06 | **Sofiyacat07**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×3 | **HITME_HITME**: Arctic Fox (R) |
+| 11:06 | **galaxie_sister6**: Pupcicle, Bee (R), Lunar White Tiger (NR) | **karas_mihail**: Ezo Flying Squirrel ×16 |
+| 11:06 | **Duskberrr**: Ezo Flying Squirrel ×16 | **karas_mihail**: Ride-A-Pet Potion |
+| 11:06 | **iluch6q**: Little Lamb ×5, Swan Stroller | **Codek1tten**: Little Lamb (N) |
+| 11:06 | **iluch6q**: Fairytale Egg ×9, Endangered Egg ×9 | **michalovescatz**: Count Slothula |
+| 11:06 | **TTTwinst**: Arctic Dusk Dragon (R) | **safeinthebuble**: Polar Bear |
+| 11:06 | **cow_lover123gaming**: Dragonfruit Fox ×17, Pupcicle | **ItsSunMan**: Strawberry Hatchlings ×2 |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
