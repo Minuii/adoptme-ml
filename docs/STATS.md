@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 06:16 UTC by the scrape workflow._
+_Updated 2026-12-09 06:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 06:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 63,615 | 2026-12-09T06:15 |
-| elve | 29 | 111,111 | 2026-12-09T06:16 |
+| amvgg | 29 | 63,929 | 2026-12-09T06:25 |
+| elve | 29 | 111,916 | 2026-12-09T06:25 |
 
-## AMVGG completed trades: 134,981 total
+## AMVGG completed trades: 134,994 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 940 |
+| 2026-12-09 | 953 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 06:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:25 | **P50**: Dango Penguins, Crystal Egg ×3 | **felipe189554**: Singularity Beetle (NFR) |
+| 06:25 | **puchainela77**: Owl (NFR) | **tokiplayz_omila**: Orchid Butterfly (FR) ×2, Goat (NR), Lion Cub (MFR), Many Mackerel (N), Pig (N), Crocodile (NFR), Werewolf (NFR), Jester Dragon (NR), Silverback Gorilla (NFR) |
+| 06:25 | **zpro_jumpeur**: Ezo Flying Squirrel (N) ×18 | **Rainbowunicornlee**: Pig (FR) |
+| 06:25 | **Duality_RBLX**: Dango Penguins, Ride-A-Pet Potion | **Calabaza070720**: Dango Penguins |
+| 06:25 | **theking_56yt**: Cryptid (FR) ×2, Vampire Dragon (FR), Kangaroo (NFR) | **Iammnessz**: Frost Dragon (FR) |
+| 06:25 | **LeonaLeonci23**: Ruddy Duck (MR) | **Fatimafayegaming**: Ride-A-Pet Potion |
+| 06:25 | **Ynxds**: Pet Handler Pro Certificate ×13, Fly-A-Pet Potion ×4 | **carolzinhac2009**: Alpaca (R) |
+| 06:25 | **bigstar19902**: Ezo Flying Squirrel ×18 | **Cruxiczs**: Ride-A-Pet Potion |
+| 06:25 | **chawivy**: Retired Egg ×2 | **zoeylyn1**: Ancient Dragon |
+| 06:25 | **sissycat_237**: Haetae (FR), Evil Unicorn (FR), Candyfloss Chick (NFR) | **Holder6826282**: Tombstone Ghostify, Kangaroo (NFR), Cow (FR), Evil Unicorn (NFR) |
+| 06:25 | **Youbrokemesilently**: Three Blind Mice ×4 | **fenekitfixismymain**: Classic Trade Stand |
+| 06:25 | **XxDraco_GamerboyxX21**: Irish Setter (M), Cherub Chipmunk (M), Gummy Guana (M) | **yuujchaan**: Fly-A-Pet Potion |
+| 06:25 | **tw116nks**: Chocolate Chip Bat Dragon (FR), Crow (NFR), Goose, Cow (FR), Sakura Spirit (NFR), Moon Rabbit (MR), Munchkin Cat (R), Capricorn (FR), S'mores Raccoon, Ride-A-Pet Potion ×2 | **nadiaaa1234565**: Owl (NFR) |
 | 06:15 | **brianna689796**: Zombie Wolf (FR) | **blight_shine00**: Bunny (MFR) |
 | 06:15 | **shadowlol12783**: Werewolf (FR), Strawberry Hatchlings | **yagami_light171**: Turtle (FR) |
-| 06:15 | **shadowlol12783**: Strawberry Hatchlings, Werewolf (FR) | **TMDung20**: Turtle (FR) |
-| 06:15 | **youwannagomeblad**: Goldhorn (MFR) | **Fluffbxiii25**: Shiver Wolf (MFR), Fly-A-Pet Potion ×5 |
-| 06:15 | **arseniy_334412**: Cryptid (R) | **Janzirra**: Candyfloss Chick (R), Fallow Deer (MFR) |
-| 06:15 | **katie_cutepoortorich**: Chocolate Chip Bat Dragon (FR) | **pawispiwis**: Arctic Reindeer (FR) |
-| 06:15 | **NicholasYuJingyi609**: Ezo Flying Squirrel ×16 | **ballerin0cappuccin02**: Ride-A-Pet Potion |
-| 06:15 | **BonieeUwUJxHv**: 2022 Birthday Cake, Emperor Gorilla (R) | **polina838e**: Angel Wings |
-| 06:15 | **manzanin049**: Ride-A-Pet Potion | **alixx_vas**: Purrowl ×18 |
-| 06:15 | **CAXAPOKmrgx**: Unicorn Leash | **Fernanditaaa_mtz**: Zeopod, Oakee (N), Clubtail Dragonfly ×2, 2026 Birthday Butterfly (N) ×3, Forest Sprite ×4, Oakee |
-| 06:15 | **hugsformy_sisfinjaa**: Strawberry Hatchlings, Strawberry Hatchlings (R), Slime (N), Ballet Swan, Ezo Flying Squirrel (M), Moose Calf | **ReganCzo**: Snow Monkey (MFR) |
-| 06:15 | **ReganCzo**: Dango Penguins | **Xxfortnite401kxX**: Catte ×2 |
-| 06:15 | **chokoladka_999999**: Matcha Cat, Ginger Cat (NR) | **daran_waren**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
-| 06:15 | **NotSweatyOnion**: Santa Hat | **Mightymasterlad385**: Ride-A-Pet Potion ×5 |
-| 06:15 | **ThatgirlAyano**: Arctic Reindeer (FR), Rain Cloud Hat | **0021xv**: Cow (R), Siamese Cat (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
