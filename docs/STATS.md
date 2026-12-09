@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 10:31 UTC by the scrape workflow._
+_Updated 2026-12-09 10:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 10:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 71,398 | 2026-12-09T10:30 |
-| elve | 29 | 124,513 | 2026-12-09T10:30 |
+| amvgg | 29 | 71,722 | 2026-12-09T10:40 |
+| elve | 29 | 125,377 | 2026-12-09T10:40 |
 
-## AMVGG completed trades: 135,524 total
+## AMVGG completed trades: 135,532 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 1,483 |
+| 2026-12-09 | 1,491 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,6 +39,14 @@ _Updated 2026-12-09 10:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:40 | **hava260**: Fly-A-Pet Potion | **RipQT_LY1**: Cerberus (R) |
+| 10:35 | **kingthequeen25**: Mini Pig (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **larisa2363**: Turtle (NFR) |
+| 10:35 | **XxllBurg4liNLx**: Cryptid (FR), Goose (FR), Strawberry Hatchlings | **ilusixnary**: Hedgehog (FR), Dalmatian (FR), Fairy Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 10:35 | **PolinaCatLoveRoblox**: Cryptid (FR) | **getsdar**: Cow (FR) ×2, Turtle (FR), Kangaroo (FR) |
+| 10:35 | **ccultrist**: Ezo Flying Squirrel (M) | **XLIVER_P00L**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 10:35 | **Anna_roblox2340**: Caramelgeist (N), Thunderfisher ×3 | **jsvngou**: Chihuahua |
+| 10:35 | **sjjshsh533**: Copycat, Hare, Mule ×2, Ice Cream Heels, Alien Eyes Hat | **logiyafa**: Strawberry Hatchlings |
+| 10:35 | **Frdvhev**: Strawberry Hatchlings ×2, Caterpillar, Ride-A-Pet Potion | **jarenyW**: Cow (FR) |
 | 10:30 | **tarrace_house**: Ride-A-Pet Potion | **RipQT_LY1**: Dango Penguins |
 | 10:30 | **h4_cd**: Ride-A-Pet Potion | **hiaskoon**: Lunar Tiger (M) |
 | 10:30 | **gyov_2008**: Ezo Flying Squirrel ×18 | **Tena_IsPeakfr**: Ride-A-Pet Potion |
@@ -46,14 +54,6 @@ _Updated 2026-12-09 10:31 UTC by the scrape workflow._
 | 10:30 | **allulnya**: Lobster (N), Thunderfisher (N) | **ca11me_appletree**: Ride-A-Pet Potion |
 | 10:30 | **EJ_vbz**: Fly-A-Pet Potion | **Lda280**: Clover Cow (N), Winter Doe (N) |
 | 10:30 | **pepapepa333**: Chocolate Dutch Guinea Pig (M), Turtle (FR), Pink Cat (R) | **CheeseThePug2**: Christmas Pudding Pup (MFR), Gecko Ducky (M), Glyptodon Ducky (M), Bolt (N), Blue Cat (N), Sheepdog Ducky (N), Jiggly Jerboa (N) ×2, Stygian Owl (N), Bison (N), Cherub Chipmunk (N), White Choccybunny (N), Rubber Ducky (M), Tegu (M), Mochi Meow (N) |
-| 10:30 | **Baki_bns8**: Crystal Egg ×17 | **Josirene31**: Chicken |
-| 10:30 | **RBstela**: Rock (NFR), Ratatoskr (NR) | **Vxarisottle**: Fly-A-Pet Potion |
-| 10:30 | **dhusjsbshdhsj**: Bready Necklace, Winged Horse (FR) | **euprism**: Fly-A-Pet Potion |
-| 10:30 | **Saha4kak**: Chihuahua (N), Chihuahua ×4 | **RiceyNicey7223**: Spring Bunny Feet |
-| 10:30 | **Termovalorizzatore45**: Strawberry Shortcake Bat Dragon (FR), Turtle (FR), Turtle (R), Kangaroo (FR) | **lumyi0**: Strawberry Shortcake Bat Dragon (NFR) |
-| 10:30 | **msavvv9**: Cow (FR), Arctic Fox (MFR), Velocirooster (MFR) | **quVare_PDF**: Balloon Unicorn (FR) |
-| 10:30 | **h4_cd**: Ride-A-Pet Potion | **Gambiad**: Black-Footed Ferret (M) |
-| 10:30 | **Rosy_Moon82Alt**: Strawberry Hatchlings, Fly-A-Pet Potion | **azxpredxtorn**: Strawberry Hatchlings (R), Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
