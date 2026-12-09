@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 19:11 UTC by the scrape workflow._
+_Updated 2026-12-09 19:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 19:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 88,994 | 2026-12-09T19:11 |
-| elve | 29 | 157,711 | 2026-12-09T19:10 |
+| amvgg | 29 | 89,164 | 2026-12-09T19:15 |
+| elve | 29 | 157,790 | 2026-12-09T19:16 |
 
-## AMVGG completed trades: 137,268 total
+## AMVGG completed trades: 137,276 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 3,227 |
+| 2026-12-09 | 3,235 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,6 +39,14 @@ _Updated 2026-12-09 19:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 19:15 | **Syzmnshxcm**: Arctic Fox | **faikubjotch**: Haetyphoon, Copycat, Pain au Chat |
+| 19:15 | **jesus_yt299**: Ride-A-Pet Potion | **JEROMENPI_1**: Dango Penguins |
+| 19:15 | **JEROMENPI_1**: Dango Penguins ×15 | **kittyxtedd**: Glormy Leo (NFR) |
+| 19:15 | **pollosmvg3**: Strawberry Hatchlings, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **Hellothere_ImAK**: Albino Monkey (FR) |
+| 19:15 | **direyeva2013**: Chocolate Chip Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR) ×2 | **solitudeandsilence**: Goose (R), Peppermint Penguin (FR), Cow (NFR), Fairy Bat Dragon (R), Shark Puppy (N), Unicorn Horn, Sakura Spirit (FR) |
+| 19:15 | **Masha14_2011**: Strawberry Hatchlings | **unicorn59559**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 |
+| 19:15 | **Diegox_Prime2245**: Fairy Bat Dragon (FR), Fly-A-Pet Potion | **qkrbed**: Albino Monkey (FR), Strawberry Hatchlings (FR) |
+| 19:15 | **ryoalaz**: Chimera, Purrowl, Kangaroo Stroller | **lxnxlyXfrxvxr**: Ride-A-Pet Potion |
 | 19:11 | **Dddfhjnk**: Strawberry Shortcake Bat Dragon (NFR) ×2, Munchkin Cat (R), Clockwork Mouse (M), Copycat | **Regalis2010**: Frost Dragon (FR) |
 | 19:11 | **AugustTrading2025**: Chihuahua (N) | **lirancraft**: Ride-A-Pet Potion, Crystal Egg |
 | 19:11 | **princesx_0716**: French Bulldog | **lucyrexhd1**: Ride-A-Pet Potion ×2 |
@@ -46,14 +54,6 @@ _Updated 2026-12-09 19:11 UTC by the scrape workflow._
 | 19:11 | **SpinsStars_8**: Ride-A-Pet Potion, Butter Knife | **ni1zuua**: Rain Boots |
 | 19:11 | **Mama_mama978**: Mule, Ribbon Seal (NFR), Ms. Muffet (F) | **Mashka02015**: Fly-A-Pet Potion |
 | 19:11 | **BlockJvBuilderKvRock**: Chocolate Dutch Guinea Pig (M), Christmas Pudding Pup (MFR), Mechapup (FR), Halloween White Ghost Dragon (NFR) | **plenik233**: Cryptid (FR) |
-| 19:11 | **Car1os_xd**: Strawberry Shortcake Bat Dragon (NFR), Albino Monkey | **cinar8901**: Balloon Unicorn (FR) |
-| 19:11 | **Semisunaki**: Elephant (MFR), Turtle (FR), Crocodile (R), Brown Springer Spaniel (MFR) | **Henni153**: Owl (FR), Pet Handler Pro Certificate |
-| 19:11 | **cherrymoon4441**: Turtle (MFR), Aurora Fox (MFR) | **pepapepa333**: Evil Unicorn (FR), Kangaroo (FR), Jester Dragon (NFR), Albino Monkey (FR), Shark Puppy (R), Munchkin Cat (FR), Brown Springer Spaniel, Fly-A-Pet Potion ×3 |
-| 19:11 | **sadafkjs**: Siamese Cat, Unicorn Horn | **Gvhggvtyfgfcg**: Alpaca (R) |
-| 19:11 | **Void88881**: Moose Calf (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×5 | **TrikruRiseismymain**: Flamingo (NFR) |
-| 19:11 | **luis_juega5**: Turtle (FR) | **dora_DYI**: Mermicorn (FR) |
-| 19:11 | **Shebby7771**: Chocolate Dutch Guinea Pig, Paint Sealer ×4 | **ccutixx**: Chocolate Dutch Guinea Pig |
-| 19:11 | **thes1llyg00s3**: Catte (N), Sweetheart Rat (N), Dirty Ducky (M) | **ane4kcau**: Dragonfruit Fox ×4 |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
