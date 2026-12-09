@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 09:11 UTC by the scrape workflow._
+_Updated 2026-12-09 09:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 09:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 68,963 | 2026-12-09T09:11 |
-| elve | 29 | 120,395 | 2026-12-09T09:10 |
+| amvgg | 29 | 69,109 | 2026-12-09T09:15 |
+| elve | 29 | 120,456 | 2026-12-09T09:16 |
 
-## AMVGG completed trades: 135,351 total
+## AMVGG completed trades: 135,352 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 1,310 |
+| 2026-12-09 | 1,311 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,6 +39,7 @@ _Updated 2026-12-09 09:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:15 | **MrUGCfashion**: Kangaroo (NFR), Strawberry Hatchlings, Ride-A-Pet Potion | **Snoopy142501**: Chocolate Chip Bat Dragon (FR) |
 | 09:11 | **Cheeky_Chops221**: French Bulldog (NFR), Sabertooth (NFR), Snowball Pet (FR), Pig (F), Sheeeeep (R), Cake Friend (N), Rhino, Rubber Ducky (M) | **pepidtu**: Turtle (FR) |
 | 09:11 | **adoptmetrade_1827**: Strawberry Hatchlings (FR), Ride-A-Pet Potion, Pet Handler Pro Certificate | **twiixw**: Elephant (R) |
 | 09:06 | **sky_lilly08**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×3 | **bubblegumrian**: Nautilus (MR) |
@@ -53,7 +54,6 @@ _Updated 2026-12-09 09:11 UTC by the scrape workflow._
 | 09:06 | **loveminari_6**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
 | 09:06 | **caxarberdok**: Lava Wolf (FR) ×2, Fly-A-Pet Potion ×16 | **notiamjhom**: Cow (FR) |
 | 09:06 | **muniradypa**: Rhino ×6 | **deadrailsking310**: Ride-A-Pet Potion ×6 |
-| 09:06 | **Reizauer**: Alpaca (R), Royal Mistletroll (R) | **deadpo0l293**: Chocolate Chip Bat Dragon (R) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
