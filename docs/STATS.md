@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 10:46 UTC by the scrape workflow._
+_Updated 2026-12-09 10:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 10:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 71,846 | 2026-12-09T10:45 |
-| elve | 29 | 125,464 | 2026-12-09T10:46 |
+| amvgg | 29 | 72,144 | 2026-12-09T10:55 |
+| elve | 29 | 126,346 | 2026-12-09T10:55 |
 
-## AMVGG completed trades: 135,542 total
+## AMVGG completed trades: 135,553 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 1,501 |
+| 2026-12-09 | 1,512 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 10:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:55 | **itz_smurf1k**: Flamingo (R), Lion (FR), Pig, Pig (FR) | **romoko_00**: Strawberry Shortcake Bat Dragon (FR) |
+| 10:55 | **KiriK_87**: Frost Unicorn (FR), Polar Bear | **0mimiberry**: Unicorn Horn |
+| 10:55 | **PetstockACC**: Ice Cream Heels | **clementinepuffs**: Ride-A-Pet Potion |
+| 10:55 | **Heartedfll**: Candicorn | **ll2Sc**: Pig (R), Jester Dragon (FR), Silly Duck (F) |
+| 10:55 | **caxarberdok**: Ride-A-Pet Potion, Shiba Inu (N), Ancient Dragon | **Reveknalt1**: Tropical Surge Mega Neon Paint, Velvet Fuchsia Mega Neon Paint |
+| 10:55 | **flears_brai**: Strawberry Tortle ×3 | **pirupirupiil**: Mini Pig (FR) |
+| 10:55 | **KinaToons**: Ride-A-Pet Potion ×11, Fly-A-Pet Potion ×2 | **ItzCyOfficial**: Rain Cloud Hat |
+| 10:55 | **pirupirupiil**: Fly-A-Pet Potion, Ice Cream Hermit Crab | **KEKS1TOP**: Celebrity Mansion |
+| 10:55 | **puuuurrrraaawww**: Ride-A-Pet Potion, Pet Handler Pro Certificate | **pirupirupiil**: Biodome Home |
+| 10:55 | **sofia_sofiko**: Tarsier | **Like_ImGonnaLoseYou**: Flaming Zebra |
+| 10:55 | **UwU366107**: Cerberus (R) | **Xxxxashhhh**: Fly-A-Pet Potion |
 | 10:45 | **Heinora_L**: Mermaid Mansion | **natawwix**: Ride-A-Pet Potion ×3 |
 | 10:45 | **Ira_20086**: Ride-A-Pet Potion | **ToxicwrIdx**: Crystal Egg ×18 |
 | 10:45 | **ReDdFruiTt**: Werewolf, Copycat (R) | **lilladybug430**: Copycat (NFR) |
 | 10:45 | **MrSnou**: Pudding Cat, Eggnog Dog, Chihuahua, Pain au Chat | **Mariyansofi**: Ride-A-Pet Potion |
-| 10:45 | **Athvik_T**: Crow (FR), Evil Unicorn (FR), Kangaroo (FR), Fly-A-Pet Potion | **PuhonaBeri**: Frost Dragon (FR) |
-| 10:45 | **bataracoc**: Bunny Swirl (N), Kiwi Kiwi, Picnic Basket | **sonik_xlp**: Pain au Chat ×16 |
-| 10:45 | **sugaraxoltlover**: Cow (FR) | **TheLightKick**: Elephant (R), Criosphinx (MFR), Mirai Moth (M), Ride-A-Pet Potion |
-| 10:45 | **WHOISY4NAA**: Arctic Fox (NFR) | **MR_HAIS556**: Fly-A-Pet Potion ×11 |
-| 10:45 | **WHOISY4NAA**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **Reyokabae**: Matcha Cat (FR) |
-| 10:45 | **Athvik_T**: Parrot (FR), Cow (NFR), Cow (FR), Fly-A-Pet Potion | **1116LO**: Frost Dragon (FR) |
-| 10:40 | **hava260**: Fly-A-Pet Potion | **RipQT_LY1**: Cerberus (R) |
-| 10:35 | **kingthequeen25**: Mini Pig (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **larisa2363**: Turtle (NFR) |
-| 10:35 | **XxllBurg4liNLx**: Cryptid (FR), Goose (FR), Strawberry Hatchlings | **ilusixnary**: Hedgehog (FR), Dalmatian (FR), Fairy Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
-| 10:35 | **PolinaCatLoveRoblox**: Cryptid (FR) | **getsdar**: Cow (FR) ×2, Turtle (FR), Kangaroo (FR) |
-| 10:35 | **ccultrist**: Ezo Flying Squirrel (M) | **XLIVER_P00L**: Fly-A-Pet Potion, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
