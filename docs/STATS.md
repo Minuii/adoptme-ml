@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 13:31 UTC by the scrape workflow._
+_Updated 2026-12-09 13:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 13:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 76,977 | 2026-12-09T13:30 |
-| elve | 29 | 135,495 | 2026-12-09T13:30 |
+| amvgg | 29 | 77,288 | 2026-12-09T13:40 |
+| elve | 29 | 136,430 | 2026-12-09T13:40 |
 
-## AMVGG completed trades: 136,000 total
+## AMVGG completed trades: 136,018 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 1,959 |
+| 2026-12-09 | 1,977 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 13:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:30 | **Tatoinelamignone**: Strawberry Hatchlings | **NastyaNerol**: Ride-A-Pet Potion ×11 |
-| 13:30 | **mario1209z1**: Puffer Fish (MFR), Siamese Cat (R) | **Nastikstanos_2018**: Mini Pig (R) |
-| 13:30 | **Kuro_895**: Grim Dragon (NFR), Grim Dragon (N), Ride-A-Pet Potion | **Oakley1844**: Hot Doggo (NFR) |
-| 13:30 | **bruh_677714**: Fairy Bat Dragon (FR), Owlbear (NFR) | **sleepy_s0ren**: Chocolate Chip Bat Dragon (FR) |
-| 13:30 | **sans8515**: Chocolate Dutch Guinea Pig (N) | **xXgweeii**: Frost Fury (FR) |
-| 13:30 | **Lynaticos930**: Cryptid (FR), Crocodile (R) | **BrookePopzs**: Strawberry Shortcake Bat Dragon (NFR) |
-| 13:30 | **SASHA_L0LU**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **Youalreadyknowme803**: Frost Fury (FR) |
-| 13:30 | **RBstela**: Fly-A-Pet Potion ×18 | **adoptmegolden93**: Cow (FR) |
-| 13:30 | **Ivyswrld1**: Hare (MFR), Dragonfruit Fox (MFR), Ice Cream Hermit Crab (MR), Majestic Pony (MFR), Puffer Fish (MR), Ram (MFR), Binturong (MFR), Orange Butterfly (MFR), Yeti (MR), Snowball Pet (MR), German Shepherd (MFR), Kangaroo (FR) | **tessadegroot2009**: Goose (MFR) |
-| 13:30 | **YTKA_StrayKids**: Endangered Egg ×2 | **michalovescatz**: Corgi |
-| 13:30 | **LORDOFKITTENS1**: Ride-A-Pet Potion | **ToxicwrIdx**: Crystal Egg ×18 |
-| 13:30 | **AlphaTaToxicv1047**: Border Collie | **Shynisocool**: Strawberry Hatchlings (FR) |
-| 13:30 | **floricica_0502**: Crow (FR) | **sleepy_s0ren**: Chocolate Dutch Guinea Pig (MFR), Mule (MFR), Ice Cream Hermit Crab (MFR), Brown Springer Spaniel (MFR), Turkey (MFR) |
-| 13:30 | **Sashley_fox168**: Owl (NFR), Parrot (FR), Dalmatian (FR), Tiny Wings, Fly-A-Pet Potion ×9 | **overboiled_jolmust**: Frost Dragon (NFR), Frost Dragon (FR) |
-| 13:30 | **NotSweatyOnion**: Ride-A-Pet Potion ×4, Ezo Flying Squirrel ×7 | **mhelx05**: Spring Bunny Hood |
+| 13:40 | **Duskberrr**: Crystal Egg ×18 | **123_emily321**: Ride-A-Pet Potion |
+| 13:40 | **NotSweatyOnion**: Ride-A-Pet Potion ×4 | **Wsoaaa2006**: Christmas Pudding Pup (R) |
+| 13:40 | **xiparo**: Dango Penguins ×9 | **bunnyblinkP**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
+| 13:35 | **hellin_flames**: Fennec Fox ×9 | **tomateamelie**: Admin Abuse Egg ×9 |
+| 13:35 | **blackcupkakeuwu**: Evil Unicorn (FR), Puffer Fish (MFR), 2022 Birthday Cake | **Slushyunicorn0**: Giant Panda (FR) |
+| 13:35 | **Ddwkfmr**: Chocolate Dutch Guinea Pig ×3 | **Itz_loxins**: Ride-A-Pet Potion ×3, Drake |
+| 13:35 | **dianadonatlove**: Skelicorn (N), Villain Gibbon, Evil Chickatrice, Fire Foal ×2 | **Fytiona**: Ride-A-Pet Potion |
+| 13:35 | **robloxmldt_teodio**: Werewolf (R), Pet Handler Pro Certificate ×2, Tuxedo Cat | **Prestoni123457**: Strawberry Hatchlings ×2 |
+| 13:35 | **jayden190614**: Strawberry Shortcake Bat Dragon (FR) ×5, Chocolate Chip Bat Dragon (FR), Moose Calf (FR), Jester Dragon | **xMateoX2009XproX**: Cabbit (MFR) |
+| 13:35 | **lin_ox1**: Firefly (NR) | **NotSweatyOnion**: Ride-A-Pet Potion ×4 |
+| 13:35 | **s1ltn0w**: Haetae (FR), Happy Clam | **NoobToNorthernLands**: Strawberry Penguin (MFR) |
+| 13:35 | **l_i8ra7**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Atom_some**: Naga Dragon (FR), Golden Rat (FR) |
+| 13:35 | **ploB_666**: Fly-A-Pet Potion | **alinnkes**: Merry Mistletroll (N) |
+| 13:35 | **icedmatchayummy**: Ride-A-Pet Potion, Kiwi Kiwi | **faebnny**: Dragon Breath Animated Sticker |
+| 13:35 | **getsdar**: Fairy Bat Dragon (FR), Frost Fury (FR), Pet Handler Pro Certificate ×2 | **nikita_dobryachok**: Candicorn (FR), Elephant (FR) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
