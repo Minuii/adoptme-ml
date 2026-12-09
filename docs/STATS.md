@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 16:31 UTC by the scrape workflow._
+_Updated 2026-12-09 16:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 16:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 83,189 | 2026-12-09T16:30 |
-| elve | 29 | 146,982 | 2026-12-09T16:30 |
+| amvgg | 29 | 83,561 | 2026-12-09T16:40 |
+| elve | 29 | 147,935 | 2026-12-09T16:40 |
 
-## AMVGG completed trades: 136,652 total
+## AMVGG completed trades: 136,697 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 2,611 |
+| 2026-12-09 | 2,656 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 16:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:25 | **Vitamirka**: Pet Handler Pro Certificate | **Yj_504**: Ride-A-Pet Potion ×2 |
-| 16:25 | **TMDung20**: Cow (FR) | **NKawaii95**: Strawberry Hatchlings ×4 |
-| 16:25 | **NaJaemin120**: Albino Bat (MFR) | **2illiberal**: Moonbeam Peacock (R) |
-| 16:25 | **viktoriapotrivay**: Ride-A-Pet Potion | **ccutixx**: Three Blind Mice, Choco Penguin ×2, Purrowl (N) ×2 |
-| 16:25 | **Pye_on**: Pig (R) | **dhh1u38**: Arctic Fox (FR) |
-| 16:25 | **joee123514**: Rose Dragon (MFR) | **JxsYBe**: Jester Dragon (MFR) |
-| 16:25 | **antonella_3137**: Sea Angel (N), Aztec Egg ×2 | **MetaWin_cel**: Ride-A-Pet Potion |
-| 16:25 | **Mr_iziponik**: Koi Carp ×2 | **cypirr**: Retired Egg ×18 |
-| 16:25 | **Vilka08353**: Candyfloss Chick (FR) | **neshlio**: Border Collie, Groundhog (FR), Fly-A-Pet Potion |
-| 16:25 | **ruivabelaaj**: Haetae (R), Strawberry Tortle (R), Strawberry Hatchlings, Jester Dragon, Copycat, Mermaid Mansion, Banana Hat, Cotton Candy Hat, Hero Mask, Lunar New Year Shoes, Halloween White Skull Hat, Purple Heart Glasses ×2, Halloween Slime Mega Neon Paint, Liger (N), Stray Cat Dragon (N) ×2 | **StinkyNadine**: Balloon Unicorn |
-| 16:25 | **lili270811**: Great Pyrenees (MR) | **Max051812**: Ranger Beaver (MFR) |
-| 16:25 | **gyov_2008**: Ezo Flying Squirrel ×18 | **so_funnylike**: Ride-A-Pet Potion |
-| 16:25 | **cbmelissa**: Shetland Pony Light Brown | **daxalikee2001**: French Fries Stroller |
-| 16:25 | **nikolasitobbe**: Bat Dragon (FR), Albino Monkey (NFR), Siamese Cat (R) | **IsraaxD007**: Diamond Butterfly (MFR), Owl (FR) |
-| 16:25 | **h4_cd**: Pet Handler Pro Certificate | **is_Hector**: Alicorn ×18 |
+| 16:40 | **guebocioconsal**: Strawberry Shortcake Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (FR) ×2, Fairy Bat Dragon (FR) | **Vxtrs_Oyenz**: Frost Dragon (FR) |
+| 16:40 | **YE0N_SUEKYUNG**: Mini Pig (R), Alley Cat (N) | **OMGATERGFF**: Strawberry Shortcake Bat Dragon (FR) |
+| 16:40 | **snowdrift18**: Ride-A-Pet Potion ×3 | **kaizennnstorrr**: Platypus (R) |
+| 16:40 | **ROBLOXtamilan123**: T-Rex (NFR), Arctic Fox (R) | **mllmlmlmlmllmlm**: Lion (FR) |
+| 16:40 | **Nika375643**: Strawberry Shortcake Bat Dragon (FR), Arctic Fox (R), Ride-A-Pet Potion ×7, Pet Handler Pro Certificate, Gemstone Egg | **beluga123_Y**: Mini Pig (FR), Chocolate Dutch Guinea Pig (MFR) |
+| 16:40 | **xXRobo_PanDaSXx**: Chihuahua ×7 | **Snow_kill200214**: Fly-A-Pet Potion |
+| 16:40 | **ll_llllpn**: Red Dutch Guinea Pig (R), Swan (R) | **1042456linfo**: Chihuahua (M) |
+| 16:40 | **jjujuingo**: Haetyphoon (FR), Bat (M), Urchin (NR) | **jesus_yt299**: Phantom Dragon (FR) |
+| 16:40 | **El_t1ntero**: Pig (NR), Strawberry Hatchlings (R), Ride-A-Pet Potion | **alex522213**: Peppermint Penguin (FR) |
+| 16:40 | **V3ndetta_3**: Alpaca (MFR), Candicorn (MFR) | **La_danonee**: Balloon Unicorn (NFR) |
+| 16:40 | **Gabrielazeq21777**: Prismatic Butterfly (MR), Fly-A-Pet Potion, Strawberry Hat | **sweetenmysoul**: Dango Penguins (MFR) |
+| 16:40 | **KHITTY_BOSS**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Turtle (NFR) | **gTheGamerProYTg**: Crow (FR) |
+| 16:40 | **cutemoonya**: Pet Handler Pro Certificate ×18 | **Vickykun123lo**: Cow (FR) |
+| 16:40 | **Nikolai200400**: Strawberry Shortcake Bat Dragon (FR), Leopard Cat, Chihuahua, Ezo Flying Squirrel, Teddy Bear Friend | **RyukkHolder**: Dalmatian (FR) |
+| 16:40 | **isle_123123**: Arctic Fox, Strawberry Hatchlings, Great Pyrenees (MFR), Flamingo (FR), Silverback Gorilla, Pet Handler Pro Certificate | **oatsit**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
