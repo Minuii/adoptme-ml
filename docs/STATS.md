@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 13:16 UTC by the scrape workflow._
+_Updated 2026-12-09 13:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 13:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 76,487 | 2026-12-09T13:15 |
-| elve | 29 | 134,602 | 2026-12-09T13:16 |
+| amvgg | 29 | 76,817 | 2026-12-09T13:25 |
+| elve | 29 | 135,475 | 2026-12-09T13:25 |
 
-## AMVGG completed trades: 135,946 total
+## AMVGG completed trades: 135,976 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 1,905 |
+| 2026-12-09 | 1,935 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 13:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:15 | **vqlime**: Spring Bunny Hood, Chameleon, Gemstone Egg ×2 | **sursyrzytxurzutzutz**: Jester Dragon (FR) |
-| 13:15 | **xXLeo6434Xx**: Dalmatian (NFR), Werewolf (FR) | **bcbytoy**: Balloon Unicorn (FR) |
-| 13:15 | **Jaeebirddd**: Strawberry Tortle (MFR), Field Mouse (MFR), Sushi Penguin (MFR), S'mores Raccoon (MFR), Unicorn Horn | **NathanPlayz83**: Peppermint Penguin (MFR) |
-| 13:15 | **Youdi_off**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **si_altconsida67**: Kangaroo (FR) ×2 |
-| 13:15 | **Youdi_off**: Cow (R) | **Katosik_708962**: Fly-A-Pet Potion ×18 |
-| 13:15 | **v6mpireeee**: Candyfloss Chick (FR) | **flower_1851**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×6 |
-| 13:15 | **Cocojoueuseroblox**: 2022 Birthday Party Hat | **canlievv**: Binturong (MR), Tiny Wings |
-| 13:15 | **add1wxDDD**: Strawberry Hatchlings ×5, Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×2 | **folkhappy1ove**: Strawberry Shortcake Bat Dragon (FR) ×2 |
-| 13:15 | **krovavaya_lyna**: Strawberry Shortcake Bat Dragon (FR) | **meowkiisss**: Dalmatian (FR) |
-| 13:15 | **folkhappy1ove**: Munchkin Cat | **pree1_yesh1**: Ride-A-Pet Potion ×10 |
-| 13:15 | **gamingwithabby8787**: Pink Heart Glasses, Southeast Asia Egg | **PandaL0St0rmyV**: Pancake Stack |
-| 13:11 | **jenyshkk**: Peach Owl (R) | **alyssaistuffyy**: Ride-A-Pet Potion |
-| 13:11 | **pepapepa333**: Golden Chow-Chow (MFR), Ram (MFR) | **lolcryabtit6767**: Candyfloss Chick (R), Flaming Fox (MFR), Fly-A-Pet Potion, Chocolate Dutch Guinea Pig |
-| 13:11 | **LieuweGeerte07**: Dragonfruit Fox ×9 | **Bellaistherockstar_9**: Strawberry Hatchlings |
-| 13:11 | **GAV_6066**: Golden Chow-Chow (N) | **Chxrry1YT**: Leopard Shark (N), Back Taco, Chick Hat, Giant Black Scarab |
+| 13:25 | **Megansuperwales**: Admin Vision Glasses | **adoptmetrade_1827**: Pet Handler Pro Certificate |
+| 13:25 | **HELENA_GUEMER12494**: Picnic Basket | **PastelKittengamingg**: Human Feet Shoes |
+| 13:25 | **PixiePawsTrade**: Dango Penguins ×8, Dragonfruit Fox | **Adoretinyx**: Strawberry Hatchlings |
+| 13:25 | **flears_brai**: Dragonfruit Fox (M) | **JH0YCE**: Vampire Dragon (NFR) |
+| 13:25 | **iiplxzmx_alt**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Propeller Hat, Spring Bunny Nose | **lu_chan02**: Tortoiseshell Guinea Pig |
+| 13:25 | **vlados_krash**: Pig (R), Cupid Dragon (R) | **travkaarr**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion |
+| 13:25 | **lalalala00388**: Arctic Fox (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **chrxmaxc**: Strawberry Hatchlings |
+| 13:25 | **Wolfie_GAcha00**: Solaris | **Ca0Bae**: Bunny Swirl |
+| 13:25 | **Mimi_soriialt**: Candicorn (FR), Peppermint Penguin (FR) | **LaLas_2009**: Chocolate Chip Bat Dragon (FR) |
+| 13:20 | **bigstar19902**: Ezo Flying Squirrel ×18 | **santi57974**: Ride-A-Pet Potion |
+| 13:20 | **943049209d**: Border Collie (R) | **ZzNot_VibezZ**: Crocodile (FR) |
+| 13:20 | **soy_peludito**: Admin Vision Cap | **NotSweatyOnion**: Ride-A-Pet Potion |
+| 13:20 | **Molopa5**: Cozy Mistletroll (M) | **wths1n**: Fly-A-Pet Potion ×2 |
+| 13:20 | **Mimajjhu**: Slime, Clockwork Mouse (M) | **rote_687**: Fly-A-Pet Potion |
+| 13:20 | **Erika124234**: Strawberry Hatchlings (NFR), Toaster Hat | **flears_brai**: Dragonfruit Fox (M) ×2, Ezo Flying Squirrel (M) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
