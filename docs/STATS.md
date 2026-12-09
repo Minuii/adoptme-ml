@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 06:40 UTC by the scrape workflow._
+_Updated 2026-12-09 06:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 06:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 64,411 | 2026-12-09T06:40 |
-| elve | 29 | 112,745 | 2026-12-09T06:40 |
+| amvgg | 29 | 64,590 | 2026-12-09T06:45 |
+| elve | 29 | 112,794 | 2026-12-09T06:45 |
 
-## AMVGG completed trades: 135,010 total
+## AMVGG completed trades: 135,011 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 969 |
+| 2026-12-09 | 970 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,6 +39,7 @@ _Updated 2026-12-09 06:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:45 | **Rubydxmn**: Ride-A-Pet Potion ×2 | **ijvalis**: Fly-A-Pet Potion |
 | 06:40 | **SnowyBear561**: Pet Handler Pro Certificate ×2, 2D Box, Ranger Beaver ×3, Ranger Beaver (N), Gemstone Egg, Clockwork Mouse (M), Admin Abuse Egg ×9 | **GGsara0**: Ranger Beaver (M) |
 | 06:40 | **NotSweatyOnion**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2 | **Art84em**: Fallow Deer |
 | 06:35 | **AlastorDanger**: Ride-A-Pet Potion | **taeoeeleloeke**: Halloween White Skull Hat, Star Sunglasses |
@@ -53,7 +54,6 @@ _Updated 2026-12-09 06:40 UTC by the scrape workflow._
 | 06:30 | **birdbo00**: Shark Puppy (NFR), Strawberry Shortcake Bat Dragon (FR) | **Ksysq3**: Cabbit (NFR) |
 | 06:30 | **GHALA704**: Pig | **Midwak_CECRET**: Bunny Swirl (M) |
 | 06:30 | **PRODAZA_STARPETS**: Evil Unicorn (FR), Royal Corgi (R), Ride-A-Pet Potion | **L_person21**: Red Dutch Guinea Pig (MFR), Kangaroo (NFR) |
-| 06:30 | **polina838e**: Flamingo (R), Duck Floatie | **DwsLol123**: Bush Elephant (R), Fly-A-Pet Potion, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
