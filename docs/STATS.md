@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 08:01 UTC by the scrape workflow._
+_Updated 2026-12-09 08:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 08:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 66,872 | 2026-12-09T08:00 |
-| elve | 29 | 116,587 | 2026-12-09T08:01 |
+| amvgg | 29 | 67,146 | 2026-12-09T08:10 |
+| elve | 29 | 117,344 | 2026-12-09T08:10 |
 
-## AMVGG completed trades: 135,179 total
+## AMVGG completed trades: 135,183 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 1,138 |
+| 2026-12-09 | 1,142 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,6 +39,10 @@ _Updated 2026-12-09 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:10 | **coconut_mylove28**: Ride-A-Pet Potion ×3 | **jejejrfdrdv**: Brown Bear |
+| 08:10 | **deathhrosee**: Kangaroo (NFR), Fly-A-Pet Potion ×2 | **sdean716**: Candyfloss Chick (FR), Candyfloss Chick (R) |
+| 08:10 | **iiStrawberries264**: Crystal Egg ×2 | **YOKOZ303**: Ezo Flying Squirrel |
+| 08:10 | **AncientVampireBoy**: Three Blind Mice (N), Brown-Chested Pheasant (N), 2026 Birthday Butterfly (N), Lunar Ox | **Paifrennnn**: Ride-A-Pet Potion |
 | 08:00 | **thesuperkid0**: Cryptid (FR) | **starlight_girl1041**: Strawberry Shortcake Bat Dragon (FR) ×2 |
 | 08:00 | **lightningbolt112hehe**: Harp Seal ×2 | **piperthecat90**: Cerberus (FR), Pain au Chat (N), Chihuahua |
 | 08:00 | **NotSweatyOnion**: Ride-A-Pet Potion, Robin (N) ×2 | **nevaletugo**: Fly-A-Pet Potion |
@@ -50,10 +54,6 @@ _Updated 2026-12-09 08:01 UTC by the scrape workflow._
 | 08:00 | **talilols**: Dragonfruit Fox, Ginger Cat, Chihuahua | **CharleneLikeDucks**: Dragonfruit Fox |
 | 08:00 | **Ashdorae**: Crystal Egg ×18 | **HelloworldmynameisE**: Ride-A-Pet Potion |
 | 08:00 | **MeiKei0307**: Fly-A-Pet Potion | **LinasPoortoRich**: Jeff's Nametag |
-| 08:00 | **cwutiiestars**: Dragonfruit Fox (N), 2D Kitty, Flash Weasel, Kiwi Kiwi ×3 | **lisha_antat1234**: Strawberry Hatchlings |
-| 07:55 | **robloxminecraft2552**: Cattuccino (M) | **XccarrottX**: Ride-A-Pet Potion ×2 |
-| 07:55 | **Littlebob_31**: Candicorn (R), Super Age-Up Potion | **lalalalavec**: Kangaroo (FR) |
-| 07:55 | **Qwexx0ll**: Frost Dragon (FR) | **EHSTASAMKAS**: Chocolate Drop |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
