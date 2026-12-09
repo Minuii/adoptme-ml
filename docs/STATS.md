@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 01:01 UTC by the scrape workflow._
+_Updated 2026-12-09 01:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 01:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 53,236 | 2026-12-09T01:00 |
-| elve | 29 | 92,948 | 2026-12-09T01:01 |
+| amvgg | 29 | 53,593 | 2026-12-09T01:10 |
+| elve | 29 | 93,817 | 2026-12-09T01:10 |
 
-## AMVGG completed trades: 134,237 total
+## AMVGG completed trades: 134,277 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 196 |
+| 2026-12-09 | 236 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 01:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:00 | **OmegaRider_D4**: Border Collie (MFR) | **Chickfilaloverslay**: Golden Chow-Chow (MFR), Gaelic Fae (MFR), Panda (MFR), Hare (MFR), Unicorn Horn |
-| 01:00 | **psycqrrl**: Momma Moose (M), Ride-A-Pet Potion | **MamaB131622**: Unicorn Backpack, Glormy Backpack |
-| 01:00 | **T0LMU**: Owl (NFR), Hare (M), Haetae, Orchid Butterfly (FR), Unicorn Horn, 2022 Birthday Cupcake Shoes, Rain Cloud Hat, 2022 Birthday Party Horn, Spring Bunny Hood | **hanb3ki**: Bat Dragon (FR) |
-| 00:55 | **HE4RTS_4LIZ**: Gemstone Egg | **Dani_Motanu101**: Alicorn (N) |
-| 00:55 | **yknqtt**: Turtle (FR) | **Rodrifloo21**: Strawberry Hatchlings (FR), Strawberry Hatchlings |
-| 00:55 | **lapulisra**: Rain Cloud Hat | **wx8zqxx**: Glyptodon (MFR), Sloth (MFR) |
-| 00:55 | **savhrtlocket**: Jellyfish (FR) | **ELVEAMVGGTRADER890**: Chipmunk (MFR), Strawberry Clip |
-| 00:55 | **guilhermin89**: Groundhog (R) | **lili270811**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 00:55 | **ImANiceDude_J**: Ezo Flying Squirrel ×3 | **kittyxtedd**: Lynx |
-| 00:55 | **Uosjuah**: Sheeeeep, Bunny Swirl (MR), German Shepherd (MFR) | **develgirl97**: Alpaca (FR) |
-| 00:55 | **Daudzahid2006**: Santa Hat | **pinponkgoku2**: Ladybug (MFR), Tree Kangaroo |
-| 00:55 | **Samqui2010**: Skelicorn (M) | **HighWay_ToN**: Ride-A-Pet Potion ×2, Crystal Egg ×7 |
-| 00:55 | **libertad1103**: Unicorn (MFR), Amami Rabbit (MR) | **mnbg01000**: Turtle (FR) |
-| 00:55 | **swietx**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Cat_gun18**: Spring Bunny Hood |
-| 00:55 | **aqil_patung**: Lava Dragon (NR) | **cherrymoon4441**: Munchkin Cat (FR) |
+| 01:10 | **dfsfsiofjisjigjierji**: Albino Monkey (R) | **Imatellya1**: Dimorphodon (MFR), Ride-A-Pet Potion |
+| 01:10 | **rvosette**: Strawberry Shortcake Bat Dragon (FR), Alley Cat (MFR) | **Cat_party321**: Goose (NFR), Brown Bear, Ride-A-Pet Potion |
+| 01:10 | **phloximus**: Frost Dragon (FR), Golden Lettuce ×2, Ride-A-Pet Potion ×6, Ezo Flying Squirrel (M) | **araawi3u**: Cryptid (NFR), Unicorn Horn |
+| 01:10 | **Moqqiz**: Cryptid (FR), Strawberry Hatchlings (NFR), Strawberry Hatchlings (R), Candicorn (R), Gecko (MR), Pupcake (MR), Unicorn (N) | **sssouleatr**: Strawberry Hatchlings (MFR) |
+| 01:10 | **mandasd34**: Husky, Chocolate Dutch Guinea Pig, Octopus (N), Mythic Egg | **RainBOW_Vam47**: Haetyphoon ×3 |
+| 01:10 | **Ynxds**: Ride-A-Pet Potion | **sveonghyeon**: Ezo Flying Squirrel ×18 |
+| 01:10 | **lilmlp**: Ride-A-Pet Potion | **sveonghyeon**: Ezo Flying Squirrel ×18 |
+| 01:10 | **cherrymoon4441**: Sakura Spirit (MFR), 2022 Birthday Cupcake Shoes | **zeejnaa**: Turtle (MFR) |
+| 01:10 | **Angelbatista_me2**: Cryptid (FR), Ride-A-Pet Potion | **zuixeeo**: Cherry-On-Top, 2022 Birthday Party Hat, Arctic Fox (NR), Kangaroo (FR), Rain Cloud Hat, Dodo (NFR), Lava Dragon (FR) |
+| 01:10 | **kkwrss**: Strawberry Hatchlings | **kozuuren**: Moose Calf (N) |
+| 01:10 | **CamilleandJustina100**: Ice Cream Cone Hat, Swan (NFR), Lava Wolf | **kehlani544**: Rain Cloud Hat |
+| 01:10 | **rora_rroar**: Arctic Fox, Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Unicorn | **op_con0**: Border Collie |
+| 01:10 | **Vale4ka_381**: Choco Penguin (N), Inspector Sherbet Bus, Dolphin Cruiser, Candicorn Sticker, Kelp Captain Sticker | **DANIELJE56**: Ride-A-Pet Potion |
+| 01:10 | **violencesoul**: Pelican (MFR), Mini Pig ×2, Goose (FR) ×3, Goose, Goose (R), Lion Cub (MFR), Winged Tiger (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4, Icey Aura ×2 | **kaibodydump**: Bat Dragon |
+| 01:10 | **ImHelaSlow**: Ride-A-Pet Potion | **sveonghyeon**: Ezo Flying Squirrel ×18 |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
