@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 17:56 UTC by the scrape workflow._
+_Updated 2026-12-09 18:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 17:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 86,282 | 2026-12-09T17:55 |
-| elve | 29 | 152,841 | 2026-12-09T17:55 |
+| amvgg | 29 | 86,463 | 2026-12-09T18:00 |
+| elve | 29 | 152,938 | 2026-12-09T18:01 |
 
-## AMVGG completed trades: 136,986 total
+## AMVGG completed trades: 137,004 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 2,945 |
+| 2026-12-09 | 2,963 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 17:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:55 | **heart2jian**: Copycat (R), Scarebear (NFR), Frost Fury | **VivelexEdits**: Strawberry Hatchlings |
-| 17:55 | **0BVSLUCA**: 2022 Birthday Cake, General Sheepdog (MFR) | **Siren_AriaBlaze**: Cherry-On-Top |
-| 17:55 | **Mnenormalno_0**: Munchkin Cat (FR), Arctic Fox (R), Shark Puppy (R), Ride-A-Pet Potion | **ZockerCelina_20**: Cow (FR) |
-| 17:55 | **jenyshkk**: Kitty Bat (R), Boohoo (N) | **melynagamer3**: Ride-A-Pet Potion |
-| 17:55 | **Yorren_N**: Choco Penguin (N), Ezo Flying Squirrel, Retired Egg, Zebra (N) | **Unicornworth**: Ride-A-Pet Potion |
-| 17:55 | **soulwhisps**: Ginger Cat (M) | **viktoriapotrivay**: Clockwork Mouse ×18 |
-| 17:55 | **leslie89713**: Red Dutch Guinea Pig | **roseygamergurl8**: Jousting Horse |
-| 17:55 | **epvshka**: Candicorn (FR), Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×3 | **Kety222222222**: Fairy Bat Dragon (FR) |
-| 17:51 | **orio7555**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×8 | **amvgg_fortrades**: Turtle (FR) |
-| 17:51 | **MOhamedkmsll**: Turtle (R), Kangaroo (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **itemhouse1**: Turtle (NFR) |
-| 17:51 | **xMateoX2009XproX**: Fairy Bat Dragon (FR), Diamond King Penguin (FR) | **WhinyBuny**: Unicorn (MFR), Arctic Fox (R), Chicken (NR) |
-| 17:51 | **bakudeku_shipwgf**: Cupid Dragon (R) | **Pypsik_dupsik3**: Copycat (R), Diamond Hamster |
-| 17:51 | **CloudAMs**: Crystal Egg ×18 | **Flower_OOC**: Ride-A-Pet Potion |
-| 17:51 | **Lola242532**: Parrot (R), Pig (R) | **ItzLuxic**: Strawberry Shortcake Bat Dragon (FR) ×2, Rainbow Maker |
-| 17:51 | **UndercoverCrocodile**: Unicorn Horn ×2, Cherry-On-Top, Burger Bear (MFR), Pupcake (M), 2022 Birthday Cupcake Shoes | **Thebossoflaughter**: Tortuga de la Isla (MFR) |
+| 18:00 | **CelesteGalax679**: Ride-A-Pet Potion ×2 | **SekarDy**: Candy Hare |
+| 18:00 | **pKyNFgrdngx**: Strawberry Shortcake Bat Dragon (FR) | **vwvvvwvww**: Turtle (NFR) |
+| 18:00 | **ifrit_3**: Ride-A-Pet Potion | **Yume_Skyll**: Snowy Mammoth (M) |
+| 18:00 | **CloudAMs**: Ezo Flying Squirrel ×18 | **MakiraLive**: Ride-A-Pet Potion |
+| 18:00 | **ENNARD_010203**: Cattuccino (M), Winged Horse (R) | **Supermag99**: Ride-A-Pet Potion ×3 |
+| 18:00 | **Diegox_Prime2245**: Kangaroo (FR) | **NKawaii95**: Strawberry Hatchlings ×2 |
+| 18:00 | **crybabydoIl**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Gabriele143love**: Kangaroo (FR) ×2 |
+| 18:00 | **ywooony**: Munchkin Cat (N) | **pepapepa333**: Field Mouse (N), Spring Bunny Hood, Ride-A-Pet Potion |
+| 18:00 | **kApToSHka456700**: Arctic Fox (NFR), Strawberry Hatchlings (R), Pig (R), Ride-A-Pet Potion ×2 | **iloleta_pro23**: Albino Monkey (NFR) |
+| 18:00 | **erickproari**: Mr. Whiskerpips ×2 | **Mnenormalno_0**: Ride-A-Pet Potion |
+| 18:00 | **softestpurrz**: Cattuccino (MR) | **Supermag99**: Ride-A-Pet Potion ×3 |
+| 18:00 | **00099hh1**: Lava Dragon (FR) | **Xxxxashhhh**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 18:00 | **CloudAMs**: Crystal Egg ×18 | **mada_thz**: Ride-A-Pet Potion |
+| 18:00 | **Culimundimulo**: Pig (R), Munchkin Cat (R) | **Milashka_sasha9**: Kangaroo (FR) |
+| 18:00 | **Kathlyne450000**: Husky (MFR), Chocolate Dutch Guinea Pig (M), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **BlockJvBuilderKvRock**: Glormy Leo (MFR) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
