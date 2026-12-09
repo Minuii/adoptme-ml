@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 05:31 UTC by the scrape workflow._
+_Updated 2026-12-09 05:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 05:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 62,199 | 2026-12-09T05:30 |
-| elve | 29 | 108,613 | 2026-12-09T05:30 |
+| amvgg | 29 | 62,528 | 2026-12-09T05:40 |
+| elve | 29 | 109,469 | 2026-12-09T05:40 |
 
-## AMVGG completed trades: 134,889 total
+## AMVGG completed trades: 134,902 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 848 |
+| 2026-12-09 | 861 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 05:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:35 | **aabeeyg**: Cryptid (FR), Cow (FR), Tiny Wings | **No_6767o**: Crow (FR) |
+| 05:35 | **yuinacompteban**: Siamese Cat (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **obv1crocsinn**: Turtle (FR) |
+| 05:35 | **Jumpalmighty396**: Strawberry Hatchlings ×2, Jester Dragon (R) | **t1mskyy**: Angel Wings |
+| 05:35 | **Celeste884**: Dango Penguins (MFR), Jester Dragon (MFR), Tuxedo Cat (MR), Pumpkin Friend (MR), Strawberry Cupcake Shoes | **kdkejwjsjd**: Strawberry Hatchlings (MFR) |
+| 05:35 | **clearlythorn**: Jester Dragon (NR), Goose | **T_01809**: Strawberry Shortcake Bat Dragon (FR) |
+| 05:35 | **cqlxtr**: Giant Panda (FR) | **bxllqve**: Strawberry Hatchlings (NFR), Cabbit (NFR) |
+| 05:35 | **XxPowerDipperxX**: Bat Dragon (FR) | **lunalovebug70**: Balloon Unicorn (FR) ×4, Balloon Unicorn (R) |
+| 05:35 | **CodehuScytheV1530**: Copycat | **cbmelissa**: Ride-A-Pet Potion ×5 |
+| 05:35 | **Mitsuri_Chan0w**: Ash Zebra (M) | **Microvains**: Fly-A-Pet Potion ×3 |
+| 05:35 | **7unziia**: Kitty Biscuit | **mariaanno4**: Pain au Chat ×4 |
+| 05:35 | **astearoids**: Tuxedo Cat (MFR), Fly-A-Pet Potion, Velocirooster | **floperaserving**: Pig (NFR) |
+| 05:35 | **xSxaz00**: Dango Penguins ×18 | **libertad1103**: Turtle (FR) |
+| 05:35 | **ii_aldrin20**: Copycat | **FifuJr282**: Unicorn (NFR) |
 | 05:30 | **rainthatxx**: Candicorn (MFR), Lamb (MFR), Cabbit | **Urf4v_earthling**: Winged Tiger (MFR) |
 | 05:30 | **HOUSEPARTY9809**: Strawberry Hatchlings ×3, Strawberry Hatchlings (R) ×3 | **rainthatxx**: Monkey King (R), Candicorn (NFR), Matcha Cat |
-| 05:30 | **simply_tp**: Cryptid (FR), Rainbow Maker | **Redxcit0**: Parrot (FR) |
-| 05:30 | **Manga11998**: Peppermint Penguin (FR), Alpaca, Dango Penguins (MR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **dilanfabian13**: Evil Unicorn (FR) |
-| 05:30 | **Safka221**: Pet Handler Pro Certificate, Zombie Chick | **RukkaaStore**: Ride-A-Pet Potion ×2 |
-| 05:30 | **Completly_fine**: Goose (MFR) | **froggyx_love33**: Crow (NFR) |
-| 05:30 | **K1TTYG0THZ**: Dire Wolf (N), Ride-A-Pet Potion, Elf Shoes, Elf Bandana | **Nastya198632**: Pet Handler Pro Certificate |
-| 05:30 | **davidbatdrag**: Chipmunk (MFR) | **Darya_Cernyshcova**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
-| 05:25 | **TrvstedEmX**: Chihuahua ×10 | **davidbatdrag**: Fly-A-Pet Potion |
-| 05:25 | **alipolinax**: Blue Cat Ear Headphones, Strawberry Shortcake Bow | **123_Hilary**: Ride-A-Pet Potion |
-| 05:25 | **margo33249**: Snowman (M) | **C0xrbin**: Ride-A-Pet Potion ×4 |
-| 05:25 | **yuinacompteban**: Goth Shoes | **vxainn**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
-| 05:25 | **0o0Username0o0**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×10 | **Tula3_3**: Rose Dragon (N) |
-| 05:25 | **Mintiecorn**: Bat Dragon (FR), Cryptid (NFR), Cryptid (FR), Dalmatian (R), Cow (FR) | **windynightx1**: Frost Dragon (MFR) |
-| 05:25 | **reaper_pickles**: Frosty Glow Mega Neon Paint, Tropical Surge Mega Neon Paint | **KinaToons**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
