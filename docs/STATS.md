@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 02:01 UTC by the scrape workflow._
+_Updated 2026-12-09 02:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 02:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 55,344 | 2026-12-09T02:00 |
-| elve | 29 | 96,587 | 2026-12-09T02:01 |
+| amvgg | 29 | 55,698 | 2026-12-09T02:10 |
+| elve | 29 | 97,397 | 2026-12-09T02:10 |
 
-## AMVGG completed trades: 134,373 total
+## AMVGG completed trades: 134,410 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 332 |
+| 2026-12-09 | 369 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 02:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:00 | **Imoi716**: Candyfloss Chick (FR), Candicorn, Arctic Fox (R), Shrew (R), Haetyphoon, Jousting Horse, Lavender Dragon (R), Velocirooster, Ride-A-Pet Potion | **MLOK_VIP**: Strawberry Shortcake Bat Dragon (FR) |
-| 02:00 | **manucraftyt01tina**: Ride-A-Pet Potion | **SylCat9394**: Gemstone Egg ×2 |
-| 02:00 | **OffisalUwU**: Strawberry Hatchlings (R) | **sofiandreacecilia**: Shark Puppy (R) |
-| 02:00 | **Patricialxser**: Reindeer | **SoyNoel11**: Moon Rabbit |
-| 02:00 | **sveonghyeon**: Ezo Flying Squirrel ×18 | **vivicacke17**: Ride-A-Pet Potion |
-| 02:00 | **ReadyWest**: Siamese Cat | **Angelok_2555**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×15 |
-| 02:00 | **Charlie_damilo101**: Fly-A-Pet Potion ×8 | **Traderie_Acc200**: Ride-A-Pet Potion ×15 |
-| 01:55 | **everyonehatesmeWHYME**: Candicorn (R), Ride-A-Pet Potion | **Pichulover13467**: Hare (NR), Owlbear (R) |
-| 01:55 | **188988l**: Candicorn (FR), Ice Cream Cone Hat, Fly-A-Pet Potion | **isabelle757683**: Turtle (FR) |
-| 01:55 | **The_Werewolf098**: Boohoo (M) | **angexIIaa**: Storm Condor (M), Bolt (M) |
-| 01:55 | **The_Werewolf098**: Mochi Meow (M) | **therainbowbridgee**: Unicorn Ducky (M), Stitches (M), Three Blind Mice |
-| 01:55 | **davidwmelendez**: Balloon Unicorn (NFR) | **bRaInRoTriTuAlAcC32**: Frost Dragon (NFR), Turtle (FR), Kangaroo (NFR), Cabbit (FR) |
-| 01:55 | **prezervativkotika**: Strawberry Hatchlings | **New_account24for1dw**: Tuxedo Cat (N), Sushi Penguin (N), Fly-A-Pet Potion, Pupcake, Sunglider (NFR), Sunglider (R) |
-| 01:55 | **MiaxLia_preppy**: Great Pyrenees (MFR) | **kjm_5741**: Pupcake (M), Ghostly Cat (M), Cotton Candy Hat |
-| 01:55 | **Loverliere4**: Unicorn (MFR), Bunny Swirl (MFR), Pet Handler Pro Certificate | **Ambiiixo**: Fairy Bat Dragon (R) |
+| 02:10 | **zvaracore**: Alpaca (R), Owlbear (NFR) | **AdorableStarGirl64**: Strawberry Shortcake Bat Dragon (FR) |
+| 02:10 | **maestroYTZ**: Frostbite Bear (FR), Tortoiseshell Guinea Pig | **Henwy_cake**: Tilcayo (FR) |
+| 02:10 | **MrsCinnamonrolll**: Pet Handler Pro Certificate | **gacha_wolfie0806**: Toyshop House |
+| 02:10 | **mnxwqya**: Snowflake Potion ×5, Heart Potion, Teleportation Potion | **JONZAL_HUMAN**: Cow (FR) |
+| 02:10 | **PICHULA_MAMALONA**: Broken Egg | **JONZAL_HUMAN**: Fly-A-Pet Potion |
+| 02:10 | **dilfincek2020**: Peppermint Penguin (FR), Fly-A-Pet Potion ×2 | **TulipPetal_1**: Kangaroo (NFR) |
+| 02:10 | **baby_demonakakj**: Golden Unicorn ×2, Golden Dragon, Golden Griffin, Gold Mahi Mahi ×2 | **iisunflower_sunyy**: Retired Egg ×15 |
+| 02:10 | **Lov4jen_lee**: Oakee Knight, Oakee ×2, Jacobin Pigeon, Shoebill, Jumpscare, Ginger Cat ×2, Bobageist, Pandaguin Glooptodog, Glyptodon Van, Pinkypillar (N), Electric Hornet ×2, Ruddy Duck Waddler, Witch's Caravan, Caramelgeist (N), Mummy Spider (N) | **schrovaa**: Ride-A-Pet Potion |
+| 02:10 | **Iateyourdogstoenail1**: Matcha Cat, Ride-A-Pet Potion ×2, Strawberry Hatchlings | **Lov4jen_lee**: Siamese Cat |
+| 02:10 | **ihyMellyy**: Shark Puppy (MFR), Arctic Fox (FR), Toaster Hat | **Ariaspupsssxox**: Siamese Cat (MFR) |
+| 02:10 | **OmegaRider_D4**: Border Collie (R) | **HighWay_ToN**: Ride-A-Pet Potion ×14 |
+| 02:10 | **fluffyunicorns_932**: Giant Gold Scarab (NFR), Pretty Pony (MFR) | **zeejnaa**: Wood Pigeon (MFR) |
+| 02:10 | **closethedoorbruh**: Arctic Fox | **uak_o**: Bobageist (N), Corgi (N), Ehecatl (N), Pangolin (N), Pain au Chat (N), Pupcicle (N), Scarecrow Cat (N), Toucan (N), Gummy Guana (N), Oryx (N), Samoyed (N), Seahorse (N), Tarantula (N), Thunderfisher (N), Woolly Mammoth (N), Penguin (N) |
+| 02:10 | **mimoiroblox1**: Fly-A-Pet Potion, Corndog Mustache, Star Sunglasses, Eaten Donut | **nwksuv**: Pink Cat Ear Headphones, Pink Heart Glasses |
+| 02:10 | **soniks554**: Kiwi Kiwi, Squid | **SylCat9394**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
