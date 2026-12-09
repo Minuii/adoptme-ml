@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 16:01 UTC by the scrape workflow._
+_Updated 2026-12-09 16:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 16:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 82,126 | 2026-12-09T16:01 |
-| elve | 29 | 145,253 | 2026-12-09T16:01 |
+| amvgg | 29 | 82,493 | 2026-12-09T16:11 |
+| elve | 29 | 146,099 | 2026-12-09T16:11 |
 
-## AMVGG completed trades: 136,562 total
+## AMVGG completed trades: 136,591 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 2,521 |
+| 2026-12-09 | 2,550 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 16:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:01 | **ivilin_04**: Scarlet Butterfly (N), Ride-A-Pet Potion | **dian_diW**: Fly-A-Pet Potion |
-| 16:01 | **xosophtrades**: Unicorn Horn, Strawberry Hatchlings ×2, Irish Water Spaniel (NR) | **AireynfaithBitaizar**: Rainbow Maker |
-| 16:01 | **NanoAdoptme9**: Fly-A-Pet Potion ×5, Husky, Capybara, Moon Rabbit ×2, Amami Rabbit, Spring Bunny Feet, Cotton Candy Hat, Cupcake Sprinkle Wings | **Mor0rojenka**: Kangaroo (FR) |
-| 16:01 | **9thd0100**: Snowball Pet (MFR), Cake Friend (MR), Tiny Wings, Respectful Mustache | **Cwqxlly**: Dragonfruit Fox (MFR) |
-| 16:01 | **Robillionnaire**: Fly-A-Pet Potion | **Night_Fr0st464**: Ezo Flying Squirrel (N) ×5 |
-| 16:01 | **YTSpirit_beyond**: Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Hedgehog (R), Fairy Bat Dragon, Fly-A-Pet Potion | **K0LB13H**: Owl (FR) |
-| 16:01 | **Vitamirka**: Kiwi Kiwi ×2, Dragonfruit Fox | **Ira4ka_1234**: Ride-A-Pet Potion ×2 |
-| 16:01 | **bq1r_35**: Arctic Dusk Dragon | **Bajjajajajkdks**: Fly-A-Pet Potion ×2 |
-| 16:01 | **Dollsiree**: Strawberry Hatchlings ×2 | **gtaumalesgrind**: Dango Penguins (M) |
-| 16:01 | **Aggr0berlin**: Burger Bear, California Condor (M), Capuchin Monkey | **Mislis_19**: Guardian Lion |
-| 16:01 | **Culimundimulo**: Fly-A-Pet Potion ×2, Copycat | **2illiberal**: Arctic Fox (R) |
-| 16:01 | **Jenniea264**: Jester Dragon (R), Copycat, Pet Handler Pro Certificate | **mrmolletes528**: Strawberry Hatchlings |
-| 16:01 | **piripitiflautica2309**: Kangaroo (NFR) | **mrmolletes528**: Turtle (FR), Strawberry Hatchlings |
-| 16:01 | **BR4Y4N1027**: Pig (R), Ride-A-Pet Potion, Mighty Haetyphoon Animated Sticker, Cow Loves This Sticker | **Malina1915**: Ice Cream Cone Hat, Spring Bunny Hood |
-| 16:01 | **AwPloPlo**: Zombie Wolf (MFR) | **Frango_gasoso**: Siamese Cat (FR) |
+| 16:11 | **sonya0365**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **SYSKINA**: Aussie Egg |
+| 16:11 | **sonya0365**: Bunny Swirl (N) | **zhqwexq**: Fly-A-Pet Potion |
+| 16:11 | **Marwaxadoptme**: Harp Seal (MFR), Tiny Wings, Ride-A-Pet Potion | **iaintgettinghacked_0**: Chocolate Dutch Guinea Pig (MFR), Spring Bunny Hood |
+| 16:11 | **Vitamirka**: Kiwi Kiwi ×2, Dragonfruit Fox | **clarisse_tubeuse**: Ride-A-Pet Potion ×2 |
+| 16:11 | **HPRVY**: Candicorn (FR) | **Evaaster**: Strawberry Hatchlings (FR) |
+| 16:11 | **Xxxuper_girlxxX**: Candy Camper | **qauterponder**: Dino Truck |
+| 16:11 | **kaliforniaaaaaz**: Candicorn (R) | **SimxplyDaisyYT**: Rain Cloud Hat |
+| 16:11 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12 | **Alexkiska123**: Ride-A-Pet Potion |
+| 16:11 | **REBEKA_5176**: Fairy Bat Dragon (FR) ×2, Burger Bear | **imperson_trustme**: Siamese Cat (N) |
+| 16:11 | **amaialolwonder**: Mermicorn (NR), Undead Jousting Horse (NFR), Velocirooster (N) | **H08ni**: Strawberry Hatchlings (MFR) |
+| 16:11 | **ao6ki**: Balloon Unicorn, Peppermint Penguin (FR) | **lkmsdfw**: Cow (FR) ×5 |
+| 16:11 | **teroumisu**: African Wild Dog (R), Chocolate Dutch Guinea Pig, Waffle Wyrm | **1nlouv**: Cabbit (NFR), Goose, Siamese Cat (R) |
+| 16:11 | **kmol_dodo1**: Cow (FR), Kangaroo (NFR), Siamese Cat (FR), Goat (FR), Unicorn (NFR) | **sww_tea**: Evil Unicorn (FR), Ride-A-Pet Potion ×2 |
+| 16:11 | **Vitamirka**: Dango Penguins ×3, Kiwi Kiwi ×6 | **ZalrexX000Xx**: Ride-A-Pet Potion ×6 |
+| 16:06 | **missagrostis**: Arctic Fox (R), Arctic Fox | **lucasprz7**: Elephant |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
