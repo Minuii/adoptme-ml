@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 14:41 UTC by the scrape workflow._
+_Updated 2026-12-09 14:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 14:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 79,296 | 2026-12-09T14:40 |
-| elve | 29 | 140,127 | 2026-12-09T14:40 |
+| amvgg | 29 | 79,486 | 2026-12-09T14:45 |
+| elve | 29 | 140,217 | 2026-12-09T14:46 |
 
-## AMVGG completed trades: 136,253 total
+## AMVGG completed trades: 136,264 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 2,212 |
+| 2026-12-09 | 2,223 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 14:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 14:45 | **addmeon_mymain**: Fairy Bat Dragon (MFR), Orchid Butterfly (R), Fly-A-Pet Potion ×3 | **hipnotizwd**: Frost Dragon (FR) |
+| 14:45 | **AnaxyNaruto**: Mule ×4 | **nevezuchij234**: Fly-A-Pet Potion ×3 |
+| 14:45 | **flears_brai**: Haetyphoon ×18 | **HOUSEPARTY9809**: Strawberry Hatchlings ×4 |
+| 14:45 | **Robert_mila**: Strawberry Hatchlings | **meqwsv**: Ride-A-Pet Potion ×11 |
+| 14:45 | **lildaminii**: Strawberry Shortcake Bat Dragon (FR) | **Poppy_KAG**: Strawberry Hatchlings ×5 |
+| 14:45 | **MrToy40**: Strawberry Shortcake Bat Dragon (FR) ×3, Strawberry Shortcake Bat Dragon (F), Chocolate Chip Bat Dragon (FR), Candicorn (R) | **lildaminii**: Frost Dragon (FR) |
+| 14:45 | **WHOISY4NAA**: Pig (FR) | **15xAuroa**: Fallow Deer (FR), Fly-A-Pet Potion |
+| 14:45 | **Artofwar_Darkxwolf17**: Dalmatian (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×9, Clockwork Mouse (M), Butter Knife, Pupcake, Bee Hive, Chihuahua | **TwistedK1tty**: Hedgehog (FR) |
+| 14:45 | **Dusiboii**: Mythic Egg ×4 | **prolugot**: Fly-A-Pet Potion |
+| 14:45 | **Dusiboii**: Ocean Egg ×4 | **prolugot**: Fly-A-Pet Potion |
+| 14:45 | **Iluvcatstheyarekool**: Strawberry Shortcake Bat Dragon (R), Panda (R), Angus Calf (NR) | **Hyi_sjdj**: Strawberry Shortcake Bat Dragon (FR) |
 | 14:40 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12, Endangered Egg | **GirlXXXfq**: Ride-A-Pet Potion |
 | 14:40 | **pysugwysu**: Ride-A-Pet Potion ×6, Fly-A-Pet Potion | **Youdi_off**: Arctic Fox |
 | 14:40 | **Frenchepaw**: Emberlight, Hippogriff (R) | **Dhurka_3541**: Ride-A-Pet Potion |
 | 14:40 | **kxrinavsp**: Warthog (MR), French Bulldog (NFR), Peachick (M) | **Komo4ek_IIIePsTu**: Strawberry Hatchlings |
-| 14:40 | **Niarsom4589**: Munchkin Cat (N), Candicorn, Groundhog, Ride-A-Pet Potion ×2 | **Sandy18rgdd**: Siamese Cat (NR) |
-| 14:40 | **Roblox_Cool050**: Strawberry Shortcake Bat Dragon (FR) | **Dragonlegend2130**: Ram (MFR), Zombie Wolf (MFR) |
-| 14:40 | **wjredmind**: Undead Jousting Horse (FR), Water Rabbit (R) | **So_n312**: Tiny Wings, Toaster Hat, Spring Bunny Hood ×3 |
-| 14:40 | **2026adoptmecom**: Parrot (MFR) | **2025adoptmepetsuwu**: Parrot (MFR), Candicorn (FR) |
-| 14:40 | **2026adoptmecom**: Parrot (MFR), Unicorn Horn | **2025adoptmepetsuwu**: Parrot (MFR) |
-| 14:40 | **Ilovdsonics**: Cryptid (FR), Royal Mistletroll, Tilcayo, Pig (R), Tortuga de la Isla, Great Pyrenees (MR) | **kotenokoops**: Balloon Unicorn (FR) |
-| 14:40 | **tyaangelix**: Ezo Flying Squirrel ×12 | **yes3chka**: Ride-A-Pet Potion |
-| 14:40 | **rottingroyaltyyy**: Amami Rabbit, Praying Mantis, Skunk, Chihuahua, Toy Poodle | **Maesxwrlds**: Ride-A-Pet Potion |
-| 14:40 | **MashmallowKitt**: Ezo Flying Squirrel ×8 | **spooke537**: Ride-A-Pet Potion |
-| 14:40 | **agyhxttrxp3**: Candicorn (R) | **th8th8th800**: Ride-A-Pet Potion ×15 |
-| 14:40 | **th8th8th800**: Arctic Fox (FR) | **haggynionn**: Ride-A-Pet Potion ×9 |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
