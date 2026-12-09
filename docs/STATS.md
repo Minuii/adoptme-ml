@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 06:01 UTC by the scrape workflow._
+_Updated 2026-12-09 06:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 06:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 63,151 | 2026-12-09T06:00 |
-| elve | 29 | 110,353 | 2026-12-09T06:01 |
+| amvgg | 29 | 63,459 | 2026-12-09T06:10 |
+| elve | 29 | 111,061 | 2026-12-09T06:10 |
 
-## AMVGG completed trades: 134,957 total
+## AMVGG completed trades: 134,965 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 916 |
+| 2026-12-09 | 924 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,6 +39,14 @@ _Updated 2026-12-09 06:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:10 | **piripitiflautica2309**: Turtle (FR) | **herbyrap**: Strawberry Hatchlings ×2, Pet Handler Pro Certificate |
+| 06:10 | **Kaiisxe**: Strawberry Tortle | **youwannagomeblad**: Shiver Wolf (MFR) |
+| 06:10 | **exorc6ist**: Green Butterfly (N) | **Xxsunflower_watherxX**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 06:10 | **bunnszi**: Ride-A-Pet Potion | **ABOBA_NAXYU**: Puffer Fish |
+| 06:10 | **mxlodiqe**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×3 | **iiLxy_MoonStxr**: Werewolf (FR) |
+| 06:10 | **Diablita_kunxd20**: Turtle (FR), Tiny Wings | **No_6767o**: Cow (FR) |
+| 06:10 | **rerey431**: Sushi Penguin, Peach Owl, Ezo Flying Squirrel, Christmas Dog Sticker | **Elmasinsano_392**: Fly-A-Pet Potion |
+| 06:10 | **comerosmiles123**: Strawberry Hatchlings | **kagomeisheree**: Haetyphoon (NFR) |
 | 06:00 | **AndresChanWolf**: Hamster (MFR), Nautilus (MR) | **bubblegumrian**: Strawberry Hatchlings (FR) |
 | 06:00 | **active_sk08**: Shrew (MFR), Violet Butterfly (MFR) | **SR082314**: Fallow Deer (MFR) |
 | 06:00 | **wx8zqxx**: Strawberry Hatchlings ×8, Turtle (FR) | **Oakley1844**: Haetae |
@@ -46,14 +54,6 @@ _Updated 2026-12-09 06:01 UTC by the scrape workflow._
 | 06:00 | **xXKlouieXx**: Classic Trade Stand | **rodricachust123**: Gemstone Egg |
 | 06:00 | **xXKlouieXx**: Classic Trade Stand ×2 | **cinnamonndoll**: Gemstone Egg ×2 |
 | 06:00 | **semataryspup**: Fly-A-Pet Potion, Ride-A-Pet Potion ×17 | **Helennaka**: Candyfloss Chick (FR) |
-| 06:00 | **HJKGVNib**: Strawberry Hatchlings (R) | **HOONMINLIXGYU**: Spring Bunny Hood, Pancake Stack ×2, Ride-A-Pet Potion, Spring Bunny Feet |
-| 06:00 | **sxvrllq**: Pancake Stack, Border Collie (R), Chocolate Dutch Guinea Pig, Chestnut Glyptodon (M) | **isabella68078**: Red Dutch Guinea Pig (NFR) |
-| 06:00 | **Samittfff**: Panda (R) | **ylyzacanete**: Ride-A-Pet Potion |
-| 06:00 | **CUP1DSFRI3ND**: Giant Anteater (MFR), Chihuahua (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **luvnxt**: Giant Panda (FR) |
-| 06:00 | **Dede_7dede**: Hare ×2, Flaming Fox (R), Groundhog, Moose Calf, Red Sand Dollar (R), S'mores Raccoon (N) | **mk1qez**: Kangaroo (FR) |
-| 06:00 | **tremac755**: Pig (FR), Arctic Fox (R) | **luzisdeath**: Kangaroo (FR) |
-| 06:00 | **pavel_santexnick**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×10 | **tremac755**: Strawberry Hatchlings (FR) |
-| 06:00 | **MartinCPacc3**: Ezo Flying Squirrel ×16 | **ki1wilov**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
