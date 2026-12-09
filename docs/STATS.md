@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 04:56 UTC by the scrape workflow._
+_Updated 2026-12-09 05:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 04:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 61,097 | 2026-12-09T04:55 |
-| elve | 29 | 106,923 | 2026-12-09T04:55 |
+| amvgg | 29 | 61,250 | 2026-12-09T05:00 |
+| elve | 29 | 106,977 | 2026-12-09T05:01 |
 
-## AMVGG completed trades: 134,806 total
+## AMVGG completed trades: 134,816 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 765 |
+| 2026-12-09 | 775 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 04:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:00 | **Jesabell_2612**: Peppermint Penguin (FR), Shark Puppy (NFR) | **Celestialmoon_yvs**: Cow (NFR) |
+| 05:00 | **flower_1851**: Fairy Bat Dragon (FR) | **Caxarok_45641**: Arctic Fox (FR), Caelum Cervi (R), Copycat (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 05:00 | **xqeekz**: Chick Hat, Police Cap, Buttoned Ushanka, Rain Hat, Gold Circle Glasses, Purple Heart Glasses, Love Letter, Festive Scarf, Purple & Green Beads, Red & Yellow Beads, Pink Butterfly Wings, Chick Backpack, Picnic Basket | **Belen7267**: Ride-A-Pet Potion ×4 |
+| 05:00 | **itsnotv343**: Chocolate Dutch Guinea Pig (MFR), Groundhog (MFR) | **FlushedEgg**: Lion Cub (MFR) |
+| 05:00 | **ellielielielieee**: Peppermint Penguin (NFR), Unicorn Horn | **Sasuke01919199**: Strawberry Shortcake Bat Dragon (NFR) |
+| 05:00 | **Gjhkgjhhfjhkjgl**: Turtle (R), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 | **piripitiflautica2309**: Cow (FR) |
+| 05:00 | **DrendyRobLox**: Ezo Flying Squirrel ×16 | **wishing4_balloonuni**: Ride-A-Pet Potion |
+| 05:00 | **Rayan1rst**: Arctic Reindeer (FR) | **yyour_beauty**: Strawberry Hatchlings (NFR) |
+| 05:00 | **th8th8th800**: Arctic Fox (FR) | **Jillian_Clarice**: Ride-A-Pet Potion ×9 |
+| 05:00 | **is_Hector**: Fly-A-Pet Potion, Alicorn | **Zarinka564**: Halloween Golden Mummy Cat (NR) |
 | 04:55 | **remona223**: Sea Slug (R) | **Shareli999**: Pig (FR), Bat Backpack |
 | 04:55 | **AmaBarbiGirl_666**: Hippogriff (FR), Shadow Dragon Ducky, Royal Fairytale Egg ×2 | **arinikxx0**: Fly-A-Pet Potion |
 | 04:55 | **gh4ghufi8**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion, Hamster (R) | **00099hh1**: Pink Cat (R) |
 | 04:55 | **trustsushi**: Black-Footed Ferret ×2 | **vryxsian**: Fennec Fox ×2 |
 | 04:55 | **Skygui777**: Shadow Dragon (FR), Parrot (FR), Cow | **24k_Godlyt**: Giraffe (NFR) |
-| 04:55 | **TheLionGuuy**: Octopus (MFR), Golden Hamster (MFR), Hamster (MFR), Chocolate Chip Bat Dragon (FR) | **Bacon_Pro019287**: Dalmatian (FR), Albino Monkey (FR), Snow Owl (NFR) |
-| 04:55 | **ni1ik0o**: Safari Home | **minimal_juasjuas**: Paint Sealer |
-| 04:55 | **Ech0_R0s3**: Ice Wolf (NFR), Chipmunk (MFR), Irish Elk (MFR), Border Collie (R) | **Douglasxprince**: Ice Wolf (MFR) |
-| 04:55 | **mdz_1219**: Cow (FR), Tiny Wings | **tonyyy133378**: Chocolate Chip Bat Dragon (FR) |
-| 04:55 | **ekitten9934**: Turtle (FR), Cow (FR), Candicorn | **RobinGriffith63867**: Cryptid (FR) |
-| 04:55 | **aabeeyg**: Ride-A-Pet Potion ×10 | **raeshiia**: Tiny Wings |
-| 04:50 | **eftones**: Siamese Cat (MFR), Fly-A-Pet Potion ×3 | **puravida456789**: Crow (FR) |
-| 04:50 | **00099hh1**: Candicorn | **inkxr2**: Crocodile (FR), Ride-A-Pet Potion |
-| 04:50 | **werreriss0**: Ezo Flying Squirrel (N) ×18 | **qwii_xex**: Ride-A-Pet Potion ×9 |
-| 04:50 | **jpcrack2858**: Strawberry Hatchlings ×9 | **JackpotEntity**: Evil Unicorn (FR) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
