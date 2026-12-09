@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 14:11 UTC by the scrape workflow._
+_Updated 2026-12-09 14:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 14:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 78,303 | 2026-12-09T14:10 |
-| elve | 29 | 138,287 | 2026-12-09T14:10 |
+| amvgg | 29 | 78,460 | 2026-12-09T14:15 |
+| elve | 29 | 138,357 | 2026-12-09T14:16 |
 
-## AMVGG completed trades: 136,141 total
+## AMVGG completed trades: 136,146 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 2,100 |
+| 2026-12-09 | 2,105 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,6 +39,11 @@ _Updated 2026-12-09 14:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 14:15 | **muniradypa**: Rhino | **XSad_CharaX**: Ride-A-Pet Potion |
+| 14:15 | **Arcyyicyy**: Siamese Cat (N) | **1nAriannah**: Strawberry Shortcake Bat Dragon (FR) |
+| 14:15 | **hs3231**: Evil Rock, Feesh, Gecko ×2, Gorilla | **mk1qez**: Fly-A-Pet Potion |
+| 14:15 | **kiadump_0**: Lion Cub (FR), Fallow Deer (R) | **whisb3**: Strawberry Hatchlings (R) |
+| 14:15 | **is_Hector**: Ride-A-Pet Potion | **sheeppei**: Little Lamb (M) |
 | 14:11 | **aIexswrIdd**: 2021 Uplift Butterfly | **beetifuIaIa**: Crystal Egg ×3 |
 | 14:11 | **loiol1004**: Strawberry Shortcake Ducky (N) ×2, Strawberry Shortcake Ducky ×4, Aye Aye ×5, Ghost ×3 | **sos_lolka1**: Ride-A-Pet Potion ×3 |
 | 14:11 | **Enxisl**: Pain au Chat ×5 | **melondebbieoliver**: Ride-A-Pet Potion |
@@ -49,11 +54,6 @@ _Updated 2026-12-09 14:11 UTC by the scrape workflow._
 | 14:11 | **k1ttyluvvnz**: Spring Bunny Feet, Monkey King Crown | **lamasbrainrotpro**: Stegosaurus (MR) |
 | 14:11 | **MyMain_Looking4Done**: Happy Clam (MFR) | **wenny_blurw**: Glormy Hound (MFR), Rose Dragon (NFR), Dimorphodon (MFR), Ice Cream Cone Hat |
 | 14:11 | **cat_03366**: Turtle (FR), Fallow Deer (FR), Toy Rescue Helicopter, Ride-A-Pet Potion ×2 | **Doshi_Wtapkax**: Cow (FR) |
-| 14:11 | **Melia_2acc**: Alpaca (NFR), Harp Seal (MFR), Fly-A-Pet Potion | **foxylover_8220**: Giant Panda (FR) |
-| 14:11 | **clarisse_tubeuse**: Gemstone Egg ×2 | **Dani_Motanu101**: Ride-A-Pet Potion |
-| 14:11 | **timurstar67**: Cow (R) | **durrface**: Peppermint Penguin (R) |
-| 14:11 | **VaniaTheGypsi**: Ride-A-Pet Potion | **tallulahrosedayxx**: Ezo Flying Squirrel ×13 |
-| 14:11 | **TT_0qwerty45**: Candy Cannon | **sugaraxoltlover**: Ice Cream Hermit Crab (MFR), Binturong (MFR), Haetae (FR), Elephant (R), Gold Crown |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
