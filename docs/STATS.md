@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 21:26 UTC by the scrape workflow._
+_Updated 2026-12-09 21:30 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 21:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 93,743 | 2026-12-09T21:26 |
-| elve | 29 | 166,383 | 2026-12-09T21:25 |
+| amvgg | 29 | 93,921 | 2026-12-09T21:30 |
+| elve | 29 | 166,406 | 2026-12-09T21:30 |
 
-## AMVGG completed trades: 137,831 total
+## AMVGG completed trades: 137,848 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 3,790 |
+| 2026-12-09 | 3,807 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 21:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:26 | **haggynionn**: Ride-A-Pet Potion ×2 | **playshugerpup**: Lamb (FR) |
-| 21:26 | **denjisguilt**: Strawberry Tortle (MFR) | **lvrnkx**: Strawberry Tortle (M) |
-| 21:26 | **lmao_fyp**: Burger Bear (MFR) | **mariaanno4**: Headless Horse (MFR) |
-| 21:26 | **oksana3y**: Jacobin Pigeon (N), Shih Tzu (N), Crimson Cape (N), Mummy Spider (N), Oakee (N), Pinkypillar (N), Donkey (N), Princess Mare (N), Purrowl, Black Rhino ×3, Chanekeh, Parakeet | **123456789Roseline**: Ride-A-Pet Potion |
-| 21:26 | **Sameterryy**: Jeff's Nametag | **R4kert**: Ride-A-Pet Potion |
-| 21:26 | **stefkazzz**: Arctic Fox (R), Ride-A-Pet Potion | **Evsrsetesr**: Arctic Fox (FR) |
-| 21:26 | **littledebbiecakez**: Unicorn | **CHANEKE5002**: Caramelgeist (M), Caramelgeist, Pandaguin Glooptodog (N), Jumpscare, Pomeranian ×2 |
-| 21:26 | **Shanks_yonko1111**: Cow (FR), Grim Dragon (FR), Kitty Bat (N) | **Cat_dog8517**: Strawberry Shortcake Bat Dragon (FR) |
-| 21:26 | **Hetsiebetsie2**: Kangaroo (NFR), Pig (FR), Owlbear (FR), Ride-A-Pet Potion ×2, Chocolate Dutch Guinea Pig (R) | **Cat_dog8517**: Dalmatian (FR) |
-| 21:26 | **Blackpink_18291**: Cryptid (FR), Tiny Wings, Fly-A-Pet Potion ×2, Gumball Caterpillar (NR) | **Gsdgiosdfisdf**: Strawberry Shortcake Bat Dragon (NFR) |
-| 21:26 | **SolevaiTvar**: Cow (FR), Fly-A-Pet Potion ×13, Ride-A-Pet Potion ×2, Dragonfly (N) | **Diwk_isgood**: Candicorn (NFR), Pig (NFR) |
-| 21:26 | **FufuFluffyFlowi**: Evil Unicorn (FR), Ride-A-Pet Potion ×2, Pet Handler Pro Certificate | **RILEYxXcutegamer**: Strawberry Shortcake Bat Dragon (FR) ×2 |
-| 21:26 | **viltpool**: Dragonfruit Fox (MR), Tarsier (MR) | **bella102935**: Flaming Fox (MFR) |
-| 21:26 | **Tasya_creeper**: Alpaca (R), Fly-A-Pet Potion ×3 | **onyx11414**: Candicorn (NFR) |
-| 21:26 | **oksana3y**: Border Collie | **Mary_mxdx**: Strawberry Tortle |
+| 21:30 | **mzrxxq**: Ride-A-Pet Potion | **hipizzaok123**: Crystal Egg ×18 |
+| 21:30 | **jam0khurt**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **keoss1579**: Lion Cub |
+| 21:30 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12, Pinkypillar | **doggy45773**: Ride-A-Pet Potion |
+| 21:30 | **XiaoFaye1433**: Fly-A-Pet Potion, Ride-A-Pet Potion ×5 | **hipizzaok123**: Arctic Fox |
+| 21:30 | **XxlambadguyxX**: Candyfloss Chick (NR), Unicorn Horn | **itsbeaspeciale**: Cabbit (NFR) |
+| 21:30 | **hipizzaok123**: Kangaroo (FR) ×3, Fly-A-Pet Potion, Ride-A-Pet Potion, Royal Egg | **msllorygirl2002**: Chocolate Chip Bat Dragon (FR) |
+| 21:30 | **IDS7274639**: Parrot (FR), Cabbit (NFR), Rain Cloud Hat, Ride-A-Pet Potion, Dog | **cwandii**: Frost Dragon (FR) |
+| 21:30 | **BrxkenMirrxr_Http**: Cabbit (FR), Hare, Frost Phoenix (NR) | **develgirl97**: Ice Cream Hermit Crab (MFR) |
+| 21:30 | **ariadna_grey**: Canadian Goose (MFR), Honey Badger, Scarebear (N), Royal Palace Spaniel, Therapy Dog, Fly-A-Pet Potion | **Hamishdogecool**: Unicorn Horn |
+| 21:30 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12, Pinkypillar | **doggy45773**: Ride-A-Pet Potion |
+| 21:30 | **katy_cat1590**: Strawberry Shortcake Bat Dragon, Ride-A-Pet Potion ×2 | **alt444amvgg**: Strawberry Shortcake Bat Dragon (FR) |
+| 21:30 | **deadpo0l293**: Ride-A-Pet Potion ×11 | **invalid395**: Munchkin Cat (R) |
+| 21:30 | **XxalbertoxX353**: Moon Rabbit (MR), Pupcicle, Ride-A-Pet Potion | **01xfzv**: Moon Rabbit (MFR) |
+| 21:30 | **angel1cdqll**: Shark Puppy | **deadpo0l293**: Munchkin Cat (R) |
+| 21:30 | **sedrasabah**: Ballet Swan, Diamond Hamster (R), Sloth (NR), Puptune (NR), Panda (FR), Boohoo (M), Shoebill (M), Bolt (M), Puptune (R), Gingerbread Mansion, Monkey (R), Ezo Flying Squirrel (N) ×4, Christmas Pudding House, Teddy Bear Friend (M) | **romlex5112**: Albino Monkey (R) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
