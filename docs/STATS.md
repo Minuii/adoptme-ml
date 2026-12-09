@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 16:40 UTC by the scrape workflow._
+_Updated 2026-12-09 16:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 16:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 83,561 | 2026-12-09T16:40 |
-| elve | 29 | 147,935 | 2026-12-09T16:40 |
+| amvgg | 29 | 83,750 | 2026-12-09T16:45 |
+| elve | 29 | 148,004 | 2026-12-09T16:46 |
 
-## AMVGG completed trades: 136,697 total
+## AMVGG completed trades: 136,709 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 2,656 |
+| 2026-12-09 | 2,668 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 16:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 16:45 | **linica_q**: Crow (NFR) | **kroko182**: Goose (MFR) |
+| 16:45 | **Iamabaconboilol**: Crystal Egg ×15 | **archivebni**: Ride-A-Pet Potion |
+| 16:45 | **Anabellasilva2**: Strawberry Shortcake Bat Dragon (FR) ×3 | **domxlcqz**: Parrot (FR) |
+| 16:45 | **Lurxell**: Cryptid (FR), Turtle (FR), Flamingo (FR), Panda (NFR), Polar Bear | **ASMR_1585**: Balloon Unicorn (FR) |
+| 16:45 | **Teddy_0ffical**: Dragonfruit Fox | **1Niosha2**: Ride-A-Pet Potion ×2 |
+| 16:45 | **Maesxwrlds**: Admin Abuse Box ×18 | **Lurxell**: Ride-A-Pet Potion |
+| 16:45 | **JollyReindeerr**: Swan (N) | **maani123123**: Ride-A-Pet Potion ×6 |
+| 16:45 | **rose_eunchae2**: Cow | **Nikaa_Milka**: Fly-A-Pet Potion ×18 |
+| 16:45 | **ninjalegend894**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion | **rose_eunchae2**: Werewolf (FR) |
+| 16:45 | **sarahang3la**: Rose Dragon (MFR), Chocolate Chip Bat Dragon (MFR) | **leftmyhoodie**: Undead Jousting Horse (MFR) |
+| 16:45 | **atracttion**: Bat Dragon (FR) | **Ethtown123**: Cryptid (NR), Rainbow Maker ×2, Munchkin Cat (MFR), Halo ×2, Latte Kitsune (MFR) ×2, Cupid Dragon (MFR), Lamb (MFR), S'mores Raccoon (MFR), Brown Bear (NFR), 2022 Birthday Party Hat, Pink Cat (FR) |
+| 16:45 | **Lazyymimi**: Strawberry Shortcake Bat Dragon (FR), Rain Cloud Hat | **Miyakox1**: Cow (NFR) |
 | 16:40 | **guebocioconsal**: Strawberry Shortcake Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (FR) ×2, Fairy Bat Dragon (FR) | **Vxtrs_Oyenz**: Frost Dragon (FR) |
 | 16:40 | **YE0N_SUEKYUNG**: Mini Pig (R), Alley Cat (N) | **OMGATERGFF**: Strawberry Shortcake Bat Dragon (FR) |
 | 16:40 | **snowdrift18**: Ride-A-Pet Potion ×3 | **kaizennnstorrr**: Platypus (R) |
-| 16:40 | **ROBLOXtamilan123**: T-Rex (NFR), Arctic Fox (R) | **mllmlmlmlmllmlm**: Lion (FR) |
-| 16:40 | **Nika375643**: Strawberry Shortcake Bat Dragon (FR), Arctic Fox (R), Ride-A-Pet Potion ×7, Pet Handler Pro Certificate, Gemstone Egg | **beluga123_Y**: Mini Pig (FR), Chocolate Dutch Guinea Pig (MFR) |
-| 16:40 | **xXRobo_PanDaSXx**: Chihuahua ×7 | **Snow_kill200214**: Fly-A-Pet Potion |
-| 16:40 | **ll_llllpn**: Red Dutch Guinea Pig (R), Swan (R) | **1042456linfo**: Chihuahua (M) |
-| 16:40 | **jjujuingo**: Haetyphoon (FR), Bat (M), Urchin (NR) | **jesus_yt299**: Phantom Dragon (FR) |
-| 16:40 | **El_t1ntero**: Pig (NR), Strawberry Hatchlings (R), Ride-A-Pet Potion | **alex522213**: Peppermint Penguin (FR) |
-| 16:40 | **V3ndetta_3**: Alpaca (MFR), Candicorn (MFR) | **La_danonee**: Balloon Unicorn (NFR) |
-| 16:40 | **Gabrielazeq21777**: Prismatic Butterfly (MR), Fly-A-Pet Potion, Strawberry Hat | **sweetenmysoul**: Dango Penguins (MFR) |
-| 16:40 | **KHITTY_BOSS**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Turtle (NFR) | **gTheGamerProYTg**: Crow (FR) |
-| 16:40 | **cutemoonya**: Pet Handler Pro Certificate ×18 | **Vickykun123lo**: Cow (FR) |
-| 16:40 | **Nikolai200400**: Strawberry Shortcake Bat Dragon (FR), Leopard Cat, Chihuahua, Ezo Flying Squirrel, Teddy Bear Friend | **RyukkHolder**: Dalmatian (FR) |
-| 16:40 | **isle_123123**: Arctic Fox, Strawberry Hatchlings, Great Pyrenees (MFR), Flamingo (FR), Silverback Gorilla, Pet Handler Pro Certificate | **oatsit**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
