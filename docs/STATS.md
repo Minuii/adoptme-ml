@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 17:16 UTC by the scrape workflow._
+_Updated 2026-12-09 17:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 17:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 84,807 | 2026-12-09T17:15 |
-| elve | 29 | 150,187 | 2026-12-09T17:16 |
+| amvgg | 29 | 85,172 | 2026-12-09T17:25 |
+| elve | 29 | 151,082 | 2026-12-09T17:25 |
 
-## AMVGG completed trades: 136,822 total
+## AMVGG completed trades: 136,853 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 2,781 |
+| 2026-12-09 | 2,812 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 17:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:15 | **Gabriele143love**: Wolf (NFR) | **vvaryaa58AaS**: Fly-A-Pet Potion |
-| 17:15 | **xDxvil777**: Paint Sealer | **pororo00oo**: Fairytale Egg ×5 |
-| 17:15 | **jadeeeee09**: Alpaca (R), Fairy Bat Dragon (FR), Fairy Bat Dragon (R), Kangaroo (FR), Cupid Dragon (FR) | **LvxlyCloudz**: Cryptid (FR) |
-| 17:15 | **Jztrfhvj**: Giant Panda (FR), Sugar Glider (FR), Goose (R), 2022 Birthday Party Horn | **bvnniidollz**: Cryptid (NR) |
-| 17:15 | **Xxmelek_123xX**: Fairy Bat Dragon (NFR), Amami Rabbit (MR), Santa Hat | **Laila82010**: Goose, Cow (FR) |
-| 17:15 | **adelleboss11**: Turtle (R) | **Pr3ppyL1vFor3ver**: Silverback Gorilla (NR) |
-| 17:15 | **Stevieicecream16**: French Bulldog (M), Ballet Swan | **ASMR_1585**: Unicorn Horn, Ride-A-Pet Potion |
-| 17:15 | **s0larzxxxx**: French Bulldog (N) | **Applceider**: Ride-A-Pet Potion ×4 |
-| 17:15 | **naranchaX8**: Fly-A-Pet Potion | **is_Hector**: Harp Seal (R) |
-| 17:15 | **revasik23**: Cow (NFR) | **Amvggtr4d3s**: Hedgehog (FR), Copycat |
-| 17:15 | **fatnekoi**: Dango Penguins ×10 | **my_haneen21**: Strawberry Hatchlings |
-| 17:15 | **ILOvEuMops**: Fairy Bat Dragon (FR), Candyfloss Chick (FR) | **angelbvnnis**: Chocolate Chip Bat Dragon, Ride-A-Pet Potion |
-| 17:15 | **Arasherzad804**: Cow (FR) ×3, Alpaca (R), Pelican (FR) | **Mason_lol424**: Parrot (FR) |
-| 17:15 | **Bacontop1of100**: Shadow Dragon (FR), Turtle (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **lba_fofe**: Frost Dragon (FR), Parrot (NFR) |
-| 17:15 | **Krismasterdang**: Evil Unicorn (FR), Crow, Candicorn (FR) | **JellyChill76**: Frost Dragon (FR), Ride-A-Pet Potion |
+| 17:21 | **CuentaOriginal95**: Copycat (FR) | **SoftT0ne**: Silverback Gorilla |
+| 17:21 | **Shiroooaltt**: Unicorn Horn | **4AdrianaJensen**: Kitty Bat (MFR), Candy Hare (NFR), Fly-A-Pet Potion |
+| 17:21 | **dacha_123561**: Lion (R) | **topssgf5**: Arctic Fox (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 17:21 | **venomshabezbantika**: Ride-A-Pet Potion, Love Letter | **Russian_pepa12780**: Dango Penguins |
+| 17:21 | **Lavandochka_134**: Cattuccino (M), Gingerbread Mouse, Gemstone Egg | **Lilboy_20188**: Ride-A-Pet Potion ×3 |
+| 17:21 | **sarahang3la**: Hooray Pink Mega Neon Paint, River Otter (MR) | **m1lxnav**: Invisible Wings |
+| 17:21 | **ilusixnary**: Crocodile (FR), Kitsune (FR), Jacobin Pigeon (M), Ride-A-Pet Potion | **panda1234d1**: Elephant (FR) |
+| 17:21 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12, Fairytale Egg | **MakiraLive**: Ride-A-Pet Potion |
+| 17:21 | **Omar2002548**: Ranger Beaver (M) | **Mawtcha4lifee**: Frostbite Bear |
+| 17:21 | **newj6rsey**: Ballet Swan (MFR), Panda (MFR) | **faebnny**: Wood Pigeon (MFR), Corn Doggo (MFR), Ram (MFR) |
+| 17:21 | **arrianaxq34**: Electric Hornet | **srvvii**: Cat (N), Retired Egg ×2 |
+| 17:21 | **dianadonatlove**: Koala ×3, Royal Palace Spaniel | **mk1qez**: Ride-A-Pet Potion |
+| 17:21 | **zoegirly112311**: Copycat, Cherry Blossom Hang Glider, Chef Gorilla (R), Chef Hat | **open5246464**: Strawberry Hatchlings |
+| 17:21 | **wivvyys**: Snow Leopard (MR) | **po4ka228xyu**: Christmas Pudding Pup (R) |
+| 17:21 | **uandmeforever8**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR) ×5, Chocolate Chip Bat Dragon (FR), Chocolate Chip Bat Dragon (F), Chocolate Chip Bat Dragon (R), Arctic Reindeer (FR) ×2, Shadow Dragon (FR), Frost Dragon (F), Owl (FR), Parrot (FR), Crocodile, Strawberry Hatchlings, Elephant (R) | **Kelra1575**: Bat Dragon (NFR) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
