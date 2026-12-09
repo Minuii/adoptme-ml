@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 08:26 UTC by the scrape workflow._
+_Updated 2026-12-09 08:30 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 08:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 67,560 | 2026-12-09T08:25 |
-| elve | 29 | 117,979 | 2026-12-09T08:25 |
+| amvgg | 29 | 67,729 | 2026-12-09T08:30 |
+| elve | 29 | 118,005 | 2026-12-09T08:30 |
 
-## AMVGG completed trades: 135,227 total
+## AMVGG completed trades: 135,242 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 1,186 |
+| 2026-12-09 | 1,201 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 08:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:26 | **Elpepeexd2134**: Ice Cream Cone Hat, Santa Hat | **escupirv**: Rainbow Dragon (NFR) |
-| 08:26 | **CEMEH_HOCKOB**: Chameleon ×15 | **Elpepeexd2134**: Ice Cream Cone Hat |
-| 08:26 | **MckDull**: Pig (NFR) | **Bin_cafe**: German Shepherd (MFR) |
-| 08:26 | **Fakel_780**: Hooray ×4 | **ii_martaGamer18**: Ride-A-Pet Potion |
-| 08:26 | **amvggacc_tra**: Giant Blue Scarab, Lionfish (N), Orca (N), Pink Betta Fish | **Paifrennnn**: Ride-A-Pet Potion |
-| 08:26 | **Mintiecorn**: Shadow Dragon (FR), Cryptid (FR) ×2, Undead Jousting Horse (FR) | **GreenDinosaurFan**: Bat Dragon (FR) |
-| 08:26 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12, Fairytale Egg | **Vexvzr**: Ride-A-Pet Potion |
-| 08:26 | **Ar0neo**: Unicorn, Mummy Spider (N) ×2 | **Nixe_b84**: Ride-A-Pet Potion |
-| 08:26 | **fizzertwist**: Sushi Penguin | **Cruxiczs**: Ezo Flying Squirrel ×8 |
-| 08:26 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12, Throwback Egg | **Vexvzr**: Ride-A-Pet Potion |
-| 08:26 | **Cosmo_syx**: Fairy Bat Dragon (R), Ride-A-Pet Potion ×6 | **saritapro556**: Munchkin Cat, Arctic Fox (FR), Strawberry Penguin, Spring Bunny Hood |
-| 08:26 | **NHSTASAMKA_AAAAAAAA**: Peppermint Penguin (R) | **FiresMiress**: Pet Handler Pro Certificate ×7, Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×3 |
-| 08:26 | **Hehayyudjdbbd**: Pet Handler Pro Certificate ×15, Waffle Wyrm (M), Golden Tortoise Beetle (N), Fly-A-Pet Potion | **fightergaming11**: Cow (FR) |
-| 08:26 | **franzaine**: Crocodile (R) | **MckDull**: Frost Fury (NFR) |
-| 08:26 | **mylifewouldmatter**: Flower Power Duckling (MFR), Spring Bunny Hood, Spring Bunny Nose, Propeller Hat, Kitty Biscuit | **DwsLol123**: Flamingo (R) |
+| 08:30 | **Mommy_pro01**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **Ads45728**: Pig |
+| 08:30 | **SnowyBear561**: Admin Abuse Egg ×9 | **jejejrfdrdv**: Ranger Beaver |
+| 08:30 | **Youdi_off**: Kangaroo (FR) | **CMETAHKA_09547**: Ride-A-Pet Potion ×18 |
+| 08:30 | **miraaa4lifeee**: Tea Party Set | **Yumi_Rose8**: Fly-A-Pet Potion ×2 |
+| 08:30 | **kimm1honey**: Wolpertinger | **hiitsmekent10**: Retired Egg |
+| 08:30 | **lxceddream**: Bat Dragon (FR) | **Shot_Gvns02**: Cryptid (MFR) |
+| 08:30 | **MikiRoblox02468**: Glyptodon Ducky (M) | **YAJAIRA289**: Poodle (M) |
+| 08:30 | **afissamuzfirah**: Fly-A-Pet Potion ×3 | **Lili_euphoria**: Unicorn (NFR) |
+| 08:30 | **dustup34**: Turtle (FR) | **gdhebz13**: Strawberry Hatchlings ×2 |
+| 08:30 | **gerardy61**: Strawberry Shortcake Bat Dragon | **insahzz**: Chocolate Chip Bat Dragon (FR) |
+| 08:30 | **xxaugie136xx**: African Wild Dog (FR), Mini Pig (FR), Mochi Meow Tumble Animated Sticker, Frostbite Bear and Cub Animated Sticker, Tree Decorating Animated Sticker | **amii24xy**: Cryptid (R), Cabbit (N) |
+| 08:30 | **backsiz**: Balloon Unicorn (FR), Evil Unicorn (FR), Red Squirrel (MFR), Ride-A-Pet Potion ×3 | **AsianIceCold**: Frost Dragon (FR) |
+| 08:30 | **Altforyarnbeanie**: Chocolate Chip Bat Dragon (MFR), Strawberry Shortcake Bat Dragon (MFR), Arctic Reindeer (NFR) | **ojerico432**: Cryptid (MFR) |
+| 08:30 | **hellokid8203**: Haetyphoon (FR), Chihuahua | **Pawiipowi**: Unicorn (NR), Dragonfruit Fox |
+| 08:30 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12, Throwback Egg | **P50**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
