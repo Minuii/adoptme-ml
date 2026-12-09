@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 03:11 UTC by the scrape workflow._
+_Updated 2026-12-09 03:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 03:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 57,689 | 2026-12-09T03:10 |
-| elve | 29 | 101,220 | 2026-12-09T03:10 |
+| amvgg | 29 | 57,851 | 2026-12-09T03:15 |
+| elve | 29 | 101,279 | 2026-12-09T03:16 |
 
-## AMVGG completed trades: 134,570 total
+## AMVGG completed trades: 134,591 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 529 |
+| 2026-12-09 | 550 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 03:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:10 | **Mstefcoo1**: Cryptid (NR), Cryptid (FR), Goose (FR) | **Slyctix**: Haetae (N) |
-| 03:10 | **XxwizzizxX**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **MM234861**: Copycat, Giant Anteater (R) |
-| 03:10 | **ngisepmobil2**: Arctic Fox ×2 | **yeicoplks**: Unicorn (MFR) |
-| 03:10 | **szvitorr**: Hooray Pink Mega Neon Paint | **pankrasiia**: Paint Sealer ×10 |
-| 03:10 | **s3mpai8**: Cotton Candy Hat | **pankrasiia**: Paint Sealer ×10 |
-| 03:10 | **Nvllixy**: Blue Cat Ear Headphones | **pankrasiia**: Paint Sealer ×12 |
-| 03:10 | **jxzhsxhp**: Fly-A-Pet Potion | **xv1evx**: Stygian Owl (M), Sasquatch (NFR) |
-| 03:10 | **Shadx_1553**: Siamese Cat (MFR) ×3, Cow (MFR) ×2, Goat (MFR), Hot Doggo (MFR) | **Celeste884**: Haetae (MFR) |
-| 03:10 | **AshlynT402**: Cow (MFR), Evil Unicorn (R), Honey Badger (MR), Cow (NFR), Pink Cat (NR), Turtle (FR) ×2 | **elpro2007mn**: Shadow Dragon (FR) |
-| 03:10 | **cami160313**: Haetae (R), Frost Unicorn (FR) | **Y4r3tzy09**: Haetae (FR), Lion Cub (FR), Warthog (M), Fly-A-Pet Potion |
-| 03:10 | **elcob65**: Fly-A-Pet Potion ×6 | **samuelcrak265**: Strawberry Hatchlings |
-| 03:10 | **Babyofy5**: Haetyphoon ×2 | **NoAoyama**: Ice Cream Hermit Crab, Chocolate Dutch Guinea Pig ×2 |
-| 03:10 | **Sav2717amvgg**: Santa Hat, Elf Hat, Elf Shoes, Elf Bandana | **xxjell0_frootxx**: Strawberry Tortle |
-| 03:10 | **Arcyyicyy**: Fallow Deer (MFR), 2022 Birthday Party Hat | **KaydenPlayzGames775**: Siamese Cat (N), Cherry-On-Top, Werewolf (R) |
-| 03:10 | **Pia_ditzon**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Glowbyz1**: Flash Weasel |
+| 03:15 | **LunaCraft356_YT1**: Jester Dragon (NFR) | **TheGamerNoob555Xd**: Strawberry Hatchlings, Jester Dragon |
+| 03:15 | **bigstar19902**: Ezo Flying Squirrel ×15 | **alvqxaa**: Ride-A-Pet Potion |
+| 03:15 | **Jucky_jakey**: Matcha Cat (MFR), Haetyphoon (MFR), Water Rabbit (M) | **cutezxnat**: Shark Puppy (MFR) |
+| 03:15 | **plenik233**: Haetae (FR), Tiny Wings | **soysauceskie**: Chocolate Chip Bat Dragon (NFR), Werewolf |
+| 03:15 | **GxldenPxlm**: Maneki-Neko, Robo Dog ×2, Berry Cool Cube, King Bee, Halloween Golden Mummy Cat ×2, Ice Moth Dragon ×3 | **wjredmind**: Jester Dragon |
+| 03:15 | **is_Hector**: Cabbit, Ride-A-Pet Potion ×2 | **Featherezz**: Cow (FR) |
+| 03:15 | **elcob65**: Fly-A-Pet Potion ×6 | **ikamisatka**: Strawberry Hatchlings |
+| 03:15 | **aumanpu**: Skele-Rex (NFR) | **17bxnjiitaaa**: Frost Fury (FR) |
+| 03:15 | **sassy_queen123470**: Strawberry Shortcake Bat Dragon (FR) | **poshol_naxouPwP**: Christmas Pudding Pup (NFR), Moose Calf (NFR), Dango Penguins (NFR) |
+| 03:15 | **santielpro3434**: Candicorn (MFR) | **Sofi02575**: Strawberry Shortcake Bat Dragon (NFR), Picnic Basket |
+| 03:15 | **unicorn_learna**: Koala (NFR), Harp Seal (FR), White Chef Hat, Hoverboard | **17bxnjiitaaa**: Unicorn (NFR) |
+| 03:15 | **cvbnmjuyghuu**: Cake Friend (MFR), Lion Cub (R) | **miykur_liya**: S'mores Raccoon (MFR) |
+| 03:15 | **Chelavek_pauka**: Moon Rabbit, Jacobin Pigeon (M), Jacobin Pigeon (N), Snowman (N), Retired Egg ×4 | **ENNARD_010203**: Ride-A-Pet Potion |
+| 03:15 | **kiraaqqw**: Pet Handler Pro Certificate, Fly-A-Pet Potion, Ride-A-Pet Potion | **iloveadoptm547**: Cherry Blossom Hang Glider |
+| 03:15 | **kenzuhie**: Strawberry Hatchlings, Pomeranian (M) | **xXch3rry0_Xx**: Jellyfish (R) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
