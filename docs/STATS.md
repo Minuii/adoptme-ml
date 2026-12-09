@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 23:01 UTC by the scrape workflow._
+_Updated 2026-12-09 23:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 23:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 96,903 | 2026-12-09T23:00 |
-| elve | 29 | 172,089 | 2026-12-09T23:01 |
+| amvgg | 29 | 97,245 | 2026-12-09T23:11 |
+| elve | 29 | 172,933 | 2026-12-09T23:10 |
 
-## AMVGG completed trades: 138,147 total
+## AMVGG completed trades: 138,205 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 4,106 |
+| 2026-12-09 | 4,164 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 23:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:55 | **UNALO0ON**: Fairytale Egg ×10, Golden Griffin, Ginger Cat ×2 | **krxadm3**: Crystal Egg ×4 |
-| 22:55 | **Strxberries_Vibez**: Ride-A-Pet Potion ×10 | **sdean716**: Strawberry Hatchlings |
-| 22:55 | **PunkPudd1e**: Alicorn (N), Ancient Dragon (N) | **Hey_Dant123**: Ride-A-Pet Potion |
-| 22:55 | **CandyKL2010**: Ride-A-Pet Potion, Giant Black Scarab, Ratatoskr (N) | **astra_ww8**: Dragonfruit Fox |
-| 22:55 | **Roseta2385**: Cupid Dragon (R) | **sup3rek0**: Dragonfruit Fox ×6 |
-| 22:55 | **benju_16**: Strawberry Hatchlings (R), Ride-A-Pet Potion | **genesis_5098**: Strawberry Tortle |
-| 22:55 | **Angel816288**: Ride-A-Pet Potion, Ezo Flying Squirrel ×16 | **Malinamyn**: Ezo Flying Squirrel (M) |
-| 22:55 | **caligirl5625**: African Wild Dog | **BIg_BoRdy**: Field Mouse (MFR), Christmas Pudding Pup (MFR) |
-| 22:55 | **crown12256**: Alpaca (MFR) ×2 | **vivvlly**: Bat Dragon (FR) |
-| 22:55 | **alwqysloyal**: Arctic Fox (F) | **lollucio251**: Water Rabbit (N), Dango Penguins, Ride-A-Pet Potion ×4 |
-| 22:55 | **yoyo72034**: Bready Necklace | **exorc6ist**: Shiver Wolf ×2 |
-| 22:55 | **ZzGoDi**: Kangaroo (FR), Aussie Egg, Ice Wolf (R) | **luis_juega5**: Turtle (FR) |
-| 22:55 | **edelinliu**: Retired Egg ×4 | **zoeylyn1**: Three Blind Mice |
-| 22:55 | **adoptrade12**: African Wild Dog (MFR), Sugar Axolotl (M), Irish Water Spaniel (M) | **sjsnbsiswk**: Bat Dragon (NFR) |
-| 22:55 | **shykissed**: Giraffe (FR), 2022 Birthday Confetti Cannon | **hii_addmeinmymain**: Alpaca (MFR) |
+| 23:11 | **stefkazzz**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3, Pet Handler Pro Certificate | **xxmastercroxX2**: Pig (FR) |
+| 23:11 | **Ilyastyconne**: Turtle (NFR) | **acac2c**: Chocolate Chip Bat Dragon (FR) |
+| 23:11 | **Odd_One357**: Ride-A-Pet Potion | **cinnamonndoll**: Hooray Pink Mega Neon Paint |
+| 23:11 | **morze68**: Owlbear (MFR), Brown Bear (MFR), Candy Hare (MFR), Harp Seal (MFR), Harp Seal (M), Moon Rabbit (MFR), Unicorn (MFR), Shark Puppy, Spring Bunny Hood, Ride-A-Pet Potion | **3SLYOUSSEF**: Frost Dragon (FR) |
+| 23:11 | **Billy_Bonsik1**: Fly-A-Pet Potion ×8 | **0kayGhoul**: Candicorn (FR) |
+| 23:11 | **DrkeeYT**: Pet Handler Pro Certificate | **putridiecro**: Sneak Weasel (N), Samoyed (N), Snowman (N), Skunk (N) |
+| 23:11 | **BALLERINA_EMI**: Paint Sealer ×18 | **xezviii**: Crystal Egg ×18 |
+| 23:11 | **1lydanielcaesar**: Jester Dragon (NFR), Shark Puppy (FR) | **Adorbsxste1la**: Munchkin Cat (NFR) |
+| 23:11 | **MatinBoring**: Strawberry Shortcake Bat Dragon (NFR), Rainbow Maker, Harp Seal (MFR) | **blackcherrybooom**: Cryptid (NFR) |
+| 23:11 | **floppa_elgatu**: Duck Floatie, Rubber Ducks, Ghost Kitty Backpack | **clearlythorn**: Ride-A-Pet Potion |
+| 23:11 | **MrToy40**: Giraffe (FR), Crow (FR) | **Flutterieshyy**: Frost Dragon (FR) ×2 |
+| 23:11 | **XxEmi144xX**: Beehive House | **Cat_gun18**: Ezo Flying Squirrel ×2 |
+| 23:11 | **Simonegamer16pro**: Narwhal | **molqrx**: Crystal Egg ×3 |
+| 23:11 | **Markopolisen9**: Owl, Blazing Lion (FR), Cabbit (N), Cow (N), Ballet Swan (MFR), Flamingo (NFR), Halloween White Ghost Dragon (MFR), Black-Chested Pheasant (N), Frost Unicorn (N), Ice Cream Hermit Crab (MR), Goose, Golden Chow-Chow (MFR), Cow (R), Lion Cub (N), Siamese Cat, Nessie (N), Zombie Wolf (M), Cupid Dragon (N) | **IDFeelAnything**: Crow (MFR) |
+| 23:11 | **Jmpp766**: Purrowl | **yuyuyulili123456**: Angus Cow (N) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
