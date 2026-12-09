@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 03:01 UTC by the scrape workflow._
+_Updated 2026-12-09 03:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 03:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 57,352 | 2026-12-09T03:00 |
-| elve | 29 | 100,248 | 2026-12-09T03:01 |
+| amvgg | 29 | 57,689 | 2026-12-09T03:10 |
+| elve | 29 | 101,220 | 2026-12-09T03:10 |
 
-## AMVGG completed trades: 134,547 total
+## AMVGG completed trades: 134,570 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 506 |
+| 2026-12-09 | 529 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 03:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:00 | **SparkDriftPix3lat3d2**: Shark Puppy, Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **tingsMum**: Candicorn (FR) |
-| 03:00 | **velqik**: Fly-A-Pet Potion, River Otter, Little Lamb (N) | **Cwqxlly**: Burger Bear (N) |
-| 03:00 | **Slim3_Inf3rno583**: Grim Dragon (NR), Werewolf (FR) ×3, Werewolf (R), Werewolf (NFR) | **shadowlol12783**: Balloon Unicorn (FR) |
-| 03:00 | **Alt_Skyfyre**: Chocolate Chip Bat Dragon (NFR) | **GauGauSardine**: Strawberry Shortcake Bat Dragon (NFR) |
-| 03:00 | **coffeebeanworld**: Festive Deliveries Sleigh | **Paifrennnn**: Ride-A-Pet Potion |
-| 03:00 | **rinata467728**: Poodle (N) | **GreenGirljk**: Crystal Egg |
-| 03:00 | **GauGauSardine**: Fairy Bat Dragon (FR) ×2, Strawberry Hatchlings | **E_real0**: Fairy Bat Dragon (NFR) |
-| 03:00 | **shrekssmart**: Werewolf | **iiOcxxn_Vibez**: Candicorn (R) |
-| 03:00 | **martins10530**: Ride-A-Pet Potion | **Viper_phyco**: Unicorn |
-| 03:00 | **8Tamiki8**: Pupcicle | **C4rla_WasTaken**: Count Slothula |
-| 03:00 | **abbyissocool_lol**: Crystal Egg ×5 | **Toesnailsandfeet**: Scarlet Butterfly |
-| 03:00 | **sueoak3**: Fallow Deer (NFR) | **waibhilovegwen**: Turtle (FR) |
-| 03:00 | **lovealleycats**: Balloon Unicorn | **disapp6ar**: Balloon Unicorn (FR) |
-| 03:00 | **blackcherrybooom**: Goose (NFR), Brown Bear (NFR), 2022 Birthday Party Horn | **k1tty_goals**: Alpaca (NFR) |
-| 03:00 | **niceplayeruwu**: Ride-A-Pet Potion | **iise_lov**: Garden Egg ×6 |
+| 03:10 | **Mstefcoo1**: Cryptid (NR), Cryptid (FR), Goose (FR) | **Slyctix**: Haetae (N) |
+| 03:10 | **XxwizzizxX**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **MM234861**: Copycat, Giant Anteater (R) |
+| 03:10 | **ngisepmobil2**: Arctic Fox ×2 | **yeicoplks**: Unicorn (MFR) |
+| 03:10 | **szvitorr**: Hooray Pink Mega Neon Paint | **pankrasiia**: Paint Sealer ×10 |
+| 03:10 | **s3mpai8**: Cotton Candy Hat | **pankrasiia**: Paint Sealer ×10 |
+| 03:10 | **Nvllixy**: Blue Cat Ear Headphones | **pankrasiia**: Paint Sealer ×12 |
+| 03:10 | **jxzhsxhp**: Fly-A-Pet Potion | **xv1evx**: Stygian Owl (M), Sasquatch (NFR) |
+| 03:10 | **Shadx_1553**: Siamese Cat (MFR) ×3, Cow (MFR) ×2, Goat (MFR), Hot Doggo (MFR) | **Celeste884**: Haetae (MFR) |
+| 03:10 | **AshlynT402**: Cow (MFR), Evil Unicorn (R), Honey Badger (MR), Cow (NFR), Pink Cat (NR), Turtle (FR) ×2 | **elpro2007mn**: Shadow Dragon (FR) |
+| 03:10 | **cami160313**: Haetae (R), Frost Unicorn (FR) | **Y4r3tzy09**: Haetae (FR), Lion Cub (FR), Warthog (M), Fly-A-Pet Potion |
+| 03:10 | **elcob65**: Fly-A-Pet Potion ×6 | **samuelcrak265**: Strawberry Hatchlings |
+| 03:10 | **Babyofy5**: Haetyphoon ×2 | **NoAoyama**: Ice Cream Hermit Crab, Chocolate Dutch Guinea Pig ×2 |
+| 03:10 | **Sav2717amvgg**: Santa Hat, Elf Hat, Elf Shoes, Elf Bandana | **xxjell0_frootxx**: Strawberry Tortle |
+| 03:10 | **Arcyyicyy**: Fallow Deer (MFR), 2022 Birthday Party Hat | **KaydenPlayzGames775**: Siamese Cat (N), Cherry-On-Top, Werewolf (R) |
+| 03:10 | **Pia_ditzon**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Glowbyz1**: Flash Weasel |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
