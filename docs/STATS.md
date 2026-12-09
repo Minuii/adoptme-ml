@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 14:46 UTC by the scrape workflow._
+_Updated 2026-12-09 14:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 14:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 79,486 | 2026-12-09T14:45 |
-| elve | 29 | 140,217 | 2026-12-09T14:46 |
+| amvgg | 29 | 79,857 | 2026-12-09T14:55 |
+| elve | 29 | 141,107 | 2026-12-09T14:55 |
 
-## AMVGG completed trades: 136,264 total
+## AMVGG completed trades: 136,314 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 2,223 |
+| 2026-12-09 | 2,273 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 14:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:45 | **addmeon_mymain**: Fairy Bat Dragon (MFR), Orchid Butterfly (R), Fly-A-Pet Potion ×3 | **hipnotizwd**: Frost Dragon (FR) |
-| 14:45 | **AnaxyNaruto**: Mule ×4 | **nevezuchij234**: Fly-A-Pet Potion ×3 |
-| 14:45 | **flears_brai**: Haetyphoon ×18 | **HOUSEPARTY9809**: Strawberry Hatchlings ×4 |
-| 14:45 | **Robert_mila**: Strawberry Hatchlings | **meqwsv**: Ride-A-Pet Potion ×11 |
-| 14:45 | **lildaminii**: Strawberry Shortcake Bat Dragon (FR) | **Poppy_KAG**: Strawberry Hatchlings ×5 |
-| 14:45 | **MrToy40**: Strawberry Shortcake Bat Dragon (FR) ×3, Strawberry Shortcake Bat Dragon (F), Chocolate Chip Bat Dragon (FR), Candicorn (R) | **lildaminii**: Frost Dragon (FR) |
-| 14:45 | **WHOISY4NAA**: Pig (FR) | **15xAuroa**: Fallow Deer (FR), Fly-A-Pet Potion |
-| 14:45 | **Artofwar_Darkxwolf17**: Dalmatian (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×9, Clockwork Mouse (M), Butter Knife, Pupcake, Bee Hive, Chihuahua | **TwistedK1tty**: Hedgehog (FR) |
-| 14:45 | **Dusiboii**: Mythic Egg ×4 | **prolugot**: Fly-A-Pet Potion |
-| 14:45 | **Dusiboii**: Ocean Egg ×4 | **prolugot**: Fly-A-Pet Potion |
-| 14:45 | **Iluvcatstheyarekool**: Strawberry Shortcake Bat Dragon (R), Panda (R), Angus Calf (NR) | **Hyi_sjdj**: Strawberry Shortcake Bat Dragon (FR) |
-| 14:40 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12, Endangered Egg | **GirlXXXfq**: Ride-A-Pet Potion |
-| 14:40 | **pysugwysu**: Ride-A-Pet Potion ×6, Fly-A-Pet Potion | **Youdi_off**: Arctic Fox |
-| 14:40 | **Frenchepaw**: Emberlight, Hippogriff (R) | **Dhurka_3541**: Ride-A-Pet Potion |
-| 14:40 | **kxrinavsp**: Warthog (MR), French Bulldog (NFR), Peachick (M) | **Komo4ek_IIIePsTu**: Strawberry Hatchlings |
+| 14:55 | **ll_llllpn**: Tortoiseshell Guinea Pig (R), Red Dutch Guinea Pig (R) | **sa0irse_5**: Strawberry Hatchlings |
+| 14:55 | **TradersCart**: Frost Dragon (FR) | **No_R3gretz**: Grim Dragon (MFR), Grim Dragon (NFR), Fly-A-Pet Potion ×5 |
+| 14:55 | **Dira_7770**: Ride-A-Pet Potion, Ezo Flying Squirrel (M) | **Russian_pepa12780**: Alley Cat |
+| 14:55 | **l_nUvUn**: Fly-A-Pet Potion ×4, Pupcake (N), Chihuahua (N) | **Komo4ek_IIIePsTu**: Strawberry Hatchlings |
+| 14:55 | **kxrinavsp**: Snow Leopard (MFR), Spring Bunny Hood | **azxpredxtorn**: Strawberry Hatchlings |
+| 14:55 | **Loservamplol**: Shark Puppy (MFR), Santa Hat | **TrikruRiseismymain**: Rainbow Maker ×2 |
+| 14:55 | **l4vcina**: Basic Egg ×15 | **BloodMoonTzy**: Retired Egg ×9 |
+| 14:55 | **123No_Name123456**: Throwback Egg ×18 | **drr1h**: Retired Egg ×12 |
+| 14:55 | **horrr_owiw**: Cabbit (NFR), Strawberry Hatchlings (R) | **raven_rampag**: Cryptid (FR) |
+| 14:55 | **nishimiya2234**: Ezo Flying Squirrel ×12 | **Soobin_c4kes**: Ride-A-Pet Potion |
+| 14:55 | **okayyyy352**: Ride-A-Pet Potion ×9 | **pipeminhola**: Strawberry Hatchlings |
+| 14:55 | **Arcyyicyy**: Shark Puppy (NR) | **Kareem76863**: Goose (R) |
+| 14:55 | **Hdhdjdkd032**: Arctic Reindeer (FR), Cow (NFR), Dalmatian, Kangaroo (R), Siamese Cat | **mimoiroblox1**: Owl (FR) |
+| 14:55 | **kekeasd1**: Pig (FR), Unicorn (NFR) | **16kmfh**: Candicorn (R) |
+| 14:55 | **umerv_tualete**: Cow (FR), Strawberry Hatchlings (FR), Strawberry Tortle (FR), Gargoyle (MFR), St Bernard (MFR), Chocolate Dutch Guinea Pig (NR), Cerberus (NR), Ballet Swan (R), Cuddly Candle (NFR), Alley Cat (R), Monkey (NFR), Black Moon Bear (NFR) | **Lisiwiews1234**: Cryptid |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
