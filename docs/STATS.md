@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 13:25 UTC by the scrape workflow._
+_Updated 2026-12-09 13:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 13:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 76,817 | 2026-12-09T13:25 |
-| elve | 29 | 135,475 | 2026-12-09T13:25 |
+| amvgg | 29 | 76,977 | 2026-12-09T13:30 |
+| elve | 29 | 135,495 | 2026-12-09T13:30 |
 
-## AMVGG completed trades: 135,976 total
+## AMVGG completed trades: 136,000 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 1,935 |
+| 2026-12-09 | 1,959 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 13:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:25 | **Megansuperwales**: Admin Vision Glasses | **adoptmetrade_1827**: Pet Handler Pro Certificate |
-| 13:25 | **HELENA_GUEMER12494**: Picnic Basket | **PastelKittengamingg**: Human Feet Shoes |
-| 13:25 | **PixiePawsTrade**: Dango Penguins ×8, Dragonfruit Fox | **Adoretinyx**: Strawberry Hatchlings |
-| 13:25 | **flears_brai**: Dragonfruit Fox (M) | **JH0YCE**: Vampire Dragon (NFR) |
-| 13:25 | **iiplxzmx_alt**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Propeller Hat, Spring Bunny Nose | **lu_chan02**: Tortoiseshell Guinea Pig |
-| 13:25 | **vlados_krash**: Pig (R), Cupid Dragon (R) | **travkaarr**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion |
-| 13:25 | **lalalala00388**: Arctic Fox (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **chrxmaxc**: Strawberry Hatchlings |
-| 13:25 | **Wolfie_GAcha00**: Solaris | **Ca0Bae**: Bunny Swirl |
-| 13:25 | **Mimi_soriialt**: Candicorn (FR), Peppermint Penguin (FR) | **LaLas_2009**: Chocolate Chip Bat Dragon (FR) |
-| 13:20 | **bigstar19902**: Ezo Flying Squirrel ×18 | **santi57974**: Ride-A-Pet Potion |
-| 13:20 | **943049209d**: Border Collie (R) | **ZzNot_VibezZ**: Crocodile (FR) |
-| 13:20 | **soy_peludito**: Admin Vision Cap | **NotSweatyOnion**: Ride-A-Pet Potion |
-| 13:20 | **Molopa5**: Cozy Mistletroll (M) | **wths1n**: Fly-A-Pet Potion ×2 |
-| 13:20 | **Mimajjhu**: Slime, Clockwork Mouse (M) | **rote_687**: Fly-A-Pet Potion |
-| 13:20 | **Erika124234**: Strawberry Hatchlings (NFR), Toaster Hat | **flears_brai**: Dragonfruit Fox (M) ×2, Ezo Flying Squirrel (M) |
+| 13:30 | **Tatoinelamignone**: Strawberry Hatchlings | **NastyaNerol**: Ride-A-Pet Potion ×11 |
+| 13:30 | **mario1209z1**: Puffer Fish (MFR), Siamese Cat (R) | **Nastikstanos_2018**: Mini Pig (R) |
+| 13:30 | **Kuro_895**: Grim Dragon (NFR), Grim Dragon (N), Ride-A-Pet Potion | **Oakley1844**: Hot Doggo (NFR) |
+| 13:30 | **bruh_677714**: Fairy Bat Dragon (FR), Owlbear (NFR) | **sleepy_s0ren**: Chocolate Chip Bat Dragon (FR) |
+| 13:30 | **sans8515**: Chocolate Dutch Guinea Pig (N) | **xXgweeii**: Frost Fury (FR) |
+| 13:30 | **Lynaticos930**: Cryptid (FR), Crocodile (R) | **BrookePopzs**: Strawberry Shortcake Bat Dragon (NFR) |
+| 13:30 | **SASHA_L0LU**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **Youalreadyknowme803**: Frost Fury (FR) |
+| 13:30 | **RBstela**: Fly-A-Pet Potion ×18 | **adoptmegolden93**: Cow (FR) |
+| 13:30 | **Ivyswrld1**: Hare (MFR), Dragonfruit Fox (MFR), Ice Cream Hermit Crab (MR), Majestic Pony (MFR), Puffer Fish (MR), Ram (MFR), Binturong (MFR), Orange Butterfly (MFR), Yeti (MR), Snowball Pet (MR), German Shepherd (MFR), Kangaroo (FR) | **tessadegroot2009**: Goose (MFR) |
+| 13:30 | **YTKA_StrayKids**: Endangered Egg ×2 | **michalovescatz**: Corgi |
+| 13:30 | **LORDOFKITTENS1**: Ride-A-Pet Potion | **ToxicwrIdx**: Crystal Egg ×18 |
+| 13:30 | **AlphaTaToxicv1047**: Border Collie | **Shynisocool**: Strawberry Hatchlings (FR) |
+| 13:30 | **floricica_0502**: Crow (FR) | **sleepy_s0ren**: Chocolate Dutch Guinea Pig (MFR), Mule (MFR), Ice Cream Hermit Crab (MFR), Brown Springer Spaniel (MFR), Turkey (MFR) |
+| 13:30 | **Sashley_fox168**: Owl (NFR), Parrot (FR), Dalmatian (FR), Tiny Wings, Fly-A-Pet Potion ×9 | **overboiled_jolmust**: Frost Dragon (NFR), Frost Dragon (FR) |
+| 13:30 | **NotSweatyOnion**: Ride-A-Pet Potion ×4, Ezo Flying Squirrel ×7 | **mhelx05**: Spring Bunny Hood |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
