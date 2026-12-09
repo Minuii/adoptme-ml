@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 12:55 UTC by the scrape workflow._
+_Updated 2026-12-09 13:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 12:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 75,852 | 2026-12-09T12:55 |
-| elve | 29 | 133,678 | 2026-12-09T12:55 |
+| amvgg | 29 | 76,013 | 2026-12-09T13:00 |
+| elve | 29 | 133,736 | 2026-12-09T13:01 |
 
-## AMVGG completed trades: 135,902 total
+## AMVGG completed trades: 135,911 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 1,861 |
+| 2026-12-09 | 1,870 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 12:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:00 | **rkzz1m**: Kangaroo (R) | **AzamatR11**: Fly-A-Pet Potion ×9 |
+| 13:00 | **Posi_tive777**: Arctic Reindeer (FR), Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×5 | **WHOISY4NAA**: Hedgehog (FR) |
+| 13:00 | **hiyuki_404**: Bunny Swirl (MR) | **strawberry_cute2347**: Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet |
+| 13:00 | **Thomatheus12**: Ancient Dragon (M) | **Hey_Dant123**: Ride-A-Pet Potion ×2 |
+| 13:00 | **xiparo**: Dragonfruit Fox ×4 | **beluga123_Y**: Fly-A-Pet Potion ×3 |
+| 13:00 | **Ghostneighbour123**: Ballet Swan (MFR), Ice Cream Cone Hat | **gag_gaag**: Jester Dragon (MFR), Elephant (R), Ride-A-Pet Potion ×3 |
+| 13:00 | **agyhxttrxp3**: Ride-A-Pet Potion ×15 | **PixiePawsTrade**: Dango Penguins ×11 |
+| 13:00 | **choosenleaf**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **xiparo**: Dragonfruit Fox ×5 |
+| 13:00 | **MorpekoMuncher**: Strawberry Shortcake Bat Dragon (FR) | **kotik_yap1**: Dragonfruit Fox (MFR), Nessie (R), Glacier Kitsune (R), Octopus (NR), Harp Seal (NR), Latte Kitsune |
 | 12:55 | **summer448345**: Dragonfruit Fox (MFR), Chocolate Dutch Guinea Pig (MR), Pretty Pony (MR), Happy Duckling (MFR), Gecko (MR), Emberlight (MFR), Hippo (MFR), Pink Betta Fish (MR), Mirai Moth (MR), Sprout Snail (MFR), Choco Penguin (MFR), Praying Mantis (M) | **drewsy234yolo**: Giant Panda (FR) |
 | 12:55 | **followmyfollowing0**: Ride-A-Pet Potion ×4 | **behwead**: Spring Bunny Hood |
 | 12:55 | **qwerty1234566543217**: Cow (FR), Ride-A-Pet Potion, Coconut Friend | **jebh82ok**: Kangaroo (NFR) |
 | 12:55 | **wragom_fikk**: Ride-A-Pet Potion ×17 | **Pepsi_Kjerring**: Candicorn (FR) |
 | 12:55 | **cristal282816**: Border Collie (R), 2022 Birthday Party Horn, Spring Bunny Hood, Tiny Wings, Fly-A-Pet Potion | **venuslvx**: Mini Pig (R) |
 | 12:55 | **pencilshere**: Peppermint Penguin | **CuteGirDaniela**: Candicorn ×2 |
-| 12:55 | **aloiv484**: Polar Bear (MFR) | **RealVeronnisaa**: Hare (MFR) |
-| 12:55 | **fairyqxfaee**: Copycat | **flower_1851**: Pet Handler Pro Certificate, Ride-A-Pet Potion ×3 |
-| 12:55 | **L_person21**: Cryptid (R) | **amerikayaaaah**: Fairy Bat Dragon (R), Jester Dragon (NFR), Candicorn ×2, Golden Rat (NFR), Many Mackerel, Spring Bunny Hood, Red Dutch Guinea Pig, Goth Shoes, Fly-A-Pet Potion, Sushi Skateboard, Copter Hat, Tree Kangaroo, Ride-A-Pet Potion ×3, Raccoon (MR), White Sand Dollar (R) |
-| 12:55 | **AD0RBS_EMMY**: Groundhog (MFR), Winged Horse (R) | **nardoii**: German Shepherd (MFR), French Bulldog (MFR), Panda (MFR), Black Springer Spaniel (MFR) |
-| 12:55 | **soy_peludito**: Bobageist (M) | **dian_diW**: Ride-A-Pet Potion |
-| 12:55 | **katya_dura781**: Royal Capuchin Monkey (NFR) | **wths1n**: Fly-A-Pet Potion ×2 |
-| 12:55 | **sun1zzzo**: Ride-A-Pet Potion | **franek1234444444**: Leopard Cat, S'mores Raccoon |
-| 12:55 | **pwe_eee**: Ride-A-Pet Potion, Retired Egg ×17 | **nastya_lera7**: Quokka (N) |
-| 12:55 | **ianbpb8**: Candicorn (FR) | **altttaaaaacccaa**: Arctic Dusk Dragon (NFR), Fly-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
