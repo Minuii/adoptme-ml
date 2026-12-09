@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 23:40 UTC by the scrape workflow._
+_Updated 2026-12-09 23:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 23:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 98,192 | 2026-12-09T23:40 |
-| elve | 29 | 174,798 | 2026-12-09T23:40 |
+| amvgg | 29 | 98,367 | 2026-12-09T23:45 |
+| elve | 29 | 174,861 | 2026-12-09T23:46 |
 
-## AMVGG completed trades: 138,286 total
+## AMVGG completed trades: 138,290 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 4,245 |
+| 2026-12-09 | 4,249 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,6 +39,10 @@ _Updated 2026-12-09 23:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:45 | **444_asleep**: Alpaca (R), Latte Kitsune (NFR) | **zombgfie**: Lynx (MFR), Moonbeam Butterfly (MFR) |
+| 23:45 | **longletterstoyou**: Chihuahua (NR) | **cinnamonndoll**: Hooray (N) |
+| 23:45 | **sinalizadores**: Jester Dragon (FR), Gemstone Egg, Long Ermine Sticker | **che12young**: Fly-A-Pet Potion ×3 |
+| 23:45 | **Boypizza132**: Cupid Dragon (N), Fly-A-Pet Potion, Ride-A-Pet Potion | **atracttion**: Jekyll Hydra |
 | 23:40 | **luzanabd1**: Strawberry Shortcake Bat Dragon (FR) | **matslaayed**: Cow (R), Candicorn (R), Ballet Swan |
 | 23:40 | **tokakishi_hyuga**: Ride-A-Pet Potion | **matslaayed**: Sushi Penguin |
 | 23:40 | **limongogo_0**: Ride-A-Pet Potion | **xlilbeaunny**: Banana Hat |
@@ -50,10 +54,6 @@ _Updated 2026-12-09 23:40 UTC by the scrape workflow._
 | 23:40 | **puredl0vee**: Munchkin Cat (MFR), Halo, 2022 Birthday Party Horn | **MLOK_VIP**: Strawberry Shortcake Bat Dragon (NFR) |
 | 23:40 | **Jasmine_officially1**: Lunar Tiger (N) ×2, Pain au Chat, Dragonfly (N), Teddy Bear Friend (N), Flying Fairy | **so3swag**: Ride-A-Pet Potion |
 | 23:40 | **bloomysweetea**: Kangaroo (FR), Munchkin Cat ×3, Frost Fury (FR), Fly-A-Pet Potion ×2 | **MLOK_VIP**: Strawberry Shortcake Bat Dragon (FR) |
-| 23:40 | **DianaKoles5**: Ride-A-Pet Potion | **cchloecrichtonsecret**: Crystal Egg ×17 |
-| 23:40 | **styleem0**: Goose (R) | **e4nnria**: Ice Cream Hermit Crab (MFR) |
-| 23:40 | **XxItsYourGirlMiaxX4**: Elephant, Sea Turtle (NR) | **kaibodydump**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×6 |
-| 23:40 | **tallulahrosedayxx**: Ezo Flying Squirrel ×18 | **AndresPatato**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
