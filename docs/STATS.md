@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 23:16 UTC by the scrape workflow._
+_Updated 2026-12-09 23:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 23:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 97,389 | 2026-12-09T23:15 |
-| elve | 29 | 173,016 | 2026-12-09T23:16 |
+| amvgg | 29 | 97,708 | 2026-12-09T23:25 |
+| elve | 29 | 173,911 | 2026-12-09T23:25 |
 
-## AMVGG completed trades: 138,216 total
+## AMVGG completed trades: 138,226 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 4,175 |
+| 2026-12-09 | 4,185 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 23:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:25 | **MinnieAndYouu**: Ride-A-Pet Potion | **9Bunny6498**: Ezo Flying Squirrel ×18 |
+| 23:25 | **Andy_cg64**: Sloth (R) | **Violettetruth**: Ezo Flying Squirrel (R) |
+| 23:25 | **hukiss_i**: Ride-A-Pet Potion | **9Bunny6498**: Ezo Flying Squirrel ×10 |
+| 23:25 | **miliofrpop**: Irish Water Spaniel (MFR) | **Islaxluca**: Copycat (MFR), Sushi Penguin (MFR), Goldhorn (MFR), Chihuahua (M) |
+| 23:25 | **0BV1TOMII**: Water Opossum ×16, Moon Bear Box | **pretty_corpsed**: Ride-A-Pet Potion |
+| 23:21 | **BALLERINA_EMI**: Blue Boohoo Mega Neon Paint, Paint Sealer ×8, Golden Dragon | **lukasio90**: Ride-A-Pet Potion |
+| 23:21 | **943049209d**: Fly-A-Pet Potion ×14, Pig (R), Ride-A-Pet Potion ×2, Cattuccino | **Kathlyne450000**: Crocodile (FR), Mermicorn (R) |
+| 23:21 | **Amvgg_nul**: Black Marlin (N) | **lIlIllIIlIlIIlIlIIll**: Ezo Flying Squirrel ×4 |
+| 23:21 | **franzaine**: Yeti (MFR) | **Robloxiana_xxx2011**: Happy Clam (NFR) |
+| 23:21 | **hellenmanuela**: Parrot (FR), Snow Monkey (MFR) | **Iobotomyd**: Arctic Reindeer (NFR), Shrew (MFR), Unicorn (MFR) |
 | 23:15 | **abdoosaad**: Hyena | **UNALO0ON**: S'mores Raccoon, Cake Friend, Burger Bear, Fleur De Ice (R) |
 | 23:15 | **m4j3st1c_z3r1**: Bunny Swirl, Chihuahua, Clementine Owl, Clownfish ×2 | **dnei30fast**: Ride-A-Pet Potion |
 | 23:15 | **Queenie121254**: Chocolate Dutch Guinea Pig (MFR) | **5fr_osty**: Dragonfruit Fox (MFR) |
 | 23:15 | **mankaccmiraevb13**: 2022 Birthday Cake, Rain Cloud Hat | **bbkxrby**: Christmas Pudding Pup (NFR), Unicorn Horn, Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 23:15 | **wikasais**: Chocolate Chip Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (R) | **OscarSantiss**: Parrot (FR) |
-| 23:15 | **edithsbazinga**: Halo | **prettypink123a**: 2022 Birthday Cake |
-| 23:15 | **Siena713**: Pandaguin Glooptodog | **prettypink123a**: Badger |
-| 23:15 | **DrkeeYT**: Pet Handler Pro Certificate | **XxNikollxX5**: Snowball Pug (NFR) |
-| 23:15 | **edithsbazinga**: Owl (MFR), Candyfloss Chick (MFR), Ice Cream Cone Hat | **nikolasitobbe**: Balloon Unicorn (MFR) |
-| 23:15 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12 | **thyum_56**: Ride-A-Pet Potion |
-| 23:15 | **lovelygirlheha**: Strawberry Shortcake Bat Dragon (NFR), Rain Cloud Hat, Harp Seal (N) | **cuteheqrtz**: Balloon Unicorn (FR) |
-| 23:11 | **stefkazzz**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3, Pet Handler Pro Certificate | **xxmastercroxX2**: Pig (FR) |
-| 23:11 | **Ilyastyconne**: Turtle (NFR) | **acac2c**: Chocolate Chip Bat Dragon (FR) |
-| 23:11 | **Odd_One357**: Ride-A-Pet Potion | **cinnamonndoll**: Hooray Pink Mega Neon Paint |
-| 23:11 | **morze68**: Owlbear (MFR), Brown Bear (MFR), Candy Hare (MFR), Harp Seal (MFR), Harp Seal (M), Moon Rabbit (MFR), Unicorn (MFR), Shark Puppy, Spring Bunny Hood, Ride-A-Pet Potion | **3SLYOUSSEF**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
