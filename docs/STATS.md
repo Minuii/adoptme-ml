@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 07:01 UTC by the scrape workflow._
+_Updated 2026-12-09 07:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 07:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 65,064 | 2026-12-09T07:00 |
-| elve | 29 | 113,527 | 2026-12-09T07:01 |
+| amvgg | 29 | 65,334 | 2026-12-09T07:11 |
+| elve | 29 | 114,239 | 2026-12-09T07:10 |
 
-## AMVGG completed trades: 135,047 total
+## AMVGG completed trades: 135,064 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 1,006 |
+| 2026-12-09 | 1,023 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 07:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:01 | **uehkkgfcg**: Harp Seal (M) | **Mafers_890**: 2022 Birthday Cake, Unicorn Backpack |
-| 07:01 | **KPKabize**: Frost Dragon (FR), Teddy Bear Friend (M) | **klaythomp08**: Copycat (MFR) ×3 |
-| 07:01 | **wixxoql**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×5, Pet Handler Pro Certificate | **piripitiflautica2309**: Crocodile (FR) |
-| 07:01 | **tonysciela**: Dragonfruit Fox (N), Siamese Cat | **dvmbliz**: Harp Seal (N), 2022 Birthday Cake |
-| 07:01 | **Deamh_1**: Giant Panda (FR), Unicorn Horn, Jellyfish (FR), Pancake Stack, Elephant (FR) | **traumabruises**: Peppermint Penguin (NFR), Goose (NFR), Flash Weasel, Owlbear, Jumpscare (M) |
-| 07:01 | **BubicaAndSofia**: African Wild Dog (FR), Dalmatian (FR), Glormy Hound, Fly-A-Pet Potion | **usrnessa**: Owl (FR) |
-| 07:01 | **Briannadookiefart**: Cow (FR), Maine Coon (NFR) | **Eugenia873**: Kangaroo (NFR) |
-| 07:01 | **zarmeowz**: Tiny Wings | **Alina_IdkxP**: Munchkin Cat |
-| 07:01 | **cow_lover123gaming**: Dragonfruit Fox ×9 | **Monkeys_fly777**: Strawberry Hatchlings |
-| 07:01 | **ovwi928524at**: Fennec Fox (MFR), Oakee (M), Purrowl ×2 | **Renn112218**: Fly-A-Pet Potion |
-| 06:55 | **00099hh1**: Unicorn Horn | **NjOjwIvjTxQ**: Kangaroo (FR) |
-| 06:55 | **gabsotuff**: Fairy Bat Dragon (FR) | **CAXAPOKmrgx**: Sakura Spirit (NR), Rainbow Dragon, Discosplosion |
-| 06:55 | **kkaid3nx**: Flamingo (FR), Border Collie | **vlasto4ka0**: Alpaca (FR) |
-| 06:55 | **CharleneLikeDucks**: Strawberry Hatchlings | **genesis_5098**: Dragonfruit Fox ×8 |
-| 06:50 | **Inganta07**: Fly-A-Pet Potion, Chihuahua ×2 | **whosliae**: Latte Kitsune |
+| 07:06 | **00099hh1**: Cow (NFR) | **Diablita_kunxd20**: Cow (FR) ×2, Fly-A-Pet Potion |
+| 07:06 | **xiparo**: Dragonfruit Fox ×7 | **ikabackflip**: Strawberry Hatchlings |
+| 07:06 | **Diablita_kunxd20**: Polar Bear | **getsdar**: Ride-A-Pet Potion ×3 |
+| 07:06 | **hudware**: Ride-A-Pet Potion, Chihuahua (N), Chicken, Clementine Owl (N) | **ppradiance55**: Jousting Horse (R) |
+| 07:06 | **Angelbatista_me2**: Halloween Golden Mummy Cat (MFR), Cute-A-Cabra (M), Hamster (M) | **platimun126**: Unicorn (MFR) |
+| 07:06 | **Duality_RBLX**: Strawberry Hatchlings (NFR), Ride-A-Pet Potion, Pupcicle | **paraparcosas897**: Strawberry Hatchlings (NFR) |
+| 07:06 | **rycnqdq**: Munchkin Cat (NR) | **kjm_5741**: Water Rabbit (MR), Great Pyrenees (MFR) |
+| 07:06 | **Astro_Queen2749**: Ride-A-Pet Potion ×2 | **elchris2008**: Dragonfruit Fox (FR) |
+| 07:06 | **mnxwqya**: Teddy Skele ×4, Hugging Egg ×4, Panda Pal ×4, Unicorn Plush, Zombie Buffalo Plush | **JONZAL_HUMAN**: Cow (FR) |
+| 07:06 | **Rd2wmo0n**: Jester Dragon (MFR), Frost Fury (MFR) | **c_ischeese**: Cryptid |
+| 07:06 | **lkmsdfw**: Balloon Unicorn (FR) | **BunnyTheDitto**: Mini Pig (FR), Cow (FR) ×2, Turtle (FR), Peppermint Penguin (FR) |
+| 07:06 | **QiQi_123aaa45**: Tilcayo | **Yukitooo123**: Ride-A-Pet Potion ×15 |
+| 07:06 | **Inganta07**: Ride-A-Pet Potion | **ppradiance55**: Chicken |
+| 07:06 | **Inganta07**: Fly-A-Pet Potion | **Kitterina2**: Reindeer (FR) |
+| 07:06 | **RyukkHolder**: Goose (FR), Cow (FR), Peppermint Penguin (FR), Turtle (FR) ×2, Kangaroo (FR) ×3, Jester Dragon (NR), Albino Monkey (FR), Rain Cloud Hat, Unicorn (M) | **Yakubiso**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
