@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 00:25 UTC by the scrape workflow._
+_Updated 2026-12-09 00:30 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 00:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 51,933 | 2026-12-09T00:25 |
-| elve | 29 | 91,074 | 2026-12-09T00:25 |
+| amvgg | 29 | 52,109 | 2026-12-09T00:30 |
+| elve | 29 | 91,094 | 2026-12-09T00:30 |
 
-## AMVGG completed trades: 134,146 total
+## AMVGG completed trades: 134,160 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 105 |
+| 2026-12-09 | 119 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 00:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:30 | **chapa4ka579**: Musk Ox ×17, Gecko | **Cheeky_Chops221**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 00:30 | **BuenosDias1111**: Hedgehog (FR), Fairy Bat Dragon (FR), Peppermint Penguin (NFR), Candyfloss Chick (NFR) | **fwthaclout**: Frost Dragon (FR), Arctic Fox (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 00:30 | **mandasd34**: Zombie Wolf | **getsdar**: Ride-A-Pet Potion |
+| 00:30 | **Girliejuststfu**: Halloween Golden Mummy Cat (N) | **MoonintheEarth_Luna**: Paint Sealer ×9 |
+| 00:30 | **Galaxy_Princess8908**: Christmas Pudding Pup ×2, Ride-A-Pet Potion ×2 | **Girliejuststfu**: Munchkin Cat (FR) |
+| 00:30 | **magzwy**: Rainbow Maker, Hare | **kaylamicmi**: Red Dutch Guinea Pig (MFR) |
+| 00:30 | **XccarrottX**: Fly-A-Pet Potion | **elproXD_7v7**: Pet Handler Pro Certificate |
+| 00:30 | **Colossious**: Pet Handler Pro Certificate ×2 | **elproXD_7v7**: Hooray ×16 |
+| 00:30 | **l0ve1y_br00k**: Frost Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Rainbow Maker, Strawberry Hatchlings | **C0okie_girl08**: Giraffe (FR) |
+| 00:30 | **Diablita_kunxd20**: Arctic Reindeer (FR), Dalmatian (FR), Fly-A-Pet Potion | **rodriiiii_xd**: Evil Unicorn (FR) |
+| 00:30 | **TrvstedEmX**: Chihuahua ×10 | **Vexvzr**: Fly-A-Pet Potion |
+| 00:30 | **KazzuhaaAzz**: Haetyphoon (MFR) | **juunxxg**: Latte Kitsune (MFR) |
+| 00:30 | **chapa4ka579**: Gecko ×6, Admin Abuse Egg | **fluffybunniii8**: Fly-A-Pet Potion |
+| 00:30 | **diana6363773**: Sakura Spirit (FR), Phantom Dragon (FR), Dodo (NFR) | **pupgenderr**: Candicorn (FR) |
 | 00:25 | **beblessed037**: Lion (R) | **Just_Izzy03**: Strawberry Hatchlings, Ride-A-Pet Potion |
-| 00:25 | **EnderSlasherZ**: Ezo Flying Squirrel (N) ×2 | **Shroomy_shrooms1**: Ride-A-Pet Potion |
-| 00:25 | **caIImeyourangeI**: Balloon Unicorn (FR), Rain Cloud Hat | **Gould_dv66**: Caterpillar (MFR) |
-| 00:25 | **shadowmillk_cookie19**: Ezo Flying Squirrel ×15 | **Imcool1257lol**: Ride-A-Pet Potion |
-| 00:25 | **Berryavenueslag**: Winged Tiger (MFR), Caterpillar (MFR), Glormy Leo (NFR) | **Gould_dv66**: Hot Doggo (MFR) |
-| 00:25 | **jabotama12**: Candicorn (FR) | **Reasouru**: Copycat (R), Copycat, Swan (NFR) |
-| 00:25 | **heyytherelol06**: Dango Penguins (R), Hammerhead Shark (MFR) | **bubblesisnotpink**: Christmas Pudding Pup (R) |
-| 00:25 | **tryadoptme1**: Gingerbread Mansion, RGB Monster Truck | **SunfIower_playz**: Ride-A-Pet Potion |
-| 00:25 | **katniss_drawing**: Frosty Glow Mega Neon Paint | **Xxhund_bikjexX**: Ride-A-Pet Potion |
-| 00:25 | **Puppylover227331**: Blue Boohoo Mega Neon Paint | **Xxhund_bikjexX**: Ride-A-Pet Potion |
-| 00:25 | **kaylamicmi**: Chocolate Chip Bat Dragon (FR) ×3, Slimingo (N), Show Pony (MR), Dragonfruit Fox | **ValikLapochka**: Goat (MFR), Peppermint Penguin (R) |
-| 00:25 | **Tsukkii_0011**: Chihuahua (N) | **Dominica07276**: Chihuahua ×4 |
-| 00:25 | **einhorn_josie8**: Ezo Flying Squirrel (N) | **Shroomy_shrooms1**: Sneak Weasel (M) |
-| 00:25 | **pollosmvg3**: Strawberry Hatchlings, Fly-A-Pet Potion, Mrs. Whiskerpips (N) | **einhorn_josie8**: Albino Monkey (FR) |
-| 00:25 | **ayeeeAva**: Cobra (MFR) | **painkissed**: Red Squirrel (MFR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
