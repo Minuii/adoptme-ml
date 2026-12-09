@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 21:56 UTC by the scrape workflow._
+_Updated 2026-12-09 22:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 21:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 94,784 | 2026-12-09T21:55 |
-| elve | 29 | 168,199 | 2026-12-09T21:55 |
+| amvgg | 29 | 94,939 | 2026-12-09T22:00 |
+| elve | 29 | 168,286 | 2026-12-09T22:01 |
 
-## AMVGG completed trades: 137,965 total
+## AMVGG completed trades: 137,971 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 3,924 |
+| 2026-12-09 | 3,930 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,6 +39,12 @@ _Updated 2026-12-09 21:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:00 | **Artem_21a2**: Frost Dragon (FR), Border Collie (MFR), Cow (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×8, Capybara (NR) | **l7y**: Owl (NFR) |
+| 22:00 | **kytsune7777**: Hamster ×2, Pain au Chat, Dire Wolf (N), Toasty Red Panda | **Vikakelera**: Ride-A-Pet Potion |
+| 22:00 | **1264Foxs**: Goose (FR), Dalmatian (FR) | **D3mon_lil**: Goose (NFR) |
+| 22:00 | **cazzy123abc**: Unicorn Ducky (MR) | **Vikakelera**: Ride-A-Pet Potion |
+| 22:00 | **rainthatxx**: Christmas Egg, Unicorn (NFR) | **kaylamicmi**: Vampire Dragon (NFR) |
+| 22:00 | **84382g**: Fly-A-Pet Potion ×13 | **CuteGirDaniela**: Turtle (FR) |
 | 21:55 | **84382g**: Fly-A-Pet Potion ×4 | **Masha1I40**: Arctic Fox |
 | 21:55 | **WORTHY4_KAT**: Toaster Hat | **dollxx_zz**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 |
 | 21:55 | **karamelka486**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **Chxssxn**: Hedgehog (R), Hyena (NR), Irish Water Spaniel (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Butter Knife |
@@ -48,12 +54,6 @@ _Updated 2026-12-09 21:56 UTC by the scrape workflow._
 | 21:55 | **L_person21**: Frost Dragon | **ChilicheeseONtopss**: Owl, Halo, Unicorn Horn, Rain Cloud Hat, Copycat, Platypus, Pet Handler Pro Certificate |
 | 21:55 | **AshASHI3**: Copycat (FR), Chocolate Dutch Guinea Pig | **pretty_corpsed**: Arctic Fox |
 | 21:55 | **frx_kingdu13**: Strawberry Shortcake Bat Dragon (FR), Candicorn (NFR), 2022 Birthday Cake, Albino Monkey (FR) | **jypit0410j**: Evil Unicorn (FR), Halo |
-| 21:55 | **poke_balz**: Brown Bear (NFR) | **akeks_74**: Snow Owl (MFR), Slothula Transformation Animated Sticker |
-| 21:55 | **Sadhappy303**: Parrot (FR), Hot Doggo, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **nurik819**: Owl (FR) |
-| 21:55 | **Agustin_xd2009**: Puffer Fish (MFR) | **its_alina2456**: Elephant (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 21:55 | **telovechek**: Harp Seal (N), Winter Fawn (M), Hare, Chihuahua, Mighty Haetyphoon Animated Sticker | **Kore_Music**: Munchkin Cat (R) |
-| 21:55 | **dedeprodc**: Strawberry Shortcake Bat Dragon (FR) | **dquispe1984**: Cabbit (FR), Fly-A-Pet Potion ×10, Ride-A-Pet Potion |
-| 21:55 | **Iobotomyd**: Dango Penguins ×2, Dragonfruit Fox, Dango Penguins (R) ×2, Dragonfruit Fox (R) ×2, Majestic Pony (R), Latte Kitsune (FR), Latte Kitsune ×2, Polar Bear, Brown Bear ×2, Aurora Fox, Unicorn (NR), Polar Bear (FR) | **igaao**: Candy Hare (MFR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
