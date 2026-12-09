@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 09:01 UTC by the scrape workflow._
+_Updated 2026-12-09 09:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 09:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 68,670 | 2026-12-09T09:00 |
-| elve | 29 | 119,644 | 2026-12-09T09:01 |
+| amvgg | 29 | 68,963 | 2026-12-09T09:11 |
+| elve | 29 | 120,395 | 2026-12-09T09:10 |
 
-## AMVGG completed trades: 135,330 total
+## AMVGG completed trades: 135,351 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 1,289 |
+| 2026-12-09 | 1,310 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 09:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:00 | **star_adelina**: Candicorn, Ride-A-Pet Potion | **rycnqdq**: Fly-A-Pet Potion ×9 |
-| 09:00 | **C2222BA**: Cow (R), Pig (FR) | **sunnieFlow**: Strawberry Hatchlings ×4 |
-| 09:00 | **zvfyfyf**: Mochi Meow (M) ×2 | **wragom_fikk**: Ring-Tailed Lemur |
-| 09:00 | **Cosmo_syx**: Kangaroo (FR) ×2 | **vika777120**: Munchkin Cat, Shark Puppy (R), Pink Cat (FR), Frost Fury (FR), Ride-A-Pet Potion |
-| 09:00 | **Inganta07**: Fly-A-Pet Potion ×2, Hotdog Stand | **Cl1ff_33**: Halloween White Ghost Dragon (FR) |
-| 09:00 | **Cosmo_syx**: Kangaroo (FR) | **Zuffsa12**: Aussie Egg ×3, Fly-A-Pet Potion ×2 |
-| 09:00 | **boundedmoney**: Papa Moose (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **ZzzTrades7**: Mini Pig (R), Cow (FR), Siamese Cat (R), Great Pyrenees (MFR), Crocodile (R) |
-| 09:00 | **Cosmo_syx**: Kangaroo (FR) | **Fix00_5**: Fly-A-Pet Potion ×10 |
-| 09:00 | **anekalubitnaruto**: Owlbear (MFR) | **R_mane444**: Munchkin Cat (MFR), Spring Bunny Hood |
-| 09:00 | **Inganta07**: Ride-A-Pet Potion | **raeshiia**: Rhino |
-| 09:00 | **isabelle757683**: Werewolf | **choihardlyknowher**: Glormy Leo (NFR) |
-| 09:00 | **kambingterrgolek**: Dragonfruit Fox ×16 | **cutiepwushie**: Strawberry Hatchlings ×2 |
-| 09:00 | **Dasha_Olav**: Cryptid (R), Owl (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×6 | **hauntedbyhisdreams**: Crow (NFR) |
-| 09:00 | **peachiebunniii**: Prismatic Butterfly (N) | **rewwii_u0**: Fly-A-Pet Potion ×3 |
-| 09:00 | **angACM_M0**: Strawberry Hatchlings, Ballet Swan, Chihuahua (NR), Alicorn (R), Unicorn Ducky (N), Glyptodon Ducky (N) ×2 | **Itz_irchik2**: Werewolf (FR) |
+| 09:11 | **Cheeky_Chops221**: French Bulldog (NFR), Sabertooth (NFR), Snowball Pet (FR), Pig (F), Sheeeeep (R), Cake Friend (N), Rhino, Rubber Ducky (M) | **pepidtu**: Turtle (FR) |
+| 09:11 | **adoptmetrade_1827**: Strawberry Hatchlings (FR), Ride-A-Pet Potion, Pet Handler Pro Certificate | **twiixw**: Elephant (R) |
+| 09:06 | **sky_lilly08**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×3 | **bubblegumrian**: Nautilus (MR) |
+| 09:06 | **Princess_AllisonJ**: Husky (NFR), Pupcake (M), German Shepherd (NFR), Moon Rabbit, Rubber Ducky (M) | **LUVS3MELON**: Owlbear (NFR) |
+| 09:06 | **Fan_Bogatyrat**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Ginger Cat (NR) | **itzrobloxgamixalice**: Frost Fury (F) |
+| 09:06 | **m4ochiii**: Owl (FR), Ride-A-Pet Potion | **stwrpbs**: Owl |
+| 09:06 | **Car1os_xd**: Strawberry Shortcake Bat Dragon (NFR) ×2 | **CredibleEmaballerina**: Frost Dragon (FR) |
+| 09:06 | **4dwesiree**: Cryptid (NFR), Harp Seal (MFR) | **J43R0M3**: Frost Dragon (FR) |
+| 09:06 | **Chaz_Kia**: Flamingo (R), Border Collie | **gyarukuu**: Cabbit (FR) |
+| 09:06 | **RukkaaStore**: Ezo Flying Squirrel ×18 | **jejejrfdrdv**: Ride-A-Pet Potion |
+| 09:06 | **mario1209z1**: Elephant, Lion (FR), Ride-A-Pet Potion ×6 | **Youdi_off**: Cow (FR) |
+| 09:06 | **loveminari_6**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
+| 09:06 | **caxarberdok**: Lava Wolf (FR) ×2, Fly-A-Pet Potion ×16 | **notiamjhom**: Cow (FR) |
+| 09:06 | **muniradypa**: Rhino ×6 | **deadrailsking310**: Ride-A-Pet Potion ×6 |
+| 09:06 | **Reizauer**: Alpaca (R), Royal Mistletroll (R) | **deadpo0l293**: Chocolate Chip Bat Dragon (R) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
