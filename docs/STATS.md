@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 23:26 UTC by the scrape workflow._
+_Updated 2026-12-09 23:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 23:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 97,708 | 2026-12-09T23:25 |
-| elve | 29 | 173,911 | 2026-12-09T23:25 |
+| amvgg | 29 | 97,848 | 2026-12-09T23:30 |
+| elve | 29 | 173,940 | 2026-12-09T23:30 |
 
-## AMVGG completed trades: 138,226 total
+## AMVGG completed trades: 138,248 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 4,185 |
+| 2026-12-09 | 4,207 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 23:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:25 | **MinnieAndYouu**: Ride-A-Pet Potion | **9Bunny6498**: Ezo Flying Squirrel ×18 |
-| 23:25 | **Andy_cg64**: Sloth (R) | **Violettetruth**: Ezo Flying Squirrel (R) |
-| 23:25 | **hukiss_i**: Ride-A-Pet Potion | **9Bunny6498**: Ezo Flying Squirrel ×10 |
-| 23:25 | **miliofrpop**: Irish Water Spaniel (MFR) | **Islaxluca**: Copycat (MFR), Sushi Penguin (MFR), Goldhorn (MFR), Chihuahua (M) |
-| 23:25 | **0BV1TOMII**: Water Opossum ×16, Moon Bear Box | **pretty_corpsed**: Ride-A-Pet Potion |
-| 23:21 | **BALLERINA_EMI**: Blue Boohoo Mega Neon Paint, Paint Sealer ×8, Golden Dragon | **lukasio90**: Ride-A-Pet Potion |
-| 23:21 | **943049209d**: Fly-A-Pet Potion ×14, Pig (R), Ride-A-Pet Potion ×2, Cattuccino | **Kathlyne450000**: Crocodile (FR), Mermicorn (R) |
-| 23:21 | **Amvgg_nul**: Black Marlin (N) | **lIlIllIIlIlIIlIlIIll**: Ezo Flying Squirrel ×4 |
-| 23:21 | **franzaine**: Yeti (MFR) | **Robloxiana_xxx2011**: Happy Clam (NFR) |
-| 23:21 | **hellenmanuela**: Parrot (FR), Snow Monkey (MFR) | **Iobotomyd**: Arctic Reindeer (NFR), Shrew (MFR), Unicorn (MFR) |
-| 23:15 | **abdoosaad**: Hyena | **UNALO0ON**: S'mores Raccoon, Cake Friend, Burger Bear, Fleur De Ice (R) |
-| 23:15 | **m4j3st1c_z3r1**: Bunny Swirl, Chihuahua, Clementine Owl, Clownfish ×2 | **dnei30fast**: Ride-A-Pet Potion |
-| 23:15 | **Queenie121254**: Chocolate Dutch Guinea Pig (MFR) | **5fr_osty**: Dragonfruit Fox (MFR) |
-| 23:15 | **mankaccmiraevb13**: 2022 Birthday Cake, Rain Cloud Hat | **bbkxrby**: Christmas Pudding Pup (NFR), Unicorn Horn, Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 23:15 | **wikasais**: Chocolate Chip Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (R) | **OscarSantiss**: Parrot (FR) |
+| 23:30 | **closethedoorbruh**: Candicorn (NFR), Shrew | **cutemoonya**: Cow (FR), Arctic Fox (FR) |
+| 23:30 | **reaper_pickles**: Halloween Slime Mega Neon Paint, Rose Quartz Glow Mega Neon Paint | **ASMR_1585**: Ride-A-Pet Potion |
+| 23:30 | **obviixcerys**: Goose | **gabsotuff**: Irish Water Spaniel (NFR) |
+| 23:30 | **C_Darragh123**: Polar Bear (NR), Flaming Fox (NFR), Scarecrow Cat (MR) | **xJI_CHx**: Papa Moose (NFR) |
+| 23:30 | **Silly_koala315**: Sloth (MFR), Ginger Cat (MFR), Pomeranian (MFR), Yeti (R) | **xJI_CHx**: Cake Friend (MFR) |
+| 23:30 | **Vikitoria19590**: Catte (MFR), Jester Dragon (NFR), Fly-A-Pet Potion | **W0lf1eeee**: Cow (FR) |
+| 23:30 | **0bjectl3x**: Spring Bunny Hood | **santi57974**: Ride-A-Pet Potion, Happy Clam (R) |
+| 23:30 | **exlopal**: Winged Tiger (MFR), Pig (R) | **kaylamicmi**: Rainbow Maker ×2, Rain Cloud Hat, Ram (MFR) |
+| 23:30 | **Duskberrr**: Crystal Egg ×17 | **dasha_123qwr**: Ride-A-Pet Potion |
+| 23:30 | **nesslixi**: Paint Sealer | **CarlotaLOLXD20**: Clockwork Mouse ×4 |
+| 23:30 | **Yamenzoj**: Blue Jay (M) | **coolgamergirl0091**: Ride-A-Pet Potion ×2 |
+| 23:30 | **Moonlit_floor3**: Chihuahua (N) | **M1ekyfxzz**: Vanilla Penguin |
+| 23:30 | **Nvllixy**: Rain Hat | **Sloth_poppy1**: Mochi Meow (N) |
+| 23:30 | **MasterJordan11**: Shark Puppy (R) | **starfire_33334**: Pet Handler Pro Certificate ×6 |
+| 23:30 | **Ryuchoaa**: Firefly (MFR), 2022 Birthday Confetti Cannon | **Yannacel**: Peppermint Penguin (FR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
