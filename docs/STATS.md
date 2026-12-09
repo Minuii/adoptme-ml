@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 05:46 UTC by the scrape workflow._
+_Updated 2026-12-09 05:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 05:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 62,679 | 2026-12-09T05:45 |
-| elve | 29 | 109,526 | 2026-12-09T05:46 |
+| amvgg | 29 | 62,988 | 2026-12-09T05:55 |
+| elve | 29 | 110,286 | 2026-12-09T05:55 |
 
-## AMVGG completed trades: 134,902 total
+## AMVGG completed trades: 134,928 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 861 |
+| 2026-12-09 | 887 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 05:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:35 | **aabeeyg**: Cryptid (FR), Cow (FR), Tiny Wings | **No_6767o**: Crow (FR) |
-| 05:35 | **yuinacompteban**: Siamese Cat (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **obv1crocsinn**: Turtle (FR) |
-| 05:35 | **Jumpalmighty396**: Strawberry Hatchlings ×2, Jester Dragon (R) | **t1mskyy**: Angel Wings |
-| 05:35 | **Celeste884**: Dango Penguins (MFR), Jester Dragon (MFR), Tuxedo Cat (MR), Pumpkin Friend (MR), Strawberry Cupcake Shoes | **kdkejwjsjd**: Strawberry Hatchlings (MFR) |
-| 05:35 | **clearlythorn**: Jester Dragon (NR), Goose | **T_01809**: Strawberry Shortcake Bat Dragon (FR) |
-| 05:35 | **cqlxtr**: Giant Panda (FR) | **bxllqve**: Strawberry Hatchlings (NFR), Cabbit (NFR) |
-| 05:35 | **XxPowerDipperxX**: Bat Dragon (FR) | **lunalovebug70**: Balloon Unicorn (FR) ×4, Balloon Unicorn (R) |
-| 05:35 | **CodehuScytheV1530**: Copycat | **cbmelissa**: Ride-A-Pet Potion ×5 |
-| 05:35 | **Mitsuri_Chan0w**: Ash Zebra (M) | **Microvains**: Fly-A-Pet Potion ×3 |
-| 05:35 | **7unziia**: Kitty Biscuit | **mariaanno4**: Pain au Chat ×4 |
-| 05:35 | **astearoids**: Tuxedo Cat (MFR), Fly-A-Pet Potion, Velocirooster | **floperaserving**: Pig (NFR) |
-| 05:35 | **xSxaz00**: Dango Penguins ×18 | **libertad1103**: Turtle (FR) |
-| 05:35 | **ii_aldrin20**: Copycat | **FifuJr282**: Unicorn (NFR) |
-| 05:30 | **rainthatxx**: Candicorn (MFR), Lamb (MFR), Cabbit | **Urf4v_earthling**: Winged Tiger (MFR) |
-| 05:30 | **HOUSEPARTY9809**: Strawberry Hatchlings ×3, Strawberry Hatchlings (R) ×3 | **rainthatxx**: Monkey King (R), Candicorn (NFR), Matcha Cat |
+| 05:55 | **Bits_rbx**: Ezo Flying Squirrel (N) ×4, Ezo Flying Squirrel ×14 | **Zinaogzina**: Peachick (M) |
+| 05:55 | **daxalikee2001**: Kangaroo (FR), Ride-A-Pet Potion ×2 | **Nastya_367367**: Arctic Fox (R), Pig (FR), Fly-A-Pet Potion |
+| 05:55 | **cabbitfann1**: Strawberry Tortle (N), Strawberry Tortle ×6 | **tradingg_account**: Candicorn (MFR) |
+| 05:55 | **danyypizza121**: Ride-A-Pet Potion ×5 | **hot_234rom**: Fallow Deer (R) |
+| 05:55 | **Pupppy457**: Dango Penguins | **chiefkeezzf**: Frosty Glow Mega Neon Paint |
+| 05:55 | **color771028**: Cryptid, Strawberry Shortcake Bat Dragon (R), Lion Cub (R) | **c_ischeese**: Balloon Unicorn (FR) |
+| 05:55 | **VintageMaxx**: Balloon Unicorn (NFR), Rain Cloud Hat | **Solnila**: Shadow Dragon (FR) |
+| 05:55 | **1x130O**: Kangaroo (NFR) | **deathhrosee**: Queen Bee (MFR) |
+| 05:55 | **rip_vanilka**: Fairy Bat Dragon (FR) | **0021xv**: Turtle (FR) |
+| 05:55 | **VanillaxxFrappy**: Cow (R), Sugar Axolotl (FR), Pet Handler Pro Certificate ×3, Halloween White Ghost Dragon (FR) | **libertad1103**: Albino Bat (MFR), Highland Cow (MR), Giant Blue Scarab (MR), Pumpkin Friend (MR), Ghost Bunny (MFR) |
+| 05:55 | **ao6ki**: Balloon Unicorn | **rkdwlgh0104**: Turtle (FR) ×4, Mini Pig (FR) |
+| 05:55 | **4cosha**: Firefly (MFR), Golden Walrus (MFR), Vanilla Penguin (MFR), Amami Rabbit (MR), Sheeeeep, Fly-A-Pet Potion | **mawifa123**: Groundhog (MFR) |
+| 05:55 | **Heybolloboom**: Shiver Wolf (MR) | **youwannagomeblad**: Happy Duckling (MR) |
+| 05:55 | **esniaPonosik25**: Fly-A-Pet Potion, Teddy Bear Friend (N) | **yuujchaan**: Pet Handler Pro Certificate |
+| 05:55 | **AL0HALILYY**: Hot Doggo | **EricSmash7**: Peppermint Penguin (FR), Pet Handler Pro Certificate ×3 |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
