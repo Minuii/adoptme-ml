@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 02:56 UTC by the scrape workflow._
+_Updated 2026-12-09 03:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 02:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 57,170 | 2026-12-09T02:55 |
-| elve | 29 | 100,158 | 2026-12-09T02:55 |
+| amvgg | 29 | 57,352 | 2026-12-09T03:00 |
+| elve | 29 | 100,248 | 2026-12-09T03:01 |
 
-## AMVGG completed trades: 134,523 total
+## AMVGG completed trades: 134,547 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 482 |
+| 2026-12-09 | 506 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 02:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:51 | **dog_COBAKS**: Strawberry Hatchlings, Pupcicle (NR) | **Melisa_lim2**: Border Collie (R) |
-| 02:51 | **GuiberPolo**: French Bulldog (MFR), Munchkin Cat | **qielul**: Cherry-On-Top |
-| 02:51 | **Kit_tblmamymav1**: Pink Cat Ear Headphones | **FunnyAnaminegirl**: Pain au Chat (R) |
-| 02:51 | **kiorama13**: Hot Doggo | **Kvas_028473**: Candicorn (FR) ×2 |
-| 02:51 | **tonysciela**: Pet Handler Pro Certificate | **alex_25girl333**: Moon Rabbit, Great Pyrenees, Happy Duckling |
-| 02:51 | **E_real0**: Strawberry Shortcake Bat Dragon (NFR) | **ST4RF1ZZ_C1D3R**: Fairy Bat Dragon (NFR), Arctic Reindeer (FR), Strawberry Hatchlings |
-| 02:51 | **Isolationxs**: Hedgehog (FR), Goose (FR) | **angelpr07**: Cryptid (FR) |
-| 02:51 | **Jellyfisyh**: Fly-A-Pet Potion, Clownfish (MR), Spring Bunny Nose | **Cwqxlly**: Queen Bee (NFR) |
-| 02:51 | **Aplushii**: Fly-A-Pet Potion ×4, Jester Dragon, Dolphin (N), Hammerhead Shark (N), Black Cab, Glyptodon | **elzqys**: Strawberry Hatchlings |
-| 02:51 | **BrianaMeyer50**: Clockwork Mouse ×6 | **Johan_adc4w**: Retired Egg ×8 |
-| 02:51 | **aabeeyg**: Halo ×2, 2022 Birthday Cake, Rain Cloud Hat, Tiny Wings | **Itsyagirlmia68**: Cryptid (FR) |
-| 02:51 | **Irma16k**: Giant Panda (FR), Haetae (R), Alpaca (F), Moon Rabbit (N), Dragonfruit Fox | **Lewraynzz**: African Wild Dog (R), Evil Unicorn (FR), Hot Doggo (R), Chihuahua (MFR), Frostclaw (MFR), Gold Crown |
-| 02:51 | **numberonettcfan**: Cryptid (FR) ×2 | **babibunn11**: Strawberry Hatchlings (MFR) |
-| 02:51 | **KBAC_KOLA0**: RGB Monster Truck, Candy Camper, Postie Van, Gingerbread Wings, Festive Antlers | **hkjdgkvjvjcgs**: Ride-A-Pet Potion |
-| 02:51 | **Friedb3ansAndcheese**: Cow (FR), Turtle (FR), Ride-A-Pet Potion, Cotton Candy Hat | **Ambiiixo**: Fairy Bat Dragon (NFR) |
+| 03:00 | **SparkDriftPix3lat3d2**: Shark Puppy, Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **tingsMum**: Candicorn (FR) |
+| 03:00 | **velqik**: Fly-A-Pet Potion, River Otter, Little Lamb (N) | **Cwqxlly**: Burger Bear (N) |
+| 03:00 | **Slim3_Inf3rno583**: Grim Dragon (NR), Werewolf (FR) ×3, Werewolf (R), Werewolf (NFR) | **shadowlol12783**: Balloon Unicorn (FR) |
+| 03:00 | **Alt_Skyfyre**: Chocolate Chip Bat Dragon (NFR) | **GauGauSardine**: Strawberry Shortcake Bat Dragon (NFR) |
+| 03:00 | **coffeebeanworld**: Festive Deliveries Sleigh | **Paifrennnn**: Ride-A-Pet Potion |
+| 03:00 | **rinata467728**: Poodle (N) | **GreenGirljk**: Crystal Egg |
+| 03:00 | **GauGauSardine**: Fairy Bat Dragon (FR) ×2, Strawberry Hatchlings | **E_real0**: Fairy Bat Dragon (NFR) |
+| 03:00 | **shrekssmart**: Werewolf | **iiOcxxn_Vibez**: Candicorn (R) |
+| 03:00 | **martins10530**: Ride-A-Pet Potion | **Viper_phyco**: Unicorn |
+| 03:00 | **8Tamiki8**: Pupcicle | **C4rla_WasTaken**: Count Slothula |
+| 03:00 | **abbyissocool_lol**: Crystal Egg ×5 | **Toesnailsandfeet**: Scarlet Butterfly |
+| 03:00 | **sueoak3**: Fallow Deer (NFR) | **waibhilovegwen**: Turtle (FR) |
+| 03:00 | **lovealleycats**: Balloon Unicorn | **disapp6ar**: Balloon Unicorn (FR) |
+| 03:00 | **blackcherrybooom**: Goose (NFR), Brown Bear (NFR), 2022 Birthday Party Horn | **k1tty_goals**: Alpaca (NFR) |
+| 03:00 | **niceplayeruwu**: Ride-A-Pet Potion | **iise_lov**: Garden Egg ×6 |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
