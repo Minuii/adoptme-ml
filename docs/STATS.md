@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 00:11 UTC by the scrape workflow._
+_Updated 2026-12-09 00:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 00:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 51,329 | 2026-12-09T00:11 |
-| elve | 29 | 90,146 | 2026-12-09T00:10 |
+| amvgg | 29 | 51,560 | 2026-12-09T00:15 |
+| elve | 29 | 90,195 | 2026-12-09T00:16 |
 
-## AMVGG completed trades: 134,083 total
+## AMVGG completed trades: 134,104 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 42 |
+| 2026-12-09 | 63 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 00:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:11 | **Noyniya**: Pandaguin Glooptodog (M) | **HighWay_ToN**: Ride-A-Pet Potion |
-| 00:11 | **txella_tzuyu**: Ranger Beaver (M), Hydra (MFR), Clover Cow (MFR), Wyvern (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Loves_dogsAndCats101**: Chocolate Dutch Guinea Pig (MFR) |
-| 00:11 | **Lebron_thegoat193**: Unicorn (MFR), Dodo (MFR), Ring-Tailed Lemur (MFR), Pet Handler Pro Certificate | **kaylamicmi**: Chocolate Chip Bat Dragon (NFR) |
-| 00:11 | **DuckyMuffinz**: Ride-A-Pet Potion | **6k_minss**: Admin Abuse Egg ×18 |
-| 00:11 | **XxLipton_LemonxX**: Fly-A-Pet Potion ×18 | **Kipperlekangaroo**: Cow (FR) |
-| 00:11 | **aidencool9050**: Gemstone Egg ×4 | **pixiiglitter19**: Fly-A-Pet Potion |
-| 00:11 | **12emanuel07**: Fleur De Ice (NR) | **vmpiahs**: Kitsune (NFR) |
-| 00:11 | **goodbekoncheee**: Swan (R) | **vivicacke17**: Lamb (R) |
-| 00:11 | **C0xrbin**: Frost Dragon (FR) | **Shadx_1553**: Strawberry Shortcake Bat Dragon (FR) ×5 |
-| 00:11 | **incisingg**: Hedgehog (FR), Pig (R) | **iiOcxxn_Vibez**: Goose, Chocolate Chip Bat Dragon (FR) |
-| 00:06 | **lili270811**: 2022 Birthday Party Hat, Alpaca (R) | **fuushiguros**: Sugar Glider (R), Angel Wings |
-| 00:06 | **nartxmm**: Strawberry Shortcake Bat Dragon (FR) ×2, Hedgehog (FR) | **nxilln**: Balloon Unicorn (FR) |
-| 00:06 | **rainbow10209342**: Ride-A-Pet Potion | **enmaanl0**: Kitty Biscuit, Gemstone Egg |
-| 00:06 | **kekeasd1**: Turtle (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **alyssaistuffyy**: Kangaroo (FR), Pig (FR) |
-| 00:06 | **rainthatxx**: Amethyst Penguin, Jester Dragon | **CAL1JASONx**: Strawberry Hatchlings ×7 |
+| 00:15 | **Moloko_93**: Dango Penguins, Dragonfruit Fox | **Dominica07276**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 00:15 | **XYOBEI1**: Turtle (FR), Kangaroo (R), Copycat, Fly-A-Pet Potion | **AxoloteGamerbr**: Arctic Reindeer (FR) |
+| 00:15 | **LutfianasOver**: Farm Egg, Cabbit (NFR), Royal Mistletroll (NFR), Copycat (MFR), Tio De Nadal (R), Arctic Reindeer (FR), Husky (MR) | **Moh4Zzz**: Strawberry Shortcake Bat Dragon (MFR) |
+| 00:15 | **Cristoferpro73739**: Cryptid (FR) | **hachiware_altaccount**: Mini Pig (NFR) |
+| 00:15 | **Xz_ToxicjDSparksDWar**: Border Collie | **lotiedoll**: Strawberry Hatchlings |
+| 00:15 | **luxsdomain**: Dragonfruit Fox (MFR) ×3 | **splashJuggernaut**: Copycat (MFR) |
+| 00:15 | **sincebravery**: Cabbit (NFR), Goose (R), Cherry-On-Top | **WhyAreYouSoooDumb**: Siamese Cat (MFR) |
+| 00:15 | **puppyplayz198**: Crystal Egg ×5 | **puzzlepaws01**: Ezo Flying Squirrel |
+| 00:15 | **shainikss**: Kiwi Kiwi (N) | **HighWay_ToN**: Ride-A-Pet Potion ×2 |
+| 00:15 | **Max_game751**: Teddy Bear Friend ×8, Mistletroll, Bluebottle Fly | **MusiaPushin**: Teddy Bear Friend (N) ×2 |
+| 00:15 | **molqrx**: Tilcayo | **manglespaws**: Dragonfruit Fox ×6, Glacier Kitsune (R), Latte Kitsune, Flaming Fox |
+| 00:15 | **nikolasitobbe**: Cow, Mini Pig, Tiny Wings | **rU27na**: Munchkin Cat (MFR) |
+| 00:15 | **TrikruRiseismymain**: Copycat (MFR), Dimorphodon (MFR), Pet Handler Pro Certificate | **Imatellya1**: Cryptid (FR) |
+| 00:15 | **DuckyMuffinz**: Ride-A-Pet Potion | **BALLERINA_EMI**: Paint Sealer ×18 |
+| 00:15 | **OJC_Star45**: Fly-A-Pet Potion ×18 | **Diegox_Prime2245**: Cabbit (FR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
