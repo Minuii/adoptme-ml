@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 20:01 UTC by the scrape workflow._
+_Updated 2026-12-09 20:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 20:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 90,755 | 2026-12-09T20:00 |
-| elve | 29 | 160,868 | 2026-12-09T20:01 |
+| amvgg | 29 | 91,137 | 2026-12-09T20:11 |
+| elve | 29 | 161,675 | 2026-12-09T20:10 |
 
-## AMVGG completed trades: 137,496 total
+## AMVGG completed trades: 137,518 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 3,455 |
+| 2026-12-09 | 3,477 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 20:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:00 | **Nemes_1001**: Strawberry Hatchlings (NR), Fly-A-Pet Potion ×2, Pet Handler Pro Certificate | **amiaaaa20**: Strawberry Shortcake Bat Dragon (FR) |
-| 20:00 | **graciexozo**: Gaelic Fae, Bunny (M) | **Kety222222222**: Fly-A-Pet Potion |
-| 20:00 | **Anna_Anna22800**: Bunny Swirl, Pomeranian (N), Zebra (N) | **Mashka02015**: Ride-A-Pet Potion |
-| 20:00 | **z_vmi**: Crocodile | **matejs75**: Strawberry Hatchlings (FR) |
-| 20:00 | **Kukolka2010**: Fairy Bat Dragon (FR), Fly-A-Pet Potion ×12, Ride-A-Pet Potion ×5 | **elfiltx**: Strawberry Shortcake Bat Dragon (FR) |
-| 20:00 | **m0rbid_cat**: Icy Porcupine (MR) | **pankrasiia**: Paint Sealer ×18 |
-| 20:00 | **Hailjanzz**: Ride-A-Pet Potion ×2 | **LadyEmbernora60**: Haetyphoon |
-| 20:00 | **LadyEmbernora60**: Haetyphoon ×3 | **M1NKIY**: Ride-A-Pet Potion ×7 |
-| 20:00 | **24xJoys**: Red Dutch Guinea Pig, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **LadyEmbernora60**: Ezo Flying Squirrel (M) |
-| 20:00 | **oursomeday**: Puffin (MFR), Matcha Cat (MFR), 2022 Birthday Party Hat | **traumabruises**: Bush Elephant (MFR) |
-| 20:00 | **unirkx**: Matcha Cat (MFR), Christmas Pudding Pup (MFR), Haetyphoon (MFR), Albino Bat (MFR) | **Zolombo7**: Owl (FR) |
-| 20:00 | **svqh12**: Balloon Unicorn (FR) | **Zolombo7**: Crow (FR) |
-| 20:00 | **Mightymasterlad385**: Cabbit (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6, Santa Hat, Copycat ×4 | **sarchive27**: Strawberry Shortcake Bat Dragon (MFR) |
-| 20:00 | **JEROMENPI_1**: Bunny Swirl (R) | **cinamonroll_girls0**: Crystal Egg ×12 |
-| 20:00 | **logiyafa**: Tilcayo, German Shepherd | **chocorosado**: Elephant (R) |
+| 20:11 | **Omar2002548**: Strawberry Hatchlings, Fire Foal ×17 | **FiresMiress**: Strawberry Hatchlings |
+| 20:11 | **shdhe6767**: Rainbow Maker | **jellyfish1248396**: Peppermint Penguin (R), Peppermint Penguin, Puffin |
+| 20:11 | **Rose_Shrubb**: Cheetah, Maine Coon (NR), Stray Cat Dragon (N) ×2, Teddy Bear Friend (M) | **Itz_MythicalBeauty**: Ghostly Cat (M) |
+| 20:11 | **xXlovelykylXx**: Crystal Egg ×15 | **babyunicornkitti**: Ride-A-Pet Potion |
+| 20:11 | **soy_prohalc**: Strawberry Hatchlings, Spring Bunny Nose | **mikanchip**: Border Collie |
+| 20:11 | **Aminapro111222**: Elephant | **Yaypii3**: Flaming Fox, Mule (R), Mule, Kiwi (R), Kiwi ×2, Water Rabbit (R), Water Rabbit, English Sheepdog, Ghost Dog ×2, Lynx, Count Slothula (R), Hippo (R), Shiver Wolf, Tasmanian Devil ×3 |
+| 20:11 | **angelicdreamyv**: Black Chow-Chow, Sunrise Duckling | **Vikakelera**: Ride-A-Pet Potion |
+| 20:11 | **jam0khurt**: Snowball Pug ×3 | **PixiePawsTrade**: Ride-A-Pet Potion |
+| 20:11 | **bigstar19902**: Ezo Flying Squirrel ×18 | **Candron6**: Ride-A-Pet Potion |
+| 20:11 | **krxadm3**: Crystal Egg ×18 | **3FFEGREEG**: Ride-A-Pet Potion |
+| 20:11 | **Koshka_unicore**: Ride-A-Pet Potion | **Bow_trader**: Winged Horse Sticker, Crescent Moon Head Ornament, Love Letter, Bone Wings, Aurora Fox Sticker, Arctic Dusk Dragon Sticker |
+| 20:11 | **mysleeplesswrttnpoem**: Velocirooster | **sat_228**: Jester Dragon |
+| 20:11 | **hs3231**: Pretty Pony ×3 | **samuelcrak265**: Fly-A-Pet Potion |
+| 20:11 | **itz_smurf1k**: Pet Handler Pro Certificate | **XDCookie234**: Mochi Meow (MR) |
+| 20:11 | **Galapogus7**: Pancake Stack, Bready Necklace | **samuelcrak265**: Fly-A-Pet Potion, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
