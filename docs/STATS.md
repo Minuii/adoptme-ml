@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 03:46 UTC by the scrape workflow._
+_Updated 2026-12-09 03:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 03:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 58,865 | 2026-12-09T03:45 |
-| elve | 29 | 103,077 | 2026-12-09T03:46 |
+| amvgg | 29 | 59,153 | 2026-12-09T03:55 |
+| elve | 29 | 103,876 | 2026-12-09T03:55 |
 
-## AMVGG completed trades: 134,648 total
+## AMVGG completed trades: 134,661 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 607 |
+| 2026-12-09 | 620 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 03:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:55 | **FoxyChanU3U**: Cabbit (MFR), Peppermint Penguin (R) | **MouldySugar5080**: Strawberry Shortcake Bat Dragon (MFR) |
+| 03:50 | **disparadact**: Bunny Swirl (M) | **K0LB13H**: Ostrich (MFR) |
+| 03:50 | **hmmhh8**: Fairy Bat Dragon (MFR), Border Collie (MFR), Shark Puppy (MFR), Ring-Tailed Lemur (MFR) ×2, Honey Badger (MFR), Ballet Swan (MFR) | **rabbits48484**: Parrot (MFR) |
+| 03:50 | **CloudyFalconpro4**: Sugar Glider (FR) | **archie_290**: Harp Seal (MFR) |
+| 03:50 | **josuebogarr**: Bush Elephant, Strawberry Hatchlings | **ponponturin1**: Sugar Glider |
+| 03:50 | **ezzzzyy3**: Sea Turtle | **iisunflower_sunyy**: Retired Egg ×15 |
+| 03:50 | **Colderexpert1**: Dalmatian (FR) | **Xxfortnite401kxX**: Cerberus (MFR), Elephant (R), Husky (NR) |
+| 03:50 | **cat_27637**: Goose (R) | **anewaccount460**: Cow (FR), Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 03:50 | **dnei30fast**: Strawberry Hatchlings (FR), Fly-A-Pet Potion | **cevuar**: Christmas Pudding Pup (NR) |
+| 03:50 | **Gyubeanz**: Peppermint Penguin (NFR), Turtle (R) | **wuiebitte**: Goose (NFR), Chocolate Chip Bat Dragon (FR) |
+| 03:50 | **NOXIC_FR**: Frost Unicorn (FR), Ride-A-Pet Potion | **Eldrian06**: Pancake Stack, Pink Cat Ear Headphones, Invisible Wings, Eco Brown Earth-Wizard Hat, Thinking Hat, Alien Eyes Hat, Cotton Candy Hat, Butter Knife ×4, Pirate Hat, Bewitched Hat ×2, Strawberry Shortcake Bow |
+| 03:50 | **AyiGamerUwu**: Bakeneko (M) | **NOXIC_FR**: Ride-A-Pet Potion ×2 |
+| 03:50 | **SEBASTIANYATRATOUR**: Ride-A-Pet Potion ×17, Easter 2020 Egg | **pickle_pookii**: Kangaroo (FR) |
 | 03:45 | **cutiebunnyroblox1234**: Harp Seal (MR), Alley Cat (NR) | **naivelittlebunnie**: Candicorn (NFR) |
 | 03:45 | **elcob65**: Ride-A-Pet Potion ×11 | **JCGR0bl0x**: Strawberry Hatchlings |
-| 03:45 | **Msmsmsmsjmsmsm8**: Candyfloss Chick (MFR), Chocolate Dutch Guinea Pig (M) | **Lilsx10x**: Goat (MFR), Lion Cub (MFR), Munchkin Cat (MFR) |
-| 03:45 | **aumanpu**: Halloween Evil Dachshund (MR) | **Tris_someone**: Ride-A-Pet Potion ×7 |
-| 03:45 | **SHishiiizi**: Cryptid (FR) | **raccoonybaloony**: Goose (FR), Fairy Bat Dragon (FR), Turtle (FR), Candicorn |
-| 03:45 | **Iammnessz**: Peppermint Penguin (FR), Cow (FR) ×3, Arctic Fox (MFR), Groundhog (NFR), Bald Eagle (FR), Hydra (MFR), Snowman (MFR), Robo Dog (MFR), General Sheepdog (M) | **theseller63**: Frost Dragon (FR) |
-| 03:40 | **elcob65**: Fly-A-Pet Potion ×6 | **Babyofy5**: Strawberry Hatchlings |
-| 03:40 | **Shynisocool**: Sea Turtle (M), Dire Wolf (M), Birthday Butterfly 2024 (M), Onza (M) ×2, Starfish (M), Gumball Caterpillar (M), Black-Footed Ferret (M), Little Lamb (M) | **raeshiia**: Ride-A-Pet Potion ×12 |
-| 03:40 | **Banquitogamer025**: Chocolate Dutch Guinea Pig (N) | **Altaccountamvgg1**: Ride-A-Pet Potion ×6 |
-| 03:40 | **cinnamonndoll**: Gemstone Egg | **Baki_bns8**: Crystal Egg ×8 |
-| 03:40 | **hmmhh8**: Mini Pig (MFR) | **rabbits48484**: Shark Puppy (MFR), Nessie (MFR) ×2, Ballet Swan (MFR) |
-| 03:40 | **Losiinq_Chloe**: Black Springer Spaniel, Moon Rabbit | **xxmoyzz**: Dragonfruit Fox |
-| 03:40 | **Boypizza132**: Chocolate Dutch Guinea Pig (N) | **Shebby7771**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Moon Rabbit |
-| 03:40 | **iloveadoptm547**: Wing Hang Glider | **min_chie13**: Ketchup and Mustard Jetpack |
-| 03:40 | **valentinaajuwu**: Ride-A-Pet Potion ×2 | **shark_bro100**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
