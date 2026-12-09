@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 02:30 UTC by the scrape workflow._
+_Updated 2026-12-09 02:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 02:30 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 56,353 | 2026-12-09T02:30 |
-| elve | 29 | 98,405 | 2026-12-09T02:30 |
+| amvgg | 29 | 56,663 | 2026-12-09T02:40 |
+| elve | 29 | 99,183 | 2026-12-09T02:40 |
 
-## AMVGG completed trades: 134,442 total
+## AMVGG completed trades: 134,475 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 401 |
+| 2026-12-09 | 434 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 02:30 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:25 | **C0xrbin**: Cabbit (R) | **TrvstedEmX**: Fly-A-Pet Potion ×15, Ride-A-Pet Potion ×2 |
-| 02:25 | **TiffanyKimberIy**: Copycat (MFR), Brown Bear (MFR), Turtle (FR), Sakura Spirit (NR), Parrot (FR), Kangaroo (NFR) | **notiamjhom**: Giraffe (FR) |
-| 02:25 | **areezyss**: Ride-A-Pet Potion | **1heartst4rz**: Teddy Bear Friend ×16 |
-| 02:25 | **mnxwqya**: Snowflake Potion ×5, Heart Potion, Teleportation Potion | **JONZAL_HUMAN**: Cow (FR) |
-| 02:25 | **fwthaclout**: Owl (FR), Turtle (FR), Kangaroo (FR) ×2, Nautilus (R) | **kecoze**: Frost Dragon (FR) |
-| 02:25 | **qxciine**: Pancake Stack, Jeff's Nametag, Fly-A-Pet Potion | **aryyqv**: Goat (R) |
-| 02:25 | **Thebossoflaughter**: Ride-A-Pet Potion | **Adrey0170**: Rainbow Stroller |
-| 02:25 | **m6onvr**: Glass Snowboard | **Ur_dailytrashbin**: Flying Cloud, Gyrocopter |
-| 02:20 | **cwooard_x**: Glider | **Chunli1737**: Pet Handler Pro Certificate |
-| 02:20 | **3uuer**: Fairy Bat Dragon (FR), Siamese Cat (FR) | **dozyzen**: Arctic Reindeer (FR) |
-| 02:20 | **ReadyWest**: Siamese Cat | **dnei30fast**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×15 |
-| 02:20 | **dardaruni**: Aurora Fox (NFR) | **hazahet1**: Unicorn Horn |
-| 02:20 | **Xxhund_bikjexX**: Fly-A-Pet Potion | **elproXD_7v7**: Pet Handler Pro Certificate |
-| 02:20 | **carriiieee1**: Ride-A-Pet Potion ×2, Puppeteer Hand, Gold Circle Glasses | **bubblesisnotpink**: Ezo Flying Squirrel (M) |
-| 02:20 | **Valen84532**: Elephant (R), French Bulldog (M), Fly-A-Pet Potion, Poltergeist Box ×8 | **Joelzoz**: Cow (FR) |
+| 02:35 | **closethedoorbruh**: Munchkin Cat, Fly-A-Pet Potion | **GamerMarty06_yt**: Lamb (NR), Lamb (R), Lamb |
+| 02:35 | **gtaumalesgrind**: Ezo Flying Squirrel ×18 | **MEMEelgatito**: Ride-A-Pet Potion |
+| 02:35 | **chapa4ka579**: Gecko, Tarsier ×2, Cow Calf ×2, Summer Walrus | **traumabruises**: Fly-A-Pet Potion |
+| 02:35 | **thesuperkid0**: Balloon Unicorn (FR), Balloon Unicorn | **disapp6ar**: Caterpillar (MFR), Phantom Dragon (MFR), Angel Wings, Frost Fury (MFR) |
+| 02:35 | **chapa4ka579**: Gecko, Tarsier ×2, Cow Calf ×2, Summer Walrus, Admin Abuse Egg | **traumabruises**: Fly-A-Pet Potion |
+| 02:35 | **August_lizard1217**: Ride-A-Pet Potion ×18 | **sukiwuk1**: Kangaroo (FR) |
+| 02:35 | **Arlen4uk**: Sugar Glider (R) | **dolginlao**: Kangaroo (FR), Sheeeeep (R), Owlbear |
+| 02:35 | **Gabriele143love**: Cow (R) | **Iobotomyd**: Pig ×4 |
+| 02:35 | **happytradingstrawb**: Unicorn Horn, Tiny Wings, Leopard Cat (MFR) | **samuelcrak265**: Strawberry Hatchlings ×3 |
+| 02:35 | **Rubydxmn**: Ride-A-Pet Potion | **mxruth01**: Crystal Egg ×18 |
+| 02:35 | **mxzerii**: Ride-A-Pet Potion | **mxruth01**: Crystal Egg ×18 |
+| 02:35 | **mnxwqya**: Snowflake Potion ×5, Heart Potion, Teleportation Potion | **JONZAL_HUMAN**: Cow (FR) |
+| 02:35 | **miosuin**: Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (FR) | **Nugget_Courtnee**: Parrot (FR) |
+| 02:35 | **w1shingw3llI**: Giant Panda (FR), Cryptid (R), 2022 Birthday Cake, Aurora Fox (R), Hare | **Yakubiso**: Frost Dragon (FR) |
+| 02:35 | **SirCartier410**: Chihuahua (M), Pain au Chat (M), Pterodactyl (MFR), Australian Kelpie (MFR), Emu (MFR), Seahorse (MFR), Narwhal (MFR), Yellow Butterfly (MFR) | **psychpwppy**: Kangaroo (NFR) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
