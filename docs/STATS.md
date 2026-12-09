@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 09:16 UTC by the scrape workflow._
+_Updated 2026-12-09 09:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 09:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 69,109 | 2026-12-09T09:15 |
-| elve | 29 | 120,456 | 2026-12-09T09:16 |
+| amvgg | 29 | 69,420 | 2026-12-09T09:25 |
+| elve | 29 | 121,234 | 2026-12-09T09:25 |
 
-## AMVGG completed trades: 135,352 total
+## AMVGG completed trades: 135,382 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 1,311 |
+| 2026-12-09 | 1,341 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 09:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:15 | **MrUGCfashion**: Kangaroo (NFR), Strawberry Hatchlings, Ride-A-Pet Potion | **Snoopy142501**: Chocolate Chip Bat Dragon (FR) |
-| 09:11 | **Cheeky_Chops221**: French Bulldog (NFR), Sabertooth (NFR), Snowball Pet (FR), Pig (F), Sheeeeep (R), Cake Friend (N), Rhino, Rubber Ducky (M) | **pepidtu**: Turtle (FR) |
-| 09:11 | **adoptmetrade_1827**: Strawberry Hatchlings (FR), Ride-A-Pet Potion, Pet Handler Pro Certificate | **twiixw**: Elephant (R) |
-| 09:06 | **sky_lilly08**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×3 | **bubblegumrian**: Nautilus (MR) |
-| 09:06 | **Princess_AllisonJ**: Husky (NFR), Pupcake (M), German Shepherd (NFR), Moon Rabbit, Rubber Ducky (M) | **LUVS3MELON**: Owlbear (NFR) |
-| 09:06 | **Fan_Bogatyrat**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Ginger Cat (NR) | **itzrobloxgamixalice**: Frost Fury (F) |
-| 09:06 | **m4ochiii**: Owl (FR), Ride-A-Pet Potion | **stwrpbs**: Owl |
-| 09:06 | **Car1os_xd**: Strawberry Shortcake Bat Dragon (NFR) ×2 | **CredibleEmaballerina**: Frost Dragon (FR) |
-| 09:06 | **4dwesiree**: Cryptid (NFR), Harp Seal (MFR) | **J43R0M3**: Frost Dragon (FR) |
-| 09:06 | **Chaz_Kia**: Flamingo (R), Border Collie | **gyarukuu**: Cabbit (FR) |
-| 09:06 | **RukkaaStore**: Ezo Flying Squirrel ×18 | **jejejrfdrdv**: Ride-A-Pet Potion |
-| 09:06 | **mario1209z1**: Elephant, Lion (FR), Ride-A-Pet Potion ×6 | **Youdi_off**: Cow (FR) |
-| 09:06 | **loveminari_6**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
-| 09:06 | **caxarberdok**: Lava Wolf (FR) ×2, Fly-A-Pet Potion ×16 | **notiamjhom**: Cow (FR) |
-| 09:06 | **muniradypa**: Rhino ×6 | **deadrailsking310**: Ride-A-Pet Potion ×6 |
+| 09:25 | **XiaoFaye1433**: Chocolate Chip Bat Dragon (NFR) | **itsZoestream610**: Buzzing Honeypot Hat |
+| 09:25 | **loveminari_6**: Dragonfruit Fox | **vivicacke17**: Ride-A-Pet Potion ×2 |
+| 09:25 | **Zil_her**: Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4, Vanilla Penguin (R) | **s_coki**: Dalmatian (FR) |
+| 09:25 | **Jana_ashtetic**: Cabbit (FR), Grim Dragon (R), Zombie Wolf (M), Pretty Pony (M), Jester Dragon, Kitsune (MFR) | **Markopolisen9**: Matcha Cat (MFR) |
+| 09:25 | **yourloversstaymyage3**: Dango Penguins (NR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Tutu | **Clxntneau1**: Great Pyrenees (MR) |
+| 09:25 | **know_iknowmyabc**: Owl (FR), Strawberry Shortcake Bat Dragon (NR), Strawberry Shortcake Bat Dragon (FR) | **Only_Gio123**: Strawberry Shortcake Bat Dragon (MFR) |
+| 09:25 | **spacekitten163**: Pet Handler Pro Certificate, Fly-A-Pet Potion, Ride-A-Pet Potion | **startadm0**: Spring Bunny Hood |
+| 09:25 | **adoptrade12**: Balloon Unicorn (FR) | **Hyunjinnnnnnnn143_h**: Parrot (FR) |
+| 09:25 | **MeiKei0307**: Ride-A-Pet Potion | **ff_lysmqww**: Cotton Candy Hat |
+| 09:25 | **Xx_WRAITHINFERNOSONI**: Fly-A-Pet Potion ×15 | **Robloxiand3i0y7p1c**: Dragonfruit Fox ×18 |
+| 09:25 | **AsianIceCold**: Balloon Unicorn (FR), Red Squirrel (MFR) | **slipping_penguin4**: Siamese Cat (NR), Cow (R), Chocolate Dutch Guinea Pig (MFR), Turtle (FR), Scarebear (MFR), Elephant (FR) |
+| 09:25 | **4tmzz**: Chicken, Lemonade Stand | **jsvngou**: Dango Penguins |
+| 09:25 | **ItssLizz00**: Ice Cream Hermit Crab (MFR), Brown Springer Spaniel (MR) | **spwinkllfetti**: Flash Weasel (MFR) |
+| 09:25 | **love_73659**: Ghost Kitty Backpack, Flying Fairy, Burger Bun Hat | **lololoshka_993257**: Ride-A-Pet Potion |
+| 09:20 | **YOKOZ303**: Fly-A-Pet Potion ×13 | **star_adelina**: Turtle (FR) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
