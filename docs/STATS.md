@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 07:56 UTC by the scrape workflow._
+_Updated 2026-12-09 08:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 07:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 66,731 | 2026-12-09T07:55 |
-| elve | 29 | 116,531 | 2026-12-09T07:55 |
+| amvgg | 29 | 66,872 | 2026-12-09T08:00 |
+| elve | 29 | 116,587 | 2026-12-09T08:01 |
 
-## AMVGG completed trades: 135,167 total
+## AMVGG completed trades: 135,179 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 1,126 |
+| 2026-12-09 | 1,138 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 07:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:00 | **thesuperkid0**: Cryptid (FR) | **starlight_girl1041**: Strawberry Shortcake Bat Dragon (FR) ×2 |
+| 08:00 | **lightningbolt112hehe**: Harp Seal ×2 | **piperthecat90**: Cerberus (FR), Pain au Chat (N), Chihuahua |
+| 08:00 | **NotSweatyOnion**: Ride-A-Pet Potion, Robin (N) ×2 | **nevaletugo**: Fly-A-Pet Potion |
+| 08:00 | **Fan_deJennaO**: Spring Bunny Nose | **NotSweatyOnion**: Ride-A-Pet Potion ×2 |
+| 08:00 | **DioBrando_pidr**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×10 | **Hunterjameslol1**: Flamingo (FR) |
+| 08:00 | **AL1V3D3ADG0N3**: Stygian Owl (M), Jiggly Jerboa (M), Poodle (M), Mochi Meow, Muskrat (M) | **yuujchaan**: Fly-A-Pet Potion |
+| 08:00 | **qkrbed**: Turtle (NFR) | **gh4ghufi8**: Chocolate Chip Bat Dragon (FR) |
+| 08:00 | **Kyrae_onatirade**: Rain Cloud Hat, Ride-A-Pet Potion, Pupcicle (N) | **kreker0900**: Glacier Kitsune (NFR) |
+| 08:00 | **talilols**: Dragonfruit Fox, Ginger Cat, Chihuahua | **CharleneLikeDucks**: Dragonfruit Fox |
+| 08:00 | **Ashdorae**: Crystal Egg ×18 | **HelloworldmynameisE**: Ride-A-Pet Potion |
+| 08:00 | **MeiKei0307**: Fly-A-Pet Potion | **LinasPoortoRich**: Jeff's Nametag |
+| 08:00 | **cwutiiestars**: Dragonfruit Fox (N), 2D Kitty, Flash Weasel, Kiwi Kiwi ×3 | **lisha_antat1234**: Strawberry Hatchlings |
 | 07:55 | **robloxminecraft2552**: Cattuccino (M) | **XccarrottX**: Ride-A-Pet Potion ×2 |
 | 07:55 | **Littlebob_31**: Candicorn (R), Super Age-Up Potion | **lalalalavec**: Kangaroo (FR) |
 | 07:55 | **Qwexx0ll**: Frost Dragon (FR) | **EHSTASAMKAS**: Chocolate Drop |
-| 07:55 | **Stevieicecream16**: Dragonfruit Fox (MFR) | **LuminaCinth**: Cabbit |
-| 07:55 | **jam0khurt**: Bee (NR) | **lovemycatxz**: Ride-A-Pet Potion |
-| 07:55 | **jurenemarj**: Stray Cat Dragon ×15 | **Elmasinsano_392**: Fly-A-Pet Potion |
-| 07:55 | **Abilka_lololoshka2**: Frost Unicorn | **LunitaJere**: Candicorn |
-| 07:55 | **JiminLovelysBTS**: Dragonfruit Fox (N), Dragonfruit Fox, Crystal Egg ×9 | **MarieSvensson**: Dragonfruit Fox, Chihuahua (M), Pet Handler Pro Certificate |
-| 07:55 | **carlo_pro28**: Crystal Egg ×17 | **NottJaffeth**: Ride-A-Pet Potion |
-| 07:55 | **NekitPolyakov18**: Munchkin Cat (FR), Fly-A-Pet Potion ×2, Octopus (NFR) | **Yakkuji**: Shrew (NR) |
-| 07:55 | **Waq1uxx**: Candy Flare Mega Neon Paint, Diamond Dragon, Raccoon, Three Blind Mice | **Alisenok010**: Ride-A-Pet Potion |
-| 07:55 | **Inclemnc**: Cabbit (FR), Candicorn (FR) | **MatinBoring**: Turtle (NFR) |
-| 07:55 | **CodmYbc_Kyanma**: Ezo Flying Squirrel ×2, Ride-A-Pet Potion, Penguin ×2, Sabertooth ×2, Deinonychus ×2 | **iwanttogetcrow**: Fly-A-Pet Potion |
-| 07:55 | **StarryPretzels**: Ghostly Cat (MFR) | **reykasan16**: Ezo Flying Squirrel (MFR) |
-| 07:55 | **Milkachka9998**: Rock (FR), Hooray, Ezo Flying Squirrel ×2 | **mira112709**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
