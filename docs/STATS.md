@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 03:16 UTC by the scrape workflow._
+_Updated 2026-12-09 03:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 03:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 57,851 | 2026-12-09T03:15 |
-| elve | 29 | 101,279 | 2026-12-09T03:16 |
+| amvgg | 29 | 58,182 | 2026-12-09T03:25 |
+| elve | 29 | 102,174 | 2026-12-09T03:25 |
 
-## AMVGG completed trades: 134,591 total
+## AMVGG completed trades: 134,618 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 550 |
+| 2026-12-09 | 577 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 03:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:15 | **LunaCraft356_YT1**: Jester Dragon (NFR) | **TheGamerNoob555Xd**: Strawberry Hatchlings, Jester Dragon |
-| 03:15 | **bigstar19902**: Ezo Flying Squirrel ×15 | **alvqxaa**: Ride-A-Pet Potion |
-| 03:15 | **Jucky_jakey**: Matcha Cat (MFR), Haetyphoon (MFR), Water Rabbit (M) | **cutezxnat**: Shark Puppy (MFR) |
-| 03:15 | **plenik233**: Haetae (FR), Tiny Wings | **soysauceskie**: Chocolate Chip Bat Dragon (NFR), Werewolf |
-| 03:15 | **GxldenPxlm**: Maneki-Neko, Robo Dog ×2, Berry Cool Cube, King Bee, Halloween Golden Mummy Cat ×2, Ice Moth Dragon ×3 | **wjredmind**: Jester Dragon |
-| 03:15 | **is_Hector**: Cabbit, Ride-A-Pet Potion ×2 | **Featherezz**: Cow (FR) |
-| 03:15 | **elcob65**: Fly-A-Pet Potion ×6 | **ikamisatka**: Strawberry Hatchlings |
-| 03:15 | **aumanpu**: Skele-Rex (NFR) | **17bxnjiitaaa**: Frost Fury (FR) |
-| 03:15 | **sassy_queen123470**: Strawberry Shortcake Bat Dragon (FR) | **poshol_naxouPwP**: Christmas Pudding Pup (NFR), Moose Calf (NFR), Dango Penguins (NFR) |
-| 03:15 | **santielpro3434**: Candicorn (MFR) | **Sofi02575**: Strawberry Shortcake Bat Dragon (NFR), Picnic Basket |
-| 03:15 | **unicorn_learna**: Koala (NFR), Harp Seal (FR), White Chef Hat, Hoverboard | **17bxnjiitaaa**: Unicorn (NFR) |
-| 03:15 | **cvbnmjuyghuu**: Cake Friend (MFR), Lion Cub (R) | **miykur_liya**: S'mores Raccoon (MFR) |
-| 03:15 | **Chelavek_pauka**: Moon Rabbit, Jacobin Pigeon (M), Jacobin Pigeon (N), Snowman (N), Retired Egg ×4 | **ENNARD_010203**: Ride-A-Pet Potion |
-| 03:15 | **kiraaqqw**: Pet Handler Pro Certificate, Fly-A-Pet Potion, Ride-A-Pet Potion | **iloveadoptm547**: Cherry Blossom Hang Glider |
-| 03:15 | **kenzuhie**: Strawberry Hatchlings, Pomeranian (M) | **xXch3rry0_Xx**: Jellyfish (R) |
+| 03:25 | **vlv_var1kiz1488868**: Clementine Owl (N), Peachick (N), Green Amazon (N) | **08catman07**: Fly-A-Pet Potion |
+| 03:25 | **l0rsn**: Pet Handler Pro Certificate, Ride-A-Pet Potion | **08catman07**: Haetyphoon |
+| 03:25 | **Sl1m_shAdsy**: Mermicorn (R), Fairy Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (R), Fairy Bat Dragon (R), Fly-A-Pet Potion | **incisingg**: Mini Pig (NFR), Mini Pig (FR) |
+| 03:25 | **anq5la**: Ride-A-Pet Potion | **LittleNightmaresu_u**: Strawberry Clip, Flower Beret |
+| 03:25 | **qxkeiskio**: Christmas Pudding Pup (MFR) | **em0ollie**: Strawberry Hatchlings (NFR), Strawberry Hatchlings |
+| 03:25 | **Starrhilton**: Fairy Bat Dragon (NFR), Tortoiseshell Guinea Pig, Shrew | **alex999036**: Candyfloss Chick (NFR) |
+| 03:25 | **notiamenxi**: 2D Doggy | **malak_ahmed321**: 2D Kitty, Ghostly Cat |
+| 03:25 | **DrendyRobLox**: Stray Cat Dragon ×16 | **LondieeebearAlt**: Pet Handler Pro Certificate |
+| 03:25 | **meller_salltt**: Fly-A-Pet Potion ×3 | **KiLoProKH007**: Clover Cow (MR) |
+| 03:25 | **GabrielHeYuxuan769**: Ezo Flying Squirrel ×18 | **AutoHasRisen**: Ride-A-Pet Potion |
+| 03:25 | **NaJaemin120**: Zombie Chick (MR), Gecko (M), Ride-A-Pet Potion | **Christmas67026**: Pineapple Owl (NR) |
+| 03:25 | **maximishereyk1**: Mini Pig (MFR), Tiny Wings | **PandaL0St0rmyV**: Alpaca (MFR) |
+| 03:25 | **wx8zqxx**: Halo, Rain Cloud Hat, Unicorn Horn ×2, Rainbow Maker ×2, Ice Cream Cone Hat | **Leen124577**: Cryptid (NFR) |
+| 03:20 | **gh4ghufi8**: Undead Elk (N) | **xao_li17**: Cannon Stroller |
+| 03:20 | **wx8zqxx**: Giraffe Hat | **blackaquamarine**: Turtle (FR), Great Pyrenees (MFR), Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
