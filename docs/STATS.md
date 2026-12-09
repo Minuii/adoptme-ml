@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 02:40 UTC by the scrape workflow._
+_Updated 2026-12-09 02:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 02:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 56,663 | 2026-12-09T02:40 |
-| elve | 29 | 99,183 | 2026-12-09T02:40 |
+| amvgg | 29 | 56,835 | 2026-12-09T02:45 |
+| elve | 29 | 99,235 | 2026-12-09T02:46 |
 
-## AMVGG completed trades: 134,475 total
+## AMVGG completed trades: 134,506 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 434 |
+| 2026-12-09 | 465 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 02:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:35 | **closethedoorbruh**: Munchkin Cat, Fly-A-Pet Potion | **GamerMarty06_yt**: Lamb (NR), Lamb (R), Lamb |
-| 02:35 | **gtaumalesgrind**: Ezo Flying Squirrel ×18 | **MEMEelgatito**: Ride-A-Pet Potion |
-| 02:35 | **chapa4ka579**: Gecko, Tarsier ×2, Cow Calf ×2, Summer Walrus | **traumabruises**: Fly-A-Pet Potion |
-| 02:35 | **thesuperkid0**: Balloon Unicorn (FR), Balloon Unicorn | **disapp6ar**: Caterpillar (MFR), Phantom Dragon (MFR), Angel Wings, Frost Fury (MFR) |
-| 02:35 | **chapa4ka579**: Gecko, Tarsier ×2, Cow Calf ×2, Summer Walrus, Admin Abuse Egg | **traumabruises**: Fly-A-Pet Potion |
-| 02:35 | **August_lizard1217**: Ride-A-Pet Potion ×18 | **sukiwuk1**: Kangaroo (FR) |
-| 02:35 | **Arlen4uk**: Sugar Glider (R) | **dolginlao**: Kangaroo (FR), Sheeeeep (R), Owlbear |
-| 02:35 | **Gabriele143love**: Cow (R) | **Iobotomyd**: Pig ×4 |
-| 02:35 | **happytradingstrawb**: Unicorn Horn, Tiny Wings, Leopard Cat (MFR) | **samuelcrak265**: Strawberry Hatchlings ×3 |
-| 02:35 | **Rubydxmn**: Ride-A-Pet Potion | **mxruth01**: Crystal Egg ×18 |
-| 02:35 | **mxzerii**: Ride-A-Pet Potion | **mxruth01**: Crystal Egg ×18 |
-| 02:35 | **mnxwqya**: Snowflake Potion ×5, Heart Potion, Teleportation Potion | **JONZAL_HUMAN**: Cow (FR) |
-| 02:35 | **miosuin**: Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (FR) | **Nugget_Courtnee**: Parrot (FR) |
-| 02:35 | **w1shingw3llI**: Giant Panda (FR), Cryptid (R), 2022 Birthday Cake, Aurora Fox (R), Hare | **Yakubiso**: Frost Dragon (FR) |
-| 02:35 | **SirCartier410**: Chihuahua (M), Pain au Chat (M), Pterodactyl (MFR), Australian Kelpie (MFR), Emu (MFR), Seahorse (MFR), Narwhal (MFR), Yellow Butterfly (MFR) | **psychpwppy**: Kangaroo (NFR) |
+| 02:45 | **dadjio6alt**: Ride-A-Pet Potion, Fly-A-Pet Potion | **Kendall8201**: Unicorn (N) |
+| 02:45 | **foramvggtrades**: Rainbow Maker | **C0xrbin**: Haetyphoon (MFR) |
+| 02:45 | **flweersaritaa**: Munchkin Cat (M) | **magzwy**: Halo, Unicorn Horn, Angel Wings, Spring Bunny Hood |
+| 02:45 | **awim123**: Nebula Snake (M), 2026 Birthday Butterfly (M) | **Rd2wmo0n**: Punk Pony (M) |
+| 02:45 | **ii_ant4x20c**: Golden Lettuce, Pet Handler Pro Certificate | **NathalieFuns**: Halloween White Ghost Dragon (FR) |
+| 02:45 | **Sophi_16765**: Dragonfruit Fox ×4, Dango Penguins | **soul1nquestion**: Dragonfruit Fox (N) |
+| 02:45 | **wenny_blurw**: Flaming Fox (MR), Chocolate Dutch Guinea Pig (M), Chef Hat | **HannaMontanasing**: Rose Dragon (NFR), Glormy Hound (MFR), Dimorphodon (MFR) |
+| 02:45 | **the3reveng**: Crystal Egg ×9 | **velqik**: Gemstone Egg |
+| 02:45 | **the_gido9fan2**: Fly-A-Pet Potion ×6 | **Traderie_Acc200**: Ride-A-Pet Potion ×11 |
+| 02:45 | **lizilsh**: Cabbit (FR), Goose (R), Polar Bear (NFR), Kangaroo (FR), Strawberry Tortle (R) | **n1qsh**: Cryptid (FR) |
+| 02:45 | **mnxwqya**: Teleportation Potion ×8, Snowflake Potion, Heart Potion ×5 | **JONZAL_HUMAN**: Cow (FR), Fly-A-Pet Potion |
+| 02:45 | **AlinaAW16**: Ride-A-Pet Potion | **hunter_56010**: Ezo Flying Squirrel ×16 |
+| 02:45 | **Iobotomyd**: Tilcayo, Diamond Unicorn (MFR), Frostbite Bear, Golden Penguin (NFR), Shark (NFR), Copycat, Rhino (N), Fallow Deer, Alicorn (MFR), Arctic Dusk Dragon (FR), Latte Kitsune (R), Latte Kitsune, Lamb (FR), Glormy Hound (R), Turkey, Dragonfruit Fox ×2 | **C0xrbin**: Shrew (MFR) |
+| 02:45 | **Aurodestrunza**: Strawberry Shortcake Bat Dragon (FR) ×3, Fairy Bat Dragon (NFR), Peppermint Penguin (FR) | **reden1432**: Owl (FR), Mermicorn (FR), 2022 Birthday Party Hat |
+| 02:45 | **ninjalegend894**: Chocolate Chip Bat Dragon (MFR), Parrot (NFR), Cow (NFR) | **kaibodydump**: Bat Dragon (FR) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
