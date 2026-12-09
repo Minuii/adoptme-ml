@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-09 18:26 UTC by the scrape workflow._
+_Updated 2026-12-09 18:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 45 | 2026-11-11T1036Z | 2026-12-09T0130Z |
+| elve | 46 | 2026-11-11T1036Z | 2026-12-09T1831Z |
 | amvgg | 117 | 2026-11-11T1036Z | 2026-12-09T1530Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 87,398 | 2026-12-09T18:25 |
-| elve | 29 | 154,745 | 2026-12-09T18:25 |
+| amvgg | 29 | 87,564 | 2026-12-09T18:30 |
+| elve | 29 | 154,766 | 2026-12-09T18:30 |
 
-## AMVGG completed trades: 137,117 total
+## AMVGG completed trades: 137,131 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 3,076 |
+| 2026-12-09 | 3,090 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,41 +39,41 @@ _Updated 2026-12-09 18:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 18:30 | **Lerixiss**: Kitty Biscuit, Mexican Wolf (N), Bolt (N) | **lu_chan02**: Ride-A-Pet Potion |
+| 18:30 | **gabrielcore123**: Goose (F) | **Xvibinqliz**: Red Squirrel (MFR), Bunny Swirl (MFR), Glormy Dolphin (M), Pain au Chat (M), Mochi Meow (MFR), Ginger Cat (MFR), Dire Wolf (M), Kitty Bat (N), Pirate Hat |
+| 18:30 | **Mel0_170**: Border Collie (NFR), Pet Handler Pro Certificate, Ride-A-Pet Potion ×3, Paint Sealer | **hihihihihihihahahah2**: Cow (FR), Border Collie |
+| 18:30 | **Cheeky_Chops221**: Easter Bunny ×2, Golden Unicorn, Golden Griffin, Lunar Gold Tiger | **XSad_CharaX**: Tarsier |
+| 18:30 | **TomatoKetchup1999**: Rainbow Maker, 2022 Birthday Cake ×2, Goose (FR), Ride-A-Pet Potion ×2 | **puppiesxpawws**: Siamese Cat (MFR) |
+| 18:30 | **Thecupofkindness**: Red Squirrel (MFR) ×2, Green Butterfly (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion, Bready Necklace | **Bvnnyx_05**: Alley Cat (MFR) |
+| 18:30 | **mimoiroblox1**: Dalmatian (FR), Mini Pig (R), Goose (FR), Flamingo (R), 2022 Birthday Cupcake Shoes, Shark Puppy (R), Munchkin Cat, Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3, Alien Eyes Hat | **KBNHKA1246**: Owl (FR) |
+| 18:30 | **violencesoul**: Bush Elephant (NFR), French Bulldog (MFR), Pet Handler Pro Certificate | **Wildflower_461**: Hare (MFR), Black Springer Spaniel (MFR) |
+| 18:30 | **SpinsStars_8**: Fly-A-Pet Potion ×4 | **shyghouIs**: Lamb (NR), Ride-A-Pet Potion |
+| 18:30 | **lifetiger4**: Giant Panda (FR) | **Khmerangel4130**: Rainbow Maker, Halo, Angel Wings, Pancake Stack, Ice Cream Cone Hat, Rain Boots, Spring Bunny Feet, Burger Boots |
+| 18:30 | **karagolgeTR10**: Owl (FR), Evil Unicorn (NFR) | **enmaanl0**: Giraffe (FR) |
+| 18:30 | **ictor550789**: Flash Weasel (FR) | **doidinha52349k**: Fly-A-Pet Potion ×2 |
+| 18:30 | **cute_bunny123456p**: Dango Penguins ×17 | **freakynoob123**: Dango Penguins (MFR) |
+| 18:30 | **black5786t**: Owl (NFR) | **Shhdhehdneirjndnd**: Turtle (NFR), Goose (F), Goose (R), Cabbit (FR) ×2, Alpaca (FR), Candyfloss Chick (FR), 2022 Birthday Cupcake Shoes, Meerkat (NFR), Rain Cloud Hat, Elephant (R), Mini Pig (FR), Dalmatian (R), Hot Doggo (FR), Fairy Bat Dragon (R), Fly-A-Pet Potion, Shark Puppy, Pig (R) |
 | 18:25 | **SweetStrawbs3**: Ride-A-Pet Potion | **9Bunny6498**: Ezo Flying Squirrel ×18 |
-| 18:25 | **Simonegamer16pro**: Candicorn, Ride-A-Pet Potion | **Lolca20089**: Werewolf (FR) |
-| 18:25 | **werreriss0**: Hare (R) | **iloveadoptm547**: Husky (R), Snowball Pet (R), Leopard Cat |
-| 18:25 | **krxadm3**: Crystal Egg ×18 | **adoptme19396**: Ride-A-Pet Potion |
-| 18:25 | **Axwoolf**: Frost Dragon (NFR), Siamese Cat, 2022 Birthday Cupcake Shoes | **Vallriena**: African Wild Dog (NFR) |
-| 18:25 | **DioBrando_pidr**: Fly-A-Pet Potion ×7, Pet Handler Pro Certificate, Ride-A-Pet Potion | **nastysa14888**: Candicorn |
-| 18:25 | **Zzz_64671**: Ratatoskr (M) | **h4_cd**: Ride-A-Pet Potion |
-| 18:25 | **7nillvhatessoren**: Chocolate Chip Bat Dragon (FR) ×2 | **unlimited_food**: Cabbit (NFR) |
-| 18:25 | **sinalizadores**: Strawberry Hatchlings, Ride-A-Pet Potion ×2 | **Billy_Bonsik1**: Strawberry Hatchlings (FR) |
-| 18:20 | **KOKLETKAr**: Flamingo (R), Fly-A-Pet Potion | **monsterfill3**: Strawberry Hatchlings, Christmas Pudding Pup (R), Hare, Drake, Ride-A-Pet Potion ×2 |
-| 18:20 | **KHITTY_BOSS**: Strawberry Shortcake Bat Dragon (FR), Polar Bear (NR), 2022 Birthday Party Horn, Pig (FR), Lion Cub (R) | **0021xv**: Arctic Reindeer (NFR) |
-| 18:20 | **Komo4ek_IIIePsTu**: Strawberry Hatchlings, Ride-A-Pet Potion | **Miner_Beast34**: Winged Tiger (R) |
-| 18:20 | **Lalacoast4**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Crocodile (R) | **kekeasd1**: Candicorn (R) |
-| 18:20 | **no_anniaomg**: Giraffe Backpack, Giraffe Hat, Siamese Cat (FR) | **kroko182**: Strawberry Plushie Rider |
-| 18:20 | **gdhebz13**: Fairy Bat Dragon (FR), Pig (FR) | **add1wxDDD**: Strawberry Hatchlings ×3 |
 
-## Elvebredd value changes: 64,756 since 2023-09-16
+## Elvebredd value changes: 64,864 since 2023-09-16
 
 | When (UTC) | Item | Variant | Old | New |
 |---|---|---|---|---|
-| 2026-12-09 00:40 | Teddy Bear Friend | mega fly ride | 3.5 | 2.4 |
-| 2026-12-09 00:40 | Teddy Bear Friend | neon fly ride | 1 | 0.75 |
-| 2026-12-09 00:40 | Teddy Bear Friend | default no potion | 0.06 | 0.03 |
-| 2026-12-09 00:40 | Clockwork Mouse | mega fly ride | 2.4 | 2.2 |
-| 2026-12-09 00:40 | Clockwork Mouse | neon fly ride | 0.75 | 0.7 |
-| 2026-12-09 00:40 | Clockwork Mouse | default no potion | 0.03 | 0.02 |
-| 2026-12-09 00:40 | Ezo Flying Squirrel | mega fly ride | 7 | 4.75 |
-| 2026-12-09 00:40 | Ezo Flying Squirrel | neon fly ride | 1.7 | 1.25 |
-| 2026-12-09 00:40 | Ezo Flying Squirrel | default no potion | 0.18 | 0.1 |
-| 2026-12-09 00:40 | Strawberry Hatchlings | mega fly ride | 258 | 250 |
-| 2026-12-09 00:40 | Strawberry Hatchlings | neon fly ride | 63 | 61 |
-| 2026-12-09 00:40 | Strawberry Hatchlings | default no potion | 14.5 | 14 |
-| 2026-12-09 00:40 | Tilcayo | mega fly ride | 392 | 362 |
-| 2026-12-09 00:40 | Tilcayo | neon fly ride | 94 | 87 |
-| 2026-12-09 00:40 | Tilcayo | default no potion | 21 | 20 |
+| 2026-12-09 18:14 | Ezo Flying Squirrel | mega fly ride | 4.75 | 4.25 |
+| 2026-12-09 18:14 | Ezo Flying Squirrel | neon fly ride | 1.25 | 1.15 |
+| 2026-12-09 18:14 | Ezo Flying Squirrel | default no potion | 0.1 | 0.08 |
+| 2026-12-09 18:14 | Strawberry Hatchlings | mega fly ride | 250 | 242 |
+| 2026-12-09 18:14 | Strawberry Hatchlings | neon fly ride | 61 | 59 |
+| 2026-12-09 18:14 | Strawberry Hatchlings | default no potion | 14 | 13.5 |
+| 2026-12-09 18:14 | Tilcayo | mega fly ride | 362 | 345 |
+| 2026-12-09 18:14 | Tilcayo | neon fly ride | 87 | 83 |
+| 2026-12-09 18:14 | Tilcayo | default no potion | 20 | 19 |
+| 2026-12-09 18:14 | Flash Weasel | mega fly ride | 58 | 54 |
+| 2026-12-09 18:14 | Flash Weasel | neon fly ride | 14 | 13 |
+| 2026-12-09 18:14 | Flash Weasel | default no potion | 2.75 | 2.5 |
+| 2026-12-09 18:14 | Haetyphoon | mega fly ride | 62 | 58 |
+| 2026-12-09 18:14 | Haetyphoon | neon fly ride | 15 | 14 |
+| 2026-12-09 18:14 | Haetyphoon | default no potion | 3 | 2.75 |
 
 ## AMVGG value changes: 8,960 since 2026-06-02
 
