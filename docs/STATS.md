@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 05:16 UTC by the scrape workflow._
+_Updated 2026-12-09 05:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 05:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 61,708 | 2026-12-09T05:15 |
-| elve | 29 | 107,778 | 2026-12-09T05:15 |
+| amvgg | 29 | 62,043 | 2026-12-09T05:25 |
+| elve | 29 | 108,574 | 2026-12-09T05:25 |
 
-## AMVGG completed trades: 134,856 total
+## AMVGG completed trades: 134,881 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 815 |
+| 2026-12-09 | 840 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 05:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:15 | **IsabellaMystery**: Moon Rabbit | **ylyzacanete**: Dumpling Friend Hat |
-| 05:15 | **nortonzBoxers**: Matcha Cat (R), Pain au Chat (M), Stray Cat Dragon (M) | **AutoHasRisen**: Strawberry Hatchlings |
-| 05:15 | **ylyzacanete**: Blazing Lion (FR) | **camello_sss**: Cryptid (FR) |
-| 05:15 | **iiistxrrz**: Phantom Dragon (NFR), Elephant (R), Binturong (N) | **AutoHasRisen**: Strawberry Hatchlings (FR), Strawberry Hatchlings ×2 |
-| 05:15 | **WHOISY4NAA**: Pig | **Yakkuji**: Fallow Deer, Ride-A-Pet Potion |
-| 05:15 | **xqeekz**: Gecko Ducky ×18 | **Dunkinhailey**: Gemstone Egg |
-| 05:15 | **4evxer**: Cryptid (FR), Cryptid (R), Balloon Unicorn | **Twospotsthedog**: Parrot (NFR) |
-| 05:15 | **Penny_isa2**: Parrot (NFR), Turtle (NFR), Arctic Fox | **Twospotsthedog**: Arctic Reindeer (NFR) ×2, Owl |
-| 05:15 | **jpcrack2858**: Strawberry Hatchlings ×14, Copycat | **CloudyFalconpro4**: Parrot (FR) |
-| 05:15 | **wx8zqxx**: Cryptid (NFR), Crow (FR), Haetae (FR), Arctic Dusk Dragon (MFR) | **No_6767o**: Shadow Dragon (FR) |
-| 05:11 | **M4NDY822**: Fly-A-Pet Potion ×5 | **eftones**: Munchkin Cat |
-| 05:11 | **lisalixzahablueback**: Goat (R), Polar Bear (FR), Llama (R) | **zzesers**: Shark Puppy (R) |
-| 05:11 | **Summerwave2011**: Strawberry Shortcake Bat Dragon (FR) | **splashJuggernaut**: Strawberry Shortcake Bat Dragon |
-| 05:11 | **Huffyine**: Peppermint Penguin (R) | **traumabruises**: Candyfloss Chick (FR), Copycat ×2, Shrew |
-| 05:11 | **KiLoProKH007**: Frost Fury (R) | **itsme_claire000**: Ride-A-Pet Potion ×5 |
+| 05:25 | **TrvstedEmX**: Chihuahua ×10 | **davidbatdrag**: Fly-A-Pet Potion |
+| 05:25 | **alipolinax**: Blue Cat Ear Headphones, Strawberry Shortcake Bow | **123_Hilary**: Ride-A-Pet Potion |
+| 05:25 | **margo33249**: Snowman (M) | **C0xrbin**: Ride-A-Pet Potion ×4 |
+| 05:25 | **yuinacompteban**: Goth Shoes | **vxainn**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
+| 05:25 | **0o0Username0o0**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×10 | **Tula3_3**: Rose Dragon (N) |
+| 05:25 | **Mintiecorn**: Bat Dragon (FR), Cryptid (NFR), Cryptid (FR), Dalmatian (R), Cow (FR) | **windynightx1**: Frost Dragon (MFR) |
+| 05:25 | **reaper_pickles**: Frosty Glow Mega Neon Paint, Tropical Surge Mega Neon Paint | **KinaToons**: Ride-A-Pet Potion |
+| 05:25 | **hijodefrutaXdd9**: Christmas Pudding House | **SunfIower_playz**: Ride-A-Pet Potion |
+| 05:25 | **h1sluhvr**: Mule (NR), Vampire Dragon (FR), Elasmosaurus (MFR), Glyptodon (MFR), Dragon (N) | **nolosew22445**: Mule (MR) |
+| 05:25 | **Kachan_kun123321**: Ezo Flying Squirrel | **Jansel1500**: Candy Cane Wings |
+| 05:25 | **dhusjsbshdhsj**: Zebra (MR) | **Zarinka564**: Bready Necklace |
+| 05:25 | **MissKuromiMelody**: Ride-A-Pet Potion ×2 | **Jvli3_1z**: Ezo Flying Squirrel (M) |
+| 05:25 | **DalePearson8409**: Frostbite Bear (R), Frostbite Bear, Ride-A-Pet Potion | **shczfhjj**: Sugar Glider (FR) |
+| 05:25 | **Microvains**: Munchkin Cat (R) | **Soyun129628**: Ride-A-Pet Potion ×10 |
+| 05:20 | **cbmelissa**: Ride-A-Pet Potion ×4 | **farcat77**: Amami Rabbit (N), Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
