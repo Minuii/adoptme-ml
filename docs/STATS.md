@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 15:41 UTC by the scrape workflow._
+_Updated 2026-12-09 15:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 15:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 81,443 | 2026-12-09T15:40 |
-| elve | 29 | 144,126 | 2026-12-09T15:40 |
+| amvgg | 29 | 81,621 | 2026-12-09T15:45 |
+| elve | 29 | 144,225 | 2026-12-09T15:46 |
 
-## AMVGG completed trades: 136,481 total
+## AMVGG completed trades: 136,483 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 2,440 |
+| 2026-12-09 | 2,442 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,6 +39,8 @@ _Updated 2026-12-09 15:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 15:45 | **Jossxh71**: Dango Penguins | **Night_Fr0st464**: Ezo Flying Squirrel ×15 |
+| 15:45 | **00iAngell**: Poodle (NR), Unfortunate Eyelashes, Eaten Donut, River Otter (N) | **MapleLull**: Ride-A-Pet Potion |
 | 15:40 | **rainthatxx**: Lion (R), Fly-A-Pet Potion | **teensillusions**: Winged Horse (MFR) |
 | 15:40 | **skfjssf**: Super Jetpack, Ride-A-Pet Potion | **realdolIxiq**: Strawberry Hatchlings ×2 |
 | 15:40 | **dianadonatlove**: Purrowl, Choco Penguin, Black-Footed Ferret, Pangolin (N), Australian Kelpie, Emu, Gibbon, Monkey, Ox, Sasquatch, Shetland Pony Dark Brown, Pangolin | **Alaska_rdx**: Ride-A-Pet Potion |
@@ -52,8 +54,6 @@ _Updated 2026-12-09 15:41 UTC by the scrape workflow._
 | 15:40 | **yuioedf**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Ikefjiwcdncdiwjndwc**: Frost Fury |
 | 15:40 | **OBV_095**: Ice Cream Cone Hat | **Tosya33339**: Sandbox Island |
 | 15:40 | **avryeu**: Cryptid (FR), Ice Cream Cone Hat, Fly-A-Pet Potion, Ride-A-Pet Potion | **vh4unted**: Strawberry Shortcake Bat Dragon (FR) ×2 |
-| 15:40 | **mario1209z1**: Goose (FR) ×2, Fly-A-Pet Potion | **KidzPlayzYT20**: Cow (FR) ×2, Tiny Wings |
-| 15:40 | **justinepaje123**: Siamese Cat (FR), Caelum Cervi (FR), Strawberry Hatchlings, Elephant (R), Ride-A-Pet Potion | **uandmeforever8**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
