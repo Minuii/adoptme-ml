@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 16:16 UTC by the scrape workflow._
+_Updated 2026-12-09 16:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 16:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 82,668 | 2026-12-09T16:15 |
-| elve | 29 | 146,171 | 2026-12-09T16:16 |
+| amvgg | 29 | 83,020 | 2026-12-09T16:25 |
+| elve | 29 | 146,957 | 2026-12-09T16:25 |
 
-## AMVGG completed trades: 136,602 total
+## AMVGG completed trades: 136,652 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 2,561 |
+| 2026-12-09 | 2,611 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 16:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:15 | **gyov_2008**: Ezo Flying Squirrel ×18 | **oreooreo178**: Ride-A-Pet Potion |
-| 16:15 | **xxaugie136xx**: Chocolate Chip Bat Dragon (MFR), Giraffe (FR), Arctic Dusk Dragon (MFR) | **cutestpuppi123**: Cryptid (MFR), Goose (R) |
-| 16:15 | **islandicsinger**: Pupcake (MFR), Bunny Swirl (MR), Fly-A-Pet Potion | **younost101001**: Arctic Fox (NFR) |
-| 16:15 | **Lupaeis**: Skunk (N), Ruddy Duck (MR) | **ll_llllpn**: Shiver Wolf (N) |
-| 16:15 | **Gonzpro5858**: Fly-A-Pet Potion ×10 | **Siren_AriaBlaze**: Ride-A-Pet Potion ×18 |
-| 16:15 | **anime_suchtie1573**: Unicorn | **smurf_578**: Crystal Egg ×18 |
-| 16:15 | **22kvibexs**: Arctic Fox (R) | **top_love243**: Ride-A-Pet Potion ×9 |
-| 16:15 | **hkjdgkvjvjcgs**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×13 | **kaizennnstorrr**: Vampire Dragon (NFR) |
-| 16:15 | **MeiKei0307**: Fly-A-Pet Potion, Ride-A-Pet Potion | **NanoAdoptme9**: Pancake Stack |
-| 16:15 | **hvesser11**: Evil Unicorn (MFR) | **Holder6826282**: Crow (FR), Evil Unicorn (FR), Meerkat (MFR), Candyfloss Chick (NFR), Hare (MFR), Flaming Fox (M), Cow (FR) ×2, Diamond Amazon (NFR), Diamond Amazon (NR), Blue Ringed Octopus (MFR), Fly-A-Pet Potion, Tree Kangaroo |
-| 16:15 | **Xnixht**: Parrot (FR), Cow (FR), Ride-A-Pet Potion ×2 | **Vickykun123lo**: Owl (FR) |
-| 16:11 | **sonya0365**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **SYSKINA**: Aussie Egg |
-| 16:11 | **sonya0365**: Bunny Swirl (N) | **zhqwexq**: Fly-A-Pet Potion |
-| 16:11 | **Marwaxadoptme**: Harp Seal (MFR), Tiny Wings, Ride-A-Pet Potion | **iaintgettinghacked_0**: Chocolate Dutch Guinea Pig (MFR), Spring Bunny Hood |
-| 16:11 | **Vitamirka**: Kiwi Kiwi ×2, Dragonfruit Fox | **clarisse_tubeuse**: Ride-A-Pet Potion ×2 |
+| 16:25 | **Vitamirka**: Pet Handler Pro Certificate | **Yj_504**: Ride-A-Pet Potion ×2 |
+| 16:25 | **TMDung20**: Cow (FR) | **NKawaii95**: Strawberry Hatchlings ×4 |
+| 16:25 | **NaJaemin120**: Albino Bat (MFR) | **2illiberal**: Moonbeam Peacock (R) |
+| 16:25 | **viktoriapotrivay**: Ride-A-Pet Potion | **ccutixx**: Three Blind Mice, Choco Penguin ×2, Purrowl (N) ×2 |
+| 16:25 | **Pye_on**: Pig (R) | **dhh1u38**: Arctic Fox (FR) |
+| 16:25 | **joee123514**: Rose Dragon (MFR) | **JxsYBe**: Jester Dragon (MFR) |
+| 16:25 | **antonella_3137**: Sea Angel (N), Aztec Egg ×2 | **MetaWin_cel**: Ride-A-Pet Potion |
+| 16:25 | **Mr_iziponik**: Koi Carp ×2 | **cypirr**: Retired Egg ×18 |
+| 16:25 | **Vilka08353**: Candyfloss Chick (FR) | **neshlio**: Border Collie, Groundhog (FR), Fly-A-Pet Potion |
+| 16:25 | **ruivabelaaj**: Haetae (R), Strawberry Tortle (R), Strawberry Hatchlings, Jester Dragon, Copycat, Mermaid Mansion, Banana Hat, Cotton Candy Hat, Hero Mask, Lunar New Year Shoes, Halloween White Skull Hat, Purple Heart Glasses ×2, Halloween Slime Mega Neon Paint, Liger (N), Stray Cat Dragon (N) ×2 | **StinkyNadine**: Balloon Unicorn |
+| 16:25 | **lili270811**: Great Pyrenees (MR) | **Max051812**: Ranger Beaver (MFR) |
+| 16:25 | **gyov_2008**: Ezo Flying Squirrel ×18 | **so_funnylike**: Ride-A-Pet Potion |
+| 16:25 | **cbmelissa**: Shetland Pony Light Brown | **daxalikee2001**: French Fries Stroller |
+| 16:25 | **nikolasitobbe**: Bat Dragon (FR), Albino Monkey (NFR), Siamese Cat (R) | **IsraaxD007**: Diamond Butterfly (MFR), Owl (FR) |
+| 16:25 | **h4_cd**: Pet Handler Pro Certificate | **is_Hector**: Alicorn ×18 |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
