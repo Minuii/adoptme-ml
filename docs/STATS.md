@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 05:25 UTC by the scrape workflow._
+_Updated 2026-12-09 05:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 05:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 62,043 | 2026-12-09T05:25 |
-| elve | 29 | 108,574 | 2026-12-09T05:25 |
+| amvgg | 29 | 62,199 | 2026-12-09T05:30 |
+| elve | 29 | 108,613 | 2026-12-09T05:30 |
 
-## AMVGG completed trades: 134,881 total
+## AMVGG completed trades: 134,889 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 840 |
+| 2026-12-09 | 848 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,6 +39,14 @@ _Updated 2026-12-09 05:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:30 | **rainthatxx**: Candicorn (MFR), Lamb (MFR), Cabbit | **Urf4v_earthling**: Winged Tiger (MFR) |
+| 05:30 | **HOUSEPARTY9809**: Strawberry Hatchlings ×3, Strawberry Hatchlings (R) ×3 | **rainthatxx**: Monkey King (R), Candicorn (NFR), Matcha Cat |
+| 05:30 | **simply_tp**: Cryptid (FR), Rainbow Maker | **Redxcit0**: Parrot (FR) |
+| 05:30 | **Manga11998**: Peppermint Penguin (FR), Alpaca, Dango Penguins (MR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **dilanfabian13**: Evil Unicorn (FR) |
+| 05:30 | **Safka221**: Pet Handler Pro Certificate, Zombie Chick | **RukkaaStore**: Ride-A-Pet Potion ×2 |
+| 05:30 | **Completly_fine**: Goose (MFR) | **froggyx_love33**: Crow (NFR) |
+| 05:30 | **K1TTYG0THZ**: Dire Wolf (N), Ride-A-Pet Potion, Elf Shoes, Elf Bandana | **Nastya198632**: Pet Handler Pro Certificate |
+| 05:30 | **davidbatdrag**: Chipmunk (MFR) | **Darya_Cernyshcova**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
 | 05:25 | **TrvstedEmX**: Chihuahua ×10 | **davidbatdrag**: Fly-A-Pet Potion |
 | 05:25 | **alipolinax**: Blue Cat Ear Headphones, Strawberry Shortcake Bow | **123_Hilary**: Ride-A-Pet Potion |
 | 05:25 | **margo33249**: Snowman (M) | **C0xrbin**: Ride-A-Pet Potion ×4 |
@@ -46,14 +54,6 @@ _Updated 2026-12-09 05:25 UTC by the scrape workflow._
 | 05:25 | **0o0Username0o0**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×10 | **Tula3_3**: Rose Dragon (N) |
 | 05:25 | **Mintiecorn**: Bat Dragon (FR), Cryptid (NFR), Cryptid (FR), Dalmatian (R), Cow (FR) | **windynightx1**: Frost Dragon (MFR) |
 | 05:25 | **reaper_pickles**: Frosty Glow Mega Neon Paint, Tropical Surge Mega Neon Paint | **KinaToons**: Ride-A-Pet Potion |
-| 05:25 | **hijodefrutaXdd9**: Christmas Pudding House | **SunfIower_playz**: Ride-A-Pet Potion |
-| 05:25 | **h1sluhvr**: Mule (NR), Vampire Dragon (FR), Elasmosaurus (MFR), Glyptodon (MFR), Dragon (N) | **nolosew22445**: Mule (MR) |
-| 05:25 | **Kachan_kun123321**: Ezo Flying Squirrel | **Jansel1500**: Candy Cane Wings |
-| 05:25 | **dhusjsbshdhsj**: Zebra (MR) | **Zarinka564**: Bready Necklace |
-| 05:25 | **MissKuromiMelody**: Ride-A-Pet Potion ×2 | **Jvli3_1z**: Ezo Flying Squirrel (M) |
-| 05:25 | **DalePearson8409**: Frostbite Bear (R), Frostbite Bear, Ride-A-Pet Potion | **shczfhjj**: Sugar Glider (FR) |
-| 05:25 | **Microvains**: Munchkin Cat (R) | **Soyun129628**: Ride-A-Pet Potion ×10 |
-| 05:20 | **cbmelissa**: Ride-A-Pet Potion ×4 | **farcat77**: Amami Rabbit (N), Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
