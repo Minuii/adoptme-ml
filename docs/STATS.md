@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 18:01 UTC by the scrape workflow._
+_Updated 2026-12-09 18:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 18:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 86,463 | 2026-12-09T18:00 |
-| elve | 29 | 152,938 | 2026-12-09T18:01 |
+| amvgg | 29 | 86,808 | 2026-12-09T18:11 |
+| elve | 29 | 153,837 | 2026-12-09T18:10 |
 
-## AMVGG completed trades: 137,004 total
+## AMVGG completed trades: 137,058 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 2,963 |
+| 2026-12-09 | 3,017 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 18:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:00 | **CelesteGalax679**: Ride-A-Pet Potion ×2 | **SekarDy**: Candy Hare |
-| 18:00 | **pKyNFgrdngx**: Strawberry Shortcake Bat Dragon (FR) | **vwvvvwvww**: Turtle (NFR) |
-| 18:00 | **ifrit_3**: Ride-A-Pet Potion | **Yume_Skyll**: Snowy Mammoth (M) |
-| 18:00 | **CloudAMs**: Ezo Flying Squirrel ×18 | **MakiraLive**: Ride-A-Pet Potion |
-| 18:00 | **ENNARD_010203**: Cattuccino (M), Winged Horse (R) | **Supermag99**: Ride-A-Pet Potion ×3 |
-| 18:00 | **Diegox_Prime2245**: Kangaroo (FR) | **NKawaii95**: Strawberry Hatchlings ×2 |
-| 18:00 | **crybabydoIl**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Gabriele143love**: Kangaroo (FR) ×2 |
-| 18:00 | **ywooony**: Munchkin Cat (N) | **pepapepa333**: Field Mouse (N), Spring Bunny Hood, Ride-A-Pet Potion |
-| 18:00 | **kApToSHka456700**: Arctic Fox (NFR), Strawberry Hatchlings (R), Pig (R), Ride-A-Pet Potion ×2 | **iloleta_pro23**: Albino Monkey (NFR) |
-| 18:00 | **erickproari**: Mr. Whiskerpips ×2 | **Mnenormalno_0**: Ride-A-Pet Potion |
-| 18:00 | **softestpurrz**: Cattuccino (MR) | **Supermag99**: Ride-A-Pet Potion ×3 |
-| 18:00 | **00099hh1**: Lava Dragon (FR) | **Xxxxashhhh**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 18:00 | **CloudAMs**: Crystal Egg ×18 | **mada_thz**: Ride-A-Pet Potion |
-| 18:00 | **Culimundimulo**: Pig (R), Munchkin Cat (R) | **Milashka_sasha9**: Kangaroo (FR) |
-| 18:00 | **Kathlyne450000**: Husky (MFR), Chocolate Dutch Guinea Pig (M), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **BlockJvBuilderKvRock**: Glormy Leo (MFR) |
+| 18:11 | **For3verNico**: King Bee (MFR) | **keoss1579**: Arctic Fox |
+| 18:11 | **Tw1zz11y**: Cabbit (R), Kangaroo (FR) | **Tone_ton2**: Frost Fury (MFR) |
+| 18:11 | **AugustTrading2025**: Unicorn | **melynagamer3**: Ride-A-Pet Potion |
+| 18:11 | **iheartzedd**: Cryptid (FR), Strawberry Hatchlings (R) | **Mosemiko**: Undead Jousting Horse (NFR) |
+| 18:11 | **rhubararian**: Frost Dragon (NFR), Hedgehog (FR) | **adopt_456givefffff**: Parrot (NFR), Owl (FR), Pet Handler Pro Certificate ×2 |
+| 18:11 | **swirlkazu**: Jester Dragon (FR), Chipmunk (M) | **Komo4ek_IIIePsTu**: Strawberry Hatchlings |
+| 18:06 | **GrumpDummy**: Cow (NFR), Glormy Leo (NFR) | **Slender202404**: Alpaca, Sugar Glider (R), Turtle (FR) |
+| 18:06 | **omniprese_nt**: S'mores Raccoon (MR), Dragonfruit Fox, Dango Penguins | **admegghatcher8**: Unicorn Horn |
+| 18:06 | **regina_12z**: Frost Fury (FR) | **BOLK_998**: Classic Trade Stand ×12 |
+| 18:06 | **safir_va**: Snowball Pet (MFR) | **FiresMiress**: Pet Handler Pro Certificate ×3, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 |
+| 18:06 | **Solnila**: Strawberry Hatchlings ×2, Ride-A-Pet Potion | **nikita_dobryachok**: Unicorn Horn |
+| 18:06 | **Culimundimulo**: Arctic Fox (R), Ride-A-Pet Potion, Strawberry Shortcake Bow | **ykZanderr**: Munchkin Cat (R) |
+| 18:06 | **atracttion**: Bat Dragon (FR) | **guillemoran**: Cryptid (FR), Goat (MFR), Dango Penguins (MFR), Jekyll Hydra, Haetyphoon (MFR), Latte Kitsune (MR), Strawberry Hatchlings, Ice Cream Hermit Crab (NR), Grim Dragon (R), Arctic Fox, Rainbow Maker, Arctic Reindeer (NFR), Parrot (F), Orchid Butterfly, Tortoiseshell Guinea Pig |
+| 18:06 | **Arcyyicyy**: Cow (NFR), Goose (R), Tiny Wings ×2, Boohoo (M), Burger Boots | **Foradopmetrades**: Alpaca (NR), Werewolf (R) |
+| 18:06 | **Kropitol**: Cryptid (FR), Hedgehog (FR) | **eepyyjulie**: Strawberry Hatchlings (MFR) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
