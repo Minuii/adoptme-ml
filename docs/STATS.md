@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 14:56 UTC by the scrape workflow._
+_Updated 2026-12-09 15:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 14:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 79,857 | 2026-12-09T14:55 |
-| elve | 29 | 141,107 | 2026-12-09T14:55 |
+| amvgg | 29 | 80,029 | 2026-12-09T15:00 |
+| elve | 29 | 141,201 | 2026-12-09T15:01 |
 
-## AMVGG completed trades: 136,314 total
+## AMVGG completed trades: 136,350 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 2,273 |
+| 2026-12-09 | 2,309 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 14:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:55 | **ll_llllpn**: Tortoiseshell Guinea Pig (R), Red Dutch Guinea Pig (R) | **sa0irse_5**: Strawberry Hatchlings |
-| 14:55 | **TradersCart**: Frost Dragon (FR) | **No_R3gretz**: Grim Dragon (MFR), Grim Dragon (NFR), Fly-A-Pet Potion ×5 |
-| 14:55 | **Dira_7770**: Ride-A-Pet Potion, Ezo Flying Squirrel (M) | **Russian_pepa12780**: Alley Cat |
-| 14:55 | **l_nUvUn**: Fly-A-Pet Potion ×4, Pupcake (N), Chihuahua (N) | **Komo4ek_IIIePsTu**: Strawberry Hatchlings |
-| 14:55 | **kxrinavsp**: Snow Leopard (MFR), Spring Bunny Hood | **azxpredxtorn**: Strawberry Hatchlings |
-| 14:55 | **Loservamplol**: Shark Puppy (MFR), Santa Hat | **TrikruRiseismymain**: Rainbow Maker ×2 |
-| 14:55 | **l4vcina**: Basic Egg ×15 | **BloodMoonTzy**: Retired Egg ×9 |
-| 14:55 | **123No_Name123456**: Throwback Egg ×18 | **drr1h**: Retired Egg ×12 |
-| 14:55 | **horrr_owiw**: Cabbit (NFR), Strawberry Hatchlings (R) | **raven_rampag**: Cryptid (FR) |
-| 14:55 | **nishimiya2234**: Ezo Flying Squirrel ×12 | **Soobin_c4kes**: Ride-A-Pet Potion |
-| 14:55 | **okayyyy352**: Ride-A-Pet Potion ×9 | **pipeminhola**: Strawberry Hatchlings |
-| 14:55 | **Arcyyicyy**: Shark Puppy (NR) | **Kareem76863**: Goose (R) |
-| 14:55 | **Hdhdjdkd032**: Arctic Reindeer (FR), Cow (NFR), Dalmatian, Kangaroo (R), Siamese Cat | **mimoiroblox1**: Owl (FR) |
-| 14:55 | **kekeasd1**: Pig (FR), Unicorn (NFR) | **16kmfh**: Candicorn (R) |
-| 14:55 | **umerv_tualete**: Cow (FR), Strawberry Hatchlings (FR), Strawberry Tortle (FR), Gargoyle (MFR), St Bernard (MFR), Chocolate Dutch Guinea Pig (NR), Cerberus (NR), Ballet Swan (R), Cuddly Candle (NFR), Alley Cat (R), Monkey (NFR), Black Moon Bear (NFR) | **Lisiwiews1234**: Cryptid |
+| 15:00 | **xiparo**: Dragonfruit Fox ×8, Admin Abuse Box | **igaao**: Strawberry Hatchlings |
+| 15:00 | **Voshka_019**: Cupid Dragon (R), Cerberus (NR) | **aprelskaya_lozj**: Strawberry Hatchlings (FR) |
+| 15:00 | **taffy_unicorn1**: Mongoose (M), Deinonychus (N) | **yana_KTOTO67**: Ladybug (MR) |
+| 15:00 | **logiyafa**: Mule ×2 | **Itz_loxins**: Ride-A-Pet Potion ×2, Cattuccino (N) |
+| 15:00 | **Pawor_Puff**: Pet Handler Pro Certificate, S'mores Raccoon | **itzz_faraa**: Pupcicle (NFR) |
+| 15:00 | **liliacbellee**: Strawberry Shortcake Bat Dragon (NFR) | **daran_waren**: Candicorn (MFR) |
+| 15:00 | **PhoenixEpic85**: Three Blind Mice ×12 | **pipeminhola**: Ride-A-Pet Potion |
+| 15:00 | **Pelusa_gamer12**: Mochi Meow ×14 | **SirenElips**: Ride-A-Pet Potion ×2 |
+| 15:00 | **Lori_frit**: Fly-A-Pet Potion | **Pelusa_gamer12**: Mochi Meow ×16 |
+| 15:00 | **Ambiiixo**: Turtle (NFR), Bunny Swirl (MFR), Ride-A-Pet Potion, Pet Handler Pro Certificate | **fara_garant**: Fairy Bat Dragon (NFR) |
+| 15:00 | **Mimajjhu**: Pig (FR), Ride-A-Pet Potion | **Opion289**: Munchkin Cat (FR) |
+| 15:00 | **vlados_krash**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×2 | **TYTkuza23**: Kangaroo |
+| 15:00 | **TYTkuza23**: Kangaroo (FR) | **Mariyansofi**: Fly-A-Pet Potion ×10 |
+| 15:00 | **7ha0x**: Unicorn Horn, Lion Cub (R), Spring Bunny Nose, Ice Cream Heels, Cotton Candy Hat, Pupcake (NR), Tutu, Ride-A-Pet Potion, Pupcicle, Water Rabbit | **myfishdrownedinpee**: Cow (R) |
+| 15:00 | **DalePearson8409**: Owlbear (FR), Ram (NR), Ram (N), Ride-A-Pet Potion ×6, Fly-A-Pet Potion | **mk1qez**: Turtle (FR) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
