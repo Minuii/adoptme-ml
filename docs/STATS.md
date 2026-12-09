@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 08:46 UTC by the scrape workflow._
+_Updated 2026-12-09 08:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 08:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 68,191 | 2026-12-09T08:45 |
-| elve | 29 | 118,819 | 2026-12-09T08:46 |
+| amvgg | 29 | 68,531 | 2026-12-09T08:55 |
+| elve | 29 | 119,575 | 2026-12-09T08:55 |
 
-## AMVGG completed trades: 135,280 total
+## AMVGG completed trades: 135,306 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 1,239 |
+| 2026-12-09 | 1,265 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 08:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:45 | **ratatyu345gg**: Sugar Axolotl (R), Winged Horse (NFR) | **Komo4ek_IIIePsTu**: Strawberry Hatchlings |
-| 08:45 | **Lalacoast4**: Kangaroo (MFR), Kangaroo (R) | **Bacontop1of100**: Turtle (FR) ×4 |
-| 08:45 | **manipulatorx_v**: Dragonfruit Fox (MFR) | **chicaraxyx**: Peppermint Penguin (FR) |
-| 08:45 | **HeartsForEli_1406**: Teddy Bear Friend (N) ×3, Teddy Bear Friend ×4, Llamalush Purse Pet | **MEROM030**: Teddy Bear Friend (M) |
-| 08:45 | **Berryvision_fan**: Peppermint Penguin (FR) | **chicaraxyx**: Cow (R) |
-| 08:45 | **cutiepwushie**: Matcha Cat ×2, Chocolate Dutch Guinea Pig | **ADR_RUXER3627**: Strawberry Hatchlings |
-| 08:45 | **Angel_perez12345**: Ride-A-Pet Potion ×2 | **Midwak_CECRET**: Jekyll Hydra Animated Sticker |
-| 08:45 | **Princess_Kourtney900**: Chipmunk (MR) | **Headless_143**: Ride-A-Pet Potion ×5, Halloween Slime Mega Neon Paint ×2, Mermaid Splash Mega Neon Paint, Electric Tide Mega Neon Paint |
-| 08:45 | **kocotha**: Frost Dragon (FR), Fly-A-Pet Potion | **zolfadhm1**: Parrot (FR), Cryptid (R) |
-| 08:45 | **TrvstedEmX**: Chihuahua ×10 | **ewgesha_65**: Fly-A-Pet Potion |
-| 08:45 | **Ayoo_Lara**: Arctic Fox (N), Meerkat (NR), Chicken (NFR), Ice Cream Hermit Crab (NR) | **Hikonik**: Zombie Buffalo, Jester Dragon (R) ×2, Octopus (NR), Winged Horse (NFR), Polar Bear (R), Velocirooster (FR), Berry Cool Cube (NFR), Velocirooster, Ranger Beaver (N), Latte Kitsune, Count Slothula (N), Flaming Fox (R), Pet Handler Pro Certificate ×4, Pancake Stack |
-| 08:45 | **AsianIceCold**: Goose (FR), Cow (FR), Turtle (FR) | **4ssure**: Evil Unicorn (FR) |
-| 08:45 | **flea0510**: Shiver Wolf (M), Canadian Goose (MFR) | **jjuicyz**: Jester Dragon (NR) |
-| 08:45 | **meller_salltt**: Fly-A-Pet Potion, Red & Yellow Beads | **Onangkomang**: Sushi Penguin ×2 |
-| 08:45 | **Onangkomang**: Vanilla Penguin | **getsdar**: Ride-A-Pet Potion |
+| 08:55 | **amvggacc_tra**: Crow (NFR), Cow (R), Munchkin Cat, Ride-A-Pet Potion ×14, Fly-A-Pet Potion | **Jasmineast081**: Giraffe (FR) |
+| 08:55 | **Ayoo_Lara**: Dango Penguins ×5 | **IWantBGSPets1234**: Sushi Penguin (N), Chimera (NR) |
+| 08:55 | **O71Mythical**: Chocolate Dutch Guinea Pig (MFR), Chihuahua (MFR) | **rowdync**: Panda (MFR), Tuxedo Cat (MR), Pink Cat Ear Headphones |
+| 08:55 | **DuckyMuffinz**: Ride-A-Pet Potion, Cracked Egg | **ToxicwrIdx**: Crystal Egg ×18 |
+| 08:55 | **ArmaniPlays34**: Candicorn (R) | **imperson_trustme**: Elephant (R) |
+| 08:55 | **skkur6s**: Candicorn, Dango Penguins (NR), Spring Bunny Hood, Spring Bunny Nose, Dragonfruit Fox ×2, Spring Bunny Feet, Maine Coon (MR), Cattuccino (M) | **Xerophyz**: Candicorn (NFR) |
+| 08:55 | **TrvstedEmX**: Hooray ×10 | **Girl_love951**: Fly-A-Pet Potion |
+| 08:55 | **hello_oliya**: Angel Wings, Pet Handler Pro Certificate | **Leen124577**: Unicorn Horn, Tiny Wings |
+| 08:55 | **atracttion**: Owl (MFR), Emperor Gorilla (NFR), Fairy Bat Dragon (FR) ×3 | **Itsyourgirlxann**: African Wild Dog (MFR) |
+| 08:55 | **Kittykate5537**: Ride-A-Pet Potion | **floxe00**: Harp Seal |
+| 08:55 | **meme45110**: Jester Dragon, Flaming Fox (NR) | **floxe00**: Strawberry Hatchlings |
+| 08:55 | **DuckyMuffinz**: Ride-A-Pet Potion, Cracked Egg | **ToxicwrIdx**: Crystal Egg ×18 |
+| 08:50 | **Naastya67820**: Ezo Flying Squirrel (N) | **cypirr**: Retired Egg ×15 |
+| 08:50 | **fwspDania**: Giant Panda (FR), Rainbow Maker, Flash Weasel (MFR), Dragonfruit Fox (NFR) | **spwinkllfetti**: Cryptid (NFR) |
+| 08:50 | **NotSweatyOnion**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **qkrbed**: Gargoyle (NR), Metal Ox (NR) |
 
 ## Elvebredd value changes: 64,756 since 2023-09-16
 
