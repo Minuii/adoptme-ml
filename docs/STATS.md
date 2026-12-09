@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-09 00:16 UTC by the scrape workflow._
+_Updated 2026-12-09 00:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-09 00:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 29 | 51,560 | 2026-12-09T00:15 |
-| elve | 29 | 90,195 | 2026-12-09T00:16 |
+| amvgg | 29 | 51,933 | 2026-12-09T00:25 |
+| elve | 29 | 91,074 | 2026-12-09T00:25 |
 
-## AMVGG completed trades: 134,104 total
+## AMVGG completed trades: 134,146 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-09 | 63 |
+| 2026-12-09 | 105 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
@@ -39,21 +39,21 @@ _Updated 2026-12-09 00:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:15 | **Moloko_93**: Dango Penguins, Dragonfruit Fox | **Dominica07276**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 00:15 | **XYOBEI1**: Turtle (FR), Kangaroo (R), Copycat, Fly-A-Pet Potion | **AxoloteGamerbr**: Arctic Reindeer (FR) |
-| 00:15 | **LutfianasOver**: Farm Egg, Cabbit (NFR), Royal Mistletroll (NFR), Copycat (MFR), Tio De Nadal (R), Arctic Reindeer (FR), Husky (MR) | **Moh4Zzz**: Strawberry Shortcake Bat Dragon (MFR) |
-| 00:15 | **Cristoferpro73739**: Cryptid (FR) | **hachiware_altaccount**: Mini Pig (NFR) |
-| 00:15 | **Xz_ToxicjDSparksDWar**: Border Collie | **lotiedoll**: Strawberry Hatchlings |
-| 00:15 | **luxsdomain**: Dragonfruit Fox (MFR) ×3 | **splashJuggernaut**: Copycat (MFR) |
-| 00:15 | **sincebravery**: Cabbit (NFR), Goose (R), Cherry-On-Top | **WhyAreYouSoooDumb**: Siamese Cat (MFR) |
-| 00:15 | **puppyplayz198**: Crystal Egg ×5 | **puzzlepaws01**: Ezo Flying Squirrel |
-| 00:15 | **shainikss**: Kiwi Kiwi (N) | **HighWay_ToN**: Ride-A-Pet Potion ×2 |
-| 00:15 | **Max_game751**: Teddy Bear Friend ×8, Mistletroll, Bluebottle Fly | **MusiaPushin**: Teddy Bear Friend (N) ×2 |
-| 00:15 | **molqrx**: Tilcayo | **manglespaws**: Dragonfruit Fox ×6, Glacier Kitsune (R), Latte Kitsune, Flaming Fox |
-| 00:15 | **nikolasitobbe**: Cow, Mini Pig, Tiny Wings | **rU27na**: Munchkin Cat (MFR) |
-| 00:15 | **TrikruRiseismymain**: Copycat (MFR), Dimorphodon (MFR), Pet Handler Pro Certificate | **Imatellya1**: Cryptid (FR) |
-| 00:15 | **DuckyMuffinz**: Ride-A-Pet Potion | **BALLERINA_EMI**: Paint Sealer ×18 |
-| 00:15 | **OJC_Star45**: Fly-A-Pet Potion ×18 | **Diegox_Prime2245**: Cabbit (FR) |
+| 00:25 | **beblessed037**: Lion (R) | **Just_Izzy03**: Strawberry Hatchlings, Ride-A-Pet Potion |
+| 00:25 | **EnderSlasherZ**: Ezo Flying Squirrel (N) ×2 | **Shroomy_shrooms1**: Ride-A-Pet Potion |
+| 00:25 | **caIImeyourangeI**: Balloon Unicorn (FR), Rain Cloud Hat | **Gould_dv66**: Caterpillar (MFR) |
+| 00:25 | **shadowmillk_cookie19**: Ezo Flying Squirrel ×15 | **Imcool1257lol**: Ride-A-Pet Potion |
+| 00:25 | **Berryavenueslag**: Winged Tiger (MFR), Caterpillar (MFR), Glormy Leo (NFR) | **Gould_dv66**: Hot Doggo (MFR) |
+| 00:25 | **jabotama12**: Candicorn (FR) | **Reasouru**: Copycat (R), Copycat, Swan (NFR) |
+| 00:25 | **heyytherelol06**: Dango Penguins (R), Hammerhead Shark (MFR) | **bubblesisnotpink**: Christmas Pudding Pup (R) |
+| 00:25 | **tryadoptme1**: Gingerbread Mansion, RGB Monster Truck | **SunfIower_playz**: Ride-A-Pet Potion |
+| 00:25 | **katniss_drawing**: Frosty Glow Mega Neon Paint | **Xxhund_bikjexX**: Ride-A-Pet Potion |
+| 00:25 | **Puppylover227331**: Blue Boohoo Mega Neon Paint | **Xxhund_bikjexX**: Ride-A-Pet Potion |
+| 00:25 | **kaylamicmi**: Chocolate Chip Bat Dragon (FR) ×3, Slimingo (N), Show Pony (MR), Dragonfruit Fox | **ValikLapochka**: Goat (MFR), Peppermint Penguin (R) |
+| 00:25 | **Tsukkii_0011**: Chihuahua (N) | **Dominica07276**: Chihuahua ×4 |
+| 00:25 | **einhorn_josie8**: Ezo Flying Squirrel (N) | **Shroomy_shrooms1**: Sneak Weasel (M) |
+| 00:25 | **pollosmvg3**: Strawberry Hatchlings, Fly-A-Pet Potion, Mrs. Whiskerpips (N) | **einhorn_josie8**: Albino Monkey (FR) |
+| 00:25 | **ayeeeAva**: Cobra (MFR) | **painkissed**: Red Squirrel (MFR) |
 
 ## Elvebredd value changes: 64,601 since 2023-09-16
 
