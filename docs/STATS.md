@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 14:46 UTC by the scrape workflow._
+_Updated 2026-12-10 14:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 14:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 76,721 | 2026-12-10T14:45 |
-| elve | 30 | 134,447 | 2026-12-10T14:46 |
+| amvgg | 30 | 77,084 | 2026-12-10T14:55 |
+| elve | 30 | 135,298 | 2026-12-10T14:55 |
 
-## AMVGG completed trades: 140,512 total
+## AMVGG completed trades: 140,551 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 2,197 |
+| 2026-12-10 | 2,236 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 14:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:45 | **serafima271120**: Strawberry Shortcake Bat Dragon (FR), Candicorn | **kfyhdr**: Rainbow Maker |
-| 14:45 | **lala7hamster**: Strawberry Shortcake Bat Dragon (FR), Chocolate Dutch Guinea Pig (N) | **broxi079**: Siamese Cat (NFR) |
-| 14:45 | **Ilovedarya35**: Ride-A-Pet Potion ×12, Fly-A-Pet Potion, Tuxedo Cat | **kostia329068**: Crocodile (FR) |
-| 14:45 | **AD0RBSxE11E**: Mule (NR) | **StinkyCupcakeMonster**: Silly Duck (N) |
-| 14:45 | **sunnieFlow**: Lunar Gold Tiger (R), Mochi Meow (N), Spider Crab, Golden Tortoise Beetle, Classic Trade Stand, Chihuahua | **Yurika_Xleb**: Fly-A-Pet Potion |
-| 14:45 | **guilhermin89**: Haetae (FR), Hot Doggo (R) | **AIexPIaysRBX**: Strawberry Shortcake Bat Dragon (FR) ×3 |
-| 14:40 | **ars123_ste1p56**: Red Squirrel (R), Squid | **paldoalways34**: Crystal Egg ×18 |
-| 14:40 | **matteo57th**: Pink Designer Backpack | **5star_laylla**: White Chef Hat |
-| 14:40 | **ataraksuu**: Ride-A-Pet Potion | **tanri143**: Gemstone Egg ×2 |
-| 14:40 | **optibulbulprides**: Pig (NFR), Pig (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **you_mybro9**: Cow (FR) |
-| 14:40 | **BALLERINA_EMI**: Ride-A-Pet Potion ×18 | **Vitek_228666**: Kangaroo (FR) |
-| 14:40 | **SweetiesSweetsm**: Ride-A-Pet Potion ×5 | **SanAndres404**: Shrew (R) |
-| 14:40 | **Cinzsins**: Blazing Lion (MFR), Siamese Cat (MFR), Cow (FR) ×2, Cow | **Simplicity805**: Bat Dragon (NFR) |
-| 14:40 | **COCUTE965**: Purrowl (N), Purrowl ×4, Chihuahua | **ItzViolet_Plays**: Ride-A-Pet Potion |
-| 14:40 | **strqwb3rriies**: Dango Penguins | **fishtaili**: Mr. Whiskerpips, Panda |
+| 14:51 | **oh_eql**: Eggnog Dog (M) | **LumDayy**: Rain Boots, Ezo Flying Squirrel (N) ×8, Hooray ×2, Ride-A-Pet Potion, Bready Necklace |
+| 14:51 | **yeetimaheadout7**: Strawberry Hatchlings | **sukiwuk1**: Yule Log Dog (NR), Polar Bear (F) |
+| 14:51 | **HELENA_GUEMER12494**: Picnic Basket | **robloxer_3614**: Balloon Dog |
+| 14:51 | **Nastikstanos_2018**: Ice Cream Hermit Crab (MR), Ride-A-Pet Potion ×2 | **FlushedEgg**: Gaelic Fae (MFR), Ice Cream Cone Hat |
+| 14:51 | **sima_kit30**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Thorniquelis**: Alley Cat (R) |
+| 14:51 | **Reid_elvenao**: Fairy Bat Dragon (R), Crocodile (R), Midnight Dragon (FR), Ride-A-Pet Potion | **Luvlinet**: Chocolate Chip Bat Dragon (FR) |
+| 14:51 | **BlockJvBuilderKvRock**: Fly-A-Pet Potion, Ride-A-Pet Potion | **lisa_80517**: Skelicorn (M), Golden King Penguin, Alicorn (N) |
+| 14:51 | **XxkylaxX_Cutee**: Puptune (N) | **Za_Zizi**: Fly-A-Pet Potion |
+| 14:51 | **Wyatt89PaisleyFalcon**: Shark Puppy (R) | **s_coki**: Ride-A-Pet Potion ×12 |
+| 14:51 | **Esikiiomuru**: Chocolate Chip Bat Dragon (FR) | **byxxxxxanka**: Siamese Cat (R), Jester Dragon (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Kitty Bat (N), Kitty Bat |
+| 14:51 | **diorrqts**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion, Dango Penguins | **0MP7D1AR7SX00**: Siamese Cat (NFR) |
+| 14:51 | **weshle008**: Cryptid (FR), Ride-A-Pet Potion ×13 | **altmityanitsa**: Cow (FR), Munchkin Cat (MFR) |
+| 14:51 | **eeliasxcx**: Hooray ×4 | **ToxicwrIdx**: Ride-A-Pet Potion |
+| 14:51 | **ToxicwrIdx**: Grim Dragon (FR) | **bablonek11**: Candicorn (FR), Ride-A-Pet Potion ×2 |
+| 14:51 | **DavlatkisK**: Kangaroo (FR), Many Mackerel | **Loveflowers871**: Puffer Fish (MFR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
