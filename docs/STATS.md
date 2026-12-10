@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 04:11 UTC by the scrape workflow._
+_Updated 2026-12-10 04:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 04:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 56,574 | 2026-12-10T04:11 |
-| elve | 30 | 100,601 | 2026-12-10T04:10 |
+| amvgg | 30 | 56,747 | 2026-12-10T04:15 |
+| elve | 30 | 100,667 | 2026-12-10T04:16 |
 
-## AMVGG completed trades: 138,962 total
+## AMVGG completed trades: 138,970 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 647 |
+| 2026-12-10 | 655 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,6 +39,14 @@ _Updated 2026-12-10 04:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:15 | **isabff_yt**: Goat (MFR), Turtle (MFR), Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×2 | **kaylamicmi**: Cow (MFR) |
+| 04:15 | **00099hh1**: Siamese Cat (FR) | **9ncha**: Arctic Fox (FR) ×2, Ride-A-Pet Potion |
+| 04:15 | **ihaveahusxandx**: Sushi Penguin (MFR), Spring Bunny Feet, Spring Bunny Hood, Matcha Cat, Ride-A-Pet Potion, Shetland Pony Dark Brown (M), Lavender Dragon | **K1MM007**: Halo |
+| 04:15 | **Babyofy5**: Harp Seal (R) | **animatownermile3**: Ride-A-Pet Potion ×2 |
+| 04:15 | **ash_345playz**: Peppermint Penguin (NFR), Shark Puppy (NFR) | **skkur6s**: Siamese Cat (MFR) |
+| 04:15 | **Babyofy5**: Fly-A-Pet Potion ×2, Unicorn | **astra_ww8**: Glacier Kitsune (FR) |
+| 04:15 | **wx8zqxx**: Haetae, Cow (FR) | **bleedquiet**: Crow (FR), Snowball Pet (N) |
+| 04:15 | **iloveadoptm547**: Tuxedo Cat (M) | **AmandaPandaKawaii123**: Toasty Red Panda (MFR), Chihuahua (M) |
 | 04:11 | **Valenchdd2**: Giant Anteater (NFR), Halo, Ride-A-Pet Potion ×2 | **kamkamsistersquad1**: Owlbear (MFR) |
 | 04:06 | **Xx_ShadowWolfie7**: Rhino, Beluga Whale (M) | **Winterfame1225**: German Shepherd |
 | 04:06 | **P0LTERGEISST**: Strawberry Tortle, Strawberry Hatchlings (FR), Ride-A-Pet Potion ×4 | **camiilita_7w7**: Dragonfruit Fox (M) |
@@ -46,14 +54,6 @@ _Updated 2026-12-10 04:11 UTC by the scrape workflow._
 | 04:06 | **PhoenixEpic85**: Hooray ×18 | **Ali3021167**: Fly-A-Pet Potion ×8 |
 | 04:06 | **j34nKm**: Frost Dragon (FR), Strawberry Hatchlings, Cupid Dragon (NFR) | **Jeheon07**: Tilcayo (MFR) |
 | 04:06 | **CloudyFalconpro4**: Haetyphoon (MFR) ×4, Dango Penguins (MFR) | **Jeheon07**: Frost Dragon (FR) |
-| 04:06 | **huyichan9130**: Paint Sealer ×12, Dolphin Cruiser, Admin Abuse Egg | **putridiecro**: Zodiac Minion Chick (N) |
-| 04:06 | **elfiltx**: Fly-A-Pet Potion ×4, Pet Handler Pro Certificate ×3 | **OJC_Star45**: Ride-A-Pet Potion ×13 |
-| 04:06 | **carriiieee1**: Australian Kelpie (NR) | **afissamuzfirah**: Ride-A-Pet Potion |
-| 04:06 | **lilianorre**: Bat Wings | **iiixcafe**: Ride-A-Pet Potion |
-| 04:06 | **bellfart67dawg**: Mini Pig (NFR), Arctic Fox (NFR), Cow (FR), Albino Monkey (FR) | **blibliblooblop**: Balloon Unicorn (FR) |
-| 04:06 | **Coti_Sweet**: Strawberry Shortcake Bat Dragon (FR), Siamese Cat (FR) | **deathhrosee**: Goose (R), Cow (FR) |
-| 04:06 | **FACTYOU_55**: Chihuahua ×3, Stray Cat Dragon ×6 | **ThlsAItAccount**: Ride-A-Pet Potion |
-| 04:06 | **closethedoorbruh**: Seahorse (N) | **P50**: Crystal Egg ×12 |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
