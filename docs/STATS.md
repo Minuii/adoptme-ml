@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 04:55 UTC by the scrape workflow._
+_Updated 2026-12-10 05:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 04:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 58,030 | 2026-12-10T04:55 |
-| elve | 30 | 102,914 | 2026-12-10T04:55 |
+| amvgg | 30 | 58,198 | 2026-12-10T05:00 |
+| elve | 30 | 102,976 | 2026-12-10T05:01 |
 
-## AMVGG completed trades: 139,059 total
+## AMVGG completed trades: 139,077 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 744 |
+| 2026-12-10 | 762 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 04:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:55 | **sorrowpage**: Fly-A-Pet Potion | **OJC_Star45**: Pet Handler Pro Certificate |
-| 04:55 | **K0LB13H**: Peppermint Penguin (FR), Turtle (FR) | **FALSE_RAINBOW**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×2 |
-| 04:55 | **Microvains**: Ride-A-Pet Potion ×5 | **user9461037**: Unicorn (NFR) |
-| 04:55 | **schrovaa**: Fly-A-Pet Potion, Ride-A-Pet Potion | **CELO_MAR**: Haetyphoon |
-| 04:55 | **SyndromGG**: Amethyst Skies Mega Neon Paint | **fries2like**: Ride-A-Pet Potion |
-| 04:55 | **lukasio90**: Fly-A-Pet Potion | **OJC_Star45**: Pet Handler Pro Certificate |
-| 04:55 | **MiNa067789**: Fly-A-Pet Potion | **lukasio90**: Pet Handler Pro Certificate |
-| 04:55 | **Lizzosugai**: Ride-A-Pet Potion, Ancient Dragon | **chickennugget97511**: Rainbow Stroller |
-| 04:55 | **Howdypeeps12345**: Ride-A-Pet Potion | **rynxwrs**: Ezo Flying Squirrel ×9, Teddy Bear Friend ×9 |
-| 04:55 | **starswirl_64**: Koi Carp ×4 | **ASMR_1585**: Ride-A-Pet Potion |
-| 04:55 | **St0rm_Sniper89**: Polar Bear | **awim123**: 2026 Birthday Butterfly (M), Ribbon Seal (M), Robot (M), Swordfish (M), Princess Mare (M) ×2, Parakeet (M) ×2, Zebra (M), Budgie Witch (M), Camel (M), Donkey (M) |
-| 04:55 | **fatnekoi**: Dango Penguins ×10 | **kokala1125**: Strawberry Hatchlings |
-| 04:55 | **cristal282816**: Mini Pig (R), Ride-A-Pet Potion | **Yj_504**: Cow (FR), Fly-A-Pet Potion ×2, Pet Handler Pro Certificate, Ring-Tailed Lemur (FR) |
-| 04:55 | **Elmasinsano_392**: Fly-A-Pet Potion, Ezo Flying Squirrel | **elfiltx**: Pet Handler Pro Certificate |
-| 04:55 | **ojerico432**: Chocolate Chip Bat Dragon (MFR), Shark Puppy | **ao6ki**: Haetae (FR), Haetae (R), Evil Unicorn (FR), Chocolate Chip Bat Dragon (FR), Cow (R), Turtle (FR) |
+| 05:00 | **Diablita_kunxd20**: Strawberry Tortle | **Anorra42**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
+| 05:00 | **Robloxiana_xxx2011**: Snow Monkey (MFR) | **danicevfra**: Flaming Fox (MFR) |
+| 05:00 | **robloxminecraft2552**: Retired Egg ×14 | **nonchalantestrellaa**: Cattuccino ×2 |
+| 05:00 | **raraa_cute61**: Pig, Christmas Pudding Pup (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **hheekiee**: Bush Elephant (R) |
+| 05:00 | **cuentasvacas4**: Strawberry Shortcake Bat Dragon (FR) ×4, Chocolate Chip Bat Dragon (R) | **chaxvznn**: Frost Dragon (FR) |
+| 05:00 | **Noob_saber000**: Owl (FR), Siamese Cat (NR), Great Pyrenees (MFR) | **danicevfra**: Frost Dragon (FR) |
+| 05:00 | **ise_0889**: Munchkin Cat (MR) | **LLD_MM2**: Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR) |
+| 05:00 | **iiixcafe**: Orca (R), Goth Shoes, Moose Calf | **jesscullenx0**: Propeller Hat, Chipmunk (N) |
+| 05:00 | **luis_juega5**: Hot Doggo | **luvx442**: Kangaroo (FR), Crocodile, Ride-A-Pet Potion ×5 |
+| 05:00 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12, Cracked Egg | **yunyaaf**: Ride-A-Pet Potion |
+| 05:00 | **AryaBran12114**: Snowball Pet (MFR) | **Eugenia873**: Flower Power Duckling (MFR), Hare (R) |
+| 05:00 | **nhuyadoptmex**: Polar Bear (NFR), Polar Bear (FR), Strawberry Hatchlings (N) | **MasaKo_disc**: Polar Bear (MFR) |
+| 05:00 | **ALISHAOOOOO4**: Pink Cat (FR), Irish Water Spaniel | **Elmasinsano_392**: Rain Cloud Hat |
+| 05:00 | **Halaaa7397**: Shark Puppy (FR) | **patosintesi**: Strawberry Tortle |
+| 05:00 | **Valerie_Sanceour**: Alley Cat (NFR), Ride-A-Pet Potion, Peachick (N) | **DOUGYGIR12345**: Pig, Lion Cub (R) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
