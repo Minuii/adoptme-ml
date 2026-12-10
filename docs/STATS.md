@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 02:26 UTC by the scrape workflow._
+_Updated 2026-12-10 02:30 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 02:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 53,157 | 2026-12-10T02:25 |
-| elve | 30 | 95,125 | 2026-12-10T02:25 |
+| amvgg | 30 | 53,321 | 2026-12-10T02:30 |
+| elve | 30 | 95,148 | 2026-12-10T02:30 |
 
-## AMVGG completed trades: 138,722 total
+## AMVGG completed trades: 138,736 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 407 |
+| 2026-12-10 | 421 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 02:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:30 | **Agnes_Tachyon20077**: Strawberry Hatchlings, Therapy Dog (NR), Chihuahua (N), Ride-A-Pet Potion | **irismidnightflower19**: Strawberry Tortle (FR) |
+| 02:30 | **khalilerrific3_ALT**: Fly-A-Pet Potion, Burger Bun Hat | **StarsForKiwi**: Dango Penguins |
+| 02:30 | **elfiltx**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×8 | **honeybiscuits24**: Unicorn Horn |
+| 02:30 | **tink3rb3lld7**: Frost Dragon (FR), Crocodile (FR) ×3, Crocodile, Arctic Fox | **fightergaming11**: Parrot (FR) ×2 |
+| 02:30 | **Lilith_LuvsYou**: Spring Bunny Feet | **CamilleandJustina100**: Candyfloss Mega Neon Paint |
+| 02:30 | **m4j3st1c_z3r1**: Toy Poodle (N) | **Elmasinsano_392**: Ride-A-Pet Potion |
+| 02:30 | **kytsune7777**: Lynx, Eggnog Dog | **Elmasinsano_392**: Ride-A-Pet Potion |
+| 02:30 | **renleaf090640**: Fairy Bat Dragon (FR) ×2, Ride-A-Pet Potion | **Kine76**: Dalmatian (FR) |
+| 02:30 | **Containeringranch**: Alpaca (FR) ×9, Alpaca (R) ×3, Alpaca ×3 | **North_weastt**: Balloon Unicorn (NFR) |
+| 02:30 | **Legion_Army15**: Therapy Dog (MR) | **Microvains**: Fly-A-Pet Potion ×3 |
+| 02:30 | **pacho_229**: Kangaroo (FR), Alley Cat, Shih Tzu (M) | **adoptmejourney83**: 2022 Birthday Cake |
+| 02:30 | **pacho_229**: Flamingo (FR) | **giraffe3815**: Unicorn Horn |
+| 02:30 | **ribcageprincezz**: Strawberry Stroller | **themudwizard**: Maneki-Neko |
+| 02:30 | **Edgar_vega0**: Albino Monkey (FR), Spring Bunny Nose, Spring Bunny Feet | **Itsurbestiemaddie14**: Unicorn Horn |
 | 02:25 | **abdoosaad**: Border Collie, Ride-A-Pet Potion | **AutoHasRisen**: Sea Turtle (MFR), Snowball Pug (MR), Coyote (MR) |
-| 02:25 | **Soobin_c4kes**: Copycat (NR) | **BawanaEddie**: Strawberry Hatchlings (FR), Copycat, Snowball Pet (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 02:25 | **camiilita_7w7**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Pet Handler Pro Certificate | **angel_clem1**: Evil Unicorn (FR) |
-| 02:25 | **cyptiaI**: Unfortunate Eyelashes | **Rainbowunicornlee**: Ride-A-Pet Potion |
-| 02:25 | **sweetn6thing**: Bat Dragon (FR) ×2, Evil Unicorn (FR) ×2, Owl (NFR), Rain Cloud Hat | **EmiXMisty**: Giraffe (MFR) |
-| 02:25 | **bigstar19902**: Ezo Flying Squirrel ×18 | **Miner_Beast34**: Ride-A-Pet Potion |
-| 02:25 | **exorcciism**: Peppermint Penguin (MFR), Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Pet Handler Pro Certificate ×2 | **Thisvlrd18**: Alpaca (MFR) |
-| 02:25 | **francii123417**: Alpaca (MFR) | **Thisvlrd18**: Peppermint Penguin (MFR) |
-| 02:21 | **COCUTE965**: Catte, Count Slothula, Cattuccino | **batton0955**: Ride-A-Pet Potion |
-| 02:21 | **remona223**: Angel Wings, Kangaroo (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **electrolytia**: Strawberry Shortcake Bat Dragon (FR) |
-| 02:21 | **cuentasvacas4**: Strawberry Shortcake Bat Dragon (NFR), Fairy Bat Dragon (NFR) | **quVare_PDF**: Evil Unicorn (NFR) |
-| 02:21 | **livelycouture**: Candicorn (NFR), Ride-A-Pet Potion | **TANSKlN**: Hot Doggo (FR) |
-| 02:21 | **TMDung20**: Candicorn ×2, Candicorn (R), Turtle (FR) ×2 | **floppa_elgatu**: Evil Unicorn (FR) |
-| 02:15 | **dnei30fast**: Fly-A-Pet Potion ×7 | **036daylan**: Tilcayo |
-| 02:15 | **mamawibi6772**: Chocolate Dutch Guinea Pig (MR), Kangaroo (NFR), Kangaroo (FR), Albino Monkey (FR), Kangaroo (R), Ride-A-Pet Potion ×3 | **livelycouture**: Haetae (FR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
