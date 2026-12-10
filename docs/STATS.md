@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 04:31 UTC by the scrape workflow._
+_Updated 2026-12-10 04:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 04:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 57,225 | 2026-12-10T04:30 |
-| elve | 30 | 101,363 | 2026-12-10T04:30 |
+| amvgg | 30 | 57,536 | 2026-12-10T04:40 |
+| elve | 30 | 102,118 | 2026-12-10T04:40 |
 
-## AMVGG completed trades: 139,013 total
+## AMVGG completed trades: 139,019 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 698 |
+| 2026-12-10 | 704 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,6 +39,12 @@ _Updated 2026-12-10 04:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:35 | **vbiyz20**: Admin Abuse Egg ×3 | **Belle_love888**: Granny Wolf, Princess Mare, Ms. Muffet ×2 |
+| 04:35 | **LoriDreamy123**: Strawberry Shortcake Bat Dragon (FR) ×4 | **cottoncandyhair2019**: Cryptid (FR) ×2 |
+| 04:35 | **Mightymasterlad385**: Dimension Drifter (N), Criosphinx (N), Fleur De Ice (NR), Billy Goat (NFR), Super Saru (N) | **Kitty5645129**: Santa Hat, Ride-A-Pet Potion |
+| 04:35 | **josePC245**: Pig (R), Snowman (NR), Corgi (N), Thunderfisher (N), Chihuahua, Caramelgeist (N) | **RISHSARAWWW**: Strawberry Hatchlings |
+| 04:35 | **emily_lup36**: Punk Pony, Shetland Pony White, Trapdoor Snail ×2, Merhorse, Indian Leopard ×2, Ghost Wolf | **adoptmejourney83**: Chihuahua ×6 |
+| 04:35 | **sigmasigma579123**: Pig (R) | **LeedleX_X**: Red Sand Dollar (NR), Ride-A-Pet Potion ×5 |
 | 04:30 | **FufuFluffyFlowi**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **J4xonWest27**: Cryptid (FR) |
 | 04:30 | **piripitiflautica2309**: Fly-A-Pet Potion ×6 | **86L0iL0i89**: Ride-A-Pet Potion ×11 |
 | 04:30 | **Tino_g0mez**: Fairy Bat Dragon (FR) ×2, Snowball Pug (MFR), Bat Backpack, Pink Butterfly Wings, Chick Hat, Flying Fairy | **rastafarismo10**: Dalmatian (FR) |
@@ -48,12 +54,6 @@ _Updated 2026-12-10 04:31 UTC by the scrape workflow._
 | 04:30 | **c_ischeese**: Jester Dragon (MFR), Bunny Swirl | **Raymon_exe**: Angel Wings, Halo, Santa Hat |
 | 04:30 | **Lau_oh**: Mini Pig (FR), Halloween White Ghost Dragon (FR), Bunny Swirl (N) | **usuaria_1008291928**: Strawberry Hatchlings (NFR) |
 | 04:30 | **nucIearseasonss**: Tortoiseshell Guinea Pig (MFR), Candicorn | **NathanPlayz83**: Goat (MFR), Rainbow Maker, Ride-A-Pet Potion, Spring Bunny Feet |
-| 04:30 | **GosthxxOc**: Dalmatian (R) ×2, Fly-A-Pet Potion ×2 | **ljwempire777**: Peppermint Penguin (NFR) |
-| 04:30 | **putridiecro**: Koala (N), Wolf (N) | **MarOsoYTortuga**: Golden Lettuce |
-| 04:30 | **Pancakes7240**: Fallow Deer (MR) | **Halo_Alt33**: Rainbow Maker, Spinning Cat Animated Sticker |
-| 04:30 | **is_Hector**: Millionaire Mansion | **Bowties007**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 04:25 | **Sarahisthegoat51**: Cryptid (FR), Siamese Cat (NFR) | **lucaMT967**: Parrot (FR) |
-| 04:25 | **0021xv**: Evil Unicorn (FR), Strawberry Shortcake Bat Dragon (FR), Arctic Reindeer (FR) ×2, Polar Bear (NR) | **lucaMT967**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
