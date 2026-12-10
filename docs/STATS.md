@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 06:11 UTC by the scrape workflow._
+_Updated 2026-12-10 06:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 06:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 60,437 | 2026-12-10T06:11 |
-| elve | 30 | 106,454 | 2026-12-10T06:10 |
+| amvgg | 30 | 60,571 | 2026-12-10T06:15 |
+| elve | 30 | 106,537 | 2026-12-10T06:16 |
 
-## AMVGG completed trades: 139,207 total
+## AMVGG completed trades: 139,219 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 892 |
+| 2026-12-10 | 904 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 06:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:15 | **Akrwnkp_0**: Crow (FR), Strawberry Shortcake Bat Dragon (FR) | **Luvlinet**: Owl (FR) |
+| 06:15 | **Ashley_roblooxplays**: White Choccybunny (N), Stingray (N), Narwhal (N), Irish Setter (NR), Little Lamb (N), Corgi (N), Milk Choccybunny (N) | **Vexvzr**: Fly-A-Pet Potion |
+| 06:15 | **Lovie_bubbie**: Strawberry Shortcake Bat Dragon (FR), Spring Bunny Nose | **BudgieLoverGirl239**: Dalmatian (FR) |
+| 06:15 | **Jejeje20cookie**: Velocirooster (MFR), Moonbeam Peacock (R), Ninja Monkey (NFR), 2D Kitty, Shih Tzu (M) | **Ryandelpozo28**: Rose Dragon (MFR) |
+| 06:15 | **Leafiieee**: Ratatoskr (MR), Rubber Ducky (M) | **rasediva**: Fly-A-Pet Potion |
+| 06:15 | **Kxxr9**: Crow (NFR), Blue Dog (NFR), Kangaroo (NFR), Cow (FR), Puffin (NFR) | **Frdvhev**: Frost Dragon (NFR) |
+| 06:15 | **EnterurUsername_24**: Crow (FR), Fairy Bat Dragon (FR) | **Frdvhev**: Parrot (FR) |
+| 06:15 | **xzktoxzk**: Pet Handler Pro Certificate ×5, Ride-A-Pet Potion | **C0AT_GUYY**: 2022 Birthday Party Horn |
+| 06:15 | **robloxer_3614**: Lion Cub | **Frdvhev**: Honey Badger |
+| 06:15 | **BreadPlayz20**: Seabed Creeper (MR), Fly-A-Pet Potion, Ride-A-Pet Potion | **nyah11111111111**: Rain Cloud Hat |
+| 06:15 | **00099hh1**: Dalmatian (FR) | **AZALEEKA40_TOP123**: Kangaroo (FR), Candicorn (FR), Elephant (FR), Ride-A-Pet Potion ×3 |
+| 06:15 | **rottingroyaltyyy**: Kitty Bat (R), Puptune, Ezo Flying Squirrel | **svetap112233**: Ride-A-Pet Potion |
 | 06:06 | **ikeumw**: Cow (FR), Lion Cub, Hare | **806abby**: Water Rabbit (MFR), Moon Rabbit (M), Amami Rabbit (MFR) |
 | 06:06 | **thunder_lunder531**: Skele-Rex (R), Octopus (R), Stygian Owl (MR), Ratatoskr (M) | **EGOATHENOOB**: Mochi Meow (MFR) |
 | 06:06 | **mira112709**: Green Butterfly (NFR), Green Butterfly (NR) | **sleepysmi**: Pig (FR) |
-| 06:06 | **0o0Username0o0**: Pet Handler Pro Certificate | **OscarSantiss**: Solaris |
-| 06:06 | **pillowmommy**: Pupcake (MR), Unicorn | **puppypaws_Arthur**: Gecko (M) |
-| 06:06 | **raya1325416**: Sheeeeep (MFR), Ride-A-Pet Potion | **unapologetic0_o**: French Bulldog (MFR), Brown Springer Spaniel (MFR), Binturong (MFR), Yeti (MFR), Snowball Pet (MFR), Happy Duckling (MFR), Rat (M) |
-| 06:06 | **ssbelaS2**: Maine Coon (M), Ride-A-Pet Potion, Snowball Pet (R) | **amirullah324**: T-Rex (NFR) |
-| 06:06 | **muniradypa**: Rhino | **cavarhk**: Ride-A-Pet Potion |
-| 06:06 | **snyyyp**: Strawberry Tortle (NFR), Strawberry Tortle ×12, Fly-A-Pet Potion, Ride-A-Pet Potion | **ROSSEANYELYm**: Strawberry Tortle (MFR) |
-| 06:06 | **FlushedEgg**: Peppermint Penguin (R), Ride-A-Pet Potion | **zaiyuza1234**: Gaelic Fae (MFR) |
-| 06:06 | **nornomm**: Jeff's Nametag | **Axe1oyy**: Pupcicle ×2 |
-| 06:06 | **linica_q**: Crow (NFR) | **rip_mysocialspace**: Sugar Glider (MFR) |
-| 06:06 | **cloudysxdaa**: Cow (FR) | **velnexst**: Dango Penguins (N) ×2, Zombie Wolf (NR), Alley Cat (R), Fly-A-Pet Potion, Dragonfruit Fox ×4, Dango Penguins ×4, Ride-A-Pet Potion ×2 |
-| 06:00 | **iigr1z2ly**: Peppermint Penguin (NFR), Dango Penguins (MFR), Flaming Fox (MFR), Mermicorn (NFR), Candicorn (NR), Turtle (FR), Strawberry Shortcake Bat Dragon (FR) | **Worstmateee**: Peppermint Penguin (MFR) |
-| 06:00 | **OwlJuicy**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×5 | **dnei30fast**: Kangaroo (FR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
