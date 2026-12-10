@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 10:31 UTC by the scrape workflow._
+_Updated 2026-12-10 10:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 10:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 68,414 | 2026-12-10T10:30 |
-| elve | 30 | 119,421 | 2026-12-10T10:30 |
+| amvgg | 30 | 68,714 | 2026-12-10T10:40 |
+| elve | 30 | 120,284 | 2026-12-10T10:40 |
 
-## AMVGG completed trades: 139,744 total
+## AMVGG completed trades: 139,759 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 1,429 |
+| 2026-12-10 | 1,444 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 10:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:30 | **simplyastrostar**: Cow (FR), Mini Pig (FR), Unicorn (MFR), Puptune (MFR), Mistletroll (MR) | **RyukkHolder**: Cryptid (FR) |
-| 10:30 | **KinaToons**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5 | **Yukiwarui**: Shiver Wolf (MFR) |
-| 10:30 | **ktwi10**: Lion Cub, Canadian Goose (MR) | **Emil00940**: Strawberry Hatchlings |
-| 10:30 | **frize222**: Strawberry Shortcake Bat Dragon (R), Fairy Bat Dragon (R), Fairy Bat Dragon (FR) ×2, Rain Cloud Hat, Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 | **viviinlovewithcats**: Balloon Unicorn (FR) |
-| 10:30 | **Dddfhjnk**: Chocolate Chip Bat Dragon (FR) | **fifififibab**: Cow (R), Pet Handler Pro Certificate ×3, Ride-A-Pet Potion ×5, Lynx |
-| 10:30 | **illitsmuse**: Strawberry Penguin | **arttupppa**: Dango Penguins (NFR) |
-| 10:30 | **bnanasplitx**: Strawberry Hatchlings (NR) | **Adopt1919w1**: Arctic Dusk Dragon (MFR) |
-| 10:30 | **mimihimptar1**: Hot Doggo, Turtle (FR), Blazing Lion (FR), Parrot (FR), Cherry-On-Top, Great Pyrenees (MFR) | **BUBBLESGIRL5678**: Strawberry Shortcake Bat Dragon (MFR) |
-| 10:30 | **tw1nkle3788**: Frost Dragon (FR) | **alstnyou**: Hedgehog (NFR), Candicorn (NFR), Kangaroo (FR), Polar Bear (NFR), Ride-A-Pet Potion ×2 |
-| 10:30 | **direyeva2013**: Unicorn Horn | **TheLegendaryCode**: Strawberry Hatchlings ×2 |
-| 10:30 | **Bibisiwan**: Chocolate Chip Bat Dragon (FR) ×2 | **nurik819**: Cryptid (FR) |
-| 10:30 | **NoobToNorthernLands**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **caxarok_ponosik52**: Strawberry Tortle |
-| 10:30 | **Dimadyra00**: Cabbit (FR), Cabbit | **Lluvvmiles**: Rainbow Maker |
-| 10:30 | **therighteousss**: Dango Penguins (MFR), Harp Seal ×2, Dango Penguins, Ride-A-Pet Potion | **Traderieeeeeeeee1**: Halo |
-| 10:30 | **cow_lover123gaming**: Dragonfruit Fox ×9 | **ykardYT**: Strawberry Hatchlings |
+| 10:40 | **karamelka486**: Candicorn | **carenjell1**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×6 |
+| 10:40 | **SomeoneStoleMyChance**: Kitty Bat, Bewitched Hat | **Alisenok010**: Ride-A-Pet Potion |
+| 10:40 | **wskdaks**: Turtle (FR) | **Irtjang**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×11 |
+| 10:40 | **sobbingcvrpse**: Munchkin Cat (MR), Ride-A-Pet Potion | **AccountMadeIn20242**: Fallow Deer (MFR), Unicorn Backpack, Pancake Stack |
+| 10:40 | **aliem_girl**: Pet Handler Pro Certificate ×2 | **kansoo4**: Jester Dragon |
+| 10:40 | **jurenemarj**: Stray Cat Dragon ×8 | **uliiamiqw**: Ride-A-Pet Potion |
+| 10:40 | **pillyboiintown**: Fairy Bat Dragon (NFR), Fairy Bat Dragon (FR) | **Arcyyicyy**: Copycat (MFR) |
+| 10:40 | **MR_Wuolf**: Fly-A-Pet Potion | **n1qsh**: Ghost (M), Cocoadile (N) |
+| 10:35 | **Emmieio**: Unicorn Horn, Summer Walrus Sunhat | **1mpactOO**: Ghost Bunny (MFR) |
+| 10:35 | **MyMainGotban_crys**: Milk Choccybunny (M) ×3 | **FA11THx**: Snowball Pug (N) |
+| 10:35 | **TulipPetal_1**: Cow | **xSELEDOCHKAx**: Christmas Pudding Pup (R), Harp Seal (FR), Fly-A-Pet Potion ×13, Ride-A-Pet Potion ×3 |
+| 10:35 | **HBrine_1109**: Kangaroo (R) | **sleep_k1ttxy**: Grim Dragon (FR) |
+| 10:35 | **iiWaterqxStarqz**: Thunderfisher (M), Onza (N) | **Sarancha899**: Ride-A-Pet Potion |
+| 10:35 | **Loviks018**: Munchkin Cat, Husky, Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×5 | **poliwwhka**: Cow (FR) |
+| 10:35 | **euprism**: Guardian Lion (FR) | **acac2c**: Panda (R) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
