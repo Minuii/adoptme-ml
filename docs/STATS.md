@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 22:11 UTC by the scrape workflow._
+_Updated 2026-12-10 22:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 22:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 92,493 | 2026-12-10T22:11 |
-| elve | 30 | 162,276 | 2026-12-10T22:10 |
+| amvgg | 30 | 92,654 | 2026-12-10T22:15 |
+| elve | 30 | 162,303 | 2026-12-10T22:16 |
 
-## AMVGG completed trades: 142,389 total
+## AMVGG completed trades: 142,395 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 4,074 |
+| 2026-12-10 | 4,080 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,6 +39,12 @@ _Updated 2026-12-10 22:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:15 | **NinjaRocketfuzzy**: Peppermint Penguin (FR) ×2, Peppermint Penguin, Copycat | **JackpotEntity**: Hot Doggo (NFR) |
+| 22:15 | **meller_salltt**: Fly-A-Pet Potion, Red & Yellow Beads | **chapa4ka579**: Cow Calf ×6 |
+| 22:15 | **MarvelLeader662012**: Candicorn, Crocodile (R), Jekyll Hydra Animated Sticker, Pet Handler Pro Certificate | **1werido1**: Cow (FR) |
+| 22:15 | **Mcdonaldsofaustralia**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×2 | **raizeen_vt**: Fairy Bat Dragon (FR), Turtle (FR) |
+| 22:15 | **happyfluffy510**: Winged Tiger | **DubrotmitBanana**: 2022 Birthday Confetti Cannon |
+| 22:15 | **v1rulence**: Cryptid (FR) | **Elmasinsano_392**: Candicorn (R), Shark Puppy (FR), Tortuga de la Isla (R), Hare (NR), Peppermint Penguin (R), Flaming Fox, Groundhog, 2022 Birthday Party Horn, Puffin |
 | 22:11 | **ALM0STLOGAN**: Rain Cloud Hat, Dango Penguins (NR), Caelum Cervi, Copycat, Ride-A-Pet Potion ×5 | **444_asleep**: Sugar Axolotl (NR) |
 | 22:11 | **XLoyaltystars**: Strawberry Shortcake Bat Dragon (FR) | **Jdjdnx269**: Unicorn Horn, Tiny Wings, Rain Cloud Hat, Fly-A-Pet Potion |
 | 22:11 | **lildaminii**: Owl (FR) | **zxc_ph0enix**: Strawberry Hatchlings ×18 |
@@ -48,12 +54,6 @@ _Updated 2026-12-10 22:11 UTC by the scrape workflow._
 | 22:11 | **rastafarismo10**: Arctic Reindeer (FR) | **rurueirueiieoeo**: Cow (FR), Rainbow Dragon (NFR), Dodo (R) |
 | 22:11 | **vampixxx00**: Sheeeeep (MFR), Peahen (NR), Ketchup and Mustard Jetpack, Igloo Home | **TrikruRiseismymain**: Cryptid (FR) |
 | 22:11 | **Culimundimulo**: Hot Doggo (FR), Head Chef | **Vachonpon**: Mini Pig (R) |
-| 22:11 | **CUT3_LITTLEbacon**: Candicorn (FR), Fly-A-Pet Potion | **Dima_98909**: Spring Bunny Hood, Copycat, Arctic Fox (FR) |
-| 22:11 | **orion_m1b**: Peppermint Penguin (NR), Kangaroo (NFR), Farm Egg, Harp Seal (MFR), Flaming Fox (M), Snow Monkey (MFR), Fairy Bat Dragon (NFR), Tortuga de la Isla (NR), Cow (FR) ×2 | **kaibodydump**: African Wild Dog (NR) |
-| 22:11 | **0021xv**: Frost Dragon (FR), Fairy Bat Dragon (FR), Lion Cub (R), Ride-A-Pet Potion ×3 | **JustMeYito**: Owl (FR), Evil Unicorn (FR) |
-| 22:11 | **chapa4ka579**: Glyptodon ×4 | **ilobbitsyyay**: Ride-A-Pet Potion |
-| 22:11 | **00dolls**: Frosty Glow Mega Neon Paint | **gggpppgggppp1**: Ride-A-Pet Potion |
-| 22:11 | **ri0txh**: Rainbow Maker, 2022 Birthday Cupcake Shoes, Unicorn Horn | **HolaestimadasPepos**: Cryptid (FR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
