@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 18:01 UTC by the scrape workflow._
+_Updated 2026-12-10 18:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 18:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 83,783 | 2026-12-10T18:00 |
-| elve | 30 | 146,849 | 2026-12-10T18:01 |
+| amvgg | 30 | 84,141 | 2026-12-10T18:11 |
+| elve | 30 | 147,712 | 2026-12-10T18:10 |
 
-## AMVGG completed trades: 141,395 total
+## AMVGG completed trades: 141,403 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 3,080 |
+| 2026-12-10 | 3,088 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,6 +39,14 @@ _Updated 2026-12-10 18:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 18:11 | **xd_xdols**: Fly-A-Pet Potion ×5 | **kocbz_64**: Ride-A-Pet Potion ×9 |
+| 18:11 | **luvyerh**: Flamingo (FR), Ride-A-Pet Potion | **Dianatorgoo**: Pig (FR) ×2 |
+| 18:11 | **Krismasterdang**: Parrot (NFR), Arctic Reindeer, Shark Puppy (NFR), Goose (R), Cupid Dragon (FR), Spring Bunny Hood, Spring Bunny Nose | **LvxlyCloudz**: Frost Dragon (NFR) |
+| 18:11 | **baby_brooke2007ban**: Chihuahua ×4, Pain au Chat ×2 | **Kenny_Leon777**: Ride-A-Pet Potion |
+| 18:11 | **Itzzz_V1v1**: Stray Cat Dragon (M) | **Makumilk4**: Ride-A-Pet Potion ×2 |
+| 18:11 | **XxSsia_Joy**: Crocodile (NFR), Rose Dragon (NFR) | **Bibisiwan**: Chocolate Chip Bat Dragon (FR) |
+| 18:11 | **vampire2169**: Evil Unicorn (FR), Toaster Hat | **Dima_98909**: Candyfloss Chick (NFR), Flamingo (FR), Kangaroo (FR), Ride-A-Pet Potion |
+| 18:11 | **Pichulover13467**: Strawberry Shortcake Bat Dragon (R), Chocolate Chip Bat Dragon (FR) | **Sl1m_shAdsy**: Cryptid (FR) |
 | 18:00 | **feliandfio**: Ezo Flying Squirrel ×18 | **Youare_soooperf3ct**: Pet Handler Pro Certificate |
 | 18:00 | **Yashizure**: Cupid Dragon | **thre_1339**: Tortuga de la Isla (FR) |
 | 18:00 | **lol_662720**: Ride-A-Pet Potion | **iluch6q**: Rat (N) ×2, Chihuahua, Ice Cube |
@@ -46,14 +54,6 @@ _Updated 2026-12-10 18:01 UTC by the scrape workflow._
 | 18:00 | **MimyStella**: Millionaire Mansion, Pandaguin Glooptodog (N), Camel (N), Pilot Gull (N) | **Varogh6421**: Space Fleet House |
 | 18:00 | **shabsiscute**: Cabbit (FR) | **j_dy0810**: Ride-A-Pet Potion ×6, Pelican, Christmas Pudding Pup |
 | 18:00 | **Byloshka_a1**: Elephant (R) | **raeshiia**: Super Saru (MFR) |
-| 18:00 | **WGHIEJ80**: Strawberry Shortcake Bat Dragon (FR), Turtle | **ooofgamerpro**: Cow (FR) ×2, Spring Bunny Hood |
-| 18:00 | **svqxoz**: Elephant (R) | **Byloshka_a1**: Toaster Hat, Sheeeeep (FR) |
-| 18:00 | **Elve_ii**: Ride-A-Pet Potion | **kumyky844**: Ezo Flying Squirrel ×18 |
-| 18:00 | **xNEWPERSPECTIVEx**: Ice Cream Hermit Crab (N), Unicorn Horn, Spring Bunny Nose, Tiny Wings, Ice Cream Cone Hat, Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **AL1C3W0RLDD**: Strawberry Shortcake Bat Dragon (FR) |
-| 18:00 | **ZzzTrades7**: African Wild Dog (MFR), Ice Moth Dragon (MFR) | **Shhdhehdneirjndnd**: Cryptid (MFR), Owl (NFR), Aurora Fox (MFR), Glacier Moth (MFR), Balloon Unicorn (FR), Moose Calf (NR) |
-| 18:00 | **rbxnastyw**: Snowball Pet (MR), Pig, Ice Cream Cone Hat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **is_Hector**: Cow (FR) |
-| 18:00 | **saturnestee**: Chocolate Chip Bat Dragon (MFR), Candicorn, Turtle (R) | **darkknight_7681**: Strawberry Tortle (M) ×2 |
-| 18:00 | **Koreanfood_girl**: Fly-A-Pet Potion, Pain au Chat, Sweetheart Rat | **po4ka228xyu**: Pupcake (NR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
