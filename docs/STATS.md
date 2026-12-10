@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 00:11 UTC by the scrape workflow._
+_Updated 2026-12-10 00:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 00:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 48,433 | 2026-12-10T00:11 |
-| elve | 30 | 87,250 | 2026-12-10T00:10 |
+| amvgg | 30 | 48,637 | 2026-12-10T00:15 |
+| elve | 30 | 87,298 | 2026-12-10T00:16 |
 
-## AMVGG completed trades: 138,361 total
+## AMVGG completed trades: 138,368 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 46 |
+| 2026-12-10 | 53 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,6 +39,13 @@ _Updated 2026-12-10 00:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:15 | **baby_brooke2007ban**: Dango Penguins, Alicorn, Dragonfly ×2 | **lufe1231xy**: Dango Penguins |
+| 00:15 | **sqqmvl**: Cow (FR), Mini Pig (FR), Pancake Stack | **Dima_98909**: Strawberry Tortle (NFR), Arctic Fox (R), Albino Monkey (FR) |
+| 00:15 | **pepewiskas_Antirobo**: Jester Dragon (MFR), Phantom Dragon (MFR) | **veildesire**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
+| 00:15 | **coog_bil**: Biodome Home, Retired Egg | **sacredwarp**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 00:15 | **K627TheProtogen**: Undead Jousting Horse (FR) | **AL0HALILYY**: Jekyll Hydra (FR) |
+| 00:15 | **0live2oo9**: Chocolate Dutch Guinea Pig (MFR), Toasty Red Panda (MR), Tan Chow-Chow (MFR), Black Dog (MR), Toaster Hat, Sushi Penguin (M), Pupcake (MR), Lavender Dragon (NR) | **AmandaPandaKawaii123**: Munchkin Cat (MFR) |
+| 00:15 | **kingdarionsecret**: Fairy Bat Dragon (FR), Fairy Bat Dragon (NFR), Dire Wolf (MR) | **cuentasvacas4**: Chocolate Chip Bat Dragon (FR) ×2 |
 | 00:11 | **SeekRinn**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×7 | **gtaumalesgrind**: Dango Penguins ×9 |
 | 00:11 | **didtje2**: Frost Dragon (FR) ×3 | **Shadx_1553**: Evil Unicorn (FR) ×8 |
 | 00:11 | **3amlaufey**: Quokka (MR) | **siotmin**: General Sheepdog (M) |
@@ -47,13 +54,6 @@ _Updated 2026-12-10 00:11 UTC by the scrape workflow._
 | 00:11 | **ISLA88246**: Goose (FR), Turtle (FR), Flamingo (FR), Kangaroo (FR), Lion (R), Crocodile (R) | **AmpGods**: Giant Panda (FR) |
 | 00:11 | **nikolasitobbe**: Frost Dragon (NFR), Frost Dragon (FR), Owl (FR), Parrot (FR), Crow (FR), Giant Panda (FR), Strawberry Shortcake Bat Dragon (FR) | **Potato_potatoes100**: Haetae (MFR) |
 | 00:11 | **piripitiflautica2309**: Turtle (FR) ×2 | **thesef4ngs**: Strawberry Hatchlings ×4 |
-| 00:11 | **gggpppgggppp1**: Pet Handler Pro Certificate, Ride-A-Pet Potion | **piripitiflautica2309**: Dango Penguins ×3 |
-| 00:11 | **cheekysnail329**: Cryptid (FR) ×2, Owlbear (MFR), Matcha Cat (MFR), Tanuki (MR) | **Gsdgiosdfisdf**: Haetae (NFR) |
-| 00:11 | **albbays**: Many Mackerel (MFR), Goat (MFR), Owlbear (MFR), Orchid Butterfly, Peppermint Penguin, Groundhog (NR), Ice Cream Cone Hat | **oursomeday**: Balloon Unicorn (R), Frost Dragon (FR) |
-| 00:11 | **uiiwiizer**: Fly-A-Pet Potion ×10 | **7ha0x**: Kangaroo (FR) |
-| 00:11 | **alecmyer1309**: Alpaca | **Alinamalina519**: Cabbit (FR) |
-| 00:11 | **Lyililylgyj**: Rainbow Maker, Toaster Hat, Spring Bunny Hood ×2, Goth Shoes, Propeller Hat ×2, Spring Bunny Feet, Banana Hat, Invisible Wings, Blue Dog (FR) | **luna2028192**: Cryptid |
-| 00:11 | **zakytakynooob**: Albino Bat (MFR) | **fartbag89900**: Pupcicle (MFR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
