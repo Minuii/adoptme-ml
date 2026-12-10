@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 22:26 UTC by the scrape workflow._
+_Updated 2026-12-10 22:30 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 22:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 93,015 | 2026-12-10T22:25 |
-| elve | 30 | 162,866 | 2026-12-10T22:25 |
+| amvgg | 30 | 93,162 | 2026-12-10T22:30 |
+| elve | 30 | 162,880 | 2026-12-10T22:30 |
 
-## AMVGG completed trades: 142,437 total
+## AMVGG completed trades: 142,439 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 4,122 |
+| 2026-12-10 | 4,124 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,6 +39,8 @@ _Updated 2026-12-10 22:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:30 | **Ayoo_Lara**: Dragonfruit Fox (M) | **mageun0**: Mule (MFR) |
+| 22:30 | **prensesecya**: Ride-A-Pet Potion, Chocolate Chow-Chow | **sailoviv**: Dodo (FR) |
 | 22:25 | **lelesayuru**: Arctic Fox (MR), Queen Bee (MFR), Mule (MFR), Cactus Friend (MFR), Apple Owl (MFR), Great Pyrenees (MFR), Chocolate Chow-Chow (MFR), King Bee (MFR), Happy Duckling (MFR), Diamond Unicorn (MFR), Red Squirrel (MR), Pain au Chat (MFR) | **3SLYOUSSEF**: Frost Dragon (FR) |
 | 22:25 | **iixdani784**: Hooray Pink Mega Neon Paint | **XGhoul_SonX**: Paint Sealer ×10 |
 | 22:25 | **raeshiia**: Cow (FR), Turtle (FR), Candicorn (R), Elephant (R), Crocodile (FR), Pig (FR) ×2, Clover Cow (M), Strawberry Tortle, Spring Bunny Hood, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **disparadact**: Siamese Cat (MFR) |
@@ -52,8 +54,6 @@ _Updated 2026-12-10 22:26 UTC by the scrape workflow._
 | 22:25 | **soul_17340**: Unicorn Horn, Tiny Wings, 2022 Birthday Party Horn, 2022 Birthday Cupcake Shoes, Owlbear (NFR), Chihuahua (MFR), Cow (FR) | **Frango_gasoso**: Cryptid (FR) |
 | 22:25 | **iiDEMON1Cii**: Chocolate Dutch Guinea Pig (NR), Owlbear (NR), Pink Cat, Harp Seal | **GENBENTLY**: Cow (FR) |
 | 22:25 | **starfire_33334**: Owl (FR), Ride-A-Pet Potion | **Isevyra**: Cabbit (NFR), Kangaroo (NFR), Siamese Cat (FR), English Sheepdog (MFR), Candicorn (R), Great Pyrenees (MFR), Tiny Wings |
-| 22:25 | **FiresMiress**: Mermicorn (R), Ride-A-Pet Potion | **abbhjsxjnsijs**: Pig (NFR), Fly-A-Pet Potion ×2 |
-| 22:25 | **Jellybean07122**: Siamese Cat (FR), Haetyphoon (M) | **Lola_ant34**: Fairy Bat Dragon (NFR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
