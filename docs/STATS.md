@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 04:01 UTC by the scrape workflow._
+_Updated 2026-12-10 04:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 04:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 56,237 | 2026-12-10T04:00 |
-| elve | 30 | 99,897 | 2026-12-10T04:01 |
+| amvgg | 30 | 56,574 | 2026-12-10T04:11 |
+| elve | 30 | 100,601 | 2026-12-10T04:10 |
 
-## AMVGG completed trades: 138,946 total
+## AMVGG completed trades: 138,962 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 631 |
+| 2026-12-10 | 647 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 04:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:00 | **Erika124234**: Cabbit (R), Dango Penguins (M) | **l0v3pure**: Christmas Pudding Pup (MFR), Fly-A-Pet Potion |
-| 04:00 | **milkwars**: Giraffe (FR), Parrot (FR), Blazing Lion (R), Alpaca, Cabbit (FR), Fairy Bat Dragon (FR), Mini Pig, Copycat ×3, Moose Calf, Fallow Deer, Strawberry Penguin (R) | **cuentasvacas4**: Bat Dragon (FR) |
-| 04:00 | **pumimeow**: Chocolate Chip Bat Dragon (FR) | **0MP7D1AR7SX00**: Candicorn, Munchkin Cat (FR), Winged Tiger (R) |
-| 04:00 | **WHOISY4NAA**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **Edwinisme4th**: Fallow Deer (FR) |
-| 04:00 | **Bxumble_5**: Cabbit (R), Clownfish (N) | **cachorris_XD**: Sugar Glider (FR), Pet Handler Pro Certificate ×2 |
-| 04:00 | **Shadow_Wilder626**: Cryptid (FR) ×2, Ride-A-Pet Potion ×3 | **hskthrblx**: Owl (FR), Copycat (R) |
-| 04:00 | **8qgdiw9**: Three Blind Mice ×18 | **ThlsAItAccount**: Fly-A-Pet Potion |
-| 04:00 | **PhoenixEpic85**: Three Blind Mice ×12 | **katerina_ishchak**: Ride-A-Pet Potion |
-| 03:55 | **Keona_Zoy**: Fly-A-Pet Potion ×3 | **user9461037**: Unicorn (NFR) |
-| 03:55 | **Spirit_Doggo**: Pet Handler Pro Certificate | **closethedoorbruh**: Tree Kangaroo |
-| 03:55 | **NjOjwIvjTxQ**: Alley Cat (FR) | **Keona_Zoy**: Fly-A-Pet Potion ×2 |
-| 03:55 | **LOLEEPOPER9876**: Admin Abuse Egg ×2, 2D Box ×3, Admin Abuse Box ×2, Count Slothula, Retired Egg ×4 | **fresas7261**: Ride-A-Pet Potion |
-| 03:55 | **amvgg_acc7**: Balloon Unicorn (FR), Peppermint Penguin (NFR), Dalmatian (R), Arctic Reindeer (FR), Harp Seal (MFR), Vanilla Penguin (MFR), Aviator Hat | **ArdaEOYT**: Chocolate Chip Bat Dragon (MFR) |
-| 03:55 | **Thewolfi_kawaii**: Candicorn (FR), Pet Handler Pro Certificate, Latte Kitsune (R), Fly-A-Pet Potion | **dvmbliz**: Strawberry Hatchlings, Tortoiseshell Guinea Pig |
-| 03:55 | **WHOISY4NAA**: Goat (R) | **MissBunny2311**: Fallow Deer |
+| 04:11 | **Valenchdd2**: Giant Anteater (NFR), Halo, Ride-A-Pet Potion ×2 | **kamkamsistersquad1**: Owlbear (MFR) |
+| 04:06 | **Xx_ShadowWolfie7**: Rhino, Beluga Whale (M) | **Winterfame1225**: German Shepherd |
+| 04:06 | **P0LTERGEISST**: Strawberry Tortle, Strawberry Hatchlings (FR), Ride-A-Pet Potion ×4 | **camiilita_7w7**: Dragonfruit Fox (M) |
+| 04:06 | **Crazy2_29**: Chihuahua ×2 | **PhoenixEpic85**: Ezo Flying Squirrel ×4 |
+| 04:06 | **PhoenixEpic85**: Hooray ×18 | **Ali3021167**: Fly-A-Pet Potion ×8 |
+| 04:06 | **j34nKm**: Frost Dragon (FR), Strawberry Hatchlings, Cupid Dragon (NFR) | **Jeheon07**: Tilcayo (MFR) |
+| 04:06 | **CloudyFalconpro4**: Haetyphoon (MFR) ×4, Dango Penguins (MFR) | **Jeheon07**: Frost Dragon (FR) |
+| 04:06 | **huyichan9130**: Paint Sealer ×12, Dolphin Cruiser, Admin Abuse Egg | **putridiecro**: Zodiac Minion Chick (N) |
+| 04:06 | **elfiltx**: Fly-A-Pet Potion ×4, Pet Handler Pro Certificate ×3 | **OJC_Star45**: Ride-A-Pet Potion ×13 |
+| 04:06 | **carriiieee1**: Australian Kelpie (NR) | **afissamuzfirah**: Ride-A-Pet Potion |
+| 04:06 | **lilianorre**: Bat Wings | **iiixcafe**: Ride-A-Pet Potion |
+| 04:06 | **bellfart67dawg**: Mini Pig (NFR), Arctic Fox (NFR), Cow (FR), Albino Monkey (FR) | **blibliblooblop**: Balloon Unicorn (FR) |
+| 04:06 | **Coti_Sweet**: Strawberry Shortcake Bat Dragon (FR), Siamese Cat (FR) | **deathhrosee**: Goose (R), Cow (FR) |
+| 04:06 | **FACTYOU_55**: Chihuahua ×3, Stray Cat Dragon ×6 | **ThlsAItAccount**: Ride-A-Pet Potion |
+| 04:06 | **closethedoorbruh**: Seahorse (N) | **P50**: Crystal Egg ×12 |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
