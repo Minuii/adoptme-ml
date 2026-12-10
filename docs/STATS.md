@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 02:11 UTC by the scrape workflow._
+_Updated 2026-12-10 02:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 02:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 52,666 | 2026-12-10T02:11 |
-| elve | 30 | 94,319 | 2026-12-10T02:10 |
+| amvgg | 30 | 52,852 | 2026-12-10T02:15 |
+| elve | 30 | 94,369 | 2026-12-10T02:16 |
 
-## AMVGG completed trades: 138,702 total
+## AMVGG completed trades: 138,709 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 387 |
+| 2026-12-10 | 394 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,6 +39,13 @@ _Updated 2026-12-10 02:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:15 | **dnei30fast**: Fly-A-Pet Potion ×7 | **036daylan**: Tilcayo |
+| 02:15 | **mamawibi6772**: Chocolate Dutch Guinea Pig (MR), Kangaroo (NFR), Kangaroo (FR), Albino Monkey (FR), Kangaroo (R), Ride-A-Pet Potion ×3 | **livelycouture**: Haetae (FR) |
+| 02:15 | **GhostFusion70965**: Crystal Egg ×18 | **MidnightBlis**: Ride-A-Pet Potion |
+| 02:15 | **c0l1sh**: White Chef Hat, Picnic Basket, Seagull | **marybeaulieu7**: Ride-A-Pet Potion |
+| 02:15 | **JasperCJ161**: Undead Jousting Horse (FR), Arctic Dusk Dragon (NFR) ×2, Turtle (FR), Turtle, Goose, Christmas Pudding Pup, Jester Dragon | **Xx_WRAITHINFERNOSONI**: Frostbite Bear (MFR) |
+| 02:15 | **no_xwifi1**: Ride-A-Pet Potion | **SadiSadie3**: Boohoo (M) |
+| 02:15 | **m4j3st1c_z3r1**: Red Squirrel, Royal Palace Spaniel, Scarlet Butterfly | **buang2oo**: Ride-A-Pet Potion |
 | 02:11 | **Digital_Vampiaa**: Cheetah (NFR) | **TANSKlN**: Strawberry Hatchlings |
 | 02:11 | **cutdog1245**: Strawberry Shortcake Bat Dragon (FR), Kangaroo (R), Harp Seal (MFR), Spring Bunny Hood | **baysan59**: Cryptid (FR) |
 | 02:11 | **alina39482**: Pet Handler Pro Certificate | **clairesidentity**: S'mores Raccoon, Burger Bear |
@@ -47,13 +54,6 @@ _Updated 2026-12-10 02:11 UTC by the scrape workflow._
 | 02:11 | **AutoHasRisen**: Rainbow Maker | **SuperDragon22500**: Angel Wings, Tiny Wings, Pelican, Elf Hat ×3 |
 | 02:11 | **0BV1J3NN1E**: Sushi Penguin (MFR) | **xx_xxbummrr**: Unicorn Horn |
 | 02:11 | **deadlylifty**: Catte, Cattuccino | **Aloevvrae**: Ride-A-Pet Potion |
-| 02:11 | **bwyyann**: Shadow Dragon (NFR), Lion (MFR), Balloon Unicorn (FR) ×2, Cryptid (FR), Cryptid (R), Evil Unicorn (FR), Kangaroo (R) | **tropixallils**: Bat Dragon (NFR) |
-| 02:11 | **Holicomoestas2323**: Strawberry Hatchlings, Groundhog | **MiloLeDrink**: Great Pyrenees (MFR) |
-| 02:11 | **FruitcakeSEALS**: King Bee | **PolikSolik**: Stray Cat Dragon (N) |
-| 02:11 | **hii_itsari3**: Balloon Unicorn (NFR), Giant Panda (FR), Haetae, Elephant (FR), Goose, Candy Cane Snail (MFR) | **North_weastt**: Bat Dragon (FR), Cherry-On-Top |
-| 02:11 | **Sevendarkmoon**: Christmas Spirit (MFR) | **Microvains**: Fly-A-Pet Potion ×3 |
-| 02:11 | **flwuent**: Strawberry Shortcake Bat Dragon (MFR) | **l0velistars**: Cabbit (MFR) |
-| 02:11 | **girloverthere111**: Water Rabbit | **lemur_live**: Christmas Pudding House |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
