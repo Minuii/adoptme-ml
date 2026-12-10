@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 21:46 UTC by the scrape workflow._
+_Updated 2026-12-10 21:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 21:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 91,639 | 2026-12-10T21:45 |
-| elve | 30 | 160,692 | 2026-12-10T21:46 |
+| amvgg | 30 | 91,982 | 2026-12-10T21:55 |
+| elve | 30 | 161,563 | 2026-12-10T21:55 |
 
-## AMVGG completed trades: 142,264 total
+## AMVGG completed trades: 142,316 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 3,949 |
+| 2026-12-10 | 4,001 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 21:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:45 | **Themr_harlen0220**: Chocolate Chip Bat Dragon (FR), Alley Cat (R), Shrew (R) | **grijfe8r**: Strawberry Shortcake Bat Dragon (FR) |
-| 21:45 | **jesus_yt299**: Ride-A-Pet Potion | **Qu33nDQCrimsonO19932**: Guardian Lion (R) |
-| 21:45 | **is_Hector**: Kangaroo (R), Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×6 | **943049209d**: Cow (FR) |
-| 21:45 | **Xxskibidy67**: Unicorn Horn ×2, 2022 Birthday Party Horn, Ride-A-Pet Potion | **irlaugust13**: Siamese Cat (NR) |
-| 21:45 | **Backupdoinky**: Kangaroo (R) | **tipp2x**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×4 |
-| 21:45 | **leftmyhoodie**: Cabbit (NFR) | **Loveflowers871**: Strawberry Hatchlings ×9 |
-| 21:40 | **yeetimaheadout7**: Balloon Unicorn (FR), Harp Seal (MFR), Chocolate Dutch Guinea Pig (MFR), Owl (R), Unicorn Horn ×2, 2022 Birthday Cake, Toaster Hat, Fly-A-Pet Potion ×2 | **Robloxiant3x7a4m9v**: Frost Dragon (NFR), Snowball Pet (MFR), Strawberry Tortle |
-| 21:40 | **jerrycocoloco**: Pink Dog | **jsvngou**: Starfish |
-| 21:40 | **ya_slay5**: Red Dutch Guinea Pig (R), Christmas Pudding Pup, Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **C0xrbin**: Spring Bunny Feet, 2022 Birthday Party Horn |
-| 21:40 | **Lynx12609**: Owl (FR), Haetae (FR), Hot Doggo (R), Turtle (FR) | **memorialbells**: Giraffe (FR) |
-| 21:36 | **cutorkitten**: Carrot Friend Plushie | **SimplySushi4U**: Paint Sealer ×3 |
-| 21:36 | **Lolca20089**: Cow (FR), Castle Hermit Crab (MR), Golden Lettuce | **Zzz_64671**: Chocolate Chip Bat Dragon (FR) |
-| 21:36 | **SoyShiro1234**: 2022 Birthday Party Hat, Ice Cream Cone Hat, Spring Bunny Hood | **insano_6678**: 2022 Birthday Cupcake Shoes, Rain Cloud Hat |
-| 21:36 | **Cluvdi4**: Cow (NFR), Candicorn | **melinaftu**: Fallow Deer (MFR) |
-| 21:36 | **h1sluhvr**: Halloween White Skeleton Dog (M), Red Fox (MR), Axolotl (NR) | **auuia**: Moon Rabbit (MR) |
+| 21:55 | **XxSorvetyxX**: Dango Penguins, Ride-A-Pet Potion | **QetiChitashvil**: Fly-A-Pet Potion |
+| 21:55 | **jayden190614**: Cabbit (MFR), Unicorn Horn, Strawberry Hatchlings (R), Strawberry Hatchlings, Dango Penguins | **hii_addmeinmymain**: Giraffe (FR) |
+| 21:55 | **W1NT3R_991224**: Goose (FR), Gaelic Fae (MFR), Cabbit (FR), Turtle (FR), Fairy Bat Dragon (FR) ×2, Tree Kangaroo, Chocolate Dutch Guinea Pig (R) | **kaibodydump**: Rainbow Maker, Unicorn Horn, Honey Badger (MFR) |
+| 21:55 | **ContentOtter9075**: Kakapo (M), Tegu (M), California Condor (M), Jiggly Jerboa (M), Red Panda Ducky (M) | **MapleLull**: Fly-A-Pet Potion |
+| 21:55 | **amvgg189**: Pig (FR), Pig (R) | **adoringaliana**: Candyfloss Chick (FR) |
+| 21:55 | **amvgg189**: Fly-A-Pet Potion ×13 | **luis_juega5**: Turtle (FR) |
+| 21:55 | **G1rl_0125**: Paint Sealer ×2 | **the6thbaby**: Crystal Egg ×3 |
+| 21:55 | **astra_ww8**: Arctic Reindeer (FR), Fly-A-Pet Potion ×2 | **Mcdonaldsofaustralia**: Strawberry Shortcake Bat Dragon (FR) |
+| 21:55 | **lamateran**: Candicorn (FR), Ride-A-Pet Potion ×8 | **CUT3_LITTLEbacon**: Turtle (FR) |
+| 21:55 | **MrSnou**: Chihuahua (N), Blue Cat (M), Snow Cat (M) | **extervalited**: Fly-A-Pet Potion |
+| 21:55 | **uandmeforever8**: Tilcayo, Ride-A-Pet Potion | **sssouleatr**: Candicorn (R) |
+| 21:55 | **GrusFavMinion76**: Boohoo, Hooray, Gold Tiara | **chhgjgfsd**: Ezo Flying Squirrel (N) |
+| 21:55 | **Scphiaaxbxdcr**: Tiny Wings ×2 | **ai_kko**: Unicorn Horn |
+| 21:55 | **kath_muah**: Cow (MFR) | **XxLittleIceCubexX**: Cryptid (NFR) |
+| 21:55 | **teddycutie7**: Strawberry Penguin (FR), Fly-A-Pet Potion | **7ckyy**: Strawberry Hatchlings |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
