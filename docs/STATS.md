@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 20:01 UTC by the scrape workflow._
+_Updated 2026-12-10 20:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 20:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 87,986 | 2026-12-10T20:00 |
-| elve | 30 | 154,191 | 2026-12-10T20:01 |
+| amvgg | 30 | 88,333 | 2026-12-10T20:11 |
+| elve | 30 | 155,064 | 2026-12-10T20:10 |
 
-## AMVGG completed trades: 141,888 total
+## AMVGG completed trades: 141,924 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 3,573 |
+| 2026-12-10 | 3,609 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 20:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:00 | **Lovely_Jula123**: Copycat (F) | **Khylynnjr**: Great Pyrenees (NR), Pupcicle |
-| 20:00 | **r_vn08**: Pupcicle, Cake Friend, Flaming Zebra, Albino Gorilla | **ddkkxiouwu**: Hare |
-| 20:00 | **tutia142582**: Munchkin Cat (N), Pancake Stack | **Shorty29072013**: Cow |
-| 20:00 | **bablonek11**: Fairy Bat Dragon (R), Grim Dragon (FR), Strawberry Hatchlings | **gondown29096**: Strawberry Shortcake Bat Dragon (FR) |
-| 20:00 | **Alexkiska123**: Fly-A-Pet Potion | **ykonradd**: Ride-A-Pet Potion ×2 |
-| 20:00 | **JohnKlque**: Ice Cream Stroller, Blue Ringed Octopus (R) | **l_i8ra7**: Fly-A-Pet Potion |
-| 20:00 | **Tad4ch1**: Mini Pig (FR) | **SaRa654396**: Munchkin Cat (NFR), Border Collie (R) |
-| 20:00 | **KanskjeMatilde**: Chocolate Chip Bat Dragon (FR), Goose (FR), Cow (R), Ice Cream Cone Hat, Pancake Stack, 2022 Birthday Confetti Drape, 2022 Birthday 5 Badge | **myxxmi**: Strawberry Shortcake Bat Dragon (NFR) |
-| 20:00 | **Loverliere4**: Fairy Bat Dragon (R), Octopus (NR) | **Adoptme_08773**: Kangaroo (FR), Rose Dragon (R), Zombie Buffalo (R) |
-| 20:00 | **Marwaxadoptme**: Harp Seal (NR), Spring Bunny Hood | **uianshu**: Strawberry Hatchlings |
-| 20:00 | **kumyky844**: Crystal Egg ×18 | **PiesekTubson**: Ride-A-Pet Potion |
-| 20:00 | **ffraillove**: Ride-A-Pet Potion ×11 | **7nillvhatessoren**: Munchkin Cat (R) |
-| 20:00 | **eicncn**: Fly-A-Pet Potion | **N3xusianVort3x2002**: Kiwi Kiwi ×6 |
-| 20:00 | **caIlowpup**: Pelican | **ChilicheeseONtopss**: Rain Cloud Hat, Tiny Wings |
-| 20:00 | **xxxxproxxxx5500**: Fly-A-Pet Potion, Ride-A-Pet Potion | **esmeralda2597**: Kitty Bat (NFR) |
+| 20:11 | **t1mskyy**: Cow (FR) | **fawazadamio**: Cabbit (FR) |
+| 20:11 | **Krokkiik**: Hedgehog (FR), Frostbite Bear (FR), Fly-A-Pet Potion ×11 | **Dima_98909**: Evil Unicorn (FR) |
+| 20:11 | **pantalonefan**: Dragonfly (N), King Bee (N), Frozen Penguin (N) | **Mmaxii16**: Ride-A-Pet Potion |
+| 20:11 | **LoriDreamy123**: Cow (NFR), Cow, Cabbit, Siamese Cat ×2, Bush Elephant (R), Crocodile (R), Border Collie, Pig, Winged Tiger (R), Goat (R), Christmas Pudding Pup (R), Sugar Axolotl (R), Christmas Pudding Pup, Frost Fury (FR), Butter Knife | **jArYnAa**: Frost Dragon (FR) |
+| 20:11 | **roblox_lemon02OU**: Arctic Fox (FR) | **mommy_vka123**: Ride-A-Pet Potion ×9 |
+| 20:11 | **MrToy40**: Frost Dragon (FR) ×6 | **qw_bbl**: Balloon Unicorn (MFR) |
+| 20:11 | **ILOvEuMops**: Shadow Aura | **XxH3ll0K1ttyluverxX**: Ride-A-Pet Potion ×2 |
+| 20:11 | **FiresMiress**: Giant Anteater, Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **phiilosology**: Unicorn (MFR) |
+| 20:11 | **Foxy_Bonny28**: Dalmatian (FR) | **Tuti89975**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 20:11 | **rhubararian**: Shadow Dragon (FR), Parrot (NFR), Owl (FR), Cherry-On-Top, Candicorn (FR), Pet Handler Pro Certificate ×2 | **Thegoatedhouse3**: Giraffe (NFR), Giraffe (FR) |
+| 20:11 | **Lda280**: Turtle (FR) | **Mimajjhu**: 2022 Birthday Party Hat, Ride-A-Pet Potion, Basilisk, Brachiosaurus, Island Tarsier, Angler Fish |
+| 20:11 | **camomiilaaa**: Dalmatian (R), Polar Bear | **Pvnk_0x**: Mini Pig (FR), Kiwi Kiwi (MFR), Love Letter |
+| 20:11 | **Elenaasooo**: African Wild Dog (FR), Balloon Unicorn (FR), Cabbit (NFR) | **Oempaloempia1235**: Strawberry Shortcake Bat Dragon (MFR), 2022 Birthday Party Horn |
+| 20:11 | **kassperer**: Vampire Dragon (NFR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **EJ_vbz**: Strawberry Hatchlings ×3 |
+| 20:11 | **Z4Z4LORD**: Pig (FR), Alicorn (R), Ride-A-Pet Potion ×7 | **Vamp_4444444**: Kangaroo (FR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
