@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 14:40 UTC by the scrape workflow._
+_Updated 2026-12-10 14:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 14:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 76,543 | 2026-12-10T14:40 |
-| elve | 30 | 134,375 | 2026-12-10T14:40 |
+| amvgg | 30 | 76,721 | 2026-12-10T14:45 |
+| elve | 30 | 134,447 | 2026-12-10T14:46 |
 
-## AMVGG completed trades: 140,506 total
+## AMVGG completed trades: 140,512 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 2,191 |
+| 2026-12-10 | 2,197 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,6 +39,12 @@ _Updated 2026-12-10 14:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 14:45 | **serafima271120**: Strawberry Shortcake Bat Dragon (FR), Candicorn | **kfyhdr**: Rainbow Maker |
+| 14:45 | **lala7hamster**: Strawberry Shortcake Bat Dragon (FR), Chocolate Dutch Guinea Pig (N) | **broxi079**: Siamese Cat (NFR) |
+| 14:45 | **Ilovedarya35**: Ride-A-Pet Potion ×12, Fly-A-Pet Potion, Tuxedo Cat | **kostia329068**: Crocodile (FR) |
+| 14:45 | **AD0RBSxE11E**: Mule (NR) | **StinkyCupcakeMonster**: Silly Duck (N) |
+| 14:45 | **sunnieFlow**: Lunar Gold Tiger (R), Mochi Meow (N), Spider Crab, Golden Tortoise Beetle, Classic Trade Stand, Chihuahua | **Yurika_Xleb**: Fly-A-Pet Potion |
+| 14:45 | **guilhermin89**: Haetae (FR), Hot Doggo (R) | **AIexPIaysRBX**: Strawberry Shortcake Bat Dragon (FR) ×3 |
 | 14:40 | **ars123_ste1p56**: Red Squirrel (R), Squid | **paldoalways34**: Crystal Egg ×18 |
 | 14:40 | **matteo57th**: Pink Designer Backpack | **5star_laylla**: White Chef Hat |
 | 14:40 | **ataraksuu**: Ride-A-Pet Potion | **tanri143**: Gemstone Egg ×2 |
@@ -48,12 +54,6 @@ _Updated 2026-12-10 14:40 UTC by the scrape workflow._
 | 14:40 | **Cinzsins**: Blazing Lion (MFR), Siamese Cat (MFR), Cow (FR) ×2, Cow | **Simplicity805**: Bat Dragon (NFR) |
 | 14:40 | **COCUTE965**: Purrowl (N), Purrowl ×4, Chihuahua | **ItzViolet_Plays**: Ride-A-Pet Potion |
 | 14:40 | **strqwb3rriies**: Dango Penguins | **fishtaili**: Mr. Whiskerpips, Panda |
-| 14:40 | **Erizien**: Chocolate Chip Bat Dragon (NFR) | **plenik233**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Brown Bear (NFR) |
-| 14:40 | **strqwb3rriies**: Mini Pig (MFR) | **C0xrbin**: Strawberry Shortcake Bat Dragon (MFR) |
-| 14:40 | **bloodymedsss**: Cabbit (FR), Siamese Cat (NFR), Alley Cat (R) | **progalaksi22**: Cabbit (NFR) |
-| 14:40 | **YashaXShiro**: Tanuki (M) | **s_coki**: Ride-A-Pet Potion ×4 |
-| 14:40 | **rainthatxx**: Copycat | **VurAlAbi**: Alicorn (MFR) |
-| 14:40 | **petsgift11**: Haetae (FR), Haetae (R), Strawberry Hatchlings (FR), Munchkin Cat (FR), Frost Fury (FR) ×2, Tortoiseshell Guinea Pig (R) | **Lorraine_thepopgirl**: Strawberry Shortcake Bat Dragon (FR) ×3, Strawberry Shortcake Bat Dragon (NFR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
