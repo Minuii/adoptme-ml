@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 13:11 UTC by the scrape workflow._
+_Updated 2026-12-10 13:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 13:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 73,495 | 2026-12-10T13:11 |
-| elve | 30 | 128,837 | 2026-12-10T13:10 |
+| amvgg | 30 | 73,675 | 2026-12-10T13:15 |
+| elve | 30 | 128,921 | 2026-12-10T13:16 |
 
-## AMVGG completed trades: 140,181 total
+## AMVGG completed trades: 140,183 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 1,866 |
+| 2026-12-10 | 1,868 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,6 +39,8 @@ _Updated 2026-12-10 13:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:15 | **catwsie**: Cabbit (R), Fly-A-Pet Potion ×2 | **TwelpREAL**: Cow (FR) |
+| 13:15 | **hoschakaI**: Bat Dragon (FR) | **kenjie1521**: Frost Dragon (FR) ×3 |
 | 13:11 | **Love_LoveVk**: Ginger Cat ×3, Purrowl | **Yana_girlOw**: Christmas Pudding House |
 | 13:11 | **rfhggtfg1**: Unicorn, Thunderfisher, Caramelgeist, Pandaguin Glooptodog, Seahorse, Toucan | **yaroslavshepon**: Ride-A-Pet Potion |
 | 13:11 | **topchik654**: Fairy Bat Dragon | **star_adelina**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion |
@@ -52,8 +54,6 @@ _Updated 2026-12-10 13:11 UTC by the scrape workflow._
 | 13:11 | **dangerhakuu**: Ride-A-Pet Potion, Purrowl, Royal Egg ×2 | **Klaysi_flayra**: Lynx (FR) |
 | 13:06 | **Tusk_xxd**: Harp Seal (M), Dango Penguins (NR) | **Vxlyrics**: Moon Rabbit (MR), Water Rabbit (M) |
 | 13:06 | **DalePearson8409**: Fairy Bat Dragon (FR), Fairy Bat Dragon (R), Cow (R), Cow (FR), Kangaroo (FR), Peppermint Penguin (FR), Shark Puppy (R), Ride-A-Pet Potion, Pig (FR), Munchkin Cat (R) | **00099hh1**: Owl (FR) |
-| 13:06 | **Militaryi_CorTak**: Cow (FR), Fly-A-Pet Potion ×4, Zombie Wolf, Ride-A-Pet Potion ×2 | **uandmeforever8**: Chocolate Chip Bat Dragon (FR) |
-| 13:06 | **MinnieLadyYT**: Ezo Flying Squirrel ×6 | **draike_tzu8262**: Ezo Flying Squirrel (N) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
