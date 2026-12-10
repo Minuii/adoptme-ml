@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 07:31 UTC by the scrape workflow._
+_Updated 2026-12-10 07:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 07:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 62,936 | 2026-12-10T07:30 |
-| elve | 30 | 110,373 | 2026-12-10T07:30 |
+| amvgg | 30 | 63,215 | 2026-12-10T07:40 |
+| elve | 30 | 111,076 | 2026-12-10T07:40 |
 
-## AMVGG completed trades: 139,354 total
+## AMVGG completed trades: 139,360 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 1,039 |
+| 2026-12-10 | 1,045 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,6 +39,12 @@ _Updated 2026-12-10 07:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:35 | **Ira4ka11**: Cow, Fly-A-Pet Potion ×2, Pet Handler Pro Certificate ×3 | **GamingLuresa**: Mini Pig |
+| 07:35 | **alikatartadefresa**: Snowball Pug ×2 | **koiiiqx**: Chihuahua ×2 |
+| 07:35 | **sorry0_04**: Fly-A-Pet Potion | **XxwalaylingawxX**: Pet Handler Pro Certificate |
+| 07:35 | **kekeasd1**: Kangaroo (NFR), Fly-A-Pet Potion, Goldhorn (R) | **Lulu_istL0ST**: Candicorn (NFR) |
+| 07:35 | **admtradeonly**: Border Collie (R), Fly-A-Pet Potion | **Akaashi_Love**: Rain Cloud Hat |
+| 07:35 | **Cheeky_Chops221**: Wolf (N), Teddy Bear Friend (M) | **admtradeonly**: Fly-A-Pet Potion |
 | 07:25 | **KOTNK5808**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) ×2, Munchkin Cat (R) | **Car1os_xd**: Crow (FR) |
 | 07:25 | **nidakaw123**: Ghostly Cat (NR) | **Lava17_6**: Ride-A-Pet Potion |
 | 07:25 | **FACTYOU_55**: Golden Bone, 2026 Birthday Butterfly (N) | **chhgjgfsd**: Ride-A-Pet Potion |
@@ -48,12 +54,6 @@ _Updated 2026-12-10 07:31 UTC by the scrape workflow._
 | 07:25 | **pantalonefan**: Flaming Zebra (N) | **love151444**: Ride-A-Pet Potion |
 | 07:25 | **THOLING1232**: Mrs. Whiskerpips (M), Unicorn Ducky (M) | **rasediva**: Fly-A-Pet Potion |
 | 07:25 | **Alexa183199**: Alpaca (MFR), Pet Handler Pro Certificate | **InfernapeMaster462**: Giraffe (FR) |
-| 07:25 | **gyov_2008**: Ezo Flying Squirrel ×18 | **CetrinLov**: Ride-A-Pet Potion |
-| 07:25 | **Omar2002548**: Happy Duckling (M) | **Ihatesomber11**: Frostbite Bear |
-| 07:25 | **czarinago132**: Puffer Fish, Albino Bat | **lipton_000140**: Ride-A-Pet Potion |
-| 07:25 | **oXEllianaPlaysXo**: Moon Rabbit (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **youchi_nagi**: English Sheepdog (MFR) |
-| 07:25 | **r41r3i**: Ride-A-Pet Potion | **Adrey0170**: Rainbow Stroller |
-| 07:25 | **yansencesen**: Balloon Unicorn (FR), Caterpillar | **mens5671**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
