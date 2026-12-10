@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 02:55 UTC by the scrape workflow._
+_Updated 2026-12-10 03:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 02:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 54,106 | 2026-12-10T02:55 |
-| elve | 30 | 96,651 | 2026-12-10T02:55 |
+| amvgg | 30 | 54,247 | 2026-12-10T03:00 |
+| elve | 30 | 96,719 | 2026-12-10T03:01 |
 
-## AMVGG completed trades: 138,801 total
+## AMVGG completed trades: 138,807 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 486 |
+| 2026-12-10 | 492 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,6 +39,12 @@ _Updated 2026-12-10 02:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:00 | **elliotjeje1**: Little Lamb (M), Glormy Crab | **Vexvzr**: Ride-A-Pet Potion |
+| 03:00 | **adoptme4lyyfe**: Chihuahua (FR) | **Fox2Fi**: Ride-A-Pet Potion |
+| 03:00 | **Microvains**: Elephant (FR) | **Dilara_67826**: Fly-A-Pet Potion ×9 |
+| 03:00 | **mariazinhop**: Fairy Bat Dragon (FR) | **gag_gaag**: Great Pyrenees (MFR), Winged Tiger (FR) |
+| 03:00 | **nabozari112**: Pig (NFR) | **XxItsYourGirlMiaxX4**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×6 |
+| 03:00 | **marybeaulieu7**: Ride-A-Pet Potion | **SKPNBjaywon**: Tutu, Unfortunate Eyelashes, Love Letter |
 | 02:55 | **VEGETABLE_42**: Dango Penguins | **Diamondprinces32**: Crystal Egg ×18 |
 | 02:55 | **MM234861**: Turtle (FR), Pig (NFR), Flamingo (FR), Kangaroo (FR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×2, Pupcicle, Pain au Chat ×2, Chihuahua | **notiamjhom**: Evil Unicorn (FR) |
 | 02:55 | **jamila19207**: Ride-A-Pet Potion ×5, Spring Bunny Hood, Pancake Stack, Spring Bunny Feet, Bready Necklace, Cotton Candy Hat, Latte Kitsune | **sweetlynnxx**: Werewolf (R) |
@@ -48,12 +54,6 @@ _Updated 2026-12-10 02:55 UTC by the scrape workflow._
 | 02:55 | **raccoonybaloony**: Christmas Pudding Pup (MFR), Alpaca (R), Zombie Wolf (NFR), Harp Seal (NR), Copycat | **VikaK123456A**: Cryptid (FR) |
 | 02:55 | **qSaori**: Mighty Haetyphoon Animated Sticker ×3 | **VikaK123456A**: Dragonfruit Fox |
 | 02:55 | **annpelzer_spamzzzzzz**: Ride-A-Pet Potion | **sveonghyeon**: Ezo Flying Squirrel ×16 |
-| 02:55 | **ROSSEANYELYm**: Strawberry Shortcake Bat Dragon (FR), Strawberry Tortle (N), Silverback Gorilla ×4, Candicorn ×2, Rose Dragon (M) | **yoncha77**: Strawberry Tortle (MFR) |
-| 02:55 | **Mochimoka_swirl**: Border Collie (R) | **justinepaje123**: Ride-A-Pet Potion ×13 |
-| 02:55 | **Vacia_m78**: Fallow Deer (NFR), Many Mackerel, Rose Dragon (R), Polar Bear | **abdoosaad**: Cow (FR) |
-| 02:55 | **luiscae3**: Ghost Bunny (MFR) | **thekingoatttttt**: Lynx (MFR), Spring Bunny Hood |
-| 02:55 | **x30lyxkt**: Strawberry Hatchlings | **RaiRai_luvsu**: Unicorn Backpack, Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate, River Otter (M) |
-| 02:55 | **NathanPlayz83**: Mermicorn (MFR), Chef Gorilla (MFR), Silverback Gorilla (NFR), Honey Badger (NR), Tiny Wings | **kaylamicmi**: Mini Pig (MFR), Hare, Pancake Stack, Spring Bunny Feet ×2, Ride-A-Pet Potion, Propeller Hat |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
