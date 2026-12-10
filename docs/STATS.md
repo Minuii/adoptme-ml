@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 21:41 UTC by the scrape workflow._
+_Updated 2026-12-10 21:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 21:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 91,466 | 2026-12-10T21:40 |
-| elve | 30 | 160,632 | 2026-12-10T21:40 |
+| amvgg | 30 | 91,639 | 2026-12-10T21:45 |
+| elve | 30 | 160,692 | 2026-12-10T21:46 |
 
-## AMVGG completed trades: 142,258 total
+## AMVGG completed trades: 142,264 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 3,943 |
+| 2026-12-10 | 3,949 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,6 +39,12 @@ _Updated 2026-12-10 21:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 21:45 | **Themr_harlen0220**: Chocolate Chip Bat Dragon (FR), Alley Cat (R), Shrew (R) | **grijfe8r**: Strawberry Shortcake Bat Dragon (FR) |
+| 21:45 | **jesus_yt299**: Ride-A-Pet Potion | **Qu33nDQCrimsonO19932**: Guardian Lion (R) |
+| 21:45 | **is_Hector**: Kangaroo (R), Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×6 | **943049209d**: Cow (FR) |
+| 21:45 | **Xxskibidy67**: Unicorn Horn ×2, 2022 Birthday Party Horn, Ride-A-Pet Potion | **irlaugust13**: Siamese Cat (NR) |
+| 21:45 | **Backupdoinky**: Kangaroo (R) | **tipp2x**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×4 |
+| 21:45 | **leftmyhoodie**: Cabbit (NFR) | **Loveflowers871**: Strawberry Hatchlings ×9 |
 | 21:40 | **yeetimaheadout7**: Balloon Unicorn (FR), Harp Seal (MFR), Chocolate Dutch Guinea Pig (MFR), Owl (R), Unicorn Horn ×2, 2022 Birthday Cake, Toaster Hat, Fly-A-Pet Potion ×2 | **Robloxiant3x7a4m9v**: Frost Dragon (NFR), Snowball Pet (MFR), Strawberry Tortle |
 | 21:40 | **jerrycocoloco**: Pink Dog | **jsvngou**: Starfish |
 | 21:40 | **ya_slay5**: Red Dutch Guinea Pig (R), Christmas Pudding Pup, Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **C0xrbin**: Spring Bunny Feet, 2022 Birthday Party Horn |
@@ -48,12 +54,6 @@ _Updated 2026-12-10 21:41 UTC by the scrape workflow._
 | 21:36 | **SoyShiro1234**: 2022 Birthday Party Hat, Ice Cream Cone Hat, Spring Bunny Hood | **insano_6678**: 2022 Birthday Cupcake Shoes, Rain Cloud Hat |
 | 21:36 | **Cluvdi4**: Cow (NFR), Candicorn | **melinaftu**: Fallow Deer (MFR) |
 | 21:36 | **h1sluhvr**: Halloween White Skeleton Dog (M), Red Fox (MR), Axolotl (NR) | **auuia**: Moon Rabbit (MR) |
-| 21:36 | **AliceAvokadi**: Purrowl (N) ×2 | **xRayTheRavenx**: Ride-A-Pet Potion |
-| 21:36 | **Scphiaaxbxdcr**: Cabbit (R), Santa Hat ×2, Elf Hat ×3, Shark Puppy (R), Munchkin Cat, Toasty Red Panda (MR), Cupid Dragon (R), Eggnog Dog (M), Toaster Hat, Fly-A-Pet Potion, Mrs. Whiskerpips (MR), Ride-A-Pet Potion ×3 | **JackpotEntity**: Mini Pig (NFR) |
-| 21:36 | **bl4cksst4r**: Turtle (FR), Elephant (NFR), Strawberry Hatchlings | **atatiRo**: Cow (NFR) |
-| 21:36 | **0bjectl3x**: Owlbear (MFR), Rain Cloud Hat, Ice Cream Cone Hat, Bready Necklace, Puffer Fish (N), Copycat, Ride-A-Pet Potion | **Deamh_1**: Peppermint Penguin (NFR) |
-| 21:36 | **iluch6q**: Tanuki (N), Ermine (N), Samoyed (N) | **MapleLull**: Fly-A-Pet Potion |
-| 21:36 | **herobrineth3**: Strawberry Hatchlings | **Sunfloweria4**: Copycat, Jester Dragon |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
