@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 06:56 UTC by the scrape workflow._
+_Updated 2026-12-10 07:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 06:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 61,831 | 2026-12-10T06:55 |
-| elve | 30 | 108,634 | 2026-12-10T06:55 |
+| amvgg | 30 | 62,007 | 2026-12-10T07:00 |
+| elve | 30 | 108,692 | 2026-12-10T07:01 |
 
-## AMVGG completed trades: 139,295 total
+## AMVGG completed trades: 139,299 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 980 |
+| 2026-12-10 | 984 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,6 +39,10 @@ _Updated 2026-12-10 06:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:00 | **9mikoo9**: Ride-A-Pet Potion ×2, Chameleon | **Mikeoten0923**: Flaming Fox (FR) |
+| 07:00 | **stich_life1234**: Cow (NFR), Albino Monkey (NFR), Ride-A-Pet Potion ×5 | **Santywut1**: Strawberry Shortcake Bat Dragon (NFR) |
+| 07:00 | **Yj_504**: Mini Pig (FR) | **Ashdorae**: Shark Puppy (R), Cabbit (R) |
+| 07:00 | **FreyaX0xo7**: Parrot (NFR) | **Mr_Robot1020**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (R), Strawberry Shortcake Bat Dragon (F), Strawberry Shortcake Bat Dragon, Strawberry Shortcake Bat Dragon (NFR) |
 | 06:55 | **Zage_16**: Red Dutch Guinea Pig | **Shrecklover203**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
 | 06:51 | **Ashley089556**: Hamster, Paint Sealer ×4 | **Sillykily0**: Chihuahua ×2 |
 | 06:51 | **Lola242532**: Candicorn (FR), Ride-A-Pet Potion ×3 | **dnei30fast**: Strawberry Hatchlings ×2 |
@@ -50,10 +54,6 @@ _Updated 2026-12-10 06:56 UTC by the scrape workflow._
 | 06:51 | **moesycthe**: Evil Unicorn (FR), Pet Handler Pro Certificate | **ADOPT_MN07**: Undead Jousting Horse (FR), Siamese Cat (FR), Albino Monkey (FR) ×2, Bunny Swirl (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
 | 06:51 | **dashavov2103**: Strawberry Shortcake Bat Dragon (FR) ×2 | **diorrqts**: Siamese Cat (NFR), Unicorn Horn, Matcha Cat (NR), Fly-A-Pet Potion, Tiny Wings, Ride-A-Pet Potion |
 | 06:51 | **frogan55**: Evil Unicorn | **kiril_hphol**: Monkey King (NFR) |
-| 06:51 | **DarkWolf_000000**: Pet Handler Pro Certificate | **osamuonigirimiya**: Fly-A-Pet Potion |
-| 06:51 | **noob1962963**: Strawberry Hatchlings (N) | **FaithSad18**: Chocolate Chip Bat Dragon (FR) |
-| 06:51 | **traumabruises**: Puffin (MFR) | **WANFIREyt**: Mermicorn (R), Shark Puppy (R), Ride-A-Pet Potion ×5 |
-| 06:51 | **foreverbelief**: Arctic Fox (FR) ×3, Arctic Fox (R), Arctic Fox, Ride-A-Pet Potion | **xpys20**: Chocolate Chip Bat Dragon (FR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
