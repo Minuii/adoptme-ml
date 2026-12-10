@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 04:40 UTC by the scrape workflow._
+_Updated 2026-12-10 04:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 04:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 57,536 | 2026-12-10T04:40 |
-| elve | 30 | 102,118 | 2026-12-10T04:40 |
+| amvgg | 30 | 57,688 | 2026-12-10T04:45 |
+| elve | 30 | 102,192 | 2026-12-10T04:46 |
 
-## AMVGG completed trades: 139,019 total
+## AMVGG completed trades: 139,023 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 704 |
+| 2026-12-10 | 708 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,6 +39,10 @@ _Updated 2026-12-10 04:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:45 | **giraffe3815**: Hot Doggo (MFR) | **ljwempire777**: Munchkin Cat (MFR), Ring-Tailed Lemur (MFR), Polar Bear (MFR), Brown Bear (MFR), Meerkat (MFR) |
+| 04:45 | **bRaInRoTriTuAlAcC32**: Goose (FR) ×2 | **ethixws**: Candicorn (NFR), Candicorn (NR), Chanekeh (MFR) |
+| 04:45 | **1Tinker2**: Royal Mistletroll (NR), Vampire Dragon (R), Ride-A-Pet Potion ×2, Water Rabbit ×2 | **kotik_yap1**: Strawberry Shortcake Bat Dragon (FR) |
+| 04:45 | **IidoxxiniI**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Strawberry Hatchlings (FR) | **Hsjshshsh_6**: Cryptid (FR) |
 | 04:35 | **vbiyz20**: Admin Abuse Egg ×3 | **Belle_love888**: Granny Wolf, Princess Mare, Ms. Muffet ×2 |
 | 04:35 | **LoriDreamy123**: Strawberry Shortcake Bat Dragon (FR) ×4 | **cottoncandyhair2019**: Cryptid (FR) ×2 |
 | 04:35 | **Mightymasterlad385**: Dimension Drifter (N), Criosphinx (N), Fleur De Ice (NR), Billy Goat (NFR), Super Saru (N) | **Kitty5645129**: Santa Hat, Ride-A-Pet Potion |
@@ -50,10 +54,6 @@ _Updated 2026-12-10 04:40 UTC by the scrape workflow._
 | 04:30 | **Tino_g0mez**: Fairy Bat Dragon (FR) ×2, Snowball Pug (MFR), Bat Backpack, Pink Butterfly Wings, Chick Hat, Flying Fairy | **rastafarismo10**: Dalmatian (FR) |
 | 04:30 | **FDTJuan**: Ezo Flying Squirrel ×18 | **starswirl_64**: Ride-A-Pet Potion |
 | 04:30 | **safir_va**: Ride-A-Pet Potion, Fly-A-Pet Potion | **vika777120**: Haetyphoon |
-| 04:30 | **Hauoli11**: Glacier Kitsune (MFR), Arctic Fox (MFR), Strawberry Shortcake Bat Dragon (NFR), Strawberry Hatchlings (FR), Strawberry Hatchlings ×3 | **lovinqmandi**: Frost Dragon (FR) |
-| 04:30 | **c_ischeese**: Jester Dragon (MFR), Bunny Swirl | **Raymon_exe**: Angel Wings, Halo, Santa Hat |
-| 04:30 | **Lau_oh**: Mini Pig (FR), Halloween White Ghost Dragon (FR), Bunny Swirl (N) | **usuaria_1008291928**: Strawberry Hatchlings (NFR) |
-| 04:30 | **nucIearseasonss**: Tortoiseshell Guinea Pig (MFR), Candicorn | **NathanPlayz83**: Goat (MFR), Rainbow Maker, Ride-A-Pet Potion, Spring Bunny Feet |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
