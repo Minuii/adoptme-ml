@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 00:01 UTC by the scrape workflow._
+_Updated 2026-12-10 00:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 00:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 48,058 | 2026-12-10T00:00 |
-| elve | 30 | 86,489 | 2026-12-10T00:01 |
+| amvgg | 30 | 48,433 | 2026-12-10T00:11 |
+| elve | 30 | 87,250 | 2026-12-10T00:10 |
 
-## AMVGG completed trades: 138,345 total
+## AMVGG completed trades: 138,361 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 30 |
+| 2026-12-10 | 46 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 00:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:00 | **theonepiece4659**: Siamese Cat (FR), Strawberry Hatchlings, Owlbear (FR), Leopard Shark (NR), Copycat ×2, Chocolate Dutch Guinea Pig ×2 | **C0xrbin**: Strawberry Shortcake Bat Dragon (FR) |
-| 00:00 | **bakedpotatochiips**: Amethyst Skies Mega Neon Paint | **lapotaxie_ECM**: Tropical Surge Mega Neon Paint |
-| 00:00 | **bvnniidollz**: Dango Penguins (MR), Sugar Glider (FR) | **itsvaleriaotz**: Hare (MR) |
-| 00:00 | **Vacia_m78**: Ride-A-Pet Potion | **RUTHL3SSL3AD3R13**: Onza (M) |
-| 00:00 | **cutemoonya**: Cow (NFR), Turtle (FR), Kangaroo (FR), Fly-A-Pet Potion | **tbx_scarlet**: Chocolate Chip Bat Dragon (NFR) |
-| 00:00 | **waveyJackiex**: Cerberus (NFR), Vampire Dragon (FR), Haetyphoon, Meerkat (NFR), Ballet Swan (R), Arctic Fox (R), Kangaroo (R), Polar Bear (NFR), Kitty Bat (MFR), Winged Tiger (FR) | **didtje2**: Evil Unicorn (FR) |
-| 00:00 | **ciqsaftersx**: Cabbit (FR), Alley Cat (NR) | **Traitor2510**: Mini Pig (FR) |
-| 00:00 | **CuteLinaUwU**: Strawberry Tortle (R) | **love444lanii_0**: Strawberry Hatchlings (FR) |
-| 00:00 | **7ha0x**: Teddy Bear Friend ×4 | **Twizzzflaw**: Pain au Chat |
-| 00:00 | **Ianis0926**: Frost Dragon (FR), Pet Handler Pro Certificate | **kaducando1**: Cryptid (NFR), Rain Cloud Hat, Unicorn Horn |
-| 00:00 | **getsdar**: Ride-A-Pet Potion ×4 | **Jebrxgig**: Arctic Dusk Dragon (FR) |
-| 00:00 | **aluveqq**: Strawberry Hatchlings | **eskibiditoilet620**: Winged Tiger |
-| 00:00 | **elproXD_7v7**: Ride-A-Pet Potion ×5, Pain au Chat | **qwelxzz**: Copycat |
-| 00:00 | **benju_16**: Cake Friend (R), S'mores Raccoon, Ride-A-Pet Potion | **evescupid**: Hare |
-| 00:00 | **krxadm3**: Crystal Egg ×18 | **RGAKL10**: Ride-A-Pet Potion |
+| 00:11 | **SeekRinn**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×7 | **gtaumalesgrind**: Dango Penguins ×9 |
+| 00:11 | **didtje2**: Frost Dragon (FR) ×3 | **Shadx_1553**: Evil Unicorn (FR) ×8 |
+| 00:11 | **3amlaufey**: Quokka (MR) | **siotmin**: General Sheepdog (M) |
+| 00:11 | **ElDilancop**: Peppermint Penguin (FR) | **Beatriz_beet**: Cabbit (FR) |
+| 00:11 | **blackaquamarine**: Pet Handler Pro Certificate | **XDCookie234**: Ride-A-Pet Potion ×2 |
+| 00:11 | **ISLA88246**: Goose (FR), Turtle (FR), Flamingo (FR), Kangaroo (FR), Lion (R), Crocodile (R) | **AmpGods**: Giant Panda (FR) |
+| 00:11 | **nikolasitobbe**: Frost Dragon (NFR), Frost Dragon (FR), Owl (FR), Parrot (FR), Crow (FR), Giant Panda (FR), Strawberry Shortcake Bat Dragon (FR) | **Potato_potatoes100**: Haetae (MFR) |
+| 00:11 | **piripitiflautica2309**: Turtle (FR) ×2 | **thesef4ngs**: Strawberry Hatchlings ×4 |
+| 00:11 | **gggpppgggppp1**: Pet Handler Pro Certificate, Ride-A-Pet Potion | **piripitiflautica2309**: Dango Penguins ×3 |
+| 00:11 | **cheekysnail329**: Cryptid (FR) ×2, Owlbear (MFR), Matcha Cat (MFR), Tanuki (MR) | **Gsdgiosdfisdf**: Haetae (NFR) |
+| 00:11 | **albbays**: Many Mackerel (MFR), Goat (MFR), Owlbear (MFR), Orchid Butterfly, Peppermint Penguin, Groundhog (NR), Ice Cream Cone Hat | **oursomeday**: Balloon Unicorn (R), Frost Dragon (FR) |
+| 00:11 | **uiiwiizer**: Fly-A-Pet Potion ×10 | **7ha0x**: Kangaroo (FR) |
+| 00:11 | **alecmyer1309**: Alpaca | **Alinamalina519**: Cabbit (FR) |
+| 00:11 | **Lyililylgyj**: Rainbow Maker, Toaster Hat, Spring Bunny Hood ×2, Goth Shoes, Propeller Hat ×2, Spring Bunny Feet, Banana Hat, Invisible Wings, Blue Dog (FR) | **luna2028192**: Cryptid |
+| 00:11 | **zakytakynooob**: Albino Bat (MFR) | **fartbag89900**: Pupcicle (MFR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
