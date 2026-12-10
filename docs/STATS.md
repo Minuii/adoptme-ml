@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 08:26 UTC by the scrape workflow._
+_Updated 2026-12-10 08:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 08:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 64,595 | 2026-12-10T08:25 |
-| elve | 30 | 113,345 | 2026-12-10T08:25 |
+| amvgg | 30 | 64,744 | 2026-12-10T08:30 |
+| elve | 30 | 113,377 | 2026-12-10T08:30 |
 
-## AMVGG completed trades: 139,491 total
+## AMVGG completed trades: 139,501 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 1,176 |
+| 2026-12-10 | 1,186 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 08:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:30 | **WHOISY4NAA**: Fly-A-Pet Potion ×3 | **malachaieva**: Fallow Deer |
+| 08:30 | **Cosveihl825**: Chihuahua ×18 | **pastelcerealz**: Dragonfruit Fox |
+| 08:30 | **killer100y78**: 2022 Birthday Party Hat | **Catnio0**: Jester Dragon (NFR), Ride-A-Pet Potion ×2 |
+| 08:30 | **Ddwkfmr**: Cow (FR) ×2, Turtle (FR) ×2, Kangaroo (FR) ×4, Crocodile (FR) | **Xx_WRAITHINFERNOSONI**: Evil Unicorn (FR), Fairy Bat Dragon (NFR), Fairy Bat Dragon (FR) ×2, Midnight Dragon |
+| 08:30 | **Sproutzerz**: Mini Pig (MFR), Velocirooster (MFR), Chocolate Chip Bat Dragon (FR), Zombie Wolf (MFR), Werewolf (FR) | **pairofdogs2018**: African Wild Dog (NFR) |
+| 08:30 | **5689kgf02**: Chimera | **Bow_trader**: Racetrack House, Santa's Helper Stroller, Froggy Stroller ×4 |
+| 08:30 | **finik4901**: Mini Pig (FR), Fly-A-Pet Potion | **NOBIIIEEE11**: Chocolate Chip Bat Dragon (FR) |
+| 08:30 | **AccountMadeIn20242**: Balloon Unicorn (NFR), Halo, Rain Cloud Hat | **kayzilea**: Giant Panda (NFR) |
+| 08:30 | **Ashley089556**: Chihuahua ×8 | **CUP1DSFRI3ND**: Ride-A-Pet Potion ×2 |
+| 08:30 | **Ashdorae**: Crystal Egg ×18 | **CutiePieLuna780**: Ride-A-Pet Potion |
 | 08:25 | **bloodymedsss**: Chocolate Chip Bat Dragon (FR) ×6 | **NOBIIIEEE11**: Frost Dragon (FR) |
 | 08:25 | **unlimited_food**: Strawberry Shortcake Bat Dragon (R), Ride-A-Pet Potion | **Diablita_kunxd20**: Strawberry Shortcake Bat Dragon (FR) |
 | 08:25 | **dvmbliz**: 2022 Birthday Party Horn, Spring Bunny Hood ×2 | **Ru36755**: Unicorn Horn |
 | 08:25 | **Ru36755**: Pancake Stack, Pink Cat Ear Headphones, Banana Hat, Pink Heart Glasses, Puffin, Husky, Lamb, Fly-A-Pet Potion, Count Slothula, Icy Porcupine (N), Strawberry Hat, Burger Boots | **princess_pizzanice**: Kangaroo (FR) |
 | 08:25 | **CrosS3dz**: Turtle (NFR) ×2, Peppermint Penguin (FR), Rainbow Maker ×2 | **creomant2**: Frost Dragon (FR) |
-| 08:25 | **chawivy**: Retired Egg ×2 | **flay1125**: Ancient Dragon |
-| 08:25 | **Lizzosugai**: Arctic Dusk Dragon, Bunch Of Balloons | **roseho3lic**: Alley Cat, Blue Cat Ear Headphones |
-| 08:25 | **LoriDreamy123**: Ride-A-Pet Potion ×9, Butter Knife | **Super_beliy**: Arctic Fox (FR) |
-| 08:25 | **FallenT7HazeQ53**: Chocolate Dutch Guinea Pig, Badger (MR), King Bee | **Princess_AllisonJ**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 08:25 | **ninjalegend894**: Cryptid (FR), Balloon Unicorn (FR), Copycat | **HunterZairu**: Frost Dragon (FR) |
-| 08:25 | **cotte_czs**: Ezo Flying Squirrel, Ride-A-Pet Potion, Yellow Designer Backpack | **florence_23111**: Chihuahua (N) |
-| 08:25 | **Cosveihl825**: Chihuahua ×18 | **lol_662720**: Dragonfruit Fox |
-| 08:25 | **Anastasia_Shado**: Kangaroo (FR), Ride-A-Pet Potion ×3, Fly-A-Pet Potion, Rainbow Stroller, Neon Red Scooter | **S_adakooo**: Fairy Bat Dragon (FR) |
-| 08:25 | **Riverness6_7**: Arctic Reindeer (FR), Chocolate Chip Bat Dragon (FR), Diamond Unicorn (MFR), Halloween White Ghost Dragon (NFR), Frostbite Bear (FR), Octopus (NFR) | **QnJuegaEstoEn2025**: Strawberry Shortcake Bat Dragon (NFR) |
-| 08:25 | **halal4ik_pro**: Retired Egg ×7 | **Iti848**: Cattuccino |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
