@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 07:40 UTC by the scrape workflow._
+_Updated 2026-12-10 07:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 07:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 63,215 | 2026-12-10T07:40 |
-| elve | 30 | 111,076 | 2026-12-10T07:40 |
+| amvgg | 30 | 63,389 | 2026-12-10T07:45 |
+| elve | 30 | 111,136 | 2026-12-10T07:46 |
 
-## AMVGG completed trades: 139,360 total
+## AMVGG completed trades: 139,385 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 1,045 |
+| 2026-12-10 | 1,070 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 07:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:35 | **Ira4ka11**: Cow, Fly-A-Pet Potion ×2, Pet Handler Pro Certificate ×3 | **GamingLuresa**: Mini Pig |
-| 07:35 | **alikatartadefresa**: Snowball Pug ×2 | **koiiiqx**: Chihuahua ×2 |
-| 07:35 | **sorry0_04**: Fly-A-Pet Potion | **XxwalaylingawxX**: Pet Handler Pro Certificate |
-| 07:35 | **kekeasd1**: Kangaroo (NFR), Fly-A-Pet Potion, Goldhorn (R) | **Lulu_istL0ST**: Candicorn (NFR) |
-| 07:35 | **admtradeonly**: Border Collie (R), Fly-A-Pet Potion | **Akaashi_Love**: Rain Cloud Hat |
-| 07:35 | **Cheeky_Chops221**: Wolf (N), Teddy Bear Friend (M) | **admtradeonly**: Fly-A-Pet Potion |
-| 07:25 | **KOTNK5808**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) ×2, Munchkin Cat (R) | **Car1os_xd**: Crow (FR) |
-| 07:25 | **nidakaw123**: Ghostly Cat (NR) | **Lava17_6**: Ride-A-Pet Potion |
-| 07:25 | **FACTYOU_55**: Golden Bone, 2026 Birthday Butterfly (N) | **chhgjgfsd**: Ride-A-Pet Potion |
-| 07:25 | **Literally_5555**: Candicorn (FR), Fly-A-Pet Potion ×8 | **deportmango**: Alpaca |
-| 07:25 | **Birdee0264**: Birthday Butterfly 2023 (N) | **GUODTIK**: Admin Abuse Egg ×10 |
-| 07:25 | **Birdee0264**: Blue Betta Fish | **paldoalways34**: Crystal Egg ×10 |
-| 07:25 | **pantalonefan**: Flaming Zebra (N) | **love151444**: Ride-A-Pet Potion |
-| 07:25 | **THOLING1232**: Mrs. Whiskerpips (M), Unicorn Ducky (M) | **rasediva**: Fly-A-Pet Potion |
-| 07:25 | **Alexa183199**: Alpaca (MFR), Pet Handler Pro Certificate | **InfernapeMaster462**: Giraffe (FR) |
+| 07:45 | **rasediva**: Pet Handler Pro Certificate | **Yurika_Xleb**: Cherub Chipmunk (M), Golden Griffin, Gumball Caterpillar (N) |
+| 07:45 | **doyourmathworks**: Ride-A-Pet Potion | **chhgjgfsd**: S'mores Raccoon |
+| 07:45 | **angelbvnnis**: Snow Monkey (MR), Peppermint Penguin (F), Munchkin Cat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **pesnyaups9**: Munchkin Cat (MFR) |
+| 07:45 | **cutestpuppi123**: Cryptid (NFR), Strawberry Shortcake Bat Dragon (NFR), Candicorn (R) | **koeinaway1**: Strawberry Shortcake Bat Dragon (MFR) |
+| 07:45 | **Joannescholar122**: Stygian Owl (M), Red Panda Ducky (M) | **cinamonroll_girls0**: Ride-A-Pet Potion |
+| 07:45 | **poortorichday32**: Spring Bunny Feet, Spring Bunny Nose, Zombie Wolf (NR), Puptune (M) | **o8ayn**: Pupcicle (MFR) |
+| 07:45 | **axyelax**: Strawberry Hatchlings | **Headless_143**: Tiny Wings |
+| 07:45 | **xezviii**: Giraffe Backpack | **florence_23111**: 2022 Birthday Cake, Unicorn Horn, Tiny Wings |
+| 07:45 | **clarkkent_s0**: Cow (FR), Fly-A-Pet Potion | **THOLING1232**: Fairy Bat Dragon (FR), Vampire Dragon (FR), Christmas Pudding Pup |
+| 07:45 | **f8cyber**: Pineapple Owl, Happy Duckling | **polinchhikk**: Ride-A-Pet Potion ×3 |
+| 07:45 | **c4tissi**: Ride-A-Pet Potion | **LeiruuSo**: Tealwood Monster ×10 |
+| 07:45 | **XxkylaxX_Cutee**: Puptune (N) | **11kiradog**: Fly-A-Pet Potion |
+| 07:45 | **cutesyxkai**: Cow (FR) ×2, Tiny Wings | **kroko182**: Giraffe Backpack, Siamese Cat (FR) |
+| 07:45 | **Wolfie_GAcha00**: Cuddly Candle (NFR) | **Xxxcottoncandyxx223**: Polar Bear |
+| 07:45 | **pantalonefan**: Snow Cat (M), Aye Aye (M), Kiwi Kiwi | **cat_cheek158**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
