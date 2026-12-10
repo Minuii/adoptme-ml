@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 09:46 UTC by the scrape workflow._
+_Updated 2026-12-10 09:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 09:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 67,033 | 2026-12-10T09:45 |
-| elve | 30 | 117,200 | 2026-12-10T09:46 |
+| amvgg | 30 | 67,322 | 2026-12-10T09:55 |
+| elve | 30 | 117,919 | 2026-12-10T09:55 |
 
-## AMVGG completed trades: 139,634 total
+## AMVGG completed trades: 139,665 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 1,319 |
+| 2026-12-10 | 1,350 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 09:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:40 | **Muffetthefox**: Sugar Glider (NFR), Cow (FR), Ride-A-Pet Potion | **SPYALDRIN**: Strawberry Shortcake Bat Dragon (NFR) |
-| 09:40 | **Hell0_kitty7v7xd**: Owlbear (R) | **resqw1**: Jester Dragon (FR) |
-| 09:40 | **iiWaterqxStarqz**: Golden Unicorn, Ankylosaurus, Dilophosaurus, Deinonychus, Velociraptor, Brachiosaurus, Seahorse, Cherub Chipmunk, Stegosaurus, Triceratops, 2026 Birthday Butterfly, Hopbop, Black Rhino, Black Tiger, Tegu | **6ghost66666**: Ride-A-Pet Potion |
-| 09:40 | **6ghost66666**: Armadillo (MR) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 09:40 | **Sleepy_Sonya112**: Koala (MFR), Pupcicle ×2 | **realisabella46**: Munchkin Cat, Granny Wolf ×8 |
-| 09:40 | **khalisa5B**: Gold Mahi Mahi | **SanzHarua**: Retired Egg ×3 |
-| 09:40 | **adoreccoco**: Strawberry Shortcake Bat Dragon (FR), Polar Bear | **Koshka_Vanya0**: Dalmatian (FR) |
-| 09:40 | **L0SSANGELES**: Strawberry Hatchlings | **0Neizvestnost0**: Chocolate Dutch Guinea Pig (NFR), Ride-A-Pet Potion |
-| 09:40 | **addmysecondaccount**: Strawberry Hatchlings | **Strxberries_Vibez**: Munchkin Cat (R) |
-| 09:40 | **Inganta07**: Santa Hat ×7 | **qlltm**: Chocolate Chip Bat Dragon (FR) |
-| 09:40 | **Slim3_Inf3rno583**: Goose (MFR), Cabbit (MFR), Arctic Fox (MFR), Fairy Bat Dragon (NFR) | **STAR_JAYN**: Bat Dragon (FR) |
-| 09:40 | **Laktozik1**: Cactus Friend (FR), Unicorn (R), White Sand Dollar (R) | **afissamuzfirah**: Fly-A-Pet Potion ×2 |
-| 09:40 | **cow_lover123gaming**: Dragonfruit Fox ×9 | **Aplushii**: Strawberry Hatchlings |
-| 09:40 | **wskdaks**: Fallow Deer | **poly0950**: Ride-A-Pet Potion ×5 |
-| 09:40 | **HRIIIS616**: Pet Handler Pro Certificate | **afissamuzfirah**: Fly-A-Pet Potion |
+| 09:55 | **Lola242532**: Strawberry Shortcake Bat Dragon (R), Cow (FR), Cabbit (FR) | **exlopal**: Strawberry Shortcake Bat Dragon (NFR) |
+| 09:55 | **Inclemnc**: Flamingo (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **tsmovrol**: Honey Badger (NFR) |
+| 09:55 | **h4_cd**: Fly-A-Pet Potion | **LeiruuSo**: Tealwood Monster ×18 |
+| 09:55 | **h4_cd**: Pet Handler Pro Certificate | **LeiruuSo**: Tealwood Monster ×18 |
+| 09:55 | **Diablita_kunxd20**: Strawberry Shortcake Bat Dragon (R) | **nekodolka3**: Kangaroo (FR), Candicorn (FR), Arctic Fox, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 |
+| 09:55 | **gojosleftshoe01**: Munchkin Cat (R), Many Mackerel, Spring Bunny Hood | **squidthem**: Kangaroo (FR) |
+| 09:55 | **Michaelsfat**: Cryptid (FR), Chihuahua ×3 | **AL0HALILYY**: Angel Wings, Halo, 2022 Birthday Party Hat, 2022 Birthday Party Horn |
+| 09:50 | **Shashlichok_pts**: Goose (R), Candicorn (R) | **Tris_someone**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion |
+| 09:50 | **loki_ki0**: Ring-Tailed Lemur (NFR) | **Xxmelek_123xX**: Candyfloss Chick (R) |
+| 09:50 | **KotMonster7**: Caterpillar, Shark Puppy | **COOK_hani**: Siamese Cat (FR) |
+| 09:50 | **Lil1chka1**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **Kayla_frog45**: Peppermint Penguin (FR) |
+| 09:50 | **cocos_nikki**: Cabbit (FR) | **L3yxa1**: Dragonfruit Fox (M), Chihuahua (MR), Alley Cat, Tutu |
+| 09:50 | **Milalsha_money**: Catte (R) | **Paifrennnn**: Ride-A-Pet Potion |
+| 09:50 | **afissamuzfirah**: Fly-A-Pet Potion | **Laktozik1**: Ram (R) |
+| 09:50 | **afissamuzfirah**: Fly-A-Pet Potion ×2 | **Laktozik1**: Lava Wolf (R), Gaelic Fae (R) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
