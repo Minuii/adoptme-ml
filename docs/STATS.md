@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 22:40 UTC by the scrape workflow._
+_Updated 2026-12-10 22:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 22:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 93,510 | 2026-12-10T22:40 |
-| elve | 30 | 163,489 | 2026-12-10T22:40 |
+| amvgg | 30 | 93,652 | 2026-12-10T22:45 |
+| elve | 30 | 163,526 | 2026-12-10T22:46 |
 
-## AMVGG completed trades: 142,470 total
+## AMVGG completed trades: 142,473 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 4,155 |
+| 2026-12-10 | 4,158 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,6 +39,9 @@ _Updated 2026-12-10 22:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:45 | **adoptrade12**: Border Collie (FR) | **pierre5055**: Frost Unicorn (FR) |
+| 22:45 | **SprksTyy**: Teddy Bear Friend (M) | **001_iiFelx00**: Ride-A-Pet Potion |
+| 22:45 | **Vale4ka_381**: Stray Cat Dragon (N) | **haley_dunphyy**: Ride-A-Pet Potion |
 | 22:35 | **roblox_user_2454497268**: English Sheepdog (MR), Leopard Cat (MR) | **Emma2009974**: German Shepherd (MFR) |
 | 22:35 | **vanyakokoen**: Strawberry Hatchlings ×3, Copycat (R) | **ThisIsAltAddMavy2567**: Munchkin Cat (NFR), Harp Seal, Alley Cat |
 | 22:35 | **Anxbetwen**: Unicorn (MFR), Phoenix (MFR), Fly-A-Pet Potion ×3 | **IMAO_Kiy23ALT**: Candicorn (NFR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-10 22:40 UTC by the scrape workflow._
 | 22:35 | **Sugarfly502**: Nessie (MFR), Flamingo (FR) | **Pr3ttyz_Punkx**: Hot Doggo (NFR) |
 | 22:35 | **Adduser_rruinedsoul**: Pupcicle (NFR), Pupcicle (N) ×3, Ride-A-Pet Potion | **alankeke**: Strawberry Hatchlings |
 | 22:35 | **Savagepeachy5**: Candicorn (FR) | **MemeLord20219**: Kangaroo (R), Ride-A-Pet Potion |
-| 22:35 | **styleem0**: Tuxedo Cat (MFR) | **cowlol898**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×2 |
-| 22:35 | **jigandemastro10**: Arctic Fox | **gggpppgggppp1**: Pet Handler Pro Certificate ×4 |
-| 22:35 | **CYPERGIRL7**: Tilcayo | **narishiko**: Strawberry Hatchlings |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
