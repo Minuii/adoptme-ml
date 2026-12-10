@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 19:56 UTC by the scrape workflow._
+_Updated 2026-12-10 20:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 19:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 87,807 | 2026-12-10T19:55 |
-| elve | 30 | 154,117 | 2026-12-10T19:55 |
+| amvgg | 30 | 87,986 | 2026-12-10T20:00 |
+| elve | 30 | 154,191 | 2026-12-10T20:01 |
 
-## AMVGG completed trades: 141,859 total
+## AMVGG completed trades: 141,888 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 3,544 |
+| 2026-12-10 | 3,573 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 19:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:55 | **Ilovedarya35**: Giraffe (FR) | **xj_045x**: Cow (MFR), Balloon Unicorn (FR), Alley Cat, Tiny Wings ×2, Ride-A-Pet Potion |
-| 19:55 | **Emobiccc**: Ride-A-Pet Potion | **estrella_atziri**: Spring Bunny Nose |
-| 19:55 | **Zaraza_Kahtan1**: Ratatoskr (M) | **kolbasca_top**: Ride-A-Pet Potion |
-| 19:55 | **Zaraza_Kahtan1**: Lunar Ox (M) | **caxarok_ponosik52**: Fly-A-Pet Potion |
-| 19:55 | **Felix_itsnotme**: Haetae (FR) | **Elf_Deme**: Cerberus (MFR), Arctic Fox (MFR), Tiny Wings |
-| 19:55 | **FTGFXH43**: Candyfloss Mega Neon Paint | **xxvrainn**: Ride-A-Pet Potion |
-| 19:55 | **peachieskiwi**: Ride-A-Pet Potion | **Dasha122456777**: Candy Cane Snail, Ezo Flying Squirrel ×2 |
-| 19:55 | **Dasha122456777**: Candy Cane Snail, Therapy Dog | **peachieskiwi**: Ride-A-Pet Potion |
-| 19:55 | **chapa4ka579**: Musk Ox ×3 | **aloiv484**: Ride-A-Pet Potion |
-| 19:55 | **gator_Gus**: Tuxedo Cat (R) | **noemihgvgv**: Ride-A-Pet Potion |
-| 19:55 | **juanayala1500**: Cryptid (FR), Dalmatian (FR) ×2, Evil Unicorn (FR), Strawberry Shortcake Bat Dragon (R) ×2, Chocolate Chip Bat Dragon (FR) ×6, Hot Doggo (R), Grim Dragon (R), Peppermint Penguin, Hot Doggo, Elephant | **akzoad**: Bat Dragon (FR) |
-| 19:55 | **kurkuma757**: Elephant (NFR), Mini Pig (R), Goose (R), Mr. Whiskerpips (MFR), Ride-A-Pet Potion, Strawberry Shortcake Bow | **Elrayo7v7**: African Wild Dog (FR) |
-| 19:55 | **riv_ert**: Fly-A-Pet Potion, Magic House Door | **Ilya_200177**: Haetyphoon |
-| 19:55 | **kumyky844**: Ride-A-Pet Potion ×5 | **xDxvil777**: Unicorn (NFR) |
-| 19:55 | **desirevic**: Pet Handler Pro Certificate | **iNayaraTF**: Ride-A-Pet Potion ×2 |
+| 20:00 | **Lovely_Jula123**: Copycat (F) | **Khylynnjr**: Great Pyrenees (NR), Pupcicle |
+| 20:00 | **r_vn08**: Pupcicle, Cake Friend, Flaming Zebra, Albino Gorilla | **ddkkxiouwu**: Hare |
+| 20:00 | **tutia142582**: Munchkin Cat (N), Pancake Stack | **Shorty29072013**: Cow |
+| 20:00 | **bablonek11**: Fairy Bat Dragon (R), Grim Dragon (FR), Strawberry Hatchlings | **gondown29096**: Strawberry Shortcake Bat Dragon (FR) |
+| 20:00 | **Alexkiska123**: Fly-A-Pet Potion | **ykonradd**: Ride-A-Pet Potion ×2 |
+| 20:00 | **JohnKlque**: Ice Cream Stroller, Blue Ringed Octopus (R) | **l_i8ra7**: Fly-A-Pet Potion |
+| 20:00 | **Tad4ch1**: Mini Pig (FR) | **SaRa654396**: Munchkin Cat (NFR), Border Collie (R) |
+| 20:00 | **KanskjeMatilde**: Chocolate Chip Bat Dragon (FR), Goose (FR), Cow (R), Ice Cream Cone Hat, Pancake Stack, 2022 Birthday Confetti Drape, 2022 Birthday 5 Badge | **myxxmi**: Strawberry Shortcake Bat Dragon (NFR) |
+| 20:00 | **Loverliere4**: Fairy Bat Dragon (R), Octopus (NR) | **Adoptme_08773**: Kangaroo (FR), Rose Dragon (R), Zombie Buffalo (R) |
+| 20:00 | **Marwaxadoptme**: Harp Seal (NR), Spring Bunny Hood | **uianshu**: Strawberry Hatchlings |
+| 20:00 | **kumyky844**: Crystal Egg ×18 | **PiesekTubson**: Ride-A-Pet Potion |
+| 20:00 | **ffraillove**: Ride-A-Pet Potion ×11 | **7nillvhatessoren**: Munchkin Cat (R) |
+| 20:00 | **eicncn**: Fly-A-Pet Potion | **N3xusianVort3x2002**: Kiwi Kiwi ×6 |
+| 20:00 | **caIlowpup**: Pelican | **ChilicheeseONtopss**: Rain Cloud Hat, Tiny Wings |
+| 20:00 | **xxxxproxxxx5500**: Fly-A-Pet Potion, Ride-A-Pet Potion | **esmeralda2597**: Kitty Bat (NFR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
