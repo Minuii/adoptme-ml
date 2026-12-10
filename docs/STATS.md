@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 12:26 UTC by the scrape workflow._
+_Updated 2026-12-10 12:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 12:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 72,079 | 2026-12-10T12:25 |
-| elve | 30 | 126,233 | 2026-12-10T12:25 |
+| amvgg | 30 | 72,220 | 2026-12-10T12:30 |
+| elve | 30 | 126,268 | 2026-12-10T12:30 |
 
-## AMVGG completed trades: 140,039 total
+## AMVGG completed trades: 140,062 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 1,724 |
+| 2026-12-10 | 1,747 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 12:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:25 | **lifestyle1312**: Goldhorn, Water Rabbit | **salememitskiano**: Ice Cream Hermit Crab |
-| 12:25 | **elproXD_7v7**: Kiwi Kiwi ×5 | **ceris4001**: Ride-A-Pet Potion ×2 |
-| 12:25 | **pecrylover123**: Ride-A-Pet Potion | **Jhonell_ROBLOX**: Pupcake |
-| 12:25 | **baconboykindly**: Rabbit (NFR), Alicorn ×3 | **wskdaks**: Ride-A-Pet Potion |
-| 12:25 | **Nvllixy**: Blue Cat Ear Headphones | **Bika_1234886**: Paint Sealer ×12 |
-| 12:25 | **wskdaks**: Copycat | **Sofisan7539**: Unicorn (NFR) |
-| 12:25 | **xemerees**: Peppermint Penguin (FR), Fly-A-Pet Potion | **Nastikstanos_2018**: Cow (FR) |
-| 12:25 | **VikaK123456A**: Christmas Pudding Pup (MFR) | **carolsosisok**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion |
-| 12:25 | **qkrbed**: Frostbite Cub (N), Wolf, Classic Trade Stand | **laycakees**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 12:25 | **justinepaje123**: Strawberry Shortcake Bat Dragon (FR), Strawberry Shortcake Bat Dragon | **aaaaaaaaaaaa7245**: Cryptid (FR) |
-| 12:25 | **nabozari112**: Fly-A-Pet Potion ×6 | **nuggets0162**: Ride-A-Pet Potion ×11 |
-| 12:25 | **charlotte59120**: Glormy Dolphin (N) | **wzxsaqz**: Ride-A-Pet Potion |
-| 12:25 | **mochi_noob815**: Munchkin Cat (R), Lion Cub (FR) | **Artem13Iv**: Candicorn (R) |
-| 12:25 | **BLOKBLAST1111**: Teddy Bear Friend (M), Clockwork Mouse (M), Purrowl | **kelsey_1815**: Cow Calf (N), Kitty Biscuit |
-| 12:25 | **Fifiosi0**: Cow (FR), Kangaroo (FR) | **FusionAqua201240**: Siamese Cat, Candyfloss Chick (FR), Border Collie |
+| 12:30 | **aristonamar231**: Copycat, Fly-A-Pet Potion, Peppermint Penguin (R), Icey Aura | **tw1nkle3788**: Candicorn (NFR) |
+| 12:30 | **Cosveihl825**: Chihuahua ×18 | **Zombie201597**: Dragonfruit Fox |
+| 12:30 | **no_anniaomg**: Crow (FR), Chef Gorilla (MFR), Candicorn (R), Tiny Wings | **cutesyxkai**: Strawberry Cupcake Shoes |
+| 12:30 | **defn0t_th3a**: Alpaca (NFR), Ride-A-Pet Potion | **PRODAZA_STARPETS**: Groundhog (MFR), 2022 Birthday Party Hat, Tiny Wings |
+| 12:30 | **zlizyl**: Strawberry Shortcake Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon, Harp Seal (N), Water Rabbit, Amami Rabbit, Unicorn, Great Pyrenees, Glyptodon (N) | **adopme2acute**: Parrot (FR) |
+| 12:30 | **Muffetthefox**: Strawberry Shortcake Bat Dragon (NFR), Arctic Fox (NFR), Cerberus (NFR), Ride-A-Pet Potion, Fly-A-Pet Potion | **BYEnes99**: African Wild Dog (FR) |
+| 12:30 | **Lovey_altacc9**: African Wild Dog (FR), Rain Cloud Hat, Spring Bunny Nose | **BYEnes99**: Balloon Unicorn (FR) |
+| 12:30 | **NrutoFan11**: Bakeneko (M) | **KENMMA_1016**: Ride-A-Pet Potion |
+| 12:30 | **ldkddbbsus123468**: Fly-A-Pet Potion | **AZALEEKA40_TOP123**: Husky |
+| 12:30 | **Koala_ql**: Blue Ringed Octopus (MFR), Pig (R), Shetland Pony Light Brown, Slothula Transformation Animated Sticker | **palimben203**: Matcha Cat (NR) |
+| 12:30 | **XxCutiePandaPlayerxX**: Christmas Pudding Pup (MFR) | **catiecatsi**: Strawberry Shortcake Bat Dragon (FR) |
+| 12:30 | **amon_amvggaacount**: Alien Eyes Hat | **wavehrt**: Burger Boots |
+| 12:30 | **creomant2**: Moonbeam Butterfly (MFR) | **cjay_pogi**: Fairy Bat Dragon (FR) |
+| 12:30 | **cari_heart**: Rainbow Maker | **RBstela**: Majestic Pony (MFR), 2022 Birthday Party Hat |
+| 12:30 | **elproXD_7v7**: Kiwi Kiwi ×5 | **utyryuto**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
