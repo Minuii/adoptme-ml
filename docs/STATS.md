@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 10:55 UTC by the scrape workflow._
+_Updated 2026-12-10 11:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 10:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 69,170 | 2026-12-10T10:55 |
-| elve | 30 | 121,154 | 2026-12-10T10:55 |
+| amvgg | 30 | 69,337 | 2026-12-10T11:00 |
+| elve | 30 | 121,216 | 2026-12-10T11:01 |
 
-## AMVGG completed trades: 139,787 total
+## AMVGG completed trades: 139,805 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 1,472 |
+| 2026-12-10 | 1,490 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 10:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:55 | **2205keh4**: Fairy Bat Dragon (FR) ×2, Ride-A-Pet Potion ×6, Strawberry Hatchlings (FR) | **WHOISY4NAA**: Hedgehog (FR) |
-| 10:55 | **IDFeelAnything**: Halloween White Ghost Dragon (MFR) | **KimikoYuka**: Polar Bear (MFR) |
-| 10:55 | **OMXYOSHI**: Candicorn (MFR), Elephant (R), Pupcake (MFR), Swan (R), Burger Bear (N) ×4, S'mores Raccoon (N), Ride-A-Pet Potion ×2 | **amvgg_fortrades**: Cryptid (NFR) |
-| 10:55 | **addmysecondaccount**: Chipmunk (MR), Groundhog | **Thorniquelis**: Great Pyrenees (MR) |
-| 10:55 | **Night_Fr0st464**: Ezo Flying Squirrel ×18 | **Danilka_0341**: Dango Penguins |
-| 10:50 | **lockefoo**: Strawberry Hatchlings, Cotton Candy Hat | **0Neizvestnost0**: Diamond Hummingbird, Arctic Dusk Dragon (FR), Pancake Stack |
-| 10:50 | **babka_arabka0**: Banana Car, Black Cab, Pain au Chat, Halloween Evil Dachshund | **angelicdreamyv**: Ride-A-Pet Potion |
-| 10:50 | **22kvibexs**: Unicorn (MFR) | **pecrylover123**: Ride-A-Pet Potion ×14 |
-| 10:50 | **Avinashd3**: Strawberry Shortcake Bat Dragon (MFR), Alpaca (MR), Turtle (NFR) | **lofi_samuraii**: Bat Dragon (FR) |
-| 10:50 | **GabrielHeYuxuan769**: Ezo Flying Squirrel ×15 | **HOPMNC_8**: Ride-A-Pet Potion |
-| 10:50 | **GAV_6066**: Ride-A-Pet Potion | **HOPMNC_8**: Golden Chow-Chow |
-| 10:50 | **anngee**: Christmas Pudding Pup (NFR) | **SmileyCFD_515**: Red Dutch Guinea Pig (NFR) |
-| 10:50 | **Sharkpuppytofrost**: Fly-A-Pet Potion ×6 | **ToxicwrIdx**: Ride-A-Pet Potion ×11 |
-| 10:50 | **fefepandapro**: Peppermint Penguin (NFR), Arctic Fox, Fly-A-Pet Potion | **Lim_Mellon**: Candicorn (MFR) |
-| 10:50 | **babka_arabka0**: Ride-A-Pet Potion ×2 | **behwead**: Fly-A-Pet Potion |
+| 11:00 | **alwaysforeveryourz**: Giant Panda (R), Candicorn (NFR), Tiny Wings, 2022 Birthday Party Hat, 2022 Birthday Cake, Spring Bunny Hood | **iigr1z2ly**: Cryptid (NFR) |
+| 11:00 | **merkyrisito**: Ezo Flying Squirrel (N) | **HOPMNC_8**: Ride-A-Pet Potion |
+| 11:00 | **ebatka1**: Pig (NFR), Castle Hermit Crab (MR), Unicorn (NFR), Billy Goat (R) | **FAEEETYP**: Cow (FR) |
+| 11:00 | **Sveps_yas**: Crow (R) | **nic0l3xxe**: Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR) |
+| 11:00 | **model_qwirch**: Turtle (R) | **Xohy_veroniky**: Werewolf (FR), Fly-A-Pet Potion ×4 |
+| 11:00 | **U_sulla**: Cow (FR) | **Midwak_CECRET**: Strawberry Hatchlings ×3, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 11:00 | **ugor1985**: Strawberry Shortcake Bat Dragon (FR), Flamingo (R) | **uehkkgfcg**: Cow (NFR) |
+| 11:00 | **florence_23111**: Kangaroo (FR), Ride-A-Pet Potion | **TheLegendaryCode**: Unicorn Horn |
+| 11:00 | **Xot1ccx**: Bat (MR), Lunar Moon Bear, Puptune | **Sleepy_Sonya112**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 11:00 | **cheekyxbean**: Latte Kitsune (M) | **90sdreamzxx**: Burning Bunny (MFR), Unicorn Horn, 2022 Birthday Cupcake Shoes |
+| 11:00 | **gorevqx**: Haetae (FR) | **margini_mini**: Fairy Bat Dragon (FR), Candicorn (FR), Turtle (NFR), Lion Cub (NFR) |
+| 11:00 | **mochi_noob815**: Strawberry Hatchlings (R) | **mirrikksa**: Munchkin Cat (R) |
+| 11:00 | **itz_roseplayz246**: Cow (FR), Strawberry Hatchlings (R), Fly-A-Pet Potion | **WHOISY4NAA**: Arctic Reindeer (FR) |
+| 11:00 | **wi0qwi**: Burger Boots | **OMXYOSHI**: Ride-A-Pet Potion |
+| 11:00 | **paldoalways34**: Ride-A-Pet Potion ×16 | **0n0oke**: Tilcayo |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
