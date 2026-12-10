@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 02:16 UTC by the scrape workflow._
+_Updated 2026-12-10 02:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 02:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 52,852 | 2026-12-10T02:15 |
-| elve | 30 | 94,369 | 2026-12-10T02:16 |
+| amvgg | 30 | 53,157 | 2026-12-10T02:25 |
+| elve | 30 | 95,125 | 2026-12-10T02:25 |
 
-## AMVGG completed trades: 138,709 total
+## AMVGG completed trades: 138,722 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 394 |
+| 2026-12-10 | 407 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 02:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:25 | **abdoosaad**: Border Collie, Ride-A-Pet Potion | **AutoHasRisen**: Sea Turtle (MFR), Snowball Pug (MR), Coyote (MR) |
+| 02:25 | **Soobin_c4kes**: Copycat (NR) | **BawanaEddie**: Strawberry Hatchlings (FR), Copycat, Snowball Pet (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 02:25 | **camiilita_7w7**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Pet Handler Pro Certificate | **angel_clem1**: Evil Unicorn (FR) |
+| 02:25 | **cyptiaI**: Unfortunate Eyelashes | **Rainbowunicornlee**: Ride-A-Pet Potion |
+| 02:25 | **sweetn6thing**: Bat Dragon (FR) ×2, Evil Unicorn (FR) ×2, Owl (NFR), Rain Cloud Hat | **EmiXMisty**: Giraffe (MFR) |
+| 02:25 | **bigstar19902**: Ezo Flying Squirrel ×18 | **Miner_Beast34**: Ride-A-Pet Potion |
+| 02:25 | **exorcciism**: Peppermint Penguin (MFR), Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Pet Handler Pro Certificate ×2 | **Thisvlrd18**: Alpaca (MFR) |
+| 02:25 | **francii123417**: Alpaca (MFR) | **Thisvlrd18**: Peppermint Penguin (MFR) |
+| 02:21 | **COCUTE965**: Catte, Count Slothula, Cattuccino | **batton0955**: Ride-A-Pet Potion |
+| 02:21 | **remona223**: Angel Wings, Kangaroo (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **electrolytia**: Strawberry Shortcake Bat Dragon (FR) |
+| 02:21 | **cuentasvacas4**: Strawberry Shortcake Bat Dragon (NFR), Fairy Bat Dragon (NFR) | **quVare_PDF**: Evil Unicorn (NFR) |
+| 02:21 | **livelycouture**: Candicorn (NFR), Ride-A-Pet Potion | **TANSKlN**: Hot Doggo (FR) |
+| 02:21 | **TMDung20**: Candicorn ×2, Candicorn (R), Turtle (FR) ×2 | **floppa_elgatu**: Evil Unicorn (FR) |
 | 02:15 | **dnei30fast**: Fly-A-Pet Potion ×7 | **036daylan**: Tilcayo |
 | 02:15 | **mamawibi6772**: Chocolate Dutch Guinea Pig (MR), Kangaroo (NFR), Kangaroo (FR), Albino Monkey (FR), Kangaroo (R), Ride-A-Pet Potion ×3 | **livelycouture**: Haetae (FR) |
-| 02:15 | **GhostFusion70965**: Crystal Egg ×18 | **MidnightBlis**: Ride-A-Pet Potion |
-| 02:15 | **c0l1sh**: White Chef Hat, Picnic Basket, Seagull | **marybeaulieu7**: Ride-A-Pet Potion |
-| 02:15 | **JasperCJ161**: Undead Jousting Horse (FR), Arctic Dusk Dragon (NFR) ×2, Turtle (FR), Turtle, Goose, Christmas Pudding Pup, Jester Dragon | **Xx_WRAITHINFERNOSONI**: Frostbite Bear (MFR) |
-| 02:15 | **no_xwifi1**: Ride-A-Pet Potion | **SadiSadie3**: Boohoo (M) |
-| 02:15 | **m4j3st1c_z3r1**: Red Squirrel, Royal Palace Spaniel, Scarlet Butterfly | **buang2oo**: Ride-A-Pet Potion |
-| 02:11 | **Digital_Vampiaa**: Cheetah (NFR) | **TANSKlN**: Strawberry Hatchlings |
-| 02:11 | **cutdog1245**: Strawberry Shortcake Bat Dragon (FR), Kangaroo (R), Harp Seal (MFR), Spring Bunny Hood | **baysan59**: Cryptid (FR) |
-| 02:11 | **alina39482**: Pet Handler Pro Certificate | **clairesidentity**: S'mores Raccoon, Burger Bear |
-| 02:11 | **sweetn6thing**: Arctic Dusk Dragon (MFR) | **K1teess**: Alley Cat (MR) |
-| 02:11 | **kneesurgeryreminder**: Lion (NFR), Onza (M), Bakeneko (M) | **sweetn6thing**: Wooly Rhino (MFR) |
-| 02:11 | **AutoHasRisen**: Rainbow Maker | **SuperDragon22500**: Angel Wings, Tiny Wings, Pelican, Elf Hat ×3 |
-| 02:11 | **0BV1J3NN1E**: Sushi Penguin (MFR) | **xx_xxbummrr**: Unicorn Horn |
-| 02:11 | **deadlylifty**: Catte, Cattuccino | **Aloevvrae**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
