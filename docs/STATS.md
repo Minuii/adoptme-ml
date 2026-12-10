@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 04:16 UTC by the scrape workflow._
+_Updated 2026-12-10 04:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 04:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 56,747 | 2026-12-10T04:15 |
-| elve | 30 | 100,667 | 2026-12-10T04:16 |
+| amvgg | 30 | 57,066 | 2026-12-10T04:25 |
+| elve | 30 | 101,334 | 2026-12-10T04:25 |
 
-## AMVGG completed trades: 138,970 total
+## AMVGG completed trades: 139,000 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 655 |
+| 2026-12-10 | 685 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 04:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:15 | **isabff_yt**: Goat (MFR), Turtle (MFR), Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×2 | **kaylamicmi**: Cow (MFR) |
-| 04:15 | **00099hh1**: Siamese Cat (FR) | **9ncha**: Arctic Fox (FR) ×2, Ride-A-Pet Potion |
-| 04:15 | **ihaveahusxandx**: Sushi Penguin (MFR), Spring Bunny Feet, Spring Bunny Hood, Matcha Cat, Ride-A-Pet Potion, Shetland Pony Dark Brown (M), Lavender Dragon | **K1MM007**: Halo |
-| 04:15 | **Babyofy5**: Harp Seal (R) | **animatownermile3**: Ride-A-Pet Potion ×2 |
-| 04:15 | **ash_345playz**: Peppermint Penguin (NFR), Shark Puppy (NFR) | **skkur6s**: Siamese Cat (MFR) |
-| 04:15 | **Babyofy5**: Fly-A-Pet Potion ×2, Unicorn | **astra_ww8**: Glacier Kitsune (FR) |
-| 04:15 | **wx8zqxx**: Haetae, Cow (FR) | **bleedquiet**: Crow (FR), Snowball Pet (N) |
-| 04:15 | **iloveadoptm547**: Tuxedo Cat (M) | **AmandaPandaKawaii123**: Toasty Red Panda (MFR), Chihuahua (M) |
-| 04:11 | **Valenchdd2**: Giant Anteater (NFR), Halo, Ride-A-Pet Potion ×2 | **kamkamsistersquad1**: Owlbear (MFR) |
-| 04:06 | **Xx_ShadowWolfie7**: Rhino, Beluga Whale (M) | **Winterfame1225**: German Shepherd |
-| 04:06 | **P0LTERGEISST**: Strawberry Tortle, Strawberry Hatchlings (FR), Ride-A-Pet Potion ×4 | **camiilita_7w7**: Dragonfruit Fox (M) |
-| 04:06 | **Crazy2_29**: Chihuahua ×2 | **PhoenixEpic85**: Ezo Flying Squirrel ×4 |
-| 04:06 | **PhoenixEpic85**: Hooray ×18 | **Ali3021167**: Fly-A-Pet Potion ×8 |
-| 04:06 | **j34nKm**: Frost Dragon (FR), Strawberry Hatchlings, Cupid Dragon (NFR) | **Jeheon07**: Tilcayo (MFR) |
-| 04:06 | **CloudyFalconpro4**: Haetyphoon (MFR) ×4, Dango Penguins (MFR) | **Jeheon07**: Frost Dragon (FR) |
+| 04:25 | **Sarahisthegoat51**: Cryptid (FR), Siamese Cat (NFR) | **lucaMT967**: Parrot (FR) |
+| 04:25 | **0021xv**: Evil Unicorn (FR), Strawberry Shortcake Bat Dragon (FR), Arctic Reindeer (FR) ×2, Polar Bear (NR) | **lucaMT967**: Frost Dragon (FR) |
+| 04:25 | **I_KermitDEATH**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR), Alley Cat (MFR), Chocolate Chip Bat Dragon (FR) | **lucaMT967**: Frost Dragon (FR) |
+| 04:25 | **GH0XT3D_QUACK1TY**: Hedgehog (FR), Turtle (FR), Dragonfruit Fox (R), Strawberry Hatchlings | **mateofelisunu**: Cryptid (R) |
+| 04:25 | **Itz_CoffeeMochi**: Fly-A-Pet Potion, Poodle (N) | **Babyofy5**: Kitty Bat (N) |
+| 04:25 | **Milechka_Pilmeshka**: Halloween Evil Dachshund (NR) | **Babyofy5**: Fly-A-Pet Potion |
+| 04:25 | **vikaaa0aaaa**: Pupcicle, Kiwi Kiwi, Clockwork Mouse (N) | **Cannibal_n3cro**: Ride-A-Pet Potion |
+| 04:25 | **Mizumi_yiku**: Pet Handler Pro Certificate | **ppradiance55**: Ride-A-Pet Potion ×2 |
+| 04:25 | **XiaoFaye1433**: Tortoiseshell Guinea Pig (MFR), Candicorn (MFR), Candicorn, Ride-A-Pet Potion | **nucIearseasonss**: Frostbite Bear (MFR) ×2 |
+| 04:25 | **Thewhitedove_doggy12**: Inmate Capuchin Monkey (N), Toucan (N) | **flowerssxxxarmyy**: Peachick (N) |
+| 04:25 | **ArdaEOYT**: Copycat (MFR) ×8, Shrew (M) | **FORSTAKEN9168242**: Cryptid (MFR) |
+| 04:25 | **violencesoul**: Goose (MFR), Goose, Cabbit (FR) | **NathanPlayz83**: Mini Pig (MFR), Glider, Hare |
+| 04:25 | **Lapiseroch2**: Strawberry Shortcake Bat Dragon (FR) ×2, Brachiosaurus (MR) | **Hikonik**: Chocolate Dutch Guinea Pig (MR), Peacock (MFR), Naga Dragon (MFR), Winged Horse (MFR), Zombie Wolf (MFR) |
+| 04:25 | **jigandemastro10**: Pig (R) | **Ashdorae**: Ride-A-Pet Potion ×9 |
+| 04:25 | **histroniaa**: Turkey (NFR), Haetyphoon | **5A2here**: Strawberry Hatchlings |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
