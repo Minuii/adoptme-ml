@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 23:16 UTC by the scrape workflow._
+_Updated 2026-12-10 23:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 23:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 94,637 | 2026-12-10T23:15 |
-| elve | 30 | 164,530 | 2026-12-10T23:16 |
+| amvgg | 30 | 94,963 | 2026-12-10T23:25 |
+| elve | 30 | 165,111 | 2026-12-10T23:25 |
 
-## AMVGG completed trades: 142,573 total
+## AMVGG completed trades: 142,592 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 4,258 |
+| 2026-12-10 | 4,277 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 23:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:15 | **Cheeky_Chops221**: Kangaroo (FR) ×2, Irish Water Spaniel (R), Fly-A-Pet Potion, Frost Phoenix (MFR), Ride-A-Pet Potion | **TMDung20**: Kangaroo (MFR) |
-| 23:15 | **Diablita_kunxd20**: Kangaroo (FR), Elephant (FR) | **divya_pro2011**: Alpaca (FR) |
-| 23:15 | **micaelakdkdn**: Christmas Pudding Pup (M) | **ciqsaftersx**: Christmas Pudding Pup, 2022 Birthday Cake, Toaster Hat, Munchkin Cat, Toy Poodle (MFR) |
-| 23:15 | **Yupiterd**: Fly-A-Pet Potion, Ride-A-Pet Potion, Snow Owl | **Silvia_Ch0rlette**: Christmas Pudding Pup |
-| 23:15 | **Jhonell_ROBLOX**: Ride-A-Pet Potion ×18 | **Vitek_228666**: Kangaroo (FR) |
-| 23:15 | **dairymilk_111**: Pelican, Ride-A-Pet Potion ×2, Mule | **deathhrosee**: Jekyll Hydra |
-| 23:15 | **innaa_1230**: Kangaroo (FR), Kangaroo (R), Pig (FR), Little Lamb (N), Muskrat (N), Milk Choccybunny (N) | **heeseungspookie**: Arctic Reindeer (FR) |
-| 23:15 | **d6vvi**: Balloon Unicorn ×3, Mini Pig (R), Frostbite Bear, Happy Duckling (MR) | **luvetss**: Balloon Unicorn (N) |
-| 23:15 | **ariadna_grey**: Dragonfruit Fox ×5, Slime, Chocolate Dutch Guinea Pig, Fly-A-Pet Potion ×2, Spring Bunny Nose, Red Dutch Guinea Pig, Ice Cream Hermit Crab (N), Ice Cream Cone Hat ×4 | **CLoVExMiNt**: Strawberry Shortcake Bat Dragon (FR) |
-| 23:15 | **ValikLapochka**: Strawberry Hatchlings (NF) | **pakdeming77**: Goose (R) |
-| 23:15 | **x0ghosty_xx**: Shark Puppy | **dwstartertomainchal**: Zombie Wolf (N) ×2 |
-| 23:15 | **qwerx0we**: Kangaroo (FR), Ice Cream Hermit Crab (NFR), Panda (NFR), Fly-A-Pet Potion | **unsewndollette**: Cow (FR) |
-| 23:15 | **sorrowpage**: Copycat (FR) | **MHE_HUEVO1**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 23:15 | **WHIMSYWANDERS**: Giant Anteater (M) | **arronmamark**: Candy Hare (MFR), Rose Dragon (MFR), Harp Seal (MR) |
-| 23:15 | **RayyD3nn**: Ride-A-Pet Potion ×9 | **isa_cat123e**: River Otter (M) ×8 |
+| 23:25 | **The1AndOnlyClyde**: Undead Jousting Horse (NFR) | **TANSKlN**: Copycat (MFR) |
+| 23:25 | **FRE4KS4TN1GHT**: Blue Cat (M) | **Bow_trader**: Christmas Pudding House |
+| 23:25 | **tearsthatremain**: Caramelgeist (M), Poodle (M) | **luciafia**: Ride-A-Pet Potion |
+| 23:25 | **Realunbothrd**: Crystal Egg ×16 | **afterIoveee**: Ride-A-Pet Potion |
+| 23:25 | **Dulix16**: Shadow Dragon (FR), Turtle (FR), Fly-A-Pet Potion | **EmiXMisty**: Owl (NFR), Evil Unicorn (FR) |
+| 23:25 | **zofia1247**: Strawberry Shortcake Bat Dragon (NFR) ×2, Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Pancake Stack | **Siimplyxlizzie**: Arctic Reindeer (MFR) |
+| 23:25 | **enero29266**: Wooly Rhino (NFR) | **cuteisabella54567**: Caelum Cervi (FR) |
+| 23:20 | **00099hh1**: Cow (R) | **astra_ww8**: Kangaroo (FR), Lion (FR) |
+| 23:20 | **vampixxx00**: Cryptid (FR) | **Austa_675**: Dalmatian (FR), Mini Pig (FR) |
+| 23:20 | **vanillybunni**: Ride-A-Pet Potion ×3 | **nnk_ill**: Easter Bunny (MR) |
+| 23:20 | **Winniethepou101**: Strawberry Shortcake Bat Dragon (FR) ×2 | **fercita1783**: Cryptid (FR) |
+| 23:20 | **Diablita_kunxd20**: Alpaca (FR), Toaster Hat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **TinyBunnyhere**: Strawberry Shortcake Bat Dragon (FR) |
+| 23:20 | **BirdsAreSmarterThanU**: Pig (NFR), Candicorn (R) | **1cb_z**: Goose (FR) |
+| 23:20 | **Swimguwin**: Admin Abuse Egg ×6 | **Popopipila1**: Endangered Egg ×12 |
+| 23:20 | **guchi_puchi95**: Sushi Penguin (R) | **wgdisio**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
