@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 21:01 UTC by the scrape workflow._
+_Updated 2026-12-10 21:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 21:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 90,084 | 2026-12-10T21:00 |
-| elve | 30 | 157,953 | 2026-12-10T21:01 |
+| amvgg | 30 | 90,429 | 2026-12-10T21:11 |
+| elve | 30 | 158,779 | 2026-12-10T21:10 |
 
-## AMVGG completed trades: 142,109 total
+## AMVGG completed trades: 142,155 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 3,794 |
+| 2026-12-10 | 3,840 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 21:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:00 | **FiresMiress**: Gilded Snake (N) | **daviepoor**: Ride-A-Pet Potion ×2 |
-| 21:00 | **chocolbos**: Giraffe (FR), Ice Cream Cone Hat ×2 | **darkknight_7681**: Chocolate Chip Bat Dragon (MFR) |
-| 21:00 | **Polina0_queen9**: Fly-A-Pet Potion, Ride-A-Pet Potion ×16, Peachick (N) | **Funnehfan_208**: Kangaroo (FR) |
-| 21:00 | **aloiv484**: Ride-A-Pet Potion ×3 | **Solomia_en2**: Yeti, Toy Monkey, Frog, Leopard Cat, Puptune, Chick, Toasty Red Panda |
-| 21:00 | **soliwis2**: Crocodile (R) | **aaixqc**: Ride-A-Pet Potion ×13 |
-| 21:00 | **FTGFXH43**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 | **vanillybunni**: Strawberry Hatchlings |
-| 21:00 | **jpcrack2858**: Blue Boohoo Mega Neon Paint, Amami Rabbit | **00dolls**: Mermaid Splash Mega Neon Paint |
-| 21:00 | **aitana_20091**: Cabbit (MFR), Dragonfruit Fox (MFR), Rainbow Maker | **Thisvlrd18**: Alpaca (MFR) |
-| 21:00 | **Ashdorae**: Polar Bear, Ride-A-Pet Potion ×4 | **pysugwysu**: Arctic Fox |
-| 21:00 | **Evelina22super**: Indian Leopard ×2 | **onllylena**: Pupcake |
-| 21:00 | **gothicklover**: Strawberry Shortcake Bat Dragon (FR), Crocodile (FR), Ride-A-Pet Potion | **Sleezy_Try**: Turtle (NFR), Kangaroo (FR) |
-| 21:00 | **gothicklover**: Matcha Cat, Ride-A-Pet Potion | **dilfincek2020**: Fly-A-Pet Potion ×3 |
-| 21:00 | **distraughthoughts**: Ride-A-Pet Potion ×4 | **OffisalUwU**: Ghostly Cat (M) |
-| 21:00 | **XDonaltroniskersonX**: Aurora Fox (FR), Glacier Kitsune (FR), Burger Boots | **Roblokx10298**: Strawberry Hatchlings |
-| 21:00 | **nhuyadoptmex**: Mini Pig (MFR), Cryptid (NFR), Haetae (FR), Rain Cloud Hat, Werewolf (NFR) | **0Jasmine_Melody0**: Cryptid (MFR) |
+| 21:11 | **lamateran**: Dire Wolf ×18 | **pinkysworn**: Ride-A-Pet Potion ×2 |
+| 21:11 | **yeetimaheadout7**: Nurse Shark (M), Shih Tzu (M), Sheepdog Ducky (M), Water Opossum (MR), Dire Wolf (MFR) | **DashaplayROBLOX545**: Spring Bunny Hood |
+| 21:11 | **Qu33nDQCrimsonO19932**: Guardian Lion (FR), Guardian Lion (R) ×8, Guardian Lion ×9 | **Maryha0243**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×7, Gemstone Egg |
+| 21:11 | **TieWearer34**: Ride-A-Pet Potion | **Yume_Skyll**: Icy Porcupine (M) |
+| 21:11 | **mysikysik**: Alley Cat (NR) | **mrxic2**: Strawberry Hatchlings (FR) |
+| 21:11 | **baby_brooke2007ban**: Strawberry Tortle, Hooray ×6, Pain au Chat ×4 | **Gamerqueen1255**: Strawberry Tortle |
+| 21:11 | **kdhnfhfh**: Fly-A-Pet Potion, Diamond Griffin, Diamond Mahi Mahi | **udyxhcjvoh**: Ride-A-Pet Potion ×2 |
+| 21:11 | **TieWearer34**: Ride-A-Pet Potion | **Yume_Skyll**: Frozen Penguin (M) |
+| 21:11 | **cofe2_rbx**: Giraffe (FR), Rain Cloud Hat | **maxwertaq**: Chocolate Chip Bat Dragon (MFR) |
+| 21:11 | **cofe2_rbx**: Giraffe (FR), Rain Cloud Hat | **maxwertaq**: Chocolate Chip Bat Dragon (MFR) |
+| 21:11 | **0n0oke**: Granny Wolf (M), Thunderfisher (M) | **cinamonroll_girls0**: Ride-A-Pet Potion |
+| 21:11 | **q1uies**: Turtle Doves (MR) | **Vikakelera**: Fly-A-Pet Potion |
+| 21:11 | **KBAC_KOLA0**: Ride-A-Pet Potion | **RainBOW_Vam47**: Stray Cat Dragon (N), Mochi Meow (N), Mochi Meow |
+| 21:11 | **crittyyy123**: Copycat (MFR), Copycat ×5, Strawberry Hatchlings (NFR) | **C0xrbin**: Balloon Unicorn (FR) |
+| 21:11 | **22veils**: Ride-A-Pet Potion ×2 | **ThatgirlAyano**: Arctic Hare (MR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
