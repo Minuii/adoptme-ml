@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 15:01 UTC by the scrape workflow._
+_Updated 2026-12-10 15:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 15:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 77,269 | 2026-12-10T15:00 |
-| elve | 30 | 135,382 | 2026-12-10T15:01 |
+| amvgg | 30 | 77,638 | 2026-12-10T15:11 |
+| elve | 30 | 136,347 | 2026-12-10T15:10 |
 
-## AMVGG completed trades: 140,587 total
+## AMVGG completed trades: 140,593 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 2,272 |
+| 2026-12-10 | 2,278 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,6 +39,12 @@ _Updated 2026-12-10 15:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 15:06 | **himTRADER1s**: Turtle (NFR), Copycat | **veracoat**: Turtle (FR) ×2, Ride-A-Pet Potion ×3, Ghost Bunny |
+| 15:06 | **Roblox_coki13**: Ride-A-Pet Potion | **chewy_lyanna**: Zombie Wolf |
+| 15:06 | **mimoiroblox1**: Giraffe (FR) | **missy_Artz**: Frost Dragon (FR), Strawberry Shortcake Bat Dragon (NFR), Ride-A-Pet Potion |
+| 15:06 | **hensij3n**: Amami Rabbit (N), Pet Handler Pro Certificate, Strawberry Clip | **ADOPTMEXXX92**: S'mores Raccoon (N) |
+| 15:06 | **venomshabezbantika**: Chihuahua, Little Lamb, Orange Betta Fish (N), Diamond Mahi Mahi, Shiba Inu, Ezo Flying Squirrel, Gold Mahi Mahi | **Josirene31**: Dango Penguins |
+| 15:06 | **unki_swagerr**: Evil Unicorn (FR), Alpaca, Siamese Cat (FR), Siamese Cat (R), Munchkin Cat, Goat, Sheeeeep, Alley Cat, Royal Corgi, Ram, Panda | **AdamBawaaneh6**: Owl (FR) |
 | 15:00 | **kira67sol**: Cow (FR), Pet Handler Pro Certificate ×2 | **Vitek_228666**: Goose (FR) |
 | 15:00 | **BuenosDias1111**: Bat Dragon (FR), Crow (FR) ×2, Nessie (R), Ride-A-Pet Potion | **YoItsYoBubblySTAR**: Owl (FR), Frost Dragon (FR) ×2, Giraffe (FR) |
 | 15:00 | **Chxrry1YT**: Strawberry Tortle (N) | **bhjrjei**: Chocolate Chip Bat Dragon (FR), Chihuahua (N), Goth Shoes, Pink Heart Glasses, Halloween Black Axe Guitar Accessory, Bat Wings, Burger Boots ×2, Thinking Hat |
@@ -48,12 +54,6 @@ _Updated 2026-12-10 15:01 UTC by the scrape workflow._
 | 15:00 | **tbx_scarlet**: Cow (NFR), Turtle (FR) | **samyul10100**: Goose (NFR) |
 | 15:00 | **ugl4st3phan**: Grim Dragon (FR) | **Nastya198632**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion |
 | 15:00 | **XxTheFuriousPro**: Dragonfruit Fox ×8 | **yeetimaheadout7**: Strawberry Hatchlings |
-| 15:00 | **nastaxyilox**: Mochi Meow (NR), Unicorn Ducky (MFR), Mr. Whiskerpips (MR), Hamster (FR), Candicorn (R), Spring Bunny Nose | **holdsheck008**: Turtle (FR) |
-| 15:00 | **Yamenzoj**: Halloween Evil Dachshund, Partridge, Sloth, St Bernard, Metal Ox | **MapleLull**: Ride-A-Pet Potion |
-| 15:00 | **luvyerh**: Turtle (R) | **qwxrsa**: Crocodile (FR), Arctic Fox (FR) |
-| 15:00 | **qinariaa1**: Orchid Butterfly (FR), Strawberry Hatchlings, Unicorn (FR), Ride-A-Pet Potion ×4, Ibis (N), Dotted Eggy (N), Granny Wolf (N), Gummy Guana (N), Sloth | **quVare_PDF**: Cryptid (FR) |
-| 15:00 | **kreker0900**: Matcha Cat (NFR), Ride-A-Pet Potion ×2 | **Secretaccount12884**: Dragonfruit Fox (M) |
-| 15:00 | **makaka3901**: Fly-A-Pet Potion ×2 | **ALINKAa8969**: Pupcicle (N) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
