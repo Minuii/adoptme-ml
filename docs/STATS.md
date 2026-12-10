@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 17:01 UTC by the scrape workflow._
+_Updated 2026-12-10 17:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 17:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 81,614 | 2026-12-10T17:00 |
-| elve | 30 | 143,182 | 2026-12-10T17:01 |
+| amvgg | 30 | 81,967 | 2026-12-10T17:11 |
+| elve | 30 | 144,033 | 2026-12-10T17:10 |
 
-## AMVGG completed trades: 141,147 total
+## AMVGG completed trades: 141,169 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 2,832 |
+| 2026-12-10 | 2,854 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 17:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:00 | **realmarkayy**: Peppermint Penguin (R) ×2 | **wavehrt**: Angel Wings ×2 |
-| 17:00 | **Yakkuji**: Candicorn (MFR), French Bulldog (M), Happy Duckling (MFR), Zombie Wolf (N), Christmas Pudding Pup (R) | **sleepysmi**: Siamese Cat (MFR) |
-| 17:00 | **saturnestee**: Unicorn Horn, 2022 Birthday Cake | **caroline_XXLife**: Strawberry Hatchlings (NFR) |
-| 17:00 | **Mashaismybest**: Kangaroo (R) | **AYO_CHILL20years**: Candicorn, Fly-A-Pet Potion |
-| 17:00 | **MysticsFoxy**: Dragon (M) | **Yumi_Rose8**: Fly-A-Pet Potion |
-| 17:00 | **I0wgz**: Ride-A-Pet Potion | **Rerifairy**: Dragon, Capricorn (R) |
-| 17:00 | **bleh3971**: Glacier Kitsune (NFR) | **cosy_sosu**: Crocodile (FR) |
-| 17:00 | **aden345683255**: Balloon Unicorn (FR), Cryptid (FR) ×2 | **innriottt**: Giraffe (FR) |
-| 17:00 | **ReturnedAgent**: Bat Dragon (FR), Shadow Dragon (FR) ×2, Owl (NFR), Frost Dragon (FR) | **TwistedK1tty**: Shadow Dragon (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 17:00 | **CloudAMs**: Crystal Egg ×18 | **adoptme19396**: Ride-A-Pet Potion |
-| 17:00 | **olivo5412**: Black Macaque (MFR) | **HJKGVNib**: Strawberry Hatchlings (FR) |
-| 17:00 | **Mama_mama978**: Strawberry Shortcake Bat Dragon (FR) | **QUliaka**: Cow (FR), Crocodile (R), Fly-A-Pet Potion ×2 |
-| 17:00 | **doggytoinfinitepro**: Jester Dragon (M), Phantom Dragon (NR), Tortuga de la Isla (R) | **funnehs_oof**: Fairy Bat Dragon (FR), Glacier Kitsune (MFR) |
-| 17:00 | **no_xwifi1**: Ride-A-Pet Potion ×4 | **eeliasxcx**: Hooray ×15 |
-| 17:00 | **potbee59**: Peppermint Penguin (NFR), Cow (FR), Peppermint Penguin, Turtle (FR) | **matejs75**: Owl (FR) |
+| 17:11 | **ngisepmobil2**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **Lorraine_thepopgirl**: Strawberry Hatchlings (FR) |
+| 17:11 | **Lorraine_thepopgirl**: Fly-A-Pet Potion, Retired Egg ×2 | **Yurika_Xleb**: Pet Handler Pro Certificate |
+| 17:11 | **Digital_Vampiaa**: Scarecrow Cat (MFR) | **Siren_AriaBlaze**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 17:11 | **moonlightita123**: Dark Choccybunny (MR) | **the3reveng**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 17:11 | **Sashime_148**: Puma ×7 | **re_eee0**: Purrowl |
+| 17:11 | **snowdrift18**: Sugar Glider (FR), Polar Bear (FR), Paint Sealer ×2 | **AmelkaByczk**: Cow (FR) |
+| 17:11 | **Zoomek62**: Ghostly Cat (M) | **daran_waren**: Ride-A-Pet Potion ×4 |
+| 17:11 | **Ralvev**: Ride-A-Pet Potion | **zarmeowz**: Bready Necklace |
+| 17:11 | **daran_waren**: Ginger Cat (NR), Shiba Inu (N), Mummy Spider (N) ×2, Zebra (N), Mexican Wolf (N), Pinkypillar (N) | **kdksksk10_10**: Ride-A-Pet Potion |
+| 17:11 | **Diamondprinces32**: Cabbit (FR), Strawberry Hatchlings (NFR) | **Dark_angeliqop**: Rainbow Maker |
+| 17:11 | **qwirl000**: 2022 Birthday Confetti Cannon | **xxlazypiggyxx**: Strawberry Hatchlings |
+| 17:11 | **frogyweee**: Christmas Pudding House ×2 | **nikadance286**: Sandbox Island |
+| 17:11 | **vh4ampia**: Sandwich Hat, Thinking Hat, Banana Hat, Burger Bun Hat, Bready Necklace, Back Taco, Burger Boots, Easter Bunny (M), Black Macaque | **ohfearofsleep**: Strawberry Hatchlings |
+| 17:11 | **RADUGAuwuWoW**: Fly-A-Pet Potion | **Luizii231**: Flash Weasel |
+| 17:11 | **Kitty101004**: Sprout Snail (NFR), Ride-A-Pet Potion | **XWanwanxX**: Unicorn (FR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
