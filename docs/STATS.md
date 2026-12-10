@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 16:56 UTC by the scrape workflow._
+_Updated 2026-12-10 17:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 16:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 81,431 | 2026-12-10T16:55 |
-| elve | 30 | 143,109 | 2026-12-10T16:55 |
+| amvgg | 30 | 81,614 | 2026-12-10T17:00 |
+| elve | 30 | 143,182 | 2026-12-10T17:01 |
 
-## AMVGG completed trades: 141,124 total
+## AMVGG completed trades: 141,147 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 2,809 |
+| 2026-12-10 | 2,832 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 16:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:55 | **Soso4ka004**: Frost Fury (R) ×2, Fly-A-Pet Potion ×7 | **katy_cat1590**: Turtle (R) |
-| 16:55 | **Computerdude127**: Fly-A-Pet Potion ×6 | **Alisenok010**: Shark Puppy (R) |
-| 16:55 | **Diego_2013ult**: Strawberry Shortcake Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (R), Cow (FR), Border Collie (R) | **is_Hector**: Owl (FR) |
-| 16:55 | **Zoomek62**: Indian Leopard (R), Quokka (R) | **Alisa_cool2005**: Ride-A-Pet Potion |
-| 16:55 | **l3eknww**: Cryptid (FR), Angel Wings, Halo | **KimikoYuka**: Christmas Pudding Pup (MR), Siamese Cat (R), French Bulldog (MFR), Alpaca (FR), Shrew (NFR) |
-| 16:55 | **Max051812**: Ballet Swan (NFR), Panda (MFR), Great Pyrenees (MR), Bee (NFR), Cotton Candy Hat, White Chef Hat, Bat (R) | **itz_smurf1k**: Strawberry Shortcake Bat Dragon (FR) |
-| 16:55 | **msxnr**: Unicorn Horn | **rainthatxx**: Strawberry Hatchlings ×2 |
-| 16:55 | **realmarkayy**: Peppermint Penguin (R) | **NanoAdoptme9**: Angel Wings |
-| 16:55 | **Digital_Vampiaa**: Alley Cat (N) | **YKRAIHCKAY_PAHTERA**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
-| 16:55 | **ZeiricX**: Candyfloss Mega Neon Paint, Blue Boohoo Mega Neon Paint, Amethyst Skies Mega Neon Paint, Rose Quartz Glow Mega Neon Paint | **Anutka_722**: Fly-A-Pet Potion ×2 |
-| 16:55 | **Adoptme_08773**: Fly-A-Pet Potion ×2 | **funfettiiixs**: Unicorn Backpack |
-| 16:55 | **clearlythorn**: Kangaroo (FR), Border Collie (R), Shark Puppy (R), Frost Fury (FR), Ride-A-Pet Potion, Dango Penguins, T-Rex (R) | **Luvlinet**: Strawberry Shortcake Bat Dragon (FR) |
-| 16:55 | **sllwexx**: Retired Egg ×4 | **rainbow10209342**: Ermine |
-| 16:55 | **UnicornKitycorns**: Strawberry Shortcake Bat Dragon (FR) | **frost126537**: Dango Penguins (M), Dragonfruit Fox (M) |
-| 16:55 | **Kotenoknay236**: Mini Pig (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Purrowl ×4 | **Lurora17**: Strawberry Shortcake Bat Dragon (FR) |
+| 17:00 | **realmarkayy**: Peppermint Penguin (R) ×2 | **wavehrt**: Angel Wings ×2 |
+| 17:00 | **Yakkuji**: Candicorn (MFR), French Bulldog (M), Happy Duckling (MFR), Zombie Wolf (N), Christmas Pudding Pup (R) | **sleepysmi**: Siamese Cat (MFR) |
+| 17:00 | **saturnestee**: Unicorn Horn, 2022 Birthday Cake | **caroline_XXLife**: Strawberry Hatchlings (NFR) |
+| 17:00 | **Mashaismybest**: Kangaroo (R) | **AYO_CHILL20years**: Candicorn, Fly-A-Pet Potion |
+| 17:00 | **MysticsFoxy**: Dragon (M) | **Yumi_Rose8**: Fly-A-Pet Potion |
+| 17:00 | **I0wgz**: Ride-A-Pet Potion | **Rerifairy**: Dragon, Capricorn (R) |
+| 17:00 | **bleh3971**: Glacier Kitsune (NFR) | **cosy_sosu**: Crocodile (FR) |
+| 17:00 | **aden345683255**: Balloon Unicorn (FR), Cryptid (FR) ×2 | **innriottt**: Giraffe (FR) |
+| 17:00 | **ReturnedAgent**: Bat Dragon (FR), Shadow Dragon (FR) ×2, Owl (NFR), Frost Dragon (FR) | **TwistedK1tty**: Shadow Dragon (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 17:00 | **CloudAMs**: Crystal Egg ×18 | **adoptme19396**: Ride-A-Pet Potion |
+| 17:00 | **olivo5412**: Black Macaque (MFR) | **HJKGVNib**: Strawberry Hatchlings (FR) |
+| 17:00 | **Mama_mama978**: Strawberry Shortcake Bat Dragon (FR) | **QUliaka**: Cow (FR), Crocodile (R), Fly-A-Pet Potion ×2 |
+| 17:00 | **doggytoinfinitepro**: Jester Dragon (M), Phantom Dragon (NR), Tortuga de la Isla (R) | **funnehs_oof**: Fairy Bat Dragon (FR), Glacier Kitsune (MFR) |
+| 17:00 | **no_xwifi1**: Ride-A-Pet Potion ×4 | **eeliasxcx**: Hooray ×15 |
+| 17:00 | **potbee59**: Peppermint Penguin (NFR), Cow (FR), Peppermint Penguin, Turtle (FR) | **matejs75**: Owl (FR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
