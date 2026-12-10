@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 21:56 UTC by the scrape workflow._
+_Updated 2026-12-10 22:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 21:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 91,982 | 2026-12-10T21:55 |
-| elve | 30 | 161,563 | 2026-12-10T21:55 |
+| amvgg | 30 | 92,159 | 2026-12-10T22:00 |
+| elve | 30 | 161,644 | 2026-12-10T22:01 |
 
-## AMVGG completed trades: 142,316 total
+## AMVGG completed trades: 142,347 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 4,001 |
+| 2026-12-10 | 4,032 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 21:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:55 | **XxSorvetyxX**: Dango Penguins, Ride-A-Pet Potion | **QetiChitashvil**: Fly-A-Pet Potion |
-| 21:55 | **jayden190614**: Cabbit (MFR), Unicorn Horn, Strawberry Hatchlings (R), Strawberry Hatchlings, Dango Penguins | **hii_addmeinmymain**: Giraffe (FR) |
-| 21:55 | **W1NT3R_991224**: Goose (FR), Gaelic Fae (MFR), Cabbit (FR), Turtle (FR), Fairy Bat Dragon (FR) ×2, Tree Kangaroo, Chocolate Dutch Guinea Pig (R) | **kaibodydump**: Rainbow Maker, Unicorn Horn, Honey Badger (MFR) |
-| 21:55 | **ContentOtter9075**: Kakapo (M), Tegu (M), California Condor (M), Jiggly Jerboa (M), Red Panda Ducky (M) | **MapleLull**: Fly-A-Pet Potion |
-| 21:55 | **amvgg189**: Pig (FR), Pig (R) | **adoringaliana**: Candyfloss Chick (FR) |
-| 21:55 | **amvgg189**: Fly-A-Pet Potion ×13 | **luis_juega5**: Turtle (FR) |
-| 21:55 | **G1rl_0125**: Paint Sealer ×2 | **the6thbaby**: Crystal Egg ×3 |
-| 21:55 | **astra_ww8**: Arctic Reindeer (FR), Fly-A-Pet Potion ×2 | **Mcdonaldsofaustralia**: Strawberry Shortcake Bat Dragon (FR) |
-| 21:55 | **lamateran**: Candicorn (FR), Ride-A-Pet Potion ×8 | **CUT3_LITTLEbacon**: Turtle (FR) |
-| 21:55 | **MrSnou**: Chihuahua (N), Blue Cat (M), Snow Cat (M) | **extervalited**: Fly-A-Pet Potion |
-| 21:55 | **uandmeforever8**: Tilcayo, Ride-A-Pet Potion | **sssouleatr**: Candicorn (R) |
-| 21:55 | **GrusFavMinion76**: Boohoo, Hooray, Gold Tiara | **chhgjgfsd**: Ezo Flying Squirrel (N) |
-| 21:55 | **Scphiaaxbxdcr**: Tiny Wings ×2 | **ai_kko**: Unicorn Horn |
-| 21:55 | **kath_muah**: Cow (MFR) | **XxLittleIceCubexX**: Cryptid (NFR) |
-| 21:55 | **teddycutie7**: Strawberry Penguin (FR), Fly-A-Pet Potion | **7ckyy**: Strawberry Hatchlings |
+| 22:00 | **hoschakaI**: Shadow Dragon (MFR), Bunny Swirl (MFR) | **Slyctix**: Bat Dragon (NFR), Balloon Unicorn (FR), Blazing Lion (NFR), Cryptid (NR), Goose (FR), Polar Bear |
+| 22:00 | **cvbnmjuyghuu**: Rose Dragon (MFR), Copycat (MR), Canadian Goose (MFR) | **noaboa678**: Sea Slug (MFR) |
+| 22:00 | **Herlyss08**: Snowball Pug (NR) | **Gnl_ll**: Ride-A-Pet Potion ×2 |
+| 22:00 | **melinaftu**: Goose (R) ×2 | **xqt00w**: Fallow Deer (MFR) |
+| 22:00 | **gggpppgggppp1**: Grave Owl (N) | **meller_salltt**: Ride-A-Pet Potion |
+| 22:00 | **00dolls**: Kiwi Kiwi ×2 | **oh_eql**: Ride-A-Pet Potion |
+| 22:00 | **xsu_px**: Snowball Pet, Winter Fawn | **molqrx**: Crystal Egg ×18 |
+| 22:00 | **Danielstarling16**: Cow (FR) | **943049209d**: Ride-A-Pet Potion ×6, Fly-A-Pet Potion ×12 |
+| 22:00 | **Will0w_LIGHT2021**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Mrs. Whiskerpips (M), Spring Bunny Hood | **Great_lizik7**: Monkey King (NFR) |
+| 22:00 | **MissKuromiMelody**: Strawberry Penguin (MFR), Fairy Bat Dragon (FR) | **sil3nttiger81**: Crow (FR) |
+| 22:00 | **foxlvya**: Dragonfruit Fox (N), Dango Penguins, Triple Stroller | **Okami_cross**: Lion Cub |
+| 22:00 | **0BV1J3NN1E**: Arctic Fox (NR) | **3mm1_Cat**: Hare (NFR), Dragonfruit Fox (N) |
+| 22:00 | **naterjji**: Strawberry Hatchlings (R) | **iuniblak0**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 |
+| 22:00 | **MyMain_Looking4Done**: Rose Dragon (MFR), Alley Cat (MFR), Swan (MFR) | **Loveflowers871**: Lion (MFR) |
+| 22:00 | **FiresMiress**: Tortuga de la Isla (FR), Halloween White Ghost Dragon (FR), Alley Cat (NR), Catte (N), Jellyfish (R), Chocolate Dutch Guinea Pig ×3, Polar Bear (N), Rhino (FR), Rhino (R) | **Yarethpro98**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
