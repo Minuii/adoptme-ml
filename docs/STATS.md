@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 19:01 UTC by the scrape workflow._
+_Updated 2026-12-10 19:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 19:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 85,889 | 2026-12-10T19:00 |
-| elve | 30 | 150,502 | 2026-12-10T19:01 |
+| amvgg | 30 | 86,219 | 2026-12-10T19:11 |
+| elve | 30 | 151,302 | 2026-12-10T19:10 |
 
-## AMVGG completed trades: 141,641 total
+## AMVGG completed trades: 141,689 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 3,326 |
+| 2026-12-10 | 3,374 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 19:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:00 | **S4MM1E_244**: Peppermint Penguin (NFR) | **danya_krash8**: Chocolate Chip Bat Dragon (NFR) |
-| 19:00 | **tinspamsss**: Chihuahua | **SerenaWGF_ita1**: Malaysian Tapir |
-| 19:00 | **Arabik_XD228**: Hedgehog (FR), Chocolate Chip Bat Dragon (FR), Cow (FR), Arctic Fox (FR) | **Nounoshka**: Balloon Unicorn (FR) |
-| 19:00 | **katy_cat1590**: Peppermint Penguin (R), Fly-A-Pet Potion | **Groyidd_gg**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
-| 19:00 | **iluch6q**: Toy Poodle (N), Clownfish | **Pan_Daof**: Ride-A-Pet Potion |
-| 19:00 | **2kDisappointment**: Strawberry Hatchlings ×3 | **mahtrade**: Strawberry Shortcake Bat Dragon (FR) |
-| 19:00 | **dashe4kavbb**: Kangaroo (FR), Unicorn (MFR), Jester Dragon (FR), Angus Cow (MFR), Robo Dog (R) | **N0vaC0r3cPV0rt3xu126**: Goose (FR) |
-| 19:00 | **Kayorilate**: Peppermint Penguin (R) | **087x13**: Cabbit |
-| 19:00 | **YupItsMe_Tyyu3**: Stitches ×2, Blue Cat (N), Jacobin Pigeon (N), Ezo Flying Squirrel, Starfish, Glormy Crab, Spinning Teacup Vehicle, Red Wagon Stroller, Swordfish, Beaver, Orangutan ×2, Granny Wolf ×2 | **angel_clem1**: Ride-A-Pet Potion |
-| 19:00 | **EatenBakery**: Pet Handler Pro Certificate | **snyyyp**: Fly-A-Pet Potion |
-| 19:00 | **121bannafreeicecream**: Punk Pony | **Laktozik1**: Hooray |
-| 19:00 | **glittergirlie08**: Red Dutch Guinea Pig, Chocolate Dutch Guinea Pig | **djrjdjcjfjjfjfir**: Christmas Pudding Pup |
-| 19:00 | **atracttion**: Strawberry Tortle (M) | **Poppycatplays909**: Copycat (MFR), Jousting Horse (MFR), Flaming Fox (MFR), Mini Pig (R), Shark Puppy (R) |
-| 19:00 | **aroocs**: Snow Owl, Winged Horse (FR), Camel (MR), Mahi Mahi (MR), Brachiosaurus (MR), Puptune (NR) | **awhxx_sophiee**: Cozy Cabin |
-| 19:00 | **Girliejuststfu**: Red Dutch Guinea Pig, Ride-A-Pet Potion | **Moonlit_floor3**: Snow Leopard (M) |
+| 19:11 | **qw_wq20**: Sushi Penguin | **dahoody2k3**: Ride-A-Pet Potion |
+| 19:11 | **ruinedbleeded**: Retired Egg ×4 | **super_dishik**: Ezo Flying Squirrel ×2 |
+| 19:11 | **Fayba42123**: Ride-A-Pet Potion | **Lola5443_54**: Humbug (M), St Bernard (FR) |
+| 19:11 | **ithGrts_tt**: Hot Doggo (FR), Tilcayo (R), Meerkat | **lunalovebug70**: Dalmatian (FR), Ride-A-Pet Potion |
+| 19:11 | **Yakkuji**: Sushi Penguin (MFR) | **lushgasp_V**: Kangaroo (FR), Fly-A-Pet Potion |
+| 19:11 | **SouplessArt**: Turtle (FR), Kangaroo (FR), Octopus (FR) | **Strawberrysong0**: Chocolate Chip Bat Dragon (FR) |
+| 19:11 | **TMDung20**: Dodo (MFR) | **B4BASPL3NET**: Turtle (FR) |
+| 19:11 | **444_asleep**: Albino Monkey (FR), Unicorn (FR) ×2, Unicorn ×2 | **Hikonik**: 2022 Birthday Cupcake Shoes |
+| 19:11 | **ItsSunMan**: Tiny Wings | **nucIearseasonss**: Bunny Swirl (MFR) |
+| 19:11 | **puchainela77**: Alley Cat, Hare (R), S'mores Raccoon (N) | **akeks_74**: Fly-A-Pet Potion ×5 |
+| 19:11 | **lolobarakat1033**: Dragonfruit Fox (MFR), Dragonfruit Fox (M), Frostbite Cub (MFR), Toaster Hat | **cottonm3ow**: Rainbow Maker |
+| 19:11 | **ProTylerRr**: Angus Cow (MR), Gumball Caterpillar (M), Abyssinian Cat (M), Aye Aye (M) | **Vika4ka20q**: Ride-A-Pet Potion ×3 |
+| 19:11 | **RipQT_LY1**: Ride-A-Pet Potion, Gingerbread Mouse (N) | **Daniel11122255**: Muskrat (MFR) |
+| 19:11 | **lolobarakat1033**: Ride-A-Pet Potion, Cow Calf (N) | **Testsubject0_217**: German Shepherd, Green Butterfly |
+| 19:11 | **Dhurka_3541**: Water Opossum (M) | **MademoiselleJ2**: Wyvern (FR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
