@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 23:31 UTC by the scrape workflow._
+_Updated 2026-12-10 23:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 23:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 95,134 | 2026-12-10T23:30 |
-| elve | 30 | 165,131 | 2026-12-10T23:30 |
+| amvgg | 30 | 95,479 | 2026-12-10T23:40 |
+| elve | 30 | 165,673 | 2026-12-10T23:40 |
 
-## AMVGG completed trades: 142,606 total
+## AMVGG completed trades: 142,655 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 4,291 |
+| 2026-12-10 | 4,340 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 23:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:30 | **DisneySideMilli**: Cow (NFR), Golden Lettuce | **m1keeva9**: Cow (FR), Turtle (FR), Elephant (FR) |
-| 23:30 | **SprksTyy**: Teddy Bear Friend (M) ×2 | **MHE_HUEVO1**: Fly-A-Pet Potion |
-| 23:30 | **Haipookie26**: Gemstone Egg | **MamaB131622**: Cattuccino (N) |
-| 23:30 | **ebrookes2020**: Owl (FR) | **Jhonell_ROBLOX**: Balloon Unicorn (FR), Elephant (NR), Pig |
-| 23:30 | **doluvie**: Chimera (R), Thunderfisher (N), Hopbop, Fairytale Egg ×6 | **Wolf_Dragun**: Ride-A-Pet Potion |
-| 23:30 | **Mya_strawberryz**: Owl (NFR), Matcha Cat (NR), Alley Cat (N), Dango Penguins (N) | **MrToy40**: Balloon Unicorn (NFR) |
-| 23:30 | **ZOliverTurboz**: Frost Dragon (FR), Alpaca | **disapp6ar**: Arctic Reindeer (MFR), Jester Dragon (NFR) |
-| 23:30 | **kekeasd1**: Bobageist (N), Budgie Witch (N), Thunderfisher (N), Clubtail Dragonfly (N), Tarantula (N), Winter Fawn (N), Ocelot (N), Mexican Wolf (N), Diamond Egg, Ginger Cat (R) | **luciafia**: Ride-A-Pet Potion ×2 |
-| 23:30 | **tw1nke_1**: Cabbit | **skyeszhi**: Slime (MFR) |
-| 23:30 | **Lolca20089**: Cerberus (NFR), Ride-A-Pet Potion | **Halaaa7397**: Husky (NFR) |
-| 23:30 | **glitterhairdust**: Strawberry Hatchlings (NR) | **Gamerqueen1255**: Strawberry Tortle ×3 |
-| 23:30 | **endgame0551**: Frost Dragon (FR) | **AutoHasRisen**: Turtle (FR) ×8, Cow (FR) |
-| 23:30 | **IloveLeoxd**: Kangaroo (NFR), Kangaroo (FR) | **cuentasvacas4**: Turtle (NFR), Spring Bunny Hood |
-| 23:30 | **NotSweatyOnion**: Strawberry Shortcake Bat Dragon (FR) | **aeiiqxo**: Turtle (FR) ×2, Ride-A-Pet Potion ×2 |
-| 23:25 | **The1AndOnlyClyde**: Undead Jousting Horse (NFR) | **TANSKlN**: Copycat (MFR) |
+| 23:40 | **Lava17_6**: Dancing Dragon (R) | **elproXD_7v7**: Ride-A-Pet Potion ×3 |
+| 23:40 | **HannaMontanasing**: Siamese Cat (MFR), Unicorn Horn, Pink Cat Ear Headphones, Pink Heart Glasses, Propeller Hat | **Ems090311**: Border Collie (MFR), Toaster Hat, Fly-A-Pet Potion |
+| 23:40 | **sono7h**: Three Blind Mice ×2, Huntsman Robin, Alicorn, Ancient Dragon, Bee, Glyptodon Ducky (N), Diamond Griffin, Koala | **Wolf_Dragun**: Ride-A-Pet Potion |
+| 23:40 | **pairofdogs2018**: Cabbit, Alley Cat (N) | **GioR7z**: 2022 Birthday Cupcake Shoes, 2022 Birthday Cake |
+| 23:40 | **00dolls**: Kiwi Kiwi ×2 | **AvaNari2010**: Ride-A-Pet Potion |
+| 23:40 | **Annegbe**: Dirty Ducky (M) | **sageslays2009**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 23:40 | **Diablita_kunxd20**: Jester Dragon | **Angela019291**: Fly-A-Pet Potion ×2 |
+| 23:40 | **DuckyMuffinz**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
+| 23:40 | **TofuBlyadina**: Aestus (FR) | **Omar2002548**: Haetyphoon |
+| 23:40 | **Valenchdd2**: Polar Bear (R) | **Dechane7**: Hippo, King Bee, Rooster, Winter Buck, Momma Moose, Clementine Owl (N), Kitsune, Royal Palace Spaniel, Black Dog, Indian Leopard, Irish Elk |
+| 23:40 | **ya_slay5**: Pig (R), Pig | **Cheesepuffs_007**: Candicorn (R), Ride-A-Pet Potion ×2 |
+| 23:40 | **lance2OO91**: Werewolf, Scarebear (R), Candicorn | **XxAlexTheBossVibesxX**: Border Collie (NR) |
+| 23:40 | **Halaaa7397**: Ice Wolf (NFR), Husky (NFR), Axolotl (NR), Scarebear (NR), Blue Cat Ear Headphones | **restlesshills**: Sugar Glider (R) |
+| 23:40 | **Popopipila1**: German Shepherd (N), Burger Bear, Ranger Beaver, Happy Duckling, Quokka, Chipmunk, Mr. Whiskerpips, Chihuahua, Ostrich, Black Chow-Chow, Mirai Moth, Toasty Red Panda, Raccoon, Count Slothula, Goldhorn (R) | **starstella_XX**: Strawberry Hatchlings |
+| 23:40 | **xRayTheRavenx**: Zombie Wolf (MFR) | **xyza_starsmonica**: Fly-A-Pet Potion ×10 |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
