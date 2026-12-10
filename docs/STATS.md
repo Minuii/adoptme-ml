@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 23:01 UTC by the scrape workflow._
+_Updated 2026-12-10 23:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 23:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 94,135 | 2026-12-10T23:00 |
-| elve | 30 | 164,058 | 2026-12-10T23:01 |
+| amvgg | 30 | 94,469 | 2026-12-10T23:11 |
+| elve | 30 | 164,491 | 2026-12-10T23:10 |
 
-## AMVGG completed trades: 142,517 total
+## AMVGG completed trades: 142,550 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 4,202 |
+| 2026-12-10 | 4,235 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 23:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:55 | **Mafers_890**: Angel Wings, Rain Cloud Hat, Unicorn Horn, 2022 Birthday Party Horn, Harp Seal (M), Spring Bunny Nose, Propeller Hat | **mwahsrimi**: Cryptid (FR) |
-| 22:55 | **1UYUl**: Balloon Unicorn (FR) | **HeyMainAccGotDeleted**: Strawberry Shortcake Bat Dragon (NFR) |
-| 22:55 | **Xz_CookiezrFlickerEr**: Strawberry Hatchlings, Ezo Flying Squirrel (M), Fly-A-Pet Potion | **WebWizardd**: Crocodile (R) |
-| 22:55 | **444_asleep**: Cerberus (MFR), Happy Duckling (MFR), Albino Bat (MR) | **IMAO_Kiy23ALT**: Tree Kangaroo (MFR), Copycat, Fly-A-Pet Potion ×3, Harp Seal, Yule Log Dog |
-| 22:55 | **SparkDriftPix3lat3d2**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (R), Ride-A-Pet Potion | **glok_weronikaSoso**: Cryptid (FR) |
-| 22:55 | **chapa4ka579**: Halloween White Skeleton Dog ×4, Irish Elk, Canadian Goose, Ostrich | **Elmasinsano_392**: Fly-A-Pet Potion |
-| 22:55 | **IXaviq**: Ride-A-Pet Potion | **9Bunny6498**: Ezo Flying Squirrel ×18 |
-| 22:55 | **chapa4ka579**: Punk Pony ×8 | **Elmasinsano_392**: Fly-A-Pet Potion |
-| 22:55 | **0bjectl3x**: Sushi Penguin (MR) | **stargxldani**: Owlbear (NR) |
-| 22:55 | **Rarajajarara**: Strawberry Shortcake Bat Dragon (FR) ×2 | **saverboy75**: Dalmatian (FR), Turtle (NFR) |
-| 22:55 | **XKR1ST1NAxxx**: Ride-A-Pet Potion | **mxruth01**: Crystal Egg ×18 |
-| 22:55 | **siesie09_x**: Alpaca (NR) | **Annsjdnsnjs**: Cabbit (NFR), Unicorn Horn, Ice Cream Cone Hat |
-| 22:55 | **deallver**: Ride-A-Pet Potion | **mxruth01**: Crystal Egg ×18 |
-| 22:55 | **iaMatthieu1**: Mermicorn (FR) | **QnJuegaEstoEn2025**: Shark Puppy, Border Collie (R), Ride-A-Pet Potion |
-| 22:51 | **k0daaxx**: Ride-A-Pet Potion | **cutorkitten**: Hooray ×7 |
+| 23:06 | **gggpppgggppp1**: Crystal Egg ×16 | **Artloverpaintlover**: Ride-A-Pet Potion |
+| 23:06 | **VanesitaVega13**: Chihuahua ×4 | **catialili123_45**: Pretty Please Snowball Sticker |
+| 23:06 | **123zik13**: Boohoo (M), Hydra (N) | **Niruch_Bearly**: Fly-A-Pet Potion |
+| 23:06 | **ilostmyaccountz3alt**: Great Pyrenees (M), Peppermint Penguin, Copycat (FR) | **sorrowpage**: Alley Cat (MR) |
+| 23:06 | **Alisakittycat00**: Strawberry Shortcake Bat Dragon, Arctic Fox, Munchkin Cat (FR) | **pakdeming77**: Hedgehog (FR) |
+| 23:06 | **ramirezhartley13**: Ride-A-Pet Potion | **Itz_vecnaa**: Gingerbread Mansion |
+| 23:06 | **ABOBYS_9078**: Kangaroo (FR) | **Gabrielle9058**: Candicorn (FR) |
+| 23:06 | **nnk_ill**: Strawberry Shortcake Bat Dragon (FR), Arctic Fox (FR) | **Breadon_t0ast**: Candicorn (NFR), Ring-Tailed Lemur (N), Tiny Wings |
+| 23:06 | **Glitchy3125**: Strawberry Shortcake Bat Dragon (FR) | **MHE_HUEVO1**: Turtle (NFR) |
+| 23:06 | **maks06062000**: Dragonfruit Fox | **krnss73**: Fly-A-Pet Potion |
+| 23:06 | **nothing2strawbat**: Sugar Glider (R), Siamese Cat (R), Strawberry Hatchlings, Ride-A-Pet Potion | **maks06062000**: Strawberry Shortcake Bat Dragon (FR) |
+| 23:06 | **dingleberry94982**: Chocolate Dutch Guinea Pig, Fly-A-Pet Potion, Ride-A-Pet Potion, Unicorn, Pomeranian (N) | **akeks_74**: Jester Dragon |
+| 23:06 | **Ladyromijuri**: Ride-A-Pet Potion | **Aslie_17**: Toasty Red Panda ×3 |
+| 23:06 | **elproXD_7v7**: Kiwi Kiwi ×5 | **cat_cheek158**: Ride-A-Pet Potion ×2 |
+| 23:06 | **is_Hector**: Pet Handler Pro Certificate, Ride-A-Pet Potion | **Nayra2011crak**: Jester Dragon (R) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
