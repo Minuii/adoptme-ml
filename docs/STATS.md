@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 12:16 UTC by the scrape workflow._
+_Updated 2026-12-10 12:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 12:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 71,762 | 2026-12-10T12:15 |
-| elve | 30 | 125,428 | 2026-12-10T12:16 |
+| amvgg | 30 | 72,079 | 2026-12-10T12:25 |
+| elve | 30 | 126,233 | 2026-12-10T12:25 |
 
-## AMVGG completed trades: 140,022 total
+## AMVGG completed trades: 140,039 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 1,707 |
+| 2026-12-10 | 1,724 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 12:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:15 | **Midwak_CECRET**: Ride-A-Pet Potion ×8 | **nadaya359**: Strawberry Hatchlings |
-| 12:15 | **meller_salltt**: Fly-A-Pet Potion | **elproXD_7v7**: Kiwi Kiwi ×5 |
-| 12:15 | **istory_li**: Christmas Pudding Pup (FR), Honey | **Ifjhdhdudh65**: Head Chef |
-| 12:15 | **azxpredxtorn**: Haetae (R), Dalmatian (R), Latte Kitsune (MFR), Kangaroo (NFR), Albino Monkey (FR), Ranger Beaver (N) | **marchthenewest**: Frost Dragon (FR) |
-| 12:15 | **swederat**: Candicorn (NFR), Munchkin Cat (NFR), Turtle (FR) | **PH_HYPER**: Arctic Reindeer (NFR) |
-| 12:15 | **TaniaQQQQQQQ**: Horse (NFR), Pirate Hat | **laycakees**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 12:15 | **InfinityLuckx**: Flamingo, Dango Penguins ×8, Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion | **ITZKIYAX**: Cow (NFR) |
-| 12:15 | **Marmeladka_1L0ve**: Chihuahua (R), Ocelot (M) | **wzxsaqz**: Ride-A-Pet Potion |
-| 12:15 | **merli_21222**: Shadow Dragon Ducky | **Kageyami_Hoshigami**: Paint Sealer ×3 |
-| 12:15 | **malinaaa489**: Solaris (NFR) | **Elfwomen246**: Strawberry Hatchlings |
-| 12:15 | **Arina_Robin2017**: Ride-A-Pet Potion ×13 | **FiresMiress**: Fly-A-Pet Potion ×7 |
-| 12:15 | **soulwhisps**: Ride-A-Pet Potion | **RoseyRose_sky**: Dango Penguins |
-| 12:15 | **adoptmegurl52113**: Siamese Cat (MR), Alpaca (NR), Mini Pig (NFR), Goat (MFR), Arctic Fox (MFR), Flamingo (NFR), Winged Tiger (NFR), Lion Cub (NR), Pink Cat (NFR) ×2, Harp Seal (MFR), Arctic Fox (NFR) | **AvaCometfish961**: Bat Dragon (FR) |
-| 12:15 | **scrossgirl**: Unicorn Horn ×2, 2022 Birthday Party Horn | **bbkxrby**: Latte Kitsune (MFR), Christmas Pudding Pup, Bready Necklace |
-| 12:15 | **RealVeronnisaa**: Alley Cat (MFR) | **bbkxrby**: Haetyphoon (MFR) |
+| 12:25 | **lifestyle1312**: Goldhorn, Water Rabbit | **salememitskiano**: Ice Cream Hermit Crab |
+| 12:25 | **elproXD_7v7**: Kiwi Kiwi ×5 | **ceris4001**: Ride-A-Pet Potion ×2 |
+| 12:25 | **pecrylover123**: Ride-A-Pet Potion | **Jhonell_ROBLOX**: Pupcake |
+| 12:25 | **baconboykindly**: Rabbit (NFR), Alicorn ×3 | **wskdaks**: Ride-A-Pet Potion |
+| 12:25 | **Nvllixy**: Blue Cat Ear Headphones | **Bika_1234886**: Paint Sealer ×12 |
+| 12:25 | **wskdaks**: Copycat | **Sofisan7539**: Unicorn (NFR) |
+| 12:25 | **xemerees**: Peppermint Penguin (FR), Fly-A-Pet Potion | **Nastikstanos_2018**: Cow (FR) |
+| 12:25 | **VikaK123456A**: Christmas Pudding Pup (MFR) | **carolsosisok**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion |
+| 12:25 | **qkrbed**: Frostbite Cub (N), Wolf, Classic Trade Stand | **laycakees**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 12:25 | **justinepaje123**: Strawberry Shortcake Bat Dragon (FR), Strawberry Shortcake Bat Dragon | **aaaaaaaaaaaa7245**: Cryptid (FR) |
+| 12:25 | **nabozari112**: Fly-A-Pet Potion ×6 | **nuggets0162**: Ride-A-Pet Potion ×11 |
+| 12:25 | **charlotte59120**: Glormy Dolphin (N) | **wzxsaqz**: Ride-A-Pet Potion |
+| 12:25 | **mochi_noob815**: Munchkin Cat (R), Lion Cub (FR) | **Artem13Iv**: Candicorn (R) |
+| 12:25 | **BLOKBLAST1111**: Teddy Bear Friend (M), Clockwork Mouse (M), Purrowl | **kelsey_1815**: Cow Calf (N), Kitty Biscuit |
+| 12:25 | **Fifiosi0**: Cow (FR), Kangaroo (FR) | **FusionAqua201240**: Siamese Cat, Candyfloss Chick (FR), Border Collie |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
