@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 01:46 UTC by the scrape workflow._
+_Updated 2026-12-10 01:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 01:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 51,761 | 2026-12-10T01:45 |
-| elve | 30 | 92,567 | 2026-12-10T01:46 |
+| amvgg | 30 | 52,148 | 2026-12-10T01:55 |
+| elve | 30 | 93,367 | 2026-12-10T01:55 |
 
-## AMVGG completed trades: 138,603 total
+## AMVGG completed trades: 138,622 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 288 |
+| 2026-12-10 | 307 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 01:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:45 | **hjhjfjfjfy**: Skelicorn (MFR), Paint Sealer | **Gigithegiraffey**: Mirai Moth (MFR) |
-| 01:45 | **melodiexcore**: Pet Handler Pro Certificate, Chocolate Dutch Guinea Pig | **heartfeltdaze**: Polar Bear |
-| 01:45 | **zrxsgz**: Basilisk | **Laurasofy1214**: Dragonfly |
-| 01:45 | **abelhagalatica**: Turtle (FR) ×2, Turtle (NFR), Kangaroo (FR), Kangaroo ×2, Cow (R), Cow (NFR), Fly-A-Pet Potion ×2 | **L_person21**: Owl (FR), Copycat, Halo, Unicorn Horn |
-| 01:45 | **gag_gaag**: Shark Puppy, Crocodile (FR), Rubber Ducky (M) | **Rainbowbrown52**: Turtle (FR) |
-| 01:45 | **2rigolo2**: Dalmatian (MFR) | **TANSKlN**: Chocolate Chip Bat Dragon (MFR), Pet Handler Pro Certificate, Spring Bunny Hood, Chocolate Chip Bat Dragon (NFR) |
-| 01:45 | **Owen0nRoblox**: Frost Unicorn (MFR), Dango Penguins (M), Strawberry Hatchlings, Spring Bunny Hood | **Mintiecorn**: Royal Mistletroll (MFR) |
-| 01:45 | **abdoosaad**: Turtle (FR) | **Tates1ush**: Gingerbread Reindeer (MFR), Gingerbread Mouse (MFR), Gingerbread Hare (M), Dango Penguins, Cattuccino (N) ×2, Puffin, Corn Doggo (R), Alien Eyes Hat |
-| 01:45 | **C0xrbin**: Goose (NFR) | **Hikonik**: Chipmunk (N), Horse (MFR), Moonbeam Peacock, Hare, Hare (R), Griffin (NFR), Sloth (NFR), Fly-A-Pet Potion ×8, T-Rex (FR), SSBD Beanie, Crocodile (FR) |
-| 01:45 | **abcdefghilovececi**: Turtle (FR), Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **Yakubiso**: Goose (FR) |
-| 01:45 | **anime_freaktehee**: Strawberry Shortcake Bat Dragon (FR) | **Maritza_seok**: Hare (MFR) |
-| 01:45 | **Whyisyourpeeblue**: Retired Egg ×9 | **hanitumami22**: Clockwork Mouse ×6 |
-| 01:45 | **nimalina463**: Undead Elk (NFR) | **vika777120**: Elephant Plush, Caticorn Rattle, Marsh Plush |
-| 01:45 | **kylebarcebas1**: Copter Hat ×2 | **coolsers28**: Ride-A-Pet Potion ×3 |
-| 01:45 | **kylebarcebas1**: Amethyst Skies Mega Neon Paint, Rose Quartz Glow Mega Neon Paint | **coolsers28**: Ride-A-Pet Potion |
+| 01:55 | **Toad_jadon**: Turtle (FR), Kangaroo (FR), Strawberry Tortle | **KatsuTatsuya**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:55 | **m4j3st1c_z3r1**: Mochi Meow, Golden Unicorn ×3, Oakee Wizard, Purrowl ×2, Bee, Black-Footed Ferret ×3, Clownfish | **spongebobfairly**: Ride-A-Pet Potion |
+| 01:55 | **aikosha_rdx**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×3, Pet Handler Pro Certificate ×4 | **elfiltx**: Fairy Bat Dragon (FR) |
+| 01:55 | **livelaughbudussi**: Chameleon (MFR), Super Saru (MR), Moon Rabbit (M), Yeti (MFR) | **cchloecrichtonsecret**: Polar Bear (MFR) |
+| 01:55 | **psycqrrl**: Shiver Wolf (M), S'mores Raccoon (NR), Hare, Spring Bunny Hood, Snow Monkey | **samuelcrak265**: Unicorn Horn |
+| 01:55 | **Skz_bts176**: Yule Log Dog (NR), Kitty Bat (MFR) | **Lexi_31825**: Rain Cloud Hat |
+| 01:55 | **rchiciel**: Strawberry Hatchlings, Ride-A-Pet Potion, Fly-A-Pet Potion, Ginger Cat (MR) | **gxvupx**: Unicorn (MFR) |
+| 01:55 | **happy_lollipop902**: Strawberry Shortcake Bat Dragon (FR) ×3, Strawberry Shortcake Bat Dragon (R), Fly-A-Pet Potion | **powerlee01**: Cryptid (NFR) |
+| 01:55 | **gggpppgggppp1**: Patchy Bear (N) ×3, Sea Skeleton Panda (N), Shih Tzu (N) ×2 | **Cwqxlly**: Ride-A-Pet Potion |
+| 01:55 | **vika777120**: Kangaroo (FR), Lion (R), Vampire Dragon (FR), Dragonfruit Fox (NFR), Zombie Wolf (N), Propeller Hat, Pet Handler Pro Certificate, Ride-A-Pet Potion ×3 | **renalavani**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:55 | **Imrahmirthegreat9**: Turtle (FR) | **sindineroxx**: Ram (MFR) |
+| 01:55 | **StinkyCupcakeMonster**: Ride-A-Pet Potion ×3 | **loiol1004**: Mule, Quokka ×3, Raccoon (N) |
+| 01:55 | **moterdra19**: Cryptid (FR), Cabbit (R), Candicorn (FR), Moose Calf (R) | **mikeymonje**: Balloon Unicorn (FR) |
+| 01:55 | **wqqwsu**: Unicorn (NR), Arctic Fox (R), Hyena (FR) | **Imrahmirthegreat9**: Elephant (FR) |
+| 01:55 | **HunterNeon63**: Cotton Candy Hat, Ms. Muffet (N) | **NIKO7830153738**: Unicorn |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
