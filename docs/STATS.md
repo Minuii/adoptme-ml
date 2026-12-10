@@ -1,20 +1,20 @@
 # Collected data
 
-_Updated 2026-12-10 15:26 UTC by the scrape workflow._
+_Updated 2026-12-10 15:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 46 | 2026-11-11T1036Z | 2026-12-09T1831Z |
-| amvgg | 118 | 2026-11-11T1036Z | 2026-12-10T1430Z |
+| amvgg | 119 | 2026-11-11T1036Z | 2026-12-10T1531Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 78,182 | 2026-12-10T15:25 |
-| elve | 30 | 137,274 | 2026-12-10T15:25 |
+| amvgg | 30 | 78,358 | 2026-12-10T15:30 |
+| elve | 30 | 137,306 | 2026-12-10T15:31 |
 
 ## AMVGG completed trades: 140,679 total
 
@@ -75,10 +75,12 @@ _Updated 2026-12-10 15:26 UTC by the scrape workflow._
 | 2026-12-09 18:14 | Haetyphoon | neon fly ride | 15 | 14 |
 | 2026-12-09 18:14 | Haetyphoon | default no potion | 3 | 2.75 |
 
-## AMVGG value changes: 8,996 since 2026-06-02
+## AMVGG value changes: 8,998 since 2026-06-02
 
 | When (UTC) | Item | Changes |
 |---|---|---|
+| 2026-12-10 14:35 | Amethyst Penguin | Regular 0.6 → 0.58, Neon 2.45 → 2.35, Mega 10 → 9.6 |
+| 2026-12-10 14:34 | Rainbow Maker | Item 0.455 → 0.46 |
 | 2026-12-10 14:29 | Matcha Cat | Regular 0.04 → 0.0385, Neon 0.16 → 0.155, Mega 0.64 → 0.62 |
 | 2026-12-10 14:29 | Puffin | Regular 0.028 → 0.0275, Neon 0.1125 → 0.11, Mega 0.45 → 0.44 |
 | 2026-12-10 14:28 | Christmas Pudding Pup Bait | Item 0.03 → 0.025 |
@@ -92,5 +94,3 @@ _Updated 2026-12-10 15:26 UTC by the scrape workflow._
 | 2026-12-10 14:26 | Frost Unicorn | Regular 0.1 → 0.095, Neon 0.285 → 0.28, Mega 1.125 → 1.1 |
 | 2026-12-10 14:26 | Tio De Nadal | Regular 0.07 → 0.0675, Neon 0.28 → 0.27, Mega 1.125 → 1.1 |
 | 2026-12-10 14:26 | Royal Mistletroll | Regular 0.085 → 0.0825, Neon 0.34 → 0.335, Mega 1.375 → 1.35 |
-| 2026-12-10 14:26 | Grim Dragon | Regular 0.135 → 0.13, Neon 0.35 → 0.34, Mega 1.35 → 1.325 |
-| 2026-12-10 14:25 | Tilcayo | Regular 0.115 → 0.11, Neon 0.48 → 0.45, Mega 1.975 → 1.85 |
