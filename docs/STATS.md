@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 20:26 UTC by the scrape workflow._
+_Updated 2026-12-10 20:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 20:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 88,871 | 2026-12-10T20:25 |
-| elve | 30 | 156,053 | 2026-12-10T20:25 |
+| amvgg | 30 | 89,055 | 2026-12-10T20:30 |
+| elve | 30 | 156,080 | 2026-12-10T20:30 |
 
-## AMVGG completed trades: 141,981 total
+## AMVGG completed trades: 141,982 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 3,666 |
+| 2026-12-10 | 3,667 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,6 +39,7 @@ _Updated 2026-12-10 20:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 20:30 | **iklerka7228**: Sea Turtle, Purrowl, Oakee Wizard, Mochi Meow, Stray Cat Dragon ×7 | **Raymon_exe**: Ride-A-Pet Potion |
 | 20:25 | **puravida456789**: Goose (R) ×3, Sugar Glider (FR) | **Lda280**: Kangaroo (FR), Border Collie (R) ×2, Crocodile (R), Crocodile, Shark Puppy (R), Elephant (R), Elephant (FR), Border Collie, Pig (FR) ×2 |
 | 20:25 | **evoletopps**: Christmas Pudding Pup (MFR) | **ise_0889**: Unicorn ×2, Koala, Dragonfruit Fox, Polar Bear (R), Sheeeeep (R), Gaelic Fae (N), Elephant (R), Kangaroo, Hamster, Cotton Candy Hat |
 | 20:25 | **Girl150400**: Sandbox Island, Blue Jay (N) | **Kisa_Alisa679**: Diamond Egg |
@@ -53,7 +54,6 @@ _Updated 2026-12-10 20:26 UTC by the scrape workflow._
 | 20:25 | **JackpotEntity**: Sea Slug (MFR) | **kxrinavsp**: Panda (MFR), Strawberry Hatchlings (R), Strawberry Hatchlings ×8, Copycat (R) ×4, Copycat, 2022 Birthday Party Horn, Chihuahua (NFR) |
 | 20:25 | **Dasha122456777**: Chihuahua (N) | **deathbyhella**: Ride-A-Pet Potion |
 | 20:25 | **putridiecro**: Temple Friend (N) | **deathbyhella**: Slug (N) |
-| 20:25 | **FiresMiress**: Cattuccino (MFR), Cattuccino (MR), Blossom Snake (MFR), Zombie Buffalo, Waffle Wyrm (MR), Toucan (MFR), Royal Palace Spaniel (FR), Royal Palace Spaniel (R), Pupcake (R), Puffer Fish (NR), Puffer Fish, Panda (NR), Onza (MR), Momma Moose (MR), Maine Coon (M), Gingerbread Mouse (M), Highland Cow (NR), Flower Power Duckling (N) | **Kety222222222**: Chocolate Chip Bat Dragon (FR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
