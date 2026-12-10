@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 02:30 UTC by the scrape workflow._
+_Updated 2026-12-10 02:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 02:30 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 53,321 | 2026-12-10T02:30 |
-| elve | 30 | 95,148 | 2026-12-10T02:30 |
+| amvgg | 30 | 53,632 | 2026-12-10T02:40 |
+| elve | 30 | 95,948 | 2026-12-10T02:40 |
 
-## AMVGG completed trades: 138,736 total
+## AMVGG completed trades: 138,751 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 421 |
+| 2026-12-10 | 436 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 02:30 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:30 | **Agnes_Tachyon20077**: Strawberry Hatchlings, Therapy Dog (NR), Chihuahua (N), Ride-A-Pet Potion | **irismidnightflower19**: Strawberry Tortle (FR) |
-| 02:30 | **khalilerrific3_ALT**: Fly-A-Pet Potion, Burger Bun Hat | **StarsForKiwi**: Dango Penguins |
-| 02:30 | **elfiltx**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×8 | **honeybiscuits24**: Unicorn Horn |
-| 02:30 | **tink3rb3lld7**: Frost Dragon (FR), Crocodile (FR) ×3, Crocodile, Arctic Fox | **fightergaming11**: Parrot (FR) ×2 |
-| 02:30 | **Lilith_LuvsYou**: Spring Bunny Feet | **CamilleandJustina100**: Candyfloss Mega Neon Paint |
-| 02:30 | **m4j3st1c_z3r1**: Toy Poodle (N) | **Elmasinsano_392**: Ride-A-Pet Potion |
-| 02:30 | **kytsune7777**: Lynx, Eggnog Dog | **Elmasinsano_392**: Ride-A-Pet Potion |
-| 02:30 | **renleaf090640**: Fairy Bat Dragon (FR) ×2, Ride-A-Pet Potion | **Kine76**: Dalmatian (FR) |
-| 02:30 | **Containeringranch**: Alpaca (FR) ×9, Alpaca (R) ×3, Alpaca ×3 | **North_weastt**: Balloon Unicorn (NFR) |
-| 02:30 | **Legion_Army15**: Therapy Dog (MR) | **Microvains**: Fly-A-Pet Potion ×3 |
-| 02:30 | **pacho_229**: Kangaroo (FR), Alley Cat, Shih Tzu (M) | **adoptmejourney83**: 2022 Birthday Cake |
-| 02:30 | **pacho_229**: Flamingo (FR) | **giraffe3815**: Unicorn Horn |
-| 02:30 | **ribcageprincezz**: Strawberry Stroller | **themudwizard**: Maneki-Neko |
-| 02:30 | **Edgar_vega0**: Albino Monkey (FR), Spring Bunny Nose, Spring Bunny Feet | **Itsurbestiemaddie14**: Unicorn Horn |
-| 02:25 | **abdoosaad**: Border Collie, Ride-A-Pet Potion | **AutoHasRisen**: Sea Turtle (MFR), Snowball Pug (MR), Coyote (MR) |
+| 02:40 | **Allona0122**: Mermicorn (FR) | **WOWTHATSOSICK2**: Strawberry Hatchlings (FR), Munchkin Cat (FR) |
+| 02:40 | **Night_Fr0st464**: Ezo Flying Squirrel ×18 | **Countmeowww**: Ride-A-Pet Potion |
+| 02:40 | **Legion_Army15**: Ermine (MR) | **milana90618**: Fly-A-Pet Potion ×2 |
+| 02:40 | **collectablee**: Mermicorn, Lava Wolf | **hheekiee**: Fairy Bat Dragon |
+| 02:40 | **StormRiderMax9**: Owlbear (NFR), Shark Puppy, Rain Cloud Hat, Tiny Wings, Cow (FR) | **TANSKlN**: Owlbear (MFR) |
+| 02:40 | **Ashdorae**: Ride-A-Pet Potion ×12 | **stefkazzz**: Shark Puppy (FR) |
+| 02:40 | **Ynxds**: Ride-A-Pet Potion | **Night_Fr0st464**: Ezo Flying Squirrel ×18 |
+| 02:40 | **livelycouture**: Kangaroo (FR), Albino Monkey (FR), Lion Cub, Copycat | **yeicoplks**: Chocolate Chip Bat Dragon (FR) |
+| 02:40 | **piripitiflautica2309**: Strawberry Shortcake Bat Dragon (FR) | **RandomPersonx626x**: Strawberry Hatchlings ×5 |
+| 02:40 | **sveonghyeon**: Ezo Flying Squirrel ×18 | **Add_yummygummi12**: Ride-A-Pet Potion |
+| 02:40 | **Hoshikaq**: Ballet Swan | **Yumimoonlove**: Meerkat |
+| 02:40 | **Yuumiborgoor**: Haetyphoon, Spring Bunny Nose | **alanwallkerj11**: Spring Bunny Hood |
+| 02:40 | **Pancakes7240**: Strawberry Shortcake Bat Dragon (FR), Siamese Cat (R), Spring Bunny Hood, Ride-A-Pet Potion | **PrincezzNatty**: Fallow Deer (MR) |
+| 02:40 | **cya_adoptmechallange**: Fly-A-Pet Potion ×7 | **user9461037**: Unicorn (MFR) |
+| 02:40 | **dafnecita47**: Candy Hare (NFR) ×2, Arctic Fox (NFR), Bunny Swirl (MR), Dragonfruit Fox, Mrs. Whiskerpips (M), Chocolate Dutch Guinea Pig, Ride-A-Pet Potion | **C0xrbin**: Siamese Cat (NFR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
