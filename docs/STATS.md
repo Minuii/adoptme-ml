@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 17:46 UTC by the scrape workflow._
+_Updated 2026-12-10 17:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 17:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 83,258 | 2026-12-10T17:45 |
-| elve | 30 | 145,856 | 2026-12-10T17:46 |
+| amvgg | 30 | 83,604 | 2026-12-10T17:56 |
+| elve | 30 | 146,775 | 2026-12-10T17:55 |
 
-## AMVGG completed trades: 141,326 total
+## AMVGG completed trades: 141,362 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 3,011 |
+| 2026-12-10 | 3,047 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 17:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:45 | **VictoriaJYG**: Eggnog Dog | **myouimznw**: Gemstone Egg |
-| 17:45 | **chapa4ka579**: Glyptodon ×8 | **pupgenderr**: Fly-A-Pet Potion |
-| 17:45 | **chocolatedippedbun**: Retired Egg ×16 | **myouimznw**: Chihuahua |
-| 17:45 | **Nevaeh_sxfte**: Retired Egg ×12 | **myouimznw**: Puptune |
-| 17:45 | **Milechka_Pilmeshka**: Red Sand Dollar | **DijaBint2**: Ride-A-Pet Potion |
-| 17:45 | **FFFFFFFFFFFFFF603**: Hot Doggo (FR), Goose (R), Alpaca (R), Cabbit (R), Kangaroo (R), Elephant, 2022 Birthday Cake | **elhonoodle**: Owl (FR) |
-| 17:45 | **DontTrustPeopleHere**: Strawberry Hatchlings ×2, Ride-A-Pet Potion ×3 | **C0xrbin**: Siamese Cat (FR) |
-| 17:45 | **kassieluvsyou3**: Elephant (FR), Binturong (NR), Onza (M) | **im_espiamba2010**: Shiver Wolf (MR), Munchkin Cat, Fly-A-Pet Potion |
-| 17:45 | **Lolxdbraez**: Firefly (MFR) | **Ameera_109**: Shark (MFR) |
-| 17:45 | **Juuul77**: Camel (M), Donkey (M), Budgie Witch (M) | **nere3can18**: Ride-A-Pet Potion |
-| 17:45 | **kitteranaaw**: Pink Cat (MFR), Owlbear (NFR), Meerkat (NFR), Ride-A-Pet Potion, Capybara, Ram, Partridge, Ezo Flying Squirrel ×5 | **2703lery**: African Wild Dog (FR) |
-| 17:45 | **qwertsssik**: Bunny (MFR) | **poli_lediii**: Fly-A-Pet Potion |
-| 17:45 | **Cypherean**: Candicorn (FR) | **apple_juice99lovr**: Grim Dragon (FR) |
-| 17:45 | **CloudAMs**: Crystal Egg ×18 | **starshineplush**: Ride-A-Pet Potion |
-| 17:45 | **starswirl_64**: Toy Poodle ×4 | **Kenny_Leon777**: Ride-A-Pet Potion |
+| 17:56 | **BurgerTimeHaha**: Kangaroo (FR), Ride-A-Pet Potion ×6 | **meowieboogie**: Turtle (FR) |
+| 17:56 | **hoschakaI**: Cryptid (M) | **Erin2011S**: Frost Dragon (FR) ×3 |
+| 17:56 | **meowieboogie**: Turtle (FR) | **ufifizkz**: Kangaroo (FR) |
+| 17:56 | **ptichka86**: Turtle (R) | **camiilita_7w7**: Unicorn (MFR), Fallow Deer (R), Cerberus (FR) |
+| 17:56 | **xzuwehxd**: Arctic Reindeer (FR), Ride-A-Pet Potion ×3 | **Huge_Soda**: Chocolate Chip Bat Dragon (FR), Hare, Flaming Fox (R) |
+| 17:56 | **XGhoul_SonX**: Mini Schnauzer | **DijaBint2**: Ride-A-Pet Potion |
+| 17:56 | **Oliver20717**: Kangaroo (FR) | **enswelllll**: Polar Bear (NFR) |
+| 17:56 | **oyec24**: Fairy Bat Dragon (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6 | **Tasya_creeper**: Cabbit (FR) |
+| 17:56 | **Sharkpuppyhunt**: Chocolate Dutch Guinea Pig ×4, Ride-A-Pet Potion, Cow Loves This Sticker, Well, Actually Walrus Sticker, Pet Handler Pro Certificate, Ram | **fill_200021**: Strawberry Hatchlings (R) |
+| 17:56 | **Sofiapasazzz**: Ride-A-Pet Potion | **BuenosDias1111**: Royal Moon Egg |
+| 17:56 | **Ilikebeyonce1717**: Moose Calf (MFR), Chocolate Dutch Guinea Pig (M), 2022 Birthday Party Horn | **hell00kittyy0000**: Sheeeeep (MFR) |
+| 17:56 | **pillowmommy**: Unicorn | **xzlunxa_16**: Gecko, Red Squirrel |
+| 17:56 | **MI44YX**: Frost Dragon (FR), Meerkat (R), Ride-A-Pet Potion ×3 | **fabulouslyfearsome**: Balloon Unicorn (FR), Strawberry Shortcake Bat Dragon (NFR) |
+| 17:56 | **kacang0106**: Dragonfruit Fox ×8 | **BlockJvBuilderKvRock**: Ride-A-Pet Potion ×10 |
+| 17:56 | **AmvggPi0n41K**: Sugar Axolotl (MFR), Hare (MFR) | **Elanote1**: Arctic Dusk Dragon (NFR) ×2, Glacier Kitsune (N), Undead Jousting Horse (NR), Black-Chested Pheasant (FR), Frostbite Bear ×2, Christmas Pudding Pup, Hare |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
