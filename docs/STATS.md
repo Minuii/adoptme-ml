@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 02:01 UTC by the scrape workflow._
+_Updated 2026-12-10 02:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 02:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 52,325 | 2026-12-10T02:00 |
-| elve | 30 | 93,451 | 2026-12-10T02:01 |
+| amvgg | 30 | 52,666 | 2026-12-10T02:11 |
+| elve | 30 | 94,319 | 2026-12-10T02:10 |
 
-## AMVGG completed trades: 138,653 total
+## AMVGG completed trades: 138,702 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 338 |
+| 2026-12-10 | 387 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 02:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:00 | **Caxarok_45641**: Diamond Ladybug, Water Rabbit | **Elmasinsano_392**: Fly-A-Pet Potion |
-| 02:00 | **ixslzz**: Hot Doggo (MFR), Zombie Wolf (MR), Unicorn Horn ×4, Water Rabbit (MFR) ×2, 2022 Birthday Party Horn | **giraffe3815**: African Wild Dog (NFR) |
-| 02:00 | **folkhappy1ove**: Hedgehog (R), Ride-A-Pet Potion ×2 | **nuggets0162**: Dalmatian (FR), Albino Monkey (FR) |
-| 02:00 | **stefkazzz**: Ride-A-Pet Potion, Gumball Caterpillar (NR), Paint Sealer ×2, Blue Cat (N) | **ya_slay5**: Pet Handler Pro Certificate |
-| 02:00 | **23emi578**: Strawberry Shortcake Bat Dragon (FR) | **folkhappy1ove**: Dalmatian (FR) |
-| 02:00 | **gavinmrgoon**: Hedgehog (R), Polar Bear (R), Spring Bunny Hood, Owlbear, Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3 | **folkhappy1ove**: Arctic Reindeer (NFR) |
-| 02:00 | **gongseni**: Fly-A-Pet Potion | **Demonized_Bagel**: Ride-A-Pet Potion ×2 |
-| 02:00 | **oo7446**: Turtle (MFR), Polar Bear (MFR), Cow (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **GENBENTLY**: Owl (FR) |
-| 02:00 | **ItzKiaraWithIce**: Skelicorn (N), Purrowl (N) | **jsvngou**: Lynx |
-| 02:00 | **kaylamicmi**: Rainbow Maker, Goat (MFR), Candicorn (NFR), Purrowl (MFR), Monkey (MFR), Golden Unicorn (MFR), Chihuahua (M) ×2, Deinonychus (MR), Malaysian Tapir (M), Black Widow (N), Dilophosaurus (MR), Dire Wolf (MR), Skelebat (M), Ice Cube (M), Pudding Cat (N), Aviator Hat | **3SLYOUSSEF**: Frost Dragon (FR) |
-| 02:00 | **MaxxieThePuppy**: Gargoyle (MFR), Border Collie (R), Cerberus (NFR), Harp Seal (NR), Field Mouse | **kaylamicmi**: Arctic Reindeer (FR) |
-| 02:00 | **KidzPlayzYT20**: Turtle (NFR), Cow (R) | **PugpunterZev**: Goose (FR), Goose (R), Ride-A-Pet Potion |
-| 02:00 | **selinamarcela20**: Fairytale Castle ×2 | **maybeperspective**: Fly-A-Pet Potion |
-| 02:00 | **xxxLeikeplas07xxx**: Caramelgeist ×2, Muskrat, Ezo Flying Squirrel ×3, Little Lamb ×2, Ms. Muffet, Princess Mare, Robot | **Dede_7dede**: Hooray |
-| 02:00 | **OBV_095**: Strawberry Tortle, Strawberry Hatchlings (R), Munchkin Cat | **Yakubiso**: Peppermint Penguin (FR) |
+| 02:11 | **Digital_Vampiaa**: Cheetah (NFR) | **TANSKlN**: Strawberry Hatchlings |
+| 02:11 | **cutdog1245**: Strawberry Shortcake Bat Dragon (FR), Kangaroo (R), Harp Seal (MFR), Spring Bunny Hood | **baysan59**: Cryptid (FR) |
+| 02:11 | **alina39482**: Pet Handler Pro Certificate | **clairesidentity**: S'mores Raccoon, Burger Bear |
+| 02:11 | **sweetn6thing**: Arctic Dusk Dragon (MFR) | **K1teess**: Alley Cat (MR) |
+| 02:11 | **kneesurgeryreminder**: Lion (NFR), Onza (M), Bakeneko (M) | **sweetn6thing**: Wooly Rhino (MFR) |
+| 02:11 | **AutoHasRisen**: Rainbow Maker | **SuperDragon22500**: Angel Wings, Tiny Wings, Pelican, Elf Hat ×3 |
+| 02:11 | **0BV1J3NN1E**: Sushi Penguin (MFR) | **xx_xxbummrr**: Unicorn Horn |
+| 02:11 | **deadlylifty**: Catte, Cattuccino | **Aloevvrae**: Ride-A-Pet Potion |
+| 02:11 | **bwyyann**: Shadow Dragon (NFR), Lion (MFR), Balloon Unicorn (FR) ×2, Cryptid (FR), Cryptid (R), Evil Unicorn (FR), Kangaroo (R) | **tropixallils**: Bat Dragon (NFR) |
+| 02:11 | **Holicomoestas2323**: Strawberry Hatchlings, Groundhog | **MiloLeDrink**: Great Pyrenees (MFR) |
+| 02:11 | **FruitcakeSEALS**: King Bee | **PolikSolik**: Stray Cat Dragon (N) |
+| 02:11 | **hii_itsari3**: Balloon Unicorn (NFR), Giant Panda (FR), Haetae, Elephant (FR), Goose, Candy Cane Snail (MFR) | **North_weastt**: Bat Dragon (FR), Cherry-On-Top |
+| 02:11 | **Sevendarkmoon**: Christmas Spirit (MFR) | **Microvains**: Fly-A-Pet Potion ×3 |
+| 02:11 | **flwuent**: Strawberry Shortcake Bat Dragon (MFR) | **l0velistars**: Cabbit (MFR) |
+| 02:11 | **girloverthere111**: Water Rabbit | **lemur_live**: Christmas Pudding House |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
