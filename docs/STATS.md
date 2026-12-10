@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 09:26 UTC by the scrape workflow._
+_Updated 2026-12-10 09:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 09:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 66,418 | 2026-12-10T09:25 |
-| elve | 30 | 116,354 | 2026-12-10T09:25 |
+| amvgg | 30 | 66,589 | 2026-12-10T09:30 |
+| elve | 30 | 116,378 | 2026-12-10T09:30 |
 
-## AMVGG completed trades: 139,598 total
+## AMVGG completed trades: 139,614 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 1,283 |
+| 2026-12-10 | 1,299 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 09:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:25 | **softie_piixie**: Pupcake (NFR), Elasmosaurus (MR), Ride-A-Pet Potion | **Cha13ty**: Gecko (MFR) |
-| 09:25 | **s1m4kk**: Skelicorn, Admin Abuse Egg | **6ghost66666**: Alicorn (N) |
-| 09:25 | **ojerico432**: Strawberry Shortcake Bat Dragon (NFR) ×2, Kangaroo (FR), Shark Puppy, Ride-A-Pet Potion | **l7y**: Frost Dragon (FR) |
-| 09:25 | **ojerico432**: Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (FR), Chocolate Chip Bat Dragon (R), Strawberry Shortcake Bat Dragon (R), Sea Slug (FR) | **l7y**: Frost Dragon (FR) |
-| 09:25 | **L0VINGLISSA**: Ginger Cat (R) | **venom_331010**: Great Pyrenees |
-| 09:25 | **Mr_Tigra31**: Fly-A-Pet Potion ×9 | **KimikoYuka**: Ride-A-Pet Potion ×17 |
-| 09:25 | **Lolxdbraez**: Lava Dragon (MFR) | **SHADOWY_abbys**: Grim Dragon (NFR) |
-| 09:25 | **giantstep33333**: Alpaca (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **franfrann09**: Mini Pig (R) |
-| 09:25 | **ieatsoupbarehands**: Golden Albatross (FR) | **Cha13ty**: Ride-A-Pet Potion |
-| 09:25 | **bibi04ep**: Peachick (MFR), Skelicorn (MR) | **feeling_sleepy55**: Horse (MFR) |
-| 09:25 | **JOSUEPROGAMERKANER**: Silverback Gorilla (NFR) | **ZF_adoptme123**: Monkey King (FR) |
-| 09:21 | **Lerixiss**: Monkey (MFR) | **Yupiterd**: Ride-A-Pet Potion ×4 |
-| 09:21 | **Cosveihl825**: Chihuahua ×18 | **VITAMINKA_YOU2**: Dragonfruit Fox |
-| 09:21 | **Ghxstlyr1n**: Ride-A-Pet Potion, Three Blind Mice (N) | **aiikorii**: Dango Penguins |
-| 09:21 | **larisochka_gudeeva98**: Lava Dragon (R) | **Laktozik1**: Kitsune (NFR) |
+| 09:30 | **sww_tea**: Strawberry Hatchlings ×2, Unicorn Horn, Blue Cat Ear Headphones, Ocelot (M) | **AesthetxcPeach**: Cabbit (FR), Munchkin Cat |
+| 09:30 | **AerialVix**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **Ameila12897**: Evil Unicorn (FR) |
+| 09:30 | **ToxicwrIdx**: Crystal Egg ×18 | **Vodpka**: Ride-A-Pet Potion |
+| 09:30 | **AsianIceCold**: Parrot (FR), Scarebear (MFR), Elephant (FR), Ride-A-Pet Potion ×2 | **Diablita_kunxd20**: Owl (FR) |
+| 09:30 | **NoobToNorthernLands**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **kartoska_123LOL**: Strawberry Tortle |
+| 09:30 | **Laktozik1**: Ice Golem (FR), Llama (FR) | **afissamuzfirah**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 09:30 | **p001torich**: Classic Trade Stand ×5 | **afissamuzfirah**: Fly-A-Pet Potion |
+| 09:30 | **p001torich**: Magic House Door ×2 | **afissamuzfirah**: Ride-A-Pet Potion |
+| 09:30 | **glittrswan**: Ride-A-Pet Potion ×2, Kitty Biscuit | **sorrowpage**: Dire Wolf (M) |
+| 09:30 | **glittrswan**: Ride-A-Pet Potion | **florence_23111**: Love Bird (N) |
+| 09:30 | **qlltm**: Chocolate Chip Bat Dragon (FR) | **OflineGirlx**: Sakura Spirit, Siamese Cat (FR), Candicorn (R), Campfire Stories Mega Neon Paint |
+| 09:30 | **florence_23111**: Alley Cat (MFR), Lion (FR), Pet Handler Pro Certificate | **Jaji697431**: Rainbow Maker |
+| 09:30 | **ZolotayKoshechka**: Jacobin Pigeon (M), Skelicorn (R), Clockwork Mouse ×4 | **Bibisiwan**: Ride-A-Pet Potion |
+| 09:30 | **roblox_user_3388877842**: Peppermint Penguin (R), Kangaroo (FR), Ride-A-Pet Potion | **florence_23111**: Strawberry Shortcake Bat Dragon (FR) |
+| 09:30 | **gyov_2008**: Crystal Egg ×18 | **KAKAXA_294**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
