@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 06:30 UTC by the scrape workflow._
+_Updated 2026-12-10 06:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 06:30 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 61,043 | 2026-12-10T06:30 |
-| elve | 30 | 107,222 | 2026-12-10T06:30 |
+| amvgg | 30 | 61,329 | 2026-12-10T06:40 |
+| elve | 30 | 107,966 | 2026-12-10T06:40 |
 
-## AMVGG completed trades: 139,253 total
+## AMVGG completed trades: 139,265 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 938 |
+| 2026-12-10 | 950 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 06:30 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:40 | **slcwcup**: Pig (R) | **CUTE_120617**: Kitsune (MFR) |
+| 06:40 | **Gonzpro5858**: Turtle (FR), Ride-A-Pet Potion | **tremac755**: Mermicorn (FR) |
+| 06:40 | **Ali_12xx1**: Golden Lettuce | **Pilgrimsk**: Golden Albatross (R), Cobra (R), Cobra, Kitsune ×2 |
+| 06:40 | **Error_606384**: Ezo Flying Squirrel ×18 | **ki1wilov**: Fly-A-Pet Potion |
+| 06:40 | **unki_swagerr**: Crow (FR), Cow (R), Border Collie (R), Brown Bear (R) | **00099hh1**: Owl (FR) |
+| 06:40 | **00099hh1**: Border Collie (R) | **miko_nyaw01**: Shark Puppy (FR), Ride-A-Pet Potion |
+| 06:40 | **MinhLovesFurriess**: Pig (FR) | **tipp2x**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
+| 06:40 | **FALSE_RAINBOW**: Peppermint Penguin (FR) | **emily_2912**: Cabbit (FR) |
+| 06:40 | **muniradypa**: Rhino | **DwWsHZ_2003**: Ride-A-Pet Potion |
+| 06:40 | **muniradypa**: Happy Duckling ×2 | **DwWsHZ_2003**: Ride-A-Pet Potion |
+| 06:35 | **usingforamvgg44**: Glacier Kitsune (R) | **Alphawolf828210**: Christmas Pudding Pup |
+| 06:35 | **thesef4ngs**: Goat, Fly-A-Pet Potion, Strawberry Hatchlings (R) | **4532Piggy**: Unicorn Horn |
 | 06:30 | **awrriah**: Cryptid (NFR), Cryptid (FR), Chocolate Chip Bat Dragon (FR) | **bigsonicfanever8**: Haetae (NFR) |
 | 06:30 | **Sirswagalishsus**: Munchkin Cat (NFR), Fly-A-Pet Potion ×2 | **sdean716**: Kangaroo (NFR) |
 | 06:30 | **gamingwithfika2019**: 2022 Birthday Party Hat, Cherry-On-Top | **iigr1z2ly**: Strawberry Shortcake Bat Dragon (FR) |
-| 06:30 | **CHILL_Raven2020725**: Giant Panda, Mini Schnauzer (MR), Ghost Dog (MR), Royal Mistletroll, Irish Water Spaniel, Border Collie (R) | **ImtheOGplug34**: Owl (FR) |
-| 06:30 | **cutesyiza**: Tuxedo Cat (MFR) | **LiamFaye**: Unicorn Horn |
-| 06:30 | **Nik6329c**: Ride-A-Pet Potion | **dquispe1984**: Bobageist (M) |
-| 06:30 | **II_mikslvx**: Yeti (N) | **balen_112**: Tuxedo Cat, Red Sand Dollar, Kiwi |
-| 06:30 | **Dys_l3x**: Goose (FR) | **wjredmind**: Toaster Hat, Tiny Wings, Spring Bunny Hood ×3 |
-| 06:30 | **pairofdogs2018**: Tortuga de la Isla (N), Moonbeam Peacock (R), Fly-A-Pet Potion | **Sirswagalishsus**: Peppermint Penguin |
-| 06:30 | **isle_123123**: Arctic Reindeer (NFR), Chihuahua (MFR) | **mzhxmed**: Cryptid (FR) |
-| 06:30 | **LORDZ_999**: Green Butterfly (MFR) | **eltilin_913**: 2D Doggy (MFR) |
-| 06:30 | **LORDZ_999**: Puffin (MFR), Lava Wolf (MFR), Mecha Meow (MFR) | **Founder_2012**: Cryptid (FR) |
-| 06:30 | **bigstar19902**: Ezo Flying Squirrel ×15 | **igvxruu**: Ride-A-Pet Potion |
-| 06:30 | **nasoc93**: Jester Dragon (R), Spring Bunny Hood, Glormy Dolphin (N), Catte | **dnei30fast**: Strawberry Hatchlings |
-| 06:30 | **ToxicwrIdx**: Crystal Egg ×18 | **Catsdogsandblogs**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
