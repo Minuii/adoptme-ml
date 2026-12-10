@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 07:46 UTC by the scrape workflow._
+_Updated 2026-12-10 07:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 07:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 63,389 | 2026-12-10T07:45 |
-| elve | 30 | 111,136 | 2026-12-10T07:46 |
+| amvgg | 30 | 63,697 | 2026-12-10T07:55 |
+| elve | 30 | 111,871 | 2026-12-10T07:55 |
 
-## AMVGG completed trades: 139,385 total
+## AMVGG completed trades: 139,413 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 1,070 |
+| 2026-12-10 | 1,098 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 07:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:45 | **rasediva**: Pet Handler Pro Certificate | **Yurika_Xleb**: Cherub Chipmunk (M), Golden Griffin, Gumball Caterpillar (N) |
-| 07:45 | **doyourmathworks**: Ride-A-Pet Potion | **chhgjgfsd**: S'mores Raccoon |
-| 07:45 | **angelbvnnis**: Snow Monkey (MR), Peppermint Penguin (F), Munchkin Cat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **pesnyaups9**: Munchkin Cat (MFR) |
-| 07:45 | **cutestpuppi123**: Cryptid (NFR), Strawberry Shortcake Bat Dragon (NFR), Candicorn (R) | **koeinaway1**: Strawberry Shortcake Bat Dragon (MFR) |
-| 07:45 | **Joannescholar122**: Stygian Owl (M), Red Panda Ducky (M) | **cinamonroll_girls0**: Ride-A-Pet Potion |
-| 07:45 | **poortorichday32**: Spring Bunny Feet, Spring Bunny Nose, Zombie Wolf (NR), Puptune (M) | **o8ayn**: Pupcicle (MFR) |
-| 07:45 | **axyelax**: Strawberry Hatchlings | **Headless_143**: Tiny Wings |
-| 07:45 | **xezviii**: Giraffe Backpack | **florence_23111**: 2022 Birthday Cake, Unicorn Horn, Tiny Wings |
-| 07:45 | **clarkkent_s0**: Cow (FR), Fly-A-Pet Potion | **THOLING1232**: Fairy Bat Dragon (FR), Vampire Dragon (FR), Christmas Pudding Pup |
-| 07:45 | **f8cyber**: Pineapple Owl, Happy Duckling | **polinchhikk**: Ride-A-Pet Potion ×3 |
-| 07:45 | **c4tissi**: Ride-A-Pet Potion | **LeiruuSo**: Tealwood Monster ×10 |
-| 07:45 | **XxkylaxX_Cutee**: Puptune (N) | **11kiradog**: Fly-A-Pet Potion |
-| 07:45 | **cutesyxkai**: Cow (FR) ×2, Tiny Wings | **kroko182**: Giraffe Backpack, Siamese Cat (FR) |
-| 07:45 | **Wolfie_GAcha00**: Cuddly Candle (NFR) | **Xxxcottoncandyxx223**: Polar Bear |
-| 07:45 | **pantalonefan**: Snow Cat (M), Aye Aye (M), Kiwi Kiwi | **cat_cheek158**: Ride-A-Pet Potion |
+| 07:50 | **dirppyunicorn**: Strawberry Shortcake Bat Dragon (NFR), Dragonfruit Fox, Latte Kitsune | **rip_indra12345678912**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR) |
+| 07:50 | **EMI_PaNDAYT03**: Pupcicle | **9Bunny6498**: Ezo Flying Squirrel ×5 |
+| 07:50 | **milanka_moloko111**: Striped Eggy (N) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 07:50 | **Stefanie_est**: Polar Bear (NFR), Arctic Dusk Dragon (NFR) | **fghbsdbjypsfjd**: Fairy Bat Dragon (FR) |
+| 07:50 | **karamelka486**: Hare (NFR) | **leahlikesmarshmallow**: Fly-A-Pet Potion ×7 |
+| 07:50 | **penideater**: Ride-A-Pet Potion | **XxSnowtinexX**: Dragonfly ×16 |
+| 07:50 | **ssuinzx**: Turtle, Pig (R), Fly-A-Pet Potion ×2, Golden Albatross (FR) | **WGHIEJ80**: Kangaroo (NFR) |
+| 07:50 | **mira112709**: Ezo Flying Squirrel | **caswithyg**: Teddy Bear Friend ×3 |
+| 07:50 | **MrTw1nkleT0e**: Sushi Penguin | **Vexvzr**: King Bee |
+| 07:50 | **Kathlyne450000**: Glormy Leo (MFR) | **Tw1zz11y**: Mermicorn (R), Shark Puppy (FR), Shark Puppy (R), Crocodile (FR), Ghost Bunny (NR) |
+| 07:50 | **osamuonigirimiya**: Crow (MFR), Rain Cloud Hat | **Jdjdnx269**: Owl (NFR), Balloon Unicorn (NFR) |
+| 07:50 | **Cosveihl825**: Chihuahua ×18 | **letsgaurrbro**: Dragonfruit Fox |
+| 07:50 | **skyeeeeeeeee_999**: Evil Unicorn (FR), Arctic Reindeer (FR), Ride-A-Pet Potion ×2 | **Oliver20717**: Crow (FR) |
+| 07:50 | **1x130O**: Queen Bee (MFR) | **luvqx4**: Llama (MFR) |
+| 07:50 | **reysabrita**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4, Pet Handler Pro Certificate, Pupcicle (N) | **luvqx4**: Giant Cheetah Mount |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
