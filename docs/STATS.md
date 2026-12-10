@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 00:55 UTC by the scrape workflow._
+_Updated 2026-12-10 01:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 00:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 50,104 | 2026-12-10T00:55 |
-| elve | 30 | 89,845 | 2026-12-10T00:55 |
+| amvgg | 30 | 50,265 | 2026-12-10T01:00 |
+| elve | 30 | 89,898 | 2026-12-10T01:01 |
 
-## AMVGG completed trades: 138,486 total
+## AMVGG completed trades: 138,487 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 171 |
+| 2026-12-10 | 172 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,6 +39,7 @@ _Updated 2026-12-10 00:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:00 | **elproXD_7v7**: Hooray ×8 | **1042456linfo**: Fly-A-Pet Potion |
 | 00:55 | **P50**: Crystal Egg ×16 | **spider504423**: Peahen |
 | 00:55 | **Sksisisisiskskjssja**: 2022 Uplift Butterfly (FR), Woolly Mammoth (R) | **hi30o10**: Ride-A-Pet Potion |
 | 00:55 | **rowletgamig**: Strawberry Shortcake Bat Dragon (NFR), Mini Pig, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Cosmo_syx**: Parrot (FR) |
@@ -53,7 +54,6 @@ _Updated 2026-12-10 00:55 UTC by the scrape workflow._
 | 00:50 | **floppa_elgatu**: Monkey King Crown, Love Letter | **MyacountJohnwcrtba**: Ride-A-Pet Potion |
 | 00:50 | **rabbits48484**: Mini Pig (MFR), Tiny Wings, Honey Badger (NR) | **NathanPlayz83**: Strawberry Tortle (MFR), Fairy Bat Dragon (MFR) |
 | 00:50 | **TheDragoDogInACloudy**: Sugar Glider (R) | **Iisaya_9**: Strawberry Hatchlings ×2, Fly-A-Pet Potion ×3, Amethyst Skies Mega Neon Paint |
-| 00:50 | **davidlover12346**: Ezo Flying Squirrel (M), Ezo Flying Squirrel (N) | **MHE_HUEVO1**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
