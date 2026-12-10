@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 10:01 UTC by the scrape workflow._
+_Updated 2026-12-10 10:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 10:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 67,474 | 2026-12-10T10:00 |
-| elve | 30 | 117,962 | 2026-12-10T10:01 |
+| amvgg | 30 | 67,769 | 2026-12-10T10:11 |
+| elve | 30 | 118,647 | 2026-12-10T10:10 |
 
-## AMVGG completed trades: 139,665 total
+## AMVGG completed trades: 139,678 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 1,350 |
+| 2026-12-10 | 1,363 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 10:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:11 | **fields_190190**: Frost Fury (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **5A2here**: Strawberry Hatchlings |
+| 10:11 | **katypllays**: Panda, Maine Coon (FR), Business Monkey | **dfrj_t**: Pet Handler Pro Certificate |
+| 10:06 | **L3mon_Pl4ys**: Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon, Fairy Bat Dragon (NFR), Fairy Bat Dragon (FR) ×2 | **Artem_21a2**: Owl (NFR) |
+| 10:06 | **jeonmarlay97**: Ride-A-Pet Potion | **mm2_cinimaroll**: Dire Stag |
+| 10:06 | **ktchamdaan**: Crow (MFR), Bat Dragon (FR), Elephant (NFR), Fly-A-Pet Potion ×2 | **wskdaks**: Bat Dragon (NFR) |
+| 10:06 | **ropeiommmm**: Crow (FR), Pig, Puffer Fish (FR) | **Klaraschule**: Balloon Unicorn (FR) |
+| 10:06 | **MysticHunter_Beast61**: Elephant (FR), Hare (NFR), Cupid Dragon (R), Fly-A-Pet Potion ×6, Spring Bunny Hood | **yusokini25**: Strawberry Shortcake Bat Dragon (FR) |
+| 10:06 | **AsianIceCold**: Siamese Cat (NR) | **Tris_someone**: Strawberry Shortcake Bat Dragon (FR) |
+| 10:06 | **rhian_nn08**: Bready Necklace, Cheese Hat | **skdjq89**: Thinking Hat |
+| 10:06 | **ysaazik_0**: Strawberry Shortcake Bat Dragon (NFR), Cabbit (R), Ride-A-Pet Potion | **SU4PY_1**: Siamese Cat (MFR) |
+| 10:06 | **dhusjsbshdhsj**: Fairy Bat Dragon (FR), Fallow Deer, Rose Dragon (R), Harp Seal, Fly-A-Pet Potion, Ride-A-Pet Potion, Mochi Meow, Teddy Bear Friend | **numbedsorrow**: Goose (FR) |
+| 10:06 | **miko_nyaw01**: Red Dutch Guinea Pig, Ride-A-Pet Potion ×2 | **squidthem**: Many Mackerel |
+| 10:06 | **salememitskiano**: Strawberry Hatchlings (FR), Ram (NR) | **Not_CupcakeCrystal**: Candicorn (R), Dango Penguins |
 | 09:55 | **Lola242532**: Strawberry Shortcake Bat Dragon (R), Cow (FR), Cabbit (FR) | **exlopal**: Strawberry Shortcake Bat Dragon (NFR) |
 | 09:55 | **Inclemnc**: Flamingo (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **tsmovrol**: Honey Badger (NFR) |
-| 09:55 | **h4_cd**: Fly-A-Pet Potion | **LeiruuSo**: Tealwood Monster ×18 |
-| 09:55 | **h4_cd**: Pet Handler Pro Certificate | **LeiruuSo**: Tealwood Monster ×18 |
-| 09:55 | **Diablita_kunxd20**: Strawberry Shortcake Bat Dragon (R) | **nekodolka3**: Kangaroo (FR), Candicorn (FR), Arctic Fox, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 |
-| 09:55 | **gojosleftshoe01**: Munchkin Cat (R), Many Mackerel, Spring Bunny Hood | **squidthem**: Kangaroo (FR) |
-| 09:55 | **Michaelsfat**: Cryptid (FR), Chihuahua ×3 | **AL0HALILYY**: Angel Wings, Halo, 2022 Birthday Party Hat, 2022 Birthday Party Horn |
-| 09:50 | **Shashlichok_pts**: Goose (R), Candicorn (R) | **Tris_someone**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion |
-| 09:50 | **loki_ki0**: Ring-Tailed Lemur (NFR) | **Xxmelek_123xX**: Candyfloss Chick (R) |
-| 09:50 | **KotMonster7**: Caterpillar, Shark Puppy | **COOK_hani**: Siamese Cat (FR) |
-| 09:50 | **Lil1chka1**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **Kayla_frog45**: Peppermint Penguin (FR) |
-| 09:50 | **cocos_nikki**: Cabbit (FR) | **L3yxa1**: Dragonfruit Fox (M), Chihuahua (MR), Alley Cat, Tutu |
-| 09:50 | **Milalsha_money**: Catte (R) | **Paifrennnn**: Ride-A-Pet Potion |
-| 09:50 | **afissamuzfirah**: Fly-A-Pet Potion | **Laktozik1**: Ram (R) |
-| 09:50 | **afissamuzfirah**: Fly-A-Pet Potion ×2 | **Laktozik1**: Lava Wolf (R), Gaelic Fae (R) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
