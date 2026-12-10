@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 15:46 UTC by the scrape workflow._
+_Updated 2026-12-10 15:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 15:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 78,912 | 2026-12-10T15:45 |
-| elve | 30 | 138,323 | 2026-12-10T15:46 |
+| amvgg | 30 | 79,282 | 2026-12-10T15:55 |
+| elve | 30 | 139,255 | 2026-12-10T15:55 |
 
-## AMVGG completed trades: 140,779 total
+## AMVGG completed trades: 140,824 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 2,464 |
+| 2026-12-10 | 2,509 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 15:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:45 | **hygra0**: Indian Leopard (N) | **AesthetxcPeach**: Ezo Flying Squirrel ×14 |
-| 15:45 | **Girliejuststfu**: Frost Unicorn (FR) | **ariadna_grey**: Butter Knife, Spring Bunny Hood ×2, Fly-A-Pet Potion |
-| 15:45 | **Ledy_pro**: Dragonfruit Fox | **Yurika_Xleb**: Fly-A-Pet Potion |
-| 15:45 | **RoseGold_101010**: Jekyll Hydra (FR), Turtle, Skelicorn (N) | **Factghq2**: Strawberry Shortcake Bat Dragon (FR) |
-| 15:45 | **LlLITHH_00**: Ride-A-Pet Potion ×5 | **kostia329068**: Aussie Egg |
-| 15:45 | **iixdani784**: Ride-A-Pet Potion, Paint Sealer ×2 | **MRRIGHT9111**: Dragonfruit Fox |
-| 15:45 | **xxppzziiff0033**: Pet Handler Pro Certificate ×4 | **vxm4rz**: Cozy Cabin |
-| 15:45 | **XxkylaxX_Cutee**: Dire Wolf (NF) | **1Niosha2**: Ride-A-Pet Potion ×2 |
-| 15:45 | **andrii911706**: Fly-A-Pet Potion ×2, Husky | **lipton_milksh**: Goldhorn (NFR) |
-| 15:45 | **lipton_milksh**: Ride-A-Pet Potion | **im_crazy302**: Maine Coon (R) |
-| 15:45 | **dinner_bfisher568**: Siamese Cat (MFR) | **lyeinjune**: Fairy Bat Dragon (FR) ×6 |
-| 15:45 | **qlltm**: Cabbit (FR), Flamingo (FR) | **P01ina235**: Dalmatian (FR) |
-| 15:45 | **rbxnastyw**: Strawberry Hatchlings, Sheeeeep, Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **nraleci**: Ice Cream Cone Hat, Snowball Pet (MR) |
-| 15:45 | **01iixEndii**: Diamond Hamster (MFR), Tiny Wings, Dragonfruit Fox (MFR) | **toti_6394**: Shrew (MFR) |
-| 15:45 | **IMAO_Kiy23ALT**: Ice Cream Cone Hat, Strawberry Hatchlings, Snowball Pet (MR) | **nraleci**: Dragonfruit Fox (MR), Ride-A-Pet Potion |
+| 15:55 | **GLOB4L_W4RM1NG**: Glacier Kitsune (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **olddeathcore**: Jester Dragon (MFR) |
+| 15:55 | **XxLimonXx89**: Chihuahua (N), Chihuahua ×3, Royal Desert Egg, Endangered Egg ×2 | **zeusito201**: Biodome Home |
+| 15:55 | **EMYY20122**: Unicorn (NFR), Penguin (R), Pangolin (M) | **larrr_41**: Frost Fury (FR) |
+| 15:55 | **omerbcen542009**: Evil Unicorn (FR), Cabbit (FR) | **RILPLUS**: African Wild Dog (FR) |
+| 15:55 | **ToxicwrIdx**: Crystal Egg ×18 | **anitis_baby**: Ride-A-Pet Potion |
+| 15:55 | **puppyplayz198**: Cabbit (MFR), Unicorn Horn, 2022 Birthday Cake | **XxChoco_WhitebunnyxX**: Mini Pig (MFR), Crystal Egg ×6 |
+| 15:55 | **iilBlox_k4wan**: Elephant (FR) | **lxnxlyXfrxvxr**: Unicorn ×17 |
+| 15:55 | **roblox_user_8676283275**: Siamese Cat (MFR), Ride-A-Pet Potion | **mariellastarpets**: Rose Dragon (MFR), Meerkat (MFR), Chihuahua (MFR) |
+| 15:55 | **Legion_Army15**: Ezo Flying Squirrel ×18 | **Flowzer_123**: Fly-A-Pet Potion |
+| 15:55 | **0BV10USLYMAISYX0**: Strawberry Shortcake Bat Dragon (FR) ×2, Border Collie | **Mama_mama978**: Alpaca (NFR) |
+| 15:55 | **hollie1911**: Mini Pig (FR), Sugar Glider (FR), Cow (NFR) | **vv00lo**: African Wild Dog (FR) |
+| 15:55 | **AvaNari2010**: Munchkin Cat (R) | **TYTKOT01**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Sweetheart Rat, Count Slothula, Alley Cat, French Bulldog |
+| 15:55 | **cake2014929**: Purrowl, Three Blind Mice | **luzz_45637827**: Clockwork Mouse, Teddy Bear Friend, Fairytale Egg |
+| 15:55 | **fatnekoi**: Dango Penguins ×2 | **lipton_milksh**: Ride-A-Pet Potion ×2 |
+| 15:51 | **zakytakynooob**: Cassowary (MFR), Ermine (MFR), Sushi Penguin | **olddeathcore**: Sweetheart Rat (MFR), Goldfish (MFR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
