@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 08:31 UTC by the scrape workflow._
+_Updated 2026-12-10 08:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 08:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 64,744 | 2026-12-10T08:30 |
-| elve | 30 | 113,377 | 2026-12-10T08:30 |
+| amvgg | 30 | 65,066 | 2026-12-10T08:40 |
+| elve | 30 | 114,137 | 2026-12-10T08:40 |
 
-## AMVGG completed trades: 139,501 total
+## AMVGG completed trades: 139,513 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 1,186 |
+| 2026-12-10 | 1,198 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 08:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:40 | **izumii_yuna**: Ride-A-Pet Potion | **xiparo**: Dango Penguins |
+| 08:40 | **karamelka486**: Cupid Dragon (NFR), Ride-A-Pet Potion | **j2v73r**: Sugar Glider (FR) |
+| 08:40 | **shotvzn**: African Wild Dog (FR), Otter | **BeMines_Baby6**: Goose (FR), Hot Doggo (R), 2022 Birthday Party Hat, Halo, Unicorn Horn, Jellyfish (R) |
+| 08:40 | **csg8f**: Slime (MFR) | **veroNIKA_star016**: Border Collie (R), Rock (MFR), Shrew (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 |
+| 08:40 | **KsuKsuVzlomali**: Orca (N), Diamond Griffin, Parakeet (N), Purrowl, Camel (N), Moonpine, Zeopod, Ox, Ratatoskr, Ginger Cat, Starfish, Beluga Whale, Snorgle, Robot, Swordfish, Mummy Spider, Pink Dog, Gold Mahi Mahi | **Zombie201597**: Ride-A-Pet Potion |
+| 08:40 | **kiitty_qx**: Pupcicle | **khalisa5B**: Paint Sealer ×3, Retired Egg ×2 |
+| 08:40 | **11Bysinka11**: Candyfloss Chick (FR) | **m3rllw**: Kangaroo (FR), Ride-A-Pet Potion |
+| 08:40 | **PinkiePieLoverr0**: Drake (MR) | **qeruigo**: Cake Friend (MFR) |
+| 08:35 | **f1lenrazE**: Chocolate Dutch Guinea Pig, Ride-A-Pet Potion, Snowman (N) | **meagean123**: Diamond King Penguin (R) |
+| 08:35 | **BaconManBest128**: Alley Cat (MR) | **dreamcatchers091**: Dragonfruit Fox (MR), Arctic Dusk Dragon (NR), Koala (MFR), Copycat (R) |
+| 08:35 | **karamelka486**: Irish Water Spaniel (R) | **LoriDreamy123**: Fly-A-Pet Potion ×4 |
+| 08:35 | **CrosS3dz**: Mini Pig (FR) ×2, Dalmatian (FR) ×3, Fly-A-Pet Potion ×8 | **wskdaks**: Frost Dragon (FR) |
 | 08:30 | **WHOISY4NAA**: Fly-A-Pet Potion ×3 | **malachaieva**: Fallow Deer |
 | 08:30 | **Cosveihl825**: Chihuahua ×18 | **pastelcerealz**: Dragonfruit Fox |
 | 08:30 | **killer100y78**: 2022 Birthday Party Hat | **Catnio0**: Jester Dragon (NFR), Ride-A-Pet Potion ×2 |
-| 08:30 | **Ddwkfmr**: Cow (FR) ×2, Turtle (FR) ×2, Kangaroo (FR) ×4, Crocodile (FR) | **Xx_WRAITHINFERNOSONI**: Evil Unicorn (FR), Fairy Bat Dragon (NFR), Fairy Bat Dragon (FR) ×2, Midnight Dragon |
-| 08:30 | **Sproutzerz**: Mini Pig (MFR), Velocirooster (MFR), Chocolate Chip Bat Dragon (FR), Zombie Wolf (MFR), Werewolf (FR) | **pairofdogs2018**: African Wild Dog (NFR) |
-| 08:30 | **5689kgf02**: Chimera | **Bow_trader**: Racetrack House, Santa's Helper Stroller, Froggy Stroller ×4 |
-| 08:30 | **finik4901**: Mini Pig (FR), Fly-A-Pet Potion | **NOBIIIEEE11**: Chocolate Chip Bat Dragon (FR) |
-| 08:30 | **AccountMadeIn20242**: Balloon Unicorn (NFR), Halo, Rain Cloud Hat | **kayzilea**: Giant Panda (NFR) |
-| 08:30 | **Ashley089556**: Chihuahua ×8 | **CUP1DSFRI3ND**: Ride-A-Pet Potion ×2 |
-| 08:30 | **Ashdorae**: Crystal Egg ×18 | **CutiePieLuna780**: Ride-A-Pet Potion |
-| 08:25 | **bloodymedsss**: Chocolate Chip Bat Dragon (FR) ×6 | **NOBIIIEEE11**: Frost Dragon (FR) |
-| 08:25 | **unlimited_food**: Strawberry Shortcake Bat Dragon (R), Ride-A-Pet Potion | **Diablita_kunxd20**: Strawberry Shortcake Bat Dragon (FR) |
-| 08:25 | **dvmbliz**: 2022 Birthday Party Horn, Spring Bunny Hood ×2 | **Ru36755**: Unicorn Horn |
-| 08:25 | **Ru36755**: Pancake Stack, Pink Cat Ear Headphones, Banana Hat, Pink Heart Glasses, Puffin, Husky, Lamb, Fly-A-Pet Potion, Count Slothula, Icy Porcupine (N), Strawberry Hat, Burger Boots | **princess_pizzanice**: Kangaroo (FR) |
-| 08:25 | **CrosS3dz**: Turtle (NFR) ×2, Peppermint Penguin (FR), Rainbow Maker ×2 | **creomant2**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
