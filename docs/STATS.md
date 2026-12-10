@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 11:31 UTC by the scrape workflow._
+_Updated 2026-12-10 11:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 11:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 70,300 | 2026-12-10T11:30 |
-| elve | 30 | 122,913 | 2026-12-10T11:30 |
+| amvgg | 30 | 70,617 | 2026-12-10T11:40 |
+| elve | 30 | 123,664 | 2026-12-10T11:40 |
 
-## AMVGG completed trades: 139,901 total
+## AMVGG completed trades: 139,904 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 1,586 |
+| 2026-12-10 | 1,589 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,6 +39,9 @@ _Updated 2026-12-10 11:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:35 | **witheringflwer**: Silverback Gorilla (N), Cryptid (FR) | **GeneralPatrick_14**: Strawberry Shortcake Bat Dragon (FR) ×2 |
+| 11:35 | **Dinabym100**: Matcha Cat, Copycat (FR) | **Sashime_148**: Arctic Fox (FR) |
+| 11:35 | **zzzzzxxxxxwr9**: Stygian Owl, Donkey (N), Zebra (N), Mrs. Whiskerpips, Mr. Whiskerpips, Dog (N), Jacobin Pigeon (N), Cattuccino, Pine Marten, Admin Abuse Box ×2 | **so_funnylike**: Ride-A-Pet Potion |
 | 11:30 | **24kk_Zayyy**: Sushi Penguin | **Sillykily0**: Crystal Egg ×16 |
 | 11:30 | **bigstar19902**: Ezo Flying Squirrel ×12 | **EvilSwanLake**: Ride-A-Pet Potion |
 | 11:30 | **baophuonghan**: Dango Penguins | **molqrx**: Dragonfruit Fox |
@@ -51,9 +54,6 @@ _Updated 2026-12-10 11:31 UTC by the scrape workflow._
 | 11:30 | **Asia_lies**: Christmas Pudding Pup (NFR), Ring-Tailed Lemur (R), Chocolate Dutch Guinea Pig | **VortexKrakenB248**: Kangaroo (FR) |
 | 11:30 | **mamawibi6772**: Jellyfish (NFR) | **VortexKrakenB248**: Alpaca (FR) |
 | 11:30 | **LoriDreamy123**: Cryptid (FR), Fairy Bat Dragon (FR), Candyfloss Chick (FR) | **briqxxz**: Crow (FR) |
-| 11:30 | **vrqaxs**: Copycat (N) | **cookie8fox**: Copycat ×4 |
-| 11:26 | **disparadact**: Chocolate Chip Bat Dragon (NFR), Puffer Fish (N) | **German_Spyder2k**: Lion Cub (MFR), Tiny Wings |
-| 11:26 | **bbyXjungkookies**: Unicorn (N), Capricorn (R), Chocolate Chow-Chow, Stars Egg ×2, Duck Scooter, Diamond Egg, Robo Dog (R), Dracula Parrot, Kitsune (R), Ice Queen Sleigh, Gargoyle, Candyfloss Mega Neon Paint, Admin Abuse Egg ×5 | **Zukosaysloveurself**: Strawberry Hatchlings |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
