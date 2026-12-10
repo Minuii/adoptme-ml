@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 23:25 UTC by the scrape workflow._
+_Updated 2026-12-10 23:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 23:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 94,963 | 2026-12-10T23:25 |
-| elve | 30 | 165,111 | 2026-12-10T23:25 |
+| amvgg | 30 | 95,134 | 2026-12-10T23:30 |
+| elve | 30 | 165,131 | 2026-12-10T23:30 |
 
-## AMVGG completed trades: 142,592 total
+## AMVGG completed trades: 142,606 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 4,277 |
+| 2026-12-10 | 4,291 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 23:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:30 | **DisneySideMilli**: Cow (NFR), Golden Lettuce | **m1keeva9**: Cow (FR), Turtle (FR), Elephant (FR) |
+| 23:30 | **SprksTyy**: Teddy Bear Friend (M) ×2 | **MHE_HUEVO1**: Fly-A-Pet Potion |
+| 23:30 | **Haipookie26**: Gemstone Egg | **MamaB131622**: Cattuccino (N) |
+| 23:30 | **ebrookes2020**: Owl (FR) | **Jhonell_ROBLOX**: Balloon Unicorn (FR), Elephant (NR), Pig |
+| 23:30 | **doluvie**: Chimera (R), Thunderfisher (N), Hopbop, Fairytale Egg ×6 | **Wolf_Dragun**: Ride-A-Pet Potion |
+| 23:30 | **Mya_strawberryz**: Owl (NFR), Matcha Cat (NR), Alley Cat (N), Dango Penguins (N) | **MrToy40**: Balloon Unicorn (NFR) |
+| 23:30 | **ZOliverTurboz**: Frost Dragon (FR), Alpaca | **disapp6ar**: Arctic Reindeer (MFR), Jester Dragon (NFR) |
+| 23:30 | **kekeasd1**: Bobageist (N), Budgie Witch (N), Thunderfisher (N), Clubtail Dragonfly (N), Tarantula (N), Winter Fawn (N), Ocelot (N), Mexican Wolf (N), Diamond Egg, Ginger Cat (R) | **luciafia**: Ride-A-Pet Potion ×2 |
+| 23:30 | **tw1nke_1**: Cabbit | **skyeszhi**: Slime (MFR) |
+| 23:30 | **Lolca20089**: Cerberus (NFR), Ride-A-Pet Potion | **Halaaa7397**: Husky (NFR) |
+| 23:30 | **glitterhairdust**: Strawberry Hatchlings (NR) | **Gamerqueen1255**: Strawberry Tortle ×3 |
+| 23:30 | **endgame0551**: Frost Dragon (FR) | **AutoHasRisen**: Turtle (FR) ×8, Cow (FR) |
+| 23:30 | **IloveLeoxd**: Kangaroo (NFR), Kangaroo (FR) | **cuentasvacas4**: Turtle (NFR), Spring Bunny Hood |
+| 23:30 | **NotSweatyOnion**: Strawberry Shortcake Bat Dragon (FR) | **aeiiqxo**: Turtle (FR) ×2, Ride-A-Pet Potion ×2 |
 | 23:25 | **The1AndOnlyClyde**: Undead Jousting Horse (NFR) | **TANSKlN**: Copycat (MFR) |
-| 23:25 | **FRE4KS4TN1GHT**: Blue Cat (M) | **Bow_trader**: Christmas Pudding House |
-| 23:25 | **tearsthatremain**: Caramelgeist (M), Poodle (M) | **luciafia**: Ride-A-Pet Potion |
-| 23:25 | **Realunbothrd**: Crystal Egg ×16 | **afterIoveee**: Ride-A-Pet Potion |
-| 23:25 | **Dulix16**: Shadow Dragon (FR), Turtle (FR), Fly-A-Pet Potion | **EmiXMisty**: Owl (NFR), Evil Unicorn (FR) |
-| 23:25 | **zofia1247**: Strawberry Shortcake Bat Dragon (NFR) ×2, Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Pancake Stack | **Siimplyxlizzie**: Arctic Reindeer (MFR) |
-| 23:25 | **enero29266**: Wooly Rhino (NFR) | **cuteisabella54567**: Caelum Cervi (FR) |
-| 23:20 | **00099hh1**: Cow (R) | **astra_ww8**: Kangaroo (FR), Lion (FR) |
-| 23:20 | **vampixxx00**: Cryptid (FR) | **Austa_675**: Dalmatian (FR), Mini Pig (FR) |
-| 23:20 | **vanillybunni**: Ride-A-Pet Potion ×3 | **nnk_ill**: Easter Bunny (MR) |
-| 23:20 | **Winniethepou101**: Strawberry Shortcake Bat Dragon (FR) ×2 | **fercita1783**: Cryptid (FR) |
-| 23:20 | **Diablita_kunxd20**: Alpaca (FR), Toaster Hat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **TinyBunnyhere**: Strawberry Shortcake Bat Dragon (FR) |
-| 23:20 | **BirdsAreSmarterThanU**: Pig (NFR), Candicorn (R) | **1cb_z**: Goose (FR) |
-| 23:20 | **Swimguwin**: Admin Abuse Egg ×6 | **Popopipila1**: Endangered Egg ×12 |
-| 23:20 | **guchi_puchi95**: Sushi Penguin (R) | **wgdisio**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
