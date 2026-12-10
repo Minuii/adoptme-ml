@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 14:11 UTC by the scrape workflow._
+_Updated 2026-12-10 14:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 14:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 75,517 | 2026-12-10T14:11 |
-| elve | 30 | 132,452 | 2026-12-10T14:10 |
+| amvgg | 30 | 75,693 | 2026-12-10T14:15 |
+| elve | 30 | 132,515 | 2026-12-10T14:16 |
 
-## AMVGG completed trades: 140,380 total
+## AMVGG completed trades: 140,411 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 2,065 |
+| 2026-12-10 | 2,096 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 14:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:11 | **2_pac3107**: Fly-A-Pet Potion ×5 | **XWanwanxX**: Kitty Bat (MFR) |
-| 14:11 | **Ledy_pro**: Dragonfruit Fox | **Jkuroma**: Fly-A-Pet Potion |
-| 14:11 | **qwer_7904**: Toasty Red Panda ×3 | **raya1325416**: Ride-A-Pet Potion |
-| 14:11 | **qwer_7904**: Koala ×3 | **raya1325416**: Ride-A-Pet Potion |
-| 14:11 | **sqqmvl**: Evil Unicorn (NFR) | **lina200r**: Peppermint Penguin (R), Strawberry Tortle (NFR), Pink Cat (FR), Arctic Fox (R), Mermicorn (NFR), Ride-A-Pet Potion |
-| 14:11 | **johnlucas256**: Turtle (FR), Turtle (R), Cabbit (R), Ram (N), Spring Bunny Hood, Spring Bunny Feet, Shadow Wings | **thisismyaltjane7**: Orchid Butterfly (FR) |
-| 14:11 | **yhunannpogi_123**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Aplushii**: Copycat |
-| 14:11 | **madeunicornmade**: Purple Heart Glasses, Bison (M), Volcanic Boots, Pink Butterfly Wings | **sllwexx**: Eco Brown Earth-Wizard Hat |
-| 14:11 | **yhunannpogi_123**: Electric Hornet (M) | **MiluiMaaa**: Fly-A-Pet Potion |
-| 14:11 | **EvilJessOfficial**: Cat (MFR), Mochi Meow (M) | **kylemkaa0**: Fly-A-Pet Potion ×2 |
-| 14:06 | **Leo4cestud1oTV**: Ezo Flying Squirrel ×18 | **ferrofl7**: Ride-A-Pet Potion |
-| 14:06 | **viviinlovewithcats**: Strawberry Shortcake Bat Dragon (R), Fairy Bat Dragon (R), Fairy Bat Dragon (FR), Rain Cloud Hat | **missy_Artz**: Alpaca (NFR) |
-| 14:06 | **sllwexx**: Toucan | **Mia_vvvvvv**: Little Lamb |
-| 14:06 | **egg_eggy1234**: Glamicorn Purse Pet, Midnight Wings | **ylihhp**: Ride-A-Pet Potion |
-| 14:06 | **so_imJoys**: Ride-A-Pet Potion | **ylihhp**: Skelicorn (N), Ginger Cat (N), Mummy Spider (N), Clockwork Mouse (N) |
+| 14:15 | **c0l1sh**: Ride-A-Pet Potion, Thunderfisher (N) | **mengkorngs01**: Dango Penguins |
+| 14:15 | **UnicornKitycorns**: Field Mouse, Latte Kitsune (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate | **Idontknowhow_toname**: Unicorn (MFR) |
+| 14:15 | **Laktozik1**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×4 | **Evelina22super**: Kangaroo (FR) |
+| 14:15 | **234rhfv**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **cutie_kittyq**: Christmas Pudding Pup, Pet Handler Pro Certificate, Cotton Candy Hat |
+| 14:15 | **im_GatitaFinaa1**: Admin Abuse Egg | **heaeii**: Throwback Egg ×3 |
+| 14:15 | **robloxer_3614**: Summer Walrus Sunhat | **Nastya_367367**: Mule Baskets |
+| 14:15 | **qzeifnx_1**: Ride-A-Pet Potion | **Ghosty455555**: Maine Coon (N) |
+| 14:15 | **Xxsunflower_watherxX**: Striped Eggy (N) | **lemon55001**: Fly-A-Pet Potion |
+| 14:15 | **OG_Kylen44840**: Strawberry Tortle | **Miliana939**: Strawberry Hatchlings (FR) |
+| 14:15 | **Billy_Bonsik1**: Dango Penguins (N) | **Jkuroma**: Fly-A-Pet Potion ×3 |
+| 14:15 | **Lozzza030**: Punk Pony (MR), Cattuccino (M), Brachiosaurus (MR), Cold Cube (M), Stray Cat Dragon (MR), Dire Wolf (MR), Skelicorn (M), Boohoo (M), Bobageist (M), Pain au Chat (M) | **lalka31e**: Turtle (FR) |
+| 14:15 | **daran_waren**: Candicorn (NR) | **lalka31e**: Goose (FR) |
+| 14:15 | **Ilmartje8**: Cow (FR), Ride-A-Pet Potion ×3 | **ElProAmagatosXD**: Strawberry Shortcake Bat Dragon |
+| 14:15 | **ngisepmobil2**: Goat | **blu3berr1z_areBlu3**: Unicorn (N), Chocolate Dutch Guinea Pig ×2 |
+| 14:15 | **Ilmartje8**: Strawberry Shortcake Bat Dragon | **Itz_urmother4**: Mini Pig |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
