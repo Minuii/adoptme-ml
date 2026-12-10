@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 06:26 UTC by the scrape workflow._
+_Updated 2026-12-10 06:30 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 06:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 60,889 | 2026-12-10T06:25 |
-| elve | 30 | 107,200 | 2026-12-10T06:25 |
+| amvgg | 30 | 61,043 | 2026-12-10T06:30 |
+| elve | 30 | 107,222 | 2026-12-10T06:30 |
 
-## AMVGG completed trades: 139,219 total
+## AMVGG completed trades: 139,253 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 904 |
+| 2026-12-10 | 938 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 06:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:15 | **Akrwnkp_0**: Crow (FR), Strawberry Shortcake Bat Dragon (FR) | **Luvlinet**: Owl (FR) |
-| 06:15 | **Ashley_roblooxplays**: White Choccybunny (N), Stingray (N), Narwhal (N), Irish Setter (NR), Little Lamb (N), Corgi (N), Milk Choccybunny (N) | **Vexvzr**: Fly-A-Pet Potion |
-| 06:15 | **Lovie_bubbie**: Strawberry Shortcake Bat Dragon (FR), Spring Bunny Nose | **BudgieLoverGirl239**: Dalmatian (FR) |
-| 06:15 | **Jejeje20cookie**: Velocirooster (MFR), Moonbeam Peacock (R), Ninja Monkey (NFR), 2D Kitty, Shih Tzu (M) | **Ryandelpozo28**: Rose Dragon (MFR) |
-| 06:15 | **Leafiieee**: Ratatoskr (MR), Rubber Ducky (M) | **rasediva**: Fly-A-Pet Potion |
-| 06:15 | **Kxxr9**: Crow (NFR), Blue Dog (NFR), Kangaroo (NFR), Cow (FR), Puffin (NFR) | **Frdvhev**: Frost Dragon (NFR) |
-| 06:15 | **EnterurUsername_24**: Crow (FR), Fairy Bat Dragon (FR) | **Frdvhev**: Parrot (FR) |
-| 06:15 | **xzktoxzk**: Pet Handler Pro Certificate ×5, Ride-A-Pet Potion | **C0AT_GUYY**: 2022 Birthday Party Horn |
-| 06:15 | **robloxer_3614**: Lion Cub | **Frdvhev**: Honey Badger |
-| 06:15 | **BreadPlayz20**: Seabed Creeper (MR), Fly-A-Pet Potion, Ride-A-Pet Potion | **nyah11111111111**: Rain Cloud Hat |
-| 06:15 | **00099hh1**: Dalmatian (FR) | **AZALEEKA40_TOP123**: Kangaroo (FR), Candicorn (FR), Elephant (FR), Ride-A-Pet Potion ×3 |
-| 06:15 | **rottingroyaltyyy**: Kitty Bat (R), Puptune, Ezo Flying Squirrel | **svetap112233**: Ride-A-Pet Potion |
-| 06:06 | **ikeumw**: Cow (FR), Lion Cub, Hare | **806abby**: Water Rabbit (MFR), Moon Rabbit (M), Amami Rabbit (MFR) |
-| 06:06 | **thunder_lunder531**: Skele-Rex (R), Octopus (R), Stygian Owl (MR), Ratatoskr (M) | **EGOATHENOOB**: Mochi Meow (MFR) |
-| 06:06 | **mira112709**: Green Butterfly (NFR), Green Butterfly (NR) | **sleepysmi**: Pig (FR) |
+| 06:30 | **awrriah**: Cryptid (NFR), Cryptid (FR), Chocolate Chip Bat Dragon (FR) | **bigsonicfanever8**: Haetae (NFR) |
+| 06:30 | **Sirswagalishsus**: Munchkin Cat (NFR), Fly-A-Pet Potion ×2 | **sdean716**: Kangaroo (NFR) |
+| 06:30 | **gamingwithfika2019**: 2022 Birthday Party Hat, Cherry-On-Top | **iigr1z2ly**: Strawberry Shortcake Bat Dragon (FR) |
+| 06:30 | **CHILL_Raven2020725**: Giant Panda, Mini Schnauzer (MR), Ghost Dog (MR), Royal Mistletroll, Irish Water Spaniel, Border Collie (R) | **ImtheOGplug34**: Owl (FR) |
+| 06:30 | **cutesyiza**: Tuxedo Cat (MFR) | **LiamFaye**: Unicorn Horn |
+| 06:30 | **Nik6329c**: Ride-A-Pet Potion | **dquispe1984**: Bobageist (M) |
+| 06:30 | **II_mikslvx**: Yeti (N) | **balen_112**: Tuxedo Cat, Red Sand Dollar, Kiwi |
+| 06:30 | **Dys_l3x**: Goose (FR) | **wjredmind**: Toaster Hat, Tiny Wings, Spring Bunny Hood ×3 |
+| 06:30 | **pairofdogs2018**: Tortuga de la Isla (N), Moonbeam Peacock (R), Fly-A-Pet Potion | **Sirswagalishsus**: Peppermint Penguin |
+| 06:30 | **isle_123123**: Arctic Reindeer (NFR), Chihuahua (MFR) | **mzhxmed**: Cryptid (FR) |
+| 06:30 | **LORDZ_999**: Green Butterfly (MFR) | **eltilin_913**: 2D Doggy (MFR) |
+| 06:30 | **LORDZ_999**: Puffin (MFR), Lava Wolf (MFR), Mecha Meow (MFR) | **Founder_2012**: Cryptid (FR) |
+| 06:30 | **bigstar19902**: Ezo Flying Squirrel ×15 | **igvxruu**: Ride-A-Pet Potion |
+| 06:30 | **nasoc93**: Jester Dragon (R), Spring Bunny Hood, Glormy Dolphin (N), Catte | **dnei30fast**: Strawberry Hatchlings |
+| 06:30 | **ToxicwrIdx**: Crystal Egg ×18 | **Catsdogsandblogs**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
