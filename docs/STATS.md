@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-10 06:01 UTC by the scrape workflow._
+_Updated 2026-12-10 06:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-10 06:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 30 | 60,109 | 2026-12-10T06:00 |
-| elve | 30 | 105,752 | 2026-12-10T06:01 |
+| amvgg | 30 | 60,437 | 2026-12-10T06:11 |
+| elve | 30 | 106,454 | 2026-12-10T06:10 |
 
-## AMVGG completed trades: 139,194 total
+## AMVGG completed trades: 139,207 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-10 | 879 |
+| 2026-12-10 | 892 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
@@ -39,21 +39,21 @@ _Updated 2026-12-10 06:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:06 | **ikeumw**: Cow (FR), Lion Cub, Hare | **806abby**: Water Rabbit (MFR), Moon Rabbit (M), Amami Rabbit (MFR) |
+| 06:06 | **thunder_lunder531**: Skele-Rex (R), Octopus (R), Stygian Owl (MR), Ratatoskr (M) | **EGOATHENOOB**: Mochi Meow (MFR) |
+| 06:06 | **mira112709**: Green Butterfly (NFR), Green Butterfly (NR) | **sleepysmi**: Pig (FR) |
+| 06:06 | **0o0Username0o0**: Pet Handler Pro Certificate | **OscarSantiss**: Solaris |
+| 06:06 | **pillowmommy**: Pupcake (MR), Unicorn | **puppypaws_Arthur**: Gecko (M) |
+| 06:06 | **raya1325416**: Sheeeeep (MFR), Ride-A-Pet Potion | **unapologetic0_o**: French Bulldog (MFR), Brown Springer Spaniel (MFR), Binturong (MFR), Yeti (MFR), Snowball Pet (MFR), Happy Duckling (MFR), Rat (M) |
+| 06:06 | **ssbelaS2**: Maine Coon (M), Ride-A-Pet Potion, Snowball Pet (R) | **amirullah324**: T-Rex (NFR) |
+| 06:06 | **muniradypa**: Rhino | **cavarhk**: Ride-A-Pet Potion |
+| 06:06 | **snyyyp**: Strawberry Tortle (NFR), Strawberry Tortle ×12, Fly-A-Pet Potion, Ride-A-Pet Potion | **ROSSEANYELYm**: Strawberry Tortle (MFR) |
+| 06:06 | **FlushedEgg**: Peppermint Penguin (R), Ride-A-Pet Potion | **zaiyuza1234**: Gaelic Fae (MFR) |
+| 06:06 | **nornomm**: Jeff's Nametag | **Axe1oyy**: Pupcicle ×2 |
+| 06:06 | **linica_q**: Crow (NFR) | **rip_mysocialspace**: Sugar Glider (MFR) |
+| 06:06 | **cloudysxdaa**: Cow (FR) | **velnexst**: Dango Penguins (N) ×2, Zombie Wolf (NR), Alley Cat (R), Fly-A-Pet Potion, Dragonfruit Fox ×4, Dango Penguins ×4, Ride-A-Pet Potion ×2 |
 | 06:00 | **iigr1z2ly**: Peppermint Penguin (NFR), Dango Penguins (MFR), Flaming Fox (MFR), Mermicorn (NFR), Candicorn (NR), Turtle (FR), Strawberry Shortcake Bat Dragon (FR) | **Worstmateee**: Peppermint Penguin (MFR) |
 | 06:00 | **OwlJuicy**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×5 | **dnei30fast**: Kangaroo (FR) |
-| 06:00 | **SEBASTIANYATRATOUR**: Ride-A-Pet Potion, Water Rabbit (R) | **Tree092109**: Fly-A-Pet Potion |
-| 06:00 | **kqvivs**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion | **IlyaNag33**: Flamingo (FR), Kangaroo (FR), Border Collie (FR) |
-| 06:00 | **RRegina_07**: Fly-A-Pet Potion, Cattuccino | **gattitakawaii16**: Ride-A-Pet Potion ×2 |
-| 06:00 | **cheesecake_2350**: Prism Snake, Glormy Crab | **jam_bam10**: Hooray |
-| 06:00 | **raraa_cute61**: Robo Dog (R), Kiwi Kiwi, Clockwork Mouse (M) | **katitasegati**: Fly-A-Pet Potion |
-| 06:00 | **VortexKrakenB248**: Yeti (MFR) | **st4rrysushi**: Happy Duckling (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
-| 05:55 | **muniradypa**: Pain au Chat ×6 | **Paifrennnn**: Ride-A-Pet Potion |
-| 05:55 | **coolsers28**: 2022 Birthday Cake, Rain Cloud Hat | **IconsChew**: Angel Wings |
-| 05:55 | **bytsaremyfavourute**: Happy Clam (MFR), Royal Corgi, Diamond King Penguin, Snowball Pug ×3 | **whimsyyblues**: Red Dutch Guinea Pig (MFR) |
-| 05:55 | **growkittycat325**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×2 | **altushka315**: Candicorn (FR) |
-| 05:55 | **roblox_user_8676283275**: Munchkin Cat (NFR), Pink Cat (FR), Sakura Spirit (R), Arctic Dusk Dragon (FR), Ride-A-Pet Potion | **Nastymiopi**: Rainbow Dragon (MFR) |
-| 05:55 | **Barthsimson2007**: Koi Carp (MR), Vanilla Penguin | **nejdo109**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
-| 05:55 | **nejdo109**: Koi Carp (MR) | **ucancallmerumy_0**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
