@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 14:55 UTC by the scrape workflow._
+_Updated 2026-12-11 15:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 14:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 77,563 | 2026-12-11T14:55 |
-| elve | 31 | 113,476 | 2026-12-11T14:55 |
+| amvgg | 31 | 77,754 | 2026-12-11T15:00 |
+| elve | 31 | 113,510 | 2026-12-11T15:01 |
 
-## AMVGG completed trades: 145,104 total
+## AMVGG completed trades: 145,114 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 2,412 |
+| 2026-12-11 | 2,422 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 14:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 15:00 | **oh_eql**: Ride-A-Pet Potion, Golden Lettuce | **fqlfyfujdyj**: Squid ×7, Retired Egg ×11 |
+| 15:00 | **skyeeeeeeeee_999**: Crow (FR), Fly-A-Pet Potion ×7 | **deigahn12**: Parrot (FR) |
+| 15:00 | **xXCry_b4bysXx**: Cow (R), Dango Penguins (NR), Stray Cat Dragon (M), Puptune (MR), Mistletroll (M), Ermine (N) | **Anxlptori**: Strawberry Shortcake Bat Dragon (R) |
+| 15:00 | **xzlunxa_16**: Bewitched Hat | **Catyuushy**: Crystal Egg ×5, Retired Egg ×13 |
+| 15:00 | **teutza600**: Chocolate Chip Bat Dragon (FR), Chocolate Chip Bat Dragon (R) | **B282728**: Copycat (MFR) |
+| 15:00 | **CandyKL2010**: Glormy Dolphin (R), Monkey (N) | **Nekoluga_Alt**: Ride-A-Pet Potion |
+| 15:00 | **Kine76**: Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR), Arctic Dusk Dragon (R) | **AlekdandraSasha**: Hedgehog (FR) |
+| 15:00 | **Cosmo_syx**: Jester Dragon (FR) | **luzik_1231**: Frost Fury (R) |
+| 15:00 | **ArcCosion**: Kangaroo (FR) | **cookiesenpai977727**: Strawberry Hatchlings ×2 |
+| 15:00 | **shadowxxx14jl**: Peppermint Penguin (NFR) | **Bekon_MuilfaMeow**: Cryptid (FR) |
 | 14:55 | **kaibodydump**: Strawberry Hatchlings, Pink Betta Fish (N) | **ollxcq**: Strawberry Hatchlings |
 | 14:55 | **Renn112218**: Cow (R), Rhino, Bunny (R) | **vlv_var1kiz1488868**: Turtle (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×6, Kiwi Kiwi ×3 |
 | 14:55 | **codasty15**: Brown Springer Spaniel, Urban Egg, Cow Calf | **Vica123bi**: Fly-A-Pet Potion |
 | 14:55 | **Dasha122456777**: Ride-A-Pet Potion ×17 | **reiphoriaa**: Candicorn (FR) |
 | 14:55 | **La_danonee**: Skelicorn (NFR), Pain au Chat (N), Chihuahua (N) | **utyryuto**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 14:55 | **stella_1bym**: Irish Water Spaniel (MFR), Chocolate Dutch Guinea Pig (M), Puffer Fish (MR), Hot Doggo (R), Binturong (N) | **Liza10kis**: Cow (MFR) |
-| 14:55 | **jauzyp**: Kangaroo (FR) | **Yana_Fox19**: Ride-A-Pet Potion ×13, Fly-A-Pet Potion ×2, Unicorn, Stray Cat Dragon (NR), Kiwi Kiwi |
-| 14:55 | **Deriks_rBxr**: Strawberry Shortcake Bat Dragon (FR) ×3, Strawberry Shortcake Bat Dragon, Chocolate Chip Bat Dragon (FR) ×2 | **watatatata022**: Frost Dragon (FR) |
-| 14:55 | **dbfkzi_2023**: Sugar Glider (FR), Scarebear, Golden Tortoise Beetle (N), Aye Aye (M), Japanese Snow Fairy (M), Rubber Ducky (M), Ice Cream Heels, Gemstone Egg, Arctic Hare (N), Angus Calf (N), Onza (N), Ice Tray, Banana Car, Venus Flytrap Hat, Purple Heart Glasses | **Toyota_573**: Cow (FR) |
-| 14:55 | **claireg0402**: Mermicorn (FR) | **Toyota_573**: Strawberry Hatchlings, Shark Puppy (R), Ride-A-Pet Potion ×2 |
-| 14:55 | **Toyota_573**: Kangaroo (FR), Ride-A-Pet Potion ×9 | **AzamatR11**: Sugar Glider (FR) |
-| 14:55 | **St1tch_l0ver101**: Werewolf (R), Red Dutch Guinea Pig (N), Pink Cat, Red Dutch Guinea Pig, S'mores Raccoon, Count Slothula | **THOLING1232**: Cow (FR) |
-| 14:55 | **nastyauwuregina**: Candy Hare, Christmas Pudding Pup | **kittychankawaii96419**: Spring Bunny Hood |
-| 14:55 | **sswadi**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion | **DioBrando_pidr**: Pig (NFR) |
-| 14:55 | **mira112709**: Pet Handler Pro Certificate | **AddisonBeast563**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
