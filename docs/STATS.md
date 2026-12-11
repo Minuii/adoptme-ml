@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 16:16 UTC by the scrape workflow._
+_Updated 2026-12-11 16:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 16:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 80,281 | 2026-12-11T16:11 |
-| elve | 31 | 116,699 | 2026-12-11T16:15 |
+| amvgg | 31 | 80,490 | 2026-12-11T16:25 |
+| elve | 31 | 117,240 | 2026-12-11T16:25 |
 
-## AMVGG completed trades: 145,441 total
+## AMVGG completed trades: 145,463 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 2,749 |
+| 2026-12-11 | 2,771 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 16:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:15 | **jazmine16_You**: Strawberry Hatchlings (FR) | **BellaPorkWendyMySis**: Frostbite Bear (FR) |
-| 16:15 | **SuperIndo_123**: Pain au Chat ×2, Pink Betta Fish | **Yuqikwqk**: Flower Monocle |
-| 16:15 | **Special_Foxi**: Strawberry Hatchlings (NFR), Stray Cat Dragon (MFR) | **BaconxPoorll**: Bush Elephant (NFR) |
-| 16:15 | **caxarberdok**: Ballet Swan, Fly-A-Pet Potion ×17 | **Cutie_wolfie20**: Cow (FR) |
-| 16:15 | **f1nb1i**: Shark Puppy (R), Red Squirrel (NFR) | **MJDaBest14**: Elephant (R) |
-| 16:15 | **yeetimaheadout7**: 2022 Birthday Party Hat, Border Collie, Copycat (NR), Munchkin Cat, Fly-A-Pet Potion | **LIRPICKdragon2022**: Rainbow Maker |
-| 16:15 | **Lana_339**: Kitty Bat (M) | **hhyzo0**: Fly-A-Pet Potion, Ride-A-Pet Potion ×6, Maine Coon (R) |
-| 16:15 | **barbue_lipton**: Happy Clam (MFR) | **Cursed_FraXen**: Skelicorn (MFR), Cow (FR) |
-| 16:15 | **kwittfections**: Groundhog (MFR), Groundhog (NR), Hare (MFR) | **kenzsasleep**: Siamese Cat (MFR) |
-| 16:15 | **giozioll327**: Unicorn Horn | **galaxy_moonster**: Orange Butterfly (MFR), Spring Bunny Hood |
-| 16:11 | **xxsettttttttt**: Cryptid, Dango Penguins, Ride-A-Pet Potion | **Vampxx2449**: Strawberry Shortcake Bat Dragon (FR) ×2 |
-| 16:11 | **Polina0_queen9**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×8 | **Ma_ngo15**: Turtle (FR) |
-| 16:11 | **bobafan0912**: Mini Pig | **justinepaje123**: Winged Tiger (NFR) |
-| 16:11 | **Zzz_64671**: Cow (NFR), Cow (R), Peppermint Penguin, Candicorn (R), Castle Hermit Crab (MR), Golden Lettuce, Ride-A-Pet Potion ×4 | **yeetimaheadout7**: Parrot (FR) |
-| 16:11 | **muniradypa**: Hooray ×6 | **yamyamts**: Ride-A-Pet Potion |
+| 16:20 | **APA11234567891**: Golden Lettuce | **Cerekm9**: Ride-A-Pet Potion ×2 |
+| 16:20 | **APA11234567891**: Chocolate Chip Bat Dragon (MFR) | **i_amfranklinsaint**: Undead Jousting Horse (MFR) |
+| 16:20 | **Elliehehe16**: Mermicorn (R), Meerkat (NR), Elephant (R), Crocodile (FR), Corn Doggo (NFR), Pupcake (MR), Dragonfruit Fox (NFR), Sakura Spirit (FR), Owlbear (R), Owlbear, Hyena (FR), Dancing Dragon (FR), Silly Duck (R), Drake | **ya_mems**: Strawberry Shortcake Bat Dragon (NFR) |
+| 16:20 | **Strawberry_31210**: Candicorn (FR), Tortoiseshell Guinea Pig, Chef Gorilla (N), Chihuahua (M), Glacier Moth (R) | **Diec19Nuevec**: Cow (FR) |
+| 16:20 | **xXTxHxExAXx**: Strawberry Shortcake Bat Dragon Backpack | **lilpepeng150**: Propeller Hat, Pancake Stack |
+| 16:20 | **MissCupcakeAlexYt**: Border Collie, Harp Seal (N), Moon Rabbit (N), Red Dutch Guinea Pig (N) | **meowwweweww**: Alpaca |
+| 16:20 | **kttnk_qn0**: Crystal Egg ×18 | **Dr3mi4000**: Ride-A-Pet Potion |
+| 16:20 | **hhyzo0**: Alicorn (NR), Winged Horse (R) | **Jkuroma**: Fly-A-Pet Potion |
+| 16:20 | **Bebra_Leona999**: Ghost Bunny (R) | **Jkuroma**: Ride-A-Pet Potion |
+| 16:20 | **kita_karamelka**: Glormy Hound (FR) | **oceanmoo213**: Ride-A-Pet Potion ×2 |
+| 16:20 | **nayenrs**: Ride-A-Pet Potion ×2 | **al_isa122**: Bunny Swirl (N) |
+| 16:20 | **CelesteLCR**: Poodle (MR), Gargoyle | **fanksushavoro**: Fly-A-Pet Potion |
+| 16:20 | **dtOvsq**: Ride-A-Pet Potion ×2 | **camiilita_7w7**: Velocirooster |
+| 16:20 | **mees1290**: Cryptid (NFR), Strawberry Shortcake Bat Dragon (FR) | **0vD3sS**: Frost Dragon (FR) |
+| 16:20 | **SonicAdri07**: African Wild Dog (FR), Chocolate Chip Bat Dragon (FR) ×3 | **0vD3sS**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
