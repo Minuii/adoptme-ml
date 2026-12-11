@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 09:25 UTC by the scrape workflow._
+_Updated 2026-12-11 09:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 09:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 66,911 | 2026-12-11T09:25 |
-| elve | 31 | 101,091 | 2026-12-11T09:25 |
+| amvgg | 31 | 67,061 | 2026-12-11T09:30 |
+| elve | 31 | 101,102 | 2026-12-11T09:30 |
 
-## AMVGG completed trades: 143,961 total
+## AMVGG completed trades: 143,969 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 1,269 |
+| 2026-12-11 | 1,277 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,6 +39,14 @@ _Updated 2026-12-11 09:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:30 | **Amiti63920**: Crystal Egg ×17 | **Evelina13089**: Ride-A-Pet Potion |
+| 09:30 | **AliceAvokadi**: Mrs. Whiskerpips (NR), Pangolin (N) | **sfgfffyyhi**: Ride-A-Pet Potion |
+| 09:30 | **lialovesdogs08**: Parrot (NFR) | **Sarah_dzalg**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR), Cow (NFR), Fairy Bat Dragon (FR), Unicorn Horn, Sugar Glider (R), Santa Hat, Ride-A-Pet Potion |
+| 09:30 | **Sirswagalishsus**: Ride-A-Pet Potion ×17 | **Cerulean192**: Grim Dragon (FR) |
+| 09:30 | **Fiat_ouo**: Ride-A-Pet Potion | **Yuqikwqk**: Patchy Bear (M) |
+| 09:30 | **clarisse_tubeuse**: Ghost Wolf (M) | **realpdrilla1**: Fly-A-Pet Potion |
+| 09:30 | **luvyerh**: Turtle (FR) | **Sarah_dzalg**: Crocodile (FR), Arctic Fox (R), Fly-A-Pet Potion |
+| 09:30 | **ihaveahusxandx**: Clover Cow (MR), Beaver (MFR), Cattuccino (MFR), Capuchin Monkey (MFR), Water Rabbit (MFR) | **shadz_theHedgehog**: Angel Wings |
 | 09:25 | **Ailya2_20**: Elf Hat | **RegisteredPyromaniac**: Fly-A-Pet Potion |
 | 09:25 | **blushbyelle**: Balloon Unicorn (FR), Strawberry Hatchlings | **cutestpuppi123**: Chocolate Chip Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR) |
 | 09:25 | **fitt04_08**: Fly-A-Pet Potion ×18 | **3uneo**: Cow (FR) |
@@ -46,14 +54,6 @@ _Updated 2026-12-11 09:25 UTC by the scrape workflow._
 | 09:25 | **kassperer**: Ride-A-Pet Potion ×2 | **gggpppgggppp1**: Pet Handler Pro Certificate |
 | 09:25 | **snowdrift18**: Turtle (FR), Fairy Bat Dragon (FR), Kangaroo (FR), Phantom Dragon (N), Shark Puppy (FR), Many Mackerel | **elpepexunu0**: Cryptid (FR) |
 | 09:20 | **muniradypa**: Sunrise Duckling ×2 | **soisomin**: Ride-A-Pet Potion |
-| 09:20 | **hollistercustomer**: Great Pyrenees (N), Great Pyrenees ×12 | **dcoyfyx**: Strawberry Hatchlings |
-| 09:20 | **evescupid**: Yeti (MFR), Red Squirrel (MFR), Royal Palace Spaniel (MFR), Ride-A-Pet Potion | **Josee_maanuel**: Ice Cream Hermit Crab (MFR) |
-| 09:20 | **gugugaga676767841**: Haetae (FR) | **lockefoo**: Hedgehog (FR), Arctic Reindeer (FR) |
-| 09:20 | **sunnieFlow**: Elephant (FR) | **daxalikee2001**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×3, Shetland Pony Light Brown |
-| 09:20 | **Mashroom22222**: Pig (FR), Arctic Fox | **Bismuth234**: Candicorn (FR) |
-| 09:20 | **Kumikohy**: Crystal Egg ×9 | **PELMEN_225054**: Unicorn |
-| 09:20 | **OJC_Star45**: Ride-A-Pet Potion ×7 | **kyte219**: Sakura Spirit (FR) |
-| 09:20 | **Emma12312001**: Goose (NFR) | **julleeai**: Cryptid (FR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
