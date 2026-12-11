@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 03:11 UTC by the scrape workflow._
+_Updated 2026-12-11 03:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 03:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 55,155 | 2026-12-11T03:10 |
-| elve | 31 | 87,862 | 2026-12-11T03:10 |
+| amvgg | 31 | 55,341 | 2026-12-11T03:15 |
+| elve | 31 | 87,901 | 2026-12-11T03:16 |
 
-## AMVGG completed trades: 143,135 total
+## AMVGG completed trades: 143,156 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 443 |
+| 2026-12-11 | 464 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 03:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:10 | **Kipperlekangaroo**: Arctic Fox (R) ×2, Ride-A-Pet Potion | **QUliaka**: Castle Hermit Crab (MFR), Gecko (MR) |
-| 03:10 | **EthanNovaZoom2024**: Turtle (FR) | **ToxicwrIdx**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×12 |
-| 03:10 | **thomasgrey_348**: Fairy Bat Dragon (FR), Red Dutch Guinea Pig (R), Hyena (R), Black Chow-Chow (NFR), Bunny Swirl (NFR) | **kcroshaw**: Cow (FR) |
-| 03:10 | **krxadm3**: Crystal Egg ×17 | **Dasha_melasha212**: Ride-A-Pet Potion |
-| 03:10 | **csg8f**: Crocodile (R), Fly-A-Pet Potion | **TwistedK1tty**: Nessie (FR), Sakura Spirit (FR), Meerkat (R) |
-| 03:10 | **Marvinbbxd**: Tortoiseshell Guinea Pig, Munchkin Cat, Honey Badger, Fly-A-Pet Potion | **baby_sosabackup**: Turtle (FR) |
-| 03:10 | **xiparo**: Dango Penguins ×8 | **Chuyaria3**: Strawberry Hatchlings |
-| 03:10 | **giraffe3815**: Siamese Cat, Candyfloss Chick (FR) | **lovelydove480**: Goose (FR) |
-| 03:10 | **0kxxie**: Ride-A-Pet Potion ×2 | **AMOANICOLE78**: Fly-A-Pet Potion |
-| 03:10 | **P4wz111**: Indian Leopard (M) | **Vampxx2449**: Singularity Beetle (M) |
-| 03:10 | **melinaftu**: Sakura Spirit (NFR), Pupcake (M) | **Vzxenom**: Dragonfruit Fox (MFR) |
-| 03:10 | **starswirl_64**: Glyptodon ×4 | **zdobit**: Ride-A-Pet Potion |
-| 03:10 | **zakytakynooob**: Pineapple Owl (MFR) | **adorxsean**: Prismatic Butterfly (MFR), Mule (MFR) |
-| 03:10 | **Qu33nDQCrimsonO19932**: Fly-A-Pet Potion ×7 | **qwerk2222**: Ride-A-Pet Potion ×13 |
-| 03:10 | **natyxsqaud**: Strawberry Shortcake Bat Dragon (FR) | **nucIearseasonss**: Fairy Bat Dragon (FR) ×2, Ride-A-Pet Potion |
+| 03:15 | **Its_ArieDuh**: Unicorn Ducky (M), Starfish (M) | **Inganta07**: Ride-A-Pet Potion |
+| 03:15 | **wx8zqxx**: Blue Dog (R) | **JAJAJAN9199**: Blue Dog |
+| 03:15 | **tyyy_0013**: Candicorn, S'mores Raccoon (N) | **personal_stalker69**: Kangaroo (FR) |
+| 03:15 | **RealVeronnisaa**: Brown Springer Spaniel (MFR), Pupcicle (MFR), Ghost Bunny (MFR) | **mudfts**: Latte Kitsune (MFR) |
+| 03:15 | **lavamanos88**: Chocolate Chip Bat Dragon (MFR) | **QUliaka**: Cow (FR) ×4, Cow (R), Cow, Peppermint Penguin (R), Turtle (FR), Crocodile (R), Arctic Fox (R) ×2, Strawberry Shortcake Bat Dragon (FR) ×2, Rainbow Dragon (NR), Pretty Pony (N) |
+| 03:15 | **martins10530**: Ride-A-Pet Potion | **LIAXMLV**: Unicorn |
+| 03:15 | **wowohaha17**: Ezo Flying Squirrel ×18 | **latinapad8**: Fly-A-Pet Potion |
+| 03:15 | **smg4pro777**: Haetyphoon (NFR), Haetyphoon (N) | **Aquatic_Cor**: Goldhorn (MFR) |
+| 03:15 | **nucIearseasonss**: Fairy Bat Dragon, Fairy Bat Dragon (FR), Fly-A-Pet Potion | **Mar56060**: Strawberry Shortcake Bat Dragon (FR) |
+| 03:15 | **candicorn24hrs**: Black-Footed Ferret (N), Pupcake | **Drakosha_PloXoiyy**: Moon Rabbit |
+| 03:15 | **Ollieball67880**: Red Panda Ducky (M), Kiwi Kiwi | **mo2752401**: Ride-A-Pet Potion |
+| 03:15 | **v_hollowed**: Glormy Hound | **jessie4isaac**: Teddy Bear Friend (MFR) |
+| 03:15 | **dujdejnemsmala**: Evil Unicorn (FR), Turtle (FR), Kangaroo (FR), Bush Elephant (R), Tortuga de la Isla (FR), Ring-Tailed Lemur (R), Ring-Tailed Lemur, Flaming Zebra (MFR), Blue Ringed Octopus (MR), Lava Dragon (FR), Lava Dragon, Pet Handler Pro Certificate ×2, Giant Gold Scarab (R), Firefly (FR), Firefly, Golden Walrus (R), Lava Wolf (R) | **yk_xlea**: Owl (FR) |
+| 03:15 | **sIqughtered**: Cryptid (NFR) | **Will0w_LIGHT2021**: Cow (MFR) |
+| 03:15 | **Mikeoten0923**: Fairy Bat Dragon (FR) | **Nastya198632**: Copycat (N), Copycat |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
