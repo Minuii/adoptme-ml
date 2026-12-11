@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 13:46 UTC by the scrape workflow._
+_Updated 2026-12-11 13:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 13:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 75,132 | 2026-12-11T13:45 |
-| elve | 31 | 110,419 | 2026-12-11T13:46 |
+| amvgg | 31 | 75,506 | 2026-12-11T13:56 |
+| elve | 31 | 111,020 | 2026-12-11T13:55 |
 
-## AMVGG completed trades: 144,807 total
+## AMVGG completed trades: 144,824 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 2,115 |
+| 2026-12-11 | 2,132 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 13:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:45 | **RobloxianGiaLinh**: Purrowl ×8, Golden Griffin | **Milk2097eieu**: Ride-A-Pet Potion |
-| 13:45 | **8_lsr**: Dragonfruit Fox ×3, French Bulldog, Puffer Fish, S'mores Raccoon (N), Harp Seal (N) ×2, Aussie Egg, Hamster (MR), Mrs. Whiskerpips (M), Tree Kangaroo (NR), Husky (N), Black Panther (N), Fly-A-Pet Potion, Ice Cream Stroller | **iiPrincessMaryii12**: Strawberry Shortcake Bat Dragon (FR) |
-| 13:45 | **notreallywantingy**: Cow (R), Royal Corgi (N) | **sakurqin**: Strawberry Shortcake Bat Dragon (FR) |
-| 13:45 | **Viphiel**: Copycat | **Catcik_UA**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 13:45 | **astigkabadang**: Balloon Unicorn (NFR) | **C4COC1T3ALT**: Owl (NFR), Kangaroo (R), Unicorn Horn |
-| 13:45 | **vcti05**: Cryptid (FR), Cherry Blossom Hang Glider, Fly-A-Pet Potion ×5 | **Jiminzo4**: Strawberry Shortcake Bat Dragon (NFR) |
-| 13:45 | **NOBIIIEEE11**: Cow (FR) | **crypticfawnxw**: Giant Anteater (NFR) |
-| 13:45 | **XxFansTohProDanixX**: Chocolate Dutch Guinea Pig (MFR) | **xdlennonYT123**: Ghost Dog (MFR), Dango Penguins (NFR), Nessie (FR), Pomeranian (M) |
-| 13:45 | **chloe_dacatXD**: Fly-A-Pet Potion ×2, Alien Eyes Hat | **8_lsr**: Shooting Star Board |
-| 13:45 | **raspero**: Fairy Bat Dragon (R), Fairy Bat Dragon, Ride-A-Pet Potion | **talhabegw**: Strawberry Shortcake Bat Dragon (FR) |
-| 13:45 | **bartixoxoxx**: Strawberry Shortcake Bat Dragon (FR) ×4, Chocolate Chip Bat Dragon (R), Cow (FR) | **akzoad**: Arctic Reindeer (MFR) |
-| 13:45 | **c_ischeese**: Frost Fury (MFR), Lion Cub (R) | **LORDZ_999**: Hare (MFR) |
-| 13:45 | **NotSweatyOnion**: Polar Bear (MFR) | **Sssilivia**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion |
-| 13:45 | **Sofia7432b**: Goose (R), Candicorn | **NotSweatyOnion**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion |
-| 13:45 | **Gamerqueen1255**: Crystal Egg ×18 | **Tokemon78**: Ride-A-Pet Potion |
+| 13:56 | **KINDEX_31125**: Cow (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Cotton Candy Hat | **CatNoirq11**: Strawberry Shortcake Bat Dragon (R) |
+| 13:56 | **Ginixie**: Ride-A-Pet Potion | **Kageyami_Hoshigami**: Paint Sealer ×12 |
+| 13:56 | **ananudw7xiuxuy**: Fly-A-Pet Potion, Cow Calf, Corgi ×4 | **l_nUvUn**: Flash Weasel |
+| 13:56 | **splashJuggernaut**: Siamese Cat (FR) | **qlltm**: Santa Hat ×3 |
+| 13:56 | **AcCreations**: Fly-A-Pet Potion | **3JoY_K0teYk4**: Pet Handler Pro Certificate |
+| 13:56 | **derat_lar**: Ginger Cat (N), Corgi (N), Swordfish (N), Clumpty (N), Granny Wolf (N), Shih Tzu (N), Huntsman Robin, Budgie Witch (N), Donkey (N), Ezo Flying Squirrel, Ant (N), Gold Mahi Mahi, Camel, Ant, Cat, Mouse ×2, Ehecatl | **DashaplayROBLOX545**: Ride-A-Pet Potion |
+| 13:56 | **hamhamhamll**: Shark Puppy (R) | **tiaamisuu**: Munchkin Cat (FR) |
+| 13:56 | **Maayas_17alt1**: Cryptid (FR), Kangaroo (FR) | **horrr_owiw**: Strawberry Shortcake Bat Dragon (NFR) |
+| 13:56 | **najla777777**: Alpaca (MFR), Giant Panda (FR), Pupcake (MFR), Velocirooster ×2 | **Nii_bry**: Giant Panda (NFR) |
+| 13:56 | **cherryyz2008**: Unicorn (MFR) | **gghio885**: Crocodile (FR) |
+| 13:56 | **Loveflowers871**: Candicorn (N), Tiny Wings, Spring Bunny Hood | **cheekyxbean**: Hare (MR) |
+| 13:51 | **dirppyunicorn**: Christmas Egg, Frost Fury (FR) ×2 | **Cosmo_syx**: Cow (FR) |
+| 13:51 | **Malinamyn**: Strawberry Hatchlings, Ghost (MFR), Turtle (FR), Ezo Flying Squirrel (M), Ride-A-Pet Potion ×4 | **XxStrawberry_MintxX**: Strawberry Hatchlings (N) |
+| 13:51 | **namerb11**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR) ×2 | **HAPPY_HAMBLE**: Owl (FR) |
+| 13:51 | **khyzertumirangtres**: Candyfloss Chick, Chihuahua (N) | **aden345683255**: Strawberry Hatchlings ×2 |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
