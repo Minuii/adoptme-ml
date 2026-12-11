@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 18:11 UTC by the scrape workflow._
+_Updated 2026-12-11 18:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 18:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 85,004 | 2026-12-11T18:11 |
-| elve | 31 | 121,846 | 2026-12-11T18:10 |
+| amvgg | 31 | 85,211 | 2026-12-11T18:15 |
+| elve | 31 | 121,915 | 2026-12-11T18:16 |
 
-## AMVGG completed trades: 146,284 total
+## AMVGG completed trades: 146,339 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 3,592 |
+| 2026-12-11 | 3,647 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 18:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:06 | **AlphaTaToxicv1047**: Rain Cloud Hat, Pig, Kangaroo (FR) | **faikubjotch**: 2022 Birthday Cupcake Shoes ×2, Ride-A-Pet Potion ×4, Spring Bunny Feet |
-| 18:06 | **xenia2404**: Sugar Glider (FR), Munchkin Cat (FR), Pig (R) | **sawyintq**: Strawberry Shortcake Bat Dragon (FR) |
-| 18:06 | **ALM0STLOGAN**: Copycat (MFR), Sugar Axolotl (NR) | **joS2MASTER**: Caelum Cervi (MFR), Shadow Dragon Ducky (M) |
-| 18:06 | **taburetkablo**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **Kumamamam5**: Arctic Fox |
-| 18:06 | **G0RDATRABA**: Strawberry Shortcake Bat Dragon (FR) | **BYSarMY00**: Mini Pig (FR) |
-| 18:06 | **vera_pros**: Pupcicle, Purrowl ×2, Golden Egg | **aant_pl0**: Reindeer Dragon |
-| 18:06 | **is_Hector**: Cabbit (NFR) | **LutfianasOver**: Evil Unicorn (FR) |
-| 18:06 | **Demonic_WereBat**: Ghostly Cat (MR) | **BeenPosh**: Reindeer Dragon ×7 |
-| 18:06 | **Scphiaaxbxdcr**: Red Dutch Guinea Pig | **yukichan_senpai123**: Ride-A-Pet Potion ×3 |
-| 18:06 | **desiredpups**: St Bernard (N), Chocolate Dutch Guinea Pig | **extervalited**: Stray Cat Dragon (M) |
-| 18:06 | **00dolls**: Reindeer Dragon ×2 | **riana_top98**: Ride-A-Pet Potion |
-| 18:06 | **NokadotakAU3U**: Ride-A-Pet Potion ×4 | **Eli_Ukraine12**: Owlbear |
-| 18:06 | **Zeyndhan**: Ride-A-Pet Potion | **sono7h**: Pom Pom Lemming ×18 |
-| 18:06 | **liza8498**: Pancake Stack | **tacomischief**: Reindeer Dragon ×5 |
-| 18:06 | **LlLITHH_00**: Ezo Flying Squirrel ×18 | **alessandro13086**: Crystal Egg ×18 |
+| 18:15 | **miniEcho24Walker**: Dalmatian (FR), Cow (R), Fly-A-Pet Potion ×4 | **molk5op9**: Goose (NR) |
+| 18:15 | **2205keh4**: Arctic Fox (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×10 | **Heart0p1eceee**: Fairy Bat Dragon (FR) |
+| 18:15 | **anjofragil**: Vanilla Penguin (R) | **00dolls**: Rose Quartz Glow Mega Neon Paint |
+| 18:15 | **PixiePawsTrade**: Ride-A-Pet Potion | **MatchaL0veer**: Reindeer Dragon ×2 |
+| 18:15 | **El_t1ntero**: Reindeer Dragon (N) ×2 | **PinkCow_018**: Snowshoe Hare (M) |
+| 18:15 | **cwursedletter**: Irish Setter (M) | **Teamnood_6**: Ride-A-Pet Potion |
+| 18:15 | **Yana_Fox19**: Diamond Dragon, Diamond Mahi Mahi, Golden Unicorn, Golden Dragon, Golden Griffin, Huntsman Robin, Three Blind Mice, Crimson Cape ×2 | **Teamnood_6**: Ride-A-Pet Potion |
+| 18:15 | **Mintsnpowder**: Tree Frog (M), Poodle (M), Gecko Ducky (M), Zebra (MR) | **Klim_mons**: Fly-A-Pet Potion |
+| 18:15 | **0MG1TSSARAH**: Fairy Bat Dragon (FR), Candicorn, Many Mackerel (N), Unicorn Horn, Shark Puppy, Kitty Bat (MR), Shadow Dragon Ducky (M), Midnight Dragon (R), Tea Party Set | **KsiomiMurka**: Strawberry Shortcake Bat Dragon (NFR) |
+| 18:15 | **0MG1TSSARAH**: Fairy Bat Dragon (FR), Candicorn, Many Mackerel (N), Unicorn Horn, Shark Puppy, Kitty Bat (MR), Ride-A-Pet Potion ×3, Shadow Dragon Ducky (M), Midnight Dragon (R), Tea Party Set | **KsiomiMurka**: Strawberry Shortcake Bat Dragon (NFR) |
+| 18:15 | **cutesyaeris**: Mini Pig (FR), Arctic Dusk Dragon (MFR), King Penguin (MFR), Tan Chow-Chow (MFR), General Sheepdog (M) | **KsiomiMurka**: Cryptid (FR) |
+| 18:15 | **bobafan0912**: Owl (FR), Evil Unicorn (FR), Ice Cream Cone Hat | **sqmpathyisaknife**: Siamese Cat (MFR) ×2 |
+| 18:15 | **nnk_ill**: Electric Hornet, Shiba Inu, Chocolate Labrador, Puma, Cat, Retired Egg ×3 | **MissingLegoPart**: Paint Sealer ×3 |
+| 18:15 | **Kenny_Leon777**: Jester Dragon (R) | **lixqwsii**: Reindeer Dragon (R), Reindeer Dragon ×3 |
+| 18:15 | **Lunaknagg**: Kid Goat (MR), White Sand Dollar (R) | **loveyy232**: Reindeer Dragon (N) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
