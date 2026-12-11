@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 06:40 UTC by the scrape workflow._
+_Updated 2026-12-11 06:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 06:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 61,762 | 2026-12-11T06:40 |
-| elve | 31 | 95,296 | 2026-12-11T06:40 |
+| amvgg | 31 | 61,935 | 2026-12-11T06:45 |
+| elve | 31 | 95,337 | 2026-12-11T06:46 |
 
-## AMVGG completed trades: 143,592 total
+## AMVGG completed trades: 143,606 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 900 |
+| 2026-12-11 | 914 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 06:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:45 | **Riverness6_7**: General Sheepdog (MFR), Black Springer Spaniel (NFR), Gumball Caterpillar (MFR), Ribbon Seal (MFR), Badger (MFR), Mexican Wolf (MFR), Corgi (MFR), Rainbow Dragon (FR), Snow Owl (FR), Robo Dog (FR), Glormy Dolphin (FR) ×2 | **pepidtu**: Fairy Bat Dragon (FR) |
+| 06:45 | **Thatgirlluly**: Blazing Lion (FR), Cryptid (FR), Evil Unicorn (FR) ×2 | **Cryptoscutiee**: Giraffe (FR), Turtle (FR) |
+| 06:45 | **WeArentLiving**: Alpaca | **daanz2**: Candicorn, Super Saru (MFR), Golden Lettuce |
+| 06:45 | **SmallestMascot**: Frost Dragon (FR), Evil Unicorn (NFR) | **21kStock**: Frost Dragon (NFR) |
+| 06:45 | **Ella116Gisela**: Haetae (FR), Toaster Hat | **Leo5622123**: Peppermint Penguin, Alpaca (R), Mini Pig (R), Unicorn Horn |
+| 06:45 | **Alinamalina519**: Cabbit (FR), Hare | **Voidxxx839**: Alpaca (FR) |
+| 06:45 | **Vika4ka_pelemen**: Strawberry Hatchlings | **panqueca_dogg**: Ram (NR), Dragonfruit Fox, Lamb, Rhino (FR), Ibex, Halloween Evil Dachshund (NR) |
+| 06:45 | **bubleggumer**: Candicorn (FR), Sakura Spirit (FR) | **historicaldiamond101**: Fairy Bat Dragon (FR) |
+| 06:45 | **RyukkHolder**: Frost Dragon (NFR), Fire Foal (M), Snorgle (M), Zombie Wolf, Love Bird (NR), Pancake Stack, Red Squirrel (NFR), Moose Calf (FR), Dire Wolf (MFR), Nessie (FR), Silly Duck (NR) | **Z1NCHES**: Owl (NFR) |
+| 06:45 | **muniradypa**: Wooly Rhino | **BlockJvBuilderKvRock**: Ride-A-Pet Potion |
+| 06:45 | **starlight_nunn6395**: Turtle (MFR) | **Akeem8903133333**: Cryptid (FR) |
+| 06:45 | **clarisse_tubeuse**: Fly-A-Pet Potion ×4 | **Money_Momy539**: Arctic Fox |
+| 06:45 | **adrielkindgirl678912**: Turtle (FR), Mochi Meow (MR), Pomeranian (MR), Pomeranian (M), Ginger Cat (MR), Panda (FR), Alicorn (N) | **dinosaurspots**: Cow (FR) |
+| 06:45 | **kind_lucario**: Panda (MFR), Chicken (NFR) | **dinosaurspots**: Turtle (FR) |
 | 06:40 | **TinyBunnyhere**: Strawberry Shortcake Bat Dragon (FR) ×2 | **momongaiepilled**: Alpaca ×2, Harp Seal (MFR), Fly-A-Pet Potion ×2 |
-| 06:40 | **PetrGamer14**: Silverback Gorilla (FR) | **homka_lina29**: Sheeeeep (FR) |
-| 06:40 | **MageoGamerDode**: Evil Unicorn (FR), Shrew (R) | **alexsa_cute2**: Strawberry Shortcake Bat Dragon (FR) ×2 |
-| 06:40 | **dreampuppy8160**: Catte, Cattuccino | **Paifrennnn**: Ride-A-Pet Potion |
-| 06:40 | **Kumikohy**: Crystal Egg ×9 | **OBV1MXCIE**: Unicorn |
-| 06:40 | **sunyxmisty_Bigfan**: Dango Penguins ×6 | **Milkcold123**: Dango Penguins (N) |
-| 06:40 | **exlopal**: Cow (FR) | **ariitzuu**: Cabbit (FR) |
-| 06:40 | **dian_diW**: Pet Handler Pro Certificate ×2, Fly-A-Pet Potion ×3 | **Emiliagis0_0**: Pig (R) |
-| 06:40 | **Lippy_lulu101**: Tuxedo Cat (M), Yeti (MFR), Alley Cat (NFR), Frost Phoenix (N) | **yoncha77**: Strawberry Tortle (N) |
-| 06:40 | **Gato_bananaaa0**: Fairy Bat Dragon (FR), Shark Puppy (R) | **Sharkie0020**: Goose (R), Fly-A-Pet Potion |
-| 06:40 | **bigmacburger_0**: Chihuahua (M) | **RiA7252**: Ride-A-Pet Potion ×5 |
-| 06:40 | **gatitoclover**: Rainbow Maker, Border Collie (R), Ride-A-Pet Potion ×7 | **Gabriel100li**: Strawberry Shortcake Bat Dragon, Mermicorn (FR), Tiny Wings |
-| 06:40 | **chol_eezies**: Pancake Stack ×2 | **sadboi12521**: Tortuga de la Isla (R) |
-| 06:40 | **Z4Z4LORD**: Fly-A-Pet Potion ×2 | **Ruslan_2777**: Ride-A-Pet Potion ×4 |
-| 06:40 | **Omar2002548**: Strawberry Hatchlings ×4, Platypus (R) | **SillyStarglow**: Strawberry Hatchlings (N) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
