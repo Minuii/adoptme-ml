@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-11 14:26 UTC by the scrape workflow._
+_Updated 2026-12-11 14:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 48 | 2026-11-11T1036Z | 2026-12-11T1330Z |
-| amvgg | 122 | 2026-11-11T1036Z | 2026-12-11T1330Z |
+| amvgg | 123 | 2026-11-11T1036Z | 2026-12-11T1431Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 76,514 | 2026-12-11T14:25 |
-| elve | 31 | 112,250 | 2026-12-11T14:25 |
+| amvgg | 31 | 76,667 | 2026-12-11T14:30 |
+| elve | 31 | 112,259 | 2026-12-11T14:30 |
 
-## AMVGG completed trades: 144,970 total
+## AMVGG completed trades: 144,987 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 2,278 |
+| 2026-12-11 | 2,295 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 14:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:25 | **kanao_kakaoxD**: Fly-A-Pet Potion, Pet Handler Pro Certificate, Ride-A-Pet Potion | **vSinscvvxum**: Shooting Star Board |
-| 14:25 | **santeno2225**: Strawberry Hatchlings ×7 | **COBRA_GAMER26M**: Strawberry Tortle ×6 |
-| 14:25 | **cookiesenpai977727**: Ride-A-Pet Potion ×10 | **Nataliaaa1417**: Strawberry Hatchlings |
-| 14:25 | **karamelka486**: Munchkin Cat, Jester Dragon (R) ×2, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Butter Knife | **llkkiop12345**: Turtle (FR) |
-| 14:25 | **pivo_962**: Turtle (FR), Shark Puppy (FR), Frost Fury (FR), Ride-A-Pet Potion | **lera_frostfury**: Mini Pig |
-| 14:25 | **raccoonybaloony**: Crystal Egg ×18 | **ieatwallpaper09**: Ride-A-Pet Potion |
-| 14:25 | **qwer_7904**: Scarecrow Crow, Robo Dog | **qO_Opli**: Ride-A-Pet Potion |
-| 14:25 | **is_Hector**: Evil Unicorn (FR), Goose, Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **wx8zqxx**: Crow (FR) |
-| 14:25 | **DreamNightStar2**: Ride-A-Pet Potion, Chocolate Dutch Guinea Pig | **sunny_babygirl12**: Shiver Wolf (R), Snowball Pet, Great Pyrenees |
-| 14:25 | **elproXD_7v7**: Kiwi Kiwi ×2 | **IvAntiiill8970**: Ride-A-Pet Potion |
-| 14:25 | **FACTYOU_55**: Hooray ×4 | **oh_eql**: Ride-A-Pet Potion |
-| 14:25 | **0Systems**: Giraffe | **Christrades2**: Safari Egg, Jungle Egg, Farm Egg |
-| 14:25 | **Feni_doberkon**: Strawberry Shortcake Bat Dragon (FR), Merry Mistletroll (MFR), Cake Friend (MFR) | **Iammnessz**: Puffin (MFR), Red Dutch Guinea Pig (R), Sakura Spirit (R) |
-| 14:25 | **izzybprezleyfan**: Bunny Swirl (M) | **vanillybunni**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
-| 14:25 | **looperhole2**: Unicorn Horn, 2022 Birthday Cupcake Shoes, 2022 Birthday Confetti Cannon, Rain Cloud Hat ×2, 2022 Birthday Party Horn, Ice Cream Cone Hat ×3, Turtle (FR), Arctic Fox (R), Cattuccino (M), Fly-A-Pet Potion | **FruitcakeSEALS**: Crow (FR) |
+| 14:30 | **soondooboo2020**: Arctic Reindeer (FR), Cow (FR), Tiny Wings | **AseesCr7GoesBoom**: Strawberry Tortle ×6 |
+| 14:30 | **aestethic_boba12**: Fly-A-Pet Potion ×16, Flamingo (FR) | **GEMYU900**: Strawberry Shortcake Bat Dragon (FR) |
+| 14:30 | **khyzertumirangtres**: Candyfloss Chick, Chocolate Dutch Guinea Pig | **desiredpups**: Strawberry Hatchlings ×2 |
+| 14:30 | **RobloxianGiaLinh**: Kangaroo (FR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2 | **Mariia_905**: Turtle (FR) |
+| 14:30 | **Zhenna20211**: Turtle (FR) ×4 | **isaiahswife67**: Strawberry Shortcake Bat Dragon (FR) ×2 |
+| 14:30 | **c0l1sh**: Ride-A-Pet Potion, Paint Sealer ×2 | **CantLoginaa**: Dango Penguins |
+| 14:30 | **Kui_Yeager**: Owl (FR) ×2, Crow (NFR), Green Butterfly (MFR), Strawberry Tortle, Mini Schnauzer (MR), Siamese Cat | **Slim3_Inf3rno583**: Bat Dragon (FR) |
+| 14:30 | **iuvzjules**: Ride-A-Pet Potion | **Milana_96393p**: Unicorn |
+| 14:30 | **dereckpr12**: Tilcayo | **nikysha009**: Ride-A-Pet Potion ×10 |
+| 14:30 | **hannahsfaeriixo**: Fly-A-Pet Potion ×2 | **FruusdCVC**: Bunny Swirl (NFR) |
+| 14:30 | **chapa4ka579**: Musk Ox ×3 | **Maririna777**: Ride-A-Pet Potion |
+| 14:30 | **Heartsformysavior**: Christmas Pudding Pup (R), Christmas Pudding Pup | **StarQueenMelody**: Cupid Dragon (R) |
+| 14:30 | **epvshka**: Kangaroo (NFR) | **Lenny_Isales777**: Christmas Egg, Arctic Fox (R), Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
+| 14:30 | **letsgaurrbro**: Great Pyrenees, Pupcake, Punk Pony | **GAV_6066**: Chocolate Dutch Guinea Pig |
+| 14:30 | **ChillerTyr**: Jellyfish (R), Rose Dragon (R), Shrew, Ride-A-Pet Potion ×2 | **lili270811**: Siamese Cat |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
@@ -75,22 +75,22 @@ _Updated 2026-12-11 14:26 UTC by the scrape workflow._
 | 2026-12-10 23:33 | Tuxedo Cat | neon fly ride | 5.55 | 5.4 |
 | 2026-12-10 23:33 | Tuxedo Cat | default no potion | 0.95 | 0.92 |
 
-## AMVGG value changes: 9,016 since 2026-06-02
+## AMVGG value changes: 9,089 since 2026-06-02
 
 | When (UTC) | Item | Changes |
 |---|---|---|
-| 2026-12-11 13:30 | Cabbit | Regular 0.2275 → 0.235, Neon 0.62 → 0.64, Mega 2.32 → 2.38 |
-| 2026-12-11 13:30 | Peppermint Penguin | Regular 0.225 → 0.23 |
-| 2026-12-11 13:30 | Cow | Regular 0.235 → 0.24, Neon 0.4925 → 0.505, Mega 1.48 → 1.5 |
-| 2026-12-11 13:29 | Alpaca | Regular 0.24 → 0.25, Neon 0.8 → 0.82, Mega 2.71 → 2.74 |
-| 2026-12-11 13:29 | Hot Doggo | Regular 0.26 → 0.265 |
-| 2026-12-11 13:29 | Goose | Regular 0.27 → 0.28, Neon 0.65 → 0.67, Mega 2.15 → 2.19 |
-| 2026-12-11 13:28 | Mini Pig | Regular 0.305 → 0.315, Neon 0.75 → 0.76, Mega 2.575 → 2.6 |
-| 2026-12-11 13:28 | Arctic Reindeer | Regular 0.32 → 0.33, Neon 0.64 → 0.65, Mega 1.94 → 1.95 |
-| 2026-12-11 13:28 | Dalmatian | Regular 0.375 → 0.385, Mega 3.7 → 3.725 |
-| 2026-12-11 13:28 | Hedgehog | Regular 0.475 → 0.485 |
-| 2026-12-11 13:27 | Giant Panda | Regular 0.97 → 0.98, Neon 3.825 → 3.875, Mega 15.25 → 15.4 |
-| 2026-12-11 13:27 | Evil Unicorn | Regular 0.68 → 0.685, Neon 1.25 → 1.26 |
-| 2026-12-11 13:27 | Crow | Regular 1.03 → 1.04, Neon 2.27 → 2.29 |
-| 2026-12-11 13:26 | Parrot | Regular 1.12 → 1.13, Neon 2.22 → 2.24 |
-| 2026-12-11 13:26 | Owl | Regular 1.39 → 1.4, Neon 3.36 → 3.37 |
+| 2026-12-11 13:59 | Angel Wings | Item 0.195 → 0.2 |
+| 2026-12-11 13:59 | Halo | Item 0.22 → 0.225 |
+| 2026-12-11 13:55 | 2022 Birthday Cupcake Shoes | Item 0.125 → 0.1275 |
+| 2026-12-11 13:55 | Hive Backpack | Item 0.35 → 0.36 |
+| 2026-12-11 13:54 | Rainbow Maker | Item 0.46 → 0.47 |
+| 2026-12-11 13:54 | Queen Bee Slippers | Item 0.49 → 0.5 |
+| 2026-12-11 13:54 | Strawberry Plushie Rider | Item 0.64 → 0.67 |
+| 2026-12-11 13:54 | Buzzing Honeypot Hat | Item 0.72 → 0.725 |
+| 2026-12-11 13:53 | SSBD Sunnies | Item 0.83 → 0.85 |
+| 2026-12-11 13:53 | Strawberry Cupcake Shoes | Item 1.01 → 1.05 |
+| 2026-12-11 13:53 | Panda Cap | Item 9 → 9.5 |
+| 2026-12-11 13:52 | Kiwi Kiwi | Neon 0.021 → 0.02, Mega 0.085 → 0.08 |
+| 2026-12-11 13:52 | Dango Penguins | Regular 0.0115 → 0.011, Neon 0.0475 → 0.045, Mega 0.19 → 0.18 |
+| 2026-12-11 13:52 | Velocirooster | Regular 0.0225 → 0.021, Neon 0.09 → 0.085, Mega 0.36 → 0.34 |
+| 2026-12-11 13:51 | Flash Weasel | Regular 0.019 → 0.0175, Neon 0.0775 → 0.07, Mega 0.31 → 0.28 |
