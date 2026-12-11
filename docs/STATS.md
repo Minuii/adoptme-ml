@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 05:56 UTC by the scrape workflow._
+_Updated 2026-12-11 06:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 05:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 60,374 | 2026-12-11T05:55 |
-| elve | 31 | 93,605 | 2026-12-11T05:55 |
+| amvgg | 31 | 60,539 | 2026-12-11T06:00 |
+| elve | 31 | 93,648 | 2026-12-11T06:01 |
 
-## AMVGG completed trades: 143,484 total
+## AMVGG completed trades: 143,502 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 792 |
+| 2026-12-11 | 810 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 05:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:55 | **venuslvx**: Owlbear (N) | **BuenosDias1111**: Binturong (MR) |
-| 05:55 | **Marwaxadoptme**: Strawberry Hatchlings, Ride-A-Pet Potion | **haruharukaa**: Great Pyrenees (MR) |
-| 05:55 | **fox_100l**: Jester Dragon (N) | **Mightymasterlad385**: Strawberry Hatchlings, Copycat, Ride-A-Pet Potion |
-| 05:55 | **Elwena_xX**: Stygian Owl (M) | **Yurika_Xleb**: Fly-A-Pet Potion |
-| 05:55 | **DESPERATEGlRL**: Owlbear (FR), Platypus, Guardian Lion (NR) | **butterandnut**: Strawberry Hatchlings (FR) |
-| 05:55 | **God_123415241**: Count Slothula (MR), Chihuahua (M) ×2, Pain au Chat (M) | **kavsjauah0**: Strawberry Hatchlings ×2 |
-| 05:55 | **c_ischeese**: Goose (NFR) | **qqxichan**: Strawberry Shortcake Bat Dragon (FR) ×2, Ride-A-Pet Potion ×3 |
-| 05:55 | **ArturPro0193**: Giraffe (FR), Crow (FR), Flamingo (R), Dango Penguins (NR) | **crimesoulls**: Shadow Dragon (FR) |
-| 05:55 | **LilithCGEye**: 2022 Birthday Party Horn, Spring Bunny Hood, Chihuahua (M) | **Noob12368f**: Aurora Fox (NFR) |
-| 05:55 | **scarlett13324**: Binturong ×2, Peachick (N), Halloween Golden Mummy Cat, Snowman (R), Irish Elk | **alleyrot**: Binturong (N) |
-| 05:50 | **Ashdorae**: Crystal Egg ×18 | **slivka_76**: Ride-A-Pet Potion |
-| 05:50 | **akira_shinz**: Ride-A-Pet Potion ×12, Pet Handler Pro Certificate ×2 | **jigandemastro10**: Kangaroo (R) |
-| 05:50 | **Ekdilotikos**: Leviathan (NFR), Space Whale (MFR) | **67hvttestchip**: Grim Dragon (FR) |
-| 05:50 | **angelsssfounderr**: Skelicorn (M), Arctic Hare (M) | **funfettiiixs**: Unicorn Backpack |
-| 05:50 | **safiqa99**: Cow (FR) | **xyudrocher666**: Kangaroo (FR), Fly-A-Pet Potion ×8 |
+| 06:00 | **EHSTASAMKAS**: Strawberry Tortle (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **jose12345uwuxd**: Candicorn (FR) |
+| 06:00 | **khyzertumirangtres**: Candyfloss Chick, Sushi Penguin (R), Sushi Penguin | **hii_addmeinmymain**: Strawberry Hatchlings (R), Strawberry Hatchlings |
+| 06:00 | **Ashley_roblooxplays**: Golden Unicorn, Golden Hummingbird, Alicorn, Diamond Mahi Mahi, Purrowl | **yusufspuppi**: Ride-A-Pet Potion |
+| 06:00 | **ezzzzyy3**: Alicorn | **yusufspuppi**: Retired Egg ×15 |
+| 06:00 | **jurenemarj**: Pet Handler Pro Certificate | **chip40060**: Haetyphoon |
+| 06:00 | **BlxxdyBad**: Chocolate Dutch Guinea Pig (N), Red Dutch Guinea Pig, Chocolate Dutch Guinea Pig ×3, Zombie Wolf (NR), Munchkin Cat, Ride-A-Pet Potion ×2 | **67hvttestchip**: Undead Jousting Horse (FR) |
+| 06:00 | **CutiePieLuna780**: Crystal Egg ×10 | **Birdee0264**: Dragonfly (N) |
+| 06:00 | **kawakiisf**: Ermine (MFR) | **UnforgivablyMe**: Haetyphoon |
+| 06:00 | **francii123417**: Cryptid (NFR), Chocolate Chip Bat Dragon (N), Christmas Pudding Pup (MFR), Spring Bunny Hood, Spring Bunny Feet | **qwepeejay123**: Chocolate Chip Bat Dragon (MFR) |
+| 06:00 | **Lost_Wizarddd**: Evil Unicorn (FR) | **dashe4kavbb**: Chocolate Dutch Guinea Pig (MFR), Fairy Bat Dragon (FR), Turtle (FR), Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×2 |
+| 06:00 | **elchris2008**: Strawberry Hatchlings ×2 | **Lost_Wizarddd**: Turtle (FR) |
+| 06:00 | **dinner_bfisher568**: Strawberry Hatchlings, Fly-A-Pet Potion ×2 | **Lost_Wizarddd**: Kangaroo (FR) |
+| 06:00 | **muniradypa**: Chihuahua ×4, Tropical Surge Mega Neon Paint | **vryxsian**: Ride-A-Pet Potion |
+| 06:00 | **carloskittypoggy6272**: Chimera (R) | **doluvie**: Chameleon |
+| 06:00 | **micaelakdkdn**: Unicorn (MFR), Great Pyrenees (M) | **Hikonik**: Pink Cat (FR), Pink Cat (R), Fly-A-Pet Potion, Clover Cow (MR), Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
