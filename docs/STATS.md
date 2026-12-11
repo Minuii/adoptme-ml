@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 21:11 UTC by the scrape workflow._
+_Updated 2026-12-11 21:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 21:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 92,021 | 2026-12-11T21:11 |
-| elve | 31 | 130,243 | 2026-12-11T21:10 |
+| amvgg | 31 | 92,216 | 2026-12-11T21:15 |
+| elve | 31 | 130,301 | 2026-12-11T21:16 |
 
-## AMVGG completed trades: 147,326 total
+## AMVGG completed trades: 147,355 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 4,634 |
+| 2026-12-11 | 4,663 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 21:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:11 | **rubyluisa25**: Royal Palace Spaniel (R) | **chelbie_2345**: Pom Pom Lemming (N) |
-| 21:11 | **komok_cmertu**: Arctic Dusk Dragon (R) | **Fur0kan_344**: Ride-A-Pet Potion ×3 |
-| 21:06 | **v1motvz**: Ribbon Seal (M) | **xiomara06279**: Pom Pom Lemming ×3 |
-| 21:06 | **Fernanditaaa_mtz**: Vanilla Penguin (MFR), Hippo (M), Pink Betta Fish (MR) | **BURN1NG_H34RT**: Frost Unicorn (NFR) |
-| 21:06 | **bypalmas**: Queen Bee | **Kitty_1b**: Pet Handler Pro Certificate |
-| 21:06 | **Zaraza_Kahtan1**: Reindeer Dragon ×6 | **guiltfilles**: Jester Dragon |
-| 21:06 | **disapp6ar**: Frost Fury (MFR) | **M4xophoneAMVGG**: Strawberry Shortcake Bat Dragon (FR) |
-| 21:06 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **Not_livi27**: Dango Penguins |
-| 21:06 | **bsap11**: Reindeer Dragon ×2 | **yanaunicorn_23**: Ride-A-Pet Potion |
-| 21:06 | **Tllaaw**: Rainbow Maker | **Deamh_1**: Puffer Fish (N), Ranger Beaver (N), Dango Penguins ×2, Dugong (MR), Royal Palace Spaniel (MFR), Spring Bunny Hood, Bready Necklace, Burger Boots, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3, Cow |
-| 21:06 | **Sad_Cola1**: Ride-A-Pet Potion | **Ollieball67880**: Little Lamb (M) |
-| 21:06 | **DANIELJE56**: Reindeer Dragon ×3, Dragonfly | **blaezi19**: Ride-A-Pet Potion ×2 |
-| 21:06 | **venuslvx**: Giant Anteater (R), Ride-A-Pet Potion | **zomqies_alts**: Toaster Hat |
-| 21:06 | **Lynikkswqs**: Ride-A-Pet Potion | **villa1603**: Reindeer Dragon ×2 |
-| 21:06 | **operator65800**: Goose (FR), Fly-A-Pet Potion ×2 | **mashkavvvvvvv**: Strawberry Shortcake Bat Dragon (FR) |
+| 21:15 | **L_person21**: Evil Unicorn (FR) | **Galaxy_Magda02**: Albino Monkey (FR) ×2, Albino Monkey (R), Albino Monkey, Flamingo, Elephant, Ride-A-Pet Potion |
+| 21:15 | **Lizkkasoo**: Strawberry Shortcake Ducky (R), Ancient Dragon (R) | **Slaystyl**: Ride-A-Pet Potion |
+| 21:15 | **MarieSvensson**: Chihuahua ×2 | **OBV1IRISS**: Snowshoe Hare ×3 |
+| 21:15 | **Cxnammonswxrl**: Poodle (N), Retired Egg ×8 | **OBV1IRISS**: Snowshoe Hare ×2 |
+| 21:15 | **MatinBoring**: Pupcicle (M) | **mofncufjs**: Dango Penguins (NFR) |
+| 21:15 | **Blueboi308**: Bee (MFR) | **biayuus**: Pet Handler Pro Certificate ×2 |
+| 21:15 | **jboonw**: Buffalo (R), Cat (FR), Cat (R), Dog (F), Dog (R), Cat (NR), Dog (NR), Buffalo (N) | **Fur0kan_344**: Ride-A-Pet Potion ×2 |
+| 21:15 | **Froggy_top229**: Snow Monkey | **Xxxxashhhh**: Fly-A-Pet Potion |
+| 21:15 | **Caua08_Games**: Crow (FR), Fairy Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR) ×2, Cow (FR), Caelum Cervi (NFR), Lamb (NFR), Aurora Fox (FR), Hare | **ImtheOGplug34**: Giraffe (FR) |
+| 21:15 | **lacedribbns**: Pupcicle (MFR), Santa Hat | **H4ART_GOTHIC**: Strawberry Hatchlings |
+| 21:15 | **H4ART_GOTHIC**: Stray Cat Dragon (M), Frostbite Bear (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Snowman (MFR) | **qeenofwolf101**: S'mores Raccoon (MFR), Boohoo (M) |
+| 21:15 | **puppy_2011owo**: Ride-A-Pet Potion ×2 | **gxvupx**: Chihuahua ×12 |
+| 21:15 | **ADDIEISCHEAP**: Mini Pig (R), Goose (R), Alpaca (R), Hot Doggo, Fly-A-Pet Potion ×2 | **llanprolol1**: Parrot (FR) |
+| 21:15 | **Alisa506g**: Kangaroo (R), Groundhog (R) | **adoptme_mia**: Border Collie, Munchkin Cat |
+| 21:15 | **unsentlettersxoxo**: Halo | **lelesayuru**: Raccoon (M), 2022 Birthday Party Hat, Glacier Kitsune (R) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
