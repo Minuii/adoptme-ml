@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 11:46 UTC by the scrape workflow._
+_Updated 2026-12-11 11:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 11:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 71,301 | 2026-12-11T11:45 |
-| elve | 31 | 105,852 | 2026-12-11T11:46 |
+| amvgg | 31 | 71,631 | 2026-12-11T11:55 |
+| elve | 31 | 106,307 | 2026-12-11T11:55 |
 
-## AMVGG completed trades: 144,391 total
+## AMVGG completed trades: 144,408 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 1,699 |
+| 2026-12-11 | 1,716 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 11:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:45 | **Jakey_Makeyy**: Pig, Fly-A-Pet Potion | **hoyafangs**: Munchkin Cat (R) |
-| 11:45 | **Laktozik1**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **Ava1_1yo**: 2022 Birthday Confetti Cannon |
-| 11:45 | **arttupppa**: Siamese Cat (R), Fly-A-Pet Potion, Dragonfruit Fox, Ride-A-Pet Potion | **XxllBurg4liNLx**: Lion Cub (NR) |
-| 11:45 | **1488DKOKER**: Mighty Haetyphoon Animated Sticker | **iellyzavt**: Pupcake |
-| 11:45 | **nuggets0162**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×2 | **goblincore_emor**: Flamingo (R) |
-| 11:45 | **kenjie1521**: Chocolate Chip Bat Dragon (MFR), Chocolate Chip Bat Dragon (NFR) | **HoliviaGold**: Balloon Unicorn (NFR), Pet Handler Pro Certificate ×2, Ride-A-Pet Potion |
-| 11:45 | **8blueberries3**: Retired Egg ×18 | **fqlfyfujdyj**: Squid |
-| 11:45 | **Dab_way22**: Ride-A-Pet Potion ×2 | **Alt_Snowy04**: Latte Kitsune |
-| 11:45 | **NoobToNorthernLands**: Pig (FR), Fly-A-Pet Potion | **lisathefunnypig**: Strawberry Tortle |
-| 11:45 | **jandabi2006**: Ride-A-Pet Potion ×6 | **AIIosod3992**: Fallow Deer (R) |
-| 11:45 | **twy_lx**: Unicorn (NFR) | **cya_adoptmechallange**: Ride-A-Pet Potion ×5 |
-| 11:45 | **cya_adoptmechallange**: Ride-A-Pet Potion ×5 | **twy_lx**: Unicorn (NFR) |
-| 11:45 | **Dragonlegend2130**: Ram (MFR), Puffer Fish (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Dinkarrt**: Alley Cat (MFR) |
-| 11:45 | **kawaii_kittenty123**: Ride-A-Pet Potion | **Skyligtknight**: 2026 Birthday Butterfly, River Otter, Bat, Sunflower Friend, Violet Friend |
-| 11:45 | **KimViki**: Strawberry Hatchlings (R), Zodiac Minion Chick (NF), Golden Griffin, Golden Dragon | **biayuus**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 |
+| 11:55 | **GEMYU900**: Latte Kitsune (NR), Kitsune (MFR), Rock (MR), Moon Rabbit | **Siren_AriaBlaze**: Fairy Bat Dragon (FR) |
+| 11:55 | **NotSweatyOnion**: Hot Doggo, Ride-A-Pet Potion | **Mama_mama978**: Crocodile (FR), Border Collie, Christmas Pudding Pup (NR) |
+| 11:50 | **pouvvwa123456**: Turtle (NFR) | **ParrotHarry1**: Candicorn (R), Candicorn, Lion Cub (FR), Ram (NFR), Pretty Pony (NR) |
+| 11:50 | **aumanpu**: Frost Fury (FR), Magic House Door, Criosphinx | **Asem4810024**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 11:50 | **naccwen**: Fly-A-Pet Potion | **sithusari346**: Kiwi Kiwi ×3 |
+| 11:50 | **bisnaguinhahomisecoa**: Moose Calf | **sithusari346**: Fly-A-Pet Potion, Cat ×17 |
+| 11:50 | **Carmelia7800**: Retired Egg | **Moon_Shiri**: Badger |
+| 11:50 | **ania0mg**: Strawberry Shortcake Bat Dragon (FR), Polar Bear (NFR), Mrs. Whiskerpips (MFR), Ride-A-Pet Potion ×6, Golden Griffin ×3, Three Blind Mice | **Iammnessz**: Hedgehog (FR) |
+| 11:50 | **huyichan9130**: Thunderfisher ×4 | **Kaylapup3206**: Electric Hornet ×2 |
+| 11:50 | **altaltaltllt**: Ezo Flying Squirrel ×13 | **xlbvsq**: Pet Handler Pro Certificate |
+| 11:50 | **Zaraza_Kahtan1**: Ratatoskr (M) | **kil_22gg**: Ride-A-Pet Potion |
+| 11:50 | **youchi_nagi**: Rainbow Maker | **xlbvsq**: Chocolate Chip Bat Dragon (FR) |
+| 11:50 | **Realzholuiq13**: Boohoo (M), Mushroom Friend, Penguin | **milana90618**: Ride-A-Pet Potion ×2 |
+| 11:50 | **Froggy_top229**: Wolf (MFR), Phoenix (NFR) | **Fur0kan_344**: Arctic Dusk Dragon (NR) |
+| 11:50 | **cinamonroll_girls0**: Brown Springer Spaniel, Kiwi Kiwi | **Bunny_189659**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
