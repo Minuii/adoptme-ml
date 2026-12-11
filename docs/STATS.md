@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 10:11 UTC by the scrape workflow._
+_Updated 2026-12-11 10:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 10:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 68,338 | 2026-12-11T10:11 |
-| elve | 31 | 102,769 | 2026-12-11T10:10 |
+| amvgg | 31 | 68,477 | 2026-12-11T10:15 |
+| elve | 31 | 102,804 | 2026-12-11T10:16 |
 
-## AMVGG completed trades: 144,070 total
+## AMVGG completed trades: 144,087 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 1,378 |
+| 2026-12-11 | 1,395 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 10:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:06 | **irlaugust13**: Mini Pig (NFR), Shark Puppy (NFR), Siamese Cat (FR) | **direyeva2013**: Turtle (FR) ×2, Ride-A-Pet Potion ×4, Cow (NFR), Goose (R), Spring Bunny Hood, Bready Necklace, Emberlight |
-| 10:06 | **Jeheon07**: Fly-A-Pet Potion ×2 | **poly0950**: Ride-A-Pet Potion ×3 |
-| 10:06 | **CrankyCrowx**: Hooray Pink Mega Neon Paint | **ItsMikoPlays_YT**: Cotton Candy Hat |
-| 10:06 | **roblox_user_9559902919**: Alicorn, Diamond Griffin, Bubblegeist, Glormy Crab, Huntsman Robin, Skelicorn, Fleur De Ice, Three Blind Mice | **KOMOVI9990**: Ride-A-Pet Potion |
-| 10:06 | **AAAAAimstream**: Peppermint Penguin (R), Burger Bear (NFR), Swan | **luhvxsleepy**: Cabbit |
-| 10:06 | **VonTheRobloxBoy**: Strawberry Hatchlings | **Karishaa_6**: Matcha Cat ×2 |
-| 10:06 | **C0PHYAK**: Ride-A-Pet Potion ×2 | **Nere_19000**: Little Lamb (M), River Otter (M) |
-| 10:06 | **ngisepmobil2**: Candicorn (FR), Fly-A-Pet Potion | **Coffee_meow17**: Kangaroo (FR) |
-| 10:06 | **8mother_ShenHe8**: Ride-A-Pet Potion ×2 | **ILOvEuMops**: Fly-A-Pet Potion, Snowball Pug |
-| 10:06 | **MilkzzzxD**: Pet Handler Pro Certificate | **grijfe8r**: Spring Bunny Feet |
-| 10:06 | **chickennugget97511**: Ride-A-Pet Potion | **Mitsuko_3299**: Paint Sealer ×18 |
-| 10:06 | **avigail123love**: Turtle (FR) | **KiriK_87**: Ice Golem (NFR), Frost Fury (R), Matcha Cat, Merhorse (MFR), Ride-A-Pet Potion |
-| 10:06 | **Glitch_Rabbitfli**: Pet Handler Pro Certificate | **derat_lar**: Mochi Meow (M) |
-| 10:06 | **shtorka1187**: Chameleon ×3 | **Vica123bi**: Fly-A-Pet Potion |
-| 10:06 | **PrisonLifePro106**: Strawberry Hatchlings ×2, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **enjeieo**: Turtle (FR) |
+| 10:15 | **zeejnaa**: Puffer Fish (MFR), English Sheepdog (MR) | **lqxyii**: Flaming Fox (MFR) |
+| 10:15 | **xiparo**: Kiwi Kiwi ×3 | **eulien_37**: Ride-A-Pet Potion |
+| 10:15 | **Lili_euphoria**: Siamese Cat (R), Unicorn (NFR) ×2 | **gseng13**: Cabbit (FR) |
+| 10:15 | **Gjhkgjhhfjhkjgl**: Candicorn (FR) | **Qwexx0ll**: Fly-A-Pet Potion ×9 |
+| 10:15 | **usingforamvgg44**: Yeti (MFR), Polar Bear (NFR) | **ILY_LLIVIA**: Capricorn (MFR), Sakura Spirit (FR), Pink Cat Ear Headphones, Ride-A-Pet Potion, Pink Butterfly Wings, Chick Hat, Pink Hightops |
+| 10:15 | **DioBrando_pidr**: Ride-A-Pet Potion ×10, Fly-A-Pet Potion ×5 | **slivka_76**: Flamingo (FR) |
+| 10:15 | **afissamuzfirah**: Fly-A-Pet Potion ×3 | **Lili_euphoria**: Unicorn (NFR) |
+| 10:15 | **LlLITHH_00**: Ezo Flying Squirrel ×18 | **Candron6**: Ride-A-Pet Potion |
+| 10:15 | **dian_diW**: S'mores Raccoon, Waffle Wyrm | **1blissKa**: Pet Handler Pro Certificate |
+| 10:15 | **diupzp**: Well, Actually Walrus Sticker, Wailing Mr. Whiskerpips Sticker, Round Fallow Deer Sticker | **Copyology**: Fly-A-Pet Potion |
+| 10:15 | **sunnieFlow**: Mr. Whiskerpips (N), Cattuccino (N) | **HOCOKKU**: Ride-A-Pet Potion ×2 |
+| 10:15 | **Petsgirl500**: Shark Puppy (MFR), German Shepherd (MFR), Highland Cow (MR), Pupcake (M) | **Mintiecorn**: Frost Unicorn (MFR) |
+| 10:15 | **Mikis_oll**: Cow (NFR), Ride-A-Pet Potion | **cutemoonya**: Turtle (FR) ×3 |
+| 10:15 | **SomeoneStoleMyChance**: Alicorn ×18 | **Nere_19000**: Ride-A-Pet Potion ×2 |
+| 10:15 | **iluvmyselfsmmmmm**: Owlbear (FR), Toasty Red Panda | **Lottiecake080**: Spring Bunny Hood, Unicorn |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
