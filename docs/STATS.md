@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 11:55 UTC by the scrape workflow._
+_Updated 2026-12-11 12:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 11:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 71,631 | 2026-12-11T11:55 |
-| elve | 31 | 106,307 | 2026-12-11T11:55 |
+| amvgg | 31 | 71,796 | 2026-12-11T12:00 |
+| elve | 31 | 106,330 | 2026-12-11T12:01 |
 
-## AMVGG completed trades: 144,408 total
+## AMVGG completed trades: 144,427 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 1,716 |
+| 2026-12-11 | 1,735 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 11:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:55 | **GEMYU900**: Latte Kitsune (NR), Kitsune (MFR), Rock (MR), Moon Rabbit | **Siren_AriaBlaze**: Fairy Bat Dragon (FR) |
-| 11:55 | **NotSweatyOnion**: Hot Doggo, Ride-A-Pet Potion | **Mama_mama978**: Crocodile (FR), Border Collie, Christmas Pudding Pup (NR) |
-| 11:50 | **pouvvwa123456**: Turtle (NFR) | **ParrotHarry1**: Candicorn (R), Candicorn, Lion Cub (FR), Ram (NFR), Pretty Pony (NR) |
-| 11:50 | **aumanpu**: Frost Fury (FR), Magic House Door, Criosphinx | **Asem4810024**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 11:50 | **naccwen**: Fly-A-Pet Potion | **sithusari346**: Kiwi Kiwi ×3 |
-| 11:50 | **bisnaguinhahomisecoa**: Moose Calf | **sithusari346**: Fly-A-Pet Potion, Cat ×17 |
-| 11:50 | **Carmelia7800**: Retired Egg | **Moon_Shiri**: Badger |
-| 11:50 | **ania0mg**: Strawberry Shortcake Bat Dragon (FR), Polar Bear (NFR), Mrs. Whiskerpips (MFR), Ride-A-Pet Potion ×6, Golden Griffin ×3, Three Blind Mice | **Iammnessz**: Hedgehog (FR) |
-| 11:50 | **huyichan9130**: Thunderfisher ×4 | **Kaylapup3206**: Electric Hornet ×2 |
-| 11:50 | **altaltaltllt**: Ezo Flying Squirrel ×13 | **xlbvsq**: Pet Handler Pro Certificate |
-| 11:50 | **Zaraza_Kahtan1**: Ratatoskr (M) | **kil_22gg**: Ride-A-Pet Potion |
-| 11:50 | **youchi_nagi**: Rainbow Maker | **xlbvsq**: Chocolate Chip Bat Dragon (FR) |
-| 11:50 | **Realzholuiq13**: Boohoo (M), Mushroom Friend, Penguin | **milana90618**: Ride-A-Pet Potion ×2 |
-| 11:50 | **Froggy_top229**: Wolf (MFR), Phoenix (NFR) | **Fur0kan_344**: Arctic Dusk Dragon (NR) |
-| 11:50 | **cinamonroll_girls0**: Brown Springer Spaniel, Kiwi Kiwi | **Bunny_189659**: Fly-A-Pet Potion |
+| 12:00 | **khaoixx**: Aztec Egg ×18 | **taffy_unicorn1**: Ride-A-Pet Potion |
+| 12:00 | **personal_stalker69**: Candicorn (FR), Flamingo (FR), Arctic Fox, Fly-A-Pet Potion ×3 | **Mikis_oll**: Turtle (FR) ×2 |
+| 12:00 | **Iammnessz**: Polar Bear (NFR), Mrs. Whiskerpips (MFR), Silly Duck, Capybara, Lunar Moon Bear (FR), Zombie Wolf, Mexican Wolf (M), Ride-A-Pet Potion ×6, Choo Choo Train, Hovercar, Imagination Box, Magical Girl Car, Squirrel Car | **Siren_AriaBlaze**: Fairy Bat Dragon (FR) |
+| 12:00 | **XxWheatleY_xX**: Alley Cat (N) | **kousitaz**: Fly-A-Pet Potion ×6 |
+| 12:00 | **takemichiismywaify**: Unicorn Horn | **ginpawesome**: Binturong (M), Spring Bunny Hood |
+| 12:00 | **muniradypa**: Wooly Rhino | **Cyxaruk_9877**: Ride-A-Pet Potion |
+| 12:00 | **lwllyxxyAlt**: Ride-A-Pet Potion | **beabadubiia2026amvgg**: Electric Tide Mega Neon Paint, Count Slothula |
+| 12:00 | **Bamboleylo2026**: Pet Handler Pro Certificate ×13 | **N0vaC0r3cPV0rt3xu126**: Turtle (FR) |
+| 12:00 | **AL0HALILYY**: Strawberry Tortle (R) | **00iAngell**: Pig (FR), Ride-A-Pet Potion ×2 |
+| 12:00 | **roaster_ash456**: Owlbear, Kiwi Kiwi ×2 | **Ema_gatitos**: Owlbear (FR) |
+| 12:00 | **vanillybunni**: Mermicorn | **pinkiieheartz**: Ghost Bunny (MFR) |
+| 12:00 | **mxruth01**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Crystal Egg ×15 | **gogolchmogol82**: Aussie Egg |
+| 12:00 | **QUliaka**: Chocolate Chip Bat Dragon (MFR), Sakura Spirit (R), Ride-A-Pet Potion | **c_ischeese**: Strawberry Shortcake Bat Dragon (FR) ×8 |
+| 12:00 | **Atsushi1_BSD**: Samoyed (M), Pretty Pony (R) | **rurueirueiieoeo**: Fly-A-Pet Potion ×2 |
+| 12:00 | **FoxDemon676**: Evil Unicorn (FR), Kangaroo (FR), Ballet Swan (NFR), Rose Dragon (N), Sakura Spirit (R), Nessie (R), Chimera (NR) | **wellshomelock**: Parrot (FR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
