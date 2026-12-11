@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 04:01 UTC by the scrape workflow._
+_Updated 2026-12-11 04:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 04:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 56,773 | 2026-12-11T04:00 |
-| elve | 31 | 89,547 | 2026-12-11T04:01 |
+| amvgg | 31 | 57,092 | 2026-12-11T04:11 |
+| elve | 31 | 89,968 | 2026-12-11T04:10 |
 
-## AMVGG completed trades: 143,256 total
+## AMVGG completed trades: 143,278 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 564 |
+| 2026-12-11 | 586 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 04:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:00 | **addmysecondaccount**: Cryptid (FR), Chihuahua | **wowwow454545**: Strawberry Shortcake Bat Dragon (FR) ×2 |
-| 04:00 | **Agro_Shkolnik3**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **milesgabrie12**: Copycat (FR) |
-| 03:55 | **GabrielHeYuxuan769**: Ezo Flying Squirrel ×18 | **ca11me_appletree**: Ride-A-Pet Potion |
-| 03:55 | **SprksTyy**: Teddy Bear Friend (M) ×4 | **h4_cd**: Fly-A-Pet Potion ×2 |
-| 03:55 | **Robloxiana_xxx2011**: Spring Bunny Feet | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 03:55 | **Boypizza132**: Copycat (NR) | **Slushyunicorn0**: Puffer Fish (MFR) |
-| 03:55 | **Beusooll**: Arctic Reindeer (FR), Siamese Cat (R), Candicorn (FR), Fly-A-Pet Potion, Irish Water Spaniel | **murashra**: Cryptid (FR) |
-| 03:55 | **Yow_Bozye**: Field Mouse (NR) | **kaylamicmi**: Kangaroo (FR) |
-| 03:55 | **Auds191102**: Giant Panda (FR), Cherry-On-Top | **otonite7**: Tortoiseshell Guinea Pig (MFR) |
-| 03:55 | **StevenIguana38**: Bat Dragon (FR), Cupid Dragon (NFR) | **Livxhze**: Haetae (NFR), Cryptid, Crow (FR), Owl (FR) |
-| 03:55 | **Laktozik1**: Pink Designer Backpack, Tutu | **clementinepuffs**: Ride-A-Pet Potion |
-| 03:55 | **Manxanita1**: Jester Dragon (R) | **Vxxtykorx**: Flash Weasel, Haetyphoon |
-| 03:55 | **ieatsoupbarehands**: Sugar Glider (FR) | **castle_1372**: Strawberry Hatchlings ×3 |
-| 03:55 | **khyzertumirangtres**: Chocolate Dutch Guinea Pig (M), Muskrat (M) | **kaylamicmi**: Strawberry Hatchlings ×3 |
-| 03:55 | **irlaugust13**: Goose (R) | **deathhrosee**: Siamese Cat (FR), Shark Puppy, Spring Bunny Hood, Ride-A-Pet Potion |
+| 04:11 | **vladmir175**: Hero Mask | **mitski_lover03**: Black Macaque |
+| 04:11 | **123_slay27127**: Giant Panda (FR), 2022 Birthday Party Horn | **NataliaisaMB2020**: Crow (FR) |
+| 04:11 | **Ollieball67880**: Blue Cat (M) | **vvsxlxx**: Ride-A-Pet Potion |
+| 04:11 | **Qeendou**: Cryptid (NFR), Moose Calf (MFR), Ice Cream Hermit Crab (MFR) ×2, Ice Cream Cone Hat | **1mpactOO**: Hot Doggo (MFR) |
+| 04:11 | **Kui_Yeager**: Frost Dragon (FR), Balloon Unicorn (FR), Crow (FR), Cabbit (NR), Dango Penguins (M) ×2, Kangaroo (FR), Candicorn (R), Fly-A-Pet Potion | **Cryptoscutiee**: Giraffe (NFR) |
+| 04:11 | **soisomin**: Toy Poodle ×2 | **lucyrexhd1**: Pupcicle |
+| 04:11 | **dioopiooo**: Strawberry Hatchlings ×4 | **kavsjauah0**: Cabbit |
+| 04:11 | **AvokadoJFKfanat**: Teddy Bear Friend (M) | **aaliyah0284**: Ride-A-Pet Potion |
+| 04:11 | **fluffyunicorns_932**: Mini Pig | **sww_tea**: Royal Corgi (MR), Pig (FR) |
+| 04:11 | **yblxssomz**: Tuxedo Cat (M) | **nevaehthefirst10**: Tuxedo Cat (N), Great Pyrenees (MFR) |
+| 04:11 | **SammyTwT**: Arctic Reindeer (FR), Ride-A-Pet Potion, Burger Bun Hat, Santa's Bow, Admin Abuse Egg ×3, Wild Boar, Ghost Chick, Mrs. Whiskerpips, Scarecrow | **Leandro097097**: Strawberry Shortcake Bat Dragon (FR) |
+| 04:11 | **bpngn**: Unicorn Ducky (MR) | **GIANLUA1982G**: Dango Penguins |
+| 04:11 | **pretty_siblings**: Ermine (M), Easter Egg Stroller | **rblxxels**: Rose Dragon (FR) |
+| 04:11 | **Moloko_2261**: Bubblegeist (M) | **H08ni**: Ride-A-Pet Potion ×4 |
+| 04:11 | **KiaXias**: Bat Dragon (FR), Puffer Fish (MFR) | **BeetleBug1010**: Cryptid (NFR), Cryptid (FR), Candyfloss Chick (MFR), Siamese Cat (MFR), Goose (FR), Cow (FR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
