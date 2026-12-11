@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 19:56 UTC by the scrape workflow._
+_Updated 2026-12-11 20:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 19:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 89,125 | 2026-12-11T19:55 |
-| elve | 31 | 126,727 | 2026-12-11T19:55 |
+| amvgg | 31 | 89,346 | 2026-12-11T20:00 |
+| elve | 31 | 126,794 | 2026-12-11T20:01 |
 
-## AMVGG completed trades: 146,947 total
+## AMVGG completed trades: 146,986 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 4,255 |
+| 2026-12-11 | 4,294 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 19:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:55 | **Silvia_Ch0rlette**: Siamese Cat, Candicorn, Fly-A-Pet Potion ×2 | **fp_alexak**: Strawberry Shortcake Bat Dragon (FR) |
-| 19:55 | **vrqaxs**: Ride-A-Pet Potion | **fp_alexak**: Turtle Doves (M) |
-| 19:55 | **CMETAHKA_LOVE201074**: Crystal Egg ×15 | **afterIoveee**: Ride-A-Pet Potion |
-| 19:55 | **Mypetsonic13**: Ride-A-Pet Potion | **fp_alexak**: Ribbon Seal (M), Sneak Weasel (N) |
-| 19:55 | **itz_abi134**: Sabertooth ×4 | **dog567ftyhu**: Reindeer Dragon |
-| 19:55 | **kazjavkaw**: Alien Eyes Hat | **goodvibez_forlife**: Ride-A-Pet Potion |
-| 19:55 | **salman_SAD123**: Siamese Cat (MFR) | **RainyCarrots2**: Parrot (FR) |
-| 19:55 | **Mnenormalno_0**: French Bulldog (NR), Dodo (NR), Happy Clam (R), Capricorn (R), Peacock (R), Frost Phoenix (R), Ride-A-Pet Potion | **Mikael_busk**: Kangaroo (FR) |
-| 19:55 | **Legion_Army15**: Unicorn (NFR) | **sxftBlossomBR**: Fly-A-Pet Potion ×3 |
-| 19:55 | **pakdeming77**: Goose (F), Ride-A-Pet Potion | **NastyRu2022**: Strawberry Hatchlings (N) |
-| 19:55 | **Icnobbadisalt**: Cow (FR) | **ROBOZVN**: Fly-A-Pet Potion ×18 |
-| 19:55 | **venom_556704**: Siamese Cat (R), Munchkin Cat (R), Fly-A-Pet Potion | **Gribj1**: Cabbit (FR) |
-| 19:55 | **tonysciela**: Candicorn (R), Strawberry Tortle, Kitty Bat (MR), Rain Cloud Hat | **mitsuri_w5**: Strawberry Shortcake Bat Dragon (FR) |
-| 19:55 | **TooGutsy**: Ice Cream Hermit Crab (N), Lion Cub (FR) | **mitsuri_w5**: Rain Cloud Hat |
-| 19:55 | **Samyrai_258**: Owl (FR), Siamese Cat (FR), Elephant (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **TTannakot**: Frost Dragon (FR) |
+| 20:00 | **ruan_twice**: Alpaca (FR), Chocolate Chip Bat Dragon (FR), Arctic Dusk Dragon (NFR) | **miliofrpop**: Copycat (MFR) |
+| 20:00 | **Julia433_01**: Elephant (FR), Lion (FR), Ice Cream Cone Hat | **Ru36755**: Alpaca (FR) |
+| 20:00 | **Aguiemiliano6**: Undead Jousting Horse (R) | **pouvvwa123456**: Candicorn, Lion Cub (FR), Ram (NFR) |
+| 20:00 | **22_jaydenx**: Dire Wolf (MR) | **hapihapi13**: Ride-A-Pet Potion ×3 |
+| 20:00 | **Gribj1**: Munchkin Cat (R), Fly-A-Pet Potion | **Itz_MythicalBeauty**: Alley Cat (NFR) |
+| 20:00 | **MayFlower0589**: Candicorn (FR), Winged Tiger (R) | **Amvgg_Amvggg**: Harp Seal (MFR) |
+| 20:00 | **akzoad**: Parrot (FR), Dog | **Kotosonoha**: Snow Monkey (MR), Turtle (FR), Candicorn (NFR), Cow (FR), Turtle (R), Mrs. Whiskerpips (MR), Ride-A-Pet Potion |
+| 20:00 | **Sara_ngo123**: Strawberry Penguin (F) | **amiaaaa20**: Dragonfruit Fox ×5 |
+| 20:00 | **Olimp090**: Ride-A-Pet Potion ×2 | **Lulu_istL0ST**: Reindeer Dragon (N) |
+| 20:00 | **MatchaL0veer**: Strawberry Hatchlings | **hunikiis**: Tiny Wings |
+| 20:00 | **444_asleep**: Black Springer Spaniel (MR), Brown Springer Spaniel (MFR), Winged Horse (MFR), Toasty Red Panda (M), Ride-A-Pet Potion | **nfrmir**: Jousting Horse (MFR) |
+| 20:00 | **UNALO0ON**: Ancient Dragon (N), Dark Choccybunny, Stray Cat Dragon | **gogo549**: Reindeer Dragon |
+| 20:00 | **Yakkuji**: Goose, Ride-A-Pet Potion ×2 | **Karen_Hot01**: Goose (FR) |
+| 20:00 | **JZZINS**: Arctic Fox (FR), Border Collie (R) | **iaMatthieu1**: Siamese Cat (R) |
+| 20:00 | **Cutie_wolfie20**: Cow (FR), Fly-A-Pet Potion ×2, Spring Bunny Feet, Ride-A-Pet Potion | **s7Mys**: Goose (FR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
