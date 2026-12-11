@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 09:56 UTC by the scrape workflow._
+_Updated 2026-12-11 10:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 09:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 67,845 | 2026-12-11T09:55 |
-| elve | 31 | 102,097 | 2026-12-11T09:55 |
+| amvgg | 31 | 68,009 | 2026-12-11T10:00 |
+| elve | 31 | 102,137 | 2026-12-11T10:01 |
 
-## AMVGG completed trades: 144,021 total
+## AMVGG completed trades: 144,040 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 1,329 |
+| 2026-12-11 | 1,348 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 09:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:50 | **USER261022**: Crocodile, Ride-A-Pet Potion | **tw1nkle3788**: Border Collie (R) |
-| 09:50 | **TheRealSamySam**: Chocolate Dutch Guinea Pig, Ride-A-Pet Potion | **dian_diW**: Pet Handler Pro Certificate |
-| 09:50 | **kacang0106**: Gargoyle (R) | **AerialVix**: Ride-A-Pet Potion |
-| 09:50 | **chiefkeezzf**: Dango Penguins ×4, Jeff's Nametag | **teaovalentin**: Dango Penguins (N) |
-| 09:50 | **d1g1tal831**: Pig (R) | **MOONLITSONATA_08**: Skele-Rex (NR), Nessie (R) |
-| 09:50 | **LlLITHH_00**: Ezo Flying Squirrel ×18 | **ghxstlyfriend**: Ride-A-Pet Potion |
-| 09:50 | **Rtifjgkdclka**: Polar Bear, Arctic Fox (FR), Arctic Fox (R), Arctic Fox | **wskdaks**: Kangaroo (FR), Pig (FR) |
-| 09:50 | **gggpppgggppp1**: Ride-A-Pet Potion ×2 | **xXRobo_PanDaSXx**: Quokka (N), Grinmoire, Gold Mahi Mahi, Cat ×2, Zebra |
-| 09:50 | **mamaate193**: Bush Elephant (MFR) | **Sypex612**: Silverback Gorilla (MFR), Moose Calf (MFR), Chocolate Dutch Guinea Pig (MR), Moose Calf |
-| 09:50 | **edelinliu**: Retired Egg ×3 | **jacqueen_olivia**: Huntsman Robin |
-| 09:50 | **ellaaustin222**: Black-Footed Ferret (FR) | **TulipPetal_1**: Ride-A-Pet Potion |
-| 09:50 | **Rilakla_Games**: Cocoadile (M), Black Tiger (M), Pilot Gull (M) | **11Anime_Love1**: Ride-A-Pet Potion |
-| 09:50 | **lera_573038**: Frost Unicorn (NFR) | **11Anime_Love1**: Goose (FR) |
-| 09:50 | **mama77515**: Cabbit (R), Munchkin Cat (FR) | **uovivg**: Chocolate Chip Bat Dragon (FR) |
-| 09:50 | **Makar10n27**: Chihuahua ×7, Fairytale Egg ×2 | **emily_lup36**: Chocolate Dutch Guinea Pig |
+| 10:00 | **Fufymcgoofy**: Cow (NFR), Silverback Gorilla (FR) | **RILEYxXcutegamer**: Slime (MFR), Cow (FR), Frost Unicorn (FR) |
+| 10:00 | **Nika_Roblox16stars**: Dragonfruit Fox (MR) | **liah_bm123456**: Arctic Fox (R), Leopard Cat (MR), Sakura Spirit (FR), German Shepherd (R) |
+| 10:00 | **lavrikkiti**: Crocodile (FR), Pig (R), Ride-A-Pet Potion | **luvyerh**: Turtle (FR) |
+| 10:00 | **kaibodydump**: Strawberry Hatchlings, Shih Tzu (M) | **hgjnfhddg**: Strawberry Hatchlings |
+| 10:00 | **USER261022**: Crocodile, Ride-A-Pet Potion | **tw1nkle3788**: Border Collie (R) |
+| 10:00 | **xxaugie136xx**: Royal Corgi (MFR), Scorching Kaijunior (MFR), S'mores Raccoon (MFR), Burger Bear (MFR), Pupcake (MFR), Candicorn (R), Unicorn Horn | **zeejnaa**: Siamese Cat (MFR) |
+| 10:00 | **kaibodydump**: Strawberry Hatchlings, Bauble Buddies (R) | **Jast2Monika**: Strawberry Hatchlings |
+| 10:00 | **L3yxa1**: Alpaca (R), Rain Hat, Flying Fairy | **pawwiexd**: Rain Cloud Hat, Unicorn Horn |
+| 10:00 | **salman_SAD123**: Crow (FR), Fly-A-Pet Potion | **sjskbdbsnsks**: Siamese Cat (MFR), Hooray Pink Mega Neon Paint |
+| 10:00 | **Slenderinkaqka**: Grim Dragon (R) | **yxrhd_9**: Kangaroo (FR) |
+| 10:00 | **ILOvEuMops**: Shiver Wolf (N), Ride-A-Pet Potion, Scarlet Butterfly, Nightmare Owl, Ghost Hat | **AestheticWinterBabyy**: Fly-A-Pet Potion ×2 |
+| 10:00 | **aimyyys**: Alley Cat (NR) | **kykykkitty**: Strawberry Hatchlings |
+| 10:00 | **FFGYHSFFH**: Fly-A-Pet Potion | **NonyCarama**:  |
+| 10:00 | **itzPrimrose_playz**: Panda (NR), Cow Calf (N), Eggnog Hare | **ILY_LLIVIA**: Glormy Dolphin ×2, Happy Duckling, Yeti ×2, Drake, Firefly, Silly Duck |
+| 10:00 | **rhian_nn08**: Ride-A-Pet Potion | **Laktozik1**: Thinking Hat |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
