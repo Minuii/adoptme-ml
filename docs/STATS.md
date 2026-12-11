@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 21:31 UTC by the scrape workflow._
+_Updated 2026-12-11 21:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 21:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 92,772 | 2026-12-11T21:30 |
-| elve | 31 | 130,962 | 2026-12-11T21:30 |
+| amvgg | 31 | 93,149 | 2026-12-11T21:40 |
+| elve | 31 | 131,613 | 2026-12-11T21:40 |
 
-## AMVGG completed trades: 147,439 total
+## AMVGG completed trades: 147,471 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 4,747 |
+| 2026-12-11 | 4,779 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 21:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:30 | **Fan_deJennaO**: Tiny Wings | **XGhoul_SonX**: Ride-A-Pet Potion ×10 |
-| 21:30 | **CountryGalNumber1**: Ride-A-Pet Potion, Fly-A-Pet Potion | **galaxygirlzara02**: Snowshoe Hare (M) |
-| 21:30 | **adoptme_mia**: Owl (FR), Cow (R), Kangaroo (R) | **Ma_ngo15**: Crow (FR), Evil Unicorn (FR), Ride-A-Pet Potion ×5 |
-| 21:30 | **Cinzsins**: Tilcayo (N), 2022 Birthday Party Horn, Ride-A-Pet Potion | **Vluxbuy**: Candyfloss Chick (NFR) |
-| 21:30 | **Ma_ngo15**: Kangaroo (R) | **clarisse_tubeuse**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×5 |
-| 21:30 | **2ilxma**: Ghost Bunny | **holyrott**: Ride-A-Pet Potion |
-| 21:30 | **MissxMoee**: Candicorn (MFR) | **gag_gaag**: Munchkin Cat (MFR), 2022 Birthday Party Hat, Strawberry Penguin ×2 |
-| 21:30 | **Baki_bns8**: Chihuahua ×18 | **Danielstarling16**: Fly-A-Pet Potion ×2 |
-| 21:30 | **battyxz1**: German Shepherd | **getsdar**: Ride-A-Pet Potion |
-| 21:30 | **Georgy30015**: Hedgehog (R) | **monstrannn**: Candyfloss Chick (R), Kangaroo (FR), Midnight Dragon (R), Fallow Deer (R), Candy Hare (R), Ride-A-Pet Potion ×3, Shark Puppy, Frost Fury (FR) |
-| 21:30 | **grijfe8r**: Ride-A-Pet Potion ×7 | **monstrannn**: Alley Cat ×3 |
-| 21:30 | **Gamerqueen1255**: Crystal Egg ×9 | **monstrannn**: Amami Rabbit |
-| 21:30 | **fragilelonging**: Dragonfruit Fox (MFR), Candicorn (NFR), Unicorn Horn | **galaxy_moonster**: Munchkin Cat (MFR) |
-| 21:30 | **Takai_Disgusting**: Rubber Ducky (M) ×2, Purrowl (N) | **Slaystyl**: Ride-A-Pet Potion |
-| 21:30 | **HuGe_123cAt**: Ride-A-Pet Potion, Toasty Red Panda | **poke_balz**: Solar Burst Mega Neon Paint |
+| 21:40 | **dsxrve**: Strawberry Hatchlings, Ride-A-Pet Potion | **sweetdollvie**: Burger Bear (MFR) |
+| 21:40 | **Girlieisagirlnow**: Border Collie (FR) | **innie_trade**: Mrs. Whiskerpips (MR), Puptune (MR), Ghost Wolf (M), Wolf (N), Ratatoskr (M), Dirty Ducky (M), Red Panda Ducky (M), Gecko Ducky (M), Japanese Snow Fairy (M), Black-Footed Ferret (M), Stray Cat Dragon (N), Water Opossum (M), Ride-A-Pet Potion, Standard Capuchin Box, Clockwork Mouse (M) |
+| 21:40 | **trezehel**: Cryptid (NFR) | **bolzani001111**: Strawberry Tortle (MFR) |
+| 21:40 | **awrriah**: Unicorn Horn ×2 | **cutesyghali**: Goose |
+| 21:40 | **Enotoakyla12**: Reindeer Dragon ×3 | **Kattyqt_PP**: Dire Wolf (M) |
+| 21:40 | **hongversos**: Sakura Spirit (FR) | **camiilita_7w7**: Snowshoe Hare (MFR) |
+| 21:40 | **ARLEKIN4Ok1**: Blue Cat (M), Snow Cat (M), Donkey (M), Chocolate Labrador (M), Ms. Muffet (M) | **ise_0889**: Fly-A-Pet Potion |
+| 21:40 | **v6mpireeee**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4, Boohoo (N) | **Roslin130**: Arctic Fox |
+| 21:40 | **jqwoakapjsn**: Dango Penguins | **liban8914**: Snowshoe Hare (N) |
+| 21:40 | **lowerbunny**: Fly-A-Pet Potion ×2 | **Baki_bns8**: Chihuahua ×18 |
+| 21:40 | **Ilovedarya35**: Toasty Red Panda (MR) | **UnforgivablyMe**: Toasty Red Panda (N), Golden Lettuce, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate |
+| 21:40 | **Ilovedarya35**: Count Slothula (NR), Flash Weasel (R) | **sjkshwiei**: Ride-A-Pet Potion ×3 |
+| 21:40 | **s0larzxxxx**: Aussie Egg | **lmonariot**: Ride-A-Pet Potion ×4 |
+| 21:40 | **PinkyRosa12354**: Reindeer Dragon (N) | **QU4CK1TT3N**: Ram |
+| 21:40 | **iixdani784**: Hooray Pink Mega Neon Paint | **Fatykawaixd**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
