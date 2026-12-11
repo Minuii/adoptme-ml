@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 20:56 UTC by the scrape workflow._
+_Updated 2026-12-11 21:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 20:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 91,429 | 2026-12-11T20:55 |
-| elve | 31 | 129,567 | 2026-12-11T20:55 |
+| amvgg | 31 | 91,644 | 2026-12-11T21:00 |
+| elve | 31 | 129,629 | 2026-12-11T21:01 |
 
-## AMVGG completed trades: 147,266 total
+## AMVGG completed trades: 147,281 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 4,574 |
+| 2026-12-11 | 4,589 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 20:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:55 | **ItzAina_JPN**: Strawberry Hatchlings (R), Chocolate Chip Bat Dragon Backpack | **MixyyPlays**: Reindeer Dragon ×16 |
-| 20:55 | **Fahjiko_543017**: Goose (FR), Sugar Glider (R), Ride-A-Pet Potion, Sushi Penguin | **PRODAZA_STARPETS**: Cow (NR) |
-| 20:55 | **ELASTICHXRT**: Border Collie (MFR), Rain Cloud Hat | **Wrjttenletters**: Balloon Unicorn (FR) |
-| 20:55 | **CutestAstro**: Halloween White Ghost Dragon (FR), Ride-A-Pet Potion | **apple_juice99lovr**: Groundhog |
-| 20:55 | **StinkyNadine**: Snowshoe Hare (M) | **soph_backupyes**: Dragonfruit Fox ×3 |
-| 20:55 | **Kaylax_104**: Silverback Gorilla (MFR) | **jellyfish1248396**: Zombie Wolf (MFR), Flamingo (FR), Grim Dragon (FR), Brown Bear (NFR), Lion (FR), Sea Angel (MFR), Matcha Cat (R), Halloween White Ghost Dragon (FR), Turkey (R) |
-| 20:55 | **gggpppgggppp1**: Moose Calf | **YOKOZ303**: Bunny Swirl (N) |
-| 20:55 | **Quueen_Juliiaa**: Albino Monkey (NFR), T-Rex (NR), Unicorn | **lapotaxie_ECM**: Strawberry Shortcake Bat Dragon (FR) |
-| 20:55 | **AyooZeynepx**: Giraffe (FR) | **OscarSantiss**: Chocolate Chip Bat Dragon (MFR) |
-| 20:55 | **DavlatkisK**: Sugar Glider (FR), Cabbit (FR) | **Chikity19**: Pineapple Owl (MFR) |
-| 20:55 | **Honeymoney522**: Papa Moose (R) | **brivqhn**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
-| 20:55 | **Mway010**: Reindeer Dragon ×2, Jacobin Pigeon (M), Japanese Snow Fairy (N), Bubblegeist | **Ollieball67880**: Fly-A-Pet Potion |
-| 20:55 | **aant_pl0**: Cerberus (FR) | **HighWay_ToN**: Ride-A-Pet Potion ×2 |
-| 20:55 | **Amnada202199**: Snowshoe Hare (M), Fly-A-Pet Potion, Reindeer Dragon, Dragonfly (N) | **Kelly_lovezz**: Skele-Rex (NFR) |
-| 20:55 | **Icnobbadisalt**: Cow (NFR) | **MapleLull**: Cow (FR) ×2, Fly-A-Pet Potion ×2 |
+| 21:00 | **unilums**: Vampire Dragon (FR), Hot Doggo, Spring Bunny Hood, Candyfloss Chick (R), Mermicorn, Frost Fury (FR) | **camello_sss**: Blazing Lion (FR) |
+| 21:00 | **youchi_nagi**: Fairy Bat Dragon (FR) | **Potatofarmsdrag**: Diamond Ladybug (MFR) |
+| 21:00 | **villa1603**: Reindeer Dragon ×4 | **Ollieball67880**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 21:00 | **Copyology**: Sakura Spirit (MFR) | **kaibodydump**: Cow (FR), Fairy Bat Dragon (NFR), Pig (R) |
+| 21:00 | **clarisse_tubeuse**: Kitty Bat (NR) | **Vika_20075051**: Fly-A-Pet Potion |
+| 21:00 | **reykasan16**: Turtle (FR), Strawberry Hatchlings (FR) ×2 | **coloma1000_7**: Strawberry Shortcake Bat Dragon (FR) |
+| 21:00 | **l_i8ra7**: Fly-A-Pet Potion | **Takai_Disgusting**: French Fries Stroller, Ginger Cat (NFR) |
+| 21:00 | **bacconehair56**: Skelicorn (NR), Wolf (N) | **vSinscvvxum**: Pet Handler Pro Certificate |
+| 21:00 | **Spooky_Aniyah**: Duck Floatie, Back Taco | **Ororo4476**: Reindeer Dragon |
+| 21:00 | **KitKat_435**: Werewolf (FR), Spring Bunny Hood | **47Milometers**: Kangaroo (FR) |
+| 21:00 | **staayyring**: Harp Seal, Mistletroll (N) | **dian_diW**: Fly-A-Pet Potion |
+| 21:00 | **rafaelousthecrazy**: Admin Abuse Box ×14 | **GINGERONE2022**: Pupcicle |
+| 21:00 | **youchi_nagi**: Sushi Penguin (MFR) | **hellofriendnicetome**: German Shepherd (MFR) |
+| 21:00 | **krxadm3**: Crystal Egg ×18 | **ChangeHerWay**: Ride-A-Pet Potion |
+| 21:00 | **Miki_Grovn**: Strawberry Hatchlings, Ride-A-Pet Potion | **baba_gur09**: Shark Puppy (R) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
