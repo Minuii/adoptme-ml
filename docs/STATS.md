@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 05:30 UTC by the scrape workflow._
+_Updated 2026-12-11 05:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 05:30 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 59,608 | 2026-12-11T05:30 |
-| elve | 31 | 92,744 | 2026-12-11T05:30 |
+| amvgg | 31 | 59,901 | 2026-12-11T05:40 |
+| elve | 31 | 93,161 | 2026-12-11T05:40 |
 
-## AMVGG completed trades: 143,432 total
+## AMVGG completed trades: 143,463 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 740 |
+| 2026-12-11 | 771 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 05:30 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:30 | **Baki_bns8**: Crystal Egg ×18 | **madmaddie123123**: Ride-A-Pet Potion |
-| 05:30 | **snowdrift18**: Rose Dragon (R), Lavender Dragon (FR), Possum (R), Jester Dragon (R) | **ZockerCelina_20**: Winged Tiger (FR) |
-| 05:30 | **imperson_trustme**: Fairy Bat Dragon (FR) ×2, Ride-A-Pet Potion ×2 | **pepidtu**: Strawberry Shortcake Bat Dragon (FR) |
-| 05:30 | **Thaly_vz**: Flash Weasel (R) | **EJ_vbz**: Haetyphoon (R) |
-| 05:30 | **Marwaxadoptme**: Bee Shuttle, Ride-A-Pet Potion | **qwlliix**: Rainbow Stroller |
-| 05:30 | **wx8zqxx**: Strawberry Hatchlings, Ride-A-Pet Potion | **mwahsrimi**: 2022 Birthday Party Horn |
-| 05:30 | **Jennie_Unxiee**: Strawberry Hatchlings | **sup3rek0**: Dragonfruit Fox ×8 |
-| 05:30 | **Yourgrandadpullsfr**: Easter Egg Stroller | **clumsibunsi**: Panda Pal |
-| 05:30 | **Sarahisthegoat51**: Parrot (FR) | **meowmeowmeowme_12**: Siamese Cat (MFR), 2022 Birthday Confetti Cannon |
-| 05:25 | **mk1qez**: Shrew (NR) | **ZtrawxVerry**: Hare (NR), Gecko (NR), Spring Bunny Hood, Butter Knife |
-| 05:25 | **VictoriaDimond12345**: Ride-A-Pet Potion | **comfyxsundazx**: King Bee (FR) |
-| 05:25 | **GetCursedMwah**: Jellyfish (R) | **lisathefunnypig**: Black-Chested Pheasant |
-| 05:25 | **exorcciism**: Alpaca (MFR), Alpaca | **momongaiepilled**: Cryptid (NFR), Sheeeeep (MFR), Lion Cub (MFR) |
-| 05:25 | **Qu33nDQCrimsonO19932**: Three Blind Mice ×12 | **Victorchan123**: Ride-A-Pet Potion |
-| 05:25 | **Chossaae**: Sugar Glider (FR), Water Rabbit (NR) | **laylaxox6789**: Cow (FR) |
+| 05:40 | **em0ollie**: Candicorn (MFR), Kangaroo (FR), Crocodile (R) | **LunarforcexD**: Crow (FR) |
+| 05:40 | **Acorn_24446**: Matcha Cat (R) | **glittrswan**: Clownfish (MFR) |
+| 05:40 | **Amvggtrad3r**: Goose (NFR) | **birdbo00**: Cabbit (NFR), Pet Handler Pro Certificate |
+| 05:40 | **flyttveg64**: Pig (FR), Flamingo (R), Fairy Bat Dragon (R), Ride-A-Pet Potion ×6 | **Bibisiwan**: Fairy Bat Dragon (NFR) |
+| 05:40 | **xyudrocher666**: Snowball Pug (N) | **PauPao01UwU**: Fly-A-Pet Potion |
+| 05:40 | **meowmeowmeowme_12**: Parrot (FR), Cheetah (NFR), 2022 Birthday Confetti Cannon, Purple Butterfly ×3, Blazing Lion Animated Sticker, Aye Aye (M), Boohoo (M), Bready Necklace, Flying Cloud | **wx8zqxx**: Many Mackerel (MFR) ×2 |
+| 05:40 | **Annsjdnsnjs**: Meerkat (MFR), Hare (MFR), Latte Kitsune (M), Cheetah (MFR), Moon Rabbit (MFR), Spring Bunny Hood | **Will0w_LIGHT2021**: Cryptid (NFR) |
+| 05:40 | **sen_goku123**: Cryptid (NFR) | **Annsjdnsnjs**: Alpaca (NR), Rainbow Maker, Unicorn Horn, 2022 Birthday Cake, Tiny Wings |
+| 05:40 | **ImBrokee_0**: French Bulldog (M) | **Annsjdnsnjs**: Rain Cloud Hat |
+| 05:40 | **Hellopeople1923k**: Siamese Cat (R) | **cu1tebun**: Unicorn Horn, Bready Necklace, Ride-A-Pet Potion |
+| 05:35 | **ellielielielieee**: Giant Panda (FR), Pink Cat, Copycat | **ImtheOGplug34**: Balloon Unicorn (FR) |
+| 05:35 | **sigmasigmaboy82712**: Munchkin Cat, Vampire Dragon (FR), Copycat ×2, Jester Dragon (FR), Unicorn (NR), Arctic Dusk Dragon (FR), Jester Dragon, Red Squirrel (NFR), Unicorn ×2, Unicorn (R) | **NoobToNorthernLands**: Arctic Reindeer (FR) |
+| 05:35 | **Shxdow_scxobs**: Kangaroo (FR), Strawberry Hatchlings (R), Ride-A-Pet Potion ×2 | **BreadPlayz20**: Chocolate Dutch Guinea Pig (MFR) |
+| 05:35 | **Constancee_Starr**: Jousting Horse (FR) | **Dontrymeomm**: Spring Bunny Feet ×2 |
+| 05:35 | **ii_EternalWarning**: Strawberry Shortcake Bat Dragon (FR) ×3, Ram (MR), Strawberry Hatchlings | **SPONGEBOBWASHEREEEE**: Strawberry Hatchlings (M) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
