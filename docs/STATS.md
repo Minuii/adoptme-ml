@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 07:55 UTC by the scrape workflow._
+_Updated 2026-12-11 08:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 07:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 64,169 | 2026-12-11T07:55 |
-| elve | 31 | 98,021 | 2026-12-11T07:55 |
+| amvgg | 31 | 64,329 | 2026-12-11T08:00 |
+| elve | 31 | 98,053 | 2026-12-11T08:01 |
 
-## AMVGG completed trades: 143,778 total
+## AMVGG completed trades: 143,790 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 1,086 |
+| 2026-12-11 | 1,098 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 07:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:00 | **Reset26566741**: Indian Flying Fox (MFR), Green Amazon (M), Choco Penguin (M), Clementine Owl (M), Mrs. Whiskerpips (M), Halloween White Mummy Cat (M), Halloween Black Mummy Cat (M), Sweetheart Rat (M), Arctic Hare (M) | **fenekitfixismymain**: Turtle (FR) |
+| 08:00 | **Kinia756**: Ride-A-Pet Potion | **JuniorGok**: Hooray ×6 |
+| 08:00 | **yayajustdance13**: Matcha Cat (NFR) | **St0pid_DeVil**: Copycat (NFR) |
+| 08:00 | **tecca_q**: Owl (FR), Dalmatian (FR), Arctic Fox (FR) | **clovvn_e**: Frost Dragon (FR) |
+| 08:00 | **giozioll327**: Mini Pig | **calzondeawa**: Turtle (FR), Unicorn Horn |
+| 08:00 | **kazuee_e**: Strawberry Shortcake Bat Dragon (FR), Cow, Cow (FR) | **jebh82ok**: Haetae (FR) |
+| 08:00 | **Ashdorae**: Crystal Egg ×5 | **juancito99max**: Cherry Blossom Flower Sticker ×6 |
+| 08:00 | **Ashdorae**: Crystal Egg ×5 | **juancito99max**: Cherry Blossom Tree Sticker ×6 |
+| 08:00 | **GPGalayxigirl**: Ocelot, Badger, Rabbit, Shiba Inu, Black-Footed Ferret, Pinkypillar | **Deinabiluana**: Alicorn |
+| 08:00 | **kyte219**: Ring-Tailed Lemur, Fly-A-Pet Potion ×11, Ride-A-Pet Potion | **fauzan_doll**: Fairy Bat Dragon (FR) |
+| 08:00 | **Stary_night1675**: Hedgehog (FR), Mini Pig (FR), Chocolate Dutch Guinea Pig (MFR), Owlbear (R), Count Slothula, Rooster, Penguin ×2, Pain au Chat | **alwyzchlqe**: Siamese Cat (MFR) |
+| 08:00 | **Cyxaruk_9877**: Midnight Dragon (FR), Moon Rabbit | **GEMYU900**: Gaelic Fae (NR) |
 | 07:55 | **Stubbornpuppy_99**: Snow Monkey (MFR) | **mylolovescats**: German Shepherd (MFR), S'mores Raccoon (MFR) |
 | 07:55 | **FlyToTheSaturn**: Silly Duck, Wolf, Robin ×3 | **Vica123bi**: Fly-A-Pet Potion |
 | 07:55 | **graveofsolitude**: Chocolate Dutch Guinea Pig (MFR), Unicorn Horn, Heart Bow, Tiny Wings | **xkay1iy1x**: Glacier Kitsune (MFR) |
-| 07:55 | **Navilolp**: Crystal Egg ×18 | **qwert1udikop**: Fly-A-Pet Potion |
-| 07:55 | **ngisepmobil2**: Kangaroo (FR) | **LEXBOOSTIK**: Vampire Dragon (FR), Lava Wolf (FR), Vanilla Penguin (NR), Haetyphoon (R), Chipmunk (FR) |
-| 07:55 | **ll_90dfhj**: Chocolate Dutch Guinea Pig ×4, Retired Egg, Endangered Egg, Fairytale Egg, Admin Abuse Egg, Crystal Egg | **tipp2x**: Chocolate Dutch Guinea Pig (N) |
-| 07:50 | **cuu**: Milk Choccybunny (MR), Mexican Wolf (M), Pudding Cat (N), Sunglider (FR), Unicorn (NFR), Dire Wolf (N), Frostbite Cub (N), Pupcicle (N), Sea Slug (R) | **Kaziee233**: Strawberry Hatchlings ×2 |
-| 07:50 | **serspect**: Chocolate Dutch Guinea Pig (MFR), Red Dutch Guinea Pig (NR), Goldhorn (NR) | **MAXX_Z145**: Strawberry Shortcake Bat Dragon (FR) |
-| 07:50 | **losrudos049**: Bat Dragon (FR) | **ilovetradingamvgg**: Giraffe (NFR), Arctic Reindeer (FR) |
-| 07:50 | **Seiyakung_TV**: Latte Kitsune (MFR) | **ilovetradingamvgg**: Strawberry Hatchlings (NFR) |
-| 07:50 | **love_uHahahah**: Turtle (FR), Kangaroo (FR), Great Pyrenees (NFR), Ride-A-Pet Potion | **Zy_xqq**: Arctic Reindeer (FR) |
-| 07:50 | **N0ELSV1BE**: Mini Pig (NFR) | **irlaugust13**: Candyfloss Chick (NFR), Goose (R), Cow Loves This Sticker |
-| 07:50 | **CatcCat_CatCat**: Goat (MFR) | **Lingling111206**: Halo, 2022 Birthday Cake, Unicorn Horn ×2, Tiny Wings |
-| 07:50 | **faikubjotch**: Tortoiseshell Guinea Pig (R) | **ZeinArchie**: Fly-A-Pet Potion ×5 |
-| 07:50 | **Themr_harlen0220**: Pet Handler Pro Certificate, Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×2 | **thre_1339**: Frost Unicorn (FR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
