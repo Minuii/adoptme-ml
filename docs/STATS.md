@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 03:16 UTC by the scrape workflow._
+_Updated 2026-12-11 03:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 03:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 55,341 | 2026-12-11T03:15 |
-| elve | 31 | 87,901 | 2026-12-11T03:16 |
+| amvgg | 31 | 55,671 | 2026-12-11T03:25 |
+| elve | 31 | 88,426 | 2026-12-11T03:25 |
 
-## AMVGG completed trades: 143,156 total
+## AMVGG completed trades: 143,172 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 464 |
+| 2026-12-11 | 480 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 03:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:15 | **Its_ArieDuh**: Unicorn Ducky (M), Starfish (M) | **Inganta07**: Ride-A-Pet Potion |
-| 03:15 | **wx8zqxx**: Blue Dog (R) | **JAJAJAN9199**: Blue Dog |
-| 03:15 | **tyyy_0013**: Candicorn, S'mores Raccoon (N) | **personal_stalker69**: Kangaroo (FR) |
-| 03:15 | **RealVeronnisaa**: Brown Springer Spaniel (MFR), Pupcicle (MFR), Ghost Bunny (MFR) | **mudfts**: Latte Kitsune (MFR) |
-| 03:15 | **lavamanos88**: Chocolate Chip Bat Dragon (MFR) | **QUliaka**: Cow (FR) ×4, Cow (R), Cow, Peppermint Penguin (R), Turtle (FR), Crocodile (R), Arctic Fox (R) ×2, Strawberry Shortcake Bat Dragon (FR) ×2, Rainbow Dragon (NR), Pretty Pony (N) |
-| 03:15 | **martins10530**: Ride-A-Pet Potion | **LIAXMLV**: Unicorn |
-| 03:15 | **wowohaha17**: Ezo Flying Squirrel ×18 | **latinapad8**: Fly-A-Pet Potion |
-| 03:15 | **smg4pro777**: Haetyphoon (NFR), Haetyphoon (N) | **Aquatic_Cor**: Goldhorn (MFR) |
-| 03:15 | **nucIearseasonss**: Fairy Bat Dragon, Fairy Bat Dragon (FR), Fly-A-Pet Potion | **Mar56060**: Strawberry Shortcake Bat Dragon (FR) |
-| 03:15 | **candicorn24hrs**: Black-Footed Ferret (N), Pupcake | **Drakosha_PloXoiyy**: Moon Rabbit |
-| 03:15 | **Ollieball67880**: Red Panda Ducky (M), Kiwi Kiwi | **mo2752401**: Ride-A-Pet Potion |
-| 03:15 | **v_hollowed**: Glormy Hound | **jessie4isaac**: Teddy Bear Friend (MFR) |
-| 03:15 | **dujdejnemsmala**: Evil Unicorn (FR), Turtle (FR), Kangaroo (FR), Bush Elephant (R), Tortuga de la Isla (FR), Ring-Tailed Lemur (R), Ring-Tailed Lemur, Flaming Zebra (MFR), Blue Ringed Octopus (MR), Lava Dragon (FR), Lava Dragon, Pet Handler Pro Certificate ×2, Giant Gold Scarab (R), Firefly (FR), Firefly, Golden Walrus (R), Lava Wolf (R) | **yk_xlea**: Owl (FR) |
-| 03:15 | **sIqughtered**: Cryptid (NFR) | **Will0w_LIGHT2021**: Cow (MFR) |
-| 03:15 | **Mikeoten0923**: Fairy Bat Dragon (FR) | **Nastya198632**: Copycat (N), Copycat |
+| 03:25 | **reaper_pickles**: Ride-A-Pet Potion | **Baltic027**: Paint Sealer ×15 |
+| 03:25 | **reaper_pickles**: Mermaid Splash Mega Neon Paint, Electric Tide Mega Neon Paint | **floralplum**: Ride-A-Pet Potion |
+| 03:25 | **ToxicwrIdx**: Fairy Bat Dragon (FR), Turtle (FR), Ride-A-Pet Potion ×2 | **Leandro097097**: Strawberry Shortcake Bat Dragon (FR) |
+| 03:25 | **Neli_lai**: Candicorn (FR), Arctic Dusk Dragon (R), Christmas Pudding Pup (R) | **Hi_IamLinet**: Turtle (FR) |
+| 03:25 | **kjm_5741**: Unicorn (FR), Lamb (R), Black Springer Spaniel (NR), Hare (NR), Sheeeeep, Goat (R), Shark (FR) | **Kipperlekangaroo**: Fly-A-Pet Potion ×17 |
+| 03:25 | **QnJuegaEstoEn2025**: Dire Stag (NFR) | **vSinscvvxum**: Ride-A-Pet Potion ×4 |
+| 03:25 | **pisapopakakashecki**: Ezo Flying Squirrel (M) | **mrsyxlv**: Pet Handler Pro Certificate |
+| 03:21 | **ojerico432**: Cabbit (NFR) ×2, Snowball Pet (MFR) | **is_Hector**: Owl (FR) |
+| 03:21 | **Maya44hl**: Copycat, Dragonfruit Fox, Respectful Mustache, Fly-A-Pet Potion, Eyepatch | **belensauria123**: Tiny Wings |
+| 03:21 | **Berryavenueslag**: Fly-A-Pet Potion | **terribleteddyy**: German Shepherd (R) |
+| 03:21 | **imbetter_wqo**: Merhorse | **butterfly46butter**: Moon Egg |
+| 03:21 | **fuzzy_ozzie**: Turtle (NFR), Cupid Dragon (FR) | **Maybeimnotbig**: Strawberry Shortcake Bat Dragon (FR) |
+| 03:21 | **TiffanyKimberIy**: Kangaroo (FR) ×2, Elephant (FR) | **Maybeimnotbig**: Strawberry Shortcake Bat Dragon (FR) |
+| 03:21 | **Trumba95**: Turtle (FR), Rain Cloud Hat, Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **Maybeimnotbig**: Strawberry Shortcake Bat Dragon (FR) |
+| 03:21 | **restfulll0ve**: Candicorn (R), Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×3 | **Helloboiiiiiiiii123**: Sugar Glider (FR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
