@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 17:16 UTC by the scrape workflow._
+_Updated 2026-12-11 17:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 17:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 82,721 | 2026-12-11T17:15 |
-| elve | 31 | 119,146 | 2026-12-11T17:16 |
+| amvgg | 31 | 83,154 | 2026-12-11T17:25 |
+| elve | 31 | 119,765 | 2026-12-11T17:25 |
 
-## AMVGG completed trades: 145,857 total
+## AMVGG completed trades: 145,940 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 3,165 |
+| 2026-12-11 | 3,248 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 17:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:15 | **SAMIRA_GACHA0**: Spring Bunny Nose, Cotton Candy Hat | **mattysaurusrexxx**: Snowshoe Hare (M) |
-| 17:15 | **yuri10199**: Haetyphoon (MFR), Flash Weasel (M), Strawberry Hatchlings, 2022 Birthday Party Horn | **coco_0718**: Albino Monkey (MFR) |
-| 17:15 | **july_jilz**: Reindeer Dragon | **Funnehfan_208**: Ride-A-Pet Potion |
-| 17:15 | **bubbleyish**: Dragonfruit Fox ×3 | **Commontoicepiercer06**: Snowshoe Hare (M) |
-| 17:15 | **karakyla20**: Kangaroo (FR), Fairy Bat Dragon (R) | **dacha_123561**: Goose (FR) |
-| 17:15 | **SierraPlayzADM**: Retired Egg ×16 | **CookieEshalCookie**: Cobra |
-| 17:15 | **toybeau772**: Giant Anteater | **citycat826**: Strawberry Hatchlings |
-| 17:15 | **Uty_91**: Cryptid (FR) | **GeneralPatrick_14**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
-| 17:15 | **moonlightnovax**: Fairy Bat Dragon (FR), Peppermint Penguin, Frost Fury (FR) | **zykgjmnzdhDgjzrky**: Fairy Bat Dragon (NFR) |
-| 17:15 | **1488DKOKER**: Unicorn | **Bikri467**: Ride-A-Pet Potion |
-| 17:15 | **V4mp_1respitt**: Reindeer Dragon (N), Golden Dragon | **YANCASIS2**: Ride-A-Pet Potion ×2 |
-| 17:15 | **XGhoul_SonX**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **ohmygodha453**: Lion Cub (FR) |
-| 17:15 | **jboonw**: Dire Wolf (N), Frog (R), Lunar Ox (R), Mrs. Whiskerpips (R), Red Squirrel (R), Robot (R), Angus Cow (N), Abyssinian Cat (N) | **alipolinax**: Ride-A-Pet Potion ×2 |
-| 17:15 | **William_17735**: Werewolf (MFR) | **WinterNataliaa**: Flash Weasel ×16 |
-| 17:15 | **Amm_lizza**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×11 | **Vitek_228666**: Kangaroo (FR) |
+| 17:25 | **Sprout228777**: Reindeer Dragon | **AutoHasRisen**: Snowshoe Hare (N) |
+| 17:25 | **jboonw**: Rabbit (FR), Zebra (N), Chocolate Labrador (R), Dingo (NR), Dolphin (R), Halloween Blue Scorpion (R), Poodle (N), Shih Tzu (N), Snow Cat (R), Red Squirrel | **alipolinax**: Ride-A-Pet Potion ×2 |
+| 17:25 | **Frieda_0130**: Ride-A-Pet Potion | **lo0vyyu**: Crystal Egg ×18 |
+| 17:25 | **Necro192**: Kitty Bat ×2 | **supersuslik0408**: Ride-A-Pet Potion |
+| 17:25 | **ojerico432**: Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Munchkin Cat (MR), Alley Cat (MFR), Mini Schnauzer (MFR), Snowball Pug (MR), Latte Kitsune (NR), French Bulldog (NR) | **0vD3sS**: Frost Dragon (FR) |
+| 17:25 | **Motylek908k**: Harp Seal | **dasha_123qwr**: Pet Handler Pro Certificate |
+| 17:25 | **bobafan0912**: Turtle (NFR), Goose (FR) | **ADOPTME_BOT2143**: Copycat (MFR) |
+| 17:25 | **elproXD_7v7**: Ride-A-Pet Potion ×3 | **Dash_2023crashh**: Dancing Dragon |
+| 17:25 | **FiresMiress**: Peacock, Reindeer Dragon | **AugustTrading2025**: Ride-A-Pet Potion |
+| 17:25 | **adkskfd**: Winged Tiger | **Chxrry1YT**: Pig, Fly-A-Pet Potion |
+| 17:25 | **booluqx**: Crystal Egg ×5 | **viktori_pro**: Christmas Spirit |
+| 17:25 | **C0okie_girl08**: Hedgehog, Dalmatian (R), Cow (R), Strawberry Hatchlings | **zyl0ttie_0rr**: Parrot (FR) |
+| 17:25 | **Lem0n_org**: Cow (FR), Cerberus (NFR) | **C0PHYAK**: Strawberry Hatchlings (N) |
+| 17:25 | **C0PHYAK**: Strawberry Hatchlings (N), Pet Handler Pro Certificate ×4 | **Lem0n_org**: Turtle (NFR) |
+| 17:25 | **MatchaL0veer**: Golden Penguin (NR), Dragonfruit Fox ×2, Alien Eyes Hat | **ddwesiredmimi**: Tiny Wings |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
