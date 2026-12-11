@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 00:31 UTC by the scrape workflow._
+_Updated 2026-12-11 00:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 00:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 49,432 | 2026-12-11T00:30 |
-| elve | 31 | 81,302 | 2026-12-11T00:30 |
+| amvgg | 31 | 49,820 | 2026-12-11T00:40 |
+| elve | 31 | 81,894 | 2026-12-11T00:40 |
 
-## AMVGG completed trades: 142,784 total
+## AMVGG completed trades: 142,800 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 92 |
+| 2026-12-11 | 108 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 00:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:30 | **xiivra**: Dalmatian, Fly-A-Pet Potion | **ukekieran**: Dalmatian (FR) |
-| 00:30 | **h4_cd**: Fly-A-Pet Potion | **7tfotxdt7put**: Lunar Moon Bear ×4 |
-| 00:30 | **sono7h**: Chihuahua, Shadow Dragon Ducky, Cold Cube, Frozen Penguin, Golden Griffin, Pandaguin Glooptodog, Teddy Bear Friend (N), Fennec Fox (N), Teddy Bear Friend | **Kiradroma0**: Ride-A-Pet Potion |
-| 00:30 | **BreadPlayz20**: Strawberry Shortcake Bat Dragon (FR), Burger Bun Hat | **sofhi786**: Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion ×4 |
-| 00:30 | **Summer_Meadows0**: Gingerbread Reindeer (NFR) | **superjoaco666**: Coyote (NFR) |
-| 00:30 | **yoshi_68892**: Elephant (R), Ride-A-Pet Potion ×2 | **hulk432197**: Kangaroo (R) |
-| 00:30 | **Cheesepuffs_007**: Harp Seal, Thunderfisher (N) | **che12young**: Bready Necklace, Ride-A-Pet Potion |
-| 00:30 | **deathhrosee**: Haetae, Pancake Stack, Fly-A-Pet Potion ×2 | **arshiapurva**: Tortuga de la Isla (MFR), Harp Seal (MR) |
-| 00:30 | **umrakuba**: Turtle (NFR), Turtle (FR) | **IzRaiaUwUZaia**: Cow (NFR) |
-| 00:30 | **1Shiikigamii6**: Cow (FR), Arctic Fox, Fly-A-Pet Potion ×4 | **Enzo_Gamer12367**: Strawberry Shortcake Bat Dragon (FR) |
-| 00:30 | **jurenemarj**: Stray Cat Dragon ×8 | **ilja_25**: Ride-A-Pet Potion |
-| 00:30 | **benju_16**: Mermicorn (FR) | **Heartz4_alizee**: Strawberry Tortle ×2 |
-| 00:30 | **alon3_thr3eatalt**: Ezo Flying Squirrel, Peachick (N) | **Leo482xxx**: Stitches, Little Lamb, Paint Sealer |
-| 00:30 | **Justin2Play**: Sugar Glider (R) | **GHALA704**: Strawberry Hatchlings (FR) ×2 |
-| 00:30 | **islandicsinger**: Strawberry Shortcake Bat Dragon (NFR), Turtle (FR) | **rxtsvqzz**: Giant Panda (FR) |
+| 00:40 | **Ashdorae**: Crystal Egg ×18 | **Ira_20086**: Ride-A-Pet Potion |
+| 00:40 | **xXprorick1928Xx**: Ride-A-Pet Potion ×4, Peachick (N) ×3, Aestus | **pushenn112**: Dragonfruit Fox (N) |
+| 00:40 | **lolojojo10o**: Strawberry Hatchlings ×3 | **holadiegoxlunaxd**: Burning Bunny (MFR), Toy Poodle (MFR), Kappakid (MFR), 2021 Uplift Butterfly (MFR) |
+| 00:40 | **selensecretacc**: Cow (FR), Fly-A-Pet Potion, Shadow Dragon Ducky | **RebornToPlayRoblox**: Border Collie (R), Mermicorn |
+| 00:40 | **IMAO_Kiy23ALT**: Chocolate Dutch Guinea Pig (MFR), Clover Cow (M) | **Ilyastyconne**: Dango Penguins (M), Tiny Wings |
+| 00:40 | **foreverforethel**: Balloon Unicorn (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **Cute_Kitty2505856**: Parrot (FR) |
+| 00:40 | **Bob_poortoo**: Munchkin Cat (MFR) | **cwttikttn**: Owlbear (MFR), Ride-A-Pet Potion |
+| 00:40 | **mira112709**: Zebra ×18 | **Elmasinsano_392**: Crystal Egg ×4 |
+| 00:40 | **mira112709**: Orangutan ×18 | **Elmasinsano_392**: Crystal Egg ×3 |
+| 00:40 | **KNOBHEAD1115**: Frog ×3, Pudding Cat | **Elmasinsano_392**: Ezo Flying Squirrel ×18 |
+| 00:40 | **altgenaratordhc31**: Strawberry Shortcake Bat Dragon (NFR) ×2, Cow (R) | **lollol5432154**: Frost Dragon (FR) |
+| 00:40 | **Dima_98909**: Crow (FR), Fairy Bat Dragon, Crocodile, Arctic Fox, Diamond Hummingbird (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **ImtheOGplug34**: Owl (FR) |
+| 00:40 | **SilaEnte**: Werewolf, Ride-A-Pet Potion ×4, Leopard Cat (N), Red Sand Dollar | **Ayoo_Lara**: Irish Water Spaniel, Giant Anteater, Dango Penguins, Sakura Spirit |
+| 00:40 | **M4NIAAC**: Owl (FR), Strawberry Hatchlings | **rastafarismo10**: Mini Pig (R), Fallow Deer (NR), Tiny Wings, Cabbit (FR), Cryptid |
+| 00:40 | **bloodymedsss**: Rainbow Maker, 2022 Birthday Cake, 2022 Birthday Party Hat | **eggandyhaha**: Candicorn (MFR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
