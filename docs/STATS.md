@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 12:40 UTC by the scrape workflow._
+_Updated 2026-12-11 12:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 12:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 73,050 | 2026-12-11T12:40 |
-| elve | 31 | 107,988 | 2026-12-11T12:40 |
+| amvgg | 31 | 73,197 | 2026-12-11T12:45 |
+| elve | 31 | 108,043 | 2026-12-11T12:46 |
 
-## AMVGG completed trades: 144,556 total
+## AMVGG completed trades: 144,557 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 1,864 |
+| 2026-12-11 | 1,865 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,6 +39,7 @@ _Updated 2026-12-11 12:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:45 | **Admirqx**: Dalmatian (FR), Arctic Reindeer (NFR), Unicorn Horn, Pet Handler Pro Certificate | **Savkin123n**: Parrot (FR) |
 | 12:40 | **rayofsunsean**: Strawberry Shortcake Bat Dragon (M), Owl (FR) | **Amvgg_Amvggg**: Shadow Dragon (FR) |
 | 12:40 | **rhubararian**: Giraffe (FR), Peppermint Penguin (NFR), Evil Unicorn (FR), Kangaroo (NFR), Cow (FR) ×3, Kangaroo (FR) ×2, Albino Monkey (FR), Great Pyrenees (MFR), Mrs. Whiskerpips (MFR), Ginger Cat (MFR), Sloth (NFR), Ride-A-Pet Potion | **akzoad**: Bat Dragon (FR) |
 | 12:40 | **nigelycudiera**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Strawberry Hatchlings (R) | **Lauvinjaa**: Panda (MFR), Kiwi (MR), Great Pyrenees (MFR), Great Pyrenees (M), Alley Cat (N), Flaming Fox (NFR), Queen Bee (NFR), Burger Bear (MR), Tanuki (M), Propeller Hat, Pancake Stack |
@@ -53,7 +54,6 @@ _Updated 2026-12-11 12:40 UTC by the scrape workflow._
 | 12:35 | **GeneralPatrick_14**: Ride-A-Pet Potion ×9 | **yelllley8**: Strawberry Hatchlings |
 | 12:35 | **lockefoo**: Zombie Buffalo (MFR), Spring Bunny Feet | **riley_gamer12389**: Candicorn (NR), Chicken (MFR), Pig (NFR) |
 | 12:35 | **MJBlissRoblox2**: Black-Chested Pheasant | **MHE_HUEVO1**: Ride-A-Pet Potion ×9 |
-| 12:35 | **valya45667iy553445**: Alley Cat (MFR) | **xxmoyzz**: Turtle (NFR), Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
