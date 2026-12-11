@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 17:01 UTC by the scrape workflow._
+_Updated 2026-12-11 17:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 17:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 82,068 | 2026-12-11T17:00 |
-| elve | 31 | 118,445 | 2026-12-11T17:01 |
+| amvgg | 31 | 82,533 | 2026-12-11T17:11 |
+| elve | 31 | 119,089 | 2026-12-11T17:10 |
 
-## AMVGG completed trades: 145,697 total
+## AMVGG completed trades: 145,831 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 3,005 |
+| 2026-12-11 | 3,139 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 17:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:00 | **farhXkitty**: Fairytale Egg ×7, Admin Abuse Egg, Royal Egg | **viki654789123**: Camel (M) |
-| 17:00 | **maleel01**: Unicorn (NFR) | **mal88429**: Ride-A-Pet Potion ×5 |
-| 17:00 | **maleel01**: Dark Choccybunny (M), Milk Choccybunny (M), Red Sand Dollar (R) | **Milechka_Pilmeshka**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 17:00 | **TrvstedEmX**: Chihuahua ×10 | **0kayGhoul**: Fly-A-Pet Potion |
-| 17:00 | **crack287458**: Ride-A-Pet Potion | **Pelmeshek_3218**: Reindeer Dragon ×3 |
-| 17:00 | **kristi_matv2287**: Glyptodon (NFR) | **the3reveng**: Fly-A-Pet Potion |
-| 17:00 | **Mommy_pro01**: Reindeer Dragon (M), Pig, Snowshoe Hare (N) ×2, Ride-A-Pet Potion, Thunderfisher ×5 | **XAxelX88**: Turtle (FR) |
-| 17:00 | **arcboys911**: Giraffe (FR), Cow (FR) ×2, Ring-Tailed Lemur, Ride-A-Pet Potion | **Emus101010**: Frost Dragon (NFR) |
-| 17:00 | **Antagonistq**: Reindeer Dragon ×2 | **rukiecookiewho**: Ride-A-Pet Potion |
-| 17:00 | **luv_Lillii**: Binturong (R) | **grijfe8r**: Snowshoe Hare ×9 |
-| 17:00 | **Zoomek62**: Reindeer Dragon, Snowshoe Hare ×2 | **loli_kuki9**: Ride-A-Pet Potion |
-| 17:00 | **diss0c1at1on**: Reindeer Dragon ×2 | **KIWIGrbx**: Ride-A-Pet Potion |
-| 17:00 | **gamereldark_YT**: Crab (NR), Glormy Dolphin, Water Opossum | **ghtjcgugc**: Ride-A-Pet Potion |
-| 17:00 | **MaHappyJasmine**: Reindeer Dragon (NR) | **DANIELJE56**:  |
-| 17:00 | **Lenny_Isales777**: Kangaroo (NFR), Arctic Fox (NFR) ×2, Kangaroo (FR), Fly-A-Pet Potion | **tkmbfr**: Evil Unicorn (FR), Ride-A-Pet Potion |
+| 17:11 | **hyungsik_2008**: Dragonfruit Fox (NR), Choco Penguin (MR), Alicorn (MFR), Spring Bunny Nose | **rando_acc1562**: Candicorn (FR) |
+| 17:11 | **Manga11998**: Cryptid (NFR) | **kaibodydump**: Strawberry Hatchlings (MFR), Chocolate Chip Bat Dragon (FR) |
+| 17:11 | **lolcryabtit6767**: Jester Dragon (MFR), Matcha Cat | **cat_lover14q**: Hero Gibbon (MFR) |
+| 17:11 | **Konfetka_Ybivaha**: Reindeer Dragon (N), Reindeer Dragon ×2 | **xhols09x**: Fly-A-Pet Potion ×2 |
+| 17:11 | **Brittany_1232010**: Snowball Pug (MFR), Pomeranian (MFR) | **qqw0xx11v**: Snowshoe Hare (M), Reindeer Dragon (NFR) |
+| 17:11 | **rini_nya1**: Reindeer Dragon (N) | **Flamedemonwolfdark**: Fly-A-Pet Potion ×2 |
+| 17:11 | **hibbstaming**: Strawberry Hatchlings (N), Candy Hare (MFR), Dango Penguins (MFR), Sushi Penguin (M), Sugar Glider, Fairy Bat Dragon (R), Halo, Pupcake | **jomkes67**: Strawberry Hatchlings (MFR) |
+| 17:11 | **adoptmelove_p**: Alicorn ×3 | **SEBASTIAN_030513**: Snowshoe Hare ×3 |
+| 17:11 | **g00dxgh0stl**: Fairy Bat Dragon (FR), Turtle, Ride-A-Pet Potion | **IXaviq**: Strawberry Shortcake Bat Dragon (FR) |
+| 17:11 | **Constancee_Starr**: Snowshoe Hare ×4, Purple Heart Glasses | **Pewciall**: Cotton Candy Hat |
+| 17:11 | **iamsoslay67frfr**: Tortuga de la Isla (R) | **H4rm0nicdsires**: Ride-A-Pet Potion ×5, Pain au Chat (N), Thunderfisher (N) |
+| 17:11 | **Bebra132005**: Pupcake, Mochi Meow (N) | **LaymushkaUwU**: Ride-A-Pet Potion |
+| 17:11 | **darjkpi**: Reindeer Dragon (N), Snowshoe Hare ×2, Fly-A-Pet Potion | **ll_llllpn**: Copycat |
+| 17:11 | **mm2profi417**: Ride-A-Pet Potion ×14 | **Kirpich518**: Crocodile (FR) |
+| 17:11 | **luvhariiz**: Snowshoe Hare ×4, Hooray | **00iAngell**: Snowshoe Hare (N) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
