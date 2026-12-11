@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 10:26 UTC by the scrape workflow._
+_Updated 2026-12-11 10:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 10:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 68,793 | 2026-12-11T10:25 |
-| elve | 31 | 103,362 | 2026-12-11T10:25 |
+| amvgg | 31 | 68,963 | 2026-12-11T10:30 |
+| elve | 31 | 103,379 | 2026-12-11T10:31 |
 
-## AMVGG completed trades: 144,122 total
+## AMVGG completed trades: 144,138 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 1,430 |
+| 2026-12-11 | 1,446 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 10:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:25 | **iiLxceyyii**: Cow (FR), Ride-A-Pet Potion, Munchkin Cat | **4mihka24**: Mini Pig (FR) |
-| 10:25 | **KRASOTA_I**: Fly-A-Pet Potion, Spring Bunny Feet | **gattitakawaii16**: Pancake Stack, Bready Necklace |
-| 10:25 | **Hermionee_05**: Golden Ladybug (NFR), Drake | **S1ck_Rabb1t**: Owlbear |
-| 10:25 | **seriously_samuel**: Peach Owl | **molqrx**: Candyfloss Mega Neon Paint |
-| 10:25 | **Ameera_109**: Binturong (MR) | **Princess_AllisonJ**: Yeti (MFR) |
-| 10:25 | **Xxxxashhhh**: Pet Handler Pro Certificate ×9 | **N0vaC0r3cPV0rt3xu126**: Kangaroo (FR) |
-| 10:25 | **nameless_95**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6 | **xzktoxzk**: 2022 Birthday Party Horn |
-| 10:25 | **xyza_starsmonica**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **lqxyii**: English Sheepdog (MR) |
-| 10:25 | **chiefkeezzf**: Black Macaque (N) | **Cyxaruk_9877**: Fly-A-Pet Potion |
-| 10:25 | **partyfairyy**: Fly-A-Pet Potion | **chiefkeezzf**: Haetyphoon |
-| 10:25 | **Oceanblvd1**: Chocolate Chip Bat Dragon (NR) | **Iunarpetals**: Mini Pig (NFR) |
-| 10:25 | **IIIWatchTheMoon0**: Ghostly Cat (MR) | **Anxelikup**: Fly-A-Pet Potion ×3 |
-| 10:25 | **0BVX1EMIS**: Ancient Dragon, Sloth, Golden Unicorn, Narwhal, Mummy Spider ×3 | **jsvngou**: Lynx |
-| 10:25 | **sjkshwiei**: Ride-A-Pet Potion | **bot_pro66**: Penguin (FR) |
-| 10:25 | **ADDOPTMEFARM4**: Crystal Egg ×18 | **slivka_76**: Ride-A-Pet Potion |
+| 10:30 | **DashaplayROBLOX545**: Strawberry Hatchlings, Pig (FR), Ride-A-Pet Potion ×3, Bunny Swirl (R), Southeast Asia Egg ×2 | **grcynh5**: Turtle (FR) |
+| 10:30 | **Justin2Play**: Dango Penguins ×9 | **MxssAnnx**: Strawberry Hatchlings |
+| 10:30 | **Gucci_1670**: Dodo (FR) | **ikabackflip**: Fly-A-Pet Potion |
+| 10:30 | **Vampxx2449**: Siamese Cat, Strawberry Hatchlings, Chihuahua (M), Matcha Cat, Indian Leopard (M), Burger Bear (NR), Cattuccino (M), Rain Boots, Wren (M), Maine Coon (NR), Bunny (MR) | **IUwUHello_FriendUwUI**: Strawberry Shortcake Bat Dragon (FR) |
+| 10:30 | **mwahsrimi**: Hedgehog | **DRA25466**: Chocolate Dutch Guinea Pig (MFR), Dango Penguins (MFR), Super Saru (MR), Pet Handler Pro Certificate, Fly-A-Pet Potion |
+| 10:30 | **Tllaaw**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Pet Handler Pro Certificate | **Huffyine**: Chocolate Dutch Guinea Pig, Dango Penguins ×4 |
+| 10:30 | **liah_bm123456**: Cabbit (FR), Candicorn, Glacier Kitsune (FR) | **Trading_4ccount2**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion |
+| 10:30 | **clalouetciedh**: Ancient Dragon ×16 | **gggpppgggppp1**: Ride-A-Pet Potion |
+| 10:30 | **nnk_ill**: Ride-A-Pet Potion | **capybar536**: Well, Actually Walrus Sticker, Cherry Blossom Tree Sticker ×7, Cherry Blossom Flower Sticker ×7 |
+| 10:30 | **alooshy123456789**: Strawberry Shortcake Bat Dragon (NFR), Spring Bunny Hood | **Siyunmeow**: Cryptid (FR), Unicorn Horn |
+| 10:30 | **fashiongirl_2013**: Haetyphoon | **tarrace_house**: Flash Weasel |
+| 10:30 | **ceeqwerty**: Turtle (FR) | **Mizumi_yiku**: Fallow Deer (NR), Glyptodon (NR), Strawberry Hat |
+| 10:30 | **snowdrift18**: Sheepdog Ducky (M), Gecko Ducky (M), Mummy Spider (M), Aye Aye (M), Clockwork Mouse (M), Ezo Flying Squirrel (NR), Albino Bat (NFR) | **esther3lla**: Silly Duck (N) |
+| 10:30 | **HOCOKKU**: Ride-A-Pet Potion | **cinamonroll_girls0**: Clubtail Dragonfly (M), Gecko Ducky (M) |
+| 10:30 | **GYUGYUBINIM**: Ride-A-Pet Potion, Rhino | **wn1xrss**: Biodome Home |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
