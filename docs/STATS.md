@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 16:31 UTC by the scrape workflow._
+_Updated 2026-12-11 16:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 16:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 80,730 | 2026-12-11T16:30 |
-| elve | 31 | 117,258 | 2026-12-11T16:30 |
+| amvgg | 31 | 81,144 | 2026-12-11T16:41 |
+| elve | 31 | 117,765 | 2026-12-11T16:40 |
 
-## AMVGG completed trades: 145,504 total
+## AMVGG completed trades: 145,537 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 2,812 |
+| 2026-12-11 | 2,845 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 16:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:30 | **SanzHarua**: Ezo Flying Squirrel ×4 | **WuemmelingL**: Kage Crow |
-| 16:30 | **FACTYOU_55**: Hooray ×11 | **MatchaL0veer**: Fly-A-Pet Potion |
-| 16:30 | **RipQT_LY1**: Seagull (N), Gingerbread Reindeer (NR), Tan Chow-Chow (NFR), Ride-A-Pet Potion, Nautilus, Pudding Cat | **kitigamelove**: Golden Hamster (N) ×2 |
-| 16:30 | **pinkblossom215**: Sushi Penguin | **NATORI_ALT**: Rat (N) |
-| 16:30 | **vvaryaa58AaS**: Ram (NR), Brown Springer Spaniel (NR), Dango Penguins, Sushi Penguin | **MJDaBest14**: Shark Puppy (R) |
-| 16:30 | **barbue_lipton**: Ring-Tailed Lemur (R) | **Samqui2010**: Reindeer Dragon (N), Reindeer Dragon ×3 |
-| 16:30 | **Zarinka564**: Ride-A-Pet Potion, Budgie Witch (N) | **verazzx700**: Ice Moth Dragon (FR) |
-| 16:30 | **Aeralika**: Badger (N), Ehecatl, Persian Cat, Pomeranian, Boohoo, Jumpscare, Ruddy Duck, Irish Setter (N), Shih Tzu (N), 2026 Birthday Butterfly (N), Clumpty (N), Blue Whale, Angus Bull, Mystic Wing Crown | **slivka_76**: Ride-A-Pet Potion |
-| 16:30 | **IXaviq**: Ride-A-Pet Potion | **cinamonroll_girls0**: Hooray ×4 |
-| 16:30 | **Evantime2525**: Candy Hare (MFR), Harp Seal (MFR), Head Chef, Tiny Wings, Latte Kitsune ×2, Ride-A-Pet Potion ×2 | **bffmade**: Copycat (MFR) |
-| 16:30 | **ZockerCelina_20**: Candyfloss Chick (R) | **unilums**: Arctic Fox (FR), Bunny Swirl (MFR) |
-| 16:30 | **kukisand_cream**: Husky (N) ×2, French Bulldog (N), Mini Schnauzer (N), Hyena, Red Dutch Guinea Pig | **sleepy_s0ren**: Jekyll Hydra (FR) |
-| 16:30 | **BaconxPoorll**: Bush Elephant, Frost Fury (F), Winged Tiger | **SU4PY_1**: Strawberry Hatchlings ×3 |
-| 16:30 | **RebornToPlayRoblox**: Reindeer Dragon | **lol_662720**: Ride-A-Pet Potion |
-| 16:30 | **iiNaomi_YTBR**: Forest Sprite (M), Irish Setter (M) | **fanksushavoro**: Ride-A-Pet Potion |
+| 16:40 | **valentinaajuwu**: Ride-A-Pet Potion ×2 | **bunnicao**: Reindeer Dragon (N) |
+| 16:40 | **isabella68078**: Ride-A-Pet Potion, Basic Egg ×3 | **MayaTychon**: Candyfloss Mega Neon Paint |
+| 16:40 | **jboonw**: Frost Fury (R) | **SyndromGG**: Ride-A-Pet Potion ×5 |
+| 16:40 | **Badbarbie123412**: Reindeer Dragon | **Nevaeh_ina**: Ride-A-Pet Potion |
+| 16:40 | **adoptmetr4dechalleng**: Wyvern (NR), Nautilus (R) | **vvaryaa58AaS**: Fly-A-Pet Potion |
+| 16:40 | **qw_wq20**: Fly-A-Pet Potion | **Gucci_1670**: Harp Seal, Mochi Meow |
+| 16:40 | **juan71831a**: Fly-A-Pet Potion | **lol_662720**: Haetyphoon |
+| 16:40 | **Sofixzz122**: Reindeer Dragon, Pom Pom Lemming ×4, Snowshoe Hare ×2 | **nastyxx_ww**: Ride-A-Pet Potion |
+| 16:40 | **Realunbothrd**: Fly-A-Pet Potion ×2 | **vahnpot**: Reindeer Dragon ×6 |
+| 16:40 | **meryemxvictoria**: Reindeer Dragon ×2 | **Demjoiko7654**: Ride-A-Pet Potion |
+| 16:40 | **FruusdCVC**: Snowshoe Hare ×9 | **0kayGhoul**: Fly-A-Pet Potion |
+| 16:40 | **cake2014929**: Ride-A-Pet Potion, Pupcicle | **MatchaL0veer**: Reindeer Dragon, Hooray, Snowshoe Hare, Ezo Flying Squirrel, Pom Pom Lemming, Teddy Bear Friend, Clockwork Mouse |
+| 16:40 | **Iuvvlilyalt**: Black-Footed Ferret (M), Crimson Cape (M) | **1Biahsz_altx**: Pet Handler Pro Certificate |
+| 16:40 | **DefonotMariaXOX**: Parrot (FR) | **adopme2acute**: Strawberry Shortcake Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon, Flamingo (FR), Unicorn |
+| 16:40 | **Vqmpstqrry**: Gaelic Fae (MFR), Diamond Hamster (MFR), Moonbeam Butterfly (MFR), Bunny Swirl (MFR) | **joS2MASTER**: Caelum Cervi (MFR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
