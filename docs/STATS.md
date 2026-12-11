@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 09:16 UTC by the scrape workflow._
+_Updated 2026-12-11 09:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 09:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 66,579 | 2026-12-11T09:15 |
-| elve | 31 | 100,651 | 2026-12-11T09:16 |
+| amvgg | 31 | 66,911 | 2026-12-11T09:25 |
+| elve | 31 | 101,091 | 2026-12-11T09:25 |
 
-## AMVGG completed trades: 143,945 total
+## AMVGG completed trades: 143,961 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 1,253 |
+| 2026-12-11 | 1,269 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 09:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:15 | **Laktozik1**: Cow (FR), Cabbit (FR), Peppermint Penguin (FR), Sugar Glider (FR), Mermicorn (FR), Siamese Cat (FR), Candyfloss Chick (FR), Rose Dragon | **Ryuchoaa**: Owl (FR) |
-| 09:15 | **THOLING1232**: Pink Cat, Sakura Spirit (FR), Arctic Dusk Dragon (FR), Fly-A-Pet Potion ×2, Red Dutch Guinea Pig (N) | **abzordex**: Cow (FR), Ezo Flying Squirrel ×2 |
-| 09:15 | **mylacecorset**: Strawberry Hatchlings (N) | **Dinkarrt**: Cabbit (FR) |
-| 09:15 | **DylanTheWizards**: Cow (MFR), Haetae (FR), Hyena (MFR), Cow (FR) ×9, Cow (R) ×3 | **Cryptoscutiee**: Bat Dragon (FR) |
-| 09:15 | **Luca_vii1**: Bat Dragon (FR), Crow (FR), Cryptid (FR), Mini Pig (FR), Goose (FR) | **Cryptoscutiee**: Shadow Dragon (NFR) |
-| 09:15 | **Diona_0703**: Cow (FR), Kangaroo (R) | **KimikoYuka**: Strawberry Shortcake Bat Dragon (FR) |
-| 09:15 | **Bunnypower596**: Unicorn (FR), Picnic Basket, Strawberry Shortcake Bow | **romulinhogameplays23**: Dragonfruit Fox (R), Ride-A-Pet Potion |
-| 09:15 | **goblincore_emor**: Fly-A-Pet Potion ×9, Bee (NR) | **DylanTheWizards**: Ride-A-Pet Potion ×17 |
-| 09:15 | **khaoixx**: Haetae (FR), Fly-A-Pet Potion ×11 | **lockefoo**: African Wild Dog (FR) |
-| 09:15 | **Shade2560**: Royal Mistletroll (FR), Matcha Cat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **qx0will2**: Cow (FR) |
-| 09:15 | **MMouse57**: Strawberry Shortcake Bat Dragon (FR) | **itemhouse1**: Kangaroo (NFR), Jousting Horse (NR), Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 09:11 | **Stella_Parker2**: 2021 Uplift Butterfly (NFR), Ram, Ride-A-Pet Potion | **cyb3r_tr4ssh**: Polar Bear (R) |
-| 09:11 | **GG_BLOX28**: Hopbop (MFR), Scarecrow Crow | **belK0T**: Ride-A-Pet Potion ×3 |
-| 09:11 | **himTRADER1s**: Hedgehog (FR), Tiny Wings | **thatGoofyFelix**: Arctic Reindeer (FR), Fairy Bat Dragon (FR), Arctic Fox (R), Ride-A-Pet Potion |
-| 09:11 | **gus123836**: Golden Lettuce | **gggpppgggppp1**: Ezo Flying Squirrel (N) ×3 |
+| 09:25 | **Ailya2_20**: Elf Hat | **RegisteredPyromaniac**: Fly-A-Pet Potion |
+| 09:25 | **blushbyelle**: Balloon Unicorn (FR), Strawberry Hatchlings | **cutestpuppi123**: Chocolate Chip Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR) |
+| 09:25 | **fitt04_08**: Fly-A-Pet Potion ×18 | **3uneo**: Cow (FR) |
+| 09:25 | **Megabaddiesus2**: Winged Horse (NFR) | **Ricardojimenezelpro**: Pancake Stack, 2022 Birthday Confetti Drape, Black-Footed Ferret (N) |
+| 09:25 | **kassperer**: Ride-A-Pet Potion ×2 | **gggpppgggppp1**: Pet Handler Pro Certificate |
+| 09:25 | **snowdrift18**: Turtle (FR), Fairy Bat Dragon (FR), Kangaroo (FR), Phantom Dragon (N), Shark Puppy (FR), Many Mackerel | **elpepexunu0**: Cryptid (FR) |
+| 09:20 | **muniradypa**: Sunrise Duckling ×2 | **soisomin**: Ride-A-Pet Potion |
+| 09:20 | **hollistercustomer**: Great Pyrenees (N), Great Pyrenees ×12 | **dcoyfyx**: Strawberry Hatchlings |
+| 09:20 | **evescupid**: Yeti (MFR), Red Squirrel (MFR), Royal Palace Spaniel (MFR), Ride-A-Pet Potion | **Josee_maanuel**: Ice Cream Hermit Crab (MFR) |
+| 09:20 | **gugugaga676767841**: Haetae (FR) | **lockefoo**: Hedgehog (FR), Arctic Reindeer (FR) |
+| 09:20 | **sunnieFlow**: Elephant (FR) | **daxalikee2001**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×3, Shetland Pony Light Brown |
+| 09:20 | **Mashroom22222**: Pig (FR), Arctic Fox | **Bismuth234**: Candicorn (FR) |
+| 09:20 | **Kumikohy**: Crystal Egg ×9 | **PELMEN_225054**: Unicorn |
+| 09:20 | **OJC_Star45**: Ride-A-Pet Potion ×7 | **kyte219**: Sakura Spirit (FR) |
+| 09:20 | **Emma12312001**: Goose (NFR) | **julleeai**: Cryptid (FR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
