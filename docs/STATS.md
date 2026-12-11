@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 20:40 UTC by the scrape workflow._
+_Updated 2026-12-11 20:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 20:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 90,863 | 2026-12-11T20:40 |
-| elve | 31 | 128,834 | 2026-12-11T20:40 |
+| amvgg | 31 | 91,050 | 2026-12-11T20:45 |
+| elve | 31 | 128,882 | 2026-12-11T20:46 |
 
-## AMVGG completed trades: 147,204 total
+## AMVGG completed trades: 147,208 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 4,512 |
+| 2026-12-11 | 4,516 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,6 +39,10 @@ _Updated 2026-12-11 20:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 20:45 | **Applekookie_1**: Strawberry Shortcake Bat Dragon Sticker, Fairy Bat Dragon Sticker, Sakura Spirit Sticker, Kappakid Sticker | **lvsthearts**: Ride-A-Pet Potion |
+| 20:45 | **xxXx_loverly**: Tiny Wings | **MateoMario56**: Reindeer Dragon (N), Reindeer Dragon ×8, Ride-A-Pet Potion ×2 |
+| 20:45 | **luvyerh**: Tiny Wings | **Breadon_t0ast**: Arctic Fox (FR) |
+| 20:45 | **Milalsha_money**: Reindeer Dragon ×2 | **RBstela**: Black Springer Spaniel |
 | 20:40 | **9ncha**: Christmas Spirit (M) | **CAXAROK2015052**: Spring Bunny Hood |
 | 20:40 | **scrossgirl**: 2022 Birthday Cake | **Deamh_1**: Unicorn Horn, Strawberry Hat |
 | 20:40 | **hipizzaok123**: Reindeer Dragon ×2 | **kawaiipenguin9**: Ride-A-Pet Potion |
@@ -50,10 +54,6 @@ _Updated 2026-12-11 20:40 UTC by the scrape workflow._
 | 20:40 | **avuciy**: Llama (R) | **iuvzjules**: Reindeer Dragon ×3 |
 | 20:40 | **pawviv**: Copycat | **master_10099**: Snowshoe Hare (M) |
 | 20:40 | **Deamh_1**: Reindeer Dragon ×3, Snowshoe Hare ×4, Pom Pom Lemming ×4 | **Whattimeisoops**: Dango Penguins ×2, Sushi Penguin |
-| 20:40 | **ffdsfdjftyj**: Peppermint Penguin (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **Karen_Hot01**: Cow (FR) |
-| 20:40 | **1kweezzee**: Arctic Fox (R), Frost Fury (FR) | **momomopo622**: Crocodile (FR) |
-| 20:40 | **xllil_44**: Alpaca (R) | **CHS119**: Amami Rabbit (MR), Gecko (MFR), Arctic Fox, Swan (N) |
-| 20:40 | **zad2930**: Thunderfisher ×18 | **iiN044**: Retired Egg ×4 |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
