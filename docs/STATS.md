@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 06:11 UTC by the scrape workflow._
+_Updated 2026-12-11 06:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 06:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 60,874 | 2026-12-11T06:11 |
-| elve | 31 | 94,118 | 2026-12-11T06:10 |
+| amvgg | 31 | 61,029 | 2026-12-11T06:15 |
+| elve | 31 | 94,169 | 2026-12-11T06:16 |
 
-## AMVGG completed trades: 143,516 total
+## AMVGG completed trades: 143,519 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 824 |
+| 2026-12-11 | 827 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,6 +39,9 @@ _Updated 2026-12-11 06:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:15 | **Tree092109**: Ride-A-Pet Potion | **AdamBawaaneh6**: Panda |
+| 06:15 | **jjjerrke12**: Fly-A-Pet Potion ×4, Pet Handler Pro Certificate ×2, 2D Kitty ×2 | **awita_92729**: Robo Dog (MFR) |
+| 06:15 | **mychemgeek**: Rainbow Maker, Dalmatian (FR), Siamese Cat, Tiny Wings | **snyyyp**: Siamese Cat (MFR) |
 | 06:06 | **Angelika_13V**: Arctic Reindeer (FR), Turtle (FR) ×2, Yeti (MFR), Robo Dog (R), King Bee (R), Hawk (R), Cobra (R), Ride-A-Pet Potion | **heeseungspookie**: Lion Cub (MFR) |
 | 06:06 | **jcbbfbcbvrvfj**: Panda | **vryxsian**: Chihuahua ×5 |
 | 06:06 | **snyyyp**: Goose (FR) ×4 | **Derpomtis**: Siamese Cat (MFR), Border Collie, Latte Kitsune, Spring Bunny Feet |
@@ -51,9 +54,6 @@ _Updated 2026-12-11 06:11 UTC by the scrape workflow._
 | 06:06 | **Imoi716**: Rock, Icy Porcupine, Pomeranian, Mole, Starfish, Snowy Mammoth, Amber Butterfly, Ginger Cat, Little Lamb, Shiba Inu, Bandicoot, Stingray, Robot, Red Panda, Black-Footed Ferret | **lovexpompompurin**: Strawberry Shortcake Bow |
 | 06:06 | **umrakuba**: Dango Penguins (N), Jester Dragon (R) | **kiiko_you**: Pig (R) |
 | 06:06 | **ngisepmobil2**: Kangaroo (FR), Fly-A-Pet Potion ×2 | **xd_xd3493**: Candicorn (FR), Frost Fury (FR) |
-| 06:06 | **Geely_emgrand8**: Strawberry Hatchlings | **soisomin**: Frostbite Bear |
-| 06:06 | **finik4901**: Boohoo (M), Snowy Mammoth (N) | **dian_diW**: Pet Handler Pro Certificate |
-| 06:00 | **EHSTASAMKAS**: Strawberry Tortle (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **jose12345uwuxd**: Candicorn (FR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
