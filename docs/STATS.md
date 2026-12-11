@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 12:56 UTC by the scrape workflow._
+_Updated 2026-12-11 13:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 12:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 73,497 | 2026-12-11T12:55 |
-| elve | 31 | 108,668 | 2026-12-11T12:55 |
+| amvgg | 31 | 73,660 | 2026-12-11T13:00 |
+| elve | 31 | 108,694 | 2026-12-11T13:01 |
 
-## AMVGG completed trades: 144,609 total
+## AMVGG completed trades: 144,619 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 1,917 |
+| 2026-12-11 | 1,927 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 12:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:00 | **karamelka486**: Crow (NFR) | **le_774**: Turtle (FR) ×2, Mini Pig (FR), Sugar Glider (FR), Cow (FR), Hedgehog (FR), Dalmatian (FR), Arctic Reindeer (R), Ginger Cat (MR), Ride-A-Pet Potion ×2 |
+| 13:00 | **muniradypa**: Sunrise Duckling ×2 | **jam0khurt**: Ride-A-Pet Potion |
+| 13:00 | **Froggy_top229**: Slimingo (MFR) | **annalullapip1**: Snow Monkey, Ring-Tailed Lemur (R) ×2 |
+| 13:00 | **Hasiiiiiiiiiiiii**: Christmas Pudding Pup (NFR) | **NotSweatyOnion**: Pain au Chat, Puffin (FR), Pink Cat (R), Ride-A-Pet Potion, Narwhal (N) |
+| 13:00 | **doidinha52349k**: Ride-A-Pet Potion | **defnotririx**: Dragonfruit Fox |
+| 13:00 | **honeydew_pancakes101**: Retired Egg ×4 | **saulKOMBAT**: Teddy Bear Friend ×3 |
+| 13:00 | **JethroPlayzR**: Kangaroo (FR), Ride-A-Pet Potion ×6 | **yRafah_Bloxinha**: Turtle (FR) |
+| 13:00 | **sadmanjahin**: Fairy Bat Dragon (FR) | **aristonamar231**: Turtle (FR) |
+| 13:00 | **Eiduux**: Alpaca, Kookaburra, Ram, Lamb, Flaming Fox, Arctic Fox, Harp Seal | **loveminari_6**: Chocolate Chip Bat Dragon (FR) |
+| 13:00 | **myspofity**: Solaris (NR) | **Dash_2023crashh**: Gingerbread Reindeer (M) |
 | 12:55 | **8blueberries3**: Copycat | **LlLITHH_00**: Pet Handler Pro Certificate, Fly-A-Pet Potion ×2 |
 | 12:55 | **OwO_5002**: Arctic Fox (R), Fly-A-Pet Potion | **lenlenfian**: Pig (R) |
 | 12:55 | **plooosn**: Candicorn (NFR), Strawberry Hatchlings (N), Glacier Kitsune (NFR), Flamingo (R), Lava Dragon (NFR), Strawberry Shortcake Bat Dragon (NFR), 2022 Birthday Cake | **leruval**: Frost Dragon (FR) |
 | 12:55 | **WENDXIG0**: Peppermint Penguin (FR) | **rayofsunsean**: Strawberry Hatchlings ×3, Ride-A-Pet Potion ×3 |
 | 12:55 | **fashiongirl_2013**: Haetyphoon | **rxsilverr**: Flash Weasel |
-| 12:55 | **kuromi_BRD**: Cow (FR), Kangaroo (FR), Kangaroo (R), Sakura Spirit (FR), Ghostly Cat (MFR), Alley Cat (N), Pupcicle (M), Red Fox (MR), Elephant (FR), Fly-A-Pet Potion | **akzoad**: Haetae (FR) |
-| 12:55 | **dogsier02**: Dalmatian (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Audreylove209**: Turtle (FR) ×2, Shark Puppy (R) |
-| 12:55 | **lillyspolars**: Hedgehog (NFR) | **yumanera**: Cryptid (FR), Strawberry Shortcake Bat Dragon (FR), Cow (FR), Ride-A-Pet Potion |
-| 12:55 | **B282728**: Strawberry Shortcake Bat Dragon (FR), Strawberry Shortcake Bat Dragon Backpack, Dango Penguins (R) | **Adoptmetakc**: Arctic Reindeer (FR) |
-| 12:55 | **hiimsolucky123**: Papa Moose (MFR) | **TrikruRiseismymain**: Ring-Tailed Lemur (MFR), Diamond Hamster (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
-| 12:55 | **B282728**: Candicorn (FR), Copycat (N) | **Adoptmetakc**: Strawberry Shortcake Bat Dragon (FR) |
-| 12:55 | **B282728**: Strawberry Shortcake Bat Dragon (FR), Copycat (N), Rainbow Maker, Therapy Dog (M) | **Adoptmetakc**: Haetae (FR) |
-| 12:55 | **khaoixx**: Aztec Egg ×18 | **dimdimuch_123**: Ride-A-Pet Potion |
-| 12:55 | **kyte219**: Naughty Mistletroll (MFR), Ride-A-Pet Potion | **getouthewayy**: Fairy Bat Dragon (R), Baku (MFR) |
-| 12:55 | **z_vmi**: Turtle (FR) ×2, Turtle (R) ×2, Cherry-On-Top, 2022 Birthday Party Hat, Green Butterfly (MR), Candicorn (R), Kangaroo (FR), Panda (MFR), Albino Monkey (FR), Peppermint Penguin (FR), Goose (FR), Snowball Pet (MR), Pancake Stack | **missy_Artz**: Parrot (NFR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
