@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 03:01 UTC by the scrape workflow._
+_Updated 2026-12-11 03:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 03:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 54,828 | 2026-12-11T03:00 |
-| elve | 31 | 87,231 | 2026-12-11T03:01 |
+| amvgg | 31 | 55,155 | 2026-12-11T03:10 |
+| elve | 31 | 87,862 | 2026-12-11T03:10 |
 
-## AMVGG completed trades: 143,114 total
+## AMVGG completed trades: 143,135 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 422 |
+| 2026-12-11 | 443 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 03:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:00 | **Anarekaa**: Peppermint Penguin, Siamese Cat (FR), Fly-A-Pet Potion, Regal Roller | **swwprincess**: Dalmatian (FR) |
-| 03:00 | **addidas1133**: Boohoo ×2, Jumpscare ×2, Glyptodon Ducky ×2, Gibbon, Ice Cube, Pandaguin Glooptodog ×4, Mummy Spider ×4 | **Rin_itoshisspouse**: Frostbite Cub |
-| 03:00 | **SAS7225**: Unicorn ×6 | **cinammoroll_bun**: Copycat |
-| 03:00 | **BreadPlayz20**: Shadow Dragon Ducky (MFR), Giant Black Scarab (MR) | **thebiteof87x7**: Dimorphodon (MR) |
-| 03:00 | **ross98715**: Candicorn (MFR), Kangaroo (FR), Crocodile (R) | **em0ollie**: Balloon Unicorn (FR) |
-| 03:00 | **remaininsoul**: Sushi Penguin, Gumball Caterpillar (N) | **Vexvzr**: Ride-A-Pet Potion |
-| 03:00 | **4tmzz**: Polar Bear, Alicorn (N) | **Cloudi_Pengu2**: Unicorn (N) |
-| 03:00 | **GabrielHeYuxuan769**: Ezo Flying Squirrel ×18 | **r0mmul4s**: Ride-A-Pet Potion, Dog |
-| 03:00 | **no_name12345654321**: Hot Doggo (FR), Ride-A-Pet Potion | **Culimundimulo**: Unicorn Horn, Kangaroo (FR) |
-| 02:56 | **eunhye742**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×7 | **Noob12368f**: Kangaroo (FR) |
-| 02:56 | **Haipookie26**: Shark Puppy (R), Cattuccino (N), Jeff's Nametag | **Noob12368f**: Fly-A-Pet Potion ×7 |
-| 02:56 | **Fernanditaaa_mtz**: Ant ×4, Black Tiger ×3, Budgie Witch ×3 | **Rin_itoshisspouse**: Skelicorn |
-| 02:56 | **jazmine16_You**: Cuddly Candle (FR) | **bxllaashh**: Chihuahua ×2, Crystal Egg ×8 |
-| 02:56 | **Una12241**: Frost Dragon (FR), African Wild Dog (NR), Cabbit (NFR) | **NaLuJoa2**: Bat Dragon (FR) |
-| 02:56 | **dagydag**: Copycat (N), Turtle (FR) | **lolmeits_lisa2**: Chocolate Chip Bat Dragon (FR) |
+| 03:10 | **Kipperlekangaroo**: Arctic Fox (R) ×2, Ride-A-Pet Potion | **QUliaka**: Castle Hermit Crab (MFR), Gecko (MR) |
+| 03:10 | **EthanNovaZoom2024**: Turtle (FR) | **ToxicwrIdx**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×12 |
+| 03:10 | **thomasgrey_348**: Fairy Bat Dragon (FR), Red Dutch Guinea Pig (R), Hyena (R), Black Chow-Chow (NFR), Bunny Swirl (NFR) | **kcroshaw**: Cow (FR) |
+| 03:10 | **krxadm3**: Crystal Egg ×17 | **Dasha_melasha212**: Ride-A-Pet Potion |
+| 03:10 | **csg8f**: Crocodile (R), Fly-A-Pet Potion | **TwistedK1tty**: Nessie (FR), Sakura Spirit (FR), Meerkat (R) |
+| 03:10 | **Marvinbbxd**: Tortoiseshell Guinea Pig, Munchkin Cat, Honey Badger, Fly-A-Pet Potion | **baby_sosabackup**: Turtle (FR) |
+| 03:10 | **xiparo**: Dango Penguins ×8 | **Chuyaria3**: Strawberry Hatchlings |
+| 03:10 | **giraffe3815**: Siamese Cat, Candyfloss Chick (FR) | **lovelydove480**: Goose (FR) |
+| 03:10 | **0kxxie**: Ride-A-Pet Potion ×2 | **AMOANICOLE78**: Fly-A-Pet Potion |
+| 03:10 | **P4wz111**: Indian Leopard (M) | **Vampxx2449**: Singularity Beetle (M) |
+| 03:10 | **melinaftu**: Sakura Spirit (NFR), Pupcake (M) | **Vzxenom**: Dragonfruit Fox (MFR) |
+| 03:10 | **starswirl_64**: Glyptodon ×4 | **zdobit**: Ride-A-Pet Potion |
+| 03:10 | **zakytakynooob**: Pineapple Owl (MFR) | **adorxsean**: Prismatic Butterfly (MFR), Mule (MFR) |
+| 03:10 | **Qu33nDQCrimsonO19932**: Fly-A-Pet Potion ×7 | **qwerk2222**: Ride-A-Pet Potion ×13 |
+| 03:10 | **natyxsqaud**: Strawberry Shortcake Bat Dragon (FR) | **nucIearseasonss**: Fairy Bat Dragon (FR) ×2, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
