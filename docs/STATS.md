@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 11:41 UTC by the scrape workflow._
+_Updated 2026-12-11 11:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 11:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 71,140 | 2026-12-11T11:40 |
-| elve | 31 | 105,806 | 2026-12-11T11:40 |
+| amvgg | 31 | 71,301 | 2026-12-11T11:45 |
+| elve | 31 | 105,852 | 2026-12-11T11:46 |
 
-## AMVGG completed trades: 144,364 total
+## AMVGG completed trades: 144,391 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 1,672 |
+| 2026-12-11 | 1,699 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 11:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:40 | **irinkq_sley**: Yeti (MFR), Binturong (MFR), Black Macaque (MFR), Longhorn Cow (MFR), Highland Cow (MFR), Pomeranian (M), Ice Cream Cone Hat, Pink Cat Ear Headphones, Pink Heart Glasses, Blue Butterfly Wings, Ketchup and Mustard Jetpack, Pink Instant Camera ×2, Cotton Candy Hat, Rain Hat, Biodome Home | **Syshsf237**: Meerkat (MFR) |
-| 11:40 | **Huffyine**: Ride-A-Pet Potion | **Laura_ja1230**: Dumpling Friend Hat |
-| 11:40 | **Hsjshshsh_6**: Strawberry Hatchlings (FR), Fairy Bat Dragon (FR), Ride-A-Pet Potion ×2 | **ksenua1213_ro**: Goose (R) |
-| 11:40 | **LoveeSpongeBob**: Jetpack, Thinking Hat, Tiny Wings, Banana Hat, Jeff's Nametag, Cotton Candy Hat | **WeArentLiving**: 2022 Birthday Cupcake Shoes |
-| 11:40 | **zxl0106**: Cow (FR) | **xyudrocher666**: Fly-A-Pet Potion ×18 |
-| 11:40 | **clalouetciedh**: Ancient Dragon ×16 | **lhfshkg**: Ride-A-Pet Potion |
-| 11:40 | **990ggi**: Frostbite Bear (R), Strawberry Hatchlings (R) | **LLLLLL1283**: Grim Dragon (FR) |
-| 11:36 | **Alisa_GamesFinni**: Peppermint Penguin (R), Candicorn, Mahi Mahi | **yyour_beauty**: Arctic Reindeer (FR) |
-| 11:36 | **hoyafangs**: Candicorn (FR), Nessie (R) | **Bogdaha955**: Pig (FR) ×2 |
-| 11:36 | **quinniaqila**: Candicorn (R), Bunny Swirl (NR), Pet Handler Pro Certificate, Mochi Meow (NR) | **Limonka1378**: Siamese Cat (R) |
-| 11:36 | **Laktozik1**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion | **Jxpry12**: Turtle (FR) |
-| 11:36 | **clalouetciedh**: Dragonfly ×18 | **xXxDoLdAeBxXx**: Ride-A-Pet Potion |
-| 11:36 | **Ania_Dixie**: Dire Wolf (M) | **Demjoiko7654**: Ride-A-Pet Potion ×2 |
-| 11:36 | **MinhLovesFurriess**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **Beusooll**: Cryptid (FR) |
-| 11:36 | **ava100192**: Mexican Wolf (M) | **sleepysyamz**: Crystal Egg ×9 |
+| 11:45 | **Jakey_Makeyy**: Pig, Fly-A-Pet Potion | **hoyafangs**: Munchkin Cat (R) |
+| 11:45 | **Laktozik1**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **Ava1_1yo**: 2022 Birthday Confetti Cannon |
+| 11:45 | **arttupppa**: Siamese Cat (R), Fly-A-Pet Potion, Dragonfruit Fox, Ride-A-Pet Potion | **XxllBurg4liNLx**: Lion Cub (NR) |
+| 11:45 | **1488DKOKER**: Mighty Haetyphoon Animated Sticker | **iellyzavt**: Pupcake |
+| 11:45 | **nuggets0162**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×2 | **goblincore_emor**: Flamingo (R) |
+| 11:45 | **kenjie1521**: Chocolate Chip Bat Dragon (MFR), Chocolate Chip Bat Dragon (NFR) | **HoliviaGold**: Balloon Unicorn (NFR), Pet Handler Pro Certificate ×2, Ride-A-Pet Potion |
+| 11:45 | **8blueberries3**: Retired Egg ×18 | **fqlfyfujdyj**: Squid |
+| 11:45 | **Dab_way22**: Ride-A-Pet Potion ×2 | **Alt_Snowy04**: Latte Kitsune |
+| 11:45 | **NoobToNorthernLands**: Pig (FR), Fly-A-Pet Potion | **lisathefunnypig**: Strawberry Tortle |
+| 11:45 | **jandabi2006**: Ride-A-Pet Potion ×6 | **AIIosod3992**: Fallow Deer (R) |
+| 11:45 | **twy_lx**: Unicorn (NFR) | **cya_adoptmechallange**: Ride-A-Pet Potion ×5 |
+| 11:45 | **cya_adoptmechallange**: Ride-A-Pet Potion ×5 | **twy_lx**: Unicorn (NFR) |
+| 11:45 | **Dragonlegend2130**: Ram (MFR), Puffer Fish (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Dinkarrt**: Alley Cat (MFR) |
+| 11:45 | **kawaii_kittenty123**: Ride-A-Pet Potion | **Skyligtknight**: 2026 Birthday Butterfly, River Otter, Bat, Sunflower Friend, Violet Friend |
+| 11:45 | **KimViki**: Strawberry Hatchlings (R), Zodiac Minion Chick (NF), Golden Griffin, Golden Dragon | **biayuus**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
