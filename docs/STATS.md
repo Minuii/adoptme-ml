@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 08:01 UTC by the scrape workflow._
+_Updated 2026-12-11 08:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 08:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 64,329 | 2026-12-11T08:00 |
-| elve | 31 | 98,053 | 2026-12-11T08:01 |
+| amvgg | 31 | 64,617 | 2026-12-11T08:10 |
+| elve | 31 | 98,559 | 2026-12-11T08:10 |
 
-## AMVGG completed trades: 143,790 total
+## AMVGG completed trades: 143,803 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 1,098 |
+| 2026-12-11 | 1,111 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:06 | **Kir4kaa**: Mochi Meow | **mochiloV7**: Thunderfisher (N), Parakeet (N), Orangutan (N) |
+| 08:06 | **Xxxxashhhh**: Fly-A-Pet Potion | **fito2385**: Ice Cream Hermit Crab |
+| 08:06 | **Ent3r_UsernameHere**: Admin Abuse Egg ×18 | **ghxstlyfriend**: Ride-A-Pet Potion |
+| 08:06 | **blackcupkakeuwu**: Giant Panda (FR) ×4 | **Cryptoscutiee**: Giant Panda (NFR) |
+| 08:06 | **xyudrocher666**: Tiny Wings | **Scphiaaxbxdcr**: Fly-A-Pet Potion ×5, Gingerbread Mouse (R) |
+| 08:06 | **Xxviki_starxX**: Siamese Cat (FR), Kangaroo (R), Pig | **Kayorilate**: Mini Pig (FR) |
+| 08:06 | **Baddiebadussey**: Cow (FR) | **loveyy232**: Blue Egg |
+| 08:06 | **Lady_unicorn3807**: Dodo (MFR), Spring Bunny Hood | **amazon_duckhead**: Dango Penguins (MFR) |
+| 08:06 | **NathanPlayz83**: Cow (MFR), Black-Chested Pheasant (MFR), Strawberry Penguin (MFR) | **oursomeday**: Alpaca (MFR), Rainbow Maker, Wood Pigeon (MFR), Ice Cream Cone Hat, Unicorn (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 |
+| 08:06 | **ethohkjalt**: Border Collie (N) | **Star_accdeleted3**: Goose, Ride-A-Pet Potion |
+| 08:06 | **YourHomelessFriend**: Ride-A-Pet Potion, Fly-A-Pet Potion ×2 | **ax1sted**: Zombie Wolf (N) |
+| 08:06 | **goblincore_emor**: Chocolate Dutch Guinea Pig (N), Ride-A-Pet Potion, Bunny Swirl (NR), Winged Horse (NFR) | **Megabaddiesus2**: Border Collie |
+| 08:06 | **Badbarbie123412**: Ride-A-Pet Potion | **ToxicwrIdx**: Crystal Egg ×18 |
 | 08:00 | **Reset26566741**: Indian Flying Fox (MFR), Green Amazon (M), Choco Penguin (M), Clementine Owl (M), Mrs. Whiskerpips (M), Halloween White Mummy Cat (M), Halloween Black Mummy Cat (M), Sweetheart Rat (M), Arctic Hare (M) | **fenekitfixismymain**: Turtle (FR) |
 | 08:00 | **Kinia756**: Ride-A-Pet Potion | **JuniorGok**: Hooray ×6 |
-| 08:00 | **yayajustdance13**: Matcha Cat (NFR) | **St0pid_DeVil**: Copycat (NFR) |
-| 08:00 | **tecca_q**: Owl (FR), Dalmatian (FR), Arctic Fox (FR) | **clovvn_e**: Frost Dragon (FR) |
-| 08:00 | **giozioll327**: Mini Pig | **calzondeawa**: Turtle (FR), Unicorn Horn |
-| 08:00 | **kazuee_e**: Strawberry Shortcake Bat Dragon (FR), Cow, Cow (FR) | **jebh82ok**: Haetae (FR) |
-| 08:00 | **Ashdorae**: Crystal Egg ×5 | **juancito99max**: Cherry Blossom Flower Sticker ×6 |
-| 08:00 | **Ashdorae**: Crystal Egg ×5 | **juancito99max**: Cherry Blossom Tree Sticker ×6 |
-| 08:00 | **GPGalayxigirl**: Ocelot, Badger, Rabbit, Shiba Inu, Black-Footed Ferret, Pinkypillar | **Deinabiluana**: Alicorn |
-| 08:00 | **kyte219**: Ring-Tailed Lemur, Fly-A-Pet Potion ×11, Ride-A-Pet Potion | **fauzan_doll**: Fairy Bat Dragon (FR) |
-| 08:00 | **Stary_night1675**: Hedgehog (FR), Mini Pig (FR), Chocolate Dutch Guinea Pig (MFR), Owlbear (R), Count Slothula, Rooster, Penguin ×2, Pain au Chat | **alwyzchlqe**: Siamese Cat (MFR) |
-| 08:00 | **Cyxaruk_9877**: Midnight Dragon (FR), Moon Rabbit | **GEMYU900**: Gaelic Fae (NR) |
-| 07:55 | **Stubbornpuppy_99**: Snow Monkey (MFR) | **mylolovescats**: German Shepherd (MFR), S'mores Raccoon (MFR) |
-| 07:55 | **FlyToTheSaturn**: Silly Duck, Wolf, Robin ×3 | **Vica123bi**: Fly-A-Pet Potion |
-| 07:55 | **graveofsolitude**: Chocolate Dutch Guinea Pig (MFR), Unicorn Horn, Heart Bow, Tiny Wings | **xkay1iy1x**: Glacier Kitsune (MFR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
