@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 22:40 UTC by the scrape workflow._
+_Updated 2026-12-11 22:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 22:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 95,340 | 2026-12-11T22:40 |
-| elve | 31 | 134,345 | 2026-12-11T22:40 |
+| amvgg | 31 | 95,547 | 2026-12-11T22:45 |
+| elve | 31 | 134,395 | 2026-12-11T22:46 |
 
-## AMVGG completed trades: 147,754 total
+## AMVGG completed trades: 147,803 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 5,062 |
+| 2026-12-11 | 5,111 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 22:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:40 | **theyluvgalaxy**: Tiny Wings ×2, Rain Cloud Hat | **sleepy_s0ren**: Angel Wings |
-| 22:40 | **emily_lup36**: Frog | **9Bunny6498**: Ezo Flying Squirrel ×6 |
-| 22:40 | **kayla1311342**: Goat, Copycat (R) | **leafgirl_2579**: Munchkin Cat (R) |
-| 22:40 | **riverdecay0**: Latte Kitsune (R), Bunny Ear Tiara | **EatTheKitsunes**: Harp Seal ×2 |
-| 22:40 | **image_inn**: Strawberry Hatchlings | **Lem0n_org**: Munchkin Cat |
-| 22:40 | **qxciine**: Ride-A-Pet Potion | **cqttnayy**: Reindeer Dragon ×2 |
-| 22:40 | **karagolgeTR10**: Parrot (FR) ×2, Evil Unicorn (FR), Turtle (FR), Siamese Cat (FR), Kangaroo (FR), Crocodile (FR), Pig (R), Sugar Axolotl (R), Goat (R), Unicorn (NFR) ×4, Unicorn (NR), Jousting Horse (R) | **krxadm3**: Shadow Dragon (FR) |
-| 22:40 | **nikita_dobryachok**: Reindeer Dragon, Mouse, Camel, Poodle, Zebra ×2, Orangutan ×3, Swordfish, Corgi ×2, Thunderfisher, Ancient Dragon | **Hj2raww**: Ride-A-Pet Potion |
-| 22:40 | **Cboyd112010**: Pink Cat (NR) | **its_asyyyya**: Reindeer Dragon (MFR) |
-| 22:40 | **layan0hs**: Spring Bunny Hood | **Icy_gacha1**: Magma Moose (M) |
-| 22:40 | **AMINO4KA7U**: Chocolate Chip Bat Dragon (FR) | **AzuraRoyalYT**: Winter Buck (NFR), Samoyed (MFR), Golden Hamster (NFR), S'mores Raccoon (NR), Ladybug (NFR), Flaming Fox (R), Arctic Dusk Dragon, Cuddly Candle (NFR), Mochi Meow (MFR), Onza (MR), Tan Chow-Chow (MR), Koi Carp (NFR), Lamb, Spring Bunny Hood, Latte Kitsune, Flower Power Duckling (N) |
-| 22:40 | **JollyFantasticlauren**: Alpaca (MFR), Cryptid (FR) | **Thisvlrd18**: Dalmatian (MFR) |
-| 22:40 | **BaconxPoorll**: Border Collie (MFR), Ride-A-Pet Potion | **ANNrocks15**: Cabbit (FR), Sugar Glider (FR), Border Collie (FR), Munchkin Cat (MFR), Pancake Stack, Spring Bunny Feet |
-| 22:40 | **Kaylax_104**: Peppermint Penguin | **lolllbarbzv**: Field Mouse (NFR), Chocolate Dutch Guinea Pig (NFR), Spring Bunny Hood |
-| 22:40 | **Triftxyy**: Strawberry Shortcake Bat Dragon (FR), Turtle (FR) ×2, Cow (FR) ×3 | **Icnobbadisalt**: Owl (FR) |
+| 22:45 | **Sksisisisiskskjssja**: Pomeranian (NR), Toxic Kaijunior (R), Abyssinian Cat (N) | **sjkshwiei**: Ride-A-Pet Potion |
+| 22:45 | **NOBIIIEEE11**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×2 | **rkzz1m**: Fairy Bat Dragon (FR) ×2 |
+| 22:45 | **chosty9994**: Evil Unicorn (FR) ×2, Pancake Stack, Ride-A-Pet Potion | **Xnixht**: Owl (FR) |
+| 22:45 | **Tllaaw**: Tiny Wings | **xMystic1emx**: Tuxedo Cat (NFR), Golden Lettuce, Dragonfruit Fox, Ride-A-Pet Potion, Blue Butterfly Wings |
+| 22:45 | **crypticfawnxw**: Fly-A-Pet Potion, Capybara (R), Ride-A-Pet Potion | **MiluiMaaa**: Spring Bunny Hood |
+| 22:45 | **saturnslvy**: Strawberry Hatchlings (R), Ride-A-Pet Potion ×2 | **Kenny_Leon777**: Tiny Wings, Eaten Donut, Ice Cream Heels, Energy Aura Feet, Pink Butterfly Wings |
+| 22:45 | **Hearts4Jay108**: Chocolate Dutch Guinea Pig, Peachick, Fly-A-Pet Potion | **arrianaxq34**: Boohoo (M), Kitty Bat, Candyfloss Mega Neon Paint |
+| 22:45 | **Tyty81891**: Pet Handler Pro Certificate, Admin Abuse Egg ×3 | **YuiNotFound_22**: Ride-A-Pet Potion ×2 |
+| 22:45 | **coolsers28**: Toaster Hat, Ride-A-Pet Potion ×6 | **adrncldrn**: Fly-A-Pet Potion ×8 |
+| 22:45 | **Sarancha899**: Ride-A-Pet Potion | **zarexitojr**:  |
+| 22:45 | **Jovce_covte**: Strawberry Hatchlings, Dango Penguins | **CrispyNuggetsin_Ohio**: Pig (FR) |
+| 22:45 | **RiyuuRin**: Fly-A-Pet Potion ×5 | **roronoazoro1gg**: Strawberry Hatchlings |
+| 22:45 | **lili270811**: Cow (FR) | **adoptmel781**: Sakura Spirit (NFR), Winged Tiger (FR) |
+| 22:45 | **marchthenewest**: African Wild Dog | **Kitcat_3006**: Haetae (FR), Kangaroo (R), Pupcake, Pupcicle, Stray Cat Dragon (N) |
+| 22:45 | **tishpretty**: Peppermint Penguin (FR) ×2, Pig (R), Strawberry Hatchlings ×2, Ride-A-Pet Potion ×4 | **Lda280**: Evil Unicorn (FR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
