@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 13:16 UTC by the scrape workflow._
+_Updated 2026-12-11 13:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 13:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 74,145 | 2026-12-11T13:15 |
-| elve | 31 | 109,357 | 2026-12-11T13:16 |
+| amvgg | 31 | 74,498 | 2026-12-11T13:25 |
+| elve | 31 | 109,825 | 2026-12-11T13:25 |
 
-## AMVGG completed trades: 144,666 total
+## AMVGG completed trades: 144,721 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 1,974 |
+| 2026-12-11 | 2,029 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 13:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:15 | **JelenaGold**: Ride-A-Pet Potion | **KinaToons**: Candyfloss Mega Neon Paint |
-| 13:15 | **Amvgg_Amvggg**: Strawberry Shortcake Bat Dragon (M), Owl (FR) | **mashka_star03**: Shadow Dragon (FR) |
-| 13:15 | **doungkk**: Ride-A-Pet Potion ×2 | **8_lsr**: Neon Pink Skateboard |
-| 13:15 | **garinha_500**: Dragonfruit Fox (MFR), Ballet Swan (NR) | **marchthenewest**: Haetyphoon (M) |
-| 13:15 | **veiixzlj**: Snowball Pet (MFR) | **st4rrysushi**: Chihuahua (M), Spring Bunny Hood, Pancake Stack |
-| 13:15 | **OffisalUwU**: Ranger Beaver (MFR) | **st4rrysushi**: Fly-A-Pet Potion ×6 |
-| 13:15 | **guchi_puchi95**: Stray Cat Dragon (M) | **Shara_xxS**: Ride-A-Pet Potion ×2 |
-| 13:15 | **l0v3pure**: Bunny Swirl (MFR), Strawberry Hatchlings, Rain Cloud Hat, Bat (MFR), Ride-A-Pet Potion | **HAPPY4040403**: Candicorn (NFR) |
-| 13:15 | **XPrettyGAL20**: Rainbow Stroller | **Princess_789134**: Ride-A-Pet Potion ×2 |
-| 13:15 | **tecca_q**: Cupid Dragon (MFR), Arctic Reindeer (FR) | **Yakkuji**: Parrot (FR) |
-| 13:15 | **Aiziee000**: Arctic Dusk Dragon (NFR), Fairy Bat Dragon (FR), Fairy Bat Dragon (R), Christmas Pudding Pup (NFR), Kangaroo (FR), Ice Cream Cone Hat, Spring Bunny Hood | **quVare_PDF**: Cryptid (FR) |
-| 13:15 | **BYSarMY00**: Teddy Bear Friend (N) | **YOKOZ303**: Party House |
-| 13:15 | **akeks_77**: Pet Handler Pro Certificate ×5 | **3xtrabau**: Fly-A-Pet Potion ×5 |
-| 13:15 | **akari_bayag**: Frost Dragon (FR), Cow (FR), Monkey King (FR) | **Slim3_Inf3rno583**: Crow (NFR) |
-| 13:15 | **raya1325416**: Ring-Tailed Lemur (MFR), Fly-A-Pet Potion | **PRODAZA_STARPETS**: Sugar Glider (FR), Cabbit (FR), Yeti (MFR) |
+| 13:25 | **Danila121219**: Jester Dragon (NR) | **hieverithingm**: Candicorn (R) |
+| 13:25 | **jorikmajorik221**: Giant Panda (FR), Cryptid (FR), Cow (NFR), Siamese Cat (NFR), Nessie (FR), Pig (FR), Candicorn (FR) | **dirppyunicorn**: Giraffe (FR) |
+| 13:25 | **AliveorDeadchoose**: Stray Cat Dragon ×18 | **sarahtalksstuff**: Ice Golem (FR) |
+| 13:25 | **xiparo**: Kiwi Kiwi ×6 | **sarahtalksstuff**: Fly-A-Pet Potion |
+| 13:25 | **dasha86845**: Kitty Bat (NR) | **Vikakelera**: Pet Handler Pro Certificate |
+| 13:25 | **Epic777378**: Fly-A-Pet Potion ×5 | **itzbluery**: Strawberry Hatchlings |
+| 13:25 | **qwer_7904**: Space Whale ×2 | **Kipperlekangaroo**: Ride-A-Pet Potion |
+| 13:25 | **Spayder77777**: Aestus, Flaming Fox, Dylan, Pudding Cat | **noor_san0**: Ride-A-Pet Potion ×4 |
+| 13:25 | **CrankyCrowx**: Guardian Lion (MFR) | **Turoiseplaysz**: Kangaroo (R) |
+| 13:25 | **hiwhat043**: Dalmatian (FR) | **kitty_hrin**: Snow Monkey, Crocodile, Frost Fury (R), Cow (FR), Dango Penguins, Ghostly Cat (NR), Panda (R), Burning Bunny |
+| 13:25 | **cxar_25**: Bat Dragon (FR), Bat Dragon (R), Owl (FR), Astronaut Gorilla (MFR) | **akzoad**: Bat Dragon (NFR) |
+| 13:25 | **Xxcookie_officialx**: Alpaca (FR), Hare (R), Polar Bear (R) | **aestethic_boba12**: Chocolate Dutch Guinea Pig (NFR), Harp Seal (NR) ×2, Pupcake (N), Copycat (R), Brown Bear (NR), Cerberus (FR) |
+| 13:25 | **iaintgettinghacked_0**: Pomeranian ×2 | **nidakaw123**: Paint Sealer |
+| 13:25 | **Turoiseplaysz**: Kangaroo (FR), Ride-A-Pet Potion | **janil123m**: Peacock (MFR) |
+| 13:25 | **vexmoriiii**: Ranger Beaver (N) | **happy_lollipop902**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
