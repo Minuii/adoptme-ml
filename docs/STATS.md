@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 02:01 UTC by the scrape workflow._
+_Updated 2026-12-11 02:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 02:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 52,815 | 2026-12-11T02:00 |
-| elve | 31 | 84,901 | 2026-12-11T02:01 |
+| amvgg | 31 | 53,168 | 2026-12-11T02:10 |
+| elve | 31 | 85,370 | 2026-12-11T02:10 |
 
-## AMVGG completed trades: 143,001 total
+## AMVGG completed trades: 143,017 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 309 |
+| 2026-12-11 | 325 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 02:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:00 | **Hxsimi_aki0**: Balloon Unicorn (NFR), Unicorn Horn, 2022 Birthday Cake | **1mpactOO**: Giant Panda (NFR) |
-| 02:00 | **irlaugust13**: Unicorn Horn ×2 | **deathhrosee**: Candicorn (NFR) |
-| 02:00 | **heartlesl0ve**: Retired Egg ×18 | **Unicornpretty16528**: Hooray Pink Mega Neon Paint |
-| 02:00 | **The_officia1brat**: Ezo Flying Squirrel ×2 | **xitzlinda**: Ezo Flying Squirrel |
-| 02:00 | **aaahnieee**: Ezo Flying Squirrel ×18 | **001_iiFelx00**: Ride-A-Pet Potion |
-| 02:00 | **sanctvfy**: Goose (MFR) | **Lemonadesweer1**: Siamese Cat (MFR), Giant Anteater (MFR), Halo |
-| 02:00 | **Realzholuiq13**: Arctic Fox, Mermicorn, Ride-A-Pet Potion ×3 | **vanillybunni**: Cow (FR) |
-| 02:00 | **mamawibi6772**: Munchkin Cat (NR) | **Ashdorae**: Shark Puppy (R), Candicorn (R), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 02:00 | **Kitelia1**: Great Pyrenees (MR), Halloween White Ghost Dragon (R), Jester Dragon (FR) | **starswirl_64**: Werewolf (FR), Ride-A-Pet Potion |
-| 02:00 | **scrossgirl**: Alley Cat (NR) | **Elmasinsano_392**: Latte Kitsune (NR), Maneki-Neko, Crystal Egg |
-| 02:00 | **Kooprxz44**: Crow (MFR), Owl (FR), Dalmatian (FR) | **riley_gamer12389**: Bat Dragon, Frost Dragon (NFR) |
-| 02:00 | **grijfe8r**: Zombie Wolf ×2 | **pinkysworn**: Ride-A-Pet Potion ×2 |
-| 02:00 | **tlqkf1234566789**: Dango Penguins (M) ×5 | **Marilynbrandt662**: Chocolate Chip Bat Dragon (NFR) |
-| 02:00 | **Etherpixie4321**: Strawberry Shortcake Bat Dragon (NFR), Tortoiseshell Guinea Pig (NFR) | **North_weastt**: Giant Panda (FR), 2022 Birthday Confetti Cannon, Ride-A-Pet Potion |
-| 02:00 | **ycuspamacc6**: Strawberry Shortcake Bat Dragon (FR), Tiny Wings | **Ilyastyconne**: Dango Penguins (M), Cabbit (FR) |
+| 02:11 | **pavonaco**: Werewolf (FR) | **coolunigirl9**: Reindeer (MFR) |
+| 02:11 | **Diana6252**: Capybara | **spongebobfairly**: Ride-A-Pet Potion |
+| 02:11 | **Computerdude127**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **cutecookylover**: Shark Puppy (FR) |
+| 02:11 | **p001torich**: Quetzalcoatl (FR) | **xilawn2023**: Ride-A-Pet Potion |
+| 02:11 | **e1ivr**: Strawberry Shortcake Bat Dragon (FR) ×3 | **Mylthia**: Balloon Unicorn (FR) |
+| 02:11 | **goldenlovesyouu**: Pupcicle (M) | **lelesayuru**: Santa Hat |
+| 02:11 | **TENTACO0L**: Hot Doggo (R) | **MersuJanhir13**: Golden Penguin (MFR), French Bulldog (NR), Ride-A-Pet Potion, Silly Duck (R) |
+| 02:11 | **Miley_o013**: Stitches (M), Stygian Owl (M), Cherub Chipmunk (M), Nurse Shark (M), Thunderfisher (M), Milk Choccybunny (M), Wren (M) | **3JoY_K0teYk4**: Copycat |
+| 02:11 | **krxadm3**: Crystal Egg ×18 | **notm4ddieee**: Ride-A-Pet Potion |
+| 02:11 | **Themr_harlen0220**: Strawberry Hatchlings | **soliwis2**: Ride-A-Pet Potion ×9 |
+| 02:11 | **mournrasoir**: Giraffe (FR), 2022 Birthday Party Hat, Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet | **reiikell**: Alpaca (MFR) |
+| 02:11 | **flwuent**: Chocolate Chip Bat Dragon (MFR) | **XxlambadguyxX**: Goose (MFR), Rainbow Maker |
+| 02:11 | **Themr_harlen0220**: Unicorn, Cattuccino (N), Black Macaque, Pinkypillar (M) | **hdhvdyjx**: Pet Handler Pro Certificate |
+| 02:11 | **ninjalegend894**: Tilcayo, Onza (M) | **enanin1450**: Candicorn |
+| 02:11 | **SirtLoud**: 2022 Birthday Cake, 2022 Birthday Party Horn, Haetyphoon, Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2, Pet Handler Pro Certificate | **pixiiglitter19**: Haetyphoon (MFR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
