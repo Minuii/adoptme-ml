@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 09:11 UTC by the scrape workflow._
+_Updated 2026-12-11 09:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 09:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 66,431 | 2026-12-11T09:11 |
-| elve | 31 | 100,625 | 2026-12-11T09:10 |
+| amvgg | 31 | 66,579 | 2026-12-11T09:15 |
+| elve | 31 | 100,651 | 2026-12-11T09:16 |
 
-## AMVGG completed trades: 143,934 total
+## AMVGG completed trades: 143,945 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 1,242 |
+| 2026-12-11 | 1,253 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 09:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:15 | **Laktozik1**: Cow (FR), Cabbit (FR), Peppermint Penguin (FR), Sugar Glider (FR), Mermicorn (FR), Siamese Cat (FR), Candyfloss Chick (FR), Rose Dragon | **Ryuchoaa**: Owl (FR) |
+| 09:15 | **THOLING1232**: Pink Cat, Sakura Spirit (FR), Arctic Dusk Dragon (FR), Fly-A-Pet Potion ×2, Red Dutch Guinea Pig (N) | **abzordex**: Cow (FR), Ezo Flying Squirrel ×2 |
+| 09:15 | **mylacecorset**: Strawberry Hatchlings (N) | **Dinkarrt**: Cabbit (FR) |
+| 09:15 | **DylanTheWizards**: Cow (MFR), Haetae (FR), Hyena (MFR), Cow (FR) ×9, Cow (R) ×3 | **Cryptoscutiee**: Bat Dragon (FR) |
+| 09:15 | **Luca_vii1**: Bat Dragon (FR), Crow (FR), Cryptid (FR), Mini Pig (FR), Goose (FR) | **Cryptoscutiee**: Shadow Dragon (NFR) |
+| 09:15 | **Diona_0703**: Cow (FR), Kangaroo (R) | **KimikoYuka**: Strawberry Shortcake Bat Dragon (FR) |
+| 09:15 | **Bunnypower596**: Unicorn (FR), Picnic Basket, Strawberry Shortcake Bow | **romulinhogameplays23**: Dragonfruit Fox (R), Ride-A-Pet Potion |
+| 09:15 | **goblincore_emor**: Fly-A-Pet Potion ×9, Bee (NR) | **DylanTheWizards**: Ride-A-Pet Potion ×17 |
+| 09:15 | **khaoixx**: Haetae (FR), Fly-A-Pet Potion ×11 | **lockefoo**: African Wild Dog (FR) |
+| 09:15 | **Shade2560**: Royal Mistletroll (FR), Matcha Cat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **qx0will2**: Cow (FR) |
+| 09:15 | **MMouse57**: Strawberry Shortcake Bat Dragon (FR) | **itemhouse1**: Kangaroo (NFR), Jousting Horse (NR), Ride-A-Pet Potion, Fly-A-Pet Potion |
 | 09:11 | **Stella_Parker2**: 2021 Uplift Butterfly (NFR), Ram, Ride-A-Pet Potion | **cyb3r_tr4ssh**: Polar Bear (R) |
 | 09:11 | **GG_BLOX28**: Hopbop (MFR), Scarecrow Crow | **belK0T**: Ride-A-Pet Potion ×3 |
 | 09:11 | **himTRADER1s**: Hedgehog (FR), Tiny Wings | **thatGoofyFelix**: Arctic Reindeer (FR), Fairy Bat Dragon (FR), Arctic Fox (R), Ride-A-Pet Potion |
 | 09:11 | **gus123836**: Golden Lettuce | **gggpppgggppp1**: Ezo Flying Squirrel (N) ×3 |
-| 09:11 | **Overgrowth15**: Strawberry Shortcake Bat Dragon (FR) ×2 | **sursyrzytxurzutzutz**: Evil Unicorn (FR) |
-| 09:11 | **vamq0_3**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×4 | **goblincore_emor**: Kangaroo (FR) |
-| 09:11 | **DylanTheWizards**: Ride-A-Pet Potion ×16 | **Egor114812**: Fly-A-Pet Potion ×9 |
-| 09:11 | **iamfoxy2008**: Fairy Bat Dragon (FR), Many Mackerel (R), Strawberry Clip | **chaluvxely**: Giant Anteater, Alley Cat, Turkey, Corn Doggo, Yule Log Dog, Vanilla Penguin (R), Yeti (FR), Red Sand Dollar (F), Dango Penguins, Sushi Penguin (R), Black Springer Spaniel (R), Hare, Reindeer, Moon Rabbit, Black Macaque, Candy Cane Snail, Burger Bear, Wolf |
-| 09:06 | **hello392919**: Super Saru (N) | **fashiongirl_2013**: Haetyphoon |
-| 09:06 | **gyov_2008**: Ezo Flying Squirrel (N) ×3 | **gggpppgggppp1**: Ride-A-Pet Potion |
-| 09:06 | **Heartz4_alizee**: Latte Kitsune (NFR), Munchkin Cat (R), Goat (R), Lion Cub, Ballet Swan (R), Goldhorn (NFR), Ice Cream Cone Hat, Tiny Wings, Amami Rabbit (N), Strawberry Shortcake Bat Dragon Backpack, Ride-A-Pet Potion ×3 | **actinglikebrokendoll**: Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR) |
-| 09:06 | **YourBoySpekles**: Orchid Butterfly (FR), Peppermint Penguin (FR), Cupid Dragon (FR), Turtle (FR), Arctic Fox (R) | **KimikoYuka**: Balloon Unicorn (FR) |
-| 09:06 | **ilovemypookie3234**: Undead Jousting Horse (FR), Strawberry Hatchlings, Tiny Wings, Munchkin Cat (NR), Zombie Wolf (M), Jester Dragon | **master_yuda13**: Cryptid |
-| 09:06 | **rip_indra12345678912**: Strawberry Shortcake Bat Dragon (FR), Cow (FR), Rose Quartz Glow Mega Neon Paint, Frostbite Bear and Cub Animated Sticker, Electric Tide Mega Neon Paint, Snorgle (N) | **abzordex**: Kangaroo (MFR), Candicorn |
-| 09:00 | **VintageMaxx**: Strawberry Shortcake Bat Dragon | **Xgamingwith_billiex**: Arctic Reindeer (FR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
