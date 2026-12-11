@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 15:41 UTC by the scrape workflow._
+_Updated 2026-12-11 15:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 15:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 79,184 | 2026-12-11T15:40 |
-| elve | 31 | 115,444 | 2026-12-11T15:40 |
+| amvgg | 31 | 79,362 | 2026-12-11T15:45 |
+| elve | 31 | 115,492 | 2026-12-11T15:46 |
 
-## AMVGG completed trades: 145,285 total
+## AMVGG completed trades: 145,315 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 2,593 |
+| 2026-12-11 | 2,623 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 15:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:40 | **Vicisianaa**: Ride-A-Pet Potion ×3 | **KiLoProKH007**: Unicorn (R), Guardian Lion (R), Hawk (FR) |
-| 15:40 | **abcdefghilovececi**: Turtle (NFR), Pig (NFR) | **545364536vc**: Hedgehog (FR) |
-| 15:40 | **pukekittens**: Cow, Elephant | **545364536vc**: Strawberry Shortcake Bat Dragon (FR) |
-| 15:40 | **Baki_bns8**: Chihuahua ×7 | **zrxsgz**: Dragonfruit Fox |
-| 15:40 | **Zaraza_Kahtan1**: Metal Ox (NR), Metal Ox (N) | **sillymiseryyy**: Ride-A-Pet Potion ×2 |
-| 15:40 | **disapp6ar**: Frost Fury (MFR), Husky (MR), Mr. Whiskerpips (M) | **biq_at222**: Fallow Deer (MFR) |
-| 15:40 | **vlados_krash**: Unicorn (MFR), Hare (NR), Pet Handler Pro Certificate ×2 | **dainay_tay**: Turtle (FR), Copycat |
-| 15:40 | **alipolinax**: Ride-A-Pet Potion ×6 | **alay_kts**: Frost Fury (FR) |
-| 15:40 | **rhieann_16**: Golden Unicorn (NFR), Ride-A-Pet Potion ×2, Purrowl (N) | **Inf3ction2**: Phoenix (NFR) |
-| 15:40 | **berrixiea**: Ride-A-Pet Potion ×9, Gemstone Egg | **alay_kts**: Arctic Fox (FR) |
-| 15:40 | **AbigailLightSpark201**: African Wild Dog (FR), Rain Cloud Hat, Dango Penguins (NFR), Ride-A-Pet Potion | **ryukitty2**: Siamese Cat (MFR) |
-| 15:40 | **Cosmo_syx**: Turtle (FR) ×2, Fly-A-Pet Potion, Ride-A-Pet Potion | **FiresMiress**: Christmas Egg, Unicorn (N), Spring Bunny Hood ×3, Unicorn (NFR) ×2, Unicorn (NR) |
-| 15:40 | **fregh533**: Candicorn | **BBQ2217love**: Werewolf (FR) |
-| 15:40 | **jboonw**: Goth Shoes ×2 | **sleepy_s0ren**: Ride-A-Pet Potion ×4 |
-| 15:40 | **Baran0danadoptme**: Tilcayo ×3, Elf Hat | **L0veChocolatel0ve**: Chocolate Chip Bat Dragon (FR) |
+| 15:45 | **RobloxianGiaLinh**: Turtle (FR), Thunderfisher (M), Chameleon, Mahi Mahi (N) | **Ate_rheyaltaccount**: Monkey King (FR) |
+| 15:45 | **vRailedRose**: Lamb, Harp Seal ×2 | **akeks_77**: Cozy Mistletroll (MR) |
+| 15:45 | **villatoro_17**: Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Ghostly Cat (NR) | **XccarrottX**: Arctic Fox (FR) |
+| 15:45 | **awita_92729**: Stray Cat Dragon (M) | **joS2MASTER**: Fly-A-Pet Potion, Pain au Chat |
+| 15:45 | **xXLixoradkaXx**: Ride-A-Pet Potion ×5 | **wuwsweet**: Jester Dragon (FR) |
+| 15:45 | **Yamajyjopyvazelinov1**: Reindeer (R) | **Vadvilldu_26**: Ride-A-Pet Potion ×2 |
+| 15:45 | **maks06062000**: Dragonfruit Fox | **ARAB_KRASH12**: Fly-A-Pet Potion |
+| 15:45 | **itsmelinap**: Cabbit (R) | **FiresMiress**: Undead Jousting Horse, Red Dutch Guinea Pig |
+| 15:45 | **jj1vely**: Dragonfruit Fox ×2, Retired Egg ×10 | **iixdani784**: Pretty Pony (N) |
+| 15:45 | **LilPumpkin2oo2**: Siamese Cat, Maine Coon (M) | **quxzqrio**: Love Bird (MR), Alicorn (MFR), Count Slothula (N), Punk Pony (N), Goldhorn (R), Tan Chow-Chow (NR), Indian Leopard (NR), Ribbon Seal (MR), Pain au Chat (N), Fire Mare (N), Three Blind Mice (NR), Tree Sasquatch (M), Princess Mare (M), Granny Wolf (M), Oakee Knight (M), Triceratops (NR), Orangutan (M) |
+| 15:45 | **lindaberdo**: Squid (NR), Banded Palm Civet (MR), Drake (FR), Winter Fawn (NR) | **Sugar1290870**: Copycat |
+| 15:45 | **vcloss**: Axolotl (FR) ×3, Black Chow-Chow (R) | **inputw**: Pet Handler Pro Certificate ×2 |
+| 15:45 | **kaibodydump**: Strawberry Hatchlings, Jacobin Pigeon (M) | **inputw**: Strawberry Hatchlings |
+| 15:45 | **Yukiwarui**: Unicorn, Gemstone Egg, Garden Egg ×2, Paint Sealer ×3 | **inputw**: Pet Handler Pro Certificate |
+| 15:45 | **chapa4ka579**: Ride-A-Pet Potion ×13 | **angelmoi7010**: Fly-A-Pet Potion ×7 |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
