@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 02:46 UTC by the scrape workflow._
+_Updated 2026-12-11 02:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 02:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 54,333 | 2026-12-11T02:45 |
-| elve | 31 | 86,650 | 2026-12-11T02:46 |
+| amvgg | 31 | 54,677 | 2026-12-11T02:56 |
+| elve | 31 | 87,187 | 2026-12-11T02:55 |
 
-## AMVGG completed trades: 143,080 total
+## AMVGG completed trades: 143,105 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 388 |
+| 2026-12-11 | 413 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 02:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:45 | **starswirl_64**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Chihuahua ×3 | **kunneshc**: Puptune (MR) |
-| 02:45 | **Juwp1t3r**: Angus Cow (MFR), Rainbow Trout (N), Gingerbread Reindeer, Ezo Flying Squirrel, Oakee ×4, Purrowl, Gingerbread Mouse, Great Pyrenees | **foxmilly346**: Alley Cat |
-| 02:45 | **JAJAJAN9199**: Parrot (NFR), Turtle (NFR) ×2, Fairy Bat Dragon (R), Moonbeam Peacock (FR), Unicorn (N), Brown Bear | **spriybe**: Frost Dragon (NFR) |
-| 02:45 | **fields_190190**: Vanilla Penguin | **rainbow_mermaid998**: Fly-A-Pet Potion |
-| 02:45 | **andresmidasfortnite**: Brown Bear (MFR), Pet Handler Pro Certificate | **Will0w_LIGHT2021**: Dalmatian (R) |
-| 02:45 | **krnss73**: Orca ×3 | **1234noemisuper**: Christmas Pudding House |
-| 02:45 | **psycqrrl**: Cabbit (FR), Alpaca (R), Dragonfruit Fox (NFR), Cheetah (NFR), Border Collie (R), African Wild Dog (R), Cow (FR) | **otonite7**: Frost Dragon (FR) |
-| 02:40 | **Rosi_oke**: Turtle (NFR) | **Poor_2rich20267**: Strawberry Hatchlings (NFR) |
-| 02:40 | **Eddensss**: Chocolate Chip Bat Dragon (MFR), Winged Tiger (MFR), Grim Dragon (MFR), Irish Water Spaniel (MFR), Candicorn (MFR), Silverback Gorilla (MFR), Sheeeeep (MFR), Zombie Buffalo (MFR), Ballet Swan (MFR), Jousting Horse (MFR) ×2, Arctic Fox (MFR), Candy Hare (MFR) | **APA11234567891**: Blazing Lion (MFR) |
-| 02:40 | **REALjaylarp**: Ermine (MR), Ride-A-Pet Potion | **mariskibidi6767**: Flaming Fox (N) |
-| 02:40 | **bbyk1ttypawz**: Strawberry Shortcake Bat Dragon (R) | **baconandchicken007**: Arctic Fox (R), Ride-A-Pet Potion ×10, Unicorn Horn, Fly-A-Pet Potion ×3 |
-| 02:40 | **giraffe3815**: Ring-Tailed Lemur (MFR), Polar Bear (MFR), Zombie Wolf (MFR) | **BearTUSurgevUWarp112**: Siamese Cat (MFR) |
-| 02:40 | **Ale6464613**: Bat Dragon (FR) | **KnifeonKeys**: Dalmatian (MFR), Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (NFR), Kangaroo (FR) |
-| 02:40 | **Rainbowbrown52**: Bunny Swirl (FR) | **emily_lup36**: Butter Knife |
-| 02:35 | **Xx_Alex1046**: Strawberry Hatchlings (NFR) | **garinha_500**: Haetyphoon (MFR) |
+| 02:56 | **eunhye742**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×7 | **Noob12368f**: Kangaroo (FR) |
+| 02:56 | **Haipookie26**: Shark Puppy (R), Cattuccino (N), Jeff's Nametag | **Noob12368f**: Fly-A-Pet Potion ×7 |
+| 02:56 | **Fernanditaaa_mtz**: Ant ×4, Black Tiger ×3, Budgie Witch ×3 | **Rin_itoshisspouse**: Skelicorn |
+| 02:56 | **jazmine16_You**: Cuddly Candle (FR) | **bxllaashh**: Chihuahua ×2, Crystal Egg ×8 |
+| 02:56 | **Una12241**: Frost Dragon (FR), African Wild Dog (NR), Cabbit (NFR) | **NaLuJoa2**: Bat Dragon (FR) |
+| 02:56 | **dagydag**: Copycat (N), Turtle (FR) | **lolmeits_lisa2**: Chocolate Chip Bat Dragon (FR) |
+| 02:56 | **Svdanurrr**: Kangaroo (R) ×3, Kangaroo, Munchkin Cat (NFR), Peppermint Penguin, Candicorn, Shark Puppy, Chocolate Dutch Guinea Pig (M), Ride-A-Pet Potion, Orca (N) | **UmaGam3rQualquer**: Candy Cannon |
+| 02:56 | **lovely_frenchbuldog**: Christmas Pudding Pup, Polar Bear | **IyannBns_PetHolder**: Arctic Fox |
+| 02:56 | **Simounmaelstrom**: Copycat (N) | **Nastya198632**: Strawberry Hatchlings ×2 |
+| 02:56 | **distraughthoughts**: Ride-A-Pet Potion ×4, Count Slothula (N) | **PandaL0St0rmyV**: Raccoon (MFR) |
+| 02:56 | **hdhehemr**: Arctic Reindeer (NFR), 2022 Birthday Confetti Cannon | **BatDragon_Cutie**: Cryptid (FR) |
+| 02:56 | **ri0txh**: Groundhog (NFR) | **GenePool0808**: Unicorn Horn |
+| 02:56 | **mawifa123**: Firefly (MFR), Amami Rabbit (MR), Green-Chested Pheasant (R) | **BatDragon_Cutie**: Cow (FR) |
+| 02:56 | **ilyxsushi_as1an**: Frost Dragon (FR) | **BatDragon_Cutie**: Cryptid (FR) ×2, Hare (R), Munchkin Cat (NFR), Binturong (NR), Alley Cat (R) |
+| 02:51 | **cherry_blast2**: Ride-A-Pet Potion | **Bpdans**: Paint Sealer ×18 |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
