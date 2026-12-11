@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 23:46 UTC by the scrape workflow._
+_Updated 2026-12-11 23:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 23:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 97,768 | 2026-12-11T23:45 |
-| elve | 31 | 136,829 | 2026-12-11T23:46 |
+| amvgg | 31 | 98,121 | 2026-12-11T23:55 |
+| elve | 31 | 137,446 | 2026-12-11T23:55 |
 
-## AMVGG completed trades: 148,028 total
+## AMVGG completed trades: 148,080 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 5,336 |
+| 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 23:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:45 | **monako0304**: Reindeer Dragon | **cxrIeyy**: Fly-A-Pet Potion |
-| 23:45 | **scaraguro**: Reindeer Dragon (M), Fly-A-Pet Potion | **xxxxproxxxx5500**: Candicorn |
-| 23:45 | **RBstela**: Cow Calf, Eggnog Dog, Gorilla | **ghhxdgbda**: Reindeer Dragon |
-| 23:45 | **Dewin073**: Gingerbread Mansion | **YAJAIRA289**: Reindeer Dragon |
-| 23:45 | **gyarukuu**: Hot Doggo (FR) | **Hikonik**: Ride-A-Pet Potion, Fly-A-Pet Potion ×3, Tiny Wings, Siamese Cat |
-| 23:45 | **doggytoinfinitepro**: Field Mouse (NFR), Unicorn Horn, Wooly Rhino (N), Jousting Horse (NR), Slime (N), Amami Rabbit (M), Tuxedo Cat | **giqxzo**: Field Mouse (MFR) |
-| 23:45 | **orchidbutterfIy**: Jester Dragon, Dragonfruit Fox, Ride-A-Pet Potion | **Elmasinsano_392**: Zombie Wolf (N) |
-| 23:45 | **Georgy30015**: Arctic Reindeer (NFR) | **Hikonik**: Cow (FR), Munchkin Cat (NR), Fly-A-Pet Potion ×2, Turtle (FR), Cheesecake Hat |
-| 23:45 | **revasik23**: Hedgehog (FR), Copycat, Munchkin Cat, Pink Cat, Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Chicken (R), Pupcake, Pupcicle, Rhino | **MagiaTodo3457**: Cryptid |
-| 23:45 | **Truthfulverse**: Latte Kitsune (NFR), Cupid Dragon | **iampibble1234562**: Elephant |
-| 23:45 | **canlievv**: Frost Unicorn (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Snowball Pet (NR) | **Destellosolarhz**: Unicorn Horn |
-| 23:45 | **ze_lolkityqueen**: Lunar Ox (NFR), Seahorse (FR) | **sjkshwiei**: Ride-A-Pet Potion |
-| 23:45 | **vrpcy**: Reindeer Dragon, Alicorn ×3 | **AvokadoJFKfanat**: Ride-A-Pet Potion |
-| 23:45 | **Elve_ii**: Mermicorn (FR) | **Destellosolarhz**: Jekyll Hydra (FR) |
-| 23:45 | **MikeNotMike0**: Snowshoe Hare ×11, Ezo Flying Squirrel (M) | **Pewciall**: Snowshoe Hare (M) |
+| 23:55 | **LyraFusion**: Crystal Egg ×10 | **luninh512**: Candy Cane Snail |
+| 23:55 | **Kinl3ann**: Cow (FR), Dragonfly (NFR), Kitsune (FR) | **LEXBOOSTIK**: Ranger Beaver (M), Kangaroo (FR), Ice Cream Hermit Crab (NR) |
+| 23:55 | **zyl0ttie_0rr**: Hedgehog, Dalmatian (R), Goose | **REALjaylarp**: Parrot (FR) |
+| 23:55 | **elproXD_7v7**: Ride-A-Pet Potion ×3 | **klaromir**: Dancing Dragon |
+| 23:55 | **Icnobbadisalt**: Kangaroo (FR) | **T3bas1**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×2 |
+| 23:55 | **birdbo00**: Giant Anteater (MFR), Fly-A-Pet Potion ×3, Pet Handler Pro Certificate, Royal Palace Spaniel (N) | **PRODAZA_STARPETS**: Cabbit (FR), Cow (FR) ×2, Sugar Glider (R) |
+| 23:55 | **Lxlly_tiktock**: Dragonfruit Fox (N), Spring Bunny Feet | **sxmplyfalie**: Arctic Fox |
+| 23:55 | **XxBspGirliiixX**: Pain au Chat | **Aggr0berlin**: Malaysian Tapir |
+| 23:55 | **asgdhfefhfhru1**: Crystal Egg ×18 | **RenaPaluta**:  |
+| 23:55 | **Quizzaff**: Cow (FR), Fly-A-Pet Potion ×2 | **che12young**: Chocolate Chip Bat Dragon (FR) |
+| 23:55 | **Sour_L3mon34**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 | **biayuus**: Blue Dog (F) |
+| 23:55 | **thekyiomst**: Reindeer Dragon, Snowshoe Hare, Pom Pom Lemming ×4 | **Kenny_Leon777**: S'mores Raccoon |
+| 23:55 | **ChangeHerWay**: Reindeer Dragon | **ise_0889**: Chihuahua ×3 |
+| 23:55 | **galaxy_moonster**: Albino Gorilla (MFR), Black Macaque (MR) | **JH0YCE**: Latte Kitsune (MFR) |
+| 23:55 | **wxhappy**: Crystal Egg, Ezo Flying Squirrel ×17 | **elicoow**: Reindeer Dragon |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
