@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 05:11 UTC by the scrape workflow._
+_Updated 2026-12-11 05:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 05:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 59,060 | 2026-12-11T05:11 |
-| elve | 31 | 92,065 | 2026-12-11T05:10 |
+| amvgg | 31 | 59,185 | 2026-12-11T05:15 |
+| elve | 31 | 92,117 | 2026-12-11T05:16 |
 
-## AMVGG completed trades: 143,378 total
+## AMVGG completed trades: 143,383 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 686 |
+| 2026-12-11 | 691 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,6 +39,11 @@ _Updated 2026-12-11 05:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:15 | **Noob12368f**: Unicorn Horn, Ride-A-Pet Potion | **xx_xxbummrr**: 2022 Birthday Cake |
+| 05:15 | **Deinabiluana**: Scarebear (NR) | **Kvammletitraketa**: Dragonfruit Fox ×2, Violet Friend (M), Stygian Owl (M), Sunflower Friend (M), Pilot Gull (M) |
+| 05:15 | **camiilita_7w7**: Cozy Mistletroll (MR), Dragonfruit Fox | **Deinabiluana**: Nessie (FR) |
+| 05:15 | **toxicdude32546**: Chocolate Chip Bat Dragon (FR) ×3, Cabbit (FR) | **sparkh4ils**: Parrot (FR) |
+| 05:15 | **Catsforever777**: African Wild Dog (FR), Ram (MFR) | **noseminombre77777**: Balloon Unicorn (FR) |
 | 05:06 | **iDontKnowYou89844**: Ride-A-Pet Potion ×2 | **cutesyiza**: Unicorn, Royal Palace Spaniel, Golden Jaguar, Pain au Chat |
 | 05:06 | **is_Hector**: Cabbit (NFR) | **Muffetthefox**: Evil Unicorn (FR) |
 | 05:06 | **ironeddie1**: Ride-A-Pet Potion | **ellah_foxy**: Chocolate Dutch Guinea Pig |
@@ -49,11 +54,6 @@ _Updated 2026-12-11 05:11 UTC by the scrape workflow._
 | 05:01 | **ellielielielieee**: Strawberry Shortcake Bat Dragon (NFR), 2022 Birthday Cake, Arctic Fox, Pig (R) | **Hi_itssAva**: Balloon Unicorn (FR) |
 | 05:01 | **ToxicwrIdx**: Ride-A-Pet Potion, Crystal Egg ×17 | **ziah_yvanna**: Fly-A-Pet Potion |
 | 05:01 | **yurivoices**: Chocolate Dutch Guinea Pig (MFR), Chocolate Dutch Guinea Pig (MR), Peppermint Penguin (R), Momma Moose (M), Malaysian Tapir (MFR), Fly-A-Pet Potion, Galaxy Explorer Helmet | **kittencute_gamerXD**: Cryptid (FR) |
-| 05:01 | **SillyyNoodle**: Unicorn Horn, Rain Cloud Hat, Tiny Wings ×3, Ice Cream Cone Hat ×2, Spring Bunny Hood, Pancake Stack ×4, Spring Bunny Nose ×2, Propeller Hat, Rain Boots, Jeff's Nametag | **atr1xry**: Cryptid (FR) |
-| 05:01 | **langeweile1pur**: Flaming Fox (MFR), Tree Kangaroo (MFR), Unicorn (MFR), German Shepherd (MFR), Octopus (MFR), Axolotl (MFR), Red Sand Dollar (MFR), Panda (MFR), Ghost Dog (MFR), Baku (MFR), Bunny Swirl (MFR), Koala (MFR), Sloth (MFR), Puptune (MFR), Green Amazon (MFR), Penguin (MFR), Choco Penguin (MFR), Peachick (MFR) | **RyukkHolder**: Owl (FR) |
-| 05:01 | **meller_salltt**: Ezo Flying Squirrel ×7, Red & Yellow Beads | **C4rla_WasTaken**: Count Slothula |
-| 05:01 | **sadboi12521**: Cryptid (FR), Candicorn (FR) | **Hdhsjsndjodntjnx**: Strawberry Shortcake Bat Dragon (NFR) |
-| 05:01 | **scrossgirl**: Latte Kitsune (NR), Sheeeeep (R) | **diswcordkitty**: Rain Cloud Hat, Spring Bunny Feet |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
