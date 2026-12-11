@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 00:01 UTC by the scrape workflow._
+_Updated 2026-12-11 00:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 00:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 48,174 | 2026-12-11T00:00 |
-| elve | 31 | 79,858 | 2026-12-11T00:01 |
+| amvgg | 31 | 48,594 | 2026-12-11T00:11 |
+| elve | 31 | 80,551 | 2026-12-11T00:10 |
 
-## AMVGG completed trades: 142,708 total
+## AMVGG completed trades: 142,742 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 16 |
+| 2026-12-11 | 50 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 00:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:00 | **RoseHibiscus182**: Alpaca (FR), Great Pyrenees (NR) | **Xxbubble_lia**: Cow (FR) |
-| 00:00 | **Sksisisisiskskjssja**: Strawberry Hatchlings | **piripitiflautica2309**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
-| 00:00 | **Cosmo_syx**: Parrot (FR) ×2, Ride-A-Pet Potion ×8 | **TheRataYTQueso2**: Frost Dragon (FR), Border Collie ×2, Shark Puppy (R) ×2, Pig (FR), Munchkin Cat (R) |
-| 00:00 | **exlopal**: Shark Puppy (MFR), Cabbit (FR) | **PRODAZA_STARPETS**: Alpaca (NFR), Chocolate Chip Bat Dragon (FR), Pet Handler Pro Certificate |
-| 00:00 | **Bautilipaa**: Cryptid (FR), Tiny Wings, Ice Cream Cone Hat, Eggnog Dog (N) ×2 | **gamingwithfika2019**: Strawberry Shortcake Bat Dragon (NFR) |
-| 00:00 | **sussybaka88859**: Ride-A-Pet Potion | **9Bunny6498**: Ezo Flying Squirrel ×18 |
-| 00:00 | **DivalJJ**: Cryptid | **Red_suspuicous1**: Copycat (MFR) |
-| 00:00 | **underfell_098**: Chihuahua, Pupcake | **2k_alessandrag**: Apple Owl |
-| 00:00 | **lalasagnasburosa**: Aurora Fox, Polar Bear, Great Pyrenees (N), Ghost Dog, Chicken | **ollxcq**: Strawberry Hatchlings |
-| 00:00 | **heatlatte**: Dango Penguins ×4 | **Sunshine_Sun35**: Copycat |
-| 00:00 | **Fari_042**: Crocodile (FR), Unicorn (NR), Unicorn (R) | **imnot1nl0ve**: Flamingo (R) |
-| 00:00 | **qlltm**: Puffer Fish (MFR), Sakura Spirit (NFR), Ram (MFR) | **gabsotuff**: Cow (NFR) |
-| 00:00 | **baiqleyx**: Black Springer Spaniel (MFR), Gecko (MFR), Ladybug (MFR) | **Lenchen115**: Leopard Shark (MFR) |
-| 00:00 | **Ashdorae**: Crystal Egg ×18 | **antx_evp**: Ride-A-Pet Potion |
-| 00:00 | **m4j3st1c_z3r1**: Koi Carp, Nurse Shark, Oryx, Pilot Gull ×2, Shetland Pony Dark Brown, Toy Poodle, Zombie Chick ×2, Coyote ×2 | **kidnewf**: Ride-A-Pet Potion |
+| 00:11 | **crazystupidlove78**: Ride-A-Pet Potion | **imnot1nl0ve**: Chicken Hat |
+| 00:11 | **lolo_gils**: Moon Rabbit (M), Harp Seal (NR) | **NOBIIIEEE11**: Candyfloss Chick (FR) |
+| 00:11 | **Violetsrose0**: Chocolate Chip Bat Dragon (MFR) | **ShortLeilacom**: Alpaca (MFR) |
+| 00:11 | **souIeaterxx**: German Shepherd (MFR) ×2, Zombie Wolf (MFR), Elasmosaurus (MFR), Starhopper (MFR), Longhorn Cow (M), Unicorn Horn | **rowdync**: Cryptid (FR) |
+| 00:11 | **Baba_Vaala**: Frost Fury (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×11 | **Yakubiso**: Turtle (R) |
+| 00:11 | **akatsiiii**: Skelicorn (N) | **Kxxxkx782**: Rose Quartz Glow Mega Neon Paint |
+| 00:11 | **Ashdorae**: Crystal Egg ×18 | **abbyissocool_lol**: Ride-A-Pet Potion |
+| 00:11 | **TrapitaAlexa**: Owlbear (R), Ride-A-Pet Potion | **pollylemonlollyscwol**: Sushi Penguin (NFR) |
+| 00:11 | **Puppylover227331**: Puptune (R), Ride-A-Pet Potion | **dian_diW**: Fly-A-Pet Potion |
+| 00:11 | **qwo0wer1**: Ezo Flying Squirrel (NFR) | **Cookie_nom9**: Flaming Fox (R) |
+| 00:11 | **Rysan1234567**: Copycat (NFR), Blue Dog (NFR) | **129x956**: Candyfloss Chick (NFR) |
+| 00:11 | **sillistringss**: Ezo Flying Squirrel | **evescupid**: Emperor Shrimp |
+| 00:11 | **syavcas**: Black Kite, Choco Penguin, Clementine Owl, Dire Wolf, Summer Walrus, Ibis | **Robert_mila**: Ride-A-Pet Potion |
+| 00:11 | **scarlett14644**: Candicorn (FR), Ballet Swan (R) | **FelixUwUCute**: Kangaroo (FR) |
+| 00:11 | **amvggacc_tra**: Frost Dragon (FR), Border Collie, Wood Pigeon, Alley Cat (N), Happy Clam, Glacier Moth, Giant Anteater, Irish Water Spaniel (R) | **xXDestroyerCatXx**: Parrot (FR), Crow (FR) |
 
 ## Elvebredd value changes: 64,864 since 2023-09-16
 
