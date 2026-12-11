@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-11 17:26 UTC by the scrape workflow._
+_Updated 2026-12-11 17:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 48 | 2026-11-11T1036Z | 2026-12-11T1330Z |
+| elve | 49 | 2026-11-11T1036Z | 2026-12-11T1730Z |
 | amvgg | 124 | 2026-11-11T1036Z | 2026-12-11T1631Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 83,154 | 2026-12-11T17:25 |
-| elve | 31 | 119,765 | 2026-12-11T17:25 |
+| amvgg | 31 | 83,369 | 2026-12-11T17:30 |
+| elve | 31 | 119,787 | 2026-12-11T17:30 |
 
-## AMVGG completed trades: 145,940 total
+## AMVGG completed trades: 145,995 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 3,248 |
+| 2026-12-11 | 3,303 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 17:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:25 | **Sprout228777**: Reindeer Dragon | **AutoHasRisen**: Snowshoe Hare (N) |
-| 17:25 | **jboonw**: Rabbit (FR), Zebra (N), Chocolate Labrador (R), Dingo (NR), Dolphin (R), Halloween Blue Scorpion (R), Poodle (N), Shih Tzu (N), Snow Cat (R), Red Squirrel | **alipolinax**: Ride-A-Pet Potion ×2 |
-| 17:25 | **Frieda_0130**: Ride-A-Pet Potion | **lo0vyyu**: Crystal Egg ×18 |
-| 17:25 | **Necro192**: Kitty Bat ×2 | **supersuslik0408**: Ride-A-Pet Potion |
-| 17:25 | **ojerico432**: Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Munchkin Cat (MR), Alley Cat (MFR), Mini Schnauzer (MFR), Snowball Pug (MR), Latte Kitsune (NR), French Bulldog (NR) | **0vD3sS**: Frost Dragon (FR) |
-| 17:25 | **Motylek908k**: Harp Seal | **dasha_123qwr**: Pet Handler Pro Certificate |
-| 17:25 | **bobafan0912**: Turtle (NFR), Goose (FR) | **ADOPTME_BOT2143**: Copycat (MFR) |
-| 17:25 | **elproXD_7v7**: Ride-A-Pet Potion ×3 | **Dash_2023crashh**: Dancing Dragon |
-| 17:25 | **FiresMiress**: Peacock, Reindeer Dragon | **AugustTrading2025**: Ride-A-Pet Potion |
-| 17:25 | **adkskfd**: Winged Tiger | **Chxrry1YT**: Pig, Fly-A-Pet Potion |
-| 17:25 | **booluqx**: Crystal Egg ×5 | **viktori_pro**: Christmas Spirit |
-| 17:25 | **C0okie_girl08**: Hedgehog, Dalmatian (R), Cow (R), Strawberry Hatchlings | **zyl0ttie_0rr**: Parrot (FR) |
-| 17:25 | **Lem0n_org**: Cow (FR), Cerberus (NFR) | **C0PHYAK**: Strawberry Hatchlings (N) |
-| 17:25 | **C0PHYAK**: Strawberry Hatchlings (N), Pet Handler Pro Certificate ×4 | **Lem0n_org**: Turtle (NFR) |
-| 17:25 | **MatchaL0veer**: Golden Penguin (NR), Dragonfruit Fox ×2, Alien Eyes Hat | **ddwesiredmimi**: Tiny Wings |
+| 17:30 | **AddisonBeast563**: Choco Penguin (NR) | **NonyCarama**: Snowshoe Hare ×8 |
+| 17:30 | **piripitiflautica2309**: Cabbit (R) | **Trixcaughtlackin**: Turtle (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 |
+| 17:30 | **EvilYozy**: Sushi Penguin (R), Corgi | **supersuspens**: Reindeer Dragon ×2 |
+| 17:30 | **LOS_GARZA1**: Hare | **Usudidksk**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 17:30 | **FiresMiress**: Ice Wolf (NFR), Hawk (NFR), Jousting Horse (NR), Moose Calf (NR), Latte Kitsune (R), Peahen (NR), Shrew (R), Paint Sealer | **Ii_Katya205**: Strawberry Shortcake Bat Dragon (FR) |
+| 17:30 | **CrankyCrowx**: Owl (FR) | **lyeinjune**: Siamese Cat (MFR), Mini Pig (FR) |
+| 17:30 | **tampom_123yyyy**: Reindeer Dragon, Snowshoe Hare ×2 | **Sillyb0iz**: Sushi Penguin |
+| 17:30 | **Lola_890741**: Ice Cream Cone Hat, Spring Bunny Hood ×2, Pancake Stack ×2, Pink Cat Ear Headphones ×2, Banana Hat, Pink Heart Glasses ×2 | **INS4N3_M4X**: Lion Cub (NFR) |
+| 17:30 | **sxftBlossomBR**: Fly-A-Pet Potion | **YourM4n_Bill**: Snowshoe Hare ×17 |
+| 17:30 | **aria4567Adf**: 2022 Birthday Party Hat, Ride-A-Pet Potion, Burger Boots | **02Lucas024**: Fairy Bat Dragon (FR) |
+| 17:30 | **roblox_user_9559902919**: German Shepherd (R), Shadow Dragon Ducky | **Leni_chan08**: Reindeer Dragon ×2 |
+| 17:30 | **krxadm3**: Crystal Egg ×18 | **Cutie_wolfie20**: Ride-A-Pet Potion |
+| 17:30 | **sleepysyamz**: Propeller Hat, Burger Boots, Snowshoe Hare (M), Snowshoe Hare (N), Pom Pom Lemming (M) | **brvisedpup**: Strawberry Hatchlings |
+| 17:30 | **SlinderXdemon**: Ladybug (M) | **mcdoreomcflurryy**: Snowshoe Hare (M) |
+| 17:30 | **Poliehxo**: Pom Pom Lemming ×9, Snowshoe Hare ×6, Reindeer Dragon | **avervuu**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
