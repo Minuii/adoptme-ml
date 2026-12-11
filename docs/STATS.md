@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 17:31 UTC by the scrape workflow._
+_Updated 2026-12-11 17:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 17:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 83,369 | 2026-12-11T17:30 |
-| elve | 31 | 119,787 | 2026-12-11T17:30 |
+| amvgg | 31 | 83,776 | 2026-12-11T17:40 |
+| elve | 31 | 120,449 | 2026-12-11T17:40 |
 
-## AMVGG completed trades: 145,995 total
+## AMVGG completed trades: 146,090 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 3,303 |
+| 2026-12-11 | 3,398 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 17:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:30 | **AddisonBeast563**: Choco Penguin (NR) | **NonyCarama**: Snowshoe Hare ×8 |
-| 17:30 | **piripitiflautica2309**: Cabbit (R) | **Trixcaughtlackin**: Turtle (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 |
-| 17:30 | **EvilYozy**: Sushi Penguin (R), Corgi | **supersuspens**: Reindeer Dragon ×2 |
-| 17:30 | **LOS_GARZA1**: Hare | **Usudidksk**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 17:30 | **FiresMiress**: Ice Wolf (NFR), Hawk (NFR), Jousting Horse (NR), Moose Calf (NR), Latte Kitsune (R), Peahen (NR), Shrew (R), Paint Sealer | **Ii_Katya205**: Strawberry Shortcake Bat Dragon (FR) |
-| 17:30 | **CrankyCrowx**: Owl (FR) | **lyeinjune**: Siamese Cat (MFR), Mini Pig (FR) |
-| 17:30 | **tampom_123yyyy**: Reindeer Dragon, Snowshoe Hare ×2 | **Sillyb0iz**: Sushi Penguin |
-| 17:30 | **Lola_890741**: Ice Cream Cone Hat, Spring Bunny Hood ×2, Pancake Stack ×2, Pink Cat Ear Headphones ×2, Banana Hat, Pink Heart Glasses ×2 | **INS4N3_M4X**: Lion Cub (NFR) |
-| 17:30 | **sxftBlossomBR**: Fly-A-Pet Potion | **YourM4n_Bill**: Snowshoe Hare ×17 |
-| 17:30 | **aria4567Adf**: 2022 Birthday Party Hat, Ride-A-Pet Potion, Burger Boots | **02Lucas024**: Fairy Bat Dragon (FR) |
-| 17:30 | **roblox_user_9559902919**: German Shepherd (R), Shadow Dragon Ducky | **Leni_chan08**: Reindeer Dragon ×2 |
-| 17:30 | **krxadm3**: Crystal Egg ×18 | **Cutie_wolfie20**: Ride-A-Pet Potion |
-| 17:30 | **sleepysyamz**: Propeller Hat, Burger Boots, Snowshoe Hare (M), Snowshoe Hare (N), Pom Pom Lemming (M) | **brvisedpup**: Strawberry Hatchlings |
-| 17:30 | **SlinderXdemon**: Ladybug (M) | **mcdoreomcflurryy**: Snowshoe Hare (M) |
-| 17:30 | **Poliehxo**: Pom Pom Lemming ×9, Snowshoe Hare ×6, Reindeer Dragon | **avervuu**: Pet Handler Pro Certificate |
+| 17:40 | **sari_07120**: Snowshoe Hare ×4, Chihuahua | **Sigma_047706**: Snowshoe Hare (N) |
+| 17:40 | **cHarMing_ActOr12**: Groundhog (R) | **ratatyu345gg**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 17:40 | **dayn_okda12**: Reindeer Dragon (N) | **Diamondprinces32**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 17:40 | **cakeke098**: Ezo Flying Squirrel ×9 | **potheshnaya**: Reindeer Dragon |
+| 17:40 | **Vova123cool52**: Toaster Hat | **lovealleycats**: Fly-A-Pet Potion ×5 |
+| 17:40 | **XccarrottX**: Arctic Fox | **Veraca2900**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Cotton Candy Hat |
+| 17:40 | **Sammmiiii**: Gemstone Egg ×4, Crystal Egg ×2 | **gggpppgggppp1**: Fly-A-Pet Potion |
+| 17:40 | **9ncha**: Blossom Snake (MFR) | **the3reveng**: Fly-A-Pet Potion ×3 |
+| 17:40 | **K1MM007**: Christmas Pudding Pup (MFR) | **Renarde242**: Turtle (NFR), Snowball Pet (NFR) |
+| 17:40 | **K1MM007**: Angel Wings, Unicorn Horn | **Alexaaalt22**: Christmas Pudding Pup (MFR), Pancake Stack, Banana Hat |
+| 17:40 | **6sugarpawz6**: Mini Pig (R) ×2, Peppermint Penguin | **Trading_4ccount2**: Cryptid (FR) |
+| 17:40 | **Curpa390**: Haetyphoon, Gemstone Egg | **iiWaterqxStarqz**: Reindeer Dragon (N) |
+| 17:40 | **Roblox_coki13**: Reindeer Dragon ×3 | **Lumina20265**: Ride-A-Pet Potion |
+| 17:40 | **giafine**: Giant Panda (NFR), Frost Dragon (FR), Crow (FR), Owl (FR), Goose (MFR), Shark Puppy (MFR), Candicorn (MFR), Haetae (FR), Lion Cub (MFR), Goat (MFR), Dalmatian (FR), Rainbow Maker ×2 | **otonite7**: Giant Panda (MFR) |
+| 17:40 | **FALSE_RAINBOW**: Turtle (FR), Fly-A-Pet Potion ×5 | **rayofsunsean**: Cow (FR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
