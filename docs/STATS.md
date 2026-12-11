@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 08:11 UTC by the scrape workflow._
+_Updated 2026-12-11 08:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 08:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 64,617 | 2026-12-11T08:10 |
-| elve | 31 | 98,559 | 2026-12-11T08:10 |
+| amvgg | 31 | 64,793 | 2026-12-11T08:15 |
+| elve | 31 | 98,603 | 2026-12-11T08:16 |
 
-## AMVGG completed trades: 143,803 total
+## AMVGG completed trades: 143,806 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 1,111 |
+| 2026-12-11 | 1,114 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,6 +39,9 @@ _Updated 2026-12-11 08:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:15 | **seenthatangel1**: Cattuccino | **gothwithpiercings**: Black-Footed Ferret ×2 |
+| 08:15 | **ILOVE_ROBLOXMOMMY**: Hot Doggo (MFR), Ride-A-Pet Potion | **megamatchacat**: Frost Dragon (FR), Arctic Fox (NR), Arctic Fox (NFR) ×2, Cow (FR) |
+| 08:15 | **amazon_duckhead**: Shiba Inu (M), Snow Puma (M), Chocolate Chow-Chow | **q4uxa**: Fly-A-Pet Potion |
 | 08:06 | **Kir4kaa**: Mochi Meow | **mochiloV7**: Thunderfisher (N), Parakeet (N), Orangutan (N) |
 | 08:06 | **Xxxxashhhh**: Fly-A-Pet Potion | **fito2385**: Ice Cream Hermit Crab |
 | 08:06 | **Ent3r_UsernameHere**: Admin Abuse Egg ×18 | **ghxstlyfriend**: Ride-A-Pet Potion |
@@ -51,9 +54,6 @@ _Updated 2026-12-11 08:11 UTC by the scrape workflow._
 | 08:06 | **ethohkjalt**: Border Collie (N) | **Star_accdeleted3**: Goose, Ride-A-Pet Potion |
 | 08:06 | **YourHomelessFriend**: Ride-A-Pet Potion, Fly-A-Pet Potion ×2 | **ax1sted**: Zombie Wolf (N) |
 | 08:06 | **goblincore_emor**: Chocolate Dutch Guinea Pig (N), Ride-A-Pet Potion, Bunny Swirl (NR), Winged Horse (NFR) | **Megabaddiesus2**: Border Collie |
-| 08:06 | **Badbarbie123412**: Ride-A-Pet Potion | **ToxicwrIdx**: Crystal Egg ×18 |
-| 08:00 | **Reset26566741**: Indian Flying Fox (MFR), Green Amazon (M), Choco Penguin (M), Clementine Owl (M), Mrs. Whiskerpips (M), Halloween White Mummy Cat (M), Halloween Black Mummy Cat (M), Sweetheart Rat (M), Arctic Hare (M) | **fenekitfixismymain**: Turtle (FR) |
-| 08:00 | **Kinia756**: Ride-A-Pet Potion | **JuniorGok**: Hooray ×6 |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
