@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 01:46 UTC by the scrape workflow._
+_Updated 2026-12-11 01:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 01:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 52,291 | 2026-12-11T01:45 |
-| elve | 31 | 84,315 | 2026-12-11T01:46 |
+| amvgg | 31 | 52,631 | 2026-12-11T01:55 |
+| elve | 31 | 84,867 | 2026-12-11T01:55 |
 
-## AMVGG completed trades: 142,975 total
+## AMVGG completed trades: 142,979 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 283 |
+| 2026-12-11 | 287 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,6 +39,10 @@ _Updated 2026-12-11 01:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:51 | **NaJaemin120**: Elephant (R), Lion (FR), Strawberry Penguin (FR), Cerberus (NR), Silverback Gorilla (FR), Ride-A-Pet Potion | **Sosoooosososs**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:51 | **lolmeits_lisa2**: Strawberry Shortcake Bat Dragon (FR) | **serspect**: Ram (MFR), S'mores Raccoon (M), Puptune (MFR), Fly-A-Pet Potion, Chihuahua (N) |
+| 01:51 | **Sl1m_shAdsy**: Mini Pig (NFR), Mermicorn (NFR), Strawberry Hatchlings | **OscarSantiss**: Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) ×2 |
+| 01:51 | **soul1nquestion**: Dragonfruit Fox (MFR), Dango Penguins (MFR) | **Vicloqe**: Strawberry Shortcake Bat Dragon (FR), Spring Bunny Nose |
 | 01:45 | **ReadyWest**: Biodome Home | **slow_mfr**: Ride-A-Pet Potion ×3 |
 | 01:45 | **overboiled_jolmust**: Giraffe (NFR), Chocolate Dutch Guinea Pig (N), Quad Stroller, Spring Bunny Feet, Siamese Cat, Propeller Hat, Super Saru Animated Sticker, 2025 Birthday Butterfly (M), Tree Decorating Animated Sticker | **cazzy123abc**: Cryptid (MFR) |
 | 01:45 | **m1lxnav**: Strawberry Clip, Santa's Bow | **Countmeowww**: Ice Cream Heels |
@@ -50,10 +54,6 @@ _Updated 2026-12-11 01:46 UTC by the scrape workflow._
 | 01:45 | **wiirex12o2**: Albino Monkey (FR), Lion (FR) ×2, Fly-A-Pet Potion | **wx8zqxx**: Strawberry Hatchlings (NFR) |
 | 01:45 | **Iobotomyd**: Parrot (FR), Siamese Cat (M), Cow (NFR), Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR) ×4, Turtle (NFR) ×3, Chocolate Chip Bat Dragon (FR), Snow Monkey (MFR), Candicorn (N), Candy Hare (MFR), Jekyll Hydra, Fairy Bat Dragon (FR) | **Cryptoscutiee**: Crow (MFR) |
 | 01:40 | **xosleepybunny**: Strawberry Hatchlings (N), Mermicorn (FR), Candicorn (R) | **Rica_Anne123**: Amethyst Penguin (FR) |
-| 01:40 | **yygethhhhukkj**: Strawberry Shortcake Bat Dragon (NFR), Evil Unicorn (FR), Jester Dragon (MFR), Rainbow Maker ×3, Fairy Bat Dragon (NFR) | **Cryptoscutiee**: Dalmatian (MFR) |
-| 01:40 | **xDxvil777**: Ride-A-Pet Potion | **RobinGriffith63867**: Kiwi Kiwi (FR) |
-| 01:40 | **VanesitaVega13**: Chihuahua ×7 | **Jqwuop**: Dragonfruit Fox |
-| 01:40 | **iloveadoptm547**: French Bulldog (MFR), Toasty Red Panda (MR) | **rastafarismo10**: Dango Penguins (M) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
