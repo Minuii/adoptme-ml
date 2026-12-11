@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 08:31 UTC by the scrape workflow._
+_Updated 2026-12-11 08:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 08:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 65,238 | 2026-12-11T08:30 |
-| elve | 31 | 99,208 | 2026-12-11T08:30 |
+| amvgg | 31 | 65,517 | 2026-12-11T08:40 |
+| elve | 31 | 99,575 | 2026-12-11T08:40 |
 
-## AMVGG completed trades: 143,845 total
+## AMVGG completed trades: 143,876 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 1,153 |
+| 2026-12-11 | 1,184 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 08:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:30 | **d3spicablzz**: Ride-A-Pet Potion | **kumyky844**: Ezo Flying Squirrel ×15 |
-| 08:30 | **narasha34de**: Scarebear (MR), Candicorn, Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 | **gamermarius134**: Chocolate Chip Bat Dragon (FR) |
-| 08:30 | **qwer_7904**: Volcanic Rhino (R) | **Gjhkgjhhfjhkjgl**: Ride-A-Pet Potion |
-| 08:30 | **xv3mpirezZ**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **GEMYU900**: Jester Dragon |
-| 08:30 | **Skyligtknight**: Alicorn (N) ×2 | **GPGalayxigirl**: Ride-A-Pet Potion |
-| 08:30 | **JerryTheBaddest1**: Unicorn Horn, Tiny Wings ×2, 2022 Birthday Cake ×2, 2022 Birthday Party Hat | **C0okiesAndCreammm**: Goat (MFR), Ice Cream Cone Hat |
-| 08:30 | **dnei30fast**: Strawberry Hatchlings (FR), Pig (FR), Brown Bear (FR) | **Wakewah**: Fairy Bat Dragon (FR) |
-| 08:30 | **Skyligtknight**: Jester Dragon (R), Fly-A-Pet Potion | **hulk432197**: Haetyphoon (R) |
-| 08:30 | **yueraoura**: Gecko (MR), Chihuahua | **strawberry_cute2347**: Bunny Swirl (MR) |
-| 08:30 | **Militaryi_CorTak**: Turtle (FR) | **mashkavvvvvvv**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion |
-| 08:30 | **caxarokevo**: Parrot (FR), Crow (FR), Fairy Bat Dragon (NFR), Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×2 | **PuhonaBeri**: Giraffe (FR) |
-| 08:30 | **Acorn_24446**: Dango Penguins (M), Christmas Pudding Pup | **narwhalslov**: Catte (MR), English Sheepdog (MR) |
-| 08:30 | **leentimoz**: Undead Jousting Horse (MFR), Rainbow Maker | **alt444amvgg**: Balloon Unicorn (NFR) |
-| 08:30 | **Ent3r_UsernameHere**: Jacobin Pigeon (M), Ocelot (M) | **Star057127**: Ride-A-Pet Potion |
-| 08:30 | **lamateran**: Dire Wolf ×18 | **sb_73799**: Ride-A-Pet Potion ×2 |
+| 08:40 | **miauitstime**: Cow (FR), Mrs. Whiskerpips (MFR), Kiwi Kiwi (N), Pupcake (NR), Tanuki (NR), Patchy Bear (M) | **NOBIIIEEE11**: Chocolate Chip Bat Dragon (FR) |
+| 08:40 | **kirw_eqq**: Dango Penguins | **Helli_kitty09**: Fly-A-Pet Potion |
+| 08:40 | **GabbrietteBechteI**: Danger Egg, Urban Egg, Wrapped Doll | **amiaaaa20**: Dragonfruit Fox, Tuxedo Cat |
+| 08:40 | **millionmoloko**: Pomeranian (M), Black-Footed Ferret (M) | **sofik_limonchik**: Fly-A-Pet Potion |
+| 08:40 | **alexgameminecraft**: Shrew (NFR) | **prorabik_krytou**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×14 |
+| 08:40 | **kakashk2335**: Fly-A-Pet Potion ×5 | **millionmoloko**: Gaelic Fae (NFR) |
+| 08:40 | **lolapop12340**: Fly-A-Pet Potion ×10 | **millionmoloko**: Jester Dragon (N) |
+| 08:40 | **twoj_starykomar**: Giant Anteater (NFR), Strawberry Penguin (FR), Harp Seal (NR) | **jW54gJY35h6pO7X9N722**: Field Mouse (NFR), 2022 Birthday Party Hat |
+| 08:40 | **HuSkittle**: Siamese Cat (R), Kangaroo (FR), Field Mouse, Burger Bear (N), Angus Cow (M) | **isabella68078**: Arctic Reindeer (FR) |
+| 08:40 | **KIWIGrbx**: Tilcayo | **lu_chan02**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×5, Cerberus (R) |
+| 08:40 | **ReoPoji**: Vampire Dragon (R) | **summerg6mes**: Kitty Bat (NFR) ×2 |
+| 08:40 | **ferxfermary**: Emu (NR) | **D4isy_mxx321**: Ride-A-Pet Potion |
+| 08:40 | **ieatsoupbarehands**: King Bee, Huntsman Robin, Dracula Parrot | **HOCOKKU**: Ride-A-Pet Potion |
+| 08:40 | **ReoPoji**: Skelicorn, Frankenfeline (N) ×2 | **Tolsti131**: Stray Cat Dragon ×3 |
+| 08:40 | **cakilla28**: Lamb (MFR) | **Leah_newaccnt**: Brown Springer Spaniel (MFR), Shark Puppy (FR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
