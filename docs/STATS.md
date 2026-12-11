@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 04:16 UTC by the scrape workflow._
+_Updated 2026-12-11 04:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 04:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 57,277 | 2026-12-11T04:15 |
-| elve | 31 | 90,011 | 2026-12-11T04:16 |
+| amvgg | 31 | 57,592 | 2026-12-11T04:25 |
+| elve | 31 | 90,557 | 2026-12-11T04:25 |
 
-## AMVGG completed trades: 143,278 total
+## AMVGG completed trades: 143,299 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 586 |
+| 2026-12-11 | 607 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 04:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:11 | **vladmir175**: Hero Mask | **mitski_lover03**: Black Macaque |
-| 04:11 | **123_slay27127**: Giant Panda (FR), 2022 Birthday Party Horn | **NataliaisaMB2020**: Crow (FR) |
-| 04:11 | **Ollieball67880**: Blue Cat (M) | **vvsxlxx**: Ride-A-Pet Potion |
-| 04:11 | **Qeendou**: Cryptid (NFR), Moose Calf (MFR), Ice Cream Hermit Crab (MFR) ×2, Ice Cream Cone Hat | **1mpactOO**: Hot Doggo (MFR) |
-| 04:11 | **Kui_Yeager**: Frost Dragon (FR), Balloon Unicorn (FR), Crow (FR), Cabbit (NR), Dango Penguins (M) ×2, Kangaroo (FR), Candicorn (R), Fly-A-Pet Potion | **Cryptoscutiee**: Giraffe (NFR) |
-| 04:11 | **soisomin**: Toy Poodle ×2 | **lucyrexhd1**: Pupcicle |
-| 04:11 | **dioopiooo**: Strawberry Hatchlings ×4 | **kavsjauah0**: Cabbit |
-| 04:11 | **AvokadoJFKfanat**: Teddy Bear Friend (M) | **aaliyah0284**: Ride-A-Pet Potion |
-| 04:11 | **fluffyunicorns_932**: Mini Pig | **sww_tea**: Royal Corgi (MR), Pig (FR) |
-| 04:11 | **yblxssomz**: Tuxedo Cat (M) | **nevaehthefirst10**: Tuxedo Cat (N), Great Pyrenees (MFR) |
-| 04:11 | **SammyTwT**: Arctic Reindeer (FR), Ride-A-Pet Potion, Burger Bun Hat, Santa's Bow, Admin Abuse Egg ×3, Wild Boar, Ghost Chick, Mrs. Whiskerpips, Scarecrow | **Leandro097097**: Strawberry Shortcake Bat Dragon (FR) |
-| 04:11 | **bpngn**: Unicorn Ducky (MR) | **GIANLUA1982G**: Dango Penguins |
-| 04:11 | **pretty_siblings**: Ermine (M), Easter Egg Stroller | **rblxxels**: Rose Dragon (FR) |
-| 04:11 | **Moloko_2261**: Bubblegeist (M) | **H08ni**: Ride-A-Pet Potion ×4 |
-| 04:11 | **KiaXias**: Bat Dragon (FR), Puffer Fish (MFR) | **BeetleBug1010**: Cryptid (NFR), Cryptid (FR), Candyfloss Chick (MFR), Siamese Cat (MFR), Goose (FR), Cow (FR) |
+| 04:25 | **Sasuke01919199**: Dalmatian (R), Spring Bunny Hood, Lion Cub (R), Spring Bunny Nose | **PandaHazeSkater2018**: Rainbow Maker |
+| 04:25 | **paulitaaks**: Giant Panda (FR), Pancake Stack | **Yummycat_Game**: Chocolate Chip Bat Dragon (NFR), Cabbit (FR) |
+| 04:25 | **VortexKrakenB248**: Coyote (M) | **vSinscvvxum**: Ride-A-Pet Potion ×4 |
+| 04:25 | **trynagetacroc**: Sushi Penguin (M) | **iloveunicorn1263782**: Kangaroo (FR) |
+| 04:20 | **2rigolo2**: Honey Badger (MFR), Ram (MFR), Jousting Horse (NFR) | **dorathe850**: Irish Water Spaniel (MFR) |
+| 04:20 | **irlaugust13**: Shark Puppy | **Rin_ItoshiWGamer**: Spring Bunny Feet, Spring Bunny Nose, Ride-A-Pet Potion ×7 |
+| 04:20 | **bloomysweetea**: Tuxedo Cat (NR), Lava Dragon, Ballet Swan | **afissamuzfirah**: Fly-A-Pet Potion ×6 |
+| 04:20 | **kousitaz**: 2022 Birthday Party Horn | **afissamuzfirah**: Fly-A-Pet Potion ×6 |
+| 04:20 | **Haipookie26**: Crow (FR), Fly-A-Pet Potion ×7, Gemstone Egg, Shark | **Ikefjiwcdncdiwjndwc**: Parrot (FR) |
+| 04:20 | **Sigmas_babygirl**: Evil Unicorn (FR), Arctic Reindeer (FR), Werewolf (R), Fly-A-Pet Potion | **chaxvznn**: Albino Monkey (MFR) |
+| 04:20 | **Rikkjkj**: Jester Dragon (NFR) | **l_gabs9**: Strawberry Tortle (FR) |
+| 04:20 | **11Anime_Love1**: Coyote (M) | **vSinscvvxum**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 04:20 | **Loveflowers871**: Dalmatian (FR), Mini Pig (FR), Alpaca (FR), Cabbit (FR), Cabbit, Cow, Undead Jousting Horse (R), Fairy Bat Dragon (FR), Kangaroo (FR) ×2, Candicorn (R), Candicorn, Water Rabbit (MR), Snowball Pet (MR) | **DramaBadChild**: Mini Pig (MFR) |
+| 04:20 | **lqcedluvinq**: Ice Cream Hermit Crab (MFR), Golden Chow-Chow (MFR), Hippogriff (MFR), Yeti (MFR), Water Rabbit (MFR), Ranger Beaver (MFR) | **cutezxnat**: Vanilla Penguin (MFR), Puffer Fish (MFR) ×2, White Sand Dollar (MFR), Black Springer Spaniel (MFR), Pretty Pony (MFR), Golden Jaguar (MFR) |
+| 04:20 | **ellah_foxy**: Burger Bear, Emberlight | **jauzyp**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
