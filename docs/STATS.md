@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 19:46 UTC by the scrape workflow._
+_Updated 2026-12-11 19:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 19:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 88,756 | 2026-12-11T19:45 |
-| elve | 31 | 126,022 | 2026-12-11T19:46 |
+| amvgg | 31 | 89,125 | 2026-12-11T19:55 |
+| elve | 31 | 126,727 | 2026-12-11T19:55 |
 
-## AMVGG completed trades: 146,890 total
+## AMVGG completed trades: 146,947 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 4,198 |
+| 2026-12-11 | 4,255 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,21 +39,21 @@ _Updated 2026-12-11 19:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:45 | **fireismything188**: Frost Dragon (NFR), Candyfloss Chick (NFR), Nessie (FR), Snorgle (M) | **RyukkHolder**: Balloon Unicorn (NFR) |
-| 19:45 | **Silverisme2004**: Ezo Flying Squirrel ×18 | **FaithXTheTree**: Ride-A-Pet Potion |
-| 19:45 | **re_eee0**: Turtle (FR), Kangaroo (FR) | **rightbackatright**: Strawberry Shortcake Bat Dragon (FR) |
-| 19:45 | **Fredka0100**: Stray Cat Dragon (N) | **piercedhisneckk**: Basic Egg ×18 |
-| 19:45 | **Icnobbadisalt**: Turtle (R) | **millionmoloko**: Fly-A-Pet Potion ×13 |
-| 19:45 | **Ysmina_2023**: Fly-A-Pet Potion, Purrowl | **wuwsweet**: Ride-A-Pet Potion ×2 |
-| 19:45 | **Mintsnpowder**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2, Red Dutch Guinea Pig | **CuppysCupcake**: Border Collie |
-| 19:45 | **XxOGhost_ReaperOxX**: Pet Handler Pro Certificate ×4, Skelicorn (N) | **Silverisme2004**: Reindeer Dragon ×15 |
-| 19:45 | **Fahjiko_543017**: Fairy Bat Dragon (FR), 2022 Birthday Confetti Cannon, Fly-A-Pet Potion ×2 | **Toad_jadon**: Goose (FR) |
-| 19:45 | **TrapitaAlexa**: Cow (NFR), Fairy Bat Dragon (FR) ×2, Toaster Hat | **FiresMiress**: Honey Badger (MFR), Sushi Penguin (MFR), Unicorn (MFR) |
-| 19:45 | **leailsake**: Dragonfruit Fox ×2 | **Hellothere_ImAK**: Dragonfruit Fox (FR) |
-| 19:45 | **millionmoloko**: Ride-A-Pet Potion ×18 | **XOBVSJAZIONX**: Kangaroo (FR) |
-| 19:45 | **qw_bbl**: Owl (FR), Unicorn (NFR) | **SiljeM1503**: Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR) ×2, Turtle (R) |
-| 19:45 | **lol1bahia**: Slimingo Feather Teleporter | **Byxnair**: Ride-A-Pet Potion |
-| 19:45 | **LEMENE_PON**: Reindeer Dragon ×3 | **Cloudyxxspring**: Ride-A-Pet Potion ×2 |
+| 19:55 | **Silvia_Ch0rlette**: Siamese Cat, Candicorn, Fly-A-Pet Potion ×2 | **fp_alexak**: Strawberry Shortcake Bat Dragon (FR) |
+| 19:55 | **vrqaxs**: Ride-A-Pet Potion | **fp_alexak**: Turtle Doves (M) |
+| 19:55 | **CMETAHKA_LOVE201074**: Crystal Egg ×15 | **afterIoveee**: Ride-A-Pet Potion |
+| 19:55 | **Mypetsonic13**: Ride-A-Pet Potion | **fp_alexak**: Ribbon Seal (M), Sneak Weasel (N) |
+| 19:55 | **itz_abi134**: Sabertooth ×4 | **dog567ftyhu**: Reindeer Dragon |
+| 19:55 | **kazjavkaw**: Alien Eyes Hat | **goodvibez_forlife**: Ride-A-Pet Potion |
+| 19:55 | **salman_SAD123**: Siamese Cat (MFR) | **RainyCarrots2**: Parrot (FR) |
+| 19:55 | **Mnenormalno_0**: French Bulldog (NR), Dodo (NR), Happy Clam (R), Capricorn (R), Peacock (R), Frost Phoenix (R), Ride-A-Pet Potion | **Mikael_busk**: Kangaroo (FR) |
+| 19:55 | **Legion_Army15**: Unicorn (NFR) | **sxftBlossomBR**: Fly-A-Pet Potion ×3 |
+| 19:55 | **pakdeming77**: Goose (F), Ride-A-Pet Potion | **NastyRu2022**: Strawberry Hatchlings (N) |
+| 19:55 | **Icnobbadisalt**: Cow (FR) | **ROBOZVN**: Fly-A-Pet Potion ×18 |
+| 19:55 | **venom_556704**: Siamese Cat (R), Munchkin Cat (R), Fly-A-Pet Potion | **Gribj1**: Cabbit (FR) |
+| 19:55 | **tonysciela**: Candicorn (R), Strawberry Tortle, Kitty Bat (MR), Rain Cloud Hat | **mitsuri_w5**: Strawberry Shortcake Bat Dragon (FR) |
+| 19:55 | **TooGutsy**: Ice Cream Hermit Crab (N), Lion Cub (FR) | **mitsuri_w5**: Rain Cloud Hat |
+| 19:55 | **Samyrai_258**: Owl (FR), Siamese Cat (FR), Elephant (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **TTannakot**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
