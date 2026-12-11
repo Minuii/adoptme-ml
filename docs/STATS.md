@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 19:11 UTC by the scrape workflow._
+_Updated 2026-12-11 19:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 19:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 87,378 | 2026-12-11T19:11 |
-| elve | 31 | 124,745 | 2026-12-11T19:10 |
+| amvgg | 31 | 87,585 | 2026-12-11T19:15 |
+| elve | 31 | 124,804 | 2026-12-11T19:16 |
 
-## AMVGG completed trades: 146,708 total
+## AMVGG completed trades: 146,716 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 4,016 |
+| 2026-12-11 | 4,024 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,6 +39,14 @@ _Updated 2026-12-11 19:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 19:15 | **JustP1errot**: Seahorse (NR) | **GG_BLOX28**: Ride-A-Pet Potion |
+| 19:15 | **ALISSONMIA31**: Boohoo (M) | **LucyySilvermoon**: Fly-A-Pet Potion |
+| 19:15 | **tripawisy**: Fly-A-Pet Potion ×18 | **Icnobbadisalt**: Cow (FR) |
+| 19:15 | **DianaCow123Di**: Arctic Reindeer (FR), Dalmatian (FR), Crocodile (NR), Alpaca, Glormy Leo (R), Pupcake ×2, Turtle (FR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **akzoad**: Owl (FR) |
+| 19:15 | **luna2028192**: Rainbow Maker, Toaster Hat, Spring Bunny Hood ×2, Glormy Leo, Propeller Hat ×2, Banana Hat, Spring Bunny Feet, Goth Shoes, Slime, Ram, Candy Cane Snail, Harp Seal, Snow Monkey, Peahen (N) | **kokoroganao**: Lion Cub (MFR) |
+| 19:15 | **nfrhectirchis**: Arctic Fox (R) | **Deamh_1**: Haetyphoon, Flash Weasel, Copycat |
+| 19:15 | **Iluvcatstheyarekool**: Strawberry Shortcake Bat Dragon (FR) | **ilyxwiki**: Arctic Reindeer (FR) |
+| 19:15 | **noproplayer19**: Dragonfruit Fox, Huntsman Robin | **Haru15919**: Harp Seal |
 | 19:11 | **HeartsForEli_1406**: Teddy Bear Friend (M), Bunny Ear Tiara | **missagrostis**: Reindeer Dragon ×2 |
 | 19:11 | **d1shkaa67**: Candyfloss Chick (R), Arctic Fox (R), Christmas Pudding Pup (R), Fly-A-Pet Potion ×2 | **liyalollik**: Cow (FR) |
 | 19:11 | **meller_salltt**: Sunrise Hang Glider, Ride-A-Pet Potion, Red & Yellow Beads | **fenix085L**: Reindeer Dragon (N) |
@@ -46,14 +54,6 @@ _Updated 2026-12-11 19:11 UTC by the scrape workflow._
 | 19:11 | **Cluvdi4**: Unicorn Horn | **Nifisitas**: Reindeer Dragon (MFR) |
 | 19:11 | **fanndeMARINA**: Reindeer Dragon, Snowshoe Hare (N) | **Ashleigh_HE123**: Chocolate Dutch Guinea Pig |
 | 19:11 | **tufvfffdjdg**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion, Hamster Selfie Sticker | **Amm_lizza**: Kangaroo (FR) |
-| 19:11 | **yeetimaheadout7**: Munchkin Cat (MFR), 2022 Birthday Party Hat, Unicorn Horn, Moon Rabbit (MFR), Spring Bunny Hood, Fly-A-Pet Potion | **Masha_Kasha1488**: Crow (FR) |
-| 19:11 | **mamichou22**: Arctic Reindeer (NFR), Owlbear (R), Lynx (NR), Ride-A-Pet Potion ×2 | **little_lady140**: Arctic Reindeer (FR), Dalmatian (FR) |
-| 19:11 | **AugustTrading2025**: Reindeer Dragon ×2 | **Amvgg_Amvggg**: Ride-A-Pet Potion |
-| 19:11 | **Twixrilk**: Strawberry Penguin (FR), Papa Moose, Goldhorn (R), Black-Footed Ferret (M), Leopard Cat (N), Teddy Bear Friend (N) | **Diec19Nuevec**: Candicorn (FR) |
-| 19:11 | **Pycckuu_Zelobek2009**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **ShAdow_Blue2021**: Reindeer Dragon ×9 |
-| 19:11 | **staayyring**: Thunderfisher (M), Dire Wolf, Rubber Ducky, Dragon | **eupfdiva**: Ride-A-Pet Potion |
-| 19:11 | **036daylan**: Ride-A-Pet Potion | **good_vibesgirl09**: Pom Pom Lemming ×16 |
-| 19:11 | **t1mskyy**: Owl (FR), Crow (R) | **Nessa_CharliOmg287**: Cabbit (MFR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
