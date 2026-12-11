@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 02:11 UTC by the scrape workflow._
+_Updated 2026-12-11 02:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-11 02:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 53,168 | 2026-12-11T02:10 |
-| elve | 31 | 85,370 | 2026-12-11T02:10 |
+| amvgg | 31 | 53,317 | 2026-12-11T02:15 |
+| elve | 31 | 85,407 | 2026-12-11T02:16 |
 
-## AMVGG completed trades: 143,017 total
+## AMVGG completed trades: 143,019 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-11 | 325 |
+| 2026-12-11 | 327 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
 | 2026-12-08 | 4,945 |
@@ -39,6 +39,8 @@ _Updated 2026-12-11 02:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:15 | **TMDung20**: Ride-A-Pet Potion ×4 | **Lindaunicornio30990**: Copycat |
+| 02:15 | **NNansnsmsjcndn**: Goose | **Addmyymain**: Chocolate Chip Bat Dragon (FR) |
 | 02:11 | **pavonaco**: Werewolf (FR) | **coolunigirl9**: Reindeer (MFR) |
 | 02:11 | **Diana6252**: Capybara | **spongebobfairly**: Ride-A-Pet Potion |
 | 02:11 | **Computerdude127**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **cutecookylover**: Shark Puppy (FR) |
@@ -52,8 +54,6 @@ _Updated 2026-12-11 02:11 UTC by the scrape workflow._
 | 02:11 | **mournrasoir**: Giraffe (FR), 2022 Birthday Party Hat, Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet | **reiikell**: Alpaca (MFR) |
 | 02:11 | **flwuent**: Chocolate Chip Bat Dragon (MFR) | **XxlambadguyxX**: Goose (MFR), Rainbow Maker |
 | 02:11 | **Themr_harlen0220**: Unicorn, Cattuccino (N), Black Macaque, Pinkypillar (M) | **hdhvdyjx**: Pet Handler Pro Certificate |
-| 02:11 | **ninjalegend894**: Tilcayo, Onza (M) | **enanin1450**: Candicorn |
-| 02:11 | **SirtLoud**: 2022 Birthday Cake, 2022 Birthday Party Horn, Haetyphoon, Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2, Pet Handler Pro Certificate | **pixiiglitter19**: Haetyphoon (MFR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
