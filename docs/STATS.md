@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 22:11 UTC by the scrape workflow._
+_Updated 2026-12-12 22:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 22:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 99,652 | 2026-12-12T22:10 |
-| elve | 32 | 114,853 | 2026-12-12T22:10 |
+| amvgg | 32 | 99,856 | 2026-12-12T22:15 |
+| elve | 32 | 114,916 | 2026-12-12T22:16 |
 
-## AMVGG completed trades: 154,307 total
+## AMVGG completed trades: 154,317 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 6,227 |
+| 2026-12-12 | 6,237 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 22:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:15 | **2_chaeyoung**: Arctic Dusk Dragon, Dragonfruit Fox, Solaris, Shrew, Black Panther (NR), Island Tarsier (MR), Clownfish (MFR) | **purplexcowsx**: Unicorn Horn |
+| 22:15 | **xkurt_prox**: Frost Dragon (FR), Arctic Reindeer (R), Kangaroo (NFR) | **LULLABYSAM**: Giraffe (FR) |
+| 22:15 | **Sherine_0807**: Bat Dragon Sticker | **Nikibin6**: Mochi Meow, Purrowl |
+| 22:15 | **Syzmnshxcm**: Stray Cat Dragon (M) | **putridiecro**: Praying Mantis (N), Christmas Spirit (N), Turtle Doves (N) |
+| 22:15 | **llmalalll**: Ride-A-Pet Potion ×4 | **Malika20_05**: Jester Dragon (R) |
+| 22:15 | **12kyanni12k**: Sakura Spirit (MFR) | **ii_xcupid**: Munchkin Cat (MFR), Orange Butterfly (MFR) |
+| 22:15 | **anxme_lol**: Pupcicle (M), Chihuahua (R), Cotton Candy Hat ×2, Ride-A-Pet Potion | **Player2012_Kapa**: Tiny Wings |
+| 22:15 | **neshlio**: Tilcayo | **IROBINSHARK1**: Fly-A-Pet Potion ×9 |
+| 22:15 | **Larisa_DiecooleSocke**: Pupcake (R) | **guchi_puchi95**: Ride-A-Pet Potion |
+| 22:15 | **illegalfartss**: Strawberry Tortle (R) | **IROBINSHARK1**: Harp Seal (NR), Halloween White Mummy Cat (MR), Pet Handler Pro Certificate, Harp Seal, German Shepherd (N), Arctic Dusk Dragon (R), Chick Backpack, Chick Hat |
 | 22:10 | **036daylan**: Ride-A-Pet Potion, Ezo Flying Squirrel | **momy_aboba0**: Pom Pom Lemming ×18 |
 | 22:10 | **cannotaffordme**: Sheeeeep, Bald Eagle | **Kiana_3o**: Dragonfly Fairy Wings |
 | 22:10 | **jjjerrke12**: Owl (FR), Pretty Pony (MFR) | **darkknight_7681**: Strawberry Tortle (M) |
 | 22:10 | **Billy_Bonsik1**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **Icnobbadisalt**: Cow (FR) |
 | 22:10 | **5kHxll**: Munchkin Cat | **Navilolp**: Ride-A-Pet Potion ×9 |
-| 22:10 | **EnhypenC0r3**: Pig (FR), Rhino | **N4TW0**: Christmas Pudding Pup (N) |
-| 22:10 | **TMDung20**: Ride-A-Pet Potion ×3 | **TBHEmelie**: Christmas Pudding Pup |
-| 22:10 | **cuthbertbean**: Candyfloss Chick (MFR), Spring Bunny Hood | **Cinzsins**: Pink Cat (MFR), Crocodile (MFR), Hare (MFR) |
-| 22:10 | **DeyzziXD**: Ride-A-Pet Potion | **Julyarmixd8**: Solar Burst Mega Neon Paint |
-| 22:10 | **Lskaiey**: Polar Bear (R), Vanilla Penguin (R), Bready Necklace | **stefkazzz**: Fallow Deer |
-| 22:10 | **yyllusion**: Teddy Bear Friend (N), Clockwork Mouse (N), Starfish (N) | **melodyof_hearts**: Reindeer Dragon |
-| 22:10 | **Catgirl00xx00**: Strawberry Hatchlings, Fly-A-Pet Potion, Ride-A-Pet Potion | **2_gaq**: Strawberry Tortle |
-| 22:10 | **DestinyDestroyer_22**: Jester Dragon (FR), Ride-A-Pet Potion | **Tsukimaru_L**: Copycat (FR) |
-| 22:10 | **sirtimmy1234**: Crow (FR), Candicorn (FR), Halloween White Ghost Dragon (NFR), Crocodile (FR), Pangolin (MR), Reindeer (FR), Rhino (R), Samoyed (MR), Platypus (R) | **sigmaizzmailovvvv2**: Owl (FR) |
-| 22:10 | **Kittycatdaisy265**: Moonlight Moth (MFR), Ride-A-Pet Potion | **caxarberdok**: Albino Bat (MFR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
