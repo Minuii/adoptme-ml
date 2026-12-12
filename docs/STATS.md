@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 00:31 UTC by the scrape workflow._
+_Updated 2026-12-12 00:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 00:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 51,520 | 2026-12-12T00:30 |
-| elve | 32 | 58,932 | 2026-12-12T00:30 |
+| amvgg | 32 | 51,963 | 2026-12-12T00:40 |
+| elve | 32 | 59,487 | 2026-12-12T00:40 |
 
-## AMVGG completed trades: 148,203 total
+## AMVGG completed trades: 148,239 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 123 |
+| 2026-12-12 | 159 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 00:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:30 | **Qu33nDQCrimsonO19932**: Chihuahua ×14, Cracked Egg ×2 | **Katsu_Yoon**: Ride-A-Pet Potion ×2 |
-| 00:30 | **nicolasceci444**: Ride-A-Pet Potion | **Malika20_05**: Dango Penguins |
-| 00:30 | **Cute_Cinabon**: Dango Penguins ×14 | **Aslie_17**: Elephant (FR) |
-| 00:30 | **foxxadmier**: Jellyfish (R) | **petalyssa6**: Strawberry Hatchlings |
-| 00:30 | **wuvcandy**: Blue Butterfly (M), Ratatoskr (MR), Snowshoe Hare (N) | **TC_VENJAMIN**: Reindeer Dragon (N) |
-| 00:30 | **Waq1uxx**: Yule Log Dog (MFR) | **Scarrscarrscar**: Flaming Fox (NR), Fly-A-Pet Potion, Toy Poodle (MR), Great Pyrenees (MFR) |
-| 00:30 | **mizixzy**: Ice Moth Dragon (FR) | **Vikakelera**: Ride-A-Pet Potion |
-| 00:30 | **DumbBlocky**: Reindeer Dragon ×2 | **60kxvib**: Ride-A-Pet Potion |
-| 00:30 | **Skyligtknight**: Gemstone Egg ×2 | **rainbow10209342**: Ride-A-Pet Potion |
-| 00:30 | **ShadowBluWulf**: Owl (NFR), Crow (FR), Cow (FR), Cow (NFR), Goat (NFR), Flamingo (FR), Turtle (FR) | **Livxhze**: Bat Dragon (FR) |
-| 00:30 | **Qu33nDQCrimsonO19932**: Chihuahua ×7 | **Miss1ng1111**: Ride-A-Pet Potion |
-| 00:30 | **avervuu**: Winged Tiger (NFR) | **Red_suspuicous1**: Border Collie (NFR) |
-| 00:30 | **robloxnaomi3**: Skelicorn (MR) | **afissamuzfirah**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 00:30 | **Sksisisisiskskjssja**: Jester Dragon | **afissamuzfirah**: Fly-A-Pet Potion ×2 |
-| 00:30 | **tallulahrosedayxx**: Ezo Flying Squirrel (M) | **d3athc4kek1ll3r**: Pet Handler Pro Certificate |
+| 00:40 | **EthanNovaZoom2024**: Mini Pig (FR) | **yeetimaheadout7**: Kangaroo (FR), Turtle (FR), Ride-A-Pet Potion |
+| 00:40 | **realuseris_sh191125**: Black Springer Spaniel (NR), Koala (MFR) | **Lasagnalover391**: Seabed Creeper (MR), Paint Sealer ×2 |
+| 00:40 | **mbarakxd2007**: Fly-A-Pet Potion | **Coconut_92j**: Shiver Cone Bait ×9, Subzero Popsicle Bait ×3 |
+| 00:40 | **getsdar**: Ride-A-Pet Potion, Purrowl ×2 | **Puppylover227331**: French Bulldog |
+| 00:40 | **monewoo99**: Peppermint Penguin (FR), Fly-A-Pet Potion | **Nasshie_playsbloxYT**: Strawberry Hatchlings (N) |
+| 00:40 | **Ma_ngo15**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 | **Ranitaisback**: Tiny Wings |
+| 00:40 | **selene_ladelgadaxd**: Ride-A-Pet Potion ×15, Fly-A-Pet Potion | **Dr3mi4000**: Bush Elephant (FR) |
+| 00:40 | **mizixzy**: Ride-A-Pet Potion | **xUnknown789**: Reindeer Dragon ×3 |
+| 00:40 | **dessertsanddrinks**: Arctic Fox (FR) | **PRODAZA_STARPETS**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 |
+| 00:40 | **Triftxyy**: Owl (FR) ×2, Strawberry Shortcake Bat Dragon (FR), Cow (FR) | **kuraxpxika**: Owl (NFR) |
+| 00:40 | **asgdhfefhfhru1**: Crystal Egg ×15 | **oxoglockz**: Urban Egg |
+| 00:40 | **Sideret0rt0**: Munchkin Cat (R), Ride-A-Pet Potion ×2 | **uwvyuu**: Lion (R) |
+| 00:40 | **asgdhfefhfhru1**: Crystal Egg ×18 | **oxoglockz**: Ride-A-Pet Potion |
+| 00:40 | **userfin3**: Chocolate Chip Bat Dragon (FR), Candyfloss Chick (FR), Unicorn (MFR), Cake Friend (MFR), Black Macaque (MFR), Castle Hermit Crab (MFR) ×2, Tarsier (MFR), Horse (MFR), Pupcake (MFR), Koala (MFR) | **GrindAccount_N1**: Balloon Unicorn (FR) |
+| 00:40 | **GrindAccount_N1**: Cryptid (NFR), Grim Dragon (MFR), Strawberry Shortcake Bat Dragon (MFR) | **nenadlry4**: Cryptid (MFR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
