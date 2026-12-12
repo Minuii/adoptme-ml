@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 22:16 UTC by the scrape workflow._
+_Updated 2026-12-12 22:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 22:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 99,856 | 2026-12-12T22:15 |
-| elve | 32 | 114,916 | 2026-12-12T22:16 |
+| amvgg | 32 | 100,211 | 2026-12-12T22:25 |
+| elve | 32 | 115,583 | 2026-12-12T22:25 |
 
-## AMVGG completed trades: 154,317 total
+## AMVGG completed trades: 154,367 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 6,237 |
+| 2026-12-12 | 6,287 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 22:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:15 | **2_chaeyoung**: Arctic Dusk Dragon, Dragonfruit Fox, Solaris, Shrew, Black Panther (NR), Island Tarsier (MR), Clownfish (MFR) | **purplexcowsx**: Unicorn Horn |
-| 22:15 | **xkurt_prox**: Frost Dragon (FR), Arctic Reindeer (R), Kangaroo (NFR) | **LULLABYSAM**: Giraffe (FR) |
-| 22:15 | **Sherine_0807**: Bat Dragon Sticker | **Nikibin6**: Mochi Meow, Purrowl |
-| 22:15 | **Syzmnshxcm**: Stray Cat Dragon (M) | **putridiecro**: Praying Mantis (N), Christmas Spirit (N), Turtle Doves (N) |
-| 22:15 | **llmalalll**: Ride-A-Pet Potion ×4 | **Malika20_05**: Jester Dragon (R) |
-| 22:15 | **12kyanni12k**: Sakura Spirit (MFR) | **ii_xcupid**: Munchkin Cat (MFR), Orange Butterfly (MFR) |
-| 22:15 | **anxme_lol**: Pupcicle (M), Chihuahua (R), Cotton Candy Hat ×2, Ride-A-Pet Potion | **Player2012_Kapa**: Tiny Wings |
-| 22:15 | **neshlio**: Tilcayo | **IROBINSHARK1**: Fly-A-Pet Potion ×9 |
-| 22:15 | **Larisa_DiecooleSocke**: Pupcake (R) | **guchi_puchi95**: Ride-A-Pet Potion |
-| 22:15 | **illegalfartss**: Strawberry Tortle (R) | **IROBINSHARK1**: Harp Seal (NR), Halloween White Mummy Cat (MR), Pet Handler Pro Certificate, Harp Seal, German Shepherd (N), Arctic Dusk Dragon (R), Chick Backpack, Chick Hat |
-| 22:10 | **036daylan**: Ride-A-Pet Potion, Ezo Flying Squirrel | **momy_aboba0**: Pom Pom Lemming ×18 |
-| 22:10 | **cannotaffordme**: Sheeeeep, Bald Eagle | **Kiana_3o**: Dragonfly Fairy Wings |
-| 22:10 | **jjjerrke12**: Owl (FR), Pretty Pony (MFR) | **darkknight_7681**: Strawberry Tortle (M) |
-| 22:10 | **Billy_Bonsik1**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **Icnobbadisalt**: Cow (FR) |
-| 22:10 | **5kHxll**: Munchkin Cat | **Navilolp**: Ride-A-Pet Potion ×9 |
+| 22:25 | **Taseli934**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 | **mayistercrack3**: Lion (R) |
+| 22:25 | **sandouda222**: Pink Designer Backpack, Pink Instant Camera, Retired Egg ×3 | **gabsotuff**: Ride-A-Pet Potion |
+| 22:25 | **HahaTigrica**: Tasmanian Tiger, Frozen Penguin, Grinmoire, Gold Mahi Mahi, Water Moon Bear, Cattuccino, General Sheepdog, Indian Leopard | **lantongzp**: Ride-A-Pet Potion |
+| 22:25 | **teryyyrttgfy**: Amami Rabbit (MFR), Propeller Hat, Burger Boots | **DramaqueensSIAY**: Rain Cloud Hat |
+| 22:25 | **Cheesepuffs_007**: Tealwood Monster (M), Bready Necklace | **purplexcowsx**: Arctic Dusk Dragon |
+| 22:25 | **Aslanyxa1**: Parrot (FR), Cabbit, Copycat, Spring Bunny Feet | **rU27na**: Owl (FR) |
+| 22:25 | **Termovalorizzatore45**: Ride-A-Pet Potion ×2 | **angel_136loveyou**: Enchanted Broomstick |
+| 22:25 | **HoliviaGold**: Ride-A-Pet Potion | **Starxoxtt2**: Apple Crumble Mega Neon Paint |
+| 22:25 | **ximblim123**: Bat Dragon (FR) ×2 | **ArdaEOYT**: Blazing Lion (MFR), Chocolate Chip Bat Dragon (FR), Siamese Cat (R) |
+| 22:25 | **Pony_salvaje7u77**: Cryptid (FR) ×2, Cryptid (R) | **Marsianka_karakum**: Parrot (NFR), Werewolf (FR) |
+| 22:25 | **Sameterryy**: Pet Handler Pro Certificate ×2, Ride-A-Pet Potion | **LAYLA_PRXPPY1**: Toyshop House |
+| 22:25 | **MersuJanhir13**: Chocolate Dutch Guinea Pig (MR), Great Pyrenees (MFR) | **shailalovesjesus**: Hot Doggo, Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 22:25 | **Cinzsins**: Haetae (MFR), Frost Dragon (FR) ×3, Giraffe (FR), Mini Pig (R) | **VibingMelly**: Shadow Dragon (MFR) |
+| 22:25 | **AKI10PLAY**: Strawberry Hatchlings, Arctic Dusk Dragon (R) | **ESLEM_g12**: Reindeer Dragon (M) |
+| 22:20 | **MaxxieThePuppy**: Candicorn | **Adopteme5312**: Frost Unicorn, Haetyphoon, Majestic Pony (R) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
