@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 16:26 UTC by the scrape workflow._
+_Updated 2026-12-12 16:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 16:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 86,514 | 2026-12-12T16:25 |
-| elve | 32 | 99,533 | 2026-12-12T16:25 |
+| amvgg | 32 | 86,715 | 2026-12-12T16:30 |
+| elve | 32 | 99,561 | 2026-12-12T16:30 |
 
-## AMVGG completed trades: 152,215 total
+## AMVGG completed trades: 152,261 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 4,135 |
+| 2026-12-12 | 4,181 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 16:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:25 | **Dogsandcatsyesys**: Sheeeeep (MFR), Unicorn (MFR), Unicorn Horn, 2022 Birthday Confetti Cannon | **nic0l3xxe**: African Wild Dog (FR) |
-| 16:25 | **kxil_008**: Cow (FR) | **Sirswagalishsus**: Pet Handler Pro Certificate ×17 |
-| 16:25 | **sakura_heartst4rs**: Reindeer Dragon ×2 | **Grazuolyte555**: Ride-A-Pet Potion |
-| 16:25 | **Gabriele143love**: Reindeer Dragon (N) | **kasya_q1**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 16:25 | **dtOvsq**: Mighty Haetyphoon Animated Sticker, Glyptodon Ducky (N), Gila Monster, Red & Yellow Beads, Pandaguin Glooptodog (N) | **milki18kal18**: Ride-A-Pet Potion |
-| 16:25 | **volkodav0069**: Sheeeeep (R) | **Kakashka_lelele8**: Fallow Deer (R) |
-| 16:25 | **autumngrace777**: Kiwi Kiwi, Hooray, Chihuahua, Pain au Chat, Cattuccino, Dango Penguins (R) | **143roblox1431**: Fly-A-Pet Potion |
-| 16:25 | **miloki_09**: Hamster | **Izzythebunnie**: Easter Bunny |
-| 16:25 | **Strawberry_31210**: Hooray ×9 | **Sofia7432b**: Fly-A-Pet Potion |
-| 16:25 | **Nevaeh_sxfte**: Ride-A-Pet Potion | **Chicken_Drumsticksss**: Crystal Egg ×18 |
-| 16:25 | **TaisiyaMilashka**: Ride-A-Pet Potion | **katerina_rblxx**: Maine Coon ×3 |
-| 16:25 | **Night_Crow24**: Kiwi Kiwi ×3 | **Koshechkina102**: Ride-A-Pet Potion |
-| 16:25 | **elproXD_7v7**: Ride-A-Pet Potion ×15 | **Helennaka**: Rain Cloud Hat |
-| 16:25 | **curlyheaduvvvv1234**: Cow (FR) ×2, Kangaroo (FR) | **Nika375643**: Mini Pig (FR), Peppermint Penguin (R), Fly-A-Pet Potion |
-| 16:25 | **getsdar**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **SEBASTIAN_030513**: Brown Bear (FR) |
+| 16:30 | **rr11nSk**: Crystal Egg ×18 | **lilFOXY_52**: Ride-A-Pet Potion |
+| 16:30 | **kaktusijag**: Balloon Unicorn (NFR) | **LLIIZZYYuw_alt**: Sheeeeep (MFR), Siamese Cat (NFR), Caterpillar (NFR), Border Collie (NFR), Ice Cream Hermit Crab (MFR), Flaming Fox (MFR), Jellyfish (NFR), Husky (MR), Harp Seal (M), Owlbear (NFR), Zombie Wolf (MFR), Tiny Wings ×2, Puffer Fish (MFR), Kiwi (MFR), Spring Bunny Feet, Toasty Red Panda (MFR), Leopard Cat (MFR) |
+| 16:30 | **Tusk_xxd**: Dragonfruit Fox (MFR), Dango Penguins (MFR), Happy Duckling (MFR), Pupcake (M), Dango Penguins, Pupcake | **adoreeelylaa**: Rainbow Maker |
+| 16:30 | **rebipiu**: Goose (FR), Goose (R), Goose, Fairy Bat Dragon (R) | **LLIIZZYYuw_alt**: African Wild Dog (FR) |
+| 16:30 | **xxxxproxxxx5500**: Zombie Chick (M) | **DANIELJE56**: Unicorn (FR) |
+| 16:30 | **isabela_encanto1235**: Mini Pig | **miissingsam**: Haetyphoon (MFR) |
+| 16:30 | **XxTaooxX**: Bloodhound (FR), Ezo Flying Squirrel (N) | **minismudgepanda**: Admin Abuse Egg ×18 |
+| 16:30 | **Cookiefan098_1girl**: Crystal Egg ×18 | **Artloverpaintlover**: Ride-A-Pet Potion |
+| 16:30 | **RealVeronnisaa**: Ezo Flying Squirrel (N), Ezo Flying Squirrel ×12, Hamster | **alohaxstephhh**: Ezo Flying Squirrel (M) |
+| 16:30 | **newjeans_hyein55**: Peppermint Penguin (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Xot1ccx**: Kangaroo (NFR) |
+| 16:30 | **Sofisan7539**: Ride-A-Pet Potion | **asgdhfefhfhru1**: Crystal Egg ×18 |
+| 16:30 | **getsdar**: Ride-A-Pet Potion ×4 | **al1hl_1**: Arctic Dusk Dragon (FR) |
+| 16:30 | **uu2i3iy**: Frost Fury (FR) | **Dominik_torento02**: Ride-A-Pet Potion ×6 |
+| 16:30 | **Icnobbadisalt**: Cow (FR) | **gondown29096**: Fly-A-Pet Potion ×18 |
+| 16:30 | **Night_Crow24**: Kiwi Kiwi ×6 | **Artloverpaintlover**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
