@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 17:40 UTC by the scrape workflow._
+_Updated 2026-12-12 17:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 17:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 89,281 | 2026-12-12T17:40 |
-| elve | 32 | 102,560 | 2026-12-12T17:40 |
+| amvgg | 32 | 89,480 | 2026-12-12T17:45 |
+| elve | 32 | 102,612 | 2026-12-12T17:46 |
 
-## AMVGG completed trades: 152,665 total
+## AMVGG completed trades: 152,695 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 4,585 |
+| 2026-12-12 | 4,615 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 17:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:40 | **Slenderinkaqka**: Strawberry Hatchlings, Fly-A-Pet Potion, Ride-A-Pet Potion | **igvxruu**: Strawberry Tortle (FR) |
-| 17:40 | **Cinzsins**: Tilcayo, Tilcayo (N) ×2, Turtle (R), Flamingo (FR), Flamingo (R), Pig (R) | **toypokemo8**: Owl (FR) |
-| 17:40 | **SOLARISurbino4**: Arctic Reindeer (FR) | **MilenaTVshow**: Mini Pig (FR) |
-| 17:40 | **1luvchloeee**: 2022 Birthday Party Hat, Tiny Wings | **DragonClaw7314**: Chocolate Dutch Guinea Pig (MFR), Ride-A-Pet Potion ×3 |
-| 17:40 | **nskwlp0**: Sea Slug, Pom Pom Lemming ×7 | **austytedgirl**: Sea Slug (R) |
-| 17:40 | **5A2here**: Ride-A-Pet Potion ×3 | **Klaysi_flayra**: Haetyphoon (FR) |
-| 17:40 | **quu1fx**: Fly-A-Pet Potion ×3, Pet Handler Pro Certificate, Ride-A-Pet Potion, Cuddly Candle (R) | **lily_228w**: Strawberry Hatchlings |
-| 17:40 | **saiki_0001**: Red Dutch Guinea Pig (NR) | **Dolores_Chevre**: Alley Cat (NFR), Ride-A-Pet Potion ×2 |
-| 17:40 | **luvyerh**: Cow (FR) | **camiilita_7w7**: Elephant (FR) ×2, Ride-A-Pet Potion |
-| 17:40 | **mimihimptar1**: Balloon Unicorn (FR) | **girlfails**: Shark Puppy (MFR), Ghost Dog (M), Shiver Wolf (M) |
-| 17:40 | **stargerthings_fan198**: Strawberry Hatchlings (F), Clover Cow (MR) | **lalzvs**: Jester Dragon (NR) |
-| 17:40 | **sightcanbehere**: Reindeer Dragon ×2, Throwback Egg ×2 | **PLS_COMOON1**: Ride-A-Pet Potion |
-| 17:40 | **Kir44_h**: Dragonfruit Fox (MFR) | **maxxiecohen**: German Shepherd (MFR) |
-| 17:40 | **sightcanbehere**: Reindeer Dragon ×2, Throwback Egg | **TheEndlessFlower**: Ride-A-Pet Potion |
-| 17:40 | **Broshkarrrr**: Peppermint Penguin (R) | **HANAEAYMENN**: Munchkin Cat (NFR), Ride-A-Pet Potion |
+| 17:45 | **123Itz_Charlotte**: Chihuahua (M) | **melinaftu**: Dragonfruit Fox ×4 |
+| 17:45 | **Nika375643**: Cow (FR), Kangaroo (FR) | **TTPrincesslove192**: Mini Pig (FR) |
+| 17:45 | **Chiki_cou**: Balloon Unicorn (FR), Ride-A-Pet Potion ×3, Christmas Pudding Pup (N), Christmas Pudding Pup (FR) | **1111mato**: Parrot (FR) |
+| 17:45 | **loafactory**: Bready Necklace ×2 | **asteryynn**: Spring Bunny Feet |
+| 17:45 | **LlLITHH_00**: Ezo Flying Squirrel ×18 | **Aripw1056**: Fly-A-Pet Potion |
+| 17:45 | **luvyerh**: Cow (FR) | **Red_suspuicous1**: Polar Bear (R), Brown Bear (FR), Elephant (FR), Munchkin Cat (FR) |
+| 17:45 | **welovesleep21**: 2022 Birthday Party Hat, Rain Cloud Hat, Tiny Wings | **artemisidee**: Alley Cat (MFR) |
+| 17:45 | **Hungry_Sleppy**: Giraffe (FR), Chocolate Chip Bat Dragon (NFR), Rainbow Maker | **khyoon0210**: Shadow Dragon (FR) |
+| 17:45 | **sleepwound1820**: Robot (NR), Puptune (R) | **wrawixx**: Ride-A-Pet Potion |
+| 17:45 | **bumjun0903**: Unicorn | **providentiaIl**: Ride-A-Pet Potion |
+| 17:45 | **user444sh**: Cake Friend | **providentiaIl**: Ride-A-Pet Potion |
+| 17:45 | **LunaAqua5849**: Siamese Cat (MFR), Hare (MFR), Latte Kitsune (MFR), Shark Puppy, Red Fox (MFR) | **bibi04ep**: Bush Elephant (MFR), Groundhog (MFR) |
+| 17:45 | **Cute_Cinabon**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 | **Vander_Dekker**: Strawberry Hatchlings (R) |
+| 17:45 | **sirtimmy1234**: Ride-A-Pet Potion ×6 | **it_isMushu**: Ice Cream Cone Hat |
+| 17:45 | **soffikss12**: Aussie Egg, Lamb (R), Ride-A-Pet Potion ×2 | **angelina_kor13**: Arctic Fox |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
