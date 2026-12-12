@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 01:55 UTC by the scrape workflow._
+_Updated 2026-12-12 02:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 01:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 54,975 | 2026-12-12T01:55 |
-| elve | 32 | 62,524 | 2026-12-12T01:55 |
+| amvgg | 32 | 55,180 | 2026-12-12T02:00 |
+| elve | 32 | 62,601 | 2026-12-12T02:01 |
 
-## AMVGG completed trades: 148,501 total
+## AMVGG completed trades: 148,522 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 421 |
+| 2026-12-12 | 442 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 01:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:55 | **d1shkaa67**: Kangaroo (FR), Ride-A-Pet Potion | **Red_FilmShanks**: Candyfloss Chick (R) |
-| 01:55 | **tremac755**: Mermicorn (FR), Head Chef | **saritapro556**: Sugar Glider (FR), Ride-A-Pet Potion |
-| 01:55 | **Sameterryy**: Copycat ×2, Solaris (NFR), Ride-A-Pet Potion ×5, Fly-A-Pet Potion | **VictoriaJYG**: Turtle (FR) |
-| 01:55 | **Tottenhamnw**: Rubber Ducky ×18 | **Sprinkle_sugarbun**: Shadow Dragon Ducky |
-| 01:55 | **coolsers28**: Giraffe (NFR), Owl (FR), Hedgehog (MFR) | **T1PSYANGEL**: African Wild Dog (MFR) |
-| 01:55 | **clarisa_may21**: Fallow Deer (R) | **yMMSy**: Ride-A-Pet Potion ×7 |
-| 01:55 | **deathhrosee**: Arctic Dusk Dragon (MFR), Chocolate Chip Bat Dragon (FR), Harp Seal (MR) | **awesomelyla666**: Goose (FR), Goose (R), Sugar Glider (FR) |
-| 01:55 | **4Holic7**: Goose (FR) | **XBlaze777_x**: Cow (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 01:55 | **itzme_Mochiforever**: Ride-A-Pet Potion | **wparks900**: Chicken |
-| 01:55 | **tamednleashed**: Halo, Angel Wings | **Loservamplol**: Rainbow Maker |
-| 01:55 | **Evelyn_Ar3**: Dango Penguins (N), Chihuahua (M) | **brandymelvillescam**: Strawberry Hatchlings (R) |
-| 01:55 | **Lim_Mellon**: Siamese Cat, Arctic Fox | **CalixsAltgaming**: Mermicorn (FR) |
-| 01:55 | **nayenrs**: Ride-A-Pet Potion ×2 | **cottoncandyhair2019**: Bunny Swirl (N) |
-| 01:55 | **Dima_98909**: Candicorn (NFR) | **XiuLi1234**: Kangaroo (FR) ×2 |
-| 01:55 | **Nevaeh_sxfte**: Reindeer Dragon, Hooray, Pain au Chat | **norabearx**: Ride-A-Pet Potion |
+| 02:00 | **Alyssaok_2000**: Tuxedo Cat | **simbalove310**: Soulfire Animated Sticker ×5, Car Stroller |
+| 02:00 | **op_con0**: T-Rex (NFR), T-Rex (NR), Dingo (MFR) | **RainiexR10**: Reindeer Dragon ×18 |
+| 02:00 | **doggytoinfinitepro**: Fallow Deer (MFR), Husky (M), Black Panther (MFR), Sushi Penguin (M), Drake (M), Slimingo (MR), Tiny Wings, Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Bunny Swirl (M) | **Girliejuststfu**: Parrot (FR) |
+| 02:00 | **Whattimeisoops**: Ballet Swan (NFR) | **luieshan**: Jester Dragon (NFR) |
+| 02:00 | **PH_HYPER**: Balloon Unicorn (FR) ×2, Cryptid (FR) | **Layla999_gamer**: Giraffe (FR) |
+| 02:00 | **wuvcandy**: Mini Pig (FR), Turtle (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Samqui2010**: Cow (NFR) |
+| 02:00 | **Jeffhasabestie123**: Ring-Tailed Lemur (MFR), Royal Corgi (MFR), Scarebear (MFR), Frostbite Bear | **kaylamicmi**: African Wild Dog (FR) |
+| 02:00 | **Amyyelllow**: Unicorn Horn, 2022 Birthday Cake, Ice Cream Cone Hat | **cupcakemia444**: Strawberry Hatchlings (NFR) |
+| 02:00 | **Sasuke01919199**: Pet Handler Pro Certificate | **mochiemokaa**: Wood Pigeon |
+| 02:00 | **Sameterryy**: Popsicle Stroller | **MartiAragonyt**: Ride-A-Pet Potion |
+| 02:00 | **Abaddon_Kisser666**: Cow (R), Ice Cream Cone Hat | **XiuLi1234**: Candicorn (NFR) |
+| 02:00 | **wx8zqxx**: Cow (R), Rain Cloud Hat | **PugpunterZev**: 2022 Birthday Party Hat, Harp Seal (MFR) |
+| 02:00 | **Nevaeh_sxfte**: Reindeer Dragon (N) | **traumabruises**: Ride-A-Pet Potion ×3 |
+| 02:00 | **electrolytia**: Koala (MFR), Count Slothula (MR), Werewolf (R), Kangaroo (FR) | **veIfyre**: Strawberry Shortcake Bat Dragon (FR) |
+| 02:00 | **wavehrt**: Munchkin Cat (M), Ride-A-Pet Potion ×2 | **traumabruises**: Cryptid (FR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
