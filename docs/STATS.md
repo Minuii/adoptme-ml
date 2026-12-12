@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 03:55 UTC by the scrape workflow._
+_Updated 2026-12-12 04:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 03:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 59,443 | 2026-12-12T03:55 |
-| elve | 32 | 67,540 | 2026-12-12T03:55 |
+| amvgg | 32 | 59,615 | 2026-12-12T04:00 |
+| elve | 32 | 67,584 | 2026-12-12T04:01 |
 
-## AMVGG completed trades: 148,928 total
+## AMVGG completed trades: 148,943 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 848 |
+| 2026-12-12 | 863 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 03:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:55 | **tw1nkle3788**: Frostbite Bear (FR), Unicorn (MFR), Alley Cat (R), Fly-A-Pet Potion, Ride-A-Pet Potion, Copycat | **puzzleqwerty**: Strawberry Shortcake Bat Dragon (FR) |
-| 03:55 | **XxxWeirdoThingXxx**: Owlbear (NFR), Aurora Fox | **Baconhellog**: Siamese Cat (FR) |
-| 03:55 | **rastafarismo10**: Parrot | **malinaaa489**: Cryptid (FR), Goose (FR), Candicorn (R), Strawberry Hatchlings, Ride-A-Pet Potion ×4 |
-| 03:55 | **shrek_20240**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
-| 03:55 | **Isa915marzo**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
-| 03:55 | **natyxsqaud**: Copycat (R), Ride-A-Pet Potion ×4 | **Bunny_101767**: Strawberry Hatchlings |
-| 03:55 | **5kHxll**: Frost Unicorn (R) | **pinkysworn**: Ride-A-Pet Potion ×12 |
-| 03:55 | **Alyssaok_2000**: Fly-A-Pet Potion ×2 | **GEMYU900**: Jester Dragon |
-| 03:55 | **kkh21700**: Strawberry Tortle, Fly-A-Pet Potion | **meoooowcatgirl2**: Tilcayo |
-| 03:55 | **im_aliciaaaa**: Red Sand Dollar, Green Amazon | **avqrly**: Puffer Fish |
-| 03:55 | **10TAQUET10**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×9 | **Icnobbadisalt**: Sugar Glider (FR) |
-| 03:55 | **Animedefense152**: Strawberry Hatchlings ×2 | **C0xrbin**: Kangaroo (FR), Ride-A-Pet Potion |
-| 03:55 | **Tiditdfoyfiyfoy_me**: Pterodactyl (NFR) | **the3reveng**: Ride-A-Pet Potion |
-| 03:55 | **l1sayanayeon**: Chihuahua ×2, Princess Capuchin Monkey | **peagasus707**: Ride-A-Pet Potion |
-| 03:55 | **the3reveng**: Goose, Ride-A-Pet Potion | **namaguebento**: Chocolate Chip Bat Dragon (FR) |
+| 04:00 | **Sabrina_Spellment**: Pupcicle | **qwelxzz**: Gingerbread Mansion |
+| 04:00 | **peepshaze**: Halloween White Ghost Dragon (MFR) | **Legion_Army15**: Strawberry Hatchlings (NFR), Pet Handler Pro Certificate ×2 |
+| 04:00 | **Emmaarias4311**: Mermaid Mansion, Ghost Bunny, Airplane Stroller, French Fries Stroller | **digdogfourty**: Heart Stroller |
+| 04:00 | **justewwkyowtieee**: Strawberry Hatchlings (NFR), Jester Dragon, Jousting Horse (R) | **AlianaRosees**: Polar Bear (MFR), Hooray Pink Mega Neon Paint |
+| 04:00 | **ximblim123**: Flamingo (R), Purple Butterfly, Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Tuxedo Cat | **NoobToNorthernLands**: Fairy Bat Dragon (FR) |
+| 04:00 | **kaylamicmi**: Christmas Pudding Pup, Jester Dragon, Puffin (FR), Ballet Swan, Owlbear, Field Mouse, Fallow Deer, Diamond Amazon, Strawberry Hatchlings, Shark Puppy (FR), Frostbite Bear, Candicorn, Siamese Cat (FR), Sugar Glider (R), Mini Pig (R), Field Mouse (NR), Spring Bunny Nose, Muskrat (M) | **C0xrbin**: Owl (FR) |
+| 04:00 | **l579azh**: Reindeer Dragon, Snowshoe Hare ×7 | **Shynisocool**: Ride-A-Pet Potion |
+| 04:00 | **notStella_st4r**: Kangaroo (R), Phoenix (MFR), Ram (NFR) | **swrvexx**: Cow (FR), Strawberry Hatchlings (R) |
+| 04:00 | **MoonintheEarth_Luna**: Pro Ghost Blaster | **kjcool356**: Premium Camping Tent |
+| 04:00 | **nayenrs**: Fly-A-Pet Potion, Moon Rabbit | **eri_okay**: Burger Bear (N) |
+| 04:00 | **JaslynSalvatore**: Ezo Flying Squirrel (M), Ice Cream Cone Hat, Spring Bunny Nose | **brinIeybaddie**: Tiny Wings |
+| 04:00 | **misterbunn98**: Fly-A-Pet Potion | **Dontrymeomm**: Spring Bunny Feet |
+| 04:00 | **Traderie_Acc200**: Ride-A-Pet Potion ×17 | **nabozari112**: Fly-A-Pet Potion ×9 |
+| 04:00 | **rawrzyzzZ**: Strawberry Hatchlings (NFR), Tortoiseshell Guinea Pig (FR), Spring Bunny Hood | **silver_surfer676767**: Velocirooster (MFR) |
+| 04:00 | **01xfzv**: Chihuahua ×9 | **fflintclock**: Harp Seal |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
