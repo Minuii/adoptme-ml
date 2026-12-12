@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 06:55 UTC by the scrape workflow._
+_Updated 2026-12-12 07:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 06:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 65,617 | 2026-12-12T06:55 |
-| elve | 32 | 74,843 | 2026-12-12T06:55 |
+| amvgg | 32 | 65,787 | 2026-12-12T07:00 |
+| elve | 32 | 74,880 | 2026-12-12T07:01 |
 
-## AMVGG completed trades: 149,496 total
+## AMVGG completed trades: 149,504 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 1,416 |
+| 2026-12-12 | 1,424 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,6 +39,14 @@ _Updated 2026-12-12 06:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:00 | **Itz_CoffeeMochi**: 2022 Birthday Cupcake Shoes, Sailor Cap, Red & Yellow Beads | **kreker0900**: Copycat (N) |
+| 07:00 | **leslie89713**: Reindeer Dragon (N) | **XxMysterySlayer**: Snowball Pet (N) |
+| 07:00 | **AlisaRud2005**: Gemstone Egg ×2 | **Unicornsarecute828**: Ride-A-Pet Potion |
+| 07:00 | **Pulseq3Void63Echo174**: Albino Bat, Black Macaque, Blue Ringed Octopus | **Popp_902**: Fly-A-Pet Potion |
+| 07:00 | **avqrly**: Ride-A-Pet Potion | **Drakosha_PloXoiyy**: Butter Knife |
+| 07:00 | **u1zn07w**: Ride-A-Pet Potion ×17, Pet Handler Pro Certificate | **Rabeena_Ena**: Kangaroo (FR) |
+| 07:00 | **reaper_pickles**: Frosty Glow Mega Neon Paint, Rose Quartz Glow Mega Neon Paint | **pawmmiziix**: Ride-A-Pet Potion |
+| 07:00 | **clalouetciedh**: Dragonfly ×18 | **CharleneLikeDucks**: Ride-A-Pet Potion |
 | 06:55 | **gaonchoi_12**: Owl (NFR) | **ben_nontawat**: Owl (FR) ×2, Rainbow Maker, Shark Puppy (FR) |
 | 06:55 | **twy_lx**: Albino Bat (R), Robo Dog (R) | **tryadoptme1**: Ride-A-Pet Potion |
 | 06:55 | **naivelittlebunnie**: Ride-A-Pet Potion ×3 | **yguli23**: Reindeer Dragon (N) |
@@ -46,14 +54,6 @@ _Updated 2026-12-12 06:55 UTC by the scrape workflow._
 | 06:55 | **TreintaFleur**: Candicorn | **fox_100l**: Ride-A-Pet Potion ×15 |
 | 06:55 | **Dango8113**: Pet Handler Pro Certificate | **T_T10604**: Panda Pal |
 | 06:55 | **FaithXTheTree**: Fly-A-Pet Potion, Ride-A-Pet Potion | **AIexPIaysRBX**: Peachick (M) |
-| 06:55 | **dnei30fast**: Strawberry Hatchlings, Ride-A-Pet Potion | **avuciy**: Reindeer Dragon (M) |
-| 06:55 | **cya_adoptmechallange**: Fly-A-Pet Potion ×7 | **Z_ban22**: Frost Fury (NFR) |
-| 06:55 | **iIiIiIisunnyiIiIiIi**: Strawberry Shortcake Bat Dragon (FR) ×4, Arctic Reindeer (FR) ×3, Dalmatian (FR) ×2, Grim Dragon (NR), Werewolf (NFR), Alley Cat (N) | **chaxvznn**: Shadow Dragon (FR) |
-| 06:55 | **kita_karamelka**: Tawny Frogmouth (M), Boohoo (M), Buffalo (NR) | **popkapiskalili**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 06:55 | **vvsbvvss**: Cow (FR), Peppermint Penguin (R), Kangaroo (FR), Munchkin Cat (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **Z_ban22**: Evil Unicorn (FR) |
-| 06:55 | **u1zn07w**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion | **Z_ban22**: Turtle (FR) |
-| 06:55 | **Gr_y1324**: Cow (NFR), Cow (FR), Candicorn (NFR), Cerberus (NFR), Gaelic Fae (MFR), Kangaroo, Ride-A-Pet Potion | **kaylamicmi**: Owl (FR) |
-| 06:50 | **vstxcey**: Nurse Shark (M), Golden Chow-Chow, Kiwi Kiwi | **Valery_Unicorn2011**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
