@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 07:46 UTC by the scrape workflow._
+_Updated 2026-12-12 07:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 07:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 67,379 | 2026-12-12T07:45 |
-| elve | 32 | 76,863 | 2026-12-12T07:46 |
+| amvgg | 32 | 67,707 | 2026-12-12T07:55 |
+| elve | 32 | 77,434 | 2026-12-12T07:55 |
 
-## AMVGG completed trades: 149,654 total
+## AMVGG completed trades: 149,682 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 1,574 |
+| 2026-12-12 | 1,602 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 07:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:40 | **azxpredxtorn**: Chef Hat, Ride-A-Pet Potion, Stray Cat Dragon | **MatchaL0veer**: Reindeer Dragon ×4 |
-| 07:40 | **the_gido9fan2**: Lion (FR), Crocodile (FR), Fly-A-Pet Potion | **molk5op9**: Mule (MFR) |
-| 07:40 | **c_ischeese**: Bat Dragon (FR), Tiny Wings, Pig (FR) | **ximblim123**: Parrot (NFR) ×2, Strawberry Shortcake Bat Dragon (FR) ×4 |
-| 07:40 | **gabsotuff**: Goose, Moon Rabbit (N) | **Emi_Waff**: Irish Water Spaniel (NR), Owlbear, Tortuga de la Isla (R) |
-| 07:40 | **SOYAMILKGIIGLES**: Strawberry Shortcake Bat Dragon (MFR) | **breedbada**: Cabbit (MFR) |
-| 07:40 | **Erion_ORG**: Shiver Wolf, Mr. Whiskerpips, Koi Carp, Halloween Evil Dachshund | **Jhonell_ROBLOX**: Snow Owl (R) |
-| 07:40 | **Sparkod36**: Fly-A-Pet Potion ×2 | **XxkylaxX_Cutee**: Ermine (MR) |
-| 07:40 | **HanaHana759264**: Jester Dragon (FR) | **za_Donbasss2014**: Hooray (N) |
-| 07:40 | **euyd0**: Pig (FR), Arctic Fox | **X3yy22**: Candicorn (FR) |
-| 07:40 | **diss0c1at1on**: 2026 Birthday Butterfly (N), Thunderfisher (N) ×2, Bubblegeist ×4 | **Asem4810024**: Ride-A-Pet Potion |
-| 07:40 | **nikito4ka567a**: Cabbit (R) | **CandyCat151009_YX**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
-| 07:40 | **kioko1228**: Balloon Unicorn (FR) ×2, Cabbit (NR), Strawberry Shortcake Bat Dragon (NFR), Copycat, Strawberry Hatchlings | **untwil**: Balloon Unicorn (NFR) |
-| 07:40 | **iaMatthieu1**: 2022 Birthday Party Horn | **idarealbunny**: Giant Anteater (FR), Nessie |
-| 07:40 | **AutoHasRisen**: Reindeer Dragon ×5, Fly-A-Pet Potion ×2 | **roblox_user_9559902919**: Strawberry Penguin (FR) |
-| 07:40 | **veronica_0342**: Strawberry Hatchlings ×3 | **Popp_902**: Pink Cat (NFR) |
+| 07:55 | **CerberusLover52**: Strawberry Shortcake Bat Dragon (FR) ×2, Golden Lettuce | **ongzihei**: Evil Unicorn (FR) |
+| 07:55 | **syavcas**: Kaijunior ×18 | **za_Donbasss2014**: Ride-A-Pet Potion |
+| 07:55 | **LucaG9999**: Candy Cannon, Parrot (FR), Turtle (FR), Naughty Mistletroll, Capybara, Eggnog Dog (R), Maneki-Neko, Fly-A-Pet Potion, Ride-A-Pet Potion ×6 | **sugar_lover61**: Giraffe (FR) |
+| 07:55 | **Lest_lord228**: Lunar Ox (N) ×7 | **the3reveng**: Fly-A-Pet Potion |
+| 07:55 | **AZALEEKA40_TOP123**: Gold Mahi Mahi (MFR) | **the3reveng**: Fly-A-Pet Potion |
+| 07:55 | **Nick_on1Ipad**: Fairy Bat Dragon (FR), Shark Puppy (FR), Glormy Hound (NFR), Glormy Leo (FR), Copycat (FR), Hare (FR), King Penguin (MFR), Shadow Dragon Ducky (M), Crab (MFR) | **Urfavorite1225**: Hedgehog (FR) |
+| 07:55 | **missdashalike2007**: Happy Duckling | **altushka315**: Pom Pom Lemming ×9 |
+| 07:55 | **quVare_PDF**: Tortuga de la Isla (NFR), Scarebear (MFR), Ride-A-Pet Potion | **Addmymainpls2332**: Arctic Reindeer (FR) |
+| 07:55 | **starswirl_64**: Glyptodon ×4 | **pixela_2022**: Ride-A-Pet Potion |
+| 07:55 | **Elenaasooo**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Hatchlings (N), Fairy Bat Dragon (FR) | **Mightymasterlad385**: Strawberry Hatchlings (MFR) |
+| 07:55 | **LetMre**: Alicorn (F), Boohoo (N), Clockwork Mouse (N), Rubber Ducky (N), Pom Pom Lemming, Teddy Bear Friend, Jacobin Pigeon ×4, Clockwork Mouse ×3 | **so_funnylike**: Ride-A-Pet Potion |
+| 07:55 | **syavcas**: Angus Calf ×2, Winter Doe, Mrs. Whiskerpips ×2, Ice Cube, Turtle Doves ×4, Tree Sasquatch ×2, Wren ×4, Angus Cow ×2 | **so_funnylike**: Ride-A-Pet Potion |
+| 07:55 | **lerasryuefj**: Goldhorn (R), Ride-A-Pet Potion ×2, Polar Bear, Brown Bear, Beluga Whale (NF) | **Kaziee233**: Strawberry Hatchlings (R) |
+| 07:55 | **AlfinRizkyy**: Arctic Dusk Dragon (FR) ×2, Castle Hermit Crab (N) | **Kaziee233**: Strawberry Hatchlings |
+| 07:55 | **RNG_mrOwO**: Strawberry Tortle ×3 | **Kaziee233**: Strawberry Hatchlings ×3 |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
