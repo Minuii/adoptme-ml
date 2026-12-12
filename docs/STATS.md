@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 10:55 UTC by the scrape workflow._
+_Updated 2026-12-12 11:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 10:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 74,370 | 2026-12-12T10:55 |
-| elve | 32 | 85,254 | 2026-12-12T10:55 |
+| amvgg | 32 | 74,539 | 2026-12-12T11:00 |
+| elve | 32 | 85,313 | 2026-12-12T11:01 |
 
-## AMVGG completed trades: 150,367 total
+## AMVGG completed trades: 150,368 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 2,287 |
+| 2026-12-12 | 2,288 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,6 +39,7 @@ _Updated 2026-12-12 10:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:00 | **aitorguay_12**: Tilcayo | **shlakoblu**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×2 |
 | 10:55 | **umarold1**: Kangaroo (FR), Elephant, Fly-A-Pet Potion, Ride-A-Pet Potion | **MallyaFFka**: Alpaca (FR) |
 | 10:55 | **olivyeshkina2**: Snowshoe Hare (M) | **lkjhiuyvhfhg**: Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 10:55 | **sugaraxoltlover**: Rainbow Maker, Mirai Moth (M), Fly-A-Pet Potion | **Cinzsins**: Dancing Dragon (MFR), Black Panther (MFR), Spring Bunny Feet |
@@ -53,7 +54,6 @@ _Updated 2026-12-12 10:55 UTC by the scrape workflow._
 | 10:55 | **emily_lovli1234**: Ride-A-Pet Potion ×3 | **Alexe1chXD**: Hyena |
 | 10:55 | **ihaveahusxandx**: Spring Bunny Feet, Velvet Fuchsia Mega Neon Paint, Berry Cool Cube | **lixxipush**: Spring Bunny Nose |
 | 10:55 | **louisalovesspurs**: Hedgehog (FR) ×2, Munchkin Cat, Fly-A-Pet Potion, Ride-A-Pet Potion | **Fracti0us**: Siamese Cat (MFR) |
-| 10:55 | **namii_oppa7**: Copycat (R), Arctic Fox (R) | **Onlykaij_junior123**: Strawberry Hatchlings (FR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
