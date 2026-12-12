@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 10:31 UTC by the scrape workflow._
+_Updated 2026-12-12 10:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 10:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 73,459 | 2026-12-12T10:30 |
-| elve | 32 | 83,875 | 2026-12-12T10:30 |
+| amvgg | 32 | 73,825 | 2026-12-12T10:40 |
+| elve | 32 | 84,524 | 2026-12-12T10:40 |
 
-## AMVGG completed trades: 150,269 total
+## AMVGG completed trades: 150,291 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 2,189 |
+| 2026-12-12 | 2,211 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 10:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:30 | **lofi_samuraii**: Eco Brown Earth-Wizard Hat | **mendaciousm**: Cotton Candy Hat |
-| 10:30 | **beatsvic**: Reindeer Dragon (MFR), Reindeer (MFR) | **Kaidan_RBLX**: Swan (MFR) |
-| 10:30 | **sailthehighsea**: Ezo Flying Squirrel ×18 | **SillySausage707**: Ride-A-Pet Potion |
-| 10:30 | **LIFE_XD514**: Fairy Bat Dragon (FR) | **shabsiscute**: Pelican |
-| 10:30 | **jigandemastro10**: Candicorn | **dnei30fast**: Ride-A-Pet Potion ×16 |
-| 10:30 | **GTXZR9_z**: Evil Unicorn (FR) ×3, Werewolf (F), Ride-A-Pet Potion, Magma Moose (M), Golden Unicorn (NFR) | **Mr_Tigra31**: Frost Dragon (FR), Turtle (NFR) |
-| 10:30 | **Anorra42**: Evil Unicorn (NFR), Turtle (MFR), Candicorn (NR) | **asi_kurdin2010**: Parrot (NFR) |
-| 10:30 | **xXRobo_PanDaSXx**: Chihuahua ×5 | **Local_bacon026**: Ride-A-Pet Potion |
-| 10:30 | **zqwuhl**: Ride-A-Pet Potion | **Steffievxbes**: Snowshoe Hare ×11 |
-| 10:30 | **MJBlissRoblox2**: Sushi Penguin, Seagull | **Vexvzr**: Ride-A-Pet Potion |
-| 10:30 | **aaaghdai**: Cow (NFR), Turtle (FR), Ride-A-Pet Potion ×2 | **matejs75**: Evil Unicorn (FR) |
-| 10:30 | **zxl0106**: Ride-A-Pet Potion ×4 | **boundedmoney**: Spring Bunny Hood |
-| 10:30 | **love151444**: Fly-A-Pet Potion | **Lest_lord228**: Golden Tortoise Beetle (N), Ghostly Cat (N) |
-| 10:30 | **AlessandraViviana**: Black Panther (NFR), Swan (R), Rhino (R) | **sadboi12521**: Strawberry Hatchlings |
-| 10:30 | **relevantconstant**: Strawberry Shortcake Bat Dragon (FR) ×2, Candyfloss Chick (FR), Candyfloss Chick (R), Arctic Fox (R) | **namii_oppa7**: Frostbite Bear (MFR) |
+| 10:35 | **iaMatthieu1**: Candyfloss Chick (R), Pet Handler Pro Certificate | **123_slay27127**: Fallow Deer (NFR) |
+| 10:35 | **RatFire1461**: Ride-A-Pet Potion | **givno_sobacze**: Reindeer Dragon ×2 |
+| 10:35 | **yyingryy**: Lamb, Puppeteer Hand | **TrebsOMG**: Zombie Wolf (FR) |
+| 10:35 | **Uluana_960**: Alpaca (R) | **Moonlightstars_31**: Kangaroo (FR), Arctic Fox (FR), Arctic Fox (R) |
+| 10:35 | **lili270811**: Arctic Fox (FR), Ride-A-Pet Potion | **liamstar_019**: Cheetah (NFR) |
+| 10:35 | **coIebie**: Peppermint Penguin (FR) ×2, Candyfloss Chick (R), Cupid Dragon (FR), Dango Penguins (N), Sushi Penguin (N) | **Jhonnito1979**: Cryptid (FR) |
+| 10:35 | **ZXU4N**: Jellyfish (R) | **mainaccis_qwacbejct**: Munchkin Cat |
+| 10:35 | **kolbasca_top**: Ride-A-Pet Potion, Fanghorn Tortoise, Zebra (N) | **ADOPT_MN07**: Axolotl (R) |
+| 10:35 | **addAquaskycode2015**: Frost Fury (F), Reindeer Dragon ×7 | **urTypicalEgirl67**: Strawberry Hatchlings |
+| 10:35 | **iellyzavt**: Chocolate Chow-Chow ×2, Cake Friend, Robin (N), Pupcake, Orange Betta Fish (N), Leopard Cat | **iiShxrty_Bxerry**: Ride-A-Pet Potion, Moose Calf |
+| 10:35 | **TYTkuza2**: Kangaroo (FR) | **TheLegendaryCode**: Ride-A-Pet Potion ×16, Fly-A-Pet Potion |
+| 10:35 | **silentsaphiresnake**: Mini Pig (FR), Ride-A-Pet Potion ×2 | **TheLegendaryCode**: Fairy Bat Dragon (FR), Kangaroo (FR), Polar Bear (FR) |
+| 10:35 | **MJBlissRoblox2**: Harvest Truck, Stocked Santa Sleigh, Medieval Wagon, Hot Air Balloon, Dolphin Cruiser | **Paifrennnn**: Ride-A-Pet Potion |
+| 10:35 | **xyu_442**: Fairy Bat Dragon (R), Ride-A-Pet Potion | **JH0YCE**: Turtle (FR) |
+| 10:35 | **Swimguwin**: Classic Trade Stand, Reindeer Dragon | **super_dishik**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
