@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 19:16 UTC by the scrape workflow._
+_Updated 2026-12-12 19:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 19:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 93,073 | 2026-12-12T19:15 |
-| elve | 32 | 106,790 | 2026-12-12T19:16 |
+| amvgg | 32 | 93,452 | 2026-12-12T19:26 |
+| elve | 32 | 107,447 | 2026-12-12T19:25 |
 
-## AMVGG completed trades: 153,325 total
+## AMVGG completed trades: 153,343 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 5,245 |
+| 2026-12-12 | 5,263 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 19:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:15 | **seashellseaaa**: Chocolate Dutch Guinea Pig (MFR), Brown Springer Spaniel (MR) | **Addmymainacc121**: Strawberry Shortcake Bat Dragon (FR), Sprout Snail, Chihuahua |
-| 19:15 | **Nevaeh_ina**: Ride-A-Pet Potion | **Funjimmyghjplays**: Reindeer Dragon ×2 |
-| 19:15 | **Dyra_228050**: Goose (R), Cow (R), Turtle (FR) | **rowletgamig**: Evil Unicorn (FR) |
-| 19:15 | **ethernalgrave**: Reindeer Dragon ×2 | **maplesinautumn**: Ride-A-Pet Potion |
-| 19:15 | **FlyToTheSaturn**: Monkey ×4, Bandicoot ×5, Dingo ×5, Seahorse, Stingray ×3 | **nicolasrestre1**: Ride-A-Pet Potion |
-| 19:15 | **ethernalgrave**: Reindeer Dragon ×4 | **maplesinautumn**: Ride-A-Pet Potion ×2 |
-| 19:15 | **Lorraine_thepopgirl**: Dalmatian (FR) ×2, Tortoiseshell Guinea Pig (R) | **LxckeHeart**: Turtle (NFR), Halo, 2022 Birthday Cake, Unicorn Horn |
-| 19:15 | **v3esoul**: Stegosaurus, Kirin (N), Strawberry Hat | **sjkshwiei**: Ride-A-Pet Potion |
-| 19:15 | **Boypizza132**: Cabbit (R) | **xR0S4Xx**: Munchkin Cat (R), Turtle, Ride-A-Pet Potion |
-| 19:15 | **Imdelulu120**: Fly-A-Pet Potion | **cheese_swirlli**: Snowshoe Hare ×15 |
-| 19:15 | **nxdeio**: Turtle (FR), Ride-A-Pet Potion ×2 | **Littlebob_31**: Kangaroo (FR), Arctic Fox (R) |
-| 19:15 | **jayden190614**: Chocolate Chip Bat Dragon (MFR), Lion (FR) | **khyoon0210**: Giraffe (FR) |
-| 19:15 | **aanngelicss**: Ghost Bunny (R), White Chef Hat | **har_uuk**: Snowshoe Hare ×12 |
-| 19:15 | **Pasq_nl**: Ride-A-Pet Potion ×4 | **preppi268**: Pupcicle ×4 |
-| 19:15 | **DemiRoseC**: Cozy Cabin | **binx1s_mean**: Strawberry Tortle |
+| 19:26 | **regalarmealgo12**: Fairy Bat Dragon (NFR), Alley Cat (MFR), Latte Kitsune (M), Candicorn (NFR), Chocolate Dutch Guinea Pig (MFR), Cow (FR) ×2, Turtle (R), Glormy Leo (MFR) | **mima897w7**: Giraffe (FR) |
+| 19:26 | **806abby**: 2022 Birthday Party Horn, Ice Cream Cone Hat, Propeller Hat | **xXDestroyerCatXx**: Siamese Cat |
+| 19:26 | **NekitPolyakov18**: Candyfloss Chick (FR), Siamese Cat | **sensntive**: Kangaroo (NFR), Many Mackerel |
+| 19:26 | **candygirllover73**: Red Dutch Guinea Pig (MFR), Pineapple Owl (MFR), Christmas Pudding Pup (MFR), Ice Cream Hermit Crab (MFR) | **cutezxnat**: Cow (MFR) |
+| 19:26 | **lilmlp**: Purrowl, Toucan ×2, Orange Betta Fish, Glyptodon ×2 | **FairyGigi93**: Paint Sealer ×10 |
+| 19:26 | **starswirl_64**: Toy Poodle ×4 | **guchi_puchi95**: Ride-A-Pet Potion |
+| 19:26 | **gxvupx**: Chihuahua ×16 | **Sxnny_Kylie**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 19:26 | **Leon555s5**: Frost Dragon (FR) ×2 | **LULLABYSAM**: Shadow Dragon (FR) |
+| 19:26 | **youchi_nagi**: Cow (FR) ×4, Cow (R), Turtle (FR), Flamingo (FR), Kangaroo (FR) ×2 | **Icnobbadisalt**: Frost Dragon (FR) |
+| 19:26 | **ShAdow_Blue2021**: Fly-A-Pet Potion, Shiba Inu ×8 | **chlorophyll00**: Pet Handler Pro Certificate |
+| 19:26 | **Daru_nka10**: Ride-A-Pet Potion ×6 | **AliceAvokadi**: Tortuga de la Isla (R), Kiwi Kiwi |
+| 19:26 | **MateoMario56**: Dango Penguins | **guchi_puchi95**: Ride-A-Pet Potion |
+| 19:26 | **abdoosaad**: Kangaroo (FR) | **bundledbatss**: Bunny Swirl (MR), Toaster Hat |
+| 19:26 | **Wizard_6321**: Frost Dragon (FR), Elephant (FR) | **faizanbhai1**: Arctic Reindeer (MFR) |
+| 19:26 | **4l3x_2025**: Matcha Cat (R), White Sand Dollar (MFR) | **isabela_encanto1235**: Dango Penguins (MFR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
