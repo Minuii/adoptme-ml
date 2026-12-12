@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 20:26 UTC by the scrape workflow._
+_Updated 2026-12-12 20:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 20:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 95,756 | 2026-12-12T20:25 |
-| elve | 32 | 110,277 | 2026-12-12T20:25 |
+| amvgg | 32 | 95,935 | 2026-12-12T20:31 |
+| elve | 32 | 110,294 | 2026-12-12T20:31 |
 
-## AMVGG completed trades: 153,691 total
+## AMVGG completed trades: 153,757 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 5,611 |
+| 2026-12-12 | 5,677 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 20:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:21 | **Night_Fr0st464**: Reindeer Dragon ×10 | **ItssMeBrookie**: Ride-A-Pet Potion ×5 |
-| 20:21 | **mama77515**: Cryptid (R), Chocolate Chip Bat Dragon (FR), Spring Bunny Hood | **s0fka_star1o**: African Wild Dog |
-| 20:21 | **pinkpigsx2**: English Sheepdog (N), Leopard Cat (N), Bloodhound (N), Peachick (N), Nautilus | **c00kie_l0l1**: Lamb (N) |
-| 20:21 | **maxbax_maxbax**: Pig (FR) | **frost126537**: Strawberry Hatchlings (FR) |
-| 20:21 | **XxiTz_sQxX**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings (FR), Strawberry Penguin (R) | **realpeople1014**: Dalmatian (FR) |
-| 20:21 | **Sat0ri_8**: Aurora Fox (MFR) | **Maryha0243**: Strawberry Hatchlings (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×10 |
-| 20:21 | **alisawwou**: Crocodile (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Goldhorn (R), Blue Cat Ear Headphones | **Auno_668**: Kangaroo (FR) |
-| 20:21 | **3mm1_Cat**: Candicorn (NFR), Zombie Wolf (MFR), Pain au Chat (M), Koi Carp (M) | **sigmaizzmailovvvv2**: Cow (NFR) |
-| 20:21 | **asgdhfefhfhru1**: Crystal Egg ×18 | **Gabrielle9058**: Ride-A-Pet Potion |
-| 20:21 | **5kHxll**: Frost Fury (R) | **CAXAROK2015052**: Ride-A-Pet Potion ×5 |
-| 20:21 | **BeanGreen227**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×2, Unicorn Ducky (M) | **avandani07**: Unicorn (MFR) |
-| 20:21 | **biq_at222**: Werewolf, Werewolf (R) | **swagomatic3**: Violet Butterfly (MFR) |
-| 20:21 | **solitudeandsilence**: Indian Leopard (M) | **Sxnny_Kylie**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 20:21 | **Constancee_Starr**: Lavender Dragon (FR) | **Tuelucky13**: Ride-A-Pet Potion ×2 |
-| 20:21 | **Milalsha_money**: Purrowl ×2, Strawberry Shortcake Ducky ×2, Paint Sealer ×2 | **lera5132**: Ride-A-Pet Potion |
+| 20:30 | **ophxicc**: Munchkin Cat (MFR), German Shepherd (N), Pig, Ride-A-Pet Potion ×3 | **candygirllover73**: Goose (NFR) |
+| 20:30 | **Kurre0157**: Strawberry Hatchlings (FR) | **CuentaFake_84**: Pig (FR) |
+| 20:30 | **sakotfzg**: Ride-A-Pet Potion | **GreslyGames_YT**: Black Panther |
+| 20:30 | **iisunflower_sunyy**: Gemstone Egg ×2 | **FDTJuan**: Ezo Flying Squirrel ×18 |
+| 20:30 | **Frits_Snoek**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **irisjgh6**: Jester Dragon (FR) |
+| 20:30 | **Night_Fr0st464**: Reindeer Dragon ×16 | **iXxBrixX**: Ride-A-Pet Potion ×8 |
+| 20:30 | **Kari25023**: Cat, Buffalo, Milk Choccybunny, Pinkypillar ×2, Ms. Muffet ×2, Puma ×3, Princess Mare ×3, Fennec Fox, Camel ×3, Budgie Witch | **missydachihuahua**: Metal Ox |
+| 20:30 | **monewoo99**: Mini Pig (FR) | **Ewil_uw**: Strawberry Hatchlings (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 20:30 | **Wickedlycool2468**: Parrot (FR), Cow (FR), Cabbit (FR), Cow | **Vickykun123lo**: Frost Dragon (FR) |
+| 20:30 | **ZzzTrades7**: Hedgehog (MFR), Arctic Reindeer (MFR), Bush Elephant (MFR), Peppermint Penguin (MFR), Winged Tiger (MFR) | **edithsbazinga**: Balloon Unicorn (MFR), 2022 Birthday Cake ×2, Rain Cloud Hat, Toaster Hat |
+| 20:30 | **k4jaqq**: Kitty Biscuit | **x_hayden7**: Snowshoe Hare ×4 |
+| 20:30 | **Lxzvinq**: Ride-A-Pet Potion ×8, Christmas Pudding Pup | **yRafah_Bloxinha**: Shark Puppy |
+| 20:30 | **GoodFood654**: Ride-A-Pet Potion, Blue Jay (N), Diamond Dragon (R), Gold Mahi Mahi (N) | **Tree092109**: Fly-A-Pet Potion |
+| 20:30 | **jboonw**: Ocean Egg, Japan Egg, Danger Egg, Fossil Egg ×2 | **Demjoiko7654**: Ride-A-Pet Potion ×2 |
+| 20:30 | **WeirdKage**: Bat Dragon (FR), Shadow Dragon (NFR) | **RollerCoasters_6457**: Bat Dragon (NFR), Arctic Reindeer (FR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
