@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 04:56 UTC by the scrape workflow._
+_Updated 2026-12-12 05:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 04:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 61,518 | 2026-12-12T04:55 |
-| elve | 32 | 70,021 | 2026-12-12T04:55 |
+| amvgg | 32 | 61,695 | 2026-12-12T05:00 |
+| elve | 32 | 70,055 | 2026-12-12T05:01 |
 
-## AMVGG completed trades: 149,123 total
+## AMVGG completed trades: 149,130 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 1,043 |
+| 2026-12-12 | 1,050 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,6 +39,13 @@ _Updated 2026-12-12 04:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:00 | **trecnor**: Copycat (N), Pig, Lion Cub, Clover Cow (MR) | **Guacamo77y**: Goose (R) |
+| 05:00 | **lapotaxie_ECM**: Kangaroo (FR), Goat (R), Sheeeeep (R), Rose Dragon (R) | **Irma16k**: Peppermint Penguin (FR) |
+| 05:00 | **Luvfrilz**: Mini Pig (R), Alpaca (R), Cow, Turtle (R), Werewolf (R), Jester Dragon | **lockefoo**: Crow |
+| 05:00 | **honeydew_pancakes101**: Rabbit (N) | **sunnybuuuuuny**: Retired Egg ×7 |
+| 05:00 | **Sasha_Sasha748**: Quokka (N) | **ZOYCHATKA50**: Zombie Wolf (FR) |
+| 05:00 | **jauzyp**: Dango Penguins (N), Shrew (R), Fly-A-Pet Potion, Toasty Red Panda | **Muamore_4668**: Shark Puppy (R), Ride-A-Pet Potion |
+| 05:00 | **Local_bacon026**: Snowshoe Hare | **tw1nkle3788**: Paint Sealer |
 | 04:55 | **toxicdude32546**: Crow (NFR), Ice Cream Hermit Crab (MFR), Kangaroo (FR) | **saeglng10**: Giraffe (FR) |
 | 04:55 | **Manga11998**: Chocolate Chip Bat Dragon (FR) | **ilovezukosm**: Goose (FR) |
 | 04:55 | **leruval**: Parrot (F) | **JAJAJAN9199**: Queen Bee (MFR), Turtle (R), Kangaroo (FR), Lion (R), Blue Dog (R), Strawberry Tortle, Munchkin Cat, Princess Capuchin Monkey (MR), Amami Rabbit (M), Ice Cream Cone Hat, Alley Cat (FR), Hare (R), Llama (R) |
@@ -47,13 +54,6 @@ _Updated 2026-12-12 04:56 UTC by the scrape workflow._
 | 04:55 | **comfyxsundazx**: Dango Penguins | **Avzdreaa_igopp**: Moon Rabbit |
 | 04:55 | **tw1nkle3788**: Crocodile | **Mama_mama978**: Caterpillar (FR), Ride-A-Pet Potion |
 | 04:55 | **Krovociss**: Strawberry Hatchlings, Flower Monocle, Purple Heart Glasses, Love Letter, Bee Hive | **Lolzz_194**: Strawberry Hatchlings (R) |
-| 04:55 | **nwksuv**: Dango Penguins (R) | **alyssaistuffyy**: Fly-A-Pet Potion |
-| 04:55 | **donnotinteract**: Fly-A-Pet Potion ×5 | **Lenny_Isales777**: Pancake Stack, Propeller Hat, Bready Necklace, Goth Shoes |
-| 04:55 | **Hello_wierdo9**: Happy Clam (MFR), Hare (R), Irish Water Spaniel (R), River Otter (MFR) | **youchi_nagi**: Red Dutch Guinea Pig (MFR) |
-| 04:55 | **ANDY_245780**: Owl (FR), Frost Dragon (FR), Ibex (M), Electric Hornet (M) | **21kStock**: Owl (NFR) |
-| 04:55 | **Iovefromeva**: Ride-A-Pet Potion | **LlLITHH_00**: Ezo Flying Squirrel ×18 |
-| 04:55 | **Bvnnyx_05**: Dango Penguins ×3, Latte Kitsune | **cIubicaruss**: Catte (NFR) |
-| 04:55 | **carlkilling**: Kangaroo (FR) | **donnotinteract**: Fly-A-Pet Potion ×10 |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
