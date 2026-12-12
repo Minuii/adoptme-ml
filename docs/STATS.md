@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 14:56 UTC by the scrape workflow._
+_Updated 2026-12-12 15:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 14:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 83,099 | 2026-12-12T14:55 |
-| elve | 32 | 95,582 | 2026-12-12T14:55 |
+| amvgg | 32 | 83,292 | 2026-12-12T15:00 |
+| elve | 32 | 95,636 | 2026-12-12T15:01 |
 
-## AMVGG completed trades: 151,638 total
+## AMVGG completed trades: 151,673 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 3,558 |
+| 2026-12-12 | 3,593 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 14:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:55 | **gaberone1357**: Pig (NFR) | **DioBrando_pidr**: Munchkin Cat (R) ×2 |
-| 14:55 | **Toad_jadon**: Turtle (NFR) | **Artem_21a2**: Alley Cat (MFR) |
-| 14:55 | **sleepy_s0ren**: Owl (FR), Hot Doggo (NFR) | **vanyakokoen**: Mermicorn (MFR) |
-| 14:55 | **sleepy_s0ren**: Owl (FR), Hot Doggo (NFR) | **vanyakokoen**: Mermicorn (MFR) |
-| 14:55 | **klaythomp08**: Copycat (MFR) ×2 | **vanyakokoen**: Winged Tiger (MFR) |
-| 14:55 | **jiwo_o9**: Arctic Reindeer (FR), Elephant (FR), Arctic Fox (R), Ketchup and Mustard Jetpack | **Christopher1213kj**: Hedgehog (FR) |
-| 14:55 | **Odaa12345673**: Ride-A-Pet Potion ×3, Queen Bee (FR), Husky, 2D Kitty | **exceptep**: Wolf (MFR) |
-| 14:55 | **vanyakokoen**: Strawberry Hatchlings, Chick Hat, Strawberry Shortcake Bow | **NatKirby_JDM**: Strawberry Hatchlings |
-| 14:55 | **Oliver20717**: Ride-A-Pet Potion ×17, Pet Handler Pro Certificate | **sleepysmi**: Kangaroo (FR) |
-| 14:55 | **vanyakokoen**: Flower Power Duckling (MFR), Indian Flying Fox (MFR), Indian Flying Fox (MR), Chihuahua (MFR), 2022 Birthday Party Horn, Ice Cream Cone Hat | **arttupppa**: Strawberry Hatchlings ×4, Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 14:55 | **KHITTY_BOSS**: Strawberry Hatchlings (FR), Strawberry Hatchlings (R) ×3 | **vanyakokoen**: Strawberry Shortcake Bat Dragon (FR) |
-| 14:55 | **monkeycutebow**: Shadow Dragon (FR) | **rowletgamig**: Parrot (NFR), Parrot (FR), Cow (NFR) |
-| 14:55 | **nickknackks**: Bat Dragon (FR), Shadow Dragon (FR) ×2, Crow (FR), Balloon Unicorn (FR) | **qw_bbl**: Giant Panda (MFR) |
-| 14:55 | **rayseol0101**: Frost Dragon (FR) ×2, Peppermint Penguin | **qw_bbl**: Shadow Dragon (FR) |
-| 14:55 | **ykaylx**: Cryptid (FR) | **Ness_aaa0**: Cabbit (NFR) |
+| 15:00 | **Lyn_me1**: Orbweaver Glider | **Hary4ka_love**: Sour Glider |
+| 15:00 | **cbmelissa**: Turtle (R) | **MILANArynu1**: Fly-A-Pet Potion ×13 |
+| 15:00 | **lockefoo**: Hedgehog (FR), Siamese Cat (R), Nessie (NFR), Grim Dragon (FR) ×2, Bush Elephant (R), Werewolf (R) ×2, Border Collie (R), Strawberry Tortle (R), Strawberry Hatchlings (R), Strawberry Hatchlings, Vampire Dragon (FR) ×2, Silverback Gorilla (FR), Copycat (R) | **3SLYOUSSEF**: Frost Dragon (FR) |
+| 15:00 | **Sofixzz122**: Dragonfruit Fox | **POLiHa_3454**: S'mores Raccoon |
+| 15:00 | **Esssoo76**: Fly-A-Pet Potion | **malnokeyo**: Lamb (FR) |
+| 15:00 | **myangelisded**: Rainbow Maker | **Kvammletitraketa**: Strawberry Shortcake Bat Dragon (FR), Kangaroo (FR) |
+| 15:00 | **9nvls**: Rainbow Maker, Goat (NFR), Hyena (NFR) | **JerryTheBaddest1**: Goat (MFR) |
+| 15:00 | **silentsinnerr**: Arctic Dusk Dragon (R) | **yv0lzx**: Ride-A-Pet Potion ×3 |
+| 15:00 | **Aquatic_Cor**: Frost Fury (NFR) | **Lroha7**: Hare (N), Ride-A-Pet Potion |
+| 15:00 | **atracttion**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **goofyy_35**: Cow |
+| 15:00 | **twy_lx**: Strawberry Shortcake Bat Dragon (FR), Pet Handler Pro Certificate, Ride-A-Pet Potion | **rubyluisa25**: Turtle (NFR) |
+| 15:00 | **botoxedbody**: Turtle (FR) ×4, Fly-A-Pet Potion, Ride-A-Pet Potion | **Ak246868**: Cow (FR) ×3 |
+| 15:00 | **Nxlas_PlayzRblx**: Cheetah, Ride-A-Pet Potion | **violencesoul**: Puffin |
+| 15:00 | **hiwhat043**: Robo Dog (M), Fly-A-Pet Potion, Ride-A-Pet Potion | **fIuorines**: Tilcayo |
+| 15:00 | **vvinks0ng**: Pain au Chat (N), Crystal Egg ×2 | **hyungsik_2008**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
