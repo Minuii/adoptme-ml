@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 19:31 UTC by the scrape workflow._
+_Updated 2026-12-12 19:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 19:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 93,666 | 2026-12-12T19:30 |
-| elve | 32 | 107,473 | 2026-12-12T19:30 |
+| amvgg | 32 | 94,014 | 2026-12-12T19:40 |
+| elve | 32 | 108,230 | 2026-12-12T19:40 |
 
-## AMVGG completed trades: 153,397 total
+## AMVGG completed trades: 153,431 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 5,317 |
+| 2026-12-12 | 5,351 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 19:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:30 | **viktoriapotrivay**: Snowshoe Hare ×4, Ginger Cat (M) | **Angela019291**: Fly-A-Pet Potion |
-| 19:30 | **sleepwound1820**: Albino Bat (FR), T-Rex | **Angela019291**: Fly-A-Pet Potion |
-| 19:30 | **PurplePanda12025**: Catte (N) | **Siskamen22889**: Ride-A-Pet Potion ×2 |
-| 19:30 | **sleepwound1820**: Dire Wolf (NR), Snow Owl | **Siskamen22889**: Ride-A-Pet Potion |
-| 19:30 | **kerobunii**: Christmas Pudding Pup (NR) | **Gxnein**: Ranger Beaver (M) |
-| 19:30 | **Ukraine_gori**: Matcha Cat (R), Unicorn (FR), Royal Palace Spaniel (R), Ride-A-Pet Potion, Capricorn (R), Fly-A-Pet Potion | **AMINO4KA7U**: Pig (FR) |
-| 19:30 | **siawoof**: Snowshoe Hare ×16, Alicorn (NR) | **teofiloxxl**: Snowshoe Hare (M) |
-| 19:30 | **fadedbbyxx**: Cow (R), Kangaroo (F), Pudding Cat (M), Moonpine (M), Toucan (M), Hopbop (M), Ride-A-Pet Potion ×2 | **uandmeforever8**: Fairy Bat Dragon (NFR) |
-| 19:30 | **W5aUuwK3KtV3zw**: Reindeer Dragon ×18 | **lildaminii**: Strawberry Hatchlings |
-| 19:30 | **ThestarpetsDevil**: Hare (MFR), Ice Wolf (MFR), Ride-A-Pet Potion | **vlxxpire**: Yule Log Dog (MFR), Silly Duck (MFR), Peahen (MFR), Zombie Wolf (MR) |
-| 19:30 | **Maya44hl**: Dragonfruit Fox ×2 | **xichbin_kuhlxd**: Moose Calf |
-| 19:30 | **krxadm3**: Crystal Egg ×18 | **ALTUSHKA_80**: Ride-A-Pet Potion |
-| 19:30 | **Seemydescfortrade**: Matcha Cat (N), Tortuga de la Isla (R) | **bella_min42**: Caterpillar (R), Candicorn (R) |
-| 19:30 | **Polita721**: Rain Boots, Love Letter | **Deamh_1**: Cloud Wings |
-| 19:30 | **Shadowinthedark456**: Puffin (MFR), Glacier Kitsune (MFR), Copycat (MR), Alley Cat (MFR), Dragonfruit Fox (MFR) | **Siraj6118**: Frost Dragon (FR) |
+| 19:40 | **abdoosaad**: Unicorn Horn | **Ilovedarya35**: Honey Badger (R), Pupcake (M), Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×2 |
+| 19:40 | **OJC_Star45**: Ride-A-Pet Potion ×5 | **defeeeect**: Dango Penguins (N) |
+| 19:40 | **Night_Fr0st464**: Reindeer Dragon ×3 | **3emxx**: Pet Handler Pro Certificate |
+| 19:40 | **cookiesenpai977727**: Tilcayo ×2 | **amvggtradingalt9**: Fairy Bat Dragon (FR) |
+| 19:40 | **shrek_20240**: Dragonfruit Fox, Ezo Flying Squirrel, Granny Wolf (N), Golden Griffin, Zebra (N), Granny Wolf, Ginger Cat, Pomeranian, Pinkypillar | **Lovecats_meowlove**: Fly-A-Pet Potion |
+| 19:40 | **vikusha12908**: Arctic Fox (R) | **NotSerpentine**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 |
+| 19:40 | **asha_rabbit**: Maneki-Neko (R), Koala (NR), Lunar Moon Bear (R) | **XSad_CharaX**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 19:40 | **Lvrsbrii**: Burning Bunny (MFR), Robo Dog (N), Dango Penguins ×4 | **nimalina463**: Unicorn (MFR) |
+| 19:40 | **edgythey**: Christmas Pudding Pup (MR) | **moonkaser_yt1**: Arctic Reindeer (FR) |
+| 19:40 | **mzhxmed**: Arctic Reindeer (NFR) | **Hungry_Sleppy**: Cabbit (NFR) |
+| 19:40 | **umerv_tualete**: Strawberry Hatchlings, Harp Seal, Chocolate Dutch Guinea Pig (R) | **xx_xxbummrr**: 2022 Birthday Party Horn |
+| 19:40 | **JohnKlque**: Fly-A-Pet Potion ×18 | **amau9009**: Cow (FR) |
+| 19:40 | **jairoandresvivasp**: Turtle (FR), Tiny Wings, Fly-A-Pet Potion ×3 | **Sebamobil789**: Chocolate Chip Bat Dragon (FR) |
+| 19:40 | **bvnnybite**: Bat Dragon (FR), 2022 Birthday Cake | **la293938**: Parrot (MFR) |
+| 19:40 | **wuishdwqkjsh**: Dog ×5 | **cutie_friends4**: Dog (N) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
