@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 12:40 UTC by the scrape workflow._
+_Updated 2026-12-12 12:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 12:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 78,115 | 2026-12-12T12:40 |
-| elve | 32 | 89,709 | 2026-12-12T12:40 |
+| amvgg | 32 | 78,323 | 2026-12-12T12:45 |
+| elve | 32 | 89,761 | 2026-12-12T12:46 |
 
-## AMVGG completed trades: 150,849 total
+## AMVGG completed trades: 150,886 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 2,769 |
+| 2026-12-12 | 2,806 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 12:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:40 | **swwprincess**: Owl, Fly-A-Pet Potion ×5, Ride-A-Pet Potion, Ladybug (NFR), Black Chow-Chow, Chipmunk | **hania70707**: Cryptid (NFR) |
-| 12:40 | **448cyn844**: Humbug (M), Caramelgeist (M) | **chebiakk**: Ride-A-Pet Potion |
-| 12:40 | **huyichan9130**: Thunderfisher ×2 | **3Bark8**: Crimson Cape ×2 |
-| 12:40 | **beaaarr2**: Arctic Fox | **Altaccountamvgg1**: Irish Water Spaniel (R) |
-| 12:40 | **LegoLady2013**: Pet Handler Pro Certificate ×4 | **flower_1851**: Ride-A-Pet Potion ×7 |
-| 12:40 | **Louibns**: Lion Cub (FR) | **Mariyunpin2**: Fallow Deer (FR) |
-| 12:40 | **Polinaghas123_dv**: Capybara | **Jessicca961**: Ride-A-Pet Potion |
-| 12:40 | **lizzikk101**: Black Macaque (MR), Angus Calf (MR), Koala (MFR), Ride-A-Pet Potion | **Kakashka_lelele8**: French Bulldog (MFR) |
-| 12:40 | **Meskinas360**: Waffle Wyrm (M) | **rainbow28546**: Fly-A-Pet Potion |
-| 12:40 | **twy_lx**: Shrew, Latte Kitsune (R) | **darina_2011m**: Fly-A-Pet Potion, Pet Handler Pro Certificate, Ride-A-Pet Potion ×3 |
-| 12:40 | **i_jured**: Spring Bunny Hood, Spring Bunny Feet | **rainbow28546**: Reindeer Dragon (NFR) |
-| 12:40 | **kuutar_moonlight**: Strawberry Shortcake Bat Dragon (R), Ride-A-Pet Potion ×6 | **NotSweatyOnion**: Kangaroo (FR), Candicorn (R), Crocodile (FR) |
-| 12:35 | **ohinam**: Turtle (FR) ×9, Turtle (R) ×2 | **lockefoo**: Frost Dragon (FR) |
-| 12:35 | **sailthehighsea**: Ezo Flying Squirrel ×18 | **zqwuhl**: Ride-A-Pet Potion |
-| 12:35 | **sandouda222**: Southeast Asia Egg, Jacobin Pigeon (M) | **Dizzy_altxxx**: Ride-A-Pet Potion |
+| 12:45 | **HOONMINLIXGYU**: Strawberry Hatchlings (R), Strawberry Hatchlings ×2 | **innriottt**: Sugar Glider (R) |
+| 12:45 | **Hexl2566**: Ride-A-Pet Potion | **AugustTrading2025**: Peacock, Ancient Dragon, Alicorn, Rock |
+| 12:45 | **Sharkpuppytofrost**: Cow | **6evesvokhaha**: Fly-A-Pet Potion ×15 |
+| 12:45 | **not_bety1**: Matcha Cat (FR) | **jaredsito1800**: Stray Cat Dragon (M), Count Slothula (N), Mini Schnauzer, Catte, Merry Mistletroll, Skelicorn (N) |
+| 12:45 | **AmvggPi0n41K**: Candicorn (NFR), Fallow Deer (FR), Dragonfruit Fox (FR) | **qwxrsa**: Royal Mistletroll (NFR) |
+| 12:45 | **lovely_frenchbuldog**: Ride-A-Pet Potion | **s09op13**: Crystal Egg ×18 |
+| 12:45 | **1luvchloeee**: Parrot (NFR), Unicorn Horn | **starfire_33334**: Alpaca (NFR), Goose (NFR), Sugar Glider (NFR), Sugar Glider (FR) |
+| 12:45 | **JEN_NZY**: Rainbow Maker ×2, Frost Fury (FR) | **Cinzsins**: Candyfloss Chick (NFR), Pig (MFR), Pet Handler Pro Certificate, Ride-A-Pet Potion |
+| 12:45 | **MATT_2011901**: Strawberry Shortcake Bat Dragon (FR), Border Collie (FR), Head Chef, Fly-A-Pet Potion, Ride-A-Pet Potion | **Lososik201**: Hedgehog (FR) |
+| 12:45 | **UniNimPi**: Unicorn Horn | **Yukitooo123**: Strawberry Hatchlings ×2 |
+| 12:45 | **clarisse_tubeuse**: Pain au Chat (N) | **woxmay**: Ride-A-Pet Potion |
+| 12:45 | **puppyplayz198**: Chicken (R) | **N1ghtz_stxrr**: Fly-A-Pet Potion |
+| 12:45 | **Sillyb0iz**: Toasty Red Panda | **r9vived**: Reindeer Dragon |
+| 12:45 | **cbmelissa**: Flaming Fox (M), Winged Horse (NFR) | **Pistenhase83**: Peppermint Penguin (FR), Strawberry Shortcake Bat Dragon Backpack |
+| 12:45 | **Helper_dod**: Crocodile (R) | **Polina0_queen9**: Ride-A-Pet Potion ×10, Fly-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
