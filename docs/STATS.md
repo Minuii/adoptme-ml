@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 18:01 UTC by the scrape workflow._
+_Updated 2026-12-12 18:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 18:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 90,075 | 2026-12-12T18:00 |
-| elve | 32 | 103,362 | 2026-12-12T18:01 |
+| amvgg | 32 | 90,486 | 2026-12-12T18:11 |
+| elve | 32 | 103,992 | 2026-12-12T18:10 |
 
-## AMVGG completed trades: 152,823 total
+## AMVGG completed trades: 152,908 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 4,743 |
+| 2026-12-12 | 4,828 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 18:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:00 | **sightcanbehere**: Reindeer Dragon ×2 | **LEE_10109**: Ride-A-Pet Potion |
-| 18:00 | **rr11nSk**: Crystal Egg ×18 | **vSinscvvxum**: Ride-A-Pet Potion |
-| 18:00 | **vlados_krash**: Mini Pig (FR), Admin Abuse Egg, Bone Wings, Bear Hood, Chick Hat, Chick Backpack, Jester Hat ×2, Money Hat | **Iluvcatstheyarekool**: Arctic Reindeer (FR) |
-| 18:00 | **LEE_10109**: Red Dutch Guinea Pig | **surelyjess1e**: Toyshop House |
-| 18:00 | **azucar4574l**: Reindeer Dragon ×4, Snow Cat (N), Caramelgeist (N) | **sofia4sf**: Reindeer Dragon (N) |
-| 18:00 | **Girlieisagirlnow**: Candicorn (R), Cupid Dragon (R), Mrs. Whiskerpips (M) | **Copyology**: Fairy Bat Dragon (R) |
-| 18:00 | **qiuxli**: Sugar Glider (NFR), Tiny Wings, Goose (FR), Angus Calf (NFR), Fly-A-Pet Potion | **Somebunniii**: Giant Panda (FR) |
-| 18:00 | **LaLas_2009**: Peppermint Penguin (FR), Rose Dragon (R) | **iaintgettinghacked_0**: Chocolate Chip Bat Dragon (FR) |
-| 18:00 | **shodidodi**: Admin Abuse Egg ×9 | **Andeliz10_3**: Endangered Egg ×18 |
-| 18:00 | **C0okie_girl08**: Ride-A-Pet Potion, Diamond Unicorn (F), Monster Mansion | **vombat218**: Fly-A-Pet Potion |
-| 18:00 | **SebasMendesLoL**: Cow (FR), Kitty Bat (MFR) | **Tradecxad**: Chocolate Dutch Guinea Pig (MR), Candicorn (FR) |
-| 18:00 | **awita_92729**: Spring Bunny Hood | **probably_ems**: Liger (M), Shiba Inu (M), Bunny (M), Clubtail Dragonfly (M), Shoebill (M) |
-| 18:00 | **Clounifesob**: Diamond Butterfly | **Maxroixe**: Mini Pig (R) |
-| 18:00 | **Moneyboomlol**: Arctic Dusk Dragon (FR) | **ikabackflip**: Ride-A-Pet Potion ×4 |
-| 18:00 | **awsrrex**: Alpaca (NFR), Cow (FR) ×2 | **omlisage_amvgg**: Crow (FR), Goose (R) |
+| 18:11 | **battyxz1**: Werewolf (FR), Flamingo, Fly-A-Pet Potion | **00z_u**: Kangaroo (NFR) |
+| 18:11 | **Cherry_25053**: Strawberry Hatchlings | **BlissEnvyy**: Tiny Wings |
+| 18:11 | **zaizyrae**: Mochi Meow ×8 | **soniks554**: Reindeer Dragon |
+| 18:11 | **FiresMiress**: Pilot Gull (M), Dracula Fish (M), Strawberry Shortcake Bow | **mar1aaxxx**: Fly-A-Pet Potion |
+| 18:11 | **sleepwound1820**: Silly Duck | **SelfL0vktwt**: Ride-A-Pet Potion |
+| 18:11 | **shodidodi**: Admin Abuse Egg ×9 | **Iloveyall19**: Rubber Ducky Box ×15 |
+| 18:11 | **Crystalpastel17**: Strawberry Shortcake Bat Dragon (FR) | **AnnaxSpannax**: Velocirooster (MFR) |
+| 18:11 | **Sofi_sp117**: Turtle (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×6 | **monkeycutebow**: Dalmatian (FR) |
+| 18:11 | **0RizzukuHimdoriya0**: Squid ×5 | **Jansel1500**: Ride-A-Pet Potion ×2 |
+| 18:11 | **cupidx_skyz**: Cabbit (N) | **rejno1**: Cryptid (FR), Ride-A-Pet Potion ×2 |
+| 18:11 | **FiresMiress**: Jester Dragon (NFR), Jester Dragon, Pancake Stack, Ride-A-Pet Potion | **Kuikenpiepiep11**: Fairy Bat Dragon (FR) |
+| 18:11 | **V4mp_1respitt**: Fly-A-Pet Potion ×5 | **LunitaJere**: Strawberry Hatchlings |
+| 18:11 | **ArianaGrandeFan1464**: Strawberry Hatchlings | **CandysRob**: Tiny Wings |
+| 18:11 | **Idk62632**: Sea Turtle, Blue Whale | **xTenshii0o**: Love Bird |
+| 18:11 | **viktoriapotrivay**: Pudding Cat, Shiver Wolf | **Pia_ditzon**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
