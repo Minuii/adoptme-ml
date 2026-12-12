@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 22:26 UTC by the scrape workflow._
+_Updated 2026-12-12 22:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 22:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 100,211 | 2026-12-12T22:25 |
-| elve | 32 | 115,583 | 2026-12-12T22:25 |
+| amvgg | 32 | 100,405 | 2026-12-12T22:30 |
+| elve | 32 | 115,606 | 2026-12-12T22:30 |
 
-## AMVGG completed trades: 154,367 total
+## AMVGG completed trades: 154,392 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 6,287 |
+| 2026-12-12 | 6,312 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 22:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:25 | **Taseli934**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 | **mayistercrack3**: Lion (R) |
-| 22:25 | **sandouda222**: Pink Designer Backpack, Pink Instant Camera, Retired Egg ×3 | **gabsotuff**: Ride-A-Pet Potion |
-| 22:25 | **HahaTigrica**: Tasmanian Tiger, Frozen Penguin, Grinmoire, Gold Mahi Mahi, Water Moon Bear, Cattuccino, General Sheepdog, Indian Leopard | **lantongzp**: Ride-A-Pet Potion |
-| 22:25 | **teryyyrttgfy**: Amami Rabbit (MFR), Propeller Hat, Burger Boots | **DramaqueensSIAY**: Rain Cloud Hat |
-| 22:25 | **Cheesepuffs_007**: Tealwood Monster (M), Bready Necklace | **purplexcowsx**: Arctic Dusk Dragon |
-| 22:25 | **Aslanyxa1**: Parrot (FR), Cabbit, Copycat, Spring Bunny Feet | **rU27na**: Owl (FR) |
-| 22:25 | **Termovalorizzatore45**: Ride-A-Pet Potion ×2 | **angel_136loveyou**: Enchanted Broomstick |
-| 22:25 | **HoliviaGold**: Ride-A-Pet Potion | **Starxoxtt2**: Apple Crumble Mega Neon Paint |
-| 22:25 | **ximblim123**: Bat Dragon (FR) ×2 | **ArdaEOYT**: Blazing Lion (MFR), Chocolate Chip Bat Dragon (FR), Siamese Cat (R) |
-| 22:25 | **Pony_salvaje7u77**: Cryptid (FR) ×2, Cryptid (R) | **Marsianka_karakum**: Parrot (NFR), Werewolf (FR) |
-| 22:25 | **Sameterryy**: Pet Handler Pro Certificate ×2, Ride-A-Pet Potion | **LAYLA_PRXPPY1**: Toyshop House |
-| 22:25 | **MersuJanhir13**: Chocolate Dutch Guinea Pig (MR), Great Pyrenees (MFR) | **shailalovesjesus**: Hot Doggo, Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 22:25 | **Cinzsins**: Haetae (MFR), Frost Dragon (FR) ×3, Giraffe (FR), Mini Pig (R) | **VibingMelly**: Shadow Dragon (MFR) |
-| 22:25 | **AKI10PLAY**: Strawberry Hatchlings, Arctic Dusk Dragon (R) | **ESLEM_g12**: Reindeer Dragon (M) |
-| 22:20 | **MaxxieThePuppy**: Candicorn | **Adopteme5312**: Frost Unicorn, Haetyphoon, Majestic Pony (R) |
+| 22:30 | **Chicken_Drumsticksss**: Crystal Egg ×18 | **stasplay9074**: Ride-A-Pet Potion |
+| 22:30 | **Pearl01173**: Strawberry Tortle | **PaulaCooley1**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
+| 22:30 | **victoria95YTpt19za09**: Binturong (MFR), Mochi Meow (M), Spring Bunny Nose, White Chef Hat | **kittenslovetunaa**: Mini Schnauzer (MR) |
+| 22:30 | **aIexswrIdd**: Retired Egg ×5 | **zlxMar1aw**: Snowshoe Hare |
+| 22:30 | **gag_gaag**: Hedgehog (FR), Dalmatian (FR) | **Hikonik**: Turtle (FR) ×2, Candicorn, Elephant (R), Latte Kitsune (MFR) |
+| 22:30 | **livelycouture**: Elephant (FR), Werewolf, Happy Duckling (M), Sunrise Duckling (NFR), Fly-A-Pet Potion, Chick, Tanuki ×2, Eaten Donut, Ermine, Ice Cube, Badger, Ladybug, Red Panda | **akeks_74**: Goose (FR) |
+| 22:30 | **1j_lo**: Moose Calf (NFR), Cabbit (FR) | **kasybuug**: Turtle (NFR) |
+| 22:30 | **kasybuug**: Turtle (NFR) | **1j_lo**: Cabbit (FR), Moose Calf (NFR) |
+| 22:30 | **GhostFusion70965**: Crystal Egg ×18 | **juanitox646566**: Ride-A-Pet Potion |
+| 22:30 | **xikell**: Binturong, Crystal Egg ×3 | **juanitox646566**: Ride-A-Pet Potion |
+| 22:30 | **honeydew_pancakes101**: Retired Egg ×4 | **Gloowboo**: Clockwork Mouse ×6 |
+| 22:30 | **airiska_iriska3**: Pupcicle, Hooray, Eggnog Dog | **Gloowboo**: Snowshoe Hare ×9 |
+| 22:30 | **abdoosaad**: Lamb (NFR) | **Gloowboo**: Bunny Swirl (MR) |
+| 22:30 | **Alyna201030**: Retired Egg ×15 | **angel_136loveyou**: Puptune ×2 |
+| 22:30 | **suwuteh**: Jellyfish (MFR) | **x_whips0**: Alpaca (NFR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
