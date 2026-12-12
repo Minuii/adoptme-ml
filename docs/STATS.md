@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 22:31 UTC by the scrape workflow._
+_Updated 2026-12-12 22:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 22:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 100,405 | 2026-12-12T22:30 |
-| elve | 32 | 115,606 | 2026-12-12T22:30 |
+| amvgg | 32 | 100,772 | 2026-12-12T22:40 |
+| elve | 32 | 116,252 | 2026-12-12T22:40 |
 
-## AMVGG completed trades: 154,392 total
+## AMVGG completed trades: 154,456 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 6,312 |
+| 2026-12-12 | 6,376 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 22:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:30 | **Chicken_Drumsticksss**: Crystal Egg ×18 | **stasplay9074**: Ride-A-Pet Potion |
-| 22:30 | **Pearl01173**: Strawberry Tortle | **PaulaCooley1**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
-| 22:30 | **victoria95YTpt19za09**: Binturong (MFR), Mochi Meow (M), Spring Bunny Nose, White Chef Hat | **kittenslovetunaa**: Mini Schnauzer (MR) |
-| 22:30 | **aIexswrIdd**: Retired Egg ×5 | **zlxMar1aw**: Snowshoe Hare |
-| 22:30 | **gag_gaag**: Hedgehog (FR), Dalmatian (FR) | **Hikonik**: Turtle (FR) ×2, Candicorn, Elephant (R), Latte Kitsune (MFR) |
-| 22:30 | **livelycouture**: Elephant (FR), Werewolf, Happy Duckling (M), Sunrise Duckling (NFR), Fly-A-Pet Potion, Chick, Tanuki ×2, Eaten Donut, Ermine, Ice Cube, Badger, Ladybug, Red Panda | **akeks_74**: Goose (FR) |
-| 22:30 | **1j_lo**: Moose Calf (NFR), Cabbit (FR) | **kasybuug**: Turtle (NFR) |
-| 22:30 | **kasybuug**: Turtle (NFR) | **1j_lo**: Cabbit (FR), Moose Calf (NFR) |
-| 22:30 | **GhostFusion70965**: Crystal Egg ×18 | **juanitox646566**: Ride-A-Pet Potion |
-| 22:30 | **xikell**: Binturong, Crystal Egg ×3 | **juanitox646566**: Ride-A-Pet Potion |
-| 22:30 | **honeydew_pancakes101**: Retired Egg ×4 | **Gloowboo**: Clockwork Mouse ×6 |
-| 22:30 | **airiska_iriska3**: Pupcicle, Hooray, Eggnog Dog | **Gloowboo**: Snowshoe Hare ×9 |
-| 22:30 | **abdoosaad**: Lamb (NFR) | **Gloowboo**: Bunny Swirl (MR) |
-| 22:30 | **Alyna201030**: Retired Egg ×15 | **angel_136loveyou**: Puptune ×2 |
-| 22:30 | **suwuteh**: Jellyfish (MFR) | **x_whips0**: Alpaca (NFR) |
+| 22:40 | **salman_SAD123**: Albino Monkey (FR) ×2, Elephant (R), Shark Puppy (R), Turtle (R) | **MLOK_VIP**: Goose (FR) ×2 |
+| 22:40 | **robloxplayerzzxxc**: Unicorn (MFR), Fly-A-Pet Potion | **UknownUserrx**: Rain Cloud Hat |
+| 22:40 | **poortorichad0ptme012**: Love Bird (N) | **zrxsgz**: Ride-A-Pet Potion |
+| 22:40 | **XxXlusebaXxXUwU**: Chihuahua (MR), Ride-A-Pet Potion ×2, Chocolate Dutch Guinea Pig | **startadm0**: Arctic Fox (R) |
+| 22:40 | **stasplay9074**: Rose Dragon (FR) | **Namilia_HD**: Pet Handler Pro Certificate, Ride-A-Pet Potion, Bunny Swirl (N), Japan Egg |
+| 22:40 | **souIsIostt**: Ghost Bunny (MFR), Pancake Stack | **LAYLA_PRXPPY1**: Toy Monkey (MFR) |
+| 22:40 | **Founder_2012**: Cerberus (MFR) | **pouvvwa123456**: Undead Jousting Horse (FR) |
+| 22:40 | **Aileensaltaccount13**: Lion Cub (FR), Bunny Swirl | **Mar_YT550**: Irish Water Spaniel |
+| 22:40 | **cheesecake_2350**: Tree Kangaroo (FR) | **KARIN_ZO5**: Moon Rabbit (N) |
+| 22:40 | **00iAngell**: Balloon Unicorn (FR), Dragonfruit Fox (MFR), Strawberry Tortle, Spring Bunny Hood, Ride-A-Pet Potion, Cotton Candy Hat, White Chef Hat | **hauntedbyhisdreams**: Owl (FR) |
+| 22:40 | **SweetieStrawberryw**: Turtle (FR) | **anya1kaX4**: Strawberry Hatchlings, Ride-A-Pet Potion ×2, Werewolf (R) |
+| 22:40 | **vivvlly**: Snowshoe Hare (M), Chihuahua, Shiver Wolf | **KARIN_ZO5**: Spring Bunny Hood |
+| 22:40 | **Mar56060**: Undead Jousting Horse, Shark Puppy (MFR), Alley Cat (MFR), Groundhog (MFR), Chocolate Dutch Guinea Pig (MR), Giant Anteater (NFR), Christmas Pudding Pup (MFR), Frost Unicorn (FR), Turtle (FR), Cabbit (R), Kangaroo, Happy Duckling (MFR), Harp Seal (MFR), Moon Rabbit (MR), Bunny Swirl (MFR), Amami Rabbit (MFR) | **kittycutecat11130**: Shadow Dragon (FR) |
+| 22:40 | **16shwots**: Irish Water Spaniel, Castle Hermit Crab | **meowqeeeks**: Chihuahua (MFR) |
+| 22:40 | **amvgg_fortrades**: Ride-A-Pet Potion ×6 | **SP_AMCloudStock4**: Reindeer Dragon (N) ×3 |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
