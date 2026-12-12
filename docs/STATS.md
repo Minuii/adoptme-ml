@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 05:46 UTC by the scrape workflow._
+_Updated 2026-12-12 05:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 05:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 63,201 | 2026-12-12T05:45 |
-| elve | 32 | 71,702 | 2026-12-12T05:46 |
+| amvgg | 32 | 63,534 | 2026-12-12T05:55 |
+| elve | 32 | 72,245 | 2026-12-12T05:55 |
 
-## AMVGG completed trades: 149,276 total
+## AMVGG completed trades: 149,283 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 1,196 |
+| 2026-12-12 | 1,203 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,6 +39,13 @@ _Updated 2026-12-12 05:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:55 | **NiniFomiku**: Seagull (M), Glacier Kitsune (R) | **CocoThe_Cookiy**: Tarsier (M) |
+| 05:55 | **SteveKwon10**: Ride-A-Pet Potion ×3 | **LeedleX_X**: Platypus (R) |
+| 05:55 | **remona223**: Strawberry Hatchlings ×2, Fly-A-Pet Potion ×3 | **FXYZOP4**: Turtle (FR) |
+| 05:51 | **IIlllllIIllllIIIll**: Crow (NFR), Goose (FR), Cow (R), Spring Bunny Hood, Spring Bunny Nose, Aussie Egg | **XWanwanxX**: Alpaca (MFR) |
+| 05:51 | **LightningCheetah2451**: Back Taco, Alien Eyes Hat ×2 | **xqczvhe3rts**: Fly-A-Pet Potion |
+| 05:51 | **youngdreamer76**: Elephant (R), Snowman (MR) | **Ikefjiwcdncdiwjndwc**: Shrew (NR) |
+| 05:51 | **taffy_unicorn1**: Fly-A-Pet Potion | **shotvzn**: Velocirooster |
 | 05:45 | **Bunnyhopps068**: Pet Handler Pro Certificate ×5, Ride-A-Pet Potion | **siesie09_x**: Dragonfruit Fox (N) |
 | 05:45 | **ETM_TOPG**: Candicorn, Crocodile | **cherrymoon4441**: Ram (MFR) |
 | 05:45 | **zpro_jumpeur**: Rose Dragon (NR) | **Alexdarkness_1**: Strawberry Hatchlings ×2 |
@@ -47,13 +54,6 @@ _Updated 2026-12-12 05:46 UTC by the scrape workflow._
 | 05:45 | **SmonHrra**: Copycat (NR) | **Judithcepedaguau9**: Grim Dragon (FR), Arctic Dusk Dragon |
 | 05:45 | **solitudeandsilence**: Chocolate Dutch Guinea Pig (MFR), Spring Bunny Nose, Spring Bunny Feet ×2 | **Ilovegatos_heh**: Alpaca (R) |
 | 05:45 | **blessedconnections**: Ezo Flying Squirrel (N) | **Jansel1500**: Pom Pom Lemming (N) |
-| 05:45 | **styIesavvy**: Dragonfruit Fox (R), Crystal Egg ×14 | **vryxsian**: Pet Handler Pro Certificate |
-| 05:45 | **ange1rbxxx_3**: Axolotl, Cozy Mistletroll | **vryxsian**: Ride-A-Pet Potion |
-| 05:45 | **chocobutterkizz**: Snowshoe Hare ×3 | **itadoriyuuji_777**: Glormy Dolphin |
-| 05:45 | **Duskberrr**: Reindeer Dragon ×3 | **silver_fur999**: Dragonfruit Fox |
-| 05:45 | **talal2006q8**: Bat Dragon (FR) ×2, White Amazon (NR) | **lider9809**: Owl (MFR), Parrot (FR) |
-| 05:45 | **cristal282816**: Cow (FR) ×2, Fly-A-Pet Potion ×2 | **gamingwithfika2019**: Cow (NFR) |
-| 05:45 | **T0RTUZ**: Candyfloss Mega Neon Paint | **SyndromGG**: Mermaid Splash Mega Neon Paint |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
