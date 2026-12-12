@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 00:11 UTC by the scrape workflow._
+_Updated 2026-12-12 00:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 00:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 50,681 | 2026-12-12T00:11 |
-| elve | 32 | 58,295 | 2026-12-12T00:10 |
+| amvgg | 32 | 50,887 | 2026-12-12T00:15 |
+| elve | 32 | 58,330 | 2026-12-12T00:16 |
 
-## AMVGG completed trades: 148,128 total
+## AMVGG completed trades: 148,137 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 48 |
+| 2026-12-12 | 57 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 00:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:15 | **v4lzs0**: Pom Pom Lemming ×18 | **Aslie_17**: Ride-A-Pet Potion |
+| 00:15 | **Ashdorae**: Crystal Egg ×18 | **ItssMeBrookie**: Ride-A-Pet Potion |
+| 00:15 | **Icnobbadisalt**: Cow (FR) | **patasconqueso242**: Fly-A-Pet Potion ×18 |
+| 00:15 | **Sophia_1239878**: Happy Clam (R), Gingerbread Reindeer | **realacciidreambearii**: Reindeer Dragon ×4, Ride-A-Pet Potion |
+| 00:15 | **GUGUBA_GAMER2009**: Arctic Dusk Dragon (MFR), Hedgehog (FR), Count Slothula (N) | **fragilefeelling**: Candicorn (MFR) |
+| 00:15 | **37Sendi37**: African Wild Dog (FR), Toaster Hat, Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate ×2 | **vanillaX000**: Crow (FR) |
+| 00:15 | **cutorkitten**: Pain au Chat ×10, High Heel Stroller | **oniquichan3**: Fly-A-Pet Potion |
+| 00:15 | **lelele676767544**: Reindeer Dragon, Teddy Bear Friend | **mira0541**: Waffle Wyrm (N), Waffle Wyrm ×2 |
+| 00:15 | **Dima_98909**: Ice Cream Cone Hat ×2, Brown Bear, Fly-A-Pet Potion, Vanilla Penguin | **murrrsix**: Kangaroo (FR) |
 | 00:11 | **WillowpillowpiggyWL**: Koi Carp (FR) | **novvoko**: Ride-A-Pet Potion |
 | 00:11 | **00ELENAA**: Sugar Glider (MFR), Giant Panda (FR), Arctic Fox (MFR), Silverback Gorilla (MFR), Kookaburra (MFR), Binturong (MFR), Frost Phoenix (MFR) | **ilovefrenchfrieso65**: Hedgehog (MFR) |
 | 00:11 | **K1MM007**: Pink Cat (MFR), Queen Bee (MFR), Candicorn (MFR), Ice Cream Cone Hat ×2, Matcha Cat (NFR), Matcha Cat (N) ×2, Matcha Cat ×4 | **S4R4S3G0**: Peppermint Penguin (MFR) |
 | 00:11 | **Browniebearxo**: Fly-A-Pet Potion, Ride-A-Pet Potion | **MidLOL42**: Reindeer Dragon (N) |
 | 00:11 | **lysae_08**: Aurora Fox (MFR) | **Cristoferpro73739**: Rainbow Maker |
 | 00:11 | **carterdelaney1**: Rainbow Maker, Unicorn Horn, Sloth (MFR) | **Cristoferpro73739**: Tri-horned Treehopper (M) |
-| 00:11 | **bolzani001111**: Strawberry Tortle (M) ×2 | **Mhtrading**: Strawberry Shortcake Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon, Chocolate Chip Bat Dragon (NFR), Hedgehog (R), Chocolate Chip Bat Dragon (FR), Strawberry Hatchlings (FR), Cow (FR), Siamese Cat (FR) |
-| 00:11 | **rimar1o1**: Reindeer Dragon (M), Reindeer Dragon ×2, Camel (N) | **MHE_HUEVO1**: Unicorn (MFR) |
-| 00:11 | **jacob41884**: Ride-A-Pet Potion ×5 | **MHE_HUEVO1**: Copycat |
-| 00:11 | **Lemonadesweer1**: Alley Cat (MFR), Karate Gorilla (MFR) | **cutestbrunettes**: Happy Clam (MFR) |
-| 00:11 | **aeiiqxo**: Strawberry Shortcake Bat Dragon (R), Cow (FR), Candyfloss Chick (R) | **ushwodbd**: Evil Unicorn (FR) |
-| 00:11 | **jessie4isaac**: Strawberry Hatchlings, Fly-A-Pet Potion, Ride-A-Pet Potion, Christmas Pudding Pup | **xiparo**: Candicorn |
-| 00:11 | **hjlgoyyy**: Arctic Reindeer (FR), Turtle (R) | **rinconbrandon2012**: Hedgehog (FR) |
-| 00:11 | **agyhxttrxp3**: Cow (FR) ×2, Arctic Fox (FR), Frost Fury (FR), Velocirooster ×7, Wood Pigeon | **adrieleandre**: Evil Unicorn (FR) |
-| 00:11 | **AmvggPi0n41K**: Cow (FR), Christmas Pudding Pup (N) | **mentallyillpup**: Royal Mistletroll (NFR) |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
