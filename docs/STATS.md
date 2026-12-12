@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 01:16 UTC by the scrape workflow._
+_Updated 2026-12-12 01:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 01:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 53,372 | 2026-12-12T01:15 |
-| elve | 32 | 60,868 | 2026-12-12T01:16 |
+| amvgg | 32 | 53,781 | 2026-12-12T01:25 |
+| elve | 32 | 61,369 | 2026-12-12T01:25 |
 
-## AMVGG completed trades: 148,344 total
+## AMVGG completed trades: 148,384 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 264 |
+| 2026-12-12 | 304 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 01:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:11 | **Webelive_you**: Ride-A-Pet Potion ×4 | **swe3t_cherryy**: Hamster (MR) |
-| 01:11 | **Lavat9MirageR9Snare3**: Crystal Egg ×18 | **kxtenshi**: Burger Bear |
-| 01:11 | **neonpet145**: Tuxedo Cat | **oh_eql**: Clockwork Mouse (M), Chihuahua |
-| 01:11 | **cristopher17165**: Reindeer Dragon ×3 | **AvokadoJFKfanat**: Fly-A-Pet Potion |
-| 01:11 | **Lupaeis**: Mini Pig (R), Ghost Wolf (MFR) | **jaja1234opp3**: Werewolf (NR) |
-| 01:11 | **girlfails**: Jester Dragon (MFR) | **rastafarismo10**: Harp Seal (M), Dango Penguins (M) |
-| 01:11 | **lovely_frenchbuldog**: Green-Chested Pheasant, Chameleon | **r0mmul4s**: Ride-A-Pet Potion |
-| 01:11 | **v4lzs0**: Pom Pom Lemming ×18 | **Browniebearxo**: Ride-A-Pet Potion |
-| 01:11 | **fatlotto**: Mini Pig, Ride-A-Pet Potion ×2 | **Xxbaby_kellyXxx**: Strawberry Shortcake Bat Dragon (R) |
-| 01:11 | **188988l**: Strawberry Hatchlings (N), Fly-A-Pet Potion, Blue Cat (N), Chihuahua (R) | **Yakubiso**: Strawberry Shortcake Bat Dragon (FR) |
-| 01:11 | **Livxhze**: Crow (FR), Border Collie (R), Chihuahua (MFR) | **Shadx_1553**: Fairy Bat Dragon (MFR) |
-| 01:11 | **eclair_lights**: Snowshoe Hare (M) | **017365919O**: Aurora Fox |
-| 01:06 | **gxvupx**: Chihuahua ×11 | **Princess_Ana314**: Ride-A-Pet Potion ×2 |
-| 01:06 | **K1MM007**: S'mores Raccoon (M) | **girlfails**: Scarebear (MFR) |
-| 01:06 | **GhostFusion70965**: Crystal Egg ×18 | **BR0OKBLOODPOP**: Ride-A-Pet Potion |
+| 01:20 | **15xAuroa**: Chocolate Dutch Guinea Pig, Pomeranian (N) | **Cream_wolfYT123**: Ride-A-Pet Potion ×2 |
+| 01:20 | **werreriss0**: Unicorn | **SweetySashaYT**: Ride-A-Pet Potion |
+| 01:20 | **niyahglam7pyc1**: Cow (NFR) | **Gr_y1324**: Siamese Cat (FR), Candyfloss Chick (FR), Flamingo (FR), Zombie Buffalo, Lava Dragon (FR) |
+| 01:20 | **AngeIsSouI**: Strawberry Hatchlings ×6 | **zxc_ph0enix**: Siamese Cat (NFR) |
+| 01:20 | **AmvggPi0n41K**: Haetyphoon (NFR), Haetyphoon (N) ×3 | **GrindAccount_N1**: Naughty Mistletroll (MFR) |
+| 01:20 | **Jhonell_ROBLOX**: Snow Leopard (MFR) | **mert3967**: Maine Coon (MFR), Shadow Dragon Ducky (NR), Ride-A-Pet Potion |
+| 01:20 | **xSolarEcllipse**: Bat Dragon (FR), Shadow Dragon (FR), Giraffe (FR), Crow (MFR), Parrot (MFR) ×2, Owl (NFR), Mini Pig (NFR), Parrot (FR), Chocolate Chip Bat Dragon (FR), Sugar Glider (FR), Cow (FR), Billy Goat (N) | **hoschakaI**: Bat Dragon (MFR) |
+| 01:20 | **naomisheree200_alt2**: Unicorn (NFR) ×2 | **Jkuroma**: Reindeer Dragon ×8 |
+| 01:20 | **werreriss0**: Dire Wolf (NR) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 01:20 | **WeirdKage**: Bat Dragon (FR), Parrot (NFR) | **prokilers7**: Shadow Dragon (NFR) |
+| 01:20 | **wxhappy**: Ezo Flying Squirrel ×18 | **Sweet_cottencandy50**: Unicorn |
+| 01:20 | **quVare_PDF**: Strawberry Shortcake Bat Dragon (FR) ×2 | **Jeheon07**: Cryptid (FR), Fly-A-Pet Potion |
+| 01:20 | **Jeheon07**: Grim Dragon (MFR), Ezo Flying Squirrel (M), Puptune (MFR) | **cxrlos_tungsaur**: Cryptid (R), Cryptid |
+| 01:20 | **fungasytyy**: 2022 Birthday Party Hat ×2, Unicorn Horn, 2022 Birthday Party Horn, Toaster Hat, Ice Cream Cone Hat ×2 | **is_Hector**: Evil Unicorn (FR), Ride-A-Pet Potion |
+| 01:20 | **Sameterryy**: Rainbow Dragon (R), Mongoose ×2, Mrs. Whiskerpips, Patchy Bear, Snowshoe Hare | **BR0OKBLOODPOP**: Ride-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
