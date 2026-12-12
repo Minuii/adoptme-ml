@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 03:01 UTC by the scrape workflow._
+_Updated 2026-12-12 03:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 03:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 57,457 | 2026-12-12T03:00 |
-| elve | 32 | 65,074 | 2026-12-12T03:01 |
+| amvgg | 32 | 57,807 | 2026-12-12T03:11 |
+| elve | 32 | 65,743 | 2026-12-12T03:10 |
 
-## AMVGG completed trades: 148,718 total
+## AMVGG completed trades: 148,749 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 638 |
+| 2026-12-12 | 669 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 03:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:00 | **Ikefjiwcdncdiwjndwc**: Fairy Bat Dragon (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **HWWOSP**: Cabbit (FR) |
-| 03:00 | **girlfails**: Candicorn ×2 | **GrindAccount_N1**: Dragonfruit Fox (MFR) |
-| 03:00 | **Poppy_KAG**: Goose (R) | **rotpargamer**: Chocolate Chip Bat Dragon (FR) |
-| 03:00 | **cristopher17165**: Reindeer Dragon ×4 | **tryadoptme1**: Ride-A-Pet Potion ×2 |
-| 03:00 | **cqttnayy**: Peppermint Penguin (R), Ice Cream Cone Hat, Flower Power Duckling (NR), Corn Doggo (R), Ride-A-Pet Potion, Chocolate Dutch Guinea Pig, Burger Boots, Cotton Candy Hat, Ice Cream Heels, Skelicorn (N) ×2 | **piripitiflautica2309**: Chocolate Chip Bat Dragon (FR) |
-| 03:00 | **Chichi_1883**: Cryptid (MFR) ×2, Alpaca (MFR), Cabbit (MFR), Alley Cat (MFR), Rainbow Maker ×2, 2022 Birthday Cupcake Shoes ×2, Rain Cloud Hat ×2, Unicorn Horn ×4, 2022 Birthday Cake, Tiny Wings | **amvggaltaccxox**: Shadow Dragon (MFR) |
-| 03:00 | **Bunnyhopps068**: Pet Handler Pro Certificate ×5 | **kefir1Life**: Dragonfruit Fox (NR) |
-| 03:00 | **Vxlyrics**: Birthday Butterfly 2023 (MR) | **the3reveng**: Ride-A-Pet Potion ×2 |
-| 03:00 | **Vxlyrics**: Hummingbird (M) | **notm4ddieee**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 03:00 | **Vxlyrics**: Black Moon Bear (MFR) | **the3reveng**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 03:00 | **milana90618**: Pet Handler Pro Certificate | **Allieiiiwiw**: Mochi Meow (M) |
-| 03:00 | **4qvssz**: Flamingo (MFR), Albino Monkey (FR) | **NathanPlayz83**: Emperor Gorilla (M), Sakura Spirit (MFR) |
-| 03:00 | **xGracie_1234x**: Harp Seal (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **wx8zqxx**: Munchkin Cat (N) |
-| 03:00 | **Desir3dsphinx**: Chocolate Dutch Guinea Pig | **HorsegirlEms12**: Fly-A-Pet Potion |
-| 03:00 | **0MGZOZ0**: Fly-A-Pet Potion | **HITMANH2WO**: Crystal Egg ×18 |
+| 03:11 | **qwer_7904**: Chick ×5 | **MINICHIPS2345**: Ride-A-Pet Potion |
+| 03:11 | **N00BLythronax**: Fly-A-Pet Potion | **trustsushi**: Ride-A-Pet Potion ×2 |
+| 03:11 | **hjlgoyyy**: Flamingo | **realsainnee**: Elephant (FR) |
+| 03:11 | **chaecherie**: Scarecrow Cat (M) | **trustsushi**: Fly-A-Pet Potion ×3 |
+| 03:11 | **nico_ffgamer**: Chocolate Chip Bat Dragon (FR) | **Pr3ttyz_Punkx**: Unicorn Horn ×2 |
+| 03:11 | **altgenaratordhc31**: Giant Panda (FR), Chocolate Chip Bat Dragon (FR), Unicorn (MFR), Arctic Fox | **Heyhehe23oi**: Cryptid (NFR) |
+| 03:11 | **HiyoriTG**: Pet Handler Pro Certificate | **asafush333**: Ride-A-Pet Potion ×2 |
+| 03:11 | **dquispe1984**: Copycat (N), Stray Cat Dragon (M), Peachick (M), Therapy Dog (M), Pudding Cat (M), Shiver Wolf (M), Rat (MR) | **C0xrbin**: Strawberry Shortcake Bat Dragon (FR) |
+| 03:11 | **Kikidiyu**: Reindeer Dragon (N) ×3, Reindeer Dragon ×5 | **Noobss_1286**: Crocodile |
+| 03:11 | **AlessandraViviana**: Vampire Dragon | **castle_1372**: Strawberry Hatchlings |
+| 03:11 | **alwyzchlqe**: Werewolf (MFR), Pig (R), Meerkat | **wx8zqxx**: Albino Monkey (MFR) |
+| 03:06 | **qwer_7904**: Drake | **beomcol**: Ride-A-Pet Potion |
+| 03:06 | **Froggyy227**: Ride-A-Pet Potion, Waffle Wyrm (N), Chanekeh (N) | **jellofox2009**: Paint Sealer ×18 |
+| 03:06 | **Dum_tingz**: Axolotl (NR), Vanilla Penguin (NFR) | **Gabbie_L0L**: Flaming Fox (NFR) |
+| 03:06 | **0RizzukuHimdoriya0**: Squid ×5 | **Raymon_exe**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
