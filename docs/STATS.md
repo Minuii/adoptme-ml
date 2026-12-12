@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 10:46 UTC by the scrape workflow._
+_Updated 2026-12-12 10:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 10:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 74,009 | 2026-12-12T10:45 |
-| elve | 32 | 84,591 | 2026-12-12T10:46 |
+| amvgg | 32 | 74,370 | 2026-12-12T10:55 |
+| elve | 32 | 85,254 | 2026-12-12T10:55 |
 
-## AMVGG completed trades: 150,325 total
+## AMVGG completed trades: 150,367 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 2,245 |
+| 2026-12-12 | 2,287 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 10:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:45 | **Paifrennnn**: Siamese Cat (R), Werewolf (R), Dango Penguins (NR), Catte (NR), Great Pyrenees (NR), Solaris (NFR), Pandaguin Glooptodog (M) | **lockefoo**: Dalmatian (FR) |
-| 10:45 | **OBV1SUMSUM**: Rhino (MFR) | **Bits_rbx**: Reindeer Dragon (MFR) |
-| 10:45 | **zxl0106**: Ride-A-Pet Potion ×4 | **fluttershyqueenpony**: Spring Bunny Hood |
-| 10:45 | **Kailaffie**: Panda (MFR), Kangaroo (FR) | **fluttershyqueenpony**: Cow (FR) |
-| 10:45 | **scrossgirl**: Cabbit (NFR), Rain Cloud Hat | **amysluhvr**: Chocolate Chip Bat Dragon (NFR), Paint Sealer |
-| 10:45 | **sufferingtogether**: Harp Seal (M), Mr. Whiskerpips (MR), Mrs. Whiskerpips (M), Ezo Flying Squirrel (M), Teddy Bear Friend (M), Clockwork Mouse (M), Toasty Red Panda (M), Ice Cream Cone Hat, Spring Bunny Feet, Pink Heart Glasses, Bready Necklace, Icey Aura, Cotton Candy Hat, Butter Knife, Strawberry Shortcake Bow, Ghost Kitty Backpack, Rain Hat, White Chef Hat | **drewsy234yolo**: Dalmatian (FR) |
-| 10:45 | **breedbada**: Chihuahua ×2, Eggnog Hare | **hudware**: Reindeer Dragon |
-| 10:45 | **xyu_442**: Goat | **Polly_smile2**: Harp Seal (NR) |
-| 10:45 | **Altaccountamvgg1**: Chocolate Dutch Guinea Pig (N), Ride-A-Pet Potion | **barbue_lipton**: Irish Water Spaniel (R) |
-| 10:45 | **xy_nishimurakii**: Alley Cat | **Kyotoru_Hagi**: Reindeer Dragon (N) |
-| 10:45 | **happysack21**: French Bulldog | **DijaBint2**: Ride-A-Pet Potion |
-| 10:45 | **mumiowwi**: Cow (NFR), Cherry-On-Top, Red Fox (M) | **OBVIELLIE0**: Blazing Lion (FR) |
-| 10:45 | **sw4ggy_kat1**: Cupid Dragon (FR), Rose Dragon (FR), Ride-A-Pet Potion ×2 | **N0vaC0r3cPV0rt3xu126**: Crocodile (FR) |
-| 10:45 | **0RizzukuHimdoriya0**: Squid ×7 | **ICholestrol**: Ride-A-Pet Potion ×3 |
-| 10:45 | **ICholestrol**: Fly-A-Pet Potion ×2 | **Vitamirka**: Sushi Penguin ×4 |
+| 10:55 | **umarold1**: Kangaroo (FR), Elephant, Fly-A-Pet Potion, Ride-A-Pet Potion | **MallyaFFka**: Alpaca (FR) |
+| 10:55 | **olivyeshkina2**: Snowshoe Hare (M) | **lkjhiuyvhfhg**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 10:55 | **sugaraxoltlover**: Rainbow Maker, Mirai Moth (M), Fly-A-Pet Potion | **Cinzsins**: Dancing Dragon (MFR), Black Panther (MFR), Spring Bunny Feet |
+| 10:55 | **silentsaphiresnake**: Fairy Bat Dragon (FR) | **Calloway1738**: Munchkin Cat (R), Pet Handler Pro Certificate, Ride-A-Pet Potion, Fly-A-Pet Potion ×5, Alien Eyes Hat, Lava Lamp Hat, Magic House Door, Rose Quartz Glow Mega Neon Paint |
+| 10:55 | **K1MM007**: Peppermint Penguin (MFR) | **ZzzTrades7**: Parrot (NFR), SSBD Beanie, Strawberry Shortcake Bat Dragon Backpack |
+| 10:55 | **clarisse_tubeuse**: Chocolate Chip Bat Dragon (FR), Shadow Dragon Ducky | **riskyactss**: Goose (R), Flaming Fox ×2 |
+| 10:55 | **1aur111**: Jester Dragon (NFR) | **Ameera_109**: Golden King Penguin (MR) |
+| 10:55 | **cha1nk1ss**: Strawberry Shortcake Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (R), Candicorn (R) | **kamiqwees**: Parrot (FR) |
+| 10:55 | **Koshiko_Rolo**: Border Collie | **secretlifexd**: Strawberry Hatchlings (FR), Fly-A-Pet Potion |
+| 10:55 | **araunicornku**: Fly-A-Pet Potion ×5 | **LimeLumen**: Strawberry Hatchlings |
+| 10:55 | **graveofsolitude**: Pelican (FR), Spring Bunny Feet, Heart Bow | **AL1C3W0RLDD**: Cherry-On-Top |
+| 10:55 | **emily_lovli1234**: Ride-A-Pet Potion ×3 | **Alexe1chXD**: Hyena |
+| 10:55 | **ihaveahusxandx**: Spring Bunny Feet, Velvet Fuchsia Mega Neon Paint, Berry Cool Cube | **lixxipush**: Spring Bunny Nose |
+| 10:55 | **louisalovesspurs**: Hedgehog (FR) ×2, Munchkin Cat, Fly-A-Pet Potion, Ride-A-Pet Potion | **Fracti0us**: Siamese Cat (MFR) |
+| 10:55 | **namii_oppa7**: Copycat (R), Arctic Fox (R) | **Onlykaij_junior123**: Strawberry Hatchlings (FR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
