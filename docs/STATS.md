@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 16:11 UTC by the scrape workflow._
+_Updated 2026-12-12 16:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 16:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 85,937 | 2026-12-12T16:11 |
-| elve | 32 | 98,887 | 2026-12-12T16:10 |
+| amvgg | 32 | 86,140 | 2026-12-12T16:15 |
+| elve | 32 | 98,956 | 2026-12-12T16:16 |
 
-## AMVGG completed trades: 152,108 total
+## AMVGG completed trades: 152,159 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 4,028 |
+| 2026-12-12 | 4,079 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 16:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:11 | **fqlfyfujdyj**: Snowshoe Hare ×7, Squid, Paint Sealer ×2 | **altaltaltllt**: Ride-A-Pet Potion |
-| 16:11 | **Lapiseroch2**: Munchkin Cat (MFR), Great Pyrenees (MFR), Chocolate Dutch Guinea Pig (MR) | **TomatoKetchup1999**: Candicorn (MFR) |
-| 16:11 | **TanK_Uw0O**: Owl (FR), Kitty Bat (MR), Sugar Axolotl (R), Sheeeeep (FR), Green Butterfly (NFR), Phantom Dragon (FR), Skelicorn (MFR), Mochi Meow (MFR), Christmas Pudding Pup (FR), Rock (MR), Blue Betta Fish (NFR), Dirty Ducky (M), Frostbite Cub (N), Golden Penguin (FR), Flaming Fox (R), Dragon Breath Animated Sticker, Vanilla Penguin (FR), Baku | **3SLYOUSSEF**: Frost Dragon (FR) |
-| 16:11 | **k0sjh1**: Tilcayo (R), Strawberry Hatchlings, Dragonfruit Fox | **xAwhxEvax**: Fairy Bat Dragon (FR) |
-| 16:11 | **mariarita2000**: Yeti | **129FANTIK129**: Drake |
-| 16:11 | **kurkuma757**: Fly-A-Pet Potion, Ride-A-Pet Potion ×6 | **uu2i3iy**: Arctic Fox |
-| 16:11 | **iihavepotatowifii**: Fly-A-Pet Potion ×2, Husky | **po4ka228xyu**: Green Butterfly (N) |
-| 16:11 | **Lis_Thatonegirl**: Elephant (FR), Strawberry Hatchlings | **Renn112218**: Turtle (FR) |
-| 16:11 | **stella_1bym**: Pig (R) | **tekap55**: Pupcake (M), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 16:11 | **VampiricSorrow**: Shiba Inu (N) | **Yvannile9776**: Christmas Pudding House |
-| 16:06 | **Rachellthebest1**: Fairy Bat Dragon (FR) ×2 | **g00dxgh0stl**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×4 |
-| 16:06 | **Fahjiko_543017**: Arctic Reindeer (FR), Pig (FR), Poltergeist Box | **iihavepotatowifii**: Fairy Bat Dragon (NFR) |
-| 16:06 | **Maty575ayk**: Peppermint Penguin (FR), Ride-A-Pet Potion | **Cloudystars2210**: Cabbit (R) |
-| 16:06 | **cha1nk1ss**: Chocolate Chip Bat Dragon (FR) | **YOSHI090909UWU**:  |
-| 16:06 | **MatthewTheJitAlt**: Owl (FR) | **sleepy_s0ren**: Cow (NFR), Alpaca (NFR) |
+| 16:15 | **cutebwunnygirl**: Nautilus (N), Alien Eyes Hat | **ggllmmsspp**: Snowshoe Hare ×16 |
+| 16:15 | **sxpabg**: Chocolate Chip Bat Dragon (R) | **DRZeBRol**: Cow (FR), Aestus (R), Ride-A-Pet Potion |
+| 16:15 | **H0C04EK_UnU**: Rubber Ducky (M) ×3 | **rr11nSk**: Ride-A-Pet Potion |
+| 16:15 | **poochinasaresopreppy**: Toyshop House, Space Fleet House, Schoolhouse Home | **zetnik_21222**: Strawberry Hatchlings |
+| 16:15 | **Allvooddo**: Snowshoe Hare (N), Ride-A-Pet Potion | **Christmas67026**: Dragonfruit Fox |
+| 16:15 | **asgdhfefhfhru1**: Crystal Egg ×18 | **snuppiduppi123**: Ride-A-Pet Potion |
+| 16:15 | **n3urix**: Bee (N), Peahen | **esther3lla**: Ride-A-Pet Potion |
+| 16:15 | **MAKS_TOKS2**: Unicorn Horn, Pet Handler Pro Certificate, Tilcayo (R), Dragonfruit Fox | **luhvsjazzy**: Alpaca (FR) |
+| 16:15 | **wxhappy**: Ezo Flying Squirrel ×12 | **EmiliOnlyMyy**: Reindeer Dragon |
+| 16:15 | **GenePool0808**: Tilcayo (R) | **MAKS_TOKS2**: Frostbite Cub (MFR) |
+| 16:15 | **Maxroixe**: Dalmatian (MFR) | **Speeddrawaccaount2**: Turtle (NFR), Diamond Butterfly (FR), Diamond Butterfly, Mini Pig (R), Candicorn (NFR), Tree Kangaroo (MFR), Cow (FR) ×3, Turtle (FR) ×3, Zombie Wolf (MFR), Flamingo, Crocodile, Kangaroo (FR) ×2, 2022 Birthday Party Horn |
+| 16:15 | **Arteem_hii**: Ride-A-Pet Potion | **dontpIaythetrack**: Snowshoe Hare (N), Pom Pom Lemming (N) |
+| 16:15 | **moatoaa10**: Sugar Glider (FR), Ride-A-Pet Potion | **sqmpathyisaknife**: Harp Seal (MFR) |
+| 16:15 | **cbmelissa**: Amami Rabbit (M), Ride-A-Pet Potion | **talilols**: Pig, Pet Handler Pro Certificate |
+| 16:15 | **ise_0889**: Tortuga de la Isla (MFR), Tortuga de la Isla (R) | **qsnmnn**: Glormy Leo (MFR), Ice Cream Hermit Crab (MFR), Bauble Buddies (MFR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
