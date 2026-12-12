@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 04:40 UTC by the scrape workflow._
+_Updated 2026-12-12 04:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 04:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 61,006 | 2026-12-12T04:40 |
-| elve | 32 | 69,399 | 2026-12-12T04:40 |
+| amvgg | 32 | 61,175 | 2026-12-12T04:45 |
+| elve | 32 | 69,448 | 2026-12-12T04:46 |
 
-## AMVGG completed trades: 149,055 total
+## AMVGG completed trades: 149,082 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 975 |
+| 2026-12-12 | 1,002 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 04:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:40 | **Bvnnyx_05**: Dango Penguins (N) ×2 | **NoobToNorthernLands**: Tiny Wings |
-| 04:40 | **TadeoOblox123**: Alpaca (NFR) | **sultan123idk**: Caelum Cervi (MFR), Ice Cream Cone Hat, Ride-A-Pet Potion ×2 |
-| 04:35 | **cut1ecakepop**: Fly-A-Pet Potion ×18 | **Kui_Yeager**: 2022 Birthday Cake, Tiny Wings |
-| 04:35 | **lockefoo**: Turtle (NFR), Kangaroo (NFR), Goat (NFR), Pig (NFR), Queen Bee (NFR), Cerberus (NFR), Chicken (NFR), Tree Kangaroo (NR), Zombie Wolf (NR), Dodo (NR), Space Whale (NR), Sushi Penguin (N), Arctic Dusk Dragon (N), Cake Friend (N), Shadow Dragon Ducky (N), Pain au Chat (MR), Flower Monocle | **didtje2**: Owl (FR) |
-| 04:35 | **Usudidksk**: Drake (NFR) | **34Kotenok9**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 04:35 | **JuanitoAlcachofas7W7**: Sheeeeep (MFR) | **hollywoodwow1**: Field Mouse (MFR), Head Chef |
-| 04:35 | **ItsmeLucy95**: Sakura Spirit (MFR) | **K1teess**: Arctic Dusk Dragon (MFR), Dragonfruit Fox (M), German Shepherd (M) |
-| 04:35 | **traumabruises**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×2 | **okayyyy352**: Strawberry Hatchlings |
-| 04:35 | **kingdarionsecret**: Fairy Bat Dragon (FR) | **osomebanearon**: Turtle (FR) |
-| 04:35 | **joee123514**: Copycat (MFR) | **nabozari112**: Matcha Cat (MFR) |
-| 04:35 | **C0xrbin**: Siamese Cat (FR) | **GEMYU900**: Cake Friend (M), Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×2 |
-| 04:35 | **places_unknown**: Diamond Griffin ×3, Golden Unicorn, Skelicorn, Mochi Meow ×6, Dragon, Golden Griffin, Purrowl ×3, Golden Dragon, Electric Hornet (N) | **TwistedK1tty**: Ride-A-Pet Potion ×3 |
-| 04:35 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **cielle710**: Ride-A-Pet Potion |
-| 04:35 | **valeteam18**: Ride-A-Pet Potion | **Gear_five3DY2**: Ezo Flying Squirrel ×18 |
-| 04:35 | **d4rlingjazzy**: Bready Necklace | **xxiro20**: Strawberry Shortcake Bow, Unfortunate Eyelashes |
+| 04:45 | **jetty9325**: Purrowl ×9 | **Paige_YK**: Ride-A-Pet Potion |
+| 04:45 | **altgenaratordhc31**: Chocolate Chip Bat Dragon (MFR) ×2, Sugar Glider (FR), Leopard Shark (NR) | **BeetleBug1010**: Bat Dragon (FR) |
+| 04:45 | **GrindAccount_N1**: Blazing Lion (R), Toaster Hat | **alexlikeanthony**: Flaming Fox (MFR), Cow (FR), Chocolate Chip Bat Dragon (FR) |
+| 04:45 | **cwursedletter**: Strawberry Hatchlings, Ride-A-Pet Potion ×3, Clockwork Mouse (N), Three Blind Mice (N), Paint Sealer ×2 | **so_morangone**: Tilcayo |
+| 04:45 | **aangelss11**: Fly-A-Pet Potion | **Anabellasilva2**: Criosphinx (N) |
+| 04:45 | **serspect**: Copycat (FR), Gecko (N), Dragonfruit Fox ×2 | **YoungLes1**: Strawberry Hatchlings |
+| 04:45 | **lockefoo**: Fairy Bat Dragon (MFR), Fairy Bat Dragon (NFR) ×2, Fairy Bat Dragon (FR) ×3, Turtle (FR) | **21kStock**: Giraffe (FR), Ride-A-Pet Potion ×4 |
+| 04:45 | **SteveKwon10**: Gemstone Egg ×4 | **Demjoiko7654**: Ride-A-Pet Potion ×2 |
+| 04:45 | **sooyaa_chae**: Cabbit (MFR) | **bvnxqt**: Siamese Cat (MFR), Cherry-On-Top, Unicorn Horn, 2022 Birthday Party Hat, 2022 Birthday Party Horn, 2022 Birthday Cake, Tiny Wings, Munchkin Cat (MFR) |
+| 04:45 | **Umoyaees**: Beluga Whale (NFR) | **xxyiz1**: Ride-A-Pet Potion |
+| 04:45 | **Keona_Zoy**: Mini Pig (FR) | **josuebogarr**: Strawberry Hatchlings ×5 |
+| 04:45 | **yelllley8**: Ride-A-Pet Potion | **XxSonuaXx_Boo2**: Snowshoe Hare (N) |
+| 04:45 | **LightningCheetah2451**: Flaming Fox | **traumabruises**: Reindeer Dragon (N) |
+| 04:45 | **Vxlyrics**: Orca (MR) | **VictoriaDimond12345**: Fly-A-Pet Potion |
+| 04:45 | **hheekiee**: Chihuahua (N), Count Slothula, Catte, Cattuccino ×4 | **sarahunicornio6**: Alley Cat |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
