@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 00:56 UTC by the scrape workflow._
+_Updated 2026-12-12 01:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 00:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 52,559 | 2026-12-12T00:55 |
-| elve | 32 | 60,150 | 2026-12-12T00:55 |
+| amvgg | 32 | 52,775 | 2026-12-12T01:00 |
+| elve | 32 | 60,201 | 2026-12-12T01:01 |
 
-## AMVGG completed trades: 148,307 total
+## AMVGG completed trades: 148,320 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 227 |
+| 2026-12-12 | 240 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 00:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:00 | **cutesyghali**: Copycat (MFR), Latte Kitsune (MFR), Ice Cream Hermit Crab (MFR), Dancing Dragon (MFR), Golden Chow-Chow (MFR), Unicorn Horn, Spring Bunny Hood | **1mpactOO**: Candyfloss Chick (MFR) |
+| 01:00 | **aqil_patung**: Ballet Swan (R), Arctic Fox (R), Field Mouse, Chocolate Dutch Guinea Pig | **Egorgoric13**: Kangaroo (R) |
+| 01:00 | **DesiredCanine**: Space Whale (MFR), Diamond Unicorn | **Peem202123**: Stray Cat Dragon ×16 |
+| 01:00 | **bigmacburger_0**: Chihuahua (M) ×7 | **GrindAccount_N1**: Chocolate Chip Bat Dragon (FR) |
+| 01:00 | **naivelittlebunnie**: Ride-A-Pet Potion | **Skyligtknight**: Clockwork Mouse (M) |
+| 01:00 | **obviixcerys**: Chocolate Dutch Guinea Pig | **sapphireismysis**: Dodo |
+| 01:00 | **Epic777378**: Fly-A-Pet Potion ×5 | **akira_shinz**: Strawberry Hatchlings |
+| 01:00 | **sadmanjahin**: Cow (FR) | **CheesecakeLifestyle**: Cabbit (R) |
+| 01:00 | **Hi_Hi190**: Albino Bat, Wild Boar, Bandicoot (NFR), Koala, Snowy Mammoth (NFR), Australian Kelpie (NFR), Reindeer, Drake, Emu (N), Chimera | **branquinha_1817**: Arctic Fox |
+| 01:00 | **Lavat9MirageR9Snare3**: Crystal Egg ×18 | **Melodyplay9**: Kitty Biscuit |
+| 01:00 | **Babycook378**: Reindeer Dragon ×2 | **sjkshwiei**: Ride-A-Pet Potion |
+| 01:00 | **holliberi2003**: Fly-A-Pet Potion ×2 | **PoPkAPoPkAhh**: Snowshoe Hare (M) |
+| 01:00 | **quVare_PDF**: Cow (FR), Strawberry Hatchlings ×2, Ride-A-Pet Potion ×3 | **Animedefense152**: Strawberry Shortcake Bat Dragon (FR), Pig |
 | 00:55 | **OBV1XIVA**: Kangaroo (FR), Bready Necklace, Butter Knife | **0n1yAlaina**: Unicorn Horn |
 | 00:55 | **Kkristiksy**: Sloth (N), Lunar Gold Tiger (N), Corgi (N), Steppe Lion | **Xxsunflower_watherxX**: Ride-A-Pet Potion ×2 |
-| 00:55 | **Krovociss**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion, Ice Cream Heels, Strawberry Shortcake Bow, Tutu, Candy Cane (Pet Wear), Elf Shoes, Leprechaun Hat, Bunny Ear Tiara | **zander_dw**: Strawberry Hatchlings |
-| 00:55 | **d4rlingjazzy**: Drake | **calzondeawa**: Black Widow |
-| 00:55 | **dinklass**: Dalmatian (FR) | **GrindAccount_N1**: Chihuahua (M) ×5, Green Butterfly (N), Coyote (MR), Alicorn (MFR), German Shepherd (N), Goth Shoes, Pancake Stack, Alley Cat, Pupcake (N), Dog (MFR), Unicorn, Ride-A-Pet Potion |
-| 00:55 | **QueenFrostChill2005**: Hyena (MFR), Zombie Wolf (MFR), Vanilla Penguin (MFR), Catte (MFR), Sushi Penguin (MFR), Puffer Fish (M), Burger Bear (MFR) | **GrindAccount_N1**: Caterpillar (MFR) |
-| 00:55 | **3htrio**: Caterpillar (MFR) | **GrindAccount_N1**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR) |
-| 00:55 | **Cookiefan098_1girl**: Ride-A-Pet Potion ×2 | **CandidBunni**: Fly-A-Pet Potion |
-| 00:55 | **paldoalways34**: Crystal Egg ×18 | **Bariallas**: Ride-A-Pet Potion |
-| 00:55 | **036daylan**: Ride-A-Pet Potion ×4, Ezo Flying Squirrel | **imsIump**: Reindeer Dragon ×8 |
-| 00:55 | **stayter213**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×3 | **Moon_Cloud609859**: Haetyphoon ×9 |
-| 00:55 | **exorstiionn**: Strawberry Hatchlings | **000_0IINIC0**: Zombie Wolf ×2, Spring Bunny Feet, Thinking Hat, Chocolate Dutch Guinea Pig, Rainbow Stroller, Fly-A-Pet Potion |
-| 00:55 | **Qu33nDQCrimsonO19932**: Chihuahua ×14 | **depressedoll**: Ride-A-Pet Potion ×2 |
-| 00:55 | **afissamuzfirah**: Fly-A-Pet Potion ×3, Australian Kelpie (NR) | **sharmine_langs**: Haetyphoon, Phantom Dragon |
-| 00:55 | **giqxzo**: Lion Cub (MFR), Meerkat (MFR), Latte Kitsune (MFR), Chocolate Dutch Guinea Pig (MFR), Brown Springer Spaniel (MFR) | **harpsealpaws**: Candy Hare (MFR), Llama (MFR), Harp Seal (MFR), Ram (MFR), Dango Penguins (MFR), German Shepherd (MFR), Red Sand Dollar (MFR), Influencer Gibbon (MFR), Apple Owl (MFR), Water Rabbit (MFR), Moon Rabbit (MFR), English Sheepdog (MFR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
