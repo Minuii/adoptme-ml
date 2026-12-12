@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 23:46 UTC by the scrape workflow._
+_Updated 2026-12-12 23:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 23:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 103,111 | 2026-12-12T23:45 |
-| elve | 32 | 118,869 | 2026-12-12T23:46 |
+| amvgg | 32 | 103,462 | 2026-12-12T23:55 |
+| elve | 32 | 119,518 | 2026-12-12T23:55 |
 
-## AMVGG completed trades: 154,698 total
+## AMVGG completed trades: 154,732 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 6,618 |
+| 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 23:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:45 | **xezviii**: Shooting Star Board | **Yasaas13**: Spring Bunny Nose, Ride-A-Pet Potion |
-| 23:45 | **6evesvokhaha**: Fly-A-Pet Potion ×9 | **Matiuss415**: Rose Dragon (NFR) |
-| 23:45 | **marchthenewest**: Dalmatian, Ride-A-Pet Potion | **quVare_PDF**: Siamese Cat (R), Mechapup (NFR) |
-| 23:45 | **sweetpinkcryptid**: Frost Dragon (FR) | **kaylamicmi**: Munchkin Cat (MFR), Candicorn (NFR), Unicorn Horn, Water Rabbit (MFR), Strawberry Tortle, Candicorn (FR), Alley Cat (MFR), Strawberry Hatchlings, Moon Rabbit (MFR) |
-| 23:45 | **aIexswrIdd**: Chihuahua | **stella094mar2**: Pom Pom Lemming ×4 |
-| 23:45 | **N0T_ASQ1T**: Frost Dragon (FR), Evil Unicorn (FR), Kangaroo (FR) | **fahrodupencheng**: Giraffe (FR) |
-| 23:45 | **foxxadmier**: Turkey | **gggpppgggppp1**: Pet Handler Pro Certificate |
-| 23:45 | **Superherocorsmique**: Alley Cat | **gggpppgggppp1**: Kitty Biscuit ×3 |
-| 23:45 | **fefepandapro**: Candicorn (MFR), Cabbit (R) | **parfaitsugarruwu**: Siamese Cat (MFR) |
-| 23:45 | **Dima_98909**: Undead Jousting Horse (R) | **keonhoquequito**: Mermicorn (FR) |
-| 23:45 | **awita_92729**: Ram (NFR), Pomeranian (MFR), Slug (M) | **AryaOreoNugget5**: Black Macaque (MFR) |
-| 23:45 | **areezyss**: Ride-A-Pet Potion ×2 | **XSad_CharaX**: Pet Handler Pro Certificate |
-| 23:45 | **SolevaiTvar**: Chocolate Chip Bat Dragon (R) | **xqsli0**: Flaming Fox (MFR), 2022 Birthday 5 Badge |
-| 23:45 | **FACTYOU_55**: Kiwi Kiwi ×3 | **cat_cheek158**: Ride-A-Pet Potion |
-| 23:45 | **Akimeki34**: Retired Egg ×18 | **vnkin_s1**: Squid |
+| 23:55 | **OlesyaCat200**: Thunderfisher (M), Electric Hornet (N) | **ThlsAItAccount**: Ride-A-Pet Potion |
+| 23:55 | **Zzz_64671**: Dango Penguins (MFR), Ride-A-Pet Potion ×2 | **eltigre5141**: Fairy Bat Dragon (FR) |
+| 23:55 | **MLOK_VIP**: Crow (FR) | **C0xrbin**: Siamese Cat (MFR) |
+| 23:55 | **RealRexCrewHHQ709**: Ride-A-Pet Potion | **sologatos16**: Reindeer Dragon ×2 |
+| 23:55 | **Penny_isa2**: Tiny Wings, Pancake Stack, Mermicorn (R) | **terezabatrin**: Goose (R) |
+| 23:55 | **poortorichad0ptme012**: Unicorn Backpack | **Yupiterd**: Ride-A-Pet Potion ×4 |
+| 23:51 | **iixSkullsii**: Fossa (N), Komodo Dragon (N), Chihuahua (N) | **iix_Y4ki**: Snow Leopard (N) |
+| 23:51 | **ratpuppy3339**: Fallow Deer (NR) | **muIadeptt**: Alley Cat (NR), Fallow Deer (R), Ride-A-Pet Potion ×2, Dragonfruit Fox, Koala (NR) |
+| 23:51 | **cazzy123abc**: 2025 Birthday Butterfly (M) | **TrmtheGoat**: Ride-A-Pet Potion |
+| 23:51 | **Hearts4_Cupid66**: Rhino (NR) | **Headless_143**: Pet Handler Pro Certificate ×2 |
+| 23:51 | **C_Darragh123**: Parrot (FR) | **kaylamicmi**: Platypus (MFR), Royal Corgi (MFR), Hare (MFR), Snow Monkey (NFR), Pet Handler Pro Certificate |
+| 23:51 | **C0xrbin**: Haetyphoon (MFR) | **pacifyhersoul**: Candy Hare (MFR) |
+| 23:51 | **EmiXMisty**: Shadow Dragon (FR), Evil Unicorn (FR), Bat Dragon (FR) ×2 | **bob4_boy**: Giraffe (MFR) |
+| 23:51 | **wolfy45788**: Bobageist ×2 | **icecreamprincess1001**: Retired Egg ×4 |
+| 23:51 | **Hobart143**: Mini Pig (FR), Goose (FR), Cabbit (R) | **xxrannaxx2019**: Alpaca (NFR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
