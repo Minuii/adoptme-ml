@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 03:31 UTC by the scrape workflow._
+_Updated 2026-12-12 03:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 03:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 58,527 | 2026-12-12T03:30 |
-| elve | 32 | 66,411 | 2026-12-12T03:30 |
+| amvgg | 32 | 58,916 | 2026-12-12T03:40 |
+| elve | 32 | 66,925 | 2026-12-12T03:40 |
 
-## AMVGG completed trades: 148,815 total
+## AMVGG completed trades: 148,863 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 735 |
+| 2026-12-12 | 783 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 03:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:25 | **puuuurrrraaawww**: Pupcake (N) ×2 | **XxxDonut_queenxxX100**: Eco Natural Earth House |
-| 03:25 | **crack287458**: Ride-A-Pet Potion ×2 | **Bloxybox07**: Reindeer Dragon (N) |
-| 03:25 | **keonhoquequito**: Ride-A-Pet Potion | **PlayOfHappy**: Amethyst Skies Mega Neon Paint |
-| 03:25 | **ur_localstarstrxck**: Frostbite Cub (MFR) | **HOUSEPARTY9809**: Strawberry Hatchlings (FR) |
-| 03:25 | **cheese_ball1433**: Spring Bunny Nose, Ride-A-Pet Potion | **leoo_iiO**: Jousting Horse (R) |
-| 03:25 | **spriybe**: Turtle (NFR) ×2, Fairy Bat Dragon (R) | **lockefoo**: Haetae (FR) |
-| 03:25 | **Black_V1S0R**: Turtle (FR) | **lockefoo**: Mermicorn |
-| 03:25 | **DragonClaw7314**: Arctic Reindeer (NFR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **moff24**: Black-Chested Pheasant (MFR), Rose Dragon (F) |
-| 03:25 | **plebby10**: Chocolate Chip Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR), Fairy Bat Dragon (R) | **helloworld123314**: Strawberry Hatchlings (MFR) |
-| 03:25 | **eltilininsanos3000**: Ostrich ×6 | **plebby10**: Ride-A-Pet Potion |
-| 03:25 | **Dango8113**: Aurora Fox (R) | **Ryoko_TheS1lly**: Pet Handler Pro Certificate ×2 |
-| 03:25 | **karinaomgbarbi**: Frost Dragon (NFR), Crow (FR), Christmas Egg, Pig (R), Cow (FR) | **addmeon_mymain**: Shadow Dragon (FR), Cryptid (FR) |
-| 03:25 | **rostyslavpro666**: Reindeer Dragon ×2 | **ur_localstarstrxck**: Ride-A-Pet Potion |
-| 03:25 | **gianuuu**: Ride-A-Pet Potion | **Qwertyuiop7890880**: Crystal Egg ×18 |
-| 03:25 | **0RizzukuHimdoriya0**: Chameleon ×8 | **Amaya12y**: Ride-A-Pet Potion ×3 |
+| 03:40 | **marcosproxd24140**: Pet Handler Pro Certificate ×9, Ride-A-Pet Potion ×9 | **lockefoo**: Fairy Bat Dragon (FR) |
+| 03:40 | **V31MMVq**: Albino Monkey (NFR) | **Jhonell_ROBLOX**: Tilcayo, Crocodile (R), Meerkat (R), Many Mackerel, Ice Cream Cone Hat |
+| 03:40 | **Yfyhyfi**: Ride-A-Pet Potion, Crab | **Gear_five3DY2**: Ezo Flying Squirrel ×18 |
+| 03:40 | **urfavpaigee6**: Strawberry Hatchlings | **clarisa_may21**: Reindeer Dragon (N) ×3 |
+| 03:40 | **Mar56060**: Grim Dragon, Strawberry Hatchlings ×2, Frost Unicorn, Groundhog (R) | **Layla999_gamer**: Christmas Pudding Pup (MFR) |
+| 03:40 | **Whattimeisoops**: Pink Cat (FR) | **DanielgamerXD125**: Ride-A-Pet Potion ×8 |
+| 03:40 | **Kenzie_kenz140**: Villain Gibbon, Gingerbread Mouse, Floral Eggy, Toucan | **9Bunny6498**: Ezo Flying Squirrel ×9 |
+| 03:40 | **Qu33nDQCrimsonO19932**: Harp Seal (FR), Harp Seal ×3 | **piperthecat90**: Ride-A-Pet Potion ×9 |
+| 03:40 | **Mica6g3**: Ride-A-Pet Potion | **wavehrt**: Sweetheart Rat, Toy Poodle, Winter Fawn, Show Pony, Canadian Goose ×2 |
+| 03:40 | **Hell0_kitty7v7xd**: Copycat | **Lilly_yt126**: Jester Dragon (FR) |
+| 03:40 | **Legion_Army15**: Ezo Flying Squirrel ×18 | **PrincessPowerLolz**: Fly-A-Pet Potion |
+| 03:40 | **za_Donbasss2014**: Pet Handler Pro Certificate | **iamveryniceoms**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 03:40 | **cxXxgisellexX**: Rainbow Maker, Panda (MFR), Ladybug (MFR), Pudding Cat (N), Chocolate Dutch Guinea Pig, Chihuahua (N) | **Kailaffie**: Field Mouse (MFR) |
+| 03:40 | **iiSimply_bear**: Cabbit (R), Slime (MFR), Candicorn, Cattuccino (MFR), Drake (NR), Malaysian Tapir (M), Choco Penguin (MR), Alien Eyes Hat, Cockroach (M), Ghost (M), Hopbop (MR), Bakeneko (M), Rain Hat | **spreenfan_356**: Cryptid (FR) |
+| 03:40 | **URF4VLUM1N3**: Cryptid (FR), Cryptid (R), Moose Calf (MR), Strawberry Tortle, Dragonfruit Fox (N), Dragonfruit Fox | **meisluvadoptme**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
