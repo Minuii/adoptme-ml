@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 04:26 UTC by the scrape workflow._
+_Updated 2026-12-12 04:30 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 04:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 60,511 | 2026-12-12T04:26 |
-| elve | 32 | 68,814 | 2026-12-12T04:25 |
+| amvgg | 32 | 60,682 | 2026-12-12T04:30 |
+| elve | 32 | 68,833 | 2026-12-12T04:30 |
 
-## AMVGG completed trades: 149,011 total
+## AMVGG completed trades: 149,012 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 931 |
+| 2026-12-12 | 932 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,6 +39,7 @@ _Updated 2026-12-12 04:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:30 | **NathanPlayz83**: Flamingo (MFR), Bush Elephant | **ninjalegend894**: Moonbeam Peacock (MFR), Red Dutch Guinea Pig (MFR), Pet Handler Pro Certificate ×2, Ride-A-Pet Potion ×5 |
 | 04:26 | **aiixyq**: Boohoo (MR), Pupcicle (MFR) | **Urfavvbrunette81**: Strawberry Hatchlings (FR) |
 | 04:26 | **GEMYU900**: Strawberry Hatchlings | **amau9009**: Ride-A-Pet Potion ×10 |
 | 04:26 | **WHOISY4NAA**: Tree Kangaroo (FR), German Shepherd (FR), Fly-A-Pet Potion | **Yuki_gamer7u7**: Fallow Deer |
@@ -53,7 +54,6 @@ _Updated 2026-12-12 04:26 UTC by the scrape workflow._
 | 04:21 | **MOONLITSONATA_08**: Strawberry Hatchlings, Pig (R) | **UNPOLLO777_XD**: Kangaroo (FR) |
 | 04:21 | **traumabruises**: Cow Calf ×2, Tarsier ×2 | **Demjoiko7654**: Ride-A-Pet Potion |
 | 04:21 | **traumabruises**: Chihuahua ×5 | **S1noraa**: Ride-A-Pet Potion |
-| 04:15 | **tkmbfr**: Onza (M) | **is_Hector**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
