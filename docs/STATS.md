@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 14:46 UTC by the scrape workflow._
+_Updated 2026-12-12 14:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 14:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 82,716 | 2026-12-12T14:45 |
-| elve | 32 | 94,927 | 2026-12-12T14:46 |
+| amvgg | 32 | 83,099 | 2026-12-12T14:55 |
+| elve | 32 | 95,582 | 2026-12-12T14:55 |
 
-## AMVGG completed trades: 151,522 total
+## AMVGG completed trades: 151,638 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 3,442 |
+| 2026-12-12 | 3,558 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 14:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:41 | **litetita01207**: Hyena (FR) | **OMGYURI_OG**: Arctic Dusk Dragon (FR) |
-| 14:41 | **wsxzzq0**: Arctic Fox (FR), Arctic Fox (R), Ride-A-Pet Potion ×5, Pig (FR) | **luvyerh**: Cow (FR) |
-| 14:41 | **ii_valenO**: Unicorn (MFR), Squid (MFR), Unicorn Horn, Tiny Wings, Sea Slug, Moon Rabbit (MFR), Great Pyrenees (MFR), Strawberry Hatchlings, Harp Seal (NFR) | **lu_veekby**: Cryptid (FR) |
-| 14:41 | **elchris2008**: Crow (FR), Cryptid (FR), Kangaroo (FR) | **LULLABYSAM**: Frost Dragon (FR) |
-| 14:41 | **1qwerty6709**: Strawberry Hatchlings, Pancake Stack | **dReal_Boss**: Tasmanian Devil (MFR) |
-| 14:41 | **Kitxcatzz**: Reindeer Dragon (MR) | **user183847274**: Great Pyrenees (MFR), Frozen Penguin (MFR), Mexican Wolf (M), Poodle (MR) |
-| 14:41 | **Soffiklisochka**: Purrowl (N), Poodle (R), Billy Goat (R), Pomeranian | **morgen67svo**: Ride-A-Pet Potion |
-| 14:41 | **qx1utemyy**: Fly-A-Pet Potion ×2 | **werreriss0**: Pet Handler Pro Certificate ×2 |
-| 14:41 | **realacckeira8v**: Border Collie (R), Shark Puppy (R), White Amazon (NR), Flaming Fox (NFR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **Arcyyicyy**: Strawberry Shortcake Bat Dragon (FR) |
-| 14:36 | **blawziel**: Skelicorn (M), Shetland Pony Dark Brown (M), Pomeranian (M), Orca (M) | **Lightalphawol**: Sheeeeep (FR) |
-| 14:36 | **Baki_bns8**: Crystal Egg ×18 | **getmobilethings**: Reindeer Dragon ×2 |
-| 14:36 | **Night_Crow24**: Kiwi Kiwi ×5 | **himary626**: Fly-A-Pet Potion |
-| 14:36 | **VEGETABLE_42**: Dango Penguins | **Banaconni**: Ride-A-Pet Potion |
-| 14:36 | **lerka4640**: Pig (R), Ride-A-Pet Potion ×2 | **millesww777**: Strawberry Hatchlings (FR) |
-| 14:36 | **adynn12**: Strawberry Hatchlings (N), Arctic Reindeer, Alley Cat (NFR), Sushi Penguin (NR) | **FroggoGranola7330**: Evil Unicorn (FR) |
+| 14:55 | **gaberone1357**: Pig (NFR) | **DioBrando_pidr**: Munchkin Cat (R) ×2 |
+| 14:55 | **Toad_jadon**: Turtle (NFR) | **Artem_21a2**: Alley Cat (MFR) |
+| 14:55 | **sleepy_s0ren**: Owl (FR), Hot Doggo (NFR) | **vanyakokoen**: Mermicorn (MFR) |
+| 14:55 | **sleepy_s0ren**: Owl (FR), Hot Doggo (NFR) | **vanyakokoen**: Mermicorn (MFR) |
+| 14:55 | **klaythomp08**: Copycat (MFR) ×2 | **vanyakokoen**: Winged Tiger (MFR) |
+| 14:55 | **jiwo_o9**: Arctic Reindeer (FR), Elephant (FR), Arctic Fox (R), Ketchup and Mustard Jetpack | **Christopher1213kj**: Hedgehog (FR) |
+| 14:55 | **Odaa12345673**: Ride-A-Pet Potion ×3, Queen Bee (FR), Husky, 2D Kitty | **exceptep**: Wolf (MFR) |
+| 14:55 | **vanyakokoen**: Strawberry Hatchlings, Chick Hat, Strawberry Shortcake Bow | **NatKirby_JDM**: Strawberry Hatchlings |
+| 14:55 | **Oliver20717**: Ride-A-Pet Potion ×17, Pet Handler Pro Certificate | **sleepysmi**: Kangaroo (FR) |
+| 14:55 | **vanyakokoen**: Flower Power Duckling (MFR), Indian Flying Fox (MFR), Indian Flying Fox (MR), Chihuahua (MFR), 2022 Birthday Party Horn, Ice Cream Cone Hat | **arttupppa**: Strawberry Hatchlings ×4, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 14:55 | **KHITTY_BOSS**: Strawberry Hatchlings (FR), Strawberry Hatchlings (R) ×3 | **vanyakokoen**: Strawberry Shortcake Bat Dragon (FR) |
+| 14:55 | **monkeycutebow**: Shadow Dragon (FR) | **rowletgamig**: Parrot (NFR), Parrot (FR), Cow (NFR) |
+| 14:55 | **nickknackks**: Bat Dragon (FR), Shadow Dragon (FR) ×2, Crow (FR), Balloon Unicorn (FR) | **qw_bbl**: Giant Panda (MFR) |
+| 14:55 | **rayseol0101**: Frost Dragon (FR) ×2, Peppermint Penguin | **qw_bbl**: Shadow Dragon (FR) |
+| 14:55 | **ykaylx**: Cryptid (FR) | **Ness_aaa0**: Cabbit (NFR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
