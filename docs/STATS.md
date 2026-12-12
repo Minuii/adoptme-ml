@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 03:16 UTC by the scrape workflow._
+_Updated 2026-12-12 03:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 03:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 58,009 | 2026-12-12T03:15 |
-| elve | 32 | 65,804 | 2026-12-12T03:16 |
+| amvgg | 32 | 58,326 | 2026-12-12T03:25 |
+| elve | 32 | 66,388 | 2026-12-12T03:25 |
 
-## AMVGG completed trades: 148,754 total
+## AMVGG completed trades: 148,815 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 674 |
+| 2026-12-12 | 735 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 03:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:15 | **KittyCipot**: Strawberry Hatchlings, Bready Necklace | **Dede_7dede**: Tiny Wings |
-| 03:15 | **BR0OKBLOODPOP**: Ride-A-Pet Potion | **XAsherDasher**: Crystal Egg ×18 |
-| 03:15 | **Red_suspuicous1**: Giraffe (FR) ×2, Kangaroo (NFR) | **21kStock**: Bat Dragon (FR) |
-| 03:15 | **Desir3dsphinx**: Copycat | **8_lsr**: Reindeer Dragon (N), Reindeer Dragon ×5 |
-| 03:15 | **zinniiiez**: Strawberry Shortcake Bat Dragon (FR), Strawberry Shortcake Bat Dragon (R) | **panch_008**: Cryptid |
-| 03:11 | **qwer_7904**: Chick ×5 | **MINICHIPS2345**: Ride-A-Pet Potion |
-| 03:11 | **N00BLythronax**: Fly-A-Pet Potion | **trustsushi**: Ride-A-Pet Potion ×2 |
-| 03:11 | **hjlgoyyy**: Flamingo | **realsainnee**: Elephant (FR) |
-| 03:11 | **chaecherie**: Scarecrow Cat (M) | **trustsushi**: Fly-A-Pet Potion ×3 |
-| 03:11 | **nico_ffgamer**: Chocolate Chip Bat Dragon (FR) | **Pr3ttyz_Punkx**: Unicorn Horn ×2 |
-| 03:11 | **altgenaratordhc31**: Giant Panda (FR), Chocolate Chip Bat Dragon (FR), Unicorn (MFR), Arctic Fox | **Heyhehe23oi**: Cryptid (NFR) |
-| 03:11 | **HiyoriTG**: Pet Handler Pro Certificate | **asafush333**: Ride-A-Pet Potion ×2 |
-| 03:11 | **dquispe1984**: Copycat (N), Stray Cat Dragon (M), Peachick (M), Therapy Dog (M), Pudding Cat (M), Shiver Wolf (M), Rat (MR) | **C0xrbin**: Strawberry Shortcake Bat Dragon (FR) |
-| 03:11 | **Kikidiyu**: Reindeer Dragon (N) ×3, Reindeer Dragon ×5 | **Noobss_1286**: Crocodile |
-| 03:11 | **AlessandraViviana**: Vampire Dragon | **castle_1372**: Strawberry Hatchlings |
+| 03:25 | **puuuurrrraaawww**: Pupcake (N) ×2 | **XxxDonut_queenxxX100**: Eco Natural Earth House |
+| 03:25 | **crack287458**: Ride-A-Pet Potion ×2 | **Bloxybox07**: Reindeer Dragon (N) |
+| 03:25 | **keonhoquequito**: Ride-A-Pet Potion | **PlayOfHappy**: Amethyst Skies Mega Neon Paint |
+| 03:25 | **ur_localstarstrxck**: Frostbite Cub (MFR) | **HOUSEPARTY9809**: Strawberry Hatchlings (FR) |
+| 03:25 | **cheese_ball1433**: Spring Bunny Nose, Ride-A-Pet Potion | **leoo_iiO**: Jousting Horse (R) |
+| 03:25 | **spriybe**: Turtle (NFR) ×2, Fairy Bat Dragon (R) | **lockefoo**: Haetae (FR) |
+| 03:25 | **Black_V1S0R**: Turtle (FR) | **lockefoo**: Mermicorn |
+| 03:25 | **DragonClaw7314**: Arctic Reindeer (NFR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **moff24**: Black-Chested Pheasant (MFR), Rose Dragon (F) |
+| 03:25 | **plebby10**: Chocolate Chip Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR), Fairy Bat Dragon (R) | **helloworld123314**: Strawberry Hatchlings (MFR) |
+| 03:25 | **eltilininsanos3000**: Ostrich ×6 | **plebby10**: Ride-A-Pet Potion |
+| 03:25 | **Dango8113**: Aurora Fox (R) | **Ryoko_TheS1lly**: Pet Handler Pro Certificate ×2 |
+| 03:25 | **karinaomgbarbi**: Frost Dragon (NFR), Crow (FR), Christmas Egg, Pig (R), Cow (FR) | **addmeon_mymain**: Shadow Dragon (FR), Cryptid (FR) |
+| 03:25 | **rostyslavpro666**: Reindeer Dragon ×2 | **ur_localstarstrxck**: Ride-A-Pet Potion |
+| 03:25 | **gianuuu**: Ride-A-Pet Potion | **Qwertyuiop7890880**: Crystal Egg ×18 |
+| 03:25 | **0RizzukuHimdoriya0**: Chameleon ×8 | **Amaya12y**: Ride-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
