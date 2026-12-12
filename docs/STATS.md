@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 05:11 UTC by the scrape workflow._
+_Updated 2026-12-12 05:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 05:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 62,053 | 2026-12-12T05:11 |
-| elve | 32 | 70,524 | 2026-12-12T05:10 |
+| amvgg | 32 | 62,220 | 2026-12-12T05:15 |
+| elve | 32 | 70,558 | 2026-12-12T05:16 |
 
-## AMVGG completed trades: 149,148 total
+## AMVGG completed trades: 149,176 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 1,068 |
+| 2026-12-12 | 1,096 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 05:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:11 | **Klim_mons**: Ride-A-Pet Potion ×2 | **udyey2u**: Reindeer Dragon (N) |
-| 05:11 | **delreydiaries**: Strawberry Penguin (MFR), Albino Monkey (FR), Bunny Swirl (MFR), Castle Hermit Crab (N) | **NathanPlayz83**: Siamese Cat (MFR) |
-| 05:11 | **CloakClover8169**: Winter Buck (NR) | **tupeIaje**: Fly-A-Pet Potion |
-| 05:11 | **NoobToNorthernLands**: Fly-A-Pet Potion ×5 | **dashadkm**: Tortoiseshell Guinea Pig |
-| 05:11 | **kkh21700**: Fly-A-Pet Potion | **123Itz_Charlotte**: Pom Pom Lemming ×18 |
-| 05:11 | **Dilara_67826**: Fly-A-Pet Potion ×9 | **carlkilling**: Bush Elephant (FR) |
-| 05:11 | **nazanin_201**: Silly Duck (NFR), Ice Cream Cone Hat, Rain Hat | **iaMatthieu1**: Tilcayo (R) |
-| 05:11 | **Chossaae**: Sushi Penguin, Emberlight | **AvaNari2010**: Chocolate Dutch Guinea Pig |
-| 05:11 | **loggtigercute**: Ride-A-Pet Potion ×18 | **uskewjjw**: Bush Elephant (FR) |
-| 05:11 | **Roblox917634**: Arctic Dusk Dragon (MFR) | **Lera7egiw**: Chocolate Chip Bat Dragon (FR) |
-| 05:11 | **xezviii**: Strawberry Tortle (N), Strawberry Tortle, Dango Penguins (MFR) | **kaylamicmi**: Rainbow Maker, Spring Bunny Hood ×2 |
-| 05:11 | **Badbarbie123412**: Count Slothula | **xaoichaanx**: Crystal Egg ×6 |
-| 05:11 | **Lynn_kyu**: Stygian Owl ×18 | **Zranoob**: Dimension Drifter |
-| 05:11 | **realsainnee**: Flamingo, Snowshoe Hare (N), Pom Pom Lemming (N) | **trecnor**: Kangaroo (FR) |
-| 05:06 | **Aiziee000**: Christmas Pudding Pup ×8, Bauble Buddies (MR), Kangaroo (FR), Crocodile (FR), Arctic Fox ×2, Goat | **amiaaaa20**: Copycat (MFR) |
+| 05:15 | **Nugget_Courtnee**: Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (FR), Chocolate Chip Bat Dragon (R), Strawberry Shortcake Bat Dragon (FR) | **dayum12331**: Owl (FR) |
+| 05:15 | **NotLiz_sky**: Bakeneko (MFR), Ribbon Seal (N), Black-Footed Ferret (N) | **Chuyaria3**: Spring Bunny Hood |
+| 05:15 | **human4691236**: Strawberry Shortcake Bat Dragon (FR) ×4, Arctic Reindeer (FR), Giant Panda, Cow (FR), Fairy Bat Dragon (FR), Siamese Cat (R) | **chaxvznn**: African Wild Dog (NFR) |
+| 05:15 | **lovinqmandi**: Arctic Reindeer (MFR), Owl (FR), Chocolate Chip Bat Dragon (FR), Groundhog | **anayrp**: Frost Dragon (FR) ×2 |
+| 05:15 | **pyonyo1130**: Hare (R), Ghost Bunny (R) | **Diec19Nuevec**: Ezo Flying Squirrel (M) ×2 |
+| 05:15 | **XDCookie234**: Glormy Dolphin (N) | **nasoc93**: Ride-A-Pet Potion |
+| 05:15 | **it_isMushu**: Ride-A-Pet Potion | **meller_salltt**: Castle Hermit Crab ×2 |
+| 05:15 | **Somebunniii**: Goose (FR), Cabbit (FR) ×2, Munchkin Cat (NR), Alpaca (R) | **yuri_dragon32**: Giant Panda (FR), Sugar Glider (FR) |
+| 05:15 | **00iAngell**: Peppermint Penguin (R) | **taeway2cool**: Dragonfruit Fox (MFR), Spring Bunny Hood |
+| 05:15 | **Hearts4_Cupid66**: Catte (M) | **SxinttV1mp**: Reindeer Dragon ×8 |
+| 05:15 | **Kittycuty26**: Unicorn (R) | **deadlylifty**: Reindeer Dragon ×2 |
+| 05:15 | **xjamiebond**: Jester Dragon (FR), Ride-A-Pet Potion ×2 | **amau9009**: King Bee (MFR) |
+| 05:15 | **Yakubiso**: Polar Bear (MFR) | **C0xrbin**: Strawberry Shortcake Bat Dragon (FR) |
+| 05:15 | **Juanilacks**: Nebula Snake (N) | **Arenvey**: Catte |
+| 05:15 | **Lvrsbrii**: 2022 Birthday Cake, Fly-A-Pet Potion, Ride-A-Pet Potion, Spring Bunny Feet | **idarealbunny**: Harp Seal (MFR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
