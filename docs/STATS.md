@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 09:25 UTC by the scrape workflow._
+_Updated 2026-12-12 09:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 09:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 70,981 | 2026-12-12T09:25 |
-| elve | 32 | 81,253 | 2026-12-12T09:25 |
+| amvgg | 32 | 71,157 | 2026-12-12T09:30 |
+| elve | 32 | 81,267 | 2026-12-12T09:30 |
 
-## AMVGG completed trades: 150,002 total
+## AMVGG completed trades: 150,022 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 1,922 |
+| 2026-12-12 | 1,942 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 09:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:25 | **PARAZITKA14888**: Ride-A-Pet Potion ×13 | **xilawn2023**: Fly-A-Pet Potion ×7 |
-| 09:25 | **Abilka_lololoshka2**: Kangaroo (R) | **Cowa_437**: Candicorn, Fly-A-Pet Potion |
-| 09:25 | **The_Mery24**: Dragonfly ×2, Pain au Chat ×2, Hooray, Pomeranian ×2, Australian Kelpie, Retired Egg | **N0ELSV1BE**: Ride-A-Pet Potion |
-| 09:25 | **123LoKe321lol**: Arctic Reindeer (FR), Candicorn (R), Ride-A-Pet Potion ×2 | **himTRADER1s**: Cow, Peppermint Penguin (R) |
-| 09:25 | **klaythomp08**: Pig (MFR), Irish Setter (M), Shih Tzu (M) | **yagami_light171**: Cow, Cow (R) |
-| 09:25 | **Mashaismybest**: Candicorn, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **DataRovel**: Flamingo (R) |
-| 09:25 | **viktoriapotrivay**: Lunar White Tiger, Dragon, Winter Fawn, Orca, Pomeranian, Shetland Pony Dark Brown, Chestnut Glyptodon, Black Rhino, Black-Footed Ferret, Ox, Boohoo, Thunderfisher ×2, Toucan, Shih Tzu, Pangolin, Red Panda ×2 | **Dorss_love19**: Ride-A-Pet Potion |
-| 09:25 | **Mashaismybest**: Candicorn, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **DataRovel**: Flamingo (R) |
-| 09:25 | **ZafiY_hay**: Strawberry Shortcake Bat Dragon (NFR), Hedgehog (FR) | **xSTRESSGiGANTiNx**: Evil Unicorn (NFR) |
-| 09:25 | **FlyToTheSaturn**: Easter 2020 Egg ×4, Mythic Egg, Golden Egg, Endangered Egg ×9, Royal Egg ×3 | **h4_cd**: Fly-A-Pet Potion ×3 |
-| 09:20 | **kaidobson12**: Dragonfruit Fox ×5 | **Adopt_LAFI**: Strawberry Penguin |
-| 09:20 | **sugaraxoltlover**: Tasmanian Devil (MFR) | **Cat_Dog866**: Toaster Hat |
-| 09:20 | **444_asleep**: Alpaca (R) | **LeedleX_X**: 2022 Birthday Party Hat, Vanilla Penguin (N), Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×2 |
-| 09:20 | **kgiaiwi**: Fairy Bat Dragon (FR) ×2 | **sirnasikkedioz**: Cow (FR), Blue Dog (FR), Ride-A-Pet Potion ×4 |
-| 09:20 | **Baki_bns8**: Crystal Egg ×18 | **DumbBlocky**: Reindeer Dragon ×2 |
+| 09:30 | **Polinamasha123**: Strawberry Hatchlings | **YOU568CAT**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6 |
+| 09:30 | **Scphiaaxbxdcr**: 2022 Birthday Cake, Chocolate Dutch Guinea Pig, Dragonfruit Fox, Fly-A-Pet Potion ×5, Puffer Fish | **spacekitten163**: Cabbit |
+| 09:30 | **SomeoneIsGab12**: Snowshoe Hare ×4 | **phuongbons4**: Crystal Egg ×5 |
+| 09:30 | **sleepy_s0ren**: Strawberry Tortle (R) | **Bellbunny223ily**: Rain Cloud Hat |
+| 09:30 | **Piffy4653**: Strawberry Hatchlings (R) | **Bellbunny223ily**: Candicorn (FR) |
+| 09:30 | **werreriss0**: Harp Seal | **spacekitten163**: Fly-A-Pet Potion |
+| 09:30 | **Tyty81891**: Pet Handler Pro Certificate, Admin Abuse Egg ×3 | **123LoKe321lol**: Ride-A-Pet Potion ×2 |
+| 09:30 | **josias166**: Retired Egg ×18 | **Bellbunny223ily**: Soccer Stadium |
+| 09:30 | **Personmimi**: Reindeer Dragon, Pom Pom Lemming ×4 | **hkjdgkvjvjcgs**: Ride-A-Pet Potion |
+| 09:30 | **DeyzziXD**: Frosty Glow Mega Neon Paint | **C0PHYAK**: Ride-A-Pet Potion |
+| 09:30 | **dream_smp001**: Strawberry Hatchlings (R), Strawberry Hatchlings ×3, Ride-A-Pet Potion ×2, Reindeer (FR) | **Fedukova777**: Goose (FR) |
+| 09:30 | **Vika_666878**: Winter Fawn (M) | **user444sh**: Fly-A-Pet Potion |
+| 09:30 | **sof_gygy**: Snow Owl (NFR) | **afissamuzfirah**: Fly-A-Pet Potion ×2 |
+| 09:30 | **myipdk**: Purple Heart Glasses | **RobWOLF36loxa**: Elf Bandana |
+| 09:30 | **Cowboy_thatsme**: Dragonfruit Fox (NFR), Dragonfruit Fox (N), Dragonfruit Fox ×8, Brown Springer Spaniel | **shesheshy**: Dragonfruit Fox (MFR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
