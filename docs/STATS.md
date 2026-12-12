@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 11:56 UTC by the scrape workflow._
+_Updated 2026-12-12 12:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 11:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 76,516 | 2026-12-12T11:55 |
-| elve | 32 | 87,818 | 2026-12-12T11:55 |
+| amvgg | 32 | 76,681 | 2026-12-12T12:00 |
+| elve | 32 | 87,887 | 2026-12-12T12:01 |
 
-## AMVGG completed trades: 150,623 total
+## AMVGG completed trades: 150,653 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 2,543 |
+| 2026-12-12 | 2,573 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 11:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:51 | **Noob12368f**: 2022 Birthday Cake, Rain Cloud Hat, Alien Eyes Hat, Punk Pony ×4, Yellow Instant Camera, Unfortunate Eyelashes, Rotating Periscope | **lovelydo3eyes**: Goose (FR) |
-| 11:51 | **qwelxzz**: Mini Pig (R), Cabbit (R), Munchkin Cat (R), Ride-A-Pet Potion ×6, Fly-A-Pet Potion | **vera_pros**: Cryptid |
-| 11:51 | **Alisalolb0**: Ride-A-Pet Potion ×3, Hare | **fox_100l**: Pancake Stack, Spring Bunny Feet |
-| 11:51 | **RatFire1461**: Ride-A-Pet Potion | **sunflower_ak**: Reindeer Dragon ×3 |
-| 11:51 | **Yasmimriby**: Fairy Bat Dragon (FR) ×2, Border Collie, Glider | **Erenjeager_50**: Fairy Bat Dragon (NFR) |
-| 11:51 | **Night_Crow24**: Kiwi Kiwi ×3 | **timaiot**: Ride-A-Pet Potion |
-| 11:51 | **136t2**: Crocodile (FR), Jester Dragon (FR) | **astra_ww8**: Kangaroo (R) |
-| 11:51 | **unilums**: Fly-A-Pet Potion | **hiscutesy**: Pet Handler Pro Certificate |
-| 11:51 | **deadlylifty**: Ride-A-Pet Potion | **sunflower_ak**: Reindeer Dragon ×3 |
-| 11:51 | **cookie90747**: Turtle (NFR), Turtle (FR), Siamese Cat (FR), Goat (NFR), Candicorn (FR), Ride-A-Pet Potion ×10 | **kittycutecat11130**: Crow (FR) |
-| 11:51 | **RitaLox_010**: Mochi Meow, Gold Mahi Mahi, Fire Foal ×3, Aye Aye (N), Black-Footed Ferret (N), Royal Egg ×4, Pangolin, Black Rhino (N), Indian Leopard | **Loveee270510**: Snowshoe Hare ×7 |
-| 11:51 | **reaper_pickles**: Blue Boohoo Mega Neon Paint, Rose Quartz Glow Mega Neon Paint | **BrooklynToxicGam3r**: Ride-A-Pet Potion |
-| 11:51 | **muniradypa**: Zombie Chick (N) ×3 | **ReoPoji**: Ride-A-Pet Potion |
-| 11:51 | **marketkaaa_11**: Ginger Cat ×4, Royal Egg ×2 | **Lolzz_194**: Ginger Cat (N) |
-| 11:51 | **Olimp090**: Ride-A-Pet Potion ×2 | **Nichtdu085**: Reindeer Dragon (N) |
+| 12:00 | **Night_Crow24**: Kiwi Kiwi ×3 | **Lucky_princses**: Ride-A-Pet Potion |
+| 12:00 | **NotSweatyOnion**: Woolly Mammoth (N), Shetland Pony Dark Brown (N), Golden Albatross (R), Chocolate Chow-Chow, Skelicorn (N), Zodiac Minion Chick (N), Zodiac Minion Chick ×3, Magma Snail (R), Lunar Ox (N), Chipmunk, Monkey (NR) | **Pashok_q**: Ride-A-Pet Potion ×6 |
+| 12:00 | **Quizzaff**: Cow (R), Partridge (N) | **Rryiiaaaoo**: Cabbit (R) |
+| 12:00 | **Anna_roblox2340**: Reindeer Dragon | **yanaunicorn_23**: Admin Abuse Egg ×12 |
+| 12:00 | **7lynz2**: Boohoo (M) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 12:00 | **wuwsweet**: Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate | **astra_ww8**: Jester Dragon (FR) |
+| 12:00 | **Gxft_ofDestruction**: Turtle (NFR), Turtle (FR), Kangaroo (NFR) ×2, Kangaroo (NR), Candicorn (NR), Jester Dragon (NFR), S'mores Raccoon (MFR), Cerberus (NFR), Shark (NFR) | **kittycutecat11130**: Frost Dragon (FR) |
+| 12:00 | **Evelina22super**: Ride-A-Pet Potion | **ALTUSHKA_80**: Dango Penguins |
+| 12:00 | **mar1aaxxx**: Ride-A-Pet Potion | **sailthehighsea**: Ezo Flying Squirrel ×18 |
+| 12:00 | **shyfaint**: Flash Weasel ×5 | **uianshu**: Strawberry Hatchlings |
+| 12:00 | **eulien_37**: Fool Egg | **Gnkhfcd**: Teddy Bear Friend (M) ×2 |
+| 12:00 | **AlphaTaToxicv1047**: Grim Dragon, Ride-A-Pet Potion ×3 | **md5scPlu45**: Strawberry Hatchlings ×2 |
+| 12:00 | **Mal_lyalyalya**: Arctic Reindeer (FR) | **xxjohnjokexx**: Kangaroo (FR), Munchkin Cat (R), Ride-A-Pet Potion, Elephant (FR), Fly-A-Pet Potion |
+| 12:00 | **hartwell1312**: Copycat (N), Admin Vision Cap, Flower Beret, Gold Fairy Crown, Burger Bun Hat | **Quizzaff**: Tilcayo, Munchkin Cat |
+| 12:00 | **Merlimrs**: Pain au Chat (N), Astronaut Gorilla | **MakylaThePandaLover**: Spring Bunny Nose |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
