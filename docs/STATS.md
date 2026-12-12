@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 19:11 UTC by the scrape workflow._
+_Updated 2026-12-12 19:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 19:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 92,866 | 2026-12-12T19:11 |
-| elve | 32 | 106,733 | 2026-12-12T19:10 |
+| amvgg | 32 | 93,073 | 2026-12-12T19:15 |
+| elve | 32 | 106,790 | 2026-12-12T19:16 |
 
-## AMVGG completed trades: 153,245 total
+## AMVGG completed trades: 153,325 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 5,165 |
+| 2026-12-12 | 5,245 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 19:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:06 | **lwoverboyn**: Binturong (MFR), Frostbite Cub (MR) | **starbugz2**: Dango Penguins (MFR) |
-| 19:06 | **Mal_lyalyalya**: Fly-A-Pet Potion ×13 | **add1wxDDD**: Fairy Bat Dragon (FR) |
-| 19:06 | **Sarancha899**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×2, Skelicorn (NF), Thunderfisher (M) | **coloma1000_7**: Crocodile (FR) |
-| 19:06 | **Fi0nka_GAi**: Field Mouse (NR), Phoenix, Aye Aye (N), Beaver (N) | **Lina_CAXAP**: Fallow Deer (NR) |
-| 19:06 | **Vale4ka_381**: Thunderfisher (M), Purrowl | **Popa_love40**: Ride-A-Pet Potion |
-| 19:06 | **lkmkhhj**: Ride-A-Pet Potion ×2 | **krimpriiz**: Flash Weasel |
-| 19:06 | **ADOPTME_TRADE596**: Giraffe (FR) | **ArdaEOYT**: Peppermint Penguin (MFR), Rain Cloud Hat, Border Collie (R) |
-| 19:06 | **Izack_575**: Milk Choccybunny (M), Black Chow-Chow, Peachick (N), Pilot Gull (N), Monkey, Wyvern | **Angela019291**: Fly-A-Pet Potion |
-| 19:06 | **xXHope_notxX**: Ride-A-Pet Potion ×4 | **Night_Fr0st464**: Reindeer Dragon ×8 |
-| 19:00 | **cheesecutter7**: Copycat (R), Ram, Happy Duckling (R), Brown Springer Spaniel ×2, Water Rabbit, Ride-A-Pet Potion | **bhonethith342**: Tiny Wings |
-| 19:00 | **bhonethith342**: Rose Dragon (R) | **24hrsFRturtle**: Coyote (M) |
-| 19:00 | **N0VIXXI**: Fly-A-Pet Potion ×5 | **Veter_Okey14**: Strawberry Hatchlings |
-| 19:00 | **Cute_EnotikUwU**: Dotted Eggy (M), Ride-A-Pet Potion ×2, Flower Beret | **Tree092109**: Fly-A-Pet Potion ×2 |
-| 19:00 | **LuvvsEmery**: Water Moon Bear (M), Arctic Hare (M), Stray Cat Dragon (M), Dire Wolf (M) | **246808532olp**: Strawberry Hatchlings |
-| 19:00 | **WeArentLiving**: Candicorn, Cotton Candy Hat | **M1cahsWRLD**: Burger Bear (M), Pupcake (M) |
+| 19:15 | **seashellseaaa**: Chocolate Dutch Guinea Pig (MFR), Brown Springer Spaniel (MR) | **Addmymainacc121**: Strawberry Shortcake Bat Dragon (FR), Sprout Snail, Chihuahua |
+| 19:15 | **Nevaeh_ina**: Ride-A-Pet Potion | **Funjimmyghjplays**: Reindeer Dragon ×2 |
+| 19:15 | **Dyra_228050**: Goose (R), Cow (R), Turtle (FR) | **rowletgamig**: Evil Unicorn (FR) |
+| 19:15 | **ethernalgrave**: Reindeer Dragon ×2 | **maplesinautumn**: Ride-A-Pet Potion |
+| 19:15 | **FlyToTheSaturn**: Monkey ×4, Bandicoot ×5, Dingo ×5, Seahorse, Stingray ×3 | **nicolasrestre1**: Ride-A-Pet Potion |
+| 19:15 | **ethernalgrave**: Reindeer Dragon ×4 | **maplesinautumn**: Ride-A-Pet Potion ×2 |
+| 19:15 | **Lorraine_thepopgirl**: Dalmatian (FR) ×2, Tortoiseshell Guinea Pig (R) | **LxckeHeart**: Turtle (NFR), Halo, 2022 Birthday Cake, Unicorn Horn |
+| 19:15 | **v3esoul**: Stegosaurus, Kirin (N), Strawberry Hat | **sjkshwiei**: Ride-A-Pet Potion |
+| 19:15 | **Boypizza132**: Cabbit (R) | **xR0S4Xx**: Munchkin Cat (R), Turtle, Ride-A-Pet Potion |
+| 19:15 | **Imdelulu120**: Fly-A-Pet Potion | **cheese_swirlli**: Snowshoe Hare ×15 |
+| 19:15 | **nxdeio**: Turtle (FR), Ride-A-Pet Potion ×2 | **Littlebob_31**: Kangaroo (FR), Arctic Fox (R) |
+| 19:15 | **jayden190614**: Chocolate Chip Bat Dragon (MFR), Lion (FR) | **khyoon0210**: Giraffe (FR) |
+| 19:15 | **aanngelicss**: Ghost Bunny (R), White Chef Hat | **har_uuk**: Snowshoe Hare ×12 |
+| 19:15 | **Pasq_nl**: Ride-A-Pet Potion ×4 | **preppi268**: Pupcicle ×4 |
+| 19:15 | **DemiRoseC**: Cozy Cabin | **binx1s_mean**: Strawberry Tortle |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
