@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 20:11 UTC by the scrape workflow._
+_Updated 2026-12-12 20:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 20:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 95,170 | 2026-12-12T20:11 |
-| elve | 32 | 109,642 | 2026-12-12T20:10 |
+| amvgg | 32 | 95,384 | 2026-12-12T20:15 |
+| elve | 32 | 109,699 | 2026-12-12T20:16 |
 
-## AMVGG completed trades: 153,649 total
+## AMVGG completed trades: 153,651 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 5,569 |
+| 2026-12-12 | 5,571 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,6 +39,8 @@ _Updated 2026-12-12 20:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 20:15 | **Mnryyrm**: Turtle (FR) | **AD0RBSMARI**: Fairy Bat Dragon (FR) |
+| 20:15 | **xXStxr_PlanetxX**: Crimson Cape, Clumpty ×2, Pinkypillar, Retired Egg, Yellow Designer Backpack | **itadoriyuuji_777**: Gorilla |
 | 20:11 | **cutearceny**: Pupcicle | **5ii5tthnrhhn**: Unfortunate Eyelashes |
 | 20:11 | **lesasham1**: Axolotl (NFR) | **CandyXXBloxyFam**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
 | 20:11 | **Juwp1t3r**: Pupcake (NR) | **Slylaaw**: Reindeer Dragon (N) |
@@ -52,8 +54,6 @@ _Updated 2026-12-12 20:11 UTC by the scrape workflow._
 | 20:11 | **4l3x_2025**: Chocolate Dutch Guinea Pig (MR) | **marchthenewest**: Dragonfruit Fox (MFR) |
 | 20:11 | **Loveee270510**: Ride-A-Pet Potion, Fly-A-Pet Potion ×3, Pet Handler Pro Certificate ×2 | **v6mpireeee**: Arctic Fox (FR) |
 | 20:11 | **Yourlocal_happykid0**: Ride-A-Pet Potion | **FDTJuan**: Ezo Flying Squirrel ×18 |
-| 20:11 | **Jjaylife4565**: Frost Dragon (FR), Evil Unicorn (FR), Happy Clam (MFR), Puffer Fish (MFR), Mule (MFR), Winged Tiger (FR), Bunny Swirl (M), Pig | **sigmaizzmailovvvv2**: Owl (NFR) |
-| 20:11 | **UnikittyQwQ_l**: Ride-A-Pet Potion | **Lera_Topxic**: Dango Penguins |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
