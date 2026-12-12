@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 06:31 UTC by the scrape workflow._
+_Updated 2026-12-12 06:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 06:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 64,745 | 2026-12-12T06:30 |
-| elve | 32 | 73,548 | 2026-12-12T06:30 |
+| amvgg | 32 | 65,084 | 2026-12-12T06:40 |
+| elve | 32 | 74,154 | 2026-12-12T06:40 |
 
-## AMVGG completed trades: 149,413 total
+## AMVGG completed trades: 149,424 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 1,333 |
+| 2026-12-12 | 1,344 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 06:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:40 | **Alina_02445**: Jekyll Hydra Animated Sticker, Frostbite Bear and Cub Animated Sticker | **Whatisgood212**: Bakeneko (M), Pancake Stack, Ride-A-Pet Potion |
+| 06:40 | **twy_lx**: Peacock, Snowman | **getsdar**: Ride-A-Pet Potion |
+| 06:40 | **wolfish53**: Snowshoe Hare ×16 | **Chase_34796**: Ride-A-Pet Potion |
+| 06:40 | **mewdiekd**: Burger Bear | **WERTEKS_BLOOD**: Catte |
+| 06:40 | **mamut_524**: Elephant (FR), Giant Anteater (NFR) | **kotenokoops**: Elephant (NFR), Tortuga de la Isla |
+| 06:40 | **sadlostbunnie**: Teddy Bear Friend (M) ×2 | **Paifrennnn**: Ride-A-Pet Potion |
+| 06:40 | **lisalixzahablueback**: Kelp Raider, Angus Cow, Angus Calf, Orange Betta Fish, Hooray, Tree Sasquatch, Emu, Bandicoot, Mosquito, Pterodactyl, Mighty Haetyphoon Animated Sticker | **Cloudyxxspring**: Ride-A-Pet Potion |
+| 06:40 | **ILUV_CH0C0**: Sugar Glider (MFR), 2022 Birthday Party Horn | **deathhrosee**: Goose (R), Cabbit (R), Mini Pig (N), Parrot (FR) |
+| 06:40 | **isabelle757683**: Mini Pig | **Sosoooosososs**: Cow (FR), Arctic Fox (FR), Ride-A-Pet Potion |
+| 06:40 | **Catzini_1**: Blazing Lion (FR) | **ILUV_CH0C0**: Candicorn (MFR) |
+| 06:40 | **Baldyellowwoman**: Happy Clam (MFR), Sheeeeep (N), Spring Bunny Hood, Fly-A-Pet Potion, Hare | **ILUV_CH0C0**: Sugar Glider (NFR) |
 | 06:30 | **LucaG9999**: Parrot (FR) | **weerboi3**: Cow (R), Cabbit (R), Candyfloss Chick (FR), Werewolf (FR), Crocodile (FR), Winged Tiger (FR), Strawberry Hatchlings ×3, Cupid Dragon (FR), Matcha Cat (FR), Fly-A-Pet Potion |
 | 06:30 | **010212Rebecca**: Frost Dragon (NR), Giraffe | **Gon_freeecsssss**: Bat Dragon (FR), Goose (FR), Ride-A-Pet Potion |
 | 06:30 | **Yiju0225**: Bunny Ear Tiara ×6 | **rayofsunsean**: Ride-A-Pet Potion |
 | 06:30 | **Baddiebadussey**: Tortuga de la Isla (R) | **rayofsunsean**: Haetyphoon, Hooray |
-| 06:30 | **RyukkHolder**: Balloon Unicorn, Ride-A-Pet Potion, Horse | **rayofsunsean**: Balloon Unicorn (FR) |
-| 06:30 | **Ynxds**: Parrot (FR), Alpaca (FR), Pet Handler Pro Certificate ×2 | **Katya_fruis**: Owl (FR) |
-| 06:30 | **stringby**: Polar Bear (MFR), Red Dutch Guinea Pig (NR), Fly-A-Pet Potion | **playpretend2**: Red Dutch Guinea Pig (MFR) |
-| 06:30 | **Reset40437434**: Strawberry Shortcake Bat Dragon (FR), Fairy Bat Dragon (FR), Turtle, Apple Owl (N), Ride-A-Pet Potion ×2 | **Love4simulatorgams**: Cryptid (FR) |
-| 06:30 | **swirlsfawn**: Strawberry Hatchlings, Pangolin (N) | **kiranasablitaxx**: Strawberry Hatchlings |
-| 06:30 | **talal2006q8**: Bat Dragon (FR), Strawberry Hatchlings | **JDTHEGOAT12349**: Owl (NFR), Parrot (NFR) |
-| 06:30 | **w6lio**: Pandaguin Glooptodog (N), Blue Cat (N), Camel (N), Metal Ox, Golden Unicorn, Ezo Flying Squirrel, Bobageist, Purrowl ×2, Hydra | **TheEndlessFlower**: Ride-A-Pet Potion |
-| 06:30 | **chrisslayer1000**: Bat Dragon (FR), Evil Unicorn | **MissKuromiMelody**: Shadow Dragon (FR), Crow (NFR) |
-| 06:30 | **lkmsdfw**: Hedgehog (FR) | **Urfavorite1225**: Pig (NFR), Candyfloss Chick (FR), Shark Puppy, Arctic Fox (FR) |
-| 06:30 | **avervuu**: Undead Jousting Horse (FR) | **weerboi3**: Tilcayo ×2 |
-| 06:30 | **u1zn07w**: Ride-A-Pet Potion | **Xxrosegirl130_40**: Reindeer Dragon ×2 |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
