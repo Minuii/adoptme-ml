@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 11:46 UTC by the scrape workflow._
+_Updated 2026-12-12 11:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 11:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 76,140 | 2026-12-12T11:45 |
-| elve | 32 | 87,223 | 2026-12-12T11:46 |
+| amvgg | 32 | 76,516 | 2026-12-12T11:55 |
+| elve | 32 | 87,818 | 2026-12-12T11:55 |
 
-## AMVGG completed trades: 150,600 total
+## AMVGG completed trades: 150,623 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 2,520 |
+| 2026-12-12 | 2,543 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 11:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:45 | **teshi_saur0**: Ride-A-Pet Potion, Snowshoe Hare | **Willowstorm_WaCa**: Chihuahua (N) |
-| 11:45 | **ii_xcupid**: Hedgehog (FR) | **Lim_Mellon**: Jester Dragon (MFR) |
-| 11:45 | **AyiGamerUwu**: Gemstone Egg | **Zusik_40**: Triple Stroller, Hatched Egg Stroller, High Heel Stroller |
-| 11:45 | **BR0OKBLOODPOP**: Hooray ×3, Paint Sealer ×3 | **blue_iceygirl1**: Ride-A-Pet Potion |
-| 11:45 | **ChallengeTO_5k**: Reindeer Dragon ×2 | **Adoptmealtaccou_nt0**: Ride-A-Pet Potion |
-| 11:45 | **euyd0**: Tree Frog (M), 2026 Birthday Butterfly (M) | **OwlJuicy**: Ride-A-Pet Potion |
-| 11:45 | **JuliaJull6**: Elephant, Puffin (FR), Red Dutch Guinea Pig (N), Pupcake (MR), Banana Hat, Magpie (M) | **violencesoul**: Goose (FR) |
-| 11:45 | **hmmmmwasup**: Ride-A-Pet Potion | **Souharik_9**: Reindeer Dragon ×4 |
-| 11:45 | **Dasha_567495**: Ride-A-Pet Potion | **xqeekz**: Buttoned Ushanka, Red & Yellow Beads, Bone Wings, Candy Cane (Pet Wear) |
-| 11:45 | **Lda280**: Diamond Hummingbird, Unicorn (R), Kitty Biscuit ×2, Red Dutch Guinea Pig ×2, Naughty Mistletroll, Majestic Pony (R), Black-Chested Pheasant, Diamond Butterfly (FR), Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **Adopteme5312**: Candyfloss Chick (FR), Strawberry Tortle (R), Royal Mistletroll, Strawberry Hatchlings ×2, Frostbite Bear, Mechapup (R) |
-| 11:45 | **Lauricx1244**: Crocodile, Ride-A-Pet Potion | **Melyna_mely1231**: Unicorn (MFR) |
-| 11:45 | **pix3l_B3rry8730**: Reindeer Dragon ×2 | **sjkshwiei**: Ride-A-Pet Potion |
-| 11:45 | **xymaddyxo**: Caterpillar (NFR), Spring Bunny Nose, Spring Bunny Feet, Burger Boots | **tsitp_secret**: Bush Elephant (NFR) |
-| 11:45 | **Poor_toRiichuwu**: Caelum Cervi (FR) | **BverlyBlue**: Fly-A-Pet Potion ×4 |
-| 11:45 | **auxitalia**: Cow (FR), Turtle (FR), Burger Bear (MFR), Bunny Swirl (MR), Tarsier (MR), Chocolate Dutch Guinea Pig (NR) ×2, Pet Handler Pro Certificate ×5, River Otter (M), Badger (M), Oakee (M), Samoyed (N), St Bernard (R) ×2 | **itss_Polinchik**: Strawberry Shortcake Bat Dragon (NFR) |
+| 11:51 | **Noob12368f**: 2022 Birthday Cake, Rain Cloud Hat, Alien Eyes Hat, Punk Pony ×4, Yellow Instant Camera, Unfortunate Eyelashes, Rotating Periscope | **lovelydo3eyes**: Goose (FR) |
+| 11:51 | **qwelxzz**: Mini Pig (R), Cabbit (R), Munchkin Cat (R), Ride-A-Pet Potion ×6, Fly-A-Pet Potion | **vera_pros**: Cryptid |
+| 11:51 | **Alisalolb0**: Ride-A-Pet Potion ×3, Hare | **fox_100l**: Pancake Stack, Spring Bunny Feet |
+| 11:51 | **RatFire1461**: Ride-A-Pet Potion | **sunflower_ak**: Reindeer Dragon ×3 |
+| 11:51 | **Yasmimriby**: Fairy Bat Dragon (FR) ×2, Border Collie, Glider | **Erenjeager_50**: Fairy Bat Dragon (NFR) |
+| 11:51 | **Night_Crow24**: Kiwi Kiwi ×3 | **timaiot**: Ride-A-Pet Potion |
+| 11:51 | **136t2**: Crocodile (FR), Jester Dragon (FR) | **astra_ww8**: Kangaroo (R) |
+| 11:51 | **unilums**: Fly-A-Pet Potion | **hiscutesy**: Pet Handler Pro Certificate |
+| 11:51 | **deadlylifty**: Ride-A-Pet Potion | **sunflower_ak**: Reindeer Dragon ×3 |
+| 11:51 | **cookie90747**: Turtle (NFR), Turtle (FR), Siamese Cat (FR), Goat (NFR), Candicorn (FR), Ride-A-Pet Potion ×10 | **kittycutecat11130**: Crow (FR) |
+| 11:51 | **RitaLox_010**: Mochi Meow, Gold Mahi Mahi, Fire Foal ×3, Aye Aye (N), Black-Footed Ferret (N), Royal Egg ×4, Pangolin, Black Rhino (N), Indian Leopard | **Loveee270510**: Snowshoe Hare ×7 |
+| 11:51 | **reaper_pickles**: Blue Boohoo Mega Neon Paint, Rose Quartz Glow Mega Neon Paint | **BrooklynToxicGam3r**: Ride-A-Pet Potion |
+| 11:51 | **muniradypa**: Zombie Chick (N) ×3 | **ReoPoji**: Ride-A-Pet Potion |
+| 11:51 | **marketkaaa_11**: Ginger Cat ×4, Royal Egg ×2 | **Lolzz_194**: Ginger Cat (N) |
+| 11:51 | **Olimp090**: Ride-A-Pet Potion ×2 | **Nichtdu085**: Reindeer Dragon (N) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
