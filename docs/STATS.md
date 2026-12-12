@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 19:40 UTC by the scrape workflow._
+_Updated 2026-12-12 19:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 19:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 94,014 | 2026-12-12T19:40 |
-| elve | 32 | 108,230 | 2026-12-12T19:40 |
+| amvgg | 32 | 94,218 | 2026-12-12T19:45 |
+| elve | 32 | 108,277 | 2026-12-12T19:46 |
 
-## AMVGG completed trades: 153,431 total
+## AMVGG completed trades: 153,464 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 5,351 |
+| 2026-12-12 | 5,384 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 19:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:40 | **abdoosaad**: Unicorn Horn | **Ilovedarya35**: Honey Badger (R), Pupcake (M), Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×2 |
-| 19:40 | **OJC_Star45**: Ride-A-Pet Potion ×5 | **defeeeect**: Dango Penguins (N) |
-| 19:40 | **Night_Fr0st464**: Reindeer Dragon ×3 | **3emxx**: Pet Handler Pro Certificate |
-| 19:40 | **cookiesenpai977727**: Tilcayo ×2 | **amvggtradingalt9**: Fairy Bat Dragon (FR) |
-| 19:40 | **shrek_20240**: Dragonfruit Fox, Ezo Flying Squirrel, Granny Wolf (N), Golden Griffin, Zebra (N), Granny Wolf, Ginger Cat, Pomeranian, Pinkypillar | **Lovecats_meowlove**: Fly-A-Pet Potion |
-| 19:40 | **vikusha12908**: Arctic Fox (R) | **NotSerpentine**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 |
-| 19:40 | **asha_rabbit**: Maneki-Neko (R), Koala (NR), Lunar Moon Bear (R) | **XSad_CharaX**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 19:40 | **Lvrsbrii**: Burning Bunny (MFR), Robo Dog (N), Dango Penguins ×4 | **nimalina463**: Unicorn (MFR) |
-| 19:40 | **edgythey**: Christmas Pudding Pup (MR) | **moonkaser_yt1**: Arctic Reindeer (FR) |
-| 19:40 | **mzhxmed**: Arctic Reindeer (NFR) | **Hungry_Sleppy**: Cabbit (NFR) |
-| 19:40 | **umerv_tualete**: Strawberry Hatchlings, Harp Seal, Chocolate Dutch Guinea Pig (R) | **xx_xxbummrr**: 2022 Birthday Party Horn |
-| 19:40 | **JohnKlque**: Fly-A-Pet Potion ×18 | **amau9009**: Cow (FR) |
-| 19:40 | **jairoandresvivasp**: Turtle (FR), Tiny Wings, Fly-A-Pet Potion ×3 | **Sebamobil789**: Chocolate Chip Bat Dragon (FR) |
-| 19:40 | **bvnnybite**: Bat Dragon (FR), 2022 Birthday Cake | **la293938**: Parrot (MFR) |
-| 19:40 | **wuishdwqkjsh**: Dog ×5 | **cutie_friends4**: Dog (N) |
+| 19:45 | **ReoPoji**: Ride-A-Pet Potion, Ancient Dragon ×6, Skelicorn ×4 | **Tree092109**: Fly-A-Pet Potion |
+| 19:45 | **atweakk**: Neon Orange Scooter, Purrowl ×4 | **k3eu3e**: Ride-A-Pet Potion |
+| 19:45 | **DiankaDAP3132**: Arctic Fox (R) | **KJSDAJKZX**: 2D Doggy (NR), Therapy Dog (R), Bat (R), Lava Wolf (R), German Shepherd (R), Ride-A-Pet Potion |
+| 19:45 | **St4rpfanatic**: Turtle (NR), Kangaroo (NFR), Cow (R), Peppermint Penguin (FR), Pig (NFR), Pig (NR), Copycat (N), Kangaroo (FR), Kangaroo (R), Candicorn (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **DefonotMariaXOX**: Frost Dragon (FR) |
+| 19:45 | **im_faith2200**: Leopard Shark (MFR), Reindeer Dragon, Black Macaque, St Bernard, Koi Carp | **Copyology**: Slime (MFR) |
+| 19:45 | **Baconhellog**: Candicorn | **neverxl1**: Tilcayo |
+| 19:45 | **tixwii4**: Pom Pom Lemming ×11, Reindeer Dragon | **Melia_2acc**: Ride-A-Pet Potion |
+| 19:45 | **Anastasia_Shado**: Llama (NFR), Fly-A-Pet Potion | **Andres_190809**: Munchkin Cat |
+| 19:45 | **Arina_9953**: Strawberry Hatchlings (FR), Forest Sprite (M) | **keeprun3**: Winged Tiger (FR) |
+| 19:45 | **frostYT150**: Sushi Penguin (FR), Griffin (NFR), Ant (MR), Sloth (R), Winged Horse (FR), Cuddly Candle (FR), Ancient Dragon (R), Basilisk (R), Reindeer Dragon ×2, Pink Dog (N), Lunar Ox (F) | **N4TW0**: Strawberry Hatchlings |
+| 19:45 | **Illitfofasbr2**: Copycat ×2 | **Alzikl**: Reindeer Dragon (N) ×3 |
+| 19:45 | **Iwish_440**: Chicken (NR), Clover Cow (MFR) | **V4MPIR3_001**: Blue Ringed Octopus (MR), Flaming Zebra (N) |
+| 19:45 | **bunnystrikee**: Hamster (N) | **Iwish_440**: Kitsune (R) |
+| 19:45 | **Manggo_Pie40**: Reindeer Dragon ×18 | **meowwweweww**: Strawberry Hatchlings |
+| 19:45 | **AmvggUser**: Christmas Pudding Pup (MFR), Pet Handler Pro Certificate, Peachick (N), Pupcicle ×2, Flaming Zebra, Gecko | **V4mp_1respitt**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
