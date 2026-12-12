@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 16:31 UTC by the scrape workflow._
+_Updated 2026-12-12 16:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 16:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 86,715 | 2026-12-12T16:30 |
-| elve | 32 | 99,561 | 2026-12-12T16:30 |
+| amvgg | 32 | 87,094 | 2026-12-12T16:40 |
+| elve | 32 | 100,226 | 2026-12-12T16:40 |
 
-## AMVGG completed trades: 152,261 total
+## AMVGG completed trades: 152,301 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 4,181 |
+| 2026-12-12 | 4,221 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 16:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:30 | **rr11nSk**: Crystal Egg ×18 | **lilFOXY_52**: Ride-A-Pet Potion |
-| 16:30 | **kaktusijag**: Balloon Unicorn (NFR) | **LLIIZZYYuw_alt**: Sheeeeep (MFR), Siamese Cat (NFR), Caterpillar (NFR), Border Collie (NFR), Ice Cream Hermit Crab (MFR), Flaming Fox (MFR), Jellyfish (NFR), Husky (MR), Harp Seal (M), Owlbear (NFR), Zombie Wolf (MFR), Tiny Wings ×2, Puffer Fish (MFR), Kiwi (MFR), Spring Bunny Feet, Toasty Red Panda (MFR), Leopard Cat (MFR) |
-| 16:30 | **Tusk_xxd**: Dragonfruit Fox (MFR), Dango Penguins (MFR), Happy Duckling (MFR), Pupcake (M), Dango Penguins, Pupcake | **adoreeelylaa**: Rainbow Maker |
-| 16:30 | **rebipiu**: Goose (FR), Goose (R), Goose, Fairy Bat Dragon (R) | **LLIIZZYYuw_alt**: African Wild Dog (FR) |
-| 16:30 | **xxxxproxxxx5500**: Zombie Chick (M) | **DANIELJE56**: Unicorn (FR) |
-| 16:30 | **isabela_encanto1235**: Mini Pig | **miissingsam**: Haetyphoon (MFR) |
-| 16:30 | **XxTaooxX**: Bloodhound (FR), Ezo Flying Squirrel (N) | **minismudgepanda**: Admin Abuse Egg ×18 |
-| 16:30 | **Cookiefan098_1girl**: Crystal Egg ×18 | **Artloverpaintlover**: Ride-A-Pet Potion |
-| 16:30 | **RealVeronnisaa**: Ezo Flying Squirrel (N), Ezo Flying Squirrel ×12, Hamster | **alohaxstephhh**: Ezo Flying Squirrel (M) |
-| 16:30 | **newjeans_hyein55**: Peppermint Penguin (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Xot1ccx**: Kangaroo (NFR) |
-| 16:30 | **Sofisan7539**: Ride-A-Pet Potion | **asgdhfefhfhru1**: Crystal Egg ×18 |
-| 16:30 | **getsdar**: Ride-A-Pet Potion ×4 | **al1hl_1**: Arctic Dusk Dragon (FR) |
-| 16:30 | **uu2i3iy**: Frost Fury (FR) | **Dominik_torento02**: Ride-A-Pet Potion ×6 |
-| 16:30 | **Icnobbadisalt**: Cow (FR) | **gondown29096**: Fly-A-Pet Potion ×18 |
-| 16:30 | **Night_Crow24**: Kiwi Kiwi ×6 | **Artloverpaintlover**: Ride-A-Pet Potion ×2 |
+| 16:40 | **tyzonnzzz**: Retired Egg ×3 | **Iti848**: Purrowl |
+| 16:40 | **s215002**: Goose (FR), Unicorn (N), Ghost Dog (N), Moon Rabbit (N), Chick (NR), Hamster (NR), Kitsune (FR), Zombie Wolf, Glyptodon (N) | **HeyGirlsItsTylerX**: Dalmatian (FR) |
+| 16:40 | **RukkaaStore**: Fly-A-Pet Potion | **Tom09_034**: Snowshoe Hare ×10, Pom Pom Lemming ×8 |
+| 16:40 | **TrvstedEmX**: Hooray ×10 | **pelmeshka_4242**: Fly-A-Pet Potion |
+| 16:40 | **malpjcr**: Apple Owl (R), Puppeteer Hand | **olvs_a**: Reindeer Dragon (R) |
+| 16:40 | **Sunsettiia**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×11 | **samyul10100**: Elephant (FR) |
+| 16:40 | **Vladi5rt9**: Fairy Bat Dragon (NFR) | **Thank_your993**: Halloween White Ghost Dragon (MFR) |
+| 16:40 | **vika777120**: Fly-A-Pet Potion ×2 | **PONYYY008**: Tarsier ×2, Clover Cow, Chick, Subzero Scorpion, Momma Moose, Cozy Mistletroll, Indian Leopard, Snowman, Ermine, Pterodactyl, Firefighter Gibbon, Officer Gibbon, Zombie Chick, Merhorse, Lunar White Tiger, Ibis, Oryx |
+| 16:40 | **Pferdemeadchen123**: Merhorse (MFR) | **ise_0889**: Corn Doggo (FR), Vanilla Penguin, White Amazon (FR), Irish Setter (M) |
+| 16:40 | **tw1nkle3788**: Dalmatian (FR), Shrew (FR), Shrew, Strawberry Hatchlings, Arctic Fox (FR), Chocolate Dutch Guinea Pig (NR), Fly-A-Pet Potion, Ride-A-Pet Potion | **MorYta87**: Cryptid |
+| 16:40 | **YHVJNMK900**: Unicorn Horn, Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×12 | **qlltm**: Chocolate Chip Bat Dragon (FR) |
+| 16:40 | **YTKA_StrayKids**: Diamond Dragon ×2, Golden Unicorn, Diamond Mahi Mahi, Blue Whale ×2, Dragonfly, Purrowl, Villain Gibbon | **morgen67svo**: Ride-A-Pet Potion |
+| 16:40 | **maruchancute4**: Rubber Ducky (M) | **jsvngou**: Chihuahua |
+| 16:40 | **ALTAMERANO10**: Reindeer Dragon ×15 | **Kxxr9**: Strawberry Hatchlings |
+| 16:40 | **CbonLesPates1**: Jester Dragon (NFR) | **qwxx0x**: Strawberry Tortle, Meerkat, Silly Duck (R) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
