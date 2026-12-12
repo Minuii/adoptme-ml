@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 16:56 UTC by the scrape workflow._
+_Updated 2026-12-12 17:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 16:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 87,669 | 2026-12-12T16:56 |
-| elve | 32 | 100,838 | 2026-12-12T16:55 |
+| amvgg | 32 | 87,870 | 2026-12-12T17:00 |
+| elve | 32 | 100,886 | 2026-12-12T17:01 |
 
-## AMVGG completed trades: 152,423 total
+## AMVGG completed trades: 152,442 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 4,343 |
+| 2026-12-12 | 4,362 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 16:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:55 | **pakdeming77**: Strawberry Shortcake Bat Dragon (R) | **france11106**: Strawberry Hatchlings (NFR), Strawberry Hatchlings |
-| 16:55 | **lovszychaeyo**: Hedgehog, Siamese Cat, Pancake Stack, Bready Necklace, Butter Knife | **ShadepyHyper2199043**: Cryptid (R) |
-| 16:55 | **Giggles91714**: Coconut Friend (N), Sea Turtle (M) | **NutsLovee**: Fly-A-Pet Potion ×2 |
-| 16:55 | **bumjun0903**: Cat (MF) | **esther3lla**: Squid |
-| 16:55 | **Annegbe**: Alicorn, Dragonfly, Golden Griffin, Huntsman Robin, Purrowl | **vryxsian**: Admin Abuse Egg ×8 |
-| 16:55 | **Urfavorite1225**: Arctic Fox (NFR), Unicorn (MFR), Copycat (FR), King Penguin (MFR), Shadow Dragon Ducky (M) | **popfizz_19**: Christmas Pudding Pup (MFR) |
-| 16:55 | **Ate_rheyaltaccount**: Christmas Spirit (M), Toasty Red Panda, Chick | **crazyfluffywarrior27**: Drake (NFR) |
-| 16:55 | **Icnobbadisalt**: Cow (FR) | **ChillerTyr**: Fly-A-Pet Potion ×18 |
-| 16:55 | **picucurt123456**: Copycat | **milksoda_2008**: Reindeer (NFR) |
-| 16:55 | **sllwexx**: Puppeteer Hand | **ucancallmerumy_0**: Tan Chow-Chow, Zombie Chick, Mrs. Whiskerpips |
-| 16:55 | **biq_at222**: Unicorn (MFR), Burger Bear (MR), Cake Friend (MR), Chocolate Dutch Guinea Pig (MR), Gaelic Fae (MFR), Happy Duckling (MFR), Leopard Shark (MFR), Amami Rabbit (MR), Pain au Chat (MR), Goldhorn (MFR), Coconut Friend (MFR), Glormy Leo (MR), Husky (MR), Latte Kitsune (MFR) | **kittycutecat11130**: Crow (NFR) |
-| 16:55 | **Cutyaltacc**: Strawberry Hatchlings (FR) | **halyseh**: Dango Penguins (N) ×2 |
-| 16:55 | **Mommy_pro01**: Retired Egg ×18 | **lilFOXY_52**: Ride-A-Pet Potion |
-| 16:55 | **7743utu**: Fly-A-Pet Potion ×4 | **eva101916**: Ostrich (MFR) |
-| 16:55 | **genesis_5098**: Strawberry Hatchlings | **Mama_mama978**: Snowshoe Hare (M) ×2 |
+| 17:00 | **foreverforethel**: Cow (MFR), Cabbit (FR), Turtle | **sparkle1time**: Giant Panda (FR), Giant Panda (R) |
+| 17:00 | **fatnekoi**: Dango Penguins | **hannawuwu0**: Snowshoe Hare ×9 |
+| 17:00 | **Malak_jnaouUwU**: Strawberry Shortcake Bat Dragon (R), Rain Cloud Hat, Strawberry Hatchlings | **YashaXShiro**: Rainbow Maker |
+| 17:00 | **idkwhyimdointhis6**: Spring Bunny Hood, Spring Bunny Nose, Tiny Wings, Cow (NFR), Burger Bear (MFR), Zombie Wolf (MFR), Tutu, Bunny (MFR), Bunny (M), Puptune (MFR), Ghost (M), Boohoo (M), Ezo Flying Squirrel (M), Snowshoe Hare (M), Rainbow Stroller, Cotton Candy Hat, Maine Coon (N), Eaten Donut | **kittycutecat11130**: Balloon Unicorn (FR) |
+| 17:00 | **GetSorority**: Rain Cloud Hat, Unicorn (MFR), Axolotl (R), Stray Cat Dragon (M), Black Scooter, Monkey (MFR), Fairy Bat Dragon (FR), Pig (R), Evil Unicorn (FR) | **akzoad**: Parrot (FR) |
+| 17:00 | **beanz_109s**: Candicorn (R), Copycat (NFR) | **6arixia**: Puffer Fish (MFR), Water Rabbit (M), Ride-A-Pet Potion |
+| 17:00 | **hipizzaok123**: Crystal Egg ×18 | **CEMEH_HOCKOB**: Ride-A-Pet Potion |
+| 17:00 | **Laila82010**: Candicorn (MFR), Cabbit (NFR), Rainbow Maker, Siamese Cat (NR), 2022 Birthday Confetti Cannon, Amami Rabbit (MR) | **gato12345129**: Peppermint Penguin (MFR) |
+| 17:00 | **Lissqu0**: Oakee Knight (N), Orca (N), Pangolin (N), Red Panda (N) ×2, Ginger Cat (N), Clumpty (N), Pandaguin Glooptodog (N), Rabbit (N), 2026 Birthday Butterfly (N), Bolt (N), Teddy Bear Friend (N), Zebra (N) | **nemuilynn**: Fly-A-Pet Potion |
+| 17:00 | **HeartsForEli_1406**: Werewolf (NR), Violet Butterfly | **K1MM007**: Dango Penguins (M), Sushi Penguin (MFR) |
+| 17:00 | **Robloxiana_xxx2011**: Starfish (M) | **h4_cd**: Ride-A-Pet Potion |
+| 17:00 | **astearoids**: Velocirooster (NR) | **Random1513**: Strawberry Hatchlings (FR) |
+| 17:00 | **pinkbear11133**: Snowshoe Hare (MR), Abyssinian Cat (M) | **ki1wilov**: Field Mouse (R) |
+| 17:00 | **pinkbear11133**: Great Pyrenees (MFR), Turtle (FR), Halloween White Skeleton Dog (MR) | **Lim_Mellon**: Latte Kitsune (MFR), Ride-A-Pet Potion, Cattuccino (N) |
+| 17:00 | **DatchuC21**: African Wild Dog (FR), Arctic Fox (NFR), Tiny Wings | **atracttion**: Siamese Cat (MFR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
