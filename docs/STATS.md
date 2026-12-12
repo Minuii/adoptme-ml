@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 16:16 UTC by the scrape workflow._
+_Updated 2026-12-12 16:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 16:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 86,140 | 2026-12-12T16:15 |
-| elve | 32 | 98,956 | 2026-12-12T16:16 |
+| amvgg | 32 | 86,514 | 2026-12-12T16:25 |
+| elve | 32 | 99,533 | 2026-12-12T16:25 |
 
-## AMVGG completed trades: 152,159 total
+## AMVGG completed trades: 152,215 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 4,079 |
+| 2026-12-12 | 4,135 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 16:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:15 | **cutebwunnygirl**: Nautilus (N), Alien Eyes Hat | **ggllmmsspp**: Snowshoe Hare ×16 |
-| 16:15 | **sxpabg**: Chocolate Chip Bat Dragon (R) | **DRZeBRol**: Cow (FR), Aestus (R), Ride-A-Pet Potion |
-| 16:15 | **H0C04EK_UnU**: Rubber Ducky (M) ×3 | **rr11nSk**: Ride-A-Pet Potion |
-| 16:15 | **poochinasaresopreppy**: Toyshop House, Space Fleet House, Schoolhouse Home | **zetnik_21222**: Strawberry Hatchlings |
-| 16:15 | **Allvooddo**: Snowshoe Hare (N), Ride-A-Pet Potion | **Christmas67026**: Dragonfruit Fox |
-| 16:15 | **asgdhfefhfhru1**: Crystal Egg ×18 | **snuppiduppi123**: Ride-A-Pet Potion |
-| 16:15 | **n3urix**: Bee (N), Peahen | **esther3lla**: Ride-A-Pet Potion |
-| 16:15 | **MAKS_TOKS2**: Unicorn Horn, Pet Handler Pro Certificate, Tilcayo (R), Dragonfruit Fox | **luhvsjazzy**: Alpaca (FR) |
-| 16:15 | **wxhappy**: Ezo Flying Squirrel ×12 | **EmiliOnlyMyy**: Reindeer Dragon |
-| 16:15 | **GenePool0808**: Tilcayo (R) | **MAKS_TOKS2**: Frostbite Cub (MFR) |
-| 16:15 | **Maxroixe**: Dalmatian (MFR) | **Speeddrawaccaount2**: Turtle (NFR), Diamond Butterfly (FR), Diamond Butterfly, Mini Pig (R), Candicorn (NFR), Tree Kangaroo (MFR), Cow (FR) ×3, Turtle (FR) ×3, Zombie Wolf (MFR), Flamingo, Crocodile, Kangaroo (FR) ×2, 2022 Birthday Party Horn |
-| 16:15 | **Arteem_hii**: Ride-A-Pet Potion | **dontpIaythetrack**: Snowshoe Hare (N), Pom Pom Lemming (N) |
-| 16:15 | **moatoaa10**: Sugar Glider (FR), Ride-A-Pet Potion | **sqmpathyisaknife**: Harp Seal (MFR) |
-| 16:15 | **cbmelissa**: Amami Rabbit (M), Ride-A-Pet Potion | **talilols**: Pig, Pet Handler Pro Certificate |
-| 16:15 | **ise_0889**: Tortuga de la Isla (MFR), Tortuga de la Isla (R) | **qsnmnn**: Glormy Leo (MFR), Ice Cream Hermit Crab (MFR), Bauble Buddies (MFR) |
+| 16:25 | **Dogsandcatsyesys**: Sheeeeep (MFR), Unicorn (MFR), Unicorn Horn, 2022 Birthday Confetti Cannon | **nic0l3xxe**: African Wild Dog (FR) |
+| 16:25 | **kxil_008**: Cow (FR) | **Sirswagalishsus**: Pet Handler Pro Certificate ×17 |
+| 16:25 | **sakura_heartst4rs**: Reindeer Dragon ×2 | **Grazuolyte555**: Ride-A-Pet Potion |
+| 16:25 | **Gabriele143love**: Reindeer Dragon (N) | **kasya_q1**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 16:25 | **dtOvsq**: Mighty Haetyphoon Animated Sticker, Glyptodon Ducky (N), Gila Monster, Red & Yellow Beads, Pandaguin Glooptodog (N) | **milki18kal18**: Ride-A-Pet Potion |
+| 16:25 | **volkodav0069**: Sheeeeep (R) | **Kakashka_lelele8**: Fallow Deer (R) |
+| 16:25 | **autumngrace777**: Kiwi Kiwi, Hooray, Chihuahua, Pain au Chat, Cattuccino, Dango Penguins (R) | **143roblox1431**: Fly-A-Pet Potion |
+| 16:25 | **miloki_09**: Hamster | **Izzythebunnie**: Easter Bunny |
+| 16:25 | **Strawberry_31210**: Hooray ×9 | **Sofia7432b**: Fly-A-Pet Potion |
+| 16:25 | **Nevaeh_sxfte**: Ride-A-Pet Potion | **Chicken_Drumsticksss**: Crystal Egg ×18 |
+| 16:25 | **TaisiyaMilashka**: Ride-A-Pet Potion | **katerina_rblxx**: Maine Coon ×3 |
+| 16:25 | **Night_Crow24**: Kiwi Kiwi ×3 | **Koshechkina102**: Ride-A-Pet Potion |
+| 16:25 | **elproXD_7v7**: Ride-A-Pet Potion ×15 | **Helennaka**: Rain Cloud Hat |
+| 16:25 | **curlyheaduvvvv1234**: Cow (FR) ×2, Kangaroo (FR) | **Nika375643**: Mini Pig (FR), Peppermint Penguin (R), Fly-A-Pet Potion |
+| 16:25 | **getsdar**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **SEBASTIAN_030513**: Brown Bear (FR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
