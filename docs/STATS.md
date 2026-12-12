@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 03:11 UTC by the scrape workflow._
+_Updated 2026-12-12 03:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 03:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 57,807 | 2026-12-12T03:11 |
-| elve | 32 | 65,743 | 2026-12-12T03:10 |
+| amvgg | 32 | 58,009 | 2026-12-12T03:15 |
+| elve | 32 | 65,804 | 2026-12-12T03:16 |
 
-## AMVGG completed trades: 148,749 total
+## AMVGG completed trades: 148,754 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 669 |
+| 2026-12-12 | 674 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,6 +39,11 @@ _Updated 2026-12-12 03:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:15 | **KittyCipot**: Strawberry Hatchlings, Bready Necklace | **Dede_7dede**: Tiny Wings |
+| 03:15 | **BR0OKBLOODPOP**: Ride-A-Pet Potion | **XAsherDasher**: Crystal Egg ×18 |
+| 03:15 | **Red_suspuicous1**: Giraffe (FR) ×2, Kangaroo (NFR) | **21kStock**: Bat Dragon (FR) |
+| 03:15 | **Desir3dsphinx**: Copycat | **8_lsr**: Reindeer Dragon (N), Reindeer Dragon ×5 |
+| 03:15 | **zinniiiez**: Strawberry Shortcake Bat Dragon (FR), Strawberry Shortcake Bat Dragon (R) | **panch_008**: Cryptid |
 | 03:11 | **qwer_7904**: Chick ×5 | **MINICHIPS2345**: Ride-A-Pet Potion |
 | 03:11 | **N00BLythronax**: Fly-A-Pet Potion | **trustsushi**: Ride-A-Pet Potion ×2 |
 | 03:11 | **hjlgoyyy**: Flamingo | **realsainnee**: Elephant (FR) |
@@ -49,11 +54,6 @@ _Updated 2026-12-12 03:11 UTC by the scrape workflow._
 | 03:11 | **dquispe1984**: Copycat (N), Stray Cat Dragon (M), Peachick (M), Therapy Dog (M), Pudding Cat (M), Shiver Wolf (M), Rat (MR) | **C0xrbin**: Strawberry Shortcake Bat Dragon (FR) |
 | 03:11 | **Kikidiyu**: Reindeer Dragon (N) ×3, Reindeer Dragon ×5 | **Noobss_1286**: Crocodile |
 | 03:11 | **AlessandraViviana**: Vampire Dragon | **castle_1372**: Strawberry Hatchlings |
-| 03:11 | **alwyzchlqe**: Werewolf (MFR), Pig (R), Meerkat | **wx8zqxx**: Albino Monkey (MFR) |
-| 03:06 | **qwer_7904**: Drake | **beomcol**: Ride-A-Pet Potion |
-| 03:06 | **Froggyy227**: Ride-A-Pet Potion, Waffle Wyrm (N), Chanekeh (N) | **jellofox2009**: Paint Sealer ×18 |
-| 03:06 | **Dum_tingz**: Axolotl (NR), Vanilla Penguin (NFR) | **Gabbie_L0L**: Flaming Fox (NFR) |
-| 03:06 | **0RizzukuHimdoriya0**: Squid ×5 | **Raymon_exe**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
