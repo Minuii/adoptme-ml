@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 11:11 UTC by the scrape workflow._
+_Updated 2026-12-12 11:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 11:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 74,889 | 2026-12-12T11:11 |
-| elve | 32 | 85,907 | 2026-12-12T11:10 |
+| amvgg | 32 | 75,078 | 2026-12-12T11:15 |
+| elve | 32 | 85,967 | 2026-12-12T11:16 |
 
-## AMVGG completed trades: 150,445 total
+## AMVGG completed trades: 150,469 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 2,365 |
+| 2026-12-12 | 2,389 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 11:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:11 | **umarold1**: Sugar Glider (R) | **jennifer_ponyta**: Turtle (FR), Fly-A-Pet Potion ×3 |
-| 11:11 | **xXVan1lopaXx**: Netzooka, Thunderfisher (N) | **lIlIllIIlIlIIlIlIIll**: Flower Wagon |
-| 11:11 | **Paletazow**: Giant Panda (NFR), Cryptid (FR), Crow (FR), Ezo Flying Squirrel, Teddy Bear Friend, Clockwork Mouse | **Cinzsins**: Bat Dragon (FR) |
-| 11:11 | **Kpemnelan010**: Strawberry Hatchlings (R), Albino Monkey (NFR), Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **Robik11Bobik**: Fairy Bat Dragon (NFR) |
-| 11:11 | **Vitamirka**: Sushi Penguin ×2 | **Za_Zizi**: Pet Handler Pro Certificate |
-| 11:11 | **dv_ferre2**: Parrot (NFR), Arctic Reindeer (FR), Shark Puppy (R), Pet Handler Pro Certificate, Ride-A-Pet Potion ×5 | **lockefoo**: Giraffe (FR) |
-| 11:11 | **Gamerzofia46**: Copycat (R), Silverback Gorilla (R), Dragonfruit Fox | **dnei30fast**: Ride-A-Pet Potion ×12 |
-| 11:11 | **LegoLady2013**: Golden Griffin (M), Diamond Griffin (M) | **Elpepeexd2134**: Pet Handler Pro Certificate ×2 |
-| 11:11 | **BBlack_gir**: Strawberry Hatchlings (R), Strawberry Hatchlings, Fly-A-Pet Potion ×2 | **Diec19Nuevec**: Siamese Cat (FR) |
-| 11:11 | **MissGirlHUR1Y3**: Ghost (M), Unicorn Ducky (M) | **dnei30fast**: Ride-A-Pet Potion ×2 |
-| 11:11 | **Elpepeexd2134**: Fly-A-Pet Potion | **XqJUZ0qX**: Purrowl (M) |
-| 11:11 | **villatoro_17**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×2, Pet Handler Pro Certificate ×2 | **Lem0n_org**: Crocodile (FR) |
-| 11:11 | **peach_yes**: Ride-A-Pet Potion ×7, Ballet Swan (R) | **Xcrazy_dackX**: Strawberry Hatchlings (R) |
-| 11:11 | **FruitcakeSEALS**: Candyfloss Chick (FR) | **Vaxmpi_angel11**: Unicorn Horn |
-| 11:11 | **Sweet_Butter1049**: Monkey (MR) | **jandelmodded09**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 11:15 | **Koshka_Alinka8**: Ride-A-Pet Potion | **Bow_trader**: French Fries Stroller, Christmas Pudding House |
+| 11:15 | **yawapiste12345679**: Cow (FR), Gemstone Egg ×2, Lava Wolf, King Bee | **Mariyansofi**: Kangaroo (FR) ×2 |
+| 11:15 | **Lest_lord228**: Octopus, Ice Moth Dragon (R), Mouse (MR), Snow Owl | **dnei30fast**: Ride-A-Pet Potion ×2 |
+| 11:15 | **CAXAPOKmrgx**: Snowshoe Hare (N), RGB Monster Truck, 2026 Birthday Butterfly (N) ×3, Dragonfly ×2, Purrowl, Oakee (N) | **Natsuki_sanke**: Merry Mistletroll (N) |
+| 11:15 | **Markadrianblox**: Cactus Friend (NFR) | **realdevreq**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 11:15 | **Patata_Pataki**: Starfish, Mexican Wolf, Forest Sprite, Muskrat | **Cubito_Games**: Stray Cat Dragon |
+| 11:15 | **givno_sobacze**: Teddy Bear Friend (M) | **DijaBint2**: Ride-A-Pet Potion |
+| 11:15 | **xo1qn**: Elephant | **kartoshka_spogriba**: Candicorn |
+| 11:15 | **lostedHell**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion | **T_Mo1010**: Parrot (FR) |
+| 11:15 | **rrstockxadm67**: Crystal Egg ×18 | **CEMEH_HOCKOB**: Ride-A-Pet Potion |
+| 11:15 | **foramvgg_elve**: Werewolf (R), Frost Unicorn (FR), Husky (NR) | **DOLORS18**: Kangaroo (NFR) |
+| 11:15 | **yMMSy**: Copycat | **dnei30fast**: Ride-A-Pet Potion ×5 |
+| 11:15 | **FruitcakeSEALS**: Dragonfruit Fox, Tropical Surge Mega Neon Paint, Hooray, Ezo Flying Squirrel ×2 | **mar1aaxxx**: Fly-A-Pet Potion |
+| 11:15 | **matiBatian**: Persian Cat (NFR), Dodo | **Vikakelera**: Pet Handler Pro Certificate |
+| 11:15 | **erditiri03**: Cow (FR), Kangaroo (FR), Ride-A-Pet Potion ×2, Kangaroo (R) | **dasha86845**: Cow (NFR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
