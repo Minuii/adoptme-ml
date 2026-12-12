@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 08:16 UTC by the scrape workflow._
+_Updated 2026-12-12 08:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 08:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 68,404 | 2026-12-12T08:15 |
-| elve | 32 | 78,160 | 2026-12-12T08:16 |
+| amvgg | 32 | 68,749 | 2026-12-12T08:25 |
+| elve | 32 | 78,702 | 2026-12-12T08:25 |
 
-## AMVGG completed trades: 149,739 total
+## AMVGG completed trades: 149,804 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 1,659 |
+| 2026-12-12 | 1,724 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 08:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:11 | **derajsydjxjs**: Hooray ×2, Chihuahua ×5, Kiwi Kiwi, Princess Capuchin Monkey, Pain au Chat ×4, Ezo Flying Squirrel ×2 | **zletarblx**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion |
-| 08:11 | **Yupiterd**: Admin Abuse Egg ×18 | **mengkorngs01**: Ride-A-Pet Potion |
-| 08:11 | **Caxarok_45641**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Tuti89975**: Dango Penguins, Dragonfruit Fox |
-| 08:11 | **fgnbtfsfs**: Reindeer Dragon | **blake_shortie**: Moon Rabbit |
-| 08:11 | **SwiLilEmmaArmyGaming**: Gold Mahi Mahi (N), Koala, Pomeranian (N) ×2, Gummy Guana (N) ×2, Ermine (N), Poodle (N), Dirty Ducky ×2, Tegu (N), Jiggly Jerboa (M) | **kracnaia1**: Ride-A-Pet Potion ×2 |
-| 08:11 | **zjgdhw**: Candicorn (R), Crocodile (R), Emperor Gorilla (R), T-Rex (N), Elf Hat | **XGiveMeUrFoodX**: Chocolate Chip Bat Dragon (FR) |
-| 08:11 | **ikamisatka**: Fly-A-Pet Potion, Ride-A-Pet Potion | **vh4ampia**: Propeller Hat |
-| 08:11 | **Rose1616160**: Cabbit (R) | **Bebra_Leona999**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
-| 08:11 | **Cattychiee**: Reindeer Dragon ×18 | **sssssalll1**: Strawberry Hatchlings |
-| 08:11 | **vika777120**: Skelicorn (N), Mochi Meow (N), Alicorn (N) | **idiad_inside**: Fly-A-Pet Potion |
-| 08:11 | **twy_lx**: Bee (NFR), Easter 2020 Egg, Snow Owl, Electric Hornet, Robin, Stegosaurus, Penguin, Ant (N), Snowman | **v3esoul**: Fly-A-Pet Potion ×2 |
-| 08:11 | **xxjohnjokexx**: Phantom Dragon (MFR) | **Nick_on1Ipad**: Hedgehog (FR) |
-| 08:11 | **CatboyCaesarino**: Kiwi Kiwi | **Koshka_Alinka8**: Buttoned Ushanka |
-| 08:11 | **phisho7is**: Strawberry Hatchlings (R) | **llkkiop12345**: Munchkin Cat |
-| 08:11 | **TrvstedEmX**: Hooray ×10 | **zletarblx**: Fly-A-Pet Potion |
+| 08:25 | **Ali_12xx1**: Gemstone Egg, Mr. Whiskerpips, Red Panda (N), Dire Wolf | **1blissKa**: Ride-A-Pet Potion |
+| 08:25 | **wolfish53**: Snowshoe Hare ×16 | **Koshka_Alinka8**: Ride-A-Pet Potion |
+| 08:25 | **piperthecat90**: Ride-A-Pet Potion ×2 | **Dazzling_hazel**: Ezo Flying Squirrel (M) |
+| 08:25 | **Dasupergamer193**: Fly-A-Pet Potion, Blue Whale (N) | **r0mmul4s**: Ride-A-Pet Potion ×2 |
+| 08:25 | **Tuti89975**: Owl (FR) | **xnikcsooo**: Siamese Cat (FR), Peppermint Penguin, Turtle (FR) ×2, Cow (R), Siamese Cat (R), Siamese Cat, Flamingo (FR), Ride-A-Pet Potion |
+| 08:25 | **xxjohnjokexx**: Ride-A-Pet Potion ×18 | **gray05man**: Kangaroo (FR) |
+| 08:25 | **Turoiseplaysz**: Kangaroo, Ride-A-Pet Potion | **Dasupergamer193**: Shetland Pony Light Brown (MR), Fly-A-Pet Potion |
+| 08:25 | **3RR0R_G4me**: Owlbear | **Robloxiant7s9h4u0b**: Hyena (FR) |
+| 08:25 | **Cbsisbdksjdhsi**: Tuxedo Cat (N), Bunch Of Balloons | **NastyaLovely228**: Reindeer Dragon (N) |
+| 08:25 | **SHAHRADGERAMI12**: Strawberry Hatchlings (R), Candicorn (F) | **mob120987**: Jekyll Hydra (FR) |
+| 08:25 | **bluebell2241**: Dragonfruit Fox (N) | **7yearunicorngirl8**: Snowball Pug (M) |
+| 08:25 | **stela_7867**: Unicorn | **lemur_live**: Reindeer Dragon |
+| 08:25 | **MeijerClubb**: Ezo Flying Squirrel (N) ×9, Ride-A-Pet Potion ×3 | **chvk_caxapok56**: Reindeer Dragon (N) ×2 |
+| 08:25 | **uehkkgfcg**: Cryptid (R), Chocolate Chip Bat Dragon (FR), Flamingo (R) | **Thatgirlluly**: Parrot (FR) |
+| 08:25 | **ll_90dfhj**: Frostclaw (NR), Unicorn (FR), Unicorn | **topssgf5**: Sushi Penguin (N) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
