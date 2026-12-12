@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 07:31 UTC by the scrape workflow._
+_Updated 2026-12-12 07:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 07:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 66,829 | 2026-12-12T07:30 |
-| elve | 32 | 76,181 | 2026-12-12T07:31 |
+| amvgg | 32 | 67,191 | 2026-12-12T07:40 |
+| elve | 32 | 76,824 | 2026-12-12T07:40 |
 
-## AMVGG completed trades: 149,598 total
+## AMVGG completed trades: 149,654 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 1,518 |
+| 2026-12-12 | 1,574 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 07:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:30 | **WhinyBuny**: Owl (FR), Arctic Fox (R), Arctic Fox, Fallow Deer (R), Rose Dragon (FR), Kookaburra (FR), Alley Cat, Munchkin Cat, Border Collie (R), Tiny Wings | **didtje2**: Frost Dragon (FR) |
-| 07:30 | **Kui_Yeager**: Zombie Wolf (MR), Frost Phoenix, Fire Horse Apple | **myaccountslokiyou700**: 2022 Birthday Party Hat, Jester Dragon, Pain au Chat |
-| 07:30 | **28Dawwa_Roblox**: Crystal Egg ×2, Basic Egg | **SomeoneIsGab12**: Snowshoe Hare |
-| 07:30 | **Omar2002548**: Crocodile | **m3owwie**: Frostbite Bear, Ride-A-Pet Potion ×4 |
-| 07:30 | **AL_foK**: Cow (FR), Spring Bunny Hood, English Sheepdog (NR), Ride-A-Pet Potion ×2, Purple Heart Glasses ×3, Picnic Basket | **NastyRu2022**: Candicorn, Munchkin Cat (NR) |
-| 07:30 | **addAquaskycode2015**: Reindeer Dragon ×16 | **Dorky_xxx**: Strawberry Hatchlings |
-| 07:30 | **Awawasjja**: Jeff's Nametag, Eco Brown Earth-Wizard Hat, Ride-A-Pet Potion, Snowshoe Hare ×3 | **scrossgirl**: Spring Bunny Hood |
-| 07:30 | **LightningCheetah2451**: Blue Cat Ear Headphones, Amami Rabbit | **Dash_2023crashh**: Ride-A-Pet Potion |
-| 07:30 | **LightningCheetah2451**: Ride-A-Pet Potion | **D3ATH5521**: Unicorn |
-| 07:30 | **LightningCheetah2451**: Diamond Hamster | **BverlyBlue**: Fly-A-Pet Potion |
-| 07:25 | **444_asleep**: Fly-A-Pet Potion | **ki1wilov**: Cupcake Sprinkle Wings ×2 |
-| 07:25 | **Egorgoric13**: Ride-A-Pet Potion ×5 | **antuco_tuco909**: Ballet Swan (FR) |
-| 07:25 | **Pipylka227**: Peppermint Penguin, Ride-A-Pet Potion ×2 | **molk5op9**: Cow (R) |
-| 07:25 | **molk5op9**: Alpaca (FR), Kangaroo (FR), 2022 Birthday Cake, Flamingo (FR), Ride-A-Pet Potion | **DragonBaconeBoss1**: Goose (NR) |
-| 07:25 | **8qgdiw9**: Three Blind Mice ×12 | **molk5op9**: Ride-A-Pet Potion |
+| 07:40 | **azxpredxtorn**: Chef Hat, Ride-A-Pet Potion, Stray Cat Dragon | **MatchaL0veer**: Reindeer Dragon ×4 |
+| 07:40 | **the_gido9fan2**: Lion (FR), Crocodile (FR), Fly-A-Pet Potion | **molk5op9**: Mule (MFR) |
+| 07:40 | **c_ischeese**: Bat Dragon (FR), Tiny Wings, Pig (FR) | **ximblim123**: Parrot (NFR) ×2, Strawberry Shortcake Bat Dragon (FR) ×4 |
+| 07:40 | **gabsotuff**: Goose, Moon Rabbit (N) | **Emi_Waff**: Irish Water Spaniel (NR), Owlbear, Tortuga de la Isla (R) |
+| 07:40 | **SOYAMILKGIIGLES**: Strawberry Shortcake Bat Dragon (MFR) | **breedbada**: Cabbit (MFR) |
+| 07:40 | **Erion_ORG**: Shiver Wolf, Mr. Whiskerpips, Koi Carp, Halloween Evil Dachshund | **Jhonell_ROBLOX**: Snow Owl (R) |
+| 07:40 | **Sparkod36**: Fly-A-Pet Potion ×2 | **XxkylaxX_Cutee**: Ermine (MR) |
+| 07:40 | **HanaHana759264**: Jester Dragon (FR) | **za_Donbasss2014**: Hooray (N) |
+| 07:40 | **euyd0**: Pig (FR), Arctic Fox | **X3yy22**: Candicorn (FR) |
+| 07:40 | **diss0c1at1on**: 2026 Birthday Butterfly (N), Thunderfisher (N) ×2, Bubblegeist ×4 | **Asem4810024**: Ride-A-Pet Potion |
+| 07:40 | **nikito4ka567a**: Cabbit (R) | **CandyCat151009_YX**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
+| 07:40 | **kioko1228**: Balloon Unicorn (FR) ×2, Cabbit (NR), Strawberry Shortcake Bat Dragon (NFR), Copycat, Strawberry Hatchlings | **untwil**: Balloon Unicorn (NFR) |
+| 07:40 | **iaMatthieu1**: 2022 Birthday Party Horn | **idarealbunny**: Giant Anteater (FR), Nessie |
+| 07:40 | **AutoHasRisen**: Reindeer Dragon ×5, Fly-A-Pet Potion ×2 | **roblox_user_9559902919**: Strawberry Penguin (FR) |
+| 07:40 | **veronica_0342**: Strawberry Hatchlings ×3 | **Popp_902**: Pink Cat (NFR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
