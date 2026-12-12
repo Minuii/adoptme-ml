@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 13:26 UTC by the scrape workflow._
+_Updated 2026-12-12 13:30 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 13:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 79,781 | 2026-12-12T13:25 |
-| elve | 32 | 91,544 | 2026-12-12T13:25 |
+| amvgg | 32 | 79,960 | 2026-12-12T13:30 |
+| elve | 32 | 91,562 | 2026-12-12T13:30 |
 
-## AMVGG completed trades: 151,098 total
+## AMVGG completed trades: 151,118 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 3,018 |
+| 2026-12-12 | 3,038 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 13:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:21 | **Takai_Disgusting**: Little Lamb (FR), Orca (FR), Ocelot (NR) | **maks_aa11**: Fly-A-Pet Potion |
-| 13:21 | **PxP_10111**: Werewolf (FR), Ride-A-Pet Potion ×3 | **angelina67238**: Kangaroo (FR) |
-| 13:21 | **lovely_frenchbuldog**: Ride-A-Pet Potion | **lo0vyyu**: Crystal Egg ×18 |
-| 13:21 | **nayenrs**: Ride-A-Pet Potion ×2 | **6arixia**: Bunny Swirl (N) |
-| 13:21 | **6arixia**: Rain Cloud Hat, Spring Bunny Hood | **Tradeaccountonlycris**: Unicorn Horn |
-| 13:21 | **XdxSkyniktoxdX**: Ride-A-Pet Potion | **werreriss0**: Water Rabbit, Happy Duckling |
-| 13:21 | **jobma228**: Strawberry Shortcake Bat Dragon (FR), Flamingo, Pig (FR), Golden Lettuce | **Fahjiko_543017**: Kangaroo (NFR), Fly-A-Pet Potion, Goose (R) |
-| 13:21 | **Girl_28907**: Frost Fury (FR), Reindeer Dragon (N), Ride-A-Pet Potion | **EMO098761**: Strawberry Hatchlings |
-| 13:21 | **BL00DST4RRZ**: Turtle (FR), Kangaroo (FR), Quokka (NR), Samoyed (M) | **LostKeksik**: Strawberry Shortcake Bat Dragon (FR) |
-| 13:21 | **448cyn844**: Patchy Bear (M), Endangered Egg ×11 | **smoresking123**: Ride-A-Pet Potion |
-| 13:21 | **alwyzchlqe**: Hot Doggo (FR) | **JH0YCE**: Albino Gorilla (MFR) |
-| 13:21 | **smoresking123**: Ride-A-Pet Potion, Fairytale Egg | **JustP1errot**: Nebula Snake (NR) |
-| 13:21 | **bwyyann**: Strawberry Shortcake Bat Dragon (FR) ×7, Chocolate Chip Bat Dragon (FR) ×2, Christmas Pudding Pup (NR) | **hdhehemr**: Alpaca (M) |
-| 13:21 | **Koshka_Alinka8**: Strawberry Clip, Llamalush Purse Pet | **d4rlingjazzy**: Ride-A-Pet Potion |
-| 13:21 | **Veter_Okey14**: Influencer Gibbon, Black Macaque, Black Springer Spaniel | **wrawixx**: Ride-A-Pet Potion ×2 |
+| 13:30 | **n3cr0m4ncey**: Unfortunate Eyelashes, Gold Circle Glasses | **unicorn_learna**: Snowshoe Hare (N) |
+| 13:30 | **austytedgirl**: Fly-A-Pet Potion | **altushka315**: Haetyphoon |
+| 13:30 | **volkodav0069**: Fallow Deer (R) | **yyyoonmii**: Ram (R), Ride-A-Pet Potion, Lamb (R), Zombie Wolf, French Bulldog, Burger Bear, Reindeer Dragon |
+| 13:30 | **Bismuth234**: Peppermint Penguin, Green-Chested Pheasant | **Crystal_andLisa**: Siamese Cat (R), Arctic Fox (R), Fly-A-Pet Potion |
+| 13:30 | **Khylynnjr**: Copycat | **NoobToNorthernLands**: Ride-A-Pet Potion ×5 |
+| 13:30 | **Robloxiscool_921**: Goose (NFR), Goose (FR), Siamese Cat (FR), Red Dutch Guinea Pig | **VvK1e**: Parrot (FR) |
+| 13:30 | **Cowa_437**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×13 | **ihaveacrushk02**: Kangaroo (FR) |
+| 13:30 | **lipton_lipton83**: Ride-A-Pet Potion ×4, Boohoo (N) | **Vannesa45123**: Spring Bunny Hood |
+| 13:30 | **3L1EE**: Drake ×3 | **XSad_CharaX**: Ride-A-Pet Potion ×3 |
+| 13:30 | **sooyaa_chae**: Ride-A-Pet Potion | **lowarshiwlc**: Ezo Flying Squirrel ×16 |
+| 13:30 | **TT_0qwerty45**: Cow, Pupcake (MFR), Nautilus (MFR), Giant Blue Scarab (MR), Santa Hat ×4, Ginger Cat (MFR), Goth Shoes, Propeller Hat, Fly-A-Pet Potion ×2, Banana Hat, Spring Bunny Nose | **didtje2**: Evil Unicorn (FR) |
+| 13:30 | **Jessy85600**: Pig (R) ×4, Pig (FR) | **Illitfofasbr2**: Strawberry Shortcake Bat Dragon (FR) |
+| 13:30 | **violencesoul**: Tiny Wings | **CandysRob**: Cat Plush, Phoenix Plush, Easter Bunny Plush, Bunny Plush, Chick Plush, Croc Plush, Elephant Plush, Puppy Plush, Llama Plush, Polar Bear Plush, Heart Plushie, Squid Plush, Chocolate Bunny Balloon, Christmas Cat Rattle, Patterns Egg, Stripes Egg, Stars Egg, Zombie Buffalo Plush |
+| 13:30 | **sweeticecreammmi**: Goldhorn, Mongoose (NR), Jumpscare (M), Stitches (N), Stray Cat Dragon ×3, Mummy Spider (N), Shetland Pony Dark Brown (M) | **33_chachi**: Shrew |
+| 13:30 | **mariasnezinka**: Kiwi Kiwi ×2 | **super_dishik**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
