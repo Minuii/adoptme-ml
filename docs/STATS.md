@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 18:31 UTC by the scrape workflow._
+_Updated 2026-12-12 18:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 18:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 91,305 | 2026-12-12T18:30 |
-| elve | 32 | 104,837 | 2026-12-12T18:30 |
+| amvgg | 32 | 91,689 | 2026-12-12T18:40 |
+| elve | 32 | 105,539 | 2026-12-12T18:40 |
 
-## AMVGG completed trades: 153,008 total
+## AMVGG completed trades: 153,121 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 4,928 |
+| 2026-12-12 | 5,041 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 18:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:26 | **summerdounut123**: Glormy Leo (FR), Glormy Hound, Hare | **Little_Skuz**: Bunny Swirl (MR) |
-| 18:26 | **sleepwound1820**: Ride-A-Pet Potion ×18 | **LLLLLL1283**: Grim Dragon (FR) |
-| 18:26 | **atweakk**: Butter Knife, Bready Necklace, Elf Shoes | **XxMyDilaxKocoboKaRxX**: Fly-A-Pet Potion |
-| 18:26 | **LadyHappyHamsterPlay**: Mr. Whiskerpips ×2 | **Dasha_cat754**: Ride-A-Pet Potion |
-| 18:26 | **gogolchmogol82**: Cabbit (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **Culimundimulo**: Alpaca (R), Hamster (R) |
-| 18:26 | **535341hgfaqaa**: Strawberry Hatchlings | **qweertyuiooppd**: Munchkin Cat |
-| 18:26 | **mxruth01**: Reindeer Dragon (M) ×2, Crystal Egg ×16 | **Grin900**: Strawberry Hatchlings ×3 |
-| 18:26 | **hello392919**: Space Whale | **meiikoraa**: Ranger Beaver |
-| 18:26 | **Amilulu321**: Evil Unicorn (NFR), Goose (NFR), Candicorn (NR), Ice Cream Cone Hat | **elhonoodle**: Parrot (NFR) |
-| 18:26 | **alenasyari13**: Reindeer Dragon ×4 | **Keith_goned**: Fly-A-Pet Potion |
-| 18:26 | **amvggtradesxniz**: Copycat (MFR) | **joee123514**: Moose Calf (MFR), Royal Corgi (MFR) |
-| 18:26 | **Fan_deJennaO**: Papa Moose | **Willowstorm_WaCa**: Ride-A-Pet Potion ×6 |
-| 18:26 | **Barbar1971**: Australian Kelpie | **0Miss_Ellis0**: Snowshoe Hare |
-| 18:26 | **Chicken_Drumsticksss**: Crystal Egg ×18 | **msgarcia4**: Ride-A-Pet Potion |
-| 18:26 | **teryyyrttgfy**: Skeleton Winged Glider | **BHTN_CANXRE**: Ride-A-Pet Potion ×2 |
+| 18:40 | **DioBrando_pidr**: Flamingo (FR), Kangaroo (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 | **Ksusha_broooooo**: Turtle (NFR) |
+| 18:40 | **locdany786**: Pain au Chat ×4 | **Vxentrix**: Snowshoe Hare ×6 |
+| 18:40 | **mira112709**: Ride-A-Pet Potion ×4 | **Night_Fr0st464**: Reindeer Dragon ×9 |
+| 18:40 | **YokiShee**: Skelicorn, Black Kite, Ghostly Cat, Momma Moose, Peachick, Ocelot (N), Narwhal, Angler Fish, Cattuccino | **ilovftf_t**: Ride-A-Pet Potion |
+| 18:40 | **PrincessJV101**: Ride-A-Pet Potion | **Chicken_Drumsticksss**: Crystal Egg ×18 |
+| 18:40 | **Leongirl67**: Dalmatian (FR) | **J43R0M3**: Siamese Cat (NFR) |
+| 18:40 | **bloem203**: Elephant (R), Candicorn, Ride-A-Pet Potion | **dacha_123561**: Sugar Glider (FR) |
+| 18:40 | **Babielily1**: Unicorn Horn, Toaster Hat, Spring Bunny Hood, Tiny Wings, Spring Bunny Nose | **Mafers_890**: Cabbit (FR), Winged Tiger (R) |
+| 18:40 | **Alex4733583**: Lion Cub (MFR), Hare (MFR) | **TANSKlN**: Crow (FR) |
+| 18:40 | **Aimep3apesta**: Pancake Stack | **lxngingheart**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 18:40 | **GAV_6066**: Tropical Surge Mega Neon Paint | **Zyniathebaddie1**: Rose Quartz Glow Mega Neon Paint |
+| 18:40 | **K1MM007**: Dango Penguins (M), Fly-A-Pet Potion, Ride-A-Pet Potion, Toaster Hat | **the1nonlyst4rz**: Unicorn Horn, Candicorn |
+| 18:40 | **sleepwound1820**: Skele-Rex (FR) | **dian_diW**: Ride-A-Pet Potion |
+| 18:40 | **Gan563o**: Arctic Fox (R), Jester Dragon (FR), Christmas Pudding Pup (R), Admin Abuse Egg ×4 | **yRafah_Bloxinha**: Candicorn (FR) |
+| 18:40 | **Caba7Senpai**: Turtle (FR), Chocolate Dutch Guinea Pig (MFR) | **Jakegameing142**: Strawberry Hatchlings (FR), Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
