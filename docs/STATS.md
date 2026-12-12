@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 13:40 UTC by the scrape workflow._
+_Updated 2026-12-12 13:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 13:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 80,325 | 2026-12-12T13:40 |
-| elve | 32 | 92,263 | 2026-12-12T13:40 |
+| amvgg | 32 | 80,521 | 2026-12-12T13:45 |
+| elve | 32 | 92,311 | 2026-12-12T13:46 |
 
-## AMVGG completed trades: 151,173 total
+## AMVGG completed trades: 151,231 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 3,093 |
+| 2026-12-12 | 3,151 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 13:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:40 | **llowkeymarii**: Sabertooth (N) | **MohamedAmine4Ever**: Blue Boohoo Mega Neon Paint |
-| 13:40 | **lordbeam31**: Fly-A-Pet Potion ×13 | **Icnobbadisalt**: Turtle (FR) |
-| 13:40 | **Berfin_Selin**: Cow (FR), Candicorn (R), Fly-A-Pet Potion ×11 | **lordbeam31**: Hedgehog (FR) |
-| 13:40 | **UnikittyQwQ_l**: Fly-A-Pet Potion | **Emmableep**: Cake Friend (N) |
-| 13:40 | **ishibana0967**: Ride-A-Pet Potion ×10, Fly-A-Pet Potion ×5 | **zhenixx12**: Unicorn Horn |
-| 13:40 | **Imcute10088**: Fly-A-Pet Potion | **8_lsr**: Whoopee Cushion, Respectful Mustache, Round Fallow Deer Sticker |
-| 13:40 | **Jonukas_lietuva**: Chocolate Chip Bat Dragon (NFR), Werewolf (FR) | **GUGUBA_GAMER2009**: Candicorn (MFR) |
-| 13:40 | **Lem0n_org**: Shark Puppy (FR), Unicorn Horn, Queen Bee (NFR), Pet Handler Pro Certificate | **marchthenewest**: Strawberry Hatchlings (N) |
-| 13:40 | **CheesecakeLifestyle**: Evil Unicorn (FR), Goose (FR), Arctic Fox (FR), Bolt ×2, Fairytale Egg ×3 | **v6mpireeee**: Crow (FR) |
-| 13:40 | **ZGraysonMaxFoxs**: Ezo Flying Squirrel ×18 | **Manga11998**: Ride-A-Pet Potion |
-| 13:40 | **tekap55**: S'mores Raccoon (N), Fly-A-Pet Potion, Ride-A-Pet Potion | **MiaxLia_preppy**: Pupcake (M) |
-| 13:40 | **lovely_frenchbuldog**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
-| 13:40 | **CrankyCrowx**: Cryptid (FR), Rainbow Maker | **Akeem8903133333**: Parrot (FR) |
-| 13:40 | **Cnewok121**: S'mores Raccoon, Unicorn | **Mal_lyalyalya**: Fly-A-Pet Potion |
-| 13:40 | **d4rlingjazzy**: Fly-A-Pet Potion | **Joshxchi**: Solaris |
+| 13:45 | **hxmwz1**: Ride-A-Pet Potion, Ginger Cat (NFR) | **lesasham1**: Reindeer Dragon ×3 |
+| 13:45 | **herbyrap**: Goose (FR) | **MckDull**: Strawberry Shortcake Bat Dragon (FR) |
+| 13:45 | **tarrace_house**: Ride-A-Pet Potion, Fly-A-Pet Potion | **NummieNummiegirl**: Shooting Star Board |
+| 13:45 | **AMELIA999111666**: Mr. Whiskerpips (N), Mrs. Whiskerpips | **jauzyp**: Ride-A-Pet Potion |
+| 13:45 | **TulipPetal_1**: Ride-A-Pet Potion ×4 | **Hehayyudjdbbd**: Fly-A-Pet Potion ×2 |
+| 13:45 | **Floriandeva**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3 | **Mal_lyalyalya**: Munchkin Cat (R) |
+| 13:45 | **chadndbrad**: Giraffe (FR) | **mikepower240508**: Crow (NFR), 2022 Birthday Party Hat, 2022 Birthday Party Horn ×2 |
+| 13:45 | **ksantii_bc**: Goose (NFR), Siamese Cat (R) | **drapionplayer193**: Alpaca (NFR) |
+| 13:45 | **Beronika_40**: Fly-A-Pet Potion, Admin Abuse Egg ×2 | **Adoptmefan0170**: Ride-A-Pet Potion ×2 |
+| 13:45 | **zxl0106**: Fly-A-Pet Potion | **Khylynnjr**: Haetyphoon |
+| 13:45 | **Aquatic_Cor**: Haetae (FR), Shark (MFR), Pirate Hermit Crab (MFR), Elephant (FR), Happy Clam (NFR), Haetyphoon (N) | **NotSweatyOnion**: Undead Jousting Horse, Husky (MFR), Werewolf (R), Frost Fury (NFR), Christmas Pudding Pup (NR), Tortoiseshell Guinea Pig, Strawberry Shortcake Bat Dragon (R), Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion |
+| 13:45 | **werreriss0**: Elf Hat | **irisjgh6**: Pet Handler Pro Certificate |
+| 13:45 | **00dolls**: Kiwi Kiwi ×4 | **ii_Quinns**: Pet Handler Pro Certificate |
+| 13:45 | **arishkaaaaaaa5430**: Strawberry Hatchlings | **kittychankawaii96419**: Tilcayo |
+| 13:45 | **karamelka486**: Shadow Dragon (FR), Owl (FR), Strawberry Shortcake Bat Dragon (FR) | **Skygui777**: Bat Dragon (FR), Unicorn (MFR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
