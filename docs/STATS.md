@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 13:16 UTC by the scrape workflow._
+_Updated 2026-12-12 13:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 13:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 79,428 | 2026-12-12T13:15 |
-| elve | 32 | 90,986 | 2026-12-12T13:16 |
+| amvgg | 32 | 79,781 | 2026-12-12T13:25 |
+| elve | 32 | 91,544 | 2026-12-12T13:25 |
 
-## AMVGG completed trades: 151,046 total
+## AMVGG completed trades: 151,098 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 2,966 |
+| 2026-12-12 | 3,018 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 13:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:11 | **sonicpikmin7**: Ride-A-Pet Potion | **Gnkhfcd**: Teddy Bear Friend (M) |
-| 13:11 | **codasty15**: Cotton Candy Hat, Marshmallow Friend | **N1ghtz_stxrr**: Ride-A-Pet Potion |
-| 13:11 | **ShadepyHyper2199043**: Bat Dragon (FR), Bat Dragon, Cryptid (FR) ×2, Elephant (FR), Cherry-On-Top | **ktchamdaan**: Bat Dragon (NFR) |
-| 13:11 | **xiparo**: Hooray ×5 | **Killed_HGH7**: Ride-A-Pet Potion |
-| 13:11 | **15kjulqq**: Chocolate Chip Bat Dragon (NFR), Malaysian Tapir (MR), Ride-A-Pet Potion | **Lana_339**: Sheeeeep (MFR), Unicorn Horn |
-| 13:11 | **vilusitappp**: Ride-A-Pet Potion ×2 | **Killed_HGH7**: Vanilla Penguin (FR) |
-| 13:11 | **Jayiah_119**: Rain Cloud Hat, Tiny Wings, Toaster Hat | **Sundaebunii**: Cow (FR) |
-| 13:11 | **diana08759**: Ride-A-Pet Potion ×3 | **ii_xcupid**: Mini Schnauzer (N) |
-| 13:11 | **33_chachi**: Red Dutch Guinea Pig (NR) | **jmarie813**: Flaming Fox (NR), Chihuahua (M), Reindeer Dragon (N) |
-| 13:11 | **adoorqe**: Chocolate Chip Bat Dragon (NFR), African Wild Dog (FR), Dragonfruit Fox (MFR), Kangaroo (NFR), Hare (NFR), Toaster Hat, Ice Cream Cone Hat, Arctic Fox | **snula33**: Crow (NFR) |
-| 13:11 | **Poor_toRiichuwu**: Fly-A-Pet Potion ×4 | **kittychankawaii96419**: Cupid Dragon (FR) |
-| 13:11 | **Peresmechnik**: Kangaroo (R) | **pivozkranu**: Strawberry Hatchlings (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 13:11 | **cIubicaruss**: Chihuahua | **Duliang_angsohoy**: Hooray |
-| 13:11 | **crypticfawnxw**: Cow (FR), Spring Bunny Hood | **bvnxqt**: Hot Doggo (FR) |
-| 13:11 | **abscbngma123456**: Ezo Flying Squirrel ×18 | **Unicorn_Galaxy020**: Ride-A-Pet Potion |
+| 13:21 | **Takai_Disgusting**: Little Lamb (FR), Orca (FR), Ocelot (NR) | **maks_aa11**: Fly-A-Pet Potion |
+| 13:21 | **PxP_10111**: Werewolf (FR), Ride-A-Pet Potion ×3 | **angelina67238**: Kangaroo (FR) |
+| 13:21 | **lovely_frenchbuldog**: Ride-A-Pet Potion | **lo0vyyu**: Crystal Egg ×18 |
+| 13:21 | **nayenrs**: Ride-A-Pet Potion ×2 | **6arixia**: Bunny Swirl (N) |
+| 13:21 | **6arixia**: Rain Cloud Hat, Spring Bunny Hood | **Tradeaccountonlycris**: Unicorn Horn |
+| 13:21 | **XdxSkyniktoxdX**: Ride-A-Pet Potion | **werreriss0**: Water Rabbit, Happy Duckling |
+| 13:21 | **jobma228**: Strawberry Shortcake Bat Dragon (FR), Flamingo, Pig (FR), Golden Lettuce | **Fahjiko_543017**: Kangaroo (NFR), Fly-A-Pet Potion, Goose (R) |
+| 13:21 | **Girl_28907**: Frost Fury (FR), Reindeer Dragon (N), Ride-A-Pet Potion | **EMO098761**: Strawberry Hatchlings |
+| 13:21 | **BL00DST4RRZ**: Turtle (FR), Kangaroo (FR), Quokka (NR), Samoyed (M) | **LostKeksik**: Strawberry Shortcake Bat Dragon (FR) |
+| 13:21 | **448cyn844**: Patchy Bear (M), Endangered Egg ×11 | **smoresking123**: Ride-A-Pet Potion |
+| 13:21 | **alwyzchlqe**: Hot Doggo (FR) | **JH0YCE**: Albino Gorilla (MFR) |
+| 13:21 | **smoresking123**: Ride-A-Pet Potion, Fairytale Egg | **JustP1errot**: Nebula Snake (NR) |
+| 13:21 | **bwyyann**: Strawberry Shortcake Bat Dragon (FR) ×7, Chocolate Chip Bat Dragon (FR) ×2, Christmas Pudding Pup (NR) | **hdhehemr**: Alpaca (M) |
+| 13:21 | **Koshka_Alinka8**: Strawberry Clip, Llamalush Purse Pet | **d4rlingjazzy**: Ride-A-Pet Potion |
+| 13:21 | **Veter_Okey14**: Influencer Gibbon, Black Macaque, Black Springer Spaniel | **wrawixx**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
