@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 00:40 UTC by the scrape workflow._
+_Updated 2026-12-12 00:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 00:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 51,963 | 2026-12-12T00:40 |
-| elve | 32 | 59,487 | 2026-12-12T00:40 |
+| amvgg | 32 | 52,179 | 2026-12-12T00:45 |
+| elve | 32 | 59,543 | 2026-12-12T00:46 |
 
-## AMVGG completed trades: 148,239 total
+## AMVGG completed trades: 148,256 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 159 |
+| 2026-12-12 | 176 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 00:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:40 | **EthanNovaZoom2024**: Mini Pig (FR) | **yeetimaheadout7**: Kangaroo (FR), Turtle (FR), Ride-A-Pet Potion |
-| 00:40 | **realuseris_sh191125**: Black Springer Spaniel (NR), Koala (MFR) | **Lasagnalover391**: Seabed Creeper (MR), Paint Sealer ×2 |
-| 00:40 | **mbarakxd2007**: Fly-A-Pet Potion | **Coconut_92j**: Shiver Cone Bait ×9, Subzero Popsicle Bait ×3 |
-| 00:40 | **getsdar**: Ride-A-Pet Potion, Purrowl ×2 | **Puppylover227331**: French Bulldog |
-| 00:40 | **monewoo99**: Peppermint Penguin (FR), Fly-A-Pet Potion | **Nasshie_playsbloxYT**: Strawberry Hatchlings (N) |
-| 00:40 | **Ma_ngo15**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 | **Ranitaisback**: Tiny Wings |
-| 00:40 | **selene_ladelgadaxd**: Ride-A-Pet Potion ×15, Fly-A-Pet Potion | **Dr3mi4000**: Bush Elephant (FR) |
-| 00:40 | **mizixzy**: Ride-A-Pet Potion | **xUnknown789**: Reindeer Dragon ×3 |
-| 00:40 | **dessertsanddrinks**: Arctic Fox (FR) | **PRODAZA_STARPETS**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 |
-| 00:40 | **Triftxyy**: Owl (FR) ×2, Strawberry Shortcake Bat Dragon (FR), Cow (FR) | **kuraxpxika**: Owl (NFR) |
-| 00:40 | **asgdhfefhfhru1**: Crystal Egg ×15 | **oxoglockz**: Urban Egg |
-| 00:40 | **Sideret0rt0**: Munchkin Cat (R), Ride-A-Pet Potion ×2 | **uwvyuu**: Lion (R) |
-| 00:40 | **asgdhfefhfhru1**: Crystal Egg ×18 | **oxoglockz**: Ride-A-Pet Potion |
-| 00:40 | **userfin3**: Chocolate Chip Bat Dragon (FR), Candyfloss Chick (FR), Unicorn (MFR), Cake Friend (MFR), Black Macaque (MFR), Castle Hermit Crab (MFR) ×2, Tarsier (MFR), Horse (MFR), Pupcake (MFR), Koala (MFR) | **GrindAccount_N1**: Balloon Unicorn (FR) |
-| 00:40 | **GrindAccount_N1**: Cryptid (NFR), Grim Dragon (MFR), Strawberry Shortcake Bat Dragon (MFR) | **nenadlry4**: Cryptid (MFR) |
+| 00:45 | **NOBIIIEEE11**: Fairy Bat Dragon (FR) | **HunterR0gueThunder**: Reindeer Dragon (M) ×2 |
+| 00:45 | **autumngrace777**: Kangaroo (FR), Border Collie, Chocolate Dutch Guinea Pig (N), Momma Moose (NR) | **NOBIIIEEE11**: Hot Doggo (FR) |
+| 00:45 | **DIANO4KAJ**: Reindeer Dragon | **xilawn2023**: Ride-A-Pet Potion |
+| 00:45 | **sandrew429**: Slimingo (NFR) | **ambersugoi**: Flash Weasel (FR) |
+| 00:45 | **XDonaltroniskersonX**: Strawberry Hatchlings | **jackrobb24**: Munchkin Cat |
+| 00:45 | **genesis_5098**: Strawberry Hatchlings | **josuebogarr**: Snowshoe Hare (M) ×2 |
+| 00:45 | **GINGERONE2022**: Villain Gibbon (N) | **Xxsunflower_watherxX**: Reindeer Dragon ×2 |
+| 00:45 | **00099hh1**: Crocodile (FR), Crocodile (R) | **santrababaaa**: Unicorn (MFR) ×2 |
+| 00:45 | **46nyako**: Balloon Unicorn, Caterpillar | **Erin2011S**: Werewolf (MFR) |
+| 00:45 | **ksantii_bc**: Siamese Cat, Alley Cat (N), Shark Puppy, Cupid Dragon (R) | **Cutie_wolfie20**: Mini Pig (FR) |
+| 00:45 | **JenYAsha2akk12**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **Aisyzxu**: Frost Fury (FR) |
+| 00:45 | **loco3u5**: Toy Poodle (MFR), Snowball Pug (MFR), Pet Handler Pro Certificate | **NOBIIIEEE11**: Snowball Pet (MFR) |
+| 00:45 | **myipdk**: Hedgehog (FR), Cow (FR) | **mamaate193**: Diamond Hummingbird (MFR) |
+| 00:45 | **I3vewavetoearth**: Candyfloss Chick (MFR), Dango Penguins (M), Groundhog (MFR), Ice Cream Cone Hat | **GrindAccount_N1**: Chocolate Chip Bat Dragon (MFR) |
+| 00:45 | **chlo333_alt**: Fly-A-Pet Potion ×2 | **Holasoy_Ryu**: Snowshoe Hare (M) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
