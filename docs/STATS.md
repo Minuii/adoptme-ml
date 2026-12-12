@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 15:56 UTC by the scrape workflow._
+_Updated 2026-12-12 16:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 15:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 85,370 | 2026-12-12T15:55 |
-| elve | 32 | 98,212 | 2026-12-12T15:55 |
+| amvgg | 32 | 85,559 | 2026-12-12T16:00 |
+| elve | 32 | 98,276 | 2026-12-12T16:01 |
 
-## AMVGG completed trades: 152,021 total
+## AMVGG completed trades: 152,057 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 3,941 |
+| 2026-12-12 | 3,977 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 15:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:55 | **kotik_2011080**: Shadow Dragon Ducky (NFR) | **ads22sda**: Fly-A-Pet Potion |
-| 15:55 | **mm2profi417**: Golden Griffin ×10 | **lor55693**: Ride-A-Pet Potion |
-| 15:55 | **v3esoul**: Fly-A-Pet Potion | **halyseh**: Harp Seal |
-| 15:55 | **Lqvari**: Rainbow Maker, Unicorn Horn, Tiny Wings | **LLIIZZYYuw_alt**: Goose (NFR) |
-| 15:55 | **monsterdiedoll**: Ride-A-Pet Potion | **qwerixxo01**: Web Stroller |
-| 15:55 | **roblox_user_9559902919**: Bobageist (N), Bolt (N), Clockwork Mouse (N), Ocelot (N), Orangutan (N), Purrowl ×2, Stray Cat Dragon ×2, Ancient Dragon | **TrmtheGoat**: Ride-A-Pet Potion |
-| 15:55 | **roblox_user_4753536563**: Munchkin Cat | **bubblegumpinkypie30**: Strawberry Hatchlings |
-| 15:55 | **waruKosh**: Ride-A-Pet Potion ×2, Fairytale Egg | **quazza2**: Fly-A-Pet Potion, Mochi Meow |
-| 15:55 | **winwivi**: Munchkin Cat, Meerkat, Ring-Tailed Lemur (R), Shrew, Jester Dragon, Ride-A-Pet Potion | **Mnenormalno_0**: Turtle (FR) |
-| 15:55 | **zeynestryker**: Unicorn Horn, Pet Handler Pro Certificate | **teensillusions**: Strawberry Hatchlings ×2 |
-| 15:55 | **XxxSasha_aaaXxx**: Shadow Dragon (FR) | **Cinzsins**: Giraffe (FR), Crow (FR), Flamingo (FR), Ride-A-Pet Potion ×3 |
-| 15:51 | **cms_6295**: Alley Cat (NR) | **mx1rq3**: Strawberry Hatchlings (FR) |
-| 15:51 | **Tatsumi_mine2**: Chocolate Dutch Guinea Pig, Momma Moose | **Popp_902**: Fly-A-Pet Potion |
-| 15:51 | **kittykyo77**: Chihuahua (M) ×2 | **anime_freaktehee**: Strawberry Hatchlings (FR) |
-| 15:51 | **zheka_12311**: Peppermint Penguin (FR) | **BOISTER0011**: Kangaroo (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×7, Silverback Gorilla (R) |
+| 16:00 | **taliza_lol**: Sakura Spirit (MFR), Ice Cream Hermit Crab (MFR), Bald Eagle (NR), Chocolate Dutch Guinea Pig (N), Ice Cube (M), Unicorn Ducky (MR) | **Msmsmsmsjmsmsm8**: Fairy Bat Dragon (MFR) |
+| 16:00 | **Juliab515**: Tan Chow-Chow (N) | **eggnoobppp**: Ezo Flying Squirrel (N) ×2 |
+| 16:00 | **frx_kingdu13**: Jester Dragon (FR), Ride-A-Pet Potion | **Gan563o**: Copycat (FR) |
+| 16:00 | **lonely_moon50**: Chihuahua | **TQXMST**: Snowshoe Hare ×2 |
+| 16:00 | **nas2007thebest**: Turtle (FR) ×2, Mini Pig (R), 2022 Birthday Cake, Rain Cloud Hat, Siamese Cat, Bush Elephant, Bush Elephant (R), Puffer Fish (MFR) | **leruval**: Owl (FR) |
+| 16:00 | **Lenny_Isales777**: Dalmatian (FR) | **werreriss0**: Turtle (FR), Spring Bunny Hood, Spring Bunny Feet, Propeller Hat, Golden Lettuce, Jeff's Nametag, Pet Handler Pro Certificate ×3, Fly-A-Pet Potion ×7 |
+| 16:00 | **poman7755**: Frost Fury (FR) | **obvxcx**: Copycat (FR), Unicorn |
+| 16:00 | **lapotaxie_ECM**: Kangaroo (FR), Ballet Swan (FR) | **Oliver20717**: Border Collie (FR), Munchkin Cat |
+| 16:00 | **Seiyakung_TV**: Arctic Reindeer | **KirbyMineTnite123**: Fairy Bat Dragon, Fairy Bat Dragon (FR) |
+| 16:00 | **s_coki**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion | **3eyoxl**: Grim Dragon (FR) |
+| 16:00 | **Om3gaiiVip3r8129025**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **s_coki**: Strawberry Tortle |
+| 16:00 | **P50**: Fly-A-Pet Potion ×2 | **tekap55**: Jester Dragon |
+| 16:00 | **Mizumi_yiku**: Pet Handler Pro Certificate | **bis0uss**: Ride-A-Pet Potion ×2 |
+| 16:00 | **Jasmine_officially1**: Mole (N) ×2, Lunar Tiger (N), Black Moon Bear (N) ×2 | **kltynsmm**: Ride-A-Pet Potion |
+| 16:00 | **Fidelia2131415**: Ranger Beaver (R) | **isavi2021**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
