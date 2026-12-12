@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 04:01 UTC by the scrape workflow._
+_Updated 2026-12-12 04:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 04:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 59,615 | 2026-12-12T04:00 |
-| elve | 32 | 67,584 | 2026-12-12T04:01 |
+| amvgg | 32 | 59,961 | 2026-12-12T04:10 |
+| elve | 32 | 68,129 | 2026-12-12T04:10 |
 
-## AMVGG completed trades: 148,943 total
+## AMVGG completed trades: 148,991 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 863 |
+| 2026-12-12 | 911 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 04:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:00 | **Sabrina_Spellment**: Pupcicle | **qwelxzz**: Gingerbread Mansion |
-| 04:00 | **peepshaze**: Halloween White Ghost Dragon (MFR) | **Legion_Army15**: Strawberry Hatchlings (NFR), Pet Handler Pro Certificate ×2 |
-| 04:00 | **Emmaarias4311**: Mermaid Mansion, Ghost Bunny, Airplane Stroller, French Fries Stroller | **digdogfourty**: Heart Stroller |
-| 04:00 | **justewwkyowtieee**: Strawberry Hatchlings (NFR), Jester Dragon, Jousting Horse (R) | **AlianaRosees**: Polar Bear (MFR), Hooray Pink Mega Neon Paint |
-| 04:00 | **ximblim123**: Flamingo (R), Purple Butterfly, Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Tuxedo Cat | **NoobToNorthernLands**: Fairy Bat Dragon (FR) |
-| 04:00 | **kaylamicmi**: Christmas Pudding Pup, Jester Dragon, Puffin (FR), Ballet Swan, Owlbear, Field Mouse, Fallow Deer, Diamond Amazon, Strawberry Hatchlings, Shark Puppy (FR), Frostbite Bear, Candicorn, Siamese Cat (FR), Sugar Glider (R), Mini Pig (R), Field Mouse (NR), Spring Bunny Nose, Muskrat (M) | **C0xrbin**: Owl (FR) |
-| 04:00 | **l579azh**: Reindeer Dragon, Snowshoe Hare ×7 | **Shynisocool**: Ride-A-Pet Potion |
-| 04:00 | **notStella_st4r**: Kangaroo (R), Phoenix (MFR), Ram (NFR) | **swrvexx**: Cow (FR), Strawberry Hatchlings (R) |
-| 04:00 | **MoonintheEarth_Luna**: Pro Ghost Blaster | **kjcool356**: Premium Camping Tent |
-| 04:00 | **nayenrs**: Fly-A-Pet Potion, Moon Rabbit | **eri_okay**: Burger Bear (N) |
-| 04:00 | **JaslynSalvatore**: Ezo Flying Squirrel (M), Ice Cream Cone Hat, Spring Bunny Nose | **brinIeybaddie**: Tiny Wings |
-| 04:00 | **misterbunn98**: Fly-A-Pet Potion | **Dontrymeomm**: Spring Bunny Feet |
-| 04:00 | **Traderie_Acc200**: Ride-A-Pet Potion ×17 | **nabozari112**: Fly-A-Pet Potion ×9 |
-| 04:00 | **rawrzyzzZ**: Strawberry Hatchlings (NFR), Tortoiseshell Guinea Pig (FR), Spring Bunny Hood | **silver_surfer676767**: Velocirooster (MFR) |
-| 04:00 | **01xfzv**: Chihuahua ×9 | **fflintclock**: Harp Seal |
+| 04:11 | **Ashdorae**: Crystal Egg ×18 | **juanitox646566**: Ride-A-Pet Potion |
+| 04:11 | **CarlyArtzVA**: Ride-A-Pet Potion ×2 | **Xxxxashhhh**: Fly-A-Pet Potion |
+| 04:11 | **Nancy2002Nguyen**: Fairy Bat Dragon (FR) | **Vxllerie_0**: Border Collie (R), Munchkin Cat (R), Kitty Bat (FR) |
+| 04:11 | **Humoriiiist**: Fly-A-Pet Potion ×2, Blue Boohoo Mega Neon Paint, Ride-A-Pet Potion | **wavehrt**: Horse And Carriage |
+| 04:11 | **so3swag**: Ride-A-Pet Potion | **sxmplyfalie**: Ratatoskr (M) |
+| 04:11 | **21kStock**: Owl (MFR) | **NinjaXDHI**: Owl (NFR) ×2, Frost Dragon (FR), Evil Unicorn (FR) ×2 |
+| 04:11 | **RebornToPlayRoblox**: Chameleon (N) | **YABROGHEE**: Ride-A-Pet Potion ×3 |
+| 04:11 | **parrot_carrotys**: Alley Cat, Christmas Pudding Pup, Sheeeeep, Puffin, Velocirooster, Turkey (R), Llama (R), Wild Boar, Pupcicle | **demolay28**: Flamingo (FR) |
+| 04:11 | **Te4_3rr0rs**: Jester Dragon | **Diec19Nuevec**: Ezo Flying Squirrel (M) |
+| 04:11 | **Alyssaok_2000**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Jhonell_ROBLOX**: Floating Hand Stroller |
+| 04:11 | **thecutecatma3**: Strawberry Shortcake Bat Dragon (FR), Cabbit (R) | **littleprettydolllx**: Owlbear (MFR), Pet Handler Pro Certificate, Ride-A-Pet Potion |
+| 04:11 | **Cooking1626**: Halloween White Ghost Dragon (NFR) | **fIuorines**: Tilcayo (FR) |
+| 04:11 | **Shadx_1553**: Parrot (FR), Unicorn Horn, Ride-A-Pet Potion, Cracked Egg | **NoxIith**: Blue Dog (MFR) |
+| 04:11 | **NoxIith**: Candyfloss Chick (NFR), Mini Pig (NFR) | **4532Piggy**: Balloon Unicorn (FR) |
+| 04:11 | **DijaBint2**: Ice Wolf (MFR), Unicorn (MFR) | **ni1ght0ut**: Hare (MFR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
