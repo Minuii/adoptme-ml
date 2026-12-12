@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-11 23:56 UTC by the scrape workflow._
+_Updated 2026-12-12 00:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,13 +13,14 @@ _Updated 2026-12-11 23:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 31 | 98,121 | 2026-12-11T23:55 |
-| elve | 31 | 137,446 | 2026-12-11T23:55 |
+| amvgg | 32 | 50,244 | 2026-12-12T00:00 |
+| elve | 32 | 57,674 | 2026-12-12T00:01 |
 
-## AMVGG completed trades: 148,080 total
+## AMVGG completed trades: 148,095 total
 
 | Day (UTC) | Trades |
 |---|---|
+| 2026-12-12 | 15 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -33,27 +34,26 @@ _Updated 2026-12-11 23:56 UTC by the scrape workflow._
 | 2026-12-01 | 4,236 |
 | 2026-11-30 | 4,902 |
 | 2026-11-29 | 6,567 |
-| 2026-11-28 | 6,485 |
 
 ### Latest 15
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:55 | **LyraFusion**: Crystal Egg ×10 | **luninh512**: Candy Cane Snail |
-| 23:55 | **Kinl3ann**: Cow (FR), Dragonfly (NFR), Kitsune (FR) | **LEXBOOSTIK**: Ranger Beaver (M), Kangaroo (FR), Ice Cream Hermit Crab (NR) |
-| 23:55 | **zyl0ttie_0rr**: Hedgehog, Dalmatian (R), Goose | **REALjaylarp**: Parrot (FR) |
-| 23:55 | **elproXD_7v7**: Ride-A-Pet Potion ×3 | **klaromir**: Dancing Dragon |
-| 23:55 | **Icnobbadisalt**: Kangaroo (FR) | **T3bas1**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×2 |
-| 23:55 | **birdbo00**: Giant Anteater (MFR), Fly-A-Pet Potion ×3, Pet Handler Pro Certificate, Royal Palace Spaniel (N) | **PRODAZA_STARPETS**: Cabbit (FR), Cow (FR) ×2, Sugar Glider (R) |
-| 23:55 | **Lxlly_tiktock**: Dragonfruit Fox (N), Spring Bunny Feet | **sxmplyfalie**: Arctic Fox |
-| 23:55 | **XxBspGirliiixX**: Pain au Chat | **Aggr0berlin**: Malaysian Tapir |
-| 23:55 | **asgdhfefhfhru1**: Crystal Egg ×18 | **RenaPaluta**:  |
-| 23:55 | **Quizzaff**: Cow (FR), Fly-A-Pet Potion ×2 | **che12young**: Chocolate Chip Bat Dragon (FR) |
-| 23:55 | **Sour_L3mon34**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 | **biayuus**: Blue Dog (F) |
-| 23:55 | **thekyiomst**: Reindeer Dragon, Snowshoe Hare, Pom Pom Lemming ×4 | **Kenny_Leon777**: S'mores Raccoon |
-| 23:55 | **ChangeHerWay**: Reindeer Dragon | **ise_0889**: Chihuahua ×3 |
-| 23:55 | **galaxy_moonster**: Albino Gorilla (MFR), Black Macaque (MR) | **JH0YCE**: Latte Kitsune (MFR) |
-| 23:55 | **wxhappy**: Crystal Egg, Ezo Flying Squirrel ×17 | **elicoow**: Reindeer Dragon |
+| 00:00 | **smurf_578**: Budgie Witch ×6, Clumpty ×7 | **vryxsian**: Fairytale Egg ×6 |
+| 00:00 | **kot_leopolld**: Monkey (MFR), Pink Heart Glasses | **INS4N3_M4X**: Spring Bunny Hood |
+| 00:00 | **Icnobbadisalt**: Turtle (FR) | **ilovebelleblossom**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion |
+| 00:00 | **JEN_NZY**: Cow (FR) ×2, Turtle (NFR), Mini Pig (FR) | **Icnobbadisalt**: Parrot (FR) |
+| 00:00 | **Adorbxmiazk**: Slime (MFR), Ride-A-Pet Potion | **Thatscute18**: Chocolate Dutch Guinea Pig (MFR) |
+| 00:00 | **Sirine54440LOL**: Ride-A-Pet Potion | **dodokop14**: Ancient Dragon ×4, Reindeer Dragon |
+| 00:00 | **xSxaz00**: Fairy Bat Dragon (FR), Turtle (FR), Lamb (NFR) | **WalrubearYT**: Dalmatian (FR) |
+| 00:00 | **Froggyblossom90**: Peppermint Penguin (FR), Meerkat (MFR), Snowball Pug (MFR), Leopard Cat (MR), Snow Leopard (M), Fly-A-Pet Potion, Ride-A-Pet Potion | **PRODAZA_STARPETS**: Giant Anteater (MFR) |
+| 00:00 | **Crazygirl_Lolo66**: Panda (MFR), German Shepherd (MFR), Binturong (MFR) | **Calabrese035**: 2022 Birthday Confetti Cannon, Dango Penguins (NFR), Dango Penguins (N) ×2, Dango Penguins ×3, Unicorn (MFR) |
+| 00:00 | **HappinessXVII**: Frostbite Bear | **Shhdhehdneirjndnd**: Ride-A-Pet Potion ×7 |
+| 00:00 | **sqqmvl**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×2 | **Floriandeva**: Kangaroo (R) |
+| 00:00 | **Yuqikwqk**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion | **sofiapopup**: Pig |
+| 00:00 | **Antonipes**: Pupcicle, Ezo Flying Squirrel ×2 | **RavenOcean_2012**: Reindeer Dragon |
+| 00:00 | **N0ELSV1BE**: Goose (R) | **rat_ALIs**: Siamese Cat (FR), Irish Water Spaniel, Red Dutch Guinea Pig, Ram, Puffer Fish, Snowball Pet (R), Merry Mistletroll (R) |
+| 00:00 | **Unicornworth**: Balloon Unicorn (R) | **Erin2011S**: Balloon Unicorn |
 
 ## Elvebredd value changes: 64,934 since 2023-09-16
 
