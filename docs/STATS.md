@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 20:16 UTC by the scrape workflow._
+_Updated 2026-12-12 20:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 20:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 95,384 | 2026-12-12T20:15 |
-| elve | 32 | 109,699 | 2026-12-12T20:16 |
+| amvgg | 32 | 95,756 | 2026-12-12T20:25 |
+| elve | 32 | 110,277 | 2026-12-12T20:25 |
 
-## AMVGG completed trades: 153,651 total
+## AMVGG completed trades: 153,691 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 5,571 |
+| 2026-12-12 | 5,611 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 20:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:15 | **Mnryyrm**: Turtle (FR) | **AD0RBSMARI**: Fairy Bat Dragon (FR) |
-| 20:15 | **xXStxr_PlanetxX**: Crimson Cape, Clumpty ×2, Pinkypillar, Retired Egg, Yellow Designer Backpack | **itadoriyuuji_777**: Gorilla |
-| 20:11 | **cutearceny**: Pupcicle | **5ii5tthnrhhn**: Unfortunate Eyelashes |
-| 20:11 | **lesasham1**: Axolotl (NFR) | **CandyXXBloxyFam**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 20:11 | **Juwp1t3r**: Pupcake (NR) | **Slylaaw**: Reindeer Dragon (N) |
-| 20:11 | **Its_niginax**: Pink Cat (FR) | **xhvz_m**: Pet Handler Pro Certificate ×5 |
-| 20:11 | **Tryingtogetafrican**: Sugar Axolotl (NFR) | **kathyyy_xx**: Cow (R) |
-| 20:11 | **RomannumeraloneOffic**: Clockwork Mouse ×3 | **djastin_krisa**: Rubber Ducky Box ×2 |
-| 20:11 | **robloxer_3614**: Corn Doggo (R), Kiwi | **dfgh123s01**: Tree Kangaroo (FR) |
-| 20:11 | **Inclemnc**: Giraffe (NFR), Alpaca (NFR), Sugar Glider (NFR), Turtle (NFR), Giant Anteater (NFR), Honey Badger (NFR), Bush Elephant (FR), Munchkin Cat, Flaming Fox (N), Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×4, Panda Pal | **crown12256**: Shadow Dragon (NFR) |
-| 20:11 | **CHELSGLOWX0**: Pupcake (M) | **ihyMellyy**: Dragonfruit Fox (NFR) |
-| 20:11 | **Meloks980**: Latte Kitsune (MFR) | **jolypearll**: Arctic Dusk Dragon (MFR) |
-| 20:11 | **4l3x_2025**: Chocolate Dutch Guinea Pig (MR) | **marchthenewest**: Dragonfruit Fox (MFR) |
-| 20:11 | **Loveee270510**: Ride-A-Pet Potion, Fly-A-Pet Potion ×3, Pet Handler Pro Certificate ×2 | **v6mpireeee**: Arctic Fox (FR) |
-| 20:11 | **Yourlocal_happykid0**: Ride-A-Pet Potion | **FDTJuan**: Ezo Flying Squirrel ×18 |
+| 20:21 | **Night_Fr0st464**: Reindeer Dragon ×10 | **ItssMeBrookie**: Ride-A-Pet Potion ×5 |
+| 20:21 | **mama77515**: Cryptid (R), Chocolate Chip Bat Dragon (FR), Spring Bunny Hood | **s0fka_star1o**: African Wild Dog |
+| 20:21 | **pinkpigsx2**: English Sheepdog (N), Leopard Cat (N), Bloodhound (N), Peachick (N), Nautilus | **c00kie_l0l1**: Lamb (N) |
+| 20:21 | **maxbax_maxbax**: Pig (FR) | **frost126537**: Strawberry Hatchlings (FR) |
+| 20:21 | **XxiTz_sQxX**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings (FR), Strawberry Penguin (R) | **realpeople1014**: Dalmatian (FR) |
+| 20:21 | **Sat0ri_8**: Aurora Fox (MFR) | **Maryha0243**: Strawberry Hatchlings (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×10 |
+| 20:21 | **alisawwou**: Crocodile (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Goldhorn (R), Blue Cat Ear Headphones | **Auno_668**: Kangaroo (FR) |
+| 20:21 | **3mm1_Cat**: Candicorn (NFR), Zombie Wolf (MFR), Pain au Chat (M), Koi Carp (M) | **sigmaizzmailovvvv2**: Cow (NFR) |
+| 20:21 | **asgdhfefhfhru1**: Crystal Egg ×18 | **Gabrielle9058**: Ride-A-Pet Potion |
+| 20:21 | **5kHxll**: Frost Fury (R) | **CAXAROK2015052**: Ride-A-Pet Potion ×5 |
+| 20:21 | **BeanGreen227**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×2, Unicorn Ducky (M) | **avandani07**: Unicorn (MFR) |
+| 20:21 | **biq_at222**: Werewolf, Werewolf (R) | **swagomatic3**: Violet Butterfly (MFR) |
+| 20:21 | **solitudeandsilence**: Indian Leopard (M) | **Sxnny_Kylie**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 20:21 | **Constancee_Starr**: Lavender Dragon (FR) | **Tuelucky13**: Ride-A-Pet Potion ×2 |
+| 20:21 | **Milalsha_money**: Purrowl ×2, Strawberry Shortcake Ducky ×2, Paint Sealer ×2 | **lera5132**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
