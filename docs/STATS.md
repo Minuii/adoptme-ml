@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-12 21:26 UTC by the scrape workflow._
+_Updated 2026-12-12 21:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 50 | 2026-11-11T1036Z | 2026-12-12T0030Z |
+| elve | 51 | 2026-11-11T1036Z | 2026-12-12T2131Z |
 | amvgg | 128 | 2026-11-11T1036Z | 2026-12-12T1530Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 97,952 | 2026-12-12T21:26 |
-| elve | 32 | 112,871 | 2026-12-12T21:25 |
+| amvgg | 32 | 98,160 | 2026-12-12T21:30 |
+| elve | 32 | 112,882 | 2026-12-12T21:30 |
 
-## AMVGG completed trades: 154,055 total
+## AMVGG completed trades: 154,077 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 5,975 |
+| 2026-12-12 | 5,997 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,41 +39,41 @@ _Updated 2026-12-12 21:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:26 | **448cyn844**: Ratatoskr (M) | **Itzz_qw0x**: Ride-A-Pet Potion |
-| 21:26 | **Panchielgordi101**: Chimera, Alicorn, Striped Eggy, Golden Dragon, Metal Ox (NR) | **Hugchamb**: Ride-A-Pet Potion |
-| 21:21 | **quxzqrio**: Siamese Cat (R), Candy Hare (N), White Amazon | **doggytoinfinitepro**: Cake Friend (M), Strawberry Hatchlings, Vampire Dragon, Spring Bunny Hood |
-| 21:21 | **metangsusu**: Ghost Bunny (NR) | **doggytoinfinitepro**: Ghost Bunny (N) |
-| 21:21 | **cupcakestar786**: Dango Penguins (N) | **OJC_Star45**: Ride-A-Pet Potion ×5 |
-| 21:21 | **dasharrrka**: Munchkin Cat | **acidiqc3**: Arctic Fox (FR) |
-| 21:21 | **CHELSGLOWX0**: Black-Footed Ferret (N) | **acidiqc3**: S'mores Stroller |
-| 21:21 | **Mnenormalno_0**: Crocodile (FR), Pig (FR), Ring-Tailed Lemur (R), Christmas Pudding Pup (R), Shrew, Fly-A-Pet Potion, Glacier Kitsune | **sigmaizzmailovvvv2**: Goose (FR) |
-| 21:21 | **rrstockxadm**: Crystal Egg ×18 | **towerlove_gg**: Ride-A-Pet Potion |
-| 21:21 | **toybeau772**: Hyena, Owlbear | **yapplie**: Sheeeeep, Pet Handler Pro Certificate, Penguin |
-| 21:21 | **Irma16k**: Hot Doggo (R) | **CuentaFake_84**: Kangaroo (NFR), Aestus |
-| 21:21 | **IXaviq**: Fairy Bat Dragon (FR), Munchkin Cat | **CharaSouls521**: Cabbit (FR) |
-| 21:21 | **soffikss12**: Puptune (N), Mrs. Whiskerpips (N), Lunar Tiger (N) | **SonicLiker40**: Chocolate Dutch Guinea Pig |
-| 21:21 | **T3bas1**: Strawberry Hatchlings ×4, Snow Cat (MFR) | **Mightymasterlad385**: Strawberry Hatchlings (N) |
-| 21:21 | **lqxyii**: Tree Sasquatch (MFR) | **sjkshwiei**: Ride-A-Pet Potion ×2 |
+| 21:30 | **darina_2011m**: Shrew, Latte Kitsune (R), Pupcicle (N), Fly-A-Pet Potion | **melynagamer3**: Munchkin Cat (R) |
+| 21:30 | **izkzari**: Aestus (R) | **gokubbu**: Pet Handler Pro Certificate |
+| 21:30 | **cyberccr**: Strawberry Hatchlings ×10, Giant Anteater (R) | **sigmaizzmailovvvv2**: Evil Unicorn (FR) |
+| 21:30 | **kytsune7777**: Ezo Flying Squirrel ×3, Peachick, Sloth, Tan Chow-Chow, Three Blind Mice, Gingerbread Reindeer | **MapleLull**: Ride-A-Pet Potion |
+| 21:30 | **hoschakaI**: Cryptid (NR) | **xezviii**: Rainbow Maker, 2022 Birthday Party Hat, 2022 Birthday Party Horn, Alpaca (NFR), Spring Bunny Hood |
+| 21:30 | **Ma_ngo15**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×7, Kiwi Kiwi | **V4mp_1respitt**: Candicorn (FR) |
+| 21:30 | **iigr1z2ly**: Unicorn Horn, 2022 Birthday Cake, Candicorn (NR), Tiny Wings, Munchkin Cat (N) | **ilovegoreart**: Candicorn (MFR) |
+| 21:30 | **Nyhxiaaa**: Reindeer Dragon ×2 | **Egart975**: Ride-A-Pet Potion |
+| 21:30 | **Vitek_228666**: Siamese Cat (FR) | **Dianatorgoo**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×12 |
+| 21:30 | **Aguiemiliano6**: Mini Pig (FR) | **Hikonik**: Mermicorn (R), Unicorn (MFR), Fly-A-Pet Potion ×2, Pet Handler Pro Certificate, Ride-A-Pet Potion, Pupcicle |
+| 21:30 | **dardaruni**: Dragonfruit Fox | **sandiibrahim04**: Chocolate Dutch Guinea Pig |
+| 21:30 | **daintyd0Il**: Ride-A-Pet Potion | **90dlp**: Hooray Pink Mega Neon Paint |
+| 21:30 | **Ewil_uw**: Husky (MFR) | **fartbag89900**: Fly-A-Pet Potion ×18 |
+| 21:30 | **Klei1186**: Sugar Glider (MFR), Candyfloss Chick (R) | **shykissed**: Peppermint Penguin (MFR) |
+| 21:30 | **sarchive27**: Goose (FR) ×4, Cabbit (FR) ×3 | **Vitek_228666**: Frost Dragon (FR) |
 
-## Elvebredd value changes: 65,023 since 2023-09-16
+## Elvebredd value changes: 65,207 since 2023-09-16
 
 | When (UTC) | Item | Variant | Old | New |
 |---|---|---|---|---|
-| 2026-12-12 00:22 | Reindeer Dragon | mega fly ride | 15 | 13.65 |
-| 2026-12-12 00:22 | Reindeer Dragon | neon fly ride | 3.85 | 3.5 |
-| 2026-12-12 00:22 | Reindeer Dragon | default no potion | 0.55 | 0.5 |
-| 2026-12-12 00:22 | Strawberry Hatchlings | mega fly ride | 234 | 226 |
-| 2026-12-12 00:22 | Strawberry Hatchlings | neon fly ride | 57 | 55 |
-| 2026-12-12 00:22 | Strawberry Hatchlings | default no potion | 13 | 12.75 |
-| 2026-12-12 00:22 | Tilcayo | mega fly ride | 329 | 313 |
-| 2026-12-12 00:22 | Tilcayo | neon fly ride | 79 | 75 |
-| 2026-12-12 00:22 | Tilcayo | default no potion | 18 | 17 |
-| 2026-12-12 00:22 | Flash Weasel | mega fly ride | 54 | 48 |
-| 2026-12-12 00:22 | Flash Weasel | neon fly ride | 13 | 11.5 |
-| 2026-12-12 00:22 | Flash Weasel | default no potion | 2.5 | 2.15 |
-| 2026-12-12 00:22 | Haetyphoon | mega fly ride | 58 | 50 |
-| 2026-12-12 00:22 | Haetyphoon | neon fly ride | 14 | 12 |
-| 2026-12-12 00:22 | Haetyphoon | default no potion | 2.75 | 2.25 |
+| 2026-12-12 20:33 | Strawberry Hatchlings | mega fly ride | 226 | 214 |
+| 2026-12-12 20:33 | Strawberry Hatchlings | neon fly ride | 55 | 52 |
+| 2026-12-12 20:33 | Strawberry Hatchlings | default no potion | 12.75 | 12 |
+| 2026-12-12 20:33 | Tilcayo | mega fly ride | 313 | 297 |
+| 2026-12-12 20:33 | Tilcayo | neon fly ride | 75 | 71 |
+| 2026-12-12 20:33 | Tilcayo | default no potion | 17 | 16 |
+| 2026-12-12 20:33 | Flash Weasel | mega fly ride | 48 | 46 |
+| 2026-12-12 20:33 | Flash Weasel | neon fly ride | 11.5 | 11 |
+| 2026-12-12 20:33 | Flash Weasel | default no potion | 2.15 | 2 |
+| 2026-12-12 20:33 | Haetyphoon | mega fly ride | 50 | 48 |
+| 2026-12-12 20:33 | Haetyphoon | neon fly ride | 12 | 11.5 |
+| 2026-12-12 20:33 | Haetyphoon | default no potion | 2.25 | 2.15 |
+| 2026-12-12 20:33 | Kitty Biscuit | default no potion | 0.85 | 0.8 |
+| 2026-12-12 20:33 | Matcha Cat | mega fly ride | 112 | 108 |
+| 2026-12-12 20:33 | Matcha Cat | neon fly ride | 27 | 26 |
 
 ## AMVGG value changes: 9,127 since 2026-06-02
 
