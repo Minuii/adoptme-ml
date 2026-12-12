@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 05:01 UTC by the scrape workflow._
+_Updated 2026-12-12 05:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 05:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 61,695 | 2026-12-12T05:00 |
-| elve | 32 | 70,055 | 2026-12-12T05:01 |
+| amvgg | 32 | 62,053 | 2026-12-12T05:11 |
+| elve | 32 | 70,524 | 2026-12-12T05:10 |
 
-## AMVGG completed trades: 149,130 total
+## AMVGG completed trades: 149,148 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 1,050 |
+| 2026-12-12 | 1,068 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 05:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:00 | **trecnor**: Copycat (N), Pig, Lion Cub, Clover Cow (MR) | **Guacamo77y**: Goose (R) |
-| 05:00 | **lapotaxie_ECM**: Kangaroo (FR), Goat (R), Sheeeeep (R), Rose Dragon (R) | **Irma16k**: Peppermint Penguin (FR) |
-| 05:00 | **Luvfrilz**: Mini Pig (R), Alpaca (R), Cow, Turtle (R), Werewolf (R), Jester Dragon | **lockefoo**: Crow |
-| 05:00 | **honeydew_pancakes101**: Rabbit (N) | **sunnybuuuuuny**: Retired Egg ×7 |
-| 05:00 | **Sasha_Sasha748**: Quokka (N) | **ZOYCHATKA50**: Zombie Wolf (FR) |
-| 05:00 | **jauzyp**: Dango Penguins (N), Shrew (R), Fly-A-Pet Potion, Toasty Red Panda | **Muamore_4668**: Shark Puppy (R), Ride-A-Pet Potion |
-| 05:00 | **Local_bacon026**: Snowshoe Hare | **tw1nkle3788**: Paint Sealer |
-| 04:55 | **toxicdude32546**: Crow (NFR), Ice Cream Hermit Crab (MFR), Kangaroo (FR) | **saeglng10**: Giraffe (FR) |
-| 04:55 | **Manga11998**: Chocolate Chip Bat Dragon (FR) | **ilovezukosm**: Goose (FR) |
-| 04:55 | **leruval**: Parrot (F) | **JAJAJAN9199**: Queen Bee (MFR), Turtle (R), Kangaroo (FR), Lion (R), Blue Dog (R), Strawberry Tortle, Munchkin Cat, Princess Capuchin Monkey (MR), Amami Rabbit (M), Ice Cream Cone Hat, Alley Cat (FR), Hare (R), Llama (R) |
-| 04:55 | **toxicdude32546**: Parrot (NFR), Arctic Fox (R) | **princess_pizzanice**: Crow (NFR) |
-| 04:55 | **pixiieejustgotcola**: River Otter (M), Leopard Cat (NR) | **Xxsunflower_watherxX**: Ride-A-Pet Potion ×2 |
-| 04:55 | **comfyxsundazx**: Dango Penguins | **Avzdreaa_igopp**: Moon Rabbit |
-| 04:55 | **tw1nkle3788**: Crocodile | **Mama_mama978**: Caterpillar (FR), Ride-A-Pet Potion |
-| 04:55 | **Krovociss**: Strawberry Hatchlings, Flower Monocle, Purple Heart Glasses, Love Letter, Bee Hive | **Lolzz_194**: Strawberry Hatchlings (R) |
+| 05:11 | **Klim_mons**: Ride-A-Pet Potion ×2 | **udyey2u**: Reindeer Dragon (N) |
+| 05:11 | **delreydiaries**: Strawberry Penguin (MFR), Albino Monkey (FR), Bunny Swirl (MFR), Castle Hermit Crab (N) | **NathanPlayz83**: Siamese Cat (MFR) |
+| 05:11 | **CloakClover8169**: Winter Buck (NR) | **tupeIaje**: Fly-A-Pet Potion |
+| 05:11 | **NoobToNorthernLands**: Fly-A-Pet Potion ×5 | **dashadkm**: Tortoiseshell Guinea Pig |
+| 05:11 | **kkh21700**: Fly-A-Pet Potion | **123Itz_Charlotte**: Pom Pom Lemming ×18 |
+| 05:11 | **Dilara_67826**: Fly-A-Pet Potion ×9 | **carlkilling**: Bush Elephant (FR) |
+| 05:11 | **nazanin_201**: Silly Duck (NFR), Ice Cream Cone Hat, Rain Hat | **iaMatthieu1**: Tilcayo (R) |
+| 05:11 | **Chossaae**: Sushi Penguin, Emberlight | **AvaNari2010**: Chocolate Dutch Guinea Pig |
+| 05:11 | **loggtigercute**: Ride-A-Pet Potion ×18 | **uskewjjw**: Bush Elephant (FR) |
+| 05:11 | **Roblox917634**: Arctic Dusk Dragon (MFR) | **Lera7egiw**: Chocolate Chip Bat Dragon (FR) |
+| 05:11 | **xezviii**: Strawberry Tortle (N), Strawberry Tortle, Dango Penguins (MFR) | **kaylamicmi**: Rainbow Maker, Spring Bunny Hood ×2 |
+| 05:11 | **Badbarbie123412**: Count Slothula | **xaoichaanx**: Crystal Egg ×6 |
+| 05:11 | **Lynn_kyu**: Stygian Owl ×18 | **Zranoob**: Dimension Drifter |
+| 05:11 | **realsainnee**: Flamingo, Snowshoe Hare (N), Pom Pom Lemming (N) | **trecnor**: Kangaroo (FR) |
+| 05:06 | **Aiziee000**: Christmas Pudding Pup ×8, Bauble Buddies (MR), Kangaroo (FR), Crocodile (FR), Arctic Fox ×2, Goat | **amiaaaa20**: Copycat (MFR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
