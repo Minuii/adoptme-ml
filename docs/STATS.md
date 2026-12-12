@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 23:16 UTC by the scrape workflow._
+_Updated 2026-12-12 23:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 23:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 102,074 | 2026-12-12T23:15 |
-| elve | 32 | 117,592 | 2026-12-12T23:16 |
+| amvgg | 32 | 102,425 | 2026-12-12T23:25 |
+| elve | 32 | 118,272 | 2026-12-12T23:25 |
 
-## AMVGG completed trades: 154,532 total
+## AMVGG completed trades: 154,631 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 6,452 |
+| 2026-12-12 | 6,551 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 23:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:06 | **AlianaRosees**: Cuddly Candle (N) | **surfbcard**: Pet Handler Pro Certificate |
-| 23:06 | **HoliviaGold**: Ride-A-Pet Potion | **TinyBunnyhere**: Paint Sealer ×12 |
-| 23:06 | **TinyBunnyhere**: Ice Cream Cone Hat, Fly-A-Pet Potion ×2 | **Deamh_1**: Unicorn Backpack ×2, Spring Bunny Feet |
-| 23:06 | **Mich_200621**: Leopard Cat (N), Skunk | **super_dishik**: Pink Heart Glasses |
-| 23:06 | **GOTHIC_GRAV3**: Cryptid, Sprout Snail (NR), Sunflower Friend (M) | **wonderunicorn2019**: Cryptid (FR) |
-| 23:06 | **1vKelly**: Bat Dragon (FR) | **boyuancool123**: Balloon Unicorn (NFR), Giant Panda (FR), Rainbow Maker, Cow (FR), Halo, Unicorn Horn |
-| 23:06 | **tulamaejinx**: Snowshoe Hare | **phbice**: Cattuccino |
-| 23:06 | **den9ial**: Goose (FR), Siamese Cat, Cow (FR) | **kipoSan0**: Arctic Reindeer (FR) ×2 |
-| 23:06 | **Trading_amvgg**: Orangutan (M), Ribbon Seal (M), Otter (M) | **chloe_dacatXD**: Mule |
-| 23:06 | **BigGirlDaneeka**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **cookieuxblox**: Winged Tiger |
-| 23:06 | **Katsu_Yoon**: Ride-A-Pet Potion ×2, Glormy Crab, Hamster | **yanuaoop1234**: Kitty Bat ×4 |
-| 23:06 | **Julee_Lov**: Copycat (R), Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **lianafee8**: Strawberry Hatchlings |
-| 23:06 | **Lxdyxx**: Candy Cane Snail (N), Elf Hat, Fly-A-Pet Potion, Ride-A-Pet Potion | **selene_ladelgadaxd**: Harp Seal (N), Harp Seal, Paint Sealer ×4 |
-| 23:00 | **gggpppgggppp1**: Golden Lettuce ×3 | **0n1yAlaina**: Halloween Evil Dachshund (M) |
-| 23:00 | **Somebunniii**: Sugar Glider (NFR), Goose (FR), Tiny Wings | **1l9v3_u**: Alpaca (NFR), Candyfloss Chick |
+| 23:25 | **qlltm**: Rainbow Maker ×2, Toaster Hat | **gracesbiggestttffan**: Parrot (FR) |
+| 23:25 | **RealRexCrewHHQ709**: Ride-A-Pet Potion | **NotSweatyOnion**: Reindeer Dragon ×2 |
+| 23:25 | **jaredxplayzzaltacc**: Christmas Pudding Pup (MFR), Unicorn Horn, Pupcicle (N) | **2rigolo2**: Rainbow Maker |
+| 23:25 | **Hawkeye_0204**: Chihuahua | **LookingForEmir_1234**: Hooray |
+| 23:25 | **NanoAdoptme9**: Ribbon Seal (M), Ribbon Seal (N) ×3, Galapagos Sea Lion (M) ×3 | **XzMonolds**: Fly-A-Pet Potion |
+| 23:25 | **dahirxdxd**: Turtle (FR) | **Rilakla_Games**: Kangaroo (FR), Ride-A-Pet Potion ×6 |
+| 23:25 | **poortorichad0ptme012**: Leopard Cat (N) | **shop_accaunt**: Ride-A-Pet Potion |
+| 23:25 | **chokoladka_999999**: Mochi Meow, Three Blind Mice, Donkey (N), Zebra (N), Chihuahua, Mrs. Whiskerpips (N), Poodle (N), Boohoo (N) | **erditiri03**: Ride-A-Pet Potion |
+| 23:25 | **Katya700100**: Strawberry Shortcake Bat Dragon (FR) | **Akita_Sinko**: Mini Pig (R) |
+| 23:25 | **24Kcoolvib67**: Turtle (FR), Goat (R) | **Sxnnygel**: Wooly Rhino (MFR) |
+| 23:25 | **DarkZcCookiewcFrostb**: Cryptid (MFR) | **myMain_neonhaetae**: Chocolate Chip Bat Dragon (MFR), Strawberry Shortcake Bat Dragon (MFR), Toaster Hat |
+| 23:25 | **DarkZcCookiewcFrostb**: Cake Friend (MFR), Vanilla Penguin (MFR), Kitty Bat (MFR), Gingerbread Reindeer (N) | **deaddryusei**: Latte Kitsune (MFR) |
+| 23:25 | **himan3436**: Ride-A-Pet Potion | **Krovociss**: Reindeer Dragon ×2 |
+| 23:25 | **bacon_lless**: Ride-A-Pet Potion ×5 | **Angelbatista_me2**: Unicorn (NFR) |
+| 23:25 | **dahirxdxd**: Kangaroo (FR) | **Kozinak_k**: Ride-A-Pet Potion ×18 |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
