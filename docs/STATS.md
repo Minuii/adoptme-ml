@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 07:01 UTC by the scrape workflow._
+_Updated 2026-12-12 07:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 07:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 65,787 | 2026-12-12T07:00 |
-| elve | 32 | 74,880 | 2026-12-12T07:01 |
+| amvgg | 32 | 66,125 | 2026-12-12T07:10 |
+| elve | 32 | 75,517 | 2026-12-12T07:10 |
 
-## AMVGG completed trades: 149,504 total
+## AMVGG completed trades: 149,553 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 1,424 |
+| 2026-12-12 | 1,473 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 07:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:00 | **Itz_CoffeeMochi**: 2022 Birthday Cupcake Shoes, Sailor Cap, Red & Yellow Beads | **kreker0900**: Copycat (N) |
-| 07:00 | **leslie89713**: Reindeer Dragon (N) | **XxMysterySlayer**: Snowball Pet (N) |
-| 07:00 | **AlisaRud2005**: Gemstone Egg ×2 | **Unicornsarecute828**: Ride-A-Pet Potion |
-| 07:00 | **Pulseq3Void63Echo174**: Albino Bat, Black Macaque, Blue Ringed Octopus | **Popp_902**: Fly-A-Pet Potion |
-| 07:00 | **avqrly**: Ride-A-Pet Potion | **Drakosha_PloXoiyy**: Butter Knife |
-| 07:00 | **u1zn07w**: Ride-A-Pet Potion ×17, Pet Handler Pro Certificate | **Rabeena_Ena**: Kangaroo (FR) |
-| 07:00 | **reaper_pickles**: Frosty Glow Mega Neon Paint, Rose Quartz Glow Mega Neon Paint | **pawmmiziix**: Ride-A-Pet Potion |
-| 07:00 | **clalouetciedh**: Dragonfly ×18 | **CharleneLikeDucks**: Ride-A-Pet Potion |
-| 06:55 | **gaonchoi_12**: Owl (NFR) | **ben_nontawat**: Owl (FR) ×2, Rainbow Maker, Shark Puppy (FR) |
-| 06:55 | **twy_lx**: Albino Bat (R), Robo Dog (R) | **tryadoptme1**: Ride-A-Pet Potion |
-| 06:55 | **naivelittlebunnie**: Ride-A-Pet Potion ×3 | **yguli23**: Reindeer Dragon (N) |
-| 06:55 | **twy_lx**: Winged Horse (R), Wolf | **dayn_okda12**: Ride-A-Pet Potion |
-| 06:55 | **TreintaFleur**: Candicorn | **fox_100l**: Ride-A-Pet Potion ×15 |
-| 06:55 | **Dango8113**: Pet Handler Pro Certificate | **T_T10604**: Panda Pal |
-| 06:55 | **FaithXTheTree**: Fly-A-Pet Potion, Ride-A-Pet Potion | **AIexPIaysRBX**: Peachick (M) |
+| 07:10 | **james342121**: Dire Wolf (MR) | **HighWay_ToN**: Ride-A-Pet Potion ×4 |
+| 07:10 | **Somebeme**: Fairytale Egg ×9 | **l_raa18z**: Retired Egg ×9 |
+| 07:10 | **gingercats12adoptme**: Paint Sealer | **Giggles91714**: Purrowl |
+| 07:10 | **marioxd_1252**: Fly-A-Pet Potion ×6 | **0p9o8i7u739**: Strawberry Hatchlings |
+| 07:10 | **sugar_lover61**: Turtle (MFR), Cow (NFR), Turtle (NFR), Peppermint Penguin (FR), Peppermint Penguin (R) ×2, Candicorn (FR), Werewolf, Kangaroo (FR), Christmas Pudding Pup, Ghost Dog (N), Unicorn, Water Rabbit, Fly-A-Pet Potion | **21kStock**: Giraffe (FR) |
+| 07:10 | **Abdou_AltAcc**: Arctic Reindeer (NFR), Chocolate Dutch Guinea Pig | **21kStock**: Evil Unicorn (FR) |
+| 07:10 | **shinejing**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Calloway1738**: Tasmanian Tiger (N), Canadian Goose, Wolf ×2, Ginger Cat (N), Kappakid, Narwhal ×2, Cattuccino, Mistletroll, Arctic Hare, Cockroach, Samoyed, Clownfish, Cattuccino (N) |
+| 07:10 | **Layla999_gamer**: Strawberry Hatchlings (FR), Groundhog (R), Alley Cat (R), Quokka (N), Ride-A-Pet Potion | **Xxxcottoncandyxx223**: Strawberry Hatchlings ×2 |
+| 07:10 | **nnoixz**: Hooray ×5 | **Cookiecutter1024**: Ride-A-Pet Potion |
+| 07:10 | **carlkilling**: Tree Kangaroo (NR) | **lumina2015**: Fly-A-Pet Potion ×4 |
+| 07:10 | **carlkilling**: 2022 Birthday Party Hat | **lumina2015**: Fly-A-Pet Potion ×12 |
+| 07:10 | **Its0bvsteph**: Giant Anteater (NFR), Toaster Hat | **sukhdeo6275**: Strawberry Shortcake Bat Dragon (FR) |
+| 07:10 | **LyraFusion**: Crystal Egg ×10 | **Lasagnalover391**: Blue Ringed Octopus |
+| 07:10 | **clalouetciedh**: Ancient Dragon ×16 | **yuminsito**: Ride-A-Pet Potion |
+| 07:10 | **XxTiffany_PlayzxX1**: Frost Unicorn (FR) | **Ariel15parungao**: Strawberry Hatchlings (FR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
