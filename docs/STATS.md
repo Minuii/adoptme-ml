@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 23:40 UTC by the scrape workflow._
+_Updated 2026-12-12 23:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 23:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 102,953 | 2026-12-12T23:40 |
-| elve | 32 | 118,828 | 2026-12-12T23:40 |
+| amvgg | 32 | 103,111 | 2026-12-12T23:45 |
+| elve | 32 | 118,869 | 2026-12-12T23:46 |
 
-## AMVGG completed trades: 154,679 total
+## AMVGG completed trades: 154,698 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 6,599 |
+| 2026-12-12 | 6,618 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 23:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:35 | **iix_Y4ki**: Crystal Egg ×18 | **itz_Cocowater**: Ride-A-Pet Potion |
-| 23:35 | **malaakin**: Flash Weasel | **starrz_x0x**: Haetyphoon |
-| 23:35 | **malaakin**: Pupcicle ×3 | **mwojeny**: Yule Log Dog (FR) |
-| 23:35 | **x_laureennx**: Arctic Reindeer (FR), Mini Pig (FR), Jousting Horse (FR) | **SmonHrra**: Cryptid (FR) |
-| 23:35 | **Mx1shu**: Goose (MFR), Goose (NFR), Rainbow Maker ×2, Hot Doggo, 2022 Birthday Party Hat ×3, 2022 Birthday Cake ×2, Unicorn Horn ×3, 2022 Birthday Cupcake Shoes, Spring Bunny Hood, Fly-A-Pet Potion | **Addmymainpls2332**: Cryptid (MFR) |
-| 23:35 | **ajoloteflac1900**: Ice Cream Cone Hat, Yule Log Dog | **eulaspaws**: Tilcayo |
-| 23:35 | **Contramie**: Siamese Cat (FR), Border Collie (R) | **benju_16**: Cow (FR), Ride-A-Pet Potion |
-| 23:35 | **sologatos16**: Strawberry Hatchlings | **NotSweatyOnion**: Fly-A-Pet Potion, Reindeer Dragon ×11 |
-| 23:35 | **RistovN**: Frost Dragon (NFR), Parrot (FR), Evil Unicorn (FR), Turtle (FR), Flamingo (FR), Goose (FR), Shih Tzu (MFR) | **robloxamze35**: Bat Dragon (FR) |
-| 23:35 | **Larisa_DiecooleSocke**: Slug (M) | **putridiecro**: Shetland Pony White (N), Ride-A-Pet Potion ×2 |
-| 23:35 | **jj1vely**: Ride-A-Pet Potion | **chapa4ka579**: Glyptodon ×4 |
-| 23:35 | **ladyshuki_sweetlove**: Mini Pig (FR), Dire Wolf (M) ×2, Ginger Cat (MR), Red Fox (N), Capybara, Wood Pigeon, Ride-A-Pet Potion, Pink Heart Glasses ×2, Bready Necklace, White Chef Hat | **kukycolo0022**: Dalmatian (FR) |
-| 23:35 | **queensisters4l**: Ride-A-Pet Potion ×5 | **lizoshka9203**: Fallow Deer |
-| 23:35 | **lindaberdo**: Diamond Dragon, Golden Griffin, Winter Fawn ×3 | **oxvivv**: Kiwi Kiwi |
-| 23:35 | **C0xrbin**: Mini Pig (FR), Mini Pig (R) | **cuentasvacas4**: Strawberry Penguin (R), Fallow Deer, Panda (NFR), Dire Wolf (MR), Mochi Meow (N), Fly-A-Pet Potion ×8, Kangaroo (FR) ×3, Ride-A-Pet Potion |
+| 23:45 | **xezviii**: Shooting Star Board | **Yasaas13**: Spring Bunny Nose, Ride-A-Pet Potion |
+| 23:45 | **6evesvokhaha**: Fly-A-Pet Potion ×9 | **Matiuss415**: Rose Dragon (NFR) |
+| 23:45 | **marchthenewest**: Dalmatian, Ride-A-Pet Potion | **quVare_PDF**: Siamese Cat (R), Mechapup (NFR) |
+| 23:45 | **sweetpinkcryptid**: Frost Dragon (FR) | **kaylamicmi**: Munchkin Cat (MFR), Candicorn (NFR), Unicorn Horn, Water Rabbit (MFR), Strawberry Tortle, Candicorn (FR), Alley Cat (MFR), Strawberry Hatchlings, Moon Rabbit (MFR) |
+| 23:45 | **aIexswrIdd**: Chihuahua | **stella094mar2**: Pom Pom Lemming ×4 |
+| 23:45 | **N0T_ASQ1T**: Frost Dragon (FR), Evil Unicorn (FR), Kangaroo (FR) | **fahrodupencheng**: Giraffe (FR) |
+| 23:45 | **foxxadmier**: Turkey | **gggpppgggppp1**: Pet Handler Pro Certificate |
+| 23:45 | **Superherocorsmique**: Alley Cat | **gggpppgggppp1**: Kitty Biscuit ×3 |
+| 23:45 | **fefepandapro**: Candicorn (MFR), Cabbit (R) | **parfaitsugarruwu**: Siamese Cat (MFR) |
+| 23:45 | **Dima_98909**: Undead Jousting Horse (R) | **keonhoquequito**: Mermicorn (FR) |
+| 23:45 | **awita_92729**: Ram (NFR), Pomeranian (MFR), Slug (M) | **AryaOreoNugget5**: Black Macaque (MFR) |
+| 23:45 | **areezyss**: Ride-A-Pet Potion ×2 | **XSad_CharaX**: Pet Handler Pro Certificate |
+| 23:45 | **SolevaiTvar**: Chocolate Chip Bat Dragon (R) | **xqsli0**: Flaming Fox (MFR), 2022 Birthday 5 Badge |
+| 23:45 | **FACTYOU_55**: Kiwi Kiwi ×3 | **cat_cheek158**: Ride-A-Pet Potion |
+| 23:45 | **Akimeki34**: Retired Egg ×18 | **vnkin_s1**: Squid |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
