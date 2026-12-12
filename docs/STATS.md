@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 08:25 UTC by the scrape workflow._
+_Updated 2026-12-12 08:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 08:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 68,749 | 2026-12-12T08:25 |
-| elve | 32 | 78,702 | 2026-12-12T08:25 |
+| amvgg | 32 | 68,937 | 2026-12-12T08:30 |
+| elve | 32 | 78,718 | 2026-12-12T08:30 |
 
-## AMVGG completed trades: 149,804 total
+## AMVGG completed trades: 149,812 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 1,724 |
+| 2026-12-12 | 1,732 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,6 +39,14 @@ _Updated 2026-12-12 08:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:30 | **Za_Zizi**: Fly-A-Pet Potion ×18 | **Vitek_228666**: Cow (FR) |
+| 08:30 | **stefkazzz**: Turtle (FR), Frost Fury (FR), Pet Handler Pro Certificate ×2 | **che12young**: Cow (FR) |
+| 08:30 | **Vitek_228666**: Elephant (FR) | **xxjohnjokexx**: Ride-A-Pet Potion ×16 |
+| 08:30 | **kxil_008**: Cow (FR) | **nice2306_alt**: Pet Handler Pro Certificate ×17 |
+| 08:30 | **MiLkas_20111**: Merhorse (NFR) | **yuumiuro**: Lynx, Mexican Wolf (M) |
+| 08:30 | **Svannty**: Turtle (FR) ×2 | **xxjohnjokexx**: Turtle (NFR) |
+| 08:30 | **L4nsd**: Strawberry Hatchlings | **venuslvx**: Toaster Hat |
+| 08:30 | **givinguponroblox**: Ride-A-Pet Potion ×2 | **MidLOL42**: Reindeer Dragon ×4 |
 | 08:25 | **Ali_12xx1**: Gemstone Egg, Mr. Whiskerpips, Red Panda (N), Dire Wolf | **1blissKa**: Ride-A-Pet Potion |
 | 08:25 | **wolfish53**: Snowshoe Hare ×16 | **Koshka_Alinka8**: Ride-A-Pet Potion |
 | 08:25 | **piperthecat90**: Ride-A-Pet Potion ×2 | **Dazzling_hazel**: Ezo Flying Squirrel (M) |
@@ -46,14 +54,6 @@ _Updated 2026-12-12 08:25 UTC by the scrape workflow._
 | 08:25 | **Tuti89975**: Owl (FR) | **xnikcsooo**: Siamese Cat (FR), Peppermint Penguin, Turtle (FR) ×2, Cow (R), Siamese Cat (R), Siamese Cat, Flamingo (FR), Ride-A-Pet Potion |
 | 08:25 | **xxjohnjokexx**: Ride-A-Pet Potion ×18 | **gray05man**: Kangaroo (FR) |
 | 08:25 | **Turoiseplaysz**: Kangaroo, Ride-A-Pet Potion | **Dasupergamer193**: Shetland Pony Light Brown (MR), Fly-A-Pet Potion |
-| 08:25 | **3RR0R_G4me**: Owlbear | **Robloxiant7s9h4u0b**: Hyena (FR) |
-| 08:25 | **Cbsisbdksjdhsi**: Tuxedo Cat (N), Bunch Of Balloons | **NastyaLovely228**: Reindeer Dragon (N) |
-| 08:25 | **SHAHRADGERAMI12**: Strawberry Hatchlings (R), Candicorn (F) | **mob120987**: Jekyll Hydra (FR) |
-| 08:25 | **bluebell2241**: Dragonfruit Fox (N) | **7yearunicorngirl8**: Snowball Pug (M) |
-| 08:25 | **stela_7867**: Unicorn | **lemur_live**: Reindeer Dragon |
-| 08:25 | **MeijerClubb**: Ezo Flying Squirrel (N) ×9, Ride-A-Pet Potion ×3 | **chvk_caxapok56**: Reindeer Dragon (N) ×2 |
-| 08:25 | **uehkkgfcg**: Cryptid (R), Chocolate Chip Bat Dragon (FR), Flamingo (R) | **Thatgirlluly**: Parrot (FR) |
-| 08:25 | **ll_90dfhj**: Frostclaw (NR), Unicorn (FR), Unicorn | **topssgf5**: Sushi Penguin (N) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
