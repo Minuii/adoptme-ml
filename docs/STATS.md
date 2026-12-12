@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 10:11 UTC by the scrape workflow._
+_Updated 2026-12-12 10:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 10:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 72,709 | 2026-12-12T10:10 |
-| elve | 32 | 83,103 | 2026-12-12T10:10 |
+| amvgg | 32 | 72,876 | 2026-12-12T10:15 |
+| elve | 32 | 83,180 | 2026-12-12T10:16 |
 
-## AMVGG completed trades: 150,178 total
+## AMVGG completed trades: 150,210 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 2,098 |
+| 2026-12-12 | 2,130 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 10:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:10 | **uandmeforever8**: Peppermint Penguin (R) | **Evsrsetesr**: Candicorn (R) ×2 |
-| 10:10 | **KinaToons**: Cow (FR) | **Filbertkanesha**: Binturong (MFR), Wolf (MFR), Red Fox (MFR), Rat (MFR), Pet Handler Pro Certificate, Ride-A-Pet Potion |
-| 10:10 | **AlphaTaToxicv1047**: Grim Dragon (F), Pet Handler Pro Certificate, Ride-A-Pet Potion | **dnei30fast**: Strawberry Hatchlings ×2 |
-| 10:10 | **DNV_M**: Strawberry Tortle ×3, Lion (R) | **Mariacooltime**: Turtle (FR) ×2 |
-| 10:10 | **Squid_GamerS11**: Shadow Dragon (MFR) | **talal2006q8**: Parrot (MFR) ×2, Crow (MFR), Sugar Glider |
-| 10:10 | **Mypetsonic13**: Shiver Cone Bait ×2 | **LoveYahBELLA**: Badger (M) |
-| 10:10 | **avoxmunk**: Snow Owl (NR) | **Klaysi_flayra**: Ride-A-Pet Potion ×3 |
-| 10:10 | **0Real_Sirnik0**: Strawberry Hatchlings, Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **iiN044**: Crocodile (R) |
-| 10:10 | **lovely_203011**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **Gan563o**: Midnight Dragon (FR), Frostclaw |
-| 10:10 | **NotSweatyOnion**: Ride-A-Pet Potion ×14 | **cwursedletter**: Werewolf (R) |
-| 10:10 | **matiBatian**: Dango Penguins (N) | **milana90618**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 10:10 | **Baba_klava2015**: Irish Water Spaniel, Candyfloss Chick (R), Fly-A-Pet Potion ×6 | **VvK1e**: Kangaroo (NFR), Ride-A-Pet Potion |
-| 10:10 | **ItsMeS6Y**: Pom Pom Lemming (M) ×17 | **hAm_EliOn2**: Copycat (NR) |
-| 10:10 | **bloodwolfcub**: Balloon Unicorn (NFR), Haetyphoon (MFR), Tilcayo ×2, Flash Weasel (M) | **aviyaluga**: Cryptid (MFR) |
-| 10:10 | **clarisse_tubeuse**: Arctic Fox (FR), Arctic Fox (R), Arctic Fox, Polar Bear, Fly-A-Pet Potion ×3 | **Rtifjgkdclka**: Cow (FR) |
+| 10:15 | **euyd0**: Dango Penguins (R), Chihuahua (R) | **Demjoiko7654**: Ride-A-Pet Potion ×2 |
+| 10:15 | **WhinyBuny**: Haetae, Fly-A-Pet Potion, Ride-A-Pet Potion | **kittykyo77**: Cabbit, Peppermint Penguin (FR), Werewolf (R), Unicorn (MR), Strawberry Hatchlings, Pig (R), Diamond Unicorn (M) |
+| 10:15 | **is_Hector**: Pet Handler Pro Certificate | **qwelxzz**: Millionaire Mansion |
+| 10:15 | **Jeheon07**: Strawberry Shortcake Bat Dragon (FR) | **r41r3i**: Strawberry Hatchlings ×3, Strawberry Hatchlings (FR) |
+| 10:15 | **ARTEM_LOVESHUK**: Dalmatian (FR), Turtle (FR), Kangaroo (FR), Strawberry Hatchlings, Owlbear, Fly-A-Pet Potion ×3, Highland Cow (N), Ghost Bunny, S'mores Raccoon | **lockefoo**: Haetae (FR) |
+| 10:15 | **TAYA_CYXAPUK**: Mrs. Whiskerpips (N), Angus Cow (N), Teddy Bear Friend (N), Aztec Egg ×2, Garden Egg, Endangered Egg ×2, Chihuahua, Alicorn, Orca, Admin Abuse Egg ×2 | **Lucky_princses**: Ride-A-Pet Potion |
+| 10:15 | **EX0EMMA**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×3 | **dagydag**: Arctic Reindeer (FR) |
+| 10:15 | **nikito4ka567a**: Blazing Lion | **Baran0danadoptme**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×9 |
+| 10:15 | **Mariacooltime**: Lion | **eclipsed1dream**: Strawberry Tortle |
+| 10:15 | **Coolbirdy40**: Alpaca (NR), Jester Dragon (NFR) | **PozziBroihs**: Giant Anteater (MFR) |
+| 10:15 | **jam0khurt**: Amami Rabbit, Kelp Raider | **gottloveemayaa**: Ride-A-Pet Potion |
+| 10:15 | **starswirl_64**: Glyptodon ×4 | **h4_cd**: Ride-A-Pet Potion |
+| 10:15 | **GLOB4L_W4RM1NG**: Strawberry Hatchlings (NFR), Strawberry Hatchlings ×10, Haetyphoon (MFR) | **PozziBroihs**: Strawberry Hatchlings (MFR) |
+| 10:15 | **starswirl_64**: Summer Walrus ×4 | **h4_cd**: Ride-A-Pet Potion |
+| 10:15 | **erditiri03**: Reindeer Dragon (M), Aussie Egg | **igaao**: Kangaroo (FR) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
