@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-12 01:31 UTC by the scrape workflow._
+_Updated 2026-12-12 01:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-12 01:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 32 | 53,999 | 2026-12-12T01:30 |
-| elve | 32 | 61,381 | 2026-12-12T01:30 |
+| amvgg | 32 | 54,382 | 2026-12-12T01:40 |
+| elve | 32 | 61,961 | 2026-12-12T01:40 |
 
-## AMVGG completed trades: 148,423 total
+## AMVGG completed trades: 148,449 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-12 | 343 |
+| 2026-12-12 | 369 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
@@ -39,21 +39,21 @@ _Updated 2026-12-12 01:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:30 | **mageun0**: Frostbite Bear (R) | **Katsu_Yoon**: Coconut Friend (MFR), Ride-A-Pet Potion |
-| 01:30 | **iamnot_cupid**: Fairy Bat Dragon (MFR) | **6smng**: Cabbit (NFR), Cow (NFR) |
-| 01:30 | **xRayTheRavenx**: Ride-A-Pet Potion | **555666olem**: Purrowl ×10 |
-| 01:30 | **apr1ca**: Matcha Cat (R) | **1124brandon**: Fallow Deer |
-| 01:30 | **Lim_Mellon**: Arctic Fox (NR), Unicorn (NR), Flaming Fox, Ride-A-Pet Potion | **diego20731**: Turtle (FR) |
-| 01:30 | **genesis_5098**: Dango Penguins ×5 | **Lvrsbrii**: Snowshoe Hare (M) |
-| 01:30 | **T1PSYANGEL**: Ice Cream Cone Hat, Yeti (N), Yeti ×2, Yeti (R), Kiwi Kiwi, Dango Penguins | **frillrotdoll**: Strawberry Tortle |
-| 01:30 | **Max_C0r3**: Matcha Cat, Halloween White Mummy Cat (N) | **frillrotdoll**: Copycat |
-| 01:30 | **holliberi2003**: Turtle (FR) | **getsdar**: Fly-A-Pet Potion ×9, Pet Handler Pro Certificate ×4, Ride-A-Pet Potion |
-| 01:30 | **vryxsian**: Pet Handler Pro Certificate | **wmix17**: Unicorn |
-| 01:30 | **xpmx_56**: Crocodile | **claytonswifee**: Hamster (MFR), Hydra (MFR), Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 01:30 | **chocobutterkizz**: Snowshoe Hare ×5 | **RDUtNdTAmET**: Blue Betta Fish |
-| 01:30 | **yulix194b**: Spring Bunny Feet | **Shroomy_shrooms1**: Bunny Swirl (N) |
-| 01:30 | **Bubble_guts55**: Halloween White Skeleton Dog (NFR), Three Blind Mice (NFR), Mummy Spider (N) | **Lelelina_6745**: Phoenix (NR) |
-| 01:30 | **Gaonasun123**: Mighty Haetyphoon Animated Sticker | **Bubble_guts55**: Gingerbread Mansion |
+| 01:35 | **Detectiveunicornio09**: Pig (R), Ride-A-Pet Potion ×10 | **zayka_sofaa**: Kangaroo (FR) |
+| 01:35 | **mizixzy**: Ride-A-Pet Potion ×6 | **murrrsix**: Chocolate Dutch Guinea Pig (N) |
+| 01:35 | **HelloJessie104**: Shark Puppy (FR), Pig, Axolotl (R), Husky, Ghost Bunny | **Detectiveunicornio09**: Turtle (R) |
+| 01:35 | **thekyiomst**: Hamster (MFR), Sweetheart Rat (M), S'mores Raccoon, Chocolate Dutch Guinea Pig, Chihuahua (NR), Sushi Penguin, Tuxedo Cat, Catte, Burger Bear, White Amazon, Pudding Cat, Pain au Chat | **chocolatewafflejr1**: S'mores Raccoon (M) |
+| 01:35 | **allulnya**: Diamond Egg, Japan Egg, Cheesecake Hat, Gingerbread Wings | **esther3lla**: Sushi Penguin |
+| 01:35 | **1TZM3K4T**: African Wild Dog (FR), Spring Bunny Hood | **HeartsForEli_1406**: Giant Panda (FR) |
+| 01:35 | **melalt111**: Cupid Dragon (FR) | **idarealbunny**: Husky, Lion Cub |
+| 01:35 | **I_TheHonoredOne**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
+| 01:35 | **mymylamoo1**: Dancing Dragon (NFR) | **Tottenhamnw**: Reindeer Dragon (M) |
+| 01:35 | **restfulll0ve**: Cow (FR) ×5, Sugar Glider (FR) | **PatataGuay315**: Owl (FR), Ride-A-Pet Potion, Spring Bunny Feet |
+| 01:35 | **qw1lxI**: Turtle (FR), Frostbite Bear (FR) | **BlcssomStqrs**: Cow (FR) |
+| 01:35 | **blackwing429**: Crow (FR), 2022 Birthday Party Hat, Kangaroo (NFR) | **alora_xx2**: Strawberry Shortcake Bat Dragon (FR) ×3, Cow (NFR) |
+| 01:35 | **werreriss0**: Husky (R) | **afissamuzfirah**: Fly-A-Pet Potion |
+| 01:35 | **irlaugust13**: Cake Friend (MFR), Ride-A-Pet Potion ×3 | **afissamuzfirah**: Rain Cloud Hat |
+| 01:35 | **K1MM007**: Dragonfruit Fox (NFR), Dragonfruit Fox (N) ×3 | **zxkaderr**: Cake Friend (MFR), S'mores Raccoon (M) |
 
 ## Elvebredd value changes: 65,023 since 2023-09-16
 
