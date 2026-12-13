@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 19:11 UTC by the scrape workflow._
+_Updated 2026-12-13 19:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 19:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 95,985 | 2026-12-13T19:11 |
-| elve | 33 | 110,176 | 2026-12-13T19:10 |
+| amvgg | 33 | 96,177 | 2026-12-13T19:15 |
+| elve | 33 | 110,238 | 2026-12-13T19:16 |
 
-## AMVGG completed trades: 160,253 total
+## AMVGG completed trades: 160,276 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 5,521 |
+| 2026-12-13 | 5,544 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 19:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:11 | **H4RUHIK0**: Turtle (NFR), Shark Puppy, Pig (FR), Frostbite Bear (FR), Kitty Bat (MFR), Dire Wolf (MFR) | **3mm1_Cat**: Cryptid (FR) |
-| 19:11 | **restfulll0ve**: Cow (NFR), Turtle (FR) | **Vitek_228666**: Evil Unicorn (FR) |
-| 19:11 | **LizaTomura15**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate ×2 | **avakad_kilaka**: Alley Cat (NR) |
-| 19:11 | **Lauri_000000**: Dragonfly ×2, Diamond Unicorn, Diamond Dragon, Golden Dragon, Golden Griffin | **q7ulv**: Unicorn |
-| 19:11 | **plasfreerb**: Flamingo (NFR) | **thatGoofyFelix**: Goose (FR), Rain Cloud Hat, Pupcake (N) |
-| 19:11 | **SIMPita_DeJona**: Glacier Kitsune | **inputw**: Ride-A-Pet Potion ×3 |
-| 19:11 | **shodidodi**: Arctic Fox (F) | **Ddwkfmr**: Arctic Fox, Ride-A-Pet Potion |
-| 19:11 | **zjgdhw**: Lunar Moon Bear, Rosy Maple Moth, Badger (N), Quetzalcoatl, Shiba Inu (N) | **zwmpire**: Ride-A-Pet Potion |
-| 19:11 | **Naianora**: Candicorn, Cupid Dragon, Mini Pig (FR) | **plushrafa**: Phantom Dragon (MFR) |
-| 19:11 | **NotHaitani**: Chocolate Dutch Guinea Pig (N), Golden Lettuce | **sweeftheart**: Tortoiseshell Guinea Pig |
-| 19:11 | **alluresion**: Burger Bear (M) | **mk1qez**: Candyfloss Mega Neon Paint, Ice Cream Cone Hat |
-| 19:11 | **RealVeronnisaa**: Count Slothula ×2 | **zwmpire**: Ride-A-Pet Potion |
-| 19:11 | **Karolechek30**: Strawberry Hatchlings | **Dr3mi4000**: Irish Water Spaniel, Pet Handler Pro Certificate |
-| 19:11 | **CookieGothic**: Cabbit (FR) | **Iman_Kazemi007**: Kangaroo (NFR) |
-| 19:11 | **Esssoo76**: Cow (R) | **demongal_xxx**: Turtle (FR), Aurora Fox (R), Copycat |
+| 19:15 | **djwestie**: Pupcicle (MFR), Wooly Rhino (MR) | **stvrestial**: 2022 Birthday Party Hat, 2022 Birthday Party Horn |
+| 19:15 | **Angela019291**: Fly-A-Pet Potion ×4 | **calzondeawa**: Pirate Hermit Crab (R), Peacock, Apple Owl, Drake, Blue Betta Fish, Green-Chested Pheasant, Criosphinx, Baku, Billy Goat, Frostclaw, Chimera, Diamond Griffin |
+| 19:15 | **Horrible084**: Arctic Reindeer (NFR) | **pie_090901**: Frost Unicorn (MFR) |
+| 19:15 | **GUSIK_TOPCHIC**: Reindeer Dragon, Snowshoe Hare, Pom Pom Lemming, Stitches (N), Black Tiger (N) | **ghoulmeterz**: Fly-A-Pet Potion |
+| 19:15 | **marylo_officia1**: Fly-A-Pet Potion ×2 | **TsukiKito**: Ballet Swan |
+| 19:15 | **ItzSlima**: Flash Weasel | **Angela019291**: Fly-A-Pet Potion |
+| 19:15 | **Avilesoquend25**: Reindeer Dragon ×3 | **armoni09j**: Ride-A-Pet Potion |
+| 19:15 | **JollyRyder25**: Reindeer Dragon ×18 | **Angelbatista_me2**: Christmas Pudding Pup |
+| 19:15 | **Tara_Man1**: Ezo Flying Squirrel ×18 | **TicTekkToee**: Ride-A-Pet Potion |
+| 19:15 | **ProPixel5432**: Giraffe (NFR), Red Dutch Guinea Pig | **guillemoran**: Giraffe (FR), Owl (FR), Crow (FR) |
+| 19:15 | **ProPixel5432**: Bat Dragon (NFR) | **zlixy7**: Sugar Glider (MFR), Goose (MFR), Candyfloss Chick (MFR), Shark Puppy (MFR), Frost Dragon (FR), Turtle (NFR), Cow (R), Owl (FR) ×2 |
+| 19:15 | **bigstar19902**: Ezo Flying Squirrel ×15 | **iMaL_S3R**: Ride-A-Pet Potion |
+| 19:15 | **janaqgo_0**: Ballet Swan, Ride-A-Pet Potion | **qqqwertyx_zeit**: Rose Dragon (FR) |
+| 19:15 | **J3LLY4H0LDer**: Waffle Wyrm ×2, Water Rabbit, Toucan ×2, Swordfish, Stygian Owl, Robot, Starfish, Shiba Inu, Red Crowned Crane, Ribbon Seal, Red Panda, Pangolin | **dian_diW**: Ride-A-Pet Potion |
+| 19:15 | **ketikvin55**: Dango Penguins | **RealVeronnisaa**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
