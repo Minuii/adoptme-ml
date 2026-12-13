@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 19:01 UTC by the scrape workflow._
+_Updated 2026-12-13 19:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 19:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 95,584 | 2026-12-13T19:00 |
-| elve | 33 | 109,591 | 2026-12-13T19:01 |
+| amvgg | 33 | 95,985 | 2026-12-13T19:11 |
+| elve | 33 | 110,176 | 2026-12-13T19:10 |
 
-## AMVGG completed trades: 160,180 total
+## AMVGG completed trades: 160,253 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 5,448 |
+| 2026-12-13 | 5,521 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 19:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:00 | **qzmiia**: Gingerbread Reindeer | **riceb4II**: Chihuahua ×2 |
-| 19:00 | **4lluixa**: Reindeer Dragon (M), Ride-A-Pet Potion, Majestic Pony | **dayn_okda12**: Shark Puppy (FR) |
-| 19:00 | **Sillygirliegrinding**: Sushi Penguin | **QuintonMelanies2007**: S'mores Raccoon |
-| 19:00 | **SanKonChia**: Reindeer Dragon ×4 | **esther3lla**: Ride-A-Pet Potion |
-| 19:00 | **nvvsrzu**: Stray Cat Dragon ×12 | **QuintonMelanies2007**: Husky |
-| 19:00 | **ANNAPAGAME**: Unicorn, Cherub Chipmunk (M) | **viviva_x**: Fly-A-Pet Potion |
-| 19:00 | **LIFE_XD514**: Lion (FR) | **tomatosandwish**: Frost Unicorn (FR), Fly-A-Pet Potion |
-| 19:00 | **Dr3mi4000**: Ride-A-Pet Potion ×6 | **samira_preppy1**: Puffer Fish (NFR) |
-| 19:00 | **dobleusiete**: Fly-A-Pet Potion | **avioletwren**: Dire Stag (R) |
-| 19:00 | **marchthenewest**: Strawberry Hatchlings (MFR), Fly-A-Pet Potion ×2 | **khloe1234_xcuteangel**: Evil Unicorn (FR), Strawberry Tortle (NFR), Werewolf, Tilcayo |
-| 19:00 | **FemkeWo**: Teddy Bear Friend (N), Grinmoire (N), Toucan (N) ×2, Prism Snake (N) | **sweeftheart**: Dango Penguins |
-| 19:00 | **mashkavvvvvvv**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×4, Christmas Pudding Pup | **XxSorvetyxX**: Candicorn (R) |
-| 19:00 | **weyylove**: Alley Cat, Kiwi | **Nicollyb77**: Christmas Pudding Pup |
-| 19:00 | **lindsygamess**: Undead Jousting Horse (FR), Shark Puppy, Sushi Penguin (N) | **luna28_u**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion |
-| 19:00 | **ushsysk**: Snorgle (N), Caramelgeist (N), Bolt (N), Kappakid, Kage Crow, Ezo Flying Squirrel (N) | **ChangeHerWay**: Ride-A-Pet Potion |
+| 19:11 | **H4RUHIK0**: Turtle (NFR), Shark Puppy, Pig (FR), Frostbite Bear (FR), Kitty Bat (MFR), Dire Wolf (MFR) | **3mm1_Cat**: Cryptid (FR) |
+| 19:11 | **restfulll0ve**: Cow (NFR), Turtle (FR) | **Vitek_228666**: Evil Unicorn (FR) |
+| 19:11 | **LizaTomura15**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate ×2 | **avakad_kilaka**: Alley Cat (NR) |
+| 19:11 | **Lauri_000000**: Dragonfly ×2, Diamond Unicorn, Diamond Dragon, Golden Dragon, Golden Griffin | **q7ulv**: Unicorn |
+| 19:11 | **plasfreerb**: Flamingo (NFR) | **thatGoofyFelix**: Goose (FR), Rain Cloud Hat, Pupcake (N) |
+| 19:11 | **SIMPita_DeJona**: Glacier Kitsune | **inputw**: Ride-A-Pet Potion ×3 |
+| 19:11 | **shodidodi**: Arctic Fox (F) | **Ddwkfmr**: Arctic Fox, Ride-A-Pet Potion |
+| 19:11 | **zjgdhw**: Lunar Moon Bear, Rosy Maple Moth, Badger (N), Quetzalcoatl, Shiba Inu (N) | **zwmpire**: Ride-A-Pet Potion |
+| 19:11 | **Naianora**: Candicorn, Cupid Dragon, Mini Pig (FR) | **plushrafa**: Phantom Dragon (MFR) |
+| 19:11 | **NotHaitani**: Chocolate Dutch Guinea Pig (N), Golden Lettuce | **sweeftheart**: Tortoiseshell Guinea Pig |
+| 19:11 | **alluresion**: Burger Bear (M) | **mk1qez**: Candyfloss Mega Neon Paint, Ice Cream Cone Hat |
+| 19:11 | **RealVeronnisaa**: Count Slothula ×2 | **zwmpire**: Ride-A-Pet Potion |
+| 19:11 | **Karolechek30**: Strawberry Hatchlings | **Dr3mi4000**: Irish Water Spaniel, Pet Handler Pro Certificate |
+| 19:11 | **CookieGothic**: Cabbit (FR) | **Iman_Kazemi007**: Kangaroo (NFR) |
+| 19:11 | **Esssoo76**: Cow (R) | **demongal_xxx**: Turtle (FR), Aurora Fox (R), Copycat |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
