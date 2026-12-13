@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 00:01 UTC by the scrape workflow._
+_Updated 2026-12-13 00:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 00:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 53,503 | 2026-12-13T00:00 |
-| elve | 33 | 61,913 | 2026-12-13T00:01 |
+| amvgg | 33 | 53,947 | 2026-12-13T00:11 |
+| elve | 33 | 62,530 | 2026-12-13T00:10 |
 
-## AMVGG completed trades: 154,750 total
+## AMVGG completed trades: 154,784 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 18 |
+| 2026-12-13 | 52 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 00:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:00 | **Tamya4love**: Cow (MFR), Cow (FR) | **heeseungspookie**: Mini Pig (FR), Owl (FR) |
-| 00:00 | **camiilita_7w7**: Leopard Shark (NFR), Squid | **shop_accaunt**: Pupcake (MR) |
-| 00:00 | **nasoc93**: Reindeer Dragon ×2 | **ThlsAItAccount**: Ride-A-Pet Potion |
-| 00:00 | **Hobb838513**: Mummy Spider (N) | **y_fluttershy**: Milk Choccybunny (N) |
-| 00:00 | **archie_290**: Undead Jousting Horse (FR) | **cut1ecakepop**: Angel Wings |
-| 00:00 | **surfbcard**: Slime | **DumbBlocky**: Ride-A-Pet Potion |
-| 00:00 | **manucraftyt01tina**: Kangaroo (FR) | **VurAlAbi**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×4 |
-| 00:00 | **gggpppgggppp1**: Strawberry Hatchlings, Lion Cub (R), Alley Cat | **Yupiterd**: Kangaroo (FR) |
-| 00:00 | **bulbashine**: Alpaca (MFR), Ice Cream Cone Hat, Spring Bunny Hood | **129x956**: Jellyfish (MFR), Munchkin Cat (MFR) ×2, Munchkin Cat (MR), Royal Corgi (MFR) |
-| 00:00 | **sofiaproooooou**: Peacock (NR), Dancing Dragon (FR), Phoenix (NR), Golden Rat (NR), Hawk (NFR), Shrew (R) | **Omar2002548**: Fairy Bat Dragon (FR) |
-| 00:00 | **CbonLesPates1**: Unicorn Horn, Toaster Hat | **Foradopmetrades**: Shark Puppy, Tiny Wings ×2 |
-| 00:00 | **cadybug08**: Balloon Unicorn (R), Jekyll Hydra (R) | **SanjiMyBeloveddd**: Cryptid (FR) ×2 |
-| 00:00 | **iix_Y4ki**: Crystal Egg ×18 | **Hanna_2411**: Ride-A-Pet Potion |
-| 00:00 | **Pvnk_0x**: Dalmatian (FR) ×2 | **smccon007**: Blazing Lion (FR), 2022 Birthday Confetti Cannon |
-| 00:00 | **habchik004**: Candicorn, Ride-A-Pet Potion ×2 | **KISs_A60**: Kangaroo (R) |
+| 00:11 | **kky9051**: Ride-A-Pet Potion ×2 | **CuentaFake_84**: Llama (R) |
+| 00:11 | **surfbcard**: Ride-A-Pet Potion | **Likqissq**: Sushi Penguin |
+| 00:11 | **lunarodlox38**: Reindeer Dragon, Cattuccino (N) | **AvokadoJFKfanat**: Ride-A-Pet Potion |
+| 00:11 | **lolojojo10o**: Turtle (FR), Ram (MFR), Chocolate Dutch Guinea Pig (MFR) | **santrababaaa**: Ballet Swan (MR) |
+| 00:11 | **Fourcast008**: Dragonfruit Fox (MFR), Tuxedo Cat (MFR), Ghost Dog (MFR), S'mores Raccoon (MFR), Puffer Fish (MFR), Ride-A-Pet Potion, Red Sand Dollar (MFR) | **l0vinqxlukee**: Candicorn (MFR) |
+| 00:11 | **abdoosaad**: Candicorn | **121bannafreeicecream**: Pupcicle (M), Polar Bear (FR), Rooster (N), Chihuahua (N), Malaysian Tapir (N), Chihuahua ×3, Ride-A-Pet Potion |
+| 00:11 | **LyraFusion**: Crystal Egg ×11 | **riceb4II**: Cake Friend |
+| 00:11 | **Bravo_Avocado**: Goose (NFR) ×2, Cow (NFR) ×2, Cabbit (NFR), Turtle (NFR), Spring Bunny Hood | **xSolarEcllipse**: Balloon Unicorn (NFR) |
+| 00:11 | **Emberlight_Warriors**: Tortoiseshell Guinea Pig | **deadpo0l293**: Strawberry Hatchlings |
+| 00:11 | **usingforamvgg44**: Crystal Egg ×3, Admin Abuse Egg ×2 | **HeartsForEli_1406**: Stygian Hang Glider |
+| 00:11 | **Coolvaleriafast13**: Ride-A-Pet Potion ×2 | **El_t1ntero**: Pom Pom Lemming (M) |
+| 00:11 | **yusokini25**: Cow (FR) | **ratpuppy3339**: Giant Anteater (NR) |
+| 00:11 | **Saji_Ls**: Chihuahua ×6 | **jxylvvvvvv**: Ride-A-Pet Potion |
+| 00:11 | **NNansnsmsjcndn**: Cow (FR), Moose Calf (N), Jeff's Nametag, Ride-A-Pet Potion ×2 | **ALISHAOOOOO4**: Mermicorn (FR), Border Collie (R), Sakura Spirit (R) |
+| 00:11 | **PugpunterZev**: Alpaca (NFR), Spring Bunny Hood | **corvet20000**: Goose (FR), Cow (FR), Turtle (FR) ×2 |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
