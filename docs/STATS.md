@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 11:16 UTC by the scrape workflow._
+_Updated 2026-12-13 11:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 11:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 77,781 | 2026-12-13T11:15 |
-| elve | 33 | 89,586 | 2026-12-13T11:16 |
+| amvgg | 33 | 78,174 | 2026-12-13T11:25 |
+| elve | 33 | 90,144 | 2026-12-13T11:25 |
 
-## AMVGG completed trades: 157,266 total
+## AMVGG completed trades: 157,300 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 2,534 |
+| 2026-12-13 | 2,568 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 11:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:15 | **villatoro_17**: Border Collie | **MiLkas_20111**: Ride-A-Pet Potion ×13 |
-| 11:15 | **Markadrianblox**: Kangaroo (FR), Rain Cloud Hat, Tanuki (N) | **Bunni_Rainbowpop**: Cabbit |
-| 11:15 | **imperson_trustme**: Jousting Horse, Diamond Dragon (R) | **TTZombeymaudado**: Jousting Horse (R) |
-| 11:15 | **ILY_LLIVIA**: Cryptid (FR), French Bulldog (MFR) | **STEKLO_FOREST**: Silverback Gorilla (MFR), Arctic Dusk Dragon (MFR) |
-| 11:15 | **Copyology**: Kangaroo, Cupid Dragon (R) | **gggpppgggppp1**: Turtle (FR) |
-| 11:15 | **chlo333_alt**: Dango Penguins (N), Rubber Ducky, Sweetheart Rat (N) | **cutik_04**: Copycat |
-| 11:15 | **0912x09**: Crystal Egg ×18 | **CEMEH_HOCKOB**: Ride-A-Pet Potion |
-| 11:15 | **awsrrex**: Cabbit | **kassieluvsyou3**: Cow (R) |
-| 11:15 | **Etsusiica**: Rainbow Dragon, Lava Dragon, Ride-A-Pet Potion | **n0tl1ia**: GoKart |
-| 11:15 | **Katkittymeowz**: Ride-A-Pet Potion | **DoraTloveroblox**: Dragonfruit Fox |
-| 11:15 | **nurik819**: Pig (FR), Ride-A-Pet Potion | **svetap112233**: Reindeer Dragon (MR) |
-| 11:15 | **Dlya_amvgg**: Siamese Cat (FR) ×2, Turtle (FR), Propeller Hat | **Dimadyra00**: Cow (NFR) |
-| 11:15 | **YaModney**: Dalmatian (FR) | **vwvvvwvww**: Cabbit (FR), Turtle (FR) |
-| 11:15 | **prun_es**: S'mores Raccoon (M), Toy Poodle (MFR) | **lololog741**: 2022 Birthday Party Hat |
-| 11:15 | **rebipiu**: Cabbit (NFR), Rainbow Maker, 2022 Birthday Party Hat, 2022 Birthday Party Horn, 2022 Birthday Confetti Cannon, Tiny Wings, Fairy Bat Dragon (NFR), Malaysian Tapir (M) | **Wizard_6321**: Arctic Reindeer (MFR) |
+| 11:25 | **smurf_578**: Retired Egg ×18 | **meyok_56**: Fairytale Egg ×18 |
+| 11:25 | **Vip47159**: Ladybug (MFR) | **Nothing_ToSugaglider**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 11:25 | **xiparo**: Reindeer Dragon (N) | **Tiditdfoyfiyfoy_me**: Ride-A-Pet Potion ×2 |
+| 11:25 | **fr_tae09**: Reindeer Dragon ×4 | **XccarrottX**: Fly-A-Pet Potion |
+| 11:25 | **yanchik0067**: Munchkin Cat (R) | **Lemonade_Cookies**: Frost Fury (FR), Jester Dragon (FR) |
+| 11:25 | **ZoeMicro5874**: Reindeer Dragon ×8 | **Mary_mxdx**: Fly-A-Pet Potion |
+| 11:25 | **yanchik0067**: Cow (R) | **Vicky92022u8**: Munchkin Cat (R), Lion Cub (R), Lion Cub, Brown Bear (FR), Owlbear, Fly-A-Pet Potion, Chihuahua |
+| 11:25 | **EmiXMisty**: Giraffe (MFR), Frost Dragon (FR), Turtle (FR) | **ddolls1nss**: Bat Dragon (NFR), Giraffe (NFR) |
+| 11:25 | **PixiePawsTrade**: Reindeer Dragon ×4 | **Jjibl_2020ni**: Ride-A-Pet Potion |
+| 11:25 | **Vanlyzn26**: Reindeer Dragon ×16 | **bad_boss1235**: Ride-A-Pet Potion ×4 |
+| 11:25 | **180TB**: Reindeer Dragon ×7 | **Mary_mxdx**: Fly-A-Pet Potion |
+| 11:25 | **strawberry_BELKA**: Ezo Flying Squirrel (MR), Reindeer Dragon ×3, Strawberry Hatchlings (FR) | **Simplxybaes**: Reindeer Dragon (MFR) |
+| 11:25 | **KiLoProKH007**: Electric Hornet (M) | **htw0127**: Ride-A-Pet Potion ×2 |
+| 11:25 | **TrvstedEmX**: Reindeer Dragon ×6 | **Polinatroom**: Fly-A-Pet Potion |
+| 11:25 | **Lavat9MirageR9Snare3**: Crystal Egg ×18 | **p00lzen08**: Kitty Biscuit |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
