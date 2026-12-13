@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 21:11 UTC by the scrape workflow._
+_Updated 2026-12-13 21:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 21:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 100,586 | 2026-12-13T21:11 |
-| elve | 33 | 115,454 | 2026-12-13T21:10 |
+| amvgg | 33 | 100,802 | 2026-12-13T21:15 |
+| elve | 33 | 115,510 | 2026-12-13T21:16 |
 
-## AMVGG completed trades: 160,919 total
+## AMVGG completed trades: 160,959 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 6,187 |
+| 2026-12-13 | 6,227 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 21:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:06 | **Maryha0243**: Kangaroo (FR) | **varmitrof**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×2 |
-| 21:06 | **Traugiagaming8888**: Turtle (FR) ×2, Copycat, Jester Dragon | **GrindAccount_N1**: Fairy Bat Dragon (N) |
-| 21:06 | **LAROBIKYT**: Alpaca | **fervblox_vv**: Cabbit (FR) |
-| 21:06 | **danique_321**: Ginger Cat (NFR) | **hunterwarrior0558**: Pupcicle |
-| 21:06 | **danique_321**: Sneak Weasel (M) | **Antonipes**: Ezo Flying Squirrel ×3 |
-| 21:06 | **faizanbhai1**: Cryptid (MFR) | **joS2MASTER**: Goose (FR) ×4, Goose (R), Goose (NR), Hot Doggo ×2, Hot Doggo (FR) ×2, Chocolate Chip Bat Dragon (FR) ×2, Mini Pig, Mini Pig (FR) ×2, Blue Egg, Alpaca (R) ×2 |
-| 21:06 | **rhgkehgw**: Peppermint Penguin (NFR), Bready Necklace | **Lisiwiews1234**: Hedgehog (FR), Goose |
-| 21:06 | **shykissed**: Candyfloss Chick (R) | **zzsegundozz**: 2022 Birthday Cake |
-| 21:06 | **konlonbonbon**: Dango Penguins (NFR), Arctic Dusk Dragon (FR), Snow Owl (FR) | **anayrp**: Strawberry Tortle |
-| 21:06 | **alooshy123456789**: Owl (FR), Cryptid (FR), Unicorn Horn, 2022 Birthday Party Hat | **IN3AL0H4**: Goose (MFR) |
-| 21:06 | **lili95640**: Strawberry Hatchlings (R) | **Alina_1208e**: Arctic Fox (FR) |
-| 21:06 | **SanKonChia**: Reindeer Dragon ×10 | **Veraca2900**: Ride-A-Pet Potion ×2 |
-| 21:06 | **Alexawingsparty**: Reindeer Dragon ×4 | **Saigethecute**: Ride-A-Pet Potion |
-| 21:06 | **skyilmi**: Tiny Wings, White Chef Hat | **superawesome0528**: Amami Rabbit (MR) |
-| 21:06 | **XxITzAli_xX**: Arctic Reindeer (FR) | **Adoptalty2**: Golden Jaguar (M), Chipmunk (M), Canadian Goose (M), Therapy Dog (M), Snow Leopard (M), Dugong (M), Toasty Red Panda (M), Bat (M) |
+| 21:15 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **isa4eternity**: Ride-A-Pet Potion |
+| 21:15 | **H0LLYSHAUL**: Parrot (FR), Crow (FR) | **Leviii4357**: Mermicorn (MFR) |
+| 21:15 | **G0RDATRABA**: Dalmatian (FR), Turtle (FR), Mushroom Friend (N) | **Artyrtik_GG**: Arctic Reindeer (FR), Cow (FR) |
+| 21:15 | **darkmiraccc**: Hedgehog (FR) | **timofiqplk**: 2022 Birthday Party Hat, Turtle (FR), Kangaroo (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 21:15 | **sublocer**: Sugar Glider (NFR) | **updatedjdgw**: Mermicorn (NFR), Strawberry Shortcake Bat Dragon Backpack, Spring Bunny Hood |
+| 21:15 | **Hikonik**: Fairy Bat Dragon (FR) ×2, Fairy Bat Dragon (R) ×2, Turtle (FR) ×2, Border Collie (R), Ride-A-Pet Potion | **Arabik_XD228**: Parrot (FR) |
+| 21:15 | **liln0ri**: Ride-A-Pet Potion, Fly-A-Pet Potion | **alipolinax**: Toucan (MFR) |
+| 21:15 | **awita_92729**: Matcha Cat (NFR), Scarecrow Horse (M), Rat (M), Bunny (M), Shiba Inu (M), Shoebill (M), Clubtail Dragonfly (M), Pom Pom Lemming ×4 | **talilols**: Chocolate Dutch Guinea Pig (M) |
+| 21:15 | **hazeravendark2020**: Cow (NFR), Nessie (MFR), Cabbit (R), Crocodile (R), Arctic Fox | **kaylamicmi**: Owl |
+| 21:15 | **ryukitty2**: Alpaca, Owlbear (MFR) | **jellyfish1248396**: Chocolate Chip Bat Dragon (NFR), Gecko (MR), Catte (N), Happy Clam, Moose Calf |
+| 21:15 | **SanKonChia**: Reindeer Dragon ×6 | **30dayschallengeAdm0**: Ride-A-Pet Potion |
+| 21:15 | **Avilesoquend25**: Reindeer Dragon ×4 | **Heartz4_alizee**: Ride-A-Pet Potion |
+| 21:15 | **Ameliaxxcorn**: Princess Capuchin Monkey, Pupcake | **xikell**: Dango Penguins |
+| 21:15 | **queen_kelsey67**: Turtle (FR), Candyfloss Chick (FR), Shark Puppy (FR), Peppermint Penguin (R), Pig (R) | **phoenixspotYT**: Evil Unicorn (FR) |
+| 21:15 | **lili95640**: Kangaroo (FR) | **princess_pizzanice**: Flamingo |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
