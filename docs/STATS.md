@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 18:11 UTC by the scrape workflow._
+_Updated 2026-12-13 18:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 18:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 93,601 | 2026-12-13T18:11 |
-| elve | 33 | 107,480 | 2026-12-13T18:10 |
+| amvgg | 33 | 93,815 | 2026-12-13T18:15 |
+| elve | 33 | 107,531 | 2026-12-13T18:16 |
 
-## AMVGG completed trades: 159,830 total
+## AMVGG completed trades: 159,903 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 5,098 |
+| 2026-12-13 | 5,171 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 18:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:11 | **MAXX_Z145**: Dalmatian (FR), Peppermint Penguin (R) | **its_mypestii1**: Copycat (MFR) |
-| 18:11 | **best_frend493**: Burger Bear | **aauwreia**: Crystal Egg ×18 |
-| 18:11 | **kxil_008**: Pet Handler Pro Certificate | **XxxWeirdoThingXxx**: Chocolate Dutch Guinea Pig |
-| 18:11 | **abbcccom**: T-Rex | **Thefunkmaster10**: Apple Owl |
-| 18:11 | **UknownUserrx**: Scarebear (MFR) | **natfrmct**: Candyfloss Chick (FR) |
-| 18:11 | **Adoptmee8954**: Strawberry Hatchlings (MFR), Strawberry Tortle | **Tates1ush**: Rainbow Maker, Cryptid (FR), Dragonfruit Fox |
-| 18:11 | **starIastic**: Balloon Unicorn (NFR) | **dearsweetbunni**: Cabbit (MFR), Rainbow Maker, 2022 Birthday Cake, Fly-A-Pet Potion |
-| 18:11 | **aauwreia**: Chocolate Chip Bat Dragon Backpack, Eaten Donut | **draike_tzu8262**: Ride-A-Pet Potion |
-| 18:11 | **starrypearly**: Balloon Unicorn (FR), Cryptid (FR) | **Queen_roblox9ayat**: Cryptid (NFR), Rain Cloud Hat, Pig (FR) |
-| 18:11 | **ninjagoninja765**: Reindeer Dragon ×3 | **HorsegirlEms12**: Ride-A-Pet Potion ×2 |
-| 18:11 | **ninjagoninja765**: Reindeer Dragon (N) | **crystalwitchhealer**: Ride-A-Pet Potion ×3 |
-| 18:11 | **smartes1230**: Golden Penguin (MFR), Fly-A-Pet Potion | **1x130O**: Cow |
-| 18:11 | **Naianora**: Parrot (FR) | **Jackluxha**: Haetae, Siamese Cat (R), Candicorn, Cupid Dragon, Glacier Kitsune (R) |
-| 18:11 | **realPhoenix_nova2004**: Strawberry Hatchlings (NFR) | **eeveevolution71**: Strawberry Shortcake Bat Dragon (FR) |
-| 18:11 | **HANBIBI20**: Tiny Wings | **dhyya_d**: Munchkin Cat |
+| 18:15 | **xxxxproxxxx5500**: Zombie Chick (M) ×2 | **Adopt_MeLover123454**: Snow Owl (NFR) |
+| 18:15 | **Icnobbadisalt**: Turtle (FR) | **Gelya_qxxw**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion ×3 |
+| 18:15 | **Pi5okhhcv**: Reindeer Dragon ×5 | **Fox_Amira1**: Ride-A-Pet Potion |
+| 18:15 | **Kotenok_Vitalina**: Gemstone Egg ×2 | **Astral_Knight3**: Ride-A-Pet Potion |
+| 18:15 | **bigman_12010**: Puffer Fish, Dolphin | **SantaniyxRBLX**: Ride-A-Pet Potion |
+| 18:15 | **Eldrian06**: Aurora Fox (NFR) | **Filip_7784**: Kangaroo (FR) |
+| 18:15 | **abbythegrate123456**: Cattuccino ×3, Golden Griffin ×2, Golden Dragon, Bubblegeist, Red Panda (N), Gumball Caterpillar (N) | **ItzSlima**: Vanilla Penguin |
+| 18:15 | **itemhouse1**: Dalmatian (FR), Halo, Harp Seal (NFR), Diamond Hamster | **luiscae3**: Evil Unicorn (FR) |
+| 18:15 | **evescupid**: Red Dutch Guinea Pig | **strwbshortcakie**: Chocolate Dutch Guinea Pig ×3 |
+| 18:15 | **xXHope_notxX**: Reindeer Dragon ×5 | **Sundaebunii**: Reindeer Dragon (N) |
+| 18:15 | **murshroom6**: Cow (FR) | **alinalantop**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
+| 18:15 | **Gamechar1015**: Sakura Spirit (FR), Clumpty (N) | **zrxsgz**: Strawberry Hatchlings |
+| 18:15 | **awrriah**: 2022 Birthday Party Hat ×6, Unicorn Horn ×5, Chocolate Chip Bat Dragon (NFR), Cabbit (FR) | **TrapitaAlexa**: Cabbit (MFR) |
+| 18:15 | **Shadow_icecream1234**: Retired Egg ×9 | **C_A123180**: Reindeer Dragon |
+| 18:15 | **SanKonChia**: Reindeer Dragon ×12 | **Pipuka_Chell**: Fly-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
