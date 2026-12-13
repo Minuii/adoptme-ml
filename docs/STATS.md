@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 07:46 UTC by the scrape workflow._
+_Updated 2026-12-13 07:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 07:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 70,117 | 2026-12-13T07:45 |
-| elve | 33 | 80,886 | 2026-12-13T07:46 |
+| amvgg | 33 | 70,486 | 2026-12-13T07:55 |
+| elve | 33 | 81,465 | 2026-12-13T07:55 |
 
-## AMVGG completed trades: 156,290 total
+## AMVGG completed trades: 156,320 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 1,558 |
+| 2026-12-13 | 1,588 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 07:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:45 | **YerlyDiSar45**: Pet Handler Pro Certificate | **tumatin_oi**: Ride-A-Pet Potion ×2 |
-| 07:45 | **Ilovedarya35**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **GlitchWolf787**: Tiny Wings |
-| 07:45 | **Trixcaughtlackin**: Peppermint Penguin (R), Goat (NR), Candicorn (FR), Border Collie (FR), Munchkin Cat (FR), Frostbite Cub (MFR), Arctic Fox (FR) | **Annsjdnsnjs**: Angel Wings, 2022 Birthday Party Hat, Unicorn Horn ×2, Rain Cloud Hat, Toaster Hat |
-| 07:45 | **luvesyounot**: Skunk (MR), Cat (M), Chameleon | **Zebra_Sammy**: Snowshoe Hare (M) ×2 |
-| 07:45 | **CloudAMs**: Reindeer Dragon ×4 | **utyryuto**: Ride-A-Pet Potion |
-| 07:45 | **jakethenoob009**: Ezo Flying Squirrel ×18 | **Gamermmm12345**: Ride-A-Pet Potion |
-| 07:45 | **gtaumalesgrind**: Reindeer Dragon ×5 | **sonya201529**: Ride-A-Pet Potion ×2 |
-| 07:45 | **ReoPoji**: Ride-A-Pet Potion, Thunderfisher | **zizua1s**: Reindeer Dragon ×4 |
-| 07:45 | **Gdgcxhggg**: Ms. Muffet (MR), Bison (M), Mexican Wolf (N), Bison (N) | **milana90618**: Pet Handler Pro Certificate |
-| 07:45 | **JAJAJAN9199**: Evil Unicorn, Arctic Reindeer (FR), Turtle (NFR), Albino Monkey (NFR), Cow (FR), Pig (NFR), Kangaroo (FR), Rhino (NF), Fly-A-Pet Potion ×2, California Condor | **9evxo1**: Parrot (NFR) |
-| 07:45 | **Tree092109**: Slug, Tree Frog (N), Snowman, Halloween Black Mummy Cat, Black Marlin, Beluga Whale, Frankenfeline, Wolpertinger, Stray Cat Dragon, Three Blind Mice, Easter Bunny ×2, Huntsman Robin | **ChangeHerWay**: Ride-A-Pet Potion |
-| 07:45 | **Roblox_Artemka55**: Arctic Fox (FR) ×2, Happy Duckling (NR), Pig (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **hoyafangs**: Cow (FR) |
-| 07:45 | **snow_121022**: Ride-A-Pet Potion | **8qgdiw9**: Reindeer Dragon ×2 |
-| 07:45 | **matejs75**: Peppermint Penguin, Fly-A-Pet Potion, Ride-A-Pet Potion | **piripitiflautica2309**: Cow (FR) |
-| 07:45 | **gtaumalesgrind**: Reindeer Dragon ×7 | **Satanistka007**: Tuxedo Cat (N) |
+| 07:55 | **0mimiberry**: Jester Dragon (FR), Reindeer Dragon | **mich_orizokawai**: Dango Penguins (NR) |
+| 07:55 | **Fan_deJennaO**: Candicorn | **xXhell0kittyl0verXx6**: Ride-A-Pet Potion ×16 |
+| 07:55 | **juanitox646566**: Puffer Fish ×5, Tasmanian Devil | **xXflloraxxXx**: Many Mackerel |
+| 07:55 | **a1dennxq**: Fly-A-Pet Potion, Motorized Sofa | **ssuinzx**: Ride-A-Pet Potion ×2 |
+| 07:55 | **Itz_Marsie**: Festive Wagon | **fwaiza**: Retired Egg ×9 |
+| 07:55 | **jakethenoob009**: Ezo Flying Squirrel ×18 | **Ebere_lesile**: Ride-A-Pet Potion |
+| 07:55 | **Yiju0225**: Pancake Stack | **SashaaXD0**: Ride-A-Pet Potion ×2 |
+| 07:55 | **XzPixelSON0vaC0reAzX**: Strawberry Hatchlings (FR) | **heart_xi1**: Ride-A-Pet Potion ×9 |
+| 07:55 | **LilithCGEye**: Caterpillar (MFR) | **Rpvsophia**: Border Collie (MFR) |
+| 07:55 | **ZinatAdo2**: Ride-A-Pet Potion | **gtaumalesgrind**: Reindeer Dragon ×3 |
+| 07:55 | **kxtemoss**: Pig (MFR), Cow (FR) | **basyatop12345**: Evil Unicorn (FR) |
+| 07:50 | **iRkivex**: Flying Fish (MR), Alpaca (R) | **Sosoooosososs**: Cow (FR), Bubblegeist (M) |
+| 07:50 | **YerlyDiSar45**: Chihuahua ×5 | **melstroy67676767676**: Ride-A-Pet Potion |
+| 07:50 | **adrianjdss**: Parrot (FR), Crow (FR), Blazing Lion (FR), Rainbow Maker, Hot Doggo (R), Goose | **Laktozik1**: Shadow Dragon (FR) |
+| 07:50 | **Ilovedarya35**: Strawberry Hat, Pancake Stack, Ride-A-Pet Potion ×2 | **Yiju0225**: Ice Cream Cone Hat |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
