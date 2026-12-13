@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 06:31 UTC by the scrape workflow._
+_Updated 2026-12-13 06:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 06:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 67,549 | 2026-12-13T06:30 |
-| elve | 33 | 77,640 | 2026-12-13T06:30 |
+| amvgg | 33 | 67,871 | 2026-12-13T06:40 |
+| elve | 33 | 78,190 | 2026-12-13T06:40 |
 
-## AMVGG completed trades: 156,051 total
+## AMVGG completed trades: 156,067 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 1,319 |
+| 2026-12-13 | 1,335 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 06:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:30 | **hisforeverndalways**: Cabbit (FR), Fly-A-Pet Potion, Dango Penguins | **806abby**: Alpaca (FR) |
-| 06:30 | **bcbrybry**: Giraffe (FR), Kangaroo (FR) ×2 | **mommylove_724**: Frost Dragon (FR), Chocolate Chip Bat Dragon (NFR) |
-| 06:30 | **gtaumalesgrind**: Reindeer Dragon ×10 | **chipy8012**: Copycat (R) |
-| 06:30 | **smartes1230**: Harp Seal (MR) | **d0list3**: Tuxedo Cat (MR), Amami Rabbit (MFR) |
-| 06:30 | **o0Baby_Boy0o**: Shiver Wolf (MFR) | **jurenemarj**: Lamb (NFR), Mochi Meow (MR) |
-| 06:30 | **jakethenoob009**: Ezo Flying Squirrel ×18 | **131211o9**: Fly-A-Pet Potion |
-| 06:30 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **Klei1186**: Ride-A-Pet Potion |
-| 06:30 | **alay_kts**: Strawberry Hatchlings ×2 | **jurenemarj**: Ride-A-Pet Potion ×18 |
-| 06:30 | **No_puede19**: Cow (FR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×5 | **no0confio**: Strawberry Hatchlings ×5 |
-| 06:30 | **WebWizardd**: Icy Porcupine (N), Pomeranian (N), Starfish (N) | **u_rwx1**: Clockwork Mouse (M) |
-| 06:30 | **terezabatrin**: Alien Eyes Hat, Angus Calf | **u_rwx1**: Bready Necklace |
-| 06:30 | **gSeoul**: Corn Doggo, Chihuahua, Cattuccino, Stray Cat Dragon, Triple Stroller | **u_rwx1**: Ezo Flying Squirrel ×3 |
-| 06:30 | **rottingroyaltyyy**: Happy Clam (MFR), 2022 Birthday Confetti Cannon, Pig (R), Ice Cream Cone Hat, Fly-A-Pet Potion | **elize2315**: Cryptid (FR) |
-| 06:30 | **d4rlingjazzy**: Winter Fawn (N) | **Emidance14**: Gold Tiara, Gold Circle Glasses |
-| 06:30 | **Allyanaph124**: Owl (FR), Crow (FR), Sugar Glider (NFR) ×2, Lion Cub (MFR), Turtle (NFR) ×3, Dalmatian (FR) ×2, Monkey King, Alley Cat (MFR), Turtle (FR) ×3, Pig (FR) ×2 | **higuysitskobe**: Shadow Dragon (NFR) |
+| 06:40 | **AcCreations**: Tiny Wings, Unicorn Horn, Amami Rabbit (MR), Chocolate Dutch Guinea Pig (N), Tuxedo Cat, Ride-A-Pet Potion | **littlexgigiii**: Strawberry Shortcake Bat Dragon (FR), Mule, Dango Penguins |
+| 06:40 | **abscbngma123456**: Reindeer Dragon ×8 | **ghxstlyfriend**: Ride-A-Pet Potion ×2 |
+| 06:40 | **MatchaL0veer**: Reindeer Dragon | **Brooklyn_Ohio**: Snowshoe Hare (N) |
+| 06:40 | **4ssure**: Tuxedo Cat (MFR) | **ProstoDasha_1**: Grim Dragon (FR) |
+| 06:40 | **AvaNari2010**: Fallow Deer | **calampianojames**: Giant Gold Scarab ×2 |
+| 06:40 | **kxyqqx**: Munchkin Cat (R) | **LeedleX_X**: Arctic Fox (FR) |
+| 06:40 | **katseye25683**: Sheeeeep (FR), Reindeer Dragon, Bobageist (N) | **rvisun**: Reindeer Dragon (N) ×2 |
+| 06:40 | **LlLITHH_00**: Crystal Egg ×18 | **diliBOBJoeHasNuggets**: Ride-A-Pet Potion |
+| 06:40 | **Farm_hickk**: Stray Cat Dragon (M), Shoebill (M) | **LagnerVove**: Reindeer Dragon ×4 |
+| 06:40 | **muniradypa**: Happy Duckling ×2 | **xReal_LiptonX**: Ride-A-Pet Potion |
+| 06:35 | **serspect**: Chipmunk (MR) | **yaiols**: Ride-A-Pet Potion ×8 |
+| 06:35 | **XxDxngerous_WishesxX**: Ride-A-Pet Potion ×4 | **sdean716**: Unicorn (NR) |
+| 06:35 | **hollywoodwow1**: Shark Puppy (MFR), Fire Horse Apple | **CardluckEnrique**: Sugar Axolotl (MFR) |
+| 06:35 | **danfg3654**: Latte Kitsune (MFR), Jester Dragon (R), Gemstone Egg, Chocolate Chip Bat Dragon Backpack, Bear Hood | **miguelvivashw**: Moose Calf (MFR) |
+| 06:35 | **Omar2002548**: Tortuga de la Isla (M) | **kdkejwjsjd**: Arctic Dusk Dragon (MFR), Dango Penguins (MFR), Frost Phoenix (M) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
