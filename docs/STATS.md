@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 21:46 UTC by the scrape workflow._
+_Updated 2026-12-13 21:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 21:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 101,894 | 2026-12-13T21:45 |
-| elve | 33 | 116,848 | 2026-12-13T21:46 |
+| amvgg | 33 | 102,243 | 2026-12-13T21:56 |
+| elve | 33 | 117,473 | 2026-12-13T21:55 |
 
-## AMVGG completed trades: 161,123 total
+## AMVGG completed trades: 161,136 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 6,391 |
+| 2026-12-13 | 6,404 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 21:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 21:56 | **AliceAvokadi**: Reindeer Dragon ×4 | **onabananas**: Fly-A-Pet Potion |
+| 21:56 | **onlyDihanna**: Dalmatian (FR), Goose (NFR) | **cuentasvacas4**: Crow (FR) |
+| 21:56 | **Bee_177n**: Ride-A-Pet Potion ×2 | **spirifli**: Reindeer Dragon (N) |
+| 21:56 | **Crunchymango6**: Alpaca (R), Cabbit (FR), Red Dutch Guinea Pig (NFR), Unicorn Horn, Rain Cloud Hat, Tiny Wings, Goth Shoes ×2, Snowshoe Hare (M), Hamster (M) | **boyuancool123**: Balloon Unicorn |
+| 21:56 | **Elal2932**: Cupid Dragon (FR), Sugar Axolotl (FR), Oakee Wizard (MR) | **zxmblte**: Ring-Tailed Lemur (NR) |
+| 21:56 | **TheresaBrewer8039**: Reindeer Dragon ×11 | **Elwanizk**: Ride-A-Pet Potion ×2 |
+| 21:51 | **Oreocrazypans**: Strawberry Hatchlings (NFR) | **Bubble_guts55**: Chocolate Chip Bat Dragon (FR) |
+| 21:51 | **0xqsl**: Snow Owl (FR), Snow Owl | **Hyd0ro**: Ride-A-Pet Potion ×2 |
+| 21:51 | **yaelthebannana**: Skunk ×4, Clockwork Mouse | **gggpppgggppp1**: Ride-A-Pet Potion |
+| 21:51 | **Pvnk_0x**: Blazing Lion (FR) | **AlguienBl**:  |
+| 21:51 | **Sugarfly502**: Haetae (FR) | **llanprolol1**: Mini Pig (NFR) |
+| 21:51 | **nxhyidzdg2**: Pretty Please Snowball Sticker, Bat Dragon Sticker | **gachrobl123**: Aye Aye (M) |
+| 21:51 | **onlyDihanna**: Ram (MR) | **ytter10**: Zombie Wolf (MR) |
 | 21:45 | **Cheoeden**: Crimson Cape ×4, Three Blind Mice | **yaelthebannana**: Little Lamb ×4 |
 | 21:45 | **bigSISbKA2003**: Grim Dragon (FR), Frostbite Bear | **elpepexunu0**: Fairy Bat Dragon (FR) |
-| 21:45 | **Sigmas_babygirl**: Ballet Swan (MFR) | **Cute_CocoMouse**: Arctic Fox (MFR) |
-| 21:45 | **Swimguwin**: Reindeer Dragon ×2 | **onabananas**: Ride-A-Pet Potion |
-| 21:45 | **ddff_j**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **Akemi_Okamura18**: Hedgehog (FR) |
-| 21:45 | **cxrlos_tungsaur**: Pinkypillar ×2, Clumpty, Ms. Muffet, Gecko Ducky | **Guizlen_xD**: Love Letter |
-| 21:45 | **Allndra79**: Jellyfish (MFR), Tiny Wings | **Iheartwho9**: Giant Panda (FR) |
-| 21:45 | **Jimmyfish350**: Cupid Dragon (R), Chocolate Dutch Guinea Pig, Banana Hat, Blue Cat Ear Headphones, Glider | **buymyoutfitpls**: Shark Puppy (FR) |
-| 21:45 | **serspect**: Ride-A-Pet Potion | **Umbry_FoxX**: Crystal Egg ×18 |
-| 21:45 | **098kenju**: Snowball Pug (MFR), Red Fox (MFR), Red Panda (MFR), Gecko (MFR), Partridge (MFR), Pudding Cat (MFR), Stitches (MFR), King Bee (NFR) | **Iheartwho9**: Strawberry Hatchlings (NFR) |
-| 21:45 | **francii123417**: Hot Doggo (R), Mermicorn (R), Tortoiseshell Guinea Pig | **crazyfluffywarrior27**: Rainbow Maker |
-| 21:45 | **Diablita_kunxd20**: Arctic Fox (R) | **xjjdbsjaks**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×2 |
-| 21:45 | **caxar_ok2351**: Ring-Tailed Lemur (MFR), Red Dutch Guinea Pig (R), Admin Abuse Egg, Winged Horse Sticker, Turtle Sticker, Dalmatian Sticker, Sledding Penguin Sticker, Christmas Dog Sticker | **N0ELSV1BE**: Kangaroo (MFR) |
-| 21:45 | **wxhappy**: Ezo Flying Squirrel ×18 | **jam_bam10**: Reindeer Dragon |
-| 21:45 | **SanKonChia**: Reindeer Dragon ×12 | **GOPNIK_05055**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
