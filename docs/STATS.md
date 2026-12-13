@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 10:25 UTC by the scrape workflow._
+_Updated 2026-12-13 10:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 10:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 75,894 | 2026-12-13T10:25 |
-| elve | 33 | 87,629 | 2026-12-13T10:25 |
+| amvgg | 33 | 76,094 | 2026-12-13T10:30 |
+| elve | 33 | 87,647 | 2026-12-13T10:30 |
 
-## AMVGG completed trades: 157,006 total
+## AMVGG completed trades: 157,021 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 2,274 |
+| 2026-12-13 | 2,289 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 10:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:25 | **lu_veekby**: Crocodile (FR) | **HAPPY0978954**: Border Collie (FR) |
-| 10:25 | **captaincream74**: Strawberry Hatchlings (R) | **jhrrpp**: Arctic Fox (R), Ice Cream Heels |
-| 10:25 | **muniradypa**: Reindeer Dragon ×4 | **nuceho**: Ride-A-Pet Potion |
-| 10:25 | **COCOZDAMELIO**: Count Slothula, Fire Mare, Pom Pom Lemming (N), Ezo Flying Squirrel (N), Purrowl ×3, Admin Abuse Egg ×11 | **xxxmystical_vibezxxx**: Ride-A-Pet Potion |
-| 10:25 | **2facedIove**: Ice Cream Cone Hat | **Wot3412**: Giant Anteater |
-| 10:25 | **old_l8d3**: Reindeer Dragon (M) | **rose_eunchae2**: Strawberry Tortle |
-| 10:25 | **8mother_ShenHe8**: Jester Dragon | **stasa_90l**: Fly-A-Pet Potion ×2 |
-| 10:25 | **ydnarplasma**: Balloon Unicorn (FR) ×2, Chocolate Chip Bat Dragon (FR), Frost Dragon (FR), Evil Unicorn (FR) ×2, Strawberry Hatchlings | **DylanTheWizards**: Bat Dragon (FR) |
-| 10:25 | **Evelina22super**: Fly-A-Pet Potion ×8, Pet Handler Pro Certificate ×2 | **daanz2**: Kangaroo (FR) |
-| 10:25 | **Maxroixe**: Monkey King (FR), Elephant (NFR) | **tokilob_l**: Glacier Kitsune (MFR), Ride-A-Pet Potion |
-| 10:25 | **sceptical46**: Candicorn (FR), Ride-A-Pet Potion | **wsxzzq0**: Kangaroo |
-| 10:25 | **CloudAMs**: Reindeer Dragon ×4 | **SomeoneStoleMyChance**: Ride-A-Pet Potion |
-| 10:25 | **XxGrace_StormxX54**: Flying Fairy | **Yourgirl_Ly2**: Admin Abuse Egg ×4 |
-| 10:25 | **zxl0106**: Reindeer Dragon ×18 | **2rcar**: Strawberry Hatchlings (R) |
-| 10:25 | **Deezpois**: Cryptid (NFR) | **Vxmptomato**: Strawberry Hatchlings (MFR) |
+| 10:30 | **0021xv**: Reindeer Dragon ×4 | **xeonxxvibes**: Black Rhino (M), Spring Bunny Feet |
+| 10:30 | **its_alina2456**: Cow (FR), Candyfloss Chick (FR), Ride-A-Pet Potion | **Hio_san0**: Dalmatian (R) |
+| 10:30 | **bunniscope**: Sasquatch (MFR), Cherry Blossom Hang Glider, Matcha Cat | **M1cahsWRLD**: 2022 Birthday Party Horn |
+| 10:30 | **Deradonum**: Cow, Pupcake (MFR), Ram (NR) | **sztamcia**: Strawberry Shortcake Bat Dragon (FR) |
+| 10:30 | **Loe191119**: Pirate Ghost Capuchin Monkey | **liyanamochii**: Ride-A-Pet Potion ×7 |
+| 10:30 | **lostwithinheavens**: Strawberry Tortle (R), Copycat, Ballet Swan (R), Zombie Buffalo (R), Turkey, Unicorn (NR), Brown Bear (R), Brown Bear, Polar Bear ×2, Aestus (FR), Dango Penguins, Frost Fury (FR) ×3, Arctic Fox, Arctic Fox (FR), Pig (FR) | **didtje2**: Evil Unicorn (FR) |
+| 10:30 | **Barbar1971**: Ribbon Seal (M), Snowshoe Hare (N), Snowshoe Hare ×7, Retired Egg ×3 | **masloboynay**: Snowshoe Hare (M) |
+| 10:30 | **TrvstedEmX**: Reindeer Dragon ×6 | **Deezpois**: Fly-A-Pet Potion |
+| 10:30 | **hoyafangs**: Chocolate Dutch Guinea Pig (N) | **CelesteLCR**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 10:30 | **zscca**: Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×5, Fly-A-Pet Potion, Llama (R) | **lIIIllIllllIIIIIIII**: Hedgehog (FR), Cow (FR) |
+| 10:30 | **Koshka_Alinka8**: Peacock (FR) | **MargarictionStyle**: Panda (FR) |
+| 10:30 | **dovestar42**: Dragonfly ×3 | **Dana45764**: Reindeer Dragon |
+| 10:30 | **zscca**: Strawberry Shortcake Bat Dragon (FR), Dalmatian (FR), Llama (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×5, Cotton Candy Hat ×2 | **lIIIllIllllIIIIIIII**: Hedgehog (FR), Cow (FR) |
+| 10:30 | **hoyafangs**: Golden Hamster (FR), Drake | **Liksirk**: Fly-A-Pet Potion |
+| 10:30 | **Vitamirka**: Reindeer Dragon ×6 | **C0PHYAK**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
