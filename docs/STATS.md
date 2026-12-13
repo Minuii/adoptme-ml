@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 14:46 UTC by the scrape workflow._
+_Updated 2026-12-13 14:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 14:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 85,599 | 2026-12-13T14:45 |
-| elve | 33 | 98,456 | 2026-12-13T14:46 |
+| amvgg | 33 | 86,001 | 2026-12-13T14:55 |
+| elve | 33 | 99,051 | 2026-12-13T14:55 |
 
-## AMVGG completed trades: 158,415 total
+## AMVGG completed trades: 158,474 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 3,683 |
+| 2026-12-13 | 3,742 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 14:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:40 | **adoptrade12**: Giraffe (FR), Ride-A-Pet Potion ×6, Black Widow (N) | **marchthenewest**: Giraffe |
-| 14:40 | **Panci_Terbang33**: Fly-A-Pet Potion ×2 | **Laktozik1**: Shark, Skele-Rex, Vanilla Penguin, Penguin (R), Mecha R4BBIT, Singularity Beetle |
-| 14:40 | **448cyn844**: Bolt (M) ×2 | **Navilolp**: Ride-A-Pet Potion |
-| 14:40 | **Panci_Terbang33**: Reindeer Dragon ×8 | **xxmastercroxX2**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 14:40 | **Itz_vecnaa**: Snowshoe Hare | **vika777120**: Paint Sealer |
-| 14:40 | **xluvr3nYT**: Lamb | **09tz7**: Borhyaena Gigantica (M) |
-| 14:40 | **lamasbrainrotpro**: Kitty Bat (R) | **guchi_puchi95**: Ride-A-Pet Potion |
-| 14:40 | **rebipiu**: Kangaroo (FR), Arctic Fox, Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **Quizzaff**: Cow (FR) |
-| 14:40 | **Ebanko_rblx**: French Bulldog (M) | **HannaMontanasing**: Strawberry Hatchlings ×2 |
-| 14:40 | **Cookiefan098_1girl**: Crystal Egg ×18 | **cloveyt_gaming**: Ride-A-Pet Potion |
-| 14:36 | **ssherrbett**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion | **roblox_user_5833242066**: Candicorn |
-| 14:36 | **genesisgameryt504**: Reindeer Dragon ×18 | **LucyySilvermoon**: Strawberry Hatchlings |
-| 14:36 | **blessed0anggel**: Fly-A-Pet Potion | **fiiniff**: Candyfloss Mega Neon Paint |
-| 14:36 | **av2x22**: Alpaca (NFR), Grim Dragon (FR), Goat (NFR), Siamese Cat (NFR), Werewolf (FR), Sugar Glider (FR) | **alimohamd00**: Frost Dragon (FR) |
-| 14:36 | **princess_pizzanice**: Cow (FR), Cow (R), Ride-A-Pet Potion | **narcicil654**: Hedgehog (FR) |
+| 14:55 | **Notmyaccount2803**: Fly-A-Pet Potion, Ezo Flying Squirrel (NR), Cattuccino (NR) | **XxSorvetyxX**: Racetrack House |
+| 14:55 | **swietx**: Sheeeeep (R) | **naninaaa000**: Cherry Blossom Hang Glider |
+| 14:51 | **Lilu2383**: Goose (R) | **XBobaAestheticGirlXX**: Siamese Cat, Flamingo (FR), Fly-A-Pet Potion |
+| 14:51 | **bffmade**: Cabbit (MFR), Candicorn (MFR) | **SHINYXRAYED**: Cow (MFR), Siamese Cat (MFR), Cabbit (NFR), Amami Rabbit (M), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 14:51 | **hoyafangs**: Pet Handler Pro Certificate | **jikipikil**: Fly-A-Pet Potion |
+| 14:51 | **psyylips**: Brachiosaurus (M), Jacobin Pigeon (MR), Jumpscare (M) | **Dragonz_Goxthic**: Unicorn Cycle |
+| 14:51 | **Mnenormalno_0**: Peppermint Penguin (FR), Fly-A-Pet Potion | **jahodalo**: Turtle (FR), Christmas Pudding Pup (NR) |
+| 14:51 | **SmallestMascot**: Fairy Bat Dragon (NFR) ×2 | **Cryptoscutiee**: Haetae (FR) |
+| 14:51 | **tallulahrosedayxx**: Strawberry Hatchlings (N) | **Spooky_Aniyah**: Turtle (R), Elephant (R) |
+| 14:51 | **malinka560718**: Ride-A-Pet Potion | **Lyubow321**: Reindeer Dragon ×4 |
+| 14:51 | **nnoixz**: Chihuahua ×5 | **DianaKoles5**: Ride-A-Pet Potion |
+| 14:51 | **Roblox_TV1233**: Halloween White Ghost Dragon (R), Purrowl, Dragonfly | **Lord_Timeless1**: Glacier Kitsune (R) |
+| 14:51 | **BR0OKBLOODPOP**: Hooray ×3, Chihuahua | **sailthehighsea**: Crystal Egg ×18 |
+| 14:51 | **sultan123idk**: Balloon Unicorn (FR) ×2, Cryptid (FR) ×2, Maneki-Neko (MFR) | **LLIIZZYYuw_alt**: Balloon Unicorn (NFR) |
+| 14:51 | **w6lio**: Frost Fury (FR), Ride-A-Pet Potion ×3, Pom Pom Lemming, Snowshoe Hare, Snowman | **Fastewetyr**: Tortoiseshell Guinea Pig (FR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
