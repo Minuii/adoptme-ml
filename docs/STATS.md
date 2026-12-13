@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 23:16 UTC by the scrape workflow._
+_Updated 2026-12-13 23:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 23:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 105,214 | 2026-12-13T23:15 |
-| elve | 33 | 120,973 | 2026-12-13T23:16 |
+| amvgg | 33 | 105,534 | 2026-12-13T23:26 |
+| elve | 33 | 121,639 | 2026-12-13T23:25 |
 
-## AMVGG completed trades: 161,543 total
+## AMVGG completed trades: 161,571 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 6,811 |
+| 2026-12-13 | 6,839 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 23:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:15 | **CoolSomeboy38**: Reindeer Dragon ×3 | **sxqtariuvss**: Ride-A-Pet Potion |
-| 23:15 | **jacksons_party7**: Goose (FR), Cake Friend | **Elenaasooo**: Alpaca (FR), Ride-A-Pet Potion, S'mores Raccoon (N) |
-| 23:15 | **mukamiku**: Arctic Hare, Eggnog Hare | **irusik_rbx0**: Paint Sealer ×3 |
-| 23:15 | **K1ARA_ALTXO**: Happy Duckling (MFR), Dragonfruit Fox ×9 | **OBV1JADAWADA**: Ring-Tailed Lemur (NFR) |
-| 23:15 | **narcissistic00**: Ride-A-Pet Potion, Amami Rabbit | **7ckyy**: Chocolate Dutch Guinea Pig |
-| 23:15 | **Vip47159**: Pandaguin Glooptodog (M), Rubber Ducky (M) | **fall_bean1**: Ride-A-Pet Potion |
-| 23:11 | **kaylamicmi**: Mini Pig (MFR), Candyfloss Chick (MFR), Turtle (MFR), Cabbit (R), Spring Bunny Hood, Spring Bunny Nose, Ice Cream Stroller, Fly-A-Pet Potion | **1234nenna**: Bat Dragon |
-| 23:11 | **1234nenna**: African Wild Dog (FR), Rain Cloud Hat, Angel Wings | **yygethhhhukkj**: Strawberry Hatchlings (MFR) |
-| 23:11 | **TheRataYTQueso2**: Cattuccino ×3, Cattuccino (MR) | **1042456linfo**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 23:11 | **Papitascongaseosa_xD**: Chocolate Chip Bat Dragon Backpack, Retired Egg ×2, Fairytale Egg | **limesparklingwater2**: Butter Knife |
-| 23:11 | **deadlylifty**: Reindeer Dragon ×4 | **Viphiel**: Ride-A-Pet Potion |
-| 23:11 | **lauraxo_267**: Ride-A-Pet Potion ×2 | **Mincraftwomanfor10**: Fly-A-Pet Potion |
-| 23:11 | **lauraxo_267**: Snowball Pug (MFR), Reindeer Dragon | **Matt_Proofs**: Fly-A-Pet Potion, Snowshoe Hare (M) |
-| 23:11 | **alipolinax**: Zodiac Minion Chick (FR), Corgi (NFR), Robot (R) | **Usaiaiaaqs**: Fly-A-Pet Potion |
-| 23:11 | **C0PHYAK**: Strawberry Hatchlings ×3, Frost Fury (FR), Pet Handler Pro Certificate, Ride-A-Pet Potion | **Fwnevvy**: Cow (FR) |
+| 23:21 | **FroggoGranola7330**: Elephant (R), Meerkat (R), Frost Fury, Sushi Penguin (NR), Alley Cat (NFR) | **Rica_Anne123**: Strawberry Hatchlings (N) |
+| 23:21 | **Countmeowww**: Arctic Fox (R) | **halloo_ixx**: Happy Duckling (MR) |
+| 23:21 | **nikysha009**: Fly-A-Pet Potion | **Icnobbadisalt**: Pet Handler Pro Certificate |
+| 23:21 | **IKSBmusicI**: Siamese Cat (FR), Munchkin Cat (R) | **Spooky_Aniyah**: Cow (R) |
+| 23:21 | **kalil4456**: Strawberry Hatchlings (R) | **daamsel**: Aussie Egg, Ride-A-Pet Potion ×4 |
+| 23:21 | **daamsel**: Candicorn (FR), Strawberry Hatchlings | **slabe_bayer**: Turtle (FR) |
+| 23:21 | **YOKOZ303**: Great Pyrenees (N) | **VeroPro3568**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 23:21 | **4hsurgeon**: Cryptid (M) | **tansywhiskers**: Bat Dragon (FR), Unicorn Horn |
+| 23:21 | **By_millsjos**: Werewolf (FR) | **Eugenia873**: Goth Shoes ×2, Elf Hat, Bready Necklace, Copter Hat, Banana Hat, Dirty Ducky (MR) |
+| 23:21 | **piespix**: Golden Ladybug (NR) | **jellyfish1248396**: Pineapple Owl |
+| 23:21 | **IoveEU**: S'mores Raccoon (NFR), Bready Necklace | **akardai**: Hamster (MFR) |
+| 23:21 | **Sweetleoxs**: Munchkin Cat (MFR) ×3, Munchkin Cat (M) | **Addmymainpls2332**: Mermicorn (MFR) |
+| 23:21 | **Robloxiana_xxx2011**: Dragonfruit Fox (MFR), Ride-A-Pet Potion | **idontknowman981**: Wooly Rhino (MFR) |
+| 23:21 | **K1tt3n00**: Brown Bear (FR), Polar Bear (FR), Ride-A-Pet Potion | **LUVS3MELON**: Halloween Evil Dachshund (MFR) |
+| 23:21 | **xcamillaomax**: Fairytale Egg ×18 | **Adoptme_issues**: Crystal Egg ×5 |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
