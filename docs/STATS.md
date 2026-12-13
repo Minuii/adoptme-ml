@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 04:11 UTC by the scrape workflow._
+_Updated 2026-12-13 04:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 04:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 62,916 | 2026-12-13T04:10 |
-| elve | 33 | 72,417 | 2026-12-13T04:10 |
+| amvgg | 33 | 63,101 | 2026-12-13T04:15 |
+| elve | 33 | 72,459 | 2026-12-13T04:16 |
 
-## AMVGG completed trades: 155,598 total
+## AMVGG completed trades: 155,603 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 866 |
+| 2026-12-13 | 871 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,6 +39,11 @@ _Updated 2026-12-13 04:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:15 | **idkbroff**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR), Dalmatian, Shark Puppy (NFR), Cow (FR), Turtle (FR), Siamese Cat (R), Tuxedo Cat (MFR), Shark (MFR), Strawberry Hatchlings, Munchkin Cat ×2, Happy Clam (R), Happy Clam, Octopus (MFR), Pig (R), Chocolate Chip Bat Dragon (NFR) | **joeking223200**: Frost Dragon (FR) ×2 |
+| 04:15 | **Valen84532**: Werewolf (FR) | **seiki094**: Unicorn (MFR) |
+| 04:15 | **roseho3lic**: Boohoo ×2, Gumball Caterpillar | **soltaee**: Hamster |
+| 04:15 | **cursedbybrooke**: Ride-A-Pet Potion ×2 | **lxvhsei**: Alley Cat |
+| 04:15 | **kxtemoss**: Ghost Bunny (MFR), Pet Handler Pro Certificate | **K1teess**: Dango Penguins (MFR) |
 | 04:06 | **ninjalegend894**: Flamingo (MFR), Strawberry Tortle (M), Munchkin Cat (M), Nessie (MFR), Owlbear (MFR), Happy Clam (MFR), Husky (MR), Brown Springer Spaniel (MFR) | **kaylamicmi**: Bat Dragon (FR) |
 | 04:06 | **syavcas**: Jumping Spider (N), Magpie (N) ×2, Patchy Bear (N) ×2, Japanese Snow Fairy (N) ×2, Frankenfeline (N), Poodle (N) | **ghxstlyfriend**: Ride-A-Pet Potion |
 | 04:06 | **ALT_ACOUNT785**: Kiwi Kiwi ×4 | **Beavercatnz123**: Ride-A-Pet Potion ×2 |
@@ -49,11 +54,6 @@ _Updated 2026-12-13 04:11 UTC by the scrape workflow._
 | 04:06 | **ImBrokee_0**: Jousting Horse (MFR), Gargoyle (MFR), Munchkin Cat | **kaylamicmi**: Munchkin Cat (MFR) |
 | 04:06 | **zxl0106**: Cow (R) | **EvenODD1111**: Turtle (FR), Ride-A-Pet Potion ×8 |
 | 04:06 | **Kailiiwo**: Strawberry Shortcake Bat Dragon (FR), Jellyfish (R) | **OzzyGemers_indonesia**: Dalmatian (R) |
-| 04:06 | **cazzy123abc**: Jellyfish (NFR), Munchkin Cat (NR), Munchkin Cat (N), Evil Unicorn (FR), Elephant (FR), Albino Monkey (FR), Border Collie, Crocodile (R), Munchkin Cat (FR), Silverback Gorilla | **SanjiMyBeloveddd**: Frost Dragon (FR) |
-| 04:06 | **jadecute11111**: Goat, Alley Cat (R), Ride-A-Pet Potion | **nimalina463**: Bunny Swirl (MFR) |
-| 04:06 | **Vanlyzn26**: Reindeer Dragon ×18 | **Undobedwars**: Ride-A-Pet Potion ×6 |
-| 04:06 | **sab_1712**: Fly-A-Pet Potion, Ride-A-Pet Potion | **pop3791020**: Kitsune (NFR) |
-| 04:06 | **Urfavorite1225**: African Wild Dog, Shark Puppy (FR), Ride-A-Pet Potion | **gravestonependent**: Balloon Unicorn (FR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
