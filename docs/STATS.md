@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 08:55 UTC by the scrape workflow._
+_Updated 2026-12-13 09:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 08:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 72,627 | 2026-12-13T08:55 |
-| elve | 33 | 83,800 | 2026-12-13T08:55 |
+| amvgg | 33 | 72,804 | 2026-12-13T09:00 |
+| elve | 33 | 83,846 | 2026-12-13T09:01 |
 
-## AMVGG completed trades: 156,572 total
+## AMVGG completed trades: 156,613 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 1,840 |
+| 2026-12-13 | 1,881 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 08:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:55 | **xaoichaanx**: Pig | **lovely_203011**: Ride-A-Pet Potion ×8, Frostclaw |
-| 08:55 | **Robloxiane8b1q2h8h**: Flaming Fox (MFR), Dragonfruit Fox (N) ×2, Fennec Fox (MFR), Dragonfruit Fox ×2 | **ZzzTrades7**: Flash Weasel (M) |
-| 08:55 | **solilite27**: Shark Puppy (R) | **MM234861**: Caterpillar (FR) |
-| 08:55 | **Flaptzyy_16**: Pig | **JuniorGok**: Strawberry Hatchlings |
-| 08:55 | **ccdbgt1**: Fly-A-Pet Potion | **melstroy67676767676**: Swan |
-| 08:55 | **Sirswagalishsus**: Undead Jousting Horse (FR) | **kiwipoq**: Unicorn (MFR) ×2 |
-| 08:51 | **Gabbie_L0L**: Meerkat (NFR) | **LegoLady2013**: Ride-A-Pet Potion ×14, Fly-A-Pet Potion, Polar Bear |
-| 08:51 | **Youmyrii**: 2D Kitty | **dodokop14**: Reindeer Dragon ×3 |
-| 08:51 | **Youmyrii**: 2D Doggy | **dodokop14**: Reindeer Dragon ×3 |
-| 08:51 | **XxDa_DonutGirlxX**: Ride-A-Pet Potion | **dodokop14**: Reindeer Dragon ×3 |
-| 08:51 | **luvyerh**: Arctic Fox (R), Fly-A-Pet Potion | **sofia_2014gadzaonova**: Pig (FR) |
-| 08:51 | **XzPixelSON0vaC0reAzX**: Kangaroo (R) | **Lekssa**: Ride-A-Pet Potion ×16 |
-| 08:51 | **abscbngma123456**: Reindeer Dragon ×4 | **m6onvr**: Ride-A-Pet Potion |
-| 08:51 | **MrToy40**: Crow (NFR) | **rkdwlgh0104**: Cow (NFR), Candicorn (NFR) ×2, Candicorn (NR), Cow (FR) ×3, Cow, Ride-A-Pet Potion ×2 |
-| 08:51 | **zxl0106**: Cow (FR), Ride-A-Pet Potion | **NathanPlayz83**: Strawberry Hatchlings ×4 |
+| 09:01 | **Quizzaff**: Copycat (N), Kangaroo (FR), Ride-A-Pet Potion ×4 | **XxXPanda_Gamer586**: Goose (R) |
+| 09:01 | **C4T1231**: Happy Duckling, Caramelgeist (N), Granny Wolf (N) | **eggnoobppp**: Reindeer Dragon |
+| 09:01 | **ayamekaj**: Ride-A-Pet Potion, Pet Handler Pro Certificate ×3, Cattuccino (N), Teddy Bear Friend (N), Kitty Biscuit | **0Miss_Ellis0**: Vampire Dragon (R) |
+| 09:01 | **robloxer_3614**: Mule (NR) | **Gabbie_L0L**: Polar Bear, Ride-A-Pet Potion ×3 |
+| 09:01 | **killerman_xd1**: Reindeer Dragon ×3 | **jangjangjaleyo29**: Ride-A-Pet Potion |
+| 09:01 | **kolbasca_top**: Fly-A-Pet Potion | **typol1235y6**: Ride-A-Pet Potion ×2 |
+| 09:01 | **BR0OKBLOODPOP**: Ride-A-Pet Potion | **Sunfl0werBee17**: Crystal Egg ×18 |
+| 09:01 | **miraahuntrix**: Cow (FR) ×2, Peppermint Penguin (FR), Flamingo (FR), Pig (FR), Fly-A-Pet Potion ×6, T-Rex (R), Ride-A-Pet Potion ×5, Pancake Stack | **cuttiew77**: Crow (FR) |
+| 09:01 | **Bonniesleepp**: Strawberry Hatchlings, Flaming Fox (FR), Flash Weasel (R) | **abrei2**: Shark Puppy (FR) |
+| 09:01 | **Popa_love40**: Ride-A-Pet Potion | **AliceAvokadi**: Tegu (M), Zebra (M) |
+| 09:01 | **quiite_potato**: Happy Clam | **unicorncraftdiy**: Fly-A-Pet Potion ×2 |
+| 09:01 | **Its_Ava537**: Winged Tiger (NFR), Pet Handler Pro Certificate | **Dima_98909**: Strawberry Shortcake Bat Dragon (FR) |
+| 09:01 | **FlickCod32015**: Thunderfisher (M) ×2 | **hebbwl**: Pet Handler Pro Certificate |
+| 09:01 | **Izzumpio**: Candicorn (FR), Kangaroo (FR), Tanuki (MR) | **Firevun213**: Chocolate Chip Bat Dragon (FR) |
+| 09:01 | **Error_606384**: Chocolate Chip Bat Dragon Backpack, Security Spotlight | **olivia_lovely21**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
