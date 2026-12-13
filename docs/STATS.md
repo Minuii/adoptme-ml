@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 13:16 UTC by the scrape workflow._
+_Updated 2026-12-13 13:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 13:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 82,247 | 2026-12-13T13:15 |
-| elve | 33 | 94,718 | 2026-12-13T13:16 |
+| amvgg | 33 | 82,596 | 2026-12-13T13:25 |
+| elve | 33 | 95,317 | 2026-12-13T13:25 |
 
-## AMVGG completed trades: 157,909 total
+## AMVGG completed trades: 157,913 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 3,177 |
+| 2026-12-13 | 3,181 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,6 +39,10 @@ _Updated 2026-12-13 13:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:21 | **Xxjared47xX**: Tilcayo | **Iuvqae**: Fly-A-Pet Potion ×8 |
+| 13:21 | **TrvstedEmX**: Hooray ×10 | **Iuvqae**: Fly-A-Pet Potion |
+| 13:21 | **PixiePawsTrade**: Ride-A-Pet Potion | **MohamedAmine4Ever**: Blue Boohoo Mega Neon Paint |
+| 13:21 | **Frits_Snoek**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Spartik20**: Jester Dragon (FR) |
 | 13:15 | **Rainbow2011k**: Sea Angel (N), Reindeer Dragon, Snowshoe Hare ×4, Rosy Maple Moth | **lera5132**: Ride-A-Pet Potion |
 | 13:15 | **pjpjash**: Chimera, King Bee, Scarecrow Crow (F), Kiwi Kiwi | **Gxnein**: Squid ×4 |
 | 13:15 | **CakesKD8**: Retired Egg ×5 | **afrivaro**: Snowshoe Hare |
@@ -50,10 +54,6 @@ _Updated 2026-12-13 13:16 UTC by the scrape workflow._
 | 13:15 | **katie_cutepoortorich**: Wyvern (NR) | **2bfai**: Ride-A-Pet Potion |
 | 13:15 | **lillyspolars**: Scarebear | **KalaKass**: Vol. 2 Pets Plus Sticker Pack |
 | 13:15 | **maxbax_maxbax**: Elephant | **Slenderinkaqka**: Strawberry Tortle (FR) |
-| 13:15 | **celpvrtu**: Frost Unicorn (NFR) | **BobaxBesty**: Diamond Hamster (MFR) |
-| 13:15 | **Ix0yn**: Ride-A-Pet Potion | **deadlylifty**: Reindeer Dragon ×3 |
-| 13:15 | **MADDI3DRE4MS**: Crow (FR), Alley Cat (NFR), Unicorn (N) | **Cosmo_syx**: Parrot (FR) |
-| 13:15 | **muniradypa**: Reindeer Dragon ×4 | **AMREGGIO**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
