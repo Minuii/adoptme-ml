@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 07:31 UTC by the scrape workflow._
+_Updated 2026-12-13 07:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 07:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 69,590 | 2026-12-13T07:30 |
-| elve | 33 | 80,112 | 2026-12-13T07:30 |
+| amvgg | 33 | 69,938 | 2026-12-13T07:40 |
+| elve | 33 | 80,850 | 2026-12-13T07:40 |
 
-## AMVGG completed trades: 156,231 total
+## AMVGG completed trades: 156,265 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 1,499 |
+| 2026-12-13 | 1,533 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 07:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:30 | **Sunflower54898**: Reindeer Dragon, Ermine ×2 | **TheEndlessFlower**: Ride-A-Pet Potion |
-| 07:30 | **Ilovedarya35**: Fairy Bat Dragon (NFR), Kangaroo (R), Kangaroo, Sakura Spirit | **MilesMeadow**: Evil Unicorn (FR) |
-| 07:30 | **babyunicornkitti**: Candicorn (FR), Diamond Albatross | **DENISDENIS34223**: Unicorn Horn |
-| 07:30 | **amolanutellaxdxd**: Rainbow Maker ×2, Giant Anteater (MFR), Dalmatian (FR), Burger Bear (MR), Tortoiseshell Guinea Pig (R), Munchkin Cat (R), Chocolate Dutch Guinea Pig (NR), Ice Cream Cone Hat | **XIceBearzxX**: Peppermint Penguin (MFR) |
-| 07:30 | **Headless_143**: Turtle (R) | **Komo4ek_IIIePsTu**: Candy Hare (NR), Kappakid (MFR), Mongoose (MR), Winged Horse (NFR), Peachick (M), Bakeneko (M), Mochi Meow (NR), Corgi (M) |
-| 07:30 | **djddnd96**: Ride-A-Pet Potion ×5 | **102OSOQQL1**: Penguin (MFR) |
-| 07:30 | **corgicat122**: Ride-A-Pet Potion ×12 | **foxes_231**: Arctic Dusk Dragon (NFR) |
-| 07:30 | **lockefoo**: Turtle (R) | **adriel_24k**: Tortuga de la Isla (NR) |
-| 07:30 | **merlosone**: Strawberry Shortcake Bat Dragon (FR), Dalmatian (R), Turtle (FR), Kangaroo (FR) | **XxLaurence22**: African Wild Dog (FR) |
-| 07:30 | **themudwizard**: Ride-A-Pet Potion ×2, Bee (NF) | **sheepwoman128**: Arctic Dusk Dragon |
-| 07:30 | **0021xv**: Zombie Buffalo (FR) | **Jiluvssria**: Reindeer Dragon ×15 |
-| 07:30 | **killerman_xd1**: Reindeer Dragon ×3 | **raraa_cute61**: Ride-A-Pet Potion |
-| 07:30 | **fllaviinn**: Fly-A-Pet Potion | **Pushka_green**: Chocolate Dutch Guinea Pig, Kiwi Kiwi, Teddy Bear Friend (N), Persian Cat |
-| 07:30 | **killerman_xd1**: Reindeer Dragon ×9 | **Msmsmsmsjmsmsm8**: Unicorn (NFR) |
-| 07:30 | **BlxeyStxrs**: Werewolf (FR) | **CEMEH_HOCKOB**: Christmas Pudding Pup (N) |
+| 07:40 | **zheka_12311**: Kangaroo (NFR) | **harek137**: Shark Puppy (FR), Monkey King (FR) |
+| 07:40 | **plasfreerb**: Shadow Dragon (MFR) | **Masnbobasn**: Frost Dragon (MFR) ×2, Parrot (FR) |
+| 07:40 | **feithh2alt**: Gumball Caterpillar (M), Sea Angel (M) | **v6mpireeee**: Ride-A-Pet Potion ×2 |
+| 07:40 | **CloudAMs**: Reindeer Dragon ×4 | **kneesurgeryreminder**: Ride-A-Pet Potion |
+| 07:40 | **CloudAMs**: Reindeer Dragon ×8 | **maplesinautumn**: Ride-A-Pet Potion ×2 |
+| 07:40 | **0021xv**: Fly-A-Pet Potion | **maplesinautumn**: Reindeer Dragon ×6 |
+| 07:40 | **Onangkomang**: Kangaroo (FR), Ride-A-Pet Potion ×14, Fly-A-Pet Potion | **safiqa99**: Cow (FR) |
+| 07:40 | **youchi_nagi**: Cow (R), Rain Cloud Hat, Ride-A-Pet Potion ×2 | **tw1nkle3788**: Alley Cat (MFR) |
+| 07:40 | **gg_aplle**: Snowball Pet (FR) | **Mashka_nyashka05**: Dragonfruit Fox (R) |
+| 07:40 | **snowdrift18**: Kiwi Kiwi ×2 | **zhenyabokov00**: Pain au Chat ×2, Purrowl ×2, Bolt |
+| 07:40 | **ELVEAMVGGTRADER890**: Tuxedo Cat, Catte | **evescupid**: Ride-A-Pet Potion |
+| 07:40 | **faikubjotch**: Ballet Swan | **uni_corn945**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 07:40 | **muniradypa**: Sunrise Duckling ×2 | **Lilyanaa_p**: Ride-A-Pet Potion |
+| 07:40 | **cookie_lilymagic**: 2022 Birthday Confetti Cannon, Arctic Reindeer (FR), Halo | **Egorgoric13**: Cryptid (FR) |
+| 07:40 | **its_ShielaOmgCoOL**: Giraffe (NFR), Kangaroo (NFR), Turtle (FR) | **karamelka486**: Bat Dragon (FR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
