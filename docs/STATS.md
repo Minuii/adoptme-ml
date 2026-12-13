@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 08:16 UTC by the scrape workflow._
+_Updated 2026-12-13 08:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 08:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 71,229 | 2026-12-13T08:15 |
-| elve | 33 | 82,054 | 2026-12-13T08:16 |
+| amvgg | 33 | 71,581 | 2026-12-13T08:25 |
+| elve | 33 | 82,585 | 2026-12-13T08:25 |
 
-## AMVGG completed trades: 156,380 total
+## AMVGG completed trades: 156,451 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 1,648 |
+| 2026-12-13 | 1,719 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 08:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:11 | **iiiPinkyBlossomx**: Turtle (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5 | **uprp0413**: Cow (FR) |
-| 08:11 | **ReoPoji**: Zombie Chick (M), Reindeer Dragon ×3 | **Melaniemartinezst42**: Dragonfruit Fox ×4 |
-| 08:11 | **PixiePawsTrade**: Reindeer Dragon ×4 | **Wildflower_461**: Ride-A-Pet Potion |
-| 08:11 | **glorpingstinky**: Siamese Cat, Pig | **ballerin0cappuccin02**: Chocolate Dutch Guinea Pig (MR) |
-| 08:11 | **Newbing_7**: Jousting Horse (NR) | **ssofiiiaa997**: Strawberry Hatchlings (FR) |
-| 08:11 | **Lalala12345031**: Strawberry Hatchlings, Ocelot (M) | **Cattychiee**: Reindeer Dragon ×15 |
-| 08:11 | **Badbarbie123412**: Ride-A-Pet Potion | **daanz2**: Gumball Caterpillar (M) |
-| 08:11 | **myAccountKLASSHO_MHE**: Arctic Fox (R) | **ADOPTME_TRADER0510**: Clownfish (M), Red Dutch Guinea Pig, Ranger Beaver, Fly-A-Pet Potion |
-| 08:11 | **Neli_lai**: Crow (FR) | **chrissus1234**: Siamese Cat (MFR) |
-| 08:11 | **Badbarbie123412**: Glormy Crab (N) | **meowwwwwww326**: Crystal Egg ×12 |
-| 08:11 | **Nik6329c**: Fly-A-Pet Potion, Ride-A-Pet Potion | **clovrls**: Reindeer Dragon (N) |
-| 08:11 | **hjhjfjfjfy**: Mongoose (M) | **Evelyn114231**: Dire Wolf (MR) |
-| 08:11 | **zxl0106**: Arctic Fox (R) | **KEKS1TOP**: Strawberry Hatchlings |
-| 08:11 | **AgaT_Wayy**: Arctic Fox (R) ×2, Ride-A-Pet Potion | **hoyafangs**: Flamingo (R) |
-| 08:11 | **ItzmeZie_Aamiaww24**: Fallow Deer (MFR) | **Auds191102**: Munchkin Cat (MFR) |
+| 08:25 | **Nilkewey**: Shark Puppy (MFR), Ice Cream Hermit Crab (MFR) | **Spamforchristmas2**: Border Collie (MFR), Sea Slug (R), Ride-A-Pet Potion |
+| 08:25 | **Night_Crow24**: Kiwi Kiwi ×3 | **rits4ka**: Ride-A-Pet Potion |
+| 08:25 | **SmallestMascot**: Haetae (FR) | **LoriDreamy123**: Fairy Bat Dragon (NFR) ×2 |
+| 08:25 | **Killimor6**: Reindeer Dragon (N) ×3, Reindeer Dragon ×4, Cracked Egg | **Sh1r0_23Lol**: Haetyphoon (NFR) |
+| 08:25 | **cbmelissa**: Ride-A-Pet Potion ×4 | **Nastya_367367**: Tuxedo Cat (N), Water Opossum (N) |
+| 08:25 | **N00BLythronax**: Retired Egg ×8 | **isabella68078**: Chihuahua |
+| 08:25 | **LegoLady2013**: Bat Dragon Sticker | **lezbiyanka83**: Bunch Of Balloons |
+| 08:25 | **66mint_99**: Fly-A-Pet Potion ×2 | **sveonghyeon**: Reindeer Dragon ×12 |
+| 08:25 | **VanillaxxFrappy**: Royal Corgi (FR), Puffer Fish | **iellyzavt**: Festive Wagon, Triple Stroller, Inspector Sherbet Bus, Dolphin Cruiser, RGB UFO, RGB Monster Truck, Personal Cannon Launcher, Scarebear Stroller, Drone Stroller, Tundra Exploration Machine, Galleon, Corsair Cruiser, Landsailer, Trireme, Witch's Caravan ×2, Stocked Santa Sleigh, Catapult Stroller |
+| 08:25 | **noob1962963**: Reindeer Dragon ×17, Fly-A-Pet Potion | **n_nastysha1**: Strawberry Hatchlings |
+| 08:25 | **yvckssokskkss**: Strawberry Shortcake Bat Dragon (FR) ×4, Kangaroo (FR), Ride-A-Pet Potion, Kangaroo Stroller, Latte Motorcycle, Diamond Griffin | **selldf323232**: Owl (FR) |
+| 08:25 | **Lost_Wizarddd**: Evil Unicorn (R), Strawberry Hatchlings | **oleg_go820582**: Chocolate Chip Bat Dragon (NFR) |
+| 08:25 | **Elixarty**: Elephant, Snow Monkey | **purebelly**: Elephant (FR) |
+| 08:25 | **SparkysAlt123**: Chocolate Dutch Guinea Pig (MFR) | **ratatyu345gg**: Strawberry Hatchlings, Irish Water Spaniel (FR), Chocolate Dutch Guinea Pig (N), Jester Dragon (F) |
+| 08:25 | **kumyky844**: Reindeer Dragon ×18 | **Lost_Wizarddd**: Strawberry Hatchlings |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
