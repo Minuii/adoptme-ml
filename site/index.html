@@ -1389,13 +1389,15 @@ async function drawTraded(rowsOnly = false) {
       "\"vs previous\" compares that share with the period before, so it isn't thrown off by how many trades were collected. " +
       `Trades are collected from ${dateTxt(TRD.first + "T00:00")}. Tap an item to open it.`));
 }
-// ---- Stats tab: top 20 toys and pet wear by Elvebredd value (data.json + activity.json). Tracking only: no forecast,
-// their values change too rarely, mostly in list-wide relists (log.md, 5 Dec) ----
-let topCat = "toys";
+// ---- Stats tab: top items by Elvebredd value for the non-pet kinds (data.json + activity.json). Tracking only: no forecast,
+// their values change too rarely, mostly in list-wide relists (log.md, 5 and 12 Dec) ----
+const TOP_KINDS = [["vehicles", "Vehicles", 20], ["food", "Food", 10], ["toys", "Toys", 10], ["gifts", "Gifts", 7], ["pet wear", "Pet wear", 20]];
+let topCat = "vehicles";
 async function drawTopOther() {
   const box = $("#topother");
   if (!ACT) { try { await loadAct(); } catch {} }
-  const rows = DATA.items.filter(i => i.cat === topCat && value(i, "E") != null).sort((a, b) => value(b, "E") - value(a, "E")).slice(0, 20);
+  const topN = TOP_KINDS.find(k => k[0] === topCat)[2];
+  const rows = DATA.items.filter(i => i.cat === topCat && value(i, "E") != null).sort((a, b) => value(b, "E") - value(a, "E")).slice(0, topN);
   const chg = (it, s, d) => { const p = change(it, s, d, "v"); return p == null ? h("span", { class: "dim" }, "–") : h("span", { class: pctCls(p) }, pctTxt(p)); };
   const last = it => { const hs = histFor(it, "E", "v").hst; return hs?.length ? ago(hs.at(-1)[0]) : "–"; };
   const spark = it => {  // Elvebredd value over the last year
@@ -1420,9 +1422,9 @@ async function drawTopOther() {
       h("span", {}, h("b", {}, want.toLocaleString()), h("span", { class: "dim" }, " / " + off.toLocaleString()))];
   };
   const heads = ["#", "Item", "Elvebredd", "30 d", "1 y", "Last year", "Last change", "amvgg", "30 d", "Trades, 7 d", "Wanted / offered, 7 d"];
-  box.replaceChildren(h("h2", {}, "Top 20 toys and pet wear"),
+  box.replaceChildren(h("h2", {}, "Top items by value"),
     h("div", { class: "rtoggles" }, h("div", { class: "seg", role: "group", "aria-label": "Kind of item" },
-      [["toys", "Toys"], ["pet wear", "Pet wear"]].map(([v, l]) => h("button", { "aria-pressed": String(topCat === v), onclick: () => { topCat = v; drawTopOther(); } }, l)))),
+      TOP_KINDS.map(([v, l, n]) => h("button", { "aria-pressed": String(topCat === v), onclick: () => { topCat = v; drawTopOther(); } }, `${l} (top ${n})`)))),
     h("div", { class: "tablewrap" }, h("table", {},
       h("thead", {}, h("tr", {}, heads.map((t, i) => h("th", { class: i === 1 || i === 5 ? "" : "num" }, t)))),
       h("tbody", {}, rows.map((it, i) => { const [tr, wo] = act(it);
@@ -1432,7 +1434,7 @@ async function drawTopOther() {
           h("td", {}, spark(it)), h("td", { class: "num", style: "white-space:nowrap;color:var(--muted)" }, last(it)),
           h("td", { class: "num" }, fmt(value(it, "A", "v"))), h("td", { class: "num" }, chg(it, "A", 30)),
           h("td", { class: "num" }, tr), h("td", { class: "num" }, wo)); })))),
-    h("p", { class: "note" }, "The 20 most valuable on Elvebredd's list, with each list's value and change, the last year of Elvebredd's value, " +
+    h("p", { class: "note" }, `The ${topN} most valuable on Elvebredd's list,` + " with each list's value and change, the last year of Elvebredd's value, " +
       "completed amvgg trades and offers that want / offer the item (both sites) in the last 7 days. Tracking only: these values change too " +
       "rarely, and mostly in list-wide updates, for a forecast. Tap an item to open it."));
 }

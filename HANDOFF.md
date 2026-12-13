@@ -4,7 +4,7 @@ For any AI (or person) picking this project up. It tells you what exists, what s
 The full history of every decision and finding is in `log.md` (newest at the bottom). **Add to `log.md` whenever you decide
 or find something**, and update the "Current state" and "Next steps" sections here when they change.
 
-_Last updated: 2026-12-05._
+_Last updated: 2026-12-12._
 
 ## What this project is
 
@@ -94,7 +94,7 @@ Recall is low everywhere (the model calls few moves, but is right about half the
 
 ## Current state (2026-12-05)
 
-- **Toys and pet wear (5 Dec):** too few item-by-item value changes to forecast (log.md); the Stats tab tracks the top 20 of each instead (values, changes, sparkline, trades, wanted / offered).
+- **Non-pet items (5 and 12 Dec):** toys, pet wear, vehicles, food and gifts have too few item-by-item value changes to forecast (the top 47 vehicles / food / toys / gifts: 367 changes in all history, mostly in list-wide relists; log.md). The Stats tab's "Top items by value" tracks them instead (top 20 vehicles, 10 food, 10 toys, 7 gifts, 20 pet wear; `TOP_KINDS` in `site/index.html`): values, changes, sparkline, trades, wanted / offered.
 
 - **amvgg offers blocked, then capped (5 Dec):** amvgg's offers API showed a Cloudflare check from 5 Dec ~01:00 to 6 Dec ~12:00 UTC (no offers in between). Jung allowed 3x the original load, so the bot now fetches at most 4 pages per poll (~1,150 requests a day; peaks sampled, ~4-minute gaps at busy hours). Never work around such a check. `HEALTH_PAUSED` in `scraper.py` is empty again since 8 Dec, so an amvgg outage fails the run again.
 
