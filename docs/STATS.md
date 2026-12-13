@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 05:46 UTC by the scrape workflow._
+_Updated 2026-12-13 05:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 05:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 66,128 | 2026-12-13T05:45 |
-| elve | 33 | 75,860 | 2026-12-13T05:46 |
+| amvgg | 33 | 66,451 | 2026-12-13T05:55 |
+| elve | 33 | 76,381 | 2026-12-13T05:55 |
 
-## AMVGG completed trades: 155,915 total
+## AMVGG completed trades: 155,916 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 1,183 |
+| 2026-12-13 | 1,184 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,6 +39,7 @@ _Updated 2026-12-13 05:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:55 | **Microvains**: Fly-A-Pet Potion ×3 | **archivebni**: Spinosaurus (NFR) |
 | 05:45 | **Night_Crow24**: Kiwi Kiwi ×12 | **Bunny_189659**: Ride-A-Pet Potion ×4 |
 | 05:45 | **Inganta07**: Fly-A-Pet Potion ×2, Mummy Spider (N), Budgie Witch (N), Snow Puma (N) | **ADOPT_MN07**: Ballet Swan |
 | 05:45 | **K1teess**: Shrew (MFR) | **hell00kittyy0000**: Llama (MFR), Great Pyrenees (MR), Unicorn Horn, Tiny Wings |
@@ -53,7 +54,6 @@ _Updated 2026-12-13 05:46 UTC by the scrape workflow._
 | 05:45 | **Baconkingonlyx_x2**: Peppermint Penguin (R), Harp Seal (NR) | **o0Baby_Boy0o**: Alpaca (FR) |
 | 05:45 | **nastaxyilox**: Brown Bear (NR), Rock (MFR), Haetyphoon, Ride-A-Pet Potion ×3 | **Sasha_6813**: Kangaroo (FR) |
 | 05:45 | **Baldyellowwoman**: Cow (N), Irish Water Spaniel, Tiny Wings | **xyza_starsmonica**: Copycat (MFR), Ride-A-Pet Potion |
-| 05:45 | **VibingMelly**: Rainbow Maker ×2, Cow (NFR), Mini Pig (R), Caterpillar (R), Spring Bunny Feet | **0vjake**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
