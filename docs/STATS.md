@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 18:01 UTC by the scrape workflow._
+_Updated 2026-12-13 18:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 18:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 93,254 | 2026-12-13T18:00 |
-| elve | 33 | 106,888 | 2026-12-13T18:01 |
+| amvgg | 33 | 93,601 | 2026-12-13T18:11 |
+| elve | 33 | 107,480 | 2026-12-13T18:10 |
 
-## AMVGG completed trades: 159,779 total
+## AMVGG completed trades: 159,830 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 5,047 |
+| 2026-12-13 | 5,098 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 18:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:00 | **harmngbf**: Ride-A-Pet Potion | **roachwithaknife**: Cuddly Candle (R) |
-| 18:00 | **Josee_maanuel**: Royal Palace Spaniel (MFR) | **Z1NCHES**: Nautilus (MFR) |
-| 18:00 | **Sharking_off**: Arctic Fox (MFR), Spring Bunny Hood, Spring Bunny Feet | **ContentOtter9075**: Kangaroo (MFR) |
-| 18:00 | **ziasantos12**: Christmas Pudding Pup (MFR) | **Reese_930**: Christmas Pudding Pup (NFR), Christmas Pudding Pup (N) ×2, Pupcake (MR), Harp Seal (NR) |
-| 18:00 | **darkknight_7681**: Strawberry Tortle ×17 | **kentwwe13**: Owl (FR) |
-| 18:00 | **wskdaks**: Parrot (FR), Werewolf (FR), Ride-A-Pet Potion | **sugar_lover61**: Dalmatian (FR), Turtle (NFR) ×2, Turtle (FR) |
-| 18:00 | **Lilu2383**: Chocolate Chip Bat Dragon (FR) | **frendicol88**: Goose (R), Ride-A-Pet Potion |
-| 18:00 | **Len_8691**: Glormy Dolphin (FR) | **Adoptme2286700**: Ride-A-Pet Potion |
-| 18:00 | **sunxglowie**: Snow Monkey (MFR), Panda (MFR), Cattuccino (M), Dango Penguins ×2, Dragonfruit Fox (FR) | **SmileyCFD_515**: Puffin (MFR) |
-| 18:00 | **Imjeongyonn**: Happy Duckling | **wjsjdgbdjdjf**: Shiver Wolf |
-| 18:00 | **Fyoxdor_X**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×5 | **restfulll0ve**: Kangaroo (FR) |
-| 18:00 | **meowgirlava**: Ezo Flying Squirrel (MFR) | **AvokadoJFKfanat**: Halloween Black Axe Guitar Accessory, Shadow Aura |
-| 18:00 | **Little_babydaisy**: Rain Cloud Hat, Tiny Wings, Toaster Hat, Chocolate Dutch Guinea Pig (MFR), Orange Butterfly (MFR) | **Bucky_1525**: Owlbear (MFR) |
-| 18:00 | **xxxxproxxxx5500**: Zombie Chick (M) | **Biscvidi29**: Unicorn (FR) |
-| 18:00 | **AMINO4KA7U**: Golden Hamster (NFR) | **hiiiloveuallsomuhv**: Bunny Swirl (NFR) |
+| 18:11 | **MAXX_Z145**: Dalmatian (FR), Peppermint Penguin (R) | **its_mypestii1**: Copycat (MFR) |
+| 18:11 | **best_frend493**: Burger Bear | **aauwreia**: Crystal Egg ×18 |
+| 18:11 | **kxil_008**: Pet Handler Pro Certificate | **XxxWeirdoThingXxx**: Chocolate Dutch Guinea Pig |
+| 18:11 | **abbcccom**: T-Rex | **Thefunkmaster10**: Apple Owl |
+| 18:11 | **UknownUserrx**: Scarebear (MFR) | **natfrmct**: Candyfloss Chick (FR) |
+| 18:11 | **Adoptmee8954**: Strawberry Hatchlings (MFR), Strawberry Tortle | **Tates1ush**: Rainbow Maker, Cryptid (FR), Dragonfruit Fox |
+| 18:11 | **starIastic**: Balloon Unicorn (NFR) | **dearsweetbunni**: Cabbit (MFR), Rainbow Maker, 2022 Birthday Cake, Fly-A-Pet Potion |
+| 18:11 | **aauwreia**: Chocolate Chip Bat Dragon Backpack, Eaten Donut | **draike_tzu8262**: Ride-A-Pet Potion |
+| 18:11 | **starrypearly**: Balloon Unicorn (FR), Cryptid (FR) | **Queen_roblox9ayat**: Cryptid (NFR), Rain Cloud Hat, Pig (FR) |
+| 18:11 | **ninjagoninja765**: Reindeer Dragon ×3 | **HorsegirlEms12**: Ride-A-Pet Potion ×2 |
+| 18:11 | **ninjagoninja765**: Reindeer Dragon (N) | **crystalwitchhealer**: Ride-A-Pet Potion ×3 |
+| 18:11 | **smartes1230**: Golden Penguin (MFR), Fly-A-Pet Potion | **1x130O**: Cow |
+| 18:11 | **Naianora**: Parrot (FR) | **Jackluxha**: Haetae, Siamese Cat (R), Candicorn, Cupid Dragon, Glacier Kitsune (R) |
+| 18:11 | **realPhoenix_nova2004**: Strawberry Hatchlings (NFR) | **eeveevolution71**: Strawberry Shortcake Bat Dragon (FR) |
+| 18:11 | **HANBIBI20**: Tiny Wings | **dhyya_d**: Munchkin Cat |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
