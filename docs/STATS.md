@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 03:26 UTC by the scrape workflow._
+_Updated 2026-12-13 03:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 03:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 61,335 | 2026-12-13T03:25 |
-| elve | 33 | 70,567 | 2026-12-13T03:25 |
+| amvgg | 33 | 61,518 | 2026-12-13T03:30 |
+| elve | 33 | 70,584 | 2026-12-13T03:30 |
 
-## AMVGG completed trades: 155,468 total
+## AMVGG completed trades: 155,480 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 736 |
+| 2026-12-13 | 748 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 03:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:30 | **cya_adoptmechallange**: Ride-A-Pet Potion ×6 | **Player2012_Kapa**: Frost Fury (FR) |
+| 03:30 | **Hellopeople1923k**: Cabbit (FR), Mermicorn (R), Ice Cream Cone Hat | **traumabruises**: Rainbow Maker |
+| 03:30 | **Vanlyzn26**: Reindeer Dragon ×12 | **emigelp22**: Ride-A-Pet Potion ×4 |
+| 03:30 | **Byblue_sk2**: Albino Bat, Diamond Dragon, Penguin, Electric Hornet, Sloth (R) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 03:30 | **stefkazzz**: Arctic Fox (R), Ride-A-Pet Potion ×2 | **Lem0n_org**: Pig (FR) |
+| 03:30 | **desirevic**: Snowshoe Hare ×6 | **lostinrest**: Ride-A-Pet Potion |
+| 03:30 | **Moqqiz**: Llama (FR), Horse (R) | **Boiledfoott**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 03:30 | **awita_92729**: Emberlight (M), Strawberry Tortle (FR) | **xXxT0xic_V1bin**: Matcha Cat (NFR) |
+| 03:30 | **MiStixWorld**: Shadow Dragon (FR), Balloon Unicorn (FR), Unicorn Horn, Strawberry Tortle, Sugar Glider (FR), Sea Slug (FR), Bunny Swirl (MFR), Hippo (MFR), Silly Duck (NR), Rhino (NFR), Silly Duck, Starmite (MR) | **boochiefade**: Bat Dragon (FR) |
+| 03:30 | **YTjazmin_anime**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×2, Flying Fairy | **johnlucas256**: Goose (FR) |
+| 03:30 | **KinaToons**: Tree Kangaroo (MFR), 2022 Birthday Cake, Yeti (MR), Puffin (NFR), Alley Cat (NFR), Fly-A-Pet Potion ×4 | **LuisAlejandro1991**: Goat (MFR) |
+| 03:30 | **gatitoclover**: Strawberry Shortcake Bat Dragon, Strawberry Hatchlings (R) | **yeetimaheadout7**: Mini Pig (FR) |
 | 03:25 | **leslie89713**: Zombie Buffalo (FR), Owlbear, 2022 Birthday Confetti Drape | **Ari_love754**: Pig (R) |
 | 03:25 | **nnoixz**: Chihuahua ×10 | **bvnniiyy**: Fly-A-Pet Potion |
 | 03:25 | **elchakalit_0**: Reindeer Dragon ×4, Fly-A-Pet Potion | **AlexIsPrettyCutie**: Reindeer Dragon (N) |
-| 03:25 | **hiiiloveuallsomuhv**: Chocolate Dutch Guinea Pig ×5 | **violencesoul**: Red Dutch Guinea Pig ×2 |
-| 03:25 | **OldManJohnathan0**: Shadow Dragon Animated Sticker, Sledding Penguin Sticker | **seoyonss**: Mermicorn Animated Sticker |
-| 03:25 | **MyNameIsKennnnn**: Turtle (FR), Pet Handler Pro Certificate, Crystal Egg ×4 | **Lim_Mellon**: Rain Cloud Hat, 2022 Birthday Party Horn |
-| 03:25 | **lavamanos88**: Shadow Dragon (NFR) | **Kooprxz44**: Strawberry Shortcake Bat Dragon (MFR), Peppermint Penguin (MFR), Flamingo (MFR), Parrot |
-| 03:25 | **MileyCyruscom4u**: Balloon Unicorn (FR), Shrew (FR) | **babyunicornkitti**: Siamese Cat (MFR) |
-| 03:25 | **Penny_isa2**: Arctic Fox (FR), Pig (FR), Fly-A-Pet Potion ×2, Arctic Fox, Ride-A-Pet Potion | **lovesn62**: Cow (FR) |
-| 03:25 | **Ikefjiwcdncdiwjndwc**: Snowman (MR) | **C0xrbin**: Fly-A-Pet Potion ×2 |
-| 03:25 | **lolojojo10o**: Balloon Unicorn (FR), King Penguin (M), Indian Leopard (MR), Peach Owl (MFR) | **poortorichad0ptme012**: Parrot (FR) |
-| 03:25 | **yfr234s**: Christmas Pudding Pup, Red Dutch Guinea Pig, Fly-A-Pet Potion ×4 | **C0xrbin**: Crocodile (FR) |
-| 03:25 | **XxXlusebaXxXUwU**: Munchkin Cat, Ride-A-Pet Potion ×2 | **michinis45**: Shark Puppy (R) |
-| 03:25 | **haggynionn**: Ride-A-Pet Potion | **michinis45**: Pink Betta Fish (FR) |
-| 03:25 | **hewwogirly**: Tilcayo (FR), Ice Golem (MFR) | **Diablita_kunxd20**: Flash Weasel (MFR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
