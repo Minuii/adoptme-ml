@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 06:01 UTC by the scrape workflow._
+_Updated 2026-12-13 06:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 06:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 66,609 | 2026-12-13T06:00 |
-| elve | 33 | 76,423 | 2026-12-13T06:01 |
+| amvgg | 33 | 66,911 | 2026-12-13T06:11 |
+| elve | 33 | 77,039 | 2026-12-13T06:10 |
 
-## AMVGG completed trades: 155,954 total
+## AMVGG completed trades: 155,996 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 1,222 |
+| 2026-12-13 | 1,264 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 06:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:00 | **moss_official2**: Siamese Cat, Ghost Bunny, Lynx, Blossom Snake, Cattuccino (N), Stray Cat Dragon (N) | **Yochi_GC**: Tilcayo, Strawberry Hatchlings |
-| 06:00 | **rikiiuniverse**: Flamingo (NFR) | **SierraPlayzADM**: Candicorn (NFR), Dodo (MFR) |
-| 06:00 | **NeLiza19926**: Biodome Home, Vol. 2 Pets Plus Sticker Pack, Maneki-Neko, Ermine (N), Nightmare Owl, Admin Abuse Egg ×2 | **coo356ges**: Matcha Cat |
-| 06:00 | **muniradypa**: Chihuahua ×3 | **Soscauce**: Ride-A-Pet Potion |
-| 06:00 | **Kalamoutianos**: Siamese Cat (FR), Peppermint Penguin (FR), Chocolate Dutch Guinea Pig (N) | **CrankyCrowx**: Flamingo (NR) |
-| 06:00 | **Awawasjja**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×4 | **C0xrbin**: 2022 Birthday Party Hat |
-| 06:00 | **eniaska_4**: Flash Weasel | **AcuteRasberry**: Bunny Swirl, Shiver Wolf, Rock Pigeon, Purrowl, Amami Rabbit, Stitches |
-| 06:00 | **Boiledfoott**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×7 | **DoughnutDucks**: Jousting Horse (NFR) |
-| 06:00 | **Bravo_Avocado**: Unicorn Horn, Rain Cloud Hat, Spring Bunny Hood | **Froggyy227**: Hot Doggo (FR) |
-| 06:00 | **Dxlos_Ts**: Arctic Reindeer (FR) | **Poor_2rich20267**: Fairy Bat Dragon (FR), Siamese Cat (R), Ride-A-Pet Potion, Capybara |
-| 06:00 | **natfrmct**: Fly-A-Pet Potion | **mereline178**: Pet Handler Pro Certificate |
-| 06:00 | **flower_1851**: Fly-A-Pet Potion ×10 | **C0xrbin**: Kangaroo (FR) |
-| 06:00 | **robloxer_3614**: Rodeo Bull | **Tottenhamnw**: Moonpine |
-| 06:00 | **jurenemarj**: Stray Cat Dragon ×8 | **EMITO_CRACK**: Ride-A-Pet Potion |
-| 06:00 | **qwutrs**: Haetae (FR), Goose (FR), Fly-A-Pet Potion ×2 | **poor_trichadm**: Parrot (FR) |
+| 06:11 | **zxcworty1**: Ballet Swan (R), Goldhorn (R), Lava Dragon (R), Ice Moth Dragon (R), Snowshoe Hare (N), Kitty Bat, Crystal Egg ×2 | **Yochi_GC**: Strawberry Hatchlings |
+| 06:11 | **DanielgamerXD125**: Cow (NFR), Cow (FR), Turtle (FR), Candicorn, English Sheepdog (M), Crocodile (FR), Pig (R), Pink Cat (FR), Arctic Fox (FR), Unicorn (NFR) | **FoxyChanU3U**: Owl (FR) |
+| 06:11 | **xsagekillers**: Reindeer Dragon ×6 | **LxxsaRobox**: Fly-A-Pet Potion |
+| 06:11 | **theropywasted**: Albino Bat (MFR), Kitsune (MFR) | **pinky_96702**: Brown Springer Spaniel (MR), Zombie Chick (MR) |
+| 06:11 | **Akeem8903133333**: Giraffe (FR), Zombie Buffalo | **N0T_ASQ1T**: Parrot (FR), Strawberry Shortcake Bat Dragon (FR) ×5 |
+| 06:11 | **CAXAPOKmrgx**: 2026 Birthday Butterfly (N) ×3, Purrowl, Dragonfly ×2, Mochi Meow, Ancient Dragon, Oakee (N), Camel (N), Gumball Caterpillar (N) | **Lunathegreek**: Ride-A-Pet Potion |
+| 06:11 | **Takeitraw2**: Reindeer Dragon (N) | **holliberi2003**: Pet Handler Pro Certificate |
+| 06:11 | **seiki094**: Werewolf (FR) | **kenzuhie**: Fly-A-Pet Potion ×9 |
+| 06:11 | **bigstar19902**: Reindeer Dragon ×4 | **archi_chozza**: Ride-A-Pet Potion |
+| 06:11 | **Kooprxz44**: Peppermint Penguin (MFR), Candy Cannon, Munchkin Cat (R) | **jypit0410j**: Shadow Dragon (FR) |
+| 06:11 | **Lola242532**: Arctic Fox (R) | **nikysha009**: Ride-A-Pet Potion ×8 |
+| 06:11 | **AutoHasRisen**: Fly-A-Pet Potion ×10 | **wx8zqxx**: Kangaroo (FR) |
+| 06:11 | **doggytoinfinitepro**: Cryptid, Cryptid (FR), Angel Wings | **BlxeyStxrs**: Strawberry Shortcake Bat Dragon (FR), Rainbow Maker ×2, Unicorn Horn ×3 |
+| 06:11 | **Drxg0n_Slxsh**: Mochi Meow ×11 | **C0mbin4ti0n**: Ride-A-Pet Potion |
+| 06:11 | **Qwerty6766721**: Pet Handler Pro Certificate | **123Itz_Charlotte**: Onza (MR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
