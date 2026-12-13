@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 16:56 UTC by the scrape workflow._
+_Updated 2026-12-13 17:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 16:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 90,654 | 2026-12-13T16:55 |
-| elve | 33 | 104,300 | 2026-12-13T16:55 |
+| amvgg | 33 | 90,834 | 2026-12-13T17:00 |
+| elve | 33 | 104,340 | 2026-12-13T17:01 |
 
-## AMVGG completed trades: 159,288 total
+## AMVGG completed trades: 159,295 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 4,556 |
+| 2026-12-13 | 4,563 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,6 +39,13 @@ _Updated 2026-12-13 16:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 17:00 | **deathhrosee**: Mule, Bee (F) | **iellyzavt**: Puffer Fish, Shiver Wolf |
+| 17:00 | **Nataliaaa1417**: Turtle (R), Strawberry Hatchlings, Ride-A-Pet Potion ×6, Unicorn (R), Gemstone Egg, Bunny Swirl, Frog (R), Crystal Egg ×2, Halloween Golden Mummy Cat (R), Ghost Kitty Backpack, Chick Backpack, Bunny Ear Tiara | **baji_sanl**: Strawberry Shortcake Bat Dragon (FR) |
+| 17:00 | **darjkpi**: Pink Betta Fish, Indian Flying Fox, Orca, Giant Black Scarab, Praying Mantis, Roadrunner, Stitches, Cherub Chipmunk, Pandaguin Glooptodog, Singularity Beetle, Sunflower Friend, Weevil | **MapleLull**: Ride-A-Pet Potion |
+| 17:00 | **Avilesoquend25**: Reindeer Dragon ×3 | **Iuvvlilyalt**: Ride-A-Pet Potion |
+| 17:00 | **piggyking1234567sis**: Ride-A-Pet Potion, Ruddy Duck (M) | **lostinrest**: Reindeer Dragon ×4 |
+| 17:00 | **Adopt_MeLover123454**: Hedgehog (FR) | **Ush_8044**: Siamese Cat (NR), Candicorn, Dango Penguins (N) |
+| 17:00 | **veloterw**: Strawberry Hatchlings | **et3rnaisl33p**: Ride-A-Pet Potion ×9 |
 | 16:51 | **luvyerh**: Cow (NFR) | **zzingzzing090221**: Cow (FR) ×2, Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 16:51 | **The1AndOnlyClyde**: Candyfloss Chick (MFR), Meerkat (MFR) | **Qeendou**: Hot Doggo (MFR) |
 | 16:51 | **wi0qwi**: Ride-A-Pet Potion | **LER4G12354**: Bauble Buddies (R) |
@@ -47,13 +54,6 @@ _Updated 2026-12-13 16:56 UTC by the scrape workflow._
 | 16:51 | **Rusiapucho124**: Jester Dragon (R), Ride-A-Pet Potion | **tyviull**: Copycat (R) |
 | 16:51 | **Madeinchina1324**: Copycat (MFR) | **joee123514**: Amethyst Penguin (FR) |
 | 16:51 | **AVAPAWSXO**: Alpaca (FR), Alpaca (R), Alpaca ×3, Goose (NFR), 2022 Birthday Cupcake Shoes | **Chocella4**: Owl (FR), Dalmatian (FR), Angel Wings, Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×4, Great Pyrenees (M) |
-| 16:51 | **Phoenix_Goddess0**: Reindeer Dragon ×8 | **Mishka_Kivi**: Fly-A-Pet Potion |
-| 16:51 | **2ynick**: Strawberry Hatchlings, Blue Whale (M) | **abbcccom**: Reindeer Dragon (M) |
-| 16:51 | **Fel1xx_qi**: Frost Dragon (FR), Dalmatian (FR) | **cazzy123abc**: Parrot (NFR) |
-| 16:51 | **robloxiana_79943**: Black Macaque, Classic Trade Stand, Slimingo Feather Teleporter, Magic House Door, Kappakid, Dragonfruit Fox | **kittymunicorn**: Reindeer Dragon ×8 |
-| 16:51 | **TANSKlN**: Owl (FR), Evil Unicorn (FR), Dalmatian (R), Kangaroo | **khyoon0210**: Parrot (NFR), Candicorn (FR), Albino Monkey (FR), Elephant (R), Lion (FR), Munchkin Cat (R), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 16:51 | **Erika124234**: Peppermint Penguin (FR), Latte Kitsune (NR) | **Lunchiology**: Arctic Dusk Dragon (MFR) |
-| 16:51 | **Lucy_Pandacornlove**: Frost Unicorn (FR), Naughty Mistletroll, Ride-A-Pet Potion | **JTBCTR**: Elephant |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
