@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 12:01 UTC by the scrape workflow._
+_Updated 2026-12-13 12:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 12:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 79,445 | 2026-12-13T12:00 |
-| elve | 33 | 91,459 | 2026-12-13T12:01 |
+| amvgg | 33 | 79,811 | 2026-12-13T12:11 |
+| elve | 33 | 92,176 | 2026-12-13T12:10 |
 
-## AMVGG completed trades: 157,487 total
+## AMVGG completed trades: 157,513 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 2,755 |
+| 2026-12-13 | 2,781 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 12:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:00 | **Zlota_Sofa**: Ride-A-Pet Potion | **no_namebns06**: Pom Pom Lemming (M) |
-| 12:00 | **Ch3ryl2021**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion | **PONYYY008**: Black Macaque (MFR) |
-| 12:00 | **gamereldark_YT**: Snow Leopard (N), Alicorn | **Icantplayonmymain00**: Ride-A-Pet Potion |
-| 12:00 | **Rpvsophia**: Propeller Hat, Back Taco, Milk Choccybunny (N) | **macncheez_playz**: Ezo Flying Squirrel (MR) |
-| 12:00 | **oooooo_12456748**: Turtle (FR) ×2, Siamese Cat (R) | **Dlya_amvgg**: Cow (NFR) |
-| 12:00 | **Russian_pepa12780**: Jiggly Jerboa (M), Cocoadile (M) | **nasttt210**: Ride-A-Pet Potion |
-| 12:00 | **PolinaCatLoveRoblox**: Fly-A-Pet Potion | **violencesoul**: Sailor Cap |
-| 12:00 | **kuwixss**: Ermine (N) ×2 | **olik_2305**: Reindeer Dragon ×3 |
-| 12:00 | **Vanlyzn26**: Reindeer Dragon ×5 | **Renn112218**: Ride-A-Pet Potion |
-| 12:00 | **ayethay**: Cow (FR) ×2, Hedgehog (FR), Frost Unicorn (NR), Werewolf (NFR), Zombie Wolf (M), Happy Duckling (MFR), Dragonfruit Fox (N), Pig | **AvaCometfish961**: Frost Dragon (FR) |
-| 12:00 | **wolfje901234**: Mermicorn (NFR), German Shepherd (MFR) | **sedrasabah**: Arctic Reindeer (NFR) |
-| 12:00 | **Keona_Zoy**: Reindeer Dragon ×18 | **hukiss_i**: Copycat |
-| 12:00 | **Selma5510**: Star Sunglasses | **4AdrianaJensen**: Royal Fairytale Egg, Purrowl, Tealwood Monster (R) |
-| 12:00 | **remona223**: Cactus Friend (M), Ride-A-Pet Potion | **SR082314**: 2022 Birthday Cupcake Shoes |
-| 12:00 | **FiresMiress**: Black Chow-Chow ×2 | **svetap112233**: Ride-A-Pet Potion |
+| 12:06 | **alina39482**: Pet Handler Pro Certificate ×2 | **usuario_280212**: Unicorn (N), Burger Bear |
+| 12:06 | **0912x09**: Crystal Egg ×18 | **zhizhka1125**: Ride-A-Pet Potion |
+| 12:06 | **Selma5510**: Admin Abuse Egg ×15 | **ann_kiki44**: Kiwi Kiwi ×2 |
+| 12:06 | **Daris_Sha**: Fly-A-Pet Potion, Ride-A-Pet Potion, Chameleon | **xikell**: Water Rabbit (N) |
+| 12:06 | **Polina0_queen9**: Fossil Egg, Ocean Egg, Moon Egg, Southeast Asia Egg, Throwback Egg, Aztec Egg, Desert Egg, Retired Egg, Endangered Egg | **xikell**: Ride-A-Pet Potion ×2 |
+| 12:06 | **Vanlyzn26**: Reindeer Dragon ×5 | **llkkiop12345**: Ride-A-Pet Potion |
+| 12:06 | **lolayummy444**: Fly-A-Pet Potion, Ride-A-Pet Potion | **ZoeMicro5874**: Reindeer Dragon ×7 |
+| 12:06 | **PixiePawsTrade**: Reindeer Dragon ×4 | **SidsiMari**: Ride-A-Pet Potion |
+| 12:06 | **XxGIFFY_ORIGINALxX**: Gingerbread Mansion | **Grind677tung**: Vol. 2 Pets Plus Sticker Pack |
+| 12:06 | **Vanlyzn26**: Reindeer Dragon ×10 | **66mint_99**: Ride-A-Pet Potion ×2 |
+| 12:06 | **ItzAina_JPN**: Reindeer Dragon (N), Cherry Blossom Hang Glider, Reindeer Dragon, Kage Crow, Snowshoe Hare ×4, Pom Pom Lemming ×4, Clockwork Mouse ×4, Ezo Flying Squirrel, Teddy Bear Friend | **dnei30fast**: Strawberry Hatchlings |
+| 12:06 | **TrvstedEmX**: Reindeer Dragon ×6 | **timurstar67**: Fly-A-Pet Potion |
+| 12:06 | **obvxcx**: Headless Horse (MFR) | **staceyschafer**: Pig |
+| 12:06 | **Gould_dv66**: Unicorn (MFR), Snow Owl (MFR), Ghostly Cat (MR) | **staceyschafer**: Peppermint Penguin |
+| 12:06 | **Turoiseplaysz**: Lava Wolf (MFR), Cerberus (MFR), Dodo (MFR), Axolotl (MFR), Cactus Friend (MFR), Peacock (MFR), Gargoyle (MFR), Guardian Lion (MFR), Black Widow (MFR), Capricorn (MFR), Kitsune (MFR), Shetland Pony Light Brown (MFR), Evil Unicorn (FR), Latte Kitsune (NR), Alley Cat (NR), Strawberry Shortcake Ducky (M), Puptune (MR), Frostbite Bear (R) | **akzoad**: Giraffe (FR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
