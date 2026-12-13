@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 20:46 UTC by the scrape workflow._
+_Updated 2026-12-13 20:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 20:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 99,614 | 2026-12-13T20:45 |
-| elve | 33 | 114,173 | 2026-12-13T20:46 |
+| amvgg | 33 | 100,005 | 2026-12-13T20:55 |
+| elve | 33 | 114,721 | 2026-12-13T20:55 |
 
-## AMVGG completed trades: 160,798 total
+## AMVGG completed trades: 160,866 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 6,066 |
+| 2026-12-13 | 6,134 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 20:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:45 | **Antonipes**: Jester Dragon | **ZbdR6scshMWZU9**: Reindeer Dragon ×17 |
-| 20:45 | **ssssssnnnaakkee20**: Admin Abuse Egg ×18 | **looter_love**: Ride-A-Pet Potion |
-| 20:45 | **J3LLY4H0LDer**: Aztec Egg, Garden Egg ×2, Japan Egg, Golden Egg, Purrowl ×2, Corgi, Unicorn Ducky, Kaijunior ×3, Clumpty ×6 | **YOUfatpiggies**: Ride-A-Pet Potion |
-| 20:45 | **Dasha122456777**: Corgi (N), Chocolate Chow-Chow, Diamond Mahi Mahi, Frankenfeline (N) | **lovd_2772**: Ride-A-Pet Potion |
-| 20:45 | **Brok3n_Clocks**: Crow (FR), Cow (NFR) | **lialovesdogs08**: Evil Unicorn (NFR), Sugar Glider (R), Santa Hat |
-| 20:45 | **archuletafam2009**: Pig (R), Chocolate Dutch Guinea Pig | **sofiapopup**: Strawberry Hatchlings |
-| 20:45 | **SupercoolAliyah5**: Sakura Spirit, Leopard Shark | **FusionAqua201240**: Ice Cream Cone Hat |
-| 20:45 | **nnoixz**: Chihuahua ×10 | **Letizia00000000**: Pet Handler Pro Certificate |
-| 20:45 | **alooshy123456789**: Cryptid (FR), Unicorn Horn ×2, 2022 Birthday Party Hat | **Doki_Dokikawaii**: Crow (FR) |
-| 20:45 | **KsuKsuVzlomali**: Meerkat | **inputw**: Pet Handler Pro Certificate ×2 |
-| 20:45 | **Nitrolololo**: Mini Pig (MFR), Siamese Cat (MFR), Brown Bear (MFR), Fallow Deer (MFR), Rainbow Maker, Sugar Glider (NFR) | **Ellaplay10342**: Cryptid (MFR) |
-| 20:45 | **Aikoo_OwO**: Ride-A-Pet Potion ×2, Alley Cat (N) | **keiiwwq**: Border Collie (R) |
-| 20:45 | **Isa_Belle36**: Shadow Dragon Ducky (N) | **ItzAina_JPN**: Ride-A-Pet Potion |
-| 20:45 | **SERENAD1ARY**: Hot Doggo (FR), Quad Stroller | **josuebogarr**: Peppermint Penguin (R), Strawberry Tortle |
-| 20:45 | **M4r1_4nn**: Mermicorn (R), Great Pyrenees (M) | **JasmineJeanie**: Cow (FR) |
+| 20:55 | **strqwb3rriies**: Fallow Deer (MR), Alley Cat | **Doki_Dokikawaii**: Munchkin Cat (MFR) |
+| 20:55 | **ava13970**: Cryptid (FR), Orchid Butterfly, Sakura Spirit (NFR), Jellyfish (FR) | **reeettettft**: Cryptid (NFR) |
+| 20:55 | **J3LLY4H0LDer**: Bird of Paradise, White Choccybunny ×7, Hamster (R), Gumball Caterpillar, Gummy Guana ×2, Grinmoire, Ginger Cat, Hooray, Clumpty ×2, Granny Wolf | **ChangeHerWay**: Ride-A-Pet Potion |
+| 20:55 | **fan_labubu44**: Alicorn ×2 | **Inezrx**: Mistletroll |
+| 20:55 | **puppyplayz198**: Mini Pig (MFR), Strawberry Hatchlings, Dalmatian (R) | **Markopolisen9**: Candicorn (MFR), Shark Puppy (MFR), Winged Tiger (MFR) |
+| 20:55 | **tessadegroot2009**: Ring-Tailed Lemur (MFR) ×2, Cheetah (MFR), Majestic Pony (MFR), Ice Cream Hermit Crab (MFR), Ram (MFR) | **clairextdi**: Goose (MFR) |
+| 20:55 | **Icnobbadisalt**: Fly-A-Pet Potion ×10 | **King1_MoonOpAlt2**: Ride-A-Pet Potion ×18 |
+| 20:55 | **birthdaygil**: Ride-A-Pet Potion | **AvokadoJFKfanat**: Ezo Flying Squirrel ×16 |
+| 20:55 | **King1_MoonOpAlt2**: Amami Rabbit (MR) | **ohemgeelolxd**: Ride-A-Pet Potion ×11 |
+| 20:55 | **gerl708090**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2, Midnight Wings, Admin Abuse Egg ×2, Alicorn, Robot (N) | **bubblerap1238**: Shark Puppy |
+| 20:55 | **Pi5okhhcv**: Reindeer Dragon ×5 | **Elwanizk**: Ride-A-Pet Potion |
+| 20:55 | **FlyToTheSaturn**: Dingo ×4, Bandicoot ×2, Monkey ×2, Robin, Tasmanian Tiger ×2, Wolpertinger, Ground Sloth ×2, Australian Kelpie, Thunderfisher, Orange Betta Fish, Poodle | **Grays_777**: Ride-A-Pet Potion |
+| 20:55 | **natka_lalkara**: Matcha Cat (MFR) | **millk_coko**: Copycat (MFR) |
+| 20:55 | **Katarinamartino**: Teddy Bear Friend (M) | **Nova29KaiFam25**: Ride-A-Pet Potion |
+| 20:55 | **yaelthebannana**: Yellow Butterfly ×4, Water Moon Bear ×4 | **xikell**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
