@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 00:40 UTC by the scrape workflow._
+_Updated 2026-12-13 00:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 00:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 55,200 | 2026-12-13T00:40 |
-| elve | 33 | 63,720 | 2026-12-13T00:40 |
+| amvgg | 33 | 55,412 | 2026-12-13T00:45 |
+| elve | 33 | 63,770 | 2026-12-13T00:46 |
 
-## AMVGG completed trades: 154,909 total
+## AMVGG completed trades: 154,914 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 177 |
+| 2026-12-13 | 182 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,6 +39,11 @@ _Updated 2026-12-13 00:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:45 | **Lim_Mellon**: Arctic Fox (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **flexvega2107**: Happy Duckling (MFR) |
+| 00:45 | **AddyClip**: Tiny Wings | **reeeeiiyan_01**: Strawberry Hatchlings |
+| 00:45 | **hollywoodwow1**: Evil Unicorn (FR) | **miguelvivashw**: Pink Cat (MFR) |
+| 00:45 | **2ilxma**: Shrew (FR), Mochi Meow (M), Unicorn Zombie Ponycycle | **sunnycap8**: Strawberry Hatchlings |
+| 00:45 | **KatmoChrists**: Punk Pony (N), Halloween Evil Dachshund (N), 2021 Uplift Butterfly (N), 2022 Uplift Butterfly (N) | **doom3d_yvri**: Red Dutch Guinea Pig |
 | 00:40 | **1vKelly**: Giant Panda (FR), Cow (FR), Halo, Ride-A-Pet Potion ×13 | **GiveRxvenAim**: Cryptid (NFR) |
 | 00:35 | **aguse777**: Santa Hat, Fly-A-Pet Potion | **xXDestroyerCatXx**: Strawberry Hatchlings |
 | 00:35 | **MateoMario56**: Crystal Egg ×10, Gemstone Egg | **zylovesme2**: Ride-A-Pet Potion |
@@ -49,11 +54,6 @@ _Updated 2026-12-13 00:40 UTC by the scrape workflow._
 | 00:35 | **Tyyyyy_tyy1**: Kitty Biscuit | **dojinbestboy**: Leopard Cat ×2 |
 | 00:35 | **ContentOtter9075**: Fairy Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **Kiana_3o**: Swan (MFR) |
 | 00:35 | **cuentasvacas4**: Rainbow Maker, Blazing Lion (R), Influencer Gibbon (MR), Munchkin Cat (R) | **ben_ren0**: Owl (FR) |
-| 00:35 | **GrindAccount_N1**: Royal Corgi (MR), Alley Cat (MR), Flaming Fox (MFR), Violet Butterfly (MFR), Vermilion Butterfly (M), Seafoam Butterfly (M), Scarlet Butterfly (M), Dark Choccybunny (MFR), Christmas Spirit (MF), Tilcayo, Moose Calf (R), Diamond Hummingbird, Great Pyrenees (N) ×2 | **3SLYOUSSEF**: Owl (FR) |
-| 00:35 | **xkiarawxrld**: Turtle (FR), Boohoo (M) | **hieverithingm**: Dragonfruit Fox (MFR) |
-| 00:35 | **spreenfan_356**: Munchkin Cat (NR), Munchkin Cat (N), Candicorn, Jester Dragon, Choco Penguin (MR) | **sweetpinkcryptid**: Munchkin Cat (MFR) |
-| 00:35 | **polina_bombGirl**: Fly-A-Pet Potion ×18 | **Eze_ventas02**: Cow (FR) |
-| 00:35 | **funfwetticake**: Hero Gibbon (MFR), Tortuga de la Isla (MFR) | **hiimsolucky123**: Caterpillar (MFR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
