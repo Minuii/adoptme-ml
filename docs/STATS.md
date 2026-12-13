@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 20:56 UTC by the scrape workflow._
+_Updated 2026-12-13 21:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 20:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 100,005 | 2026-12-13T20:55 |
-| elve | 33 | 114,721 | 2026-12-13T20:55 |
+| amvgg | 33 | 100,190 | 2026-12-13T21:00 |
+| elve | 33 | 114,800 | 2026-12-13T21:01 |
 
-## AMVGG completed trades: 160,866 total
+## AMVGG completed trades: 160,869 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 6,134 |
+| 2026-12-13 | 6,137 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,6 +39,9 @@ _Updated 2026-12-13 20:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 21:00 | **Raplegend493**: Chocolate Chip Bat Dragon Backpack | **0002000200021KIY4H**: Butter Knife |
+| 21:00 | **lera5132**: Ride-A-Pet Potion ×8, Paint Sealer ×4 | **fitt04_08**: Strawberry Hatchlings |
+| 21:00 | **krak_20**: Christmas Egg, Ride-A-Pet Potion, Fly-A-Pet Potion | **Rkuamgrh6**: Turtle (FR) |
 | 20:55 | **strqwb3rriies**: Fallow Deer (MR), Alley Cat | **Doki_Dokikawaii**: Munchkin Cat (MFR) |
 | 20:55 | **ava13970**: Cryptid (FR), Orchid Butterfly, Sakura Spirit (NFR), Jellyfish (FR) | **reeettettft**: Cryptid (NFR) |
 | 20:55 | **J3LLY4H0LDer**: Bird of Paradise, White Choccybunny ×7, Hamster (R), Gumball Caterpillar, Gummy Guana ×2, Grinmoire, Ginger Cat, Hooray, Clumpty ×2, Granny Wolf | **ChangeHerWay**: Ride-A-Pet Potion |
@@ -51,9 +54,6 @@ _Updated 2026-12-13 20:56 UTC by the scrape workflow._
 | 20:55 | **gerl708090**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2, Midnight Wings, Admin Abuse Egg ×2, Alicorn, Robot (N) | **bubblerap1238**: Shark Puppy |
 | 20:55 | **Pi5okhhcv**: Reindeer Dragon ×5 | **Elwanizk**: Ride-A-Pet Potion |
 | 20:55 | **FlyToTheSaturn**: Dingo ×4, Bandicoot ×2, Monkey ×2, Robin, Tasmanian Tiger ×2, Wolpertinger, Ground Sloth ×2, Australian Kelpie, Thunderfisher, Orange Betta Fish, Poodle | **Grays_777**: Ride-A-Pet Potion |
-| 20:55 | **natka_lalkara**: Matcha Cat (MFR) | **millk_coko**: Copycat (MFR) |
-| 20:55 | **Katarinamartino**: Teddy Bear Friend (M) | **Nova29KaiFam25**: Ride-A-Pet Potion |
-| 20:55 | **yaelthebannana**: Yellow Butterfly ×4, Water Moon Bear ×4 | **xikell**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
