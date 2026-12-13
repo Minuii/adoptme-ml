@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 09:25 UTC by the scrape workflow._
+_Updated 2026-12-13 09:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 09:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 73,668 | 2026-12-13T09:25 |
-| elve | 33 | 85,022 | 2026-12-13T09:25 |
+| amvgg | 33 | 73,850 | 2026-12-13T09:30 |
+| elve | 33 | 85,047 | 2026-12-13T09:30 |
 
-## AMVGG completed trades: 156,702 total
+## AMVGG completed trades: 156,738 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 1,970 |
+| 2026-12-13 | 2,006 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 09:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:25 | **MISCHANYA1890**: Jacobin Pigeon (M), Granny Wolf (M) | **hahatyn2024**: Ride-A-Pet Potion |
-| 09:25 | **raraa_cute61**: Fly-A-Pet Potion, Ride-A-Pet Potion, Reindeer Dragon | **tteokbqkki**: Christmas Pudding Pup |
-| 09:25 | **M1cahsWRLD**: Unicorn ×4 | **Tree092109**: Fly-A-Pet Potion ×2 |
-| 09:25 | **09tz7**: Fly-A-Pet Potion, Pain au Chat | **ssuinzx**: Ride-A-Pet Potion ×2 |
-| 09:25 | **laurent289**: Mrs. Whiskerpips (M), Retired Egg ×5 | **nasttt210**: Pet Handler Pro Certificate |
-| 09:25 | **Sasha_ur3angel**: Cow (NFR), Cow (FR), Cow (R), Peppermint Penguin, Chocolate Chip Bat Dragon (FR), Kangaroo (FR), Siamese Cat (N), Evil Unicorn (FR), 2022 Birthday Cupcake Shoes, Tiny Wings, Candicorn ×3, Polar Bear (R) | **rainthatxx**: Frost Dragon (NFR) |
-| 09:25 | **killerman_xd1**: Reindeer Dragon ×18 | **sedrasabah**: Pig |
-| 09:25 | **HahaTigrica**: Red Sand Dollar (R) | **Moon_Cloud609859**: Reindeer Dragon ×4 |
-| 09:25 | **HahaTigrica**: Chocolate Dutch Guinea Pig | **Moon_Cloud609859**: Reindeer Dragon ×5 |
-| 09:25 | **itz_arabkap**: Turtle (NFR) | **mylifewouldmatter**: Flamingo (R) ×2, Spring Bunny Feet, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 |
-| 09:25 | **xyudrocher666**: Candicorn (R) ×2 | **Laksjsjsns_1233847**: Peppermint Penguin |
-| 09:25 | **L_person21**: Siamese Cat (R), Ride-A-Pet Potion ×2 | **aziatka_247**: Kangaroo (FR), Matcha Cat (FR) |
-| 09:25 | **Liksi0101**: Strawberry Hatchlings, Polar Bear (R), Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate | **RariOfficialll**: Kangaroo (R) |
-| 09:25 | **806abby**: Goose (R) | **cryinginkyoto**: Peppermint Penguin, Munchkin Cat |
-| 09:25 | **abscbngma123456**: Reindeer Dragon ×9 | **yeetimaheadout7**: Ride-A-Pet Potion ×2 |
+| 09:30 | **Vanlyzn26**: Reindeer Dragon ×8 | **mikt88**: Ride-A-Pet Potion ×2 |
+| 09:30 | **Jessicca961**: Ezo Flying Squirrel (N) ×4 | **strwbshortcakie**: Ride-A-Pet Potion |
+| 09:30 | **deadlylifty**: Reindeer Dragon ×3 | **Skygui777**: Ride-A-Pet Potion |
+| 09:30 | **Furryinreallaif**: Crystal Egg ×18 | **Brifer_67**: Ride-A-Pet Potion |
+| 09:30 | **yeetimaheadout7**: Nightmare Owl (MR) | **chefsavvka**: Amami Rabbit (N) ×2, Ride-A-Pet Potion |
+| 09:30 | **xaoichaanx**: Ride-A-Pet Potion | **Rica_Anne123**: Black-Footed Ferret (M) |
+| 09:30 | **iiiPinkyBlossomx**: Crystal Egg ×18 | **GYMIK_3**: Ride-A-Pet Potion |
+| 09:30 | **Desir3dsphinx**: Tilcayo, Strawberry Hatchlings (NR), Reindeer Dragon (MFR), Dragonfruit Fox (MFR) | **Ghxstlyr1n**: Cryptid (FR) |
+| 09:30 | **scvxrss**: Tiny Wings, Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Copycat, Ermine (N) | **wx8zqxx**: Unicorn Horn |
+| 09:30 | **Furryinreallaif**: Ride-A-Pet Potion | **lollolmaq**: Pupcicle, Shadow Dragon Ducky, Peachick |
+| 09:30 | **fox_100l**: Mr. Whiskerpips (MFR), Snow Monkey (N), Arctic Fox, Tortuga de la Isla (R), Hare, Mrs. Whiskerpips (MR) | **sigmaizzmailovvvv2**: Cow (FR) |
+| 09:30 | **GermidOMika**: Ride-A-Pet Potion | **Awte_xx**: Candyfloss Mega Neon Paint |
+| 09:30 | **Pancakes7240**: Rainbow Maker ×2, Cherry-On-Top, Unicorn Horn | **alfieharley1**: Bush Elephant (MFR) |
+| 09:30 | **beth_tam10ALT**: Gummy Guana (M) | **Ffoxy2407**: Snowshoe Hare ×4 |
+| 09:30 | **Nikol24978**: Arctic Reindeer (FR), Turtle (FR) | **Cryptoscutiee**: Cow (NFR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
