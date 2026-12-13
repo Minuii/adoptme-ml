@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 23:31 UTC by the scrape workflow._
+_Updated 2026-12-13 23:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 23:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 105,699 | 2026-12-13T23:30 |
-| elve | 33 | 121,657 | 2026-12-13T23:30 |
+| amvgg | 33 | 106,057 | 2026-12-13T23:40 |
+| elve | 33 | 122,222 | 2026-12-13T23:40 |
 
-## AMVGG completed trades: 161,608 total
+## AMVGG completed trades: 161,638 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 6,876 |
+| 2026-12-13 | 6,906 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 23:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:30 | **rivefran26**: Black-Footed Ferret (M) | **haylie90kmkh**: Little Lamb ×18 |
-| 23:30 | **starswirl_64**: Toy Poodle ×4 | **pwaranoiia**: Ride-A-Pet Potion |
-| 23:30 | **C0PHYAK**: Elephant, Frostbite Cub (MR), Candicorn (FR) ×2, Frost Fury (FR) ×2, Pet Handler Pro Certificate ×2 | **Diec19Nuevec**: Cow (NFR) |
-| 23:30 | **ADOPTME_TRADE596**: Candicorn (MFR), Hare (MFR), Unicorn Backpack | **Giodg2006**: Winged Tiger (MFR) |
-| 23:30 | **adoptmefein0824**: Cow (FR) ×3, Unicorn (MFR) | **llanprolol1**: Haetae (FR) |
-| 23:30 | **puuuurrrraaawww**: T-Rex (NR) | **136t2**: Eco Natural Earth House |
-| 23:30 | **langjsjs**: Zombie Wolf (MR), Pomeranian (MR) | **GrindAccount_N1**: Siamese Cat |
-| 23:30 | **AVAPAWSXO**: Alpaca (FR), Goose (FR), Goose (R) ×3, Mini Pig (FR), Cabbit (FR), Peppermint Penguin (R), Mermicorn (FR), Mermicorn | **mdz_1219**: Giraffe (FR) |
-| 23:30 | **Miss1ng1111**: Kitty Bat (R) | **TxT_mybf**: Ride-A-Pet Potion |
-| 23:30 | **thomasgrey_348**: Harp Seal (MR), Pig (FR), Polar Bear (R) | **chlo333_alt**: Alpaca (FR) |
-| 23:30 | **manucraftyt01tina**: Ride-A-Pet Potion ×5 | **Baldyellowwoman**: Moon Rabbit, Snowball Pet, Zombie Wolf, Bunny Swirl, Lynx, Leviathan |
-| 23:30 | **lildaminii**: Kangaroo (FR) | **realestfrfr7**: Ride-A-Pet Potion ×18 |
-| 23:30 | **foreverforethel**: Strawberry Hatchlings (MFR), Strawberry Hatchlings (N) | **happysack21**: Sugar Axolotl (MFR), Momma Moose (MR), Munchkin Cat (MFR) |
-| 23:30 | **celzieva**: Reindeer Dragon (MFR), Polar Bear (R) | **gimanhii**: Border Collie (FR) |
-| 23:30 | **iaMatthieu1**: Turtle | **deadlydebutante**: Siamese Cat, Fly-A-Pet Potion |
+| 23:40 | **Sameterryy**: Biodome Home | **37Sendi37**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 23:40 | **caswithyg**: Retired Egg ×18 | **maplesinautumn**: Reindeer Dragon |
+| 23:36 | **bffmade**: Munchkin Cat (MFR), Arctic Reindeer (NFR) | **lupsgrl**: Caterpillar (MFR) |
+| 23:36 | **pepyroni**: Chihuahua (M), Dango Penguins | **Baddie_MADDIE71**: Strawberry Hatchlings |
+| 23:36 | **Audreylove209**: Great Pyrenees (M), Snowball Pug (MR), Mummy Spider (M) | **Kozinak_k**: Puffin (NFR) |
+| 23:36 | **amy0383616812**: Pro Ghost Blaster | **BR0OKBLOODPOP**: Paint Sealer ×2 |
+| 23:36 | **Pusheenthexat**: Bunny Swirl (R) | **zinvitt**: Crystal Egg ×17 |
+| 23:36 | **xXxjoongixXx**: Vol. 2 Pets Plus Sticker Pack, Alicorn | **thisisfortrading8**: Ride-A-Pet Potion |
+| 23:36 | **zazacatboy**: Dragonfruit Fox (NFR) | **deceivedbymajorr**: Pig |
+| 23:36 | **yari_rblx**: Giant Panda (FR), Crow (FR), Dalmatian (FR), Border Collie (NFR) | **JerryTheBaddest1**: Giraffe (FR) |
+| 23:36 | **Stvryshi**: Fly-A-Pet Potion | **RollyTroncuePapy**: Haetyphoon (R) |
+| 23:36 | **PriAbbey**: Happy Duckling (M), Clownfish (MFR), Cotton Candy Hat, Blue Cat Ear Headphones | **AZALEA_ThomasYuYu**: Water Rabbit (MFR) |
+| 23:36 | **1111mato**: Cupid Dragon (FR), Ride-A-Pet Potion ×3, Fly-A-Pet Potion, Christmas Pudding Pup (FR), Christmas Pudding Pup (N) | **adoptmegolden93**: Mermicorn (FR) |
+| 23:36 | **Peanutchampion47**: Cryptid (FR) | **otonite7**: Arctic Fox (MFR) |
+| 23:36 | **LuxuryxDxrk**: Sugar Glider (MFR), Red Dutch Guinea Pig (MFR) | **kaibodydump**: Haetae (NFR), Ring-Tailed Lemur (NFR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
