@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 01:31 UTC by the scrape workflow._
+_Updated 2026-12-13 01:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 01:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 57,083 | 2026-12-13T01:30 |
-| elve | 33 | 65,662 | 2026-12-13T01:30 |
+| amvgg | 33 | 57,485 | 2026-12-13T01:40 |
+| elve | 33 | 66,214 | 2026-12-13T01:40 |
 
-## AMVGG completed trades: 155,075 total
+## AMVGG completed trades: 155,096 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 343 |
+| 2026-12-13 | 364 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 01:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:30 | **lolguythe5**: Burger Boots, Mummy Spider (N), Mahi Mahi (N) | **Megabaddiesus2**: Thinking Hat |
-| 01:30 | **Boo_kittykitty**: German Shepherd (MFR), Shark Puppy (R), Red Squirrel (MFR), Rainbow Dragon (NR), Pumpkin Friend (MR), Bunny Swirl (MFR), Cerberus (NFR), Snowball Pug (MFR), Summer Walrus (MR), Chick (NF), Glormy Dolphin (N) | **kaylamicmi**: Cryptid (FR) |
-| 01:30 | **Violet_Moon11AG**: Frost Dragon (FR), Crow (FR), Caelum Cervi (NFR), Tilcayo, Alley Cat (N) | **yeetimaheadout7**: Frost Dragon (NFR) |
-| 01:30 | **Adopteme5312**: Red Dutch Guinea Pig ×4 | **Itme_ving**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×2 |
-| 01:30 | **Megasus112212**: Goat (R), Groundhog (R), Moon Rabbit (N), Banana Hat | **icecreamprincess1001**: Werewolf, Reindeer Dragon |
-| 01:30 | **Eugenia873**: Candicorn, Firefly (NR), Mini Schnauzer (NR) | **sweetlilk64**: Fairy Bat Dragon (FR) |
-| 01:30 | **Yut0Chka**: Black Springer Spaniel (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **1lydanielcaesar**: Border Collie (FR), Highland Cow (M) |
-| 01:30 | **kyltizx**: Choco Penguin (N), Mexican Wolf (M), Cow Calf | **jr26337**: Chihuahua (N) |
-| 01:30 | **036daylan**: Dango Penguins | **linembezx**: Reindeer Dragon ×3 |
-| 01:30 | **ducklfy5**: Marabou Stork, Skele-Rex (R), Halloween White Skeleton Dog, Hovertible, Blue Whale (R) | **iiWaterqxStarqz**: Haetyphoon |
-| 01:30 | **rowdync**: Cryptid (R) | **Xx15Roblox15xX**: Goose (FR), Siamese Cat (FR), Munchkin Cat (FR), Arctic Fox, Ice Cream Cone Hat |
-| 01:30 | **robloxnaomi3**: Pink Scooter | **dojinbestboy**: Paint Sealer ×6 |
-| 01:30 | **lordityy**: Ram | **dojinbestboy**: Leopard Cat ×2 |
-| 01:30 | **hmmhh8**: Haetae (FR), Owlbear (FR), Ram (MFR) | **ysaazik_0**: Frost Phoenix (MFR) ×2, Albino Gorilla (MFR), Slime (MFR), Great Pyrenees (MFR) |
-| 01:30 | **captaincream74**: Sheeeeep (FR), Chihuahua (M), Ride-A-Pet Potion | **zinniiiez**: Spring Bunny Hood, Copycat, Lava Dragon (R) |
+| 01:40 | **RikkaChanKawai**: Ride-A-Pet Potion | **HeroBrind_YT**: Reindeer Dragon ×2 |
+| 01:40 | **Dima_98909**: Strawberry Hatchlings (N), Admin Vision Wings | **marchthenewest**: Goose |
+| 01:40 | **coolsers28**: Strawberry Hatchlings | **Maryha0243**: Golden Lettuce ×3 |
+| 01:40 | **felixdontlovesyou**: Crystal Egg ×18 | **Gabrielle9058**: Ride-A-Pet Potion |
+| 01:40 | **Dilthegoatlewa9**: Turtle (NFR), Cow (R), Cow, Mermicorn, Elephant (FR) ×2, Elephant, Crocodile (R) | **HabibiEzeV2**: Owl (FR) |
+| 01:40 | **Gabrielle9058**: Ride-A-Pet Potion | **5kHxll**: Golden Bone, Kiwi Kiwi |
+| 01:40 | **MistletoeMeg**: Mini Pig (FR), Strawberry Shortcake Bat Dragon (FR) | **Madisonflower512**: Rainbow Maker |
+| 01:40 | **haggynionn**: Ride-A-Pet Potion ×18 | **HabibiEzeV2**: Flamingo (FR) |
+| 01:40 | **dashka_52676**: Black-Footed Ferret (MR), Winged Horse (FR) | **Gabrielle9058**: Pet Handler Pro Certificate |
+| 01:40 | **NoahRift5224**: Ring-Tailed Lemur (MFR) | **ise_0889**: Strawberry Hatchlings (NFR), Strawberry Hatchlings (FR), Strawberry Hatchlings ×2 |
+| 01:35 | **Viper_phyco**: Goat, Ride-A-Pet Potion | **itsnotemilyyyyy**: Giant Anteater |
+| 01:35 | **kitwebs**: Siamese Cat (MFR) | **marchthenewest**: Chocolate Chip Bat Dragon (NFR), Strawberry Hatchlings ×3 |
+| 01:35 | **Broarewesrsrn**: Shark Puppy, African Wild Dog (FR) | **kaylamicmi**: Balloon Unicorn (FR) |
+| 01:35 | **gabolskie**: Goose ×2 | **juanayala1500**: Chocolate Chip Bat Dragon (FR) ×2 |
+| 01:35 | **1x130O**: Kangaroo (NFR) | **vSinscvvxum**: Llama (MFR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
