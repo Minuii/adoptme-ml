@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 05:40 UTC by the scrape workflow._
+_Updated 2026-12-13 05:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 05:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 65,976 | 2026-12-13T05:40 |
-| elve | 33 | 75,830 | 2026-12-13T05:40 |
+| amvgg | 33 | 66,128 | 2026-12-13T05:45 |
+| elve | 33 | 75,860 | 2026-12-13T05:46 |
 
-## AMVGG completed trades: 155,877 total
+## AMVGG completed trades: 155,915 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 1,145 |
+| 2026-12-13 | 1,183 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 05:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:40 | **Itz_Marsie**: Endangered Egg ×3 | **ally_darobloxbudy**: Retired Egg ×3 |
-| 05:40 | **TMDung20**: Ride-A-Pet Potion ×3 | **IsaFire7w73**: Jester Dragon |
-| 05:40 | **HannaMontanasing**: Munchkin Cat (M), Munchkin Cat (MFR) ×3, Chocolate Dutch Guinea Pig (MFR), Strawberry Hatchlings | **Sweetleoxs**: Hot Doggo (MFR) |
-| 05:40 | **psyylips**: Cattuccino (MFR), Purrowl (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Pastelthebunny1**: Cake Friend (MFR) |
-| 05:40 | **boskut12**: Turtle (FR), Ram (MR), Undead Jousting Horse, Shadow Dragon Ducky (MR), Copycat, Burger Bear (NR), Naughty Mistletroll, Pancake Stack | **IidoxxiniI**: Cryptid (FR) |
-| 05:40 | **france11106**: Strawberry Hatchlings ×3, Tortuga de la Isla (R) | **AbstrackDarck**: Cabbit |
-| 05:40 | **bigstar19902**: Reindeer Dragon ×3 | **ZoomUYZoom073**: Ride-A-Pet Potion |
-| 05:40 | **Addmymainpls2332**: Fairy Bat Dragon (FR) | **Mrcatsyz**: Arctic Fox, Toaster Hat, Copycat, Ride-A-Pet Potion ×3 |
-| 05:40 | **dreamingxmaddiee**: Ride-A-Pet Potion | **sadlostbunnie**: Reindeer Dragon ×3 |
-| 05:40 | **aurawlii**: Catte (M) | **fa_yp**: Fly-A-Pet Potion ×6 |
-| 05:40 | **officalyogurt_cherry**: Reindeer Dragon ×4 | **Aibot000222**: Burger Bear (N) |
-| 05:40 | **777sophs**: Crow (NFR), Rainbow Maker, Rain Cloud Hat | **1l9v3_u**: Alpaca (MFR) |
-| 05:40 | **777sophs**: Bush Elephant (MFR), Sakura Spirit (MFR), Siamese Cat (NFR) | **Yourlocalbreadshore**: Crow (NFR) |
-| 05:40 | **Riikka_Takanashiii**: Gingerbread Mansion | **777sophs**: Ride-A-Pet Potion |
-| 05:40 | **gtaumalesgrind**: Reindeer Dragon ×10 | **kinomiunu**: Alley Cat (R), Chicken |
+| 05:45 | **Night_Crow24**: Kiwi Kiwi ×12 | **Bunny_189659**: Ride-A-Pet Potion ×4 |
+| 05:45 | **Inganta07**: Fly-A-Pet Potion ×2, Mummy Spider (N), Budgie Witch (N), Snow Puma (N) | **ADOPT_MN07**: Ballet Swan |
+| 05:45 | **K1teess**: Shrew (MFR) | **hell00kittyy0000**: Llama (MFR), Great Pyrenees (MR), Unicorn Horn, Tiny Wings |
+| 05:45 | **oscarfeo15**: Reindeer Dragon | **ilove_amvgg**: Halloween Slime Mega Neon Paint |
+| 05:45 | **Skrippies**: Scorching Kaijunior | **0n1yAlaina**: Ride-A-Pet Potion ×2 |
+| 05:45 | **Same_bot**: Seabed Creeper, Lunar Moon Bear | **leesoyul11111111**: Ride-A-Pet Potion |
+| 05:45 | **tteokbqkki**: 2021 Uplift Butterfly (M) | **tnychxri**: Toyshop House |
+| 05:45 | **sadlostbunnie**: Reindeer Dragon ×4 | **MissAshantiDiorrr**: Fly-A-Pet Potion |
+| 05:45 | **GabbrietteBechteI**: Goose (R), Jekyll Hydra (FR), Turtle (FR), Dancing Tube Hat, Venus Flytrap Hat, Brain Jar, Duck Floatie, Police Cap, Creator Rattle (Bethink), Starpower Wand, Egg Rattle, Flying Fairy, Security Spotlight ×2, Bunch Of Balloons, Pro Ghost Blaster | **amvggtradingalt9**: Cryptid (FR) |
+| 05:45 | **dreamingxmaddiee**: Pancake Stack | **wraithstorm2010yt**: Reindeer Dragon ×4 |
+| 05:45 | **bigstar19902**: Reindeer Dragon ×3 | **ItsMe_JuneSigh**: Ride-A-Pet Potion |
+| 05:45 | **Baconkingonlyx_x2**: Peppermint Penguin (R), Harp Seal (NR) | **o0Baby_Boy0o**: Alpaca (FR) |
+| 05:45 | **nastaxyilox**: Brown Bear (NR), Rock (MFR), Haetyphoon, Ride-A-Pet Potion ×3 | **Sasha_6813**: Kangaroo (FR) |
+| 05:45 | **Baldyellowwoman**: Cow (N), Irish Water Spaniel, Tiny Wings | **xyza_starsmonica**: Copycat (MFR), Ride-A-Pet Potion |
+| 05:45 | **VibingMelly**: Rainbow Maker ×2, Cow (NFR), Mini Pig (R), Caterpillar (R), Spring Bunny Feet | **0vjake**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
