@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 12:16 UTC by the scrape workflow._
+_Updated 2026-12-13 12:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 12:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 80,009 | 2026-12-13T12:15 |
-| elve | 33 | 92,216 | 2026-12-13T12:16 |
+| amvgg | 33 | 80,372 | 2026-12-13T12:25 |
+| elve | 33 | 92,759 | 2026-12-13T12:25 |
 
-## AMVGG completed trades: 157,571 total
+## AMVGG completed trades: 157,604 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 2,839 |
+| 2026-12-13 | 2,872 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 12:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:15 | **Ipadbetty**: Fly-A-Pet Potion | **Popa_love40**: Harp Seal |
-| 12:15 | **Vanlyzn26**: Reindeer Dragon ×5 | **Icantplayonmymain00**: Ride-A-Pet Potion |
-| 12:15 | **AKI10PLAY**: Ride-A-Pet Potion | **cheese_swirlli**: Pom Pom Lemming (M) |
-| 12:15 | **AKI10PLAY**: Pet Handler Pro Certificate, Ride-A-Pet Potion | **Divarase1**: Snowshoe Hare (M) |
-| 12:15 | **foreverforethel**: Fairy Bat Dragon (NFR) | **robloxkid051112**: Cow (FR), Fairy Bat Dragon (R), Owlbear (R), Dragonfruit Fox |
-| 12:15 | **Vanlyzn26**: Reindeer Dragon ×10 | **Sleepy_Sonya112**: Ride-A-Pet Potion ×2 |
-| 12:15 | **wx8zqxx**: Turtle (FR) | **isabelle757683**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×10 |
-| 12:15 | **Dewin073**: Gingerbread Mansion, Paint Sealer | **Renn112218**: Reindeer Dragon |
-| 12:15 | **V4MPIR3_001**: Puffer Fish (R) | **V4MP1R_G0TH**: Chicken |
-| 12:15 | **qqwwezxx**: Crystal Egg ×2 | **TBHEmelie**: Skelicorn |
-| 12:15 | **TheRataYTQueso2**: Strawberry Hatchlings ×5, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Sofia7432b**: Turtle (NFR) |
-| 12:15 | **arrianaxq34**: Peachick, Patchy Bear | **nicornejaun**: Snowball Pug |
-| 12:15 | **Molopa5**: Turtle (NFR) | **towerlove_gg**: Goose (FR), Spring Bunny Feet, Bready Necklace, Crystal Egg ×12 |
-| 12:15 | **Stopan820**: Cake Friend (R) | **Aexelles**: Ride-A-Pet Potion |
-| 12:15 | **henrissy0**: Reindeer Dragon ×3 | **Juksa1218**: Ride-A-Pet Potion |
+| 12:20 | **LoriDreamy123**: Hedgehog (FR), Hedgehog (R), Strawberry Shortcake Bat Dragon (FR) ×3, Siamese Cat, Flamingo (R), Sugar Glider, Fairy Bat Dragon (F), Jellyfish (R), Ride-A-Pet Potion ×2 | **selldf323232**: Giraffe (FR) |
+| 12:20 | **NOBODYknows_1100**: Strawberry Hatchlings (R), Fly-A-Pet Potion | **rheiven14**: Munchkin Cat (R) |
+| 12:20 | **Tree092109**: Reindeer Dragon (NFR), Reindeer Dragon (N), Reindeer Dragon ×8 | **iispvv**: Strawberry Hatchlings (FR) |
+| 12:20 | **bad_boss1235**: Reindeer Dragon ×16, Gingerbread Reindeer ×2 | **Lana_339**: Green Butterfly, Ride-A-Pet Potion ×4 |
+| 12:20 | **rayofsunsean**: Ride-A-Pet Potion | **OG_Kylen44840**: Hooray ×6 |
+| 12:20 | **66Apocriptix66**: 2D Kitty | **laksus_22**: Ride-A-Pet Potion |
+| 12:20 | **darkgoddess13**: Samoyed (NR) | **fewwral_sing**: Ride-A-Pet Potion |
+| 12:20 | **laksus_22**: Drake, Persian Cat (N), Clockwork Mouse | **kraket127**: Ride-A-Pet Potion |
+| 12:20 | **nessty_m**: Shadow Dragon Ducky (N) | **hillpis88**: Ride-A-Pet Potion |
+| 12:20 | **makaka_girls0**: Dancing Dragon (R), Golden Egg ×2 | **camillanygord**: Christmas Pudding Pup |
+| 12:20 | **Slushyunicorn0**: Field Mouse (NFR), Kangaroo (FR), Matcha Cat | **Dima_98909**: Winged Tiger (NFR) |
+| 12:20 | **ZoeMicro5874**: Reindeer Dragon ×8 | **Jenny20804**: Fly-A-Pet Potion |
+| 12:20 | **lockefoo**: Candicorn (FR), Albino Monkey (FR) ×2, Elephant (FR) ×2, Grim Dragon (R), Candicorn, Elephant ×2, Lion (FR), Crocodile (R), Strawberry Tortle, Shark Puppy (R), Pig (R), Arctic Fox (FR), Arctic Fox (R), Lion Cub (FR), Unicorn Horn | **ZOliverTurboz**: Frost Dragon (FR) |
+| 12:20 | **Aleksandra10915**: Rose Dragon (FR) | **Yupiterd**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion |
+| 12:20 | **Aliks201035**: Corgi (M), Ginger Cat (M) ×2, Black-Footed Ferret (M) | **svetap112233**: Ride-A-Pet Potion ×4 |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
