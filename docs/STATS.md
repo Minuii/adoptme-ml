@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 11:56 UTC by the scrape workflow._
+_Updated 2026-12-13 12:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 11:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 79,271 | 2026-12-13T11:55 |
-| elve | 33 | 91,400 | 2026-12-13T11:55 |
+| amvgg | 33 | 79,445 | 2026-12-13T12:00 |
+| elve | 33 | 91,459 | 2026-12-13T12:01 |
 
-## AMVGG completed trades: 157,450 total
+## AMVGG completed trades: 157,487 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 2,718 |
+| 2026-12-13 | 2,755 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 11:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:51 | **00099hh1**: Cow (R) | **Milkis23706**: Turtle (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 |
-| 11:51 | **taisia1q**: Three Blind Mice (NR) | **FieryS0ul**: Ride-A-Pet Potion |
-| 11:51 | **nuceho**: Fly-A-Pet Potion | **deadlylifty**: Pet Handler Pro Certificate |
-| 11:51 | **tallulahrosedayxx**: Aestus (N), Ride-A-Pet Potion ×2 | **Ryanissocool182**: Strawberry Hatchlings |
-| 11:51 | **girafficus897**: Peppermint Penguin (NFR), Albino Bat (NFR), Llama (R), Ring-Tailed Lemur, Fly-A-Pet Potion | **FishandChipsQwQ**: Haetae (FR) |
-| 11:51 | **z0z_ez**: Frost Dragon (NFR) | **Annieimnida123go**: African Wild Dog (NFR) |
-| 11:51 | **180TB**: Reindeer Dragon ×7 | **timurstar67**: Fly-A-Pet Potion |
-| 11:51 | **myipdk**: Diamond Hummingbird (MFR), Polar Bear, Pet Handler Pro Certificate | **atracttion**: Cryptid |
-| 11:51 | **Icnobbadisalt**: Flamingo (FR) | **Anxelikup**: Fly-A-Pet Potion ×11 |
-| 11:51 | **jatinrawat12**: Peppermint Penguin | **Lda280**: Fly-A-Pet Potion ×17 |
-| 11:51 | **egxdwow**: Reindeer Dragon | **the6thbaby**: Crystal Egg ×17 |
-| 11:51 | **bebebeiv**: Fly-A-Pet Potion ×12, Pet Handler Pro Certificate ×5 | **krxvretaq**: Peppermint Penguin (R) |
-| 11:51 | **austin_1230003**: Irish Water Spaniel (NFR), Phantom Dragon (NFR), Nessie (FR), Crocodile, Rain Cloud Hat, Border Collie (FR), Chocolate Dutch Guinea Pig (N) | **obviixcerys**: Turtle (MFR) |
-| 11:51 | **Bubbly_HappyLife**: Reindeer Dragon (MFR), Ride-A-Pet Potion | **blue_iceygirl1**: Meerkat (NFR) |
-| 11:51 | **Helper_dod**: Winged Tiger (FR) | **TradewithSR**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 |
+| 12:00 | **Zlota_Sofa**: Ride-A-Pet Potion | **no_namebns06**: Pom Pom Lemming (M) |
+| 12:00 | **Ch3ryl2021**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion | **PONYYY008**: Black Macaque (MFR) |
+| 12:00 | **gamereldark_YT**: Snow Leopard (N), Alicorn | **Icantplayonmymain00**: Ride-A-Pet Potion |
+| 12:00 | **Rpvsophia**: Propeller Hat, Back Taco, Milk Choccybunny (N) | **macncheez_playz**: Ezo Flying Squirrel (MR) |
+| 12:00 | **oooooo_12456748**: Turtle (FR) ×2, Siamese Cat (R) | **Dlya_amvgg**: Cow (NFR) |
+| 12:00 | **Russian_pepa12780**: Jiggly Jerboa (M), Cocoadile (M) | **nasttt210**: Ride-A-Pet Potion |
+| 12:00 | **PolinaCatLoveRoblox**: Fly-A-Pet Potion | **violencesoul**: Sailor Cap |
+| 12:00 | **kuwixss**: Ermine (N) ×2 | **olik_2305**: Reindeer Dragon ×3 |
+| 12:00 | **Vanlyzn26**: Reindeer Dragon ×5 | **Renn112218**: Ride-A-Pet Potion |
+| 12:00 | **ayethay**: Cow (FR) ×2, Hedgehog (FR), Frost Unicorn (NR), Werewolf (NFR), Zombie Wolf (M), Happy Duckling (MFR), Dragonfruit Fox (N), Pig | **AvaCometfish961**: Frost Dragon (FR) |
+| 12:00 | **wolfje901234**: Mermicorn (NFR), German Shepherd (MFR) | **sedrasabah**: Arctic Reindeer (NFR) |
+| 12:00 | **Keona_Zoy**: Reindeer Dragon ×18 | **hukiss_i**: Copycat |
+| 12:00 | **Selma5510**: Star Sunglasses | **4AdrianaJensen**: Royal Fairytale Egg, Purrowl, Tealwood Monster (R) |
+| 12:00 | **remona223**: Cactus Friend (M), Ride-A-Pet Potion | **SR082314**: 2022 Birthday Cupcake Shoes |
+| 12:00 | **FiresMiress**: Black Chow-Chow ×2 | **svetap112233**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
