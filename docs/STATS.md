@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 06:11 UTC by the scrape workflow._
+_Updated 2026-12-13 06:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 06:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 66,911 | 2026-12-13T06:11 |
-| elve | 33 | 77,039 | 2026-12-13T06:10 |
+| amvgg | 33 | 67,086 | 2026-12-13T06:15 |
+| elve | 33 | 77,085 | 2026-12-13T06:16 |
 
-## AMVGG completed trades: 155,996 total
+## AMVGG completed trades: 156,001 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 1,264 |
+| 2026-12-13 | 1,269 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,6 +39,11 @@ _Updated 2026-12-13 06:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:15 | **adoptmeholderboang**: Evil Unicorn (FR), Cow (NFR), Mini Pig (FR), Cow (FR), Ice Cream Cone Hat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **meowieboogie**: Frost Dragon (FR) |
+| 06:15 | **Drxg0n_Slxsh**: Chihuahua ×9 | **Kxxxkx782**: Unfortunate Eyelashes |
+| 06:15 | **altmityanitsa**: Siamese Cat (FR), Munchkin Cat (R) | **BR4Y4N1027**: Peppermint Penguin (FR) |
+| 06:15 | **vrpcy**: Panda (NFR) | **Lunathegreek**: Ride-A-Pet Potion ×4 |
+| 06:15 | **Mrcatsyz**: Spinosaurus (MFR), Pig (FR), King Bee (NFR), Unicorn | **josuecres16**: Cow (FR) |
 | 06:11 | **zxcworty1**: Ballet Swan (R), Goldhorn (R), Lava Dragon (R), Ice Moth Dragon (R), Snowshoe Hare (N), Kitty Bat, Crystal Egg ×2 | **Yochi_GC**: Strawberry Hatchlings |
 | 06:11 | **DanielgamerXD125**: Cow (NFR), Cow (FR), Turtle (FR), Candicorn, English Sheepdog (M), Crocodile (FR), Pig (R), Pink Cat (FR), Arctic Fox (FR), Unicorn (NFR) | **FoxyChanU3U**: Owl (FR) |
 | 06:11 | **xsagekillers**: Reindeer Dragon ×6 | **LxxsaRobox**: Fly-A-Pet Potion |
@@ -49,11 +54,6 @@ _Updated 2026-12-13 06:11 UTC by the scrape workflow._
 | 06:11 | **seiki094**: Werewolf (FR) | **kenzuhie**: Fly-A-Pet Potion ×9 |
 | 06:11 | **bigstar19902**: Reindeer Dragon ×4 | **archi_chozza**: Ride-A-Pet Potion |
 | 06:11 | **Kooprxz44**: Peppermint Penguin (MFR), Candy Cannon, Munchkin Cat (R) | **jypit0410j**: Shadow Dragon (FR) |
-| 06:11 | **Lola242532**: Arctic Fox (R) | **nikysha009**: Ride-A-Pet Potion ×8 |
-| 06:11 | **AutoHasRisen**: Fly-A-Pet Potion ×10 | **wx8zqxx**: Kangaroo (FR) |
-| 06:11 | **doggytoinfinitepro**: Cryptid, Cryptid (FR), Angel Wings | **BlxeyStxrs**: Strawberry Shortcake Bat Dragon (FR), Rainbow Maker ×2, Unicorn Horn ×3 |
-| 06:11 | **Drxg0n_Slxsh**: Mochi Meow ×11 | **C0mbin4ti0n**: Ride-A-Pet Potion |
-| 06:11 | **Qwerty6766721**: Pet Handler Pro Certificate | **123Itz_Charlotte**: Onza (MR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
