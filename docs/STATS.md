@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 21:40 UTC by the scrape workflow._
+_Updated 2026-12-13 21:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 21:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 101,702 | 2026-12-13T21:40 |
-| elve | 33 | 116,798 | 2026-12-13T21:40 |
+| amvgg | 33 | 101,894 | 2026-12-13T21:45 |
+| elve | 33 | 116,848 | 2026-12-13T21:46 |
 
-## AMVGG completed trades: 161,099 total
+## AMVGG completed trades: 161,123 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 6,367 |
+| 2026-12-13 | 6,391 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 21:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:40 | **rodriiiii_xd**: Chocolate Chip Bat Dragon (FR) | **He110k1ttyl0ve**: Peppermint Penguin (FR) |
-| 21:40 | **kaylamicmi**: Goose (FR), Alpaca (FR), Tiny Wings ×2, Shark Puppy (R), Spring Bunny Hood, Platypus, Gorilla (MR) | **krishbubbo**: Candicorn (MFR) |
-| 21:40 | **AutoHasRisen**: Giraffe (FR) ×2, Parrot (FR) ×2, Parrot (NFR), Evil Unicorn (FR) | **shambiki**: Giant Panda (NFR), Undead Jousting Horse (MFR), Strawberry Shortcake Bat Dragon (MFR), Undead Jousting Horse (NFR), Albino Monkey (MFR) |
-| 21:40 | **J3LLY4H0LDer**: Monkey (FR), Tegu ×2, Sado Mole, Ant (N) ×2, Velociraptor, Tree Frog, Triceratops, Electric Hornet ×2, Rubber Ducky ×7 | **Seppi_Xp**: Ride-A-Pet Potion |
-| 21:40 | **ilky_1**: Lion Cub (MFR), Amami Rabbit (M), Ghost Wolf (M) | **sleepy_s0ren**: Haetae (FR) |
-| 21:40 | **SanKonChia**: Reindeer Dragon ×8 | **FoxDemon676**: Fly-A-Pet Potion |
-| 21:40 | **Great_Peachy**: Caelum Cervi, Christmas Pudding Pup | **lucianobond007**: Emperor Gorilla (FR) |
-| 21:40 | **altforamvgg_x**: Easter 2020 Egg | **SantaniyxRBLX**: Ride-A-Pet Potion |
-| 21:40 | **kumyky844**: Reindeer Dragon ×6 | **kitty_incula4**: Fly-A-Pet Potion |
-| 21:40 | **alvaro240500**: Ride-A-Pet Potion ×4 | **Heartz4_alizee**: Field Mouse |
-| 21:40 | **leslie89713**: Fly-A-Pet Potion, Ride-A-Pet Potion, Ghost | **Axelbsyt**: Happy Clam |
-| 21:40 | **Adoptmeyay677667**: Rain Cloud Hat | **x30lyxkt**: Strawberry Hatchlings ×2 |
-| 21:40 | **crazyfluffywarrior27**: Ride-A-Pet Potion ×6, Ballet Swan | **kris_200812h**: Frostclaw (MFR) |
-| 21:40 | **Angel816288**: Ezo Flying Squirrel (M) | **Sofiii275**: Fly-A-Pet Potion |
-| 21:40 | **448cyn844**: Patchy Bear (M), Tegu (M) | **Adoptme2286700**: Ride-A-Pet Potion |
+| 21:45 | **Cheoeden**: Crimson Cape ×4, Three Blind Mice | **yaelthebannana**: Little Lamb ×4 |
+| 21:45 | **bigSISbKA2003**: Grim Dragon (FR), Frostbite Bear | **elpepexunu0**: Fairy Bat Dragon (FR) |
+| 21:45 | **Sigmas_babygirl**: Ballet Swan (MFR) | **Cute_CocoMouse**: Arctic Fox (MFR) |
+| 21:45 | **Swimguwin**: Reindeer Dragon ×2 | **onabananas**: Ride-A-Pet Potion |
+| 21:45 | **ddff_j**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **Akemi_Okamura18**: Hedgehog (FR) |
+| 21:45 | **cxrlos_tungsaur**: Pinkypillar ×2, Clumpty, Ms. Muffet, Gecko Ducky | **Guizlen_xD**: Love Letter |
+| 21:45 | **Allndra79**: Jellyfish (MFR), Tiny Wings | **Iheartwho9**: Giant Panda (FR) |
+| 21:45 | **Jimmyfish350**: Cupid Dragon (R), Chocolate Dutch Guinea Pig, Banana Hat, Blue Cat Ear Headphones, Glider | **buymyoutfitpls**: Shark Puppy (FR) |
+| 21:45 | **serspect**: Ride-A-Pet Potion | **Umbry_FoxX**: Crystal Egg ×18 |
+| 21:45 | **098kenju**: Snowball Pug (MFR), Red Fox (MFR), Red Panda (MFR), Gecko (MFR), Partridge (MFR), Pudding Cat (MFR), Stitches (MFR), King Bee (NFR) | **Iheartwho9**: Strawberry Hatchlings (NFR) |
+| 21:45 | **francii123417**: Hot Doggo (R), Mermicorn (R), Tortoiseshell Guinea Pig | **crazyfluffywarrior27**: Rainbow Maker |
+| 21:45 | **Diablita_kunxd20**: Arctic Fox (R) | **xjjdbsjaks**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×2 |
+| 21:45 | **caxar_ok2351**: Ring-Tailed Lemur (MFR), Red Dutch Guinea Pig (R), Admin Abuse Egg, Winged Horse Sticker, Turtle Sticker, Dalmatian Sticker, Sledding Penguin Sticker, Christmas Dog Sticker | **N0ELSV1BE**: Kangaroo (MFR) |
+| 21:45 | **wxhappy**: Ezo Flying Squirrel ×18 | **jam_bam10**: Reindeer Dragon |
+| 21:45 | **SanKonChia**: Reindeer Dragon ×12 | **GOPNIK_05055**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
