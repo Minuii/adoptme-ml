@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 00:11 UTC by the scrape workflow._
+_Updated 2026-12-13 00:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 00:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 53,947 | 2026-12-13T00:11 |
-| elve | 33 | 62,530 | 2026-12-13T00:10 |
+| amvgg | 33 | 54,132 | 2026-12-13T00:15 |
+| elve | 33 | 62,577 | 2026-12-13T00:16 |
 
-## AMVGG completed trades: 154,784 total
+## AMVGG completed trades: 154,834 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 52 |
+| 2026-12-13 | 102 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 00:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:11 | **kky9051**: Ride-A-Pet Potion ×2 | **CuentaFake_84**: Llama (R) |
-| 00:11 | **surfbcard**: Ride-A-Pet Potion | **Likqissq**: Sushi Penguin |
-| 00:11 | **lunarodlox38**: Reindeer Dragon, Cattuccino (N) | **AvokadoJFKfanat**: Ride-A-Pet Potion |
-| 00:11 | **lolojojo10o**: Turtle (FR), Ram (MFR), Chocolate Dutch Guinea Pig (MFR) | **santrababaaa**: Ballet Swan (MR) |
-| 00:11 | **Fourcast008**: Dragonfruit Fox (MFR), Tuxedo Cat (MFR), Ghost Dog (MFR), S'mores Raccoon (MFR), Puffer Fish (MFR), Ride-A-Pet Potion, Red Sand Dollar (MFR) | **l0vinqxlukee**: Candicorn (MFR) |
-| 00:11 | **abdoosaad**: Candicorn | **121bannafreeicecream**: Pupcicle (M), Polar Bear (FR), Rooster (N), Chihuahua (N), Malaysian Tapir (N), Chihuahua ×3, Ride-A-Pet Potion |
-| 00:11 | **LyraFusion**: Crystal Egg ×11 | **riceb4II**: Cake Friend |
-| 00:11 | **Bravo_Avocado**: Goose (NFR) ×2, Cow (NFR) ×2, Cabbit (NFR), Turtle (NFR), Spring Bunny Hood | **xSolarEcllipse**: Balloon Unicorn (NFR) |
-| 00:11 | **Emberlight_Warriors**: Tortoiseshell Guinea Pig | **deadpo0l293**: Strawberry Hatchlings |
-| 00:11 | **usingforamvgg44**: Crystal Egg ×3, Admin Abuse Egg ×2 | **HeartsForEli_1406**: Stygian Hang Glider |
-| 00:11 | **Coolvaleriafast13**: Ride-A-Pet Potion ×2 | **El_t1ntero**: Pom Pom Lemming (M) |
-| 00:11 | **yusokini25**: Cow (FR) | **ratpuppy3339**: Giant Anteater (NR) |
-| 00:11 | **Saji_Ls**: Chihuahua ×6 | **jxylvvvvvv**: Ride-A-Pet Potion |
-| 00:11 | **NNansnsmsjcndn**: Cow (FR), Moose Calf (N), Jeff's Nametag, Ride-A-Pet Potion ×2 | **ALISHAOOOOO4**: Mermicorn (FR), Border Collie (R), Sakura Spirit (R) |
-| 00:11 | **PugpunterZev**: Alpaca (NFR), Spring Bunny Hood | **corvet20000**: Goose (FR), Cow (FR), Turtle (FR) ×2 |
+| 00:15 | **VitzVabulous**: Arctic Fox (FR), Fly-A-Pet Potion ×3 | **krak_20**: Crocodile (FR) |
+| 00:15 | **OceanXSeas_YT**: Honey, Retired Egg ×3, Admin Abuse Egg | **dreampuppy8160**: Rose Quartz Glow Mega Neon Paint |
+| 00:15 | **XxSorvetyxX**: Mini Pig, Mermicorn (R) | **Julia433_01**: 2022 Birthday Cake, Candicorn (R), Peppermint Penguin (R) |
+| 00:15 | **elchris2008**: Haetae (FR), Kangaroo (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **leila_adm**: Parrot (FR) |
+| 00:15 | **syavcas**: Mochi Meow ×5, Tealwood Monster ×5 | **El_t1ntero**: Ride-A-Pet Potion |
+| 00:15 | **jellyous194**: Fly-A-Pet Potion ×2 | **itadoriyuuji_777**: Meerkat |
+| 00:15 | **rvisun**: Strawberry Hatchlings | **gatuna14586**: Fly-A-Pet Potion ×5 |
+| 00:15 | **elproXD_7v7**: Hooray ×10 | **shokaatt**: Ride-A-Pet Potion ×2 |
+| 00:15 | **syavcas**: Huntsman Robin ×6, Scarecrow Crow | **El_t1ntero**: Ride-A-Pet Potion |
+| 00:15 | **alles_sammy123**: Burger Bear, Stygian Owl (N) | **cat_cheek158**: Ride-A-Pet Potion |
+| 00:15 | **Kaaliyah567**: Strawberry Shortcake Bat Dragon (FR), Fallow Deer (FR) | **xV3x4**: Arctic Reindeer (FR) |
+| 00:15 | **Elik_402**: Harp Seal | **nayenrs**: Fly-A-Pet Potion |
+| 00:15 | **RealRexCrewHHQ709**: Ride-A-Pet Potion ×2 | **MagnerVancini**: Reindeer Dragon ×4 |
+| 00:15 | **Quizzaff**: Cow (FR), Bunny (M) | **Cappy_Baraht**: Cabbit (FR) |
+| 00:15 | **vh4ampia**: Strawberry Hatchlings ×5, Green Butterfly (MFR), Puffer Fish (MFR), Harp Seal (NR), Bat Wings | **lildaminii**: Cryptid (FR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
