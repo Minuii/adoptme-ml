@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 05:56 UTC by the scrape workflow._
+_Updated 2026-12-13 06:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 05:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 66,451 | 2026-12-13T05:55 |
-| elve | 33 | 76,381 | 2026-12-13T05:55 |
+| amvgg | 33 | 66,609 | 2026-12-13T06:00 |
+| elve | 33 | 76,423 | 2026-12-13T06:01 |
 
-## AMVGG completed trades: 155,916 total
+## AMVGG completed trades: 155,954 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 1,184 |
+| 2026-12-13 | 1,222 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 05:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:55 | **Microvains**: Fly-A-Pet Potion ×3 | **archivebni**: Spinosaurus (NFR) |
-| 05:45 | **Night_Crow24**: Kiwi Kiwi ×12 | **Bunny_189659**: Ride-A-Pet Potion ×4 |
-| 05:45 | **Inganta07**: Fly-A-Pet Potion ×2, Mummy Spider (N), Budgie Witch (N), Snow Puma (N) | **ADOPT_MN07**: Ballet Swan |
-| 05:45 | **K1teess**: Shrew (MFR) | **hell00kittyy0000**: Llama (MFR), Great Pyrenees (MR), Unicorn Horn, Tiny Wings |
-| 05:45 | **oscarfeo15**: Reindeer Dragon | **ilove_amvgg**: Halloween Slime Mega Neon Paint |
-| 05:45 | **Skrippies**: Scorching Kaijunior | **0n1yAlaina**: Ride-A-Pet Potion ×2 |
-| 05:45 | **Same_bot**: Seabed Creeper, Lunar Moon Bear | **leesoyul11111111**: Ride-A-Pet Potion |
-| 05:45 | **tteokbqkki**: 2021 Uplift Butterfly (M) | **tnychxri**: Toyshop House |
-| 05:45 | **sadlostbunnie**: Reindeer Dragon ×4 | **MissAshantiDiorrr**: Fly-A-Pet Potion |
-| 05:45 | **GabbrietteBechteI**: Goose (R), Jekyll Hydra (FR), Turtle (FR), Dancing Tube Hat, Venus Flytrap Hat, Brain Jar, Duck Floatie, Police Cap, Creator Rattle (Bethink), Starpower Wand, Egg Rattle, Flying Fairy, Security Spotlight ×2, Bunch Of Balloons, Pro Ghost Blaster | **amvggtradingalt9**: Cryptid (FR) |
-| 05:45 | **dreamingxmaddiee**: Pancake Stack | **wraithstorm2010yt**: Reindeer Dragon ×4 |
-| 05:45 | **bigstar19902**: Reindeer Dragon ×3 | **ItsMe_JuneSigh**: Ride-A-Pet Potion |
-| 05:45 | **Baconkingonlyx_x2**: Peppermint Penguin (R), Harp Seal (NR) | **o0Baby_Boy0o**: Alpaca (FR) |
-| 05:45 | **nastaxyilox**: Brown Bear (NR), Rock (MFR), Haetyphoon, Ride-A-Pet Potion ×3 | **Sasha_6813**: Kangaroo (FR) |
-| 05:45 | **Baldyellowwoman**: Cow (N), Irish Water Spaniel, Tiny Wings | **xyza_starsmonica**: Copycat (MFR), Ride-A-Pet Potion |
+| 06:00 | **moss_official2**: Siamese Cat, Ghost Bunny, Lynx, Blossom Snake, Cattuccino (N), Stray Cat Dragon (N) | **Yochi_GC**: Tilcayo, Strawberry Hatchlings |
+| 06:00 | **rikiiuniverse**: Flamingo (NFR) | **SierraPlayzADM**: Candicorn (NFR), Dodo (MFR) |
+| 06:00 | **NeLiza19926**: Biodome Home, Vol. 2 Pets Plus Sticker Pack, Maneki-Neko, Ermine (N), Nightmare Owl, Admin Abuse Egg ×2 | **coo356ges**: Matcha Cat |
+| 06:00 | **muniradypa**: Chihuahua ×3 | **Soscauce**: Ride-A-Pet Potion |
+| 06:00 | **Kalamoutianos**: Siamese Cat (FR), Peppermint Penguin (FR), Chocolate Dutch Guinea Pig (N) | **CrankyCrowx**: Flamingo (NR) |
+| 06:00 | **Awawasjja**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×4 | **C0xrbin**: 2022 Birthday Party Hat |
+| 06:00 | **eniaska_4**: Flash Weasel | **AcuteRasberry**: Bunny Swirl, Shiver Wolf, Rock Pigeon, Purrowl, Amami Rabbit, Stitches |
+| 06:00 | **Boiledfoott**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×7 | **DoughnutDucks**: Jousting Horse (NFR) |
+| 06:00 | **Bravo_Avocado**: Unicorn Horn, Rain Cloud Hat, Spring Bunny Hood | **Froggyy227**: Hot Doggo (FR) |
+| 06:00 | **Dxlos_Ts**: Arctic Reindeer (FR) | **Poor_2rich20267**: Fairy Bat Dragon (FR), Siamese Cat (R), Ride-A-Pet Potion, Capybara |
+| 06:00 | **natfrmct**: Fly-A-Pet Potion | **mereline178**: Pet Handler Pro Certificate |
+| 06:00 | **flower_1851**: Fly-A-Pet Potion ×10 | **C0xrbin**: Kangaroo (FR) |
+| 06:00 | **robloxer_3614**: Rodeo Bull | **Tottenhamnw**: Moonpine |
+| 06:00 | **jurenemarj**: Stray Cat Dragon ×8 | **EMITO_CRACK**: Ride-A-Pet Potion |
+| 06:00 | **qwutrs**: Haetae (FR), Goose (FR), Fly-A-Pet Potion ×2 | **poor_trichadm**: Parrot (FR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
