@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 16:26 UTC by the scrape workflow._
+_Updated 2026-12-13 16:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 16:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 89,472 | 2026-12-13T16:25 |
-| elve | 33 | 102,929 | 2026-12-13T16:25 |
+| amvgg | 33 | 89,655 | 2026-12-13T16:30 |
+| elve | 33 | 102,947 | 2026-12-13T16:30 |
 
-## AMVGG completed trades: 159,077 total
+## AMVGG completed trades: 159,105 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 4,345 |
+| 2026-12-13 | 4,373 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 16:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:25 | **Alana2K201**: Quokka (NR), Rainbow Dragon (R), Catte, Sushi Penguin | **Iluvfoodsm097**: Strawberry Hatchlings |
-| 16:25 | **darjkpi**: Tree Sasquatch, Sneak Weasel, Ghostly Cat, Lionfish, Angus Calf, Evil Chickatrice, Gingerbread Mouse, Sunflower Friend, Ghost Chick, Clementine Owl | **getsdar**: Ride-A-Pet Potion |
-| 16:25 | **elproXD_7v7**: Ride-A-Pet Potion ×5 | **love_ponnl**: Copycat |
-| 16:25 | **Kerim2010game**: Jellyfish (FR) | **lu_veekby**: Sea Slug, Fly-A-Pet Potion |
-| 16:25 | **unicornrain13_3**: Reindeer Dragon ×9 | **ThlsAItAccount**: Fly-A-Pet Potion |
-| 16:25 | **Lynikkswqs**: Ride-A-Pet Potion | **viy6y**: Reindeer Dragon ×2 |
-| 16:25 | **tigrenokT8**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×2 | **Slenderinkaqka**: Elephant |
-| 16:25 | **Laurinha_cake**: Jester Dragon (NR), Naughty Mistletroll (NFR), Count Slothula (N), Magic House Door, Momma Moose, Frozen Penguin (N) | **Jemmajustslayy**: Candicorn, Mini Schnauzer (NFR), Alley Cat (R), Ice Cream Hermit Crab, Ram |
-| 16:25 | **lera5132**: Ride-A-Pet Potion ×8 | **dina257244**: Strawberry Hatchlings |
-| 16:25 | **astra_ww8**: Arctic Reindeer (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion, Harp Seal | **Jariannydaisyunicorn**: Evil Unicorn (FR) |
-| 16:21 | **08catman07**: Papa Moose (N), Groundhog (NFR), Lava Dragon (F) | **hhhauntedddd**: Moose Calf (MFR) |
-| 16:21 | **keiiwwq**: Burger Bear (N) | **08catman07**: Ride-A-Pet Potion ×2 |
-| 16:21 | **beluga123_Y**: Scarebear (MFR), Grim Dragon (FR) | **Aquatic_Cor**: Chocolate Chip Bat Dragon (FR) |
-| 16:21 | **alipolinax**: Golden Hummingbird (R), Skelicorn (N) | **so_funnylike**: Ride-A-Pet Potion |
-| 16:21 | **seolgicat**: Boohoo (M), Grinmoire | **ILYUKHA_200**: Ride-A-Pet Potion |
+| 16:30 | **Ethtown123**: Arctic Reindeer (MFR), Copycat (NR) | **Anastasika_agent**: African Wild Dog (FR), Fairy Bat Dragon (MFR) |
+| 16:30 | **ugl4st3phan**: Peacock, Dragonfly | **vika_4kafili**: Ride-A-Pet Potion |
+| 16:30 | **str4lvvnie**: Zebra, Donkey ×2, Poodle ×2, Dog ×2, Mouse ×3, Ant ×5 | **eunice_mahlovess**: Alicorn |
+| 16:30 | **Lamidw27**: Fleur De Ice | **Ryuchoaa**: Crystal Egg ×5 |
+| 16:30 | **salememitskiano**: Puptune (MR) | **Awhxxkyy**: Ride-A-Pet Potion, Dango Penguins (R), Dango Penguins, Dragonfruit Fox, Chocolate Dutch Guinea Pig |
+| 16:30 | **sun1zzzo**: Badger ×6, Corgi ×7, Evil Basilisk, Basilisk, Wyvern ×2 | **leeeww47**: Ride-A-Pet Potion |
+| 16:30 | **lalafan966**: Peppermint Penguin (NFR), Sushi Penguin (MFR), Arctic Fox (FR) | **little_lady140**: Alpaca (NFR), Aurora Fox (NFR), Ride-A-Pet Potion ×2 |
+| 16:30 | **lera_573038**: Fly-A-Pet Potion, Malaysian Tapir | **leeeww47**: Ride-A-Pet Potion ×2 |
+| 16:30 | **MEL1TTIN**: Werewolf (FR) | **leeeww47**: Tio De Nadal (R) |
+| 16:30 | **Ameera_109**: Zombie Buffalo (R) | **CAXAROK100654**: Silverback Gorilla |
+| 16:30 | **akhiradonna**: Reindeer Dragon ×8 | **UnknownSplat**: Ride-A-Pet Potion ×2 |
+| 16:30 | **hariusaa**: Ice Cream Hermit Crab (MFR), Orange Butterfly (MFR), Snow Monkey (MFR), Peach Owl (MFR) | **Kartkiirus**: Lion Cub (MFR) |
+| 16:30 | **foramvgg8**: Chocolate Dutch Guinea Pig (MR), Snowball Pet (MR), Koi Carp (MR) | **pinkbear11133**: Latte Kitsune (MFR) |
+| 16:30 | **Lavat9MirageR9Snare3**: Crystal Egg ×18 | **XxLightingCrystalxX**: Cake Friend |
+| 16:30 | **Adoptmestocks3000**: Ice Cream Hermit Crab (NR) | **joanapopyy**: Fallow Deer (FR), Fly-A-Pet Potion, Vanilla Penguin |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
