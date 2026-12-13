@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 07:11 UTC by the scrape workflow._
+_Updated 2026-12-13 07:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 07:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 68,879 | 2026-12-13T07:10 |
-| elve | 33 | 79,409 | 2026-12-13T07:10 |
+| amvgg | 33 | 69,078 | 2026-12-13T07:15 |
+| elve | 33 | 79,469 | 2026-12-13T07:16 |
 
-## AMVGG completed trades: 156,170 total
+## AMVGG completed trades: 156,178 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 1,438 |
+| 2026-12-13 | 1,446 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,6 +39,14 @@ _Updated 2026-12-13 07:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:15 | **noob1962963**: Reindeer Dragon ×10 | **juanp2007_q**: Fly-A-Pet Potion ×2 |
+| 07:15 | **ccammyzz**: Balloon Unicorn (FR), African Wild Dog (FR), Winged Tiger (NFR), Puffin (R), Pupcicle (N) | **adopt_me2026o**: Crow (NFR) |
+| 07:15 | **Dad_TheGamer528**: Strawberry Hatchlings | **mini_mitauwuyt**: Frostbite Cub (MR) |
+| 07:15 | **qwutrs**: Munchkin Cat | **renleaf090640**: Ride-A-Pet Potion ×10 |
+| 07:15 | **higuysitskobe**: Crow (FR), Owl (FR), Monkey King, Puffer Fish (MFR), Rain Boots | **darkknight_7681**: Strawberry Tortle (M) ×2 |
+| 07:15 | **Lekssa**: Tuxedo Cat | **Vika_fortrading**: Ride-A-Pet Potion |
+| 07:15 | **Butterbean_Honey**: Reindeer Dragon ×3 | **Nikash_g4**: Ride-A-Pet Potion |
+| 07:15 | **Jaecheondaeseong15**: Ride-A-Pet Potion, Fly-A-Pet Potion, Aestus (NFR) | **Lola242532**: Strawberry Hatchlings |
 | 07:10 | **soulwhisps**: Snowshoe Hare ×10 | **bobas_tea123**: Dragonfruit Fox |
 | 07:10 | **declaneden**: Nessie (R), Jeff's Nametag | **RAFA_shsyu**: Honey Badger |
 | 07:10 | **Sugarfly502**: Rose Dragon (MFR), Leviathan (MFR), Lunar Moon Bear (MFR) | **Heybolloboom**: Haetae (FR) |
@@ -46,14 +54,6 @@ _Updated 2026-12-13 07:11 UTC by the scrape workflow._
 | 07:10 | **ghxstlyfriend**: Christmas Pudding House | **iiiPinkyBlossomx**: Admin Abuse Egg ×18 |
 | 07:10 | **Tree092109**: Ghost Dog, Ghost Wolf, Emu | **themudwizard**: Ride-A-Pet Potion |
 | 07:10 | **jypit0410j**: Mini Pig (R), Goose (R), Alpaca (R), Amami Rabbit (MR), Strawberry Hatchlings, Swan (NR) | **C0xrbin**: Crow (FR) |
-| 07:10 | **Slushyunicorn0**: Candicorn (FR), Fly-A-Pet Potion | **cookiesenpai977727**: S'mores Raccoon (MFR) |
-| 07:10 | **JanexRachel**: Cerberus (R), Violet Butterfly | **DreamWalker_47**: Lava Dragon (R) |
-| 07:10 | **h0laqq**: Husky (MFR) | **amazon_duckhead**: Great Pyrenees (MFR), Puffer Fish (MFR) |
-| 07:10 | **Konnoplya**: Pupcicle ×2, Diamond Mahi Mahi, Retired Egg ×2 | **LoveYahBELLA**: Reindeer Dragon ×2 |
-| 07:10 | **FoxyChanU3U**: Munchkin Cat | **melstroy67676767676**: Pet Handler Pro Certificate ×5 |
-| 07:10 | **thesef4ngs**: Mushroom Friend (N) | **G0RDATRABA**: Fly-A-Pet Potion |
-| 07:10 | **Tree092109**: Ribbon Seal (N), Oakee Wizard, Oakee Knight (N), Pandaguin Glooptodog (N), Angus Calf, Chihuahua ×2, Ezo Flying Squirrel, Dire Wolf | **melstroy67676767676**: Ride-A-Pet Potion |
-| 07:10 | **Fan_deJennaO**: Jester Dragon (FR) | **nikysha009**: Ride-A-Pet Potion ×5 |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
