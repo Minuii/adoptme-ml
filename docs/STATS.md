@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 11:01 UTC by the scrape workflow._
+_Updated 2026-12-13 11:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 11:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 77,228 | 2026-12-13T11:00 |
-| elve | 33 | 88,943 | 2026-12-13T11:01 |
+| amvgg | 33 | 77,597 | 2026-12-13T11:11 |
+| elve | 33 | 89,543 | 2026-12-13T11:10 |
 
-## AMVGG completed trades: 157,187 total
+## AMVGG completed trades: 157,250 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 2,455 |
+| 2026-12-13 | 2,518 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 11:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:00 | **ponchik_3721**: Fairy Bat Dragon (R), Ride-A-Pet Potion | **Shorty29072013**: Turtle (FR) |
-| 11:00 | **Josefine30082011**: Spring Bunny Hood, Eco Orange Pumpkin Pie Wings | **M1cahsWRLD**: Cherry Blossom Hang Glider |
-| 11:00 | **noaboa678**: Rose Dragon (MFR) | **Weepy_Ray**: Rainbow Maker |
-| 11:00 | **xstrawbae**: Shooting Star Board, Whoopee Cushion | **stop_runik**: Sheeeeep |
-| 11:00 | **Dima_98909**: Copycat ×2, Arctic Dusk Dragon (R), Velocirooster ×5, Ride-A-Pet Potion | **archivebni**: Monkey King (R) |
-| 11:00 | **mizixzy**: Ride-A-Pet Potion | **SanYTAS**:  |
-| 11:00 | **Maririna777**: Chihuahua ×3, Pain au Chat | **diliBOBJoeHasNuggets**: Ride-A-Pet Potion |
-| 11:00 | **Mikis_oll**: Alpaca, Fly-A-Pet Potion ×2, Ermine | **lalalou2223**: Munchkin Cat (R), Munchkin Cat (NR) |
-| 11:00 | **Cookie_PlaysYT3**: Royal Egg ×16 | **Mintiecorn**: Reindeer Dragon |
-| 11:00 | **ollxcq**: Bready Necklace, Puma, Snow Puma | **tr4d3s_adoptnew**: Burger Boots |
-| 11:00 | **YANA_568646**: Skelicorn | **123Itz_Charlotte**: Rabbit ×6 |
-| 11:00 | **YaZenSep2011**: Ride-A-Pet Potion, Shiba Inu (N) | **xiparo**: Reindeer Dragon ×3 |
-| 11:00 | **ew_darsky**: Fairy Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Diamond Butterfly (R), Turtle (FR), Turtle (R), Dragonfruit Fox (M) ×2, Pig (FR), Ride-A-Pet Potion | **AvaCometfish961**: Frost Dragon (FR) |
-| 11:00 | **xiparo**: Reindeer Dragon ×4 | **daanz2**: Ride-A-Pet Potion |
-| 11:00 | **errorbessy_008**: Candy Cane Snail, Puppeteer Hand, Flying Fairy | **dogieburn**: Ride-A-Pet Potion |
+| 11:11 | **rokcu_y2k**: Turtle (FR), Strawberry Shortcake Bat Dragon (NFR), Sheeeeep (FR) | **catalin72299**: Parrot (FR) |
+| 11:11 | **meeeeowey2**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×4, Stygian Hang Glider | **isabelle757683**: Shark Puppy |
+| 11:11 | **V4MP1R_G0TH**: Fly-A-Pet Potion | **DumbBlocky**: Snowshoe Hare ×16 |
+| 11:11 | **MiLkas_20111**: Copycat (NFR) | **KotMonster7**: Pet Handler Pro Certificate ×2, Fly-A-Pet Potion, Ride-A-Pet Potion ×15 |
+| 11:11 | **lovenewjeans98**: Irish Water Spaniel (NR) | **Egorgoric13**: Halo |
+| 11:11 | **Janilain22067**: Owl (FR) | **Turoiseplaysz**: Panda (MFR), Sushi Penguin (MFR), Kookaburra (MFR), Queen Bee (MFR), Kangaroo (MFR) |
+| 11:11 | **unicorn_learna**: Diamond Mahi Mahi | **bbytcrushs**: Paint Sealer |
+| 11:11 | **dwnqy**: Pet Handler Pro Certificate ×5, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×9 | **fightergaming11**: Siamese Cat (FR) |
+| 11:11 | **Blueboi308**: Alley Cat (NFR), Mini Pig (FR) | **Santywut1**: Dalmatian (FR) |
+| 11:11 | **matejs75**: Albino Monkey (FR), Crocodile (FR), Hyena (R), Ride-A-Pet Potion | **gothicklover**: Cow (FR) |
+| 11:11 | **glittrswan**: Ride-A-Pet Potion | **rvisun**: Snowshoe Hare ×13 |
+| 11:11 | **ucancallmerumy_0**: Hot Doggo (R), Ride-A-Pet Potion | **Abilka_lololoshka2**: Chocolate Chip Bat Dragon (FR) |
+| 11:11 | **gothicklover**: Halo, Rainbow Maker, Pelican, Ride-A-Pet Potion | **LacieiiAltAcc**: Haetae (FR) |
+| 11:11 | **Pelmeshek_3218**: Indian Flying Fox (R), Clockwork Mouse (M) | **maiebellex**: Ride-A-Pet Potion |
+| 11:11 | **gothicklover**: T-Rex ×2, Squid | **Quandrosz**: Zombie Wolf |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
