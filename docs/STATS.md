@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 16:16 UTC by the scrape workflow._
+_Updated 2026-12-13 16:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 16:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 89,054 | 2026-12-13T16:15 |
-| elve | 33 | 102,256 | 2026-12-13T16:16 |
+| amvgg | 33 | 89,472 | 2026-12-13T16:25 |
+| elve | 33 | 102,929 | 2026-12-13T16:25 |
 
-## AMVGG completed trades: 159,037 total
+## AMVGG completed trades: 159,077 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 4,305 |
+| 2026-12-13 | 4,345 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 16:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:15 | **Nii_bry**: Capybara (M) | **camiilita_7w7**: Unicorn Horn, Mule Baskets |
-| 16:15 | **LumDayy**: Bunny Swirl (M), Dire Wolf (M), Samoyed (MR), Ezo Flying Squirrel (N) | **puguh_15**: Alley Cat (NR) |
-| 16:15 | **bolsi_06**: Dragonfruit Fox (MFR), Harp Seal (MFR), Dango Penguins (MFR), Strawberry Hatchlings (R) | **berylpumpkin**: Strawberry Shortcake Bat Dragon (NFR) |
-| 16:15 | **David43672**: Copycat (MFR), Latte Kitsune (MFR), Chocolate Chip Bat Dragon (FR), Birthday Butterfly 2024 (MF) | **59ghrvs**: Parrot (FR) |
-| 16:15 | **SaTrTyty**: Blazing Lion (FR), Jekyll Hydra (FR) | **10_popasuh**: Haetae (FR) |
-| 16:15 | **ates_yurek**: Bat Dragon (FR), Munchkin Cat (NFR) | **Juminostyle**: Parrot (MFR) |
-| 16:15 | **deadlylifty**: Reindeer Dragon ×4 | **Murka_2454**: Ride-A-Pet Potion |
-| 16:15 | **vvsbvvss**: Fly-A-Pet Potion | **unicornrain13_3**: Reindeer Dragon ×8 |
-| 16:15 | **wi0qwi**: Arctic Hare ×4 | **umerv_tualete**: Ride-A-Pet Potion |
-| 16:15 | **keoss1579**: Hedgehog (FR) | **Reimii00**: Dalmatian (FR), Frost Fury (FR), Tiny Wings, Ride-A-Pet Potion |
-| 16:15 | **LEE_10109**: Reindeer Dragon ×3 | **zrxsgz**: Ride-A-Pet Potion |
-| 16:15 | **JanaJanjoon11**: Robo Dog (R), Purrowl (N) | **cookiesenpai977727**: Crystal Egg ×18 |
-| 16:15 | **hannibal_lecter19**: Turtle (NFR), Siamese Cat (FR) | **emily_lup36**: Cabbit (FR), Cow |
-| 16:15 | **Jamestown1607_1699**: Ride-A-Pet Potion | **mert3967**: Dragonfruit Fox |
-| 16:15 | **Ssbdfornad**: Spring Bunny Feet | **vh4ampia**: Propeller Hat |
+| 16:25 | **Alana2K201**: Quokka (NR), Rainbow Dragon (R), Catte, Sushi Penguin | **Iluvfoodsm097**: Strawberry Hatchlings |
+| 16:25 | **darjkpi**: Tree Sasquatch, Sneak Weasel, Ghostly Cat, Lionfish, Angus Calf, Evil Chickatrice, Gingerbread Mouse, Sunflower Friend, Ghost Chick, Clementine Owl | **getsdar**: Ride-A-Pet Potion |
+| 16:25 | **elproXD_7v7**: Ride-A-Pet Potion ×5 | **love_ponnl**: Copycat |
+| 16:25 | **Kerim2010game**: Jellyfish (FR) | **lu_veekby**: Sea Slug, Fly-A-Pet Potion |
+| 16:25 | **unicornrain13_3**: Reindeer Dragon ×9 | **ThlsAItAccount**: Fly-A-Pet Potion |
+| 16:25 | **Lynikkswqs**: Ride-A-Pet Potion | **viy6y**: Reindeer Dragon ×2 |
+| 16:25 | **tigrenokT8**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×2 | **Slenderinkaqka**: Elephant |
+| 16:25 | **Laurinha_cake**: Jester Dragon (NR), Naughty Mistletroll (NFR), Count Slothula (N), Magic House Door, Momma Moose, Frozen Penguin (N) | **Jemmajustslayy**: Candicorn, Mini Schnauzer (NFR), Alley Cat (R), Ice Cream Hermit Crab, Ram |
+| 16:25 | **lera5132**: Ride-A-Pet Potion ×8 | **dina257244**: Strawberry Hatchlings |
+| 16:25 | **astra_ww8**: Arctic Reindeer (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion, Harp Seal | **Jariannydaisyunicorn**: Evil Unicorn (FR) |
+| 16:21 | **08catman07**: Papa Moose (N), Groundhog (NFR), Lava Dragon (F) | **hhhauntedddd**: Moose Calf (MFR) |
+| 16:21 | **keiiwwq**: Burger Bear (N) | **08catman07**: Ride-A-Pet Potion ×2 |
+| 16:21 | **beluga123_Y**: Scarebear (MFR), Grim Dragon (FR) | **Aquatic_Cor**: Chocolate Chip Bat Dragon (FR) |
+| 16:21 | **alipolinax**: Golden Hummingbird (R), Skelicorn (N) | **so_funnylike**: Ride-A-Pet Potion |
+| 16:21 | **seolgicat**: Boohoo (M), Grinmoire | **ILYUKHA_200**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
