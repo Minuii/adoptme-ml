@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 01:40 UTC by the scrape workflow._
+_Updated 2026-12-13 01:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 01:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 57,485 | 2026-12-13T01:40 |
-| elve | 33 | 66,214 | 2026-12-13T01:40 |
+| amvgg | 33 | 57,643 | 2026-12-13T01:45 |
+| elve | 33 | 66,262 | 2026-12-13T01:46 |
 
-## AMVGG completed trades: 155,096 total
+## AMVGG completed trades: 155,125 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 364 |
+| 2026-12-13 | 393 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 01:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:40 | **RikkaChanKawai**: Ride-A-Pet Potion | **HeroBrind_YT**: Reindeer Dragon ×2 |
-| 01:40 | **Dima_98909**: Strawberry Hatchlings (N), Admin Vision Wings | **marchthenewest**: Goose |
-| 01:40 | **coolsers28**: Strawberry Hatchlings | **Maryha0243**: Golden Lettuce ×3 |
-| 01:40 | **felixdontlovesyou**: Crystal Egg ×18 | **Gabrielle9058**: Ride-A-Pet Potion |
-| 01:40 | **Dilthegoatlewa9**: Turtle (NFR), Cow (R), Cow, Mermicorn, Elephant (FR) ×2, Elephant, Crocodile (R) | **HabibiEzeV2**: Owl (FR) |
-| 01:40 | **Gabrielle9058**: Ride-A-Pet Potion | **5kHxll**: Golden Bone, Kiwi Kiwi |
-| 01:40 | **MistletoeMeg**: Mini Pig (FR), Strawberry Shortcake Bat Dragon (FR) | **Madisonflower512**: Rainbow Maker |
-| 01:40 | **haggynionn**: Ride-A-Pet Potion ×18 | **HabibiEzeV2**: Flamingo (FR) |
-| 01:40 | **dashka_52676**: Black-Footed Ferret (MR), Winged Horse (FR) | **Gabrielle9058**: Pet Handler Pro Certificate |
-| 01:40 | **NoahRift5224**: Ring-Tailed Lemur (MFR) | **ise_0889**: Strawberry Hatchlings (NFR), Strawberry Hatchlings (FR), Strawberry Hatchlings ×2 |
-| 01:35 | **Viper_phyco**: Goat, Ride-A-Pet Potion | **itsnotemilyyyyy**: Giant Anteater |
-| 01:35 | **kitwebs**: Siamese Cat (MFR) | **marchthenewest**: Chocolate Chip Bat Dragon (NFR), Strawberry Hatchlings ×3 |
-| 01:35 | **Broarewesrsrn**: Shark Puppy, African Wild Dog (FR) | **kaylamicmi**: Balloon Unicorn (FR) |
-| 01:35 | **gabolskie**: Goose ×2 | **juanayala1500**: Chocolate Chip Bat Dragon (FR) ×2 |
-| 01:35 | **1x130O**: Kangaroo (NFR) | **vSinscvvxum**: Llama (MFR) |
+| 01:45 | **RealRexCrewHHQ709**: Ride-A-Pet Potion | **Byblue_sk2**: Reindeer Dragon ×2 |
+| 01:45 | **Susigamer02a**: Clover Cow (MFR), Dragonfruit Fox (NR), Chihuahua (M), Cold Cube (N), Ostrich (M), Dolphin Cruiser | **micaelakdkdn**: Dango Penguins (MFR) |
+| 01:45 | **teadan0**: Butter Knife, Paint Sealer | **straykids33897**: Bready Necklace |
+| 01:45 | **cutiepwushie**: Kangaroo (NFR), Crocodile (R) | **thesef4ngs**: Arctic Reindeer (FR) |
+| 01:45 | **genesisgameryt504**: Jester Dragon | **7ha0x**: Snowshoe Hare (M) |
+| 01:45 | **kishabyea**: Pretty Pony | **marinioma**: Ezo Flying Squirrel ×3 |
+| 01:45 | **RileyforSure28**: Giraffe (FR), Flamingo (FR) | **Lola_Onpaws11**: Owl (FR) ×2 |
+| 01:45 | **1Shiikigamii6**: Cow (FR), Strawberry Hatchlings | **gatitoclover**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×2 |
+| 01:45 | **XzMonolds**: Fly-A-Pet Potion, Chihuahua, Admin Abuse Egg | **Puppylover227331**: Ride-A-Pet Potion ×2 |
+| 01:45 | **aanngelicss**: Musk Ox (N), Grave Owl | **izzyisntdizzyy**: Reindeer Dragon ×3 |
+| 01:45 | **atracttion**: Bat Dragon, Tri-horned Treehopper (MFR), Alpaca (NFR), Wild Boar (MFR), Unicorn Horn ×2, Jester Dragon, Halo, African Wild Dog (FR), Angel Wings, Strawberry Tortle (M), 2022 Birthday Party Horn, Rain Cloud Hat | **1234nenna**: African Wild Dog (MFR) |
+| 01:45 | **cadybug08**: Lamb (R) | **carloskittypoggy6272**: Chocolate Dutch Guinea Pig (R) |
+| 01:45 | **rostyslavpro666**: Reindeer Dragon ×2 | **MeltinqWxlfie**: Ride-A-Pet Potion |
+| 01:45 | **H_ADFSO**: Flying Fairy | **sxulfer107**: Snowshoe Hare ×2 |
+| 01:45 | **rainthatxx**: Giant Anteater (R), Leopard Shark (MFR) | **thesef4ngs**: Jellyfish (NFR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
