@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 20:41 UTC by the scrape workflow._
+_Updated 2026-12-13 20:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 20:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 99,425 | 2026-12-13T20:40 |
-| elve | 33 | 114,114 | 2026-12-13T20:40 |
+| amvgg | 33 | 99,614 | 2026-12-13T20:45 |
+| elve | 33 | 114,173 | 2026-12-13T20:46 |
 
-## AMVGG completed trades: 160,769 total
+## AMVGG completed trades: 160,798 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 6,037 |
+| 2026-12-13 | 6,066 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 20:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:36 | **0XBONNIEX0**: German Shepherd (R), River Otter (M) | **dAr4eer**: Shiver Wolf (N) |
-| 20:36 | **zqwuhl**: Anna Rattle, Creator Rattle (NewFissy) | **KaiSevyn**: Ride-A-Pet Potion |
-| 20:36 | **veronica_0342**: Strawberry Hatchlings ×2 | **qw0tyu0**: Unicorn Horn |
-| 20:36 | **jessica020705**: Reindeer Dragon | **Dr3mi4000**: Crystal Egg ×7 |
-| 20:36 | **clarisse_tubeuse**: Ice Wolf (R) | **kittybeloveone**: Fly-A-Pet Potion |
-| 20:36 | **Omar2002548**: Leopard Shark (MFR) | **kroko182**: Leopard Shark (M) |
-| 20:36 | **itsmeRa3lyn**: Alpaca (FR), Munchkin Cat (NFR), Dango Penguins (NFR), Chocolate Dutch Guinea Pig (N), Pupcake (NFR), Bunny Swirl (M) | **L_person21**: Cryptid (FR) |
-| 20:36 | **l_i8ra7**: Wyvern (FR) | **jeejemppu**: Horse (R) |
-| 20:36 | **strqwb3rriies**: Dango Penguins (NFR), Bat (MFR) | **kay1igh**: Mr. Whiskerpips (MFR) |
-| 20:36 | **JollyRyder25**: Reindeer Dragon ×18 | **looter_love**: Strawberry Hatchlings |
-| 20:36 | **valitarosada35**: Blazing Lion (FR), Ballet Swan, Cupid Dragon (FR), Scarebear (NR), Fly-A-Pet Potion ×2, Therapy Dog, Zombie Wolf | **SANTA0603**: Haetae (FR) |
-| 20:36 | **Avilesoquend25**: Reindeer Dragon ×4 | **Ksuha_547989**: Ride-A-Pet Potion |
-| 20:36 | **darkmiraccc**: Hedgehog (FR) ×2, Ride-A-Pet Potion | **strawberrycornettos**: Siamese Cat (MFR) |
-| 20:36 | **Asechkaaw**: Wood Pigeon | **rfhggtfg1**: Ride-A-Pet Potion |
-| 20:36 | **molqrx**: Pet Handler Pro Certificate | **viltpool**: Chihuahua, Frog, Gecko, Leopard Cat ×2, Rat (N) |
+| 20:45 | **Antonipes**: Jester Dragon | **ZbdR6scshMWZU9**: Reindeer Dragon ×17 |
+| 20:45 | **ssssssnnnaakkee20**: Admin Abuse Egg ×18 | **looter_love**: Ride-A-Pet Potion |
+| 20:45 | **J3LLY4H0LDer**: Aztec Egg, Garden Egg ×2, Japan Egg, Golden Egg, Purrowl ×2, Corgi, Unicorn Ducky, Kaijunior ×3, Clumpty ×6 | **YOUfatpiggies**: Ride-A-Pet Potion |
+| 20:45 | **Dasha122456777**: Corgi (N), Chocolate Chow-Chow, Diamond Mahi Mahi, Frankenfeline (N) | **lovd_2772**: Ride-A-Pet Potion |
+| 20:45 | **Brok3n_Clocks**: Crow (FR), Cow (NFR) | **lialovesdogs08**: Evil Unicorn (NFR), Sugar Glider (R), Santa Hat |
+| 20:45 | **archuletafam2009**: Pig (R), Chocolate Dutch Guinea Pig | **sofiapopup**: Strawberry Hatchlings |
+| 20:45 | **SupercoolAliyah5**: Sakura Spirit, Leopard Shark | **FusionAqua201240**: Ice Cream Cone Hat |
+| 20:45 | **nnoixz**: Chihuahua ×10 | **Letizia00000000**: Pet Handler Pro Certificate |
+| 20:45 | **alooshy123456789**: Cryptid (FR), Unicorn Horn ×2, 2022 Birthday Party Hat | **Doki_Dokikawaii**: Crow (FR) |
+| 20:45 | **KsuKsuVzlomali**: Meerkat | **inputw**: Pet Handler Pro Certificate ×2 |
+| 20:45 | **Nitrolololo**: Mini Pig (MFR), Siamese Cat (MFR), Brown Bear (MFR), Fallow Deer (MFR), Rainbow Maker, Sugar Glider (NFR) | **Ellaplay10342**: Cryptid (MFR) |
+| 20:45 | **Aikoo_OwO**: Ride-A-Pet Potion ×2, Alley Cat (N) | **keiiwwq**: Border Collie (R) |
+| 20:45 | **Isa_Belle36**: Shadow Dragon Ducky (N) | **ItzAina_JPN**: Ride-A-Pet Potion |
+| 20:45 | **SERENAD1ARY**: Hot Doggo (FR), Quad Stroller | **josuebogarr**: Peppermint Penguin (R), Strawberry Tortle |
+| 20:45 | **M4r1_4nn**: Mermicorn (R), Great Pyrenees (M) | **JasmineJeanie**: Cow (FR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
