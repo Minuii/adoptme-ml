@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 06:46 UTC by the scrape workflow._
+_Updated 2026-12-13 06:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 06:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 68,045 | 2026-12-13T06:45 |
-| elve | 33 | 78,237 | 2026-12-13T06:46 |
+| amvgg | 33 | 68,380 | 2026-12-13T06:55 |
+| elve | 33 | 78,799 | 2026-12-13T06:55 |
 
-## AMVGG completed trades: 156,098 total
+## AMVGG completed trades: 156,116 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 1,366 |
+| 2026-12-13 | 1,384 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 06:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:45 | **Deryn_02**: Turtle (FR), Turtle | **glorpingstinky**: Arctic Reindeer (FR) |
-| 06:45 | **asteryynn**: Magic House Door, Classic Trade Stand | **pawmmiziix**: Ride-A-Pet Potion |
-| 06:45 | **itsweetheart07**: Golden King Penguin (R) | **dodokop14**: Reindeer Dragon |
-| 06:45 | **hggfyj456**: Strawberry Hatchlings (FR), Fly-A-Pet Potion, Unicorn (FR), Capricorn (FR), Ride-A-Pet Potion | **Yiju0225**: Candicorn (R) |
-| 06:45 | **killerman_xd1**: Reindeer Dragon ×4 | **Ishbalalala1**: Fly-A-Pet Potion |
-| 06:45 | **jakethenoob009**: Ezo Flying Squirrel ×18 | **LauraTheDummyyy**: Ride-A-Pet Potion |
-| 06:45 | **Vxlyrics**: Wren (M) | **lovexpompompurin**: Ride-A-Pet Potion |
-| 06:45 | **CEMEH_HOCKOB**: Cotton Candy Hat ×2 | **jeaanoop**: Fly-A-Pet Potion |
-| 06:45 | **nkk4453**: Spinosaurus (MFR), Propeller Hat | **libertad1103**: Ram (M) |
-| 06:45 | **yunni3y**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion, Pupcake | **IsanKun0906**: Tilcayo |
-| 06:45 | **sleepysmi**: Cow (FR), Wood Pigeon | **Amvgg_2357**: Strawberry Tortle ×2, Wood Pigeon (NF), Hare |
-| 06:45 | **Pancakes7240**: Rainbow Maker, Ride-A-Pet Potion ×2 | **ContentOtter9075**: Cherry-On-Top, 2022 Birthday Party Hat, Unicorn Horn |
-| 06:45 | **IXaviq**: Angel Wings, Ride-A-Pet Potion | **ixslzz**: Rain Cloud Hat ×2 |
-| 06:45 | **Lest_lord228**: Metal Ox (N) ×2, Lunar Ox (N) ×2 | **queenalwaysslayxx**: Ride-A-Pet Potion ×2 |
-| 06:45 | **mageun0**: Dragonfruit Fox (MR), Golden Ladybug, Diamond Unicorn | **god_isgood134**: Pink Cat (NFR), Ride-A-Pet Potion |
+| 06:55 | **0021xv**: Unicorn | **09tz7**: Reindeer Dragon ×2 |
+| 06:55 | **tuuu_madreee6**: Strawberry Hatchlings (NR), Pink Cat (R), Pet Handler Pro Certificate ×2 | **gdjyruiefhieu**: Siamese Cat (NFR) |
+| 06:55 | **hoopa1239**: Peppermint Penguin (MFR), Strawberry Shortcake Bat Dragon (NFR), Unicorn Horn | **flamgofannx**: Frost Dragon (NFR) |
+| 06:55 | **ReoPoji**: Fly-A-Pet Potion, Ride-A-Pet Potion | **sveonghyeon**: Reindeer Dragon ×10 |
+| 06:55 | **Wi11owXGirl**: Pet Handler Pro Certificate | **sveonghyeon**: Reindeer Dragon ×5 |
+| 06:55 | **omcherubxx**: Siamese Cat (R) | **Mafers_890**: 2022 Birthday Party Hat |
+| 06:55 | **CEMEH_HOCKOB**: Toaster Hat, Ice Cream Cone Hat ×2, Pancake Stack ×2 | **BlxeyStxrs**: Angel Wings |
+| 06:55 | **HazelQueen0822**: Moose Calf, Alicorn (M), Tealwood Monster (M), Rainbow Trout (M), Kelp Captain (NR) | **wraithstorm2010yt**: Reindeer Dragon ×16 |
+| 06:55 | **h4_cd**: Pet Handler Pro Certificate | **alixx_vas**: Dango Penguins ×2 |
+| 06:55 | **juan66670**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×4 | **ppomkoo**: Candicorn |
+| 06:55 | **00099hh1**: Pig (FR) | **Lerunhi**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
+| 06:55 | **Oomdramaverymuch**: Goose (NFR), Cabbit (NFR), Rainbow Maker, Goth Shoes, Propeller Hat, Pet Handler Pro Certificate | **FiresMiress**: Frost Dragon (FR) |
+| 06:55 | **muniradypa**: Rhino | **Usaiaiaaqs**: Ride-A-Pet Potion |
+| 06:55 | **twy_lx**: Cow (FR), Fairy Bat Dragon (FR), Turtle (NFR) | **Meskinas360**: Evil Unicorn (FR), Strawberry Hatchlings |
+| 06:55 | **rvlixrisa**: Fly-A-Pet Potion | **ULT_TottiZ**: Flaming Fox |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
