@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 19:40 UTC by the scrape workflow._
+_Updated 2026-12-13 19:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 19:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 97,188 | 2026-12-13T19:40 |
-| elve | 33 | 111,563 | 2026-12-13T19:40 |
+| amvgg | 33 | 97,382 | 2026-12-13T19:45 |
+| elve | 33 | 111,611 | 2026-12-13T19:46 |
 
-## AMVGG completed trades: 160,455 total
+## AMVGG completed trades: 160,460 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 5,723 |
+| 2026-12-13 | 5,728 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,6 +39,11 @@ _Updated 2026-12-13 19:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 19:45 | **ink_cadet**: Snowshoe Hare (N), Teddy Bear Friend (N), Clockwork Mouse (N), Pandaguin Glooptodog (N) | **Itz_hxyley**: Ride-A-Pet Potion |
+| 19:45 | **Ameera_109**: Caterpillar (R), Ermine (N) | **obv1crocsinn**: Munchkin Cat (FR) |
+| 19:45 | **kayz_ks**: Happy Duckling, Taco | **0BVX1EMIS**: Lynx |
+| 19:45 | **girl195278**: Snowball Pet (R), Peahen (N), Burger Bear (N), Tuxedo Cat (R), Sprout Snail (N) | **iiPrincessMaryii12**: Strawberry Hatchlings |
+| 19:45 | **sillypup5326**: Onza, Pupcicle | **wlex_aylb**: Clownfish ×2 |
 | 19:40 | **hukiss_i**: Copycat | **TheRataYTQueso2**: Reindeer Dragon ×18 |
 | 19:40 | **ZbdR6scshMWZU9**: Reindeer Dragon ×18 | **Sleepy_Sonya112**: Ride-A-Pet Potion ×4 |
 | 19:40 | **Hehayyudjdbbd**: Paint Sealer ×13 | **LostKeksik**: Ride-A-Pet Potion |
@@ -49,11 +54,6 @@ _Updated 2026-12-13 19:40 UTC by the scrape workflow._
 | 19:40 | **CloudAMs**: Reindeer Dragon ×9 | **Siskamen22889**: Ride-A-Pet Potion ×2 |
 | 19:40 | **Slender202404**: Dalmatian (FR) | **Bot_202l**: Fairy Bat Dragon (NFR) |
 | 19:40 | **ksjdjsky**: Irish Water Spaniel (NFR) | **its_asyyyya**: Turtle (FR), Fly-A-Pet Potion ×4 |
-| 19:40 | **winwivi**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Keona_Zoy**: Reindeer Dragon ×12 |
-| 19:40 | **Agyra11**: Alicorn ×11 | **Joey10_tt**: Ride-A-Pet Potion |
-| 19:40 | **Cosmo_syx**: Turtle (NFR) | **Bot_202l**: Munchkin Cat (R), Moonbeam Peacock (R), Pink Cat (FR), Strawberry Penguin, Sakura Spirit (FR), Frost Fury (FR) |
-| 19:40 | **SidneyTeamForever**: Ride-A-Pet Potion | **rrstockxadm**: Crystal Egg ×18 |
-| 19:40 | **op_con0**: Candicorn (FR) ×2 | **Nessa_CharliOmg287**: Shark Puppy (R), Arctic Fox (R), Meerkat (R), Pink Cat (R) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
