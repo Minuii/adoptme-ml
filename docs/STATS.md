@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 12:11 UTC by the scrape workflow._
+_Updated 2026-12-13 12:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 12:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 79,811 | 2026-12-13T12:11 |
-| elve | 33 | 92,176 | 2026-12-13T12:10 |
+| amvgg | 33 | 80,009 | 2026-12-13T12:15 |
+| elve | 33 | 92,216 | 2026-12-13T12:16 |
 
-## AMVGG completed trades: 157,513 total
+## AMVGG completed trades: 157,571 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 2,781 |
+| 2026-12-13 | 2,839 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 12:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:06 | **alina39482**: Pet Handler Pro Certificate ×2 | **usuario_280212**: Unicorn (N), Burger Bear |
-| 12:06 | **0912x09**: Crystal Egg ×18 | **zhizhka1125**: Ride-A-Pet Potion |
-| 12:06 | **Selma5510**: Admin Abuse Egg ×15 | **ann_kiki44**: Kiwi Kiwi ×2 |
-| 12:06 | **Daris_Sha**: Fly-A-Pet Potion, Ride-A-Pet Potion, Chameleon | **xikell**: Water Rabbit (N) |
-| 12:06 | **Polina0_queen9**: Fossil Egg, Ocean Egg, Moon Egg, Southeast Asia Egg, Throwback Egg, Aztec Egg, Desert Egg, Retired Egg, Endangered Egg | **xikell**: Ride-A-Pet Potion ×2 |
-| 12:06 | **Vanlyzn26**: Reindeer Dragon ×5 | **llkkiop12345**: Ride-A-Pet Potion |
-| 12:06 | **lolayummy444**: Fly-A-Pet Potion, Ride-A-Pet Potion | **ZoeMicro5874**: Reindeer Dragon ×7 |
-| 12:06 | **PixiePawsTrade**: Reindeer Dragon ×4 | **SidsiMari**: Ride-A-Pet Potion |
-| 12:06 | **XxGIFFY_ORIGINALxX**: Gingerbread Mansion | **Grind677tung**: Vol. 2 Pets Plus Sticker Pack |
-| 12:06 | **Vanlyzn26**: Reindeer Dragon ×10 | **66mint_99**: Ride-A-Pet Potion ×2 |
-| 12:06 | **ItzAina_JPN**: Reindeer Dragon (N), Cherry Blossom Hang Glider, Reindeer Dragon, Kage Crow, Snowshoe Hare ×4, Pom Pom Lemming ×4, Clockwork Mouse ×4, Ezo Flying Squirrel, Teddy Bear Friend | **dnei30fast**: Strawberry Hatchlings |
-| 12:06 | **TrvstedEmX**: Reindeer Dragon ×6 | **timurstar67**: Fly-A-Pet Potion |
-| 12:06 | **obvxcx**: Headless Horse (MFR) | **staceyschafer**: Pig |
-| 12:06 | **Gould_dv66**: Unicorn (MFR), Snow Owl (MFR), Ghostly Cat (MR) | **staceyschafer**: Peppermint Penguin |
-| 12:06 | **Turoiseplaysz**: Lava Wolf (MFR), Cerberus (MFR), Dodo (MFR), Axolotl (MFR), Cactus Friend (MFR), Peacock (MFR), Gargoyle (MFR), Guardian Lion (MFR), Black Widow (MFR), Capricorn (MFR), Kitsune (MFR), Shetland Pony Light Brown (MFR), Evil Unicorn (FR), Latte Kitsune (NR), Alley Cat (NR), Strawberry Shortcake Ducky (M), Puptune (MR), Frostbite Bear (R) | **akzoad**: Giraffe (FR) |
+| 12:15 | **Ipadbetty**: Fly-A-Pet Potion | **Popa_love40**: Harp Seal |
+| 12:15 | **Vanlyzn26**: Reindeer Dragon ×5 | **Icantplayonmymain00**: Ride-A-Pet Potion |
+| 12:15 | **AKI10PLAY**: Ride-A-Pet Potion | **cheese_swirlli**: Pom Pom Lemming (M) |
+| 12:15 | **AKI10PLAY**: Pet Handler Pro Certificate, Ride-A-Pet Potion | **Divarase1**: Snowshoe Hare (M) |
+| 12:15 | **foreverforethel**: Fairy Bat Dragon (NFR) | **robloxkid051112**: Cow (FR), Fairy Bat Dragon (R), Owlbear (R), Dragonfruit Fox |
+| 12:15 | **Vanlyzn26**: Reindeer Dragon ×10 | **Sleepy_Sonya112**: Ride-A-Pet Potion ×2 |
+| 12:15 | **wx8zqxx**: Turtle (FR) | **isabelle757683**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×10 |
+| 12:15 | **Dewin073**: Gingerbread Mansion, Paint Sealer | **Renn112218**: Reindeer Dragon |
+| 12:15 | **V4MPIR3_001**: Puffer Fish (R) | **V4MP1R_G0TH**: Chicken |
+| 12:15 | **qqwwezxx**: Crystal Egg ×2 | **TBHEmelie**: Skelicorn |
+| 12:15 | **TheRataYTQueso2**: Strawberry Hatchlings ×5, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Sofia7432b**: Turtle (NFR) |
+| 12:15 | **arrianaxq34**: Peachick, Patchy Bear | **nicornejaun**: Snowball Pug |
+| 12:15 | **Molopa5**: Turtle (NFR) | **towerlove_gg**: Goose (FR), Spring Bunny Feet, Bready Necklace, Crystal Egg ×12 |
+| 12:15 | **Stopan820**: Cake Friend (R) | **Aexelles**: Ride-A-Pet Potion |
+| 12:15 | **henrissy0**: Reindeer Dragon ×3 | **Juksa1218**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
