@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 23:26 UTC by the scrape workflow._
+_Updated 2026-12-13 23:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 23:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 105,534 | 2026-12-13T23:26 |
-| elve | 33 | 121,639 | 2026-12-13T23:25 |
+| amvgg | 33 | 105,699 | 2026-12-13T23:30 |
+| elve | 33 | 121,657 | 2026-12-13T23:30 |
 
-## AMVGG completed trades: 161,571 total
+## AMVGG completed trades: 161,608 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 6,839 |
+| 2026-12-13 | 6,876 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 23:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:21 | **FroggoGranola7330**: Elephant (R), Meerkat (R), Frost Fury, Sushi Penguin (NR), Alley Cat (NFR) | **Rica_Anne123**: Strawberry Hatchlings (N) |
-| 23:21 | **Countmeowww**: Arctic Fox (R) | **halloo_ixx**: Happy Duckling (MR) |
-| 23:21 | **nikysha009**: Fly-A-Pet Potion | **Icnobbadisalt**: Pet Handler Pro Certificate |
-| 23:21 | **IKSBmusicI**: Siamese Cat (FR), Munchkin Cat (R) | **Spooky_Aniyah**: Cow (R) |
-| 23:21 | **kalil4456**: Strawberry Hatchlings (R) | **daamsel**: Aussie Egg, Ride-A-Pet Potion ×4 |
-| 23:21 | **daamsel**: Candicorn (FR), Strawberry Hatchlings | **slabe_bayer**: Turtle (FR) |
-| 23:21 | **YOKOZ303**: Great Pyrenees (N) | **VeroPro3568**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 23:21 | **4hsurgeon**: Cryptid (M) | **tansywhiskers**: Bat Dragon (FR), Unicorn Horn |
-| 23:21 | **By_millsjos**: Werewolf (FR) | **Eugenia873**: Goth Shoes ×2, Elf Hat, Bready Necklace, Copter Hat, Banana Hat, Dirty Ducky (MR) |
-| 23:21 | **piespix**: Golden Ladybug (NR) | **jellyfish1248396**: Pineapple Owl |
-| 23:21 | **IoveEU**: S'mores Raccoon (NFR), Bready Necklace | **akardai**: Hamster (MFR) |
-| 23:21 | **Sweetleoxs**: Munchkin Cat (MFR) ×3, Munchkin Cat (M) | **Addmymainpls2332**: Mermicorn (MFR) |
-| 23:21 | **Robloxiana_xxx2011**: Dragonfruit Fox (MFR), Ride-A-Pet Potion | **idontknowman981**: Wooly Rhino (MFR) |
-| 23:21 | **K1tt3n00**: Brown Bear (FR), Polar Bear (FR), Ride-A-Pet Potion | **LUVS3MELON**: Halloween Evil Dachshund (MFR) |
-| 23:21 | **xcamillaomax**: Fairytale Egg ×18 | **Adoptme_issues**: Crystal Egg ×5 |
+| 23:30 | **rivefran26**: Black-Footed Ferret (M) | **haylie90kmkh**: Little Lamb ×18 |
+| 23:30 | **starswirl_64**: Toy Poodle ×4 | **pwaranoiia**: Ride-A-Pet Potion |
+| 23:30 | **C0PHYAK**: Elephant, Frostbite Cub (MR), Candicorn (FR) ×2, Frost Fury (FR) ×2, Pet Handler Pro Certificate ×2 | **Diec19Nuevec**: Cow (NFR) |
+| 23:30 | **ADOPTME_TRADE596**: Candicorn (MFR), Hare (MFR), Unicorn Backpack | **Giodg2006**: Winged Tiger (MFR) |
+| 23:30 | **adoptmefein0824**: Cow (FR) ×3, Unicorn (MFR) | **llanprolol1**: Haetae (FR) |
+| 23:30 | **puuuurrrraaawww**: T-Rex (NR) | **136t2**: Eco Natural Earth House |
+| 23:30 | **langjsjs**: Zombie Wolf (MR), Pomeranian (MR) | **GrindAccount_N1**: Siamese Cat |
+| 23:30 | **AVAPAWSXO**: Alpaca (FR), Goose (FR), Goose (R) ×3, Mini Pig (FR), Cabbit (FR), Peppermint Penguin (R), Mermicorn (FR), Mermicorn | **mdz_1219**: Giraffe (FR) |
+| 23:30 | **Miss1ng1111**: Kitty Bat (R) | **TxT_mybf**: Ride-A-Pet Potion |
+| 23:30 | **thomasgrey_348**: Harp Seal (MR), Pig (FR), Polar Bear (R) | **chlo333_alt**: Alpaca (FR) |
+| 23:30 | **manucraftyt01tina**: Ride-A-Pet Potion ×5 | **Baldyellowwoman**: Moon Rabbit, Snowball Pet, Zombie Wolf, Bunny Swirl, Lynx, Leviathan |
+| 23:30 | **lildaminii**: Kangaroo (FR) | **realestfrfr7**: Ride-A-Pet Potion ×18 |
+| 23:30 | **foreverforethel**: Strawberry Hatchlings (MFR), Strawberry Hatchlings (N) | **happysack21**: Sugar Axolotl (MFR), Momma Moose (MR), Munchkin Cat (MFR) |
+| 23:30 | **celzieva**: Reindeer Dragon (MFR), Polar Bear (R) | **gimanhii**: Border Collie (FR) |
+| 23:30 | **iaMatthieu1**: Turtle | **deadlydebutante**: Siamese Cat, Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
