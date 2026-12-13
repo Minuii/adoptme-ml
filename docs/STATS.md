@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 06:25 UTC by the scrape workflow._
+_Updated 2026-12-13 06:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 06:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 67,395 | 2026-12-13T06:25 |
-| elve | 33 | 77,627 | 2026-12-13T06:25 |
+| amvgg | 33 | 67,549 | 2026-12-13T06:30 |
+| elve | 33 | 77,640 | 2026-12-13T06:30 |
 
-## AMVGG completed trades: 156,036 total
+## AMVGG completed trades: 156,051 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 1,304 |
+| 2026-12-13 | 1,319 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 06:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:25 | **Papa_Ghost94**: Strawberry Hatchlings | **jenephiie**: Dango Penguins ×9 |
-| 06:25 | **Gybkabob593**: Count Slothula (M) | **h367h**: Gumball Caterpillar (MR), Water Opossum (N), Ice Moth Dragon (NFR), Irish Elk (N), Cattuccino (N), Shetland Pony Dark Brown (N), Princess Mare (M) |
-| 06:25 | **pira9000**: Pain au Chat, Forest Sprite ×4, Pandaguin Glooptodog, Little Lamb | **Acooz11**: Snowshoe Hare ×2 |
-| 06:25 | **iiiPinkyBlossomx**: Cow (R), Ride-A-Pet Potion ×6 | **llanprolol1**: Goose (R) |
-| 06:25 | **H4ppy_147**: Ride-A-Pet Potion | **iiiPinkyBlossomx**: Crystal Egg ×18 |
-| 06:25 | **K1MM007**: Dango Penguins (M), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Strawberry Shortcake Bat Dragon Backpack | **haiI3yyyy**: Halo |
-| 06:25 | **Yourgrandadpullsfr**: Strawberry Shortcake Bat Dragon (FR), Rainbow Maker, Candicorn, Candicorn (FR), Caterpillar (NR), Lion, Mochi Meow (MFR), Slimingo (MR), Koi Carp (MR) | **Slim3_Inf3rno583**: Cryptid (NFR) |
-| 06:25 | **darrylin_mendz**: Goth Shoes, Water Rabbit | **He_odtam**: Fly-A-Pet Potion ×2 |
-| 06:25 | **Mya_strawberryz**: Velocirooster | **manuaxolotyorignl**: Reindeer Dragon ×4 |
-| 06:25 | **monewoo99**: Shark Puppy | **24k_Luciddream8**: Strawberry Hatchlings (FR) |
-| 06:25 | **ameyyass**: Ride-A-Pet Potion ×2 | **RoseyGumamela**: Mochi Meow (M) |
-| 06:25 | **v3lvetRyx**: Corgi (M), Arctic Hare (M) | **zfjsfitst55**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 06:25 | **baz33l**: Pinkypillar (M), Thunderfisher (N), Mummy Spider (M), Purrowl, Purrowl (N) | **MISCHANYA1890**: Ride-A-Pet Potion |
-| 06:25 | **bigstar19902**: Reindeer Dragon ×4 | **Mica6g3**: Ride-A-Pet Potion |
-| 06:25 | **iDejaeast**: Toaster Hat | **foxxadmier**: Tiny Wings |
+| 06:30 | **hisforeverndalways**: Cabbit (FR), Fly-A-Pet Potion, Dango Penguins | **806abby**: Alpaca (FR) |
+| 06:30 | **bcbrybry**: Giraffe (FR), Kangaroo (FR) ×2 | **mommylove_724**: Frost Dragon (FR), Chocolate Chip Bat Dragon (NFR) |
+| 06:30 | **gtaumalesgrind**: Reindeer Dragon ×10 | **chipy8012**: Copycat (R) |
+| 06:30 | **smartes1230**: Harp Seal (MR) | **d0list3**: Tuxedo Cat (MR), Amami Rabbit (MFR) |
+| 06:30 | **o0Baby_Boy0o**: Shiver Wolf (MFR) | **jurenemarj**: Lamb (NFR), Mochi Meow (MR) |
+| 06:30 | **jakethenoob009**: Ezo Flying Squirrel ×18 | **131211o9**: Fly-A-Pet Potion |
+| 06:30 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **Klei1186**: Ride-A-Pet Potion |
+| 06:30 | **alay_kts**: Strawberry Hatchlings ×2 | **jurenemarj**: Ride-A-Pet Potion ×18 |
+| 06:30 | **No_puede19**: Cow (FR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×5 | **no0confio**: Strawberry Hatchlings ×5 |
+| 06:30 | **WebWizardd**: Icy Porcupine (N), Pomeranian (N), Starfish (N) | **u_rwx1**: Clockwork Mouse (M) |
+| 06:30 | **terezabatrin**: Alien Eyes Hat, Angus Calf | **u_rwx1**: Bready Necklace |
+| 06:30 | **gSeoul**: Corn Doggo, Chihuahua, Cattuccino, Stray Cat Dragon, Triple Stroller | **u_rwx1**: Ezo Flying Squirrel ×3 |
+| 06:30 | **rottingroyaltyyy**: Happy Clam (MFR), 2022 Birthday Confetti Cannon, Pig (R), Ice Cream Cone Hat, Fly-A-Pet Potion | **elize2315**: Cryptid (FR) |
+| 06:30 | **d4rlingjazzy**: Winter Fawn (N) | **Emidance14**: Gold Tiara, Gold Circle Glasses |
+| 06:30 | **Allyanaph124**: Owl (FR), Crow (FR), Sugar Glider (NFR) ×2, Lion Cub (MFR), Turtle (NFR) ×3, Dalmatian (FR) ×2, Monkey King, Alley Cat (MFR), Turtle (FR) ×3, Pig (FR) ×2 | **higuysitskobe**: Shadow Dragon (NFR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
