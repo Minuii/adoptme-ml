@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 17:25 UTC by the scrape workflow._
+_Updated 2026-12-13 17:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 17:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 91,839 | 2026-12-13T17:25 |
-| elve | 33 | 105,582 | 2026-12-13T17:25 |
+| amvgg | 33 | 92,039 | 2026-12-13T17:30 |
+| elve | 33 | 105,596 | 2026-12-13T17:30 |
 
-## AMVGG completed trades: 159,498 total
+## AMVGG completed trades: 159,555 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 4,766 |
+| 2026-12-13 | 4,823 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 17:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:25 | **1con1c_wowow**: Border Collie | **rinconbrandon2012**: Frost Unicorn (FR) |
-| 17:25 | **Culimundimulo**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 | **chiericoo**: Tiny Wings |
-| 17:25 | **diupzp**: Coyote (N) | **LostKeksik**: Ride-A-Pet Potion |
-| 17:25 | **smartes1230**: Water Rabbit (M), Mrs. Whiskerpips (MFR), Amami Rabbit (MR), Mr. Whiskerpips (MR) | **frostibunii**: Cow (FR) |
-| 17:25 | **OG_Kylen44840**: Parrot (FR) | **frost126537**: Goose (FR), Goose (R), Cow (R), Munchkin Cat (NR), Pig (FR), Ride-A-Pet Potion, Irish Water Spaniel (FR) |
-| 17:25 | **ihavesomuchbestie**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×5 | **08catman07**: Christmas Pudding Pup (N) |
-| 17:25 | **Lis_Thatonegirl**: Frost Dragon (FR), Cow (FR) ×2, Cow, Dalmatian (FR), Elephant (FR), Turtle (FR) | **OG_Kylen44840**: Frost Dragon (NFR) |
-| 17:25 | **yhunannpogi_123**: Electric Hornet (M) | **08catman07**: Fly-A-Pet Potion |
-| 17:25 | **bestfriend373737**: Jeff's Nametag | **maddy_maee08**: Spring Bunny Feet |
-| 17:25 | **svtoruuz**: Black Panther (MFR), Hyena (NFR), Ride-A-Pet Potion | **sugaraxoltlover**: Cow (FR) |
-| 17:25 | **Amelie_Schnei**: Ride-A-Pet Potion, Retired Egg ×10 | **roundy_headd**: Koala (N) |
-| 17:25 | **ADOPTME_amvg**: Latte Kitsune (NFR), Ninja Monkey (NFR) | **memamamomoo35**: Strawberry Hatchlings ×2 |
-| 17:25 | **dardaruni**: Toaster Hat | **hihiiloveadoptme**: 2022 Birthday Party Horn |
-| 17:25 | **cuthbertbean**: Parrot (MFR), Ring-Tailed Lemur (MFR) | **AL0HAELLIEXO**: Parrot (NFR), Hot Doggo (MFR), Flamingo (MFR) |
-| 17:25 | **faikubjotch**: Shiver Wolf (N) | **LeahxAngelx**: Fly-A-Pet Potion |
+| 17:30 | **sjkshwiei**: Ride-A-Pet Potion ×2 | **Headless_143**: Velociraptor (M), Teddy Bear Friend (M) |
+| 17:30 | **ySolzitax**: Shadow Dragon Ducky (MFR) | **Persephonesv**: Ride-A-Pet Potion ×7 |
+| 17:30 | **SpiritDreamWolf**: Werewolf (NFR) | **qlltm**: Cabbit (R) |
+| 17:30 | **Love_y0u370**: Tanuki (M), Propeller Hat | **maktraher5678**: Rose Dragon (R), Cattuccino (M) |
+| 17:30 | **nabozari112**: Copycat (MFR), Owlbear (NFR), Unicorn Horn | **Xl0vvbunii**: Werewolf (MFR) |
+| 17:30 | **Nere_19000**: Ride-A-Pet Potion | **jboonw**: Starfish ×12, St Bernard ×2 |
+| 17:30 | **CakesKD8**: Retired Egg ×5 | **zxcworty1**: Snowshoe Hare |
+| 17:30 | **msmirrorball89**: Moonlight Moth | **jessica020705**: Crystal Egg ×6 |
+| 17:30 | **dian_diW**: Blue Ringed Octopus (R), Clementine Owl | **La_AnabelleWii**: Ride-A-Pet Potion |
+| 17:30 | **DioBrando_pidr**: Candicorn, Ride-A-Pet Potion | **Laktozik1**: Fly-A-Pet Potion ×9 |
+| 17:30 | **lili95640**: Castle Hermit Crab (N), Fly-A-Pet Potion | **00z_u**: Christmas Pudding Pup |
+| 17:30 | **maxwertaq**: Mochi Meow (MFR) | **Ritylik_breynrot**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 17:30 | **CoolSomeboy38**: Reindeer Dragon ×3 | **like_kitty17**: Ride-A-Pet Potion |
+| 17:30 | **xSaD_Zzx**: Kitty Biscuit, Ride-A-Pet Potion | **like_kitty17**: Fly-A-Pet Potion |
+| 17:30 | **smartes1230**: Kangaroo (NFR) | **KitKat_134077**: Cow (FR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
