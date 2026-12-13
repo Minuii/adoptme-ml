@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 07:01 UTC by the scrape workflow._
+_Updated 2026-12-13 07:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 07:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 68,539 | 2026-12-13T07:00 |
-| elve | 33 | 78,830 | 2026-12-13T07:01 |
+| amvgg | 33 | 68,879 | 2026-12-13T07:10 |
+| elve | 33 | 79,409 | 2026-12-13T07:10 |
 
-## AMVGG completed trades: 156,130 total
+## AMVGG completed trades: 156,170 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 1,398 |
+| 2026-12-13 | 1,438 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 07:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:00 | **Gear_five3DY2**: Reindeer Dragon ×5 | **AL1N900**: Dragonfruit Fox (FR), Dango Penguins (R) |
-| 07:00 | **Tree092109**: Purrowl (N) ×2, Cattuccino | **rits4ka**: Ride-A-Pet Potion |
-| 07:00 | **Valzynxx**: Royal Palace Spaniel (NFR) | **h4_cd**: Pet Handler Pro Certificate |
-| 07:00 | **kmj081022**: Dalmatian (FR), Lion (FR), Magic House Door, Classic Trade Stand | **Naja_0055**: Hedgehog (R) |
-| 07:00 | **4Ieaf_clover**: Black Springer Spaniel (MFR), Snow Monkey | **beluga123_Y**: Kangaroo (FR) |
-| 07:00 | **Mazellovvvvv2**: Turtle (FR) | **Mer52771**: Fairy Bat Dragon (FR) |
-| 07:00 | **NathanPlayz83**: Arctic Reindeer (MFR), Crow (FR), Candicorn (MFR), Latte Kitsune (MFR), Chocolate Dutch Guinea Pig (MFR), Corn Doggo (MFR), Frostbite Cub (MFR), Ice Cream Cone Hat, Great Pyrenees (N) | **krishbubbo**: Diamond Butterfly (MFR) |
-| 07:00 | **alwayswichuu**: Chocolate Dutch Guinea Pig (N) | **Fracti0us**: Ride-A-Pet Potion ×6 |
-| 07:00 | **coolswagIsabella**: Pet Handler Pro Certificate ×6, Golden Lettuce, Maneki-Neko | **Milk_147017**: Puffin (NFR) |
-| 07:00 | **CHARSPLANET2**: Strawberry Hatchlings (MFR), Taco | **Vxmptomato**: Halo, Angel Wings, 2022 Birthday Party Hat, 2022 Birthday Cake, 2022 Birthday Cupcake Shoes, 2022 Birthday Confetti Cannon, 2022 Birthday Party Horn, Toaster Hat, Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet |
-| 07:00 | **girlyXflowerr**: Ride-A-Pet Potion ×2 | **123Itz_Charlotte**: Pet Handler Pro Certificate |
-| 07:00 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **Lerixiss**: Ride-A-Pet Potion |
-| 07:00 | **Tree092109**: Albino Bat, Ermine, Ocean Egg | **kolbasca_top**: Ride-A-Pet Potion |
-| 07:00 | **abscbngma123456**: Reindeer Dragon ×4 | **ghxstlyfriend**: Ride-A-Pet Potion |
-| 06:55 | **0021xv**: Unicorn | **09tz7**: Reindeer Dragon ×2 |
+| 07:10 | **soulwhisps**: Snowshoe Hare ×10 | **bobas_tea123**: Dragonfruit Fox |
+| 07:10 | **declaneden**: Nessie (R), Jeff's Nametag | **RAFA_shsyu**: Honey Badger |
+| 07:10 | **Sugarfly502**: Rose Dragon (MFR), Leviathan (MFR), Lunar Moon Bear (MFR) | **Heybolloboom**: Haetae (FR) |
+| 07:10 | **Gabbie_L0L**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×12, Axolotl (NR) | **HRIIIS616**: Meerkat (NFR), Gemstone Egg |
+| 07:10 | **ghxstlyfriend**: Christmas Pudding House | **iiiPinkyBlossomx**: Admin Abuse Egg ×18 |
+| 07:10 | **Tree092109**: Ghost Dog, Ghost Wolf, Emu | **themudwizard**: Ride-A-Pet Potion |
+| 07:10 | **jypit0410j**: Mini Pig (R), Goose (R), Alpaca (R), Amami Rabbit (MR), Strawberry Hatchlings, Swan (NR) | **C0xrbin**: Crow (FR) |
+| 07:10 | **Slushyunicorn0**: Candicorn (FR), Fly-A-Pet Potion | **cookiesenpai977727**: S'mores Raccoon (MFR) |
+| 07:10 | **JanexRachel**: Cerberus (R), Violet Butterfly | **DreamWalker_47**: Lava Dragon (R) |
+| 07:10 | **h0laqq**: Husky (MFR) | **amazon_duckhead**: Great Pyrenees (MFR), Puffer Fish (MFR) |
+| 07:10 | **Konnoplya**: Pupcicle ×2, Diamond Mahi Mahi, Retired Egg ×2 | **LoveYahBELLA**: Reindeer Dragon ×2 |
+| 07:10 | **FoxyChanU3U**: Munchkin Cat | **melstroy67676767676**: Pet Handler Pro Certificate ×5 |
+| 07:10 | **thesef4ngs**: Mushroom Friend (N) | **G0RDATRABA**: Fly-A-Pet Potion |
+| 07:10 | **Tree092109**: Ribbon Seal (N), Oakee Wizard, Oakee Knight (N), Pandaguin Glooptodog (N), Angus Calf, Chihuahua ×2, Ezo Flying Squirrel, Dire Wolf | **melstroy67676767676**: Ride-A-Pet Potion |
+| 07:10 | **Fan_deJennaO**: Jester Dragon (FR) | **nikysha009**: Ride-A-Pet Potion ×5 |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
