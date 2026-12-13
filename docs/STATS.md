@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 10:55 UTC by the scrape workflow._
+_Updated 2026-12-13 11:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 10:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 77,032 | 2026-12-13T10:55 |
-| elve | 33 | 88,858 | 2026-12-13T10:55 |
+| amvgg | 33 | 77,228 | 2026-12-13T11:00 |
+| elve | 33 | 88,943 | 2026-12-13T11:01 |
 
-## AMVGG completed trades: 157,161 total
+## AMVGG completed trades: 157,187 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 2,429 |
+| 2026-12-13 | 2,455 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 10:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:55 | **Roblox917634**: Strawberry Hatchlings (R) | **usrtokyoo**: Happy Duckling (MR) |
-| 10:55 | **zheka_12311**: Hot Doggo (FR) | **cryinginkyoto**: Fairy Bat Dragon (FR), Crocodile (R), Classic Trade Stand |
-| 10:55 | **dont_ask253**: Unicorn (MFR), Mistletroll (M) | **Nastymiopi**: Jellyfish (FR), Peachick (MFR) |
-| 10:55 | **love_donuts121**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion | **villatoro_17**: Arctic Fox (FR) |
-| 10:55 | **kaikikaikiplayz**: Cupid Dragon (R) | **Woah_nice34**: Frost Fury (FR) |
-| 10:55 | **ZoeMicro5874**: Reindeer Dragon ×8 | **itz_arabkap**: Fly-A-Pet Potion |
-| 10:55 | **bajsungen62**: Retired Egg ×2 | **Lauri_000000**: Ezo Flying Squirrel |
-| 10:55 | **Spartik20**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×2 | **hoyafangs**: Arctic Fox (R) |
-| 10:55 | **abscbngma123456**: Reindeer Dragon ×4 | **18mei_mei81**: Ride-A-Pet Potion |
-| 10:55 | **ggelpx**: Grim Dragon (FR), Octopus (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate | **kiranasablitaxx**: Turtle (FR) |
-| 10:55 | **Nere_19000**: Crystal Egg ×13 | **Annshdchh**: Ginger Cat ×4, Grinmoire, Stray Cat Dragon ×2, Pangolin, Spider Crab, Starfish ×2, Tan Chow-Chow |
-| 10:55 | **Chrsitopheriseating**: Munchkin Cat (FR), Unicorn (MFR), Toaster Hat, Strawberry Hatchlings | **K1MM007**: Werewolf (NR) |
-| 10:55 | **Renatakawaiionichan**: Irish Water Spaniel (MFR), 2022 Birthday Cake, Halo, Unicorn Horn, Dragonfruit Fox (MFR) | **K1MM007**: Strawberry Tortle (MFR), Toaster Hat |
-| 10:55 | **tixwii4**: Snowshoe Hare ×9 | **Nettchen25**: Ride-A-Pet Potion |
-| 10:55 | **Kathi1551111**: Jellyfish (MFR), Ice Cream Cone Hat | **atracttion**: Rainbow Maker ×2, 2022 Birthday Cake |
+| 11:00 | **ponchik_3721**: Fairy Bat Dragon (R), Ride-A-Pet Potion | **Shorty29072013**: Turtle (FR) |
+| 11:00 | **Josefine30082011**: Spring Bunny Hood, Eco Orange Pumpkin Pie Wings | **M1cahsWRLD**: Cherry Blossom Hang Glider |
+| 11:00 | **noaboa678**: Rose Dragon (MFR) | **Weepy_Ray**: Rainbow Maker |
+| 11:00 | **xstrawbae**: Shooting Star Board, Whoopee Cushion | **stop_runik**: Sheeeeep |
+| 11:00 | **Dima_98909**: Copycat ×2, Arctic Dusk Dragon (R), Velocirooster ×5, Ride-A-Pet Potion | **archivebni**: Monkey King (R) |
+| 11:00 | **mizixzy**: Ride-A-Pet Potion | **SanYTAS**:  |
+| 11:00 | **Maririna777**: Chihuahua ×3, Pain au Chat | **diliBOBJoeHasNuggets**: Ride-A-Pet Potion |
+| 11:00 | **Mikis_oll**: Alpaca, Fly-A-Pet Potion ×2, Ermine | **lalalou2223**: Munchkin Cat (R), Munchkin Cat (NR) |
+| 11:00 | **Cookie_PlaysYT3**: Royal Egg ×16 | **Mintiecorn**: Reindeer Dragon |
+| 11:00 | **ollxcq**: Bready Necklace, Puma, Snow Puma | **tr4d3s_adoptnew**: Burger Boots |
+| 11:00 | **YANA_568646**: Skelicorn | **123Itz_Charlotte**: Rabbit ×6 |
+| 11:00 | **YaZenSep2011**: Ride-A-Pet Potion, Shiba Inu (N) | **xiparo**: Reindeer Dragon ×3 |
+| 11:00 | **ew_darsky**: Fairy Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Diamond Butterfly (R), Turtle (FR), Turtle (R), Dragonfruit Fox (M) ×2, Pig (FR), Ride-A-Pet Potion | **AvaCometfish961**: Frost Dragon (FR) |
+| 11:00 | **xiparo**: Reindeer Dragon ×4 | **daanz2**: Ride-A-Pet Potion |
+| 11:00 | **errorbessy_008**: Candy Cane Snail, Puppeteer Hand, Flying Fairy | **dogieburn**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
