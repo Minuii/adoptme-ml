@@ -1,20 +1,20 @@
 # Collected data
 
-_Updated 2026-12-13 21:26 UTC by the scrape workflow._
+_Updated 2026-12-13 21:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 51 | 2026-11-11T1036Z | 2026-12-12T2131Z |
+| elve | 52 | 2026-11-11T1036Z | 2026-12-13T2130Z |
 | amvgg | 133 | 2026-11-11T1036Z | 2026-12-13T2031Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 101,175 | 2026-12-13T21:25 |
-| elve | 33 | 116,164 | 2026-12-13T21:25 |
+| amvgg | 33 | 101,361 | 2026-12-13T21:30 |
+| elve | 33 | 116,184 | 2026-12-13T21:30 |
 
 ## AMVGG completed trades: 161,013 total
 
@@ -55,25 +55,25 @@ _Updated 2026-12-13 21:26 UTC by the scrape workflow._
 | 21:21 | **ksjdjsky**: Kangaroo (FR), Ride-A-Pet Potion | **TarasevichMilana2010**: Flamingo (FR) |
 | 21:21 | **SanKonChia**: Reindeer Dragon ×16 | **XxDreamxX2000X**: Fly-A-Pet Potion ×2 |
 
-## Elvebredd value changes: 65,207 since 2023-09-16
+## Elvebredd value changes: 65,301 since 2023-09-16
 
 | When (UTC) | Item | Variant | Old | New |
 |---|---|---|---|---|
-| 2026-12-12 20:33 | Strawberry Hatchlings | mega fly ride | 226 | 214 |
-| 2026-12-12 20:33 | Strawberry Hatchlings | neon fly ride | 55 | 52 |
-| 2026-12-12 20:33 | Strawberry Hatchlings | default no potion | 12.75 | 12 |
-| 2026-12-12 20:33 | Tilcayo | mega fly ride | 313 | 297 |
-| 2026-12-12 20:33 | Tilcayo | neon fly ride | 75 | 71 |
-| 2026-12-12 20:33 | Tilcayo | default no potion | 17 | 16 |
-| 2026-12-12 20:33 | Flash Weasel | mega fly ride | 48 | 46 |
-| 2026-12-12 20:33 | Flash Weasel | neon fly ride | 11.5 | 11 |
-| 2026-12-12 20:33 | Flash Weasel | default no potion | 2.15 | 2 |
-| 2026-12-12 20:33 | Haetyphoon | mega fly ride | 50 | 48 |
-| 2026-12-12 20:33 | Haetyphoon | neon fly ride | 12 | 11.5 |
-| 2026-12-12 20:33 | Haetyphoon | default no potion | 2.25 | 2.15 |
-| 2026-12-12 20:33 | Kitty Biscuit | default no potion | 0.85 | 0.8 |
-| 2026-12-12 20:33 | Matcha Cat | mega fly ride | 112 | 108 |
-| 2026-12-12 20:33 | Matcha Cat | neon fly ride | 27 | 26 |
+| 2026-12-13 20:49 | Reindeer Dragon | mega fly ride | 13.65 | 11.7 |
+| 2026-12-13 20:49 | Reindeer Dragon | neon fly ride | 3.5 | 3 |
+| 2026-12-13 20:49 | Reindeer Dragon | default no potion | 0.5 | 0.4 |
+| 2026-12-13 20:49 | Strawberry Hatchlings | mega fly ride | 214 | 206 |
+| 2026-12-13 20:49 | Strawberry Hatchlings | neon fly ride | 52 | 50 |
+| 2026-12-13 20:49 | Strawberry Hatchlings | default no potion | 12 | 11.5 |
+| 2026-12-13 20:49 | Flash Weasel | mega fly ride | 46 | 42 |
+| 2026-12-13 20:49 | Flash Weasel | neon fly ride | 11 | 10 |
+| 2026-12-13 20:49 | Flash Weasel | default no potion | 2 | 1.75 |
+| 2026-12-13 20:49 | Haetyphoon | mega fly ride | 48 | 44 |
+| 2026-12-13 20:49 | Haetyphoon | neon fly ride | 11.5 | 10.5 |
+| 2026-12-13 20:49 | Haetyphoon | default no potion | 2.15 | 1.85 |
+| 2026-12-13 20:49 | Ballet Swan | mega fly ride | 92 | 90 |
+| 2026-12-13 20:49 | Solaris | mega fly ride | 46 | 42 |
+| 2026-12-13 20:49 | Solaris | neon fly ride | 11 | 10 |
 
 ## AMVGG value changes: 9,161 since 2026-06-02
 
