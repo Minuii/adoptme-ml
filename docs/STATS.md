@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-13 11:26 UTC by the scrape workflow._
+_Updated 2026-12-13 11:30 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 51 | 2026-11-11T1036Z | 2026-12-12T2131Z |
-| amvgg | 128 | 2026-11-11T1036Z | 2026-12-12T1530Z |
+| amvgg | 129 | 2026-11-11T1036Z | 2026-12-13T1130Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 78,174 | 2026-12-13T11:25 |
-| elve | 33 | 90,144 | 2026-12-13T11:25 |
+| amvgg | 33 | 78,383 | 2026-12-13T11:30 |
+| elve | 33 | 90,166 | 2026-12-13T11:30 |
 
-## AMVGG completed trades: 157,300 total
+## AMVGG completed trades: 157,349 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 2,568 |
+| 2026-12-13 | 2,617 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 11:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:25 | **smurf_578**: Retired Egg ×18 | **meyok_56**: Fairytale Egg ×18 |
-| 11:25 | **Vip47159**: Ladybug (MFR) | **Nothing_ToSugaglider**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 11:25 | **xiparo**: Reindeer Dragon (N) | **Tiditdfoyfiyfoy_me**: Ride-A-Pet Potion ×2 |
-| 11:25 | **fr_tae09**: Reindeer Dragon ×4 | **XccarrottX**: Fly-A-Pet Potion |
-| 11:25 | **yanchik0067**: Munchkin Cat (R) | **Lemonade_Cookies**: Frost Fury (FR), Jester Dragon (FR) |
-| 11:25 | **ZoeMicro5874**: Reindeer Dragon ×8 | **Mary_mxdx**: Fly-A-Pet Potion |
-| 11:25 | **yanchik0067**: Cow (R) | **Vicky92022u8**: Munchkin Cat (R), Lion Cub (R), Lion Cub, Brown Bear (FR), Owlbear, Fly-A-Pet Potion, Chihuahua |
-| 11:25 | **EmiXMisty**: Giraffe (MFR), Frost Dragon (FR), Turtle (FR) | **ddolls1nss**: Bat Dragon (NFR), Giraffe (NFR) |
-| 11:25 | **PixiePawsTrade**: Reindeer Dragon ×4 | **Jjibl_2020ni**: Ride-A-Pet Potion |
-| 11:25 | **Vanlyzn26**: Reindeer Dragon ×16 | **bad_boss1235**: Ride-A-Pet Potion ×4 |
-| 11:25 | **180TB**: Reindeer Dragon ×7 | **Mary_mxdx**: Fly-A-Pet Potion |
-| 11:25 | **strawberry_BELKA**: Ezo Flying Squirrel (MR), Reindeer Dragon ×3, Strawberry Hatchlings (FR) | **Simplxybaes**: Reindeer Dragon (MFR) |
-| 11:25 | **KiLoProKH007**: Electric Hornet (M) | **htw0127**: Ride-A-Pet Potion ×2 |
-| 11:25 | **TrvstedEmX**: Reindeer Dragon ×6 | **Polinatroom**: Fly-A-Pet Potion |
-| 11:25 | **Lavat9MirageR9Snare3**: Crystal Egg ×18 | **p00lzen08**: Kitty Biscuit |
+| 11:30 | **Lola242532**: Stray Cat Dragon (N), Stray Cat Dragon, Golden Dragon (N), Golden Dragon (R), Skelicorn, Purrowl ×2, Zombie Chick, Nebula Snake, Cherub Chipmunk, Bunny, Glyptodon Ducky | **ChangeHerWay**: Ride-A-Pet Potion ×2 |
+| 11:30 | **Helper_dod**: Siamese Cat | **qwutrs**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×14 |
+| 11:30 | **St4rr88**: Capricorn (F) | **ZackLee188**: Ride-A-Pet Potion |
+| 11:30 | **RealVeronnisaa**: Teddy Bear Friend (M) | **dulcetise**: Ride-A-Pet Potion |
+| 11:30 | **Lim_Mellon**: Arctic Reindeer (FR), Ride-A-Pet Potion ×2, Rock (MR), Apple Owl (NR) | **maxwertaq**: Dalmatian (FR) |
+| 11:30 | **beth_tam10ALT**: Chocolate Chip Bat Dragon (MFR), Ice Cream Cone Hat, Elf Hat | **loafactory**: Haetae (NFR) |
+| 11:30 | **Mia_kat1810**: Giant Anteater, Pupcicle (N), Rhino (NR) | **xxmoyzz**: Strawberry Tortle |
+| 11:30 | **no_namebns06**: Fairy Bat Dragon (FR), Ride-A-Pet Potion ×5, Red Dutch Guinea Pig | **raraa_cute61**: Cow (R) |
+| 11:30 | **Kaeya_Phoenix**: Ride-A-Pet Potion ×10, Fly-A-Pet Potion ×2 | **Yukitooo123**: Tilcayo |
+| 11:30 | **zxcretrobot**: Slimingo (MFR) | **Yukitooo123**: Strawberry Hatchlings |
+| 11:30 | **Yukitooo123**: Strawberry Hatchlings (NFR) | **ErrorAccountInactive**: Strawberry Hatchlings (FR), Strawberry Hatchlings ×3, Abyssinian Cat (MFR), Skelicorn (M), Pandaguin Glooptodog (M) |
+| 11:30 | **St4rr88**: Snow Owl, Pupcake | **Fiat_ouo**: Ride-A-Pet Potion |
+| 11:30 | **RealVeronnisaa**: Bobageist (M) | **Fiat_ouo**: Ride-A-Pet Potion |
+| 11:30 | **mizixzy**: Lion Cub (MFR) | **MHE_965**: Cryptid (FR) |
+| 11:30 | **mateusandresso**: Water Moon Bear (M) | **kaow_1901**: Yeti (NFR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
