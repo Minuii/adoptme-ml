@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 04:31 UTC by the scrape workflow._
+_Updated 2026-12-13 04:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 04:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 63,611 | 2026-12-13T04:30 |
-| elve | 33 | 72,966 | 2026-12-13T04:30 |
+| amvgg | 33 | 63,961 | 2026-12-13T04:40 |
+| elve | 33 | 73,606 | 2026-12-13T04:40 |
 
-## AMVGG completed trades: 155,688 total
+## AMVGG completed trades: 155,711 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 956 |
+| 2026-12-13 | 979 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 04:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:30 | **is_Hector**: Ezo Flying Squirrel (N) ×6 | **10Toze**: Llama (R) |
-| 04:30 | **soytradeadoraadopt**: Golden Griffin (NR), Alicorn (N), Dragon (N), Bobageist (N) | **cwooard_x**: Fly-A-Pet Potion |
-| 04:30 | **ohemgeelolxd**: Moon Rabbit (NFR) | **lovinqmandi**: Groundhog |
-| 04:30 | **Rose1616160**: Ride-A-Pet Potion | **mizixzy**: Strawberry Shortcake Ducky, Reindeer Dragon |
-| 04:30 | **bittermeIody**: Haetyphoon, Raccoon (N) | **princesx_0716**: Ballet Swan |
-| 04:30 | **Katkittymeowz**: Strawberry Hatchlings | **aangelss11**: Dragonfruit Fox (NFR), Dragonfruit Fox (R), Dragonfruit Fox |
-| 04:30 | **Pipkaaaa7**: Ride-A-Pet Potion ×16, Fly-A-Pet Potion | **branquinha_1817**: Kangaroo (FR) |
-| 04:30 | **vanilqueenxx**: Musk Ox, Halloween White Skeleton Dog, Little Lamb | **jessica020705**: Snowshoe Hare ×3 |
-| 04:30 | **Gamer_niveldios**: Dalmatian (FR), Arctic Reindeer (FR) | **Mat_672108**: Blazing Lion (FR) |
-| 04:30 | **icedmatchayummy**: Rain Cloud Hat, Spring Bunny Hood | **dhyya_d**: Unicorn Horn |
-| 04:30 | **stegosaurs_4**: Diamond Hummingbird (NFR) | **nikolasitobbe**: Turtle |
-| 04:30 | **lapotaxie_ECM**: Happy Clam, Platypus, Pancake Stack ×2, Amami Rabbit (N), Pupcake (NR) ×2, Flower Power Duckling (N), Fly-A-Pet Potion ×2, Pet Handler Pro Certificate, Llama, Candy Hare, Spring Bunny Feet, Chocolate Dutch Guinea Pig, Unicorn (R), Mule, Burger Boots | **its_liaplays17**:  |
-| 04:30 | **nnoixz**: Chihuahua ×10 | **kxil_008**: Pet Handler Pro Certificate |
-| 04:30 | **wskdaks**: Emberlight (M) | **lostinrest**: Reindeer Dragon ×16 |
-| 04:30 | **Sofi_sp117**: Kiwi Kiwi ×13 | **123Treksrules001**: Fly-A-Pet Potion ×2 |
+| 04:40 | **AvaNari2010**: Stray Cat Dragon ×3 | **Yiyi_4589**: Reindeer Dragon |
+| 04:40 | **XLilyL0veX**: Panda (MFR), Silverback Gorilla (NFR) | **Aerolinfinity**: Strawberry Hatchlings (NFR) |
+| 04:40 | **carolzinhac2009**: Kangaroo (FR) | **MissLadybug611**: Ride-A-Pet Potion ×18 |
+| 04:40 | **Stxrrynight0303**: Ezo Flying Squirrel (N) | **AvaNari2010**: Retired Egg ×18 |
+| 04:40 | **RukkaaStore**: Turtle (FR) | **slabe_bayer**: Strawberry Hatchlings (FR), Strawberry Hatchlings |
+| 04:40 | **Sweetie_Ofc2**: Ancient Dragon ×10 | **Bravo_Avocado**: Ride-A-Pet Potion |
+| 04:40 | **Panda_Ice46**: Goose (R) | **Aerolinfinity**: Cabbit (FR), Haetyphoon |
+| 04:40 | **Aerolinfinity**: Cabbit (FR), Matcha Cat | **123luna958**: Strawberry Shortcake Bat Dragon (FR) |
+| 04:40 | **pawtrifying**: Candicorn (NFR), Ride-A-Pet Potion | **kaylamicmi**: Chocolate Chip Bat Dragon (FR) |
+| 04:40 | **wskdaks**: Mochi Meow (M), Admin Abuse Egg | **lostinrest**: Reindeer Dragon ×5 |
+| 04:40 | **DoucTrades**: Momma Moose (MR), Dire Wolf (MR), Gingerbread Reindeer (R), Mushroom Friend (N) | **thesef4ngs**: Strawberry Hatchlings |
+| 04:40 | **is_Hector**: Llama (R) | **ikabackflip**: Ride-A-Pet Potion ×2 |
+| 04:40 | **watchumyreasonbe**: Strawberry Tortle (R), Strawberry Hat | **vu7ee**: Strawberry Hatchlings (FR) |
+| 04:40 | **kxcllvs**: Arctic Reindeer (NFR), Mini Pig (FR), Turtle (FR), Siamese Cat (R), Strawberry Hatchlings, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6 | **C0xrbin**: Owl (FR) |
+| 04:40 | **Ent3r_UsernameHere**: Admin Abuse Egg ×18 | **pinkypop22222**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
