@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 05:01 UTC by the scrape workflow._
+_Updated 2026-12-13 05:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 05:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 64,625 | 2026-12-13T05:00 |
-| elve | 33 | 74,164 | 2026-12-13T05:01 |
+| amvgg | 33 | 64,951 | 2026-12-13T05:10 |
+| elve | 33 | 74,646 | 2026-12-13T05:10 |
 
-## AMVGG completed trades: 155,768 total
+## AMVGG completed trades: 155,784 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 1,036 |
+| 2026-12-13 | 1,052 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 05:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:00 | **Coconut_playz1010**: Cow (FR), Meerkat (R) | **tornresentment**: Haetyphoon (MR) |
-| 05:00 | **MorpekoMuncher**: Fly-A-Pet Potion | **is_Hector**: Alicorn ×18 |
-| 05:00 | **MissLadybug611**: Kangaroo (FR) ×2 | **lovelydove480**: Cow (FR) |
-| 05:00 | **Heart78367**: Strawberry Shortcake Bat Dragon (R), Ride-A-Pet Potion | **BIg_BoRdy**: Strawberry Shortcake Bat Dragon (FR) |
-| 05:00 | **Exhowishpers**: Peppermint Penguin (N), Rainbow Maker, Unicorn Horn, 2022 Birthday Party Horn, Unicorn Backpack, Spring Bunny Feet | **Hxsimi_aki0**: Cryptid (NFR) |
-| 05:00 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **isa4eternity**: Ride-A-Pet Potion |
-| 05:00 | **tw1nkle3788**: Arctic Reindeer (FR), Candicorn (NR), Candicorn (FR) | **Ghxstlyr1n**: Cryptid (FR), Spring Bunny Hood, Fly-A-Pet Potion |
-| 05:00 | **E1aPup**: Strawberry Shortcake Bat Dragon (FR), Shark Puppy (FR) | **BawanaEddie**: Dalmatian (FR) |
-| 05:00 | **TiffanyKimberIy**: Hedgehog, Elephant, Polar Bear (NFR), Panda (MFR), Frost Fury (MFR), Chocolate Dutch Guinea Pig (MFR), Dodo (MFR), Puffer Fish (MFR), King Bee (MFR), Queen Bee (NFR), Koala (MFR) | **joeking223200**: Frost Dragon (FR) |
-| 05:00 | **cupcake24085**: Strawberry Hatchlings | **killerman_xd1**: Reindeer Dragon ×16 |
-| 05:00 | **classicsxmmy**: Goose (FR), Strawberry Penguin (R), Rose Dragon | **Komo4ek_IIIePsTu**: Mini Pig (FR) |
-| 05:00 | **awfuldxll**: Siamese Cat (FR), Unicorn Horn, Pupcicle (MFR) | **AiBike_2akk**: Alley Cat (MFR) |
-| 05:00 | **gtaumalesgrind**: Reindeer Dragon ×18 | **Lovey_altacc9**: Matcha Cat ×2, French Bulldog (NR) |
-| 05:00 | **Undobedwars**: Reindeer Dragon ×9 | **RGAKL10**: Ride-A-Pet Potion ×4 |
-| 04:55 | **asteryynn**: Wild Boar | **pacifiedxi**: Ride-A-Pet Potion |
+| 05:10 | **Itzz_Leonie453**: Owlbear (NFR), Frost Phoenix (NFR) | **juie100**: Alpaca |
+| 05:10 | **Stxrrynight0303**: Chihuahua | **LoveYahBELLA**: Retired Egg ×12 |
+| 05:10 | **Cutyaltacc**: Koala (MR) | **ErikaLa_Proxd**: Matcha Cat (FR) |
+| 05:10 | **nole93284**: Unicorn Backpack | **Stylezz1k**: Schoolhouse Home |
+| 05:10 | **ylioru**: Turtle (FR), Kangaroo (FR) | **Lomoaro**: Haetyphoon (MFR) |
+| 05:10 | **jerecbacar**: Fly-A-Pet Potion ×2, Dog (FR) | **acac2c**: Axolotl (FR) |
+| 05:10 | **aauwreia**: Tiny Wings | **Queen_Scarlet195**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×4 |
+| 05:10 | **shina_china15**: Cow (NFR), Kangaroo (FR), Turtle (FR), Ride-A-Pet Potion | **xpys20**: Haetae (FR) |
+| 05:10 | **xXPurpleWingXx**: Frost Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Peppermint Penguin (FR), Cow, Brown Bear | **hoschakaI**: Giraffe (FR) |
+| 05:10 | **x7qir**: Strawberry Shortcake Bat Dragon (FR), Candicorn (FR), Peppermint Penguin (R) | **xXPurpleWingXx**: Cryptid (FR) |
+| 05:10 | **froslasses**: Frost Dragon (FR), Cryptid (FR) | **xXPurpleWingXx**: Strawberry Shortcake Bat Dragon (MFR) |
+| 05:10 | **mik4xiu_altt**: Rainbow Maker | **ThatgirlAyano**: Strawberry Shortcake Bat Dragon (FR), 2022 Birthday Party Hat |
+| 05:10 | **Tofifi_1214**: Starfish (NFR) | **gatomuaaa**: Ride-A-Pet Potion |
+| 05:06 | **LlLITHH_00**: Crystal Egg ×18 | **raraa_cute61**: Ride-A-Pet Potion |
+| 05:06 | **Sp1nd_sh**: Fly-A-Pet Potion, Ride-A-Pet Potion | **amnadastuven**: Snowshoe Hare (M) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
