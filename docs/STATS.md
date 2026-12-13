@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 17:46 UTC by the scrape workflow._
+_Updated 2026-12-13 17:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 17:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 92,637 | 2026-12-13T17:45 |
-| elve | 33 | 106,258 | 2026-12-13T17:46 |
+| amvgg | 33 | 93,027 | 2026-12-13T17:55 |
+| elve | 33 | 106,843 | 2026-12-13T17:55 |
 
-## AMVGG completed trades: 159,679 total
+## AMVGG completed trades: 159,750 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 4,947 |
+| 2026-12-13 | 5,018 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 17:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:45 | **umutt3413**: Bat Dragon (FR) | **hyperrthermeow**: Shadow Dragon (FR), Arctic Reindeer (R), Cow (FR), Flamingo (FR), Mermicorn, Fallow Deer (MFR), Goose, Arctic Fox (R) |
-| 17:45 | **arishkaaaaaaa5430**: Strawberry Hatchlings | **yuri_enjoyer12**: Candicorn |
-| 17:45 | **Unikitty222ka**: Aurora Fox (FR), Glormy Leo (R), Pet Handler Pro Certificate, Flaming Fox | **Kkristiksy**: Munchkin Cat (R), Ride-A-Pet Potion |
-| 17:45 | **Larisa_DiecooleSocke**: Ride-A-Pet Potion | **Klaysi_flayra**: Shetland Pony White (N) |
-| 17:45 | **Pi5okhhcv**: Reindeer Dragon ×5 | **Murka_2454**: Ride-A-Pet Potion |
-| 17:45 | **dinosaurspots**: Chicken (NFR), Octopus (NR), Winged Horse (NR), Alicorn (N), Rubber Ducky (M) | **yaerinx0**: Unicorn (MFR) |
-| 17:45 | **Anastasika_agent**: Copycat (NR) | **7mariam8aliy**: Siamese Cat |
-| 17:45 | **sjskbdbsnsks**: Ballet Swan | **Luz_inuzuka**: Fly-A-Pet Potion ×2 |
-| 17:45 | **sjskbdbsnsks**: Great Pyrenees (M), Tarsier (N), Tan Chow-Chow (N) | **Ironchild6658**: Great Pyrenees (MFR) |
-| 17:45 | **Unicorn_fan22123**: Fly-A-Pet Potion, Ginger Cat (N) | **jboonw**: Dog (M), Cat (NFR), Dugong (N), Ghost (N), Ground Sloth (R), Mexican Wolf, Monkey (NR) |
-| 17:45 | **xxxxproxxxx5500**: Zombie Chick (M) ×2 | **cteklo152**: Lava Dragon (FR) |
-| 17:45 | **Mary_kitty27052009**: Siamese Cat (NFR), Albino Bat (NFR) | **bundledbatss**: Alpaca (R), Kangaroo (FR) |
-| 17:45 | **AliceAvokadi**: Silverback Gorilla | **wzxsaqz**: Fly-A-Pet Potion ×3 |
-| 17:45 | **hariusaa**: Rain Cloud Hat | **Little_babydaisy**: Super Saru (MFR) |
-| 17:45 | **paradiseismillie**: Bat Dragon (FR), Cracked Egg | **Inezrx**: Cryptid (R), African Wild Dog (NFR), Owl (FR), Flamingo (FR), Munchkin Cat (NFR) |
+| 17:55 | **yayaunicorne166**: Persian Cat (MFR), Starfish (MFR) | **Ilovebordercollie129**: Reindeer Dragon ×15 |
+| 17:55 | **Kotosonoha**: Fly-A-Pet Potion ×10 | **xyudrocher666**: Kangaroo (R), Ride-A-Pet Potion |
+| 17:55 | **w0uyw**: Frost Fury (FR), Snow Owl (R), King Bee (FR), Horse (FR), Frog (R), Dragon (NFR), Mochi Meow (R), Dango Penguins (FR), Purrowl (NR), Chocolate Dutch Guinea Pig (R), Skelicorn (R), Kitty Bat (R), Reindeer Dragon, Snowy Mammoth | **op_con0**: Kangaroo (FR) |
+| 17:55 | **Bad_angel0006**: Mirai Moth (MR) | **choco_bamowo**: Papa Moose |
+| 17:55 | **ssuinzx**: Kangaroo (FR), Fly-A-Pet Potion ×2, Pet Handler Pro Certificate ×2, Ride-A-Pet Potion ×9 | **op_con0**: Cow (FR) |
+| 17:55 | **235l88**: Caramelgeist (N) ×2, Jacobin Pigeon (N) ×2, Boohoo (N), Shoebill (N) ×2, Bolt (N) | **piggyking1234567sis**: Ride-A-Pet Potion, Ruddy Duck (M) |
+| 17:55 | **roblox_user_3025430114**: Kangaroo (FR) | **op_con0**: Flamingo (R) |
+| 17:55 | **martins10530**: Fly-A-Pet Potion ×3 | **nayenrs**: Reindeer Dragon ×9 |
+| 17:55 | **martins10530**: Shark Puppy | **Realunbothrd**: Reindeer Dragon ×17 |
+| 17:55 | **lunazayas12**: Kappakid (MR) | **loisvalerie**: Villain Gibbon (N), Halloween White Skeleton Dog (N), Komodo Dragon (N), Kappakid (N) |
+| 17:55 | **keoss1579**: Frost Fury (FR) | **amnadastuven**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion, Magic House Door |
+| 17:55 | **seashellseaaa**: Ermine (M), River Otter (M), Wolf (N), Chick (NFR), Pet Handler Pro Certificate, Chocolate Dutch Guinea Pig, Golden Hamster (R), Goldhorn (R) | **NekitPolyakov18**: Blue Dog (FR) |
+| 17:55 | **bigstar19902**: Reindeer Dragon ×6 | **FRIK_RR**: Ride-A-Pet Potion |
+| 17:55 | **sneganii**: Alicorn, Dragon | **YOKOZ303**: Dragon's Castle |
+| 17:55 | **le_774**: Velocirooster | **cutik_04**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
