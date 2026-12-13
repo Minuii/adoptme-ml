@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 12:46 UTC by the scrape workflow._
+_Updated 2026-12-13 12:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 12:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 81,134 | 2026-12-13T12:45 |
-| elve | 33 | 93,418 | 2026-12-13T12:46 |
+| amvgg | 33 | 81,522 | 2026-12-13T12:55 |
+| elve | 33 | 94,026 | 2026-12-13T12:55 |
 
-## AMVGG completed trades: 157,732 total
+## AMVGG completed trades: 157,752 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 3,000 |
+| 2026-12-13 | 3,020 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 12:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:45 | **abscbngma123456**: Crystal Egg ×18 | **minnelave**: Ride-A-Pet Potion |
-| 12:45 | **aliqwxs**: Ride-A-Pet Potion | **soy_peludito**: Pirate Ship House |
-| 12:45 | **sos_lolka1**: Cattuccino (N), Sloth (R) | **himary626**: Ride-A-Pet Potion |
-| 12:45 | **Len_2212**: Ride-A-Pet Potion ×10 | **lu_veekby**: Munchkin Cat |
-| 12:45 | **Mashaismybest**: Pig (FR), Alley Cat, Ride-A-Pet Potion ×3, Snowshoe Hare ×4 | **Egorgoric13**: Albino Monkey (FR) |
-| 12:45 | **summerteigetje**: Elf Hat, Candy Cane (Pet Wear), Happy Clam | **meny09155**: Christmas Pudding Pup |
-| 12:45 | **Telepat37**: Reindeer Dragon (R) | **tomateamelie**: Ride-A-Pet Potion |
-| 12:45 | **1luvchloeee**: Tiny Wings | **Chiikaaae**: Chihuahua (M), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Thunderfisher (M) |
-| 12:45 | **wx8zqxx**: Tio De Nadal, Tuxedo Cat | **eulien_37**: Strawberry Hatchlings |
-| 12:45 | **Onangkomang**: Rhino | **Polinatroom**: Ride-A-Pet Potion |
-| 12:45 | **veiixzlj**: Red Sand Dollar (MFR) | **Luxury0ariana**: French Bulldog (MFR) |
-| 12:45 | **King1_MoonOpAlt2**: Harp Seal, Ginger Cat | **yuujchaan**: Fly-A-Pet Potion |
-| 12:45 | **taigiiiiiee**: Frost Fury | **Vip47159**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
-| 12:45 | **udyey2u**: Turtle (FR), Ride-A-Pet Potion ×4, Pet Handler Pro Certificate | **Stopan820**: Sugar Glider (FR) |
-| 12:45 | **Nori_Marshmello**: Border Collie (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×7 | **King1_MoonOpAlt2**: Honey Badger (NFR) |
+| 12:51 | **hoyafangs**: Harp Seal (N) | **byrmallga**: Chocolate Dutch Guinea Pig, Fly-A-Pet Potion, Pet Handler Pro Certificate |
+| 12:51 | **943049209d**: Goose (FR), Spring Bunny Hood, Fly-A-Pet Potion, Ride-A-Pet Potion | **alinka_lobabklna**: Turtle (NFR) |
+| 12:51 | **nayenrs**: Reindeer Dragon ×8 | **ZEK34COMODIN**: Ride-A-Pet Potion ×2 |
+| 12:51 | **Adoptme_guru9**: Copycat (MFR), Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR) | **itslachlan_X**: Siamese Cat (MFR) |
+| 12:51 | **Julee_Lov**: Retired Egg ×6 | **nasoc93**: Nurse Shark ×2, Paint Sealer |
+| 12:51 | **pwupi_spwinkl**: Ghost Bunny (MFR), Sushi Penguin (NR), Rain Boots, Harp Seal | **SM1LY_B2ACH**: Lamb (MFR) |
+| 12:51 | **alllin_555**: Unicorn (NFR), Diamond Unicorn (NR), Hyena (R), Fire Stallion (NR), Jester Dragon (FR), Pupcake (R), Waffle Wyrm (R), Chocolate Dutch Guinea Pig (R) | **Dianatorgoo**: Kangaroo (FR) |
+| 12:51 | **noob1962963**: Ride-A-Pet Potion ×3, Reindeer Dragon ×15 | **ADVENT1235678**: Strawberry Hatchlings |
+| 12:51 | **C0PHYAK**: Kangaroo (FR), Kangaroo (R) ×4, Pet Handler Pro Certificate, Ride-A-Pet Potion ×6 | **5kHxll**: Evil Unicorn (FR) |
+| 12:51 | **dardaruni**: Arctic Dusk Dragon (FR) | **MissAshantiDiorrr**: Spring Bunny Hood |
+| 12:51 | **yukichan_senpai123**: Strawberry Tortle (FR), Gorilla (M), Muskrat (MR) | **maxbax_maxbax**: Albino Monkey (FR) |
+| 12:51 | **elionadinda**: Black Moon Bear (M), 2D Box ×2, Lunar Tiger Box | **kolbasca_top**: Fly-A-Pet Potion |
+| 12:51 | **Dominik_torento02**: Candicorn (R) | **Ihateroblox68141**: Grim Dragon (FR) |
+| 12:51 | **maplesinautumn**: Pet Handler Pro Certificate | **slytharies**: Ride-A-Pet Potion ×2 |
+| 12:51 | **nnk_ill**: Candicorn, Arctic Fox (R), Latte Kitsune (NR), Clockwork Mouse (N), Ancient Dragon | **5kHxll**: Cow (FR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
