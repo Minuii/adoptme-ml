@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 05:31 UTC by the scrape workflow._
+_Updated 2026-12-13 05:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 05:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 65,632 | 2026-12-13T05:30 |
-| elve | 33 | 75,250 | 2026-12-13T05:30 |
+| amvgg | 33 | 65,976 | 2026-12-13T05:40 |
+| elve | 33 | 75,830 | 2026-12-13T05:40 |
 
-## AMVGG completed trades: 155,851 total
+## AMVGG completed trades: 155,877 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 1,119 |
+| 2026-12-13 | 1,145 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 05:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:25 | **qzeifnx_1**: Maine Coon (N) | **Bunny_189659**: Fly-A-Pet Potion |
-| 05:25 | **Vanlyzn26**: Reindeer Dragon ×18 | **Pycckuu_Zelobek2009**: Ride-A-Pet Potion ×6 |
-| 05:25 | **gtaumalesgrind**: Reindeer Dragon ×18 | **Lexi_31825**: Sushi Penguin, Strawberry Hatchlings, Banana Hat, Bready Necklace |
-| 05:25 | **SparkysAlt123**: Gingerbread Hare (M) | **Jelliyuew1**: Black Tiger (M), Ermine (M) |
-| 05:25 | **mavissx_0**: Matcha Cat (NFR), Ride-A-Pet Potion, Rainbow Stroller | **Cutyaltacc**: Dango Penguins (MFR) |
-| 05:25 | **Anabellasilva2**: Parrot (FR), Turtle (FR), Flaming Zebra (MFR), Scarlet Butterfly (M), Ride-A-Pet Potion | **Nastymiopi**: Owl (FR) |
-| 05:25 | **milkanaru2_13**: Munchkin Cat (FR), Tiny Wings, Pet Handler Pro Certificate | **cookieswirlcee123333**: Siamese Cat (FR) |
-| 05:25 | **gtaumalesgrind**: Reindeer Dragon ×18 | **hellokid8203**: Matcha Cat, Leopard Shark (NR) |
-| 05:25 | **wtsXJulzZzX**: Fly-A-Pet Potion | **sdean716**: Black Chow-Chow, Golden King Penguin, Phoenix |
-| 05:25 | **Shynisocool**: Ride-A-Pet Potion ×2 | **maks070706**: Frosty Glow Mega Neon Paint ×2 |
-| 05:25 | **mizixzy**: Reindeer Dragon ×2 | **moonvboba**: Ride-A-Pet Potion |
-| 05:25 | **maks070706**: Golden Walrus (R), Dire Wolf (NR) | **sjkshwiei**: Ride-A-Pet Potion ×2 |
-| 05:25 | **Heart78367**: Peacock, Christmas Spirit | **ugl4st3phan**: Ride-A-Pet Potion |
-| 05:25 | **Star057127**: Granny Wolf (M), Fire Stallion, Sea Turtle, Poodle (N), Parakeet (N), Fairytale Egg ×4 | **milkixis1**: Ride-A-Pet Potion |
-| 05:25 | **sadlostbunnie**: Reindeer Dragon ×3 | **Uh_TotallynotKaiah1**: Ride-A-Pet Potion |
+| 05:40 | **Itz_Marsie**: Endangered Egg ×3 | **ally_darobloxbudy**: Retired Egg ×3 |
+| 05:40 | **TMDung20**: Ride-A-Pet Potion ×3 | **IsaFire7w73**: Jester Dragon |
+| 05:40 | **HannaMontanasing**: Munchkin Cat (M), Munchkin Cat (MFR) ×3, Chocolate Dutch Guinea Pig (MFR), Strawberry Hatchlings | **Sweetleoxs**: Hot Doggo (MFR) |
+| 05:40 | **psyylips**: Cattuccino (MFR), Purrowl (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Pastelthebunny1**: Cake Friend (MFR) |
+| 05:40 | **boskut12**: Turtle (FR), Ram (MR), Undead Jousting Horse, Shadow Dragon Ducky (MR), Copycat, Burger Bear (NR), Naughty Mistletroll, Pancake Stack | **IidoxxiniI**: Cryptid (FR) |
+| 05:40 | **france11106**: Strawberry Hatchlings ×3, Tortuga de la Isla (R) | **AbstrackDarck**: Cabbit |
+| 05:40 | **bigstar19902**: Reindeer Dragon ×3 | **ZoomUYZoom073**: Ride-A-Pet Potion |
+| 05:40 | **Addmymainpls2332**: Fairy Bat Dragon (FR) | **Mrcatsyz**: Arctic Fox, Toaster Hat, Copycat, Ride-A-Pet Potion ×3 |
+| 05:40 | **dreamingxmaddiee**: Ride-A-Pet Potion | **sadlostbunnie**: Reindeer Dragon ×3 |
+| 05:40 | **aurawlii**: Catte (M) | **fa_yp**: Fly-A-Pet Potion ×6 |
+| 05:40 | **officalyogurt_cherry**: Reindeer Dragon ×4 | **Aibot000222**: Burger Bear (N) |
+| 05:40 | **777sophs**: Crow (NFR), Rainbow Maker, Rain Cloud Hat | **1l9v3_u**: Alpaca (MFR) |
+| 05:40 | **777sophs**: Bush Elephant (MFR), Sakura Spirit (MFR), Siamese Cat (NFR) | **Yourlocalbreadshore**: Crow (NFR) |
+| 05:40 | **Riikka_Takanashiii**: Gingerbread Mansion | **777sophs**: Ride-A-Pet Potion |
+| 05:40 | **gtaumalesgrind**: Reindeer Dragon ×10 | **kinomiunu**: Alley Cat (R), Chicken |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
