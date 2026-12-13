@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-13 15:56 UTC by the scrape workflow._
+_Updated 2026-12-13 16:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-13 15:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 33 | 88,292 | 2026-12-13T15:55 |
-| elve | 33 | 101,578 | 2026-12-13T15:55 |
+| amvgg | 33 | 88,478 | 2026-12-13T16:00 |
+| elve | 33 | 101,633 | 2026-12-13T16:01 |
 
-## AMVGG completed trades: 158,920 total
+## AMVGG completed trades: 158,939 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-13 | 4,188 |
+| 2026-12-13 | 4,207 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
@@ -39,21 +39,21 @@ _Updated 2026-12-13 15:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:55 | **Free_13540**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **karasik552**: Frost Fury (FR) |
-| 15:55 | **2_pac3107**: Sushi Penguin (M) | **AmberKat_Therian**: Candicorn (FR), Gorilla (MFR) |
-| 15:55 | **obv1crocsinn**: Ice Wolf | **vika_4kafili**: Ride-A-Pet Potion |
-| 15:55 | **Chicken_Drumsticksss**: Frost Dragon (FR), Cow (FR), Siamese Cat (R) ×2, Shark Puppy (R), Fly-A-Pet Potion | **Jasperz0id**: Peppermint Penguin (MFR) |
-| 15:55 | **KUTU_KET06**: Ride-A-Pet Potion ×4 | **s0larzxxxx**: Ballet Swan |
-| 15:55 | **SanKonChia**: Reindeer Dragon ×4 | **mommyate5**: Ride-A-Pet Potion |
-| 15:55 | **OneMonthToEvilUni**: Albino Monkey (FR) | **goed22345**: Velocirooster (N), Velocirooster, Solaris, Aestus, Red Panda Ducky (M), Rubber Ducky (M), Stray Cat Dragon, Pudding Cat (N) |
-| 15:55 | **eliza4476**: Tiny Wings | **Reimii00**: Strawberry Hatchlings |
-| 15:55 | **choco_47k**: Ezo Flying Squirrel ×4 | **decembernoon201012**: Marshmallow Stand |
-| 15:55 | **pheadrus12**: Orangutan (M), Abyssinian Cat (M), Red Panda (N), Gold Mahi Mahi (N), Admin Abuse Egg ×3, Budgie Witch (N), Donkey (N) ×4 | **AMREGGIO**: Eggnog Dog (N) |
-| 15:55 | **addictedhwearti**: Dalmatian (FR), Strawberry Hatchlings | **ariadna_grey**: Honey Badger (NFR), Great Pyrenees (MFR), Alley Cat (NFR), Spring Bunny Hood |
-| 15:55 | **Nikito4ka_mm2**: Cow (FR) | **aestethic_boba12**: Fly-A-Pet Potion ×18 |
-| 15:55 | **ItsmeLucy95**: Unicorn Horn | **AlphaTaToxicv1047**: Happy Duckling (MR), Shiver Wolf (MR), Ride-A-Pet Potion |
-| 15:55 | **catgirlhaha19**: Ride-A-Pet Potion ×2 | **Nik6329c**: Tuxedo Cat ×2 |
-| 15:55 | **Vitamirka**: Reindeer Dragon ×4 | **piffi114**: Ride-A-Pet Potion |
+| 16:00 | **Doki_Dokikawaii**: Crow | **v3ndettq**: Crow (FR), Fly-A-Pet Potion |
+| 16:00 | **FelixUwUCute**: 2022 Birthday Cake, Ride-A-Pet Potion ×2 | **amvgg_acc7**: Siamese Cat (FR) |
+| 16:00 | **La_boyMich15**: Candicorn | **1_pers0n4**: Rain Cloud Hat |
+| 16:00 | **vivvlly**: Cow (FR), Munchkin Cat | **lordbeam31**: Goose (FR), Fly-A-Pet Potion |
+| 16:00 | **Shayreen1234**: Reindeer Dragon (N) | **bloodwolfcub**: Squid (N), Mexican Wolf (M) |
+| 16:00 | **Bacontop1of100**: Owl (NFR), Evil Unicorn (FR) | **xXxAlpha_WolfxXxPLX**: Shadow Dragon (FR), Turtle (FR) |
+| 16:00 | **Tad4ch1**: Munchkin Cat (NFR) | **ChanelR0blo4**: Mermicorn (FR) |
+| 16:00 | **Dessi8_2026**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **ZenaSuguru_Get0**: Silverback Gorilla (FR) |
+| 16:00 | **ZenaSuguru_Get0**: Alpaca (R) | **Kjsggjb**: Pig (R), Arctic Fox (FR), Crocodile (FR) |
+| 16:00 | **vyl2120**: Candicorn (NFR), Ride-A-Pet Potion | **jess222091**: Strawberry Hatchlings (NFR) |
+| 16:00 | **AsawaNi_Tsukii**: Rainbow Maker, Peppermint Penguin (R) | **XxSorvetyxX**: Blazing Lion (FR) |
+| 16:00 | **17Firee**: Ride-A-Pet Potion | **graham_kristofer**: Bobageist (M) |
+| 16:00 | **Ilovedarya35**: Rainbow Maker ×2, 2022 Birthday Party Hat, 2022 Birthday Cake ×2, Unicorn Horn ×4, 2022 Birthday Cupcake Shoes, Rain Cloud Hat, 2022 Birthday Party Horn ×2, Tiny Wings ×2, Toaster Hat, Ice Cream Cone Hat, Spring Bunny Feet | **kittycutecat11130**: Giraffe (FR) |
+| 16:00 | **dev_sde**: Many Mackerel | **graham_kristofer**: Honey Badger (FR) |
+| 16:00 | **Kaidan_RBLX**: Reindeer Dragon (MFR), Reindeer (MFR) | **Tranrodirssk**: Cerberus (MFR) |
 
 ## Elvebredd value changes: 65,207 since 2023-09-16
 
