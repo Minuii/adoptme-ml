@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 16:01 UTC by the scrape workflow._
+_Updated 2026-12-14 16:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 16:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 85,621 | 2026-12-14T16:01 |
-| elve | 34 | 97,588 | 2026-12-14T16:01 |
+| amvgg | 34 | 85,977 | 2026-12-14T16:11 |
+| elve | 34 | 98,144 | 2026-12-14T16:10 |
 
-## AMVGG completed trades: 164,718 total
+## AMVGG completed trades: 164,775 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 3,051 |
+| 2026-12-14 | 3,108 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 16:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:01 | **Fromzerotohero240**: Reindeer Dragon ×5 | **Benitosepultacio**: Ride-A-Pet Potion |
-| 16:01 | **Lilly_Pops1**: Owlbear (NFR), 2022 Birthday Cake, Canadian Goose (MFR) | **Mr_flower3**: Siamese Cat (NFR) |
-| 16:01 | **47Milometers**: Werewolf (FR), Harp Seal (NR), Spring Bunny Hood | **GalacticWind**: Fairy Bat Dragon (FR) |
-| 16:01 | **mama77515**: Mermicorn (MFR), Caterpillar | **T4CT1C4L_D1V1N3**: Caterpillar (MFR), African Wild Dog (FR), 2022 Birthday Party Hat |
-| 16:01 | **LegoLady2013**: Mermaid Mansion | **minnelave**: Ride-A-Pet Potion ×3 |
-| 15:56 | **seiki094**: Fly-A-Pet Potion ×11 | **vkav00**: Pig (NFR) |
-| 15:56 | **myntic3381**: Fly-A-Pet Potion | **Dashe4ka_c2**: Reindeer Dragon (N) |
-| 15:56 | **Theguruguruslay**: Arctic Reindeer (FR), Reindeer Dragon | **renleaf090640**: Turtle (FR) ×2 |
-| 15:56 | **Simonegamer16pro**: Unicorn Horn, Tiny Wings, Spring Bunny Hood | **beth_tam10ALT**: Cow (R) |
-| 15:56 | **BUS5ED**: Fly-A-Pet Potion, Snow Cone Stand | **kiraaqqw**: Ride-A-Pet Potion ×2 |
-| 15:56 | **CAXAROK2015052**: Cow, Great Pyrenees | **kartoshka_spogriba**: Arctic Fox (FR), Turtle (R) |
-| 15:56 | **Lilu2383**: Evil Unicorn (FR), Mermicorn, Fly-A-Pet Potion | **modelosbuildyourdin**: Tilcayo, Peppermint Penguin (R), Hedgehog (FR), Arctic Fox (FR) |
-| 15:56 | **missy_Artz**: Munchkin Cat (MFR) ×2, Cow (NFR), Cherry-On-Top, 2022 Birthday Party Hat, Albino Monkey (FR), Hare (MFR), Kangaroo (FR) | **pwupie_chaew**: Giraffe (FR) |
-| 15:56 | **anggelmrr**: Cerberus (MFR) | **tjnymatcha**: Munchkin Cat (NFR) |
-| 15:56 | **Christopher_An12**: Crocodile (R), Red Dutch Guinea Pig | **po4ka228xyu**: Candicorn |
+| 16:11 | **xXDreamqcloudsXx**: Narwhal (MR) | **Vampxx2449**: Snowshoe Hare (M) |
+| 16:11 | **C0ZYLIVV**: Love Bird (MFR), Summer Walrus (MFR), Ride-A-Pet Potion | **hggfyj456**: Unicorn (MFR) |
+| 16:11 | **iluch6q**: Ride-A-Pet Potion, Christmas Pudding Pup | **Mariaa_15821**: Ring-Tailed Lemur (R) |
+| 16:11 | **c0l1sh**: Ride-A-Pet Potion | **Vxlyrics**: Dango Penguins |
+| 16:11 | **Pingu_1417**: Rain Cloud Hat, Spring Bunny Nose | **TYTKOT01**: Rose Dragon (NFR) |
+| 16:11 | **Yumeko_Girl126**: Turtle (FR), Jester Dragon (NFR), Owlbear, Ride-A-Pet Potion ×5 | **Veter_Okey14**: Arctic Reindeer (FR) |
+| 16:11 | **cookie_lilymagic**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Muskrat (N) | **CulturalPhiilistine**: Spring Bunny Hood, Unicorn |
+| 16:11 | **deadlylifty**: Reindeer Dragon ×6 | **Beutexbenzz**: Ride-A-Pet Potion |
+| 16:11 | **jboonw**: Snowman (FR), Snowman (R) ×3 | **qO_Opli**: Ride-A-Pet Potion ×2 |
+| 16:11 | **Zukiemido_07**: Reindeer Dragon ×10 | **alina36_r**: Fly-A-Pet Potion |
+| 16:11 | **Rarajajarara**: Haetae | **Thebossoflaughter**: Cupid Dragon (MFR) |
+| 16:11 | **CATCORN_AMINA**: Shetland Pony Light Brown, St Bernard, Irish Elk, Gingerbread Reindeer, Summer Walrus | **abbyissocool_lol**: Fly-A-Pet Potion |
+| 16:11 | **paulamaganda11**: Gold Fairy Crown | **Zoewiiiiiii**: Crystal Egg ×4, Retired Egg ×9 |
+| 16:11 | **ihamoda**: Chocolate Chip Bat Dragon (FR), Hot Doggo (FR) | **hilolasermints**: Shrew (MFR) |
+| 16:11 | **raizeen_vt**: Cabbit (FR), Mini Pig (FR), Arctic Fox (FR), Elephant (FR) | **flower_1851**: Evil Unicorn (FR), Shark Puppy (FR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
