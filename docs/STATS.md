@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 10:56 UTC by the scrape workflow._
+_Updated 2026-12-14 11:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 10:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 75,502 | 2026-12-14T10:55 |
-| elve | 34 | 85,380 | 2026-12-14T10:55 |
+| amvgg | 34 | 75,662 | 2026-12-14T11:00 |
+| elve | 34 | 85,399 | 2026-12-14T11:01 |
 
-## AMVGG completed trades: 163,544 total
+## AMVGG completed trades: 163,561 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 1,877 |
+| 2026-12-14 | 1,894 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 10:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:51 | **polinalollipolly**: Cow (FR) ×2, Cow, Arctic Reindeer (FR), Munchkin Cat (NR), Ice Cream Hermit Crab (NR), Dragonfruit Fox (NFR), Unicorn (NR), Fly-A-Pet Potion | **Erinmedin**: Owl (FR) |
-| 10:51 | **CookieGothic**: Mini Pig (FR), Elephant (FR), Lion (FR), Alpaca (FR) | **Erinmedin**: Mini Pig (NFR) |
-| 10:51 | **ToyanTheWerewolf**: Dracula Parrot (NFR) | **YTKA_StrayKids**: Ride-A-Pet Potion |
-| 10:51 | **Woolshula_TOP**: Cow (FR) ×4, Candicorn (FR), Elephant (FR), Crocodile (FR) | **Erinmedin**: Balloon Unicorn (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 10:51 | **ViperOfTheUnderworld**: Inmate Capuchin Monkey (MFR), Ladybug (MFR), Choco Penguin (N) | **1JJouterbanksP4L**: Strawberry Hatchlings |
-| 10:51 | **tw1nkle3788**: Toy Poodle | **Rose_TheDinosaur**: Paint Sealer ×2 |
-| 10:51 | **UltralogangamesHQ**: Reindeer Dragon ×6 | **h4_cd**: Ride-A-Pet Potion |
-| 10:51 | **h4_cd**: Fly-A-Pet Potion | **QWQMIMI5**: Reindeer Dragon (N) |
-| 10:51 | **h4_cd**: Ride-A-Pet Potion | **narcissistic00**: Cobra (FR) |
-| 10:45 | **Lolxdbraez**: Aestus (MFR) | **kehlani544**: Candicorn (NFR) |
-| 10:45 | **Girlhello837**: Strawberry Hatchlings (N), Dire Wolf (N), Pupcicle (N) | **RobloxGuestPlayer124**: Strawberry Shortcake Bat Dragon (FR) |
-| 10:45 | **alipolinax**: Pretty Pony | **16y97**: Ride-A-Pet Potion |
-| 10:45 | **11Anime_Love1**: Ride-A-Pet Potion | **Snowcattttt**: Teddy Bear Friend ×16 |
-| 10:45 | **calvinou36**: Shadow Dragon (FR), Hedgehog (FR), Unicorn (NR), Unicorn (N), Phoenix (NFR), Dragon (MR) | **goofy_bro20**: Evil Unicorn (MFR) |
-| 10:45 | **l3in_d**: Reindeer Dragon ×6 | **tss162457**: Ride-A-Pet Potion |
+| 11:00 | **Ajnaosmiclukavac12**: Mochi Meow (N) | **Shara_xxS**: Reindeer Dragon ×2 |
+| 11:00 | **NotSweatyOnion**: Border Collie | **boundedmoney**: Ride-A-Pet Potion ×12 |
+| 11:00 | **ilaflufffan**: Reindeer Dragon (N), Spring Bunny Hood, Ride-A-Pet Potion, Water Rabbit, Ranger Beaver, Rain Hat | **Laksjsjsns_1233847**: Strawberry Hatchlings |
+| 11:00 | **3yarnaby13**: Rubber Ducky (M) ×18 | **h4_cd**: Ride-A-Pet Potion ×3 |
+| 11:00 | **ttttfrrf530**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
+| 11:00 | **SirCivillian**: Binturong (MFR), Aye Aye (M) | **Chuyaria3**: Matcha Cat (NFR) |
+| 11:00 | **alipolinax**: Ancient Dragon, Blue Whale, Crystal Egg ×7, Stray Cat Dragon, Purrowl ×2, Sea Turtle, Corgi (N) | **zwmpire**: Ride-A-Pet Potion |
+| 11:00 | **Aiziee000**: Retired Egg ×2 | **marketkaaa_11**: Royal Egg |
+| 11:00 | **Cocicka272**: Ride-A-Pet Potion | **Nere_19000**: Mermicorn Animated Sticker |
+| 11:00 | **fields_190190**: Ride-A-Pet Potion ×6 | **partiya32**: Fly-A-Pet Potion ×3, Crystal Egg ×7 |
+| 11:00 | **LastSurvivorss**: Glyptodon (N) ×2, Dango Penguins, Clownfish, Mummy Spider (N), Toucan | **Popa_love40**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
+| 11:00 | **lashasha_123**: Cow (FR) | **lili95640**: Gaelic Fae (MFR), Pupcake, Summer Walrus ×2 |
+| 11:00 | **hvesser11**: Honey Badger (MFR), 1000 Bucks Silk Bag | **leleplaysadoptme8**: Many Mackerel (MFR), Ride-A-Pet Potion |
+| 11:00 | **kuutar_moonlight**: General Sheepdog, Sprout Snail, Wolf, Halloween Black Mummy Cat (N), Swordfish (N) | **16y97**: Ride-A-Pet Potion |
+| 11:00 | **lamako1999**: Moonbeam Peacock | **herb23012**: Ride-A-Pet Potion ×9 |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
