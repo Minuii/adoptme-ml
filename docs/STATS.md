@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 03:31 UTC by the scrape workflow._
+_Updated 2026-12-14 03:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 03:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 60,995 | 2026-12-14T03:30 |
-| elve | 34 | 69,363 | 2026-12-14T03:30 |
+| amvgg | 34 | 61,330 | 2026-12-14T03:40 |
+| elve | 34 | 69,923 | 2026-12-14T03:40 |
 
-## AMVGG completed trades: 162,354 total
+## AMVGG completed trades: 162,370 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 687 |
+| 2026-12-14 | 703 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 03:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:30 | **ii_qw0zxc**: Strawberry Shortcake Bat Dragon (NFR) | **lalka31e**: Cabbit (NFR) |
-| 03:30 | **Justforchristmasact**: Kookaburra (N), Bubblegeist (N) | **Vicky_200804**: Emperor Gorilla (FR) |
-| 03:30 | **Aprilshqwers2**: Polar Bear (MFR) | **LemonKoiFish**: Christmas Pudding Pup (MFR), Fossa (MR) |
-| 03:30 | **kassieluvsyou3**: Kangaroo (NFR) | **TrapitaAlexa**: Sunglider (MFR), Flower Power Duckling (MFR), Peach Owl (MFR) |
-| 03:30 | **V3ndetta_3**: Balloon Unicorn (NFR), Cotton Candy Hat ×2, Star Sunglasses ×2, Ice Cream Hermit Crab ×2, Cake Friend ×2, Unfortunate Eyelashes ×2, Pancake Stack ×2 | **Lunababyyx**: Dalmatian (MFR) |
-| 03:30 | **Youalreadyknowme803**: Fly-A-Pet Potion | **bangtanfan20**: Enchanted Broomstick |
-| 03:30 | **disparadact**: Shadow Dragon (FR), Fairy Bat Dragon (MFR), Chocolate Dutch Guinea Pig (MFR), Siamese Cat (NFR) | **ForgetfulSouls**: Bat Dragon (FR) |
-| 03:30 | **SparkDriftPix3lat3d2**: Evil Unicorn (FR), Cow (FR), Pet Handler Pro Certificate ×5, Ride-A-Pet Potion ×7 | **unki_swagerr**: Crow (FR) |
-| 03:30 | **nnoixz**: Chihuahua ×13 | **Jenniea264**: Pet Handler Pro Certificate |
-| 03:30 | **nnoixz**: Fly-A-Pet Potion | **killerman_xd1**: Reindeer Dragon ×9 |
-| 03:30 | **TheKindAndOnly**: Reindeer Dragon ×5 | **bangtanfan20**: Fly-A-Pet Potion |
-| 03:30 | **Inganta07**: Ride-A-Pet Potion | **simlexz**: Dog (MFR) |
-| 03:30 | **nagsoswag**: Siamese Cat (NFR), Pancake Stack | **ladyshuki_sweetlove**: Dalmatian (FR) |
-| 03:30 | **soisomin**: Shiba Inu (R) | **CutieGhouI**: Chihuahua |
-| 03:30 | **berriesnappl3s**: Pet Handler Pro Certificate, Chocolate Dutch Guinea Pig | **jaundita23**: Enchanted Broomstick |
+| 03:40 | **cadybug08**: Alpaca (R), Stitches (M) | **Abilka_lololoshka2**: Hot Doggo (R) |
+| 03:35 | **altothirdacc**: Dragonfruit Fox (MFR), Black Springer Spaniel (MFR), Frostbite Cub (MFR), Black Macaque (MFR) | **hell00kittyy0000**: Hare (MFR), Rhino (MFR) |
+| 03:35 | **Lily_fruitloops**: Pupcicle ×2, Stitches, Lemonade Stand | **Fidelia2131415**: Ride-A-Pet Potion |
+| 03:35 | **xpys20**: Turtle (FR), Arctic Fox (R), Butter Knife | **imperson_trustme**: Cow (FR) |
+| 03:35 | **pastelcerealz**: Tuxedo Cat (R), Chihuahua ×2, Reindeer Dragon | **Fidelia2131415**: Ride-A-Pet Potion ×2 |
+| 03:35 | **vaanilye**: Dragonfruit Fox, Pain au Chat ×2, Nautilus | **kittyxtedd**: Haetyphoon |
+| 03:35 | **sore1017**: Fly-A-Pet Potion ×2 | **NachoNinjaLuca**: Snowshoe Hare (M) |
+| 03:35 | **wuwsweet**: Ride-A-Pet Potion ×2 | **Pink_night101**: Dire Wolf (M) |
+| 03:35 | **femaIetoji**: Dimension Drifter (N) | **laugh1019**: Reindeer Dragon ×3 |
+| 03:35 | **AutoHasRisen**: Strawberry Hatchlings (FR), Strawberry Hatchlings ×3 | **hannahsfaeriixo**: Strawberry Shortcake Bat Dragon (FR) |
+| 03:35 | **YerlyDiSar45**: Reindeer Dragon ×3 | **lvrvqll**: Dango Penguins |
+| 03:35 | **YerlyDiSar45**: Pet Handler Pro Certificate | **Steffievxbes**: Ride-A-Pet Potion ×2 |
+| 03:35 | **StarsForKiwi**: Lion Cub (MFR), Candicorn (FR) | **otonite7**: Candicorn (MFR), Fly-A-Pet Potion |
+| 03:35 | **Bl0ssom_adoptme**: Kangaroo (MFR) | **Bennyisagoatedboi**: Strawberry Shortcake Bat Dragon (NFR) |
+| 03:35 | **Bl0ssom_adoptme**: Chocolate Chip Bat Dragon (FR) | **gg986gg**: Kangaroo (NFR), Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
