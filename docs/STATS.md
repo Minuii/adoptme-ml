@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 03:56 UTC by the scrape workflow._
+_Updated 2026-12-14 04:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 03:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 61,853 | 2026-12-14T03:55 |
-| elve | 34 | 70,421 | 2026-12-14T03:55 |
+| amvgg | 34 | 62,015 | 2026-12-14T04:00 |
+| elve | 34 | 70,460 | 2026-12-14T04:01 |
 
-## AMVGG completed trades: 162,410 total
+## AMVGG completed trades: 162,425 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 743 |
+| 2026-12-14 | 758 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 03:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:51 | **SHFVGJGVFTUFTVC**: Hamster (MFR), Bee (MFR), Aussie Egg, Pretty Pony (NFR), Pet Handler Pro Certificate | **CutieGhouI**: Kangaroo (FR) |
-| 03:51 | **ytter10**: Ring-Tailed Lemur (NR) | **strangerthingzz_123**: Candicorn, Cheetah, Alley Cat |
-| 03:51 | **undetected_shade**: Scarecrow Crow, Sunglider ×2 | **2i2al**: Ride-A-Pet Potion |
-| 03:51 | **fatnekoi**: Reindeer Dragon ×8 | **Levi_44408**: Reindeer Dragon (N) |
-| 03:51 | **kxtenshi**: Peppermint Penguin (N), Swan (NR), Puffin (N), Ladybug (M) | **WhinyBuny**: African Wild Dog |
-| 03:51 | **Lov3ly_Zaria**: Snowshoe Hare ×7 | **Bad_WolfSchnee6**: Mermaid Splash Mega Neon Paint |
-| 03:51 | **langjsjs**: Black Springer Spaniel (MR) | **mhmmbrooke**: Pretty Pony (MFR), Swan |
-| 03:51 | **LLLLLL1283**: Fairy Bat Dragon (FR) | **L_person21**: Christmas Pudding Pup (NR), Pig (R) |
-| 03:51 | **kitty_hrin**: Dalmatian (FR), Ice Cream Cone Hat ×2, Aussie Egg | **Aplushii**: Hedgehog (FR) |
-| 03:51 | **Trixcaughtlackin**: Sakura Spirit (NFR), Ride-A-Pet Potion ×3 | **puppiesxpawws**: Mermicorn |
-| 03:51 | **age_po33**: Pet Handler Pro Certificate | **Frog_120409**: Unicorn Ducky (M) ×2, Thunderfisher (N) |
-| 03:51 | **lildaminii**: Moonbeam Butterfly (NR) | **hkjdgkvjvjcgs**: Ride-A-Pet Potion ×7 |
-| 03:51 | **Bikunom**: Tiny Wings | **AhHU0**: Ice Cream Hermit Crab (NFR) |
-| 03:51 | **bunnyhopmadness**: Nessie (MFR), Ice Cream Hermit Crab (MFR), Candy Hare (MFR) | **a1ienbobb**: Border Collie (MFR) |
-| 03:51 | **Xxskibidy67**: Owl (FR) | **tri_xx19**: Candicorn (NFR), Mermicorn (R), Fairy Bat Dragon (FR), Turtle (FR), Jellyfish, Kangaroo (NFR), Chocolate Chip Bat Dragon (FR) |
+| 04:00 | **darrylin_mendz**: Brown Springer Spaniel (MFR), Cake Friend (M) | **Robloxiana_xxx2011**: Wooly Rhino (MFR) |
+| 04:00 | **nessuroses**: Moose Calf (R), Fly-A-Pet Potion ×5 | **earth2starnyy**: Moose Calf (N) |
+| 04:00 | **Nightmoon_Icecream**: Ride-A-Pet Potion | **Phoenix_Goddess0**: Ezo Flying Squirrel ×18 |
+| 04:00 | **DuckyMuffinz**: Frosty Glow Mega Neon Paint | **TinyBunnyhere**: Paint Sealer ×15 |
+| 04:00 | **killerman_xd1**: Reindeer Dragon ×8 | **XxTrisqqiecutexX**: Fly-A-Pet Potion |
+| 04:00 | **PlayOfHappy**: Tropical Surge Mega Neon Paint | **calabasaw3**:  |
+| 04:00 | **Lerahkats**: Green Butterfly, Hawk (R), Skele-Rex, Kakapo (M), California Condor (M), 2026 Birthday Butterfly (N) | **elpepe2223659**: Lava Dragon (FR) |
+| 04:00 | **phoenixspotYT**: Cow (NFR), Turtle (NFR), Hot Doggo (FR), Hot Doggo (F), Werewolf (FR), 2022 Birthday Cupcake Shoes, Shark Puppy (FR), Turtle (FR) | **Yakubiso**: Frost Dragon (FR) |
+| 04:00 | **av_mitr**: Ride-A-Pet Potion ×6, Fly-A-Pet Potion ×2, Jester Dragon | **xqsli0**: Werewolf |
+| 04:00 | **kartel_157**: Fairy Bat Dragon (FR), Clover Cow (MFR), Boohoo (M), Black-Footed Ferret (M), Burger Boots ×2, Butter Knife | **Diec19Nuevec**: Cow (FR) |
+| 04:00 | **Pastelthebunny1**: Headless Horse (MR) | **sunnycap8**: Strawberry Hatchlings (FR) |
+| 04:00 | **Diablita_kunxd20**: Cow (FR) ×2, Fly-A-Pet Potion, Ride-A-Pet Potion | **Gonzpro5858**: Hedgehog (FR) |
+| 04:00 | **TMDung20**: Ride-A-Pet Potion ×5 | **Kriss_LOVE2637**: Papa Moose |
+| 04:00 | **Inganta07**: Ride-A-Pet Potion | **zzsegundozz**: French Bulldog |
+| 04:00 | **irlaugust13**: Parrot (NFR), Pancake Stack, Ride-A-Pet Potion ×3 | **zzsegundozz**: Crow (NFR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
