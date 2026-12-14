@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 19:01 UTC by the scrape workflow._
+_Updated 2026-12-14 19:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 19:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 92,206 | 2026-12-14T19:01 |
-| elve | 34 | 105,314 | 2026-12-14T19:01 |
+| amvgg | 34 | 92,556 | 2026-12-14T19:11 |
+| elve | 34 | 105,859 | 2026-12-14T19:10 |
 
-## AMVGG completed trades: 165,603 total
+## AMVGG completed trades: 165,661 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 3,936 |
+| 2026-12-14 | 3,994 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 19:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:01 | **prosamuel1232**: Evil Unicorn (FR), Mochi Meow (N), Beaver | **marva_schmand456**: Fairy Bat Dragon (FR), Turtle (FR) ×2, Candicorn (FR), Pig |
-| 19:01 | **Vitek_228666**: Flamingo (FR) | **zerotogoodpetsadm**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×16 |
-| 19:01 | **Vitek_228666**: Cow (FR) | **Itz_irchik2**: Fly-A-Pet Potion ×18 |
-| 19:01 | **hubaks_02**: Winter Doe (M) ×18 | **squ_evder**: Chocolate Chip Bat Dragon (FR) |
-| 19:01 | **is_Hector**: Reindeer Dragon ×8, Cat | **ll_llllpn**: Ride-A-Pet Potion |
-| 19:01 | **Baran0danadoptme**: Tilcayo | **krak_20**: Fly-A-Pet Potion ×6 |
-| 19:01 | **killerman_xd1**: Reindeer Dragon ×5 | **Andy_kj8**: Ride-A-Pet Potion |
-| 19:01 | **b1beHw4tzurnim**: Reindeer Dragon ×18 | **BuggaBoo1252**: Gingerbread Mouse (MR) |
-| 19:01 | **Jhonnito1979**: Cryptid (FR), Zombie Wolf (NR), Husky | **C4COC1T3ALT**: Evil Unicorn (FR) |
-| 19:01 | **mournrasoir**: Munchkin Cat (MFR), Unicorn Horn | **sugar_lover61**: Hot Doggo (NFR) |
-| 19:01 | **abscbngma123456**: Ezo Flying Squirrel ×18 | **ponyab1**: Ride-A-Pet Potion |
-| 19:01 | **abscbngma123456**: Reindeer Dragon ×16 | **xchercheri**: Ride-A-Pet Potion ×2 |
-| 19:01 | **abscbngma123456**: Reindeer Dragon ×8 | **LadyChatys**: Ride-A-Pet Potion |
-| 19:01 | **SierraPlayzADM**: Retired Egg ×16 | **vamosalleon**: Berry Cool Cube |
-| 19:01 | **N0ELSV1BE**: Pig (FR) | **Mila_Ti002**: Albino Bat (MFR), Ride-A-Pet Potion |
+| 19:11 | **AVAPAWSXO**: Owl (FR) ×2 | **tia_rax09**: Giraffe (FR), Flamingo (FR) |
+| 19:11 | **Ksusha_broooooo**: Arctic Fox (FR), Strawberry Penguin (R) | **lapulisra**: Candicorn (FR) |
+| 19:11 | **Lulugamerg0607**: Alley Cat (MFR), Border Collie (NFR), Majestic Pony (MFR), Cabbit, Chocolate Chip Bat Dragon (FR), Cupid Dragon (NFR), Golden Penguin (MFR), Golden Rat (MFR), Arctic Fox (NFR), White Sand Dollar (MFR), Axolotl (MFR), Red Sand Dollar (MFR), Jester Dragon (N), Unicorn (MR) | **Tiipawz**: Giraffe (FR) |
+| 19:11 | **abscbngma123456**: Reindeer Dragon ×16 | **Br0nt3123**: Ride-A-Pet Potion ×2 |
+| 19:11 | **abscbngma123456**: Reindeer Dragon ×8 | **aaa09aaa11**: Ride-A-Pet Potion |
+| 19:11 | **notashleyagreste**: Tutu | **cchloecrichtonsecret**: Crystal Egg ×14 |
+| 19:11 | **ToiletCult1**: Rat (MFR) | **angel2212P**: Snowshoe Hare (M) |
+| 19:11 | **gandersos**: Ezo Flying Squirrel (M) | **MakeupGirl_2008**: Snowshoe Hare ×15 |
+| 19:11 | **Teamouwu97**: Copycat, Scarebear, Elf Hat, Chef Hat, Cheesecake Hat | **sh9qi**: Strawberry Hatchlings |
+| 19:11 | **teddycutie7**: Turtle (FR), Robot | **princess_pizzanice**: Strawberry Hatchlings, Frost Fury (FR), Silverback Gorilla (R), Dango Penguins (N) |
+| 19:11 | **Icnobbadisalt**: Kangaroo (FR) | **MILANArynu1**: Fly-A-Pet Potion ×10 |
+| 19:11 | **amvgg189**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion ×3 | **Icnobbadisalt**: Turtle (FR) |
+| 19:11 | **paulamaganda11**: Reindeer Dragon ×5 | **cchloecrichtonsecret**: Crystal Egg ×18 |
+| 19:11 | **Rachellthebest1**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×6, Pet Handler Pro Certificate | **22kvibexs**: Candicorn (FR) |
+| 19:11 | **22kvibexs**: Munchkin Cat | **bloomysweetea**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
