@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 10:41 UTC by the scrape workflow._
+_Updated 2026-12-14 10:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 10:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 74,980 | 2026-12-14T10:40 |
-| elve | 34 | 84,796 | 2026-12-14T10:40 |
+| amvgg | 34 | 75,158 | 2026-12-14T10:45 |
+| elve | 34 | 84,836 | 2026-12-14T10:46 |
 
-## AMVGG completed trades: 163,513 total
+## AMVGG completed trades: 163,535 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 1,846 |
+| 2026-12-14 | 1,868 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 10:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:40 | **edgarsroblox2013**: Turtle (NFR), Turtle (FR), Kangaroo (R), Spring Bunny Nose | **TimmyWasXD**: Cryptid (FR) |
-| 10:40 | **Nastikstanos_2018**: Kangaroo (FR) | **Lerixiss**: Munchkin Cat (R), Arctic Fox, Cotton Candy Hat |
-| 10:40 | **elliy5792**: Unicorn Horn, 2022 Birthday Cupcake Shoes, 2022 Birthday Party Hat, Firefly (MFR), Vanilla Penguin (MFR), 2022 Birthday Cake | **Cinzsins**: Flaming Fox (MFR), Gaelic Fae (MFR), Hare (MFR), Fly-A-Pet Potion ×2 |
-| 10:40 | **zhqwexq**: Harp Seal (N) ×2, Glormy Leo (FR), Eggnog Dog (M), Eggnog Hare (NR), Eggnog Dog (N), Eggnog Dog (NR), Fly-A-Pet Potion ×4, Butter Knife, Chick Hat, Phoenix, Clover Cow (M), Electric Hornet ×3 | **C0xrbin**: Goose (R) |
-| 10:40 | **XxTiffany_PlayzxX1**: Strawberry Hatchlings (FR) | **jimni13300**: Fallow Deer (FR) |
-| 10:40 | **Laktozik1**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×9 | **nasoc93**: Siamese Cat |
-| 10:36 | **pastelcerealz**: Ride-A-Pet Potion ×2 | **lowkey324_11**: Dragonfruit Fox (FR) |
-| 10:36 | **dloxasteq2**: Kangaroo (FR) ×2, Kangaroo (R) ×2, Albino Monkey (R), Turtle, Siamese Cat (R), Cow (R), Kangaroo (NFR) | **boyuancool123**: Owl (FR) |
-| 10:36 | **auiciq_isp**: Black Macaque (M), Ghostly Cat (M) | **Elinabon1908**:  |
-| 10:36 | **Sirswagalishsus**: Fairy Bat Dragon (FR) | **qxx11xx**: Turtle (FR) |
-| 10:36 | **likecutie23**: Praying Mantis (R), Gemstone Egg | **fyffddt5**: Ride-A-Pet Potion |
-| 10:36 | **CulturalPhiilistine**: Banana Hat, Chihuahua, St Bernard | **Polina69675242**: Fly-A-Pet Potion |
-| 10:36 | **kittietaiI**: Goose | **kaibodydump**: Field Mouse (NR), 2022 Birthday Cupcake Shoes |
-| 10:36 | **randellOM**: Ride-A-Pet Potion | **alipolinax**: Royal Capuchin Monkey, Lunar Ox (R) |
-| 10:36 | **vincecarlthe1**: Lavender Dragon | **KaTa32166**: Ride-A-Pet Potion ×2 |
+| 10:45 | **Lolxdbraez**: Aestus (MFR) | **kehlani544**: Candicorn (NFR) |
+| 10:45 | **Girlhello837**: Strawberry Hatchlings (N), Dire Wolf (N), Pupcicle (N) | **RobloxGuestPlayer124**: Strawberry Shortcake Bat Dragon (FR) |
+| 10:45 | **alipolinax**: Pretty Pony | **16y97**: Ride-A-Pet Potion |
+| 10:45 | **11Anime_Love1**: Ride-A-Pet Potion | **Snowcattttt**: Teddy Bear Friend ×16 |
+| 10:45 | **calvinou36**: Shadow Dragon (FR), Hedgehog (FR), Unicorn (NR), Unicorn (N), Phoenix (NFR), Dragon (MR) | **goofy_bro20**: Evil Unicorn (MFR) |
+| 10:45 | **l3in_d**: Reindeer Dragon ×6 | **tss162457**: Ride-A-Pet Potion |
+| 10:45 | **MainInMyFriendList**: Ride-A-Pet Potion | **Lola_ant34**: Red Sand Dollar |
+| 10:45 | **XzPixelSON0vaC0reAzX**: Unicorn Horn | **marchthenewest**: Ride-A-Pet Potion ×18 |
+| 10:45 | **Headless_143**: Sasquatch (NR), Jiggly Jerboa (M), Classic Trade Stand | **vvaryaa58AaS**: Fly-A-Pet Potion |
+| 10:45 | **Emidance14**: Ride-A-Pet Potion ×2 | **Nika_LoveLove4**: Burger Bear (N) |
+| 10:45 | **Nika_LoveLove4**: Fly-A-Pet Potion, Ride-A-Pet Potion | **shushka80**: Golden Lettuce |
+| 10:45 | **Nika_LoveLove4**: Fly-A-Pet Potion, Ride-A-Pet Potion | **user444sh**: Golden Lettuce |
+| 10:45 | **alipolinax**: Fairy Bat Dragon (R) | **Iuvqae**: Fly-A-Pet Potion ×13 |
+| 10:45 | **EnhypenC0r3**: Christmas Pudding Pup (N), Koi Carp (N), Starmite (N), Teddy Bear Friend (N) | **ziasantos12**: Pupcake (MR), Harp Seal (NR) |
+| 10:45 | **FlickCod32015**: Reindeer Dragon ×18 | **Shara_xxS**: Ride-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
