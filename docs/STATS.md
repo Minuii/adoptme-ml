@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 16:16 UTC by the scrape workflow._
+_Updated 2026-12-14 16:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 16:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 86,175 | 2026-12-14T16:15 |
-| elve | 34 | 98,190 | 2026-12-14T16:16 |
+| amvgg | 34 | 86,502 | 2026-12-14T16:25 |
+| elve | 34 | 98,805 | 2026-12-14T16:25 |
 
-## AMVGG completed trades: 164,790 total
+## AMVGG completed trades: 164,856 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 3,123 |
+| 2026-12-14 | 3,189 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 16:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:15 | **HolaestimadasPepos**: Owl (FR), Turtle (FR), Crocodile (FR), Shark Puppy (R), Shark Puppy, Spring Bunny Hood | **Vitek_228666**: Frost Dragon (FR) |
-| 16:15 | **prolugot**: Fly-A-Pet Potion | **yyyyyyyt568**: Fossil Egg ×3 |
-| 16:15 | **XxlambadguyxX**: Chocolate Chip Bat Dragon (MFR) | **sigma232411**: Frost Dragon Backpack, Frost Dragon Collar, Frost Dragon Headband |
-| 16:15 | **muniradypa**: Reindeer Dragon ×12 | **Beutexbenzz**: Ride-A-Pet Potion ×2 |
-| 16:15 | **monte_mt3OwO**: Ratatoskr (MFR) | **deadlylifty**: Reindeer Dragon ×15 |
-| 16:15 | **gorevqx**: Water Rabbit (MFR), Moon Rabbit (MFR), Pretty Pony (MFR), Amami Rabbit (MFR), Shark Puppy (NFR), Jellyfish (NFR), Candicorn (NFR), Mini Pig (FR), Goose (FR), Cupid Dragon (FR), Flamingo (FR), Gaelic Fae (MFR), Pink Cat (NFR), Lion Cub (NFR) | **hojujuonabeat**: Giraffe (FR) |
-| 16:15 | **deadlylifty**: Reindeer Dragon ×6 | **alina36_r**: Ride-A-Pet Potion |
-| 16:15 | **lgobysky**: Cabbit (R), Cabbit (FR) | **0020xv**: Cow (NFR) |
-| 16:15 | **Maayanixx**: Mini Pig (FR), Cow (R), Kangaroo (FR) | **admtradeonly**: Evil Unicorn (FR) |
-| 16:15 | **MinaraEto**: Harp Seal (N), Unicorn (NFR) | **admtradeonly**: Albino Bat (MFR) |
-| 16:15 | **NastyaCat_Play2**: Mistletroll (NFR) | **C0mbin4ti0n**: Fly-A-Pet Potion |
-| 16:15 | **mia_286221**: Cabbit (MFR) | **H0LLYSHAUL**: Candyfloss Chick (NFR), Arctic Reindeer (FR), Cow (FR) ×2, Peppermint Penguin (R), Peppermint Penguin, Puffer Fish (MFR), Business Monkey (MFR), Yeti (MFR), English Sheepdog (MFR), Arctic Fox, Ram (MFR), Ketchup and Mustard Jetpack |
-| 16:15 | **Llululinda2312**: Peachick (M) | **Pvnk_0x**: Pet Handler Pro Certificate |
-| 16:15 | **cheriiannedeg**: Strawberry Hatchlings (FR), Fly-A-Pet Potion ×2 | **myxxmi**: Spring Bunny Hood, French Bulldog (NR), Ride-A-Pet Potion ×2 |
-| 16:15 | **GamingGoldTV**: Ride-A-Pet Potion ×2 | **Pvnk_0x**: Pet Handler Pro Certificate |
+| 16:25 | **veloterw**: Majestic Pony | **jam0khurt**: Ride-A-Pet Potion ×2 |
+| 16:25 | **JDH_rbx993**: Dragon ×2, Golden Dragon, Purrowl ×2, Skelicorn, Lunar Gold Tiger | **himary626**: Reindeer Dragon ×2 |
+| 16:25 | **JamesRico3030**: Wrapped Doll ×3 | **ikabackflip**: Fly-A-Pet Potion |
+| 16:25 | **08catman07**: Pet Handler Pro Certificate, Three Blind Mice ×2, Mochi Meow | **angelxunicorn215**: Velocirooster |
+| 16:25 | **AltAccForNeblio**: Spring Bunny Hood, Pancake Stack | **eshatewariifan**: Swan (N), Rock Pigeon |
+| 16:25 | **ADOPTME_amvg**: Polar Bear (MFR) ×2, Strawberry Hatchlings (N) | **nikiph9w**: Dalmatian (FR) ×2 |
+| 16:25 | **AmvggUser**: Mermicorn (R) | **DILGERDAV**: Strawberry Hatchlings ×2 |
+| 16:25 | **Machaddkkj**: Copycat (R), Ride-A-Pet Potion | **DILGERDAV**: Phantom Dragon (FR) |
+| 16:25 | **carlieis14**: Siamese Cat (R), Candicorn (R), Cupid Dragon (R), Royal Corgi (NR), Groundhog, Glacier Kitsune (FR), Munchkin Cat (R) | **Cinzsins**: Frost Dragon Headband |
+| 16:25 | **chip40060**: Shark Puppy (FR), Tiny Wings | **Mafers_890**: Siamese Cat (R) |
+| 16:25 | **Skygang530**: Reindeer Dragon ×14 | **Sawaydaog**: Punk Pony (MFR) |
+| 16:25 | **Frdvhev**: Cow (FR) ×6, Cow (R), Turtle (R) | **Yakubiso**: Frost Dragon (FR) |
+| 16:25 | **Penny1238lp**: Strawberry Hatchlings, Frost Phoenix (FR) | **tradingpetsadopt5**: Strawberry Tortle |
+| 16:25 | **QU4CK1TT3N**: Strawberry Hatchlings (R) | **lazypawss**: Pupcicle (MFR) |
+| 16:25 | **Niloyaaboba**: Ice Cream Hermit Crab (MFR), Vanilla Penguin (MFR), Sushi Penguin (MFR), Burger Bear (MR) | **keeps_crets**: Latte Kitsune (MFR), Dango Penguins (MFR), S'mores Raccoon (MFR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
