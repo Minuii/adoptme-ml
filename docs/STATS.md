@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 10:01 UTC by the scrape workflow._
+_Updated 2026-12-14 10:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 10:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 73,737 | 2026-12-14T10:00 |
-| elve | 34 | 83,339 | 2026-12-14T10:01 |
+| amvgg | 34 | 74,017 | 2026-12-14T10:11 |
+| elve | 34 | 83,825 | 2026-12-14T10:10 |
 
-## AMVGG completed trades: 163,389 total
+## AMVGG completed trades: 163,432 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 1,722 |
+| 2026-12-14 | 1,765 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 10:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:56 | **jauzyp**: Crow (FR), Evil Unicorn (FR), Turtle (FR), Flamingo (FR), Kangaroo (FR), Fly-A-Pet Potion | **diego20731**: Mermicorn (MFR) |
-| 09:56 | **Ivyswrld1**: Mini Pig (R), Ride-A-Pet Potion | **aeiiqxo**: Mini Pig (FR) |
-| 09:56 | **Jhonell_ROBLOX**: Glyptodon (NFR) | **the3reveng**: Ride-A-Pet Potion ×2 |
-| 09:56 | **heartsliar**: Werewolf (NFR) | **tessadegroot2009**: S'mores Raccoon (MFR), Catte (MFR) |
-| 09:56 | **Cutemislol**: Mule, Pomeranian | **Jhonell_ROBLOX**: Vanilla Penguin |
-| 09:56 | **crazybertie2**: Count Slothula ×2 | **cjrna**: Crystal Egg ×18 |
-| 09:56 | **Reimii00**: Fanghorn Tortoise (M) | **the3reveng**: Fly-A-Pet Potion ×2 |
-| 09:56 | **dethxhellgrl**: Ride-A-Pet Potion | **maplesinautumn**: Retired Egg ×18 |
-| 09:56 | **heartsliar**: Strawberry Shortcake Bat Dragon (FR) | **bincujuli**: Dango Penguins (MFR), Dango Penguins (NR), Alley Cat |
-| 09:56 | **thegiddys14**: Cow (NFR), Shadow Dragon Ducky (FR), Ride-A-Pet Potion | **Veraca2900**: Turtle (FR), Elephant (FR), Peppermint Penguin (R) |
-| 09:56 | **dogieburn**: Ride-A-Pet Potion | **buriedxc0rpse**: Amami Rabbit ×2 |
-| 09:56 | **fffhiggh**: Arctic Reindeer (FR), Fairy Bat Dragon (FR) | **lIIIllIllllIIIIIIII**: Hedgehog (FR) |
-| 09:56 | **Megabaddiesus2**: Pandaguin Glooptodog (N) | **enizql**: Reindeer Dragon |
-| 09:56 | **rurueirueiieoeo**: Fly-A-Pet Potion ×2 | **ZeninCyrus**: Dire Wolf (M), Pupcake (N) |
-| 09:56 | **ChiRey90**: Parrot (NFR), Munchkin Cat (NFR), Strawberry Penguin (NFR), Sushi Penguin (MFR), Rain Cloud Hat, Spring Bunny Feet | **heartsliar**: Strawberry Shortcake Bat Dragon (MFR) |
+| 10:11 | **xqeekz**: Gecko Ducky ×18 | **tw1nkle3788**: Gemstone Egg |
+| 10:11 | **alipolinax**: Hamster (NR) | **2bfai**: Ride-A-Pet Potion |
+| 10:11 | **avakad_kilaka**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **Shoping2022**: Fallow Deer (FR) |
+| 10:11 | **digitalcatgrl**: Majestic Pony (MFR), Pretty Pony (MFR), Highland Cow (MFR), Clover Cow (MFR) | **TT_0qwerty45**: Pig (MFR) |
+| 10:11 | **IoveEU**: Bready Necklace, Pupcicle | **Heybolloboom**: Burger Boots |
+| 10:11 | **jigandemastro10**: Amethyst Penguin (FR), Pet Handler Pro Certificate ×3, Ride-A-Pet Potion ×4 | **Pvnk_0x**: Cryptid (R) |
+| 10:11 | **emily_2912**: Strawberry Hatchlings ×3, Ice Cream Cone Hat, Ride-A-Pet Potion ×2 | **iloveJanelle2415**: Chocolate Chip Bat Dragon (FR) |
+| 10:11 | **Varvara202081**: Onza ×3, Pain au Chat, Praying Mantis ×3 | **iiWaterqxStarqz**: Catte |
+| 10:11 | **sugarsweetfawn**: Badger (M), Ribbon Seal (NR) | **xXCoralVibessXx**: Little Lamb (M) |
+| 10:11 | **TheresaBrewer8039**: Reindeer Dragon ×6 | **FeMiDaArinochka**: Ride-A-Pet Potion |
+| 10:11 | **yeetimaheadout7**: Alpaca (NR), Alpaca (R), Spring Bunny Hood | **InfernapeMaster462**: Parrot (FR) |
+| 10:11 | **Osxzz222**: Rainbow Maker, Mermicorn (R), Axolotl (NFR) ×2 | **InfernapeMaster462**: Blazing Lion (FR) |
+| 10:11 | **Sawaydaog**: Goat (MFR), Chocolate Dutch Guinea Pig (MFR) | **Giodg2006**: Candicorn (MFR), Rain Cloud Hat |
+| 10:06 | **wszy_yu**: Eaten Donut | **130898owo**: Marshmallow Friend |
+| 10:06 | **katya2009ka**: Candicorn ×2, Candicorn (R) | **08catman07**: Candicorn (NR), Caelum Cervi (R) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
