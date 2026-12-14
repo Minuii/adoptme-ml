@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 18:56 UTC by the scrape workflow._
+_Updated 2026-12-14 19:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 18:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 92,023 | 2026-12-14T18:56 |
-| elve | 34 | 105,272 | 2026-12-14T18:55 |
+| amvgg | 34 | 92,206 | 2026-12-14T19:01 |
+| elve | 34 | 105,314 | 2026-12-14T19:01 |
 
-## AMVGG completed trades: 165,571 total
+## AMVGG completed trades: 165,603 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 3,904 |
+| 2026-12-14 | 3,936 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 18:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:56 | **Squid_GamerS11**: Shadow Dragon (NFR) | **cvrrupttq**: Frost Dragon (NFR), Giraffe (FR), Frost Dragon (FR), Tiny Wings |
-| 18:56 | **iamfoxy2008**: Dragonfruit Fox (NFR), Red Dutch Guinea Pig (R), Tortuga de la Isla (FR) | **maxxymax09**: German Shepherd, Bush Elephant (R) |
-| 18:56 | **Tree092109**: Ride-A-Pet Potion | **ll_llllpn**: Snow Owl (FR) |
-| 18:56 | **SoGood_meee**: Ride-A-Pet Potion, Three Blind Mice (N), Alicorn, Ancient Dragon, Purrowl, Ermine (R), Caramelgeist (N), Budgie Witch (N) | **Angelbatista_me2**: Reindeer Dragon ×10 |
-| 18:56 | **4AdrianaJensen**: Fairy Bat Dragon (FR), Harp Seal (MR), 2022 Birthday Party Hat, Unicorn Horn, Rain Cloud Hat | **clqvdxyalt**: Goat (MFR) |
-| 18:56 | **BostonHeads**: Dalmatian (MFR) | **Hope_294892**: Arctic Reindeer (MFR), Jousting Horse (MFR), Peppermint Penguin (NFR), Bloodhound (MR), English Sheepdog (MFR), Slime (N), Frost Phoenix (MFR), Wooly Rhino (MR) |
-| 18:56 | **Vitek_228666**: Kangaroo (FR) | **Tree092109**: Ride-A-Pet Potion ×18 |
-| 18:56 | **manuaxolotyorignl**: Elephant (R), Field Mouse (R) | **Vip47159**: Strawberry Hatchlings, Latte Kitsune (NFR) |
-| 18:56 | **Xx_MadisonPlays**: Dragonfruit Fox (MFR) | **cazzy123abc**: Ezo Flying Squirrel (MFR), Chihuahua (M), Count Slothula (MR), Toasty Red Panda (MR), Ice Cube (M) |
-| 18:56 | **n0axn**: Primal Kaijunior, Blue Ringed Octopus, Corgi, Ginger Cat, Clumpty, Orangutan, Black Tiger, Zeopod, Mouse (N) | **A_A3193**: Ride-A-Pet Potion |
-| 18:56 | **is_Hector**: Reindeer Dragon ×8 | **isa_cat123e**: Ride-A-Pet Potion |
-| 18:56 | **paulamaganda11**: Mochi Meow (N), Stray Cat Dragon (N), Ginger Cat (N) | **ILYUKHA_200**: Ride-A-Pet Potion |
-| 18:56 | **jaredsito1800**: Strawberry Hatchlings (FR) | **xxvrainn**: Tortoiseshell Guinea Pig (FR) |
-| 18:56 | **Phylantis**: Fly-A-Pet Potion | **abort_BaPeHek88**: Mansion |
-| 18:56 | **Account_for9acount**: Magpie Wings | **Polita721**: Ride-A-Pet Potion |
+| 19:01 | **prosamuel1232**: Evil Unicorn (FR), Mochi Meow (N), Beaver | **marva_schmand456**: Fairy Bat Dragon (FR), Turtle (FR) ×2, Candicorn (FR), Pig |
+| 19:01 | **Vitek_228666**: Flamingo (FR) | **zerotogoodpetsadm**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×16 |
+| 19:01 | **Vitek_228666**: Cow (FR) | **Itz_irchik2**: Fly-A-Pet Potion ×18 |
+| 19:01 | **hubaks_02**: Winter Doe (M) ×18 | **squ_evder**: Chocolate Chip Bat Dragon (FR) |
+| 19:01 | **is_Hector**: Reindeer Dragon ×8, Cat | **ll_llllpn**: Ride-A-Pet Potion |
+| 19:01 | **Baran0danadoptme**: Tilcayo | **krak_20**: Fly-A-Pet Potion ×6 |
+| 19:01 | **killerman_xd1**: Reindeer Dragon ×5 | **Andy_kj8**: Ride-A-Pet Potion |
+| 19:01 | **b1beHw4tzurnim**: Reindeer Dragon ×18 | **BuggaBoo1252**: Gingerbread Mouse (MR) |
+| 19:01 | **Jhonnito1979**: Cryptid (FR), Zombie Wolf (NR), Husky | **C4COC1T3ALT**: Evil Unicorn (FR) |
+| 19:01 | **mournrasoir**: Munchkin Cat (MFR), Unicorn Horn | **sugar_lover61**: Hot Doggo (NFR) |
+| 19:01 | **abscbngma123456**: Ezo Flying Squirrel ×18 | **ponyab1**: Ride-A-Pet Potion |
+| 19:01 | **abscbngma123456**: Reindeer Dragon ×16 | **xchercheri**: Ride-A-Pet Potion ×2 |
+| 19:01 | **abscbngma123456**: Reindeer Dragon ×8 | **LadyChatys**: Ride-A-Pet Potion |
+| 19:01 | **SierraPlayzADM**: Retired Egg ×16 | **vamosalleon**: Berry Cool Cube |
+| 19:01 | **N0ELSV1BE**: Pig (FR) | **Mila_Ti002**: Albino Bat (MFR), Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
