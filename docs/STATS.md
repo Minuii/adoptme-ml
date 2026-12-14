@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 18:26 UTC by the scrape workflow._
+_Updated 2026-12-14 18:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 18:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 90,991 | 2026-12-14T18:26 |
-| elve | 34 | 103,886 | 2026-12-14T18:25 |
+| amvgg | 34 | 91,140 | 2026-12-14T18:30 |
+| elve | 34 | 103,907 | 2026-12-14T18:30 |
 
-## AMVGG completed trades: 165,436 total
+## AMVGG completed trades: 165,456 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 3,769 |
+| 2026-12-14 | 3,789 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 18:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:26 | **EmiliOnlyMyy**: Fly-A-Pet Potion | **xx_xxbummrr**: Ice Cream Hermit Crab |
-| 18:26 | **Popa_love40**: Fly-A-Pet Potion | **wwwtteenager**: Pupcake (N) |
-| 18:26 | **Milk_Roblox3001**: Great Pyrenees ×2, Hooray, Mexican Wolf (N) | **s0ots0ulz**: Fly-A-Pet Potion |
-| 18:26 | **no_namebns06**: Bobageist (M), Corgi (N) | **h4_cd**: Ride-A-Pet Potion |
-| 18:21 | **Shebby7771**: Fly-A-Pet Potion, Malaysian Tapir (M) | **08catman07**: Chocolate Dutch Guinea Pig (N) |
-| 18:21 | **Close_wear**: Frost Dragon (NFR), Cryptid (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **moonlightnovax**: Shadow Dragon (FR) |
-| 18:21 | **s4sunaruu7**: Balloon Unicorn (FR), Siamese Cat, Tilcayo, Strawberry Hatchlings, Ram, Honey Badger, Leopard Cat (M), Harp Seal, Ride-A-Pet Potion, Sushi Penguin, 2D Doggy | **lanosholder_9**: Owl (FR) |
-| 18:21 | **beautifulratU_u**: 2D Kitty | **Mostlydumb123**: Christmas Pudding House |
-| 18:21 | **Puresksxz**: Cow (R) ×4, Fly-A-Pet Potion ×4 | **JakeBoyzz3**: Candicorn (MFR), Turtle (FR) |
-| 18:21 | **xj_045x**: Giraffe (FR), Sugar Glider (FR) | **D8RYY**: Alpaca (MFR) |
-| 18:21 | **Marwaxadoptme**: Harp Seal (MFR), Unicorn Horn | **jsjskssjst**: Goose (FR), Ram (N) |
-| 18:21 | **Cravecuts**: Fleur De Ice (MR), Ride-A-Pet Potion | **Antolaly**: Strawberry Hatchlings |
-| 18:21 | **Its_soulseekk**: Ride-A-Pet Potion | **s0larzxxxx**: Sneak Weasel (MR) |
-| 18:21 | **owen290519**: Strawberry Hatchlings (MFR) | **doggy45773**: Crow (FR) |
-| 18:21 | **Dlya_amvgg**: Turtle (FR) ×2 | **SkillTrooper49**: Mini Pig (FR) |
+| 18:30 | **jetedispas212**: Frost Dragon Headband, 2022 Birthday Cake, Tiny Wings, Ice Cream Cone Hat ×2, Chocolate Dutch Guinea Pig (MFR) | **GOTHOROOLOL**: Frost Unicorn (MFR) |
+| 18:30 | **is_Hector**: Fly-A-Pet Potion | **katya_dura781**: Pet Handler Pro Certificate |
+| 18:30 | **sleepwound1820**: Hedgehog (FR), Arctic Reindeer (FR), Cow (FR), Turtle (FR), Kangaroo (FR), Propeller Hat | **MYBB89**: Owl (FR) |
+| 18:30 | **ChangeHerWay**: Ride-A-Pet Potion | **Eros3ka**: Hummingbird (N), Snowman, Cattuccino |
+| 18:30 | **AL1V3D3ADG0N3**: Unicorn (NFR), Burger Bear | **zwhkyx**: Pink Cat Ear Headphones, Pink Heart Glasses, Cotton Candy Hat |
+| 18:30 | **plasfreerb**: Giraffe (NFR), Dalmatian (FR), Spring Bunny Hood | **RILPLUS**: Bat Dragon (FR) |
+| 18:30 | **ShadepyHyper2199043**: Aurora Fox (MFR) | **XiaoFaye1433**: Glacier Moth (MFR) |
+| 18:30 | **kuutar_moonlight**: Firefighter Gibbon (N), Dylan, Old King Coal (N), Diamond Unicorn, Rock, Parakeet (N) | **Kira9975335**: Fly-A-Pet Potion |
+| 18:30 | **ponyab1**: Grave Owl (MFR) | **0Real_Sirnik0**: Pet Handler Pro Certificate, Ride-A-Pet Potion |
+| 18:30 | **princepa009**: Cryptid (FR) | **Eros3ka**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×3 |
+| 18:30 | **Marwaxadoptme**: Goose (FR), Ram (N), Arctic Hare (M) | **lashasha_123**: Arctic Reindeer (FR) |
+| 18:30 | **ghulohkos**: Tarsier (NFR), Golden Griffin, Otter (N) | **kirieshka_romnamka86**: Queen Bee (FR) |
+| 18:30 | **CoolSomeboy38**: Reindeer Dragon ×10 | **cutemoonya**: Fly-A-Pet Potion |
+| 18:30 | **carolzinhac2009**: Cow (FR) | **Itz_irchik2**: Pet Handler Pro Certificate ×18 |
+| 18:30 | **Max_C0r3**: Unicorn (NFR), Unicorn (N), Christmas Pudding Pup, Dragonfruit Fox, Beaver (M) | **desiressoul**: Candicorn |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
