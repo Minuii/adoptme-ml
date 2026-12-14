@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 17:41 UTC by the scrape workflow._
+_Updated 2026-12-14 17:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 17:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 89,318 | 2026-12-14T17:40 |
-| elve | 34 | 101,939 | 2026-12-14T17:40 |
+| amvgg | 34 | 89,484 | 2026-12-14T17:45 |
+| elve | 34 | 101,990 | 2026-12-14T17:46 |
 
-## AMVGG completed trades: 165,246 total
+## AMVGG completed trades: 165,272 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 3,579 |
+| 2026-12-14 | 3,605 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 17:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:40 | **Ryoichi_07**: Chocolate Dutch Guinea Pig (MFR) | **Aimeeluvhxme**: Giant Anteater (NFR) |
-| 17:40 | **mia123alic**: Pet Handler Pro Certificate | **ImBrokee_0**: Kiwi Kiwi ×7 |
-| 17:40 | **viktoriapotrivay**: Chocolate Labrador (R), St Bernard, Pupcicle, Clumpty (N) | **ChangeHerWay**: Ride-A-Pet Potion |
-| 17:40 | **muniradypa**: Reindeer Dragon ×12 | **gimanhii**: Ride-A-Pet Potion ×2 |
-| 17:40 | **maryaltacc_02**: Ice Cream Heels, Ride-A-Pet Potion, Snowball Pet | **INyxzz**: Fly-A-Pet Potion |
-| 17:40 | **VictoriaMoon117**: Dragon (F), Clumpty (M) | **Slaystyl**: Ride-A-Pet Potion |
-| 17:40 | **kristi_matv2287**: Black-Footed Ferret (N), Thunderfisher (N), Caramelgeist (N), Donkey (N), Oakee (N) ×2, Tree Frog (N) ×2 | **ChangeHerWay**: Ride-A-Pet Potion |
-| 17:40 | **manzanin049**: Strawberry Shortcake Bat Dragon (FR) | **Alenkaa2021**: Cow (FR), Frost Fury (R) |
-| 17:40 | **Cowa_437**: Abyssinian Cat (M), Chick Hat, Shiba Inu (N), Dog (N) | **angelicdreamyv**: Ride-A-Pet Potion |
-| 17:40 | **choco_47k**: Quad Stroller, White Skateboard, Ride-A-Pet Potion, Chihuahua ×2 | **R1N4V1BES**: Pig |
-| 17:40 | **Skott165**: Chocolate Chip Bat Dragon (FR), Jellyfish (R) | **love_vbkfyc2**: Candyfloss Chick (FR), Siamese Cat (FR) |
-| 17:40 | **28dinorex23**: Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Goose (FR), Hot Doggo (FR), Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×2 | **0wzxc**: Parrot (FR) |
-| 17:40 | **Love_Girl01170**: Pet Handler Pro Certificate | **cutesoftbacongirl_8**: Chocolate Dutch Guinea Pig |
-| 17:40 | **Abdulazizm_2011**: Jester Dragon (NFR), Jousting Horse (NFR), Strawberry Hatchlings | **Maria_Azucar**: Strawberry Shortcake Bat Dragon (FR) |
-| 17:40 | **bIeedingmedry**: Hare (MFR) | **amvggacc33**: Moose Calf (MFR) |
+| 17:45 | **ITZKIYAX**: Blazing Lion (R) | **Founder_2012**: Ballet Swan (MFR), French Bulldog (MFR) |
+| 17:45 | **Veter_Okey14**: Turtle (FR) ×2, Kangaroo (FR), Fly-A-Pet Potion, Reindeer Dragon ×4, Ride-A-Pet Potion | **5kHxll**: Hedgehog (FR) |
+| 17:45 | **smhalann**: Bat Dragon (FR) | **tessadegroot2009**: Siamese Cat (MFR) ×2, Peppermint Penguin (MFR), Balloon Unicorn (FR) |
+| 17:45 | **kittylove80978**: Garden Snake (M) | **h4_cd**: Ride-A-Pet Potion |
+| 17:45 | **SoShark1**: Paint Sealer ×10 | **d0IIIs**: Ride-A-Pet Potion |
+| 17:45 | **upssonedirection**: Cow (FR) | **karamelka486**: Chocolate Dutch Guinea Pig (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 17:45 | **Fur0kan_344**: Solaris (NR) ×2, Aestus (NFR), Turtle (FR), Kangaroo (FR) ×2, Diamond Ladybug (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **yk_xlea**: Evil Unicorn (FR) |
+| 17:45 | **tutu70956**: Chocolate Dutch Guinea Pig (R) | **cxastlez**: Ride-A-Pet Potion ×2 |
+| 17:45 | **viksueps**: Turtle (FR) | **Itz_irchik2**: Pet Handler Pro Certificate ×13, Ride-A-Pet Potion |
+| 17:45 | **viksueps**: Turtle (FR) | **Itz_irchik2**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion |
+| 17:45 | **looter1122**: Strawberry Hatchlings | **CloudyFalconpro4**: Reindeer Dragon (M) |
+| 17:45 | **akeks_74**: Kangaroo (FR) ×8, Crocodile (FR) | **fahrodupencheng**: Parrot (FR) |
+| 17:45 | **hshsjsshssa**: Munchkin Cat (FR), Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×7, Chocolate Dutch Guinea Pig | **5kHxll**: Sugar Glider (FR) |
+| 17:45 | **Amvgg_Amvggg**: Goose, Hot Doggo (FR), Hot Doggo, Peppermint Penguin, Turtle (FR), 2022 Birthday Cake, Unicorn Horn, Candyfloss Chick (R), Candicorn (FR), Candicorn | **guebocioconsal**: Frost Dragon (FR) |
+| 17:45 | **Th3y1uv_vanessa**: Tiny Wings | **Lindaunicornio30990**: Candy Hare (NFR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
