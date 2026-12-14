@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 12:26 UTC by the scrape workflow._
+_Updated 2026-12-14 12:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 12:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 78,390 | 2026-12-14T12:25 |
-| elve | 34 | 88,899 | 2026-12-14T12:25 |
+| amvgg | 34 | 78,551 | 2026-12-14T12:30 |
+| elve | 34 | 88,916 | 2026-12-14T12:30 |
 
-## AMVGG completed trades: 163,854 total
+## AMVGG completed trades: 163,883 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 2,187 |
+| 2026-12-14 | 2,216 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 12:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:25 | **shahdgamerwc**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **frost126537**: Arctic Fox |
-| 12:25 | **nxdeio**: Fly-A-Pet Potion, Admin Abuse Egg ×2 | **mizixzy**: Ride-A-Pet Potion ×2 |
-| 12:25 | **AZALEEKA40_TOP123**: Kitsune (FR) | **xaoichaanx**: Ride-A-Pet Potion |
-| 12:25 | **Mimajjhu**: Rain Cloud Hat, Ride-A-Pet Potion ×3, Snowshoe Hare ×4, Badger (N) | **thyrrone1**: Kangaroo (FR) |
-| 12:25 | **UltralogangamesHQ**: Reindeer Dragon ×6 | **AltMarcy**: Ride-A-Pet Potion |
-| 12:25 | **scylla1xc**: Blazing Lion (NFR), Groundhog (MFR), Siamese Cat, Rain Cloud Hat | **human4691236**: Balloon Unicorn (NFR) |
-| 12:25 | **piano29th**: Lion Cub (R), Sakura Spirit (R) | **malnokeyo**: Tiny Wings, Ride-A-Pet Potion ×3 |
-| 12:25 | **the3reveng**: Ride-A-Pet Potion ×2 | **Vxlyrics**: Kaijunior (M) ×2 |
-| 12:25 | **kaiser1097**: Cupid Dragon (NFR), Rain Cloud Hat | **s1nfularix**: Latte Kitsune (MFR), Hyena (R) |
-| 12:25 | **the3reveng**: Ride-A-Pet Potion | **Vxlyrics**: 2025 Birthday Butterfly (M) |
-| 12:25 | **MISCHANYA1890**: Reindeer Dragon ×4 | **Nik6329c**: Ride-A-Pet Potion |
-| 12:25 | **salememitskiano**: Ride-A-Pet Potion ×2, Dango Penguins, Chocolate Dutch Guinea Pig, Ermine (N) | **Cherryfawn3**: Hamster (MFR) |
-| 12:25 | **FlickCod32015**: Reindeer Dragon ×6 | **Phylantis**: Ride-A-Pet Potion |
-| 12:25 | **XzPixelSON0vaC0reAzX**: Strawberry Hatchlings ×2 | **Siren_AriaBlaze**: Ride-A-Pet Potion ×16 |
-| 12:21 | **yelllley8**: Mermicorn (NR), Sugar Glider (NFR), Alpaca (NR), Siamese Cat (NR), Siamese Cat (R) | **pesnyaups9**: Parrot (FR), Owl (FR) |
+| 12:30 | **tsukkishimn**: Cryptid (N) | **PriAbbey**: Cryptid (FR) ×2, Rain Cloud Hat, Toaster Hat, Spring Bunny Hood |
+| 12:30 | **XzPixelSON0vaC0reAzX**: Dango Penguins ×7, Unicorn ×2, S'mores Raccoon ×2, Zombie Wolf, Chick (N), Wild Boar, Dragonfruit Fox ×4 | **Alycialolpop1**: Ride-A-Pet Potion ×16 |
+| 12:30 | **Sirswagalishsus**: Arctic Fox (FR), Aurora Fox (R) | **xas3llx**: Christmas Pudding Pup (NFR) |
+| 12:30 | **daria7581659**: Fly-A-Pet Potion ×3 | **DFKMFYOMJKJ334**: Ride-A-Pet Potion ×5 |
+| 12:30 | **Xxhund_bikjexX**: Reindeer Dragon ×7 | **drogkid**: Reindeer Dragon (N) |
+| 12:30 | **lili95640**: Matcha Cat ×2, Sheeeeep (R), Groundhog (R), Lamb | **blue_iceygirl1**: Zombie Buffalo (NFR) |
+| 12:30 | **Themr_harlen0220**: Strawberry Hatchlings (NFR), Goose, Strawberry Hatchlings (FR), Hyena (FR), Ride-A-Pet Potion | **Rarajajarara**: Strawberry Shortcake Bat Dragon (NFR) |
+| 12:30 | **yangese**: Owl (FR), Crow (FR), Tiny Wings, Fly-A-Pet Potion, Ride-A-Pet Potion, Hare | **pesnyaups9**: Mermicorn (NR), Sugar Glider (NFR), Alpaca (NR), Siamese Cat (R), Siamese Cat (NR) |
+| 12:30 | **TrvstedEmX**: Chihuahua ×10 | **altushka315**: Fly-A-Pet Potion |
+| 12:30 | **uyyryreyehyhigr**: Crow, Albino Monkey (FR) ×2, Turtle (FR), Kangaroo (FR), Fairy Bat Dragon (FR), Frost Fury (R), Frost Fury ×2, Ride-A-Pet Potion, Dango Penguins | **Frdvhev**: Frost Dragon (FR) |
+| 12:30 | **xlorkaa7**: Tan Chow-Chow (NR) | **xaoichaanx**: Ride-A-Pet Potion |
+| 12:30 | **LoveYahBELLA**: Retired Egg ×18 | **Scarletdni**: Wolf |
+| 12:30 | **eniaska_4**: Ride-A-Pet Potion, Teddy Bear Friend (N) | **amxpayt1**: Reindeer Dragon ×2, Snowball Pug |
+| 12:30 | **khyzertumirangtres**: Blue Dog | **H08ni**: Strawberry Hatchlings (FR) |
+| 12:30 | **tteokbqkki**: Golden Bone | **Chokolatka1109**: Snowshoe Hare ×7 |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
