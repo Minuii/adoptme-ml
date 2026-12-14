@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 06:01 UTC by the scrape workflow._
+_Updated 2026-12-14 06:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 06:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 65,998 | 2026-12-14T06:00 |
-| elve | 34 | 74,887 | 2026-12-14T06:01 |
+| amvgg | 34 | 66,288 | 2026-12-14T06:11 |
+| elve | 34 | 75,391 | 2026-12-14T06:10 |
 
-## AMVGG completed trades: 162,750 total
+## AMVGG completed trades: 162,759 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 1,083 |
+| 2026-12-14 | 1,092 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 06:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:06 | **toxicdude32546**: Frost Dragon (FR), Haetae (FR) | **cazzy123abc**: Giraffe (FR) |
+| 06:06 | **awita_92729**: Black Macaque (MFR) | **cazzy123abc**: Bloodhound (MR), Toasty Red Panda (M) |
+| 06:06 | **hell00kittyy0000**: Majestic Pony (NFR) | **HITMANH2WO**: Reindeer Dragon ×18 |
+| 06:06 | **yuri_dragon32**: Rainbow Maker, Mini Pig (FR), Goose (FR), Alpaca (R), Cabbit (FR), Crocodile (NFR) | **idkbroff**: Frost Dragon (FR) |
+| 06:06 | **Jokes0nHer**: Bolt (M), Teddy Bear Friend (M), Irish Setter (M) | **Klim_mons**: Fly-A-Pet Potion |
+| 06:06 | **limesparklingwater2**: Candicorn (NFR) | **deadrailsking310**: Strawberry Tortle, Moon Rabbit (M), Ice Cream Hermit Crab (NR), Black Panther (NR) |
+| 06:06 | **tonyyy133378**: Strawberry Tortle, Sheeeeep (R), Shark Puppy (FR), Polar Bear (NR), Tiny Wings, Copycat, Lavender Dragon (FR), Cake Friend (MFR), Elephant (R) | **limesparklingwater2**: Sushi Penguin (MFR), Alley Cat (MFR), Brown Springer Spaniel (MFR) |
+| 06:06 | **IOO_MoNkey**: Castle Hermit Crab (MFR) | **limesparklingwater2**: Kitsune (MFR) |
+| 06:06 | **rockyrockybocky**: Haetyphoon (N), Werewolf | **anapcr0**: Copycat (NFR) |
 | 06:00 | **M40LVRRI**: Christmas Pudding Pup (MFR), French Bulldog (MFR), German Shepherd (MFR), Tuxedo Cat (MFR), Great Pyrenees (MFR), Highland Cow (MFR), Queen Bee (MFR), Bunny Swirl (MFR), Brown Springer Spaniel (MFR), Pudding Cat (MFR) | **blackcherrybooom**: Owl (FR) |
 | 06:00 | **PRO_ZINHOX2**: Guardian Lion (NFR), Aestus (FR) | **aumanpu**: Frost Fury (FR) |
 | 06:00 | **Phoenix_Goddess0**: Reindeer Dragon ×5 | **skymartinsky**: Ride-A-Pet Potion |
 | 06:00 | **koalla647**: Ride-A-Pet Potion ×9 | **kishabyea**: Strawberry Hatchlings |
 | 06:00 | **hearts4evan**: 2022 Birthday Cupcake Shoes | **LlamaCool_5**: Panda (MFR) |
 | 06:00 | **kdkejwjsjd**: Dango Penguins (MFR) | **ItzLanaUxU**: 2022 Birthday Party Hat |
-| 06:00 | **Zukiemido_07**: Reindeer Dragon ×3 | **wtsXJulzZzX**: Ride-A-Pet Potion |
-| 06:00 | **noob1962963**: Fly-A-Pet Potion, Ride-A-Pet Potion, Reindeer Dragon ×16 | **MooseNU941**: Reindeer Dragon (M) |
-| 06:00 | **0MGXALIS**: Pink Betta Fish, Skunk, Tan Chow-Chow, King Penguin, Cattuccino, Ezo Flying Squirrel, Pine Marten, Praying Mantis, Bloodhound, Orca ×2, Toucan | **CatNano1**: Sweetheart Rat ×8 |
-| 06:00 | **ribbonnuusama**: Reindeer Dragon | **Ririlewis67**: Albino Bat |
-| 06:00 | **Zanx0_1**: Pet Handler Pro Certificate | **cjcjcjovng9**: Chocolate Dutch Guinea Pig |
-| 06:00 | **AZALEA_ThomasYuYu**: Pupcake (N) | **0NekimNick0**: Fly-A-Pet Potion |
-| 06:00 | **spl1tzgaming002**: Reindeer Dragon ×18 | **Scarlett284616**: Unicorn (NFR) |
-| 06:00 | **RobloxianGiaLinh**: Chocolate Dutch Guinea Pig | **crashoutmh**: Fly-A-Pet Potion |
-| 06:00 | **milasha_5557**: Bush Elephant (MFR), Cake Friend (MFR) | **coolsers28**: Caterpillar (MFR), Chocolate Dutch Guinea Pig (MFR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
