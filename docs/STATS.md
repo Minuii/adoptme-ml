@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 05:16 UTC by the scrape workflow._
+_Updated 2026-12-14 05:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 05:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 64,555 | 2026-12-14T05:15 |
-| elve | 34 | 73,283 | 2026-12-14T05:16 |
+| amvgg | 34 | 64,881 | 2026-12-14T05:25 |
+| elve | 34 | 73,886 | 2026-12-14T05:25 |
 
-## AMVGG completed trades: 162,612 total
+## AMVGG completed trades: 162,651 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 945 |
+| 2026-12-14 | 984 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 05:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:11 | **0021xv**: Dalmatian (FR), Golden Lettuce, Ride-A-Pet Potion, Arctic Fox (R), Zombie Chick (M) | **Audreylove209**: Hedgehog (FR) |
-| 05:11 | **Spooky_Quokka**: Albino Monkey (FR) | **limesparklingwater2**: Snow Owl (MFR) |
-| 05:11 | **dedeprodc**: Goose (R) | **Irislikesyoufr**: Turtle (FR), Candicorn |
-| 05:11 | **Inganta07**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **user9461037**: Unicorn (NFR) |
-| 05:11 | **235l88**: Gemstone Egg, Unfortunate Eyelashes | **cutekitty2409**: Ride-A-Pet Potion |
-| 05:11 | **Chossaae**: Princess Carriage, Shadow Rider, Postie Van, Motorized Sofa, Hot Rod Sleigh | **saturnslvy**: Fly-A-Pet Potion |
-| 05:11 | **Unknown05150**: Strawberry Hatchlings (N) | **Omar2002548**: Ice Golem (MFR) |
-| 05:11 | **22_jaydenx**: Skelicorn ×3, Gemstone Egg | **DeffoNotMilliee**: Ride-A-Pet Potion |
-| 05:11 | **Phonichan1**: Water Rabbit (MR), Moon Rabbit (MR) ×2, Amami Rabbit (MR), Zombie Wolf (MFR) | **cheeskake13**: Meerkat (MFR) |
-| 05:11 | **dimetacrine**: Hot Doggo (R), Ram | **samael_12z**: Mermicorn, Munchkin Cat, Meerkat |
-| 05:06 | **T3bas1**: Arctic Fox (NFR), Groundhog, Fly-A-Pet Potion | **Slushyunicorn0**: Mermicorn |
-| 05:06 | **Keona_Zoy**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **Sayuri_23149**: Strawberry Hatchlings |
-| 05:06 | **starswirl_64**: Koi Carp ×4 | **altaccmari18**: Ride-A-Pet Potion |
-| 05:06 | **Birdee0264**: Reindeer Dragon | **marybeaulieu7**: Crystal Egg ×8 |
-| 05:06 | **aiiqish**: Ring-Tailed Lemur (FR) | **kittynumz**: Spring Bunny Hood, Alley Cat |
+| 05:25 | **poortorichad0ptme012**: Crow (FR), Ride-A-Pet Potion ×9, Cotton Candy Hat | **Sl1m_shAdsy**: Parrot (FR) |
+| 05:25 | **S_adakooo**: Flash Weasel (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Kitty Biscuit | **catiecatsi**: Flash Weasel (NR) |
+| 05:25 | **MyAltAcc10109**: Alpaca, Pet Handler Pro Certificate | **AmandaPandaKawaii123**: Tiny Wings, Unicorn Horn, Goth Shoes, Pancake Stack |
+| 05:25 | **adoptme4lyyfe**: Bush Elephant, Spring Bunny Hood, Ride-A-Pet Potion, Ermine, Mongoose | **katie_cutepoortorich**: Siamese Cat |
+| 05:25 | **djjoha298**: Goat (NFR) | **Toyatodoroki056**: Jekyll Hydra |
+| 05:25 | **Phoenix_Goddess0**: Reindeer Dragon ×5 | **v1rtu4lfangz**: Ride-A-Pet Potion |
+| 05:25 | **Random1513**: Paint Sealer ×18 | **wowohaha17**: Ride-A-Pet Potion |
+| 05:25 | **sssssalll1**: Reindeer Dragon ×14 | **ButterflyAcquired**: Chihuahua (M) |
+| 05:25 | **DuckyMuffinz**: Frosty Glow Mega Neon Paint | **TinyBunnyhere**: Paint Sealer ×15 |
+| 05:25 | **jesus_yt299**: Ride-A-Pet Potion | **TinyBunnyhere**: Frosty Glow Mega Neon Paint |
+| 05:25 | **holliberi2003**: Pet Handler Pro Certificate ×7 | **fightergaming11**: Crocodile (FR) |
+| 05:25 | **holliberi2003**: Pet Handler Pro Certificate ×8, Ride-A-Pet Potion | **fightergaming11**: Elephant (FR) |
+| 05:25 | **Undobedwars**: Ride-A-Pet Potion, Fly-A-Pet Potion ×2 | **bertaygdkwbrk**: Shooting Star Board |
+| 05:25 | **Shayreen1234**: Reindeer Dragon (N) | **Undobedwars**: Reindeer Dragon ×4, Crystal Egg ×5 |
+| 05:25 | **VibingMelly**: Giant Panda (FR), Tiny Wings, 2022 Birthday Cupcake Shoes | **hearts4evan**: Rainbow Maker, Halo, Angel Wings, Unicorn Horn, Candicorn (FR), Spring Bunny Hood |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
