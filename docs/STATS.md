@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 18:16 UTC by the scrape workflow._
+_Updated 2026-12-14 18:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 18:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 90,639 | 2026-12-14T18:15 |
-| elve | 34 | 103,332 | 2026-12-14T18:16 |
+| amvgg | 34 | 90,991 | 2026-12-14T18:26 |
+| elve | 34 | 103,886 | 2026-12-14T18:25 |
 
-## AMVGG completed trades: 165,391 total
+## AMVGG completed trades: 165,436 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 3,724 |
+| 2026-12-14 | 3,769 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 18:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:15 | **zqwuhl**: Hydra ×3, Lionfish ×3, Persian Cat ×4 | **ChangeHerWay**: Ride-A-Pet Potion |
-| 18:15 | **XxZaedxxs**: Haetyphoon (R) | **Angelbatista_me2**: Reindeer Dragon ×10 |
-| 18:15 | **adoptrade12**: Lion (M), Caterpillar ×4, Christmas Pudding Pup ×3 | **Mangenku09**: Farm Egg ×3 |
-| 18:15 | **ra3Iy**: Frost Dragon (R) | **sugarsaltacc2_0**: Frost Dragon Backpack, Frost Dragon Collar, Frost Dragon Headband |
-| 18:15 | **ReggieBlackCantSwim**: Unicorn | **0002000200021KIY4H**: Great Pyrenees, Raccoon |
-| 18:15 | **agato4kaLove**: Deinonychus (R), Shih Tzu (NR), Cake Friend, Sloth | **Mashka02015**: Fly-A-Pet Potion |
-| 18:15 | **crazyfluffywarrior27**: Spring Bunny Hood | **amxpayt1**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 18:15 | **toti_6394**: Diamond Hamster (MFR), Golden Chow-Chow (MFR) | **biq_at222**: Cerberus (MFR), Panda (MFR), Zombie Wolf (MFR) |
-| 18:15 | **vertaocsi**: Balloon Unicorn (FR), Haetae (FR), SSBD Beanie, Tiny Wings, Strawberry Tortle | **jetedispas212**: Frost Dragon Backpack, Frost Dragon Collar, Frost Dragon Headband |
-| 18:15 | **Yakkuji**: Mini Pig (FR) | **Tiki_Toki943335**: Mermicorn (FR), Hare (NR), Sheeeeep (FR), Ride-A-Pet Potion |
-| 18:15 | **katya_dura781**: Matcha Cat (NFR), Happy Clam (NFR) | **aliir1875**: Strawberry Hatchlings ×4 |
-| 18:15 | **addmymainaccountokay**: Copycat (NFR), Copycat ×2, Glormy Leo (NFR), Glormy Leo (NF), Glormy Leo, Albino Monkey (FR), Hyena (NR) | **Sigma_047706**: Jekyll Hydra (NFR) |
-| 18:15 | **Milk_Roblox3001**: Magma Snail (N), Onza | **ChangeHerWay**: Ride-A-Pet Potion |
-| 18:15 | **paulamaganda11**: Reindeer Dragon ×6 | **xchercheri**: Ride-A-Pet Potion |
-| 18:15 | **AudaciaYt**: Fly-A-Pet Potion | **Zukiemido_07**: Reindeer Dragon ×10 |
+| 18:26 | **EmiliOnlyMyy**: Fly-A-Pet Potion | **xx_xxbummrr**: Ice Cream Hermit Crab |
+| 18:26 | **Popa_love40**: Fly-A-Pet Potion | **wwwtteenager**: Pupcake (N) |
+| 18:26 | **Milk_Roblox3001**: Great Pyrenees ×2, Hooray, Mexican Wolf (N) | **s0ots0ulz**: Fly-A-Pet Potion |
+| 18:26 | **no_namebns06**: Bobageist (M), Corgi (N) | **h4_cd**: Ride-A-Pet Potion |
+| 18:21 | **Shebby7771**: Fly-A-Pet Potion, Malaysian Tapir (M) | **08catman07**: Chocolate Dutch Guinea Pig (N) |
+| 18:21 | **Close_wear**: Frost Dragon (NFR), Cryptid (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **moonlightnovax**: Shadow Dragon (FR) |
+| 18:21 | **s4sunaruu7**: Balloon Unicorn (FR), Siamese Cat, Tilcayo, Strawberry Hatchlings, Ram, Honey Badger, Leopard Cat (M), Harp Seal, Ride-A-Pet Potion, Sushi Penguin, 2D Doggy | **lanosholder_9**: Owl (FR) |
+| 18:21 | **beautifulratU_u**: 2D Kitty | **Mostlydumb123**: Christmas Pudding House |
+| 18:21 | **Puresksxz**: Cow (R) ×4, Fly-A-Pet Potion ×4 | **JakeBoyzz3**: Candicorn (MFR), Turtle (FR) |
+| 18:21 | **xj_045x**: Giraffe (FR), Sugar Glider (FR) | **D8RYY**: Alpaca (MFR) |
+| 18:21 | **Marwaxadoptme**: Harp Seal (MFR), Unicorn Horn | **jsjskssjst**: Goose (FR), Ram (N) |
+| 18:21 | **Cravecuts**: Fleur De Ice (MR), Ride-A-Pet Potion | **Antolaly**: Strawberry Hatchlings |
+| 18:21 | **Its_soulseekk**: Ride-A-Pet Potion | **s0larzxxxx**: Sneak Weasel (MR) |
+| 18:21 | **owen290519**: Strawberry Hatchlings (MFR) | **doggy45773**: Crow (FR) |
+| 18:21 | **Dlya_amvgg**: Turtle (FR) ×2 | **SkillTrooper49**: Mini Pig (FR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
