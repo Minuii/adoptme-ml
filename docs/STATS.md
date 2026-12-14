@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 00:01 UTC by the scrape workflow._
+_Updated 2026-12-14 00:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 00:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 53,368 | 2026-12-14T00:00 |
-| elve | 34 | 61,027 | 2026-12-14T00:01 |
+| amvgg | 34 | 53,788 | 2026-12-14T00:11 |
+| elve | 34 | 61,640 | 2026-12-14T00:10 |
 
-## AMVGG completed trades: 161,705 total
+## AMVGG completed trades: 161,742 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 38 |
+| 2026-12-14 | 75 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 00:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:00 | **Boypizza132**: Fly-A-Pet Potion | **sarifley**: Ice Cream Hermit Crab |
-| 00:00 | **reaper_pickles**: Hooray Pink Mega Neon Paint, Blue Boohoo Mega Neon Paint | **CandyBear373**: Ride-A-Pet Potion |
-| 00:00 | **sarifley**: Pig, Strawberry Shortcake Bat Dragon Backpack, Polar Bear, Kookaburra (FR), Harp Seal ×3, Alley Cat, Chicken | **dquispe1984**: Turtle (FR) |
-| 00:00 | **Annegbe**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **Raymon_exe**: Arctic Fox |
-| 00:00 | **Aneglalala**: Ride-A-Pet Potion ×17 | **C0xrbin**: Fly-A-Pet Potion ×9 |
-| 00:00 | **wixxoql**: Elephant (R), Pig (R), Pig (FR), Ride-A-Pet Potion ×2, Pet Handler Pro Certificate, Choco Penguin (N) | **fightergaming11**: Goose (R) |
-| 00:00 | **xllusi_n**: Crystal Egg ×18 | **Isa_Belle36**: Ride-A-Pet Potion |
-| 00:00 | **elproXD_7v7**: Chihuahua ×5 | **altzzz107**: Ride-A-Pet Potion |
-| 00:00 | **yomoiki**: Halo, Angel Wings | **bubbleaxolot**: Fairy Bat Dragon (FR), Fairy Bat Dragon (R), Shark Puppy (FR) |
-| 00:00 | **cheeskake13**: Leopard Cat (MR), Pancake Stack | **cadybug08**: Sweetheart Rat (M), Rat (MFR) |
-| 00:00 | **Karolechek30**: Field Mouse (NR) | **mhmmbrooke**: Flamingo (R) |
-| 00:00 | **rainthatxx**: Koala (MFR), Peppermint Penguin, Fly-A-Pet Potion | **cazzy123abc**: Strawberry Shortcake Bat Dragon (FR) |
-| 00:00 | **Boypizza132**: Fly-A-Pet Potion | **otonite7**: Ice Cream Hermit Crab |
-| 00:00 | **4URANZ3**: Alpaca (MFR), Rain Cloud Hat | **Elvetrading67**: Balloon Unicorn (FR), Cryptid (FR), Chocolate Chip Bat Dragon (NFR) |
-| 00:00 | **traashaq**: Ghost Wolf (NR) | **Luna5980414**: Ride-A-Pet Potion |
+| 00:11 | **unofficialpaper**: Halloween Slime Mega Neon Paint, Crimson Cape (N), Onza (N), Purrowl, Ginger Cat, Orca | **lxHatsunexl**: Candyfloss Mega Neon Paint |
+| 00:11 | **vxm4rz**: Chihuahua (N) | **FORSHADOWSKU**: Unicorn |
+| 00:11 | **vanillybunni**: Cryptid (FR) | **kqiluviee**: Cow (R), Cabbit (R), 2022 Birthday Party Hat |
+| 00:11 | **aqngevl**: Arctic Fox (NFR) | **iiSimplyxSkyexx**: Unicorn Horn |
+| 00:11 | **Angel816288**: Shark (NFR), Pet Handler Pro Certificate, Ride-A-Pet Potion | **K1tt3n00**: Halloween Evil Dachshund (MFR) |
+| 00:11 | **Marjorievirgo**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **FrontalSphere85**: Reindeer Dragon (N) ×2 |
+| 00:11 | **realestfrfr7**: Kangaroo (FR) ×2, Caterpillar (R), Caterpillar, Lavender Dragon (NFR), Lavender Dragon (N) ×2, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×9 | **SkaterPlayzQueen2016**: Cryptid (FR) |
+| 00:06 | **XxSimply_Olivia09xX**: Ride-A-Pet Potion | **CandyBear373**: Blue Boohoo Mega Neon Paint |
+| 00:06 | **zxl0106**: Ride-A-Pet Potion ×2 | **avqrly**: Tea Party Chair |
+| 00:06 | **avqrly**: Haetyphoon (MFR), Fly-A-Pet Potion ×3, Red Sand Dollar, Puffer Fish | **firestone2241**: Snow Monkey (MFR), Happy Duckling (MR) |
+| 00:06 | **scrossgirl**: Peppermint Penguin | **bypalmas**: 2022 Birthday Cake, Ranger Beaver (M) |
+| 00:06 | **bsap11**: Reindeer Dragon ×8, Ezo Flying Squirrel | **jeniferpop503**: Fly-A-Pet Potion |
+| 00:06 | **liofe1**: Dog House Stroller, Sea Angel (N) | **MapleLull**: Ride-A-Pet Potion |
+| 00:06 | **CoolSomeboy38**: Reindeer Dragon ×5 | **OBVIADDS**: Fly-A-Pet Potion |
+| 00:06 | **histroniaa**: Dire Wolf (M) | **Its_soulseekk**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
