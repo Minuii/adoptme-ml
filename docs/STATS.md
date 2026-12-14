@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 04:40 UTC by the scrape workflow._
+_Updated 2026-12-14 04:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 04:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 63,342 | 2026-12-14T04:40 |
-| elve | 34 | 72,110 | 2026-12-14T04:40 |
+| amvgg | 34 | 63,529 | 2026-12-14T04:45 |
+| elve | 34 | 72,159 | 2026-12-14T04:46 |
 
-## AMVGG completed trades: 162,541 total
+## AMVGG completed trades: 162,545 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 874 |
+| 2026-12-14 | 878 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,6 +39,10 @@ _Updated 2026-12-14 04:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:45 | **wskdaks**: Turtle (FR) | **nyanqwix**: Crocodile (R), Unicorn (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 04:45 | **thekingoatttttt**: Ride-A-Pet Potion | **Phoenix_Goddess0**: Ezo Flying Squirrel ×18 |
+| 04:45 | **urpuppix_x**: Hedgehog, Arctic Reindeer (FR), Kangaroo (FR), Cerberus (NFR) | **cutekitty2409**: Balloon Unicorn (FR) |
+| 04:45 | **martins10530**: Kangaroo (FR) | **Erika124234**: Candicorn (FR), Fly-A-Pet Potion |
 | 04:40 | **fatnekoi**: Reindeer Dragon ×10 | **AvokadoJFKfanat**: Ride-A-Pet Potion ×2 |
 | 04:40 | **sore1017**: Meerkat (R), Bunny Swirl (M), Ride-A-Pet Potion, Catte | **ELVEAMVGGTRADER890**: Catte (M) |
 | 04:40 | **Tupapu12459**: Strawberry Hatchlings | **Keona_Zoy**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
@@ -50,10 +54,6 @@ _Updated 2026-12-14 04:40 UTC by the scrape workflow._
 | 04:40 | **Shadx_1553**: Munchkin Cat (MFR), Siamese Cat (NFR), Frost Fury (F) | **Yakubiso**: Giant Panda (FR) |
 | 04:40 | **the3reveng**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **personal_stalker69**: Narwhal (MFR) |
 | 04:40 | **GrindAccount_N1**: Balloon Unicorn (FR) ×2, African Wild Dog (FR) | **Antoq0e**: Hot Doggo (MFR), Rainbow Maker |
-| 04:40 | **You_Again546**: Owl (FR) ×2, Pretty Pony (MFR) | **129x956**: Alpaca (MFR) |
-| 04:40 | **Whyisyourpeeblue**: Retired Egg ×12 | **kdw1nz**: Ezo Flying Squirrel ×4 |
-| 04:40 | **Lielaltx**: Ghostly Cat (M) | **kdw1nz**: Snow Leopard (M) |
-| 04:40 | **iiOmqMagicFlareii**: Ride-A-Pet Potion ×8 | **adorbsxmozzi**: Cupid Dragon (R) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
