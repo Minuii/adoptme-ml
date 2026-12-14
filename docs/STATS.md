@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 08:01 UTC by the scrape workflow._
+_Updated 2026-12-14 08:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 08:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 69,833 | 2026-12-14T08:00 |
-| elve | 34 | 79,112 | 2026-12-14T08:01 |
+| amvgg | 34 | 70,162 | 2026-12-14T08:11 |
+| elve | 34 | 79,624 | 2026-12-14T08:10 |
 
-## AMVGG completed trades: 163,065 total
+## AMVGG completed trades: 163,094 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 1,398 |
+| 2026-12-14 | 1,427 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:00 | **J3LLY4H0LDer**: Dilophosaurus (FR), Dilophosaurus, Dotted Eggy, Ghost Wolf, Gibbon ×2, Granny Wolf ×6, Mexican Wolf ×3, Milk Choccybunny ×2, Oryx | **Arine_Intp**: Ride-A-Pet Potion |
-| 08:00 | **CEMEH_HOCKOB**: Arctic Reindeer (FR), Fly-A-Pet Potion | **WeirdKage**: Turtle (FR), Pig (FR), Elephant (FR) |
-| 08:00 | **Lucky_princses**: Reindeer Dragon ×3 | **miniosita52**: Ride-A-Pet Potion |
-| 08:00 | **nyan1O8**: Purrowl (N) | **pankrasiia**: Paint Sealer ×5 |
-| 08:00 | **luisa19276**: Cow (NFR), Kangaroo (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **laurenn_133**: Haetae (FR) |
-| 08:00 | **vasek22112000**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion | **DioBrando_pidr**: Turtle (FR) |
-| 08:00 | **pinkypop22222**: Christmas Pudding Pup (NFR), Kangaroo (R), Winged Tiger (FR), Ride-A-Pet Potion ×2 | **NoobToNorthernLands**: Elephant (NFR) |
-| 08:00 | **Legion_Army15**: Pig | **isthistagalog256**: Ride-A-Pet Potion ×9 |
-| 08:00 | **iloveadoptm547**: Sunrise Hang Glider | **pankrasiia**: Paint Sealer ×18 |
-| 08:00 | **AkylaOvO**: Kiwi Kiwi | **hasegawa_a**: Wolf |
-| 08:00 | **EmilyAlex_1**: Siamese Cat (FR), Pig (FR), Ride-A-Pet Potion | **N0ELSV1BE**: Chocolate Chip Bat Dragon (R) |
-| 08:00 | **Dinie_jellyfish**: Goose (FR), Sugar Glider (R) | **Crystal_andLisa**: Unicorn Horn, Cabbit (FR), Munchkin Cat (FR) |
-| 08:00 | **Vxlyrics**: Emu (MR) | **jellyfish1248396**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 08:00 | **alay_kts**: Strawberry Hatchlings | **meow_cat2310**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion |
-| 07:51 | **Moostrawberry_2**: Diamond Hamster (MFR), Goldhorn (MFR) | **STAR_JAYN**: Fairy Bat Dragon (NFR) |
+| 08:11 | **LORDZ_999**: Kangaroo (NFR) | **joee123514**: Frost Phoenix (MFR) |
+| 08:11 | **ciegdduhd**: Fly-A-Pet Potion | **8qgdiw9**: Reindeer Dragon ×16 |
+| 08:06 | **s0urSouIs**: Sheeeeep, Ride-A-Pet Potion | **MATT_2011901**: Goat (R) |
+| 08:06 | **Poor_toRiichuwu**: Fly-A-Pet Potion | **maxwertaq**: Cerberus (FR) |
+| 08:06 | **Nixaxiss**: Arctic Fox, Horse (FR) | **LoveWatermelon_YT**: Arctic Fox (R) |
+| 08:06 | **Cringeman481**: Turtle (FR), Pink Cat (FR), Ring-Tailed Lemur, Purple Butterfly, Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **userulikk**: Mini Pig (FR) |
+| 08:06 | **Gcbrielxz**: Giant Panda (FR), Dalmatian (FR), Panda (NFR) | **milmaviez1**: Owl (FR) |
+| 08:06 | **looter1122**: Strawberry Hatchlings (FR) | **noob1962963**: Reindeer Dragon (M), Ride-A-Pet Potion |
+| 08:06 | **08catman07**: Red Sand Dollar (MFR), Fly-A-Pet Potion | **DragonClaw7314**: Lobster (MR), Lobster (M) ×4 |
+| 08:06 | **08catman07**: Red Dutch Guinea Pig (NFR) | **little_lady140**: Jester Dragon (NFR) |
+| 08:06 | **aestethic_boba12**: Mermicorn (FR), Goose (FR), Cabbit (FR), Alpaca (FR), Cow, Turtle (FR), Strawberry Penguin (FR) | **a07lwl**: Owl, Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
+| 08:06 | **Elf_Deme**: Bush Elephant (FR), Zombie Buffalo | **Dvsphxria**: 2022 Birthday Cake |
+| 08:06 | **killerman_xd1**: Reindeer Dragon ×5 | **Lord_gg20**: Ride-A-Pet Potion |
+| 08:06 | **YTKA_StrayKids**: Mouse (M), Diamond Griffin, Stray Cat Dragon, Alicorn ×2, Huntsman Robin, Blue Whale, Magma Moose | **Kxxxkx782**: Ride-A-Pet Potion |
+| 08:06 | **amvggaltaccxox**: Giraffe (NFR), Giraffe (FR), Siamese Cat (MFR), Golden Chow-Chow (MFR) | **v1_kai**: Frost Dragon (MFR), Rainbow Maker |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
