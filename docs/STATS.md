@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 14:16 UTC by the scrape workflow._
+_Updated 2026-12-14 14:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 14:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 81,995 | 2026-12-14T14:15 |
-| elve | 34 | 93,186 | 2026-12-14T14:16 |
+| amvgg | 34 | 82,321 | 2026-12-14T14:25 |
+| elve | 34 | 93,801 | 2026-12-14T14:25 |
 
-## AMVGG completed trades: 164,265 total
+## AMVGG completed trades: 164,311 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 2,598 |
+| 2026-12-14 | 2,644 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 14:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:11 | **loulabies**: Arctic Reindeer (NFR), Fly-A-Pet Potion ×2 | **xVibingxIdk**: Cabbit (NFR) |
-| 14:11 | **mollee_qq**: Fly-A-Pet Potion, Ride-A-Pet Potion | **glittercoveredcutie**: Biodome Home |
-| 14:11 | **ItzSlima**: Golden Griffin, Golden Dragon ×2, Golden Unicorn, Kiwi Kiwi, Purrowl, Bubblegeist, Crystal Egg ×2, Aztec Egg, Mummy Spider (N) | **zwmpire**: Ride-A-Pet Potion |
-| 14:11 | **Elite_Sana**: Zombie Chick (N), Brachiosaurus (N), Eel (N), Dirty Ducky (N) | **StinkyCupcakeMonster**: Ride-A-Pet Potion |
-| 14:11 | **angel2138a8**: Pain au Chat (N) | **xymaddyxo**: Ride-A-Pet Potion |
-| 14:11 | **daria7581659**: Peppermint Penguin | **Itz_irchik2**: Fly-A-Pet Potion ×17 |
-| 14:11 | **Nik6329c**: Strawberry Shortcake Bat Dragon (FR), Goat | **vincentt1t**: Mini Pig (FR) |
-| 14:11 | **redheadtomatoes**: Toaster Hat, Spring Bunny Nose | **ben_nontawat**: Amami Rabbit (M) |
-| 14:11 | **Elite_Sana**: Monkey (N), Orange Betta Fish, Amber Butterfly (N), Sneak Weasel (N), Halloween Black Mummy Cat (N), Possum (N), Mole (N) | **MNSATO_CAH**: Ride-A-Pet Potion |
-| 14:11 | **XL4IL4_FGYX**: Gaelic Fae (MFR), Ride-A-Pet Potion | **aisksiakamxmxdm**: Unicorn (MFR), Candy Cane Snail (M), Ranger Beaver (MR) |
-| 14:11 | **nnoixz**: Chihuahua ×11 | **guardacheloso**: Ride-A-Pet Potion ×2 |
-| 14:11 | **deadlylifty**: Reindeer Dragon ×6 | **Taia001**: Ride-A-Pet Potion |
-| 14:11 | **TheresaBrewer8039**: Reindeer Dragon ×6 | **MissGirlHUR1Y3**: Unicorn |
-| 14:11 | **Mixmilkas**: Cow (FR), Snowball Pet (FR) | **Patriot0750**: Chocolate Chip Bat Dragon (FR) |
-| 14:11 | **Christopher1213kj**: Arctic Reindeer (FR), Peppermint Penguin (FR), Cabbit (R), Cow (FR) | **Tuuu_Madreee2**: Crow (FR) |
+| 14:25 | **kitty_m1nt**: Ride-A-Pet Potion ×13, Latte Kitsune (NR) | **KemmasRoblox**: Siamese Cat |
+| 14:25 | **jetedispas212**: Kangaroo (MFR), Nessie (MFR), Werewolf (NFR), Arctic Reindeer (FR), Strawberry Tortle | **kittycutecat11130**: Frost Dragon (FR) |
+| 14:25 | **CALAMAROM**: Dodo | **MissGirlHUR1Y3**: Tropical Surge Mega Neon Paint |
+| 14:25 | **FACTYOU_55**: Reindeer Dragon ×12 | **ikabackflip**: Fly-A-Pet Potion |
+| 14:25 | **ushwodbd**: Albino Monkey (FR) | **chaika_aa**:  |
+| 14:25 | **YerlyDiSar45**: Reindeer Dragon ×18 | **Xenx_xyn**: Ice Cream Cone Hat |
+| 14:25 | **FlickCod32015**: Reindeer Dragon ×9 | **Mashka02015**: Fly-A-Pet Potion |
+| 14:25 | **karamelka486**: Candicorn (NFR) | **amysweetprincess**: Strawberry Shortcake Bat Dragon (FR) |
+| 14:25 | **Princess_sru**: Golden Dragon, Stray Cat Dragon, Squid, Kiwi Kiwi, Ancient Dragon, Glormy Crab | **ania0mg**: Ride-A-Pet Potion |
+| 14:25 | **ReoPoji**: Ride-A-Pet Potion ×2, Reindeer Dragon ×16 | **tradeadoptmealtacc**: Reindeer Dragon (M) |
+| 14:25 | **zxmblte**: Fairy Bat Dragon (R), Nessie (R), Dango Penguins | **CloakClover8169**: Cupid Dragon (NFR) |
+| 14:25 | **Hereo_85**: Lion (FR) | **blue_iceygirl1**: Platypus (NFR) |
+| 14:25 | **bbytcrushs**: Milk Choccybunny (M), Flying Fairy, Back Taco, White Chef Hat, Ms. Muffet (M), Unfortunate Eyelashes | **mi5ty_y**: Stray Cat Dragon (M) |
+| 14:25 | **Aownzis**: Fly-A-Pet Potion ×3 | **IittIemsperfection**: Vanilla Penguin (N) |
+| 14:25 | **Death_iswithnenoki**: Ghostly Cat (MR), Undead Elk (MR), Maine Coon (M) | **Special_Foxi**: Count Slothula (MFR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
