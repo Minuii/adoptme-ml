@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 00:26 UTC by the scrape workflow._
+_Updated 2026-12-14 00:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 00:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 54,383 | 2026-12-14T00:26 |
-| elve | 34 | 62,238 | 2026-12-14T00:25 |
+| amvgg | 34 | 54,579 | 2026-12-14T00:30 |
+| elve | 34 | 62,253 | 2026-12-14T00:30 |
 
-## AMVGG completed trades: 161,779 total
+## AMVGG completed trades: 161,794 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 112 |
+| 2026-12-14 | 127 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 00:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:26 | **Kali_girl790**: Ride-A-Pet Potion ×9 | **Kipperlekangaroo**: Panda (R), Lamb (R), Puffer Fish ×2, Sushi Penguin, Black Springer Spaniel ×2, Brown Springer Spaniel ×2 |
-| 00:26 | **HappyDad786**: Crow (FR), Parrot (FR) | **mamadmasa010**: Parrot (NFR) |
-| 00:26 | **kylebarcebas1**: Chicken Hat ×2, Blue Cat Ear Headphones | **PrincezzNatty**: Ride-A-Pet Potion ×2 |
-| 00:26 | **fresas7261**: Arctic Dusk Dragon (FR) | **Ryukyu7336**: Christmas Pudding Pup |
-| 00:26 | **KatarinabluuYuJimin**: Strawberry Hatchlings, Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate | **1cb_z**: Candicorn |
-| 00:26 | **Bluetikto_k**: Siamese Cat, Cupid Dragon (NFR) | **cherrymoon4441**: Siamese Cat (N) |
-| 00:26 | **irusik_rbx0**: Paint Sealer ×8 | **altothirdacc**: Frog (R) |
-| 00:26 | **seongjohanJ**: Strawberry Hatchlings | **Popopipila1**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 |
-| 00:26 | **alles_sammy123**: Strawberry Hatchlings | **Popopipila1**: Ride-A-Pet Potion ×10 |
-| 00:26 | **Kxxr9**: Cow (MFR), Crow, Dalmatian (FR) ×2, Flaming Fox ×3 | **BR4Y4N1027**: Owl (NFR) |
-| 00:26 | **0021xv**: Albino Monkey (R) | **milenapaola2011**: Jester Dragon (NFR) |
-| 00:26 | **elbrens001**: Turtle (FR), Ride-A-Pet Potion | **Jorge4985**: Monkey King (FR) |
-| 00:26 | **james342121**: Ride-A-Pet Potion | **Chicken_Drumsticksss**: Crystal Egg ×18 |
-| 00:26 | **no_xwifi1**: Crystal Egg ×18 | **james342121**: Ride-A-Pet Potion |
-| 00:26 | **ToxicwrIdx**: Crystal Egg ×18 | **james342121**: Ride-A-Pet Potion |
+| 00:30 | **Brattygurl15**: Retired Egg ×5 | **jayleen_spammx**: Alicorn |
+| 00:30 | **ximblim123**: Aurora Fox (MFR), Amethyst Penguin, Cryptid (FR), Turtle (NFR), Chocolate Chip Bat Dragon (FR), Siamese Cat (R), Cherry-On-Top, Frost Phoenix (N), Criosphinx (MFR) | **AutoHasRisen**: Undead Jousting Horse (MFR) |
+| 00:30 | **idkwhatuwantttttt**: Hedgehog (FR), Fairy Bat Dragon (FR) | **VibingMelly**: Chocolate Chip Bat Dragon (NFR) |
+| 00:30 | **starswirl_64**: Koi Carp ×4 | **altzzz107**: Ride-A-Pet Potion |
+| 00:30 | **starswirl_64**: Toy Poodle ×4 | **altzzz107**: Ride-A-Pet Potion |
+| 00:30 | **starswirl_64**: Glyptodon ×4 | **LastSurvivorss**: Ride-A-Pet Potion |
+| 00:30 | **vryxsian**: Onza (N) | **isundxys**: Onza ×4, Crystal Egg |
+| 00:30 | **vryxsian**: Onza (N) | **isundxys**: Onza ×4 |
+| 00:30 | **guchi_puchi95**: Toaster Hat | **JAJAJAN9199**: Arctic Fox (FR) |
+| 00:30 | **Siyunmeow**: Strawberry Shortcake Bat Dragon (NFR), Arctic Fox (FR), Fallow Deer (FR) | **akzoad**: Haetae (FR) |
+| 00:30 | **bsap11**: Reindeer Dragon ×7, Ezo Flying Squirrel | **hesaidimherr**: Ride-A-Pet Potion ×2 |
+| 00:30 | **guillemoran**: Parrot (FR), Undead Jousting Horse (NFR) | **Jeheon07**: Frost Dragon (FR) |
+| 00:30 | **pandinhapandinha1236**: Kangaroo (MFR) | **TANSKlN**: Munchkin Cat (MFR) |
+| 00:30 | **xisaa_sr**: Snowshoe Hare (M) ×6 | **Diec19Nuevec**: Candicorn (FR) |
+| 00:30 | **Stxrmy_Bbg**: Pet Handler Pro Certificate, Ride-A-Pet Potion | **pandinhapandinha1236**: Ezo Flying Squirrel (N) ×2 |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
