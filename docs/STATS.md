@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 14:26 UTC by the scrape workflow._
+_Updated 2026-12-14 14:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 14:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 82,321 | 2026-12-14T14:25 |
-| elve | 34 | 93,801 | 2026-12-14T14:25 |
+| amvgg | 34 | 82,482 | 2026-12-14T14:30 |
+| elve | 34 | 93,818 | 2026-12-14T14:31 |
 
-## AMVGG completed trades: 164,311 total
+## AMVGG completed trades: 164,330 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 2,644 |
+| 2026-12-14 | 2,663 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 14:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:25 | **kitty_m1nt**: Ride-A-Pet Potion ×13, Latte Kitsune (NR) | **KemmasRoblox**: Siamese Cat |
-| 14:25 | **jetedispas212**: Kangaroo (MFR), Nessie (MFR), Werewolf (NFR), Arctic Reindeer (FR), Strawberry Tortle | **kittycutecat11130**: Frost Dragon (FR) |
-| 14:25 | **CALAMAROM**: Dodo | **MissGirlHUR1Y3**: Tropical Surge Mega Neon Paint |
-| 14:25 | **FACTYOU_55**: Reindeer Dragon ×12 | **ikabackflip**: Fly-A-Pet Potion |
-| 14:25 | **ushwodbd**: Albino Monkey (FR) | **chaika_aa**:  |
-| 14:25 | **YerlyDiSar45**: Reindeer Dragon ×18 | **Xenx_xyn**: Ice Cream Cone Hat |
-| 14:25 | **FlickCod32015**: Reindeer Dragon ×9 | **Mashka02015**: Fly-A-Pet Potion |
-| 14:25 | **karamelka486**: Candicorn (NFR) | **amysweetprincess**: Strawberry Shortcake Bat Dragon (FR) |
-| 14:25 | **Princess_sru**: Golden Dragon, Stray Cat Dragon, Squid, Kiwi Kiwi, Ancient Dragon, Glormy Crab | **ania0mg**: Ride-A-Pet Potion |
-| 14:25 | **ReoPoji**: Ride-A-Pet Potion ×2, Reindeer Dragon ×16 | **tradeadoptmealtacc**: Reindeer Dragon (M) |
-| 14:25 | **zxmblte**: Fairy Bat Dragon (R), Nessie (R), Dango Penguins | **CloakClover8169**: Cupid Dragon (NFR) |
-| 14:25 | **Hereo_85**: Lion (FR) | **blue_iceygirl1**: Platypus (NFR) |
-| 14:25 | **bbytcrushs**: Milk Choccybunny (M), Flying Fairy, Back Taco, White Chef Hat, Ms. Muffet (M), Unfortunate Eyelashes | **mi5ty_y**: Stray Cat Dragon (M) |
-| 14:25 | **Aownzis**: Fly-A-Pet Potion ×3 | **IittIemsperfection**: Vanilla Penguin (N) |
-| 14:25 | **Death_iswithnenoki**: Ghostly Cat (MR), Undead Elk (MR), Maine Coon (M) | **Special_Foxi**: Count Slothula (MFR) |
+| 14:30 | **LoveRancee**: Cow (FR), Cabbit (FR), Mule, Chicken (R), Rhino, Peahen (R), Wolf, Chihuahua (N) | **0021xv**: Cow (NFR) |
+| 14:30 | **qwer_7904**: Robo Dog, Baku | **h4_cd**: Ride-A-Pet Potion |
+| 14:30 | **blackcherrybooom**: Chihuahua (MFR), Highland Cow (MFR) | **Natzuki_054**: English Sheepdog (MFR) |
+| 14:30 | **lxceddream**: Moonpine ×18 | **h4_cd**: Ride-A-Pet Potion |
+| 14:30 | **Honey_Bee62782**: Fly-A-Pet Potion, Bunny Swirl (N) | **m4ntswa**: Haetyphoon ×2 |
+| 14:30 | **0hhNatalia**: Frost Dragon (FR), German Shepherd (MFR), Munchkin Cat (R), Munchkin Cat, Goldhorn (NR), Fly-A-Pet Potion ×9 | **Reterirbair1989**: Crow (NFR) |
+| 14:30 | **Pacanas_Akvilanas**: Ride-A-Pet Potion ×2 | **Mashka02015**: Reindeer Dragon ×7 |
+| 14:30 | **stella_1bym**: Frostbite Cub, Halloween Evil Dachshund, Undead Elk, Mrs. Whiskerpips, Diamond Unicorn | **ania0mg**: Ride-A-Pet Potion |
+| 14:30 | **mavaplay112112**: Dalmatian (FR), Hedgehog (FR), Octopus (R) ×4 | **ii_gohan123**: African Wild Dog (R) |
+| 14:30 | **Tokemon78**: Alley Cat (MFR) | **heartfulfaces**: Astronaut Gorilla (MFR), Ghost Bunny (MFR) |
+| 14:30 | **Elite_Sana**: Pine Marten ×4, Cold Cube ×4, Pink Betta Fish | **rastys34**: Ride-A-Pet Potion |
+| 14:30 | **FRIK_RR**: Solaris ×2, Solaris (FR), Aestus (FR) | **Ent3r_UsernameHere**: Pain au Chat (M), Mummy Spider (M) ×2, Pandaguin Glooptodog (M), Ocelot (M), Thunderfisher (M) |
+| 14:30 | **faikubjotch**: Field Mouse (NFR), Shrew (NFR), Pain au Chat, Reindeer Dragon | **Nastai3324**: Alpaca, Ring-Tailed Lemur, Ride-A-Pet Potion |
+| 14:30 | **Serguskaaa**: Mermicorn (R) | **11Anime_Love1**: Copycat (NFR), Fly-A-Pet Potion ×3 |
+| 14:30 | **Im_maxandpets**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings (FR), Ride-A-Pet Potion ×8 | **Reterirbair1989**: Dalmatian (FR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
