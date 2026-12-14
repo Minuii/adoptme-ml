@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 01:26 UTC by the scrape workflow._
+_Updated 2026-12-14 01:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 01:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 56,607 | 2026-12-14T01:25 |
-| elve | 34 | 64,494 | 2026-12-14T01:25 |
+| amvgg | 34 | 56,787 | 2026-12-14T01:30 |
+| elve | 34 | 64,512 | 2026-12-14T01:30 |
 
-## AMVGG completed trades: 161,938 total
+## AMVGG completed trades: 161,968 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 271 |
+| 2026-12-14 | 301 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 01:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:21 | **zxl0106**: Cow (FR), Ride-A-Pet Potion ×7 | **2lthl**: Strawberry Shortcake Bat Dragon (FR) |
-| 01:21 | **minerbita3**: Ride-A-Pet Potion | **Gear_five3DY2**: Ezo Flying Squirrel ×18 |
-| 01:21 | **BaconHair_OvO**: Golden Griffin, Golden Dragon ×2, Golden Unicorn, Three Blind Mice, Huntsman Robin, Diamond Dragon, Stray Cat Dragon, Skelicorn ×2 | **Sanster47**: Purrowl ×10 |
-| 01:21 | **BaconHair_OvO**: Ride-A-Pet Potion | **BALLERINA_EMI**: Paint Sealer ×18 |
-| 01:21 | **is_Hector**: Alicorn, Cat | **draike_tzu8262**: Retired Egg ×4 |
-| 01:21 | **Diablita_kunxd20**: Turtle (FR), Tiny Wings | **roblox_user_7839744158**: Cow (FR) |
-| 01:21 | **Ventral_ll**: 2022 Birthday Confetti Cannon, Spring Bunny Nose, Spring Bunny Feet, Elf Hat ×2 | **Ebonyaqt**: Unicorn Horn |
-| 01:21 | **gtaumalesgrind**: Reindeer Dragon (M) | **breedbada**: Sea Slug |
-| 01:21 | **vuxsa1t**: Ride-A-Pet Potion, Fly-A-Pet Potion, Halloween Black Mummy Cat (N) | **Zuminkikiki**: Mono-Moped |
-| 01:21 | **XlilaccsX**: Harp Seal, Shiba Inu (M) | **yuujchaan**: Fly-A-Pet Potion |
-| 01:21 | **6k_minss**: Strawberry Hatchlings (FR) ×3, Fly-A-Pet Potion, Ride-A-Pet Potion | **SoshiroHoshina_acc**: Chocolate Chip Bat Dragon (FR) |
-| 01:21 | **kdkejwjsjd**: Polar Bear (MFR), Wooly Rhino (MFR), Mule (MFR), Brown Springer Spaniel (MFR), Shadow Dragon Ducky (MR) | **yyeeeezyy**: Irish Water Spaniel (MFR) |
-| 01:21 | **skyilmi**: Harp Seal (MR), Zombie Wolf (MFR), Tuxedo Cat (MR) | **mia_286221**: Rainbow Maker |
-| 01:21 | **TheKindAndOnly**: Crow (FR), Cow Calf (M), Fly-A-Pet Potion, Reindeer Dragon ×15 | **Adduser_rruinedsoul**: Fairy Bat Dragon (MFR) |
-| 01:21 | **CheetahZapz**: Tealwood Monster (MFR), Rainbow Trout (MFR) | **Ekdilotikos**: Pterodactyl (MFR) |
+| 01:30 | **Samqui2010**: Crystal Egg ×18 | **Polufabrikatik_465**: Ride-A-Pet Potion |
+| 01:30 | **restfulll0ve**: Kitty Bat ×4 | **Vacia_m78**: Fly-A-Pet Potion |
+| 01:30 | **YTKA_StrayKids**: Diamond Dragon (R) | **xaoichaanx**: Diamond Griffin, Alicorn ×2, Huntsman Robin, Stray Cat Dragon, Blue Whale |
+| 01:30 | **hollywoodwow1**: Pink Cat (MFR), Wood Pigeon (MFR) | **The1AndOnlyClyde**: Emperor Gorilla (MFR) |
+| 01:30 | **AltCristinaCuba29**: Reindeer Dragon ×17, Reindeer Dragon (N) | **Magiccandywith12**: Tiny Wings |
+| 01:30 | **Mmkayy_byee**: Cryptid (NFR), Rainbow Maker ×2, 2022 Birthday Cake ×2, Unicorn Horn ×2, Halo, Tiny Wings, Spring Bunny Nose, Strawberry Hatchlings (N), Latte Kitsune (NFR), Latte Kitsune (N), Amami Rabbit (M), Reindeer Dragon (M) | **Softbunnyluvzmami**: Giant Panda (NFR) |
+| 01:30 | **carolzinhac2009**: Kangaroo (FR) | **Dalduka**: Ride-A-Pet Potion ×18 |
+| 01:30 | **Thesheeeeesh_god**: Pig (NFR) | **Dolores_Chevre**: Siamese Cat |
+| 01:30 | **mihsa42tr1**: Ezo Flying Squirrel (N) ×4 | **plahbaba**: Ride-A-Pet Potion |
+| 01:30 | **V1kx_12**: Oakee (N), Jacobin Pigeon (N), Clockwork Mouse (M), Caramelgeist (N) | **mihsa42tr1**: Ride-A-Pet Potion |
+| 01:30 | **elproXD_7v7**: Chihuahua ×10 | **Thesheeeeesh_god**: Fly-A-Pet Potion |
+| 01:30 | **PandaL0St0rmyV**: Royal Palace Spaniel | **likecutie23**: Harvest Truck |
+| 01:30 | **the3reveng**: Ride-A-Pet Potion | **nayenrs**: Reindeer Dragon ×4, Rice Cake Rabbit, Gingerbread Mouse |
+| 01:30 | **n3urix**: Strawberry Hatchlings, Moon Egg | **Aubrey_Prism851**: Reindeer Dragon (M) |
+| 01:30 | **qlltm**: Goose (NFR), 2022 Birthday Cupcake Shoes, 2022 Birthday Confetti Cannon, Fly-A-Pet Potion | **deprssdgirls**: Mini Pig (FR), Rainbow Maker, Unicorn Horn |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
