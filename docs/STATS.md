@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-14 16:26 UTC by the scrape workflow._
+_Updated 2026-12-14 16:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 52 | 2026-11-11T1036Z | 2026-12-13T2130Z |
-| amvgg | 135 | 2026-11-11T1036Z | 2026-12-14T1531Z |
+| amvgg | 136 | 2026-11-11T1036Z | 2026-12-14T1631Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 86,502 | 2026-12-14T16:25 |
-| elve | 34 | 98,805 | 2026-12-14T16:25 |
+| amvgg | 34 | 86,695 | 2026-12-14T16:30 |
+| elve | 34 | 98,814 | 2026-12-14T16:30 |
 
-## AMVGG completed trades: 164,856 total
+## AMVGG completed trades: 164,881 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 3,189 |
+| 2026-12-14 | 3,214 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 16:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:25 | **veloterw**: Majestic Pony | **jam0khurt**: Ride-A-Pet Potion ×2 |
-| 16:25 | **JDH_rbx993**: Dragon ×2, Golden Dragon, Purrowl ×2, Skelicorn, Lunar Gold Tiger | **himary626**: Reindeer Dragon ×2 |
-| 16:25 | **JamesRico3030**: Wrapped Doll ×3 | **ikabackflip**: Fly-A-Pet Potion |
-| 16:25 | **08catman07**: Pet Handler Pro Certificate, Three Blind Mice ×2, Mochi Meow | **angelxunicorn215**: Velocirooster |
-| 16:25 | **AltAccForNeblio**: Spring Bunny Hood, Pancake Stack | **eshatewariifan**: Swan (N), Rock Pigeon |
-| 16:25 | **ADOPTME_amvg**: Polar Bear (MFR) ×2, Strawberry Hatchlings (N) | **nikiph9w**: Dalmatian (FR) ×2 |
-| 16:25 | **AmvggUser**: Mermicorn (R) | **DILGERDAV**: Strawberry Hatchlings ×2 |
-| 16:25 | **Machaddkkj**: Copycat (R), Ride-A-Pet Potion | **DILGERDAV**: Phantom Dragon (FR) |
-| 16:25 | **carlieis14**: Siamese Cat (R), Candicorn (R), Cupid Dragon (R), Royal Corgi (NR), Groundhog, Glacier Kitsune (FR), Munchkin Cat (R) | **Cinzsins**: Frost Dragon Headband |
-| 16:25 | **chip40060**: Shark Puppy (FR), Tiny Wings | **Mafers_890**: Siamese Cat (R) |
-| 16:25 | **Skygang530**: Reindeer Dragon ×14 | **Sawaydaog**: Punk Pony (MFR) |
-| 16:25 | **Frdvhev**: Cow (FR) ×6, Cow (R), Turtle (R) | **Yakubiso**: Frost Dragon (FR) |
-| 16:25 | **Penny1238lp**: Strawberry Hatchlings, Frost Phoenix (FR) | **tradingpetsadopt5**: Strawberry Tortle |
-| 16:25 | **QU4CK1TT3N**: Strawberry Hatchlings (R) | **lazypawss**: Pupcicle (MFR) |
-| 16:25 | **Niloyaaboba**: Ice Cream Hermit Crab (MFR), Vanilla Penguin (MFR), Sushi Penguin (MFR), Burger Bear (MR) | **keeps_crets**: Latte Kitsune (MFR), Dango Penguins (MFR), S'mores Raccoon (MFR) |
+| 16:30 | **baz33l**: Arctic Fox, Copycat, Unicorn (NFR), Polar Bear (R), Red Dutch Guinea Pig, Unicorn (R) | **arturosalirodri**: Turtle (FR) |
+| 16:30 | **Ryuchoaa**: Crystal Egg ×9 | **m3iiiko**: Tutu |
+| 16:30 | **Evelina22super**: Unicorn (N) | **Dianatorgoo**: Reindeer Dragon (N), Ride-A-Pet Potion |
+| 16:30 | **ervilpapogs16**: Reindeer Dragon ×18 | **Dianatorgoo**: Unicorn (NFR) |
+| 16:30 | **lili95640**: Ride-A-Pet Potion | **dassyx1**: Mule |
+| 16:30 | **mandasd34**: Dodo, Lunar Gold Tiger, Dragon, Chihuahua | **Marry14_1**: Fly-A-Pet Potion |
+| 16:30 | **adoptrade12**: Blazing Lion (M), Rainbow Maker ×3, Cherry-On-Top, Unicorn Horn | **jessie4isaac**: Bat Dragon (NFR) |
+| 16:30 | **habchik004**: Kangaroo (R), Ride-A-Pet Potion | **Reece10334**: Flamingo (R) |
+| 16:30 | **habchik004**: Kangaroo (R), Ride-A-Pet Potion | **Reece10334**: Flamingo (R) |
+| 16:30 | **Fank0225**: Tilcayo | **marchthenewest**: Werewolf |
+| 16:30 | **OJC_Star45**: Ride-A-Pet Potion | **Bluio12777**: Dango Penguins |
+| 16:30 | **LAWENX09**: Ride-A-Pet Potion ×4 | **chase_ufficial1**: Dire Wolf (MFR) |
+| 16:30 | **russeltj**: Koi Carp (MR), Copycat | **zpance**: Strawberry Hatchlings |
+| 16:30 | **Helper_dod**: Puptune (MR) | **RealVeronnisaa**: Ride-A-Pet Potion ×5 |
+| 16:30 | **Arose_bells**: Werewolf (FR), Swan (NFR), Pink Cat, Crocodile (R), Ice Cream Cone Hat, Aussie Egg, Praying Mantis (MR), Matcha Cat, Spring Bunny Hood ×2, Praying Mantis (M) ×2, Halloween White Ghost Dragon (FR), Christmas Pudding Pup, Arctic Dusk Dragon (FR), Arctic Dusk Dragon (R), Red Dutch Guinea Pig, English Sheepdog (N) | **didtje2**: Evil Unicorn (FR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
