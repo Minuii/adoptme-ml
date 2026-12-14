@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 20:16 UTC by the scrape workflow._
+_Updated 2026-12-14 20:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 20:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 94,822 | 2026-12-14T20:15 |
-| elve | 34 | 108,259 | 2026-12-14T20:16 |
+| amvgg | 34 | 95,205 | 2026-12-14T20:26 |
+| elve | 34 | 108,797 | 2026-12-14T20:25 |
 
-## AMVGG completed trades: 165,958 total
+## AMVGG completed trades: 165,971 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 4,291 |
+| 2026-12-14 | 4,304 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 20:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 20:21 | **investor818**: Fairy Bat Dragon (FR) | **LlLITHH_00**: Reindeer Dragon (M) ×6 |
+| 20:21 | **fragilelonging**: Peppermint Penguin (FR) ×2, Cow (NFR), Shark Puppy, Sheeeeep (R), Kitty Bat (MR), Dire Wolf (MR) | **disparadact**: Siamese Cat (MFR) |
+| 20:21 | **Ixberr2256**: Christmas Future Egg, Golden Egg, General Sheepdog | **naccwen**: Ride-A-Pet Potion |
+| 20:21 | **AKI10PLAY**: Pet Handler Pro Certificate, Ride-A-Pet Potion | **Agyra11**: Snowshoe Hare (M) |
+| 20:21 | **Veraca2900**: Ride-A-Pet Potion ×14, Chef Hat | **arik_135**: Candicorn |
+| 20:21 | **Thisvlrd18**: Cabbit (MFR), Rainbow Maker, Cryptid (FR) | **smhalann**: Peppermint Penguin (MFR), Balloon Unicorn (FR) |
+| 20:21 | **roblox_user_8676283275**: Candy Hare (MFR) | **hello_oliya**: Diamond Hamster (MFR) |
+| 20:21 | **lxceddream**: Zeopod ×18 | **daka_oficial**: Ride-A-Pet Potion |
+| 20:21 | **kingthequeen25**: Giant Panda (FR), Frost Fury (FR) | **tr4d3s_adoptnew**: Crow (FR) |
+| 20:21 | **nika_lovee12**: Many Mackerel, S'mores Raccoon (N), Turkey (FR), Happy Duckling (N), Samoyed (MR), Banana Hat, White Chef Hat, Pomeranian (R) | **2703lery**: Elephant (R) |
+| 20:21 | **isabellahdv2011**: Velocirooster (NFR) | **ReoPoji**: Reindeer Dragon (M), Kitty Bat (NFR), Dragonfruit Fox ×4 |
+| 20:21 | **08catman07**: Ginger Cat ×7, Ginger Cat (N) | **LEGAHOCOK_2007**: Dango Penguins |
+| 20:21 | **swaroff**: Kiwi Kiwi | **Niquee053**: Sushi Penguin |
 | 20:15 | **Giodg2006**: Candicorn (MFR) | **Hikonik**: Strawberry Tortle (N), Turtle (FR), Rain Cloud Hat, 2022 Birthday Party Horn, 2022 Birthday Confetti Cannon, Golden Lettuce |
 | 20:15 | **Abaddon_Kisser666**: Ride-A-Pet Potion | **Flora_nuage**: Amethyst Skies Mega Neon Paint |
-| 20:15 | **Myaltacc_foramvgg**: Fly-A-Pet Potion ×10, Chocolate Dutch Guinea Pig (N), Chocolate Dutch Guinea Pig | **Yakubiso**: Jekyll Hydra |
-| 20:15 | **Sksisisisiskskjssja**: Winter Buck (R), Gingerbread Reindeer, Huntsman Robin | **jam0khurt**: Ride-A-Pet Potion |
-| 20:15 | **jerseygirl8055**: Ride-A-Pet Potion ×2, 2022 Birthday Confetti Drape | **kittymunicorn**: Reindeer Dragon ×16 |
-| 20:15 | **999Luzy**: Candy Hare (R), Ride-A-Pet Potion | **Diec19Nuevec**: Snowshoe Hare (M) |
-| 20:15 | **CbonLesPates1**: Blazing Lion, Chocolate Chip Bat Dragon (FR), Pancake Stack | **unicornsparkle20097**: African Wild Dog (FR) |
-| 20:15 | **Robik11Bobik**: Happy Clam | **Hannahlovesplayimg**: Chocolate Dutch Guinea Pig ×2 |
-| 20:15 | **izabella574765**: Pupcake (N), Skelicorn (M), Stitches (M), Snowshoe Hare, Ezo Flying Squirrel ×3 | **themagickitty888**: Copycat |
-| 20:15 | **dloxasteq2**: Peppermint Penguin (FR), Sugar Glider (R), Mermicorn (R), Siamese Cat, Kangaroo (FR), Rose Dragon (NR), Candicorn | **s0larzxxxx**: Parrot (FR) |
-| 20:15 | **abscbngma123456**: Crystal Egg ×18 | **CheerForever_Amyrah**: Ride-A-Pet Potion |
-| 20:15 | **offialdevionwalls**: Ram (MFR), Pudding Cat (M) | **hell00kittyy0000**: Leopard Shark (MFR) |
-| 20:15 | **N0ELSV1BE**: Water Rabbit (NR), Moon Rabbit (NR), Moon Rabbit (N), Water Rabbit (R), Panda (N) | **jmarie813**: Red Dutch Guinea Pig (NR) |
-| 20:11 | **salman_SAD123**: Dalmatian (FR) ×4, Cabbit (FR) | **ViperOfTheUnderworld**: Frost Dragon (FR) |
-| 20:11 | **cannotaffordme**: Orchid Butterfly (FR), Glacier Moth (MFR) | **unicornsparkle20097**: Albino Monkey (MFR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
