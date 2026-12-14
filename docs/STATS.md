@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 06:56 UTC by the scrape workflow._
+_Updated 2026-12-14 07:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 06:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 67,698 | 2026-12-14T06:56 |
-| elve | 34 | 76,952 | 2026-12-14T06:55 |
+| amvgg | 34 | 67,870 | 2026-12-14T07:00 |
+| elve | 34 | 77,005 | 2026-12-14T07:01 |
 
-## AMVGG completed trades: 162,881 total
+## AMVGG completed trades: 162,898 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 1,214 |
+| 2026-12-14 | 1,231 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 06:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:56 | **CulturalPhiilistine**: Arctic Fox (FR) | **artemMarunevich6667**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 |
-| 06:56 | **roblox_user_8676283275**: Sakura Spirit (MFR), Rose Dragon (MFR), Super Saru (R) | **amvggbannedmewrongly**: Albino Monkey (MFR) |
-| 06:56 | **limesparklingwater2**: Snowball Pet (MFR) | **Porches911fan**: Strawberry Tortle |
-| 06:56 | **hannahsfaeriixo**: Cabbit (FR) | **sakurqin**: Strawberry Shortcake Bat Dragon (FR) |
-| 06:56 | **MainInMyFriendList**: Ride-A-Pet Potion | **Varvara202081**: Sushi Penguin |
-| 06:56 | **Dravyaltx1**: Ride-A-Pet Potion, Stegosaurus (MR), Leopard Shark | **Epic777378**: Reindeer Dragon ×16 |
-| 06:56 | **itzbrooke_xox**: Catte (N), Peahen (N), Pupcake (NR), Ride-A-Pet Potion | **c4tissi**: Strawberry Hatchlings |
-| 06:56 | **sb_73799**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×4, Pain au Chat (M), Vanilla Penguin, Dango Penguins | **dababis35**: Kangaroo (FR) |
-| 06:56 | **LoriDreamy123**: Arctic Dusk Dragon (MFR), Arctic Dusk Dragon (NFR) ×2, Cerberus (MFR), Kangaroo (NFR), Turtle (NFR), Strawberry Penguin (NR), Happy Duckling (MFR), Amami Rabbit (MR), Dodo (NFR), Hamster (MFR), Skelicorn (MFR) ×2, Ancient Dragon (MFR), Mochi Meow (MR), Turtle Doves (MR), Arctic Dusk Dragon (FR), Count Slothula (N) | **AvaCometfish961**: Frost Dragon (FR) |
-| 06:56 | **ultraviolenelanagirl**: Gaelic Fae (MFR), Burger Bear (MFR), Cuddly Candle (MFR) | **K1MM007**: Hare (MFR) |
-| 06:56 | **Veter_Okey14**: Tuxedo Cat ×4 | **M3ikho**: Fly-A-Pet Potion, Ride-A-Pet Potion, Squid |
-| 06:56 | **yelllley8**: Mrs. Whiskerpips (NR), Mr. Whiskerpips (NR) | **starswirl_64**: Ride-A-Pet Potion ×2 |
-| 06:51 | **ocean_lilly2021**: Count Slothula, Pupcicle | **0NekimNick0**: Golden Albatross |
-| 06:51 | **mashhona**: Snowshoe Hare (N), Pom Pom Lemming (N), Mochi Meow | **MNSATO_CAH**: Ride-A-Pet Potion |
-| 06:51 | **luvyerh**: Cow (FR) | **Mikis_oll**: Pig (R), Arctic Fox (FR), Munchkin Cat (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Dimension Drifter, Triple Stroller |
+| 07:00 | **iaMatthieu1**: Parrot (FR), Shark (NFR) | **paldots123**: Arctic Reindeer (NFR), Cow (NFR) |
+| 07:00 | **nnsmq12**: Snow Monkey | **soisomin**: Fly-A-Pet Potion |
+| 07:00 | **Arsen92346**: Choco Penguin (F) | **FlickCod32015**: Reindeer Dragon ×2 |
+| 07:00 | **Mal_lyalyalya**: Fairy Bat Dragon (FR) | **EHSTASAMKAS**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion |
+| 07:00 | **Robloxiant3x7a4m9v**: Partridge (MFR) | **behwead**: Partridge ×18 |
+| 07:00 | **Thesheeeeesh_god**: Munchkin Cat, Turkey (R) | **histroniaa**: Jellyfish (FR) |
+| 07:00 | **deprssdgirls**: Tortoiseshell Guinea Pig (FR), Pancake Stack | **altscaruh**: Frostbite Cub (MR) |
+| 07:00 | **Aubrey_Prism851**: Ezo Flying Squirrel (N), Reindeer Dragon ×4 | **Seroton1n_x**: Strawberry Shortcake Ducky (M) |
+| 07:00 | **maplesinautumn**: Fly-A-Pet Potion | **FACTYOU_55**: Reindeer Dragon ×12 |
+| 07:00 | **Ilovebennetsd1c**: Ruddy Duck ×16, Glyptodon Ducky (N), Aztec Egg | **ADOPTME_TRADE596**: Catte ×2 |
+| 07:00 | **artemAGMKW777**: Reindeer Dragon, Purrowl, Snowshoe Hare (N) | **joustin_89224**: Ride-A-Pet Potion |
+| 07:00 | **ddggdjdjy**: Cabbit (R) | **V4mp_1respitt**: Chocolate Chip Bat Dragon (FR) |
+| 07:00 | **BLACK_LK11**: Pupcake (MR) | **Hmm_56**: Ghostly Cat (MFR) |
+| 07:00 | **noob1962963**: Reindeer Dragon (M), Fly-A-Pet Potion | **Alana2K201**: Strawberry Hatchlings (FR) |
+| 07:00 | **overdonebeast**: Giant Panda (R) | **Honey_Bee62782**: Chocolate Chip Bat Dragon (NFR), Mermicorn, Shiver Wolf (MFR), Castle Hermit Crab (MFR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
