@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 20:40 UTC by the scrape workflow._
+_Updated 2026-12-14 20:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 20:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 95,740 | 2026-12-14T20:40 |
-| elve | 34 | 109,331 | 2026-12-14T20:40 |
+| amvgg | 34 | 95,899 | 2026-12-14T20:45 |
+| elve | 34 | 109,369 | 2026-12-14T20:46 |
 
-## AMVGG completed trades: 166,055 total
+## AMVGG completed trades: 166,082 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 4,388 |
+| 2026-12-14 | 4,415 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 20:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:40 | **dsxrve**: Amami Rabbit (MFR), Pirate Hat & Friend, Watermelon Backpack | **m0fui**: Cake Friend (MFR) |
-| 20:40 | **Cinzsins**: Ballet Swan (MFR), Christmas Pudding Pup (MFR), Dragonfruit Fox (MFR) ×2, Dango Penguins (M), Goose (FR), Flamingo (FR) | **ahmedelbana14**: Frost Dragon (FR) |
-| 20:40 | **Yo_k4wai**: Dragonfruit Fox ×10 | **Ariannie201cow**: Shark Puppy |
-| 20:40 | **Icnobbadisalt**: Crystal Egg ×18 | **Vikakelera**: Ride-A-Pet Potion |
-| 20:40 | **chxeldaniel324**: Turtle (FR) | **KADJDIS**: Kangaroo (FR), Ride-A-Pet Potion ×7 |
-| 20:40 | **YTjazmin_anime**: Strawberry Tortle, Fly-A-Pet Potion, Ride-A-Pet Potion | **Sofiii275**: Rain Cloud Hat |
-| 20:40 | **AaronsAltAcc223**: Candyfloss Chick (NFR), Cabbit | **L_person21**: Siamese Cat (NFR), Bush Elephant (NFR) |
-| 20:40 | **AaronsAltAcc223**: Toaster Hat | **Mila_qwe6**: Spring Bunny Hood, Pancake Stack, Rain Boots |
-| 20:40 | **jam0khurt**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion | **Sksisisisiskskjssja**: Munchkin Cat |
-| 20:40 | **Angelou_04**: Cow (FR), Candicorn | **CuentaFake_84**: Goose, Mechapup |
-| 20:40 | **leeahohlollol**: Ring-Tailed Lemur (MFR), Chocolate Dutch Guinea Pig (MFR) | **electrolytia**: Goose (NFR), S'mores Raccoon (NFR), Pancake Stack, Ride-A-Pet Potion ×2 |
-| 20:40 | **sologatos16**: Endangered Egg ×9 | **crashoutmh**: Snowball Pug |
-| 20:40 | **S1MPLYLEJL4**: Owl (MFR) | **aisksiakamxmxdm**: Haetae (MFR), Moose Calf (MFR) |
-| 20:40 | **ElphieXoXo**: Ride-A-Pet Potion, Pet Handler Pro Certificate ×2 | **rainbown758**: Unicorn (NFR) |
-| 20:40 | **selensecretacc**: Haetae (FR), Shark Puppy (R) | **bunnicao**: Mini Pig (NFR), Rain Cloud Hat |
+| 20:45 | **L_person21**: Haetae (FR) | **morenito24242**: Turtle (MFR), Alicorn (NFR), Aussie Egg |
+| 20:45 | **villatoro_17**: Harp Seal | **eme_isthebest**: Fly-A-Pet Potion |
+| 20:45 | **Caua08_Games**: Parrot (FR), Cow (FR), Ride-A-Pet Potion ×3 | **Mari05038**: Owl (FR) |
+| 20:45 | **gbhdnnv090**: Kangaroo (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **Mashka02015**: Turtle (FR) |
+| 20:45 | **namerb11**: Unicorn (N) | **owen290519**: Ride-A-Pet Potion ×3 |
+| 20:45 | **5kHxll**: Snowball Pug (R), Nurse Shark (NR) | **Vikakelera**: Ride-A-Pet Potion |
+| 20:45 | **5kHxll**: Golden Tortoise Beetle (R), Bee (R) | **AndresPatato**: Ride-A-Pet Potion |
+| 20:45 | **insano_6678**: Balloon Unicorn (FR), Unicorn Horn ×3, Rain Cloud Hat ×2, Cryptid (FR), Candicorn (NFR), Goose, 2022 Birthday Cupcake Shoes, 2022 Birthday Cake, Spring Bunny Hood, Ice Cream Cone Hat, Moon Rabbit (M), 2022 Birthday Party Horn | **ebatka1**: Balloon Unicorn (NFR) |
+| 20:45 | **SeekieWeakie**: 2022 Birthday Party Horn | **paulitaaks**: 2022 Birthday Confetti Cannon |
+| 20:45 | **Wlada08**: Candicorn (R), Strawberry Hatchlings (FR) | **Leck_aia181**: Fairy Bat Dragon (FR) |
+| 20:45 | **Birdee0264**: Reindeer Dragon | **Makimaoff**: Crystal Egg ×9 |
+| 20:45 | **DrinklngMilk**: Cuddly Candle, King Bee, Slug (N) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 20:45 | **DrinklngMilk**: Koala (NR) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 20:45 | **secretgravityz**: Strawberry Shortcake Bat Dragon (FR) ×2, Munchkin Cat | **cesarx_o**: Cryptid (FR) |
+| 20:45 | **5kHxll**: Hawk (R), Kiwi Kiwi, Garden Snake | **Softy_Tree**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
