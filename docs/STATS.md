@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 00:11 UTC by the scrape workflow._
+_Updated 2026-12-14 00:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 00:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 53,788 | 2026-12-14T00:11 |
-| elve | 34 | 61,640 | 2026-12-14T00:10 |
+| amvgg | 34 | 53,978 | 2026-12-14T00:15 |
+| elve | 34 | 61,680 | 2026-12-14T00:16 |
 
-## AMVGG completed trades: 161,742 total
+## AMVGG completed trades: 161,752 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 75 |
+| 2026-12-14 | 85 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 00:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:15 | **paradiseismillie**: Shadow Dragon (MFR), Haetae (FR), Spring Bunny Hood | **himynamesarc**: Bat Dragon (NFR), Bat Dragon, Fairy Bat Dragon (FR), Glacier Kitsune (NFR) ×2, Candicorn (R), Bush Elephant, Happy Clam (NR), Pig (FR), Solaris (NR) |
+| 00:15 | **sakuraeblossom**: Tuxedo Cat, Choco Penguin | **TQXMST**: Ride-A-Pet Potion |
+| 00:15 | **idkwhatuwantttttt**: Flamingo (NFR), Siamese Cat (FR), Candicorn (FR), Ride-A-Pet Potion | **trecnor**: Evil Unicorn (FR) |
+| 00:15 | **Chxrry0Boy**: Cryptid (FR), Halo, Angel Wings | **SkaterPlayzQueen2016**: Crow (FR) |
+| 00:15 | **qpicni**: Shadow Dragon (FR), Panda (MFR) | **0hsIow**: Alpaca (MFR), Crow (FR), Goldhorn (MFR) |
+| 00:15 | **addmeon_mymain**: Owl (NFR), Munchkin Cat ×2 | **Robert_First**: Balloon Unicorn (FR), Frost Dragon (FR), Evil Unicorn (FR) |
+| 00:15 | **jazslynrq1xxz**: Gaelic Fae (MFR), Husky (MFR), Brown Bear (MFR), Tree Kangaroo (MFR), Dragonfruit Fox (MFR), Lamb (MFR), Ram (MFR), Alley Cat (MFR) | **cutezxnat**: Candyfloss Chick (MFR) |
+| 00:15 | **Penny1238lp**: Strawberry Hatchlings ×3 | **pinkyfoxy2022**: Jekyll Hydra (R) |
+| 00:15 | **Kota_soka**: Fallow Deer (R) | **SirenElips**: Fly-A-Pet Potion ×4 |
+| 00:15 | **lowarshiwlc**: Reindeer Dragon ×16 | **TurningToYou**: Ride-A-Pet Potion ×4 |
 | 00:11 | **unofficialpaper**: Halloween Slime Mega Neon Paint, Crimson Cape (N), Onza (N), Purrowl, Ginger Cat, Orca | **lxHatsunexl**: Candyfloss Mega Neon Paint |
 | 00:11 | **vxm4rz**: Chihuahua (N) | **FORSHADOWSKU**: Unicorn |
 | 00:11 | **vanillybunni**: Cryptid (FR) | **kqiluviee**: Cow (R), Cabbit (R), 2022 Birthday Party Hat |
 | 00:11 | **aqngevl**: Arctic Fox (NFR) | **iiSimplyxSkyexx**: Unicorn Horn |
 | 00:11 | **Angel816288**: Shark (NFR), Pet Handler Pro Certificate, Ride-A-Pet Potion | **K1tt3n00**: Halloween Evil Dachshund (MFR) |
-| 00:11 | **Marjorievirgo**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **FrontalSphere85**: Reindeer Dragon (N) ×2 |
-| 00:11 | **realestfrfr7**: Kangaroo (FR) ×2, Caterpillar (R), Caterpillar, Lavender Dragon (NFR), Lavender Dragon (N) ×2, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×9 | **SkaterPlayzQueen2016**: Cryptid (FR) |
-| 00:06 | **XxSimply_Olivia09xX**: Ride-A-Pet Potion | **CandyBear373**: Blue Boohoo Mega Neon Paint |
-| 00:06 | **zxl0106**: Ride-A-Pet Potion ×2 | **avqrly**: Tea Party Chair |
-| 00:06 | **avqrly**: Haetyphoon (MFR), Fly-A-Pet Potion ×3, Red Sand Dollar, Puffer Fish | **firestone2241**: Snow Monkey (MFR), Happy Duckling (MR) |
-| 00:06 | **scrossgirl**: Peppermint Penguin | **bypalmas**: 2022 Birthday Cake, Ranger Beaver (M) |
-| 00:06 | **bsap11**: Reindeer Dragon ×8, Ezo Flying Squirrel | **jeniferpop503**: Fly-A-Pet Potion |
-| 00:06 | **liofe1**: Dog House Stroller, Sea Angel (N) | **MapleLull**: Ride-A-Pet Potion |
-| 00:06 | **CoolSomeboy38**: Reindeer Dragon ×5 | **OBVIADDS**: Fly-A-Pet Potion |
-| 00:06 | **histroniaa**: Dire Wolf (M) | **Its_soulseekk**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
