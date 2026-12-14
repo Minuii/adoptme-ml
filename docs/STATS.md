@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 03:25 UTC by the scrape workflow._
+_Updated 2026-12-14 03:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 03:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 60,822 | 2026-12-14T03:25 |
-| elve | 34 | 69,347 | 2026-12-14T03:25 |
+| amvgg | 34 | 60,995 | 2026-12-14T03:30 |
+| elve | 34 | 69,363 | 2026-12-14T03:30 |
 
-## AMVGG completed trades: 162,315 total
+## AMVGG completed trades: 162,354 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 648 |
+| 2026-12-14 | 687 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 03:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:20 | **Lerunhi**: Fly-A-Pet Potion ×6, Cow (FR), Pancake Stack | **Yourbestfrien3**: Mini Pig (FR) |
-| 03:20 | **DuckyMuffinz**: Frosty Glow Mega Neon Paint | **sweater_boiii**: Admin Abuse Egg ×18 |
-| 03:20 | **kenzsasleep**: Rainbow Maker, Border Collie, Spring Bunny Hood, Ride-A-Pet Potion | **1qwerty6709**: Sugar Glider (NFR) |
-| 03:20 | **itzy_Moon7**: Ride-A-Pet Potion | **hipizzaok123**: Crystal Egg ×18 |
-| 03:20 | **Hungry_Sleppy**: Arctic Reindeer (NFR), Diamond Butterfly (FR), French Bulldog | **VICTOR_AV01**: Rainbow Maker, Hedgehog (FR) |
-| 03:20 | **Antagonistq**: Reindeer Dragon ×4 | **adizaey**: Ride-A-Pet Potion |
-| 03:20 | **alstnyou**: Frost Dragon (FR) | **CircuitVOCrafti1307**: Turtle (FR) ×7, Turtle (NFR), Lion (FR), Crocodile (FR), Crocodile (R) |
-| 03:20 | **Addyourstruly_cait**: Matcha Cat, Tilcayo, Strawberry Hatchlings | **cat_Jello**: Fairy Bat Dragon (FR) |
-| 03:20 | **W1zeryy**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×3 | **Shailyn09**: Arctic Fox (FR) |
-| 03:20 | **abscbngma123456**: Reindeer Dragon ×9 | **1Milki_Wai1**: Ride-A-Pet Potion ×2 |
-| 03:20 | **La_boyMich15**: Water Rabbit (MFR), Nautilus (MFR), Blue Whale (MR), Ghost (MR), Cherub Chipmunk (M), Black Tiger (M), Cake Friend (N), Fly-A-Pet Potion | **holdsheck008**: Cow (FR) |
-| 03:20 | **SmallestMascot**: Haetae (FR) | **DomStorage555**: Fairy Bat Dragon (NFR) ×2 |
-| 03:20 | **Masiyiko**: Jester Dragon (NFR), Mochi Meow, Cattuccino (N) | **muimuivool**: Kangaroo (R) |
-| 03:20 | **lovegames20000**: Candyfloss Chick (R), Ride-A-Pet Potion, Dragonfruit Fox (R) | **Chxssxn**: Meerkat (R), Ring-Tailed Lemur (FR), Shrew (FR), Goat (R) |
-| 03:20 | **iiixcafe**: Chipmunk (N), Bat Wings, Propeller Hat | **chlo333_alt**: Copycat |
+| 03:30 | **ii_qw0zxc**: Strawberry Shortcake Bat Dragon (NFR) | **lalka31e**: Cabbit (NFR) |
+| 03:30 | **Justforchristmasact**: Kookaburra (N), Bubblegeist (N) | **Vicky_200804**: Emperor Gorilla (FR) |
+| 03:30 | **Aprilshqwers2**: Polar Bear (MFR) | **LemonKoiFish**: Christmas Pudding Pup (MFR), Fossa (MR) |
+| 03:30 | **kassieluvsyou3**: Kangaroo (NFR) | **TrapitaAlexa**: Sunglider (MFR), Flower Power Duckling (MFR), Peach Owl (MFR) |
+| 03:30 | **V3ndetta_3**: Balloon Unicorn (NFR), Cotton Candy Hat ×2, Star Sunglasses ×2, Ice Cream Hermit Crab ×2, Cake Friend ×2, Unfortunate Eyelashes ×2, Pancake Stack ×2 | **Lunababyyx**: Dalmatian (MFR) |
+| 03:30 | **Youalreadyknowme803**: Fly-A-Pet Potion | **bangtanfan20**: Enchanted Broomstick |
+| 03:30 | **disparadact**: Shadow Dragon (FR), Fairy Bat Dragon (MFR), Chocolate Dutch Guinea Pig (MFR), Siamese Cat (NFR) | **ForgetfulSouls**: Bat Dragon (FR) |
+| 03:30 | **SparkDriftPix3lat3d2**: Evil Unicorn (FR), Cow (FR), Pet Handler Pro Certificate ×5, Ride-A-Pet Potion ×7 | **unki_swagerr**: Crow (FR) |
+| 03:30 | **nnoixz**: Chihuahua ×13 | **Jenniea264**: Pet Handler Pro Certificate |
+| 03:30 | **nnoixz**: Fly-A-Pet Potion | **killerman_xd1**: Reindeer Dragon ×9 |
+| 03:30 | **TheKindAndOnly**: Reindeer Dragon ×5 | **bangtanfan20**: Fly-A-Pet Potion |
+| 03:30 | **Inganta07**: Ride-A-Pet Potion | **simlexz**: Dog (MFR) |
+| 03:30 | **nagsoswag**: Siamese Cat (NFR), Pancake Stack | **ladyshuki_sweetlove**: Dalmatian (FR) |
+| 03:30 | **soisomin**: Shiba Inu (R) | **CutieGhouI**: Chihuahua |
+| 03:30 | **berriesnappl3s**: Pet Handler Pro Certificate, Chocolate Dutch Guinea Pig | **jaundita23**: Enchanted Broomstick |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
