@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 00:31 UTC by the scrape workflow._
+_Updated 2026-12-14 00:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 00:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 54,579 | 2026-12-14T00:30 |
-| elve | 34 | 62,253 | 2026-12-14T00:30 |
+| amvgg | 34 | 54,966 | 2026-12-14T00:40 |
+| elve | 34 | 62,749 | 2026-12-14T00:40 |
 
-## AMVGG completed trades: 161,794 total
+## AMVGG completed trades: 161,833 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 127 |
+| 2026-12-14 | 166 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 00:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:30 | **Brattygurl15**: Retired Egg ×5 | **jayleen_spammx**: Alicorn |
-| 00:30 | **ximblim123**: Aurora Fox (MFR), Amethyst Penguin, Cryptid (FR), Turtle (NFR), Chocolate Chip Bat Dragon (FR), Siamese Cat (R), Cherry-On-Top, Frost Phoenix (N), Criosphinx (MFR) | **AutoHasRisen**: Undead Jousting Horse (MFR) |
-| 00:30 | **idkwhatuwantttttt**: Hedgehog (FR), Fairy Bat Dragon (FR) | **VibingMelly**: Chocolate Chip Bat Dragon (NFR) |
-| 00:30 | **starswirl_64**: Koi Carp ×4 | **altzzz107**: Ride-A-Pet Potion |
-| 00:30 | **starswirl_64**: Toy Poodle ×4 | **altzzz107**: Ride-A-Pet Potion |
-| 00:30 | **starswirl_64**: Glyptodon ×4 | **LastSurvivorss**: Ride-A-Pet Potion |
-| 00:30 | **vryxsian**: Onza (N) | **isundxys**: Onza ×4, Crystal Egg |
-| 00:30 | **vryxsian**: Onza (N) | **isundxys**: Onza ×4 |
-| 00:30 | **guchi_puchi95**: Toaster Hat | **JAJAJAN9199**: Arctic Fox (FR) |
-| 00:30 | **Siyunmeow**: Strawberry Shortcake Bat Dragon (NFR), Arctic Fox (FR), Fallow Deer (FR) | **akzoad**: Haetae (FR) |
-| 00:30 | **bsap11**: Reindeer Dragon ×7, Ezo Flying Squirrel | **hesaidimherr**: Ride-A-Pet Potion ×2 |
-| 00:30 | **guillemoran**: Parrot (FR), Undead Jousting Horse (NFR) | **Jeheon07**: Frost Dragon (FR) |
-| 00:30 | **pandinhapandinha1236**: Kangaroo (MFR) | **TANSKlN**: Munchkin Cat (MFR) |
-| 00:30 | **xisaa_sr**: Snowshoe Hare (M) ×6 | **Diec19Nuevec**: Candicorn (FR) |
-| 00:30 | **Stxrmy_Bbg**: Pet Handler Pro Certificate, Ride-A-Pet Potion | **pandinhapandinha1236**: Ezo Flying Squirrel (N) ×2 |
+| 00:40 | **elproXD_7v7**: Ride-A-Pet Potion ×5 | **addAquaskycode2015**: Copycat |
+| 00:40 | **milkixis1**: Chihuahua ×3, Pupcicle, Purrowl, Ezo Flying Squirrel, Fairytale Egg | **0nIyj4z**: Ride-A-Pet Potion |
+| 00:40 | **Lenny_Isales777**: Kangaroo (FR), Kangaroo | **camiilita_7w7**: Kangaroo (NFR) |
+| 00:40 | **faampu**: Ride-A-Pet Potion | **Kayd1006**: Kitsune (FR) |
+| 00:40 | **Icnobbadisalt**: Cow (FR) | **ELOSOCURIOSO**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
+| 00:40 | **CALAMAROM**: Strawberry Shortcake Bat Dragon (FR) | **VibingMelly**: Ghost Vehicle, Aestus (NR), Fly-A-Pet Potion, Enchanted Broomstick, Ride-A-Pet Potion, Tuxedo Cat |
+| 00:40 | **ChilicheeseONtopss**: Goat, Many Mackerel | **Okeypo56**: Winged Tiger (FR) |
+| 00:40 | **Snajehehuwwu**: Frostbite Bear (R), Cow, Crocodile (FR), Brown Bear (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **furunkl99**: Dalmatian (FR) |
+| 00:40 | **Miner_Beast34**: Border Collie | **lvcienr**: Ride-A-Pet Potion ×13 |
+| 00:40 | **lightskinbaddie4560**: Tarsier (MFR), Dragonfruit Fox (NFR), Frostbite Cub (MR), Moose Calf (NFR) | **singrlz**: Strawberry Shortcake Bat Dragon (FR) |
+| 00:40 | **holliberi2003**: Fly-A-Pet Potion ×2 | **soyunachauchitaxd2**: Snowshoe Hare (M) |
+| 00:40 | **zayyeene**: Chocolate Chip Bat Dragon (FR), Glormy Hound (MFR), Harp Seal (MR), Jester Dragon | **iampibble1234562**: Chocolate Chip Bat Dragon (NFR) |
+| 00:40 | **RosuMeIi**: Panda (NR), Panda, Sushi Penguin ×2, Yeti, Moon Rabbit, Cake Friend, Bunny Swirl, Flower Power Duckling, Chihuahua, Amami Rabbit, Kitty Bat | **SmileyCFD_515**: Panda (MFR) |
+| 00:40 | **TAPOK217**: Ride-A-Pet Potion ×2 | **LUISMATEO3112**: Fly-A-Pet Potion, Tan Chow-Chow, 2026 Birthday Butterfly |
+| 00:40 | **prokilers7**: Crocodile (FR), Ride-A-Pet Potion ×3 | **IVS102**: Candicorn (FR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
