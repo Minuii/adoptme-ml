@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 06:26 UTC by the scrape workflow._
+_Updated 2026-12-14 06:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 06:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 66,765 | 2026-12-14T06:25 |
-| elve | 34 | 75,954 | 2026-12-14T06:25 |
+| amvgg | 34 | 66,933 | 2026-12-14T06:30 |
+| elve | 34 | 75,973 | 2026-12-14T06:30 |
 
-## AMVGG completed trades: 162,802 total
+## AMVGG completed trades: 162,806 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 1,135 |
+| 2026-12-14 | 1,139 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,6 +39,10 @@ _Updated 2026-12-14 06:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:30 | **superbubblelin**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion | **Elpixulita888**: Goose |
+| 06:30 | **Rachellthebest1**: Frost Dragon (FR) | **itzLogansXroblox**: Parrot (FR), Evil Unicorn (FR), Fly-A-Pet Potion ×3 |
+| 06:30 | **Veraca2900**: Pig (FR) ×3 | **Yakubiso**: Cow (FR) |
+| 06:30 | **Wolfie_GAcha00**: Mochi Meow | **Myatka_11**: Ezo Flying Squirrel ×2 |
 | 06:25 | **holliberi2003**: Fly-A-Pet Potion ×3 | **kurkuma757**: Goat |
 | 06:25 | **RobWOLF36loxa**: Cryptid (NFR), Shark Puppy (FR), Phantom Dragon (R) | **laurenn_133**: Frost Dragon (FR) |
 | 06:25 | **luvyerh**: Fly-A-Pet Potion | **enizql**: Snow Monkey (R) |
@@ -50,10 +54,6 @@ _Updated 2026-12-14 06:26 UTC by the scrape workflow._
 | 06:25 | **l1llyuvs**: Chocolate Dutch Guinea Pig (MFR), French Bulldog (MFR), Great Pyrenees (MR), Happy Duckling (MFR) | **kieranspupxo**: Rose Dragon (MFR) |
 | 06:25 | **XWanwanxX**: Alpaca (MFR) | **loserr_blxssoms**: Giraffe (FR), Strawberry Hatchlings ×4, Ride-A-Pet Potion |
 | 06:25 | **Rossella154**: Ride-A-Pet Potion | **Moon_Cloud609859**: Reindeer Dragon ×4 |
-| 06:21 | **FACTYOU_55**: Sushi Penguin, Reindeer Dragon | **JamesCookiie**: Ride-A-Pet Potion |
-| 06:21 | **3yntkl**: Balloon Unicorn (FR), Cryptid (FR), Jekyll Hydra (NFR), Strawberry Shortcake Bat Dragon (FR) | **suwuteh**: Cabbit (MFR) |
-| 06:21 | **Cherntao**: Turtle (FR), Midnight Dragon (FR), Fly-A-Pet Potion ×2 | **DioBrando_pidr**: Cow (FR) |
-| 06:21 | **GxldenPxlm**: Reindeer Dragon (NR), Reindeer Dragon ×2 | **Seroton1n_x**: Stray Cat Dragon (MFR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
