@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 03:46 UTC by the scrape workflow._
+_Updated 2026-12-14 03:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 03:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 61,503 | 2026-12-14T03:45 |
-| elve | 34 | 69,950 | 2026-12-14T03:46 |
+| amvgg | 34 | 61,853 | 2026-12-14T03:55 |
+| elve | 34 | 70,421 | 2026-12-14T03:55 |
 
-## AMVGG completed trades: 162,389 total
+## AMVGG completed trades: 162,410 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 722 |
+| 2026-12-14 | 743 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 03:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:45 | **fuzyriz**: Gingerbread Reindeer (M), Black Chow-Chow (NR), Nebula Snake (N), Ermine (N), Halloween Black Mummy Cat (N) | **Levi_44408**: Strawberry Hatchlings |
-| 03:45 | **agyhxttrxp3**: Tortuga de la Isla (R), Velocirooster (NR), Velocirooster (R), Velocirooster | **alexgameminecraft**: Kangaroo (FR) |
-| 03:45 | **swa66ed**: Sugar Glider (NFR), Cabbit (R), 2022 Birthday Cake, Rain Cloud Hat ×3, Shiver Wolf (MFR) | **TwistedK1tty**: Owl (FR) |
-| 03:45 | **Josuwu892**: Alicorn | **unicornlovedogs316**: Retired Egg ×5 |
-| 03:45 | **Keona_Zoy**: Reindeer Dragon ×7 | **AngieYT4759**: Fly-A-Pet Potion |
-| 03:45 | **Phoenix_Goddess0**: Ezo Flying Squirrel ×18 | **rr0ttenlungzz**: Ride-A-Pet Potion |
-| 03:45 | **katie_cutepoortorich**: Flying Fish (MFR), Gorilla (M), Boohoo (M), Feesh (N) | **adoptmejourney83**: Ice Cream Cone Hat |
-| 03:45 | **Losiinq_Chloe**: Happy Duckling, Moon Rabbit | **Fidelia2131415**: Ride-A-Pet Potion |
-| 03:45 | **angelinnn_c**: Latte Kitsune (R), Fly-A-Pet Potion | **insano_6678**: Toyshop House |
-| 03:45 | **le_774**: Silly Duck (R) | **3uneo**: Fly-A-Pet Potion |
-| 03:45 | **chaecherie**: Ice Cream Hermit Crab (MFR), Pig (R) | **gh0ul_qt**: Caterpillar, Jellyfish, Sea Slug, Zombie Buffalo, Pink Cat, Tri-horned Treehopper, Ring-Tailed Lemur |
-| 03:45 | **samyul10100**: Goose (R), Sugar Glider, Arctic Fox, Tortoiseshell Guinea Pig, Strawberry Penguin, Diamond Hummingbird | **Containeringranch**: Evil Unicorn (FR) |
-| 03:45 | **killerman_xd1**: Reindeer Dragon ×15 | **unicornlovedogs316**: Ride-A-Pet Potion ×3 |
-| 03:45 | **ninjalegend894**: Giant Panda (FR), Arctic Reindeer (FR), Alpaca (FR), 2022 Birthday Party Hat, Unicorn Horn ×2 | **Cryptoscutiee**: Frost Dragon (FR), Turtle (FR) |
-| 03:45 | **Flesh1z4635**: Ghost (R) | **05mel_mel05**: Golden Dragon (R) |
+| 03:51 | **SHFVGJGVFTUFTVC**: Hamster (MFR), Bee (MFR), Aussie Egg, Pretty Pony (NFR), Pet Handler Pro Certificate | **CutieGhouI**: Kangaroo (FR) |
+| 03:51 | **ytter10**: Ring-Tailed Lemur (NR) | **strangerthingzz_123**: Candicorn, Cheetah, Alley Cat |
+| 03:51 | **undetected_shade**: Scarecrow Crow, Sunglider ×2 | **2i2al**: Ride-A-Pet Potion |
+| 03:51 | **fatnekoi**: Reindeer Dragon ×8 | **Levi_44408**: Reindeer Dragon (N) |
+| 03:51 | **kxtenshi**: Peppermint Penguin (N), Swan (NR), Puffin (N), Ladybug (M) | **WhinyBuny**: African Wild Dog |
+| 03:51 | **Lov3ly_Zaria**: Snowshoe Hare ×7 | **Bad_WolfSchnee6**: Mermaid Splash Mega Neon Paint |
+| 03:51 | **langjsjs**: Black Springer Spaniel (MR) | **mhmmbrooke**: Pretty Pony (MFR), Swan |
+| 03:51 | **LLLLLL1283**: Fairy Bat Dragon (FR) | **L_person21**: Christmas Pudding Pup (NR), Pig (R) |
+| 03:51 | **kitty_hrin**: Dalmatian (FR), Ice Cream Cone Hat ×2, Aussie Egg | **Aplushii**: Hedgehog (FR) |
+| 03:51 | **Trixcaughtlackin**: Sakura Spirit (NFR), Ride-A-Pet Potion ×3 | **puppiesxpawws**: Mermicorn |
+| 03:51 | **age_po33**: Pet Handler Pro Certificate | **Frog_120409**: Unicorn Ducky (M) ×2, Thunderfisher (N) |
+| 03:51 | **lildaminii**: Moonbeam Butterfly (NR) | **hkjdgkvjvjcgs**: Ride-A-Pet Potion ×7 |
+| 03:51 | **Bikunom**: Tiny Wings | **AhHU0**: Ice Cream Hermit Crab (NFR) |
+| 03:51 | **bunnyhopmadness**: Nessie (MFR), Ice Cream Hermit Crab (MFR), Candy Hare (MFR) | **a1ienbobb**: Border Collie (MFR) |
+| 03:51 | **Xxskibidy67**: Owl (FR) | **tri_xx19**: Candicorn (NFR), Mermicorn (R), Fairy Bat Dragon (FR), Turtle (FR), Jellyfish, Kangaroo (NFR), Chocolate Chip Bat Dragon (FR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
