@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 01:16 UTC by the scrape workflow._
+_Updated 2026-12-14 01:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 01:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 56,255 | 2026-12-14T01:15 |
-| elve | 34 | 63,978 | 2026-12-14T01:16 |
+| amvgg | 34 | 56,607 | 2026-12-14T01:25 |
+| elve | 34 | 64,494 | 2026-12-14T01:25 |
 
-## AMVGG completed trades: 161,920 total
+## AMVGG completed trades: 161,938 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 253 |
+| 2026-12-14 | 271 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 01:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:15 | **Dr3mi4000**: Irish Water Spaniel, Spring Bunny Feet | **chiericoo**: Strawberry Hatchlings |
-| 01:15 | **unicornsun_BD2**: Red Dutch Guinea Pig | **gianuuu**: Dango Penguins, Dragonfruit Fox |
-| 01:15 | **rastafarismo10**: Amethyst Penguin, Tiny Wings, Ride-A-Pet Potion | **monewoo99**: Cryptid (R) |
-| 01:15 | **YerlyDiSar45**: Reindeer Dragon ×18 | **adm_trading6741**: Toaster Hat |
-| 01:15 | **werreriss0**: Strawberry Hatchlings | **Vitalik_tyrbina999**: Arctic Fox (R), Gingerbread Reindeer (R) |
-| 01:15 | **kylebarcebas1**: White Chef Hat, Puddleducks Hood | **lounaa_sbst**: Ride-A-Pet Potion |
-| 01:15 | **biel9990o**: Violet Butterfly | **torivfr**: Ride-A-Pet Potion |
-| 01:15 | **biel9990o**: Munchkin Cat (R) | **PracticalChive5077**: Ms. Muffet (N), Kid Goat (M), Malaysian Tapir (MFR), Ghost (MFR) |
-| 01:15 | **isaa5332**: Snowshoe Hare (N) ×2 | **Steffievxbes**: Ride-A-Pet Potion |
-| 01:15 | **miele_38**: Cryptid (FR), Strawberry Hatchlings, Hyena, Catte | **Krokkiik**: Evil Unicorn (FR) |
-| 01:15 | **eheroper**: Strawberry Hatchlings ×2, Ride-A-Pet Potion | **XxElmmzxX**: Candyfloss Chick |
-| 01:15 | **ljwempire777**: Parrot (NFR), Cow (FR) ×2 | **70daysofsuffering**: Alpaca (MFR) |
-| 01:15 | **MaryMarcial15**: Shadow Wings | **looter_love**: Ride-A-Pet Potion ×3 |
-| 01:15 | **balen_112**: Ram (R), Ram | **Just_Kerri4nnnnn**: Horse (R), Bunny Swirl, Frostbite Cub, Sushi Penguin |
-| 01:15 | **C0ZYLIVV**: Punk Pony (MR), Albatross (MFR), Fly-A-Pet Potion | **ii_xcupid**: Majestic Pony (NFR) |
+| 01:21 | **zxl0106**: Cow (FR), Ride-A-Pet Potion ×7 | **2lthl**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:21 | **minerbita3**: Ride-A-Pet Potion | **Gear_five3DY2**: Ezo Flying Squirrel ×18 |
+| 01:21 | **BaconHair_OvO**: Golden Griffin, Golden Dragon ×2, Golden Unicorn, Three Blind Mice, Huntsman Robin, Diamond Dragon, Stray Cat Dragon, Skelicorn ×2 | **Sanster47**: Purrowl ×10 |
+| 01:21 | **BaconHair_OvO**: Ride-A-Pet Potion | **BALLERINA_EMI**: Paint Sealer ×18 |
+| 01:21 | **is_Hector**: Alicorn, Cat | **draike_tzu8262**: Retired Egg ×4 |
+| 01:21 | **Diablita_kunxd20**: Turtle (FR), Tiny Wings | **roblox_user_7839744158**: Cow (FR) |
+| 01:21 | **Ventral_ll**: 2022 Birthday Confetti Cannon, Spring Bunny Nose, Spring Bunny Feet, Elf Hat ×2 | **Ebonyaqt**: Unicorn Horn |
+| 01:21 | **gtaumalesgrind**: Reindeer Dragon (M) | **breedbada**: Sea Slug |
+| 01:21 | **vuxsa1t**: Ride-A-Pet Potion, Fly-A-Pet Potion, Halloween Black Mummy Cat (N) | **Zuminkikiki**: Mono-Moped |
+| 01:21 | **XlilaccsX**: Harp Seal, Shiba Inu (M) | **yuujchaan**: Fly-A-Pet Potion |
+| 01:21 | **6k_minss**: Strawberry Hatchlings (FR) ×3, Fly-A-Pet Potion, Ride-A-Pet Potion | **SoshiroHoshina_acc**: Chocolate Chip Bat Dragon (FR) |
+| 01:21 | **kdkejwjsjd**: Polar Bear (MFR), Wooly Rhino (MFR), Mule (MFR), Brown Springer Spaniel (MFR), Shadow Dragon Ducky (MR) | **yyeeeezyy**: Irish Water Spaniel (MFR) |
+| 01:21 | **skyilmi**: Harp Seal (MR), Zombie Wolf (MFR), Tuxedo Cat (MR) | **mia_286221**: Rainbow Maker |
+| 01:21 | **TheKindAndOnly**: Crow (FR), Cow Calf (M), Fly-A-Pet Potion, Reindeer Dragon ×15 | **Adduser_rruinedsoul**: Fairy Bat Dragon (MFR) |
+| 01:21 | **CheetahZapz**: Tealwood Monster (MFR), Rainbow Trout (MFR) | **Ekdilotikos**: Pterodactyl (MFR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
