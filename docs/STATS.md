@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 15:56 UTC by the scrape workflow._
+_Updated 2026-12-14 16:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 15:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 85,424 | 2026-12-14T15:56 |
-| elve | 34 | 97,530 | 2026-12-14T15:55 |
+| amvgg | 34 | 85,621 | 2026-12-14T16:01 |
+| elve | 34 | 97,588 | 2026-12-14T16:01 |
 
-## AMVGG completed trades: 164,713 total
+## AMVGG completed trades: 164,718 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 3,046 |
+| 2026-12-14 | 3,051 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,6 +39,11 @@ _Updated 2026-12-14 15:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 16:01 | **Fromzerotohero240**: Reindeer Dragon ×5 | **Benitosepultacio**: Ride-A-Pet Potion |
+| 16:01 | **Lilly_Pops1**: Owlbear (NFR), 2022 Birthday Cake, Canadian Goose (MFR) | **Mr_flower3**: Siamese Cat (NFR) |
+| 16:01 | **47Milometers**: Werewolf (FR), Harp Seal (NR), Spring Bunny Hood | **GalacticWind**: Fairy Bat Dragon (FR) |
+| 16:01 | **mama77515**: Mermicorn (MFR), Caterpillar | **T4CT1C4L_D1V1N3**: Caterpillar (MFR), African Wild Dog (FR), 2022 Birthday Party Hat |
+| 16:01 | **LegoLady2013**: Mermaid Mansion | **minnelave**: Ride-A-Pet Potion ×3 |
 | 15:56 | **seiki094**: Fly-A-Pet Potion ×11 | **vkav00**: Pig (NFR) |
 | 15:56 | **myntic3381**: Fly-A-Pet Potion | **Dashe4ka_c2**: Reindeer Dragon (N) |
 | 15:56 | **Theguruguruslay**: Arctic Reindeer (FR), Reindeer Dragon | **renleaf090640**: Turtle (FR) ×2 |
@@ -49,11 +54,6 @@ _Updated 2026-12-14 15:56 UTC by the scrape workflow._
 | 15:56 | **missy_Artz**: Munchkin Cat (MFR) ×2, Cow (NFR), Cherry-On-Top, 2022 Birthday Party Hat, Albino Monkey (FR), Hare (MFR), Kangaroo (FR) | **pwupie_chaew**: Giraffe (FR) |
 | 15:56 | **anggelmrr**: Cerberus (MFR) | **tjnymatcha**: Munchkin Cat (NFR) |
 | 15:56 | **Christopher_An12**: Crocodile (R), Red Dutch Guinea Pig | **po4ka228xyu**: Candicorn |
-| 15:56 | **Fahjiko_543017**: Goose (NFR) | **AmishRobloxYT**: Frost Dragon Collar |
-| 15:56 | **iiiiSunnyvibesiiii**: Bat (N) | **TheresaBrewer8039**: Reindeer Dragon ×2 |
-| 15:56 | **ToXiC_milkUwU**: Owl (FR), Jellyfish | **d0IIIs**: Cryptid (FR) ×2, Strawberry Hatchlings (N) |
-| 15:56 | **l0velistars**: Candicorn (R), Fly-A-Pet Potion, Banana Hat | **po4ka228xyu**: Kangaroo (FR) |
-| 15:56 | **Vitamirka**: Reindeer Dragon ×8 | **afissamuzfirah**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
