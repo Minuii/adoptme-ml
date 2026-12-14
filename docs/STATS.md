@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 22:56 UTC by the scrape workflow._
+_Updated 2026-12-14 23:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 22:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 100,321 | 2026-12-14T22:55 |
-| elve | 34 | 114,814 | 2026-12-14T22:55 |
+| amvgg | 34 | 100,469 | 2026-12-14T23:00 |
+| elve | 34 | 114,854 | 2026-12-14T23:01 |
 
-## AMVGG completed trades: 166,517 total
+## AMVGG completed trades: 166,543 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 4,850 |
+| 2026-12-14 | 4,876 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 22:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:51 | **cannotaffordme**: Ghost Vehicle | **im_bell067**: Cherry-On-Top |
-| 22:51 | **Simonegamer16pro**: Hippo (NR) | **StarFugaz_0**: Fly-A-Pet Potion |
-| 22:51 | **gamereldark_YT**: River Otter (M) | **jellyccake**: Ride-A-Pet Potion |
-| 22:51 | **zafe28**: Copycat ×2, Unicorn Stroller, Elf Hat, Duck Stroller, Flaming Fox, Chocolate Dutch Guinea Pig, Blue Cat Ear Headphones, Reindeer Stroller | **Riikka_Takanashiii**: Albino Monkey (FR) |
-| 22:51 | **cherry_blast2**: Ride-A-Pet Potion | **irusik_rbx0**: Paint Sealer ×18 |
-| 22:51 | **Noyniya**: Ride-A-Pet Potion ×6 | **TsukiKito**: Goat |
-| 22:51 | **IloveFrillish**: Kangaroo (NFR), Stray Cat Dragon (MR), Midnight Dragon, Fly-A-Pet Potion, Ride-A-Pet Potion, Bunny (NR) | **Swaga1945**: Turtle (NFR) |
-| 22:51 | **x_hayden7**: Owlbear (R) | **nikita_dobryachok**: Fly-A-Pet Potion ×2 |
-| 22:51 | **Momopolo209**: Fly-A-Pet Potion ×5 | **Xdsopamarucha23**: Arctic Fox (FR) |
-| 22:51 | **Koshka_Alinka8**: Crocodile (R), Shark Puppy (R), Candy Hare (NFR), Ride-A-Pet Potion | **Swaga1945**: Crocodile (NFR) |
-| 22:51 | **Xwebbr**: Paint Sealer | **0vsxturn**: Bat |
-| 22:51 | **Koshka_Alinka8**: Arctic Fox (FR) ×2, Arctic Fox (R), Strawberry Penguin (R) ×2, Frost Fury (FR) | **Swaga1945**: Turtle (FR), Arctic Fox (NFR), Ride-A-Pet Potion |
-| 22:51 | **grqceasff**: Werewolf (NFR), Tuxedo Cat (MFR), Spring Bunny Hood | **marchthenewest**: Tilcayo (N) |
-| 22:51 | **Itscassiehere1**: Balloon Unicorn (MFR), Alpaca (MFR), Candicorn (MFR), 2022 Birthday Party Hat | **angelsssfounderr**: Giant Panda (MFR) |
-| 22:51 | **David43672**: Parrot (FR), Ride-A-Pet Potion, Red Fox (MR) | **aisksiakamxmxdm**: Jousting Horse (MFR), Glormy Hound (MFR), Cerberus (MFR), Unicorn Horn, 2022 Birthday Party Hat |
+| 23:00 | **gyov_2008**: Fly-A-Pet Potion | **2EGRB2T3D**: King Bee ×4 |
+| 23:00 | **Elwanizk**: Giant Panda (FR), Pet Handler Pro Certificate ×2, Ride-A-Pet Potion ×4, Lunar Moon Bear, Gingerbread Mouse | **diego20731**: Crow (FR) |
+| 23:00 | **XxXPanda_Gamer586**: Siamese Cat (FR) | **CuentaFake_84**: Fairy Bat Dragon (FR) |
+| 23:00 | **Jakey_Makeyy**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×3 | **paigethepanda3341**: Elephant (R) |
+| 23:00 | **werreriss0**: Ride-A-Pet Potion ×8 | **kirushabramova**: Spring Bunny Nose, Elf Hat, Strawberry Hat, Jeff's Nametag, Aviator Hat, Butter Knife |
+| 23:00 | **emily_lup36**: Chihuahua | **staranglehope3**: Clockwork Mouse ×12 |
+| 23:00 | **malepalpitator**: Raccoon (N) | **Itzzz_V1v1**: Ride-A-Pet Potion |
+| 23:00 | **purelygraced**: Reindeer Dragon ×15 | **nottangel1na**: Red Dutch Guinea Pig ×2 |
+| 23:00 | **ddolls1nss**: Giraffe (MFR), Bat Dragon (NFR), Frost Dragon (FR) ×4, Turtle (FR) | **St4rpfanatic**: Bat Dragon (MFR) |
+| 23:00 | **COOK_hani**: Chocolate Chip Bat Dragon (FR) | **solilite27**: Cow (FR) |
+| 23:00 | **TaylorFayeRussell11**: Purrowl (M) | **R21NB0Ws**: Pet Handler Pro Certificate |
+| 23:00 | **s_ixu**: Shadow Dragon (FR), Fly-A-Pet Potion | **elhonoodle**: Frost Dragon (NFR), Turtle (NFR), Candicorn (NR), Crocodile (FR) |
+| 23:00 | **notm4ddieee**: Ginger Cat ×2, Orca ×2, Starfish ×3, Thunderfisher (N), Black Tiger (N), Chihuahua, Kiwi Kiwi | **ChangeHerWay**: Ride-A-Pet Potion |
+| 23:00 | **luiscae3**: Cryptid | **painforjes**: Copycat (MFR), Fly-A-Pet Potion |
+| 23:00 | **notm4ddieee**: Chick, Electric Hornet ×3, Icy Porcupine (N), Hooray, Pain au Chat | **ChangeHerWay**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
