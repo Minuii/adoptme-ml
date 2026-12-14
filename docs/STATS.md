@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 11:16 UTC by the scrape workflow._
+_Updated 2026-12-14 11:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 11:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 76,172 | 2026-12-14T11:15 |
-| elve | 34 | 86,037 | 2026-12-14T11:16 |
+| amvgg | 34 | 76,475 | 2026-12-14T11:25 |
+| elve | 34 | 86,586 | 2026-12-14T11:25 |
 
-## AMVGG completed trades: 163,614 total
+## AMVGG completed trades: 163,645 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 1,947 |
+| 2026-12-14 | 1,978 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 11:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:15 | **1nAriannah**: Ride-A-Pet Potion | **Zukosaysloveurself**: Candyfloss Mega Neon Paint |
-| 11:15 | **LEMENE_PON**: Ride-A-Pet Potion | **Aubrey_Prism851**: Reindeer Dragon ×6 |
-| 11:15 | **likedyour3**: Ezo Flying Squirrel ×15 | **Itz_LynetteBestie**: Ride-A-Pet Potion |
-| 11:15 | **Bench4812**: Tuxedo Cat | **paldoalways34**: Crystal Egg ×16 |
-| 11:15 | **EMMA_12338726**: Frostbite Cub (MFR) | **1TSEMM4STR0P1CSXO**: Emberlight (MFR) |
-| 11:15 | **zhqwexq**: Goose (R) | **marikram201**: Hot Doggo (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
-| 11:15 | **Slooo14thSkyeBriarKi**: Peppermint Penguin (MFR), Rain Cloud Hat, Santa Hat | **beth_tam10ALT**: Haetae (NFR) |
-| 11:15 | **xxxmystical_vibezxxx**: Black Chow-Chow, Golden Egg, Golden Dragon, Mochi Meow | **Bunny_189659**: Ride-A-Pet Potion |
-| 11:15 | **CEMEH_HOCKOB**: Ride-A-Pet Potion ×2 | **hieverithingm**: Pancake Stack |
-| 11:15 | **boundedmoney**: Border Collie, Nessie (R) | **myBestiVlad2380**: Ride-A-Pet Potion ×17 |
-| 11:15 | **johnzyrus756**: Cryptid, Flamingo (FR), Fly-A-Pet Potion | **luiscae3**: Peppermint Penguin (NFR) |
-| 11:15 | **Muichiro_Tokito21098**: Lion Cub, Shark Puppy (R), Ride-A-Pet Potion | **xxhussxm**: Kangaroo (FR) |
-| 11:06 | **bvnnied**: Sushi Penguin | **Starx_mistyx4**: Jester Hat |
-| 11:06 | **lockefoo**: Frost Fury (FR), Copycat (FR), Sakura Spirit (R), Fallow Deer (R), Jester Dragon (FR) ×2, Field Mouse (R), Mochi Meow (MFR), Jousting Horse (FR), Polar Bear (R), Christmas Pudding Pup, Lava Dragon (FR), Golden Lettuce, Alley Cat, Chihuahua (N), Halo, Head Chef | **sigmaizzmailovvvv2**: Evil Unicorn (FR) |
-| 11:06 | **seiki094**: Candicorn (FR), Pig (R) | **Iuvqae**: Fly-A-Pet Potion ×15 |
+| 11:25 | **birdbo00**: Goose (NFR), Cabbit (NFR), Goose (FR), Shark Puppy (NFR), Cabbit (FR), Turtle (FR), Rain Cloud Hat, Pet Handler Pro Certificate, Harp Seal (N) | **Chicken_Drumsticksss**: Peppermint Penguin (MFR) |
+| 11:25 | **Gan563o**: Border Collie, Ride-A-Pet Potion ×2 | **Okami_cross**: Lion (FR) |
+| 11:25 | **SHINJUA10**: Elephant | **Spooky_Quokka**: Crocodile (FR) |
+| 11:25 | **Triftxyy**: Aztec Egg ×18 | **Popa_love40**: Ride-A-Pet Potion |
+| 11:25 | **nxdeio**: Peppermint Penguin (R) | **Iuvqae**: Fly-A-Pet Potion ×18 |
+| 11:25 | **lilysbaco**: Unicorn (MFR) | **xxzsushiwalruszxx**: Black Macaque ×2, English Sheepdog ×5, Moon Rabbit, Royal Corgi, Headless Horse, Pumpkin Friend, Orange Butterfly ×2, Nightmare Owl, Reindeer Dragon ×4 |
+| 11:25 | **inct_moralls**: Purrowl (N), Fly-A-Pet Potion | **Isaticas**: Pet Handler Pro Certificate |
+| 11:25 | **notninabrite**: Fly-A-Pet Potion, Winged Tiger, Great Pyrenees (MR), Alley Cat | **Elwena_xX**: Copycat (N) |
+| 11:25 | **Mund4ne_Turnip**: Amethyst Skies Mega Neon Paint | **renjdudjdjjd**: Candy Flare Mega Neon Paint |
+| 11:25 | **sadopogi12**: Silverback Gorilla (MFR), Cow (FR), Reindeer Dragon | **quVare_PDF**: African Wild Dog (FR) |
+| 11:25 | **eliycara**: Hot Doggo (NFR), Cabbit (FR), Elephant (FR) | **Fracti0us**: Crow (FR) |
+| 11:25 | **CutiePieLuna780**: Pink Cat Ear Headphones | **a3cxrsed**: Ride-A-Pet Potion |
+| 11:21 | **UltralogangamesHQ**: Reindeer Dragon ×6 | **leen_yyyus**: Ride-A-Pet Potion |
+| 11:21 | **AliceAvokadi**: Moose Calf (R) | **sjlulu83**: Ride-A-Pet Potion ×3 |
+| 11:21 | **DeMa154632**: Hero Mask, Muskrat ×3, Muskrat (FR) ×2 | **fyffddt5**: Sour Glider |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
