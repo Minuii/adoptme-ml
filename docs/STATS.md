@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 16:31 UTC by the scrape workflow._
+_Updated 2026-12-14 16:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 16:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 86,695 | 2026-12-14T16:30 |
-| elve | 34 | 98,814 | 2026-12-14T16:30 |
+| amvgg | 34 | 87,033 | 2026-12-14T16:40 |
+| elve | 34 | 99,371 | 2026-12-14T16:40 |
 
-## AMVGG completed trades: 164,881 total
+## AMVGG completed trades: 164,926 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 3,214 |
+| 2026-12-14 | 3,259 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 16:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:30 | **baz33l**: Arctic Fox, Copycat, Unicorn (NFR), Polar Bear (R), Red Dutch Guinea Pig, Unicorn (R) | **arturosalirodri**: Turtle (FR) |
-| 16:30 | **Ryuchoaa**: Crystal Egg ×9 | **m3iiiko**: Tutu |
-| 16:30 | **Evelina22super**: Unicorn (N) | **Dianatorgoo**: Reindeer Dragon (N), Ride-A-Pet Potion |
-| 16:30 | **ervilpapogs16**: Reindeer Dragon ×18 | **Dianatorgoo**: Unicorn (NFR) |
-| 16:30 | **lili95640**: Ride-A-Pet Potion | **dassyx1**: Mule |
-| 16:30 | **mandasd34**: Dodo, Lunar Gold Tiger, Dragon, Chihuahua | **Marry14_1**: Fly-A-Pet Potion |
-| 16:30 | **adoptrade12**: Blazing Lion (M), Rainbow Maker ×3, Cherry-On-Top, Unicorn Horn | **jessie4isaac**: Bat Dragon (NFR) |
-| 16:30 | **habchik004**: Kangaroo (R), Ride-A-Pet Potion | **Reece10334**: Flamingo (R) |
-| 16:30 | **habchik004**: Kangaroo (R), Ride-A-Pet Potion | **Reece10334**: Flamingo (R) |
-| 16:30 | **Fank0225**: Tilcayo | **marchthenewest**: Werewolf |
-| 16:30 | **OJC_Star45**: Ride-A-Pet Potion | **Bluio12777**: Dango Penguins |
-| 16:30 | **LAWENX09**: Ride-A-Pet Potion ×4 | **chase_ufficial1**: Dire Wolf (MFR) |
-| 16:30 | **russeltj**: Koi Carp (MR), Copycat | **zpance**: Strawberry Hatchlings |
-| 16:30 | **Helper_dod**: Puptune (MR) | **RealVeronnisaa**: Ride-A-Pet Potion ×5 |
-| 16:30 | **Arose_bells**: Werewolf (FR), Swan (NFR), Pink Cat, Crocodile (R), Ice Cream Cone Hat, Aussie Egg, Praying Mantis (MR), Matcha Cat, Spring Bunny Hood ×2, Praying Mantis (M) ×2, Halloween White Ghost Dragon (FR), Christmas Pudding Pup, Arctic Dusk Dragon (FR), Arctic Dusk Dragon (R), Red Dutch Guinea Pig, English Sheepdog (N) | **didtje2**: Evil Unicorn (FR) |
+| 16:40 | **jerzykiop**: Balloon Unicorn (NFR), Balloon Unicorn (FR), Mini Pig (R), Cow (FR), Sugar Glider (R) | **talal2006q8**: Giraffe (NFR) |
+| 16:40 | **lucozadesportt**: Balloon Unicorn (FR), African Wild Dog (FR), Hot Doggo, Candyfloss Chick | **karl_koto**: Crow (NFR) |
+| 16:40 | **upssonedirection**: Ice Cream Hermit Crab (MFR) | **K1MM007**: Chef Gorilla (MFR), Burger Bear (MFR), Pink Cat Ear Headphones |
+| 16:40 | **little_lady140**: Red Dutch Guinea Pig (NFR), Arctic Fox (FR) | **K1MM007**: Goldhorn (MFR), Red Dutch Guinea Pig |
+| 16:40 | **dyingveil**: Berry Cool Cube (N) | **K1MM007**: Ride-A-Pet Potion ×2 |
+| 16:40 | **xv3mpirezZ**: Reindeer Dragon | **lcqkei**: Retired Egg ×18 |
+| 16:40 | **vincecarlthe1**: Ride-A-Pet Potion ×18 | **Tree092109**: Fly-A-Pet Potion ×10 |
+| 16:40 | **8qgdiw9**: Reindeer Dragon ×6 | **Asi_niki**: Ride-A-Pet Potion |
+| 16:40 | **Tree092109**: Blazing Lion (FR) | **Luzbqtz**: Evil Unicorn (FR) |
+| 16:40 | **Zaynessnowball**: Arctic Reindeer (FR) | **HxneyxJazzy**: Albino Monkey (NFR), Fallow Deer (FR) |
+| 16:40 | **lolayummy444**: Bat Dragon (NFR) | **tessadegroot2009**: Cryptid (MFR), Dalmatian (MFR), Peppermint Penguin (MFR), Strawberry Shortcake Bat Dragon (NFR), Dalmatian (FR) |
+| 16:40 | **Lucas4EverCraftsGirl**: Turtle (NFR) | **auroricsoul**: Arctic Reindeer (FR) |
+| 16:40 | **BlastEpicShadow2007**: Chocolate Chip Bat Dragon (FR) | **luvhariiz**: Strawberry Hatchlings ×5 |
+| 16:40 | **rosekerline**: Parrot (FR), Fly-A-Pet Potion ×2 | **crown12256**: Flying Broomstick, Rain Cloud Hat, Super Jetpack, Mermicorn (R), 2022 Birthday Cake, Spring Bunny Hood |
+| 16:40 | **Mihawk_00718**: Gemstone Egg ×2 | **KENMMA_1016**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
