@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 02:01 UTC by the scrape workflow._
+_Updated 2026-12-14 02:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 02:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 57,835 | 2026-12-14T02:00 |
-| elve | 34 | 65,714 | 2026-12-14T02:01 |
+| amvgg | 34 | 58,181 | 2026-12-14T02:11 |
+| elve | 34 | 66,361 | 2026-12-14T02:10 |
 
-## AMVGG completed trades: 162,079 total
+## AMVGG completed trades: 162,093 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 412 |
+| 2026-12-14 | 426 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 02:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:06 | **kumyky844**: Reindeer Dragon ×18 | **chunlihasora**: Unicorn (NFR) |
+| 02:06 | **Gcbrielxz**: Balloon Unicorn (FR), Frostbite Bear (FR) | **Roxxyy_ooo0**: Siamese Cat (MFR) |
+| 02:06 | **rastafarismo10**: Chocolate Dutch Guinea Pig (MFR), French Bulldog (MFR), Cherry-On-Top, Rain Cloud Hat | **Thealikerpikke123**: Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR), Polar Bear (FR), Chocolate Dutch Guinea Pig, Butter Knife |
+| 02:06 | **gacha_wolfie0806**: Choco Penguin (MFR), Chocolate Dutch Guinea Pig ×2, Strawberry Hatchlings ×2, Shrew (FR) | **C0xrbin**: Chocolate Dutch Guinea Pig (MFR) |
+| 02:06 | **kumyky844**: Reindeer Dragon ×18 | **Aikoluuv**: Unicorn (NFR) |
+| 02:06 | **1Wrgte**: Reindeer Dragon ×5 | **Robert_mila**: Ride-A-Pet Potion |
+| 02:06 | **nana_angel145**: Copycat, Alien Eyes Hat | **qzxes4r**: Strawberry Penguin |
+| 02:06 | **kaibodydump**: Kangaroo (FR) | **quVare_PDF**: 2022 Birthday Cupcake Shoes |
+| 02:06 | **valentinaajuwu**: Arctic Dusk Dragon (MFR), Ride-A-Pet Potion ×3 | **Matt_Proofs**: Goose (FR), Ice Cream Cone Hat |
+| 02:06 | **iamnoonetobehere**: Peppermint Penguin, Goose (R), Reindeer Dragon ×2, Ride-A-Pet Potion | **luisgamer7467**: Aurora Fox (MFR) |
+| 02:06 | **flwuent**: Fairy Bat Dragon (MFR) | **nabozari112**: Werewolf (MFR) |
+| 02:06 | **SnowToRiches**: Snow Owl (N) ×2, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×13 | **elpepexunu0**: Fairy Bat Dragon |
+| 02:06 | **tallulahrosedayxx**: Ezo Flying Squirrel ×18 | **hesaidimherr**: Ride-A-Pet Potion |
+| 02:06 | **Bl0ssom_adoptme**: Arctic Reindeer (NFR) | **Toad_jadon**: Turtle (FR) ×2, Turtle (R) ×2 |
 | 02:00 | **1Wrgte**: Reindeer Dragon ×8 | **A6000C6**: Fly-A-Pet Potion |
-| 02:00 | **terezabatrin**: Snowshoe Hare ×8 | **TinyBunnyhere**: Bunny Swirl |
-| 02:00 | **vivvlly**: Mermicorn (NF), Siamese Cat (NR), Shark Puppy (NR), Alpaca, Sugar Glider, Harp Seal (MFR) ×2, Siamese Cat (R), Rainbow Maker, Shark Puppy (FR), Munchkin Cat, Fly-A-Pet Potion, Ride-A-Pet Potion | **qpicni**: Alpaca (MFR) |
-| 02:00 | **coolsers28**: Hare (MFR), Brown Bear (MFR), Happy Clam (MFR), Munchkin Cat (MFR) | **K1MM007**: Irish Water Spaniel (MFR), Lion Cub (MFR), Jumpscare (MFR) |
-| 02:00 | **iigr1z2ly**: Crow (FR), Ride-A-Pet Potion ×2 | **yueraoura**: Siamese Cat (MFR) |
-| 02:00 | **GabbrietteBechteI**: Rubber Ducky ×18 | **DeerAllie**: Pinkypillar (N) ×2 |
-| 02:00 | **itzbrooke_xox**: Fallow Deer (MFR), Groundhog (MFR), Ice Cream Cone Hat, Red Dutch Guinea Pig | **qlltm**: Parrot (FR) |
-| 02:00 | **spirifli**: Reindeer Dragon (N) | **Drxg0n_Slxsh**: Reindeer Dragon, Ride-A-Pet Potion |
-| 02:00 | **Frenchepaw**: Dango Penguins (M), Snow Monkey, Hare (R) | **Yupiterd**: Fairy Bat Dragon (FR) |
-| 02:00 | **abdoosaad**: Border Collie | **lilbugnumber1**: Harp Seal (NFR), Horse (NFR), Ghostly Cat (NR), Ginger Cat (MFR) |
-| 02:00 | **Lili_euphoria**: Fallow Deer (FR), Fallow Deer (R), Fallow Deer ×2, Unicorn (NFR) | **abdoosaad**: Unicorn Horn, Tiny Wings |
-| 02:00 | **ao6ki**: Siamese Cat, French Bulldog | **W1zeryy**: French Bulldog (MFR) |
-| 02:00 | **loiol1004**: King Bee (MFR), Chihuahua (M), Shadow Dragon Ducky (M), General Sheepdog (M), Waffle Wyrm (M), Stitches (M), Pandaguin Glooptodog (M), Angus Cow (M), Clubtail Dragonfly (M), Old King Coal (M), Mrs. Whiskerpips (M), Mr. Whiskerpips (M) | **amvggtradingalt9**: Strawberry Shortcake Bat Dragon (FR) |
-| 02:00 | **painkissed**: Ice Cream Hermit Crab (MFR), Tortuga de la Isla (FR) ×2, Tiny Wings | **GrindAccount_N1**: Jousting Horse (MFR) |
-| 02:00 | **Damon_Crowly**: S'mores Raccoon (MR), Rain Cloud Hat, Propeller Hat, Burger Boots | **KalyqoP**: Chocolate Chip Bat Dragon (FR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
