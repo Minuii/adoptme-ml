@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 20:01 UTC by the scrape workflow._
+_Updated 2026-12-14 20:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 20:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 94,244 | 2026-12-14T20:00 |
-| elve | 34 | 107,574 | 2026-12-14T20:01 |
+| amvgg | 34 | 94,648 | 2026-12-14T20:11 |
+| elve | 34 | 108,224 | 2026-12-14T20:10 |
 
-## AMVGG completed trades: 165,880 total
+## AMVGG completed trades: 165,945 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 4,213 |
+| 2026-12-14 | 4,278 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 20:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:56 | **Lasagnalover391**: Unicorn Horn | **trulyyoliv**: Apple Owl (MFR), Cupcake Sprinkle Wings, Pancake Stack |
-| 19:56 | **5kHxll**: Catte (R), Chick | **karga1_1**: Ride-A-Pet Potion |
-| 19:56 | **Nika_Roblox16stars**: Arctic Fox (R), Ride-A-Pet Potion | **ytter10**: Toaster Hat |
-| 19:56 | **Vitek_228666**: Kangaroo (FR), Ride-A-Pet Potion | **guchi_puchi95**: Arctic Fox (FR), Munchkin Cat (R) |
-| 19:56 | **AzamatR11**: Ride-A-Pet Potion ×18 | **Vitek_228666**: Kangaroo (FR) |
-| 19:56 | **Cryptoscutiee**: Owl (FR) | **Luck12346598**: Arctic Reindeer (NFR) ×2 |
-| 19:56 | **Dy1an9898**: Pom Pom Lemming ×2, Snowshoe Hare ×2 | **Rryiiaaaoo**: Hooray |
-| 19:56 | **5kHxll**: Penguin (NFR), Ancient Dragon, Dragonfly ×2, Blue Whale, Huntsman Robin, Stray Cat Dragon, Fairytale Egg ×6 | **ZidronCOl**: Ride-A-Pet Potion ×2 |
-| 19:56 | **Amy_lee1239**: Munchkin Cat (R), Shiver Wolf | **GKGKGJKYUOI**: Cheetah (NFR) |
-| 19:56 | **rexy_7830**: Lion Cub (NFR), Arctic Dusk Dragon (NFR) | **UnikittyQwQ_l**: Strawberry Shortcake Bat Dragon (FR) |
-| 19:56 | **5kHxll**: Pig (FR) | **villatoro_17**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×2 |
-| 19:56 | **KrsteInaiI**: Reindeer Dragon (N), Kiwi Kiwi | **mistywhiskerzx**: Fly-A-Pet Potion |
-| 19:56 | **Dasha122456777**: Peacock (NR) | **Ryukyu7336**: Fly-A-Pet Potion ×2 |
-| 19:56 | **werreriss0**: Hot Doggo (FR), Fly-A-Pet Potion | **Juozas111111**: Border Collie (NFR) |
-| 19:56 | **leozinda17777**: Fairy Bat Dragon (FR) | **Marshmellowfluff207**: Kangaroo (FR) |
+| 20:11 | **salman_SAD123**: Dalmatian (FR) ×4, Cabbit (FR) | **ViperOfTheUnderworld**: Frost Dragon (FR) |
+| 20:11 | **cannotaffordme**: Orchid Butterfly (FR), Glacier Moth (MFR) | **unicornsparkle20097**: Albino Monkey (MFR) |
+| 20:11 | **N0T_ASQ1T**: Frost Dragon (FR), Arctic Reindeer (FR), Turtle (FR), Kangaroo (R), Kangaroo (FR), Koala (MFR) | **ANGEL_12768900**: Giraffe (FR) |
+| 20:11 | **Rtifjgkdclka**: Lunar White Tiger (NF), Alicorn (NF), Sloth (F), Scarlet Butterfly (F), Robo Dog (R), Cobra (R), Peahen ×7 | **cami_97625**: Frost Fury (FR) |
+| 20:11 | **fragilelonging**: Chocolate Chip Bat Dragon (FR) | **Iluvcatstheyarekool**: Peppermint Penguin (FR) |
+| 20:11 | **kkaatEEe2**: Angus Cow (N), Moonpine | **iuniblak0**: Kakapo (N), Fennec Fox (N) |
+| 20:11 | **iuniblak0**: Reindeer Dragon, Pom Pom Lemming, Snowshoe Hare, Strawberry Hatchlings (R) | **ahmgh01**: Tilcayo |
+| 20:11 | **5kHxll**: Tiny Wings | **Kaiisxe**: Ride-A-Pet Potion ×9 |
+| 20:11 | **veroNIKA_star016**: Pig (R), Chocolate Dutch Guinea Pig (NR), Chocolate Dutch Guinea Pig, Cotton Candy Hat | **Iggyottoe**: Kangaroo (FR) |
+| 20:11 | **AMELIESFABXO**: Chocolate Dutch Guinea Pig (MFR), Red Dutch Guinea Pig (MFR), Harp Seal (MFR), Apple Owl (MFR), Snowball Pet (MFR), 2022 Birthday Cake, Unicorn Horn | **Ad0ptm3_g1ve**: Bush Elephant (MFR) |
+| 20:11 | **5kHxll**: Orange Butterfly (R), Little Lamb (N), Admin Abuse Egg | **Adoptme2286700**: Ride-A-Pet Potion |
+| 20:11 | **mielsvanilla**: Dragonfruit Fox, Purrowl, Chipmunk, Shiver Wolf, Badger (M) | **LYIZA_1976**: Fly-A-Pet Potion |
+| 20:11 | **Vasilisa_1401154**: Hot Doggo (FR) | **AugustTrading2025**: Strawberry Shortcake Bat Dragon (FR) |
+| 20:11 | **72kxdreamz**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×4 | **rbx_ponik**: Kangaroo (FR) |
+| 20:11 | **dcesired**: Reindeer Dragon ×4, Hot Rod Sleigh, Stocked Santa Sleigh, Ocelot ×6 | **notashleyagreste**: Reindeer Dragon (N) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
