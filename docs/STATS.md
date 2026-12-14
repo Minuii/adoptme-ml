@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 15:01 UTC by the scrape workflow._
+_Updated 2026-12-14 15:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 15:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 83,499 | 2026-12-14T15:01 |
-| elve | 34 | 95,068 | 2026-12-14T15:01 |
+| amvgg | 34 | 83,819 | 2026-12-14T15:11 |
+| elve | 34 | 95,656 | 2026-12-14T15:10 |
 
-## AMVGG completed trades: 164,449 total
+## AMVGG completed trades: 164,483 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 2,782 |
+| 2026-12-14 | 2,816 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 15:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:56 | **katie_cutepoortorich**: Strawberry Hatchlings | **gamingwithfika2019**: Arctic Hare (MFR), Candy Hare, Ride-A-Pet Potion ×2, Chocolate Dutch Guinea Pig |
-| 14:56 | **ushsysk**: Eggnog Hare, Merry Mistletroll, Mr. Whiskerpips, Blossom Snake, Officer Gibbon | **Vikakelera**: Ride-A-Pet Potion |
-| 14:56 | **merchanteastph**: Frost Fury (FR) | **flower_1851**: Ride-A-Pet Potion ×6 |
-| 14:56 | **5kHxll**: Candicorn (FR) | **HRIIIS616**: Ride-A-Pet Potion ×16 |
-| 14:56 | **elproXD_7v7**: Chihuahua ×5 | **kishabyea**: Ride-A-Pet Potion |
-| 14:56 | **FlickCod32015**: Reindeer Dragon ×6 | **kolaandpepsi7**: Ride-A-Pet Potion |
-| 14:56 | **myBestiVlad2380**: Ride-A-Pet Potion ×18 | **Vitek_228666**: Kangaroo (FR) |
-| 14:56 | **OG_Kylen44840**: Hooray ×5 | **ambersugoi**: Chocolate Dutch Guinea Pig |
-| 14:56 | **wxhappy**: Reindeer Dragon ×2, Ezo Flying Squirrel ×16 | **lola_adoptme70**: Ride-A-Pet Potion |
-| 14:56 | **Naja_0055**: Snowshoe Hare ×4 | **xXDestroyerCatXx**: Santa's Bow |
-| 14:56 | **snyyyp**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×2 | **Ledi_Leska2009**: Arctic Fox (R) |
-| 14:56 | **hunterwarrior378**: Fly-A-Pet Potion ×5 | **kltynsmm**: Ride-A-Pet Potion ×9 |
-| 14:56 | **xxvrainn**: Ride-A-Pet Potion ×6, Pet Handler Pro Certificate, Sushi Penguin, Candyfloss Mega Neon Paint | **camiilita_7w7**: Tortoiseshell Guinea Pig (FR) |
-| 14:56 | **flears_brai**: Reindeer Dragon (M) ×5 | **Swaga1945**: Strawberry Hatchlings (NFR) |
-| 14:56 | **GvishbAa**: Candicorn (FR), Clementine Owl (NR) | **Angelbatista_me2**: Kangaroo (R) |
+| 15:06 | **ddggdjdjy**: Cabbit (FR), Cabbit (R), Cabbit, Cow (FR) | **chealseaoli**: Balloon Unicorn (FR) |
+| 15:06 | **leryas_4**: Arctic Reindeer (FR), Munchkin Cat (FR) | **Egorgoric13**: Dalmatian (FR), Fly-A-Pet Potion ×2 |
+| 15:06 | **karamelka486**: Hot Doggo, Kangaroo (NFR) | **pecrylover123**: Hedgehog (FR) |
+| 15:06 | **xikell**: Ride-A-Pet Potion | **shio892**: Crystal Egg ×18 |
+| 15:06 | **awhxelv**: Munchkin Cat (MFR), Ride-A-Pet Potion | **ail33n_xox**: Siamese Cat (NR), Turtle (FR), Strawberry Hatchlings |
+| 15:06 | **depressedoll**: Snowball Pug (MR) | **farkilig**: Ride-A-Pet Potion ×5 |
+| 15:06 | **aliir1875**: Mexican Wolf (M), Galapagos Sea Lion (M), Ride-A-Pet Potion | **chebiakk**: Fly-A-Pet Potion |
+| 15:06 | **Malika20_05**: Alpaca, Ride-A-Pet Potion ×2 | **Cat_Azalea8**: Cabbit (FR) |
+| 15:06 | **UnicornKitycorns**: Chocolate Chip Bat Dragon (FR) | **COOK_hani**: Strawberry Hatchlings ×3, Strawberry Tortle |
+| 15:06 | **garinha_500**: Haetyphoon (MFR), Spring Bunny Nose | **KOqin10**: Strawberry Shortcake Bat Dragon (FR) |
+| 15:06 | **brunobeaam**: Chocolate Chip Bat Dragon (FR) | **katerinablu**: Strawberry Hatchlings (NFR) |
+| 15:06 | **podotrain**: Chocolate Chip Bat Dragon (MFR), Vampire Dragon (MFR) | **HectorAburrudo**: Frost Dragon (NFR) |
+| 15:06 | **Vxlyrics**: Turtle (FR) ×2 | **vxzzz632**: Puffer Fish (MR), Hare (NFR), Blue Ringed Octopus (MR), Koala (MFR) |
+| 15:06 | **Zukiemido_07**: Reindeer Dragon ×5 | **qwxlied**: Ride-A-Pet Potion |
+| 15:06 | **historicaldiamond101**: Candyfloss Chick (FR), Pig (R), Ride-A-Pet Potion | **winxiiiqp**: Peppermint Penguin |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
