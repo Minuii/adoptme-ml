@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 13:41 UTC by the scrape workflow._
+_Updated 2026-12-14 13:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 13:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 80,876 | 2026-12-14T13:40 |
-| elve | 34 | 91,927 | 2026-12-14T13:40 |
+| amvgg | 34 | 81,016 | 2026-12-14T13:45 |
+| elve | 34 | 91,968 | 2026-12-14T13:46 |
 
-## AMVGG completed trades: 164,123 total
+## AMVGG completed trades: 164,169 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 2,456 |
+| 2026-12-14 | 2,502 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 13:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:35 | **Jhonnito1979**: Jellyfish (R), Sushi Penguin (N) | **Swaga1945**: Crocodile (FR) |
-| 13:35 | **ysaazik_0**: Rainbow Maker ×2, Shark Puppy (NFR), Border Collie (R), Majestic Pony (NR), Owlbear (FR), Green Butterfly (NFR) | **dar7401611**: Cryptid (NFR) |
-| 13:35 | **Adoptmestocks3000**: Arctic Fox (R) | **Harukill0**: Fallow Deer (FR), Ermine (R), Ride-A-Pet Potion ×2 |
-| 13:35 | **vlados_krash**: Arctic Reindeer (FR) | **domxlcqz**: Turtle (FR) ×2 |
-| 13:35 | **growagaeden54**: Tealwood Monster (M), Stitches (M), Clockwork Mouse (M), Teddy Bear Friend (M) | **asia2023k**: Pet Handler Pro Certificate |
-| 13:35 | **08catman07**: Ride-A-Pet Potion ×12 | **Bits_rbx**: Jousting Horse (NFR) |
-| 13:35 | **FlickCod32015**: Reindeer Dragon ×12 | **plsjbiis**: Ride-A-Pet Potion ×2 |
-| 13:35 | **RegularGateway3351**: Starfish, Corgi, Toxic Kaijunior, Reindeer Dragon, Gibbon, Zeopod, Camel ×2, Wren, Mahi Mahi, Muskrat, Princess Mare, Possum, Blue Butterfly, Pinkypillar, Island Tarsier, Fairytale Egg ×2 | **plsjbiis**: Ride-A-Pet Potion |
-| 13:35 | **Tuuu_Madreee2**: Kangaroo (FR) ×7, Kangaroo (R) | **cxar_25**: Crow (FR) |
-| 13:35 | **Elite_Sana**: Ghost (N) ×4, California Condor (N), Poodle (N) | **Fiat_ouo**: Ride-A-Pet Potion |
-| 13:35 | **0xqsl**: Snow Owl, Reindeer Dragon | **Fiat_ouo**: Ride-A-Pet Potion |
-| 13:35 | **Phylantis**: Leviathan | **glittercoveredcutie**: Pirate Ship House |
-| 13:35 | **beatsvic**: Hare (MFR), Gaelic Fae (MFR), Super Saru (MFR), Royal Palace Spaniel (MFR) | **Vqmpstqrry**: Caelum Cervi (MFR) |
-| 13:35 | **noob1962963**: Fly-A-Pet Potion, Ride-A-Pet Potion, Reindeer Dragon ×16 | **Joshua19620**: Reindeer Dragon (M) |
-| 13:35 | **BarrettVintage**: Ride-A-Pet Potion ×9 | **FiresMiress**: Moonbeam Peacock |
+| 13:45 | **Ap0colyps**: Peppermint Penguin (FR), Cabbit (R) | **Christopher1213kj**: Dalmatian (FR) |
+| 13:45 | **tteokbqkki**: Pet Handler Pro Certificate ×2, Reindeer Dragon | **deadpo0l293**: Spring Bunny Nose, Spring Bunny Feet |
+| 13:45 | **vRailedRose**: Aussie Egg ×3 | **Robinesmino**: Shark Puppy (R) |
+| 13:45 | **ekaryfaaa**: Rose Quartz Glow Mega Neon Paint | **MATEO9132G**: Tropical Surge Mega Neon Paint |
+| 13:45 | **Shyudon**: Red Dutch Guinea Pig (MFR), Spring Bunny Hood, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Vxmptomato**: Rainbow Maker, Strawberry Shortcake Ducky (MFR) |
+| 13:45 | **xXHope_notxX**: Reindeer Dragon (MR), Toaster Hat, Santa Hat, Strawberry Hatchlings (FR) | **Roblox_Loty**: Munchkin Cat (NFR) |
+| 13:45 | **Sonya73p**: Ride-A-Pet Potion ×4 | **NikolSokol2014**: Spring Bunny Hood |
+| 13:45 | **money56**: Crow (FR), Ride-A-Pet Potion ×14, Reindeer Dragon | **riley_gamer12389**: Munchkin Cat (MFR) ×2 |
+| 13:45 | **Krismasterdang**: Owl (FR), Alpaca, Harp Seal (MR), Ice Cream Cone Hat | **is_Hector**: Frost Dragon (FR) |
+| 13:45 | **TrvstedEmX**: Chihuahua ×10 | **Danik198419**: Fly-A-Pet Potion |
+| 13:45 | **hamurasha**: Owl (FR) | **sahibdew123**: Blazing Lion (FR) ×2 |
+| 13:45 | **sahibdew123**: Chocolate Chip Bat Dragon (NFR) | **2creme1sucre**: Blazing Lion (FR), Frostbite Bear (FR) |
+| 13:45 | **kittietaiI**: Goose (R), Goose ×2, 2022 Birthday Cupcake Shoes, Rainbow Maker, Dango Penguins (N) | **VibingMelly**: Cryptid (NFR) |
+| 13:45 | **seiki094**: Fly-A-Pet Potion ×9 | **mashhona**: Candicorn (FR) |
+| 13:45 | **vvaryaa58AaS**: Fly-A-Pet Potion ×3 | **XxWraithArr0wxX2012**: Copycat |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
