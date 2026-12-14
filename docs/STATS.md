@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 17:16 UTC by the scrape workflow._
+_Updated 2026-12-14 17:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 17:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 88,359 | 2026-12-14T17:15 |
-| elve | 34 | 100,717 | 2026-12-14T17:16 |
+| amvgg | 34 | 88,751 | 2026-12-14T17:26 |
+| elve | 34 | 101,310 | 2026-12-14T17:25 |
 
-## AMVGG completed trades: 165,105 total
+## AMVGG completed trades: 165,144 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 3,438 |
+| 2026-12-14 | 3,477 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 17:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:15 | **kaibodydump**: Haetae, Fly-A-Pet Potion, Ride-A-Pet Potion | **adorinnXD**: Tortuga de la Isla (MFR) |
-| 17:15 | **ImScared7690**: Hedgehog (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×4, Winged Tiger (R) | **Oliver20717**: Cryptid (FR) |
-| 17:15 | **murshroom6**: Fairy Bat Dragon (R) | **Bloom10999**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×11 |
-| 17:15 | **hotdog_pleyer**: Chocolate Chip Bat Dragon (FR), Turtle (FR), Fairy Bat Dragon (FR), Alley Cat (MFR), Red Sand Dollar (MFR), S'mores Raccoon (MR) | **qwepeejay123**: Fairy Bat Dragon (MFR) |
-| 17:15 | **Lvrsbrii**: Flaming Fox (MFR) | **amvgg_acc7**: Snow Monkey (MFR) |
-| 17:15 | **EEeee67671994**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
-| 17:15 | **amvgg_fortrades**: Reindeer Dragon (N) | **i_wantnunu7**: Reindeer Dragon ×4, Pom Pom Lemming ×14 |
-| 17:15 | **Klim_mons**: Dracula Parrot (R), Alicorn (N) | **CutiePieLuna780**: Ride-A-Pet Potion |
-| 17:15 | **Hereo_85**: Pig (FR), Shiba Inu | **Vip47159**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion |
-| 17:15 | **7xboyx**: Giant Panda (FR), Mermicorn (NFR), Cow (NFR), Goose (FR) | **LutfianasOver**: Crow (NFR) |
-| 17:15 | **xLiv_laughluv**: Lion (R), Unicorn (NFR), Ghost (MR) | **spiderman_12x3**: Flamingo (FR) |
-| 17:15 | **Bibisiwan**: Peppermint Penguin (FR), Peppermint Penguin (R) ×7, Pig (FR) | **luvyerh**: Frost Dragon (FR) |
-| 17:15 | **isaiahswife67**: Fairy Bat Dragon (FR), Candyfloss Chick (R) | **Leck_aia181**: Goose (FR) |
-| 17:15 | **deadlylifty**: Reindeer Dragon ×7 | **gg_md14**: Ride-A-Pet Potion |
-| 17:15 | **svqh12**: Pet Handler Pro Certificate | **aloha_xea**: Reindeer Dragon ×6 |
+| 17:26 | **kayluuvx**: Candicorn (FR), Border Collie (FR), Ride-A-Pet Potion ×3 | **KinaToons**: Cow (R) |
+| 17:26 | **henrissy0**: Reindeer Dragon ×8 | **a_jones8**: Ride-A-Pet Potion ×2 |
+| 17:26 | **verazzx700**: Pig (R), Pet Handler Pro Certificate, Fly-A-Pet Potion, Love Bird (N) ×2, Ride-A-Pet Potion ×10 | **5kHxll**: Fairy Bat Dragon (FR) |
+| 17:26 | **LLLLLL1283**: Strawberry Tortle | **xmarlarx**: Christmas Pudding Pup (N) |
+| 17:26 | **Anelchik_i**: Cabbit (FR), Sugar Glider, Mecha R4BBIT (MR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Otobuse123**: Cow (NFR) |
+| 17:26 | **L17LYR0S3**: Goose (MFR), Mini Pig (FR), Toaster Hat | **lupsgrl**: Mini Pig (MFR) |
+| 17:26 | **murshroom6**: Candicorn (FR) | **hiscutesy**: Fly-A-Pet Potion ×9 |
+| 17:26 | **DRZeBRol**: Cow (R) | **usercccc2321**: Chocolate Chip Bat Dragon (FR) |
+| 17:26 | **Sene4kaf453**: Parrot (FR) | **121bannafreeicecream**: Crow (FR), Ice Cream Cone Hat, Copycat, Fly-A-Pet Potion |
+| 17:26 | **murshroom6**: Arctic Reindeer (FR), Fly-A-Pet Potion | **namerb11**: Turtle (FR) ×2 |
+| 17:26 | **monstrrr6565**: Rock Pigeon (R), Diamond Griffin, Alicorn, Dragonfly, Purrowl, Fairytale Egg ×2, Little Lamb ×2 | **riana_maks**: Ride-A-Pet Potion |
+| 17:26 | **itsbeaspeciale**: Mrs. Whiskerpips, Oakee Knight, Gumball Caterpillar | **riana_maks**: Muskrat (N) |
+| 17:26 | **baz33l**: Crocodile, Lion, Munchkin Cat, Strawberry Hatchlings | **CAXAROK2015052**: Goose (FR) |
+| 17:26 | **aprelskaya_lozj**: Arctic Reindeer (NFR), Arctic Reindeer (FR) ×2, Polar Bear, Fly-A-Pet Potion ×3 | **amiaaaa20**: Owl (FR) |
+| 17:26 | **frogan55**: Haetae (FR) ×2, Candicorn (MFR), Candicorn (NFR) | **KARXMMHERE**: Monkey King ×8 |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
