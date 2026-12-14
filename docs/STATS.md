@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 10:26 UTC by the scrape workflow._
+_Updated 2026-12-14 10:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 10:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 74,518 | 2026-12-14T10:26 |
-| elve | 34 | 84,282 | 2026-12-14T10:25 |
+| amvgg | 34 | 74,656 | 2026-12-14T10:30 |
+| elve | 34 | 84,299 | 2026-12-14T10:30 |
 
-## AMVGG completed trades: 163,477 total
+## AMVGG completed trades: 163,482 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 1,810 |
+| 2026-12-14 | 1,815 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,6 +39,11 @@ _Updated 2026-12-14 10:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:30 | **scret_acc11**: Peppermint Penguin (R), Fallow Deer, Field Mouse, Ride-A-Pet Potion | **NotSweatyOnion**: Goose (FR) |
+| 10:30 | **ellonenono**: Owl (FR) | **123luna958**: Parrot (FR), Hot Doggo (R), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 10:30 | **Lelilkzar**: Frost Fury (FR), Frost Fury, Aestus (NFR), Ancient Dragon (MFR), Axolotl (FR), Flash Weasel (R), Sea Turtle (N) | **sigmaizzmailovvvv2**: Turtle (FR) |
+| 10:30 | **Emidance14**: Ride-A-Pet Potion ×2 | **pepapepa333**: Burger Bear (N) |
+| 10:30 | **Niki_tosik22855**: King Bee (NFR) | **k0_c7**: Spinosaurus (R), King Bee (FR), Peacock (R) |
 | 10:26 | **nikitaloooll7**: Hopbop (M) | **h4_cd**: Ride-A-Pet Potion |
 | 10:26 | **RukkaaStore**: Fly-A-Pet Potion ×2, Reindeer Dragon ×16 | **Komo4ek_IIIePsTu**: Strawberry Hatchlings |
 | 10:26 | **gillyunicorngile**: Peppermint Penguin (FR), Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **jimni13300**: Cow (FR) |
@@ -49,11 +54,6 @@ _Updated 2026-12-14 10:26 UTC by the scrape workflow._
 | 10:26 | **UltralogangamesHQ**: Reindeer Dragon ×7 | **chhgjgfsd**: Ride-A-Pet Potion |
 | 10:21 | **8enjineji**: Flash Weasel (MFR) | **misterbunn98**: Chocolate Chip Bat Dragon (FR) |
 | 10:21 | **Feni_doberkon**: Haetae | **reivcxza**: Cryptid (FR), Bush Elephant (R), Werewolf (R), Propeller Hat |
-| 10:21 | **mikasa09001**: Mrs. Whiskerpips (M) | **Anar45678**: Snow Owl (FR) |
-| 10:21 | **Whitemen5323**: Munchkin Cat (NR), Copycat | **bYtSeNb**: Cow (FR) |
-| 10:21 | **dethxhellgrl**: Ride-A-Pet Potion | **HangManHannah98**: Retired Egg ×18 |
-| 10:21 | **WeirdKage**: Ride-A-Pet Potion | **valeriana0707072**: Reindeer Dragon ×7 |
-| 10:21 | **Ninetales138**: Reindeer Dragon ×2, Black Rhino (N), Mexican Wolf (N), Kakapo (N) ×2 | **lkmsdfw**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
