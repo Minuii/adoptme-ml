@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 10:46 UTC by the scrape workflow._
+_Updated 2026-12-14 10:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 10:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 75,158 | 2026-12-14T10:45 |
-| elve | 34 | 84,836 | 2026-12-14T10:46 |
+| amvgg | 34 | 75,502 | 2026-12-14T10:55 |
+| elve | 34 | 85,380 | 2026-12-14T10:55 |
 
-## AMVGG completed trades: 163,535 total
+## AMVGG completed trades: 163,544 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 1,868 |
+| 2026-12-14 | 1,877 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 10:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:51 | **polinalollipolly**: Cow (FR) ×2, Cow, Arctic Reindeer (FR), Munchkin Cat (NR), Ice Cream Hermit Crab (NR), Dragonfruit Fox (NFR), Unicorn (NR), Fly-A-Pet Potion | **Erinmedin**: Owl (FR) |
+| 10:51 | **CookieGothic**: Mini Pig (FR), Elephant (FR), Lion (FR), Alpaca (FR) | **Erinmedin**: Mini Pig (NFR) |
+| 10:51 | **ToyanTheWerewolf**: Dracula Parrot (NFR) | **YTKA_StrayKids**: Ride-A-Pet Potion |
+| 10:51 | **Woolshula_TOP**: Cow (FR) ×4, Candicorn (FR), Elephant (FR), Crocodile (FR) | **Erinmedin**: Balloon Unicorn (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 10:51 | **ViperOfTheUnderworld**: Inmate Capuchin Monkey (MFR), Ladybug (MFR), Choco Penguin (N) | **1JJouterbanksP4L**: Strawberry Hatchlings |
+| 10:51 | **tw1nkle3788**: Toy Poodle | **Rose_TheDinosaur**: Paint Sealer ×2 |
+| 10:51 | **UltralogangamesHQ**: Reindeer Dragon ×6 | **h4_cd**: Ride-A-Pet Potion |
+| 10:51 | **h4_cd**: Fly-A-Pet Potion | **QWQMIMI5**: Reindeer Dragon (N) |
+| 10:51 | **h4_cd**: Ride-A-Pet Potion | **narcissistic00**: Cobra (FR) |
 | 10:45 | **Lolxdbraez**: Aestus (MFR) | **kehlani544**: Candicorn (NFR) |
 | 10:45 | **Girlhello837**: Strawberry Hatchlings (N), Dire Wolf (N), Pupcicle (N) | **RobloxGuestPlayer124**: Strawberry Shortcake Bat Dragon (FR) |
 | 10:45 | **alipolinax**: Pretty Pony | **16y97**: Ride-A-Pet Potion |
 | 10:45 | **11Anime_Love1**: Ride-A-Pet Potion | **Snowcattttt**: Teddy Bear Friend ×16 |
 | 10:45 | **calvinou36**: Shadow Dragon (FR), Hedgehog (FR), Unicorn (NR), Unicorn (N), Phoenix (NFR), Dragon (MR) | **goofy_bro20**: Evil Unicorn (MFR) |
 | 10:45 | **l3in_d**: Reindeer Dragon ×6 | **tss162457**: Ride-A-Pet Potion |
-| 10:45 | **MainInMyFriendList**: Ride-A-Pet Potion | **Lola_ant34**: Red Sand Dollar |
-| 10:45 | **XzPixelSON0vaC0reAzX**: Unicorn Horn | **marchthenewest**: Ride-A-Pet Potion ×18 |
-| 10:45 | **Headless_143**: Sasquatch (NR), Jiggly Jerboa (M), Classic Trade Stand | **vvaryaa58AaS**: Fly-A-Pet Potion |
-| 10:45 | **Emidance14**: Ride-A-Pet Potion ×2 | **Nika_LoveLove4**: Burger Bear (N) |
-| 10:45 | **Nika_LoveLove4**: Fly-A-Pet Potion, Ride-A-Pet Potion | **shushka80**: Golden Lettuce |
-| 10:45 | **Nika_LoveLove4**: Fly-A-Pet Potion, Ride-A-Pet Potion | **user444sh**: Golden Lettuce |
-| 10:45 | **alipolinax**: Fairy Bat Dragon (R) | **Iuvqae**: Fly-A-Pet Potion ×13 |
-| 10:45 | **EnhypenC0r3**: Christmas Pudding Pup (N), Koi Carp (N), Starmite (N), Teddy Bear Friend (N) | **ziasantos12**: Pupcake (MR), Harp Seal (NR) |
-| 10:45 | **FlickCod32015**: Reindeer Dragon ×18 | **Shara_xxS**: Ride-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
