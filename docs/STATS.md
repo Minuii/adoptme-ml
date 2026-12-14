@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 16:41 UTC by the scrape workflow._
+_Updated 2026-12-14 16:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 16:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 87,033 | 2026-12-14T16:40 |
-| elve | 34 | 99,371 | 2026-12-14T16:40 |
+| amvgg | 34 | 87,217 | 2026-12-14T16:45 |
+| elve | 34 | 99,419 | 2026-12-14T16:46 |
 
-## AMVGG completed trades: 164,926 total
+## AMVGG completed trades: 164,963 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 3,259 |
+| 2026-12-14 | 3,296 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 16:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:40 | **jerzykiop**: Balloon Unicorn (NFR), Balloon Unicorn (FR), Mini Pig (R), Cow (FR), Sugar Glider (R) | **talal2006q8**: Giraffe (NFR) |
-| 16:40 | **lucozadesportt**: Balloon Unicorn (FR), African Wild Dog (FR), Hot Doggo, Candyfloss Chick | **karl_koto**: Crow (NFR) |
-| 16:40 | **upssonedirection**: Ice Cream Hermit Crab (MFR) | **K1MM007**: Chef Gorilla (MFR), Burger Bear (MFR), Pink Cat Ear Headphones |
-| 16:40 | **little_lady140**: Red Dutch Guinea Pig (NFR), Arctic Fox (FR) | **K1MM007**: Goldhorn (MFR), Red Dutch Guinea Pig |
-| 16:40 | **dyingveil**: Berry Cool Cube (N) | **K1MM007**: Ride-A-Pet Potion ×2 |
-| 16:40 | **xv3mpirezZ**: Reindeer Dragon | **lcqkei**: Retired Egg ×18 |
-| 16:40 | **vincecarlthe1**: Ride-A-Pet Potion ×18 | **Tree092109**: Fly-A-Pet Potion ×10 |
-| 16:40 | **8qgdiw9**: Reindeer Dragon ×6 | **Asi_niki**: Ride-A-Pet Potion |
-| 16:40 | **Tree092109**: Blazing Lion (FR) | **Luzbqtz**: Evil Unicorn (FR) |
-| 16:40 | **Zaynessnowball**: Arctic Reindeer (FR) | **HxneyxJazzy**: Albino Monkey (NFR), Fallow Deer (FR) |
-| 16:40 | **lolayummy444**: Bat Dragon (NFR) | **tessadegroot2009**: Cryptid (MFR), Dalmatian (MFR), Peppermint Penguin (MFR), Strawberry Shortcake Bat Dragon (NFR), Dalmatian (FR) |
-| 16:40 | **Lucas4EverCraftsGirl**: Turtle (NFR) | **auroricsoul**: Arctic Reindeer (FR) |
-| 16:40 | **BlastEpicShadow2007**: Chocolate Chip Bat Dragon (FR) | **luvhariiz**: Strawberry Hatchlings ×5 |
-| 16:40 | **rosekerline**: Parrot (FR), Fly-A-Pet Potion ×2 | **crown12256**: Flying Broomstick, Rain Cloud Hat, Super Jetpack, Mermicorn (R), 2022 Birthday Cake, Spring Bunny Hood |
-| 16:40 | **Mihawk_00718**: Gemstone Egg ×2 | **KENMMA_1016**: Ride-A-Pet Potion |
+| 16:45 | **Tiltedtyler2012**: Ride-A-Pet Potion | **aloha_xea**: Reindeer Dragon ×7 |
+| 16:45 | **Cinzsins**: Candyfloss Chick (MFR), Ride-A-Pet Potion | **iigr1z2ly**: Rainbow Maker, Unicorn Horn ×2, Siamese Cat (MFR), Rain Cloud Hat, Toaster Hat |
+| 16:45 | **FACTYOU_55**: Fly-A-Pet Potion ×5 | **Reimii00**: Ride-A-Pet Potion ×9 |
+| 16:45 | **xhydraqx**: Owl (FR), Frost Dragon Collar | **xyudrocher666**: Frost Dragon (FR) |
+| 16:45 | **roblox_user_3388877842**: Blazing Lion (FR) | **xyudrocher666**: Frost Dragon Collar |
+| 16:45 | **NOTJAXHUNTER0890**: Frost Dragon Backpack, Chocolate Chip Bat Dragon (FR) | **joS2MASTER**: Strawberry Hatchlings (MFR) |
+| 16:45 | **dadjio6alt**: Fly-A-Pet Potion ×7 | **krikikriki56**: Werewolf |
+| 16:45 | **iivadx**: Villain Gibbon, Reindeer Dragon, Skelicorn, Golden Unicorn, Stray Cat Dragon, Mochi Meow, Purrowl ×2, Blue Whale | **TreintaFleur**: Ride-A-Pet Potion |
+| 16:45 | **s_coki**: Unicorn Horn, Tiny Wings, Spring Bunny Hood, Ride-A-Pet Potion ×3 | **nikysha009**: Cabbit (FR) |
+| 16:45 | **Abdulazizm_2011**: Fairy Bat Dragon (R), Strawberry Hatchlings (R), Ninja Monkey (NFR) | **Larryy7890**: Strawberry Shortcake Bat Dragon (FR) |
+| 16:45 | **ushsysk**: Ride-A-Pet Potion ×6, Scorching Kaijunior, Super Saru | **gamereldark_YT**: Strawberry Hatchlings |
+| 16:45 | **DRA25466**: Fly-A-Pet Potion ×4, Pet Handler Pro Certificate ×4, Ride-A-Pet Potion ×10 | **N0vaC0r3cPV0rt3xu126**: Turtle (FR) |
+| 16:45 | **Roblox_Loty**: Toaster Hat, Strawberry Hatchlings (FR), Reindeer Dragon (MR), Santa Hat | **Diec19Nuevec**: Peppermint Penguin (FR) |
+| 16:45 | **i_wantnunu7**: Pupcicle, Gemstone Egg | **FDTJuan**: Ezo Flying Squirrel ×14 |
+| 16:45 | **irisjgh6**: Turtle (NFR), Haetae (FR) | **Oop_oh435**: Parrot (FR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
