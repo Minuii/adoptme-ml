@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 00:16 UTC by the scrape workflow._
+_Updated 2026-12-14 00:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 00:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 53,978 | 2026-12-14T00:15 |
-| elve | 34 | 61,680 | 2026-12-14T00:16 |
+| amvgg | 34 | 54,383 | 2026-12-14T00:26 |
+| elve | 34 | 62,238 | 2026-12-14T00:25 |
 
-## AMVGG completed trades: 161,752 total
+## AMVGG completed trades: 161,779 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 85 |
+| 2026-12-14 | 112 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 00:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:15 | **paradiseismillie**: Shadow Dragon (MFR), Haetae (FR), Spring Bunny Hood | **himynamesarc**: Bat Dragon (NFR), Bat Dragon, Fairy Bat Dragon (FR), Glacier Kitsune (NFR) ×2, Candicorn (R), Bush Elephant, Happy Clam (NR), Pig (FR), Solaris (NR) |
-| 00:15 | **sakuraeblossom**: Tuxedo Cat, Choco Penguin | **TQXMST**: Ride-A-Pet Potion |
-| 00:15 | **idkwhatuwantttttt**: Flamingo (NFR), Siamese Cat (FR), Candicorn (FR), Ride-A-Pet Potion | **trecnor**: Evil Unicorn (FR) |
-| 00:15 | **Chxrry0Boy**: Cryptid (FR), Halo, Angel Wings | **SkaterPlayzQueen2016**: Crow (FR) |
-| 00:15 | **qpicni**: Shadow Dragon (FR), Panda (MFR) | **0hsIow**: Alpaca (MFR), Crow (FR), Goldhorn (MFR) |
-| 00:15 | **addmeon_mymain**: Owl (NFR), Munchkin Cat ×2 | **Robert_First**: Balloon Unicorn (FR), Frost Dragon (FR), Evil Unicorn (FR) |
-| 00:15 | **jazslynrq1xxz**: Gaelic Fae (MFR), Husky (MFR), Brown Bear (MFR), Tree Kangaroo (MFR), Dragonfruit Fox (MFR), Lamb (MFR), Ram (MFR), Alley Cat (MFR) | **cutezxnat**: Candyfloss Chick (MFR) |
-| 00:15 | **Penny1238lp**: Strawberry Hatchlings ×3 | **pinkyfoxy2022**: Jekyll Hydra (R) |
-| 00:15 | **Kota_soka**: Fallow Deer (R) | **SirenElips**: Fly-A-Pet Potion ×4 |
-| 00:15 | **lowarshiwlc**: Reindeer Dragon ×16 | **TurningToYou**: Ride-A-Pet Potion ×4 |
-| 00:11 | **unofficialpaper**: Halloween Slime Mega Neon Paint, Crimson Cape (N), Onza (N), Purrowl, Ginger Cat, Orca | **lxHatsunexl**: Candyfloss Mega Neon Paint |
-| 00:11 | **vxm4rz**: Chihuahua (N) | **FORSHADOWSKU**: Unicorn |
-| 00:11 | **vanillybunni**: Cryptid (FR) | **kqiluviee**: Cow (R), Cabbit (R), 2022 Birthday Party Hat |
-| 00:11 | **aqngevl**: Arctic Fox (NFR) | **iiSimplyxSkyexx**: Unicorn Horn |
-| 00:11 | **Angel816288**: Shark (NFR), Pet Handler Pro Certificate, Ride-A-Pet Potion | **K1tt3n00**: Halloween Evil Dachshund (MFR) |
+| 00:26 | **Kali_girl790**: Ride-A-Pet Potion ×9 | **Kipperlekangaroo**: Panda (R), Lamb (R), Puffer Fish ×2, Sushi Penguin, Black Springer Spaniel ×2, Brown Springer Spaniel ×2 |
+| 00:26 | **HappyDad786**: Crow (FR), Parrot (FR) | **mamadmasa010**: Parrot (NFR) |
+| 00:26 | **kylebarcebas1**: Chicken Hat ×2, Blue Cat Ear Headphones | **PrincezzNatty**: Ride-A-Pet Potion ×2 |
+| 00:26 | **fresas7261**: Arctic Dusk Dragon (FR) | **Ryukyu7336**: Christmas Pudding Pup |
+| 00:26 | **KatarinabluuYuJimin**: Strawberry Hatchlings, Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate | **1cb_z**: Candicorn |
+| 00:26 | **Bluetikto_k**: Siamese Cat, Cupid Dragon (NFR) | **cherrymoon4441**: Siamese Cat (N) |
+| 00:26 | **irusik_rbx0**: Paint Sealer ×8 | **altothirdacc**: Frog (R) |
+| 00:26 | **seongjohanJ**: Strawberry Hatchlings | **Popopipila1**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 |
+| 00:26 | **alles_sammy123**: Strawberry Hatchlings | **Popopipila1**: Ride-A-Pet Potion ×10 |
+| 00:26 | **Kxxr9**: Cow (MFR), Crow, Dalmatian (FR) ×2, Flaming Fox ×3 | **BR4Y4N1027**: Owl (NFR) |
+| 00:26 | **0021xv**: Albino Monkey (R) | **milenapaola2011**: Jester Dragon (NFR) |
+| 00:26 | **elbrens001**: Turtle (FR), Ride-A-Pet Potion | **Jorge4985**: Monkey King (FR) |
+| 00:26 | **james342121**: Ride-A-Pet Potion | **Chicken_Drumsticksss**: Crystal Egg ×18 |
+| 00:26 | **no_xwifi1**: Crystal Egg ×18 | **james342121**: Ride-A-Pet Potion |
+| 00:26 | **ToxicwrIdx**: Crystal Egg ×18 | **james342121**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
