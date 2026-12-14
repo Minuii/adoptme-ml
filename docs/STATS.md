@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 01:41 UTC by the scrape workflow._
+_Updated 2026-12-14 01:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 01:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 57,128 | 2026-12-14T01:40 |
-| elve | 34 | 65,066 | 2026-12-14T01:40 |
+| amvgg | 34 | 57,277 | 2026-12-14T01:45 |
+| elve | 34 | 65,103 | 2026-12-14T01:46 |
 
-## AMVGG completed trades: 162,013 total
+## AMVGG completed trades: 162,018 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 346 |
+| 2026-12-14 | 351 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,6 +39,11 @@ _Updated 2026-12-14 01:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:45 | **Laktozik1**: Christmas Pudding Pup (R), Glormy Leo (FR), Happy Clam | **BverlyBlue**: Fly-A-Pet Potion ×6 |
+| 01:45 | **BverlyBlue**: Fly-A-Pet Potion ×5 | **donnotinteract**: Tortoiseshell Guinea Pig |
+| 01:45 | **toxicdude32546**: Giraffe (FR), Cow (FR) ×2, Ride-A-Pet Potion ×5 | **em0ollie**: Frost Dragon (NFR) |
+| 01:45 | **zxl0106**: Cow (FR), Ride-A-Pet Potion ×7 | **toxicdude32546**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:45 | **Matthewbl09**: Ram, Black Panther (R), Pupcake | **baconboykindly**: Haetyphoon (FR) |
 | 01:40 | **Alissa_lovely90**: Christmas Pudding Pup (MFR), Rain Boots | **sweetx_Loveletter**: Harp Seal (MR), Amami Rabbit (MR), Water Rabbit (M), Pancake Stack, Spring Bunny Nose |
 | 01:40 | **zxl0106**: Cow (FR) | **Diablita_kunxd20**: Turtle (FR), Ride-A-Pet Potion ×9 |
 | 01:40 | **liivv_67**: Strawberry Hatchlings (N), Strawberry Hatchlings (NR) ×2, Strawberry Hatchlings (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **NathanPlayz83**: Strawberry Hatchlings (MFR) |
@@ -49,11 +54,6 @@ _Updated 2026-12-14 01:41 UTC by the scrape workflow._
 | 01:40 | **Rams87851237**: Fairy Bat Dragon (MFR) ×2, Copycat | **flwuent**: Goose (MFR) |
 | 01:40 | **RoseHibiscus182**: Candicorn (NFR) | **deadpo0l293**: Munchkin Cat (NFR), Bunny Swirl (M) |
 | 01:40 | **skittlespopakeklinoo**: Cryptid, Mini Pig (R), Fallow Deer (FR) | **danicraxke**: Crow (FR) |
-| 01:40 | **silenceddfeelings**: Arctic Dusk Dragon (MFR) | **Vampxx2449**: Winged Tiger (NFR) |
-| 01:40 | **spirifli**: Reindeer Dragon (N) | **hesaidimherr**: Reindeer Dragon, Ride-A-Pet Potion |
-| 01:40 | **cadybug08**: Jester Dragon (NFR), Tanuki (MR) | **the_genius14**: Scarebear (MFR) |
-| 01:40 | **Angel816288**: Fly-A-Pet Potion, Pet Handler Pro Certificate, Reindeer Dragon ×2 | **L_person21**: Phoenix (N) |
-| 01:40 | **zMaryanaGODz**: Butter Knife | **gh0steddsoull**: Magic House Door |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
