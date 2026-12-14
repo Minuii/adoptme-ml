@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 01:31 UTC by the scrape workflow._
+_Updated 2026-12-14 01:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 01:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 56,787 | 2026-12-14T01:30 |
-| elve | 34 | 64,512 | 2026-12-14T01:30 |
+| amvgg | 34 | 57,128 | 2026-12-14T01:40 |
+| elve | 34 | 65,066 | 2026-12-14T01:40 |
 
-## AMVGG completed trades: 161,968 total
+## AMVGG completed trades: 162,013 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 301 |
+| 2026-12-14 | 346 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 01:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:30 | **Samqui2010**: Crystal Egg ×18 | **Polufabrikatik_465**: Ride-A-Pet Potion |
-| 01:30 | **restfulll0ve**: Kitty Bat ×4 | **Vacia_m78**: Fly-A-Pet Potion |
-| 01:30 | **YTKA_StrayKids**: Diamond Dragon (R) | **xaoichaanx**: Diamond Griffin, Alicorn ×2, Huntsman Robin, Stray Cat Dragon, Blue Whale |
-| 01:30 | **hollywoodwow1**: Pink Cat (MFR), Wood Pigeon (MFR) | **The1AndOnlyClyde**: Emperor Gorilla (MFR) |
-| 01:30 | **AltCristinaCuba29**: Reindeer Dragon ×17, Reindeer Dragon (N) | **Magiccandywith12**: Tiny Wings |
-| 01:30 | **Mmkayy_byee**: Cryptid (NFR), Rainbow Maker ×2, 2022 Birthday Cake ×2, Unicorn Horn ×2, Halo, Tiny Wings, Spring Bunny Nose, Strawberry Hatchlings (N), Latte Kitsune (NFR), Latte Kitsune (N), Amami Rabbit (M), Reindeer Dragon (M) | **Softbunnyluvzmami**: Giant Panda (NFR) |
-| 01:30 | **carolzinhac2009**: Kangaroo (FR) | **Dalduka**: Ride-A-Pet Potion ×18 |
-| 01:30 | **Thesheeeeesh_god**: Pig (NFR) | **Dolores_Chevre**: Siamese Cat |
-| 01:30 | **mihsa42tr1**: Ezo Flying Squirrel (N) ×4 | **plahbaba**: Ride-A-Pet Potion |
-| 01:30 | **V1kx_12**: Oakee (N), Jacobin Pigeon (N), Clockwork Mouse (M), Caramelgeist (N) | **mihsa42tr1**: Ride-A-Pet Potion |
-| 01:30 | **elproXD_7v7**: Chihuahua ×10 | **Thesheeeeesh_god**: Fly-A-Pet Potion |
-| 01:30 | **PandaL0St0rmyV**: Royal Palace Spaniel | **likecutie23**: Harvest Truck |
-| 01:30 | **the3reveng**: Ride-A-Pet Potion | **nayenrs**: Reindeer Dragon ×4, Rice Cake Rabbit, Gingerbread Mouse |
-| 01:30 | **n3urix**: Strawberry Hatchlings, Moon Egg | **Aubrey_Prism851**: Reindeer Dragon (M) |
-| 01:30 | **qlltm**: Goose (NFR), 2022 Birthday Cupcake Shoes, 2022 Birthday Confetti Cannon, Fly-A-Pet Potion | **deprssdgirls**: Mini Pig (FR), Rainbow Maker, Unicorn Horn |
+| 01:40 | **Alissa_lovely90**: Christmas Pudding Pup (MFR), Rain Boots | **sweetx_Loveletter**: Harp Seal (MR), Amami Rabbit (MR), Water Rabbit (M), Pancake Stack, Spring Bunny Nose |
+| 01:40 | **zxl0106**: Cow (FR) | **Diablita_kunxd20**: Turtle (FR), Ride-A-Pet Potion ×9 |
+| 01:40 | **liivv_67**: Strawberry Hatchlings (N), Strawberry Hatchlings (NR) ×2, Strawberry Hatchlings (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **NathanPlayz83**: Strawberry Hatchlings (MFR) |
+| 01:40 | **questgold121**: Albino Monkey | **rainbown758**: Ride-A-Pet Potion ×12 |
+| 01:40 | **pennychan2010**: Island Tarsier (M) | **rainbown758**: Ride-A-Pet Potion |
+| 01:40 | **XBlaze777_x**: Solaris (N) | **zerotogoodpetsadm**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 01:40 | **Aikoluuv**: Chocolate Dutch Guinea Pig (MFR) | **EmmaFlame548**: Unicorn (MFR), Strawberry Tortle |
+| 01:40 | **Rams87851237**: Fairy Bat Dragon (MFR) ×2, Copycat | **flwuent**: Goose (MFR) |
+| 01:40 | **RoseHibiscus182**: Candicorn (NFR) | **deadpo0l293**: Munchkin Cat (NFR), Bunny Swirl (M) |
+| 01:40 | **skittlespopakeklinoo**: Cryptid, Mini Pig (R), Fallow Deer (FR) | **danicraxke**: Crow (FR) |
+| 01:40 | **silenceddfeelings**: Arctic Dusk Dragon (MFR) | **Vampxx2449**: Winged Tiger (NFR) |
+| 01:40 | **spirifli**: Reindeer Dragon (N) | **hesaidimherr**: Reindeer Dragon, Ride-A-Pet Potion |
+| 01:40 | **cadybug08**: Jester Dragon (NFR), Tanuki (MR) | **the_genius14**: Scarebear (MFR) |
+| 01:40 | **Angel816288**: Fly-A-Pet Potion, Pet Handler Pro Certificate, Reindeer Dragon ×2 | **L_person21**: Phoenix (N) |
+| 01:40 | **zMaryanaGODz**: Butter Knife | **gh0steddsoull**: Magic House Door |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
