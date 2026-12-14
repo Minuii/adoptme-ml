@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 09:01 UTC by the scrape workflow._
+_Updated 2026-12-14 09:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 09:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 71,791 | 2026-12-14T09:00 |
-| elve | 34 | 81,249 | 2026-12-14T09:01 |
+| amvgg | 34 | 72,078 | 2026-12-14T09:11 |
+| elve | 34 | 81,760 | 2026-12-14T09:10 |
 
-## AMVGG completed trades: 163,216 total
+## AMVGG completed trades: 163,245 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 1,549 |
+| 2026-12-14 | 1,578 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 09:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:55 | **Meiilia5**: Reindeer Dragon ×10 | **smoothlike_butter234**: Fly-A-Pet Potion |
-| 08:55 | **sheepwoman128**: Panda, Octopus | **LUVS3MELON**: Husky (R) |
-| 08:55 | **DecadesFlies**: Triceratops | **cjrna**: Crystal Egg ×2 |
-| 08:55 | **gyov_2008**: Reindeer Dragon ×15 | **werreriss0**: Ride-A-Pet Potion ×3 |
-| 08:55 | **rrnmaaaa**: Ride-A-Pet Potion ×6, Winter Deer Family Sticker | **Emidance14**: Ice Cream Cone Hat |
-| 08:55 | **killerman_xd1**: Reindeer Dragon ×10 | **Fghxddjj**: Fly-A-Pet Potion |
-| 08:55 | **GenePool0808**: Chocolate Chip Bat Dragon (FR), Goose (FR), Sugar Glider (R), Arctic Fox (R), Stray Cat Dragon (M), Wolf (R), Chihuahua, Tarsier, Mrs. Whiskerpips (N), Rainbow Stroller | **i6so1**: Giant Panda (FR) |
-| 08:55 | **tortik_milka123**: Albino Monkey (FR), Golden Penguin (FR), Strawberry Hatchlings | **Mer52771**: Turtle (FR) |
-| 08:55 | **TheresaBrewer8039**: Reindeer Dragon ×12 | **polinalollipolly**: Fly-A-Pet Potion |
-| 08:55 | **pearlssslovesyousss**: Burger Bear | **Dayachan10**: Reindeer Dragon |
-| 08:55 | **lowarshiwlc**: Reindeer Dragon ×8 | **hdudfnfi**: Ride-A-Pet Potion ×2 |
-| 08:55 | **TheresaBrewer8039**: Reindeer Dragon ×6 | **rainbowlilo1**: Ride-A-Pet Potion |
-| 08:55 | **10maya_140311**: Goat (R), Spring Bunny Hood, Unicorn Backpack, Modern Mansion, Liger (M) | **XAxelX88**: Brown Springer Spaniel (MFR) |
-| 08:51 | **STAR_JAYN**: Goldhorn (MFR), Diamond Hamster (MFR), Chocolate Dutch Guinea Pig (M) | **IamCool123Andunot**: Fallow Deer (MFR) |
-| 08:51 | **maplesinautumn**: Ride-A-Pet Potion ×3 | **TheresaBrewer8039**: Reindeer Dragon ×18 |
+| 09:11 | **H08ni**: Shadow Dragon (FR) | **angela9991e**: Frost Dragon (FR) ×2, Christmas Pudding Pup (R), Spring Bunny Hood, Dire Wolf (MR), Clownfish (MR), Leopard Cat (MR), Sneak Weasel (MR), Kitsune (NFR) |
+| 09:11 | **sveonghyeon**: Reindeer Dragon ×18 | **XeaMocha**: Copycat |
+| 09:11 | **dayn_okda12**: Fly-A-Pet Potion, Ride-A-Pet Potion | **TheresaBrewer8039**: Reindeer Dragon ×15 |
+| 09:11 | **anihao17**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×12 | **Dino4ka_56**: Turtle (FR) |
+| 09:11 | **TMDung20**: Cow (FR) | **Midnight_Voidz**: Kangaroo (NFR) |
+| 09:11 | **Materi_teresa**: Fly-A-Pet Potion | **vincecarlthe1**: Pet Handler Pro Certificate |
+| 09:11 | **sjskbdbsnsks**: Goose (FR), Toaster Hat, Castle Hermit Crab (M), Copycat (R) ×2, Kiwi (N) | **sofa_233408**: Rainbow Maker |
+| 09:11 | **euyd0**: Burger Bear (N) | **Bunny_189659**: Ride-A-Pet Potion ×2 |
+| 09:11 | **DioBrando_pidr**: Fly-A-Pet Potion ×10 | **masnakatygali**: Kangaroo (FR) |
+| 09:11 | **fashiongirl_2013**: Reindeer Dragon ×9 | **MINEGOD15**: Lava Dragon |
+| 09:11 | **UwUCrazy_Vasiliska**: Fairy Bat Dragon (FR), Pet Handler Pro Certificate ×2 | **fens46cdw**: Strawberry Hatchlings (FR), Strawberry Hatchlings ×2 |
+| 09:11 | **hieverithingm**: Phantom Dragon (R), Water Opossum (N) | **FRIK_RR**: Skelicorn (MFR) |
+| 09:11 | **aestethic_boba12**: Owl (FR) | **Fantastyyyyyy**: Dalmatian (FR), Mini Pig (FR), Cabbit (FR), Kangaroo (FR), Shark Puppy (R) ×2, Arctic Fox ×2, Shiver Wolf (N), Chihuahua (N), Chef Hat, Cotton Candy Hat, Snowball Pug, Bunny Swirl, Maine Coon, Dire Wolf, Reindeer Dragon, Back Taco |
+| 09:11 | **CatNano1**: Ride-A-Pet Potion ×2, Therapy Dog | **FRIK_RR**: Alley Cat |
+| 09:11 | **gggpppgggppp1**: Ride-A-Pet Potion | **Patrizia_31**: Pupcicle ×3 |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
