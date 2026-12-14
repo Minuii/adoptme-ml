@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 10:16 UTC by the scrape workflow._
+_Updated 2026-12-14 10:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 10:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 74,181 | 2026-12-14T10:15 |
-| elve | 34 | 83,858 | 2026-12-14T10:16 |
+| amvgg | 34 | 74,518 | 2026-12-14T10:26 |
+| elve | 34 | 84,282 | 2026-12-14T10:25 |
 
-## AMVGG completed trades: 163,446 total
+## AMVGG completed trades: 163,477 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 1,779 |
+| 2026-12-14 | 1,810 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 10:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:15 | **CatNano1**: Lion Cub | **balance_ll**: Wolf (MFR) |
-| 10:15 | **dammam_1234**: Ice Cream Hermit Crab (NR), Frost Fury (FR) | **FlickCod32015**: Thunderfisher (M) ×18 |
-| 10:15 | **Lara_scof**: Evil Unicorn (FR) ×2, Turtle (NFR), Turtle (FR) | **sonyaxxvc**: Frost Dragon (FR), Ride-A-Pet Potion ×4 |
-| 10:15 | **Danielereydelmundo**: Tiny Wings | **aestethic_boba12**: Banana Hat, Jeff's Nametag, Chef Hat, Burger Boots, Aviator Hat, Cotton Candy Hat, Tutu, Strawberry Shortcake Bow, Back Taco, Heart Bow, White Chef Hat, Eaten Donut |
-| 10:15 | **Gcbrielxz**: Haetae (FR), Pink Cat Ear Headphones | **eggnog1717**: Munchkin Cat (MFR), Snow Monkey (MFR) |
-| 10:15 | **dzunkl**: Ezo Flying Squirrel (N), Reindeer Dragon, Slug (N) | **Lia051013_alt**: Ride-A-Pet Potion |
-| 10:15 | **altothirdacc**: Pangolin (M) | **irusik_rbx0**: Paint Sealer ×10 |
-| 10:15 | **0912x09**: Crystal Egg ×18 | **Broccolinicat**: Ride-A-Pet Potion |
-| 10:15 | **limesparklingwater2**: Moon Rabbit (M) | **blushiibuns**: Strawberry Tortle |
-| 10:15 | **fyffddt5**: Dumpling Friend Hat | **chlo333_alt**: Bat Wings |
-| 10:15 | **cottoncandyhair2019**: Rainbow Maker, Snow Monkey (MFR), Flamingo (R), Crocodile (R), 2022 Birthday Cake, Ride-A-Pet Potion ×3 | **L3yxa1**: Border Collie (MFR) |
-| 10:15 | **Lerahkats**: Turtle (FR), Phantom Dragon (FR) ×2, Lava Dragon (FR), Arctic Dusk Dragon (NFR), Zombie Buffalo (FR), S'mores Raccoon (N) ×2, Burger Bear (N) | **sigmaizzmailovvvv2**: Hedgehog (FR) |
-| 10:15 | **Urpookie_Ria**: Fairy Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Candicorn | **n1ght_bvg**: Rainbow Maker |
-| 10:15 | **Koshka_unicore**: Ride-A-Pet Potion | **Pantera1kool**: Alien Eyes Hat |
-| 10:11 | **xqeekz**: Gecko Ducky ×18 | **tw1nkle3788**: Gemstone Egg |
+| 10:26 | **nikitaloooll7**: Hopbop (M) | **h4_cd**: Ride-A-Pet Potion |
+| 10:26 | **RukkaaStore**: Fly-A-Pet Potion ×2, Reindeer Dragon ×16 | **Komo4ek_IIIePsTu**: Strawberry Hatchlings |
+| 10:26 | **gillyunicorngile**: Peppermint Penguin (FR), Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **jimni13300**: Cow (FR) |
+| 10:26 | **carlkilling**: Pet Handler Pro Certificate | **chhgjgfsd**: Fly-A-Pet Potion |
+| 10:26 | **Gxnein**: Christmas Pudding Pup (NR) | **Sirswagalishsus**: Unicorn (MR), Pet Handler Pro Certificate |
+| 10:26 | **Elite_Sana**: Angus Cow (N), Merhorse (NF) | **Lucky_princses**: Ride-A-Pet Potion |
+| 10:26 | **lily_228w**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **Lim_Mellon**: Lava Wolf (NFR) |
+| 10:26 | **UltralogangamesHQ**: Reindeer Dragon ×7 | **chhgjgfsd**: Ride-A-Pet Potion |
+| 10:21 | **8enjineji**: Flash Weasel (MFR) | **misterbunn98**: Chocolate Chip Bat Dragon (FR) |
+| 10:21 | **Feni_doberkon**: Haetae | **reivcxza**: Cryptid (FR), Bush Elephant (R), Werewolf (R), Propeller Hat |
+| 10:21 | **mikasa09001**: Mrs. Whiskerpips (M) | **Anar45678**: Snow Owl (FR) |
+| 10:21 | **Whitemen5323**: Munchkin Cat (NR), Copycat | **bYtSeNb**: Cow (FR) |
+| 10:21 | **dethxhellgrl**: Ride-A-Pet Potion | **HangManHannah98**: Retired Egg ×18 |
+| 10:21 | **WeirdKage**: Ride-A-Pet Potion | **valeriana0707072**: Reindeer Dragon ×7 |
+| 10:21 | **Ninetales138**: Reindeer Dragon ×2, Black Rhino (N), Mexican Wolf (N), Kakapo (N) ×2 | **lkmsdfw**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
