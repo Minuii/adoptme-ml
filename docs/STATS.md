@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 13:31 UTC by the scrape workflow._
+_Updated 2026-12-14 13:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 13:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 80,571 | 2026-12-14T13:30 |
-| elve | 34 | 91,307 | 2026-12-14T13:30 |
+| amvgg | 34 | 80,876 | 2026-12-14T13:40 |
+| elve | 34 | 91,927 | 2026-12-14T13:40 |
 
-## AMVGG completed trades: 164,094 total
+## AMVGG completed trades: 164,123 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 2,427 |
+| 2026-12-14 | 2,456 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 13:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:30 | **mrBakum1**: Maine Coon (M) | **3Zlata7_eggs3**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 13:25 | **callocat06**: Pig (R) | **poke_balz**: Hippo (MFR) |
-| 13:25 | **Sksisisisiskskjssja**: Lava Wolf (R), Halloween Black Mummy Cat (N), Blossom Snake | **XARYCHIOSI**: Fly-A-Pet Potion |
-| 13:25 | **yeetimaheadout7**: Giant Panda (FR), Candicorn (FR), Cow (FR), Polar Bear (FR), Brown Bear (FR), Ride-A-Pet Potion | **8Katya_kat**: Owl (FR) |
-| 13:25 | **DoenerKebab_Absalam**: Strawberry Hatchlings (R), Turtle (FR) | **XARYCHIOSI**: Cow (FR) |
-| 13:25 | **iamnoonetobehere**: Ride-A-Pet Potion ×6, Amami Rabbit (NR), Fly-A-Pet Potion, Water Rabbit (N) | **L3yxa1**: Crocodile (R) |
-| 13:25 | **Aplicator312**: Cow (R), Candyfloss Chick (R), Gargoyle (MFR), Alicorn (MFR), Candicorn, Golden Tortoise Beetle (MR), Golden Unicorn (MFR), Squid (MFR), Fire Foal (M), Pig (FR) | **wwxhss**: Haetae (FR) |
-| 13:25 | **ff_lysmqww**: Cow (FR) | **Bachira09021**: Cabbit (R) |
-| 13:25 | **Ilikefoppa**: Fairy Bat Dragon (R), Copycat (R), Slimingo (MR), Santa Hat, Elf Hat, Fly-A-Pet Potion | **utyryuto**: Strawberry Shortcake Bat Dragon (FR) |
-| 13:25 | **lonelynymous**: Zombie Wolf (MFR) | **PhoenixEpic85**: Solaris (N) ×2 |
-| 13:25 | **MckenziePlayzRobloXD**: Snow Owl (R) | **UltralogangamesHQ**: Reindeer Dragon ×9 |
-| 13:25 | **l1ngenrr**: Chihuahua ×4, Pupcicle | **xcamillaomax**: Chihuahua (N) |
-| 13:25 | **riley_gamer12389**: Fly-A-Pet Potion, Beluga Whale (N) | **Meiilia5**: Reindeer Dragon ×10 |
-| 13:25 | **merchanteastph**: Fly-A-Pet Potion ×3 | **0mimiberry**: Phoenix (NFR) |
-| 13:25 | **Ashley_wastaken246**: Reindeer Dragon ×4, Classic Trade Stand | **ilona_SHIPER1**: Reindeer Dragon (N) |
+| 13:35 | **Jhonnito1979**: Jellyfish (R), Sushi Penguin (N) | **Swaga1945**: Crocodile (FR) |
+| 13:35 | **ysaazik_0**: Rainbow Maker ×2, Shark Puppy (NFR), Border Collie (R), Majestic Pony (NR), Owlbear (FR), Green Butterfly (NFR) | **dar7401611**: Cryptid (NFR) |
+| 13:35 | **Adoptmestocks3000**: Arctic Fox (R) | **Harukill0**: Fallow Deer (FR), Ermine (R), Ride-A-Pet Potion ×2 |
+| 13:35 | **vlados_krash**: Arctic Reindeer (FR) | **domxlcqz**: Turtle (FR) ×2 |
+| 13:35 | **growagaeden54**: Tealwood Monster (M), Stitches (M), Clockwork Mouse (M), Teddy Bear Friend (M) | **asia2023k**: Pet Handler Pro Certificate |
+| 13:35 | **08catman07**: Ride-A-Pet Potion ×12 | **Bits_rbx**: Jousting Horse (NFR) |
+| 13:35 | **FlickCod32015**: Reindeer Dragon ×12 | **plsjbiis**: Ride-A-Pet Potion ×2 |
+| 13:35 | **RegularGateway3351**: Starfish, Corgi, Toxic Kaijunior, Reindeer Dragon, Gibbon, Zeopod, Camel ×2, Wren, Mahi Mahi, Muskrat, Princess Mare, Possum, Blue Butterfly, Pinkypillar, Island Tarsier, Fairytale Egg ×2 | **plsjbiis**: Ride-A-Pet Potion |
+| 13:35 | **Tuuu_Madreee2**: Kangaroo (FR) ×7, Kangaroo (R) | **cxar_25**: Crow (FR) |
+| 13:35 | **Elite_Sana**: Ghost (N) ×4, California Condor (N), Poodle (N) | **Fiat_ouo**: Ride-A-Pet Potion |
+| 13:35 | **0xqsl**: Snow Owl, Reindeer Dragon | **Fiat_ouo**: Ride-A-Pet Potion |
+| 13:35 | **Phylantis**: Leviathan | **glittercoveredcutie**: Pirate Ship House |
+| 13:35 | **beatsvic**: Hare (MFR), Gaelic Fae (MFR), Super Saru (MFR), Royal Palace Spaniel (MFR) | **Vqmpstqrry**: Caelum Cervi (MFR) |
+| 13:35 | **noob1962963**: Fly-A-Pet Potion, Ride-A-Pet Potion, Reindeer Dragon ×16 | **Joshua19620**: Reindeer Dragon (M) |
+| 13:35 | **BarrettVintage**: Ride-A-Pet Potion ×9 | **FiresMiress**: Moonbeam Peacock |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
