@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 05:46 UTC by the scrape workflow._
+_Updated 2026-12-14 05:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 05:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 65,532 | 2026-12-14T05:45 |
-| elve | 34 | 74,398 | 2026-12-14T05:46 |
+| amvgg | 34 | 65,828 | 2026-12-14T05:55 |
+| elve | 34 | 74,840 | 2026-12-14T05:55 |
 
-## AMVGG completed trades: 162,689 total
+## AMVGG completed trades: 162,706 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 1,022 |
+| 2026-12-14 | 1,039 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 05:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:45 | **salememitskiano**: Ride-A-Pet Potion ×2, Water Rabbit | **tonysciela**: Butter Knife, Cotton Candy Hat, Bready Necklace |
-| 05:45 | **hell00kittyy0000**: Dragonfruit Fox (MFR), Chocolate Dutch Guinea Pig (M), Panda (MFR) | **Cinzsins**: Mule (MFR), Tree Kangaroo (MFR) |
-| 05:45 | **superbubblelin**: Crow (MFR), Spring Bunny Hood | **Angelbruh701**: Bat Dragon (FR), Crow (FR), Strawberry Shortcake Bat Dragon (FR) |
-| 05:45 | **meliodas123e0e**: Aurora Fox (FR) | **Xxxxashhhh**: Pet Handler Pro Certificate ×2, Ride-A-Pet Potion |
-| 05:45 | **Zenukasa**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
-| 05:45 | **BOMBOCLOTER**: Ride-A-Pet Potion ×2 | **Mehmnfrhhjik**: Reindeer Dragon ×5 |
-| 05:40 | **Enot_elicei**: Frostbite Cub (FR), Pupcicle (FR) | **Kouvrq8**: Sandwich Hat |
-| 05:40 | **Al3x0_JJ**: Alpaca, Snow Monkey, Meerkat, Lion Cub, Polar Bear, Spring Bunny Nose, Banana Hat, Chocolate Dutch Guinea Pig | **rainnbow2013**: Dalmatian (FR) |
-| 05:40 | **sam204058**: Robo Dog (NFR) | **Xxsunflower_watherxX**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 05:40 | **kiwipoq**: Cattuccino (MFR), Sloth (MFR), Ezo Flying Squirrel (MFR), Strawberry Hatchlings | **xXDestroyerCatXx**: 2022 Birthday Party Hat |
-| 05:40 | **2i2al**: Ride-A-Pet Potion | **jakethenoob009**: Reindeer Dragon ×7 |
-| 05:40 | **YerlyDiSar45**: Reindeer Dragon ×4 | **7hualian**: Dragonfruit Fox |
-| 05:40 | **YerlyDiSar45**: Pet Handler Pro Certificate | **7hualian**: Ride-A-Pet Potion ×2 |
-| 05:40 | **gggpppgggppp1**: Pet Handler Pro Certificate | **Xanqda**: Ride-A-Pet Potion ×2 |
-| 05:40 | **is_Hector**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Pet Handler Pro Certificate | **Sharkie0020**: Frost Fury (FR) |
+| 05:55 | **krxadm3**: Crystal Egg ×18 | **r4d14nt_lov3**: Ride-A-Pet Potion |
+| 05:55 | **AkylaOvO**: Strawberry Hatchlings, Pom Pom Lemming | **lqsvrz**: Frostbite Bear (R) |
+| 05:51 | **kassieluvsyou3**: Cabbit (R), Pom Pom Lemming (M), Pink Designer Backpack | **mellmellodyy**: Kangaroo (NFR) |
+| 05:51 | **GH0STLYF34R**: Christmas Pudding Pup (MFR), Turtle (NFR), Matcha Cat | **DES1R333333**: Cryptid (FR) |
+| 05:51 | **aliyacoolgirl09**: Fly-A-Pet Potion | **Phoenix_Goddess0**: Reindeer Dragon ×9 |
+| 05:51 | **9ncha**: Scarlet Butterfly (MFR) | **RealVeronnisaa**: Ride-A-Pet Potion ×8 |
+| 05:51 | **kiwipoq**: French Bulldog (NFR), Cheetah (NFR), 2021 Uplift Butterfly (MFR), Red Dutch Guinea Pig, Ride-A-Pet Potion | **manucraftyt01tina**: Turtle (FR) |
+| 05:51 | **LORDZ_999**: Flaming Fox (MFR) | **kiwipoq**: Aestus (MFR) |
+| 05:51 | **limesparklingwater2**: Cake Friend (MFR) | **pink_milk216**: Strawberry Tortle |
+| 05:51 | **dajkeliop**: Kangaroo (FR) ×2, Kangaroo, Ride-A-Pet Potion ×9 | **dababis35**: Cow (NFR) |
+| 05:51 | **Lunathegreek**: Ride-A-Pet Potion, Otter | **PixiePawsTrade**: Reindeer Dragon ×6 |
+| 05:51 | **UnLego_Inocente**: Glyptodon Ducky, Samoyed, Tarantula | **hades190811**: Momma Moose |
+| 05:51 | **Sirswagalishsus**: Turtle (R), Ride-A-Pet Potion | **Liksi0101**: Arctic Fox (FR), Christmas Pudding Pup (NFR) |
+| 05:51 | **CCCP_Original**: Ride-A-Pet Potion ×3 | **kiranasablitaxx**: Alley Cat (R) |
+| 05:51 | **TwelpREAL**: Giant Anteater (MFR), 2022 Birthday Party Hat, Tiny Wings | **Tiipawz**: Sea Slug (MFR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
