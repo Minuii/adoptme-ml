@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 17:31 UTC by the scrape workflow._
+_Updated 2026-12-14 17:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 17:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 88,926 | 2026-12-14T17:30 |
-| elve | 34 | 101,343 | 2026-12-14T17:30 |
+| amvgg | 34 | 89,318 | 2026-12-14T17:40 |
+| elve | 34 | 101,939 | 2026-12-14T17:40 |
 
-## AMVGG completed trades: 165,199 total
+## AMVGG completed trades: 165,246 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 3,532 |
+| 2026-12-14 | 3,579 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 17:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:30 | **silencedsweet**: Black Moon Bear (NR), Clockwork Mouse (M) | **lena_ollaaa**: Ride-A-Pet Potion |
-| 17:30 | **Flower_FloriXx**: Pig (FR), Green Amazon (MFR), Crow (FR) | **ANDY_245780**: Parrot (FR), Ride-A-Pet Potion ×2 |
-| 17:30 | **Yobroyooosh**: Goose (FR), Goose | **Iittlx**: Cow (FR) ×2, Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×2 |
-| 17:30 | **Victorchan123**: Ride-A-Pet Potion ×2 | **JakeBoyzz3**: Reindeer Dragon ×12 |
-| 17:30 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **JJ_2coo1**: Ride-A-Pet Potion |
-| 17:30 | **marimiels**: Mini Pig (FR), Goose (R), Ride-A-Pet Potion ×2 | **Traderieeeeeeeee1**: Cryptid (FR) |
-| 17:30 | **CoolSomeboy38**: Reindeer Dragon ×6 | **Musthaves14**: Ride-A-Pet Potion |
-| 17:30 | **EHSTASAMKAS**: Halo, Frost Fury (FR) | **Scphiaaxbxdcr**: Cabbit (FR) |
-| 17:30 | **amvggtradesxniz**: Ice Cream Hermit Crab (MFR) | **ryugdt10a4**: Snow Monkey (MFR) |
-| 17:30 | **Pi5okhhcv**: Reindeer Dragon ×6 | **keiiwwq**: Ride-A-Pet Potion |
-| 17:30 | **koto_roblou**: Phantom Dragon (NR) | **08catman07**: Candicorn |
-| 17:30 | **Krismasterdang**: Frost Dragon Backpack, Frost Dragon Collar, Frost Dragon Headband, Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2 | **ew_darsky**: Frost Dragon (FR) |
-| 17:30 | **murshroom6**: Turtle (FR) | **Itz_irchik2**: Fly-A-Pet Potion ×13 |
-| 17:30 | **sharmine_langs**: Ride-A-Pet Potion ×2 | **lQw0kss**: Reindeer Dragon ×9 |
-| 17:30 | **cocos90400**: Eggnog Dog, Ermine ×2 | **lQw0kss**: Hooray |
+| 17:40 | **Ryoichi_07**: Chocolate Dutch Guinea Pig (MFR) | **Aimeeluvhxme**: Giant Anteater (NFR) |
+| 17:40 | **mia123alic**: Pet Handler Pro Certificate | **ImBrokee_0**: Kiwi Kiwi ×7 |
+| 17:40 | **viktoriapotrivay**: Chocolate Labrador (R), St Bernard, Pupcicle, Clumpty (N) | **ChangeHerWay**: Ride-A-Pet Potion |
+| 17:40 | **muniradypa**: Reindeer Dragon ×12 | **gimanhii**: Ride-A-Pet Potion ×2 |
+| 17:40 | **maryaltacc_02**: Ice Cream Heels, Ride-A-Pet Potion, Snowball Pet | **INyxzz**: Fly-A-Pet Potion |
+| 17:40 | **VictoriaMoon117**: Dragon (F), Clumpty (M) | **Slaystyl**: Ride-A-Pet Potion |
+| 17:40 | **kristi_matv2287**: Black-Footed Ferret (N), Thunderfisher (N), Caramelgeist (N), Donkey (N), Oakee (N) ×2, Tree Frog (N) ×2 | **ChangeHerWay**: Ride-A-Pet Potion |
+| 17:40 | **manzanin049**: Strawberry Shortcake Bat Dragon (FR) | **Alenkaa2021**: Cow (FR), Frost Fury (R) |
+| 17:40 | **Cowa_437**: Abyssinian Cat (M), Chick Hat, Shiba Inu (N), Dog (N) | **angelicdreamyv**: Ride-A-Pet Potion |
+| 17:40 | **choco_47k**: Quad Stroller, White Skateboard, Ride-A-Pet Potion, Chihuahua ×2 | **R1N4V1BES**: Pig |
+| 17:40 | **Skott165**: Chocolate Chip Bat Dragon (FR), Jellyfish (R) | **love_vbkfyc2**: Candyfloss Chick (FR), Siamese Cat (FR) |
+| 17:40 | **28dinorex23**: Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Goose (FR), Hot Doggo (FR), Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×2 | **0wzxc**: Parrot (FR) |
+| 17:40 | **Love_Girl01170**: Pet Handler Pro Certificate | **cutesoftbacongirl_8**: Chocolate Dutch Guinea Pig |
+| 17:40 | **Abdulazizm_2011**: Jester Dragon (NFR), Jousting Horse (NFR), Strawberry Hatchlings | **Maria_Azucar**: Strawberry Shortcake Bat Dragon (FR) |
+| 17:40 | **bIeedingmedry**: Hare (MFR) | **amvggacc33**: Moose Calf (MFR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
