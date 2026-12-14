@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 05:41 UTC by the scrape workflow._
+_Updated 2026-12-14 05:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 05:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 65,394 | 2026-12-14T05:40 |
-| elve | 34 | 74,373 | 2026-12-14T05:40 |
+| amvgg | 34 | 65,532 | 2026-12-14T05:45 |
+| elve | 34 | 74,398 | 2026-12-14T05:46 |
 
-## AMVGG completed trades: 162,683 total
+## AMVGG completed trades: 162,689 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 1,016 |
+| 2026-12-14 | 1,022 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,6 +39,12 @@ _Updated 2026-12-14 05:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:45 | **salememitskiano**: Ride-A-Pet Potion ×2, Water Rabbit | **tonysciela**: Butter Knife, Cotton Candy Hat, Bready Necklace |
+| 05:45 | **hell00kittyy0000**: Dragonfruit Fox (MFR), Chocolate Dutch Guinea Pig (M), Panda (MFR) | **Cinzsins**: Mule (MFR), Tree Kangaroo (MFR) |
+| 05:45 | **superbubblelin**: Crow (MFR), Spring Bunny Hood | **Angelbruh701**: Bat Dragon (FR), Crow (FR), Strawberry Shortcake Bat Dragon (FR) |
+| 05:45 | **meliodas123e0e**: Aurora Fox (FR) | **Xxxxashhhh**: Pet Handler Pro Certificate ×2, Ride-A-Pet Potion |
+| 05:45 | **Zenukasa**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
+| 05:45 | **BOMBOCLOTER**: Ride-A-Pet Potion ×2 | **Mehmnfrhhjik**: Reindeer Dragon ×5 |
 | 05:40 | **Enot_elicei**: Frostbite Cub (FR), Pupcicle (FR) | **Kouvrq8**: Sandwich Hat |
 | 05:40 | **Al3x0_JJ**: Alpaca, Snow Monkey, Meerkat, Lion Cub, Polar Bear, Spring Bunny Nose, Banana Hat, Chocolate Dutch Guinea Pig | **rainnbow2013**: Dalmatian (FR) |
 | 05:40 | **sam204058**: Robo Dog (NFR) | **Xxsunflower_watherxX**: Fly-A-Pet Potion, Ride-A-Pet Potion |
@@ -48,12 +54,6 @@ _Updated 2026-12-14 05:41 UTC by the scrape workflow._
 | 05:40 | **YerlyDiSar45**: Pet Handler Pro Certificate | **7hualian**: Ride-A-Pet Potion ×2 |
 | 05:40 | **gggpppgggppp1**: Pet Handler Pro Certificate | **Xanqda**: Ride-A-Pet Potion ×2 |
 | 05:40 | **is_Hector**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Pet Handler Pro Certificate | **Sharkie0020**: Frost Fury (FR) |
-| 05:35 | **cristal282816**: Lion Cub, Fly-A-Pet Potion, Ride-A-Pet Potion | **0002000200021KIY4H**: Tiny Wings |
-| 05:35 | **AD0RBS_EMMY**: Sheeeeep (R), Burger Boots, Back Taco | **robloxer_3614**: Ride-A-Pet Potion ×5 |
-| 05:35 | **0912x09**: Crystal Egg ×18 | **r4d14nt_lov3**: Ride-A-Pet Potion |
-| 05:35 | **BR4Y4N1027**: Cow (NFR), Siamese Cat (FR), Turtle (FR), Munchkin Cat (R), Munchkin Cat | **leblancc99**: Giant Panda (R) |
-| 05:35 | **prettypink123a**: Fly-A-Pet Potion | **Lovely191981**: Ride-A-Pet Potion ×2 |
-| 05:35 | **Jadameigo**: Kangaroo (NFR) | **Lovely191981**: Cow (FR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
