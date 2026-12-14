@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 07:01 UTC by the scrape workflow._
+_Updated 2026-12-14 07:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 07:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 67,870 | 2026-12-14T07:00 |
-| elve | 34 | 77,005 | 2026-12-14T07:01 |
+| amvgg | 34 | 68,179 | 2026-12-14T07:11 |
+| elve | 34 | 77,490 | 2026-12-14T07:10 |
 
-## AMVGG completed trades: 162,898 total
+## AMVGG completed trades: 162,938 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 1,231 |
+| 2026-12-14 | 1,271 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 07:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:00 | **iaMatthieu1**: Parrot (FR), Shark (NFR) | **paldots123**: Arctic Reindeer (NFR), Cow (NFR) |
-| 07:00 | **nnsmq12**: Snow Monkey | **soisomin**: Fly-A-Pet Potion |
-| 07:00 | **Arsen92346**: Choco Penguin (F) | **FlickCod32015**: Reindeer Dragon ×2 |
-| 07:00 | **Mal_lyalyalya**: Fairy Bat Dragon (FR) | **EHSTASAMKAS**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion |
-| 07:00 | **Robloxiant3x7a4m9v**: Partridge (MFR) | **behwead**: Partridge ×18 |
-| 07:00 | **Thesheeeeesh_god**: Munchkin Cat, Turkey (R) | **histroniaa**: Jellyfish (FR) |
-| 07:00 | **deprssdgirls**: Tortoiseshell Guinea Pig (FR), Pancake Stack | **altscaruh**: Frostbite Cub (MR) |
-| 07:00 | **Aubrey_Prism851**: Ezo Flying Squirrel (N), Reindeer Dragon ×4 | **Seroton1n_x**: Strawberry Shortcake Ducky (M) |
-| 07:00 | **maplesinautumn**: Fly-A-Pet Potion | **FACTYOU_55**: Reindeer Dragon ×12 |
-| 07:00 | **Ilovebennetsd1c**: Ruddy Duck ×16, Glyptodon Ducky (N), Aztec Egg | **ADOPTME_TRADE596**: Catte ×2 |
-| 07:00 | **artemAGMKW777**: Reindeer Dragon, Purrowl, Snowshoe Hare (N) | **joustin_89224**: Ride-A-Pet Potion |
-| 07:00 | **ddggdjdjy**: Cabbit (R) | **V4mp_1respitt**: Chocolate Chip Bat Dragon (FR) |
-| 07:00 | **BLACK_LK11**: Pupcake (MR) | **Hmm_56**: Ghostly Cat (MFR) |
-| 07:00 | **noob1962963**: Reindeer Dragon (M), Fly-A-Pet Potion | **Alana2K201**: Strawberry Hatchlings (FR) |
-| 07:00 | **overdonebeast**: Giant Panda (R) | **Honey_Bee62782**: Chocolate Chip Bat Dragon (NFR), Mermicorn, Shiver Wolf (MFR), Castle Hermit Crab (MFR) |
+| 07:11 | **polinalollipolly**: Arctic Fox (R), Sugar Glider (R), Sheeeeep, Lava Dragon (R), Fly-A-Pet Potion | **flower_1851**: Arctic Reindeer (FR) |
+| 07:11 | **Fyoxdor_X**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion ×2 | **Boiledfoott**: Turtle (FR) |
+| 07:11 | **Dilara91004**: Teddy Bear Friend (M) | **daanz2**: Reindeer Dragon ×2 |
+| 07:11 | **kamyalt_1**: Hyena (R) | **alllin_555**: Ride-A-Pet Potion ×4 |
+| 07:11 | **noob1962963**: Reindeer Dragon ×18 | **KaiSevyn**: Ride-A-Pet Potion ×3 |
+| 07:11 | **ImBrokee_0**: Werewolf (MFR), Spring Bunny Hood, Pancake Stack, Ride-A-Pet Potion ×3, Unicorn ×3, White Amazon (FR), Robo Dog (FR), Black Chow-Chow, Blue Ringed Octopus, Squid, Cow Calf, Flaming Zebra, Hippo, Priceless Shrimp | **you35o**: Parrot (FR) |
+| 07:11 | **Inganta07**: Ride-A-Pet Potion | **Kailiiwo**: Ram |
+| 07:11 | **VanillaxxFrappy**: Alpaca (FR) | **l0velistars**: Munchkin Cat, Partridge (MFR), Hippo (M), Love Bird (MFR), Peachick (MFR), Amami Rabbit (N) |
+| 07:11 | **66mint_99**: Ride-A-Pet Potion ×2 | **noob1962963**: Reindeer Dragon ×14 |
+| 07:11 | **OsoMaloso3478**: Punk Pony (M), Sea Angel (M), Electric Hornet (M), Island Tarsier (M) | **akramovitch2008**: Strawberry Hatchlings |
+| 07:11 | **sugar_lover61**: Turtle (NFR), Border Collie (NFR), Peppermint Penguin, Turtle (FR), Fairy Bat Dragon (FR), Arctic Fox (NFR), Elephant (FR), Candicorn, Lion (R), Munchkin Cat, Harp Seal (NFR), Head Chef, Copycat, Ride-A-Pet Potion | **Swaga1945**: Frost Dragon (FR) |
+| 07:11 | **Builder_Claw408**: Crow (FR), Owl (FR), Strawberry Shortcake Bat Dragon (FR) ×2, Cow (FR), Mini Pig (FR), Goose, Sugar Glider (FR), Flamingo (NFR), Turtle (FR), Hedgehog (FR) | **le_774**: Giraffe (NFR) |
+| 07:11 | **SpaceStarPlayzz**: Crystal Egg ×4, Admin Abuse Egg ×4, Fairytale Egg ×3 | **Qu33nDQCrimsonO19932**: Reindeer Dragon |
+| 07:11 | **killerman_xd1**: Reindeer Dragon ×6 | **amirullah324**: Ride-A-Pet Potion |
+| 07:11 | **khyoon0210**: Owl (FR), Dalmatian (R), Lion (FR) | **XxKaisamGamerxX**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
