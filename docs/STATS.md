@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-14 13:26 UTC by the scrape workflow._
+_Updated 2026-12-14 13:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 52 | 2026-11-11T1036Z | 2026-12-13T2130Z |
-| amvgg | 133 | 2026-11-11T1036Z | 2026-12-13T2031Z |
+| amvgg | 134 | 2026-11-11T1036Z | 2026-12-14T1331Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 80,419 | 2026-12-14T13:25 |
-| elve | 34 | 91,289 | 2026-12-14T13:25 |
+| amvgg | 34 | 80,571 | 2026-12-14T13:30 |
+| elve | 34 | 91,307 | 2026-12-14T13:30 |
 
-## AMVGG completed trades: 164,093 total
+## AMVGG completed trades: 164,094 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 2,426 |
+| 2026-12-14 | 2,427 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,6 +39,7 @@ _Updated 2026-12-14 13:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:30 | **mrBakum1**: Maine Coon (M) | **3Zlata7_eggs3**: Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 13:25 | **callocat06**: Pig (R) | **poke_balz**: Hippo (MFR) |
 | 13:25 | **Sksisisisiskskjssja**: Lava Wolf (R), Halloween Black Mummy Cat (N), Blossom Snake | **XARYCHIOSI**: Fly-A-Pet Potion |
 | 13:25 | **yeetimaheadout7**: Giant Panda (FR), Candicorn (FR), Cow (FR), Polar Bear (FR), Brown Bear (FR), Ride-A-Pet Potion | **8Katya_kat**: Owl (FR) |
@@ -53,7 +54,6 @@ _Updated 2026-12-14 13:26 UTC by the scrape workflow._
 | 13:25 | **riley_gamer12389**: Fly-A-Pet Potion, Beluga Whale (N) | **Meiilia5**: Reindeer Dragon ×10 |
 | 13:25 | **merchanteastph**: Fly-A-Pet Potion ×3 | **0mimiberry**: Phoenix (NFR) |
 | 13:25 | **Ashley_wastaken246**: Reindeer Dragon ×4, Classic Trade Stand | **ilona_SHIPER1**: Reindeer Dragon (N) |
-| 13:25 | **Itz_irchik2**: Ride-A-Pet Potion ×13, Fly-A-Pet Potion ×5 | **ssuinzx**: Siamese Cat (R) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
