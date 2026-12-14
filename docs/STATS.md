@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 11:01 UTC by the scrape workflow._
+_Updated 2026-12-14 11:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 11:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 75,662 | 2026-12-14T11:00 |
-| elve | 34 | 85,399 | 2026-12-14T11:01 |
+| amvgg | 34 | 76,017 | 2026-12-14T11:11 |
+| elve | 34 | 85,999 | 2026-12-14T11:10 |
 
-## AMVGG completed trades: 163,561 total
+## AMVGG completed trades: 163,602 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 1,894 |
+| 2026-12-14 | 1,935 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 11:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:00 | **Ajnaosmiclukavac12**: Mochi Meow (N) | **Shara_xxS**: Reindeer Dragon ×2 |
-| 11:00 | **NotSweatyOnion**: Border Collie | **boundedmoney**: Ride-A-Pet Potion ×12 |
-| 11:00 | **ilaflufffan**: Reindeer Dragon (N), Spring Bunny Hood, Ride-A-Pet Potion, Water Rabbit, Ranger Beaver, Rain Hat | **Laksjsjsns_1233847**: Strawberry Hatchlings |
-| 11:00 | **3yarnaby13**: Rubber Ducky (M) ×18 | **h4_cd**: Ride-A-Pet Potion ×3 |
-| 11:00 | **ttttfrrf530**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
-| 11:00 | **SirCivillian**: Binturong (MFR), Aye Aye (M) | **Chuyaria3**: Matcha Cat (NFR) |
-| 11:00 | **alipolinax**: Ancient Dragon, Blue Whale, Crystal Egg ×7, Stray Cat Dragon, Purrowl ×2, Sea Turtle, Corgi (N) | **zwmpire**: Ride-A-Pet Potion |
-| 11:00 | **Aiziee000**: Retired Egg ×2 | **marketkaaa_11**: Royal Egg |
-| 11:00 | **Cocicka272**: Ride-A-Pet Potion | **Nere_19000**: Mermicorn Animated Sticker |
-| 11:00 | **fields_190190**: Ride-A-Pet Potion ×6 | **partiya32**: Fly-A-Pet Potion ×3, Crystal Egg ×7 |
-| 11:00 | **LastSurvivorss**: Glyptodon (N) ×2, Dango Penguins, Clownfish, Mummy Spider (N), Toucan | **Popa_love40**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
-| 11:00 | **lashasha_123**: Cow (FR) | **lili95640**: Gaelic Fae (MFR), Pupcake, Summer Walrus ×2 |
-| 11:00 | **hvesser11**: Honey Badger (MFR), 1000 Bucks Silk Bag | **leleplaysadoptme8**: Many Mackerel (MFR), Ride-A-Pet Potion |
-| 11:00 | **kuutar_moonlight**: General Sheepdog, Sprout Snail, Wolf, Halloween Black Mummy Cat (N), Swordfish (N) | **16y97**: Ride-A-Pet Potion |
-| 11:00 | **lamako1999**: Moonbeam Peacock | **herb23012**: Ride-A-Pet Potion ×9 |
+| 11:06 | **bvnnied**: Sushi Penguin | **Starx_mistyx4**: Jester Hat |
+| 11:06 | **lockefoo**: Frost Fury (FR), Copycat (FR), Sakura Spirit (R), Fallow Deer (R), Jester Dragon (FR) ×2, Field Mouse (R), Mochi Meow (MFR), Jousting Horse (FR), Polar Bear (R), Christmas Pudding Pup, Lava Dragon (FR), Golden Lettuce, Alley Cat, Chihuahua (N), Halo, Head Chef | **sigmaizzmailovvvv2**: Evil Unicorn (FR) |
+| 11:06 | **seiki094**: Candicorn (FR), Pig (R) | **Iuvqae**: Fly-A-Pet Potion ×15 |
+| 11:06 | **Vxmptomato**: Cryptid (NFR), Tiny Wings, Pancake Stack, Head Chef, Sandwich Hat | **pawddiing**: Giant Panda (R), Cryptid (FR) |
+| 11:06 | **Laktozik1**: Halloween White Skeleton Dog ×4, Kelp Hunter ×4, Lunar White Tiger ×2 | **nn3iie**: Fly-A-Pet Potion |
+| 11:06 | **parissjandy**: Reindeer Dragon ×18 | **claytonswifee**: Aussie Egg |
+| 11:06 | **quVare_PDF**: Haetae, Kangaroo (FR) | **Santywut1**: African Wild Dog (FR), Space Whale (N) |
+| 11:06 | **mapiwvsv**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion, Water Rabbit (NR) | **NotSweatyOnion**: Shark Puppy, Irish Setter (M) |
+| 11:06 | **Halimaxonjik1**: Fly-A-Pet Potion | **valeriana0707072**: Reindeer Dragon ×11 |
+| 11:06 | **iiBi0in**: Ram (MR), Siamese Cat, Christmas Pudding Pup (NFR) | **hygra0**: Dalmatian (FR) |
+| 11:06 | **d0list3**: Ride-A-Pet Potion, Ezo Flying Squirrel (M) | **Adoptme2286700**: Ghost Wolf (M) |
+| 11:06 | **Layla999_gamer**: Balloon Unicorn (FR) | **sillymiseryyy**: Cryptid, Kangaroo (NFR), Strawberry Hatchlings, Ring-Tailed Lemur, Snow Monkey, Ride-A-Pet Potion ×5, Cozy Cabin, Haetyphoon, Easter 2020 Egg, Rhino ×4, Firefly |
+| 11:06 | **AliceAvokadi**: Snow Owl (R) | **admtradeonly**: Ride-A-Pet Potion |
+| 11:06 | **kuutar_moonlight**: Deinonychus, Ghostly Cat, Hummingbird, Sabertooth, Water Moon Bear, Kappakid, Nebula Snake, Sea Angel | **zwmpire**: Ride-A-Pet Potion |
+| 11:06 | **xxxmystical_vibezxxx**: Fire Mare (FR), Zodiac Minion Chick | **katie_cutepoortorich**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
