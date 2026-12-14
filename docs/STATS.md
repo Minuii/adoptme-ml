@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 10:11 UTC by the scrape workflow._
+_Updated 2026-12-14 10:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 10:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 74,017 | 2026-12-14T10:11 |
-| elve | 34 | 83,825 | 2026-12-14T10:10 |
+| amvgg | 34 | 74,181 | 2026-12-14T10:15 |
+| elve | 34 | 83,858 | 2026-12-14T10:16 |
 
-## AMVGG completed trades: 163,432 total
+## AMVGG completed trades: 163,446 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 1,765 |
+| 2026-12-14 | 1,779 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 10:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:15 | **CatNano1**: Lion Cub | **balance_ll**: Wolf (MFR) |
+| 10:15 | **dammam_1234**: Ice Cream Hermit Crab (NR), Frost Fury (FR) | **FlickCod32015**: Thunderfisher (M) ×18 |
+| 10:15 | **Lara_scof**: Evil Unicorn (FR) ×2, Turtle (NFR), Turtle (FR) | **sonyaxxvc**: Frost Dragon (FR), Ride-A-Pet Potion ×4 |
+| 10:15 | **Danielereydelmundo**: Tiny Wings | **aestethic_boba12**: Banana Hat, Jeff's Nametag, Chef Hat, Burger Boots, Aviator Hat, Cotton Candy Hat, Tutu, Strawberry Shortcake Bow, Back Taco, Heart Bow, White Chef Hat, Eaten Donut |
+| 10:15 | **Gcbrielxz**: Haetae (FR), Pink Cat Ear Headphones | **eggnog1717**: Munchkin Cat (MFR), Snow Monkey (MFR) |
+| 10:15 | **dzunkl**: Ezo Flying Squirrel (N), Reindeer Dragon, Slug (N) | **Lia051013_alt**: Ride-A-Pet Potion |
+| 10:15 | **altothirdacc**: Pangolin (M) | **irusik_rbx0**: Paint Sealer ×10 |
+| 10:15 | **0912x09**: Crystal Egg ×18 | **Broccolinicat**: Ride-A-Pet Potion |
+| 10:15 | **limesparklingwater2**: Moon Rabbit (M) | **blushiibuns**: Strawberry Tortle |
+| 10:15 | **fyffddt5**: Dumpling Friend Hat | **chlo333_alt**: Bat Wings |
+| 10:15 | **cottoncandyhair2019**: Rainbow Maker, Snow Monkey (MFR), Flamingo (R), Crocodile (R), 2022 Birthday Cake, Ride-A-Pet Potion ×3 | **L3yxa1**: Border Collie (MFR) |
+| 10:15 | **Lerahkats**: Turtle (FR), Phantom Dragon (FR) ×2, Lava Dragon (FR), Arctic Dusk Dragon (NFR), Zombie Buffalo (FR), S'mores Raccoon (N) ×2, Burger Bear (N) | **sigmaizzmailovvvv2**: Hedgehog (FR) |
+| 10:15 | **Urpookie_Ria**: Fairy Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Candicorn | **n1ght_bvg**: Rainbow Maker |
+| 10:15 | **Koshka_unicore**: Ride-A-Pet Potion | **Pantera1kool**: Alien Eyes Hat |
 | 10:11 | **xqeekz**: Gecko Ducky ×18 | **tw1nkle3788**: Gemstone Egg |
-| 10:11 | **alipolinax**: Hamster (NR) | **2bfai**: Ride-A-Pet Potion |
-| 10:11 | **avakad_kilaka**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **Shoping2022**: Fallow Deer (FR) |
-| 10:11 | **digitalcatgrl**: Majestic Pony (MFR), Pretty Pony (MFR), Highland Cow (MFR), Clover Cow (MFR) | **TT_0qwerty45**: Pig (MFR) |
-| 10:11 | **IoveEU**: Bready Necklace, Pupcicle | **Heybolloboom**: Burger Boots |
-| 10:11 | **jigandemastro10**: Amethyst Penguin (FR), Pet Handler Pro Certificate ×3, Ride-A-Pet Potion ×4 | **Pvnk_0x**: Cryptid (R) |
-| 10:11 | **emily_2912**: Strawberry Hatchlings ×3, Ice Cream Cone Hat, Ride-A-Pet Potion ×2 | **iloveJanelle2415**: Chocolate Chip Bat Dragon (FR) |
-| 10:11 | **Varvara202081**: Onza ×3, Pain au Chat, Praying Mantis ×3 | **iiWaterqxStarqz**: Catte |
-| 10:11 | **sugarsweetfawn**: Badger (M), Ribbon Seal (NR) | **xXCoralVibessXx**: Little Lamb (M) |
-| 10:11 | **TheresaBrewer8039**: Reindeer Dragon ×6 | **FeMiDaArinochka**: Ride-A-Pet Potion |
-| 10:11 | **yeetimaheadout7**: Alpaca (NR), Alpaca (R), Spring Bunny Hood | **InfernapeMaster462**: Parrot (FR) |
-| 10:11 | **Osxzz222**: Rainbow Maker, Mermicorn (R), Axolotl (NFR) ×2 | **InfernapeMaster462**: Blazing Lion (FR) |
-| 10:11 | **Sawaydaog**: Goat (MFR), Chocolate Dutch Guinea Pig (MFR) | **Giodg2006**: Candicorn (MFR), Rain Cloud Hat |
-| 10:06 | **wszy_yu**: Eaten Donut | **130898owo**: Marshmallow Friend |
-| 10:06 | **katya2009ka**: Candicorn ×2, Candicorn (R) | **08catman07**: Candicorn (NR), Caelum Cervi (R) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
