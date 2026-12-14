@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 05:56 UTC by the scrape workflow._
+_Updated 2026-12-14 06:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 05:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 65,828 | 2026-12-14T05:55 |
-| elve | 34 | 74,840 | 2026-12-14T05:55 |
+| amvgg | 34 | 65,998 | 2026-12-14T06:00 |
+| elve | 34 | 74,887 | 2026-12-14T06:01 |
 
-## AMVGG completed trades: 162,706 total
+## AMVGG completed trades: 162,750 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 1,039 |
+| 2026-12-14 | 1,083 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 05:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:55 | **krxadm3**: Crystal Egg ×18 | **r4d14nt_lov3**: Ride-A-Pet Potion |
-| 05:55 | **AkylaOvO**: Strawberry Hatchlings, Pom Pom Lemming | **lqsvrz**: Frostbite Bear (R) |
-| 05:51 | **kassieluvsyou3**: Cabbit (R), Pom Pom Lemming (M), Pink Designer Backpack | **mellmellodyy**: Kangaroo (NFR) |
-| 05:51 | **GH0STLYF34R**: Christmas Pudding Pup (MFR), Turtle (NFR), Matcha Cat | **DES1R333333**: Cryptid (FR) |
-| 05:51 | **aliyacoolgirl09**: Fly-A-Pet Potion | **Phoenix_Goddess0**: Reindeer Dragon ×9 |
-| 05:51 | **9ncha**: Scarlet Butterfly (MFR) | **RealVeronnisaa**: Ride-A-Pet Potion ×8 |
-| 05:51 | **kiwipoq**: French Bulldog (NFR), Cheetah (NFR), 2021 Uplift Butterfly (MFR), Red Dutch Guinea Pig, Ride-A-Pet Potion | **manucraftyt01tina**: Turtle (FR) |
-| 05:51 | **LORDZ_999**: Flaming Fox (MFR) | **kiwipoq**: Aestus (MFR) |
-| 05:51 | **limesparklingwater2**: Cake Friend (MFR) | **pink_milk216**: Strawberry Tortle |
-| 05:51 | **dajkeliop**: Kangaroo (FR) ×2, Kangaroo, Ride-A-Pet Potion ×9 | **dababis35**: Cow (NFR) |
-| 05:51 | **Lunathegreek**: Ride-A-Pet Potion, Otter | **PixiePawsTrade**: Reindeer Dragon ×6 |
-| 05:51 | **UnLego_Inocente**: Glyptodon Ducky, Samoyed, Tarantula | **hades190811**: Momma Moose |
-| 05:51 | **Sirswagalishsus**: Turtle (R), Ride-A-Pet Potion | **Liksi0101**: Arctic Fox (FR), Christmas Pudding Pup (NFR) |
-| 05:51 | **CCCP_Original**: Ride-A-Pet Potion ×3 | **kiranasablitaxx**: Alley Cat (R) |
-| 05:51 | **TwelpREAL**: Giant Anteater (MFR), 2022 Birthday Party Hat, Tiny Wings | **Tiipawz**: Sea Slug (MFR) |
+| 06:00 | **M40LVRRI**: Christmas Pudding Pup (MFR), French Bulldog (MFR), German Shepherd (MFR), Tuxedo Cat (MFR), Great Pyrenees (MFR), Highland Cow (MFR), Queen Bee (MFR), Bunny Swirl (MFR), Brown Springer Spaniel (MFR), Pudding Cat (MFR) | **blackcherrybooom**: Owl (FR) |
+| 06:00 | **PRO_ZINHOX2**: Guardian Lion (NFR), Aestus (FR) | **aumanpu**: Frost Fury (FR) |
+| 06:00 | **Phoenix_Goddess0**: Reindeer Dragon ×5 | **skymartinsky**: Ride-A-Pet Potion |
+| 06:00 | **koalla647**: Ride-A-Pet Potion ×9 | **kishabyea**: Strawberry Hatchlings |
+| 06:00 | **hearts4evan**: 2022 Birthday Cupcake Shoes | **LlamaCool_5**: Panda (MFR) |
+| 06:00 | **kdkejwjsjd**: Dango Penguins (MFR) | **ItzLanaUxU**: 2022 Birthday Party Hat |
+| 06:00 | **Zukiemido_07**: Reindeer Dragon ×3 | **wtsXJulzZzX**: Ride-A-Pet Potion |
+| 06:00 | **noob1962963**: Fly-A-Pet Potion, Ride-A-Pet Potion, Reindeer Dragon ×16 | **MooseNU941**: Reindeer Dragon (M) |
+| 06:00 | **0MGXALIS**: Pink Betta Fish, Skunk, Tan Chow-Chow, King Penguin, Cattuccino, Ezo Flying Squirrel, Pine Marten, Praying Mantis, Bloodhound, Orca ×2, Toucan | **CatNano1**: Sweetheart Rat ×8 |
+| 06:00 | **ribbonnuusama**: Reindeer Dragon | **Ririlewis67**: Albino Bat |
+| 06:00 | **Zanx0_1**: Pet Handler Pro Certificate | **cjcjcjovng9**: Chocolate Dutch Guinea Pig |
+| 06:00 | **AZALEA_ThomasYuYu**: Pupcake (N) | **0NekimNick0**: Fly-A-Pet Potion |
+| 06:00 | **spl1tzgaming002**: Reindeer Dragon ×18 | **Scarlett284616**: Unicorn (NFR) |
+| 06:00 | **RobloxianGiaLinh**: Chocolate Dutch Guinea Pig | **crashoutmh**: Fly-A-Pet Potion |
+| 06:00 | **milasha_5557**: Bush Elephant (MFR), Cake Friend (MFR) | **coolsers28**: Caterpillar (MFR), Chocolate Dutch Guinea Pig (MFR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
