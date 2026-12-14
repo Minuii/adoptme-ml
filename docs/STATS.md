@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 12:31 UTC by the scrape workflow._
+_Updated 2026-12-14 12:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 12:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 78,551 | 2026-12-14T12:30 |
-| elve | 34 | 88,916 | 2026-12-14T12:30 |
+| amvgg | 34 | 78,884 | 2026-12-14T12:40 |
+| elve | 34 | 89,524 | 2026-12-14T12:40 |
 
-## AMVGG completed trades: 163,883 total
+## AMVGG completed trades: 163,916 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 2,216 |
+| 2026-12-14 | 2,249 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 12:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:30 | **tsukkishimn**: Cryptid (N) | **PriAbbey**: Cryptid (FR) ×2, Rain Cloud Hat, Toaster Hat, Spring Bunny Hood |
-| 12:30 | **XzPixelSON0vaC0reAzX**: Dango Penguins ×7, Unicorn ×2, S'mores Raccoon ×2, Zombie Wolf, Chick (N), Wild Boar, Dragonfruit Fox ×4 | **Alycialolpop1**: Ride-A-Pet Potion ×16 |
-| 12:30 | **Sirswagalishsus**: Arctic Fox (FR), Aurora Fox (R) | **xas3llx**: Christmas Pudding Pup (NFR) |
-| 12:30 | **daria7581659**: Fly-A-Pet Potion ×3 | **DFKMFYOMJKJ334**: Ride-A-Pet Potion ×5 |
-| 12:30 | **Xxhund_bikjexX**: Reindeer Dragon ×7 | **drogkid**: Reindeer Dragon (N) |
-| 12:30 | **lili95640**: Matcha Cat ×2, Sheeeeep (R), Groundhog (R), Lamb | **blue_iceygirl1**: Zombie Buffalo (NFR) |
-| 12:30 | **Themr_harlen0220**: Strawberry Hatchlings (NFR), Goose, Strawberry Hatchlings (FR), Hyena (FR), Ride-A-Pet Potion | **Rarajajarara**: Strawberry Shortcake Bat Dragon (NFR) |
-| 12:30 | **yangese**: Owl (FR), Crow (FR), Tiny Wings, Fly-A-Pet Potion, Ride-A-Pet Potion, Hare | **pesnyaups9**: Mermicorn (NR), Sugar Glider (NFR), Alpaca (NR), Siamese Cat (R), Siamese Cat (NR) |
-| 12:30 | **TrvstedEmX**: Chihuahua ×10 | **altushka315**: Fly-A-Pet Potion |
-| 12:30 | **uyyryreyehyhigr**: Crow, Albino Monkey (FR) ×2, Turtle (FR), Kangaroo (FR), Fairy Bat Dragon (FR), Frost Fury (R), Frost Fury ×2, Ride-A-Pet Potion, Dango Penguins | **Frdvhev**: Frost Dragon (FR) |
-| 12:30 | **xlorkaa7**: Tan Chow-Chow (NR) | **xaoichaanx**: Ride-A-Pet Potion |
-| 12:30 | **LoveYahBELLA**: Retired Egg ×18 | **Scarletdni**: Wolf |
-| 12:30 | **eniaska_4**: Ride-A-Pet Potion, Teddy Bear Friend (N) | **amxpayt1**: Reindeer Dragon ×2, Snowball Pug |
-| 12:30 | **khyzertumirangtres**: Blue Dog | **H08ni**: Strawberry Hatchlings (FR) |
-| 12:30 | **tteokbqkki**: Golden Bone | **Chokolatka1109**: Snowshoe Hare ×7 |
+| 12:35 | **amxpayt1**: Turtle Doves (M) | **limohq**: Ride-A-Pet Potion |
+| 12:35 | **Headless_143**: Christmas Pudding Pup (R) | **xaoichaanx**: Ride-A-Pet Potion ×4 |
+| 12:35 | **dollxx_zz**: Fly-A-Pet Potion ×2, Ezo Flying Squirrel, Fire Foal | **Kobura1111**: Ride-A-Pet Potion ×4 |
+| 12:35 | **plasfreerb**: Bat Dragon (MFR), Evil Unicorn (FR), Cow (FR), Fly-A-Pet Potion | **tessadegroot2009**: Shadow Dragon (NFR), Giraffe (NFR) ×3, Giraffe (FR) ×2, Frost Dragon (FR), Crow (MFR), Turtle (FR) |
+| 12:35 | **Vxlyrics**: Dark Choccybunny (M) | **limohq**: Fly-A-Pet Potion |
+| 12:35 | **Thesheeeeesh_god**: Frost Fury (F) | **Mor0rojenka**: Fly-A-Pet Potion ×3 |
+| 12:35 | **Helper_dod**: Copycat (R) | **milesgabrie12**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion |
+| 12:35 | **Nik6329c**: Ride-A-Pet Potion | **kostyatwi**: Reindeer Dragon ×6 |
+| 12:35 | **H08ni**: Frost Dragon (FR) ×2, Blue Dog, Strawberry Hatchlings | **roblox10hii79**: Shadow Dragon (FR) |
+| 12:35 | **Yu_TaMotto**: Strawberry Hatchlings | **Alexe1chXD**: Fly-A-Pet Potion ×5 |
+| 12:35 | **Slaystyl**: Ride-A-Pet Potion, Fly-A-Pet Potion ×2 | **3yarnaby13**: Rubber Ducky (M) ×14, Ginger Cat (M) |
+| 12:35 | **vasya_mochnaya25**: Christmas Pudding Pup (NR), Strawberry Tortle | **LLLLLL1283**: Fairy Bat Dragon (FR) |
+| 12:35 | **ixwzs1**: Christmas Pudding Pup (MFR), Tarsier (MFR), Tiny Wings, Rain Cloud Hat, Propeller Hat, Candicorn | **edgarsroblox2013**: Arctic Reindeer (NFR) |
+| 12:35 | **optibulbulprides**: Turtle (R), Siamese Cat, Munchkin Cat (NFR), Ice Cream Cone Hat, Ride-A-Pet Potion | **ropeiommmm**: Strawberry Shortcake Bat Dragon (NFR) |
+| 12:35 | **flears_brai**: Reindeer Dragon (M) ×4 | **zeiholds**: Fly-A-Pet Potion ×15 |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
