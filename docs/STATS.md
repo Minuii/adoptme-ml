@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 12:01 UTC by the scrape workflow._
+_Updated 2026-12-14 12:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 12:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 77,596 | 2026-12-14T12:00 |
-| elve | 34 | 87,844 | 2026-12-14T12:01 |
+| amvgg | 34 | 77,898 | 2026-12-14T12:11 |
+| elve | 34 | 88,394 | 2026-12-14T12:10 |
 
-## AMVGG completed trades: 163,755 total
+## AMVGG completed trades: 163,802 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 2,088 |
+| 2026-12-14 | 2,135 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 12:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:51 | **scarIetashes**: Goose (MFR), Harp Seal (MFR), Water Rabbit (MFR), Astronaut Gorilla (MFR) | **heartfulfaces**: Royal Mistletroll (MFR), Border Collie (MFR), Hare (MFR) |
-| 11:51 | **Xxjared47xX**: Drake (NFR) | **Timurxcnh**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 11:51 | **TMDung20**: Ride-A-Pet Potion ×5 | **malnokeyo**: Fallow Deer |
-| 11:51 | **karamelka486**: Strawberry Shortcake Bow, Flying Fairy, Love Letter, Ladybug, Arctic Hare | **Wildflower_461**: Ride-A-Pet Potion |
-| 11:51 | **Las_name7**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×10 | **OneMonthToEvilUni**: Kangaroo (FR) |
-| 11:51 | **tessadegroot2009**: Dalmatian (MFR), Hedgehog (MFR), Siamese Cat (MFR), Ice Wolf (MFR) | **applejuicefaan**: Owl (MFR) |
-| 11:51 | **cursedqxxx**: Fly-A-Pet Potion ×2 | **Alisenok010**: Pet Handler Pro Certificate ×2 |
-| 11:51 | **watchumyreasonbe**: 2022 Birthday Party Horn | **xJI_CHx**: Caterpillar (FR) |
-| 11:51 | **merli_21222**: Slime | **ponyab1**: Lava Wolf |
-| 11:51 | **Angelbatista_me2**: Goose (R) | **Ororo4476**: Strawberry Shortcake Bat Dragon (FR) |
-| 11:51 | **pink3503**: Tiny Wings | **Maiivee01**: Munchkin Cat (FR) |
-| 11:51 | **jesus_yt299**: Jacobin Pigeon (M), Reindeer Dragon, Yellow Designer Backpack | **SodaAkirachan**: Ride-A-Pet Potion |
-| 11:51 | **pearlssslovesyousss**: Choco Penguin (MR) | **werreriss0**: Reindeer Dragon ×8 |
-| 11:51 | **cerberusUwU23419**: Pupcicle (M), Great Pyrenees (MFR) | **tbnrpangit**: Copycat (NFR) |
-| 11:51 | **Spartik20**: Glormy Dolphin (MR), Fly-A-Pet Potion, Ride-A-Pet Potion | **wn1eas**: Strawberry Hatchlings (R) |
+| 12:11 | **10maya_140311**: Fallow Deer (MFR), Brown Springer Spaniel (MFR) | **kitvez**: Cabbit (NFR), Spring Bunny Hood |
+| 12:11 | **llyriixii**: Fly-A-Pet Potion, Ride-A-Pet Potion | **00099hh1**: Spring Bunny Hood |
+| 12:11 | **l3in_d**: Reindeer Dragon ×6 | **Doki_Dokikawaii**: Ride-A-Pet Potion |
+| 12:11 | **Penny_isa2**: Owl (FR), Candicorn (FR), Ride-A-Pet Potion | **prithvirocksforever**: Crow (FR), Hedgehog (FR) |
+| 12:11 | **GAV_6066**: Pet Handler Pro Certificate, Great Pyrenees, Punk Pony | **dadashghashang**: Pineapple Owl |
+| 12:11 | **Alexey_Vi**: Fly-A-Pet Potion | **MoozyBear100**: Leopard Cat ×6 |
+| 12:11 | **HOHOHOIKHGD**: Mini Pig (FR), Turtle (FR), Kangaroo (FR), Kangaroo (R), Crocodile (R), Shark Puppy, Strawberry Penguin (R), Cherry Blossom Hang Glider, Aurora Fox (R), Polar Bear, Ride-A-Pet Potion | **Yupiterd**: Crow (FR) |
+| 12:11 | **kishabyea**: Ezo Flying Squirrel (N), Dolphin (N) | **lena_ollaaa**: Ride-A-Pet Potion |
+| 12:06 | **CAMOCBET**: Scarebear (NFR), Kiwi Kiwi | **Xiivin3**: Fly-A-Pet Potion ×3 |
+| 12:06 | **3yarnaby13**: Rubber Ducky (M) ×18 | **Demjoiko7654**: Ride-A-Pet Potion ×3 |
+| 12:06 | **Artyrtik_GG**: Strawberry Hatchlings, Mushroom Friend (N), Ride-A-Pet Potion ×2 | **bluubuns**: Alley Cat (NFR) |
+| 12:06 | **theyl0vesphia**: Ride-A-Pet Potion, Bunny Swirl (NR), Cattuccino (M) | **Xiivin3**: Matcha Cat |
+| 12:06 | **zeiholds**: Fly-A-Pet Potion ×4 | **Appelkruimell**: Reindeer Dragon (M) |
+| 12:06 | **Zuminkikiki**: Ride-A-Pet Potion | **Ommeery**: King Bee (FR) |
+| 12:06 | **zeiholds**: Fly-A-Pet Potion ×8 | **Nika234347**: Reindeer Dragon (M) ×2 |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
