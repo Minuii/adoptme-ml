@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 13:01 UTC by the scrape workflow._
+_Updated 2026-12-14 13:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 13:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 79,581 | 2026-12-14T13:00 |
-| elve | 34 | 90,099 | 2026-12-14T13:01 |
+| amvgg | 34 | 79,911 | 2026-12-14T13:11 |
+| elve | 34 | 90,620 | 2026-12-14T13:10 |
 
-## AMVGG completed trades: 163,983 total
+## AMVGG completed trades: 164,035 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 2,316 |
+| 2026-12-14 | 2,368 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 13:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:56 | **ksenia_unicorn67**: Ride-A-Pet Potion | **123Itz_Charlotte**: Paint Sealer ×18 |
-| 12:56 | **deadlylifty**: Beluga Whale (M) | **Bunny_189659**: Ride-A-Pet Potion |
-| 12:56 | **vatrushqwq**: Reindeer Dragon ×2, Pupcicle | **PunkPudd1e**: Dragonfruit Fox |
-| 12:56 | **kumyky844**: Fly-A-Pet Potion ×4 | **ASCRR179**: Reindeer Dragon (M) |
-| 12:56 | **00099hh1**: Pig (FR) | **donnotinteract**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
-| 12:56 | **ASCRR179**: Reindeer Dragon (N) ×3 | **catoqd**: Ride-A-Pet Potion ×8 |
-| 12:56 | **Robleis_JAJA79**: Cabbit, Purrowl | **ddggdjdjy**: Cabbit |
-| 12:56 | **ilovetradingamvgg**: Cupid Dragon (MFR), Unicorn Horn, Ride-A-Pet Potion | **hollywoodwow1**: Sugar Axolotl (MFR) |
-| 12:56 | **YTKA_StrayKids**: Easter Bunny, Purrowl ×10 | **ania0mg**: Ride-A-Pet Potion |
-| 12:56 | **Sirswagalishsus**: Strawberry Hatchlings | **alnixxi**: Ride-A-Pet Potion ×9 |
-| 12:56 | **00099hh1**: Pig (FR) | **Alisenok010**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×7 |
-| 12:56 | **Shynisocool**: Pet Handler Pro Certificate | **chvk_caxapok56**: Snowshoe Hare ×18 |
-| 12:56 | **DioBrando_pidr**: Fly-A-Pet Potion, Ride-A-Pet Potion ×12 | **celzieva**: Border Collie (FR) |
-| 12:56 | **LalayS2z**: Arctic Fox (FR) | **donnotinteract**: Fly-A-Pet Potion ×5 |
-| 12:56 | **GabbrietteBechteI**: Marshmallow Stand, Elephant Plush, Puppy Plush, Croc Plush, Fancy Umbrella, Caticorn Rattle, Money Rattle, Crossbow Grappling Hook, Anna Rattle, Starpower Wand, Polar Bear Plush, Blue Cat Ear Headphones, Pink Hightops, Mighty Haetyphoon Animated Sticker, Mochi Meow (N), Golden Egg | **6evesvokhaha**: Fly-A-Pet Potion ×2 |
+| 13:11 | **amxpayt1**: Snowball Pug (N) | **ilqrasxxerry**: Ride-A-Pet Potion |
+| 13:11 | **adoptme_lo811**: Ride-A-Pet Potion | **FiresMiress**: Crystal Egg ×18 |
+| 13:11 | **Violettaavocado**: Skele-Rex (R), Eggnog Hare, Chihuahua, Cattuccino, Frozen Penguin ×2, Peachick, Purrowl | **RED_SREK2**: Reindeer Dragon ×4 |
+| 13:11 | **unlimited_food**: Cabbit (R), Cow (FR) ×3, Mermicorn (R), Turtle (FR) ×2, Siamese Cat ×2 | **Bachira09021**: Frost Dragon (FR) |
+| 13:11 | **CAXAPOKmrgx**: Guardian Lion (R), Seafoam Butterfly (N) | **EX0TIC_VIVI**: Fly-A-Pet Potion |
+| 13:11 | **jam0khurt**: Maine Coon ×3 | **Shara_xxS**: Ride-A-Pet Potion |
+| 13:11 | **08catman07**: Matcha Cat (R) | **kola_228momi**: Papa Moose |
+| 13:11 | **Elite_Sana**: Winter Fawn (N), Undead Elk (N), Sneak Weasel (N), Shetland Pony Dark Brown (N), Chocolate Labrador (N), Fennec Fox (N), Donkey (N) | **wrixcte**: Ride-A-Pet Potion |
+| 13:06 | **age_po33**: Fairy Bat Dragon (R) | **blankis_go**: Siamese Cat (FR) |
+| 13:06 | **fqshiondiary**: Border Collie (MFR), Shark Puppy (MFR), Many Mackerel (MFR) | **beatsvic**: Goose (MFR), Rose Dragon (MFR) |
+| 13:06 | **JuanasSecret**: Zombie Wolf | **blankis_go**: Snowshoe Hare (N), Snowshoe Hare ×3 |
+| 13:06 | **leahpetal_mist**: Chocolate Dutch Guinea Pig (MFR), Corn Doggo (MFR), Ice Cream Cone Hat, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **NathanPlayz83**: Red Dutch Guinea Pig (MFR) |
+| 13:06 | **nikita_dobryachok**: Arctic Fox (FR), Strawberry Hatchlings | **megamatchacat**: Kangaroo (FR) |
+| 13:06 | **Kira9975335**: Grave Owl (N), Mouse (M), Shetland Pony Dark Brown (N), Hotdog Stand, Paint Sealer | **THEDUDECOUZIN**: Fly-A-Pet Potion |
+| 13:06 | **Chicken_Drumsticksss**: Shark Puppy (NFR) | **us920as0_29as**: Alpaca (R) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
