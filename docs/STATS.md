@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 01:11 UTC by the scrape workflow._
+_Updated 2026-12-14 01:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 01:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 56,072 | 2026-12-14T01:11 |
-| elve | 34 | 63,943 | 2026-12-14T01:10 |
+| amvgg | 34 | 56,255 | 2026-12-14T01:15 |
+| elve | 34 | 63,978 | 2026-12-14T01:16 |
 
-## AMVGG completed trades: 161,895 total
+## AMVGG completed trades: 161,920 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 228 |
+| 2026-12-14 | 253 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 01:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:06 | **CEMEH_HOCKOB**: Fly-A-Pet Potion ×3 | **altzzz107**: Santa Hat |
-| 01:06 | **caligirl5625**: Harp Seal (MR), Propeller Hat | **j3ll0k1tt13**: Water Rabbit (MFR), Amami Rabbit (M) |
-| 01:06 | **xisaa_sr**: Snowshoe Hare (M) ×6 | **Sc4rsp4wzz**: Kangaroo (FR) |
-| 01:06 | **cristal282816**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **addAquaskycode2015**: Lion Cub |
-| 01:06 | **balen_112**: Yeti (MFR) | **Froggyblossom90**: Silly Duck (N), Ram (NR), Shiver Wolf (N), Pupcicle (N), Glyptodon ×2 |
-| 01:06 | **zxl0106**: Cow (FR), Ride-A-Pet Potion | **miikkuxx**: Chocolate Chip Bat Dragon (FR) |
-| 01:06 | **XAxelX88**: Siamese Cat (MFR) | **fwinnv**: Candyfloss Chick (NFR), Siamese Cat (NFR), Siamese Cat (R), Spring Bunny Hood |
-| 01:06 | **reaper_pickles**: Candyfloss Mega Neon Paint, Electric Tide Mega Neon Paint | **BR4Y4N1027**: Ride-A-Pet Potion |
-| 01:06 | **Zaynessnowball**: Matcha Cat | **kumyky844**: Reindeer Dragon ×18 |
-| 01:06 | **Steffievxbes**: Ride-A-Pet Potion | **Vanlyzn26**: Reindeer Dragon ×5 |
-| 01:06 | **Poor_toRiichuwu**: Milk Choccybunny (M), Boohoo (N), Sea Turtle, Purrowl ×2, Squid | **kunneshc**: Fly-A-Pet Potion |
-| 01:06 | **Meowkittiikat**: Strawberry Shortcake Bat Dragon (FR), Chihuahua (MFR), Moon Rabbit (MFR), Latte Kitsune (N) | **leftmyhoodie**: Rose Dragon (MFR) |
-| 01:06 | **kassunne**: Mermicorn (FR) | **BawanaEddie**: Scarebear (MFR), Nessie, Snow Owl (NFR), Bunny Swirl |
-| 01:06 | **xXhell0kittyl0verXx6**: Winged Tiger (NFR), Candicorn, Red Dutch Guinea Pig (NR), Harp Seal (MFR), Flaming Fox (NR), Turtle (R), Munchkin Cat (FR) | **Y4r3tzy09**: Balloon Unicorn (FR) |
-| 01:06 | **Bxbblymint**: Chihuahua (MR) | **svqh12**: Fly-A-Pet Potion ×4 |
+| 01:15 | **Dr3mi4000**: Irish Water Spaniel, Spring Bunny Feet | **chiericoo**: Strawberry Hatchlings |
+| 01:15 | **unicornsun_BD2**: Red Dutch Guinea Pig | **gianuuu**: Dango Penguins, Dragonfruit Fox |
+| 01:15 | **rastafarismo10**: Amethyst Penguin, Tiny Wings, Ride-A-Pet Potion | **monewoo99**: Cryptid (R) |
+| 01:15 | **YerlyDiSar45**: Reindeer Dragon ×18 | **adm_trading6741**: Toaster Hat |
+| 01:15 | **werreriss0**: Strawberry Hatchlings | **Vitalik_tyrbina999**: Arctic Fox (R), Gingerbread Reindeer (R) |
+| 01:15 | **kylebarcebas1**: White Chef Hat, Puddleducks Hood | **lounaa_sbst**: Ride-A-Pet Potion |
+| 01:15 | **biel9990o**: Violet Butterfly | **torivfr**: Ride-A-Pet Potion |
+| 01:15 | **biel9990o**: Munchkin Cat (R) | **PracticalChive5077**: Ms. Muffet (N), Kid Goat (M), Malaysian Tapir (MFR), Ghost (MFR) |
+| 01:15 | **isaa5332**: Snowshoe Hare (N) ×2 | **Steffievxbes**: Ride-A-Pet Potion |
+| 01:15 | **miele_38**: Cryptid (FR), Strawberry Hatchlings, Hyena, Catte | **Krokkiik**: Evil Unicorn (FR) |
+| 01:15 | **eheroper**: Strawberry Hatchlings ×2, Ride-A-Pet Potion | **XxElmmzxX**: Candyfloss Chick |
+| 01:15 | **ljwempire777**: Parrot (NFR), Cow (FR) ×2 | **70daysofsuffering**: Alpaca (MFR) |
+| 01:15 | **MaryMarcial15**: Shadow Wings | **looter_love**: Ride-A-Pet Potion ×3 |
+| 01:15 | **balen_112**: Ram (R), Ram | **Just_Kerri4nnnnn**: Horse (R), Bunny Swirl, Frostbite Cub, Sushi Penguin |
+| 01:15 | **C0ZYLIVV**: Punk Pony (MR), Albatross (MFR), Fly-A-Pet Potion | **ii_xcupid**: Majestic Pony (NFR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
