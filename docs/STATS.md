@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 05:31 UTC by the scrape workflow._
+_Updated 2026-12-14 05:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 05:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 65,057 | 2026-12-14T05:30 |
-| elve | 34 | 73,894 | 2026-12-14T05:30 |
+| amvgg | 34 | 65,394 | 2026-12-14T05:40 |
+| elve | 34 | 74,373 | 2026-12-14T05:40 |
 
-## AMVGG completed trades: 162,651 total
+## AMVGG completed trades: 162,683 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 984 |
+| 2026-12-14 | 1,016 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 05:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:25 | **poortorichad0ptme012**: Crow (FR), Ride-A-Pet Potion ×9, Cotton Candy Hat | **Sl1m_shAdsy**: Parrot (FR) |
-| 05:25 | **S_adakooo**: Flash Weasel (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Kitty Biscuit | **catiecatsi**: Flash Weasel (NR) |
-| 05:25 | **MyAltAcc10109**: Alpaca, Pet Handler Pro Certificate | **AmandaPandaKawaii123**: Tiny Wings, Unicorn Horn, Goth Shoes, Pancake Stack |
-| 05:25 | **adoptme4lyyfe**: Bush Elephant, Spring Bunny Hood, Ride-A-Pet Potion, Ermine, Mongoose | **katie_cutepoortorich**: Siamese Cat |
-| 05:25 | **djjoha298**: Goat (NFR) | **Toyatodoroki056**: Jekyll Hydra |
-| 05:25 | **Phoenix_Goddess0**: Reindeer Dragon ×5 | **v1rtu4lfangz**: Ride-A-Pet Potion |
-| 05:25 | **Random1513**: Paint Sealer ×18 | **wowohaha17**: Ride-A-Pet Potion |
-| 05:25 | **sssssalll1**: Reindeer Dragon ×14 | **ButterflyAcquired**: Chihuahua (M) |
-| 05:25 | **DuckyMuffinz**: Frosty Glow Mega Neon Paint | **TinyBunnyhere**: Paint Sealer ×15 |
-| 05:25 | **jesus_yt299**: Ride-A-Pet Potion | **TinyBunnyhere**: Frosty Glow Mega Neon Paint |
-| 05:25 | **holliberi2003**: Pet Handler Pro Certificate ×7 | **fightergaming11**: Crocodile (FR) |
-| 05:25 | **holliberi2003**: Pet Handler Pro Certificate ×8, Ride-A-Pet Potion | **fightergaming11**: Elephant (FR) |
-| 05:25 | **Undobedwars**: Ride-A-Pet Potion, Fly-A-Pet Potion ×2 | **bertaygdkwbrk**: Shooting Star Board |
-| 05:25 | **Shayreen1234**: Reindeer Dragon (N) | **Undobedwars**: Reindeer Dragon ×4, Crystal Egg ×5 |
-| 05:25 | **VibingMelly**: Giant Panda (FR), Tiny Wings, 2022 Birthday Cupcake Shoes | **hearts4evan**: Rainbow Maker, Halo, Angel Wings, Unicorn Horn, Candicorn (FR), Spring Bunny Hood |
+| 05:40 | **Enot_elicei**: Frostbite Cub (FR), Pupcicle (FR) | **Kouvrq8**: Sandwich Hat |
+| 05:40 | **Al3x0_JJ**: Alpaca, Snow Monkey, Meerkat, Lion Cub, Polar Bear, Spring Bunny Nose, Banana Hat, Chocolate Dutch Guinea Pig | **rainnbow2013**: Dalmatian (FR) |
+| 05:40 | **sam204058**: Robo Dog (NFR) | **Xxsunflower_watherxX**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 05:40 | **kiwipoq**: Cattuccino (MFR), Sloth (MFR), Ezo Flying Squirrel (MFR), Strawberry Hatchlings | **xXDestroyerCatXx**: 2022 Birthday Party Hat |
+| 05:40 | **2i2al**: Ride-A-Pet Potion | **jakethenoob009**: Reindeer Dragon ×7 |
+| 05:40 | **YerlyDiSar45**: Reindeer Dragon ×4 | **7hualian**: Dragonfruit Fox |
+| 05:40 | **YerlyDiSar45**: Pet Handler Pro Certificate | **7hualian**: Ride-A-Pet Potion ×2 |
+| 05:40 | **gggpppgggppp1**: Pet Handler Pro Certificate | **Xanqda**: Ride-A-Pet Potion ×2 |
+| 05:40 | **is_Hector**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Pet Handler Pro Certificate | **Sharkie0020**: Frost Fury (FR) |
+| 05:35 | **cristal282816**: Lion Cub, Fly-A-Pet Potion, Ride-A-Pet Potion | **0002000200021KIY4H**: Tiny Wings |
+| 05:35 | **AD0RBS_EMMY**: Sheeeeep (R), Burger Boots, Back Taco | **robloxer_3614**: Ride-A-Pet Potion ×5 |
+| 05:35 | **0912x09**: Crystal Egg ×18 | **r4d14nt_lov3**: Ride-A-Pet Potion |
+| 05:35 | **BR4Y4N1027**: Cow (NFR), Siamese Cat (FR), Turtle (FR), Munchkin Cat (R), Munchkin Cat | **leblancc99**: Giant Panda (R) |
+| 05:35 | **prettypink123a**: Fly-A-Pet Potion | **Lovely191981**: Ride-A-Pet Potion ×2 |
+| 05:35 | **Jadameigo**: Kangaroo (NFR) | **Lovely191981**: Cow (FR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
