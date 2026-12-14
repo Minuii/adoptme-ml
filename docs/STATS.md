@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 19:11 UTC by the scrape workflow._
+_Updated 2026-12-14 19:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 19:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 92,556 | 2026-12-14T19:11 |
-| elve | 34 | 105,859 | 2026-12-14T19:10 |
+| amvgg | 34 | 92,721 | 2026-12-14T19:15 |
+| elve | 34 | 105,888 | 2026-12-14T19:16 |
 
-## AMVGG completed trades: 165,661 total
+## AMVGG completed trades: 165,686 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 3,994 |
+| 2026-12-14 | 4,019 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,21 +39,21 @@ _Updated 2026-12-14 19:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:11 | **AVAPAWSXO**: Owl (FR) ×2 | **tia_rax09**: Giraffe (FR), Flamingo (FR) |
-| 19:11 | **Ksusha_broooooo**: Arctic Fox (FR), Strawberry Penguin (R) | **lapulisra**: Candicorn (FR) |
-| 19:11 | **Lulugamerg0607**: Alley Cat (MFR), Border Collie (NFR), Majestic Pony (MFR), Cabbit, Chocolate Chip Bat Dragon (FR), Cupid Dragon (NFR), Golden Penguin (MFR), Golden Rat (MFR), Arctic Fox (NFR), White Sand Dollar (MFR), Axolotl (MFR), Red Sand Dollar (MFR), Jester Dragon (N), Unicorn (MR) | **Tiipawz**: Giraffe (FR) |
-| 19:11 | **abscbngma123456**: Reindeer Dragon ×16 | **Br0nt3123**: Ride-A-Pet Potion ×2 |
-| 19:11 | **abscbngma123456**: Reindeer Dragon ×8 | **aaa09aaa11**: Ride-A-Pet Potion |
-| 19:11 | **notashleyagreste**: Tutu | **cchloecrichtonsecret**: Crystal Egg ×14 |
-| 19:11 | **ToiletCult1**: Rat (MFR) | **angel2212P**: Snowshoe Hare (M) |
-| 19:11 | **gandersos**: Ezo Flying Squirrel (M) | **MakeupGirl_2008**: Snowshoe Hare ×15 |
-| 19:11 | **Teamouwu97**: Copycat, Scarebear, Elf Hat, Chef Hat, Cheesecake Hat | **sh9qi**: Strawberry Hatchlings |
-| 19:11 | **teddycutie7**: Turtle (FR), Robot | **princess_pizzanice**: Strawberry Hatchlings, Frost Fury (FR), Silverback Gorilla (R), Dango Penguins (N) |
-| 19:11 | **Icnobbadisalt**: Kangaroo (FR) | **MILANArynu1**: Fly-A-Pet Potion ×10 |
-| 19:11 | **amvgg189**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion ×3 | **Icnobbadisalt**: Turtle (FR) |
-| 19:11 | **paulamaganda11**: Reindeer Dragon ×5 | **cchloecrichtonsecret**: Crystal Egg ×18 |
-| 19:11 | **Rachellthebest1**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×6, Pet Handler Pro Certificate | **22kvibexs**: Candicorn (FR) |
-| 19:11 | **22kvibexs**: Munchkin Cat | **bloomysweetea**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion |
+| 19:15 | **abscbngma123456**: Crystal Egg ×18 | **Newfiebabyy**: Ride-A-Pet Potion |
+| 19:15 | **onlyme_lizal**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2, Golden Griffin, Muskrat | **xTenshii0o**: Frost Fury (FR) |
+| 19:15 | **xbreadheadx**: Dalmatian (MFR) | **ammadOwO2**: Lion Cub (MFR), Irish Water Spaniel (MFR), Goat (MFR), Sheeeeep (MFR), Nessie (MFR) |
+| 19:15 | **SanKonChia**: Reindeer Dragon ×18 | **lovinqmandi**: Ride-A-Pet Potion ×2 |
+| 19:15 | **akdloma**: Fly-A-Pet Potion, Ride-A-Pet Potion | **qw0rlixl**: Biodome Home |
+| 19:15 | **nabozari112**: Fly-A-Pet Potion ×10 | **mardhiahmarnah2020**: Ride-A-Pet Potion ×18 |
+| 19:15 | **TSM_HernanPWR**: Haetyphoon (N), Velocirooster | **gamereldark_YT**: Haetyphoon (N) |
+| 19:15 | **Itz_irchik2**: Turtle ×2, Turtle (R), Fairy Bat Dragon (FR), Pet Handler Pro Certificate ×2 | **Cryptoscutiee**: Silverback Gorilla (MFR) |
+| 19:15 | **LILINBLOOM**: Hedgehog (FR), Tuxedo Cat | **BonieeUwUJxHv**: Rainbow Maker |
+| 19:15 | **Rozvaga_2907**: Ride-A-Pet Potion ×6 | **agyhxttrxp3**: Velocirooster ×3 |
+| 19:15 | **skvirtos007**: Reindeer Dragon | **Little_Turtle122**: Poodle |
+| 19:15 | **direyeva2013**: Candicorn (FR), Turtle (NFR), Turtle (FR), Ride-A-Pet Potion, Fly-A-Pet Potion | **s_ixu**: Sugar Glider (NFR) |
+| 19:15 | **alipolinax**: Golden Dragon (R), Golden Griffin (R), Quetzalcoatl (R) | **ZidronCOl**: Ride-A-Pet Potion |
+| 19:15 | **alipolinax**: Starfish (FR), Starfish (R), Cat (NR) | **ZidronCOl**: Ride-A-Pet Potion |
+| 19:15 | **Fracti0us**: Hedgehog (R), Elephant (FR), Fly-A-Pet Potion ×6 | **kisses792**: Evil Unicorn (FR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
