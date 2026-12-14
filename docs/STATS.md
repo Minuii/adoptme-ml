@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 22:41 UTC by the scrape workflow._
+_Updated 2026-12-14 22:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-14 22:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 99,823 | 2026-12-14T22:40 |
-| elve | 34 | 114,197 | 2026-12-14T22:40 |
+| amvgg | 34 | 99,993 | 2026-12-14T22:45 |
+| elve | 34 | 114,241 | 2026-12-14T22:46 |
 
-## AMVGG completed trades: 166,486 total
+## AMVGG completed trades: 166,492 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-14 | 4,819 |
+| 2026-12-14 | 4,825 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
@@ -39,6 +39,12 @@ _Updated 2026-12-14 22:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:45 | **SPEWA_GON**: Cake Friend (M), Strawberry Hatchlings | **Giodg2006**: Candicorn, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 22:45 | **1Tinker2**: Dalmatian (FR), Chocolate Chip Bat Dragon (FR) | **Lozzza030**: Strawberry Shortcake Bat Dragon (NFR) |
+| 22:45 | **Trumba95**: Frost Dragon Headband | **desiredcupcakee**: Arctic Reindeer (FR) |
+| 22:45 | **Christopher1213kj**: Ketchup and Mustard Jetpack | **Milk_flae**: Fly-A-Pet Potion |
+| 22:45 | **tnna_000**: Alpaca | **XxOrochimaru_666xX**: Strawberry Shortcake Bat Dragon (FR) |
+| 22:45 | **Vixxiei**: Gingerbread Mansion, Candyfloss Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Magic House Door, Pink Hightops, Mighty Haetyphoon Animated Sticker | **1werido1**: Mermaid Mansion |
 | 22:36 | **H0LLYSHAUL**: Mule (MFR), Water Rabbit (MFR), Hippo (MFR), Black Macaque (M), Cow Calf (MR), Summer Walrus (M), Frost Fury (FR), Panda (NFR), Rose Dragon, Christmas Pudding Pup, Diamond Albatross, Maine Coon (M) | **LV_GG6**: Evil Unicorn (FR) |
 | 22:36 | **fridda1987**: Cherry-On-Top, Tiny Wings, Toaster Hat, Fly-A-Pet Potion | **mimoiroblox1**: Alley Cat (MFR) |
 | 22:36 | **Satamoke**: Ride-A-Pet Potion | **meibel_psycho**: Dango Penguins |
@@ -48,12 +54,6 @@ _Updated 2026-12-14 22:41 UTC by the scrape workflow._
 | 22:36 | **Nancy_280117**: Chocolate Dutch Guinea Pig (N) | **User_48066**: Dragonfruit Fox (NR) |
 | 22:36 | **ashleenee_xo**: Hooray Pink Mega Neon Paint | **thfcjasmine**: Ride-A-Pet Potion |
 | 22:36 | **LunaAqua5849**: Lion Cub (MFR), Sheeeeep (MFR), Copycat (MFR), Groundhog (MFR) | **dresstoimpress_817**: Peppermint Penguin (MFR) |
-| 22:36 | **Froggyy227**: Arctic Reindeer (R) | **BebraKY_1012**: Cabbit (FR), Zodiac Minion Chick (MFR), Reindeer Dragon (NFR), Haetyphoon (FR), Goldhorn (FR), Mr. Whiskerpips |
-| 22:36 | **12803_kki**: Chocolate Dutch Guinea Pig (N), Spring Bunny Feet | **elifanaekinci**: Fly-A-Pet Potion ×4 |
-| 22:36 | **salanahc**: Cuddly Candle | **tipp2x**: Reindeer Dragon ×3 |
-| 22:30 | **juanayala1500**: Goose, Grim Dragon (R) | **RegisteredPyromaniac**: Peppermint Penguin (R), Siamese Cat (R), Ride-A-Pet Potion |
-| 22:30 | **jam_bam10**: Ride-A-Pet Potion ×5 | **rotpargamer**: Rice Cake Rabbit (M) |
-| 22:30 | **xxxxproxxxx5500**: Candicorn | **ssundylan**: Lava Dragon (FR), Jester Dragon ×2, Jester Dragon (FR) |
 
 ## Elvebredd value changes: 65,301 since 2023-09-16
 
