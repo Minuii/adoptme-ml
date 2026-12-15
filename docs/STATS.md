@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 04:31 UTC by the scrape workflow._
+_Updated 2026-12-15 04:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 04:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 58,436 | 2026-12-15T04:30 |
-| elve | 35 | 66,265 | 2026-12-15T04:30 |
+| amvgg | 35 | 58,780 | 2026-12-15T04:40 |
+| elve | 35 | 66,789 | 2026-12-15T04:40 |
 
-## AMVGG completed trades: 167,399 total
+## AMVGG completed trades: 167,432 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 719 |
+| 2026-12-15 | 752 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 04:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:30 | **syavcas**: Giant Blue Scarab, Giant Black Scarab, Vermilion Butterfly, Scarlet Butterfly | **altaccmari18**: Ride-A-Pet Potion |
-| 04:30 | **Marjorievirgo**: Jester Dragon (NFR), Reindeer Dragon ×4 | **sen_kiTwT**: Strawberry Hatchlings ×2 |
-| 04:30 | **Sardana8173**: Strawberry Hatchlings ×2, Strawberry Hatchlings (FR), Fly-A-Pet Potion | **Pepper_Puddinn**: Kangaroo (NFR) |
-| 04:30 | **luvqbunbun**: Cabbit (FR), Candicorn, Strawberry Tortle, Border Collie, Pig (R), Ride-A-Pet Potion ×4 | **tsukkishimn**: Cryptid |
-| 04:30 | **undetected_shade**: Jester Dragon (N), Ride-A-Pet Potion | **eminano349**: Albino Monkey (FR) |
-| 04:30 | **GrindAccount_N1**: Maneki-Neko, Lunar Gold Tiger (N), Orange Betta Fish (N), Water Opossum (N), Ermine (N), Mr. Whiskerpips (N), Water Moon Bear (N), Badger (N), Chihuahua (N), Magma Moose (N), Pomeranian (N), Cake Friend, Milk Choccybunny (M) | **jellyfish1248396**: Strawberry Hatchlings |
-| 04:30 | **gamingwithfika2019**: Cerberus (FR), Solaris (R), Golden Penguin, Cozy Mistletroll (M) | **Eastgermanymochi**: Strawberry Hatchlings |
-| 04:30 | **rostyslavpro666**: Reindeer Dragon ×6 | **Eastgermanymochi**: Ride-A-Pet Potion |
-| 04:30 | **stargxldani**: Frost Dragon (MFR) | **elchris2008**: Haetae (NFR) ×2, Owl (FR), Parrot (FR), Kangaroo (MFR), Mini Pig (FR), Goat |
-| 04:30 | **Destellosolarhz**: Dalmatian (FR), Shark Puppy (FR), Frost Unicorn (R), Strawberry Hatchlings (FR), Aurora Fox | **2_chaeyoung**: Cryptid (FR) |
-| 04:30 | **str4lvvnie**: Ezo Flying Squirrel (N) | **Alesta_2021**: Ezo Flying Squirrel ×6 |
-| 04:30 | **Ririlewis67**: Mule (NR), Pain au Chat (N), Rice Cake Rabbit (N), Stray Cat Dragon (N), Boohoo (M) | **V1v1dcor3**: Strawberry Hatchlings |
-| 04:30 | **Agus2429zg**: Goose (FR), Mini Pig (FR) | **MinhLovesFurriess**: Sugar Glider (NFR) |
-| 04:30 | **hell00kittyy0000**: Lavender Dragon (N) | **Quizzaff**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2 |
-| 04:30 | **unicorngirlss71**: Evil Unicorn (FR), Turtle, Kangaroo (FR) ×2, Sheeeeep | **lirysos**: Parrot (FR) |
+| 04:40 | **Water_ballll**: Crimson Heatwave Mega Neon Paint | **r0bl0x_kully**: Apple Crumble Mega Neon Paint |
+| 04:40 | **121bannafreeicecream**: Cotton Candy Hat | **FaraRisni_2809**: Thinking Hat |
+| 04:40 | **is_Hector**: Ride-A-Pet Potion, Three Blind Mice | **syavcas**: Onza (M) |
+| 04:40 | **didxodid1**: Arctic Fox (FR) | **Layla999_gamer**: Cozy Cabin |
+| 04:40 | **is_Hector**: Chihuahua (MFR) | **Diec19Nuevec**: Brown Bear (FR), Pet Handler Pro Certificate |
+| 04:40 | **kiraaqqw**: Ride-A-Pet Potion ×2 | **pudimnn9**: Pet Handler Pro Certificate |
+| 04:40 | **Veraca2900**: Owl (FR) | **eliycara**: Crow (FR), Snow Monkey (MFR), Business Monkey (MFR) |
+| 04:40 | **AvaLil2010**: Quokka (MFR) | **santipro6899**: Snowball Pug (MR), Cotton Candy Hat, Candyfloss Mega Neon Paint |
+| 04:40 | **exorstiionn**: Rainbow Stroller | **is_Hector**: Ride-A-Pet Potion |
+| 04:40 | **Robloxiana_xxx2011**: Quokka (MFR) | **mellyhosten042782**: Pupcake (MFR) |
+| 04:40 | **PhoenixEpic85**: Reindeer Dragon ×12 | **Candron6**: Ride-A-Pet Potion ×2 |
+| 04:40 | **HxneyxJazzy**: Turtle (FR), Brown Springer Spaniel (NR), Queen Bee | **Paipapaprapaa**: Brown Bear (NFR), Polar Bear (NFR) |
+| 04:40 | **n34ri4hd4n311e**: Hooray ×6 | **sdean716**: Ride-A-Pet Potion |
+| 04:40 | **Z1NCHES**: Hedgehog (R), Brown Bear (R), Fly-A-Pet Potion | **qpqpqpioooo**: Elephant (NR), Cow (FR) |
+| 04:40 | **MatchaL0veer**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Albino Bat, Pupcicle, Ezo Flying Squirrel (N) | **syavcas**: Goth Shoes, Rain Boots |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
