@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 04:16 UTC by the scrape workflow._
+_Updated 2026-12-15 04:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 04:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 57,938 | 2026-12-15T04:15 |
-| elve | 35 | 65,815 | 2026-12-15T04:16 |
+| amvgg | 35 | 58,261 | 2026-12-15T04:25 |
+| elve | 35 | 66,258 | 2026-12-15T04:25 |
 
-## AMVGG completed trades: 167,358 total
+## AMVGG completed trades: 167,378 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 678 |
+| 2026-12-15 | 698 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 04:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:15 | **aumanpu**: Candicorn (R) | **byrmallga**: Puptune (MR), Frost Fury (R), Ride-A-Pet Potion ×3, Alley Cat, Flower Power Duckling, Ranger Beaver, Bunny Ear Tiara |
-| 04:11 | **Dizzy_altxxx**: Jacobin Pigeon (M) ×3, Classic Trade Stand | **age_po33**: Fly-A-Pet Potion |
-| 04:11 | **LvxlyCloudz**: Ice Cream Cone Hat | **MartiAragonyt**: Reindeer Dragon (M) |
-| 04:11 | **LvxlyCloudz**: Binturong (N), Pupcicle | **StinkyNadine**: Pom Pom Lemming (M), Snowshoe Hare (M) |
-| 04:11 | **Ohkayii**: Strawberry Shortcake Bat Dragon (FR) | **balen_112**: Candicorn (NFR) |
-| 04:11 | **MLOK_VIP**: Haetae (FR) ×2, Haetae (R), Haetae, Rain Cloud Hat | **Kui_Yeager**: Owl (NFR) |
-| 04:06 | **is_Hector**: Snowshoe Hare (M), Fly-A-Pet Potion, Ride-A-Pet Potion | **j2nrrz**: Chihuahua (MFR) |
-| 04:06 | **nastysa14888**: Alley Cat (NR), Fly-A-Pet Potion, Ride-A-Pet Potion | **j2nrrz**: Border Collie (FR) |
-| 04:06 | **Reizo_08**: Strawberry Hatchlings (FR), Jester Dragon, Copycat | **pudimnn9**: Tuxedo Cat (MFR) |
-| 04:06 | **Diwk_isgood**: Cow (FR), Candicorn (R) | **Iluvcatstheyarekool**: Arctic Reindeer (FR) |
-| 04:06 | **stvrcasm**: Goose (MFR), Unicorn Horn, Toaster Hat | **LilithCGEye**: Hot Doggo (MFR) |
-| 04:06 | **aumanpu**: Alley Cat, Royal Moon Egg, Peacock (R), Flower Power Duckling, Ranger Beaver, Bunny Ear Tiara | **Vel3vet_yes**: Ride-A-Pet Potion ×6 |
-| 04:06 | **YerlyDiSar45**: Spring Bunny Hood | **camiilita_7w7**: Ride-A-Pet Potion ×4 |
-| 04:06 | **booluqx**: Kangaroo (FR) | **gamereldark_YT**: Scorching Kaijunior, Velocirooster, Chocolate Dutch Guinea Pig, Wild Boar, Super Saru, Orange Butterfly, Drake, Fanghorn Tortoise (N), Glyptodon (N), Toasty Red Panda (R), Ermine (N), 2021 Uplift Butterfly (FR) ×2, Aye Aye (M), Stray Cat Dragon (N), Fly-A-Pet Potion ×2, Samoyed (N) |
-| 04:06 | **hearts4poohbear2012**: Frost Phoenix (NR), Axolotl, Snorgle | **gamereldark_YT**: Strawberry Hatchlings |
+| 04:21 | **ilycameli**: Strawberry Hatchlings (FR) | **GrindAccount_N1**: Dango Penguins ×2, Dango Penguins (R), Haetyphoon, Cute-A-Cabra (MR) |
+| 04:21 | **Miss_Akashaii**: Ride-A-Pet Potion | **jaliskawaii**: Blossom Snake (N) |
+| 04:21 | **r9ya1ty**: Alley Cat | **Nvllixy**: Dumpling Friend Hat, Butter Knife, White Chef Hat |
+| 04:21 | **sweeftheart**: Chocolate Dutch Guinea Pig ×4 | **bubbleyish**: Dango Penguins ×5 |
+| 04:21 | **Alyzam1603**: Bush Elephant (FR) | **dyna911**: Grim Dragon (FR), Ride-A-Pet Potion |
+| 04:21 | **twixxiss1**: Ride-A-Pet Potion | **isaac_os2r**: White Choccybunny (M) |
+| 04:21 | **bigstar19902**: Reindeer Dragon ×3 | **Kepu_09362**: Ride-A-Pet Potion |
+| 04:21 | **Robloxiana_xxx2011**: Space Whale (MFR) | **Ech0_R0s3**: Dire Wolf (MFR), Maine Coon (MFR) |
+| 04:21 | **baysan59**: Werewolf, Ride-A-Pet Potion | **Weatherboy282**: Crocodile (R) |
+| 04:21 | **Kenny_thealien**: Chocolate Dutch Guinea Pig (M), Rainbow Maker, Quokka (M) | **Sunnywizz**: Sakura Spirit (MFR) |
+| 04:21 | **Egart975**: Turtle (R) | **Urfavorite1225**: Fairy Bat Dragon (FR) |
+| 04:21 | **Oliver20717**: Border Collie, Arctic Fox (FR), Arctic Fox (R), Ride-A-Pet Potion | **luvyerh**: Peppermint Penguin |
+| 04:21 | **cakilla28**: Brown Springer Spaniel (MFR) | **hell00kittyy0000**: Ice Cream Hermit Crab (N), Panda (NFR), S'mores Raccoon (NFR), Puffer Fish, Flaming Fox, Dango Penguins (NR) |
+| 04:21 | **Yo_k4wai**: Frost Unicorn (F) | **danlij243**: Frost Fury (R), Tuxedo Cat (N), Fly-A-Pet Potion ×2 |
+| 04:21 | **LvxlyCloudz**: Cow (FR) ×3, Kangaroo (FR), Kangaroo (NFR), Hedgehog (FR), Hedgehog (R), Dalmatian (FR), Kangaroo (R), Lunar Gold Tiger (MFR) | **KakpapaloXaxaxa**: Giraffe (FR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
