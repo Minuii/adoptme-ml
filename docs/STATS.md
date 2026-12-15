@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 22:41 UTC by the scrape workflow._
+_Updated 2026-12-15 22:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 22:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 94,055 | 2026-12-15T22:40 |
-| elve | 35 | 107,803 | 2026-12-15T22:40 |
+| amvgg | 35 | 94,237 | 2026-12-15T22:45 |
+| elve | 35 | 107,837 | 2026-12-15T22:46 |
 
-## AMVGG completed trades: 170,896 total
+## AMVGG completed trades: 170,905 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 4,216 |
+| 2026-12-15 | 4,225 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 22:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:45 | **24xJoys**: Cow (R) | **mimimochi2012**: Cherry-On-Top |
+| 22:45 | **Jellybeans_8789**: Honey Badger (NR), Tiny Wings | **24xJoys**: Giant Anteater (N), Sailor Cap |
+| 22:45 | **Abigail10n88**: Ride-A-Pet Potion | **CrystalGem_999**: Ezo Flying Squirrel ×16 |
+| 22:45 | **Mariia_milkii**: Cabbit (R), Border Collie (R), Cherry Blossom Hang Glider, Spring Bunny Feet | **Cosmo_syx**: Dalmatian (FR) |
+| 22:45 | **La_boyMich15**: Kangaroo (FR), Unicorn (NFR), Unicorn (R), Llama, Count Slothula (N), Silly Duck (F), Elf Hat, French Bulldog, Winged Horse (FR), Winged Horse (R), Ocean Egg | **Luna5980414**: Cow (FR) |
+| 22:45 | **Preppy_malsie**: Giraffe (MFR), Crow (MFR), Shadow Dragon (NFR), Frost Dragon (FR) ×2, Parrot (NFR), Cow (FR) | **kaylamicmi**: Bat Dragon (MFR) |
+| 22:45 | **Andypandy224111**: Frost Dragon (FR) | **M40LVRRI**: Owl (FR), Cryptid (FR) |
+| 22:45 | **pudimd_echocolate**: Peppermint Penguin (NFR), Grim Dragon (FR), Werewolf (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **Brixbrielle17**: Balloon Unicorn (FR) |
+| 22:45 | **Asya_foxii**: Peppermint Penguin (R), Ride-A-Pet Potion ×2, Pet Handler Pro Certificate | **hrxts4cxtplxsh**: Sugar Glider (R) |
 | 22:40 | **forto04111**: Siamese Cat (NFR), Cabbit (FR), Peppermint Penguin (FR), Peppermint Penguin (R), Turtle (FR), Fairy Bat Dragon (FR), Bush Elephant, Winged Tiger (FR), Pig (R), Strawberry Hatchlings (R), Pig | **ElFanan_Asser**: Frost Dragon (FR) |
 | 22:40 | **AikoUchiha_xX**: Reindeer Dragon ×16 | **Alexis_Shana**: Pet Handler Pro Certificate |
 | 22:40 | **roblox_user_7839744158**: Ranger Beaver (MFR), Christmas Pudding Pup | **alisawwou**: Shark Puppy (FR), Moose Calf |
 | 22:40 | **Dangamingforlife**: Orca ×2 | **Hopbell05**: Paint Sealer |
 | 22:40 | **seb_ihhh**: Reindeer Dragon ×8 | **isa180695**: Ride-A-Pet Potion |
 | 22:40 | **incognitada121**: Strawberry Hatchlings (NR) | **SpinosaurusLover4Eva**: Cow (FR) |
-| 22:40 | **XxBspGirliiixX**: Monkey (M) | **BINX_3450**: Monkey (NR), Cattuccino ×3, 2D Kitty |
-| 22:40 | **Traderieeeeeeeee1**: Arctic Reindeer (NFR), Ice Cream Cone Hat | **siennaspiromogs**: Hot Doggo (NFR) |
-| 22:40 | **keezzo_oo**: Sakura Spirit (FR), Cerberus (R), Catte (N), Jester Dragon, Dire Wolf (M), Stray Cat Dragon (M), Ghost Bunny | **BUTCHER_MODE**: Kangaroo (FR) |
-| 22:40 | **kursedml**: Werewolf (NFR), Lavender Dragon (NFR), Bunny Swirl (M), S'mores Raccoon (MFR), Sheeeeep (N), Pupcake (M), Zombie Buffalo (R), Great Pyrenees (N), Haetyphoon, Frost Fury, Sugar Axolotl (R), Raccoon (MR), Yule Log Dog, Dire Wolf (M), Brown Bear, Hyena (NR), Amami Rabbit (NR), Red Dutch Guinea Pig | **adoptmegolden93**: Werewolf (MFR) |
-| 22:40 | **xeniroth**: Alley Cat | **blight_shine00**: Reindeer Dragon ×16 |
-| 22:40 | **bruisedmytoe**: Unicorn, Sushi Penguin | **uqxiyeol**: Fly-A-Pet Potion |
-| 22:40 | **vorvara161**: Dango Penguins, Stray Cat Dragon (M), Skelicorn (MFR), Elf Hat, Candy Hare (NFR) | **Tealcoeachell711**: Kangaroo (FR) |
-| 22:35 | **annoying9310**: Cryptid (FR), Strawberry Shortcake Bat Dragon (FR) ×3, Cryptid (NFR), Siamese Cat (MFR), Alley Cat (MFR), Zombie Wolf (MFR), Corn Doggo (MFR), Chocolate Dutch Guinea Pig (MFR), Shrew (NFR), Rainbow Maker, Burger Boots | **DeMoV77**: Cryptid (MFR) |
-| 22:35 | **iimarai3**: Mr. Whiskerpips, Pupcicle, Tarsier | **Elmasinsano_392**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
