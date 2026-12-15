@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 21:41 UTC by the scrape workflow._
+_Updated 2026-12-15 21:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 21:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 92,059 | 2026-12-15T21:40 |
-| elve | 35 | 105,404 | 2026-12-15T21:40 |
+| amvgg | 35 | 92,236 | 2026-12-15T21:45 |
+| elve | 35 | 105,456 | 2026-12-15T21:46 |
 
-## AMVGG completed trades: 170,703 total
+## AMVGG completed trades: 170,710 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 4,023 |
+| 2026-12-15 | 4,030 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,6 +39,13 @@ _Updated 2026-12-15 21:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 21:45 | **Verqsyx**: Ride-A-Pet Potion ×2, Oakee (M) | **hsakuma**: Snowshoe Hare ×18 |
+| 21:45 | **elproXD_7v7**: Chihuahua ×10 | **Christmas67026**: Fly-A-Pet Potion |
+| 21:45 | **hardtolovegently**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **zzsegundozz**: Cabbit (FR) |
+| 21:45 | **1luvdolls**: Peppermint Penguin (NFR) | **add1wxDDD**: Haetae (FR) |
+| 21:45 | **nooby2811**: Copycat (NR) | **liiylvm**: Ghost Wolf (M), Royal Palace Spaniel (MFR), Kitty Bat (M), Butter Knife, White Chef Hat, Mexican Wolf (M), Elasmosaurus, Patchy Bear (M) |
+| 21:45 | **bunnszi**: Ride-A-Pet Potion | **Lasagnalover391**: Cupcake Sprinkle Wings, Shark Swimcap |
+| 21:45 | **otonite7**: Mermicorn (MFR), Chocolate Dutch Guinea Pig (MFR), Ride-A-Pet Potion | **DeathEl14s**: Balloon Unicorn (FR), Albino Monkey (MFR), Goose (FR) |
 | 21:40 | **Sksisisisiskskjssja**: Pomeranian (R), Koi Carp (R), Abyssinian Cat (N), Jumpscare (N) | **AndresPatato**: Ride-A-Pet Potion |
 | 21:40 | **unicorn59559**: Gemstone Egg ×5 | **Popp_902**: Fly-A-Pet Potion |
 | 21:40 | **balen_112**: Fly-A-Pet Potion, Ride-A-Pet Potion | **shadow23xd_YT**: Emberlight, Toasty Red Panda (NR), Leopard Cat, Eggnog Dog |
@@ -47,13 +54,6 @@ _Updated 2026-12-15 21:41 UTC by the scrape workflow._
 | 21:40 | **j2v73r**: Snowshoe Hare (N), Ribbon Seal (M), Dirty Ducky (N), Jumpscare (M), Pupcicle (R) | **Navilolp**: Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 21:40 | **MissMaryCornfield**: Retired Egg ×4 | **Sianacooll**: Purrowl |
 | 21:40 | **alisawwou**: Puppeteer Hand, Cherry Blossom Tree Sticker, Cherry Blossom Flower Sticker | **Michi_Renatita**: Classic Trade Stand |
-| 21:40 | **wh0s_faithy**: Pineapple Owl (R) | **Eva994494**: Cake Friend (N) |
-| 21:40 | **Sunshineyskies**: Giraffe (FR) | **Um_HelloImAperson**: Parrot (NFR), Fairy Bat Dragon (FR), Crocodile, Munchkin Cat, Elephant |
-| 21:40 | **Bufordtea**: Owl (FR), Peppermint Penguin (NFR), 2022 Birthday Cake | **JamesH2412**: Crow (NFR) |
-| 21:40 | **discoboomzz**: Fly-A-Pet Potion | **madyoo29**: Snowshoe Hare ×16 |
-| 21:40 | **XxSunshine_SunsetsxX**: Ballet Swan | **rose_eunchae2**: Fly-A-Pet Potion ×2 |
-| 21:40 | **Nombredeususarios**: Shark Puppy | **AugustTrading2025**: Munchkin Cat |
-| 21:36 | **itzbluery**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion ×6 | **ELOSOCURIOSO**: Mermicorn |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
