@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 00:11 UTC by the scrape workflow._
+_Updated 2026-12-15 00:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 00:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 49,406 | 2026-12-15T00:11 |
-| elve | 35 | 57,088 | 2026-12-15T00:10 |
+| amvgg | 35 | 49,630 | 2026-12-15T00:15 |
+| elve | 35 | 57,138 | 2026-12-15T00:16 |
 
-## AMVGG completed trades: 166,722 total
+## AMVGG completed trades: 166,724 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 42 |
+| 2026-12-15 | 44 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,6 +39,8 @@ _Updated 2026-12-15 00:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:15 | **snyyyp**: Kangaroo (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **villatoro_17**: Pig (FR) ×2 |
+| 00:15 | **cya_adoptmechallange**: Ride-A-Pet Potion ×5 | **user9461037**: Unicorn (NFR) |
 | 00:11 | **BatDragon_Cutie**: Sheeeeep (NFR) | **lovesrockyy**: Matcha Cat (NFR) |
 | 00:11 | **Danila121219**: Matcha Cat (NR) | **lovesrockyy**: Kangaroo (FR) |
 | 00:11 | **velqik**: Shiba Inu (N), Waffle Wyrm (N), Cherub Chipmunk (N), Clumpty (N), Granny Wolf (N), Buffalo (N), Jiggly Jerboa (N) | **ChangeHerWay**: Ride-A-Pet Potion |
@@ -52,8 +54,6 @@ _Updated 2026-12-15 00:11 UTC by the scrape workflow._
 | 00:11 | **abbyissocool_lol**: Crystal Egg ×7 | **msmirrorball89**: Happy Duckling |
 | 00:11 | **unicorndeena8**: Arctic Reindeer (FR), Sheeeeep (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **BatDragon_Cutie**: Cow (NFR) |
 | 00:11 | **SanKonChia**: Reindeer Dragon ×18 | **ieeivv**: Ride-A-Pet Potion ×2 |
-| 00:11 | **SanKonChia**: Reindeer Dragon ×9 | **LunitaJere**: Ride-A-Pet Potion |
-| 00:11 | **bg_waa**: Unicorn Horn, Alpaca | **alien_lol34**: Cow (FR), Kangaroo (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
