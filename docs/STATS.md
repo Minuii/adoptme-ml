@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-14 23:56 UTC by the scrape workflow._
+_Updated 2026-12-15 00:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,13 +13,14 @@ _Updated 2026-12-14 23:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 34 | 102,160 | 2026-12-14T23:55 |
-| elve | 34 | 117,404 | 2026-12-14T23:55 |
+| amvgg | 35 | 49,043 | 2026-12-15T00:01 |
+| elve | 35 | 56,471 | 2026-12-15T00:01 |
 
-## AMVGG completed trades: 166,680 total
+## AMVGG completed trades: 166,685 total
 
 | Day (UTC) | Trades |
 |---|---|
+| 2026-12-15 | 5 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -33,12 +34,16 @@ _Updated 2026-12-14 23:56 UTC by the scrape workflow._
 | 2026-12-04 | 4,581 |
 | 2026-12-03 | 4,150 |
 | 2026-12-02 | 4,232 |
-| 2026-12-01 | 4,236 |
 
 ### Latest 15
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:01 | **scrossgirl**: Spring Bunny Hood, Peachick (M), Goth Shoes, Sailor Cap, Spring Bunny Feet, Eco Brown Earth-Wizard Hat | **o8ayn**: Rain Cloud Hat |
+| 00:01 | **scrossgirl**: Spring Bunny Hood, Peachick (M), Goth Shoes, Spring Bunny Feet, Sailor Cap, Eco Brown Earth-Wizard Hat | **o8ayn**: Rain Cloud Hat |
+| 00:01 | **hensij3n**: Munchkin Cat (MR), Ride-A-Pet Potion | **uskewjjw**: Mermicorn (NR), Fly-A-Pet Potion |
+| 00:01 | **Sla_100porcento**: Candicorn (R) | **DA_RealRio2**: Albino Monkey (FR) |
+| 00:01 | **stitchedeyesholder**: Munchkin Cat (NFR), Spring Bunny Hood | **BR4Y4N1027**: Cow (FR) |
 | 23:55 | **cesarx_o**: Mermicorn, Mermicorn (FR) | **MaleAakarshMale**: Alpaca (FR), Frost Unicorn (FR), Ride-A-Pet Potion ×4 |
 | 23:55 | **Meiilia5**: Reindeer Dragon ×10 | **Danik198419**: Fly-A-Pet Potion |
 | 23:55 | **GrindAccount_N1**: Frostbite Bear (MFR), Frostbite Bear | **kippistummel**: Albino Monkey (FR), Unicorn (MFR), Chocolate Dutch Guinea Pig (MFR), Jester Dragon (NFR), Fallow Deer (MFR) |
@@ -49,11 +54,6 @@ _Updated 2026-12-14 23:56 UTC by the scrape workflow._
 | 23:55 | **irusik_rbx0**: Paint Sealer ×12 | **BR4Y4N1027**: Ride-A-Pet Potion |
 | 23:55 | **Ynxds**: Orchid Butterfly (NFR) | **ise_0889**: Crow (NFR) |
 | 23:55 | **IN3AL0H4**: Owl (FR), Caterpillar (MFR), Unicorn Horn | **kennybear2009**: Mini Pig (MFR) |
-| 23:55 | **Starlight_ZolsGirl**: Clementine Owl | **OButterFlyPrincess0**: Momma Moose |
-| 23:55 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **wassupwithu**: Ride-A-Pet Potion |
-| 23:55 | **bella94255**: Crocodile (FR) | **LIKAN_0410**: Bauble Buddies (M), Aussie Egg, Great Pyrenees (N), Skunk (N), Danger Egg |
-| 23:55 | **Mosh13mash**: Pig (R), Pig ×3, Arctic Fox (R), Fly-A-Pet Potion ×2, Chicken, Ghost Wolf (M) | **snyyyp**: Turtle (FR) ×2 |
-| 23:55 | **maximishereyk1**: Owl (FR) ×3, Bush Elephant (MFR) | **Jeheon07**: Bat Dragon (FR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
