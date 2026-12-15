@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 07:41 UTC by the scrape workflow._
+_Updated 2026-12-15 07:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 07:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 64,325 | 2026-12-15T07:40 |
-| elve | 35 | 73,501 | 2026-12-15T07:40 |
+| amvgg | 35 | 64,469 | 2026-12-15T07:45 |
+| elve | 35 | 73,540 | 2026-12-15T07:46 |
 
-## AMVGG completed trades: 167,873 total
+## AMVGG completed trades: 167,876 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 1,193 |
+| 2026-12-15 | 1,196 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,6 +39,9 @@ _Updated 2026-12-15 07:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:45 | **tymbarkp2**: Chocolate Chip Bat Dragon (NFR), Munchkin Cat (FR), Munchkin Cat, Raccoon (MR) | **xyza_starsmonica**: Haetae (FR) |
+| 07:45 | **columbariums**: Fly-A-Pet Potion | **xkikiDi3reaperx**: Gemstone Egg ×3 |
+| 07:45 | **guhhykk**: Nessie, German Shepherd (N), Ride-A-Pet Potion ×3, Hamster (N) | **wlwlovs_77**: Munchkin Cat (R) |
 | 07:40 | **oda_dozaa037**: Siamese Cat (R), Crocodile (FR), Shark Puppy (R) | **SpinosaurusLover4Eva**: Mini Pig (FR) |
 | 07:40 | **Calughm**: Cheetah | **ELp3p3_66**: T-Rex (FR) |
 | 07:40 | **0ABX7**: African Wild Dog (FR), Haetae (FR), Unicorn Horn, Mirai Moth (MFR) | **gogosicavesela1**: Frost Dragon (FR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-15 07:41 UTC by the scrape workflow._
 | 07:40 | **UltralogangamesHQ**: Chihuahua ×6 | **hellomaw111**: Ride-A-Pet Potion |
 | 07:40 | **neliadaaa**: Siamese Cat (R), Cow (FR) | **AutoHasRisen**: Siamese Cat (NFR), Pancake Stack, Ride-A-Pet Potion |
 | 07:40 | **isaiahswife67**: Ride-A-Pet Potion ×5 | **CoOl_NaMeDuH**: Unicorn (NFR) |
-| 07:40 | **loveyy232**: Strawberry Hatchlings | **Jazzeycats**: Sea Slug |
-| 07:40 | **itsvaleriaotz**: Desert Egg, Royal Fairytale Egg ×2, Garden Egg, Golden Egg | **prolugot**: Ride-A-Pet Potion |
-| 07:40 | **LoriDreamy123**: Turtle (FR), Rain Cloud Hat, Ride-A-Pet Potion | **userulikk**: Arctic Fox (FR), Arctic Fox (R), Caelum Cervi (R), Ballet Swan ×2, Hare, Hyena (R), Candy Hare (FR), Lamb |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
