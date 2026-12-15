@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 02:40 UTC by the scrape workflow._
+_Updated 2026-12-15 02:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 02:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 54,914 | 2026-12-15T02:40 |
-| elve | 35 | 62,643 | 2026-12-15T02:40 |
+| amvgg | 35 | 55,081 | 2026-12-15T02:45 |
+| elve | 35 | 62,681 | 2026-12-15T02:46 |
 
-## AMVGG completed trades: 167,123 total
+## AMVGG completed trades: 167,141 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 443 |
+| 2026-12-15 | 461 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 02:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:40 | **CutelittleCupcakeYT**: Fly-A-Pet Potion | **cottoncandyhair2019**: Reindeer Dragon ×10 |
-| 02:35 | **maeleemoon**: Cryptid (M), Frostbite Bear (M), Polar Bear (M) | **No_R3gretz**: Crow (MFR) |
-| 02:35 | **strewberriboo**: Reindeer Dragon ×7 | **lenziewenz**: Fly-A-Pet Potion |
-| 02:35 | **LoriDreamy123**: Mrs. Whiskerpips, Little Lamb (N), Stitches (N) ×2, Happy Duckling ×2, Purrowl (N), Picnic Basket, Diamond Unicorn | **lenziewenz**: Fly-A-Pet Potion |
-| 02:35 | **Papitascongaseosa_xD**: Chocolate Chip Bat Dragon Backpack | **3FFEGREEG**: Ride-A-Pet Potion |
-| 02:35 | **leahpetal_mist**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×2 | **MirakleLady**: Unicorn (MFR) |
-| 02:35 | **AvaLil2010**: Pig (R), Frostbite Bear and Cub Animated Sticker | **corvet20000**: Owlbear (FR), Meerkat (R), Heart Bow, Bewitched Hat |
-| 02:35 | **MirakleLady**: Ride-A-Pet Potion | **Zaraza_Kahtan1**: Hooray ×4 |
-| 02:35 | **Delia_dontknow**: Water Rabbit | **Sunfl0werBee17**: Nautilus ×2 |
-| 02:30 | **Pau_006b**: Alley Cat (MFR) | **lockefoo**: Strawberry Hatchlings (NFR), Strawberry Hatchlings |
-| 02:30 | **Vxlyrics**: Orange Butterfly (MR) | **baibai_nainai00**: Pudding Cat (M), Highland Cow (MFR) |
-| 02:30 | **siesie09_x**: Rainbow Maker, German Shepherd (MR) | **Lqvari**: Unicorn Horn, Candicorn (NFR), Munchkin Cat (NFR) |
-| 02:30 | **autumngrace777**: Peppermint Penguin (R), Tiny Wings | **Loverliere4**: Tortuga de la Isla (NFR), Arctic Fox, Rose Dragon (R), Kitty Bat (N), Fly-A-Pet Potion, Pupcicle |
-| 02:30 | **AltMarcy**: Dango Penguins (R) | **providentiaIl**: Fly-A-Pet Potion |
-| 02:30 | **umaicitian**: Aurora Fox (NR) | **providentiaIl**: Strawberry Hatchlings, Strawberry Hatchlings (FR) |
+| 02:45 | **wodyslol**: Ride-A-Pet Potion | **genesisgameryt504**: Reindeer Dragon ×8 |
+| 02:45 | **XxSunshine_SunsetsxX**: Christmas Pudding Pup (FR), Meerkat, Latte Kitsune | **Artloverpaintlover**: Munchkin Cat |
+| 02:45 | **terribleteddyy**: Spring Bunny Hood | **candicorn24hrs**: Rose Dragon |
+| 02:45 | **maddogcd**: Kangaroo (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **palimben203**: Strawberry Shortcake Bat Dragon (FR) |
+| 02:45 | **lole_001**: Siamese Cat (R), Munchkin Cat (R) | **PerahiiSpy**: Unicorn Horn, Tiny Wings |
+| 02:45 | **lilybestaly**: Irish Water Spaniel (MFR) | **maya201013s**: Munchkin Cat (MFR), Dango Penguins (MFR) |
+| 02:45 | **providentiaIl**: Strawberry Hatchlings ×4, Ride-A-Pet Potion | **lilybestaly**: Dango Penguins (MFR), Shark Puppy |
+| 02:45 | **LlamaCool_5**: 2022 Birthday Cupcake Shoes, Bready Necklace | **Abaddon_Kisser666**: Unicorn Horn |
+| 02:45 | **julleeai**: Haetae (FR) | **recos0401**: Frost Dragon Backpack |
+| 02:45 | **juanp2007_q**: Neon Green Scooter, Neon Red Scooter | **zfjsfitst55**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 02:45 | **Sl1m_shAdsy**: Crow (FR) | **sinskin99**: Mini Pig (FR), Cabbit (FR), Sugar Glider (FR), Siamese Cat, Majestic Pony (NR), Mini Schnauzer |
+| 02:45 | **Babyzoe_11**: Werewolf (FR) | **Yamg8772**: Strawberry Hatchlings (FR) |
+| 02:45 | **killirwYo**: Cow (R), Ride-A-Pet Potion | **Marsh0ll1**: Chocolate Chip Bat Dragon (FR) |
+| 02:45 | **smhalann**: Candyfloss Chick (FR) | **Mr_Flowerwasachicken**: Dragonfruit Fox (MFR) |
+| 02:45 | **iuniblak0**: Alicorn ×2, Ancient Dragon, Diamond Griffin, Diamond Dragon ×2, Dragonfly ×4, Golden Griffin, Purrowl ×2, Skelicorn ×2, Three Blind Mice, Blue Whale | **LoveRancee**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
