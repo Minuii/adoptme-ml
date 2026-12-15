@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 21:26 UTC by the scrape workflow._
+_Updated 2026-12-15 21:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 21:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 91,555 | 2026-12-15T21:26 |
-| elve | 35 | 104,880 | 2026-12-15T21:25 |
+| amvgg | 35 | 91,731 | 2026-12-15T21:30 |
+| elve | 35 | 104,906 | 2026-12-15T21:30 |
 
-## AMVGG completed trades: 170,644 total
+## AMVGG completed trades: 170,651 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 3,964 |
+| 2026-12-15 | 3,971 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,6 +39,13 @@ _Updated 2026-12-15 21:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 21:30 | **meggy_192**: Copycat | **loisvalerie**: Ezo Flying Squirrel ×18 |
+| 21:30 | **meggy_192**: Strawberry Hatchlings | **beatrizstagi**: Mochi Meow ×18 |
+| 21:30 | **nic0a_qq**: Unicorn (NR), Pomeranian | **themodle36**: Ride-A-Pet Potion ×4 |
+| 21:30 | **Iaeko**: Postie Van | **YANA_568646**: Paint Sealer |
+| 21:30 | **Giodg2006**: Cherub Chipmunk (M), Strawberry Shortcake Bow | **Vikakelera**: Ride-A-Pet Potion |
+| 21:30 | **Bexyoxx**: Chocolate Dutch Guinea Pig (MR), Cupid Dragon (FR) | **loboauuuu7**: Crocodile (NFR) |
+| 21:30 | **Cosmo_syx**: Kangaroo (FR), Fly-A-Pet Potion | **Giodg2006**: Tiny Wings, Unicorn Backpack, Pancake Stack ×2, Ride-A-Pet Potion |
 | 21:26 | **Popp_902**: Fly-A-Pet Potion, Clockwork Mouse (M) | **powerof_theM**: Onza (MR), Ribbon Seal (M), Jacobin Pigeon (M) |
 | 21:26 | **GoldenYeeter1**: Kangaroo (R), Kangaroo (NFR), Turtle (NFR), Fairy Bat Dragon (FR), Cow (R), Shark Puppy (R), Strawberry Tortle, Ice Golem (NFR), Frost Phoenix (NR), King Bee (MFR), Mini Schnauzer (MFR), Blue Ringed Octopus (MFR), Flower Power Duckling (MFR), Wolf (MFR), Phoenix (NFR) | **akzoad**: Frost Dragon (FR) |
 | 21:26 | **activexchxrli**: Mini Pig (R) ×3, Goose, Fallow Deer (NR), Panda, Fly-A-Pet Potion | **NummieNummiegirl**: Owl (FR) |
@@ -47,13 +54,6 @@ _Updated 2026-12-15 21:26 UTC by the scrape workflow._
 | 21:26 | **moonlightnovax**: Cryptid (FR), Fly-A-Pet Potion | **ii_ant4x20c**: Chocolate Chip Bat Dragon (NFR) |
 | 21:26 | **Durcardaa**: Diamond Griffin (R), Dracula Parrot, Hooray ×2 | **LiFoMeX_XXO**: Ride-A-Pet Potion |
 | 21:26 | **BeetleBug1010**: Albino Monkey (NFR), Border Collie (NFR), Kangaroo (NFR), Brown Bear (NFR), Leopard Shark (NR) | **Sn0wybl0XX**: Balloon Unicorn (FR) |
-| 21:26 | **j2v73r**: Vampire Dragon (MFR), Rose Dragon (MFR), Werewolf (NFR), Candicorn (NFR), Werewolf (N), Solaris (MFR), Magic Girl Wings, Monkey (MFR), Skelicorn (M) | **akzoad**: Chocolate Chip Bat Dragon (MFR) |
-| 21:26 | **Meijsan117**: Harp Seal (MFR) | **Ririangelerie**: Chihuahua (MFR), Easter Bunny (MFR), Pain au Chat (MR), Hamster (MR), Spring Bunny Nose, Samoyed (M) |
-| 21:26 | **TMDung20**: Ride-A-Pet Potion | **Ami_Mixed**: Chocolate Dutch Guinea Pig |
-| 21:26 | **DreamWalker_47**: Haetyphoon | **b1beHw4tzurnim**: Reindeer Dragon ×12 |
-| 21:26 | **s1nfularix**: Strawberry Shortcake Bat Dragon (R) | **rilaxlly**: Jellyfish (NFR) |
-| 21:26 | **draike_tzu8262**: Skelicorn ×2 | **sockswithoutsandalz**: Retired Egg ×18 |
-| 21:26 | **Cmetanka14ca**: Cow (FR), Kangaroo (FR) ×3, Rose Dragon (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **TYTkuza23**: Evil Unicorn (FR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
