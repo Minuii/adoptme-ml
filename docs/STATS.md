@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 04:46 UTC by the scrape workflow._
+_Updated 2026-12-15 04:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 04:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 58,927 | 2026-12-15T04:45 |
-| elve | 35 | 66,816 | 2026-12-15T04:46 |
+| amvgg | 35 | 59,241 | 2026-12-15T04:55 |
+| elve | 35 | 67,404 | 2026-12-15T04:55 |
 
-## AMVGG completed trades: 167,432 total
+## AMVGG completed trades: 167,456 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 752 |
+| 2026-12-15 | 776 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 04:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:40 | **Water_ballll**: Crimson Heatwave Mega Neon Paint | **r0bl0x_kully**: Apple Crumble Mega Neon Paint |
-| 04:40 | **121bannafreeicecream**: Cotton Candy Hat | **FaraRisni_2809**: Thinking Hat |
-| 04:40 | **is_Hector**: Ride-A-Pet Potion, Three Blind Mice | **syavcas**: Onza (M) |
-| 04:40 | **didxodid1**: Arctic Fox (FR) | **Layla999_gamer**: Cozy Cabin |
-| 04:40 | **is_Hector**: Chihuahua (MFR) | **Diec19Nuevec**: Brown Bear (FR), Pet Handler Pro Certificate |
-| 04:40 | **kiraaqqw**: Ride-A-Pet Potion ×2 | **pudimnn9**: Pet Handler Pro Certificate |
-| 04:40 | **Veraca2900**: Owl (FR) | **eliycara**: Crow (FR), Snow Monkey (MFR), Business Monkey (MFR) |
-| 04:40 | **AvaLil2010**: Quokka (MFR) | **santipro6899**: Snowball Pug (MR), Cotton Candy Hat, Candyfloss Mega Neon Paint |
-| 04:40 | **exorstiionn**: Rainbow Stroller | **is_Hector**: Ride-A-Pet Potion |
-| 04:40 | **Robloxiana_xxx2011**: Quokka (MFR) | **mellyhosten042782**: Pupcake (MFR) |
-| 04:40 | **PhoenixEpic85**: Reindeer Dragon ×12 | **Candron6**: Ride-A-Pet Potion ×2 |
-| 04:40 | **HxneyxJazzy**: Turtle (FR), Brown Springer Spaniel (NR), Queen Bee | **Paipapaprapaa**: Brown Bear (NFR), Polar Bear (NFR) |
-| 04:40 | **n34ri4hd4n311e**: Hooray ×6 | **sdean716**: Ride-A-Pet Potion |
-| 04:40 | **Z1NCHES**: Hedgehog (R), Brown Bear (R), Fly-A-Pet Potion | **qpqpqpioooo**: Elephant (NR), Cow (FR) |
-| 04:40 | **MatchaL0veer**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Albino Bat, Pupcicle, Ezo Flying Squirrel (N) | **syavcas**: Goth Shoes, Rain Boots |
+| 04:51 | **urpuppix_x**: Strawberry Shortcake Bat Dragon (FR) ×3, Border Collie (FR), Pink Cat (FR) | **benju_16**: Balloon Unicorn (FR) |
+| 04:51 | **illfindmyselfaremedy**: Sugar Glider (NFR), Flamingo (NFR) | **Lluvvmiles**: Alpaca (NFR), Candy Cane Snail (MFR) |
+| 04:51 | **ilovsomeone19**: Cow (NFR), Ride-A-Pet Potion | **ilovepennypickle**: Cabbit, Strawberry Shortcake Bat Dragon (FR) |
+| 04:51 | **wintrIove**: Mini Pig (R) ×2, Ride-A-Pet Potion ×2 | **LutfianasOver**: Turtle, Cow (NFR), Fly-A-Pet Potion, Dango Penguins ×2 |
+| 04:51 | **kiraaqqw**: Dragonfruit Fox (N), Ride-A-Pet Potion | **abery_130**: Dragonfruit Fox (NFR) |
+| 04:51 | **biel9990o**: Peppermint Penguin (R) | **JulianKHV**: Fairy Bat Dragon (FR), Lion Cub, Ride-A-Pet Potion |
+| 04:51 | **Mizumi_yiku**: Pet Handler Pro Certificate | **Adoptmefarm889**: Ride-A-Pet Potion ×2 |
+| 04:51 | **xilawn2023**: Kangaroo (FR) | **hellomaw111**: Fly-A-Pet Potion ×9 |
+| 04:51 | **h4_cd**: Pet Handler Pro Certificate | **julicnr2**: Black-Footed Ferret (M) ×2 |
+| 04:51 | **yhunannpogi_123**: Japanese Snow Fairy (M), Buffalo (MR), Black-Footed Ferret (N), Stray Cat Dragon ×2, Dragonfly | **age_po33**: Fly-A-Pet Potion |
+| 04:51 | **adoptme4lyyfe**: Albino Monkey (NFR), Candicorn (NFR), Mini Pig, Turtle (FR), Arctic Fox (FR), Spring Bunny Feet | **jellyfish1248396**: Parrot (FR) |
+| 04:51 | **Vixxiei**: Peppermint Penguin (FR) ×4, Goose (FR) | **llanprolol1**: Mermicorn (NFR), Mermicorn (FR) ×2, Sugar Glider (FR) |
+| 04:51 | **bulbashine**: Munchkin Cat (MFR), Matcha Cat | **cookiesgirl1122345**: Matcha Cat (MFR) |
+| 04:51 | **Jjang_987**: Diamond Dragon ×2, Diamond Mahi Mahi ×2, Alicorn ×2, Dragonfly, Golden Dragon ×5, Golden Griffin, Golden Unicorn, Huntsman Robin ×3, Stray Cat Dragon | **is_Hector**: Ride-A-Pet Potion |
+| 04:51 | **Dogcat9_998**: Ride-A-Pet Potion, 2026 Birthday Butterfly (M), Angus Cow (M) | **rasediva**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
