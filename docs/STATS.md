@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-15 01:26 UTC by the scrape workflow._
+_Updated 2026-12-15 01:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 53 | 2026-11-11T1036Z | 2026-12-14T2331Z |
-| amvgg | 138 | 2026-11-11T1036Z | 2026-12-14T2231Z |
+| amvgg | 139 | 2026-11-11T1036Z | 2026-12-15T0131Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 52,308 | 2026-12-15T01:25 |
-| elve | 35 | 59,886 | 2026-12-15T01:25 |
+| amvgg | 35 | 52,474 | 2026-12-15T01:30 |
+| elve | 35 | 59,911 | 2026-12-15T01:31 |
 
-## AMVGG completed trades: 166,927 total
+## AMVGG completed trades: 166,932 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 247 |
+| 2026-12-15 | 252 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,6 +39,11 @@ _Updated 2026-12-15 01:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:30 | **L0one**: Soccer Stadium | **HawaiiiSea**: Ride-A-Pet Potion |
+| 01:30 | **qilaslso29lKsow**: Tilcayo ×3, Tilcayo (R), Hammerhead Shark (N), Prism Snake (N), Copycat | **nabozari112**: Tilcayo (NR) |
+| 01:30 | **CEMEH_HOCKOB**: Fly-A-Pet Potion ×3 | **14kersxn**: Santa Hat |
+| 01:30 | **grqceasff**: Pain au Chat ×8 | **Duliang_angsohoy**: Hooray ×5 |
+| 01:30 | **TrvstedEmX**: Chihuahua ×10 | **No_R3gretz**: Fly-A-Pet Potion |
 | 01:25 | **xiivra**: Sushi Penguin, Partridge | **cat_cheek158**: Ride-A-Pet Potion |
 | 01:25 | **deadlylifty**: Reindeer Dragon ×11 | **laly7w7v**: Fly-A-Pet Potion |
 | 01:25 | **8272AXEL**: Mini Pig (FR), Mini Pig (R), Goose (R), Candicorn | **Rodrifloo21**: Crow (FR) |
@@ -49,11 +54,6 @@ _Updated 2026-12-15 01:26 UTC by the scrape workflow._
 | 01:25 | **kittyl_630**: Dalmatian (R), Mini Pig (FR), Goose (FR) ×2, Goose (R), Goose, Alpaca, Cabbit (R) ×2, Cabbit, Sugar Glider (FR), Siamese Cat (FR), Mermicorn (FR), Cow (FR), Spring Bunny Hood, Ice Cream Cone Hat | **Xxskibidy67**: Shadow Dragon (FR) |
 | 01:25 | **BlueSakura9310**: Arctic Dusk Dragon (FR), Ghost (MFR), Latte Kitsune (R), Flash Weasel | **3FFEGREEG**: Candicorn (R) |
 | 01:25 | **leentimoz**: Orchid Butterfly (MFR) ×3, Owl (NFR), Ballet Swan (MFR) ×10, Hare (MFR) | **Noahisthebestaltx**: Bat Dragon (MFR) |
-| 01:25 | **delreydiaries**: Royal Corgi (MFR), Unicorn (N) | **Speeddrawaccaount2**: Tree Kangaroo (MFR) |
-| 01:25 | **azAzjdkjezdkfdcjf**: Snowshoe Hare (N) | **bogdanka_tsyntar2**: Reindeer Dragon |
-| 01:25 | **XzMonolds**: Pet Handler Pro Certificate, Ghost Chick | **Dontrymeomm**: Ride-A-Pet Potion ×2 |
-| 01:25 | **helloitmii**: Bush Elephant (NFR), Sakura Spirit (NFR) ×2 | **qlltm**: Candicorn (FR) ×2, Candicorn (R) ×3, Strawberry Tortle |
-| 01:25 | **otonite7**: Candyfloss Chick (MFR), Cow, Dire Stag (NR) | **sleepy_s0ren**: Mermicorn (MFR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
