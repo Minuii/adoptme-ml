@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 12:26 UTC by the scrape workflow._
+_Updated 2026-12-15 12:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 12:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 73,230 | 2026-12-15T12:26 |
-| elve | 35 | 83,582 | 2026-12-15T12:25 |
+| amvgg | 35 | 73,408 | 2026-12-15T12:30 |
+| elve | 35 | 83,604 | 2026-12-15T12:30 |
 
-## AMVGG completed trades: 168,581 total
+## AMVGG completed trades: 168,602 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 1,901 |
+| 2026-12-15 | 1,922 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 12:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:26 | **NADA_urfavgirlduh**: Arctic Reindeer (R) | **zrkerjr**: Candicorn (FR), Kangaroo (FR), Snow Monkey (FR), Frostbite Bear, Dango Penguins, Rainbow Dragon (R) |
-| 12:26 | **ZodiacTriton**: Puffer Fish (R) | **werreriss0**: Fairytale Castle, Beehive House |
-| 12:26 | **JustMeYito**: Happy Clam, Butter Knife, White Chef Hat | **SANTA0603**: Ballet Swan |
-| 12:26 | **Spooky_Aniyah**: Rain Boots | **kduduekdejc**: Cloud Wings |
-| 12:26 | **FuryMoon29021**: Ride-A-Pet Potion ×6 | **Stellamausilein1344**: Harp Seal (NR) |
-| 12:26 | **balen_112**: Ride-A-Pet Potion ×4 | **asteryynn**: White Sand Dollar (N) |
-| 12:26 | **Spooky_Aniyah**: Slime (MFR), Chocolate Dutch Guinea Pig (N) | **Jenniea264**: Chocolate Chip Bat Dragon (FR) |
-| 12:26 | **Mamba20129**: Blazing Lion (R) | **Miyu_yi**: Hedgehog (FR), Fairy Bat Dragon (FR) |
-| 12:26 | **antilucqa**: Fly-A-Pet Potion | **sveonghyeon**: Reindeer Dragon ×12 |
-| 12:26 | **syavcas**: Cozy Mistletroll (N), Mirai Moth (N), Trapdoor Snail | **Mica6g3**: Ride-A-Pet Potion ×2 |
-| 12:26 | **DefinitelyNotCha6**: Lunar Ox ×4, Dilophosaurus ×3, Emu ×2, Monkey, Wyvern, Wolf, Rat ×2, Bat ×2, Seahorse ×2 | **Popp_902**: Fly-A-Pet Potion |
-| 12:26 | **miyaxxc**: Emberlight, Golden Egg, Gemstone Egg, Mummy Spider (M) | **Popp_902**: Fly-A-Pet Potion |
-| 12:26 | **boundedmoney**: Alley Cat (NFR) | **ilonka_128**: Ride-A-Pet Potion ×12 |
-| 12:26 | **jakethenoob009**: Reindeer Dragon ×15 | **asteryynn**: Fly-A-Pet Potion |
-| 12:26 | **florence_23111**: Ride-A-Pet Potion, Nautilus | **scr_6am**: Samoyed (M) |
+| 12:30 | **jaundita23**: Happy Clam, Dragonfruit Fox, Hooray | **batateporfavor**: Ring-Tailed Lemur |
+| 12:30 | **tutu70956**: Maine Coon (N) | **Borne_100**: Ride-A-Pet Potion |
+| 12:30 | **kirushabramova**: Flower Power Duckling (N) | **FuryMoon29021**: Fly-A-Pet Potion |
+| 12:30 | **lo0vyyu**: Crystal Egg ×18 | **snuppiduppi123**: Ride-A-Pet Potion |
+| 12:30 | **DefinitelyNotCha6**: Merhorse ×3, Dolphin ×2, Prism Snake, Seahorse ×2, Woolly Mammoth ×2, Rock ×2, Rat ×2, Wolf, Emu ×2 | **0000000itachi0000000**: Fly-A-Pet Potion |
+| 12:30 | **7mariam8aliy**: Kaijunior (M), Persian Cat (MR), Kitty Bat | **0000000itachi0000000**: Ride-A-Pet Potion ×4 |
+| 12:30 | **Kinia756**: Fly-A-Pet Potion, Purrowl, Three Blind Mice | **XGhoul_SonX**: Ride-A-Pet Potion ×2 |
+| 12:30 | **xxxxproxxxx5500**: Zombie Chick (M) ×2 | **UpToFace**: Arctic Dusk Dragon (FR) |
+| 12:30 | **ytter10**: Pet Handler Pro Certificate, Fly-A-Pet Potion, Ride-A-Pet Potion | **chumemew**: Candy Hare, Flaming Fox, Harp Seal |
+| 12:30 | **wirecalled**: Owlbear (NFR), Ride-A-Pet Potion | **ollxcq**: German Shepherd (MFR) |
+| 12:30 | **usuaria_1008291928**: Halloween White Ghost Dragon (FR), Mini Pig (FR), Bunny Swirl (N) | **RobloxUsersEqualHard**: Dalmatian (FR) |
+| 12:30 | **egoosmegos**: Evil Unicorn (NFR), Dalmatian, Sugar Glider (FR) | **miapohl8**: Frost Dragon (FR) |
+| 12:30 | **choijis_u**: Cow (FR), Ride-A-Pet Potion ×2, Pet Handler Pro Certificate | **dream_smp001**: Elephant (R), Siamese Cat |
+| 12:30 | **taburetkablo**: Alley Cat, Elf Hat, Fly-A-Pet Potion | **user444sh**: Ride-A-Pet Potion ×6 |
+| 12:30 | **SyndromGG**: Undead Jousting Horse (FR) | **yukichan_senpai123**: Turtle (FR), Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
