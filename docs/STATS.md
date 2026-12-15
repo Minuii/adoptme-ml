@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 01:11 UTC by the scrape workflow._
+_Updated 2026-12-15 01:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 01:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 51,772 | 2026-12-15T01:11 |
-| elve | 35 | 59,323 | 2026-12-15T01:10 |
+| amvgg | 35 | 51,961 | 2026-12-15T01:15 |
+| elve | 35 | 59,370 | 2026-12-15T01:16 |
 
-## AMVGG completed trades: 166,878 total
+## AMVGG completed trades: 166,880 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 198 |
+| 2026-12-15 | 200 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,6 +39,8 @@ _Updated 2026-12-15 01:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:15 | **lovlee61**: Fairy Bat Dragon (MFR), Ram (MFR), Dango Penguins (MFR), Zombie Wolf (MFR), Sushi Penguin (MFR), Spinosaurus (MFR) | **Axelltooonpro12**: Candyfloss Chick (MFR) |
+| 01:15 | **n1ght_bvg**: Rainbow Maker, Fairy Bat Dragon (FR) | **Vxmptomato**: Cryptid (FR) |
 | 01:11 | **JAJAJAN9199**: Alpaca (R), Chocolate Dutch Guinea Pig (MR), Cow (FR), Unicorn Horn, Shark Puppy (FR), Pig (R), Silly Duck (NR), Tortuga de la Isla (R) ×2, Irish Water Spaniel, Giant Anteater, Chihuahua (MR), Fly-A-Pet Potion | **Kamyzstore**: Evil Unicorn (NFR) |
 | 01:11 | **SIMPita_DeJona**: Zodiac Minion Chick | **draike_tzu8262**: Retired Egg ×6 |
 | 01:11 | **deadlylifty**: Reindeer Dragon ×8 | **lxavender_lilac**: Ride-A-Pet Potion |
@@ -52,8 +54,6 @@ _Updated 2026-12-15 01:11 UTC by the scrape workflow._
 | 01:11 | **NathanPlayz83**: Many Mackerel (MFR), Ride-A-Pet Potion ×4 | **kaibodydump**: Tortuga de la Isla (MFR) |
 | 01:11 | **Memes_forthesoulalt**: Munchkin Cat (MFR) | **Desiis_datcrashout**: Christmas Pudding Pup (MFR) |
 | 01:06 | **ilove_Mikha9**: Ezo Flying Squirrel ×18 | **ButterMjlk**: Ride-A-Pet Potion |
-| 01:06 | **Meowkittiikat**: Rose Dragon (MFR), Tiny Wings ×2, Strawberry Hatchlings, Therapy Dog (M), Ladybug (MFR), Tutu, Pet Handler Pro Certificate, Corn Doggo (MFR) | **nikolasitobbe**: Shark Puppy (MFR) |
-| 01:06 | **lokazorriti**: Deinonychus (MFR), Eyepatch | **Angel816288**: Rose Dragon, Lava Wolf (R), Gargoyle |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
