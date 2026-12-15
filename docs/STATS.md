@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 02:16 UTC by the scrape workflow._
+_Updated 2026-12-15 02:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 02:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 54,101 | 2026-12-15T02:15 |
-| elve | 35 | 61,598 | 2026-12-15T02:16 |
+| amvgg | 35 | 54,427 | 2026-12-15T02:25 |
+| elve | 35 | 62,108 | 2026-12-15T02:25 |
 
-## AMVGG completed trades: 167,043 total
+## AMVGG completed trades: 167,094 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 363 |
+| 2026-12-15 | 414 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 02:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:15 | **veIfyre**: Count Slothula (MR), Koala (MFR) | **katerina01739**: Rain Cloud Hat |
-| 02:15 | **pantalonefan**: Arctic Hare (N), Dracula Fish (N), Eel ×4 | **PIasticTree**: Ride-A-Pet Potion |
-| 02:15 | **narcissistic00**: Cow (FR), Frost Fury (R), Arctic Fox (R), Siamese Cat, Happy Clam (N), Puptune (MFR) | **Adopacount**: Cryptid (FR) |
-| 02:15 | **repentforyourpast**: Cryptid (FR) | **jaredsito1800**: Arctic Reindeer (FR), Tortoiseshell Guinea Pig (FR), Strawberry Hatchlings, Vampire Dragon (FR), Matcha Cat (FR), Jester Dragon (R), Lava Dragon (FR), Haetyphoon (FR), Scorching Kaijunior, Aestus, Tuxedo Cat, Flash Weasel, Super Saru (R), Evil Chick, Sea Skeleton Panda |
-| 02:15 | **notm4ddieee**: Purrowl ×6, Chihuahua, Hooray | **adoptmejourney83**: Ride-A-Pet Potion |
-| 02:15 | **Hobart143**: Goose (NFR), Munchkin Cat (MR), Munchkin Cat (M), Cabbit (NFR) | **bg_waa**: Cabbit (MFR) |
-| 02:15 | **cazzy123abc**: Binturong (M), Ghostly Cat (MR), Propeller Hat | **Dravyaltx1**: Unicorn Horn, Elf Hat |
-| 02:15 | **notm4ddieee**: Pain au Chat ×3, Hooray ×2 | **kaze_19364**: Ride-A-Pet Potion |
-| 02:15 | **n1ght_bvg**: Chocolate Chip Bat Dragon (FR) | **C4K3YK1TTEN**: 2022 Birthday Party Hat, Propeller Hat, Spring Bunny Hood |
-| 02:15 | **mqlatim**: Golden Unicorn, Alicorn, Bubblegeist, Gumball Caterpillar (N) | **kitteranaaw**: Sea Turtle (N) |
-| 02:15 | **Giggles91714**: Unicorn Horn, Copycat | **G1G1S4V1AT0RX0**: Strawberry Hatchlings ×3 |
-| 02:06 | **TrvstedEmX**: Reindeer Dragon ×10 | **remHeling**: Fly-A-Pet Potion |
-| 02:06 | **rabbits48484**: Fairy Bat Dragon (MFR), Harp Seal (MFR) | **Lucas4EverCraftsGirl**: Balloon Unicorn (FR), Arctic Reindeer (FR) |
-| 02:06 | **roblox_user_7839744158**: Christmas Pudding Pup | **stvrria1**: Red Dutch Guinea Pig |
-| 02:06 | **AmandaPandaKawaii123**: Copycat (NR) | **yagami_light171**: Unicorn Horn |
+| 02:25 | **Deamh_1**: Groundhog (MFR), Violet Butterfly (MR) | **obvslola1**: Peppermint Penguin (NFR) |
+| 02:25 | **panchovilla326**: Dalmatian (FR) | **fhkzsz4**: Strawberry Shortcake Bat Dragon (FR) |
+| 02:25 | **dimetacrine**: Velvet Fuchsia Mega Neon Paint | **Kit_tblmamymav1**: Snowball Pet |
+| 02:25 | **Phoenix_Goddess0**: Ezo Flying Squirrel ×18 | **altaccmari18**: Ride-A-Pet Potion |
+| 02:25 | **Hellopeople1923k**: Cabbit (MFR), Peppermint Penguin (MFR), Rainbow Maker | **aveilqaa**: Bat Dragon (FR) |
+| 02:25 | **WPNZ_star2763**: Dango Penguins | **SugaBtSElElla**: Ride-A-Pet Potion |
+| 02:25 | **macykhiep2**: Puptune (MFR), Polar Bear | **cherrymoon4441**: Munchkin Cat |
+| 02:25 | **Phoenix_Goddess0**: Ezo Flying Squirrel ×18 | **pearlssslovesyousss**: Ride-A-Pet Potion |
+| 02:25 | **shark_bro100**: Electric Tide Mega Neon Paint | **AlexIsPrettyCutie**: Rose Quartz Glow Mega Neon Paint |
+| 02:25 | **heyhey_max1**: Rain Cloud Hat | **cutemoonya**: Strawberry Hatchlings (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 02:25 | **heyhey_max1**: Strawberry Shortcake Bat Dragon (R) | **piero_yt100**: Goose (FR) |
+| 02:25 | **luvqbunbun**: Ride-A-Pet Potion | **lquinn25x**: Christmas Pudding House |
+| 02:25 | **krxadm3**: Crystal Egg ×18 | **3FFEGREEG**: Ride-A-Pet Potion |
+| 02:25 | **Grindingfor_life16**: Shih Tzu (MR), Angus Cow (M), Pilot Gull (M) | **Klim_mons**: Pet Handler Pro Certificate |
+| 02:25 | **Hccjc28**: Yeti (MFR), Pomeranian (M) | **kitty_kittyrd**: Brown Springer Spaniel (MFR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
