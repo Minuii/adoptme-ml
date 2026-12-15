@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 20:31 UTC by the scrape workflow._
+_Updated 2026-12-15 20:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 20:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 89,723 | 2026-12-15T20:30 |
-| elve | 35 | 102,610 | 2026-12-15T20:30 |
+| amvgg | 35 | 90,049 | 2026-12-15T20:40 |
+| elve | 35 | 103,189 | 2026-12-15T20:40 |
 
-## AMVGG completed trades: 170,447 total
+## AMVGG completed trades: 170,481 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 3,767 |
+| 2026-12-15 | 3,801 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 20:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:30 | **Happynara2019**: Royal Palace Spaniel (R) | **MINICHIPS2345**: Reindeer Dragon ×5 |
-| 20:30 | **Lunuimie**: Fly-A-Pet Potion, Ride-A-Pet Potion | **the_w0rld8**: Pom Pom Lemming (M) |
-| 20:30 | **Hello_kitty231545**: Chocolate Dutch Guinea Pig | **deeplliix**: Axolotl (FR) |
-| 20:30 | **M4ple_Y**: Sweetheart Rat (M), Burger Boots | **summerdounut123**: Choco Penguin (MFR) |
-| 20:30 | **Zxnmkty**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **itsvaleriaotz**: Copycat |
-| 20:30 | **Aggr0berlin**: Diamond Griffin (M), Diamond King Penguin, Dimension Drifter | **GHALA704**: Sheeeeep |
-| 20:30 | **alexaljs12**: Cow (FR), Fly-A-Pet Potion ×2 | **LtdGamingYT**: Cabbit (FR) |
-| 20:30 | **Larisa_DiecooleSocke**: Strawberry Hatchlings ×3, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Happy Duckling (NF) | **24kCrystxI**: Strawberry Hatchlings (N) |
-| 20:30 | **milanahelmi**: Peppermint Penguin (NFR), Chocolate Chip Bat Dragon (NFR), Haetae (FR), Arctic Fox (FR), 2022 Birthday Cake, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **BeetleBug1010**: Chocolate Chip Bat Dragon (MFR) |
-| 20:30 | **Amvgg_2357**: Fossil Egg ×2, Pink Cat Ear Headphones, Sprout Snail (R) | **Kyza_222222223**: Kaijunior (MFR) |
-| 20:30 | **Officalyuichi**: Ninja Monkey (MFR) | **P1P3_NUB**: Turtle (FR) |
-| 20:30 | **thunder_storm14533**: Candicorn (FR), Strawberry Hatchlings | **jejejrfdrdv**: Fallow Deer (R), Jester Dragon (NFR) |
-| 20:30 | **EthanNovaZoom2024**: Skelicorn | **yyyumekola**: Retired Egg ×6 |
-| 20:30 | **Zjdzgfwa**: Crocodile (FR), Arctic Fox (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **lamateran**: Turtle (FR) |
-| 20:30 | **kingthequeen25**: Cow (FR), King Bee (NFR) | **GENBENTLY**: Strawberry Shortcake Bat Dragon (FR) |
+| 20:40 | **anutik_awesome**: Admin Abuse Egg | **isamanuella2000**: Fairytale Egg ×2 |
+| 20:40 | **AquaOceanGames**: Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Santa Hat, Pink Cat Ear Headphones, Pancake Stack | **dumme_kiwi**: Arctic Fox (NR) |
+| 20:40 | **lovealleycats**: Pet Handler Pro Certificate | **CERT1F1EDKELS**: Ride-A-Pet Potion ×2 |
+| 20:40 | **PixiePawsTrade**: Reindeer Dragon ×2 | **newclou_1**: Gemstone Egg |
+| 20:40 | **battyxz1**: Dragonfruit Fox (FR) | **Proivoe98**: Fly-A-Pet Potion |
+| 20:40 | **Gracelinger**: Goose (MFR), Slime (MFR), Fire Stallion (MFR), Cabbit, Dalmatian, Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings | **mimihimptar1**: Owl (NFR) |
+| 20:40 | **lovechaeyaa**: Pig | **YourHonorShePoops**: Spring Bunny Hood ×2 |
+| 20:40 | **alinka999009**: Candicorn (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **xSxaz00**: Flamingo (FR) |
+| 20:40 | **iix_Y4ki**: Praying Mantis ×6, Cozy Mistletroll | **KIraVideoYoutybe123**: Ride-A-Pet Potion |
+| 20:40 | **plasfreerb**: Crow (MFR) | **pairofdogs2018**: Shadow Dragon (FR), Crow (FR), Goose (NFR), Cabbit (FR), Cow (FR), Turtle (FR) ×2, Rain Cloud Hat ×2, Crocodile, Winged Horse (MFR), Strawberry Tortle |
+| 20:40 | **Haobinb**: Kitty Bat (MFR) | **Gamerqueen1255**: Gemstone Egg ×18 |
+| 20:40 | **BlackNigth49**: Cryptid (FR), Cow (FR) ×7, Cow ×6, Cow (R), Siamese Cat (R), Siamese Cat, Pig (NFR) | **Franciscobson**: Evil Unicorn (MFR) |
+| 20:40 | **Mafers_890**: Cabbit | **GifannyPlay**: 2022 Birthday Party Hat, Spring Bunny Hood ×3, Spring Bunny Nose |
+| 20:40 | **plasfreerb**: Owl (MFR), Giraffe | **70daysofsuffering**: Bat Dragon (NFR) |
+| 20:35 | **yaelthebannana**: Goose (NFR) | **lilitmilashka**: Cabbit (NFR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
