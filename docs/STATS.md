@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 23:46 UTC by the scrape workflow._
+_Updated 2026-12-15 23:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 23:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 96,077 | 2026-12-15T23:45 |
-| elve | 35 | 110,170 | 2026-12-15T23:46 |
+| amvgg | 35 | 96,392 | 2026-12-15T23:55 |
+| elve | 35 | 110,673 | 2026-12-15T23:55 |
 
-## AMVGG completed trades: 171,053 total
+## AMVGG completed trades: 171,058 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 4,373 |
+| 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,6 +39,11 @@ _Updated 2026-12-15 23:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:51 | **desiredcupcakee**: Alley Cat (MFR) | **3L1EE**: Peppermint Penguin (R), Rain Cloud Hat, Ride-A-Pet Potion ×3 |
+| 23:51 | **PH_HYPER**: Albino Monkey (FR), Kangaroo (R), Ride-A-Pet Potion | **4cosha**: Cow (FR) |
+| 23:51 | **yawmzn**: Balloon Unicorn (MFR), Alpaca (MFR) | **ii_xcupid**: Bat Dragon (NFR), Latte Kitsune (MFR), Golden Chow-Chow (MFR), Albino Gorilla (MFR), Scarebear (MFR), Golden King Penguin (MFR), Golden Hamster (MFR), Cake Friend (MFR), White Amazon (MFR), Volcanic Rhino (MFR), Robo Dog (MFR), Mecha Meow (MFR), Flower Power Duckling (MFR) |
+| 23:51 | **Cynor0x**: Amethyst Penguin (F) | **21kStock**: Diamond Butterfly (FR), Diamond Butterfly (R) |
+| 23:51 | **Dango_starss**: Clockwork Mouse (M), Shiba Inu (N) | **Kooky_07xX**: Reindeer Dragon ×6 |
 | 23:45 | **XxBspGirliiixX**: Panda (NR), Musk Ox (N) | **hell00kittyy0000**: Mule (NFR) |
 | 23:45 | **dermo12327**: Alicorn (FR), Classic Trade Stand | **wowohaha17**: Ride-A-Pet Potion |
 | 23:45 | **Joey10_tt**: Dragonfruit Fox (NR), Dango Penguins ×2 | **phonky_phonkacc2**: Strawberry Hatchlings |
@@ -49,11 +54,6 @@ _Updated 2026-12-15 23:46 UTC by the scrape workflow._
 | 23:45 | **swa66ed**: Owl (FR), Ballet Swan | **Kekemin11**: Goose (NFR) ×2 |
 | 23:45 | **Joey10_tt**: Flaming Fox (N) | **phonky_phonkacc2**: Strawberry Hatchlings |
 | 23:45 | **1iluvvh**: Ride-A-Pet Potion ×3 | **Qu33nDQCrimsonO19932**: Reindeer Dragon ×18 |
-| 23:45 | **BIg_BoRdy**: Ride-A-Pet Potion ×2 | **LovelyAkanexdUwU**: Albino Bat, Chihuahua ×2, Leopard Cat, Hippo |
-| 23:45 | **skyCat20224**: Bolt (NR) | **FieryS0ul**: Parakeet (M) |
-| 23:45 | **Gonzpro5858**: Shark Puppy, Fly-A-Pet Potion | **wldnsdlrnldudna**: Shark Puppy (FR) |
-| 23:45 | **siesie09_x**: Ride-A-Pet Potion, Bunny (N) | **qakpnj**: Ram |
-| 23:45 | **lopo_10**: Siamese Cat (MFR), Chocolate Dutch Guinea Pig | **1LYMathilde**: Candicorn (MFR), Golden Chow-Chow (MFR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
