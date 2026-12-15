@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 12:01 UTC by the scrape workflow._
+_Updated 2026-12-15 12:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 12:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 72,455 | 2026-12-15T12:01 |
-| elve | 35 | 82,348 | 2026-12-15T12:01 |
+| amvgg | 35 | 72,767 | 2026-12-15T12:11 |
+| elve | 35 | 82,962 | 2026-12-15T12:10 |
 
-## AMVGG completed trades: 168,521 total
+## AMVGG completed trades: 168,545 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 1,841 |
+| 2026-12-15 | 1,865 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 12:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:01 | **bloodymedsss**: Sugar Glider, Cabbit | **sdjfjhrfkesjdfjs**: Owlbear (MFR) |
-| 12:01 | **AkiraKeyni**: Fly-A-Pet Potion | **paulamaganda11**: Reindeer Dragon ×13 |
-| 12:01 | **Cinzsins**: Sheeeeep (MFR), Groundhog (MFR), Red Dutch Guinea Pig (MFR), Alley Cat (MFR), Majestic Pony (MFR) | **bytsaremyfavourute**: Siamese Cat (MFR), Goat (MFR), Llama (MFR), Tree Kangaroo (MFR) |
-| 12:01 | **lena_ollaaa**: Ride-A-Pet Potion, Mouse | **Abdulazizm_2011**: Waffle Wyrm (N), Crimson Cape (N) ×2, Pandaguin Glooptodog (N), Little Lamb (N) |
-| 12:01 | **Japvaxx**: Fly-A-Pet Potion ×7, Pet Handler Pro Certificate ×3 | **pmpjmg1**: Kangaroo (FR) |
-| 12:01 | **DefinitelyNotCha6**: Robin ×4, Triceratops ×2, Rock ×3, Dolphin ×2, Glyptodon, Rat ×2, Merhorse, Emu ×3 | **itzameadoptme**: Fly-A-Pet Potion |
-| 12:01 | **araunicornku**: Peppermint Penguin (R), Fly-A-Pet Potion ×3 | **javvyvt**: Strawberry Shortcake Bat Dragon (FR) |
-| 12:01 | **vanyakokoen**: Strawberry Hatchlings (FR), Strawberry Hatchlings (R), Strawberry Hatchlings ×2 | **Dima_98909**: Strawberry Hatchlings (NR) |
-| 12:01 | **lena_ollaaa**: Fly-A-Pet Potion, Mouse | **JsMiauMiau**: Donut Stroller, Fall Wheelbarrow Stroller, Lunar Stroller ×2, Pea Pod Stroller, Triple Stroller ×6, Apple Barrel Stroller, Crate Stroller ×2, Pumpkin Stroller, Rocket Ship Stroller, Car Stroller |
-| 12:01 | **Jast2Monika**: Bready Necklace, Snowshoe Hare | **Amee_light**: Ride-A-Pet Potion |
-| 12:01 | **sFNA91**: Fallow Deer, Ice Cream Hermit Crab ×2, Chef Hat | **Sweet_Butter1049**: Strawberry Hatchlings |
-| 12:01 | **TradewithSR**: Gemstone Egg | **Makimaoff**: Stray Cat Dragon ×2 |
-| 12:01 | **xisaa_sr**: Snowshoe Hare (M) ×3 | **Y3ri_1015**: Strawberry Hatchlings |
-| 12:01 | **viktoria_super000**: Chocolate Chip Bat Dragon (FR), Strawberry Tortle | **N0vaC0r3cPV0rt3xu126**: Mini Pig (FR) |
-| 12:01 | **bananage_07**: Ride-A-Pet Potion | **glittercoveredcutie**: Pirate Ship House |
+| 12:11 | **v1may1v**: Lion (R), Pig (FR) | **ufon444**: Fairy Bat Dragon (FR) |
+| 12:11 | **Zranoob**: Arctic Fox (R), Goldhorn (NFR), Ride-A-Pet Potion ×2 | **maxi_musen12**: Grim Dragon (FR) |
+| 12:11 | **babyaIxdr**: Groundhog, Lion Cub | **avasummerXt**: Munchkin Cat |
+| 12:11 | **Georgi2060**: Hedgehog (R) | **DRA25466**: Hedgehog |
+| 12:11 | **YOKOZ303**: Sabertooth (MR) | **Ledi78k**:  |
+| 12:11 | **ac4piggyskin**: Puffer Fish (MFR), Punk Pony (M) | **penguinblox_lex**: Mule (MFR) |
+| 12:11 | **MatchaL0veer**: Turtle (FR) | **historicaldiamond101**: Turtle, Fly-A-Pet Potion |
+| 12:11 | **Ruperto_1297**: Crystal Egg ×18 | **Xiivin3**: Ride-A-Pet Potion |
+| 12:11 | **02_Hxl**: Owl (FR) | **CookieBawn**: Crow (FR), Arctic Reindeer (FR), Ride-A-Pet Potion ×3 |
+| 12:11 | **H08ni**: Ride-A-Pet Potion ×2 | **miyaxxc**: Skelicorn (M) |
+| 12:11 | **antilucqa**: Reindeer Dragon (MFR) | **the3reveng**: Fly-A-Pet Potion ×4 |
+| 12:11 | **13panda_9**: Husky (MFR), White Sand Dollar (MFR), Copycat (MFR), Spring Bunny Feet, Red Fox (N) | **kaibodydump**: Giant Panda (FR) |
+| 12:06 | **nainalt5**: Snow Monkey (MFR) | **Maxezrarbxmighty**: Ice Cream Hermit Crab (MFR) |
+| 12:06 | **han303311**: Mythic Egg ×15 | **kiraaqqw**: Pet Handler Pro Certificate ×2 |
+| 12:06 | **villatoro_17**: Candicorn (FR), Bunny Swirl (MFR), Sakura Spirit (R), Fly-A-Pet Potion | **Byeedontmindme1234**: Chocolate Chip Bat Dragon (FR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
