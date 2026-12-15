@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 03:46 UTC by the scrape workflow._
+_Updated 2026-12-15 03:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 03:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 56,939 | 2026-12-15T03:45 |
-| elve | 35 | 64,803 | 2026-12-15T03:46 |
+| amvgg | 35 | 57,265 | 2026-12-15T03:55 |
+| elve | 35 | 65,258 | 2026-12-15T03:55 |
 
-## AMVGG completed trades: 167,272 total
+## AMVGG completed trades: 167,322 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 592 |
+| 2026-12-15 | 642 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 03:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:45 | **Phoenix_Goddess0**: Ezo Flying Squirrel ×18 | **Ub40ne**: Ride-A-Pet Potion, Cracked Egg |
-| 03:45 | **Kaka_bebrika11037**: Goose (FR), Arctic Reindeer (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Chocolate Dutch Guinea Pig | **ThatgirlAyano**: Evil Unicorn (FR) |
-| 03:45 | **Sophi3_fens**: Turtle (FR), Kangaroo (FR), Siamese Cat (R), Frost Fury (FR), Polar Bear (R) | **Legion_Army15**: Ballet Swan (MFR) |
-| 03:45 | **llCrAzY_fOxll**: Chihuahua (N) | **nessuroses**: Water Rabbit |
-| 03:40 | **Awhxxkyy**: Fly-A-Pet Potion ×2 | **yuag12345**: Onza (MFR) |
-| 03:40 | **kittyarchivies**: 2022 Birthday Party Hat, 2022 Birthday Party Horn, Brown Bear | **luvlylayx**: Unicorn Horn ×2 |
-| 03:40 | **vikaaa0aaaa**: Cow (FR), Pink Cat (FR), Bobageist | **lovelydove480**: Goose (FR) |
-| 03:40 | **Crystals1127**: Velocirooster, Rooster, Billy Goat | **Angela019291**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 03:36 | **reybooo1223333**: Goose (FR), Mini Pig (R), Fly-A-Pet Potion, Papa Moose | **Byeedontmindme1234**: Strawberry Shortcake Bat Dragon (NFR) |
-| 03:36 | **The_Werewolf098**: Aestus (R), Frost Phoenix (F) | **TheLightKick**: Dog (MR), Snow Cat (MR), Gecko Ducky (MR), Chocolate Labrador (M), Milk Choccybunny (M), Easter Bunny (N) |
-| 03:36 | **deathhrosee**: 2022 Birthday Party Horn, Candicorn (N) | **superwokemuffin**: Alley Cat (MFR) |
-| 03:36 | **pijgryj**: Jester Dragon (MFR) | **harry143xd**: Vampire Dragon (NFR), Fairy Bat Dragon (FR), Lion (FR) |
-| 03:36 | **4gij**: Halloween Slime Mega Neon Paint | **Colossious**: Rose Quartz Glow Mega Neon Paint |
-| 03:36 | **Trashgum8**: Orca (M), White Choccybunny (MFR), Abyssinian Cat (MFR), Birthday Butterfly 2024 (MFR), Blue Butterfly (MR), Japanese Snow Fairy (MR), Mouse (MFR), Red Panda Ducky (M), Rubber Ducky (M), Blue Betta Fish (N), Ranger Beaver (MFR) | **booluqx**: Kangaroo (FR) |
-| 03:36 | **baibai_nainai00**: Red Dutch Guinea Pig (NFR) | **Emo_thewierdo**: Yeti (MFR) |
+| 03:55 | **I_dontApeople**: Chocolate Chip Bat Dragon (FR), Strawberry Hatchlings (NFR), Copycat, Leopard Cat (M), Zombie Wolf (NR) | **Desir3dsphinx**: Cryptid (FR) |
+| 03:55 | **Cryptoscutiee**: Evil Unicorn (FR) | **sadboi12521**: Arctic Reindeer (NFR) |
+| 03:55 | **BlueSakura9310**: Golden Walrus (R) | **icedmatchayummy**: Ride-A-Pet Potion |
+| 03:55 | **LeedleX_X**: Munchkin Cat (R) | **KocMoc_SugarK0**: Arctic Fox (FR), Ride-A-Pet Potion |
+| 03:55 | **17Nexz**: Frost Dragon (NFR), Owl (NFR), Frost Dragon (FR), Strawberry Shortcake Bat Dragon (FR) | **gaonchoi_12**: Frost Dragon (MFR) |
+| 03:55 | **GPGalayxigirl**: Dracula Fish (N), Forest Sprite (N), Unicorn Ducky (N), Ruddy Duck (N), Stygian Owl (N), Black Marlin (N) | **ChangeHerWay**: Ride-A-Pet Potion |
+| 03:55 | **rastafarismo10**: Santa Hat, Snowshoe Hare (M) | **xotiicvi**: Albino Bat (MFR) |
+| 03:55 | **Shadx_1553**: Goose (FR), Cabbit (FR), Mermicorn (FR), Hot Doggo (R), Goose (NFR), Fly-A-Pet Potion ×3 | **Cryptoscutiee**: Frost Dragon (FR) |
+| 03:55 | **bvnniidollz**: Giant Panda (FR) | **Gould_dv66**: Sugar Glider (NFR), Hot Doggo (FR), Great Pyrenees (MFR) |
+| 03:55 | **Gokudera_17**: Mermaid Mansion | **cottoncandyicey**: Dango Penguins (R), Pet Handler Pro Certificate |
+| 03:55 | **abscbngma123456**: Reindeer Dragon ×16 | **Flaming_aquas**: Ride-A-Pet Potion ×2 |
+| 03:55 | **villatoro_17**: Burger Boots | **Vel3vet_yes**: Ride-A-Pet Potion |
+| 03:55 | **villatoro_17**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×8 | **LalayS2z**: Turtle (R) |
+| 03:55 | **RealVeronnisaa**: Pink Betta Fish ×2 | **Ashleyy_xty**: Ride-A-Pet Potion |
+| 03:55 | **yeetimaheadout7**: Rainbow Maker, Puffer Fish (MFR), Border Collie, 2022 Birthday Cake, Tiny Wings | **L3yxa1**: Jellyfish (M) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
