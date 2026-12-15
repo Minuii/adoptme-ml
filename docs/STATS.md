@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 15:11 UTC by the scrape workflow._
+_Updated 2026-12-15 15:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 15:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 78,547 | 2026-12-15T15:11 |
-| elve | 35 | 89,833 | 2026-12-15T15:10 |
+| amvgg | 35 | 78,690 | 2026-12-15T15:15 |
+| elve | 35 | 89,879 | 2026-12-15T15:16 |
 
-## AMVGG completed trades: 169,141 total
+## AMVGG completed trades: 169,155 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 2,461 |
+| 2026-12-15 | 2,475 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 15:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 15:15 | **aydachan200311**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **mochiemokaa**: Fallow Deer |
+| 15:15 | **vanillaX000**: Sheeeeep (FR), Cerberus (NR), Hyena (R), Peacock (FR), Queen Bee (FR) | **Kati_U2**: Kangaroo (FR) |
+| 15:15 | **Cosmo_syx**: Candicorn (FR) | **Tanyha_656**: Panda (MFR) |
+| 15:15 | **kristi_matv2287**: Naga Dragon (R) | **h4_cd**: Ride-A-Pet Potion |
+| 15:15 | **cheesecake_2350**: Shark Puppy, Moon Rabbit (N), Fly-A-Pet Potion | **K5kiaa**: Bush Elephant (R) |
+| 15:15 | **kittychankawaii96419**: Ride-A-Pet Potion, Muskrat (N) | **FTGFXH43**: Therapy Dog (N) |
+| 15:15 | **Cosmo_syx**: Mini Pig (R), Mini Pig | **karamelka486**: Turtle (FR) ×3, Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×3 |
+| 15:15 | **LechIkLarioP**: Alpaca (FR), Fly-A-Pet Potion | **kiraaqqw**: Goose |
+| 15:15 | **JamesH2412**: Cabbit (FR), Cow (FR), Lion Cub (NFR), Lion (NR), Goose (FR), Albino Monkey (FR), Nessie (NR), Jekyll Hydra (FR), Turtle (FR), Turtle (R), Cupid Dragon, Squid (MR), Strawberry Penguin, Crocodile, Pig, Zombie Buffalo (R), Ride-A-Pet Potion | **st1assda**: Crow (NFR) |
+| 15:15 | **1mpactOO**: Brachiosaurus (M) | **NotRealUser039**: Jeff's Nametag |
+| 15:15 | **Veter_Okey14**: Hippo ×4 | **OneMonthToEvilUni**: Ride-A-Pet Potion |
+| 15:15 | **ilonka_128**: Sheeeeep (R) | **HighWay_ToN**: Ride-A-Pet Potion ×6 |
+| 15:15 | **ensayr21**: Cabbit (MFR), Goose (MFR), Cabbit (NFR), Shark Puppy, Fly-A-Pet Potion ×3 | **astridhorizon**: Bat Dragon (FR), Siamese Cat |
+| 15:15 | **axltzz0**: 2022 Birthday Cake, Tiny Wings, Spring Bunny Hood, Ride-A-Pet Potion ×6 | **octopuswithsy1**: Goose |
 | 15:11 | **sightcanbehere**: Reindeer Dragon ×17, Cracked Egg | **curomi3413**: Ride-A-Pet Potion ×2 |
-| 15:11 | **SweetMedicines**: Frost Dragon (NFR), Alpaca (NFR), Sugar Glider (NFR), Alpaca (R), Rainbow Maker, Tiny Wings | **bastiANIT01**: Bat Dragon (FR) |
-| 15:11 | **KiaXias**: Strawberry Shortcake Bat Dragon (FR), Turtle (FR), Cow (FR), Pancake Stack | **SweetMedicines**: Goose (NFR) |
-| 15:11 | **sightcanbehere**: Reindeer Dragon ×9 | **angelmoi7010**: Ride-A-Pet Potion |
-| 15:11 | **repentforyourpast**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **TreintaFleur**: Strawberry Hatchlings |
-| 15:11 | **just_monika1137**: Sloth (R), Squid, Golden Unicorn, Primal Kaijunior, Zebra (N), Thunderfisher (N) | **Kathlyne450000**: Fly-A-Pet Potion |
-| 15:11 | **is_Hector**: Reindeer Dragon ×16 | **da_comfyStrawberry**: Fly-A-Pet Potion |
-| 15:11 | **is_Hector**: Reindeer Dragon ×16 | **Violetkatilda**: Ride-A-Pet Potion ×2 |
-| 15:11 | **ilycameli**: Pet Handler Pro Certificate | **is_Hector**: Fly-A-Pet Potion |
-| 15:11 | **syavcas**: Giant Black Scarab, Ghost Chick, Hummingbird, Ladybug, Momma Moose, Sloth | **melynagamer3**: Ride-A-Pet Potion |
-| 15:11 | **loulabies**: Cabbit (NFR), Tiny Wings | **piano29th**: Peppermint Penguin (NFR) |
-| 15:11 | **d4rlingjazzy**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **mmeads**: Bathtub |
-| 15:11 | **ZockerCelina_20**: Turtle (FR) | **yulix194b**: Candicorn (R), Strawberry Hatchlings (FR) |
-| 15:11 | **plooosn**: 2022 Birthday Cupcake Shoes ×2, Tiny Wings, Ice Cream Cone Hat, Spring Bunny Hood | **phoenixspotYT**: Dalmatian (FR) |
-| 15:11 | **2703lery**: Propeller Hat, Banana Hat | **CloakClover8169**: Spring Bunny Hood |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
