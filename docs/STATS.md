@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 12:46 UTC by the scrape workflow._
+_Updated 2026-12-15 12:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 12:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 73,839 | 2026-12-15T12:45 |
-| elve | 35 | 84,168 | 2026-12-15T12:46 |
+| amvgg | 35 | 74,158 | 2026-12-15T12:56 |
+| elve | 35 | 84,717 | 2026-12-15T12:55 |
 
-## AMVGG completed trades: 168,638 total
+## AMVGG completed trades: 168,679 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 1,958 |
+| 2026-12-15 | 1,999 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 12:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:45 | **Lasagnalover391**: Koala (MFR) | **Nova29KaiFam25**: Fly-A-Pet Potion ×4 |
-| 12:45 | **bellaunicornprincesa**: Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet | **GrindAccount_N1**: Easter Bunny (MFR) |
-| 12:45 | **LLLLLL1283**: Cow (NFR), Fly-A-Pet Potion ×2 | **historicaldiamond101**: Turtle (NFR), Peppermint Penguin |
-| 12:45 | **Vanitas_Death**: Angus Cow (NR), Count Slothula (R) | **0000000itachi0000000**: Ride-A-Pet Potion |
-| 12:45 | **Yzoox7**: Turtle (FR), Shark Puppy (R), Fly-A-Pet Potion ×2 | **robloxer_3614**: Cabbit (FR), Ride-A-Pet Potion |
-| 12:45 | **saiki_0001**: Ride-A-Pet Potion | **Acooz11**: Snowball Pug (N) |
-| 12:45 | **xjvlq**: Ride-A-Pet Potion | **Liziarbizi**: Elephant Stroller |
-| 12:45 | **MyPookieNilly**: Reindeer Dragon, Chipmunk | **Razoqz**: Scarebear |
-| 12:45 | **Cup3cak3z**: Reindeer Dragon ×2, Halloween Slime Mega Neon Paint, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **BruhxxV20**: Reindeer Dragon (M) |
-| 12:45 | **JsMiauMiau**: Walrus ×2, Tasmanian Tiger ×3, Stingray ×3, Show Pony ×2, Mongoose, Malaysian Tapir, Ground Sloth ×2, Chick, Ghost, Triceratops ×2 | **lol_662720**: Fly-A-Pet Potion |
-| 12:45 | **Phylantis**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Elliot_3205**: Ruler's Castle |
-| 12:45 | **Angelbatista_me2**: Ezo Flying Squirrel (MR) | **llivingdreamz**: Reindeer Dragon ×5, Thinking Hat |
-| 12:45 | **jam0khurt**: Fly-A-Pet Potion | **EmmaShadowStream**: Tree Kangaroo (R) |
-| 12:45 | **rasyanoobbacon**: Red Squirrel (MFR), Firefly (MFR) | **Kenji_viewer**: Glormy Hound (MFR) |
-| 12:45 | **WhinyBuny**: Crow (FR), Evil Unicorn (FR), Bush Elephant (FR), Ride-A-Pet Potion | **Cosmo_syx**: Frost Dragon (FR) |
+| 12:56 | **xBabybunnie0**: Fly-A-Pet Potion ×2 | **sithusari346**: Reindeer Dragon ×18 |
+| 12:56 | **bob4_boy**: Balloon Unicorn (MFR) | **amvggaltaccxox**: Shadow Dragon (FR), Frost Dragon (FR) ×2, Parrot (FR), Crow (FR), Cryptid (FR), Cryptid, Dalmatian (FR), Kangaroo (FR), Tiny Wings |
+| 12:56 | **Diego774252**: Purrowl (N), Dragonfly (N), Orange Butterfly (N), Octopus (R), Chocolate Chow-Chow | **Lii_Lim**: Copycat |
+| 12:56 | **Panda39643**: Strawberry Hatchlings | **iloveJanelle2415**: Ride-A-Pet Potion, Ice Cream Cone Hat, Shadow Dragon Animated Sticker |
+| 12:56 | **fyfybaby684**: Albino Bat (NR) | **Kira9975335**: Ride-A-Pet Potion ×2 |
+| 12:56 | **DefinitelyNotCha6**: Bee ×3, Deinonychus, Ladybug, Lunar Ox ×4, Stegosaurus ×3, Robin ×4, Wolf, Therapy Dog | **Kira9975335**: Fly-A-Pet Potion |
+| 12:56 | **fyfybaby684**: Mochi Meow (M) | **Kira9975335**: Ride-A-Pet Potion ×2 |
+| 12:56 | **omlisage_amvgg**: Elephant (NFR) | **diego20731**: Goose (FR) |
+| 12:56 | **gonzaperrey2**: Ride-A-Pet Potion ×9, Polar Bear | **iiOmqMagicFlareii**: Munchkin Cat |
+| 12:56 | **joindoekx**: Winged Tiger (NFR) | **kaibodydump**: Sea Slug (NFR) |
+| 12:56 | **shina_china15**: Strawberry Shortcake Bow | **Leshka0304**: Pink Butterfly Wings, Paint Sealer ×3 |
+| 12:51 | **dora_nyaf**: Peppermint Penguin (FR) | **abbhjsxjnsijs**: Sugar Glider (FR) |
+| 12:51 | **sawyintq**: Chocolate Dutch Guinea Pig | **qwxlied**: Harp Seal |
+| 12:51 | **soisomin**: Pomeranian ×18 | **turtlepopone**: Ride-A-Pet Potion |
+| 12:51 | **oursomeday**: Mini Pig (MFR) | **diliBOBJoeHasNuggets**: Peppermint Penguin (MFR), Ghost Dog (MR), 2022 Birthday Party Hat, Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Pumpkin Friend (MFR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
