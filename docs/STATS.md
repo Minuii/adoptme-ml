@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 04:11 UTC by the scrape workflow._
+_Updated 2026-12-15 04:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 04:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 57,771 | 2026-12-15T04:11 |
-| elve | 35 | 65,795 | 2026-12-15T04:10 |
+| amvgg | 35 | 57,938 | 2026-12-15T04:15 |
+| elve | 35 | 65,815 | 2026-12-15T04:16 |
 
-## AMVGG completed trades: 167,357 total
+## AMVGG completed trades: 167,358 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 677 |
+| 2026-12-15 | 678 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,6 +39,7 @@ _Updated 2026-12-15 04:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:15 | **aumanpu**: Candicorn (R) | **byrmallga**: Puptune (MR), Frost Fury (R), Ride-A-Pet Potion ×3, Alley Cat, Flower Power Duckling, Ranger Beaver, Bunny Ear Tiara |
 | 04:11 | **Dizzy_altxxx**: Jacobin Pigeon (M) ×3, Classic Trade Stand | **age_po33**: Fly-A-Pet Potion |
 | 04:11 | **LvxlyCloudz**: Ice Cream Cone Hat | **MartiAragonyt**: Reindeer Dragon (M) |
 | 04:11 | **LvxlyCloudz**: Binturong (N), Pupcicle | **StinkyNadine**: Pom Pom Lemming (M), Snowshoe Hare (M) |
@@ -53,7 +54,6 @@ _Updated 2026-12-15 04:11 UTC by the scrape workflow._
 | 04:06 | **YerlyDiSar45**: Spring Bunny Hood | **camiilita_7w7**: Ride-A-Pet Potion ×4 |
 | 04:06 | **booluqx**: Kangaroo (FR) | **gamereldark_YT**: Scorching Kaijunior, Velocirooster, Chocolate Dutch Guinea Pig, Wild Boar, Super Saru, Orange Butterfly, Drake, Fanghorn Tortoise (N), Glyptodon (N), Toasty Red Panda (R), Ermine (N), 2021 Uplift Butterfly (FR) ×2, Aye Aye (M), Stray Cat Dragon (N), Fly-A-Pet Potion ×2, Samoyed (N) |
 | 04:06 | **hearts4poohbear2012**: Frost Phoenix (NR), Axolotl, Snorgle | **gamereldark_YT**: Strawberry Hatchlings |
-| 04:06 | **Vxlyrics**: Ride-A-Pet Potion ×16, Hyena | **carolzinhac2009**: Kangaroo (FR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
