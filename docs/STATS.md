@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 11:26 UTC by the scrape workflow._
+_Updated 2026-12-15 11:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 11:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 71,298 | 2026-12-15T11:25 |
-| elve | 35 | 81,259 | 2026-12-15T11:25 |
+| amvgg | 35 | 71,463 | 2026-12-15T11:30 |
+| elve | 35 | 81,272 | 2026-12-15T11:30 |
 
-## AMVGG completed trades: 168,411 total
+## AMVGG completed trades: 168,432 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 1,731 |
+| 2026-12-15 | 1,752 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 11:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:25 | **MATT_2011901**: Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **Syshsf237**: Goat (R) |
-| 11:25 | **Tafi99997**: Cryptid (NFR), Strawberry Tortle, Christmas Pudding Pup (MFR) | **MinnieAndYouu**: Frost Dragon (FR) |
-| 11:25 | **villatoro_17**: Unicorn (NR) | **NaJaemin120**: Fly-A-Pet Potion ×2 |
-| 11:25 | **wepqpks**: Ancient Dragon (N) ×2, Ancient Dragon | **FACTYOU_55**: Reindeer Dragon ×6 |
-| 11:21 | **sqkuraxdd**: Munchkin Cat (R), Elephant (FR), Candy Hare ×2, Owlbear (R) | **xxhqhxxz**: Cow (FR) |
-| 11:21 | **Berrra_iloveyou**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×10 | **safiqa99**: Turtle (FR) |
-| 11:21 | **Gewliksik**: Alicorn (MR) | **xxhqhxxz**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 11:21 | **the_cure0522**: Munchkin Cat (MFR), Pancake Stack, Cotton Candy Hat | **loulabies**: Copycat (MFR) |
-| 11:21 | **Bits_rbx**: Unicorn (NFR) | **wheredefun**: Ride-A-Pet Potion ×5 |
-| 11:21 | **amyhot8**: Chocolate Dutch Guinea Pig (MFR), Spring Bunny Hood, Ride-A-Pet Potion | **bubbleaxolot**: Red Dutch Guinea Pig (N) ×2 |
-| 11:21 | **coolpia52**: Flaming Fox | **jamesi_nRoblox**: Pet Handler Pro Certificate |
-| 11:21 | **Yakubiso**: Shark Puppy (FR) | **Tigricabro9**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
-| 11:21 | **Tusk_xxd**: Propeller Hat, Black Macaque (N) | **Angelisha_7138**: Spring Bunny Hood |
-| 11:21 | **Fahjiko_543017**: Border Collie (R), Strawberry Hatchlings | **N0VIXXI**: Siamese Cat, Ride-A-Pet Potion |
-| 11:21 | **Auds191102**: Diamond Hamster (MFR) | **MyMain_Looking4Done**: Flash Weasel (MFR) |
+| 11:30 | **NaJaemin120**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **uskewjjw**: Copycat |
+| 11:30 | **NaJaemin120**: Elephant (R), Lion (FR), Strawberry Penguin (FR), Cerberus (NR), Silverback Gorilla (FR), Ride-A-Pet Potion | **Sosoooosososs**: Strawberry Shortcake Bat Dragon (FR) |
+| 11:30 | **s_niaax**: Gemstone Egg | **Makimaoff**: Crystal Egg ×8 |
+| 11:30 | **clqvdxyalt**: Rain Cloud Hat | **AgaT_Wayy**: Spinning Cat Animated Sticker |
+| 11:30 | **snowwyrain0**: Ride-A-Pet Potion | **MatchaL0veer**: Boohoo (M) |
+| 11:30 | **thundernix121**: Skele-Rex (FR), Silly Duck (FR), Rat (N) | **Jhonell_ROBLOX**: King Penguin (M) |
+| 11:30 | **barrackpalinka1**: Evil Unicorn (FR) | **Jhonell_ROBLOX**: Pink Cat (MFR) |
+| 11:30 | **ollxcq**: Butter Knife | **Retorn011**: Bat Backpack |
+| 11:30 | **XGhoul_SonX**: Hopbop (MR) | **ikabackflip**: Ride-A-Pet Potion ×2 |
+| 11:30 | **Sandra1STA**: Parrot (NFR), Ride-A-Pet Potion ×2, Brown-Chested Pheasant (N) | **flower_1851**: Goose (MFR) |
+| 11:30 | **aristonamar231**: Strawberry Hatchlings ×4 | **mira112709**: Cow (FR) |
+| 11:30 | **ilove_amvgg**: Reindeer Dragon (M), Shadow Dragon Animated Sticker, Thinking Hat, Amethyst Skies Mega Neon Paint | **llivingdreamz**: Strawberry Hatchlings |
+| 11:30 | **M1NKIY**: Spring Bunny Hood, Spring Bunny Nose ×2, Spring Bunny Feet | **Mx1shu**: Pig (FR) |
+| 11:30 | **rainthatxx**: Hare (MFR), Sloth (M) | **Markopolisen9**: Halloween White Ghost Dragon (MFR) |
+| 11:30 | **so_imJoys**: Ancient Dragon (NR), Diamond Griffin, Princess Mare (N) | **avlxdk**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
