@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 23:16 UTC by the scrape workflow._
+_Updated 2026-12-15 23:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 23:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 95,188 | 2026-12-15T23:15 |
-| elve | 35 | 109,085 | 2026-12-15T23:16 |
+| amvgg | 35 | 95,460 | 2026-12-15T23:25 |
+| elve | 35 | 109,598 | 2026-12-15T23:25 |
 
-## AMVGG completed trades: 170,968 total
+## AMVGG completed trades: 170,995 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 4,288 |
+| 2026-12-15 | 4,315 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 23:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:11 | **lamako1999**: Moonbeam Peacock | **Cosmo_syx**: Ride-A-Pet Potion ×9 |
-| 23:11 | **seb_ihhh**: Reindeer Dragon ×16 | **maysfaiiry**: Ride-A-Pet Potion ×2 |
-| 23:11 | **Lov3ly_Zaria**: Winged Tiger (NFR), Unicorn Horn, Clownfish (MR) | **isabela_encanto1235**: Rainbow Maker |
-| 23:11 | **ELOSOCURIOSO**: Mermicorn (R), Mermicorn (FR), Ride-A-Pet Potion ×2 | **kaywinxclub1**: Turtle (FR), Cow (FR) |
-| 23:11 | **toybeau772**: Chocolate Dutch Guinea Pig | **siotmin**: Harp Seal |
-| 23:11 | **mxruth01**: Ride-A-Pet Potion ×4, Crystal Egg ×14 | **archuletafam2009**: Unicorn (NFR) |
-| 23:11 | **jr26337**: Spinosaurus (R), Little Lamb (N), Red Panda (N), Diamond Dragon, Three Blind Mice, Pomeranian, Thunderfisher | **1yyzw_cqx**: Fly-A-Pet Potion |
-| 23:11 | **DefonotMariaXOX**: Frost Dragon (FR) | **Rubberduckington1103**: Parrot (FR), Goose (FR), Cabbit (FR), Frostbite Bear, Fly-A-Pet Potion ×3, Mirai Moth (MFR), Rose Dragon (FR), Ride-A-Pet Potion |
-| 23:11 | **Unldentifying**: Pet Handler Pro Certificate | **xxppzziiff0033**: Ride-A-Pet Potion ×2 |
-| 23:11 | **minismudgepanda**: Snow Puma (M) | **ll_llllpn**: Amami Rabbit |
-| 23:11 | **kkillsix**: Strawberry Hatchlings ×3 | **llivingdreamz**: Fairy Bat Dragon (FR) |
-| 23:11 | **Nathy3404**: Pelican, Diamond Egg | **Preppygur5**: Pelican (R) |
-| 23:11 | **daria_buzok**: Dalmatian (FR), Turtle (NFR), Peppermint Penguin, Flamingo (FR), Pet Handler Pro Certificate ×3, Ride-A-Pet Potion ×3 | **DefonotMariaXOX**: Parrot (FR) |
-| 23:11 | **roblox_user_9445608478**: Golden Ladybug (R), Chihuahua, Orangutan | **cat_cheek158**: Ride-A-Pet Potion |
-| 23:11 | **cuthbertbean**: Elephant (MFR), Rainbow Maker, Yeti (MFR), Corn Doggo | **Cinzsins**: Candicorn (MFR) ×2 |
+| 23:25 | **renleaf090640**: Alley Cat (NR) | **strangerthingzz_123**: Ring-Tailed Lemur, Platypus, Ride-A-Pet Potion, Spring Bunny Hood |
+| 23:25 | **yurivoices**: Dango Penguins (M), Strawberry Hatchlings ×2 | **jellyccake**: Strawberry Hatchlings (N) |
+| 23:25 | **8qgdiw9**: Reindeer Dragon ×9 | **altaccount02037**: Ride-A-Pet Potion |
+| 23:25 | **LtdGamingYT**: Undead Jousting Horse (FR) | **galleta2015789**: Alpaca (FR) |
+| 23:25 | **heesuukey**: Strawberry Hatchlings, Vanilla Penguin | **abril164pro**: Pig (R) |
+| 23:25 | **biochecking01**: Fly-A-Pet Potion | **Faatimaa96**: Mermaid Splash Mega Neon Paint, Apple Crumble Mega Neon Paint |
+| 23:25 | **VXZLIQX**: Count Slothula (M) | **AmandaPandaKawaii123**: Haetyphoon (FR) |
+| 23:25 | **unicorn59559**: Gemstone Egg ×5 | **24kCrystxI**: Fly-A-Pet Potion |
+| 23:25 | **Pooh_330campbell**: Praying Mantis (M) | **muhuwn**: Pet Handler Pro Certificate, Ride-A-Pet Potion |
+| 23:25 | **Fur0kan_344**: Evil Unicorn (FR), Kangaroo (FR) ×2, Cow (FR), Turtle (FR), Albino Monkey (FR) ×2, Water Rabbit (MFR), Panda (MFR), Phoenix (NR), Fly-A-Pet Potion | **op_con0**: Frost Dragon (FR) |
+| 23:25 | **braziliskaa**: Reindeer Dragon, Pomeranian (M) | **iixdani784**: Amethyst Skies Mega Neon Paint |
+| 23:25 | **cvbnmjuyghuu**: Ride-A-Pet Potion | **kylebarcebas1**: Candyfloss Mega Neon Paint |
+| 23:25 | **UknownUserrx**: Unicorn (MFR), Albino Monkey (FR), Arctic Fox (R), Aussie Egg, Chocolate Dutch Guinea Pig (N), Frost Fury (FR) | **op_con0**: Dalmatian (FR) |
+| 23:25 | **Poor_toRiichuwu**: Ballet Swan (R), Jester Dragon (R), Pet Handler Pro Certificate ×4 | **op_con0**: Candicorn (FR) |
+| 23:25 | **IsabellaMystery**: Cabbit (R), Mini Pig, Kangaroo (R) | **sashanneontop**: Cabbit (NFR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
