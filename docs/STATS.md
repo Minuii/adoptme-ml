@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 02:01 UTC by the scrape workflow._
+_Updated 2026-12-15 02:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 02:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 53,560 | 2026-12-15T02:00 |
-| elve | 35 | 60,997 | 2026-12-15T02:01 |
+| amvgg | 35 | 53,930 | 2026-12-15T02:11 |
+| elve | 35 | 61,548 | 2026-12-15T02:10 |
 
-## AMVGG completed trades: 167,017 total
+## AMVGG completed trades: 167,032 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 337 |
+| 2026-12-15 | 352 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 02:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:00 | **2EGRB2T3D**: Ride-A-Pet Potion ×4 | **phuongbons4**: Glormy Leo |
-| 02:00 | **tteokbqkki**: Pet Handler Pro Certificate ×4 | **Containeringranch**: Heart Stroller |
-| 02:00 | **SsSxinyue**: Toaster Hat | **LOL_XD141618**: Tiny Wings |
-| 02:00 | **CatalinaApple2**: Cryptid (N) | **Uni11corn90**: Owl (FR), Bready Necklace, Alien Eyes Hat, Chihuahua (M), Sea Turtle (M), Dragonfruit Fox ×3 |
-| 02:00 | **lacedribbns**: Frost Dragon Headband, Goose (R) | **Layla999_gamer**: Cryptid |
-| 02:00 | **stacieinice**: Chocolate Dutch Guinea Pig ×2, Ride-A-Pet Potion | **a1dennxq**: Fly-A-Pet Potion ×2 |
-| 02:00 | **isabff_yt**: Spring Bunny Hood, Ride-A-Pet Potion, Unicorn ×12 | **pro121314_yt**: Albino Monkey (FR) |
-| 02:00 | **Ryukyu7336**: Unicorn (N), Cake Friend (M), Fly-A-Pet Potion, Ride-A-Pet Potion | **kaizennnstorrr**: Candicorn (FR) |
-| 02:00 | **nfrlilly**: Strawberry Hatchlings | **Babyzoe_11**: Toaster Hat |
-| 02:00 | **GrindAccount_N1**: Ballet Swan (MFR), Fallow Deer (MFR), Arctic Fox (MFR) ×2, Cabbit, Peppermint Penguin (NFR) | **adxrescarxo**: Frost Dragon (NFR) |
-| 02:00 | **abdoosaad**: Ride-A-Pet Potion ×7 | **d3spicablzz**: Pupcake (M) |
-| 02:00 | **abdoosaad**: Arctic Fox (R) | **AltAcount630Brook**: Rice Cake Rabbit (MR), Ride-A-Pet Potion ×2 |
-| 02:00 | **Alyzam1603**: Alley Cat (NFR), Matcha Cat (R) | **Sofa_topgasha**: Bush Elephant (FR) |
-| 02:00 | **bunzi0x**: Chocolate Dutch Guinea Pig (NFR), Lamb (NFR) | **XxxMorennoxxX726**: Munchkin Cat (FR) |
-| 02:00 | **AstroBerry8082**: Elephant (NFR) | **diego20731**: Goose (FR) |
+| 02:06 | **TrvstedEmX**: Reindeer Dragon ×10 | **remHeling**: Fly-A-Pet Potion |
+| 02:06 | **rabbits48484**: Fairy Bat Dragon (MFR), Harp Seal (MFR) | **Lucas4EverCraftsGirl**: Balloon Unicorn (FR), Arctic Reindeer (FR) |
+| 02:06 | **roblox_user_7839744158**: Christmas Pudding Pup | **stvrria1**: Red Dutch Guinea Pig |
+| 02:06 | **AmandaPandaKawaii123**: Copycat (NR) | **yagami_light171**: Unicorn Horn |
+| 02:06 | **Dennis8042pw07**: Spring Bunny Hood, Chocolate Chip Bat Dragon Backpack, Pink Cat Ear Headphones, Banana Hat | **Maiivee01**: Tiny Wings |
+| 02:06 | **7ha0x**: Strawberry Hatchlings (F), Strawberry Hatchlings ×3, Ride-A-Pet Potion ×2, 2D Kitty, Pain au Chat ×4 | **Hn_nahX**: Strawberry Hatchlings (NFR) |
+| 02:06 | **0BV1J3NN1E**: Goose (R) | **crystaloeie**: Border Collie (NFR) |
+| 02:06 | **itskayeeee**: Arctic Fox | **stacieinice**: Fallow Deer (FR), Fly-A-Pet Potion |
+| 02:06 | **Sankup928**: Dragonfruit Fox (MFR) | **providentiaIl**: Strawberry Hatchlings ×3 |
+| 02:06 | **XxIsabella1103xX**: Strawberry Hatchlings ×5 | **kaizennnstorrr**: Strawberry Shortcake Bat Dragon (FR) |
+| 02:06 | **Pablo1_trades**: Arctic Reindeer (FR), Mini Pig (FR), Irish Water Spaniel | **lockefoo**: Evil Unicorn (FR) |
+| 02:06 | **Urfavorite1225**: Christmas Pudding Pup (MFR), Alley Cat (MFR), Water Rabbit (MFR), Amami Rabbit (MFR) | **Aimeeluvhxme**: African Wild Dog (FR) |
+| 02:06 | **C4K3YK1TTEN**: Candicorn (NFR) | **Sofa_topgasha**: Alley Cat (NFR), Candicorn (FR), Matcha Cat (R), Pain au Chat (M) |
+| 02:06 | **SimplicityMischief**: Strawberry Shortcake Bat Dragon (FR), Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (FR), Cow (FR) | **monewoo99**: Owl (FR) |
+| 02:06 | **Diane6282011**: Bush Elephant | **Vicloqe**: Shark Puppy, Dragonfruit Fox ×3, Dango Penguins |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
