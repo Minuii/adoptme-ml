@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 06:01 UTC by the scrape workflow._
+_Updated 2026-12-15 06:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 06:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 61,315 | 2026-12-15T06:00 |
-| elve | 35 | 69,709 | 2026-12-15T06:01 |
+| amvgg | 35 | 61,624 | 2026-12-15T06:11 |
+| elve | 35 | 70,194 | 2026-12-15T06:10 |
 
-## AMVGG completed trades: 167,623 total
+## AMVGG completed trades: 167,655 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 943 |
+| 2026-12-15 | 975 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 06:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:00 | **Chicken_Drumsticksss**: Pet Handler Pro Certificate | **Dashweflyyy**: Ride-A-Pet Potion ×2 |
-| 05:56 | **CulturalPhiilistine**: Spring Bunny Hood, Groundhog | **soulcrvshedd**: Goat (R), Ride-A-Pet Potion, Pet Handler Pro Certificate |
-| 05:56 | **Remolacha_ypollo**: Stegosaurus (N), Mrs. Whiskerpips, Birthday Butterfly 2024 (N) | **syavcas**: Tiffany, Axel |
-| 05:56 | **Trading_4ccount2**: Turtle (NFR) | **0_qunee0**: Fairy Bat Dragon (FR) ×2 |
-| 05:56 | **l_i8ra7**: Ride-A-Pet Potion | **Ilikefoppa**: Pumpkin Carriage |
-| 05:56 | **assapickle**: Cuddly Candle (R), Shiba Inu Sticker, Phoenix Sticker, Count Slothula | **steYamil**: Sushi Penguin |
-| 05:56 | **RosalinaUwU200**: Haetae (FR), Frost Fury (R), Fly-A-Pet Potion, Pet Handler Pro Certificate | **ratikasinghal5**: Turtle (FR) ×3, Turtle (R) ×2 |
-| 05:56 | **PhoenixEpic85**: Reindeer Dragon ×7 | **bonnielittle10**: Clockwork Mouse (M), Ride-A-Pet Potion |
-| 05:56 | **jigandemastro10**: Arctic Fox (R), Pet Handler Pro Certificate ×2 | **alexgameminecraft**: Strawberry Tortle |
-| 05:56 | **BOGDAN208056**: Waffle Wyrm (NF), Patchy Bear (MR), Royal Fairytale Egg, Swordfish (N) | **joustin_89224**: Ride-A-Pet Potion ×2 |
-| 05:56 | **Tottenhamnw**: Shark Puppy (FR) | **Miadanni1985**: Crocodile (FR) |
-| 05:56 | **JimboPimbo_Esteban**: Cow (FR) ×2, Mermicorn (FR) | **wearyx_v**: Vampire Dragon (MFR) |
-| 05:56 | **Chicken_Drumsticksss**: Fly-A-Pet Potion | **XzMonolds**: Pet Handler Pro Certificate |
-| 05:56 | **EagleDrag0nArr0w**: Crocodile (FR), Spring Bunny Hood | **Dontrymeomm**: Reindeer Dragon (M), Ezo Flying Squirrel (M), Pain au Chat (M), Snowshoe Hare (M), Pom Pom Lemming (M) |
-| 05:56 | **astra_ww8**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×4 | **leavespeed2**: Kangaroo (FR) |
+| 06:11 | **PhoenixEpic85**: Reindeer Dragon ×11 | **Qwerty6766721**: Fly-A-Pet Potion |
+| 06:11 | **rostyslavpro666**: Reindeer Dragon ×6 | **chepy21**: Ride-A-Pet Potion |
+| 06:11 | **CloudAMs**: Reindeer Dragon ×16 | **dian_diW**: Ride-A-Pet Potion ×2 |
+| 06:11 | **DreasKittygirl101309**: Fire Foal ×4, Milk Choccybunny ×4 | **maysfaiiry**: Fire Foal (N) |
+| 06:11 | **pantalonefan**: Shih Tzu (M), Wolpertinger ×4, Aye Aye ×3, Tanuki ×2 | **ChangeHerWay**: Ride-A-Pet Potion |
+| 06:11 | **Angel816288**: Sugar Axolotl (FR), Ride-A-Pet Potion, Eyepatch | **EagleDrag0nArr0w**: Space Whale (MFR) |
+| 06:11 | **applejuicefaan**: Turtle (FR), Ride-A-Pet Potion ×2 | **TheLegendaryCode**: Strawberry Hatchlings (R) ×2, Strawberry Hatchlings |
+| 06:11 | **Vxmptomato**: Leopard Shark (M), Spring Bunny Hood | **coolsers28**: Chocolate Dutch Guinea Pig (MFR) |
+| 06:11 | **Youdi_off**: Owl (FR) | **ninjalegend894**: Cow (FR) ×2, Cow, Turtle (FR), Turtle ×2, Ride-A-Pet Potion ×2, Fairy Bat Dragon (R) |
+| 06:11 | **BOGDAN208056**: Black Rhino (M), Robot (M) | **Mousi_good**: Ride-A-Pet Potion |
+| 06:11 | **cristal282816**: Dalmatian (FR), Parrot (FR), Bready Necklace, Fly-A-Pet Potion | **Ishabns01**: Cow (MFR) |
+| 06:11 | **mira112709**: Mythic Egg ×3 | **Blossomnight321**: Snowshoe Hare ×9 |
+| 06:11 | **Melaniemartinezst42**: Dango Penguins (MFR) | **Chuyaria3**:  |
+| 06:11 | **poppygivies**: Sushi Penguin (MFR) | **Queenplab**: Puffer Fish (MFR) |
+| 06:11 | **uehkkgfcg**: Siamese Cat, Werewolf | **h1n2s3**: Chocolate Chip Bat Dragon (FR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
