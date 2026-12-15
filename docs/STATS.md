@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 05:56 UTC by the scrape workflow._
+_Updated 2026-12-15 06:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 05:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 61,161 | 2026-12-15T05:56 |
-| elve | 35 | 69,666 | 2026-12-15T05:55 |
+| amvgg | 35 | 61,315 | 2026-12-15T06:00 |
+| elve | 35 | 69,709 | 2026-12-15T06:01 |
 
-## AMVGG completed trades: 167,622 total
+## AMVGG completed trades: 167,623 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 942 |
+| 2026-12-15 | 943 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,6 +39,7 @@ _Updated 2026-12-15 05:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:00 | **Chicken_Drumsticksss**: Pet Handler Pro Certificate | **Dashweflyyy**: Ride-A-Pet Potion ×2 |
 | 05:56 | **CulturalPhiilistine**: Spring Bunny Hood, Groundhog | **soulcrvshedd**: Goat (R), Ride-A-Pet Potion, Pet Handler Pro Certificate |
 | 05:56 | **Remolacha_ypollo**: Stegosaurus (N), Mrs. Whiskerpips, Birthday Butterfly 2024 (N) | **syavcas**: Tiffany, Axel |
 | 05:56 | **Trading_4ccount2**: Turtle (NFR) | **0_qunee0**: Fairy Bat Dragon (FR) ×2 |
@@ -53,7 +54,6 @@ _Updated 2026-12-15 05:56 UTC by the scrape workflow._
 | 05:56 | **Chicken_Drumsticksss**: Fly-A-Pet Potion | **XzMonolds**: Pet Handler Pro Certificate |
 | 05:56 | **EagleDrag0nArr0w**: Crocodile (FR), Spring Bunny Hood | **Dontrymeomm**: Reindeer Dragon (M), Ezo Flying Squirrel (M), Pain au Chat (M), Snowshoe Hare (M), Pom Pom Lemming (M) |
 | 05:56 | **astra_ww8**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×4 | **leavespeed2**: Kangaroo (FR) |
-| 05:56 | **jksmuse**: Pig | **Hi_itssAva**: Strawberry Hatchlings |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
