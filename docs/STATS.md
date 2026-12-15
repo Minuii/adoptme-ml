@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 19:11 UTC by the scrape workflow._
+_Updated 2026-12-15 19:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 19:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 86,880 | 2026-12-15T19:11 |
-| elve | 35 | 99,427 | 2026-12-15T19:10 |
+| amvgg | 35 | 87,054 | 2026-12-15T19:15 |
+| elve | 35 | 99,500 | 2026-12-15T19:16 |
 
-## AMVGG completed trades: 170,138 total
+## AMVGG completed trades: 170,146 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 3,458 |
+| 2026-12-15 | 3,466 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,6 +39,14 @@ _Updated 2026-12-15 19:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 19:15 | **ates_yurek**: Strawberry Shortcake Bat Dragon (FR), Corgi (M) | **gogo549**: Werewolf (NR) |
+| 19:15 | **lolayummy444**: Peppermint Penguin (MFR), Strawberry Hatchlings (NFR), Strawberry Shortcake Bat Dragon (NFR), Dalmatian (FR), Angel Wings | **joS2MASTER**: Giant Panda (NFR) |
+| 19:15 | **Applceider**: Copycat ×2, Phantom Dragon | **6eunism**: Grim Dragon (FR) |
+| 19:15 | **Milachkalplp**: Elephant (FR), Golden Albatross (N), Kiwi Kiwi (N) | **Willis20237**: Kangaroo (FR) |
+| 19:15 | **JUBGEEEEEE**: Chocolate Dutch Guinea Pig (MFR), Water Rabbit (MFR), Panda (MFR) | **elifhasheby**: Happy Clam (MFR) |
+| 19:15 | **Silly_builds41374**: Reindeer Dragon ×10 | **MakaylaReed07**: Ride-A-Pet Potion, Cracked Egg |
+| 19:15 | **Bench4812**: Ride-A-Pet Potion | **renn_123on**: Crystal Egg ×18 |
+| 19:15 | **traumabruises**: Unicorn (NFR) | **juan71831a**: Ride-A-Pet Potion ×4 |
 | 19:11 | **keonpetholder**: Firefighter Gibbon (N), Firefighter Gibbon ×4 | **altaccount02037**: Ride-A-Pet Potion |
 | 19:11 | **FRIK_RR**: Haetyphoon | **EXP1R55D**: Fly-A-Pet Potion |
 | 19:11 | **keonpetholder**: Harp Seal, Gecko, Puptune ×2 | **AKI10PLAY**: Ride-A-Pet Potion ×2 |
@@ -46,14 +54,6 @@ _Updated 2026-12-15 19:11 UTC by the scrape workflow._
 | 19:11 | **10maya_140311**: Snow Monkey (MFR), Cake Friend (MFR) | **Paipapaprapaa**: Moose Calf (MFR) |
 | 19:11 | **Barthsimson2007**: Cow (FR) | **admtradeonly**: Fly-A-Pet Potion ×18 |
 | 19:11 | **kdkejwjsjd**: Wooly Rhino (MFR) | **carterdelaney1**: Cherry-On-Top |
-| 19:11 | **90dlp**: Paint Sealer ×13 | **lIlIlI_lIIIlll**: Ride-A-Pet Potion |
-| 19:11 | **Manglev13**: Harp Seal | **Scphiaaxbxdcr**: Ride-A-Pet Potion |
-| 19:11 | **juaa20045**: Mini Pig (FR), Ride-A-Pet Potion ×5 | **gulfaik3**: Cow (FR), Turtle (FR) |
-| 19:11 | **fsdgvffsdg**: Owl (FR), Cow (R), Irish Water Spaniel (NFR), Tortuga de la Isla (NFR), S'mores Raccoon (MFR), Aussie Egg, Polar Bear, Ice Cream Hermit Crab, Ice Wolf ×2, Ice Wolf (R) | **NastyaCat_Play2**: Crow (FR), Cow (FR) ×3, Frost Dragon Headband, Turtle (FR), Kangaroo (FR) |
-| 19:11 | **CoolSomeboy38**: Reindeer Dragon ×12 | **sillistringss**: Fly-A-Pet Potion |
-| 19:06 | **as3r4phsz**: Panda (MFR), Crocodile (R), Giant Blue Scarab (MFR) | **itsmeheidi8**: Cow (FR) |
-| 19:06 | **dylanarj007**: Unicorn (MFR) | **Zlota_Sofa**: Lion (R) |
-| 19:06 | **HunterR0gueThunder**: Silly Duck (MFR), Pirate Hermit Crab (MFR), Ghost (M) | **itsmeheidi8**: Frost Fury (MFR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
