@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 02:31 UTC by the scrape workflow._
+_Updated 2026-12-15 02:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 02:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 54,604 | 2026-12-15T02:30 |
-| elve | 35 | 62,130 | 2026-12-15T02:30 |
+| amvgg | 35 | 54,914 | 2026-12-15T02:40 |
+| elve | 35 | 62,643 | 2026-12-15T02:40 |
 
-## AMVGG completed trades: 167,114 total
+## AMVGG completed trades: 167,123 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 434 |
+| 2026-12-15 | 443 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 02:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:40 | **CutelittleCupcakeYT**: Fly-A-Pet Potion | **cottoncandyhair2019**: Reindeer Dragon ×10 |
+| 02:35 | **maeleemoon**: Cryptid (M), Frostbite Bear (M), Polar Bear (M) | **No_R3gretz**: Crow (MFR) |
+| 02:35 | **strewberriboo**: Reindeer Dragon ×7 | **lenziewenz**: Fly-A-Pet Potion |
+| 02:35 | **LoriDreamy123**: Mrs. Whiskerpips, Little Lamb (N), Stitches (N) ×2, Happy Duckling ×2, Purrowl (N), Picnic Basket, Diamond Unicorn | **lenziewenz**: Fly-A-Pet Potion |
+| 02:35 | **Papitascongaseosa_xD**: Chocolate Chip Bat Dragon Backpack | **3FFEGREEG**: Ride-A-Pet Potion |
+| 02:35 | **leahpetal_mist**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×2 | **MirakleLady**: Unicorn (MFR) |
+| 02:35 | **AvaLil2010**: Pig (R), Frostbite Bear and Cub Animated Sticker | **corvet20000**: Owlbear (FR), Meerkat (R), Heart Bow, Bewitched Hat |
+| 02:35 | **MirakleLady**: Ride-A-Pet Potion | **Zaraza_Kahtan1**: Hooray ×4 |
+| 02:35 | **Delia_dontknow**: Water Rabbit | **Sunfl0werBee17**: Nautilus ×2 |
 | 02:30 | **Pau_006b**: Alley Cat (MFR) | **lockefoo**: Strawberry Hatchlings (NFR), Strawberry Hatchlings |
 | 02:30 | **Vxlyrics**: Orange Butterfly (MR) | **baibai_nainai00**: Pudding Cat (M), Highland Cow (MFR) |
 | 02:30 | **siesie09_x**: Rainbow Maker, German Shepherd (MR) | **Lqvari**: Unicorn Horn, Candicorn (NFR), Munchkin Cat (NFR) |
 | 02:30 | **autumngrace777**: Peppermint Penguin (R), Tiny Wings | **Loverliere4**: Tortuga de la Isla (NFR), Arctic Fox, Rose Dragon (R), Kitty Bat (N), Fly-A-Pet Potion, Pupcicle |
 | 02:30 | **AltMarcy**: Dango Penguins (R) | **providentiaIl**: Fly-A-Pet Potion |
 | 02:30 | **umaicitian**: Aurora Fox (NR) | **providentiaIl**: Strawberry Hatchlings, Strawberry Hatchlings (FR) |
-| 02:30 | **stargxldani**: Crow (MFR), Honey Badger (MFR), Angel Wings, Slime (MR), 2022 Birthday Cake, Unicorn Horn, Sushi Penguin (MR), Rain Cloud Hat, Orange Butterfly (MFR), Shark Puppy (FR), Panda (FR), Sushi Penguin (R) | **No_R3gretz**: Frost Dragon (MFR) |
-| 02:30 | **XxHeartsfor_IzzyxX3**: Caterpillar (MFR) | **otonite7**: Tortoiseshell Guinea Pig (MFR) |
-| 02:30 | **Blossom_bestflower**: Amami Rabbit (MFR), Feesh (M), Ride-A-Pet Potion | **vxainn**: Naga Dragon (MFR) |
-| 02:30 | **28dinorex23**: Ride-A-Pet Potion | **euprism**: Crystal Egg ×18 |
-| 02:30 | **palomitas238901**: Rhino (MFR) | **xyza_starsmonica**: Kangaroo (FR) |
-| 02:30 | **pmpjmg1**: Sugar Glider (FR) | **XzCryptSQPuls3YzX143**: Strawberry Hatchlings ×4 |
-| 02:30 | **ThatgirlAyano**: Meerkat, Fly-A-Pet Potion | **alankeke**: Black Panther (NFR) |
-| 02:30 | **monewoo99**: Cow (FR) | **yeetimaheadout7**: Chocolate Chip Bat Dragon (FR) |
-| 02:30 | **stvrcasm**: Strawberry Hatchlings (MFR), Nessie (MFR), Rainbow Maker, 2022 Birthday Party Hat | **HannaMontanasing**: Goose (MFR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
