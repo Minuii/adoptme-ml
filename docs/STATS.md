@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 16:01 UTC by the scrape workflow._
+_Updated 2026-12-15 16:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 16:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 80,188 | 2026-12-15T16:01 |
-| elve | 35 | 91,716 | 2026-12-15T16:01 |
+| amvgg | 35 | 80,528 | 2026-12-15T16:11 |
+| elve | 35 | 92,251 | 2026-12-15T16:10 |
 
-## AMVGG completed trades: 169,353 total
+## AMVGG completed trades: 169,391 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 2,673 |
+| 2026-12-15 | 2,711 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 16:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:01 | **C0PHYAK**: Tio De Nadal (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Koshka_Alinka8**: Crocodile (NFR) |
-| 16:01 | **symon_jety**: Winged Tiger (MFR) | **nikolasitobbe**: Copycat (MFR), Red Dutch Guinea Pig (MFR), Moon Rabbit (MFR), Therapy Dog (M) |
-| 16:01 | **marchthenewest**: Cabbit | **Noyniya**: Goat (NR), Groundhog ×3, Ride-A-Pet Potion |
-| 16:01 | **yy12yy09**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×3, Zombie Wolf ×3, Frosty Glow Mega Neon Paint, Jiggly Jerboa (M) | **YOKOZ303**: Siamese Cat (R) |
-| 16:01 | **sveonghyeon**: Reindeer Dragon ×8 | **Elwanizk**: Ride-A-Pet Potion |
-| 16:01 | **s6tzx**: Cow, 2022 Birthday Cake, Octopus (N) | **Croquinou_Lover**: Dalmatian (R) |
-| 16:01 | **sightcanbehere**: Reindeer Dragon ×14 | **merchanteastph**: Fly-A-Pet Potion |
-| 16:01 | **Elqueloleeaselacome8**: Arctic Reindeer (FR), Arctic Reindeer, Cow (FR), Kangaroo (FR) | **sirtimmy1234**: Crow (FR) |
-| 16:01 | **mila_ofxxx**: Jumpscare, Caramelgeist | **N0TGH0ST_000**: Bat |
-| 16:01 | **CarlyArtzVA**: Milk Choccybunny (M), Mochi Meow Tumble Animated Sticker | **AmberCrystalPlayz**: Candyfloss Mega Neon Paint |
-| 16:01 | **AikoUchiha_xX**: Reindeer Dragon ×18 | **polesoneroDM**: Fly-A-Pet Potion |
-| 16:01 | **PhoenixPay79**: Reindeer Dragon ×17 | **towerlove_gg**: Fly-A-Pet Potion |
-| 16:01 | **AikoUchiha_xX**: Reindeer Dragon ×17 | **luvvwillo**: Pet Handler Pro Certificate |
-| 16:01 | **Anxbetwen**: Ice Golem (MFR) | **lera64701**: Chocolate Chip Bat Dragon (FR) |
-| 16:01 | **roblox_user_4753536563**: Munchkin Cat, Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×8 | **CutiePieLuna780**: Turtle (FR) |
+| 16:11 | **YeleTale**: Black-Footed Ferret (M) | **AdoptMeIsTheBest8139**: Ride-A-Pet Potion |
+| 16:11 | **cursedbybrooke**: Ride-A-Pet Potion ×2 | **AdoptMeIsTheBest8139**: Alley Cat |
+| 16:11 | **Solkiiib**: Latte Kitsune | **jboonw**: Woolly Mammoth ×18 |
+| 16:11 | **sufferingtogether**: Dalmatian (FR) | **eyebagsq**:  |
+| 16:11 | **sufferingtogether**: Soulfire Animated Sticker, Skele-Rex Sticker | **eyebagsq**: Reindeer Dragon |
+| 16:11 | **superreals**: Unicorn | **AmoAluciano18**: Pom Pom Lemming (N) ×4 |
+| 16:11 | **sufferingtogether**: Clockwork Mouse (N) ×6 | **eyebagsq**: Reindeer Dragon ×4 |
+| 16:11 | **sleepwound1820**: Swan | **Addme589**: Ride-A-Pet Potion |
+| 16:11 | **werreriss0**: Shark Puppy, Classic Trade Stand, Cat | **Kety222222222**: Amami Rabbit (MFR) |
+| 16:11 | **Gambiad**: Fly-A-Pet Potion ×6 | **Yakubiso**: Werewolf (FR) |
+| 16:11 | **Thorniquelis**: 2022 Birthday Cake | **wlwlovs_77**: Unicorn Horn, Pink Cat Ear Headphones |
+| 16:11 | **HectorAburrudo**: Vampire Dragon (MFR), Turtle (R), Strawberry Hatchlings, Santa Hat, Fly-A-Pet Potion, Ride-A-Pet Potion | **LE3PUP**: Frost Unicorn (MFR) |
+| 16:11 | **tulipa100000**: Paint Sealer ×3, Oakee Knight (M), Abyssinian Cat (R), Halloween White Mummy Cat | **CloakClover8169**: Ride-A-Pet Potion |
+| 16:11 | **08catman07**: Albino Monkey | **Anikinaoaoa**: Strawberry Hatchlings, Glormy Dolphin (M), Volcanic Rhino (R), Green-Chested Pheasant, Halloween Black Mummy Cat (NR), Trapdoor Snail (R), Momma Moose, Deinonychus (NFR) |
+| 16:11 | **AwhxXiu**: Alpaca (MFR), Goose (MFR), Mini Pig (FR), Werewolf (NFR), Diamond Egg, Golden Egg | **XxkfirxbushxX**: Bat Dragon (FR), Unicorn Horn |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
