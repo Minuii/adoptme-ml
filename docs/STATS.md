@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 20:16 UTC by the scrape workflow._
+_Updated 2026-12-15 20:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 20:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 89,205 | 2026-12-15T20:15 |
-| elve | 35 | 102,030 | 2026-12-15T20:16 |
+| amvgg | 35 | 89,539 | 2026-12-15T20:26 |
+| elve | 35 | 102,589 | 2026-12-15T20:25 |
 
-## AMVGG completed trades: 170,405 total
+## AMVGG completed trades: 170,424 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 3,725 |
+| 2026-12-15 | 3,744 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 20:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:15 | **rhituaIls**: Crow (FR), Haetae (FR), Strawberry Shortcake Bat Dragon (NFR), Arctic Reindeer (FR) ×4, Strawberry Shortcake Bat Dragon (FR) ×8, Strawberry Shortcake Bat Dragon, Chocolate Chip Bat Dragon (FR) ×2 | **Iloveadoptmechristm**:  |
-| 20:15 | **YOKOZ303**: Frost Fury (FR), Ride-A-Pet Potion, Cow Loves This Sticker | **banny1119**: Fly-A-Pet Potion ×4 |
-| 20:15 | **wonnhrts**: Mini Pig (FR), Peppermint Penguin (NFR), Turtle (NFR) | **Luck12346598**: Owl (FR) |
-| 20:15 | **oXEllianaPlaysXo**: English Sheepdog (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×8 | **Max051812**: Mule (MFR) |
-| 20:15 | **LiFoMeX_XXO**: Reindeer Dragon | **lester82683**: Retired Egg ×9 |
-| 20:15 | **chokoladka_999999**: Border Collie (R) | **goodvibes_only211**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×2, Lamb (R), Pupcake (N), Puptune (NFR), Ram |
-| 20:15 | **Willowstorm_WaCa**: Christmas Pudding Pup (NFR) | **pinkblossom215**: Lion |
-| 20:15 | **Cosmo_syx**: African Wild Dog (FR), Lion (FR) | **Lenny_Isales777**: Turtle (NFR) ×2, Turtle (FR), Kangaroo (FR) |
-| 20:15 | **lilliesautumn**: Aurora Fox (NR) | **jsjsjsjsjsoaiw**: Pig (FR), Ice Cream Cone Hat, Bready Necklace |
-| 20:15 | **Hellomyfriends1679**: Sea Turtle (MR) | **Silly_builds41374**: Reindeer Dragon ×18 |
-| 20:15 | **Silly_builds41374**: Reindeer Dragon ×10 | **CHICHENUGGET09**: Ride-A-Pet Potion |
-| 20:15 | **Yo_k4wai**: Frost Fury (R), Strawberry Hatchlings, Alley Cat, Ride-A-Pet Potion | **Willis20237**: Elephant (FR) |
-| 20:15 | **lo24renzo**: Arctic Fox, Alley Cat (R), Happy Duckling (R) | **cadybug08**: Alley Cat (N) |
-| 20:15 | **fitt04_08**: Fly-A-Pet Potion ×18 | **Vitek_228666**: Cow (FR) |
-| 20:15 | **Starx_mistyx4**: Irish Water Spaniel (R) | **Thatscute18**: Cupid Dragon (R) |
+| 20:26 | **SpinosaurusLover4Eva**: Blossom Snake (NR), Panda (R) | **k4qu1tla_B0niTa190**: Fly-A-Pet Potion |
+| 20:26 | **0428qaz**: Honey Badger (MFR), Latte Kitsune (MFR) | **noahiix5**: Frost Unicorn (MFR) |
+| 20:21 | **MimiiiXx4**: Puffer Fish | **im_aliciaaaa**: Water Rabbit, Royal Palace Spaniel |
+| 20:21 | **Apelcinkaoffical**: Arctic Fox (FR), Christmas Pudding Pup (R), Ride-A-Pet Potion ×2 | **NomZixxx**: Candicorn (R) |
+| 20:21 | **LIKER253K**: Orchid Butterfly, Cabbit (FR), Kangaroo (FR), Apple Owl (N), Shark (NR), Shark (NFR) | **Dima_98909**: Crow (FR) |
+| 20:21 | **TheGreatestBlox18**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Purrowl (MFR), Clover Cow (M), Puma (NR) | **INyxzz**: King Bee (MFR) |
+| 20:21 | **dishkaaa_qqii**: Boohoo (M) | **stasa_90l**: Ride-A-Pet Potion |
+| 20:21 | **Koshka_unicore**: Turtle (NFR), Strawberry Hatchlings, Cotton Candy Hat | **Shekeksksndn**: Dalmatian (R) |
+| 20:21 | **BlackKitty2010**: Copycat (MFR) | **ImInYourCloset_Hi1**: Field Mouse (MFR) |
+| 20:21 | **XPrettyGAL20**: Sakura Spirit (FR), Candicorn (FR), Copycat (N) | **3mm1_Cat**: Shark Puppy (NFR) |
+| 20:21 | **viktoria_super000**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion | **2000gamer230**: Strawberry Hatchlings |
+| 20:21 | **battyxz1**: Snowshoe Hare ×7 | **themodle36**: Ride-A-Pet Potion |
+| 20:21 | **Haobinb**: Indian Flying Fox (MFR), Kappakid (M), Gumball Caterpillar (M), Tree Sasquatch (N), River Otter (M) | **Vacia_m78**: Tilcayo |
+| 20:21 | **Veraca2900**: Evil Unicorn (FR) ×2 | **Jjaylife4565**: Owl (FR) |
+| 20:21 | **soy_peludito**: Cow (FR) | **prorabik_krytou**: Strawberry Hatchlings ×4, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
