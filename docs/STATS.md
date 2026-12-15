@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 16:16 UTC by the scrape workflow._
+_Updated 2026-12-15 16:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 16:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 80,721 | 2026-12-15T16:15 |
-| elve | 35 | 92,303 | 2026-12-15T16:16 |
+| amvgg | 35 | 81,055 | 2026-12-15T16:26 |
+| elve | 35 | 92,828 | 2026-12-15T16:25 |
 
-## AMVGG completed trades: 169,391 total
+## AMVGG completed trades: 169,454 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 2,711 |
+| 2026-12-15 | 2,774 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 16:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:11 | **YeleTale**: Black-Footed Ferret (M) | **AdoptMeIsTheBest8139**: Ride-A-Pet Potion |
-| 16:11 | **cursedbybrooke**: Ride-A-Pet Potion ×2 | **AdoptMeIsTheBest8139**: Alley Cat |
-| 16:11 | **Solkiiib**: Latte Kitsune | **jboonw**: Woolly Mammoth ×18 |
-| 16:11 | **sufferingtogether**: Dalmatian (FR) | **eyebagsq**:  |
-| 16:11 | **sufferingtogether**: Soulfire Animated Sticker, Skele-Rex Sticker | **eyebagsq**: Reindeer Dragon |
-| 16:11 | **superreals**: Unicorn | **AmoAluciano18**: Pom Pom Lemming (N) ×4 |
-| 16:11 | **sufferingtogether**: Clockwork Mouse (N) ×6 | **eyebagsq**: Reindeer Dragon ×4 |
-| 16:11 | **sleepwound1820**: Swan | **Addme589**: Ride-A-Pet Potion |
-| 16:11 | **werreriss0**: Shark Puppy, Classic Trade Stand, Cat | **Kety222222222**: Amami Rabbit (MFR) |
-| 16:11 | **Gambiad**: Fly-A-Pet Potion ×6 | **Yakubiso**: Werewolf (FR) |
-| 16:11 | **Thorniquelis**: 2022 Birthday Cake | **wlwlovs_77**: Unicorn Horn, Pink Cat Ear Headphones |
-| 16:11 | **HectorAburrudo**: Vampire Dragon (MFR), Turtle (R), Strawberry Hatchlings, Santa Hat, Fly-A-Pet Potion, Ride-A-Pet Potion | **LE3PUP**: Frost Unicorn (MFR) |
-| 16:11 | **tulipa100000**: Paint Sealer ×3, Oakee Knight (M), Abyssinian Cat (R), Halloween White Mummy Cat | **CloakClover8169**: Ride-A-Pet Potion |
-| 16:11 | **08catman07**: Albino Monkey | **Anikinaoaoa**: Strawberry Hatchlings, Glormy Dolphin (M), Volcanic Rhino (R), Green-Chested Pheasant, Halloween Black Mummy Cat (NR), Trapdoor Snail (R), Momma Moose, Deinonychus (NFR) |
-| 16:11 | **AwhxXiu**: Alpaca (MFR), Goose (MFR), Mini Pig (FR), Werewolf (NFR), Diamond Egg, Golden Egg | **XxkfirxbushxX**: Bat Dragon (FR), Unicorn Horn |
+| 16:21 | **mario1209z1**: Peppermint Penguin (R) ×2, Candyfloss Chick (FR), Kangaroo (R), Pig, Munchkin Cat, Sakura Spirit (FR), Brown Bear (NFR), Skunk (MFR), Unicorn (NR), Arctic Fox, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Yakubiso**: Parrot (FR) |
+| 16:21 | **syavcas**: Giant Black Scarab, Ghost Chick, Hummingbird, Ladybug, Momma Moose, Sloth | **itsvaleriaotz**: Ride-A-Pet Potion |
+| 16:21 | **BarrettVintage**: Pain au Chat, Dragonfly, Admin Abuse Egg ×3 | **Kir4kaa**: Reindeer Dragon |
+| 16:21 | **Frieda_0130**: Owl (FR), Peppermint Penguin (FR), Shark Puppy, Flamingo (FR) | **amiaaaa20**: Frost Dragon (FR) |
+| 16:21 | **nxdeio**: Dalmatian (FR), Cow (R), Siamese Cat (R), Candicorn, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×7 | **Anabellasilva2**: Balloon Unicorn (FR) |
+| 16:21 | **08catman07**: Tarsier (MFR), Frostbite Bear, Candicorn | **Glitzer303**: Crocodile (NR) |
+| 16:21 | **PARAZITKA14888**: Ride-A-Pet Potion | **08catman07**: Aztec Egg ×18 |
+| 16:21 | **kevinnx_25**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings (F), Snowshoe Hare (N), Birthday Butterfly 2023 (N), River Otter (N) ×2 | **pecrylover123**: 2022 Birthday Cake, Cherry-On-Top |
+| 16:21 | **beaaarr2**: Elephant (FR), Jester Dragon, Ride-A-Pet Potion | **Dima_98909**: Field Mouse (NFR) |
+| 16:21 | **Asof_2907**: T-Rex (FR), Red Squirrel (R), Seahorse (R), Penguin (FR), Ladybug | **Popopipila1**: Dancing Dragon (FR) |
+| 16:21 | **34443534Y**: Candy Hare (MFR), Pancake Stack, Latte Kitsune | **22veils**: Cheetah (MFR) |
+| 16:21 | **softestpurrz**: Canadian Goose (M) | **MoonlitBlossom35**: Leopard Cat (M) |
+| 16:21 | **p4sttt**: Christmas Pudding House | **solriosi222**: Reindeer Dragon |
+| 16:21 | **Vucgjxh1**: Chocolate Chip Bat Dragon (FR), Tilcayo, Elephant (R), Turtle (FR), Strawberry Hatchlings (R) | **Co0ki3_4U**: Arctic Reindeer (NFR) |
+| 16:21 | **MedlinXalt**: Shadow Dragon (MFR), Owl (MFR), Giraffe (NFR), Goose (R), Sugar Glider (FR), Turtle (FR), Siamese Cat, Kangaroo (R), Fairy Bat Dragon (FR) ×3, Dalmatian (FR) ×2, Arctic Reindeer (FR), Pig (FR), Crocodile (R), Arctic Fox (R) | **doraatje122**: Bat Dragon (MFR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
