@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 03:11 UTC by the scrape workflow._
+_Updated 2026-12-15 03:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 03:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 55,880 | 2026-12-15T03:11 |
-| elve | 35 | 63,788 | 2026-12-15T03:10 |
+| amvgg | 35 | 56,014 | 2026-12-15T03:15 |
+| elve | 35 | 63,826 | 2026-12-15T03:16 |
 
-## AMVGG completed trades: 167,215 total
+## AMVGG completed trades: 167,228 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 535 |
+| 2026-12-15 | 548 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 03:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:15 | **superawesome0528**: Cabbit (NFR), Fly-A-Pet Potion | **Hobart143**: Goose (NFR) |
+| 03:15 | **IzeaEboy**: Candicorn (MFR), Chocolate Dutch Guinea Pig (MFR) | **coolsers28**: Siamese Cat (MFR) |
+| 03:15 | **startadm0**: Kangaroo (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×10, Admin Abuse Egg ×3 | **Miner_Beast34**: Cow (R) |
+| 03:15 | **obv1kylxx**: Peppermint Penguin (MFR), Hare (MFR), Corn Doggo (MFR), Matcha Cat (MFR) | **cookiesgirl1122345**: Dalmatian (MFR) |
+| 03:15 | **valebluesnowwolfy**: Fly-A-Pet Potion, Ride-A-Pet Potion | **luvqbunbun**: Flash Weasel |
+| 03:15 | **Andeliz10_3**: Admin Abuse Egg ×18 | **al1c3fr0**: Rhino |
+| 03:15 | **rrstockxadm**: Crystal Egg ×18 | **lottiehrt**: Ride-A-Pet Potion |
+| 03:15 | **robloxnaomi3**: Teddy Bear Friend (N), Count Slothula (N), Zebra (N), Toxic Kaijunior, Unicorn Ducky, Happy Duckling, Bunch Of Balloons, Picnic Basket | **al1c3fr0**: Spring Bunny Nose |
+| 03:15 | **swirlkazu**: Eggnog Hare (MR) | **lilzola81289**: Pet Handler Pro Certificate, Fly-A-Pet Potion |
+| 03:15 | **xGothiycx**: Water Rabbit (N) | **Vel3vet_yes**: Snowshoe Hare (M) |
+| 03:15 | **DrinklngMilk**: Ride-A-Pet Potion ×2 | **jaja1234opp3**: Velocirooster |
+| 03:15 | **apoll1narya**: Cow (FR), Fly-A-Pet Potion ×7 | **KyoWeh**: Arctic Reindeer (FR) |
+| 03:15 | **R0ttenzxmbie**: Mechapup (MFR), Mecha Meow (MFR), Snowshoe Hare (M), Santa Hat | **GrindAccount_N1**: Strawberry Hatchlings ×16 |
 | 03:11 | **Dy1an9898**: Meerkat | **Kittself_meow11**: Vol. 2 Pets Plus Sticker Pack, Hooray Pink Mega Neon Paint, Pupcicle, Hooray, Round Fallow Deer Sticker |
 | 03:11 | **xhttps_cloudz**: Sugar Glider (MFR), Panda (MFR), Binturong (MR), Black Springer Spaniel (MR) | **Itzzpoppsss**: Mini Pig (MFR) |
-| 03:11 | **vryxsian**: Snowshoe Hare ×7 | **Starpie1243**: Panda |
-| 03:11 | **Ruperto_1297**: Crystal Egg ×18 | **booluqx**: Ride-A-Pet Potion |
-| 03:11 | **yeetimaheadout7**: Fly-A-Pet Potion, Candicorn (FR) | **recos0401**: 2022 Birthday Cupcake Shoes |
-| 03:11 | **NotLiz_sky**: Pupcake (MR) | **wearyx_v**: Toaster Hat |
-| 03:11 | **Brooklyn_Ohio**: Matcha Cat, Mochi Meow (MR), Cotton Candy Hat, Fly-A-Pet Potion, Ride-A-Pet Potion, Golden Bone, Tutu | **Paipapaprapaa**: Toaster Hat |
-| 03:11 | **Phoenix_Goddess0**: Ezo Flying Squirrel ×18 | **theking_56yt**: Ride-A-Pet Potion, Ant |
-| 03:11 | **r0mmul4s**: Ride-A-Pet Potion ×4 | **princess_10244**: Diamond Albatross |
-| 03:11 | **luvlylayx**: Sugar Glider (NFR), 2022 Birthday Cake, 2022 Birthday Cupcake Shoes | **flwuent**: Giant Anteater (MFR) |
-| 03:11 | **mizixzy**: Blue Butterfly (M), Zebra (N), Orangutan (N) | **lquinn25x**: Ride-A-Pet Potion |
-| 03:11 | **Pacific_soy**: S'mores Raccoon ×4 | **themodle36**: Ezo Flying Squirrel (M), Teddy Bear Friend (M) |
-| 03:06 | **simlexz**: Turtle (FR) | **Cringeman481**: Candicorn, Fly-A-Pet Potion ×5 |
-| 03:06 | **blessedconnections**: Mecha Meow (MFR) | **tw1nklepompom**: Caterpillar |
-| 03:06 | **HannaMontanasing**: Hot Doggo (MFR), Sugar Glider (MFR), Lion Cub (MFR), Emperor Gorilla (MFR), Haetyphoon (MFR), Rainbow Maker ×2, Nessie (MFR), Kookaburra (MFR) ×2, 2022 Birthday Party Hat, 2022 Birthday Cake, Strawberry Hatchlings | **smartes1230**: Orchid Butterfly (MFR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
