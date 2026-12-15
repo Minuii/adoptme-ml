@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 00:56 UTC by the scrape workflow._
+_Updated 2026-12-15 01:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 00:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 51,254 | 2026-12-15T00:55 |
-| elve | 35 | 58,777 | 2026-12-15T00:55 |
+| amvgg | 35 | 51,434 | 2026-12-15T01:00 |
+| elve | 35 | 58,828 | 2026-12-15T01:01 |
 
-## AMVGG completed trades: 166,840 total
+## AMVGG completed trades: 166,857 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 160 |
+| 2026-12-15 | 177 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 00:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:55 | **hell00kittyy0000**: Rhino (MFR), Kiwi (MFR), Pudding Cat (M) | **palomitas238901**: Alpaca |
-| 00:55 | **CookieGothic**: Goose (NFR) | **1mpactOO**: Hot Doggo (NFR) |
-| 00:55 | **zofia1247**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×2 | **CuentaFake_84**: Goose |
-| 00:55 | **salman_SAD123**: Hedgehog (FR) ×2, Dalmatian (FR) | **Jeheon07**: Owl (FR) |
-| 00:55 | **deadlylifty**: Reindeer Dragon ×8 | **B4rb1_macchi**: Ride-A-Pet Potion |
-| 00:55 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **nanaminanasa**: Ride-A-Pet Potion |
-| 00:55 | **XiuLi1234**: Tiny Wings | **Void88881**: Bunny Swirl (MFR) |
-| 00:55 | **444_asleep**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **icedmatchayummy**: Blazing Lion Animated Sticker, Super Saru Animated Sticker, Tree Decorating Animated Sticker, Slothula Transformation Animated Sticker |
-| 00:55 | **Saji_Ls**: Ride-A-Pet Potion ×15, Fly-A-Pet Potion, Pet Handler Pro Certificate | **Dontrymeomm**: Kangaroo (FR) |
-| 00:55 | **mila_milk1710**: Turtle (FR), Pig, Cerberus (R), Fly-A-Pet Potion | **leonardit2**: Cabbit (FR) |
-| 00:55 | **notm4ddieee**: Ginger Cat (M) | **is_Hector**: Ride-A-Pet Potion |
-| 00:55 | **anime_freaktehee**: Happy Duckling (N) | **HibbaLovesBiryani**: Ride-A-Pet Potion ×2 |
-| 00:55 | **AnaPugYT**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings (NR), Strawberry Hatchlings (FR), Jester Dragon ×2, Ride-A-Pet Potion | **monewoo99**: Strawberry Shortcake Bat Dragon (N) |
-| 00:55 | **eshatewariifan**: Guardian Lion (FR) | **Heart78367**: Ride-A-Pet Potion |
-| 00:55 | **XxBspGirliiixX**: Tarsier | **Ryukyu7336**: Hippo |
+| 01:00 | **witheringflwer**: Ride-A-Pet Potion | **ilove_Mikha9**: Ezo Flying Squirrel ×18 |
+| 01:00 | **ayeeeAva**: Yeti (MFR) | **xymaddyxo**: Ghost Dog (MFR) |
+| 01:00 | **RGAKL10**: Strawberry Hatchlings (R) | **Lippy_lulu101**: Tortoiseshell Guinea Pig |
+| 01:00 | **Angel816288**: Alley Cat, Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **kaylamicmi**: Summer Walrus (MR) |
+| 01:00 | **diego20731**: Frankenfeline (NFR), Cat | **Mariee_store**: Ride-A-Pet Potion |
+| 01:00 | **elliegrindingxx**: Quokka (MR), Warthog (MR), Copycat | **terribleteddyy**: Shark Puppy |
+| 01:00 | **qlltm**: Fallow Deer (MFR), Christmas Pudding Pup (MFR) | **lilybestaly**: Arctic Reindeer (NFR), Cabbit (FR) |
+| 01:00 | **recos0401**: Goat (MFR) | **saturnestee**: Frost Dragon Backpack |
+| 01:00 | **XxChoco_WhitebunnyxX**: Sushi Penguin (MFR) | **Jokes0nHer**: Ghost Bunny (MFR) |
+| 01:00 | **bunny_buni4**: Spring Bunny Hood, Spring Bunny Nose, Energy Aura Feet | **SimplicityMischief**: Snowflake Potion, Teleportation Potion |
+| 01:00 | **SimplicityMischief**: Strawberry Shortcake Bat Dragon (FR) ×2, Polar Bear (N) | **M0in_Master1**: Strawberry Shortcake Bat Dragon (NFR) |
+| 01:00 | **rya_aaaaaaa**: Frost Dragon Backpack, Frost Dragon Headband | **hellokittyjosi**: Balloon Unicorn (FR) |
+| 01:00 | **KingKnightCyb3r**: Christmas Pudding Pup (MFR), Rain Cloud Hat, Unicorn Horn, Spring Bunny Hood, Spring Bunny Nose, 2022 Birthday Cupcake Shoes, Dango Penguins, Sailor Cap, Spring Bunny Feet, Strawberry Hatchlings | **recos0401**: Frost Dragon Backpack |
+| 01:00 | **lolayummy444**: Cryptid (MFR) | **UltttraHamsterGang**: Cryptid (NFR), Balloon Unicorn (NFR), Candicorn (NFR), Rain Cloud Hat, Spring Bunny Hood, Unicorn Backpack ×2 |
+| 01:00 | **Liza_r123456**: Slug (M) | **putridiecro**: Ride-A-Pet Potion, Cerberus (R) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
