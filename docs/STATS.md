@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 13:40 UTC by the scrape workflow._
+_Updated 2026-12-15 13:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 13:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 75,605 | 2026-12-15T13:40 |
-| elve | 35 | 86,471 | 2026-12-15T13:40 |
+| amvgg | 35 | 75,759 | 2026-12-15T13:45 |
+| elve | 35 | 86,510 | 2026-12-15T13:46 |
 
-## AMVGG completed trades: 168,810 total
+## AMVGG completed trades: 168,838 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 2,130 |
+| 2026-12-15 | 2,158 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 13:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:35 | **Ramenaltacc12**: Tuxedo Cat (NR), Crystal Egg ×2 | **w1shingw3llI**: Scarebear (NFR) |
-| 13:35 | **Lippy_lulu101**: Red Dutch Guinea Pig, Halloween White Ghost Dragon, Waffle Wyrm (M), Husky, Mochi Meow (N) | **Fix00_5**: Strawberry Hatchlings (FR) |
-| 13:35 | **PhoenixPay79**: Reindeer Dragon ×18 | **SnowToRiches**: Ride-A-Pet Potion ×2 |
-| 13:35 | **Patriot0750**: Evil Unicorn (FR), Turtle (FR) ×4, Kangaroo (NFR) ×2, Peppermint Penguin (FR), Cow (FR), Cow (R), Kangaroo (FR) | **essasherynion**: Giraffe (FR), Fly-A-Pet Potion ×3 |
-| 13:35 | **witheringflwer**: Elephant, Munchkin Cat (R), Papa Moose, Pretty Pony (MR) | **marchthenewest**: Goose |
-| 13:35 | **Siggma794**: Fly-A-Pet Potion | **witheringflwer**: Llama |
-| 13:35 | **lxceddream**: Zeopod ×4 | **Koshka_Alinka8**: Reindeer Dragon |
-| 13:35 | **fizaayours**: Pig (R), Peppermint Penguin (FR) | **missagrostis**: Goose (FR) |
-| 13:30 | **Urmom_5533**: Shark Puppy (R) | **TheLegichka_volhenok**: Strawberry Hatchlings (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 13:30 | **q0wwzxp**: Turtle (FR), Candicorn (FR), Fly-A-Pet Potion ×3 | **Adopacount**: Mini Pig (FR) |
-| 13:30 | **beatsvic**: Strawberry Tortle (NFR), Latte Kitsune (MFR) | **saturnestee**: Tri-horned Treehopper (MFR) |
-| 13:30 | **fyfybaby684**: Bat (NFR) | **sjkshwiei**: Ride-A-Pet Potion |
-| 13:30 | **nikysha009**: Hooray | **Nastya_367367**: Paint Sealer ×2 |
-| 13:30 | **fbrkvxx**: Corgi (M), Turtle Doves (M) | **Fiat_ouo**: Ride-A-Pet Potion ×2 |
-| 13:30 | **fr_alex8**: Reindeer Dragon ×2 | **ddelicateblossom**: Unicorn |
+| 13:45 | **Leafiieee**: Sabertooth (MR) | **RENZSOMERA**: Fly-A-Pet Potion ×2 |
+| 13:45 | **XSUNNYXLENYX**: Ginger Cat (N), Snow Owl, Dimension Drifter | **zqwuhl**: Ride-A-Pet Potion |
+| 13:45 | **miagris**: Munchkin Cat (R) | **4reakttrader**: Strawberry Hatchlings (FR) |
+| 13:45 | **vilecults**: Flash Weasel | **TheOfficialAesthetic**: Ride-A-Pet Potion ×2 |
+| 13:45 | **werreriss0**: Arctic Fox (FR) | **SASAR_1000**: Arctic Fox, Royal Palace Spaniel (R), Hoverboard, St Bernard, Little Lamb (N), Donut Stroller, Slothula Transformation Animated Sticker, Cherry Blossom Tree Sticker, Cherry Blossom Flower Sticker |
+| 13:45 | **Mary_kitty27052009**: Arctic Reindeer (NFR), Ballet Swan (M), Kangaroo (NFR), Cow (FR), 2022 Birthday Party Hat, Peachick (M), Fly-A-Pet Potion, Zodiac Minion Chick (N) | **Co0ki3_4U**: Frost Dragon (FR) |
+| 13:45 | **loveyy232**: Ride-A-Pet Potion ×4 | **xxhqhxxz**: Owlbear (R) |
+| 13:45 | **BLACKCAT202015**: Panda (NFR) | **jamesi_nRoblox**: Great Pyrenees (NFR) |
+| 13:45 | **zxchblms**: Peppermint Penguin (FR), Arctic Fox (FR), Christmas Pudding Pup (N) | **LoriDreamy123**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings |
+| 13:45 | **IsraaxD007**: Nessie (MFR), Ballet Swan (MFR), Flaming Fox (MFR), Fly-A-Pet Potion ×6 | **stwrpbs**: Owl (FR) |
+| 13:45 | **Slender_00q**: Crow (FR) | **Gamechar1015**: Giant Panda (FR), Strawberry Hatchlings (FR) |
+| 13:45 | **mnxwqya**: Dirty Ducky (M) | **mooshroom_cutie9**: Lunar Gold Tiger (NR) |
+| 13:45 | **Z1NCHES**: Crow (R), Crocodile (R) | **zxl0106**: Parrot (FR) |
+| 13:45 | **carlieis14**: Rainbow Maker, Tiny Wings | **unicorn50_pink**: Frost Dragon Collar |
+| 13:45 | **columbariums**: Velocirooster | **Pinkcroissantspring7**: Rainbow Dragon |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
