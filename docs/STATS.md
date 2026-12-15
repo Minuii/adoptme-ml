@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 21:01 UTC by the scrape workflow._
+_Updated 2026-12-15 21:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 21:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 90,717 | 2026-12-15T21:00 |
-| elve | 35 | 103,773 | 2026-12-15T21:01 |
+| amvgg | 35 | 91,040 | 2026-12-15T21:11 |
+| elve | 35 | 104,235 | 2026-12-15T21:10 |
 
-## AMVGG completed trades: 170,570 total
+## AMVGG completed trades: 170,585 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 3,890 |
+| 2026-12-15 | 3,905 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 21:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:00 | **Cosmo_syx**: Sugar Glider (FR), Ride-A-Pet Potion | **lili270811**: S'mores Raccoon (MR), Panda (MR) |
-| 21:00 | **lili270811**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 | **krak_20**: Tilcayo |
-| 21:00 | **Vonuchui_Nosok**: Snowshoe Hare (M) | **TheAwesomeBlueCat**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 21:00 | **plasfreerb**: Parrot (FR), Goose (NFR), Ride-A-Pet Potion, Mexican Wolf (MFR) | **mimetized**: Frost Dragon (FR) |
-| 21:00 | **smartes1230**: Unicorn (MFR), Reindeer Dragon (MFR), Ride-A-Pet Potion, Happy Duckling (NR) | **OceanXSeas_YT**: Caelum Cervi (NFR) |
-| 21:00 | **unicorn59559**: Gemstone Egg ×2 | **XxTheServerAreLaging**: Ride-A-Pet Potion |
-| 21:00 | **bestdresser22**: Fly-A-Pet Potion | **b1beHw4tzurnim**: Reindeer Dragon ×14 |
-| 21:00 | **Bl0ssom_adoptme**: Evil Unicorn (FR), Ride-A-Pet Potion | **coldhotlightdark**: Turtle (MFR) |
-| 21:00 | **Evelyn_Ar3**: Ride-A-Pet Potion, Cotton Candy Hat | **Silly_builds41374**: Reindeer Dragon ×13 |
-| 21:00 | **the_w0rld8**: German Shepherd, Green-Chested Pheasant (R) | **CMETAHKA_LOVE201074**: Fly-A-Pet Potion |
-| 21:00 | **elvqann**: Bee (NR) ×2, Bee (NF) | **sarifley**: Alley Cat |
-| 21:00 | **nastyha_013**: Gemstone Egg ×2 | **XxTheServerAreLaging**: Ride-A-Pet Potion |
-| 21:00 | **fr_alex8**: Snowshoe Hare ×9 | **best_frend493**: Ride-A-Pet Potion |
-| 21:00 | **XBoba_FruitX**: Halo ×2, Cherry-On-Top, 2022 Birthday Cake, Reindeer Dragon | **Lovelyyaraishere**: Haetae (FR) |
-| 21:00 | **parrot_carrotys**: Parrot (MFR), Strawberry Shortcake Bat Dragon (FR) ×2, Arctic Reindeer (NFR), Arctic Reindeer (FR), Chocolate Chip Bat Dragon (FR), Flamingo (FR) | **zomb1eFqngs**: Shadow Dragon (NFR) |
+| 21:11 | **xElyxium**: Strawberry Tortle, Strawberry Shortcake Bat Dragon (FR), Sugar Glider (FR), Shark Puppy | **Clau_JsJs**: Cryptid (FR) |
+| 21:11 | **Beronika_40**: Candyfloss Chick (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **AbbyIzCoOl1**: Siamese Cat (FR) |
+| 21:11 | **cutesyyrevenge**: Frost Dragon (FR), Cow (MFR), Haetae (FR), Rainbow Maker, Christmas Pudding Pup (MFR), Aurora Fox (MFR), Gaelic Fae (MFR) | **Joshstar2829**: Bat Dragon (FR) |
+| 21:11 | **Alana_enna22**: Dragonfly ×11 | **xRayTheRavenx**: Ride-A-Pet Potion |
+| 21:11 | **Hccjc28**: Munchkin Cat, Pomeranian (M) | **Lda280**: Frostbite Bear (FR) |
+| 21:11 | **bypalmas**: Cow (FR), Aestus (NFR) | **mooshroom_cutie9**: Winged Tiger (NFR) |
+| 21:11 | **Poor_toRiichuwu**: Pig (R) | **waibhilovegwen**: Fly-A-Pet Potion ×6 |
+| 21:11 | **TYAN_KA12345**: Alley Cat (NFR), Pink Cat (R), Snow Monkey, Fly-A-Pet Potion | **0ceanbabyy**: Siamese Cat (R) |
+| 21:11 | **USER261022**: Crystal Egg ×18 | **msgarcia4**: Ride-A-Pet Potion |
+| 21:11 | **msgarcia4**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
+| 21:06 | **ew_darsky**: Kangaroo (MFR), Sakura Spirit (MFR), Ring-Tailed Lemur (MFR), Spring Bunny Hood ×2 | **kittycutecat11130**: Frost Dragon (FR) |
+| 21:06 | **Alana_enna22**: Ms. Muffet (M), Swordfish (M), Orangutan (M), Pinkypillar (M) | **Angelok160101**: Fly-A-Pet Potion |
+| 21:06 | **TeezYeez**: Skeleton Winged Glider | **Add_yummygummi12**: Fly-A-Pet Potion |
+| 21:06 | **lolololol_maxarooroo**: Christmas Pudding Pup, Rain Boots | **shodobawlssack**: 2D Doggy (N) |
+| 21:06 | **Alana_enna22**: Ms. Muffet ×16 | **shenshenzzz14**: Dragonfly |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
