@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 02:11 UTC by the scrape workflow._
+_Updated 2026-12-15 02:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 02:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 53,930 | 2026-12-15T02:11 |
-| elve | 35 | 61,548 | 2026-12-15T02:10 |
+| amvgg | 35 | 54,101 | 2026-12-15T02:15 |
+| elve | 35 | 61,598 | 2026-12-15T02:16 |
 
-## AMVGG completed trades: 167,032 total
+## AMVGG completed trades: 167,043 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 352 |
+| 2026-12-15 | 363 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 02:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:15 | **veIfyre**: Count Slothula (MR), Koala (MFR) | **katerina01739**: Rain Cloud Hat |
+| 02:15 | **pantalonefan**: Arctic Hare (N), Dracula Fish (N), Eel ×4 | **PIasticTree**: Ride-A-Pet Potion |
+| 02:15 | **narcissistic00**: Cow (FR), Frost Fury (R), Arctic Fox (R), Siamese Cat, Happy Clam (N), Puptune (MFR) | **Adopacount**: Cryptid (FR) |
+| 02:15 | **repentforyourpast**: Cryptid (FR) | **jaredsito1800**: Arctic Reindeer (FR), Tortoiseshell Guinea Pig (FR), Strawberry Hatchlings, Vampire Dragon (FR), Matcha Cat (FR), Jester Dragon (R), Lava Dragon (FR), Haetyphoon (FR), Scorching Kaijunior, Aestus, Tuxedo Cat, Flash Weasel, Super Saru (R), Evil Chick, Sea Skeleton Panda |
+| 02:15 | **notm4ddieee**: Purrowl ×6, Chihuahua, Hooray | **adoptmejourney83**: Ride-A-Pet Potion |
+| 02:15 | **Hobart143**: Goose (NFR), Munchkin Cat (MR), Munchkin Cat (M), Cabbit (NFR) | **bg_waa**: Cabbit (MFR) |
+| 02:15 | **cazzy123abc**: Binturong (M), Ghostly Cat (MR), Propeller Hat | **Dravyaltx1**: Unicorn Horn, Elf Hat |
+| 02:15 | **notm4ddieee**: Pain au Chat ×3, Hooray ×2 | **kaze_19364**: Ride-A-Pet Potion |
+| 02:15 | **n1ght_bvg**: Chocolate Chip Bat Dragon (FR) | **C4K3YK1TTEN**: 2022 Birthday Party Hat, Propeller Hat, Spring Bunny Hood |
+| 02:15 | **mqlatim**: Golden Unicorn, Alicorn, Bubblegeist, Gumball Caterpillar (N) | **kitteranaaw**: Sea Turtle (N) |
+| 02:15 | **Giggles91714**: Unicorn Horn, Copycat | **G1G1S4V1AT0RX0**: Strawberry Hatchlings ×3 |
 | 02:06 | **TrvstedEmX**: Reindeer Dragon ×10 | **remHeling**: Fly-A-Pet Potion |
 | 02:06 | **rabbits48484**: Fairy Bat Dragon (MFR), Harp Seal (MFR) | **Lucas4EverCraftsGirl**: Balloon Unicorn (FR), Arctic Reindeer (FR) |
 | 02:06 | **roblox_user_7839744158**: Christmas Pudding Pup | **stvrria1**: Red Dutch Guinea Pig |
 | 02:06 | **AmandaPandaKawaii123**: Copycat (NR) | **yagami_light171**: Unicorn Horn |
-| 02:06 | **Dennis8042pw07**: Spring Bunny Hood, Chocolate Chip Bat Dragon Backpack, Pink Cat Ear Headphones, Banana Hat | **Maiivee01**: Tiny Wings |
-| 02:06 | **7ha0x**: Strawberry Hatchlings (F), Strawberry Hatchlings ×3, Ride-A-Pet Potion ×2, 2D Kitty, Pain au Chat ×4 | **Hn_nahX**: Strawberry Hatchlings (NFR) |
-| 02:06 | **0BV1J3NN1E**: Goose (R) | **crystaloeie**: Border Collie (NFR) |
-| 02:06 | **itskayeeee**: Arctic Fox | **stacieinice**: Fallow Deer (FR), Fly-A-Pet Potion |
-| 02:06 | **Sankup928**: Dragonfruit Fox (MFR) | **providentiaIl**: Strawberry Hatchlings ×3 |
-| 02:06 | **XxIsabella1103xX**: Strawberry Hatchlings ×5 | **kaizennnstorrr**: Strawberry Shortcake Bat Dragon (FR) |
-| 02:06 | **Pablo1_trades**: Arctic Reindeer (FR), Mini Pig (FR), Irish Water Spaniel | **lockefoo**: Evil Unicorn (FR) |
-| 02:06 | **Urfavorite1225**: Christmas Pudding Pup (MFR), Alley Cat (MFR), Water Rabbit (MFR), Amami Rabbit (MFR) | **Aimeeluvhxme**: African Wild Dog (FR) |
-| 02:06 | **C4K3YK1TTEN**: Candicorn (NFR) | **Sofa_topgasha**: Alley Cat (NFR), Candicorn (FR), Matcha Cat (R), Pain au Chat (M) |
-| 02:06 | **SimplicityMischief**: Strawberry Shortcake Bat Dragon (FR), Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (FR), Cow (FR) | **monewoo99**: Owl (FR) |
-| 02:06 | **Diane6282011**: Bush Elephant | **Vicloqe**: Shark Puppy, Dragonfruit Fox ×3, Dango Penguins |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
