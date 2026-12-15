@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 10:16 UTC by the scrape workflow._
+_Updated 2026-12-15 10:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 10:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 69,117 | 2026-12-15T10:15 |
-| elve | 35 | 78,645 | 2026-12-15T10:16 |
+| amvgg | 35 | 69,447 | 2026-12-15T10:25 |
+| elve | 35 | 79,110 | 2026-12-15T10:25 |
 
-## AMVGG completed trades: 168,219 total
+## AMVGG completed trades: 168,243 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 1,539 |
+| 2026-12-15 | 1,563 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 10:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:15 | **CFESG8557777**: Giraffe (FR), Turtle (NFR) | **harry143xd**: Frost Dragon (FR), Orchid Butterfly (FR), Jester Dragon (MFR), Jester Dragon (NFR) |
-| 10:15 | **8cherri**: Chocolate Chip Bat Dragon (FR), Strawberry Hatchlings ×2, Waffle Wyrm (M), Ride-A-Pet Potion ×4, Starfish | **KittyDeDegle**: Fairy Bat Dragon (NFR) |
-| 10:15 | **seiki094**: Candicorn (FR), Pig (NFR) | **DioBrando_pidr**: Hot Doggo (FR) |
-| 10:15 | **Peanutchampion47**: Dalmatian (MFR), Goat (MFR), Cryptid (FR), Peppermint Penguin (R), Border Collie (R), Unicorn Horn, 2022 Birthday Confetti Cannon | **LITTLECARLYBRAH**: Cryptid (MFR) |
-| 10:15 | **99yictims**: Copycat (MFR), Frost Dragon Headband | **enadalhade**: Frostbite Bear (MFR) |
-| 10:15 | **Kakaxiiiiiiiiiii**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×10 | **sunnieFlow**: Kangaroo (FR) |
-| 10:15 | **kiraaqqw**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion | **OG_Kylen44840**: Goose |
-| 10:15 | **cgoit655**: 2D Kitty, Purrowl (N) | **kltynsmm**: Ride-A-Pet Potion |
-| 10:15 | **ArbyzikLove1332**: Nessie (MFR), Scarebear (MFR) | **enadalhade**: Evil Unicorn (FR) |
-| 10:15 | **lady_bannyToma**: Ride-A-Pet Potion | **kittymunicorn**: Reindeer Dragon ×6 |
-| 10:15 | **xxxxproxxxx5500**: Zombie Chick (M) ×2 | **kiraaqqw**: Lava Dragon (FR) |
-| 10:15 | **muhuwn**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Marqosha11**: Snowshoe Hare (M) |
-| 10:15 | **tyviull**: Dolphin (R), Turtle (FR) | **snowdrift18**: Fairy Bat Dragon (FR) |
-| 10:15 | **Eunice2759**: Cryptid (FR), Turtle (NFR), Turtle (FR) | **Cryptoscutiee**: Parrot (FR) |
-| 10:15 | **Loservamplol**: Jekyll Hydra (R) | **ki_ra201345**: Pelican (FR) |
+| 10:26 | **thomasgrey_348**: French Bulldog (M) | **vika777120**: Jester Dragon (NFR) |
+| 10:26 | **Adoptme2286700**: Deinonychus (FR) | **the3reveng**: Ride-A-Pet Potion |
+| 10:26 | **Anabellasilva2**: Candicorn (FR), Gold Mahi Mahi | **Pawor_Puff**: Arctic Fox (R) ×2 |
+| 10:26 | **vniIlas**: Harp Seal (MR), Chocolate Dutch Guinea Pig (N) ×2 | **koeinaway1**: Alpaca (FR) |
+| 10:26 | **FACTYOU_55**: Ancient Dragon (N) ×2, Ancient Dragon, Reindeer Dragon | **SmileyYeloow**: Ride-A-Pet Potion |
+| 10:26 | **DylanTheWizards**: Ride-A-Pet Potion ×18 | **killerman_xd1**: Fly-A-Pet Potion ×10 |
+| 10:26 | **Hanna_2411**: Ride-A-Pet Potion | **adoptmefirefly5**: Crystal Egg ×18 |
+| 10:26 | **Reveknalt1**: Tilcayo, Tiny Wings, Dire Wolf (MFR), Teddy Bear Friend (M), Black-Footed Ferret (M), Clockwork Mouse (M) | **ki_ra201345**: Jekyll Hydra (R) |
+| 10:26 | **wldyd_6**: Strawberry Shortcake Bat Dragon (FR), Heart Bow | **fever1xp**: Strawberry Penguin (NFR), Ice Wolf (NFR) |
+| 10:26 | **Rica_Anne123**: Jousting Horse | **Moloko_2261**: Ride-A-Pet Potion ×2 |
+| 10:26 | **Abdulazizm_2011**: Chocolate Chip Bat Dragon Backpack | **jinccs_7**: Ice Cream Heels |
+| 10:26 | **Traderieeeeeeeee1**: Candicorn (MFR), Mini Pig (FR), Unicorn Horn, 2022 Birthday Cupcake Shoes | **wx8zqxx**: Owl (FR) |
+| 10:26 | **Codek1tten**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×10 | **adoptmegolden93**: Candyfloss Chick (R) |
+| 10:26 | **likedyour3**: Snowshoe Hare ×9 | **pl4ntttitaw**: Ride-A-Pet Potion |
+| 10:26 | **gTheGamerProYTg**: 2022 Birthday Party Hat, Kangaroo (FR) ×2, Candicorn (FR) ×2, Siamese Cat (R), Turtle (FR), Crocodile (R), Ride-A-Pet Potion ×7 | **Cryptoscutiee**: Parrot (FR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
