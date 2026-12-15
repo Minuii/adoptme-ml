@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 16:46 UTC by the scrape workflow._
+_Updated 2026-12-15 16:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 16:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 81,798 | 2026-12-15T16:45 |
-| elve | 35 | 93,486 | 2026-12-15T16:46 |
+| amvgg | 35 | 82,127 | 2026-12-15T16:56 |
+| elve | 35 | 93,995 | 2026-12-15T16:55 |
 
-## AMVGG completed trades: 169,542 total
+## AMVGG completed trades: 169,563 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 2,862 |
+| 2026-12-15 | 2,883 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 16:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:45 | **sightcanbehere**: Reindeer Dragon ×9, Ant ×2 | **HudaSp3ctralRunn3r40**: Ride-A-Pet Potion |
-| 16:45 | **is_Hector**: Reindeer Dragon ×8 | **HudaSp3ctralRunn3r40**: Ride-A-Pet Potion |
-| 16:45 | **Fidelia2131415**: Ride-A-Pet Potion ×2 | **Shayreen1234**: Water Rabbit ×3 |
-| 16:45 | **ujdnejrn**: Mermicorn (FR), Parrot (FR) | **httpsblonde**: Candy Cannon |
-| 16:45 | **MatchaL0veer**: Ride-A-Pet Potion ×2, Pain au Chat (N), Muskrat (N), Snow Puma (N) | **syavcas**: Goth Shoes |
-| 16:45 | **Saleco333222**: Unicorn Horn ×2, Caterpillar (R) | **KnifeonKeys**: Chocolate Dutch Guinea Pig (MFR), Yeti (MFR) |
-| 16:45 | **kakakakakalalasan**: Crystal Egg ×18 | **dtOvsq**: Ride-A-Pet Potion |
-| 16:45 | **Sunnyxmisty_fan8791**: Dragonfly | **Zhouyiran11227**: Retired Egg ×3 |
-| 16:45 | **Valopraa01**: Fly-A-Pet Potion | **itsvaleriaotz**: Cerberus (FR) |
-| 16:45 | **fishymiss_y**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×9, Chocolate Dutch Guinea Pig | **GHALA704**: Turtle (FR) |
-| 16:45 | **missy_Artz**: Arctic Fox (R) | **yuioedf**: Ride-A-Pet Potion ×9 |
-| 16:45 | **msavvv9**: Winged Tiger (MFR) | **TANSKlN**: Caterpillar (MFR) |
-| 16:45 | **lona262**: Snow Monkey (NFR), Chocolate Dutch Guinea Pig, Fly-A-Pet Potion, Eggnog Dog (M), Arctic Fox (FR) | **Sase_Lisa**: Chocolate Dutch Guinea Pig (MFR) |
-| 16:45 | **dulcetise**: Unicorn (N) | **providentiaIl**: Ride-A-Pet Potion ×4 |
-| 16:45 | **luvyerh**: Peppermint Penguin (R) | **kotenokoops**: Pig (R), Arctic Fox (R), Ride-A-Pet Potion, Border Collie |
+| 16:51 | **Mm2_verchixx**: Christmas Pudding Pup (FR), Dango Penguins, Unicorn, Cuddly Candle (R) | **lololoshka_993257**: Arctic Fox (FR) |
+| 16:51 | **villatoro_17**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×2 | **Diec19Nuevec**: Cow (FR) |
+| 16:51 | **Sweet_Butter1049**: Peachick (N), Shadow Dragon Ducky, Royal Fairytale Egg, Sunglider, Malaysian Tapir, Unicorn Ducky (N), Snowshoe Hare | **Vikakelera**: Pet Handler Pro Certificate |
+| 16:51 | **starswirl_64**: Pink Betta Fish, Pupcicle, Snowball Pug, Toasty Red Panda, Pupcake, General Sheepdog, Leopard Cat, Tarsier, Koala, Cow Calf, Sloth, Scarlet Butterfly, Scarecrow Cat, Halloween White Skeleton Dog, Clownfish, Skunk, Water Moon Bear, Burger Bear | **marhabbolen**: Gecko (MFR) |
+| 16:51 | **Natalia029611**: Gemstone Egg ×4 | **Popp_902**: Fly-A-Pet Potion |
+| 16:51 | **zznlix127**: Fly-A-Pet Potion ×2 | **Calughm**: Fool Egg, Danger Egg, Urban Egg, Southeast Asia Egg, Japan Egg |
+| 16:51 | **Tanya52005**: Cactus Friend (FR) | **xA1shaXx**: Peacock (FR) |
+| 16:51 | **M4ple_Y**: Kitty Bat (NR), Kelp Raider (M), Kelp Crewmate (M) | **Burnin_Nick**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2 |
+| 16:51 | **8qgdiw9**: King Bee (FR) | **Liza_fromnoob**: Ride-A-Pet Potion |
+| 16:51 | **mitskiNisheto**: Ride-A-Pet Potion, Fly-A-Pet Potion | **8qgdiw9**: Dragonfruit Fox (R), Pupcake (FR) |
+| 16:51 | **08catman07**: Ride-A-Pet Potion ×3, Strawberry Hatchlings, Volcanic Rhino (R) | **syavcas**: Hummingbird (N), Momma Moose (N), Ghost Chick (N) ×2, Blossom Snake (N) ×2, Indian Leopard (N), Kelp Raider (N), Orange Betta Fish (N) ×2, Toy Poodle (N), Cute-A-Cabra (N), Quokka (N), Sea Angel (N), Turtle Doves (N) ×2, Prism Snake (N), Clownfish (N) |
+| 16:51 | **BarrettVintage**: Snowshoe Hare (N) | **kazik228_52**: Reindeer Dragon ×3 |
+| 16:51 | **Gessonzia**: Ride-A-Pet Potion | **sightcanbehere**: Reindeer Dragon ×10 |
+| 16:51 | **sightcanbehere**: Reindeer Dragon ×10 | **Elwanizk**: Ride-A-Pet Potion |
+| 16:51 | **sightcanbehere**: Reindeer Dragon ×9, Dog ×2 | **4gij**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
