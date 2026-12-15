@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 13:26 UTC by the scrape workflow._
+_Updated 2026-12-15 13:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 13:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 75,132 | 2026-12-15T13:26 |
-| elve | 35 | 85,894 | 2026-12-15T13:25 |
+| amvgg | 35 | 75,293 | 2026-12-15T13:30 |
+| elve | 35 | 85,905 | 2026-12-15T13:30 |
 
-## AMVGG completed trades: 168,759 total
+## AMVGG completed trades: 168,802 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 2,079 |
+| 2026-12-15 | 2,122 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 13:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:21 | **Bread67pokoyo**: Munchkin Cat (FR) | **diwwxxs0**: Harp Seal (NR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Retired Egg ×8 |
-| 13:21 | **D8RYY**: Peach Owl (MFR) | **justkeepitcool01**: Kangaroo (FR) |
-| 13:21 | **Zukiemido_07**: Reindeer Dragon ×6 | **Milk2097eieu**: Ride-A-Pet Potion |
-| 13:21 | **PhoenixPay79**: Reindeer Dragon ×17 | **banny1119**: Fly-A-Pet Potion |
-| 13:21 | **777hihihihih777**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **mmeads**: Hydra (MFR) |
-| 13:21 | **VanaigSki**: Bubblegeist (NR), Ride-A-Pet Potion, Alicorn (N), Mummy Spider (N) | **aye_Lipa**: Reindeer Dragon ×16 |
-| 13:21 | **TheRealAivlis**: Latte Kitsune (N), Chocolate Dutch Guinea Pig (MFR) | **rich_baum**: Latte Kitsune (M) |
-| 13:21 | **Yamg8772**: Strawberry Hatchlings (FR) ×4 | **ariitzuu**: Strawberry Shortcake Bat Dragon (FR) |
-| 13:21 | **locdany786**: Spring Bunny Hood | **nikysha009**: Ride-A-Pet Potion ×4 |
-| 13:21 | **TheOfficialAesthetic**: Ride-A-Pet Potion ×2 | **meowqi_08**: Flash Weasel |
-| 13:21 | **Adopacount**: Cabbit (NFR), Alpaca (R), Ice Cream Cone Hat | **addmysecondaccount**: Giant Panda (FR) |
-| 13:21 | **Cosmo_syx**: Owl (FR) | **ew_darsky**: Mini Pig, Alpaca (FR), Mermicorn (R), Mermicorn, Siamese Cat (R), Grim Dragon (R), Tio De Nadal (FR), Unicorn (NFR), Giant Anteater, Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
-| 13:21 | **s_coki**: Munchkin Cat (NR), Alley Cat (NR) | **renleaf090640**: Goose |
-| 13:21 | **Dontrymeomm**: Turtle (FR), Crocodile (FR), Ride-A-Pet Potion | **Byeedontmindme1234**: Strawberry Shortcake Bat Dragon (FR) |
-| 13:21 | **zxkaderr**: Strawberry Hatchlings ×2, Dango Penguins ×2 | **dejaboo_o**: Ballet Swan (NFR) |
+| 13:30 | **Urmom_5533**: Shark Puppy (R) | **TheLegichka_volhenok**: Strawberry Hatchlings (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 13:30 | **q0wwzxp**: Turtle (FR), Candicorn (FR), Fly-A-Pet Potion ×3 | **Adopacount**: Mini Pig (FR) |
+| 13:30 | **beatsvic**: Strawberry Tortle (NFR), Latte Kitsune (MFR) | **saturnestee**: Tri-horned Treehopper (MFR) |
+| 13:30 | **fyfybaby684**: Bat (NFR) | **sjkshwiei**: Ride-A-Pet Potion |
+| 13:30 | **nikysha009**: Hooray | **Nastya_367367**: Paint Sealer ×2 |
+| 13:30 | **fbrkvxx**: Corgi (M), Turtle Doves (M) | **Fiat_ouo**: Ride-A-Pet Potion ×2 |
+| 13:30 | **fr_alex8**: Reindeer Dragon ×2 | **ddelicateblossom**: Unicorn |
+| 13:30 | **araawi3u**: Halloween White Skeleton Dog ×2, Toy Poodle | **Thomatheus12**: Shiver Wolf |
+| 13:30 | **ayeeeAva**: Pink Betta Fish (MR) | **blake_shortie**: Penguin (MFR) |
+| 13:30 | **rokcu_y2k**: Frost Dragon, Ride-A-Pet Potion ×2, Turtle (FR), Candyfloss Chick (FR), Pet Handler Pro Certificate | **Shadx_1553**: Crow (NFR) |
+| 13:30 | **sashakorol12340987**: Brown Springer Spaniel (N) | **Koreanfood_girl**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 13:30 | **syavcas**: English Sheepdog (N) | **EmmaShadowStream**: Ride-A-Pet Potion ×3 |
+| 13:30 | **polina838e**: Elephant (NR), Werewolf, Candicorn (F), Fly-A-Pet Potion, Ride-A-Pet Potion | **onlyme_lizal**: Hedgehog (FR) |
+| 13:30 | **Mnenormalno_0**: Arctic Reindeer | **zzingzzing090221**: Fairy Bat Dragon (FR), Fairy Bat Dragon |
+| 13:30 | **HITMANH2WO**: Reindeer Dragon ×8 | **snuppiduppi123**: Dango Penguins |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
