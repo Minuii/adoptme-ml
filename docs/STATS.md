@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 00:46 UTC by the scrape workflow._
+_Updated 2026-12-15 00:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 00:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 50,848 | 2026-12-15T00:45 |
-| elve | 35 | 58,262 | 2026-12-15T00:46 |
+| amvgg | 35 | 51,254 | 2026-12-15T00:55 |
+| elve | 35 | 58,777 | 2026-12-15T00:55 |
 
-## AMVGG completed trades: 166,807 total
+## AMVGG completed trades: 166,840 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 127 |
+| 2026-12-15 | 160 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 00:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:45 | **pathtosomewheree**: Fly-A-Pet Potion | **balen_112**: Sushi Penguin ×2 |
-| 00:45 | **deprssdgirls**: Goose (NFR) | **altmityanitsa**: Mini Pig (FR), Siamese Cat (R), Unicorn Horn, Munchkin Cat |
-| 00:45 | **1luvchloeee**: Goose (R) ×2, Sugar Glider (R), Mermicorn (FR) | **Searches_buscas**: Giant Panda (FR) |
-| 00:45 | **Ryukyu7336**: Cake Friend (R), Clementine Owl (N), Halloween Blue Scorpion (R) | **XzMonolds**: Fly-A-Pet Potion |
-| 00:45 | **ST4R_L1GHT1281**: Mule (MFR) | **BlueSakura9310**: Dango Penguins (MFR) |
-| 00:45 | **deadlylifty**: Reindeer Dragon ×10 | **AKJSHHGA**: Pet Handler Pro Certificate |
-| 00:45 | **Kinia756**: Reindeer Dragon ×5 | **hefeltsafe**: Reindeer Dragon (N) |
-| 00:45 | **bobesponjabeio**: Dalmatian (FR), Hedgehog (R), Fly-A-Pet Potion | **Lyssenne**: African Wild Dog (FR) |
-| 00:45 | **adoptmeholderboang**: Alpaca, Cow (FR) ×2, Cow, Peppermint Penguin, Munchkin Cat (N), Turtle (FR), Turtle (R), Crocodile (FR), Elephant (R), Albino Monkey (FR), Kangaroo (FR) ×2, Flamingo (FR), Pig (FR), Pig (R) | **chaxvznn**: Giraffe (FR) |
-| 00:40 | **seongjohanJ**: Strawberry Hatchlings | **BluxAngxl**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 |
-| 00:40 | **Barthsimson2007**: Cow (FR) | **Goodbyes26**: Fly-A-Pet Potion ×17 |
-| 00:40 | **Barthsimson2007**: Pig (FR) | **starlight_nunn6395**: Ride-A-Pet Potion ×10 |
-| 00:40 | **Barthsimson2007**: Arctic Fox | **cliuic**: Ride-A-Pet Potion ×7 |
-| 00:40 | **HE4RTS_4CECE**: Rainbow Maker, Tuxedo Cat (M), Tilcayo (FR) | **mimihimptar1**: Strawberry Hatchlings, Sheeeeep (MFR) |
-| 00:40 | **Averymprincess27**: Rainbow Maker, Strawberry Shortcake Bat Dragon Backpack, Ice Cream Cone Hat | **Abaddon_Kisser666**: Munchkin Cat (MFR) |
+| 00:55 | **hell00kittyy0000**: Rhino (MFR), Kiwi (MFR), Pudding Cat (M) | **palomitas238901**: Alpaca |
+| 00:55 | **CookieGothic**: Goose (NFR) | **1mpactOO**: Hot Doggo (NFR) |
+| 00:55 | **zofia1247**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×2 | **CuentaFake_84**: Goose |
+| 00:55 | **salman_SAD123**: Hedgehog (FR) ×2, Dalmatian (FR) | **Jeheon07**: Owl (FR) |
+| 00:55 | **deadlylifty**: Reindeer Dragon ×8 | **B4rb1_macchi**: Ride-A-Pet Potion |
+| 00:55 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **nanaminanasa**: Ride-A-Pet Potion |
+| 00:55 | **XiuLi1234**: Tiny Wings | **Void88881**: Bunny Swirl (MFR) |
+| 00:55 | **444_asleep**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **icedmatchayummy**: Blazing Lion Animated Sticker, Super Saru Animated Sticker, Tree Decorating Animated Sticker, Slothula Transformation Animated Sticker |
+| 00:55 | **Saji_Ls**: Ride-A-Pet Potion ×15, Fly-A-Pet Potion, Pet Handler Pro Certificate | **Dontrymeomm**: Kangaroo (FR) |
+| 00:55 | **mila_milk1710**: Turtle (FR), Pig, Cerberus (R), Fly-A-Pet Potion | **leonardit2**: Cabbit (FR) |
+| 00:55 | **notm4ddieee**: Ginger Cat (M) | **is_Hector**: Ride-A-Pet Potion |
+| 00:55 | **anime_freaktehee**: Happy Duckling (N) | **HibbaLovesBiryani**: Ride-A-Pet Potion ×2 |
+| 00:55 | **AnaPugYT**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings (NR), Strawberry Hatchlings (FR), Jester Dragon ×2, Ride-A-Pet Potion | **monewoo99**: Strawberry Shortcake Bat Dragon (N) |
+| 00:55 | **eshatewariifan**: Guardian Lion (FR) | **Heart78367**: Ride-A-Pet Potion |
+| 00:55 | **XxBspGirliiixX**: Tarsier | **Ryukyu7336**: Hippo |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
