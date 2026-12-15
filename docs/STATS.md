@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 10:41 UTC by the scrape workflow._
+_Updated 2026-12-15 10:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 10:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 69,952 | 2026-12-15T10:40 |
-| elve | 35 | 79,608 | 2026-12-15T10:40 |
+| amvgg | 35 | 70,094 | 2026-12-15T10:45 |
+| elve | 35 | 79,653 | 2026-12-15T10:46 |
 
-## AMVGG completed trades: 168,291 total
+## AMVGG completed trades: 168,299 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 1,611 |
+| 2026-12-15 | 1,619 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,6 +39,14 @@ _Updated 2026-12-15 10:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:45 | **Wildflower_461**: Strawberry Penguin | **hggfyj456**: Fly-A-Pet Potion, Ride-A-Pet Potion ×4 |
+| 10:45 | **hjlgoyyy**: Crocodile (FR) | **Not_CupcakeCrystal**: Unicorn (MFR) |
+| 10:45 | **kurtykurty12**: Shrew (FR), Binturong (NR), Cotton Candy Hat, Butter Knife, Star Sunglasses, Purple Heart Glasses, Ride-A-Pet Potion | **utyryuto**: Munchkin Cat |
+| 10:45 | **doisynan**: Retired Egg ×12 | **Sushinegl0w**: Evil Chickatrice |
+| 10:45 | **ratikasinghal5**: Christmas Egg ×3, Chocolate Chip Bat Dragon (FR), Cow (NFR), Cow (FR) ×2, Fairy Bat Dragon (FR) | **qwepeejay123**: Frost Dragon (FR) |
+| 10:45 | **RaxDel3**: Peppermint Penguin, Fly-A-Pet Potion ×2, Moon Rabbit | **Uliana000334**: Cow (FR) |
+| 10:45 | **DandyTheCuteFlower**: Thunderfisher (N), Caramelgeist (N) ×2, Pink Dog (N), Blue Cat (N), Jacobin Pigeon (N), Diamond Dragon, Irish Setter (N) | **dian_diW**: Ride-A-Pet Potion |
+| 10:45 | **Bnniprince**: Unicorn | **AiBike_2akk**: Llama Plush |
 | 10:40 | **HEARTS4_MELAINE**: Ride-A-Pet Potion | **alliyahcute7**: Candyfloss Mega Neon Paint |
 | 10:40 | **rayofsunsean**: Mermicorn (FR), Frostbite Bear (NFR), Strawberry Hatchlings | **KENZINMARS**: Frost Dragon Headband |
 | 10:40 | **Milalsha_money**: Reindeer Dragon, Snowshoe Hare ×2 | **MetaWin_cel**: Ride-A-Pet Potion |
@@ -46,14 +54,6 @@ _Updated 2026-12-15 10:41 UTC by the scrape workflow._
 | 10:40 | **AzamatR11**: Ride-A-Pet Potion ×13, Fly-A-Pet Potion | **murshroom6**: Candicorn |
 | 10:40 | **JsMiauMiau**: Woolly Mammoth, Undead Elk, Seahorse ×2, Pterodactyl, Narwhal ×2, Monkey, Mexican Wolf ×2, Lunar Tiger, Kelp Raider ×2, Emu ×2, Blue Jay ×2, Black Moon Bear | **ikabackflip**: Fly-A-Pet Potion |
 | 10:40 | **JsMiauMiau**: Black Moon Bear ×3, Bloodhound, Australian Kelpie ×2, Zebra (N) ×2, Water Moon Bear, Toucan ×3, Toasty Red Panda, Tan Chow-Chow, Swordfish, Starfish ×3 | **ikabackflip**: Fly-A-Pet Potion |
-| 10:40 | **Lolunicorn860**: Butter Knife | **AesthetxcPeach**: Ezo Flying Squirrel ×15 |
-| 10:40 | **Kvammletitraketa**: Cabbit (FR) | **Meiilia5**: Strawberry Shortcake Bat Dragon (FR) |
-| 10:40 | **nastyshku0**: Sunglider (MFR) | **roblox_user_4753536563**: Fly-A-Pet Potion ×3 |
-| 10:40 | **roblox_user_4753536563**: Fly-A-Pet Potion | **mimetized**: Mochi Meow (M) |
-| 10:40 | **Leifija**: Ride-A-Pet Potion, Hopbop (M) | **roblox_user_4753536563**: Fly-A-Pet Potion |
-| 10:40 | **ytter10**: Fly-A-Pet Potion | **taburetkablo**: Harp Seal (R), Angus Bull, Bubblegeist |
-| 10:40 | **Sunflower_Play235**: Sheeeeep | **elvebreddUser1**: Fallow Deer |
-| 10:40 | **qwertyuip12948**: Fly-A-Pet Potion, Ride-A-Pet Potion | **dnrslvs**: Flash Weasel (FR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
