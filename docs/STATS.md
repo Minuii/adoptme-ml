@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 17:16 UTC by the scrape workflow._
+_Updated 2026-12-15 17:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 17:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 82,837 | 2026-12-15T17:15 |
-| elve | 35 | 94,646 | 2026-12-15T17:16 |
+| amvgg | 35 | 83,202 | 2026-12-15T17:26 |
+| elve | 35 | 95,148 | 2026-12-15T17:25 |
 
-## AMVGG completed trades: 169,669 total
+## AMVGG completed trades: 169,714 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 2,989 |
+| 2026-12-15 | 3,034 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 17:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:15 | **Kooprxz44**: Frost Dragon (MFR), Frost Dragon Collar, Tombstone Ghostify, Siamese Cat (MFR) | **hushofwinter**: Cryptid (MFR), Mini Pig (MFR), Goose (MFR) |
-| 17:15 | **Diec19Nuevec**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion | **evoo_luires**: Cow (R) |
-| 17:15 | **Zombie_8803**: Siamese Cat (FR), Goat (NFR), Ride-A-Pet Potion | **AbbyIzCoOl1**: Siamese Cat (N) |
-| 17:15 | **zxl0106**: Ride-A-Pet Potion ×9 | **pecrylover123**: Dango Penguins ×9 |
-| 17:15 | **Pombennypom**: Snowshoe Hare (M) ×2, Ride-A-Pet Potion, Rainbow Stroller, Snowshoe Hare (N), Snowshoe Hare ×4 | **Xxgh0stlxX**: Strawberry Hatchlings |
-| 17:15 | **qwertyy_xx01**: Reindeer Dragon ×4 | **lcqkei**: Crystal Egg ×9 |
-| 17:15 | **Kuyalikescookies**: Komodo Dragon (N) | **Hare_xyz**: German Shepherd |
-| 17:15 | **Seergiiioo008**: Haetae (FR) ×2, Ride-A-Pet Potion ×2, Chocolate Dutch Guinea Pig | **shadowlol12783**: Flamingo (MFR) |
-| 17:15 | **soy_peludito**: Ride-A-Pet Potion, Grinmoire (N) | **Gear_five3DY2**: Ezo Flying Squirrel ×18 |
-| 17:15 | **osamuonigirimiya**: Balloon Unicorn (NFR) | **capitanjuegapro**: Owl (NFR) |
-| 17:15 | **Dilara_67826**: Kiwi Kiwi ×3 | **castle_1372**: Fly-A-Pet Potion |
-| 17:15 | **Dilara_67826**: Kiwi Kiwi ×2 | **castle_1372**: Ride-A-Pet Potion |
-| 17:15 | **Barthsimson2007**: Candicorn (R) | **sjkshwiei**: Ride-A-Pet Potion ×15 |
-| 17:15 | **AMYSV1B3X0**: Cabbit (MFR), 2022 Birthday Party Hat, Unicorn Horn | **kicioefxk**: Alpaca (MFR) |
-| 17:15 | **sveonghyeon**: Reindeer Dragon ×15 | **XxMeh_SkyxX**: Fly-A-Pet Potion |
+| 17:26 | **umaicitian**: Ride-A-Pet Potion, Fly-A-Pet Potion, Admin Abuse Egg ×3, Count Slothula | **CursedWitigo**: Space Fleet House |
+| 17:26 | **BEBETH172011**: Candicorn (R), Field Mouse | **stark_1025**: Owlbear (NFR) |
+| 17:26 | **oceancvl**: Arctic Fox (NR), Reindeer Dragon ×3, Ride-A-Pet Potion | **luna_ilostmyacc9**: Siamese Cat (R) |
+| 17:26 | **aalixzah**: Retired Egg ×3 | **ArinaMOPKOBKA**: Clockwork Mouse |
+| 17:26 | **ilove_Mikha9**: Crystal Egg ×18 | **sweetlittlegf**: Ride-A-Pet Potion |
+| 17:26 | **GertrudeImogenHailey**: Shrew (MFR), Aurora Fox (MFR), Llama (MFR), Queen Bee (MFR), Ghost Dog (MFR) | **No_R3gretz**: Flamingo (MFR) |
+| 17:26 | **queso1551**: Alley Cat, Starfish (NR) | **luzmi119**: Christmas Pudding Pup |
+| 17:26 | **evaollfi3**: Chocolate Chip Bat Dragon (FR), Cow (FR), Turtle (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **Hankcam05**: Evil Unicorn (FR) |
+| 17:26 | **Spartik20**: Ancient Dragon (N) ×2, Purrowl | **Hey_Dant123**: Ride-A-Pet Potion |
+| 17:26 | **SadieVangShort**: Jester Dragon (NFR), Meerkat (FR) | **littlshylover**: Brown Bear (NFR), Panda (NFR) |
+| 17:26 | **catgirlhaha19**: Pupcake (M) | **YOKOZ303**: Golden Jaguar, Leopard Cat, Indian Flying Fox, Count Slothula, Canadian Goose, Zombie Wolf ×3, Castle Hermit Crab (N), Reindeer Dragon, Snow Leopard |
+| 17:26 | **wrizedmiran**: Ride-A-Pet Potion | **angelicdreamyv**: Unicorn |
+| 17:26 | **Arenn_1010**: Siamese Cat (MFR), Pig (NR), Cow (R), Copycat (NR) | **hisd3sires**: Haetae (FR) ×2 |
+| 17:26 | **CrankyCrowx**: Goose (FR) | **homka_lina29**: Alpaca (FR), Spring Bunny Hood |
+| 17:26 | **J0S3PH_2006**: Scarecrow Cat | **dunnowhatosthat_pl**: Snowshoe Hare ×2 |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
