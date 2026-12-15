@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 03:56 UTC by the scrape workflow._
+_Updated 2026-12-15 04:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 03:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 57,265 | 2026-12-15T03:55 |
-| elve | 35 | 65,258 | 2026-12-15T03:55 |
+| amvgg | 35 | 57,420 | 2026-12-15T04:00 |
+| elve | 35 | 65,292 | 2026-12-15T04:01 |
 
-## AMVGG completed trades: 167,322 total
+## AMVGG completed trades: 167,323 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 642 |
+| 2026-12-15 | 643 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,6 +39,7 @@ _Updated 2026-12-15 03:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:00 | **blakesporsche**: Alpaca (N) | **loy6**: Siamese Cat (NFR), Irish Water Spaniel (NFR), Unicorn Horn ×2 |
 | 03:55 | **I_dontApeople**: Chocolate Chip Bat Dragon (FR), Strawberry Hatchlings (NFR), Copycat, Leopard Cat (M), Zombie Wolf (NR) | **Desir3dsphinx**: Cryptid (FR) |
 | 03:55 | **Cryptoscutiee**: Evil Unicorn (FR) | **sadboi12521**: Arctic Reindeer (NFR) |
 | 03:55 | **BlueSakura9310**: Golden Walrus (R) | **icedmatchayummy**: Ride-A-Pet Potion |
@@ -53,7 +54,6 @@ _Updated 2026-12-15 03:56 UTC by the scrape workflow._
 | 03:55 | **villatoro_17**: Burger Boots | **Vel3vet_yes**: Ride-A-Pet Potion |
 | 03:55 | **villatoro_17**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×8 | **LalayS2z**: Turtle (R) |
 | 03:55 | **RealVeronnisaa**: Pink Betta Fish ×2 | **Ashleyy_xty**: Ride-A-Pet Potion |
-| 03:55 | **yeetimaheadout7**: Rainbow Maker, Puffer Fish (MFR), Border Collie, 2022 Birthday Cake, Tiny Wings | **L3yxa1**: Jellyfish (M) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
