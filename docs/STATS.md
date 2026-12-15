@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 02:26 UTC by the scrape workflow._
+_Updated 2026-12-15 02:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 02:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 54,427 | 2026-12-15T02:25 |
-| elve | 35 | 62,108 | 2026-12-15T02:25 |
+| amvgg | 35 | 54,604 | 2026-12-15T02:30 |
+| elve | 35 | 62,130 | 2026-12-15T02:30 |
 
-## AMVGG completed trades: 167,094 total
+## AMVGG completed trades: 167,114 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 414 |
+| 2026-12-15 | 434 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 02:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:25 | **Deamh_1**: Groundhog (MFR), Violet Butterfly (MR) | **obvslola1**: Peppermint Penguin (NFR) |
-| 02:25 | **panchovilla326**: Dalmatian (FR) | **fhkzsz4**: Strawberry Shortcake Bat Dragon (FR) |
-| 02:25 | **dimetacrine**: Velvet Fuchsia Mega Neon Paint | **Kit_tblmamymav1**: Snowball Pet |
-| 02:25 | **Phoenix_Goddess0**: Ezo Flying Squirrel ×18 | **altaccmari18**: Ride-A-Pet Potion |
-| 02:25 | **Hellopeople1923k**: Cabbit (MFR), Peppermint Penguin (MFR), Rainbow Maker | **aveilqaa**: Bat Dragon (FR) |
-| 02:25 | **WPNZ_star2763**: Dango Penguins | **SugaBtSElElla**: Ride-A-Pet Potion |
-| 02:25 | **macykhiep2**: Puptune (MFR), Polar Bear | **cherrymoon4441**: Munchkin Cat |
-| 02:25 | **Phoenix_Goddess0**: Ezo Flying Squirrel ×18 | **pearlssslovesyousss**: Ride-A-Pet Potion |
-| 02:25 | **shark_bro100**: Electric Tide Mega Neon Paint | **AlexIsPrettyCutie**: Rose Quartz Glow Mega Neon Paint |
-| 02:25 | **heyhey_max1**: Rain Cloud Hat | **cutemoonya**: Strawberry Hatchlings (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 02:25 | **heyhey_max1**: Strawberry Shortcake Bat Dragon (R) | **piero_yt100**: Goose (FR) |
-| 02:25 | **luvqbunbun**: Ride-A-Pet Potion | **lquinn25x**: Christmas Pudding House |
-| 02:25 | **krxadm3**: Crystal Egg ×18 | **3FFEGREEG**: Ride-A-Pet Potion |
-| 02:25 | **Grindingfor_life16**: Shih Tzu (MR), Angus Cow (M), Pilot Gull (M) | **Klim_mons**: Pet Handler Pro Certificate |
-| 02:25 | **Hccjc28**: Yeti (MFR), Pomeranian (M) | **kitty_kittyrd**: Brown Springer Spaniel (MFR) |
+| 02:30 | **Pau_006b**: Alley Cat (MFR) | **lockefoo**: Strawberry Hatchlings (NFR), Strawberry Hatchlings |
+| 02:30 | **Vxlyrics**: Orange Butterfly (MR) | **baibai_nainai00**: Pudding Cat (M), Highland Cow (MFR) |
+| 02:30 | **siesie09_x**: Rainbow Maker, German Shepherd (MR) | **Lqvari**: Unicorn Horn, Candicorn (NFR), Munchkin Cat (NFR) |
+| 02:30 | **autumngrace777**: Peppermint Penguin (R), Tiny Wings | **Loverliere4**: Tortuga de la Isla (NFR), Arctic Fox, Rose Dragon (R), Kitty Bat (N), Fly-A-Pet Potion, Pupcicle |
+| 02:30 | **AltMarcy**: Dango Penguins (R) | **providentiaIl**: Fly-A-Pet Potion |
+| 02:30 | **umaicitian**: Aurora Fox (NR) | **providentiaIl**: Strawberry Hatchlings, Strawberry Hatchlings (FR) |
+| 02:30 | **stargxldani**: Crow (MFR), Honey Badger (MFR), Angel Wings, Slime (MR), 2022 Birthday Cake, Unicorn Horn, Sushi Penguin (MR), Rain Cloud Hat, Orange Butterfly (MFR), Shark Puppy (FR), Panda (FR), Sushi Penguin (R) | **No_R3gretz**: Frost Dragon (MFR) |
+| 02:30 | **XxHeartsfor_IzzyxX3**: Caterpillar (MFR) | **otonite7**: Tortoiseshell Guinea Pig (MFR) |
+| 02:30 | **Blossom_bestflower**: Amami Rabbit (MFR), Feesh (M), Ride-A-Pet Potion | **vxainn**: Naga Dragon (MFR) |
+| 02:30 | **28dinorex23**: Ride-A-Pet Potion | **euprism**: Crystal Egg ×18 |
+| 02:30 | **palomitas238901**: Rhino (MFR) | **xyza_starsmonica**: Kangaroo (FR) |
+| 02:30 | **pmpjmg1**: Sugar Glider (FR) | **XzCryptSQPuls3YzX143**: Strawberry Hatchlings ×4 |
+| 02:30 | **ThatgirlAyano**: Meerkat, Fly-A-Pet Potion | **alankeke**: Black Panther (NFR) |
+| 02:30 | **monewoo99**: Cow (FR) | **yeetimaheadout7**: Chocolate Chip Bat Dragon (FR) |
+| 02:30 | **stvrcasm**: Strawberry Hatchlings (MFR), Nessie (MFR), Rainbow Maker, 2022 Birthday Party Hat | **HannaMontanasing**: Goose (MFR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
