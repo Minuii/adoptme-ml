@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 13:46 UTC by the scrape workflow._
+_Updated 2026-12-15 13:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 13:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 75,759 | 2026-12-15T13:45 |
-| elve | 35 | 86,510 | 2026-12-15T13:46 |
+| amvgg | 35 | 76,075 | 2026-12-15T13:56 |
+| elve | 35 | 87,050 | 2026-12-15T13:55 |
 
-## AMVGG completed trades: 168,838 total
+## AMVGG completed trades: 168,864 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 2,158 |
+| 2026-12-15 | 2,184 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 13:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:45 | **Leafiieee**: Sabertooth (MR) | **RENZSOMERA**: Fly-A-Pet Potion ×2 |
-| 13:45 | **XSUNNYXLENYX**: Ginger Cat (N), Snow Owl, Dimension Drifter | **zqwuhl**: Ride-A-Pet Potion |
-| 13:45 | **miagris**: Munchkin Cat (R) | **4reakttrader**: Strawberry Hatchlings (FR) |
-| 13:45 | **vilecults**: Flash Weasel | **TheOfficialAesthetic**: Ride-A-Pet Potion ×2 |
-| 13:45 | **werreriss0**: Arctic Fox (FR) | **SASAR_1000**: Arctic Fox, Royal Palace Spaniel (R), Hoverboard, St Bernard, Little Lamb (N), Donut Stroller, Slothula Transformation Animated Sticker, Cherry Blossom Tree Sticker, Cherry Blossom Flower Sticker |
-| 13:45 | **Mary_kitty27052009**: Arctic Reindeer (NFR), Ballet Swan (M), Kangaroo (NFR), Cow (FR), 2022 Birthday Party Hat, Peachick (M), Fly-A-Pet Potion, Zodiac Minion Chick (N) | **Co0ki3_4U**: Frost Dragon (FR) |
-| 13:45 | **loveyy232**: Ride-A-Pet Potion ×4 | **xxhqhxxz**: Owlbear (R) |
-| 13:45 | **BLACKCAT202015**: Panda (NFR) | **jamesi_nRoblox**: Great Pyrenees (NFR) |
-| 13:45 | **zxchblms**: Peppermint Penguin (FR), Arctic Fox (FR), Christmas Pudding Pup (N) | **LoriDreamy123**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings |
-| 13:45 | **IsraaxD007**: Nessie (MFR), Ballet Swan (MFR), Flaming Fox (MFR), Fly-A-Pet Potion ×6 | **stwrpbs**: Owl (FR) |
-| 13:45 | **Slender_00q**: Crow (FR) | **Gamechar1015**: Giant Panda (FR), Strawberry Hatchlings (FR) |
-| 13:45 | **mnxwqya**: Dirty Ducky (M) | **mooshroom_cutie9**: Lunar Gold Tiger (NR) |
-| 13:45 | **Z1NCHES**: Crow (R), Crocodile (R) | **zxl0106**: Parrot (FR) |
-| 13:45 | **carlieis14**: Rainbow Maker, Tiny Wings | **unicorn50_pink**: Frost Dragon Collar |
-| 13:45 | **columbariums**: Velocirooster | **Pinkcroissantspring7**: Rainbow Dragon |
+| 13:56 | **St9rrySk7**: Frost Unicorn (NFR), Ride-A-Pet Potion ×2, Unicorn | **ariitzuu**: Strawberry Shortcake Bat Dragon (FR) |
+| 13:56 | **feverlace**: Alpaca (MFR), Goose (MFR), Mini Pig (R), Kangaroo (FR), Rainbow Stroller, Chocolate Chip Bat Dragon Backpack | **WillmyFF**: Bat Dragon (FR) |
+| 13:56 | **Stxrrynight0303**: Bakeneko (N) | **GiuleMine**: Retired Egg ×15 |
+| 13:56 | **C4COC1T3ALT**: Mermicorn (NFR) | **vvsbvvss**: Rainbow Maker, Cupid Dragon (R) |
+| 13:56 | **svetap112233**: Ride-A-Pet Potion | **NariMarryMee**: Mule |
+| 13:56 | **Elite_Sana**: Monkey (N), Orange Betta Fish (N), Amber Butterfly (N), Shetland Pony Dark Brown (N), Cocoadile (N), Jumping Spider (N) | **zwmpire**: Ride-A-Pet Potion |
+| 13:56 | **4kTrvps**: Puffin, Endangered Egg, Crystal Egg, Royal Fairytale Egg | **Livvxwp**: Millionaire Mansion |
+| 13:56 | **Isi_5574**: Peppermint Penguin (R), 2022 Birthday Cake | **OmgItz_Beary**: Siamese Cat (NFR) |
+| 13:56 | **fbrkvxx**: Muskrat (N), Poodle (N), Ms. Muffet (N), Little Lamb (N), Turtle Doves (N), Unicorn Ducky (N), Angus Cow (N), White Choccybunny (N) | **zwmpire**: Ride-A-Pet Potion |
+| 13:56 | **Iluvcatstheyarekool**: Cow (FR), Kid Goat (M) | **Ayayayyasab**: Frost Dragon Headband |
+| 13:56 | **teroumisu**: Dalmatian (FR) | **nxdeio**: Goose (FR), Pig (R), Ride-A-Pet Potion ×4 |
+| 13:56 | **shawerma_nya**: Hyena (R), Koala, Candy Cane Wings | **Aleksandra10915**: Ride-A-Pet Potion ×4 |
+| 13:56 | **roblox_user_3025430114**: Biodome Home | **ise_0889**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 13:56 | **2rigolo2**: Frostbite Bear (MFR), Ballet Swan (MFR), Undead Jousting Horse (NFR) | **hvesser11**: Tio De Nadal (M), Tio De Nadal (MFR), Chocolate Dutch Guinea Pig (MR) |
+| 13:56 | **s_ixu**: Candicorn (FR) | **nikitaloooll7**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×11 |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
