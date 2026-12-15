@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 03:16 UTC by the scrape workflow._
+_Updated 2026-12-15 03:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 03:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 56,014 | 2026-12-15T03:15 |
-| elve | 35 | 63,826 | 2026-12-15T03:16 |
+| amvgg | 35 | 56,345 | 2026-12-15T03:26 |
+| elve | 35 | 64,335 | 2026-12-15T03:25 |
 
-## AMVGG completed trades: 167,228 total
+## AMVGG completed trades: 167,241 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 548 |
+| 2026-12-15 | 561 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 03:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:26 | **Stvryshi**: Turtle (FR), Alley Cat, Shark Puppy (R), Winged Horse (FR), Fly-A-Pet Potion, Pet Handler Pro Certificate | **agustin_camilo12**: Jellyfish (NR) |
+| 03:26 | **Adopacount**: Mini Pig (NFR), 2022 Birthday Cake, Ice Cream Cone Hat | **ellielielielieee**: Giant Panda (R) |
+| 03:26 | **Glitchy3125**: Turtle (FR) ×10 | **elgato34681**: Frost Dragon (FR) |
+| 03:21 | **Baileiheyy66**: Yeti (MFR), German Shepherd (NR), Vermilion Butterfly (MR) | **Emo_thewierdo**: Dango Penguins (MFR) |
+| 03:21 | **unicornsparkle20097**: Cow (FR) | **jaja1234opp3**: Purple Butterfly, Orange Butterfly (MR), Candicorn (FR), Ghost Wolf (MFR) |
+| 03:21 | **lnH3II**: Yellow Butterfly (MR) | **Ali_12xx1**: Silly Duck (R), Nebula Snake (N), Chocolate Dutch Guinea Pig |
+| 03:21 | **G1G1S4V1AT0RX0**: Mermicorn (FR), Unicorn Horn, Arctic Fox (FR), Copycat (FR) | **villatoro_17**: Dalmatian (FR) |
+| 03:21 | **addmysecondaccount**: Copycat (MFR), Harp Seal (MFR), Ghost Bunny (MFR), Copycat, Spring Bunny Nose, Fly-A-Pet Potion, Ride-A-Pet Potion, Clockwork Mouse (M) | **dollie_vx**: Giant Panda (FR) |
+| 03:21 | **Lucarioelprocomo**: Ballet Swan (NFR) | **chiibuny**: Rose Dragon (NFR) |
+| 03:21 | **Dieguitxzs**: Black Panther (R), Pineapple Owl | **Poor_Kermit95**: Mermaid Mansion |
+| 03:21 | **Fahjiko_543017**: Evil Unicorn (FR) | **dtimomma09**: Goose (NFR) |
+| 03:21 | **nabozari112**: Ride-A-Pet Potion ×5 | **villatoro_17**: Copycat |
+| 03:21 | **Queen_Scarlet195**: Mermicorn (FR), Harp Seal (MFR), Siamese Cat (FR) ×2, Copycat (NFR), Candyfloss Chick (FR), Sushi Penguin (MFR), Kangaroo (FR), Candicorn (FR) ×2, Snowball Pet (MFR), Great Pyrenees (MFR), Pig (FR), Pig (R), Tiny Wings, Santa Hat, Copycat (R) | **kenzsasleep**: Frost Dragon (FR) |
 | 03:15 | **superawesome0528**: Cabbit (NFR), Fly-A-Pet Potion | **Hobart143**: Goose (NFR) |
 | 03:15 | **IzeaEboy**: Candicorn (MFR), Chocolate Dutch Guinea Pig (MFR) | **coolsers28**: Siamese Cat (MFR) |
-| 03:15 | **startadm0**: Kangaroo (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×10, Admin Abuse Egg ×3 | **Miner_Beast34**: Cow (R) |
-| 03:15 | **obv1kylxx**: Peppermint Penguin (MFR), Hare (MFR), Corn Doggo (MFR), Matcha Cat (MFR) | **cookiesgirl1122345**: Dalmatian (MFR) |
-| 03:15 | **valebluesnowwolfy**: Fly-A-Pet Potion, Ride-A-Pet Potion | **luvqbunbun**: Flash Weasel |
-| 03:15 | **Andeliz10_3**: Admin Abuse Egg ×18 | **al1c3fr0**: Rhino |
-| 03:15 | **rrstockxadm**: Crystal Egg ×18 | **lottiehrt**: Ride-A-Pet Potion |
-| 03:15 | **robloxnaomi3**: Teddy Bear Friend (N), Count Slothula (N), Zebra (N), Toxic Kaijunior, Unicorn Ducky, Happy Duckling, Bunch Of Balloons, Picnic Basket | **al1c3fr0**: Spring Bunny Nose |
-| 03:15 | **swirlkazu**: Eggnog Hare (MR) | **lilzola81289**: Pet Handler Pro Certificate, Fly-A-Pet Potion |
-| 03:15 | **xGothiycx**: Water Rabbit (N) | **Vel3vet_yes**: Snowshoe Hare (M) |
-| 03:15 | **DrinklngMilk**: Ride-A-Pet Potion ×2 | **jaja1234opp3**: Velocirooster |
-| 03:15 | **apoll1narya**: Cow (FR), Fly-A-Pet Potion ×7 | **KyoWeh**: Arctic Reindeer (FR) |
-| 03:15 | **R0ttenzxmbie**: Mechapup (MFR), Mecha Meow (MFR), Snowshoe Hare (M), Santa Hat | **GrindAccount_N1**: Strawberry Hatchlings ×16 |
-| 03:11 | **Dy1an9898**: Meerkat | **Kittself_meow11**: Vol. 2 Pets Plus Sticker Pack, Hooray Pink Mega Neon Paint, Pupcicle, Hooray, Round Fallow Deer Sticker |
-| 03:11 | **xhttps_cloudz**: Sugar Glider (MFR), Panda (MFR), Binturong (MR), Black Springer Spaniel (MR) | **Itzzpoppsss**: Mini Pig (MFR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
