@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 07:31 UTC by the scrape workflow._
+_Updated 2026-12-15 07:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 07:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 64,022 | 2026-12-15T07:30 |
-| elve | 35 | 73,026 | 2026-12-15T07:30 |
+| amvgg | 35 | 64,325 | 2026-12-15T07:40 |
+| elve | 35 | 73,501 | 2026-12-15T07:40 |
 
-## AMVGG completed trades: 167,850 total
+## AMVGG completed trades: 167,873 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 1,170 |
+| 2026-12-15 | 1,193 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 07:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:30 | **anapcr0**: Haetyphoon (N) | **Zach_YT224**: Reindeer Dragon ×18 |
-| 07:30 | **isabelrobloxiaaaa**: Unicorn (NR) | **Number1_bkdkshipper**: Lynx (NR) |
-| 07:30 | **LITTLECARLYBRAH**: Bat Dragon (NFR), Amami Rabbit (N), Ride-A-Pet Potion ×5 | **xhyejxini**: Owl (MFR), Owl (FR), Candicorn (MFR), Goose (R), Goose |
-| 07:30 | **tranquiltanuki**: Haetae (NFR), Quokka (M) | **narehsofunn**: Cabbit (MFR) |
-| 07:30 | **Pawor_Puff**: Chocolate Chip Bat Dragon (R), Burger Bear | **rjjkljmopl**: Arctic Fox (R) ×2, Candicorn, Ride-A-Pet Potion |
-| 07:30 | **uqxiyeol**: Red Dutch Guinea Pig (M) | **XAxelX88**: Fairy Bat Dragon (NFR), King Bee (NFR), Gemstone Egg |
-| 07:30 | **CAXAPOKmrgx**: Copycat, Ride-A-Pet Potion, Chameleon | **Selki_202**: Frost Fury (FR) |
-| 07:30 | **TMDung20**: Ride-A-Pet Potion | **Actryzii**: Chocolate Dutch Guinea Pig |
-| 07:30 | **adoorqe**: Peppermint Penguin, Cow, Pig | **staceyschafer**: Rainbow Maker |
-| 07:30 | **FRAD_s**: Chocolate Chip Bat Dragon (NFR), Cow, Peppermint Penguin, Flamingo (FR), Pig, Arctic Fox, Ice Cream Cone Hat, Spring Bunny Hood, Harp Seal | **adoorqe**: Cryptid (NFR) |
-| 07:30 | **holap_7398**: Candicorn (FR), Owlbear | **gattitakawaii16**: Border Collie (FR), Happy Clam, Moose Calf, Ride-A-Pet Potion |
-| 07:30 | **Rpvsophia**: Caterpillar (MFR), Rain Cloud Hat | **Lingling111206**: Goat (MFR), Alley Cat (MFR), Tiny Wings |
-| 07:30 | **yelllley8**: Ring-Tailed Lemur (MFR) | **MLOK_VIP**: Dalmatian (R) |
-| 07:30 | **LinasPoortoRich**: Ginger Cat (M) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 07:30 | **glittrswan**: Shiver Wolf (N) | **Bunny_189659**: Fly-A-Pet Potion |
+| 07:40 | **oda_dozaa037**: Siamese Cat (R), Crocodile (FR), Shark Puppy (R) | **SpinosaurusLover4Eva**: Mini Pig (FR) |
+| 07:40 | **Calughm**: Cheetah | **ELp3p3_66**: T-Rex (FR) |
+| 07:40 | **0ABX7**: African Wild Dog (FR), Haetae (FR), Unicorn Horn, Mirai Moth (MFR) | **gogosicavesela1**: Frost Dragon (FR) |
+| 07:40 | **INeverrCap**: Ride-A-Pet Potion ×7 | **Annshdchh**: Pirate Ghost Capuchin Monkey |
+| 07:40 | **welovesleep21**: Hummingbird (M) | **Laylaxsnow**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 07:40 | **AdoptMe_noob087**: Frost Fury (FR), Owlbear (R), Fleur De Ice (NR), Australian Kelpie (NFR), Ribbon Seal (MFR), Wooly Rhino, Zombie Wolf, Rock Pigeon (N) | **oxvivv**: Crocodile (FR) |
+| 07:40 | **sleepin9irl**: 2022 Birthday Cake, Burger Bear (MFR) | **pawnerd**: Pretty Pony (MFR), Unicorn Horn |
+| 07:40 | **luvyerh**: Ride-A-Pet Potion | **Luvx_VXvu**: Puffer Fish |
+| 07:40 | **Koto2920**: Strawberry Hatchlings, Ride-A-Pet Potion | **Cofe_neuMer**: Arctic Fox (FR) |
+| 07:40 | **UltralogangamesHQ**: Chihuahua ×6 | **hellomaw111**: Ride-A-Pet Potion |
+| 07:40 | **neliadaaa**: Siamese Cat (R), Cow (FR) | **AutoHasRisen**: Siamese Cat (NFR), Pancake Stack, Ride-A-Pet Potion |
+| 07:40 | **isaiahswife67**: Ride-A-Pet Potion ×5 | **CoOl_NaMeDuH**: Unicorn (NFR) |
+| 07:40 | **loveyy232**: Strawberry Hatchlings | **Jazzeycats**: Sea Slug |
+| 07:40 | **itsvaleriaotz**: Desert Egg, Royal Fairytale Egg ×2, Garden Egg, Golden Egg | **prolugot**: Ride-A-Pet Potion |
+| 07:40 | **LoriDreamy123**: Turtle (FR), Rain Cloud Hat, Ride-A-Pet Potion | **userulikk**: Arctic Fox (FR), Arctic Fox (R), Caelum Cervi (R), Ballet Swan ×2, Hare, Hyena (R), Candy Hare (FR), Lamb |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
