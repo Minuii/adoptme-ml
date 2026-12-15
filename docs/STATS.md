@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 09:26 UTC by the scrape workflow._
+_Updated 2026-12-15 09:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 09:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 67,512 | 2026-12-15T09:25 |
-| elve | 35 | 77,121 | 2026-12-15T09:25 |
+| amvgg | 35 | 67,655 | 2026-12-15T09:30 |
+| elve | 35 | 77,137 | 2026-12-15T09:31 |
 
-## AMVGG completed trades: 168,104 total
+## AMVGG completed trades: 168,105 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 1,424 |
+| 2026-12-15 | 1,425 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,6 +39,7 @@ _Updated 2026-12-15 09:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:31 | **ntmem5n**: Hedgehog (FR), Copycat ×3, Unicorn Horn, Tiny Wings, Spring Bunny Hood | **CloudyFalconpro4**: Copycat (MFR) |
 | 09:25 | **ALESSCRACKERESNOOB**: Ride-A-Pet Potion | **wowohaha17**: Reindeer Dragon ×9 |
 | 09:25 | **mikimays2001**: Royal Mistletroll, Puppeteer Hand, Ocelot (N) | **queenmaya773**: Shark Puppy |
 | 09:25 | **Florxdream**: Cow (FR) | **lxIEllaBellaIxl**: Strawberry Hatchlings (NFR) |
@@ -53,7 +54,6 @@ _Updated 2026-12-15 09:26 UTC by the scrape workflow._
 | 09:21 | **safir_va**: Retired Egg ×9 | **chumemew**: Reindeer Dragon |
 | 09:21 | **idontknowman981**: Candyfloss Chick (NFR), Arctic Fox (FR), Zombie Chick (M), Velocirooster | **Layla999_gamer**: Frost Dragon Headband, Cabbit (FR) |
 | 09:21 | **JollyRyder25**: Reindeer Dragon ×18 | **Flaming_aquas**: Ride-A-Pet Potion ×2 |
-| 09:21 | **ItsLovelyMean**: Grim Dragon (FR), Flamingo (FR), Werewolf (FR), Halloween White Ghost Dragon (NFR), Latte Kitsune (NFR), Moonbeam Peacock (FR) ×2, Kitsune (NFR), Reindeer (FR), Ride-A-Pet Potion ×5 | **iiLxy_MoonStxr**: Cryptid (FR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
