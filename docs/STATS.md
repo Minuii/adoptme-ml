@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 03:41 UTC by the scrape workflow._
+_Updated 2026-12-15 03:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 03:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 56,784 | 2026-12-15T03:40 |
-| elve | 35 | 64,780 | 2026-12-15T03:40 |
+| amvgg | 35 | 56,939 | 2026-12-15T03:45 |
+| elve | 35 | 64,803 | 2026-12-15T03:46 |
 
-## AMVGG completed trades: 167,268 total
+## AMVGG completed trades: 167,272 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 588 |
+| 2026-12-15 | 592 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,6 +39,10 @@ _Updated 2026-12-15 03:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:45 | **Phoenix_Goddess0**: Ezo Flying Squirrel ×18 | **Ub40ne**: Ride-A-Pet Potion, Cracked Egg |
+| 03:45 | **Kaka_bebrika11037**: Goose (FR), Arctic Reindeer (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Chocolate Dutch Guinea Pig | **ThatgirlAyano**: Evil Unicorn (FR) |
+| 03:45 | **Sophi3_fens**: Turtle (FR), Kangaroo (FR), Siamese Cat (R), Frost Fury (FR), Polar Bear (R) | **Legion_Army15**: Ballet Swan (MFR) |
+| 03:45 | **llCrAzY_fOxll**: Chihuahua (N) | **nessuroses**: Water Rabbit |
 | 03:40 | **Awhxxkyy**: Fly-A-Pet Potion ×2 | **yuag12345**: Onza (MFR) |
 | 03:40 | **kittyarchivies**: 2022 Birthday Party Hat, 2022 Birthday Party Horn, Brown Bear | **luvlylayx**: Unicorn Horn ×2 |
 | 03:40 | **vikaaa0aaaa**: Cow (FR), Pink Cat (FR), Bobageist | **lovelydove480**: Goose (FR) |
@@ -50,10 +54,6 @@ _Updated 2026-12-15 03:41 UTC by the scrape workflow._
 | 03:36 | **4gij**: Halloween Slime Mega Neon Paint | **Colossious**: Rose Quartz Glow Mega Neon Paint |
 | 03:36 | **Trashgum8**: Orca (M), White Choccybunny (MFR), Abyssinian Cat (MFR), Birthday Butterfly 2024 (MFR), Blue Butterfly (MR), Japanese Snow Fairy (MR), Mouse (MFR), Red Panda Ducky (M), Rubber Ducky (M), Blue Betta Fish (N), Ranger Beaver (MFR) | **booluqx**: Kangaroo (FR) |
 | 03:36 | **baibai_nainai00**: Red Dutch Guinea Pig (NFR) | **Emo_thewierdo**: Yeti (MFR) |
-| 03:36 | **baibai_nainai00**: Irish Elk (MFR), Royal Palace Spaniel (R) | **Sxnny_Kylie**: Gecko (MFR) |
-| 03:36 | **yeetimaheadout7**: Arctic Reindeer (FR), Arctic Reindeer (R), Dalmatian (FR) ×2, Cow (FR), Flamingo (R), Fly-A-Pet Potion | **chaxvznn**: Frost Dragon (FR) |
-| 03:30 | **CloudAMs**: Reindeer Dragon ×8 | **yahunako**: Ride-A-Pet Potion |
-| 03:30 | **syavcas**: Trapdoor Snail, Giant Black Scarab, Komodo Dragon, Lammergeier, Sloth | **OhSoyheon**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
