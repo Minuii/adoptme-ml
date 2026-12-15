@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 08:56 UTC by the scrape workflow._
+_Updated 2026-12-15 09:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 08:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 66,605 | 2026-12-15T08:55 |
-| elve | 35 | 76,129 | 2026-12-15T08:55 |
+| amvgg | 35 | 66,762 | 2026-12-15T09:00 |
+| elve | 35 | 76,166 | 2026-12-15T09:01 |
 
-## AMVGG completed trades: 168,038 total
+## AMVGG completed trades: 168,045 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 1,358 |
+| 2026-12-15 | 1,365 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,6 +39,13 @@ _Updated 2026-12-15 08:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:01 | **IDKtbhhhh22**: Turtle, Crocodile (FR), Fallow Deer (R) | **Anoni_541**: Strawberry Shortcake Bat Dragon (FR) |
+| 09:01 | **yexzvni**: Burger Bear (NR), Hooray, Pain au Chat | **Mousi_good**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 09:01 | **jh_xill**: Green Butterfly | **Kinia756**: Ride-A-Pet Potion |
+| 09:01 | **tat1anxa**: Tilcayo ×3 | **Mit_kx**: Strawberry Shortcake Bat Dragon (FR) |
+| 09:01 | **JsMiauMiau**: Pirate Ship House | **tigerlillie1331**: Ride-A-Pet Potion |
+| 09:01 | **dessertsanddrinks**: Fly-A-Pet Potion, Ride-A-Pet Potion | **sakunary_1328**: Pupcake (NFR) |
+| 09:01 | **akhiradonna**: Reindeer Dragon ×9 | **Kinia756**: Ride-A-Pet Potion |
 | 08:55 | **HahaTigrica**: Great Pyrenees | **villatoro_17**: Ride-A-Pet Potion |
 | 08:55 | **Sunflower_Play235**: Harp Seal, Ride-A-Pet Potion | **Adoptmealtaccou_nt0**: Alley Cat |
 | 08:55 | **yeetimaheadout7**: Ram (MFR), Ice Cream Cone Hat, Butter Knife, Pink Heart Glasses | **ilyxsushi_as1an**: Gaelic Fae (MFR) |
@@ -47,13 +54,6 @@ _Updated 2026-12-15 08:56 UTC by the scrape workflow._
 | 08:55 | **murshroom6**: Turtle (NFR) | **DanielgamerXD125**: Turtle (FR), Kangaroo (FR), Choco Penguin (N), Dark Choccybunny (N), Purrowl (N), Moon Egg |
 | 08:55 | **PixiePawsTrade**: Ride-A-Pet Potion ×7 | **ijffjgi**: Strawberry Shortcake Bat Dragon Backpack |
 | 08:55 | **gddggd232**: Ballet Swan (NR), Ballet Swan (N), Fly-A-Pet Potion, Haetyphoon | **snowdrift18**: Cow (FR) |
-| 08:55 | **itemhouse1**: Hedgehog (FR) | **AZALEEKA40_TOP123**: Dalmatian (FR), Caelum Cervi (FR), Frost Fury (FR), Ride-A-Pet Potion ×3, Bee (NFR), Diamond Mahi Mahi (R), Deinonychus (R) |
-| 08:55 | **Yakubiso**: Cow (NFR), Ride-A-Pet Potion | **leeshae007**: Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR) |
-| 08:55 | **Esmiraks2014**: Reindeer Dragon ×2 | **xXHope_notxX**: Unicorn |
-| 08:55 | **randellOM**: Dango Penguins, Evil Chickatrice, Gumball Caterpillar (N), Lunar Ox (R) | **dian_diW**: Fly-A-Pet Potion |
-| 08:55 | **leeshae007**: Dragonfruit Fox, Capricorn (R) | **dian_diW**: Fly-A-Pet Potion |
-| 08:55 | **safir_va**: Retired Egg ×9 | **bachachka123480**: Reindeer Dragon |
-| 08:55 | **xcywtali**: Ezo Flying Squirrel (M) | **RoseyFlower173**: Harp Seal |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
