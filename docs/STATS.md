@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 12:41 UTC by the scrape workflow._
+_Updated 2026-12-15 12:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 12:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 73,694 | 2026-12-15T12:40 |
-| elve | 35 | 84,132 | 2026-12-15T12:40 |
+| amvgg | 35 | 73,839 | 2026-12-15T12:45 |
+| elve | 35 | 84,168 | 2026-12-15T12:46 |
 
-## AMVGG completed trades: 168,621 total
+## AMVGG completed trades: 168,638 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 1,941 |
+| 2026-12-15 | 1,958 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 12:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:36 | **urprettyannoy1ngg**: Pink Cat (MFR) | **asuraa1500**: Cabbit (NFR) |
-| 12:36 | **bloodymedsss**: 2022 Birthday Cake ×2, 2022 Birthday Party Hat, Halo, Fly-A-Pet Potion | **altmityanitsa**: Goose (NFR) |
-| 12:36 | **JsMiauMiau**: Mermaid Mansion | **Elliot_3205**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 12:36 | **Chester_Rblx**: Pet Handler Pro Certificate ×2, Ride-A-Pet Potion, Paint Sealer ×2 | **nayenrs**: Copycat |
-| 12:36 | **vereltt**: Parrot (NFR), Lavender Dragon (R) | **pesnyaups9**: Crow (FR), Turtle (NFR) ×2, Goose (R), Kangaroo (NFR), Ride-A-Pet Potion |
-| 12:36 | **fyfybaby684**: Shiba Inu (MFR) | **Miqaima_3**: Ride-A-Pet Potion ×2 |
-| 12:36 | **fyfybaby684**: Flying Fish (MFR) | **Miqaima_3**: Ride-A-Pet Potion ×2 |
-| 12:36 | **wolf20302035**: Ride-A-Pet Potion | **djwestie**: Chocolate Dutch Guinea Pig |
-| 12:36 | **0Neizvestnost0**: Aestus (NFR) | **vampir3_bride**: Frostbite Bear (R) |
-| 12:36 | **Lost_Wizarddd**: Kangaroo (FR) | **anyonecanwish**: Unicorn (NFR) ×3 |
-| 12:36 | **Lost_Wizarddd**: Turtle (FR) | **user9461037**: Unicorn (NFR) ×4 |
-| 12:36 | **lili95640**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **Dianatorgoo**: Arctic Fox |
-| 12:36 | **egoosmegos**: Strawberry Shortcake Bat Dragon (FR) ×5, Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR) | **qwepeejay123**: Frost Dragon (FR) |
-| 12:36 | **bedcutepinky23**: Ezo Flying Squirrel ×10 | **ichmagkAkA12345678**: Pet Handler Pro Certificate, Cracked Egg |
-| 12:36 | **elproXD_7v7**: Hooray ×5 | **ichmagkAkA12345678**: Ride-A-Pet Potion ×2 |
+| 12:45 | **Lasagnalover391**: Koala (MFR) | **Nova29KaiFam25**: Fly-A-Pet Potion ×4 |
+| 12:45 | **bellaunicornprincesa**: Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet | **GrindAccount_N1**: Easter Bunny (MFR) |
+| 12:45 | **LLLLLL1283**: Cow (NFR), Fly-A-Pet Potion ×2 | **historicaldiamond101**: Turtle (NFR), Peppermint Penguin |
+| 12:45 | **Vanitas_Death**: Angus Cow (NR), Count Slothula (R) | **0000000itachi0000000**: Ride-A-Pet Potion |
+| 12:45 | **Yzoox7**: Turtle (FR), Shark Puppy (R), Fly-A-Pet Potion ×2 | **robloxer_3614**: Cabbit (FR), Ride-A-Pet Potion |
+| 12:45 | **saiki_0001**: Ride-A-Pet Potion | **Acooz11**: Snowball Pug (N) |
+| 12:45 | **xjvlq**: Ride-A-Pet Potion | **Liziarbizi**: Elephant Stroller |
+| 12:45 | **MyPookieNilly**: Reindeer Dragon, Chipmunk | **Razoqz**: Scarebear |
+| 12:45 | **Cup3cak3z**: Reindeer Dragon ×2, Halloween Slime Mega Neon Paint, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **BruhxxV20**: Reindeer Dragon (M) |
+| 12:45 | **JsMiauMiau**: Walrus ×2, Tasmanian Tiger ×3, Stingray ×3, Show Pony ×2, Mongoose, Malaysian Tapir, Ground Sloth ×2, Chick, Ghost, Triceratops ×2 | **lol_662720**: Fly-A-Pet Potion |
+| 12:45 | **Phylantis**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Elliot_3205**: Ruler's Castle |
+| 12:45 | **Angelbatista_me2**: Ezo Flying Squirrel (MR) | **llivingdreamz**: Reindeer Dragon ×5, Thinking Hat |
+| 12:45 | **jam0khurt**: Fly-A-Pet Potion | **EmmaShadowStream**: Tree Kangaroo (R) |
+| 12:45 | **rasyanoobbacon**: Red Squirrel (MFR), Firefly (MFR) | **Kenji_viewer**: Glormy Hound (MFR) |
+| 12:45 | **WhinyBuny**: Crow (FR), Evil Unicorn (FR), Bush Elephant (FR), Ride-A-Pet Potion | **Cosmo_syx**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
