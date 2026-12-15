@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 15:16 UTC by the scrape workflow._
+_Updated 2026-12-15 15:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 15:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 78,690 | 2026-12-15T15:15 |
-| elve | 35 | 89,879 | 2026-12-15T15:16 |
+| amvgg | 35 | 79,011 | 2026-12-15T15:26 |
+| elve | 35 | 90,425 | 2026-12-15T15:25 |
 
-## AMVGG completed trades: 169,155 total
+## AMVGG completed trades: 169,182 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 2,475 |
+| 2026-12-15 | 2,502 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 15:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:15 | **aydachan200311**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **mochiemokaa**: Fallow Deer |
-| 15:15 | **vanillaX000**: Sheeeeep (FR), Cerberus (NR), Hyena (R), Peacock (FR), Queen Bee (FR) | **Kati_U2**: Kangaroo (FR) |
-| 15:15 | **Cosmo_syx**: Candicorn (FR) | **Tanyha_656**: Panda (MFR) |
-| 15:15 | **kristi_matv2287**: Naga Dragon (R) | **h4_cd**: Ride-A-Pet Potion |
-| 15:15 | **cheesecake_2350**: Shark Puppy, Moon Rabbit (N), Fly-A-Pet Potion | **K5kiaa**: Bush Elephant (R) |
-| 15:15 | **kittychankawaii96419**: Ride-A-Pet Potion, Muskrat (N) | **FTGFXH43**: Therapy Dog (N) |
-| 15:15 | **Cosmo_syx**: Mini Pig (R), Mini Pig | **karamelka486**: Turtle (FR) ×3, Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×3 |
-| 15:15 | **LechIkLarioP**: Alpaca (FR), Fly-A-Pet Potion | **kiraaqqw**: Goose |
-| 15:15 | **JamesH2412**: Cabbit (FR), Cow (FR), Lion Cub (NFR), Lion (NR), Goose (FR), Albino Monkey (FR), Nessie (NR), Jekyll Hydra (FR), Turtle (FR), Turtle (R), Cupid Dragon, Squid (MR), Strawberry Penguin, Crocodile, Pig, Zombie Buffalo (R), Ride-A-Pet Potion | **st1assda**: Crow (NFR) |
-| 15:15 | **1mpactOO**: Brachiosaurus (M) | **NotRealUser039**: Jeff's Nametag |
-| 15:15 | **Veter_Okey14**: Hippo ×4 | **OneMonthToEvilUni**: Ride-A-Pet Potion |
-| 15:15 | **ilonka_128**: Sheeeeep (R) | **HighWay_ToN**: Ride-A-Pet Potion ×6 |
-| 15:15 | **ensayr21**: Cabbit (MFR), Goose (MFR), Cabbit (NFR), Shark Puppy, Fly-A-Pet Potion ×3 | **astridhorizon**: Bat Dragon (FR), Siamese Cat |
-| 15:15 | **axltzz0**: 2022 Birthday Cake, Tiny Wings, Spring Bunny Hood, Ride-A-Pet Potion ×6 | **octopuswithsy1**: Goose |
-| 15:11 | **sightcanbehere**: Reindeer Dragon ×17, Cracked Egg | **curomi3413**: Ride-A-Pet Potion ×2 |
+| 15:26 | **AnaPugYT**: Fly-A-Pet Potion | **glittercoveredcutie**: Biodome Home |
+| 15:26 | **sightcanbehere**: Reindeer Dragon ×9, California Condor | **polesoneroDM**: Ride-A-Pet Potion |
+| 15:26 | **balen_112**: Fly-A-Pet Potion, Quokka | **oh_eql**: German Shepherd, Great Pyrenees, Lynx |
+| 15:26 | **toorevived**: Winter Doe | **Laktozik1**: Crystal Egg ×2 |
+| 15:26 | **seb_ihhh**: Reindeer Dragon ×4 | **Dn10773**: Ride-A-Pet Potion |
+| 15:26 | **Gglecyl0**: Jester Dragon (NFR), Silverback Gorilla, Fly-A-Pet Potion | **Yakubiso**: Turtle (FR) |
+| 15:26 | **SnowToRiches**: Ride-A-Pet Potion ×11, Ratatoskr (M) | **CATCORN_AMINA**: Munchkin Cat (FR) |
+| 15:21 | **traashaq**: Goat (R), Abyssinian Cat (NR) | **akdloma**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 |
+| 15:21 | **user444sh**: Ride-A-Pet Potion | **Hopbell05**: Peacock (R) |
+| 15:21 | **Gambiad**: 2D Kitty (R) | **sbsuneba1**: Ride-A-Pet Potion, Monkey (N) |
+| 15:21 | **han303311**: Mythic Egg ×18 | **h4_cd**: Pet Handler Pro Certificate ×3 |
+| 15:21 | **Cosmo_syx**: Kangaroo (FR), Fly-A-Pet Potion | **QiQi6060**: Chihuahua (M) ×4 |
+| 15:21 | **kirushabramova**: Parrot (NFR), Turtle (FR), Siamese Cat (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×8, Pudding Cat (N) | **Polina0_queen9**: Giraffe (FR) |
+| 15:21 | **00moonl1ght00**: Black Springer Spaniel, Choco Penguin | **wlwlovs_77**: Ride-A-Pet Potion |
+| 15:21 | **Elf_Deme**: Halo ×3, Angel Wings ×2, 2022 Birthday Party Hat, 2022 Birthday Cake ×2, Unicorn Horn ×2, 2022 Birthday Cupcake Shoes ×2, Ice Cream Cone Hat ×2, Tiny Wings, 2022 Birthday Party Horn, 2022 Birthday Confetti Cannon, Rain Cloud Hat | **GoldHoss**: Giraffe (FR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
