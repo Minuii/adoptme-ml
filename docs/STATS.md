@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 23:40 UTC by the scrape workflow._
+_Updated 2026-12-15 23:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 23:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 95,920 | 2026-12-15T23:40 |
-| elve | 35 | 110,119 | 2026-12-15T23:40 |
+| amvgg | 35 | 96,077 | 2026-12-15T23:45 |
+| elve | 35 | 110,170 | 2026-12-15T23:46 |
 
-## AMVGG completed trades: 171,032 total
+## AMVGG completed trades: 171,053 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 4,352 |
+| 2026-12-15 | 4,373 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 23:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:35 | **kaizennnstorrr**: Cake Friend (M) | **luvxbiii**: Ride-A-Pet Potion ×11 |
-| 23:35 | **nucIearseasonss**: Siamese Cat (MFR), Spring Bunny Feet | **awwaay1**: Goose (FR), Mini Pig (FR), Siamese Cat (NR), Pig (R), Pet Handler Pro Certificate |
-| 23:35 | **Cosmo_syx**: Turtle (FR) | **LadyWolfe2008**: Pancake Stack ×9 |
-| 23:35 | **y_fluttershy**: Cow (FR), Candicorn | **caIlowpup**: Arctic Reindeer (FR), T-Rex, Back Taco |
-| 23:35 | **Ffskli**: Snowshoe Hare (M) | **sore1017**: Fly-A-Pet Potion ×2 |
-| 23:35 | **sore1017**: Strawberry Hatchlings (NFR) ×2, Flaming Fox (NR) | **artloveraa1**: Munchkin Cat (MFR) |
-| 23:35 | **Taehyung_1983**: Ride-A-Pet Potion | **JRowski2005**: Candyfloss Mega Neon Paint |
-| 23:35 | **TYTkuza23**: Cow (FR) | **fabrielpanapro**: Turtle (FR), Fly-A-Pet Potion ×5 |
-| 23:35 | **admiries**: Heart Rattle | **directscams**: Heart Plushie |
-| 23:35 | **Sebbyyang**: Arctic Fox (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Dragonfruit Fox, Robo Dog (R) | **Luna5980414**: Elephant (FR) |
-| 23:35 | **unicorn59559**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **fuwausa**: Strawberry Hatchlings (R) |
-| 23:35 | **lovechaeyaa**: Candicorn (NFR) | **simply_tp**: 2022 Birthday Party Hat, 2022 Birthday Party Horn |
-| 23:35 | **Pancakes7240**: Mermicorn (R), Peppermint Penguin (FR), Field Mouse (N), Spring Bunny Hood | **starfire_33334**: Tortuga de la Isla (NR), Border Collie, Shark Puppy (R) ×4, Ride-A-Pet Potion |
-| 23:35 | **Alexkiska123**: Arctic Fox (FR) ×2, Ride-A-Pet Potion ×9 | **MasterForeL**: Turtle (FR) |
-| 23:35 | **bunnszi**: Siamese Cat (NR), Ride-A-Pet Potion | **TheRealAivlis**: Siamese Cat, Sugar Glider (FR) |
+| 23:45 | **XxBspGirliiixX**: Panda (NR), Musk Ox (N) | **hell00kittyy0000**: Mule (NFR) |
+| 23:45 | **dermo12327**: Alicorn (FR), Classic Trade Stand | **wowohaha17**: Ride-A-Pet Potion |
+| 23:45 | **Joey10_tt**: Dragonfruit Fox (NR), Dango Penguins ×2 | **phonky_phonkacc2**: Strawberry Hatchlings |
+| 23:45 | **syavcas**: Fanghorn Tortoise (N), Momma Moose (N), Onza (N), Pain au Chat (N), Shadow Dragon Ducky (N), Waffle Wyrm (N) | **Qwel1615**: Ride-A-Pet Potion ×3 |
+| 23:45 | **Lipa2023**: Turtle (FR), Kangaroo (R), Flamingo (R), Jester Dragon, Fly-A-Pet Potion ×10 | **lavamanos88**: Amethyst Penguin (FR) |
+| 23:45 | **wldnsdlrnldudna**: Christmas Pudding Pup (R) | **alexsmeli3**: Fly-A-Pet Potion ×2 |
+| 23:45 | **Car1os_xd**: Ride-A-Pet Potion ×18 | **Itzz_Lizzy09**: 2022 Birthday Cake |
+| 23:45 | **swa66ed**: Owl (FR), Ballet Swan | **Kekemin11**: Goose (NFR) ×2 |
+| 23:45 | **Joey10_tt**: Flaming Fox (N) | **phonky_phonkacc2**: Strawberry Hatchlings |
+| 23:45 | **1iluvvh**: Ride-A-Pet Potion ×3 | **Qu33nDQCrimsonO19932**: Reindeer Dragon ×18 |
+| 23:45 | **BIg_BoRdy**: Ride-A-Pet Potion ×2 | **LovelyAkanexdUwU**: Albino Bat, Chihuahua ×2, Leopard Cat, Hippo |
+| 23:45 | **skyCat20224**: Bolt (NR) | **FieryS0ul**: Parakeet (M) |
+| 23:45 | **Gonzpro5858**: Shark Puppy, Fly-A-Pet Potion | **wldnsdlrnldudna**: Shark Puppy (FR) |
+| 23:45 | **siesie09_x**: Ride-A-Pet Potion, Bunny (N) | **qakpnj**: Ram |
+| 23:45 | **lopo_10**: Siamese Cat (MFR), Chocolate Dutch Guinea Pig | **1LYMathilde**: Candicorn (MFR), Golden Chow-Chow (MFR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
