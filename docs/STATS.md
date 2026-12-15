@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 06:56 UTC by the scrape workflow._
+_Updated 2026-12-15 07:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 06:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 63,018 | 2026-12-15T06:55 |
-| elve | 35 | 71,865 | 2026-12-15T06:55 |
+| amvgg | 35 | 63,140 | 2026-12-15T07:00 |
+| elve | 35 | 71,906 | 2026-12-15T07:01 |
 
-## AMVGG completed trades: 167,758 total
+## AMVGG completed trades: 167,762 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 1,078 |
+| 2026-12-15 | 1,082 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,6 +39,10 @@ _Updated 2026-12-15 06:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:00 | **iiiPinkyBlossomx**: Crystal Egg ×15 | **newyorkemilyrock**: Ride-A-Pet Potion |
+| 07:00 | **Koshka_unicore**: Kangaroo (FR) | **eva101916**:  |
+| 07:00 | **v6mpireeee**: Pig (FR) ×2, Pig, Ride-A-Pet Potion ×4 | **luvyerh**: Cow (FR) |
+| 07:00 | **Ma_ngo15**: Rain Cloud Hat, Tiny Wings, Ice Cream Cone Hat, Ride-A-Pet Potion | **BR4Y4N1027**: Sugar Glider (FR) |
 | 06:55 | **cocochuli**: Ride-A-Pet Potion ×6, Fly-A-Pet Potion, Latte Kitsune | **loopylooploopsii**: Strawberry Hatchlings (FR) |
 | 06:55 | **melinaftu**: Polar Bear (MFR), Chocolate Dutch Guinea Pig (MFR) | **Lilly_Happy3006**: Fallow Deer (MFR) |
 | 06:55 | **HahaTigrica**: Lunar New Year Gift Box ×3 | **TheEndlessFlower**: Ride-A-Pet Potion |
@@ -50,10 +54,6 @@ _Updated 2026-12-15 06:56 UTC by the scrape workflow._
 | 06:55 | **userfin3**: Matcha Cat, Dango Penguins | **limesparklingwater2**: Sheeeeep (R) |
 | 06:55 | **lunazayas12**: Matcha Cat (N), Copycat (N), Phantom Dragon (NFR), Flaming Fox (NFR) | **limesparklingwater2**: German Shepherd (MFR), Ghost Bunny (MFR), Puffer Fish (MFR) |
 | 06:55 | **limesparklingwater2**: Glormy Hound (MFR), Fly-A-Pet Potion | **aisksiakamxmxdm**: Strawberry Tortle (R), Strawberry Tortle, Tortoiseshell Guinea Pig (FR) |
-| 06:55 | **UltralogangamesHQ**: Reindeer Dragon ×18 | **Totallynot_meng**: Copycat |
-| 06:55 | **ash_isofflinexLuvs**: Shark (MFR), Fly-A-Pet Potion | **FORSTAKEN9168242**: Dango Penguins (MFR) |
-| 06:55 | **qlum09**: Fly-A-Pet Potion | **fiiniff**: Reindeer Dragon, Cat (MR), Cat (M) |
-| 06:55 | **YuriHere2**: Fly-A-Pet Potion ×14 | **vincecarlthe1**: Turtle (FR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
