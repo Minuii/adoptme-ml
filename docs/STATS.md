@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 09:16 UTC by the scrape workflow._
+_Updated 2026-12-15 09:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 09:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 67,225 | 2026-12-15T09:15 |
-| elve | 35 | 76,665 | 2026-12-15T09:16 |
+| amvgg | 35 | 67,512 | 2026-12-15T09:25 |
+| elve | 35 | 77,121 | 2026-12-15T09:25 |
 
-## AMVGG completed trades: 168,089 total
+## AMVGG completed trades: 168,104 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 1,409 |
+| 2026-12-15 | 1,424 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 09:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:15 | **killerman_xd1**: Reindeer Dragon ×9 | **Shopie66**: Ride-A-Pet Potion |
-| 09:15 | **sufferingtogether**: Red Panda ×3, Shiba Inu ×2, Beaver ×3, Bunny ×2, Ocelot ×2, Parakeet, Rabbit ×4, Snow Puma | **eyebagsq**: Pain au Chat |
-| 09:15 | **Exleer**: Retired Egg ×5 | **jvIlyfish**: Diamond Griffin |
-| 09:15 | **Fox7Art**: Arctic Fox (FR) | **karas_mihail**: Frostbite Bear (FR) |
-| 09:15 | **gbhdnnv090**: Poodle (MR), Skelicorn (NR), Chihuahua | **Xxsunflower_watherxX**: Fly-A-Pet Potion |
-| 09:15 | **Kyla_hell789**: Mochi Meow (MFR), Puptune | **milk59012**: Spring Bunny Hood |
-| 09:15 | **BarrettVintage**: Classic Trade Stand | **Jdkdjdj_838373**: Reindeer Dragon ×3 |
-| 09:15 | **806abby**: Pupcake (NR), Pet Handler Pro Certificate, Harp Seal, Lamb | **AMINO4KA7U**: Spring Bunny Hood, Hare |
-| 09:15 | **Catcik_UA**: Moonbeam Peacock, Arctic Fox (R) | **DioBrando_pidr**: Candicorn (FR) |
-| 09:15 | **savynaxdijbxj35**: Tuxedo Cat | **teaovalentin**: Crooked House |
-| 09:15 | **prolugot**: Ride-A-Pet Potion | **Crystalxkitsunes**: Urban Egg ×2 |
-| 09:15 | **xllil_44**: Mule | **akhiradonna**: Reindeer Dragon ×9 |
-| 09:15 | **mnxwqya**: Shadow Dragon (FR), Shadow Wings, Pancake Stack, Elf Hat, Banana Hat, Invisible Wings | **BYEnes99**: Parrot (NFR), Arctic Reindeer (NFR), Turtle (FR) ×4, Mini Pig (FR) |
-| 09:15 | **teA_cUpPs4**: Ride-A-Pet Potion, Peahen | **Xxsunflower_watherxX**: Fly-A-Pet Potion |
-| 09:15 | **luhvtyra**: Jester Dragon (M) | **Fahjiko_543017**: Strawberry Hatchlings ×7 |
+| 09:25 | **ALESSCRACKERESNOOB**: Ride-A-Pet Potion | **wowohaha17**: Reindeer Dragon ×9 |
+| 09:25 | **mikimays2001**: Royal Mistletroll, Puppeteer Hand, Ocelot (N) | **queenmaya773**: Shark Puppy |
+| 09:25 | **Florxdream**: Cow (FR) | **lxIEllaBellaIxl**: Strawberry Hatchlings (NFR) |
+| 09:25 | **Lera7egiw**: Fly-A-Pet Potion ×3, Pet Handler Pro Certificate, Ride-A-Pet Potion ×3 | **Japvaxx**: Arctic Fox (FR) |
+| 09:25 | **mnxwqya**: Arctic Reindeer (NFR), Turtle (FR) ×4, Shadow Wings, Elf Hat | **qwepeejay123**: Owl (FR) |
+| 09:25 | **daxalikee2001**: Arctic Fox, Rosy Maple Moth | **Layla999_gamer**: Easter 2020 Egg, Rhino ×4, Snow Monkey, Ride-A-Pet Potion |
+| 09:25 | **idarealbunny**: Dragonfruit Fox (R) | **tinkermate**: Ride-A-Pet Potion ×2 |
+| 09:21 | **mmeads**: Axolotl (R) | **Varenik_126735**: Ride-A-Pet Potion |
+| 09:21 | **unicorngirlss71**: Bat Dragon (FR), Goose (NFR), Cow (FR), Elf Hat | **rhubararian**: Owl (NFR), Frost Dragon (NFR) |
+| 09:21 | **pwnrxz**: Banana Hat | **sjjshsh533**: Eco Brown Earth-Wizard Hat |
+| 09:21 | **enadalhade**: Frost Dragon Headband, Unicorn Horn, Halo | **idarealbunny**: Cryptid (FR) |
+| 09:21 | **safir_va**: Retired Egg ×9 | **chumemew**: Reindeer Dragon |
+| 09:21 | **idontknowman981**: Candyfloss Chick (NFR), Arctic Fox (FR), Zombie Chick (M), Velocirooster | **Layla999_gamer**: Frost Dragon Headband, Cabbit (FR) |
+| 09:21 | **JollyRyder25**: Reindeer Dragon ×18 | **Flaming_aquas**: Ride-A-Pet Potion ×2 |
+| 09:21 | **ItsLovelyMean**: Grim Dragon (FR), Flamingo (FR), Werewolf (FR), Halloween White Ghost Dragon (NFR), Latte Kitsune (NFR), Moonbeam Peacock (FR) ×2, Kitsune (NFR), Reindeer (FR), Ride-A-Pet Potion ×5 | **iiLxy_MoonStxr**: Cryptid (FR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
