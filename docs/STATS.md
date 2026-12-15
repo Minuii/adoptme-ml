@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 08:26 UTC by the scrape workflow._
+_Updated 2026-12-15 08:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 08:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 65,737 | 2026-12-15T08:25 |
-| elve | 35 | 75,160 | 2026-12-15T08:25 |
+| amvgg | 35 | 65,887 | 2026-12-15T08:30 |
+| elve | 35 | 75,175 | 2026-12-15T08:30 |
 
-## AMVGG completed trades: 167,973 total
+## AMVGG completed trades: 167,983 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 1,293 |
+| 2026-12-15 | 1,303 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 08:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:30 | **whosliae**: Arctic Fox (FR), Unicorn (NFR) ×2, Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **xqo0oqx**: Turtle (FR) |
+| 08:30 | **JsMiauMiau**: Catte ×4, Burger Bear | **Alicenotalicegamery**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 08:30 | **killerman_xd1**: Reindeer Dragon ×15 | **JustinEthanL**: Fly-A-Pet Potion |
+| 08:30 | **edgarsroblox2013**: Chocolate Dutch Guinea Pig (MFR), Rain Cloud Hat, Tiny Wings, Toaster Hat, Tarsier (M), Ride-A-Pet Potion | **H4UNT7D**: Cow (NFR) |
+| 08:30 | **XxxSachaxxX1**: 2x Bucks Potion, Duck Floatie | **meller_salltt**: Mochi Meow Tumble Animated Sticker |
+| 08:30 | **2_chaeyoung**: Frost Unicorn (R), Strawberry Hatchlings (FR), Ride-A-Pet Potion ×2 | **lilithequeenofhearts**: 2022 Birthday Party Hat |
+| 08:30 | **Ernur_560lo**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 | **Dasha122456777**: Pig (FR), Peacock (R) |
+| 08:30 | **JsMiauMiau**: Pangolin (M), Unicorn Ducky (M), Angus Cow (M), Bunny (M), Humbug (MR) | **C00KIE_0w0**: Fly-A-Pet Potion ×2 |
+| 08:30 | **hs3231**: Halloween Slime Mega Neon Paint, Velvet Fuchsia Mega Neon Paint, Magic House Door, Classic Trade Stand, Hotdog Stand, Slimingo Feather Teleporter | **tifany_kats**: Fly-A-Pet Potion |
+| 08:30 | **Zukosaysloveurself**: Corgi (N), Chihuahua, Mochi Meow, Diamond Egg, Motorized Sofa | **Yurika_Xleb**: Ride-A-Pet Potion |
 | 08:21 | **open5246464**: Flamingo | **Floriandeva**: Ride-A-Pet Potion ×18 |
 | 08:21 | **pinkbear11133**: Silly Duck (MFR), Water Rabbit (MFR) ×2, Brown Springer Spaniel (MFR), Chocolate Dutch Guinea Pig (MR), Puptune (MR), Boohoo (M), Pupcicle | **hvesser11**: Haetae |
 | 08:21 | **astra_ww8**: Strawberry Hatchlings (R), Ballet Swan (FR), Red Panda (NR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×7, Golden Dragon (R), Ratatoskr (M), Snowman (N) | **CEMEH_HOCKOB**: Turtle (FR) |
 | 08:21 | **fluffyunicorns_932**: Latte Kitsune (MFR), Ram (MFR) | **cutesyaeris**: Green Butterfly (MFR), French Bulldog (MFR), Snowball Pet (MFR), Partridge (MFR), Shiver Wolf (MFR) |
 | 08:21 | **Softbunnyluvzmami**: Strawberry Hatchlings (N), Latte Kitsune (NFR), Halo, 2022 Birthday Cake | **Patheticangelic**: Munchkin Cat (MFR) |
-| 08:21 | **uehkkgfcg**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion | **charli_fan49**: Alpaca |
-| 08:21 | **monstahh2**: Mrs. Whiskerpips (MR) | **YourBoySpekles**: Jester Dragon |
-| 08:21 | **cookiesgirl1122345**: Peppermint Penguin (MFR) | **K1MM007**: Goose (MFR), 2022 Birthday Cake |
-| 08:21 | **poly0950**: Ride-A-Pet Potion ×5 | **ff_lysmqww**: Unicorn (NFR) |
-| 08:21 | **iiRH_AyoxLin**: Cake Friend (MFR), Great Pyrenees (MR), Bakeneko (N) | **moonvboba**: Fairy Bat Dragon (FR) |
-| 08:21 | **rostyslavpro666**: Reindeer Dragon ×7 | **Itz_meflowerxalba**: Ride-A-Pet Potion |
-| 08:21 | **SASAR_1000**: Ride-A-Pet Potion | **Itz_meflowerxalba**:  |
-| 08:21 | **itsvaleriaotz**: Latte Motorcycle, Camper Van, Candy Camper, Waffle Wagon, Galaxy Explorer Helmet | **saturnslvy**: Ride-A-Pet Potion |
-| 08:21 | **Sarah_dzalg**: Munchkin Cat (MFR), Christmas Pudding Pup | **Cat2_gir**: Tortoiseshell Guinea Pig (NFR), Unicorn Horn ×2, Rain Cloud Hat |
-| 08:15 | **mira112709**: Ride-A-Pet Potion ×3 | **qqqwertyx_zeit**: Ballet Swan |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
