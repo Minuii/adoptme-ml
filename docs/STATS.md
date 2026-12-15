@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 14:01 UTC by the scrape workflow._
+_Updated 2026-12-15 14:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 14:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 76,249 | 2026-12-15T14:00 |
-| elve | 35 | 87,079 | 2026-12-15T14:01 |
+| amvgg | 35 | 76,577 | 2026-12-15T14:11 |
+| elve | 35 | 87,601 | 2026-12-15T14:10 |
 
-## AMVGG completed trades: 168,897 total
+## AMVGG completed trades: 168,920 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 2,217 |
+| 2026-12-15 | 2,240 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 14:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:00 | **Icerbx_05**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×7, Classic Trade Stand, Retired Egg ×5 | **pupuplaysroblox2**: Candicorn (FR) |
-| 14:00 | **Twiks095**: Ride-A-Pet Potion ×12, Fly-A-Pet Potion ×4 | **UnicornGamer5381**: Kangaroo (FR) |
-| 14:00 | **FuryMoon29021**: Ride-A-Pet Potion, Flower Power Duckling (N), Fly-A-Pet Potion ×2 | **dian_diW**: Chocolate Dutch Guinea Pig (N) |
-| 14:00 | **MatchaL0veer**: Munchkin Cat (R), Pain au Chat ×2, Star Sunglasses | **f1lenrazE**: 2022 Birthday Party Horn |
-| 14:00 | **CUDDLEZD**: Cupid Dragon (NFR), Munchkin Cat (MFR), Strawberry Shortcake Bat Dragon | **macarena2210**: Giant Panda (FR) |
-| 14:00 | **hiwhat043**: Ride-A-Pet Potion | **MatchaL0veer**: Samoyed (M) |
-| 14:00 | **Aggr0berlin**: Ermine, Evil Basilisk, Ezo Flying Squirrel, Chihuahua | **valeteam18**: Bunny Swirl |
-| 14:00 | **02_Hxl**: Reindeer Dragon (M) | **Prtty_asia2**: Ride-A-Pet Potion ×6 |
-| 14:00 | **Queenplab**: Sushi Penguin (MFR), Pretty Pony (MFR), Moon Rabbit (MFR) | **WORTHY4_KAT**: Dalmatian (FR) |
-| 14:00 | **skyCat20224**: Goth Shoes | **DuhaIam**: Ezo Flying Squirrel (MR) |
-| 14:00 | **addslivochny_syrnik**: Goose, Goose (R), Rain Cloud Hat | **omlisage_amvgg**: Evil Unicorn (FR) |
-| 14:00 | **the3reveng**: Fly-A-Pet Potion, Chihuahua, Cozy Mistletroll, Pain au Chat | **Xxjared47xX**: Giant Blue Scarab (NFR) |
-| 14:00 | **is_Hector**: Alicorn ×2, Golden Dragon, Diamond Dragon ×2, Stray Cat Dragon, Dragonfly, Diamond Mahi Mahi ×2, Golden Unicorn, Golden Griffin, Huntsman Robin ×3, Skelicorn | **leonsbrawlstarsa1**: Ride-A-Pet Potion |
-| 14:00 | **Youmyrii**: Goose (FR) | **FRAD_s**: Cow (FR), Arctic Fox (R) |
-| 14:00 | **muhuwn**: Hare (FR), Caelum Cervi (FR), Kitty Biscuit | **Kids_535353**: Jellyfish (R) |
+| 14:11 | **Angelbatista_me2**: Dragonfruit Fox (MFR), Polar Bear (R) | **Okayokay78123**: Giant Anteater (NR) |
+| 14:11 | **JsMiauMiau**: Mermaid Mansion | **MinnieLadyYT**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 14:11 | **pmpjmg1**: Cow (FR) | **vincecarlthe1**: Fly-A-Pet Potion ×18 |
+| 14:11 | **Squid_GamerS11**: Giraffe (MFR), Giraffe (FR), Dalmatian (NFR), Hot Doggo (NFR), Arctic Fox (MFR) | **The1AndOnlyClyde**: Balloon Unicorn (MFR), Haetae (MFR) |
+| 14:11 | **LolAmelia66**: Snowshoe Hare | **Fake_Altcatt**: Bunch Of Balloons |
+| 14:06 | **Ez50**: Turtle (FR) ×3, Kangaroo (FR) ×2, Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×2 | **Yakubiso**: Crow (FR) |
+| 14:06 | **Cinzsins**: Kangaroo (MFR), Christmas Pudding Pup (MFR), Munchkin Cat (MFR), Goat (MFR), Pet Handler Pro Certificate | **Xz_Synthk6Frostbite1**: Goose (MFR) |
+| 14:06 | **gyyvybj8**: Dalmatian (FR), Candicorn (R), Sakura Spirit (FR), Border Collie | **VibingMelly**: Cryptid (FR) |
+| 14:06 | **zrxsgz**: Ride-A-Pet Potion | **Simonka_Cat**: 2D Kitty, Rubber Ducky, Dog |
+| 14:06 | **wuvcandy**: Cow (NFR), Goose (FR) ×3, Goose (R), Cabbit (FR), Cabbit (R), Mini Pig (FR) | **nickknackks**: Cabbit (MFR) |
+| 14:06 | **nikysha009**: Fly-A-Pet Potion | **XGhoul_SonX**: Spring Bunny Feet |
+| 14:06 | **werreriss0**: Spring Bunny Nose, Ride-A-Pet Potion | **teadan0**: Strawberry Shortcake Bow, Cotton Candy Hat, Bready Necklace, Bunch Of Balloons, Chick Hat, Chick Backpack |
+| 14:06 | **IMSADGIRLLIKE**: Reindeer Dragon ×4, Pilot Gull (M) | **1Just_Eva1**: Reindeer Dragon (N) |
+| 14:06 | **lolayummy444**: Candicorn (NFR) | **maryaltacc_02**: Unicorn Horn, Tiny Wings, Unicorn Backpack, Tutu, Cotton Candy Hat |
+| 14:06 | **adoptrade12**: Giant Panda, Siamese Cat (N) | **AbbyIzCoOl1**: Owl (FR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
