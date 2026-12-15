@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 02:46 UTC by the scrape workflow._
+_Updated 2026-12-15 02:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 02:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 55,081 | 2026-12-15T02:45 |
-| elve | 35 | 62,681 | 2026-12-15T02:46 |
+| amvgg | 35 | 55,391 | 2026-12-15T02:55 |
+| elve | 35 | 63,229 | 2026-12-15T02:55 |
 
-## AMVGG completed trades: 167,141 total
+## AMVGG completed trades: 167,180 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 461 |
+| 2026-12-15 | 500 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 02:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:45 | **wodyslol**: Ride-A-Pet Potion | **genesisgameryt504**: Reindeer Dragon ×8 |
-| 02:45 | **XxSunshine_SunsetsxX**: Christmas Pudding Pup (FR), Meerkat, Latte Kitsune | **Artloverpaintlover**: Munchkin Cat |
-| 02:45 | **terribleteddyy**: Spring Bunny Hood | **candicorn24hrs**: Rose Dragon |
-| 02:45 | **maddogcd**: Kangaroo (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **palimben203**: Strawberry Shortcake Bat Dragon (FR) |
-| 02:45 | **lole_001**: Siamese Cat (R), Munchkin Cat (R) | **PerahiiSpy**: Unicorn Horn, Tiny Wings |
-| 02:45 | **lilybestaly**: Irish Water Spaniel (MFR) | **maya201013s**: Munchkin Cat (MFR), Dango Penguins (MFR) |
-| 02:45 | **providentiaIl**: Strawberry Hatchlings ×4, Ride-A-Pet Potion | **lilybestaly**: Dango Penguins (MFR), Shark Puppy |
-| 02:45 | **LlamaCool_5**: 2022 Birthday Cupcake Shoes, Bready Necklace | **Abaddon_Kisser666**: Unicorn Horn |
-| 02:45 | **julleeai**: Haetae (FR) | **recos0401**: Frost Dragon Backpack |
-| 02:45 | **juanp2007_q**: Neon Green Scooter, Neon Red Scooter | **zfjsfitst55**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 02:45 | **Sl1m_shAdsy**: Crow (FR) | **sinskin99**: Mini Pig (FR), Cabbit (FR), Sugar Glider (FR), Siamese Cat, Majestic Pony (NR), Mini Schnauzer |
-| 02:45 | **Babyzoe_11**: Werewolf (FR) | **Yamg8772**: Strawberry Hatchlings (FR) |
-| 02:45 | **killirwYo**: Cow (R), Ride-A-Pet Potion | **Marsh0ll1**: Chocolate Chip Bat Dragon (FR) |
-| 02:45 | **smhalann**: Candyfloss Chick (FR) | **Mr_Flowerwasachicken**: Dragonfruit Fox (MFR) |
-| 02:45 | **iuniblak0**: Alicorn ×2, Ancient Dragon, Diamond Griffin, Diamond Dragon ×2, Dragonfly ×4, Golden Griffin, Purrowl ×2, Skelicorn ×2, Three Blind Mice, Blue Whale | **LoveRancee**: Fly-A-Pet Potion |
+| 02:55 | **syavcas**: Trapdoor Snail, Giant Black Scarab, Komodo Dragon, Lammergeier, Sloth | **nanaminanasa**: Ride-A-Pet Potion |
+| 02:55 | **insano_6678**: Jellyfish (MFR), Arctic Fox (R), Spring Bunny Hood, Spring Bunny Nose, Pet Handler Pro Certificate | **darealmvplooll**: Crow (FR) |
+| 02:55 | **Ashdorae**: Crystal Egg ×18 | **F4TTYMCP4TTYS**: Ride-A-Pet Potion |
+| 02:55 | **0MGXALIS**: Zebra (M), Clementine Owl, Green Amazon, Ladybug, Clownfish, Koala, Water Moon Bear, Zodiac Minion Chick, Hummingbird, Praying Mantis, King Penguin, Skunk, Starfish, Nutcracker Squirrel, Narwhal, Sprout Snail, Red Fox | **swietx**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 02:55 | **CloudAMs**: Reindeer Dragon ×8 | **Ub40ne**: Ride-A-Pet Potion |
+| 02:55 | **CloudAMs**: Reindeer Dragon ×16 | **matias1999eu**: Ride-A-Pet Potion ×2 |
+| 02:55 | **byebyeloulou1**: Polar Bear (NFR), Chocolate Dutch Guinea Pig (NFR), Pet Handler Pro Certificate | **Mamba20129**: Sheeeeep (NFR) |
+| 02:55 | **rostyslavpro666**: Reindeer Dragon ×6 | **Flaming_aquas**: Ride-A-Pet Potion |
+| 02:55 | **snowdrift18**: Mermicorn (NFR) | **birdbo00**: Goose (FR), Sugar Glider (FR), Pet Handler Pro Certificate, Ride-A-Pet Potion ×4, Gingerbread Reindeer (NFR) |
+| 02:55 | **pl4ntttitaw**: Ride-A-Pet Potion | **Blossomnight321**: Pom Pom Lemming ×18 |
+| 02:55 | **candy_candy928**: Sushi Penguin, Dark Choccybunny, Mochi Meow | **Vexvzr**: Ride-A-Pet Potion |
+| 02:55 | **DA_RealRio2**: 2022 Birthday Cake, Wood Pigeon (N), Spring Bunny Hood, Ride-A-Pet Potion ×2 | **adriel_24k**: Cow (FR) |
+| 02:55 | **silly_goose12197**: Dango Penguins (N), Dango Penguins, Pain au Chat (N), Pain au Chat ×2 | **providentiaIl**: Ride-A-Pet Potion ×7 |
+| 02:55 | **wixxoql**: Arctic Fox (F) | **EvilYozy**: Ride-A-Pet Potion ×8 |
+| 02:51 | **emily_lup36**: Ezo Flying Squirrel ×15 | **pl4ntttitaw**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
