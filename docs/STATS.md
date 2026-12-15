@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 18:01 UTC by the scrape workflow._
+_Updated 2026-12-15 18:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 18:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 84,425 | 2026-12-15T18:00 |
-| elve | 35 | 96,424 | 2026-12-15T18:01 |
+| amvgg | 35 | 84,809 | 2026-12-15T18:11 |
+| elve | 35 | 96,957 | 2026-12-15T18:10 |
 
-## AMVGG completed trades: 169,861 total
+## AMVGG completed trades: 169,899 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 3,181 |
+| 2026-12-15 | 3,219 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 18:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:00 | **ukekieran**: Peppermint Penguin, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **AzamatR11**: Cabbit |
-| 18:00 | **Reimii00**: Strawberry Hatchlings ×2 | **Its_RenYuki**: Candicorn (FR) |
-| 18:00 | **Aptobolom**: Turtle (FR), Siamese Cat (FR), Candicorn (R), Elephant (R), Arctic Fox (R), Frost Fury (R), Silly Duck (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion, Wing Hang Glider | **Nastymiopi**: Haetae (FR) |
-| 18:00 | **Robloxiant3x7a4m9v**: Spring Bunny Hood, Pupcicle (N) | **PARAZITKA14888**: Snowshoe Hare (MFR) |
-| 18:00 | **Itz_loxins**: Fly-A-Pet Potion | **2EGRB2T3D**: White Choccybunny (M) ×2 |
-| 18:00 | **bigstar19902**: Ezo Flying Squirrel ×18 | **INZD7**: Ride-A-Pet Potion |
-| 18:00 | **edithsbazinga**: 2022 Birthday Party Hat, Spring Bunny Hood | **CHS119**: Cherry-On-Top |
-| 18:00 | **Kipko_52**: Candicorn (FR), Shrew (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×5 | **xXNienchenXx**: Cow (FR) |
-| 18:00 | **Mikmunk12**: Dalmatian (FR) | **itz_snowyGirlll**: Cow (FR), Turtle (FR) |
-| 18:00 | **zxl0106**: Ride-A-Pet Potion ×3 | **xxjell0_frootxx**: Christmas Spirit (M) |
-| 18:00 | **MasaKo_disc**: Kangaroo (MFR), Mermicorn (FR) ×3 | **Tuti89975**: Parrot (FR) |
-| 18:00 | **Rrevenggge**: Goose (FR), Sugar Glider (R), Candicorn | **Fiona0_0t**: Cryptid (FR) |
-| 18:00 | **Nekoluga_Alt**: Ride-A-Pet Potion, Ladybug | **love_ponnl**: Catte, Classic Trade Stand |
-| 18:00 | **pycia_kycnet**: Strawberry Hatchlings (F), Polar Bear, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **rainpub**: Halloween White Skeleton Dog (MR), Border Collie, Hare |
-| 18:00 | **euyd0**: Rhino (R) | **Mariee_store**: Ride-A-Pet Potion |
+| 18:11 | **Andres_agent**: Flaming Fox (MFR), Fly-A-Pet Potion | **nyanchalantpup**: German Shepherd (MFR), Caterpillar, Tiny Wings |
+| 18:11 | **kracoto4ka9**: Cat ×2 | **bellaabaraaa**: Fairytale Egg |
+| 18:11 | **Risefromdark**: Parrot (FR), Kangaroo (R), Fly-A-Pet Potion ×12, Ride-A-Pet Potion | **w1inte3r**: Owl (FR) |
+| 18:11 | **XxBspGirliiixX**: Tuxedo Cat | **SierraPlayzADM**: Chicken Hat |
+| 18:06 | **SanAndres404**: Grave Owl (MFR), Gecko (MR), Feesh (MR), Therapy Dog (M), Clover Cow (MR), Sweetheart Rat (M), Kappakid (MR) | **ThatsMeGirlx16**: Border Collie (NFR) |
+| 18:06 | **umutt3413**: Candyfloss Chick (MFR), Lion Cub (MFR) | **Bunnyswirlla**: Cabbit (MFR) |
+| 18:06 | **1488DKOKER**: Chocolate Dutch Guinea Pig, Choco Penguin | **skullgirls0510**: Harp Seal |
+| 18:06 | **Vicky92022u8**: Arctic Reindeer (FR), Turtle (FR), Chocolate Chip Bat Dragon (FR) | **archuletafam2009**: Evil Unicorn (FR) |
+| 18:06 | **devveya**: Golden Lettuce | **isamanuella2000**: Shoebill (M) |
+| 18:06 | **teA_cUpPs4**: Blue Boohoo Mega Neon Paint | **gabdoptme**: Frosty Glow Mega Neon Paint |
+| 18:06 | **traashaq**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6 | **iloleta_pro23**: Turtle (NFR) |
+| 18:06 | **RGAKL10**: Fly-A-Pet Potion ×2 | **YaZenSep2011**: Reindeer Dragon (N) ×2, Reindeer Dragon ×5 |
+| 18:06 | **Lerka_Ali**: Ride-A-Pet Potion | **blue_iceygirl1**: River Otter (M) |
+| 18:06 | **sou_curuja**: Cow (FR) | **nikysha009**: Unicorn Horn, Tiny Wings, Spring Bunny Hood |
+| 18:06 | **Mnenormalno_0**: Brown Springer Spaniel (MR), Fallow Deer, Matcha Cat | **iaMatthieu1**: Turtle (FR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
