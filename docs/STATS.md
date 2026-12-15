@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 23:01 UTC by the scrape workflow._
+_Updated 2026-12-15 23:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 23:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 94,725 | 2026-12-15T23:00 |
-| elve | 35 | 108,395 | 2026-12-15T23:01 |
+| amvgg | 35 | 95,046 | 2026-12-15T23:11 |
+| elve | 35 | 109,027 | 2026-12-15T23:10 |
 
-## AMVGG completed trades: 170,921 total
+## AMVGG completed trades: 170,968 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 4,241 |
+| 2026-12-15 | 4,288 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,21 +39,21 @@ _Updated 2026-12-15 23:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:56 | **Alissa_lovely90**: Christmas Pudding Pup (MFR) | **Will0w_LIGHT2021**: Dragonfruit Fox (N), Panda (MFR), Chocolate Dutch Guinea Pig (M) |
-| 22:56 | **Sunflower_Play235**: Penguin (N) | **Melyna_mely1231**: Cake Friend |
-| 22:56 | **qw_bbl**: Parrot (MFR) | **Franciscobson**: Frost Dragon (FR) ×3 |
-| 22:56 | **MegaKotya11**: Nessie (R), Jester Dragon, Persian Cat (M) | **Fr1endlyKyle**: Munchkin Cat |
-| 22:56 | **YourBirthdayCharm**: Southeast Asia Egg ×3 | **XxBspGirliiixX**: Solaris |
-| 22:56 | **ido_8394**: Shrew (NR) | **XxBspGirliiixX**: Siamese Cat (R) |
-| 22:51 | **lucianagamemel**: Munchkin Cat | **gangstamclovin**: Border Collie |
-| 22:51 | **iiStarlight_Midnight**: Giant Panda (FR), Lion Cub, Ice Cream Cone Hat | **The0rignalcapybara**: Siamese Cat (MFR) |
-| 22:51 | **kxtenshi**: 2022 Birthday Party Horn, Border Collie (FR) | **C0okiesAndCreammm**: 2022 Birthday Cake, Pet Handler Pro Certificate |
-| 22:51 | **cazzy123abc**: Jekyll Hydra (MFR), Ballet Swan (MFR), Ballet Swan (MR), Velocirooster (MFR), Owl (FR), Dalmatian (FR), Shark Puppy (FR), Chameleon (M) | **gfiohowth**: Bat Dragon (FR) |
-| 22:51 | **KozyTofu**: Owl (FR), Evil Unicorn, Chocolate Chip Bat Dragon (NFR), Turtle (R), Turtle ×2 | **Hdhdjdkd032**: Frost Dragon (NFR) |
-| 22:51 | **powerof_theM**: Red Dutch Guinea Pig, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3, Golden Lettuce | **Lisanka_pon**: Border Collie (FR) |
-| 22:51 | **ethnicea**: Chilling Spider | **skymartinsky**: Retired Egg ×9 |
-| 22:51 | **OceanXSeas_YT**: Pretty Pony (N) | **jellyccake**: Ride-A-Pet Potion ×2 |
-| 22:51 | **obv1kylxx**: Dalmatian (MFR) | **Tates1ush**: Cheetah (MFR), Golden Chow-Chow (MFR), Silly Duck (MFR), Flamingo (MFR), Moose Calf (MFR), Copycat (MFR), Alley Cat (MFR) |
+| 23:11 | **lamako1999**: Moonbeam Peacock | **Cosmo_syx**: Ride-A-Pet Potion ×9 |
+| 23:11 | **seb_ihhh**: Reindeer Dragon ×16 | **maysfaiiry**: Ride-A-Pet Potion ×2 |
+| 23:11 | **Lov3ly_Zaria**: Winged Tiger (NFR), Unicorn Horn, Clownfish (MR) | **isabela_encanto1235**: Rainbow Maker |
+| 23:11 | **ELOSOCURIOSO**: Mermicorn (R), Mermicorn (FR), Ride-A-Pet Potion ×2 | **kaywinxclub1**: Turtle (FR), Cow (FR) |
+| 23:11 | **toybeau772**: Chocolate Dutch Guinea Pig | **siotmin**: Harp Seal |
+| 23:11 | **mxruth01**: Ride-A-Pet Potion ×4, Crystal Egg ×14 | **archuletafam2009**: Unicorn (NFR) |
+| 23:11 | **jr26337**: Spinosaurus (R), Little Lamb (N), Red Panda (N), Diamond Dragon, Three Blind Mice, Pomeranian, Thunderfisher | **1yyzw_cqx**: Fly-A-Pet Potion |
+| 23:11 | **DefonotMariaXOX**: Frost Dragon (FR) | **Rubberduckington1103**: Parrot (FR), Goose (FR), Cabbit (FR), Frostbite Bear, Fly-A-Pet Potion ×3, Mirai Moth (MFR), Rose Dragon (FR), Ride-A-Pet Potion |
+| 23:11 | **Unldentifying**: Pet Handler Pro Certificate | **xxppzziiff0033**: Ride-A-Pet Potion ×2 |
+| 23:11 | **minismudgepanda**: Snow Puma (M) | **ll_llllpn**: Amami Rabbit |
+| 23:11 | **kkillsix**: Strawberry Hatchlings ×3 | **llivingdreamz**: Fairy Bat Dragon (FR) |
+| 23:11 | **Nathy3404**: Pelican, Diamond Egg | **Preppygur5**: Pelican (R) |
+| 23:11 | **daria_buzok**: Dalmatian (FR), Turtle (NFR), Peppermint Penguin, Flamingo (FR), Pet Handler Pro Certificate ×3, Ride-A-Pet Potion ×3 | **DefonotMariaXOX**: Parrot (FR) |
+| 23:11 | **roblox_user_9445608478**: Golden Ladybug (R), Chihuahua, Orangutan | **cat_cheek158**: Ride-A-Pet Potion |
+| 23:11 | **cuthbertbean**: Elephant (MFR), Rainbow Maker, Yeti (MFR), Corn Doggo | **Cinzsins**: Candicorn (MFR) ×2 |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
