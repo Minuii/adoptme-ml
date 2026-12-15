@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 20:41 UTC by the scrape workflow._
+_Updated 2026-12-15 20:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 20:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 90,049 | 2026-12-15T20:40 |
-| elve | 35 | 103,189 | 2026-12-15T20:40 |
+| amvgg | 35 | 90,209 | 2026-12-15T20:45 |
+| elve | 35 | 103,227 | 2026-12-15T20:46 |
 
-## AMVGG completed trades: 170,481 total
+## AMVGG completed trades: 170,487 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 3,801 |
+| 2026-12-15 | 3,807 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,6 +39,12 @@ _Updated 2026-12-15 20:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 20:45 | **NekitPolyakov18**: Kangaroo (NFR), Turtle (FR), Emberlight (M), Fly-A-Pet Potion | **sugar_lover61**: Hedgehog (FR) |
+| 20:45 | **Nelya_lova**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **Melia_2acc**: Strawberry Hatchlings (FR) |
+| 20:45 | **Berryvision_fan**: Halo, Angel Wings, Pink Cat (NFR), Albino Monkey (R), Ride-A-Pet Potion | **aloiv484**: Goose (NR) |
+| 20:45 | **guiltfilles**: Kangaroo (R), Shark Puppy (R), Fly-A-Pet Potion | **fabrielpanapro**: Mermicorn (FR) |
+| 20:45 | **sFNA91**: Hare | **b1beHw4tzurnim**: Reindeer Dragon ×18 |
+| 20:45 | **bestdresser22**: Fly-A-Pet Potion | **b1beHw4tzurnim**: Reindeer Dragon ×15 |
 | 20:40 | **anutik_awesome**: Admin Abuse Egg | **isamanuella2000**: Fairytale Egg ×2 |
 | 20:40 | **AquaOceanGames**: Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Santa Hat, Pink Cat Ear Headphones, Pancake Stack | **dumme_kiwi**: Arctic Fox (NR) |
 | 20:40 | **lovealleycats**: Pet Handler Pro Certificate | **CERT1F1EDKELS**: Ride-A-Pet Potion ×2 |
@@ -48,12 +54,6 @@ _Updated 2026-12-15 20:41 UTC by the scrape workflow._
 | 20:40 | **lovechaeyaa**: Pig | **YourHonorShePoops**: Spring Bunny Hood ×2 |
 | 20:40 | **alinka999009**: Candicorn (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **xSxaz00**: Flamingo (FR) |
 | 20:40 | **iix_Y4ki**: Praying Mantis ×6, Cozy Mistletroll | **KIraVideoYoutybe123**: Ride-A-Pet Potion |
-| 20:40 | **plasfreerb**: Crow (MFR) | **pairofdogs2018**: Shadow Dragon (FR), Crow (FR), Goose (NFR), Cabbit (FR), Cow (FR), Turtle (FR) ×2, Rain Cloud Hat ×2, Crocodile, Winged Horse (MFR), Strawberry Tortle |
-| 20:40 | **Haobinb**: Kitty Bat (MFR) | **Gamerqueen1255**: Gemstone Egg ×18 |
-| 20:40 | **BlackNigth49**: Cryptid (FR), Cow (FR) ×7, Cow ×6, Cow (R), Siamese Cat (R), Siamese Cat, Pig (NFR) | **Franciscobson**: Evil Unicorn (MFR) |
-| 20:40 | **Mafers_890**: Cabbit | **GifannyPlay**: 2022 Birthday Party Hat, Spring Bunny Hood ×3, Spring Bunny Nose |
-| 20:40 | **plasfreerb**: Owl (MFR), Giraffe | **70daysofsuffering**: Bat Dragon (NFR) |
-| 20:35 | **yaelthebannana**: Goose (NFR) | **lilitmilashka**: Cabbit (NFR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
