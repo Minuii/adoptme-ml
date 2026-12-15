@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-15 13:11 UTC by the scrape workflow._
+_Updated 2026-12-15 13:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-15 13:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 35 | 74,648 | 2026-12-15T13:11 |
-| elve | 35 | 85,302 | 2026-12-15T13:10 |
+| amvgg | 35 | 74,802 | 2026-12-15T13:15 |
+| elve | 35 | 85,339 | 2026-12-15T13:16 |
 
-## AMVGG completed trades: 168,730 total
+## AMVGG completed trades: 168,738 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-15 | 2,050 |
+| 2026-12-15 | 2,058 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
@@ -39,6 +39,14 @@ _Updated 2026-12-15 13:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:15 | **ADOPTME_TRADE596**: Owl (FR) | **d4ll_k3l**: Strawberry Shortcake Bat Dragon (NFR) ×2, Candicorn (FR), Fly-A-Pet Potion |
+| 13:15 | **WhinyBuny**: Puffin (N), Swan (NR), Ladybug (M), Brown Springer Spaniel (NR), Lynx (NR), Quokka (NR), Great Pyrenees (N), Winter Buck, Chihuahua, Ride-A-Pet Potion | **xrebeccar**: Strawberry Hatchlings (NFR) |
+| 13:15 | **nikitaloooll7**: Mochi Meow Tumble Animated Sticker, Mighty Haetyphoon Animated Sticker, Wailing Mr. Whiskerpips Sticker, Cow Loves This Sticker, Soulfire Animated Sticker ×7 | **Moon_Kari3**: Fly-A-Pet Potion |
+| 13:15 | **isle_123123**: Turtle (FR) | **fill_200021**: Fairy Bat Dragon (FR) |
+| 13:15 | **alliyahcute7**: Thinking Hat | **Irish_181**: Ride-A-Pet Potion |
+| 13:15 | **Jellybeans_8789**: Caelum Cervi (NFR) | **ammadOwO2**: Honey Badger (NR), Ride-A-Pet Potion |
+| 13:15 | **KiaXias**: Owl (NFR), Frost Dragon (FR), Arctic Reindeer (FR) | **SweetMedicines**: Bat Dragon (FR) |
+| 13:15 | **Thomatheus12**: Ice Cream Cone Hat, Ride-A-Pet Potion | **karamelka486**: Rooster (MFR) |
 | 13:11 | **lockefoo**: Winged Tiger (NFR), Strawberry Hatchlings (NFR), Strawberry Hatchlings (N), Chocolate Dutch Guinea Pig (MFR), Caelum Cervi (NFR), Ram (MFR), Aurora Fox (NFR), Black Springer Spaniel (M), Halloween White Ghost Dragon (NFR), Cake Friend (M), Turtle Doves (M) | **AvaCometfish961**: Frost Dragon (FR) |
 | 13:11 | **s0ots0ulz**: Fly-A-Pet Potion ×2 | **zznlix127**: Snowshoe Hare (M) |
 | 13:11 | **faampu**: Ride-A-Pet Potion | **Bunkookie_Silverio**: Kitsune (FR) |
@@ -46,14 +54,6 @@ _Updated 2026-12-15 13:11 UTC by the scrape workflow._
 | 13:11 | **Michaelsfat**: Cryptid (MFR), Strawberry Shortcake Bat Dragon (FR) | **ates_yurek**: Parrot (MFR) |
 | 13:11 | **ise_0889**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Chocolate Chip Bat Dragon Backpack | **DefinitelyNotCha6**: Black Scooter, Banana Car, Choo Choo Train, Donut Cycle, Ribcage Carriage, Princess Carriage, Prince Carriage, Royal Carriage, Clown Car, Ice Queen Sleigh, Flower Wagon, Heart Hoverboard, Camper Van |
 | 13:11 | **sakotfzg**: Kangaroo (R) | **sleepy_seji**: Werewolf (FR), Leopard Shark, Drake, Harp Seal, Amami Rabbit |
-| 13:11 | **Jollyfun213**: Strawberry Shortcake Bat Dragon (FR), Grim Dragon (FR) | **tralalacemos**: Mini Pig (FR) |
-| 13:11 | **iixdani784**: Amethyst Skies Mega Neon Paint, Paint Sealer ×5 | **hvnaxie**: Dragonfruit Fox |
-| 13:11 | **lawersdcc**: Strawberry Hatchlings, Ride-A-Pet Potion | **idiout_Jamjam**: Arctic Fox (FR) |
-| 13:11 | **Maryaaa_167**: Prismatic Butterfly (NR), Turtle (FR) | **tss162457**: Munchkin Cat (NR) |
-| 13:11 | **fitt04_08**: Kangaroo (FR), Crocodile (R), Ride-A-Pet Potion | **robloxer_3614**: Sugar Glider (FR) |
-| 13:11 | **werreriss0**: Albino Monkey (FR) | **Nilkewey**: Ranger Beaver (MFR), Cotton Candy Hat, Pet Handler Pro Certificate, Chocolate Dutch Guinea Pig, Golden Walrus |
-| 13:11 | **dajkeliop**: Cow (NFR), Chocolate Chip Bat Dragon (FR), Cow (FR), Caterpillar (R) | **qwepeejay123**: Crow (FR) |
-| 13:11 | **LAV1OMGXFAIRY**: Hare (MFR), Alley Cat (MFR), Majestic Pony (MFR), Candy Hare (MFR), Water Rabbit (MR), Great Pyrenees (MFR), Toy Poodle (MR), Ram (MFR), Lamb (MFR) | **Maayanixx**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
