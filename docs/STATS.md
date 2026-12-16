@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 17:11 UTC by the scrape workflow._
+_Updated 2026-12-16 17:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 17:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 80,595 | 2026-12-16T17:11 |
-| elve | 36 | 92,790 | 2026-12-16T17:10 |
+| amvgg | 36 | 80,764 | 2026-12-16T17:15 |
+| elve | 36 | 92,834 | 2026-12-16T17:16 |
 
-## AMVGG completed trades: 173,886 total
+## AMVGG completed trades: 173,890 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 2,828 |
+| 2026-12-16 | 2,832 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,10 @@ _Updated 2026-12-16 17:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 17:15 | **valentinaajuwu**: Cow (FR), Ice Cream Cone Hat | **Iluvcatstheyarekool**: Cabbit (FR) |
+| 17:15 | **ariitzuu**: Haetae (FR) | **uandmeforever8**: Goose (NFR) |
+| 17:15 | **Sakura_Chan2803**: Ride-A-Pet Potion | **dodo654213**: Bobageist (NFR) |
+| 17:15 | **cutesynaji**: Dalmatian (FR), Polar Bear (FR) | **cosy_sosu**: Turtle (R), Kangaroo (FR), Kangaroo (R) |
 | 17:11 | **Fidelia2131415**: Ride-A-Pet Potion | **Rica_Anne123**: Space Whale, Chipmunk, Kappakid |
 | 17:11 | **Shadx_1553**: Mermicorn (NFR), Head Chef ×2 | **vetch_090**: Undead Jousting Horse (NFR) |
 | 17:11 | **wisssoup**: Parrot (FR), Cabbit, Fly-A-Pet Potion | **IsraaxD007**: Owl (FR) |
@@ -50,10 +54,6 @@ _Updated 2026-12-16 17:11 UTC by the scrape workflow._
 | 17:11 | **OBVM1LLS_X0**: Pancake Stack, Mini Pig (NR), Fly-A-Pet Potion | **dfwdragonfly**: Cabbit (NFR), Rain Cloud Hat |
 | 17:11 | **puid4boy**: Mini Pig (NFR), Spring Bunny Hood, Spring Bunny Feet, Goth Shoes, Pancake Stack | **OBVM1LLS_X0**: Alpaca (NFR) |
 | 17:11 | **plasfreerb**: Kangaroo (FR), Super Saru (M), Ninja Monkey (NFR) | **adoptmelover12345183**: Strawberry Shortcake Bat Dragon (FR) |
-| 17:11 | **BALLERINA_EMI**: Spider Crab (NR) | **xjfhfhru**: Ride-A-Pet Potion |
-| 17:11 | **LalayS2z**: Shark Puppy | **CuppysCupcake**: Ride-A-Pet Potion ×11 |
-| 17:11 | **knuxaust**: Giant Panda | **lionine159**: Lion (NFR), Elephant (NR), Flamingo (NFR) |
-| 17:11 | **3busl**: Giraffe (NFR), African Wild Dog (NFR), Haetae (N), Haetae (R), Haetae, Balloon Unicorn (FR), African Wild Dog (R), Cryptid (FR), Rainbow Maker | **The1AndOnlyClyde**: Giraffe (MFR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
