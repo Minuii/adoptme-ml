@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 00:56 UTC by the scrape workflow._
+_Updated 2026-12-16 01:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 00:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 49,764 | 2026-12-16T00:55 |
-| elve | 36 | 56,516 | 2026-12-16T00:55 |
+| amvgg | 36 | 49,934 | 2026-12-16T01:00 |
+| elve | 36 | 56,569 | 2026-12-16T01:01 |
 
-## AMVGG completed trades: 171,199 total
+## AMVGG completed trades: 171,202 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 141 |
+| 2026-12-16 | 144 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,9 @@ _Updated 2026-12-16 00:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:00 | **SanzHarua**: Reindeer Dragon ×3, Ezo Flying Squirrel | **ItzmeZie_Aamiaww24**: Mummy Spider (M) |
+| 01:00 | **XxBspGirliiixX**: Princess Capuchin Monkey | **SanzHarua**: Billy Goat, Halloween White Skeleton Dog |
+| 01:00 | **syavcas**: English Sheepdog, Nebula Snake, Starhopper | **itsvaleriaotz**: Ride-A-Pet Potion |
 | 00:55 | **Sameterryy**: Owl (FR), Turtle (FR), Jousting Horse (NR), Border Collie, Strawberry Hatchlings, Field Mouse (R), Pet Handler Pro Certificate ×4 | **YourBirthdayCharm**: Frost Dragon (FR) |
 | 00:55 | **ADOPTME_amvg**: Cryptid (FR), Dalmatian (FR), Red Dutch Guinea Pig, Pet Handler Pro Certificate, Soulfire Animated Sticker | **xlbvsq**: Giant Panda (FR) |
 | 00:55 | **ADOPTME_amvg**: Cryptid (FR), Dalmatian (FR), Red Dutch Guinea Pig, Pet Handler Pro Certificate | **xlbvsq**: Giant Panda (FR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-16 00:56 UTC by the scrape workflow._
 | 00:55 | **ADOPTME_TRADE596**: Frost Dragon (FR), Siamese Cat (MFR), Border Collie, Cherry-On-Top | **BuenosDias1111**: Frost Dragon (NFR) |
 | 00:51 | **deadlydebutante**: Hyena (MFR), Unicorn Horn ×2, Hawk (MR), Pig (R), Strawberry Hatchlings, Cerberus (NFR), Puptune (MFR), Dimension Drifter (M), Frost Fury (FR), Choco Penguin (MFR), Mini Schnauzer (NFR), Skelicorn (MFR), Rose Dragon (R), Blue Whale (MR), Dragonfruit Fox (R) | **yeetimaheadout7**: Albino Monkey (MFR) |
 | 00:51 | **DefonotMariaXOX**: Frost Dragon (FR) | **johnmenard78**: Orchid Butterfly, Solaris (MFR), Turtle (FR) ×2, Evil Unicorn (F) |
-| 00:51 | **PartyBratJaylaaaa**: Sugar Axolotl (FR), DJ Snooze (M) | **Estebanzcxfs**: Latte Kitsune (N) |
-| 00:51 | **Aikoluuv**: Red Panda Ducky (M), Gecko Ducky (M), Fennec Fox (M) | **water_plankton**: Unicorn (R) |
-| 00:51 | **Ashdorae**: Crystal Egg ×18 | **Gabrielle9058**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
