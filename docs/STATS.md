@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 09:26 UTC by the scrape workflow._
+_Updated 2026-12-16 09:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 09:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 65,820 | 2026-12-16T09:25 |
-| elve | 36 | 75,436 | 2026-12-16T09:25 |
+| amvgg | 36 | 65,963 | 2026-12-16T09:30 |
+| elve | 36 | 75,452 | 2026-12-16T09:30 |
 
-## AMVGG completed trades: 172,340 total
+## AMVGG completed trades: 172,345 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 1,282 |
+| 2026-12-16 | 1,287 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,11 @@ _Updated 2026-12-16 09:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:30 | **ryz2e**: Great Pyrenees (MR), Strawberry Hatchlings | **sup3rek0**: Kangaroo (FR) |
+| 09:30 | **lovinqmandi**: Fly-A-Pet Potion | **killerman_xd1**: Reindeer Dragon ×18 |
+| 09:30 | **xSam_xii**: Ride-A-Pet Potion, Sushi Penguin, Strawberry Shortcake Ducky, Red Panda (MR), Persian Cat (M) | **AXOLOTLLOVE2012**: Snowshoe Hare (MFR) |
+| 09:30 | **mizixzy**: Cow (NFR), Shark Puppy (NFR), Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×8 | **lovrolox240**: African Wild Dog (FR) |
+| 09:30 | **Limaklimonchik**: Pet Handler Pro Certificate ×2, Sour Glider | **itsmyalt_heh**: Spring Bunny Hood |
 | 09:26 | **ak1sabel**: Cryptid (FR), Goose (FR), Christmas Pudding Pup (FR), Dragonfruit Fox (N) | **D14N4XX**: Balloon Unicorn (FR) |
 | 09:26 | **Mishmila**: Chocolate Dutch Guinea Pig (N) | **vtazjn**: Ride-A-Pet Potion ×6 |
 | 09:26 | **Arcyyicyy**: 2022 Birthday Party Horn, Fly-A-Pet Potion ×3 | **sleepysyamz**: Unicorn Horn |
@@ -49,11 +54,6 @@ _Updated 2026-12-16 09:26 UTC by the scrape workflow._
 | 09:26 | **Babyboo67692100**: Chihuahua (N) | **Zahra26sss**: Unicorn |
 | 09:26 | **BarbieDaisy6**: Shadow Dragon (FR) | **klaythomp08**: Dalmatian (MFR), Candyfloss Chick |
 | 09:26 | **Reeka_Gorea**: Tortuga de la Isla (R) | **Waib_my**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 09:26 | **angel1cdqll**: Chocolate Chip Bat Dragon (FR), Mermicorn (FR), Turtle (FR), Fly-A-Pet Potion | **CrazySolarClaire**: Cryptid (FR) |
-| 09:26 | **Cub3_ICE**: Reindeer Dragon ×18 | **lovinqmandi**: Fly-A-Pet Potion |
-| 09:26 | **imoowip**: Parrot (FR), Munchkin Cat (NFR), Goat (NFR), Fairy Bat Dragon (FR), Groundhog (N), Pet Handler Pro Certificate, Brown Bear (FR) | **SanjiMyBeloveddd**: Frost Dragon (FR) |
-| 09:26 | **dtimomma09**: Parrot (FR) | **eum999**: Cow (NFR), Cow (FR) ×2, Pig (NR) |
-| 09:26 | **zqwuhl**: Lunar Tiger ×6, Snow Puma ×4, Muskrat ×3 | **kawaii_kittenty123**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
