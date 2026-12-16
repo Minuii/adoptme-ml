@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 11:56 UTC by the scrape workflow._
+_Updated 2026-12-16 12:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 11:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 70,245 | 2026-12-16T11:55 |
-| elve | 36 | 80,817 | 2026-12-16T11:55 |
+| amvgg | 36 | 70,384 | 2026-12-16T12:00 |
+| elve | 36 | 80,851 | 2026-12-16T12:01 |
 
-## AMVGG completed trades: 172,695 total
+## AMVGG completed trades: 172,697 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 1,637 |
+| 2026-12-16 | 1,639 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,8 @@ _Updated 2026-12-16 11:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:00 | **uandmeforever8**: Cabbit (NFR), Chocolate Dutch Guinea Pig (MFR), King Bee (MFR), Fly-A-Pet Potion | **deadpo0l293**: Cryptid (FR), Candicorn (NFR), Arctic Fox (NFR) |
+| 12:00 | **Hailielovescats26**: Malaysian Tapir (M) | **svetap112233**: Ride-A-Pet Potion ×3 |
 | 11:55 | **el_maseamigo**: Reindeer Dragon ×7 | **KEYCHAIN246**: Vanilla Penguin |
 | 11:55 | **N00BLythronax**: Dire Stag (NR) | **YABROGHEE**: Ride-A-Pet Potion ×5 |
 | 11:55 | **julianykarinne8**: Pancake Stack, Platypus, Alley Cat, Spring Bunny Feet | **gangstamclovin**: Munchkin Cat |
@@ -52,8 +54,6 @@ _Updated 2026-12-16 11:56 UTC by the scrape workflow._
 | 11:51 | **aydachan200311**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **personal_stalker69**: Aussie Egg |
 | 11:51 | **tifany_kats**: Strawberry Hatchlings, Spring Bunny Feet | **sara229p**: Castle Hermit Crab (MFR) |
 | 11:51 | **Giodg2006**: Pirate Hat & Friend, Eyepatch, Pirate Hat, Cutlass, Ruff, Top Hat | **Xyzxelle**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 11:51 | **limohq**: Turtle (FR) ×7, Turtle (R), Fly-A-Pet Potion ×3, Pet Handler Pro Certificate, Ride-A-Pet Potion ×4 | **skwiizix**: Cow (MFR) |
-| 11:51 | **adoptrade12**: Arctic Dusk Dragon (F), Ballet Swan ×3, Astronaut Gorilla (N), Axolotl (N), Cactus Friend, Criosphinx (N), Diamond Ladybug (R), Diamond Unicorn (N), Dire Stag (N), Dracula Parrot (N), Dragonfruit Fox ×3, Golden Hamster (N), Emberlight (N), Evil Chick | **Traderie_Acc200**: Cow (FR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
