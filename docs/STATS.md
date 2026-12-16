@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 06:11 UTC by the scrape workflow._
+_Updated 2026-12-16 06:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 06:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 59,874 | 2026-12-16T06:11 |
-| elve | 36 | 68,217 | 2026-12-16T06:10 |
+| amvgg | 36 | 60,045 | 2026-12-16T06:15 |
+| elve | 36 | 68,245 | 2026-12-16T06:16 |
 
-## AMVGG completed trades: 171,913 total
+## AMVGG completed trades: 171,920 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 855 |
+| 2026-12-16 | 862 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,13 @@ _Updated 2026-12-16 06:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:15 | **Omar2002548**: German Shepherd (MR) | **coolsers28**: Unicorn Horn |
+| 06:15 | **beatsvic**: Bat Dragon (NFR) | **Cinzsins**: African Wild Dog (MFR), Irish Water Spaniel (MFR), Elephant (MFR), Flower Power Duckling (MFR) |
+| 06:15 | **aveilqaa**: Bat Dragon (FR), Sugar Glider (MFR), Rainbow Maker ×3, Unicorn Horn, Harp Seal (MR), 2022 Birthday Party Horn | **Xxskibidy67**: Owl (MFR) |
+| 06:15 | **jujuloveunicorne**: Pupcicle (M), Flaming Fox | **Rubydoobydoo0912**: Highland Cow (MFR) |
+| 06:15 | **hensij3n**: Cabbit (NFR), Fly-A-Pet Potion | **swa66ed**: Goose (NFR) |
+| 06:15 | **OsoMaloso3478**: Thunderfisher (M), Australian Kelpie (M), Sea Angel (M), Electric Hornet (M) | **Rubydoobydoo0912**: Mecha R4BBIT (MFR) |
+| 06:15 | **sveonghyeon**: Reindeer Dragon ×16 | **Rubydoobydoo0912**: Copycat |
 | 06:11 | **Midnight_Playz7993**: Red Dutch Guinea Pig | **is_Hector**: Pet Handler Pro Certificate |
 | 06:11 | **corpidz**: Copycat (NFR), Momma Moose (M) | **xovernon**: Turtle (FR) |
 | 06:11 | **hiwhat043**: Mummy Spider (M), Gemstone Egg, Admin Abuse Egg, Thunderfisher | **cat_cheek158**: Ride-A-Pet Potion |
@@ -47,13 +54,6 @@ _Updated 2026-12-16 06:11 UTC by the scrape workflow._
 | 06:11 | **Foradopmetrades**: Shark Puppy (MFR) | **TANSKlN**: Candicorn (MFR) |
 | 06:06 | **closethedoorbruh**: Fly-A-Pet Potion | **killerman_xd1**: Reindeer Dragon ×18 |
 | 06:06 | **XxSavageTitaniaxX**: Goose (R), Shark Puppy | **ljwempire777**: Siamese Cat (NFR) |
-| 06:06 | **Aubrey_Prism851**: Werewolf (R), Tuxedo Cat, Black Panther | **Minnieql**: Fly-A-Pet Potion ×7 |
-| 06:06 | **448cyn844**: Island Tarsier (M) | **Lucky_princses**: Ride-A-Pet Potion |
-| 06:06 | **hellooookgirl**: Karate Gorilla (MFR), Sprout Snail (MFR) | **eynar2014uwu**: Candyfloss Chick (FR) |
-| 06:06 | **merchanteastph**: Fly-A-Pet Potion | **Lizzosugai**: Rainbow Stroller |
-| 06:06 | **fyfybaby684**: Ladybug (NR) | **Mariee_store**: Ride-A-Pet Potion |
-| 06:06 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **beautifulgirlTj345**: Ride-A-Pet Potion |
-| 06:06 | **theking_56yt**: Pig (FR), Mermicorn (FR) | **beasty_boi256**: Hot Doggo (FR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
