@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 07:11 UTC by the scrape workflow._
+_Updated 2026-12-16 07:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 07:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 61,739 | 2026-12-16T07:11 |
-| elve | 36 | 70,479 | 2026-12-16T07:10 |
+| amvgg | 36 | 61,895 | 2026-12-16T07:15 |
+| elve | 36 | 70,520 | 2026-12-16T07:16 |
 
-## AMVGG completed trades: 172,041 total
+## AMVGG completed trades: 172,046 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 983 |
+| 2026-12-16 | 988 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,11 @@ _Updated 2026-12-16 07:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:15 | **NaJaemin120**: Violet Butterfly (M), Diamond Hummingbird (NR), Horse (MFR), Red Dutch Guinea Pig (R) | **pepapepa333**: Black-Chested Pheasant (NFR) |
+| 07:15 | **sasuska_22825**: Fairy Bat Dragon, Pet Handler Pro Certificate | **L_person21**: Fairy Bat Dragon (FR) |
+| 07:15 | **Mel0_170**: Toaster Hat, Skelicorn (N), Retired Egg ×5 | **Xyzxelle**: Tiny Wings |
+| 07:15 | **jobekeon**: Gumball Caterpillar ×2, Lammergeier ×4, Onza, Lunar White Tiger, Bauble Buddies, Garden Egg | **Popp_902**: Ride-A-Pet Potion |
+| 07:15 | **cxar_25**: Silly Duck (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Yakubiso**: Solaris (MFR) |
 | 07:11 | **alluresion**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Dragonfruit Fox, Chihuahua | **luvvricomi**: Dragonfruit Fox (MFR), Candicorn, 2022 Birthday Cake, Strawberry Hatchlings (R) |
 | 07:11 | **ameyyass**: Ride-A-Pet Potion | **sashakorol12340987**: Goldhorn (R) |
 | 07:11 | **l4nwhl**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **iellyzavt**: Golden Walrus, Choco Penguin (N), Mrs. Whiskerpips (NR), Snowman (N), Emu (N), Robin (FR), Toy Poodle (R), Starfish (NR), Flying Fish (NR) |
@@ -49,11 +54,6 @@ _Updated 2026-12-16 07:11 UTC by the scrape workflow._
 | 07:11 | **Pancakes7240**: Mini Pig | **wuilguitar_TASA**: Shark Puppy (FR), Tortuga de la Isla (FR) |
 | 07:11 | **UNFAIRLYBANNED268**: Haetae, Lion Cub (NFR), Turtle (FR) | **recos0401**: Albino Monkey (MFR) |
 | 07:11 | **cjay_pogi**: Copycat (NFR) ×2, Cryptid (FR) | **butterfly87940**: Balloon Unicorn (FR) |
-| 07:11 | **Phylantis**: Ride-A-Pet Potion ×2, Silly Duck (R), Chimera, Firefly, Rhino, Tuxedo Cat, Gingerbread Reindeer (R) | **kittymwwha**: Expandable Dino House |
-| 07:11 | **mewkaiso**: Crow (R), Turtle (FR), Turtle (NFR), Hot Doggo (FR), Arctic Fox (FR) | **NOBIIIEEE11**: Frost Dragon (FR) |
-| 07:11 | **tranquiltanuki**: Cabbit (MFR), 2022 Birthday Cupcake Shoes | **caroesel**: Giraffe (FR) |
-| 07:11 | **yo_broski30**: Peppermint Penguin (FR) | **TANSKlN**: Chocolate Dutch Guinea Pig (MFR) |
-| 07:06 | **Risefromdark**: Fly-A-Pet Potion | **killerman_xd1**: Reindeer Dragon ×18 |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
