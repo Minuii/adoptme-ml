@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 03:11 UTC by the scrape workflow._
+_Updated 2026-12-16 03:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 03:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 54,230 | 2026-12-16T03:11 |
-| elve | 36 | 61,515 | 2026-12-16T03:10 |
+| amvgg | 36 | 54,384 | 2026-12-16T03:15 |
+| elve | 36 | 61,562 | 2026-12-16T03:16 |
 
-## AMVGG completed trades: 171,497 total
+## AMVGG completed trades: 171,504 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 439 |
+| 2026-12-16 | 446 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,13 @@ _Updated 2026-12-16 03:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:15 | **payungoreng**: Dalmatian, Fairy Bat Dragon (FR) ×2, Kangaroo (R), Candicorn, Great Pyrenees (NR), Dragonfruit Fox, Sushi Penguin | **tater_totsforl**: Balloon Unicorn (FR) |
+| 03:15 | **Krovociss**: Great Pyrenees, Poodle (M), Cattuccino, Bear Hood, Rainbow Dragon Hat, Red & Yellow Beads, Purple & Green Beads, Cat Backpack | **coolunigirl9**: Brown Springer Spaniel |
+| 03:15 | **ELOSOCURIOSO**: Goose (R) ×2, Mini Pig (R) ×3, Fly-A-Pet Potion ×2 | **Cynor0x**: Evil Unicorn (FR), Cow (FR), Candicorn (R), Candicorn ×3, Turtle (R), Pig |
+| 03:15 | **electrolytia**: Flamingo (NFR), Siamese Cat (N) | **xNEWPERSPECTIVEx**: Caelum Cervi (MFR) |
+| 03:15 | **Puppylover227331**: Dragonfruit Fox | **CahayaTimurBarat**: Ride-A-Pet Potion, Chihuahua |
+| 03:15 | **HurhausAlt**: Retired Egg ×2 | **Umoyaees**: Pandaguin Glooptodog |
+| 03:15 | **haloptes**: Haetae (FR), Copycat, Halloween White Ghost Dragon (FR), Fly-A-Pet Potion, Spring Bunny Hood | **kracoto4ka9**: Evil Unicorn (FR), Turtle |
 | 03:11 | **Puppylover227331**: Frosty Glow Mega Neon Paint | **Angel816288**: Ride-A-Pet Potion |
 | 03:11 | **RandomPersonx626x**: Cryptid (FR), Canadian Goose (MFR), Pupcicle (N), Leopard Cat (N) | **paradiseismillie**: Chocolate Chip Bat Dragon (NFR) |
 | 03:11 | **Marilynbrandt662**: Munchkin Cat (MFR) ×3, Dango Penguins (M) | **joeking223200**: Frost Dragon (FR) |
@@ -47,13 +54,6 @@ _Updated 2026-12-16 03:11 UTC by the scrape workflow._
 | 03:00 | **mamawibi6772**: Evil Unicorn (FR), Cow (FR) | **Annshdchh**: Ballet Swan (MFR) ×2 |
 | 03:00 | **Ira_20086**: Ride-A-Pet Potion | **mxruth01**: Crystal Egg ×18 |
 | 03:00 | **yourloversstaymyage3**: Goose (FR), Goose (R), Goose, Alpaca ×2 | **veloterw**: Owl (FR), Ride-A-Pet Potion |
-| 03:00 | **yourloversstaymyage3**: Goose (NR), Ice Cream Cone Hat | **joakhidk129**: Haetae (FR), Ride-A-Pet Potion |
-| 03:00 | **Abdulazizm_2011**: Candicorn (NFR) | **JOIKO_XHAN**: Strawberry Shortcake Bat Dragon (FR) |
-| 03:00 | **Magic_1234nya**: Ride-A-Pet Potion ×2 | **Qu33nDQCrimsonO19932**: Frost Phoenix |
-| 02:56 | **Gglecyl0**: Fly-A-Pet Potion ×3 | **Rin_It0sh1DM**: Unicorn (NFR) |
-| 02:56 | **abdoosaad**: Mini Pig, Elephant (FR) | **iamiisaaaa**: Kangaroo (FR), Candicorn (FR) ×2, Lion Cub (FR), Fallow Deer (R) |
-| 02:56 | **MilkaAa_uVuh**: Frostbite Bear | **miwchrismotionless**: Flash Weasel ×5 |
-| 02:56 | **SPONGEBOBWASHEREEEE**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **mizixzy**: Munchkin Cat |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
