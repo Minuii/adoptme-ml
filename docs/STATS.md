@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 10:16 UTC by the scrape workflow._
+_Updated 2026-12-16 10:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 10:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 67,297 | 2026-12-16T10:15 |
-| elve | 36 | 77,137 | 2026-12-16T10:16 |
+| amvgg | 36 | 67,611 | 2026-12-16T10:26 |
+| elve | 36 | 77,720 | 2026-12-16T10:25 |
 
-## AMVGG completed trades: 172,455 total
+## AMVGG completed trades: 172,471 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 1,397 |
+| 2026-12-16 | 1,413 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 10:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:15 | **MoozyBear100**: Peppermint Penguin (N), Turtle (FR) | **jeni_jen02**: African Wild Dog (FR) |
-| 10:15 | **Aubrey_Prism851**: Munchkin Cat (MR) ×2, Munchkin Cat (M), Jester Dragon (MFR) | **kitty2019U**: Mermicorn (NFR) ×2, Goose (R) ×2, Mermicorn ×2 |
-| 10:15 | **Faithxlv**: Banana Pogo, Teddy Bear | **Dasha_567495**: Axe Rattle |
-| 10:15 | **Traderie_Acc200**: Ride-A-Pet Potion ×17 | **akira_shinz**: Fly-A-Pet Potion ×9 |
-| 10:15 | **Sirswagalishsus**: Copycat | **malpjcr**: Fallow Deer |
-| 10:15 | **Jiji_sidi**: Chocolate Chow-Chow | **Shamie_cool12**: Christmas Pudding House |
-| 10:15 | **EleNinja11**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×5 | **Barthsimson2007**: Candicorn (FR) |
-| 10:15 | **lili270811**: Cabbit (FR), Ride-A-Pet Potion | **hello_oliya**: Candy Hare (MFR) |
-| 10:15 | **Tone_ton2**: Ghost (R), Bolt (M), Rabbit (N) | **Adoptme2286700**: Ride-A-Pet Potion |
-| 10:15 | **S550R0**: Siamese Cat (NFR), Unicorn Horn, Tiny Wings, Lunar White Tiger (MR), Ballet Swan | **D14N4XX**: Cryptid (FR) |
-| 10:15 | **Bushra_Rocket8678**: Toasty Red Panda, Gecko, Trapdoor Snail, Koi Carp, Royal Fairytale Egg, Orange Betta Fish, Scarecrow | **loopyswag15**: Sloth (N) |
-| 10:15 | **ammadOwO2**: Albino Monkey (FR) ×3, Albino Monkey (R), Turtle (FR), Ride-A-Pet Potion | **Savkin123n**: Cryptid (FR) |
-| 10:15 | **Jhonell_ROBLOX**: Count Slothula (R) | **xaoichaanx**: Ride-A-Pet Potion |
-| 10:15 | **direyeva2013**: Turtle (FR) ×2, Kitty Bat | **ZeninCyrus**: Mermicorn (FR), 2022 Birthday Cake |
-| 10:15 | **xaoichaanx**: Ride-A-Pet Potion ×2 | **NotSweatyOnion**: Glormy Hound (R) |
+| 10:21 | **quVare_PDF**: Caelum Cervi (MFR), Cow (NFR), Crocodile (NFR), Cow (FR), 2022 Birthday Party Horn, Nutcracker Squirrel (MFR) | **bananage_07**: Frost Dragon (FR) |
+| 10:21 | **noelleroan234**: Fly-A-Pet Potion | **pawlakdobry**: Stray Cat Dragon (M) |
+| 10:21 | **123Itz_Charlotte**: Dark Choccybunny (N), Stray Cat Dragon (N) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 10:21 | **Yakubiso**: Peppermint Penguin (FR) | **Xxsunflower_watherxX**: Fly-A-Pet Potion ×16 |
+| 10:21 | **stayter213**: Hedgehog, Turtle (FR), Spring Bunny Hood | **blackwing429**: Arctic Reindeer (NFR) |
+| 10:21 | **jejejrfdrdv**: Kangaroo (FR), Cow (R), Pig (R), Border Collie (R) | **eoxzii**: Hedgehog (FR) |
+| 10:21 | **lynagirl_xxx**: Unicorn Horn, Pet Handler Pro Certificate, Butter Knife | **flower_1851**: Siamese Cat |
+| 10:21 | **pinkbear11133**: Purple Butterfly (NFR), Sushi Penguin (MFR), Candicorn, Diamond Hummingbird (R), Matcha Cat, Shark Puppy (R) | **aguamexicana9**: Binturong (MFR), Hare (MFR), Ride-A-Pet Potion |
+| 10:21 | **hhelp_1235**: Werewolf (R), Pig (R), Fly-A-Pet Potion, Pet Handler Pro Certificate | **emily_2912**: Fairy Bat Dragon (FR) |
+| 10:21 | **Ashley102487**: Ride-A-Pet Potion, Dragon (M), Gummy Guana (M), Gumball Caterpillar (M), Dark Choccybunny (M), Turtle Doves (M), Ladybug (NR) | **mushromsubstrate**: Strawberry Hatchlings |
+| 10:21 | **qwertyy_xx01**: Strawberry Toast Flying Disc, Chihuahua, Black Chow-Chow (R) | **Moonqskk**: Ride-A-Pet Potion |
+| 10:21 | **wldnsdlrnldudna**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×2, Admin Vision Glasses | **KerFurrrr**: Ice Cream Cone Hat, Pancake Stack |
+| 10:21 | **08catman07**: Mechapup (NFR) | **yusokini25**: Cow (FR) |
+| 10:21 | **08catman07**: Candicorn | **thomasgrey_348**: Jester Dragon (NFR) |
+| 10:21 | **moesycthe**: Cerberus (FR) | **Traii237**: Paint Sealer ×12 |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
