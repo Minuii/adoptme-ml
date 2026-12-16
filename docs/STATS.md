@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 14:01 UTC by the scrape workflow._
+_Updated 2026-12-16 14:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 14:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 74,121 | 2026-12-16T14:00 |
-| elve | 36 | 85,240 | 2026-12-16T14:01 |
+| amvgg | 36 | 74,441 | 2026-12-16T14:11 |
+| elve | 36 | 85,730 | 2026-12-16T14:10 |
 
-## AMVGG completed trades: 173,113 total
+## AMVGG completed trades: 173,132 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 2,055 |
+| 2026-12-16 | 2,074 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 14:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:00 | **PrincessRepaunzel2**: Mini Pig (MFR) | **Ilovedarya35**: Giraffe (FR) |
-| 14:00 | **Xyzxelle**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Polina0_queen9**: Spring Bunny Hood |
-| 14:00 | **Insxfferabl3**: Harp Seal (MFR) | **NADA_urfavgirlduh**: Fairy Bat Dragon (FR) |
-| 14:00 | **Allenbeltr**: Elephant (R) ×2, Winged Tiger (R), Irish Water Spaniel (R), Frost Fury (FR) ×3, Frost Fury (R), Silly Duck (NFR), Chocolate Dutch Guinea Pig (N), Spring Bunny Feet, Fly-A-Pet Potion ×3 | **veroNIKA_star016**: Cryptid (FR) |
-| 14:00 | **Popa_love40**: Golden Lettuce | **caroesel**: Fly-A-Pet Potion |
-| 14:00 | **jevxqz**: Kappakid (M) | **HOUDINI6041**: Ride-A-Pet Potion ×4 |
-| 14:00 | **Preppyh4arts**: Onza (M) | **HOUDINI6041**: Fly-A-Pet Potion |
-| 14:00 | **vincecarlthe1**: Fly-A-Pet Potion ×18 | **pmpjmg1**: Cow (FR) |
-| 14:00 | **JenPlaysBS**: Munchkin Cat (MFR) | **Ernozil**: Fallow Deer (MFR) |
-| 14:00 | **jobekeon**: Starhopper ×3, Singularity Beetle ×3, Singularity Pisces | **Robillionnaire**: Ride-A-Pet Potion |
-| 14:00 | **Phylantis**: Komodo Dragon | **liythestary**: Royal Palace |
-| 14:00 | **dfwdragonfly**: Mini Pig (FR), Halo, Toaster Hat, Spring Bunny Hood, Santa Hat | **AccountMadeIn20242**: Cabbit (NFR) |
-| 14:00 | **Sweetbears_03**: Parrot (FR), Cow, Spring Bunny Nose, Ride-A-Pet Potion ×2, Tealwood Monster (M) | **amiaaaa20**: Owl (FR) |
-| 14:00 | **MatiXD12306**: Unicorn Horn | **adoptmetrading_4uguy**: Flamingo (FR) |
-| 14:00 | **bunnystrikee**: Chocolate Dutch Guinea Pig, Scarebear (FR) | **gggpppgggppp1**: Pet Handler Pro Certificate |
+| 14:11 | **xstrawbunniii**: Arctic Fox (FR) | **Marat120m**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 |
+| 14:11 | **Kimjisoo123907**: Cryptid (NFR), Hedgehog (FR), Strawberry Shortcake Bat Dragon (FR), Irish Water Spaniel (NFR), Siamese Cat (FR) | **Arenn_1010**: Blazing Lion (NFR) |
+| 14:11 | **rayofsunsean**: Border Collie (R), Tilcayo, Spring Bunny Hood | **Okami_cross**: Mermicorn (FR) |
+| 14:11 | **fyffddt5**: Milk Choccybunny (M) ×2 | **Marqosha11**: Ride-A-Pet Potion |
+| 14:11 | **Yasaas13**: Ride-A-Pet Potion | **ZasminaKazonn**: Chocolate Dutch Guinea Pig |
+| 14:11 | **Snoxs545**: Shadow Dragon (FR), Goose (R), Mini Pig, Cow (FR), Hedgehog (FR), Elephant (NFR), Hyena (R), Halloween White Ghost Dragon, Ice Golem, Chicken, Kitty Bat, Ram, Chocolate Dutch Guinea Pig, Shrew (R) | **GalaxyCat_X5**: Bat Dragon (FR) |
+| 14:11 | **bzzz257**: Candicorn (R), Crocodile (R), Pig (FR) | **Traderie_Acc200**: Cabbit (FR) |
+| 14:11 | **1x130O**: Kangaroo (FR), Kangaroo (R) | **Paipapaprapaa**: Llama (MFR) |
+| 14:11 | **WAGN3R_2**: Turtle (FR) | **bartixoxoxx**: Fairy Bat Dragon (FR) |
+| 14:11 | **jobekeon**: Ribbon Seal ×5, Persian Cat (N), Persian Cat ×5, Toucan ×4, Toxic Kaijunior ×3 | **Paprawa30**: Ride-A-Pet Potion |
+| 14:11 | **xzxuoj**: Fly-A-Pet Potion | **natkristjan**: Reindeer Dragon ×15 |
+| 14:11 | **wqqwsu**: Fossil Egg ×8 | **6evesvokhaha**: Fly-A-Pet Potion ×3 |
+| 14:06 | **djrdjsjh333**: Arctic Fox (FR) | **Fan_Bogatyrat**: Glormy Leo (FR), Glormy Hound (FR), Ride-A-Pet Potion ×3 |
+| 14:06 | **DEST1NOVVA**: Turtle (FR), Arctic Fox (R), Ride-A-Pet Potion | **dashe4kavbb**: Cow (FR) |
+| 14:06 | **jobekeon**: Winter Deer Bait ×5, Burnt Bites Bait | **gggpppgggppp1**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
