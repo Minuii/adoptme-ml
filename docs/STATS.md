@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 01:16 UTC by the scrape workflow._
+_Updated 2026-12-16 01:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 01:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 50,483 | 2026-12-16T01:15 |
-| elve | 36 | 57,151 | 2026-12-16T01:16 |
+| amvgg | 36 | 50,860 | 2026-12-16T01:26 |
+| elve | 36 | 57,622 | 2026-12-16T01:25 |
 
-## AMVGG completed trades: 171,251 total
+## AMVGG completed trades: 171,274 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 193 |
+| 2026-12-16 | 216 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 01:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:15 | **therealkaitlyngaming**: Retired Egg ×3 | **Foxyplayz828**: Patchy Bear |
-| 01:15 | **dojejebegsid**: Flaming Fox (MFR), Golden Penguin (MFR), Black Springer Spaniel (MFR) | **Luvxreg**: Shrew (MFR) |
-| 01:15 | **KGE1342**: Royal Mistletroll (R) | **zpance**: Strawberry Hatchlings (FR) |
-| 01:15 | **syavcas**: Nebula Snake, Starhopper, Singularity Pisces, Toy Poodle, Ostrich | **itsvaleriaotz**: Ride-A-Pet Potion |
-| 01:15 | **Elwanizk**: Reindeer Dragon ×12 | **jirafa_amarillita**: Pet Handler Pro Certificate |
-| 01:15 | **abdoosaad**: Turtle (FR) | **KiKiALTaccount1**: Ermine (M), Peachick (M), Snow Leopard (M), Tanuki (M), Fossa (M), Undead Elk (M), Ring-Tailed Lemur |
-| 01:15 | **y_fluttershy**: Dodo (NFR) | **Elijahscrow**: Peacock (NR), Fly-A-Pet Potion |
-| 01:15 | **Rasmodi**: Strawberry Hatchlings, Ride-A-Pet Potion | **princess_pizzanice**: Shiver Wolf (M) |
-| 01:15 | **Annsjdnsnjs**: Crow (FR) | **TANSKlN**: Giant Panda (FR) |
-| 01:15 | **Alana2K201**: Werewolf (FR), Shiver Wolf (MFR), Spring Bunny Hood, Rose Dragon, Latte Kitsune, Pet Handler Pro Certificate ×2, Rhino (R), Sushi Penguin ×2 | **WhiteJackk4**: Goose (FR) |
-| 01:15 | **Bl0ssom_adoptme**: Evil Unicorn (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **YourBoySpekles**: Turtle (MFR) |
-| 01:15 | **Paipapaprapaa**: Red Dutch Guinea Pig (NR), Ride-A-Pet Potion | **ItssManguito**: Albino Monkey (FR) |
-| 01:15 | **NightfallbDRiftW1111**: Candyfloss Chick (NFR), Candicorn (FR) | **AaronsAltAcc223**: Tilcayo (NFR), Sushi Penguin (MFR) |
-| 01:15 | **Gl1ch3d_St4r**: Reindeer Dragon (M) | **mxruth01**: Sushi Penguin ×5 |
-| 01:15 | **krxadm3**: Crystal Egg ×18 | **ARI_ONFOXPAWS**: Ride-A-Pet Potion |
+| 01:26 | **elproXD_7v7**: Chihuahua ×5 | **traashaq**: Ride-A-Pet Potion |
+| 01:26 | **elproXD_7v7**: Chihuahua ×9 | **traashaq**: Fly-A-Pet Potion |
+| 01:26 | **doungkk**: Ride-A-Pet Potion ×2 | **Keith_goned**: Neon White Skateboard |
+| 01:26 | **GrindAccount_N1**: Balloon Unicorn (FR), Balloon Unicorn | **DALZIM06**: Frost Dragon (FR), Jester Dragon (NR) |
+| 01:26 | **kittycutecat11130**: Crow (FR) | **GrindAccount_N1**: Strawberry Hatchlings ×16 |
+| 01:26 | **porotacota28**: Strawberry Hatchlings (FR) | **zpance**: Giant Anteater (FR) |
+| 01:26 | **rainthatxx**: Moose Calf (MFR), Turtle (FR), Ride-A-Pet Potion | **LilithCGEye**: Owlbear (MFR) |
+| 01:26 | **nucIearseasonss**: Robo Dog (MFR) | **Starlight_ZolsGirl**: Tri-horned Treehopper ×2, Golden Lettuce |
+| 01:26 | **bobesponjabeio**: Arctic Reindeer (NFR), Candyfloss Chick (FR), Candicorn, German Shepherd (MR) | **purepurinbun**: Crow (FR) |
+| 01:26 | **DeathEl14s**: Ride-A-Pet Potion | **Guuciigigi**: Amethyst Skies Mega Neon Paint |
+| 01:26 | **rostyslavpro666**: Hooray ×4 | **Jasmingil00**: Ride-A-Pet Potion |
+| 01:26 | **DestroyWithLove0**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×4 | **LalayS2z**: Elephant (FR) |
+| 01:26 | **wirtlxv**: Goldfish (MR) | **tulipa100000**: Tealwood Monster (M), Stygian Owl (M), Violet Friend (M), Ride-A-Pet Potion |
+| 01:26 | **meggy_192**: Jester Dragon (NFR) | **Aikoluuv**: Clockwork Mouse (M), Teddy Bear Friend (M), Donkey (M), Zebra (M), Ocelot (M), Shiba Inu (M), Cat (N), Possum (N), Irish Setter (N), Black Tiger (N), Milk Choccybunny (N), Mexican Wolf (N), Strawberry Shortcake Ducky (N), Waffle Wyrm (N), Diamond Dragon (N), Dragon (N), Fennec Fox (MFR), Blue Butterfly (MFR) |
+| 01:26 | **Qeendou**: Shark Puppy (MFR) | **bypalmas**: Kelp Captain (MFR), Sakura Spirit (MFR), Unicorn Horn |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
