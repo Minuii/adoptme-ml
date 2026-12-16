@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 19:11 UTC by the scrape workflow._
+_Updated 2026-12-16 19:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 19:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 84,724 | 2026-12-16T19:11 |
-| elve | 36 | 97,810 | 2026-12-16T19:10 |
+| amvgg | 36 | 84,902 | 2026-12-16T19:15 |
+| elve | 36 | 97,851 | 2026-12-16T19:16 |
 
-## AMVGG completed trades: 174,388 total
+## AMVGG completed trades: 174,417 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 3,330 |
+| 2026-12-16 | 3,359 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 19:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:06 | **pwuppyruff**: Haetae (R), Rainbow Maker | **karamelka486**: Parrot (FR) |
-| 19:06 | **Rinusik_2007**: Crow (FR), Alley Cat, Dango Penguins, Llama, Vanilla Penguin, Goldhorn (R), Bunny Swirl, Maine Coon, Spring Bunny Hood, Chocolate Chip Bat Dragon Backpack, Gingerbread Reindeer | **rockdisdei097**: Parrot (FR) |
-| 19:06 | **lamako1999**: Fly-A-Pet Potion ×5 | **Ilovedarya35**: Ride-A-Pet Potion ×9 |
-| 19:06 | **sleepy_s0ren**: Cabbit (MFR) ×2, Turtle (NR) | **pranavsen**: Arctic Reindeer (FR) ×16 |
-| 19:06 | **Islaxluca**: Catte ×3 | **Ilovebennetsd1c**: Ride-A-Pet Potion ×2 |
-| 19:06 | **C0PHYAK**: Kangaroo (NFR), Fly-A-Pet Potion | **oooooo_12456748**: Kangaroo (FR) ×2 |
-| 19:06 | **rrixxxee**: Strawberry Hatchlings, Ice Cream Cone Hat | **Vip47159**: Arctic Fox (R), Field Mouse (R) |
-| 19:06 | **meowwweweww**: Candicorn, Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **Kvas_028473**: Pig (R), Jellyfish |
-| 19:06 | **Catnio0**: Fairy Bat Dragon (FR), Fairy Bat Dragon | **prorabik_krytou**: Monkey King |
-| 19:06 | **cvrrupttq**: Frost Dragon Collar | **bea_altx1**: Arctic Reindeer (FR) |
-| 19:06 | **bananasgirlllx**: Retired Egg ×18 | **Shamie_cool12**: Cattuccino |
-| 19:06 | **yy12yy09**: Harp Seal (MR), Siamese Cat (R) | **botoxedbody**: Goose (FR), Fly-A-Pet Potion |
-| 19:06 | **YoLuluBriarblox2**: Reindeer Stroller, Santa Throne, Crystal Egg ×3, Chihuahua ×2 | **gggpppgggppp1**: Ride-A-Pet Potion |
-| 19:06 | **ZAYZAY66Y1**: Grim Dragon (FR), King Bee (NFR), Diamond Unicorn (NFR), Hawk (NFR), Pet Handler Pro Certificate, Guardian Lion (R), Alicorn (NR) | **shadow23xd_YT**: Jekyll Hydra (R) |
-| 19:06 | **hartwell1312**: Grim Dragon (FR) | **edgarsroblox2013**: Strawberry Hatchlings, Spring Bunny Hood |
+| 19:15 | **agyhxttrxp3**: Caterpillar | **headshotw0**: Ride-A-Pet Potion ×9 |
+| 19:15 | **prorabik_krytou**: Giraffe (FR), Matcha Cat | **clubeyes**: Sugar Glider (MFR), Cow (FR), Candyfloss Chick (FR) |
+| 19:15 | **Aslie_17**: Fly-A-Pet Potion ×3 | **Candron6**: Ride-A-Pet Potion ×6 |
+| 19:15 | **Crazy_Wolfien**: Chocolate Chip Bat Dragon (FR) ×4, Orchid Butterfly (FR), Turtle (FR) | **Cryptoscutiee**: Frost Dragon (FR) |
+| 19:15 | **userulikk**: Mr. Whiskerpips (MR), Eggnog Dog (MR), Harp Seal (N), Silverback Gorilla | **Nastymiopi**: Turtle (FR) |
+| 19:15 | **swaroff**: Fly-A-Pet Potion | **Candron6**: Ride-A-Pet Potion ×2 |
+| 19:15 | **prettypink123a**: Fly-A-Pet Potion | **Candron6**: Ride-A-Pet Potion ×2 |
+| 19:15 | **2022birthdaypwsadm**: Giraffe (NFR), Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR) | **mgodson6**: Balloon Unicorn (NFR), Sugar Glider (MFR) |
+| 19:15 | **Anormalkat0**: Yeti (NR) | **qwpxxx0**: Kitty Biscuit ×4 |
+| 19:15 | **manon_meretreal**: Alpaca (FR) | **lizzy_th3phenomena**: Haetyphoon (MFR) |
+| 19:15 | **BigNaiLaure**: Tuxedo Cat (MFR), Pretty Pony (MFR), Chocolate Dutch Guinea Pig (MFR), Frostbite Cub (MFR) ×2 | **Lapiseroch2**: Ring-Tailed Lemur (MFR) |
+| 19:15 | **XAxelX88**: Kiwi (MFR), Harp Seal (MFR) | **kroko182**: Tortoiseshell Guinea Pig (NFR) |
+| 19:15 | **nightgamerz101**: Royal Palace Spaniel, Black Springer Spaniel | **BigNaiLaure**: Pink Betta Fish ×4 |
+| 19:15 | **J0S3PH_2006**: Scarecrow Cat | **melontcrts**: Snowshoe Hare ×3 |
+| 19:15 | **1kwxc**: Ride-A-Pet Potion | **HUGCAT89**: Snowshoe Hare ×11 |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
