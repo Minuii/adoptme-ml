@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 22:31 UTC by the scrape workflow._
+_Updated 2026-12-16 22:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 22:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 91,435 | 2026-12-16T22:30 |
-| elve | 36 | 105,920 | 2026-12-16T22:31 |
+| amvgg | 36 | 91,750 | 2026-12-16T22:40 |
+| elve | 36 | 106,403 | 2026-12-16T22:40 |
 
-## AMVGG completed trades: 175,142 total
+## AMVGG completed trades: 175,174 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 4,084 |
+| 2026-12-16 | 4,116 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 22:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:30 | **zqwuhl**: Ride-A-Pet Potion ×11 | **mayawnni**: Pig (FR), Gingerbread Reindeer |
-| 22:30 | **lujustIu**: Crow, Turtle (FR), Ketchup and Mustard Jetpack, Diamond Hummingbird (FR), Owl | **AutoHasRisen**: Giraffe (FR) |
-| 22:30 | **CheeseThePug2**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Aiires**: Snowshoe Hare (M) |
-| 22:30 | **Pancakes7240**: Sugar Glider (FR), Canadian Goose (N) | **Thatscute18**: Groundhog (NR), Irish Water Spaniel (R), Spring Bunny Hood ×2 |
-| 22:30 | **M1n3_4everrrr**: Ride-A-Pet Potion | **tulipa100000**: Badger (M), Glyptodon Ducky (M) |
-| 22:30 | **tulipa100000**: Irish Setter (M), Forest Sprite (M) | **M1n3_4everrrr**: Ride-A-Pet Potion |
-| 22:30 | **Waiti1ng**: Goat (MFR), Haetyphoon (MR), Haetyphoon (N) ×3, Kitty Bat (MFR) | **ROSHEN_4568**: Fairy Bat Dragon (MFR) |
-| 22:30 | **2rigolo2**: Ballet Swan (MFR) ×2 | **Cursed_FraXen**: Frostbite Bear (MFR) |
-| 22:30 | **vxainn**: Cabbit (MFR), French Bulldog (MFR), Elephant (R), Ice Cream Cone Hat, Ride-A-Pet Potion ×5 | **Rarajajarara**: Alpaca (MFR) |
-| 22:30 | **LUCATRY12343**: Reindeer Dragon ×2 | **skydadchase_11**: Paint Sealer ×9 |
-| 22:30 | **iiWaterqxStarqz**: Ginger Cat (N), Princess Mare (M), Granny Wolf (M) | **PiesekTubson**: Ride-A-Pet Potion |
-| 22:30 | **yomoiki**: Ride-A-Pet Potion | **Skott165**: Dog (NFR) |
-| 22:30 | **cowlol898**: Frost Phoenix | **lapotaxie_ECM**: Boohoo, Ride-A-Pet Potion, Orbweaver Glider |
-| 22:30 | **glumxpollo**: Moose Calf ×3, Tiny Wings, Ride-A-Pet Potion, Fly-A-Pet Potion | **NotSweatyOnion**: Candicorn (FR) |
-| 22:30 | **Diva_231285**: Dango Penguins (N) | **ShadepyHyper2199043**: S'mores Raccoon (N), French Bulldog |
+| 22:36 | **3bod0_8**: Elephant (FR), Fly-A-Pet Potion ×2 | **yyllusion**: Flamingo (FR), Pink Butterfly Wings |
+| 22:36 | **Z1j44**: Fly-A-Pet Potion, Aviator Hat | **Manggo_Pie40**: Reindeer Dragon ×18 |
+| 22:36 | **xMateoX2009XproX**: Cabbit (MFR), Pet Handler Pro Certificate, Propeller Hat, Unicorn, Kitty Biscuit | **esabella0_o**: Alpaca (NFR), Cabbit (NFR) ×2, Cabbit (FR) |
+| 22:36 | **iliveinbacontown**: Golden Lettuce ×4 | **Kalogeras4lif35**: Strawberry Hatchlings (FR) |
+| 22:36 | **Adorbsxste1la**: Vampire Dragon ×2, Brachiosaurus (M), Hummingbird (N), Pretty Pony, Mr. Whiskerpips | **Diro1489**: Ghost Dog (MFR) |
+| 22:36 | **Kkgirl2259**: Fallow Deer (FR), Hare (N) | **TMDung20**: Strawberry Hatchlings ×2 |
+| 22:36 | **crawlyskin**: Axolotl (FR), Cattuccino, Lynx, Irish Elk | **Ivanzolochevsky7**: Ride-A-Pet Potion ×2 |
+| 22:36 | **Harp_seaaal**: Forest Sprite (R), Baku (R), Diamond Griffin | **Ivanzolochevsky7**: Ride-A-Pet Potion |
+| 22:36 | **rubyluisa25**: Chameleon (R), Frozen Penguin (N), Black-Footed Ferret (N) | **Ivanzolochevsky7**: Ride-A-Pet Potion |
+| 22:36 | **MakaylaReed07**: Reindeer Dragon ×18 | **crawlyskin**: Ride-A-Pet Potion ×2 |
+| 22:36 | **Cutepatate088**: Goose (FR), Turtle (FR), Toaster Hat, Santa Hat, Cotton Candy Hat | **hukiss_i**: Matcha Cat (MFR) |
+| 22:36 | **Hello_Kitty20932**: Candicorn (R) | **Miancatgameplaylol**: Elephant (R) |
+| 22:36 | **96uwuarroZ**: Ring-Tailed Lemur (NR), Munchkin Cat (R), Spring Bunny Hood | **Mawtcha4lifee**: Tree Kangaroo (MFR) |
+| 22:36 | **Ashdorae**: Corgi ×9 | **Parisrainbow1234**: Snowshoe Hare |
+| 22:36 | **rikialt_1234**: Crystal Egg ×18 | **skibidimarzenkauwu**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
