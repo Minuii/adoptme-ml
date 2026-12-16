@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 10:46 UTC by the scrape workflow._
+_Updated 2026-12-16 10:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 10:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 68,216 | 2026-12-16T10:46 |
-| elve | 36 | 78,292 | 2026-12-16T10:46 |
+| amvgg | 36 | 68,496 | 2026-12-16T10:56 |
+| elve | 36 | 78,783 | 2026-12-16T10:55 |
 
-## AMVGG completed trades: 172,512 total
+## AMVGG completed trades: 172,563 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 1,454 |
+| 2026-12-16 | 1,505 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 10:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:46 | **wldyd_6**: Strawberry Shortcake Bat Dragon (FR), Llamalush Purse Pet | **avlxdk**: Pig (FR), Swan (NFR), Aussie Egg, Spring Bunny Hood, Guardian Lion (NR), Meerkat, Fly-A-Pet Potion ×2 |
-| 10:46 | **Random_AItx**: Arctic Fox (R) | **weru_2109**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 |
-| 10:40 | **BuenosDias1111**: Peppermint Penguin (R) | **datdjmtadatem**: Cow |
-| 10:40 | **Giodg2006**: Kangaroo (FR), Golden Lettuce | **direyeva2013**: 2022 Birthday Cake |
-| 10:40 | **Paisley50AriaQuestTV**: Turtle (FR) ×2, Elephant (R), Spring Bunny Hood, Fly-A-Pet Potion | **gamingwithfika2019**: Hedgehog (FR) |
-| 10:40 | **Alexmimi_777**: Munchkin Cat | **Cvirrsy**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 |
-| 10:40 | **Jast2Monika**: Mrs. Whiskerpips (N), Mr. Whiskerpips, Nautilus | **Arine_Intp**: Ride-A-Pet Potion |
-| 10:40 | **rostyslavpro666**: Kangaroo (FR) | **Amvgg_Amvggg**: Ride-A-Pet Potion ×18 |
-| 10:40 | **johnmenard78**: Frost Dragon (FR), Evil Unicorn (FR) ×2, Orchid Butterfly, Blue Dog | **karamelka486**: Shadow Dragon (FR) |
-| 10:40 | **BarbieDaisy6**: Bat ×5, Bat (N), Bolt ×4, Black Tiger (N), Black Tiger, Blue Cat, Camel (M), Camel (MR) | **Itz_urmother4**: Fly-A-Pet Potion |
-| 10:40 | **123Itz_Charlotte**: Ride-A-Pet Potion | **blushbyelle**: Dragonfruit Fox |
-| 10:40 | **0Miss_Ellis0**: Pet Handler Pro Certificate | **remiiVax**: Reindeer Dragon (FR) |
-| 10:40 | **iamnoonetobehere**: Alley Cat (MR) | **Jillian_Clarice**: Candyfloss Chick (R), Shark Puppy (FR), Crocodile (R), Alley Cat (R) |
-| 10:40 | **iellyzavt**: Orchid Butterfly | **Isevyra**: Sugar Glider (R), Munchkin Cat (N), Slime (NR), Frost Fury (FR), Water Rabbit (NFR), Goat (R) |
-| 10:40 | **twy_lx**: Unicorn (NFR) | **the3reveng**: Ride-A-Pet Potion ×5 |
+| 10:56 | **reivcxza**: Dango Penguins, Harp Seal | **9zllmm**: Rain Boots |
+| 10:56 | **Strxberries_Vibez**: Sugar Glider, Glider, Rabbit Helicopter, Christmas Pudding Pup | **idontlikepeoplerah7**: Haetyphoon (MFR) |
+| 10:56 | **vincecarlthe1**: Pet Handler Pro Certificate ×4 | **Sirswagalishsus**: Fly-A-Pet Potion ×4 |
+| 10:56 | **sashakorol12340987**: Fly-A-Pet Potion | **vincecarlthe1**: Pet Handler Pro Certificate |
+| 10:56 | **WebWizardd**: Strawberry Hatchlings, Ride-A-Pet Potion ×3 | **CodmYbc_Kyanma**: Jester Dragon ×3 |
+| 10:56 | **ivrquiz**: Ride-A-Pet Potion ×2 | **werreriss0**: Fly-A-Pet Potion |
+| 10:56 | **Aipo26**: Ride-A-Pet Potion ×5 | **FilOip4**: Copycat |
+| 10:56 | **ItzKiaraWithIce**: Hedgehog (FR), Ride-A-Pet Potion | **Elsa_pharaoh**: Hedgehog |
+| 10:56 | **thesuperkid0**: Candicorn (R), Tilcayo (FR), Angel Wings, Castle Hermit Crab (MFR), Ranger Beaver (MR), Copycat, Spring Bunny Hood, Red Dutch Guinea Pig | **Turoiseplaysz**: Cryptid (FR) |
+| 10:56 | **DALZIM06**: Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (NFR), Arctic Fox (R), Irish Water Spaniel | **panconteso**: Owl (FR) |
+| 10:56 | **KakpapaloXaxaxa**: Crow (NFR) | **prorabik_krytou**: Hedgehog (FR), Cow (FR), Turtle (FR) ×6, Turtle (R) ×2, Turtle |
+| 10:56 | **iiOmqMagicFlareii**: Munchkin Cat (FR), Mongoose (NR), Fly-A-Pet Potion, Ride-A-Pet Potion | **LUVS3MELON**: Albino Monkey (FR) |
+| 10:56 | **diana08759**: African Wild Dog (FR), Giant Panda (FR), Alpaca (NFR), Strawberry Hatchlings, Goat (NFR), Ring-Tailed Lemur (N), Dodo (N) | **qkrbed**: African Wild Dog (NFR) |
+| 10:56 | **rasediva**: Pet Handler Pro Certificate ×9, Ride-A-Pet Potion ×8 | **llkkiop12345**: Turtle (FR) |
+| 10:56 | **traert4**: Onza (N), Mrs. Whiskerpips (N), Ocelot (N), Shih Tzu (N), Dog (NR) | **w0onlll**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
