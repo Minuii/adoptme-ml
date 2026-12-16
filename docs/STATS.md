@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 10:40 UTC by the scrape workflow._
+_Updated 2026-12-16 10:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 10:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 68,058 | 2026-12-16T10:40 |
-| elve | 36 | 78,262 | 2026-12-16T10:40 |
+| amvgg | 36 | 68,216 | 2026-12-16T10:46 |
+| elve | 36 | 78,292 | 2026-12-16T10:46 |
 
-## AMVGG completed trades: 172,510 total
+## AMVGG completed trades: 172,512 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 1,452 |
+| 2026-12-16 | 1,454 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,8 @@ _Updated 2026-12-16 10:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:46 | **wldyd_6**: Strawberry Shortcake Bat Dragon (FR), Llamalush Purse Pet | **avlxdk**: Pig (FR), Swan (NFR), Aussie Egg, Spring Bunny Hood, Guardian Lion (NR), Meerkat, Fly-A-Pet Potion ×2 |
+| 10:46 | **Random_AItx**: Arctic Fox (R) | **weru_2109**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 |
 | 10:40 | **BuenosDias1111**: Peppermint Penguin (R) | **datdjmtadatem**: Cow |
 | 10:40 | **Giodg2006**: Kangaroo (FR), Golden Lettuce | **direyeva2013**: 2022 Birthday Cake |
 | 10:40 | **Paisley50AriaQuestTV**: Turtle (FR) ×2, Elephant (R), Spring Bunny Hood, Fly-A-Pet Potion | **gamingwithfika2019**: Hedgehog (FR) |
@@ -52,8 +54,6 @@ _Updated 2026-12-16 10:40 UTC by the scrape workflow._
 | 10:40 | **iamnoonetobehere**: Alley Cat (MR) | **Jillian_Clarice**: Candyfloss Chick (R), Shark Puppy (FR), Crocodile (R), Alley Cat (R) |
 | 10:40 | **iellyzavt**: Orchid Butterfly | **Isevyra**: Sugar Glider (R), Munchkin Cat (N), Slime (NR), Frost Fury (FR), Water Rabbit (NFR), Goat (R) |
 | 10:40 | **twy_lx**: Unicorn (NFR) | **the3reveng**: Ride-A-Pet Potion ×5 |
-| 10:40 | **Aggr0berlin**: Red Panda Ducky (M), Red Squirrel (R), River Otter (N) | **KAKAXA456x**: Golden Chow-Chow |
-| 10:40 | **zznlix127**: Copycat, Pupcake (NR), Puffer Fish | **mushromsubstrate**: Strawberry Hatchlings |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
