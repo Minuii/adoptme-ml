@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 09:01 UTC by the scrape workflow._
+_Updated 2026-12-16 09:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 09:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 65,090 | 2026-12-16T09:00 |
-| elve | 36 | 74,462 | 2026-12-16T09:01 |
+| amvgg | 36 | 65,385 | 2026-12-16T09:11 |
+| elve | 36 | 74,962 | 2026-12-16T09:10 |
 
-## AMVGG completed trades: 172,285 total
+## AMVGG completed trades: 172,301 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 1,227 |
+| 2026-12-16 | 1,243 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 09:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:00 | **antilucqa**: Glacier Kitsune (F), Strawberry Hatchlings, Tiny Wings | **straubewri**: Fallow Deer (NFR) |
-| 08:55 | **lolik1354lo**: Ride-A-Pet Potion | **Duskberrr**: Reindeer Dragon ×8 |
-| 08:55 | **killerman_xd1**: Reindeer Dragon ×9 | **nona200986**: Ride-A-Pet Potion |
-| 08:55 | **Okeypo56**: Pet Handler Pro Certificate ×2, Unfortunate Eyelashes | **Sonya73p**: Groundhog |
-| 08:55 | **pe4enka457942**: Pig (FR) | **kakaroto200183**: Frost Fury (FR), Frost Fury (R) |
-| 08:55 | **jobekeon**: Robin (NR), Kid Goat (M), Bali Starling (N), Garden Snake (NF) | **erynne_me**: Ride-A-Pet Potion ×2 |
-| 08:55 | **BarbieDaisy6**: Dog (MR) ×2 | **Yvanille_hxvn**: Ride-A-Pet Potion |
-| 08:55 | **isabelle757683**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Alena_3007**: Kangaroo (FR) ×2 |
-| 08:55 | **diiv_iine**: Fly-A-Pet Potion | **crashoutmh**: Alicorn (M) |
-| 08:55 | **nosorog2oo7**: Mr. Whiskerpips (MFR), Mrs. Whiskerpips (M), Ezo Flying Squirrel (N), Strawberry Shortcake Bat Dragon Backpack, Fly-A-Pet Potion ×13, Mr. Whiskerpips (F) | **XAxelX88**: Strawberry Hatchlings (NFR) |
-| 08:55 | **LOL_173822**: Arctic Dusk Dragon (FR), Chimera (NR) | **UnStopDark**: Frost Fury (FR) |
-| 08:55 | **Lenchen115**: Mermicorn | **cealovesanimals123**: Scarebear (MFR), Pupcicle (MFR) |
-| 08:55 | **crystalzandria00**: Cryptid (FR), Goose, Sakura Spirit (NFR), Siamese Cat (R), Moonbeam Peacock (FR), Bush Elephant (FR), Zombie Buffalo (FR), Dango Penguins (MFR), Mushroom Friend (NFR), Jekyll Hydra (FR) | **AvaCometfish961**: Frost Dragon (FR) |
-| 08:55 | **vqnillau**: Owlbear | **Dazzling_hazel**: Field Mouse |
-| 08:55 | **oumwii**: Mini Pig (R), Jester Dragon (N) | **omg4ever242**: Happy Clam (MFR) |
+| 09:06 | **Halo_Alt33**: Ride-A-Pet Potion ×15, Fly-A-Pet Potion ×2 | **rostyslavpro666**: Kangaroo (FR) |
+| 09:06 | **ashleydumpVv**: Dragonfruit Fox | **itsmyalt_heh**: Ride-A-Pet Potion |
+| 09:06 | **adorxsean**: Christmas Pudding Pup (MFR), Christmas Pudding Pup, Wild Boar (NR) | **draxqulla**: Cow (R), Siamese Cat (FR) |
+| 09:06 | **22lockandglamour**: Matcha Cat, Pupcicle (NR), Ride-A-Pet Potion ×3 | **jejejrfdrdv**: Arctic Fox (R) |
+| 09:06 | **ChilicheeseONtopss**: Sea Slug (FR), Giant Anteater (R) | **Ka0ru_obr73**: Bush Elephant (FR) |
+| 09:06 | **gattitakawaii16**: Pink Cat Ear Headphones, Pink Heart Glasses, Back Taco, Cotton Candy Hat ×2, Ice Cream Heels | **HahaTigrica**: Zombie Wolf (N), Ride-A-Pet Potion |
+| 09:06 | **RoBin_So5**: Green-Chested Pheasant (MR) | **tired_ooflifenumb**: Strawberry Hatchlings |
+| 09:06 | **ryz2e**: Gingerbread Reindeer (NR), Jeff's Nametag, Frost Fury, Ride-A-Pet Potion | **jejejrfdrdv**: Strawberry Hatchlings |
+| 09:06 | **HahaTigrica**: Ride-A-Pet Potion ×7 | **Dr3mi4000**: Fly-A-Pet Potion ×4 |
+| 09:06 | **H08ni**: Ride-A-Pet Potion ×2 | **SheilaPlays12**: Skelicorn (M) |
+| 09:06 | **lovexpompompurin**: Black Scooter | **H08ni**: Ride-A-Pet Potion |
+| 09:06 | **coolsers28**: Siamese Cat (MFR) | **cherryyz2008**: Honey Badger (MFR), Alley Cat (MFR) |
+| 09:06 | **klenzyyy1**: Silverback Gorilla (MR) | **L_person21**: Candicorn (NFR), Ballet Swan (MFR) |
+| 09:06 | **Barthsimson2007**: Arctic Fox | **w46j62**: Ride-A-Pet Potion ×7 |
+| 09:06 | **FuryMoon29021**: Irish Water Spaniel | **Okeypo56**: Emperor Gorilla |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
