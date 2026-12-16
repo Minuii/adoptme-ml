@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 01:11 UTC by the scrape workflow._
+_Updated 2026-12-16 01:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 01:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 50,283 | 2026-12-16T01:11 |
-| elve | 36 | 57,118 | 2026-12-16T01:10 |
+| amvgg | 36 | 50,483 | 2026-12-16T01:15 |
+| elve | 36 | 57,151 | 2026-12-16T01:16 |
 
-## AMVGG completed trades: 171,228 total
+## AMVGG completed trades: 171,251 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 170 |
+| 2026-12-16 | 193 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 01:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:11 | **cowicutesy**: Chocolate Dutch Guinea Pig (N) | **jr26337**: Ice Cream Cone Hat |
-| 01:11 | **Iguwillneverno**: Alley Cat (MFR), Strawberry Shortcake Bat Dragon (R) | **purepurinbun**: Cryptid (FR) |
-| 01:11 | **PEARSPARAD1SE**: Glormy Leo (M), Toy Monkey (MFR), Polar Bear (MFR), Glormy Hound (MFR) | **JasperCJ161**: Sea Slug (MFR) |
-| 01:11 | **RICHBOYANGELO4**: Strawberry Tortle (FR) | **cazzy123abc**: Lava Dragon (NFR) |
-| 01:11 | **talilols**: Matcha Cat ×2, Border Collie (R), Santa Hat, Spring Bunny Hood, Harp Seal (N) | **Sankup928**: Strawberry Hatchlings (NFR) |
-| 01:11 | **syavcas**: Trapdoor Snail, Water Moon Bear, Bloodhound, Emperor Shrimp, Indian Leopard, Love Bird | **itsvaleriaotz**: Ride-A-Pet Potion |
-| 01:11 | **timmytime325**: Alpaca (R), Alpaca, Hot Doggo (R), Arctic Fox (FR) | **Chicken_Drumsticksss**: African Wild Dog (FR) |
-| 01:11 | **rrstockxadm**: Crystal Egg ×18 | **wjsjdgbdjdjf**: Ride-A-Pet Potion |
-| 01:11 | **lilliesautumn**: Cabbit, Moose Calf, Spring Bunny Feet, Cerberus | **Jollyfun213**: Goose |
-| 01:11 | **Iamabaconboilol**: Crystal Egg ×9 | **pilot_1x2x**: Burger Bear |
-| 01:11 | **vnsbrinaaa**: Ride-A-Pet Potion, Siamese Cat (FR) | **nariseaq**: Fairy Bat Dragon (FR) |
-| 01:11 | **caydenbell7**: Dodo, Yule Log Dog | **6evesvokhaha**: Fly-A-Pet Potion |
-| 01:11 | **hijodefrutaXdd9**: Priceless Shrimp Sticker | **melontcrts**: Retired Egg ×4 |
-| 01:11 | **yeetimaheadout7**: Rose Dragon (R), Dragonfruit Fox (R), Dragonfruit Fox | **Shynisocool**: Ice Cream Cone Hat |
-| 01:11 | **WhiteJackk4**: Cow | **xSaD_Zzx**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
+| 01:15 | **therealkaitlyngaming**: Retired Egg ×3 | **Foxyplayz828**: Patchy Bear |
+| 01:15 | **dojejebegsid**: Flaming Fox (MFR), Golden Penguin (MFR), Black Springer Spaniel (MFR) | **Luvxreg**: Shrew (MFR) |
+| 01:15 | **KGE1342**: Royal Mistletroll (R) | **zpance**: Strawberry Hatchlings (FR) |
+| 01:15 | **syavcas**: Nebula Snake, Starhopper, Singularity Pisces, Toy Poodle, Ostrich | **itsvaleriaotz**: Ride-A-Pet Potion |
+| 01:15 | **Elwanizk**: Reindeer Dragon ×12 | **jirafa_amarillita**: Pet Handler Pro Certificate |
+| 01:15 | **abdoosaad**: Turtle (FR) | **KiKiALTaccount1**: Ermine (M), Peachick (M), Snow Leopard (M), Tanuki (M), Fossa (M), Undead Elk (M), Ring-Tailed Lemur |
+| 01:15 | **y_fluttershy**: Dodo (NFR) | **Elijahscrow**: Peacock (NR), Fly-A-Pet Potion |
+| 01:15 | **Rasmodi**: Strawberry Hatchlings, Ride-A-Pet Potion | **princess_pizzanice**: Shiver Wolf (M) |
+| 01:15 | **Annsjdnsnjs**: Crow (FR) | **TANSKlN**: Giant Panda (FR) |
+| 01:15 | **Alana2K201**: Werewolf (FR), Shiver Wolf (MFR), Spring Bunny Hood, Rose Dragon, Latte Kitsune, Pet Handler Pro Certificate ×2, Rhino (R), Sushi Penguin ×2 | **WhiteJackk4**: Goose (FR) |
+| 01:15 | **Bl0ssom_adoptme**: Evil Unicorn (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **YourBoySpekles**: Turtle (MFR) |
+| 01:15 | **Paipapaprapaa**: Red Dutch Guinea Pig (NR), Ride-A-Pet Potion | **ItssManguito**: Albino Monkey (FR) |
+| 01:15 | **NightfallbDRiftW1111**: Candyfloss Chick (NFR), Candicorn (FR) | **AaronsAltAcc223**: Tilcayo (NFR), Sushi Penguin (MFR) |
+| 01:15 | **Gl1ch3d_St4r**: Reindeer Dragon (M) | **mxruth01**: Sushi Penguin ×5 |
+| 01:15 | **krxadm3**: Crystal Egg ×18 | **ARI_ONFOXPAWS**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
