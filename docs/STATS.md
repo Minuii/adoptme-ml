@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 16:26 UTC by the scrape workflow._
+_Updated 2026-12-16 16:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 16:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 79,040 | 2026-12-16T16:26 |
-| elve | 36 | 90,921 | 2026-12-16T16:25 |
+| amvgg | 36 | 79,215 | 2026-12-16T16:30 |
+| elve | 36 | 90,939 | 2026-12-16T16:30 |
 
-## AMVGG completed trades: 173,684 total
+## AMVGG completed trades: 173,720 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 2,626 |
+| 2026-12-16 | 2,662 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 16:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:21 | **ytter10**: Fly-A-Pet Potion ×12 | **Ezra_2437**: Sheeeeep (NFR) |
-| 16:21 | **xqde1xalt3**: Kangaroo (FR), Arctic Fox (R) ×2 | **Lizabro228768**: Cow (FR) |
-| 16:21 | **ssaiito**: Ride-A-Pet Potion | **TurboUltra604**: Canadian Goose ×3 |
-| 16:21 | **EmmaShadowStream**: White Choccybunny ×4 | **ulianixx79**: Sandbox Island |
-| 16:21 | **Lizabro228768**: Cherry Blossom Hang Glider | **vcti05**: Fly-A-Pet Potion ×3 |
-| 16:21 | **OnlyZizzz**: Ice Cream Truck ×2, Royal Carriage, Ribcage Carriage ×2, Douglas, Hovercar, Hoverboard, Dino Truck | **mrtellephoneman**: Ride-A-Pet Potion ×3 |
-| 16:21 | **ZLATA_6468**: Fly-A-Pet Potion | **Lizabro228768**: Celebrity Mansion |
-| 16:21 | **yasyaok71**: Giraffe (FR) | **Amvgg_Amvggg**: Owl (FR), Parrot (FR) |
-| 16:21 | **Youmyrii**: Ride-A-Pet Potion | **bunnydolliezzx**: Crystal Egg ×18 |
-| 16:21 | **KOTNK_PYSHOKmeow**: Crocodile (FR), Fly-A-Pet Potion ×6 | **pesnyaups9**: Fairy Bat Dragon (FR) |
-| 16:21 | **oOJaime_ReyesOo**: Jester Dragon (N), Admin Abuse Egg | **vkav00**: Jester Dragon ×4 |
-| 16:21 | **loserr_blxssoms**: Mini Pig (FR), Goose (R), Sugar Glider (R), Cake Friend (NFR), Rain Cloud Hat, Strawberry Hatchlings ×3, Fly-A-Pet Potion | **Poumaxxing4**: Giant Panda (FR) |
-| 16:21 | **LalayS2z**: Tiny Wings | **chris_0z**: Ride-A-Pet Potion ×10 |
-| 16:21 | **DA_RealRio2**: Cow (FR), Mini Pig | **lucozadesportt**: Goose (FR), Alpaca (R) |
-| 16:21 | **Kkgirl2259**: Pig (NFR), Frost Fury (FR), Shark Puppy | **Lipa2023**: Strawberry Hatchlings (NFR) |
+| 16:30 | **gamingwithfika2019**: Mini Pig (FR), Pig (FR) | **dasharrrka**: Dalmatian (FR), Ride-A-Pet Potion ×3 |
+| 16:30 | **elvirasgh0ul**: Jester Dragon, Leopard Shark (N) | **leonsbrawlstarsa1**: Strawberry Hatchlings |
+| 16:30 | **Milechka_Pilmeshka**: Fly-A-Pet Potion, Ride-A-Pet Potion | **xluvvmel**: Puffin |
+| 16:30 | **mariyarabbit**: Goose (FR), Honey Badger (MFR) | **sungeunim**: Balloon Unicorn (FR) |
+| 16:30 | **caydenbell7**: Halloween White Ghost Dragon | **snowdrift18**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 16:30 | **SanemiHot**: Shark Puppy | **missdashalike2007**: Munchkin Cat, Ride-A-Pet Potion |
+| 16:30 | **maeleemoon**: Ride-A-Pet Potion | **Zxquiie**: Candyfloss Mega Neon Paint |
+| 16:30 | **tresh_blin12**: Lunar Tiger (N), Chihuahua, Pandaguin Glooptodog (N), Teddy Bear Friend, Gemstone Egg | **zeusito201**: Ride-A-Pet Potion |
+| 16:30 | **botoxedbody**: Orchid Butterfly (FR), Alpaca (NFR), Goose (NFR), Alpaca, Monkey King (FR), Fly-A-Pet Potion, Pet Handler Pro Certificate | **LvxlyCloudz**: Giraffe (FR) |
+| 16:30 | **TheLightKick**: Aestus (R) | **Zahrailla6**: Ride-A-Pet Potion ×2 |
+| 16:30 | **miwchrismotionless**: Reindeer Dragon (N) | **camilin656**: Sushi Penguin |
+| 16:30 | **LillyPax1**: Clockwork Mouse (N), Purrowl ×3, Reindeer Dragon, Chihuahua ×2, Pain au Chat, Rabbit (N) | **300PalitosFacheritos**: Chocolate Dutch Guinea Pig |
+| 16:30 | **Qoqolka**: Cheetah (MFR), Pretty Pony (MFR), Rain Cloud Hat, Spring Bunny Feet ×2, Rain Boots | **mellyhosten042782**: Aurora Fox (MFR) |
+| 16:30 | **human4691236**: Candicorn (FR), Unicorn (MFR), Ice Cream Cone Hat | **Angelbatista_me2**: Strawberry Shortcake Bat Dragon (FR) |
+| 16:30 | **vwxsmv**: Albino Monkey (MFR) | **Dinis30157**: Parrot (FR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
