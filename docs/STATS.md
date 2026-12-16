@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 18:46 UTC by the scrape workflow._
+_Updated 2026-12-16 18:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 18:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 83,870 | 2026-12-16T18:45 |
-| elve | 36 | 96,577 | 2026-12-16T18:46 |
+| amvgg | 36 | 84,181 | 2026-12-16T18:56 |
+| elve | 36 | 97,191 | 2026-12-16T18:55 |
 
-## AMVGG completed trades: 174,266 total
+## AMVGG completed trades: 174,296 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 3,208 |
+| 2026-12-16 | 3,238 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 18:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:45 | **dqaizyy**: Ride-A-Pet Potion ×2 | **Angelok160101**: Pet Handler Pro Certificate |
-| 18:45 | **iPullkz**: Hedgehog (R), Latte Kitsune (MFR), Strawberry Hatchlings | **akzoad**: African Wild Dog (FR) |
-| 18:45 | **TTZombeymaudado**: Ghost Bunny (R) | **apollon_adoptme**: Ghost Bunny, Crystal Egg ×2 |
-| 18:45 | **Lolaa_chn**: Turtle (FR) ×2, Kangaroo (FR), Lion (R), Albino Monkey, Glormy Leo (NR), Ninja Monkey (NR), Pig (FR), Fly-A-Pet Potion | **Lososik201**: African Wild Dog (FR) |
-| 18:45 | **Manggo_Pie40**: Sushi Penguin ×4 | **uqxiyeol**: Fly-A-Pet Potion ×2 |
-| 18:40 | **Franky12ii**: Jiggly Jerboa (M) | **k111oshi**: Clockwork Mouse (M) |
-| 18:40 | **Liza_shamsterr**: Fairy Bat Dragon (FR), Cow (FR), Pupcicle | **Goodnews2013**: Fairy Bat Dragon (NFR) |
-| 18:40 | **krytoutwix**: Celebrity Mansion | **tim3008timi**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 18:40 | **SkaterPlayzQueen2016**: Copycat (M), Munchkin Cat (M), Flaming Fox (MFR), Mermicorn (NFR), Unicorn Horn, Chocolate Dutch Guinea Pig (MR), Kangaroo (FR), Pumpkin Friend (MFR) | **Markopolisen9**: Cabbit (MFR) |
-| 18:40 | **Girlieisagirlnow**: Fairy Bat Dragon (FR) | **goodvibes_only211**: Munchkin Cat, Lion (FR), Polar Bear |
-| 18:40 | **padrushka_romashka**: Arctic Reindeer (FR), Turtle (FR), Jester Dragon (NR) | **bacon_bulgarin555**: Hare (MFR), Cow (FR), Ride-A-Pet Potion |
-| 18:40 | **benju_16**: Ezo Flying Squirrel ×18 | **TasyaW1nxy**: Ride-A-Pet Potion |
-| 18:40 | **poly0950**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Ilovedarya35**: Aussie Egg |
-| 18:36 | **cool_W0mAnnn**: Crocodile (FR), Pet Handler Pro Certificate ×2, Fly-A-Pet Potion, Ride-A-Pet Potion | **nastysa14888**: Flamingo (FR) |
-| 18:36 | **GrindAccount_N1**: Siamese Cat (M) | **The1AndOnlyClyde**: Strawberry Hatchlings (N), Silverback Gorilla (NFR), Turtle (NFR), Blue Dog (NFR), Owlbear (NFR) |
+| 18:51 | **Manggo_Pie40**: Sushi Penguin ×2 | **Hugchamb**: Fly-A-Pet Potion |
+| 18:51 | **sleepin9irl**: Alpaca (FR), Matcha Cat (R), Munchkin Cat (N), Harp Seal | **Enzo_Gamer12367**: Rainbow Maker |
+| 18:51 | **cadybug08**: Sushi Penguin (MFR), Mistletroll (M), Puffer Fish (MFR) | **alexandmartinareg**: Goose (R) |
+| 18:51 | **Phylantis**: Griffin | **Hekerin771**: Dragon's Castle |
+| 18:51 | **Phylantis**: Glormy Crab | **Hekerin771**: Safari Home |
+| 18:51 | **TheHeliosphan**: Strawberry Hatchlings (NFR), Goldhorn (MFR), Strawberry Hatchlings ×2 | **hartwell1312**: Jester Dragon (MFR) |
+| 18:51 | **Pandan_bambu56**: Unicorn Horn, Ride-A-Pet Potion ×4, Chihuahua (N) | **mariopad021**: Dango Penguins (MFR) |
+| 18:51 | **x3Snuggle_Bunnyx3**: Urban Egg ×2 | **sjskbdbsnsks**: Reindeer Dragon ×11 |
+| 18:51 | **x3Snuggle_Bunnyx3**: Frog (N) | **sjskbdbsnsks**: Reindeer Dragon ×9 |
+| 18:51 | **Aikoluuv**: Ride-A-Pet Potion, Granny Wolf (N), Orca (N) | **padrushka_romashka**: Blossom Snake (NR) |
+| 18:51 | **milasha_5557**: Caterpillar (MFR), Peppermint Penguin (NFR) | **Angi_2oo7**: Candyfloss Chick (MFR) |
+| 18:51 | **maxwertaq**: Unicorn (FR) | **holiwi12393**: Fly-A-Pet Potion |
+| 18:51 | **lovlie_dogs**: Dragonfruit Fox | **Adriana_Stitch**: Chocolate Dutch Guinea Pig |
+| 18:51 | **CMETANKA_H24**: Tiny Wings | **qwx0axx**: Toaster Hat |
+| 18:51 | **228Caesar_Zeppeli**: Fly-A-Pet Potion ×16 | **Fedukova777**: Peppermint Penguin (FR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
