@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 06:01 UTC by the scrape workflow._
+_Updated 2026-12-16 06:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 06:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 59,574 | 2026-12-16T06:00 |
-| elve | 36 | 67,681 | 2026-12-16T06:01 |
+| amvgg | 36 | 59,874 | 2026-12-16T06:11 |
+| elve | 36 | 68,217 | 2026-12-16T06:10 |
 
-## AMVGG completed trades: 171,890 total
+## AMVGG completed trades: 171,913 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 832 |
+| 2026-12-16 | 855 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 06:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:00 | **lorsprincessunicorn**: Cake Friend (M) | **firegrumpjaw**: Pupcicle, Burger Bear, Black Macaque, Burning Bunny, Cake Friend, Clementine Owl, Count Slothula, Clownfish, Chihuahua, Dire Wolf, Cold Cube, Frog, Flower Power Duckling, Happy Duckling, Grave Owl, Highland Cow, Peachick, Pink Betta Fish |
-| 06:00 | **lorsprincessunicorn**: Rainbow Maker, Pancake Stack | **Luvx_VXvu**: Flaming Fox (MFR), Llama (MFR) |
-| 06:00 | **lili270811**: Unicorn (NFR) | **clarence_ytytyt**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 06:00 | **rainthatxx**: Puffer Fish (MR), Unicorn (NFR) | **lili270811**: 2022 Birthday Cake |
-| 06:00 | **MrToy40**: Ballet Swan (MFR), Turtle (NFR), Candicorn (NFR) | **rooskii123**: Crow (FR) |
-| 06:00 | **XxxMila_xxx01**: Sugar Glider (FR), Arctic Fox (FR), Copycat, Ride-A-Pet Potion | **yuioedf**: Mini Pig (FR) |
-| 06:00 | **JaslynSalvatore**: Fairy Bat Dragon (FR), Frogspawn (MR), Caramelgeist (MR), Gold Tiara | **happi6483**: Monkey King (FR) |
-| 06:00 | **ZoomUYZoom073**: Ride-A-Pet Potion ×2 | **killerman_xd1**: Reindeer Dragon ×18 |
-| 06:00 | **Boiledfoott**: Albino Monkey (FR) ×2, Albino Monkey ×11, Silverback Gorilla (FR), Llama (FR) | **ammadOwO2**: Owl (FR) |
-| 06:00 | **bunniscope**: Dango Penguins (MFR), Dango Penguins (M) | **nehaplayz_yt4**: Vanilla Penguin (MFR), Unicorn Horn |
-| 06:00 | **SierraPlayzADM**: Chihuahua (N), Urban Egg | **adorable_rhian**: Fly-A-Pet Potion |
-| 06:00 | **LUISMATEO3112**: Fly-A-Pet Potion ×2 | **flower_1851**: Arctic Dusk Dragon, Ride-A-Pet Potion |
-| 06:00 | **angel2970**: Goose, Cow | **Yasaas13**: Rainbow Maker |
-| 06:00 | **mavissx_0**: Amethyst Skies Mega Neon Paint | **ItsPixieplayzz0**: Candyfloss Mega Neon Paint |
-| 06:00 | **Klim_mons**: Cow (FR) | **Sanster47**: Strawberry Hatchlings (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2, Kangaroo (FR) |
+| 06:11 | **Midnight_Playz7993**: Red Dutch Guinea Pig | **is_Hector**: Pet Handler Pro Certificate |
+| 06:11 | **corpidz**: Copycat (NFR), Momma Moose (M) | **xovernon**: Turtle (FR) |
+| 06:11 | **hiwhat043**: Mummy Spider (M), Gemstone Egg, Admin Abuse Egg, Thunderfisher | **cat_cheek158**: Ride-A-Pet Potion |
+| 06:11 | **JustinEthanL**: Reindeer Dragon ×10 | **SpxrkyGoobersYT**: Fly-A-Pet Potion |
+| 06:11 | **Giggles91714**: Rainbow Maker | **Foradopmetrades**: Cabbit, Cabbit (R), Ride-A-Pet Potion |
+| 06:11 | **Foradopmetrades**: Shark Puppy (MFR) | **TANSKlN**: Candicorn (MFR) |
+| 06:06 | **closethedoorbruh**: Fly-A-Pet Potion | **killerman_xd1**: Reindeer Dragon ×18 |
+| 06:06 | **XxSavageTitaniaxX**: Goose (R), Shark Puppy | **ljwempire777**: Siamese Cat (NFR) |
+| 06:06 | **Aubrey_Prism851**: Werewolf (R), Tuxedo Cat, Black Panther | **Minnieql**: Fly-A-Pet Potion ×7 |
+| 06:06 | **448cyn844**: Island Tarsier (M) | **Lucky_princses**: Ride-A-Pet Potion |
+| 06:06 | **hellooookgirl**: Karate Gorilla (MFR), Sprout Snail (MFR) | **eynar2014uwu**: Candyfloss Chick (FR) |
+| 06:06 | **merchanteastph**: Fly-A-Pet Potion | **Lizzosugai**: Rainbow Stroller |
+| 06:06 | **fyfybaby684**: Ladybug (NR) | **Mariee_store**: Ride-A-Pet Potion |
+| 06:06 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **beautifulgirlTj345**: Ride-A-Pet Potion |
+| 06:06 | **theking_56yt**: Pig (FR), Mermicorn (FR) | **beasty_boi256**: Hot Doggo (FR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
