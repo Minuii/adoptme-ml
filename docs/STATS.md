@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 18:41 UTC by the scrape workflow._
+_Updated 2026-12-16 18:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 18:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 83,693 | 2026-12-16T18:40 |
-| elve | 36 | 96,549 | 2026-12-16T18:40 |
+| amvgg | 36 | 83,870 | 2026-12-16T18:45 |
+| elve | 36 | 96,577 | 2026-12-16T18:46 |
 
-## AMVGG completed trades: 174,261 total
+## AMVGG completed trades: 174,266 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 3,203 |
+| 2026-12-16 | 3,208 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,11 @@ _Updated 2026-12-16 18:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 18:45 | **dqaizyy**: Ride-A-Pet Potion ×2 | **Angelok160101**: Pet Handler Pro Certificate |
+| 18:45 | **iPullkz**: Hedgehog (R), Latte Kitsune (MFR), Strawberry Hatchlings | **akzoad**: African Wild Dog (FR) |
+| 18:45 | **TTZombeymaudado**: Ghost Bunny (R) | **apollon_adoptme**: Ghost Bunny, Crystal Egg ×2 |
+| 18:45 | **Lolaa_chn**: Turtle (FR) ×2, Kangaroo (FR), Lion (R), Albino Monkey, Glormy Leo (NR), Ninja Monkey (NR), Pig (FR), Fly-A-Pet Potion | **Lososik201**: African Wild Dog (FR) |
+| 18:45 | **Manggo_Pie40**: Sushi Penguin ×4 | **uqxiyeol**: Fly-A-Pet Potion ×2 |
 | 18:40 | **Franky12ii**: Jiggly Jerboa (M) | **k111oshi**: Clockwork Mouse (M) |
 | 18:40 | **Liza_shamsterr**: Fairy Bat Dragon (FR), Cow (FR), Pupcicle | **Goodnews2013**: Fairy Bat Dragon (NFR) |
 | 18:40 | **krytoutwix**: Celebrity Mansion | **tim3008timi**: Ride-A-Pet Potion, Fly-A-Pet Potion |
@@ -49,11 +54,6 @@ _Updated 2026-12-16 18:41 UTC by the scrape workflow._
 | 18:40 | **poly0950**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Ilovedarya35**: Aussie Egg |
 | 18:36 | **cool_W0mAnnn**: Crocodile (FR), Pet Handler Pro Certificate ×2, Fly-A-Pet Potion, Ride-A-Pet Potion | **nastysa14888**: Flamingo (FR) |
 | 18:36 | **GrindAccount_N1**: Siamese Cat (M) | **The1AndOnlyClyde**: Strawberry Hatchlings (N), Silverback Gorilla (NFR), Turtle (NFR), Blue Dog (NFR), Owlbear (NFR) |
-| 18:36 | **trapledy31**: Emu (N) | **tigersx_o**: Ride-A-Pet Potion |
-| 18:36 | **Laktozik1**: Easter 2020 Egg | **7ckyy**: Ride-A-Pet Potion |
-| 18:36 | **Nikito4ka_mm2**: Turtle (FR) | **prun_es**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×8 |
-| 18:36 | **purpleshimmerstars**: Pain au Chat | **sologatos16**: Chihuahua |
-| 18:36 | **Jztrfhvj**: Wild Boar | **vivvlly**: Silverback Gorilla (FR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
