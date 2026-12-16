@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 01:56 UTC by the scrape workflow._
+_Updated 2026-12-16 02:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 01:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 51,809 | 2026-12-16T01:55 |
-| elve | 36 | 58,646 | 2026-12-16T01:55 |
+| amvgg | 36 | 51,959 | 2026-12-16T02:00 |
+| elve | 36 | 58,681 | 2026-12-16T02:01 |
 
-## AMVGG completed trades: 171,348 total
+## AMVGG completed trades: 171,351 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 290 |
+| 2026-12-16 | 293 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,9 @@ _Updated 2026-12-16 01:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:00 | **bvnniidollz**: Dango Penguins (MFR), Great Pyrenees (MFR) | **iinouekin**: Strawberry Shortcake Bat Dragon (R) |
+| 02:00 | **PrinPrinPeach**: Paint Sealer ×3 | **theex0ticbutterz**: S'mores Stroller |
+| 02:00 | **123Itz_Charlotte**: Dragonfruit Fox (N), Ride-A-Pet Potion | **1mpactOO**: Chocolate Dutch Guinea Pig (N) |
 | 01:55 | **lockefoo**: Turtle (FR) ×9, Peppermint Penguin (FR) | **2000sidol**: Frost Dragon |
 | 01:55 | **123Itz_Charlotte**: Ride-A-Pet Potion | **Shynisocool**: Dragonfruit Fox |
 | 01:55 | **milkixis1**: Mochi Meow, Golden Unicorn, Diamond Mahi Mahi, Purrowl ×2, Fire Stallion, Classic Trade Stand, Onza | **jahvair101**: Ride-A-Pet Potion |
@@ -51,9 +54,6 @@ _Updated 2026-12-16 01:56 UTC by the scrape workflow._
 | 01:55 | **Theonewhoatethebad**: Albino Bat (MFR) | **candicorn24hrs**: Strawberry Hatchlings |
 | 01:55 | **zrxsgz**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
 | 01:55 | **Sofiagirsel_unu**: Christmas Pudding Pup, Moose Calf | **loviato**: Hooray (M) |
-| 01:55 | **Kaamyxa**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
-| 01:55 | **ponkio135**: Hare (MFR) | **PEARSPARAD1SE**: Astronaut Gorilla (MFR), Diamond Ladybug (MFR) |
-| 01:55 | **colicfo**: Strawberry Hatchlings, Strawberry Hatchlings (R), Frost Fury (FR), Dragonfly (NFR) | **Plauer_P**: Turtle (FR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
