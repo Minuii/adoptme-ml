@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 12:16 UTC by the scrape workflow._
+_Updated 2026-12-16 12:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 12:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 70,857 | 2026-12-16T12:15 |
-| elve | 36 | 81,313 | 2026-12-16T12:16 |
+| amvgg | 36 | 71,178 | 2026-12-16T12:25 |
+| elve | 36 | 81,828 | 2026-12-16T12:25 |
 
-## AMVGG completed trades: 172,738 total
+## AMVGG completed trades: 172,774 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 1,680 |
+| 2026-12-16 | 1,716 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 12:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:15 | **7mariam8aliy**: Turtle (FR), Ride-A-Pet Potion ×2 | **M1NKIY**: Mermicorn |
-| 12:15 | **blq31ovwz99vhg19**: Ezo Flying Squirrel (M) ×2 | **izz_me677**: Strawberry Hatchlings |
-| 12:15 | **Dlya_amvgg**: Alpaca (R), Pink Cat Ear Headphones, Pink Heart Glasses, Jeff's Nametag, Burger Boots | **obv1crocsinn**: Goose (R) |
-| 12:15 | **Zukosaysloveurself**: Ride-A-Pet Potion ×9, Matcha Cat | **traert4**: Tilcayo |
-| 12:15 | **LalayS2z**: Blue Dog (R) | **tw1nkle3788**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×2, Pet Handler Pro Certificate ×2 |
-| 12:15 | **Pepsi_Kjerring**: Copycat (MFR) | **yeetimaheadout7**: Chocolate Chip Bat Dragon (NFR) |
-| 12:15 | **salememitskiano**: White Chef Hat, Butter Knife, Gold Tiara, Human Feet Shoes, Dango Penguins, Reindeer Dragon | **okok6767676716**: Pancake Stack |
-| 12:15 | **510478**: Mini Pig (NFR), Rainbow Maker | **BloxburgcharIie**: Hedgehog (NFR) |
-| 12:15 | **cxXxgisellexX**: Chocolate Dutch Guinea Pig (MFR), Ice Cream Cone Hat, Strawberry Hatchlings | **kitsunepets**: Shark Puppy (NFR) |
-| 12:15 | **krak_20**: Queen Bee (NFR) | **YABROGHEE**: Ride-A-Pet Potion ×8 |
-| 12:15 | **stvrcasm**: Hot Doggo (MFR) | **joS2MASTER**: Chocolate Chip Bat Dragon (MFR) |
-| 12:15 | **UltttraHamsterGang**: Water Rabbit (MR) | **werreriss0**: Amami Rabbit (MFR) |
-| 12:15 | **lolguythe5**: Haetae (FR), Shrew (R), Tiny Wings, Ride-A-Pet Potion, Skelicorn (NR) | **elbel_707**: African Wild Dog (FR) |
-| 12:15 | **UltttraHamsterGang**: Binturong (MFR), Toaster Hat | **cat_2025641**: Unicorn Horn |
-| 12:15 | **Toshhmia9_9**: Jester Dragon (FR), Ride-A-Pet Potion ×4 | **mushromsubstrate**: Strawberry Hatchlings (FR) |
+| 12:25 | **Hello_Kitty20932**: Candyfloss Chick (R), Ride-A-Pet Potion ×2, Pancake Stack | **yourslouie**: Turtle (R) |
+| 12:25 | **investor818**: Cow (R) | **UwUmaks0v0**: Reindeer Dragon (M) ×9 |
+| 12:25 | **obv1mamasha**: Sushi Penguin, Kappakid | **izumii_yuna**: Ride-A-Pet Potion |
+| 12:25 | **NariMarryMee**: Musk Ox (MR), Shiba Inu (NR) | **Ingamay**: Pupcake (MFR) |
+| 12:25 | **lili270811**: Mecha R4BBIT (MFR), Tiny Wings, Rain Cloud Hat, Fly-A-Pet Potion | **DANIELLAASHTAR**: Royal Corgi (M) |
+| 12:25 | **yeetimaheadout7**: Copycat (MFR), Ice Cream Cone Hat | **frxzl1am**: Chocolate Chip Bat Dragon (FR) ×2, Chocolate Dutch Guinea Pig (M) |
+| 12:25 | **vlv_var1kiz1488868**: Burger Bun Hat | **rahma950l**: Mr. Whiskerpips |
+| 12:25 | **Zxquiie**: Squid | **Duskberrr**: Reindeer Dragon ×3 |
+| 12:25 | **Duskberrr**: Reindeer Dragon ×9 | **AlexeyS763**: Ride-A-Pet Potion |
+| 12:25 | **Doshi_Wtapkax**: Turtle (FR) | **Pepsi_Kjerring**: Kangaroo (FR), Fallow Deer (FR) |
+| 12:25 | **1mn0tcuteanymore1**: Gemstone Egg | **carlou245**: Retired Egg ×18 |
+| 12:25 | **Hollyricho1**: Bluebottle Fly ×18 | **p001torich**: Ride-A-Pet Potion |
+| 12:25 | **0FFNINEE**: Siamese Cat | **rbx_angel45**: Unicorn Horn, Pom Pom Lemming (N), Teddy Bear Friend (N) |
+| 12:25 | **meggy_192**: Jester Dragon (NFR) | **behwead**: Ranger Beaver, Happy Duckling, Albino Bat, Chipmunk, Tarsier, Sweetheart Rat, Feesh, Hippo, Leopard Cat, Goldfish, Longhorn Cow, Love Bird, Pudding Cat, Quokka, Gecko, Baku, Squid, Blue Betta Fish |
+| 12:25 | **smartes1230**: Caterpillar, Fly-A-Pet Potion | **Fracti0us**: Alley Cat (N), Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
