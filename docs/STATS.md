@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 21:41 UTC by the scrape workflow._
+_Updated 2026-12-16 21:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 21:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 89,771 | 2026-12-16T21:41 |
-| elve | 36 | 104,006 | 2026-12-16T21:40 |
+| amvgg | 36 | 89,926 | 2026-12-16T21:46 |
+| elve | 36 | 104,050 | 2026-12-16T21:46 |
 
-## AMVGG completed trades: 174,952 total
+## AMVGG completed trades: 174,963 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 3,894 |
+| 2026-12-16 | 3,905 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 21:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 21:46 | **kmbxjoq**: Mini Pig (FR), Irish Water Spaniel (R), Unicorn (N) | **starofthe555**: Dalmatian (FR) |
+| 21:46 | **AmezoraKitsune**: Pom Pom Lemming (M), Sandbox Island, Pet Handler Pro Certificate | **Christmas67026**: Cupid Dragon (R) |
+| 21:46 | **lxvelyy_xox**: Arctic Dusk Dragon, Jester Dragon, Swan, Zombie Wolf, Pink Cat Ear Headphones, Vanilla Penguin | **Clxntneau1**: Great Pyrenees (MR) |
+| 21:46 | **jinccs_7**: Ride-A-Pet Potion ×8 | **F4TTYMCP4TTYS**: Cupid Dragon (FR) |
+| 21:46 | **Coralmnm**: Ride-A-Pet Potion | **Arelysh_Idk**: Snowshoe Hare ×11 |
+| 21:46 | **FebarryAl**: Ride-A-Pet Potion ×2 | **teetehejej**: Biodome Home |
+| 21:46 | **GothicRaven3**: Groundhog (NR), Goose (FR), Mermicorn (FR), 2022 Birthday Party Hat, 2022 Birthday Cupcake Shoes, Toaster Hat | **Puresksxz**: African Wild Dog (FR) |
+| 21:46 | **zqwuhl**: Winged Horse, Cracked Egg | **penjieer**: Ride-A-Pet Potion |
+| 21:46 | **Skott165**: Crab (FR), Red Fox (R) | **KBAC_KOLA0**: Ride-A-Pet Potion |
+| 21:46 | **Unknown05150**: Fly-A-Pet Potion, Bready Necklace | **gator_Gus**: Admin Vision Wings, Admin Vision Glasses |
+| 21:46 | **Varenik_126735**: Malaysian Tapir, Nutcracker Squirrel, Borhyaena Gigantica, Leopard Cat, Dragonfly, Birthday Butterfly 2024, Halloween Blue Scorpion, Zeopod, Kelp Crewmate, Tawny Frogmouth, Basic Egg ×2 | **aleonio_ses**: Ride-A-Pet Potion |
 | 21:41 | **Ma_ngo15**: Sugar Glider (FR) | **mychemgeek**: Rain Cloud Hat, Ice Cream Cone Hat, Tiny Wings, Alley Cat |
 | 21:41 | **bluehours_22**: Ride-A-Pet Potion ×2 | **miqnawi111**: Pet Handler Pro Certificate |
 | 21:41 | **A1waysB0r3d**: Red Dutch Guinea Pig (MFR), Sushi Penguin (MFR), Panda (MFR), Tiny Wings | **cutesyyxharleyss**: Lion Cub (MFR) |
 | 21:41 | **Bre_Xxx1**: Ghostly Cat (MR) | **valentinaajuwu**: Clownfish (MR) |
-| 21:41 | **MegalozavrWarface**: Candicorn (NFR) | **zxuniooalt4**: Alley Cat (MFR) |
-| 21:41 | **Cheesepuffs_007**: Rainbow Maker, Harp Seal (MR), Rain Cloud Hat, Toaster Hat, Frost Fury (FR) | **Isevyra**: Alpaca (NFR), Pancake Stack |
-| 21:41 | **NomZixxx**: Turtle (FR) ×3, Dragonfruit Fox (MFR), Dango Penguins (MFR), Pig (FR) ×2, Ride-A-Pet Potion | **iblaci_1**: Giant Panda (FR) |
-| 21:41 | **carolzinhac2009**: Admin Vision Wings | **Wildflower_461**: Ride-A-Pet Potion |
-| 21:41 | **Ma_ngo15**: Cow (R), Turtle (FR) ×2, Candicorn (FR), Crocodile (R), Arctic Fox (FR), English Sheepdog (N), Fly-A-Pet Potion, Ride-A-Pet Potion | **silentscenes**: African Wild Dog (FR) |
-| 21:41 | **vxainn**: Candicorn (R), Ride-A-Pet Potion ×4 | **alwaysaspy07**: French Bulldog (MFR) |
-| 21:41 | **liln0ri**: Mochi Meow (NR), Golden Griffin | **melynagamer3**: Ride-A-Pet Potion |
-| 21:41 | **S4RASD1ARY**: Crow (NFR), Frost Dragon (NFR), Cryptid (NFR), Pig (R) | **gadoooooooooo**: Crow (MFR) |
-| 21:41 | **YoLuluBriarblox2**: Kitty Bat (R), Alicorn, Christmas Spirit, Fleur De Ice, Gemstone Egg, Peacock, Purrowl, Squid, Nutcracker Squirrel (R), Chihuahua (N), Puffer Fish ×2, Mexican Wolf (M), Thunderfisher (M), Cattuccino (N), Skelicorn, Royal Fairytale Egg, Evil Rock | **ikabackflip**: Strawberry Hatchlings |
-| 21:41 | **Hugchamb**: Ride-A-Pet Potion ×2 | **wqqwsu**: Ocean Egg ×4 |
-| 21:41 | **ItzKiaraWithIce**: Dalmatian (R), Ride-A-Pet Potion | **petroyzcv**: Dalmatian |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
