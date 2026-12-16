@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 01:31 UTC by the scrape workflow._
+_Updated 2026-12-16 01:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 01:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 51,036 | 2026-12-16T01:30 |
-| elve | 36 | 57,637 | 2026-12-16T01:30 |
+| amvgg | 36 | 51,362 | 2026-12-16T01:41 |
+| elve | 36 | 58,057 | 2026-12-16T01:40 |
 
-## AMVGG completed trades: 171,286 total
+## AMVGG completed trades: 171,316 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 228 |
+| 2026-12-16 | 258 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 01:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:30 | **Jeheon07**: Frost Dragon (NFR) | **PEARSPARAD1SE**: Dragonfruit Fox (MFR), Lion (MFR), Pig (MFR), Blue Dog (MFR), Glormy Hound (MFR) |
-| 01:30 | **irusik_rbx0**: Paint Sealer ×12 | **FlowerPower3033**: Ride-A-Pet Potion |
-| 01:30 | **krxadm3**: Crystal Egg ×18 | **Tradinginadoptme_673**: Ride-A-Pet Potion |
-| 01:30 | **thea1s**: Eco Brown Earth-Wizard Hat, Back Taco, Eaten Donut | **chepy21**: Ride-A-Pet Potion ×2 |
-| 01:30 | **Vavive128**: Crystal Egg ×18 | **zrxsgz**: Ride-A-Pet Potion |
-| 01:30 | **seiki094**: Gumball Caterpillar (MR), Hot Doggo (FR) | **snllrrn**: Cabbit (FR) |
-| 01:30 | **seiki094**: Hot Doggo (FR), Gumball Caterpillar (MR) | **snllrrn**: Cabbit (FR) |
-| 01:30 | **fa_yp**: Catte (M), Green Butterfly | **Dontrymeomm**: Momma Moose (M), Cattuccino (M), Catte (N), Spring Bunny Hood, Spring Bunny Feet |
-| 01:30 | **sveonghyeon**: Reindeer Dragon ×18 | **Haha123O_O2**: Ride-A-Pet Potion ×2 |
-| 01:30 | **AsianIceCold**: Cow Calf (MR) | **Itzz_Lizzy09**: Ride-A-Pet Potion ×7 |
-| 01:30 | **AutoHasRisen**: Strawberry Hatchlings ×3, Spring Bunny Hood, Strawberry Hatchlings (R) | **talilols**: Copycat (NR), Aurora Fox (NFR) |
-| 01:30 | **Anna_redwine224**: Pupcicle (M), Chihuahua (M) | **snowy90565**: Quokka (M) |
-| 01:26 | **elproXD_7v7**: Chihuahua ×5 | **traashaq**: Ride-A-Pet Potion |
-| 01:26 | **elproXD_7v7**: Chihuahua ×9 | **traashaq**: Fly-A-Pet Potion |
-| 01:26 | **doungkk**: Ride-A-Pet Potion ×2 | **Keith_goned**: Neon White Skateboard |
+| 01:41 | **sleepwound1820**: Robo Dog (R), Halloween Golden Mummy Cat, Zodiac Minion Chick (N) | **lowerbunny**: Fly-A-Pet Potion |
+| 01:41 | **Drxg0n_Slxsh**: Ride-A-Pet Potion | **Num1BakuDekushipper**: Admin Abuse Egg ×17 |
+| 01:41 | **bloodymedsss**: Peppermint Penguin (MFR) | **Ampuux**: Cow (MFR), Sushi Penguin (MFR), Panda (MFR), Flaming Fox (MFR), Harp Seal (MFR), Puffer Fish (MFR), Ram (MFR) |
+| 01:41 | **RileyforSure28**: Strawberry Hatchlings (FR) | **Xmadi101xX**: Pig (FR) |
+| 01:41 | **Birdee0264**: Reindeer Dragon | **Xmadi101xX**: Crystal Egg ×7 |
+| 01:41 | **colicfo**: Slime (N) | **iivadx**: Aussie Egg, Ride-A-Pet Potion |
+| 01:41 | **misakoyr**: Crystal Egg ×18 | **zrxsgz**: Candy Cane Snail |
+| 01:41 | **Ladyfreckles123**: Shark Puppy (R), Ride-A-Pet Potion | **VeroPro3568**: Crocodile |
+| 01:41 | **Rainbowbrown52**: Crocodile (FR), Shark Puppy | **YtAlondra123**: Fairy Bat Dragon (FR) |
+| 01:41 | **carolzinhac2009**: Alicorn (MFR) | **Tradinginadoptme_673**: Ride-A-Pet Potion ×4 |
+| 01:41 | **LinasPoortoRich**: Matcha Cat (N) | **NOBIIIEEE11**: Unicorn Horn |
+| 01:41 | **Islaxluca**: Moose Calf (MFR), Pet Handler Pro Certificate | **22veils**: Hare (MFR) |
+| 01:41 | **stasplay9074**: Dragonfruit Fox, Kiwi Kiwi ×2 | **Islaxluca**: Fly-A-Pet Potion |
+| 01:41 | **Islaxluca**: Vol. 2 Pets Plus Sticker Pack ×3 | **manuaxolotyorignl**: Reindeer Dragon ×4 |
+| 01:41 | **KazzuhaaAzz**: Caelum Cervi (MFR), Field Mouse (MFR), Ring-Tailed Lemur (MFR), Groundhog (MFR), Hare (MFR), Kookaburra (MFR) ×2, Majestic Pony (MFR), Diamond Hamster (MFR), Candy Hare (MFR), Royal Corgi (MFR), Chocolate Dutch Guinea Pig (MFR), Firefly (MFR), Kelp Captain (M) | **xNEWPERSPECTIVEx**: Diamond Butterfly (MFR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
