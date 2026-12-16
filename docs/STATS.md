@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 08:56 UTC by the scrape workflow._
+_Updated 2026-12-16 09:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 08:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 64,941 | 2026-12-16T08:55 |
-| elve | 36 | 74,419 | 2026-12-16T08:55 |
+| amvgg | 36 | 65,090 | 2026-12-16T09:00 |
+| elve | 36 | 74,462 | 2026-12-16T09:01 |
 
-## AMVGG completed trades: 172,284 total
+## AMVGG completed trades: 172,285 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 1,226 |
+| 2026-12-16 | 1,227 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,7 @@ _Updated 2026-12-16 08:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:00 | **antilucqa**: Glacier Kitsune (F), Strawberry Hatchlings, Tiny Wings | **straubewri**: Fallow Deer (NFR) |
 | 08:55 | **lolik1354lo**: Ride-A-Pet Potion | **Duskberrr**: Reindeer Dragon ×8 |
 | 08:55 | **killerman_xd1**: Reindeer Dragon ×9 | **nona200986**: Ride-A-Pet Potion |
 | 08:55 | **Okeypo56**: Pet Handler Pro Certificate ×2, Unfortunate Eyelashes | **Sonya73p**: Groundhog |
@@ -53,7 +54,6 @@ _Updated 2026-12-16 08:56 UTC by the scrape workflow._
 | 08:55 | **crystalzandria00**: Cryptid (FR), Goose, Sakura Spirit (NFR), Siamese Cat (R), Moonbeam Peacock (FR), Bush Elephant (FR), Zombie Buffalo (FR), Dango Penguins (MFR), Mushroom Friend (NFR), Jekyll Hydra (FR) | **AvaCometfish961**: Frost Dragon (FR) |
 | 08:55 | **vqnillau**: Owlbear | **Dazzling_hazel**: Field Mouse |
 | 08:55 | **oumwii**: Mini Pig (R), Jester Dragon (N) | **omg4ever242**: Happy Clam (MFR) |
-| 08:55 | **Jollyfun213**: Mini Pig (FR) ×2, Mini Pig (R), Goose (R), Cabbit | **Luck12346598**: Owl (FR), 2022 Birthday Cake, Onza (M) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
