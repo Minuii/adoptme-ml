@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 01:46 UTC by the scrape workflow._
+_Updated 2026-12-16 01:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 01:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 51,501 | 2026-12-16T01:45 |
-| elve | 36 | 58,111 | 2026-12-16T01:46 |
+| amvgg | 36 | 51,809 | 2026-12-16T01:55 |
+| elve | 36 | 58,646 | 2026-12-16T01:55 |
 
-## AMVGG completed trades: 171,316 total
+## AMVGG completed trades: 171,348 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 258 |
+| 2026-12-16 | 290 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 01:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:41 | **sleepwound1820**: Robo Dog (R), Halloween Golden Mummy Cat, Zodiac Minion Chick (N) | **lowerbunny**: Fly-A-Pet Potion |
-| 01:41 | **Drxg0n_Slxsh**: Ride-A-Pet Potion | **Num1BakuDekushipper**: Admin Abuse Egg ×17 |
-| 01:41 | **bloodymedsss**: Peppermint Penguin (MFR) | **Ampuux**: Cow (MFR), Sushi Penguin (MFR), Panda (MFR), Flaming Fox (MFR), Harp Seal (MFR), Puffer Fish (MFR), Ram (MFR) |
-| 01:41 | **RileyforSure28**: Strawberry Hatchlings (FR) | **Xmadi101xX**: Pig (FR) |
-| 01:41 | **Birdee0264**: Reindeer Dragon | **Xmadi101xX**: Crystal Egg ×7 |
-| 01:41 | **colicfo**: Slime (N) | **iivadx**: Aussie Egg, Ride-A-Pet Potion |
-| 01:41 | **misakoyr**: Crystal Egg ×18 | **zrxsgz**: Candy Cane Snail |
-| 01:41 | **Ladyfreckles123**: Shark Puppy (R), Ride-A-Pet Potion | **VeroPro3568**: Crocodile |
-| 01:41 | **Rainbowbrown52**: Crocodile (FR), Shark Puppy | **YtAlondra123**: Fairy Bat Dragon (FR) |
-| 01:41 | **carolzinhac2009**: Alicorn (MFR) | **Tradinginadoptme_673**: Ride-A-Pet Potion ×4 |
-| 01:41 | **LinasPoortoRich**: Matcha Cat (N) | **NOBIIIEEE11**: Unicorn Horn |
-| 01:41 | **Islaxluca**: Moose Calf (MFR), Pet Handler Pro Certificate | **22veils**: Hare (MFR) |
-| 01:41 | **stasplay9074**: Dragonfruit Fox, Kiwi Kiwi ×2 | **Islaxluca**: Fly-A-Pet Potion |
-| 01:41 | **Islaxluca**: Vol. 2 Pets Plus Sticker Pack ×3 | **manuaxolotyorignl**: Reindeer Dragon ×4 |
-| 01:41 | **KazzuhaaAzz**: Caelum Cervi (MFR), Field Mouse (MFR), Ring-Tailed Lemur (MFR), Groundhog (MFR), Hare (MFR), Kookaburra (MFR) ×2, Majestic Pony (MFR), Diamond Hamster (MFR), Candy Hare (MFR), Royal Corgi (MFR), Chocolate Dutch Guinea Pig (MFR), Firefly (MFR), Kelp Captain (M) | **xNEWPERSPECTIVEx**: Diamond Butterfly (MFR) |
+| 01:55 | **lockefoo**: Turtle (FR) ×9, Peppermint Penguin (FR) | **2000sidol**: Frost Dragon |
+| 01:55 | **123Itz_Charlotte**: Ride-A-Pet Potion | **Shynisocool**: Dragonfruit Fox |
+| 01:55 | **milkixis1**: Mochi Meow, Golden Unicorn, Diamond Mahi Mahi, Purrowl ×2, Fire Stallion, Classic Trade Stand, Onza | **jahvair101**: Ride-A-Pet Potion |
+| 01:55 | **SIMPita_DeJona**: Albino Bat (FR), Dragonfly | **jahvair101**: Ride-A-Pet Potion |
+| 01:55 | **lu_veekby**: Jellyfish (FR), Turtle (NFR), Jester Dragon | **INeverrCap**: Crocodile (FR), Turtle (FR), Candicorn (FR), Ride-A-Pet Potion ×7 |
+| 01:55 | **bypalmas**: Haetae (FR), Alpaca, Peppermint Penguin, Rose Dragon (FR) | **multicuenta_defran**: Bush Elephant (MFR) |
+| 01:55 | **gydrrur**: Ride-A-Pet Potion | **GirlKis_ser1**: Count Slothula, Shoebill |
+| 01:55 | **lquinn25x**: Alicorn | **irrisxo**: Reindeer Dragon ×2 |
+| 01:55 | **lquinn25x**: Golden Unicorn | **irrisxo**: Reindeer Dragon ×2 |
+| 01:55 | **Theonewhoatethebad**: Albino Bat (MFR) | **candicorn24hrs**: Strawberry Hatchlings |
+| 01:55 | **zrxsgz**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
+| 01:55 | **Sofiagirsel_unu**: Christmas Pudding Pup, Moose Calf | **loviato**: Hooray (M) |
+| 01:55 | **Kaamyxa**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
+| 01:55 | **ponkio135**: Hare (MFR) | **PEARSPARAD1SE**: Astronaut Gorilla (MFR), Diamond Ladybug (MFR) |
+| 01:55 | **colicfo**: Strawberry Hatchlings, Strawberry Hatchlings (R), Frost Fury (FR), Dragonfly (NFR) | **Plauer_P**: Turtle (FR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
