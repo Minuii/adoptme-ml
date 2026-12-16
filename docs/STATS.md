@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 22:56 UTC by the scrape workflow._
+_Updated 2026-12-16 23:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 22:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 92,262 | 2026-12-16T22:55 |
-| elve | 36 | 106,940 | 2026-12-16T22:55 |
+| amvgg | 36 | 92,435 | 2026-12-16T23:00 |
+| elve | 36 | 106,979 | 2026-12-16T23:01 |
 
-## AMVGG completed trades: 175,229 total
+## AMVGG completed trades: 175,245 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 4,171 |
+| 2026-12-16 | 4,187 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 22:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:55 | **LovelyAkanexdUwU**: Strawberry Clip, Strawberry Shortcake Bow, Picnic Basket, Police Cap, Grinder Hat | **Drxg0n_Slxsh**: Ride-A-Pet Potion ×2 |
-| 22:55 | **qlltm**: Candicorn (NFR) | **martins10530**: Goose |
-| 22:55 | **xaoichaanx**: Stray Cat Dragon, Purrowl, Huntsman Robin, Dragonfly, Otter (N), Snow Cloud Wings, Retired Egg, Endangered Egg ×4, Purple & Green Beads, Festive Light Crown | **GabzMDF**: Ride-A-Pet Potion |
-| 22:55 | **Lem0n_org**: Happy Clam (MFR), Fly-A-Pet Potion ×3 | **BigNaiLaure**: Yeti (MFR), Ram (MFR), Mule (MFR) |
-| 22:51 | **irishka6677**: Binturong (MR), Candicorn | **isi_nelly0**: Munchkin Cat (N) |
-| 22:51 | **snowdrift18**: Sloth (NFR) | **DemonPrincess1408**: Fly-A-Pet Potion |
-| 22:51 | **Enjin0209**: Strawberry Hatchlings (NFR), Strawberry Shortcake Bat Dragon (FR), Peppermint Penguin (FR) ×2, Frostbite Bear | **kitty031465**: Crow (FR) |
-| 22:51 | **Ruperto_1297**: Crystal Egg ×18 | **vSinscvvxum**: Ride-A-Pet Potion |
-| 22:51 | **Lingling111206**: Castle Hermit Crab (M), Pink Betta Fish (M), Hamster (MFR), Giant Anteater (FR), 2022 Birthday Confetti Cannon, Happy Clam | **By_millsjos**: Kookaburra (MFR) |
-| 22:51 | **rokise2011**: Chocolate Dutch Guinea Pig (MFR), Unicorn Horn, Kiwi (MFR), Dugong (M), Snowshoe Hare (M), Boohoo (M), Sandwich Hat, Chef Hat | **Luvx_VXvu**: Rainbow Maker |
-| 22:51 | **Qu33nDQCrimsonO19932**: Arctic Fox, Fly-A-Pet Potion | **unicorn59559**: Haetyphoon ×4 |
-| 22:51 | **no_name12345654321**: Gemstone Egg | **baby_brooke2007ban**: Chihuahua ×3 |
-| 22:51 | **exorstiionn**: Kangaroo (R) | **Sykkuno_Sariel**: Candicorn (R), Ride-A-Pet Potion |
-| 22:51 | **Dimitri23194**: Ride-A-Pet Potion | **Qu33nDQCrimsonO19932**: Reindeer Dragon ×9 |
-| 22:51 | **saturnslvy**: Fly-A-Pet Potion, Ride-A-Pet Potion | **yblxssomz**: Unfortunate Eyelashes, Cotton Candy Hat, Elf Hat |
+| 23:00 | **bffmade**: Pretty Pony (MFR) | **zqwuhl**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×2 |
+| 23:00 | **AbudyDestroyer**: Maine Coon (N) | **Sharpie_pies**: Cozy Mistletroll (N) |
+| 23:00 | **mateomylove0**: Dingo | **HYLT1199**: Yellow-Lipped Sea Krait |
+| 23:00 | **Pancakes12345678954**: Evil Unicorn (FR), Turtle (FR), Kangaroo (FR) ×2, Fly-A-Pet Potion ×2 | **Not_mymain930**: Parrot (FR) |
+| 23:00 | **Eva994494**: Matcha Cat | **fresas7261**: Christmas Pudding Pup (R) |
+| 23:00 | **Lem0n_org**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Hamster (R) | **soniks554**: Strawberry Shortcake Bat Dragon (FR) |
+| 23:00 | **beatsvic**: Caelum Cervi (MFR), Toy Monkey (MFR) | **4qvssz**: Crocodile (MFR) |
+| 23:00 | **Skott165**: Capricorn (FR), Cerberus (FR), Kitsune (R), Bee (FR), Maine Coon (R), Samoyed (NR) | **thunderzjn**: Fly-A-Pet Potion ×3 |
+| 23:00 | **Ashdorae**: Crystal Egg ×18 | **Gabrielle9058**: Ride-A-Pet Potion |
+| 23:00 | **notm4ddieee**: Pancake Stack | **roxceie**: Ride-A-Pet Potion ×2 |
+| 23:00 | **hipiggyya**: Balloon Unicorn (FR), Rainbow Maker, Cow (FR), Peppermint Penguin (FR), Munchkin Cat (NFR), Flamingo (FR), Lava Dragon (NFR) | **summerg6mes**: Goose (MFR) |
+| 23:00 | **loulabies**: Halo, Ice Cream Cone Hat | **Containeringranch**: Candicorn (NFR) |
+| 23:00 | **iuniblak0**: Strawberry Hatchlings | **nastiia_122**:  |
+| 23:00 | **soyumerescouse**: Sheepdog Ducky (N) ×2, Caramelgeist (N), Bobageist (N), Oakee Knight (N), Skunk (F), Trapdoor Snail, Mummy Spider (N), Pandaguin Glooptodog (N), Retired Egg ×8 | **SpinosaurusLover4Eva**: Fly-A-Pet Potion |
+| 23:00 | **ImInKissland**: Ride-A-Pet Potion ×3 | **Angelbatista_me2**: Chihuahua ×9 |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
