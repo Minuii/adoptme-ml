@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 15:16 UTC by the scrape workflow._
+_Updated 2026-12-16 15:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 15:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 76,606 | 2026-12-16T15:15 |
-| elve | 36 | 87,948 | 2026-12-16T15:16 |
+| amvgg | 36 | 76,970 | 2026-12-16T15:26 |
+| elve | 36 | 88,514 | 2026-12-16T15:25 |
 
-## AMVGG completed trades: 173,416 total
+## AMVGG completed trades: 173,458 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 2,358 |
+| 2026-12-16 | 2,400 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 15:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:15 | **nikitaloooll7**: Skunk, Chihuahua, Hooray, Scarecrow Cat, Tan Chow-Chow, Narwhal, Gumball Caterpillar | **Flo_tine**: Ride-A-Pet Potion |
-| 15:15 | **millesww777**: Ride-A-Pet Potion | **Ka0ru_obr73**: Thinking Hat |
-| 15:15 | **selimdiyikoyuh5**: Ezo Flying Squirrel (M) | **Ixc_hz**: Classic Trade Stand, Amethyst Skies Mega Neon Paint |
-| 15:15 | **elifanaekinci**: Octopus ×2 | **Loverliere4**: Chocolate Dutch Guinea Pig, Trapdoor Snail, Taco |
-| 15:15 | **BlusterKong321**: Alpaca (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×9 | **lumina2015**: Lava Dragon (MFR) |
-| 15:15 | **Ezra_2437**: Fly-A-Pet Potion, Ride-A-Pet Potion ×16, Ballet Swan | **lamako1999**: Sheeeeep (NFR) |
-| 15:15 | **Ezra_2437**: Albino Monkey (FR) | **Vica123bi**: Pet Handler Pro Certificate ×3, Ride-A-Pet Potion ×11 |
-| 15:15 | **nona200986**: Longhorn Cow (M) | **letsgaurrbro**: Fly-A-Pet Potion ×3 |
-| 15:15 | **Lucky_princses**: Chihuahua, Pain au Chat, Ginger Cat (N), Orca | **KETwowowowo**: Classic Trade Stand |
-| 15:15 | **leonel_teamB**: Fairy Bat Dragon (MFR), Bunny Swirl (M) | **bananita_ce2**: Crow, Black Springer Spaniel (MR) |
-| 15:15 | **lielbst**: Unicorn Horn, Blue Cat Ear Headphones, Flower Beret, Glamicorn Purse Pet, Chick Backpack, Bunny Ear Tiara, Pink Butterfly Wings, Chick Hat, Pink Hightops, Rainbow Maker, Bat Backpack | **MajikAlt2000**: Hedgehog |
-| 15:15 | **paldoalways34**: Crystal Egg ×18 | **HASHTAGbestSONG0**: Ride-A-Pet Potion |
-| 15:15 | **kurkuma757**: Latte Kitsune | **gggpppgggppp1**: Ride-A-Pet Potion ×2 |
-| 15:15 | **bacon092631**: Turtle (NFR), Turtle (FR), Kangaroo (NFR), Goose (R), Cabbit (FR), Mermicorn (R), Sugar Glider, Bush Elephant | **gimanhii**: Frost Dragon (FR) |
-| 15:15 | **Marilynbrandt662**: Cow (FR), Candicorn (NFR), Queen Bee (NFR), Giant Anteater, Cryptid (FR), Copycat (MFR) | **ElFanan_Asser**: Frost Dragon (FR) |
+| 15:26 | **darincha1595**: Fly-A-Pet Potion ×3 | **KGGO286**: Schoolhouse Home |
+| 15:26 | **battyxz1**: Ice Cream Heels, Snow Cloud Wings | **KOqin10**: Ride-A-Pet Potion |
+| 15:26 | **Luck12346598**: Hedgehog (FR), Dalmatian (NFR), Hot Doggo (R), Peppermint Penguin, Peppermint Penguin (NFR) | **dfsfsiofjisjigjierji**: Mini Pig (MFR) |
+| 15:26 | **lavamanos88**: Mummy Spider (M), Strawberry Hatchlings (R) | **ddwesiredmimi**: Strawberry Hatchlings (FR) |
+| 15:26 | **xDxvil777**: Frost Dragon (FR), Parrot (FR), Arctic Reindeer (FR), Cabbit (FR), Chocolate Dutch Guinea Pig (MR) | **Paedas7**: Shadow Dragon (FR) |
+| 15:26 | **Minature_Mouse**: Cattuccino (N) ×2 | **Gang1520**: Skelicorn (N), Stray Cat Dragon (N) |
+| 15:26 | **op_con0**: Evil Unicorn (FR), Turtle (FR), Fly-A-Pet Potion | **xMateoX2009XproX**: Unicorn (MFR) ×2, Unicorn Horn, Shark Puppy (FR) ×2, Pig (R), Arctic Fox (R) ×2, Lion Cub (FR), Cupid Dragon (R), Chicken (NR), French Bulldog (NR) |
+| 15:26 | **DaPashPash**: Reindeer Dragon ×14 | **I10q_VeC**: Mummy Spider (M), Pinkypillar (MR), Mouse (M) |
+| 15:26 | **human4691236**: Siamese Cat (R), Strawberry Hatchlings (R) | **decayedgrief**: Chocolate Chip Bat Dragon (FR) |
+| 15:26 | **rjjkljmopl**: Dalmatian (FR), Winged Tiger, Chocolate Chip Bat Dragon (R) | **Kaivox0**: Blazing Lion (FR) |
+| 15:26 | **vitya2785**: Bush Elephant (FR), Arctic Fox (FR) | **ZockerCelina_20**: Turtle (FR) |
+| 15:26 | **neversawyouu**: Dragonfruit Fox (MFR), Burger Bear (N), Moon Rabbit (NR) | **Tena_IsPeakfr**: Copycat (N), Copycat ×2 |
+| 15:26 | **xx_xxbummrr**: Snowshoe Hare (N) ×2 | **yourprettydeer**: Amethyst Skies Mega Neon Paint |
+| 15:26 | **Trumba95**: Turtle (NFR), Peppermint Penguin (R), Hot Doggo (FR), Fly-A-Pet Potion, Dodo, Sushi Penguin | **Home_Dome20**: Strawberry Shortcake Bat Dragon (NFR) |
+| 15:26 | **Home_Dome20**: Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion | **kiraaqqw**: Strawberry Shortcake Bat Dragon (NFR), Cow |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
