@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 02:56 UTC by the scrape workflow._
+_Updated 2026-12-16 03:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 02:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 53,777 | 2026-12-16T02:56 |
-| elve | 36 | 60,989 | 2026-12-16T02:55 |
+| amvgg | 36 | 53,940 | 2026-12-16T03:00 |
+| elve | 36 | 61,036 | 2026-12-16T03:01 |
 
-## AMVGG completed trades: 171,486 total
+## AMVGG completed trades: 171,492 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 428 |
+| 2026-12-16 | 434 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,12 @@ _Updated 2026-12-16 02:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:00 | **mamawibi6772**: Evil Unicorn (FR), Cow (FR) | **Annshdchh**: Ballet Swan (MFR) ×2 |
+| 03:00 | **Ira_20086**: Ride-A-Pet Potion | **mxruth01**: Crystal Egg ×18 |
+| 03:00 | **yourloversstaymyage3**: Goose (FR), Goose (R), Goose, Alpaca ×2 | **veloterw**: Owl (FR), Ride-A-Pet Potion |
+| 03:00 | **yourloversstaymyage3**: Goose (NR), Ice Cream Cone Hat | **joakhidk129**: Haetae (FR), Ride-A-Pet Potion |
+| 03:00 | **Abdulazizm_2011**: Candicorn (NFR) | **JOIKO_XHAN**: Strawberry Shortcake Bat Dragon (FR) |
+| 03:00 | **Magic_1234nya**: Ride-A-Pet Potion ×2 | **Qu33nDQCrimsonO19932**: Frost Phoenix |
 | 02:56 | **Gglecyl0**: Fly-A-Pet Potion ×3 | **Rin_It0sh1DM**: Unicorn (NFR) |
 | 02:56 | **abdoosaad**: Mini Pig, Elephant (FR) | **iamiisaaaa**: Kangaroo (FR), Candicorn (FR) ×2, Lion Cub (FR), Fallow Deer (R) |
 | 02:56 | **MilkaAa_uVuh**: Frostbite Bear | **miwchrismotionless**: Flash Weasel ×5 |
@@ -48,12 +54,6 @@ _Updated 2026-12-16 02:56 UTC by the scrape workflow._
 | 02:56 | **Godzishin030**: Corn Doggo, Ride-A-Pet Potion, Squid, Dragonfruit Fox, Chihuahua, Crystal Egg, Three Blind Mice | **KatieCat200937**: Jester Dragon (R) |
 | 02:56 | **Godzishin030**: Snowshoe Hare (N) ×2 | **ThatgirlAyano**: Harp Seal |
 | 02:56 | **Chenruanfu3**: Goose (FR), Alpaca, 2022 Birthday Cake, Toaster Hat, Tiny Wings, Fly-A-Pet Potion, Spring Bunny Feet, Ride-A-Pet Potion | **1Gi0n**: African Wild Dog |
-| 02:56 | **s8ushi**: Kitty Bat (MFR), Pupcake (MR), Swan (NFR), Panda (NFR), Panda (NR), Maine Coon (M) | **holdsheck008**: Cow (FR) |
-| 02:56 | **6qzeo**: Kangaroo (FR), Kangaroo, Mechapup (R), Royal Mistletroll | **adorxsean**: Christmas Pudding Pup (MFR) |
-| 02:56 | **CulturalPhiilistine**: Pet Handler Pro Certificate ×2, Fly-A-Pet Potion, Ride-A-Pet Potion ×6 | **elgato34681**: Strawberry Tortle |
-| 02:56 | **deathhrosee**: Silverback Gorilla (M) | **klenzyyy1**: Strawberry Shortcake Bat Dragon (FR), Albino Monkey (NFR), Rain Cloud Hat |
-| 02:56 | **obv1kylxx**: Flamingo (MFR), Alley Cat (MFR) | **candygirllover73**: Candyfloss Chick (MFR) |
-| 02:56 | **vmp1regrll**: Cryptid (R), Jekyll Hydra, Shark Puppy, Lion Cub, Many Mackerel (R), Spring Bunny Hood, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **GoldHoss**: Crow (FR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
