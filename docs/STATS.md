@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 18:56 UTC by the scrape workflow._
+_Updated 2026-12-16 19:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 18:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 84,181 | 2026-12-16T18:56 |
-| elve | 36 | 97,191 | 2026-12-16T18:55 |
+| amvgg | 36 | 84,363 | 2026-12-16T19:01 |
+| elve | 36 | 97,230 | 2026-12-16T19:01 |
 
-## AMVGG completed trades: 174,296 total
+## AMVGG completed trades: 174,333 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 3,238 |
+| 2026-12-16 | 3,275 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 18:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:51 | **Manggo_Pie40**: Sushi Penguin ×2 | **Hugchamb**: Fly-A-Pet Potion |
-| 18:51 | **sleepin9irl**: Alpaca (FR), Matcha Cat (R), Munchkin Cat (N), Harp Seal | **Enzo_Gamer12367**: Rainbow Maker |
-| 18:51 | **cadybug08**: Sushi Penguin (MFR), Mistletroll (M), Puffer Fish (MFR) | **alexandmartinareg**: Goose (R) |
-| 18:51 | **Phylantis**: Griffin | **Hekerin771**: Dragon's Castle |
-| 18:51 | **Phylantis**: Glormy Crab | **Hekerin771**: Safari Home |
-| 18:51 | **TheHeliosphan**: Strawberry Hatchlings (NFR), Goldhorn (MFR), Strawberry Hatchlings ×2 | **hartwell1312**: Jester Dragon (MFR) |
-| 18:51 | **Pandan_bambu56**: Unicorn Horn, Ride-A-Pet Potion ×4, Chihuahua (N) | **mariopad021**: Dango Penguins (MFR) |
-| 18:51 | **x3Snuggle_Bunnyx3**: Urban Egg ×2 | **sjskbdbsnsks**: Reindeer Dragon ×11 |
-| 18:51 | **x3Snuggle_Bunnyx3**: Frog (N) | **sjskbdbsnsks**: Reindeer Dragon ×9 |
-| 18:51 | **Aikoluuv**: Ride-A-Pet Potion, Granny Wolf (N), Orca (N) | **padrushka_romashka**: Blossom Snake (NR) |
-| 18:51 | **milasha_5557**: Caterpillar (MFR), Peppermint Penguin (NFR) | **Angi_2oo7**: Candyfloss Chick (MFR) |
-| 18:51 | **maxwertaq**: Unicorn (FR) | **holiwi12393**: Fly-A-Pet Potion |
-| 18:51 | **lovlie_dogs**: Dragonfruit Fox | **Adriana_Stitch**: Chocolate Dutch Guinea Pig |
-| 18:51 | **CMETANKA_H24**: Tiny Wings | **qwx0axx**: Toaster Hat |
-| 18:51 | **228Caesar_Zeppeli**: Fly-A-Pet Potion ×16 | **Fedukova777**: Peppermint Penguin (FR) |
+| 19:01 | **tyviull**: Unicorn, Snow Puma ×2, Beaver, Rabbit, Chocolate Labrador ×2, Puma ×2, Fennec Fox, Snow Cat, Cat | **Its_soulseekk**: Ride-A-Pet Potion |
+| 19:01 | **Roblox_Cool050**: Leopard Shark (M), Zombie Wolf (MFR), Strawberry Hatchlings, Chocolate Dutch Guinea Pig | **Lingling111206**: Siamese Cat (NR) |
+| 19:01 | **3eyoxl**: Parrot (FR) ×2 | **karamelka486**: Arctic Reindeer (FR) ×2, Evil Unicorn (FR) ×2, Siamese Cat (FR), Fly-A-Pet Potion |
+| 19:01 | **fly13b**: Crow (FR), Ride-A-Pet Potion | **GourdyYT**: Giant Panda (FR) |
+| 19:01 | **plenik233**: African Wild Dog (R) | **raizeen_vt**: Amethyst Penguin (R), Goose (FR), Ride-A-Pet Potion ×2 |
+| 19:01 | **kittymwwha**: Firefly | **Ldshadowleopard2**: Vol. 2 Pets Plus Sticker Pack |
+| 19:01 | **bebrochka8546**: Ride-A-Pet Potion | **jgfibcjjce5**: Kitsune (FR) |
+| 19:01 | **cpenk3211**: Swan (MFR) | **diupzp**: Cupid Dragon (NFR) |
+| 19:01 | **DragonClaw7314**: Bat Dragon (FR) | **disparadact**: Unicorn Horn, Sugar Glider (MFR), Cabbit (MFR) |
+| 19:01 | **paulamaganda11**: Fly-A-Pet Potion ×3, Snowshoe Hare ×3 | **eivylia**: Ride-A-Pet Potion ×6 |
+| 19:01 | **Rubylllllllb**: Mini Pig (R), Shark Puppy (FR), Canadian Goose (N) | **Pancakes7240**: Halo, Unicorn Horn, Munchkin Cat |
+| 19:01 | **glittercoveredcutie**: Candicorn (FR), Frostbite Bear, Golden Bone ×2 | **wellnmls**: Turtle (FR) |
+| 19:01 | **maxwertaq**: Frost Fury (FR) | **ZenaSuguru_Get0**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 19:01 | **ljwempire777**: Rainbow Maker ×3, Unicorn Horn ×3, Angel Wings, Toaster Hat, Shark Puppy, Chocolate Dutch Guinea Pig (MFR) | **Cinzsins**: Hot Doggo (MFR) |
+| 19:01 | **leacb2009**: Hot Doggo (R), Catte | **vampire2169**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
