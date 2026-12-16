@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 10:11 UTC by the scrape workflow._
+_Updated 2026-12-16 10:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 10:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 67,143 | 2026-12-16T10:11 |
-| elve | 36 | 77,102 | 2026-12-16T10:10 |
+| amvgg | 36 | 67,297 | 2026-12-16T10:15 |
+| elve | 36 | 77,137 | 2026-12-16T10:16 |
 
-## AMVGG completed trades: 172,425 total
+## AMVGG completed trades: 172,455 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 1,367 |
+| 2026-12-16 | 1,397 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 10:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:11 | **xaoichaanx**: Ride-A-Pet Potion | **snowdrift18**: Dango Penguins |
-| 10:06 | **UltralogangamesHQ**: Reindeer Dragon ×18 | **so3swag**: Ride-A-Pet Potion ×3 |
-| 10:06 | **lona262**: Goat | **rotpargamer**: Banana Hat, Pink Cat Ear Headphones, Glider, Ride-A-Pet Potion |
-| 10:06 | **lowkey324_11**: Arctic Dusk Dragon (FR), Fly-A-Pet Potion, Blue Cat (N), Samoyed (N), Teddy Bear Friend (N), Camel (N) | **hqapui**: Frost Fury (FR) |
-| 10:06 | **viccyria**: Alpaca (NFR), Unicorn Horn, Ride-A-Pet Potion | **OBVM1LLS_X0**: Rainbow Maker ×2 |
-| 10:06 | **chrylxa**: Siamese Cat (NFR), Cow (R), Turtle (FR) | **shizulechkins**: Peppermint Penguin (NFR) |
-| 10:06 | **SomeoneStoleMyChance**: Pet Handler Pro Certificate | **roblox_user_2357474083**: Ride-A-Pet Potion ×2 |
-| 10:06 | **Keaizerr**: Reindeer Dragon ×3 | **Bee_177n**: Albino Bat, Albatross, Sneak Weasel (N), Dark Choccybunny, Purrowl, Milk Choccybunny (N) |
-| 10:06 | **mikimays2001**: Siamese Cat (FR), Hyena (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Honey Badger, Skele-Rex, Wolf (N), Reindeer Dragon (N), Clockwork Mouse (M), Canine Cruiser, Stocked Santa Sleigh | **lolmaster_girl7**: Cabbit (FR) |
-| 10:06 | **APPUTHEKING123**: Sunglider (N), Diamond Egg | **so3swag**: Fly-A-Pet Potion |
-| 10:06 | **Barthsimson2007**: Munchkin Cat, Sheeeeep | **Fish_Fish148i8**: Ride-A-Pet Potion ×14 |
-| 10:06 | **fyffddt5**: Praying Mantis (R) | **anjhienicole00**: Shiba Inu (NR) |
-| 10:06 | **Barthsimson2007**: Mini Pig (FR) | **payungoreng**: Kangaroo (FR) ×2, Pig (FR) |
-| 10:00 | **DA1JA4**: Sugar Glider (NFR) | **2facedIove**: Cryptid (FR) |
-| 10:00 | **Kamila_33309**: Ice Wolf (R) | **EminemLove_65**: Ride-A-Pet Potion ×3 |
+| 10:15 | **MoozyBear100**: Peppermint Penguin (N), Turtle (FR) | **jeni_jen02**: African Wild Dog (FR) |
+| 10:15 | **Aubrey_Prism851**: Munchkin Cat (MR) ×2, Munchkin Cat (M), Jester Dragon (MFR) | **kitty2019U**: Mermicorn (NFR) ×2, Goose (R) ×2, Mermicorn ×2 |
+| 10:15 | **Faithxlv**: Banana Pogo, Teddy Bear | **Dasha_567495**: Axe Rattle |
+| 10:15 | **Traderie_Acc200**: Ride-A-Pet Potion ×17 | **akira_shinz**: Fly-A-Pet Potion ×9 |
+| 10:15 | **Sirswagalishsus**: Copycat | **malpjcr**: Fallow Deer |
+| 10:15 | **Jiji_sidi**: Chocolate Chow-Chow | **Shamie_cool12**: Christmas Pudding House |
+| 10:15 | **EleNinja11**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×5 | **Barthsimson2007**: Candicorn (FR) |
+| 10:15 | **lili270811**: Cabbit (FR), Ride-A-Pet Potion | **hello_oliya**: Candy Hare (MFR) |
+| 10:15 | **Tone_ton2**: Ghost (R), Bolt (M), Rabbit (N) | **Adoptme2286700**: Ride-A-Pet Potion |
+| 10:15 | **S550R0**: Siamese Cat (NFR), Unicorn Horn, Tiny Wings, Lunar White Tiger (MR), Ballet Swan | **D14N4XX**: Cryptid (FR) |
+| 10:15 | **Bushra_Rocket8678**: Toasty Red Panda, Gecko, Trapdoor Snail, Koi Carp, Royal Fairytale Egg, Orange Betta Fish, Scarecrow | **loopyswag15**: Sloth (N) |
+| 10:15 | **ammadOwO2**: Albino Monkey (FR) ×3, Albino Monkey (R), Turtle (FR), Ride-A-Pet Potion | **Savkin123n**: Cryptid (FR) |
+| 10:15 | **Jhonell_ROBLOX**: Count Slothula (R) | **xaoichaanx**: Ride-A-Pet Potion |
+| 10:15 | **direyeva2013**: Turtle (FR) ×2, Kitty Bat | **ZeninCyrus**: Mermicorn (FR), 2022 Birthday Cake |
+| 10:15 | **xaoichaanx**: Ride-A-Pet Potion ×2 | **NotSweatyOnion**: Glormy Hound (R) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
