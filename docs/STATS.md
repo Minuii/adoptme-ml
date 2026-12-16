@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 13:56 UTC by the scrape workflow._
+_Updated 2026-12-16 14:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 13:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 73,935 | 2026-12-16T13:55 |
-| elve | 36 | 85,175 | 2026-12-16T13:55 |
+| amvgg | 36 | 74,121 | 2026-12-16T14:00 |
+| elve | 36 | 85,240 | 2026-12-16T14:01 |
 
-## AMVGG completed trades: 173,048 total
+## AMVGG completed trades: 173,113 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 1,990 |
+| 2026-12-16 | 2,055 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 13:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:51 | **Miqaima_3**: Spring Bunny Feet, Muskrat (M) | **Koshechkina102**: Fly-A-Pet Potion |
-| 13:51 | **Asof_2907**: Woodland Egg, Dragonfly, Bee | **Hopbell05**: Ancient Dragon (FR) |
-| 13:51 | **xTenshii0o**: Kakapo (N) | **Hopbell05**: Arctic Hare |
-| 13:51 | **PEAR157524**: Ride-A-Pet Potion | **ilmixika**: Clockwork Mouse (M), Ezo Flying Squirrel (N) |
-| 13:51 | **hariusaa**: Wooly Rhino (MFR), Irish Elk (MFR) | **BarbieDaisy6**: Panda (MFR), Black Springer Spaniel (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 13:51 | **nainalt5**: Business Monkey (MFR), Chocolate Dutch Guinea Pig (MR) | **bubbleaxolot**: Phoenix (MFR), Slimingo (MFR), Ghostly Cat (MFR), Choco Penguin (MFR), Dire Wolf (MFR) |
-| 13:51 | **Eloooalsoalos**: Kangaroo (FR) | **Aisyzxu**: Maneki-Neko (MFR), Copycat, Fly-A-Pet Potion |
-| 13:51 | **lxceddream**: Snorgle ×18 | **Lianana53**: Cake Friend |
-| 13:51 | **fqlfyfujdyj**: Kangaroo (R), Arctic Fox | **TMDung20**: Turtle (FR) |
-| 13:51 | **OMGunicornneon**: Candicorn (R), Fly-A-Pet Potion ×11, Ride-A-Pet Potion | **amvgg_fortrades**: Candicorn (NFR) |
-| 13:51 | **lolcryabtit6767**: Cake Friend (MFR), Ride-A-Pet Potion ×3 | **iispvv**: Red Dutch Guinea Pig (NFR) |
-| 13:51 | **bruh_677714**: Fairy Bat Dragon (FR), Happy Duckling (MFR), Unicorn (NR) | **GG_GILSPRO**: Strawberry Shortcake Bat Dragon (FR) |
-| 13:51 | **Ethtown123**: Owl (NFR) | **H08ni**: Parrot (NFR), Christmas Egg ×4, Hedgehog |
-| 13:51 | **VONMANDY**: Chocolate Dutch Guinea Pig (MFR), Pig, Owlbear (NFR) | **aitana_aiii**: Toaster Hat, Tiny Wings, Hot Doggo (FR) |
-| 13:51 | **krash_krashei**: Corgi (N), Dire Wolf, Sabertooth, Emu, Pterodactyl, Ruddy Duck, Sasquatch, Dolphin | **dia40r**: Ride-A-Pet Potion |
+| 14:00 | **PrincessRepaunzel2**: Mini Pig (MFR) | **Ilovedarya35**: Giraffe (FR) |
+| 14:00 | **Xyzxelle**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Polina0_queen9**: Spring Bunny Hood |
+| 14:00 | **Insxfferabl3**: Harp Seal (MFR) | **NADA_urfavgirlduh**: Fairy Bat Dragon (FR) |
+| 14:00 | **Allenbeltr**: Elephant (R) ×2, Winged Tiger (R), Irish Water Spaniel (R), Frost Fury (FR) ×3, Frost Fury (R), Silly Duck (NFR), Chocolate Dutch Guinea Pig (N), Spring Bunny Feet, Fly-A-Pet Potion ×3 | **veroNIKA_star016**: Cryptid (FR) |
+| 14:00 | **Popa_love40**: Golden Lettuce | **caroesel**: Fly-A-Pet Potion |
+| 14:00 | **jevxqz**: Kappakid (M) | **HOUDINI6041**: Ride-A-Pet Potion ×4 |
+| 14:00 | **Preppyh4arts**: Onza (M) | **HOUDINI6041**: Fly-A-Pet Potion |
+| 14:00 | **vincecarlthe1**: Fly-A-Pet Potion ×18 | **pmpjmg1**: Cow (FR) |
+| 14:00 | **JenPlaysBS**: Munchkin Cat (MFR) | **Ernozil**: Fallow Deer (MFR) |
+| 14:00 | **jobekeon**: Starhopper ×3, Singularity Beetle ×3, Singularity Pisces | **Robillionnaire**: Ride-A-Pet Potion |
+| 14:00 | **Phylantis**: Komodo Dragon | **liythestary**: Royal Palace |
+| 14:00 | **dfwdragonfly**: Mini Pig (FR), Halo, Toaster Hat, Spring Bunny Hood, Santa Hat | **AccountMadeIn20242**: Cabbit (NFR) |
+| 14:00 | **Sweetbears_03**: Parrot (FR), Cow, Spring Bunny Nose, Ride-A-Pet Potion ×2, Tealwood Monster (M) | **amiaaaa20**: Owl (FR) |
+| 14:00 | **MatiXD12306**: Unicorn Horn | **adoptmetrading_4uguy**: Flamingo (FR) |
+| 14:00 | **bunnystrikee**: Chocolate Dutch Guinea Pig, Scarebear (FR) | **gggpppgggppp1**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
