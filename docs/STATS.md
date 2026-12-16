@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 02:31 UTC by the scrape workflow._
+_Updated 2026-12-16 02:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 02:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 52,941 | 2026-12-16T02:30 |
-| elve | 36 | 59,865 | 2026-12-16T02:30 |
+| amvgg | 36 | 53,256 | 2026-12-16T02:40 |
+| elve | 36 | 60,399 | 2026-12-16T02:40 |
 
-## AMVGG completed trades: 171,434 total
+## AMVGG completed trades: 171,441 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 376 |
+| 2026-12-16 | 383 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,13 @@ _Updated 2026-12-16 02:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:35 | **Meowth775**: Hedgehog (FR) | **ThatgirlAyano**: Shark Puppy (FR), Alpaca, 2022 Birthday Party Horn, Werewolf, Ride-A-Pet Potion |
+| 02:35 | **justunujede123**: Blue Ringed Octopus, Pudding Cat, Frog | **Alexis_Shana**: Ride-A-Pet Potion |
+| 02:35 | **Cringeman481**: Arctic Reindeer (FR) | **OzzyGemers_indonesia**: Mini Pig (FR) |
+| 02:35 | **thatsnaya1237**: Happy Duckling (R) | **pastelcerealz**: Christmas Pudding House, Beehive House |
+| 02:35 | **F0RG0TTEN_D3VIL**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **Ollieball67880**: Reindeer Dragon (M) |
+| 02:35 | **JL18a**: Ride-A-Pet Potion, Momma Moose | **Ollieball67880**: Moon Rabbit (FR) |
+| 02:35 | **Diablita_kunxd20**: Turtle (FR), Fly-A-Pet Potion ×3, Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 | **Ollieball67880**: Cow (FR) |
 | 02:30 | **coolsers28**: Strawberry Tortle (MFR) ×2, Ballet Swan (MFR) | **sarchive27**: Candicorn (MFR) ×3, Giant Panda (FR) |
 | 02:30 | **strqwb3rriies**: Munchkin Cat (MFR), Ice Cream Hermit Crab (R) | **siennaspiromogs**: Fallow Deer (MFR) |
 | 02:30 | **Frank82048**: Ride-A-Pet Potion | **madiemilot**: Stitches (M) |
@@ -47,13 +54,6 @@ _Updated 2026-12-16 02:31 UTC by the scrape workflow._
 | 02:30 | **RoBin_So5**: Kangaroo (R), Black-Footed Ferret (M) | **AutoHasRisen**: Strawberry Hatchlings ×2 |
 | 02:30 | **vincecarlthe1**: Turtle (FR) | **kisekmaau**: Fly-A-Pet Potion ×14 |
 | 02:30 | **Hell0_kitty7v7xd**: Silverback Gorilla (R) | **itookabreakslim**: Copycat (FR) |
-| 02:30 | **catialili123_45**: Berry Cool Cube (MR) | **AutoHasRisen**: Strawberry Hatchlings |
-| 02:30 | **iuniblak0**: Angus Calf, Ginger Cat, Little Lamb, Pain au Chat, Orange Betta Fish, Pilot Gull, Kelp Raider, Zeopod, Thunderfisher, Shetland Pony Dark Brown, Tarantula, Teddy Bear Friend, Forest Sprite, Sheepdog Ducky, Stingray, Cockroach, Malaysian Tapir, Violet Friend | **LaylaObbyRBXHQ07**: Fly-A-Pet Potion |
-| 02:30 | **The_Coffenwn**: Cow (FR) | **AutoHasRisen**: Strawberry Hatchlings ×4 |
-| 02:30 | **heehee85678**: Lion (FR), Polar Bear (NFR), Unicorn (NFR), Cotton Candy Hat, Flower Monocle, Ride-A-Pet Potion ×2 | **CoOl_NaMeDuH**: Chocolate Chip Bat Dragon (FR) |
-| 02:30 | **Laktozik1**: Giant Anteater, Scarecrow Crow, Shadow Dragon Ducky | **ReallyRaimeee**: Fly-A-Pet Potion ×4 |
-| 02:30 | **0Systems**: Fairy Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Hedgehog (FR), Cow (FR), Pig (NFR), Turtle (FR), Kangaroo (FR), Arctic Fox (F), Coconut Friend | **joeking223200**: Frost Dragon (FR) |
-| 02:30 | **CEMEH_HOCKOB**: Fly-A-Pet Potion ×3 | **ReallyRaimeee**: Santa Hat |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
