@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 16:11 UTC by the scrape workflow._
+_Updated 2026-12-16 16:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 16:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 78,503 | 2026-12-16T16:11 |
-| elve | 36 | 90,295 | 2026-12-16T16:10 |
+| amvgg | 36 | 78,663 | 2026-12-16T16:16 |
+| elve | 36 | 90,364 | 2026-12-16T16:16 |
 
-## AMVGG completed trades: 173,625 total
+## AMVGG completed trades: 173,650 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 2,567 |
+| 2026-12-16 | 2,592 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 16:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:11 | **CuteGirDaniela**: Cabbit (NFR), Goose (FR) | **chocorosado**: Giant Panda (FR) |
-| 16:11 | **markys_klonist**: Pumpkin | **xtrezz45**: Strawberry Hatchlings (FR) |
-| 16:11 | **rffnemi**: Balloon Unicorn (FR), Candyfloss Chick, Squid (NR) | **yasyaok71**: Parrot (FR) |
-| 16:11 | **hxuntedbunni**: Goose (NFR), Candyfloss Chick (NFR), Cabbit (NR), Copycat (MR), Tiny Wings | **kroko182**: Cabbit (MFR) |
-| 16:11 | **M3ikho**: Sheeeeep (MFR), Ice Cream Hermit Crab (MFR), Chocolate Dutch Guinea Pig (MFR) | **mellyhosten042782**: Border Collie (MFR) |
-| 16:11 | **elliema_4**: Bat Dragon (FR), Cow (MFR) | **urstrulykaar1**: Crow (MFR), Harp Seal (MFR) |
-| 16:11 | **Slender202404**: Siamese Cat (N) | **gamingwithfika2019**: Mini Pig (FR) |
-| 16:11 | **notm4ddieee**: Sea Turtle, Three Blind Mice, Purrowl, Chihuahua, Corgi ×3, Ginger Cat ×4, Pomeranian ×7 | **verizialy**: Ride-A-Pet Potion |
-| 16:11 | **gamingwithfika2019**: Siamese Cat (N) | **Lda280**: Mini Pig (FR), Ride-A-Pet Potion ×2 |
-| 16:11 | **cwursedletter**: Ride-A-Pet Potion | **16KD3monz**: Snowshoe Hare ×8 |
-| 16:11 | **MooseNU941**: Reindeer Dragon ×18 | **ludmila07935**: Fly-A-Pet Potion |
-| 16:11 | **DumbBlocky**: Ride-A-Pet Potion | **16KD3monz**: Reindeer Dragon ×3 |
-| 16:06 | **Squirrel5656**: Goose (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **Noa_N15**: Arctic Reindeer (R) |
-| 16:06 | **untwil**: Diamond Butterfly (MFR), Diamond Butterfly, Orchid Butterfly, Albino Monkey, Ride-A-Pet Potion, Thunderfisher (M) ×9 | **Kaya_JINO**: Shadow Dragon (FR), Frost Dragon (FR) |
-| 16:01 | **Persephonesv**: Brown Bear (MFR), Pig (FR), Pig (R) ×2, Arctic Fox, Fly-A-Pet Potion | **D1SREU**: Cryptid (FR) |
+| 16:16 | **ayeeeAva**: Skelicorn (M), Pet Handler Pro Certificate | **Flopaa_ok**: Mrs. Whiskerpips (MFR) |
+| 16:16 | **PleaseNoDroppingPets**: Ride-A-Pet Potion ×3 | **C0rry_playz**: Brown Bear |
+| 16:16 | **PrincezzNatty**: Haetae (FR), Majestic Pony (MR), Ride-A-Pet Potion ×2, Pancake Stack | **jellyfish1248396**: Strawberry Hatchlings (MFR) |
+| 16:16 | **Containeringranch**: Kangaroo (FR), 2022 Birthday Party Horn ×2, Pet Handler Pro Certificate | **Night_Shadow0912**: Goose (R) |
+| 16:16 | **rinzwql**: Unicorn Horn, Goth Shoes, Toaster Hat | **alxx_250**: Halo |
+| 16:16 | **Itz_urmother4**: Peppermint Penguin (FR), Fly-A-Pet Potion | **Lda280**: Sugar Glider (FR) |
+| 16:16 | **HectorAburrudo**: Dragonfruit Fox | **depressedoll**: Chihuahua ×6 |
+| 16:16 | **XxKAM_DimochkaxXx**: Kangaroo (FR), Hare (NR), Pig (FR), Fly-A-Pet Potion, Cherub Chipmunk (M) | **F9ijei1488**: Goose (FR) |
+| 16:16 | **Lixxxvy**: Pig (FR) | **PARAZITKA14888**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
+| 16:16 | **LvxlyCloudz**: Rainbow Maker, Border Collie (MFR), Cabbit (NFR), Angel Wings | **chipsyZdupy183**: Cabbit (MFR) |
+| 16:16 | **shreevzy77**: Candicorn (NFR) | **lera64701**: Strawberry Hatchlings (NFR) |
+| 16:16 | **lavamanos88**: Cow (FR), Cabbit (R), Undead Jousting Horse (R), Chocolate Dutch Guinea Pig (N) | **Markopolisen9**: Haetae (FR) |
+| 16:16 | **unicorn_cupcake7567**: Vanilla Penguin, Mrs. Whiskerpips | **Fresita_Rositaone**: Dango Penguins |
+| 16:16 | **WhinyBuny**: Cow (NFR), Rainbow Maker, Tiny Wings ×4, Toaster Hat ×2, Ice Cream Cone Hat ×5, Spring Bunny Hood ×5 | **ElFanan_Asser**: Frost Dragon (FR) |
+| 16:16 | **LAV1OMGXFAIRY**: Frost Dragon (FR), Moon Rabbit (NR) | **GioR7z**: Mini Pig (NFR), Caelum Cervi (NFR), Rainbow Maker, Strawberry Hatchlings ×4, Shark Puppy (FR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
