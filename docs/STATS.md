@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 22:11 UTC by the scrape workflow._
+_Updated 2026-12-16 22:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 22:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 90,766 | 2026-12-16T22:11 |
-| elve | 36 | 105,294 | 2026-12-16T22:10 |
+| amvgg | 36 | 90,944 | 2026-12-16T22:15 |
+| elve | 36 | 105,343 | 2026-12-16T22:16 |
 
-## AMVGG completed trades: 175,085 total
+## AMVGG completed trades: 175,090 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 4,027 |
+| 2026-12-16 | 4,032 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,11 @@ _Updated 2026-12-16 22:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:15 | **lqcebvnni**: Partridge (N), Gingerbread Mouse (MR) | **Vikakelera**: Pet Handler Pro Certificate ×2 |
+| 22:15 | **wuishdwqkjsh**: Muskrat (N) | **aliferousq**: Pom Pom Lemming (N) |
+| 22:15 | **DylanTheWizards**: Pet Handler Pro Certificate | **Dominat0r_Sha**: Fly-A-Pet Potion |
+| 22:15 | **puppyplayz198**: Brown Bear, Many Mackerel, Chocolate Dutch Guinea Pig | **Yamilaxion**: Strawberry Hatchlings |
+| 22:15 | **coolsers28**: Candicorn (MFR), Mini Schnauzer (MFR), Binturong (MR) | **leahhaxzii**: Siamese Cat (MFR) |
 | 22:11 | **Adoretinyx**: Pink Cat Ear Headphones, Dragonfruit Fox, Dango Penguins (N), Dango Penguins ×12 | **attcee**: Dango Penguins (MFR) |
 | 22:11 | **shotvzn**: Giraffe (FR), Mini Pig (FR), Cow (MFR), Alpaca, Goose (FR), Pig (NFR), Unicorn Horn, Elephant (FR), Border Collie | **Tal_Kazman**: Bat Dragon (FR) |
 | 22:11 | **jessie4isaac**: Cryptid, Cabbit (NFR), Strawberry Shortcake Bat Dragon (NR), Many Mackerel (NFR), Irish Water Spaniel (R), Majestic Pony | **terrylonsoyjerry**: Strawberry Shortcake Bat Dragon (MFR) |
@@ -49,11 +54,6 @@ _Updated 2026-12-16 22:11 UTC by the scrape workflow._
 | 22:11 | **usingforamvgg44**: Chick Hat | **Giggles91714**: Heart Hoverboard |
 | 22:11 | **Callebbuchila**: Goose (R), Cabbit, Owlbear (R) | **EX0TIC_VIVI**: Kangaroo (MFR) |
 | 22:06 | **YANA_568646**: Emu (N), Kelp Crewmate (N), Crab (N), Shetland Pony Dark Brown (N), Postie Van | **bh0ke**: Mrs. Whiskerpips (M) |
-| 22:06 | **ben_ren0**: Ram | **babyburp2000**: Ride-A-Pet Potion |
-| 22:06 | **xaoichaanx**: Ancient Dragon, Huntsman Robin, Stray Cat Dragon, Mouse (M), Diamond Griffin, Retired Egg ×7, Bear Hood | **aleonio_ses**: Ride-A-Pet Potion |
-| 22:06 | **angelicct**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Retired Egg ×5 | **Beronika_40**: French Bulldog (N) |
-| 22:06 | **XxxNotNeverx**: Fly-A-Pet Potion, Mochi Meow (N), Granny Wolf (N) | **Skott165**: Reindeer Dragon (NFR) |
-| 22:06 | **op_con0**: Turtle (FR), Sugar Glider, Kangaroo (FR) | **snowdrift18**: Jester Dragon (FR), Border Collie (R), Shark Puppy (R), Arctic Fox (FR), Tortuga de la Isla (FR), Sakura Spirit (R), Phantom Dragon (FR), Rose Dragon (FR), Nessie (R), Dancing Dragon (FR), Lava Dragon (FR), Golden Rat (FR), Snowball Pet (FR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
