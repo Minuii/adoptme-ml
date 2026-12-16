@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 09:56 UTC by the scrape workflow._
+_Updated 2026-12-16 10:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 09:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 66,702 | 2026-12-16T09:56 |
-| elve | 36 | 76,464 | 2026-12-16T09:55 |
+| amvgg | 36 | 66,842 | 2026-12-16T10:00 |
+| elve | 36 | 76,517 | 2026-12-16T10:01 |
 
-## AMVGG completed trades: 172,409 total
+## AMVGG completed trades: 172,412 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 1,351 |
+| 2026-12-16 | 1,354 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,9 @@ _Updated 2026-12-16 09:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:00 | **DA1JA4**: Sugar Glider (NFR) | **2facedIove**: Cryptid (FR) |
+| 10:00 | **Kamila_33309**: Ice Wolf (R) | **EminemLove_65**: Ride-A-Pet Potion ×3 |
+| 10:00 | **scret_acc11**: Ride-A-Pet Potion | **florence_23111**: Mule |
 | 09:56 | **MARIATISHKA**: Cabbit (MFR), Crow (FR), Diamond Hamster (MFR) | **xluvvmel**: Shadow Dragon (FR) |
 | 09:56 | **Car1os_xd**: Aussie Egg | **Jumpalmighty396**: Pet Handler Pro Certificate ×3 |
 | 09:56 | **picucurt123456**: Clover Cow (M) | **I_AlexisAgi**: Reindeer (FR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-16 09:56 UTC by the scrape workflow._
 | 09:56 | **bcataliiina**: 2022 Birthday Cake | **pinkxmascookie**: Alpaca (R) |
 | 09:56 | **Bellascvtt**: Cabbit (FR), Dragonfruit Fox (NR) | **llanprolol1**: Goose (FR) |
 | 09:56 | **jobekeon**: Clover Cow ×3, Chipmunk, Cattuccino | **itslachlan_X**: Ride-A-Pet Potion |
-| 09:56 | **Alisa506g**: Stygian Owl (MFR) | **iiSimplyxSkyexx**: Fly-A-Pet Potion |
-| 09:56 | **xneliia**: Pupcicle ×2 | **itslachlan_X**: Ride-A-Pet Potion |
-| 09:56 | **usingforamvgg44**: Sakura Spirit (FR), Sugar Axolotl, Mirai Moth (MFR), Nebula Snake (M), Grave Owl (M), Volcanic Rhino (FR), Black Springer Spaniel (R), Pink Designer Backpack | **lockefoo**: Violet Butterfly (MFR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
