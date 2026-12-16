@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 14:11 UTC by the scrape workflow._
+_Updated 2026-12-16 14:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 14:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 74,441 | 2026-12-16T14:11 |
-| elve | 36 | 85,730 | 2026-12-16T14:10 |
+| amvgg | 36 | 74,619 | 2026-12-16T14:15 |
+| elve | 36 | 85,771 | 2026-12-16T14:16 |
 
-## AMVGG completed trades: 173,132 total
+## AMVGG completed trades: 173,155 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 2,074 |
+| 2026-12-16 | 2,097 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 14:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:11 | **xstrawbunniii**: Arctic Fox (FR) | **Marat120m**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 |
-| 14:11 | **Kimjisoo123907**: Cryptid (NFR), Hedgehog (FR), Strawberry Shortcake Bat Dragon (FR), Irish Water Spaniel (NFR), Siamese Cat (FR) | **Arenn_1010**: Blazing Lion (NFR) |
-| 14:11 | **rayofsunsean**: Border Collie (R), Tilcayo, Spring Bunny Hood | **Okami_cross**: Mermicorn (FR) |
-| 14:11 | **fyffddt5**: Milk Choccybunny (M) ×2 | **Marqosha11**: Ride-A-Pet Potion |
-| 14:11 | **Yasaas13**: Ride-A-Pet Potion | **ZasminaKazonn**: Chocolate Dutch Guinea Pig |
-| 14:11 | **Snoxs545**: Shadow Dragon (FR), Goose (R), Mini Pig, Cow (FR), Hedgehog (FR), Elephant (NFR), Hyena (R), Halloween White Ghost Dragon, Ice Golem, Chicken, Kitty Bat, Ram, Chocolate Dutch Guinea Pig, Shrew (R) | **GalaxyCat_X5**: Bat Dragon (FR) |
-| 14:11 | **bzzz257**: Candicorn (R), Crocodile (R), Pig (FR) | **Traderie_Acc200**: Cabbit (FR) |
-| 14:11 | **1x130O**: Kangaroo (FR), Kangaroo (R) | **Paipapaprapaa**: Llama (MFR) |
-| 14:11 | **WAGN3R_2**: Turtle (FR) | **bartixoxoxx**: Fairy Bat Dragon (FR) |
-| 14:11 | **jobekeon**: Ribbon Seal ×5, Persian Cat (N), Persian Cat ×5, Toucan ×4, Toxic Kaijunior ×3 | **Paprawa30**: Ride-A-Pet Potion |
-| 14:11 | **xzxuoj**: Fly-A-Pet Potion | **natkristjan**: Reindeer Dragon ×15 |
-| 14:11 | **wqqwsu**: Fossil Egg ×8 | **6evesvokhaha**: Fly-A-Pet Potion ×3 |
-| 14:06 | **djrdjsjh333**: Arctic Fox (FR) | **Fan_Bogatyrat**: Glormy Leo (FR), Glormy Hound (FR), Ride-A-Pet Potion ×3 |
-| 14:06 | **DEST1NOVVA**: Turtle (FR), Arctic Fox (R), Ride-A-Pet Potion | **dashe4kavbb**: Cow (FR) |
-| 14:06 | **jobekeon**: Winter Deer Bait ×5, Burnt Bites Bait | **gggpppgggppp1**: Ride-A-Pet Potion |
+| 14:15 | **s_coki**: Parrot (FR) | **Laktozik1**: Jellyfish (FR), Mermicorn (FR), Cabbit (FR), Alpaca (FR), Goose, Fly-A-Pet Potion |
+| 14:15 | **67liciaaa**: Ride-A-Pet Potion ×2 | **6evesvokhaha**: Pet Handler Pro Certificate |
+| 14:15 | **Sene4kaf453**: Copycat (MFR), Ice Cream Cone Hat, Frost Dragon (FR) | **Xlijl1**: Peppermint Penguin (MFR) |
+| 14:15 | **yuumiuro**: Black Springer Spaniel | **Fidelia2131415**: Ride-A-Pet Potion |
+| 14:15 | **Bebelinda_08**: Chihuahua ×2 | **lapandaloca43**: Ride-A-Pet Potion |
+| 14:15 | **Toca_Stars123**: Snowshoe Hare ×12, Snowshoe Hare (N) | **octopus321cyech**: Ride-A-Pet Potion |
+| 14:15 | **Xnixht**: Pandaguin Glooptodog (M), Ride-A-Pet Potion | **gnab97cb**: Fly-A-Pet Potion |
+| 14:15 | **catizi2010**: Candyfloss Mega Neon Paint | **Zxquiie**: Blue Boohoo Mega Neon Paint |
+| 14:15 | **jobekeon**: Amber Butterfly ×18 | **Paprawa30**: Ride-A-Pet Potion |
+| 14:15 | **sirtimmy1234**: Cow (FR), Kangaroo (FR) ×2, Kangaroo (NR), Turtle (FR), Arctic Fox (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4, Chocolate Chip Bat Dragon Backpack | **karina0097162**: Crow (FR) |
+| 14:15 | **miny_cz1**: Super Saru (MFR), Kangaroo (FR), Ride-A-Pet Potion ×2, Pet Handler Pro Certificate | **IidoxxiniI**: Cow (FR) |
+| 14:15 | **gettingmydps_am**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion | **LalayS2z**: Halo |
+| 14:15 | **Lizzaa77**: Santa Hat | **xiiiireh**: Frost Fury (FR) |
+| 14:15 | **hisforeverndalways**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Bobo_Tsuya**: Alley Cat |
+| 14:15 | **Xyzxelle**: Ride-A-Pet Potion ×2 | **kio_kiomi2010**: Pancake Stack |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
