@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 14:41 UTC by the scrape workflow._
+_Updated 2026-12-16 14:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 14:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 75,444 | 2026-12-16T14:40 |
-| elve | 36 | 86,766 | 2026-12-16T14:40 |
+| amvgg | 36 | 75,605 | 2026-12-16T14:45 |
+| elve | 36 | 86,816 | 2026-12-16T14:46 |
 
-## AMVGG completed trades: 173,265 total
+## AMVGG completed trades: 173,272 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 2,207 |
+| 2026-12-16 | 2,214 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,13 @@ _Updated 2026-12-16 14:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 14:45 | **Angelicssweets**: Dark Choccybunny (N), Chocolate Dutch Guinea Pig, Samoyed (N) | **Kristia_Mae2009**: Ezo Flying Squirrel (M) |
+| 14:45 | **Samuelpro0748**: Kitty Biscuit ×2 | **sashanneontop**:  |
+| 14:45 | **AllyySco**: Pirate Ship House | **polli_emmax**: Ride-A-Pet Potion |
+| 14:45 | **Klaysi_flayra**: Black Dog, Fossa, Patchy Bear, Quokka, Pudding Cat, Skunk, Snowman, Kid Goat, Chick | **uianshu**: Ride-A-Pet Potion |
+| 14:45 | **MxikeFurrxyYT**: Spring Bunny Hood, Tilcayo, King Penguin (MR) | **Softbunnyluvzmami**: 2022 Birthday Cake |
+| 14:45 | **human4691236**: Dalmatian (FR), Latte Kitsune (N), Fly-A-Pet Potion | **varmitrof**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
+| 14:45 | **Yasaas13**: Alpaca (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **GlitchWolf787**: 2022 Birthday Cake, 2022 Birthday Party Hat |
 | 14:40 | **Duskberrr**: Snow Cat (M), Cotton Candy Hat | **super_dishik**: Ride-A-Pet Potion |
 | 14:40 | **danilxxx06_pop**: Turtle (FR) | **nanaminanasa**: Siamese Cat (FR) |
 | 14:40 | **WHOISY4NAA**: Fly-A-Pet Potion ×4 | **pesnyaups9**: Chihuahua (MFR) |
@@ -47,13 +54,6 @@ _Updated 2026-12-16 14:41 UTC by the scrape workflow._
 | 14:40 | **bq1r_35**: Ride-A-Pet Potion ×9 | **Nikito4ka_mm2**: Munchkin Cat |
 | 14:40 | **cookie_mybaby7**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **PARAZITKA14888**: Frost Fury (FR) |
 | 14:40 | **yuumiuro**: Stitches (N), Abyssinian Cat (N), Angus Cow (N), Black Rhino (N), Mummy Spider (N) ×2, Turtle Doves (N) ×2, Caramelgeist (N) ×2, Jumping Spider (N), Kakapo (N) ×2, Patchy Bear (N), Pink Dog (N), Shih Tzu (N), Shoebill (N), Snow Cat (N) | **L3mon_Pl4ys**: Ride-A-Pet Potion ×2 |
-| 14:40 | **Ate_rheyaltaccount**: Strawberry Hatchlings (R) | **kola_228momi**: Frostbite Bear (R) |
-| 14:40 | **Ohkayii**: Strawberry Shortcake Bat Dragon (FR) | **STROBOY0906**: Candicorn (NFR) |
-| 14:40 | **jayleeni1234**: Dango Penguins | **14k_xsila**: Ram |
-| 14:40 | **Glitzer303**: Ride-A-Pet Potion ×2 | **albert_mihailchik**: Reindeer Dragon ×16 |
-| 14:40 | **Daik1EB**: Kangaroo (FR), Siamese Cat (FR) | **Estelonga2**: Cabbit (R), Elf Shoes |
-| 14:40 | **ILuvRobl0xS0Much**: Giraffe (NFR) | **sleepy_s0ren**: Crow (NFR), Mini Pig (MFR) |
-| 14:40 | **rasediva**: Fly-A-Pet Potion | **jejejrfdrdv**: Dragonfruit Fox |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
