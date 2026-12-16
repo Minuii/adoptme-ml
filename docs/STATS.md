@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 21:56 UTC by the scrape workflow._
+_Updated 2026-12-16 22:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 21:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 90,282 | 2026-12-16T21:56 |
-| elve | 36 | 104,650 | 2026-12-16T21:55 |
+| amvgg | 36 | 90,435 | 2026-12-16T22:00 |
+| elve | 36 | 104,692 | 2026-12-16T22:01 |
 
-## AMVGG completed trades: 175,015 total
+## AMVGG completed trades: 175,016 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 3,957 |
+| 2026-12-16 | 3,958 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,7 @@ _Updated 2026-12-16 21:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:00 | **Diva_231285**: Dango Penguins | **ivyluvsa**: S'mores Raccoon |
 | 21:56 | **hii_addmeinmymain**: Pelican (FR), Ride-A-Pet Potion ×4, Dango Penguins, Elf Hat | **Byeedontmindme1234**: Frost Dragon Headband |
 | 21:56 | **CaMoRa95**: Fly-A-Pet Potion | **Manggo_Pie40**: Reindeer Dragon ×18 |
 | 21:56 | **penjieer**: Ride-A-Pet Potion | **notchap1na**: Winged Horse |
@@ -53,7 +54,6 @@ _Updated 2026-12-16 21:56 UTC by the scrape workflow._
 | 21:56 | **Shantilly_3**: Phoenix (N), Wolpertinger (N) | **soytradeadoraadopt**: Fly-A-Pet Potion ×2 |
 | 21:56 | **ise_0889**: Owl (FR), Cupid Dragon (MFR), Honey Badger (MFR), Lion Cub (MFR), Glacier Kitsune (MFR), Polar Bear (MFR), Mini Pig, Strawberry Hatchlings (NFR), Hot Doggo (R), Peppermint Penguin (R), Midnight Dragon | **kittycutecat11130**: Frost Dragon (FR) ×3 |
 | 21:56 | **svtoruuz**: Ballet Swan (MFR), Latte Kitsune (MFR), Ice Cream Hermit Crab (MFR), Snow Monkey (MFR), Elephant (NFR), Cow (FR) | **kittycutecat11130**: Frost Dragon (FR) |
-| 21:56 | **paigethepanda3341**: Fly-A-Pet Potion | **puid4boy**: Flash Weasel |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
