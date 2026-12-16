@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 09:46 UTC by the scrape workflow._
+_Updated 2026-12-16 09:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 09:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 66,411 | 2026-12-16T09:45 |
-| elve | 36 | 75,965 | 2026-12-16T09:46 |
+| amvgg | 36 | 66,702 | 2026-12-16T09:56 |
+| elve | 36 | 76,464 | 2026-12-16T09:55 |
 
-## AMVGG completed trades: 172,367 total
+## AMVGG completed trades: 172,409 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 1,309 |
+| 2026-12-16 | 1,351 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 09:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:45 | **11Bysinka11**: Fly-A-Pet Potion, RB Battles Trophy Hat | **sashakorol12340987**: Pet Handler Pro Certificate |
-| 09:45 | **M40LVRRI**: Balloon Unicorn (FR), Cow (NFR), Ride-A-Pet Potion ×2, Bunny Swirl (MFR) | **cocob4by**: Cow (MFR) |
-| 09:45 | **ZeninCyrus**: Parrot (FR), Llama (MFR) | **baileyh020**: Owl (FR) |
-| 09:45 | **ayanyyka**: Crow (FR), Mini Pig (FR), Goose (R), Turtle (FR) ×2, Kangaroo (FR), Arctic Fox (FR), Ride-A-Pet Potion ×4 | **sonya_li747**: Parrot (NFR) |
-| 09:45 | **Bed_boyXD**: Fly-A-Pet Potion | **swxxtu**: Candy Hare |
-| 09:45 | **killerman_xd1**: Reindeer Dragon ×18 | **cat_2025641**: Fly-A-Pet Potion |
-| 09:45 | **FuryMoon29021**: Husky (NR) | **sweetheartdanii**: Ballet Swan ×2 |
-| 09:45 | **Pablo1_trades**: Toaster Hat | **Cmetanka14ca**: Strawberry Hatchlings (FR) |
-| 09:45 | **DylanTheWizards**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **kaizennnstorrr**: Cow (FR) |
-| 09:45 | **sune110**: Field Mouse (NFR), Candy Hare | **lvrnkx**: Matcha Cat (NFR) |
-| 09:45 | **Manggo_Pie40**: Reindeer Dragon ×3 | **anaa_adt**: Fly-A-Pet Potion |
-| 09:45 | **Vip47159**: Onza (N), Mexican Wolf (N), Pain au Chat, Teddy Bear Friend (N) ×2, Black Tiger (N), Camel (N) | **Notiseso2**: Ride-A-Pet Potion |
-| 09:35 | **jam0khurt**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion | **xaoichaanx**: Munchkin Cat |
-| 09:35 | **s0ulAd0re**: Snow Owl (F), Unicorn, Huntsman Robin, Pilot Gull (N) | **pawlakdobry**: Fly-A-Pet Potion |
-| 09:35 | **dontUdare0610**: Ride-A-Pet Potion, Pom Pom Lemming | **leaIicia**: Mini Schnauzer |
+| 09:56 | **MARIATISHKA**: Cabbit (MFR), Crow (FR), Diamond Hamster (MFR) | **xluvvmel**: Shadow Dragon (FR) |
+| 09:56 | **Car1os_xd**: Aussie Egg | **Jumpalmighty396**: Pet Handler Pro Certificate ×3 |
+| 09:56 | **picucurt123456**: Clover Cow (M) | **I_AlexisAgi**: Reindeer (FR) |
+| 09:56 | **fgnbtfsfs**: Penguin, Seafoam Butterfly, Red Fox (N) | **Drakosha_PloXoiyy**: Water Rabbit |
+| 09:56 | **Callme_Mary45**: Reindeer Dragon ×18 | **kiril201abc**: Ride-A-Pet Potion ×2 |
+| 09:56 | **Muamore_4668**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate | **aumanpu**: Guardian Lion (NFR), Ride-A-Pet Potion, River Otter (N) |
+| 09:56 | **hzmimii**: Alpaca (R), Sheeeeep, Ice Cream Hermit Crab | **ChillerTyr**: Siamese Cat ×2 |
+| 09:56 | **Pidilypops2nd**: Siamese Cat (NFR), Peppermint Penguin, Alpaca (R), Tiny Wings, Jellyfish, Lion Cub (R), Pancake Stack | **bcataliiina**: Siamese Cat (MFR) |
+| 09:56 | **BarbieDaisy6**: Electric Hornet, Fanghorn Tortoise, Floral Eggy ×4, Frozen Penguin ×2, Gold Mahi Mahi, Orca, Persian Cat, Ribbon Seal (R), Robot ×5 | **Deep_Jester3216**: Ride-A-Pet Potion |
+| 09:56 | **bcataliiina**: 2022 Birthday Cake | **pinkxmascookie**: Alpaca (R) |
+| 09:56 | **Bellascvtt**: Cabbit (FR), Dragonfruit Fox (NR) | **llanprolol1**: Goose (FR) |
+| 09:56 | **jobekeon**: Clover Cow ×3, Chipmunk, Cattuccino | **itslachlan_X**: Ride-A-Pet Potion |
+| 09:56 | **Alisa506g**: Stygian Owl (MFR) | **iiSimplyxSkyexx**: Fly-A-Pet Potion |
+| 09:56 | **xneliia**: Pupcicle ×2 | **itslachlan_X**: Ride-A-Pet Potion |
+| 09:56 | **usingforamvgg44**: Sakura Spirit (FR), Sugar Axolotl, Mirai Moth (MFR), Nebula Snake (M), Grave Owl (M), Volcanic Rhino (FR), Black Springer Spaniel (R), Pink Designer Backpack | **lockefoo**: Violet Butterfly (MFR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
