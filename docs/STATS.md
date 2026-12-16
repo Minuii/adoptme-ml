@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 13:26 UTC by the scrape workflow._
+_Updated 2026-12-16 13:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 13:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 73,003 | 2026-12-16T13:26 |
-| elve | 36 | 83,988 | 2026-12-16T13:25 |
+| amvgg | 36 | 73,193 | 2026-12-16T13:30 |
+| elve | 36 | 84,007 | 2026-12-16T13:30 |
 
-## AMVGG completed trades: 172,976 total
+## AMVGG completed trades: 172,983 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 1,918 |
+| 2026-12-16 | 1,925 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,13 @@ _Updated 2026-12-16 13:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:30 | **killerman_xd1**: Reindeer Dragon ×18 | **Flaming_aquas**: Ride-A-Pet Potion ×2 |
+| 13:30 | **antuco_tuco909**: Sugar Glider (MFR), Evil Unicorn (FR), Alley Cat (MFR), Mini Pig (R), Diamond Butterfly (R), Moonbeam Peacock (NFR), Strawberry Hatchlings (FR), Strawberry Hatchlings (R) ×2, Cow (FR), Giant Anteater (NFR), 2022 Birthday Party Horn, Hedgehog (R), Ice Golem (NFR) | **akzoad**: Bat Dragon (FR) |
+| 13:30 | **black5786t**: Goose (R), Goose, Flamingo | **Lda280**: Goose (NFR) |
+| 13:30 | **im_bell067**: Goose (R), Zombie Buffalo (R) | **sjlulu83**: Mini Pig (R) |
+| 13:30 | **aaahnieee**: Reindeer Dragon ×7 | **TasyaW1nxy**: Ride-A-Pet Potion |
+| 13:30 | **Duskberrr**: Reindeer Dragon ×9 | **TasyaW1nxy**: Ride-A-Pet Potion |
+| 13:30 | **neq1xi**: Candy Hare (NR), Dodo (NR) | **kitsunepets**: Border Collie (R) |
 | 13:26 | **Inezrx**: Munchkin Cat (N), Cabbit (R), Goth Shoes | **ygfnif356**: Hedgehog (FR) |
 | 13:26 | **zeejnaa**: Lion Cub (MFR) | **2023konijn2023**: Rainbow Maker, Corn Doggo (MFR), Royal Corgi, Moon Rabbit ×2, Octopus |
 | 13:26 | **Simounmaelstrom**: Mecha Meow (N) | **Angelbatista_me2**: Ezo Flying Squirrel (M) |
@@ -47,13 +54,6 @@ _Updated 2026-12-16 13:26 UTC by the scrape workflow._
 | 13:26 | **scottiebest12**: Slug | **roblox_helperInNeed**: Rat |
 | 13:26 | **Squid_GamerS11**: Siamese Cat (MFR), Evil Unicorn (FR), 2022 Birthday Confetti Cannon | **AvaCometfish961**: Frost Dragon (FR) |
 | 13:26 | **vampire2169**: Evil Unicorn (FR), Phantom Dragon (MFR), Strawberry Shortcake Bat Dragon (R), Fairy Bat Dragon (FR) ×2, Fairy Bat Dragon (R) | **Red_Spider228**: Frost Dragon (FR) |
-| 13:26 | **Robloxiana_xxx2011**: Albino Monkey ×2, Nessie (MFR), Maine Coon (MFR) | **Turoiseplaysz**: Haetae (FR) |
-| 13:26 | **Leyyiannn**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **Applceider**: Grim Dragon (FR) |
-| 13:26 | **Kailiiwo**: Goose (NFR), Giant Anteater | **Lda280**: Peppermint Penguin (FR), Goose (R), Sugar Glider (R) |
-| 13:26 | **battyxz1**: Pandaguin Glooptodog (N), Reindeer Dragon, Gingerbread Reindeer (R) | **PALKAdereva67**: Ride-A-Pet Potion |
-| 13:26 | **MeanMomma74**: Ride-A-Pet Potion | **Jamestown1607_1699**: Dodo |
-| 13:26 | **skinnyy_stickk**: Alpaca (R), Cabbit (FR), Ride-A-Pet Potion | **kiff_shik**: Mini Pig (FR), Mermicorn (FR) |
-| 13:26 | **gogo549**: Candicorn, Strawberry Hatchlings, Ride-A-Pet Potion ×2 | **lockefoo**: Fairy Bat Dragon (FR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
