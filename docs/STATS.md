@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 12:11 UTC by the scrape workflow._
+_Updated 2026-12-16 12:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 12:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 70,686 | 2026-12-16T12:11 |
-| elve | 36 | 81,278 | 2026-12-16T12:10 |
+| amvgg | 36 | 70,857 | 2026-12-16T12:15 |
+| elve | 36 | 81,313 | 2026-12-16T12:16 |
 
-## AMVGG completed trades: 172,721 total
+## AMVGG completed trades: 172,738 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 1,663 |
+| 2026-12-16 | 1,680 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 12:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:06 | **Xz_Synthk6Frostbite1**: Chocolate Dutch Guinea Pig (MFR), Munchkin Cat (MFR), Pirate Hermit Crab (MFR), Pet Handler Pro Certificate, Ride-A-Pet Potion | **amvgg_fortrades**: Balloon Unicorn (FR) |
-| 12:06 | **Koshka_unicore**: Solaris | **vinifoxybr32**: Cocoadile (M), Mexican Wolf (M) |
-| 12:06 | **UltttraHamsterGang**: Unicorn Horn | **BIg_BoRdy**: Chocolate Dutch Guinea Pig ×3, Snowball Pet ×3, Cake Friend, Black Springer Spaniel, Binturong, Catte, Frostbite Cub, Orange Butterfly, Leopard Shark, Leopard Cat, Hippo, Albino Bat, Ride-A-Pet Potion ×2 |
-| 12:06 | **Joehabibti**: Peppermint Penguin (R) | **qwertyuiop091847**: Chocolate Chip Bat Dragon (FR) |
-| 12:06 | **Gavrysha_2011**: Turtle (FR), Candicorn (F), Ride-A-Pet Potion | **robloxamze35**: Goose (FR) |
-| 12:06 | **black5786t**: Arctic Fox (FR) | **zzesers**: Pig (R) |
-| 12:06 | **karamelka486**: Hot Doggo (FR), Hot Doggo (R), Blue Dog, Strawberry Tortle (R) | **Miner_Beast34**: Evil Unicorn (FR) |
-| 12:06 | **karamelka486**: Peppermint Penguin (R), Chocolate Dutch Guinea Pig (NR) | **Byeedontmindme1234**: Alpaca (FR) |
-| 12:06 | **Duskberrr**: Reindeer Dragon ×8 | **AlexeyS763**: Ride-A-Pet Potion |
-| 12:06 | **missy_Artz**: Giant Panda (R) | **qqxichan**: Goose (NFR), Goose |
-| 12:06 | **diedalr3ady**: Ezo Flying Squirrel (M) | **h4_cd**: Ride-A-Pet Potion |
-| 12:06 | **maxwertaq**: Peacock (FR) | **YABROGHEE**: Ride-A-Pet Potion |
-| 12:06 | **Za_Zizi**: Rubber Ducky (M) ×3 | **charmaine_5907**: Ride-A-Pet Potion |
-| 12:06 | **Vika_20075051**: Alley Cat (NR), Fly-A-Pet Potion, Ride-A-Pet Potion | **morze68**: Unicorn (MFR) |
-| 12:06 | **rpiur5_Love**: Copycat (MFR), Ride-A-Pet Potion ×2 | **PALKAdereva67**: Cow, Turtle (FR), Copycat (NR), Copycat (R), Copycat |
+| 12:15 | **7mariam8aliy**: Turtle (FR), Ride-A-Pet Potion ×2 | **M1NKIY**: Mermicorn |
+| 12:15 | **blq31ovwz99vhg19**: Ezo Flying Squirrel (M) ×2 | **izz_me677**: Strawberry Hatchlings |
+| 12:15 | **Dlya_amvgg**: Alpaca (R), Pink Cat Ear Headphones, Pink Heart Glasses, Jeff's Nametag, Burger Boots | **obv1crocsinn**: Goose (R) |
+| 12:15 | **Zukosaysloveurself**: Ride-A-Pet Potion ×9, Matcha Cat | **traert4**: Tilcayo |
+| 12:15 | **LalayS2z**: Blue Dog (R) | **tw1nkle3788**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×2, Pet Handler Pro Certificate ×2 |
+| 12:15 | **Pepsi_Kjerring**: Copycat (MFR) | **yeetimaheadout7**: Chocolate Chip Bat Dragon (NFR) |
+| 12:15 | **salememitskiano**: White Chef Hat, Butter Knife, Gold Tiara, Human Feet Shoes, Dango Penguins, Reindeer Dragon | **okok6767676716**: Pancake Stack |
+| 12:15 | **510478**: Mini Pig (NFR), Rainbow Maker | **BloxburgcharIie**: Hedgehog (NFR) |
+| 12:15 | **cxXxgisellexX**: Chocolate Dutch Guinea Pig (MFR), Ice Cream Cone Hat, Strawberry Hatchlings | **kitsunepets**: Shark Puppy (NFR) |
+| 12:15 | **krak_20**: Queen Bee (NFR) | **YABROGHEE**: Ride-A-Pet Potion ×8 |
+| 12:15 | **stvrcasm**: Hot Doggo (MFR) | **joS2MASTER**: Chocolate Chip Bat Dragon (MFR) |
+| 12:15 | **UltttraHamsterGang**: Water Rabbit (MR) | **werreriss0**: Amami Rabbit (MFR) |
+| 12:15 | **lolguythe5**: Haetae (FR), Shrew (R), Tiny Wings, Ride-A-Pet Potion, Skelicorn (NR) | **elbel_707**: African Wild Dog (FR) |
+| 12:15 | **UltttraHamsterGang**: Binturong (MFR), Toaster Hat | **cat_2025641**: Unicorn Horn |
+| 12:15 | **Toshhmia9_9**: Jester Dragon (FR), Ride-A-Pet Potion ×4 | **mushromsubstrate**: Strawberry Hatchlings (FR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
