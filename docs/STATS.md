@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 02:11 UTC by the scrape workflow._
+_Updated 2026-12-16 02:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 02:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 52,302 | 2026-12-16T02:11 |
-| elve | 36 | 59,223 | 2026-12-16T02:10 |
+| amvgg | 36 | 52,457 | 2026-12-16T02:15 |
+| elve | 36 | 59,271 | 2026-12-16T02:16 |
 
-## AMVGG completed trades: 171,380 total
+## AMVGG completed trades: 171,400 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 322 |
+| 2026-12-16 | 342 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 02:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:11 | **elproXD_7v7**: Pain au Chat ×6 | **chichaysz**: Ride-A-Pet Potion |
-| 02:11 | **L0NELYCHRISY**: Rainbow Maker, Glacier Kitsune (NFR), Ballet Swan (R) | **ItsFifiBxbes**: Cryptid (FR) |
-| 02:11 | **bruisedmytoe**: Munchkin Cat (FR), Ride-A-Pet Potion ×3, Strawberry Penguin (R) | **TMDung20**: Kangaroo (FR), Ride-A-Pet Potion ×2 |
-| 02:11 | **PhoenixEpic85**: Three Blind Mice ×12 | **Pm_makenle**: Ride-A-Pet Potion |
-| 02:11 | **El_Hinumano**: Reindeer Dragon ×17 | **Slayallday1231230**: Matcha Cat |
-| 02:11 | **Vavive128**: Crystal Egg ×18 | **Artloverpaintlover**: Ride-A-Pet Potion |
-| 02:11 | **SlayingXavidd**: Solaris (MFR) | **sweetn6thing**: Golden Penguin (MFR) |
-| 02:11 | **Traitor2510**: Cow (FR), Munchkin Cat (R) | **ELOSOCURIOSO**: Goose (FR), Ride-A-Pet Potion |
-| 02:11 | **xXrainbow4lifeXxx**: Evil Unicorn (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Sxapphxre**: Cow (FR) ×3 |
-| 02:11 | **Joey10_tt**: Strawberry Hatchlings (R) | **ianbpb8**: Strawberry Hatchlings, Pupcicle |
-| 02:11 | **livelycouture**: General Sheepdog (N) | **Fruit_Kittie**: Ride-A-Pet Potion |
-| 02:06 | **mwental4ling**: Matcha Cat ×4, Catte ×4, Chihuahua ×4 | **ang3licbwnni**: Matcha Cat (N) |
-| 02:06 | **shellyy_026**: Kangaroo (NFR), Fly-A-Pet Potion ×2, Water Rabbit (N) | **Sanster47**: Alpaca |
-| 02:06 | **goddess_godcatreal**: Elf Hat, Three Blind Mice ×4 | **ElMominos**: Ride-A-Pet Potion ×2 |
-| 02:06 | **critiyana**: Blue Dog (FR), Chicken (NFR), Shrew, Swan (R), Black Panther | **Jorge4985**: Siamese Cat (FR) |
+| 02:15 | **paldoalways34**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×6, Unicorn (R), Unicorn, Pupcicle ×4 | **evoo_luires**: Panda (MFR) |
+| 02:15 | **krxadm3**: Crystal Egg ×18 | **Artloverpaintlover**: Ride-A-Pet Potion |
+| 02:15 | **yuumiuro**: Puffer Fish ×2, Pupcicle | **Alycialolpop1**: Ride-A-Pet Potion ×3 |
+| 02:15 | **SrDanelia**: Candicorn (R) ×4, Candicorn (NFR), Turtle (NFR), Peppermint Penguin (R), 2022 Birthday Cake | **yeetimaheadout7**: Owl (FR) |
+| 02:15 | **Alycialolpop1**: Ride-A-Pet Potion | **miyuki0_5**: Pretty Pony |
+| 02:15 | **N0T_ASQ1T**: Goose (NR), Candicorn, Sugar Glider (FR), Lion (FR), Peppermint Penguin (R) ×2, Elephant, Candyfloss Chick (R) ×2, Munchkin Cat (NFR), Arctic Reindeer, 2022 Birthday Cake | **Zane_0455**: Giraffe (FR) |
+| 02:15 | **bypalmas**: Yeti (MFR), Apple Owl (MFR), Candy Cane Snail (MR) | **NOBIIIEEE11**: Winged Tiger (NFR) |
+| 02:15 | **Silv_ry**: Polar Bear | **st4rinthesky_sayhi**: Ride-A-Pet Potion ×3 |
+| 02:15 | **isthistagalog256**: Pig ×2, Lion (R), Spring Bunny Hood, Ride-A-Pet Potion ×12 | **stefkazzz**: Goose (FR) |
+| 02:15 | **Only_Gio123**: Parrot (NFR) | **Silv_ry**: Chocolate Chip Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (FR) |
+| 02:15 | **psycqrrl**: Arctic Fox, Ride-A-Pet Potion ×4 | **Zbleekky**: Tiny Wings |
+| 02:15 | **imst1llh3r**: Candicorn, Spring Bunny Hood | **Yxian_029**: Kangaroo (FR) |
+| 02:15 | **Urlocalemoyguy2**: Fly-A-Pet Potion ×15 | **LutfianasOver**: Turtle (FR) |
+| 02:15 | **Ilovefortnighttehe**: Haetae, Harp Seal (M), Diamond Hamster (NR) | **Lovey_altacc9**: Strawberry Hatchlings (MFR) |
+| 02:15 | **UnknownRace1332**: Mermicorn, Pig (FR), Ride-A-Pet Potion | **payungoreng**: Cabbit (FR) |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
