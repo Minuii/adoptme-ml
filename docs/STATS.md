@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 12:41 UTC by the scrape workflow._
+_Updated 2026-12-16 12:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 12:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 71,639 | 2026-12-16T12:40 |
-| elve | 36 | 82,332 | 2026-12-16T12:40 |
+| amvgg | 36 | 71,788 | 2026-12-16T12:45 |
+| elve | 36 | 82,376 | 2026-12-16T12:46 |
 
-## AMVGG completed trades: 172,819 total
+## AMVGG completed trades: 172,851 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 1,761 |
+| 2026-12-16 | 1,793 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 12:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:41 | **doraatje122**: Dalmatian (FR) ×2, Arctic Reindeer (FR), Fairy Bat Dragon (FR) ×3, Dragonfruit Fox (MFR), Alley Cat (MFR), Dango Penguins (MFR), Harp Seal (MFR), Siamese Cat | **Plauer_P**: Giraffe (FR), Ride-A-Pet Potion |
-| 12:41 | **Hollyricho1**: Bluebottle Fly ×18 | **ilovsigaen**: Ride-A-Pet Potion |
-| 12:41 | **Ggyyuhhhj**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **Official_Izachar3**: Rose Dragon (FR) |
-| 12:41 | **ssecrettss**: Reindeer Dragon (MR) | **YABROGHEE**: Ride-A-Pet Potion ×5 |
-| 12:41 | **Za_Zizi**: Rubber Ducky (M) ×3 | **ilovsigaen**: Ride-A-Pet Potion |
-| 12:41 | **medineDeTr1**: Ride-A-Pet Potion | **diorrqts**: Skunk (N), Bat |
-| 12:41 | **PrincessA1496**: Copycat | **MilanaPetr1111**: Unicorn (NFR) |
-| 12:36 | **battyxz1**: Rainbow Stroller | **sos_lolka1**: Ride-A-Pet Potion |
-| 12:36 | **whosliae**: Crocodile (FR), Frost Fury (FR), Chocolate Dutch Guinea Pig (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **02_Hxl**: Turtle (FR) |
-| 12:36 | **ayeeeAva**: Puffer Fish (MFR) | **amvgg_fortrades**: Pirate Hermit Crab (MFR) |
-| 12:36 | **krash_krashei**: Golden Dragon, Bobageist, Orca (N), Hooray, Pomeranian, Starfish, Australian Kelpie, Boohoo, Ox | **1blissKa**: Ride-A-Pet Potion |
-| 12:36 | **roblox_user_1554000708**: Jimothy ×6, Cherry Blossom Flower Sticker ×4 | **jdjcnfjdjxfjfjxjcj**: Ride-A-Pet Potion |
-| 12:36 | **Christopher111076**: Ice Cream Cone Hat, Magic House Door | **AzalinkaMalinka02**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 |
-| 12:36 | **killerman_xd1**: Reindeer Dragon ×9 | **Anytka_Star007**: Ride-A-Pet Potion |
-| 12:36 | **THEDUDECOUZIN**: Strawberry Hatchlings (FR), Fly-A-Pet Potion | **AlexIsPrettyCutie**: Strawberry Tortle |
+| 12:45 | **hanb3ki**: Arctic Reindeer (FR), Fly-A-Pet Potion | **lIIIllIllllIIIIIIII**: Turtle (FR), Albino Monkey (FR), Arctic Fox (FR) |
+| 12:45 | **vdlad9875**: Fly-A-Pet Potion | **mylinad0**:  |
+| 12:45 | **VaXaPok_777**: Grim Dragon (R) | **Paimonde**: Moon Rabbit (M), Snowshoe Hare (N) ×3, Burger Boots |
+| 12:45 | **Valery_Unicorn2011**: Frost Dragon Backpack, Frost Dragon Collar, Frost Dragon Headband, Reindeer Dragon (MFR) | **lemon55001**: Owl (FR) |
+| 12:45 | **fqlfyfujdyj**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2, Thunderfisher (N) | **ksjdjsky**: Arctic Fox |
+| 12:45 | **danfg3654**: Spring Bunny Nose, Spring Bunny Feet | **00Nashe4ka00**: Toyshop House |
+| 12:45 | **itzz_Keys**: Ride-A-Pet Potion, Reindeer Dragon, Galaxy Explorer Helmet, Love Letter | **rossstik576**: Unicorn (FR) |
+| 12:45 | **Bamboleylo2026**: Turtle (FR), Arctic Fox (R), Slime (NR), Fly-A-Pet Potion ×2, Pet Handler Pro Certificate ×7 | **RBstela**: Dalmatian (FR) |
+| 12:45 | **Eugenia873**: Werewolf (FR), Matcha Cat | **HyPeR_YT135**: Kangaroo (FR) |
+| 12:45 | **nanaminanasa**: Ezo Flying Squirrel ×5, Koi Carp | **cl1viiax**: Ride-A-Pet Potion |
+| 12:45 | **princess_pizzanice**: Strawberry Hatchlings, Ride-A-Pet Potion | **Traderieeeeeeeee1**: Arctic Dusk Dragon (FR), Slime (N) |
+| 12:45 | **ZoomsIsland8936**: Reindeer Dragon ×15 | **izumii_yuna**: Ride-A-Pet Potion |
+| 12:45 | **CulturalPhiilistine**: Arctic Fox (R) | **KIDS_501**: Ride-A-Pet Potion ×9 |
+| 12:45 | **CulturalPhiilistine**: Border Collie (R) | **Milk_Roblox3001**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 |
+| 12:45 | **Vxlyrics**: Gummy Guana (M), Nurse Shark (M) | **YABROGHEE**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
