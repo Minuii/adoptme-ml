@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 18:16 UTC by the scrape workflow._
+_Updated 2026-12-16 18:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 18:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 82,848 | 2026-12-16T18:15 |
-| elve | 36 | 95,325 | 2026-12-16T18:16 |
+| amvgg | 36 | 83,193 | 2026-12-16T18:26 |
+| elve | 36 | 95,874 | 2026-12-16T18:25 |
 
-## AMVGG completed trades: 174,149 total
+## AMVGG completed trades: 174,194 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 3,091 |
+| 2026-12-16 | 3,136 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 18:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:15 | **RblxInland6822**: Christmas Egg, Tilcayo | **Nothing2Cow_adoptme6**: Cow (FR), Ride-A-Pet Potion |
-| 18:15 | **cherry_blast2**: Ride-A-Pet Potion | **TinyBunnyhere**: Paint Sealer ×18 |
-| 18:15 | **RblxInland6822**: Christmas Egg, Tilcayo | **Nothing2Cow_adoptme6**: Cow (FR), Ride-A-Pet Potion |
-| 18:15 | **trapledy31**: Mrs. Whiskerpips (FR) | **036daylan**: Ride-A-Pet Potion |
-| 18:15 | **juan66670**: Rose Dragon | **Hugchamb**: Fly-A-Pet Potion ×2 |
-| 18:15 | **ervhkizyyy**: Cow (FR), Fly-A-Pet Potion ×2 | **xqde1xalt3**: Strawberry Shortcake Bat Dragon (FR) |
-| 18:15 | **AMELIESFABXO**: Lynx (MFR), Mule (MFR), Candy Cane Snail (MFR) | **Darkdemon_55555**: Hare (MFR) |
-| 18:15 | **taaxkxkxxm**: California Condor (MFR) | **verazzx700**: Ride-A-Pet Potion |
-| 18:15 | **trapledy31**: Cozy Mistletroll (FR) | **036daylan**: Ride-A-Pet Potion |
-| 18:15 | **Pablo1_trades**: Strawberry Hatchlings (FR), Ride-A-Pet Potion ×6 | **miel_studioUWU**: Rain Cloud Hat |
-| 18:15 | **xmikaeq**: Cabbit (MFR), Giraffe (FR), Cupid Dragon (NFR), Strawberry Penguin (NFR) | **teexcu**: Bat Dragon (FR) |
-| 18:15 | **HahaTigrica**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion ×4 | **Yakubiso**: Turtle (FR) |
-| 18:11 | **Bpdans**: Paint Sealer ×15 | **Robloxiana_xxx2011**: Ride-A-Pet Potion |
-| 18:11 | **lautryia**: Emberlight (MFR), Toasty Red Panda (MFR) | **dashe4kavbb**: Gargoyle (MFR) |
-| 18:11 | **oeih61**: Elephant (R), Ring-Tailed Lemur (R), Unicorn, Moon Rabbit (NR), Water Rabbit (NR), Happy Duckling (NFR), Fly-A-Pet Potion | **op_con0**: Sugar Glider (R) |
+| 18:26 | **im_faith2200**: Business Monkey (MFR), Sloth (MFR), Momma Moose (MR) | **sxqziis**: Mule (MFR) |
+| 18:26 | **airryyx**: Dancing Dragon (FR), Koi Carp (M) | **Adeidjt**: Toyshop House |
+| 18:26 | **alt22_master**: Cryptid (FR) | **Alewolfie15**: Goose (FR), Goose (R) |
+| 18:26 | **VICTORIA_PLAYZ723**: Banana Hat, Bat Wings | **Mmaxii16**: Shadow Aura |
+| 18:26 | **DeyzziXD**: Reindeer Dragon ×9 | **Elwanizk**: Ride-A-Pet Potion |
+| 18:26 | **1am_hungry1**: Storm Condor (M), Mummy Spider (M) | **wzxsaqz**: Ride-A-Pet Potion |
+| 18:26 | **xluvvmel**: Rainbow Maker | **akzoad**: Glacier Moth (MFR) |
+| 18:26 | **FuryMoon29021**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Chocolate Chow-Chow | **Frisk_undertaleSoul7**: Sakura Spirit |
+| 18:26 | **s_ixu**: Frost Dragon (NFR) | **AutoHasRisen**: Fairy Bat Dragon (FR) ×2, Cow (FR) ×3, Cow (R), Albino Monkey (FR) ×3, Turtle (FR) ×3, Turtle (NFR), Lion (R), Ride-A-Pet Potion |
+| 18:26 | **Ilovedarya35**: Panda (NFR) | **yk_xlea**: Ride-A-Pet Potion ×4 |
+| 18:26 | **blessed0anggel**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **lera64701**: Candicorn (NFR) |
+| 18:26 | **avryeu**: Chocolate Chip Bat Dragon (NFR) | **Tosya33339**: Cryptid (FR) |
+| 18:26 | **tfuexew**: Brown Springer Spaniel (MFR), Dancing Dragon (R) | **pesnyaups9**: Kelp Captain (MFR) |
+| 18:26 | **OBV_095**: Koala (MFR) | **yk_xlea**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
+| 18:26 | **ggppyurt77j**: Dango Penguins | **Little_babydaisy**: Bunny Swirl, Flower Power Duckling, Chihuahua |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
