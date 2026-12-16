@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 17:56 UTC by the scrape workflow._
+_Updated 2026-12-16 18:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 17:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 82,155 | 2026-12-16T17:56 |
-| elve | 36 | 94,628 | 2026-12-16T17:55 |
+| amvgg | 36 | 82,318 | 2026-12-16T18:00 |
+| elve | 36 | 94,689 | 2026-12-16T18:01 |
 
-## AMVGG completed trades: 174,093 total
+## AMVGG completed trades: 174,101 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 3,035 |
+| 2026-12-16 | 3,043 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,14 @@ _Updated 2026-12-16 17:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 18:00 | **Romashka47684**: Fairy Bat Dragon (FR), Strawberry Shortcake Bow | **tur_1max**: Turtle (FR) |
+| 18:00 | **Serispq**: Siamese Cat (MFR), Silverback Gorilla (MFR), Copycat (NR) | **Dima_98909**: Frost Dragon (FR) |
+| 18:00 | **Candron6**: Hedgehog (FR), Fly-A-Pet Potion ×13, Ride-A-Pet Potion ×4 | **itemhouse1**: Evil Unicorn (FR) |
+| 18:00 | **keonpetholder**: Coyote (NR) | **anyapied**: Ride-A-Pet Potion |
+| 18:00 | **VibingMelly**: Candicorn (MFR), Frost Fury (NFR), Christmas Pudding Pup (NFR), Spring Bunny Hood | **leaguillermo0122**: Crow (FR) |
+| 18:00 | **shadowlol12783**: African Wild Dog (FR), Irish Water Spaniel (NFR), Strawberry Tortle (R), Frost Unicorn (R), Pig (MFR), Queen Bee (MFR), Werewolf (NFR) | **leaguillermo0122**: Parrot (NFR) |
+| 18:00 | **love_cat6242**: Dango Penguins (N), Cake Friend | **RainiexR10**: Dango Penguins (NR) |
+| 18:00 | **9k_cloudxs**: Reindeer Dragon ×9 | **fgr5hyjd**: Ride-A-Pet Potion |
 | 17:56 | **I10q_VeC**: Choco Penguin (N), Choco Penguin | **naccwen**: Ride-A-Pet Potion |
 | 17:56 | **snowy90565**: Pig (FR), Glyptodon Ducky (M) | **Miss_Navyy**: Hare (NR) |
 | 17:56 | **Rica_Anne123**: Canadian Goose, Amami Rabbit, Mongoose, Triceratops, Thorny Devil | **booluqx**: Ride-A-Pet Potion |
@@ -46,14 +54,6 @@ _Updated 2026-12-16 17:56 UTC by the scrape workflow._
 | 17:56 | **ZoomUYZoom073**: Fly-A-Pet Potion | **b1beHw4tzurnim**: Reindeer Dragon ×18 |
 | 17:56 | **towerlove_gg**: Ankylosaurus (N), 2022 Birthday 5 Badge | **jsvngou**: Ride-A-Pet Potion |
 | 17:56 | **Ilovedarya35**: Sunglider (MR), Chameleon (MR) | **Irtjang**: Ride-A-Pet Potion ×15 |
-| 17:56 | **Thebossoflaughter**: Rain Cloud Hat | **tansywhiskers**: Binturong (MFR) |
-| 17:56 | **linica_q**: Goose (MFR), Sugar Glider (MFR), Cow (FR), Unicorn Horn, Ice Cream Cone Hat ×2, Spring Bunny Hood, Peppermint Penguin (FR) | **Aphmauloveal**: Giraffe (NFR) |
-| 17:56 | **PrincezzNatty**: Ride-A-Pet Potion | **ashleenee_xo**: Hooray Pink Mega Neon Paint |
-| 17:56 | **ervhkizyyy**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion | **Bruniepie**: Sugar Glider (FR) |
-| 17:56 | **kiraaqqw**: Binturong, Amami Rabbit, Gold Tiara, Viking Helmet | **dian_diW**: Pet Handler Pro Certificate |
-| 17:56 | **anote36**: Royal Palace Spaniel (N), Ghostly Cat (N), Reindeer Dragon ×2 | **dian_diW**: Ride-A-Pet Potion ×2 |
-| 17:56 | **kaltainxo**: Chocolate Dutch Guinea Pig, Brown Bear, Dango Penguins, Fly-A-Pet Potion, Kiwi (R) | **gojosleftshoe01**: Strawberry Hatchlings |
-| 17:56 | **ZAR4IKJ_1237**: Crocodile (FR) | **direyeva2013**: Strawberry Tortle (FR), Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
