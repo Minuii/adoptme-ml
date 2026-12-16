@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 15:46 UTC by the scrape workflow._
+_Updated 2026-12-16 15:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 15:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 77,674 | 2026-12-16T15:45 |
-| elve | 36 | 89,165 | 2026-12-16T15:46 |
+| amvgg | 36 | 77,995 | 2026-12-16T15:56 |
+| elve | 36 | 89,646 | 2026-12-16T15:55 |
 
-## AMVGG completed trades: 173,545 total
+## AMVGG completed trades: 173,554 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 2,487 |
+| 2026-12-16 | 2,496 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 15:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 15:56 | **nikysha009**: Cabbit | **Rica_Anne123**: Unicorn Horn, Tiny Wings, Ice Cream Cone Hat, Spring Bunny Feet |
+| 15:56 | **M40LVRRI**: Cow (MFR), Tortoiseshell Guinea Pig (FR), Tortuga de la Isla (NFR), Royal Palace Spaniel (MR), Arctic Dusk Dragon (NFR) | **Nessa_CharliOmg287**: Frost Dragon (R) |
+| 15:56 | **zow_98alt**: Chocolate Chip Bat Dragon (R) | **P1P3_NUB**: Ninja Monkey (MFR), Choco Penguin (N), Panda (R), Brown-Chested Pheasant (N) |
+| 15:56 | **BlackCatPro_11**: Zebra (N), Caramelgeist (N), Tegu (N), Jiggly Jerboa (N), Black Tiger (N) | **lixxipush**: Parakeet (FR) |
+| 15:56 | **Ilovedarya35**: Lion Cub (MFR) | **10maya_140311**: Rainbow Maker, French Bulldog (MFR), Tiny Wings, Ride-A-Pet Potion ×4, Snowshoe Hare (M), Pom Pom Lemming (M) |
+| 15:56 | **khaoixx**: Jester Dragon (MFR) | **ItsNickk310**: Ballet Swan (MFR) |
+| 15:51 | **astra_ww8**: Ram (R), Happy Duckling, Sea Turtle, Quetzalcoatl | **ugl4st3phan**: Fly-A-Pet Potion |
+| 15:51 | **nnoixz**: Rainbow Stroller | **xiiiireh**: Ride-A-Pet Potion |
+| 15:51 | **jboonw**: Strawberry Hat, Rainbow Stroller | **sjkshwiei**: Ride-A-Pet Potion ×2 |
 | 15:45 | **demidemi444**: Reindeer Dragon | **fridayvery**: Lynx |
 | 15:45 | **ycygxycychc**: Blazing Lion, Cryptid (FR) ×3, Pancake Stack | **katxyria**: Blazing Lion (NFR) |
 | 15:45 | **Vip47159**: Reindeer Dragon ×7 | **Backlajan_bakie**: Ride-A-Pet Potion |
 | 15:45 | **G1LL_G00RE**: Lion | **Dany_6556**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×3 |
 | 15:45 | **Pastelthebunny1**: Glyptodon Ducky (M) | **pankrasiia**: Paint Sealer ×6 |
 | 15:45 | **simlexz**: Rhino (FR), Dingo (NR) | **Popp_902**: Fly-A-Pet Potion |
-| 15:45 | **Yanni2708**: Cryptid (R), Candicorn | **qweertyuiooppd**: Goose (NFR) |
-| 15:45 | **Marilynbrandt662**: Crow (FR), Cryptid (FR), Cherry-On-Top | **tr4d3s_adoptnew**: Frost Dragon (FR) |
-| 15:45 | **samanxyxy2**: Candy Hare (NR), Ring-Tailed Lemur (R), Turtle (FR) | **op_con0**: Alpaca |
-| 15:45 | **Roblox97909786**: Expandable Luxury Mansion | **draike_tzu8262**: Pet Handler Pro Certificate |
-| 15:45 | **BarrettVintage**: Paint Sealer ×6, Lemonade Stand | **chloe_dacatXD**: Reindeer Dragon ×3 |
-| 15:45 | **electrolytia**: Alpaca (MFR), Unicorn Horn, Goose (NFR), Cabbit (NR), Copycat (MR), Candyfloss Chick (NFR) | **hxuntedbunni**: Cryptid (MFR) |
-| 15:45 | **polina838e**: Shrew (NFR), Elephant (FR), Border Collie (R), Strawberry Tortle, Emperor Gorilla (R), Punk Pony (MR), Cherry Blossom Hang Glider, Fly-A-Pet Potion | **yk_xlea**: Kangaroo (MFR) |
-| 15:45 | **zlixy7**: Ride-A-Pet Potion ×2 | **MooseNU941**: Reindeer Dragon ×17 |
-| 15:45 | **Amelia_another**: Yeti, Firefly, Influencer Gibbon, Pain au Chat, Seagull, Snowshoe Hare | **utyryuto**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
