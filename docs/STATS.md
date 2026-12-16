@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 18:31 UTC by the scrape workflow._
+_Updated 2026-12-16 18:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 18:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 83,367 | 2026-12-16T18:30 |
-| elve | 36 | 95,897 | 2026-12-16T18:31 |
+| amvgg | 36 | 83,693 | 2026-12-16T18:40 |
+| elve | 36 | 96,549 | 2026-12-16T18:40 |
 
-## AMVGG completed trades: 174,228 total
+## AMVGG completed trades: 174,261 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 3,170 |
+| 2026-12-16 | 3,203 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 18:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:30 | **minismudgepanda**: Orangutan (M), Crimson Cape ×4 | **Popp_902**: Mr. Whiskerpips |
-| 18:30 | **Marilynbrandt662**: Mermicorn (M), Cabbit (NR), Rainbow Maker, Unicorn Horn ×2, Toaster Hat | **ljwempire777**: Frost Dragon (FR) ×2 |
-| 18:30 | **ju970jals**: Reindeer Dragon ×7 | **iispvv**: Ride-A-Pet Potion |
-| 18:30 | **stefkazzz**: Pet Handler Pro Certificate ×2, Ride-A-Pet Potion | **luvzzie0**: Ring-Tailed Lemur (R) |
-| 18:30 | **coolpia52**: Candicorn | **hadleyg2010**: Great Pyrenees (MFR) |
-| 18:30 | **linksss12401**: Pupcicle (N), Ride-A-Pet Potion | **nkk4453**: Hare |
-| 18:30 | **knuxaust**: Giant Panda (FR), Candicorn ×2, Dragonfruit Fox (MFR) | **joS2MASTER**: Strawberry Shortcake Bat Dragon (NFR), Puffin (MFR), Crocodile (NFR), Border Collie |
-| 18:30 | **guybrain284910**: Munchkin Cat (FR), Pet Handler Pro Certificate, Ride-A-Pet Potion ×3, Bready Necklace, Golden Lettuce | **Moondolllescent7**: S'mores Raccoon (M) |
-| 18:30 | **Oneran0**: Tilcayo (R) | **LillTampie**: Crocodile (R) |
-| 18:30 | **Cinzsins**: Bat Dragon (NFR) | **warrior_0223**: African Wild Dog (MFR), Frost Dragon (FR), Ice Cream Cone Hat, Mini Pig (R) |
-| 18:30 | **poly0950**: Ride-A-Pet Potion ×6 | **is_Hector**: Frost Fury (FR) |
-| 18:30 | **000xxxxeeewww**: Crimson Cape (R), Reindeer Dragon, Choco Penguin (N), Crystal Egg | **wrixcte**: Ride-A-Pet Potion |
-| 18:30 | **Bubblegumstarzzz**: Ride-A-Pet Potion | **pr9ttyZ**: Winged Horse (FR) |
-| 18:30 | **MartiAragonyt**: Ride-A-Pet Potion ×2, Pupcicle | **wrixcte**: Squid (N) |
-| 18:30 | **botoxedbody**: Goose (FR) | **Eugenia873**: Cow (FR), Fly-A-Pet Potion ×3, Elf Hat, Ride-A-Pet Potion ×2 |
+| 18:40 | **Franky12ii**: Jiggly Jerboa (M) | **k111oshi**: Clockwork Mouse (M) |
+| 18:40 | **Liza_shamsterr**: Fairy Bat Dragon (FR), Cow (FR), Pupcicle | **Goodnews2013**: Fairy Bat Dragon (NFR) |
+| 18:40 | **krytoutwix**: Celebrity Mansion | **tim3008timi**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 18:40 | **SkaterPlayzQueen2016**: Copycat (M), Munchkin Cat (M), Flaming Fox (MFR), Mermicorn (NFR), Unicorn Horn, Chocolate Dutch Guinea Pig (MR), Kangaroo (FR), Pumpkin Friend (MFR) | **Markopolisen9**: Cabbit (MFR) |
+| 18:40 | **Girlieisagirlnow**: Fairy Bat Dragon (FR) | **goodvibes_only211**: Munchkin Cat, Lion (FR), Polar Bear |
+| 18:40 | **padrushka_romashka**: Arctic Reindeer (FR), Turtle (FR), Jester Dragon (NR) | **bacon_bulgarin555**: Hare (MFR), Cow (FR), Ride-A-Pet Potion |
+| 18:40 | **benju_16**: Ezo Flying Squirrel ×18 | **TasyaW1nxy**: Ride-A-Pet Potion |
+| 18:40 | **poly0950**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Ilovedarya35**: Aussie Egg |
+| 18:36 | **cool_W0mAnnn**: Crocodile (FR), Pet Handler Pro Certificate ×2, Fly-A-Pet Potion, Ride-A-Pet Potion | **nastysa14888**: Flamingo (FR) |
+| 18:36 | **GrindAccount_N1**: Siamese Cat (M) | **The1AndOnlyClyde**: Strawberry Hatchlings (N), Silverback Gorilla (NFR), Turtle (NFR), Blue Dog (NFR), Owlbear (NFR) |
+| 18:36 | **trapledy31**: Emu (N) | **tigersx_o**: Ride-A-Pet Potion |
+| 18:36 | **Laktozik1**: Easter 2020 Egg | **7ckyy**: Ride-A-Pet Potion |
+| 18:36 | **Nikito4ka_mm2**: Turtle (FR) | **prun_es**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×8 |
+| 18:36 | **purpleshimmerstars**: Pain au Chat | **sologatos16**: Chihuahua |
+| 18:36 | **Jztrfhvj**: Wild Boar | **vivvlly**: Silverback Gorilla (FR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
