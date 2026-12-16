@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 19:16 UTC by the scrape workflow._
+_Updated 2026-12-16 19:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 19:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 84,902 | 2026-12-16T19:15 |
-| elve | 36 | 97,851 | 2026-12-16T19:16 |
+| amvgg | 36 | 85,244 | 2026-12-16T19:25 |
+| elve | 36 | 98,393 | 2026-12-16T19:25 |
 
-## AMVGG completed trades: 174,417 total
+## AMVGG completed trades: 174,456 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 3,359 |
+| 2026-12-16 | 3,398 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 19:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:15 | **agyhxttrxp3**: Caterpillar | **headshotw0**: Ride-A-Pet Potion ×9 |
-| 19:15 | **prorabik_krytou**: Giraffe (FR), Matcha Cat | **clubeyes**: Sugar Glider (MFR), Cow (FR), Candyfloss Chick (FR) |
-| 19:15 | **Aslie_17**: Fly-A-Pet Potion ×3 | **Candron6**: Ride-A-Pet Potion ×6 |
-| 19:15 | **Crazy_Wolfien**: Chocolate Chip Bat Dragon (FR) ×4, Orchid Butterfly (FR), Turtle (FR) | **Cryptoscutiee**: Frost Dragon (FR) |
-| 19:15 | **userulikk**: Mr. Whiskerpips (MR), Eggnog Dog (MR), Harp Seal (N), Silverback Gorilla | **Nastymiopi**: Turtle (FR) |
-| 19:15 | **swaroff**: Fly-A-Pet Potion | **Candron6**: Ride-A-Pet Potion ×2 |
-| 19:15 | **prettypink123a**: Fly-A-Pet Potion | **Candron6**: Ride-A-Pet Potion ×2 |
-| 19:15 | **2022birthdaypwsadm**: Giraffe (NFR), Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR) | **mgodson6**: Balloon Unicorn (NFR), Sugar Glider (MFR) |
-| 19:15 | **Anormalkat0**: Yeti (NR) | **qwpxxx0**: Kitty Biscuit ×4 |
-| 19:15 | **manon_meretreal**: Alpaca (FR) | **lizzy_th3phenomena**: Haetyphoon (MFR) |
-| 19:15 | **BigNaiLaure**: Tuxedo Cat (MFR), Pretty Pony (MFR), Chocolate Dutch Guinea Pig (MFR), Frostbite Cub (MFR) ×2 | **Lapiseroch2**: Ring-Tailed Lemur (MFR) |
-| 19:15 | **XAxelX88**: Kiwi (MFR), Harp Seal (MFR) | **kroko182**: Tortoiseshell Guinea Pig (NFR) |
-| 19:15 | **nightgamerz101**: Royal Palace Spaniel, Black Springer Spaniel | **BigNaiLaure**: Pink Betta Fish ×4 |
-| 19:15 | **J0S3PH_2006**: Scarecrow Cat | **melontcrts**: Snowshoe Hare ×3 |
-| 19:15 | **1kwxc**: Ride-A-Pet Potion | **HUGCAT89**: Snowshoe Hare ×11 |
+| 19:26 | **hisd3sires**: Pig (NR) | **Lol_345004**: Goldhorn (MFR) |
+| 19:26 | **Emidance14**: Ride-A-Pet Potion, Halloween White Skeleton Dog, Narwhal, Wildfire Hawk, Australian Kelpie, Nutcracker Squirrel | **mariopad021**: Pupcake (N) |
+| 19:26 | **jam0khurt**: Bloodhound ×4 | **imsIump**: Ride-A-Pet Potion |
+| 19:26 | **tutia142582**: Back Taco | **imsIump**: Skelicorn ×5 |
+| 19:26 | **3yntkl**: Munchkin Cat (MFR) | **barrackpalinka1**: Hot Doggo, Sakura Spirit, Honey Badger, Turtle (FR), S'mores Raccoon (N), Burger Bear (R), Meerkat, Hawk |
+| 19:26 | **Erencovar**: Reindeer Dragon ×8 | **BarbaraAmongUs**: Ride-A-Pet Potion |
+| 19:26 | **avigail123love**: Hot Doggo (R) | **Willowstorm_WaCa**: Lion, Papa Moose, Sheeeeep, Phantom Dragon (R), Jester Dragon, Brown Bear, Flaming Fox, Ride-A-Pet Potion |
+| 19:26 | **cowicutesy**: Chocolate Chip Bat Dragon (FR) | **HellBeeX**: Cabbit (FR), Ride-A-Pet Potion ×3 |
+| 19:26 | **Itsme_Anna2000**: Ride-A-Pet Potion ×2 | **Amelia_rikk**: Ketchup and Mustard Jetpack |
+| 19:26 | **SmallestMascot**: Cupid Dragon (NFR) | **Amelia_rikk**: Chocolate Chip Bat Dragon (FR) |
+| 19:26 | **nloxri**: Chocolate Dutch Guinea Pig (R) | **dian_diW**: Fly-A-Pet Potion |
+| 19:26 | **y2kLaloy2k**: Polar Bear, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Alisa_mal**: Strawberry Hatchlings |
+| 19:26 | **Shebby7771**: Strawberry Clip, Paint Sealer, Winter 2024 Sticker Pack | **Xxgh0stlxX**: Strawberry Shortcake Bow |
+| 19:26 | **Ferrxwq**: Groundhog (NR), Unicorn Horn, Ride-A-Pet Potion | **Idjdhkdbdhdkxhdjdj**: Alpaca (FR) |
+| 19:26 | **HALLOKITTENNSS**: Merhorse ×3, Musk Ox ×4 | **Bunny_189659**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
