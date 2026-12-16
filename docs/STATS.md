@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 16:16 UTC by the scrape workflow._
+_Updated 2026-12-16 16:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 16:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 78,663 | 2026-12-16T16:16 |
-| elve | 36 | 90,364 | 2026-12-16T16:16 |
+| amvgg | 36 | 79,040 | 2026-12-16T16:26 |
+| elve | 36 | 90,921 | 2026-12-16T16:25 |
 
-## AMVGG completed trades: 173,650 total
+## AMVGG completed trades: 173,684 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 2,592 |
+| 2026-12-16 | 2,626 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 16:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:16 | **ayeeeAva**: Skelicorn (M), Pet Handler Pro Certificate | **Flopaa_ok**: Mrs. Whiskerpips (MFR) |
-| 16:16 | **PleaseNoDroppingPets**: Ride-A-Pet Potion ×3 | **C0rry_playz**: Brown Bear |
-| 16:16 | **PrincezzNatty**: Haetae (FR), Majestic Pony (MR), Ride-A-Pet Potion ×2, Pancake Stack | **jellyfish1248396**: Strawberry Hatchlings (MFR) |
-| 16:16 | **Containeringranch**: Kangaroo (FR), 2022 Birthday Party Horn ×2, Pet Handler Pro Certificate | **Night_Shadow0912**: Goose (R) |
-| 16:16 | **rinzwql**: Unicorn Horn, Goth Shoes, Toaster Hat | **alxx_250**: Halo |
-| 16:16 | **Itz_urmother4**: Peppermint Penguin (FR), Fly-A-Pet Potion | **Lda280**: Sugar Glider (FR) |
-| 16:16 | **HectorAburrudo**: Dragonfruit Fox | **depressedoll**: Chihuahua ×6 |
-| 16:16 | **XxKAM_DimochkaxXx**: Kangaroo (FR), Hare (NR), Pig (FR), Fly-A-Pet Potion, Cherub Chipmunk (M) | **F9ijei1488**: Goose (FR) |
-| 16:16 | **Lixxxvy**: Pig (FR) | **PARAZITKA14888**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
-| 16:16 | **LvxlyCloudz**: Rainbow Maker, Border Collie (MFR), Cabbit (NFR), Angel Wings | **chipsyZdupy183**: Cabbit (MFR) |
-| 16:16 | **shreevzy77**: Candicorn (NFR) | **lera64701**: Strawberry Hatchlings (NFR) |
-| 16:16 | **lavamanos88**: Cow (FR), Cabbit (R), Undead Jousting Horse (R), Chocolate Dutch Guinea Pig (N) | **Markopolisen9**: Haetae (FR) |
-| 16:16 | **unicorn_cupcake7567**: Vanilla Penguin, Mrs. Whiskerpips | **Fresita_Rositaone**: Dango Penguins |
-| 16:16 | **WhinyBuny**: Cow (NFR), Rainbow Maker, Tiny Wings ×4, Toaster Hat ×2, Ice Cream Cone Hat ×5, Spring Bunny Hood ×5 | **ElFanan_Asser**: Frost Dragon (FR) |
-| 16:16 | **LAV1OMGXFAIRY**: Frost Dragon (FR), Moon Rabbit (NR) | **GioR7z**: Mini Pig (NFR), Caelum Cervi (NFR), Rainbow Maker, Strawberry Hatchlings ×4, Shark Puppy (FR) |
+| 16:21 | **ytter10**: Fly-A-Pet Potion ×12 | **Ezra_2437**: Sheeeeep (NFR) |
+| 16:21 | **xqde1xalt3**: Kangaroo (FR), Arctic Fox (R) ×2 | **Lizabro228768**: Cow (FR) |
+| 16:21 | **ssaiito**: Ride-A-Pet Potion | **TurboUltra604**: Canadian Goose ×3 |
+| 16:21 | **EmmaShadowStream**: White Choccybunny ×4 | **ulianixx79**: Sandbox Island |
+| 16:21 | **Lizabro228768**: Cherry Blossom Hang Glider | **vcti05**: Fly-A-Pet Potion ×3 |
+| 16:21 | **OnlyZizzz**: Ice Cream Truck ×2, Royal Carriage, Ribcage Carriage ×2, Douglas, Hovercar, Hoverboard, Dino Truck | **mrtellephoneman**: Ride-A-Pet Potion ×3 |
+| 16:21 | **ZLATA_6468**: Fly-A-Pet Potion | **Lizabro228768**: Celebrity Mansion |
+| 16:21 | **yasyaok71**: Giraffe (FR) | **Amvgg_Amvggg**: Owl (FR), Parrot (FR) |
+| 16:21 | **Youmyrii**: Ride-A-Pet Potion | **bunnydolliezzx**: Crystal Egg ×18 |
+| 16:21 | **KOTNK_PYSHOKmeow**: Crocodile (FR), Fly-A-Pet Potion ×6 | **pesnyaups9**: Fairy Bat Dragon (FR) |
+| 16:21 | **oOJaime_ReyesOo**: Jester Dragon (N), Admin Abuse Egg | **vkav00**: Jester Dragon ×4 |
+| 16:21 | **loserr_blxssoms**: Mini Pig (FR), Goose (R), Sugar Glider (R), Cake Friend (NFR), Rain Cloud Hat, Strawberry Hatchlings ×3, Fly-A-Pet Potion | **Poumaxxing4**: Giant Panda (FR) |
+| 16:21 | **LalayS2z**: Tiny Wings | **chris_0z**: Ride-A-Pet Potion ×10 |
+| 16:21 | **DA_RealRio2**: Cow (FR), Mini Pig | **lucozadesportt**: Goose (FR), Alpaca (R) |
+| 16:21 | **Kkgirl2259**: Pig (NFR), Frost Fury (FR), Shark Puppy | **Lipa2023**: Strawberry Hatchlings (NFR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
