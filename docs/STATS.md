@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 14:46 UTC by the scrape workflow._
+_Updated 2026-12-16 14:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 14:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 75,605 | 2026-12-16T14:45 |
-| elve | 36 | 86,816 | 2026-12-16T14:46 |
+| amvgg | 36 | 75,927 | 2026-12-16T14:55 |
+| elve | 36 | 87,379 | 2026-12-16T14:55 |
 
-## AMVGG completed trades: 173,272 total
+## AMVGG completed trades: 173,299 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 2,214 |
+| 2026-12-16 | 2,241 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 14:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:45 | **Angelicssweets**: Dark Choccybunny (N), Chocolate Dutch Guinea Pig, Samoyed (N) | **Kristia_Mae2009**: Ezo Flying Squirrel (M) |
-| 14:45 | **Samuelpro0748**: Kitty Biscuit ×2 | **sashanneontop**:  |
-| 14:45 | **AllyySco**: Pirate Ship House | **polli_emmax**: Ride-A-Pet Potion |
-| 14:45 | **Klaysi_flayra**: Black Dog, Fossa, Patchy Bear, Quokka, Pudding Cat, Skunk, Snowman, Kid Goat, Chick | **uianshu**: Ride-A-Pet Potion |
-| 14:45 | **MxikeFurrxyYT**: Spring Bunny Hood, Tilcayo, King Penguin (MR) | **Softbunnyluvzmami**: 2022 Birthday Cake |
-| 14:45 | **human4691236**: Dalmatian (FR), Latte Kitsune (N), Fly-A-Pet Potion | **varmitrof**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
-| 14:45 | **Yasaas13**: Alpaca (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **GlitchWolf787**: 2022 Birthday Cake, 2022 Birthday Party Hat |
-| 14:40 | **Duskberrr**: Snow Cat (M), Cotton Candy Hat | **super_dishik**: Ride-A-Pet Potion |
-| 14:40 | **danilxxx06_pop**: Turtle (FR) | **nanaminanasa**: Siamese Cat (FR) |
-| 14:40 | **WHOISY4NAA**: Fly-A-Pet Potion ×4 | **pesnyaups9**: Chihuahua (MFR) |
-| 14:40 | **bq1r_35**: Ride-A-Pet Potion ×12 | **Nikito4ka_mm2**: Border Collie |
-| 14:40 | **xxx0roger_federerxxx**: Bat Dragon (FR) ×2, Hedgehog (FR), Hot Doggo (FR), Goose (R), Shark Puppy (NR) | **lollol5432154**: Bat Dragon (NFR) |
-| 14:40 | **bq1r_35**: Ride-A-Pet Potion ×9 | **Nikito4ka_mm2**: Munchkin Cat |
-| 14:40 | **cookie_mybaby7**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **PARAZITKA14888**: Frost Fury (FR) |
-| 14:40 | **yuumiuro**: Stitches (N), Abyssinian Cat (N), Angus Cow (N), Black Rhino (N), Mummy Spider (N) ×2, Turtle Doves (N) ×2, Caramelgeist (N) ×2, Jumping Spider (N), Kakapo (N) ×2, Patchy Bear (N), Pink Dog (N), Shih Tzu (N), Shoebill (N), Snow Cat (N) | **L3mon_Pl4ys**: Ride-A-Pet Potion ×2 |
+| 14:56 | **Lipton_cats6**: Strawberry Hatchlings (FR) | **Ghxstlyr1n**: Maine Coon (M), Lynx (N), Lynx ×6 |
+| 14:56 | **nuceho**: Island Tarsier (M) | **Fiat_ouo**: Ride-A-Pet Potion |
+| 14:56 | **ushsysk**: Ratatoskr (M) | **nuceho**: Ride-A-Pet Potion |
+| 14:56 | **Luo_yi1234567**: Strawberry Hatchlings | **nastiia_122**:  |
+| 14:56 | **YTKA_StrayKids**: Golden Tortoise Beetle, Bubblegeist, Diamond Griffin, Huntsman Robin, Purrowl ×4 | **krolik_milana6**: Ride-A-Pet Potion |
+| 14:56 | **Joehabibti**: Candicorn (NFR) | **uandmeforever8**: Cabbit (FR) |
+| 14:56 | **TwistedK1tty**: Fly-A-Pet Potion | **Crystal_andLisa**: Kirin (N), Tasmanian Tiger (N), Frozen Penguin (N), Bison (N), Purrowl ×2, Rabbit (N), Bunny (N), Mexican Wolf (N), Camel (N), Galapagos Sea Lion (N), Chocolate Labrador (N), Halloween Blue Scorpion |
+| 14:56 | **Pablo1_trades**: Arctic Reindeer (FR) | **qwer17kp**: Christmas Pudding Pup (MFR) |
+| 14:56 | **Benny_Yt100**: Scarecrow Crow (N), Electric Hornet (N) | **oh_eql**: Hooray (N), Tuxedo Cat |
+| 14:51 | **Sophie0o_o0**: Dragonfruit Fox (MFR), Ram (MFR), Sheeeeep (NFR), Sneak Weasel (MR), Unicorn | **ellie9158**: Meerkat (MFR) |
+| 14:51 | **ssylvya**: Cow (FR), Cabbit (NR) | **ArisuSaiku**: Balloon Unicorn (FR) |
+| 14:51 | **Cindy_overhere0205**: Chanekeh ×2, Black Rhino | **vsacxcv**: Alicorn |
+| 14:51 | **human4691236**: Fallow Deer (MFR), Silverback Gorilla, Angus Bull (MR) | **cookie310_0**: Strawberry Shortcake Bat Dragon (NFR) |
+| 14:51 | **Mwshot3HOY**: Munchkin Cat (N) | **silvergrillx**: Mermicorn (FR) |
+| 14:51 | **prithvirocksforever**: Cabbit (R), Alpaca, Pig (NFR), Ride-A-Pet Potion | **tonyyy133378**: Evil Unicorn (FR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
