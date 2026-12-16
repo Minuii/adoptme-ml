@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 00:41 UTC by the scrape workflow._
+_Updated 2026-12-16 00:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 00:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 49,209 | 2026-12-16T00:41 |
-| elve | 36 | 55,927 | 2026-12-16T00:40 |
+| amvgg | 36 | 49,398 | 2026-12-16T00:45 |
+| elve | 36 | 55,967 | 2026-12-16T00:46 |
 
-## AMVGG completed trades: 171,171 total
+## AMVGG completed trades: 171,174 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 113 |
+| 2026-12-16 | 116 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,9 @@ _Updated 2026-12-16 00:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:45 | **khyoon0210**: Hedgehog (R), Peppermint Penguin (R), Cow (R), Elephant (FR) | **yeetimaheadout7**: Giant Panda (FR) |
+| 00:45 | **abdoosaad**: Mini Pig (FR), Fly-A-Pet Potion | **Valenchdd2**: Cattuccino (MR), Maine Coon (M), Red Dutch Guinea Pig (FR), Snowball Pug (M), Puptune (M), Elephant (FR), Bunny Swirl (MR), Pupcake (MR) |
+| 00:45 | **XxSorvetyxX**: Peppermint Penguin (R) | **im_bell067**: Halo |
 | 00:41 | **flozzabozza07**: Frost Phoenix (MFR), Ezo Flying Squirrel (MFR) | **princess_pizzanice**: Harp Seal (MFR) |
 | 00:41 | **sakotfzg**: Pet Handler Pro Certificate | **Starsarecool_16**: Royal Capuchin Monkey, Princess Capuchin Monkey |
 | 00:41 | **Phoenix_Goddess0**: Reindeer Dragon ×5 | **roseyyyvx**: Ride-A-Pet Potion |
@@ -51,9 +54,6 @@ _Updated 2026-12-16 00:41 UTC by the scrape workflow._
 | 00:41 | **26_Christos**: Crow (FR), Mini Pig (FR), Ride-A-Pet Potion ×4 | **mimoiroblox1**: Owl (FR) |
 | 00:41 | **manucraftyt01tina**: Cheetah (NFR) | **abby_43219**: Tiny Wings, Shadow Dragon Ducky |
 | 00:36 | **Hankcam05**: Cabbit (N) | **Po_1ka**: Cryptid (FR), Strawberry Hatchlings ×2 |
-| 00:36 | **cvbnmjuyghuu**: Peppermint Penguin (FR), Jellyfish, Ride-A-Pet Potion ×4 | **anote36**: Arctic Dusk Dragon (MFR) |
-| 00:36 | **fanflover2015**: Unicorn, Chihuahua | **Dayann_39**: Reindeer Dragon ×8 |
-| 00:36 | **xXCry_b4bysXx**: Fly-A-Pet Potion | **Dayann_39**: Reindeer Dragon ×4, Snowshoe Hare ×3, Moon Rabbit, Rice Cake Rabbit ×2 |
 
 ## Elvebredd value changes: 65,431 since 2023-09-16
 
