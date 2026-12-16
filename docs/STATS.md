@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 15:41 UTC by the scrape workflow._
+_Updated 2026-12-16 15:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 15:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 77,510 | 2026-12-16T15:41 |
-| elve | 36 | 89,112 | 2026-12-16T15:40 |
+| amvgg | 36 | 77,674 | 2026-12-16T15:45 |
+| elve | 36 | 89,165 | 2026-12-16T15:46 |
 
-## AMVGG completed trades: 173,528 total
+## AMVGG completed trades: 173,545 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 2,470 |
+| 2026-12-16 | 2,487 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 15:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:41 | **EmmaShadowStream**: Ride-A-Pet Potion ×3, Donut Cycle | **ilonka_128**: French Bulldog (NR) |
-| 15:41 | **seb_ihhh**: Reindeer Dragon ×16 | **0Black_Bird5**: Ride-A-Pet Potion ×2 |
-| 15:41 | **Fayba42123**: Ginger Cat (R) | **xx_smashxs**: Ride-A-Pet Potion |
-| 15:41 | **foovva**: Kangaroo (FR) | **flower_1851**: Frost Fury (FR) ×3 |
-| 15:41 | **jobekeon**: Monkey (N), Kid Goat (N) ×2, Patchy Bear (N), Camel (N), Mole (N) | **ninja847310**: Ride-A-Pet Potion |
-| 15:41 | **6ylcr**: Robo Dog (R), Budgie Witch (M), King Penguin (R), Rubber Ducky (M) | **I10q_VeC**: Sea Skeleton Panda (M) |
-| 15:41 | **Emidance14**: Ride-A-Pet Potion ×2, Eggnog Dog | **teddycutie7**: Pupcake (NFR) |
-| 15:41 | **Tildurvildurhajkalas**: Chocolate Chip Bat Dragon (MFR), Snowball Pet (MR), Bready Necklace, Ride-A-Pet Potion | **munsode**: Mermicorn (MFR), Christmas Pudding Pup (MFR) |
-| 15:41 | **seb_ihhh**: Reindeer Dragon ×8 | **tigersx_o**: Ride-A-Pet Potion |
-| 15:41 | **cat_2025641**: Lion Cub (MFR), Alley Cat (MFR), Cow, Goose, Peppermint Penguin (FR), 2022 Birthday Cake, Unicorn Horn, Rainbow Maker, Border Collie | **Ilovedarya35**: Mini Pig (MFR), Ride-A-Pet Potion |
-| 15:41 | **itskayeeee**: Ride-A-Pet Potion ×3 | **wIshmayq**: Lava Dragon (FR) |
-| 15:41 | **0MGGCALSXO**: Strawberry Hatchlings (NFR), Strawberry Hatchlings (FR) | **Sofiii275**: Cheetah (MFR) |
-| 15:41 | **9k_cloudxs**: Reindeer Dragon ×9 | **Beutexbenzz**: Ride-A-Pet Potion |
-| 15:41 | **foovva**: Pig (FR) | **sans8515**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Frost Fury (FR) |
-| 15:41 | **ksuwexi12**: Cow (R), Forest Sprite (NR), Toucan (NR), Little Lamb (N) | **zzingzzing090221**: Cow (FR) |
+| 15:45 | **demidemi444**: Reindeer Dragon | **fridayvery**: Lynx |
+| 15:45 | **ycygxycychc**: Blazing Lion, Cryptid (FR) ×3, Pancake Stack | **katxyria**: Blazing Lion (NFR) |
+| 15:45 | **Vip47159**: Reindeer Dragon ×7 | **Backlajan_bakie**: Ride-A-Pet Potion |
+| 15:45 | **G1LL_G00RE**: Lion | **Dany_6556**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×3 |
+| 15:45 | **Pastelthebunny1**: Glyptodon Ducky (M) | **pankrasiia**: Paint Sealer ×6 |
+| 15:45 | **simlexz**: Rhino (FR), Dingo (NR) | **Popp_902**: Fly-A-Pet Potion |
+| 15:45 | **Yanni2708**: Cryptid (R), Candicorn | **qweertyuiooppd**: Goose (NFR) |
+| 15:45 | **Marilynbrandt662**: Crow (FR), Cryptid (FR), Cherry-On-Top | **tr4d3s_adoptnew**: Frost Dragon (FR) |
+| 15:45 | **samanxyxy2**: Candy Hare (NR), Ring-Tailed Lemur (R), Turtle (FR) | **op_con0**: Alpaca |
+| 15:45 | **Roblox97909786**: Expandable Luxury Mansion | **draike_tzu8262**: Pet Handler Pro Certificate |
+| 15:45 | **BarrettVintage**: Paint Sealer ×6, Lemonade Stand | **chloe_dacatXD**: Reindeer Dragon ×3 |
+| 15:45 | **electrolytia**: Alpaca (MFR), Unicorn Horn, Goose (NFR), Cabbit (NR), Copycat (MR), Candyfloss Chick (NFR) | **hxuntedbunni**: Cryptid (MFR) |
+| 15:45 | **polina838e**: Shrew (NFR), Elephant (FR), Border Collie (R), Strawberry Tortle, Emperor Gorilla (R), Punk Pony (MR), Cherry Blossom Hang Glider, Fly-A-Pet Potion | **yk_xlea**: Kangaroo (MFR) |
+| 15:45 | **zlixy7**: Ride-A-Pet Potion ×2 | **MooseNU941**: Reindeer Dragon ×17 |
+| 15:45 | **Amelia_another**: Yeti, Firefly, Influencer Gibbon, Pain au Chat, Seagull, Snowshoe Hare | **utyryuto**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
