@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 23:46 UTC by the scrape workflow._
+_Updated 2026-12-16 23:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 23:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 93,808 | 2026-12-16T23:45 |
-| elve | 36 | 108,499 | 2026-12-16T23:46 |
+| amvgg | 36 | 94,078 | 2026-12-16T23:55 |
+| elve | 36 | 108,978 | 2026-12-16T23:55 |
 
-## AMVGG completed trades: 175,371 total
+## AMVGG completed trades: 175,379 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 4,313 |
+| 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,6 +39,14 @@ _Updated 2026-12-16 23:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:55 | **AMOANICOLE78**: Ride-A-Pet Potion, Chameleon, Paint Sealer | **itsvaleriaotz**: Dodo (FR) |
+| 23:55 | **eminano349**: Black Chow-Chow (MF) | **M4elle4**: Unicorn (NR), Giant Blue Scarab (MR), Ride-A-Pet Potion |
+| 23:55 | **NathanPlayz83**: Rainbow Maker, Snowball Pug (MFR), Copycat | **ljwempire777**: Ring-Tailed Lemur (MFR) |
+| 23:55 | **ADOPTMECALENDAR932**: Brown Springer Spaniel (MFR), Tiny Wings, Chocolate Dutch Guinea Pig (NR), Ermine (M), Monkey (NR) | **Bambo0clat**: Siamese Cat (N) |
+| 23:55 | **123Itz_Charlotte**: Dragonfruit Fox | **yourprettydeer**: Chocolate Dutch Guinea Pig |
+| 23:55 | **1mapersonto0**: Lion (R), Shadow Dragon Ducky (N) | **Lolka53756**: Elephant |
+| 23:55 | **Aikoluuv**: Sushi Penguin, Unicorn (R), Unicorn, Mighty Haetyphoon Animated Sticker | **itsplanetTWB**: Red Dutch Guinea Pig |
+| 23:55 | **LyraFusion**: Crystal Egg ×11 | **ameenah567**: Cake Friend |
 | 23:45 | **Eliasen48**: Fly-A-Pet Potion | **Skott165**: Puma (NFR), Narwhal (R), Merhorse (R), Ox (R) |
 | 23:45 | **MuffinX_D**: Cute-A-Cabra (N), Castle Hermit Crab | **ItzAina_JPN**: Cupcake Sprinkle Wings |
 | 23:45 | **smartes1230**: Rainbow Maker, 2022 Birthday Cake ×2, Unicorn Horn ×3, 2022 Birthday Party Hat, 2022 Birthday Party Horn, 2022 Birthday Cupcake Shoes, 2022 Birthday Confetti Cannon, Toaster Hat | **aauwreia**: Frost Dragon (FR) |
@@ -46,14 +54,6 @@ _Updated 2026-12-16 23:46 UTC by the scrape workflow._
 | 23:45 | **userfin3**: Border Collie (R) | **unicodrk**: Pretty Pony (MFR) |
 | 23:45 | **evilgrandclient**: Copycat | **NNansnsmsjcndn**: Giant Gold Scarab |
 | 23:45 | **illegalfartss**: Giant Panda (FR), Angel Wings | **stitchedeyesholder**: Sugar Glider (NFR), Rainbow Maker, Munchkin Cat |
-| 23:45 | **xlottiex3x**: Giant Panda (NFR) | **Luck12346598**: Goose (M), African Wild Dog (R), Cabbit, Rainbow Maker |
-| 23:45 | **robloxminecraft2552**: Retired Egg ×7 | **Boba_Home1**: Cattuccino |
-| 23:45 | **notm4ddieee**: Pain au Chat ×3, Hooray ×2 | **Angelinaisthatyou6**: Ride-A-Pet Potion |
-| 23:45 | **PrinPrinPeach**: Paint Sealer ×13 | **chlo333_alt**: Ride-A-Pet Potion |
-| 23:45 | **Ush_8044**: Groundhog (MFR), Hare (R), Fly-A-Pet Potion | **bypalmas**: Ring-Tailed Lemur (MFR) |
-| 23:45 | **Ilyastyconne**: Evil Unicorn (FR), Kangaroo (MFR), Elephant (NFR), Turtle (FR), Unicorn Horn | **Dima_98909**: Frost Dragon (FR) |
-| 23:45 | **IsabellaMystery**: Cabbit (NFR), Cryptid (NFR), Moon Rabbit (MFR), Tiny Wings, Unicorn Horn, Ice Cream Cone Hat, Reindeer (R) | **ChubbyPandaCakee**: Cabbit (MFR) |
-| 23:45 | **sophsroblocxacc2**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **user9461037**: Unicorn (NFR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
