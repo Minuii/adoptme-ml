@@ -1,20 +1,20 @@
 # Collected data
 
-_Updated 2026-12-16 03:26 UTC by the scrape workflow._
+_Updated 2026-12-16 03:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 53 | 2026-11-11T1036Z | 2026-12-14T2331Z |
+| elve | 54 | 2026-11-11T1036Z | 2026-12-16T0331Z |
 | amvgg | 142 | 2026-11-11T1036Z | 2026-12-15T2231Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 54,728 | 2026-12-16T03:25 |
-| elve | 36 | 62,064 | 2026-12-16T03:25 |
+| amvgg | 36 | 54,889 | 2026-12-16T03:30 |
+| elve | 36 | 62,080 | 2026-12-16T03:30 |
 
 ## AMVGG completed trades: 171,544 total
 
@@ -55,25 +55,25 @@ _Updated 2026-12-16 03:26 UTC by the scrape workflow._
 | 03:21 | **MatiXD12306**: 2022 Birthday Cake, Pig (FR) | **cat_2025641**: Bush Elephant (R), Albino Monkey (R) |
 | 03:21 | **samesame1279**: Cow (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **SpiffyFum**: Goose (FR), Sugar Glider |
 
-## Elvebredd value changes: 65,431 since 2023-09-16
+## Elvebredd value changes: 65,485 since 2023-09-16
 
 | When (UTC) | Item | Variant | Old | New |
 |---|---|---|---|---|
-| 2026-12-14 23:23 | Frost Dragon Headband | default no potion | - | 67 |
-| 2026-12-14 23:23 | Frost Dragon Collar | default no potion | - | 100 |
-| 2026-12-14 23:23 | Frost Dragon Backpack | default no potion | - | 130 |
-| 2026-12-14 23:23 | Strawberry Hatchlings | mega fly ride | 206 | 198 |
-| 2026-12-14 23:23 | Strawberry Hatchlings | neon fly ride | 50 | 48 |
-| 2026-12-14 23:23 | Strawberry Hatchlings | default no potion | 11.5 | 11 |
-| 2026-12-14 23:23 | Ballet Swan | mega fly ride | 90 | 86 |
-| 2026-12-14 23:23 | Ballet Swan | neon fly ride | 22 | 21 |
-| 2026-12-14 23:23 | Ballet Swan | default no potion | 4.75 | 4.5 |
-| 2026-12-14 23:23 | Panda Cap | default no potion | 1580 | 1600 |
-| 2026-12-14 23:23 | SSBD Sunnies | default no potion | 150 | 156 |
-| 2026-12-14 23:23 | Strawberry Cupcake Shoes | default no potion | 180 | 188 |
-| 2026-12-14 23:23 | Strawberry Plushie Rider | default no potion | 110 | 114 |
-| 2026-12-14 23:23 | Cryptid | neon fly ride | 264 | 256 |
-| 2026-12-14 23:23 | Cryptid | default fly ride | 113 | 110 |
+| 2026-12-16 03:18 | Frost Dragon Headband | default no potion | 67 | 50 |
+| 2026-12-16 03:18 | Frost Dragon Collar | default no potion | 100 | 77 |
+| 2026-12-16 03:18 | Frost Dragon Backpack | default no potion | 130 | 110 |
+| 2026-12-16 03:18 | Reindeer Dragon | mega fly ride | 11.7 | 7.75 |
+| 2026-12-16 03:18 | Reindeer Dragon | neon fly ride | 3 | 2 |
+| 2026-12-16 03:18 | Reindeer Dragon | default no potion | 0.4 | 0.2 |
+| 2026-12-16 03:18 | Ezo Flying Squirrel | mega fly ride | 4.25 | 3 |
+| 2026-12-16 03:18 | Ezo Flying Squirrel | neon fly ride | 1.15 | 0.9 |
+| 2026-12-16 03:18 | Ezo Flying Squirrel | default no potion | 0.08 | 0.06 |
+| 2026-12-16 03:18 | Strawberry Hatchlings | mega fly ride | 198 | 190 |
+| 2026-12-16 03:18 | Strawberry Hatchlings | neon fly ride | 48 | 46 |
+| 2026-12-16 03:18 | Ballet Swan | mega fly ride | 86 | 82 |
+| 2026-12-16 03:18 | Ballet Swan | neon fly ride | 21 | 20 |
+| 2026-12-16 03:18 | Ballet Swan | default no potion | 4.5 | 4.25 |
+| 2026-12-16 03:18 | Gumball Caterpillar | mega fly ride | 4.5 | 4.25 |
 
 ## AMVGG value changes: 9,235 since 2026-06-02
 
