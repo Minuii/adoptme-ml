@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 03:46 UTC by the scrape workflow._
+_Updated 2026-12-16 03:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 03:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 55,390 | 2026-12-16T03:45 |
-| elve | 36 | 62,631 | 2026-12-16T03:46 |
+| amvgg | 36 | 55,687 | 2026-12-16T03:55 |
+| elve | 36 | 63,184 | 2026-12-16T03:55 |
 
-## AMVGG completed trades: 171,589 total
+## AMVGG completed trades: 171,617 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 531 |
+| 2026-12-16 | 559 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 03:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:40 | **guchi_puchi95**: Strawberry Hatchlings (FR), Ride-A-Pet Potion ×2 | **MemeAethetic**: Munchkin Cat (R) |
-| 03:40 | **LOL_173822**: Candyfloss Chick (NFR) | **sxpabg**: Hedgehog (FR) |
-| 03:40 | **caroesel**: Nessie (MFR), Lynx (MFR) | **a1ienbobb**: Sakura Spirit (MFR), Goth Shoes |
-| 03:40 | **hiyuki_404**: Ride-A-Pet Potion ×6, Amethyst Skies Mega Neon Paint, Crystal Egg | **mavissx_0**: Giant Anteater |
-| 03:40 | **zncxxq**: Dragonfruit Fox (MFR), Halo, Unicorn Horn, Ice Cream Cone Hat, Candy Cane Snail (N), Ride-A-Pet Potion ×2 | **GoldHoss**: Cryptid (FR) |
-| 03:40 | **Zbleekky**: Strawberry Hatchlings (R) | **EricCasper**: Chocolate Dutch Guinea Pig ×3, Golden Lettuce, Red Squirrel, Tuxedo Cat, Golden Jaguar |
-| 03:40 | **iamiisaaaa**: Turtle (R), Elephant (FR), Elephant (R), Arctic Fox, Cow (FR) | **op_con0**: Evil Unicorn (FR) |
-| 03:40 | **MissAshantiDiorrr**: Hedgehog (FR) | **panchovilla326**: Cabbit, Hare (N), Glormy Dolphin (MFR), Sasquatch (M), Pet Handler Pro Certificate, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
-| 03:40 | **classiceel0**: Velocirooster (MFR), Capybara (MFR), Fly-A-Pet Potion ×2 | **deathhrosee**: Ballet Swan (MFR) |
-| 03:40 | **Happynara2019**: Frosty Glow Mega Neon Paint | **Dayann_39**: Reindeer Dragon ×7 |
-| 03:40 | **8qgdiw9**: Albino Bat (R) | **melynagamer3**: Ride-A-Pet Potion |
-| 03:40 | **evilgrandclient**: Lion Cub (MFR), Arctic Fox (MFR), Ride-A-Pet Potion | **siennaspiromogs**: Prismatic Butterfly (MFR), Dango Penguins (MFR), Vanilla Penguin (MFR), Groundhog (MFR), Astronaut Gorilla (MFR) |
-| 03:40 | **Trashgum8**: Werewolf (NFR), Kangaroo (FR), Reindeer Dragon (MFR) | **deathhrosee**: Ballet Swan (MFR) |
-| 03:40 | **Dai_gen**: Candyfloss Chick (FR) | **fito2385**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×7 |
-| 03:40 | **Inganta07**: Ride-A-Pet Potion | **Lyililylgyj**: Shark |
+| 03:55 | **akeks_74**: Spring Bunny Hood, Thinking Hat, Ride-A-Pet Potion ×9 | **sacredwarp**: Border Collie (FR) |
+| 03:55 | **YTKA_StrayKids**: Peach Owl, Halloween White Mummy Cat (N), Alicorn (N), Black-Footed Ferret (N) | **cat_cheek158**: Ride-A-Pet Potion ×2 |
+| 03:55 | **00d4nii**: Fallow Deer (MFR) | **Maexnzz**: Panda (MFR), Polar Bear (MFR) |
+| 03:55 | **you35o**: Vol. 2 Pets Plus Sticker Pack ×3 | **BlueSakura9310**: Spring Bunny Nose |
+| 03:55 | **micaelakdkdn**: Mr. Whiskerpips (MR) | **xStrawberrieys**: Chihuahua (MR) |
+| 03:55 | **giraffe3815**: Unicorn Horn | **XxBroke_LolxX**: Flamingo (FR) |
+| 03:55 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **Mochi_Bunno**: Reindeer Dragon ×2 |
+| 03:55 | **icanbehim19**: Reindeer Dragon ×6 | **femaIetoji**: Bee (MR) |
+| 03:55 | **kiraaqqw**: Unicorn | **TinyBunnyhere**: Frosty Glow Mega Neon Paint |
+| 03:55 | **Mochi_Bunno**: Purrowl (M) | **REBEKA_5176**: Ride-A-Pet Potion ×2 |
+| 03:55 | **hles20**: Ride-A-Pet Potion ×10 | **LalayS2z**: Tiny Wings |
+| 03:55 | **Pablo1_trades**: Amethyst Skies Mega Neon Paint, Octopus Plush | **PlayOfHappy**: Frosty Glow Mega Neon Paint |
+| 03:55 | **YTKA_StrayKids**: Kangaroo (MFR) | **GoldHoss**: Goose (FR) ×2 |
+| 03:51 | **KAGURACHAN1234**: Ride-A-Pet Potion, Mighty Haetyphoon Animated Sticker | **Idk_eli029**: Chocolate Dutch Guinea Pig |
+| 03:51 | **cya_adoptmechallange**: Fly-A-Pet Potion ×3 | **folkhappy1ove**: Frost Fury (FR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
