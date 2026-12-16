@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-16 06:31 UTC by the scrape workflow._
+_Updated 2026-12-16 06:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-16 06:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 36 | 60,486 | 2026-12-16T06:30 |
-| elve | 36 | 68,771 | 2026-12-16T06:30 |
+| amvgg | 36 | 60,783 | 2026-12-16T06:40 |
+| elve | 36 | 69,285 | 2026-12-16T06:40 |
 
-## AMVGG completed trades: 171,969 total
+## AMVGG completed trades: 171,980 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-16 | 911 |
+| 2026-12-16 | 922 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
@@ -39,21 +39,21 @@ _Updated 2026-12-16 06:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:40 | **luvyerh**: Cow (FR) | **Aversa2012**: Pig (NFR), Pig (FR), Fly-A-Pet Potion |
+| 06:40 | **Boiledfoott**: Parrot (FR) | **adoptrade12**: Crow, Slimingo (M), Fly-A-Pet Potion |
+| 06:40 | **lockefoo**: Kangaroo (FR) ×13 | **rostyslavpro666**: Frost Dragon (FR) |
+| 06:40 | **megamatchacat**: Lion Cub (MFR), Hare (MFR), Christmas Pudding Pup (MFR), French Bulldog (N) | **Vqmpstqrry**: Water Rabbit (MFR) ×3, Moon Rabbit (MFR) ×3, Amami Rabbit (MFR) ×3, Frostbite Cub (MFR) ×2, Ranger Beaver (MFR) ×3, Royal Palace Spaniel (MFR), Water Opossum (MFR), Lobster (MFR), Burger Bear (MFR) |
+| 06:40 | **paigethepanda3341**: Chihuahua (M), Pain au Chat (M) | **vyskqn**: Munchkin Cat (FR) |
+| 06:40 | **mayafiqh**: Tiny Wings | **aria4567Adf**: Strawberry Hatchlings |
+| 06:35 | **adorable_rhian**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **snyyyp**: Strawberry Shortcake Bat Dragon Backpack |
+| 06:35 | **DelightfulCoolRay**: Turtle (FR) ×2 | **7unziia**: Mini Pig (FR) |
+| 06:35 | **eicncn**: Fly-A-Pet Potion ×18 | **elgato34681**: Cow (FR) |
+| 06:35 | **luvyerh**: Pig, Ride-A-Pet Potion ×2 | **lujustIu**: Pig (FR) |
+| 06:35 | **50yvl**: Frost Dragon (FR), Goose (NFR), Alley Cat (MFR), Goose (FR), Goose (R) ×4, Goose ×2, Alpaca ×2, Arctic Fox (R), Jester Dragon | **Xxskibidy67**: Bat Dragon (FR) |
 | 06:30 | **Luck12346598**: Cow (FR), Turtle (NFR), Flamingo (R), Polar Bear (N), Polar Bear | **3mm1_Cat**: Mini Pig (NFR) |
 | 06:30 | **Jast2Monika**: Candicorn, Fly-A-Pet Potion, Skele-Rex (R), Ride-A-Pet Potion ×5 | **Oneran0**: Fairy Bat Dragon (R) |
 | 06:30 | **Maria_68pop**: Admin Abuse Egg ×18 | **xlorkaa7**: Ride-A-Pet Potion |
 | 06:30 | **plasfreerb**: Owl (MFR), Owl (NFR), Evil Unicorn (NFR), Cow (NFR), Cabbit (FR), Cow (FR) | **RuthJavxn**: Giraffe (MFR) |
-| 06:30 | **trustsushi**: Seahorse (MFR) | **UwUmaks0v0**: Unicorn (N) |
-| 06:30 | **girloverthere111**: Rose Dragon (R) | **Ann_Bg45**: Rose Dragon |
-| 06:30 | **Gglecyl0**: Copycat | **Lil_peepxxx11**: Unicorn (NFR) |
-| 06:30 | **limesparklingwater2**: Pupcicle (N) | **Gamer7w7z**: Dango Penguins |
-| 06:30 | **siesie09_x**: Candicorn (NFR), Spring Bunny Hood | **glumxpollo**: Goose (FR) |
-| 06:30 | **PARAZITKA14888**: Fly-A-Pet Potion ×3, Chocolate Dutch Guinea Pig, Sloth (R) | **mizixzy**: Pink Cat |
-| 06:30 | **personal_stalker69**: Turtle (FR), Lunar Ox (MFR), Emu (MFR), Fly-A-Pet Potion | **JackWraithPrimal2004**: Kangaroo (NFR) |
-| 06:30 | **sleepin9irl**: Peppermint Penguin (NFR), Pretty Pony (MFR) | **hensij3n**: Cabbit (NFR), Unicorn Horn |
-| 06:30 | **Ashdorae**: Crystal Egg ×18 | **xlorkaa7**: Ride-A-Pet Potion |
-| 06:30 | **nicole282758**: Mini Pig (MFR), Ride-A-Pet Potion | **Shadx_1553**: Giraffe (FR) |
-| 06:30 | **peachmango_41**: Ezo Flying Squirrel (N) | **Thetinytofu**: Paint Sealer ×4 |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
