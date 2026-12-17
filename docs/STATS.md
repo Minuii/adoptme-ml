@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 10:31 UTC by the scrape workflow._
+_Updated 2026-12-17 10:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 10:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 66,765 | 2026-12-17T10:30 |
-| elve | 37 | 76,797 | 2026-12-17T10:30 |
+| amvgg | 37 | 67,075 | 2026-12-17T10:40 |
+| elve | 37 | 77,204 | 2026-12-17T10:40 |
 
-## AMVGG completed trades: 176,805 total
+## AMVGG completed trades: 176,813 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 1,426 |
+| 2026-12-17 | 1,434 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,6 +39,14 @@ _Updated 2026-12-17 10:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:36 | **halvadlyastarpetsa**: Temple Friend (R) | **lo0vyyu**: Crystal Egg ×10 |
+| 10:36 | **flower_1851**: Cow (R), Turtle (FR) ×2, Kangaroo (FR) ×3, Albino Monkey (FR), Ballet Swan (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **Dianatorgoo**: Parrot (FR) |
+| 10:36 | **wh6oa**: Purrowl, Quetzalcoatl (F), Flying Fish (NR) | **avlxdk**: Ride-A-Pet Potion |
+| 10:36 | **sugaraxoltlover**: Retired Egg ×2 | **pearlssslovesyousss**: Pom Pom Lemming |
+| 10:36 | **lili95640**: Kookaburra, Hare | **Simonegamer16pro**: Shrew |
+| 10:36 | **kris_200812h**: Clementine Owl (MR), Starfish (MFR), Golden Dragon, Wildfire Hawk (NFR), Alicorn (N), Golden Griffin | **slabe_bayer**: Strawberry Hatchlings |
+| 10:36 | **bounddbyyribbonss**: Unicorn Backpack, Cotton Candy Hat | **katie_cutepoortorich**: Spring Bunny Hood |
+| 10:36 | **cooldamjan5555**: Crow (FR), Drake (NFR), Ride-A-Pet Potion ×5, Cerberus (R), Wild Boar, Capybara, Bat Box, Hermit Crab Box, Hare Box, Duckling Box, Scarecrow Box, Moon Bear Box | **MADDI3DRE4MS**: Parrot (FR) |
 | 10:30 | **jam0khurt**: Albino Bat ×3 | **DidIJustMakeThisAcc**: Ride-A-Pet Potion ×2 |
 | 10:30 | **jam0khurt**: Happy Duckling ×3 | **DidIJustMakeThisAcc**: Ride-A-Pet Potion ×2 |
 | 10:30 | **toorevived**: Reindeer Dragon ×5, Ezo Flying Squirrel | **Username193731**: Snowshoe Hare ×8 |
@@ -46,14 +54,6 @@ _Updated 2026-12-17 10:31 UTC by the scrape workflow._
 | 10:30 | **aiiquicid**: Polar Bear | **LvxlyCloudz**: Ride-A-Pet Potion ×4 |
 | 10:30 | **jam0khurt**: Pudding Cat (R) | **Alana2K201**: Ride-A-Pet Potion |
 | 10:30 | **diorrqts**: Goose, Flower Aura | **wassupwithu**: Shark Puppy, Sugar Glider (R) |
-| 10:30 | **G0ddessArtemis**: Elephant (FR), Cupid Dragon (FR) | **whosliae**: Turtle (FR) |
-| 10:30 | **diego20731**: Scorching Kaijunior (MFR), Elephant (NFR), Spring Bunny Feet, Fly-A-Pet Potion, Ride-A-Pet Potion | **xluvvmel**: Cryptid (FR) |
-| 10:30 | **lxckynagi**: Reindeer Dragon ×10 | **Sleepy_Sonya112**: Ride-A-Pet Potion |
-| 10:30 | **NotSweatyOnion**: Shark Puppy | **Bushra_Rocket8678**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5 |
-| 10:30 | **tryadoptme1**: Gingerbread Mansion, RGB Monster Truck | **Joshua19620**: Ride-A-Pet Potion |
-| 10:30 | **honeydew_pancakes101**: Black-Footed Ferret ×6 | **Luv1kyt8**: Retired Egg ×8 |
-| 10:30 | **OwlTheTester**: Parrot (FR), Turtle (FR), Candicorn, Christmas Pudding Pup | **gTheGamerProYTg**: Owl (FR) |
-| 10:30 | **iamnoonetobehere**: Flamingo (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **flower_1851**: Siamese Cat (FR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
