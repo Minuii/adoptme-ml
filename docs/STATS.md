@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 01:11 UTC by the scrape workflow._
+_Updated 2026-12-17 01:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 01:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 49,409 | 2026-12-17T01:11 |
-| elve | 37 | 57,574 | 2026-12-17T01:10 |
+| amvgg | 37 | 49,577 | 2026-12-17T01:15 |
+| elve | 37 | 57,611 | 2026-12-17T01:16 |
 
-## AMVGG completed trades: 175,544 total
+## AMVGG completed trades: 175,546 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 165 |
+| 2026-12-17 | 167 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,6 +39,8 @@ _Updated 2026-12-17 01:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:15 | **PlIJsAq**: Alpaca (NR), Great Pyrenees | **tradeaccount_ca**: Goose (NFR), Unicorn Horn, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 01:15 | **Thekinggood1**: Kangaroo (FR), Sunglider (MFR) | **Diec19Nuevec**: Monkey King (FR) |
 | 01:11 | **Nik6329c**: Golden Lettuce | **jejejrfdrdv**: Pancake Stack |
 | 01:11 | **N00BLythronax**: Chihuahua ×6 | **Mary_Jullyy**: Ride-A-Pet Potion ×3 |
 | 01:11 | **66mint_99**: Mermicorn (FR) | **xzhatred**: Strawberry Hatchlings ×4 |
@@ -52,8 +54,6 @@ _Updated 2026-12-17 01:11 UTC by the scrape workflow._
 | 01:11 | **iamnoonetobehere**: Goose (R), Cabbit (FR), Alpaca (R), Cabbit (R) ×2, Ride-A-Pet Potion ×4 | **Swilure**: Owl (FR) |
 | 01:06 | **penjieer**: Ride-A-Pet Potion, Jacobin Pigeon (M) | **isabff_yt**: Robo Dog, Winged Horse |
 | 01:06 | **svetap112233**: Thunderfisher ×3 | **TradingPlacee**: Paint Sealer |
-| 01:06 | **sightcanbehere**: Reindeer Dragon ×10, Admin Abuse Egg | **Lyscras**: Ride-A-Pet Potion |
-| 01:06 | **seolgicat**: Pet Handler Pro Certificate | **juanayala1500**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
