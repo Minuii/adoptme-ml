@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 00:46 UTC by the scrape workflow._
+_Updated 2026-12-17 00:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 00:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 48,494 | 2026-12-17T00:45 |
-| elve | 37 | 56,579 | 2026-12-17T00:46 |
+| amvgg | 37 | 48,872 | 2026-12-17T00:55 |
+| elve | 37 | 57,007 | 2026-12-17T00:55 |
 
-## AMVGG completed trades: 175,498 total
+## AMVGG completed trades: 175,514 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 119 |
+| 2026-12-17 | 135 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 00:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:45 | **roblox_user_7839744158**: Rose Dragon (R), Matcha Cat, Dango Penguins (R) | **dnei30fast**: Strawberry Hatchlings (FR) |
-| 00:45 | **Masterjet979**: Ride-A-Pet Potion | **bizettinhamaneira**: Pirate Ship House |
-| 00:45 | **RainyssBestie**: Hedgehog (MFR), Rainbow Maker | **Cristoferpro73739**: Cabbit (M), Alpaca (MFR), Toaster Hat |
-| 00:45 | **Pr3ttyslxcz**: Ezo Flying Squirrel ×4, Paint Sealer, Admin Abuse Egg | **FAK_KRASA**: Ezo Flying Squirrel (N) |
-| 00:45 | **Boykademate8_900**: Red Cardinal (NFR), Birthday Butterfly 2024, Shadow Dragon Ducky, Admin Abuse Egg ×2 | **itsvaleriaotz**: Ride-A-Pet Potion |
-| 00:45 | **Culimundimulo**: Shark Puppy, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **ccadqy**: Rain Cloud Hat |
-| 00:45 | **fefepandapro**: Snowball Pug (MR), Fly-A-Pet Potion | **el_anto8roblox**: Pupcicle (M) |
-| 00:45 | **Ryxnisgoofy3**: Golden Penguin (MFR), German Shepherd (MFR), Puffer Fish (MFR), Chocolate Dutch Guinea Pig ×2, Hyena (R) | **Qeendou**: Meerkat (MFR) |
-| 00:45 | **sightcanbehere**: Reindeer Dragon ×15, Admin Abuse Egg | **xSodaPork**: Fly-A-Pet Potion |
-| 00:45 | **sightcanbehere**: Reindeer Dragon ×10, Cracked Egg | **Bowties007**: Ride-A-Pet Potion |
-| 00:45 | **bignicker033**: Waffle Wyrm (N) | **Nastya_367367**: Ermine |
-| 00:45 | **goglemylife**: Ram (MFR) | **edie_4ka**: Siamese Cat, Fly-A-Pet Potion |
-| 00:45 | **Ami_Mixed**: Ride-A-Pet Potion ×2 | **Yumi_Rose8**: Fly-A-Pet Potion |
-| 00:45 | **abcdfree22**: Squid, Dragonfly, Rubber Ducky (M), Jacobin Pigeon (M), Orangutan (N) | **cat_cheek158**: Ride-A-Pet Potion |
-| 00:40 | **TrapitaAlexa**: Cabbit (NFR), Hedgehog (FR), Fly-A-Pet Potion | **xlottiex3x**: Cabbit (FR), Cabbit (R) ×2, Cabbit, Kangaroo (FR), Water Rabbit (N) |
+| 00:55 | **Gabriele143love**: Orchid Butterfly (NFR), Cow (FR), Emperor Gorilla (R) | **zirkon0123**: Cabbit (MFR) |
+| 00:55 | **sightcanbehere**: Reindeer Dragon ×10, California Condor | **SAS7225**: Ride-A-Pet Potion |
+| 00:55 | **sightcanbehere**: Reindeer Dragon ×10, Glyptodon Ducky | **Welo4ka_tut**: Ride-A-Pet Potion |
+| 00:55 | **vivicacke17**: Chocolate Chip Bat Dragon (R) | **Hearts4Cynphanii**: Cow (R) |
+| 00:55 | **siennaspiromogs**: Arctic Fox (MFR), Fallow Deer (MFR), Ram (MFR) | **Jeheon07**: Bush Elephant (MFR) |
+| 00:55 | **Dannaxxh**: Candicorn (MFR), Owlbear (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **North_weastt**: Owl (FR) |
+| 00:55 | **op_con0**: Fairy Bat Dragon (FR) | **Haz3lAqua2021**: Dodo (NR), Unicorn (MFR), S'mores Raccoon (N) |
+| 00:55 | **admgrind67**: Blazing Lion (NFR), Turtle (NFR) | **MyNameIsKennnnn**: Alpaca (MFR) |
+| 00:55 | **ooolxxxxx**: Brown Springer Spaniel, White Chef Hat | **iDejaeast**: Rainbow Stroller |
+| 00:55 | **Elmasinsano_392**: Pain au Chat ×4, Rain Hat | **rainbowunicorn126111**: Pain au Chat (N) |
+| 00:55 | **Bpdans**: Paint Sealer ×5 | **minismudgepanda**: 2D Box ×2, Rubber Ducky Box ×2 |
+| 00:55 | **Andres_agent**: Haetyphoon, 2022 Birthday Party Hat | **DizzyDMP**: Fairy Bat Dragon (FR) |
+| 00:51 | **BatiNao_05**: Arctic Reindeer (FR), Turtle (R), Kangaroo (R), Moonbeam Peacock (FR) | **Diec19Nuevec**: Evil Unicorn (FR) |
+| 00:51 | **detective_emilly**: Peachick (M) | **SanjiMyBeloveddd**: Goth Shoes |
+| 00:51 | **snyyyp**: Goose (FR), Fly-A-Pet Potion ×2, Bready Necklace | **cu1tebun**: Cabbit (FR), Tiny Wings |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
