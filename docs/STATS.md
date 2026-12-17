@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 13:16 UTC by the scrape workflow._
+_Updated 2026-12-17 13:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 13:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 71,718 | 2026-12-17T13:15 |
-| elve | 37 | 82,501 | 2026-12-17T13:16 |
+| amvgg | 37 | 72,081 | 2026-12-17T13:25 |
+| elve | 37 | 82,909 | 2026-12-17T13:25 |
 
-## AMVGG completed trades: 177,264 total
+## AMVGG completed trades: 177,287 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 1,885 |
+| 2026-12-17 | 1,908 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 13:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:15 | **ivanastral**: Sea Turtle (N) ×2, Blue Whale (N) | **pecrylover123**: Dragonfruit Fox |
-| 13:15 | **RavkaonYT**: Tuxedo Cat (MFR) | **K1r5che**: Winged Horse (FR), Polar Bear (FR), Unicorn (FR), Unicorn, Reindeer Dragon, Blue Whale (N), Harp Seal (R) |
-| 13:15 | **Hannahlovesplayimg**: Green Butterfly | **Kinia756**: Ride-A-Pet Potion |
-| 13:15 | **ChezFX**: Peahen, Kiwi Kiwi, Reindeer Dragon | **Carl4_isabell4**: Chocolate Dutch Guinea Pig |
-| 13:15 | **YXxFanxXY**: Yeti (N), Robo Dog, Ribbon Seal (N), Snowball Pug | **DANIELLAASHTAR**: Fly-A-Pet Potion ×2 |
-| 13:15 | **Vol4ica77**: Strawberry Shortcake Bat Dragon (FR) | **summerg6mes**: Strawberry Hatchlings (NFR), Ride-A-Pet Potion |
-| 13:15 | **Vxxtykorx**: Candicorn, Copycat, Jester Dragon | **women_7031**: Fairy Bat Dragon (R) |
-| 13:15 | **sofa_233408**: Ice Cube (M) | **ponshick9**: Fly-A-Pet Potion |
-| 13:15 | **ju970jals**: Reindeer Dragon ×4 | **KinaToons**: Green Amazon |
-| 13:15 | **KFC_chicken352**: Rose Dragon (FR) | **twiixw**: Dragonfruit Fox (FR), Cerberus (R), Ride-A-Pet Potion |
-| 13:15 | **Sweet_Butter1049**: Mexican Wolf (M), Jacobin Pigeon (M) | **Laktozik1**: Ride-A-Pet Potion |
-| 13:15 | **zombiebrain_bleh**: Balloon Unicorn (NFR) | **disparadact**: Cabbit (MFR), Haetae |
-| 13:15 | **aaixqc**: Ride-A-Pet Potion ×12, Fly-A-Pet Potion | **wskdaks**: Crocodile (FR) |
-| 13:15 | **santipro6899**: Corn Doggo (MFR), Quokka (MFR) | **amvggtradesxniz**: Snow Monkey (MFR) |
-| 13:15 | **cheeskake13**: Goth Shoes | **icegabs**: 2022 Birthday Confetti Drape, 2022 Birthday 5 Badge |
+| 13:21 | **ylv1x**: Arctic Fox (NFR), Kangaroo (R), Ice Cream Cone Hat, Ride-A-Pet Potion, Fly-A-Pet Potion | **Alexa183199**: Turtle (NFR) |
+| 13:21 | **Alexa183199**: Honey Badger (MFR), Candy Hare (MFR), Vanilla Penguin (MFR), Heart Stroller | **hachicai**: Border Collie (MFR) |
+| 13:21 | **Cryxmoons**: Ram (MFR), Cotton Candy Hat | **yk_xlea**: Turtle (FR) |
+| 13:21 | **bigbbl589**: Cryptid (FR), Christmas Pudding Pup (MFR), 2022 Birthday Party Hat, 2022 Birthday Cake, Unicorn Horn | **robloxnaomi3**: Cryptid (NFR) |
+| 13:21 | **luvhariiz**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **javvyvt**: S'mores Raccoon (N) |
+| 13:21 | **luvvr4him**: St Bernard (R), Pet Handler Pro Certificate | **9k_cloudxs**: Reindeer Dragon ×18 |
+| 13:21 | **jevxqz**: Candyfloss Chick (FR) | **pecrylover123**: Dragonfruit Fox ×18 |
+| 13:21 | **Dianajwkw_7**: Schoolhouse Home, Papa Moose (FR), Jester Dragon (FR), Pancake Stack, Alley Cat, Arctic Fox (FR), Spring Bunny Feet, Cotton Candy Hat, Fly-A-Pet Potion | **nadyushhhh**: Cow (FR) |
+| 13:21 | **krxvretaq**: Owl (FR) | **Sofia_Games360**: Goose (FR) ×4, Turtle (FR) |
+| 13:21 | **mommy_vka123**: Cow (FR) | **NEFORKORYAGA**: Cupid Dragon (FR), Sakura Spirit (FR), Sakura Spirit, Rose Dragon (R), Ring-Tailed Lemur, Polar Bear, Arctic Dusk Dragon, Latte Kitsune |
+| 13:21 | **Chuyaria3**: Dango Penguins (MFR), Winged Tiger | **yblxssomz**: Unicorn Horn, Tiny Wings |
+| 13:21 | **W1zeryy**: Alley Cat, Clockwork Mouse (M) | **candy0pop_2**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 13:21 | **barrackpalinka1**: Siamese Cat (NFR), Clownfish (N), Chameleon | **userfin3**: German Shepherd (MFR), Brown Springer Spaniel (MFR), Black Springer Spaniel (MFR) |
+| 13:21 | **is_Hector**: Reindeer Dragon ×18 | **ramaffashion**: Fly-A-Pet Potion |
+| 13:21 | **Duskberrr**: Reindeer Dragon ×7 | **eyesdeceitt**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
