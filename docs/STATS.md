@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 14:41 UTC by the scrape workflow._
+_Updated 2026-12-17 14:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 14:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 74,664 | 2026-12-17T14:41 |
-| elve | 37 | 85,744 | 2026-12-17T14:40 |
+| amvgg | 37 | 74,839 | 2026-12-17T14:45 |
+| elve | 37 | 85,800 | 2026-12-17T14:46 |
 
-## AMVGG completed trades: 177,591 total
+## AMVGG completed trades: 177,596 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 2,212 |
+| 2026-12-17 | 2,217 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,6 +39,11 @@ _Updated 2026-12-17 14:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 14:45 | **FieryS0ul**: Fly-A-Pet Potion ×6 | **JsMiauMiau**: Leopard Cat ×2, Gecko, Reindeer (F), Black Panther (R), Wolf (FR), Wolf, Monkey (N), Hammerhead Shark (N), Eggnog Dog ×2, Zombie Wolf (R), Clover Cow (NR), Clover Cow (N), Mr. Whiskerpips, Panda (R), Frostbite Cub, German Shepherd |
+| 14:45 | **DeanSpnSammy**: Fairytale Castle | **hunter_56010**: Reindeer Dragon ×4 |
+| 14:45 | **D4isy_mxx321**: Shark (NFR) | **NEFORKORYAGA**: Halloween Black Mummy Cat (NFR), Stingray (NFR), Starfish (NFR), Ghost (NFR), Frog (NR) |
+| 14:45 | **EthanNovaZoom2024**: Kangaroo (FR) | **AzamatR11**: Fly-A-Pet Potion ×10 |
+| 14:45 | **1kwxc**: Propeller Hat | **TradewithSR**: Gemstone Egg ×5 |
 | 14:41 | **Kelena_xx**: Chihuahua | **Liviasol125**: Koala |
 | 14:41 | **Xxstupid_boyXx2**: Frost Fury, Phoenix (NR), Meerkat (R), Llama (R) | **op_con0**: Albino Monkey (FR) |
 | 14:41 | **you35o**: Vol. 2 Pets Plus Sticker Pack ×15 | **thisisfortrading8**:  |
@@ -49,11 +54,6 @@ _Updated 2026-12-17 14:41 UTC by the scrape workflow._
 | 14:41 | **baim_mm298**: Reindeer Dragon ×5, Clockwork Mouse | **10mitko10**: Mighty Haetyphoon Animated Sticker |
 | 14:41 | **Turoiseplaysz**: King Bee (MFR), Violet Butterfly | **guil7tyy**: Tilcayo |
 | 14:41 | **gamingwithfika2019**: Arctic Reindeer (FR), Fly-A-Pet Potion | **apoll1narya**: Turtle (FR) ×2 |
-| 14:41 | **11Bysinka11**: Arctic Fox (R), Latte Kitsune (R), Choco Penguin (NR), Ride-A-Pet Potion, Mahi Mahi (M) | **arinikxx0**: Hare (NR), Fly-A-Pet Potion |
-| 14:41 | **itsElijahpanda821**: Mermicorn (NFR), Mermicorn (NR), Mermicorn (FR), Happy Clam (MFR), Ice Cream Hermit Crab (MFR), Puffer Fish (MFR) | **Shadx_1553**: Mermicorn (MFR) |
-| 14:41 | **araunicornku**: Turtle (NFR), Fly-A-Pet Potion | **triangulaamv**: Mini Pig (FR) |
-| 14:41 | **mariah_13x2**: Chihuahua (M), Mrs. Whiskerpips (M) | **Gullu_hhru**: Chocolate Dutch Guinea Pig (N) |
-| 14:41 | **FlickCod32015**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **accountdiriserva173**: Unicorn (MFR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
