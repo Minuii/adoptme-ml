@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 04:31 UTC by the scrape workflow._
+_Updated 2026-12-17 04:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 04:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 55,967 | 2026-12-17T04:30 |
-| elve | 37 | 64,616 | 2026-12-17T04:30 |
+| amvgg | 37 | 56,270 | 2026-12-17T04:40 |
+| elve | 37 | 65,176 | 2026-12-17T04:40 |
 
-## AMVGG completed trades: 175,953 total
+## AMVGG completed trades: 175,998 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 574 |
+| 2026-12-17 | 619 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 04:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:30 | **Lola_ant34**: Candicorn (NFR), Turtle (FR), Kangaroo (FR), Jester Dragon (NFR), Bush Elephant (R), Crocodile (R), Strawberry Tortle, Red Squirrel (MFR), Zombie Chick (MFR), Apple Owl (NR), Flower Power Duckling (R), Ride-A-Pet Potion ×2 | **Tal_Kazman**: Parrot (FR) |
-| 04:30 | **LalayS2z**: Siamese Cat (NFR) | **somebunnycaresok**: Strawberry Hatchlings (NFR) |
-| 04:30 | **Cutiepie_chewy**: Ride-A-Pet Potion | **lider9809**: Crystal Egg ×18 |
-| 04:30 | **Rainbowunicorn5303**: Alpaca | **Containeringranch**: Halo, Ice Cream Cone Hat |
-| 04:30 | **sofiaproooooou**: Turtle (FR), Shrew, Platypus ×2 | **Eze_ventas02**: Cow (FR) |
-| 04:30 | **bastiANIT01**: Alpaca (NFR), Cabbit (NFR), Cabbit (FR) ×2, Goose, Goose (R), Goose (NFR), Sugar Glider (NFR) | **Mhtrading**: Giant Panda (NFR) |
-| 04:30 | **FeRicebear**: Blazing Lion (R) | **lovestruck_doll**: Cryptid (FR), Jester Dragon (R) |
-| 04:30 | **ekitten9934**: Fly-A-Pet Potion ×2, Binturong | **Luvx_VXvu**: Dugong (M), Sandwich Hat |
-| 04:30 | **deathhrosee**: Strawberry Shortcake Bat Dragon (FR), Santa Hat | **human4691236**: Goose (R) |
-| 04:30 | **Lda280**: Pomeranian (M) | **Lyscras**: Ride-A-Pet Potion |
-| 04:30 | **katie_cutepoortorich**: Ballet Swan, Christmas Pudding Pup (R), Golden Lettuce, Teleportation Potion, Zodiac Minion Chick | **LOVE_BLADOSIC**: Werewolf (R) |
-| 04:30 | **iamrobotlover**: Easter Bunny (N), Mochi Meow (N) | **cat_cheek158**: Ride-A-Pet Potion |
-| 04:30 | **bunkissed**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Vol. 2 Pets Plus Sticker Pack | **exhumedcorpses**: Snowshoe Hare (M), Pom Pom Lemming (M) |
-| 04:30 | **sincebravery**: Mermaid Mansion | **Dima_98909**: Pancake Stack, Guardian Lion |
-| 04:30 | **Chicken_Drumsticksss**: Crystal Egg ×15 | **Itz_K4ylaaa**: Ride-A-Pet Potion |
+| 04:40 | **JsMiauMiau**: Bone Wings ×2, Rotating Periscope, Chick Backpack, Founder's Crown, Pirate Hat, Bee Hive, Candy Cane (Pet Wear), Purple Heart Glasses ×2, Bear Hood | **Tiditdfoyfiyfoy_me**: Fly-A-Pet Potion |
+| 04:40 | **cami_123uwo**: Star Sunglasses | **Dayann_39**: Reindeer Dragon |
+| 04:40 | **AristorK_Pop**: Desert Egg | **Dayann_39**: Reindeer Dragon ×2 |
+| 04:40 | **Imnotprincess11**: Strawberry Hatchlings (FR), Reindeer Dragon | **nariseaq**:  |
+| 04:40 | **vitalikrabbittopkaka**: Cherry-On-Top, Pig | **adriel_24k**: Lion Cub (R), Nessie (FR), Sheeeeep (NFR), Fly-A-Pet Potion |
+| 04:40 | **angelkittyyy444**: Balloon Unicorn (FR), Cryptid (FR), Candicorn (NR), Copycat (NFR) | **Miusa64**: Frost Dragon (FR) |
+| 04:40 | **RzX_Rainyy**: Ride-A-Pet Potion, Shiver Wolf (N) | **9k_cloudxs**: Reindeer Dragon ×18 |
+| 04:40 | **Youarelol_the**: Grim Dragon (FR), Skelicorn (MFR), Ride-A-Pet Potion, Count Slothula (N), Purrowl ×2, Jumpscare (M), Milk Choccybunny (M) | **A12sdfi**: Fairy Bat Dragon |
+| 04:40 | **Nekotin_666**: Reindeer Dragon ×2 | **e1i0ns1e**: Pupcicle |
+| 04:40 | **summerxmisty68**: Candicorn (R) | **LOVE_BLADOSIC**: Christmas Pudding Pup (R), Ballet Swan, Frost Fury (F), Fly-A-Pet Potion, Golden Lettuce |
+| 04:40 | **ContentOtter9075**: Meerkat (MFR), Mule (MFR) | **AJTU105**: Silverback Gorilla (MFR) |
+| 04:40 | **iamnoonetobehere**: Candyfloss Chick, Candicorn, Burger Bear (N), Ride-A-Pet Potion ×2 | **angelotepros**: Alpaca (R) |
+| 04:40 | **Chuchubook19**: Ballet Swan (NFR), Jester Dragon | **longletterstoyou**: Unicorn Horn |
+| 04:40 | **9k_cloudxs**: Reindeer Dragon ×18 | **Echo_isathome**: Ride-A-Pet Potion ×2 |
+| 04:40 | **SIMPita_DeJona**: Teddy Bear Friend (M) | **Le_Mew0**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
