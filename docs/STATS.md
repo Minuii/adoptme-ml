@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 10:56 UTC by the scrape workflow._
+_Updated 2026-12-17 11:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 10:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 67,507 | 2026-12-17T10:55 |
-| elve | 37 | 77,758 | 2026-12-17T10:55 |
+| amvgg | 37 | 67,651 | 2026-12-17T11:00 |
+| elve | 37 | 77,791 | 2026-12-17T11:01 |
 
-## AMVGG completed trades: 176,846 total
+## AMVGG completed trades: 176,855 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 1,467 |
+| 2026-12-17 | 1,476 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 10:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:00 | **Anikinaoaoa**: Japanese Snow Fairy (M), Shetland Pony Dark Brown (R), Zodiac Minion Chick | **mindflaree**: Ride-A-Pet Potion |
+| 11:00 | **taffy_taf8**: Polar Bear (R) | **Xxsunflower_watherxX**: Fly-A-Pet Potion ×2 |
+| 11:00 | **paldoalways34**: Pupcicle ×16, Unicorn | **yanniacc**: Pupcicle (M) |
+| 11:00 | **carolemoana**: Leopard Cat (NR) | **Stinkella726Thestink**: Chocolate Dutch Guinea Pig (R) |
+| 11:00 | **I10q_VeC**: Reindeer Dragon ×9 | **IM_S0T1r3D0FTH1S**: Ride-A-Pet Potion |
+| 11:00 | **Elmasinsano_392**: Husky (NR), Harp Seal (N), Dragonfruit Fox (N) | **nortonzBoxers**: Unicorn Horn |
+| 11:00 | **sleepin9irl**: 2022 Birthday Party Horn, Unicorn Horn | **GWAPONGDALIRE**: Cow (FR) |
+| 11:00 | **24kxVenom**: Moose Calf, Alley Cat (MFR) | **Ixshsea**: Moose Calf (MFR) |
+| 11:00 | **LvxlyCloudz**: Fly-A-Pet Potion, Ride-A-Pet Potion | **icedmatchayummy**: Solaris Animated Sticker, Pretty Please Snowball Sticker, Winter Deer Family Sticker ×2, Round Fallow Deer Sticker, Slothula Transformation Animated Sticker |
 | 10:55 | **NotSweatyOnion**: Ride-A-Pet Potion ×9 | **Jjang_987**: Hermit Crab Box ×2, Hare Box ×3, Special Lunar New Year Gift Box, Easter Eggy Box, Halloween Mummy Cat Box ×2, Halloween Chick Box ×3, Lunar Tiger Box ×3, Lunar New Year Gift Box ×3 |
 | 10:55 | **sightcanbehere**: Reindeer Dragon ×10, Cracked Egg | **cudipee**: Ride-A-Pet Potion |
 | 10:55 | **bear_OwU**: Halloween White Ghost Dragon (FR) | **foreverforethel**: Fly-A-Pet Potion ×2 |
 | 10:55 | **l_i8ra7**: Ride-A-Pet Potion | **Livs_main123**: Reindeer, Clownfish ×2 |
 | 10:55 | **Dinkarrt**: Cabbit (R) | **xxlazypiggyxx**: Cow (FR), Ride-A-Pet Potion, Fly-A-Pet Potion, Sheepdog Ducky (M), 2026 Birthday Butterfly (M) |
 | 10:55 | **lxckynagi**: Reindeer Dragon ×18 | **clarapie201212**: Fly-A-Pet Potion |
-| 10:55 | **yk_xlea**: Ride-A-Pet Potion ×2, Pet Handler Pro Certificate ×3 | **Yumi_Rose8**: Mechapup (R) |
-| 10:55 | **zzingzzing090221**: Hedgehog (FR) ×2 | **Dihg1tal**: Balloon Unicorn (FR) |
-| 10:55 | **Lera_Topxic**: Lava Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **2bfai**: Frost Fury (FR) |
-| 10:55 | **ViperOfTheUnderworld**: Drake (MFR) | **RealJamille_YT**: Strawberry Hatchlings ×2, Ride-A-Pet Potion |
-| 10:55 | **wskdaks**: Parrot (FR) | **snowdrift18**: Candyfloss Chick (FR), Kangaroo (FR), Sugar Glider, Turtle (FR) ×2, Fairy Bat Dragon (FR), Arctic Fox (R), Frost Fury |
-| 10:51 | **OBVHAILE**: Arctic Fox (R), Cow (FR), Ride-A-Pet Potion ×3 | **annlunika2012**: Kangaroo (NFR), Munchkin Cat (R) |
-| 10:51 | **Sarah_dzalg**: Silverback Gorilla (MFR) | **myspofity**: Lava Wolf (MR) ×2, Firefly (MFR) ×2 |
-| 10:51 | **exlopal**: Balloon Unicorn, Cryptid, Border Collie (NFR), Mermicorn (NFR), Rainbow Maker ×2 | **Iheartwho9**: Balloon Unicorn (NFR) |
-| 10:51 | **utyryuto**: Haetyphoon ×2 | **gwixxzs**: Ride-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
