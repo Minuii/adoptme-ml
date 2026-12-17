@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 18:01 UTC by the scrape workflow._
+_Updated 2026-12-17 18:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 18:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 81,595 | 2026-12-17T18:01 |
-| elve | 37 | 93,808 | 2026-12-17T18:01 |
+| amvgg | 37 | 81,897 | 2026-12-17T18:11 |
+| elve | 37 | 94,470 | 2026-12-17T18:11 |
 
-## AMVGG completed trades: 178,415 total
+## AMVGG completed trades: 178,436 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 3,036 |
+| 2026-12-17 | 3,057 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 18:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:01 | **MommyMoofer**: Chocolate Dutch Guinea Pig | **YTKA_StrayKids**: Snowy Mammoth (M) |
-| 18:01 | **FACTYOU_55**: Reindeer Dragon ×9 | **darjkpi**: Ride-A-Pet Potion |
-| 18:01 | **rozelb_ka**: Lion Cub (R) | **zqwuhl**: Ride-A-Pet Potion ×7 |
-| 18:01 | **Anormalkat0**: Cupid Dragon (FR), Mule, Cattuccino (N) | **Dayann_39**: Matcha Cat ×2 |
-| 18:01 | **ju970jals**: Reindeer Dragon ×4 | **chwrryel1h**: Gingerbread Reindeer |
-| 18:01 | **gabriella21k**: Ghost Bunny | **Ezik_Masha2**: Hamster (N), Skelicorn |
-| 18:01 | **jayden190614**: Frost Dragon Backpack, 2022 Birthday Party Horn, Count Slothula (MR), Stray Cat Dragon (MR) | **ddff_j**: Cryptid (FR) |
-| 18:01 | **DRA25466**: Owl (FR), Cow (FR), Kangaroo (FR), Fly-A-Pet Potion ×4, Pet Handler Pro Certificate ×3 | **Jst_Kiddng**: Frost Dragon (FR) |
-| 18:01 | **Pony_salvaje7u77**: Crow (FR) | **sirtimmy1234**: Cryptid (FR), Turtle (NFR), Fly-A-Pet Potion ×2 |
-| 18:01 | **MakaylaReed07**: Reindeer Dragon ×18 | **LunaLuve_Good**: Fly-A-Pet Potion |
-| 18:01 | **is_Hector**: Ride-A-Pet Potion, Reindeer Dragon ×9 | **LunaLuve_Good**: Fly-A-Pet Potion |
-| 18:01 | **MiLkas_20111**: Toy Poodle, Clover Cow ×2, Love Bird, Pupcicle, Pudding Cat, Glyptodon, Ermine (N), Dolphin, Nutcracker Squirrel, Count Slothula, Pain au Chat, Chick, Ice Cube (N), Halloween Evil Dachshund, Ringmaster Gibbon, Choco Penguin, Sloth (R) | **Aslie_17**: Puptune (MR) |
-| 18:01 | **flower4ka**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5, Gemstone Egg | **moonl1ghtJest3r**: Frost Unicorn (FR) |
-| 18:01 | **GOTHOROOLOL**: Pet Handler Pro Certificate ×2 | **minchi606**: Winter Fawn (MFR) |
-| 18:01 | **krishold3r**: Ride-A-Pet Potion ×2 | **Babielily1**: Ezo Flying Squirrel (M) |
+| 18:06 | **blindforIove**: Giant Panda (MFR), Dalmatian (MFR), Diamond Butterfly (MFR), Arctic Reindeer (MFR), Bat Dragon (FR), Parrot (FR) ×4, Cherry-On-Top | **plasfreerb**: Bat Dragon (MFR) |
+| 18:06 | **peperonibltya**: Ezo Flying Squirrel (M) | **XelloX12345**: Fly-A-Pet Potion |
+| 18:06 | **blessed0anggel**: Goldhorn, Flaming Fox | **catialili123_45**: Amethyst Skies Mega Neon Paint |
+| 18:06 | **akhiradonna**: Reindeer Dragon ×12 | **erickproari**: Ride-A-Pet Potion |
+| 18:06 | **Liziarbizi**: Robot (M), Tarantula (N), Chanekeh (N), Lunar Tiger (N) | **Slepy_Bee**: Ride-A-Pet Potion |
+| 18:06 | **2ilxma**: Reindeer Dragon ×11 | **You_kwin666**: Ride-A-Pet Potion |
+| 18:06 | **TEXAS_FIGHT32**: Unicorn, Gemstone Egg | **LIAXMLV**: Longhorn Cow (N) |
+| 18:06 | **NotSweatyOnion**: Crocodile (NFR), Blue Betta Fish | **Mr_Mavinelill1**: Cow (FR) |
+| 18:06 | **lockefoo**: Fallow Deer (NFR), Owlbear (NFR), Yeti (MFR), Seabed Creeper (M) ×2, Turkey (NFR), Mirai Moth (MFR), Golden Penguin (NFR), Sloth (MFR), Vermilion Butterfly (M), Cerberus (NR), Moonbeam Butterfly (N), Slime (N), Clover Cow (MFR), Partridge (M), Pudding Cat (M) | **leruval**: Crow (FR) |
+| 18:06 | **surwzz**: Sheeeeep, Matcha Cat, Solaris, Cheetah, Sushi Penguin, Ride-A-Pet Potion ×2, Blue Betta Fish | **yulilovessprite**: Bush Elephant (FR) |
+| 18:06 | **cbmelissa**: Munchkin Cat, Cotton Candy Hat | **pesnyaups9**: Winged Tiger (FR) |
+| 18:06 | **h4_cd**: Fly-A-Pet Potion | **Po_1ka**: S'mores Raccoon ×2 |
+| 18:06 | **Jst_Kiddng**: Owl (FR) | **Cynor0x**: Rainbow Maker, Mini Pig (FR), Mermicorn (R), Turtle (FR), Copycat (NR) |
+| 18:06 | **Elyy_o**: Cow (FR) | **GebZzi_Elite**: Kangaroo (FR), Elephant (FR) |
+| 18:06 | **im_faith2200**: Flaming Fox (MFR), Chocolate Dutch Guinea Pig (M) | **Milk1111ieux**: Glormy Leo (MFR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
