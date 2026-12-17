@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 09:46 UTC by the scrape workflow._
+_Updated 2026-12-17 09:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 09:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 65,524 | 2026-12-17T09:45 |
-| elve | 37 | 75,402 | 2026-12-17T09:46 |
+| amvgg | 37 | 65,809 | 2026-12-17T09:56 |
+| elve | 37 | 75,902 | 2026-12-17T09:55 |
 
-## AMVGG completed trades: 176,704 total
+## AMVGG completed trades: 176,726 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 1,325 |
+| 2026-12-17 | 1,347 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 09:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:45 | **goId_ie**: Australian Kelpie (N), Purrowl ×4 | **Amelie_Schnei**: Ride-A-Pet Potion |
-| 09:45 | **IIIJavixIII**: Owlbear, Christmas Pudding Pup (R), Brown Bear (R), Latte Kitsune ×2, Yule Log Dog, Husky | **BudakBaran7**: Kangaroo (FR) |
-| 09:45 | **zzingzzing090221**: Cabbit (R) ×2 | **YABROGHEE**: Cow (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 09:45 | **CloakClover8169**: Cryptid (NFR), Tiny Wings, Pancake Stack | **method611491**: Cow (MFR) |
-| 09:45 | **Alisa_mal**: Royal Mistletroll (R) | **klpxsbek**: Pupcicle (MFR) |
-| 09:45 | **asteryynn**: Cow (FR) | **stronwerr**: Turtle (FR), Golden Penguin (FR), Albino Bat (R), Panda (FR), Ride-A-Pet Potion ×4, Unicorn |
-| 09:45 | **asteryynn**: Cow (FR) | **stronwerr**: Turtle (FR), Golden Penguin (FR), Albino Bat (R), Panda (FR), Ride-A-Pet Potion ×4 |
-| 09:41 | **Hokky_q**: Cow (FR), Fly-A-Pet Potion ×3 | **zzingzzing090221**: Cabbit (FR) |
-| 09:41 | **plasfreerb**: Shadow Dragon (FR), Frost Dragon (FR) ×14, Bat Dragon (FR) | **krxadm3**: Bat Dragon (MFR) |
-| 09:41 | **arilhack1**: Dalmatian (FR), Turtle (FR), Candicorn (FR), Ride-A-Pet Potion | **sugar_lover61**: Evil Unicorn (FR) |
-| 09:41 | **f1lenrazE**: Fairy Bat Dragon (M) | **Rpvsophia**: Goat (MFR), Ezo Flying Squirrel (MR), 2022 Birthday Party Hat, 2022 Birthday Party Horn, Unicorn Horn, Spring Bunny Hood, Tiny Wings |
-| 09:41 | **Hamster29111**: Sugar Glider (R) | **Uricaleah**: Cow |
-| 09:41 | **Copyology**: Mule (MFR), Red Sand Dollar (MFR) | **MidnightSorority**: Blue Dog (NFR), Nessie |
-| 09:41 | **eminano349**: Giant Blue Scarab (MR), Ride-A-Pet Potion, Cotton Candy Hat | **MidnightSorority**: Castle Hermit Crab (MFR) |
-| 09:41 | **tokilob_l**: Goose (R) | **x1tzNaex**: Turtle (FR), Elephant (FR), Cherub Chipmunk (MR), Ride-A-Pet Potion ×2, Turkey |
+| 09:56 | **LvxlyCloudz**: Candyfloss Chick (NR), Eggnog Hare (N) | **0021xv**: Kangaroo (FR), Christmas Egg, Munchkin Cat, Rose Dragon (R), Rose Dragon, Hare, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 |
+| 09:56 | **Oldffcdf**: Cabbit (NFR) ×2, Strawberry Shortcake Bat Dragon (FR), Hedgehog | **MadMaarten08**: Parrot (NFR) |
+| 09:56 | **S_adakooo**: Crystal Egg ×18 | **evelishka93**: Ride-A-Pet Potion |
+| 09:56 | **aliceyoutubw**: Frankenfeline (M) | **JustinEthanL**: Reindeer Dragon ×7 |
+| 09:56 | **Skott165**: Ride-A-Pet Potion ×16, Emu (R) | **llkkiop12345**: Elephant (FR) |
+| 09:56 | **FRIK_RR**: Fly-A-Pet Potion ×2 | **Skott165**: Stray Cat Dragon (NF), Diamond Dragon (NFR), Tan Chow-Chow (R), Dilophosaurus (R), Steppe Lion (R) |
+| 09:56 | **Toshhmia9_9**: Husky (R) | **rory_cl0wn**: Fly-A-Pet Potion |
+| 09:56 | **fbrkvxx**: Winter Doe (M) | **kittychankawaii96419**: Ride-A-Pet Potion ×3 |
+| 09:56 | **owen290519**: Kangaroo (FR), Unicorn (N), Ezo Flying Squirrel (M), Ride-A-Pet Potion ×5 | **amirixie**: Siamese Cat (FR) |
+| 09:56 | **owen290519**: Kangaroo (FR), Unicorn (N), Ezo Flying Squirrel (M), Ride-A-Pet Potion ×4 | **amirixie**: Siamese Cat (FR) |
+| 09:56 | **NariMarryMee**: Ride-A-Pet Potion ×2 | **lqvesbryles**: Burger Bear ×3 |
+| 09:56 | **nellieolivia11**: Pig, English Sheepdog, Fly-A-Pet Potion | **fauzan_doll**: Hare (N) |
+| 09:56 | **bloomysweetea**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5 | **Yumi_Rose8**: Jellyfish (R) |
+| 09:56 | **TicTekkToee**: Ride-A-Pet Potion | **Sunfl0werBee17**: Crystal Egg ×18 |
+| 09:56 | **Phylantis**: Sunglider (R), Sunrise Duckling (R), Dragon (R), Golden Tortoise Beetle (R), Purrowl (N) | **28uyhyhy**: Celebrity Mansion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
