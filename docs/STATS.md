@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 15:46 UTC by the scrape workflow._
+_Updated 2026-12-17 15:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 15:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 76,873 | 2026-12-17T15:45 |
-| elve | 37 | 88,269 | 2026-12-17T15:46 |
+| amvgg | 37 | 77,244 | 2026-12-17T15:56 |
+| elve | 37 | 88,903 | 2026-12-17T15:55 |
 
-## AMVGG completed trades: 177,837 total
+## AMVGG completed trades: 177,882 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 2,458 |
+| 2026-12-17 | 2,503 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 15:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:45 | **chantking0910**: Ram (MFR), Christmas Pudding Pup (NR) | **Its_besty0**: Cow (FR) |
-| 15:45 | **Kotenok_Vitalina**: Ride-A-Pet Potion | **Anikinaoaoa**: Brachiosaurus (N), Brachiosaurus ×6, Rodeo Bull, Mecha R4BBIT, Scarecrow Horse, Seahorse |
-| 15:45 | **TEA_BILBERRY**: Boohoo, Hooray | **pegasusunicorn00**: Ride-A-Pet Potion |
-| 15:45 | **xo_nqzz**: Bubblegeist, Purrowl, Temple Friend | **oh_eql**: Thunderfisher (N), Thunderfisher, Abyssinian Cat (N) |
-| 15:45 | **370978**: Elephant (R), Fly-A-Pet Potion | **flower_1851**: Kangaroo (R) |
-| 15:45 | **XxwizzizxX**: Chimera ×2, Dimorphodon ×2, Dimension Drifter ×2, Black Chow-Chow ×3 | **XSad_CharaX**: Jester Dragon |
-| 15:45 | **kolaandpepsi7**: Black Springer Spaniel (R) | **XSad_CharaX**: Fly-A-Pet Potion |
-| 15:45 | **marketkaaa_11**: Granny Wolf ×4, Pet Egg ×2 | **Im_NoodleK**: Granny Wolf (N) |
-| 15:45 | **Among_us1924**: Princess Mare (M) | **Im_NoodleK**: Pupcicle |
-| 15:45 | **KAKOiTO_KB**: Reindeer Dragon, Snowshoe Hare (N) | **Zombie_8803**: Ride-A-Pet Potion |
-| 15:45 | **KAKOiTO_KB**: Huntsman Robin (N), Stray Cat Dragon (N), Robot ×2 | **lalasagnasburosa**: Ride-A-Pet Potion |
-| 15:45 | **unicorn59559**: Gemstone Egg ×15 | **4mihka24**: Ride-A-Pet Potion ×6 |
-| 15:45 | **KatsuTatsuya**: Strawberry Shortcake Bat Dragon (FR), Kangaroo (FR), Fly-A-Pet Potion | **4mihka24**: Cow (NFR) |
-| 15:45 | **vrykiiann**: Crocodile | **mexskyo**: Heart Stroller |
-| 15:45 | **Krismasterdang**: Goose (NFR), Cow (NFR), Copycat (NFR), Copycat, Pirate Ghost Capuchin Monkey (R), Silverback Gorilla, Jellyfish (R), Crow (FR), Fly-A-Pet Potion ×4 | **Hasannaveed2**: Giraffe (FR) |
+| 15:55 | **ytter10**: Ride-A-Pet Potion | **flower_1851**: German Shepherd |
+| 15:55 | **towerlove_gg**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion | **rpiur5_Love**: Kangaroo (FR) |
+| 15:55 | **ytter10**: Siamese Cat (FR), Pet Handler Pro Certificate ×3 | **nomnomwiii**: Mermicorn (FR) |
+| 15:55 | **KiriRenaa**: Ride-A-Pet Potion | **gabdoptme**: Candyfloss Mega Neon Paint |
+| 15:55 | **liln0ri**: Owlbear (NR), Stray Cat Dragon (MR), Mochi Meow (M), Mochi Meow (NR), Toucan (MFR), Rain Hat | **xiomivaleUwU**: Siamese Cat (FR) |
+| 15:55 | **veschka22**: Catte (M), Dodo (NR) | **gravines13**: Elephant (FR) |
+| 15:55 | **bloodymedsss**: Cabbit (NR) | **fourmissedcalIs**: Cabbit (FR) ×2, Unicorn Horn, Tiny Wings |
+| 15:55 | **hvesser11**: Giant Anteater (MFR) | **kaibodydump**: Happy Clam (MFR), 2022 Birthday Party Hat, Unicorn Horn ×2, Spring Bunny Nose |
+| 15:55 | **graciexozo**: Christmas Pudding Pup (NFR), Headless Horse (N) | **living_painZOE**: Hare (NFR) |
+| 15:55 | **angel0chekc2**: Glormy Hound (NR), Blue Whale (MFR) | **xMaddieglolx**: Pig (FR) |
+| 15:55 | **YOKOZ303**: Ride-A-Pet Potion ×13 | **amvgg_fortrades**: Fly-A-Pet Potion ×7 |
+| 15:55 | **Shadx_1553**: Bat Dragon (FR), Happy Clam (R), Puffer Fish (R), Harp Seal (R) | **Ethtown123**: Parrot (NFR), Owl (FR) ×2, Munchkin Cat (MFR) |
+| 15:55 | **oreocatking**: Spider Gift ×9 | **Laktozik1**: Ride-A-Pet Potion |
+| 15:55 | **Vitek_228666**: Cow (R) | **flower_1851**: Fly-A-Pet Potion ×18 |
+| 15:55 | **lIIIllIllllIIIIIIII**: Mini Pig | **rvvuuny**: Alpaca, Pig (R) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
