@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 15:11 UTC by the scrape workflow._
+_Updated 2026-12-17 15:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 15:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 75,674 | 2026-12-17T15:11 |
-| elve | 37 | 86,923 | 2026-12-17T15:10 |
+| amvgg | 37 | 75,831 | 2026-12-17T15:15 |
+| elve | 37 | 86,985 | 2026-12-17T15:16 |
 
-## AMVGG completed trades: 177,717 total
+## AMVGG completed trades: 177,738 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 2,338 |
+| 2026-12-17 | 2,359 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 15:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:11 | **777darixx**: Dragonfruit Fox (N) | **ponyab1**: Spring Bunny Hood |
-| 15:11 | **qwzyen**: Cryptid (FR), Munchkin Cat (R), Pink Cat (R), Unicorn Horn, Pain au Chat (M) | **luiscae3**: African Wild Dog (FR) |
-| 15:11 | **lvglckk**: Cabbit (R), Chihuahua (M) | **Shekeksksndn**: Bush Elephant (NFR) |
-| 15:11 | **Ilovedarya35**: Irish Water Spaniel (MFR) | **Kalogeras4lif35**: African Wild Dog (FR), Fly-A-Pet Potion |
-| 15:11 | **belovez_21**: Retired Egg ×4 | **KB_BelkaUwU**: Snowshoe Hare |
-| 15:11 | **chapa4ka579**: Halloween White Skeleton Dog ×8 | **gggpppgggppp1**: Fly-A-Pet Potion |
-| 15:11 | **seek0300**: Ride-A-Pet Potion ×5, Husky | **Masyka2009**: Sakura Spirit (FR) |
-| 15:11 | **vladmir175**: Brown Springer Spaniel, Black Springer Spaniel | **guchi_puchi95**: Ride-A-Pet Potion ×2 |
-| 15:11 | **AlinaAW16**: Fly-A-Pet Potion | **XzStarry4AKnightpAGh**: Reindeer Dragon ×18 |
-| 15:11 | **isabelle757683**: Ride-A-Pet Potion, Toucan (N) | **fizaayours**: Shadow Dragon Ducky (N) |
-| 15:11 | **martins10530**: Ride-A-Pet Potion | **MrsAngelss**: Pupcicle, Irish Setter |
-| 15:11 | **cloudWavedog87**: Ride-A-Pet Potion | **SmileyYeloow**: Cake Friend (R) |
-| 15:11 | **paldoalways34**: Gemstone Egg ×17, Fly-A-Pet Potion | **mira112709**: Albino Bat (MFR) |
-| 15:11 | **justinboylol1**: Werewolf (NFR) | **XxDreamxX2000X**: Strawberry Hatchlings (NR), Copycat, Reindeer Dragon ×16 |
-| 15:11 | **lxckynagi**: Slime | **Unicorn_fan22123**: Ride-A-Pet Potion |
+| 15:15 | **Rafael_BSS**: Strawberry Tortle (R) | **Mila_Ti002**: Werewolf (FR), Snow Cone Stand, Hotdog Stand |
+| 15:15 | **silenceddfeelings**: Ride-A-Pet Potion | **MRRIGHT9111**: Ancient Dragon, Dragonfly, Unicorn |
+| 15:15 | **berovip**: Ride-A-Pet Potion | **ilove_Mikha9**: Crystal Egg ×18 |
+| 15:15 | **RebornToPlayRoblox**: Clementine Owl (NR) | **CAXAROK202494**: Ride-A-Pet Potion |
+| 15:15 | **syxnonym**: Tealwood Monster (MR) | **zoeIavcrne**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 15:15 | **Justo_cuentasecu**: Rose Dragon (MFR) | **Spongebobgivingbirth**: Strawberry Hatchlings ×8 |
+| 15:15 | **JDH_rbx993**: Ride-A-Pet Potion, Fly-A-Pet Potion | **H0C04EK_UnU**: Rainbow Dragon (R) |
+| 15:15 | **Butterfly_Dreamer10**: Parrot (FR) | **Soul4093**: Sheeeeep (MFR), Christmas Pudding Pup (MFR), Bunny Swirl (MR), Spring Bunny Hood, Spring Bunny Nose, Ride-A-Pet Potion |
+| 15:15 | **Siggma794**: Water Rabbit | **valeteam18**: English Sheepdog |
+| 15:15 | **girlgameraaaaaaa**: Golden Lettuce | **BlockJvBuilderKvRock**: Ride-A-Pet Potion ×2 |
+| 15:15 | **sofa474689**: Ermine (MFR) | **smitanka_25**: Ride-A-Pet Potion ×5 |
+| 15:15 | **xaoichaanx**: Ride-A-Pet Potion ×2, Stray Cat Dragon ×2 | **piska_zaebiska6**: Latte Kitsune |
+| 15:15 | **DEST1NOVVA**: Cocoadile (M), Ghost (R), Rubber Ducky (N), Jiggly Jerboa (N), Sloth (FR), Ginger Cat (N) | **polina2813lam**: Fly-A-Pet Potion |
+| 15:15 | **adoptrade12**: Albino Monkey (R), Blossom Snake (M), Partridge (M) ×2, Chick (NFR), Seabed Creeper (M) ×2, Golden Jaguar (NR), Golden Jaguar (N) ×2, Water Rabbit (N), Karate Gorilla (N), Scarecrow Horse (M), Scarecrow Cat (M), Emperor Shrimp (M) ×2, Seagull (M), Pudding Cat (M) | **lockefoo**: Cow (NFR) |
+| 15:15 | **Anikinaoaoa**: Shetland Pony Dark Brown ×11, Pretty Pony, Nightmare Owl, Magma Moose, Magma Snail ×3 | **ikabackflip**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
