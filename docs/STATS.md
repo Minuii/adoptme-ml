@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 03:26 UTC by the scrape workflow._
+_Updated 2026-12-17 03:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 03:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 53,945 | 2026-12-17T03:25 |
-| elve | 37 | 62,517 | 2026-12-17T03:25 |
+| amvgg | 37 | 54,127 | 2026-12-17T03:30 |
+| elve | 37 | 62,536 | 2026-12-17T03:30 |
 
-## AMVGG completed trades: 175,821 total
+## AMVGG completed trades: 175,830 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 442 |
+| 2026-12-17 | 451 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 03:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:30 | **pinky_96702**: Irish Water Spaniel (MFR) | **stargxldani**: Alley Cat (MFR), Kangaroo (MFR) |
+| 03:30 | **GrindAccount_N1**: Mono-Moped ×2 | **goId_ie**: Strawberry Hatchlings |
+| 03:30 | **Leon555s5**: Lion, Pig, Frost Fury (FR), Ride-A-Pet Potion ×5 | **DrinkWarmWaer**: Peppermint Penguin (FR) |
+| 03:30 | **XxSava_X**: Three Blind Mice (MF), Ride-A-Pet Potion, 2D Doggy | **Dilara567126**: Mochi Meow (MFR) |
+| 03:30 | **Nyxenor**: Frost Fury (FR) | **hapagirl18**: Ride-A-Pet Potion ×7 |
+| 03:30 | **EmmaSkaterGamer2014**: Dalmatian (FR), Kangaroo (FR), Cow (NFR) | **Kkseca139**: Crow (FR) |
+| 03:30 | **EmmaSkaterGamer2014**: Undead Jousting Horse (N) | **NOBIIIEEE11**: Cryptid |
+| 03:30 | **xoxolachelle**: Fallow Deer (R), Dire Wolf, Chihuahua (NFR), Chihuahua (N), Chihuahua ×3 | **Bloodly_Demon**: Strawberry Hatchlings |
+| 03:30 | **muimuivool**: Sheeeeep, Red Dutch Guinea Pig | **Spongebobgivingbirth**: Strawberry Hatchlings |
 | 03:20 | **jayleeni1234**: Sushi Penguin ×2, Chihuahua | **Vexvzr**: Ride-A-Pet Potion ×2 |
 | 03:20 | **Twilightsparkl49**: Scarecrow Horse (MFR), Ride-A-Pet Potion | **Imao_12349**: Unicorn (NFR) |
 | 03:20 | **Gigithegiraffey**: Ram (NR) | **ET_9709**: Tuxedo Cat (NFR) |
 | 03:20 | **lildaminii**: Kangaroo (FR) | **itskayeeee**: Ride-A-Pet Potion ×18 |
 | 03:20 | **sashakorol12340987**: Boohoo (N), Alicorn (FR), Emu, Black Rhino (N) | **so_funnylike**: Ride-A-Pet Potion |
 | 03:20 | **Element_playsz**: Bunny Swirl (MFR), Candicorn (R) | **TrinTrin684**: Honey Badger (NR) |
-| 03:20 | **chxeldaniel324**: Orchid Butterfly, Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **Paipapaprapaa**: Turtle (FR) ×2, Kangaroo (FR) ×2 |
-| 03:20 | **C0xrbin**: Frost Dragon (FR) | **otonite7**: Red Dutch Guinea Pig (MFR), Snowball Pug (MFR), Happy Clam, Ring-Tailed Lemur (R), Amami Rabbit (N), Moon Rabbit (N), Shark Puppy (R), Moose Calf (MFR), Fly-A-Pet Potion, Siamese Cat (FR) ×2, 2022 Birthday Party Hat, Goose (FR), Catte, Ride-A-Pet Potion |
-| 03:20 | **1Shiikigamii6**: Cactus Friend (NR), Skelicorn | **PandaL0St0rmyV**: Copycat |
-| 03:20 | **Nyxenor**: Strawberry Hatchlings | **iyvonne2**: Ride-A-Pet Potion ×9 |
-| 03:20 | **painkissed**: Copycat (MFR), 2022 Birthday Party Horn | **Tates1ush**: Cryptid (FR) |
-| 03:15 | **Truly_boundless**: Cryptid (NFR), Evil Unicorn (FR), Pirate Ghost Capuchin Monkey (NR), Peahen (MFR), Naughty Mistletroll (NFR) | **AutoHasRisen**: Parrot (NR), Strawberry Hatchlings ×3 |
-| 03:15 | **N00BLythronax**: Snowshoe Hare ×10 | **wearyx_v**: Ride-A-Pet Potion |
-| 03:15 | **AutoHasRisen**: Giant Panda (FR), Ride-A-Pet Potion | **surfbcard**: Mini Pig, Alpaca, Candyfloss Chick (NFR) |
-| 03:15 | **themastergabo**: Strawberry Shortcake Bat Dragon (FR) | **chappelspeak**: Cow (FR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
