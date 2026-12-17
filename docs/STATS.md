@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 00:01 UTC by the scrape workflow._
+_Updated 2026-12-17 00:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 00:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 46,744 | 2026-12-17T00:00 |
-| elve | 37 | 54,785 | 2026-12-17T00:01 |
+| amvgg | 37 | 47,169 | 2026-12-17T00:11 |
+| elve | 37 | 55,363 | 2026-12-17T00:10 |
 
-## AMVGG completed trades: 175,394 total
+## AMVGG completed trades: 175,428 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 15 |
+| 2026-12-17 | 49 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 00:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:00 | **Luna_MasiuXolu**: Shiba Inu (NFR) | **soniks554**: Ride-A-Pet Potion |
-| 00:00 | **burplordnatita**: Balloon Unicorn (FR), Candicorn (MFR), Munchkin Cat (MFR), Dalmatian (FR), Alley Cat (MFR), Ice Cream Hermit Crab (MFR) | **H3NN5**: Balloon Unicorn (NFR) |
-| 00:00 | **lounaa_sbst**: Pain au Chat | **minismudgepanda**: Paint Sealer ×2 |
-| 00:00 | **Julee_Lov**: Sabertooth (N) | **b1tternesss**: Hooray Pink Mega Neon Paint |
-| 00:00 | **iluvmybfem**: Rainbow Maker, Unicorn Horn, Rain Cloud Hat ×2, Tiny Wings | **yearnforme456**: Irish Water Spaniel (MFR) |
-| 00:00 | **Xot1ccx**: Snowshoe Hare ×9 | **donadolucro**: Ride-A-Pet Potion |
-| 00:00 | **youlovergirl_eliz**: 2D Kitty | **kdw1nz**: Sushi Penguin |
-| 00:00 | **24kpvx0**: Fairy Bat Dragon (FR), Strawberry Hatchlings, Hydra (NFR), Choco Penguin (FR), Maneki-Neko (R), Shadow Dragon Ducky (N), Blue Whale (N), Three Blind Mice (FR), Dragon (N), Strawberry Shortcake Ducky (R) | **RobloxianGiaLinh**: Strawberry Shortcake Bat Dragon (FR) |
-| 00:00 | **activexchxrli**: Strawberry Shortcake Bat Dragon (R), Arctic Reindeer, Arctic Fox | **flower_raisa7**: Cryptid (FR) |
-| 00:00 | **Belen7267**: Strawberry Hatchlings ×2 | **hollistercustomer**: Candicorn (FR) |
-| 00:00 | **elproXD_7v7**: Chihuahua ×5 | **wearyx_v**: Ride-A-Pet Potion |
-| 00:00 | **elproXD_7v7**: Pain au Chat ×6 | **wearyx_v**: Ride-A-Pet Potion |
-| 00:00 | **Stormy_303**: Ride-A-Pet Potion | **Bobo_Tsuya**: Dragonfruit Fox |
-| 00:00 | **gcghugu**: Goose (NFR), Mini Pig (FR), Unicorn Horn | **D4L1KOOL**: Sea Slug (MFR) |
-| 00:00 | **4cosha**: Shark Puppy (R), Ride-A-Pet Potion | **safeinthebuble**: Border Collie |
+| 00:11 | **iLovEPiZZa6599**: Frost Dragon Headband | **Rosycupcake29**: Strawberry Shortcake Bat Dragon (FR) |
+| 00:11 | **Kssu_ya13**: Turtle (R), Ride-A-Pet Potion | **Y0Y4LUV**: Fairy Bat Dragon (FR) |
+| 00:11 | **D8RYY**: Goose (MFR), Kangaroo (FR), Blue Ringed Octopus (MR) | **iiEmilyo**: Peppermint Penguin (MFR) |
+| 00:11 | **yangese**: Shadow Dragon (FR), Ride-A-Pet Potion | **coolguy192459**: Blazing Lion (NFR), Evil Unicorn (FR), Cow (FR) ×2, Werewolf (R), Unicorn Horn |
+| 00:11 | **Goodbyes26**: Crystal Egg ×4 | **Adoretinyx**: Gemstone Egg |
+| 00:11 | **cxltwaste**: Rainbow Maker ×2, Tiny Wings | **RainyssBestie**: Albino Monkey (MFR) |
+| 00:11 | **Star_accdeleted3**: Halo | **kaibodydump**: Black Springer Spaniel (MFR), Water Rabbit (MFR) |
+| 00:11 | **Aslie_17**: Hooray Pink Mega Neon Paint, Solar Burst Mega Neon Paint, Mermaid Splash Mega Neon Paint | **fearpari**: Ride-A-Pet Potion ×3 |
+| 00:11 | **Dima_98909**: Evil Unicorn (FR), Kangaroo (MFR), Elephant (NFR), Strawberry Shortcake Bat Dragon (FR), Turtle (FR), Unicorn Horn, Dragonfruit Fox (NFR) | **Tal_Kazman**: Parrot (FR), Crow (FR) |
+| 00:11 | **Jana_ashtetic**: Cabbit (FR), Candyfloss Chick, Peppermint Penguin, Water Rabbit (MR), Siamese Cat, Pig (FR), Tiny Wings, Red Dutch Guinea Pig, Ride-A-Pet Potion ×2 | **Tal_Kazman**: Crow (FR) |
+| 00:11 | **diego20731**: Cabbit (FR) ×3, Cabbit (R), Tortuga de la Isla (R), Robo Dog (F), Tuxedo Cat, Alicorn (FR) | **Tal_Kazman**: Parrot (FR) |
+| 00:11 | **julail28**: Jekyll Hydra (MFR), Candicorn (FR) | **Suki_boys0**: Goose (MFR), Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR) |
+| 00:11 | **Gabirelinha_eu**: Chihuahua (M), Sugar Glider (FR), Matcha Cat (R) | **skullgirls0510**: Goose (R) |
+| 00:11 | **elproXD_7v7**: Chihuahua ×5 | **mariopad021**: Ride-A-Pet Potion |
+| 00:11 | **4D4H17**: Evil Unicorn (FR), Chocolate Chip Bat Dragon (FR), Monkey King (FR), Emperor Gorilla | **vcxitb_new**: Giant Panda (FR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
