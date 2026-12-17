@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 23:31 UTC by the scrape workflow._
+_Updated 2026-12-17 23:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 23:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 92,601 | 2026-12-17T23:31 |
-| elve | 37 | 106,451 | 2026-12-17T23:31 |
+| amvgg | 37 | 92,910 | 2026-12-17T23:41 |
+| elve | 37 | 106,968 | 2026-12-17T23:40 |
 
-## AMVGG completed trades: 179,519 total
+## AMVGG completed trades: 179,541 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 4,140 |
+| 2026-12-17 | 4,162 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 23:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:25 | **XDonaltroniskersonX**: Shark Puppy (R), Spring Bunny Feet | **BuenosDias1111**: Border Collie |
-| 23:25 | **narishiko**: Turtle Doves (MFR) | **Grac3Crystal270**: Ride-A-Pet Potion ×2 |
-| 23:25 | **ao6ki**: Copycat ×2 | **Bianca_OuO123**: Burger Bear (MFR) |
-| 23:25 | **jArYnAa**: Crow (FR), Crow ×2 | **gothwithpiercings**: Goose (NFR), Goose (FR) ×2, Goose (R) ×2, Goose ×3, Cabbit (R) |
-| 23:25 | **YoLuluBriarblox2**: Mole (MR), Cuddly Candle (N), Fly-A-Pet Potion ×2, Reindeer Dragon (N) ×2 | **koshechka_345687**: Strawberry Hatchlings |
-| 23:25 | **evilgrandclient**: Christmas Pudding Pup (MFR), Ballet Swan (MFR), Groundhog (MFR), Dango Penguins (MFR), Tiny Wings | **loafactory**: Cow (MFR) |
-| 23:25 | **user9461037**: Octopus (NR) | **Bubbles_isagreathero**: Snow Owl (NFR) |
-| 23:25 | **lilmlp**: 2022 Birthday Party Hat, 2022 Birthday Party Horn, Unicorn Horn | **sleepy_s0ren**: Mini Pig (FR) |
-| 23:25 | **lilmlp**: 2022 Birthday Party Hat, 2022 Birthday Party Horn, Unicorn Horn, Ice Cream Cone Hat | **TANSKlN**: Hare (MFR) |
-| 23:25 | **xvzyqh**: Hamster (NFR) | **misery010110**: Sushi Penguin ×2 |
-| 23:25 | **sugarsaltacc2_0**: Frost Dragon (R) | **sleepy_s0ren**: Cryptid (NFR), Goose (FR) |
-| 23:25 | **killerman_xd1**: Reindeer Dragon ×12 | **Grac3Crystal270**: Ride-A-Pet Potion |
-| 23:25 | **Zalupa_Beach**: Arctic Reindeer (FR), Arctic Fox (NFR), Golden Rat (NR), Sushi Penguin | **mikepower240508**: Cow (NFR) |
-| 23:25 | **amykitten7**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings | **XxElmmzxX**: Goose (FR) |
-| 23:25 | **isakawaii202020**: Dalmatian (FR), Alpaca (R), Fly-A-Pet Potion | **iamiisaaaa**: Evil Unicorn (FR) |
+| 23:41 | **vaivivi_3**: Strawberry Shortcake Bat Dragon (R) | **bluexXair**: Chocolate Chip Bat Dragon (FR) |
+| 23:41 | **i6so1**: Turtle (FR) | **Okeypo56**: Cupid Dragon (FR), Vampire Dragon, Sakura Spirit (FR), Phantom Dragon (R), Glormy Leo (R) |
+| 23:41 | **adopt_me4840**: Pig (R), Alley Cat, Chocolate Dutch Guinea Pig (R), Dango Penguins | **Cutelover3579**: Crocodile (FR) |
+| 23:41 | **i6so1**: Turtle (NFR), Ride-A-Pet Potion | **nyanqwix**: Turtle (FR), Turtle (R) |
+| 23:41 | **sxmplyfalie**: Arctic Fox, Jester Dragon (R) | **daikariw**: Tilcayo |
+| 23:41 | **Lxzvinq**: Mummy Spider (M) | **nanaminanasa**: Cake Friend |
+| 23:41 | **s1m4kk**: Easter Bunny | **Tsukkii_0011**: Chihuahua |
+| 23:41 | **kenzuhie**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **Mlekh1**: Spring Bunny Hood |
+| 23:41 | **roblox_Sean5000**: Lion Cub | **alvaro240500**: Pink Heart Glasses, Pink Cat Ear Headphones, Ride-A-Pet Potion, Blue Cat Ear Headphones, Pet Handler Pro Certificate |
+| 23:41 | **hdjchsnsndjcjjdj**: Werewolf (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **colopokcemon**: Candicorn (FR) |
+| 23:41 | **XxllBurg4liNLx**: Frost Dragon (FR) ×2, Ice Cream Cone Hat | **xKashaf**: Shadow Dragon (FR) |
+| 23:36 | **fghgdghhjo**: Dalmatian (R), Strawberry Shortcake Bat Dragon (FR) | **evoo_luires**: Cryptid (FR) |
+| 23:36 | **alexaljs12**: Cabbit (FR), Tiny Wings, Fly-A-Pet Potion ×2 | **Ebonyaqt**: Siamese Cat (NFR) |
+| 23:36 | **OnlyZizzz**: Wrapped Doll ×3 | **Pimi_of**: Ride-A-Pet Potion |
+| 23:36 | **amii24xy**: Sheeeeep (R), Shrew (R), Spring Bunny Hood | **Moondolllescent7**: Moon Rabbit (MR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
