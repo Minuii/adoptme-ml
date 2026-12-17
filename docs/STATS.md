@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 09:41 UTC by the scrape workflow._
+_Updated 2026-12-17 09:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 09:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 65,391 | 2026-12-17T09:41 |
-| elve | 37 | 75,356 | 2026-12-17T09:40 |
+| amvgg | 37 | 65,524 | 2026-12-17T09:45 |
+| elve | 37 | 75,402 | 2026-12-17T09:46 |
 
-## AMVGG completed trades: 176,697 total
+## AMVGG completed trades: 176,704 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 1,318 |
+| 2026-12-17 | 1,325 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,6 +39,13 @@ _Updated 2026-12-17 09:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:45 | **goId_ie**: Australian Kelpie (N), Purrowl ×4 | **Amelie_Schnei**: Ride-A-Pet Potion |
+| 09:45 | **IIIJavixIII**: Owlbear, Christmas Pudding Pup (R), Brown Bear (R), Latte Kitsune ×2, Yule Log Dog, Husky | **BudakBaran7**: Kangaroo (FR) |
+| 09:45 | **zzingzzing090221**: Cabbit (R) ×2 | **YABROGHEE**: Cow (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 09:45 | **CloakClover8169**: Cryptid (NFR), Tiny Wings, Pancake Stack | **method611491**: Cow (MFR) |
+| 09:45 | **Alisa_mal**: Royal Mistletroll (R) | **klpxsbek**: Pupcicle (MFR) |
+| 09:45 | **asteryynn**: Cow (FR) | **stronwerr**: Turtle (FR), Golden Penguin (FR), Albino Bat (R), Panda (FR), Ride-A-Pet Potion ×4, Unicorn |
+| 09:45 | **asteryynn**: Cow (FR) | **stronwerr**: Turtle (FR), Golden Penguin (FR), Albino Bat (R), Panda (FR), Ride-A-Pet Potion ×4 |
 | 09:41 | **Hokky_q**: Cow (FR), Fly-A-Pet Potion ×3 | **zzingzzing090221**: Cabbit (FR) |
 | 09:41 | **plasfreerb**: Shadow Dragon (FR), Frost Dragon (FR) ×14, Bat Dragon (FR) | **krxadm3**: Bat Dragon (MFR) |
 | 09:41 | **arilhack1**: Dalmatian (FR), Turtle (FR), Candicorn (FR), Ride-A-Pet Potion | **sugar_lover61**: Evil Unicorn (FR) |
@@ -47,13 +54,6 @@ _Updated 2026-12-17 09:41 UTC by the scrape workflow._
 | 09:41 | **Copyology**: Mule (MFR), Red Sand Dollar (MFR) | **MidnightSorority**: Blue Dog (NFR), Nessie |
 | 09:41 | **eminano349**: Giant Blue Scarab (MR), Ride-A-Pet Potion, Cotton Candy Hat | **MidnightSorority**: Castle Hermit Crab (MFR) |
 | 09:41 | **tokilob_l**: Goose (R) | **x1tzNaex**: Turtle (FR), Elephant (FR), Cherub Chipmunk (MR), Ride-A-Pet Potion ×2, Turkey |
-| 09:41 | **El_black2020**: Reindeer Dragon ×9 | **zlata26879**: Ride-A-Pet Potion |
-| 09:41 | **TwiXq0**: Ride-A-Pet Potion ×3, Paint Sealer, Starfish, Pink Dog, Blue Cat | **karamelka486**: Brown Bear |
-| 09:41 | **enadalhade**: Cupid Dragon (MFR), Lion Cub (MFR), Diamond Butterfly (R), Ice Cream Hermit Crab (MFR), Snow Monkey (MFR), Honey Badger (R) | **AL0HALILYY**: Blazing Lion (NFR) |
-| 09:41 | **hrje0r**: Dragonfruit Fox (NR), Many Mackerel | **yyyyyyyt568**: Pig (FR) |
-| 09:41 | **MAKS_TOKS2**: Turtle (FR) ×3, Peppermint Penguin (FR), Pig (R) | **erditiri03**: Candicorn (MFR) |
-| 09:41 | **lolik1354lo**: Latte Kitsune (FR) | **Emidance14**: Latte Kitsune, Ride-A-Pet Potion |
-| 09:41 | **laisybomch**: Ride-A-Pet Potion | **mylinad0**:  |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
