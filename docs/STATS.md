@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 08:25 UTC by the scrape workflow._
+_Updated 2026-12-17 08:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 08:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 63,276 | 2026-12-17T08:25 |
-| elve | 37 | 72,981 | 2026-12-17T08:25 |
+| amvgg | 37 | 63,425 | 2026-12-17T08:30 |
+| elve | 37 | 72,999 | 2026-12-17T08:31 |
 
-## AMVGG completed trades: 176,528 total
+## AMVGG completed trades: 176,536 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 1,149 |
+| 2026-12-17 | 1,157 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,6 +39,14 @@ _Updated 2026-12-17 08:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:30 | **Restthethought**: Fly-A-Pet Potion | **pecrylover123**: Ride-A-Pet Potion ×2 |
+| 08:30 | **prun_es**: Kangaroo (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Nastymiopi**: Turtle (FR) |
+| 08:30 | **amiaaaa20**: Giraffe (FR) | **sweetpinkcryptid**: Parrot (FR), Balloon Unicorn (FR), Mini Pig (FR), Candicorn, Strawberry Tortle, Ride-A-Pet Potion ×2, Pumpkin Stroller, Web Stroller |
+| 08:30 | **rubyluisa25**: Cabbit (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 | **xzxuoj**: Arctic Reindeer (FR) |
+| 08:30 | **Skott165**: Christmas Spirit (MFR), Frost Fury (FR), Hyena (R), Unicorn (FR), Sloth (R), Starfish (R), Zodiac Minion Chick (R) | **Lerixiss**: Candicorn (FR) |
+| 08:30 | **LoriDreamy123**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **villatoro_17**: Pig |
+| 08:30 | **Monstar0921**: T-Rex (NFR), Octopus (NFR) | **roblox_user_1214100789**: Munchkin Cat |
+| 08:30 | **LLLLLL1283**: Strawberry Shortcake Bat Dragon (FR) ×4, Chocolate Chip Bat Dragon (FR), Jester Dragon (R) | **E_RE50**: Balloon Unicorn (FR), Turtle (FR) ×2 |
 | 08:25 | **Yumi_Rose8**: Pet Handler Pro Certificate | **FAK_KRASA**: Wolf (NFR) |
 | 08:25 | **xdlennonYT123**: Slime (MFR) | **lois_alt21**: Jekyll Hydra (FR) |
 | 08:25 | **fiz_meh**: Diamond Griffin, Fire Stallion ×2, Evil Chick, Frostclaw, Golden Ladybug, Golden Hummingbird, Golden Albatross, Influencer Gibbon, Villain Gibbon, Primal Kaijunior | **Nls_Pro2**: Ride-A-Pet Potion ×4 |
@@ -46,14 +54,6 @@ _Updated 2026-12-17 08:25 UTC by the scrape workflow._
 | 08:25 | **Sa2001200li**: Elasmosaurus (MR), Many Mackerel (R), Frost Fury (R), Polar Bear, Arctic Dusk Dragon, Dango Penguins, Ride-A-Pet Potion, Green Amazon (R) | **Nastymiopi**: Turtle (FR) |
 | 08:25 | **lamako1999**: Strawberry Hatchlings | **bxkznzbxj**: Ride-A-Pet Potion ×8 |
 | 08:25 | **1264Foxs**: Goose (NFR), Sugar Glider (NFR) | **TheNxxnQueen**: Cryptid (NFR) |
-| 08:25 | **1264Foxs**: Goose (NFR), Sugar Glider (NFR) | **TheNxxnQueen**: Cryptid (NFR) |
-| 08:25 | **flower_1851**: Mermicorn (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **brad0chek**: Ballet Swan (R), Turtle (FR), Arctic Dusk Dragon (FR) |
-| 08:25 | **hjlgoyyy**: Balloon Unicorn (FR), Fairy Bat Dragon (F) | **kiwipoq**: Parrot (FR) |
-| 08:25 | **JethroPlayzR**: Sheeeeep (NFR), Fly-A-Pet Potion | **NOBIIIEEE11**: Turtle (FR) |
-| 08:25 | **XelloX12345**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Luvx_VXvu**: Snowshoe Hare (M) |
-| 08:25 | **eum999**: Turtle (FR), Brown Bear (NFR) | **Br00klynLightFlash**: Cabbit (FR) |
-| 08:25 | **UwUpichenkaUwU**: Shooting Star Board, Glormy Backpack, UFO Stroller | **SnowWitches**: Ride-A-Pet Potion ×5 |
-| 08:25 | **DeviousScorpioYT**: Ride-A-Pet Potion ×2 | **sjskbdbsnsks**: Reindeer Dragon ×18 |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
