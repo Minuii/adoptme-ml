@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 17:11 UTC by the scrape workflow._
+_Updated 2026-12-17 17:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 17:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 79,894 | 2026-12-17T17:11 |
-| elve | 37 | 91,966 | 2026-12-17T17:10 |
+| amvgg | 37 | 80,074 | 2026-12-17T17:15 |
+| elve | 37 | 92,020 | 2026-12-17T17:16 |
 
-## AMVGG completed trades: 178,219 total
+## AMVGG completed trades: 178,241 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 2,840 |
+| 2026-12-17 | 2,862 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 17:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:11 | **Ledi_Leska2009**: Shark Puppy (FR) | **Daha13022011**: Fly-A-Pet Potion ×7 |
-| 17:11 | **Mashka02015**: Ride-A-Pet Potion | **purestfairy**: Great Pyrenees |
-| 17:11 | **luvyerh**: Mini Pig (FR) | **wlex_aylb**: Cow (FR), Crocodile, Snow Monkey, Ghost Dog, Pupcicle, Onza |
-| 17:11 | **LIKAN_0410**: Mermicorn (FR), Mermicorn (R), Sugar Glider (FR) ×2, Kangaroo (FR), Groundhog | **ElDilancop**: Crow (FR) |
-| 17:11 | **DrifthhChill9116689**: Bat Dragon (FR) | **Cinzsins**: Peppermint Penguin (FR) ×3, Turtle (FR) ×10, Frost Dragon, Cow (R) ×2, Turtle (NFR), Cow (FR) |
-| 17:11 | **Sarahlou20100**: Turtle (FR) ×2, Kangaroo (FR) ×2, Cow (NFR) | **enswelllll**: Parrot (FR) |
-| 17:11 | **ponyab1**: Dango Penguins, Snowshoe Hare (N), Stingray (NR), Water Rabbit | **Kat_t0y**: Snowshoe Hare (M) |
-| 17:11 | **stillme02**: Siamese Cat (R) | **omlisage_amvgg**: Fairy Bat Dragon (FR) |
-| 17:11 | **darjkpi**: Catte ×2 | **TEA_BILBERRY**: Ride-A-Pet Potion |
-| 17:11 | **USER261022**: Ride-A-Pet Potion ×3, Rain Hat | **xxjell0_frootxx**: Expandable Dino House |
-| 17:11 | **TEA_BILBERRY**: Bobageist ×2, Fire Mare, Gecko Ducky (N), Kakapo (N), Little Lamb, Three Blind Mice, Onza, Ehecatl, Orca, Beaver, Clumpty, Admin Abuse Egg | **jsvngou**: Ride-A-Pet Potion |
-| 17:11 | **HuhlamNoob**: Ladybug (MFR), Fly-A-Pet Potion | **polinochka040114**: Dragonfruit Fox (N) |
-| 17:11 | **Cosmo_syx**: Peppermint Penguin (R) | **biirdyyy2**: Unicorn Horn, 2022 Birthday Party Horn |
-| 17:11 | **OL1YSGL4M**: Owl (FR) | **Hahahshejdj**: Pirate Ghost Capuchin Monkey (M), Latte Kitsune (MFR), Great Pyrenees (MFR), Snowball Pet (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 17:11 | **Unicor_nLiFe**: Phantom Dragon (NR), Swan (NFR), Fly-A-Pet Potion | **Witchperson98**: Lion Cub (NFR), Retired Egg ×8 |
+| 17:15 | **YTKA_StrayKids**: Diamond Dragon ×2, Diamond Griffin, Diamond Mahi Mahi, Golden Dragon, Golden Griffin, Purrowl, Alicorn, Ancient Dragon | **aleonio_ses**: Ride-A-Pet Potion |
+| 17:15 | **KuyenTime**: Candicorn (NFR) ×2 | **Oliver20717**: Hedgehog (FR) |
+| 17:15 | **utyryuto**: Easter Bunny (M) | **age_po33**: Fly-A-Pet Potion |
+| 17:15 | **FACTYOU_55**: Reindeer Dragon ×9 | **darjkpi**: Ride-A-Pet Potion |
+| 17:15 | **kristi_matv2287**: Ice Cube (M) ×2 | **Lyd_387**: Ride-A-Pet Potion ×3 |
+| 17:15 | **SkaterPlayzQueen2016**: Diamond Butterfly (R), Fly-A-Pet Potion, Diamond Butterfly | **Douglasxprince**: Glacier Moth (MFR), Border Collie (R) |
+| 17:15 | **LieuweGeerte07**: Reindeer Dragon (M) | **marhabbolen**: Ride-A-Pet Potion ×3 |
+| 17:15 | **realuseris_sh191125**: Turtle (R), Diamond Hummingbird | **Douglasxprince**: Diamond Amazon (N) |
+| 17:15 | **artemihhx**: Pig (R), Spring Bunny Hood | **Sarancha899**: Crocodile (FR) |
+| 17:15 | **MissAshantiDiorrr**: Fly-A-Pet Potion ×7 | **addser45**: King Bee (MFR) |
+| 17:15 | **akenn_234y**: Fly-A-Pet Potion, Pet Handler Pro Certificate, Harp Seal | **artemihhx**: Field Mouse |
+| 17:15 | **dermo12327**: Mushroom Friend (R), Ride-A-Pet Potion | **LunaLuve_Good**: Fly-A-Pet Potion |
+| 17:15 | **El_black2020**: Reindeer Dragon ×10 | **7txHeroWraith**: Ride-A-Pet Potion |
+| 17:15 | **kristi_matv2287**: Tealwood Monster (R), Dark Choccybunny, Reindeer Dragon, Stray Cat Dragon, Purrowl | **Milk2097eieu**: Ride-A-Pet Potion |
+| 17:15 | **08catman07**: Papa Moose | **FlickCod32015**: Thunderfisher (M) ×7 |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
