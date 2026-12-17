@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 09:26 UTC by the scrape workflow._
+_Updated 2026-12-17 09:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 09:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 64,931 | 2026-12-17T09:26 |
-| elve | 37 | 74,822 | 2026-12-17T09:25 |
+| amvgg | 37 | 65,083 | 2026-12-17T09:30 |
+| elve | 37 | 74,838 | 2026-12-17T09:31 |
 
-## AMVGG completed trades: 176,652 total
+## AMVGG completed trades: 176,654 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 1,273 |
+| 2026-12-17 | 1,275 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,6 +39,8 @@ _Updated 2026-12-17 09:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:30 | **XzStarry4AKnightpAGh**: Reindeer Dragon ×7 | **Sh1r0_23Lol**: Sushi Penguin |
+| 09:30 | **cxar_25**: Glyptodon (MFR), Haetyphoon (MFR) | **NOBIIIEEE11**: Turtle (NFR) |
 | 09:26 | **Rryiiaaaoo**: Turtle (FR), Undead Jousting Horse (R) | **xluvvmel**: Sea Angel (M), Ankylosaurus (MR), Stray Cat Dragon (M), Border Collie (NFR) |
 | 09:26 | **sissycat_237**: Reindeer Dragon, Princess Capuchin Monkey (NFR) | **klrmnn**: Reindeer Dragon (NFR) |
 | 09:26 | **liln0ri**: Tuxedo Cat, Ghost Dog | **Fidelia2131415**: Ride-A-Pet Potion |
@@ -52,8 +54,6 @@ _Updated 2026-12-17 09:26 UTC by the scrape workflow._
 | 09:21 | **H08ni**: Fairy Bat Dragon (FR) | **hhfhihb**: Turtle (FR) |
 | 09:21 | **TMDung20**: Arctic Fox | **Popopipila1**: Ride-A-Pet Potion ×8 |
 | 09:21 | **padrequibuloy**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Gglecyl0**: Copycat |
-| 09:16 | **Skott165**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion | **Yumi_Rose8**: Flamingo (FR) |
-| 09:16 | **Sophi_16765**: Giraffe (MFR), Cow (MFR), Dragonfruit Fox (MFR), Dango Penguins (MFR), Hot Doggo (FR), Siamese Cat, 2022 Birthday Cake | **method611491**: Shadow Dragon (MFR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
