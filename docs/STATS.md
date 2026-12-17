@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 05:16 UTC by the scrape workflow._
+_Updated 2026-12-17 05:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 05:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 57,424 | 2026-12-17T05:15 |
-| elve | 37 | 66,250 | 2026-12-17T05:16 |
+| amvgg | 37 | 57,711 | 2026-12-17T05:25 |
+| elve | 37 | 66,743 | 2026-12-17T05:25 |
 
-## AMVGG completed trades: 176,069 total
+## AMVGG completed trades: 176,070 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 690 |
+| 2026-12-17 | 691 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,6 +39,7 @@ _Updated 2026-12-17 05:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:21 | **loiol1004**: Squid, Kirin ×2, Albatross, Scarecrow Horse ×2, Clementine Owl, Quokka (N), Snow Leopard ×2, Rattlesnake | **gggpppgggppp1**: Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 05:15 | **juanitox646566**: Fly-A-Pet Potion ×2, Hippo | **AvaNari2010**: Brown Springer Spaniel (N) |
 | 05:15 | **ContentOtter9075**: Angel Wings, 2022 Birthday Party Hat, Ride-A-Pet Potion | **Roma_1234q**: Polar Bear (MFR) |
 | 05:15 | **lovezxlool**: Guardian Lion (R), Admin Abuse Egg ×2 | **agato4kaLove**: Octopus (R) |
@@ -53,7 +54,6 @@ _Updated 2026-12-17 05:16 UTC by the scrape workflow._
 | 05:15 | **0BV1SADPT**: Owl (FR), Fly-A-Pet Potion ×4 | **g4briela0_0**: Cryptid (NFR) |
 | 05:15 | **fraudxv**: Dalmatian (FR), Tortuga de la Isla (NFR), Fairy Bat Dragon (FR), Platypus (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **AL0HALILYY**: Haetae (FR) |
 | 05:15 | **RavenupLightc1268**: Giant Panda | **INCUBATION8**: Balloon Unicorn (FR), Ride-A-Pet Potion ×10 |
-| 05:15 | **ws1kil_ll**: Flamingo (FR), Fly-A-Pet Potion | **iamnoonetobehere**: Candyfloss Chick (FR), Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
