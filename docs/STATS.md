@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 19:31 UTC by the scrape workflow._
+_Updated 2026-12-17 19:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 19:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 84,680 | 2026-12-17T19:30 |
-| elve | 37 | 97,599 | 2026-12-17T19:31 |
+| amvgg | 37 | 85,068 | 2026-12-17T19:40 |
+| elve | 37 | 98,182 | 2026-12-17T19:40 |
 
-## AMVGG completed trades: 178,749 total
+## AMVGG completed trades: 178,822 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 3,370 |
+| 2026-12-17 | 3,443 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 19:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:25 | **Celiha_1213**: Sushi Penguin | **90dlp**: Amethyst Skies Mega Neon Paint |
-| 19:25 | **Diamond161012**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×9, Dragonfruit Fox | **SleepOwl_2**: Border Collie (R) |
-| 19:25 | **SyndromGG**: Cabbit (R) | **LIRPICKdragon2022**: Copycat (NR), Punk Pony (M), 2D Kitty (FR), Border Collie (R), Choco Penguin (N), Cobra, Persian Cat (N), Nautilus ×2, Vanilla Penguin |
-| 19:25 | **nfue68**: Kelp Captain, Skelicorn ×2, Poodle (N) | **arbusss44**: Ride-A-Pet Potion |
-| 19:25 | **addmymainaccountokay**: Pig (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **18mei_mei81**: Tilcayo (FR) |
-| 19:25 | **Mincraftwomanfor10**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Fayba42123**: Gecko (N), Pupcicle, St Bernard, Tasmanian Devil |
-| 19:25 | **x3Snuggle_Bunnyx3**: Grave Owl ×2 | **hshdxcmz**: Pom Pom Lemming ×8 |
-| 19:25 | **LovelyGya3**: Jellyfish (N), Harp Seal (NR), Lamb (NFR) | **lilliesautumn**: Goose |
-| 19:25 | **Kooprxz44**: Bush Elephant (NFR) ×3, Bush Elephant (NR) ×2, Mule (MR), Flaming Fox (NR) | **kamiqwees**: Frost Dragon (FR) |
-| 19:25 | **hails2780**: Sunglider (M) | **itz_variksa**: Ride-A-Pet Potion ×6 |
-| 19:25 | **ContentOtter9075**: Silverback Gorilla (MFR), Harp Seal (MFR), Ride-A-Pet Potion ×2 | **ii_xcupid**: Irish Water Spaniel (MFR) |
-| 19:25 | **harry143xd**: Frost Dragon (FR), Undead Jousting Horse (NFR), Cabbit (FR), Kitty Bat (MR) | **mikepower240508**: Owl, Owl (FR) |
-| 19:25 | **ItsRomelYT2010**: Sugar Glider (FR) | **blindforIove**: Flamingo (FR), Giant Anteater (R), Owlbear, Copycat |
-| 19:25 | **cvg_832**: Rubber Ducky (M), Pinkypillar (M), Bolt (M) | **vika_4kafili**: Ride-A-Pet Potion |
-| 19:25 | **Malinamyn**: Jekyll Hydra (FR) | **Spooky_Aniyah**: Strawberry Tortle, Tilcayo |
+| 19:40 | **Ihatesomber11**: Happy Duckling (M), Reindeer Dragon ×2, Gemstone Egg | **Iosergoose**: Strawberry Hatchlings (FR) |
+| 19:40 | **Rin_It0sh1DM**: Arctic Reindeer (FR), Kangaroo (FR) | **masdkachy**: Strawberry Shortcake Bat Dragon (FR) ×2 |
+| 19:40 | **SilverPearl_100**: Stitches (M), Happy Duckling, Pom Pom Lemming ×4 | **Lordvallo2019**: Fly-A-Pet Potion |
+| 19:40 | **teryyyrttgfy**: Unicorn Horn | **JxsYBe**: 2022 Birthday Cake |
+| 19:40 | **euprism**: Fly-A-Pet Potion ×7 | **mikepower240508**: Candy Cane Snail (MR), Dodo (R) |
+| 19:40 | **CAXAROK2015052**: Goose, Unicorn Horn, Fairy Bat Dragon (FR), Slime (MR), Shadow Dragon Ducky (MR), Hippo (MR), Fly-A-Pet Potion | **Dima_98909**: African Wild Dog (FR) |
+| 19:40 | **ju970jals**: Reindeer Dragon ×14 | **Angelbatista_me2**: Burger Bear |
+| 19:40 | **st1assda**: Goose (FR), Alpaca (FR), Turtle (FR) ×2, Turtle (R), Ride-A-Pet Potion ×2 | **Wizard_6321**: Albino Monkey (MFR) |
+| 19:40 | **hs3231**: Stray Cat Dragon (N), Three Blind Mice (N), Ice Cube (N), Lunar Tiger (N) ×2, River Otter (N), Rodeo Bull (N) ×2, Bandicoot (N), Beluga Whale (N), Frankenfeline (N), Ghost (N) | **NotSweatyOnion**: Fly-A-Pet Potion |
+| 19:40 | **llanprolol1**: Cabbit (R) | **Karinafgdhfhad**: Cow (FR), Spring Bunny Hood |
+| 19:40 | **psiczpat**: Strawberry Tortle (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **USER261022**: Candicorn (R) |
+| 19:40 | **draike_tzu8262**: Pom Pom Lemming | **qwpxxx0**: Retired Egg ×2 |
+| 19:40 | **S1MPLYLEJL4**: Hot Doggo (MFR), Propeller Hat | **Loveflowers871**: Winged Tiger (MFR), Caterpillar (MFR) |
+| 19:40 | **kolbasca_top**: Ride-A-Pet Potion | **IsanKun0906**: Crystal Egg ×18 |
+| 19:40 | **rrstockxadm**: Crystal Egg ×18 | **msgarcia4**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
