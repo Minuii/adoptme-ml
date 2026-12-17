@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 15:16 UTC by the scrape workflow._
+_Updated 2026-12-17 15:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 15:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 75,831 | 2026-12-17T15:15 |
-| elve | 37 | 86,985 | 2026-12-17T15:16 |
+| amvgg | 37 | 76,166 | 2026-12-17T15:26 |
+| elve | 37 | 87,616 | 2026-12-17T15:25 |
 
-## AMVGG completed trades: 177,738 total
+## AMVGG completed trades: 177,781 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 2,359 |
+| 2026-12-17 | 2,402 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 15:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:15 | **Rafael_BSS**: Strawberry Tortle (R) | **Mila_Ti002**: Werewolf (FR), Snow Cone Stand, Hotdog Stand |
-| 15:15 | **silenceddfeelings**: Ride-A-Pet Potion | **MRRIGHT9111**: Ancient Dragon, Dragonfly, Unicorn |
-| 15:15 | **berovip**: Ride-A-Pet Potion | **ilove_Mikha9**: Crystal Egg ×18 |
-| 15:15 | **RebornToPlayRoblox**: Clementine Owl (NR) | **CAXAROK202494**: Ride-A-Pet Potion |
-| 15:15 | **syxnonym**: Tealwood Monster (MR) | **zoeIavcrne**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 15:15 | **Justo_cuentasecu**: Rose Dragon (MFR) | **Spongebobgivingbirth**: Strawberry Hatchlings ×8 |
-| 15:15 | **JDH_rbx993**: Ride-A-Pet Potion, Fly-A-Pet Potion | **H0C04EK_UnU**: Rainbow Dragon (R) |
-| 15:15 | **Butterfly_Dreamer10**: Parrot (FR) | **Soul4093**: Sheeeeep (MFR), Christmas Pudding Pup (MFR), Bunny Swirl (MR), Spring Bunny Hood, Spring Bunny Nose, Ride-A-Pet Potion |
-| 15:15 | **Siggma794**: Water Rabbit | **valeteam18**: English Sheepdog |
-| 15:15 | **girlgameraaaaaaa**: Golden Lettuce | **BlockJvBuilderKvRock**: Ride-A-Pet Potion ×2 |
-| 15:15 | **sofa474689**: Ermine (MFR) | **smitanka_25**: Ride-A-Pet Potion ×5 |
-| 15:15 | **xaoichaanx**: Ride-A-Pet Potion ×2, Stray Cat Dragon ×2 | **piska_zaebiska6**: Latte Kitsune |
-| 15:15 | **DEST1NOVVA**: Cocoadile (M), Ghost (R), Rubber Ducky (N), Jiggly Jerboa (N), Sloth (FR), Ginger Cat (N) | **polina2813lam**: Fly-A-Pet Potion |
-| 15:15 | **adoptrade12**: Albino Monkey (R), Blossom Snake (M), Partridge (M) ×2, Chick (NFR), Seabed Creeper (M) ×2, Golden Jaguar (NR), Golden Jaguar (N) ×2, Water Rabbit (N), Karate Gorilla (N), Scarecrow Horse (M), Scarecrow Cat (M), Emperor Shrimp (M) ×2, Seagull (M), Pudding Cat (M) | **lockefoo**: Cow (NFR) |
-| 15:15 | **Anikinaoaoa**: Shetland Pony Dark Brown ×11, Pretty Pony, Nightmare Owl, Magma Moose, Magma Snail ×3 | **ikabackflip**: Ride-A-Pet Potion ×2 |
+| 15:26 | **chapa4ka579**: Musk Ox ×6 | **repentforyourpast**: Fly-A-Pet Potion |
+| 15:26 | **utyryuto**: Candy Cane Snail, Ladybug, Maine Coon, Mrs. Whiskerpips, Lunar Ox, Bee | **guchi_puchi95**: Ride-A-Pet Potion |
+| 15:26 | **Lovelyproudgirl**: Latte Kitsune (R) | **sjskbdbsnsks**: Reindeer Dragon ×15, Shiver Wolf |
+| 15:26 | **River7812017**: Turtle | **AL1C3W0RLDD**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion |
+| 15:26 | **veiixzlj**: White Sand Dollar (MFR) | **bodnarec**: Puffer Fish (MFR) |
+| 15:26 | **xK4tastr0ph1c_K4denx**: Ice Cream Cone Hat, Ribbon Seal, Ocelot | **LumDayy**: Chocolate Dutch Guinea Pig (N) |
+| 15:26 | **Altforamvgg1**: Frost Dragon (FR), Unicorn Horn | **TrapitaAlexa**: Candyfloss Chick (MFR) |
+| 15:26 | **utyryuto**: Sushi Penguin, Stray Cat Dragon | **XROSITALABONITAX2**: Ride-A-Pet Potion |
+| 15:26 | **sanakutty2012**: Gemstone Egg ×2 | **XROSITALABONITAX2**: Ride-A-Pet Potion |
+| 15:26 | **beabadbxxbies**: Unicorn Horn | **OBVHAILE**: Arctic Fox (N) |
+| 15:26 | **viibinxabby**: Shark Puppy | **blessniaa**: Bunny Swirl (MFR) |
+| 15:26 | **Aggr0berlin**: Black Rhino (M), Black Widow, Blossom Snake | **OlivGames2**: Chocolate Dutch Guinea Pig |
+| 15:26 | **islandicsinger**: Cabbit (NFR), Harp Seal (MFR), Pupcake (MFR), Polar Bear (NFR), Koi Carp (MFR) | **mintyacc1**: Giant Panda (FR) |
+| 15:26 | **tralalacemos**: Grim Dragon (FR), Zombie Buffalo, Ride-A-Pet Potion, Spring Bunny Feet | **Dimitri23194**: Candicorn (FR) |
+| 15:26 | **Juozas111111**: Goose, 2022 Birthday Cake, Hot Doggo (FR) | **Amvggtr4d3s**: Cabbit (NFR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
