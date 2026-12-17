@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 01:01 UTC by the scrape workflow._
+_Updated 2026-12-17 01:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 01:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 49,072 | 2026-12-17T01:00 |
-| elve | 37 | 57,043 | 2026-12-17T01:01 |
+| amvgg | 37 | 49,409 | 2026-12-17T01:11 |
+| elve | 37 | 57,574 | 2026-12-17T01:10 |
 
-## AMVGG completed trades: 175,514 total
+## AMVGG completed trades: 175,544 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 135 |
+| 2026-12-17 | 165 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 01:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:55 | **Gabriele143love**: Orchid Butterfly (NFR), Cow (FR), Emperor Gorilla (R) | **zirkon0123**: Cabbit (MFR) |
-| 00:55 | **sightcanbehere**: Reindeer Dragon ×10, California Condor | **SAS7225**: Ride-A-Pet Potion |
-| 00:55 | **sightcanbehere**: Reindeer Dragon ×10, Glyptodon Ducky | **Welo4ka_tut**: Ride-A-Pet Potion |
-| 00:55 | **vivicacke17**: Chocolate Chip Bat Dragon (R) | **Hearts4Cynphanii**: Cow (R) |
-| 00:55 | **siennaspiromogs**: Arctic Fox (MFR), Fallow Deer (MFR), Ram (MFR) | **Jeheon07**: Bush Elephant (MFR) |
-| 00:55 | **Dannaxxh**: Candicorn (MFR), Owlbear (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **North_weastt**: Owl (FR) |
-| 00:55 | **op_con0**: Fairy Bat Dragon (FR) | **Haz3lAqua2021**: Dodo (NR), Unicorn (MFR), S'mores Raccoon (N) |
-| 00:55 | **admgrind67**: Blazing Lion (NFR), Turtle (NFR) | **MyNameIsKennnnn**: Alpaca (MFR) |
-| 00:55 | **ooolxxxxx**: Brown Springer Spaniel, White Chef Hat | **iDejaeast**: Rainbow Stroller |
-| 00:55 | **Elmasinsano_392**: Pain au Chat ×4, Rain Hat | **rainbowunicorn126111**: Pain au Chat (N) |
-| 00:55 | **Bpdans**: Paint Sealer ×5 | **minismudgepanda**: 2D Box ×2, Rubber Ducky Box ×2 |
-| 00:55 | **Andres_agent**: Haetyphoon, 2022 Birthday Party Hat | **DizzyDMP**: Fairy Bat Dragon (FR) |
-| 00:51 | **BatiNao_05**: Arctic Reindeer (FR), Turtle (R), Kangaroo (R), Moonbeam Peacock (FR) | **Diec19Nuevec**: Evil Unicorn (FR) |
-| 00:51 | **detective_emilly**: Peachick (M) | **SanjiMyBeloveddd**: Goth Shoes |
-| 00:51 | **snyyyp**: Goose (FR), Fly-A-Pet Potion ×2, Bready Necklace | **cu1tebun**: Cabbit (FR), Tiny Wings |
+| 01:11 | **Nik6329c**: Golden Lettuce | **jejejrfdrdv**: Pancake Stack |
+| 01:11 | **N00BLythronax**: Chihuahua ×6 | **Mary_Jullyy**: Ride-A-Pet Potion ×3 |
+| 01:11 | **66mint_99**: Mermicorn (FR) | **xzhatred**: Strawberry Hatchlings ×4 |
+| 01:11 | **babyaIxdr**: Silly Duck (NFR), Copycat (R) ×2, Frost Fury (FR), Black Moon Bear (MR), Diamond King Penguin (R), Snowball Pug (MFR) | **Diec19Nuevec**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:11 | **ELOSOCURIOSO**: Mini Pig (R) | **xd_xd3493**: Turtle (R) ×2 |
+| 01:11 | **Muichiro_Tokito21098**: Candicorn (FR), Fairy Bat Dragon (FR), Fly-A-Pet Potion | **WhiteJackk4**: Goose (FR) |
+| 01:11 | **JanaJanjoon11**: Dragonfruit Fox, Purrowl (N) ×4, Chihuahua, Pain au Chat, Sunglider (N) | **RRC14X6**: Purrowl (MR), Purrowl (M) |
+| 01:11 | **0nionkitty**: Ride-A-Pet Potion, Dango Penguins (NR) | **LaraMe0w**: Red Dutch Guinea Pig ×2 |
+| 01:11 | **Euwsoo**: Pet Handler Pro Certificate, Purrowl | **Hgvfddddddddd**: Ride-A-Pet Potion ×2 |
+| 01:11 | **Meiilia5**: Goose, Cabbit (FR), Chameleon | **7mzlx**: Rainbow Maker, Tiny Wings |
+| 01:11 | **iamnoonetobehere**: Goose (R), Cabbit (FR), Alpaca (R), Cabbit (R) ×2, Ride-A-Pet Potion ×4 | **Swilure**: Owl (FR) |
+| 01:06 | **penjieer**: Ride-A-Pet Potion, Jacobin Pigeon (M) | **isabff_yt**: Robo Dog, Winged Horse |
+| 01:06 | **svetap112233**: Thunderfisher ×3 | **TradingPlacee**: Paint Sealer |
+| 01:06 | **sightcanbehere**: Reindeer Dragon ×10, Admin Abuse Egg | **Lyscras**: Ride-A-Pet Potion |
+| 01:06 | **seolgicat**: Pet Handler Pro Certificate | **juanayala1500**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
