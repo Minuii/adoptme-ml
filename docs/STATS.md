@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 11:11 UTC by the scrape workflow._
+_Updated 2026-12-17 11:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 11:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 67,949 | 2026-12-17T11:11 |
-| elve | 37 | 78,222 | 2026-12-17T11:10 |
+| amvgg | 37 | 68,113 | 2026-12-17T11:15 |
+| elve | 37 | 78,263 | 2026-12-17T11:16 |
 
-## AMVGG completed trades: 176,894 total
+## AMVGG completed trades: 176,895 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 1,515 |
+| 2026-12-17 | 1,516 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,6 +39,7 @@ _Updated 2026-12-17 11:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:15 | **Popopipila1**: Ride-A-Pet Potion ×9 | **karamelka486**: Strawberry Hatchlings (FR) |
 | 11:06 | **hannahlove_meh**: Triceratops | **marketkaaa_11**: Pain au Chat |
 | 11:06 | **lilmlp**: Jellyfish | **Tena_IsPeakfr**: Majestic Pony (NR) |
 | 11:06 | **Crystalxkitsunes**: Bauble Buddies (N) | **PH_dylan2**: Ride-A-Pet Potion |
@@ -53,7 +54,6 @@ _Updated 2026-12-17 11:11 UTC by the scrape workflow._
 | 11:06 | **vTrusted_kxdxn**: Frost Dragon (FR) | **Gabriele143love**: Albino Monkey (MFR), Dragonfruit Fox (MFR), Panda (MFR), Brown Springer Spaniel (MFR), Tortoiseshell Guinea Pig (NR), Ride-A-Pet Potion |
 | 11:06 | **mini_batdragon**: Teddy Bear Friend ×2, Clockwork Mouse | **Billielover_988**: Mochi Meow |
 | 11:06 | **FACTYOU_55**: Reindeer Dragon ×18 | **swouIist**: Ride-A-Pet Potion ×2 |
-| 11:06 | **Pebble_llShelly**: Fly-A-Pet Potion | **jejejrfdrdv**: Flaming Fox |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
