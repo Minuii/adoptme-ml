@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 21:31 UTC by the scrape workflow._
+_Updated 2026-12-17 21:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 21:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 88,840 | 2026-12-17T21:30 |
-| elve | 37 | 102,083 | 2026-12-17T21:31 |
+| amvgg | 37 | 89,198 | 2026-12-17T21:40 |
+| elve | 37 | 102,601 | 2026-12-17T21:40 |
 
-## AMVGG completed trades: 179,184 total
+## AMVGG completed trades: 179,228 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 3,805 |
+| 2026-12-17 | 3,849 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 21:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:25 | **mqlatim**: Bloodhound, Stray Cat Dragon ×3 | **iisunflower_sunyy**: Winter Fawn (N) |
-| 21:25 | **svdist**: Koala (MFR) | **heesuukey**: Chocolate Dutch Guinea Pig (N) |
-| 21:25 | **FRIK_RR**: White Sand Dollar | **Kali_girl790**: Ride-A-Pet Potion |
-| 21:25 | **pepapepa333**: Goose (R), White Amazon (M), Goose | **Wizard_6321**: Pig (R), Aestus (MFR), Candyfloss Chick (FR), Bush Elephant (R), Elephant (R), Ride-A-Pet Potion |
-| 21:25 | **barrackpalinka1**: Silly Duck (MFR), Black Springer Spaniel (MFR) | **sunset_blu11111**: Arctic Dusk Dragon (MFR) |
-| 21:25 | **MainInMyFriendList**: Ride-A-Pet Potion | **adrianffx88**: Baku ×2 |
-| 21:25 | **reumote**: Turkey (NR) | **camiilita_7w7**: Ride-A-Pet Potion ×7 |
-| 21:25 | **iilovethemarias**: Pain au Chat, Strawberry Hatchlings | **90dlp**: Pupcake (M) |
-| 21:25 | **melodiequeens**: Mermicorn (FR), Unicorn Horn | **XxkfirxbushxX**: Monkey King |
-| 21:25 | **danya_1ww**: Ride-A-Pet Potion ×9, Strawberry Hatchlings (FR) | **mikepower240508**: Elephant (R) |
-| 21:25 | **kxttybag**: Glormy Dolphin (N), Sea Turtle (N) | **aaaaaisko**: Banana Hat |
-| 21:25 | **qwpxxx0**: Drake (NR) | **UwUpichenkaUwU**: S'mores Raccoon (N) |
-| 21:25 | **XxEmi144xX**: Ezo Flying Squirrel | **qwpxxx0**: Mexican Wolf ×2, Clockwork Mouse |
-| 21:25 | **JsMiauMiau**: Sloth (FR), Badger (R), Halloween White Skeleton Dog (R), Red Panda (R), Snowball Pug (R), Toucan (R) | **laisybomch**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 21:25 | **summerg6mes**: Goose (R) ×2, Strawberry Hatchlings, Fly-A-Pet Potion | **yoyo72034**: Evil Unicorn (R) |
+| 21:40 | **rilaxlly**: Cryptid (FR), Strawberry Shortcake Bat Dragon (FR), Candicorn, Strawberry Tortle, Tortuga de la Isla (R) | **Ethtown123**: Parrot (FR) |
+| 21:40 | **Alexa183199**: Puffer Fish | **3kuchi**: Golden Petunia |
+| 21:40 | **ANgelinA2908666**: Polar Bear (R), Ride-A-Pet Potion ×6, Fly-A-Pet Potion ×3 | **fourmissedcalIs**: Elephant |
+| 21:40 | **fghgdghhjo**: Chocolate Chip Bat Dragon (FR), Siamese Cat, Great Pyrenees (NFR) | **t1mskyy**: Dalmatian (R) |
+| 21:40 | **cutemoonya**: Pet Handler Pro Certificate ×10 | **GabrielXx548**: Ride-A-Pet Potion ×18 |
+| 21:40 | **cannotaffordme**: Papa Moose (NFR) | **sleepy_s0ren**: Cherry-On-Top |
+| 21:40 | **Bravo_Avocado**: Turtle (FR), Nessie (NFR) | **Serios_189**: Goose (R) |
+| 21:40 | **Vyyivyyy**: Ride-A-Pet Potion | **llummiss**:  |
+| 21:40 | **cuthbertbean**: Blue Dog (MFR), Crocodile (MFR), Goat (MFR), Ring-Tailed Lemur (MFR), Royal Corgi (MFR), Elephant (MFR), Glacier Moth (MFR), Giant Gold Scarab (MFR), Albino Monkey (FR), Hare (MFR) | **Will0w_LIGHT2021**: Frost Dragon (FR) ×2, Owl (FR), Rainbow Maker, Candicorn (MFR) |
+| 21:40 | **Lippy_lulu101**: Stray Cat Dragon (M), Cocoadile (MFR), Stitches (M), Count Slothula (N), Pain au Chat (N), Teddy Bear Friend (M), Japanese Snow Fairy (M) | **cxrIeyy**: Strawberry Hatchlings |
+| 21:40 | **Kozinak_k**: Dodo (NFR) | **Microvains**: Ride-A-Pet Potion ×5 |
+| 21:40 | **booluqx**: Tan Chow-Chow (M) | **Microvains**: Ride-A-Pet Potion ×3 |
+| 21:40 | **Leopard_Yopr**: Purrowl ×18 | **liofe1**: Ride-A-Pet Potion |
+| 21:40 | **cbmelissa**: Kangaroo (FR) | **Makumilk4**: Elephant (R), Ribcage Carriage, Lunar Muscle Car, Gingerbread Stunt Plane, Ice Queen Sleigh, Pet Handler Pro Certificate |
+| 21:40 | **Junoixxe**: Clockwork Mouse (M) ×2 | **meme123498765**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
