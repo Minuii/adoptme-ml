@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 19:11 UTC by the scrape workflow._
+_Updated 2026-12-17 19:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 19:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 83,977 | 2026-12-17T19:11 |
-| elve | 37 | 96,965 | 2026-12-17T19:10 |
+| amvgg | 37 | 84,147 | 2026-12-17T19:15 |
+| elve | 37 | 96,988 | 2026-12-17T19:16 |
 
-## AMVGG completed trades: 178,695 total
+## AMVGG completed trades: 178,702 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 3,316 |
+| 2026-12-17 | 3,323 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,6 +39,13 @@ _Updated 2026-12-17 19:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 19:15 | **972jsvusba**: Reindeer Dragon ×18 | **star_mo0ney**: Fly-A-Pet Potion |
+| 19:15 | **M7XX2007**: Fly-A-Pet Potion ×17 | **murshroom6**: Cow (FR) |
+| 19:15 | **Tena_IsPeakfr**: German Shepherd, German Shepherd (R) | **ZzGhoul_RileyzZ**: Moose Calf |
+| 19:15 | **nomnomnom428**: Fly-A-Pet Potion | **M7XX2007**: Reindeer Dragon ×6, Reindeer Dragon (N) |
+| 19:15 | **ju970jals**: Reindeer Dragon ×13 | **BEPOHU4KA_LOV**: Chef Gorilla |
+| 19:15 | **jellyccake**: Bush Elephant (FR), Dango Penguins (MFR) | **FemkeWo**: Alpaca (FR) |
+| 19:15 | **Jumpalmighty396**: Blazing Lion (FR), Fly-A-Pet Potion ×3 | **PlatanoFresc09**: Evil Unicorn (FR) |
 | 19:11 | **gojosleftshoe01**: Munchkin Cat, Arctic Fox (R), Brown Bear, Ride-A-Pet Potion, Chocolate Dutch Guinea Pig | **trecnor**: Turtle (FR) |
 | 19:11 | **RySoSilly**: Crystal Egg ×4, Retired Egg ×2 | **Harleyy12346**: Reindeer Dragon ×3 |
 | 19:11 | **hs3231**: Ghost (M), Kid Goat (NR) | **ponshick9**: Fly-A-Pet Potion |
@@ -47,13 +54,6 @@ _Updated 2026-12-17 19:11 UTC by the scrape workflow._
 | 19:11 | **omerbcen542009**: Goose (NR), Arctic Reindeer (FR), Strawberry Hatchlings, Dango Penguins (N) | **badbunny_girl234**: Parrot (FR) |
 | 19:11 | **grumbo47**: Frost Dragon (FR), Albino Monkey (R), Lion (R), Strawberry Hatchlings, Frost Unicorn, Kangaroo (FR) | **Cinzsins**: Goose (R) ×4, Goose ×2, Hot Doggo, 2022 Birthday Party Hat |
 | 19:11 | **mholliz**: Candicorn (FR) | **choripan_conalfajor**: Blue Dog (FR) |
-| 19:11 | **blibliblooblop**: Cryptid (FR) ×2, Arctic Fox (NFR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **Ii_Katya205**: Cryptid (NFR) |
-| 19:11 | **feachka2023**: Unicorn (F) | **xaoichaanx**: Ride-A-Pet Potion |
-| 19:11 | **Katya700100**: Easter Bunny (NFR), Purrowl ×2 | **beearc_c**: Fly-A-Pet Potion |
-| 19:11 | **AaronsAltAcc223**: Emperor Gorilla (MFR) | **Hikonik**: Alpaca (NFR), Giant Blue Scarab (M) |
-| 19:11 | **userulikk**: Rain Cloud Hat, Hare (NR), Pig (R), Copycat, Queen Bee (FR), Mr. Whiskerpips (N), Fly-A-Pet Potion, Ride-A-Pet Potion | **Zoz94511**: Turtle (NFR) |
-| 19:11 | **GONEP12Y**: Toucan (MFR) | **roxceie**: Unicorn (FR) |
-| 19:11 | **age_po33**: Ride-A-Pet Potion, Ribbon Seal (N) | **cvg_832**: Robot (NR), Lunar Tiger (N), Snow Puma (N), Rubber Ducky (M) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
