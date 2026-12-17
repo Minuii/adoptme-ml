@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 04:26 UTC by the scrape workflow._
+_Updated 2026-12-17 04:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 04:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 55,803 | 2026-12-17T04:26 |
-| elve | 37 | 64,581 | 2026-12-17T04:25 |
+| amvgg | 37 | 55,967 | 2026-12-17T04:30 |
+| elve | 37 | 64,616 | 2026-12-17T04:30 |
 
-## AMVGG completed trades: 175,935 total
+## AMVGG completed trades: 175,953 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 556 |
+| 2026-12-17 | 574 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 04:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:21 | **llanpro_gamer**: Cabbit (NR) | **vanillybunni**: Candyfloss Chick (FR), Cow (R), Arctic Fox, Cabbit (R), Ride-A-Pet Potion ×3 |
-| 04:21 | **GhostFusion70965**: Crystal Egg ×18 | **ziah_yvanna**: Ride-A-Pet Potion |
-| 04:21 | **killerman_xd1**: Reindeer Dragon ×10 | **randhawa00900**: Ride-A-Pet Potion |
-| 04:21 | **ffraillove**: Strawberry Clip, Purple Heart Glasses | **mholliz**: Burger Boots |
-| 04:21 | **baddie_slay155**: Cute-A-Cabra (MR) | **msvqmpire**: Christmas Pudding Pup (R) |
-| 04:21 | **FabiiAvitia09**: Chihuahua | **wtsXJulzZzX**: Snowshoe Hare ×3 |
-| 04:21 | **Inganta07**: Fly-A-Pet Potion | **Altapok83**: Corn Doggo |
-| 04:21 | **WhinyBuny**: Goose (FR), Cabbit, Spring Bunny Hood | **alsushkss**: Cryptid (FR) |
-| 04:21 | **AltF1shSt1cks**: Tiny Wings, Spring Bunny Hood, Spring Bunny Nose ×2, Spring Bunny Feet, Alien Eyes Hat | **Xxgh0stlxX**: Strawberry Hatchlings ×3 |
-| 04:21 | **monekyyysss**: Goose (FR) | **Aplushii**: Border Collie (NFR), Fly-A-Pet Potion |
-| 04:21 | **candygirllover73**: Flamingo (MFR), Alley Cat (MFR) | **fqshiondiary**: Elephant (MFR), Irish Water Spaniel (MFR) |
-| 04:11 | **clalouetciedh**: Ancient Dragon ×16 | **Antonipes**: Ride-A-Pet Potion |
-| 04:11 | **teryyyrttgfy**: Ride-A-Pet Potion ×6 | **sweetpinkcryptid**: Heart Stroller |
-| 04:11 | **Ize2010vh2**: Goose (NFR), Skelicorn (MFR) | **pinkbear11133**: Goat (MFR) |
-| 04:11 | **cocob4by**: Strawberry Hatchlings (N), Ride-A-Pet Potion, Fly-A-Pet Potion, Stray Cat Dragon (M) | **Meown_ii**: 2022 Birthday Cupcake Shoes, Unicorn Horn |
+| 04:30 | **Lola_ant34**: Candicorn (NFR), Turtle (FR), Kangaroo (FR), Jester Dragon (NFR), Bush Elephant (R), Crocodile (R), Strawberry Tortle, Red Squirrel (MFR), Zombie Chick (MFR), Apple Owl (NR), Flower Power Duckling (R), Ride-A-Pet Potion ×2 | **Tal_Kazman**: Parrot (FR) |
+| 04:30 | **LalayS2z**: Siamese Cat (NFR) | **somebunnycaresok**: Strawberry Hatchlings (NFR) |
+| 04:30 | **Cutiepie_chewy**: Ride-A-Pet Potion | **lider9809**: Crystal Egg ×18 |
+| 04:30 | **Rainbowunicorn5303**: Alpaca | **Containeringranch**: Halo, Ice Cream Cone Hat |
+| 04:30 | **sofiaproooooou**: Turtle (FR), Shrew, Platypus ×2 | **Eze_ventas02**: Cow (FR) |
+| 04:30 | **bastiANIT01**: Alpaca (NFR), Cabbit (NFR), Cabbit (FR) ×2, Goose, Goose (R), Goose (NFR), Sugar Glider (NFR) | **Mhtrading**: Giant Panda (NFR) |
+| 04:30 | **FeRicebear**: Blazing Lion (R) | **lovestruck_doll**: Cryptid (FR), Jester Dragon (R) |
+| 04:30 | **ekitten9934**: Fly-A-Pet Potion ×2, Binturong | **Luvx_VXvu**: Dugong (M), Sandwich Hat |
+| 04:30 | **deathhrosee**: Strawberry Shortcake Bat Dragon (FR), Santa Hat | **human4691236**: Goose (R) |
+| 04:30 | **Lda280**: Pomeranian (M) | **Lyscras**: Ride-A-Pet Potion |
+| 04:30 | **katie_cutepoortorich**: Ballet Swan, Christmas Pudding Pup (R), Golden Lettuce, Teleportation Potion, Zodiac Minion Chick | **LOVE_BLADOSIC**: Werewolf (R) |
+| 04:30 | **iamrobotlover**: Easter Bunny (N), Mochi Meow (N) | **cat_cheek158**: Ride-A-Pet Potion |
+| 04:30 | **bunkissed**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Vol. 2 Pets Plus Sticker Pack | **exhumedcorpses**: Snowshoe Hare (M), Pom Pom Lemming (M) |
+| 04:30 | **sincebravery**: Mermaid Mansion | **Dima_98909**: Pancake Stack, Guardian Lion |
+| 04:30 | **Chicken_Drumsticksss**: Crystal Egg ×15 | **Itz_K4ylaaa**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
