@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 05:11 UTC by the scrape workflow._
+_Updated 2026-12-17 05:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 05:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 57,240 | 2026-12-17T05:11 |
-| elve | 37 | 66,214 | 2026-12-17T05:10 |
+| amvgg | 37 | 57,424 | 2026-12-17T05:15 |
+| elve | 37 | 66,250 | 2026-12-17T05:16 |
 
-## AMVGG completed trades: 176,053 total
+## AMVGG completed trades: 176,069 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 674 |
+| 2026-12-17 | 690 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 05:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:11 | **Jhonell_ROBLOX**: Moon Rabbit (R) | **bubblesisnotpink**: Moon Rabbit, Puppeteer Hand, Sprout Snail |
-| 05:11 | **nuceho**: Reindeer Dragon ×4 | **Frost90white**: Ride-A-Pet Potion |
-| 05:11 | **DylanTheWizards**: Prince Carriage, Choo Choo Train, Witch's Caravan | **Frost90white**: Ride-A-Pet Potion |
-| 05:11 | **Inganta07**: Horse And Carriage | **Frost90white**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 05:06 | **Lili_euphoria**: Cabbit (FR), Unicorn (NFR) ×2, Copycat (R) | **lucialbl1230**: Christmas Pudding Pup (MFR) |
-| 05:06 | **Anabellasilva2**: Goose (FR), Candyfloss Chick (FR), Ride-A-Pet Potion ×5, Cow (FR) | **iamnoonetobehere**: Goose (NR) |
-| 05:06 | **T1PSYANGEL**: Shiver Wolf (MFR), Clementine Owl (MFR) | **startadm0**: Candicorn |
-| 05:06 | **loiol1004**: Black-Footed Ferret (R), Black-Footed Ferret ×15, Blue Whale ×2 | **Soffi_nas7**: Ride-A-Pet Potion |
-| 05:06 | **AcekaydenTV38**: Copycat, Siamese Cat, Angel Wings | **Chuchubook19**: Haetyphoon (MFR) |
-| 05:06 | **killerman_xd1**: Reindeer Dragon ×18 | **NotUrFavoriteRecord**: Ride-A-Pet Potion ×2 |
-| 05:06 | **Skott165**: Ice Moth Dragon (R), Lunar Ox (R) | **R4kert**: Ride-A-Pet Potion |
-| 05:06 | **killerman_xd1**: Reindeer Dragon ×18 | **adorbshadleyx**: Fly-A-Pet Potion |
-| 05:06 | **adorbshadleyx**: Mermaid Mansion, Ride-A-Pet Potion | **kawakiisf**: Toyshop House, Cattuccino (N) |
-| 05:06 | **yomoiki**: Ride-A-Pet Potion | **fahasop8**: Dog (MFR) |
-| 05:06 | **Mia_kat1810**: Mexican Wolf ×8, Clumpty ×9 | **Unicornpretty16528**: Chihuahua |
+| 05:15 | **juanitox646566**: Fly-A-Pet Potion ×2, Hippo | **AvaNari2010**: Brown Springer Spaniel (N) |
+| 05:15 | **ContentOtter9075**: Angel Wings, 2022 Birthday Party Hat, Ride-A-Pet Potion | **Roma_1234q**: Polar Bear (MFR) |
+| 05:15 | **lovezxlool**: Guardian Lion (R), Admin Abuse Egg ×2 | **agato4kaLove**: Octopus (R) |
+| 05:15 | **Chuchubook19**: Nessie (MFR) | **nikiph9w**: Halo, Angel Wings, Rain Cloud Hat |
+| 05:15 | **luvyerh**: Shark Puppy (FR) | **Iamaboy801**: Brown Bear (R), Polar Bear (FR), Polar Bear, Ride-A-Pet Potion |
+| 05:15 | **SharletBubbles555**: Cow (FR) | **payungoreng**: Chocolate Chip Bat Dragon (FR) |
+| 05:15 | **r0bl0x_kully**: Alpaca (MFR), Pink Cat (MFR) | **joS2MASTER**: Strawberry Hatchlings (MFR), Strawberry Shortcake Bat Dragon (MFR), Zombie Wolf (MFR) |
+| 05:15 | **SunsetNightFires**: Candicorn (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Yasaas13**: Unicorn Horn |
+| 05:15 | **shio892**: Reindeer Dragon ×15 | **s1llyish_r4t**: Ride-A-Pet Potion ×2 |
+| 05:15 | **itsvaleriaotz**: Alicorn (N), Rock Pigeon (F), Lunar Tiger (N) | **Soffi_nas7**: Ride-A-Pet Potion |
+| 05:15 | **izzyxrblx00**: Pudding Cat ×3 | **Soffi_nas7**: Ride-A-Pet Potion |
+| 05:15 | **0BV1SADPT**: Owl (FR), Fly-A-Pet Potion ×4 | **g4briela0_0**: Cryptid (NFR) |
+| 05:15 | **fraudxv**: Dalmatian (FR), Tortuga de la Isla (NFR), Fairy Bat Dragon (FR), Platypus (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **AL0HALILYY**: Haetae (FR) |
+| 05:15 | **RavenupLightc1268**: Giant Panda | **INCUBATION8**: Balloon Unicorn (FR), Ride-A-Pet Potion ×10 |
+| 05:15 | **ws1kil_ll**: Flamingo (FR), Fly-A-Pet Potion | **iamnoonetobehere**: Candyfloss Chick (FR), Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
