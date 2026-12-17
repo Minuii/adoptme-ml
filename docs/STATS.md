@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 11:01 UTC by the scrape workflow._
+_Updated 2026-12-17 11:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 11:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 67,651 | 2026-12-17T11:00 |
-| elve | 37 | 77,791 | 2026-12-17T11:01 |
+| amvgg | 37 | 67,949 | 2026-12-17T11:11 |
+| elve | 37 | 78,222 | 2026-12-17T11:10 |
 
-## AMVGG completed trades: 176,855 total
+## AMVGG completed trades: 176,894 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 1,476 |
+| 2026-12-17 | 1,515 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 11:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:00 | **Anikinaoaoa**: Japanese Snow Fairy (M), Shetland Pony Dark Brown (R), Zodiac Minion Chick | **mindflaree**: Ride-A-Pet Potion |
-| 11:00 | **taffy_taf8**: Polar Bear (R) | **Xxsunflower_watherxX**: Fly-A-Pet Potion ×2 |
-| 11:00 | **paldoalways34**: Pupcicle ×16, Unicorn | **yanniacc**: Pupcicle (M) |
-| 11:00 | **carolemoana**: Leopard Cat (NR) | **Stinkella726Thestink**: Chocolate Dutch Guinea Pig (R) |
-| 11:00 | **I10q_VeC**: Reindeer Dragon ×9 | **IM_S0T1r3D0FTH1S**: Ride-A-Pet Potion |
-| 11:00 | **Elmasinsano_392**: Husky (NR), Harp Seal (N), Dragonfruit Fox (N) | **nortonzBoxers**: Unicorn Horn |
-| 11:00 | **sleepin9irl**: 2022 Birthday Party Horn, Unicorn Horn | **GWAPONGDALIRE**: Cow (FR) |
-| 11:00 | **24kxVenom**: Moose Calf, Alley Cat (MFR) | **Ixshsea**: Moose Calf (MFR) |
-| 11:00 | **LvxlyCloudz**: Fly-A-Pet Potion, Ride-A-Pet Potion | **icedmatchayummy**: Solaris Animated Sticker, Pretty Please Snowball Sticker, Winter Deer Family Sticker ×2, Round Fallow Deer Sticker, Slothula Transformation Animated Sticker |
-| 10:55 | **NotSweatyOnion**: Ride-A-Pet Potion ×9 | **Jjang_987**: Hermit Crab Box ×2, Hare Box ×3, Special Lunar New Year Gift Box, Easter Eggy Box, Halloween Mummy Cat Box ×2, Halloween Chick Box ×3, Lunar Tiger Box ×3, Lunar New Year Gift Box ×3 |
-| 10:55 | **sightcanbehere**: Reindeer Dragon ×10, Cracked Egg | **cudipee**: Ride-A-Pet Potion |
-| 10:55 | **bear_OwU**: Halloween White Ghost Dragon (FR) | **foreverforethel**: Fly-A-Pet Potion ×2 |
-| 10:55 | **l_i8ra7**: Ride-A-Pet Potion | **Livs_main123**: Reindeer, Clownfish ×2 |
-| 10:55 | **Dinkarrt**: Cabbit (R) | **xxlazypiggyxx**: Cow (FR), Ride-A-Pet Potion, Fly-A-Pet Potion, Sheepdog Ducky (M), 2026 Birthday Butterfly (M) |
-| 10:55 | **lxckynagi**: Reindeer Dragon ×18 | **clarapie201212**: Fly-A-Pet Potion |
+| 11:06 | **hannahlove_meh**: Triceratops | **marketkaaa_11**: Pain au Chat |
+| 11:06 | **lilmlp**: Jellyfish | **Tena_IsPeakfr**: Majestic Pony (NR) |
+| 11:06 | **Crystalxkitsunes**: Bauble Buddies (N) | **PH_dylan2**: Ride-A-Pet Potion |
+| 11:06 | **fill_200021**: Winged Horse (NFR) | **Yumi_Rose8**: Fly-A-Pet Potion ×2 |
+| 11:06 | **Fracti0us**: Pet Handler Pro Certificate ×2 | **melynagamer3**: Fly-A-Pet Potion ×2 |
+| 11:06 | **C0PHYAK**: Pelican (FR) | **KK_FakeGirl**: Turtle (FR) |
+| 11:06 | **kit_67893**: Sushi Penguin, Ride-A-Pet Potion ×2 | **vladmir175**: Lava Dragon (R) |
+| 11:06 | **ccdbgt1**: Ride-A-Pet Potion ×2 | **klpxsbek**: Golden Unicorn (NFR) |
+| 11:06 | **Jadameigo**: Alley Cat (R), Hare, Pancake Stack, Pet Handler Pro Certificate, Firefly (R) | **HUGEFanAkk**: Shark Puppy (R) |
+| 11:06 | **izumii_yuna**: Ice Moth Dragon (FR) | **wxkiab**: Ride-A-Pet Potion |
+| 11:06 | **lxckynagi**: Reindeer Dragon ×18 | **Foxi_xomi**: Ride-A-Pet Potion ×2 |
+| 11:06 | **vTrusted_kxdxn**: Frost Dragon (FR) | **Gabriele143love**: Albino Monkey (MFR), Dragonfruit Fox (MFR), Panda (MFR), Brown Springer Spaniel (MFR), Tortoiseshell Guinea Pig (NR), Ride-A-Pet Potion |
+| 11:06 | **mini_batdragon**: Teddy Bear Friend ×2, Clockwork Mouse | **Billielover_988**: Mochi Meow |
+| 11:06 | **FACTYOU_55**: Reindeer Dragon ×18 | **swouIist**: Ride-A-Pet Potion ×2 |
+| 11:06 | **Pebble_llShelly**: Fly-A-Pet Potion | **jejejrfdrdv**: Flaming Fox |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
