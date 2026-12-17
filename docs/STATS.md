@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 08:11 UTC by the scrape workflow._
+_Updated 2026-12-17 08:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 08:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 62,810 | 2026-12-17T08:11 |
-| elve | 37 | 72,448 | 2026-12-17T08:10 |
+| amvgg | 37 | 62,977 | 2026-12-17T08:15 |
+| elve | 37 | 72,477 | 2026-12-17T08:16 |
 
-## AMVGG completed trades: 176,491 total
+## AMVGG completed trades: 176,496 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 1,112 |
+| 2026-12-17 | 1,117 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,6 +39,11 @@ _Updated 2026-12-17 08:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:15 | **SakuraBlossom1590**: Balloon Unicorn (FR), Hot Doggo (FR), Strawberry Hatchlings (MFR), Emberlight (N) | **xXjampy7Xx**: Mermicorn (MFR) |
+| 08:15 | **Moon_Cookieeuwu**: Quokka (R) | **Blossomnight321**: Snowshoe Hare ×9 |
+| 08:15 | **RainiexR10**: Pet Handler Pro Certificate | **XzStarry4AKnightpAGh**: Reindeer Dragon ×18 |
+| 08:15 | **XzStarry4AKnightpAGh**: Reindeer Dragon ×18 | **RainiexR10**: Pet Handler Pro Certificate |
+| 08:15 | **tarrace_house**: Ride-A-Pet Potion ×2 | **mersedes_lovely**: Solaris (FR) |
 | 08:11 | **jigandemastro10**: Boohoo (M), Fly-A-Pet Potion | **mrmolletes528**: Rose Quartz Glow Mega Neon Paint, Amethyst Skies Mega Neon Paint |
 | 08:11 | **Kjsggjb**: Quokka (M), Propeller Hat | **traumabruises**: Tiny Wings |
 | 08:11 | **cupcake24085**: Ride-A-Pet Potion | **Gear_five3DY2**: Ezo Flying Squirrel ×16 |
@@ -49,11 +54,6 @@ _Updated 2026-12-17 08:11 UTC by the scrape workflow._
 | 08:11 | **gigicaina**: Dire Wolf (M) | **ReoPoji**: Ride-A-Pet Potion ×2 |
 | 08:11 | **akhiradonna**: Reindeer Dragon ×12 | **ReoPoji**: Ride-A-Pet Potion |
 | 08:06 | **gigicaina**: Horse And Carriage | **Yumi_Rose8**: Ride-A-Pet Potion ×4 |
-| 08:06 | **MushyGisellePlays**: Ride-A-Pet Potion | **vvvvvveli**: Dango Penguins |
-| 08:06 | **sunfloraIs**: Chocolate Dutch Guinea Pig (N), Unicorn | **kartoshka_spogriba**: Strawberry Penguin |
-| 08:06 | **Rexgaang39**: Crocodile (NFR), Kangaroo (R) | **wintrIove**: Mini Pig (FR) |
-| 08:06 | **k1mlunch**: Christmas Pudding Pup (NR), Dire Wolf (MR), Onza (MR), Diamond Unicorn (NR) | **24kCrystxI**: Sushi Penguin (M) |
-| 08:06 | **Soffi_nas7**: Ride-A-Pet Potion ×2 | **BHTN_CANXRE**: Stray Cat Dragon (M) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
