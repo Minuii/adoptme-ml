@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 13:56 UTC by the scrape workflow._
+_Updated 2026-12-17 14:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 13:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 73,071 | 2026-12-17T13:55 |
-| elve | 37 | 84,119 | 2026-12-17T13:55 |
+| amvgg | 37 | 73,235 | 2026-12-17T14:00 |
+| elve | 37 | 84,172 | 2026-12-17T14:01 |
 
-## AMVGG completed trades: 177,389 total
+## AMVGG completed trades: 177,424 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 2,010 |
+| 2026-12-17 | 2,045 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 13:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:55 | **M7XX2007**: Alpaca, Chocolate Chip Bat Dragon (R), Chocolate Dutch Guinea Pig (M), Crocodile, Hare (MFR) | **nathannathan1312**: Parrot (FR) |
-| 13:55 | **disparadact**: Haetae | **dagydag**: Cow (R), Peppermint Penguin (R), Kangaroo (FR), Candicorn (R), Fly-A-Pet Potion |
-| 13:55 | **darrylin_mendz**: Green Amazon ×2, Toasty Red Panda ×2, Scarlet Butterfly, Seahorse, Sea Angel, Red Fox, Scarecrow Horse, Hamster ×3, Kirin (N) | **Alicenotalicegamery**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 13:55 | **X_Samgaming55**: Spring Bunny Hood, Spring Bunny Feet | **Beutexbenzz**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 13:55 | **Luxury0ariana**: Panda (MFR) | **fashiongirl_2013**: Brown Springer Spaniel (MFR) |
-| 13:51 | **utyryuto**: Golden Ladybug (N) | **calmdownbrahurgood**: Fly-A-Pet Potion |
-| 13:51 | **M7XX2007**: Catte ×2, Cotton Candy Hat ×2 | **age_po33**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 13:51 | **OnlyZizzz**: Unicorn ×2 | **age_po33**: Ride-A-Pet Potion ×2 |
-| 13:51 | **Smookgans**: Strawberry Penguin (NFR), Elephant (FR), Santa Hat, Ring-Tailed Lemur (NR), Arctic Fox (NR) | **1MidnightSkies1**: Blazing Lion (FR) |
-| 13:51 | **donnotinteract**: Munchkin Cat (NR) | **loulabies**: 2022 Birthday Cupcake Shoes, 2022 Birthday Party Horn |
-| 13:51 | **isabella68078**: Cow (FR) ×2, Peppermint Penguin (FR), Candicorn (N) | **BlockJvBuilderKvRock**: Balloon Unicorn (FR) |
-| 13:51 | **starswirl_64**: Toy Poodle ×4 | **h4_cd**: Ride-A-Pet Potion |
-| 13:51 | **starswirl_64**: Summer Walrus ×4 | **h4_cd**: Ride-A-Pet Potion |
-| 13:51 | **euyd0**: Unicorn (NR) | **Microvains**: Ride-A-Pet Potion ×4 |
-| 13:51 | **EmmaShadowStream**: Kappakid (MR), Fly-A-Pet Potion | **creating_04**: Silverback Gorilla (FR) |
+| 14:00 | **is_Hector**: Pet Handler Pro Certificate | **adorable_rhian**: Ride-A-Pet Potion ×2 |
+| 14:00 | **ju970jals**: Reindeer Dragon ×13 | **sunflowerXsun23**: Reindeer |
+| 14:00 | **ariestriaa516**: Emberlight (N) | **Beutexbenzz**: Fly-A-Pet Potion |
+| 14:00 | **utyryuto**: Haetyphoon, Influencer Gibbon | **AVAO_120201**: Ride-A-Pet Potion ×2 |
+| 14:00 | **angelicdreamyv**: Goldhorn, Puppeteer Hand | **AVAO_120201**: Ride-A-Pet Potion |
+| 14:00 | **POKIOS1111**: Peppermint Penguin (NR), Happy Clam (MFR), Many Mackerel, Ride-A-Pet Potion | **Rtifjgkdclka**: Crow (FR), Tilcayo |
+| 14:00 | **kaibodydump**: Wooly Rhino (MFR), Ice Wolf (MFR), Propeller Hat | **Ingamay**: Hedgehog (FR) |
+| 14:00 | **wauvll**: Frostbite Bear, Copycat (R), Ride-A-Pet Potion ×2 | **hannahsfaeriixo**: Elephant (FR) |
+| 14:00 | **gghog6**: Grim Dragon (FR), Velocirooster, Fly-A-Pet Potion | **Leyyiannn**: Candicorn (FR) |
+| 14:00 | **killerman_xd1**: Reindeer Dragon ×12 | **Fayba42123**: Ride-A-Pet Potion |
+| 14:00 | **wraithstorm2010yt**: Crystal Egg ×18 | **DianaKoles5**: Ride-A-Pet Potion |
+| 14:00 | **WhinyBuny**: Owl (FR), Cow (FR), Turtle (FR) | **skwiizix**: Frost Dragon (FR) |
+| 14:00 | **e6sjfjtstjs**: Hedgehog (FR), Cow (FR), Alpaca (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Solar Burst Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Campfire Stories Mega Neon Paint | **FRAD_s**: Crow (FR) |
+| 14:00 | **age_po33**: Fly-A-Pet Potion, Toasty Red Panda | **macarena2210**: Little Lamb (M), Ms. Muffet (M), Clockwork Mouse (M) |
+| 14:00 | **Nayvna_n**: Ride-A-Pet Potion ×10 | **age_po33**: Fly-A-Pet Potion ×5 |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
