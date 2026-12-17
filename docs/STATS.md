@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 07:56 UTC by the scrape workflow._
+_Updated 2026-12-17 08:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 07:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 62,352 | 2026-12-17T07:55 |
-| elve | 37 | 71,949 | 2026-12-17T07:55 |
+| amvgg | 37 | 62,504 | 2026-12-17T08:01 |
+| elve | 37 | 71,991 | 2026-12-17T08:01 |
 
-## AMVGG completed trades: 176,461 total
+## AMVGG completed trades: 176,463 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 1,082 |
+| 2026-12-17 | 1,084 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,6 +39,8 @@ _Updated 2026-12-17 07:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:01 | **Arteem_hii**: Purple Butterfly | **Yumi_Rose8**: Ride-A-Pet Potion ×2 |
+| 08:01 | **mushromsubstrate**: Strawberry Hatchlings (FR) | **MilashckaAnime**: Arctic Dusk Dragon (FR) |
 | 07:55 | **XelloX12345**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **u66e**: Ezo Flying Squirrel (MFR) |
 | 07:55 | **Dogs_Forever2030**: Ride-A-Pet Potion | **lulastaro**: Horse (R) |
 | 07:55 | **Omar2002548**: Arctic Dusk Dragon (MFR), Orange Butterfly (M) | **KOCOnut_Milky**: Frost Dragon Backpack |
@@ -52,8 +54,6 @@ _Updated 2026-12-17 07:56 UTC by the scrape workflow._
 | 07:51 | **marsyasha11**: Ride-A-Pet Potion | **ZoomsIsland8936**: Reindeer Dragon ×14 |
 | 07:51 | **Katya700100**: Cow (R) | **Dy1an9898**: Strawberry Shortcake Bat Dragon (FR) |
 | 07:51 | **v6mpireeee**: Sugar Glider (FR) | **bentlybubs2**: Cow (FR) |
-| 07:51 | **josegachataro**: Dragonfruit Fox (MFR), Capybara (N), Spring Bunny Hood, Ride-A-Pet Potion, Pet Handler Pro Certificate | **Sonya73p**: Flaming Fox (MFR) |
-| 07:51 | **M7XX2007**: Candicorn, Kangaroo, Spring Bunny Hood | **irisjgh6**: Cabbit |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
