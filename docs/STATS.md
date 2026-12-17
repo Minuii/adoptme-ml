@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 18:41 UTC by the scrape workflow._
+_Updated 2026-12-17 18:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 18:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 82,909 | 2026-12-17T18:40 |
-| elve | 37 | 95,726 | 2026-12-17T18:40 |
+| amvgg | 37 | 83,092 | 2026-12-17T18:46 |
+| elve | 37 | 95,777 | 2026-12-17T18:46 |
 
-## AMVGG completed trades: 178,563 total
+## AMVGG completed trades: 178,589 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 3,184 |
+| 2026-12-17 | 3,210 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 18:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:40 | **kira66677n**: Cow (FR) | **Axel_2892719**: Fly-A-Pet Potion ×18 |
-| 18:40 | **DeyzziXD**: Reindeer Dragon ×18 | **m0llqwez**: Fly-A-Pet Potion |
-| 18:40 | **xxSoftiee_xx**: Harp Seal, Leopard Cat | **LeaykLua**: Green Butterfly, Snowball Pet (R) |
-| 18:40 | **Madden_TheKoopa**: Unicorn (NFR), Ghost Wolf (MFR) | **Dogs_Forever2030**: Strawberry Hatchlings |
-| 18:40 | **PRODAZA_STARPETS**: Meerkat (MFR), Snow Monkey (MFR), Chocolate Dutch Guinea Pig (MFR), Sushi Penguin (MFR), Super Jetpack, Unicorn Horn | **10maya_140311**: Sugar Glider (NFR), Lion Cub (MFR), Pink Heart Glasses |
-| 18:40 | **Willis20237**: Dalmatian (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **isakawaii202020**: Siamese Cat (R), Border Collie (R), Crocodile, Alley Cat (NFR) |
-| 18:40 | **Itz_vecnaa**: Pom Pom Lemming (M), Dragonfruit Fox, Snowshoe Hare | **Straykittenpawz**: Arctic Dusk Dragon |
-| 18:40 | **by_SofiYT**: Red Dutch Guinea Pig, Ride-A-Pet Potion | **XxBELINDA02xX**: Reindeer Dragon (NFR) |
-| 18:40 | **Shadow_icecream1234**: Cow (FR), Albino Monkey (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **murshroom6**: Dalmatian (FR) |
-| 18:40 | **XxzMaria_GamezxX**: Pupcicle (N), Sushi Penguin | **XxBELINDA02xX**: Alley Cat |
-| 18:40 | **kurkuma757**: Evil Unicorn (R) | **trjstantristam**: Goose (FR), Cabbit (R), Crocodile (R), Ride-A-Pet Potion |
-| 18:40 | **Lianana53**: Unicorn, Sushi Penguin | **supersuslik0408**: Fly-A-Pet Potion |
-| 18:40 | **akhiradonna**: Reindeer Dragon ×12 | **Lem0n_org**: Ride-A-Pet Potion |
-| 18:40 | **d3spicablzz**: Ride-A-Pet Potion ×3 | **ultratynan**: Gemstone Egg ×7 |
-| 18:40 | **nnoixz**: Reindeer Dragon (N) ×5 | **Lolmegustas29**: Polar Bear |
+| 18:46 | **dreamingxmaddiee**: Santa Hat | **Kvammletitraketa**: Naughty Mistletroll (F), Villain Gibbon (N), Dragonfruit Fox (R), Sushi Penguin, Count Slothula |
+| 18:46 | **Error_606384**: Tuxedo Cat (N) | **is_Hector**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 18:46 | **kuromi_BRD**: Lava Wolf (MR), Chocolate Dutch Guinea Pig (M), Zombie Wolf (MFR), Ice Cream Cone Hat, Halloween White Ghost Dragon (FR), Winged Horse (NFR), Fly-A-Pet Potion ×2, Husky (MR), Snow Owl (MR), Metal Ox (MR), Skelicorn (MFR), Christmas Spirit (MR) | **leruval**: Crow (FR) |
+| 18:46 | **Snow_micasita**: Munchkin Cat (NFR), Siamese Cat (R), Border Collie (R), Shark Puppy, Copycat ×2, Shrew | **UNICORNSAREREAL_xo2**: Cryptid (FR) |
+| 18:46 | **flower4ka**: Gemstone Egg ×2 | **d3spicablzz**: Ride-A-Pet Potion |
+| 18:46 | **spare_235**: Ride-A-Pet Potion | **Eclipse_Soul051**: Pom Pom Lemming (M) |
+| 18:46 | **poppygivies**: Snowball Pug (MR) | **MiLkas_20111**: Pancake Stack, Spring Bunny Nose |
+| 18:46 | **loafactory**: Crow (NFR) | **nic0l3xxe**: Goose (MFR) |
+| 18:46 | **notshino04**: Reindeer Dragon ×9 | **Luumce000**: Ride-A-Pet Potion |
+| 18:46 | **Dominat0r_Sha**: Fly-A-Pet Potion | **StartEggtofrostdrag0**: Water Rabbit, Moon Rabbit, Amami Rabbit |
+| 18:46 | **byrmallga**: Candicorn, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5, Mochi Meow | **C0PHYAK**: Arctic Dusk Dragon (NFR) ×2 |
+| 18:46 | **uiemxc0**: Unicorn Horn, 2022 Birthday Party Hat, 2022 Birthday Cupcake Shoes, 2022 Birthday Party Horn, Ice Cream Cone Hat | **Solallow**: Amethyst Penguin |
+| 18:46 | **Vitek_228666**: Crow (FR) | **sleepy_s0ren**: Goose (FR) ×3, Crocodile (FR) |
+| 18:46 | **Dessi8_2026**: Ride-A-Pet Potion ×13, Fly-A-Pet Potion ×3 | **Vitek_228666**: Kangaroo (FR) |
+| 18:46 | **trqumatised**: Diamond Butterfly (MFR), Cow (FR), Kangaroo (FR), Winged Tiger (FR) | **NezukoHum**: Frost Dragon (NFR), Parrot (FR), Rainbow Maker |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
