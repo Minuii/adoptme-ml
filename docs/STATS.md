@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 06:26 UTC by the scrape workflow._
+_Updated 2026-12-17 06:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 06:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 59,621 | 2026-12-17T06:25 |
-| elve | 37 | 68,874 | 2026-12-17T06:25 |
+| amvgg | 37 | 59,772 | 2026-12-17T06:30 |
+| elve | 37 | 68,892 | 2026-12-17T06:30 |
 
-## AMVGG completed trades: 176,235 total
+## AMVGG completed trades: 176,240 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 856 |
+| 2026-12-17 | 861 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,6 +39,11 @@ _Updated 2026-12-17 06:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:30 | **Altapok83**: Turtle (FR), Sushi Penguin | **kaoriiqv**: Strawberry Hatchlings ×3 |
+| 06:30 | **utyryuto**: Golden Penguin (FR), Skelicorn | **Yumi_Rose8**: Fly-A-Pet Potion |
+| 06:30 | **Liza_r123456**: Ride-A-Pet Potion ×3 | **vaqxyy**: Halloween White Ghost Dragon (R) |
+| 06:30 | **zerozer0ten**: Siamese Cat (MFR), Tree Kangaroo | **uandmeforever8**: Balloon Unicorn (FR), Shark Puppy (R) |
+| 06:30 | **Emidance14**: Ride-A-Pet Potion ×2, Fairytale Egg ×7 | **MatchaL0veer**: Latte Kitsune |
 | 06:21 | **arqvve1**: Sushi Penguin (MFR), Pine Marten (MFR), Black Kite (MFR), Lava Dragon (FR), Pet Handler Pro Certificate | **SanjiMyBeloveddd**: Wood Pigeon (MFR) |
 | 06:21 | **XxSunshine_SunsetsxX**: Skelebat, Unicorn Ducky, Boohoo, Cattuccino | **lucyrexhd1**: Pain au Chat |
 | 06:21 | **itz_BATMAN0957**: Strawberry Hatchlings, Chocolate Chip Bat Dragon Backpack | **iloevoatmilk**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×2 |
@@ -49,11 +54,6 @@ _Updated 2026-12-17 06:26 UTC by the scrape workflow._
 | 06:21 | **C0xrbin**: Hedgehog (FR) | **zjgdhw**: Christmas Pudding Pup (NFR), Ram (NR), Dragonfruit Fox (NR), Chocolate Dutch Guinea Pig (N), Vanilla Penguin (NR), Phoenix (NFR), Coyote (MR), Arctic Dusk Dragon (FR) ×2, German Shepherd (N), Black Springer Spaniel (NR), Cake Friend (N), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Harp Seal |
 | 06:21 | **Yumi_Rose8**: Ride-A-Pet Potion ×2 | **itsvaleriaotz**: Ice Golem (FR) |
 | 06:21 | **brainrotrizzfr**: Arctic Reindeer (FR) | **Helo_imonyouwalls**: Goose (FR), Spring Bunny Hood |
-| 06:21 | **utyryuto**: Mochi Meow (M) | **malinka560718**: Fly-A-Pet Potion |
-| 06:21 | **taffy_taf8**: Lava Wolf | **Toperina_Bogart**: Royal Corgi |
-| 06:21 | **Unicornpretty16528**: Chihuahua | **miyaxxc**: Mexican Wolf ×9 |
-| 06:21 | **xriisza**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Hooray ×3 | **utyryuto**: Goldhorn (NR) |
-| 06:21 | **gggpppgggppp1**: Cupid Dragon (R) | **Milkcold123**: Dango Penguins ×7 |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
