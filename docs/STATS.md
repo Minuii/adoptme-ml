@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 14:11 UTC by the scrape workflow._
+_Updated 2026-12-17 14:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 14:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 73,577 | 2026-12-17T14:11 |
-| elve | 37 | 84,666 | 2026-12-17T14:10 |
+| amvgg | 37 | 73,761 | 2026-12-17T14:15 |
+| elve | 37 | 84,713 | 2026-12-17T14:16 |
 
-## AMVGG completed trades: 177,441 total
+## AMVGG completed trades: 177,480 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 2,062 |
+| 2026-12-17 | 2,101 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 14:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:06 | **Biadg2009**: Clockwork Mouse (N) | **miwchrismotionless**: Ezo Flying Squirrel ×2 |
-| 14:06 | **Cinzsins**: Werewolf (MFR) | **ydnarplasma**: Balloon Unicorn (FR) |
-| 14:06 | **lapotaxie_ECM**: Cabbit (FR) | **Ella21_s**: Alpaca (R) |
-| 14:06 | **Gglecyl0**: Fly-A-Pet Potion ×3 | **Anna_321944**: Unicorn (NFR) |
-| 14:06 | **lovenewjeans98**: Alpaca, Sea Slug (FR) | **Lorraine_thepopgirl**: Alley Cat (MFR) |
-| 14:06 | **Vichagny**: Skelicorn (R), Parakeet (R), Crystal Egg ×3, Little Lamb (N) | **ilovsigaen**: Ride-A-Pet Potion |
-| 14:06 | **peppeRBXx**: Fly-A-Pet Potion | **XzStarry4AKnightpAGh**: Reindeer Dragon ×18 |
-| 14:06 | **robloxnaomi3**: Water Moon Bear (MFR) | **missagrostis**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 14:06 | **86L0iL0i89**: Milk Choccybunny ×18 | **torisadm**: Stray Cat Dragon ×2 |
-| 14:06 | **Itsyagirlmia68**: Siamese Cat (FR), Toaster Hat, Pet Handler Pro Certificate | **GenePool0808**: Cake Friend (MFR), Happy Duckling (M), Pupcake (MR), Sweetheart Rat (MFR) |
-| 14:06 | **YoLuluBriarblox2**: Pet Handler Pro Certificate ×5, Vol. 2 Pets Plus Sticker Pack ×3, Fly-A-Pet Potion | **Oneran0**: Tilcayo |
-| 14:06 | **77iixll**: Ms. Muffet (N), Ocelot (N), Pterodactyl, Vulture, Seahorse, Snowshoe Hare, Toxic Kaijunior, Huntsman Robin, Ancient Dragon, Purrowl | **adoptmejourney83**: Ride-A-Pet Potion |
-| 14:06 | **pupcakebunnii**: Siamese Cat (MFR), Strawberry Hatchlings | **22veils**: Border Collie (MFR) |
-| 14:06 | **Amelia_XDGames**: Mermicorn (FR), Sugar Glider (FR), Turtle (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **SillyCupcakeSprinkle**: Cryptid (FR) |
-| 14:06 | **hoyafangs**: Fly-A-Pet Potion | **iq0twix**: Unicorn (FR) |
+| 14:15 | **Cosmo_syx**: Turtle (FR), Pelican (FR), Fly-A-Pet Potion | **wx8zqxx**: Ice Cream Cone Hat ×8 |
+| 14:15 | **Frop_drop56**: Tarsier (MR), Flower Power Duckling (M) | **lqxyii**: Black Springer Spaniel (MFR) |
+| 14:15 | **Tomatoxxxblizzard**: Strawberry Shortcake Bat Dragon (FR) ×6, Arctic Reindeer (FR) ×3, Alley Cat (MFR), Bat Dragon (FR) | **dollyyssz**: Frost Dragon (MFR) |
+| 14:15 | **aqil_patung**: Cabbit (R), Ride-A-Pet Potion ×2 | **Robloksersha666piska**: Alpaca (FR) |
+| 14:15 | **ssuinzx**: Kangaroo (NFR), Cow (FR) ×4, Kangaroo (FR), Ride-A-Pet Potion ×6 | **skwiizix**: Owl (FR) |
+| 14:15 | **lxnxlyXfrxvxr**: Crystal Egg ×18 | **D3vi1zone**: Ride-A-Pet Potion |
+| 14:15 | **Benutzername3707**: Australian Kelpie (FR) | **vllzqr**: Lynx |
+| 14:15 | **kit2805**: Strawberry Shortcake Bat Dragon (FR) ×2, Munchkin Cat (NR), Husky (NR) | **Lyssenne**: Haetae (FR) |
+| 14:15 | **Hannahlovesplayimg**: Arctic Fox (R), Ride-A-Pet Potion | **gojosleftshoe01**: Munchkin Cat |
+| 14:15 | **Culimundimulo**: Tiny Wings, Fly-A-Pet Potion ×2, Spring Bunny Nose | **Lyssenne**: Candicorn (R) |
+| 14:15 | **xaoichaanx**: Glormy Hound (R), Ride-A-Pet Potion ×3 | **cat86u**: Christmas Pudding Pup (R) |
+| 14:15 | **kestrelamvgg**: Goose, Candicorn (R) | **Lyssenne**: Dalmatian (FR) |
+| 14:15 | **XGhoul_SonX**: Ring-Tailed Lemur, Arctic Fox, Pig (R), Fly-A-Pet Potion, Cat | **Roma_1234q**: 2022 Birthday Party Hat |
+| 14:15 | **XGhoul_SonX**: Ring-Tailed Lemur, Arctic Fox, Pig (R), Fly-A-Pet Potion | **Roma_1234q**: 2022 Birthday Party Hat |
+| 14:15 | **D4isy_mxx321**: Octopus (NFR) | **2000_Nr**: Ghostly Cat (MR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
