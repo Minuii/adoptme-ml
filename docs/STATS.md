@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 02:11 UTC by the scrape workflow._
+_Updated 2026-12-17 02:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 02:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 51,389 | 2026-12-17T02:11 |
-| elve | 37 | 59,681 | 2026-12-17T02:10 |
+| amvgg | 37 | 51,559 | 2026-12-17T02:15 |
+| elve | 37 | 59,730 | 2026-12-17T02:16 |
 
-## AMVGG completed trades: 175,666 total
+## AMVGG completed trades: 175,681 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 287 |
+| 2026-12-17 | 302 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 02:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:06 | **imac_1425**: Crocodile (FR), Gecko (MFR), 2022 Birthday Confetti Cannon | **yeetimaheadout7**: Peppermint Penguin (FR) |
-| 02:06 | **pollito_conalioli222**: Apple Owl (MFR), Lava Dragon (NFR), Ice Wolf (NFR) | **sweetn6thing**: Frost Unicorn (NFR) |
-| 02:06 | **ArabmilitaryWoman**: Ride-A-Pet Potion | **sightcanbehere**: Reindeer Dragon ×10 |
-| 02:06 | **Ha_seon0**: Ride-A-Pet Potion | **sightcanbehere**: Reindeer Dragon ×10 |
-| 02:06 | **unpapugod1**: Turtle (FR), Kangaroo (FR) | **XXIYAXX_123**: Goose (FR) |
-| 02:06 | **GhostFusion70965**: Crystal Egg ×18 | **0n1yAlaina**: Ride-A-Pet Potion |
-| 02:06 | **Snowcattttt**: French Fries Stroller | **MartiAragonyt**: Ride-A-Pet Potion |
-| 02:06 | **Snowcattttt**: Panda Pal | **MartiAragonyt**: Ride-A-Pet Potion ×2 |
-| 02:06 | **ilovedarlaxo**: Kangaroo (R), Strawberry Hatchlings (FR), Copycat ×2, Ride-A-Pet Potion ×2 | **zpance**: Strawberry Shortcake Bat Dragon (FR) |
-| 02:06 | **anapaulalolu32**: Ride-A-Pet Potion ×2 | **Windylovest**: Snow Monkey |
-| 02:06 | **Elianatrustedd**: Ram (MFR) | **QuintonMelanies2007**: Brown Springer Spaniel, Black Springer Spaniel, Bunny Swirl, Mini Schnauzer, Puffer Fish, Pirate Hermit Crab, Pretty Pony, Panda, Tuxedo Cat, Ghost Dog, Mule, French Bulldog, S'mores Raccoon, German Shepherd, Snow Monkey, Octopus, Great Pyrenees, Water Rabbit |
-| 02:06 | **mxruth01**: Ride-A-Pet Potion ×4, Crystal Egg ×14 | **Harleyy12346**: Unicorn (NFR) |
-| 02:06 | **linuxGlich**: Blazing Lion (FR), Ride-A-Pet Potion | **masnakatygali**: Cryptid (FR), Sugar Axolotl (R), Fly-A-Pet Potion |
-| 02:06 | **emigelp22**: Dango Penguins | **Harleyy12346**: Snowshoe Hare ×16 |
-| 02:06 | **vanillybunni**: Easter Bunny (MR) | **Fernando_13146**: Ride-A-Pet Potion ×3 |
+| 02:15 | **Butterfly_Dreamer10**: Cryptid (MFR), White Sand Dollar (MFR), 2022 Birthday Confetti Cannon | **mgodson6**: Giraffe (NFR), Rainbow Maker |
+| 02:15 | **mango_robloxx101**: Hot Doggo (FR), Mr. Whiskerpips (NR) | **MyHairHasBeenStole**: Flaming Fox (MFR), Pancake Stack |
+| 02:15 | **XxLemon_SunnyxX12345**: Pancake Stack, Spring Bunny Feet, Fly-A-Pet Potion | **MyHairHasBeenStole**: Harp Seal (N), Ride-A-Pet Potion |
+| 02:15 | **Etsusiica**: Cabbit (MFR), Jester Dragon, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **terrylonsoyjerry**: Cabbit (M) |
+| 02:15 | **Berrilicus**: Ride-A-Pet Potion | **svdist**: Pom Pom Lemming (M) |
+| 02:15 | **Duskberrr**: Reindeer Dragon ×9 | **zarmeowz**: Chocolate Dutch Guinea Pig |
+| 02:15 | **Snowcattttt**: Fissy Skateboard | **MartiAragonyt**: Ride-A-Pet Potion |
+| 02:15 | **Snowcattttt**: Teddy Skele | **MartiAragonyt**: Ride-A-Pet Potion ×4 |
+| 02:15 | **LaVanesXD**: Lunar White Tiger (NFR), Leopard Cat (FR) | **L1ONN98**: Puptune (NFR) |
+| 02:15 | **OceanWxves0_0**: Slime (MFR), Snow Monkey (MFR), Tuxedo Cat (MFR) | **historicalsins**: Munchkin Cat (MFR) |
+| 02:15 | **panterenes10**: Purrowl (N) | **lostinroanoke**: Christmas Pudding House |
+| 02:15 | **ponyab1**: River Otter (MR) | **casper20628**: Samoyed (M) |
+| 02:15 | **crappyfields**: Reindeer Dragon (M) | **casper20628**: Frost Phoenix (N) |
+| 02:15 | **SanjiMyBeloveddd**: Parrot (FR) | **AutoHasRisen**: Puffin (MFR), Golden Penguin (MFR), Vanilla Penguin (MFR), Wood Pigeon (MR) |
+| 02:15 | **antonioslabubu**: Pet Handler Pro Certificate | **S4geSkull**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
