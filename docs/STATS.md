@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 18:26 UTC by the scrape workflow._
+_Updated 2026-12-17 18:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 18:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 82,387 | 2026-12-17T18:26 |
-| elve | 37 | 95,145 | 2026-12-17T18:25 |
+| amvgg | 37 | 82,551 | 2026-12-17T18:30 |
+| elve | 37 | 95,160 | 2026-12-17T18:31 |
 
-## AMVGG completed trades: 178,494 total
+## AMVGG completed trades: 178,509 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 3,115 |
+| 2026-12-17 | 3,130 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 18:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:21 | **rhubararian**: Parrot (NFR), Parrot (FR), Crow (FR) ×2, Evil Unicorn (FR) ×2, Strawberry Shortcake Bat Dragon (FR), Turtle (FR), Kangaroo (FR), Frost Fury (FR), Ride-A-Pet Potion | **serenavip_oficial**: Shadow Dragon (NFR) |
-| 18:21 | **Altapok83**: Flamingo (FR) | **baysan59**: Werewolf, Ride-A-Pet Potion, Copycat (FR), Fly-A-Pet Potion |
-| 18:21 | **ElphieXoXo**: Munchkin Cat (R) | **Pawn358**: Unicorn (NFR) ×2, Ride-A-Pet Potion ×2 |
-| 18:21 | **7txHeroWraith**: Fly-A-Pet Potion | **MakaylaReed07**: Reindeer Dragon ×18 |
-| 18:21 | **MakaylaReed07**: Reindeer Dragon ×18 | **7txHeroWraith**: Ride-A-Pet Potion ×2 |
-| 18:21 | **notshino04**: Reindeer Dragon ×18 | **7txHeroWraith**: Ride-A-Pet Potion ×2 |
-| 18:21 | **Diana_play137**: Shrew, Hare, Irish Water Spaniel, Ride-A-Pet Potion | **Whit3_Man52**: Border Collie (FR) |
-| 18:21 | **Islaxluca**: Catte (M), Bauble Buddies (MFR), Candicorn (MFR), Rain Cloud Hat | **M3ikho**: Frost Unicorn (MFR) |
-| 18:21 | **Ingamay**: Ezo Flying Squirrel ×6, Snowshoe Hare ×3 | **f1_xx1**: Paint Sealer ×5 |
-| 18:21 | **major_546**: Moose Calf ×2 | **XxwizzizxX**: Field Mouse (R) |
-| 18:21 | **caxarok_ponosik52**: French Bulldog (N) | **shabsiscute**: Zombie Wolf (N) |
-| 18:21 | **kindrgrten0_o**: Evil Unicorn (FR), Field Mouse (MFR) | **Alili2323134**: Giant Panda (FR), Unicorn Horn |
-| 18:21 | **LoriDreamy123**: Arctic Fox (FR) ×2, Arctic Fox (R), Meerkat (R), Fly-A-Pet Potion | **meowixsx**: Cow (FR) |
-| 18:21 | **frenchielove3050**: Chocolate Dutch Guinea Pig, Fly-A-Pet Potion, Ride-A-Pet Potion, Reindeer Dragon ×4 | **nnoixz**: Reindeer Dragon (M) |
-| 18:21 | **Islaxluca**: Ballet Swan (NFR), Ballet Swan (N), Catte (M), Sushi Penguin (MFR) | **GrindAccount_N1**: Ballet Swan (MFR) |
+| 18:30 | **ijffjgi**: Cabbit (FR), Strawberry Penguin, Spring Bunny Nose, Mighty Haetyphoon Animated Sticker | **summerdounut123**: Mini Pig (FR) |
+| 18:30 | **aestumi**: Goose (FR) | **OwO98759**: Turtle (NFR) |
+| 18:30 | **ramzi0097**: Purrowl (MR), Skelicorn (M), Frost Fury (FR), Snow Owl (NFR), King Bee (NR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion, Rubber Ducky (MR), Poodle (M), Ocelot (M) | **Nastymiopi**: Turtle (FR) |
+| 18:30 | **simplychipp**: Candyfloss Chick (FR), Polar Bear (R), Dango Penguins (R) | **putridiecro**: Turtle (FR) |
+| 18:30 | **Vc_shiho**: Lava Wolf (MFR) | **santii_css**: Castle Hermit Crab (MR), Zombie Wolf (MR) |
+| 18:30 | **Midnight_Playz7993**: Crystal Egg ×15 | **RRozaRR28**: Kitty Biscuit |
+| 18:30 | **nastysa14888**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×6 | **Malinoviy_BubleTea3**: Glormy Leo (NR) |
+| 18:30 | **cbmelissa**: Gaelic Fae | **wtsXJulzZzX**: Husky |
+| 18:30 | **crybabydoIl**: Ice Cream Cone Hat | **hshsjsshssa**: Strawberry Penguin |
+| 18:30 | **TenTimes10_X**: Grave Owl (N) | **Kavai_Summer3**: Ride-A-Pet Potion |
+| 18:30 | **Hanna_2411**: Siamese Cat (FR), Candicorn (R), Chocolate Dutch Guinea Pig | **Muichiro_Tokito21098**: Spring Bunny Feet, Candicorn (NFR) |
+| 18:30 | **heinpluseunchae**: Fly-A-Pet Potion, Choco Penguin, Little Lamb | **Kavai_Summer3**: Ride-A-Pet Potion ×2 |
+| 18:30 | **Zombie_8803**: Indian Flying Fox (R) | **Kavai_Summer3**: Ride-A-Pet Potion |
+| 18:30 | **KotMonster7**: Turtle (FR) | **lina200r**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×4, Pet Handler Pro Certificate ×3 |
+| 18:30 | **akhiradonna**: Reindeer Dragon ×18 | **Var_xxzya**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
