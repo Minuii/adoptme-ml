@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 15:31 UTC by the scrape workflow._
+_Updated 2026-12-17 15:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 15:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 76,340 | 2026-12-17T15:30 |
-| elve | 37 | 87,641 | 2026-12-17T15:31 |
+| amvgg | 37 | 76,706 | 2026-12-17T15:40 |
+| elve | 37 | 88,238 | 2026-12-17T15:40 |
 
-## AMVGG completed trades: 177,795 total
+## AMVGG completed trades: 177,805 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 2,416 |
+| 2026-12-17 | 2,426 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 15:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 15:36 | **raideneitsa**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×8 | **SierraPlayzADM**: Turtle (FR) |
+| 15:36 | **El_black2020**: Reindeer Dragon ×10 | **OlivGames2**: Ride-A-Pet Potion |
+| 15:36 | **UnicornKitycorns**: Bunny Swirl (MR) | **jaiasdsuaoi**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×2 |
+| 15:36 | **is_Hector**: Stray Cat Dragon (M), Reindeer Dragon ×13 | **Iuvvlilyalt**: Reindeer Dragon (M) |
+| 15:36 | **Zlota_Sofa**: Fallow Deer (R) | **age_po33**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 15:36 | **Zlota_Sofa**: Sea Turtle (MFR) | **age_po33**: Ride-A-Pet Potion ×4 |
+| 15:36 | **star4nxienty_x0**: Poodle (NR), Water Opossum (N), Tree Frog ×2 | **fyffddt5**: Therapy Dog (R) |
+| 15:36 | **ydemkow**: Strawberry Shortcake Bat Dragon (FR) | **Kamila1234vitoria**: Strawberry Hatchlings (NFR) |
+| 15:36 | **sugaraxoltlover**: Black Chow-Chow, Dango Penguins, Tarsier | **Ribbeth_2**: Flash Weasel |
+| 15:36 | **BruhxxV20**: Arctic Fox (NFR), Arctic Fox (R), Ride-A-Pet Potion ×4 | **llkkiop12345**: Cow (FR) |
 | 15:30 | **wjredmind**: Kangaroo (R), Diamond Ladybug | **Liza_r123456**: Diamond Amazon (R), Copycat, Halloween White Ghost Dragon (R), Diamond King Penguin (FR), Ninja Monkey (R) |
 | 15:30 | **kamariana920**: Chocolate Dutch Guinea Pig (N), Red Dutch Guinea Pig, Happy Clam | **TheCrazyYTGamer**: Shark Puppy |
 | 15:30 | **OG_Kylen44840**: Strawberry Tortle ×2, Hooray | **Malinamyn**: Fairy Bat Dragon (FR) |
 | 15:30 | **Deriks_rBxr**: Ride-A-Pet Potion, Pet Handler Pro Certificate | **lone_cookie**: Mermaid Mansion |
 | 15:30 | **PriAbbey**: Arctic Dusk Dragon (MFR) | **lera64701**: Latte Kitsune (MFR) |
-| 15:30 | **Lerixiss**: Unicorn (FR) | **age_po33**: Ride-A-Pet Potion ×2 |
-| 15:30 | **kylemkaa0**: Pineapple Owl (R), Sushi Penguin ×2, Unicorn, Vanilla Penguin, Harp Seal | **Angelbatista_me2**: Strawberry Hatchlings |
-| 15:30 | **lockefoo**: Arctic Reindeer (NFR), Kangaroo (NFR) | **Haz3lAqua2021**: Arctic Reindeer (FR), Fairy Bat Dragon (FR), Owlbear (NFR), Fallow Deer (NFR), Golden Penguin (NFR), Cerberus (NR), Slime (N), Sloth (MFR) |
-| 15:30 | **opkvbdw**: Ride-A-Pet Potion ×2 | **towerlove_gg**: Dire Wolf (M) |
-| 15:30 | **lisaamvgg17**: Pupcicle | **Hopbell05**: Japan Egg |
-| 15:30 | **Anna_roblokcersha**: Candyfloss Chick (NFR), Kangaroo (R), Lion Cub, Fly-A-Pet Potion ×2 | **flower_1851**: Evil Unicorn (FR) |
-| 15:30 | **utyryuto**: Skelicorn (N) ×2, Skelicorn | **Hey_Dant123**: Ride-A-Pet Potion |
-| 15:30 | **lavamanos88**: Arctic Reindeer (R), Cow (FR) ×2, Polar Bear (NFR), Shrew (NFR) | **mimoiroblox1**: Crow (FR) |
-| 15:30 | **mavaplay112112**: Turtle (FR) | **Dark_angeliqop**: Fairy Bat Dragon (R), Ride-A-Pet Potion ×2 |
-| 15:26 | **chapa4ka579**: Musk Ox ×6 | **repentforyourpast**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
