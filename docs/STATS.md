@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 14:46 UTC by the scrape workflow._
+_Updated 2026-12-17 14:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 14:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 74,839 | 2026-12-17T14:45 |
-| elve | 37 | 85,800 | 2026-12-17T14:46 |
+| amvgg | 37 | 75,180 | 2026-12-17T14:56 |
+| elve | 37 | 86,333 | 2026-12-17T14:55 |
 
-## AMVGG completed trades: 177,596 total
+## AMVGG completed trades: 177,644 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 2,217 |
+| 2026-12-17 | 2,265 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 14:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:45 | **FieryS0ul**: Fly-A-Pet Potion ×6 | **JsMiauMiau**: Leopard Cat ×2, Gecko, Reindeer (F), Black Panther (R), Wolf (FR), Wolf, Monkey (N), Hammerhead Shark (N), Eggnog Dog ×2, Zombie Wolf (R), Clover Cow (NR), Clover Cow (N), Mr. Whiskerpips, Panda (R), Frostbite Cub, German Shepherd |
-| 14:45 | **DeanSpnSammy**: Fairytale Castle | **hunter_56010**: Reindeer Dragon ×4 |
-| 14:45 | **D4isy_mxx321**: Shark (NFR) | **NEFORKORYAGA**: Halloween Black Mummy Cat (NFR), Stingray (NFR), Starfish (NFR), Ghost (NFR), Frog (NR) |
-| 14:45 | **EthanNovaZoom2024**: Kangaroo (FR) | **AzamatR11**: Fly-A-Pet Potion ×10 |
-| 14:45 | **1kwxc**: Propeller Hat | **TradewithSR**: Gemstone Egg ×5 |
-| 14:41 | **Kelena_xx**: Chihuahua | **Liviasol125**: Koala |
-| 14:41 | **Xxstupid_boyXx2**: Frost Fury, Phoenix (NR), Meerkat (R), Llama (R) | **op_con0**: Albino Monkey (FR) |
-| 14:41 | **you35o**: Vol. 2 Pets Plus Sticker Pack ×15 | **thisisfortrading8**:  |
-| 14:41 | **xdlennonYT123**: Alpaca | **Bravo_Avocado**: Turtle (FR), Kangaroo (FR) |
-| 14:41 | **HUGCAT89**: Ride-A-Pet Potion ×3 | **02_Hxl**: Alley Cat (R) |
-| 14:41 | **killerman_xd1**: Reindeer Dragon ×12 | **flower4ka**: Ride-A-Pet Potion |
-| 14:41 | **amvgg_rihalt**: Candicorn (R), Candyfloss Chick (R), Shark Puppy (FR), Copycat (NFR), Naughty Mistletroll (FR), Ride-A-Pet Potion | **Adoptme_guru9**: Hedgehog (FR) |
-| 14:41 | **baim_mm298**: Reindeer Dragon ×5, Clockwork Mouse | **10mitko10**: Mighty Haetyphoon Animated Sticker |
-| 14:41 | **Turoiseplaysz**: King Bee (MFR), Violet Butterfly | **guil7tyy**: Tilcayo |
-| 14:41 | **gamingwithfika2019**: Arctic Reindeer (FR), Fly-A-Pet Potion | **apoll1narya**: Turtle (FR) ×2 |
+| 14:56 | **Maryhasgotlost**: Christmas Pudding House | **4stroov**: Bready Necklace |
+| 14:56 | **Computerdude127**: Crystal Egg ×9 | **agyhxttrxp3**: Woodland Egg |
+| 14:56 | **BR13LLAx**: Panda (NR), Fly-A-Pet Potion, Ride-A-Pet Potion | **YTjazmin_anime**: Rubber Ducks, Duck Floatie ×2, White Chef Hat, Banana Hat, Unfortunate Eyelashes, Purple Heart Glasses, Fishbone Badge, Balloon Dog ×2, Chick Hat |
+| 14:56 | **wxhappy**: Ride-A-Pet Potion, Ezo Flying Squirrel ×17 | **Nefri_22**: Fly-A-Pet Potion |
+| 14:51 | **KinaToons**: Alpaca (FR), Mini Pig, Green Amazon ×6 | **noaboa678**: Purple Butterfly (MFR), Wood Pigeon (MFR) |
+| 14:51 | **Laurencxxxxxxx**: Evil Unicorn (FR), Sandwich Hat, Fly-A-Pet Potion, Ride-A-Pet Potion, Banana Hat | **sscftt**: Haetae (FR) |
+| 14:51 | **ryz2e**: Strawberry Hatchlings (FR), Toaster Hat | **neggeo_12**: Kangaroo (FR) |
+| 14:51 | **River7812017**: Turtle (FR) | **Dalduka**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×7 |
+| 14:51 | **notm4ddieee**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **Gabirelinha_eu**: Jester Dragon |
+| 14:51 | **uni_corn945**: Candicorn (NFR), Candicorn (FR), Candicorn (R), Candicorn, Strawberry Hatchlings (R), Strawberry Hatchlings | **AL0HALILYY**: Evil Unicorn (FR) |
+| 14:51 | **OnlyMeOlia**: Ice Cream Cone Hat, Ride-A-Pet Potion | **g4briela0_0**: Fly-A-Pet Potion ×4 |
+| 14:51 | **FRIK_RR**: Turtle Doves (MR) | **ikabackflip**: Fly-A-Pet Potion |
+| 14:51 | **lvglckk**: Copycat (MFR) | **Altacc032010**: Cabbit (FR), Cabbit (R) |
+| 14:51 | **Nere_19000**: Dirty Ducky (M) | **is_Hector**: Ride-A-Pet Potion ×2 |
+| 14:51 | **FRIK_RR**: Brachiosaurus (MR) | **ikabackflip**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
