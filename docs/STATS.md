@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 21:46 UTC by the scrape workflow._
+_Updated 2026-12-17 21:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 21:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 89,320 | 2026-12-17T21:45 |
-| elve | 37 | 102,653 | 2026-12-17T21:46 |
+| amvgg | 37 | 89,612 | 2026-12-17T21:56 |
+| elve | 37 | 103,167 | 2026-12-17T21:55 |
 
-## AMVGG completed trades: 179,230 total
+## AMVGG completed trades: 179,248 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 3,851 |
+| 2026-12-17 | 3,869 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 21:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:45 | **busygonejellyfishing**: Owl (FR) | **2011vidar123**: Goose (R), Goose ×2, Cabbit (FR), Kangaroo (FR), Shark Puppy (FR), Ride-A-Pet Potion ×3 |
-| 21:45 | **welovesleep21**: Glacier Moth (MFR) | **Markopolisen9**: Arctic Fox (MFR) |
-| 21:40 | **rilaxlly**: Cryptid (FR), Strawberry Shortcake Bat Dragon (FR), Candicorn, Strawberry Tortle, Tortuga de la Isla (R) | **Ethtown123**: Parrot (FR) |
-| 21:40 | **Alexa183199**: Puffer Fish | **3kuchi**: Golden Petunia |
-| 21:40 | **ANgelinA2908666**: Polar Bear (R), Ride-A-Pet Potion ×6, Fly-A-Pet Potion ×3 | **fourmissedcalIs**: Elephant |
-| 21:40 | **fghgdghhjo**: Chocolate Chip Bat Dragon (FR), Siamese Cat, Great Pyrenees (NFR) | **t1mskyy**: Dalmatian (R) |
-| 21:40 | **cutemoonya**: Pet Handler Pro Certificate ×10 | **GabrielXx548**: Ride-A-Pet Potion ×18 |
-| 21:40 | **cannotaffordme**: Papa Moose (NFR) | **sleepy_s0ren**: Cherry-On-Top |
-| 21:40 | **Bravo_Avocado**: Turtle (FR), Nessie (NFR) | **Serios_189**: Goose (R) |
-| 21:40 | **Vyyivyyy**: Ride-A-Pet Potion | **llummiss**:  |
-| 21:40 | **cuthbertbean**: Blue Dog (MFR), Crocodile (MFR), Goat (MFR), Ring-Tailed Lemur (MFR), Royal Corgi (MFR), Elephant (MFR), Glacier Moth (MFR), Giant Gold Scarab (MFR), Albino Monkey (FR), Hare (MFR) | **Will0w_LIGHT2021**: Frost Dragon (FR) ×2, Owl (FR), Rainbow Maker, Candicorn (MFR) |
-| 21:40 | **Lippy_lulu101**: Stray Cat Dragon (M), Cocoadile (MFR), Stitches (M), Count Slothula (N), Pain au Chat (N), Teddy Bear Friend (M), Japanese Snow Fairy (M) | **cxrIeyy**: Strawberry Hatchlings |
-| 21:40 | **Kozinak_k**: Dodo (NFR) | **Microvains**: Ride-A-Pet Potion ×5 |
-| 21:40 | **booluqx**: Tan Chow-Chow (M) | **Microvains**: Ride-A-Pet Potion ×3 |
-| 21:40 | **Leopard_Yopr**: Purrowl ×18 | **liofe1**: Ride-A-Pet Potion |
+| 21:51 | **piinkttape**: Ostrich (MR), Velocirooster, Ghost Bunny | **daanz2**: Strawberry Hatchlings |
+| 21:51 | **germapus**: Owl, Candicorn (MFR), Munchkin Cat | **kaineo1990**: Goose (MFR) |
+| 21:51 | **s1nfularix**: Royal Mistletroll (NR) | **mikepower240508**: Royal Corgi (MFR) |
+| 21:51 | **kitty_xxxxxxxxxxxxx**: Siamese Cat (R), Munchkin Cat (R) | **robloxer_3614**: Munchkin Cat (N), Spring Bunny Hood, Cotton Candy Hat, Pudding Cat |
+| 21:51 | **werreriss0**: Snowshoe Hare (MR) | **XzQuantumSCPixeliCQu**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 21:51 | **iaMatthieu1**: Irish Water Spaniel | **Smra27**: Fallow Deer (R), Fly-A-Pet Potion |
+| 21:51 | **alexsteadh**: Royal Mistletroll (MFR), 2022 Birthday Party Horn | **nimfeum90906**: Albino Monkey (MFR) |
+| 21:51 | **silentagonyy**: Turtle (NFR) | **TANSKlN**: Mini Pig |
+| 21:51 | **EricCasper**: Crocodile (R), Maneki-Neko | **LEXBOOSTIK**: Jousting Horse (NR), Harp Seal, Blue Whale |
+| 21:51 | **MckDull**: Border Collie (NFR), Flaming Fox (MFR), Munchkin Cat (NFR), Bush Elephant (NFR) | **RILEYxXcutegamer**: Crow |
+| 21:51 | **Kittycatlll49**: Rubber Ducky (M) ×2 | **hbvgfhjvsbvvbhcv5**: Ride-A-Pet Potion |
+| 21:51 | **51xTearz**: Grim Dragon (R), Goose, Pancake Stack | **owowow_4636**: Dalmatian (FR) |
+| 21:51 | **Realunbothrd**: Strawberry Tortle, Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Hooray, Gemstone Egg, Catte | **Tomas1334_got**: Fairy Bat Dragon |
+| 21:51 | **summerg6mes**: Goose, Chocolate Chip Bat Dragon (R) | **flower_raisa7**: Orchid Butterfly (FR) |
+| 21:51 | **ju970jals**: Reindeer Dragon ×18 | **AvokadoJFKfanat**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
