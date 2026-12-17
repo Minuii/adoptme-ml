@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 04:56 UTC by the scrape workflow._
+_Updated 2026-12-17 05:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 04:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 56,757 | 2026-12-17T04:55 |
-| elve | 37 | 65,674 | 2026-12-17T04:55 |
+| amvgg | 37 | 56,918 | 2026-12-17T05:01 |
+| elve | 37 | 65,719 | 2026-12-17T05:01 |
 
-## AMVGG completed trades: 176,022 total
+## AMVGG completed trades: 176,027 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 643 |
+| 2026-12-17 | 648 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,6 +39,11 @@ _Updated 2026-12-17 04:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:01 | **SilverPearl_100**: Unicorn ×2 | **merchanteastph**: Fly-A-Pet Potion |
+| 05:01 | **Diane6282011**: Shark Puppy | **blueberryXx506778**: Dragonfruit Fox (N), S'mores Raccoon (N), Flaming Fox |
+| 05:01 | **lxckynagi**: Ruddy Duck (M) ×3 | **Lyscras**: Ride-A-Pet Potion |
+| 05:01 | **GermanT_1**: Ride-A-Pet Potion ×8 | **princesanaliz**: Frost Fury (FR) |
+| 05:01 | **loiol1004**: Dire Wolf (N), Dire Wolf ×2, Snowball Pug ×7, River Otter ×8 | **cat_cheek158**: Ride-A-Pet Potion ×2 |
 | 04:50 | **MATEO9132G**: Quad Stroller | **PH_dylan2**: Ride-A-Pet Potion ×6 |
 | 04:50 | **silenceddfeelings**: Toaster Hat, Ice Cream Cone Hat, Dragonfruit Fox (NFR), Kid Goat (MFR) | **kennywazh3r3**: Pink Cat (NFR) |
 | 04:50 | **is_Hector**: Reindeer Dragon ×12, Snowshoe Hare ×5, Starmite | **emily_lup36**: Snow Monkey |
@@ -49,11 +54,6 @@ _Updated 2026-12-17 04:56 UTC by the scrape workflow._
 | 04:50 | **fqshiondiary**: Alley Cat (MFR), Great Pyrenees (MR), Pink Heart Glasses | **Speeddrawaccaount2**: Happy Clam (MFR) |
 | 04:50 | **Goodbyes26**: Crystal Egg ×4 | **Keannn_06**: Gemstone Egg |
 | 04:50 | **QwQ_oreog**: Peppermint Penguin, Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **oatsit**: Cabbit |
-| 04:50 | **dessertsanddrinks**: Shark Puppy (FR), Pink Cat (FR), Candicorn | **pacetes41**: Strawberry Shortcake Bat Dragon (FR) |
-| 04:50 | **Nezuko_tojiru**: Ride-A-Pet Potion ×4 | **teryyyrttgfy**: Unicorn Backpack |
-| 04:50 | **fyfybaby684**: Ride-A-Pet Potion ×12 | **NotUrFavoriteRecord**: Werewolf (FR) |
-| 04:50 | **ThatgirlAyano**: Hedgehog (FR), Ride-A-Pet Potion, Chocolate Dutch Guinea Pig | **Littlebob_31**: Rainbow Maker |
-| 04:50 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **Echo_isathome**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
