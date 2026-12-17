@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 21:56 UTC by the scrape workflow._
+_Updated 2026-12-17 22:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 21:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 89,612 | 2026-12-17T21:56 |
-| elve | 37 | 103,167 | 2026-12-17T21:55 |
+| amvgg | 37 | 89,763 | 2026-12-17T22:00 |
+| elve | 37 | 103,242 | 2026-12-17T22:01 |
 
-## AMVGG completed trades: 179,248 total
+## AMVGG completed trades: 179,284 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 3,869 |
+| 2026-12-17 | 3,905 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 21:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:51 | **piinkttape**: Ostrich (MR), Velocirooster, Ghost Bunny | **daanz2**: Strawberry Hatchlings |
-| 21:51 | **germapus**: Owl, Candicorn (MFR), Munchkin Cat | **kaineo1990**: Goose (MFR) |
-| 21:51 | **s1nfularix**: Royal Mistletroll (NR) | **mikepower240508**: Royal Corgi (MFR) |
-| 21:51 | **kitty_xxxxxxxxxxxxx**: Siamese Cat (R), Munchkin Cat (R) | **robloxer_3614**: Munchkin Cat (N), Spring Bunny Hood, Cotton Candy Hat, Pudding Cat |
-| 21:51 | **werreriss0**: Snowshoe Hare (MR) | **XzQuantumSCPixeliCQu**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 21:51 | **iaMatthieu1**: Irish Water Spaniel | **Smra27**: Fallow Deer (R), Fly-A-Pet Potion |
-| 21:51 | **alexsteadh**: Royal Mistletroll (MFR), 2022 Birthday Party Horn | **nimfeum90906**: Albino Monkey (MFR) |
-| 21:51 | **silentagonyy**: Turtle (NFR) | **TANSKlN**: Mini Pig |
-| 21:51 | **EricCasper**: Crocodile (R), Maneki-Neko | **LEXBOOSTIK**: Jousting Horse (NR), Harp Seal, Blue Whale |
-| 21:51 | **MckDull**: Border Collie (NFR), Flaming Fox (MFR), Munchkin Cat (NFR), Bush Elephant (NFR) | **RILEYxXcutegamer**: Crow |
-| 21:51 | **Kittycatlll49**: Rubber Ducky (M) ×2 | **hbvgfhjvsbvvbhcv5**: Ride-A-Pet Potion |
-| 21:51 | **51xTearz**: Grim Dragon (R), Goose, Pancake Stack | **owowow_4636**: Dalmatian (FR) |
-| 21:51 | **Realunbothrd**: Strawberry Tortle, Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Hooray, Gemstone Egg, Catte | **Tomas1334_got**: Fairy Bat Dragon |
-| 21:51 | **summerg6mes**: Goose, Chocolate Chip Bat Dragon (R) | **flower_raisa7**: Orchid Butterfly (FR) |
-| 21:51 | **ju970jals**: Reindeer Dragon ×18 | **AvokadoJFKfanat**: Ride-A-Pet Potion ×2 |
+| 22:00 | **rrstockxadm**: Crystal Egg ×18 | **s0rchq**: Ride-A-Pet Potion |
+| 22:00 | **krxadm3**: Crystal Egg ×18 | **s0rchq**: Ride-A-Pet Potion |
+| 22:00 | **seb_ihhh**: Reindeer Dragon ×18 | **CheerForever_Amyrah**: Ride-A-Pet Potion ×2 |
+| 22:00 | **xia_ism3**: Highland Cow (N), Seahorse, Turtle Doves, Pom Pom Lemming ×3 | **ivyluvsa**: Highland Cow (NR) |
+| 22:00 | **caydenbell7**: Velociraptor (MR) | **wrawixx**: Pet Handler Pro Certificate |
+| 22:00 | **l1uvxiq**: Copycat, Golden Lettuce ×2 | **stvrestial**: Toaster Hat |
+| 22:00 | **monewoo99**: Kangaroo (NFR) | **BloxburgcharIie**: Strawberry Hatchlings (NFR) |
+| 22:00 | **frrisstaill**: Flamingo (FR), Fly-A-Pet Potion ×3 | **IGLennyy**: Turtle (FR) |
+| 22:00 | **russeltj**: Turtle | **gggpppgggppp1**: Ram (MFR) |
+| 22:00 | **QuantumPandaPlayz93**: Kookaburra | **sjskbdbsnsks**: Reindeer Dragon ×16 |
+| 22:00 | **kittyxtedd**: River Otter (N) | **QuantumPandaPlayz93**: Snow Cloud Wings |
+| 22:00 | **Altforvincent37**: Matcha Cat (FR), Cattuccino (N) | **Shakal_pwq**: Spring Bunny Hood, Spring Bunny Feet |
+| 22:00 | **JsMiauMiau**: Triceratops, Stegosaurus, Snowman, Slug, Rock, Mistletroll, Kirin ×2, Kaijunior ×3, Halloween Blue Scorpion, Halloween Black Mummy Cat, Glyptodon, Ermine ×2, Dolphin ×2 | **Aslie_17**: Fly-A-Pet Potion |
+| 22:00 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **Kiwiipetal**: Ride-A-Pet Potion |
+| 22:00 | **22kvibexs**: Skunk | **thunder_lunder531**: Toxic Kaijunior |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
