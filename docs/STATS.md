@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 05:55 UTC by the scrape workflow._
+_Updated 2026-12-17 06:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 05:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 58,648 | 2026-12-17T05:55 |
-| elve | 37 | 67,770 | 2026-12-17T05:55 |
+| amvgg | 37 | 58,817 | 2026-12-17T06:00 |
+| elve | 37 | 67,808 | 2026-12-17T06:01 |
 
-## AMVGG completed trades: 176,159 total
+## AMVGG completed trades: 176,170 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 780 |
+| 2026-12-17 | 791 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 05:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:00 | **dian_diW**: Ride-A-Pet Potion, Mrs. Whiskerpips, Snowshoe Hare | **Preppypig027**: Angus Bull (NR) |
+| 06:00 | **AMOANICOLE78**: Matcha Cat (MFR), Arctic Fox (R) | **aauwreia**: Evil Unicorn (FR) |
+| 06:00 | **CinxxdyO1**: Fairy Bat Dragon (FR) | **elize2315**: Turtle (FR) |
+| 06:00 | **sightcanbehere**: Reindeer Dragon ×10, Basic Egg | **Spongebobgivingbirth**: Ride-A-Pet Potion |
+| 06:00 | **sightcanbehere**: Reindeer Dragon ×17, Aztec Egg | **Spongebobgivingbirth**: Fly-A-Pet Potion |
+| 06:00 | **realmp10007**: Turtle (FR), Kangaroo (FR) | **disparadact**: Goose (FR) |
+| 06:00 | **LightningCheetah2451**: Ride-A-Pet Potion | **9k_cloudxs**: Reindeer Dragon ×7 |
+| 06:00 | **Containeringranch**: Candyfloss Chick (FR), Unicorn Horn, Pet Handler Pro Certificate ×2 | **blackycikobombom**: Goose (FR) |
+| 06:00 | **gh0steddsoull**: Strawberry Hatchlings (FR) | **merchanteastph**: Ride-A-Pet Potion ×9 |
+| 06:00 | **MarilynBrandt953**: Frost Dragon (FR) ×3, Evil Unicorn (FR) | **coolsers28**: Crow (MFR) |
+| 06:00 | **FinnSquad22**: Cow (NFR), Bush Elephant (FR), Elephant (FR) | **aden345683255**: Cabbit (NFR) |
 | 05:55 | **tryadoptme1**: Ride-A-Pet Potion | **Amvggtradessiiee**: Moon Rabbit (R) |
 | 05:55 | **ew_darsky**: Cryptid | **traumabruises**: Christmas Pudding Pup (MFR), Candicorn (FR), Ballet Swan (NFR), Red Dutch Guinea Pig, Toaster Hat |
 | 05:50 | **muniradypa**: Zombie Chick (N) ×4 | **Grays_777**: Fly-A-Pet Potion |
 | 05:50 | **Inganta07**: Fly-A-Pet Potion | **elize2315**: Turkey |
-| 05:50 | **lilmlp**: Candicorn (N) | **agyhxttrxp3**: Mermicorn (FR) |
-| 05:50 | **Skott165**: Merhorse (NR), Pomeranian (R), Australian Kelpie (R), Mrs. Whiskerpips (R), Halloween Black Mummy Cat (R), Water Opossum (R), Unicorn (R) | **0n1yAlaina**: Fly-A-Pet Potion ×2 |
-| 05:50 | **lxckynagi**: Clubtail Dragonfly (M) ×2 | **SwiftKey12484**: Ride-A-Pet Potion |
-| 05:50 | **ChillerTyr**: Arctic Fox (R), Bewitched Hat | **kittyfairy379**: Cupid Dragon, Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 05:50 | **9k_cloudxs**: Reindeer Dragon ×14 | **yougurtdefresa13**: Fly-A-Pet Potion |
-| 05:50 | **sightcanbehere**: Reindeer Dragon ×10, Throwback Egg | **frenchielove3050**: Ride-A-Pet Potion |
-| 05:50 | **hismvoon**: Frost Dragon (FR), Cow (FR), Kangaroo (FR), Cabbit (N), Strawberry Hatchlings (N), Frost Fury (NFR) | **AmiyahW32**: Frost Dragon (NFR) |
-| 05:50 | **sightcanbehere**: Reindeer Dragon ×17, Admin Abuse Egg | **At_lucy**: Fly-A-Pet Potion |
-| 05:50 | **sightcanbehere**: Reindeer Dragon ×17, Zodiac Minion Egg | **lqurahm**: Fly-A-Pet Potion |
-| 05:50 | **adoptmeproplayer89**: Reindeer Dragon (M) | **C0xrbin**: Pet Handler Pro Certificate ×2 |
-| 05:50 | **Paletazow**: Haetae (MFR), Goose | **brxkendairy**: Arctic Reindeer (MFR) ×2, Hot Doggo (MFR) ×2, Cryptid (FR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
