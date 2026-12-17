@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 00:31 UTC by the scrape workflow._
+_Updated 2026-12-17 00:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 00:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 47,934 | 2026-12-17T00:30 |
-| elve | 37 | 55,932 | 2026-12-17T00:30 |
+| amvgg | 37 | 48,314 | 2026-12-17T00:40 |
+| elve | 37 | 56,551 | 2026-12-17T00:40 |
 
-## AMVGG completed trades: 175,454 total
+## AMVGG completed trades: 175,484 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 75 |
+| 2026-12-17 | 105 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 00:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:25 | **binxandlynx**: Jester Dragon (MFR), Latte Kitsune (MFR) | **Zarinka564**: Evil Unicorn (FR) |
-| 00:25 | **XxBspGirliiixX**: Gaelic Fae (R), Indian Leopard | **bellabee7221**: Fossa (M) |
-| 00:25 | **2ilxma**: Reindeer Dragon ×8 | **Care_9012**: Ride-A-Pet Potion |
-| 00:25 | **Iluvcatstheyarekool**: Frost Dragon Headband, Glormy Leo (FR) | **Littlebob_31**: Cow (FR) |
-| 00:25 | **TheGodx555**: Parrot (FR) | **AsianIceCold**: Cow (FR) ×3, Cow, Shark Puppy (FR), Pig (FR), Ride-A-Pet Potion ×2 |
-| 00:25 | **aceofmea**: Glormy Dolphin (F), Glormy Dolphin | **Actryzii**: Ride-A-Pet Potion |
-| 00:25 | **AsianIceCold**: Flamingo (FR), Ride-A-Pet Potion ×12 | **WhiteJackk4**: Cow |
-| 00:25 | **yearnforme456**: Giant Anteater (MFR), Aurora Fox (MFR), Kookaburra (MFR), Caterpillar (NFR), Flaming Fox (MFR), Moose Calf (N) | **kaibodydump**: Sugar Glider (MFR) |
-| 00:25 | **califxrmula**: Christmas Pudding Pup (MFR) | **natfrmct**: Dango Penguins (M), Scarebear (MFR), Pancake Stack, Hare, Arctic Dusk Dragon (R) |
-| 00:25 | **GabbrietteBechteI**: Tilcayo (FR), Tilcayo, Fly-A-Pet Potion | **daikariw**: Unicorn (MFR), Jester Dragon (NFR) |
-| 00:20 | **Annabellee_Playz**: Frost Dragon (FR), Fairy Bat Dragon (NFR), Unicorn (MR) | **0biosly**: Crow (NFR) |
-| 00:20 | **knuxaust**: Frost Dragon (FR), Ride-A-Pet Potion | **Cinzsins**: Goose (NFR), Lion Cub (MR), Munchkin Cat (NFR), Polar Bear (NFR), Pet Handler Pro Certificate |
-| 00:20 | **Phylantis**: Kangaroo Stroller, Glider, Nautilus (R), Ladybug (R), Snow Owl (R) | **williamn14**: Expandable Luxury Mansion |
-| 00:20 | **River7812017**: Cow (R) | **AvokadoJFKfanat**: Fly-A-Pet Potion ×16, Ride-A-Pet Potion, Pet Handler Pro Certificate |
-| 00:20 | **rainthatxx**: Sugar Glider (MFR), Turtle (NFR), Waffle Wyrm (MR) | **angel2970**: Mini Pig (MFR) |
+| 00:40 | **TrapitaAlexa**: Cabbit (NFR), Hedgehog (FR), Fly-A-Pet Potion | **xlottiex3x**: Cabbit (FR), Cabbit (R) ×2, Cabbit, Kangaroo (FR), Water Rabbit (N) |
+| 00:40 | **Bobo_Tsuya**: Chihuahua ×6 | **Thatscute18**: Ride-A-Pet Potion |
+| 00:40 | **deadlylifty**: Arctic Hare (M) | **euphonyarzn**: Ride-A-Pet Potion ×2 |
+| 00:40 | **Boykademate8_900**: Ice Cream Hermit Crab, Admin Abuse Egg ×2 | **williamn14**: Ride-A-Pet Potion |
+| 00:40 | **Albino4ka_1111**: Turtle (FR) | **Hendo4832**: Pink Cat (NFR) |
+| 00:40 | **OnlyZizzz**: Bat ×14 | **kehlani544**: Ride-A-Pet Potion ×2 |
+| 00:40 | **DylanNeon233227**: Dalmatian (FR) ×2, Arctic Reindeer, Arctic Reindeer (FR) ×6, Mini Pig (FR) ×6 | **chrisslayer1000**: Bat Dragon (FR) |
+| 00:35 | **poor_trichadm**: Turtle (NFR), Turtle (FR) | **River7812017**: Candyfloss Chick (NFR), Ride-A-Pet Potion |
+| 00:35 | **Waq1uxx**: Cherry Blossom Hang Glider | **ihitmyheadonwalls2**: Ride-A-Pet Potion ×5 |
+| 00:35 | **omeIody**: Bat Dragon (FR), Crow (MFR), Unicorn Horn, Halo | **trulyheartfelt**: Bat Dragon (NFR) |
+| 00:35 | **Linwtx**: Peppermint Penguin (R) | **ALISHAOOOOO4**: Unicorn Horn, 2022 Birthday Party Horn, Ride-A-Pet Potion |
+| 00:35 | **AsianIceCold**: Shark (FR), Waffle Wyrm (N) | **mrmolletes528**: Ride-A-Pet Potion ×2 |
+| 00:35 | **itsvaleriaotz**: Kitty Bat, Sakura Scythe, Chihuahua | **gojoismyfav26**: Ride-A-Pet Potion |
+| 00:35 | **seolgicat**: Golden Lettuce | **auliya_indo1**: Ride-A-Pet Potion ×2 |
+| 00:35 | **AMOANICOLE78**: Giraffe (FR), Papa Moose | **penideater**: Owl (FR), Evil Unicorn (FR), Cryptid (R) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
