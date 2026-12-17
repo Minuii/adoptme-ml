@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 15:41 UTC by the scrape workflow._
+_Updated 2026-12-17 15:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 15:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 76,706 | 2026-12-17T15:40 |
-| elve | 37 | 88,238 | 2026-12-17T15:40 |
+| amvgg | 37 | 76,873 | 2026-12-17T15:45 |
+| elve | 37 | 88,269 | 2026-12-17T15:46 |
 
-## AMVGG completed trades: 177,805 total
+## AMVGG completed trades: 177,837 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 2,426 |
+| 2026-12-17 | 2,458 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 15:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:36 | **raideneitsa**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×8 | **SierraPlayzADM**: Turtle (FR) |
-| 15:36 | **El_black2020**: Reindeer Dragon ×10 | **OlivGames2**: Ride-A-Pet Potion |
-| 15:36 | **UnicornKitycorns**: Bunny Swirl (MR) | **jaiasdsuaoi**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×2 |
-| 15:36 | **is_Hector**: Stray Cat Dragon (M), Reindeer Dragon ×13 | **Iuvvlilyalt**: Reindeer Dragon (M) |
-| 15:36 | **Zlota_Sofa**: Fallow Deer (R) | **age_po33**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
-| 15:36 | **Zlota_Sofa**: Sea Turtle (MFR) | **age_po33**: Ride-A-Pet Potion ×4 |
-| 15:36 | **star4nxienty_x0**: Poodle (NR), Water Opossum (N), Tree Frog ×2 | **fyffddt5**: Therapy Dog (R) |
-| 15:36 | **ydemkow**: Strawberry Shortcake Bat Dragon (FR) | **Kamila1234vitoria**: Strawberry Hatchlings (NFR) |
-| 15:36 | **sugaraxoltlover**: Black Chow-Chow, Dango Penguins, Tarsier | **Ribbeth_2**: Flash Weasel |
-| 15:36 | **BruhxxV20**: Arctic Fox (NFR), Arctic Fox (R), Ride-A-Pet Potion ×4 | **llkkiop12345**: Cow (FR) |
-| 15:30 | **wjredmind**: Kangaroo (R), Diamond Ladybug | **Liza_r123456**: Diamond Amazon (R), Copycat, Halloween White Ghost Dragon (R), Diamond King Penguin (FR), Ninja Monkey (R) |
-| 15:30 | **kamariana920**: Chocolate Dutch Guinea Pig (N), Red Dutch Guinea Pig, Happy Clam | **TheCrazyYTGamer**: Shark Puppy |
-| 15:30 | **OG_Kylen44840**: Strawberry Tortle ×2, Hooray | **Malinamyn**: Fairy Bat Dragon (FR) |
-| 15:30 | **Deriks_rBxr**: Ride-A-Pet Potion, Pet Handler Pro Certificate | **lone_cookie**: Mermaid Mansion |
-| 15:30 | **PriAbbey**: Arctic Dusk Dragon (MFR) | **lera64701**: Latte Kitsune (MFR) |
+| 15:45 | **chantking0910**: Ram (MFR), Christmas Pudding Pup (NR) | **Its_besty0**: Cow (FR) |
+| 15:45 | **Kotenok_Vitalina**: Ride-A-Pet Potion | **Anikinaoaoa**: Brachiosaurus (N), Brachiosaurus ×6, Rodeo Bull, Mecha R4BBIT, Scarecrow Horse, Seahorse |
+| 15:45 | **TEA_BILBERRY**: Boohoo, Hooray | **pegasusunicorn00**: Ride-A-Pet Potion |
+| 15:45 | **xo_nqzz**: Bubblegeist, Purrowl, Temple Friend | **oh_eql**: Thunderfisher (N), Thunderfisher, Abyssinian Cat (N) |
+| 15:45 | **370978**: Elephant (R), Fly-A-Pet Potion | **flower_1851**: Kangaroo (R) |
+| 15:45 | **XxwizzizxX**: Chimera ×2, Dimorphodon ×2, Dimension Drifter ×2, Black Chow-Chow ×3 | **XSad_CharaX**: Jester Dragon |
+| 15:45 | **kolaandpepsi7**: Black Springer Spaniel (R) | **XSad_CharaX**: Fly-A-Pet Potion |
+| 15:45 | **marketkaaa_11**: Granny Wolf ×4, Pet Egg ×2 | **Im_NoodleK**: Granny Wolf (N) |
+| 15:45 | **Among_us1924**: Princess Mare (M) | **Im_NoodleK**: Pupcicle |
+| 15:45 | **KAKOiTO_KB**: Reindeer Dragon, Snowshoe Hare (N) | **Zombie_8803**: Ride-A-Pet Potion |
+| 15:45 | **KAKOiTO_KB**: Huntsman Robin (N), Stray Cat Dragon (N), Robot ×2 | **lalasagnasburosa**: Ride-A-Pet Potion |
+| 15:45 | **unicorn59559**: Gemstone Egg ×15 | **4mihka24**: Ride-A-Pet Potion ×6 |
+| 15:45 | **KatsuTatsuya**: Strawberry Shortcake Bat Dragon (FR), Kangaroo (FR), Fly-A-Pet Potion | **4mihka24**: Cow (NFR) |
+| 15:45 | **vrykiiann**: Crocodile | **mexskyo**: Heart Stroller |
+| 15:45 | **Krismasterdang**: Goose (NFR), Cow (NFR), Copycat (NFR), Copycat, Pirate Ghost Capuchin Monkey (R), Silverback Gorilla, Jellyfish (R), Crow (FR), Fly-A-Pet Potion ×4 | **Hasannaveed2**: Giraffe (FR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
