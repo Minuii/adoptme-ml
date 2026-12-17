@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 02:31 UTC by the scrape workflow._
+_Updated 2026-12-17 02:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 02:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 52,066 | 2026-12-17T02:30 |
-| elve | 37 | 60,234 | 2026-12-17T02:30 |
+| amvgg | 37 | 52,390 | 2026-12-17T02:40 |
+| elve | 37 | 60,885 | 2026-12-17T02:40 |
 
-## AMVGG completed trades: 175,712 total
+## AMVGG completed trades: 175,725 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 333 |
+| 2026-12-17 | 346 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 02:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:40 | **icanbeyoursupermanem**: Happy Duckling (MR) | **d4rlingjazzy**: Water Opossum (M), Mexican Wolf (M) ×2, Clownfish (M), Bison (M), Ms. Muffet (M), Jiggly Jerboa (M), Birthday Butterfly 2024 (M) |
+| 02:40 | **C0xrbin**: Frost Dragon (FR) | **cazzy123abc**: Candy Hare (MFR), S'mores Raccoon (M), Corn Doggo (NFR), Rainbow Dragon (NFR), Alley Cat (NFR), Golden Hamster (MFR), Matcha Cat (NFR), Turtle (NFR), Hedgehog (FR), Catte (M), Catte (N), Sushi Penguin (N), Husky |
+| 02:40 | **Lucella_loveslatte**: Ezo Flying Squirrel (N) | **Harleyy12346**: Reindeer Dragon ×2 |
+| 02:40 | **mamut_524**: Woolly Mammoth | **loiol1004**: Storm Condor |
+| 02:35 | **hazeldacoolest_889**: Ice Cream Cone Hat, Bunny Swirl (N) | **XxLemon_SunnyxX12345**: Groundhog, Happy Clam, Ride-A-Pet Potion |
+| 02:35 | **Aslie_17**: Ride-A-Pet Potion | **XxSunshine_SunsetsxX**: Pumpkin Friend ×3 |
+| 02:35 | **sightcanbehere**: Reindeer Dragon ×18 | **ItsRomelYT2010**: Fly-A-Pet Potion |
+| 02:35 | **sightcanbehere**: Reindeer Dragon ×17, Ratatoskr | **Idk_Duck1238**: Fly-A-Pet Potion |
+| 02:35 | **cherryyz2008**: Albino Monkey (MFR) | **Kathleenthegamer5**: Parrot (FR) |
+| 02:35 | **Wowhelpme8**: Copycat (MR) | **tjwjjjej1**: Sugar Axolotl (NFR), Candicorn (FR), Velocirooster ×2, Munchkin Cat, Arctic Fox (FR), Silly Duck (N), Groundhog, Dango Penguins, Copycat (R) |
+| 02:35 | **coolswagIsabella**: Frost Dragon | **sweetn6thing**: Arctic Reindeer (MFR) |
+| 02:35 | **Starlight_ZolsGirl**: Zombie Wolf (N), Frankenfeline (MR) | **Wowhelpme8**: Copycat |
+| 02:35 | **1seov**: Mini Pig (MFR), Candyfloss Chick (NFR) | **tvxically**: Frost Dragon (NFR) |
 | 02:30 | **Gigithegiraffey**: Kiwi (MFR), Quokka (MFR) | **aatxlla**: Dango Penguins (MFR) |
 | 02:30 | **zxl0106**: Turtle (FR) | **itskayeeee**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×12 |
-| 02:30 | **puuuurrrraaawww**: Leviathan ×2 | **LeNgocThinh102**: Eco Natural Earth House |
-| 02:30 | **Duskberrr**: Reindeer Dragon ×17 | **n0ta_999**: Ride-A-Pet Potion ×2 |
-| 02:30 | **divaa_queennn**: Strawberry Hatchlings (NFR) | **akaMichxxx**: Tortoiseshell Guinea Pig (N) |
-| 02:30 | **TrvstedEmX**: Chihuahua ×10 | **Mar_2os**: Fly-A-Pet Potion |
-| 02:30 | **Iuppys**: Red Dutch Guinea Pig, Llama (NR), Arctic Dusk Dragon, Fly-A-Pet Potion ×6 | **Paipapaprapaa**: Turtle (FR) |
-| 02:25 | **Cristoferpro73739**: Tio De Nadal (MFR) | **HoliviaGold**: Frost Unicorn (MFR) |
-| 02:25 | **PleaseNoDroppingPets**: Goose (FR), Cow (R), Pig (NFR), Elephant, Shark Puppy (R) ×2, Dragonfruit Fox (NR), Brown Bear | **mnbg1001**: Crow (FR) |
-| 02:25 | **Lin_80962**: Giant Panda, Copycat, Copycat (R), Owlbear (R), Cattuccino (M) | **AMELIESFABXO**: Border Collie (MFR) |
-| 02:25 | **000_0IINIC0**: Cow (FR), Propeller Hat, Spring Bunny Feet, Butter Knife | **XxSavageTitaniaxX**: Alpaca (R) |
-| 02:25 | **000_leo**: Dango Penguins (M) ×2, Chocolate Dutch Guinea Pig (N), Cat | **saikah_zek25**: Chocolate Chip Bat Dragon (FR), Winged Tiger (R), Halloween White Skeleton Dog (NR) |
-| 02:25 | **isabff_yt**: Nurse Shark (M), Mexican Wolf (M), Red Panda Ducky (M), Sneak Weasel (M) | **Aslie_17**: Fly-A-Pet Potion |
-| 02:25 | **stefkazzz**: Alley Cat (N), Frost Fury (FR), Spring Bunny Hood, Polar Bear, Ride-A-Pet Potion | **Paipapaprapaa**: Turtle (FR) |
-| 02:25 | **N00BLythronax**: Chihuahua ×2 | **Le_Mew0**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
