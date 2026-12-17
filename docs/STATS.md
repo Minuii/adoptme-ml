@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 03:01 UTC by the scrape workflow._
+_Updated 2026-12-17 03:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 03:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 53,065 | 2026-12-17T03:00 |
-| elve | 37 | 61,440 | 2026-12-17T03:01 |
+| amvgg | 37 | 53,422 | 2026-12-17T03:11 |
+| elve | 37 | 61,954 | 2026-12-17T03:10 |
 
-## AMVGG completed trades: 175,783 total
+## AMVGG completed trades: 175,798 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 404 |
+| 2026-12-17 | 419 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 03:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:00 | **agyhxttrxp3**: Goose (R), Goose, Shark Puppy | **OMGITSMACKENZIE6**: Evil Unicorn (FR), Ride-A-Pet Potion |
-| 03:00 | **Nanaosaki176**: Elf Hat | **Xyzxelle**: Bready Necklace |
-| 03:00 | **Xxjjasp3rXx**: Cow (NFR), Elephant (FR), Kookaburra | **FinnSquad22**: Cryptid (FR) |
-| 03:00 | **000VXNI**: Unicorn (M), Reindeer Dragon, Catte | **debunicorn78**: Happy Duckling (MFR) |
-| 03:00 | **Lebron_thegoat193**: Sugar Glider (NFR), Strawberry Shortcake Bat Dragon (FR), Cow (FR), Polar Bear (NFR) | **chaxvznn**: Hedgehog (NFR) |
-| 03:00 | **Bacon_Pro019287**: Kangaroo (MFR), Arctic Fox, Ice Cream Cone Hat, Spring Bunny Nose | **Tal_Kazman**: Evil Unicorn (FR) |
-| 03:00 | **Gogogogogogogogo889**: German Shepherd (M), Siamese Cat, Kitty Bat | **Verkaperka_2006**: Goose |
-| 03:00 | **Samathaxpotions**: Strawberry Hatchlings | **sleepwily**: Dragonfruit Fox (N) |
-| 02:55 | **sightcanbehere**: Reindeer Dragon ×17, Galapagos Sea Lion | **Halaaa7397**: Fly-A-Pet Potion |
-| 02:55 | **monewoo99**: Goose | **puIs9r**: Strawberry Hatchlings (NFR), Fly-A-Pet Potion ×3 |
-| 02:55 | **MasaKo_disc**: Alpaca, Goose (NR), Candyfloss Chick, Burger Bear (N) | **iamnoonetobehere**: Parrot (FR) |
-| 02:55 | **cya_adoptmechallange**: Fly-A-Pet Potion ×7 | **Koreanfood_girl**: Unicorn (MFR) |
-| 02:55 | **roundy_headd**: Retired Egg ×18 | **casually_sa0irse**: Crystal Egg ×9 |
-| 02:55 | **HALLOKITTENNSS**: Water Rabbit ×2, Wyvern ×3, Emu ×2 | **TiGeR_rbxl**: Fly-A-Pet Potion |
-| 02:55 | **kxil_008**: Parrot (NFR) | **reumote**: Frost Dragon (FR), Arctic Reindeer (FR) |
+| 03:11 | **TrvstedEmX**: Chihuahua ×10 | **camjo20009**: Fly-A-Pet Potion |
+| 03:11 | **ILoveSillyDoggsxX**: Owlbear, Unicorn (NFR) | **Lvxverhim**: Strawberry Hatchlings |
+| 03:11 | **Lilybeans_2012**: Dire Wolf (M) | **fwagilelitlpup**: Ride-A-Pet Potion ×2, Pupcicle |
+| 03:06 | **cupcake95312alt**: Chocolate Dutch Guinea Pig | **samm_1am**: Prismatic Butterfly |
+| 03:06 | **xMilliexKitty**: Goldhorn (MR) | **AHMEDxVIRUS123**: Strawberry Penguin (NFR) |
+| 03:06 | **Lerunhi**: Pig (FR), 2022 Birthday Confetti Cannon, Fly-A-Pet Potion, Ride-A-Pet Potion | **Cacos1609**: Turtle (FR) |
+| 03:06 | **Aikoluuv**: Malaysian Tapir (M), Ratatoskr (MR) | **raideneitsa**: Clover Cow (MR) |
+| 03:06 | **goofygooberfunniest**: Dalmatian (FR), Alpaca (R), Sugar Glider (FR), Cow (R), Ride-A-Pet Potion ×4 | **JAJAJAN9199**: Parrot (FR) |
+| 03:06 | **Roxi7379**: Ride-A-Pet Potion | **Gear_five3DY2**: Ezo Flying Squirrel ×18 |
+| 03:06 | **voolmi_ti45**: Tea Party Chair | **Xyzxelle**: Fly-A-Pet Potion |
+| 03:06 | **GhostFusion70965**: Crystal Egg ×18 | **camjo20009**: Ride-A-Pet Potion |
+| 03:06 | **miyaxxc**: Hammerhead Shark (N), Fairytale Egg ×8 | **hapagirl18**: Ride-A-Pet Potion |
+| 03:06 | **Wowhelpme8**: Cow (FR), Candicorn (NFR), Sugar Axolotl (NFR), Elephant (R), Arctic Fox (FR), Strawberry Hatchlings, Irish Water Spaniel (R), Silly Duck (N), Copycat (R), Groundhog, Blue Betta Fish (NR) | **Tal_Kazman**: Parrot (FR) |
+| 03:06 | **BigNaiLaure**: Christmas Pudding Pup (MFR) ×2, Jellyfish (NFR), Chocolate Dutch Guinea Pig (MR), Pancake Stack, Cake Friend ×2, Burger Bear | **Tal_Kazman**: Caterpillar (MFR) |
+| 03:06 | **pusheenfan10143**: Sugar Glider, Turtle (FR), Unicorn (NFR), Unicorn, Bunny Swirl (NR), Bunny Swirl, Ezo Flying Squirrel (MFR), Snowshoe Hare (NFR), Pom Pom Lemming (NFR) | **Tal_Kazman**: Hedgehog |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
