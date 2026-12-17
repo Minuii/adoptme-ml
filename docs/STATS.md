@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 02:16 UTC by the scrape workflow._
+_Updated 2026-12-17 02:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 02:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 51,559 | 2026-12-17T02:15 |
-| elve | 37 | 59,730 | 2026-12-17T02:16 |
+| amvgg | 37 | 51,896 | 2026-12-17T02:25 |
+| elve | 37 | 60,216 | 2026-12-17T02:25 |
 
-## AMVGG completed trades: 175,681 total
+## AMVGG completed trades: 175,705 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 302 |
+| 2026-12-17 | 326 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 02:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:15 | **Butterfly_Dreamer10**: Cryptid (MFR), White Sand Dollar (MFR), 2022 Birthday Confetti Cannon | **mgodson6**: Giraffe (NFR), Rainbow Maker |
-| 02:15 | **mango_robloxx101**: Hot Doggo (FR), Mr. Whiskerpips (NR) | **MyHairHasBeenStole**: Flaming Fox (MFR), Pancake Stack |
-| 02:15 | **XxLemon_SunnyxX12345**: Pancake Stack, Spring Bunny Feet, Fly-A-Pet Potion | **MyHairHasBeenStole**: Harp Seal (N), Ride-A-Pet Potion |
-| 02:15 | **Etsusiica**: Cabbit (MFR), Jester Dragon, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **terrylonsoyjerry**: Cabbit (M) |
-| 02:15 | **Berrilicus**: Ride-A-Pet Potion | **svdist**: Pom Pom Lemming (M) |
-| 02:15 | **Duskberrr**: Reindeer Dragon ×9 | **zarmeowz**: Chocolate Dutch Guinea Pig |
-| 02:15 | **Snowcattttt**: Fissy Skateboard | **MartiAragonyt**: Ride-A-Pet Potion |
-| 02:15 | **Snowcattttt**: Teddy Skele | **MartiAragonyt**: Ride-A-Pet Potion ×4 |
-| 02:15 | **LaVanesXD**: Lunar White Tiger (NFR), Leopard Cat (FR) | **L1ONN98**: Puptune (NFR) |
-| 02:15 | **OceanWxves0_0**: Slime (MFR), Snow Monkey (MFR), Tuxedo Cat (MFR) | **historicalsins**: Munchkin Cat (MFR) |
-| 02:15 | **panterenes10**: Purrowl (N) | **lostinroanoke**: Christmas Pudding House |
-| 02:15 | **ponyab1**: River Otter (MR) | **casper20628**: Samoyed (M) |
-| 02:15 | **crappyfields**: Reindeer Dragon (M) | **casper20628**: Frost Phoenix (N) |
-| 02:15 | **SanjiMyBeloveddd**: Parrot (FR) | **AutoHasRisen**: Puffin (MFR), Golden Penguin (MFR), Vanilla Penguin (MFR), Wood Pigeon (MR) |
-| 02:15 | **antonioslabubu**: Pet Handler Pro Certificate | **S4geSkull**: Ride-A-Pet Potion ×2 |
+| 02:25 | **Cristoferpro73739**: Tio De Nadal (MFR) | **HoliviaGold**: Frost Unicorn (MFR) |
+| 02:25 | **PleaseNoDroppingPets**: Goose (FR), Cow (R), Pig (NFR), Elephant, Shark Puppy (R) ×2, Dragonfruit Fox (NR), Brown Bear | **mnbg1001**: Crow (FR) |
+| 02:25 | **Lin_80962**: Giant Panda, Copycat, Copycat (R), Owlbear (R), Cattuccino (M) | **AMELIESFABXO**: Border Collie (MFR) |
+| 02:25 | **000_0IINIC0**: Cow (FR), Propeller Hat, Spring Bunny Feet, Butter Knife | **XxSavageTitaniaxX**: Alpaca (R) |
+| 02:25 | **000_leo**: Dango Penguins (M) ×2, Chocolate Dutch Guinea Pig (N), Cat | **saikah_zek25**: Chocolate Chip Bat Dragon (FR), Winged Tiger (R), Halloween White Skeleton Dog (NR) |
+| 02:25 | **isabff_yt**: Nurse Shark (M), Mexican Wolf (M), Red Panda Ducky (M), Sneak Weasel (M) | **Aslie_17**: Fly-A-Pet Potion |
+| 02:25 | **stefkazzz**: Alley Cat (N), Frost Fury (FR), Spring Bunny Hood, Polar Bear, Ride-A-Pet Potion | **Paipapaprapaa**: Turtle (FR) |
+| 02:25 | **N00BLythronax**: Chihuahua ×2 | **Le_Mew0**: Ride-A-Pet Potion |
+| 02:25 | **trulyheartfelt**: Strawberry Shortcake Bat Dragon (NFR), Rain Cloud Hat, Chocolate Chip Bat Dragon (NFR), Frost Unicorn (NFR), Lion Cub (R), Halo, Ride-A-Pet Potion | **lvrptv**: Cryptid (N), Jester Dragon (MFR) |
+| 02:25 | **S4DA2**: Snowshoe Hare (N) ×2 | **Le_Mew0**: Ride-A-Pet Potion |
+| 02:25 | **24xJoys**: 2022 Birthday Party Hat, Red Dutch Guinea Pig (N), Leopard Shark (R) | **pawwiexd**: Alpaca (R) |
+| 02:25 | **swa66ed**: Swan (R), Amami Rabbit (N), Fly-A-Pet Potion | **ll_llllpn**: Sheeeeep (R) |
+| 02:25 | **Bpdans**: Paint Sealer ×15 | **FelixUwUCute**: Ride-A-Pet Potion |
+| 02:25 | **Officalyuichi**: Budgie Witch (N) ×2, Orangutan (N), Ezo Flying Squirrel (N), Granny Wolf (N) ×2, Galapagos Sea Lion (N), Dog (M) | **Harleyy12346**: Ride-A-Pet Potion |
+| 02:25 | **acciomass**: Reindeer Dragon ×9 | **Harleyy12346**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
