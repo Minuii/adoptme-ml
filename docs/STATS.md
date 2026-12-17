@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 22:31 UTC by the scrape workflow._
+_Updated 2026-12-17 22:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 22:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 90,693 | 2026-12-17T22:30 |
-| elve | 37 | 104,310 | 2026-12-17T22:31 |
+| amvgg | 37 | 91,015 | 2026-12-17T22:40 |
+| elve | 37 | 104,788 | 2026-12-17T22:40 |
 
-## AMVGG completed trades: 179,374 total
+## AMVGG completed trades: 179,377 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 3,995 |
+| 2026-12-17 | 3,998 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,6 +39,9 @@ _Updated 2026-12-17 22:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:36 | **f4nolian**: Clover Cow (MFR) | **Ifrbedyingouthere**: Nutcracker Squirrel (MFR) |
+| 22:36 | **pifi6667**: 2022 Birthday Party Hat, Unicorn Horn, 2022 Birthday Party Horn, Ice Cream Cone Hat, Fly-A-Pet Potion, Elf Hat, Pink Heart Glasses, Tarsier (MFR) | **Chuchubook19**: Rainbow Maker |
+| 22:36 | **Diwk_isgood**: Cabbit (NFR), Arctic Reindeer (FR), Lava Dragon (FR) | **sirtimmy1234**: Crow (FR) |
 | 22:30 | **LisaLizaveta1**: Diamond Ladybug, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **LAROBIKYT**: Matcha Cat |
 | 22:30 | **agyhxttrxp3**: Evil Unicorn (FR) | **C0PHYAK**: Kangaroo (FR) ×2, Candicorn, Pig (FR), Munchkin Cat, Santa Hat, Pet Handler Pro Certificate ×5, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 |
 | 22:30 | **Galaxy_Princess8908**: Ride-A-Pet Potion | **Paipapaprapaa**: Pain au Chat ×7 |
@@ -51,9 +54,6 @@ _Updated 2026-12-17 22:31 UTC by the scrape workflow._
 | 22:30 | **miksumikser**: Sugar Glider (FR), Copycat (R), Sakura Spirit (FR), Kirin (MFR), Lava Dragon (FR), Halloween White Ghost Dragon (FR), Persian Cat (MR) | **Hafvhjji33**: Dalmatian (R) |
 | 22:30 | **Disurvz**: Reindeer Dragon ×9, Cat | **CCLover143**: Ride-A-Pet Potion |
 | 22:30 | **yeetimaheadout7**: Cherry-On-Top, Spring Bunny Feet, Strawberry Hat, Propeller Hat, Spring Bunny Hood, Goth Shoes, Shark Puppy (FR), Pancake Stack, Bready Necklace ×3 | **000_0IINIC0**: Dalmatian (FR) |
-| 22:30 | **alohqells**: Toasty Red Panda, St Bernard, Water Rabbit | **itsvaleriaotz**: Ride-A-Pet Potion |
-| 22:30 | **Estebanzcxfs**: Ride-A-Pet Potion | **luzisdeath**: Reindeer Dragon ×12 |
-| 22:30 | **PoSiRaY23**: Honey Badger (MFR), Halo, Bush Elephant | **Cristoferpro73739**: Werewolf (MFR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
