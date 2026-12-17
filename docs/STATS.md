@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 06:11 UTC by the scrape workflow._
+_Updated 2026-12-17 06:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 06:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 59,178 | 2026-12-17T06:11 |
-| elve | 37 | 68,308 | 2026-12-17T06:10 |
+| amvgg | 37 | 59,311 | 2026-12-17T06:15 |
+| elve | 37 | 68,353 | 2026-12-17T06:16 |
 
-## AMVGG completed trades: 176,217 total
+## AMVGG completed trades: 176,219 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 838 |
+| 2026-12-17 | 840 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,6 +39,8 @@ _Updated 2026-12-17 06:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:15 | **Deamh_1**: Strawberry Hatchlings, Chef Hat, Jeff's Nametag, Cotton Candy Hat, Rose Petal Carriage, Octopus Plush, Gold Fairy Crown, Chick Backpack, Chick Hat, Burger Boots, Kitty Biscuit | **Dusha010101**: Candicorn |
+| 06:15 | **KITTENDOJMEME**: Moose Calf | **apple_juice99lovr**: Ride-A-Pet Potion, Harp Seal |
 | 06:11 | **Marilynbrandt662**: Dalmatian (R) ×2, Sugar Glider, Hedgehog (FR), Dango Penguins (MFR) ×2, Pancake Stack | **C0xrbin**: Frost Dragon (FR) |
 | 06:11 | **Moka_lv**: Bakeneko (M), Cherub Chipmunk (M) | **AlisaQwenl**: Pet Handler Pro Certificate |
 | 06:11 | **Robloxiana_xxx2011**: Copycat (MFR), 2022 Birthday Cake | **klenzyyy1**: Ballet Swan (MFR), Candicorn (NR) |
@@ -52,8 +54,6 @@ _Updated 2026-12-17 06:11 UTC by the scrape workflow._
 | 06:11 | **iloevoatmilk**: Ride-A-Pet Potion | **90dlp**: Candyfloss Mega Neon Paint |
 | 06:11 | **PARAZITKA14888**: Harp Seal (NR) | **Blossomnight321**: Ride-A-Pet Potion ×6 |
 | 06:11 | **Star_Lord010**: Alpaca (R) | **xK4tastr0ph1c_K4denx**: Strawberry Shortcake Bat Dragon (FR) |
-| 06:11 | **TheCute1403**: Boohoo (M), Lava Wolf, Onza (N) | **Aversa2012**: Dragonfruit Fox |
-| 06:11 | **gggpppgggppp1**: Kangaroo (R) | **Aversa2012**: Kangaroo |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
