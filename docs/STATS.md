@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 12:11 UTC by the scrape workflow._
+_Updated 2026-12-17 12:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 12:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 69,739 | 2026-12-17T12:11 |
-| elve | 37 | 80,273 | 2026-12-17T12:10 |
+| amvgg | 37 | 69,872 | 2026-12-17T12:15 |
+| elve | 37 | 80,326 | 2026-12-17T12:16 |
 
-## AMVGG completed trades: 177,051 total
+## AMVGG completed trades: 177,074 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 1,672 |
+| 2026-12-17 | 1,695 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 12:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:11 | **veta_patr009**: Sakura Spirit (NR) | **Jadameigo**: Flamingo (FR) |
-| 12:11 | **Yasaas13**: Alpaca | **itsbeaspeciale**: Unicorn Horn ×2 |
-| 12:11 | **itsbeaspeciale**: 2022 Birthday Cake ×2, Fly-A-Pet Potion | **Yasaas13**: Goose |
-| 12:11 | **zombiebrain_bleh**: Rainbow Maker | **bob4_boy**: Chocolate Dutch Guinea Pig (MFR), 2022 Birthday Party Horn, Ezo Flying Squirrel (MFR), Lion Cub (NFR) |
-| 12:11 | **uandmeforever8**: Siamese Cat (MFR), Strawberry Hatchlings (NFR) | **Lorraine_thepopgirl**: Cryptid (FR) ×2, Frost Fury (FR) |
-| 12:11 | **ijffjgi**: Goose (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **Marwaxadoptme**: Arctic Reindeer (FR) |
-| 12:11 | **Enjin0209**: Turtle (NFR), Arctic Fox (FR), Ride-A-Pet Potion | **Viciousbrim**: Fairy Bat Dragon (NFR) |
-| 12:11 | **SxinttV1mp**: Fly-A-Pet Potion ×18 | **fuyu_ma1**: Cow (FR) |
-| 12:11 | **xxda_clawsxx**: Galapagos Sea Lion (M), Kakapo (M), Jiggly Jerboa (M) | **svetap112233**: Ride-A-Pet Potion |
-| 12:11 | **Anikinaoaoa**: Frankenfeline (M), Cocoadile (M) ×2, Angus Cow (N), Mrs. Whiskerpips (N), Cold Cube (N), Flying Fish (N), Jumping Spider, Hermit Crab | **MapleLull**: Ride-A-Pet Potion ×2 |
-| 12:11 | **RandomAccountt144**: Pig (MFR), Pain au Chat (MFR) | **Maksofon13**: Rose Dragon (MFR) |
-| 12:11 | **Mikael_busk**: Christmas Pudding Pup (R), Christmas Pudding Pup, Aurora Fox, Honey Badger, Ride-A-Pet Potion | **elifanaekinci**: Candicorn (FR) |
-| 12:11 | **Kristia_Mae2009**: Copycat, Goth Shoes | **znooyp**: Cupid Dragon (FR) |
-| 12:06 | **samael_12z**: Mermicorn (FR), Sugar Glider (FR), Candicorn (FR), Alley Cat, Caterpillar | **karamelka486**: Cryptid (FR) |
-| 12:06 | **ellaaustin222**: Ride-A-Pet Potion | **mxruth01**: Crystal Egg ×18 |
+| 12:15 | **102OSOQQL1**: Chick (MFR), Clownfish (MFR), Peachick (MFR) | **RENZSOMERA**: Ride-A-Pet Potion ×17 |
+| 12:15 | **giqxzo**: German Shepherd (MFR) ×3, Tiny Wings, 2022 Birthday Party Horn ×2, Santa Hat, Water Rabbit (MFR) | **Kartkiirus**: Peppermint Penguin (NFR) |
+| 12:15 | **elproXD_7v7**: Pain au Chat ×12 | **0bvme**: Ride-A-Pet Potion ×2 |
+| 12:15 | **lo0vyyu**: Crystal Egg ×18 | **Kotik94750**: Ride-A-Pet Potion |
+| 12:15 | **sandraaxyx**: Border Collie | **karamelka486**: Caterpillar, Alley Cat |
+| 12:15 | **karamelka486**: Ride-A-Pet Potion ×16, Badger (MR) | **vincecarlthe1**: Fly-A-Pet Potion ×9 |
+| 12:15 | **vivvlly**: Goose (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Jay_basealters**: African Wild Dog (FR) ×2, Tiny Wings ×5, Spring Bunny Hood ×2, Toaster Hat |
+| 12:15 | **FuryMoon29021**: Fly-A-Pet Potion | **vincecarlthe1**: Pet Handler Pro Certificate |
+| 12:15 | **cvg_832**: Alley Cat (R), Flower Power Duckling (NR), Dire Wolf (M), Ride-A-Pet Potion, Pancake Stack | **vikafull8**: Pig (FR) |
+| 12:15 | **noahiix5**: Reindeer Dragon (MR) | **Tamara_dieloste2010**: Kiwi Kiwi (N), Vanilla Penguin (NR), Snowball Pug (N), Angus Cow (N), 2D Kitty, Jumpscare (N) |
+| 12:15 | **xLovey_Doveyyx**: Tanuki (N) | **lilmlp**: Snow Leopard (N) |
+| 12:15 | **hygra0**: Stygian Owl ×7 | **0bvme**: Cracked Egg ×12 |
+| 12:15 | **noober327gamer**: Goose (NFR), Arctic Reindeer (NFR) | **EmmaSkaterGamer2014**: Owl (FR) |
+| 12:15 | **hygra0**: Huntsman Robin ×2 | **0bvme**: Cracked Egg ×18 |
+| 12:15 | **raccoonybaloony**: Reindeer Dragon ×9 | **youareverypro1234**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
