@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 17:31 UTC by the scrape workflow._
+_Updated 2026-12-17 17:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 17:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 80,567 | 2026-12-17T17:30 |
-| elve | 37 | 92,550 | 2026-12-17T17:31 |
+| amvgg | 37 | 80,884 | 2026-12-17T17:41 |
+| elve | 37 | 93,082 | 2026-12-17T17:40 |
 
-## AMVGG completed trades: 178,310 total
+## AMVGG completed trades: 178,322 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 2,931 |
+| 2026-12-17 | 2,943 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 17:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 17:36 | **tigersx_o**: Ride-A-Pet Potion | **GracieandBertie**: Unicorn |
+| 17:36 | **Raachiohoot**: Retired Egg ×13 | **allotoi000**: Chihuahua ×2 |
+| 17:36 | **obvxedi**: Moose Calf (MFR), Candicorn, Seagull (M), Skunk (M), Dire Wolf (MR), Mochi Meow (M) | **brookesconfetti**: Nessie (MFR) |
+| 17:36 | **gimanhii**: Glacier Kitsune (FR), Jester Dragon (FR), Many Mackerel, Silverback Gorilla (R), Bald Eagle (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **frratee**: Mermicorn (FR) |
+| 17:36 | **ellaaustin222**: Golden Rat | **2i2al**: Ride-A-Pet Potion |
+| 17:36 | **julianykarinne8**: Fairy Bat Dragon (MFR), Turtle (MFR), Nessie (MFR), Pig (MFR), Majestic Pony (MFR), Chocolate Dutch Guinea Pig (MR), Zombie Wolf (MFR), 2022 Birthday Party Hat, 2022 Birthday Cake, Jeff's Nametag | **AvaCometfish961**: Shadow Dragon (FR) |
+| 17:36 | **Callme_Mary45**: Tilcayo | **TEA_BILBERRY**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3, Catte ×2 |
+| 17:36 | **lxckynagi**: Reindeer Dragon ×18 | **AvokadoJFKfanat**: Fly-A-Pet Potion |
+| 17:36 | **Adoptme_prety**: Copycat (NFR) | **Playz_Epic42**: Candyfloss Chick (FR) |
+| 17:36 | **sowuxkon**: Hedgehog (FR), Moon Rabbit (MFR), Munchkin Cat (R), Spring Bunny Hood, Flash Weasel, Reindeer (NFR), Fly-A-Pet Potion ×3, Corgi (MR), Red Dutch Guinea Pig, Dragonfruit Fox (R) | **Playz_Epic42**: Cryptid (FR) |
+| 17:36 | **Ryanissocool182**: Crow (FR), Evil Unicorn (FR), Arctic Fox (R), Aestus (NR), Starfish (MFR) | **Rubberduckington1103**: Frost Dragon (FR) |
+| 17:36 | **Diec19Nuevec**: Kangaroo (R) | **soytradeadoraadopt**: Rain Cloud Hat, Ride-A-Pet Potion |
 | 17:30 | **charlotte59120**: Onza (M) | **Dominat0r_Sha**: Ride-A-Pet Potion |
 | 17:30 | **Thebossoflaughter**: Ice Wolf (MFR), Latte Kitsune (NFR) | **amazon_duckhead**: Christmas Pudding Pup (MFR) |
 | 17:30 | **KZ_cula**: Glyptodon Ducky (N), Rubber Ducky (M), Gecko Ducky (M), Sheepdog Ducky (N) | **Astral_Knight3**: Ride-A-Pet Potion |
-| 17:30 | **jam0khurt**: Eggnog Dog, Glyptodon | **nhuyadoptmex**: Ride-A-Pet Potion |
-| 17:30 | **kristi_matv2287**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion | **w6lio**: Arctic Fox (FR) |
-| 17:30 | **ilostmyaccountz3alt**: Alley Cat (MR) | **Resh0k**: Arctic Reindeer (FR) |
-| 17:30 | **caxarok_ponosik52**: Pig (MFR), Lion Cub (MFR), Strawberry Shortcake Bat Dragon (FR) | **qqwix29**: Owl (FR), Sakura Spirit (FR), Ride-A-Pet Potion ×7 |
-| 17:30 | **IsraaxD007**: Strawberry Shortcake Bat Dragon (FR), Spring Bunny Hood | **guebocioconsal**: Goose (FR) |
-| 17:30 | **Cocoa_top123**: Eggnog Dog (MFR), Tilcayo, Zombie Wolf (NR) | **fishymiss_y**: Turtle (FR) |
-| 17:30 | **JsMiauMiau**: Modern Mansion | **jauzyp**: Ride-A-Pet Potion |
-| 17:30 | **selimdiyikoyuh5**: Copycat (NFR) | **soytradeadoraadopt**: Pig (NFR) |
-| 17:30 | **elifanaekinci**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion, Crystal Egg | **tuw1s**: Strawberry Hatchlings (FR) |
-| 17:30 | **fadinqxxxrosies**: 2022 Birthday Cake, Tiny Wings, Unicorn (NR), Ride-A-Pet Potion | **sleepin9irl**: Cow (FR) |
-| 17:30 | **JOSUEPROGAMERKANER**: Dalmatian (FR) | **lostinroanoke**: Arctic Reindeer (FR) |
-| 17:30 | **Auziato25**: Dragonfruit Fox ×3, Dango Penguins, Mr. Whiskerpips (N), Sea Turtle, Flash Weasel, Samoyed (M), Ezo Flying Squirrel (N) | **Altapok83**: Tortoiseshell Guinea Pig |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
