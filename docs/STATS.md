@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 02:55 UTC by the scrape workflow._
+_Updated 2026-12-17 03:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 02:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 52,904 | 2026-12-17T02:55 |
-| elve | 37 | 61,402 | 2026-12-17T02:55 |
+| amvgg | 37 | 53,065 | 2026-12-17T03:00 |
+| elve | 37 | 61,440 | 2026-12-17T03:01 |
 
-## AMVGG completed trades: 175,775 total
+## AMVGG completed trades: 175,783 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 396 |
+| 2026-12-17 | 404 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,6 +39,14 @@ _Updated 2026-12-17 02:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:00 | **agyhxttrxp3**: Goose (R), Goose, Shark Puppy | **OMGITSMACKENZIE6**: Evil Unicorn (FR), Ride-A-Pet Potion |
+| 03:00 | **Nanaosaki176**: Elf Hat | **Xyzxelle**: Bready Necklace |
+| 03:00 | **Xxjjasp3rXx**: Cow (NFR), Elephant (FR), Kookaburra | **FinnSquad22**: Cryptid (FR) |
+| 03:00 | **000VXNI**: Unicorn (M), Reindeer Dragon, Catte | **debunicorn78**: Happy Duckling (MFR) |
+| 03:00 | **Lebron_thegoat193**: Sugar Glider (NFR), Strawberry Shortcake Bat Dragon (FR), Cow (FR), Polar Bear (NFR) | **chaxvznn**: Hedgehog (NFR) |
+| 03:00 | **Bacon_Pro019287**: Kangaroo (MFR), Arctic Fox, Ice Cream Cone Hat, Spring Bunny Nose | **Tal_Kazman**: Evil Unicorn (FR) |
+| 03:00 | **Gogogogogogogogo889**: German Shepherd (M), Siamese Cat, Kitty Bat | **Verkaperka_2006**: Goose |
+| 03:00 | **Samathaxpotions**: Strawberry Hatchlings | **sleepwily**: Dragonfruit Fox (N) |
 | 02:55 | **sightcanbehere**: Reindeer Dragon ×17, Galapagos Sea Lion | **Halaaa7397**: Fly-A-Pet Potion |
 | 02:55 | **monewoo99**: Goose | **puIs9r**: Strawberry Hatchlings (NFR), Fly-A-Pet Potion ×3 |
 | 02:55 | **MasaKo_disc**: Alpaca, Goose (NR), Candyfloss Chick, Burger Bear (N) | **iamnoonetobehere**: Parrot (FR) |
@@ -46,14 +54,6 @@ _Updated 2026-12-17 02:55 UTC by the scrape workflow._
 | 02:55 | **roundy_headd**: Retired Egg ×18 | **casually_sa0irse**: Crystal Egg ×9 |
 | 02:55 | **HALLOKITTENNSS**: Water Rabbit ×2, Wyvern ×3, Emu ×2 | **TiGeR_rbxl**: Fly-A-Pet Potion |
 | 02:55 | **kxil_008**: Parrot (NFR) | **reumote**: Frost Dragon (FR), Arctic Reindeer (FR) |
-| 02:55 | **N00BLythronax**: Snowshoe Hare ×10 | **wearyx_v**: Ride-A-Pet Potion |
-| 02:55 | **1tzMarPort**: Ride-A-Pet Potion ×2 | **notm4ddieee**: Alley Cat |
-| 02:55 | **Sumeyay3**: Goose (NFR) | **cheekyxbean**: Candyfloss Chick (NFR), 2022 Birthday Cupcake Shoes, Tiny Wings, Spring Bunny Hood |
-| 02:55 | **keoss1579**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion | **0021xv**: Cabbit (R) |
-| 02:55 | **TINTS12IJ**: King Bee (F), Golden Griffin, Gemstone Egg | **dian_diW**: Ride-A-Pet Potion |
-| 02:55 | **elproXD_7v7**: Chihuahua ×5 | **24kCrystxI**: Ride-A-Pet Potion |
-| 02:51 | **sightcanbehere**: Reindeer Dragon ×17, Parakeet | **Lilybeans_2012**: Fly-A-Pet Potion |
-| 02:51 | **ddolls1nss**: Hot Doggo (FR), Arctic Reindeer (FR) | **beasty_boi256**: Copycat (MFR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
