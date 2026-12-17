@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 20:41 UTC by the scrape workflow._
+_Updated 2026-12-17 20:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 20:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 87,172 | 2026-12-17T20:41 |
-| elve | 37 | 100,412 | 2026-12-17T20:40 |
+| amvgg | 37 | 87,358 | 2026-12-17T20:46 |
+| elve | 37 | 100,466 | 2026-12-17T20:46 |
 
-## AMVGG completed trades: 179,044 total
+## AMVGG completed trades: 179,046 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 3,665 |
+| 2026-12-17 | 3,667 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,6 +39,8 @@ _Updated 2026-12-17 20:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 20:46 | **unicornsparkles0926**: Ride-A-Pet Potion | **marhabbolen**: Crystal Egg ×18 |
+| 20:46 | **BunnyspSprinkles**: Brown Bear | **Estrellita_aire**:  |
 | 20:41 | **nucIearseasonss**: Alpaca (NFR) | **Hikittymiauokbai**: Candicorn (NFR), 2022 Birthday Party Hat, 2022 Birthday Cake, Flamingo, Crocodile, Field Mouse, Pink Cat Ear Headphones, Pet Handler Pro Certificate ×2, Ride-A-Pet Potion ×2, Golden Lettuce ×3, Golden Petunia, Panda (NFR) |
 | 20:41 | **SyndromGG**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion ×4 | **fara_garant**: Turtle (FR) |
 | 20:41 | **adoptrade12**: Cow (FR) ×2, Rainbow Maker ×2, Angel Wings, Cherry-On-Top ×3, Magic Girl Wings, Unicorn Horn ×3, 2022 Birthday Party Hat ×6 | **kamiqwees**: Shadow Dragon (FR) |
@@ -52,8 +54,6 @@ _Updated 2026-12-17 20:41 UTC by the scrape workflow._
 | 20:41 | **fluffyunicorns_932**: Goose (NFR) | **christoqherrr**: Pig (MFR), Pretty Pony (MFR), Rain Cloud Hat, Snowball Pet (MFR) |
 | 20:41 | **cannotaffordme**: Candyfloss Chick (FR) | **Jst_Kiddng**: 2022 Birthday Cake |
 | 20:41 | **MHE_PL0XO00**: Fairy Bat Dragon (FR), Jester Dragon (FR), Baku (NFR), Blossom Snake (NF), Ride-A-Pet Potion ×12 | **rip_kauaX99**: Goose (FR) |
-| 20:41 | **undetected_shade**: Fly-A-Pet Potion | **renn_123on**: Ride-A-Pet Potion ×2 |
-| 20:41 | **cxbvnniz**: Christmas Pudding Pup (MFR), Maine Coon (MFR) | **welovesleep21**: Dancing Dragon (MFR) |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
