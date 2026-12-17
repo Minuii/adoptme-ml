@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-17 08:16 UTC by the scrape workflow._
+_Updated 2026-12-17 08:25 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-17 08:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 37 | 62,977 | 2026-12-17T08:15 |
-| elve | 37 | 72,477 | 2026-12-17T08:16 |
+| amvgg | 37 | 63,276 | 2026-12-17T08:25 |
+| elve | 37 | 72,981 | 2026-12-17T08:25 |
 
-## AMVGG completed trades: 176,496 total
+## AMVGG completed trades: 176,528 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-17 | 1,117 |
+| 2026-12-17 | 1,149 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
@@ -39,21 +39,21 @@ _Updated 2026-12-17 08:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:15 | **SakuraBlossom1590**: Balloon Unicorn (FR), Hot Doggo (FR), Strawberry Hatchlings (MFR), Emberlight (N) | **xXjampy7Xx**: Mermicorn (MFR) |
-| 08:15 | **Moon_Cookieeuwu**: Quokka (R) | **Blossomnight321**: Snowshoe Hare ×9 |
-| 08:15 | **RainiexR10**: Pet Handler Pro Certificate | **XzStarry4AKnightpAGh**: Reindeer Dragon ×18 |
-| 08:15 | **XzStarry4AKnightpAGh**: Reindeer Dragon ×18 | **RainiexR10**: Pet Handler Pro Certificate |
-| 08:15 | **tarrace_house**: Ride-A-Pet Potion ×2 | **mersedes_lovely**: Solaris (FR) |
-| 08:11 | **jigandemastro10**: Boohoo (M), Fly-A-Pet Potion | **mrmolletes528**: Rose Quartz Glow Mega Neon Paint, Amethyst Skies Mega Neon Paint |
-| 08:11 | **Kjsggjb**: Quokka (M), Propeller Hat | **traumabruises**: Tiny Wings |
-| 08:11 | **cupcake24085**: Ride-A-Pet Potion | **Gear_five3DY2**: Ezo Flying Squirrel ×16 |
-| 08:11 | **jurenemarj**: Reindeer Dragon ×15 | **Jqllycat**: Pet Handler Pro Certificate |
-| 08:11 | **juan66670**: Flamingo (FR), Candicorn (FR), Shrew | **Simonegamer16pro**: Cabbit (FR) |
-| 08:11 | **hunter_56010**: Reindeer Dragon ×18 | **Elmasinsano_392**: Fly-A-Pet Potion |
-| 08:11 | **podashka77**: Alpaca (FR), Cow (FR), Mermicorn (FR), Albino Monkey (FR), Elephant (FR), Shark Puppy (FR), Arctic Fox (FR), Lion Cub (FR), Fly-A-Pet Potion | **flower_1851**: Parrot (FR), Ride-A-Pet Potion ×4 |
-| 08:11 | **gigicaina**: Dire Wolf (M) | **ReoPoji**: Ride-A-Pet Potion ×2 |
-| 08:11 | **akhiradonna**: Reindeer Dragon ×12 | **ReoPoji**: Ride-A-Pet Potion |
-| 08:06 | **gigicaina**: Horse And Carriage | **Yumi_Rose8**: Ride-A-Pet Potion ×4 |
+| 08:25 | **Yumi_Rose8**: Pet Handler Pro Certificate | **FAK_KRASA**: Wolf (NFR) |
+| 08:25 | **xdlennonYT123**: Slime (MFR) | **lois_alt21**: Jekyll Hydra (FR) |
+| 08:25 | **fiz_meh**: Diamond Griffin, Fire Stallion ×2, Evil Chick, Frostclaw, Golden Ladybug, Golden Hummingbird, Golden Albatross, Influencer Gibbon, Villain Gibbon, Primal Kaijunior | **Nls_Pro2**: Ride-A-Pet Potion ×4 |
+| 08:25 | **Nls_Pro2**: Mini Pig (FR), Harp Seal (NR) | **holadiegoxlunaxd**: Dalmatian (FR) |
+| 08:25 | **Sa2001200li**: Elasmosaurus (MR), Many Mackerel (R), Frost Fury (R), Polar Bear, Arctic Dusk Dragon, Dango Penguins, Ride-A-Pet Potion, Green Amazon (R) | **Nastymiopi**: Turtle (FR) |
+| 08:25 | **lamako1999**: Strawberry Hatchlings | **bxkznzbxj**: Ride-A-Pet Potion ×8 |
+| 08:25 | **1264Foxs**: Goose (NFR), Sugar Glider (NFR) | **TheNxxnQueen**: Cryptid (NFR) |
+| 08:25 | **1264Foxs**: Goose (NFR), Sugar Glider (NFR) | **TheNxxnQueen**: Cryptid (NFR) |
+| 08:25 | **flower_1851**: Mermicorn (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **brad0chek**: Ballet Swan (R), Turtle (FR), Arctic Dusk Dragon (FR) |
+| 08:25 | **hjlgoyyy**: Balloon Unicorn (FR), Fairy Bat Dragon (F) | **kiwipoq**: Parrot (FR) |
+| 08:25 | **JethroPlayzR**: Sheeeeep (NFR), Fly-A-Pet Potion | **NOBIIIEEE11**: Turtle (FR) |
+| 08:25 | **XelloX12345**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Luvx_VXvu**: Snowshoe Hare (M) |
+| 08:25 | **eum999**: Turtle (FR), Brown Bear (NFR) | **Br00klynLightFlash**: Cabbit (FR) |
+| 08:25 | **UwUpichenkaUwU**: Shooting Star Board, Glormy Backpack, UFO Stroller | **SnowWitches**: Ride-A-Pet Potion ×5 |
+| 08:25 | **DeviousScorpioYT**: Ride-A-Pet Potion ×2 | **sjskbdbsnsks**: Reindeer Dragon ×18 |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
