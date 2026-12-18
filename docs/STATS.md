@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 11:40 UTC by the scrape workflow._
+_Updated 2026-12-18 11:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 11:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 69,498 | 2026-12-18T11:40 |
-| elve | 38 | 78,509 | 2026-12-18T11:40 |
+| amvgg | 38 | 69,677 | 2026-12-18T11:45 |
+| elve | 38 | 78,552 | 2026-12-18T11:46 |
 
-## AMVGG completed trades: 181,304 total
+## AMVGG completed trades: 181,311 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 1,718 |
+| 2026-12-18 | 1,725 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,6 +39,13 @@ _Updated 2026-12-18 11:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:45 | **Amvgg_Amvggg**: Albino Monkey (FR), Irish Water Spaniel (R), Ride-A-Pet Potion | **5kHxll**: Turtle (FR) |
+| 11:45 | **tr4d3s_adoptnew**: Fly-A-Pet Potion ×5 | **Marat120m**: Toaster Hat |
+| 11:45 | **Lipton_cats6**: Lynx (MR), Eggnog Dog (MFR), Eggnog Dog (M) | **x3DTON**: Fairy Bat Dragon (FR) |
+| 11:45 | **Dannahcuarts**: Gemstone Egg, Shadow Dragon Ducky, Yellow Butterfly, 2026 Birthday Butterfly (N), Hare Box, Easter Eggy Box, Black-Footed Ferret, Starfish | **xikell**: Pet Handler Pro Certificate |
+| 11:45 | **VGLM05**: Strawberry Shortcake Ducky (N) | **Ads45728**: Apple Crumble Mega Neon Paint |
+| 11:45 | **karamelka486**: Sasquatch (NR) ×2 | **doppp5**: Fly-A-Pet Potion |
+| 11:45 | **itsvaleriaotz**: Ride-A-Pet Potion ×2 | **xiomara06279**: Choco Penguin, Golden Jaguar, Hooray, Toxic Kaijunior ×2, Blossom Snake ×2, Nebula Snake, Prism Snake, Capuchin Monkey ×2, Ice Cube ×2, Chickatrice ×2 |
 | 11:40 | **sIqughtered**: Fairy Bat Dragon (NFR) | **gamermarius134**: Siamese Cat (NFR) |
 | 11:40 | **KFC_chicken352**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Pet Handler Pro Certificate | **ILove_OR3OS**: Feesh (M) |
 | 11:40 | **nidakaw123**: Stray Cat Dragon (M) | **Shara_xxS**: Ride-A-Pet Potion ×2 |
@@ -47,13 +54,6 @@ _Updated 2026-12-18 11:40 UTC by the scrape workflow._
 | 11:40 | **0_RBo**: Goose (FR) | **vera_pros**: Border Collie (NFR), Ride-A-Pet Potion ×3 |
 | 11:40 | **ballerin0cappuccin02**: Ezo Flying Squirrel ×10 | **adorbsxmozzi**: Ride-A-Pet Potion |
 | 11:40 | **darina_2011m**: Caramelgeist (N), Japanese Snow Fairy (N), Glyptodon Ducky (N), Poodle (N), Kakapo (N), Mouse (N), Ezo Flying Squirrel (N), Blue Whale, Reindeer Dragon | **zliweili**: Ride-A-Pet Potion |
-| 11:40 | **iamnoonetobehere**: Orchid Butterfly (R) | **alexgameminecraft**: Alpaca (R), Alpaca |
-| 11:40 | **CAXAPOK_MILK777**: Christmas Pudding Pup (NFR), Munchkin Cat (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4, Bakeneko (M) | **SweetieFoxReaI**: Chocolate Chip Bat Dragon (FR) |
-| 11:40 | **Jayjor2712**: Nessie (MFR) | **bypalmas**: Candy Cane Snail (MR), Latte Kitsune (MFR), S'mores Raccoon (M), Hare (R) |
-| 11:40 | **ilove_Mikha9**: Ezo Flying Squirrel ×18 | **SuperAlice1002**: Ride-A-Pet Potion |
-| 11:40 | **fatnekoi**: Reindeer Dragon (N) ×15 | **iuniblak0**: Strawberry Hatchlings |
-| 11:40 | **C4K3YK1TTEN**: Velocirooster (NFR), Pain au Chat (M) | **xosleepybunny**: Grim Dragon (FR), Goldhorn, Pandaguin Glooptodog |
-| 11:40 | **Bacon_Pro019287**: Cow (FR), Kangaroo (FR), Albino Monkey (NFR) | **Icnobbadisalt**: Evil Unicorn (FR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
