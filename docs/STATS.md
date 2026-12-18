@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 21:26 UTC by the scrape workflow._
+_Updated 2026-12-18 21:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 21:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 90,149 | 2026-12-18T21:26 |
-| elve | 38 | 101,037 | 2026-12-18T21:25 |
+| amvgg | 38 | 90,343 | 2026-12-18T21:30 |
+| elve | 38 | 101,057 | 2026-12-18T21:30 |
 
-## AMVGG completed trades: 184,290 total
+## AMVGG completed trades: 184,317 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 4,704 |
+| 2026-12-18 | 4,731 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 21:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:26 | **Froggy41020**: Ghost Bunny (MFR), Skunk (M), Clover Cow (MR), Chihuahua (M), Rotating Periscope, Bee Hive | **lokazorriti**: Frost Phoenix (M), Jeff's Nametag |
-| 21:26 | **qw_bbl**: Turtle (FR) ×2 | **cuentasvacas4**: Fairy Bat Dragon (FR) ×2, Ride-A-Pet Potion |
-| 21:26 | **Akita_Sinko**: Snowy Bear ×14 | **tnna_000**: Gemstone Egg |
-| 21:26 | **plasfreerb**: Frost Dragon (FR), Owl (FR), Giraffe (NFR), Crow (FR), Mermicorn (FR), Fairy Bat Dragon (FR), Werewolf (FR) | **qw_bbl**: Owl (MFR) |
-| 21:26 | **twixyetwix**: Ride-A-Pet Potion | **azucar4574l**: Snow Globe Box ×18 |
-| 21:26 | **diana08759**: Kangaroo (MFR), Munchkin Cat (MFR), Tilcayo | **roblox_user_8676283275**: Winged Tiger (MFR) |
-| 21:26 | **Aphmau_Cool09**: Lion Cub (MFR) | **kitvez**: Hare (MFR), Brown Bear (MFR) |
-| 21:26 | **Lin2a25**: Fairytale Egg ×4 | **SP00KY_K1TTY8**: Alicorn |
-| 21:26 | **AKI10PLAY**: Turtle (FR) | **ask_xelwixc**: Lebkuchilla (M) |
-| 21:26 | **ll_llllpn**: Clover Cow (M) | **Horrible084**: Lebkuchilla ×2 |
-| 21:26 | **qw0wxx_ii**: Snowy Cookie ×2, Snowy Walrus ×2, Snowy Bear ×4, Reindeer Dragon, Paint Sealer | **souIeaterxx**: Ride-A-Pet Potion |
-| 21:26 | **TomatoKetchup1999**: Giant Panda | **bundledbatss**: Siamese Cat (NFR), Cryptid (FR), Ride-A-Pet Potion ×2 |
-| 21:26 | **TomatoKetchup1999**: Hot Doggo, Ride-A-Pet Potion | **mychemgeek**: Hot Doggo (FR) |
-| 21:26 | **The_LoserLover**: Crocodile (FR), Munchkin Cat (N), Ride-A-Pet Potion | **Polina0_queen9**: Goose (FR) |
-| 21:26 | **Bobo_Tsuya**: Dragonfruit Fox, Flower Power Duckling (R) | **apoll1narya**: Fly-A-Pet Potion |
+| 21:30 | **Lady_unicorn3807**: German Shepherd (NR), Burger Bear (N), Nautilus (NR), Maine Coon (NFR), Nightmare Owl (NFR), Dragonfruit Fox, Zombie Wolf, Indian Flying Fox | **sonya_hello1230**: Border Collie (FR) |
+| 21:30 | **jurenemarj**: Reindeer Dragon ×9 | **ariandjjjjjjjjj**: Sushi Penguin |
+| 21:30 | **Milechka_Pilmeshka**: Fly-A-Pet Potion, Ride-A-Pet Potion | **TeezYeez**: Puffin |
+| 21:30 | **Froggy41020**: Capuchin Monkey | **hissouIl**: Snowy Bear ×5 |
+| 21:30 | **payungoreng**: Phoenix (N), Queen Bee (FR), Gargoyle, Snowman (NR), Bunny (NFR), Unicorn, Winged Horse (FR), Winged Horse (R), Cobra (R), Island Tarsier (M), Toxic Kaijunior (NR) | **summerdounut123**: Unicorn (MFR) |
+| 21:30 | **eq_IZZI**: Ride-A-Pet Potion | **Chokolatka1109**: Snow Globe Box ×18 |
+| 21:30 | **pasfn**: Alley Cat | **narcissistic00**: Fly-A-Pet Potion, Maleo Bird (M) ×2 |
+| 21:30 | **Lisalove_398**: Lebkuchilla ×2 | **Masyka2009**: Ride-A-Pet Potion ×2 |
+| 21:30 | **n1qsh**: Toaster Hat, Ride-A-Pet Potion ×2 | **Gmyiluv**: Jellyfish |
+| 21:30 | **Zephyr1930**: Snowy Walrus | **TinyBunnyhere**: Paint Sealer |
+| 21:30 | **Angelbatista_me2**: Sugar Glider (NFR), Meerkat (R) | **iliveinabox27**: Chocolate Chip Bat Dragon (NFR), Werewolf (FR) |
+| 21:30 | **Godzishin030**: Strawberry Hatchlings (R), Ride-A-Pet Potion, Momma Moose | **suricatayjirafa123**: Munchkin Cat |
+| 21:30 | **Samyrai_258**: Kangaroo (FR), Pig (FR), Elephant (R), Ride-A-Pet Potion ×3 | **nice_321o**: Arctic Reindeer (FR) |
+| 21:30 | **summerg6mes**: Alpaca (NFR) | **BlackKitty2010**: Strawberry Hatchlings (NFR), Rainbow Maker, Unicorn Horn, Fly-A-Pet Potion ×2 |
+| 21:30 | **Bushra_Rocket8678**: Ride-A-Pet Potion ×16, Fly-A-Pet Potion, Gemstone Egg | **Nikito4ka_mm2**: Kangaroo (R) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
