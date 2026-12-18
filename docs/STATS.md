@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 13:26 UTC by the scrape workflow._
+_Updated 2026-12-18 13:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 13:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 72,616 | 2026-12-18T13:26 |
-| elve | 38 | 81,852 | 2026-12-18T13:25 |
+| amvgg | 38 | 72,790 | 2026-12-18T13:30 |
+| elve | 38 | 81,871 | 2026-12-18T13:31 |
 
-## AMVGG completed trades: 181,597 total
+## AMVGG completed trades: 181,598 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 2,011 |
+| 2026-12-18 | 2,012 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,6 +39,7 @@ _Updated 2026-12-18 13:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:30 | **EcommonSense**: Diamond Butterfly (FR) | **likecutie23**: Cabbit (FR) |
 | 13:25 | **silvergrillx**: 2022 Birthday Cake | **Babielily1**: Unicorn Horn |
 | 13:25 | **bbunzie2**: Reindeer Dragon ×6 | **1tz_Miki**: Reindeer Dragon (N) |
 | 13:25 | **ugor1985**: Sugar Glider (NFR), Sugar Glider, Siamese Cat | **alimohamd00**: Giant Panda (FR) |
@@ -53,7 +54,6 @@ _Updated 2026-12-18 13:26 UTC by the scrape workflow._
 | 13:21 | **blackycikobombom**: Alpaca (NFR), Groundhog | **ForgetTheNuggets**: Jellyfish (MFR) |
 | 13:21 | **ferminoi7**: Goldhorn, Latte Kitsune | **supersuslik0408**: Ride-A-Pet Potion ×3 |
 | 13:21 | **dian_diW**: Ride-A-Pet Potion, Reindeer Dragon | **ylaaylala**: Ezo Flying Squirrel (M) |
-| 13:21 | **sjskbdbsnsks**: Crow (FR), Strawberry Hatchlings, Brown Bear, Eggnog Dog (MR), Copycat | **Santywut1**: Sakura Spirit (MFR), Cabbit (FR), Cow (FR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
