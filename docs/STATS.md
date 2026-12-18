@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 00:56 UTC by the scrape workflow._
+_Updated 2026-12-18 01:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 00:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 49,031 | 2026-12-18T00:56 |
-| elve | 38 | 54,908 | 2026-12-18T00:55 |
+| amvgg | 38 | 49,211 | 2026-12-18T01:00 |
+| elve | 38 | 54,954 | 2026-12-18T01:01 |
 
-## AMVGG completed trades: 179,749 total
+## AMVGG completed trades: 179,760 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 163 |
+| 2026-12-18 | 174 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 00:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:00 | **Pm_makenle**: Reindeer Dragon (MR) | **cworspii**: Kitty Bat (MFR) |
+| 01:00 | **lo0vyyu**: Crystal Egg ×18 | **Desired_Nightmare**: Ride-A-Pet Potion |
+| 01:00 | **trulyheartfelt**: Munchkin Cat (NFR), Axolotl (NR) | **Tricey1w**: Cow (FR) |
+| 01:00 | **is_Hector**: Alicorn | **Jansel1500**: Retired Egg ×4 |
+| 01:00 | **EthanNovaZoom2024**: Kangaroo (FR) | **1XxtHeRaMeNxX1**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×2 |
+| 01:00 | **Ventral_ll**: Copycat, Spring Bunny Hood, Pancake Stack ×3, Spring Bunny Nose, Spring Bunny Feet | **Kekemin11**: Unicorn Horn |
+| 01:00 | **active_sk08**: Fallow Deer (MFR), Lion Cub (FR), Santa Hat, Goth Shoes, Spring Bunny Feet | **sleepy_s0ren**: Hot Doggo (NFR) |
+| 01:00 | **C0xrbin**: Shark Puppy (R) | **Dababychip**: Candy Hare ×3, Leopard Cat (M), Pupcicle |
+| 01:00 | **willmadippen_1389**: Crystal Egg ×18 | **Desired_Nightmare**: Ride-A-Pet Potion |
+| 01:00 | **098kenju**: Maine Coon (MR), Halloween Black Mummy Cat (MR), Pink Dog (MFR), Blue Cat (MFR), Irish Setter (MFR) | **clarisse_tubeuse**: Strawberry Hatchlings (FR) |
+| 01:00 | **Eclipzzd**: Kangaroo (NFR) | **AsianIceCold**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
 | 00:56 | **Elwanizk**: Giant Panda (FR), Ride-A-Pet Potion ×6, Pet Handler Pro Certificate | **Toad_jadon**: Parrot (FR) |
 | 00:56 | **dreampuppy8160**: Frosty Glow Mega Neon Paint, Halloween Slime Mega Neon Paint | **Styliferouss**: Broken Egg |
 | 00:56 | **prettylittlesnowfox**: Ice Cube (M), English Sheepdog (NFR), Ride-A-Pet Potion ×2 | **Iuvvlilyalt**: Reindeer Dragon (M) ×2 |
 | 00:56 | **OliviaOmega58**: Jellyfish, Groundhog | **Slay_47573**: Border Collie |
-| 00:56 | **do0m3d_blo0d**: Arctic Reindeer (NFR), Cabbit (R), Unicorn Horn | **playpretend2**: Siamese Cat (MFR) |
-| 00:56 | **ITS_MiaGamesYT**: Candyfloss Mega Neon Paint | **90dlp**: Hooray Pink Mega Neon Paint |
-| 00:56 | **ITS_MiaGamesYT**: Golden Jaguar | **Getmeout_hai**: Borhyaena Gigantica (N) |
-| 00:56 | **ju970jals**: Reindeer Dragon ×7 | **ITS_MiaGamesYT**: Golden Hummingbird |
-| 00:56 | **Robillionnaire**: Diamond Butterfly (NFR), Moonlight Moth (MR), Wood Pigeon, Ice Cream Hermit Crab, Leopard Shark, Nessie | **Tates1ush**: Rainbow Maker ×2 |
-| 00:56 | **Sugarfly502**: Lion Cub (MFR) | **Abaddon_Kisser666**: Mermicorn (NFR), 2022 Birthday Cake |
-| 00:56 | **unicornrain13_3**: Reindeer Dragon ×18 | **polesoneroDM**: Fly-A-Pet Potion |
-| 00:56 | **sleepylammi**: Kid Goat (MR), Chihuahua (M), Tan Chow-Chow (MR), Cattuccino (M) | **w1shingw3llI**: 2022 Birthday Party Horn |
-| 00:56 | **deftomiauu**: Cow (FR), Spring Bunny Hood, Husky | **Flutterieshyy**: Cabbit (FR) |
-| 00:56 | **stayter213**: Frost Dragon Collar, Frost Dragon Backpack, Frost Dragon Headband | **MamaB131622**: Crow (FR) |
-| 00:56 | **rostyslavpro666**: Reindeer Dragon ×11 | **Alexandra_22446**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
