@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-18 01:26 UTC by the scrape workflow._
+_Updated 2026-12-18 01:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 56 | 2026-11-11T1036Z | 2026-12-17T0231Z |
+| elve | 57 | 2026-11-11T1036Z | 2026-12-18T0130Z |
 | amvgg | 148 | 2026-11-11T1036Z | 2026-12-17T1731Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 50,176 | 2026-12-18T01:26 |
-| elve | 38 | 56,161 | 2026-12-18T01:25 |
+| amvgg | 38 | 50,353 | 2026-12-18T01:30 |
+| elve | 38 | 56,185 | 2026-12-18T01:30 |
 
-## AMVGG completed trades: 179,829 total
+## AMVGG completed trades: 179,833 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 243 |
+| 2026-12-18 | 247 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,6 +39,10 @@ _Updated 2026-12-18 01:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:30 | **inlovewithyxuu**: Hedgehog (NFR), African Wild Dog (FR), Alpaca (NFR), Brown Bear (MFR), Siamese Cat (FR), Harp Seal (MFR), Rainbow Maker, Angel Wings, Halo, 2022 Birthday Party Hat, Red Dutch Guinea Pig (N), Tiny Wings, Unicorn Horn | **Hasannaveed2**: Giraffe (NFR) |
+| 01:30 | **BruisingSky**: Jester Dragon (MFR), Flash Weasel (MFR), Haetyphoon (MFR), Bush Elephant (MFR), Count Slothula (MFR) | **adoptmegolden93**: Strawberry Shortcake Bat Dragon (MFR) |
+| 01:30 | **Robloxiana_xxx2011**: Evil Unicorn (FR), Ezo Flying Squirrel (MFR) | **GrindAccount_N1**: Vampire Dragon (MFR) |
+| 01:30 | **annoying9310**: Wild Boar (M), Unicorn Horn | **hiiiloveuallsomuhv**: Strawberry Shortcake Bat Dragon (FR) |
 | 01:26 | **Pickleprincess1997**: Gemstone Egg | **luzisdeath**: Reindeer Dragon ×4 |
 | 01:26 | **River7812017**: Rain Cloud Hat | **PrincessArellia**: Ride-A-Pet Potion ×15 |
 | 01:26 | **0MGXALIS**: Yeti (MFR) | **cazzy123abc**: Nautilus (MFR), Yellow Taxi Cab, Millionaire Mansion, Yellow Instant Camera, Pink Instant Camera, Blue Butterfly Wings |
@@ -50,30 +54,26 @@ _Updated 2026-12-18 01:26 UTC by the scrape workflow._
 | 01:26 | **smhalann**: Giant Panda (NFR), Cabbit (R), Siamese Cat (MFR), Unicorn Horn | **candy11246**: Cryptid (MFR) |
 | 01:26 | **cannotaffordme**: Turtle (NFR), Frost Fury (FR) | **weshle008**: Giraffe Backpack |
 | 01:26 | **GhostFusion70965**: Crystal Egg ×18 | **cornogeeiii**: Ride-A-Pet Potion |
-| 01:26 | **IWishMeMell**: Aurora Fox (MFR), Balloon Unicorn (FR), Rain Cloud Hat | **Renatakawaiionichan**: Strawberry Tortle (MFR) |
-| 01:26 | **VNMP1R4**: Cryptid (MFR) ×2, Mini Pig (N), Cow, Strawberry Hatchlings (N), Tortoiseshell Guinea Pig, Frost Dragon Headband | **terrylonsoyjerry**: Bat Dragon (NFR) |
-| 01:26 | **Rin_It0sh1DM**: Elephant (FR) | **I1ous**: Unicorn (MFR), Spring Bunny Feet, Ride-A-Pet Potion ×2 |
-| 01:26 | **is_Hector**: Ride-A-Pet Potion, Fly-A-Pet Potion | **Misty_0919**: Ballet Swan |
 
-## Elvebredd value changes: 65,485 since 2023-09-16
+## Elvebredd value changes: 65,631 since 2023-09-16
 
 | When (UTC) | Item | Variant | Old | New |
 |---|---|---|---|---|
-| 2026-12-16 03:18 | Frost Dragon Headband | default no potion | 67 | 50 |
-| 2026-12-16 03:18 | Frost Dragon Collar | default no potion | 100 | 77 |
-| 2026-12-16 03:18 | Frost Dragon Backpack | default no potion | 130 | 110 |
-| 2026-12-16 03:18 | Reindeer Dragon | mega fly ride | 11.7 | 7.75 |
-| 2026-12-16 03:18 | Reindeer Dragon | neon fly ride | 3 | 2 |
-| 2026-12-16 03:18 | Reindeer Dragon | default no potion | 0.4 | 0.2 |
-| 2026-12-16 03:18 | Ezo Flying Squirrel | mega fly ride | 4.25 | 3 |
-| 2026-12-16 03:18 | Ezo Flying Squirrel | neon fly ride | 1.15 | 0.9 |
-| 2026-12-16 03:18 | Ezo Flying Squirrel | default no potion | 0.08 | 0.06 |
-| 2026-12-16 03:18 | Strawberry Hatchlings | mega fly ride | 198 | 190 |
-| 2026-12-16 03:18 | Strawberry Hatchlings | neon fly ride | 48 | 46 |
-| 2026-12-16 03:18 | Ballet Swan | mega fly ride | 86 | 82 |
-| 2026-12-16 03:18 | Ballet Swan | neon fly ride | 21 | 20 |
-| 2026-12-16 03:18 | Ballet Swan | default no potion | 4.5 | 4.25 |
-| 2026-12-16 03:18 | Gumball Caterpillar | mega fly ride | 4.5 | 4.25 |
+| 2026-12-18 00:35 | Frost Dragon Headband | default no potion | 45 | 40 |
+| 2026-12-18 00:35 | Frost Dragon Collar | default no potion | 68 | 60 |
+| 2026-12-18 00:35 | Frost Dragon Backpack | default no potion | 98 | 88 |
+| 2026-12-18 00:35 | Reindeer Dragon | mega fly ride | 7.75 | 7 |
+| 2026-12-18 00:35 | Reindeer Dragon | neon fly ride | 2 | 1.9 |
+| 2026-12-18 00:35 | Reindeer Dragon | default no potion | 0.2 | 0.18 |
+| 2026-12-18 00:35 | Gemstone Egg | default no potion | 0.55 | 0.5 |
+| 2026-12-18 00:35 | Amethyst Penguin | mega fly ride | 1720 | 1680 |
+| 2026-12-18 00:35 | Amethyst Penguin | neon fly ride | 425 | 410 |
+| 2026-12-18 00:35 | Amethyst Penguin | default fly ride | 105 | 101 |
+| 2026-12-18 00:35 | Ballet Swan | mega fly ride | 78 | 74 |
+| 2026-12-18 00:35 | Ballet Swan | neon fly ride | 19 | 18 |
+| 2026-12-18 00:35 | Ballet Swan | default no potion | 4 | 3.75 |
+| 2026-12-18 00:35 | Panda Cap | default no potion | 1600 | 1800 |
+| 2026-12-18 00:35 | Wrapped Doll | default no potion | 0.8 | 0.7 |
 
 ## AMVGG value changes: 9,348 since 2026-06-02
 
