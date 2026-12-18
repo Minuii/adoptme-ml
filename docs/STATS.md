@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 21:01 UTC by the scrape workflow._
+_Updated 2026-12-18 21:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 21:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 89,149 | 2026-12-18T21:01 |
-| elve | 38 | 99,871 | 2026-12-18T21:01 |
+| amvgg | 38 | 89,549 | 2026-12-18T21:11 |
+| elve | 38 | 100,401 | 2026-12-18T21:10 |
 
-## AMVGG completed trades: 184,157 total
+## AMVGG completed trades: 184,201 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 4,571 |
+| 2026-12-18 | 4,615 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 21:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:01 | **Lingling111206**: Brown Bear (MFR), Hare (MFR), Lamb (MFR) | **kitvez**: Fallow Deer (MFR), Christmas Pudding Pup (MFR), Snowshoe Hare (M) |
-| 21:01 | **Manggo_Pie40**: Sushi Penguin ×6 | **hails2780**: Fly-A-Pet Potion ×3 |
-| 21:01 | **Manggo_Pie40**: Sushi Penguin ×8 | **Angela019291**: Fly-A-Pet Potion ×4 |
-| 21:01 | **lilli1_wo**: Snowy Fox | **ItssMeBrookie**: Ride-A-Pet Potion |
-| 21:01 | **MatiXD12306**: Sugar Glider (FR), Candyfloss Chick (FR), Flamingo (FR), Candyfloss Chick, Albino Monkey (R), Bush Elephant (R), Black-Chested Pheasant (FR), Goat (R) | **jetedispas212**: Balloon Unicorn (FR) |
-| 21:01 | **tatabentevi**: Dango Penguins | **azucar4574l**: Snow Globe Box ×18 |
-| 21:01 | **jurenemarj**: Reindeer Dragon ×10 | **chwrryel1h**: Dragonfruit Fox |
-| 21:01 | **maetilfs**: African Wild Dog (FR), Copycat (NFR), DJ Snooze (MFR) | **Rarajajarara**: Giant Panda (FR) |
-| 21:01 | **souIeaterxx**: Ride-A-Pet Potion | **YasmelyRD**: Snowy Walrus ×13 |
-| 21:01 | **azucar4574l**: Snow Globe Box ×18 | **olya_lol5756**: Lebkuchilla |
-| 21:01 | **meowmeow15419**: Hedgehog (FR), Fly-A-Pet Potion, Blue Butterfly (N) | **EvilYozy**: Cabbit (R), Sugar Glider (FR) |
-| 21:01 | **peppeRBXx**: Ride-A-Pet Potion | **darrriisss**: Snow Globe Box ×5 |
-| 21:01 | **AKI10PLAY**: Turtle (FR) | **Cocoplayzyt012**: Lebkuchilla (M) |
-| 21:01 | **hensij3n**: Pig (NFR) | **Kosmzjud**: Candyfloss Chick (FR) |
-| 21:01 | **phisho7is**: Snowy Walrus ×9, Snowy Bear ×9 | **Crystals1127**: Lebkuchilla |
+| 21:11 | **wolfish53**: Gingerbread Friend ×18 | **1ly_berries**: Ride-A-Pet Potion |
+| 21:11 | **arik_135**: Ride-A-Pet Potion | **1ly_berries**: Dragonfruit Fox |
+| 21:11 | **Bushra_Rocket8678**: Retired Egg ×18 | **HappyBrenda44**: Mermaid Splash Mega Neon Paint |
+| 21:11 | **Lolxdbraez**: Grim Dragon (FR), Blue Dog (FR) | **ZnottxSam**: Frost Dragon Headband |
+| 21:11 | **DreamWalker_47**: Pupcicle (N) | **jesus_yt299**: Snowy Cookie, Snowy Walrus ×3, Snowy Bear (N), Snowy Bear ×2 |
+| 21:11 | **coolsers28**: Candicorn (MFR), Honey Badger (MFR), Fly-A-Pet Potion | **rastafarismo10**: Strawberry Tortle (MFR) |
+| 21:11 | **geloyy1107**: Wood Pigeon ×2, Tree Kangaroo, Chihuahua ×5 | **ii_xcupid**: Unicorn (NFR) |
+| 21:11 | **6sugarpawz6**: Mrs. Whiskerpips (MFR), Snow Monkey ×2 | **dezirese**: Lion Cub (R) |
+| 21:11 | **ashsprda**: Siamese Cat | **LilyLOLMaster1211**: Fairy Bat Dragon (FR) |
+| 21:11 | **Elpepeexd2134**: Fly-A-Pet Potion | **dezirese**: Easter Bunny (M) |
+| 21:11 | **azucar4574l**: Lebkuchilla | **varmitrof**: Ride-A-Pet Potion |
+| 21:11 | **jurenemarj**: Reindeer Dragon ×18 | **BR4Y4N1027**: Fly-A-Pet Potion |
+| 21:11 | **Andres_agent**: Dango Penguins | **Dinkarrt**: Ride-A-Pet Potion |
+| 21:11 | **Ranitaisback**: Snowy Fox | **ju970jals**: Ride-A-Pet Potion |
+| 21:11 | **qwerty1234566543217**: Candicorn (R) | **okt_24102011**: Pet Handler Pro Certificate ×3, Ride-A-Pet Potion ×8, Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
