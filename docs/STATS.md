@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 23:26 UTC by the scrape workflow._
+_Updated 2026-12-18 23:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 23:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 94,743 | 2026-12-18T23:25 |
-| elve | 38 | 106,184 | 2026-12-18T23:25 |
+| amvgg | 38 | 94,915 | 2026-12-18T23:30 |
+| elve | 38 | 106,206 | 2026-12-18T23:30 |
 
-## AMVGG completed trades: 184,860 total
+## AMVGG completed trades: 184,863 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 5,274 |
+| 2026-12-18 | 5,277 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,6 +39,9 @@ _Updated 2026-12-18 23:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:30 | **Robloxiana_xxx2011**: Snowy Walrus (MFR) | **Nikusic_555**: Ride-A-Pet Potion ×3 |
+| 23:30 | **LLLLLL1283**: Turtle (FR), Lion (R) | **2011vidar123**: Strawberry Shortcake Bat Dragon (FR) |
+| 23:30 | **Diego9898_0**: Ride-A-Pet Potion | **jujuloveunicorne**: Snow Globe Box ×17 |
 | 23:26 | **Vitalina2384**: Fly-A-Pet Potion | **ZaharShilov**: Gingerbread Friend (M) |
 | 23:26 | **Robloxiana_xxx2011**: Jester Dragon (FR) | **Yumi_Rose8**: Ride-A-Pet Potion ×4 |
 | 23:26 | **CandyBear373**: Candyfloss Chick (NR), Halo, Angel Wings ×2, 2022 Birthday Party Hat ×2, Unicorn Horn, 2022 Birthday Cupcake Shoes ×2, 2022 Birthday Party Horn, Ice Cream Cone Hat | **imnot1nl0ve**: Candyfloss Chick (MFR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-18 23:26 UTC by the scrape workflow._
 | 23:26 | **TheAverageNoob_101**: Fly-A-Pet Potion ×3 | **Corasils**: Ride-A-Pet Potion ×5 |
 | 23:26 | **p4sttt**: Snow Globe Box ×12, Gemstone Egg | **Corsect**: Ride-A-Pet Potion |
 | 23:26 | **15kjulqq**: Cheetah (MFR), Corn Doggo (MFR), Ride-A-Pet Potion | **Corsect**: Rainbow Maker |
-| 23:26 | **santii_css**: Royal Mistletroll (MFR), Bauble Buddies (MR) | **Corsect**: Black-Chested Pheasant (MFR) |
-| 23:26 | **Amvvgg1day**: Golden Bone | **rikialt_1234**: Griffin |
-| 23:26 | **d3lvq**: Cow (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Copyology**: Cabbit (R) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
