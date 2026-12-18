@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-18 16:26 UTC by the scrape workflow._
+_Updated 2026-12-18 16:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 57 | 2026-11-11T1036Z | 2026-12-18T0130Z |
-| amvgg | 149 | 2026-11-11T1036Z | 2026-12-18T1531Z |
+| amvgg | 150 | 2026-11-11T1036Z | 2026-12-18T1631Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 78,655 | 2026-12-18T16:26 |
-| elve | 38 | 89,012 | 2026-12-18T16:25 |
+| amvgg | 38 | 78,834 | 2026-12-18T16:31 |
+| elve | 38 | 89,046 | 2026-12-18T16:31 |
 
-## AMVGG completed trades: 182,324 total
+## AMVGG completed trades: 182,353 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 2,738 |
+| 2026-12-18 | 2,767 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 16:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:26 | **4mihka24**: Tilcayo (R) | **zliweili**: Arctic Fox, Fly-A-Pet Potion, Pet Handler Pro Certificate |
-| 16:26 | **SkaterPlayzQueen2016**: Cryptid (R), White Sand Dollar (MFR), Fly-A-Pet Potion, 2022 Birthday 5 Badge | **lauraxo_267**: Munchkin Cat (MFR), German Shepherd (MFR), Royal Palace Spaniel (MFR), Snowshoe Hare (MFR), Santa Hat, Elf Hat, Bewitched Hat, Teddy Bear Friend (N) ×2, Pom Pom Lemming (N) |
-| 16:26 | **qzeifnx_1**: Kiwi Kiwi (N) | **kltynsmm**: Ride-A-Pet Potion |
-| 16:26 | **Aaronidk1235**: Shark Puppy, Reindeer Dragon (N) | **kokoliam17**: Frost Unicorn (FR) |
-| 16:26 | **lluevex**: Jellyfish (N) | **LunaLoveRoblox212**: Kangaroo (FR), Bunny Swirl (MFR), Ride-A-Pet Potion, Elf Hat |
-| 16:26 | **Cinzsins**: Giant Panda (NFR), Kangaroo (MFR) | **diana08759**: African Wild Dog (NFR), Cow (MFR) |
-| 16:26 | **XAxelX88**: Peppermint Penguin (NFR), Strawberry Hatchlings ×3, Sweetheart Rat (MR) | **pinky_96702**: Mechapup (MFR) |
-| 16:26 | **GreenIguanaNeon**: Strawberry Hatchlings (NFR) | **Unknown_em123**: Goose (FR), Unicorn Horn, Fly-A-Pet Potion |
-| 16:26 | **iam_moon12**: Turtle (FR), Arctic Fox, Polar Bear (F), Ride-A-Pet Potion ×3 | **buenosdiaselvebredd**: Cabbit (FR) |
-| 16:26 | **Thomatheus12**: Arctic Fox (FR) ×3, Fly-A-Pet Potion ×3, Toy Poodle | **buenosdiaselvebredd**: Cow (FR) |
-| 16:26 | **Jackiecg7**: Owl (FR), Cryptid (FR), Candicorn (NFR), Unicorn Horn, 2022 Birthday Confetti Cannon | **astridhorizon**: Cabbit (MFR) |
-| 16:26 | **Valopraa01**: Fly-A-Pet Potion | **snuppiduppi123**: Cerberus (FR) |
-| 16:26 | **cookieuxblox**: Strawberry Tortle (R), Strawberry Penguin, Ride-A-Pet Potion | **swederat**: Kangaroo (FR) |
-| 16:26 | **salememitskiano**: Puptune (MR), Hamster (MFR), Matcha Cat, Latte Kitsune, Bunny Swirl (NR), Spring Bunny Hood, Cotton Candy Hat | **magicaldoctors**: Siamese Cat |
-| 16:26 | **polya3825**: Kangaroo (R), Rose Dragon (R), Aestus (R) | **eunices16**: Siamese Cat (FR) |
+| 16:31 | **Aversa2012**: Goose (FR), Alpaca (FR) | **teroumisu**: Cow (NFR), Pig (R), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 16:31 | **verazzx700**: Frog (R), Choco Penguin, Chihuahua, Praying Mantis | **imapuddinglover**: Ride-A-Pet Potion |
+| 16:31 | **Sukuna_14330**: Maleo Bird (M) ×2 | **narcissistic00**: Scorching Kaijunior (R) |
+| 16:31 | **grxyacxrns**: Haetae | **Um_HelloImAperson**: Cow (FR), Border Collie (NFR), Tiny Wings, Fly-A-Pet Potion, Giant Anteater |
+| 16:31 | **chapa4ka579**: St Bernard ×8 | **Kvetka198**: Ride-A-Pet Potion ×2 |
+| 16:31 | **luvyerh**: Cow (FR) | **vivalavida_syhek**: Elephant (FR), Crocodile (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 16:31 | **Cherryblossom_01580**: Strawberry Hatchlings (NFR) | **BaconxPoorll**: Cow (FR) |
+| 16:31 | **Elmasinsano_392**: Choco Penguin (N), Tanuki | **Kvetka198**: Ride-A-Pet Potion |
+| 16:31 | **guiltygrief**: Frost Fury (NFR), Gingerbread Reindeer (MR), Skelicorn (M), Pupcake (MR) | **Aodpwsnwo**: Kangaroo (FR) |
+| 16:31 | **awhxisabeIIa**: Great Pyrenees (N) | **ellapto**: Spring Bunny Nose |
+| 16:31 | **bermido80**: Pet Handler Pro Certificate | **x1tzNaex**: Ride-A-Pet Potion ×2 |
+| 16:31 | **000_0IINIC0**: Shark Puppy (FR), Cherry-On-Top | **Aversa2012**: Cabbit (FR) |
+| 16:31 | **Hasiiiiiiiiiiiii**: Arctic Fox | **Ackosender**: Fly-A-Pet Potion ×4 |
+| 16:31 | **vladmir175**: Dango Penguins, Catte | **rasediva**: Fly-A-Pet Potion |
+| 16:31 | **LOS_GARZA1**: Arctic Reindeer (FR) | **Tiktak839**: Cabbit (FR), Pig |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
