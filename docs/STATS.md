@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 06:26 UTC by the scrape workflow._
+_Updated 2026-12-18 06:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 06:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 59,813 | 2026-12-18T06:26 |
-| elve | 38 | 67,402 | 2026-12-18T06:25 |
+| amvgg | 38 | 59,980 | 2026-12-18T06:31 |
+| elve | 38 | 67,420 | 2026-12-18T06:31 |
 
-## AMVGG completed trades: 180,533 total
+## AMVGG completed trades: 180,539 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 947 |
+| 2026-12-18 | 953 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,6 +39,12 @@ _Updated 2026-12-18 06:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:31 | **Zaraza_Kahtan1**: Jacobin Pigeon (M) ×2 | **XcommandoPH**: Ride-A-Pet Potion |
+| 06:31 | **qwo0wer1**: Fly-A-Pet Potion ×4, Bready Necklace | **Vc_shiho**: Castle Hermit Crab (MR) |
+| 06:31 | **NiKA_356229**: Stray Cat Dragon (N) ×2 | **XcommandoPH**: Ride-A-Pet Potion |
+| 06:31 | **Mashka02015**: Purrowl (N), Glyptodon Ducky (M) | **XcommandoPH**: Ride-A-Pet Potion |
+| 06:31 | **irisjgh6**: Royal Mistletroll (R), Sugar Axolotl (FR), Ride-A-Pet Potion ×2 | **Marvel_istheb3st**: Kangaroo (FR) |
+| 06:31 | **l0v3y0u_o**: Chocolate Dutch Guinea Pig, Jiggly Jerboa (M), Ratatoskr (R) | **XzStarry4AKnightpAGh**: Reindeer Dragon ×16 |
 | 06:26 | **pawddiing**: Spring Bunny Nose | **sjskbdbsnsks**: Reindeer Dragon ×18 |
 | 06:26 | **Gjhkgjhhfjhkjgl**: Fly-A-Pet Potion | **assapickle**: Shoebill (M), Binturong, Fennec Fox (M) |
 | 06:26 | **Mrs_No0bss**: Strawberry Shortcake Bat Dragon (MFR), Unicorn Horn | **c_ischeese**: Chocolate Chip Bat Dragon (MFR) |
@@ -48,12 +54,6 @@ _Updated 2026-12-18 06:26 UTC by the scrape workflow._
 | 06:26 | **Lielaltx**: Burning Bunny (NR) | **adorable_rhian**: Pom Pom Lemming (M) |
 | 06:26 | **Panchielgordi101**: Corn Doggo | **xxRIC_KIYxx**: Fly-A-Pet Potion |
 | 06:26 | **Bubblegumstarzzz**: Ride-A-Pet Potion | **lqvesbryles**: Ancient Dragon ×3, Alicorn ×3, Diamond Dragon ×3, Purrowl |
-| 06:26 | **fernanda_ssq**: Amethyst Penguin | **Lilorangeapple1**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
-| 06:21 | **Hmhmcyjcgn**: Aurora Fox (MFR), Fairy Bat Dragon (NFR), Nutcracker Squirrel (M), Pro Ghost Blaster | **yeetimaheadout7**: Peppermint Penguin (NFR), Unicorn Horn |
-| 06:21 | **ccdbgt1**: Ride-A-Pet Potion | **Chicken_Drumsticksss**: Dango Penguins |
-| 06:21 | **fashiongirl_2013**: Haetyphoon ×12 | **Sacredkira7934**: Flash Weasel ×12 |
-| 06:21 | **Deamh_1**: Candicorn (NR) | **Dontrymeomm**: Candicorn, Kangaroo (FR), Fly-A-Pet Potion ×2 |
-| 06:21 | **vanillybunni**: Hare (MFR), Ghost Bunny (MFR), Bunny Swirl (M), White Choccybunny (M) | **Lilly_Happy3006**: Munchkin Cat (MR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
