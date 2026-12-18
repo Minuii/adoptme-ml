@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 01:31 UTC by the scrape workflow._
+_Updated 2026-12-18 01:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 01:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 50,353 | 2026-12-18T01:30 |
-| elve | 38 | 56,185 | 2026-12-18T01:30 |
+| amvgg | 38 | 50,709 | 2026-12-18T01:40 |
+| elve | 38 | 56,830 | 2026-12-18T01:40 |
 
-## AMVGG completed trades: 179,833 total
+## AMVGG completed trades: 179,853 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 247 |
+| 2026-12-18 | 267 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 01:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:30 | **inlovewithyxuu**: Hedgehog (NFR), African Wild Dog (FR), Alpaca (NFR), Brown Bear (MFR), Siamese Cat (FR), Harp Seal (MFR), Rainbow Maker, Angel Wings, Halo, 2022 Birthday Party Hat, Red Dutch Guinea Pig (N), Tiny Wings, Unicorn Horn | **Hasannaveed2**: Giraffe (NFR) |
-| 01:30 | **BruisingSky**: Jester Dragon (MFR), Flash Weasel (MFR), Haetyphoon (MFR), Bush Elephant (MFR), Count Slothula (MFR) | **adoptmegolden93**: Strawberry Shortcake Bat Dragon (MFR) |
-| 01:30 | **Robloxiana_xxx2011**: Evil Unicorn (FR), Ezo Flying Squirrel (MFR) | **GrindAccount_N1**: Vampire Dragon (MFR) |
-| 01:30 | **annoying9310**: Wild Boar (M), Unicorn Horn | **hiiiloveuallsomuhv**: Strawberry Shortcake Bat Dragon (FR) |
-| 01:26 | **Pickleprincess1997**: Gemstone Egg | **luzisdeath**: Reindeer Dragon ×4 |
-| 01:26 | **River7812017**: Rain Cloud Hat | **PrincessArellia**: Ride-A-Pet Potion ×15 |
-| 01:26 | **0MGXALIS**: Yeti (MFR) | **cazzy123abc**: Nautilus (MFR), Yellow Taxi Cab, Millionaire Mansion, Yellow Instant Camera, Pink Instant Camera, Blue Butterfly Wings |
-| 01:26 | **y_fluttershy**: Kangaroo (FR) ×2, Elephant (R), Turkey (FR), Back Taco | **Jaydengu0101**: Dalmatian (FR) |
-| 01:26 | **sleepwily**: Strawberry Hatchlings | **Goodbyes26**: Dango Penguins ×6, Pet Handler Pro Certificate |
-| 01:26 | **sofia_xdxdxd**: Starfish (N), Orca (N), Ginger Cat (N), Reindeer Dragon, Lemonade Stand | **TreintaFleur**: Ride-A-Pet Potion |
-| 01:26 | **Powerpopo1234**: Pet Handler Pro Certificate | **gabzztqT**: Latte Kitsune |
-| 01:26 | **adoptmeadd9ct**: Goat (MFR), Spring Bunny Hood | **Abaddon_Kisser666**: Lion Cub (MFR) |
-| 01:26 | **smhalann**: Giant Panda (NFR), Cabbit (R), Siamese Cat (MFR), Unicorn Horn | **candy11246**: Cryptid (MFR) |
-| 01:26 | **cannotaffordme**: Turtle (NFR), Frost Fury (FR) | **weshle008**: Giraffe Backpack |
-| 01:26 | **GhostFusion70965**: Crystal Egg ×18 | **cornogeeiii**: Ride-A-Pet Potion |
+| 01:40 | **tarrace_house**: Mighty Haetyphoon Animated Sticker | **Jansel1500**: Ezo Flying Squirrel ×12 |
+| 01:40 | **LunaLoveRoblox212**: Gumball Caterpillar (MFR) | **24kCrystxI**: Ride-A-Pet Potion ×4 |
+| 01:40 | **kecoze**: Shadow Dragon (FR) | **ydocnikra**: Owl (FR) ×2, Crow (FR) |
+| 01:40 | **reivcxza**: Rain Boots, Hopbop (M), Burger Boots, Halloween Black Axe Guitar Accessory | **jace_jones3392**: Spring Bunny Hood |
+| 01:40 | **zxl0106**: Chocolate Chip Bat Dragon (FR) | **vskaltz**: Reindeer Dragon (M) ×9 |
+| 01:40 | **Manggo_Pie40**: Reindeer Dragon ×3 | **RoseGold_101010**: Sushi Penguin |
+| 01:40 | **Toshhmia9_9**: Ride-A-Pet Potion | **Manggo_Pie40**: Dragonfruit Fox |
+| 01:40 | **dian_diW**: Ride-A-Pet Potion ×3 | **Manggo_Pie40**: Dragonfruit Fox ×3 |
+| 01:40 | **El_black2020**: Reindeer Dragon ×18 | **user183847274**: Fly-A-Pet Potion |
+| 01:35 | **llivingdreamz**: Strawberry Hatchlings (NFR) | **Berrilicus**: Frost Dragon Headband |
+| 01:35 | **SierraPlayzADM**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6 | **alyssachin2008**: Caterpillar |
+| 01:35 | **Heartsformerta**: Strawberry Shortcake Bat Dragon (FR) | **lauraxo_267**: Water Rabbit (MFR), Moon Rabbit (MFR), Reindeer Dragon (MFR) |
+| 01:35 | **Nomnumscake**: Retired Egg ×5 | **pearlssslovesyousss**: Ezo Flying Squirrel ×2 |
+| 01:35 | **user183847274**: Arctic Reindeer (NFR), Turtle (FR), Turtle (R) ×2, Ezo Flying Squirrel (MR) | **CuzImMrsDNA1**: Parrot (FR) |
+| 01:35 | **River7812017**: Copycat (N) | **Allyanaph124**: Ride-A-Pet Potion ×17, Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
