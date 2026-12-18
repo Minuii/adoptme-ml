@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 02:11 UTC by the scrape workflow._
+_Updated 2026-12-18 02:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 02:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 51,710 | 2026-12-18T02:11 |
-| elve | 38 | 57,910 | 2026-12-18T02:10 |
+| amvgg | 38 | 51,884 | 2026-12-18T02:15 |
+| elve | 38 | 57,955 | 2026-12-18T02:16 |
 
-## AMVGG completed trades: 179,917 total
+## AMVGG completed trades: 179,925 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 331 |
+| 2026-12-18 | 339 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,6 +39,14 @@ _Updated 2026-12-18 02:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:15 | **Headless_143**: Ballet Swan (MFR) | **Meown_ii**: Flamingo (NFR) |
+| 02:15 | **RandomPersonx626x**: Cryptid (FR), Canadian Goose (MFR) | **YAJAIRA289**: Chocolate Chip Bat Dragon (NFR) |
+| 02:15 | **TheoneandonlyZ3E**: Snowshoe Hare (M) | **prettylittlesnowfox**: Ride-A-Pet Potion ×2 |
+| 02:15 | **acciomass**: Reindeer Dragon ×12 | **xX1Kur0mi1Xx**: Ride-A-Pet Potion |
+| 02:15 | **Deamh_1**: Albino Monkey ×5 | **Boypizza132**: Jester Dragon (NR), Munchkin Cat (R), Winged Tiger (FR), Pig (R), Ice Cream Hermit Crab (N), Fallow Deer (FR), Spring Bunny Hood, Cute-A-Cabra (M), Arctic Dusk Dragon (R), Propeller Hat, Swan (FR), Spring Bunny Feet, Bready Necklace |
+| 02:15 | **infrxmniiq**: Alpaca (NFR) | **KinaToons**: Wood Pigeon (MFR), Unicorn Horn, German Shepherd (MR), French Bulldog (MR), Binturong (MFR) |
+| 02:15 | **kcthleenn**: Bloodhound (N), Alicorn, Diamond Mahi Mahi, Golden Unicorn, Purrowl | **tigersx_o**: Ride-A-Pet Potion |
+| 02:15 | **wenday2212**: Jellyfish (N) | **Loveflowers871**: Giant Anteater (NFR) |
 | 02:06 | **MiaxLia_preppy**: Pom Pom Lemming (M), Snowshoe Hare (M) | **Imt0uchu**: Reindeer Dragon (M) |
 | 02:06 | **Matthewbl09**: Flaming Zebra, Scarecrow Crow, Magpie, River Otter, King Penguin, Cheesecake Hat, Founder's Crown, Rubber Ducky (M) | **mamut_524**: Gemstone Egg, Thunderfisher, Binturong, Bunny Ear Tiara, Kangaroo Stroller, Electric Hornet |
 | 02:06 | **cannotaffordme**: Candicorn | **lilmlp**: Rain Cloud Hat |
@@ -46,14 +54,6 @@ _Updated 2026-12-18 02:11 UTC by the scrape workflow._
 | 02:06 | **XxNikollxX5**: Ice Cream Cone Hat | **dquispe1984**: Spring Bunny Hood, Spring Bunny Feet |
 | 02:06 | **Chickengirl_5234**: Happy Duckling (M), Toasty Red Panda (MR), Groundhog | **DNF_17**: Unicorn Horn |
 | 02:06 | **ItsPyroAt55Too**: Giant Panda (FR), Fairy Bat Dragon (NFR), Candicorn (NFR), Kangaroo (FR), Hedgehog (FR) | **Dawnavae**: Frost Dragon (FR), Munchkin Cat (MFR) |
-| 02:06 | **Swilure**: Electric Hornet (M) ×3, Starfish (MR) | **akusayang275**: Fly-A-Pet Potion ×2 |
-| 02:06 | **River7812017**: Elephant (FR) | **fenekitfixismymain**: Ride-A-Pet Potion ×17 |
-| 02:06 | **ciqsaftersx**: Cryptid (FR), Goose (FR) | **Pony_salvaje7u77**: African Wild Dog (FR) |
-| 02:06 | **ImnotAnnoying_orange**: Headless Horse (MFR) | **TESTACC1114_0**: Winged Tiger (FR) |
-| 02:06 | **andressa321ak**: Christmas Pudding House | **starl0st8**: Ezo Flying Squirrel ×2 |
-| 02:06 | **infrxmniiq**: Cow (N), Crocodile (FR), Siamese Cat, Unicorn Horn, Tiny Wings | **narcicil654**: Alpaca (NFR) |
-| 02:06 | **Fracti0us**: Husky (MR), Fly-A-Pet Potion | **sageslays2009**: Chocolate Chip Bat Dragon (FR) |
-| 02:06 | **dovalyu**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **Lukamyhubby**: Eggnog Dog (MR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
