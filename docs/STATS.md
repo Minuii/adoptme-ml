@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 23:11 UTC by the scrape workflow._
+_Updated 2026-12-18 23:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 23:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 94,185 | 2026-12-18T23:11 |
-| elve | 38 | 105,570 | 2026-12-18T23:10 |
+| amvgg | 38 | 94,375 | 2026-12-18T23:15 |
+| elve | 38 | 105,603 | 2026-12-18T23:16 |
 
-## AMVGG completed trades: 184,796 total
+## AMVGG completed trades: 184,799 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 5,210 |
+| 2026-12-18 | 5,213 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,6 +39,9 @@ _Updated 2026-12-18 23:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:15 | **Tiktak839**: Fairy Bat Dragon (FR) ×2, Fairy Bat Dragon (R), Corn Doggo (N) | **ashplayingrobloxwith**: Alpaca (FR), Alpaca |
+| 23:15 | **mada_thz**: Mermicorn (FR), Pupcake ×2, Ride-A-Pet Potion, Easter Bunny (M) | **tra56410**: Strawberry Hatchlings (N) |
+| 23:15 | **egoklled**: Kitty Biscuit ×3 | **Starpie1243**: Snowshoe Hare (M) |
 | 23:11 | **PricncessTeresa**: Chameleon | **StormyDrift66**: Snowy Cookie |
 | 23:11 | **WiwusWun**: Arctic Fox (FR), Pig (FR), Ride-A-Pet Potion, Fly-A-Pet Potion ×2 | **s_ixu**: Turtle (FR) |
 | 23:11 | **Markopolisen9**: Giant Anteater (MFR) ×2, Honey Badger (MFR) ×2, Hyena (MFR) | **itwas_f4te**: Dalmatian (MFR), Blue Ringed Octopus (MFR), Kiwi Kiwi (MR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-18 23:11 UTC by the scrape workflow._
 | 23:11 | **AMOANICOLE78**: Rainbow Maker, 2022 Birthday Cake, Pet Handler Pro Certificate | **HoliviaGold**: Candyfloss Chick (NFR), Angel Wings |
 | 23:11 | **zxl0106**: Ride-A-Pet Potion | **CHECKMYBIOOO1**: Snowy Bear (M) |
 | 23:11 | **RainBOW_Vam47**: Dancing Dragon (R) | **Yumi_Rose8**: Ride-A-Pet Potion ×3 |
-| 23:11 | **Not_moose8**: Alien Eyes Hat | **Not_thedevilUwU**: Energy Aura Feet |
-| 23:11 | **infrxmniiq**: Wood Pigeon (MFR), Harp Seal (M), French Bulldog (MFR), Unicorn Horn, Binturong (MFR) | **CrosS3dz**: Chocolate Dutch Guinea Pig (MFR), Munchkin Cat (M) |
-| 23:11 | **ANNrocks15**: 2022 Birthday Cake, Unicorn Horn, Toaster Hat, Blue Dog, Flaming Fox (NFR) | **Not_moose8**: Rainbow Maker |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
