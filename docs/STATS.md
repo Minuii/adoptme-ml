@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 06:46 UTC by the scrape workflow._
+_Updated 2026-12-18 06:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 06:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 60,451 | 2026-12-18T06:45 |
-| elve | 38 | 67,900 | 2026-12-18T06:46 |
+| amvgg | 38 | 60,728 | 2026-12-18T06:56 |
+| elve | 38 | 68,392 | 2026-12-18T06:55 |
 
-## AMVGG completed trades: 180,578 total
+## AMVGG completed trades: 180,597 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 992 |
+| 2026-12-18 | 1,011 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 06:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:45 | **XzStarry4AKnightpAGh**: Reindeer Dragon ×12 | **Marialeessz**: Ride-A-Pet Potion |
-| 06:45 | **izarexs**: Zombie Wolf, Emberlight | **Gjhkgjhhfjhkjgl**: Fly-A-Pet Potion |
-| 06:45 | **archuletafam2009**: Crow (FR), Kangaroo (FR) | **ratikasinghal5**: Parrot (FR) |
-| 06:45 | **naizr_8**: Cabbit (FR), Mermicorn (FR), Amami Rabbit (MFR), Propeller Hat ×2, Sailor Cap | **luiscae3**: Copycat (MFR) |
-| 06:45 | **sublocer**: Mini Pig (R), Fly-A-Pet Potion | **naizr_8**: Candicorn (R), Cow (R) |
-| 06:45 | **Starghost727**: Snow Monkey (N) | **AndresPatato**: Gingerbread Reindeer (M) |
-| 06:45 | **izarexs**: Puffer Fish | **itsvaleriaotz**: Ride-A-Pet Potion |
-| 06:45 | **sillynido**: Fly-A-Pet Potion | **koko_di123**: Amami Rabbit (N) |
-| 06:45 | **MyMermaidDiary**: Arctic Fox | **TheaGS12348**: Honey Badger, Cake Friend, Ride-A-Pet Potion |
-| 06:41 | **hieverithingm**: Candicorn (FR) | **LUNARpetscreator**: Strawberry Hatchlings (R), Strawberry Hatchlings (F) |
-| 06:41 | **Bpdans**: Paint Sealer ×18 | **BlackGigi2**: Flash Weasel |
-| 06:41 | **CRYBATNOIR**: Ride-A-Pet Potion ×11, Pet Handler Pro Certificate, Chipmunk (N), Rodeo Bull (N), Pupcicle (N) | **Kurapikx_Kxrta**: Jester Dragon (N) |
-| 06:41 | **rainpitiquen15**: Turtle (FR) | **I_KermitDEATH**: Harp Seal (MFR) |
-| 06:41 | **AlinaAtRoblox**: Ice Cream Hermit Crab (MFR), Siamese Cat (R), Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **youchi_nagi**: Cow ×2 |
-| 06:41 | **irfannaku**: Mrs. Whiskerpips (MR) | **winwivi**: Ride-A-Pet Potion ×2 |
+| 06:56 | **Unicornstar904Gen**: Sugar Glider (R), Ride-A-Pet Potion ×3 | **Avoah_crystal**: Cabbit (R) |
+| 06:56 | **Materi_teresa**: Fly-A-Pet Potion | **XzStarry4AKnightpAGh**: Reindeer Dragon ×18 |
+| 06:56 | **addmymain_onprofile**: Ride-A-Pet Potion | **XzStarry4AKnightpAGh**: Reindeer Dragon ×12 |
+| 06:56 | **ilove_Mikha9**: Ezo Flying Squirrel ×18 | **Sunnyyyxalt**: Ride-A-Pet Potion |
+| 06:56 | **NariMarryMee**: Pirate Hermit Crab (NR), Puffer Fish (NR), S'mores Raccoon (NFR), Unicorn (NR) | **hihellohihello6788**: S'mores Raccoon (MR) |
+| 06:56 | **procrastinatinqq**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×7 | **nariseaq**: Munchkin Cat |
+| 06:56 | **zzombigrI**: Fly-A-Pet Potion ×6 | **camiilita_7w7**: Blue Dog |
+| 06:56 | **megamatchacat**: Arctic Reindeer (FR), Cabbit (FR), Hot Doggo, Strawberry Shortcake Bat Dragon, Sugar Glider, Mermicorn (FR), Monkey King, Undead Jousting Horse, Frost Unicorn, Winged Tiger, Kangaroo, Albino Monkey (FR) | **kirrill112233**: Royal Mistletroll (MFR) ×2, Royal Mistletroll (NFR) |
+| 06:56 | **kola_228momi**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion | **itskayeeee**: Candicorn |
+| 06:56 | **avervuu**: Cryptid (NFR) | **Heyyygirllypopss**: Orchid Butterfly ×2, Unicorn Horn, Kangaroo (FR), Pink Cat, Sheeeeep |
+| 06:56 | **hdjsxllsk**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 | **AlinaAtRoblox**: Latte Kitsune (NFR) |
+| 06:56 | **illfindmyselfaremedy**: Giant Panda (FR), Cow (NFR), Happy Duckling (MFR), Crocodile (NFR), Quad Stroller | **jypit0410j**: Frost Dragon (FR), Haetyphoon |
+| 06:56 | **akhiradonna**: Reindeer Dragon ×18 | **HelpmePlease123369**: Fly-A-Pet Potion |
+| 06:56 | **1luvchloeee**: Goose (R) | **1tsbraii**: Unicorn Horn, Tiny Wings ×2, Pet Handler Pro Certificate ×2 |
+| 06:56 | **sewerellluv3**: Reindeer Dragon ×6, Huntsman Robin (N), Three Blind Mice ×3, Electric Hornet ×2, Thunderfisher (N), Teddy Bear Friend ×2 | **wonhotimes**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
