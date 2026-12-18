@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 14:26 UTC by the scrape workflow._
+_Updated 2026-12-18 14:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 14:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 74,506 | 2026-12-18T14:26 |
-| elve | 38 | 84,016 | 2026-12-18T14:25 |
+| amvgg | 38 | 74,667 | 2026-12-18T14:30 |
+| elve | 38 | 84,032 | 2026-12-18T14:31 |
 
-## AMVGG completed trades: 181,798 total
+## AMVGG completed trades: 181,809 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 2,212 |
+| 2026-12-18 | 2,223 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 14:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 14:30 | **ZKXW_999**: Arctic Reindeer (FR), Arctic Dusk Dragon (MFR), Ride-A-Pet Potion ×2 | **buymyoutfitpls**: Arctic Reindeer (NFR) |
+| 14:30 | **looperhole2**: Cow (FR), Mermicorn (FR), Mermicorn, Turtle (FR), Hot Doggo (FR), Hot Doggo ×2, Giant Anteater (NFR), Brown Bear, Spring Bunny Hood, Ride-A-Pet Potion | **didxodid1**: Frost Dragon (FR) |
+| 14:30 | **hdfgvcr**: Sushi Penguin | **Laktozik1**: Ride-A-Pet Potion |
+| 14:30 | **zjKC7l**: Pig (R) | **Puvo_DaluYra**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
+| 14:30 | **alimohamd00**: Parrot (MFR), Peppermint Penguin (R), Fly-A-Pet Potion | **ZzzTrades7**: Giraffe (FR), Crow (FR), Cow (NFR), Arctic Reindeer (FR), Candicorn (NR), Sugar Glider, Cupid Dragon (NFR), German Shepherd (MFR), White Sand Dollar (MFR), Bush Elephant (R), Bunny Swirl (MFR), Kangaroo (FR) |
+| 14:30 | **kulveqq**: Goose (NFR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **bunnszi**: Leopard Shark (MFR), Alpaca, Mini Pig |
+| 14:30 | **rafael32087**: Cow (NFR) | **Lulu_istL0ST**: Cow (FR) ×2, Dango Penguins, Ride-A-Pet Potion ×2 |
+| 14:30 | **GabrielHeYuxuan769**: Reindeer Dragon ×12 | **xzz_00001**: Ride-A-Pet Potion |
+| 14:30 | **Kyle_Playz155**: Turtle (FR), Dodo (NR), Axolotl (NFR), Halloween White Ghost Dragon (FR), Cerberus (R), Frog (NR) | **rafael32087**: Cabbit (FR) |
+| 14:30 | **cannotaffordme**: Bush Elephant (R) | **g_mamiqwert**: Rain Cloud Hat |
+| 14:30 | **Frogs89011**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **weyu000_1**: Arctic Fox (R) |
 | 14:26 | **FlickCod32015**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Vadim_going124**: Aussie Egg |
 | 14:26 | **PixiePawsTrade**: Reindeer Dragon (N) ×18 | **memamamomoo35**: Strawberry Hatchlings |
 | 14:26 | **9k_cloudxs**: Reindeer Dragon ×18 | **FISHyboy1236374**: Ride-A-Pet Potion ×2 |
 | 14:26 | **Sksisisisiskskjssja**: Phantom Dragon (FR) | **chris_0z**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 14:26 | **jessxblooms**: Shark Puppy (FR) | **sleepy_s0ren**: Happy Duckling (MFR) |
-| 14:26 | **AsianIceCold**: Dodo (NFR) | **zlata12233**: Fly-A-Pet Potion ×3 |
-| 14:26 | **amina1245089**: Gemstone Egg ×2 | **LlLITHH_00**: Ezo Flying Squirrel ×18 |
-| 14:26 | **yummymaks12**: Frosty Glow Mega Neon Paint | **pijgryj**: Ride-A-Pet Potion |
-| 14:26 | **Vitamirka**: Kiwi Kiwi ×8 | **Mouse_toAwd**: Ride-A-Pet Potion ×2 |
-| 14:26 | **dalmatianarchives**: Owl (FR), Rose Dragon (MFR), Albino Monkey (FR), Aurora Fox (NFR), Golden Penguin (NFR), Flash Weasel (NFR), Kangaroo (FR), Tortoiseshell Guinea Pig (R), Werewolf (FR), Aestus (NR), Sakura Spirit (NR) | **ognedesheu_tapok**: Giraffe (FR) |
-| 14:26 | **Drewshere1**: Spring Bunny Hood ×2, Tuxedo Cat (NFR) | **mikepower240508**: 2022 Birthday Party Horn |
-| 14:26 | **nnoixz**: Reindeer Dragon (N) ×3 | **ssofiiiaa997**: Ride-A-Pet Potion ×2 |
-| 14:26 | **OMGITSMACKENZIE6**: Goose (FR), Cabbit (R), Bush Elephant (FR) | **dalmatianarchives**: Evil Unicorn (FR) |
-| 14:26 | **caxarokevo**: Fly-A-Pet Potion ×7, Pet Handler Pro Certificate, Ride-A-Pet Potion | **floatiinqz**: Rain Cloud Hat |
-| 14:26 | **strewberriboo**: Reindeer Dragon ×12 | **Crystallclllear**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
