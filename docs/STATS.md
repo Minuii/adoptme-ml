@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 08:01 UTC by the scrape workflow._
+_Updated 2026-12-18 08:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 08:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 62,751 | 2026-12-18T08:01 |
-| elve | 38 | 70,637 | 2026-12-18T08:01 |
+| amvgg | 38 | 63,037 | 2026-12-18T08:11 |
+| elve | 38 | 71,235 | 2026-12-18T08:10 |
 
-## AMVGG completed trades: 180,734 total
+## AMVGG completed trades: 180,765 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 1,148 |
+| 2026-12-18 | 1,179 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:01 | **aaronbtheking**: Frostclaw ×3 | **Elmasinsano_392**: Ride-A-Pet Potion |
-| 08:01 | **enadalhade**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion, Cotton Candy Hat | **open5246464**: Arctic Fox |
-| 08:01 | **sosed1010**: Golden Griffin, Granny Wolf | **untroubledlove**: Retired Egg ×3 |
-| 08:01 | **XzStarry4AKnightpAGh**: Reindeer Dragon ×12 | **KitkatIdrk**: Ride-A-Pet Potion |
-| 08:01 | **nawfa_1212**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×3, Reindeer Dragon ×2 | **yasyaok71**: Strawberry Hatchlings |
-| 08:01 | **Xnixht**: Candicorn (R), Arctic Fox (R) | **Toyatodoroki056**: Turtle (FR) |
-| 08:01 | **cherryyz2008**: Red Dutch Guinea Pig (M) | **sugarsaltacc2_0**: Goose (FR), 2022 Birthday Cake |
-| 08:01 | **salman_SAD123**: Cabbit (FR), Goose (FR), Ride-A-Pet Potion ×5 | **YuroMiyuk1**: Cryptid |
-| 08:01 | **Whitemysticflour**: Frost Dragon (FR), Cryptid (FR), Chocolate Chip Bat Dragon (NFR), Grim Dragon (FR), Strawberry Tortle, Hedgehog (FR) | **shamiilovekyle**: Shadow Dragon (FR) |
-| 08:01 | **starlight_shimmers2**: Ride-A-Pet Potion | **popasisi_pisi**: Chihuahua (N) |
-| 08:01 | **aaronbtheking**: Frostclaw ×3 | **Elmasinsano_392**: Ride-A-Pet Potion |
-| 08:01 | **raineeyums**: 2022 Birthday Party Horn | **alex_858ig**: Great Pyrenees (MFR) |
-| 08:01 | **PH_HYPER**: Ride-A-Pet Potion ×8, Pet Handler Pro Certificate | **villatoro_17**: Toaster Hat |
-| 08:01 | **dobleusiete**: Golden Hamster, Fairytale Egg ×3 | **Ashleyy_xty**: Burger Bear |
-| 08:01 | **wraithstorm2010yt**: Fly-A-Pet Potion, Ride-A-Pet Potion ×12 | **Merjaine**: Catte (MFR) |
+| 08:11 | **Mcdonaldsofaustralia**: Turtle (FR) ×5 | **skwiizix**: Dalmatian (NFR) |
+| 08:11 | **helpthepoorBaconmanx**: Cryptid (MFR), Rainbow Maker ×2 | **Sabonadil5**: Frost Dragon (NFR), Strawberry Shortcake Bat Dragon (MFR), Owl (FR) |
+| 08:11 | **RohanXianCreates_YT**: Ride-A-Pet Potion ×5 | **BIGBACK_60000000**: Rose Dragon (FR) |
+| 08:11 | **sasuska_22825**: Fairy Bat Dragon (FR) | **botama_6**: Turtle (R) |
+| 08:11 | **E1aPup**: Pupcake (NR) | **Safina0826**: Ride-A-Pet Potion ×2 |
+| 08:11 | **CalixsAltgaming**: Pink Cat Ear Headphones, Ride-A-Pet Potion | **vikafull8**: Pancake Stack |
+| 08:11 | **AliceAvokadi**: Lunar Ox (M) | **RealDuckyDevs**: Ride-A-Pet Potion ×2 |
+| 08:11 | **Hazel_maddy**: Cabbit (FR) | **Deadpool9016555555**: Dango Penguins (M), Kangaroo, Ride-A-Pet Potion, Shiver Wolf |
+| 08:11 | **aaronbtheking**: Frostclaw ×3 | **Shaneeiiie**: Ride-A-Pet Potion |
+| 08:11 | **deathhrosee**: Halo, Cherry-On-Top, Candicorn | **Akaashi_Love**: Rainbow Maker |
+| 08:11 | **AzamatR11**: Peppermint Penguin | **daxalikee2001**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
+| 08:11 | **shailalovesjesus**: Unicorn Horn | **NASTOK5674**: Rain Cloud Hat, Spring Bunny Hood, Leopard Cat, Toy Poodle, Choco Penguin |
+| 08:11 | **boomsicals**: Ride-A-Pet Potion | **EclipseplayzrobloxxX**: Chihuahua (N) |
+| 08:11 | **giafine**: Cryptid (MFR) | **fridda1987**: Goat (MFR), Sakura Spirit (MFR), Rose Dragon (MFR), Happy Clam (MFR), Hare (MFR), Wood Pigeon (MFR), Many Mackerel (MFR), Royal Corgi (MFR), Wood Pigeon (MR), Mini Schnauzer (MFR), Evil Unicorn (FR), Wood Pigeon (M), Glacier Moth (MFR), Corn Doggo, Tortuga de la Isla |
+| 08:11 | **Dontrymeomm**: Back Taco | **dreamcatchers091**: White Chef Hat |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
