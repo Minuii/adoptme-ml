@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 04:56 UTC by the scrape workflow._
+_Updated 2026-12-18 05:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 04:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 57,051 | 2026-12-18T04:56 |
-| elve | 38 | 64,418 | 2026-12-18T04:55 |
+| amvgg | 38 | 57,199 | 2026-12-18T05:00 |
+| elve | 38 | 64,449 | 2026-12-18T05:01 |
 
-## AMVGG completed trades: 180,337 total
+## AMVGG completed trades: 180,349 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 751 |
+| 2026-12-18 | 763 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 04:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:00 | **cuentasvacas4**: Mini Pig (FR) | **omlisage_amvgg**: Cow (FR), Kangaroo (FR), Easter Bunny, Naga Dragon (R) |
+| 05:00 | **CloudAMs**: Reindeer Dragon ×12 | **wafya_lissaofficial**: Ride-A-Pet Potion |
+| 05:00 | **fito2385**: Red Dutch Guinea Pig (R) | **Rosa234368**: Fly-A-Pet Potion ×2 |
+| 05:00 | **SkaterPlayzQueen2016**: Turtle (NFR), Kangaroo (NFR), Diamond Butterfly | **laefu1**: African Wild Dog (FR) |
+| 05:00 | **Princelaurence0823**: Solaris | **Cyb3rsdem1sal**: Ride-A-Pet Potion ×2 |
+| 05:00 | **hyr9fw**: Goose (MFR), Crocodile (FR) | **Call_MehEstella**: Dalmatian (FR) ×6 |
+| 05:00 | **baskickz**: Chocolate Dutch Guinea Pig | **Livvyyy54**: Leopard Shark |
+| 05:00 | **daxalikee2001**: Clockwork Mouse (N), Thunderfisher (N), Robot (N), Parakeet (N), Zebra (N), Orangutan (N), Rabbit (N), Poodle (N), Camel (N) | **meny_net777**: Ride-A-Pet Potion |
+| 05:00 | **LalayS2z**: Shark Puppy | **cotoncanew**: Ride-A-Pet Potion ×11 |
+| 05:00 | **rowdync**: Kappakid, Nautilus, Grave Owl, Pink Betta Fish (N) | **tangerinezzs**: Griffin (NFR) |
+| 05:00 | **rowdync**: Rain Cloud Hat, Spring Bunny Hood, Ride-A-Pet Potion | **CloakClover8169**: Unicorn Horn |
+| 05:00 | **Demon_alternacc**: Orchid Butterfly ×2 | **Heyyygirllypopss**: Giant Panda (FR) |
 | 04:56 | **Emka3436**: Chocolate Chip Bat Dragon (FR) | **Struzzi2020**: Munchkin Cat (NFR) |
 | 04:56 | **8qgdiw9**: Reindeer Dragon ×10 | **KittyDeDegle**: Ride-A-Pet Potion |
 | 04:51 | **justkeepitcool01**: Turtle (FR) | **ELVEAMVGGTRADER890**: Golden Rat (MFR), Ride-A-Pet Potion, Pancake Stack |
-| 04:51 | **CrankyCrowx**: Ride-A-Pet Potion ×4 | **g4briela0_0**: Spring Bunny Hood |
-| 04:51 | **SIMPita_DeJona**: Zodiac Minion Chick ×4 | **soisomin**: Retired Egg ×18 |
-| 04:51 | **CMETAHA_8892**: Goose (FR) | **L_person21**: Border Collie, Flamingo (FR), Caterpillar (FR), Ride-A-Pet Potion |
-| 04:51 | **YourPhysicaltest**: Strawberry Hatchlings ×2, Fly-A-Pet Potion | **Diec19Nuevec**: Candicorn (FR) |
-| 04:51 | **enhypnize**: Amami Rabbit (MFR) | **KufoXD**: Arctic Fox (FR) |
-| 04:51 | **Bdkdkakssmsnsbs**: Hot Doggo | **KufoXD**: Turtle (FR), Shark Puppy |
-| 04:51 | **wassupwithu**: Goose (FR), Strawberry Shortcake Bat Dragon (FR), Turtle (FR) | **PH_HYPER**: Goose (NFR) |
-| 04:51 | **yelllley8**: Midnight Dragon (NFR) | **Iuvsxc**: Fairy Bat Dragon (FR) |
-| 04:51 | **vincentgoodboy07**: Sakura Spirit (FR), Copycat (FR), Ride-A-Pet Potion, Frost Fury (FR), Otter, Kakapo, Galapagos Sea Lion | **Ryl0land**: Kangaroo (FR) |
-| 04:51 | **8_lsr**: Goose (FR), Alpaca (R), Bush Elephant, Pet Handler Pro Certificate ×2 | **CrankyCrowx**: Cabbit (NFR) |
-| 04:51 | **Iluvcatstheyarekool**: Unicorn (MFR), Unicorn (NFR) ×2, Winged Horse (NFR) | **C0xrbin**: Turtle (FR) |
-| 04:51 | **ff_princesa2**: Snow Monkey (FR) | **xxmastercroxX2**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
