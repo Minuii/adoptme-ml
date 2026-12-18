@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 23:01 UTC by the scrape workflow._
+_Updated 2026-12-18 23:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 23:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 93,794 | 2026-12-18T23:01 |
-| elve | 38 | 104,986 | 2026-12-18T23:01 |
+| amvgg | 38 | 94,185 | 2026-12-18T23:11 |
+| elve | 38 | 105,570 | 2026-12-18T23:10 |
 
-## AMVGG completed trades: 184,736 total
+## AMVGG completed trades: 184,796 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 5,150 |
+| 2026-12-18 | 5,210 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 23:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:01 | **desirevic**: Crystal Egg ×12 | **da_comfyStrawberry**: Chocolate Dutch Guinea Pig |
-| 23:01 | **Yo_k4wai**: Fly-A-Pet Potion, Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 | **minismudgepanda**: Chocolate Dutch Guinea Pig ×4 |
-| 23:01 | **iloveyukimonocayde**: S'mores Raccoon (MFR) | **Grac3Crystal270**: Lebkuchilla ×13 |
-| 23:01 | **KimKardashion68**: Strawberry Shortcake Bat Dragon (R), Kangaroo (R), Munchkin Cat (N), Many Mackerel ×2 | **Hdhdjdkd032**: Chocolate Chip Bat Dragon (NFR) |
-| 23:01 | **bassie123284**: Mini Pig (FR), Goose (FR), Pig (R) | **GL0Rl0**: Evil Unicorn (FR) |
-| 23:01 | **XxGh0stNs4tan_Ax3lxX**: Pig | **Altdenis2538**: Pink Cat (FR), Ride-A-Pet Potion |
-| 23:01 | **Girliejuststfu**: Blue Ringed Octopus (MFR) | **Horrible084**: Lebkuchilla ×9 |
-| 23:01 | **zzz1msleepy**: Hamster (MR) | **blight_shine00**: Tuxedo Cat (N) |
-| 23:01 | **OsoMaloso3478**: Clover Cow (M), Ice Cube (M), Sea Angel (M), Dancing Tube Hat, Golden Walrus Crown | **kiwi_103745**: Reindeer Dragon (MFR) |
-| 23:01 | **lupsgrl**: Fly-A-Pet Potion | **MayaTychon**: Snowshoe Hare (M) |
-| 23:01 | **sigma232411**: Mini Pig (FR), Cabbit (FR), Arctic Fox, Fly-A-Pet Potion | **XxKizuki_chanxX**: Evil Unicorn (FR) |
-| 23:01 | **carolsofia66**: Sushi Penguin, Reindeer Dragon (N) | **cat_cheek158**: Ride-A-Pet Potion |
-| 23:01 | **cheesecake_2350**: Crow (FR) | **AMOANICOLE78**: Giant Panda |
-| 23:01 | **califxrmula**: Owlbear (R) | **adrncldrn**: Eco Brown Earth-Wizard Hat, Cowboy Saddle |
-| 23:01 | **Bpdans**: Ride-A-Pet Potion ×2 | **zwhkyx**: Flash Weasel |
+| 23:11 | **PricncessTeresa**: Chameleon | **StormyDrift66**: Snowy Cookie |
+| 23:11 | **WiwusWun**: Arctic Fox (FR), Pig (FR), Ride-A-Pet Potion, Fly-A-Pet Potion ×2 | **s_ixu**: Turtle (FR) |
+| 23:11 | **Markopolisen9**: Giant Anteater (MFR) ×2, Honey Badger (MFR) ×2, Hyena (MFR) | **itwas_f4te**: Dalmatian (MFR), Blue Ringed Octopus (MFR), Kiwi Kiwi (MR) |
+| 23:11 | **niobrolcha**: Kangaroo (FR), Cupid Dragon (FR) | **FishandChipsQwQ**: Goat (NFR) |
+| 23:11 | **Calabaza070720**: Dango Penguins | **VanesitaVega13**: Reindeer Dragon ×9 |
+| 23:11 | **12zzz0**: Diamond Butterfly (NFR), Strawberry Hatchlings ×2 | **Enjin0209**: Parrot (FR) |
+| 23:11 | **CarlyArtzVA**: Lebkuchilla (N) ×4, Ride-A-Pet Potion ×2, Gemstone Egg | **sybreed1337**: Lebkuchilla (M) |
+| 23:11 | **jurenemarj**: Dragonfruit Fox | **itsvaleriaotz**: Ride-A-Pet Potion |
+| 23:11 | **draike_tzu8262**: Snowy Bear ×2 | **the6thbaby**: Retired Egg ×18 |
+| 23:11 | **AMOANICOLE78**: Rainbow Maker, 2022 Birthday Cake, Pet Handler Pro Certificate | **HoliviaGold**: Candyfloss Chick (NFR), Angel Wings |
+| 23:11 | **zxl0106**: Ride-A-Pet Potion | **CHECKMYBIOOO1**: Snowy Bear (M) |
+| 23:11 | **RainBOW_Vam47**: Dancing Dragon (R) | **Yumi_Rose8**: Ride-A-Pet Potion ×3 |
+| 23:11 | **Not_moose8**: Alien Eyes Hat | **Not_thedevilUwU**: Energy Aura Feet |
+| 23:11 | **infrxmniiq**: Wood Pigeon (MFR), Harp Seal (M), French Bulldog (MFR), Unicorn Horn, Binturong (MFR) | **CrosS3dz**: Chocolate Dutch Guinea Pig (MFR), Munchkin Cat (M) |
+| 23:11 | **ANNrocks15**: 2022 Birthday Cake, Unicorn Horn, Toaster Hat, Blue Dog, Flaming Fox (NFR) | **Not_moose8**: Rainbow Maker |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
