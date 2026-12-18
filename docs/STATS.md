@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 20:41 UTC by the scrape workflow._
+_Updated 2026-12-18 20:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 20:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 88,303 | 2026-12-18T20:40 |
-| elve | 38 | 99,168 | 2026-12-18T20:40 |
+| amvgg | 38 | 88,527 | 2026-12-18T20:45 |
+| elve | 38 | 99,237 | 2026-12-18T20:46 |
 
-## AMVGG completed trades: 184,022 total
+## AMVGG completed trades: 184,053 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 4,436 |
+| 2026-12-18 | 4,467 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 20:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:36 | **lQw0kss**: Ride-A-Pet Potion | **aster1a_18**: Blue Boohoo Mega Neon Paint |
-| 20:36 | **wmmn7**: Winged Horse, Thunderfisher (N) | **hails2780**: Ride-A-Pet Potion |
-| 20:36 | **DreamybunnyPlaysSnea**: Fly-A-Pet Potion, Reindeer Dragon | **svetap112233**: Ride-A-Pet Potion ×2 |
-| 20:36 | **santulobos**: Fire Stallion (N) | **LegoLady2013**: Hotdog Stand |
-| 20:36 | **TERENZ_OMG**: Parrot (FR), Mrs. Whiskerpips (MFR) | **6sugarpawz6**: Giant Panda (FR), Copycat (N) |
-| 20:36 | **grijfe8r**: Ride-A-Pet Potion ×2 | **yy12yy09**: Lebkuchilla ×2 |
-| 20:36 | **EHSTASAMKAS**: Ride-A-Pet Potion ×18 | **XARYCHIOSI**: Fly-A-Pet Potion ×10 |
-| 20:36 | **hs3231**: Huntsman Robin ×4, Lunar Gold Tiger ×2, Mochi Meow ×3, Purrowl ×3, Quetzalcoatl ×2, Royal Fairytale Egg, Sea Turtle ×2, Skelicorn | **River7812017**: Fly-A-Pet Potion |
-| 20:36 | **Vel3vet_yes**: Ride-A-Pet Potion ×4 | **mafiu141**: Spring Bunny Hood |
-| 20:36 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **bacon_2332**: Lebkuchilla |
-| 20:36 | **Lorraine_thepopgirl**: Goose (FR), Peppermint Penguin (FR), Cabbit (NFR), Halo | **amoamaximiliano**: Cryptid (NFR) |
-| 20:36 | **akdloma**: Lebkuchilla | **Gear_five3DY2**: Ride-A-Pet Potion |
-| 20:36 | **Berfin_Selin**: Snowy Cookie ×2, Hooray, Snowy Walrus | **ItssMeBrookie**: Ride-A-Pet Potion |
-| 20:36 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **6767rizzlerskibidoh**: Ride-A-Pet Potion |
-| 20:36 | **heesuukey**: Alley Cat, Vanilla Penguin | **Elmasinsano_392**: Christmas Pudding Pup |
+| 20:45 | **Naru60027**: Tilcayo | **archivebni**: Shark Puppy |
+| 20:45 | **Sofia653842**: Dracula Parrot, Skelicorn ×2, Gingerbread Reindeer, Grave Owl, Snowy Walrus, Gumball Caterpillar | **ItssMeBrookie**: Ride-A-Pet Potion |
+| 20:45 | **herisqoit**: Fairy Bat Dragon (FR) | **Nik6329c**: Strawberry Hatchlings ×3 |
+| 20:45 | **Segzee_Bij**: Snow Globe Box ×3 | **0sshhuu0**: Retired Egg ×6 |
+| 20:45 | **evilcatsgomeow**: Giraffe, Strawberry Shortcake Bat Dragon (MFR), Cryptid (NFR) ×2, Frostbite Bear (MFR), Candicorn (MFR), Orchid Butterfly (FR), Cabbit (FR), Fairy Bat Dragon (FR) | **ArdaEOYT**: African Wild Dog (MFR) |
+| 20:45 | **xyesosebalo**: Ride-A-Pet Potion, Cherry Blossom Flower Sticker | **adoptme_farm761**: Snowy Fox |
+| 20:45 | **EvilYozy**: Cabbit (FR), Ride-A-Pet Potion | **Inclemnc**: Diamond Butterfly (FR) |
+| 20:45 | **CbonLesPates1**: African Wild Dog (FR), Unicorn Horn, Pirate Ghost Capuchin Monkey (FR), Lion Cub | **vivvlly**: Parrot (FR) |
+| 20:45 | **marq6x**: Snowman (MR), Ancient Dragon, Zodiac Minion Egg, Royal Fairytale Egg, Pandaguin Glooptodog (N), Bolt (N), Shoebill (N), Jacobin Pigeon (N) | **allotoi000**: Fly-A-Pet Potion, California Condor (MFR), Unicorn ×2 |
+| 20:45 | **Kachan_kun123321**: Reindeer Dragon ×4, Pain au Chat | **L0vinchloe**: Fly-A-Pet Potion |
+| 20:45 | **kamyalt_1**: Cabbit (NFR) | **devchunya**: Cabbit (N) |
+| 20:45 | **FRIK_RR**: Stray Cat Dragon (NR) | **wuwsweet**: Ride-A-Pet Potion |
+| 20:45 | **wolfish53**: Snow Globe Box ×18 | **martins10530**: Ride-A-Pet Potion |
+| 20:45 | **me1ody_13**: Pink Cat Ear Headphones | **annnwwy9**: Cotton Candy Hat, Pink Butterfly Wings, Pink Hightops, Gold Circle Glasses, Slug |
+| 20:45 | **ddy8t44**: Ride-A-Pet Potion ×2 | **dnei30fast**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
