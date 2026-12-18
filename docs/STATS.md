@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 04:40 UTC by the scrape workflow._
+_Updated 2026-12-18 04:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 04:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 56,605 | 2026-12-18T04:40 |
-| elve | 38 | 63,849 | 2026-12-18T04:40 |
+| amvgg | 38 | 56,774 | 2026-12-18T04:46 |
+| elve | 38 | 63,880 | 2026-12-18T04:46 |
 
-## AMVGG completed trades: 180,305 total
+## AMVGG completed trades: 180,307 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 719 |
+| 2026-12-18 | 721 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,6 +39,8 @@ _Updated 2026-12-18 04:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:46 | **miserylit**: French Bulldog (MFR), Amami Rabbit (MFR), Pretty Pony (MR) | **C0xrbin**: Turtle (FR), Kangaroo (FR) |
+| 04:46 | **lukasio90**: Kiwi | **preppygirlyalt12**: Reindeer Dragon ×7 |
 | 04:40 | **GermanT_1**: Turtle (FR), Frost Fury (FR), Ride-A-Pet Potion ×7 | **chip40060**: Strawberry Shortcake Bat Dragon (FR) |
 | 04:40 | **Elmasinsano_392**: Tarsier, Bunny Swirl, Hippo, Clover Cow, Toy Poodle | **laycakees**: Fly-A-Pet Potion |
 | 04:40 | **adrianxxdio**: Hedgehog, Fly-A-Pet Potion | **Aipo26**: Hedgehog (FR) |
@@ -52,8 +54,6 @@ _Updated 2026-12-18 04:40 UTC by the scrape workflow._
 | 04:40 | **anayrp**: Border Collie (MFR) | **senzsacional**: Ram (MFR), Polar Bear (MFR), Alley Cat (MFR), Unicorn Horn, Spring Bunny Hood |
 | 04:40 | **C0xrbin**: Ride-A-Pet Potion ×2 | **lqvesbryles**: Snowshoe Hare (M) |
 | 04:40 | **AHHHHAMORE**: Strawberry Shortcake Bat Dragon (FR) | **yelllley8**: Sea Slug (N) |
-| 04:40 | **jurenemarj**: Reindeer Dragon ×8 | **gerimancho**: Phoenix |
-| 04:40 | **1Fanofxsunnyxmisty1**: Giant Anteater (R) | **I_KermitDEATH**: Harp Seal (N) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
