@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 18:56 UTC by the scrape workflow._
+_Updated 2026-12-18 19:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 18:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 84,819 | 2026-12-18T18:56 |
-| elve | 38 | 95,242 | 2026-12-18T18:55 |
+| amvgg | 38 | 84,993 | 2026-12-18T19:01 |
+| elve | 38 | 95,292 | 2026-12-18T19:01 |
 
-## AMVGG completed trades: 183,363 total
+## AMVGG completed trades: 183,407 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 3,777 |
+| 2026-12-18 | 3,821 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 18:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:56 | **babaika005**: Dingo (M) | **XG15D**: Ride-A-Pet Potion |
-| 18:56 | **diorrqts**: Sugar Glider (R), Dango Penguins | **xMarmur**: Munchkin Cat (R), Siamese Cat (R) |
-| 18:56 | **glxvixlll**: Cow (FR), Tilcayo, Fly-A-Pet Potion, Pet Handler Pro Certificate | **matejs75**: Mini Pig (FR) |
-| 18:56 | **Ranitaisback**: Binturong (N), Ride-A-Pet Potion ×4 | **Cocojoueuseroblox**: Lion Cub (R) |
-| 18:56 | **avervuu**: Cryptid (R) ×2, Matcha Cat | **smartes1230**: Orchid Butterfly ×2, Cow |
-| 18:56 | **neowcotine**: Gingerbread Friend ×16 | **ItssMeBrookie**: Ride-A-Pet Potion |
-| 18:56 | **1vkx3**: Rainbow Maker, Halo, Unicorn Horn ×3, 2022 Birthday Party Horn, 2022 Birthday Cupcake Shoes, Spring Bunny Hood, Spring Bunny Nose | **Vickyvaiii**: Winged Tiger (MFR), Angel Wings, Tuxedo Cat (N), Leopard Cat (M) |
-| 18:56 | **tonysciela**: Unicorn Horn ×3, Rain Cloud Hat, 2022 Birthday Cake, Toaster Hat | **sirtimmy1234**: Cabbit (NFR), Ride-A-Pet Potion |
-| 18:56 | **scarilarilari**: Candicorn (FR), Pig (R), Strawberry Hatchlings, Ride-A-Pet Potion | **palimben203**: Cow (FR) |
-| 18:56 | **08catman07**: Diamond Amazon (FR) ×2, Diamond Amazon (R), Diamond Amazon | **topssgf5**: Turtle (FR) |
-| 18:56 | **sublocer**: Shrew (NFR) | **RUBY_Theghost**: Unicorn Horn |
-| 18:56 | **PU7FN**: Frost Dragon (MFR) | **racerjoy**: Bat Dragon (FR), Crow (FR), Frost Dragon (FR) |
-| 18:56 | **JRowski2005**: Lamb (MFR), Red Crowned Crane (M), Dancing Dragon (R) | **yk_xlea**: Cow (R) |
-| 18:56 | **strewberriboo**: Reindeer Dragon ×18 | **za3500pj**: Fly-A-Pet Potion |
-| 18:56 | **BOPOHA_VY**: Werewolf (R), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×7 | **Dino4ka_56**: Turtle (FR) |
+| 19:01 | **iiiPinkyBlossomx**: Crystal Egg ×18 | **Xxkoalaxo_xX**: Ride-A-Pet Potion |
+| 19:01 | **abcdefghilovececi**: Evil Unicorn | **YTSpirit_beyond**: Goose (R), Diamond Butterfly (R), Rain Cloud Hat, Fly-A-Pet Potion |
+| 19:01 | **realmp10007**: Lebkuchilla | **iiiPinkyBlossomx**: French Bulldog |
+| 19:01 | **Tree092109**: Pupcicle, Starfish (N), Singularity Beetle, Bandicoot, Chanekeh ×2, Mummy Spider, Tegu ×2, Jiggly Jerboa, Gummy Guana, Shetland Pony Dark Brown, Cockroach, California Condor (N) | **Lulabelle045**: Ride-A-Pet Potion |
+| 19:01 | **minion_310xd**: Unicorn (R), Pupcicle, Count Slothula | **Vikakelera**: Pet Handler Pro Certificate |
+| 19:01 | **IHaveAPusheenPlushie**: Cow (FR), Siamese Cat (FR), Kangaroo (FR), Candicorn (FR), Silly Duck (NFR) | **Blabubu_x**: Goose (NFR) |
+| 19:01 | **moatoaa10**: Gingerbread Friend (N) ×2 | **ll_llllpn**: Dango Penguins |
+| 19:01 | **MondraKillersDRS**: Chicken | **SantaniyxRBLX**: Ride-A-Pet Potion |
+| 19:01 | **KENZINMARS**: Crow (MFR), Evil Unicorn (FR), 2022 Birthday Confetti Cannon, Strawberry Penguin (FR), Unicorn (N) | **lina200r**: Shadow Dragon (NFR) |
+| 19:01 | **Wizard_6321**: White Amazon (M) | **OceanWxves0_0**: Shark Puppy |
+| 19:01 | **chxlsy17**: Ride-A-Pet Potion | **vukorao1**: Reindeer Dragon ×16 |
+| 19:01 | **DreamybunnyPlaysSnea**: Reindeer Dragon ×15 | **Allxka_v**: Ride-A-Pet Potion |
+| 19:01 | **mango_robloxx101**: Cow (FR), Alley Cat (NFR), Chihuahua (M), Ride-A-Pet Potion | **nabozari112**: Tilcayo (N) |
+| 19:01 | **Baki_bns8**: Reindeer Dragon ×15 | **Mar56060**: Lebkuchilla |
+| 19:01 | **holewy243**: Reindeer Dragon ×18 | **DreamybunnyPlaysSnea**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
