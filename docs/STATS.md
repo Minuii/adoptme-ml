@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 11:31 UTC by the scrape workflow._
+_Updated 2026-12-18 11:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 11:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 69,147 | 2026-12-18T11:30 |
-| elve | 38 | 78,122 | 2026-12-18T11:30 |
+| amvgg | 38 | 69,498 | 2026-12-18T11:40 |
+| elve | 38 | 78,509 | 2026-12-18T11:40 |
 
-## AMVGG completed trades: 181,271 total
+## AMVGG completed trades: 181,304 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 1,685 |
+| 2026-12-18 | 1,718 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 11:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:30 | **missagrostis**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **zlata12233**: Nautilus (MFR) |
-| 11:30 | **karamelka486**: Cherub Chipmunk (M), 2026 Birthday Butterfly (M), Penguin (N) ×2, Choco Penguin (N) ×2 | **Shara_xxS**: Fly-A-Pet Potion ×2 |
-| 11:30 | **adxrbd**: Pain au Chat (N), Pain au Chat ×12, Retired Egg ×5 | **zxcbaidenq**: Pain au Chat (M) |
-| 11:30 | **MakaylaReed07**: Reindeer Dragon ×18 | **cuvlss**: Fly-A-Pet Potion |
-| 11:30 | **UNIrobyYT**: Indian Flying Fox (MFR), Black Marlin (M), Pupcicle | **Ychii24**: Arctic Fox (R) |
-| 11:30 | **TMDung20**: Cow (FR) | **Dior13090**: Strawberry Hatchlings ×5 |
-| 11:30 | **TMDung20**: Turtle (FR) | **zizua1s**: Strawberry Hatchlings ×4 |
-| 11:30 | **Worstmateee**: Goose (MFR) | **Lim_Mellon**: Hedgehog (FR), Cow (FR) ×3, Dalmatian (FR), Arctic Reindeer (FR), Goose (FR) |
-| 11:30 | **CL0VR0**: Rainbow Maker, Alley Cat (MFR), Black Springer Spaniel (M), Fly-A-Pet Potion | **hvesser11**: Balloon Unicorn (FR) |
-| 11:30 | **zliweili**: Fire Stallion (NR), Golden Albatross (FR) | **Sonyaandcrina**: Fly-A-Pet Potion |
-| 11:30 | **katniss_drawing**: Chocolate Dutch Guinea Pig | **snowdrift18**: Hopbop (M) |
-| 11:26 | **summerg6mes**: Werewolf (R), Fly-A-Pet Potion, Pain au Chat (MFR) | **shi1vyr**: Unicorn Horn |
-| 11:26 | **TheDreamOn**: Hedgehog (R), Goose (R) ×2, Cow (FR), Turtle (FR), Siamese Cat (FR), Unicorn Horn, Toaster Hat | **Yakubiso**: Frost Dragon (FR) |
-| 11:21 | **sveonghyeon**: Matcha Cat (FR) | **anaataccia**: Ride-A-Pet Potion ×6 |
-| 11:21 | **gg_01841**: Arctic Fox (R) | **CrazyTrKerem54**: Chameleon (N), Mochi Meow (M), Skelicorn (M), Angus Calf (M), Vanilla Penguin (N) |
+| 11:40 | **sIqughtered**: Fairy Bat Dragon (NFR) | **gamermarius134**: Siamese Cat (NFR) |
+| 11:40 | **KFC_chicken352**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Pet Handler Pro Certificate | **ILove_OR3OS**: Feesh (M) |
+| 11:40 | **nidakaw123**: Stray Cat Dragon (M) | **Shara_xxS**: Ride-A-Pet Potion ×2 |
+| 11:40 | **Certodsl**: Drake ×2 | **Itz_loxins**: Ride-A-Pet Potion ×2 |
+| 11:40 | **LAHNLAHNLAHN**: Arctic Fox (FR), Goat (R), Frostbite Cub (N) | **rwottingzombie**: Candicorn (FR) |
+| 11:40 | **0_RBo**: Goose (FR) | **vera_pros**: Border Collie (NFR), Ride-A-Pet Potion ×3 |
+| 11:40 | **ballerin0cappuccin02**: Ezo Flying Squirrel ×10 | **adorbsxmozzi**: Ride-A-Pet Potion |
+| 11:40 | **darina_2011m**: Caramelgeist (N), Japanese Snow Fairy (N), Glyptodon Ducky (N), Poodle (N), Kakapo (N), Mouse (N), Ezo Flying Squirrel (N), Blue Whale, Reindeer Dragon | **zliweili**: Ride-A-Pet Potion |
+| 11:40 | **iamnoonetobehere**: Orchid Butterfly (R) | **alexgameminecraft**: Alpaca (R), Alpaca |
+| 11:40 | **CAXAPOK_MILK777**: Christmas Pudding Pup (NFR), Munchkin Cat (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4, Bakeneko (M) | **SweetieFoxReaI**: Chocolate Chip Bat Dragon (FR) |
+| 11:40 | **Jayjor2712**: Nessie (MFR) | **bypalmas**: Candy Cane Snail (MR), Latte Kitsune (MFR), S'mores Raccoon (M), Hare (R) |
+| 11:40 | **ilove_Mikha9**: Ezo Flying Squirrel ×18 | **SuperAlice1002**: Ride-A-Pet Potion |
+| 11:40 | **fatnekoi**: Reindeer Dragon (N) ×15 | **iuniblak0**: Strawberry Hatchlings |
+| 11:40 | **C4K3YK1TTEN**: Velocirooster (NFR), Pain au Chat (M) | **xosleepybunny**: Grim Dragon (FR), Goldhorn, Pandaguin Glooptodog |
+| 11:40 | **Bacon_Pro019287**: Cow (FR), Kangaroo (FR), Albino Monkey (NFR) | **Icnobbadisalt**: Evil Unicorn (FR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
