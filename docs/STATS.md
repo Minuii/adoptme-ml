@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 09:11 UTC by the scrape workflow._
+_Updated 2026-12-18 09:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 09:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 64,813 | 2026-12-18T09:11 |
-| elve | 38 | 73,516 | 2026-12-18T09:10 |
+| amvgg | 38 | 64,977 | 2026-12-18T09:16 |
+| elve | 38 | 73,539 | 2026-12-18T09:16 |
 
-## AMVGG completed trades: 180,891 total
+## AMVGG completed trades: 180,909 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 1,305 |
+| 2026-12-18 | 1,323 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 09:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:11 | **nathyfr1**: Cryptid (FR), Eggnog Dog (M), Samoyed (M), 2D Kitty, Alley Cat (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **Wea4ka3**: Goose (NFR) |
-| 09:11 | **Fracti0us**: Latte Kitsune (NFR), Polar Bear (NFR), Ride-A-Pet Potion | **Sirswagalishsus**: Turtle (FR) |
-| 09:11 | **syavcas**: White Chef Hat, Strawberry Shortcake Bow | **teutza600**: Ride-A-Pet Potion |
-| 09:11 | **Splinkosaurus**: Cattuccino (M) | **Mymm2only**: Pet Handler Pro Certificate |
-| 09:11 | **zZzS0fia**: Onza (M), Glyptodon Ducky (M) | **rasediva**: Fly-A-Pet Potion |
-| 09:11 | **AJTU105**: Crow (FR), Hedgehog (FR), Fairy Bat Dragon (FR) ×2, Turtle (FR) ×2, Arctic Reindeer (FR), Orchid Butterfly (NFR), Mule (MFR), Christmas Pudding Pup (NR), Diamond Butterfly, Goose (FR), Tiny Wings | **Pruazes1**: Bat Dragon (FR) |
-| 09:11 | **Xxsunflower_watherxX**: Ride-A-Pet Potion, Fly-A-Pet Potion | **utyryuto**: Unicorn (N) |
-| 09:11 | **IsraaxD007**: Crow (FR), Fly-A-Pet Potion ×6, Pet Handler Pro Certificate | **7unziia**: Parrot (FR) |
-| 09:11 | **kayathe_kayakoff**: Reindeer Dragon ×6 | **Bench4812**: Pom Pom Lemming ×18 |
-| 09:11 | **dorkze**: Frost Dragon (MFR), Cow (FR), Rain Cloud Hat, Spring Bunny Hood | **cvrrupttq**: Crow (MFR), Strawberry Shortcake Bat Dragon (MFR) |
-| 09:11 | **noka_pro6**: Amber Butterfly (MR) | **Kiwiipetal**: Ride-A-Pet Potion ×2 |
-| 09:11 | **ItzKiaraWithIce**: Violet Butterfly | **Itz_loxins**: Ride-A-Pet Potion |
-| 09:11 | **Someone2483852**: Ride-A-Pet Potion | **Themr_harlen0220**: Cupcake Sprinkle Wings |
-| 09:11 | **rosazockt**: Glormy Dolphin (NFR) | **TAPOK217**: Pretty Pony, Chocolate Dutch Guinea Pig |
-| 09:06 | **Itsyourgirl_Yen**: Panda (NFR) | **auuia**: Pupcicle (M) |
+| 09:16 | **nas_hp44**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×3 | **morgenstern67228**: Crocodile (R) |
+| 09:16 | **oOWilDig0n0oO**: Ride-A-Pet Potion | **ItzKiaraWithIce**: Skele-Rex, Water Opossum (N) |
+| 09:16 | **seejapan**: Candicorn | **pecrylover123**: Rain Cloud Hat |
+| 09:16 | **robloxcuanne13**: Jester Dragon (FR) | **pecrylover123**: Dango Penguins (N) |
+| 09:16 | **alexa203048**: Mermicorn (R) | **irrisxo**: Pig (R), Swan (FR) |
+| 09:16 | **Basilisk345s**: Cow (FR) | **vincecarlthe1**: Fly-A-Pet Potion ×18 |
+| 09:16 | **xqde1xalt3**: Dalmatian (R), Bee (R), Monkey (R) | **irrisxo**: Dalmatian (FR) |
+| 09:16 | **clavio000**: Hare (NR) | **emily66676741**: Lynx (MR) |
+| 09:16 | **itsvaleriaotz**: Snow Cone Stand, Lemonade Stand, Hotdog Stand | **procrastinatinqq**: Ride-A-Pet Potion |
+| 09:16 | **TrvstedEmX**: Chihuahua ×10 | **Dy1an9898**: Fly-A-Pet Potion |
+| 09:16 | **Yupiterd**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **roblox_user_4753536563**: Harp Seal (NFR) |
+| 09:16 | **Shhdhehdneirjndnd**: Owl (MFR), Parrot (MFR), Golden Hummingbird (MFR) | **GrowGardenCharlie**: Giraffe (MFR) |
+| 09:16 | **PixiePawsTrade**: Reindeer Dragon (M) ×3 | **Ricardojimenezelpro**: Strawberry Hatchlings |
+| 09:16 | **GabbrietteBechteI**: Hot Doggo (R), Moonbeam Peacock (R), Pig (FR), Border Collie, Chocolate Dutch Guinea Pig (N), Golden Hamster (MFR), Nautilus (MFR), Arctic Hare (MFR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **snowdrift18**: Peppermint Penguin (N) |
+| 09:16 | **FACTYOU_55**: Reindeer Dragon ×18 | **noka_pro6**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
