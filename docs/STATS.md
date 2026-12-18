@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 10:40 UTC by the scrape workflow._
+_Updated 2026-12-18 10:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 10:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 67,590 | 2026-12-18T10:40 |
-| elve | 38 | 76,632 | 2026-12-18T10:40 |
+| amvgg | 38 | 67,768 | 2026-12-18T10:45 |
+| elve | 38 | 76,658 | 2026-12-18T10:46 |
 
-## AMVGG completed trades: 181,129 total
+## AMVGG completed trades: 181,146 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 1,543 |
+| 2026-12-18 | 1,560 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 10:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:40 | **Jadameigo**: Turtle (FR), Kangaroo (FR) | **lera64701**: Goose (FR) |
-| 10:40 | **andrii911706**: Goose (R), Ride-A-Pet Potion | **cxastlez**: Ring-Tailed Lemur (NR), Red Dutch Guinea Pig (NFR), Spring Bunny Hood, Spring Bunny Nose, Fly-A-Pet Potion ×2 |
-| 10:40 | **123Itz_Charlotte**: Ride-A-Pet Potion | **marderina0**: Dragonfruit Fox |
-| 10:40 | **kukisand_cream**: Balloon Unicorn (FR), Great Pyrenees (MFR) | **y1rahzz**: Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR) ×2, Cow |
-| 10:40 | **Adim255**: Balloon Unicorn (FR) | **lockefoo**: Royal Mistletroll (MFR) |
-| 10:40 | **maryaltacc_02**: Goose (FR), Alpaca (FR), Great Pyrenees (MFR) | **dadashghashang**: Turtle (FR), Kangaroo (NFR), Flamingo, Ice Cream Cone Hat, Flash Weasel, Spring Bunny Hood, Propeller Hat, Cotton Candy Hat, Alien Eyes Hat, Pet Handler Pro Certificate |
-| 10:40 | **Mika_MILKKA**: Fly-A-Pet Potion, Garden Snake | **Marmuladu_cute**: Pet Handler Pro Certificate |
-| 10:40 | **iconic_eb**: Hare, Chihuahua, Hooray | **maddiea1982**: Polar Bear |
-| 10:40 | **elize2315**: Goose (FR), Hot Doggo (FR), Fairy Bat Dragon (FR), White Amazon (R) | **varmitrof**: Peppermint Penguin (NFR) |
-| 10:40 | **nawfa_1212**: Dragonfruit Fox (R) | **gggpppgggppp1**: Fly-A-Pet Potion |
-| 10:40 | **Elmasinsano_392**: Chicken (R) | **gggpppgggppp1**: Fly-A-Pet Potion |
-| 10:40 | **foramvggonlyy**: Winged Horse (MFR) | **ll_90dfhj**: Mushroom Friend (MFR) |
-| 10:40 | **sheetyoupoop**: Hare (NR) | **LUVS3MELON**: Munchkin Cat (FR), Mongoose (NR), Pomeranian (M) |
-| 10:40 | **cdtapas**: Copycat, Blue Whale (N) | **vreg42**: Ride-A-Pet Potion ×5 |
-| 10:40 | **Beronika_40**: Reindeer Dragon ×7 | **sw33tlyzs**: Ride-A-Pet Potion |
+| 10:45 | **sosuna000**: Hot Doggo (R), Munchkin Cat | **Mnenormalno_0**: Turtle (NFR) |
+| 10:45 | **rasediva**: Pet Handler Pro Certificate ×4, Glyptodon Ducky (M) | **Vixen9101**: Yellow Butterfly (M), Puptune (MR) |
+| 10:45 | **Poppycatplays909**: Pain au Chat, Chihuahua, Chilling Spider | **Marmuladu_cute**: Purrowl (N) |
+| 10:45 | **D4isy_mxx321**: Dodo (NFR) | **Lda280**: Halloween White Mummy Cat (NR), Bee (NFR), King Bee (NR), Birthday Butterfly 2024 (FR) |
+| 10:45 | **lysae_08**: Arctic Reindeer (MFR) | **lockefoo**: Frost Dragon (FR) |
+| 10:45 | **D14N4XX**: Ride-A-Pet Potion ×8, Ballet Swan | **bambidibidibambam24**: Tiny Wings |
+| 10:45 | **lalalou2223**: Goose (R), Alpaca (R), Alpaca, Mermicorn (FR) | **alexgameminecraft**: Giant Panda (FR) |
+| 10:45 | **biyafleurxadm**: Crystal Egg ×18 | **CheerForever_Amyrah**: Ride-A-Pet Potion |
+| 10:45 | **DRZeBRol**: Turtle (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 | **neverxl1**: Chocolate Chip Bat Dragon (FR) |
+| 10:45 | **Luckstarbucks7**: Fly-A-Pet Potion | **allenkaizer_21**: Harp Seal (R) |
+| 10:45 | **littlexgigiii**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **NotSweatyOnion**: Groundhog |
+| 10:45 | **babiddgon**: Reindeer Dragon (N) ×3 | **life1lxss**: Fly-A-Pet Potion |
+| 10:45 | **amysweetprincess**: Chocolate Dutch Guinea Pig (MFR), Alpaca (FR), Unicorn Horn, Toasty Red Panda (MR), Skelicorn (MFR), Spring Bunny Hood | **emimatcha67**: Cryptid (FR) |
+| 10:45 | **Selki_202**: Copycat | **xlebyshek_kolbaska0**: Pet Handler Pro Certificate ×3 |
+| 10:45 | **audrinab05**: Candicorn, Hare (NR), Ghost Dog (NR), Great Pyrenees (M), Choco Penguin (M), Cherub Chipmunk (MR), Spring Bunny Hood | **fightergaming11**: Christmas Pudding Pup (MFR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
