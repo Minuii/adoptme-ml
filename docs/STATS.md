@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 05:41 UTC by the scrape workflow._
+_Updated 2026-12-18 05:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 05:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 58,423 | 2026-12-18T05:41 |
-| elve | 38 | 65,939 | 2026-12-18T05:40 |
+| amvgg | 38 | 58,580 | 2026-12-18T05:45 |
+| elve | 38 | 65,973 | 2026-12-18T05:46 |
 
-## AMVGG completed trades: 180,439 total
+## AMVGG completed trades: 180,441 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 853 |
+| 2026-12-18 | 855 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,6 +39,8 @@ _Updated 2026-12-18 05:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:45 | **x3Snuggle_Bunnyx3**: Dire Wolf (N), Burger Bear | **Blossomnight321**: Snowshoe Hare ×10 |
+| 05:45 | **x3Snuggle_Bunnyx3**: Pupcicle ×2 | **Blossomnight321**: Pom Pom Lemming ×15 |
 | 05:41 | **cookie_mybaby7**: Ride-A-Pet Potion ×7 | **xxmastercroxX2**: Frost Fury (FR) |
 | 05:41 | **hunter_56010**: Reindeer Dragon ×10 | **aoqweza**: Ride-A-Pet Potion |
 | 05:41 | **IN3AL0H4**: Mermicorn (FR), Rain Cloud Hat, Shark Puppy (FR), Fly-A-Pet Potion | **auliya_indo1**: Dalmatian (FR) |
@@ -52,8 +54,6 @@ _Updated 2026-12-18 05:41 UTC by the scrape workflow._
 | 05:41 | **killerman_xd1**: Dragonfly ×15 | **lucasangelogarc**: Ride-A-Pet Potion |
 | 05:41 | **ybbwth**: Kangaroo (FR), Albino Monkey (FR) | **Iluvcatstheyarekool**: Sugar Glider (FR) |
 | 05:41 | **Iluvcatstheyarekool**: Dalmatian (FR) | **dedeprodc**: Cabbit (FR), Candicorn (FR) |
-| 05:36 | **Xxxxashhhh**: Fly-A-Pet Potion | **Aiziee000**: Snow Monkey |
-| 05:36 | **lapotaxie_ECM**: Cabbit (FR), Pig (R) | **omlisage_amvgg**: Mini Pig (FR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
