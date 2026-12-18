@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 08:26 UTC by the scrape workflow._
+_Updated 2026-12-18 08:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 08:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 63,496 | 2026-12-18T08:25 |
-| elve | 38 | 71,761 | 2026-12-18T08:25 |
+| amvgg | 38 | 63,658 | 2026-12-18T08:30 |
+| elve | 38 | 71,777 | 2026-12-18T08:30 |
 
-## AMVGG completed trades: 180,800 total
+## AMVGG completed trades: 180,827 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 1,214 |
+| 2026-12-18 | 1,241 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 08:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:25 | **Keona_Zoy**: Pet Handler Pro Certificate ×3 | **user9461037**: Unicorn (NFR) |
-| 08:25 | **xiomara06279**: Reindeer Dragon ×12 | **kotik_tortik280**: Ride-A-Pet Potion |
-| 08:25 | **devouringyourheart**: Moose Calf (MFR), Rain Cloud Hat, Unicorn Horn | **xv1evx**: Groundhog (MFR) |
-| 08:25 | **kajaterezka**: Chihuahua ×5, Cattuccino | **lynnnaaxx**: Ride-A-Pet Potion |
-| 08:25 | **hisforeverndalways**: Munchkin Cat, Alley Cat, Hare | **ChillerTyr**: Rain Cloud Hat |
-| 08:25 | **CloakClover8169**: Ride-A-Pet Potion | **chris_0z**: River Otter (M) |
-| 08:25 | **lollucio251**: Pain au Chat ×4 | **C4t_m3l0n**: Ride-A-Pet Potion |
-| 08:25 | **lxckynagi**: Reindeer Dragon ×18 | **Morin_ngl**: Fly-A-Pet Potion |
-| 08:25 | **enadalhade**: Candicorn (MFR), Chocolate Chip Bat Dragon (R), Fairy Bat Dragon, Fly-A-Pet Potion ×2 | **klaythomp08**: Black-Chested Pheasant (MFR) |
-| 08:25 | **maksim19835**: Unicorn Horn, Strawberry Hatchlings (R), Strawberry Hatchlings | **maryaltacc_02**: Cow (FR) |
-| 08:25 | **chumemew**: Siamese Cat (FR), Pomeranian | **thomasgrey_348**: Shark Puppy, Strawberry Hatchlings, Jester Dragon, Ride-A-Pet Potion ×3 |
-| 08:25 | **Darylyn_xdddd**: Mini Schnauzer, Munchkin Cat | **Lolaa_chn**: Munchkin Cat (R) |
-| 08:25 | **ltnaii**: Magic House Door, Classic Trade Stand | **KlennXP**: Unicorn |
-| 08:25 | **foovva**: Turtle (FR) | **jypit0410j**: Kangaroo (FR), Frost Fury (FR) |
-| 08:25 | **Omar2002548**: Strawberry Hatchlings ×4, Propeller Hat | **shesheshy**: Strawberry Hatchlings (N) |
+| 08:30 | **Dina_36570**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion, Purrowl (N) | **DedaAdoptMe**: Pig (R) |
+| 08:30 | **odetied**: Candicorn, Strawberry Hatchlings, Cloud Car, Spring Bunny Hood | **wakakayanrh**: Strawberry Shortcake Bat Dragon |
+| 08:30 | **qw_0ex8**: Ice Cube (MR) | **11kiradog**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 08:30 | **milka4567890134**: Cow (NFR), Peppermint Penguin (FR), Candyfloss Chick (FR), Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×5, Cake Friend (NR) | **superawesome0528**: Balloon Unicorn (FR) |
+| 08:30 | **sveonghyeon**: Strawberry Hatchlings | **eivylia**: Ride-A-Pet Potion ×8 |
+| 08:30 | **arsenio_aj**: Midnight Dragon (R) | **Hary4ka_love**: Tortuga de la Isla (R) |
+| 08:30 | **antilucqa**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate ×2, Elf Hat | **hohotushechka1**: Arctic Fox |
+| 08:30 | **Larryy7890**: Frostbite Bear (R), Ninja Monkey (NFR), Alley Cat, Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×9 | **NotSweatyOnion**: Cow (FR) |
+| 08:30 | **bvyarr**: Christmas Pudding House | **cmbzdr**: Snowball Pug |
+| 08:30 | **Emmatereleks**: Shadow Dragon (NFR), Axolotl (MFR), Peppermint Penguin (NFR), Arctic Dusk Dragon (NR), Hyena (NR), Rose Dragon ×2 | **milotaikgamer**: Haetae (MFR) |
+| 08:30 | **Sabonadil5**: Undead Jousting Horse (MFR), Fairy Bat Dragon (NFR) | **TOY_BONIE1916**: Monkey King (MFR) |
+| 08:30 | **sammrgrc**: Unicorn Backpack | **kitty245795**: Fly-A-Pet Potion ×2 |
+| 08:30 | **eivylia**: Munchkin Cat (R) | **wrixcte**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4, Pet Handler Pro Certificate ×2 |
+| 08:30 | **racerjoy**: Parrot (NFR), Crow (NFR), Evil Unicorn (FR) ×2, Parrot (FR) ×3, Hedgehog (FR), Candicorn (FR) | **method611491**: Owl (MFR) |
+| 08:30 | **gh0steddsoull**: Strawberry Hatchlings, Ride-A-Pet Potion ×3 | **Sunshineyskies**: Munchkin Cat |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
