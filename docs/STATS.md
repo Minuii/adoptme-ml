@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 05:46 UTC by the scrape workflow._
+_Updated 2026-12-18 05:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 05:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 58,580 | 2026-12-18T05:45 |
-| elve | 38 | 65,973 | 2026-12-18T05:46 |
+| amvgg | 38 | 58,894 | 2026-12-18T05:56 |
+| elve | 38 | 66,461 | 2026-12-18T05:55 |
 
-## AMVGG completed trades: 180,441 total
+## AMVGG completed trades: 180,466 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 855 |
+| 2026-12-18 | 880 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 05:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:45 | **x3Snuggle_Bunnyx3**: Dire Wolf (N), Burger Bear | **Blossomnight321**: Snowshoe Hare ×10 |
-| 05:45 | **x3Snuggle_Bunnyx3**: Pupcicle ×2 | **Blossomnight321**: Pom Pom Lemming ×15 |
-| 05:41 | **cookie_mybaby7**: Ride-A-Pet Potion ×7 | **xxmastercroxX2**: Frost Fury (FR) |
-| 05:41 | **hunter_56010**: Reindeer Dragon ×10 | **aoqweza**: Ride-A-Pet Potion |
-| 05:41 | **IN3AL0H4**: Mermicorn (FR), Rain Cloud Hat, Shark Puppy (FR), Fly-A-Pet Potion | **auliya_indo1**: Dalmatian (FR) |
-| 05:41 | **lollucio251**: Pain au Chat (N) | **M4NDY822**: Ride-A-Pet Potion |
-| 05:41 | **donadolucro**: Alicorn (N), Reindeer Dragon ×2, Purrowl, Dragon, Ms. Muffet (N) ×2 | **meny_net777**: Ride-A-Pet Potion |
-| 05:41 | **KatsuTatsuya**: Arctic Reindeer (R), Kangaroo (NFR), Turtle (FR), Cow (FR) ×2, Flaming Fox (MFR), Kangaroo (FR), Cow | **kittycutecat11130**: Frost Dragon (FR) |
-| 05:41 | **princessolivahehe**: Unicorn Horn, Hot Doggo (FR), Siamese Cat (NFR), Spring Bunny Hood, Fly-A-Pet Potion ×3, Spring Bunny Feet, Ride-A-Pet Potion, Ram ×2 | **ciqsaftersx**: African Wild Dog (FR) |
-| 05:41 | **sveonghyeon**: Copycat | **amvggacc_tra**: Ride-A-Pet Potion ×5 |
-| 05:41 | **cxastlez**: Munchkin Cat, Ride-A-Pet Potion, Pink Cat Ear Headphones | **MILITH_2**: Tilcayo (FR) |
-| 05:41 | **cloveyt_gaming**: Candicorn (FR) ×2, Candicorn (R) ×2, Kangaroo (R), Albino Monkey (FR) | **dedeprodc**: Mini Pig (FR) ×2 |
-| 05:41 | **killerman_xd1**: Dragonfly ×15 | **lucasangelogarc**: Ride-A-Pet Potion |
-| 05:41 | **ybbwth**: Kangaroo (FR), Albino Monkey (FR) | **Iluvcatstheyarekool**: Sugar Glider (FR) |
-| 05:41 | **Iluvcatstheyarekool**: Dalmatian (FR) | **dedeprodc**: Cabbit (FR), Candicorn (FR) |
+| 05:56 | **XzStarry4AKnightpAGh**: Reindeer Dragon ×12 | **xxmastercroxX2**: Ride-A-Pet Potion |
+| 05:56 | **mewdiekd**: Burger Bear | **BIg_BoRdy**: Catte |
+| 05:56 | **starlight_nunn6395**: Unicorn (NFR), King Bee (NFR), Golden Penguin (FR), Chocolate Dutch Guinea Pig | **1dvotx**: Arctic Fox (FR) |
+| 05:51 | **imamsharkie**: Business Monkey (N) | **PARAZITKA14888**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 05:51 | **human4691236**: Cryptid | **YuroMiyuk1**: Strawberry Shortcake Bat Dragon (NFR) |
+| 05:51 | **aveilqaa**: Bat Dragon (FR), 2022 Birthday Party Horn, 2022 Birthday Cake | **ArdaEOYT**: Cryptid (MFR) |
+| 05:51 | **XzStarry4AKnightpAGh**: Reindeer Dragon ×12 | **EdenTheClown07**: Ride-A-Pet Potion |
+| 05:51 | **cotoncolector**: Arctic Fox (FR), Crocodile (FR), Lamb (R) | **qwo0wer1**: Turtle (FR) |
+| 05:51 | **Barthsimson2007**: Cow | **Jugernaunt017**: Munchkin Cat, Sheeeeep, Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate ×2 |
+| 05:51 | **CalixsAltgaming**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate ×4, Aussie Egg, Alley Cat | **xstrawbunniii**: Turtle (FR) |
+| 05:51 | **qlltm**: Mini Pig (R), Goose ×2, Turtle (FR), Ride-A-Pet Potion | **nuggets0162**: Parrot (FR) |
+| 05:51 | **sveonghyeon**: Copycat | **amvggacc_tra**: Ride-A-Pet Potion ×5 |
+| 05:51 | **Gojos_butteryfoot**: Owl (FR), Head Chef, Icy Porcupine (MFR), Chocolate Chip Bat Dragon Backpack, Hamster (R) | **w_dvni**: Cryptid (NFR) |
+| 05:51 | **Anikinaoaoa**: Chihuahua ×2, Pine Marten ×4, Tanuki ×2, Beluga Whale, Fanghorn Tortoise, Evil Chickatrice, Evil Basilisk | **ikabackflip**: Ride-A-Pet Potion ×2 |
+| 05:51 | **Anikinaoaoa**: Trapdoor Snail ×2, Praying Mantis ×3, Komodo Dragon ×2, Gingerbread Reindeer, Fanghorn Tortoise, Angus Calf, Badger ×4, Dire Wolf, Tanuki ×2, Beluga Whale | **ikabackflip**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
