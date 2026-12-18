@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 16:01 UTC by the scrape workflow._
+_Updated 2026-12-18 16:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 16:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 77,775 | 2026-12-18T16:01 |
-| elve | 38 | 87,886 | 2026-12-18T16:01 |
+| amvgg | 38 | 78,106 | 2026-12-18T16:11 |
+| elve | 38 | 88,426 | 2026-12-18T16:11 |
 
-## AMVGG completed trades: 182,254 total
+## AMVGG completed trades: 182,278 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 2,668 |
+| 2026-12-18 | 2,692 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 16:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:01 | **yekilya**: Parrot | **GrindAccount_N1**: Kangaroo (FR) ×2, Kangaroo (NFR), Strawberry Shortcake Bat Dragon (FR), Arctic Reindeer (FR) |
-| 16:01 | **jujubak2892**: Balloon Unicorn (NFR) | **Arnoud_08**: Border Collie (MFR), Werewolf (MFR), Strawberry Hatchlings (NFR), Tortuga de la Isla (MFR), Rain Cloud Hat, Dragonfruit Fox (MFR) |
-| 16:01 | **XxKaisamGamerxX**: Frost Dragon (FR), Owl (FR) | **L3mon_Pl4ys**: Owl (NFR) |
-| 16:01 | **hava260**: Fly-A-Pet Potion, Dark Choccybunny | **Lila_Chanbibi**: Snowshoe Hare (M) |
-| 16:01 | **1994_Speed**: Stray Cat Dragon (N), River Otter (N), Mummy Spider (N), Admin Abuse Egg ×2 | **YOKOZ303**: Hooray Pink Mega Neon Paint |
-| 16:01 | **uandmeforever8**: Frost Dragon (NFR), Evil Unicorn (NFR), Turtle (FR), Hot Doggo, Cow (FR), Cerberus (MFR), Aurora Fox (NR), Tilcayo, Catte (N) | **momhatemeuwu**: Bat Dragon (FR) |
-| 16:01 | **WillyUwU0**: Goose (R), Ride-A-Pet Potion | **littlex_w**: Goose (FR) |
-| 16:01 | **Nekotin_666**: Dragonfruit Fox (N), Fly-A-Pet Potion, Pain au Chat ×4 | **its_kiki104**: Strawberry Hatchlings |
-| 16:01 | **patya57893**: Choco Penguin (N), Classic Trade Stand | **TreintaFleur**: Ride-A-Pet Potion |
-| 16:01 | **Aownzis**: Haetyphoon (R) | **kltynsmm**: Ride-A-Pet Potion ×2 |
-| 16:01 | **Goffrua3**: Great Pyrenees (R) | **so_imJoys**: Unicorn |
-| 16:01 | **alohaxstephhh**: Red Squirrel (N), Leopard Cat (N), Pink Betta Fish (N), Pom Pom Lemming (N) | **lunazayas12**: White Sand Dollar (N) |
-| 16:01 | **lalafan966**: Dalmatian (FR), Kangaroo (R), Fly-A-Pet Potion, Aurora Fox (NFR) | **coldgoodbyes**: Sugar Glider (NFR) |
-| 16:01 | **AlinaAW16**: Fly-A-Pet Potion | **quinniaqila**: Ride-A-Pet Potion ×2 |
-| 16:01 | **Xyi_bobrov4**: Ride-A-Pet Potion | **ilovemysercan**: Reindeer Dragon ×2 |
+| 16:11 | **lera64701**: Turtle (FR), Kangaroo (FR) | **evvixks**: Goose (FR) |
+| 16:11 | **ahi2316**: Turtle (FR), Water Rabbit (M), Ice Cream Cone Hat | **CallMehMigz**: Goose (FR) |
+| 16:11 | **ziasantos12**: Spring Bunny Hood, Amami Rabbit (N), Head Chef | **sxftBlossomBR**: Toaster Hat, Panda Pal |
+| 16:11 | **p1xZ0n**: Poodle (M) ×3 | **Speccix**: Ride-A-Pet Potion |
+| 16:11 | **fitt04_08**: Sugar Glider (FR) | **Mason_lol424**: Cow (FR) |
+| 16:11 | **MYB505**: Shetland Pony White (MR), Wolf | **ellapto**: Spring Bunny Hood |
+| 16:11 | **tired_ooflifenumb**: Christmas Pudding Pup (FR) | **Its_Dolletta**: Lamb (FR), Ram |
+| 16:11 | **fox_100l**: Turtle (NFR), Peppermint Penguin (FR), Kangaroo | **lumina2015**: Evil Unicorn (FR) |
+| 16:11 | **alina39482**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate | **ItzKiaraWithIce**: Sea Turtle (M), Purrowl (M), Pupcicle (N) |
+| 16:11 | **kaka_012385**: Arctic Reindeer (FR), Ride-A-Pet Potion | **RON234I**: Alpaca (R), Pig |
+| 16:11 | **Oles_08**: Ride-A-Pet Potion | **blueberryXx506778**: Rose Quartz Glow Mega Neon Paint |
+| 16:11 | **iiimaya_xox**: Frost Unicorn (NFR), Bush Elephant (FR), Munchkin Cat | **Whitemen5323**: Jousting Horse (MFR) |
+| 16:11 | **QueenBlazeSlime2006**: Giraffe (FR), Flamingo (FR) | **Arenn_1010**: Blazing Lion (NFR), Fairy Bat Dragon (FR) |
+| 16:11 | **DiogoxAiku**: Ride-A-Pet Potion | **fd43730**: Reindeer Dragon ×16 |
+| 16:11 | **enadalhade**: Diamond Butterfly (FR) | **NURSAUKZ**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
