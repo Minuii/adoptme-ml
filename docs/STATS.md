@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 15:46 UTC by the scrape workflow._
+_Updated 2026-12-18 15:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 15:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 77,228 | 2026-12-18T15:45 |
-| elve | 38 | 87,206 | 2026-12-18T15:46 |
+| amvgg | 38 | 77,569 | 2026-12-18T15:56 |
+| elve | 38 | 87,851 | 2026-12-18T15:55 |
 
-## AMVGG completed trades: 182,194 total
+## AMVGG completed trades: 182,213 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 2,608 |
+| 2026-12-18 | 2,627 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 15:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:45 | **Robik11Bobik**: Arctic Fox (R) ×2, Snowball Pug (M), Candy Hare (NR), Ram (NFR) | **nameless_95**: Llama (MFR) |
-| 15:45 | **Wolf_milena50**: Wyvern (NFR), Reindeer Dragon ×3 | **the3reveng**: Ride-A-Pet Potion ×2 |
-| 15:45 | **Jana_ashtetic**: Ride-A-Pet Potion ×4, Ice Cream Cone Hat | **khyzertumirangtres**: Sea Slug |
-| 15:45 | **noka_pro6**: Kangaroo (FR), Reindeer Dragon ×2 | **Ledi_Leska2009**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×3 |
-| 15:45 | **AugustTrading2025**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **llanprolol1**: Hot Doggo (R) |
-| 15:45 | **erosproject**: Mermicorn (NR), Cryptid (NFR), Ring-Tailed Lemur (NR) | **zeejnaa**: Mermicorn (MFR) |
-| 15:45 | **eggandyhaha**: Rainbow Maker, 2022 Birthday Cake, 2022 Birthday Party Hat, 2022 Birthday Cupcake Shoes, Dragonfruit Fox (M), Fairy Bat Dragon (FR), Copycat (NR), Happy Duckling (MR), Candicorn | **elchris2008**: Strawberry Tortle (MFR) |
-| 15:45 | **loome587**: Rose Dragon | **arinkiss100**: Fly-A-Pet Potion, Pet Handler Pro Certificate |
-| 15:45 | **Bacontop1of100**: Cow (FR), Kangaroo (FR) ×2 | **enswelllll**: Cow (NFR) |
-| 15:45 | **Hungry_Sleppy**: Apple Crumble Mega Neon Paint, Flower Aura, Purple Heart Glasses | **ziggylili0**: Fly-A-Pet Potion |
-| 15:45 | **qwo0wer1**: Fly-A-Pet Potion | **Robloxiana_xxx2011**: Pet Handler Pro Certificate |
-| 15:45 | **FACTYOU_55**: Reindeer Dragon ×18 | **fd43730**: Fly-A-Pet Potion |
-| 15:45 | **ilovemysercan**: Mrs. Whiskerpips (MR), Tealwood Monster (M), Turtle Doves (MFR), Ginger Cat (N) | **mushromsubstrate**: Strawberry Hatchlings |
-| 15:45 | **UNALO0ON**: Catte, Hooray | **ilovemysercan**: Reindeer Dragon |
-| 15:45 | **Thorniquelis**: Frost Dragon (FR) | **hvesser11**: Owl (FR), Yeti (MFR), Moose Calf (MFR) |
+| 15:56 | **guiltygrief**: Werewolf (MFR), Siamese Cat (N), Kangaroo (FR) | **edgarsroblox2013**: Owl (FR) |
+| 15:56 | **lemon55001**: Cow (FR) ×5 | **Angelfromdarkness_0**: Bald Eagle (MFR), Puffin (MFR), Turkey (R), Nautilus (NR) |
+| 15:56 | **Tigrlutim**: Toaster Hat | **age_po33**: Fly-A-Pet Potion ×5 |
+| 15:56 | **maryaltacc_02**: Candicorn (NFR) | **MAKS_TOKS2**: Hot Doggo (FR) |
+| 15:56 | **FACTYOU_55**: Reindeer Dragon ×18 | **on_ye9**: Fly-A-Pet Potion |
+| 15:56 | **Kavai_Summer3**: Monster Mansion, Wailing Mr. Whiskerpips Sticker, Soulfire Animated Sticker ×2, Science Hat, Bear Hood, Galaxy Explorer Helmet, Cheesecake Hat ×2 | **poteryalakk_denchick**: Ride-A-Pet Potion |
+| 15:56 | **Tena_IsPeakfr**: French Bulldog (MFR), Bunny Swirl (MFR), Nautilus (MR), Great Pyrenees (M), Alley Cat (NR), Arctic Fox (R), Jellyfish, Pig (R), Border Collie, Ram (N), Snowball Pug (M), Matcha Cat (R), Groundhog (R), Moose Calf | **drewsy234yolo**: African Wild Dog (FR) |
+| 15:51 | **Kaamyxa**: Admin Abuse Egg ×4 | **Farknp**: Pom Pom Lemming (N) |
+| 15:51 | **Trafi_2288**: Ride-A-Pet Potion | **mrmolletes528**: Candy Flare Mega Neon Paint, Slimingo Feather Teleporter |
+| 15:51 | **kawaii_kitten20211**: Golden Lettuce | **MiluiMaaa**: Reindeer Dragon ×18 |
+| 15:51 | **L4nsd**: Mini Pig (FR), Goose (FR), Cabbit (NFR), Peppermint Penguin (R), Chocolate Dutch Guinea Pig (MFR), Kangaroo (FR) | **coldgoodbyes**: Candyfloss Chick (MFR) |
+| 15:51 | **monalisaenjoyer**: Dango Penguins | **n_ddb22**: Fly-A-Pet Potion |
+| 15:51 | **alisawwou**: Sugar Glider (FR), Albino Monkey (FR), Arctic Fox (FR), Pig (FR) | **kitty_hrin**: Hedgehog (FR) |
+| 15:51 | **DaWsHa120**: Frost Fury (NFR), Frost Fury (F), Frost Fury (R), Arctic Fox (R) | **943049209d**: Peppermint Penguin (FR) |
+| 15:51 | **vivvlly**: Giant Panda (FR), Tiny Wings | **onimeows**: Parrot (FR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
