@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 23:40 UTC by the scrape workflow._
+_Updated 2026-12-18 23:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 23:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 95,285 | 2026-12-18T23:40 |
-| elve | 38 | 106,708 | 2026-12-18T23:40 |
+| amvgg | 38 | 95,486 | 2026-12-18T23:45 |
+| elve | 38 | 106,759 | 2026-12-18T23:46 |
 
-## AMVGG completed trades: 184,919 total
+## AMVGG completed trades: 184,924 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 5,333 |
+| 2026-12-18 | 5,338 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,6 +39,11 @@ _Updated 2026-12-18 23:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:45 | **cinammoroll_bun**: Ride-A-Pet Potion | **Coconut_milk2199**: Lebkuchilla |
+| 23:45 | **drewpy121**: Milk Choccybunny (M), Budgie Witch (N), Frozen Penguin, Catte | **miqnawi111**: Ride-A-Pet Potion |
+| 23:45 | **FG_abcde**: Lebkuchilla ×2 | **ilove8ah2ow**: Ride-A-Pet Potion ×2 |
+| 23:45 | **Copyology**: Cabbit (FR) | **CuteLinaUwU**: Cherry-On-Top, Toaster Hat, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 23:45 | **williamn14**: Ride-A-Pet Potion | **Matt_Proofs**: Crystal Egg ×18 |
 | 23:40 | **LittLe_AyTaY**: Gingerbread Friend ×4, Mouse | **KALEIGHTHEPANDA12**: Chihuahua |
 | 23:40 | **weyu000_1**: Magic House Door | **fernbanflooproa**: Ride-A-Pet Potion |
 | 23:40 | **TheAverageNoob_101**: Fly-A-Pet Potion ×3 | **hi8186571**: Ride-A-Pet Potion ×5 |
@@ -49,11 +54,6 @@ _Updated 2026-12-18 23:40 UTC by the scrape workflow._
 | 23:40 | **gorevqx**: Cherry-On-Top | **itz_viro44ka**: 2022 Birthday Party Hat, Spring Bunny Hood |
 | 23:40 | **dota2etomoyazhizn**: Ride-A-Pet Potion | **Mariya_58000**: Snowball Pug ×2 |
 | 23:40 | **bangtanfan20**: Reindeer Dragon, Diamond Dragon, Huntsman Robin, Snowy Bear ×6 | **SHIBUYAXDDD**: Snowy Cookie ×2 |
-| 23:40 | **werreriss0**: Goose (R), Alpaca (FR), Spring Bunny Feet | **Domama413**: Cow (R), Cow, Kangaroo (FR) |
-| 23:40 | **Elmasinsano_392**: Evil Chickatrice, Irish Elk, Hippo, Merry Mistletroll, Nutcracker Squirrel, Zombie Chick | **TheEndlessFlower**: Fly-A-Pet Potion |
-| 23:40 | **Domama413**: Cow (R), Cow, Kangaroo (FR) | **werreriss0**: Goose (R), Alpaca (FR), Spring Bunny Feet |
-| 23:40 | **nnoixz**: Ride-A-Pet Potion, Fairytale Egg | **omachitp**: Snow Globe Box ×15 |
-| 23:40 | **hannawoo**: Ezo Flying Squirrel (M) ×2 | **BonesKid78**: Bunny Swirl (NR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
