@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 20:46 UTC by the scrape workflow._
+_Updated 2026-12-18 20:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 20:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 88,527 | 2026-12-18T20:45 |
-| elve | 38 | 99,237 | 2026-12-18T20:46 |
+| amvgg | 38 | 88,936 | 2026-12-18T20:56 |
+| elve | 38 | 99,833 | 2026-12-18T20:55 |
 
-## AMVGG completed trades: 184,053 total
+## AMVGG completed trades: 184,122 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 4,467 |
+| 2026-12-18 | 4,536 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 20:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:45 | **Naru60027**: Tilcayo | **archivebni**: Shark Puppy |
-| 20:45 | **Sofia653842**: Dracula Parrot, Skelicorn ×2, Gingerbread Reindeer, Grave Owl, Snowy Walrus, Gumball Caterpillar | **ItssMeBrookie**: Ride-A-Pet Potion |
-| 20:45 | **herisqoit**: Fairy Bat Dragon (FR) | **Nik6329c**: Strawberry Hatchlings ×3 |
-| 20:45 | **Segzee_Bij**: Snow Globe Box ×3 | **0sshhuu0**: Retired Egg ×6 |
-| 20:45 | **evilcatsgomeow**: Giraffe, Strawberry Shortcake Bat Dragon (MFR), Cryptid (NFR) ×2, Frostbite Bear (MFR), Candicorn (MFR), Orchid Butterfly (FR), Cabbit (FR), Fairy Bat Dragon (FR) | **ArdaEOYT**: African Wild Dog (MFR) |
-| 20:45 | **xyesosebalo**: Ride-A-Pet Potion, Cherry Blossom Flower Sticker | **adoptme_farm761**: Snowy Fox |
-| 20:45 | **EvilYozy**: Cabbit (FR), Ride-A-Pet Potion | **Inclemnc**: Diamond Butterfly (FR) |
-| 20:45 | **CbonLesPates1**: African Wild Dog (FR), Unicorn Horn, Pirate Ghost Capuchin Monkey (FR), Lion Cub | **vivvlly**: Parrot (FR) |
-| 20:45 | **marq6x**: Snowman (MR), Ancient Dragon, Zodiac Minion Egg, Royal Fairytale Egg, Pandaguin Glooptodog (N), Bolt (N), Shoebill (N), Jacobin Pigeon (N) | **allotoi000**: Fly-A-Pet Potion, California Condor (MFR), Unicorn ×2 |
-| 20:45 | **Kachan_kun123321**: Reindeer Dragon ×4, Pain au Chat | **L0vinchloe**: Fly-A-Pet Potion |
-| 20:45 | **kamyalt_1**: Cabbit (NFR) | **devchunya**: Cabbit (N) |
-| 20:45 | **FRIK_RR**: Stray Cat Dragon (NR) | **wuwsweet**: Ride-A-Pet Potion |
-| 20:45 | **wolfish53**: Snow Globe Box ×18 | **martins10530**: Ride-A-Pet Potion |
-| 20:45 | **me1ody_13**: Pink Cat Ear Headphones | **annnwwy9**: Cotton Candy Hat, Pink Butterfly Wings, Pink Hightops, Gold Circle Glasses, Slug |
-| 20:45 | **ddy8t44**: Ride-A-Pet Potion ×2 | **dnei30fast**: Fly-A-Pet Potion |
+| 20:56 | **YOKOZ303**: Urban Egg, Ocean Egg | **faifyz**: Fly-A-Pet Potion |
+| 20:56 | **Inoth3r**: Chihuahua | **aloeeveraxd**: Pink Hightops |
+| 20:56 | **V1RTU3LL0**: Cow (FR) ×2, Goose (FR), Cabbit (FR) ×2 | **Vitek_228666**: Owl (FR) |
+| 20:56 | **NoraBuilder201479**: Gingerbread Friend ×18 | **Demjoiko7654**: Ride-A-Pet Potion |
+| 20:56 | **marcos19404**: Snowy Walrus ×13 | **LilybellE_27**: Ride-A-Pet Potion |
+| 20:56 | **pudimd_echocolate**: African Wild Dog, Ride-A-Pet Potion | **SkaterPlayzQueen2016**: Chocolate Chip Bat Dragon (NFR), Mule (MFR), Caterpillar |
+| 20:56 | **ucancallmerumy_0**: Cabbit (NFR), Pet Handler Pro Certificate | **disgIory**: Haetae (FR) |
+| 20:56 | **Zombie_8803**: Snowball Pug (MR) | **farkilig**: Fly-A-Pet Potion ×3 |
+| 20:56 | **Varenik_126735**: Dragon (NR) | **Raymon_exe**: Ride-A-Pet Potion |
+| 20:56 | **ju970jals**: Ride-A-Pet Potion | **Alika_Avokado9**: Snowy Fox |
+| 20:56 | **altforamvgg_x**: Snowy Fox | **ItssMeBrookie**: Ride-A-Pet Potion |
+| 20:56 | **austinstropical**: Bat Dragon (FR) | **Hikonik**: Giant Panda (NFR), Dalmatian (FR), Hedgehog, Arctic Reindeer (FR), Unicorn Horn, Kangaroo (FR), Pet Handler Pro Certificate, Ride-A-Pet Potion |
+| 20:56 | **dumme_kiwi**: Kangaroo (FR), Spring Bunny Hood, Spring Bunny Nose | **MinaBach**: Lebkuchilla (MFR) |
+| 20:56 | **zicqc**: Hedgehog (MFR) ×2, Aurora Fox (MFR), Ice Wolf (MFR), Ghost Dog (MFR), Headless Horse (MR) | **MynameIsAlezzz**: African Wild Dog (MFR) |
+| 20:56 | **j4sp3r101**: Peppermint Penguin (MFR), Mini Pig (MFR), Rainbow Maker, Angel Wings, Tiny Wings | **Its_Lillyowo**: Cryptid (MFR), 2022 Birthday Party Hat |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
