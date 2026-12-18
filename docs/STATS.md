@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 19:11 UTC by the scrape workflow._
+_Updated 2026-12-18 19:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 19:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 85,356 | 2026-12-18T19:11 |
-| elve | 38 | 95,897 | 2026-12-18T19:10 |
+| amvgg | 38 | 85,553 | 2026-12-18T19:16 |
+| elve | 38 | 95,957 | 2026-12-18T19:16 |
 
-## AMVGG completed trades: 183,454 total
+## AMVGG completed trades: 183,477 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 3,868 |
+| 2026-12-18 | 3,891 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 19:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:06 | **cuthbertbean**: Sea Slug (MFR) | **XAxelX88**: Mechapup (MFR), Candicorn (NFR), Zombie Wolf (N), Mrs. Whiskerpips (MFR) |
-| 19:06 | **Usaiaiaaqs**: Fly-A-Pet Potion, Sloth | **Ewtxth**: Ride-A-Pet Potion ×2 |
-| 19:06 | **sunfloraIs**: Lebkuchilla | **bysinka4515**: Ride-A-Pet Potion |
-| 19:06 | **wmmn7**: Catte, Snowy Cookie, Snowy Walrus | **ii_xcupid**: Lebkuchilla |
-| 19:06 | **xlux_latte**: Lebkuchilla (N), Ride-A-Pet Potion ×2, Dango Penguins ×4 | **Cocoplayzyt012**: Latte Kitsune (NFR) |
-| 19:06 | **s0ulAd0re**: Kangaroo (FR), Gecko (MFR), Fly-A-Pet Potion ×3 | **roseygamergurl8**: Chocolate Chip Bat Dragon (FR) |
-| 19:06 | **desirevic**: Gingerbread Friend (N) | **ItssMeBrookie**: Ride-A-Pet Potion |
-| 19:06 | **MENANIFY**: Ride-A-Pet Potion | **Sazyvala**: Snow Globe Box ×18 |
-| 19:06 | **MENANIFY**: Ride-A-Pet Potion | **duudettes**: Gingerbread Friend ×18 |
-| 19:06 | **wolfish53**: Snow Globe Box ×18 | **Milk2097eieu**: Ride-A-Pet Potion |
-| 19:06 | **jaredxplayzzaltacc**: Strawberry Hatchlings (N), 2022 Birthday Party Horn | **BaconxPoorll**: Goose (FR) |
-| 19:06 | **franek1234444444**: Strawberry Tortle (FR), Slimingo (NFR), Ezo Flying Squirrel (N) ×2, Hooray ×4 | **Fur0kan_344**: Candicorn |
-| 19:06 | **yanaunicorn_23**: Glyptodon (MR), Ride-A-Pet Potion ×2 | **franek1234444444**: Reindeer Dragon ×13 |
-| 19:06 | **RemplVibe**: Ride-A-Pet Potion | **eragon1000bc**: Snowy Fox |
-| 19:06 | **HanaHana759264**: Strawberry Hatchlings | **florwxde**: Gingerbread Friend (N) |
+| 19:15 | **Babot_king55**: Pig (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Kitty Biscuit, Dango Penguins, Lunar Gold Tiger (FR), Halloween Slime Mega Neon Paint, Octopus | **flower_raisa7**: Kangaroo (FR) |
+| 19:15 | **sakuriiixx**: Mermicorn Animated Sticker, Snowy Walrus, Thinking Hat, Snowy Bear ×4 | **Cccookiecatt**: Snowy Fox |
+| 19:15 | **summerg6mes**: Copycat (MFR), Sushi Penguin (MFR), Leopard Shark (MFR), Chocolate Dutch Guinea Pig (MFR) | **iix_Y4ki**: Siamese Cat (MFR), Toaster Hat |
+| 19:15 | **sonic_86822**: Goldhorn (R) | **is_Hector**: Ride-A-Pet Potion |
+| 19:15 | **SomeonexPixelz**: Aurora Fox (R) | **NotSweatyOnion**: Ride-A-Pet Potion ×3 |
+| 19:15 | **evilpearly3**: Tilcayo (R), Turtle (NFR) ×2, Turtle (FR), 2022 Birthday Cupcake Shoes, Tiny Wings | **BaconxPoorll**: Parrot (FR) |
+| 19:15 | **Laurel_Ferret**: Snowy Bear (M), Snowy Walrus (N) ×2, Lebkuchilla ×2, Snowy Fox | **Doshi_Wtapkax**: Copycat |
+| 19:15 | **angelLVSdevil20**: Mini Pig (R), Turtle (FR) ×2 | **Mor0rojenka**: Evil Unicorn (FR) |
+| 19:15 | **blushbyelle**: Yule Log Dog (MFR) | **yk_xlea**: Turtle (FR) |
+| 19:15 | **biinbodox**: Frosty Glow Mega Neon Paint, Candy Flare Mega Neon Paint, Blue Boohoo Mega Neon Paint, Velvet Fuchsia Mega Neon Paint | **L0V4ERR**: Solar Burst Mega Neon Paint |
+| 19:15 | **ycuspamacc6**: Dragonfruit Fox (MFR), Rainbow Maker, Spring Bunny Hood | **PriAbbey**: Cabbit (NFR) |
+| 19:15 | **Tllaaw**: Snowshoe Hare (N), Soulfire Animated Sticker | **ItssMeBrookie**: Ride-A-Pet Potion |
+| 19:15 | **GalaxyDreamHorse**: Peppermint Penguin (FR) | **lololog741**: French Bulldog (MFR), Amami Rabbit (MFR) |
+| 19:15 | **Shhdhehdneirjndnd**: Frostbite Bear (MFR), Santa Hat | **Traugiagaming8888**: Crow (FR) |
+| 19:15 | **LiFoMeX_XXO**: Ride-A-Pet Potion | **repentforyourpast**: Crystal Egg ×18 |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
