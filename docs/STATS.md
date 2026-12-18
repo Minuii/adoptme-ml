@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 13:31 UTC by the scrape workflow._
+_Updated 2026-12-18 13:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 13:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 72,790 | 2026-12-18T13:30 |
-| elve | 38 | 81,871 | 2026-12-18T13:31 |
+| amvgg | 38 | 73,087 | 2026-12-18T13:40 |
+| elve | 38 | 82,350 | 2026-12-18T13:40 |
 
-## AMVGG completed trades: 181,598 total
+## AMVGG completed trades: 181,645 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 2,012 |
+| 2026-12-18 | 2,059 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 13:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:30 | **EcommonSense**: Diamond Butterfly (FR) | **likecutie23**: Cabbit (FR) |
-| 13:25 | **silvergrillx**: 2022 Birthday Cake | **Babielily1**: Unicorn Horn |
-| 13:25 | **bbunzie2**: Reindeer Dragon ×6 | **1tz_Miki**: Reindeer Dragon (N) |
-| 13:25 | **ugor1985**: Sugar Glider (NFR), Sugar Glider, Siamese Cat | **alimohamd00**: Giant Panda (FR) |
-| 13:25 | **zliweili**: Dragonfruit Fox, Crimson Cape, Thunderfisher ×2, Boohoo, Bobageist, Alicorn, Blue Whale, Golden Tortoise Beetle, Pomeranian, Teddy Bear Friend, Clockwork Mouse | **wuwsweet**: Fly-A-Pet Potion |
-| 13:21 | **Maesxwrlds**: Gemstone Egg ×4 | **gggpppgggppp1**: Fly-A-Pet Potion |
-| 13:21 | **kyenleesant**: Munchkin Cat (FR), Munchkin Cat | **qw_0ex8**: Siamese Cat |
-| 13:21 | **Xnixht**: Arctic Fox (R) | **hrabs17**: 2022 Birthday Party Horn |
-| 13:21 | **iivadx**: Cupcake Scooter, Pink Scooter, 2021 Uplift Butterfly (N) | **Laktozik1**: Fly-A-Pet Potion |
-| 13:21 | **Gjhkgjhhfjhkjgl**: Ride-A-Pet Potion ×2 | **lowkey324_11**: Dragonfruit Fox (FR) |
-| 13:21 | **lukasio90**: Reindeer Dragon (MFR) | **RaYLa_BRaVe37**: Tuxedo Cat (NFR), Chihuahua (NR) |
-| 13:21 | **nikita_dobryachok**: Arctic Reindeer (FR), Fly-A-Pet Potion ×5 | **jibbalobesdaughter**: Fairy Bat Dragon (NFR) |
-| 13:21 | **blackycikobombom**: Alpaca (NFR), Groundhog | **ForgetTheNuggets**: Jellyfish (MFR) |
-| 13:21 | **ferminoi7**: Goldhorn, Latte Kitsune | **supersuslik0408**: Ride-A-Pet Potion ×3 |
-| 13:21 | **dian_diW**: Ride-A-Pet Potion, Reindeer Dragon | **ylaaylala**: Ezo Flying Squirrel (M) |
+| 13:40 | **salman_SAD123**: Cow (FR), Turtle (FR) ×2, Ride-A-Pet Potion ×4 | **Inclemnc**: Blazing Lion (FR) |
+| 13:40 | **belatt_xD**: Frost Fury (FR) | **Altaccountamvgg1**: Sakura Spirit (FR) |
+| 13:40 | **ammadOwO2**: Kangaroo (FR) ×4, Kangaroo (NFR) ×3, Kangaroo (R), Christmas Egg ×2, Jester Dragon (NFR), Ride-A-Pet Potion ×2 | **kamiqwees**: Frost Dragon (FR) |
+| 13:40 | **Yuka_yuLa**: Turtle (FR) ×3, Ride-A-Pet Potion ×3 | **jayceeneedprofit**: Alpaca, Cabbit (FR) |
+| 13:40 | **000xxxxeeewww**: Arctic Fox (R), Jester Dragon (FR), Fly-A-Pet Potion, Cotton Candy Hat, Burger Bun Hat, Bunny Ear Tiara, Ezo Flying Squirrel (N) | **Patrizia_31**: Candicorn (FR) |
+| 13:40 | **stefkazzz**: Flamingo (FR) | **g00sena**: Crocodile (R), Sheeeeep, Snow Leopard (FR), Clover Cow (FR) |
+| 13:40 | **VintageMaxx**: Fairy Bat Dragon (R), Arctic Fox | **varmitrof**: Mermicorn (FR) |
+| 13:40 | **smurf_578**: Goat (R), Pet Handler Pro Certificate ×2 | **alipolinax**: Arctic Fox (R) |
+| 13:40 | **dino_Squadjade**: Parrot | **Layla999_gamer**: Werewolf (MFR), Arctic Fox (FR) ×2 |
+| 13:40 | **lili95640**: Snowshoe Hare (N) ×2 | **Mint_M1lki**: Ride-A-Pet Potion |
+| 13:40 | **l1lyx83**: Bunny Swirl (MFR), Ostrich (MFR), Feesh (MR), Lamb (MFR), Sasquatch (M), Gecko (N), Chipmunk (N), Red Dutch Guinea Pig, Gaelic Fae (R) | **Scfterqx**: Ballet Swan (MFR) |
+| 13:40 | **aaqcez**: Grave Owl (N), Emberlight | **anya1kaX4**: Modern Mansion |
+| 13:40 | **jW54gJY35h6pO7X9N722**: Alpaca (MFR) | **awhjulia2**: Cabbit (MFR), 2022 Birthday Party Hat, Unicorn (MFR), Great Pyrenees (MFR), Snowshoe Hare (M) |
+| 13:40 | **Oneran0**: Tilcayo ×2 | **Yakubiso**: Turtle (FR) |
+| 13:40 | **onllylena**: Ride-A-Pet Potion | **KEYCHAIN246**: Rainbow Stroller |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
