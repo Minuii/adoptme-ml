@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 07:11 UTC by the scrape workflow._
+_Updated 2026-12-18 07:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 07:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 61,159 | 2026-12-18T07:11 |
-| elve | 38 | 68,931 | 2026-12-18T07:10 |
+| amvgg | 38 | 61,311 | 2026-12-18T07:15 |
+| elve | 38 | 68,966 | 2026-12-18T07:16 |
 
-## AMVGG completed trades: 180,629 total
+## AMVGG completed trades: 180,636 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 1,043 |
+| 2026-12-18 | 1,050 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,6 +39,13 @@ _Updated 2026-12-18 07:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:15 | **icanbeyoursupermanem**: Crocodile | **GenePool0808**: Puptune (MFR), Kappakid (MR) |
+| 07:15 | **icanbeyoursupermanem**: Pancake Stack | **dsxrve**: Rain Boots, Rain Hat |
+| 07:15 | **Ate_rheyaltaccount**: Muskrat (M), Purrowl (N), Snow Puma (N), Poodle (N), Mahi Mahi (N) | **XcommandoPH**: Ride-A-Pet Potion |
+| 07:15 | **PRODAZA_STARPETS**: Alley Cat (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion, White Chef Hat | **Max_game751**: Angel Wings, 2022 Birthday Party Hat, Pain au Chat ×2 |
+| 07:15 | **angACM_M0**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×2 | **Tatsumi_mine2**: Moonbeam Peacock |
+| 07:15 | **MARIATISHKA**: Shadow Dragon (FR), Pig (FR) | **Heyyygirllypopss**: Cryptid (NFR), Owl (FR), Giant Panda (FR) |
+| 07:15 | **Altapok83**: Samoyed (M) | **zalianns**: Ride-A-Pet Potion, Chick Hat |
 | 07:11 | **bbydollzs**: Toucan ×4, Endangered Egg ×5 | **yaquelin0127**: Toucan (N) |
 | 07:11 | **Elmasinsano_392**: Royal Palace Spaniel, Brown Springer Spaniel, Raccoon | **Dy1an9898**: Fly-A-Pet Potion |
 | 07:11 | **dream_smp001**: Fly-A-Pet Potion ×8, Pet Handler Pro Certificate, Ride-A-Pet Potion ×8 | **Nastymiopi**: Turtle (FR) |
@@ -47,13 +54,6 @@ _Updated 2026-12-18 07:11 UTC by the scrape workflow._
 | 07:06 | **RealDuckyDevs**: Kangaroo (NFR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×2 | **nariseaq**: Turtle (NFR) |
 | 07:06 | **frogan55**: Royal Mistletroll (MFR) ×2, Tio De Nadal (MFR), Frost Unicorn (MFR), Diamond Butterfly (NFR) ×2, Mini Pig (FR) ×2, Frost Dragon (NFR) | **ArdaEOYT**: Owl (MFR) |
 | 07:06 | **sveonghyeon**: Copycat | **TreintaFleur**: Ride-A-Pet Potion ×5 |
-| 07:06 | **lolo247243**: Golden Ladybug (NR) | **gwixxzs**: Ride-A-Pet Potion ×2 |
-| 07:06 | **River7812017**: Turtle (FR) | **the3reveng**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion |
-| 07:06 | **Oneran0**: Nessie, Unicorn (NR), Pet Handler Pro Certificate | **preppygurl_787**: Arctic Fox (R) |
-| 07:06 | **goId_ie**: Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate | **SimplicityMischief**: Horse Cycle |
-| 07:06 | **iiPrincessMaryii12**: Strawberry Hatchlings | **XxAlishaqq**: Dragonfruit Fox ×3 |
-| 07:06 | **Elmasinsano_392**: Chipmunk, English Sheepdog, Emperor Shrimp, Ibis ×2, Lunar Tiger | **Dy1an9898**: Fly-A-Pet Potion |
-| 07:06 | **Elmasinsano_392**: Shadow Dragon Ducky, Eggnog Dog, Toasty Red Panda, Frostclaw, Angus Bull, Choco Penguin | **Dy1an9898**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
