@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 20:31 UTC by the scrape workflow._
+_Updated 2026-12-18 20:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 20:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 87,912 | 2026-12-18T20:30 |
-| elve | 38 | 98,579 | 2026-12-18T20:31 |
+| amvgg | 38 | 88,303 | 2026-12-18T20:40 |
+| elve | 38 | 99,168 | 2026-12-18T20:40 |
 
-## AMVGG completed trades: 183,981 total
+## AMVGG completed trades: 184,022 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 4,395 |
+| 2026-12-18 | 4,436 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 20:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:30 | **Cerekm9**: Goldhorn (FR) | **Mikael_busk**: Dango Penguins (FR) |
-| 20:30 | **xyesosebalo**: Ride-A-Pet Potion, Kraken Sticker | **Jester23TR**: Snowy Fox |
-| 20:30 | **h4_cd**: Ride-A-Pet Potion ×2 | **reumote**: Fossil Egg, Mythic Egg, Urban Egg |
-| 20:30 | **namii_oppa7**: Ezo Flying Squirrel (M), Gold Circle Glasses | **rokthe_rok**: Pet Handler Pro Certificate |
-| 20:30 | **Izzakrx**: Crow (FR) | **kttyghoulx**: Munchkin Cat (M) |
-| 20:30 | **FelixUwUCute**: Clover Cow (MR), Queen Bee | **s3mpai8**: Toy Poodle (MFR) |
-| 20:30 | **violeta128014**: Cherub Chipmunk (M), Teddy Bear Friend (M) | **Demjoiko7654**: Fly-A-Pet Potion |
-| 20:30 | **jahmariamy**: Ride-A-Pet Potion | **Dinkarrt**: Reindeer Dragon (N) ×2 |
-| 20:30 | **kitvez**: Strawberry Hatchlings | **olya_lol5756**: Lebkuchilla (N), Kitty Biscuit, Puptune (N) |
-| 20:30 | **rosekitten321**: Goose (FR) ×2, Mini Pig (FR), Alpaca (FR), Kangaroo (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **sigmaizzmailovvvv2**: Owl (FR) |
-| 20:30 | **activexchxrli**: Giraffe (R) | **LAROBIKYT**: Parrot (NFR), Cow (FR), Frost Fury (FR), Capricorn (NFR), Water Rabbit (M), Ride-A-Pet Potion ×2 |
-| 20:30 | **MENANIFY**: Ride-A-Pet Potion | **azucar4574l**: Snow Globe Box ×18 |
-| 20:30 | **FRIK_RR**: Thunderfisher (M) | **hails2780**: Ride-A-Pet Potion |
-| 20:30 | **caraalice**: Ride-A-Pet Potion ×3 | **namii_oppa7**: Spring Bunny Nose |
-| 20:30 | **Kjsggjb**: Jester Dragon (FR) | **crvyybbys**: Zombie Buffalo (FR) |
+| 20:36 | **lQw0kss**: Ride-A-Pet Potion | **aster1a_18**: Blue Boohoo Mega Neon Paint |
+| 20:36 | **wmmn7**: Winged Horse, Thunderfisher (N) | **hails2780**: Ride-A-Pet Potion |
+| 20:36 | **DreamybunnyPlaysSnea**: Fly-A-Pet Potion, Reindeer Dragon | **svetap112233**: Ride-A-Pet Potion ×2 |
+| 20:36 | **santulobos**: Fire Stallion (N) | **LegoLady2013**: Hotdog Stand |
+| 20:36 | **TERENZ_OMG**: Parrot (FR), Mrs. Whiskerpips (MFR) | **6sugarpawz6**: Giant Panda (FR), Copycat (N) |
+| 20:36 | **grijfe8r**: Ride-A-Pet Potion ×2 | **yy12yy09**: Lebkuchilla ×2 |
+| 20:36 | **EHSTASAMKAS**: Ride-A-Pet Potion ×18 | **XARYCHIOSI**: Fly-A-Pet Potion ×10 |
+| 20:36 | **hs3231**: Huntsman Robin ×4, Lunar Gold Tiger ×2, Mochi Meow ×3, Purrowl ×3, Quetzalcoatl ×2, Royal Fairytale Egg, Sea Turtle ×2, Skelicorn | **River7812017**: Fly-A-Pet Potion |
+| 20:36 | **Vel3vet_yes**: Ride-A-Pet Potion ×4 | **mafiu141**: Spring Bunny Hood |
+| 20:36 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **bacon_2332**: Lebkuchilla |
+| 20:36 | **Lorraine_thepopgirl**: Goose (FR), Peppermint Penguin (FR), Cabbit (NFR), Halo | **amoamaximiliano**: Cryptid (NFR) |
+| 20:36 | **akdloma**: Lebkuchilla | **Gear_five3DY2**: Ride-A-Pet Potion |
+| 20:36 | **Berfin_Selin**: Snowy Cookie ×2, Hooray, Snowy Walrus | **ItssMeBrookie**: Ride-A-Pet Potion |
+| 20:36 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **6767rizzlerskibidoh**: Ride-A-Pet Potion |
+| 20:36 | **heesuukey**: Alley Cat, Vanilla Penguin | **Elmasinsano_392**: Christmas Pudding Pup |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
