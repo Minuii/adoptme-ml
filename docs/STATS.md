@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 12:46 UTC by the scrape workflow._
+_Updated 2026-12-18 12:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 12:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 71,341 | 2026-12-18T12:45 |
-| elve | 38 | 80,134 | 2026-12-18T12:46 |
+| amvgg | 38 | 71,640 | 2026-12-18T12:56 |
+| elve | 38 | 80,644 | 2026-12-18T12:55 |
 
-## AMVGG completed trades: 181,468 total
+## AMVGG completed trades: 181,510 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 1,882 |
+| 2026-12-18 | 1,924 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 12:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:45 | **wiku_350**: Snowshoe Hare (M) | **rasediva**: Pet Handler Pro Certificate |
-| 12:45 | **zliweili**: Sunglider (N), Toxic Kaijunior (R) | **rasediva**: Fly-A-Pet Potion |
-| 12:45 | **180TB**: Huntsman Robin ×17 | **margo_rinchik**: Ride-A-Pet Potion |
-| 12:45 | **shesheshy**: Santa Hat, Propeller Hat | **Lorraine_thepopgirl**: Strawberry Hatchlings |
-| 12:45 | **HOWABOUT_NoORYesIDC**: Mini Pig (MFR), Mermicorn (R), Owl (FR), 2022 Birthday Cake, Diamond Butterfly (NFR), Pet Handler Pro Certificate, Pupcicle, Unicorn ×5, Kitty Biscuit | **Marilynbrandt662**: Bat Dragon (FR) |
-| 12:45 | **YTKA_StrayKids**: Dango Penguins | **8686Romie**: Ride-A-Pet Potion |
-| 12:45 | **Ccrumbcat**: Retired Egg ×18 | **chumemew**: Pupcake |
-| 12:45 | **zliweili**: Ride-A-Pet Potion ×2 | **roblox_user_4753536563**: Fly-A-Pet Potion |
-| 12:45 | **Koreanfood_girl**: Ride-A-Pet Potion | **Leshka0304**: Ghost (N), Therapy Dog, Choco Penguin, Starfish (N), Retired Egg |
-| 12:45 | **KZ_cula**: Strawberry Shortcake Bat Dragon (R), Mermicorn (FR), Pig (R), Arctic Fox (R), Ride-A-Pet Potion ×5 | **datdjmtadatem**: Cryptid (R) |
-| 12:45 | **awsrrex**: Hot Doggo, Shark Puppy | **Diamondstar_plays**: Mini Pig |
-| 12:45 | **ulyankarw**: Ride-A-Pet Potion ×3 | **lalalou2223**: Unicorn Backpack |
-| 12:45 | **zliweili**: Kakapo (N), Japanese Snow Fairy (N), Mouse (N), Caramelgeist (N), Poodle (N), Water Opossum (N), Thunderfisher (N), Glyptodon Ducky (N), Lynx, Golden Dragon | **soonki_0325**: Fly-A-Pet Potion |
-| 12:45 | **02_Hxl**: Elephant (FR) | **ssosena**: Pig (FR), Ride-A-Pet Potion ×6 |
-| 12:45 | **BloxburgcharIie**: Elephant (R) | **elchris2008**: Albino Monkey |
+| 12:56 | **itsLevi_storm697**: Strawberry Hatchlings (FR), Strawberry Hatchlings ×3 | **Mufubunny**: Unicorn Horn, Rain Cloud Hat |
+| 12:56 | **akira_shinz**: Ride-A-Pet Potion ×9 | **MakaylaReed07**: Fly-A-Pet Potion ×5, Pomeranian (N), Golden Unicorn, Purrowl, Glormy Crab |
+| 12:56 | **unicorn59559**: Ride-A-Pet Potion ×8, Reindeer Dragon | **p4sttt**: Strawberry Hatchlings |
+| 12:56 | **KyliJen**: Strawberry Hatchlings (FR), Caterpillar (R), Shark Puppy (R), Classic Trade Stand | **immimi36**: Peppermint Penguin (R) |
+| 12:56 | **rainthatxx**: Peppermint Penguin (FR), Unicorn (NR) | **pecrylover123**: Flash Weasel (M) |
+| 12:56 | **Vitamirka**: Kiwi Kiwi ×4 | **XAPD_CORE**: Ride-A-Pet Potion |
+| 12:56 | **swaroff**: Sushi Penguin (N), Purrowl, Swordfish ×4 | **Shqmpraises**: Sushi Penguin (N) |
+| 12:56 | **Mizumi_yiku**: Fly-A-Pet Potion ×9 | **pecrylover123**: Ride-A-Pet Potion ×18 |
+| 12:56 | **JeongwooOnlyMine**: Pig (R) | **oxvivv**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion |
+| 12:56 | **pecrylover123**: Dango Penguins ×3 | **yummymaks12**: Arctic Dusk Dragon |
+| 12:56 | **Yakubiso**: Cow (FR) | **itskayeeee**: Fly-A-Pet Potion ×18 |
+| 12:56 | **prettylittlesnowfox**: Ride-A-Pet Potion ×4 | **Bubble_guts55**: Ezo Flying Squirrel (M) ×2 |
+| 12:56 | **lolayummy444**: African Wild Dog (NFR) | **ilove_milkywayss**: Rainbow Maker, Undead Jousting Horse (MFR) |
+| 12:56 | **daxa468**: Stray Cat Dragon (N), Pupcicle, Mummy Spider (M) | **hygra0**: Chocolate Dutch Guinea Pig |
+| 12:56 | **DylanTheWizards**: Goose (NFR) | **AquatanaOf_Amyr**: Haetae (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
