@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-18 18:26 UTC by the scrape workflow._
+_Updated 2026-12-18 18:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 57 | 2026-11-11T1036Z | 2026-12-18T0130Z |
-| amvgg | 151 | 2026-11-11T1036Z | 2026-12-18T1731Z |
+| amvgg | 152 | 2026-11-11T1036Z | 2026-12-18T1831Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 83,569 | 2026-12-18T18:26 |
-| elve | 38 | 94,028 | 2026-12-18T18:25 |
+| amvgg | 38 | 83,780 | 2026-12-18T18:31 |
+| elve | 38 | 94,047 | 2026-12-18T18:31 |
 
-## AMVGG completed trades: 183,127 total
+## AMVGG completed trades: 183,168 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 3,541 |
+| 2026-12-18 | 3,582 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 18:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:21 | **lukasio90**: Tuxedo Cat (NFR), Kiwi (R) | **hunnieee_23**: Lebkuchilla (N) |
-| 18:21 | **zeejnaa**: Mermicorn (NR) | **ksantii_bc**: Munchkin Cat (MFR) |
-| 18:21 | **clouiserose**: DJ Snooze (N) | **Alians2111jeje**: Crystal Egg ×8 |
-| 18:21 | **alipolinax**: Fossil Egg, Garden Egg, Lunar Moon Bear | **Vikakelera**: Ride-A-Pet Potion |
-| 18:21 | **Miyakox1**: Snowy Cookie ×2, Snowy Walrus ×7 | **aphrovina**: Ride-A-Pet Potion |
-| 18:21 | **those_airliness**: Rain Cloud Hat, Ice Cream Cone Hat, Ride-A-Pet Potion, Spring Bunny Hood, Strawberry Shortcake Bow | **IoveEU**: Dragonfruit Fox (MFR) |
-| 18:21 | **lily_228w**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **Inclemnc**: Ice Wolf (NFR) |
-| 18:21 | **lexiroblox3333**: Guardian Lion (R) | **misiula_1**: Snowy Bear (M) |
-| 18:21 | **Love77_sckaly**: Frost Fury (NFR) | **SantaniyxRBLX**: Fly-A-Pet Potion ×7 |
-| 18:21 | **yxxrzzcoow**: Admin Abuse Egg ×18 | **BobbyBob2626**: Ride-A-Pet Potion |
-| 18:21 | **restlesshills**: Mini Schnauzer (MFR), Blue Cat Ear Headphones | **im_a1star4**: Kiwi (MFR), Wing Hang Glider |
-| 18:21 | **GLOB4L_W4RM1NG**: Snowy Cookie, Mirai Moth, Gingerbread Reindeer ×2 | **Furryinreallaif**: Lebkuchilla |
-| 18:21 | **lexmy0_0**: Candicorn (FR) | **123_supperdupper**: Lebkuchilla ×16 |
-| 18:21 | **CrankyCrowx**: Alpaca | **Little_mau08**: Cabbit (FR) |
-| 18:21 | **swirlkazu**: Halloween White Skeleton Dog (MFR) | **FurryMangle8783**: Lebkuchilla ×7 |
+| 18:31 | **XiaoFaye1433**: Evil Unicorn (FR) | **KENZINMARS**: Queen Bee Slippers |
+| 18:31 | **PVIC124**: Peppermint Penguin (FR), Halo, Pig (R) | **koopje_123**: Strawberry Shortcake Bat Dragon (FR) ×2 |
+| 18:31 | **herosan83**: Strawberry Hatchlings ×2 | **AriaIsTheBestYaaaa**: Fly-A-Pet Potion ×9 |
+| 18:31 | **Vel3vet_yes**: Lebkuchilla | **Solecitalamasbonita**: Ride-A-Pet Potion |
+| 18:31 | **karamelka486**: Siamese Cat (FR), Goose (R), Cabbit (R) | **Adopt_MeLover123454**: Hot Doggo (R), Siamese Cat (NR), Candicorn, Ride-A-Pet Potion |
+| 18:31 | **MrToy40**: Frost Dragon (FR) ×5, Evil Unicorn (FR) | **Hasannaveed2**: Blazing Lion (MFR) |
+| 18:31 | **botoxedbody**: Unicorn Horn, Border Collie (R), Ride-A-Pet Potion | **CAMlLLAZ**: Strawberry Shortcake Bat Dragon (R) |
+| 18:31 | **VITTOBUG1**: Lion (R), Lava Wolf (MR), Alley Cat (NFR), Jester Dragon (NFR), Fly-A-Pet Potion ×2 | **VENOMGO2458**: Hedgehog (FR) |
+| 18:31 | **yu1ier**: Balloon Unicorn (FR), Strawberry Shortcake Bat Dragon (FR) | **sleepy_s0ren**: Giant Panda (FR), Candyfloss Chick (FR) |
+| 18:31 | **rokthe_rok**: Mr. Whiskerpips, Mrs. Whiskerpips | **tekap55**: Snowy Walrus ×4, Snowy Bear ×9 |
+| 18:31 | **bwunnyeli**: S'mores Raccoon (MFR) | **hhyzo0**: Alley Cat (N), Mongoose (NR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 18:31 | **Backup_accout146**: German Shepherd (MFR) | **Hazel_maddy**: Dango Penguins (M) |
+| 18:31 | **Anastasika_agent**: Owl (FR), Peppermint Penguin (NFR), Ride-A-Pet Potion ×3, Gemstone Egg ×2, Kangaroo Stroller, Bready Necklace, Ezo Flying Squirrel (R) | **ZAR4IKJ_1237**: Parrot (NFR) |
+| 18:31 | **Lumina20265**: Ride-A-Pet Potion ×3 | **arrttyuuy**: Lebkuchilla ×3 |
+| 18:31 | **Tree092109**: Classic Trade Stand, Scarecrow Cat, Ginger Cat (N), Garden Egg | **tigersx_o**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
