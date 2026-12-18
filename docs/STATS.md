@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 17:16 UTC by the scrape workflow._
+_Updated 2026-12-18 17:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 17:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 80,719 | 2026-12-18T17:16 |
-| elve | 38 | 90,973 | 2026-12-18T17:16 |
+| amvgg | 38 | 81,163 | 2026-12-18T17:26 |
+| elve | 38 | 91,583 | 2026-12-18T17:25 |
 
-## AMVGG completed trades: 182,630 total
+## AMVGG completed trades: 182,677 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 3,044 |
+| 2026-12-18 | 3,091 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 17:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:16 | **Hary4ka_love**: Pet Handler Pro Certificate, Ribbon Seal (M), Onza (M), Onza (N), Amami Rabbit (N), Bubblegeist, Golden Unicorn, Easter Bunny, Golden Jaguar, Thunderfisher ×2, Highland Cow, Bunny, Admin Abuse Egg, Cracked Egg | **iluvmyselfsmmmmm**: Ice Cream Cone Hat |
-| 17:16 | **cudipee**: Giraffe ×2, Balloon Unicorn, Lion | **cannotaffordme**: Giraffe (N) |
-| 17:16 | **Kaiisxe**: Snowy Walrus ×14 | **luxury_damhils**: Ride-A-Pet Potion |
-| 17:16 | **sunnieFlow**: Candy Hare | **Kuft_RF**: Ride-A-Pet Potion ×2 |
-| 17:16 | **put_legi777**: Snowy Fox | **Kristia_Mae2009**: Ride-A-Pet Potion |
-| 17:16 | **noriakikakyoinluver**: Unicorn Backpack, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Enot_elicei**: Strawberry Hatchlings (R) |
-| 17:16 | **Koala_ql**: Snowball Pet (MFR), Tarsier (MFR) | **teddycutie7**: Kangaroo (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 17:16 | **Erum667**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×4 | **River7812017**: Arctic Fox (NR) |
-| 17:16 | **Ira4ka11**: Lebkuchilla | **eva002526272829**: Ride-A-Pet Potion |
-| 17:16 | **Altapok83**: Dango Penguins | **Timur_djan15**: Gemstone Egg, Snowy Walrus ×4, Snowy Bear ×4, Corgi (N), Sloth |
-| 17:16 | **Shayreen1234**: Water Rabbit (R) | **florence_23111**: Lebkuchilla |
-| 17:16 | **crack287458**: 2022 Birthday Party Hat | **emmaaaaxl**: Lebkuchilla ×18 |
-| 17:16 | **margini_mini**: Chocolate Chip Bat Dragon (NFR), Jester Dragon (NR) | **1mpactOO**: Goose (NFR) |
-| 17:16 | **dermo12327**: Snowy Fox, Snowy Cookie, Snowy Walrus, Snowy Bear | **MJBlissRoblox2**: Ride-A-Pet Potion |
-| 17:16 | **El1kTT**: Jester Dragon, Christmas Pudding Pup, Aurora Fox (R), Axolotl (NFR) | **blue_iceygirl1**: Unicorn (MFR) |
+| 17:26 | **27ppolx450**: Fly-A-Pet Potion | **Lola242532**: Pet Handler Pro Certificate |
+| 17:26 | **sinuhbum**: Fly-A-Pet Potion ×2 | **Lola242532**: Pet Handler Pro Certificate ×2 |
+| 17:26 | **ReoPoji**: Dire Wolf (M) | **lilladybug430**: Reindeer Dragon (NFR) |
+| 17:26 | **kynnonefan**: German Shepherd (MFR), Turtle (FR) | **Yuzukezzy**: Goose (FR) |
+| 17:26 | **unicornsparkles0926**: Maine Coon (M) | **GrahGrahSlayQueen**: Lebkuchilla (N) |
+| 17:26 | **nessuroses**: Fly-A-Pet Potion ×2 | **fatpoopy76567**: Lebkuchilla ×3 |
+| 17:26 | **smurf_578**: Snowy Cookie ×3, Snowy Walrus ×3 | **vaIxhrtz**: Ride-A-Pet Potion |
+| 17:26 | **Schizik_1059**: Snowshoe Hare (M) | **MimiBubbles_67**: Flaming Fox (R) |
+| 17:26 | **fatpoopy76567**: Cryptid (FR), Christmas Pudding Pup (FR) | **bobbubbybub**: Arctic Reindeer (NFR) |
+| 17:26 | **WHOISY4NAA**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **EtrnlSunshiine**: Bunny Swirl (MFR) |
+| 17:26 | **MirakleLady**: Sakura Spirit (FR), Platypus, Shrew (R), Black Panther, Fly-A-Pet Potion ×2, Halloween Slime Mega Neon Paint | **Itsme_Anna2000**: Kangaroo (FR) |
+| 17:26 | **nnoixz**: Ride-A-Pet Potion, Fairytale Egg | **Pypssssik**: Snow Globe Box ×18 |
+| 17:26 | **taisia_94812**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion, Maine Coon (MR) | **margo_rinchik**: Strawberry Hatchlings |
+| 17:26 | **Trafi_2288**: Cow (FR), Turtle (FR), Candicorn (R), Frost Fury (FR), Jester Dragon (NR), Sloth (FR), Skelicorn (R), Scarecrow Crow, Heart Balloon, Ice Cream Plush, Donut Stroller, Teddy Bear, Snow Monkey (R) | **PatataHervida_2**: Jekyll Hydra (NFR) |
+| 17:26 | **Shroomy_shrooms1**: Hot Doggo | **maryaltacc_02**: Flash Weasel (M) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
