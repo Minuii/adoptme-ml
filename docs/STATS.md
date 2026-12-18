@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 19:41 UTC by the scrape workflow._
+_Updated 2026-12-18 19:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 19:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 86,496 | 2026-12-18T19:40 |
-| elve | 38 | 97,158 | 2026-12-18T19:40 |
+| amvgg | 38 | 86,712 | 2026-12-18T19:46 |
+| elve | 38 | 97,221 | 2026-12-18T19:46 |
 
-## AMVGG completed trades: 183,693 total
+## AMVGG completed trades: 183,733 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 4,107 |
+| 2026-12-18 | 4,147 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 19:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:40 | **noahiix5**: Alley Cat (MFR), Pirate Hermit Crab | **AvaNari2010**: Vanilla Penguin (MFR), Tuxedo Cat (MFR), Jellyfish |
-| 19:40 | **sunfloraIs**: Lebkuchilla, Retired Egg ×3 | **Vikakelera**: Ride-A-Pet Potion |
-| 19:40 | **noahiix5**: Frosty Glow Mega Neon Paint, Hooray Pink Mega Neon Paint | **Fatykawaixd**: Lebkuchilla |
-| 19:40 | **Jdisoskdjdbd**: Strawberry Shortcake Bat Dragon (FR), Arctic Reindeer (FR), Arctic Fox (FR) | **Justamexuwu**: Cryptid (FR) |
-| 19:40 | **xyesosebalo**: Ride-A-Pet Potion | **ST4R_OMGXD**: Snowy Fox |
-| 19:40 | **lstinostalgia**: Snowy Bear ×4 | **xscar_X3**: Cocoadile (N) |
-| 19:40 | **Marwaxadoptme**: Spring Bunny Hood | **Alina_02445**: Tea Party Set |
-| 19:40 | **crawlyskin**: Chameleon (R) | **rol_s4rvent**: Lynx |
-| 19:40 | **desirevic**: Snowy Bear (M) | **imchas1_0**: Ride-A-Pet Potion |
-| 19:40 | **mommy_vka123**: Elephant (FR), Arctic Dusk Dragon, Latte Kitsune, Ride-A-Pet Potion | **lol_662720**: Shark Puppy (R), Shark Puppy |
-| 19:40 | **ilikebugspapa**: Tilcayo (R) | **LEJE56_l**: Fly-A-Pet Potion ×7 |
-| 19:40 | **imchas1_0**: Dimension Drifter (MR) | **Colossious**: Giant Black Scarab (M) |
-| 19:40 | **Skygui777**: Parrot (FR) | **ZzzTrades7**: Haetae (FR), Turtle (FR), Peppermint Penguin (R) |
-| 19:40 | **d3lvq**: Badger (N), Mummy Spider (N), Clumpty (N), Violet Friend (N), Granny Wolf (N), Irish Setter (N), Cattuccino, Zebra (N), Three Blind Mice, Purrowl | **jsvngou**: Ride-A-Pet Potion |
-| 19:40 | **hails2780**: Angus Bull (MR) | **AndresPatato**: Ride-A-Pet Potion ×4 |
+| 19:46 | **Vitek_228666**: Kangaroo (FR) | **lamarr3e**: Ride-A-Pet Potion ×18 |
+| 19:46 | **Qwel1615**: Onza (N), Waffle Wyrm (N), Hammerhead Shark (N) | **undertarred_xm**: Ride-A-Pet Potion |
+| 19:46 | **vinifoxybr32**: Fly-A-Pet Potion | **nastyxx_ww**: Ride-A-Pet Potion ×2 |
+| 19:46 | **ItzEliAftn**: Fly-A-Pet Potion | **wearyx_v**: Lebkuchilla ×2 |
+| 19:46 | **Wildflower_461**: Snowy Cookie, Count Slothula, Lebkuchilla, Snowy Walrus ×2, Gingerbread Friend, Orangutan (N), Snowshoe Hare | **12Ketti**: Fly-A-Pet Potion |
+| 19:46 | **AliceAvokadi**: Fly-A-Pet Potion | **La1Fan1del1Eddsworld**: Ride-A-Pet Potion ×2 |
+| 19:46 | **Gentelman_winter**: Pig (R) | **Militaryi_CorTak**: Peacock (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×4, Classic Trade Stand |
+| 19:46 | **Zeyndhan**: Ride-A-Pet Potion | **krytoutwix**: Snowy Bear ×9, Snowy Walrus ×9 |
+| 19:46 | **hotta_whp**: Alpaca (MFR), 2022 Birthday Party Hat, Unicorn Horn, Spring Bunny Nose | **ILOVEWHlITEBOYS**: African Wild Dog (NFR) |
+| 19:46 | **q0wwzxp**: Fairy Bat Dragon (FR), Munchkin Cat (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **kurrukuce**: Cabbit (FR) |
+| 19:46 | **Thunderdaze30**: Haetae (NFR), Hot Doggo (FR), Sugar Axolotl (N) | **ysaazik_0**: Cryptid (NFR), Cryptid (R), Cryptid (FR) |
+| 19:46 | **MiLkas_20111**: Sloth (MFR), Pancake Stack | **36k_vibezzzzz12newac**: Kitty Bat (MFR) |
+| 19:46 | **MiLkas_20111**: Candicorn (FR), Candicorn (R), Spring Bunny Feet | **qwertyy_xx01**: Sugar Glider (FR) |
+| 19:46 | **lildaminii**: Kangaroo (FR) | **JO4K3Yx**: Lebkuchilla ×18 |
+| 19:46 | **L17LYR0S3**: Cryptid (M) | **HannaMontanasing**: Monkey King (MFR), African Wild Dog, Jester Dragon (MFR) ×3, Ring-Tailed Lemur (MFR), Scorching Kaijunior (MFR), Sugar Glider |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
