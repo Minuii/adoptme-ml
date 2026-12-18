@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 16:56 UTC by the scrape workflow._
+_Updated 2026-12-18 17:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 16:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 79,850 | 2026-12-18T16:56 |
-| elve | 38 | 90,309 | 2026-12-18T16:55 |
+| amvgg | 38 | 80,070 | 2026-12-18T17:01 |
+| elve | 38 | 90,353 | 2026-12-18T17:01 |
 
-## AMVGG completed trades: 182,480 total
+## AMVGG completed trades: 182,516 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 2,894 |
+| 2026-12-18 | 2,930 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 16:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:56 | **2ilxma**: Reindeer Dragon ×12 | **Kenlangma12**: Ride-A-Pet Potion |
-| 16:56 | **iam_moon12**: Cabbit (FR), Elephant (R) | **alinka_lobabklna**: Goose (FR), Spring Bunny Hood, Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Pet Handler Pro Certificate |
-| 16:56 | **dunllx**: Hare (N), Tri-horned Treehopper | **Justlovetae**: Elephant (FR) |
-| 16:56 | **Its_socrazy**: Spring Bunny Feet | **Starxoxtt2**: Candy Cane Mega Neon Paint, Fresh Seafoam Mega Neon Paint |
-| 16:56 | **9mikoo9**: Arctic Reindeer (FR), Strawberry Hatchlings (R) | **plenik233**: Dalmatian (FR) |
-| 16:56 | **frratee**: Silverback Gorilla (R) | **chris_0z**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 16:56 | **Alina152594**: Space Fleet House | **Ponchik12U**: Ride-A-Pet Potion |
-| 16:56 | **Kategalx**: Fly-A-Pet Potion | **Lola242532**: Pet Handler Pro Certificate |
-| 16:56 | **llCrAzY_fOxll**: Hippo (NR), Lion Cub (R), Dragonfruit Fox | **hardyamal**: Strawberry Hatchlings (R) |
-| 16:56 | **FACTYOU_55**: Fly-A-Pet Potion ×5 | **Heart0p1eceee**: Ride-A-Pet Potion ×9 |
-| 16:56 | **dragonna62**: Strawberry Hatchlings (NFR) | **CASSIEGL4MSXO**: Mermicorn (R), Hooray (N) ×3, Fly-A-Pet Potion, Hooray ×3 |
-| 16:56 | **LMR1V**: Goat (M) | **cr777mm_0**: Rainbow Maker, Unicorn Horn, Munchkin Cat |
-| 16:56 | **Kenny_Leon777**: Harp Seal ×3, Stygian Owl (M) | **onllylena**: Lebkuchilla ×4 |
-| 16:56 | **Vitek_228666**: Crocodile (R) | **suzuya_juzovv**: Ride-A-Pet Potion ×12, Fly-A-Pet Potion |
-| 16:56 | **AugustTrading2025**: Hot Doggo (R) | **Nastikstanos_2018**: Sugar Glider (FR), Pet Handler Pro Certificate |
+| 17:01 | **Emidance14**: Shooting Star Board | **RadioStatic_Silence**: Ride-A-Pet Potion ×5 |
+| 17:01 | **Aleks_30Rus**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×12 | **Keona_Zoy**: Candicorn (R) |
+| 17:01 | **Thunderdaze30**: Sugar Axolotl (NFR), Albino Monkey (NFR) ×2, Kookaburra (NFR), Sheeeeep (R) | **AL3XSB4Y**: Sugar Axolotl (MFR) |
+| 17:01 | **merkyrisito**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion | **cms_6295**: Turtle (FR) |
+| 17:01 | **WilliamKesl**: Alpaca (NFR), Tiny Wings, Spring Bunny Hood, Spring Bunny Nose, Haetyphoon (R), Spring Bunny Feet, Ride-A-Pet Potion | **vibessharlie**: Crow (FR) |
+| 17:01 | **puppy_2011owo**: Chocolate Dutch Guinea Pig | **lIlIllIIlIlIIlIlIIll**: Donut Cycle |
+| 17:01 | **RemplVibe**: Arctic Fox, Bee (R) | **KOTLIKER_1**: Ride-A-Pet Potion ×9 |
+| 17:01 | **ARLEKIN4Ok1**: Pet Handler Pro Certificate | **Po_1ka**: Fly-A-Pet Potion |
+| 17:01 | **RohanXianCreates_YT**: Sugar Glider (FR) | **KSENIA_GDHD**: Kangaroo (FR), Fly-A-Pet Potion ×8, Ride-A-Pet Potion |
+| 17:01 | **hojujuonabeat**: Catte (N), Hooray Pink Mega Neon Paint, Bunny Ear Tiara | **sleepysyamz**: Shrew |
+| 17:01 | **fifi_kikie**: Alpaca (NFR), Alpaca (R) ×2, Cabbit (NFR), Cabbit (FR), Munchkin Cat (NFR), Goose (MFR), Goose (FR), Border Collie (NFR) | **Siraj6118**: Bat Dragon (FR) |
+| 17:01 | **Alana2K201**: Ride-A-Pet Potion | **Ylia_hi**: Unfortunate Eyelashes ×3 |
+| 17:01 | **AMINO4KA7U**: Copycat (R) | **williamn14**: Fly-A-Pet Potion, Pet Handler Pro Certificate, Nautilus (R), Snow Owl (R) |
+| 17:01 | **xKo4kax**: Arctic Reindeer (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion, Ancient Dragon (N), Snowshoe Hare (N) ×4, Three Blind Mice, Huntsman Robin | **justAIslandAlt**: Dalmatian (FR) |
+| 17:01 | **sonya_hello1230**: Munchkin Cat (FR), Ride-A-Pet Potion ×2 | **blu3berr1z_areBlu3**: Border Collie (FR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
