@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 17:31 UTC by the scrape workflow._
+_Updated 2026-12-18 17:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 17:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 81,358 | 2026-12-18T17:30 |
-| elve | 38 | 91,599 | 2026-12-18T17:31 |
+| amvgg | 38 | 81,791 | 2026-12-18T17:40 |
+| elve | 38 | 92,164 | 2026-12-18T17:40 |
 
-## AMVGG completed trades: 182,745 total
+## AMVGG completed trades: 182,755 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 3,159 |
+| 2026-12-18 | 3,169 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 17:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 17:36 | **ylaaylala**: Ride-A-Pet Potion, Snowy Cookie | **luuuuker1**: Lebkuchilla |
+| 17:36 | **veschka22**: Crocodile, Pig, Ice Cream Cone Hat, Fly-A-Pet Potion ×6 | **snyyyp**: Cabbit (FR) |
+| 17:36 | **Sarahi23685**: Snowy Cookie ×3, Snowy Bear ×6 | **Hasiiiiiiiiiiiii**: Ride-A-Pet Potion |
+| 17:36 | **Tree092109**: Snowy Bear ×18 | **mira112709**: Discosplosion |
+| 17:36 | **xlux_latte**: Shiba Inu (MR) | **Trynafind_annanow**: Ride-A-Pet Potion |
+| 17:36 | **Kaiisxe**: Snowy Walrus ×14 | **AriAri329**: Ride-A-Pet Potion |
+| 17:36 | **Kat_t0y**: Snowshoe Hare (M), Arctic Hare (N), Unicorn, Stingray (NR), Water Rabbit, Ride-A-Pet Potion ×2 | **Pingola_12**: Copycat (FR) |
+| 17:36 | **BossKoopaTroopa**: Frost Dragon (NFR) | **mimoiroblox1**: African Wild Dog (NFR) |
+| 17:36 | **katya_katki**: Ancient Dragon, Octopus, Classic Trade Stand | **crazycoolme1**: Ride-A-Pet Potion |
+| 17:36 | **max_maximumxx**: Ride-A-Pet Potion ×3 | **AMINO4KA7U**: Halloween White Ghost Dragon (FR) |
 | 17:30 | **mikuqzx**: Crow (FR), Goose, Copycat | **rkdwlgh0104**: Goose (NFR), Turtle (NFR), Sugar Glider (FR), Shark Puppy (R) |
 | 17:30 | **djwestie**: Tiny Wings, Ice Cream Cone Hat | **kaibodydump**: Glacier Kitsune (NFR) |
 | 17:30 | **josselynix**: Frost Dragon (FR) | **Frdvhev**: Goose (FR), Cabbit (FR), Cow (FR), Munchkin Cat (NFR), Siamese Cat (R), Sheeeeep (NR), Fairy Bat Dragon (FR), Christmas Pudding Pup (R), Kangaroo (FR), Copycat, Fly-A-Pet Potion ×2 |
 | 17:30 | **Alishanaresta**: Reindeer Dragon ×12 | **bffmade**: Lebkuchilla |
 | 17:30 | **swalexxs**: Hermit Crab (M) | **cryptidrebound**: Ride-A-Pet Potion, Snowy Walrus |
-| 17:30 | **ilove_Mikha9**: Ezo Flying Squirrel ×18 | **RosuMeli**: Ride-A-Pet Potion |
-| 17:30 | **amvgg_acc7**: Giant Panda (FR) ×2, Dragonfruit Fox (MFR), Dango Penguins (MFR), Tiny Wings | **jW54gJY35h6pO7X9N722**: Cabbit (MFR) |
-| 17:30 | **mira112709**: Ride-A-Pet Potion | **xXLima_LimonXxx**: Lebkuchilla |
-| 17:30 | **erditiri03**: Ride-A-Pet Potion | **Super_beliy**: Lebkuchilla |
-| 17:30 | **Hi_YenLing**: Ride-A-Pet Potion ×4, Teddy Bear Friend (N), Budgie Witch (N) | **luuuuker1**: Lebkuchilla ×3 |
-| 17:30 | **caraalice**: Chocolate Chip Bat Dragon (NFR), Chocolate Chip Bat Dragon (FR), Rainbow Maker, Unicorn Horn | **Pineapple67051**: Cryptid (NFR) |
-| 17:30 | **TrvstedEmX**: Chihuahua ×10 | **jannatseifi**: Fly-A-Pet Potion |
-| 17:30 | **mushromsubstrate**: Ride-A-Pet Potion | **Chokolatka1109**: Gingerbread Friend ×18 |
-| 17:30 | **lalagirlhehe8**: Snowy Walrus ×16 | **bolacha5638**: Ride-A-Pet Potion |
-| 17:30 | **Foddy_1**: Mini Pig (R), Mini Pig, Sugar Glider (R), Candicorn (R), Shark Puppy, Copycat, Fly-A-Pet Potion, Ride-A-Pet Potion | **Wizard_6321**: Parrot (FR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
