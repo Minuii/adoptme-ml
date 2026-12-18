@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 02:16 UTC by the scrape workflow._
+_Updated 2026-12-18 02:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 02:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 51,884 | 2026-12-18T02:15 |
-| elve | 38 | 57,955 | 2026-12-18T02:16 |
+| amvgg | 38 | 52,206 | 2026-12-18T02:26 |
+| elve | 38 | 58,558 | 2026-12-18T02:25 |
 
-## AMVGG completed trades: 179,925 total
+## AMVGG completed trades: 179,960 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 339 |
+| 2026-12-18 | 374 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 02:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:15 | **Headless_143**: Ballet Swan (MFR) | **Meown_ii**: Flamingo (NFR) |
-| 02:15 | **RandomPersonx626x**: Cryptid (FR), Canadian Goose (MFR) | **YAJAIRA289**: Chocolate Chip Bat Dragon (NFR) |
-| 02:15 | **TheoneandonlyZ3E**: Snowshoe Hare (M) | **prettylittlesnowfox**: Ride-A-Pet Potion ×2 |
-| 02:15 | **acciomass**: Reindeer Dragon ×12 | **xX1Kur0mi1Xx**: Ride-A-Pet Potion |
-| 02:15 | **Deamh_1**: Albino Monkey ×5 | **Boypizza132**: Jester Dragon (NR), Munchkin Cat (R), Winged Tiger (FR), Pig (R), Ice Cream Hermit Crab (N), Fallow Deer (FR), Spring Bunny Hood, Cute-A-Cabra (M), Arctic Dusk Dragon (R), Propeller Hat, Swan (FR), Spring Bunny Feet, Bready Necklace |
-| 02:15 | **infrxmniiq**: Alpaca (NFR) | **KinaToons**: Wood Pigeon (MFR), Unicorn Horn, German Shepherd (MR), French Bulldog (MR), Binturong (MFR) |
-| 02:15 | **kcthleenn**: Bloodhound (N), Alicorn, Diamond Mahi Mahi, Golden Unicorn, Purrowl | **tigersx_o**: Ride-A-Pet Potion |
-| 02:15 | **wenday2212**: Jellyfish (N) | **Loveflowers871**: Giant Anteater (NFR) |
-| 02:06 | **MiaxLia_preppy**: Pom Pom Lemming (M), Snowshoe Hare (M) | **Imt0uchu**: Reindeer Dragon (M) |
-| 02:06 | **Matthewbl09**: Flaming Zebra, Scarecrow Crow, Magpie, River Otter, King Penguin, Cheesecake Hat, Founder's Crown, Rubber Ducky (M) | **mamut_524**: Gemstone Egg, Thunderfisher, Binturong, Bunny Ear Tiara, Kangaroo Stroller, Electric Hornet |
-| 02:06 | **cannotaffordme**: Candicorn | **lilmlp**: Rain Cloud Hat |
-| 02:06 | **Chickengirl_5234**: Toasty Red Panda (MR), Happy Duckling (M), Groundhog | **DNF_17**: Unicorn Horn |
-| 02:06 | **XxNikollxX5**: Ice Cream Cone Hat | **dquispe1984**: Spring Bunny Hood, Spring Bunny Feet |
-| 02:06 | **Chickengirl_5234**: Happy Duckling (M), Toasty Red Panda (MR), Groundhog | **DNF_17**: Unicorn Horn |
-| 02:06 | **ItsPyroAt55Too**: Giant Panda (FR), Fairy Bat Dragon (NFR), Candicorn (NFR), Kangaroo (FR), Hedgehog (FR) | **Dawnavae**: Frost Dragon (FR), Munchkin Cat (MFR) |
+| 02:26 | **user9461037**: Octopus (NR) | **piripitiflautica2309**: Snow Owl (NFR) |
+| 02:26 | **money56**: Brown Springer Spaniel (N) | **francisco22nd**: Jester Dragon |
+| 02:26 | **CukiekawaiiYT**: Princess Capuchin Monkey (R) | **lostinroanoke**: Ice Cream Truck |
+| 02:26 | **narwhalslov**: Chocolate Dutch Guinea Pig, Frog (R) | **jevxqz**: Fly-A-Pet Potion |
+| 02:26 | **jeIIyouus**: Mini Pig (FR) ×2, Goose (FR), Goose (R), Pig (R), Polar Bear (R) | **Cosmo_syx**: Owl (FR) |
+| 02:26 | **yangese**: Shadow Dragon (FR), Frost Dragon (FR) | **adoptmegolden93**: Cryptid (MFR) |
+| 02:26 | **Alt_Skyfyre**: Cabbit (MFR), Cabbit (NFR), Cabbit (FR) | **puredl0vee**: Giant Panda (NFR) |
+| 02:26 | **Deamh_1**: Albino Monkey ×4, Fly-A-Pet Potion, Ride-A-Pet Potion ×8 | **piripitiflautica2309**: Siamese Cat (FR), Siamese Cat (R), Candyfloss Chick (FR) |
+| 02:26 | **milkixis1**: Rain Cloud Hat | **Z1NCHES**: Alley Cat (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 02:26 | **zarmeowz**: Snow Monkey | **IntrovertRem**: Reindeer Dragon ×18 |
+| 02:26 | **Enjin0209**: Goose (FR), Snow Owl (NFR) | **Z1NCHES**: Turtle (NFR) |
+| 02:26 | **Babyshkasmilk**: Leopard Cat (M), Ride-A-Pet Potion | **cami_97625**: Dragonfruit Fox (N) |
+| 02:26 | **helpthepoorBaconmanx**: Bat Dragon (FR) | **dar7401611**: Cryptid (MFR) |
+| 02:26 | **Jadameigo**: Kangaroo (FR) ×2, Albino Monkey (FR) | **Bdkdkakssmsnsbs**: Dalmatian (FR) |
+| 02:26 | **Jadameigo**: Kangaroo (FR) ×2, Albino Monkey (FR) | **Bdkdkakssmsnsbs**: Dalmatian (FR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
