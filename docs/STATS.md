@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 05:11 UTC by the scrape workflow._
+_Updated 2026-12-18 05:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 05:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 57,503 | 2026-12-18T05:11 |
-| elve | 38 | 64,882 | 2026-12-18T05:10 |
+| amvgg | 38 | 57,677 | 2026-12-18T05:15 |
+| elve | 38 | 64,926 | 2026-12-18T05:16 |
 
-## AMVGG completed trades: 180,367 total
+## AMVGG completed trades: 180,373 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 781 |
+| 2026-12-18 | 787 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,6 +39,12 @@ _Updated 2026-12-18 05:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:15 | **pankrasiia**: Sunrise Hang Glider | **is_Hector**: Ride-A-Pet Potion |
+| 05:15 | **LyraFusion**: Munchkin Cat | **pankrasiia**: Ride-A-Pet Potion ×11, Cotton Candy Hat |
+| 05:15 | **Livi1220008**: Copycat ×8 | **pasfn**: Strawberry Hatchlings ×4 |
+| 05:15 | **pankrasiia**: Paint Sealer ×15 | **ii_xcupid**: Ride-A-Pet Potion |
+| 05:15 | **hisforeverndalways**: Giant Panda (FR) | **putridiecro**: Giant Panda, Ride-A-Pet Potion |
+| 05:15 | **Littlebob_31**: Hedgehog (FR), Unicorn (NFR), King Bee (NFR), Chocolate Dutch Guinea Pig, Golden Penguin (FR) | **starlight_nunn6395**: Kangaroo (MFR) |
 | 05:11 | **mrbobinsky1224**: Pupcicle, Jumping Spider (M) | **CAXAPOKmrgx**: Sweetheart Rat (FR) |
 | 05:11 | **anayrp**: Chocolate Dutch Guinea Pig (MFR) | **kyenleesant**: Capybara (MFR) |
 | 05:11 | **FlickCod32015**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **meeeeowey2**: Unicorn (MFR) |
@@ -48,12 +54,6 @@ _Updated 2026-12-18 05:11 UTC by the scrape workflow._
 | 05:06 | **aguamexicana9**: Cow (FR), White Amazon (MFR) | **ContentOtter9075**: Corn Doggo (MFR), Sushi Penguin (MFR) |
 | 05:06 | **starlight_nunn6395**: Arctic Reindeer (FR), Sugar Glider (FR) | **ContentOtter9075**: Kangaroo (MFR), Ride-A-Pet Potion |
 | 05:06 | **Ashleyy_xty**: Burger Bear, Chihuahua, Frostbite Bear and Cub Animated Sticker | **Fidelia2131415**: Ride-A-Pet Potion |
-| 05:06 | **PixiePawsTrade**: Reindeer Dragon (N) ×18 | **xX1Kur0mi1Xx**: Strawberry Hatchlings |
-| 05:06 | **TMDung20**: Peppermint Penguin (R) | **chip40060**: Turtle (FR), Ride-A-Pet Potion ×8 |
-| 05:06 | **Aikoluuv**: Unicorn (MFR), Kangaroo (NFR) | **dedeprodc**: Mini Pig (FR) |
-| 05:06 | **Gglecyl0**: Fly-A-Pet Potion ×12 | **PH_HYPER**: Unicorn (NFR) ×4 |
-| 05:06 | **x3Snuggle_Bunnyx3**: Kage Crow | **jessica020705**: Clockwork Mouse ×10 |
-| 05:06 | **Angel816288**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×3 | **pira9000**: Golden Hamster (MFR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
