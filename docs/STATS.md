@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 19:16 UTC by the scrape workflow._
+_Updated 2026-12-18 19:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 19:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 85,553 | 2026-12-18T19:16 |
-| elve | 38 | 95,957 | 2026-12-18T19:16 |
+| amvgg | 38 | 85,936 | 2026-12-18T19:26 |
+| elve | 38 | 96,592 | 2026-12-18T19:25 |
 
-## AMVGG completed trades: 183,477 total
+## AMVGG completed trades: 183,532 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 3,891 |
+| 2026-12-18 | 3,946 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 19:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:15 | **Babot_king55**: Pig (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Kitty Biscuit, Dango Penguins, Lunar Gold Tiger (FR), Halloween Slime Mega Neon Paint, Octopus | **flower_raisa7**: Kangaroo (FR) |
-| 19:15 | **sakuriiixx**: Mermicorn Animated Sticker, Snowy Walrus, Thinking Hat, Snowy Bear ×4 | **Cccookiecatt**: Snowy Fox |
-| 19:15 | **summerg6mes**: Copycat (MFR), Sushi Penguin (MFR), Leopard Shark (MFR), Chocolate Dutch Guinea Pig (MFR) | **iix_Y4ki**: Siamese Cat (MFR), Toaster Hat |
-| 19:15 | **sonic_86822**: Goldhorn (R) | **is_Hector**: Ride-A-Pet Potion |
-| 19:15 | **SomeonexPixelz**: Aurora Fox (R) | **NotSweatyOnion**: Ride-A-Pet Potion ×3 |
-| 19:15 | **evilpearly3**: Tilcayo (R), Turtle (NFR) ×2, Turtle (FR), 2022 Birthday Cupcake Shoes, Tiny Wings | **BaconxPoorll**: Parrot (FR) |
-| 19:15 | **Laurel_Ferret**: Snowy Bear (M), Snowy Walrus (N) ×2, Lebkuchilla ×2, Snowy Fox | **Doshi_Wtapkax**: Copycat |
-| 19:15 | **angelLVSdevil20**: Mini Pig (R), Turtle (FR) ×2 | **Mor0rojenka**: Evil Unicorn (FR) |
-| 19:15 | **blushbyelle**: Yule Log Dog (MFR) | **yk_xlea**: Turtle (FR) |
-| 19:15 | **biinbodox**: Frosty Glow Mega Neon Paint, Candy Flare Mega Neon Paint, Blue Boohoo Mega Neon Paint, Velvet Fuchsia Mega Neon Paint | **L0V4ERR**: Solar Burst Mega Neon Paint |
-| 19:15 | **ycuspamacc6**: Dragonfruit Fox (MFR), Rainbow Maker, Spring Bunny Hood | **PriAbbey**: Cabbit (NFR) |
-| 19:15 | **Tllaaw**: Snowshoe Hare (N), Soulfire Animated Sticker | **ItssMeBrookie**: Ride-A-Pet Potion |
-| 19:15 | **GalaxyDreamHorse**: Peppermint Penguin (FR) | **lololog741**: French Bulldog (MFR), Amami Rabbit (MFR) |
-| 19:15 | **Shhdhehdneirjndnd**: Frostbite Bear (MFR), Santa Hat | **Traugiagaming8888**: Crow (FR) |
-| 19:15 | **LiFoMeX_XXO**: Ride-A-Pet Potion | **repentforyourpast**: Crystal Egg ×18 |
+| 19:21 | **kee4687**: Ride-A-Pet Potion, Discosplosion | **Alexkiska123**: Snowy Fox |
+| 19:21 | **Leokarim138**: Giant Panda (MFR), Tri-horned Treehopper (MFR) | **ddolls1nss**: Giraffe (MFR) |
+| 19:21 | **T1PSYANGEL**: Ballet Swan, Shadow Dragon Ducky (N), Flaming Fox, Black Panther, Flower Power Duckling (N) | **cutik_04**: Strawberry Hatchlings |
+| 19:21 | **robios_225**: Arctic Fox (R), Ride-A-Pet Potion | **adoptme_lo811**: Pig (R) |
+| 19:21 | **manon_meretreal**: Cabbit (FR) | **Smra27**: Turtle (FR), Irish Water Spaniel, Santa Hat |
+| 19:21 | **22_jaydenx**: Puffer Fish | **PoseForFans**: Ride-A-Pet Potion |
+| 19:21 | **karamelka486**: Mini Pig (R) | **ilostmyaccountz3alt**: Arctic Reindeer (FR) |
+| 19:21 | **777hihihihih777**: Snowy Fox | **roolotyp**: Ride-A-Pet Potion |
+| 19:21 | **CEMEH_HOCKOB**: Ice Cream Cone Hat, Pink Cat Ear Headphones, Squid | **sztamcia**: Strawberry Hatchlings |
+| 19:21 | **Player2012_Kapa**: Candicorn (FR), Sakura Spirit (FR), Blue Betta Fish (NR) | **Diec19Nuevec**: Siamese Cat (FR) |
+| 19:21 | **Sideret0rt0**: Snowy Bear (M), Eggnog Hare | **mushromsubstrate**: Ride-A-Pet Potion |
+| 19:21 | **Reoo0w1**: Werewolf (R), Hooray, Tealwood Monster | **stxrf1shh_jadaa**: Alley Cat (NR) |
+| 19:21 | **valentinaajuwu**: Arctic Dusk Dragon (NR) | **garlicbread4537**: Lebkuchilla ×13 |
+| 19:21 | **Sazyvala**: Snowy Cookie ×2, Snow Globe Box ×16 | **Vampxx2449**: Fly-A-Pet Potion |
+| 19:21 | **90smalikk**: Bat Dragon (FR) ×2, Crow (FR), Werewolf (NFR) ×2, Fairy Bat Dragon (FR) | **ZzzTrades7**: Bat Dragon (NFR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
