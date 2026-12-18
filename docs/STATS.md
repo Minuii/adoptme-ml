@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 06:11 UTC by the scrape workflow._
+_Updated 2026-12-18 06:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 06:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 59,384 | 2026-12-18T06:11 |
-| elve | 38 | 66,894 | 2026-12-18T06:10 |
+| amvgg | 38 | 59,516 | 2026-12-18T06:16 |
+| elve | 38 | 66,933 | 2026-12-18T06:16 |
 
-## AMVGG completed trades: 180,497 total
+## AMVGG completed trades: 180,500 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 911 |
+| 2026-12-18 | 914 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,6 +39,9 @@ _Updated 2026-12-18 06:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:16 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **xX1Kur0mi1Xx**: Ride-A-Pet Potion |
+| 06:16 | **lovezgerthy**: Hamster ×2 | **TradeMehOnMahMain**: Frost Phoenix Flyer |
+| 06:16 | **anayrp**: Arctic Reindeer (MFR) | **Chowiwier**: Frost Unicorn (MFR), Strawberry Penguin (MFR), Unicorn Horn |
 | 06:11 | **XxSummerxX_0123**: Reindeer Dragon ×12 | **Krunchkrunc**: Ride-A-Pet Potion |
 | 06:11 | **XxSummerxX_0123**: Reindeer Dragon ×12, Tegu | **Aileensaltaccount13**: Ride-A-Pet Potion |
 | 06:11 | **starbugz2**: Ride-A-Pet Potion | **eri_pfr**: Brown Springer Spaniel |
@@ -51,9 +54,6 @@ _Updated 2026-12-18 06:11 UTC by the scrape workflow._
 | 06:06 | **JASMlNFL**: Tarsier (M), Burger Boots | **santipro6899**: Highland Cow (MFR) |
 | 06:06 | **pifi6667**: Black Macaque (MFR), Highland Cow (MFR), Longhorn Cow (MFR), Pink Cat Ear Headphones ×2, Pink Heart Glasses, Summer Straw Hat, Banana Hat, Water Moon Bear (MFR) | **santipro6899**: Snow Monkey (MFR) |
 | 06:06 | **robzi2pozzi2**: Ezo Flying Squirrel (N) ×3, Ezo Flying Squirrel | **xX1Kur0mi1Xx**: Ride-A-Pet Potion |
-| 06:06 | **Thecatonthemat8**: Arctic Dusk Dragon (FR) | **hoyafangs**: Ride-A-Pet Potion, Fly-A-Pet Potion, Chocolate Dutch Guinea Pig |
-| 06:06 | **Gloowboo**: Ride-A-Pet Potion, Butter Knife, Rain Hat, Gold Circle Glasses, Hooray, Gold Tiara | **Cofochka2020**: Shiver Wolf (N) |
-| 06:06 | **dreamingxmaddiee**: Wood Pigeon (NR) | **Jimmyfish350**: Wood Pigeon, Latte Kitsune, Flaming Fox, Pain au Chat (N), Castle Hermit Crab, Chameleon, Butter Knife |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
