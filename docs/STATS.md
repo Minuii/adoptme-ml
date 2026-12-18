@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 14:56 UTC by the scrape workflow._
+_Updated 2026-12-18 15:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 14:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 75,470 | 2026-12-18T14:56 |
-| elve | 38 | 85,266 | 2026-12-18T14:55 |
+| amvgg | 38 | 75,667 | 2026-12-18T15:01 |
+| elve | 38 | 85,329 | 2026-12-18T15:01 |
 
-## AMVGG completed trades: 181,916 total
+## AMVGG completed trades: 181,919 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 2,330 |
+| 2026-12-18 | 2,333 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,6 +39,9 @@ _Updated 2026-12-18 14:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 15:01 | **jauzyp**: Slime (MFR), Fly-A-Pet Potion ×4 | **yk_xlea**: Cow (FR) |
+| 15:01 | **RDypa231**: Ride-A-Pet Potion, Pain au Chat | **Emidance14**: Reindeer Stroller, Hatched Egg Stroller, Triple Stroller, High Heel Stroller |
+| 15:01 | **Oliver20717**: Mermicorn (FR), Cabbit, Goose (R), Mermicorn (R), Mermicorn, Werewolf (R), Winged Tiger (R), Strawberry Hatchlings, Spring Bunny Hood | **akzoad**: Owl (FR) |
 | 14:56 | **DetectiveTedd**: Ezo Flying Squirrel ×18 | **4ngelicCanibal**: Snowshoe Hare ×18 |
 | 14:56 | **LIRPICKdragon2022**: Cabbit (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **snyyyp**: Goose (R) |
 | 14:56 | **Miss_kittypenny**: Panda (NFR) | **st4rrysushi**: Gaelic Fae, Ride-A-Pet Potion ×2 |
@@ -51,9 +54,6 @@ _Updated 2026-12-18 14:56 UTC by the scrape workflow._
 | 14:56 | **Cosmo_syx**: Peppermint Penguin | **Kvammletitraketa**: Burger Bear (MR), Puptune (MFR), Santa Hat, Strawberry Shortcake Bat Dragon Backpack, Dire Wolf (M), Ride-A-Pet Potion |
 | 14:56 | **Yakubiso**: Turtle (FR) | **Soso4ka004**: Siamese Cat (FR) |
 | 14:56 | **MOCHI_WOLFICECREAM**: Glacier Kitsune (NFR), Cerberus (NFR), Hamster ×2 | **Serguskaaa**: Sakura Spirit (NFR) |
-| 14:56 | **AsianIceCold**: Siamese Cat, Strawberry Hatchlings (FR), Fly-A-Pet Potion ×2 | **Yakubiso**: Cow (FR) |
-| 14:56 | **XxSummerxX_0123**: Reindeer Dragon ×12 | **Lindaunicornio30990**: Ride-A-Pet Potion |
-| 14:56 | **Sunflower_Play235**: Sheeeeep, Ride-A-Pet Potion | **SavageLegendUwU**: Fallow Deer |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
