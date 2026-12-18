@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 19:31 UTC by the scrape workflow._
+_Updated 2026-12-18 19:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 19:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 86,135 | 2026-12-18T19:30 |
-| elve | 38 | 96,605 | 2026-12-18T19:31 |
+| amvgg | 38 | 86,496 | 2026-12-18T19:40 |
+| elve | 38 | 97,158 | 2026-12-18T19:40 |
 
-## AMVGG completed trades: 183,608 total
+## AMVGG completed trades: 183,693 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 4,022 |
+| 2026-12-18 | 4,107 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 19:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:30 | **Lookingforkiwiii**: Lebkuchilla | **p4sttt**: Snow Globe Box ×18 |
-| 19:30 | **XxClaudiaWolfy1912xX**: Purrowl (N) | **awvanibbg**: Gold Fairy Crown |
-| 19:30 | **xyudrocher666**: Goose (NFR) ×2, Goose (FR), Goose ×2, Alpaca (R) ×2, Cabbit, Sugar Glider (R), Sugar Glider ×2, Winged Tiger (R) | **HannaMontanasing**: Diamond Butterfly (MFR), Rain Cloud Hat ×2 |
-| 19:30 | **zliweili**: Snow Owl (R), Bee (NR), Reindeer Dragon ×2 | **SantaniyxRBLX**: Fly-A-Pet Potion |
-| 19:30 | **Sundaebunii**: Jester Dragon | **Laktozik1**: Fly-A-Pet Potion ×2 |
-| 19:30 | **Materi_teresa**: Ride-A-Pet Potion | **XzStarry4AKnightpAGh**: Reindeer Dragon ×12 |
-| 19:30 | **NotSweatyOnion**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 | **q0wixZ_z**: Tilcayo |
-| 19:30 | **xosleepybunny**: Velocirooster (NFR) | **Shara_xxS**: Lebkuchilla (NR), Fly-A-Pet Potion, Pet Handler Pro Certificate |
-| 19:30 | **Ha_seon0**: Reindeer Dragon ×6 | **sunsetsunshinemrs**: Pupcicle |
-| 19:30 | **biirdyyy2**: Alpaca, Peppermint Penguin (R) | **Starsh_i**: Goose (FR), Siamese Cat (R) |
-| 19:30 | **sufainx**: Pig (FR), Diamond Hamster (FR), Fly-A-Pet Potion | **MisMoonSalitaire**: Crocodile (FR) |
-| 19:30 | **emiliachanowo**: Crow (MFR), Kangaroo (FR) | **la293938**: Bat Dragon (FR), Owl (FR) |
-| 19:30 | **Veter_Okey14**: Snowy Bear (M) | **Vikakelera**: Ride-A-Pet Potion |
-| 19:30 | **p001torich**: Classic Trade Stand ×5 | **MisMoonSalitaire**: Fly-A-Pet Potion |
-| 19:30 | **pawvixi**: Star Sunglasses, Purple Heart Glasses, Pink Instant Camera, Purple & Green Beads, Lemonade Stand, Eaten Donut, Rubber Ducky (M), Chick Hat, Burger Bun Hat | **JO4K3Yx**: Ride-A-Pet Potion |
+| 19:40 | **noahiix5**: Alley Cat (MFR), Pirate Hermit Crab | **AvaNari2010**: Vanilla Penguin (MFR), Tuxedo Cat (MFR), Jellyfish |
+| 19:40 | **sunfloraIs**: Lebkuchilla, Retired Egg ×3 | **Vikakelera**: Ride-A-Pet Potion |
+| 19:40 | **noahiix5**: Frosty Glow Mega Neon Paint, Hooray Pink Mega Neon Paint | **Fatykawaixd**: Lebkuchilla |
+| 19:40 | **Jdisoskdjdbd**: Strawberry Shortcake Bat Dragon (FR), Arctic Reindeer (FR), Arctic Fox (FR) | **Justamexuwu**: Cryptid (FR) |
+| 19:40 | **xyesosebalo**: Ride-A-Pet Potion | **ST4R_OMGXD**: Snowy Fox |
+| 19:40 | **lstinostalgia**: Snowy Bear ×4 | **xscar_X3**: Cocoadile (N) |
+| 19:40 | **Marwaxadoptme**: Spring Bunny Hood | **Alina_02445**: Tea Party Set |
+| 19:40 | **crawlyskin**: Chameleon (R) | **rol_s4rvent**: Lynx |
+| 19:40 | **desirevic**: Snowy Bear (M) | **imchas1_0**: Ride-A-Pet Potion |
+| 19:40 | **mommy_vka123**: Elephant (FR), Arctic Dusk Dragon, Latte Kitsune, Ride-A-Pet Potion | **lol_662720**: Shark Puppy (R), Shark Puppy |
+| 19:40 | **ilikebugspapa**: Tilcayo (R) | **LEJE56_l**: Fly-A-Pet Potion ×7 |
+| 19:40 | **imchas1_0**: Dimension Drifter (MR) | **Colossious**: Giant Black Scarab (M) |
+| 19:40 | **Skygui777**: Parrot (FR) | **ZzzTrades7**: Haetae (FR), Turtle (FR), Peppermint Penguin (R) |
+| 19:40 | **d3lvq**: Badger (N), Mummy Spider (N), Clumpty (N), Violet Friend (N), Granny Wolf (N), Irish Setter (N), Cattuccino, Zebra (N), Three Blind Mice, Purrowl | **jsvngou**: Ride-A-Pet Potion |
+| 19:40 | **hails2780**: Angus Bull (MR) | **AndresPatato**: Ride-A-Pet Potion ×4 |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
