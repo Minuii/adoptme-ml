@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 01:11 UTC by the scrape workflow._
+_Updated 2026-12-18 01:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 01:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 49,600 | 2026-12-18T01:11 |
-| elve | 38 | 55,508 | 2026-12-18T01:10 |
+| amvgg | 38 | 49,783 | 2026-12-18T01:15 |
+| elve | 38 | 55,541 | 2026-12-18T01:16 |
 
-## AMVGG completed trades: 179,777 total
+## AMVGG completed trades: 179,780 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 191 |
+| 2026-12-18 | 194 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,6 +39,9 @@ _Updated 2026-12-18 01:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:15 | **sweetlittlegf**: Moon Rabbit (M), Unicorn Horn, Strawberry Hatchlings (NR), Guardian Lion (MFR) | **JasperCJ161**: Glormy Leo (MFR) |
+| 01:15 | **rikialt_1234**: Crystal Egg ×18 | **mlskogen**: Ride-A-Pet Potion |
+| 01:15 | **Maldokawai**: 2D Doggy | **TreintaFleur**: Ride-A-Pet Potion |
 | 01:11 | **itcheilizsukii**: Ride-A-Pet Potion ×2 | **is_Hector**: Pet Handler Pro Certificate |
 | 01:11 | **Inganta07**: Ride-A-Pet Potion | **ariestriaa516**: Lava Wolf |
 | 01:11 | **hissouIl**: Cow (FR), Red Dutch Guinea Pig | **xGracie_1234x**: Mini Schnauzer (MR), Binturong (M), Albino Bat (NFR), Koala, Leopard Cat, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
@@ -51,9 +54,6 @@ _Updated 2026-12-18 01:11 UTC by the scrape workflow._
 | 01:11 | **Dimitri23194**: Ride-A-Pet Potion | **mxruth01**: Crystal Egg ×18 |
 | 01:11 | **Artem_21a2**: Hamster (MFR), Llama (NR), Ram (NR), Zombie Buffalo, Clover Cow (NR) | **WhiteJackk4**: Turtle (FR) |
 | 01:11 | **acciomass**: Reindeer Dragon ×12 | **Tiramisuuu_XD**: Ride-A-Pet Potion |
-| 01:11 | **Franciscobson**: Bat Dragon (FR), Owl (NFR), Parrot (NFR), Owl, Evil Unicorn (NFR), Parrot (FR), Crow (R), Evil Unicorn (FR), Giant Panda, Harp Seal (MFR), Scarebear (MR), Arctic Fox, Ram, Alley Cat | **TwistedK1tty**: Shadow Dragon (MFR) |
-| 01:11 | **yawmzn**: Sugar Glider (MFR), Lava Dragon (NFR), Rainbow Dragon (NFR), Moon Rabbit (MR), Rain Cloud Hat, 2022 Birthday Cupcake Shoes, Tiny Wings ×2 | **cazzy123abc**: Alpaca (MFR) |
-| 01:11 | **Dojuuuu1234**: Chameleon (M), Ice Golem (MFR) | **cazzy123abc**: Kiwi (MFR), Elf Hat, Rhino (MFR), Caelum Cervi |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
