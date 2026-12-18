@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 00:25 UTC by the scrape workflow._
+_Updated 2026-12-18 00:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 00:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 47,870 | 2026-12-18T00:25 |
-| elve | 38 | 53,870 | 2026-12-18T00:25 |
+| amvgg | 38 | 48,057 | 2026-12-18T00:30 |
+| elve | 38 | 53,890 | 2026-12-18T00:30 |
 
-## AMVGG completed trades: 179,666 total
+## AMVGG completed trades: 179,689 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 80 |
+| 2026-12-18 | 103 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 00:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:25 | **acciomass**: Ezo Flying Squirrel ×18 | **6vqlk**: Ride-A-Pet Potion |
-| 00:25 | **Jashxlis**: Candicorn (FR), Candicorn (R), Canadian Goose (MR), 2022 Birthday Party Horn | **Holicomoestas2323**: Christmas Pudding Pup (MFR) |
-| 00:25 | **Green06810**: Shadow Dragon (FR), Giraffe (FR), Cow (FR) | **vcxitb_new**: Giant Panda (FR) ×6 |
-| 00:25 | **Angelbatista_me2**: Dalmatian (FR), Cow (FR) | **KittyKouture2**: Cryptid (FR) |
-| 00:25 | **lilmlp**: Tiny Wings, Strawberry Hatchlings, Fly-A-Pet Potion | **sleepy_s0ren**: Candicorn (FR) |
-| 00:25 | **millionmoloko**: Strawberry Hatchlings (R), Fly-A-Pet Potion ×3 | **Tal_Kazman**: Crocodile (R) |
-| 00:25 | **omlisage_amvgg**: Moon Rabbit (MR), Happy Duckling (MR), Goat (FR), Lion Cub, Bison (NFR) | **Tal_Kazman**: Cow (FR) |
-| 00:25 | **ask0lw**: Turtle (FR), Unicorn (FR), Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×3 | **Tal_Kazman**: Cow (FR) |
-| 00:25 | **gamingwithabby8787**: Candicorn (MFR), Choco Penguin (M), Latte Kitsune (MFR), Jousting Horse (MFR), Arctic Dusk Dragon (MFR), Firefly (MFR), Mermicorn (MFR), Lava Wolf (MFR), Southeast Asia Egg ×2 | **GrindAccount_N1**: Diamond Butterfly (MFR) |
-| 00:25 | **fridda1987**: Amethyst Penguin (FR), Frostbite Bear (FR), Pomeranian (MFR), Albino Bat (NFR), Lavender Dragon ×2 | **monewoo99**: Evil Unicorn (FR) |
-| 00:25 | **rostyslavpro666**: Reindeer Dragon ×10 | **Sammybooandluna**: Ride-A-Pet Potion |
-| 00:25 | **Car1os_xd**: Giraffe (FR) ×3, Frost Dragon (FR), Turtle (R) | **PINPOLLO_297**: Blazing Lion (MFR) |
-| 00:25 | **Rubysoul13**: Dragonfruit Fox (MFR), Bunny (NFR), Raccoon (N), Dire Wolf (N), Rubber Ducky (M), Brown Bear, Dragonfruit Fox, Magic House Door, Flying Fairy | **angeIlicc**: Strawberry Shortcake Bat Dragon (FR) |
-| 00:25 | **investor818**: Cow (R) | **Vampxx2449**: Chocolate Chip Bat Dragon (FR) |
-| 00:20 | **heesuukey**: Koala (MFR) | **UnikittyQwQ_l**: Swan (NFR) |
+| 00:30 | **Bloxypanda75**: Sailor Cap | **mslalaoaoaoakaakak**: Propeller Hat |
+| 00:30 | **bassie123284**: Ride-A-Pet Potion | **elsa02ma**: Bunny Swirl (FR) |
+| 00:30 | **GhostFusion70965**: Kangaroo (FR) | **Deamh_1**: Ride-A-Pet Potion ×18 |
+| 00:30 | **elproXD_7v7**: Pain au Chat ×12 | **Aileensaltaccount13**: Ride-A-Pet Potion ×2 |
+| 00:30 | **Parisrainbow1234**: Frost Fury (FR) | **Aiziee000**: Pet Handler Pro Certificate ×3 |
+| 00:30 | **seb_ihhh**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **uziizvt**: Frost Fury (FR) |
+| 00:30 | **stargxldani**: Glormy Leo (FR) | **ItsShazar**: Fly-A-Pet Potion ×2 |
+| 00:30 | **youchi_nagi**: Lion Cub (MFR), Hare (MFR) | **Annsjdnsnjs**: Crow (FR), 2022 Birthday Confetti Cannon |
+| 00:30 | **stefkazzz**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×14 | **EthanNovaZoom2024**: Candyfloss Chick (R) |
+| 00:30 | **arbyzik_574**: Teddy Bear Friend (M) | **elsa02ma**: Ride-A-Pet Potion |
+| 00:30 | **blackstar0_o**: Clockwork Mouse (M) | **elsa02ma**: Jumping Spider (N) |
+| 00:30 | **user9461037**: Snow Monkey (N), Unicorn (MFR), Unicorn (NFR) ×5 | **C0xrbin**: Alpaca (FR), Ride-A-Pet Potion |
+| 00:30 | **Cravecuts**: Candyfloss Chick (R) | **SanjiMyBeloveddd**: Unicorn Horn |
+| 00:30 | **Cynthrel**: Giant Panda (FR) | **rejno1**: Siamese Cat (MFR) |
+| 00:30 | **OnlyZizzz**: King Bee (R), Robo Dog (F), Griffin (F) | **R4kert**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
