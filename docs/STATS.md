@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 22:01 UTC by the scrape workflow._
+_Updated 2026-12-18 22:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 22:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 91,524 | 2026-12-18T22:01 |
-| elve | 38 | 102,403 | 2026-12-18T22:01 |
+| amvgg | 38 | 91,884 | 2026-12-18T22:11 |
+| elve | 38 | 103,080 | 2026-12-18T22:10 |
 
-## AMVGG completed trades: 184,437 total
+## AMVGG completed trades: 184,507 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 4,851 |
+| 2026-12-18 | 4,921 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 22:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:01 | **elchris2008**: Dragonfruit Fox (M), Spring Bunny Hood | **Trashgum8**: 2022 Birthday Cake, Strawberry Hatchlings |
-| 22:01 | **MainInMyFriendList**: Ride-A-Pet Potion | **cowlol898**: Diamond Ladybug (R) |
-| 22:01 | **ItzKiaraWithIce**: Spider Gift ×4, Kelp Raider Box ×2, 2D Box, Ice Tray, Rubber Ducky Box | **zrxsgz**: Ride-A-Pet Potion |
-| 22:01 | **aestumi**: Giraffe (FR), Guardian Lion (R) | **aden345683255**: Crow (NFR), Chocolate Chip Bat Dragon (FR), Turtle (FR) |
-| 22:01 | **370978**: Kangaroo (R), Fly-A-Pet Potion | **Toad_jadon**: Ghost Bunny (MFR) |
-| 21:56 | **jennySKAIH**: Reindeer Dragon (N), Snowshoe Hare (M), Ezo Flying Squirrel (M) | **Itz_hxyley**: Spring Bunny Hood |
-| 21:56 | **Grinding_NeonsnMegas**: Dragonfruit Fox (MFR), Field Mouse (NFR) | **cuddlytead409**: Dalmatian (FR) |
-| 21:56 | **elsociopepe**: Water Moon Bear (M) | **fjfjjdhnfnc**: Thinking Hat, Chef Hat |
-| 21:56 | **Bexsnok507**: Giraffe Hat, Black Dog (M) | **Broncurrydurant1234**: Tombstone Ghostify |
-| 21:56 | **sunflower_unicorn101**: Strawberry Shortcake Bat Dragon (FR), Unicorn, Pupcake (NR) | **sleepy_s0ren**: Alpaca |
-| 21:56 | **KIVALI_006**: Tree Kangaroo (FR), Hooray | **oreo23990**: Snowshoe Hare (MR) |
-| 21:56 | **pepapepa333**: Turtle (MFR), Unicorn Horn | **erenkalbo_ph**: Turtle (NFR), Turtle (FR) ×2, Ram (MFR), Ride-A-Pet Potion |
-| 21:56 | **xNEWPERSPECTIVEx**: Jekyll Hydra (NFR), Crow (FR), Chocolate Chip Bat Dragon (NFR), Peppermint Penguin (MFR), Puffin (MFR), Phoenix (MFR), Border Collie (NFR) | **Adopacount**: Bat Dragon (FR) |
-| 21:56 | **Kai_BR3TT**: Royal Mistletroll (MFR), Ice Cream Cone Hat, Fly-A-Pet Potion ×2 | **lakkalexis1237**: Giant Panda (FR) |
-| 21:56 | **BMReuter**: Fairy Bat Dragon (MFR) | **mikepower240508**: Vampire Dragon (MFR), Fairy Bat Dragon (NFR), Ride-A-Pet Potion |
+| 22:11 | **Lqvari**: Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **Raymon_exe**: Ice Cream Cone Hat |
+| 22:11 | **Horrible084**: Lebkuchilla ×4 | **femaIetoji**: Ice Cream Cone Hat |
+| 22:11 | **AMELIA999111666**: Ride-A-Pet Potion ×3 | **Soso4ka004**: Arctic Dusk Dragon (R) |
+| 22:11 | **JackSt0rmy1982**: Cabbit (NFR), Goose (R), Brown Bear (NFR), Strawberry Hatchlings (N), Sheeeeep | **softishseal**: Owl (FR) |
+| 22:11 | **ContentOtter9075**: Tortuga de la Isla (MFR), Spring Bunny Hood | **luna2028192**: Caelum Cervi (MFR) |
+| 22:11 | **enarussell63**: Three Blind Mice, Snowy Bear | **VaXaPok_777**: Reindeer Dragon |
+| 22:11 | **Sofiia_TK**: Ride-A-Pet Potion | **Solecitalamasbonita**: Lebkuchilla |
+| 22:11 | **arizamariana**: Ice Cream Hermit Crab, German Shepherd, Ride-A-Pet Potion ×2 | **sstressful**: Eco Natural Earth House |
+| 22:06 | **Sonyaandcrina**: Mini Pig (FR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **ilikebugspapa**: Cow (FR), Turtle (FR) |
+| 22:06 | **s0rchq**: Crow (NFR), Hedgehog (NFR), Lion Cub (NR), Bush Elephant (NR) | **DragonClaw7314**: Giant Panda (NFR) |
+| 22:06 | **NutsLovee**: Mermicorn (R), Ride-A-Pet Potion | **Sarliciouss**: Kangaroo (FR), Munchkin Cat |
+| 22:06 | **rei_victimX**: Chihuahua (M), Spring Bunny Nose, Spring Bunny Feet, Cotton Candy Hat, Fly-A-Pet Potion | **stxrf1shh_jadaa**: Christmas Pudding Pup (N) |
+| 22:06 | **545364536vc**: Giant Panda (FR), Rain Cloud Hat | **Lunachuzimu**: African Wild Dog (FR), Goose (FR) |
+| 22:06 | **eepyvii**: Burger Boots, Fishbone Badge | **Xwebbr**: Lebkuchilla |
+| 22:06 | **D34th1sB35ut1ful**: Turtle (R) | **ostinulli**: Jekyll Hydra (R) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
