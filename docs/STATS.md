@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 05:56 UTC by the scrape workflow._
+_Updated 2026-12-18 06:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 05:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 58,894 | 2026-12-18T05:56 |
-| elve | 38 | 66,461 | 2026-12-18T05:55 |
+| amvgg | 38 | 59,054 | 2026-12-18T06:00 |
+| elve | 38 | 66,487 | 2026-12-18T06:01 |
 
-## AMVGG completed trades: 180,466 total
+## AMVGG completed trades: 180,467 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 880 |
+| 2026-12-18 | 881 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,6 +39,7 @@ _Updated 2026-12-18 05:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:00 | **GabbrietteBechteI**: Cupid Dragon (R) | **Diamondstar_plays**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
 | 05:56 | **XzStarry4AKnightpAGh**: Reindeer Dragon ×12 | **xxmastercroxX2**: Ride-A-Pet Potion |
 | 05:56 | **mewdiekd**: Burger Bear | **BIg_BoRdy**: Catte |
 | 05:56 | **starlight_nunn6395**: Unicorn (NFR), King Bee (NFR), Golden Penguin (FR), Chocolate Dutch Guinea Pig | **1dvotx**: Arctic Fox (FR) |
@@ -53,7 +54,6 @@ _Updated 2026-12-18 05:56 UTC by the scrape workflow._
 | 05:51 | **sveonghyeon**: Copycat | **amvggacc_tra**: Ride-A-Pet Potion ×5 |
 | 05:51 | **Gojos_butteryfoot**: Owl (FR), Head Chef, Icy Porcupine (MFR), Chocolate Chip Bat Dragon Backpack, Hamster (R) | **w_dvni**: Cryptid (NFR) |
 | 05:51 | **Anikinaoaoa**: Chihuahua ×2, Pine Marten ×4, Tanuki ×2, Beluga Whale, Fanghorn Tortoise, Evil Chickatrice, Evil Basilisk | **ikabackflip**: Ride-A-Pet Potion ×2 |
-| 05:51 | **Anikinaoaoa**: Trapdoor Snail ×2, Praying Mantis ×3, Komodo Dragon ×2, Gingerbread Reindeer, Fanghorn Tortoise, Angus Calf, Badger ×4, Dire Wolf, Tanuki ×2, Beluga Whale | **ikabackflip**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
