@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 01:16 UTC by the scrape workflow._
+_Updated 2026-12-18 01:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 01:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 49,783 | 2026-12-18T01:15 |
-| elve | 38 | 55,541 | 2026-12-18T01:16 |
+| amvgg | 38 | 50,176 | 2026-12-18T01:26 |
+| elve | 38 | 56,161 | 2026-12-18T01:25 |
 
-## AMVGG completed trades: 179,780 total
+## AMVGG completed trades: 179,829 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 194 |
+| 2026-12-18 | 243 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 01:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:15 | **sweetlittlegf**: Moon Rabbit (M), Unicorn Horn, Strawberry Hatchlings (NR), Guardian Lion (MFR) | **JasperCJ161**: Glormy Leo (MFR) |
-| 01:15 | **rikialt_1234**: Crystal Egg ×18 | **mlskogen**: Ride-A-Pet Potion |
-| 01:15 | **Maldokawai**: 2D Doggy | **TreintaFleur**: Ride-A-Pet Potion |
-| 01:11 | **itcheilizsukii**: Ride-A-Pet Potion ×2 | **is_Hector**: Pet Handler Pro Certificate |
-| 01:11 | **Inganta07**: Ride-A-Pet Potion | **ariestriaa516**: Lava Wolf |
-| 01:11 | **hissouIl**: Cow (FR), Red Dutch Guinea Pig | **xGracie_1234x**: Mini Schnauzer (MR), Binturong (M), Albino Bat (NFR), Koala, Leopard Cat, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
-| 01:11 | **so_imJoys**: Kangaroo (FR), Bush Elephant (R), Spring Bunny Hood | **cydo0206**: Alpaca (FR) |
-| 01:11 | **paldoalways34**: Crystal Egg ×18 | **Galaxy_Princess8908**: Ride-A-Pet Potion |
-| 01:11 | **Ashdorae**: Ride-A-Pet Potion ×12 | **maysfaiiry**: Shark Puppy (FR) |
-| 01:11 | **4evxer**: Giraffe (MFR) | **chunlihasora**: Bat Dragon (NFR), Goose (NR), Parrot (NFR), Turtle (FR) |
-| 01:11 | **xNEWPERSPECTIVEx**: Diamond Butterfly (NFR) ×2, Orchid Butterfly, Royal Mistletroll ×2, Diamond Butterfly, Frost Dragon (FR), Dalmatian (R), Turtle (FR) | **1LYFIREX0**: Bat Dragon (FR) |
-| 01:11 | **lildaminii**: Kangaroo (FR) | **Xiivin3**: Ride-A-Pet Potion ×18 |
-| 01:11 | **Dimitri23194**: Ride-A-Pet Potion | **mxruth01**: Crystal Egg ×18 |
-| 01:11 | **Artem_21a2**: Hamster (MFR), Llama (NR), Ram (NR), Zombie Buffalo, Clover Cow (NR) | **WhiteJackk4**: Turtle (FR) |
-| 01:11 | **acciomass**: Reindeer Dragon ×12 | **Tiramisuuu_XD**: Ride-A-Pet Potion |
+| 01:26 | **Pickleprincess1997**: Gemstone Egg | **luzisdeath**: Reindeer Dragon ×4 |
+| 01:26 | **River7812017**: Rain Cloud Hat | **PrincessArellia**: Ride-A-Pet Potion ×15 |
+| 01:26 | **0MGXALIS**: Yeti (MFR) | **cazzy123abc**: Nautilus (MFR), Yellow Taxi Cab, Millionaire Mansion, Yellow Instant Camera, Pink Instant Camera, Blue Butterfly Wings |
+| 01:26 | **y_fluttershy**: Kangaroo (FR) ×2, Elephant (R), Turkey (FR), Back Taco | **Jaydengu0101**: Dalmatian (FR) |
+| 01:26 | **sleepwily**: Strawberry Hatchlings | **Goodbyes26**: Dango Penguins ×6, Pet Handler Pro Certificate |
+| 01:26 | **sofia_xdxdxd**: Starfish (N), Orca (N), Ginger Cat (N), Reindeer Dragon, Lemonade Stand | **TreintaFleur**: Ride-A-Pet Potion |
+| 01:26 | **Powerpopo1234**: Pet Handler Pro Certificate | **gabzztqT**: Latte Kitsune |
+| 01:26 | **adoptmeadd9ct**: Goat (MFR), Spring Bunny Hood | **Abaddon_Kisser666**: Lion Cub (MFR) |
+| 01:26 | **smhalann**: Giant Panda (NFR), Cabbit (R), Siamese Cat (MFR), Unicorn Horn | **candy11246**: Cryptid (MFR) |
+| 01:26 | **cannotaffordme**: Turtle (NFR), Frost Fury (FR) | **weshle008**: Giraffe Backpack |
+| 01:26 | **GhostFusion70965**: Crystal Egg ×18 | **cornogeeiii**: Ride-A-Pet Potion |
+| 01:26 | **IWishMeMell**: Aurora Fox (MFR), Balloon Unicorn (FR), Rain Cloud Hat | **Renatakawaiionichan**: Strawberry Tortle (MFR) |
+| 01:26 | **VNMP1R4**: Cryptid (MFR) ×2, Mini Pig (N), Cow, Strawberry Hatchlings (N), Tortoiseshell Guinea Pig, Frost Dragon Headband | **terrylonsoyjerry**: Bat Dragon (NFR) |
+| 01:26 | **Rin_It0sh1DM**: Elephant (FR) | **I1ous**: Unicorn (MFR), Spring Bunny Feet, Ride-A-Pet Potion ×2 |
+| 01:26 | **is_Hector**: Ride-A-Pet Potion, Fly-A-Pet Potion | **Misty_0919**: Ballet Swan |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
