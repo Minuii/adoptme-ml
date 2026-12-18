@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 02:46 UTC by the scrape workflow._
+_Updated 2026-12-18 02:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 02:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 52,897 | 2026-12-18T02:46 |
-| elve | 38 | 59,147 | 2026-12-18T02:46 |
+| amvgg | 38 | 53,254 | 2026-12-18T02:56 |
+| elve | 38 | 59,791 | 2026-12-18T02:55 |
 
-## AMVGG completed trades: 179,987 total
+## AMVGG completed trades: 180,014 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 401 |
+| 2026-12-18 | 428 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 02:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:41 | **mikey071310roca**: Shark Puppy (FR), Polar Bear (FR), Unicorn Horn, Rain Cloud Hat | **Deamh_1**: Bush Elephant (NFR) |
-| 02:41 | **arisphobiaa**: Balloon Unicorn (FR), Bush Elephant | **lockefoo**: Crow (FR) |
-| 02:41 | **LlLITHH_00**: Ride-A-Pet Potion ×5 | **gothicklover**: Aussie Egg |
-| 02:41 | **samesame1279**: Cabbit, Yeti (MFR), Eaten Donut, Ride-A-Pet Potion | **X_evver**: Snow Monkey (MFR), Siamese Cat (R) |
-| 02:41 | **MyNameIsKennnnn**: Strawberry Hatchlings, Snowshoe Hare (M) | **Reiionn**: Tiny Wings |
-| 02:41 | **CalixsAltgaming**: Parrot (FR), Evil Unicorn (FR), Cow (FR), Turtle (FR), Kangaroo (FR), Elephant (R), Frost Dragon Headband | **sweetpinkcryptid**: Giraffe (FR) |
-| 02:36 | **NOBIIIEEE11**: Strawberry Shortcake Bat Dragon | **Tates1ush**: Cloud Car, Moonlight Moth (MR) |
-| 02:36 | **hellokittynumber7fan**: Candy Hare (MFR), Shark Puppy (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **NOBIIIEEE11**: Siamese Cat (NFR) |
-| 02:36 | **yln11111**: Cabbit (FR), Alpaca (R), Cow (FR) ×2, Fly-A-Pet Potion ×2 | **manon_meretreal**: Giant Panda (FR) |
-| 02:36 | **JsMiauMiau**: Dolphin, Dingo, Crab ×2, Bat ×2, Zombie Chick, Zeopod ×3, Woolly Mammoth ×2, Woodpecker, Winter Fawn, Water Opossum, Shetland Pony Dark Brown ×3 | **vyqwaint0870**: Fly-A-Pet Potion |
-| 02:36 | **RukkaaStore**: Ride-A-Pet Potion ×8 | **akusayang275**: Strawberry Hatchlings |
-| 02:36 | **Inganta07**: Ride-A-Pet Potion | **MiaSpeakable2**: Dragonfruit Fox |
-| 02:36 | **JsMiauMiau**: Albino Bat, Angus Calf, Badger, Bauble Buddies, Black Kite, Black-Footed Ferret ×2, Choco Penguin, Cold Cube ×2, Corgi ×4, Cozy Mistletroll, Crimson Cape ×2, Elasmosaurus | **vyqwaint0870**: Fly-A-Pet Potion |
-| 02:36 | **yulilovessprite**: Easter Bunny (M) | **KBAC_KOLA0**: Diamond Hamster |
-| 02:36 | **pinkbear11133**: Puptune (MFR), Water Rabbit (M), Ride-A-Pet Potion ×2 | **vynllama**: Sakura Spirit (NR) |
+| 02:56 | **szvitorr**: Cabbit (NFR) | **S3rennx**: Fallow Deer (MFR), Toaster Hat, Tiny Wings |
+| 02:56 | **puredl0vee**: Cabbit (MFR), Strawberry Hatchlings (MFR), Rainbow Maker, Unicorn Horn | **adoptmegolden93**: Giant Panda (NFR) |
+| 02:56 | **baby_brooke2007ban**: Kiwi Kiwi ×2, Pain au Chat ×2, Diamond Griffin | **onlykaesie**: Ride-A-Pet Potion |
+| 02:56 | **pokemandanlv3**: Frost Dragon Backpack | **emmaaaaxl**: Strawberry Hatchlings ×4 |
+| 02:56 | **elielyande**: Strawberry Hatchlings | **MaryMarcial15**: Fly-A-Pet Potion, Ride-A-Pet Potion ×4, Propeller Hat |
+| 02:56 | **PARAZITKA14888**: Pig (FR), Irish Water Spaniel (FR) | **Machaddkkj**: Kangaroo (FR) |
+| 02:56 | **70daysofsuffering**: Cabbit (NFR), Giant Anteater (NFR) | **roblox_user_4982259842**: Balloon Unicorn (FR) |
+| 02:56 | **TheDoctor_FC**: Kitty Bat (R) | **monte_mt3OwO**: Reindeer Dragon (R), Reindeer Dragon |
+| 02:51 | **LEACHE5**: Ride-A-Pet Potion | **LlLITHH_00**: Reindeer Dragon ×12 |
+| 02:51 | **Jhonell_ROBLOX**: Parrot (FR) | **YtAlondra123**: Arctic Reindeer (N), Peppermint Penguin (FR), Crocodile (FR) |
+| 02:51 | **robbieloveu**: Dalmatian (R) | **re_eee0**: Cow (FR), Kangaroo (FR) |
+| 02:51 | **Elmasinsano_392**: Snowball Pet ×2 | **Hungry_Sleppy**: Chocolate Dutch Guinea Pig |
+| 02:51 | **robbieloveu**: Ram (MFR) | **oo7446**: Turtle (FR) |
+| 02:51 | **robbieloveu**: Candicorn (R) ×2 | **Marsh0ll1**: Peppermint Penguin (FR) |
+| 02:51 | **hails2780**: Ride-A-Pet Potion ×7 | **bibisstufff**: Cozy Cabin |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
