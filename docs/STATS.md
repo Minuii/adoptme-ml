@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 08:56 UTC by the scrape workflow._
+_Updated 2026-12-18 09:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 08:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 64,383 | 2026-12-18T08:55 |
-| elve | 38 | 72,965 | 2026-12-18T08:55 |
+| amvgg | 38 | 64,527 | 2026-12-18T09:01 |
+| elve | 38 | 73,006 | 2026-12-18T09:01 |
 
-## AMVGG completed trades: 180,863 total
+## AMVGG completed trades: 180,866 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 1,277 |
+| 2026-12-18 | 1,280 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,6 +39,9 @@ _Updated 2026-12-18 08:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:01 | **HOONMINLIXGYU**: Peppermint Penguin (R), Ride-A-Pet Potion | **Oneran0**: Tilcayo (R), Kangaroo (FR) |
+| 09:01 | **forto04111**: Cabbit (FR) ×6, Shark Puppy (FR), Pig, Dragonfruit Fox (N) | **Lyscras**: Frost Dragon (FR) |
+| 09:01 | **uandmeforever8**: Kangaroo (NFR) | **vero4ka013**: Strawberry Shortcake Bat Dragon (FR) |
 | 08:56 | **seejapan**: Jellyfish (MFR), Irish Water Spaniel (R) | **AaronsAltAcc223**: Balloon Unicorn |
 | 08:56 | **dwyames**: Admin Vision Wings | **Omar2002548**: Dango Penguins |
 | 08:56 | **amirixie**: Cow (FR), Ride-A-Pet Potion ×4 | **doksha12345**: Cabbit |
@@ -51,9 +54,6 @@ _Updated 2026-12-18 08:56 UTC by the scrape workflow._
 | 08:56 | **26_Christos**: Frost Dragon (FR), Peppermint Penguin (FR), Flamingo (FR), Ride-A-Pet Potion ×4 | **Niruch_Bearly**: Haetae (NFR) |
 | 08:56 | **ANNA_CAT0004**: Fly-A-Pet Potion, Ride-A-Pet Potion ×8 | **frratee**: Arctic Fox (R) |
 | 08:56 | **utyryuto**: Stray Cat Dragon ×2, Temple Friend ×2, Huntsman Robin ×2, Golden Dragon, Three Blind Mice ×3 | **Star057127**: Ride-A-Pet Potion |
-| 08:51 | **Elmasinsano_392**: Malaysian Tapir, Magma Snail, Chick (N), Raccoon, Dirty Ducky | **Itz_loxins**: Fly-A-Pet Potion |
-| 08:51 | **lovetijgerNL**: Pom Pom Lemming (M) | **Flowzer_123**: Ride-A-Pet Potion |
-| 08:51 | **RoBin_So5**: Ride-A-Pet Potion ×2 | **Star_011345**: Snowman (NFR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
