@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 00:46 UTC by the scrape workflow._
+_Updated 2026-12-18 00:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 00:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 48,647 | 2026-12-18T00:45 |
-| elve | 38 | 54,394 | 2026-12-18T00:46 |
+| amvgg | 38 | 49,031 | 2026-12-18T00:56 |
+| elve | 38 | 54,908 | 2026-12-18T00:55 |
 
-## AMVGG completed trades: 179,722 total
+## AMVGG completed trades: 179,749 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 136 |
+| 2026-12-18 | 163 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 00:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:40 | **CandyCatGh0st**: Strawberry Hatchlings (MFR), Strawberry Hatchlings (NR), Strawberry Hatchlings, Ride-A-Pet Potion ×2, Cherry-On-Top, 2022 Birthday Confetti Cannon, Unicorn Horn | **YONGMEIMEI**: Cabbit (MFR) |
-| 00:40 | **reaper_pickles**: Ride-A-Pet Potion | **Bpdans**: Paint Sealer ×15 |
-| 00:40 | **Gretavorxd**: Chihuahua, Gemstone Egg, Hooray, Mochi Meow, Retired Egg ×4 | **tigersx_o**: Ride-A-Pet Potion |
-| 00:40 | **gtaumalesgrind**: Samoyed ×16 | **nanaminanasa**: Fly-A-Pet Potion |
-| 00:40 | **Douglasxprince**: Ice Wolf (MFR), Yule Log Dog (MR), Firefly (MFR) | **CrosS3dz**: Diamond Hummingbird (NFR), Wood Pigeon (MR), Mermicorn |
-| 00:40 | **Yalllovegusfr**: Shadow Dragon (NFR) | **Trqshtalk**: Bat Dragon (FR), Frost Dragon (FR) |
-| 00:40 | **Mcdonaldsofaustralia**: Cabbit (R) ×14 | **Xxskibidy67**: Shadow Dragon (FR) |
-| 00:40 | **RaxDel3**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×9 | **EthanNovaZoom2024**: Kangaroo (FR) |
-| 00:40 | **El_black2020**: Reindeer Dragon ×11 | **luni1234990567**: Ride-A-Pet Potion |
-| 00:40 | **riverdecay0**: Choccybunny Box ×18 | **luni1234990567**: Ride-A-Pet Potion |
-| 00:40 | **El_black2020**: Reindeer Dragon ×15 | **skymartinsky**: Fly-A-Pet Potion |
-| 00:40 | **kiki_chans142**: Little Lamb (NR), Admin Abuse Egg ×2, Golden Griffin, Diamond Griffin, Rubber Ducky (M) | **Dani_081122**: Ride-A-Pet Potion |
-| 00:40 | **lo0vyyu**: Crystal Egg ×18 | **Desired_Nightmare**: Ride-A-Pet Potion |
-| 00:40 | **unicornrain13_3**: Reindeer Dragon ×18 | **skymartinsky**: Fly-A-Pet Potion |
-| 00:40 | **acciomass**: Reindeer Dragon ×12 | **robloxamze35**: Ride-A-Pet Potion |
+| 00:56 | **Elwanizk**: Giant Panda (FR), Ride-A-Pet Potion ×6, Pet Handler Pro Certificate | **Toad_jadon**: Parrot (FR) |
+| 00:56 | **dreampuppy8160**: Frosty Glow Mega Neon Paint, Halloween Slime Mega Neon Paint | **Styliferouss**: Broken Egg |
+| 00:56 | **prettylittlesnowfox**: Ice Cube (M), English Sheepdog (NFR), Ride-A-Pet Potion ×2 | **Iuvvlilyalt**: Reindeer Dragon (M) ×2 |
+| 00:56 | **OliviaOmega58**: Jellyfish, Groundhog | **Slay_47573**: Border Collie |
+| 00:56 | **do0m3d_blo0d**: Arctic Reindeer (NFR), Cabbit (R), Unicorn Horn | **playpretend2**: Siamese Cat (MFR) |
+| 00:56 | **ITS_MiaGamesYT**: Candyfloss Mega Neon Paint | **90dlp**: Hooray Pink Mega Neon Paint |
+| 00:56 | **ITS_MiaGamesYT**: Golden Jaguar | **Getmeout_hai**: Borhyaena Gigantica (N) |
+| 00:56 | **ju970jals**: Reindeer Dragon ×7 | **ITS_MiaGamesYT**: Golden Hummingbird |
+| 00:56 | **Robillionnaire**: Diamond Butterfly (NFR), Moonlight Moth (MR), Wood Pigeon, Ice Cream Hermit Crab, Leopard Shark, Nessie | **Tates1ush**: Rainbow Maker ×2 |
+| 00:56 | **Sugarfly502**: Lion Cub (MFR) | **Abaddon_Kisser666**: Mermicorn (NFR), 2022 Birthday Cake |
+| 00:56 | **unicornrain13_3**: Reindeer Dragon ×18 | **polesoneroDM**: Fly-A-Pet Potion |
+| 00:56 | **sleepylammi**: Kid Goat (MR), Chihuahua (M), Tan Chow-Chow (MR), Cattuccino (M) | **w1shingw3llI**: 2022 Birthday Party Horn |
+| 00:56 | **deftomiauu**: Cow (FR), Spring Bunny Hood, Husky | **Flutterieshyy**: Cabbit (FR) |
+| 00:56 | **stayter213**: Frost Dragon Collar, Frost Dragon Backpack, Frost Dragon Headband | **MamaB131622**: Crow (FR) |
+| 00:56 | **rostyslavpro666**: Reindeer Dragon ×11 | **Alexandra_22446**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,485 since 2023-09-16
 
