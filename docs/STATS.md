@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 19:46 UTC by the scrape workflow._
+_Updated 2026-12-18 19:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 19:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 86,712 | 2026-12-18T19:46 |
-| elve | 38 | 97,221 | 2026-12-18T19:46 |
+| amvgg | 38 | 87,081 | 2026-12-18T19:56 |
+| elve | 38 | 97,832 | 2026-12-18T19:56 |
 
-## AMVGG completed trades: 183,733 total
+## AMVGG completed trades: 183,784 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 4,147 |
+| 2026-12-18 | 4,198 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 19:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:46 | **Vitek_228666**: Kangaroo (FR) | **lamarr3e**: Ride-A-Pet Potion ×18 |
-| 19:46 | **Qwel1615**: Onza (N), Waffle Wyrm (N), Hammerhead Shark (N) | **undertarred_xm**: Ride-A-Pet Potion |
-| 19:46 | **vinifoxybr32**: Fly-A-Pet Potion | **nastyxx_ww**: Ride-A-Pet Potion ×2 |
-| 19:46 | **ItzEliAftn**: Fly-A-Pet Potion | **wearyx_v**: Lebkuchilla ×2 |
-| 19:46 | **Wildflower_461**: Snowy Cookie, Count Slothula, Lebkuchilla, Snowy Walrus ×2, Gingerbread Friend, Orangutan (N), Snowshoe Hare | **12Ketti**: Fly-A-Pet Potion |
-| 19:46 | **AliceAvokadi**: Fly-A-Pet Potion | **La1Fan1del1Eddsworld**: Ride-A-Pet Potion ×2 |
-| 19:46 | **Gentelman_winter**: Pig (R) | **Militaryi_CorTak**: Peacock (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×4, Classic Trade Stand |
-| 19:46 | **Zeyndhan**: Ride-A-Pet Potion | **krytoutwix**: Snowy Bear ×9, Snowy Walrus ×9 |
-| 19:46 | **hotta_whp**: Alpaca (MFR), 2022 Birthday Party Hat, Unicorn Horn, Spring Bunny Nose | **ILOVEWHlITEBOYS**: African Wild Dog (NFR) |
-| 19:46 | **q0wwzxp**: Fairy Bat Dragon (FR), Munchkin Cat (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **kurrukuce**: Cabbit (FR) |
-| 19:46 | **Thunderdaze30**: Haetae (NFR), Hot Doggo (FR), Sugar Axolotl (N) | **ysaazik_0**: Cryptid (NFR), Cryptid (R), Cryptid (FR) |
-| 19:46 | **MiLkas_20111**: Sloth (MFR), Pancake Stack | **36k_vibezzzzz12newac**: Kitty Bat (MFR) |
-| 19:46 | **MiLkas_20111**: Candicorn (FR), Candicorn (R), Spring Bunny Feet | **qwertyy_xx01**: Sugar Glider (FR) |
-| 19:46 | **lildaminii**: Kangaroo (FR) | **JO4K3Yx**: Lebkuchilla ×18 |
-| 19:46 | **L17LYR0S3**: Cryptid (M) | **HannaMontanasing**: Monkey King (MFR), African Wild Dog, Jester Dragon (MFR) ×3, Ring-Tailed Lemur (MFR), Scorching Kaijunior (MFR), Sugar Glider |
+| 19:56 | **ImHelaSlow**: Crow, Giant Panda (R) ×2, Turtle (NFR), Goose (FR), Goose (R) ×2, Goose, Cow (FR), Cow (R), 2022 Birthday Party Hat, 2022 Birthday Cake, Harp Seal (N), Spring Bunny Hood | **uandmeforever8**: Bat Dragon (FR) |
+| 19:56 | **paigeyy420**: Lebkuchilla ×4, Wyvern (NFR) | **NICKLEMEILLEUR3**: Caelum Cervi |
+| 19:56 | **SemmyWither**: Toucan, Tawny Frogmouth | **oh_eql**: Purrowl |
+| 19:56 | **xx34_54q**: Warthog (N), Tree Frog (N), Otter (N), Little Lamb (N), Buffalo (N), Badger (N) | **Viv_mp6**: Kid Goat (NR), Kid Goat (N) |
+| 19:56 | **wolfish53**: Gingerbread Friend ×18 | **Milk2097eieu**: Ride-A-Pet Potion |
+| 19:56 | **XARYCHIOSI**: Cryptid (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **wolf20302035**: Evil Unicorn (FR) |
+| 19:56 | **kaltainxo**: Ballet Swan | **JO4K3Yx**: Lebkuchilla ×3 |
+| 19:56 | **k111oshi**: Jiggly Jerboa (M), Mochi Meow (N) | **juliashj12**: Ride-A-Pet Potion |
+| 19:56 | **Guestgermarnyboy**: Unicorn Horn, Ranger Beaver (MFR), Arctic Dusk Dragon (R), Skelebat (M), Fly-A-Pet Potion | **T_GN460**: Ice Cream Hermit Crab (MFR) |
+| 19:56 | **wolfish53**: Snow Globe Box ×18 | **Milk2097eieu**: Ride-A-Pet Potion |
+| 19:56 | **putridiecro**: Cabbit (R) | **Lilu2383**: Munchkin Cat (NR), Frost Fury (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 19:56 | **nnoixz**: Reindeer Dragon (N) ×2 | **Dinkarrt**: Ride-A-Pet Potion |
+| 19:56 | **nnoixz**: Reindeer Dragon (N) ×2, Fairytale Egg | **gatuna14586**: Snow Globe Box ×18 |
+| 19:56 | **Oneran0**: Peppermint Penguin (R) | **K4NEDA7**: Chocolate Chip Bat Dragon (FR) |
+| 19:56 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **themodle36**: Dragonfruit Fox |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
