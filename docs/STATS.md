@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 04:31 UTC by the scrape workflow._
+_Updated 2026-12-18 04:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 04:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 56,323 | 2026-12-18T04:30 |
-| elve | 38 | 63,436 | 2026-12-18T04:30 |
+| amvgg | 38 | 56,605 | 2026-12-18T04:40 |
+| elve | 38 | 63,849 | 2026-12-18T04:40 |
 
-## AMVGG completed trades: 180,272 total
+## AMVGG completed trades: 180,305 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 686 |
+| 2026-12-18 | 719 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 04:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:30 | **donnotinteract**: Tree Kangaroo (R) | **rfhggtfg1**: Fly-A-Pet Potion |
-| 04:30 | **C0xrbin**: Frost Dragon (FR) | **Haha123O_O2**: Strawberry Hatchlings ×6, Bunny Swirl (MFR), Dire Wolf (MFR), Kitsune (MFR), Frost Fury (FR) ×2, Crow (FR), Toasty Red Panda (MR), Red Fox (MFR), Unicorn (NR), Lynx (MFR), Dire Wolf (MR), Golden Penguin (FR) |
-| 04:30 | **aguse777**: Reindeer Dragon ×16 | **emily_lup36**: Harp Seal |
-| 04:30 | **KingKnightCyb3r**: Cryptid (FR), Purple Heart Glasses | **fiufiugrr**: Mini Pig (R), Cow (FR), Strawberry Shortcake Bat Dragon (FR), Turtle (FR), Spring Bunny Hood |
-| 04:30 | **silvannah122**: Alpaca (FR), Winged Horse (NFR), Alicorn (NFR) | **Iluvcatstheyarekool**: Goose (FR) |
-| 04:30 | **hnzsqx**: Owl (NFR), Parrot (NFR) ×2, Unicorn Horn | **chunlihasora**: Orchid Butterfly (MFR) |
-| 04:30 | **Belen7267**: Frost Fury | **shotvzn**: Fallow Deer |
-| 04:30 | **AutoHasRisen**: Strawberry Hatchlings ×3, Strawberry Hatchlings (N), Strawberry Hatchlings (FR), Strawberry Hatchlings (R), Copycat ×2 | **brisreal1**: Copycat (MFR) |
-| 04:30 | **keiy_rblx**: Triple Stroller | **Felix_tuamigo78**: Paint Sealer, Brachiosaurus |
-| 04:30 | **cesarx_o**: Goose (FR), Moon Rabbit (N), Harp Seal | **keiy_rblx**: Mini Pig (R) |
-| 04:30 | **Fidelia2131415**: Ride-A-Pet Potion ×2 | **wovyin**: Moon Rabbit, Cake Friend, Chipmunk |
-| 04:30 | **1Fanofxsunnyxmisty1**: Spring Bunny Nose, Spring Bunny Hood | **Vampxx2449**: Harp Seal (N) |
-| 04:30 | **god_isgood134**: Pupcake (MFR), Feesh (MFR), Maine Coon (MFR) | **Paipapaprapaa**: T-Rex (MFR) |
-| 04:30 | **Valfrizz**: Candicorn (NFR), Latte Kitsune (MFR) | **kaizennnstorrr**: Copycat (MFR) |
-| 04:30 | **elba_llenato**: Moon Rabbit (MFR), Ram (MFR), Glyptodon (MFR), Koi Carp (MFR), Royal Palace Spaniel (MFR), Blue Ringed Octopus (MFR), Ice Cream Cone Hat | **bunnylover_lovebun15**: Owlbear (MFR) |
+| 04:40 | **GermanT_1**: Turtle (FR), Frost Fury (FR), Ride-A-Pet Potion ×7 | **chip40060**: Strawberry Shortcake Bat Dragon (FR) |
+| 04:40 | **Elmasinsano_392**: Tarsier, Bunny Swirl, Hippo, Clover Cow, Toy Poodle | **laycakees**: Fly-A-Pet Potion |
+| 04:40 | **adrianxxdio**: Hedgehog, Fly-A-Pet Potion | **Aipo26**: Hedgehog (FR) |
+| 04:40 | **Bee23k1**: Flaming Fox, Squid, Huntsman Robin | **0MG1TSSARAH**: Flaming Fox (R) |
+| 04:40 | **Harperdrurose**: Hamster (MFR), Octopus (NFR) | **xHearts_Forevaax**: Mr. Whiskerpips (MR) |
+| 04:40 | **mizixzy**: Ezo Flying Squirrel (N), Thunderfisher (N), Gemstone Egg | **xX1Kur0mi1Xx**: Ride-A-Pet Potion |
+| 04:40 | **Galapogus7**: Ride-A-Pet Potion ×18 | **sveonghyeon**: Kangaroo (FR) |
+| 04:40 | **sveonghyeon**: Copycat (FR) | **Candron6**: Ride-A-Pet Potion ×6 |
+| 04:40 | **Chicken_Drumsticksss**: Crystal Egg ×18 | **evawwxs0**: Ride-A-Pet Potion |
+| 04:40 | **SanjiMyBeloveddd**: Spinosaurus (NR) | **Megumi_hanabi**: Choco Penguin (M) |
+| 04:40 | **anayrp**: Border Collie (MFR) | **senzsacional**: Ram (MFR), Polar Bear (MFR), Alley Cat (MFR), Unicorn Horn, Spring Bunny Hood |
+| 04:40 | **C0xrbin**: Ride-A-Pet Potion ×2 | **lqvesbryles**: Snowshoe Hare (M) |
+| 04:40 | **AHHHHAMORE**: Strawberry Shortcake Bat Dragon (FR) | **yelllley8**: Sea Slug (N) |
+| 04:40 | **jurenemarj**: Reindeer Dragon ×8 | **gerimancho**: Phoenix |
+| 04:40 | **1Fanofxsunnyxmisty1**: Giant Anteater (R) | **I_KermitDEATH**: Harp Seal (N) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
