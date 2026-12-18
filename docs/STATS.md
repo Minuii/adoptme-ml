@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 17:41 UTC by the scrape workflow._
+_Updated 2026-12-18 17:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 17:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 81,791 | 2026-12-18T17:40 |
-| elve | 38 | 92,164 | 2026-12-18T17:40 |
+| amvgg | 38 | 81,985 | 2026-12-18T17:45 |
+| elve | 38 | 92,206 | 2026-12-18T17:46 |
 
-## AMVGG completed trades: 182,755 total
+## AMVGG completed trades: 182,838 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 3,169 |
+| 2026-12-18 | 3,252 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 17:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:36 | **ylaaylala**: Ride-A-Pet Potion, Snowy Cookie | **luuuuker1**: Lebkuchilla |
-| 17:36 | **veschka22**: Crocodile, Pig, Ice Cream Cone Hat, Fly-A-Pet Potion ×6 | **snyyyp**: Cabbit (FR) |
-| 17:36 | **Sarahi23685**: Snowy Cookie ×3, Snowy Bear ×6 | **Hasiiiiiiiiiiiii**: Ride-A-Pet Potion |
-| 17:36 | **Tree092109**: Snowy Bear ×18 | **mira112709**: Discosplosion |
-| 17:36 | **xlux_latte**: Shiba Inu (MR) | **Trynafind_annanow**: Ride-A-Pet Potion |
-| 17:36 | **Kaiisxe**: Snowy Walrus ×14 | **AriAri329**: Ride-A-Pet Potion |
-| 17:36 | **Kat_t0y**: Snowshoe Hare (M), Arctic Hare (N), Unicorn, Stingray (NR), Water Rabbit, Ride-A-Pet Potion ×2 | **Pingola_12**: Copycat (FR) |
-| 17:36 | **BossKoopaTroopa**: Frost Dragon (NFR) | **mimoiroblox1**: African Wild Dog (NFR) |
-| 17:36 | **katya_katki**: Ancient Dragon, Octopus, Classic Trade Stand | **crazycoolme1**: Ride-A-Pet Potion |
-| 17:36 | **max_maximumxx**: Ride-A-Pet Potion ×3 | **AMINO4KA7U**: Halloween White Ghost Dragon (FR) |
-| 17:30 | **mikuqzx**: Crow (FR), Goose, Copycat | **rkdwlgh0104**: Goose (NFR), Turtle (NFR), Sugar Glider (FR), Shark Puppy (R) |
-| 17:30 | **djwestie**: Tiny Wings, Ice Cream Cone Hat | **kaibodydump**: Glacier Kitsune (NFR) |
-| 17:30 | **josselynix**: Frost Dragon (FR) | **Frdvhev**: Goose (FR), Cabbit (FR), Cow (FR), Munchkin Cat (NFR), Siamese Cat (R), Sheeeeep (NR), Fairy Bat Dragon (FR), Christmas Pudding Pup (R), Kangaroo (FR), Copycat, Fly-A-Pet Potion ×2 |
-| 17:30 | **Alishanaresta**: Reindeer Dragon ×12 | **bffmade**: Lebkuchilla |
-| 17:30 | **swalexxs**: Hermit Crab (M) | **cryptidrebound**: Ride-A-Pet Potion, Snowy Walrus |
+| 17:45 | **lol_662720**: Ride-A-Pet Potion | **MirakleLady**: Lebkuchilla |
+| 17:45 | **xluvvmel**: Tortoiseshell Guinea Pig (N), Fly-A-Pet Potion | **mikepower240508**: Strawberry Hatchlings ×5 |
+| 17:45 | **Midorya_Gatinho**: Pom Pom Lemming (M) | **TasyaW1nxy**: Lebkuchilla |
+| 17:45 | **Uecinth**: Retired Egg ×8 | **isabella68078**: Snowy Walrus ×4 |
+| 17:45 | **Godzishin030**: Snowy Fox ×2 | **LoniVeni**: Lebkuchilla |
+| 17:45 | **Diec19Nuevec**: Alpaca (FR) | **CuentaFake_84**: Cow (FR), Fly-A-Pet Potion ×2 |
+| 17:45 | **snowdrift18**: Strawberry Hatchlings (R) | **AltACCnotBOTk**: T-Rex (NR), Ghost Chick (MR) |
+| 17:45 | **FaraRisni_2809**: Snowy Cookie, Snowy Bear (N), Snowy Fox | **otiV43**: Lebkuchilla |
+| 17:45 | **Ma_ngo15**: Ice Cream Cone Hat, Tiny Wings | **ucancallmerumy_0**: Border Collie (R), Ride-A-Pet Potion ×3 |
+| 17:45 | **Pypssssik**: Water Rabbit, Chocolate Labrador ×2 | **sacrificiaIove**: Ride-A-Pet Potion |
+| 17:45 | **marhabbolen**: Reindeer Dragon ×18 | **Security_Aler1**: Fly-A-Pet Potion |
+| 17:45 | **Na_du120**: Skelicorn (NFR), Rosy Maple Moth (N) | **Sleepy_Sonya112**: Pet Handler Pro Certificate |
+| 17:45 | **luvmiellyy**: Frost Dragon (FR), Alpaca (FR), Cabbit (FR), Sugar Glider (FR), Cow (R), Munchkin Cat (NFR), Fairy Bat Dragon (FR), Siamese Cat (FR), Border Collie, Munchkin Cat (R), Pink Cat (FR), Cupid Dragon (FR), Rose Dragon (FR), Ride-A-Pet Potion | **sigmaizzmailovvvv2**: Shadow Dragon (FR) |
+| 17:45 | **dishkaaa_qqii**: Ride-A-Pet Potion | **nic0a_qq**: Gingerbread Friend (M) |
+| 17:45 | **Cherryblossom_01580**: Cabbit (FR) ×3, Cabbit (R) ×4, Alpaca (FR), Alpaca (R), Alpaca ×2, Albino Monkey (R) | **Patriot0750**: Frost Dragon (NFR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
