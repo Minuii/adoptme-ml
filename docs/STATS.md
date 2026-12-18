@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 23:31 UTC by the scrape workflow._
+_Updated 2026-12-18 23:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 23:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 94,915 | 2026-12-18T23:30 |
-| elve | 38 | 106,206 | 2026-12-18T23:30 |
+| amvgg | 38 | 95,285 | 2026-12-18T23:40 |
+| elve | 38 | 106,708 | 2026-12-18T23:40 |
 
-## AMVGG completed trades: 184,863 total
+## AMVGG completed trades: 184,919 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 5,277 |
+| 2026-12-18 | 5,333 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 23:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:30 | **Robloxiana_xxx2011**: Snowy Walrus (MFR) | **Nikusic_555**: Ride-A-Pet Potion ×3 |
-| 23:30 | **LLLLLL1283**: Turtle (FR), Lion (R) | **2011vidar123**: Strawberry Shortcake Bat Dragon (FR) |
-| 23:30 | **Diego9898_0**: Ride-A-Pet Potion | **jujuloveunicorne**: Snow Globe Box ×17 |
-| 23:26 | **Vitalina2384**: Fly-A-Pet Potion | **ZaharShilov**: Gingerbread Friend (M) |
-| 23:26 | **Robloxiana_xxx2011**: Jester Dragon (FR) | **Yumi_Rose8**: Ride-A-Pet Potion ×4 |
-| 23:26 | **CandyBear373**: Candyfloss Chick (NR), Halo, Angel Wings ×2, 2022 Birthday Party Hat ×2, Unicorn Horn, 2022 Birthday Cupcake Shoes ×2, 2022 Birthday Party Horn, Ice Cream Cone Hat | **imnot1nl0ve**: Candyfloss Chick (MFR) |
-| 23:26 | **wqluui**: Squid, Puffer Fish, Lunar Ox (N) | **Elmasinsano_392**: Fly-A-Pet Potion |
-| 23:26 | **iiluvcami_luvv**: S'mores Raccoon (MFR), White Choccybunny (N), Rubber Ducky Box | **Itwillworkouttrust1**: Reindeer Dragon (M), Ezo Flying Squirrel (M), Snowshoe Hare (M) |
-| 23:26 | **13lego_city**: Crow (FR), Crow, Turtle (NFR), Turtle (FR), Werewolf (FR) | **Neilly_o2**: Giraffe (FR) |
-| 23:26 | **skywxIkerr**: Hooray Pink Mega Neon Paint, Kakapo (NR) | **mrmolletes528**: Campfire Stories Mega Neon Paint |
-| 23:26 | **Mincraftwomanfor10**: Turtle (FR) | **chunlihasora**: Black Springer Spaniel (N), Gecko (N), Tarsier (N), Happy Duckling (N), Elasmosaurus (N), Koala (N), Indian Flying Fox (N), Sloth (N), Toy Poodle (N), Seafoam Butterfly (N), Sea Angel (N), Blossom Snake (N), Trapdoor Snail (N), Puffer Fish (N), Kappakid (N), Singularity Beetle (N) |
-| 23:26 | **annoying9310**: Strawberry Hatchlings (N) ×2, Lebkuchilla (N) ×2, Ride-A-Pet Potion, Fly-A-Pet Potion | **onyx11414**: Rainbow Maker |
-| 23:26 | **TheAverageNoob_101**: Fly-A-Pet Potion ×3 | **Corasils**: Ride-A-Pet Potion ×5 |
-| 23:26 | **p4sttt**: Snow Globe Box ×12, Gemstone Egg | **Corsect**: Ride-A-Pet Potion |
-| 23:26 | **15kjulqq**: Cheetah (MFR), Corn Doggo (MFR), Ride-A-Pet Potion | **Corsect**: Rainbow Maker |
+| 23:40 | **LittLe_AyTaY**: Gingerbread Friend ×4, Mouse | **KALEIGHTHEPANDA12**: Chihuahua |
+| 23:40 | **weyu000_1**: Magic House Door | **fernbanflooproa**: Ride-A-Pet Potion |
+| 23:40 | **TheAverageNoob_101**: Fly-A-Pet Potion ×3 | **hi8186571**: Ride-A-Pet Potion ×5 |
+| 23:40 | **butxrcupbella**: Ride-A-Pet Potion | **ZaharShilov**: Lebkuchilla |
+| 23:40 | **xLovey_Doveyyx**: Ride-A-Pet Potion, Lebkuchilla | **Alexkiska123**: Slime (R) |
+| 23:40 | **s_ixu**: Goose (FR), Turtle (FR), Head Chef | **XxLalu24xX**: Cow (NFR) |
+| 23:40 | **omeIody**: Crow (MFR), Bat Dragon (FR), African Wild Dog | **atracttion**: Bat Dragon (NFR), Halo, Angel Wings |
+| 23:40 | **gorevqx**: Cherry-On-Top | **itz_viro44ka**: 2022 Birthday Party Hat, Spring Bunny Hood |
+| 23:40 | **dota2etomoyazhizn**: Ride-A-Pet Potion | **Mariya_58000**: Snowball Pug ×2 |
+| 23:40 | **bangtanfan20**: Reindeer Dragon, Diamond Dragon, Huntsman Robin, Snowy Bear ×6 | **SHIBUYAXDDD**: Snowy Cookie ×2 |
+| 23:40 | **werreriss0**: Goose (R), Alpaca (FR), Spring Bunny Feet | **Domama413**: Cow (R), Cow, Kangaroo (FR) |
+| 23:40 | **Elmasinsano_392**: Evil Chickatrice, Irish Elk, Hippo, Merry Mistletroll, Nutcracker Squirrel, Zombie Chick | **TheEndlessFlower**: Fly-A-Pet Potion |
+| 23:40 | **Domama413**: Cow (R), Cow, Kangaroo (FR) | **werreriss0**: Goose (R), Alpaca (FR), Spring Bunny Feet |
+| 23:40 | **nnoixz**: Ride-A-Pet Potion, Fairytale Egg | **omachitp**: Snow Globe Box ×15 |
+| 23:40 | **hannawoo**: Ezo Flying Squirrel (M) ×2 | **BonesKid78**: Bunny Swirl (NR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
