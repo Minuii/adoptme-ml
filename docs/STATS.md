@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 02:56 UTC by the scrape workflow._
+_Updated 2026-12-18 03:02 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 02:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 53,254 | 2026-12-18T02:56 |
-| elve | 38 | 59,791 | 2026-12-18T02:55 |
+| amvgg | 38 | 53,416 | 2026-12-18T03:01 |
+| elve | 38 | 59,831 | 2026-12-18T03:02 |
 
-## AMVGG completed trades: 180,014 total
+## AMVGG completed trades: 180,021 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 428 |
+| 2026-12-18 | 435 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,6 +39,13 @@ _Updated 2026-12-18 02:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:01 | **Sunflower_Play235**: Reindeer Dragon (N) | **luvli3y**: Cake Friend |
+| 03:01 | **Luvx_VXvu**: Kiwi (MFR), Chocolate Dutch Guinea Pig (MFR), Hooray (M), Unicorn Horn | **strwbmia**: Rainbow Maker |
+| 03:01 | **Saji_Ls**: Turtle (FR) ×3, Albino Monkey (FR), Jester Dragon, Latte Kitsune, Baku | **PozziBroihs**: Evil Unicorn (FR) |
+| 03:01 | **nvmh4llow**: Haetae (FR), Ride-A-Pet Potion ×2 | **Lolxdbraez**: Cerberus (MFR), Chocolate Dutch Guinea Pig (MFR), Diamond Amazon (NFR), Volcanic Rhino (MFR) |
+| 03:01 | **codasty15**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×10 | **robbieloveu**: Turtle (FR) |
+| 03:01 | **Kozinak_k**: Cow (FR), Cow, Turtle (FR) ×2, Fairy Bat Dragon (FR), Siamese Cat (FR), Fly-A-Pet Potion | **robbieloveu**: Parrot (FR) |
+| 03:01 | **Kirikamu**: Parrot (FR), Fairy Bat Dragon (FR), Aussie Egg, Copycat | **robbieloveu**: Strawberry Shortcake Bat Dragon (FR) ×3 |
 | 02:56 | **szvitorr**: Cabbit (NFR) | **S3rennx**: Fallow Deer (MFR), Toaster Hat, Tiny Wings |
 | 02:56 | **puredl0vee**: Cabbit (MFR), Strawberry Hatchlings (MFR), Rainbow Maker, Unicorn Horn | **adoptmegolden93**: Giant Panda (NFR) |
 | 02:56 | **baby_brooke2007ban**: Kiwi Kiwi ×2, Pain au Chat ×2, Diamond Griffin | **onlykaesie**: Ride-A-Pet Potion |
@@ -47,13 +54,6 @@ _Updated 2026-12-18 02:56 UTC by the scrape workflow._
 | 02:56 | **PARAZITKA14888**: Pig (FR), Irish Water Spaniel (FR) | **Machaddkkj**: Kangaroo (FR) |
 | 02:56 | **70daysofsuffering**: Cabbit (NFR), Giant Anteater (NFR) | **roblox_user_4982259842**: Balloon Unicorn (FR) |
 | 02:56 | **TheDoctor_FC**: Kitty Bat (R) | **monte_mt3OwO**: Reindeer Dragon (R), Reindeer Dragon |
-| 02:51 | **LEACHE5**: Ride-A-Pet Potion | **LlLITHH_00**: Reindeer Dragon ×12 |
-| 02:51 | **Jhonell_ROBLOX**: Parrot (FR) | **YtAlondra123**: Arctic Reindeer (N), Peppermint Penguin (FR), Crocodile (FR) |
-| 02:51 | **robbieloveu**: Dalmatian (R) | **re_eee0**: Cow (FR), Kangaroo (FR) |
-| 02:51 | **Elmasinsano_392**: Snowball Pet ×2 | **Hungry_Sleppy**: Chocolate Dutch Guinea Pig |
-| 02:51 | **robbieloveu**: Ram (MFR) | **oo7446**: Turtle (FR) |
-| 02:51 | **robbieloveu**: Candicorn (R) ×2 | **Marsh0ll1**: Peppermint Penguin (FR) |
-| 02:51 | **hails2780**: Ride-A-Pet Potion ×7 | **bibisstufff**: Cozy Cabin |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
