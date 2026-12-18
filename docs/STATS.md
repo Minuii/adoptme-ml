@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 13:11 UTC by the scrape workflow._
+_Updated 2026-12-18 13:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 13:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 72,140 | 2026-12-18T13:11 |
-| elve | 38 | 81,234 | 2026-12-18T13:10 |
+| amvgg | 38 | 72,306 | 2026-12-18T13:15 |
+| elve | 38 | 81,285 | 2026-12-18T13:16 |
 
-## AMVGG completed trades: 181,542 total
+## AMVGG completed trades: 181,546 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 1,956 |
+| 2026-12-18 | 1,960 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,6 +39,10 @@ _Updated 2026-12-18 13:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:15 | **lu_veekby**: Shark Puppy (FR), Unicorn Horn, Fly-A-Pet Potion, Ride-A-Pet Potion | **tearia_03**: Cow (FR) |
+| 13:15 | **Devilss2010**: Pet Handler Pro Certificate | **sweetlilk64**: Fly-A-Pet Potion |
+| 13:15 | **Yakubiso**: Cow (FR), Ride-A-Pet Potion | **iaMatthieu1**: Strawberry Hatchlings (NFR) |
+| 13:15 | **sonosuoradaunpo**: Frost Unicorn (FR), Strawberry Hatchlings (R), Ride-A-Pet Potion | **kokoliam17**: Dragonfruit Fox (M) |
 | 13:06 | **CAXAROK2015052**: Hedgehog (FR), Harp Seal (M), Tortuga de la Isla (NR), Blue Dog (FR), Kitty Bat (M), Hyena (R) | **DaphiePafie**: Balloon Unicorn (FR) |
 | 13:06 | **King_Dark100120**: Dalmatian (MFR) | **joS2MASTER**: Peppermint Penguin (MFR), Pink Cat (MFR), Sugar Axolotl (NR), Mule (M), Yeti (MR), Goth Shoes |
 | 13:06 | **flears_brai**: Haetyphoon ×18 | **MinnieAndYouu**: Haetyphoon (M) |
@@ -50,10 +54,6 @@ _Updated 2026-12-18 13:11 UTC by the scrape workflow._
 | 13:06 | **Dessi8_2026**: Frost Fury (FR) | **ONLYMYLAB**: Christmas Spirit (N), Dark Choccybunny (N), Royal Palace Spaniel (N), Choco Penguin (N), Dancing Dragon (R) |
 | 13:06 | **Lily256398**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×3 | **alankeke**: Indian Flying Fox (MFR) |
 | 13:06 | **1tz_Miki**: S'mores Raccoon (NFR), Ride-A-Pet Potion | **XxxSachaxxX1**: Strawberry Clip, Tutu, Flower Beret, Rubber Ducks, Duck Floatie, Back Taco, Heart Bow, Rain Hat, Yellow Instant Camera, Fishbone Badge, Pink Designer Backpack, Star Sunglasses |
-| 13:06 | **dragonna62**: Peppermint Penguin (FR), Candicorn (FR) | **daran_waren**: Lava Wolf (MFR), Fly-A-Pet Potion, Clockwork Mouse (M), Ezo Flying Squirrel (M), Snowshoe Hare (M), Jester Dragon (F), Pom Pom Lemming (M), Teddy Bear Friend (M), Ride-A-Pet Potion ×5 |
-| 13:06 | **nuggets0162**: Chameleon | **Thewhitedove_doggy12**: Retired Egg ×18 |
-| 13:06 | **Magic_1234nya**: Purrowl ×10 | **ILYUKHA_200**: Ride-A-Pet Potion |
-| 13:06 | **urm0m_6o9**: Sugar Glider (R) | **Socially_Selective**: Chocolate Chip Bat Dragon (FR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
