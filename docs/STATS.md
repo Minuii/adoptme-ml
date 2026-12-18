@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 12:20 UTC by the scrape workflow._
+_Updated 2026-12-18 12:30 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 12:20 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 70,392 | 2026-12-18T12:20 |
-| elve | 38 | 79,092 | 2026-12-18T12:20 |
+| amvgg | 38 | 70,756 | 2026-12-18T12:30 |
+| elve | 38 | 79,627 | 2026-12-18T12:30 |
 
-## AMVGG completed trades: 181,402 total
+## AMVGG completed trades: 181,429 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 1,816 |
+| 2026-12-18 | 1,843 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 12:20 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:20 | **AASDRT_II**: Jester Dragon (FR), Halloween White Ghost Dragon (FR), Ghost Bunny (R) | **Rafael_BSS**: Arctic Fox (FR) |
-| 12:20 | **luvyerh**: Turtle (FR) | **Milanaantonenko**: Crocodile (FR), Pig, Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 12:20 | **66slept**: Unicorn | **Mouse_toAwd**: Burger Boots |
-| 12:20 | **rasyanoobbacon**: Ride-A-Pet Potion ×6 | **ItzMackenzieLol910**: Chocolate Dutch Guinea Pig (NR) |
-| 12:20 | **BiaLobiOficial**: Candicorn, Candicorn (R) | **DeviousScorpioYT**: Peppermint Penguin (R) |
-| 12:20 | **adopme2acute**: Cow (FR), Candyfloss Chick (FR) ×2, Siamese Cat (FR), Fly-A-Pet Potion | **zerozer0ten**: Cabbit (NFR) |
-| 12:20 | **villatoro_17**: Moon Rabbit (MFR), Ride-A-Pet Potion ×8, Pet Handler Pro Certificate | **Dark_WingS39**: Turtle (FR) |
-| 12:20 | **rasediva**: Fly-A-Pet Potion ×4, Pet Handler Pro Certificate ×4, Ride-A-Pet Potion ×10 | **5kHxll**: Turtle (FR) |
-| 12:20 | **EcommonSense**: Cabbit (MFR), Kangaroo (FR), Ride-A-Pet Potion ×4 | **podotrain**: Giraffe (FR) |
-| 12:20 | **Baki_bns8**: Reindeer Dragon ×12 | **VexieAdopt**: Ride-A-Pet Potion |
-| 12:20 | **Dima_98909**: Slime (MR), Mule (MFR), Ride-A-Pet Potion ×4, Cotton Candy Hat | **1TZM3K4T**: Dalmatian (FR) |
-| 12:20 | **stop_runik**: Owl (R), Crow (FR), Cow (FR), Turtle (FR) ×4, Turtle (R) ×2 | **salman_SAD123**: Frost Dragon (FR) ×2 |
-| 12:20 | **tkmbfr**: Halo, Fly-A-Pet Potion ×2 | **22veils**: Cow (FR) |
-| 12:20 | **malakgamers2**: Arctic Fox (FR) | **Mama_666m**: Fly-A-Pet Potion ×5 |
-| 12:20 | **imcool123pro**: Ride-A-Pet Potion, Kitty Biscuit | **Sodka_2015yy**: Haetyphoon, Reindeer Dragon |
+| 12:30 | **hannahsfaeriixo**: Fly-A-Pet Potion ×2, Pom Pom Lemming ×4, Teddy Bear Friend ×4 | **wowohaha17**: Ride-A-Pet Potion ×4 |
+| 12:30 | **yvckssokskkss**: Cryptid (R), Strawberry Hatchlings, Sour Glider | **BreadPlayz20**: Evil Unicorn (FR) |
+| 12:30 | **kyle_A1T**: Ride-A-Pet Potion, Toaster Hat, Fly-A-Pet Potion | **Tigrlutim**: Christmas Pudding Pup (NFR) |
+| 12:30 | **probably_ems**: Ride-A-Pet Potion ×4 | **mikepower240508**: Maine Coon (M) |
+| 12:30 | **SEBASTIANYATRATOUR**: Fly-A-Pet Potion ×2, Criosphinx, Scarecrow Crow, Mochi Meow, Dragon (R), Baku (R), Lunar White Tiger (N), Golden Bone, Lunar Moon Bear, Woodpecker (N), Steppe Lion, Frogspawn (N), Ghost Wolf (N), Purrowl | **777hihihihih777**: Jester Dragon (FR) |
+| 12:30 | **Amelia_loll22**: Goose (R), Peppermint Penguin (FR), Siamese Cat (FR), Candyfloss Chick (R), Munchkin Cat (R), Owlbear | **iaMatthieu1**: Balloon Unicorn |
+| 12:30 | **itsSonja00**: Candyfloss Chick (FR), Fly-A-Pet Potion ×2 | **laur3star**: Siamese Cat (FR) |
+| 12:30 | **XzStarry4AKnightpAGh**: Reindeer Dragon ×12 | **darjkpi**: Ride-A-Pet Potion |
+| 12:30 | **thomasgrey_348**: Cabbit | **XxKAM_DimochkaxXx**: Cow (FR), Fly-A-Pet Potion ×2 |
+| 12:30 | **Betovm_559**: Cryptid (FR), Spring Bunny Hood ×3 | **aLiEnGiRl_e**: Goose (NFR) |
+| 12:30 | **BRATZZZZZX**: Queen Bee (FR) | **p001torich**: Ride-A-Pet Potion ×2 |
+| 12:30 | **Y0seFDarLin**: Stray Cat Dragon (MF) | **vyqwaint0870**: Fly-A-Pet Potion ×2 |
+| 12:30 | **hisforeverndalways**: Candicorn (R), Fallow Deer, Alley Cat | **Pollito_conpap1308**: Siamese Cat |
+| 12:30 | **donnotinteract**: Candicorn | **yuujchaan**: Arctic Fox (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 |
+| 12:30 | **rainthatxx**: Dalmatian (FR), Jester Dragon | **joee123514**: Tilcayo (NFR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
