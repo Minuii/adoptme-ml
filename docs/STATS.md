@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 06:16 UTC by the scrape workflow._
+_Updated 2026-12-18 06:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 06:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 59,516 | 2026-12-18T06:16 |
-| elve | 38 | 66,933 | 2026-12-18T06:16 |
+| amvgg | 38 | 59,813 | 2026-12-18T06:26 |
+| elve | 38 | 67,402 | 2026-12-18T06:25 |
 
-## AMVGG completed trades: 180,500 total
+## AMVGG completed trades: 180,533 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 914 |
+| 2026-12-18 | 947 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 06:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:16 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **xX1Kur0mi1Xx**: Ride-A-Pet Potion |
-| 06:16 | **lovezgerthy**: Hamster ×2 | **TradeMehOnMahMain**: Frost Phoenix Flyer |
-| 06:16 | **anayrp**: Arctic Reindeer (MFR) | **Chowiwier**: Frost Unicorn (MFR), Strawberry Penguin (MFR), Unicorn Horn |
-| 06:11 | **XxSummerxX_0123**: Reindeer Dragon ×12 | **Krunchkrunc**: Ride-A-Pet Potion |
-| 06:11 | **XxSummerxX_0123**: Reindeer Dragon ×12, Tegu | **Aileensaltaccount13**: Ride-A-Pet Potion |
-| 06:11 | **starbugz2**: Ride-A-Pet Potion | **eri_pfr**: Brown Springer Spaniel |
-| 06:11 | **8syup**: Harp Seal (MFR), Strawberry Hatchlings | **fernanda_ssq**: Turtle (FR) |
-| 06:11 | **jauzyp**: 2022 Birthday Party Horn | **Mafers_890**: Shark Puppy (FR) |
-| 06:11 | **Mafers_890**: Dango Penguins (M), Tiny Wings, Spring Bunny Hood | **Upmo111**: Cabbit (FR) |
-| 06:11 | **toorevived**: Mongoose (N) | **repentforyourpast**: Crystal Egg ×8 |
-| 06:11 | **paulamaganda11**: Ride-A-Pet Potion ×13 | **kaizennnstorrr**: Grim Dragon (FR) |
-| 06:11 | **millionmoloko**: Frost Fury (FR), Unicorn (MFR), Ride-A-Pet Potion | **C0xrbin**: Candyfloss Chick (FR) |
-| 06:06 | **JASMlNFL**: Tarsier (M), Burger Boots | **santipro6899**: Highland Cow (MFR) |
-| 06:06 | **pifi6667**: Black Macaque (MFR), Highland Cow (MFR), Longhorn Cow (MFR), Pink Cat Ear Headphones ×2, Pink Heart Glasses, Summer Straw Hat, Banana Hat, Water Moon Bear (MFR) | **santipro6899**: Snow Monkey (MFR) |
-| 06:06 | **robzi2pozzi2**: Ezo Flying Squirrel (N) ×3, Ezo Flying Squirrel | **xX1Kur0mi1Xx**: Ride-A-Pet Potion |
+| 06:26 | **pawddiing**: Spring Bunny Nose | **sjskbdbsnsks**: Reindeer Dragon ×18 |
+| 06:26 | **Gjhkgjhhfjhkjgl**: Fly-A-Pet Potion | **assapickle**: Shoebill (M), Binturong, Fennec Fox (M) |
+| 06:26 | **Mrs_No0bss**: Strawberry Shortcake Bat Dragon (MFR), Unicorn Horn | **c_ischeese**: Chocolate Chip Bat Dragon (MFR) |
+| 06:26 | **Xnixht**: Flamingo (R) | **roxceie**: Kangaroo (FR) |
+| 06:26 | **ContentOtter9075**: Albino Monkey (MFR), Tiny Wings | **beatsvic**: Winged Tiger (MFR) |
+| 06:26 | **RainbowRogerCookieFn**: Cocoadile, Gummy Guana, Onza, White Choccybunny, Endangered Egg | **Nastya198632**: Stray Cat Dragon |
+| 06:26 | **Lielaltx**: Burning Bunny (NR) | **adorable_rhian**: Pom Pom Lemming (M) |
+| 06:26 | **Panchielgordi101**: Corn Doggo | **xxRIC_KIYxx**: Fly-A-Pet Potion |
+| 06:26 | **Bubblegumstarzzz**: Ride-A-Pet Potion | **lqvesbryles**: Ancient Dragon ×3, Alicorn ×3, Diamond Dragon ×3, Purrowl |
+| 06:26 | **fernanda_ssq**: Amethyst Penguin | **Lilorangeapple1**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
+| 06:21 | **Hmhmcyjcgn**: Aurora Fox (MFR), Fairy Bat Dragon (NFR), Nutcracker Squirrel (M), Pro Ghost Blaster | **yeetimaheadout7**: Peppermint Penguin (NFR), Unicorn Horn |
+| 06:21 | **ccdbgt1**: Ride-A-Pet Potion | **Chicken_Drumsticksss**: Dango Penguins |
+| 06:21 | **fashiongirl_2013**: Haetyphoon ×12 | **Sacredkira7934**: Flash Weasel ×12 |
+| 06:21 | **Deamh_1**: Candicorn (NR) | **Dontrymeomm**: Candicorn, Kangaroo (FR), Fly-A-Pet Potion ×2 |
+| 06:21 | **vanillybunni**: Hare (MFR), Ghost Bunny (MFR), Bunny Swirl (M), White Choccybunny (M) | **Lilly_Happy3006**: Munchkin Cat (MR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
