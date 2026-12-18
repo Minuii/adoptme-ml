@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 05:16 UTC by the scrape workflow._
+_Updated 2026-12-18 05:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 05:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 57,677 | 2026-12-18T05:15 |
-| elve | 38 | 64,926 | 2026-12-18T05:16 |
+| amvgg | 38 | 57,953 | 2026-12-18T05:25 |
+| elve | 38 | 65,425 | 2026-12-18T05:25 |
 
-## AMVGG completed trades: 180,373 total
+## AMVGG completed trades: 180,397 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 787 |
+| 2026-12-18 | 811 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 05:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:15 | **pankrasiia**: Sunrise Hang Glider | **is_Hector**: Ride-A-Pet Potion |
-| 05:15 | **LyraFusion**: Munchkin Cat | **pankrasiia**: Ride-A-Pet Potion ×11, Cotton Candy Hat |
-| 05:15 | **Livi1220008**: Copycat ×8 | **pasfn**: Strawberry Hatchlings ×4 |
-| 05:15 | **pankrasiia**: Paint Sealer ×15 | **ii_xcupid**: Ride-A-Pet Potion |
-| 05:15 | **hisforeverndalways**: Giant Panda (FR) | **putridiecro**: Giant Panda, Ride-A-Pet Potion |
-| 05:15 | **Littlebob_31**: Hedgehog (FR), Unicorn (NFR), King Bee (NFR), Chocolate Dutch Guinea Pig, Golden Penguin (FR) | **starlight_nunn6395**: Kangaroo (MFR) |
-| 05:11 | **mrbobinsky1224**: Pupcicle, Jumping Spider (M) | **CAXAPOKmrgx**: Sweetheart Rat (FR) |
-| 05:11 | **anayrp**: Chocolate Dutch Guinea Pig (MFR) | **kyenleesant**: Capybara (MFR) |
-| 05:11 | **FlickCod32015**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **meeeeowey2**: Unicorn (MFR) |
-| 05:11 | **XzStarry4AKnightpAGh**: Reindeer Dragon ×12 | **EliseGuru**: Ride-A-Pet Potion |
-| 05:11 | **Vampxx2449**: German Shepherd (MFR) | **MINICHIPS2345**: S'mores Raccoon (MR), Kid Goat (M), Mrs. Whiskerpips (M) |
-| 05:06 | **L_person21**: Aussie Egg ×2 | **Xxxxashhhh**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate ×3 |
-| 05:06 | **aguamexicana9**: Cow (FR), White Amazon (MFR) | **ContentOtter9075**: Corn Doggo (MFR), Sushi Penguin (MFR) |
-| 05:06 | **starlight_nunn6395**: Arctic Reindeer (FR), Sugar Glider (FR) | **ContentOtter9075**: Kangaroo (MFR), Ride-A-Pet Potion |
-| 05:06 | **Ashleyy_xty**: Burger Bear, Chihuahua, Frostbite Bear and Cub Animated Sticker | **Fidelia2131415**: Ride-A-Pet Potion |
+| 05:21 | **xxxmystical_vibezxxx**: Turkey | **borrengenshienimpact**: Ride-A-Pet Potion ×2 |
+| 05:21 | **iiiPinkyBlossomx**: Crystal Egg ×18 | **ikabackflip**: Ride-A-Pet Potion |
+| 05:21 | **Giga_Wing3748**: Black-Footed Ferret (N), Wyvern (N), Orangutan (N) | **kisekmaau**: Ride-A-Pet Potion |
+| 05:21 | **xiomara06279**: Reindeer Dragon ×18 | **Jokes0nHer**: Snowshoe Hare (M) |
+| 05:21 | **itskittiedolly**: Hooray | **wtsXJulzZzX**: Snowshoe Hare ×4 |
+| 05:21 | **slpkgguk**: Turtle (R), Meerkat (R) | **herosan83**: Dragonfruit Fox (MFR) |
+| 05:21 | **signedist**: 2022 Birthday Cupcake Shoes, 2022 Birthday Confetti Cannon, Ice Cream Cone Hat | **samesame1279**: Sugar Glider |
+| 05:21 | **liliacbellee**: Harp Seal (MR), Golden Hamster (MFR) | **pira9000**: Strawberry Hatchlings (NFR) |
+| 05:21 | **Rossella154**: Unicorn Horn | **INCUBATION8**: 2022 Birthday Cake |
+| 05:21 | **P1nkteeth**: Shark Puppy (NFR), Flaming Fox (NFR), Banana Hat | **lovenewjeans98**: Bush Elephant (NFR) |
+| 05:21 | **baskickz**: Frosty Glow Mega Neon Paint | **samesame1279**: Blue Boohoo Mega Neon Paint |
+| 05:21 | **yeetimaheadout7**: Binturong (MR) | **santiagoxdeleon**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Giant Anteater, Cerberus (R) |
+| 05:21 | **PH_HYPER**: Fly-A-Pet Potion ×14, Unicorn (NFR) ×3, Ride-A-Pet Potion | **Sofa_topgasha**: Cabbit (FR) |
+| 05:21 | **tahliaa56**: Elephant (FR) ×2 | **TheLionGuuy**: Arctic Fox (FR), Goat (FR), Albino Monkey (FR) |
+| 05:21 | **Annsjdnsnjs**: Balloon Unicorn (FR) ×2, Irish Water Spaniel (MFR), African Wild Dog (FR), Goat (NR), Brown Bear (NFR), Copycat (R) | **electrolytia**: Giant Panda (NFR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
