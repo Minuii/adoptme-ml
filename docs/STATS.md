@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 15:01 UTC by the scrape workflow._
+_Updated 2026-12-18 15:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 15:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 75,667 | 2026-12-18T15:01 |
-| elve | 38 | 85,329 | 2026-12-18T15:01 |
+| amvgg | 38 | 76,017 | 2026-12-18T15:11 |
+| elve | 38 | 85,916 | 2026-12-18T15:10 |
 
-## AMVGG completed trades: 181,919 total
+## AMVGG completed trades: 182,015 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 2,333 |
+| 2026-12-18 | 2,429 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 15:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:01 | **jauzyp**: Slime (MFR), Fly-A-Pet Potion ×4 | **yk_xlea**: Cow (FR) |
-| 15:01 | **RDypa231**: Ride-A-Pet Potion, Pain au Chat | **Emidance14**: Reindeer Stroller, Hatched Egg Stroller, Triple Stroller, High Heel Stroller |
-| 15:01 | **Oliver20717**: Mermicorn (FR), Cabbit, Goose (R), Mermicorn (R), Mermicorn, Werewolf (R), Winged Tiger (R), Strawberry Hatchlings, Spring Bunny Hood | **akzoad**: Owl (FR) |
-| 14:56 | **DetectiveTedd**: Ezo Flying Squirrel ×18 | **4ngelicCanibal**: Snowshoe Hare ×18 |
-| 14:56 | **LIRPICKdragon2022**: Cabbit (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **snyyyp**: Goose (R) |
-| 14:56 | **Miss_kittypenny**: Panda (NFR) | **st4rrysushi**: Gaelic Fae, Ride-A-Pet Potion ×2 |
-| 14:56 | **danyypizza121**: Ride-A-Pet Potion ×2, Pancake Stack | **Player2012_Kapa**: Puptune (M) |
-| 14:56 | **cutetel350**: Crystal Egg ×18 | **Artloverpaintlover**: Ride-A-Pet Potion |
-| 14:56 | **caroesel**: Frost Dragon (FR), Sugar Axolotl (MFR), Diamond Amazon (MFR), Cupid Dragon (MFR), Giant Gold Scarab (MFR), Matcha Cat (MFR), Arctic Fox (MFR), Hero Gibbon (MFR), Rose Dragon (MFR), Glormy Leo (MFR), Happy Clam (MFR), Dancing Dragon (MFR), Hare (MFR) ×2, Rainbow Dragon (MFR), Kookaburra (MFR), Leviathan (MFR), Ice Cream Hermit Crab (MFR) | **siancool123456**:  |
-| 14:56 | **UrMyHallucination143**: White Chef Hat, Motorized Sofa | **carolemoana**: Rose Quartz Glow Mega Neon Paint |
-| 14:56 | **AsianIceCold**: Moose Calf (MFR) | **shailalovesjesus**: Mini Pig (FR) |
-| 14:56 | **ucancallmerumy_0**: Strawberry Shortcake Bat Dragon (FR) | **urm0m_6o9**: Sugar Glider (FR) |
-| 14:56 | **Cosmo_syx**: Peppermint Penguin | **Kvammletitraketa**: Burger Bear (MR), Puptune (MFR), Santa Hat, Strawberry Shortcake Bat Dragon Backpack, Dire Wolf (M), Ride-A-Pet Potion |
-| 14:56 | **Yakubiso**: Turtle (FR) | **Soso4ka004**: Siamese Cat (FR) |
-| 14:56 | **MOCHI_WOLFICECREAM**: Glacier Kitsune (NFR), Cerberus (NFR), Hamster ×2 | **Serguskaaa**: Sakura Spirit (NFR) |
+| 15:11 | **1trades_Amvgg1**: Reindeer Dragon ×18 | **MiluiMaaa**: Pet Handler Pro Certificate |
+| 15:11 | **Alexsandra_pretty0**: Shadow Dragon (MFR), Strawberry Shortcake Bat Dragon (FR) | **Franciscobson**: Bat Dragon (NFR), Bat Dragon (FR) |
+| 15:11 | **v6mpireeee**: Ride-A-Pet Potion | **monte_mt3OwO**: Jumpscare (M), Chocolate Labrador (R) |
+| 15:11 | **Mih_Official449**: Rose Dragon, Fly-A-Pet Potion | **loome587**: Dragonfruit Fox (N) |
+| 15:11 | **Lola_ant34**: African Wild Dog (FR) | **mada_thz**: Strawberry Shortcake Bat Dragon (NFR), Flaming Fox (MFR) |
+| 15:11 | **jauzyp**: Unicorn Horn, Cold Cube (MFR), Ride-A-Pet Potion | **Yakubiso**: Turtle (FR) |
+| 15:11 | **wqluui**: St Bernard, Scarecrow Horse (R), Reindeer Dragon, Hooray | **svetap112233**: Ride-A-Pet Potion |
+| 15:11 | **2_chaeyoung**: Strawberry Hatchlings ×3 | **Yakubiso**: Turtle (FR) |
+| 15:11 | **Jmpp766**: Ride-A-Pet Potion, Cow Sticker | **Xxkoalaxo_xX**: Axolotl (R) |
+| 15:11 | **aaronbtheking**: Frostclaw ×3 | **Vikakelera**: Ride-A-Pet Potion |
+| 15:11 | **m2gG8**: Kangaroo (FR), Crocodile (FR), Fly-A-Pet Potion ×4 | **trythisrye8**: Cabbit (FR) |
+| 15:11 | **jaja1234opp3**: Mini Pig (R), Christmas Pudding Pup, Zombie Buffalo | **deadpo0l293**: Dalmatian (FR) |
+| 15:11 | **Hi_guys71421**: Cryptid (FR) | **L4nsd**: Copycat (MFR) |
+| 15:11 | **LOL_140152**: Retired Egg ×18 | **Dilara567126**: Kaijunior (N) |
+| 15:06 | **T0LMU**: Giraffe (FR) | **Antonnyalexander2009**: Mini Pig (MFR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
