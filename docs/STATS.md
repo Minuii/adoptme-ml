@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 08:11 UTC by the scrape workflow._
+_Updated 2026-12-18 08:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 08:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 63,037 | 2026-12-18T08:11 |
-| elve | 38 | 71,235 | 2026-12-18T08:10 |
+| amvgg | 38 | 63,181 | 2026-12-18T08:15 |
+| elve | 38 | 71,256 | 2026-12-18T08:16 |
 
-## AMVGG completed trades: 180,765 total
+## AMVGG completed trades: 180,781 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 1,179 |
+| 2026-12-18 | 1,195 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 08:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:11 | **Mcdonaldsofaustralia**: Turtle (FR) ×5 | **skwiizix**: Dalmatian (NFR) |
-| 08:11 | **helpthepoorBaconmanx**: Cryptid (MFR), Rainbow Maker ×2 | **Sabonadil5**: Frost Dragon (NFR), Strawberry Shortcake Bat Dragon (MFR), Owl (FR) |
-| 08:11 | **RohanXianCreates_YT**: Ride-A-Pet Potion ×5 | **BIGBACK_60000000**: Rose Dragon (FR) |
-| 08:11 | **sasuska_22825**: Fairy Bat Dragon (FR) | **botama_6**: Turtle (R) |
-| 08:11 | **E1aPup**: Pupcake (NR) | **Safina0826**: Ride-A-Pet Potion ×2 |
-| 08:11 | **CalixsAltgaming**: Pink Cat Ear Headphones, Ride-A-Pet Potion | **vikafull8**: Pancake Stack |
-| 08:11 | **AliceAvokadi**: Lunar Ox (M) | **RealDuckyDevs**: Ride-A-Pet Potion ×2 |
-| 08:11 | **Hazel_maddy**: Cabbit (FR) | **Deadpool9016555555**: Dango Penguins (M), Kangaroo, Ride-A-Pet Potion, Shiver Wolf |
-| 08:11 | **aaronbtheking**: Frostclaw ×3 | **Shaneeiiie**: Ride-A-Pet Potion |
-| 08:11 | **deathhrosee**: Halo, Cherry-On-Top, Candicorn | **Akaashi_Love**: Rainbow Maker |
-| 08:11 | **AzamatR11**: Peppermint Penguin | **daxalikee2001**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion |
-| 08:11 | **shailalovesjesus**: Unicorn Horn | **NASTOK5674**: Rain Cloud Hat, Spring Bunny Hood, Leopard Cat, Toy Poodle, Choco Penguin |
-| 08:11 | **boomsicals**: Ride-A-Pet Potion | **EclipseplayzrobloxxX**: Chihuahua (N) |
-| 08:11 | **giafine**: Cryptid (MFR) | **fridda1987**: Goat (MFR), Sakura Spirit (MFR), Rose Dragon (MFR), Happy Clam (MFR), Hare (MFR), Wood Pigeon (MFR), Many Mackerel (MFR), Royal Corgi (MFR), Wood Pigeon (MR), Mini Schnauzer (MFR), Evil Unicorn (FR), Wood Pigeon (M), Glacier Moth (MFR), Corn Doggo, Tortuga de la Isla |
-| 08:11 | **Dontrymeomm**: Back Taco | **dreamcatchers091**: White Chef Hat |
+| 08:15 | **rasediva**: Pet Handler Pro Certificate | **FuntimeLolbit1279**: Snowshoe Hare (M) |
+| 08:15 | **Jadameigo**: Arctic Fox (FR), Black-Chested Pheasant (FR), Pig (FR) ×2, Shark Puppy (R) | **M1NKIY**: Dalmatian (FR) |
+| 08:15 | **izarexs**: Crystal Egg ×18 | **isamanuella2000**: Ride-A-Pet Potion |
+| 08:15 | **urielelpro909**: Capybara (MFR) | **Frodj_xd**: Phantom Dragon (NFR) |
+| 08:15 | **sveonghyeon**: Frostbite Bear | **Vicky92022u8**: Ride-A-Pet Potion ×8 |
+| 08:15 | **PrincessA1496**: Ride-A-Pet Potion ×5 | **sveonghyeon**: Unicorn (NFR) |
+| 08:15 | **Abaddon_Kisser666**: Mermicorn Animated Sticker, Chef Hat | **bananasgirlllx**: Pet Handler Pro Certificate |
+| 08:15 | **flower_1851**: Purrowl (N) ×2, Reindeer Dragon, Brown-Chested Pheasant (N), Thunderfisher (M), Pandaguin Glooptodog (N) | **rasediva**: Fly-A-Pet Potion |
+| 08:15 | **Elmasinsano_392**: Nautilus, Highland Cow, Gecko, Easter Bunny ×3, Mochi Meow ×3 | **igaao**: Fly-A-Pet Potion |
+| 08:15 | **Elmasinsano_392**: Puptune, Tanuki, Rice Cake Rabbit, Halloween White Skeleton Dog, Frog, Toasty Red Panda | **igaao**: Fly-A-Pet Potion |
+| 08:15 | **lxckynagi**: Reindeer Dragon ×18 | **tuidemon**: Fly-A-Pet Potion |
+| 08:15 | **foovva**: Turtle (FR) | **lavrikkiti**: Kangaroo (FR), Frost Fury (FR) |
+| 08:15 | **bluemixz**: Candyfloss Chick (FR), Frost Fury (FR), Kangaroo (FR) | **XxlemonsplaysgamerxX**: Cabbit (FR) |
+| 08:15 | **supremo_12311**: Strawberry Shortcake Bat Dragon (FR) | **Demon_alternacc**: Mermicorn (FR), Fly-A-Pet Potion ×3 |
+| 08:15 | **dwyames**: Elf Hat | **LLZTfgg2**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
