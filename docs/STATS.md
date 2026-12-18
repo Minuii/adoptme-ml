@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 22:56 UTC by the scrape workflow._
+_Updated 2026-12-18 23:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 22:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 93,611 | 2026-12-18T22:56 |
-| elve | 38 | 104,947 | 2026-12-18T22:55 |
+| amvgg | 38 | 93,794 | 2026-12-18T23:01 |
+| elve | 38 | 104,986 | 2026-12-18T23:01 |
 
-## AMVGG completed trades: 184,706 total
+## AMVGG completed trades: 184,736 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 5,120 |
+| 2026-12-18 | 5,150 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 22:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:51 | **camiilita_7w7**: Caterpillar (R), Sushi Penguin | **miao_catnip**: Munchkin Cat (R) |
-| 22:51 | **Siren_AriaBlaze**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×4 | **Yakubiso**: Goose (FR) |
-| 22:51 | **ManisIndo1**: Irish Setter (M), Clubtail Dragonfly (M) | **Artem_skotina1**: Ride-A-Pet Potion ×2 |
-| 22:51 | **Arose_bells**: Ride-A-Pet Potion ×7, Pet Handler Pro Certificate ×3, Fly-A-Pet Potion, Ghost Bunny (FR), Pretty Pony, Ghost Chick (N), Duckling Box | **stella_37731**: Candicorn (FR) |
-| 22:51 | **xXPurpleWingXx**: Candicorn, Crocodile (FR), Classic Teapot (MR), Bready Necklace, Lynx | **Patrizia_31**: Strawberry Shortcake Bat Dragon (FR) |
-| 22:51 | **lolayummy444**: Goose (NFR), Alpaca (NFR), Elephant (FR), Candyfloss Chick (NFR), Mini Pig (FR), Unicorn Horn | **Cinzsins**: Undead Jousting Horse (MFR) |
-| 22:51 | **soyGerman_GarmendiaP**: Fly-A-Pet Potion ×2 | **heartvgracee**: Flash Weasel (FR) |
-| 22:51 | **G0RDATRABA**: Red Fox (NR) | **Amaya_eua**: Horse (FR) |
-| 22:51 | **Cutelover3579**: Shark Puppy (FR), Spring Bunny Hood, Kitsune (FR) | **Paipapaprapaa**: Candicorn (FR) |
-| 22:51 | **restlesshills**: Clumpty (N), Mummy Spider (N), Jumpscare (N), Teddy Bear Friend (N) | **Mar1a_68584**: Skelicorn (N) |
-| 22:51 | **beatsvic**: Shark Puppy (MFR), Lion Cub (MFR), Monkey King (NFR), 2022 Birthday Party Hat, 2022 Birthday Party Horn, Tiny Wings | **D8RYY**: Mini Pig (MFR) |
-| 22:51 | **Bobo_Tsuya**: Cabbit (FR) | **me1ody_13**: Kangaroo (FR), Alley Cat (NFR), Red Dutch Guinea Pig, Pink Cat Ear Headphones, Spring Bunny Hood |
-| 22:51 | **doitfartboy2**: Frost Fury (FR), Haetyphoon (R), Red Dutch Guinea Pig | **trick_jess**: Pig (FR) |
-| 22:51 | **ItzSlima**: Ride-A-Pet Potion, Unicorn | **karolek_8**: Fly-A-Pet Potion |
-| 22:51 | **FabiiAvitia09**: Retired Egg ×2 | **ItzSlima**: Snowy Bear |
+| 23:01 | **desirevic**: Crystal Egg ×12 | **da_comfyStrawberry**: Chocolate Dutch Guinea Pig |
+| 23:01 | **Yo_k4wai**: Fly-A-Pet Potion, Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 | **minismudgepanda**: Chocolate Dutch Guinea Pig ×4 |
+| 23:01 | **iloveyukimonocayde**: S'mores Raccoon (MFR) | **Grac3Crystal270**: Lebkuchilla ×13 |
+| 23:01 | **KimKardashion68**: Strawberry Shortcake Bat Dragon (R), Kangaroo (R), Munchkin Cat (N), Many Mackerel ×2 | **Hdhdjdkd032**: Chocolate Chip Bat Dragon (NFR) |
+| 23:01 | **bassie123284**: Mini Pig (FR), Goose (FR), Pig (R) | **GL0Rl0**: Evil Unicorn (FR) |
+| 23:01 | **XxGh0stNs4tan_Ax3lxX**: Pig | **Altdenis2538**: Pink Cat (FR), Ride-A-Pet Potion |
+| 23:01 | **Girliejuststfu**: Blue Ringed Octopus (MFR) | **Horrible084**: Lebkuchilla ×9 |
+| 23:01 | **zzz1msleepy**: Hamster (MR) | **blight_shine00**: Tuxedo Cat (N) |
+| 23:01 | **OsoMaloso3478**: Clover Cow (M), Ice Cube (M), Sea Angel (M), Dancing Tube Hat, Golden Walrus Crown | **kiwi_103745**: Reindeer Dragon (MFR) |
+| 23:01 | **lupsgrl**: Fly-A-Pet Potion | **MayaTychon**: Snowshoe Hare (M) |
+| 23:01 | **sigma232411**: Mini Pig (FR), Cabbit (FR), Arctic Fox, Fly-A-Pet Potion | **XxKizuki_chanxX**: Evil Unicorn (FR) |
+| 23:01 | **carolsofia66**: Sushi Penguin, Reindeer Dragon (N) | **cat_cheek158**: Ride-A-Pet Potion |
+| 23:01 | **cheesecake_2350**: Crow (FR) | **AMOANICOLE78**: Giant Panda |
+| 23:01 | **califxrmula**: Owlbear (R) | **adrncldrn**: Eco Brown Earth-Wizard Hat, Cowboy Saddle |
+| 23:01 | **Bpdans**: Ride-A-Pet Potion ×2 | **zwhkyx**: Flash Weasel |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
