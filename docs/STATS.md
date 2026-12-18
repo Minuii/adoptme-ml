@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-18 19:26 UTC by the scrape workflow._
+_Updated 2026-12-18 19:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 57 | 2026-11-11T1036Z | 2026-12-18T0130Z |
-| amvgg | 152 | 2026-11-11T1036Z | 2026-12-18T1831Z |
+| amvgg | 153 | 2026-11-11T1036Z | 2026-12-18T1931Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 85,936 | 2026-12-18T19:26 |
-| elve | 38 | 96,592 | 2026-12-18T19:25 |
+| amvgg | 38 | 86,135 | 2026-12-18T19:30 |
+| elve | 38 | 96,605 | 2026-12-18T19:31 |
 
-## AMVGG completed trades: 183,532 total
+## AMVGG completed trades: 183,608 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 3,946 |
+| 2026-12-18 | 4,022 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 19:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:21 | **kee4687**: Ride-A-Pet Potion, Discosplosion | **Alexkiska123**: Snowy Fox |
-| 19:21 | **Leokarim138**: Giant Panda (MFR), Tri-horned Treehopper (MFR) | **ddolls1nss**: Giraffe (MFR) |
-| 19:21 | **T1PSYANGEL**: Ballet Swan, Shadow Dragon Ducky (N), Flaming Fox, Black Panther, Flower Power Duckling (N) | **cutik_04**: Strawberry Hatchlings |
-| 19:21 | **robios_225**: Arctic Fox (R), Ride-A-Pet Potion | **adoptme_lo811**: Pig (R) |
-| 19:21 | **manon_meretreal**: Cabbit (FR) | **Smra27**: Turtle (FR), Irish Water Spaniel, Santa Hat |
-| 19:21 | **22_jaydenx**: Puffer Fish | **PoseForFans**: Ride-A-Pet Potion |
-| 19:21 | **karamelka486**: Mini Pig (R) | **ilostmyaccountz3alt**: Arctic Reindeer (FR) |
-| 19:21 | **777hihihihih777**: Snowy Fox | **roolotyp**: Ride-A-Pet Potion |
-| 19:21 | **CEMEH_HOCKOB**: Ice Cream Cone Hat, Pink Cat Ear Headphones, Squid | **sztamcia**: Strawberry Hatchlings |
-| 19:21 | **Player2012_Kapa**: Candicorn (FR), Sakura Spirit (FR), Blue Betta Fish (NR) | **Diec19Nuevec**: Siamese Cat (FR) |
-| 19:21 | **Sideret0rt0**: Snowy Bear (M), Eggnog Hare | **mushromsubstrate**: Ride-A-Pet Potion |
-| 19:21 | **Reoo0w1**: Werewolf (R), Hooray, Tealwood Monster | **stxrf1shh_jadaa**: Alley Cat (NR) |
-| 19:21 | **valentinaajuwu**: Arctic Dusk Dragon (NR) | **garlicbread4537**: Lebkuchilla ×13 |
-| 19:21 | **Sazyvala**: Snowy Cookie ×2, Snow Globe Box ×16 | **Vampxx2449**: Fly-A-Pet Potion |
-| 19:21 | **90smalikk**: Bat Dragon (FR) ×2, Crow (FR), Werewolf (NFR) ×2, Fairy Bat Dragon (FR) | **ZzzTrades7**: Bat Dragon (NFR) |
+| 19:30 | **Lookingforkiwiii**: Lebkuchilla | **p4sttt**: Snow Globe Box ×18 |
+| 19:30 | **XxClaudiaWolfy1912xX**: Purrowl (N) | **awvanibbg**: Gold Fairy Crown |
+| 19:30 | **xyudrocher666**: Goose (NFR) ×2, Goose (FR), Goose ×2, Alpaca (R) ×2, Cabbit, Sugar Glider (R), Sugar Glider ×2, Winged Tiger (R) | **HannaMontanasing**: Diamond Butterfly (MFR), Rain Cloud Hat ×2 |
+| 19:30 | **zliweili**: Snow Owl (R), Bee (NR), Reindeer Dragon ×2 | **SantaniyxRBLX**: Fly-A-Pet Potion |
+| 19:30 | **Sundaebunii**: Jester Dragon | **Laktozik1**: Fly-A-Pet Potion ×2 |
+| 19:30 | **Materi_teresa**: Ride-A-Pet Potion | **XzStarry4AKnightpAGh**: Reindeer Dragon ×12 |
+| 19:30 | **NotSweatyOnion**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 | **q0wixZ_z**: Tilcayo |
+| 19:30 | **xosleepybunny**: Velocirooster (NFR) | **Shara_xxS**: Lebkuchilla (NR), Fly-A-Pet Potion, Pet Handler Pro Certificate |
+| 19:30 | **Ha_seon0**: Reindeer Dragon ×6 | **sunsetsunshinemrs**: Pupcicle |
+| 19:30 | **biirdyyy2**: Alpaca, Peppermint Penguin (R) | **Starsh_i**: Goose (FR), Siamese Cat (R) |
+| 19:30 | **sufainx**: Pig (FR), Diamond Hamster (FR), Fly-A-Pet Potion | **MisMoonSalitaire**: Crocodile (FR) |
+| 19:30 | **emiliachanowo**: Crow (MFR), Kangaroo (FR) | **la293938**: Bat Dragon (FR), Owl (FR) |
+| 19:30 | **Veter_Okey14**: Snowy Bear (M) | **Vikakelera**: Ride-A-Pet Potion |
+| 19:30 | **p001torich**: Classic Trade Stand ×5 | **MisMoonSalitaire**: Fly-A-Pet Potion |
+| 19:30 | **pawvixi**: Star Sunglasses, Purple Heart Glasses, Pink Instant Camera, Purple & Green Beads, Lemonade Stand, Eaten Donut, Rubber Ducky (M), Chick Hat, Burger Bun Hat | **JO4K3Yx**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
