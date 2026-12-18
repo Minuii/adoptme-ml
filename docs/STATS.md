@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 09:41 UTC by the scrape workflow._
+_Updated 2026-12-18 09:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 09:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 65,755 | 2026-12-18T09:41 |
-| elve | 38 | 74,526 | 2026-12-18T09:40 |
+| amvgg | 38 | 65,896 | 2026-12-18T09:45 |
+| elve | 38 | 74,567 | 2026-12-18T09:46 |
 
-## AMVGG completed trades: 180,966 total
+## AMVGG completed trades: 180,978 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 1,380 |
+| 2026-12-18 | 1,392 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 09:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:45 | **KotMonster7**: Christmas Pudding Pup | **fl1xs288**: Fly-A-Pet Potion ×2 |
+| 09:45 | **tokilob_l**: Ride-A-Pet Potion ×2 | **adoptmelolkek5**: Chocolate Dutch Guinea Pig (FR) |
+| 09:45 | **ST4Rxii0lli3**: Flamingo (MFR), Billy Goat (NFR) | **Ffaa_bom**: African Wild Dog (FR), Ballet Swan (MFR), Yeti (MFR), German Shepherd (MFR), Rain Cloud Hat |
+| 09:45 | **WhiteShadow8645**: Amethyst Skies Mega Neon Paint | **Pikuchu_Arina**: Candyfloss Mega Neon Paint |
+| 09:45 | **Schnuppelchen_24**: Pinkypillar (N) ×2, Otter (N) ×2, Ms. Muffet (N) ×3, Mouse (N), Mouse (M), Snow Cat (N) ×2, Donkey (N) ×2, Bolt (N) ×3 | **oreooreo178**: Golden Chow-Chow |
+| 09:45 | **utyryuto**: Fly-A-Pet Potion ×11 | **Hero_Mystic850**: Kangaroo (FR) |
+| 09:45 | **FACTYOU_55**: Reindeer Dragon ×10 | **Youare_soooperf3ct**: Ride-A-Pet Potion |
+| 09:45 | **da_comfyStrawberry**: Ride-A-Pet Potion | **Dazai_osamis**: Purrowl ×12 |
+| 09:45 | **Starlight_ZolsGirl**: Monkey (NFR) | **rrendezvous_z**: Reindeer Dragon (N) |
+| 09:45 | **Miusa64**: Elephant (R) | **trangiiss**: Ride-A-Pet Potion ×15 |
+| 09:45 | **VBBVZVM**: Chameleon | **Starlight_ZolsGirl**: Clockwork Mouse ×18 |
+| 09:45 | **BarbieDaisy6**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×6, Kitty Biscuit | **musiicals**: Candicorn |
 | 09:36 | **itzme_Mochiforever**: Golden Rat (R) | **nona_nl**: Hamster (NR) |
 | 09:36 | **snowdrift18**: Butter Knife, Ice Cream Cone Hat | **aiiquicid**: Ride-A-Pet Potion ×2, Shrew (FR) |
 | 09:36 | **Hiaddmebackpls9**: Mini Pig (MFR) | **Milk_Shake915**: Cow (MFR), Lion Cub (MFR), Moose Calf (MFR), 2022 Birthday Party Horn |
-| 09:36 | **CydoneiQuartz**: Fly-A-Pet Potion ×4 | **amirixie**: Strawberry Hatchlings |
-| 09:36 | **Caba7Senpai**: Husky (MFR) | **Sammybooandluna**: Chocolate Chip Bat Dragon (FR) |
-| 09:36 | **sheepwoman128**: Ice Cream Cone Hat, Spring Bunny Hood | **Moonlightstars_31**: Arctic Fox (FR) |
-| 09:36 | **5689kgf02**: Fly-A-Pet Potion | **OnlyZizzz**: Magic House Door, Hotdog Stand, Blue Cat Ear Headphones, Pumpkin Stroller, RB Battles Trophy Hat, Pink Hightops |
-| 09:36 | **truIyfiona**: Owl (FR), Candicorn (MFR), Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (NFR) | **Dihg1tal**: Owl (NFR) |
-| 09:36 | **avryeu**: Cow (NFR), Turtle (R) | **Wea4ka3**: Cryptid (FR), Ride-A-Pet Potion |
-| 09:36 | **XxTiffany_PlayzxX1**: Sea Angel (M) | **Mashka02015**: Fly-A-Pet Potion |
-| 09:36 | **itsvaleriaotz**: Ride-A-Pet Potion, Toy Poodle | **XxTiffany_PlayzxX1**: S'mores Raccoon (R) |
-| 09:36 | **growkittycat325**: Tilcayo | **Seyrina24**: Elephant (FR) |
-| 09:36 | **TWISTED_BLISSED**: Mermicorn (R) | **supremo_12311**: Turtle (FR), Ringmaster Gibbon (MR), Abyssinian Cat (M), Onza (M), Hopbop (M) |
-| 09:36 | **ylaaylala**: Gecko ×2, Koi Carp, Cattuccino | **marketkaaa_11**: Ride-A-Pet Potion |
-| 09:36 | **Seyrina24**: Albino Monkey (R), Ride-A-Pet Potion | **AVAPAWSXO**: Tilcayo |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
