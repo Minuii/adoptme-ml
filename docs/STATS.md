@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 14:11 UTC by the scrape workflow._
+_Updated 2026-12-18 14:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 14:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 74,033 | 2026-12-18T14:11 |
-| elve | 38 | 83,483 | 2026-12-18T14:10 |
+| amvgg | 38 | 74,190 | 2026-12-18T14:15 |
+| elve | 38 | 83,523 | 2026-12-18T14:16 |
 
-## AMVGG completed trades: 181,725 total
+## AMVGG completed trades: 181,749 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 2,139 |
+| 2026-12-18 | 2,163 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 14:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:06 | **obichamte77**: Owl (FR), Crocodile (R), Fly-A-Pet Potion, Pet Handler Pro Certificate | **its_vikki89**: Cow (MFR) |
-| 14:06 | **candy11246**: Giant Panda (NFR), Siamese Cat (MFR), Cabbit (R), Unicorn Horn ×2, 2022 Birthday Cake, Bunny Carriage, Dango Penguins (NR) | **adoptmegolden93**: Cryptid (MFR) |
-| 14:06 | **1trades_Amvgg1**: Alicorn, Blue Whale, Dragonfly, Three Blind Mice, Diamond Griffin, Golden Griffin ×3, Chick Backpack | **VaXaPok_777**: Ride-A-Pet Potion |
-| 14:06 | **phonky_phonkacc2**: Unicorn (NFR), Pom Pom Lemming (N), Teddy Bear Friend (N) | **CloudyRain2708**: Strawberry Hatchlings |
-| 14:06 | **kil_22gg**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×8 | **skwiizix**: Kangaroo (FR) |
-| 14:06 | **mikepower240508**: Elephant, Queen Bee (MFR), Dodo (NFR), Strawberry Hatchlings (FR), Turtle (FR), Siamese Cat, Moose Calf (MFR), Tan Chow-Chow (MFR) | **AsianIceCold**: Diamond Butterfly (NFR), Aussie Egg, Fly-A-Pet Potion |
-| 14:06 | **savxxkknn**: Ghost Dog (MR), Pancake Stack | **Z1NCHES**: Rain Cloud Hat |
-| 14:06 | **CrankyCrowx**: Pet Handler Pro Certificate ×2 | **f1aming0Xx**: Spring Bunny Hood |
-| 14:06 | **Candyqueens1982**: Indian Flying Fox (MR), Happy Duckling (N) | **pxppermint_yt1**: Happy Duckling (MR) |
-| 14:06 | **Nanax_8907**: Unicorn Backpack | **chaluvxely**: Tea Party Set |
-| 14:06 | **martinsmia11**: Cabbit (NFR), Ride-A-Pet Potion ×2 | **unki_swagerr**: Mini Pig, Goose, Border Collie |
-| 14:06 | **felonypaws**: Ice Cream Cone Hat, Pet Handler Pro Certificate | **fifi_kikie**: Strawberry Hatchlings |
-| 14:06 | **Mar56060**: Crow (FR) ×2, Evil Unicorn (FR), Mini Pig (FR) ×3, Pig (FR), Candyfloss Chick | **keannOmg**: Giant Panda (NFR) |
-| 14:06 | **biyafleurxadm**: Crystal Egg ×18 | **zrxsgz**: Ride-A-Pet Potion |
-| 14:06 | **um_baconqualquer109**: Spring Bunny Feet, Bready Necklace, Butter Knife, Goth Shoes ×2, Pancake Stack | **Angel_cute1339**: Munchkin Cat |
+| 14:15 | **Melina16l**: Parrot (FR), Pet Handler Pro Certificate | **caxarok_ponosik52**: Cryptid (FR), Cabbit (R), Sugar Glider (R) |
+| 14:15 | **muniradypa**: Reindeer Dragon (N) ×2 | **Shara_xxS**: Ride-A-Pet Potion |
+| 14:15 | **truIyfiona**: Owl (NFR), Meerkat (MFR), Puffin (MFR), Strawberry Hatchlings (NFR), Muskrat (MR), Mongoose (MR), Toasty Red Panda (M), Ermine (MR), Rainbow Maker | **AvaCometfish961**: Giraffe (NFR) |
+| 14:15 | **hannawoo**: Siamese Cat (FR), Red Dutch Guinea Pig (NFR), Red Squirrel (MFR) | **qlltm**: Alpaca (FR) |
+| 14:15 | **Yakubiso**: Turtle (FR) | **Yanadanilova12**: Siamese Cat (FR) |
+| 14:15 | **strewberriboo**: Reindeer Dragon ×12 | **cyberwarriorsuper**: Ride-A-Pet Potion |
+| 14:15 | **Ii_Katya205**: Kangaroo (FR), Candicorn (R) | **Laura88934718**: Cow (FR) |
+| 14:15 | **terrylonsoyjerry**: Strawberry Hatchlings (N), Ride-A-Pet Potion | **cvrrupttq**: Cow (FR) |
+| 14:15 | **wrixcte**: Ride-A-Pet Potion ×4 | **wovyin**: Tuxedo Cat, Catte ×2, Unicorn, Gecko Ducky (M), Japanese Snow Fairy (M) |
+| 14:15 | **keonpetholder**: Traveling House, Choo Choo Train, Halloween Black Ponycycle | **torisadm**: Ride-A-Pet Potion |
+| 14:15 | **keonpetholder**: White Chef Hat ×3 | **lemon55001**: Ride-A-Pet Potion |
+| 14:15 | **T0LMU**: Panda (MFR), Candicorn (NFR), Copycat, Unicorn ×2, Bunny Swirl (N) | **digitalcatgrl**: Pig (MFR) |
+| 14:15 | **xxxLeikeplas07xxx**: Hooray (N) | **LvxlyCloudz**: Hooray ×4 |
+| 14:15 | **obv1joini**: Elephant (FR), Crocodile (FR) | **Santywut1**: Munchkin Cat (NR) |
+| 14:15 | **Palestine_2801**: Cabbit (MFR) | **Svdanurrr**: Albino Monkey (MFR), Fairy Bat Dragon (MFR), Mermicorn (FR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
