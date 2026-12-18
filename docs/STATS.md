@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 08:16 UTC by the scrape workflow._
+_Updated 2026-12-18 08:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 08:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 63,181 | 2026-12-18T08:15 |
-| elve | 38 | 71,256 | 2026-12-18T08:16 |
+| amvgg | 38 | 63,496 | 2026-12-18T08:25 |
+| elve | 38 | 71,761 | 2026-12-18T08:25 |
 
-## AMVGG completed trades: 180,781 total
+## AMVGG completed trades: 180,800 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 1,195 |
+| 2026-12-18 | 1,214 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 08:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:15 | **rasediva**: Pet Handler Pro Certificate | **FuntimeLolbit1279**: Snowshoe Hare (M) |
-| 08:15 | **Jadameigo**: Arctic Fox (FR), Black-Chested Pheasant (FR), Pig (FR) ×2, Shark Puppy (R) | **M1NKIY**: Dalmatian (FR) |
-| 08:15 | **izarexs**: Crystal Egg ×18 | **isamanuella2000**: Ride-A-Pet Potion |
-| 08:15 | **urielelpro909**: Capybara (MFR) | **Frodj_xd**: Phantom Dragon (NFR) |
-| 08:15 | **sveonghyeon**: Frostbite Bear | **Vicky92022u8**: Ride-A-Pet Potion ×8 |
-| 08:15 | **PrincessA1496**: Ride-A-Pet Potion ×5 | **sveonghyeon**: Unicorn (NFR) |
-| 08:15 | **Abaddon_Kisser666**: Mermicorn Animated Sticker, Chef Hat | **bananasgirlllx**: Pet Handler Pro Certificate |
-| 08:15 | **flower_1851**: Purrowl (N) ×2, Reindeer Dragon, Brown-Chested Pheasant (N), Thunderfisher (M), Pandaguin Glooptodog (N) | **rasediva**: Fly-A-Pet Potion |
-| 08:15 | **Elmasinsano_392**: Nautilus, Highland Cow, Gecko, Easter Bunny ×3, Mochi Meow ×3 | **igaao**: Fly-A-Pet Potion |
-| 08:15 | **Elmasinsano_392**: Puptune, Tanuki, Rice Cake Rabbit, Halloween White Skeleton Dog, Frog, Toasty Red Panda | **igaao**: Fly-A-Pet Potion |
-| 08:15 | **lxckynagi**: Reindeer Dragon ×18 | **tuidemon**: Fly-A-Pet Potion |
-| 08:15 | **foovva**: Turtle (FR) | **lavrikkiti**: Kangaroo (FR), Frost Fury (FR) |
-| 08:15 | **bluemixz**: Candyfloss Chick (FR), Frost Fury (FR), Kangaroo (FR) | **XxlemonsplaysgamerxX**: Cabbit (FR) |
-| 08:15 | **supremo_12311**: Strawberry Shortcake Bat Dragon (FR) | **Demon_alternacc**: Mermicorn (FR), Fly-A-Pet Potion ×3 |
-| 08:15 | **dwyames**: Elf Hat | **LLZTfgg2**: Fly-A-Pet Potion |
+| 08:25 | **Keona_Zoy**: Pet Handler Pro Certificate ×3 | **user9461037**: Unicorn (NFR) |
+| 08:25 | **xiomara06279**: Reindeer Dragon ×12 | **kotik_tortik280**: Ride-A-Pet Potion |
+| 08:25 | **devouringyourheart**: Moose Calf (MFR), Rain Cloud Hat, Unicorn Horn | **xv1evx**: Groundhog (MFR) |
+| 08:25 | **kajaterezka**: Chihuahua ×5, Cattuccino | **lynnnaaxx**: Ride-A-Pet Potion |
+| 08:25 | **hisforeverndalways**: Munchkin Cat, Alley Cat, Hare | **ChillerTyr**: Rain Cloud Hat |
+| 08:25 | **CloakClover8169**: Ride-A-Pet Potion | **chris_0z**: River Otter (M) |
+| 08:25 | **lollucio251**: Pain au Chat ×4 | **C4t_m3l0n**: Ride-A-Pet Potion |
+| 08:25 | **lxckynagi**: Reindeer Dragon ×18 | **Morin_ngl**: Fly-A-Pet Potion |
+| 08:25 | **enadalhade**: Candicorn (MFR), Chocolate Chip Bat Dragon (R), Fairy Bat Dragon, Fly-A-Pet Potion ×2 | **klaythomp08**: Black-Chested Pheasant (MFR) |
+| 08:25 | **maksim19835**: Unicorn Horn, Strawberry Hatchlings (R), Strawberry Hatchlings | **maryaltacc_02**: Cow (FR) |
+| 08:25 | **chumemew**: Siamese Cat (FR), Pomeranian | **thomasgrey_348**: Shark Puppy, Strawberry Hatchlings, Jester Dragon, Ride-A-Pet Potion ×3 |
+| 08:25 | **Darylyn_xdddd**: Mini Schnauzer, Munchkin Cat | **Lolaa_chn**: Munchkin Cat (R) |
+| 08:25 | **ltnaii**: Magic House Door, Classic Trade Stand | **KlennXP**: Unicorn |
+| 08:25 | **foovva**: Turtle (FR) | **jypit0410j**: Kangaroo (FR), Frost Fury (FR) |
+| 08:25 | **Omar2002548**: Strawberry Hatchlings ×4, Propeller Hat | **shesheshy**: Strawberry Hatchlings (N) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
