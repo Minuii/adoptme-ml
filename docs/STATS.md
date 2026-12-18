@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 15:11 UTC by the scrape workflow._
+_Updated 2026-12-18 15:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 15:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 76,017 | 2026-12-18T15:11 |
-| elve | 38 | 85,916 | 2026-12-18T15:10 |
+| amvgg | 38 | 76,200 | 2026-12-18T15:15 |
+| elve | 38 | 85,968 | 2026-12-18T15:16 |
 
-## AMVGG completed trades: 182,015 total
+## AMVGG completed trades: 182,033 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 2,429 |
+| 2026-12-18 | 2,447 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 15:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:11 | **1trades_Amvgg1**: Reindeer Dragon ×18 | **MiluiMaaa**: Pet Handler Pro Certificate |
-| 15:11 | **Alexsandra_pretty0**: Shadow Dragon (MFR), Strawberry Shortcake Bat Dragon (FR) | **Franciscobson**: Bat Dragon (NFR), Bat Dragon (FR) |
-| 15:11 | **v6mpireeee**: Ride-A-Pet Potion | **monte_mt3OwO**: Jumpscare (M), Chocolate Labrador (R) |
-| 15:11 | **Mih_Official449**: Rose Dragon, Fly-A-Pet Potion | **loome587**: Dragonfruit Fox (N) |
-| 15:11 | **Lola_ant34**: African Wild Dog (FR) | **mada_thz**: Strawberry Shortcake Bat Dragon (NFR), Flaming Fox (MFR) |
-| 15:11 | **jauzyp**: Unicorn Horn, Cold Cube (MFR), Ride-A-Pet Potion | **Yakubiso**: Turtle (FR) |
-| 15:11 | **wqluui**: St Bernard, Scarecrow Horse (R), Reindeer Dragon, Hooray | **svetap112233**: Ride-A-Pet Potion |
-| 15:11 | **2_chaeyoung**: Strawberry Hatchlings ×3 | **Yakubiso**: Turtle (FR) |
-| 15:11 | **Jmpp766**: Ride-A-Pet Potion, Cow Sticker | **Xxkoalaxo_xX**: Axolotl (R) |
-| 15:11 | **aaronbtheking**: Frostclaw ×3 | **Vikakelera**: Ride-A-Pet Potion |
-| 15:11 | **m2gG8**: Kangaroo (FR), Crocodile (FR), Fly-A-Pet Potion ×4 | **trythisrye8**: Cabbit (FR) |
-| 15:11 | **jaja1234opp3**: Mini Pig (R), Christmas Pudding Pup, Zombie Buffalo | **deadpo0l293**: Dalmatian (FR) |
-| 15:11 | **Hi_guys71421**: Cryptid (FR) | **L4nsd**: Copycat (MFR) |
-| 15:11 | **LOL_140152**: Retired Egg ×18 | **Dilara567126**: Kaijunior (N) |
-| 15:06 | **T0LMU**: Giraffe (FR) | **Antonnyalexander2009**: Mini Pig (MFR) |
+| 15:15 | **utyryuto**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×15 | **zhqwexq**: Kangaroo (FR) |
+| 15:15 | **looperhole2**: Goose ×2, Alpaca (R) ×2, Cabbit (R), Cabbit, Candyfloss Chick (FR), Ice Cream Cone Hat, Fly-A-Pet Potion, Lavender Dragon (R) | **Red_Spider228**: Frost Dragon (FR) |
+| 15:15 | **Usuario30x**: Tiny Wings, Fly-A-Pet Potion ×2, Chocolate Dutch Guinea Pig | **fenekitfixismymain**: Crocodile (FR) |
+| 15:15 | **aaronbtheking**: Kitty Bat (N) | **24842ts**: Fly-A-Pet Potion |
+| 15:15 | **Egorgoric13**: Ride-A-Pet Potion | **Boba_tea1I**: S'mores Raccoon |
+| 15:15 | **De1wwxx**: Ancient Dragon (FR), Reindeer Dragon, Bubblegeist, Three Blind Mice, Teddy Bear Friend, Galapagos Sea Lion | **HOCOKKU**: Ride-A-Pet Potion |
+| 15:15 | **akzoad**: Bat Dragon (FR) | **amvgg_fortrades**: Giant Panda (FR), Turtle (MFR), Siamese Cat (MFR), Hot Doggo (NFR), Red Dutch Guinea Pig (MFR), Mini Pig (R), Cabbit (FR), Siamese Cat (R), Candicorn (FR), Candicorn (R), Bush Elephant, Border Collie (R), Shark Puppy (R), Munchkin Cat (R), Munchkin Cat, Yeti (MFR) |
+| 15:15 | **lo0vyyu**: Crystal Egg ×18 | **itsmegabby120**: Ride-A-Pet Potion |
+| 15:15 | **matteo57th**: Praying Mantis (MR) | **rip_indra12345678912**: Lava Dragon (FR), Donkey (NFR), Fire Stallion, Galapagos Sea Lion (N), Fire Mare, Diamond Dragon ×2 |
+| 15:15 | **1kweezzee**: Turtle (FR), Pig (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **trythisrye8**: Cabbit (FR) |
+| 15:15 | **K1la4kd**: Blue Ringed Octopus (R), Pupcicle | **Roblox_1Gal**: Ride-A-Pet Potion |
+| 15:15 | **is_Hector**: Reindeer Dragon (N) ×2 | **poli_1313**: Ride-A-Pet Potion |
+| 15:15 | **addAquaskycode2015**: Evil Unicorn (FR) | **TMDung20**: Strawberry Hatchlings ×12 |
+| 15:15 | **skxlluxsd**: Pet Handler Pro Certificate | **Islaxluca**: Vol. 2 Pets Plus Sticker Pack ×3 |
+| 15:15 | **El_black2020**: Reindeer Dragon ×15 | **The_TinyClown**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
