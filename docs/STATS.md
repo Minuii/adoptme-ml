@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 03:02 UTC by the scrape workflow._
+_Updated 2026-12-18 03:12 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-18 03:02 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 53,416 | 2026-12-18T03:01 |
-| elve | 38 | 59,831 | 2026-12-18T03:02 |
+| amvgg | 38 | 53,744 | 2026-12-18T03:12 |
+| elve | 38 | 60,431 | 2026-12-18T03:11 |
 
-## AMVGG completed trades: 180,021 total
+## AMVGG completed trades: 180,097 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-18 | 435 |
+| 2026-12-18 | 511 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
@@ -39,21 +39,21 @@ _Updated 2026-12-18 03:02 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:01 | **Sunflower_Play235**: Reindeer Dragon (N) | **luvli3y**: Cake Friend |
-| 03:01 | **Luvx_VXvu**: Kiwi (MFR), Chocolate Dutch Guinea Pig (MFR), Hooray (M), Unicorn Horn | **strwbmia**: Rainbow Maker |
-| 03:01 | **Saji_Ls**: Turtle (FR) ×3, Albino Monkey (FR), Jester Dragon, Latte Kitsune, Baku | **PozziBroihs**: Evil Unicorn (FR) |
-| 03:01 | **nvmh4llow**: Haetae (FR), Ride-A-Pet Potion ×2 | **Lolxdbraez**: Cerberus (MFR), Chocolate Dutch Guinea Pig (MFR), Diamond Amazon (NFR), Volcanic Rhino (MFR) |
-| 03:01 | **codasty15**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×10 | **robbieloveu**: Turtle (FR) |
-| 03:01 | **Kozinak_k**: Cow (FR), Cow, Turtle (FR) ×2, Fairy Bat Dragon (FR), Siamese Cat (FR), Fly-A-Pet Potion | **robbieloveu**: Parrot (FR) |
-| 03:01 | **Kirikamu**: Parrot (FR), Fairy Bat Dragon (FR), Aussie Egg, Copycat | **robbieloveu**: Strawberry Shortcake Bat Dragon (FR) ×3 |
-| 02:56 | **szvitorr**: Cabbit (NFR) | **S3rennx**: Fallow Deer (MFR), Toaster Hat, Tiny Wings |
-| 02:56 | **puredl0vee**: Cabbit (MFR), Strawberry Hatchlings (MFR), Rainbow Maker, Unicorn Horn | **adoptmegolden93**: Giant Panda (NFR) |
-| 02:56 | **baby_brooke2007ban**: Kiwi Kiwi ×2, Pain au Chat ×2, Diamond Griffin | **onlykaesie**: Ride-A-Pet Potion |
-| 02:56 | **pokemandanlv3**: Frost Dragon Backpack | **emmaaaaxl**: Strawberry Hatchlings ×4 |
-| 02:56 | **elielyande**: Strawberry Hatchlings | **MaryMarcial15**: Fly-A-Pet Potion, Ride-A-Pet Potion ×4, Propeller Hat |
-| 02:56 | **PARAZITKA14888**: Pig (FR), Irish Water Spaniel (FR) | **Machaddkkj**: Kangaroo (FR) |
-| 02:56 | **70daysofsuffering**: Cabbit (NFR), Giant Anteater (NFR) | **roblox_user_4982259842**: Balloon Unicorn (FR) |
-| 02:56 | **TheDoctor_FC**: Kitty Bat (R) | **monte_mt3OwO**: Reindeer Dragon (R), Reindeer Dragon |
+| 03:12 | **4dwesiree**: Caterpillar (MFR), Ice Cream Hermit Crab (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **kaibodydump**: Giant Anteater (MFR), Field Mouse (MFR) |
+| 03:12 | **palomitas238901**: Mini Pig (R), Chocolate Chip Bat Dragon (FR), Kangaroo (FR) | **PozziBroihs**: Evil Unicorn (FR), Ride-A-Pet Potion |
+| 03:12 | **C0xrbin**: Frost Dragon (FR), Fly-A-Pet Potion | **lotiedoll**: Dragonfruit Fox (MFR) ×2, Tasmanian Devil (MFR), Strawberry Hatchlings, Unicorn Horn ×2, 2022 Birthday Cupcake Shoes, Cryptid (FR), Cow (FR), Canadian Goose (MFR), Copycat |
+| 03:12 | **C0xrbin**: Siamese Cat (FR), Pancake Stack | **lvrgqlrr**: Dragonfruit Fox (MFR) |
+| 03:12 | **jaja1234opp3**: Tree Kangaroo (NR), English Sheepdog (NR) | **KiLoProKH007**: Pig (R) |
+| 03:12 | **jgdvwvm1j1**: Peppermint Penguin (FR) | **BanineRBLXX**: Pig (R), Fly-A-Pet Potion ×7, Arctic Fox (R), Ride-A-Pet Potion |
+| 03:12 | **zhalemsita**: Cow (NFR), Strawberry Shortcake Bat Dragon (FR) | **danlij243**: Strawberry Shortcake Bat Dragon (NFR) |
+| 03:12 | **C0xrbin**: Flash Weasel | **MariaKawaii095**: River Otter (M), Capybara |
+| 03:12 | **juan66670**: Cabbit (FR), Ride-A-Pet Potion | **Swilure**: Peppermint Penguin (FR), Pig |
+| 03:12 | **startadm0**: Cabbit (FR) | **Swilure**: Sugar Glider (FR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2 |
+| 03:12 | **teryyyrttgfy**: Ride-A-Pet Potion ×6 | **hachicai**: Heart Stroller |
+| 03:12 | **Lielaltx**: Skelicorn (M) | **daianne15de**: Reindeer Dragon (M) |
+| 03:12 | **juanp2007_q**: Fly-A-Pet Potion ×2 | **JsMiauMiau**: Octopus Plush, Frosty Glow Mega Neon Paint, Electric Tide Mega Neon Paint, Crossbow Grappling Hook, Discosplosion, Football Throw Toy, Anna Rattle, Balloons, Banana Pogo, Noob Balloon, Balloon, Fancy Balloon, Dragon Balloon, Caticorn Rattle, Elephant Plush, Turkey Plush, Polar Bear Plush, Heart Plushie |
+| 03:12 | **abbyissocool_lol**: Crystal Egg ×3 | **DecadesFlies**: Clownfish |
+| 03:12 | **Elmasinsano_392**: Snowball Pet ×2 | **Hungry_Sleppy**: Chocolate Dutch Guinea Pig |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
