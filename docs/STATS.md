@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 06:16 UTC by the scrape workflow._
+_Updated 2026-12-19 06:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 06:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 62,709 | 2026-12-19T06:15 |
-| elve | 39 | 68,835 | 2026-12-19T06:16 |
+| amvgg | 39 | 62,995 | 2026-12-19T06:26 |
+| elve | 39 | 69,390 | 2026-12-19T06:25 |
 
-## AMVGG completed trades: 186,297 total
+## AMVGG completed trades: 186,331 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 1,352 |
+| 2026-12-19 | 1,386 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 06:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:11 | **minsun1313**: Crocodile (FR), Snowy Cookie ×2 | **cadybug08**: Moon Rabbit (MFR) |
-| 06:11 | **MashmallowKitt**: Pelican (R), Pelican, Lebkuchilla ×4 | **xyudrocher666**: Arctic Reindeer (FR) |
-| 06:11 | **YTKA_StrayKids**: Ride-A-Pet Potion ×13 | **akira_shinz**: Fly-A-Pet Potion ×7 |
-| 06:11 | **xHearts_Forevaax**: Hamster (MFR) | **kaylamicmi**: Choco Penguin (MR), Ride-A-Pet Potion |
-| 06:11 | **arshiapurva**: Siamese Cat (MR) | **yaso_gh2010**: Giant Panda (FR), Ride-A-Pet Potion |
-| 06:11 | **Samyrai_258**: Cute-A-Cabra (N), Sasquatch (N), Tanuki (N) | **Alicenotalicegamery**: Fly-A-Pet Potion |
-| 06:11 | **eelizaxo**: Ride-A-Pet Potion ×3 | **PandaLi0nMast3r**: Pink Cat Ear Headphones, Pink Heart Glasses |
-| 06:11 | **sjlulu83**: Evil Unicorn (FR), Fly-A-Pet Potion, Aestus (FR) | **Livxhze**: Cabbit (NR), Cat |
-| 06:11 | **tishpretty**: Snowy Cookie ×2, Snowy Walrus ×9 | **flufflypoofballpanda**: Ride-A-Pet Potion |
-| 06:11 | **myBestiVlad2380**: Ice Cream Cone Hat, Spring Bunny Feet, Phoenix (NFR), Ride-A-Pet Potion | **I_KermitDEATH**: Crocodile (R) |
-| 06:11 | **A1waysB0r3d**: Ice Cream Cone Hat | **lexiroblox3333**: Fly-A-Pet Potion ×3 |
-| 06:11 | **Cocos_co7**: Grim Dragon (FR) | **mochiloV7**: Fallow Deer, Fly-A-Pet Potion, Ride-A-Pet Potion ×2, King Bee (NFR), Golden Bone, Pupcake, Ice Moth Dragon |
-| 06:11 | **DragonxWCooki3mWWrai**: Snowy Cookie (N) | **cat_cheek158**: Ride-A-Pet Potion |
-| 06:11 | **sweetlyscar**: Chocolate Chip Bat Dragon (FR), Dragonfruit Fox, Gemstone Egg, Ocelot (M), Flower Power Duckling, Count Slothula, Irish Setter (N), Abyssinian Cat (N), Milk Choccybunny (M) | **Emma_playzls**: Dragonfruit Fox (MFR), Kitty Bat (MR) |
-| 06:11 | **wx8zqxx**: Turtle (FR), Pet Handler Pro Certificate ×3, Ride-A-Pet Potion | **sprawgold151**: Halo |
+| 06:26 | **kach0wya**: African Wild Dog (FR), Rain Cloud Hat, Pudding Cat (MR) | **Scfterqx**: Goose (NFR), Cabbit (FR) |
+| 06:26 | **kaylamicmi**: Strawberry Hatchlings (MR) | **510478**: Cabbit (FR), Halo, Rainbow Maker |
+| 06:26 | **WhinyBuny**: Fly-A-Pet Potion, Ride-A-Pet Potion ×6 | **camiilita_7w7**: Strawberry Hatchlings |
+| 06:26 | **julleeai**: Sugar Glider (NFR) | **cheekyxbean**: Rainbow Maker, Unicorn Horn |
+| 06:26 | **zxl0106**: Lebkuchilla | **laurent289**: Snowy Fox, Snowy Cookie |
+| 06:26 | **Elixarty**: Elephant (FR), Mirai Moth (M) | **luis_juega5**: Pig (NFR) |
+| 06:26 | **winzygirl**: Dango Penguins, Purrowl, Ride-A-Pet Potion | **Evelina22super**: Fly-A-Pet Potion |
+| 06:26 | **Riko_Moriyama4**: Polar Bear | **ameyyass**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
+| 06:26 | **MLB_MHAlover1234**: Vampire Dragon (FR), Strawberry Hatchlings, Ride-A-Pet Potion | **Stylish0Ryze08**: Candicorn |
+| 06:26 | **mintyacc1**: Copycat (R) | **kwan_kwanny01**: Lebkuchilla ×4 |
+| 06:26 | **nnoixz**: Chihuahua ×18 | **M0tiSp0t**: Ride-A-Pet Potion ×3 |
+| 06:26 | **AsianIceCold**: Yeti (MFR), Ride-A-Pet Potion | **dxmpleseonho**: Albino Monkey (FR) |
+| 06:26 | **Alyzam1603**: Frost Unicorn (FR), Ice Cream Heels | **20jarus**: Werewolf (FR) |
+| 06:26 | **batateporfavor**: Tilcayo, Ride-A-Pet Potion ×3 | **Alyzam1603**: Bush Elephant (R) |
+| 06:26 | **1LYFIREX0**: Crow (FR), Zombie Buffalo (MFR), Kangaroo (NFR), Strawberry Hatchlings (NFR), Turtle (FR), Unicorn Horn, Phantom Dragon (NFR), Albino Bat (MFR), Sheeeeep (R), Copycat, Dango Penguins | **qwepeejay123**: Giraffe (FR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
