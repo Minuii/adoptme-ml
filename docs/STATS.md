@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 12:01 UTC by the scrape workflow._
+_Updated 2026-12-19 12:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 12:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 74,988 | 2026-12-19T12:00 |
-| elve | 39 | 83,015 | 2026-12-19T12:01 |
+| amvgg | 39 | 75,343 | 2026-12-19T12:11 |
+| elve | 39 | 83,594 | 2026-12-19T12:10 |
 
-## AMVGG completed trades: 187,535 total
+## AMVGG completed trades: 187,579 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 2,590 |
+| 2026-12-19 | 2,634 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 12:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:00 | **Gamer234Suchti4acc**: Kangaroo (NFR), Frostbite Bear (FR), Fairy Bat Dragon (FR), Pig (R), Pig, Ride-A-Pet Potion | **Mira_8713**: Chocolate Chip Bat Dragon (NFR) |
-| 12:00 | **bajsungen62**: Santa Hat, Elf Hat | **cannotaffordme**: Ride-A-Pet Potion, Ice Cream Cone Hat |
-| 12:00 | **Naja_0055**: Pink Cat Ear Headphones, Cotton Candy Hat | **Alino4kalove_7**: Ride-A-Pet Potion ×2 |
-| 12:00 | **Needythoughts**: Fairy Bat Dragon, Ride-A-Pet Potion | **Alino4kalove_7**: Strawberry Hatchlings ×3 |
-| 12:00 | **rizzimurarikiiz**: Strawberry Hatchlings ×3, Ride-A-Pet Potion ×2 | **Alino4kalove_7**: Turtle (FR) |
-| 12:00 | **Bobo_Tsuya**: Cabbit (FR) ×2, Kangaroo (FR), Christmas Pudding Pup (R) | **BLACKCAT202015**: Cabbit (NFR) |
-| 12:00 | **wwexank**: Cow (R) | **Hello_Kitty20932**: Chocolate Chip Bat Dragon (FR) |
-| 12:00 | **vavonka_game**: Siamese Cat, Cow (FR), Turtle (FR), Polar Bear (R), Fly-A-Pet Potion ×2, Cow, Winged Tiger (FR), Arctic Fox (R), Flaming Fox (R), Ride-A-Pet Potion ×5 | **NomZixxx**: Crow (FR) |
-| 12:00 | **AzWasntTaken**: Crystal Egg ×18 | **kitty_wotriz**: Ride-A-Pet Potion |
-| 12:00 | **trythisrye8**: Goose (FR) ×2, Mini Pig (FR), Cabbit, Fly-A-Pet Potion | **Jfiemvh77**: Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (NFR) |
-| 12:00 | **Lilyy_Lynd**: Chihuahua (M) | **Cosmo_syx**: Ride-A-Pet Potion ×5 |
-| 12:00 | **EmmaShadowStream**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Love Letter | **Fracti0us**: Spring Bunny Hood |
-| 12:00 | **wiwp18**: Husky (MR) | **spwrinklss**: Peppermint Penguin (FR) |
-| 12:00 | **meowqi_08**: Lebkuchilla, Moose Calf, Spring Bunny Feet, Ride-A-Pet Potion | **Altapok83**: Papa Moose |
-| 12:00 | **Struzzi2020**: Silverback Gorilla (MFR) | **mikepower240508**: Arctic Reindeer (NFR) |
+| 12:11 | **ksantii_bc**: Crow (NFR) | **3mm1_Cat**: Siamese Cat (NFR), Goose (R), Goose, Alpaca (R), Peppermint Penguin (R) ×2, Cow (NFR), Pet Handler Pro Certificate |
+| 12:11 | **Marines_Natalia**: Fly-A-Pet Potion | **polinawzzz**: Unicorn ×2 |
+| 12:11 | **lowarshiwlc**: Reindeer Dragon ×8 | **dqrkyu0**: Fly-A-Pet Potion |
+| 12:11 | **TrvstedEmX**: Hooray ×10 | **ddelicateblossom**: Fly-A-Pet Potion |
+| 12:11 | **chaecherie**: Goose (MFR), Cabbit (FR), Sugar Glider (R), Ride-A-Pet Potion ×2 | **kttyghoulx**: Crow (FR), Siamese Cat (M), Evil Unicorn (FR) |
+| 12:11 | **ekrrkrk15**: Reindeer Dragon ×8 | **Foxi_xomi**: Ride-A-Pet Potion |
+| 12:11 | **Bobo_Tsuya**: Owlbear | **annoying9310**: Fly-A-Pet Potion ×2 |
+| 12:11 | **ulianixx79**: Snowy Cookie, Snowy Walrus, Snowy Bear | **Itsyourgirl_Yen**: Maine Coon |
+| 12:11 | **Shzxvr**: Strawberry Shortcake Bat Dragon, Pet Handler Pro Certificate | **isaiahswife67**: Cabbit |
+| 12:11 | **Emmymixx**: Alpaca (NFR), Ride-A-Pet Potion | **lhnody**: Cow (NFR), Siamese Cat (NFR) |
+| 12:11 | **kiff_shik**: Goose (R), Fly-A-Pet Potion ×2, Cotton Candy Hat, Strawberry Shortcake Bow | **okok6767676716**: Turtle (NFR) |
+| 12:11 | **Muichiro_Tokito21098**: Pig (FR), Fly-A-Pet Potion, Pet Handler Pro Certificate | **nastysa14888**: Crocodile (FR) |
+| 12:11 | **X_xSpinfly**: Reindeer Dragon ×12 | **EmmiMagTiere11**: Ride-A-Pet Potion |
+| 12:11 | **Vxentrix**: Kitty Biscuit ×3 | **Kira9975335**: Pet Handler Pro Certificate |
+| 12:11 | **clalouetciedh**: Ancient Dragon ×16 | **Hzcxi22**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
