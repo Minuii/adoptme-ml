@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 22:01 UTC by the scrape workflow._
+_Updated 2026-12-19 22:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 22:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 97,656 | 2026-12-19T22:00 |
-| elve | 39 | 109,063 | 2026-12-19T22:01 |
+| amvgg | 39 | 98,030 | 2026-12-19T22:11 |
+| elve | 39 | 109,676 | 2026-12-19T22:10 |
 
-## AMVGG completed trades: 190,777 total
+## AMVGG completed trades: 190,851 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 5,832 |
+| 2026-12-19 | 5,906 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 22:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:00 | **Sofiii275**: Munchkin Cat, Parakeet (N) | **Willis20237**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 |
-| 22:00 | **bella94255**: Candicorn, Fly-A-Pet Potion ×2 | **MasterForeL**: Rose Dragon (N), S'mores Raccoon (N) |
-| 22:00 | **BibiankaH0211**: Spring Bunny Hood | **Agyra11**: Spring Bunny Feet, Ride-A-Pet Potion, Bat Wings, Halloween White Skull Hat, Fishbone Badge |
-| 22:00 | **cosa_azul**: Goose, Fly-A-Pet Potion | **edgarsroblox2013**: Sakura Spirit (NFR), Zombie Wolf (MR) |
-| 22:00 | **vari4ka_ua**: Alicorn, Diamond Dragon, Golden Dragon, Stray Cat Dragon, Dracula Parrot, Skelicorn, Purrowl, Three Blind Mice, Huntsman Robin, Royal Fairytale Egg, Ehecatl (N) | **Sasha1584Love**: Ride-A-Pet Potion |
-| 22:00 | **lexbloxpal_1**: Water Rabbit (MFR), Amami Rabbit (MR) | **Jebrxgig**: Harp Seal (MFR) |
-| 22:00 | **Elmasinsano_392**: Cow Calf (N) | **iiStarlight_Midnight**: Fly-A-Pet Potion |
-| 21:56 | **rainthatxx**: Dalmatian (R), Goose (FR) | **stqrslo**: Honey Badger (MFR) |
-| 21:56 | **onlyDihanna**: Halloween Evil Dachshund (N) | **missagrostis**: Lebkuchilla |
-| 21:56 | **Amiti63920**: Reindeer Dragon ×18 | **Kaamyxa**: Fly-A-Pet Potion |
-| 21:56 | **FuntimeZampa**: Admin Abuse Box ×3 | **GabzMDF**: Reindeer Dragon |
-| 21:56 | **hheekiee**: Mermicorn, Chocolate Dutch Guinea Pig (N), Christmas Pudding Pup (FR) | **Scfterqx**: Cabbit |
-| 21:56 | **icns7777**: Elephant (FR), Crocodile (FR), Elephant (R), Ride-A-Pet Potion ×2 | **drewpy121**: Arctic Reindeer (FR) |
-| 21:56 | **palomitas238901**: Alpaca (FR), Elephant (R), Kangaroo (FR), Siamese Cat | **Lilu2383**: Evil Unicorn (FR) |
-| 21:56 | **bellabee7221**: Black-Footed Ferret | **XxBELINDA02xX**: Retired Egg |
+| 22:11 | **tacoalad444**: Cabbit, Alpaca, Peppermint Penguin, Hot Doggo | **selensecretacc**: Giant Panda (FR) |
+| 22:11 | **Pepsi_Kjerring**: Giant Panda (FR), Turtle (NFR), Turtle (R) ×2, Siamese Cat | **2boots20**: Frost Dragon (FR) |
+| 22:11 | **amvggacc33**: Super Saru (MFR), Red Sand Dollar (MFR), Sushi Penguin (MFR), Black Springer Spaniel (MFR), Cake Friend (MFR) | **cheekysnail329**: Matcha Cat (MFR) |
+| 22:11 | **foovva**: Cow (FR) | **cloudii37**: Turtle (FR), Frost Fury (FR), Ride-A-Pet Potion ×3 |
+| 22:11 | **waruKosh**: Reindeer Dragon ×9 | **BlxckStxr1**: Ride-A-Pet Potion |
+| 22:11 | **bl0xby**: African Wild Dog (FR) ×3 | **cutesyghali**: Giraffe (FR) |
+| 22:11 | **5kHxll**: Lion (FR) | **Lerunhi**: Ride-A-Pet Potion ×13, Fly-A-Pet Potion |
+| 22:11 | **zqwuhl**: Chick (MR) | **shodobawlssack**: Ride-A-Pet Potion ×5 |
+| 22:11 | **Grifindor067**: Hedgehog (FR) | **Shekeksksndn**: Alpaca (FR), Peppermint Penguin |
+| 22:11 | **CHS119**: Cow (R) | **iihavepotatowifii**: Sugar Glider (FR) |
+| 22:11 | **YT_NotPhoney1**: Evil Unicorn (FR), Cabbit (FR), Turtle (R), Fly-A-Pet Potion | **monewoo99**: Parrot (FR) |
+| 22:11 | **starrypearly**: Copycat (M), Japanese Snow Fairy (M), Gumball Caterpillar (N), Orca (N), Christmas Future Egg | **L0V4ERR**: Copycat (MFR) |
+| 22:11 | **paigeyy420**: Lebkuchilla ×3 | **KenziieKenzo**: Christmas Pudding Pup |
+| 22:11 | **Hungry_Sleppy**: African Wild Dog (FR), Hedgehog (FR), Candy Cane Mega Neon Paint, Snowball Pet | **Thecupofkindness**: Owl (FR) |
+| 22:11 | **TTZombeymaudado**: Gumball Caterpillar (M), Unicorn (FR), Easter Bunny (NR), Alicorn (N), Ride-A-Pet Potion, Pet Handler Pro Certificate | **iiNaomi_YTBR**: Giant Anteater |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
