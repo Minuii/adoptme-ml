@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 09:56 UTC by the scrape workflow._
+_Updated 2026-12-19 10:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 09:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 70,426 | 2026-12-19T09:56 |
-| elve | 39 | 78,061 | 2026-12-19T09:55 |
+| amvgg | 39 | 70,587 | 2026-12-19T10:01 |
+| elve | 39 | 78,101 | 2026-12-19T10:01 |
 
-## AMVGG completed trades: 187,040 total
+## AMVGG completed trades: 187,057 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 2,095 |
+| 2026-12-19 | 2,112 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 09:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:51 | **s1ipknotlov3r**: S'mores Raccoon (NR), Dracula Fish (N), Cattuccino (N) | **idarealbunny**: Lebkuchilla (N) |
-| 09:51 | **Mashaismybest**: Pig (R) | **Dede_7dede**: Arctic Fox, Ride-A-Pet Potion ×2 |
-| 09:51 | **SwiLilEmmaArmyGaming**: Strawberry Hatchlings (R) | **jdjcnfjdjxfjfjxjcj**: Ride-A-Pet Potion ×9 |
-| 09:51 | **Eva_55592**: Tilcayo | **MiwHeart**: Winged Tiger (FR) |
-| 09:51 | **CMETAHKA_2178**: Snowshoe Hare (N), Reindeer Dragon, Halloween Evil Dachshund, Purrowl | **Arina_Orlovskaya**: Ride-A-Pet Potion |
-| 09:51 | **hdjsxllsk**: Fly-A-Pet Potion, Ride-A-Pet Potion | **kttyghoulx**: Ginger Cat (MFR) |
-| 09:51 | **C0SMIC_IDK**: Dragonfruit Fox (MFR), Chocolate Dutch Guinea Pig (MFR), Harp Seal (MFR), Matcha Cat (NFR), Unicorn Horn, Spring Bunny Hood | **KinaToons**: Alpaca (NFR) |
-| 09:51 | **CloakClover8169**: Cow (MFR), Cabbit (FR), Rain Cloud Hat, Pupcake (MR), Dragonfruit Fox (MR) | **EvanSlack10**: Strawberry Shortcake Bat Dragon (MFR) |
-| 09:51 | **lakaishaisthebest**: Modern Mansion, Lebkuchilla, Shiver Wolf, Humbug (M) | **KBA_23345**: Snowy Fox (N) |
-| 09:51 | **Ajbojoapple**: Cow (R) | **xNEWPERSPECTIVEx**: Chocolate Chip Bat Dragon (FR) |
-| 09:51 | **justaker123HD**: Snowy Cookie | **el4313**: Reindeer Dragon ×2 |
-| 09:51 | **iS4raKxwii**: Arctic Reindeer (NFR) | **wannabeadragon**: Cryptid (FR) |
-| 09:51 | **ANG_asimMO0ws**: Cow (FR), Candicorn (NFR) | **mikepower240508**: Mermicorn (FR), Cabbit (FR), Sunglider (NFR) |
-| 09:51 | **Matvejf2314**: Goose (R), Ride-A-Pet Potion | **Black_Lve**: Turtle (FR), Kangaroo (FR) |
-| 09:51 | **sightcanbehere**: Reindeer Dragon ×10 | **Welo4ka_tut**: Ride-A-Pet Potion |
+| 10:01 | **bbunzie2**: Ride-A-Pet Potion, Alicorn (N), Gemstone Egg | **opkvbdw**: Fly-A-Pet Potion |
+| 10:01 | **vertaocsi**: Candicorn (R), Ride-A-Pet Potion ×3 | **trecnor**: Kangaroo (FR) |
+| 10:01 | **ryeshizuku**: Dalmatian (FR) | **Veter_Okey14**: Turtle (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×4 |
+| 10:01 | **Iasthrt**: Candicorn (R) | **Artemis63747**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×6 |
+| 10:01 | **Luv1kyt8**: Lebkuchilla | **sonih_233**: Snow Globe Box ×18 |
+| 10:01 | **PixiePawsTrade**: Fly-A-Pet Potion ×4 | **milotaikgamer**: Strawberry Hatchlings |
+| 10:01 | **Hereo_85**: Mini Pig (FR), Glormy Hound (FR) | **yeetimaheadout7**: Polar Bear (MFR) |
+| 10:01 | **sincebravery**: Cherry-On-Top, Aestus, Pancake Stack | **MedlinXalt**: Strawberry Hatchlings ×4 |
+| 10:01 | **you_no099**: Strawberry Hatchlings (R), Reindeer Dragon ×2, Muskrat (M), Toucan (R), Snowy Walrus | **Jessicca961**: Cake Friend (M) |
+| 10:01 | **Foddy_1**: Cow (NFR), Cabbit (R), Arctic Fox (FR), Hot Doggo (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Hasannaveed2**: Parrot (FR) |
+| 10:01 | **OflineGirlx**: Fly-A-Pet Potion | **jurenemarj**: Haetyphoon |
+| 10:01 | **ludmila07935**: Fairy Bat Dragon (NFR), Sugar Glider (R), Golden Lettuce, Ride-A-Pet Potion, Fly-A-Pet Potion | **Ashpotong**: Cryptid (FR) |
+| 10:01 | **X_xSpinfly**: Reindeer Dragon ×10 | **efterbliv3n**: Ride-A-Pet Potion |
+| 10:01 | **Robloksersha666piska**: Fly-A-Pet Potion ×3, Spring Bunny Nose | **Preppypig027**: Strawberry Hatchlings |
+| 10:01 | **Hereo_85**: Goose (FR), Harp Seal (NR) | **lhnody**: Brown Bear (MFR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
