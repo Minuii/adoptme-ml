@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 05:31 UTC by the scrape workflow._
+_Updated 2026-12-19 05:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 05:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 61,073 | 2026-12-19T05:30 |
-| elve | 39 | 66,889 | 2026-12-19T05:30 |
+| amvgg | 39 | 61,450 | 2026-12-19T05:40 |
+| elve | 39 | 67,463 | 2026-12-19T05:40 |
 
-## AMVGG completed trades: 186,160 total
+## AMVGG completed trades: 186,196 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 1,215 |
+| 2026-12-19 | 1,251 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 05:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:30 | **Etwa_wish**: Strawberry Hatchlings ×3 | **gris_anahi**: Dango Penguins (M) |
-| 05:30 | **GabrielHeYuxuan769**: Reindeer Dragon ×12 | **sophie_unicorn777**: Lebkuchilla |
-| 05:30 | **Inganta07**: Ride-A-Pet Potion | **angel_1011051**: Scarebear |
-| 05:30 | **adriel_24k**: Unicorn (MFR), Hare, Sushi Penguin | **iaMatthieu1**: Albino Monkey (FR) |
-| 05:30 | **Dustky_Dust**: Teddy Bear Friend (M), Clockwork Mouse (M), Snowshoe Hare (N), Reindeer Dragon | **Sam_CloudXDAlt**: Pet Handler Pro Certificate |
-| 05:30 | **vincecarlthe1**: Fly-A-Pet Potion ×18 | **Pye_on**: Cow (FR) |
-| 05:30 | **hdfgvcr**: Ride-A-Pet Potion ×6, Fly-A-Pet Potion ×2 | **xjdnjsk**: Arctic Fox (FR) |
-| 05:30 | **LvxlyCloudz**: Strawberry Shortcake Bat Dragon (MFR) ×2, Cabbit (NR), Cow (NFR) | **Livxhze**: Bat Dragon (FR) |
-| 05:30 | **tvxically**: Cow (MFR), Rainbow Maker, Candyfloss Chick (NFR) | **LvxlyCloudz**: Goose (MFR), Alpaca |
-| 05:30 | **getouthewayy**: Cabbit (NR) | **LvxlyCloudz**: Turtle (MFR) |
-| 05:30 | **katseye25683**: Reindeer Dragon ×2 | **Noahspy123**: Snowy Cookie |
-| 05:30 | **fashiongirl_2013**: Diamond Egg ×18 | **GabrielXx548**: Ride-A-Pet Potion ×8 |
-| 05:30 | **ang3licbwnni**: Fly-A-Pet Potion ×2 | **amirixie**: Groundhog |
-| 05:30 | **sakunary_1328**: Ride-A-Pet Potion, Fly-A-Pet Potion, French Bulldog (FR), Kelp Raider (N) | **desiredpups**: Choco Penguin (MFR) |
-| 05:30 | **Lqvari**: Munchkin Cat (MFR), Pet Handler Pro Certificate, Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Bunny Swirl, Pink Cat Ear Headphones, Golden Ladybug (FR) | **dearalesii**: Sheeeeep (MFR) |
+| 05:40 | **xX1Kur0mi1Xx**: Platypus (NFR) | **catialili123_45**: Tilcayo, Ride-A-Pet Potion |
+| 05:40 | **pyetrogamer2345**: Mini Pig (FR), Fly-A-Pet Potion ×2 | **trustsushi**: Christmas Pudding Pup (MFR) |
+| 05:40 | **iiimaya_xox**: Jousting Horse (MFR) | **Ayayayyasab**: Ballet Swan (MFR) |
+| 05:40 | **yawmzn**: Crow (MFR) | **LvxlyCloudz**: Owlbear (MFR), Candy Hare (MFR), Sugar Glider (MFR), Rainbow Maker ×3, Halo, Alpaca (NFR), Angel Wings, 2022 Birthday Cupcake Shoes, Unicorn Horn, Ring-Tailed Lemur (MR) |
+| 05:40 | **AltForGgg1**: Goose (MFR), Cow (FR) | **LvxlyCloudz**: Cabbit (MFR) |
+| 05:40 | **180TB**: Huntsman Robin ×18 | **Youbrokemesilently**: Ride-A-Pet Potion |
+| 05:40 | **2nvkl**: Ride-A-Pet Potion | **ilove_Mikha9**: Crystal Egg ×18 |
+| 05:40 | **addAquaskycode2015**: Water Rabbit (M) ×8 | **O71Mythical**: Alpaca (FR), Chocolate Chip Bat Dragon (FR), Peppermint Penguin (R) |
+| 05:40 | **Hellopeople1923k**: Bat Dragon (FR) | **bwyyann**: Goose (MFR), Mini Pig (MFR), Unicorn Horn, Angel Wings, Mini Pig |
+| 05:40 | **kualitibo**: Candyfloss Chick (R) | **sasha2009190**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×4, Jester Dragon (R) |
+| 05:40 | **SleepySxturnn**: Snowy Cookie ×2, Snowy Bear ×4, Paint Sealer ×2 | **ari_by2002**: Burger Bear |
+| 05:40 | **XxSelena01Xx**: Chocolate Dutch Guinea Pig | **rip_indra12345678912**: Cherry Blossom Tree Sticker ×5, Cherry Blossom Flower Sticker ×8, Candyfloss Chick Sticker ×2, Sakura Spirit Sticker ×3 |
+| 05:40 | **likecutie23**: Kangaroo (FR), Albino Monkey (R), Flaming Fox (N), Great Pyrenees | **camiilita_7w7**: Peppermint Penguin (R), Munchkin Cat |
+| 05:40 | **FortnitePro360God**: Cabbit (FR), Pangolin (M) | **CuentaFake_84**: Alpaca (FR) |
+| 05:40 | **adriel_24k**: Red Dutch Guinea Pig (MR) | **austinstropical**: Arctic Reindeer (FR), Candicorn |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
