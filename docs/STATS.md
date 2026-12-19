@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 14:01 UTC by the scrape workflow._
+_Updated 2026-12-19 14:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 14:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 79,418 | 2026-12-19T14:00 |
-| elve | 39 | 87,963 | 2026-12-19T14:01 |
+| amvgg | 39 | 79,828 | 2026-12-19T14:11 |
+| elve | 39 | 88,608 | 2026-12-19T14:10 |
 
-## AMVGG completed trades: 188,066 total
+## AMVGG completed trades: 188,123 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 3,121 |
+| 2026-12-19 | 3,178 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 14:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:56 | **A_A3193**: Snowshoe Hare ×5 | **IMASTINKYPIZZA**: Snowshoe Hare (N) |
-| 13:56 | **Ilovedarya35**: Albino Monkey (NFR), Munchkin Cat (NR), Fly-A-Pet Potion | **Isevyra**: Rainbow Maker |
-| 13:56 | **70daysofsuffering**: Hot Doggo (MFR), Sugar Glider (MFR), Mini Pig (MFR), Candyfloss Chick (MFR), Cryptid (FR), Balloon Unicorn (FR), African Wild Dog (FR), Dalmatian (R), Lion Cub (MFR), Pig (MFR), Rainbow Maker ×2, Cow (FR), Candyfloss Chick (FR), Strawberry Shortcake Bat Dragon (FR), Elephant (FR), 2022 Birthday Cake, 2022 Birthday Party Horn | **method611491**: Giant Panda (MFR) |
-| 13:56 | **dunkrow2564**: Ride-A-Pet Potion | **MissLadybug611**: Snow Globe Box ×18 |
-| 13:56 | **GabrielHeYuxuan769**: Reindeer Dragon ×13 | **Jessicca961**: Ride-A-Pet Potion |
-| 13:56 | **getoutndie**: Siamese Cat, Siamese Cat (R), Goose (R), Border Collie (R) | **grijfe8r**: Cryptid (FR) |
-| 13:56 | **WeArentLiving**: Jeff's Nametag | **S_adakooo**: Ride-A-Pet Potion |
-| 13:56 | **strqwb3rriies**: Fallow Deer (MFR), Toaster Hat, Rain Cloud Hat, Spring Bunny Hood, Pink Heart Glasses, Mr. Whiskerpips (MFR), Shark Puppy | **xAshlixqx**: Shark Puppy (MFR) |
-| 13:56 | **muniradypa**: Reindeer Dragon ×18 | **santaqatita**: Ride-A-Pet Potion ×2 |
-| 13:56 | **Ajbojoapple**: Cow (R) | **jdhfbvdsj**: Chocolate Chip Bat Dragon (FR) |
-| 13:56 | **IMAO_Kiy23ALT**: Matcha Cat, Frost Phoenix, Stitches (N) | **bYtSeNb**: Chocolate Dutch Guinea Pig (N) |
-| 13:56 | **Adoptmestocks3000**: Alpaca, Fly-A-Pet Potion ×2, Butter Knife | **TESTACC1114_0**: Kangaroo, Border Collie, Great Pyrenees (MFR) |
-| 13:56 | **kitty19ro**: Ghost Bunny | **Laktozik1**: Ride-A-Pet Potion |
-| 13:56 | **kaosereyvichit**: Fly-A-Pet Potion, Ride-A-Pet Potion | **kitty19ro**: Dancing Dragon |
-| 13:56 | **activexchxrli**: Giraffe (NFR), Alley Cat (NR), Strawberry Hatchlings | **faizanbhai1**: Shadow Dragon (FR), Owl (FR) |
+| 14:11 | **stygianowlaltacc2**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6 | **ii_xcupid**: Shark Puppy |
+| 14:11 | **shybunnihaii**: Field Mouse (MFR) | **002002002002002P**: Alley Cat (MFR), Flaming Fox (MFR) |
+| 14:11 | **dunkrow2564**: Ride-A-Pet Potion | **MasterMaks2002uwu**: Snow Globe Box ×18 |
+| 14:11 | **puuuurrrraaawww**: Moonlight Moth (MR) | **thyrrone1**: Ride-A-Pet Potion ×9 |
+| 14:11 | **method611491**: Cryptid (MFR), S'mores Raccoon (MFR) | **Meowkittiikat**: Hedgehog (MFR), Rainbow Maker, Fallow Deer (MFR) |
+| 14:11 | **NariMarryMee**: Dire Stag (NR) | **thyrrone1**: Ride-A-Pet Potion ×4 |
+| 14:11 | **FRIK_RR**: Pain au Chat (M) | **thyrrone1**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 14:11 | **koukibuddy**: Banana Hat | **onllylena**: Ride-A-Pet Potion |
+| 14:11 | **NEFORKORYAGA**: Flamingo (R), Turtle (FR), Cabbit (FR), Goldfish (MFR), Princess Capuchin Monkey (NR), Pink Betta Fish (N), Wrapped Doll, Ruddy Duck (M), Easter Bunny (N), Emberlight, Tegu (M), Poodle (M), Quetzalcoatl (N), Red Fox (N), Toxic Kaijunior (N), Ice Cube (N), Kelp Raider (N), Possum (N) | **Stephanie58241**: Haetae (FR) |
+| 14:11 | **lovezgerthy**: Roadrunner ×4 | **marketkaaa_11**: Snow Globe Box ×12 |
+| 14:11 | **super_dishik**: Stray Cat Dragon | **iisunflower_sunyy**: Retired Egg ×4 |
+| 14:11 | **GL0Rl0**: Crocodile (R), Shark Puppy (R), Munchkin Cat ×2, Pig (R) | **lovelydove480**: Dalmatian (FR) |
+| 14:11 | **lovezgerthy**: Ribbon Seal (R), Ribbon Seal ×3 | **marketkaaa_11**: Snow Globe Box ×9 |
+| 14:11 | **Spooky_Quokka**: African Wild Dog (FR), Owl (NFR) | **cookiesgirl1122345**: Mini Pig (FR) ×2, Mini Pig, Goose (FR) ×4, Goose (R), Cabbit (FR) ×3, Alpaca (R), Sugar Glider (FR), Candicorn (FR), Munchkin Cat, Pig (FR) |
+| 14:11 | **BlackFireTheRabbit10**: Latte Kitsune (MFR) | **wldnsdlrnldudna**: Goose (FR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
