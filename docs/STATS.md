@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 08:31 UTC by the scrape workflow._
+_Updated 2026-12-19 08:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 08:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 67,356 | 2026-12-19T08:30 |
-| elve | 39 | 74,341 | 2026-12-19T08:31 |
+| amvgg | 39 | 67,732 | 2026-12-19T08:40 |
+| elve | 39 | 74,935 | 2026-12-19T08:40 |
 
-## AMVGG completed trades: 186,755 total
+## AMVGG completed trades: 186,788 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 1,810 |
+| 2026-12-19 | 1,843 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 08:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:30 | **CrispyianoWonaldo**: Monkey King (MFR), Chocolate Chip Bat Dragon (FR) | **Fazaliauwu**: Frost Dragon (NFR) |
-| 08:30 | **shastyn013**: Arctic Reindeer (FR) | **minchi606**: Cow (FR), Crocodile (FR) |
-| 08:30 | **mitsuri_w5**: Choco Penguin (M), Pet Handler Pro Certificate ×2, Ride-A-Pet Potion | **Fairy_KiwiNishka**: Cupid Dragon (FR) |
-| 08:30 | **galitaleti**: Fairy Bat Dragon (FR), Cow (NFR), Elephant (FR) | **saturnaligator**: Mini Pig (NFR) |
-| 08:30 | **Lulu_istL0ST**: Parrot (FR), Ride-A-Pet Potion ×2 | **Vasilisa_srt**: Mini Pig (FR), Goose (FR), Cabbit (FR), Munchkin Cat (NR) |
-| 08:30 | **krytoutwix**: Turkey Plush, Heart Balloon, Gift Throw Toy, Duck Balloon, Rocket Pogo | **Br0nt3123**: Ride-A-Pet Potion |
-| 08:30 | **Dango8113**: Siamese Cat (FR) | **funbunicake**: Dango Penguins (MFR) |
-| 08:30 | **dashadkm**: Candicorn (FR), Pig (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×4, Gemstone Egg ×2, Mighty Haetyphoon Animated Sticker | **Lerixiss**: Sugar Glider (FR) |
-| 08:30 | **mouchoir_23**: Frost Dragon (FR) | **sacai_roblox1234**: Owl (FR), Christmas Pudding Pup (MFR), Mini Schnauzer (MFR) |
-| 08:30 | **Emma_playzls**: Chocolate Chip Bat Dragon (FR), Toyshop House, Narwhal (MR) | **Hikonik**: Hot Doggo (FR) |
-| 08:30 | **Kq_vc**: Undead Jousting Horse (R) | **Nastya198632**: Pet Handler Pro Certificate ×13 |
-| 08:30 | **Per1astronz**: Pet Handler Pro Certificate | **qqwwezxx**: Fly-A-Pet Potion |
-| 08:30 | **killerman_xd1**: Reindeer Dragon ×18 | **Nastya198632**: Pet Handler Pro Certificate |
-| 08:30 | **hanako_1360**: Tanuki, Pupcicle | **Claruchi7485**: Snowy Cookie, Snowy Walrus, Snowy Bear ×3 |
-| 08:30 | **VampiricSorrow**: Strawberry Hatchlings, Tilcayo, Hermit Crab (MR), Coyote (MR) | **CCCorvidrage**: Siamese Cat |
+| 08:40 | **Callme_Mary45**: Catte ×2 | **ashot2oo**: Ride-A-Pet Potion |
+| 08:40 | **C0PHYAK**: Elephant (FR) | **CAMOCBET**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
+| 08:40 | **X_xSpinfly**: Reindeer Dragon ×11 | **PENGUIN0054**: Ride-A-Pet Potion |
+| 08:40 | **Vivia_fyyiy**: Ride-A-Pet Potion, Seafoam Butterfly | **Aisulugus7**: Ram |
+| 08:40 | **X_xSpinfly**: Reindeer Dragon ×12 | **OLESIK_3456**: Ride-A-Pet Potion |
+| 08:40 | **meowmerre09**: Nebula Snake (MFR), Seahorse (MFR), Teddy Bear Friend (M), Ms. Muffet (M) | **VGLM05**: Squid (MFR) |
+| 08:40 | **wskdaks**: Tiny Wings, Ride-A-Pet Potion | **morze68**: Polar Bear (FR), Polar Bear (R), Polar Bear |
+| 08:40 | **thea1s**: Golden Chow-Chow, Purrowl, Orangutan (M) | **karasik8012**: Ride-A-Pet Potion ×2 |
+| 08:40 | **Artemis63747**: Mini Pig (FR) | **serenyoma**: Turtle (NFR), Fly-A-Pet Potion |
+| 08:40 | **Chuyaria3**: Binturong (MFR) | **meller_salltt**: Bunny Swirl (MFR), Fly-A-Pet Potion ×2, Highland Cow (NR) |
+| 08:40 | **qwtalia**: Stitches (M), White Choccybunny (M) | **Yurika_Xleb**: Fly-A-Pet Potion |
+| 08:40 | **ItsPyroAt55Too**: Evil Unicorn (FR) | **ooiwyu2**: Cryptid (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 08:40 | **yu1ier**: Peppermint Penguin (R), Fly-A-Pet Potion | **Nastikstanos_2018**: Sugar Glider (R) |
+| 08:40 | **vincecarlthe1**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion | **Lizyn4kaa**: Turtle (FR) |
+| 08:40 | **RealVeronnisaa**: Mirai Moth (MFR) | **pushenn112**: Catte, Burger Bear, Blue Ringed Octopus, Black Macaque, Sprout Snail, Green Amazon ×2, Pink Betta Fish ×2, Clownfish ×2, Scarlet Butterfly ×2, St Bernard ×4, Pupcicle |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
