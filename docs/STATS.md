@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 21:56 UTC by the scrape workflow._
+_Updated 2026-12-19 22:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 21:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 97,463 | 2026-12-19T21:56 |
-| elve | 39 | 108,991 | 2026-12-19T21:55 |
+| amvgg | 39 | 97,656 | 2026-12-19T22:00 |
+| elve | 39 | 109,063 | 2026-12-19T22:01 |
 
-## AMVGG completed trades: 190,770 total
+## AMVGG completed trades: 190,777 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 5,825 |
+| 2026-12-19 | 5,832 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,6 +39,13 @@ _Updated 2026-12-19 21:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:00 | **Sofiii275**: Munchkin Cat, Parakeet (N) | **Willis20237**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 |
+| 22:00 | **bella94255**: Candicorn, Fly-A-Pet Potion ×2 | **MasterForeL**: Rose Dragon (N), S'mores Raccoon (N) |
+| 22:00 | **BibiankaH0211**: Spring Bunny Hood | **Agyra11**: Spring Bunny Feet, Ride-A-Pet Potion, Bat Wings, Halloween White Skull Hat, Fishbone Badge |
+| 22:00 | **cosa_azul**: Goose, Fly-A-Pet Potion | **edgarsroblox2013**: Sakura Spirit (NFR), Zombie Wolf (MR) |
+| 22:00 | **vari4ka_ua**: Alicorn, Diamond Dragon, Golden Dragon, Stray Cat Dragon, Dracula Parrot, Skelicorn, Purrowl, Three Blind Mice, Huntsman Robin, Royal Fairytale Egg, Ehecatl (N) | **Sasha1584Love**: Ride-A-Pet Potion |
+| 22:00 | **lexbloxpal_1**: Water Rabbit (MFR), Amami Rabbit (MR) | **Jebrxgig**: Harp Seal (MFR) |
+| 22:00 | **Elmasinsano_392**: Cow Calf (N) | **iiStarlight_Midnight**: Fly-A-Pet Potion |
 | 21:56 | **rainthatxx**: Dalmatian (R), Goose (FR) | **stqrslo**: Honey Badger (MFR) |
 | 21:56 | **onlyDihanna**: Halloween Evil Dachshund (N) | **missagrostis**: Lebkuchilla |
 | 21:56 | **Amiti63920**: Reindeer Dragon ×18 | **Kaamyxa**: Fly-A-Pet Potion |
@@ -47,13 +54,6 @@ _Updated 2026-12-19 21:56 UTC by the scrape workflow._
 | 21:56 | **icns7777**: Elephant (FR), Crocodile (FR), Elephant (R), Ride-A-Pet Potion ×2 | **drewpy121**: Arctic Reindeer (FR) |
 | 21:56 | **palomitas238901**: Alpaca (FR), Elephant (R), Kangaroo (FR), Siamese Cat | **Lilu2383**: Evil Unicorn (FR) |
 | 21:56 | **bellabee7221**: Black-Footed Ferret | **XxBELINDA02xX**: Retired Egg |
-| 21:56 | **isaiahswrdd**: Dalmatian (FR) | **AutoHasRisen**: Strawberry Hatchlings ×6, Strawberry Hatchlings (FR) |
-| 21:56 | **NEFORKORYAGA**: Toy Monkey, Rainbow Trout, Badger, Swordfish | **nallaxqo**: Ride-A-Pet Potion |
-| 21:56 | **cherrymoon4441**: Frostbite Bear, Harp Seal (NR), Mule (N), Polar Bear, Husky (R), Unicorn (R) | **rip_kauaX99**: Turtle (FR) |
-| 21:56 | **seejapan**: Flaming Fox (MFR), Blossom Snake (NR), Ride-A-Pet Potion, Butter Knife | **shellyy_026**: Alpaca |
-| 21:56 | **sinskin99**: Frost Dragon (FR), Crow (FR), Majestic Pony (MFR), Mini Schnauzer (MR), Mini Schnauzer (M) ×3, Giant Anteater, Jester Dragon, Mini Schnauzer (N) ×2 | **AutoHasRisen**: Shadow Dragon (FR) |
-| 21:56 | **manucraftyt01tina**: Fly-A-Pet Potion, Ride-A-Pet Potion | **rob23lox63**: Jousting Horse |
-| 21:56 | **drownsora**: Balloon Unicorn (NFR) | **bwyyann**: Cryptid (FR), Giraffe (FR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
