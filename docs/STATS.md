@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 02:11 UTC by the scrape workflow._
+_Updated 2026-12-19 02:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 02:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 53,853 | 2026-12-19T02:11 |
-| elve | 39 | 58,869 | 2026-12-19T02:10 |
+| amvgg | 39 | 54,046 | 2026-12-19T02:15 |
+| elve | 39 | 58,905 | 2026-12-19T02:16 |
 
-## AMVGG completed trades: 185,414 total
+## AMVGG completed trades: 185,454 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 469 |
+| 2026-12-19 | 509 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 02:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:11 | **El_black2020**: Snow Globe Box ×18 | **Browniebearxo**: Lebkuchilla |
-| 02:11 | **jdjcnfjdjxfjfjxjcj**: Ride-A-Pet Potion ×4 | **unicornsparkle20097**: Shadow Dragon Animated Sticker, Super Saru Animated Sticker, Dragon Breath Animated Sticker |
-| 02:11 | **KeimoKaiAlr**: Christmas Pudding Pup (MFR) ×2, Crocodile (FR), Hero Gibbon (FR) | **zombiifangs**: Candicorn (MFR) |
-| 02:11 | **jerald_gods2**: Candicorn | **keoss1579**: Rain Cloud Hat |
-| 02:11 | **vxmploser**: Ride-A-Pet Potion, Bready Necklace | **00iAngell**: Fly-A-Pet Potion |
-| 02:11 | **XZzJuhGlowZzX**: Goose (R), Candicorn (R) | **xNEWPERSPECTIVEx**: Dalmatian (FR) |
-| 02:11 | **wenday2212**: Lebkuchilla ×16, Fly-A-Pet Potion, Ride-A-Pet Potion | **alina39482**: Unicorn Horn |
-| 02:11 | **miitashs**: Ride-A-Pet Potion, Snowy Bear (N), Ezo Flying Squirrel (N) | **nishicxss**: Snowy Cookie, Snowy Fox |
-| 02:11 | **Puppylover227331**: Sushi Penguin | **elizabethcandii**: Ride-A-Pet Potion |
-| 02:11 | **WhinyBuny**: Rainbow Maker ×2, Angel Wings ×2, Unicorn Horn, Rain Cloud Hat, Tiny Wings, Ice Cream Cone Hat ×2, Spring Bunny Hood, Pancake Stack, Ride-A-Pet Potion | **jerald_gods2**: Frost Dragon (FR) |
-| 02:11 | **Lxdyxx**: Strawberry Hatchlings, Snowy Bear ×2 | **eniaska_4**: Strawberry Hatchlings |
-| 02:06 | **vertaocsi**: Ride-A-Pet Potion | **BlackFireTheRabbit10**: Snowy Cookie ×3 |
-| 02:06 | **itz_helena908**: Fly-A-Pet Potion | **BR4Y4N1027**: Reindeer Dragon ×16 |
-| 02:06 | **C0xrbin**: Strawberry Hatchlings ×4, Ride-A-Pet Potion ×4 | **Diva_231285**: S'mores Raccoon (MFR), Pupcicle (M), Dragonfruit Fox (N), Ermine (MFR) |
-| 02:06 | **C0xrbin**: Turtle (FR) | **RANDYRENO_ALT**: S'mores Raccoon ×12, Burger Bear ×5, Tuxedo Cat |
+| 02:15 | **adoptmelover111402**: Alley Cat (MFR) | **LiLy_WHYY**: Blue Ringed Octopus (MFR), Frostbite Cub (MFR), Harp Seal (MFR) |
+| 02:15 | **Flowzer_123**: Ride-A-Pet Potion | **kakaxx20220**: Teddy Bear Friend ×18 |
+| 02:15 | **lalagirlhehe8**: Snowy Cookie ×2, Snowy Fox | **Kittycuty26**: Ride-A-Pet Potion |
+| 02:15 | **Shayreen1234**: Pupcicle ×2 | **0tomach1**: Lebkuchilla |
+| 02:15 | **MzticalParadize**: Ride-A-Pet Potion | **aIexswrIdd**: Fresh Seafoam Mega Neon Paint |
+| 02:15 | **x123nicolex**: Kitty Bat (MFR), Pupcicle | **WillowpillowpiggyWL**: Amami Rabbit (M) |
+| 02:15 | **blackcherrybooom**: Christmas Pudding Pup (MFR), Alpaca (NFR), Cabbit (FR) | **silvergrillx**: Sugar Glider (NFR), Cabbit (NFR), Unicorn Horn |
+| 02:15 | **Mini_RedPanda**: Kangaroo (FR), Elephant (R), Fly-A-Pet Potion ×2 | **beijalio**: Strawberry Shortcake Bat Dragon (FR) |
+| 02:15 | **4tmzz**: Leopard Cat (NR) ×2, Koala (R), Tarsier | **JaiStoleMyTacos**: Lebkuchilla ×4 |
+| 02:15 | **Miner_Beast34**: Munchkin Cat | **Sunflower_Play235**: Arctic Fox, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 02:15 | **anette23458**: Spring Bunny Nose | **StankFart_Jr**: Hare |
+| 02:15 | **Deadpool9016555555**: Ladybug (N), Ginger Cat (N) | **rasediva**: Sushi Penguin |
+| 02:15 | **Lim_Mellon**: Ride-A-Pet Potion ×4 | **Lollypop_2211**: Hare |
+| 02:15 | **S3rennx**: Cow (FR) ×2, Cow (NFR), Brown Bear (NFR) | **REALjaylarp**: Alpaca (FR), Goose, Cabbit, Sugar Glider (FR) |
+| 02:15 | **jaja1234opp3**: Ice Golem (NFR), Ice Golem (NR), Fly-A-Pet Potion | **sadboi12521**: Candicorn (FR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
