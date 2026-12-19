@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 12:16 UTC by the scrape workflow._
+_Updated 2026-12-19 12:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 12:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 75,522 | 2026-12-19T12:16 |
-| elve | 39 | 83,632 | 2026-12-19T12:16 |
+| amvgg | 39 | 75,892 | 2026-12-19T12:26 |
+| elve | 39 | 84,194 | 2026-12-19T12:26 |
 
-## AMVGG completed trades: 187,608 total
+## AMVGG completed trades: 187,620 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 2,663 |
+| 2026-12-19 | 2,675 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 12:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:21 | **Selki_202**: Angus Cow (M), Blue Butterfly (M) | **Nastya198632**: Fly-A-Pet Potion |
+| 12:21 | **HOUDINI6041**: Stygian Owl (M), Little Lamb (M) | **Nastya198632**: Fly-A-Pet Potion |
+| 12:21 | **Selki_202**: Blue Butterfly (M), Angus Cow (M) | **Nastya198632**: Pet Handler Pro Certificate |
+| 12:21 | **00iAngell**: Bready Necklace, White Chef Hat, Butter Knife | **6evesvokhaha**: Fly-A-Pet Potion |
+| 12:21 | **PrincessA1496**: Ride-A-Pet Potion ×5 | **eheg072**: Unicorn (NFR) |
+| 12:21 | **Komo4ek_IIIePsTu**: Ride-A-Pet Potion | **Joffietellah_14**: Hummingbird (N) |
+| 12:21 | **softlyakira**: Harp Seal (MR) | **MidLOL42**: Fairy Bat Dragon (FR) |
+| 12:21 | **jellyous194**: Lebkuchilla | **kimchieyyxx**: Ride-A-Pet Potion |
+| 12:21 | **NCS_TALG1C**: Ride-A-Pet Potion ×2 | **6evesvokhaha**: Fly-A-Pet Potion |
+| 12:21 | **Pando4ka_love200**: Fly-A-Pet Potion | **kuizyyu98**: Mochi Meow (M) |
+| 12:21 | **DullTempest**: Alpaca, Cow (R), Frost Fury (NFR) | **Lem0n_org**: Ring-Tailed Lemur (MFR) |
+| 12:21 | **Spooky_Aniyah**: Lion (FR) | **Addo_Cit**: Hare (NFR) |
 | 12:16 | **Copyology**: Majestic Pony (MFR) ×2, Glormy Hound (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **roblox_Sean5000**: African Wild Dog (FR) |
 | 12:16 | **Eqvinqzx**: Fairy Bat Dragon (FR) | **karamelka486**: Strawberry Hatchlings, Unicorn (NFR), Fly-A-Pet Potion, Arctic Fox (FR) |
 | 12:16 | **FouWait1**: Kangaroo (FR), Harp Seal (N), Ride-A-Pet Potion | **Yakubiso**: Turtle (FR) |
-| 12:16 | **starswirl_64**: Ride-A-Pet Potion ×5 | **kttyghoulx**: Snowball Pug (MR) |
-| 12:16 | **queensisters4l**: Granny Wolf (N) | **iklerka7228**: Retired Egg ×9 |
-| 12:16 | **TrvstedEmX**: Hooray ×10 | **Crystals1127**: Fly-A-Pet Potion |
-| 12:16 | **gidrent**: Pain au Chat, Purrowl, Temple Friend, Zodiac Minion Chick, Milk Choccybunny, Golden Dragon, Black-Footed Ferret, Bobageist, Water Opossum, Clockwork Mouse (N), Black Tiger, Mexican Wolf, Chanekeh | **Fox_13920**: Ride-A-Pet Potion |
-| 12:16 | **FortnitePro360God**: Yellow-Lipped Sea Krait (M) | **Crystals1127**: Pet Handler Pro Certificate |
-| 12:16 | **alicia_23051171**: Snowy Walrus, Snowy Bear | **Cutest_cannibal**: Purrowl |
-| 12:16 | **IWantBGSPets1234**: Fly-A-Pet Potion ×5 | **Tigrlutim**: Frostbite Bear (FR) |
-| 12:16 | **Amina_Music128**: Persian Cat (NFR) | **fiiniff**: Ride-A-Pet Potion |
-| 12:16 | **lottiesorchid**: Hedgehog (MFR), Goat (MFR), 2022 Birthday Confetti Cannon, 2022 Birthday Party Horn, Groundhog, Blue Ringed Octopus (NR) | **pancakepandapal**: Parrot (MFR) |
-| 12:16 | **jdjcnfjdjxfjfjxjcj**: Retired Egg ×18 | **Doki_Dokikawaii**: Rain Hat |
-| 12:16 | **ChannChaa0**: Zombie Buffalo, Chocolate Dutch Guinea Pig | **aestethic_boba12**: Cerberus (R), Axolotl (FR), Happy Duckling (R), Alicorn (R), Bat (R), Banana Hat |
-| 12:16 | **vitya2785**: Goose (FR), Cabbit (FR), Cow (FR), Turtle (FR), Fly-A-Pet Potion ×3 | **FiresMiress**: Crow (FR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
