@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 10:56 UTC by the scrape workflow._
+_Updated 2026-12-19 11:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 10:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 72,616 | 2026-12-19T10:55 |
-| elve | 39 | 80,548 | 2026-12-19T10:55 |
+| amvgg | 39 | 72,824 | 2026-12-19T11:01 |
+| elve | 39 | 80,595 | 2026-12-19T11:01 |
 
-## AMVGG completed trades: 187,263 total
+## AMVGG completed trades: 187,290 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 2,318 |
+| 2026-12-19 | 2,345 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 10:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:51 | **adoptmepoorplayer_19**: Black Tiger (M), Abyssinian Cat (M) | **Mashka02015**: Ride-A-Pet Potion |
-| 10:51 | **svetap112233**: Fly-A-Pet Potion | **Itz_CoffeeMochi**: Haetyphoon |
-| 10:51 | **lalalalalala388382**: Hare (MFR), Chocolate Dutch Guinea Pig (MFR), Alpaca (FR) | **yawmzn**: Alpaca (NFR) |
-| 10:51 | **AhmadCraft6**: Polar Bear (MFR) | **vxzzz632**: Turtle (FR) ×2, Ride-A-Pet Potion |
-| 10:51 | **mjay_alt02**: Arctic Fox (NR) | **dashe4kavbb**: Fallow Deer (NR) |
-| 10:51 | **0ali_ice0**: Mummy Spider (M), Purrowl (N), Tegu (M), Bee Hive, Rotating Periscope | **iluvmyselfsmmmmm**: Pet Handler Pro Certificate |
-| 10:51 | **Hasiiiiiiiiiiiii**: Cabbit (FR), Cabbit (R), Border Collie (R) | **molk5op9**: Goose (R), Mini Pig (R) |
-| 10:51 | **sweetlilk64**: Fly-A-Pet Potion ×2 | **N0_ID3A5**: Ride-A-Pet Potion ×4 |
-| 10:51 | **wolfish53**: Snow Globe Box ×18 | **karas_mihail**: Ride-A-Pet Potion |
-| 10:51 | **aceofmea**: Reindeer Dragon ×4 | **janny6734**: Ms. Muffet (M) |
-| 10:51 | **hjlgoyyy**: Kangaroo (FR) | **102OSOQQL1**: Phoenix (MFR) |
-| 10:51 | **Cinzsins**: Goose (NFR), Mini Pig (FR), Cabbit (R), Dalmatian (FR), Kangaroo (FR) | **02_Hxl**: Frost Dragon (FR) |
-| 10:45 | **cat_anna2003**: Frost Dragon (FR) | **yuri_dragon32**: Cabbit (FR) ×3, Goose (FR), Rainbow Maker, Turtle (FR) |
-| 10:45 | **iamnoonetobehere**: Munchkin Cat (N), Strawberry Hatchlings, Fly-A-Pet Potion, Ride-A-Pet Potion | **ShadowYTW**: Cabbit (FR) |
-| 10:45 | **ShadowYTW**: Mini Pig (FR), Copycat | **Kitkatbars2020**: Kangaroo (NFR), Kangaroo (FR) |
+| 11:01 | **Koshka_unicore**: Peppermint Penguin (R) | **PolinkaIlo**: Pig (FR), Pig (R), Pig, S'mores Raccoon, Kiwi Kiwi |
+| 11:01 | **wskdaks**: Goose ×2 | **awsrrex**: Mini Pig (FR), Cow (FR), Fly-A-Pet Potion |
+| 11:01 | **ShadowMoonPCAcc**: Ride-A-Pet Potion ×4, Purrowl, Granny Wolf (N) | **carlothegemer_ph**: Polar Bear (FR) |
+| 11:01 | **katya_dura781**: Frostbite Bear ×2, Puptune (MR) | **Yzoox7**: Lebkuchilla (M) |
+| 11:01 | **bermido80**: Pet Handler Pro Certificate | **Youtube_kuyang**: Ride-A-Pet Potion ×2 |
+| 11:01 | **yhg7gt779t**: Ride-A-Pet Potion | **Vixen9101**: Kiwi Kiwi ×3 |
+| 11:01 | **samesame1279**: Cow (FR), Goose (R) | **3undy**: Polar Bear (MFR), Harp Seal (MFR), Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 11:01 | **Vika106000**: Sugar Glider (FR), Elephant (R) | **zyl0ttie_0rr**: Mini Pig (FR) |
+| 11:01 | **lynvela**: Strawberry Shortcake Bat Dragon (MFR), Fairy Bat Dragon (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3, Frosty Glow Mega Neon Paint | **RyukkHolder**: Chocolate Chip Bat Dragon (MFR) |
+| 11:01 | **veloterw**: Kangaroo (R) | **s4evxyz**: Ride-A-Pet Potion ×18 |
+| 11:01 | **grijfe8r**: Lebkuchilla | **yy12yy09**: Ride-A-Pet Potion |
+| 11:01 | **Min_gu2011**: Bloodhound (M) | **Tase4ka_Taya**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 11:01 | **Shk0tt**: Cabbit, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **SkaterPlayzQueen2016**: Goose |
+| 11:01 | **ddggdjdjy**: Sugar Glider (FR) | **mesfii45**: Strawberry Shortcake Bat Dragon (FR) |
+| 11:01 | **xwavtt**: Ghost Bunny, S'mores Raccoon, Candy Cane Snail, Ram, Slime, Great Pyrenees, Snowball Pet | **torivfr**: Brown Bear, Lamb (FR), Clover Cow, Therapy Dog, Moonlight Moth |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
