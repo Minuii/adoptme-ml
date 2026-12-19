@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 00:06 UTC by the scrape workflow._
+_Updated 2026-12-19 00:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 00:06 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 49,177 | 2026-12-19T00:06 |
-| elve | 39 | 54,548 | 2026-12-19T00:06 |
+| amvgg | 39 | 49,425 | 2026-12-19T00:15 |
+| elve | 39 | 54,581 | 2026-12-19T00:16 |
 
-## AMVGG completed trades: 185,010 total
+## AMVGG completed trades: 185,043 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 65 |
+| 2026-12-19 | 98 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 00:06 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:06 | **Emmymixx**: Goose, Cabbit (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **divine_11xx**: Giant Panda (FR) |
-| 00:06 | **Cleonel017**: Candicorn (R) | **isabelhwy26**: Jester Dragon (NFR) |
-| 00:06 | **Tayla_rf22**: Shark Puppy (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **gamingwithfika2019**: Albino Monkey (R) |
-| 00:06 | **MrToy40**: Parrot (FR), Arctic Reindeer (NFR), 2022 Birthday Party Horn, Golden Lettuce | **cuthbertbean**: Frost Dragon (FR) |
-| 00:06 | **kakaxx20220**: Unicorn Backpack | **maddy_maee08**: Spring Bunny Hood |
-| 00:06 | **marketkaaa_11**: Chihuahua ×7 | **slyfox_goyjsk123459**: Scarebear, Slug (R) |
-| 00:06 | **Alisenok010**: Pig (R), Pet Handler Pro Certificate ×6, Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **Diec19Nuevec**: Cow (FR) |
-| 00:06 | **Jesimae_Bi**: Red Sand Dollar (MFR), Burger Bear, Panda, Royal Palace Spaniel (R), Nautilus (R), Koala | **robloxye211**: Goldhorn (MFR) |
-| 00:06 | **antuco_tuco909**: Queen Bee Slippers, Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×3 | **XiaoFaye1433**: Cryptid (FR) |
-| 00:06 | **AsianIceCold**: Frost Dragon | **Isabellalinto9610**: Frost Dragon (FR) |
-| 00:06 | **djwestie**: 2022 Birthday Party Hat ×2, 2022 Birthday Party Horn ×2, 2022 Birthday Cake ×2, Rain Cloud Hat, 2022 Birthday Confetti Cannon, Tiny Wings, Ice Cream Cone Hat ×2 | **Broncurrydurant1234**: Border Collie (MFR) |
-| 00:06 | **Cedar43094**: Ezo Flying Squirrel (M) ×2 | **cha1nk1ss**: Llama (FR) |
-| 00:06 | **jaja1234opp3**: Zombie Buffalo (FR), Jester Dragon | **Alisa_cool2005**: Frostbite Bear |
-| 00:06 | **ReadyWest**: Haetyphoon (FR) | **Ub40ne**: Ride-A-Pet Potion ×3 |
-| 00:06 | **thomasgrey_348**: Puffer Fish | **xmarlarx**: Snowy Fox |
+| 00:15 | **OceanWxves0_0**: Mule (MFR) | **wIshmayq**: French Bulldog (MFR), Momma Moose (M), Shooting Star Board |
+| 00:15 | **piercedscorpion**: Rain Cloud Hat | **reysabrita**: Cozy Cabin |
+| 00:15 | **farm2266**: Zombie Wolf | **sokyincito**: Ghost Bunny |
+| 00:15 | **8qgdiw9**: Solaris | **piggyking1234567sis**: Lebkuchilla ×2 |
+| 00:15 | **archivebni**: Tilcayo, Velocirooster (N), Velocirooster, Pet Handler Pro Certificate | **daikariw**: Coconut Friend (MR), Arctic Fox, Cow Calf (M) |
+| 00:15 | **Xxsunflower_watherxX**: Fly-A-Pet Potion ×3 | **Luz_inuzuka**: Copycat (R) |
+| 00:15 | **KAKOiTO_KB**: Snowy Fox, Snowy Walrus (N), Snowy Walrus ×2, Snowy Bear ×4 | **PixiePawsTrade**: Ride-A-Pet Potion |
+| 00:15 | **Enjin0209**: Candicorn (FR) | **Vavixxx01p**: Fly-A-Pet Potion ×9 |
+| 00:15 | **yeetimaheadout7**: Goose (NFR), Turtle (NFR), Turtle (FR), Candicorn (NFR), Peppermint Penguin (NR) | **Kristi111l**: Goose (MFR), Fly-A-Pet Potion |
+| 00:15 | **rat_ALIs**: Ride-A-Pet Potion ×2 | **Yumi_Rose8**: Pet Handler Pro Certificate |
+| 00:15 | **036daylan**: Ride-A-Pet Potion | **camiilita_7w7**: Sushi Penguin |
+| 00:15 | **Elmasinsano_392**: Red Panda ×6, Royal Palace Spaniel ×2, Scarlet Butterfly, Giant Black Scarab, Seagull, Snowy Mammoth | **itsvaleriaotz**: Fly-A-Pet Potion |
+| 00:15 | **Clarissiehello**: Skelicorn ×2, Purrowl ×2, Golden Griffin ×2, Golden Unicorn, Three Blind Mice, Dragonfly, Stray Cat Dragon, Reindeer Dragon | **Yazzyboba**: Ride-A-Pet Potion |
+| 00:15 | **medcive**: Cow (NFR), Kangaroo (NFR), Pig (R), Strawberry Hatchlings | **piercedscorpion**: Dalmatian (NFR) |
+| 00:15 | **Scarybigbearr**: Ice Golem (MFR) | **Eddensss**: Gaelic Fae (MFR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
