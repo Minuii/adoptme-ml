@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 15:16 UTC by the scrape workflow._
+_Updated 2026-12-19 15:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 15:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 82,253 | 2026-12-19T15:15 |
-| elve | 39 | 91,304 | 2026-12-19T15:16 |
+| amvgg | 39 | 82,630 | 2026-12-19T15:26 |
+| elve | 39 | 91,856 | 2026-12-19T15:25 |
 
-## AMVGG completed trades: 188,516 total
+## AMVGG completed trades: 188,548 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 3,571 |
+| 2026-12-19 | 3,603 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 15:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:15 | **adoptrade12**: Many Mackerel ×2, Christmas Pudding Pup ×8 | **waifaii0**: Cow (FR) |
-| 15:15 | **bigstar19902**: Ezo Flying Squirrel ×14 | **zmwkqbp**: Ride-A-Pet Potion |
-| 15:15 | **Alisenok010**: Ride-A-Pet Potion ×2 | **vamp_0572**: Hooray ×9 |
-| 15:15 | **Pretzel_Queen13**: Ride-A-Pet Potion | **revenant0_o**: Pirate Ship House |
-| 15:15 | **xxvrainn**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2, Snowy Bear ×4, Snowy Walrus | **aestethic_boba12**: Sea Slug |
-| 15:15 | **Soloa_356**: Parakeet (N) | **Miss_Telegram1**: Fairytale Egg ×4 |
-| 15:15 | **8qgdiw9**: Reindeer Dragon ×10 | **niksvarova**: Ride-A-Pet Potion |
-| 15:15 | **SavageLegendUwU**: Cryptid (NFR), Silverback Gorilla (MFR), Mochi Meow (M) | **Leck_aia181**: Goose (MFR) |
-| 15:15 | **purpleguy_366**: Chocolate Chip Bat Dragon (R) | **popop5523RC**: Munchkin Cat (NR), Irish Setter (M) |
-| 15:15 | **Svdanurrr**: Parrot (NFR), Hedgehog (MFR), Dalmatian (FR) ×3, Dalmatian, Goat (MFR), Flamingo (FR), Chocolate Dutch Guinea Pig (M), Siamese Cat (R), Fly-A-Pet Potion ×2 | **Shadx_1553**: Owl (MFR) |
-| 15:15 | **Milashka_sasha9**: Goat (FR), Lion Cub (R), Groundhog, Ride-A-Pet Potion ×3 | **leafgirl_2579**: Candyfloss Chick (R) |
-| 15:15 | **atweakk**: Balloon Unicorn (FR), Chocolate Chip Bat Dragon (FR), Shark Puppy, Munchkin Cat, Hare, Chocolate Dutch Guinea Pig, Ride-A-Pet Potion ×2, Ice Wolf | **isabella68078**: Owl (FR) |
-| 15:15 | **stoqnhr**: Fly-A-Pet Potion, Spring Bunny Hood, 2022 Birthday 5 Badge | **GabbrietteBechteI**: Chocolate Dutch Guinea Pig (N) |
-| 15:15 | **Moonlightxkate**: Goose (FR) ×2, Parrot (FR), Kangaroo | **Cheks80**: Frost Dragon (FR) |
-| 15:15 | **Br00klynLightFlash**: Candyfloss Chick (R) | **Saha22856897**: Fly-A-Pet Potion ×12 |
+| 15:21 | **dtOvsq**: Grave Owl, Love Bird, Pain au Chat, Chihuahua, Fanghorn Tortoise | **00z_u**: Ride-A-Pet Potion |
+| 15:21 | **nastushka_dn**: Spring Bunny Hood, Unicorn (NR), Cotton Candy Hat | **PUMPSPOOKYMONTH4**: Strawberry Hatchlings |
+| 15:21 | **sweetlittlegf**: Ride-A-Pet Potion | **LeenHF02**: Bat Wings, Yellow Designer Backpack |
+| 15:21 | **Special_Foxi**: Ride-A-Pet Potion | **muniradypa**: Reindeer Dragon ×12 |
+| 15:21 | **TrvstedEmX**: Chihuahua ×10 | **ClarinetaBombardina**: Fly-A-Pet Potion |
+| 15:21 | **vincecarlthe1**: Turtle (FR) | **4mihka24**: Fly-A-Pet Potion ×14 |
+| 15:21 | **Scphiaaxbxdcr**: Mr. Whiskerpips (MFR) | **foramvggonlyy**: Cow Calf (MFR) |
+| 15:21 | **4mihka24**: Goose (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **gwskcn**: Siamese Cat ×2 |
+| 15:21 | **foramvggonlyy**: Great Pyrenees (MFR) | **xluvr3nYT**: Winged Horse (MFR) |
+| 15:21 | **SECRET_AGENT5054**: Munchkin Cat (FR), Strawberry Hatchlings (R), Frost Fury (FR), Brown Bear, Pancake Stack, Pet Handler Pro Certificate, Flaming Fox, Leopard Shark, Ride-A-Pet Potion ×7, Peahen, Solaris Animated Sticker, Abyssinian Cat (M) | **IXaviq**: Strawberry Shortcake Bat Dragon (FR) |
+| 15:21 | **Ilovedarya35**: Goose (R), Snowy Cookie ×3 | **flower_raisa7**: Pig (FR), Peppermint Penguin (R) |
+| 15:21 | **wskdaks**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion | **shheylum**: Frost Fury (NFR), Red Squirrel (MFR), Pig (FR) |
+| 15:21 | **ArcticBlue276**: Burger Bear | **startwins1234567**: Unicorn |
+| 15:21 | **ClaireyEggs23**: Reindeer Dragon ×18 | **larrvqx**: Fly-A-Pet Potion |
+| 15:21 | **DracarysFavDaenarys**: Giant Panda (FR) ×2 | **thankosbigbang**: Cryptid (NFR), Glormy Leo (MFR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
