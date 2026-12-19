@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 09:31 UTC by the scrape workflow._
+_Updated 2026-12-19 09:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 09:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 69,485 | 2026-12-19T09:31 |
-| elve | 39 | 76,848 | 2026-12-19T09:31 |
+| amvgg | 39 | 69,871 | 2026-12-19T09:40 |
+| elve | 39 | 77,455 | 2026-12-19T09:40 |
 
-## AMVGG completed trades: 186,957 total
+## AMVGG completed trades: 186,993 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 2,012 |
+| 2026-12-19 | 2,048 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 09:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:31 | **Guizlen_xD**: Retired Egg, Cracked Egg | **hxrmonyskies_xx2**: Pomeranian |
-| 09:31 | **vhbfhyb**: Hedgehog (FR), Arctic Fox (R), Pig (R), Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **Biianncuuu**: Cryptid (FR) |
-| 09:31 | **mehmetrex41**: Tiny Wings | **Deamh_1**: Tortoiseshell Guinea Pig (FR), Royal Palace Spaniel (R) |
-| 09:31 | **k_pop0114**: Velocirooster | **Demjoiko7654**: Ride-A-Pet Potion |
-| 09:31 | **skylars_righttoe**: Maine Coon (N), Angus Calf (N) | **shimeiku**: Ride-A-Pet Potion |
-| 09:31 | **1LYELLAAXO**: Ride-A-Pet Potion ×10 | **minu_0YT**: Arctic Fox (FR) |
-| 09:25 | **Renn112218**: Ginger Cat (R) | **Akame_mrr**: Snow Globe Box ×5 |
-| 09:25 | **Plsunbamdistractdt2**: Golden Griffin ×4, Golden Unicorn ×3, Golden Dragon ×3, Dragonfly ×2 | **wssiwq**: Ride-A-Pet Potion |
-| 09:25 | **cxar_25**: Siamese Cat (R), Pet Handler Pro Certificate | **startingover1129**: Turtle (FR) |
-| 09:25 | **stella_1bym**: Mini Pig (NFR) | **cutesyyxharleyss**: Red Dutch Guinea Pig (MFR), French Bulldog (MR), Chihuahua (MFR), Angus Bull (MR), Reindeer Dragon (MFR), Snowball Pug (M), Officer Gibbon (MR), Fly-A-Pet Potion, Longhorn Cow (MFR) |
-| 09:25 | **RobloxianGiaLinh**: Dragon (N), Electric Hornet (N), Rubber Ducky (N) | **jxzhsxhp**: Ride-A-Pet Potion |
-| 09:25 | **HappyBrenda44**: Crocodile (MFR) | **TYSXHD0**: Strawberry Shortcake Bat Dragon (FR), Fairy Bat Dragon (NFR), Dango Penguins (MFR), Fly-A-Pet Potion, Harp Seal, Zombie Buffalo, Eggnog Dog (N) |
-| 09:25 | **L3mon_Pl4ys**: Owl (FR), Retired Egg | **puIs9r**: Crow (FR), Mermicorn (FR), Corn Doggo (N), Fly-A-Pet Potion ×9 |
-| 09:25 | **wendy_fav**: Kangaroo (FR), Kangaroo (R) | **xemerees**: Cabbit (R) |
-| 09:25 | **Jilliantbh**: Cabbit (MFR), Ride-A-Pet Potion | **LinaIstMegaSuper**: Crow (FR), Balloon Unicorn (FR), Siamese Cat ×2, 2022 Birthday Party Hat, Dango Penguins (N) |
+| 09:41 | **taburetkablo**: Dragonfruit Fox (NR) | **SunshineGurl_Yas**: Spring Bunny Hood, Fly-A-Pet Potion |
+| 09:41 | **ac5npi**: Kitty Bat (NR) | **sonya_hello1230**: Ride-A-Pet Potion ×2, Shih Tzu (M) |
+| 09:41 | **Masyka2009**: Cabbit, Chocolate Dutch Guinea Pig | **Hc_pink**: Cabbit (FR) |
+| 09:41 | **Starxoxtt2**: Fresh Seafoam Mega Neon Paint | **VGLM05**: Ride-A-Pet Potion |
+| 09:41 | **MiA1285r2**: Bobageist (N), Bubblegeist, Thunderfisher (N), Throwback Egg | **MatchaL0veer**: Snowy Walrus ×8 |
+| 09:41 | **mogpups**: Snowy Fox ×3 | **LIFE_XD514**: Fly-A-Pet Potion |
+| 09:41 | **Jessicca961**: Arctic Fox | **Dede_7dede**: Cake Friend (M) |
+| 09:41 | **baim_mm298**: Haetyphoon, Water Opossum (N), Snowy Cookie | **imcool123pro**: Glider |
+| 09:41 | **beaaarr2**: Lion Cub (FR) | **Dede_7dede**: Chipmunk (MR) |
+| 09:41 | **Mar3ah7**: Arctic Dusk Dragon (N) | **Baconkingonlyx_x2**: Strawberry Hatchlings, Ezo Flying Squirrel (M) |
+| 09:41 | **grijfe8r**: Goose (FR), Candicorn, Pig (FR) | **AKI10PLAY**: Hedgehog (FR) |
+| 09:41 | **kylebarcebas1**: Ride-A-Pet Potion | **X_xSpinfly**: Reindeer Dragon ×10 |
+| 09:41 | **CAXAPOKmrgx**: Lion Cub (NR) | **morze68**: Goat (NR), Purple Heart Glasses, Gingerbread Hare |
+| 09:41 | **fewfwqsdv**: Royal Capuchin Monkey (R) | **Yumi_Rose8**: Ride-A-Pet Potion |
+| 09:36 | **wraithstorm2010yt**: Frost Fury (R), Cake Friend, Hamster (R) | **rossstik576**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
