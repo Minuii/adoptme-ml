@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 23:26 UTC by the scrape workflow._
+_Updated 2026-12-19 23:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 23:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 100,689 | 2026-12-19T23:25 |
-| elve | 39 | 112,970 | 2026-12-19T23:25 |
+| amvgg | 39 | 100,844 | 2026-12-19T23:30 |
+| elve | 39 | 113,003 | 2026-12-19T23:31 |
 
-## AMVGG completed trades: 191,187 total
+## AMVGG completed trades: 191,202 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 6,242 |
+| 2026-12-19 | 6,257 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 23:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:26 | **rositaflf**: Mini Pig (FR) | **SM4YBE**: Queen Bee (MFR), Yeti (MFR) |
-| 23:26 | **milesm1les**: Ride-A-Pet Potion | **wonhotimes**: Crystal Egg ×18 |
-| 23:26 | **Arsen92346**: Parrot | **SuperNova_Rising**: Parrot (FR) |
-| 23:26 | **nekopawwra**: Unicorn (NFR) | **best_shinichironista**: Groundhog (FR) |
-| 23:26 | **hukiss_i**: Arctic Fox | **TradewithSR**: Gemstone Egg ×18 |
-| 23:26 | **Dede_7dede**: Peppermint Penguin (FR), Ranger Beaver (M), Christmas Pudding Pup, Latte Kitsune, Pink Cat Ear Headphones, S'mores Raccoon (N) | **Deamh_1**: Goose (FR) |
-| 23:26 | **luvhariiz**: Ride-A-Pet Potion ×6, Dango Penguins | **Noob_saber000**: Santa Hat |
-| 23:26 | **GENBENTLY**: Cabbit (FR) | **mateomylove0**: Flamingo (FR), Pig (FR), Ram (NFR), Blue Cat Ear Headphones |
-| 23:26 | **M1n3_4everrrr**: Ride-A-Pet Potion ×5 | **Jemmajustslayy**: Love Bird (M), Winter Fawn (N) |
-| 23:26 | **AmvggPi0n41K**: Werewolf (R), Glacier Kitsune (N), Tortoiseshell Guinea Pig, Frostbite Bear, Albino Gorilla (NR), Happy Duckling (M), Ride-A-Pet Potion | **lilbugnumber1**: Fairy Bat Dragon (NFR) |
-| 23:26 | **Hewi2491**: Ice Cream Hermit Crab | **blushiibuns**: Fly-A-Pet Potion |
-| 23:26 | **cmikyn**: Gemstone Egg | **Kenz_2416**: Granny Wolf (N) ×4 |
-| 23:26 | **himan3436**: Ride-A-Pet Potion ×6 | **goId_ie**: Lebkuchilla ×6 |
-| 23:26 | **markonthepoopee**: Jester Dragon (MFR) | **Sophshimmershine**: Cryptid (FR) |
-| 23:26 | **0BV1OUSLYCASP1XO**: Cryptid (NFR), 2022 Birthday Party Hat, Peppermint Penguin (FR) | **Aftonsparvsarec00l**: Frost Dragon (FR) |
+| 23:30 | **Yumi_fofis8272**: Border Collie (R) | **cutiepieloly12**: Tiny Wings, Spring Bunny Hood |
+| 23:30 | **Baldyellowwoman**: Peppermint Penguin (MFR) | **mediocrebaddiese**: Frost Dragon (FR), Goose (FR), Turtle (FR) |
+| 23:30 | **karagolgeTR10**: Evil Unicorn (FR), Turtle (R), Albino Monkey (R), Lion, Strawberry Hatchlings, Snow Owl (NFR) | **Sankup928**: Parrot (FR) |
+| 23:30 | **Captainamerica5097**: Parrot (FR), Kangaroo (FR), Kangaroo (R), Cerberus (FR), Amethyst Skies Mega Neon Paint, Crystal Egg ×4, Cattuccino (N) | **Sankup928**: Owl (FR) |
+| 23:30 | **Lisalove_398**: Skeleton Winged Glider | **ZAYZAY66Y1**: Pet Handler Pro Certificate |
+| 23:30 | **BonieeUwUJxHv**: Glormy Leo (MFR) | **bypalmas**: Happy Clam (MFR), Giant Black Scarab (MR) |
+| 23:30 | **HahaTigrica**: Dango Penguins, Ice Cream Heels | **heladitoooUnU**: Fly-A-Pet Potion |
+| 23:30 | **Sevenishka_173**: Ride-A-Pet Potion ×6, Fly-A-Pet Potion ×4 | **disti1400**: Crocodile (R) |
+| 23:30 | **dollynpinky**: Velocirooster (MFR), Ride-A-Pet Potion | **Rarajajarara**: Cabbit (FR) |
+| 23:30 | **Diamondpros1234**: Cow (FR) ×6, Peppermint Penguin (FR) | **kawaiicathold**: Candyfloss Chick (MFR) |
+| 23:30 | **nmiixchangeup**: Owl (FR), Tri-horned Treehopper (MFR), Frost Phoenix (MFR), Naughty Mistletroll (MFR) | **Rarajajarara**: Cabbit (MFR) |
+| 23:30 | **azucar4574l**: Ride-A-Pet Potion ×14, Fly-A-Pet Potion, Snowy Bear (N) | **5kHxll**: Candicorn |
+| 23:30 | **qwqwwqwqwe**: Ride-A-Pet Potion, Snowshoe Hare (N), Puptune, White Choccybunny | **farkilig**: Fly-A-Pet Potion |
+| 23:30 | **90andproud**: Snowshoe Hare (M) | **jus4trading**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 23:30 | **Kvvaczucha**: Silly Duck (MFR), Pet Handler Pro Certificate | **Amthequeentfv**: Tiny Wings, Unicorn Horn |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
