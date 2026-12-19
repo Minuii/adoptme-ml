@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 14:40 UTC by the scrape workflow._
+_Updated 2026-12-19 14:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 14:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 80,964 | 2026-12-19T14:40 |
-| elve | 39 | 89,888 | 2026-12-19T14:40 |
+| amvgg | 39 | 81,139 | 2026-12-19T14:45 |
+| elve | 39 | 89,949 | 2026-12-19T14:46 |
 
-## AMVGG completed trades: 188,295 total
+## AMVGG completed trades: 188,329 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 3,350 |
+| 2026-12-19 | 3,384 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 14:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:40 | **Baki_bns8**: Reindeer Dragon ×13 | **Bibisiwan**: Ride-A-Pet Potion |
-| 14:40 | **X_xSpinfly**: Reindeer Dragon ×11, Ms. Muffet ×7 | **hi_baby284**: Ride-A-Pet Potion |
-| 14:40 | **chipsyZdupy183**: Cotton Candy Hat, Dumpling Friend Hat | **escupirv**: Banana Hat |
-| 14:40 | **viv0vi0**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×3, Hippogriff (N), Ghost Dog (N) | **aeiiqxo**: Mini Pig (FR) |
-| 14:40 | **lo0vyyu**: Crystal Egg ×18 | **Astral_Knight3**: Ride-A-Pet Potion |
-| 14:40 | **rare26500**: Blue Boohoo Mega Neon Paint | **gabdoptme**: Ride-A-Pet Potion |
-| 14:40 | **bermido80**: Pet Handler Pro Certificate | **Olive4ubaba**: Ride-A-Pet Potion ×2 |
-| 14:40 | **Amiti63920**: Reindeer Dragon ×12 | **itzGalaxystarplayzYT**: Ride-A-Pet Potion |
-| 14:40 | **gabdoptme**: Ride-A-Pet Potion | **mrmolletes528**: Blue Boohoo Mega Neon Paint |
-| 14:40 | **sightcanbehere**: Reindeer Dragon ×9, Glyptodon Ducky | **love_mee2382**: Ride-A-Pet Potion |
-| 14:40 | **ddggdjdjy**: Glormy Dolphin (M) | **Dima_sosca**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 14:40 | **SilaEnte**: Border Collie (FR), Pink Cat (FR) | **KinaToons**: Chicken (MFR) |
-| 14:40 | **dtOvsq**: Giant Blue Scarab, Pain au Chat, Chihuahua, Hooray | **santaqatita**: Ride-A-Pet Potion |
-| 14:40 | **1Niosha2**: Unicorn (R), Sneak Weasel (N), Purrowl, Snowy Bear ×4, Red Panda (N) | **abcdfree22**: Unicorn (FR) |
-| 14:40 | **cya_adoptmechallange**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **YTKA_StrayKids**: Sakura Spirit (FR) |
+| 14:45 | **AD0RBSMARI**: Black Springer Spaniel (MR), Hummingbird, Ginger Cat (N), Black-Footed Ferret (N), Badger (N), Merry Mistletroll | **Wildflower_461**: S'mores Raccoon (MFR) |
+| 14:45 | **laylaxox6789**: Alley Cat (NR) | **123fffghl**: Munchkin Cat (R) |
+| 14:45 | **Emidance14**: Ride-A-Pet Potion, Frostbite Bear and Cub Animated Sticker, Winter Deer Family Sticker | **Sandy18rgdd**: Flaming Fox |
+| 14:45 | **escupirv**: Santa Hat, Ride-A-Pet Potion ×3 | **cannotaffordme**: Spring Bunny Hood ×2 |
+| 14:45 | **wivvyxly**: Ezo Flying Squirrel (N) ×3 | **karrinras**: Pom Pom Lemming (M) |
+| 14:45 | **im_faith2200**: Glormy Leo (MR) | **cfe4j**: Meerkat (N), Goose (FR), Ride-A-Pet Potion ×3 |
+| 14:45 | **bigstar19902**: Snowy Fox ×2 | **sweetlittlegf**: Ride-A-Pet Potion |
+| 14:45 | **0qiuxz**: Strawberry Hatchlings | **Lun_lynca**: Fallow Deer, Alley Cat, Tuxedo Cat |
+| 14:45 | **sofa_26026**: Samoyed (N), Stray Cat Dragon (N), Squid | **Althafnnsaa**: Lebkuchilla |
+| 14:45 | **robocapter123**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **KETwowowowo**: Biodome Home |
+| 14:45 | **Traderieeeeeeeee1**: Unicorn Horn | **magic_shop134043**: 2022 Birthday Cupcake Shoes |
+| 14:45 | **ribbonnuusama**: Snowy Walrus (M) | **Angel816288**: Fly-A-Pet Potion |
+| 14:45 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **Dy1an9898**: Ride-A-Pet Potion |
+| 14:45 | **Yamajyjopyvazelinov1**: Snowy Walrus ×7, Snowy Bear ×5 | **RobloxIsLif3z**: Ride-A-Pet Potion |
+| 14:45 | **1fruitsicaIs**: Frost Fury (FR) ×2 | **cya_adoptmechallange**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
