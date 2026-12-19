@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 09:11 UTC by the scrape workflow._
+_Updated 2026-12-19 09:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 09:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 68,784 | 2026-12-19T09:11 |
-| elve | 39 | 76,243 | 2026-12-19T09:10 |
+| amvgg | 39 | 68,958 | 2026-12-19T09:15 |
+| elve | 39 | 76,297 | 2026-12-19T09:16 |
 
-## AMVGG completed trades: 186,883 total
+## AMVGG completed trades: 186,908 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 1,938 |
+| 2026-12-19 | 1,963 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 09:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:11 | **Zeyndhan**: Ride-A-Pet Potion | **Kq_vc**: Snowy Fox |
-| 09:11 | **meowqeeeks**: Unicorn (NFR) | **Dianatorgoo**: French Bulldog (NR) |
-| 09:11 | **dulzvra**: Alley Cat | **juninruindade_pur4**: Latte Kitsune |
-| 09:11 | **Renn112218**: Toucan (FR) | **Akame_mrr**: Snow Globe Box ×9 |
-| 09:11 | **brokoly112**: Ride-A-Pet Potion, Cabbit (R) | **addmysecondaccount**: Alpaca (R) |
-| 09:06 | **meller_salltt**: Ride-A-Pet Potion ×2 | **sawalevchenko**: Lebkuchilla ×2 |
-| 09:06 | **Not_salam1**: Lebkuchilla | **Demjoiko7654**: Ride-A-Pet Potion |
-| 09:06 | **Sunshine_Alicekam**: Jellyfish (MFR) | **missy_Artz**: Ring-Tailed Lemur (MFR), Goose (FR), Ride-A-Pet Potion |
-| 09:06 | **ch3yluvsdj**: Strawberry Shortcake Bat Dragon (NFR), Arctic Reindeer (NFR), Candicorn | **uandmeforever8**: Owl (FR) |
-| 09:06 | **Zlota_Sofa**: Lion (FR), Bush Elephant (R), Arctic Fox, Crocodile (FR), Kangaroo (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Black Springer Spaniel (M) | **Anabellasilva2**: Sugar Glider (NFR) |
-| 09:06 | **stop_runik**: Frost Dragon (FR) ×2, Ride-A-Pet Potion, Pet Handler Pro Certificate | **SmallestMascot**: Shadow Dragon (FR) |
-| 09:06 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **kuromi_8181**: Ride-A-Pet Potion |
-| 09:06 | **Amvggacc0**: Chef Gorilla (MFR), Red Squirrel (MFR) | **Ingamay**: Ice Wolf (MFR) |
-| 09:06 | **awsrrex**: Mini Pig, Mini Pig (FR), Turtle (FR), Ride-A-Pet Potion ×2 | **adriel_24k**: Goose (FR), Cow (FR), Goose (R), Fly-A-Pet Potion |
-| 09:06 | **Free_13540**: Lebkuchilla | **MetaWin_cel**: Ride-A-Pet Potion |
+| 09:15 | **vincecarlthe1**: Arctic Fox | **Dede_7dede**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
+| 09:15 | **Materi_teresa**: Fly-A-Pet Potion | **X_xSpinfly**: Reindeer Dragon ×18 |
+| 09:15 | **ItzSlima**: Snowy Walrus ×15, Snowy Bear ×3 | **Materi_teresa**: Ride-A-Pet Potion |
+| 09:15 | **RANDYRENO_ALT**: Fly-A-Pet Potion, Pet Handler Pro Certificate, Burger Bear | **ariana205098**: Glacier Kitsune (FR) |
+| 09:15 | **X_xSpinfly**: Reindeer Dragon ×11 | **Polic70111**: Ride-A-Pet Potion |
+| 09:15 | **C0PHYAK**: Ride-A-Pet Potion, Dragon, Starfish ×4, Toucan ×4 | **starpetsgg498**: Winged Horse (FR) |
+| 09:15 | **as_ishere**: Mini Pig (R), Frostbite Bear and Cub Animated Sticker | **qw_0ex8**: Mini Pig, Ride-A-Pet Potion |
+| 09:15 | **Gavrysha_2011**: Butter Knife, White Chef Hat | **dessertsanddrinks**: Ride-A-Pet Potion |
+| 09:15 | **RANDYRENO_ALT**: Ride-A-Pet Potion, Christmas Pudding Pup, Snow Monkey | **Notkittychannelplayz**: Many Mackerel |
+| 09:15 | **alt_acc0unt571**: Respectful Mustache | **vibinqq_cloudz**: Ride-A-Pet Potion |
+| 09:15 | **mika_cz234**: Elf Hat, Snow Monkey, Flaming Fox, Lava Wolf, Lamb, Chocolate Dutch Guinea Pig | **Marvel_istheb3st**: Ice Cream Hermit Crab (NR) |
+| 09:15 | **poly0950**: Ride-A-Pet Potion, Fly-A-Pet Potion ×2 | **xemerees**: Aussie Egg |
+| 09:15 | **Miqaima_3**: Strawberry Shortcake Bat Dragon (FR), Skelicorn (MFR) | **cms_6295**: Cabbit (FR) |
+| 09:15 | **Nika_chu574**: Spring Bunny Hood, Ice Cream Cone Hat | **Loikin_Vika029**: Strawberry Hatchlings (FR) |
+| 09:15 | **ll_llllpn**: Cotton Candy Stand, Sushi Penguin | **Katya_1922**: Lebkuchilla |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
