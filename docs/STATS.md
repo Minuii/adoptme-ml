@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 21:41 UTC by the scrape workflow._
+_Updated 2026-12-19 21:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 21:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 96,904 | 2026-12-19T21:40 |
-| elve | 39 | 108,273 | 2026-12-19T21:40 |
+| amvgg | 39 | 97,091 | 2026-12-19T21:45 |
+| elve | 39 | 108,326 | 2026-12-19T21:46 |
 
-## AMVGG completed trades: 190,686 total
+## AMVGG completed trades: 190,730 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 5,741 |
+| 2026-12-19 | 5,785 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 21:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:40 | **byrmalda5269**: Strawberry Hatchlings ×5 | **LalayS2z**: Cabbit (FR) |
-| 21:40 | **lildaminii**: Kangaroo (FR) | **EggPalAndFriends**: Lebkuchilla ×18 |
-| 21:40 | **chilylover13**: Lebkuchilla ×2 | **adoptmeproplayer89**: Llama |
-| 21:40 | **axvxca**: Balloon Unicorn (FR), Aussie Egg, Alley Cat, Ride-A-Pet Potion ×2, Chicken (R) | **rubyluisa25**: Giant Panda (FR) |
-| 21:40 | **WhiteJackk4**: Turtle (NFR) | **pepidtu**: Bloodhound (M) ×18 |
-| 21:40 | **starsapphirxe**: Reindeer Dragon ×10 | **melynagamer3**: Ride-A-Pet Potion |
-| 21:40 | **Hello_kitty122097**: Ancient Dragon (NFR) | **1luvsz1**: Unicorn (R) |
-| 21:40 | **LUCATRY12343**: Dango Penguins | **Lizak109**: Fly-A-Pet Potion |
-| 21:40 | **dezdemoon**: Ride-A-Pet Potion ×2, Golden Penguin (R) | **sonya_skvirtikk**: Dire Wolf (MR) |
-| 21:40 | **Grifindor067**: Cryptid (FR), Fly-A-Pet Potion | **awwaay1**: Evil Unicorn (R) |
-| 21:40 | **shiro_chr**: Bready Necklace, Strawberry Shortcake Bow | **l_nUvUn**: Mexican Wolf (MR) |
-| 21:40 | **IloveBramStoker**: Ice Cream Cone Hat | **MissBunny2311**: Fallow Deer (FR) |
-| 21:40 | **karamelka486**: Shark Puppy (N), Ride-A-Pet Potion ×2 | **bunnilini**: Chocolate Dutch Guinea Pig (MR), Strawberry Penguin (R), Zombie Chick (N), Pet Handler Pro Certificate, Fly-A-Pet Potion |
-| 21:40 | **Katana20713**: Rose Dragon (MFR), Frost Phoenix (MFR) | **xXPurpleWingXx**: Strawberry Shortcake Bat Dragon (NFR) |
-| 21:40 | **iaMatthieu1**: Candyfloss Chick (R) | **Tiktak839**: Unicorn Horn |
+| 21:45 | **megaicyporcupine**: Goose (MFR), Arctic Reindeer (MFR), Cryptid (MFR), Hedgehog (MFR) | **Mar56060**: Giant Panda (MFR) |
+| 21:45 | **cesarx_o**: Amami Rabbit, Easter Bunny (N) | **Poor_Kermit95**: Ride-A-Pet Potion |
+| 21:45 | **Cmetanka14ca**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×2, Christmas Pudding Pup (R) | **5kHxll**: Flamingo (FR) |
+| 21:45 | **lolcwittyyayy**: Candyfloss Chick (MFR) | **AMELIESFABXO**: Ring-Tailed Lemur (MFR), Copycat (MFR), Unicorn Horn, Puffer Fish (MFR), Sushi Penguin (MFR), S'mores Raccoon (MFR), Brown Springer Spaniel (MFR), Ranger Beaver (MFR) |
+| 21:45 | **aloechickejnugget**: Influencer Gibbon (R), Black Moon Bear (F) | **MiluiMaaa**: Lebkuchilla |
+| 21:45 | **marketkaaa_11**: Royal Egg ×2, Crimson Cape ×4 | **maddie_watermellon**: Crimson Cape (N) |
+| 21:45 | **anime_freaktehee**: Burning Bunny (M) | **NICKLEMEILLEUR3**: Groundhog, Burning Bunny, Ezo Flying Squirrel (M) |
+| 21:45 | **Navilolp**: Gemstone Egg ×2 | **XxTheServerAreLaging**: Ride-A-Pet Potion |
+| 21:45 | **1536_4**: Gemstone Egg ×2 | **XxTheServerAreLaging**: Ride-A-Pet Potion |
+| 21:45 | **Lem0n_org**: Cow (R), Lava Dragon (R), Latte Kitsune | **peweni136**: Strawberry Shortcake Bat Dragon (FR) |
+| 21:45 | **itzvlad_12**: Parrot (FR), Moose Calf (NR), Frostbite Bear (R), Castle Hermit Crab (M), Giant Anteater, Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4, Ezo Flying Squirrel (MR) | **CatalinaApple2**: Owl (FR) |
+| 21:45 | **margo_rinchik**: Strawberry Shortcake Bat Dragon (R), Ride-A-Pet Potion | **jose12345uwuxd**: Alpaca (R) |
+| 21:45 | **0MGMAGG1E**: Dragonfruit Fox | **puIs9r**: Chocolate Dutch Guinea Pig |
+| 21:45 | **Bruniepie**: African Wild Dog (R), African Wild Dog, Cow (FR) | **gavinmrgoon**: Rainbow Maker, Giant Panda (R), Goose (FR), Candicorn |
+| 21:45 | **KemmasRoblox**: Lebkuchilla ×4, Ride-A-Pet Potion | **tootbit**: Lebkuchilla (N) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
