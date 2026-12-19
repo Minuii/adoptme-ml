@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 06:01 UTC by the scrape workflow._
+_Updated 2026-12-19 06:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 06:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 62,186 | 2026-12-19T06:00 |
-| elve | 39 | 68,182 | 2026-12-19T06:01 |
+| amvgg | 39 | 62,548 | 2026-12-19T06:11 |
+| elve | 39 | 68,808 | 2026-12-19T06:10 |
 
-## AMVGG completed trades: 186,270 total
+## AMVGG completed trades: 186,297 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 1,325 |
+| 2026-12-19 | 1,352 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 06:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:00 | **strewberriboo**: Reindeer Dragon ×18 | **katiegril2**: Fly-A-Pet Potion |
-| 06:00 | **strewberriboo**: Reindeer Dragon ×12 | **katiegril2**: Ride-A-Pet Potion |
-| 06:00 | **TheRealSamySam**: Crystal Egg ×18 | **GabrielXx548**: Ride-A-Pet Potion |
-| 06:00 | **zzombigrI**: Toy Poodle | **katiegril2**: Starhopper |
-| 06:00 | **Jacob789977**: Ghost (MR) | **dkj_ssi**: Alley Cat |
-| 06:00 | **strqwb3rriies**: African Wild Dog (NFR), Chocolate Chip Bat Dragon (MFR), 2022 Birthday Party Horn, Great Pyrenees (MFR), Cake Friend (MFR) | **NathanPlayz83**: Cryptid (MFR) |
-| 06:00 | **strqwb3rriies**: Tilcayo (FR), Dragonfruit Fox (MFR) | **FlowerPower3033**: Strawberry Hatchlings (NFR) |
-| 06:00 | **Seroton1n_x**: Albino Bat (NFR) | **u_rwx1**: Lebkuchilla |
-| 06:00 | **Seroton1n_x**: Haetyphoon | **u_rwx1**: Lebkuchilla |
-| 06:00 | **wolfish53**: Snow Globe Box ×18 | **0n1yAlaina**: Ride-A-Pet Potion |
-| 06:00 | **white_trix**: Bunny Stroller | **Rose1616160**: Fly-A-Pet Potion |
-| 06:00 | **Lem0n_bae**: Arctic Reindeer (R), Sea Slug (NR) | **kittypoplolhaha**: Cryptid (R) |
-| 06:00 | **Lem0n_bae**: Amethyst Penguin (FR) | **kittypoplolhaha**: Cryptid (FR) |
-| 06:00 | **wskdaks**: Crow (NFR), Candyfloss Chick (NFR), Kangaroo (FR) | **s_coki**: Alpaca (FR), Goose (FR), Goose (R) ×2, Goose, Mini Pig (FR), Sugar Glider (FR), Sugar Glider, Cabbit (R), Cabbit (FR) |
-| 06:00 | **draike_tzu8262**: Snowy Walrus | **sockswithoutsandalz**: Retired Egg ×18 |
+| 06:11 | **minsun1313**: Crocodile (FR), Snowy Cookie ×2 | **cadybug08**: Moon Rabbit (MFR) |
+| 06:11 | **MashmallowKitt**: Pelican (R), Pelican, Lebkuchilla ×4 | **xyudrocher666**: Arctic Reindeer (FR) |
+| 06:11 | **YTKA_StrayKids**: Ride-A-Pet Potion ×13 | **akira_shinz**: Fly-A-Pet Potion ×7 |
+| 06:11 | **xHearts_Forevaax**: Hamster (MFR) | **kaylamicmi**: Choco Penguin (MR), Ride-A-Pet Potion |
+| 06:11 | **arshiapurva**: Siamese Cat (MR) | **yaso_gh2010**: Giant Panda (FR), Ride-A-Pet Potion |
+| 06:11 | **Samyrai_258**: Cute-A-Cabra (N), Sasquatch (N), Tanuki (N) | **Alicenotalicegamery**: Fly-A-Pet Potion |
+| 06:11 | **eelizaxo**: Ride-A-Pet Potion ×3 | **PandaLi0nMast3r**: Pink Cat Ear Headphones, Pink Heart Glasses |
+| 06:11 | **sjlulu83**: Evil Unicorn (FR), Fly-A-Pet Potion, Aestus (FR) | **Livxhze**: Cabbit (NR), Cat |
+| 06:11 | **tishpretty**: Snowy Cookie ×2, Snowy Walrus ×9 | **flufflypoofballpanda**: Ride-A-Pet Potion |
+| 06:11 | **myBestiVlad2380**: Ice Cream Cone Hat, Spring Bunny Feet, Phoenix (NFR), Ride-A-Pet Potion | **I_KermitDEATH**: Crocodile (R) |
+| 06:11 | **A1waysB0r3d**: Ice Cream Cone Hat | **lexiroblox3333**: Fly-A-Pet Potion ×3 |
+| 06:11 | **Cocos_co7**: Grim Dragon (FR) | **mochiloV7**: Fallow Deer, Fly-A-Pet Potion, Ride-A-Pet Potion ×2, King Bee (NFR), Golden Bone, Pupcake, Ice Moth Dragon |
+| 06:11 | **DragonxWCooki3mWWrai**: Snowy Cookie (N) | **cat_cheek158**: Ride-A-Pet Potion |
+| 06:11 | **sweetlyscar**: Chocolate Chip Bat Dragon (FR), Dragonfruit Fox, Gemstone Egg, Ocelot (M), Flower Power Duckling, Count Slothula, Irish Setter (N), Abyssinian Cat (N), Milk Choccybunny (M) | **Emma_playzls**: Dragonfruit Fox (MFR), Kitty Bat (MR) |
+| 06:11 | **wx8zqxx**: Turtle (FR), Pet Handler Pro Certificate ×3, Ride-A-Pet Potion | **sprawgold151**: Halo |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
