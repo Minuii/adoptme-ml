@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 03:40 UTC by the scrape workflow._
+_Updated 2026-12-19 03:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 03:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 57,172 | 2026-12-19T03:40 |
-| elve | 39 | 62,524 | 2026-12-19T03:40 |
+| amvgg | 39 | 57,372 | 2026-12-19T03:45 |
+| elve | 39 | 62,581 | 2026-12-19T03:46 |
 
-## AMVGG completed trades: 185,754 total
+## AMVGG completed trades: 185,757 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 809 |
+| 2026-12-19 | 812 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,6 +39,9 @@ _Updated 2026-12-19 03:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:45 | **Smile01wally**: Turtle (FR) | **Elwanizk**: Strawberry Tortle, Ride-A-Pet Potion ×3, Crystal Egg ×10 |
+| 03:45 | **ItsxCloud5**: Cryptid (NFR), Harp Seal (MR) | **Somebunniii**: Mini Pig (NFR), Cabbit (NFR), Unicorn Horn |
+| 03:45 | **kdkejwjsjd**: Cryptid (MFR) | **method611491**: Frost Unicorn (MFR), Candyfloss Chick (MFR), Lion Cub (MFR), Pig (MFR), Rainbow Maker ×3, 2022 Birthday Party Horn, Pancake Stack |
 | 03:40 | **blushbyelle**: Hot Doggo, Quokka (MR), Fly-A-Pet Potion | **Flutterieshyy**: Goose |
 | 03:40 | **adriel_24k**: Goose (R) | **Akrwnkp_0**: Owlbear (NR), Chocolate Dutch Guinea Pig (M) |
 | 03:40 | **K0qwry**: Ride-A-Pet Potion | **putridiecro**: Emperor Shrimp (N), Toxic Kaijunior (N), Beluga Whale (N) |
@@ -51,9 +54,6 @@ _Updated 2026-12-19 03:40 UTC by the scrape workflow._
 | 03:40 | **adynn12**: Groundhog (NR), African Wild Dog (FR), Winged Tiger (FR) | **rasyanoobbacon**: Crow (FR) |
 | 03:40 | **AiBike_2akk**: Shark Puppy (R) | **ContentOtter9075**: 2022 Birthday Confetti Cannon |
 | 03:40 | **stxry_angels13**: Rose Quartz Glow Mega Neon Paint, Boohoo (M) | **jennySKAIH**: Candyfloss Mega Neon Paint |
-| 03:40 | **uandmeforever8**: Majestic Pony | **JpinkyJ**: Ride-A-Pet Potion ×2 |
-| 03:40 | **Turoiseplaysz**: Crocodile (FR), Crocodile (R), Strawberry Hatchlings | **zzingzzing090221**: Cow (FR) |
-| 03:40 | **GabrielHeYuxuan769**: Reindeer Dragon ×12 | **Tsukkii_0011**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
