@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 14:46 UTC by the scrape workflow._
+_Updated 2026-12-19 14:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 14:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 81,139 | 2026-12-19T14:45 |
-| elve | 39 | 89,949 | 2026-12-19T14:46 |
+| amvgg | 39 | 81,504 | 2026-12-19T14:55 |
+| elve | 39 | 90,616 | 2026-12-19T14:55 |
 
-## AMVGG completed trades: 188,329 total
+## AMVGG completed trades: 188,386 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 3,384 |
+| 2026-12-19 | 3,441 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 14:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:45 | **AD0RBSMARI**: Black Springer Spaniel (MR), Hummingbird, Ginger Cat (N), Black-Footed Ferret (N), Badger (N), Merry Mistletroll | **Wildflower_461**: S'mores Raccoon (MFR) |
-| 14:45 | **laylaxox6789**: Alley Cat (NR) | **123fffghl**: Munchkin Cat (R) |
-| 14:45 | **Emidance14**: Ride-A-Pet Potion, Frostbite Bear and Cub Animated Sticker, Winter Deer Family Sticker | **Sandy18rgdd**: Flaming Fox |
-| 14:45 | **escupirv**: Santa Hat, Ride-A-Pet Potion ×3 | **cannotaffordme**: Spring Bunny Hood ×2 |
-| 14:45 | **wivvyxly**: Ezo Flying Squirrel (N) ×3 | **karrinras**: Pom Pom Lemming (M) |
-| 14:45 | **im_faith2200**: Glormy Leo (MR) | **cfe4j**: Meerkat (N), Goose (FR), Ride-A-Pet Potion ×3 |
-| 14:45 | **bigstar19902**: Snowy Fox ×2 | **sweetlittlegf**: Ride-A-Pet Potion |
-| 14:45 | **0qiuxz**: Strawberry Hatchlings | **Lun_lynca**: Fallow Deer, Alley Cat, Tuxedo Cat |
-| 14:45 | **sofa_26026**: Samoyed (N), Stray Cat Dragon (N), Squid | **Althafnnsaa**: Lebkuchilla |
-| 14:45 | **robocapter123**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **KETwowowowo**: Biodome Home |
-| 14:45 | **Traderieeeeeeeee1**: Unicorn Horn | **magic_shop134043**: 2022 Birthday Cupcake Shoes |
-| 14:45 | **ribbonnuusama**: Snowy Walrus (M) | **Angel816288**: Fly-A-Pet Potion |
-| 14:45 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **Dy1an9898**: Ride-A-Pet Potion |
-| 14:45 | **Yamajyjopyvazelinov1**: Snowy Walrus ×7, Snowy Bear ×5 | **RobloxIsLif3z**: Ride-A-Pet Potion |
-| 14:45 | **1fruitsicaIs**: Frost Fury (FR) ×2 | **cya_adoptmechallange**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 |
+| 14:55 | **CookieGothic**: King Bee (FR) | **baldi_you123**: Praying Mantis (N) |
+| 14:55 | **Uliana000334**: Arctic Fox (FR) | **MATEO9132G**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
+| 14:55 | **Shzxvr**: Crystal Egg | **LinkTrapnski**: Retired Egg ×5 |
+| 14:55 | **shailalovesjesus**: Cow (FR), Goose (FR), Fly-A-Pet Potion | **keiiwwq**: Munchkin Cat (MFR) |
+| 14:55 | **SillySausage707**: Great Pyrenees (MR), Castle Hermit Crab (MR), Sprout Snail (MFR) | **xymaddyxo**: Dragonfruit Fox (MFR) |
+| 14:55 | **l1vvvj**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×3 | **FLEEt_LL**: Kangaroo (FR) |
+| 14:55 | **ilove_milkywayss**: Ride-A-Pet Potion ×18 | **FLEEt_LL**: Unicorn Horn |
+| 14:55 | **Shzxvr**: Candyfloss Chick (R), Tilcayo, Sheeeeep (R), Fly-A-Pet Potion | **PrincessPowerLolz**: Strawberry Shortcake Bat Dragon (FR) |
+| 14:55 | **srvvii**: Quokka (N) | **angeIlicc**: Tarsier (N) |
+| 14:55 | **Vasilisa_srt**: Ride-A-Pet Potion ×2, Strawberry Hatchlings (F) | **Safari_Slushie**: Arctic Fox (FR) |
+| 14:55 | **Wildflower_461**: Warthog (M) | **pmpjmg1**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 14:55 | **Baba_Vaala**: Candicorn (FR), Copycat (R), Pet Handler Pro Certificate, Ride-A-Pet Potion, Golden Hamster (R) | **Kittycatlll49**: Turtle (FR) |
+| 14:55 | **jigandemastro10**: Alpaca, Fly-A-Pet Potion ×3 | **Egorgoric13**: Owlbear (NFR), Shooting Star Board, S'mores Raccoon (MR) |
+| 14:55 | **kualitibo**: Pig | **sos_lolka1**: Ride-A-Pet Potion ×10 |
+| 14:55 | **sleepwound1820**: Fallow Deer (NFR), Fallow Deer, Field Mouse (FR), Frost Fury (FR) ×2, Halloween White Ghost Dragon (FR), Jester Dragon (FR), Jester Dragon ×2, Kitty Bat (MFR), Phoenix (NFR), Sakura Spirit, Sea Turtle (MFR), Snow Owl (NFR) ×2, Unicorn (NFR) ×3 | **Amvgg_2357**: Haetae (FR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
