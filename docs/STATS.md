@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 21:11 UTC by the scrape workflow._
+_Updated 2026-12-19 21:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 21:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 95,768 | 2026-12-19T21:11 |
-| elve | 39 | 106,877 | 2026-12-19T21:10 |
+| amvgg | 39 | 95,947 | 2026-12-19T21:15 |
+| elve | 39 | 106,928 | 2026-12-19T21:16 |
 
-## AMVGG completed trades: 190,554 total
+## AMVGG completed trades: 190,568 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 5,609 |
+| 2026-12-19 | 5,623 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 21:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 21:15 | **KADJDIS**: Crocodile (FR) | **varmitrof**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×4 |
+| 21:15 | **AerialVix**: Kangaroo (FR), Kangaroo (R), Cow (FR) | **WhiteJackk4**: Cow (NFR) |
+| 21:15 | **MakaylaReed07**: Reindeer Dragon ×18 | **pritygirl70**: Pet Handler Pro Certificate |
+| 21:15 | **P1nkteeth**: Ice Cream Hermit Crab (NR), Pupcake (NFR) | **1LYFIREX0**: Ice Cream Hermit Crab (NFR) |
+| 21:15 | **idktobehonestkj**: Chihuahua ×11 | **vlxxpire**: Fly-A-Pet Potion |
+| 21:15 | **robloxminecraft2552**: Retired Egg ×7 | **Yk_Avi361**: Cattuccino |
+| 21:15 | **paldots123**: Strawberry Shortcake Bat Dragon (FR), Undead Jousting Horse (FR), Jekyll Hydra | **yoncha77**: Jekyll Hydra (NFR) |
+| 21:15 | **cxXxgisellexX**: Matcha Cat (R) | **Hungry_Sleppy**: Frosty Glow Mega Neon Paint, Snowball Pet, Candyfloss Mega Neon Paint |
+| 21:15 | **adoptmejourney83**: Spring Bunny Feet | **NEFORKORYAGA**: Toasty Red Panda, Zeopod (N), Mrs. Whiskerpips (N), Three Blind Mice, Mochi Meow (N) |
+| 21:15 | **ImBrokee_0**: Rainbow Maker, Zombie Wolf (MFR) | **Expelliarmus36**: Cryptid (FR) |
+| 21:15 | **Caua08_Games**: Chipmunk (MFR), Peppermint Penguin (FR), Ride-A-Pet Potion ×2 | **1lydanielcaesar**: Goose (FR) |
+| 21:15 | **Vampxx2449**: Tiny Wings | **roblox_user_1554026934**: Copycat, Spring Bunny Hood, Monkey (NR) |
+| 21:15 | **Amiti63920**: Reindeer Dragon ×11, Dog | **lizz_111025**: Ride-A-Pet Potion |
+| 21:15 | **Bobo_Tsuya**: Cabbit (NFR) | **MATT_2011901**: Goose (FR) ×2, Shark Puppy (FR) |
 | 21:11 | **Syriktt**: Fairy Bat Dragon (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 | **KADJDIS**: Cow (FR) |
-| 21:11 | **jogalucouto**: Giant Panda (FR) | **carlosyt_21**: Strawberry Hatchlings (MFR) |
-| 21:11 | **perrosalchicha67895**: Fairy Bat Dragon (FR) | **Str3amN0va2024**: Lebkuchilla (M), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 21:11 | **JUSTZICX**: Cabbit | **kitty_cat5335**: Kangaroo (NFR), Ride-A-Pet Potion ×2 |
-| 21:11 | **mango_robloxx101**: 2022 Birthday Party Hat | **goId_ie**: Lebkuchilla (MFR) |
-| 21:11 | **TurningToYou**: Crimson Heatwave Mega Neon Paint | **gabsotuff**: Ride-A-Pet Potion |
-| 21:11 | **sele_snn**: Sushi Penguin (MFR), Ghost Bunny (MFR), Orange Butterfly (MFR), Burning Bunny (MFR) | **lxcvies**: Dodo (MFR), Gargoyle (MFR), Apple Owl (MFR) |
-| 21:11 | **Slender202404**: Siamese Cat (NFR), Unicorn | **1lydanielcaesar**: Strawberry Shortcake Bat Dragon, Kangaroo (FR) |
-| 21:11 | **vincecarlthe1**: Arctic Fox | **Vunogradovapolina**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2, Brown Springer Spaniel (R), Maine Coon, Snowball Pug |
-| 21:11 | **mankaccmiraevb13**: Goose (R), Turtle (FR), Ride-A-Pet Potion | **2_1112210**: Mini Pig (FR), Candyfloss Chick (FR) |
-| 21:11 | **iix_Y4ki**: Ride-A-Pet Potion | **Swan_Couture**: Campfire Stories Mega Neon Paint |
-| 21:11 | **hushofwinter**: 2022 Birthday Confetti Cannon | **rockyrockybocky**: 2022 Birthday Party Horn |
-| 21:11 | **SHREK_BOPkakashek19**: Cow (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **azixww**: Cabbit (FR) |
-| 21:11 | **mikepower240508**: Happy Clam (MFR), Coconut Friend (MR), Golden Lettuce ×2 | **libsxlolss**: Golden Penguin (MFR), Latte Kitsune (MFR) |
-| 21:11 | **Elmasinsano_392**: Highland Cow (N) | **D1v1ne_Muse**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
