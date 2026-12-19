@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 10:01 UTC by the scrape workflow._
+_Updated 2026-12-19 10:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 10:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 70,587 | 2026-12-19T10:01 |
-| elve | 39 | 78,101 | 2026-12-19T10:01 |
+| amvgg | 39 | 70,954 | 2026-12-19T10:11 |
+| elve | 39 | 78,587 | 2026-12-19T10:10 |
 
-## AMVGG completed trades: 187,057 total
+## AMVGG completed trades: 187,090 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 2,112 |
+| 2026-12-19 | 2,145 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 10:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:01 | **bbunzie2**: Ride-A-Pet Potion, Alicorn (N), Gemstone Egg | **opkvbdw**: Fly-A-Pet Potion |
-| 10:01 | **vertaocsi**: Candicorn (R), Ride-A-Pet Potion ×3 | **trecnor**: Kangaroo (FR) |
-| 10:01 | **ryeshizuku**: Dalmatian (FR) | **Veter_Okey14**: Turtle (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×4 |
-| 10:01 | **Iasthrt**: Candicorn (R) | **Artemis63747**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×6 |
-| 10:01 | **Luv1kyt8**: Lebkuchilla | **sonih_233**: Snow Globe Box ×18 |
-| 10:01 | **PixiePawsTrade**: Fly-A-Pet Potion ×4 | **milotaikgamer**: Strawberry Hatchlings |
-| 10:01 | **Hereo_85**: Mini Pig (FR), Glormy Hound (FR) | **yeetimaheadout7**: Polar Bear (MFR) |
-| 10:01 | **sincebravery**: Cherry-On-Top, Aestus, Pancake Stack | **MedlinXalt**: Strawberry Hatchlings ×4 |
-| 10:01 | **you_no099**: Strawberry Hatchlings (R), Reindeer Dragon ×2, Muskrat (M), Toucan (R), Snowy Walrus | **Jessicca961**: Cake Friend (M) |
-| 10:01 | **Foddy_1**: Cow (NFR), Cabbit (R), Arctic Fox (FR), Hot Doggo (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Hasannaveed2**: Parrot (FR) |
-| 10:01 | **OflineGirlx**: Fly-A-Pet Potion | **jurenemarj**: Haetyphoon |
-| 10:01 | **ludmila07935**: Fairy Bat Dragon (NFR), Sugar Glider (R), Golden Lettuce, Ride-A-Pet Potion, Fly-A-Pet Potion | **Ashpotong**: Cryptid (FR) |
-| 10:01 | **X_xSpinfly**: Reindeer Dragon ×10 | **efterbliv3n**: Ride-A-Pet Potion |
-| 10:01 | **Robloksersha666piska**: Fly-A-Pet Potion ×3, Spring Bunny Nose | **Preppypig027**: Strawberry Hatchlings |
-| 10:01 | **Hereo_85**: Goose (FR), Harp Seal (NR) | **lhnody**: Brown Bear (MFR) |
+| 10:11 | **Ivanzolochevsky7**: Ride-A-Pet Potion, Snow Cat (N), Snorgle | **AliceAvokadi**: Drake (R) |
+| 10:11 | **Marwaxadoptme**: Red Dutch Guinea Pig, Picnic Basket | **Jasminya88**: Ride-A-Pet Potion ×3 |
+| 10:11 | **jw0xii**: Giant Panda (FR), Arctic Fox (R), Fly-A-Pet Potion ×2 | **icns7777**: Parrot (FR) |
+| 10:11 | **omog_228**: Kangaroo (FR), Frost Fury (FR) | **ClarinetaBombardina**: Turtle (FR) |
+| 10:11 | **Babielily1**: Dragonfruit Fox (MFR), Spring Bunny Nose, Cotton Candy Hat, Butter Knife, Tutu, Spring Bunny Feet, Goth Shoes | **XxxJulixxX2**: Strawberry Shortcake Bat Dragon (FR) |
+| 10:11 | **TwiXq0**: Ghostly Cat (MR), Brown Bear | **volkodav0069**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 |
+| 10:11 | **awx_mili**: Ice Cream Hermit Crab (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Iman_Kazemi007**: Cabbit (FR) |
+| 10:11 | **Izanmaru9**: Magma Moose (M) | **Serbian_dancinglady3**: Ride-A-Pet Potion ×2 |
+| 10:11 | **YTKA_StrayKids**: Chihuahua ×3, Pom Pom Lemming (N), Nebula Snake, Caramelgeist (N) | **peppeRBXx**: Ride-A-Pet Potion |
+| 10:11 | **baratskiii**: Turtle (FR) | **karamelka486**: Kangaroo (FR), Frost Fury (FR) |
+| 10:11 | **KaiiCrazyy_09**: Flash Weasel | **KiraPlaying16**: Trapdoor Snail (R) |
+| 10:11 | **shy0_X**: Frost Dragon (MFR), Cryptid (FR), Alpaca (MFR), Cabbit (NFR) | **LvxlyCloudz**: Bat Dragon (NFR) |
+| 10:06 | **eIIa_2908**: Toaster Hat, Tiny Wings | **nameless_95**: 2022 Birthday Cupcake Shoes |
+| 10:06 | **SASAR_1000**: Strawberry Hatchlings (R) | **Milkcold123**: Eggnog Dog (MFR) |
+| 10:06 | **itsmelinap**: Jeff's Nametag | **aliir1875**: Lebkuchilla |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
