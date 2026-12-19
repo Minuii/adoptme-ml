@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-18 23:56 UTC by the scrape workflow._
+_Updated 2026-12-19 00:06 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,13 +13,14 @@ _Updated 2026-12-18 23:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 38 | 95,834 | 2026-12-18T23:56 |
-| elve | 38 | 107,297 | 2026-12-18T23:55 |
+| amvgg | 39 | 49,177 | 2026-12-19T00:06 |
+| elve | 39 | 54,548 | 2026-12-19T00:06 |
 
-## AMVGG completed trades: 184,945 total
+## AMVGG completed trades: 185,010 total
 
 | Day (UTC) | Trades |
 |---|---|
+| 2026-12-19 | 65 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -33,27 +34,26 @@ _Updated 2026-12-18 23:56 UTC by the scrape workflow._
 | 2026-12-08 | 4,945 |
 | 2026-12-07 | 5,385 |
 | 2026-12-06 | 7,663 |
-| 2026-12-05 | 6,254 |
 
 ### Latest 15
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:51 | **XARYCHIOSI**: Siamese Cat (R), Evil Unicorn (FR), Cow (FR), Cow (R), Pig (FR) | **Diec19Nuevec**: Owl (FR) |
-| 23:51 | **Violet_Moon11AG**: Kitsune (R) | **UnikittyQwQ_l**: Snowy Fox |
-| 23:51 | **notAvaParker**: Ring-Tailed Lemur (MFR), Tuxedo Cat (MFR), French Bulldog (MFR) | **bloodwolfcub**: Candicorn (MFR) |
-| 23:51 | **rikialt_1234**: Golden Griffin ×4, Golden Dragon ×6, Golden Unicorn ×2 | **sybreed1337**: Ride-A-Pet Potion |
-| 23:51 | **CandidBunni**: Snowy Cookie, Snowy Fox | **Aexelles**: Lebkuchilla |
-| 23:51 | **TreintaFleur**: Fly-A-Pet Potion ×3 | **hi8186571**: Ride-A-Pet Potion ×5 |
-| 23:51 | **nzemniece1**: Pupcicle (N), Vanilla Penguin | **pink_flowergir1**: Ezo Flying Squirrel (M) |
-| 23:51 | **sofia_xdxdxd**: Fly-A-Pet Potion, Purrowl, Red Fox | **IRhynie_123I**: Ride-A-Pet Potion ×2 |
-| 23:51 | **nnoixz**: Ride-A-Pet Potion, Endangered Egg | **balen_112**: Snow Globe Box ×15 |
-| 23:51 | **roksy3910**: Meerkat (N), Elephant (R), Pink Cat, Polar Bear, Snowy Walrus, Snowy Bear | **wskdaks**: Goose |
-| 23:51 | **piccolo_cactus1**: Grim Dragon (MFR) | **BirdsAreSmarterThanU**: Strawberry Hatchlings (MFR) |
-| 23:51 | **Cel_8090**: Chocolate Dutch Guinea Pig | **yaelthebannana**: Wooly Rhino |
-| 23:51 | **genesisgameryt504**: Undead Jousting Horse (FR) | **sybreed1337**: Lebkuchilla (MR) |
-| 23:51 | **Parisrainbow1234**: Strawberry Hatchlings (N), Copycat (N), Harp Seal (N), Pet Handler Pro Certificate | **WhinyBuny**: Dalmatian (FR) |
-| 23:51 | **its_Any60**: Dragonfruit Fox (M) | **adoptmegrind222929**: Pelican |
+| 00:06 | **Emmymixx**: Goose, Cabbit (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **divine_11xx**: Giant Panda (FR) |
+| 00:06 | **Cleonel017**: Candicorn (R) | **isabelhwy26**: Jester Dragon (NFR) |
+| 00:06 | **Tayla_rf22**: Shark Puppy (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **gamingwithfika2019**: Albino Monkey (R) |
+| 00:06 | **MrToy40**: Parrot (FR), Arctic Reindeer (NFR), 2022 Birthday Party Horn, Golden Lettuce | **cuthbertbean**: Frost Dragon (FR) |
+| 00:06 | **kakaxx20220**: Unicorn Backpack | **maddy_maee08**: Spring Bunny Hood |
+| 00:06 | **marketkaaa_11**: Chihuahua ×7 | **slyfox_goyjsk123459**: Scarebear, Slug (R) |
+| 00:06 | **Alisenok010**: Pig (R), Pet Handler Pro Certificate ×6, Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **Diec19Nuevec**: Cow (FR) |
+| 00:06 | **Jesimae_Bi**: Red Sand Dollar (MFR), Burger Bear, Panda, Royal Palace Spaniel (R), Nautilus (R), Koala | **robloxye211**: Goldhorn (MFR) |
+| 00:06 | **antuco_tuco909**: Queen Bee Slippers, Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×3 | **XiaoFaye1433**: Cryptid (FR) |
+| 00:06 | **AsianIceCold**: Frost Dragon | **Isabellalinto9610**: Frost Dragon (FR) |
+| 00:06 | **djwestie**: 2022 Birthday Party Hat ×2, 2022 Birthday Party Horn ×2, 2022 Birthday Cake ×2, Rain Cloud Hat, 2022 Birthday Confetti Cannon, Tiny Wings, Ice Cream Cone Hat ×2 | **Broncurrydurant1234**: Border Collie (MFR) |
+| 00:06 | **Cedar43094**: Ezo Flying Squirrel (M) ×2 | **cha1nk1ss**: Llama (FR) |
+| 00:06 | **jaja1234opp3**: Zombie Buffalo (FR), Jester Dragon | **Alisa_cool2005**: Frostbite Bear |
+| 00:06 | **ReadyWest**: Haetyphoon (FR) | **Ub40ne**: Ride-A-Pet Potion ×3 |
+| 00:06 | **thomasgrey_348**: Puffer Fish | **xmarlarx**: Snowy Fox |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
