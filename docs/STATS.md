@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 16:16 UTC by the scrape workflow._
+_Updated 2026-12-19 16:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 16:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 84,479 | 2026-12-19T16:15 |
-| elve | 39 | 93,899 | 2026-12-19T16:16 |
+| amvgg | 39 | 84,841 | 2026-12-19T16:26 |
+| elve | 39 | 94,508 | 2026-12-19T16:25 |
 
-## AMVGG completed trades: 188,855 total
+## AMVGG completed trades: 188,896 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 3,910 |
+| 2026-12-19 | 3,951 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 16:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:15 | **eIIa_2908**: Toaster Hat, Tiny Wings | **Bunviipaws**: 2022 Birthday Cupcake Shoes |
-| 16:15 | **ensayr21**: Crow (FR), Mini Pig (FR), Peppermint Penguin (FR), Peppermint Penguin (R), Lamb (NFR) | **SammyGivesPetss**: Frost Dragon (FR) |
-| 16:15 | **8qgdiw9**: Reindeer Dragon ×18 | **Syshsf237**: Fly-A-Pet Potion, Ms. Muffet |
-| 16:15 | **Aplicator312**: Mini Pig (FR), Goose (FR) | **Somebunniii**: Cryptid (FR) |
-| 16:15 | **Jonukas_lietuva**: Hot Doggo (R), Ice Cube (MFR), Red Dutch Guinea Pig | **me1ody_13**: Goose (FR) |
-| 16:15 | **yearnforme456**: Irish Water Spaniel, Bunny Swirl | **teddycutie7**: Quad Stroller, Snowshoe Hare (N) |
-| 16:15 | **Sonuscha2014**: Lebkuchilla, Soulfire Animated Sticker | **reixylz_8**: Ride-A-Pet Potion |
-| 16:15 | **bri5hellokitty**: Cow (NFR), Elephant | **black5786t**: Goose (FR), Goose |
-| 16:15 | **ratatyu345gg**: Ghost Bunny (R) | **karga1_1**: Lebkuchilla |
-| 16:15 | **hukiss_i**: Copycat (R), Cotton Candy Hat | **XxRia_AixX**: Unicorn (R), Reindeer Dragon (N) ×4, Snowy Fox |
-| 16:15 | **X_xSpinfly**: Reindeer Dragon ×11, Ms. Muffet ×4 | **leafgirl_2579**: Ride-A-Pet Potion |
-| 16:15 | **Kety222222222**: Mini Pig (R) | **everleighduck**: Turtle (R), Kangaroo, Cupid Dragon |
-| 16:15 | **D1v1ne_Muse**: Ride-A-Pet Potion ×2, Douglas | **Hihi12girl**: Mochi Meow (N) ×4, Rubber Ducky (M) |
-| 16:15 | **xLovey_Doveyyx**: Lebkuchilla ×4 | **EMiSBOTIQUE**: Pancake Stack, Bready Necklace |
-| 16:15 | **guebocioconsal**: Turtle (FR) | **Okxdquieneres**: Siamese Cat (FR) |
+| 16:26 | **dara11111_7**: Ezo Flying Squirrel (M), Crimson Cape (N) | **oh_eql**: Fly-A-Pet Potion |
+| 16:26 | **Wea4ka3**: Owl (FR), Parrot (FR), Cow (NFR), Cow (FR), Fairy Bat Dragon (FR), Turtle (R), Border Collie, Eggnog Dog (M) | **kittycutecat11130**: Shadow Dragon (FR) |
+| 16:26 | **DanielgamerXD125**: Fairy Bat Dragon (FR), Ride-A-Pet Potion | **chris_0z**: Turtle (FR) |
+| 16:26 | **repentforyourpast**: Crystal Egg ×11 | **Cwqxlly**: Golden Hamster |
+| 16:26 | **xHearts_Forevaax**: Retired Egg ×2 | **Segzee_Bij**: Snow Globe Box |
+| 16:26 | **igottogoaway**: Black Kite (NFR), Hamster (MR), Sea Turtle (NFR), Yeti (NR), Sabertooth (NFR) | **0mzxii**: Werewolf (FR) |
+| 16:26 | **ilovebelleblossom**: Cryptid (R), Kangaroo (NFR), Lava Dragon (MFR), Nessie (NR), Turtle (FR), Lion (NFR), Ice Wolf (NR), Brown Bear (FR), Wolf (MR) | **kittycutecat11130**: Frost Dragon (FR) |
+| 16:26 | **xXjampy7Xx**: Ride-A-Pet Potion ×2, Unicorn, Jekyll Hydra Animated Sticker | **3kuchi**: Aestus, Solaris |
+| 16:26 | **Sofisan7539**: Unicorn (NR) | **ClarinetaBombardina**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 16:26 | **Idontknowrllylike**: Christmas Pudding Pup (MFR), Spring Bunny Hood | **PSYCH04HIM**: Strawberry Tortle (NFR) |
+| 16:26 | **RabbitMila**: Cabbit (R), Fly-A-Pet Potion | **bundledbatss**: Munchkin Cat (N) |
+| 16:26 | **rainthatxx**: Bat Dragon (NFR) | **royze_luke**: Bat Dragon (FR), Parrot (FR), Giant Panda (FR), Balloon Unicorn (FR), Rainbow Maker ×2, Hedgehog (FR), Hedgehog (R) ×2, Candyfloss Chick (NFR), Cow (FR), Candicorn (NFR), Ring-Tailed Lemur (NFR), Dragonfruit Fox (M), Strawberry Hatchlings |
+| 16:26 | **febrinabby**: Cupid Dragon (NFR), Ride-A-Pet Potion | **guiltfilles**: Mermicorn (FR) |
+| 16:26 | **chokitoxszw**: Golden Bone | **Varvara202081**: Paint Sealer ×11 |
+| 16:26 | **Lucky_Penny2022**: Ride-A-Pet Potion ×2 | **SillySausage707**: Stray Cat Dragon (M) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
