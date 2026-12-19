@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 00:26 UTC by the scrape workflow._
+_Updated 2026-12-19 00:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 00:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 49,846 | 2026-12-19T00:25 |
-| elve | 39 | 55,090 | 2026-12-19T00:25 |
+| amvgg | 39 | 50,064 | 2026-12-19T00:30 |
+| elve | 39 | 55,112 | 2026-12-19T00:31 |
 
-## AMVGG completed trades: 185,063 total
+## AMVGG completed trades: 185,087 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 118 |
+| 2026-12-19 | 142 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 00:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:25 | **is_Hector**: Strawberry Shortcake Bat Dragon (R), Chocolate Chip Bat Dragon (FR) | **LLLLLL1283**: Hedgehog (FR) |
-| 00:25 | **dzllia**: Pain au Chat | **kawakiisf**: Cattuccino ×3 |
-| 00:25 | **hackersAXAa**: Matcha Cat | **kawakiisf**: Copycat |
-| 00:25 | **Melnas_official**: Mini Pig (R) | **WGHIEJ80**: Strawberry Hatchlings (NFR) |
-| 00:25 | **zpro_jumpeur**: Reindeer Dragon ×18 | **piggyking1234567sis**: Lebkuchilla ×2 |
-| 00:25 | **Chester_Rblx**: Lebkuchilla | **Beautyqueen3088**: Fly-A-Pet Potion |
-| 00:25 | **lvrnkx**: Maine Coon (MR), Dire Wolf (N) | **heartvgracee**: Lebkuchilla ×4 |
-| 00:25 | **hallel1240**: Owl (MFR) | **elchris2008**: Giraffe (FR), Frost Dragon (NFR), Shadow Dragon (FR), Fairy Bat Dragon (FR) |
-| 00:21 | **narcissistic00**: Frost Unicorn (FR), Samoyed (R) | **Diec19Nuevec**: Shark Puppy (FR) |
-| 00:21 | **nnoixz**: Ride-A-Pet Potion | **Diana_diam0ndl0ve**: Snow Globe Box ×15 |
-| 00:21 | **JuniperBez**: Polar Bear (MFR), Arctic Fox (NFR) | **isabelhwy26**: Jester Dragon (MFR), Jester Dragon ×3 |
-| 00:21 | **archivebni**: Llama (NFR) | **restlesshills**: Chocolate Dutch Guinea Pig ×3, Chocolate Dutch Guinea Pig (R), Husky, Swan, Nurse Shark (N), Hammerhead Shark (N) |
-| 00:21 | **Dayann_39**: Owlbear (R), Copycat (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **musiicals**: Strawberry Tortle |
-| 00:21 | **VanesitaVega13**: Dragonfruit Fox | **piggyking1234567sis**: Lebkuchilla ×2 |
-| 00:21 | **Crystals1127**: Ride-A-Pet Potion | **clarisa_may21**: Snowy Bear (M) |
+| 00:30 | **piinkglitterx**: African Wild Dog (FR) | **DiegoPro29328**: Haetae (FR), Siamese Cat |
+| 00:30 | **Illitfofasbr2**: Cabbit (R), Ride-A-Pet Potion ×4 | **onyx11414**: Lebkuchilla (N) ×2, Strawberry Hatchlings (N) |
+| 00:30 | **coolsers28**: Siamese Cat (MFR), Alley Cat (MFR), Sheeeeep (NFR) | **rastafarismo10**: Strawberry Tortle (MFR) |
+| 00:30 | **Nik6329c**: Lebkuchilla (N) | **Illitfofasbr2**: Strawberry Hatchlings |
+| 00:30 | **musiicals**: Copycat (R) | **soytradeadoraadopt**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 00:30 | **carolzinhac2009**: Happy Duckling (N) | **love_216716**: Pet Handler Pro Certificate |
+| 00:30 | **ervhkizyyy**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings (FR) | **WhinyBuny**: Goose (FR), Ride-A-Pet Potion |
+| 00:30 | **kakashk2335**: Fly-A-Pet Potion | **Aikoo_OwO**: Dango Penguins (FR) |
+| 00:30 | **Cherntao**: Parrot (FR), Crow | **nenadlry4**: Parrot (NFR) |
+| 00:30 | **TreasureChest033**: Owl (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Alley Cat | **Loveflowers871**: Balloon Unicorn (NFR) |
+| 00:30 | **loserr_blxssoms**: Mini Pig (NFR), Dalmatian (R), Goose, Cow (FR) ×3, Mini Pig (FR), Caterpillar, Spring Bunny Nose | **TreasureChest033**: Mini Pig (MFR) |
+| 00:30 | **TreasureChest033**: Mini Pig (FR), Unicorn Horn, Cow (N) | **rainthatxx**: Balloon Unicorn (FR) |
+| 00:30 | **k5ijo**: Blossom Snake (M), Emu (M), Urchin (M), Lunar Gold Tiger (N), Matcha Cat, Gingerbread Mouse (N), Gingerbread Mouse, Nutcracker Squirrel (N), Kiwi Kiwi, Kiwi, Neon Blue Skateboard, Black Rhino (M), Pterodactyl, Manta Ray ×4, Blue Jay | **revenant0_o**: Chocolate Bunny Balloon, Noob Balloon, Balloon, Heart Rattle, Witches Wand, Chinese Lantern, Fancy Umbrella, Easter Bunny Plush, Heart Plushie, Wooden Pogo, Inflatable Sword, Duck Stroller, Pizza Stroller, Teddy Skele, Bunny Carriage, Royal Carriage, Pumpkin Carriage, Unicorn Cycle |
+| 00:30 | **Diec19Nuevec**: Apple Owl (MFR) | **lluevex**: Kangaroo (FR) |
+| 00:30 | **ContentOtter9075**: Caelum Cervi (MFR), Orange Butterfly (MFR) | **Iman_Kazemi007**: Strawberry Penguin (MFR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
