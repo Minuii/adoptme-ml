@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 11:31 UTC by the scrape workflow._
+_Updated 2026-12-19 11:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 11:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 73,884 | 2026-12-19T11:30 |
-| elve | 39 | 81,800 | 2026-12-19T11:31 |
+| amvgg | 39 | 74,234 | 2026-12-19T11:40 |
+| elve | 39 | 82,304 | 2026-12-19T11:40 |
 
-## AMVGG completed trades: 187,414 total
+## AMVGG completed trades: 187,467 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 2,469 |
+| 2026-12-19 | 2,522 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 11:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:30 | **itsvaleriaotz**: Ride-A-Pet Potion | **gaby_ma**: Dragon, Halloween Evil Dachshund, Chilling Spider ×2, Ghostly Cat, Rat, DJ Snooze, Onza ×2 |
-| 11:30 | **im_aliciaaaa**: Pupcake, Ladybug (NR) | **Inoth3r**: Puffer Fish (R) |
-| 11:30 | **Cosmo_syx**: Siamese Cat | **Mnenormalno_0**: 2022 Birthday Party Hat |
-| 11:30 | **Bananaguy1991**: Ride-A-Pet Potion | **vincecarlthe1**: Lebkuchilla |
-| 11:30 | **gaby_ma**: Unicorn, Koi Carp | **M4ISIESFAVX0**: Ride-A-Pet Potion |
-| 11:30 | **7QqX2mP9L4tRaKZQq8X**: Arctic Reindeer (R), Lion (NR), Elephant, Munchkin Cat, Fly-A-Pet Potion ×3 | **11mareana**: Giant Panda (FR) |
-| 11:30 | **chaecherie**: Cabbit (NFR), Cabbit (R) | **BLACKCAT202015**: Balloon Unicorn (FR) |
-| 11:30 | **Blueboi308**: Arctic Reindeer (FR), Fairy Bat Dragon (FR), Unicorn Horn, Winged Tiger (R) | **YARDANNNN**: Cryptid (FR) |
-| 11:30 | **DesignedRose**: Goose (FR) ×5, Goose (R), Mini Pig (FR), Mini Pig (F), Alpaca (FR), Cabbit (FR) ×3, Munchkin Cat (FR), Munchkin Cat, Banana Hat | **Aero_Rafa**: Shadow Dragon (FR) |
-| 11:30 | **Laylaxsnow**: Red Fox (MFR), Water Moon Bear (MFR), Snow Monkey (MFR), Mr. Whiskerpips (MFR), Mrs. Whiskerpips (MFR), Sasquatch (MFR), Sea Angel (MFR), Lynx (MFR), Maine Coon (M), Puptune (MFR), Flower Power Duckling (MFR), Pretty Pony (MFR), Tarsier (MR), Dolphin (MFR), Kaijunior (MFR) | **08catman07**: Haetae (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 11:30 | **mirabellexx_0**: Cryptid (FR), Border Collie (FR), Pig (R), Strawberry Hatchlings, Goat (FR), Goat (R), Lebkuchilla, Amami Rabbit (NFR), Cozy Mistletroll (M), Puptune ×3, Golden Chow-Chow, Bloodhound (N), Ice Cream Heels, Frostbite Bear and Cub Animated Sticker | **karamelka486**: Giant Panda (FR) |
-| 11:30 | **Bunni_Rainbowpop**: Tilcayo (R), Copycat (N), Amami Rabbit (N) | **meowykittyw**: Sugar Glider (R) |
-| 11:30 | **margo_rinchik**: Reindeer Dragon ×10 | **cutie_cakefan**: Ride-A-Pet Potion |
-| 11:30 | **02_Hxl**: Ghostly Cat (MFR), Kiwi Kiwi | **milotaikgamer**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion |
-| 11:30 | **awhjulia2**: Owl (MFR), Alpaca (MFR) | **daniaqat2010**: Bat Dragon (NFR) |
+| 11:40 | **prsahdc**: Turkey (NFR), Chick (MFR), Chihuahua (M), Apple Owl | **Niorant67**: Siamese Cat |
+| 11:40 | **X_xSpinfly**: Reindeer Dragon ×12 | **EmmiMagTiere11**: Ride-A-Pet Potion |
+| 11:40 | **miyahpaya434**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×2 | **still2dead**: Cabbit (FR) |
+| 11:40 | **Segzee_Bij**: Reindeer Dragon | **ayekdt**: Retired Egg ×18 |
+| 11:40 | **margo_rinchik**: Corgi (N), Hamster, Pomeranian (N), Clumpty (N), Shiba Inu (N), Grinmoire (N), Ginger Cat | **zwmpire**: Ride-A-Pet Potion |
+| 11:40 | **clalouetciedh**: Ancient Dragon ×16 | **gaby_ma**: Ride-A-Pet Potion |
+| 11:40 | **Gewliksik**: Ride-A-Pet Potion | **wovyin**: Ratatoskr (M) |
+| 11:40 | **Arcticreindeertodp**: Candyfloss Chick (R) | **ashtekeres**: Candicorn, Fly-A-Pet Potion |
+| 11:40 | **liamstar_019**: Snowy Fox, Snowy Cookie ×2 | **crystalwitchhealer**: Ride-A-Pet Potion |
+| 11:40 | **Reveknalt1**: Dragonfly ×18 | **Monster_chee**: Ride-A-Pet Potion |
+| 11:40 | **Kvas_028473**: Snowy Cookie, Snowy Walrus ×7, Snowy Bear ×4, Thunderfisher ×2 | **peppeRBXx**: Ride-A-Pet Potion |
+| 11:40 | **roblox_user_7132940767**: Snowy Bear (N) | **aNoNiMkA242**: Snowy Cookie |
+| 11:40 | **Koshka_Alinka8**: Sugar Glider (FR), Arctic Fox (FR), Polar Bear (FR), Ride-A-Pet Potion | **L0VELYST4R**: Arctic Reindeer (FR) |
+| 11:40 | **gh0steddsoull**: Candy Cane Mega Neon Paint | **Yume_Skyll**: Ride-A-Pet Potion |
+| 11:40 | **Sashahz66600060**: Brown Bear (NFR) | **XxSumayyaNoorxX**: Crocodile (R) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
