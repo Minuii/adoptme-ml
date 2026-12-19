@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 22:16 UTC by the scrape workflow._
+_Updated 2026-12-19 22:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 22:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 98,205 | 2026-12-19T22:16 |
-| elve | 39 | 109,740 | 2026-12-19T22:16 |
+| amvgg | 39 | 98,558 | 2026-12-19T22:26 |
+| elve | 39 | 110,431 | 2026-12-19T22:25 |
 
-## AMVGG completed trades: 190,851 total
+## AMVGG completed trades: 190,906 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 5,906 |
+| 2026-12-19 | 5,961 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 22:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:11 | **tacoalad444**: Cabbit, Alpaca, Peppermint Penguin, Hot Doggo | **selensecretacc**: Giant Panda (FR) |
-| 22:11 | **Pepsi_Kjerring**: Giant Panda (FR), Turtle (NFR), Turtle (R) ×2, Siamese Cat | **2boots20**: Frost Dragon (FR) |
-| 22:11 | **amvggacc33**: Super Saru (MFR), Red Sand Dollar (MFR), Sushi Penguin (MFR), Black Springer Spaniel (MFR), Cake Friend (MFR) | **cheekysnail329**: Matcha Cat (MFR) |
-| 22:11 | **foovva**: Cow (FR) | **cloudii37**: Turtle (FR), Frost Fury (FR), Ride-A-Pet Potion ×3 |
-| 22:11 | **waruKosh**: Reindeer Dragon ×9 | **BlxckStxr1**: Ride-A-Pet Potion |
-| 22:11 | **bl0xby**: African Wild Dog (FR) ×3 | **cutesyghali**: Giraffe (FR) |
-| 22:11 | **5kHxll**: Lion (FR) | **Lerunhi**: Ride-A-Pet Potion ×13, Fly-A-Pet Potion |
-| 22:11 | **zqwuhl**: Chick (MR) | **shodobawlssack**: Ride-A-Pet Potion ×5 |
-| 22:11 | **Grifindor067**: Hedgehog (FR) | **Shekeksksndn**: Alpaca (FR), Peppermint Penguin |
-| 22:11 | **CHS119**: Cow (R) | **iihavepotatowifii**: Sugar Glider (FR) |
-| 22:11 | **YT_NotPhoney1**: Evil Unicorn (FR), Cabbit (FR), Turtle (R), Fly-A-Pet Potion | **monewoo99**: Parrot (FR) |
-| 22:11 | **starrypearly**: Copycat (M), Japanese Snow Fairy (M), Gumball Caterpillar (N), Orca (N), Christmas Future Egg | **L0V4ERR**: Copycat (MFR) |
-| 22:11 | **paigeyy420**: Lebkuchilla ×3 | **KenziieKenzo**: Christmas Pudding Pup |
-| 22:11 | **Hungry_Sleppy**: African Wild Dog (FR), Hedgehog (FR), Candy Cane Mega Neon Paint, Snowball Pet | **Thecupofkindness**: Owl (FR) |
-| 22:11 | **TTZombeymaudado**: Gumball Caterpillar (M), Unicorn (FR), Easter Bunny (NR), Alicorn (N), Ride-A-Pet Potion, Pet Handler Pro Certificate | **iiNaomi_YTBR**: Giant Anteater |
+| 22:21 | **Robloxiant3x7a4m9v**: Diamond Unicorn (NFR) | **Yourfavourited1mond**: Frostbite Cub (N) |
+| 22:21 | **jilucie2010**: Snowy Bear (M) | **Yourfavourited1mond**: Ride-A-Pet Potion |
+| 22:21 | **Higher_Tiers**: Fly-A-Pet Potion, Tealwood Monster ×2 | **Badbi4cht**: Ride-A-Pet Potion ×2 |
+| 22:21 | **GetCursedMwah**: Gingerbread Friend | **memori_193**: Purrowl |
+| 22:21 | **notshino04**: Reindeer Dragon ×11 | **00z_u**: Ride-A-Pet Potion |
+| 22:21 | **Malej_Zee**: Shadow Dragon (NFR), Giraffe (NFR), Giraffe (FR), Frost Dragon (NFR) | **KIASPL4NETXO**: Shadow Dragon (MFR), Unicorn Backpack, Ride-A-Pet Potion |
+| 22:21 | **busygonejellyfishing**: Strawberry Shortcake Bat Dragon (FR), Arctic Dusk Dragon (R) | **monewoo99**: Cabbit (FR) |
+| 22:21 | **Vitek_228666**: Munchkin Cat (R) | **fill_200021**: Ride-A-Pet Potion ×12 |
+| 22:21 | **D3VV0NN**: Cryptid (FR), Cabbit (FR), Pancake Stack, Spring Bunny Nose | **PrincessPowerLolz**: Balloon Unicorn (FR) |
+| 22:21 | **Erickztt16**: Cabbit | **ALTACCOUNTTT435**: Strawberry Shortcake Bat Dragon (FR) |
+| 22:21 | **nole93284**: Hare (MFR), Unicorn Horn, Tiny Wings | **PerahiiSpy**: Groundhog (MFR) |
+| 22:21 | **deadlylifty**: Burger Bear (N) | **1RR3PL4C4BL3**: Ride-A-Pet Potion ×2 |
+| 22:21 | **hogwartslover20000**: Dalmatian (R), Peppermint Penguin (FR), Turtle (FR), Cow (FR) | **bl0xby**: Crow (FR) |
+| 22:21 | **Whitz_k**: Cow (NFR), Cow (R), Zombie Buffalo (NFR), Mushroom Friend (MFR), Ride-A-Pet Potion, Leopard Shark, Pink Cat | **Spirit10386**: Crow (FR) |
+| 22:21 | **isi_nelly0**: Candicorn | **putridiecro**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion, Kaijunior (N) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
