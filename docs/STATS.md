@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 03:11 UTC by the scrape workflow._
+_Updated 2026-12-19 03:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 03:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 56,085 | 2026-12-19T03:11 |
-| elve | 39 | 61,109 | 2026-12-19T03:10 |
+| amvgg | 39 | 56,272 | 2026-12-19T03:15 |
+| elve | 39 | 61,152 | 2026-12-19T03:16 |
 
-## AMVGG completed trades: 185,646 total
+## AMVGG completed trades: 185,677 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 701 |
+| 2026-12-19 | 732 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 03:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:11 | **Lunachuzimu**: Giant Panda (FR), Fallow Deer (R), Ride-A-Pet Potion | **Sarahisthegoat51**: Siamese Cat (MFR) |
-| 03:11 | **sammysteal6741**: Cotton Candy Hat, Gemstone Egg | **aIexswrIdd**: Ride-A-Pet Potion |
-| 03:06 | **thekingoatttttt**: Grim Dragon (MFR) | **LuluDlfu**: Alpaca (FR), Cabbit (FR) ×2 |
-| 03:06 | **Doggylovertucker**: Flaming Fox (MFR), Gaelic Fae (MFR) | **Derpomtis**: Angel Wings, Candyfloss Chick (FR), Candyfloss Chick (R) |
-| 03:06 | **Eddensss**: Shadow Dragon (FR), Cryptid (NFR), Parrot (NFR) | **amvggaltaccxox**: Orchid Butterfly (MFR) |
-| 03:06 | **quinniaqila**: Reindeer Dragon ×12 | **Gmyiluv**: Ride-A-Pet Potion |
-| 03:06 | **Yo_k4wai**: Undead Jousting Horse (FR), Bready Necklace | **Roble_2023**: Albino Monkey (R), Arctic Dusk Dragon (NR) |
-| 03:06 | **GabrielHeYuxuan769**: Lebkuchilla | **yourmyrara**: Ride-A-Pet Potion |
-| 03:06 | **wolfish53**: Snow Globe Box ×18 | **meow_cat2310**: Ride-A-Pet Potion |
-| 03:06 | **lexiroblox3333**: Lynx (R) | **yyc_maxy**: Lebkuchilla |
-| 03:06 | **sillistringss**: Crystal Egg ×18 | **Bunny_189659**: Ride-A-Pet Potion |
-| 03:06 | **limohq**: Ride-A-Pet Potion | **ostinulli**: Stitches (M) |
-| 03:06 | **Zeyndhan**: Lebkuchilla | **jxsamii**: Snowy Fox |
-| 03:06 | **love151444**: Zombie Chick (M), Ride-A-Pet Potion, Fly-A-Pet Potion | **illfindmyselfaremedy**: Leopard Cat (MR) |
-| 03:06 | **OBV1LUCA**: Strawberry Tortle (MFR), Chocolate Chip Bat Dragon (FR), Strawberry Tortle, Lion Cub (FR) | **prokilers7**: Frost Dragon (FR) |
+| 03:15 | **Lolbrothought0**: Goose (FR), Chocolate Chip Bat Dragon (FR), Turtle (FR) | **1Thebigbossboy**: Cryptid (FR), Fly-A-Pet Potion |
+| 03:15 | **L3gendary_Roblox**: Frost Dragon (FR) ×2, Parrot (FR), Evil Unicorn (FR) | **adoptmetrader8881**: Bat Dragon (FR) |
+| 03:15 | **cosa_azul**: Strawberry Shortcake Bat Dragon (FR), Cow (FR) ×3, Chocolate Chip Bat Dragon (FR), Siamese Cat, Pig (NFR), Kangaroo (FR) ×3, Tuxedo Cat (MFR), Elephant (FR), Candicorn (R) ×2, Candicorn, Border Collie, Arctic Fox, Cuddly Candle (NFR) | **Jen_ystar**: Giraffe (FR) |
+| 03:15 | **Leonkenedymilash7**: Reindeer Dragon ×18 | **superficialenergy**: Fly-A-Pet Potion |
+| 03:15 | **sells896**: Cryptid (FR) ×3, Cow | **7nillvhatessoren**: Giraffe (FR) |
+| 03:15 | **Galapogus7**: Owl (FR), Shark Puppy (MFR), Alpaca, Turtle (FR) ×2, Kangaroo (FR) ×2, Pig (R), Gemstone Egg ×2 | **NummieNummiegirl**: Owl (NFR) |
+| 03:15 | **windstar730s_ALT**: Arctic Fox | **ilove_femboys67771**: Pink Cat (R) |
+| 03:15 | **ilove_Mikha9**: Lebkuchilla ×4 | **lildaminii**: Puptune (MFR) |
+| 03:15 | **Jhonell_ROBLOX**: Ornate Horned Frog (M) | **iiixcafe**: Burger Boots, Billy Goat, Candy Cane Snail ×4, Frostbite Bear and Cub Animated Sticker, Toy Poodle, Blue Whale, Purrowl, Cow Loves This Sticker |
+| 03:15 | **180TB**: Huntsman Robin ×18 | **Bunny_189659**: Ride-A-Pet Potion |
+| 03:15 | **max1703F**: 2022 Birthday Party Hat, Pig (FR), Ride-A-Pet Potion ×5, Fly-A-Pet Potion | **trecnor**: Cabbit (R) |
+| 03:15 | **7xboyx**: Crow (NFR) | **xXPurpleWingXx**: Evil Unicorn (FR), Hedgehog ×2, Mini Pig, Cabbit (FR) |
+| 03:15 | **x30lyxkt**: Rain Cloud Hat, Fly-A-Pet Potion ×3 | **Msmsmsmsjmsmsm8**: Unicorn Horn |
+| 03:15 | **Reveknalt1**: Dragonfly ×18 | **RobloxMea2009**: Ride-A-Pet Potion |
+| 03:15 | **zwmpire**: Tan Chow-Chow (MFR), Choco Penguin (MFR) | **stella_37731**: Amami Rabbit (MR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
