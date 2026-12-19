@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 14:11 UTC by the scrape workflow._
+_Updated 2026-12-19 14:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 14:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 79,828 | 2026-12-19T14:11 |
-| elve | 39 | 88,608 | 2026-12-19T14:10 |
+| amvgg | 39 | 80,008 | 2026-12-19T14:15 |
+| elve | 39 | 88,646 | 2026-12-19T14:16 |
 
-## AMVGG completed trades: 188,123 total
+## AMVGG completed trades: 188,177 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 3,178 |
+| 2026-12-19 | 3,232 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 14:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:11 | **stygianowlaltacc2**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6 | **ii_xcupid**: Shark Puppy |
-| 14:11 | **shybunnihaii**: Field Mouse (MFR) | **002002002002002P**: Alley Cat (MFR), Flaming Fox (MFR) |
-| 14:11 | **dunkrow2564**: Ride-A-Pet Potion | **MasterMaks2002uwu**: Snow Globe Box ×18 |
-| 14:11 | **puuuurrrraaawww**: Moonlight Moth (MR) | **thyrrone1**: Ride-A-Pet Potion ×9 |
-| 14:11 | **method611491**: Cryptid (MFR), S'mores Raccoon (MFR) | **Meowkittiikat**: Hedgehog (MFR), Rainbow Maker, Fallow Deer (MFR) |
-| 14:11 | **NariMarryMee**: Dire Stag (NR) | **thyrrone1**: Ride-A-Pet Potion ×4 |
-| 14:11 | **FRIK_RR**: Pain au Chat (M) | **thyrrone1**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 14:11 | **koukibuddy**: Banana Hat | **onllylena**: Ride-A-Pet Potion |
-| 14:11 | **NEFORKORYAGA**: Flamingo (R), Turtle (FR), Cabbit (FR), Goldfish (MFR), Princess Capuchin Monkey (NR), Pink Betta Fish (N), Wrapped Doll, Ruddy Duck (M), Easter Bunny (N), Emberlight, Tegu (M), Poodle (M), Quetzalcoatl (N), Red Fox (N), Toxic Kaijunior (N), Ice Cube (N), Kelp Raider (N), Possum (N) | **Stephanie58241**: Haetae (FR) |
-| 14:11 | **lovezgerthy**: Roadrunner ×4 | **marketkaaa_11**: Snow Globe Box ×12 |
-| 14:11 | **super_dishik**: Stray Cat Dragon | **iisunflower_sunyy**: Retired Egg ×4 |
-| 14:11 | **GL0Rl0**: Crocodile (R), Shark Puppy (R), Munchkin Cat ×2, Pig (R) | **lovelydove480**: Dalmatian (FR) |
-| 14:11 | **lovezgerthy**: Ribbon Seal (R), Ribbon Seal ×3 | **marketkaaa_11**: Snow Globe Box ×9 |
-| 14:11 | **Spooky_Quokka**: African Wild Dog (FR), Owl (NFR) | **cookiesgirl1122345**: Mini Pig (FR) ×2, Mini Pig, Goose (FR) ×4, Goose (R), Cabbit (FR) ×3, Alpaca (R), Sugar Glider (FR), Candicorn (FR), Munchkin Cat, Pig (FR) |
-| 14:11 | **BlackFireTheRabbit10**: Latte Kitsune (MFR) | **wldnsdlrnldudna**: Goose (FR) |
+| 14:15 | **PRO_SEEKER5678**: Elephant (R), Malaysian Tapir | **ISTJ_EVE**: Candicorn (R) |
+| 14:15 | **GabrielHeYuxuan769**: Reindeer Dragon ×13 | **goodman10043**: Ride-A-Pet Potion |
+| 14:15 | **MiLkas_20111**: Copycat, Purple Butterfly | **Badbi4cht**: Bunny Swirl (M) |
+| 14:15 | **katya_dura781**: Unicorn (N) | **vixyiiz**: Lebkuchilla ×3 |
+| 14:15 | **ItzKiaraWithIce**: Husky (N), 1000 Bucks Silk Bag | **Svdanurrr**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 14:15 | **Shara_xxS**: Hedgehog (FR), Cabbit (FR), Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Oggabogga100384**: Crow (FR) |
+| 14:15 | **6evesvokhaha**: Fly-A-Pet Potion ×4, Pet Handler Pro Certificate ×7 | **miamarlow**: Flamingo (FR) |
+| 14:15 | **lillygames_xx**: Skelicorn (NFR) | **Kageyami_Hoshigami**: Ride-A-Pet Potion |
+| 14:15 | **ell1n0ir**: Ride-A-Pet Potion ×2, Violet Friend (M) | **02_Hxl**: Moose Calf |
+| 14:15 | **daisyrose1357x**: Kangaroo (NFR), Ride-A-Pet Potion | **Lolik_32090**: Strawberry Shortcake Bat Dragon (FR) |
+| 14:15 | **akramovitch2008**: Cow (NFR) | **Dannienka**: Cabbit (FR), Peppermint Penguin (FR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
+| 14:15 | **WHOISY4NAA**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **adoptme_lo811**: Fallow Deer (FR) |
+| 14:15 | **wolf20302035**: Lamb, Swan, Alicorn, Huntsman Robin, Teddy Bear Friend (N) | **icns7777**: Fly-A-Pet Potion ×2 |
+| 14:15 | **S_adakooo**: Kangaroo (FR), Sakura Spirit (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3, Lebkuchilla | **YTKA_StrayKids**: Sugar Glider (FR) |
+| 14:15 | **XG15D**: Pupcicle ×3 | **Lcllyp0pz**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
