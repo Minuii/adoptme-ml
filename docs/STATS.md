@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 07:31 UTC by the scrape workflow._
+_Updated 2026-12-19 07:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 07:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 65,236 | 2026-12-19T07:30 |
-| elve | 39 | 71,869 | 2026-12-19T07:30 |
+| amvgg | 39 | 65,589 | 2026-12-19T07:40 |
+| elve | 39 | 72,405 | 2026-12-19T07:40 |
 
-## AMVGG completed trades: 186,516 total
+## AMVGG completed trades: 186,555 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 1,571 |
+| 2026-12-19 | 1,610 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 07:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:30 | **beaaarr2**: Siamese Cat (R), Dragonfruit Fox (NR) | **taburetkablo**: Mermicorn (R) |
-| 07:30 | **XxMystical_Boba**: Silverback Gorilla (MFR), Fly-A-Pet Potion, Wild Boar | **Zoneqn**: Haetae (FR) |
-| 07:30 | **shevqn**: Bolt (M), 2026 Birthday Butterfly (M) | **Yurika_Xleb**: Fly-A-Pet Potion |
-| 07:30 | **dian_diW**: Green-Chested Pheasant, Snowy Cookie, Alicorn, Blue Whale, Pilot Gull (N), Puma (N) | **agemgfx5**: Ride-A-Pet Potion |
-| 07:30 | **SashaaXD0**: Ride-A-Pet Potion ×2 | **GabrielHeYuxuan769**: Lebkuchilla ×2 |
-| 07:30 | **GabrielHeYuxuan769**: Reindeer Dragon ×13 | **Sam_CloudXDAlt**: Ride-A-Pet Potion |
-| 07:26 | **TD_ROJOS**: Werewolf (MFR) | **stvrestial**: Peppermint Penguin (R), Harp Seal (MR), Green Butterfly (MFR), Jester Dragon (NFR), Jester Dragon (NR), Green-Chested Pheasant (MFR), Golden Jaguar (M), Pudding Cat (M) |
-| 07:26 | **ivryhrnoe**: Cow (R) | **jaja1234opp3**: Chocolate Chip Bat Dragon (FR) |
-| 07:26 | **Liaaa_sukakucing**: Rain Cloud Hat, 2022 Birthday Party Horn, Pet Handler Pro Certificate ×5, Spring Bunny Nose, Pink Cat Ear Headphones | **Sirswagalishsus**: Copycat (NR), Copycat (N) |
-| 07:26 | **LvxlyCloudz**: Lebkuchilla (M), Christmas Egg, Unicorn Horn, S'mores Raccoon (M), Santa Hat | **bisqidoll**: Matcha Cat (MFR) |
-| 07:26 | **moonlightnovax**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 | **NURSAUKZ**: Arctic Fox |
-| 07:26 | **shastyn013**: Candy Hare (N) | **Cyxaruk_9877**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
-| 07:26 | **vanilla_ice666**: Mini Pig, Fly-A-Pet Potion | **vewuri**: Arctic Reindeer (FR) |
-| 07:26 | **FabiiAvitia09**: Snowshoe Hare ×3 | **Andres_agent**: Reindeer Dragon |
-| 07:26 | **dessertsanddrinks**: Ride-A-Pet Potion | **camiilita_7w7**: Candyfloss Mega Neon Paint |
+| 07:35 | **makcik_sakinah30**: Fly-A-Pet Potion | **MoonintheEarth_Luna**: Reindeer Dragon ×18 |
+| 07:35 | **salvador304D5**: Dalmatian (FR), Rainbow Maker, Shark Puppy (FR) | **milkdeavena**: Balloon Unicorn (FR) |
+| 07:35 | **l3in_d**: Reindeer Dragon ×18 | **prokag72**: Fly-A-Pet Potion |
+| 07:35 | **Kids_535353**: Lebkuchilla | **Fulyatiky**: Ride-A-Pet Potion |
+| 07:35 | **Liza_r123456**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5 | **AParentsAccountt**: Pig (R) |
+| 07:35 | **cwursedletter**: Purrowl ×3 | **Moonqskk**: Snowy Bear ×4 |
+| 07:35 | **DragonxWCooki3mWWrai**: Snowy Cookie ×4 | **ItssMeBrookie**: Ride-A-Pet Potion |
+| 07:35 | **theycallmerubbie**: Christmas Pudding Pup | **Dark_ch0c0lat**: Snowball Pug, Cake Friend, Hamster, Bunny Swirl, Kiwi, Hippo, Lynx (R) |
+| 07:35 | **lemur_live**: Sushi Penguin, Mexican Wolf (N), Thunderfisher (N) | **immuisa1**: Ride-A-Pet Potion |
+| 07:35 | **Reveknalt1**: Dragonfly ×18 | **Andres_agent**: Ride-A-Pet Potion |
+| 07:35 | **cutetel350**: Snowy Walrus (M) ×3, Snowy Cookie (N) ×2 | **blushbyelle**: Strawberry Hatchlings |
+| 07:35 | **Goffrua3**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×2 | **Paipapaprapaa**: Border Collie (FR) |
+| 07:35 | **blushbyelle**: Ride-A-Pet Potion | **Hary4ka_love**: Snow Globe Box ×18 |
+| 07:35 | **delvinhenlie2010**: Ride-A-Pet Potion ×2, Monkey (N), Halloween Blue Scorpion (R) | **Arsen92346**: Ginger Cat (MFR) |
+| 07:35 | **WhinyBuny**: Fly-A-Pet Potion, Ride-A-Pet Potion ×6 | **Marmarlovetoplay**: Strawberry Hatchlings |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
