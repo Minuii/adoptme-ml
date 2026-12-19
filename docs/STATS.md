@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 10:41 UTC by the scrape workflow._
+_Updated 2026-12-19 10:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 10:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 72,051 | 2026-12-19T10:40 |
-| elve | 39 | 79,933 | 2026-12-19T10:40 |
+| amvgg | 39 | 72,232 | 2026-12-19T10:45 |
+| elve | 39 | 79,971 | 2026-12-19T10:46 |
 
-## AMVGG completed trades: 187,204 total
+## AMVGG completed trades: 187,251 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 2,259 |
+| 2026-12-19 | 2,306 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 10:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:36 | **clarisa_may21**: Frost Fury (FR) | **ririrosi**: Strawberry Hatchlings |
-| 10:36 | **RohanXianCreates_YT**: Arctic Reindeer (FR) | **bsc0603**: Turtle (FR) ×2 |
-| 10:36 | **cya_adoptmechallange**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **mersedes_lovely**: Frost Fury (FR) |
-| 10:36 | **donnotinteract**: Pancake Stack, Spring Bunny Feet | **adoptmel781**: Spring Bunny Hood |
-| 10:36 | **OwlJuicy**: Alicorn (MFR) | **Nastya_Gownastya**: Ride-A-Pet Potion ×4 |
-| 10:36 | **Meiilia5**: Strawberry Hatchlings | **eivylia**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
-| 10:36 | **CAMOCBET**: Golden Lettuce | **auliya_indo1**: Ride-A-Pet Potion ×2 |
-| 10:36 | **Jayden_3N7**: Border Collie (NFR) | **SpinsStars_8**: Leviathan (NFR), Kiwi (NR), Glormy Hound (NR), Glormy Leo (NR), Fly-A-Pet Potion, Ride-A-Pet Potion, Space Whale (N) |
-| 10:36 | **KailaLucy09**: Kiwi Kiwi, Ride-A-Pet Potion, Fly-A-Pet Potion, Toucan (FR), Little Lamb (N), Shiba Inu (N), Ginger Cat (N), Thunderfisher (N), Pinkypillar (N) | **Beronika_40**: French Bulldog (N) |
-| 10:36 | **VintageMaxx**: Cabbit (N) | **martha_almeyda**: Turtle (MFR) |
-| 10:36 | **krytoutwix**: Harp Seal, Sheepdog Ducky (M), Sunflower Friend, Violet Friend, Retired Egg ×2 | **alina39482**: Fly-A-Pet Potion |
-| 10:36 | **Bebebebebbejsja**: Canadian Goose (MR) | **I_KermitDEATH**: Aussie Egg |
-| 10:36 | **GUSIK_TOPCHIC**: Fly-A-Pet Potion, Ride-A-Pet Potion | **iuniblak0**: Hawk (NFR) |
-| 10:36 | **lIIIllIllllIIIIIIII**: Lebkuchilla | **Keona_Zoy**: Ride-A-Pet Potion |
-| 10:36 | **kierraotheracc2**: Tiny Wings, Spring Bunny Hood, Spring Bunny Nose, Reindeer Dragon (MFR), Blue Boohoo Mega Neon Paint | **rare26500**: Lebkuchilla ×17 |
+| 10:45 | **cat_anna2003**: Frost Dragon (FR) | **yuri_dragon32**: Cabbit (FR) ×3, Goose (FR), Rainbow Maker, Turtle (FR) |
+| 10:45 | **iamnoonetobehere**: Munchkin Cat (N), Strawberry Hatchlings, Fly-A-Pet Potion, Ride-A-Pet Potion | **ShadowYTW**: Cabbit (FR) |
+| 10:45 | **ShadowYTW**: Mini Pig (FR), Copycat | **Kitkatbars2020**: Kangaroo (NFR), Kangaroo (FR) |
+| 10:45 | **adoptrade12**: Bolt (MR), Sunflower Friend (M), Mochi Meow (N) | **GG_GILSPRO**: Ride-A-Pet Potion ×2 |
+| 10:45 | **qwo0wer1**: Cabbit (FR), Matcha Cat (R), Fly-A-Pet Potion ×2 | **Hasiiiiiiiiiiiii**: Chocolate Dutch Guinea Pig (MFR), French Bulldog (MFR) |
+| 10:45 | **biyafleurxadm**: Crystal Egg ×18 | **Hasiiiiiiiiiiiii**: Ride-A-Pet Potion |
+| 10:45 | **mystqke**: Polar Bear, Meerkat (R), Diamond King Penguin (NR), Hydra (MFR) | **thyrrone1**: Kangaroo (FR) |
+| 10:45 | **LoriDreamy123**: Unicorn Horn, Ballet Swan ×2, Water Rabbit (R) | **thyrrone1**: Turtle (FR) |
+| 10:45 | **trecnor**: Flamingo (FR), Border Collie | **xR0S4Xx**: Candicorn (FR), Candicorn |
+| 10:45 | **maxwertaq**: Peppermint Penguin (FR), Turtle (R), Kangaroo (FR) ×2, Pet Handler Pro Certificate ×2 | **thyrrone1**: Evil Unicorn (FR) |
+| 10:45 | **freak2zeke**: Harp Seal (N), Flash Weasel | **Sweet_Butter1049**: Strawberry Hatchlings |
+| 10:45 | **chiefkeezzf**: Dango Penguins (MFR), Monkey (MFR) | **strwbshortcakie**: Cerberus (MFR) |
+| 10:45 | **LOLUwUCO**: Hedgehog (FR), Aussie Egg, Christmas Pudding Pup, Owlbear | **zyl0ttie_0rr**: Goose (FR), Cabbit (R) |
+| 10:45 | **killerlaura2010**: Strawberry Hatchlings (M), Candicorn | **Puresksxz**: Crow (FR) |
+| 10:45 | **0MGSARAY**: Frost Fury (FR), Mummy Spider (M), Caramelgeist (M) | **yhg7gt779t**: Albino Bat (N), Toy Monkey (N), Llama |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
