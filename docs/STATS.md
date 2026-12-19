@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-19 22:26 UTC by the scrape workflow._
+_Updated 2026-12-19 22:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 59 | 2026-11-11T1036Z | 2026-12-19T2131Z |
+| elve | 60 | 2026-11-11T1036Z | 2026-12-19T2231Z |
 | amvgg | 157 | 2026-11-11T1036Z | 2026-12-19T1531Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 98,558 | 2026-12-19T22:26 |
-| elve | 39 | 110,431 | 2026-12-19T22:25 |
+| amvgg | 39 | 98,758 | 2026-12-19T22:30 |
+| elve | 39 | 110,467 | 2026-12-19T22:30 |
 
-## AMVGG completed trades: 190,906 total
+## AMVGG completed trades: 190,921 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 5,961 |
+| 2026-12-19 | 5,976 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 22:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:21 | **Robloxiant3x7a4m9v**: Diamond Unicorn (NFR) | **Yourfavourited1mond**: Frostbite Cub (N) |
-| 22:21 | **jilucie2010**: Snowy Bear (M) | **Yourfavourited1mond**: Ride-A-Pet Potion |
-| 22:21 | **Higher_Tiers**: Fly-A-Pet Potion, Tealwood Monster ×2 | **Badbi4cht**: Ride-A-Pet Potion ×2 |
-| 22:21 | **GetCursedMwah**: Gingerbread Friend | **memori_193**: Purrowl |
-| 22:21 | **notshino04**: Reindeer Dragon ×11 | **00z_u**: Ride-A-Pet Potion |
-| 22:21 | **Malej_Zee**: Shadow Dragon (NFR), Giraffe (NFR), Giraffe (FR), Frost Dragon (NFR) | **KIASPL4NETXO**: Shadow Dragon (MFR), Unicorn Backpack, Ride-A-Pet Potion |
-| 22:21 | **busygonejellyfishing**: Strawberry Shortcake Bat Dragon (FR), Arctic Dusk Dragon (R) | **monewoo99**: Cabbit (FR) |
-| 22:21 | **Vitek_228666**: Munchkin Cat (R) | **fill_200021**: Ride-A-Pet Potion ×12 |
-| 22:21 | **D3VV0NN**: Cryptid (FR), Cabbit (FR), Pancake Stack, Spring Bunny Nose | **PrincessPowerLolz**: Balloon Unicorn (FR) |
-| 22:21 | **Erickztt16**: Cabbit | **ALTACCOUNTTT435**: Strawberry Shortcake Bat Dragon (FR) |
-| 22:21 | **nole93284**: Hare (MFR), Unicorn Horn, Tiny Wings | **PerahiiSpy**: Groundhog (MFR) |
-| 22:21 | **deadlylifty**: Burger Bear (N) | **1RR3PL4C4BL3**: Ride-A-Pet Potion ×2 |
-| 22:21 | **hogwartslover20000**: Dalmatian (R), Peppermint Penguin (FR), Turtle (FR), Cow (FR) | **bl0xby**: Crow (FR) |
-| 22:21 | **Whitz_k**: Cow (NFR), Cow (R), Zombie Buffalo (NFR), Mushroom Friend (MFR), Ride-A-Pet Potion, Leopard Shark, Pink Cat | **Spirit10386**: Crow (FR) |
-| 22:21 | **isi_nelly0**: Candicorn | **putridiecro**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion, Kaijunior (N) |
+| 22:30 | **qwtalia**: 2026 Birthday Butterfly (M) ×2 | **Dinkarrt**: Ride-A-Pet Potion |
+| 22:30 | **vlxxpire**: Ride-A-Pet Potion | **Halaaa7397**: Reindeer Dragon ×10 |
+| 22:30 | **SierraPlayzADM**: Bunny Swirl (M) | **12anastasiya2008**: Bunny Swirl (NR), Fly-A-Pet Potion ×3 |
+| 22:30 | **Lin2a25**: Teddy Bear Friend (N), Reindeer Dragon ×2, Clumpty (N), Granny Wolf (N), Three Blind Mice, Orangutan (N), Huntsman Robin, Donkey (N), Poodle (N), Camel (N), Budgie Witch (N), Ms. Muffet (N), Princess Mare (N), Mouse (N) | **arik_135**: Ride-A-Pet Potion |
+| 22:30 | **Apocosi10268**: Balloon Unicorn (FR), African Wild Dog (FR), Cryptid (R), Mini Pig (R), Sugar Glider (FR) | **rainthatxx**: African Wild Dog (NFR) |
+| 22:30 | **Wizard_6321**: Lavender Dragon (NR), Ride-A-Pet Potion | **GabyOtak00**: Arctic Fox (R) |
+| 22:30 | **muniradypa**: Reindeer Dragon ×12 | **sad_300115**: Ride-A-Pet Potion |
+| 22:30 | **sweetpeabrains**: Rose Dragon (MFR) | **hollywoodwow1**: Rose Dragon (M) |
+| 22:30 | **LagnerVove**: Stray Cat Dragon (M) | **oreocatking**: Reindeer Dragon ×15 |
+| 22:30 | **sele_snn**: Dodo (MFR), Gargoyle (MFR) | **mitski_lover03**: Toy Monkey (MFR), Orange Butterfly (MFR) |
+| 22:30 | **1qeers**: Mermaid Mansion | **therealsalma6**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 22:30 | **varmitrof**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×3, Banana Hat | **Vitek_228666**: Border Collie |
+| 22:30 | **slushymynoobs**: Alpaca (MFR), Cabbit (MFR), Unicorn Horn ×2, Spring Bunny Hood, 2022 Birthday Cupcake Shoes | **Lauvinjaa**: Cryptid (MFR) |
+| 22:30 | **Olesa_104**: Pupcicle (NR) | **Kisa0308**: Ride-A-Pet Potion ×2 |
+| 22:30 | **Anastasika_agent**: Pig (FR) | **v6mpireeee**: Munchkin Cat |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
