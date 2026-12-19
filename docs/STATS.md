@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 11:56 UTC by the scrape workflow._
+_Updated 2026-12-19 12:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 11:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 74,824 | 2026-12-19T11:56 |
-| elve | 39 | 82,970 | 2026-12-19T11:55 |
+| amvgg | 39 | 74,988 | 2026-12-19T12:00 |
+| elve | 39 | 83,015 | 2026-12-19T12:01 |
 
-## AMVGG completed trades: 187,519 total
+## AMVGG completed trades: 187,535 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 2,574 |
+| 2026-12-19 | 2,590 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 11:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:56 | **DontTrustPeopleHere**: Arctic Fox | **likadbsv1**: Ride-A-Pet Potion ×9 |
-| 11:56 | **tarrace_house**: Rubber Ducky Box ×18 | **likedyour3**: Ride-A-Pet Potion |
-| 11:56 | **lo0vyyu**: Crystal Egg ×18 | **kitty_wotriz**: Ride-A-Pet Potion |
-| 11:56 | **clalouetciedh**: Dragonfly ×18 | **margo_rinchik**: Ride-A-Pet Potion |
-| 11:56 | **Struzzi2020**: Strawberry Shortcake Bat Dragon (NFR), Unicorn (MFR) | **sleepy_s0ren**: Cabbit (NFR) |
-| 11:56 | **dian_diW**: Ride-A-Pet Potion, Snowy Bear (N) | **m_uf1n**: Glormy Dolphin (N) |
-| 11:56 | **IPRAYTO_SWINUB**: Polar Bear (NFR), Ride-A-Pet Potion | **iamdeffo5**: Glacier Moth (NR) |
-| 11:56 | **kiraaqqw**: Snowy Walrus (M) | **Nikusic_555**: Fly-A-Pet Potion |
-| 11:56 | **Ninetales138**: Halo, Tiny Wings | **paulamaganda11**: Alpaca (R) |
-| 11:56 | **ClaireyEggs23**: Reindeer Dragon ×12 | **Andrea50821**: Ride-A-Pet Potion |
-| 11:56 | **ItzKiaraWithIce**: Parrot, Fly-A-Pet Potion, Ride-A-Pet Potion | **cuentasvacas4**: Hedgehog (FR), Arctic Reindeer (FR), Goose (FR) |
-| 11:56 | **Varya2013_0**: Ride-A-Pet Potion, Snowy Walrus ×2 | **nemuilynn**: Dango Penguins |
-| 11:56 | **Kachan_kun123321**: Arctic Reindeer (FR), Pig (NFR), Ride-A-Pet Potion | **aya_tika1000**: Hedgehog (FR) |
-| 11:56 | **MainInMyFriendList**: Ride-A-Pet Potion | **desirevic**: Dango Penguins |
-| 11:56 | **method611491**: Crow (NFR), Parrot (NFR), Parrot (FR), Ninja Monkey (NFR) | **ChubbyPandaCakee**: Cryptid (MFR) |
+| 12:00 | **Gamer234Suchti4acc**: Kangaroo (NFR), Frostbite Bear (FR), Fairy Bat Dragon (FR), Pig (R), Pig, Ride-A-Pet Potion | **Mira_8713**: Chocolate Chip Bat Dragon (NFR) |
+| 12:00 | **bajsungen62**: Santa Hat, Elf Hat | **cannotaffordme**: Ride-A-Pet Potion, Ice Cream Cone Hat |
+| 12:00 | **Naja_0055**: Pink Cat Ear Headphones, Cotton Candy Hat | **Alino4kalove_7**: Ride-A-Pet Potion ×2 |
+| 12:00 | **Needythoughts**: Fairy Bat Dragon, Ride-A-Pet Potion | **Alino4kalove_7**: Strawberry Hatchlings ×3 |
+| 12:00 | **rizzimurarikiiz**: Strawberry Hatchlings ×3, Ride-A-Pet Potion ×2 | **Alino4kalove_7**: Turtle (FR) |
+| 12:00 | **Bobo_Tsuya**: Cabbit (FR) ×2, Kangaroo (FR), Christmas Pudding Pup (R) | **BLACKCAT202015**: Cabbit (NFR) |
+| 12:00 | **wwexank**: Cow (R) | **Hello_Kitty20932**: Chocolate Chip Bat Dragon (FR) |
+| 12:00 | **vavonka_game**: Siamese Cat, Cow (FR), Turtle (FR), Polar Bear (R), Fly-A-Pet Potion ×2, Cow, Winged Tiger (FR), Arctic Fox (R), Flaming Fox (R), Ride-A-Pet Potion ×5 | **NomZixxx**: Crow (FR) |
+| 12:00 | **AzWasntTaken**: Crystal Egg ×18 | **kitty_wotriz**: Ride-A-Pet Potion |
+| 12:00 | **trythisrye8**: Goose (FR) ×2, Mini Pig (FR), Cabbit, Fly-A-Pet Potion | **Jfiemvh77**: Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (NFR) |
+| 12:00 | **Lilyy_Lynd**: Chihuahua (M) | **Cosmo_syx**: Ride-A-Pet Potion ×5 |
+| 12:00 | **EmmaShadowStream**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Love Letter | **Fracti0us**: Spring Bunny Hood |
+| 12:00 | **wiwp18**: Husky (MR) | **spwrinklss**: Peppermint Penguin (FR) |
+| 12:00 | **meowqi_08**: Lebkuchilla, Moose Calf, Spring Bunny Feet, Ride-A-Pet Potion | **Altapok83**: Papa Moose |
+| 12:00 | **Struzzi2020**: Silverback Gorilla (MFR) | **mikepower240508**: Arctic Reindeer (NFR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
