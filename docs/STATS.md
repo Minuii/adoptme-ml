@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 19:11 UTC by the scrape workflow._
+_Updated 2026-12-19 19:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 19:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 91,159 | 2026-12-19T19:11 |
-| elve | 39 | 101,695 | 2026-12-19T19:10 |
+| amvgg | 39 | 91,364 | 2026-12-19T19:15 |
+| elve | 39 | 101,746 | 2026-12-19T19:16 |
 
-## AMVGG completed trades: 189,878 total
+## AMVGG completed trades: 189,948 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 4,933 |
+| 2026-12-19 | 5,003 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 19:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:11 | **Anna_Flora1**: Ice Cream Cone Hat, Pink Cat Ear Headphones, Ride-A-Pet Potion, Pet Handler Pro Certificate | **10kx_xk10**: Blue Dog |
-| 19:11 | **cute_bunny123456p**: Flaming Fox (MR), Llama (MFR), Gaelic Fae (MFR), Dango Penguins (MFR), Unicorn Horn | **Cammie_plays1238**: Siamese Cat (MFR) |
-| 19:11 | **iiWxllowCloudz**: Snowshoe Hare ×4, Count Slothula | **Bebra_Leona999**: Snowshoe Hare (N) |
-| 19:11 | **ukekieran**: Pom Pom Lemming ×6, Snowy Walrus | **bbytcrushs**: Paint Sealer ×3 |
-| 19:11 | **Irek3008**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×6 | **0Miss_Ellis0**: Munchkin Cat (FR) |
-| 19:11 | **yearnforsaturn**: Shark Puppy (MFR), Fly-A-Pet Potion | **Yowsplll8**: Goose (NFR), Siamese Cat (R), Hare |
-| 19:11 | **kracnaia1**: Blue Jay (M) | **dishkaaa_qqii**: Ride-A-Pet Potion ×2 |
-| 19:11 | **Amiti63920**: Reindeer Dragon ×12 | **herfaklo**: Ride-A-Pet Potion |
-| 19:11 | **Selki_202**: Copycat | **Bartossssss7**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion |
-| 19:11 | **archivebni**: Pain au Chat (N) | **cutepinksugardelite**: Ride-A-Pet Potion |
-| 19:11 | **Syndhazeka1831**: Rubber Ducky Box ×9 | **yummymaks12**: Snowshoe Hare |
-| 19:11 | **HahaTigrica**: Boohoo (M), Red Squirrel (F) | **SantaniyxRBLX**: Fly-A-Pet Potion |
-| 19:11 | **HahaTigrica**: Yeti | **RealVeronnisaa**: Ride-A-Pet Potion |
-| 19:06 | **Copyology**: Majestic Pony (MFR), Slime (MFR), Purple Butterfly (NF), Diamond Ladybug (NFR) | **K1MM007**: Matcha Cat (MFR) |
-| 19:06 | **idktobehonestkj**: Chihuahua ×11 | **Sirivsdropbox**: Ride-A-Pet Potion ×2 |
+| 19:15 | **scarIetashes**: Arctic Reindeer (MFR), Irish Water Spaniel (MFR), Happy Clam (MFR), Meerkat (MFR) | **GrindAccount_N1**: Diamond Butterfly (MFR) |
+| 19:15 | **karasik552**: Goose (FR), Turtle (FR), Ratatoskr (MFR) | **ThatgirlAyano**: Hedgehog (FR) |
+| 19:15 | **D1v1ne_Muse**: Halloween White Ghost Dragon (MFR) | **mikepower240508**: Axolotl (MFR), Highland Cow (MFR), Kappakid (M), Glormy Dolphin (M), Dire Stag (M) |
+| 19:15 | **Hiro_qt8**: Crocodile | **milunilika**: Unicorn (MFR) |
+| 19:15 | **katxyria**: Angel Wings, 2022 Birthday Cake, 2022 Birthday Cupcake Shoes, Rain Cloud Hat, Toaster Hat | **1mpactOO**: Jekyll Hydra (NFR) |
+| 19:15 | **PatrickNotLuck**: Pupcicle, Slimingo Feather Teleporter, Dolphin Cruiser, Little Lamb, Dragonfly (N) | **SpinosaurusLover4Eva**: Lebkuchilla |
+| 19:15 | **emsgrax**: Strawberry Tortle, Christmas Pudding Pup | **eldiabloo646**: Fairy Bat Dragon (FR) |
+| 19:15 | **lovezgerthy**: Indian Leopard ×4 | **himary626**: Snow Globe Box ×9 |
+| 19:15 | **glotznd_1324**: Unicorn Horn | **disti1400**: Lebkuchilla ×16, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 19:15 | **Username193731**: Long Ermine Sticker, Wailing Mr. Whiskerpips Sticker | **juuxeri**: Mighty Haetyphoon Animated Sticker |
+| 19:15 | **juanayala1500**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **sophsroblocxacc2**: Santa Hat |
+| 19:15 | **m0rk0wka**: Count Slothula | **icanhasvip**: Burger Bear |
+| 19:15 | **m_uf1n**: White Amazon (FR) | **Dizzy_altxxx**: Ride-A-Pet Potion |
+| 19:15 | **lilystarn_2**: Unicorn | **melynagamer3**: Ride-A-Pet Potion |
+| 19:15 | **Trop1cxlMe1on**: Binturong (MFR), Spring Bunny Hood | **Itzz_Lizzy09**: Unicorn Horn |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
