@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 02:26 UTC by the scrape workflow._
+_Updated 2026-12-19 02:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 02:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 54,428 | 2026-12-19T02:26 |
-| elve | 39 | 59,452 | 2026-12-19T02:25 |
+| amvgg | 39 | 54,634 | 2026-12-19T02:30 |
+| elve | 39 | 59,469 | 2026-12-19T02:30 |
 
-## AMVGG completed trades: 185,490 total
+## AMVGG completed trades: 185,504 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 545 |
+| 2026-12-19 | 559 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 02:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:30 | **Kathleenthegamer5**: Caterpillar (MFR), Nessie (MFR), Hare (MFR), Cow (FR) | **129x956**: Sugar Glider (MFR) |
+| 02:30 | **nad1neAlt**: Chocolate Dutch Guinea Pig (M), Ride-A-Pet Potion | **natali27x11**: Munchkin Cat (N) |
+| 02:30 | **mxruth01**: Crystal Egg ×18 | **Memes_forthesoulalt**: Lebkuchilla |
+| 02:30 | **FiguFut12**: Royal Mistletroll (NF) | **Akauri_1**: Werewolf (NFR) |
+| 02:30 | **vikaaa0aaaa**: Goose (FR), Pig (FR), Ride-A-Pet Potion, Bear Hood | **werxwlfjeocsekfegw**: Dalmatian (FR) |
+| 02:30 | **TR0LLIES2**: Elephant (FR), Parrot (R) | **Hiimassr**: Evil Unicorn (NFR) |
+| 02:30 | **1TZ_N40M1**: Koi Carp | **langjsjs**: Snowy Cookie |
+| 02:30 | **hala201291**: Ride-A-Pet Potion | **Meiilia5**: Candy Cane Mega Neon Paint |
+| 02:30 | **Reaction1999**: Pig (R), Ride-A-Pet Potion | **xtrezz45**: Pumpkin |
+| 02:30 | **werxwlfjeocsekfegw**: Fly-A-Pet Potion | **ia_pud0r463791**: Invisible Wings |
+| 02:30 | **xXPurpleWingXx**: Guardian Lion (FR) | **El_black2020**: Reindeer Dragon ×12 |
+| 02:30 | **Real_Itzxbunnyx**: Owl (R) | **sobsbnni**: Frost Dragon Headband ×2, Frost Dragon Collar, Frost Dragon Backpack, Pig (FR), Pig (R), 2022 Birthday Party Hat, Tilcayo, Frostbite Bear, Kitty Biscuit, Gemstone Egg, Strawberry Hat |
+| 02:30 | **GabrielHeYuxuan769**: Reindeer Dragon ×13 | **nimalina463**: Ride-A-Pet Potion |
+| 02:30 | **myMain_neonhaetae**: Albino Monkey (MFR), Puffin (MFR) | **auntiexleah**: Strawberry Tortle (MFR), Dragonfruit Fox (MFR) |
 | 02:26 | **M1NKIY**: 2022 Birthday Cake, Pancake Stack, Pet Handler Pro Certificate | **0021xv**: Siamese Cat (FR) |
-| 02:26 | **abcdfree22**: Royal Capuchin Monkey (FR), Dodo, Kitty Bat (R) | **SelfL0vktwt**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 02:26 | **0tomach1**: Lebkuchilla | **reavessz**: Ram |
-| 02:26 | **Twisted_Moonl1ght**: Ride-A-Pet Potion ×8 | **Nayah206**: Strawberry Hatchlings |
-| 02:26 | **badbisnum**: Unicorn (NFR), Dango Penguins (NFR) | **hy_le0**: Werewolf (R) |
-| 02:26 | **vincecarlthe1**: Fly-A-Pet Potion ×11 | **0tohero_rahul**: Candyfloss Chick (FR) |
-| 02:26 | **Sweet_soul397**: Sugar Glider (FR), Ride-A-Pet Potion | **millieisswaggy**: Unicorn Horn, Christmas Pudding Pup (NFR) |
-| 02:26 | **roblox_user_8741108891**: Bat Dragon (NFR), Parrot (NFR), Giraffe (FR), Cryptid (R) | **Franciscobson**: Shadow Dragon (MFR) |
-| 02:26 | **itskayeeee**: Arctic Fox, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×8 | **0tohero_rahul**: Candyfloss Chick (FR) |
-| 02:26 | **xxtpycallavvery**: German Shepherd (MFR) | **STRAWBERR1T**: Owlbear (NFR), Dragonfruit Fox |
-| 02:26 | **WhinyBuny**: Tortoiseshell Guinea Pig (FR) | **P0PST4Rzzz1**: Strawberry Hatchlings, Spring Bunny Feet |
-| 02:26 | **user9461037**: Kangaroo (FR) ×4, Unicorn (NFR) ×4, Ride-A-Pet Potion | **C0xrbin**: Cryptid (FR) |
-| 02:26 | **Itspinkiepiniealixa**: Cow (NFR) ×2, Harp Seal (MFR), Candyfloss Chick (R), Shark Puppy (R), Rainbow Maker, Ram (N) | **alimohamd00**: Turtle (NFR), Lion (NFR), Arctic Reindeer (FR), Kangaroo (NFR), Blue Dog (R), Crocodile, Cow (FR), Cow (R), Kangaroo (FR) |
-| 02:26 | **candy_candy928**: Arctic Reindeer (FR), Ride-A-Pet Potion | **trade11759**: Munchkin Cat (N), Frost Fury (NFR), Tortoiseshell Guinea Pig |
-| 02:26 | **Raccoon41391**: Chocolate Dutch Guinea Pig | **Realbacon001576**: Reindeer Dragon ×3, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
