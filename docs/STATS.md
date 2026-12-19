@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 14:16 UTC by the scrape workflow._
+_Updated 2026-12-19 14:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 14:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 80,008 | 2026-12-19T14:15 |
-| elve | 39 | 88,646 | 2026-12-19T14:16 |
+| amvgg | 39 | 80,390 | 2026-12-19T14:25 |
+| elve | 39 | 89,229 | 2026-12-19T14:25 |
 
-## AMVGG completed trades: 188,177 total
+## AMVGG completed trades: 188,213 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 3,232 |
+| 2026-12-19 | 3,268 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 14:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:15 | **PRO_SEEKER5678**: Elephant (R), Malaysian Tapir | **ISTJ_EVE**: Candicorn (R) |
-| 14:15 | **GabrielHeYuxuan769**: Reindeer Dragon ×13 | **goodman10043**: Ride-A-Pet Potion |
-| 14:15 | **MiLkas_20111**: Copycat, Purple Butterfly | **Badbi4cht**: Bunny Swirl (M) |
-| 14:15 | **katya_dura781**: Unicorn (N) | **vixyiiz**: Lebkuchilla ×3 |
-| 14:15 | **ItzKiaraWithIce**: Husky (N), 1000 Bucks Silk Bag | **Svdanurrr**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 14:15 | **Shara_xxS**: Hedgehog (FR), Cabbit (FR), Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Oggabogga100384**: Crow (FR) |
-| 14:15 | **6evesvokhaha**: Fly-A-Pet Potion ×4, Pet Handler Pro Certificate ×7 | **miamarlow**: Flamingo (FR) |
-| 14:15 | **lillygames_xx**: Skelicorn (NFR) | **Kageyami_Hoshigami**: Ride-A-Pet Potion |
-| 14:15 | **ell1n0ir**: Ride-A-Pet Potion ×2, Violet Friend (M) | **02_Hxl**: Moose Calf |
-| 14:15 | **daisyrose1357x**: Kangaroo (NFR), Ride-A-Pet Potion | **Lolik_32090**: Strawberry Shortcake Bat Dragon (FR) |
-| 14:15 | **akramovitch2008**: Cow (NFR) | **Dannienka**: Cabbit (FR), Peppermint Penguin (FR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
-| 14:15 | **WHOISY4NAA**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **adoptme_lo811**: Fallow Deer (FR) |
-| 14:15 | **wolf20302035**: Lamb, Swan, Alicorn, Huntsman Robin, Teddy Bear Friend (N) | **icns7777**: Fly-A-Pet Potion ×2 |
-| 14:15 | **S_adakooo**: Kangaroo (FR), Sakura Spirit (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3, Lebkuchilla | **YTKA_StrayKids**: Sugar Glider (FR) |
-| 14:15 | **XG15D**: Pupcicle ×3 | **Lcllyp0pz**: Ride-A-Pet Potion |
+| 14:25 | **GAV_6066**: Irish Water Spaniel (NFR), Kookaburra (NR), Water Rabbit (MFR), Pancake Stack | **avasummerXt**: Cow (FR), Siamese Cat (R) |
+| 14:25 | **CAXAPOK8888_52**: Dalmatian (FR), Ride-A-Pet Potion | **aaaaaaaaaaaa7245**: Mini Pig (FR), Spring Bunny Hood, Ring-Tailed Lemur |
+| 14:25 | **LLLLLL1283**: Peppermint Penguin (NFR), Cow (NFR), Dire Wolf (MR), Fly-A-Pet Potion ×5 | **Blabubu_x**: Haetae (R), Arctic Reindeer (NFR) |
+| 14:25 | **Jessy85600**: Frost Dragon (FR) ×2, Copycat | **SecretlyRage**: Shadow Dragon (FR) |
+| 14:25 | **s_ixu**: Pig (NFR) | **Dasha122456777**: Fly-A-Pet Potion ×12 |
+| 14:25 | **Althafnnsaa**: Lebkuchilla | **jdhfbvdsj**: Ride-A-Pet Potion |
+| 14:25 | **TheRataYTQueso2**: Ghostly Cat (M) | **Amzner126**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 14:25 | **XxDa_DonutGirlxX**: Goose (FR), Clover Cow (MR) | **cocomdskmm**: Mini Pig (FR) |
+| 14:25 | **ddelicateblossom**: Diamond Dragon | **lilmlp**: Retired Egg ×9 |
+| 14:25 | **Zutory_BestSimp**: Elf Hat, Eaten Donut ×3 | **l_nUvUn**: Water Opossum (M), Black-Footed Ferret (M) |
+| 14:25 | **barbue_lipton**: Cerberus (FR) | **Zutory_BestSimp**: Elf Hat |
+| 14:25 | **Ksy26329**: Sea Slug (FR) | **Lerkooo_111**: Alley Cat (R), Propeller Hat, Sandwich Hat, Butter Knife, Haetyphoon |
+| 14:25 | **music_4everr7**: Goose (FR), Werewolf (FR) | **ISTJ_EVE**: Siamese Cat (NR) |
+| 14:25 | **Ilovegatos_heh**: Mecha Meow (MFR), Pain au Chat (M), Snowshoe Hare (M), Ezo Flying Squirrel (N) ×4, Chihuahua ×2, Pain au Chat ×2, Burger Boots, Butter Knife, Strawberry Shortcake Bow | **IMAO_Kiy23ALT**: Dango Penguins (M) |
+| 14:25 | **Z1NCHES**: Elephant (NFR), Ice Cream Cone Hat | **archuletafam2009**: Kangaroo (FR) ×2, Albino Monkey (FR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
