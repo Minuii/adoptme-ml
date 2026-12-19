@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 00:31 UTC by the scrape workflow._
+_Updated 2026-12-19 00:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 00:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 50,064 | 2026-12-19T00:30 |
-| elve | 39 | 55,112 | 2026-12-19T00:31 |
+| amvgg | 39 | 50,432 | 2026-12-19T00:40 |
+| elve | 39 | 55,635 | 2026-12-19T00:40 |
 
-## AMVGG completed trades: 185,087 total
+## AMVGG completed trades: 185,120 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 142 |
+| 2026-12-19 | 175 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 00:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:30 | **piinkglitterx**: African Wild Dog (FR) | **DiegoPro29328**: Haetae (FR), Siamese Cat |
-| 00:30 | **Illitfofasbr2**: Cabbit (R), Ride-A-Pet Potion ×4 | **onyx11414**: Lebkuchilla (N) ×2, Strawberry Hatchlings (N) |
-| 00:30 | **coolsers28**: Siamese Cat (MFR), Alley Cat (MFR), Sheeeeep (NFR) | **rastafarismo10**: Strawberry Tortle (MFR) |
-| 00:30 | **Nik6329c**: Lebkuchilla (N) | **Illitfofasbr2**: Strawberry Hatchlings |
-| 00:30 | **musiicals**: Copycat (R) | **soytradeadoraadopt**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 00:30 | **carolzinhac2009**: Happy Duckling (N) | **love_216716**: Pet Handler Pro Certificate |
-| 00:30 | **ervhkizyyy**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings (FR) | **WhinyBuny**: Goose (FR), Ride-A-Pet Potion |
-| 00:30 | **kakashk2335**: Fly-A-Pet Potion | **Aikoo_OwO**: Dango Penguins (FR) |
-| 00:30 | **Cherntao**: Parrot (FR), Crow | **nenadlry4**: Parrot (NFR) |
-| 00:30 | **TreasureChest033**: Owl (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Alley Cat | **Loveflowers871**: Balloon Unicorn (NFR) |
-| 00:30 | **loserr_blxssoms**: Mini Pig (NFR), Dalmatian (R), Goose, Cow (FR) ×3, Mini Pig (FR), Caterpillar, Spring Bunny Nose | **TreasureChest033**: Mini Pig (MFR) |
-| 00:30 | **TreasureChest033**: Mini Pig (FR), Unicorn Horn, Cow (N) | **rainthatxx**: Balloon Unicorn (FR) |
-| 00:30 | **k5ijo**: Blossom Snake (M), Emu (M), Urchin (M), Lunar Gold Tiger (N), Matcha Cat, Gingerbread Mouse (N), Gingerbread Mouse, Nutcracker Squirrel (N), Kiwi Kiwi, Kiwi, Neon Blue Skateboard, Black Rhino (M), Pterodactyl, Manta Ray ×4, Blue Jay | **revenant0_o**: Chocolate Bunny Balloon, Noob Balloon, Balloon, Heart Rattle, Witches Wand, Chinese Lantern, Fancy Umbrella, Easter Bunny Plush, Heart Plushie, Wooden Pogo, Inflatable Sword, Duck Stroller, Pizza Stroller, Teddy Skele, Bunny Carriage, Royal Carriage, Pumpkin Carriage, Unicorn Cycle |
-| 00:30 | **Diec19Nuevec**: Apple Owl (MFR) | **lluevex**: Kangaroo (FR) |
-| 00:30 | **ContentOtter9075**: Caelum Cervi (MFR), Orange Butterfly (MFR) | **Iman_Kazemi007**: Strawberry Penguin (MFR) |
+| 00:36 | **DuckyMuffinz**: Fresh Seafoam Mega Neon Paint | **vvsxlxx**: Crystal Egg ×18 |
+| 00:36 | **90andproud**: Gingerbread Friend ×18 | **piggyking1234567sis**: Lebkuchilla |
+| 00:36 | **jeonungi**: Jester Dragon (FR) | **Bunnyyfluttershy**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 00:36 | **2ooodna**: Lebkuchilla | **clarisa_may21**: Snow Globe Box ×18 |
+| 00:36 | **austinstropical**: Dalmatian (FR), Ride-A-Pet Potion | **luffy_6646**: Halo, Tiny Wings, Candicorn |
+| 00:36 | **nnoixz**: Ride-A-Pet Potion | **balen_112**: Snow Globe Box ×15 |
+| 00:36 | **Elmasinsano_392**: Snowy Cookie, Gecko ×2, Sunrise Duckling, Temple Friend ×2 | **Vyyivyyy**: Fly-A-Pet Potion |
+| 00:36 | **DDDDDDDDDDDDD444423**: Goose, Border Collie | **captaintov**: Dalmatian (FR) |
+| 00:36 | **LEXBOOSTIK**: Mini Pig (FR), Arctic Fox (FR), Frost Fury (FR), Fly-A-Pet Potion, Bunny Swirl (N), Golden Dragon (NR), Catte, Count Slothula (R), Maneki-Neko | **is_Hector**: Hedgehog (FR) |
+| 00:36 | **zwhkyx**: Tilcayo | **bradbethere_slender**: Pig (FR) |
+| 00:36 | **evescupid**: Cherry Blossom Flower Sticker ×6, Cherry Blossom Tree Sticker ×2, Well, Actually Walrus Sticker | **kit2805**: Tuxedo Cat |
+| 00:36 | **krimpriiz**: Turtle (FR) ×2 | **cuentasvacas4**: Mini Pig (FR) |
+| 00:36 | **cuthbertbean**: Cryptid (NR) | **kicioefxk**: Caelum Cervi (MFR), Goat (MFR), Choco Penguin (MFR), Dragonfruit Fox, Arctic Dusk Dragon (R), Ride-A-Pet Potion |
+| 00:36 | **C0SMICBL4ST**: Harp Seal (MR) | **livelycouture**: Siamese Cat (R), Unicorn |
+| 00:36 | **melinaftu**: Dire Stag (M), Zombie Wolf (MFR) | **IH3ARTJaden**: Cactus Friend (MFR), Firefly (MFR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
