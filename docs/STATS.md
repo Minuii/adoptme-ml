@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 17:01 UTC by the scrape workflow._
+_Updated 2026-12-19 17:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 17:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 86,129 | 2026-12-19T17:00 |
-| elve | 39 | 95,897 | 2026-12-19T17:01 |
+| amvgg | 39 | 86,493 | 2026-12-19T17:11 |
+| elve | 39 | 96,406 | 2026-12-19T17:10 |
 
-## AMVGG completed trades: 189,105 total
+## AMVGG completed trades: 189,171 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 4,160 |
+| 2026-12-19 | 4,226 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 17:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:56 | **DontCallMe2nd**: Mythic Egg ×2 | **Yiju0225**: Ride-A-Pet Potion |
-| 16:56 | **wlwlovs_77**: Ride-A-Pet Potion | **Sam_CloudXDAlt**: Hooray Pink Mega Neon Paint |
-| 16:56 | **ritualitz**: Sushi Penguin (MR), S'mores Raccoon (MR), Tasmanian Devil (MR), Chihuahua (M) | **carlifer2910**: Arctic Reindeer (FR) |
-| 16:56 | **02_Hxl**: Lava Dragon (R) | **iichrkw**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 16:56 | **lillygames_xx**: Ride-A-Pet Potion ×18 | **wkittenm**: Candicorn (FR) |
-| 16:56 | **puravida456789**: Cow (NFR), Turtle (NFR), Crocodile (FR) | **wnpwnpdl_1**: Balloon Unicorn (FR) |
-| 16:56 | **Kosmzjud**: Elephant (R), Turtle (FR) ×2, Sheeeeep (R), Dango Penguins (NR), Drake (R), Reindeer Dragon (R), Classic Trade Stand | **Ivsk_nl**: Amethyst Penguin (FR) |
-| 16:56 | **katawiiii**: Meerkat, Alicorn (NF), Island Tarsier (M), Magpie (N) | **CAT_29070**: Ballet Swan (FR) |
-| 16:56 | **AlluringMomenti**: Kangaroo (FR), Candicorn (FR) | **SrDanelia**: Cow (FR) |
-| 16:56 | **1tz_Miki**: Rotating Periscope, Reindeer Dragon ×2 | **DavidHarrizz5**: Pink Instant Camera |
-| 16:56 | **hotta_whp**: Peppermint Penguin (MFR), Munchkin Cat (MFR), Unicorn Horn, 2022 Birthday Party Hat, Spring Bunny Nose | **vera_bolt**: Balloon Unicorn (NFR) |
-| 16:56 | **kokolo138**: Pet Handler Pro Certificate, Fly-A-Pet Potion, Ride-A-Pet Potion ×9, Snow Cloud Wings | **sjlulu83**: Grim Dragon (FR) |
-| 16:56 | **muhawrr**: Crystal Egg ×18 | **Laktozik1**: Ride-A-Pet Potion |
-| 16:56 | **ruinedbleeded**: Fly-A-Pet Potion | **Dashka_46124**: Pet Handler Pro Certificate |
-| 16:56 | **XxrenolovexX1**: Fly-A-Pet Potion | **Gjhkgjhhfjhkjgl**: Pet Handler Pro Certificate |
+| 17:11 | **h4ppysunsh1ine**: Dalmatian (FR), Candicorn (FR), Candicorn (R), Matcha Cat (R), Dragonfruit Fox | **faizanbhai1**: Cryptid (FR) |
+| 17:11 | **M1ssing1nAction**: Fairytale Egg ×18 | **Guizlen_xD**: Pain au Chat |
+| 17:11 | **Witchperson98**: Frost Phoenix (MFR), Ride-A-Pet Potion, Blue Skateboard, Cattuccino (N) | **UNPOLLO777_XD**: Strawberry Shortcake Bat Dragon (FR) |
+| 17:11 | **Nik6329c**: Cow (FR), Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×3 | **setta_x3**: Mini Pig (FR) |
+| 17:11 | **Christmas67026**: Pet Handler Pro Certificate | **alipolinax**: Snow Cloud Wings, Strawberry Clip, Pink Butterfly Wings, Pink Hightops, Golden Walrus Crown |
+| 17:11 | **krytoutwix**: Binturong, Bobageist, Bee, Evil Basilisk | **super_dishik**: Ride-A-Pet Potion |
+| 17:11 | **desirevic**: Lebkuchilla | **lovrs_woniee**: Ride-A-Pet Potion |
+| 17:11 | **seiki094**: Fairy Bat Dragon (R), Ride-A-Pet Potion, Frost Dragon Headband | **vika777120**: Arctic Reindeer (FR) |
+| 17:11 | **lovezgerthy**: Clownfish ×4 | **Xaomao0o**: Snow Globe Box ×13 |
+| 17:11 | **mwz_12**: Goose (FR), Siamese Cat (NFR) | **feskss**: Cryptid (FR) |
+| 17:11 | **Oneran0**: Matcha Cat, Pet Handler Pro Certificate, Vol. 2 Pets Plus Sticker Pack | **ilovsigaen**: Frost Fury (FR) |
+| 17:11 | **0MGGCALSXO**: Turtle (FR), Turtle, Strawberry Shortcake Bat Dragon (F) | **KiaXias**: Fallow Deer (MFR) |
+| 17:11 | **Miss_Navyy**: Munchkin Cat (FR), Pig (FR), Ride-A-Pet Potion, Fly-A-Pet Potion | **vincecarlthe1**: Turtle (FR) |
+| 17:11 | **sweetie_pi48**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6 | **DioBrando_pidr**: Munchkin Cat |
+| 17:11 | **lovezgerthy**: Toasty Red Panda | **Xaomao0o**: Snow Globe Box ×6 |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
