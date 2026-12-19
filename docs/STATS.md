@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 08:56 UTC by the scrape workflow._
+_Updated 2026-12-19 09:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 08:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 68,235 | 2026-12-19T08:56 |
-| elve | 39 | 75,619 | 2026-12-19T08:55 |
+| amvgg | 39 | 68,420 | 2026-12-19T09:00 |
+| elve | 39 | 75,666 | 2026-12-19T09:01 |
 
-## AMVGG completed trades: 186,835 total
+## AMVGG completed trades: 186,854 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 1,890 |
+| 2026-12-19 | 1,909 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 08:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:51 | **ysaazik_0**: Cryptid (FR), Cryptid (R), Cryptid | **Hikonik**: Emperor Gorilla (MFR), Chocolate Chip Bat Dragon (FR) ×2, Candicorn (NFR), Cow (FR) |
-| 08:51 | **GabbrietteBechteI**: Peppermint Penguin (R) | **Dede_7dede**: Arctic Fox ×2, Rhino, Meerkat, Shrew, Silly Duck ×2, Chocolate Dutch Guinea Pig (N) |
-| 08:51 | **Jakegameing142**: Lion, Chicken (NR), Ride-A-Pet Potion | **rb_feel**: S'mores Raccoon (MR) |
-| 08:51 | **Altacc032010**: Chocolate Dutch Guinea Pig (MFR), Eco Brown Earth-Wizard Hat, Cowboy Saddle | **signedist**: Husky (MFR) |
-| 08:51 | **C0PHYAK**: Albino Monkey (NFR) | **Lerixiss**: Munchkin Cat, Arctic Fox, Fly-A-Pet Potion ×4, Crocodile (FR) |
-| 08:51 | **shabsiscute**: French Bulldog (N), Ride-A-Pet Potion | **jdjcnfjdjxfjfjxjcj**: Lebkuchilla (N) |
-| 08:51 | **keiy_rblx**: Goose (FR), Chihuahua (M) | **Gnome_Ana**: Mini Pig (FR) |
-| 08:51 | **poly0950**: Ride-A-Pet Potion ×5 | **TwiXq0**: Unicorn (NFR) |
-| 08:51 | **RobysWGFita**: Majestic Pony (R) | **jam0khurt**: Ride-A-Pet Potion ×2 |
-| 08:51 | **C0PHYAK**: Crocodile (R) | **armenialove25**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion |
-| 08:51 | **star_hugy**: Snowball Pug (N) | **BOLK_998**: Dango Penguins |
-| 08:51 | **Anya_gg8884**: Puffin | **Yumi_Rose8**: Ride-A-Pet Potion ×3 |
-| 08:51 | **wskdaks**: Goose (R) | **ariana205098**: Peppermint Penguin (FR), Red Squirrel (MFR), Snowy Cookie ×2 |
-| 08:51 | **ferxfermary**: Maneki-Neko, Dragon, Golden Dragon | **Crystals1127**: Ride-A-Pet Potion |
-| 08:51 | **cwanney**: Retired Egg ×4 | **Newacctogetrichh**: Bee |
+| 09:00 | **cartieronmywristt**: Fly-A-Pet Potion | **ET_9709**: Dragonfruit Fox (R) |
+| 09:00 | **cartieronmywristt**: Ride-A-Pet Potion | **GLITTER_OTTERBOY**: Dango Penguins |
+| 09:00 | **SweetieFoxReaI**: Parrot (FR) | **icns7777**: Cow (FR), Crocodile (NFR), Lion (NFR), Kangaroo (FR) ×2, Arctic Fox (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 |
+| 09:00 | **cartieronmywristt**: Fly-A-Pet Potion | **Vlduskii**: Dragonfruit Fox (R) |
+| 09:00 | **RistovN**: Giant Panda (FR) | **rkdwlgh0104**: Goose, Cabbit (FR), Cabbit (R), Turtle (FR), Fly-A-Pet Potion |
+| 09:00 | **FiresMiress**: Owl (FR), Lion (R) | **alex_858ig**: Cow (FR) ×6 |
+| 09:00 | **cIi7toru**: S'mores Raccoon | **rainbowunicorn126111**: Lebkuchilla |
+| 09:00 | **Vitek_228666**: Kangaroo (FR) | **krytoutwix**: Ride-A-Pet Potion ×18 |
+| 09:00 | **FortnitePro360God**: Cow (FR), Skelebat (N), Aye Aye (M), Sea Angel (N), Blossom Snake (N), Blue Cat Ear Headphones, Black Panther | **sangho01106**: Alpaca |
+| 09:00 | **hggfyj456**: Strawberry Shortcake Bat Dragon (FR), Queen Bee, Ride-A-Pet Potion, Toy Monkey, St Bernard | **isaiahswife67**: Turtle (FR), Jekyll Hydra (R) |
+| 09:00 | **OsoMaloso3478**: Clover Cow (M), Ice Cube (M), Sea Angel (M) | **the_legendary267alt**: Reindeer Dragon (MFR) |
+| 09:00 | **trecnor**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×7 | **rkdwlgh0104**: Monkey Box ×5 |
+| 09:00 | **anelyoda**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5, Emoji Scooter | **Kiwelsl**: Alley Cat (NR) |
+| 09:00 | **Nastikstanos_2018**: Cow (R) | **jeonungi**: Border Collie (R), Meerkat (NFR), Fly-A-Pet Potion ×2 |
+| 09:00 | **yeetimaheadout7**: Water Rabbit (M) ×9, Tiny Wings | **ammadOwO2**: African Wild Dog (FR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
