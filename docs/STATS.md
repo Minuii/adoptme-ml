@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 15:01 UTC by the scrape workflow._
+_Updated 2026-12-19 15:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 15:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 81,687 | 2026-12-19T15:00 |
-| elve | 39 | 90,662 | 2026-12-19T15:01 |
+| amvgg | 39 | 82,074 | 2026-12-19T15:11 |
+| elve | 39 | 91,263 | 2026-12-19T15:10 |
 
-## AMVGG completed trades: 188,411 total
+## AMVGG completed trades: 188,458 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 3,466 |
+| 2026-12-19 | 3,513 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 15:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:01 | **XG15D**: Pupcicle ×3 | **Hesven1000**: Ride-A-Pet Potion |
-| 15:01 | **wskdaks**: Goose ×2, Goose (R), Kangaroo (FR) | **dashe4kavbb**: Arctic Reindeer (FR), Cow (FR), Turtle (FR), Albino Monkey (FR), Pig (FR), Arctic Fox (R) |
-| 15:01 | **fridda1987**: Frostbite Bear (FR) | **patitasblandas**: Mrs. Whiskerpips (M), Mr. Whiskerpips (M) |
-| 15:01 | **alexandraelena_d**: Polar Bear (FR) | **booneti**: Brown Bear (FR) |
-| 15:01 | **robloxplayerzzxxc**: Cow ×2, Munchkin Cat | **irisjgh6**: Alpaca (R), Cabbit, Ride-A-Pet Potion |
-| 15:01 | **000200ABELLA**: Strawberry Hatchlings ×3 | **Im_DonntKnow**: Dango Penguins (MFR) |
-| 15:01 | **aeiiqxo**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4, Unicorn (R) | **Sofixzz122**: Crocodile (R) |
-| 15:01 | **Gavrysha_2011**: Headless Horse (N) | **p001torich**: Fly-A-Pet Potion |
-| 15:01 | **disparadact**: 2022 Birthday Party Hat | **11Anime_Love1**: Christmas Egg |
-| 15:01 | **TrvstedEmX**: Hooray ×10 | **larrvqx**: Fly-A-Pet Potion |
-| 15:01 | **silvergrillx**: Evil Unicorn (FR) | **doyoumissmyloveyet**: Strawberry Shortcake Bat Dragon (NFR) |
-| 15:01 | **ebatka1**: Cow (FR), Goose (R) | **Jeizen_playsroblox**: Strawberry Shortcake Bat Dragon (FR) |
-| 15:01 | **Addmydamnmainpls**: Lebkuchilla | **OnePieceLiveAction01**: Peach Owl |
-| 15:01 | **Honeymoney522**: Diamond Dragon, Diamond Griffin, Diamond Mahi Mahi, Oakee Wizard, Stray Cat Dragon, Skelicorn, Huntsman Robin | **Puvo_DaluYra**: Ride-A-Pet Potion |
-| 15:01 | **rokthe_rok**: Samoyed (N), Camel (N), Poodle (N), Teddy Bear Friend (N), Tree Frog (N), Island Tarsier (N), Ancient Dragon, Dragonfly | **ydjb51409**: Ride-A-Pet Potion |
+| 15:11 | **Hirohitoh3**: Purrowl ×12 | **XxxWeirdoThingXxx**: Ride-A-Pet Potion |
+| 15:11 | **mizixzy**: Siamese Cat (FR) | **Evelyn114231**: Zombie Buffalo (FR), Unicorn Horn |
+| 15:11 | **MARIATISHKA**: Shadow Dragon (FR), Parrot (FR), Cow (NFR), Cow (FR) | **Hank_MC2021**: Cryptid (MFR) |
+| 15:11 | **Mosh13mash**: Kangaroo (MFR) | **sugar_lover61**: Alpaca ×2, Fly-A-Pet Potion |
+| 15:11 | **jam0khurt**: Ride-A-Pet Potion ×5 | **chewytzuys**: Many Mackerel |
+| 15:11 | **Yzoox7**: Owl (FR), Candicorn (R) | **faizanbhai1**: Cryptid (NFR) |
+| 15:11 | **SmallestMascot**: Ride-A-Pet Potion ×16 | **3eyoxl**: Albino Monkey (FR) |
+| 15:11 | **Adoptmestocks3000**: Cow (FR), Goth Shoes | **WHOISY4NAA**: Strawberry Shortcake Bat Dragon (FR) |
+| 15:11 | **bunnilini**: Cryptid (MFR), Cabbit (FR), Halo, Crocodile (NFR), Rainbow Maker ×2, Unicorn Horn ×2, 2022 Birthday Cupcake Shoes, Spring Bunny Nose ×2, Spring Bunny Feet, Tiny Wings | **c9ien**: Haetae (MFR) |
+| 15:11 | **waruKosh**: Fly-A-Pet Potion ×9, Pet Handler Pro Certificate ×3 | **JsMiauMiau**: Llama, Bunny (MFR), Pig, Reindeer, Rhino, Swan, Dingo (MR), Drake, Silly Duck, Chicken |
+| 15:11 | **g4briela0_0**: Snow Monkey (N) | **livakss0**: Ride-A-Pet Potion ×9 |
+| 15:11 | **Ilovedarya35**: Goose | **suki_unsupervised**: Alpaca, Moose Calf, Fly-A-Pet Potion |
+| 15:11 | **CIU2004**: Jeff's Nametag | **pmpjmg1**: Ride-A-Pet Potion |
+| 15:11 | **Soloa_356**: Ant (N) | **Miss_Telegram1**: Samoyed |
+| 15:11 | **LeenHF02**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion ×6 | **vincecarlthe1**: Turtle (FR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
