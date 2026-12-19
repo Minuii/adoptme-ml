@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 19:41 UTC by the scrape workflow._
+_Updated 2026-12-19 19:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 19:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 92,352 | 2026-12-19T19:40 |
-| elve | 39 | 103,033 | 2026-12-19T19:40 |
+| amvgg | 39 | 92,543 | 2026-12-19T19:45 |
+| elve | 39 | 103,091 | 2026-12-19T19:46 |
 
-## AMVGG completed trades: 190,088 total
+## AMVGG completed trades: 190,102 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 5,143 |
+| 2026-12-19 | 5,157 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 19:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 19:45 | **Wizard_6321**: Halloween Black Ponycycle | **jellofox2009**: Paint Sealer ×9 |
+| 19:45 | **amvggholder**: Alpaca (R), Ride-A-Pet Potion | **Slyctix**: 2022 Birthday Party Hat, Lynx (MFR), Reindeer Dragon (MFR) |
+| 19:45 | **WinterDying**: Frostbite Bear (NFR), Ladybug (MFR), Ermine (M) | **0mzxii**: Alpaca (FR) |
+| 19:45 | **sonih_233**: Pom Pom Lemming ×18 | **octopus321cyech**: Kitty Biscuit |
+| 19:45 | **Biadg2009**: Snowy Cookie ×3 | **LittleMoonU_U**: Lebkuchilla |
+| 19:45 | **fallowdeeerz**: Fairy Bat Dragon (MFR), Aurora Fox (MFR), Sugar Axolotl (MFR), Copycat (MFR), Chocolate Chip Bat Dragon (FR), Glyptodon (MFR), 2022 Birthday Party Hat, Waffle Wyrm (MFR), Water Rabbit (NFR) | **elielyande**: Dalmatian (MFR) |
+| 19:45 | **restfulll0ve**: Clockwork Mouse (M), Ant (M), Zombie Chick | **TWINKAK241**: Ride-A-Pet Potion |
+| 19:45 | **Ribbxnbunni0**: Ezo Flying Squirrel | **y0ur_gyal01**: Eggnog Dog |
+| 19:45 | **Cayetanagamiz**: French Bulldog (MFR) | **Cocoxmistyyt**: Yeti (MFR), Pet Handler Pro Certificate |
+| 19:45 | **Kishka_Rosya**: Persian Cat (NR), Blue Cat (M) | **Julyja_1235**: Ride-A-Pet Potion |
+| 19:45 | **flea0510**: Pain au Chat ×2, Panda, Scarecrow Cat | **Diane6282011**: Pain au Chat (NR) |
+| 19:45 | **Sparkling_confetti21**: Japanese Snow Fairy | **icecreamncandyy**: Clockwork Mouse |
+| 19:45 | **Mnenormalno_0**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **kartoshka_spogriba**: Hot Doggo (R) |
+| 19:45 | **WhinyBuny**: Copycat (N), Moose Calf (NR), Spring Bunny Nose | **Maayas_17alt1**: Strawberry Hatchlings (N) |
 | 19:40 | **Cindydefense**: Shadow Dragon (FR), Giraffe, Matcha Cat (N) | **BeetleBug1010**: Diamond Butterfly (MFR), Orchid Butterfly (NFR), Diamond Butterfly (NFR) |
-| 19:40 | **hillstone_jkk**: Munchkin Cat (R), Fly-A-Pet Potion ×8, Pet Handler Pro Certificate, Ride-A-Pet Potion ×8 | **Vitek_228666**: Cow (FR) |
-| 19:40 | **were_tv32**: Pig, Strawberry Hatchlings (R), German Shepherd (NR), Kitsune (FR), Capricorn, Ride-A-Pet Potion | **rip_kauaX99**: Turtle (FR) |
-| 19:40 | **yummymaks12**: Unicorn | **melynagamer3**: Ride-A-Pet Potion |
-| 19:40 | **8mother_ShenHe8**: Cow (FR), Fly-A-Pet Potion ×2, Electric Hornet ×2 | **Tu_puccaaa**: Strawberry Shortcake Bat Dragon (FR) |
-| 19:40 | **c0l1sh**: Chameleon | **whatsaharv**: Pupcake |
-| 19:35 | **Mira_8713**: Copycat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **shabsiscute**: Candy Hare (NFR) |
-| 19:35 | **zxl0106**: Ride-A-Pet Potion ×2 | **ZZZZ_ZETA**: Lebkuchilla ×2 |
-| 19:35 | **katya_dura781**: Leopard Cat (M) | **1fruitsicaIs**: Lebkuchilla ×5 |
-| 19:35 | **Maayas_17alt1**: Lebkuchilla (M), Tilcayo | **katya_dura781**: Strawberry Hatchlings (N) |
-| 19:35 | **Lelofien**: Cow (FR), Nessie (R), Fly-A-Pet Potion | **bloodymedsss**: Winged Tiger (N) |
-| 19:35 | **Kai_BR3TT**: Hedgehog (FR), Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR), Cow (FR) ×2, Elephant (FR), Albino Monkey (FR), Candyfloss Chick (R), Crocodile (R), Bush Elephant (N), Unicorn Horn, Arctic Fox, Strawberry Hatchlings (R) | **o0age**: Giraffe (FR) |
-| 19:35 | **Mnenormalno_0**: Fairy Bat Dragon (FR), Crocodile (R), Blue Ringed Octopus (MFR), Royal Palace Spaniel (MFR), Toaster Hat ×2 | **Shhdhehdneirjndnd**: Rainbow Maker |
-| 19:35 | **ChiroAndJazmin**: Copycat | **Bartossssss7**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 19:35 | **sjskbdbsnsks**: Ride-A-Pet Potion ×2, Flower Aura | **DABTHEWHOLEHOUSE**: Unicorn (N) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
