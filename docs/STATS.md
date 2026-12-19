@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 01:40 UTC by the scrape workflow._
+_Updated 2026-12-19 01:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 01:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 52,753 | 2026-12-19T01:40 |
-| elve | 39 | 57,778 | 2026-12-19T01:40 |
+| amvgg | 39 | 52,922 | 2026-12-19T01:45 |
+| elve | 39 | 57,808 | 2026-12-19T01:46 |
 
-## AMVGG completed trades: 185,313 total
+## AMVGG completed trades: 185,316 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 368 |
+| 2026-12-19 | 371 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,6 +39,9 @@ _Updated 2026-12-19 01:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:45 | **xiivra**: Cow (NFR), Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×6 | **Diec19Nuevec**: Cryptid (FR) |
+| 01:45 | **Saji_Ls**: Cow (FR), Kangaroo (FR) ×2, Kangaroo (R), Albino Monkey (FR) ×2, Lion (FR), Irish Water Spaniel (R), Swan (N), Fly-A-Pet Potion ×5 | **archuletafam2009**: Parrot (FR) |
+| 01:45 | **AvaNari2010**: Christmas Pudding Pup (NR), Great Pyrenees (MR), Cactus Friend (M) | **fernanda_ssq**: Strawberry Shortcake Bat Dragon (FR) |
 | 01:40 | **lockefoo**: African Wild Dog (FR), 2022 Birthday Party Hat, Unicorn Horn, 2022 Birthday Cupcake Shoes, Rain Cloud Hat, Shrew (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **Exhowishpers**: Cryptid (NFR) |
 | 01:40 | **SHIVAISHTA**: Fly-A-Pet Potion, Ride-A-Pet Potion | **liza050993**: Biodome Home |
 | 01:40 | **SHIVAISHTA**: Strawberry Hatchlings (FR), Arctic Hare (N), Ride-A-Pet Potion, Glormy Crab (N), Fire Mare (N), Birthday Butterfly 2023 (N), Snow Globe Box | **lvrgqlrr**: Arctic Dusk Dragon (NFR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-19 01:40 UTC by the scrape workflow._
 | 01:40 | **Flowerbunny_90**: Ride-A-Pet Potion | **areroleplayercringe**: Lebkuchilla |
 | 01:40 | **j3hr5**: Ride-A-Pet Potion ×7 | **R4J3CT**: Strawberry Hatchlings (R) |
 | 01:40 | **LUNARpetscreator**: Giraffe (FR), Turtle (FR) | **tessatimbits**: Hedgehog, Hedgehog (NFR), Giant Panda (FR), Christmas Pudding Pup |
-| 01:40 | **Arose_bells**: Evil Unicorn (FR), Mini Pig (R), Goose (FR) ×2, Alpaca, Hot Doggo (R), Hot Doggo, Turtle (FR), Cow (R), Arctic Fox (NFR), Arctic Fox (NR), Pig (NR), Kangaroo (FR), Rain Cloud Hat, Candicorn (FR), Candicorn (R), Many Mackerel (R), Polar Bear (FR) | **op_con0**: Shadow Dragon (FR) |
-| 01:40 | **damiris_32**: Ride-A-Pet Potion, Kitty Biscuit, Bee (MFR), Skelicorn (MR), Dark Choccybunny (MR), Elf Hat, Skelicorn (M), Poodle (MFR), Lunar Tiger (NR), Skeleton Winged Glider | **wldyd_6**: Super Jetpack |
-| 01:35 | **ChikTubix_YT**: Snow Globe Box ×4 | **ppomkoo**: Retired Egg ×7 |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
