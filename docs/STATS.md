@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 14:31 UTC by the scrape workflow._
+_Updated 2026-12-19 14:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 14:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 80,594 | 2026-12-19T14:30 |
-| elve | 39 | 89,258 | 2026-12-19T14:30 |
+| amvgg | 39 | 80,964 | 2026-12-19T14:40 |
+| elve | 39 | 89,888 | 2026-12-19T14:40 |
 
-## AMVGG completed trades: 188,252 total
+## AMVGG completed trades: 188,295 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 3,307 |
+| 2026-12-19 | 3,350 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 14:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:30 | **XxKoshkaEvaxX**: Snowy Bear ×2 | **Amvggtradessiiee**: Snowy Walrus |
-| 14:30 | **Red_FilmShanks**: Mini Pig (FR) | **frendicol88**: Arctic Reindeer (FR) |
-| 14:30 | **martins10530**: Kangaroo (FR) | **Not_salam1**: Ride-A-Pet Potion ×3, Albino Monkey (R) |
-| 14:30 | **ForeverYoung3014**: Unicorn (NR), Golden Unicorn (NFR), King Bee (MFR), Great Pyrenees (MFR) | **Goodnews2013**: Turtle (FR) |
-| 14:30 | **Not_salam1**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3 | **icns7777**: Arctic Fox (FR) |
-| 14:30 | **itskittiedolly**: Ride-A-Pet Potion, Snowshoe Hare | **XWanwanxX**: Lebkuchilla |
-| 14:30 | **Vsqqxx**: Fresh Seafoam Mega Neon Paint | **HoliviaGold**: Campfire Stories Mega Neon Paint |
-| 14:30 | **pwupi_spwinkl**: Water Rabbit (MFR), Propeller Hat, Rain Boots, Elf Hat, Jeff's Nametag, Pink Cat Ear Headphones, Bready Necklace, Mighty Haetyphoon Animated Sticker | **mariacataleya3**: Goat (NFR) |
-| 14:30 | **cu1tebun**: Rain Cloud Hat, Toaster Hat | **cherryyz2008**: Siamese Cat, Ride-A-Pet Potion |
-| 14:30 | **coralthefishh**: Mini Pig, Unicorn Horn | **versacespaw**: Husky (MFR), Yeti (MFR), Dragonfruit Fox (MR) |
-| 14:30 | **Anya_gg8884**: Dalmatian (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Kids_535353**: Unicorn Horn, Alpaca (R) |
-| 14:30 | **HazelParker9**: Golden Lettuce | **Bibisiwan**: Ride-A-Pet Potion ×2 |
-| 14:30 | **L17LYR0S3**: Owl (FR), Crow (FR) | **crown12256**: Hot Doggo (MFR) |
-| 14:30 | **11Anime_Love1**: Copycat (NFR), Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×3, Snowy Walrus | **fitt04_08**: Sugar Glider (FR) |
-| 14:30 | **XxXlusebaXxXUwU**: Skelicorn (N), Pupcicle (N) | **FIurryball1234**: Ride-A-Pet Potion ×2 |
+| 14:40 | **Baki_bns8**: Reindeer Dragon ×13 | **Bibisiwan**: Ride-A-Pet Potion |
+| 14:40 | **X_xSpinfly**: Reindeer Dragon ×11, Ms. Muffet ×7 | **hi_baby284**: Ride-A-Pet Potion |
+| 14:40 | **chipsyZdupy183**: Cotton Candy Hat, Dumpling Friend Hat | **escupirv**: Banana Hat |
+| 14:40 | **viv0vi0**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×3, Hippogriff (N), Ghost Dog (N) | **aeiiqxo**: Mini Pig (FR) |
+| 14:40 | **lo0vyyu**: Crystal Egg ×18 | **Astral_Knight3**: Ride-A-Pet Potion |
+| 14:40 | **rare26500**: Blue Boohoo Mega Neon Paint | **gabdoptme**: Ride-A-Pet Potion |
+| 14:40 | **bermido80**: Pet Handler Pro Certificate | **Olive4ubaba**: Ride-A-Pet Potion ×2 |
+| 14:40 | **Amiti63920**: Reindeer Dragon ×12 | **itzGalaxystarplayzYT**: Ride-A-Pet Potion |
+| 14:40 | **gabdoptme**: Ride-A-Pet Potion | **mrmolletes528**: Blue Boohoo Mega Neon Paint |
+| 14:40 | **sightcanbehere**: Reindeer Dragon ×9, Glyptodon Ducky | **love_mee2382**: Ride-A-Pet Potion |
+| 14:40 | **ddggdjdjy**: Glormy Dolphin (M) | **Dima_sosca**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 14:40 | **SilaEnte**: Border Collie (FR), Pink Cat (FR) | **KinaToons**: Chicken (MFR) |
+| 14:40 | **dtOvsq**: Giant Blue Scarab, Pain au Chat, Chihuahua, Hooray | **santaqatita**: Ride-A-Pet Potion |
+| 14:40 | **1Niosha2**: Unicorn (R), Sneak Weasel (N), Purrowl, Snowy Bear ×4, Red Panda (N) | **abcdfree22**: Unicorn (FR) |
+| 14:40 | **cya_adoptmechallange**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **YTKA_StrayKids**: Sakura Spirit (FR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
