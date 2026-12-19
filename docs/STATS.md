@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 06:46 UTC by the scrape workflow._
+_Updated 2026-12-19 06:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 06:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 63,671 | 2026-12-19T06:45 |
-| elve | 39 | 69,971 | 2026-12-19T06:46 |
+| amvgg | 39 | 64,009 | 2026-12-19T06:55 |
+| elve | 39 | 70,636 | 2026-12-19T06:55 |
 
-## AMVGG completed trades: 186,399 total
+## AMVGG completed trades: 186,410 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 1,454 |
+| 2026-12-19 | 1,465 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 06:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:55 | **RainbowRogerCookieFn**: Catte | **elpostredeleche**: Cattuccino (N) |
+| 06:51 | **youchi_nagi**: Pig, Pig (R), Irish Water Spaniel, Winged Tiger (FR) | **wjredmind**: Kangaroo (FR), Flamingo (R) |
+| 06:51 | **TWISTED_BLISSED**: Peppermint Penguin (NFR), Strawberry Shortcake Bat Dragon (FR), Wild Boar (NR) | **unlimited_food**: Giant Panda (FR) |
+| 06:51 | **wskdaks**: Fly-A-Pet Potion ×6 | **altshesh12**: Pet Handler Pro Certificate ×6 |
+| 06:51 | **martha_almeyda**: Turtle (MFR) | **VintageMaxx**: Cabbit (NFR) |
+| 06:51 | **Birdee0264**: Lebkuchilla | **mintyacc1**: Ride-A-Pet Potion |
+| 06:51 | **reybooo1223333**: Reindeer Dragon | **1994_Speed**: Snowy Walrus ×2 |
+| 06:51 | **chumemew**: Pig, Strawberry Hatchlings, Ride-A-Pet Potion ×4 | **aleem13u**: Candyfloss Chick (FR) |
+| 06:51 | **1ts_arix**: Rhino (R), Badger (N), Cuddly Candle | **ArmaniPlays34**: Pet Handler Pro Certificate |
+| 06:51 | **Mithaa_Canz**: Pupcake (M) | **themaddieplayz14**: Ride-A-Pet Potion ×7 |
+| 06:51 | **nazanin_201**: Candyfloss Mega Neon Paint | **Liu_1278**: Lebkuchilla |
 | 06:45 | **kiilue2**: Munchkin Cat (N), Ride-A-Pet Potion, Fly-A-Pet Potion | **dark_angel0620**: Chocolate Chip Bat Dragon (FR) |
 | 06:45 | **torivfr**: Flaming Fox (NR) | **36k_vibezzzzz12newac**: Candy Cane Snail (NFR), Pancake Stack, Bready Necklace, Ride-A-Pet Potion, Skunk |
 | 06:45 | **Twishhex291**: Strawberry Hatchlings (R) | **Signonoob30**: Dragonfruit Fox (NFR) |
 | 06:45 | **Noob_saber000**: Candicorn (NFR), Cow (FR) | **xzvojz**: Cow (NFR) |
-| 06:45 | **bunnszi**: Ride-A-Pet Potion ×2 | **ell1n0ir**: Amami Rabbit (N) |
-| 06:45 | **Yamajyjopyvazelinov1**: Snowy Fox, Snowy Cookie | **cat_cheek158**: Ride-A-Pet Potion |
-| 06:45 | **L17LYR0S3**: Jester Dragon (MFR) ×3, Ring-Tailed Lemur (MFR), Scorching Kaijunior (MFR), Turtle (NFR), Rose Dragon (NFR), Sushi Penguin (M) | **siennaspiromogs**: Mini Pig (MFR), Jester Dragon (NR) |
-| 06:45 | **GiraffeGirI1**: Sugar Glider (MFR) | **anekalubitnaruto**: Crow (NFR) |
-| 06:45 | **VICTOR_AV01**: Reindeer Dragon (N) ×5 | **XxRia_AixX**: Blue Whale (MR) |
-| 06:45 | **Icecrymmxm**: Moonbeam Peacock | **I_KermitDEATH**: Arctic Fox |
-| 06:45 | **Lunachuzimu**: African Wild Dog (FR), Giant Panda (FR), Sugar Glider (NFR) | **soulbnni**: Cabbit (MFR) |
-| 06:45 | **H4rm0nicdsires**: Gemstone Egg ×2 | **vanyapro3697**: Ride-A-Pet Potion |
-| 06:45 | **pjpjash**: 2D Doggy | **Lilbr0_XD**: Scarebear |
-| 06:45 | **addAquaskycode2015**: Water Rabbit (M) ×6 | **smartes1230**: Rainbow Maker |
-| 06:45 | **addAquaskycode2015**: Water Rabbit (M) ×2 | **KinaToons**: Fairy Bat Dragon (FR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
