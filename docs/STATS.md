@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 03:01 UTC by the scrape workflow._
+_Updated 2026-12-19 03:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 03:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 55,743 | 2026-12-19T03:01 |
-| elve | 39 | 60,598 | 2026-12-19T03:01 |
+| amvgg | 39 | 56,085 | 2026-12-19T03:11 |
+| elve | 39 | 61,109 | 2026-12-19T03:10 |
 
-## AMVGG completed trades: 185,623 total
+## AMVGG completed trades: 185,646 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 678 |
+| 2026-12-19 | 701 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 03:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:01 | **Samathaxpotions**: Fly-A-Pet Potion | **MoonintheEarth_Luna**: Reindeer Dragon ×16 |
-| 03:01 | **nas_hp44**: Ride-A-Pet Potion ×12 | **AN4AAA4A4**: Crocodile |
-| 03:01 | **kenzsasleep**: Rainbow Maker, Santa Hat | **Exhowishpers**: 2022 Birthday Party Hat, Unicorn Horn, 2022 Birthday Cupcake Shoes, Rain Cloud Hat, Shrew (R), Ride-A-Pet Potion |
-| 03:01 | **fenekitfixismymain**: Fly-A-Pet Potion ×7, Three Blind Mice (N) | **kaylamicmi**: Pomeranian (MFR), Skelicorn (M), Bison (MFR), Ruddy Duck (MFR), Ocelot (MFR), Sunflower Friend (MFR), Little Lamb (MFR) |
-| 03:01 | **Dolores_Chevre**: Pet Handler Pro Certificate ×9 | **Arcticreindeertodp**: Candicorn (R) |
-| 03:01 | **mxruth01**: Crystal Egg ×18 | **Axe1oyy**: Lebkuchilla |
-| 03:01 | **Iamlialina**: Ride-A-Pet Potion ×4, Jeff's Nametag | **Teamvanoijen2**: Sheeeeep (R) |
-| 03:01 | **Catalie_N**: Llama | **milena201819**: Flash Weasel |
-| 03:01 | **kaikailover1741**: Lebkuchilla (N), Mushroom Friend (R) | **nortonzBoxers**: Dragonfruit Fox (N) |
-| 03:01 | **C0xrbin**: Crow (FR), Ride-A-Pet Potion ×3 | **Chowiwier**: S'mores Raccoon (MR), S'mores Raccoon (MFR), Unicorn Horn, Rainbow Maker, Jester Dragon (N), Diamond Unicorn (MFR) |
-| 03:01 | **bagazis**: Pet Handler Pro Certificate ×8 | **Musashxx**: Lava Dragon (NFR) |
-| 03:01 | **Iluvcatstheyarekool**: Cow (FR), Peppermint Penguin (R), Munchkin Cat (FR), Arctic Fox, Pink Cat (R), Kiwi Kiwi (N) | **1Thebigbossboy**: Cryptid (FR) |
-| 03:01 | **Bunnyhopps068**: Turtle (FR), Lebkuchilla ×16 | **marchthenewest**: Diamond Butterfly (FR) |
-| 03:01 | **jurenemarj**: Caramelgeist (M), Oakee (M) | **Yiju0225**: Ride-A-Pet Potion |
-| 03:01 | **DreamNightStar2**: Husky (R) | **chicken_kaka7w7**: Flash Weasel |
+| 03:11 | **Lunachuzimu**: Giant Panda (FR), Fallow Deer (R), Ride-A-Pet Potion | **Sarahisthegoat51**: Siamese Cat (MFR) |
+| 03:11 | **sammysteal6741**: Cotton Candy Hat, Gemstone Egg | **aIexswrIdd**: Ride-A-Pet Potion |
+| 03:06 | **thekingoatttttt**: Grim Dragon (MFR) | **LuluDlfu**: Alpaca (FR), Cabbit (FR) ×2 |
+| 03:06 | **Doggylovertucker**: Flaming Fox (MFR), Gaelic Fae (MFR) | **Derpomtis**: Angel Wings, Candyfloss Chick (FR), Candyfloss Chick (R) |
+| 03:06 | **Eddensss**: Shadow Dragon (FR), Cryptid (NFR), Parrot (NFR) | **amvggaltaccxox**: Orchid Butterfly (MFR) |
+| 03:06 | **quinniaqila**: Reindeer Dragon ×12 | **Gmyiluv**: Ride-A-Pet Potion |
+| 03:06 | **Yo_k4wai**: Undead Jousting Horse (FR), Bready Necklace | **Roble_2023**: Albino Monkey (R), Arctic Dusk Dragon (NR) |
+| 03:06 | **GabrielHeYuxuan769**: Lebkuchilla | **yourmyrara**: Ride-A-Pet Potion |
+| 03:06 | **wolfish53**: Snow Globe Box ×18 | **meow_cat2310**: Ride-A-Pet Potion |
+| 03:06 | **lexiroblox3333**: Lynx (R) | **yyc_maxy**: Lebkuchilla |
+| 03:06 | **sillistringss**: Crystal Egg ×18 | **Bunny_189659**: Ride-A-Pet Potion |
+| 03:06 | **limohq**: Ride-A-Pet Potion | **ostinulli**: Stitches (M) |
+| 03:06 | **Zeyndhan**: Lebkuchilla | **jxsamii**: Snowy Fox |
+| 03:06 | **love151444**: Zombie Chick (M), Ride-A-Pet Potion, Fly-A-Pet Potion | **illfindmyselfaremedy**: Leopard Cat (MR) |
+| 03:06 | **OBV1LUCA**: Strawberry Tortle (MFR), Chocolate Chip Bat Dragon (FR), Strawberry Tortle, Lion Cub (FR) | **prokilers7**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
