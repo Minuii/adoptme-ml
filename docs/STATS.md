@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 06:26 UTC by the scrape workflow._
+_Updated 2026-12-19 06:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 06:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 62,995 | 2026-12-19T06:26 |
-| elve | 39 | 69,390 | 2026-12-19T06:25 |
+| amvgg | 39 | 63,161 | 2026-12-19T06:30 |
+| elve | 39 | 69,406 | 2026-12-19T06:30 |
 
-## AMVGG completed trades: 186,331 total
+## AMVGG completed trades: 186,345 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 1,386 |
+| 2026-12-19 | 1,400 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 06:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:30 | **Bruntyk_Bruntyk**: Ride-A-Pet Potion ×2, Cerberus (R) | **Fonseca_235**: Unicorn (N) |
+| 06:30 | **NariMarryMee**: Rhino | **koutanyu66**: Burger Bear, Chihuahua, Sloth |
+| 06:30 | **HOONMINLIXGYU**: Tiny Wings, Rain Boots | **amolanutellaxdxd**: Shark Puppy (R) |
+| 06:30 | **lILyn_xo**: Mochi Meow (M) | **xX1Kur0mi1Xx**: Reindeer Dragon (N) ×4, Reindeer Dragon ×4 |
+| 06:30 | **cookiesenpai977727**: Copycat (NFR), Strawberry Hatchlings (R), Jester Dragon (FR), Ride-A-Pet Potion, Diamond Unicorn, Snowy Bear ×7 | **Diec19Nuevec**: Cow (FR) |
+| 06:30 | **IsanKun0906**: Leopard Shark (NR), Copycat, Cupid Dragon (NR) | **xllil_44**: Jellyfish (NFR), Glacier Moth |
+| 06:30 | **sen_goku123**: Goose (FR) ×2, Goose (R), Toaster Hat, Sloth (MFR) | **curlyheaduvvvv1234**: Giant Panda (FR) |
+| 06:30 | **wolfish53**: Snow Globe Box ×18 | **thhtnnv**: Ride-A-Pet Potion |
+| 06:30 | **Hccjc28**: Mini Pig (FR), Sushi Penguin (MFR), Igloo Home | **Sonic4567902**: Hedgehog (FR) |
+| 06:30 | **Limonchiin**: Turtle (FR) | **lChamoyRojol**: Lebkuchilla (M) |
+| 06:30 | **lolllbarbzv**: Snowy Fox, Snowy Cookie | **zxl0106**: Lebkuchilla |
+| 06:30 | **Whingepant**: Fairy Bat Dragon (R), Frostbite Bear | **Musesmia**: Cow |
+| 06:30 | **lockefoo**: SUV, Squirrel Car, Imagination Box, Hovercar, Choo Choo Train, Magical Girl Car, Summer Spectacle, Chihuahua | **icns7777**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 06:30 | **wolfish53**: Snow Globe Box ×18 | **thhtnnv**: Ride-A-Pet Potion |
 | 06:26 | **kach0wya**: African Wild Dog (FR), Rain Cloud Hat, Pudding Cat (MR) | **Scfterqx**: Goose (NFR), Cabbit (FR) |
-| 06:26 | **kaylamicmi**: Strawberry Hatchlings (MR) | **510478**: Cabbit (FR), Halo, Rainbow Maker |
-| 06:26 | **WhinyBuny**: Fly-A-Pet Potion, Ride-A-Pet Potion ×6 | **camiilita_7w7**: Strawberry Hatchlings |
-| 06:26 | **julleeai**: Sugar Glider (NFR) | **cheekyxbean**: Rainbow Maker, Unicorn Horn |
-| 06:26 | **zxl0106**: Lebkuchilla | **laurent289**: Snowy Fox, Snowy Cookie |
-| 06:26 | **Elixarty**: Elephant (FR), Mirai Moth (M) | **luis_juega5**: Pig (NFR) |
-| 06:26 | **winzygirl**: Dango Penguins, Purrowl, Ride-A-Pet Potion | **Evelina22super**: Fly-A-Pet Potion |
-| 06:26 | **Riko_Moriyama4**: Polar Bear | **ameyyass**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
-| 06:26 | **MLB_MHAlover1234**: Vampire Dragon (FR), Strawberry Hatchlings, Ride-A-Pet Potion | **Stylish0Ryze08**: Candicorn |
-| 06:26 | **mintyacc1**: Copycat (R) | **kwan_kwanny01**: Lebkuchilla ×4 |
-| 06:26 | **nnoixz**: Chihuahua ×18 | **M0tiSp0t**: Ride-A-Pet Potion ×3 |
-| 06:26 | **AsianIceCold**: Yeti (MFR), Ride-A-Pet Potion | **dxmpleseonho**: Albino Monkey (FR) |
-| 06:26 | **Alyzam1603**: Frost Unicorn (FR), Ice Cream Heels | **20jarus**: Werewolf (FR) |
-| 06:26 | **batateporfavor**: Tilcayo, Ride-A-Pet Potion ×3 | **Alyzam1603**: Bush Elephant (R) |
-| 06:26 | **1LYFIREX0**: Crow (FR), Zombie Buffalo (MFR), Kangaroo (NFR), Strawberry Hatchlings (NFR), Turtle (FR), Unicorn Horn, Phantom Dragon (NFR), Albino Bat (MFR), Sheeeeep (R), Copycat, Dango Penguins | **qwepeejay123**: Giraffe (FR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
