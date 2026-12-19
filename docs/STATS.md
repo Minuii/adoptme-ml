@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 21:31 UTC by the scrape workflow._
+_Updated 2026-12-19 21:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 21:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 96,522 | 2026-12-19T21:30 |
-| elve | 39 | 107,596 | 2026-12-19T21:31 |
+| amvgg | 39 | 96,904 | 2026-12-19T21:40 |
+| elve | 39 | 108,273 | 2026-12-19T21:40 |
 
-## AMVGG completed trades: 190,660 total
+## AMVGG completed trades: 190,686 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 5,715 |
+| 2026-12-19 | 5,741 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 21:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:30 | **HahaTigrica**: Clover Cow (N) | **D1v1ne_Muse**: Ride-A-Pet Potion |
-| 21:30 | **chip40060**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×4, Spring Bunny Hood, Spring Bunny Nose | **S1DE3YEx**: Arctic Reindeer (FR) |
-| 21:30 | **monkeycutebow**: Arctic Reindeer (FR) | **S1DE3YEx**: Hare (MFR) |
-| 21:30 | **Yakubiso**: Cold Cube (MFR) | **MapleLull**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
-| 21:30 | **puIs9r**: Chocolate Dutch Guinea Pig | **tokilob_l**: Dragonfruit Fox |
-| 21:30 | **MakaylaReed07**: Reindeer Dragon ×18 | **pritygirl70**: Pet Handler Pro Certificate |
-| 21:30 | **rayqalpenang7856**: Silverback Gorilla (NFR), Ride-A-Pet Potion ×2 | **lookmyprofile61**: Velocirooster ×16 |
-| 21:30 | **Elmasinsano_392**: Strawberry Penguin ×2, Caelum Cervi (R), Zombie Buffalo (R), Ride-A-Pet Potion | **5kHxll**: Turtle (FR) |
-| 21:30 | **lildaminii**: Turtle (FR) | **Over1_thdtopskzstan**: Lebkuchilla ×18 |
-| 21:30 | **lildaminii**: Kangaroo (FR) | **cuteless_yt**: Ride-A-Pet Potion ×18 |
-| 21:30 | **Justlovetae**: Fly-A-Pet Potion, Ride-A-Pet Potion, Red Squirrel (MFR), Eggnog Dog (M) | **H0LLYSHAUL**: Flying Cloud, Shooting Star Board, Cherry Blossom Hang Glider, Skeleton Winged Glider, Sunrise Hang Glider, Glider |
-| 21:30 | **ikwnyk**: Pupcake (MR), Mochi Meow (MR), Ghost Bunny | **Melaniemartinezst42**: Munchkin Cat |
-| 21:30 | **puIs9r**: Chocolate Dutch Guinea Pig | **Elmasinsano_392**: Dragonfruit Fox |
-| 21:30 | **vasya_mochnaya25**: Cryptid (FR), Mini Pig (R), Sugar Glider (R), Turtle (FR) | **sh9qi**: Owl (FR) |
-| 21:30 | **ELRaulPG50_XD**: Cow (FR) ×2, Ride-A-Pet Potion ×2, Naga Dragon | **Star_Lord010**: Arctic Reindeer (FR), Siamese Cat (FR) |
+| 21:40 | **byrmalda5269**: Strawberry Hatchlings ×5 | **LalayS2z**: Cabbit (FR) |
+| 21:40 | **lildaminii**: Kangaroo (FR) | **EggPalAndFriends**: Lebkuchilla ×18 |
+| 21:40 | **chilylover13**: Lebkuchilla ×2 | **adoptmeproplayer89**: Llama |
+| 21:40 | **axvxca**: Balloon Unicorn (FR), Aussie Egg, Alley Cat, Ride-A-Pet Potion ×2, Chicken (R) | **rubyluisa25**: Giant Panda (FR) |
+| 21:40 | **WhiteJackk4**: Turtle (NFR) | **pepidtu**: Bloodhound (M) ×18 |
+| 21:40 | **starsapphirxe**: Reindeer Dragon ×10 | **melynagamer3**: Ride-A-Pet Potion |
+| 21:40 | **Hello_kitty122097**: Ancient Dragon (NFR) | **1luvsz1**: Unicorn (R) |
+| 21:40 | **LUCATRY12343**: Dango Penguins | **Lizak109**: Fly-A-Pet Potion |
+| 21:40 | **dezdemoon**: Ride-A-Pet Potion ×2, Golden Penguin (R) | **sonya_skvirtikk**: Dire Wolf (MR) |
+| 21:40 | **Grifindor067**: Cryptid (FR), Fly-A-Pet Potion | **awwaay1**: Evil Unicorn (R) |
+| 21:40 | **shiro_chr**: Bready Necklace, Strawberry Shortcake Bow | **l_nUvUn**: Mexican Wolf (MR) |
+| 21:40 | **IloveBramStoker**: Ice Cream Cone Hat | **MissBunny2311**: Fallow Deer (FR) |
+| 21:40 | **karamelka486**: Shark Puppy (N), Ride-A-Pet Potion ×2 | **bunnilini**: Chocolate Dutch Guinea Pig (MR), Strawberry Penguin (R), Zombie Chick (N), Pet Handler Pro Certificate, Fly-A-Pet Potion |
+| 21:40 | **Katana20713**: Rose Dragon (MFR), Frost Phoenix (MFR) | **xXPurpleWingXx**: Strawberry Shortcake Bat Dragon (NFR) |
+| 21:40 | **iaMatthieu1**: Candyfloss Chick (R) | **Tiktak839**: Unicorn Horn |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
