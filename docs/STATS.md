@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 08:26 UTC by the scrape workflow._
+_Updated 2026-12-19 08:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 08:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 67,157 | 2026-12-19T08:26 |
-| elve | 39 | 74,313 | 2026-12-19T08:25 |
+| amvgg | 39 | 67,356 | 2026-12-19T08:30 |
+| elve | 39 | 74,341 | 2026-12-19T08:31 |
 
-## AMVGG completed trades: 186,736 total
+## AMVGG completed trades: 186,755 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 1,791 |
+| 2026-12-19 | 1,810 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 08:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:26 | **SpinsStars_8**: Pet Handler Pro Certificate, Magpie | **venn_qzx**: Space Whale (N) |
-| 08:26 | **Pikm4731**: Turtle (FR) | **dressbyyourslef**: Ice Cream Cone Hat, Yeti (MFR), Ride-A-Pet Potion ×2 |
-| 08:26 | **bigstar19902**: Snowy Cookie ×5 | **Brawlaccmn**: Ride-A-Pet Potion |
-| 08:26 | **Dede_7dede**: Cake Friend ×2, Burger Bear ×2, Ghost Dog ×2, Kiwi, Ranger Beaver, German Shepherd, Pupcake, Peach Owl, Sushi Penguin | **UltttraHamsterGang**: Chipmunk (MR) |
-| 08:26 | **CelesteGalax679**: Ride-A-Pet Potion ×3 | **AZKENT01**: Reindeer Dragon (M) |
-| 08:26 | **koko_di123**: Siamese Cat (R), Frost Fury (FR), Ride-A-Pet Potion, Fly-A-Pet Potion | **Ezra_2437**: Peppermint Penguin (R) |
-| 08:26 | **3uneo**: Blue Ringed Octopus (N) | **Deadpool9016555555**: Ride-A-Pet Potion ×2 |
-| 08:26 | **Maayas_17alt1**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
-| 08:26 | **jypit0410j**: Shadow Dragon (FR), Parrot (FR), Monkey King (NFR), Nessie (MFR), Crocodile (NFR), Cow (FR), Papa Moose (NFR), Turtle (FR), Turtle, Ram (MR) | **Str_ge46**: Shadow Dragon (NFR) |
-| 08:26 | **miraahuntrix**: Chick (R), Tuxedo Cat, Pupcake ×2, Harp Seal | **KOMOVI9990**: Fly-A-Pet Potion ×2 |
-| 08:26 | **JxstLxxo**: Cryptid, Cabbit (R), Siamese Cat, Aussie Egg, Snowman (MR) | **xemerees**: Parrot (FR) |
-| 08:26 | **Princelaurence0823**: Haetyphoon, Reindeer Dragon ×2 | **imcool123pro**: Ride-A-Pet Potion ×2 |
-| 08:26 | **Heartz4_alizee**: Cabbit (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **XxKAM_DimochkaxXx**: Goose (FR) |
-| 08:21 | **missy_Artz**: Goose (FR) ×2, Mini Pig ×2, Rain Cloud Hat, Dog | **galitaleti**: Owl (FR) |
-| 08:21 | **Rence834**: Snowy Cookie, Snowy Fox, Snowy Walrus ×4, Snowy Bear ×3 | **Nastya198632**: Fly-A-Pet Potion |
+| 08:30 | **CrispyianoWonaldo**: Monkey King (MFR), Chocolate Chip Bat Dragon (FR) | **Fazaliauwu**: Frost Dragon (NFR) |
+| 08:30 | **shastyn013**: Arctic Reindeer (FR) | **minchi606**: Cow (FR), Crocodile (FR) |
+| 08:30 | **mitsuri_w5**: Choco Penguin (M), Pet Handler Pro Certificate ×2, Ride-A-Pet Potion | **Fairy_KiwiNishka**: Cupid Dragon (FR) |
+| 08:30 | **galitaleti**: Fairy Bat Dragon (FR), Cow (NFR), Elephant (FR) | **saturnaligator**: Mini Pig (NFR) |
+| 08:30 | **Lulu_istL0ST**: Parrot (FR), Ride-A-Pet Potion ×2 | **Vasilisa_srt**: Mini Pig (FR), Goose (FR), Cabbit (FR), Munchkin Cat (NR) |
+| 08:30 | **krytoutwix**: Turkey Plush, Heart Balloon, Gift Throw Toy, Duck Balloon, Rocket Pogo | **Br0nt3123**: Ride-A-Pet Potion |
+| 08:30 | **Dango8113**: Siamese Cat (FR) | **funbunicake**: Dango Penguins (MFR) |
+| 08:30 | **dashadkm**: Candicorn (FR), Pig (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×4, Gemstone Egg ×2, Mighty Haetyphoon Animated Sticker | **Lerixiss**: Sugar Glider (FR) |
+| 08:30 | **mouchoir_23**: Frost Dragon (FR) | **sacai_roblox1234**: Owl (FR), Christmas Pudding Pup (MFR), Mini Schnauzer (MFR) |
+| 08:30 | **Emma_playzls**: Chocolate Chip Bat Dragon (FR), Toyshop House, Narwhal (MR) | **Hikonik**: Hot Doggo (FR) |
+| 08:30 | **Kq_vc**: Undead Jousting Horse (R) | **Nastya198632**: Pet Handler Pro Certificate ×13 |
+| 08:30 | **Per1astronz**: Pet Handler Pro Certificate | **qqwwezxx**: Fly-A-Pet Potion |
+| 08:30 | **killerman_xd1**: Reindeer Dragon ×18 | **Nastya198632**: Pet Handler Pro Certificate |
+| 08:30 | **hanako_1360**: Tanuki, Pupcicle | **Claruchi7485**: Snowy Cookie, Snowy Walrus, Snowy Bear ×3 |
+| 08:30 | **VampiricSorrow**: Strawberry Hatchlings, Tilcayo, Hermit Crab (MR), Coyote (MR) | **CCCorvidrage**: Siamese Cat |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
