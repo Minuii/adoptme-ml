@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 07:26 UTC by the scrape workflow._
+_Updated 2026-12-19 07:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 07:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 65,061 | 2026-12-19T07:26 |
-| elve | 39 | 71,854 | 2026-12-19T07:25 |
+| amvgg | 39 | 65,236 | 2026-12-19T07:30 |
+| elve | 39 | 71,869 | 2026-12-19T07:30 |
 
-## AMVGG completed trades: 186,510 total
+## AMVGG completed trades: 186,516 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 1,565 |
+| 2026-12-19 | 1,571 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,6 +39,12 @@ _Updated 2026-12-19 07:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:30 | **beaaarr2**: Siamese Cat (R), Dragonfruit Fox (NR) | **taburetkablo**: Mermicorn (R) |
+| 07:30 | **XxMystical_Boba**: Silverback Gorilla (MFR), Fly-A-Pet Potion, Wild Boar | **Zoneqn**: Haetae (FR) |
+| 07:30 | **shevqn**: Bolt (M), 2026 Birthday Butterfly (M) | **Yurika_Xleb**: Fly-A-Pet Potion |
+| 07:30 | **dian_diW**: Green-Chested Pheasant, Snowy Cookie, Alicorn, Blue Whale, Pilot Gull (N), Puma (N) | **agemgfx5**: Ride-A-Pet Potion |
+| 07:30 | **SashaaXD0**: Ride-A-Pet Potion ×2 | **GabrielHeYuxuan769**: Lebkuchilla ×2 |
+| 07:30 | **GabrielHeYuxuan769**: Reindeer Dragon ×13 | **Sam_CloudXDAlt**: Ride-A-Pet Potion |
 | 07:26 | **TD_ROJOS**: Werewolf (MFR) | **stvrestial**: Peppermint Penguin (R), Harp Seal (MR), Green Butterfly (MFR), Jester Dragon (NFR), Jester Dragon (NR), Green-Chested Pheasant (MFR), Golden Jaguar (M), Pudding Cat (M) |
 | 07:26 | **ivryhrnoe**: Cow (R) | **jaja1234opp3**: Chocolate Chip Bat Dragon (FR) |
 | 07:26 | **Liaaa_sukakucing**: Rain Cloud Hat, 2022 Birthday Party Horn, Pet Handler Pro Certificate ×5, Spring Bunny Nose, Pink Cat Ear Headphones | **Sirswagalishsus**: Copycat (NR), Copycat (N) |
@@ -48,12 +54,6 @@ _Updated 2026-12-19 07:26 UTC by the scrape workflow._
 | 07:26 | **vanilla_ice666**: Mini Pig, Fly-A-Pet Potion | **vewuri**: Arctic Reindeer (FR) |
 | 07:26 | **FabiiAvitia09**: Snowshoe Hare ×3 | **Andres_agent**: Reindeer Dragon |
 | 07:26 | **dessertsanddrinks**: Ride-A-Pet Potion | **camiilita_7w7**: Candyfloss Mega Neon Paint |
-| 07:26 | **kenzsasleep**: Siamese Cat (FR), Alpaca, Candicorn (FR) | **IDINTGIVEAN_nvm**: Fallow Deer (MFR), Dire Wolf (M) |
-| 07:26 | **yanchik0067**: Peppermint Penguin (R) | **shotvzn**: Elephant (FR), Frost Fury, Nessie (R), Sakura Spirit (R) |
-| 07:26 | **beatsvic**: Mini Pig (MFR) | **mitski_lover03**: Wood Pigeon (MFR), Albino Gorilla (MFR), Chocolate Dutch Guinea Pig (MR), Wooly Rhino (MFR) ×2, Astronaut Gorilla (MFR), Vanilla Penguin (MFR), Firefly (MFR) ×2, Chicken (MFR), Arctic Fox (MFR), Spinosaurus (MFR), Santa Hat |
-| 07:26 | **gimanhii**: Ride-A-Pet Potion | **Choihyun1o**: Samoyed, Trapdoor Snail, Magma Snail, Emu, Ice Cube, Chick, Amber Butterfly, Nebula Snake, Sasquatch |
-| 07:15 | **kita_karamelka**: Ride-A-Pet Potion ×3 | **booluqx**: Pink Cat Ear Headphones, Banana Hat |
-| 07:15 | **bloodwolfcub**: Ring-Tailed Lemur (MFR) | **xxEzqui450xx**: Fairy Bat Dragon (NFR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
