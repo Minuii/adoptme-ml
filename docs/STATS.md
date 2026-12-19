@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 02:56 UTC by the scrape workflow._
+_Updated 2026-12-19 03:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 02:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 55,579 | 2026-12-19T02:56 |
-| elve | 39 | 60,558 | 2026-12-19T02:55 |
+| amvgg | 39 | 55,743 | 2026-12-19T03:01 |
+| elve | 39 | 60,598 | 2026-12-19T03:01 |
 
-## AMVGG completed trades: 185,601 total
+## AMVGG completed trades: 185,623 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 656 |
+| 2026-12-19 | 678 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 02:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:56 | **queondemellamolosa**: Ride-A-Pet Potion, Alicorn (NR) | **ostinulli**: Ezo Flying Squirrel (M) |
-| 02:56 | **Miner_Beast34**: Ride-A-Pet Potion | **Pandakat789**: Lebkuchilla |
-| 02:56 | **Usuario30x**: Ginger Cat (MR) | **Yumi_Rose8**: Fly-A-Pet Potion |
-| 02:56 | **ItsPyroAt55Too**: Parrot (FR), Hot Doggo (R), Cow (FR) ×2, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **endgame0551**: Cryptid (FR), Cryptid (R), Cryptid |
-| 02:56 | **AN4AAA4A4**: Munchkin Cat | **k4azt**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Christmas Pudding Pup |
-| 02:56 | **donnotinteract**: Spring Bunny Hood ×2 | **holewy243**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 |
-| 02:51 | **dalsit1234**: Evil Unicorn (FR), Arctic Reindeer (FR), Pig (F), Strawberry Hatchlings | **Davy9745**: Parrot (FR) |
-| 02:51 | **yeyey66hevj**: Ride-A-Pet Potion | **samesame1279**: Candyfloss Mega Neon Paint |
-| 02:51 | **bvnniidollz**: Sugar Glider (NFR), Strawberry Hatchlings (NFR) | **Vickyvaiii**: Alpaca (NFR) |
-| 02:51 | **xNEWPERSPECTIVEx**: Cryptid (FR) | **zqrxv0**: Silverback Gorilla (MFR) |
-| 02:51 | **cheekyxbean**: Mochi Meow (MFR) | **Mlekh1**: Spring Bunny Hood |
-| 02:51 | **EthanNovaZoom2024**: Siamese Cat (R) | **GalaxyCat_X5**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion |
-| 02:51 | **tishpretty**: Snowy Bear ×10 | **whimsyyblues**: Ride-A-Pet Potion |
-| 02:51 | **Bacontop1of100**: Arctic Reindeer (FR) | **m_a122712**: Cow (NFR) |
-| 02:51 | **onlyDihanna**: Mirai Moth (M), Alicorn | **PurpleSeashellz**: Lebkuchilla (N) |
+| 03:01 | **Samathaxpotions**: Fly-A-Pet Potion | **MoonintheEarth_Luna**: Reindeer Dragon ×16 |
+| 03:01 | **nas_hp44**: Ride-A-Pet Potion ×12 | **AN4AAA4A4**: Crocodile |
+| 03:01 | **kenzsasleep**: Rainbow Maker, Santa Hat | **Exhowishpers**: 2022 Birthday Party Hat, Unicorn Horn, 2022 Birthday Cupcake Shoes, Rain Cloud Hat, Shrew (R), Ride-A-Pet Potion |
+| 03:01 | **fenekitfixismymain**: Fly-A-Pet Potion ×7, Three Blind Mice (N) | **kaylamicmi**: Pomeranian (MFR), Skelicorn (M), Bison (MFR), Ruddy Duck (MFR), Ocelot (MFR), Sunflower Friend (MFR), Little Lamb (MFR) |
+| 03:01 | **Dolores_Chevre**: Pet Handler Pro Certificate ×9 | **Arcticreindeertodp**: Candicorn (R) |
+| 03:01 | **mxruth01**: Crystal Egg ×18 | **Axe1oyy**: Lebkuchilla |
+| 03:01 | **Iamlialina**: Ride-A-Pet Potion ×4, Jeff's Nametag | **Teamvanoijen2**: Sheeeeep (R) |
+| 03:01 | **Catalie_N**: Llama | **milena201819**: Flash Weasel |
+| 03:01 | **kaikailover1741**: Lebkuchilla (N), Mushroom Friend (R) | **nortonzBoxers**: Dragonfruit Fox (N) |
+| 03:01 | **C0xrbin**: Crow (FR), Ride-A-Pet Potion ×3 | **Chowiwier**: S'mores Raccoon (MR), S'mores Raccoon (MFR), Unicorn Horn, Rainbow Maker, Jester Dragon (N), Diamond Unicorn (MFR) |
+| 03:01 | **bagazis**: Pet Handler Pro Certificate ×8 | **Musashxx**: Lava Dragon (NFR) |
+| 03:01 | **Iluvcatstheyarekool**: Cow (FR), Peppermint Penguin (R), Munchkin Cat (FR), Arctic Fox, Pink Cat (R), Kiwi Kiwi (N) | **1Thebigbossboy**: Cryptid (FR) |
+| 03:01 | **Bunnyhopps068**: Turtle (FR), Lebkuchilla ×16 | **marchthenewest**: Diamond Butterfly (FR) |
+| 03:01 | **jurenemarj**: Caramelgeist (M), Oakee (M) | **Yiju0225**: Ride-A-Pet Potion |
+| 03:01 | **DreamNightStar2**: Husky (R) | **chicken_kaka7w7**: Flash Weasel |
 
 ## Elvebredd value changes: 65,631 since 2023-09-16
 
