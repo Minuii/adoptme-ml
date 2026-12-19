@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 23:16 UTC by the scrape workflow._
+_Updated 2026-12-19 23:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 23:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 100,342 | 2026-12-19T23:15 |
-| elve | 39 | 112,398 | 2026-12-19T23:16 |
+| amvgg | 39 | 100,689 | 2026-12-19T23:25 |
+| elve | 39 | 112,970 | 2026-12-19T23:25 |
 
-## AMVGG completed trades: 191,149 total
+## AMVGG completed trades: 191,187 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 6,204 |
+| 2026-12-19 | 6,242 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 23:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:15 | **Markopolisen9**: Candyfloss Chick (MFR), Strawberry Penguin (MFR), Caelum Cervi (MFR), Midnight Dragon (MFR), Many Mackerel (MFR), Tri-horned Treehopper (MFR), Munchkin Cat (MFR), Ring-Tailed Lemur (MFR), Red Dutch Guinea Pig (MFR), Groundhog (MFR), Owlbear (MFR), Fallow Deer (MFR), Moose Calf (MFR), Slime (MFR), Diamond Hamster (MFR), Glacier Moth (MFR), Tree Kangaroo (MFR) | **Honeymochi_oo**: African Wild Dog (MFR) |
-| 23:15 | **ylioru**: 2022 Birthday Cupcake Shoes, Ride-A-Pet Potion | **baby_sosabackup**: Unicorn Horn |
-| 23:15 | **Lda280**: Shadow Dragon Ducky (N), Nebula Snake (N) | **MapleLull**: Fly-A-Pet Potion |
-| 23:15 | **NotSerpentine**: Ride-A-Pet Potion ×17, Solaris | **5kHxll**: Kangaroo (R) |
-| 23:15 | **adoptrade12**: Dragon (FR) | **melynagamer3**: Ride-A-Pet Potion |
-| 23:15 | **MiluiMaaa**: Fly-A-Pet Potion | **krytoutwix**: Cherub Chipmunk (M), Jumpscare (M) |
-| 23:15 | **XxkfirxbushxX**: Owl (FR) | **0MGSARAY**: Brown Bear (MFR), Latte Kitsune (MFR), Nessie (MFR), Mini Schnauzer (M) |
-| 23:15 | **Xxsunflower_watherxX**: T-Rex (NR), Rose Dragon | **XxxxxMilo0Xxxxx**: Fallow Deer (R) |
-| 23:15 | **Awawasjja**: Tiny Wings | **xstrawbunniii**: Fly-A-Pet Potion ×6 |
-| 23:15 | **5kHxll**: Kangaroo (FR) | **meowieboogie**: Fly-A-Pet Potion, Ride-A-Pet Potion ×17 |
-| 23:15 | **starlight_nunn6395**: Brown Bear, Ginger Cat (N) | **soyGerman_GarmendiaP**: Ride-A-Pet Potion ×4 |
-| 23:15 | **Dddfhjnk**: Pink Cat (FR), Border Collie (FR), Candicorn, Horse (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **milotaikgamer**: Arctic Reindeer (FR) |
-| 23:15 | **idctbf11**: Mini Pig (FR), Goose (FR), Lion Cub (FR), Chihuahua (M), Ride-A-Pet Potion | **twontbh**: Lion Cub (MFR) |
-| 23:15 | **supixee**: Cabbit (MFR) | **wrldhrt**: African Wild Dog (FR), Mini Pig (NFR), Goose (FR) ×2, Strawberry Tortle (FR), Ride-A-Pet Potion ×3 |
-| 23:15 | **RoyaleWanderer**: Chocolate Dutch Guinea Pig, Fly-A-Pet Potion | **crashoutmh**: Mermaid Mansion |
+| 23:26 | **rositaflf**: Mini Pig (FR) | **SM4YBE**: Queen Bee (MFR), Yeti (MFR) |
+| 23:26 | **milesm1les**: Ride-A-Pet Potion | **wonhotimes**: Crystal Egg ×18 |
+| 23:26 | **Arsen92346**: Parrot | **SuperNova_Rising**: Parrot (FR) |
+| 23:26 | **nekopawwra**: Unicorn (NFR) | **best_shinichironista**: Groundhog (FR) |
+| 23:26 | **hukiss_i**: Arctic Fox | **TradewithSR**: Gemstone Egg ×18 |
+| 23:26 | **Dede_7dede**: Peppermint Penguin (FR), Ranger Beaver (M), Christmas Pudding Pup, Latte Kitsune, Pink Cat Ear Headphones, S'mores Raccoon (N) | **Deamh_1**: Goose (FR) |
+| 23:26 | **luvhariiz**: Ride-A-Pet Potion ×6, Dango Penguins | **Noob_saber000**: Santa Hat |
+| 23:26 | **GENBENTLY**: Cabbit (FR) | **mateomylove0**: Flamingo (FR), Pig (FR), Ram (NFR), Blue Cat Ear Headphones |
+| 23:26 | **M1n3_4everrrr**: Ride-A-Pet Potion ×5 | **Jemmajustslayy**: Love Bird (M), Winter Fawn (N) |
+| 23:26 | **AmvggPi0n41K**: Werewolf (R), Glacier Kitsune (N), Tortoiseshell Guinea Pig, Frostbite Bear, Albino Gorilla (NR), Happy Duckling (M), Ride-A-Pet Potion | **lilbugnumber1**: Fairy Bat Dragon (NFR) |
+| 23:26 | **Hewi2491**: Ice Cream Hermit Crab | **blushiibuns**: Fly-A-Pet Potion |
+| 23:26 | **cmikyn**: Gemstone Egg | **Kenz_2416**: Granny Wolf (N) ×4 |
+| 23:26 | **himan3436**: Ride-A-Pet Potion ×6 | **goId_ie**: Lebkuchilla ×6 |
+| 23:26 | **markonthepoopee**: Jester Dragon (MFR) | **Sophshimmershine**: Cryptid (FR) |
+| 23:26 | **0BV1OUSLYCASP1XO**: Cryptid (NFR), 2022 Birthday Party Hat, Peppermint Penguin (FR) | **Aftonsparvsarec00l**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
