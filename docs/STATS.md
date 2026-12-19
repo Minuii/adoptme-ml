@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 10:16 UTC by the scrape workflow._
+_Updated 2026-12-19 10:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 10:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 71,132 | 2026-12-19T10:16 |
-| elve | 39 | 78,642 | 2026-12-19T10:16 |
+| amvgg | 39 | 71,517 | 2026-12-19T10:26 |
+| elve | 39 | 79,275 | 2026-12-19T10:25 |
 
-## AMVGG completed trades: 187,128 total
+## AMVGG completed trades: 187,177 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 2,183 |
+| 2026-12-19 | 2,232 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 10:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:16 | **sjdjtdhd**: Frost Fury (FR) | **Person_inlife3**: Strawberry Hatchlings |
-| 10:16 | **AsianIceCold**: Queen Bee (MFR) | **ii_xcupid**: Cow (FR), Ride-A-Pet Potion |
-| 10:16 | **safir_va**: Retired Egg ×9 | **Moonqskk**: Snowy Walrus ×3 |
-| 10:16 | **verazzx700**: Fly-A-Pet Potion | **KiraPlaying16**: Flash Weasel |
-| 10:16 | **Ksiwxxxx12**: Haetae (NFR), Goose (FR), Turtle (FR), Flaming Fox (NR), Fly-A-Pet Potion | **KlestiUh**: Frost Dragon (NFR) |
-| 10:16 | **SmallestMascot**: Strawberry Tortle (R) | **Idsncouchwoudnc**: Blue Dog (FR) |
-| 10:16 | **Klim_mons**: Pelican, Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×8 | **Thorniquelis**: Arctic Reindeer (FR) |
-| 10:16 | **Lana_339**: Owl (FR), Unicorn Horn | **Opsequl**: Mini Pig (FR), Alpaca (R), Alpaca, Goose (FR) ×2 |
-| 10:16 | **s1ipknotlov3r**: Cryptid (FR), Golden Lettuce, Pet Handler Pro Certificate, Goose (R), Kitty Bat (MR), Ride-A-Pet Potion ×2 | **exotic_plot**: Giant Panda (FR) |
-| 10:16 | **lilmlp**: Candicorn ×2 | **Jakey_Makeyy**: Mermicorn (R) |
-| 10:16 | **gorevqx**: Snowball Pet (MFR), Peppermint Penguin | **vaaaagaa6767**: Chocolate Dutch Guinea Pig (MFR), Candicorn (FR) |
-| 10:16 | **Thorniquelis**: Dalmatian (R) | **SUAA_MYLOVE**: Mini Pig (FR), Ride-A-Pet Potion ×7 |
-| 10:16 | **DragonxWCooki3mWWrai**: Snowy Cookie ×8 | **Nere_19000**: Ride-A-Pet Potion ×2 |
-| 10:16 | **volkodav0069**: Christmas Pudding Pup (FR), Ride-A-Pet Potion | **xyu_442**: Ermine (MFR) |
-| 10:16 | **uvreyz**: Dango Penguins | **Hc_pink**: Scarebear |
+| 10:26 | **PrettyLittleGirl_201**: Granny Wolf (N), Mochi Meow (N), Buffalo (N) | **cat_cheek158**: Ride-A-Pet Potion |
+| 10:26 | **wqqwsu**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×8, Dark Choccybunny (N) | **Vitek_228666**: Turtle (FR) |
+| 10:26 | **Anastasika_agent**: Parrot (NFR), Gemstone Egg, Admin Abuse Egg ×4, Golden Hamster | **ugor1985**: Mini Pig (FR), Goose (FR), Goose (R), Alpaca (FR), Cabbit (FR) ×2, Munchkin Cat (NFR), Peppermint Penguin (FR) |
+| 10:26 | **RukkaaStore**: Ride-A-Pet Potion | **Xiarra_lovieesss**: Snow Globe Box ×15 |
+| 10:26 | **12345roxyhi12345227**: Kitty Bat (M) | **noahiix5**: Quokka (MFR) |
+| 10:26 | **PREPPY_GIRLX59**: Candicorn | **FroggeTopchik**: Harp Seal, Leopard Shark, Chocolate Dutch Guinea Pig, Sushi Penguin (R), Sushi Penguin, Royal Capuchin Monkey, Ash Zebra (N), Ash Zebra, Quokka, Coconut Friend (N), Goldhorn, Burger Bear ×4, Ice Cream Hermit Crab (R), Banana Hat |
+| 10:26 | **X_xSpinfly**: Reindeer Dragon ×18 | **Eyekon4life_meganxo**: Fly-A-Pet Potion |
+| 10:26 | **Official_oj123**: Strawberry Shortcake Bat Dragon (FR) | **human4691236**: Border Collie (R), Tortoiseshell Guinea Pig, Latte Kitsune (NR), Chihuahua ×3, Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 10:26 | **awx_mili**: Elephant (FR), Strawberry Hatchlings | **Fracti0us**: Fairy Bat Dragon (FR) |
+| 10:26 | **10trooi_636**: Parrot (FR), Ride-A-Pet Potion | **ErikaJessicaaa**: Kangaroo (MFR), Copycat (MFR) |
+| 10:26 | **beatrizstagi**: Golden Unicorn, Diamond Griffin, Temple Friend, Aztec Egg | **Ibrapss**: Frankenfeline (N) |
+| 10:26 | **Kipko_52**: Rainbow Maker | **Someone2483852**: Arctic Fox (MFR) |
+| 10:26 | **Paipapaprapaa**: Sushi Penguin (MFR) | **MoonQueenW**: Sushi Penguin, Harp Seal, Unicorn, Rain Cloud Hat, Banana Hat |
+| 10:26 | **OnlyMeNika9**: Border Collie (FR) | **Candy_Cats73**: Strawberry Hatchlings (R), Alley Cat (FR), Ride-A-Pet Potion ×3 |
+| 10:26 | **ngongilangpogi**: Aestus | **beatrizstagi**: Dire Wolf (MR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
