@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 05:46 UTC by the scrape workflow._
+_Updated 2026-12-19 05:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 05:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 61,647 | 2026-12-19T05:46 |
-| elve | 39 | 67,504 | 2026-12-19T05:46 |
+| amvgg | 39 | 62,023 | 2026-12-19T05:56 |
+| elve | 39 | 68,138 | 2026-12-19T05:55 |
 
-## AMVGG completed trades: 186,212 total
+## AMVGG completed trades: 186,254 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 1,267 |
+| 2026-12-19 | 1,309 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 05:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:46 | **iamnoonetobehere**: Water Rabbit (N), Ride-A-Pet Potion, Bee (N) | **phonky_phonkacc2**: Matcha Cat |
-| 05:46 | **mellow_bunnii**: Ride-A-Pet Potion | **lo0vyyu**: Crystal Egg ×18 |
-| 05:46 | **GabrielHeYuxuan769**: Reindeer Dragon ×12 | **l0v3pure**: Lebkuchilla |
-| 05:46 | **vlv_var1kiz1488868**: Pandaguin Glooptodog (N), Red Panda (N), Blue Cat (N), Parakeet (N), Chihuahua, Pain au Chat | **idkrandomperson_8**: Admin Abuse Egg ×17 |
-| 05:46 | **idk_oofy1377**: Purrowl (N), Dragonfly (N), Red Panda (N), Unicorn Ducky (N) | **Star057127**: Ride-A-Pet Potion |
-| 05:46 | **Cocoxmistyyt**: Hyena (MFR) | **xX1Kur0mi1Xx**: Leopard Shark (MFR), Yeti (MFR), Great Pyrenees (MFR) |
-| 05:46 | **Fawnlovesunicorns**: Ice Cream Hermit Crab | **lovesforkelly**: Bubblegeist, Irish Setter (N), 2026 Birthday Butterfly (N), Snowy Bear ×4, Ride-A-Pet Potion |
-| 05:46 | **savxxkknn**: 2022 Birthday Confetti Cannon, Pancake Stack, Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **A1waysB0r3d**: 2022 Birthday Cake |
-| 05:46 | **Erencovar**: Reindeer Dragon (N) | **LollipopMJF**: Ride-A-Pet Potion |
-| 05:46 | **saritapro556**: Ride-A-Pet Potion | **sugarblossomxoxx**: Blue Boohoo Mega Neon Paint |
-| 05:46 | **iise_lov**: Ride-A-Pet Potion ×7 | **matvey177771**: Strawberry Hatchlings |
-| 05:46 | **Myobap**: Tiny Wings, Ride-A-Pet Potion ×2 | **iuniblak0**: Moose Calf (NR) |
-| 05:46 | **n0tl1ia**: Fly-A-Pet Potion, Ride-A-Pet Potion, Munchkin Cat, Pig (FR) | **lera64701**: Turtle (FR) |
-| 05:46 | **archi_chozza**: Gemstone Egg ×3 | **itsme_claire000**: Ride-A-Pet Potion |
-| 05:46 | **vlada_52130**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×7, Pain au Chat (N) | **kualitibo**: Border Collie (R) |
+| 05:56 | **Nuggetsit0p**: Kangaroo (MFR), Peppermint Penguin (R), Puffin (NR), Unicorn (MR), Bunny Swirl (MR) | **GrindAccount_N1**: Balloon Unicorn (FR) |
+| 05:56 | **AlinaAtRoblox**: Candyfloss Chick (FR), Cow ×2, Cow (FR), Candyfloss Chick (R), Pig | **flower_1851**: Crow (FR), Ride-A-Pet Potion |
+| 05:56 | **amvggacc_tra**: Jekyll Hydra (FR), Copycat ×4, Happy Clam, Ride-A-Pet Potion | **sashanneontop**: Mini Pig (FR) |
+| 05:56 | **Tree092109**: Pupcicle, Pain au Chat, Choco Penguin, Zombie Chick, Woolly Mammoth, Admin Abuse Egg, Little Lamb, Retired Egg ×4 | **Galaxy_Princess8908**: Ride-A-Pet Potion |
+| 05:56 | **Inganta07**: Ride-A-Pet Potion | **angel_1011051**: Mule |
+| 05:56 | **Inganta07**: Ride-A-Pet Potion | **angel_1011051**: Rhino |
+| 05:56 | **shevqn**: Chocolate Dutch Guinea Pig (N), Maine Coon (N) | **M4RISASVIBEXO**: Strawberry Hatchlings |
+| 05:56 | **Inganta07**: Ride-A-Pet Potion | **angel_1011051**: Ram |
+| 05:56 | **livelycouture**: Giant Anteater (NR), Polar Bear (NFR), Brown Bear (NFR), Goose (FR), Turtle (FR), Kangaroo (FR), Field Mouse (NFR), Shark Puppy (R), Zombie Wolf (MFR) | **Xxskibidy67**: Owl (FR) |
+| 05:56 | **Callme_Mary45**: Ride-A-Pet Potion | **repentforyourpast**: Snowshoe Hare ×16 |
+| 05:56 | **ellielielielieee**: Ice Cream Cone Hat | **teryyyrttgfy**: Spring Bunny Nose ×2 |
+| 05:56 | **Elwanizk**: Reindeer Dragon ×12 | **Clowley_x**: Pet Handler Pro Certificate |
+| 05:56 | **YTKA_StrayKids**: Penguin (R), Classic Trade Stand, Fire Stallion, Boohoo | **Clowley_x**: Ride-A-Pet Potion |
+| 05:56 | **marybeaulieu7**: Sushi Penguin, Ride-A-Pet Potion | **kyenleesant**: Harp Seal |
+| 05:56 | **fightergaming11**: Cow (FR) | **jurenemarj**: Fly-A-Pet Potion ×9, Pet Handler Pro Certificate ×9 |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
