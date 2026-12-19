@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 19:16 UTC by the scrape workflow._
+_Updated 2026-12-19 19:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 19:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 91,364 | 2026-12-19T19:15 |
-| elve | 39 | 101,746 | 2026-12-19T19:16 |
+| amvgg | 39 | 91,743 | 2026-12-19T19:26 |
+| elve | 39 | 102,384 | 2026-12-19T19:25 |
 
-## AMVGG completed trades: 189,948 total
+## AMVGG completed trades: 190,031 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 5,003 |
+| 2026-12-19 | 5,086 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 19:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:15 | **scarIetashes**: Arctic Reindeer (MFR), Irish Water Spaniel (MFR), Happy Clam (MFR), Meerkat (MFR) | **GrindAccount_N1**: Diamond Butterfly (MFR) |
-| 19:15 | **karasik552**: Goose (FR), Turtle (FR), Ratatoskr (MFR) | **ThatgirlAyano**: Hedgehog (FR) |
-| 19:15 | **D1v1ne_Muse**: Halloween White Ghost Dragon (MFR) | **mikepower240508**: Axolotl (MFR), Highland Cow (MFR), Kappakid (M), Glormy Dolphin (M), Dire Stag (M) |
-| 19:15 | **Hiro_qt8**: Crocodile | **milunilika**: Unicorn (MFR) |
-| 19:15 | **katxyria**: Angel Wings, 2022 Birthday Cake, 2022 Birthday Cupcake Shoes, Rain Cloud Hat, Toaster Hat | **1mpactOO**: Jekyll Hydra (NFR) |
-| 19:15 | **PatrickNotLuck**: Pupcicle, Slimingo Feather Teleporter, Dolphin Cruiser, Little Lamb, Dragonfly (N) | **SpinosaurusLover4Eva**: Lebkuchilla |
-| 19:15 | **emsgrax**: Strawberry Tortle, Christmas Pudding Pup | **eldiabloo646**: Fairy Bat Dragon (FR) |
-| 19:15 | **lovezgerthy**: Indian Leopard ×4 | **himary626**: Snow Globe Box ×9 |
-| 19:15 | **glotznd_1324**: Unicorn Horn | **disti1400**: Lebkuchilla ×16, Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 19:15 | **Username193731**: Long Ermine Sticker, Wailing Mr. Whiskerpips Sticker | **juuxeri**: Mighty Haetyphoon Animated Sticker |
-| 19:15 | **juanayala1500**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **sophsroblocxacc2**: Santa Hat |
-| 19:15 | **m0rk0wka**: Count Slothula | **icanhasvip**: Burger Bear |
-| 19:15 | **m_uf1n**: White Amazon (FR) | **Dizzy_altxxx**: Ride-A-Pet Potion |
-| 19:15 | **lilystarn_2**: Unicorn | **melynagamer3**: Ride-A-Pet Potion |
-| 19:15 | **Trop1cxlMe1on**: Binturong (MFR), Spring Bunny Hood | **Itzz_Lizzy09**: Unicorn Horn |
+| 19:26 | **zmline**: Pelican (MFR), 2022 Birthday Party Hat | **MarilynBrandt953**: Pelican (M) |
+| 19:26 | **deathhrosee**: Rainbow Dragon (NFR), Dancing Dragon (NFR), Christmas Spirit (MFR) | **Dilara_67826**: Chocolate Dutch Guinea Pig (MFR) |
+| 19:26 | **DreamybunnyPlaysSnea**: Reindeer Dragon ×11 | **Alicia_Emmins24**: Ride-A-Pet Potion |
+| 19:26 | **FACTYOU_55**: Reindeer Dragon ×12 | **SantaniyxRBLX**: Ride-A-Pet Potion |
+| 19:26 | **Mangenku09**: Cabbit ×10 | **Alexa183199**: Giraffe (FR) |
+| 19:26 | **Alexa183199**: Zombie Wolf | **itsvaleriaotz**: Candy Cane Mega Neon Paint |
+| 19:26 | **ddff_j**: Cryptid (FR), Ermine (MR) | **Fracti0us**: Goose (NFR) |
+| 19:26 | **Alexa183199**: Honey Badger (MFR), Bush Elephant (MFR) | **addmymain62**: Candyfloss Chick (MFR) |
+| 19:26 | **iwanttogetcrow**: Kitty Biscuit, Clumpty (N), Stygian Owl (N) | **BALONOWAOLIWCIA**: Ride-A-Pet Potion |
+| 19:26 | **CrizzzX_X**: Mini Pig (FR), Candyfloss Chick (R), Strawberry Hatchlings, Zombie Buffalo, Candicorn (R) | **yourloversstaymyage3**: Cabbit (FR), Alpaca, Candicorn (FR), Ride-A-Pet Potion |
+| 19:26 | **YeleTale**: Ruddy Duck (M), Princess Mare (M), Caramelgeist (N) | **TWINKAK241**: Ride-A-Pet Potion |
+| 19:26 | **ZenRaion**: Gecko ×8 | **Aggr0berlin**: Ride-A-Pet Potion ×3 |
+| 19:26 | **Amiti63920**: Reindeer Dragon ×12 | **MiluiMaaa**: Ride-A-Pet Potion |
+| 19:26 | **waruKosh**: Zebra (M) ×4 | **MiluiMaaa**: Pet Handler Pro Certificate |
+| 19:26 | **katya_dura781**: Ballet Swan (R) | **piggyking1234567sis**: Lebkuchilla ×3 |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
