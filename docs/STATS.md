@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 09:26 UTC by the scrape workflow._
+_Updated 2026-12-19 09:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 09:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 69,320 | 2026-12-19T09:25 |
-| elve | 39 | 76,817 | 2026-12-19T09:25 |
+| amvgg | 39 | 69,485 | 2026-12-19T09:31 |
+| elve | 39 | 76,848 | 2026-12-19T09:31 |
 
-## AMVGG completed trades: 186,951 total
+## AMVGG completed trades: 186,957 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 2,006 |
+| 2026-12-19 | 2,012 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,6 +39,12 @@ _Updated 2026-12-19 09:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:31 | **Guizlen_xD**: Retired Egg, Cracked Egg | **hxrmonyskies_xx2**: Pomeranian |
+| 09:31 | **vhbfhyb**: Hedgehog (FR), Arctic Fox (R), Pig (R), Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **Biianncuuu**: Cryptid (FR) |
+| 09:31 | **mehmetrex41**: Tiny Wings | **Deamh_1**: Tortoiseshell Guinea Pig (FR), Royal Palace Spaniel (R) |
+| 09:31 | **k_pop0114**: Velocirooster | **Demjoiko7654**: Ride-A-Pet Potion |
+| 09:31 | **skylars_righttoe**: Maine Coon (N), Angus Calf (N) | **shimeiku**: Ride-A-Pet Potion |
+| 09:31 | **1LYELLAAXO**: Ride-A-Pet Potion ×10 | **minu_0YT**: Arctic Fox (FR) |
 | 09:25 | **Renn112218**: Ginger Cat (R) | **Akame_mrr**: Snow Globe Box ×5 |
 | 09:25 | **Plsunbamdistractdt2**: Golden Griffin ×4, Golden Unicorn ×3, Golden Dragon ×3, Dragonfly ×2 | **wssiwq**: Ride-A-Pet Potion |
 | 09:25 | **cxar_25**: Siamese Cat (R), Pet Handler Pro Certificate | **startingover1129**: Turtle (FR) |
@@ -48,12 +54,6 @@ _Updated 2026-12-19 09:26 UTC by the scrape workflow._
 | 09:25 | **L3mon_Pl4ys**: Owl (FR), Retired Egg | **puIs9r**: Crow (FR), Mermicorn (FR), Corn Doggo (N), Fly-A-Pet Potion ×9 |
 | 09:25 | **wendy_fav**: Kangaroo (FR), Kangaroo (R) | **xemerees**: Cabbit (R) |
 | 09:25 | **Jilliantbh**: Cabbit (MFR), Ride-A-Pet Potion | **LinaIstMegaSuper**: Crow (FR), Balloon Unicorn (FR), Siamese Cat ×2, 2022 Birthday Party Hat, Dango Penguins (N) |
-| 09:25 | **Angel_cute1339**: Kangaroo (NFR) | **hecnoob1234**: Cow (FR), Ride-A-Pet Potion |
-| 09:25 | **zjgdhw**: Midnight Dragon (FR) | **hecnoob1234**: Goat |
-| 09:25 | **nameless_95**: Arctic Fox | **gh0steddsoull**: Ride-A-Pet Potion ×9 |
-| 09:25 | **hmmhh8**: Shrew (MFR), Halloween White Ghost Dragon (MFR), Snow Owl (MFR) | **Jeheon07**: Lion (MFR) |
-| 09:25 | **enadalhade**: Goose (NFR) | **xnaeroad**: Evil Unicorn (FR) |
-| 09:25 | **Cupidschokehold5**: Cow (R), Flamingo (NFR), Spring Bunny Hood, Pet Handler Pro Certificate, Strawberry Hatchlings | **black5786t**: Goose (NFR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
