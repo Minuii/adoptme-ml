@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 23:46 UTC by the scrape workflow._
+_Updated 2026-12-19 23:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 23:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 101,350 | 2026-12-19T23:45 |
-| elve | 39 | 113,617 | 2026-12-19T23:46 |
+| amvgg | 39 | 101,685 | 2026-12-19T23:55 |
+| elve | 39 | 114,144 | 2026-12-19T23:55 |
 
-## AMVGG completed trades: 191,246 total
+## AMVGG completed trades: 191,302 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 6,301 |
+| 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 23:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:40 | **cuthbertbean**: Golden Hamster (MR), Chocolate Dutch Guinea Pig (MFR), Kid Goat (MFR), Dragonfruit Fox | **Cherridoll76**: Lynx (MFR), Harp Seal (MR), Burning Bunny (MR), Punk Pony (M) |
-| 23:40 | **wassupwithu**: Parrot (FR), Hedgehog (FR), Strawberry Shortcake Bat Dragon (FR) | **activexchxrli**: Frost Dragon (FR) |
-| 23:40 | **luvlycsndraa**: Cow (FR), Ride-A-Pet Potion ×3, Chocolate Dutch Guinea Pig | **fenekitfixismymain**: Cabbit (FR) |
-| 23:40 | **Loveflowers871**: Mini Pig (FR), Alpaca (R), Strawberry Shortcake Bat Dragon (FR) | **Baldyellowwoman**: Jellyfish (MFR) |
-| 23:40 | **Schizik_1059**: Ride-A-Pet Potion ×6 | **5kHxll**: Caelum Cervi (R) |
-| 23:40 | **lianelys5**: Panda (NFR) | **IXxB3ndyxXI**: Aurora Fox |
-| 23:40 | **Iosergoose**: Dragonfruit Fox (N), Ride-A-Pet Potion | **xivitax0000**: Dragonfruit Fox (N) |
-| 23:40 | **ninjagoninja765**: Lebkuchilla, Gemstone Egg | **Mica6g3**: Ride-A-Pet Potion |
-| 23:40 | **Xxfortnite401kxX**: Chocolate Dutch Guinea Pig (N) | **kenzuhie**: Frost Fury (FR) |
-| 23:40 | **Sksisisisiskskjssja**: Black Panther (NR) | **allotoi000**: Ride-A-Pet Potion ×4 |
-| 23:40 | **Officalyuichi**: Parakeet (MR), Kaijunior (M), Turtle Doves (M) | **love_sry0**: Ride-A-Pet Potion ×3 |
-| 23:40 | **PVIC124**: Latte Kitsune (MFR), Chihuahua (M) | **Shekeksksndn**: Mini Pig (FR) |
-| 23:40 | **mkiekjhdd**: Shadow Dragon (FR), Alpaca (FR), Cabbit (FR), Alpaca ×2, Mini Pig (FR), Goose (FR) | **paradiseismillie**: Bat Dragon (FR) |
-| 23:40 | **510478**: Snowshoe Hare (M) | **CatGirlRunsTheHood**: Fly-A-Pet Potion |
-| 23:40 | **510478**: Snowshoe Hare (M) | **CatGirlRunsTheHood**: Fly-A-Pet Potion |
+| 23:55 | **Mawtcha4lifee**: Fallow Deer | **AXOLOTLLOVE2012**: Love Bird (MR), White Chef Hat |
+| 23:55 | **N0ELSV1BE**: Red Dutch Guinea Pig (MFR) | **Gigithegiraffey**: White Sand Dollar (MFR), Unicorn Horn, Dragonfruit Fox (MFR) |
+| 23:55 | **XGhoul_SonX**: Space Whale ×2 | **RealVeronnisaa**: Ride-A-Pet Potion |
+| 23:55 | **fenekitfixismymain**: Turtle (FR), Tiny Wings | **restfulll0ve**: Cow (FR) |
+| 23:55 | **BuenosDias1111**: Bat Dragon (FR), Nessie (R) | **lavamanos88**: Strawberry Shortcake Bat Dragon (MFR) ×2, Strawberry Hatchlings (MFR), Cow (FR) |
+| 23:55 | **donadolucro**: Lebkuchilla | **Pipkaaaa7**: Ride-A-Pet Potion |
+| 23:55 | **Pipkaaaa7**: Drake | **Xwebbr**: Lebkuchilla |
+| 23:55 | **Gear_five3DY2**: Ride-A-Pet Potion ×3 | **Pipkaaaa7**: Christmas Pudding Pup |
+| 23:55 | **gojoismyfav26**: Micro Car, Inspector Sherbet Bus | **soisomin**: Retired Egg ×15 |
+| 23:55 | **Stacy_bunnii**: Rainbow Maker ×10, Halo, Angel Wings ×2, Peppermint Penguin (MFR) | **bgfjm6fytfthfjytjkhb**: Haetae (MFR) |
+| 23:55 | **altforamvgg_x**: Black-Footed Ferret (N), Corgi (N), White Choccybunny (N), Milk Choccybunny (M), Bullfrog (N) | **Pimi_of**: Ride-A-Pet Potion |
+| 23:55 | **katseye25683**: Snowy Cookie, Snowy Fox, Ice Cream Hermit Crab (R), Pom Pom Lemming (N), Snow Globe Box ×2 | **Pimi_of**: Ride-A-Pet Potion ×3 |
+| 23:55 | **Ani_StarYT**: Chocolate Chow-Chow (R), Blue Betta Fish (R), Chocolate Chow-Chow | **Dinkarrt**: Pet Handler Pro Certificate |
+| 23:51 | **Zaynah1233345**: Ride-A-Pet Potion | **vika1290gura**: Mrs. Whiskerpips (N) |
+| 23:51 | **adoptmeholderboang**: Candyfloss Chick (R), Crocodile, Fly-A-Pet Potion | **onyx11414**: Cow (FR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
