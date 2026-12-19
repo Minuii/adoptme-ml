@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 08:41 UTC by the scrape workflow._
+_Updated 2026-12-19 08:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 08:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 67,732 | 2026-12-19T08:40 |
-| elve | 39 | 74,935 | 2026-12-19T08:40 |
+| amvgg | 39 | 67,867 | 2026-12-19T08:45 |
+| elve | 39 | 74,987 | 2026-12-19T08:46 |
 
-## AMVGG completed trades: 186,788 total
+## AMVGG completed trades: 186,808 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 1,843 |
+| 2026-12-19 | 1,863 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 08:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:40 | **Callme_Mary45**: Catte ×2 | **ashot2oo**: Ride-A-Pet Potion |
-| 08:40 | **C0PHYAK**: Elephant (FR) | **CAMOCBET**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
-| 08:40 | **X_xSpinfly**: Reindeer Dragon ×11 | **PENGUIN0054**: Ride-A-Pet Potion |
-| 08:40 | **Vivia_fyyiy**: Ride-A-Pet Potion, Seafoam Butterfly | **Aisulugus7**: Ram |
-| 08:40 | **X_xSpinfly**: Reindeer Dragon ×12 | **OLESIK_3456**: Ride-A-Pet Potion |
-| 08:40 | **meowmerre09**: Nebula Snake (MFR), Seahorse (MFR), Teddy Bear Friend (M), Ms. Muffet (M) | **VGLM05**: Squid (MFR) |
-| 08:40 | **wskdaks**: Tiny Wings, Ride-A-Pet Potion | **morze68**: Polar Bear (FR), Polar Bear (R), Polar Bear |
-| 08:40 | **thea1s**: Golden Chow-Chow, Purrowl, Orangutan (M) | **karasik8012**: Ride-A-Pet Potion ×2 |
-| 08:40 | **Artemis63747**: Mini Pig (FR) | **serenyoma**: Turtle (NFR), Fly-A-Pet Potion |
-| 08:40 | **Chuyaria3**: Binturong (MFR) | **meller_salltt**: Bunny Swirl (MFR), Fly-A-Pet Potion ×2, Highland Cow (NR) |
-| 08:40 | **qwtalia**: Stitches (M), White Choccybunny (M) | **Yurika_Xleb**: Fly-A-Pet Potion |
-| 08:40 | **ItsPyroAt55Too**: Evil Unicorn (FR) | **ooiwyu2**: Cryptid (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
-| 08:40 | **yu1ier**: Peppermint Penguin (R), Fly-A-Pet Potion | **Nastikstanos_2018**: Sugar Glider (R) |
-| 08:40 | **vincecarlthe1**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion | **Lizyn4kaa**: Turtle (FR) |
-| 08:40 | **RealVeronnisaa**: Mirai Moth (MFR) | **pushenn112**: Catte, Burger Bear, Blue Ringed Octopus, Black Macaque, Sprout Snail, Green Amazon ×2, Pink Betta Fish ×2, Clownfish ×2, Scarlet Butterfly ×2, St Bernard ×4, Pupcicle |
+| 08:45 | **thankosbigbang**: Giant Panda (R), Candicorn (MFR), Munchkin Cat (MFR), Tiny Wings | **fahrodupencheng**: Cabbit (MFR) |
+| 08:45 | **piripitiflautica2309**: Mini Pig (R) | **keoss1579**: Candicorn, Werewolf (R), Pig (R), Frostbite Cub (N), Ride-A-Pet Potion ×11 |
+| 08:45 | **hdjsxllsk**: Fly-A-Pet Potion | **Dede_7dede**: Bunny Swirl (N) |
+| 08:45 | **qqwix29**: Jellyfish, Lamb (NFR), Ride-A-Pet Potion ×2 | **islandicsinger**: Kangaroo (FR) |
+| 08:45 | **bigstar19902**: Snowy Walrus ×16 | **missdashalike2007**: Ride-A-Pet Potion |
+| 08:45 | **BOT_TAM1**: Dango Penguins ×2 | **Yurika_Xleb**: Pet Handler Pro Certificate |
+| 08:45 | **Ezzasway9**: Amami Rabbit (MR) | **Anabellasilva2**: Jousting Horse (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 08:45 | **Shadx_1553**: Strawberry Hatchlings ×4, Ride-A-Pet Potion ×2 | **archi_chozza**: Cow (FR) |
+| 08:45 | **Awawasjja**: Cherry-On-Top, 2022 Birthday Party Horn, 2022 Birthday Confetti Cannon, Shadow Wings | **wx8zqxx**: Frost Dragon Backpack |
+| 08:45 | **wirtlxv**: Elephant (FR), Pilot Gull (M) | **camiilita_7w7**: Dragonfruit Fox ×4, Dango Penguins, Polar Bear, Zombie Wolf (N), Jester Dragon |
+| 08:45 | **onyx11414**: Lebkuchilla | **FAEEETYP**: Ride-A-Pet Potion |
+| 08:45 | **dashe4kavbb**: Kitsune (MFR) | **SweetMilky143**: Arctic Fox (R), Ride-A-Pet Potion |
+| 08:45 | **trecnor**: Kangaroo (FR), Honey | **Chester_Rblx**: Candicorn (FR), Halloween White Ghost Dragon (R) |
+| 08:45 | **xepunk**: Giant Panda (MFR), Rainbow Maker, Unicorn Horn | **Hyunjin_lixxiee**: Giraffe (MFR) |
+| 08:45 | **kuromi_8181**: Fly-A-Pet Potion ×9 | **C0PHYAK**: Candicorn (R) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
