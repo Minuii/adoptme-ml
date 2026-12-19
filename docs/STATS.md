@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 17:46 UTC by the scrape workflow._
+_Updated 2026-12-19 17:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 17:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 87,843 | 2026-12-19T17:45 |
-| elve | 39 | 97,735 | 2026-12-19T17:46 |
+| amvgg | 39 | 88,188 | 2026-12-19T17:56 |
+| elve | 39 | 98,379 | 2026-12-19T17:55 |
 
-## AMVGG completed trades: 189,347 total
+## AMVGG completed trades: 189,431 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 4,402 |
+| 2026-12-19 | 4,486 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 17:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:40 | **Kenya91266**: Strawberry Hatchlings, Chocolate Dutch Guinea Pig (N), Ranger Beaver (N) | **Itzbops**: Candicorn (R) |
-| 17:40 | **V4mp_1respitt**: Mini Pig (FR), Fly-A-Pet Potion ×4, Peachick (N) | **Hewi2491**: Dalmatian (FR) |
-| 17:40 | **the6thbaby**: Dalmatian (NFR) | **dollyyssz**: Werewolf (MFR) |
-| 17:40 | **Amina2013Amina2**: Paint Sealer ×2 | **fabilikesyoux**: Purrowl ×2 |
-| 17:40 | **fabilikesyoux**: Field Mouse | **Yumi_Rose8**: Pet Handler Pro Certificate ×2 |
-| 17:40 | **EEeee67671994**: Crystal Egg ×18 | **Pridify**: Lebkuchilla |
-| 17:40 | **wintrIove**: Bat Dragon, Latte Kitsune ×2, Fly-A-Pet Potion, Ride-A-Pet Potion | **saad4eever**: Parrot (MFR) |
-| 17:40 | **avqrly**: Happy Duckling (MFR), Puffer Fish, Binturong, Cake Friend, Fly-A-Pet Potion | **Mochi_isthebestdogo**: Orange Butterfly (MFR) |
-| 17:40 | **ContentOtter9075**: Moon Rabbit (MFR), White Amazon (MFR) | **kwittypies**: Golden Penguin (MFR) |
-| 17:40 | **billiesweetbillie13**: Swan (NFR), Halloween White Skeleton Dog (M), Glacier Kitsune (FR), Jousting Horse (R) | **Immakiiiii**: Copycat (N), Fleur De Ice |
-| 17:40 | **1vKelly**: Ride-A-Pet Potion, Toy Monkey | **notshino04**: Reindeer Dragon ×18 |
-| 17:40 | **margo_rinchik**: Squid, Snowshoe Hare (N), Dragonfly, Pain au Chat | **1vKelly**: Ride-A-Pet Potion, Crystal Egg |
-| 17:40 | **DragonxWCooki3mWWrai**: Snowy Cookie ×4 | **XSad_CharaX**: Ride-A-Pet Potion |
-| 17:40 | **rune4kaa0**: Kangaroo (FR), Husky | **AL1C3W0RLDD**: Unicorn Horn |
-| 17:40 | **Spectator0fchaos**: Strawberry Shortcake Bat Dragon (FR) ×2, Fairy Bat Dragon (FR) ×2, Ride-A-Pet Potion | **karamelka486**: African Wild Dog (R) |
+| 17:56 | **addmysecondaccount**: Glormy Hound, Ghost Dog, Toasty Red Panda, Pupcicle, Ride-A-Pet Potion ×4, Glider, Rainbow Stroller | **REOANLD123**: Arctic Fox (R) |
+| 17:56 | **pikmon4ik**: Snow Monkey | **Las_name7**: Ride-A-Pet Potion ×2 |
+| 17:56 | **DuckyMuffinz**: Frosty Glow Mega Neon Paint | **milashka9869**: Admin Abuse Egg ×18 |
+| 17:56 | **Extraalt_forval**: Goose (MFR), Queen Bee (MFR) | **Kathlyne450000**: Owl (FR), Cabbit (FR), Goose (NFR), Spring Bunny Hood |
+| 17:56 | **Myobap**: 2022 Birthday Party Horn | **rockyrockybocky**: Moose Calf (N) |
+| 17:56 | **Milana_96393p**: Frost Fury (R), Red Sand Dollar (N), Chocolate Dutch Guinea Pig, Ram, Ride-A-Pet Potion ×4, Sushi Penguin, Fennec Fox (MR), Camel (M), Donkey (M) | **yourfavr0s3**: Candicorn (FR) |
+| 17:56 | **Lerkatopkisa**: Royal Capuchin Monkey, Toasty Red Panda, Evil Chick | **aliyaam_0**: Ride-A-Pet Potion |
+| 17:56 | **Kali_girl790**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6 | **vincecarlthe1**: Munchkin Cat |
+| 17:56 | **Elmasinsano_392**: Ladybug, Zombie Chick, Choco Penguin, Frog, Toasty Red Panda, Shiver Wolf | **aliyaam_0**: Fly-A-Pet Potion |
+| 17:56 | **lillygames_xx**: Toucan (NFR), Unicorn Ducky (N) | **Prghrdj**: Ride-A-Pet Potion |
+| 17:56 | **aliyaam_0**: Frostbite Bear (R) | **DILAN1214193**: Arctic Fox (R) |
+| 17:56 | **valeteam18**: Kangaroo (FR) | **Small_Boss100**: Pig (R), Strawberry Hatchlings, Chihuahua (NF) |
+| 17:56 | **Irek3008**: Chocolate Chow-Chow | **hardtolovegently**: Pupcake |
+| 17:56 | **AvokadoJFKfanat**: Crow (FR), Cow (FR), Munchkin Cat (R), Ride-A-Pet Potion ×4, Icey Aura | **Opsequl**: Owl (FR) |
+| 17:56 | **egoohated**: Harp Seal (MR), Flower Power Duckling (MR), Ermine (MR), Samoyed (MR), Flash Weasel | **pecrylover123**: Flash Weasel (M) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
