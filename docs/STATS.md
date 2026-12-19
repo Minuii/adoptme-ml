@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 06:40 UTC by the scrape workflow._
+_Updated 2026-12-19 06:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 06:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 63,496 | 2026-12-19T06:40 |
-| elve | 39 | 69,913 | 2026-12-19T06:40 |
+| amvgg | 39 | 63,671 | 2026-12-19T06:45 |
+| elve | 39 | 69,971 | 2026-12-19T06:46 |
 
-## AMVGG completed trades: 186,372 total
+## AMVGG completed trades: 186,399 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 1,427 |
+| 2026-12-19 | 1,454 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 06:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:40 | **estich_012**: Unicorn Horn, Border Collie, Red Squirrel (NR) | **ALISHAOOOOO4**: Sugar Glider (FR) |
-| 06:40 | **Lim_Mellon**: Ride-A-Pet Potion ×3 | **shellyy_026**: Hare |
-| 06:40 | **ZeR0_Tw077**: Queen Bee, Moon Rabbit, Sushi Penguin, Grinmoire (M) | **Sam_CloudXDAlt**: Christmas Pudding Pup |
-| 06:40 | **SussyKidsRBLX**: Goat (MFR), Chocolate Dutch Guinea Pig (MFR) | **iamnoonetobehere**: Goose (R), Cabbit (R), Alpaca (R) |
-| 06:40 | **Jansel1500**: Candy Cane Mega Neon Paint, Frosty Glow Mega Neon Paint | **XxNekito_KawaiiixX2**: Pet Handler Pro Certificate |
-| 06:40 | **Someone_2009bday**: Harp Seal (MR) | **stvrestial**: Chicken (MFR), Warthog (MR) |
-| 06:40 | **yeetimaheadout7**: Goose (MFR), Cow (FR), Munchkin Cat (FR), Arctic Fox (FR), Ride-A-Pet Potion | **Mahaderae**: Giraffe (FR) |
-| 06:40 | **hell00kittyy0000**: Peppermint Penguin (FR), Lebkuchilla (MFR) | **xyudrocher666**: Rain Cloud Hat, Goose |
-| 06:40 | **GabrielHeYuxuan769**: Reindeer Dragon ×13 | **dxmpleseonho**: Ride-A-Pet Potion |
-| 06:40 | **lujustIu**: Fly-A-Pet Potion, Rain Boots, Lion | **246808532olp**: Candicorn |
-| 06:40 | **florence_23111**: Angel Wings, Ride-A-Pet Potion | **wx8zqxx**: Unicorn Horn, Tiny Wings |
-| 06:40 | **Yumi_Rose8**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **puchainosa56**: Easter 2020 Egg, Brown Springer Spaniel, Black Springer Spaniel, Wolpertinger (NFR) |
-| 06:40 | **OG_Kylen44840**: Chocolate Chip Bat Dragon (FR), Unicorn Backpack, Fly-A-Pet Potion | **iaMatthieu1**: Strawberry Shortcake Bat Dragon (FR) |
-| 06:40 | **Birdee0264**: Lebkuchilla | **mintyacc1**: Ride-A-Pet Potion |
-| 06:35 | **Vasilisa_srt**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2, Rainbow Dragon (FR), Ghost Dog | **Boiledfoott**: Albino Monkey |
+| 06:45 | **kiilue2**: Munchkin Cat (N), Ride-A-Pet Potion, Fly-A-Pet Potion | **dark_angel0620**: Chocolate Chip Bat Dragon (FR) |
+| 06:45 | **torivfr**: Flaming Fox (NR) | **36k_vibezzzzz12newac**: Candy Cane Snail (NFR), Pancake Stack, Bready Necklace, Ride-A-Pet Potion, Skunk |
+| 06:45 | **Twishhex291**: Strawberry Hatchlings (R) | **Signonoob30**: Dragonfruit Fox (NFR) |
+| 06:45 | **Noob_saber000**: Candicorn (NFR), Cow (FR) | **xzvojz**: Cow (NFR) |
+| 06:45 | **bunnszi**: Ride-A-Pet Potion ×2 | **ell1n0ir**: Amami Rabbit (N) |
+| 06:45 | **Yamajyjopyvazelinov1**: Snowy Fox, Snowy Cookie | **cat_cheek158**: Ride-A-Pet Potion |
+| 06:45 | **L17LYR0S3**: Jester Dragon (MFR) ×3, Ring-Tailed Lemur (MFR), Scorching Kaijunior (MFR), Turtle (NFR), Rose Dragon (NFR), Sushi Penguin (M) | **siennaspiromogs**: Mini Pig (MFR), Jester Dragon (NR) |
+| 06:45 | **GiraffeGirI1**: Sugar Glider (MFR) | **anekalubitnaruto**: Crow (NFR) |
+| 06:45 | **VICTOR_AV01**: Reindeer Dragon (N) ×5 | **XxRia_AixX**: Blue Whale (MR) |
+| 06:45 | **Icecrymmxm**: Moonbeam Peacock | **I_KermitDEATH**: Arctic Fox |
+| 06:45 | **Lunachuzimu**: African Wild Dog (FR), Giant Panda (FR), Sugar Glider (NFR) | **soulbnni**: Cabbit (MFR) |
+| 06:45 | **H4rm0nicdsires**: Gemstone Egg ×2 | **vanyapro3697**: Ride-A-Pet Potion |
+| 06:45 | **pjpjash**: 2D Doggy | **Lilbr0_XD**: Scarebear |
+| 06:45 | **addAquaskycode2015**: Water Rabbit (M) ×6 | **smartes1230**: Rainbow Maker |
+| 06:45 | **addAquaskycode2015**: Water Rabbit (M) ×2 | **KinaToons**: Fairy Bat Dragon (FR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
