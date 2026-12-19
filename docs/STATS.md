@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 05:01 UTC by the scrape workflow._
+_Updated 2026-12-19 05:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 05:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 60,027 | 2026-12-19T05:00 |
-| elve | 39 | 65,674 | 2026-12-19T05:01 |
+| amvgg | 39 | 60,389 | 2026-12-19T05:11 |
+| elve | 39 | 66,240 | 2026-12-19T05:10 |
 
-## AMVGG completed trades: 186,026 total
+## AMVGG completed trades: 186,058 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 1,081 |
+| 2026-12-19 | 1,113 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 05:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:55 | **XxKAM_DimochkaxXx**: Candyfloss Chick (NFR) | **ovErnamansa3ask**: Cow (NFR) |
-| 04:55 | **lILyn_xo**: Reindeer Dragon ×9 | **eltigre5141**: Admin Vision Glasses |
-| 04:55 | **bbddppo78**: Super Saru (MFR) | **JackWraithPrimal2004**: Albino Monkey (FR) |
-| 04:55 | **xstrawbunniii**: Lebkuchilla (MFR) | **C0xrbin**: Unicorn Horn, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
-| 04:55 | **Gear_five3DY2**: Ride-A-Pet Potion ×3 | **Chicken_Drumsticksss**: Christmas Pudding Pup |
-| 04:55 | **TERENZ_OMG**: Strawberry Shortcake Bat Dragon (R), Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (R), Grim Dragon (R) | **Moon_Cloud609859**: Goose (NFR) |
-| 04:55 | **TERENZ_OMG**: Strawberry Shortcake Bat Dragon (R), Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (R), Grim Dragon (R), Spring Bunny Feet | **Moon_Cloud609859**: Goose (NFR) |
-| 04:55 | **neversawyouu**: Copycat (NR), Rooster (N) | **angel2970**: Copycat (NFR) |
-| 04:55 | **shailalovesjesus**: Strawberry Hatchlings | **Lola242532**: Fly-A-Pet Potion ×4 |
-| 04:55 | **conputeer**: Ride-A-Pet Potion, Ranger Beaver (N), Mochi Meow (R), Angus Cow (M) | **xiomara06279**: Fly-A-Pet Potion |
-| 04:55 | **Nastai3324**: Shrew (NFR), Unicorn (MFR), Hare | **adriel_24k**: Harp Seal (MFR), Cozy Mistletroll (M), Ride-A-Pet Potion, Star Sunglasses, Field Mouse (R), Pupcicle (N) |
-| 04:55 | **aidencool9050**: Budgie Witch (M), Princess Mare (M), Pinkypillar (M) | **ahmedintractable**: Ride-A-Pet Potion |
-| 04:55 | **sweetestx_v**: Balloon Unicorn (NFR) | **bastiANIT01**: Giant Panda (FR), Alpaca (NFR), Cabbit (R), Mini Pig (FR), Rainbow Maker, Alpaca (FR) |
-| 04:55 | **anyonecanwish**: Frost Dragon (FR), Crow (FR), Kangaroo (NFR), Kangaroo (FR), Unicorn (MR), Irish Water Spaniel (NR), Peppermint Penguin (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **kaylamicmi**: Shadow Dragon (FR) |
-| 04:55 | **Awawasjja**: 2022 Birthday Cupcake Shoes, Ice Cream Cone Hat, Jeff's Nametag, 2022 Birthday 5 Badge, Strawberry Clip | **ellielielielieee**: Cherry-On-Top |
+| 05:06 | **1dcidk**: Unicorn Horn | **nicky_worldxdd**: Tilcayo |
+| 05:06 | **wx8zqxx**: Arctic Dusk Dragon (MFR), Ice Cream Cone Hat | **lolghwy3**: Christmas Pudding Pup (MFR) |
+| 05:06 | **Flo_tine**: Dragonfly ×18 | **xkaren_toxic**: Ride-A-Pet Potion |
+| 05:06 | **El_Hinumano**: Ride-A-Pet Potion | **osamuonigirimiya**: Snowy Cookie ×4 |
+| 05:06 | **XxXPanda_Gamer586**: Hedgehog (R) | **kaze_19364**: Dalmatian (FR), Elephant (R), Tan Chow-Chow (N), Reindeer Dragon (N), Seahorse (N) |
+| 05:06 | **varmitrof**: Fairy Bat Dragon (FR) | **AXOLOTL_35354**: Reindeer Dragon (M) ×9 |
+| 05:06 | **1ts_arix**: Chocolate Chip Bat Dragon (MFR), Strawberry Shortcake Bat Dragon (MFR) | **RyukkHolder**: Frost Dragon (NFR), Owl (FR) |
+| 05:06 | **minchi606**: Irish Water Spaniel (NFR), Spring Bunny Feet, Ice Cream Hermit Crab (FR) | **STRAWBERR1T**: Cow (FR) |
+| 05:06 | **marybeaulieu7**: Pig (R) | **XxKAM_DimochkaxXx**: Arctic Fox (FR) |
+| 05:06 | **Nanax_8907**: Spring Bunny Nose | **raspberry17370**: Tea Party Chair |
+| 05:06 | **Usuario30x**: Axolotl (NR), Unicorn (R), Unicorn, Pig (R), Ginger Cat (M) | **aeiiqxo**: Candicorn (FR), Ride-A-Pet Potion |
+| 05:06 | **prokilers7**: Chocolate Chip Bat Dragon (FR), Silverback Gorilla (R) | **pmpjmg1**: Strawberry Shortcake Bat Dragon (FR) |
+| 05:06 | **Dede_7dede**: Shark Puppy Sticker | **biohazardnet**: Retired Egg ×7 |
+| 05:06 | **Aileensaltaccount13**: Lebkuchilla | **tteokbqkki**: Snowshoe Hare ×15 |
+| 05:06 | **Lxdyxx**: Strawberry Hatchlings ×2, Classic Trade Stand | **purifiedblessing**: Strawberry Hatchlings ×2 |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
