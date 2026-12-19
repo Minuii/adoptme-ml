@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 07:56 UTC by the scrape workflow._
+_Updated 2026-12-19 08:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 07:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 66,153 | 2026-12-19T07:56 |
-| elve | 39 | 73,035 | 2026-12-19T07:55 |
+| amvgg | 39 | 66,311 | 2026-12-19T08:01 |
+| elve | 39 | 73,066 | 2026-12-19T08:01 |
 
-## AMVGG completed trades: 186,616 total
+## AMVGG completed trades: 186,647 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 1,671 |
+| 2026-12-19 | 1,702 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 07:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:56 | **gimanhii**: Moose Calf (NFR), Vanilla Penguin, Ride-A-Pet Potion | **Paipapaprapaa**: Lion (FR) |
-| 07:56 | **SmallestMascot**: Fly-A-Pet Potion ×2 | **Marmarlovetoplay**: Ride-A-Pet Potion ×4 |
-| 07:56 | **Ma_ngo15**: Ride-A-Pet Potion | **itxannaa**: Gold Circle Glasses, Gold Tiara, Pink Designer Backpack, Fishbone Badge |
-| 07:56 | **paulamaganda11**: Strawberry Shortcake Bat Dragon (R) | **xemerees**: Cow (FR), Ride-A-Pet Potion ×2 |
-| 07:56 | **DragonxWCooki3mWWrai**: Snowy Cookie ×4 | **Marmarlovetoplay**: Ride-A-Pet Potion |
-| 07:56 | **addictedhwearti**: Alley Cat (NFR) | **Harp_seaaal**: Lebkuchilla (NFR), Lebkuchilla (N) |
-| 07:56 | **Dasha0Liza1**: Fly-A-Pet Potion, Ride-A-Pet Potion ×13 | **Paipapaprapaa**: Border Collie (FR) |
-| 07:56 | **qqwix29**: Panda (FR), Cattuccino (NR), Albino Bat (R) | **kltynsmm**: Ride-A-Pet Potion ×2 |
-| 07:56 | **booluqx**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **Birdeeno**: Christmas Pudding Pup |
-| 07:56 | **vincecarlthe1**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion | **piripitiflautica2309**: Turtle (FR) |
-| 07:56 | **Alexa183199**: Neon Black Scooter | **cydo0206**: Giraffe (FR) |
-| 07:56 | **xXNienchenXx**: Candyfloss Chick (FR), Fly-A-Pet Potion, Lunar Gold Tiger (NR) | **kaylamicmi**: Frost Dragon Headband |
-| 07:56 | **A_A3193**: Ride-A-Pet Potion | **NotDaurkyy**: Happy Duckling, Pupcake, Milk Choccybunny ×4, Gummy Guana ×3 |
-| 07:56 | **C4rla_WasTaken**: Count Slothula ×3 | **4ngelicCanibal**: Ezo Flying Squirrel ×18 |
-| 07:56 | **DonaldGonzalez7n4**: Chocolate Dutch Guinea Pig, Peach Owl (N) | **ahcthdaygxx**: Biodome Home |
+| 08:01 | **PixiePawsTrade**: Dango Penguins ×8 | **YTstaro**: Strawberry Hatchlings |
+| 08:01 | **PixiePawsTrade**: Snowy Fox ×2 | **Cubito_Games**: Fly-A-Pet Potion |
+| 08:01 | **chris_0z**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion ×2, Flaming Fox, Harp Seal | **alipolinax**: Fairy Bat Dragon (FR) |
+| 08:01 | **l3in_d**: Reindeer Dragon ×11 | **alhida040**: Ride-A-Pet Potion |
+| 08:01 | **dollgumou**: Ride-A-Pet Potion ×10 | **meowieboogie**: Fly-A-Pet Potion ×5, Cake Friend |
+| 08:01 | **chubbygingercats**: Crow (NFR), Unicorn Horn | **LoriDreamy123**: Crow (FR), Cryptid (FR) ×2 |
+| 08:01 | **lynvela**: Cabbit (NFR), Hedgehog (FR), Parrot (FR), Ride-A-Pet Potion | **LOLUwUCO**: Strawberry Shortcake Bat Dragon (MFR), Midnight Dragon (FR), Halloween White Ghost Dragon (FR) ×2, Frost Fury, Aussie Egg |
+| 08:01 | **rainthatxx**: Strawberry Hatchlings ×2, Jester Dragon | **Glitchy3125**: Unicorn Horn |
+| 08:01 | **iamnoonetobehere**: Goose (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×7 | **AgaT_Wayy**: Hare (MFR) |
+| 08:01 | **TradewithSR**: Rosy Maple Moth (FR) | **Yumi_Rose8**: Ride-A-Pet Potion |
+| 08:01 | **Altapok83**: Ride-A-Pet Potion, Capricorn (F) | **lcmhuman**: Skelicorn (MR) |
+| 08:01 | **Anna_roblox2340**: Frost Fury (R), Unicorn (NFR), Frog (FR), Halloween White Mummy Cat (R), Halloween Golden Mummy Cat (R), Ghostly Cat (MR), Bobageist (N) | **TwiXq0**: Elephant (R) |
+| 08:01 | **Manggo_Pie40**: Sushi Penguin ×4 | **Weatherboy282**: Fly-A-Pet Potion ×2 |
+| 08:01 | **DreamybunnyPlaysSnea**: Reindeer Dragon ×12 | **alhida040**: Ride-A-Pet Potion |
+| 08:01 | **ashplayingrobloxwith**: Lebkuchilla (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Scphiaaxbxdcr**: Arctic Fox (R) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
