@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 14:26 UTC by the scrape workflow._
+_Updated 2026-12-19 14:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 14:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 80,390 | 2026-12-19T14:25 |
-| elve | 39 | 89,229 | 2026-12-19T14:25 |
+| amvgg | 39 | 80,594 | 2026-12-19T14:30 |
+| elve | 39 | 89,258 | 2026-12-19T14:30 |
 
-## AMVGG completed trades: 188,213 total
+## AMVGG completed trades: 188,252 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 3,268 |
+| 2026-12-19 | 3,307 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 14:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:25 | **GAV_6066**: Irish Water Spaniel (NFR), Kookaburra (NR), Water Rabbit (MFR), Pancake Stack | **avasummerXt**: Cow (FR), Siamese Cat (R) |
-| 14:25 | **CAXAPOK8888_52**: Dalmatian (FR), Ride-A-Pet Potion | **aaaaaaaaaaaa7245**: Mini Pig (FR), Spring Bunny Hood, Ring-Tailed Lemur |
-| 14:25 | **LLLLLL1283**: Peppermint Penguin (NFR), Cow (NFR), Dire Wolf (MR), Fly-A-Pet Potion ×5 | **Blabubu_x**: Haetae (R), Arctic Reindeer (NFR) |
-| 14:25 | **Jessy85600**: Frost Dragon (FR) ×2, Copycat | **SecretlyRage**: Shadow Dragon (FR) |
-| 14:25 | **s_ixu**: Pig (NFR) | **Dasha122456777**: Fly-A-Pet Potion ×12 |
-| 14:25 | **Althafnnsaa**: Lebkuchilla | **jdhfbvdsj**: Ride-A-Pet Potion |
-| 14:25 | **TheRataYTQueso2**: Ghostly Cat (M) | **Amzner126**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
-| 14:25 | **XxDa_DonutGirlxX**: Goose (FR), Clover Cow (MR) | **cocomdskmm**: Mini Pig (FR) |
-| 14:25 | **ddelicateblossom**: Diamond Dragon | **lilmlp**: Retired Egg ×9 |
-| 14:25 | **Zutory_BestSimp**: Elf Hat, Eaten Donut ×3 | **l_nUvUn**: Water Opossum (M), Black-Footed Ferret (M) |
-| 14:25 | **barbue_lipton**: Cerberus (FR) | **Zutory_BestSimp**: Elf Hat |
-| 14:25 | **Ksy26329**: Sea Slug (FR) | **Lerkooo_111**: Alley Cat (R), Propeller Hat, Sandwich Hat, Butter Knife, Haetyphoon |
-| 14:25 | **music_4everr7**: Goose (FR), Werewolf (FR) | **ISTJ_EVE**: Siamese Cat (NR) |
-| 14:25 | **Ilovegatos_heh**: Mecha Meow (MFR), Pain au Chat (M), Snowshoe Hare (M), Ezo Flying Squirrel (N) ×4, Chihuahua ×2, Pain au Chat ×2, Burger Boots, Butter Knife, Strawberry Shortcake Bow | **IMAO_Kiy23ALT**: Dango Penguins (M) |
-| 14:25 | **Z1NCHES**: Elephant (NFR), Ice Cream Cone Hat | **archuletafam2009**: Kangaroo (FR) ×2, Albino Monkey (FR) |
+| 14:30 | **XxKoshkaEvaxX**: Snowy Bear ×2 | **Amvggtradessiiee**: Snowy Walrus |
+| 14:30 | **Red_FilmShanks**: Mini Pig (FR) | **frendicol88**: Arctic Reindeer (FR) |
+| 14:30 | **martins10530**: Kangaroo (FR) | **Not_salam1**: Ride-A-Pet Potion ×3, Albino Monkey (R) |
+| 14:30 | **ForeverYoung3014**: Unicorn (NR), Golden Unicorn (NFR), King Bee (MFR), Great Pyrenees (MFR) | **Goodnews2013**: Turtle (FR) |
+| 14:30 | **Not_salam1**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3 | **icns7777**: Arctic Fox (FR) |
+| 14:30 | **itskittiedolly**: Ride-A-Pet Potion, Snowshoe Hare | **XWanwanxX**: Lebkuchilla |
+| 14:30 | **Vsqqxx**: Fresh Seafoam Mega Neon Paint | **HoliviaGold**: Campfire Stories Mega Neon Paint |
+| 14:30 | **pwupi_spwinkl**: Water Rabbit (MFR), Propeller Hat, Rain Boots, Elf Hat, Jeff's Nametag, Pink Cat Ear Headphones, Bready Necklace, Mighty Haetyphoon Animated Sticker | **mariacataleya3**: Goat (NFR) |
+| 14:30 | **cu1tebun**: Rain Cloud Hat, Toaster Hat | **cherryyz2008**: Siamese Cat, Ride-A-Pet Potion |
+| 14:30 | **coralthefishh**: Mini Pig, Unicorn Horn | **versacespaw**: Husky (MFR), Yeti (MFR), Dragonfruit Fox (MR) |
+| 14:30 | **Anya_gg8884**: Dalmatian (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Kids_535353**: Unicorn Horn, Alpaca (R) |
+| 14:30 | **HazelParker9**: Golden Lettuce | **Bibisiwan**: Ride-A-Pet Potion ×2 |
+| 14:30 | **L17LYR0S3**: Owl (FR), Crow (FR) | **crown12256**: Hot Doggo (MFR) |
+| 14:30 | **11Anime_Love1**: Copycat (NFR), Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×3, Snowy Walrus | **fitt04_08**: Sugar Glider (FR) |
+| 14:30 | **XxXlusebaXxXUwU**: Skelicorn (N), Pupcicle (N) | **FIurryball1234**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
