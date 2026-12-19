@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 04:16 UTC by the scrape workflow._
+_Updated 2026-12-19 04:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 04:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 58,406 | 2026-12-19T04:15 |
-| elve | 39 | 63,975 | 2026-12-19T04:16 |
+| amvgg | 39 | 58,751 | 2026-12-19T04:26 |
+| elve | 39 | 64,507 | 2026-12-19T04:25 |
 
-## AMVGG completed trades: 185,881 total
+## AMVGG completed trades: 185,930 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 936 |
+| 2026-12-19 | 985 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 04:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:15 | **Sayuuuu124**: Snowy Walrus ×2 | **posionedtomb**: Purrowl ×2 |
-| 04:15 | **bob4_boy**: Cerberus (MFR) | **ii01M4IT3**: Frost Dragon Headband |
-| 04:15 | **NathanPlayz83**: Lebkuchilla | **PlayOfHappy**: Candy Flare Mega Neon Paint |
-| 04:15 | **Last4spencer**: Evil Unicorn (MFR) | **em0ollie**: Frost Dragon (FR), Tio De Nadal (M), Lion Cub (MFR), Undead Jousting Horse (NFR), Black Springer Spaniel (M), Lion Cub (R) |
-| 04:15 | **lipgloss**: Cryptid (MFR) ×2, Peppermint Penguin (MFR), Arctic Reindeer (NFR), Rainbow Maker, Latte Kitsune (MFR), Peppermint Penguin (R), Strawberry Shortcake Bat Dragon (FR) | **Addmymainpls2332**: Giant Panda (MFR) |
-| 04:15 | **Addmymainpls2332**: Dalmatian (MFR) | **Chiefdom3_ALT**: Owl (NFR), Candicorn (NR), Red Dutch Guinea Pig, Fly-A-Pet Potion ×2 |
-| 04:15 | **bacunsop**: Lebkuchilla (M) ×2, Snowy Walrus (M), Snowy Bear (M) | **carloskittypoggy6272**: Goose (FR) |
-| 04:15 | **Emilka_Bloger**: Snowy Cookie ×2, Snowy Walrus ×2, Snowy Bear ×3 | **iDejaeast**: Kitty Biscuit |
-| 04:15 | **slyfox_goyjsk123459**: Starfish (R) | **roxceie**: River Otter ×3 |
-| 04:15 | **1994_Speed**: Dragonfruit Fox, Police Cap, Snowy Cookie, Thunderfisher (N) | **INZD7**: Reindeer Dragon ×18 |
-| 04:15 | **bunnystrikee**: Chocolate Dutch Guinea Pig | **florence_23111**: Lebkuchilla |
-| 04:15 | **Jansel1500**: Snowshoe Hare ×8 | **shi1vyr**: Snowy Walrus ×8, Snowy Bear ×10 |
-| 04:15 | **drqamysinb**: Owl (NFR), Parrot (NFR) | **tokki0000**: Bat Dragon (FR) |
-| 04:15 | **Mittens_Ember**: Haetae, Cryptid, Dalmatian (R), Peppermint Penguin, Sugar Glider, Turtle (FR), Unicorn Horn, Mermicorn (R) | **Singxer**: Giraffe (FR) |
-| 04:11 | **luvlylayx**: Fly-A-Pet Potion, Brown Bear, Glyptodon (NFR), Glyptodon, Chihuahua ×2 | **chlo333_alt**: Strawberry Hatchlings |
+| 04:26 | **Desired_Us3rn4m3**: Gingerbread Friend ×12, Snowy Cookie, Snowy Walrus ×2 | **Aexelles**: Lebkuchilla |
+| 04:26 | **KittyShay33**: Fly-A-Pet Potion | **putridiecro**: Dango Penguins (R), Ermine (N) |
+| 04:26 | **Cyxaruk_9877**: Dalmatian (FR) | **saeglng10**: Ice Cream Hermit Crab (MFR), Kangaroo (FR) |
+| 04:26 | **superficialenergy**: Slime | **Shamie_cool12**: Fly-A-Pet Potion |
+| 04:26 | **kaylamicmi**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion ×5 | **River7812017**: Turtle (FR) |
+| 04:26 | **Blueskii987**: Choco Penguin, Deinonychus, Angus Calf (N) | **ADOPTME_TRADER0510**: Ezo Flying Squirrel (N) |
+| 04:26 | **kit2805**: Frost Dragon (FR), Sheeeeep (MFR), Flaming Fox (NFR), Ride-A-Pet Potion ×4 | **kaiser1097**: Cabbit (MFR) |
+| 04:26 | **89762348726379420839**: Kangaroo (NFR), Turtle (NFR) ×2, Giant Anteater, Copycat (NFR), Rhino (R) | **KiaXias**: Mini Pig (NFR), Goose (R) |
+| 04:26 | **Amelie_Schnei**: Ride-A-Pet Potion, Royal Fairytale Egg ×2 | **chanoopyy_k**: Koala (N) |
+| 04:26 | **mango_robloxx101**: Kangaroo (MFR), Many Mackerel (NFR), Giant Anteater (NFR), Toaster Hat, Spring Bunny Nose, Cupcake Sprinkle Wings | **dragonferdi**: Giant Panda (FR) |
+| 04:26 | **radiantremers**: Copycat | **mrmolletes528**: Frosty Glow Mega Neon Paint, Candyfloss Mega Neon Paint, Candy Flare Mega Neon Paint, Electric Tide Mega Neon Paint, Amethyst Skies Mega Neon Paint, Hooray Pink Mega Neon Paint |
+| 04:26 | **ImAFurryWhyNo**: S'mores Raccoon (MR) | **adoreeelylaa**: Bunny Swirl (M), Frog (MFR), Winter Doe (MFR) |
+| 04:26 | **xikell**: Ride-A-Pet Potion | **GUODTIK**: Skunk (N) |
+| 04:26 | **kakaxx20220**: Reindeer Dragon ×6 | **Pickleprincess1997**: Apple Owl (R) |
+| 04:26 | **carloskittypoggy6272**: Owlbear (R) | **Kittycuty26**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
