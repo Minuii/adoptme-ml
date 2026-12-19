@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 16:41 UTC by the scrape workflow._
+_Updated 2026-12-19 16:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 16:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 85,376 | 2026-12-19T16:40 |
-| elve | 39 | 95,163 | 2026-12-19T16:40 |
+| amvgg | 39 | 85,550 | 2026-12-19T16:45 |
+| elve | 39 | 95,223 | 2026-12-19T16:46 |
 
-## AMVGG completed trades: 188,978 total
+## AMVGG completed trades: 189,007 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 4,033 |
+| 2026-12-19 | 4,062 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 16:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:35 | **Nora24JustPixelEmber**: Crystal Egg ×18 | **Axe1oyy**: Lebkuchilla |
-| 16:35 | **SkaterPlayzQueen2016**: African Wild Dog (FR) | **sanaapea**: Cryptid (FR), Owlbear (NFR), Happy Clam, Dango Penguins, Lebkuchilla ×2, Karate Gorilla, Koala (NR), Pink Betta Fish, Chihuahua, Leopard Cat ×3, Yeti (R), Snowball Pug (M) |
-| 16:35 | **RobloxIsLif3z**: Ride-A-Pet Potion | **MiaLillyalt67**: Snow Globe Box ×18 |
-| 16:35 | **Inf3ction2**: Mochi Meow (N), Prism Snake (NR) | **Kittycuty26**: Snowy Cookie ×3 |
-| 16:35 | **aloiv484**: Ride-A-Pet Potion ×4 | **mermaique3n**: Groundhog |
-| 16:35 | **5A2here**: Giant Anteater, Ride-A-Pet Potion | **Mira_8713**: Frostbite Bear (FR) |
-| 16:35 | **Mira_8713**: Bloodhound (M) | **Kittycatlll49**: Fly-A-Pet Potion, Guardian Lion (F) |
-| 16:35 | **yuri_dragon32**: Kangaroo (MFR), Munchkin Cat (NR), Rainbow Maker ×2, French Bulldog (N), Flaming Fox | **kittycutecat11130**: Frost Dragon (FR) |
-| 16:35 | **777hihihihih777**: Frost Fury (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Slug (N), Frogspawn (N), Purrowl ×3 | **yawapiste12345679**: Pig (R) |
-| 16:35 | **Goodnews2013**: Cow (FR), Fairy Bat Dragon (FR), Great Pyrenees (MFR), King Bee (MFR), Indian Flying Fox (MFR), Sea Angel (M), Fly-A-Pet Potion | **kittycutecat11130**: Evil Unicorn (F) |
-| 16:35 | **NathanPlayz83**: Spinosaurus (MFR), Purple Butterfly (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **TSM_HernanPWR**: Tortoiseshell Guinea Pig (NFR) |
-| 16:35 | **Vqmpstqrry**: Tortoiseshell Guinea Pig (NFR), Purple Butterfly (NFR) | **NathanPlayz83**: Corn Doggo (MFR), 2022 Birthday Party Hat |
-| 16:35 | **MattDaniel067**: Reindeer Dragon (N), Pinkypillar | **taliza_lol**: Snowy Cookie, Reindeer Dragon |
-| 16:35 | **so_imJoys**: Great Pyrenees (R), Thunderfisher (N) | **kellyfan421_alt**: Dango Penguins |
-| 16:35 | **cat_anna2003**: Rainbow Maker, Goose (FR), Cabbit (FR) ×3, Turtle (FR), Jester Dragon (FR), Spring Bunny Hood | **smbf22**: Frost Dragon (FR) |
+| 16:45 | **olivia90w**: Arctic Dusk Dragon | **Redfewk**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 16:45 | **ESAHAHAHA**: Snowy Fox (M) | **Browniebearxo**: Strawberry Hatchlings ×2 |
+| 16:45 | **Mira_8713**: Guardian Lion (F) | **Mukomi1888**: Ride-A-Pet Potion |
+| 16:45 | **vincecarlthe1**: Munchkin Cat | **Mawtcha4lifee**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 |
+| 16:45 | **antuco_tuco909**: African Wild Dog (FR), Mini Pig, Alpaca (R), 2022 Birthday Party Hat, 2022 Birthday Cake, Ballet Swan (N) | **ElFanan_Asser**: Frost Dragon (FR) |
+| 16:45 | **ucancallmerumy_0**: Strawberry Hatchlings, Copycat | **GoldenDoggo9**: Munchkin Cat (FR) |
+| 16:45 | **GoldenYeeter1**: Dalmatian (FR), Arctic Reindeer (FR), Goose (R), Fairy Bat Dragon (FR), Cow (FR), Cow (R), Copycat ×2, Tanuki (M), Puptune (MR), White Amazon, Love Bird (M) | **akzoad**: Frost Dragon (FR) |
+| 16:45 | **Kakamakapaka98**: Dalmatian (NFR), Red Sand Dollar (MFR), Unicorn (MFR) | **kukisand_cream**: Albino Monkey (MFR) |
+| 16:45 | **dtOvsq**: Arctic Fox (R), Ride-A-Pet Potion | **Milk_Roblox3001**: Pig (R) |
+| 16:45 | **kukisand_cream**: Diamond Butterfly (NFR) | **enadalhade**: Albino Monkey (MFR) |
+| 16:45 | **mariagrigoryan1**: Mermicorn (R), Candicorn | **misakoyr**: Goose (FR) |
+| 16:45 | **camello_sss**: Cabbit (NR), Cow (NFR), Candyfloss Chick (R), Frost Fury (FR) | **karas_mihail**: Owl (FR) |
+| 16:45 | **Tsunn_i**: Pupcicle, Snowy Bear (N), Snowy Walrus, Three Blind Mice, Tasmanian Devil | **A_A3193**: Ride-A-Pet Potion |
+| 16:45 | **Dwolify**: Goat | **miao_catnip**: Lion Cub |
+| 16:45 | **lovezgerthy**: Toasty Red Panda | **Xaomao0o**: Snow Globe Box ×6 |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
