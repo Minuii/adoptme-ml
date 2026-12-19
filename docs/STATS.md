@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 19:26 UTC by the scrape workflow._
+_Updated 2026-12-19 19:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 19:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 91,743 | 2026-12-19T19:26 |
-| elve | 39 | 102,384 | 2026-12-19T19:25 |
+| amvgg | 39 | 91,941 | 2026-12-19T19:30 |
+| elve | 39 | 102,405 | 2026-12-19T19:31 |
 
-## AMVGG completed trades: 190,031 total
+## AMVGG completed trades: 190,034 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 5,086 |
+| 2026-12-19 | 5,089 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,6 +39,9 @@ _Updated 2026-12-19 19:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 19:30 | **DragonxWCooki3mWWrai**: Snowy Cookie ×4 | **ILYUKHA_200**: Ride-A-Pet Potion |
+| 19:30 | **0Miss_Ellis0**: Ride-A-Pet Potion ×2 | **limohq**: Fly-A-Pet Potion |
+| 19:30 | **apoll1narya**: Fly-A-Pet Potion | **xxvrainn**: Snowshoe Hare (M) |
 | 19:26 | **zmline**: Pelican (MFR), 2022 Birthday Party Hat | **MarilynBrandt953**: Pelican (M) |
 | 19:26 | **deathhrosee**: Rainbow Dragon (NFR), Dancing Dragon (NFR), Christmas Spirit (MFR) | **Dilara_67826**: Chocolate Dutch Guinea Pig (MFR) |
 | 19:26 | **DreamybunnyPlaysSnea**: Reindeer Dragon ×11 | **Alicia_Emmins24**: Ride-A-Pet Potion |
@@ -51,9 +54,6 @@ _Updated 2026-12-19 19:26 UTC by the scrape workflow._
 | 19:26 | **CrizzzX_X**: Mini Pig (FR), Candyfloss Chick (R), Strawberry Hatchlings, Zombie Buffalo, Candicorn (R) | **yourloversstaymyage3**: Cabbit (FR), Alpaca, Candicorn (FR), Ride-A-Pet Potion |
 | 19:26 | **YeleTale**: Ruddy Duck (M), Princess Mare (M), Caramelgeist (N) | **TWINKAK241**: Ride-A-Pet Potion |
 | 19:26 | **ZenRaion**: Gecko ×8 | **Aggr0berlin**: Ride-A-Pet Potion ×3 |
-| 19:26 | **Amiti63920**: Reindeer Dragon ×12 | **MiluiMaaa**: Ride-A-Pet Potion |
-| 19:26 | **waruKosh**: Zebra (M) ×4 | **MiluiMaaa**: Pet Handler Pro Certificate |
-| 19:26 | **katya_dura781**: Ballet Swan (R) | **piggyking1234567sis**: Lebkuchilla ×3 |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
