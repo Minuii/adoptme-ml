@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 06:56 UTC by the scrape workflow._
+_Updated 2026-12-19 07:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 06:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 64,009 | 2026-12-19T06:55 |
-| elve | 39 | 70,636 | 2026-12-19T06:55 |
+| amvgg | 39 | 64,187 | 2026-12-19T07:00 |
+| elve | 39 | 70,674 | 2026-12-19T07:01 |
 
-## AMVGG completed trades: 186,410 total
+## AMVGG completed trades: 186,433 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 1,465 |
+| 2026-12-19 | 1,488 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 06:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:55 | **RainbowRogerCookieFn**: Catte | **elpostredeleche**: Cattuccino (N) |
-| 06:51 | **youchi_nagi**: Pig, Pig (R), Irish Water Spaniel, Winged Tiger (FR) | **wjredmind**: Kangaroo (FR), Flamingo (R) |
-| 06:51 | **TWISTED_BLISSED**: Peppermint Penguin (NFR), Strawberry Shortcake Bat Dragon (FR), Wild Boar (NR) | **unlimited_food**: Giant Panda (FR) |
-| 06:51 | **wskdaks**: Fly-A-Pet Potion ×6 | **altshesh12**: Pet Handler Pro Certificate ×6 |
-| 06:51 | **martha_almeyda**: Turtle (MFR) | **VintageMaxx**: Cabbit (NFR) |
-| 06:51 | **Birdee0264**: Lebkuchilla | **mintyacc1**: Ride-A-Pet Potion |
-| 06:51 | **reybooo1223333**: Reindeer Dragon | **1994_Speed**: Snowy Walrus ×2 |
-| 06:51 | **chumemew**: Pig, Strawberry Hatchlings, Ride-A-Pet Potion ×4 | **aleem13u**: Candyfloss Chick (FR) |
-| 06:51 | **1ts_arix**: Rhino (R), Badger (N), Cuddly Candle | **ArmaniPlays34**: Pet Handler Pro Certificate |
-| 06:51 | **Mithaa_Canz**: Pupcake (M) | **themaddieplayz14**: Ride-A-Pet Potion ×7 |
-| 06:51 | **nazanin_201**: Candyfloss Mega Neon Paint | **Liu_1278**: Lebkuchilla |
-| 06:45 | **kiilue2**: Munchkin Cat (N), Ride-A-Pet Potion, Fly-A-Pet Potion | **dark_angel0620**: Chocolate Chip Bat Dragon (FR) |
-| 06:45 | **torivfr**: Flaming Fox (NR) | **36k_vibezzzzz12newac**: Candy Cane Snail (NFR), Pancake Stack, Bready Necklace, Ride-A-Pet Potion, Skunk |
-| 06:45 | **Twishhex291**: Strawberry Hatchlings (R) | **Signonoob30**: Dragonfruit Fox (NFR) |
-| 06:45 | **Noob_saber000**: Candicorn (NFR), Cow (FR) | **xzvojz**: Cow (NFR) |
+| 07:00 | **mae_loveuwu**: Arctic Reindeer (FR) | **MINIBLOX_GAMER2**: Turtle (FR) ×2 |
+| 07:00 | **mrBakum1**: Blue Jay (M) | **kracnaia1**: Ride-A-Pet Potion ×2 |
+| 07:00 | **oreo23990**: Ride-A-Pet Potion, Super Saru | **Ashera115**: Dragonfruit Fox |
+| 07:00 | **altshesh12**: Chocolate Dutch Guinea Pig ×5 | **cat_cheek158**: Ride-A-Pet Potion ×6 |
+| 07:00 | **Crazy_Chloe59**: Ride-A-Pet Potion ×3, Shoebill (M) | **xoxogossipgirI1**: Mermaid Mansion |
+| 07:00 | **Ksunshine5**: Hare (NFR), Pancake Stack | **yeetimaheadout7**: Water Rabbit (MFR) |
+| 07:00 | **BambooIThink**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **Kavai_Summer3**: Great Pyrenees (NFR), Kappakid (NFR) |
+| 07:00 | **Maayas_17alt1**: St Bernard (M), Chihuahua | **dr1foreman**: Ride-A-Pet Potion ×5 |
+| 07:00 | **kaylamicmi**: Chocolate Dutch Guinea Pig (M), Zombie Wolf (MFR), Scarebear (MFR), Spinosaurus (MFR), Toy Monkey (MFR), Gargoyle (MFR), French Bulldog (MR), Mini Schnauzer (M), Panda (MFR), Water Moon Bear (MR), Bloodhound (MR), Trapdoor Snail (M), Phoenix (FR), Flaming Fox | **leruval**: Owl (FR) |
+| 07:00 | **Hell0_kitty7v7xd**: Frost Fury (FR) | **COCOPAMONE**: Copycat (FR) |
+| 07:00 | **Y0UFAIL3D**: Ride-A-Pet Potion | **ilove_Mikha9**: Crystal Egg ×18 |
+| 07:00 | **ilove_Mikha9**: Hooray ×4 | **ognedesheu_tapok**: Ride-A-Pet Potion |
+| 07:00 | **Krovociss**: Strawberry Shortcake Bow, Glamicorn Purse Pet ×2, Bunny Ear Tiara, Chick Hat, Bee Hive, Red & Yellow Beads | **WillyUwU0**: Fly-A-Pet Potion |
+| 07:00 | **bsap11**: Lebkuchilla, Reindeer Dragon ×8 | **aliir1875**: Fly-A-Pet Potion |
+| 07:00 | **Ksysha0204**: Cocoadile (M), Stray Cat Dragon (N), Black-Footed Ferret (N) | **jxzhsxhp**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
