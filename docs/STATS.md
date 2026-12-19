@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 21:16 UTC by the scrape workflow._
+_Updated 2026-12-19 21:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 21:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 95,947 | 2026-12-19T21:15 |
-| elve | 39 | 106,928 | 2026-12-19T21:16 |
+| amvgg | 39 | 96,339 | 2026-12-19T21:26 |
+| elve | 39 | 107,573 | 2026-12-19T21:25 |
 
-## AMVGG completed trades: 190,568 total
+## AMVGG completed trades: 190,615 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 5,623 |
+| 2026-12-19 | 5,670 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 21:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:15 | **KADJDIS**: Crocodile (FR) | **varmitrof**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×4 |
-| 21:15 | **AerialVix**: Kangaroo (FR), Kangaroo (R), Cow (FR) | **WhiteJackk4**: Cow (NFR) |
-| 21:15 | **MakaylaReed07**: Reindeer Dragon ×18 | **pritygirl70**: Pet Handler Pro Certificate |
-| 21:15 | **P1nkteeth**: Ice Cream Hermit Crab (NR), Pupcake (NFR) | **1LYFIREX0**: Ice Cream Hermit Crab (NFR) |
-| 21:15 | **idktobehonestkj**: Chihuahua ×11 | **vlxxpire**: Fly-A-Pet Potion |
-| 21:15 | **robloxminecraft2552**: Retired Egg ×7 | **Yk_Avi361**: Cattuccino |
-| 21:15 | **paldots123**: Strawberry Shortcake Bat Dragon (FR), Undead Jousting Horse (FR), Jekyll Hydra | **yoncha77**: Jekyll Hydra (NFR) |
-| 21:15 | **cxXxgisellexX**: Matcha Cat (R) | **Hungry_Sleppy**: Frosty Glow Mega Neon Paint, Snowball Pet, Candyfloss Mega Neon Paint |
-| 21:15 | **adoptmejourney83**: Spring Bunny Feet | **NEFORKORYAGA**: Toasty Red Panda, Zeopod (N), Mrs. Whiskerpips (N), Three Blind Mice, Mochi Meow (N) |
-| 21:15 | **ImBrokee_0**: Rainbow Maker, Zombie Wolf (MFR) | **Expelliarmus36**: Cryptid (FR) |
-| 21:15 | **Caua08_Games**: Chipmunk (MFR), Peppermint Penguin (FR), Ride-A-Pet Potion ×2 | **1lydanielcaesar**: Goose (FR) |
-| 21:15 | **Vampxx2449**: Tiny Wings | **roblox_user_1554026934**: Copycat, Spring Bunny Hood, Monkey (NR) |
-| 21:15 | **Amiti63920**: Reindeer Dragon ×11, Dog | **lizz_111025**: Ride-A-Pet Potion |
-| 21:15 | **Bobo_Tsuya**: Cabbit (NFR) | **MATT_2011901**: Goose (FR) ×2, Shark Puppy (FR) |
-| 21:11 | **Syriktt**: Fairy Bat Dragon (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 | **KADJDIS**: Cow (FR) |
+| 21:26 | **S1mplyxniah**: Bandicoot (MR), Mexican Wolf (N) | **apoll1narya**: Pet Handler Pro Certificate |
+| 21:26 | **P1nkteeth**: Pupcake (N) | **mikepower240508**: Diamond Egg, Emberlight, Glamicorn Purse Pet, Pom Pom Lemming (N) |
+| 21:26 | **tobirama20202009**: Snowshoe Hare (N) ×3, Snowshoe Hare ×3 | **rxbyskiii**: Black Macaque (NFR) |
+| 21:26 | **MainInMyFriendList**: Pet Handler Pro Certificate | **11stasanbvija12**: Golden Hamster (R), Chimera, Ocean Egg |
+| 21:26 | **HuGe_123cAt**: Balloon Unicorn | **Aupaccs**: Cryptid, Goose (R), Aurora Fox |
+| 21:26 | **cutesyiza**: Puffer Fish (MR) | **A1waysB0r3d**: Binturong (MFR), Coyote (M), Fly-A-Pet Potion |
+| 21:26 | **shiro_chr**: Giant Snowball, White Chef Hat | **zjgdhw**: Butter Knife |
+| 21:26 | **langjsjs**: Ride-A-Pet Potion | **NEFORKORYAGA**: Scarecrow Cat, Angus Calf (N), Highland Cow, Snowy Mammoth (N), Spider Crab |
+| 21:26 | **karamelka486**: African Wild Dog (FR) ×3 | **bl0xby**: Giraffe (FR) |
+| 21:26 | **IKSBmusicI**: Crow (NFR), Cow (FR), Tortoiseshell Guinea Pig (FR), Arctic Fox, Fly-A-Pet Potion | **Paipapaprapaa**: Giraffe (FR) |
+| 21:26 | **PyBy25**: Strawberry Shortcake Bat Dragon (R), Kangaroo (FR), Candicorn (FR) | **Pvnk_0x**: Alpaca (FR), Husky (MFR), Ride-A-Pet Potion |
+| 21:26 | **Xxcemblina**: Bubblegeist ×2, Angus Bull, Alicorn, Diamond Mahi Mahi, Glormy Crab, Bobageist ×4, Caramelgeist ×4, Jumpscare ×4 | **LayneAstx**: Lebkuchilla |
+| 21:26 | **xy3taa0**: Snowshoe Hare (N), Snowy Bear ×9, Teddy Bear Friend (N), Teddy Bear Friend ×2, Clockwork Mouse, River Otter ×2 | **Pimi_of**: Ride-A-Pet Potion |
+| 21:26 | **villa1603**: Unicorn, Little Lamb (N), Three Blind Mice, Snowy Cookie | **Zaynessnowball**: Peacock (FR) |
+| 21:26 | **meme39193**: Sushi Penguin | **Lilylayla250x**: Snowy Fox |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
