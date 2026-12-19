@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 17:31 UTC by the scrape workflow._
+_Updated 2026-12-19 17:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 17:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 87,250 | 2026-12-19T17:30 |
-| elve | 39 | 97,100 | 2026-12-19T17:30 |
+| amvgg | 39 | 87,628 | 2026-12-19T17:40 |
+| elve | 39 | 97,665 | 2026-12-19T17:40 |
 
-## AMVGG completed trades: 189,249 total
+## AMVGG completed trades: 189,347 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 4,304 |
+| 2026-12-19 | 4,402 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 17:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:26 | **blwouse**: Turtle (NFR), Frog (MFR) | **a_7qx**: Polar Bear (MFR) |
-| 17:26 | **joshuabaquirel0909**: Count Slothula ×14, Ride-A-Pet Potion | **ofxitslxnx**: Flamingo (FR) |
-| 17:26 | **scarIetashes**: Giant Gold Scarab (MFR), Phantom Dragon (MFR), Aurora Fox (MFR), Cow (NFR), Turtle (NFR) ×2, Dancing Dragon (MFR), Red Dutch Guinea Pig (MFR) | **GrindAccount_N1**: Diamond Butterfly (MFR) |
-| 17:26 | **GL0Rl0**: Zombie Buffalo (MFR), Zombie Buffalo (NR) | **ShieldQuack**: Evil Unicorn (FR) |
-| 17:26 | **FATAAA_7605**: Ride-A-Pet Potion ×10 | **02_Hxl**: Frostbite Bear (R) |
-| 17:26 | **OOzzZz33**: Emberlight ×4 | **velvetirony**: Cake Friend, Burger Bear, Bunny Swirl, Pupcake |
-| 17:26 | **hfbhfbrhb**: Reindeer Dragon (N), Snowshoe Hare | **FairyGigi93**: Ride-A-Pet Potion |
-| 17:26 | **Kitty_katcat11**: Crocodile (R), Ride-A-Pet Potion ×4, Panda (R) | **k6vvall**: Kangaroo (R) |
-| 17:26 | **Poliehxo**: Dalmatian (FR), Strawberry Hatchlings (NR), Arctic Fox (R) | **OOzzZz33**: Arctic Reindeer (NFR) |
-| 17:26 | **sara229p**: Ride-A-Pet Potion | **lo0vyyu**: Crystal Egg ×18 |
-| 17:26 | **poopygirlxia**: Harp Seal (MFR), Ride-A-Pet Potion, Pupcake (MFR) | **Flower55Power0**: Husky (MFR) |
-| 17:26 | **kiwi_4321z**: Chihuahua (M), Ghostly Cat (M), Spring Bunny Hood, Pancake Stack | **flopy231985**: Binturong (MFR) |
-| 17:26 | **LlLITHH_00**: Reindeer Dragon (N), Reindeer Dragon ×17 | **AvokadoJFKfanat**: Fly-A-Pet Potion |
-| 17:26 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **poopygirlxia**: Ride-A-Pet Potion |
-| 17:26 | **avoldence**: Pelican, Caterpillar, Tilcayo | **tibber91**: Cabbit |
+| 17:40 | **Kenya91266**: Strawberry Hatchlings, Chocolate Dutch Guinea Pig (N), Ranger Beaver (N) | **Itzbops**: Candicorn (R) |
+| 17:40 | **V4mp_1respitt**: Mini Pig (FR), Fly-A-Pet Potion ×4, Peachick (N) | **Hewi2491**: Dalmatian (FR) |
+| 17:40 | **the6thbaby**: Dalmatian (NFR) | **dollyyssz**: Werewolf (MFR) |
+| 17:40 | **Amina2013Amina2**: Paint Sealer ×2 | **fabilikesyoux**: Purrowl ×2 |
+| 17:40 | **fabilikesyoux**: Field Mouse | **Yumi_Rose8**: Pet Handler Pro Certificate ×2 |
+| 17:40 | **EEeee67671994**: Crystal Egg ×18 | **Pridify**: Lebkuchilla |
+| 17:40 | **wintrIove**: Bat Dragon, Latte Kitsune ×2, Fly-A-Pet Potion, Ride-A-Pet Potion | **saad4eever**: Parrot (MFR) |
+| 17:40 | **avqrly**: Happy Duckling (MFR), Puffer Fish, Binturong, Cake Friend, Fly-A-Pet Potion | **Mochi_isthebestdogo**: Orange Butterfly (MFR) |
+| 17:40 | **ContentOtter9075**: Moon Rabbit (MFR), White Amazon (MFR) | **kwittypies**: Golden Penguin (MFR) |
+| 17:40 | **billiesweetbillie13**: Swan (NFR), Halloween White Skeleton Dog (M), Glacier Kitsune (FR), Jousting Horse (R) | **Immakiiiii**: Copycat (N), Fleur De Ice |
+| 17:40 | **1vKelly**: Ride-A-Pet Potion, Toy Monkey | **notshino04**: Reindeer Dragon ×18 |
+| 17:40 | **margo_rinchik**: Squid, Snowshoe Hare (N), Dragonfly, Pain au Chat | **1vKelly**: Ride-A-Pet Potion, Crystal Egg |
+| 17:40 | **DragonxWCooki3mWWrai**: Snowy Cookie ×4 | **XSad_CharaX**: Ride-A-Pet Potion |
+| 17:40 | **rune4kaa0**: Kangaroo (FR), Husky | **AL1C3W0RLDD**: Unicorn Horn |
+| 17:40 | **Spectator0fchaos**: Strawberry Shortcake Bat Dragon (FR) ×2, Fairy Bat Dragon (FR) ×2, Ride-A-Pet Potion | **karamelka486**: African Wild Dog (R) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
