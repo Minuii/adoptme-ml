@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 04:11 UTC by the scrape workflow._
+_Updated 2026-12-19 04:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 04:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 58,229 | 2026-12-19T04:11 |
-| elve | 39 | 63,938 | 2026-12-19T04:10 |
+| amvgg | 39 | 58,406 | 2026-12-19T04:15 |
+| elve | 39 | 63,975 | 2026-12-19T04:16 |
 
-## AMVGG completed trades: 185,867 total
+## AMVGG completed trades: 185,881 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 922 |
+| 2026-12-19 | 936 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 04:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:15 | **Sayuuuu124**: Snowy Walrus ×2 | **posionedtomb**: Purrowl ×2 |
+| 04:15 | **bob4_boy**: Cerberus (MFR) | **ii01M4IT3**: Frost Dragon Headband |
+| 04:15 | **NathanPlayz83**: Lebkuchilla | **PlayOfHappy**: Candy Flare Mega Neon Paint |
+| 04:15 | **Last4spencer**: Evil Unicorn (MFR) | **em0ollie**: Frost Dragon (FR), Tio De Nadal (M), Lion Cub (MFR), Undead Jousting Horse (NFR), Black Springer Spaniel (M), Lion Cub (R) |
+| 04:15 | **lipgloss**: Cryptid (MFR) ×2, Peppermint Penguin (MFR), Arctic Reindeer (NFR), Rainbow Maker, Latte Kitsune (MFR), Peppermint Penguin (R), Strawberry Shortcake Bat Dragon (FR) | **Addmymainpls2332**: Giant Panda (MFR) |
+| 04:15 | **Addmymainpls2332**: Dalmatian (MFR) | **Chiefdom3_ALT**: Owl (NFR), Candicorn (NR), Red Dutch Guinea Pig, Fly-A-Pet Potion ×2 |
+| 04:15 | **bacunsop**: Lebkuchilla (M) ×2, Snowy Walrus (M), Snowy Bear (M) | **carloskittypoggy6272**: Goose (FR) |
+| 04:15 | **Emilka_Bloger**: Snowy Cookie ×2, Snowy Walrus ×2, Snowy Bear ×3 | **iDejaeast**: Kitty Biscuit |
+| 04:15 | **slyfox_goyjsk123459**: Starfish (R) | **roxceie**: River Otter ×3 |
+| 04:15 | **1994_Speed**: Dragonfruit Fox, Police Cap, Snowy Cookie, Thunderfisher (N) | **INZD7**: Reindeer Dragon ×18 |
+| 04:15 | **bunnystrikee**: Chocolate Dutch Guinea Pig | **florence_23111**: Lebkuchilla |
+| 04:15 | **Jansel1500**: Snowshoe Hare ×8 | **shi1vyr**: Snowy Walrus ×8, Snowy Bear ×10 |
+| 04:15 | **drqamysinb**: Owl (NFR), Parrot (NFR) | **tokki0000**: Bat Dragon (FR) |
+| 04:15 | **Mittens_Ember**: Haetae, Cryptid, Dalmatian (R), Peppermint Penguin, Sugar Glider, Turtle (FR), Unicorn Horn, Mermicorn (R) | **Singxer**: Giraffe (FR) |
 | 04:11 | **luvlylayx**: Fly-A-Pet Potion, Brown Bear, Glyptodon (NFR), Glyptodon, Chihuahua ×2 | **chlo333_alt**: Strawberry Hatchlings |
-| 04:11 | **martins10530**: Kangaroo (FR) | **iamnoonetobehere**: Strawberry Tortle, Frost Fury (FR) |
-| 04:11 | **BBBGGGGGG10**: German Shepherd, 2D Kitty, Black Macaque | **viki_423**: Wing Hang Glider |
-| 04:11 | **happyXDc**: Cryptid (FR), Groundhog (N), Siamese Cat | **bubblespalm**: Cryptid (FR), Cow (FR) |
-| 04:11 | **likecutie23**: Goose (FR) | **Yo_k4wai**: Jekyll Hydra, Albino Monkey (R), Chocolate Dutch Guinea Pig ×3, Back Taco |
-| 04:11 | **wjredmind**: 2022 Birthday Party Horn, Ice Cream Hermit Crab (NFR) | **chicken_kaka7w7**: Tio De Nadal, Caelum Cervi, Christmas Pudding Pup, Glacier Kitsune, Happy Clam |
-| 04:11 | **iixuml**: Reindeer Dragon (MFR) | **Catracha82828291**: Spring Bunny Hood, Ride-A-Pet Potion |
-| 04:11 | **Wizard_6321**: Mini Pig (FR), Ponytail | **meowieboogie**: Mini Pig (R), Ride-A-Pet Potion |
-| 04:11 | **xXPurpleWingXx**: Strawberry Shortcake Bat Dragon (FR), Harp Seal (N), Copycat, Ride-A-Pet Potion | **joonesfm55**: Mermicorn (FR), Flamingo (FR) |
-| 04:11 | **unicorniixc**: Alpaca (FR), Alpaca, Alpaca (R), Strawberry Hatchlings | **iaMatthieu1**: Alpaca (NFR) |
-| 04:11 | **EricaAlt97**: Skelicorn (R) | **xxxPoZiTiBxxx**: Snowy Cookie |
-| 04:11 | **hipiggyya**: Balloon Unicorn (NFR), Goose (MFR), Pet Handler Pro Certificate | **Kai_BR3TT**: Bat Dragon (FR) |
-| 04:11 | **Inganta07**: Ride-A-Pet Potion | **itadoriyuuji_777**: Rhino |
-| 04:11 | **baim_mm298**: Border Collie (R), Arctic Fox (FR), Albino Monkey | **kaylamicmi**: Strawberry Shortcake Bat Dragon (FR) |
-| 04:11 | **12214wrf**: Chocolate Dutch Guinea Pig | **silver4silver**: Lebkuchilla |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
