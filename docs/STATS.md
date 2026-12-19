@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 13:01 UTC by the scrape workflow._
+_Updated 2026-12-19 13:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 13:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 77,218 | 2026-12-19T13:00 |
-| elve | 39 | 85,546 | 2026-12-19T13:01 |
+| amvgg | 39 | 77,592 | 2026-12-19T13:11 |
+| elve | 39 | 86,066 | 2026-12-19T13:10 |
 
-## AMVGG completed trades: 187,788 total
+## AMVGG completed trades: 187,811 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 2,843 |
+| 2026-12-19 | 2,866 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 13:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:00 | **Copyology**: Cabbit (FR), Amami Rabbit (MFR) | **Slushyunicorn0**: Turtle (FR) ×2 |
-| 13:00 | **nyyaaskis**: Flamingo (R), Ride-A-Pet Potion ×2 | **po4ka228xyu**: Candyfloss Chick (FR) |
-| 13:00 | **isa_cat123e**: Tuxedo Cat (MR), General Sheepdog (MR), Chocolate Dutch Guinea Pig | **hissouIl**: Lebkuchilla (MFR) |
-| 13:00 | **Itz_CoffeeMochi**: Candy Flare Mega Neon Paint | **Laila_LoveBunny**: Apple Crumble Mega Neon Paint |
-| 13:00 | **mushroomsaremyfav2**: Alpaca (FR) | **FortnitePro360God**: Cow (FR), Spinosaurus (N) |
-| 13:00 | **AParentsAccountt**: Kangaroo (FR), Pig (FR), Fly-A-Pet Potion ×3 | **sedssi12**: Cow (FR) |
-| 13:00 | **hissouIl**: Cow (FR), Chihuahua (MR) | **Kety222222222**: Cabbit (FR) |
-| 13:00 | **cryinginkyoto**: Alpaca (FR), Ride-A-Pet Potion | **morze68**: Munchkin Cat (NFR), Toaster Hat |
-| 13:00 | **llowkeymarii**: Kirin (N) | **hi_wolfyouok**: Dingo (N) |
-| 13:00 | **GabrielHeYuxuan769**: Reindeer Dragon ×13 | **Y2I01**: Ride-A-Pet Potion |
-| 13:00 | **cvxzze**: Jester Dragon, Spring Bunny Feet | **FrostPhoenixLover**: Hare, Flaming Fox |
-| 13:00 | **hggfyj456**: Turtle (FR), Jekyll Hydra (R) | **DetectiveTedd**: Mini Pig (R), Pancake Stack |
-| 13:00 | **MOLOKO_56678**: Hedgehog (FR), Turtle | **snyyyp**: Cryptid (FR) |
-| 13:00 | **DBELL1203**: Elephant (FR), Aussie Egg, Gingerbread Mouse (R), Ginger Cat, Baku (R), Moonpine (F), Persian Cat, Bolt, Spider Crab | **plahbaba**: Pig (NFR) |
-| 13:00 | **Mrs_tomat1**: Arctic Fox | **XX_XOYK**: Strawberry Hatchlings (FR) |
+| 13:11 | **kitty031465**: Strawberry Shortcake Bat Dragon (FR), Frostbite Bear | **yeetimaheadout7**: Goose (FR) |
+| 13:11 | **jiyounnyang**: Owl (FR), Siamese Cat (NR) | **Shadx_1553**: Siamese Cat (MFR), Cryptid (FR) |
+| 13:11 | **edmunds15**: Ride-A-Pet Potion ×3, Urchin (NF), Halloween Black Ponycycle, Sunflower Friend (NR), Gemstone Egg ×2, Ocelot (M) ×2, Classic Trade Stand, Ancient Dragon (N), Count Slothula, Pain au Chat, Paint Sealer ×2 | **Dianatorgoo**: Frost Fury (FR) |
+| 13:11 | **Dianatorgoo**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×9, Pet Handler Pro Certificate | **Vitek_228666**: Turtle (FR) |
+| 13:11 | **reajeamg**: Reindeer Dragon ×18 | **babi_2345686**: Ride-A-Pet Potion ×2 |
+| 13:11 | **Illitfofasbr2**: Sugar Glider (FR) | **bysinka4515**: Pig (FR) ×2, Pig (R) |
+| 13:11 | **clalouetciedh**: Ancient Dragon ×16 | **Y2I01**: Ride-A-Pet Potion |
+| 13:11 | **JenPlaysBS**: Ride-A-Pet Potion | **aryyqv**: Unfortunate Eyelashes |
+| 13:11 | **XzFoxC4CrazeMzX**: Capricorn (NFR) | **BHTN_CANXRE**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 13:11 | **OMGNUMBER1GIRL**: Munchkin Cat (MFR) | **PLAYINGOODSS**: Tortuga de la Isla (NFR) ×3, Water Rabbit (N), Waffle Wyrm (MR) |
+| 13:11 | **idctbf11**: S'mores Raccoon (MFR), Moon Rabbit (MFR), General Sheepdog (MFR) | **Clounifesob**: Alpaca (R) |
+| 13:11 | **Oscar_d0g7**: Snowy Fox ×2, Snowy Cookie | **hukiss_i**: Reindeer Dragon (M) |
+| 13:11 | **ItsmeLucy95**: Arctic Dusk Dragon (MFR) | **AbbyIzCoOl1**: Goose (FR) |
+| 13:11 | **wwexank**: Kangaroo (FR), Arctic Fox ×2, Fly-A-Pet Potion | **Samuelpro0748**: Cabbit (R) |
+| 13:11 | **blushbyelle**: Angus Calf (M) | **daanz2**: Snow Globe Box ×18 |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
