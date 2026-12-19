@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 11:11 UTC by the scrape workflow._
+_Updated 2026-12-19 11:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 11:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 73,176 | 2026-12-19T11:11 |
-| elve | 39 | 81,153 | 2026-12-19T11:10 |
+| amvgg | 39 | 73,341 | 2026-12-19T11:15 |
+| elve | 39 | 81,192 | 2026-12-19T11:16 |
 
-## AMVGG completed trades: 187,324 total
+## AMVGG completed trades: 187,350 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 2,379 |
+| 2026-12-19 | 2,405 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 11:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:06 | **cryinginkyoto**: Chihuahua (N), Chihuahua, Monkey Box, Ride-A-Pet Potion ×2, Clownfish | **peppeRBXx**: Fly-A-Pet Potion ×3 |
-| 11:06 | **Koshka_unicore**: Pig (FR) | **milotaikgamer**: Fly-A-Pet Potion ×6 |
-| 11:06 | **OkolA30**: Ride-A-Pet Potion ×10 | **RohanXianCreates_YT**: Arctic Fox (FR) |
-| 11:06 | **cloudWavedog87**: Ride-A-Pet Potion ×5 | **z_vmi**: Super Age-Up Potion |
-| 11:06 | **BlxxdyBad**: Munchkin Cat (FR), Ride-A-Pet Potion | **Safina0826**: Christmas Pudding Pup (FR), S'mores Raccoon (NR), Lebkuchilla (NR) |
-| 11:06 | **102OSOQQL1**: Milk Choccybunny (MFR), Jacobin Pigeon (MFR), Gumball Caterpillar (MFR), Wolpertinger (MFR) | **Masha231391**: Ride-A-Pet Potion ×8 |
-| 11:06 | **Mangenku09**: Goose (N) | **CUTE_120617**: Dalmatian (F), Cow (FR), White Amazon (MFR), Fly-A-Pet Potion ×2 |
-| 11:06 | **milkyway162011**: Fly-A-Pet Potion, Snowy Bear | **rokthe_rok**: Pet Handler Pro Certificate |
-| 11:06 | **vAtRyShKa17**: Cabbit (FR), Chocolate Chip Bat Dragon (R) | **galaxytab12345**: Hedgehog (FR) |
-| 11:06 | **rrixxxee**: Unicorn (MFR), Candicorn (FR), Strawberry Hatchlings (R) | **pepidtu**: Cow (FR), Ride-A-Pet Potion ×3 |
-| 11:06 | **s0larzxxxx**: Ride-A-Pet Potion ×9 | **Masha231391**: Wood Pigeon (NFR) |
-| 11:06 | **Bee23k1**: Ride-A-Pet Potion ×2, Sushi Penguin, Fly-A-Pet Potion | **Twinkle_Star00999**: Brown Bear (FR) |
-| 11:06 | **xemerees**: Kangaroo (FR), Kangaroo (R), Ride-A-Pet Potion | **Vova_Greedy**: Strawberry Shortcake Bat Dragon (FR) |
-| 11:06 | **missy_Artz**: Ring-Tailed Lemur (MFR), Mini Pig (FR), 2022 Birthday Cupcake Shoes | **Txskiicatzz**: Elephant (MFR) |
-| 11:06 | **sawalevchenko**: Lebkuchilla | **Kesa12_Kesa34**: Ride-A-Pet Potion |
+| 11:15 | **chocoladka131107**: Flash Weasel, Unicorn Ducky (M) | **JAWREGFR**: Lebkuchilla ×2 |
+| 11:15 | **yourloversstaymyage3**: Alpaca | **qwertyy_xx01**: Munchkin Cat (R), Munchkin Cat, Candicorn (FR) |
+| 11:15 | **RS_CurrentGrind**: Alpaca (R) | **silentsaphiresnake**: Candicorn (FR) ×2, Brown Bear (FR), Ride-A-Pet Potion ×2 |
+| 11:15 | **niceplayeruwu**: Ride-A-Pet Potion ×2 | **ilona_SHIPER1**: Premium Gibbon Box |
+| 11:15 | **Abilka_lololoshka2**: Halloween Black Mummy Cat (M) | **Alisenok010**: Ride-A-Pet Potion |
+| 11:15 | **Maayas_17alt1**: Flash Weasel, Haetyphoon, Otter (N) | **peppeRBXx**: Fly-A-Pet Potion ×2 |
+| 11:15 | **iiWaterqxStarqz**: Black-Footed Ferret (N), Pangolin (N), Boohoo (N), Electric Hornet (N), Squid | **tresh_blin12**: Ride-A-Pet Potion |
+| 11:15 | **peperonibltya**: Fairytale Egg ×18 | **PURUNRI**: Gemstone Egg |
+| 11:15 | **karamelka486**: Chocolate Dutch Guinea Pig (MFR), Pupcake (MFR) | **spwrinklss**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion |
+| 11:15 | **Sweet_candy102938**: Munchkin Cat (NFR), Dragonfruit Fox (R), Christmas Pudding Pup | **Siren_AriaBlaze**: Cow (FR) |
+| 11:15 | **xx_smashxs**: Groundhog (MFR) | **AddmainDeinemam_667**: Chicken (MFR), Mule (MFR), Dragonfruit Fox (MFR) |
+| 11:15 | **NNotHayley**: Border Collie, Axolotl (MFR), Copycat | **yk_xlea**: Kangaroo (NR) |
+| 11:15 | **5neverland**: Alley Cat (NR) | **larrvqx**: Burger Bear (MR) |
+| 11:15 | **JsMiauMiau**: Snowball Launcher ×2, Heart Balloon, Cookie Dough Plush ×3, Candle ×2, Turkey Plush, Santa Rattle, Ornament Throw Toy, Ice Cream Plush, Fancy Balloon, Dragon Balloon ×2, Banana Pogo, Sleigh Bells Rattle ×2 | **pmpjmg1**: Fly-A-Pet Potion |
+| 11:15 | **Dimitri23194**: Ride-A-Pet Potion | **leonsbrawlstarsa1**: Snow Globe Box ×18 |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
