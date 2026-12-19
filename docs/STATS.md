@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 18:11 UTC by the scrape workflow._
+_Updated 2026-12-19 18:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 18:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 88,820 | 2026-12-19T18:11 |
-| elve | 39 | 99,094 | 2026-12-19T18:10 |
+| amvgg | 39 | 89,019 | 2026-12-19T18:15 |
+| elve | 39 | 99,141 | 2026-12-19T18:16 |
 
-## AMVGG completed trades: 189,563 total
+## AMVGG completed trades: 189,570 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 4,618 |
+| 2026-12-19 | 4,625 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,6 +39,13 @@ _Updated 2026-12-19 18:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 18:15 | **a4liyahhzx**: Tuxedo Cat (N) | **11Anime_Love1**: Alley Cat |
+| 18:15 | **Lososik201**: Chihuahua (N) | **Matilda_Mackon**: Ride-A-Pet Potion |
+| 18:15 | **Mya_strawberryz**: Ride-A-Pet Potion | **x_Whispy3**: Snow Globe Box ×18 |
+| 18:15 | **Msmsmsmsjmsmsm8**: Owlbear (MFR), Ice Cream Cone Hat, Pancake Stack | **caIImeyourangeI**: Field Mouse (MFR) |
+| 18:15 | **Amina2013Amina2**: Retired Egg ×18 | **maddixsn**: Cake Friend |
+| 18:15 | **Adoptmestocks3000**: Cow (FR), Fly-A-Pet Potion, Spring Bunny Feet | **YaobendeshoiZ**: Strawberry Shortcake Bat Dragon (FR) |
+| 18:15 | **Adoptmestocks3000**: Prismatic Butterfly (MFR), Great Pyrenees (MFR) | **kaylamicmi**: Strawberry Shortcake Bat Dragon (FR) |
 | 18:11 | **vladmir175**: Fly-A-Pet Potion | **Demoniha111**: Haetyphoon |
 | 18:11 | **DreamybunnyPlaysSnea**: Banana Hat | **vladmir175**: Ride-A-Pet Potion |
 | 18:11 | **atweakk**: Owl (FR) | **electrolytia**: African Wild Dog (FR), Goose (FR), Unicorn Horn, Strawberry Hatchlings (FR) |
@@ -47,13 +54,6 @@ _Updated 2026-12-19 18:11 UTC by the scrape workflow._
 | 18:11 | **mk1qez**: Spring Bunny Hood, Pancake Stack | **haiii55593**: Moonlight Moth (M) |
 | 18:11 | **djshdei_11**: Rainbow Maker, Mini Pig (FR), Siamese Cat, Jellyfish (R), Cow (FR), Turtle (NFR), Spinosaurus (NR), Many Mackerel, Strawberry Tortle (FR), Pupcicle (MR) | **kittycutecat11130**: Frost Dragon (FR) |
 | 18:11 | **xivitax0000**: Frost Fury (FR) | **pecrylover123**: Dragonfruit Fox ×6 |
-| 18:11 | **Sofi_7141**: Strawberry Hatchlings (R), Strawberry Hatchlings ×3, Ride-A-Pet Potion | **Florxdream**: Strawberry Hatchlings (NFR) |
-| 18:11 | **IlyaNag33**: Goose (FR), Cabbit (FR), Candyfloss Chick (R), Kangaroo (FR), Crocodile (FR), Lion (R) | **BiBi_Anua2009**: Crow (FR) |
-| 18:11 | **unicorn50_pink**: Crow (FR), Cow (NFR), Sugar Glider (R), Chocolate Dutch Guinea Pig (NR), Chihuahua (M), Ride-A-Pet Potion | **Unicornfav_animal**: Frost Dragon (FR) |
-| 18:11 | **TrvstedEmX**: Chihuahua ×10 | **og_gamez1**: Fly-A-Pet Potion |
-| 18:11 | **Lososik201**: Gaelic Fae, Choco Penguin, Snowball Pug, Black Springer Spaniel, Chocolate Chow-Chow, Black Chow-Chow | **abigailrubytail_2**: Fly-A-Pet Potion ×2 |
-| 18:11 | **wolllll11**: Ride-A-Pet Potion, Gingerbread Reindeer (N) | **Hehe_hehehehehehehh0**: Ezo Flying Squirrel (M) |
-| 18:11 | **El_tacosbs**: Cow (FR), Fairy Bat Dragon (FR), Arctic Dusk Dragon (NFR), Christmas Pudding Pup (NR), Tiny Wings | **faizanbhai1**: Cryptid (FR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
