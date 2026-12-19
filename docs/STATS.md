@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 08:11 UTC by the scrape workflow._
+_Updated 2026-12-19 08:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 08:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 66,659 | 2026-12-19T08:11 |
-| elve | 39 | 73,682 | 2026-12-19T08:10 |
+| amvgg | 39 | 66,809 | 2026-12-19T08:15 |
+| elve | 39 | 73,736 | 2026-12-19T08:16 |
 
-## AMVGG completed trades: 186,675 total
+## AMVGG completed trades: 186,696 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 1,730 |
+| 2026-12-19 | 1,751 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 08:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:11 | **DreamybunnyPlaysSnea**: Reindeer Dragon ×9 | **the6thbaby**: Crystal Egg ×18 |
-| 08:11 | **symon_jety**: Candyfloss Chick (NFR), Pupcake (MFR), Mrs. Whiskerpips (M) | **putridiecro**: Groundhog (MFR) |
-| 08:11 | **jake_1e9**: Kangaroo (R) | **RoxieFoxie123r**: Candicorn (R), Ride-A-Pet Potion |
-| 08:11 | **Boiledfoott**: Pupcicle (N), Blue Boohoo Mega Neon Paint | **yyauigui**: Spring Bunny Nose |
-| 08:11 | **NotGreatParrot**: Ice Cream Cone Hat, Elf Hat | **Vxtrs_Oyenz**: Dragonfruit Fox (NFR) |
-| 08:11 | **izumii_yuna**: Reindeer Dragon ×6 | **ELIZABETH_THEAFTON0**: Pom Pom Lemming ×18 |
-| 08:11 | **mari007592**: Strawberry Hatchlings (FR) | **tamadlang01**: Koala (MFR) |
-| 08:11 | **ognedesheu_tapok**: Owl (FR), Goose (NFR), Cow (NFR) | **tokki0000**: Giraffe (FR) |
-| 08:11 | **0wzxc**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5, Gemstone Egg, Jacobin Pigeon (N) ×2 | **Diec19Nuevec**: Pig (FR) |
-| 08:11 | **samael_12z**: Mermicorn (R), Goat (R) | **Nastikstanos_2018**: Sugar Glider (FR) |
-| 08:11 | **sleepy_girl999**: Christmas Pudding Pup (MFR), Polar Bear (NFR), Munchkin Cat | **Diec19Nuevec**: Cow (NFR) |
-| 08:11 | **dollgumou**: Ride-A-Pet Potion, Blue Cat (M), Jumpscare (N) | **I_beach88222**: S'mores Raccoon |
-| 08:11 | **Ashley616_XD**: Brown Bear (NFR), Polar Bear (NFR), Rain Boots, Rain Hat, Cozy Mistletroll (MR) | **Diec19Nuevec**: Peppermint Penguin (FR) |
-| 08:11 | **Hikonik**: Mini Pig (R), Goose (R) ×2, Goose ×2, Alpaca (FR), Cabbit (FR) ×3, Alpaca (R) ×3, Alpaca ×4, Cabbit (R) ×2 | **RobloxLine1000**: Cryptid (FR) |
-| 08:11 | **sandouda222**: Alicorn (M) | **Raymon_exe**: Ride-A-Pet Potion ×2 |
+| 08:15 | **Vyyivyyy**: Ride-A-Pet Potion | **MsMinoa**: Stitches, Reindeer Dragon, Pom Pom Lemming (N), 2026 Birthday Butterfly ×8, Rubber Ducky, Pain au Chat, Shadow Dragon Ducky |
+| 08:15 | **apoll1narya**: Fly-A-Pet Potion | **Chlo_CR7**: Mochi Meow (M) |
+| 08:15 | **tokki0000**: Crow (FR), Tiny Wings, Fly-A-Pet Potion, Ride-A-Pet Potion | **tr4d3s_adoptnew**: Parrot (FR) |
+| 08:15 | **IceCreamMiloCookies**: Bunny Swirl (MFR) | **EmmaShadowStream**: Strawberry Hatchlings (FR) |
+| 08:15 | **BuilderVtSilverk1210**: Ride-A-Pet Potion | **LIKEEffdd**: Gingerbread Friend ×8, Snow Globe Box ×10 |
+| 08:15 | **repentforyourpast**: Crystal Egg ×16 | **CahayaTimurBarat**: Dire Stag |
+| 08:15 | **repentforyourpast**: Crystal Egg ×17 | **CahayaTimurBarat**: Goldhorn |
+| 08:15 | **historicalsins**: Snow Monkey (MFR), Slime (MFR), Tuxedo Cat (MFR) | **dxxa4nny**: Field Mouse (MFR) |
+| 08:15 | **Phoenix_Goddess0**: Sugar Glider | **sryjygud5**: Chocolate Chip Bat Dragon (FR) |
+| 08:15 | **starlight_shimmers2**: Snowy Bear ×3 | **Queen_BobaGirlx**: Retired Egg ×5 |
+| 08:15 | **booluqx**: Ride-A-Pet Potion ×13 | **icns7777**: Fly-A-Pet Potion ×7 |
+| 08:15 | **dian_diW**: Ride-A-Pet Potion, Fennec Fox (N) | **ylaaylala**: Chocolate Dutch Guinea Pig |
+| 08:15 | **DontTryToHackMe_Alt**: Cabbit (R) | **Antox_03**: Siamese Cat (R), Munchkin Cat, Spring Bunny Hood |
+| 08:15 | **AliceAvokadi**: Angus Cow (M), Snowy Walrus (N) | **Vyyivyyy**: Ride-A-Pet Potion |
+| 08:15 | **unki_swagerr**: Alpaca (NFR) | **dsxrve**: Alpaca (R) ×2, Cow (R), Jellyfish, Ride-A-Pet Potion, Flying Fairy |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
