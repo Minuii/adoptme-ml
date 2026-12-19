@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-19 03:26 UTC by the scrape workflow._
+_Updated 2026-12-19 03:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 57 | 2026-11-11T1036Z | 2026-12-18T0130Z |
+| elve | 58 | 2026-11-11T1036Z | 2026-12-19T0331Z |
 | amvgg | 154 | 2026-11-11T1036Z | 2026-12-18T2031Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 56,630 | 2026-12-19T03:25 |
-| elve | 39 | 61,792 | 2026-12-19T03:25 |
+| amvgg | 39 | 56,821 | 2026-12-19T03:30 |
+| elve | 39 | 61,815 | 2026-12-19T03:30 |
 
-## AMVGG completed trades: 185,698 total
+## AMVGG completed trades: 185,733 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 753 |
+| 2026-12-19 | 788 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,41 +39,41 @@ _Updated 2026-12-19 03:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:25 | **Cyxaruk_9877**: Frost Dragon (FR) | **moonlightisobright**: Owl (FR), Dalmatian (FR), Fly-A-Pet Potion, Giant Anteater (R), Eggnog Dog (NR), Ride-A-Pet Potion |
-| 03:25 | **Campepsy**: Strawberry Shortcake Bat Dragon (FR) ×2, Fairy Bat Dragon (FR), Kangaroo (FR) | **michalandjaslene**: Strawberry Penguin (MFR) |
-| 03:25 | **Tal1a_andth3st4rs**: Cabbit (MFR), 2022 Birthday Party Hat, Sushi Penguin (MFR) | **ii_xcupid**: Peppermint Penguin (MFR), Unicorn Horn, 2022 Birthday Cupcake Shoes |
-| 03:25 | **guhhykk**: Snowy Fox, Snowy Cookie | **cat_cheek158**: Ride-A-Pet Potion |
-| 03:25 | **LiamPlayz327**: Chocolate Chip Bat Dragon (FR), Lamb (NFR), Chipmunk (N) | **Lyscras**: Cabbit (FR) |
-| 03:25 | **Not_moose8**: Glacier Kitsune (NFR) | **7ckyy**: Strawberry Hatchlings ×2 |
-| 03:25 | **xNEWPERSPECTIVEx**: Shadow Dragon (F), Crow (FR), Silverback Gorilla (MFR) | **Kai_BR3TT**: Bat Dragon (FR) |
-| 03:25 | **un9Iive**: Ram (MFR) | **4qvssz**: Copycat (NFR) |
-| 03:25 | **oqenlove**: Frost Dragon (NFR), Goose (NFR), Chihuahua (MR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion, Onza (M), Goth Shoes, Spring Bunny Hood ×3 | **music_4everr7**: Giant Panda (NFR) |
-| 03:25 | **Bebelinda_08**: Ride-A-Pet Potion ×2 | **jessica020705**: Lebkuchilla ×2 |
-| 03:25 | **Lem0n_bae**: Cryptid (FR) | **kittypoplolhaha**: Fairy Bat Dragon (NR), Jellyfish (NFR), Cupid Dragon (FR) |
-| 03:25 | **kurollta**: Unicorn (NFR) | **KFC_chicken352**: Jester Dragon (FR) |
-| 03:25 | **Reveknalt1**: Dragonfly ×18 | **SanjiMyBeloveddd**: Ride-A-Pet Potion |
-| 03:25 | **iiNaomi_YTBR**: Pig (R), Ride-A-Pet Potion ×5, Pain au Chat (N), Hamster (N) | **avablossom2009**: Albino Monkey (FR) |
-| 03:25 | **pinklattegirI**: Water Rabbit (MFR) | **bloomysweetea**: Bush Elephant (R) |
+| 03:30 | **Turoiseplaysz**: Hyena (NFR), Hyena (R), Fly-A-Pet Potion | **uwu292u9i**: Kangaroo (FR) |
+| 03:30 | **elvqann**: Parrot (FR), Balloon Unicorn (FR), Alpaca, Peppermint Penguin (FR), Kangaroo (FR), Elephant, Crocodile (FR), Pig (FR) ×2, Arctic Fox (R) | **0tohero_rahul**: Frost Dragon (NFR) |
+| 03:30 | **florence_23111**: Harp Seal (MR) | **donnotinteract**: Moon Rabbit (N), Harp Seal (NR), Arctic Fox (R), Fly-A-Pet Potion ×2, Pet Handler Pro Certificate, Moon Rabbit |
+| 03:30 | **nehaplayz_yt4**: Dango Penguins (MFR) | **cinammoroll_bun**: Fly-A-Pet Potion, Lebkuchilla (M), Unicorn |
+| 03:30 | **kevinnx_25**: Gorilla (N), Snowy Cookie ×2 | **SovertinhaGelada**: Lebkuchilla |
+| 03:30 | **BaconxPoorll**: Peppermint Penguin (FR) | **HewoFunkyShark**: Strawberry Hatchlings ×4 |
+| 03:30 | **the_legendary267alt**: Strawberry Hatchlings (NFR), Sakura Spirit (FR) | **BaconxPoorll**: Cabbit (FR) |
+| 03:30 | **S1LVER_1ight**: Strawberry Hatchlings (NR), Jester Dragon (NFR), Ride-A-Pet Potion | **BaconxPoorll**: Siamese Cat (NFR) |
+| 03:30 | **mami_228k1**: Cryptid (FR), Many Mackerel (R), Ride-A-Pet Potion | **Arose_bells**: Evil Unicorn (FR) |
+| 03:30 | **Doggylovertucker**: Glormy Leo (MFR), Tree Kangaroo (MFR) ×2, Binturong (MFR) | **rasyanoobbacon**: Crow (FR) |
+| 03:30 | **z1ooam**: Border Collie (FR), Elephant (FR), Chicken (NFR), Sushi Penguin (NFR) | **mami_228k1**: Border Collie (NFR) |
+| 03:30 | **antuco_tuco909**: Unicorn Horn, Alpaca, Peppermint Penguin (FR), Peppermint Penguin (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **sIowregretss**: African Wild Dog (FR) |
+| 03:30 | **Aexelles**: Lebkuchilla | **SleepySxturnn**: Snow Globe Box ×18 |
+| 03:30 | **altothirdacc**: Cerberus (MFR), Chocolate Dutch Guinea Pig (MFR), Apple Owl (MFR), Axolotl (MFR), Summer Walrus (MFR) | **ContentOtter9075**: Honey Badger (MFR) |
+| 03:30 | **gabsotuff**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **XxxSachaxxX1**: Invisible Wings, Aviator Hat, Respectful Mustache, Bready Necklace, Yellow Instant Camera |
 
-## Elvebredd value changes: 65,631 since 2023-09-16
+## Elvebredd value changes: 65,748 since 2023-09-16
 
 | When (UTC) | Item | Variant | Old | New |
 |---|---|---|---|---|
-| 2026-12-18 00:35 | Frost Dragon Headband | default no potion | 45 | 40 |
-| 2026-12-18 00:35 | Frost Dragon Collar | default no potion | 68 | 60 |
-| 2026-12-18 00:35 | Frost Dragon Backpack | default no potion | 98 | 88 |
-| 2026-12-18 00:35 | Reindeer Dragon | mega fly ride | 7.75 | 7 |
-| 2026-12-18 00:35 | Reindeer Dragon | neon fly ride | 2 | 1.9 |
-| 2026-12-18 00:35 | Reindeer Dragon | default no potion | 0.2 | 0.18 |
-| 2026-12-18 00:35 | Gemstone Egg | default no potion | 0.55 | 0.5 |
-| 2026-12-18 00:35 | Amethyst Penguin | mega fly ride | 1720 | 1680 |
-| 2026-12-18 00:35 | Amethyst Penguin | neon fly ride | 425 | 410 |
-| 2026-12-18 00:35 | Amethyst Penguin | default fly ride | 105 | 101 |
-| 2026-12-18 00:35 | Ballet Swan | mega fly ride | 78 | 74 |
-| 2026-12-18 00:35 | Ballet Swan | neon fly ride | 19 | 18 |
-| 2026-12-18 00:35 | Ballet Swan | default no potion | 4 | 3.75 |
-| 2026-12-18 00:35 | Panda Cap | default no potion | 1600 | 1800 |
-| 2026-12-18 00:35 | Wrapped Doll | default no potion | 0.8 | 0.7 |
+| 2026-12-19 03:15 | Snow Globe Box | default no potion | - | 0.07 |
+| 2026-12-19 03:15 | Snowy Bear | mega fly ride | - | 3.25 |
+| 2026-12-19 03:15 | Snowy Bear | mega no potion | - | 1.75 |
+| 2026-12-19 03:15 | Snowy Bear | neon fly ride | - | 0.95 |
+| 2026-12-19 03:15 | Snowy Bear | neon no potion | - | 0.4 |
+| 2026-12-19 03:15 | Snowy Bear | default fly ride | - | 0.5 |
+| 2026-12-19 03:15 | Snowy Bear | default no potion | - | 0.05 |
+| 2026-12-19 03:15 | Gingerbread Friend | mega fly ride | - | 3.25 |
+| 2026-12-19 03:15 | Gingerbread Friend | mega no potion | - | 1.75 |
+| 2026-12-19 03:15 | Gingerbread Friend | neon fly ride | - | 0.95 |
+| 2026-12-19 03:15 | Gingerbread Friend | neon no potion | - | 0.4 |
+| 2026-12-19 03:15 | Gingerbread Friend | default fly ride | - | 0.51 |
+| 2026-12-19 03:15 | Gingerbread Friend | default no potion | - | 0.06 |
+| 2026-12-19 03:15 | Snowy Cookie | mega fly ride | - | 9.5 |
+| 2026-12-19 03:15 | Snowy Cookie | mega no potion | - | 6.5 |
 
 ## AMVGG value changes: 9,368 since 2026-06-02
 
