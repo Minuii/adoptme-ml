@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 08:01 UTC by the scrape workflow._
+_Updated 2026-12-19 08:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 08:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 66,311 | 2026-12-19T08:01 |
-| elve | 39 | 73,066 | 2026-12-19T08:01 |
+| amvgg | 39 | 66,659 | 2026-12-19T08:11 |
+| elve | 39 | 73,682 | 2026-12-19T08:10 |
 
-## AMVGG completed trades: 186,647 total
+## AMVGG completed trades: 186,675 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 1,702 |
+| 2026-12-19 | 1,730 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:01 | **PixiePawsTrade**: Dango Penguins ×8 | **YTstaro**: Strawberry Hatchlings |
-| 08:01 | **PixiePawsTrade**: Snowy Fox ×2 | **Cubito_Games**: Fly-A-Pet Potion |
-| 08:01 | **chris_0z**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion ×2, Flaming Fox, Harp Seal | **alipolinax**: Fairy Bat Dragon (FR) |
-| 08:01 | **l3in_d**: Reindeer Dragon ×11 | **alhida040**: Ride-A-Pet Potion |
-| 08:01 | **dollgumou**: Ride-A-Pet Potion ×10 | **meowieboogie**: Fly-A-Pet Potion ×5, Cake Friend |
-| 08:01 | **chubbygingercats**: Crow (NFR), Unicorn Horn | **LoriDreamy123**: Crow (FR), Cryptid (FR) ×2 |
-| 08:01 | **lynvela**: Cabbit (NFR), Hedgehog (FR), Parrot (FR), Ride-A-Pet Potion | **LOLUwUCO**: Strawberry Shortcake Bat Dragon (MFR), Midnight Dragon (FR), Halloween White Ghost Dragon (FR) ×2, Frost Fury, Aussie Egg |
-| 08:01 | **rainthatxx**: Strawberry Hatchlings ×2, Jester Dragon | **Glitchy3125**: Unicorn Horn |
-| 08:01 | **iamnoonetobehere**: Goose (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×7 | **AgaT_Wayy**: Hare (MFR) |
-| 08:01 | **TradewithSR**: Rosy Maple Moth (FR) | **Yumi_Rose8**: Ride-A-Pet Potion |
-| 08:01 | **Altapok83**: Ride-A-Pet Potion, Capricorn (F) | **lcmhuman**: Skelicorn (MR) |
-| 08:01 | **Anna_roblox2340**: Frost Fury (R), Unicorn (NFR), Frog (FR), Halloween White Mummy Cat (R), Halloween Golden Mummy Cat (R), Ghostly Cat (MR), Bobageist (N) | **TwiXq0**: Elephant (R) |
-| 08:01 | **Manggo_Pie40**: Sushi Penguin ×4 | **Weatherboy282**: Fly-A-Pet Potion ×2 |
-| 08:01 | **DreamybunnyPlaysSnea**: Reindeer Dragon ×12 | **alhida040**: Ride-A-Pet Potion |
-| 08:01 | **ashplayingrobloxwith**: Lebkuchilla (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Scphiaaxbxdcr**: Arctic Fox (R) |
+| 08:11 | **DreamybunnyPlaysSnea**: Reindeer Dragon ×9 | **the6thbaby**: Crystal Egg ×18 |
+| 08:11 | **symon_jety**: Candyfloss Chick (NFR), Pupcake (MFR), Mrs. Whiskerpips (M) | **putridiecro**: Groundhog (MFR) |
+| 08:11 | **jake_1e9**: Kangaroo (R) | **RoxieFoxie123r**: Candicorn (R), Ride-A-Pet Potion |
+| 08:11 | **Boiledfoott**: Pupcicle (N), Blue Boohoo Mega Neon Paint | **yyauigui**: Spring Bunny Nose |
+| 08:11 | **NotGreatParrot**: Ice Cream Cone Hat, Elf Hat | **Vxtrs_Oyenz**: Dragonfruit Fox (NFR) |
+| 08:11 | **izumii_yuna**: Reindeer Dragon ×6 | **ELIZABETH_THEAFTON0**: Pom Pom Lemming ×18 |
+| 08:11 | **mari007592**: Strawberry Hatchlings (FR) | **tamadlang01**: Koala (MFR) |
+| 08:11 | **ognedesheu_tapok**: Owl (FR), Goose (NFR), Cow (NFR) | **tokki0000**: Giraffe (FR) |
+| 08:11 | **0wzxc**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5, Gemstone Egg, Jacobin Pigeon (N) ×2 | **Diec19Nuevec**: Pig (FR) |
+| 08:11 | **samael_12z**: Mermicorn (R), Goat (R) | **Nastikstanos_2018**: Sugar Glider (FR) |
+| 08:11 | **sleepy_girl999**: Christmas Pudding Pup (MFR), Polar Bear (NFR), Munchkin Cat | **Diec19Nuevec**: Cow (NFR) |
+| 08:11 | **dollgumou**: Ride-A-Pet Potion, Blue Cat (M), Jumpscare (N) | **I_beach88222**: S'mores Raccoon |
+| 08:11 | **Ashley616_XD**: Brown Bear (NFR), Polar Bear (NFR), Rain Boots, Rain Hat, Cozy Mistletroll (MR) | **Diec19Nuevec**: Peppermint Penguin (FR) |
+| 08:11 | **Hikonik**: Mini Pig (R), Goose (R) ×2, Goose ×2, Alpaca (FR), Cabbit (FR) ×3, Alpaca (R) ×3, Alpaca ×4, Cabbit (R) ×2 | **RobloxLine1000**: Cryptid (FR) |
+| 08:11 | **sandouda222**: Alicorn (M) | **Raymon_exe**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
