@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 12:56 UTC by the scrape workflow._
+_Updated 2026-12-19 13:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 12:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 77,025 | 2026-12-19T12:55 |
-| elve | 39 | 85,467 | 2026-12-19T12:55 |
+| amvgg | 39 | 77,218 | 2026-12-19T13:00 |
+| elve | 39 | 85,546 | 2026-12-19T13:01 |
 
-## AMVGG completed trades: 187,749 total
+## AMVGG completed trades: 187,788 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 2,804 |
+| 2026-12-19 | 2,843 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 12:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:51 | **dunkrow2564**: Arctic Fox (R) | **whimpaw**: Ride-A-Pet Potion ×8 |
-| 12:51 | **pawvixi**: Strawberry Shortcake Bow, Pink Designer Backpack, Heart Bow, Corndog Mustache, Snow Cone Stand, Chick Backpack | **Qwerty6766721**: Fly-A-Pet Potion |
-| 12:51 | **abscbngma123456**: Stray Cat Dragon ×15 | **sinitsalis**: Fly-A-Pet Potion |
-| 12:51 | **talal2006q8**: Frost Dragon (FR) ×7, Bat Dragon (FR) ×4 | **Seyrina24**: Bat Dragon (MFR) |
-| 12:51 | **Gamechar1015**: Turtle (FR), Sugar Glider (FR), Kangaroo (FR) ×2, Latte Kitsune (MFR) | **h4ppysunsh1ine**: Giant Panda (FR) |
-| 12:51 | **shamarcoo13**: Red Dutch Guinea Pig | **m0fui**: Ride-A-Pet Potion ×3 |
-| 12:51 | **510478**: African Wild Dog (NFR) | **Cinzsins**: Alpaca (MFR), Unicorn Horn, 2022 Birthday Cake |
-| 12:51 | **Local_bacon026**: Snowy Bear (N) | **rip_indra12345678912**: Cherry Blossom Flower Sticker ×6 |
-| 12:51 | **Local_bacon026**: Thunderfisher (N) | **rip_indra12345678912**: Cherry Blossom Tree Sticker ×6 |
-| 12:51 | **darkmemories01**: Sheeeeep (MFR), Pig (MFR), Alley Cat (MR), Mule (MFR), Dragonfruit Fox (MFR), Ram (MFR), Capricorn (MFR), Sasquatch (MR) | **07xmarr**: Mermicorn (MFR) |
-| 12:51 | **BaconxPoorll**: Giant Panda (FR) | **Cursed_FraXen**: Strawberry Hatchlings (MFR) |
-| 12:51 | **superkawai260108**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Cow (FR), Chocolate Dutch Guinea Pig (MFR), Border Collie (FR), Jellyfish (R), French Bulldog (N) | **rilaxlly**: Parrot (FR) |
-| 12:51 | **Koshka_unicore**: Pig (R) ×2, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Koshka_Alinka8**: Turtle (FR) |
-| 12:51 | **alina39482**: Fly-A-Pet Potion | **kttyghoulx**: Purrowl (M), Cherub Chipmunk (M) |
-| 12:51 | **SparkDriftPix3lat3d2**: Arctic Reindeer (NFR), Fly-A-Pet Potion ×2 | **Hehe_hehehehehehehh0**: Evil Unicorn (FR) |
+| 13:00 | **Copyology**: Cabbit (FR), Amami Rabbit (MFR) | **Slushyunicorn0**: Turtle (FR) ×2 |
+| 13:00 | **nyyaaskis**: Flamingo (R), Ride-A-Pet Potion ×2 | **po4ka228xyu**: Candyfloss Chick (FR) |
+| 13:00 | **isa_cat123e**: Tuxedo Cat (MR), General Sheepdog (MR), Chocolate Dutch Guinea Pig | **hissouIl**: Lebkuchilla (MFR) |
+| 13:00 | **Itz_CoffeeMochi**: Candy Flare Mega Neon Paint | **Laila_LoveBunny**: Apple Crumble Mega Neon Paint |
+| 13:00 | **mushroomsaremyfav2**: Alpaca (FR) | **FortnitePro360God**: Cow (FR), Spinosaurus (N) |
+| 13:00 | **AParentsAccountt**: Kangaroo (FR), Pig (FR), Fly-A-Pet Potion ×3 | **sedssi12**: Cow (FR) |
+| 13:00 | **hissouIl**: Cow (FR), Chihuahua (MR) | **Kety222222222**: Cabbit (FR) |
+| 13:00 | **cryinginkyoto**: Alpaca (FR), Ride-A-Pet Potion | **morze68**: Munchkin Cat (NFR), Toaster Hat |
+| 13:00 | **llowkeymarii**: Kirin (N) | **hi_wolfyouok**: Dingo (N) |
+| 13:00 | **GabrielHeYuxuan769**: Reindeer Dragon ×13 | **Y2I01**: Ride-A-Pet Potion |
+| 13:00 | **cvxzze**: Jester Dragon, Spring Bunny Feet | **FrostPhoenixLover**: Hare, Flaming Fox |
+| 13:00 | **hggfyj456**: Turtle (FR), Jekyll Hydra (R) | **DetectiveTedd**: Mini Pig (R), Pancake Stack |
+| 13:00 | **MOLOKO_56678**: Hedgehog (FR), Turtle | **snyyyp**: Cryptid (FR) |
+| 13:00 | **DBELL1203**: Elephant (FR), Aussie Egg, Gingerbread Mouse (R), Ginger Cat, Baku (R), Moonpine (F), Persian Cat, Bolt, Spider Crab | **plahbaba**: Pig (NFR) |
+| 13:00 | **Mrs_tomat1**: Arctic Fox | **XX_XOYK**: Strawberry Hatchlings (FR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
