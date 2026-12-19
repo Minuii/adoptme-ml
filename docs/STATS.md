@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 20:16 UTC by the scrape workflow._
+_Updated 2026-12-19 20:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 20:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 93,685 | 2026-12-19T20:15 |
-| elve | 39 | 104,356 | 2026-12-19T20:16 |
+| amvgg | 39 | 94,080 | 2026-12-19T20:26 |
+| elve | 39 | 104,955 | 2026-12-19T20:25 |
 
-## AMVGG completed trades: 190,267 total
+## AMVGG completed trades: 190,336 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 5,322 |
+| 2026-12-19 | 5,391 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 20:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:15 | **NICKLEMEILLEUR3**: Wyvern (NFR) | **ZidronCOl**: Ride-A-Pet Potion |
-| 20:15 | **pawawaii**: Mini Pig (FR), Cake Friend (MFR), Burger Bear (MFR), Fly-A-Pet Potion, Pet Handler Pro Certificate | **iaMatthieu1**: Rainbow Maker |
-| 20:15 | **be4chylala**: Elephant (NFR), Sugar Glider (FR) | **Laktozik1**: Hedgehog (FR) |
-| 20:15 | **viltpool**: Cabbit (F) | **blushbyelle**: Lebkuchilla (MFR), Super Saru (M), Snowshoe Hare (M), Mrs. Whiskerpips (M) |
-| 20:15 | **jett_isthebest28**: Goose (FR), Alpaca (FR) | **kittnsobz**: Munchkin Cat (MFR) |
-| 20:15 | **River7812017**: Squid | **krytoutwix**: Thunderfisher ×18 |
-| 20:15 | **Backup_accout146**: Dango Penguins (M), Strawberry Hatchlings | **hurtIamb**: Chef Gorilla (MFR) |
-| 20:15 | **namii_oppa7**: Ride-A-Pet Potion ×2, Cotton Candy Hat, Chihuahua, Snowshoe Hare | **nastushka_dn**: Alley Cat |
-| 20:15 | **Abdulazizm_2011**: Gemstone Egg ×3 | **LYUXYLY**: Ride-A-Pet Potion |
-| 20:15 | **Kishka_Rosya**: Pudding Cat (N), Puma, Blue Cat | **111io0111**: Ride-A-Pet Potion |
-| 20:15 | **qSaori**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×7, Mighty Haetyphoon Animated Sticker ×3 | **Iosergoose**: Strawberry Tortle |
-| 20:15 | **BirdsAreSmarterThanU**: Giant Panda (FR), Glormy Leo (NR) | **XL4IL4_FGYX**: Parrot (FR) |
-| 20:15 | **xXLixoradkaXx**: Snowy Bear (M) | **zerotogoodpetsadm**: Ride-A-Pet Potion |
-| 20:15 | **Expelliarmus36**: Crow (FR), Cabbit (R), Pancake Stack, Ride-A-Pet Potion ×2 | **Mishelle1679**: Cryptid (R) ×2 |
-| 20:15 | **evoo_luires**: Kangaroo (R), Fly-A-Pet Potion, Albino Monkey (FR), Dango Penguins, Badger (MFR) | **xyu_442**: Cabbit, Ride-A-Pet Potion |
+| 20:26 | **loafactory**: Giant Anteater (MFR), Red Dutch Guinea Pig (MFR) | **kdkejwjsjd**: Bush Elephant (MFR), Spring Bunny Hood |
+| 20:26 | **0TheBlueBerry0**: Cow (FR), Dragonfruit Fox ×2, Sushi Penguin, Blue Betta Fish (FR), Gingerbread Reindeer, Pain au Chat ×2, Jumpscare (N), Boohoo (N) ×2 | **Kotosonoha**: Alpaca (FR) |
+| 20:26 | **Kotosonoha**: Parrot (FR) | **XL4IL4_FGYX**: Hare (MFR), Alpaca (FR), Sushi Penguin (MFR), Binturong (MFR), Candy Cane Snail (M), Happy Duckling (M), 2022 Birthday Confetti Cannon, Ride-A-Pet Potion |
+| 20:26 | **veraveric300**: Snowshoe Hare (N), Snowy Bear ×2, Snowshoe Hare, Teddy Bear Friend, Strawberry Stroller, Snow Globe Box ×9 | **Ksania3320**: Ride-A-Pet Potion |
+| 20:26 | **Samathaxpotions**: Crystal Egg | **Arsmy_love**: Snowshoe Hare |
+| 20:26 | **incursura**: Strawberry Shortcake Bat Dragon (FR), Meerkat (FR), Sushi Penguin | **elhonoodle**: Goose (R) |
+| 20:26 | **Mwshot3HOY**: Ride-A-Pet Potion | **LYUXYLY**: Admin Vision Cap |
+| 20:26 | **gwixxzs**: Sabertooth (M), Golden Unicorn | **karasik8012**: Ride-A-Pet Potion ×4 |
+| 20:26 | **El_black2020**: Snow Globe Box ×17 | **toy_story1231238**: Ride-A-Pet Potion |
+| 20:26 | **jayjay080309**: Queen Bee Slippers | **kdkejwjsjd**: Rainbow Maker |
+| 20:26 | **ImANiceDude_J**: Pineapple Owl (MFR), Chocolate Dutch Guinea Pig (MFR) | **MohamedAfj1**: Matcha Cat (MFR) |
+| 20:26 | **Tillyy_Billy0**: Guardian Lion (NFR) | **Mashka02015**: Fly-A-Pet Potion |
+| 20:26 | **xd4rkluvx**: Fly-A-Pet Potion | **fabrielpanapro**: Flash Weasel |
+| 20:26 | **Kishka_Rosya**: Mochi Meow (N), Purrowl (N), Purrowl ×3 | **sqqe45**: Ride-A-Pet Potion |
+| 20:26 | **nnoixz**: Hooray ×18 | **ItssMeBrookie**: Ride-A-Pet Potion ×4 |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
