@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 19:46 UTC by the scrape workflow._
+_Updated 2026-12-19 19:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 19:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 92,543 | 2026-12-19T19:45 |
-| elve | 39 | 103,091 | 2026-12-19T19:46 |
+| amvgg | 39 | 92,941 | 2026-12-19T19:56 |
+| elve | 39 | 103,626 | 2026-12-19T19:55 |
 
-## AMVGG completed trades: 190,102 total
+## AMVGG completed trades: 190,144 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 5,157 |
+| 2026-12-19 | 5,199 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 19:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:45 | **Wizard_6321**: Halloween Black Ponycycle | **jellofox2009**: Paint Sealer ×9 |
-| 19:45 | **amvggholder**: Alpaca (R), Ride-A-Pet Potion | **Slyctix**: 2022 Birthday Party Hat, Lynx (MFR), Reindeer Dragon (MFR) |
-| 19:45 | **WinterDying**: Frostbite Bear (NFR), Ladybug (MFR), Ermine (M) | **0mzxii**: Alpaca (FR) |
-| 19:45 | **sonih_233**: Pom Pom Lemming ×18 | **octopus321cyech**: Kitty Biscuit |
-| 19:45 | **Biadg2009**: Snowy Cookie ×3 | **LittleMoonU_U**: Lebkuchilla |
-| 19:45 | **fallowdeeerz**: Fairy Bat Dragon (MFR), Aurora Fox (MFR), Sugar Axolotl (MFR), Copycat (MFR), Chocolate Chip Bat Dragon (FR), Glyptodon (MFR), 2022 Birthday Party Hat, Waffle Wyrm (MFR), Water Rabbit (NFR) | **elielyande**: Dalmatian (MFR) |
-| 19:45 | **restfulll0ve**: Clockwork Mouse (M), Ant (M), Zombie Chick | **TWINKAK241**: Ride-A-Pet Potion |
-| 19:45 | **Ribbxnbunni0**: Ezo Flying Squirrel | **y0ur_gyal01**: Eggnog Dog |
-| 19:45 | **Cayetanagamiz**: French Bulldog (MFR) | **Cocoxmistyyt**: Yeti (MFR), Pet Handler Pro Certificate |
-| 19:45 | **Kishka_Rosya**: Persian Cat (NR), Blue Cat (M) | **Julyja_1235**: Ride-A-Pet Potion |
-| 19:45 | **flea0510**: Pain au Chat ×2, Panda, Scarecrow Cat | **Diane6282011**: Pain au Chat (NR) |
-| 19:45 | **Sparkling_confetti21**: Japanese Snow Fairy | **icecreamncandyy**: Clockwork Mouse |
-| 19:45 | **Mnenormalno_0**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **kartoshka_spogriba**: Hot Doggo (R) |
-| 19:45 | **WhinyBuny**: Copycat (N), Moose Calf (NR), Spring Bunny Nose | **Maayas_17alt1**: Strawberry Hatchlings (N) |
-| 19:40 | **Cindydefense**: Shadow Dragon (FR), Giraffe, Matcha Cat (N) | **BeetleBug1010**: Diamond Butterfly (MFR), Orchid Butterfly (NFR), Diamond Butterfly (NFR) |
+| 19:56 | **were_tv32**: Chocolate Chip Bat Dragon (FR), Turtle (FR), Kangaroo (FR), Fly-A-Pet Potion ×12 | **NoNameBro_777**: Haetae (FR) |
+| 19:56 | **Diec19Nuevec**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Pet Handler Pro Certificate ×4, Fairytale Egg ×2 | **nmilovax**: Christmas Pudding Pup (NFR) |
+| 19:56 | **biyafleurxadm**: Crystal Egg ×18 | **xaniccx**: Ride-A-Pet Potion |
+| 19:56 | **robloxer_3614**: Frost Fury (R), Hawk (NR) | **Oneran0**: Cupid Dragon (FR) |
+| 19:56 | **ProLegendsOfficial**: Turtle (FR), Kangaroo (FR), Copycat ×6, Copycat (R), Matcha Cat ×3, Jester Dragon | **PandinhaGamerBR705**: Cryptid (FR) |
+| 19:56 | **Qu33nDQCrimsonO19932**: Ride-A-Pet Potion | **Pio_Pio01**: Reindeer Dragon (N) ×2 |
+| 19:56 | **L1ndoB1ndo**: Ladybug (N), Lionfish (N), Lunar Ox (N), Sabertooth ×4 | **YTKA_StrayKids**: Fly-A-Pet Potion |
+| 19:56 | **Eldrian06**: Golden Lettuce ×2, Ride-A-Pet Potion ×3 | **adoptme_lo811**: Strawberry Hatchlings |
+| 19:56 | **monewoo99**: Parrot (NFR) | **AutoHasRisen**: Chocolate Chip Bat Dragon (FR), Amethyst Penguin, Parrot (FR), Cabbit (FR) |
+| 19:56 | **Ilovedarya35**: Munchkin Cat (R), Pig (R), Fallow Deer (R) | **blue_wolfy1342**: Cherry-On-Top |
+| 19:56 | **rare26500**: Blue Boohoo Mega Neon Paint | **gabdoptme**: Ride-A-Pet Potion |
+| 19:56 | **byrmalda5269**: Copycat (FR), Copycat ×4 | **fd43730**: Turtle (FR) |
+| 19:56 | **L1unei**: Admin Vision Wings | **Mwshot3HOY**: Ride-A-Pet Potion |
+| 19:56 | **gojoismyfav26**: Sakura Scythe | **qwpxxx0**: Retired Egg ×10 |
+| 19:56 | **2703lery**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×9 | **meowieboogie**: Turtle (FR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
