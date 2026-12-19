@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 18:31 UTC by the scrape workflow._
+_Updated 2026-12-19 18:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 18:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 89,598 | 2026-12-19T18:30 |
-| elve | 39 | 99,772 | 2026-12-19T18:31 |
+| amvgg | 39 | 89,971 | 2026-12-19T18:40 |
+| elve | 39 | 100,452 | 2026-12-19T18:40 |
 
-## AMVGG completed trades: 189,639 total
+## AMVGG completed trades: 189,727 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 4,694 |
+| 2026-12-19 | 4,782 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 18:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:30 | **krytoutwix**: Eggnog Dog (N), Clockwork Mouse (N), Starfish (R) | **dian_diW**: Fly-A-Pet Potion |
-| 18:30 | **Raymond_6575**: T-Rex (NFR), Poodle (M), Chameleon, Reindeer Dragon ×3 | **hy_le0**: Fly-A-Pet Potion ×3 |
-| 18:30 | **rokthe_rok**: Ride-A-Pet Potion | **prettydeasha**: Zombie Wolf |
-| 18:30 | **Not_moose8**: Ankylosaurus (MR), Star Sunglasses | **dysan1ty**: Unicorn Backpack |
-| 18:30 | **3tternal_sleep**: Strawberry Shortcake Bat Dragon (FR) | **buenosdiaselvebredd**: Alpaca, Ride-A-Pet Potion |
-| 18:30 | **Cocicka272**: Mini Pig (FR), Hot Doggo (R), Cow, Frost Fury | **Bautilipaa**: African Wild Dog (FR) |
-| 18:30 | **a07lwl**: Pupcicle ×3 | **RealVeronnisaa**: Ride-A-Pet Potion |
-| 18:30 | **lovesn62**: Dalmatian (NFR) | **Roby_SoulShinexX**: Cow (FR) ×3 |
-| 18:30 | **SweetiesSweetsm**: Ride-A-Pet Potion ×2 | **doidinha52349k**: Ice Cream Hermit Crab |
-| 18:30 | **mk1qez**: Sushi Penguin, Choco Penguin, King Penguin, Penguin | **luvhariiz**: Fly-A-Pet Potion |
-| 18:30 | **BunnyxxLiana**: Strawberry Hatchlings (R), Pink Heart Glasses | **U_uogty**: Strawberry Hatchlings (FR) |
-| 18:30 | **partiya32**: Kangaroo (R), Lion (FR), Ride-A-Pet Potion, Fly-A-Pet Potion | **Poliaiah**: Cow (FR) |
-| 18:30 | **Super_beliy**: Mr. Whiskerpips (MFR) | **Pawn358**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3, Ginger Cat (M) |
-| 18:30 | **hell00kittyy0000**: Alpaca (FR), Ram (MFR), Rain Cloud Hat | **shailalovesjesus**: Rainbow Maker |
-| 18:30 | **Yakkuji**: Onza (M) | **velvetirony**: Gingerbread Hare ×4 |
+| 18:40 | **jusyourlocalanimefan**: Owl (FR), Jester Dragon (MFR), Dragonfruit Fox (M), Dango Penguins (MFR), Jousting Horse (MFR) | **wistfulspell**: Peppermint Penguin (MFR) |
+| 18:40 | **Slayallday45454**: Christmas Pudding Pup, Groundhog, Bready Necklace, 2022 Birthday Confetti Cannon, Border Collie | **SerialFlex**: Ring-Tailed Lemur (NFR) |
+| 18:40 | **pancakepandapal**: Alpaca, Border Collie, 2022 Birthday Party Horn, 2022 Birthday Confetti Cannon, Christmas Pudding Pup, Groundhog | **Slayallday45454**: Ring-Tailed Lemur (MFR) |
+| 18:40 | **Omar2002548**: Strawberry Hatchlings (N), Fire Foal ×17 | **luvlymadsss**: Strawberry Hatchlings (N) |
+| 18:40 | **cvrrupttq**: Frost Dragon (MFR) | **atracttion**: Shadow Dragon (FR), Amethyst Penguin (NR), Giant Panda (FR), African Wild Dog, Rainbow Maker |
+| 18:36 | **notm4ddieee**: Tilcayo | **MATEO9132G**: Ride-A-Pet Potion ×10 |
+| 18:36 | **demongal_xxx**: Sasquatch (MR) | **Emmapallino**: Chocolate Dutch Guinea Pig ×3 |
+| 18:36 | **megaicyporcupine**: Cryptid (FR), Ice Cream Hermit Crab (MFR), Happy Clam (MFR), Arctic Dusk Dragon (MFR), Candicorn (MFR) | **MarkMasEC**: Goose (MFR), Cake Friend (NFR) |
+| 18:36 | **hidingfromfeds4**: Ride-A-Pet Potion ×2, Chocolate Dutch Guinea Pig, Unicorn | **Emmapallino**: Unicorn (NR) |
+| 18:36 | **PRODAZA_STARPETS**: Albino Monkey (MFR), 2022 Birthday Party Hat, Highland Cow (MFR), Longhorn Cow (MFR), Kangaroo (FR) | **ReligiousFears**: Cow (MFR) |
+| 18:36 | **Diec19Nuevec**: Fly-A-Pet Potion ×4 | **xd4rkluvx**: Strawberry Hatchlings |
+| 18:36 | **BloxburgcharIie**: Chocolate Dutch Guinea Pig (M) | **wmiixz**: Pig (NFR) |
+| 18:36 | **Arcyyicyy**: Alpaca (NR), Alpaca (NFR), Mini Pig (R), 2022 Birthday Party Hat | **Extraalt_forval**: Goose (MFR) |
+| 18:36 | **vgssXoxo3**: Sloth (R), Villain Gibbon | **Likqissq**: Ride-A-Pet Potion |
+| 18:36 | **EmmaShadowStream**: Spring Bunny Hood, Paint Sealer ×2, Ride-A-Pet Potion | **best_shinichironista**: Glormy Hound (NR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
