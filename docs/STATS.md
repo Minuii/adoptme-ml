@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 16:11 UTC by the scrape workflow._
+_Updated 2026-12-19 16:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 16:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 84,310 | 2026-12-19T16:11 |
-| elve | 39 | 93,852 | 2026-12-19T16:10 |
+| amvgg | 39 | 84,479 | 2026-12-19T16:15 |
+| elve | 39 | 93,899 | 2026-12-19T16:16 |
 
-## AMVGG completed trades: 188,827 total
+## AMVGG completed trades: 188,855 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 3,882 |
+| 2026-12-19 | 3,910 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 16:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:11 | **erditiri03**: Fly-A-Pet Potion | **PRODAZA_STARPETS**: Toy Monkey, Black Macaque (R) |
-| 16:11 | **KyoWeh**: Arctic Reindeer, Kiwi Kiwi, Count Slothula (N), Bunny Swirl | **janil123m**: Turtle (FR) ×2 |
-| 16:11 | **TroyDemesa**: Pig (R) | **JuliaElochka**: Ride-A-Pet Potion ×11 |
-| 16:11 | **Sonya73p**: Candicorn (R), Munchkin Cat, Pet Handler Pro Certificate | **mariopad021**: Chocolate Dutch Guinea Pig (MFR) |
-| 16:11 | **yMMSy**: Arctic Reindeer (FR), Frost Fury (FR), Chocolate Dutch Guinea Pig, Cattuccino (N), Snowy Walrus | **janil123m**: Dalmatian (FR) |
-| 16:11 | **Arsen92346**: Pumpkin Stroller, Balloon Stroller, Droplet Stroller | **zanok150**: Ride-A-Pet Potion, Admin Abuse Box ×4 |
-| 16:11 | **AmvggPi0n41K**: Werewolf (FR), Grim Dragon (FR), Munchkin Cat | **Mxbec13**: Peppermint Penguin (FR) |
-| 16:11 | **putridiecro**: Ride-A-Pet Potion | **Olesya5885**: Blossom Snake (N) |
-| 16:11 | **winwivi**: Sugar Glider (FR) ×2, Mermicorn (FR), Turtle (FR), Turtle (R), Siamese Cat (FR), Kangaroo (FR), Strawberry Hatchlings, Ride-A-Pet Potion | **faizanbhai1**: Owl (FR) |
-| 16:11 | **Flyffycowboy**: Scorching Kaijunior (FR), Persian Cat (NR) | **Caba7Senpai**: Ezo Flying Squirrel (MFR) |
-| 16:11 | **Adara37484**: Red Dutch Guinea Pig, Chocolate Dutch Guinea Pig, Pupcicle, St Bernard, Shadow Dragon Ducky, Castle Hermit Crab, Cow Calf, Gecko, General Sheepdog | **bepqcat**: Chocolate Dutch Guinea Pig (N) |
-| 16:11 | **ariel2014kho**: Turtle (FR), Fairy Bat Dragon, Ride-A-Pet Potion | **xqde1xalt3**: Arctic Reindeer (FR) |
-| 16:11 | **Amelia_loll22**: Goose (FR), Rainbow Maker, Alpaca | **wjstnfus**: Balloon Unicorn (FR) |
-| 16:11 | **xxxmystical_vibezxxx**: Haetyphoon | **OBVADDISONN0**: Ride-A-Pet Potion ×2 |
-| 16:11 | **thhtnnv**: Aussie Egg | **Rhesjdbsnshsn**: Ride-A-Pet Potion ×5 |
+| 16:15 | **eIIa_2908**: Toaster Hat, Tiny Wings | **Bunviipaws**: 2022 Birthday Cupcake Shoes |
+| 16:15 | **ensayr21**: Crow (FR), Mini Pig (FR), Peppermint Penguin (FR), Peppermint Penguin (R), Lamb (NFR) | **SammyGivesPetss**: Frost Dragon (FR) |
+| 16:15 | **8qgdiw9**: Reindeer Dragon ×18 | **Syshsf237**: Fly-A-Pet Potion, Ms. Muffet |
+| 16:15 | **Aplicator312**: Mini Pig (FR), Goose (FR) | **Somebunniii**: Cryptid (FR) |
+| 16:15 | **Jonukas_lietuva**: Hot Doggo (R), Ice Cube (MFR), Red Dutch Guinea Pig | **me1ody_13**: Goose (FR) |
+| 16:15 | **yearnforme456**: Irish Water Spaniel, Bunny Swirl | **teddycutie7**: Quad Stroller, Snowshoe Hare (N) |
+| 16:15 | **Sonuscha2014**: Lebkuchilla, Soulfire Animated Sticker | **reixylz_8**: Ride-A-Pet Potion |
+| 16:15 | **bri5hellokitty**: Cow (NFR), Elephant | **black5786t**: Goose (FR), Goose |
+| 16:15 | **ratatyu345gg**: Ghost Bunny (R) | **karga1_1**: Lebkuchilla |
+| 16:15 | **hukiss_i**: Copycat (R), Cotton Candy Hat | **XxRia_AixX**: Unicorn (R), Reindeer Dragon (N) ×4, Snowy Fox |
+| 16:15 | **X_xSpinfly**: Reindeer Dragon ×11, Ms. Muffet ×4 | **leafgirl_2579**: Ride-A-Pet Potion |
+| 16:15 | **Kety222222222**: Mini Pig (R) | **everleighduck**: Turtle (R), Kangaroo, Cupid Dragon |
+| 16:15 | **D1v1ne_Muse**: Ride-A-Pet Potion ×2, Douglas | **Hihi12girl**: Mochi Meow (N) ×4, Rubber Ducky (M) |
+| 16:15 | **xLovey_Doveyyx**: Lebkuchilla ×4 | **EMiSBOTIQUE**: Pancake Stack, Bready Necklace |
+| 16:15 | **guebocioconsal**: Turtle (FR) | **Okxdquieneres**: Siamese Cat (FR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
