@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 15:31 UTC by the scrape workflow._
+_Updated 2026-12-19 15:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 15:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 82,803 | 2026-12-19T15:31 |
-| elve | 39 | 91,876 | 2026-12-19T15:31 |
+| amvgg | 39 | 83,173 | 2026-12-19T15:40 |
+| elve | 39 | 92,520 | 2026-12-19T15:40 |
 
-## AMVGG completed trades: 188,548 total
+## AMVGG completed trades: 188,640 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 3,603 |
+| 2026-12-19 | 3,695 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 15:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:21 | **dtOvsq**: Grave Owl, Love Bird, Pain au Chat, Chihuahua, Fanghorn Tortoise | **00z_u**: Ride-A-Pet Potion |
-| 15:21 | **nastushka_dn**: Spring Bunny Hood, Unicorn (NR), Cotton Candy Hat | **PUMPSPOOKYMONTH4**: Strawberry Hatchlings |
-| 15:21 | **sweetlittlegf**: Ride-A-Pet Potion | **LeenHF02**: Bat Wings, Yellow Designer Backpack |
-| 15:21 | **Special_Foxi**: Ride-A-Pet Potion | **muniradypa**: Reindeer Dragon ×12 |
-| 15:21 | **TrvstedEmX**: Chihuahua ×10 | **ClarinetaBombardina**: Fly-A-Pet Potion |
-| 15:21 | **vincecarlthe1**: Turtle (FR) | **4mihka24**: Fly-A-Pet Potion ×14 |
-| 15:21 | **Scphiaaxbxdcr**: Mr. Whiskerpips (MFR) | **foramvggonlyy**: Cow Calf (MFR) |
-| 15:21 | **4mihka24**: Goose (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **gwskcn**: Siamese Cat ×2 |
-| 15:21 | **foramvggonlyy**: Great Pyrenees (MFR) | **xluvr3nYT**: Winged Horse (MFR) |
-| 15:21 | **SECRET_AGENT5054**: Munchkin Cat (FR), Strawberry Hatchlings (R), Frost Fury (FR), Brown Bear, Pancake Stack, Pet Handler Pro Certificate, Flaming Fox, Leopard Shark, Ride-A-Pet Potion ×7, Peahen, Solaris Animated Sticker, Abyssinian Cat (M) | **IXaviq**: Strawberry Shortcake Bat Dragon (FR) |
-| 15:21 | **Ilovedarya35**: Goose (R), Snowy Cookie ×3 | **flower_raisa7**: Pig (FR), Peppermint Penguin (R) |
-| 15:21 | **wskdaks**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion | **shheylum**: Frost Fury (NFR), Red Squirrel (MFR), Pig (FR) |
-| 15:21 | **ArcticBlue276**: Burger Bear | **startwins1234567**: Unicorn |
-| 15:21 | **ClaireyEggs23**: Reindeer Dragon ×18 | **larrvqx**: Fly-A-Pet Potion |
-| 15:21 | **DracarysFavDaenarys**: Giant Panda (FR) ×2 | **thankosbigbang**: Cryptid (NFR), Glormy Leo (MFR) |
+| 15:40 | **realLevi_pixel138**: Fly-A-Pet Potion | **Bpdans**: Paint Sealer ×15 |
+| 15:40 | **YTKA_StrayKids**: Kangaroo (FR) ×2, Fly-A-Pet Potion ×6 | **yourloversstaymyage3**: Mini Pig (FR) |
+| 15:40 | **anekalubitnaruto**: Lebkuchilla | **chewytzuys**: Royal Corgi |
+| 15:40 | **ferrofl7**: Christmas Spirit (R), Fire Stallion (NR), Tarsier | **Mashka02015**: Fly-A-Pet Potion |
+| 15:40 | **Subtle_05**: Ride-A-Pet Potion ×3 | **off_reori**: Red Dutch Guinea Pig |
+| 15:40 | **Myobap**: 2022 Birthday Party Horn | **urdtdfhgklhljbk**: Moose Calf (NR) |
+| 15:40 | **Kirill_2012678**: Fly-A-Pet Potion | **lvrnkx**: Mrs. Whiskerpips (M) |
+| 15:40 | **El_black2020**: Snow Globe Box ×15 | **Myobap**: Ride-A-Pet Potion |
+| 15:40 | **ApexPrime09**: Peppermint Penguin (R), Dalmatian (FR), Peppermint Penguin ×2, Turtle (R) ×2, Ride-A-Pet Potion ×2, Bunch Of Balloons | **Dev0cka_prepev0cka**: Owl (FR), Spring Bunny Hood |
+| 15:40 | **bypalmas**: Sushi Penguin (MFR), Water Rabbit (MFR), Unicorn (MFR) | **cinammoroll_bun**: Alley Cat (MFR) |
+| 15:40 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **chokitoxszw**: Dragonfruit Fox |
+| 15:40 | **zerotogoodpetsadm**: Ride-A-Pet Potion | **Xiarra_lovieesss**: Snow Globe Box ×18 |
+| 15:40 | **YTKA_StrayKids**: Great Pyrenees, Huntsman Robin ×2, Diamond Mahi Mahi ×2, Purrowl ×2, Dragon | **Robert_mila**: Ride-A-Pet Potion |
+| 15:36 | **Youmyrii**: Cabbit | **tibber91**: Strawberry Shortcake Bat Dragon (FR) |
+| 15:36 | **Rostyk2409**: Turtle (FR), Lion Cub (R) | **azixww**: Irish Water Spaniel (NR) |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
