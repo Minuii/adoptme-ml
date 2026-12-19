@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 22:31 UTC by the scrape workflow._
+_Updated 2026-12-19 22:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 22:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 98,758 | 2026-12-19T22:30 |
-| elve | 39 | 110,467 | 2026-12-19T22:30 |
+| amvgg | 39 | 99,088 | 2026-12-19T22:40 |
+| elve | 39 | 111,107 | 2026-12-19T22:40 |
 
-## AMVGG completed trades: 190,921 total
+## AMVGG completed trades: 190,991 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 5,976 |
+| 2026-12-19 | 6,046 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 22:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:30 | **qwtalia**: 2026 Birthday Butterfly (M) ×2 | **Dinkarrt**: Ride-A-Pet Potion |
-| 22:30 | **vlxxpire**: Ride-A-Pet Potion | **Halaaa7397**: Reindeer Dragon ×10 |
-| 22:30 | **SierraPlayzADM**: Bunny Swirl (M) | **12anastasiya2008**: Bunny Swirl (NR), Fly-A-Pet Potion ×3 |
-| 22:30 | **Lin2a25**: Teddy Bear Friend (N), Reindeer Dragon ×2, Clumpty (N), Granny Wolf (N), Three Blind Mice, Orangutan (N), Huntsman Robin, Donkey (N), Poodle (N), Camel (N), Budgie Witch (N), Ms. Muffet (N), Princess Mare (N), Mouse (N) | **arik_135**: Ride-A-Pet Potion |
-| 22:30 | **Apocosi10268**: Balloon Unicorn (FR), African Wild Dog (FR), Cryptid (R), Mini Pig (R), Sugar Glider (FR) | **rainthatxx**: African Wild Dog (NFR) |
-| 22:30 | **Wizard_6321**: Lavender Dragon (NR), Ride-A-Pet Potion | **GabyOtak00**: Arctic Fox (R) |
-| 22:30 | **muniradypa**: Reindeer Dragon ×12 | **sad_300115**: Ride-A-Pet Potion |
-| 22:30 | **sweetpeabrains**: Rose Dragon (MFR) | **hollywoodwow1**: Rose Dragon (M) |
-| 22:30 | **LagnerVove**: Stray Cat Dragon (M) | **oreocatking**: Reindeer Dragon ×15 |
-| 22:30 | **sele_snn**: Dodo (MFR), Gargoyle (MFR) | **mitski_lover03**: Toy Monkey (MFR), Orange Butterfly (MFR) |
-| 22:30 | **1qeers**: Mermaid Mansion | **therealsalma6**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 22:30 | **varmitrof**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×3, Banana Hat | **Vitek_228666**: Border Collie |
-| 22:30 | **slushymynoobs**: Alpaca (MFR), Cabbit (MFR), Unicorn Horn ×2, Spring Bunny Hood, 2022 Birthday Cupcake Shoes | **Lauvinjaa**: Cryptid (MFR) |
-| 22:30 | **Olesa_104**: Pupcicle (NR) | **Kisa0308**: Ride-A-Pet Potion ×2 |
-| 22:30 | **Anastasika_agent**: Pig (FR) | **v6mpireeee**: Munchkin Cat |
+| 22:40 | **muniradypa**: Reindeer Dragon ×18 | **Conya2605**: Ride-A-Pet Potion ×2 |
+| 22:40 | **chapa4ka579**: Canadian Goose ×3 | **Elmasinsano_392**: Ride-A-Pet Potion |
+| 22:40 | **chapa4ka579**: Canadian Goose ×6 | **Elmasinsano_392**: Fly-A-Pet Potion |
+| 22:40 | **chapa4ka579**: Canadian Goose ×6 | **Elmasinsano_392**: Ride-A-Pet Potion ×2 |
+| 22:40 | **Over1_thdtopskzstan**: Turtle (FR), Fly-A-Pet Potion ×6 | **viltpool**: Flaming Fox (MFR) |
+| 22:40 | **Dragronfruitt_fox**: Ride-A-Pet Potion | **Isthishowtologin**: Dragonfruit Fox |
+| 22:40 | **vh4unted**: Chanekeh (M), Halloween Evil Dachshund (NR) | **Takai_Disgusting**: Neon Blue Skateboard |
+| 22:40 | **Lxdyxx**: Lebkuchilla (N), Pet Handler Pro Certificate, Spinosaurus | **v4lhrtt**: Strawberry Hatchlings |
+| 22:40 | **ladycat6108**: Strawberry Tortle (MFR), Shark Puppy (MFR), Zombie Buffalo (MFR), Ice Cream Cone Hat | **onabananas**: Alpaca (MFR), Castle Hermit Crab (MFR), Flower Power Duckling (MFR) |
+| 22:40 | **decembernoon201012**: Mr. Whiskerpips (N), Dragonfruit Fox, Harp Seal, S'mores Raccoon, Butter Knife, Snow Owl, Cake Friend, Blue Boohoo Mega Neon Paint, Cotton Candy Hat, Strawberry Hatchlings | **whimpaw**: Shrew, Strawberry Tortle |
+| 22:40 | **n0fxxl1ngs**: Pupcake (M) | **arik_135**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 22:40 | **QueenGabriela25**: Cryptid (FR) | **yourloversstaymyage3**: Haetae |
+| 22:40 | **blanananabla0**: Soccer Stadium, Kaijunior (M), Ginger Cat (N) | **Xx_lxmwXx**: Millionaire Mansion |
+| 22:40 | **ssimplyxmocha**: Siamese Cat (MFR), Munchkin Cat (MFR) | **129x956**: Cow (MFR) |
+| 22:40 | **muniradypa**: Reindeer Dragon ×12 | **SantaniyxRBLX**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
