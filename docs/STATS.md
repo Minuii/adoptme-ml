@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-19 05:56 UTC by the scrape workflow._
+_Updated 2026-12-19 06:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-19 05:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 39 | 62,023 | 2026-12-19T05:56 |
-| elve | 39 | 68,138 | 2026-12-19T05:55 |
+| amvgg | 39 | 62,186 | 2026-12-19T06:00 |
+| elve | 39 | 68,182 | 2026-12-19T06:01 |
 
-## AMVGG completed trades: 186,254 total
+## AMVGG completed trades: 186,270 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-19 | 1,309 |
+| 2026-12-19 | 1,325 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
 | 2026-12-16 | 4,321 |
@@ -39,21 +39,21 @@ _Updated 2026-12-19 05:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:56 | **Nuggetsit0p**: Kangaroo (MFR), Peppermint Penguin (R), Puffin (NR), Unicorn (MR), Bunny Swirl (MR) | **GrindAccount_N1**: Balloon Unicorn (FR) |
-| 05:56 | **AlinaAtRoblox**: Candyfloss Chick (FR), Cow ×2, Cow (FR), Candyfloss Chick (R), Pig | **flower_1851**: Crow (FR), Ride-A-Pet Potion |
-| 05:56 | **amvggacc_tra**: Jekyll Hydra (FR), Copycat ×4, Happy Clam, Ride-A-Pet Potion | **sashanneontop**: Mini Pig (FR) |
-| 05:56 | **Tree092109**: Pupcicle, Pain au Chat, Choco Penguin, Zombie Chick, Woolly Mammoth, Admin Abuse Egg, Little Lamb, Retired Egg ×4 | **Galaxy_Princess8908**: Ride-A-Pet Potion |
-| 05:56 | **Inganta07**: Ride-A-Pet Potion | **angel_1011051**: Mule |
-| 05:56 | **Inganta07**: Ride-A-Pet Potion | **angel_1011051**: Rhino |
-| 05:56 | **shevqn**: Chocolate Dutch Guinea Pig (N), Maine Coon (N) | **M4RISASVIBEXO**: Strawberry Hatchlings |
-| 05:56 | **Inganta07**: Ride-A-Pet Potion | **angel_1011051**: Ram |
-| 05:56 | **livelycouture**: Giant Anteater (NR), Polar Bear (NFR), Brown Bear (NFR), Goose (FR), Turtle (FR), Kangaroo (FR), Field Mouse (NFR), Shark Puppy (R), Zombie Wolf (MFR) | **Xxskibidy67**: Owl (FR) |
-| 05:56 | **Callme_Mary45**: Ride-A-Pet Potion | **repentforyourpast**: Snowshoe Hare ×16 |
-| 05:56 | **ellielielielieee**: Ice Cream Cone Hat | **teryyyrttgfy**: Spring Bunny Nose ×2 |
-| 05:56 | **Elwanizk**: Reindeer Dragon ×12 | **Clowley_x**: Pet Handler Pro Certificate |
-| 05:56 | **YTKA_StrayKids**: Penguin (R), Classic Trade Stand, Fire Stallion, Boohoo | **Clowley_x**: Ride-A-Pet Potion |
-| 05:56 | **marybeaulieu7**: Sushi Penguin, Ride-A-Pet Potion | **kyenleesant**: Harp Seal |
-| 05:56 | **fightergaming11**: Cow (FR) | **jurenemarj**: Fly-A-Pet Potion ×9, Pet Handler Pro Certificate ×9 |
+| 06:00 | **strewberriboo**: Reindeer Dragon ×18 | **katiegril2**: Fly-A-Pet Potion |
+| 06:00 | **strewberriboo**: Reindeer Dragon ×12 | **katiegril2**: Ride-A-Pet Potion |
+| 06:00 | **TheRealSamySam**: Crystal Egg ×18 | **GabrielXx548**: Ride-A-Pet Potion |
+| 06:00 | **zzombigrI**: Toy Poodle | **katiegril2**: Starhopper |
+| 06:00 | **Jacob789977**: Ghost (MR) | **dkj_ssi**: Alley Cat |
+| 06:00 | **strqwb3rriies**: African Wild Dog (NFR), Chocolate Chip Bat Dragon (MFR), 2022 Birthday Party Horn, Great Pyrenees (MFR), Cake Friend (MFR) | **NathanPlayz83**: Cryptid (MFR) |
+| 06:00 | **strqwb3rriies**: Tilcayo (FR), Dragonfruit Fox (MFR) | **FlowerPower3033**: Strawberry Hatchlings (NFR) |
+| 06:00 | **Seroton1n_x**: Albino Bat (NFR) | **u_rwx1**: Lebkuchilla |
+| 06:00 | **Seroton1n_x**: Haetyphoon | **u_rwx1**: Lebkuchilla |
+| 06:00 | **wolfish53**: Snow Globe Box ×18 | **0n1yAlaina**: Ride-A-Pet Potion |
+| 06:00 | **white_trix**: Bunny Stroller | **Rose1616160**: Fly-A-Pet Potion |
+| 06:00 | **Lem0n_bae**: Arctic Reindeer (R), Sea Slug (NR) | **kittypoplolhaha**: Cryptid (R) |
+| 06:00 | **Lem0n_bae**: Amethyst Penguin (FR) | **kittypoplolhaha**: Cryptid (FR) |
+| 06:00 | **wskdaks**: Crow (NFR), Candyfloss Chick (NFR), Kangaroo (FR) | **s_coki**: Alpaca (FR), Goose (FR), Goose (R) ×2, Goose, Mini Pig (FR), Sugar Glider (FR), Sugar Glider, Cabbit (R), Cabbit (FR) |
+| 06:00 | **draike_tzu8262**: Snowy Walrus | **sockswithoutsandalz**: Retired Egg ×18 |
 
 ## Elvebredd value changes: 65,748 since 2023-09-16
 
