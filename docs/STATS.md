@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 21:26 UTC by the scrape workflow._
+_Updated 2026-12-20 21:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 21:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 99,681 | 2026-12-20T21:26 |
-| elve | 40 | 111,621 | 2026-12-20T21:25 |
+| amvgg | 40 | 99,868 | 2026-12-20T21:30 |
+| elve | 40 | 111,661 | 2026-12-20T21:31 |
 
-## AMVGG completed trades: 197,007 total
+## AMVGG completed trades: 197,043 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 5,705 |
+| 2026-12-20 | 5,741 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 21:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:26 | **IHaveAPusheenPlushie**: Alpaca (NFR) | **mymelodypuff22**: Candicorn (MFR), Mini Schnauzer (M) |
-| 21:26 | **nabozari112**: Flamingo (FR), Fly-A-Pet Potion ×2 | **LostKeksik**: Strawberry Hatchlings (R), Strawberry Hatchlings ×2 |
-| 21:26 | **KOT894225**: Ballet Swan, Ginger Cat (F) | **agato4kaLove**: Fly-A-Pet Potion, Shetland Pony Light Brown (R) |
-| 21:26 | **creating_04**: Copycat | **ibitehm**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 21:26 | **luvs4briix**: Rainbow Maker, Strawberry Tortle (NFR), Strawberry Tortle (NR), Strawberry Hatchlings (N) | **Ava_wave3**: Strawberry Tortle (MFR) |
-| 21:26 | **Kipperlekangaroo**: Strawberry Shortcake Bat Dragon (FR) | **nnoseras**: Cabbit (FR) |
-| 21:26 | **fiz_meh**: Snowy Cookie ×4 | **praisezurxx**: Ride-A-Pet Potion ×2 |
-| 21:26 | **f1_xx1**: Mini Pig (FR), Pink Cat (R) | **ijffjgi**: Cabbit (FR), Crocodile (FR), Ride-A-Pet Potion ×2 |
-| 21:26 | **gimanhii**: Cabbit (FR), Ride-A-Pet Potion | **nnoseras**: Border Collie (NFR) |
-| 21:26 | **heart4paris125**: Candicorn (R), Copycat | **Sonic4567902**: Sushi Penguin (MFR) |
-| 21:26 | **gemst8ne**: Golden Bone, Orca | **carrotina1234**: Cat Plush |
-| 21:26 | **w1inte3r**: Lion (R), Kangaroo (FR), Ride-A-Pet Potion | **DavlatkisK**: Cow (FR) |
-| 21:26 | **sweetlyscar**: Sneak Weasel (N), Sea Turtle, Glyptodon Ducky (N), Mexican Wolf (N), Poodle (N), Retired Egg ×2, Admin Abuse Egg ×2 | **Zhenna20211**: Cattuccino (N) |
-| 21:26 | **hhhauntedddd**: Zombie Wolf (M), Ghost Dog (MFR), Copycat | **ratikasinghal5**: Cabbit (FR) |
-| 21:26 | **Kai_BR3TT**: Mini Pig (FR) ×2, Arctic Reindeer (FR), Goose (FR), Alpaca (R), Cabbit (R), Peppermint Penguin (FR), Crocodile (R) | **Furryinreallaif**: Parrot (NFR) |
+| 21:30 | **t1mskyy**: Lion | **JaiStoleMyTacos**: Lebkuchilla ×13 |
+| 21:30 | **2125Cel**: Tiny Wings | **Real_Itzxbunnyx**: Ranger Beaver (MR), Ride-A-Pet Potion |
+| 21:30 | **Ava1_1yo**: Black Macaque (MR) | **Wainolaa**: Tiny Wings |
+| 21:30 | **tdhdhshjeh**: Bat Wings, Music Box Hat, Flower Wings, Clam Wings, Ferris Wheel Hat, Ruff, Midnight Wings, Sakura Wings, Watery Wings, Halloween White Skull Hat, Fishbone Badge, Glamicorn Purse Pet, Llamalush Purse Pet, Balloon Dog, Picnic Basket, Puppeteer Hand, Mule Baskets, Eaten Donut | **Locklin24**: Phantom Dragon |
+| 21:30 | **unilums**: Ride-A-Pet Potion | **Alexnaza82**: Blue Boohoo Mega Neon Paint |
+| 21:30 | **angelbunis**: Black Macaque (M) | **Herbert_Hoo**: Strawberry Hatchlings, Skelicorn (N), Butter Knife |
+| 21:30 | **hatkidok**: Moose Calf | **NaLuJoa2**: Kiwi Kiwi (NFR) |
+| 21:30 | **MegalozavrWarface**: Scarebear (MFR) | **0mzxii**: Fairy Bat Dragon (FR) |
+| 21:30 | **Iluvcatstheyarekool**: Turtle (FR) ×2, Arctic Fox (FR) | **salman_SAD123**: Dalmatian (FR) |
+| 21:30 | **EatTheKitsunes**: Bready Necklace, Alien Eyes Hat, Star Sunglasses | **Deamh_1**: Pink Cat Ear Headphones, Butter Knife |
+| 21:30 | **aooyliua_bebeha**: Albino Monkey (FR), Ride-A-Pet Potion, Pain au Chat, Cattuccino | **DavlatkisK**: Kangaroo (FR) |
+| 21:30 | **adoptmetrades2626**: Sugar Glider (MFR), Chef Gorilla (MR) | **suwuteh**: Alpaca (NFR) ×3 |
+| 21:30 | **XSofty_Bear24X**: Hare (R), Lion Cub (R) | **samy_mommy**: Caterpillar (R) |
+| 21:30 | **0mg187**: Tuxedo Cat (MFR) ×2, Maine Coon (MFR) | **ShxlyyXR**: Chocolate Dutch Guinea Pig (MFR) |
+| 21:30 | **AwhxJolin**: Giant Panda (MFR), Rainbow Maker | **Etherpixie4321**: Bat Dragon (NFR), Mini Pig (MFR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
