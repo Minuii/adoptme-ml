@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 11:56 UTC by the scrape workflow._
+_Updated 2026-12-20 12:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 11:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 78,673 | 2026-12-20T11:55 |
-| elve | 40 | 88,665 | 2026-12-20T11:55 |
+| amvgg | 40 | 78,848 | 2026-12-20T12:01 |
+| elve | 40 | 88,725 | 2026-12-20T12:01 |
 
-## AMVGG completed trades: 193,671 total
+## AMVGG completed trades: 193,694 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 2,369 |
+| 2026-12-20 | 2,392 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 11:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:55 | **MakaylaReed07**: Reindeer Dragon ×18 | **wertyasd123erty523t**: Pet Handler Pro Certificate |
-| 11:55 | **itz_bayotnatnat2**: Cryptid (FR), Fly-A-Pet Potion | **activexchxrli**: Strawberry Shortcake Bat Dragon (FR) ×2, Flamingo (FR) |
-| 11:55 | **Zeyndhan**: Candicorn, Ride-A-Pet Potion | **Katya_1922**: Moonbeam Peacock, Cupid Dragon (FR) |
-| 11:55 | **Nastikstanos_2018**: Tortoiseshell Guinea Pig (R) | **missagrostis**: Frostbite Cub (MR) |
-| 11:55 | **ItzAina_JPN**: Snowy Cookie ×2, Snowy Walrus, Starfish, Thunderfisher, Snowy Bear ×2 | **ryulhours**: Gemstone Egg ×2 |
-| 11:55 | **NotSweatyOnion**: Strawberry Shortcake Bat Dragon (FR) | **forto04111**: Turtle (R), Fly-A-Pet Potion ×9 |
-| 11:55 | **krytoutwix**: Ezo Flying Squirrel, Mrs. Whiskerpips, Oakee Knight, Onza, Persian Cat, Spider Crab, Sabertooth, Scarecrow Cat, Scarlet Butterfly | **Flo_tine**: Ride-A-Pet Potion |
-| 11:55 | **zznlix127**: Forest Sprite (N) | **super_dishik**: Crystal Egg, Retired Egg |
-| 11:55 | **CAXAPOKmrgx**: Fly-A-Pet Potion ×2 | **ars123_ste1p56**: Polar Bear (R) |
-| 11:55 | **0NekimNick0**: Fly-A-Pet Potion ×2 | **Willis20237**: Jester Dragon |
-| 11:55 | **Silverjamminni**: Cow (NFR), Cabbit (R), Cow (FR) ×2, Peppermint Penguin (FR), Siamese Cat (FR), Elephant (FR), Crocodile (NFR), Strawberry Shortcake Bat Dragon (FR) ×2, Frost Dragon (FR) | **Thebossoflaughter**: Goose (NFR), Candyfloss Chick (NFR), Mini Pig (R) ×2, Goose, Cabbit (FR) ×2, Alpaca (R) ×3, Alpaca, Hot Doggo (FR), Cabbit |
-| 11:55 | **Niruch_Bearly**: Turtle (FR) | **mainaccis_qwacbejct**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×9 |
-| 11:55 | **Great_Peachy**: Cow (FR) ×2, Turtle (FR) ×3, Elephant (FR) ×3, Fly-A-Pet Potion | **xKashaf**: Owl (FR) |
-| 11:55 | **Pearlxmaya**: Brown Bear (MFR), Leopard Cat (MFR) | **12kTrauma**: Hare (MFR) |
-| 11:55 | **Renn112218**: Pupcicle ×2 | **himary626**: Snow Globe Box ×11 |
+| 12:01 | **Ninimari89**: Cupid Dragon (R) | **wexp0t**: Ride-A-Pet Potion, Latte Kitsune, Fly-A-Pet Potion ×2, Moon Rabbit |
+| 12:01 | **Ira_20086**: Ride-A-Pet Potion | **Sunfl0werBee17**: Crystal Egg ×18 |
+| 12:01 | **peachmango_41**: Ballet Swan (R) | **juda0I**: Alley Cat (R) |
+| 12:01 | **Amirazaman91**: African Wild Dog (FR) | **LilPeepsOneTrueLove**: Turtle (NFR) ×2, Munchkin Cat (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Dodo (MFR) |
+| 12:01 | **PozziBroihs**: Cabbit (R) | **Panda_FoxFox**: Kangaroo (FR) ×2 |
+| 12:01 | **NotSweatyOnion**: Turtle (R), Pain au Chat ×3 | **fishymiss_y**: Candicorn, Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×2 |
+| 12:01 | **VannilleyyLamb**: Strawberry Shortcake Ducky (N) | **MapleLull**: Ride-A-Pet Potion |
+| 12:01 | **VannilleyyLamb**: Skelicorn (MR) | **Xlquirva**: Ride-A-Pet Potion ×3 |
+| 12:01 | **Super_beliy**: Snowy Bear (M) | **ILOVE_ELINA5**: Ride-A-Pet Potion |
+| 12:01 | **Japvaxx**: Goth Shoes | **Cutelikespupcakes**: Pet Handler Pro Certificate ×2 |
+| 12:01 | **PrincessA1496**: Fly-A-Pet Potion ×2 | **malakgamers2**: Spring Bunny Hood |
+| 12:01 | **SavageLegendUwU**: Cabbit (MFR), Goose (MFR), Rainbow Maker, Rain Cloud Hat ×2, Tiny Wings, Pancake Stack | **ChallengeTO_5k**: Bat Dragon (FR) |
+| 12:01 | **PixiePawsTrade**: Dragonfruit Fox ×5 | **ToXiC_milkUwU**: Dragonfruit Fox (N) |
+| 12:01 | **ChallengeTO_5k**: Desert Egg, Mythic Egg, Japan Egg, Moon Egg, Endangered Egg, Aztec Egg ×2, Alicorn | **al_isa122**: Spring Bunny Feet |
+| 12:01 | **rainthatxx**: Evil Unicorn (R), Turtle (NFR) | **PozziBroihs**: Strawberry Hatchlings (MFR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
