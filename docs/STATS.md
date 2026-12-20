@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 07:26 UTC by the scrape workflow._
+_Updated 2026-12-20 07:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 07:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 68,943 | 2026-12-20T07:25 |
-| elve | 40 | 78,157 | 2026-12-20T07:25 |
+| amvgg | 40 | 69,131 | 2026-12-20T07:30 |
+| elve | 40 | 78,174 | 2026-12-20T07:31 |
 
-## AMVGG completed trades: 192,681 total
+## AMVGG completed trades: 192,712 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 1,379 |
+| 2026-12-20 | 1,410 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 07:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:26 | **addmymain_onprofile**: Fly-A-Pet Potion | **capybar536**: Haetyphoon |
-| 07:26 | **namcymacdonie**: Propeller Hat, Respectful Mustache, Unfortunate Eyelashes | **yuujchaan**: Fly-A-Pet Potion ×2 |
-| 07:26 | **sww_tea**: Turtle (FR) ×2, Sugar Glider (FR), Pig, Elephant (R), Flamingo (FR), Glormy Hound (NR), Spring Bunny Hood, Copycat | **Slimeswaztaken44**: Crow (FR) |
-| 07:26 | **winnie_pandi**: Milk Choccybunny (M) ×4 | **roblox_user_4753536563**: Fly-A-Pet Potion |
-| 07:26 | **NURSAUKZ**: Fairy Bat Dragon (FR), Candicorn (FR), Fly-A-Pet Potion | **AutoHasRisen**: Goose (FR) |
-| 07:26 | **sjskbdbsnsks**: Candy Hare | **limonkaliker**: Ride-A-Pet Potion ×2 |
-| 07:26 | **millionmoloko**: Kangaroo (FR), Fly-A-Pet Potion | **itsfan_art**: Candyfloss Chick (FR) |
-| 07:26 | **katya_dura781**: Elephant (R) | **GabrielHeYuxuan769**: Lebkuchilla ×15 |
-| 07:26 | **agyhxttrxp3**: Velocirooster ×6, Velocirooster (R) | **TungTungTun_Sahur111**: Shark Puppy |
-| 07:26 | **Pinkmalinky123**: Albino Monkey (NFR) | **tokiplayz_omila**: Flaming Fox (N), Cerberus (NFR), Puffer Fish (N), White Sand Dollar (N), Rhino (NFR), Hippogriff (NFR), Bunny Swirl (N) ×2, Cheetah (N) |
-| 07:26 | **Iluvcatstheyarekool**: Goose (FR) ×2, Goose (R), Turtle (FR), Tilcayo | **avtarwater**: Parrot (FR) |
-| 07:26 | **KUTU_KET06**: Ballet Swan | **jus4trading**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 07:26 | **CheetahZapz**: Lammergeier (MFR), Lebkuchilla | **XMARSS557**: Ermine (MFR) |
-| 07:26 | **idktobehonestkj**: Chihuahua ×6 | **ALINA_NASTA123**: Ride-A-Pet Potion |
-| 07:26 | **ultraviolenelanagirl**: Flaming Fox (MFR), Swan (MFR) | **Xavit_860**: Happy Clam (MFR) |
+| 07:30 | **girlyhaul**: Strawberry Hatchlings | **Jacob789977**: Lion Cub |
+| 07:30 | **alsushkss**: Fly-A-Pet Potion | **utyryuto**: Pet Handler Pro Certificate |
+| 07:30 | **awwaay1**: Fairy Bat Dragon (FR), Kangaroo (FR), Zombie Wolf (MR), Shark Puppy (R), Caterpillar, Pancake Stack, Fly-A-Pet Potion | **90smalikk**: Cryptid (FR) |
+| 07:30 | **xtrwln**: Ghostly Cat (M), Snowshoe Hare (M), Hippo (N), Therapy Dog (N), Toy Poodle (N) | **PotentialHeartAttack**: Strawberry Hatchlings (FR) |
+| 07:30 | **notashleyagreste**: Fly-A-Pet Potion, Squid, Crystal Egg | **vincecarlthe1**: Spring Bunny Nose |
+| 07:30 | **Aggr0berlin**: 2022 Uplift Butterfly, 2026 Birthday Butterfly (M), Abyssinian Cat (N) | **notashleyagreste**: Gilded Snake |
+| 07:30 | **gabsotuff**: Lebkuchilla | **vvvvvveli**: Respectful Mustache |
+| 07:30 | **iiiPinkyBlossomx**: Crystal Egg ×18 | **William_17735**: Ride-A-Pet Potion |
+| 07:30 | **Sunfl0werBee17**: Crystal Egg ×18 | **William_17735**: Ride-A-Pet Potion |
+| 07:30 | **iTzJoshua30**: Red Dutch Guinea Pig, Frostbite Cub (N) | **gusandsooky**: Copycat |
+| 07:30 | **LIAXMLV**: Lavender Dragon | **piggyking1234567sis**: Lebkuchilla ×2 |
+| 07:30 | **juan66670**: Polar Bear (N) | **Ate_rheyaltaccount**: Pig (FR) |
+| 07:30 | **imcool123pro**: Shark Puppy (R) | **v6mpireeee**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion, Mighty Haetyphoon Animated Sticker |
+| 07:30 | **iluvkats707**: Unicorn (FR), Unicorn ×3, Royal Fairytale Egg ×2 | **Thebrightsideof_life**: Unicorn (NFR) |
+| 07:30 | **neverxl1**: Turtle (FR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **vincecarlthe1**: Cow (FR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
