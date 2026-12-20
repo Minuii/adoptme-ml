@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 23:01 UTC by the scrape workflow._
+_Updated 2026-12-20 23:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 23:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 103,211 | 2026-12-20T23:00 |
-| elve | 40 | 115,341 | 2026-12-20T23:01 |
+| amvgg | 40 | 103,577 | 2026-12-20T23:11 |
+| elve | 40 | 115,932 | 2026-12-20T23:10 |
 
-## AMVGG completed trades: 197,416 total
+## AMVGG completed trades: 197,430 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 6,114 |
+| 2026-12-20 | 6,128 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 23:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:06 | **Will0w_LIGHT2021**: Crow (FR), 2022 Birthday Party Hat, Alpaca (R), Burger Bear (NR) | **elchris2008**: Nessie (MFR), Kangaroo (MFR), Lion (R), Copycat (NFR), Copycat (NR) |
+| 23:06 | **C0xrbin**: Frost Dragon (FR) ×2, Ride-A-Pet Potion ×7, Fly-A-Pet Potion | **TherealKongewow**: Rainbow Maker ×3, Parrot (FR) ×2 |
+| 23:06 | **aumanpu**: Strawberry Hatchlings | **Bell_09199**: Ride-A-Pet Potion ×8 |
+| 23:06 | **deafjaideyyy**: Frost Dragon (FR), Flamingo (M), Kangaroo (FR) | **smartes1230**: Dalmatian (MFR) |
+| 23:06 | **Amvggtr4d3s**: Peppermint Penguin (R) | **fwthaclout**: Angel Wings |
+| 23:06 | **eimrk55**: Purrowl ×8, Purrowl (N) ×3 | **staranglehope3**: Ride-A-Pet Potion ×2 |
+| 23:06 | **avervuu**: Turtle (FR), Brown Bear (R), Polar Bear (R), Fly-A-Pet Potion | **Miusa64**: Diamond Butterfly |
+| 23:06 | **M1cahsWRLD**: Border Collie (R), Pig (R) | **donnotinteract**: Arctic Fox (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 23:06 | **24kgxbw**: Snowy Bear ×2, Throwback Egg | **wjsjdgbdjdjf**: Snowy Walrus |
+| 23:06 | **24kgxbw**: Snowy Bear ×3 | **wjsjdgbdjdjf**: Snowy Walrus |
+| 23:06 | **Sxvmss**: Crow (FR) | **MasterForeL**: Goose, Chocolate Chip Bat Dragon (FR), Munchkin Cat (FR), Siamese Cat (R), Cow (R), Ice Cream Cone Hat |
+| 23:06 | **jaceisdabest1012**: Munchkin Cat (MFR), Dango Penguins (MFR), Unicorn Horn, Owlbear (NFR) | **Cursed_FraXen**: Strawberry Hatchlings (MFR) |
+| 23:06 | **kiranasablitaxx**: Strawberry Shortcake Bat Dragon (FR), Strawberry Shortcake Bat Dragon, Turtle (FR) | **Kety222222222**: Cryptid (FR), Strawberry Hatchlings (R) |
+| 23:06 | **GamingLuresa**: Snowy Fox | **2ktay_3637**: Teddy Bear Friend (M) |
 | 23:01 | **Zhenna20211**: Dragonfly, Mochi Meow, Skelicorn ×4, Reindeer Dragon, Rosy Maple Moth | **rebootpablo**: Ride-A-Pet Potion |
-| 23:01 | **biyafleurxadm**: Crystal Egg ×18 | **rebootpablo**: Ride-A-Pet Potion |
-| 23:01 | **cutetel350**: Crystal Egg ×18 | **rebootpablo**: Ride-A-Pet Potion |
-| 23:01 | **lxIEllaBellaIxl**: Fly-A-Pet Potion, Pet Handler Pro Certificate | **viktoriapotrivay**: Alley Cat |
-| 23:01 | **redlandrover110**: Black Panther | **SantaniyxRBLX**: Ride-A-Pet Potion |
-| 23:01 | **22kvibexs**: Fly-A-Pet Potion | **jaja1234opp3**: Ice Cream Hermit Crab |
-| 23:01 | **jestembob6**: Mrs. Whiskerpips (N) ×2, Bat ×2, Abyssinian Cat ×2, Red Panda ×3 | **Adoptme2286700**: Ride-A-Pet Potion |
-| 23:01 | **mk1qez**: Aussie Egg ×3 | **Icnobbadisalt**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion |
-| 23:01 | **deadpo0l293**: Fly-A-Pet Potion | **N1ghtz_stxrr**: Ride-A-Pet Potion, Cotton Candy Hat |
-| 23:01 | **DigitoFanYTt**: Mermicorn (FR) | **joakhidk129**: Munchkin Cat (NR) |
-| 23:01 | **qwo0wer1**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion | **libertad1103**: Caterpillar (R), Chocolate Dutch Guinea Pig (MFR) |
-| 23:01 | **myAccountKLASSHO_MHE**: Clownfish (M) | **llova_xx1**: Emberlight (R), Fly-A-Pet Potion, Dango Penguins, Ginger Cat (M) |
-| 23:01 | **reajeamg**: Snow Globe Box ×18 | **amvggbunni_won**: Ride-A-Pet Potion |
-| 23:01 | **WHOISY4NAA**: Spring Bunny Hood, Ride-A-Pet Potion | **vasobobo56**: Fallow Deer |
-| 23:01 | **J43R0M3**: Alpaca (R), Mini Pig (R), Goose (R), Fly-A-Pet Potion | **olcia_4444**: Alpaca (NFR), Spring Bunny Hood ×2 |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
