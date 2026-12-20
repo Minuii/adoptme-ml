@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 04:56 UTC by the scrape workflow._
+_Updated 2026-12-20 05:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 04:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 63,797 | 2026-12-20T04:55 |
-| elve | 40 | 72,321 | 2026-12-20T04:55 |
+| amvgg | 40 | 63,950 | 2026-12-20T05:01 |
+| elve | 40 | 72,381 | 2026-12-20T05:01 |
 
-## AMVGG completed trades: 192,232 total
+## AMVGG completed trades: 192,236 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 930 |
+| 2026-12-20 | 934 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,6 +39,10 @@ _Updated 2026-12-20 04:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:01 | **lordvoldemcrt**: Ride-A-Pet Potion, Lebkuchilla | **teryyyrttgfy**: Pretty Pony |
+| 05:01 | **Star_Lord010**: Candicorn (MFR), Unicorn Horn | **illegalfartss**: Balloon Unicorn (FR) |
+| 05:01 | **Ate_rheyaltaccount**: Castle Hermit Crab (MFR) | **c_ischeese**: Frostbite Bear (FR) |
+| 05:01 | **RobloxIsLif3z**: Glyptodon ×3, Bat ×2, Robin, Pom Pom Lemming, Snowshoe Hare, Teddy Bear Friend | **adoptmeproplayer89**: Ride-A-Pet Potion |
 | 04:55 | **shevqn**: Arctic Fox | **c_ischeese**: Frostbite Bear (FR) |
 | 04:55 | **0BV1J3NN1E**: Kangaroo (FR), Sweetheart Rat (N) | **TwelpREAL**: German Shepherd (MFR) |
 | 04:55 | **limohq**: Harp Seal (MFR) ×2 | **kaylamicmi**: Mini Pig (FR), Ride-A-Pet Potion |
@@ -50,10 +54,6 @@ _Updated 2026-12-20 04:56 UTC by the scrape workflow._
 | 04:55 | **AizenLuq**: Ride-A-Pet Potion | **Sunfl0werBee17**: Crystal Egg ×18 |
 | 04:55 | **dagam78**: Cow (FR) | **Xxsunflower_watherxX**: Fly-A-Pet Potion ×18 |
 | 04:55 | **YANAEVA4014**: Arctic Fox | **mylifeisgood_123453**: Strawberry Hatchlings (FR) |
-| 04:51 | **tkmbfr**: Goose (FR), Candicorn | **gogeta_66664**: Orchid Butterfly (FR) |
-| 04:51 | **Vel3vet_yes**: Groundhog | **Yumi_Rose8**: Fly-A-Pet Potion ×2 |
-| 04:51 | **iggy19375**: Alien Eyes Hat, Chocolate Chip Bat Dragon Backpack, Bready Necklace ×2 | **Elmasinsano_392**: Goth Shoes |
-| 04:51 | **Remolacha_ypollo**: Pink Cat (FR), Indian Flying Fox (MFR) | **alluresion**: Unicorn (MFR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
