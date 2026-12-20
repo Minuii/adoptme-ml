@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 21:55 UTC by the scrape workflow._
+_Updated 2026-12-20 22:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 21:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 100,793 | 2026-12-20T21:55 |
-| elve | 40 | 112,927 | 2026-12-20T21:55 |
+| amvgg | 40 | 100,986 | 2026-12-20T22:00 |
+| elve | 40 | 112,983 | 2026-12-20T22:01 |
 
-## AMVGG completed trades: 197,150 total
+## AMVGG completed trades: 197,170 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 5,848 |
+| 2026-12-20 | 5,868 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 21:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:55 | **tessatimbits**: Turtle (FR) | **Elmasinsano_392**: Rain Boots, Rain Hat, Unicorn Horn |
-| 21:55 | **Miki_Grovn**: Candicorn (FR) | **piripitiflautica2309**: Kangaroo (R) |
-| 21:55 | **ALT_ACOUNT785**: Goldhorn (R) | **Koshka12345665**: Ride-A-Pet Potion |
-| 21:55 | **donnotinteract**: Pet Handler Pro Certificate | **CelesteGalax679**: Fly-A-Pet Potion |
-| 21:55 | **MakaylaReed07**: Reindeer Dragon ×18 | **1m_0LD8**: Pet Handler Pro Certificate, Cracked Egg |
-| 21:55 | **XxBspGirliiixX**: Gecko Ducky (M) | **aceofmea**: Ranger Beaver |
-| 21:55 | **linkli4**: Cattuccino (N), Snowy Fox, Snowshoe Hare (N), Magma Snail | **XxwellyyyxX**: Haetyphoon |
-| 21:55 | **Kishka_Rosya**: Maine Coon, Unicorn | **cat_cheek158**: Ride-A-Pet Potion |
-| 21:55 | **L1ndoB1ndo**: Bloodhound (N), Halloween White Skeleton Dog, General Sheepdog, Dog (M), Dog (N), Dog | **vespersil**: Pet Handler Pro Certificate |
-| 21:55 | **lukita1077**: Ride-A-Pet Potion | **BOLK_998**: Chihuahua ×4 |
-| 21:55 | **Heart78367**: Cow (FR), Turtle (FR) | **not_farid1**: Dalmatian (FR) |
-| 21:55 | **cuthbertbean**: Cow (FR) ×6, Candicorn (FR) ×2, Turtle (FR), Angel Wings, Candicorn (R) ×2, Unicorn Horn, Golden Lettuce, Ride-A-Pet Potion, Candicorn (F) | **msxnr**: Giraffe (FR) |
-| 21:55 | **Tildurvildurhajkalas**: Cryptid (FR), Cherry-On-Top, Pancake Stack | **lalalalalala388382**: Alpaca (NFR) |
-| 21:55 | **YaobendeshoiZ**: Candicorn (NFR) | **BobaxBesty**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 21:55 | **XSparkle_cloud**: Cow (FR) | **Naja_0055**: Arctic Fox (FR), Turtle (FR) |
+| 22:00 | **apartapathy**: Dalmatian (R), Chocolate Dutch Guinea Pig | **Lenny_Isales777**: Dalmatian |
+| 22:00 | **AwhxJolin**: African Wild Dog (MFR) | **hellokittyfween**: Frost Dragon (NFR), Cryptid (MFR), Goth Shoes, Spring Bunny Feet, Lion Cub (MFR), Werewolf (MFR), Thinking Hat, Ride-A-Pet Potion |
+| 22:00 | **bigpetman9**: Border Collie (FR), Pancake Stack ×3, Spring Bunny Nose, Ride-A-Pet Potion ×2, Chocolate Dutch Guinea Pig | **msvqmpire**: Strawberry Hatchlings (NFR) |
+| 22:00 | **bffmade**: Strawberry Shortcake Bat Dragon (NFR), Axolotl (MFR), Jester Dragon (NFR) | **LeenHF02**: Crocodile (MFR) |
+| 22:00 | **UrL0caI_FRE4K**: Harp Seal, Chihuahua | **Choihyun1o**: Highland Cow (N) |
+| 22:00 | **Sofiii275**: Cabbit (FR), Werewolf (FR) | **cvpidx_u**: Goose, Lebkuchilla (N), Fly-A-Pet Potion |
+| 22:00 | **Cwqxlly**: Pink Cat Ear Headphones | **xGracie_1234x**: Chef Hat |
+| 22:00 | **Show_fizz**: Frost Fury (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Ifrbedyingouthere**: Arctic Fox |
+| 22:00 | **AMINO4KA7U**: Border Collie (FR), Chihuahua | **marq6x**: Lion Cub, Christmas Pudding Pup, Hare (R), Chocolate Dutch Guinea Pig ×2 |
+| 22:00 | **flower_Girlloll**: Frost Fury (FR), Frost Fury (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **Rugge_samu**: Kangaroo (FR) |
+| 22:00 | **Weluvpinkuh**: Alley Cat (MFR) | **CaptainMinesweeper**: Unicorn Horn, Spring Bunny Hood, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Kelp Captain (M) |
+| 22:00 | **ll_llllpn**: Lebkuchilla ×8, Ride-A-Pet Potion, Snowshoe Hare ×4 | **AeggyWegy**: Lebkuchilla (N) ×2 |
+| 22:00 | **CyIapso**: Peppermint Penguin (FR), Turtle (FR), Candyfloss Chick, Border Collie (FR), Frost Fury (FR), Spring Bunny Nose | **ophyns**: Evil Unicorn (FR) |
+| 22:00 | **Dima_sosca**: Ranger Beaver (M), Ride-A-Pet Potion ×2, Admin Vision Wings | **ask_xelwixc**: Pig (FR) |
+| 22:00 | **uziizvt**: Blue Dog (R) | **Katya_1922**: Fly-A-Pet Potion ×6 |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
