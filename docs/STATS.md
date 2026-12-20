@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 06:16 UTC by the scrape workflow._
+_Updated 2026-12-20 06:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 06:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 66,516 | 2026-12-20T06:15 |
-| elve | 40 | 75,339 | 2026-12-20T06:16 |
+| amvgg | 40 | 66,821 | 2026-12-20T06:25 |
+| elve | 40 | 75,830 | 2026-12-20T06:25 |
 
-## AMVGG completed trades: 192,454 total
+## AMVGG completed trades: 192,496 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 1,152 |
+| 2026-12-20 | 1,194 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 06:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:15 | **mira112709**: Latte Kitsune | **jus4trading**: Lebkuchilla ×3 |
-| 06:15 | **anikaqnx**: Golden Unicorn (FR), Teddy Bear Friend (N) | **whisskar**: Ride-A-Pet Potion |
-| 06:15 | **iitzjosi**: Cabbit (FR), Ride-A-Pet Potion ×17 | **nikito4ka567a**: Dalmatian (FR) |
-| 06:15 | **santu_xdnt**: Cabbit (FR), Arctic Fox (FR) | **sweetestx_v**: Mini Pig (FR) |
-| 06:15 | **s_coki**: Kangaroo (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Dango Penguins, Robo Dog (NFR) | **Ksenka866**: Candicorn (FR), Pig (FR) |
-| 06:15 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **amvggbunni_won**: Ride-A-Pet Potion |
-| 06:15 | **pecrylover123**: Strawberry Tortle (N) | **1qwerty6709**: Chocolate Dutch Guinea Pig (MFR), Matcha Cat (NR) |
-| 06:15 | **RobloxIsLif3z**: Gemstone Egg ×2, Zodiac Minion Chick | **itzlvandes**: Ride-A-Pet Potion |
-| 06:15 | **CupCake_MissCookie**: Reindeer Dragon, Guardian Lion, Snowy Bear | **xLesxox**: Amethyst Skies Mega Neon Paint |
-| 06:15 | **DreamybunnyPlaysSnea**: Reindeer Dragon ×12 | **12214wrf**: Ride-A-Pet Potion |
-| 06:15 | **mxruth01**: Turtle (R) | **Wea4ka3**: Fly-A-Pet Potion ×7, Pet Handler Pro Certificate, Ride-A-Pet Potion ×10 |
-| 06:15 | **vSinscvvxum**: Munchkin Cat (NFR), Fly-A-Pet Potion | **Sugarfly502**: Unicorn Horn, Water Rabbit (M) |
-| 06:15 | **CantLoginaa**: Siamese Cat, Munchkin Cat | **4cosha**: Sugar Glider (FR) |
-| 06:15 | **JAJAJA28226**: Crocodile (R), Unicorn Backpack, Fly-A-Pet Potion, Ride-A-Pet Potion | **4cosha**: Unicorn Horn |
-| 06:15 | **Colossious**: Strawberry Hatchlings | **pecrylover123**: Dragonfruit Fox ×8 |
+| 06:25 | **ekitten9934**: Goose (FR), Shark Puppy (FR), Brown Bear (R), Ride-A-Pet Potion | **Dogcat9_998**: Sugar Glider (R), Mermicorn |
+| 06:25 | **chris_0z**: Kangaroo (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×13 | **nikito4ka567a**: Cabbit (FR) |
+| 06:25 | **userulikk**: Sheeeeep (NR) | **Chuchubook19**: Goldhorn (R), Goldhorn ×2, Dodo (R), Dodo ×2, Lavender Dragon ×2, Diamond King Penguin (R), Diamond Ladybug (NR), Queen Bee, Queen Bee (FR), Phoenix (F), Phoenix (R) ×2 |
+| 06:25 | **ghoul1000_7uwu**: Snow Globe Box ×18 | **J0L3NDA**: Candy Cane Mega Neon Paint |
+| 06:25 | **OsoMaloso3478**: Sea Angel (M), Ghost Chick (M) | **chloe_dacatXD**: Skelicorn (MFR) |
+| 06:25 | **uriK_0627**: Little Lamb (M), Sunrise Duckling, Choco Penguin (N) | **Klim_mons**: Pet Handler Pro Certificate |
+| 06:25 | **Carter_Hero1992**: Goose (R), Munchkin Cat (MFR), Unicorn Horn | **Gwnvbeck**: Giant Panda (FR) |
+| 06:21 | **Zhafir20200**: Lebkuchilla | **xLesxox**: Reindeer Dragon ×9 |
+| 06:21 | **undetected_shade**: Villain Gibbon ×3 | **jus4trading**: Ride-A-Pet Potion |
+| 06:21 | **IsaBolachinha_Fofa**: Alley Cat (MFR) | **cherryyz2008**: Border Collie (NFR) |
+| 06:21 | **undetected_shade**: Halloween Golden Mummy Cat ×3 | **jus4trading**: Ride-A-Pet Potion |
+| 06:21 | **anrulesz**: Fly-A-Pet Potion | **imcool123pro**: Ride-A-Pet Potion ×2 |
+| 06:21 | **Wsterby**: Snowy Bear (N), Snowy Walrus ×2, Blue Whale, Sea Turtle | **Izzababi**: Gemstone Egg |
+| 06:21 | **IsanKun0906**: Lebkuchilla | **loiol1004**: Ride-A-Pet Potion |
+| 06:21 | **anrulesz**: Ride-A-Pet Potion | **RMargorita**: Husky |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
