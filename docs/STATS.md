@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 10:26 UTC by the scrape workflow._
+_Updated 2026-12-20 10:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 10:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 75,370 | 2026-12-20T10:25 |
-| elve | 40 | 85,128 | 2026-12-20T10:25 |
+| amvgg | 40 | 75,546 | 2026-12-20T10:30 |
+| elve | 40 | 85,144 | 2026-12-20T10:30 |
 
-## AMVGG completed trades: 193,284 total
+## AMVGG completed trades: 193,305 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 1,982 |
+| 2026-12-20 | 2,003 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 10:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:21 | **Skeleton27021**: Cryptid (FR) | **paradiseismillie**: Strawberry Shortcake Bat Dragon (NFR) |
-| 10:21 | **elvebreddUser1**: Munchkin Cat (N), Strawberry Hatchlings (R) | **BaconhereXOX**: Strawberry Shortcake Bat Dragon (R) |
-| 10:21 | **xyudrocher666**: Pelican (R), Pelican | **i_lovecatlovecat**: Turtle (FR) ×2 |
-| 10:21 | **zZhe7venly**: Frost Dragon (NFR), Arctic Dusk Dragon (NFR), Unicorn (NFR), Unicorn (N) ×2 | **i_lovecatlovecat**: Owl (NFR) |
-| 10:21 | **nidakaw123**: Kangaroo (FR), Tiny Wings | **ariitzuu**: Jekyll Hydra (FR), Ride-A-Pet Potion ×4 |
-| 10:21 | **krytoutwix**: Kirin (NR), Harp Seal, Hermit Crab, Walrus (N), Garden Snake (N), Sheepdog Ducky (N), Dotted Eggy | **COCN_XNY**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 10:21 | **PugpunterZev**: Rain Cloud Hat, Pupcake (MFR) | **BellaxDerp**: Ram (MR) |
-| 10:21 | **00_cxy**: Reindeer Dragon ×11 | **likcy600**: Ride-A-Pet Potion |
-| 10:21 | **addmysecondaccount**: Alpaca, Sugar Glider (FR) | **Bruniepie**: Rainbow Maker |
-| 10:21 | **katya_dura781**: Jellyfish | **eri_pfr**: Lebkuchilla ×9 |
-| 10:21 | **Min_gu2011**: Arctic Fox (R) | **NURSAUKZ**: Fly-A-Pet Potion ×5 |
-| 10:21 | **luvyerh**: Turtle (FR) | **w1inte3r**: Pig (FR) ×2, Ride-A-Pet Potion ×3 |
-| 10:21 | **Httpslovels**: Arctic Fox (R) | **MAKAKA_CACKE**: Mummy Spider (MFR), Stygian Owl (MFR), Capricorn (FR), Three Blind Mice (NFR), Snow Owl (FR), Catte (R), Zodiac Minion Chick (FR), Huntsman Robin (FR), Bee (R), Bat (N), Ginger Cat (N), Little Lamb (N), Gemstone Egg, Diamond Egg, Golden Egg |
-| 10:21 | **aiiquicid**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate ×2, Arctic Fox, Hammerhead Shark (MR) | **xulqupi**: Flamingo (R) |
-| 10:21 | **WhinyBuny**: Parrot (FR), Evil Unicorn (R), Toaster Hat, Ride-A-Pet Potion | **aestumi**: Frost Dragon (FR) |
+| 10:30 | **Auds191102**: Llama (MFR) | **Elina54226**: Lavender Dragon (MFR) |
+| 10:30 | **girlfails**: Matcha Cat (MFR) | **Elina54226**: Field Mouse (MFR) |
+| 10:30 | **AlexaAndMia2023**: Jeff's Nametag | **DirectorRobby**: Invisible Wings |
+| 10:30 | **Elina54226**: Flaming Fox (MFR), Kangaroo (FR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **IsraaxD007**: Ballet Swan (MFR) |
+| 10:30 | **kh6rin**: Propeller Hat | **laura_minmi**: Spring Bunny Nose |
+| 10:30 | **qakpnj**: Arctic Reindeer (FR) | **mrBakum1**: Sugar Glider (R), Royal Mistletroll, Matcha Cat (FR), Ride-A-Pet Potion ×2, Chicken (FR) |
+| 10:30 | **astrvns**: Capybara (MFR), Gecko (MR), Golden Hamster (MFR) | **Elina54226**: Werewolf (NFR) |
+| 10:30 | **adoptmel781**: Teddy Bear Friend (M) | **Demjoiko7654**: Ride-A-Pet Potion |
+| 10:30 | **Demjoiko7654**: Ride-A-Pet Potion ×3 | **mascshizuku**: Lebkuchilla ×3 |
+| 10:30 | **HOUDINI6041**: Rainbow Trout (M), Forest Sprite (M), Ant (M) | **KOTNK_20333**: Fly-A-Pet Potion |
+| 10:30 | **obvmelwi**: Kangaroo (R), Crocodile (FR), Burger Boots | **Eyekon4life_meganxo**: Gaelic Fae (MFR) |
+| 10:30 | **flwuent**: Green Butterfly | **userulikk**: Goldhorn |
+| 10:30 | **iwasbornin13000**: Pupcicle (N), Ride-A-Pet Potion | **kh6rin**: Spring Bunny Nose |
+| 10:30 | **Zulia_ii**: Arctic Reindeer (FR), Goose (FR), Ride-A-Pet Potion, Goth Shoes | **dirppyunicorn**: Haetae (FR) |
+| 10:30 | **Lasagnalover391**: Fly-A-Pet Potion | **lopikop59**: Black Springer Spaniel, Brown Springer Spaniel, Bauble Buddies |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
