@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 09:01 UTC by the scrape workflow._
+_Updated 2026-12-20 09:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 09:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 72,309 | 2026-12-20T09:01 |
-| elve | 40 | 81,446 | 2026-12-20T09:01 |
+| amvgg | 40 | 72,650 | 2026-12-20T09:11 |
+| elve | 40 | 81,962 | 2026-12-20T09:10 |
 
-## AMVGG completed trades: 193,026 total
+## AMVGG completed trades: 193,062 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 1,724 |
+| 2026-12-20 | 1,760 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 09:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:01 | **zxl0106**: Ride-A-Pet Potion ×3 | **tomateamelie**: Gemstone Egg ×7 |
-| 09:01 | **tradieree**: Fairy Bat Dragon (FR) ×2 | **xqde1xalt3**: Arctic Reindeer (FR) |
-| 09:01 | **laylaxox6789**: Cow (FR), Candicorn (R), Shark Puppy (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6 | **NomZixxx**: Cow (NR) |
-| 09:01 | **Amvvgg1day**: Fly-A-Pet Potion ×2 | **adoptrade12**: Yeti ×5 |
-| 09:01 | **itxannaa**: Rabbit Helicopter | **ibitehm**: Ride-A-Pet Potion |
-| 09:01 | **DOLORS18**: Ride-A-Pet Potion ×2, Mighty Haetyphoon Animated Sticker, Hippogriff | **FAK_KRASA**: Robo Dog (NR) |
-| 09:01 | **AesthetxcPeach**: Siamese Cat (R), Butter Knife, Pupcicle, Indian Leopard (N) | **Aversa2012**: Rain Cloud Hat, Ice Cream Cone Hat, Spring Bunny Hood |
-| 09:01 | **Kerim2010game**: Fly-A-Pet Potion | **cowlol898**: Harp Seal (R) |
-| 09:01 | **Sofia653842**: Ride-A-Pet Potion | **Sunfl0werBee17**: Crystal Egg ×18 |
-| 09:01 | **shy0_X**: Mermicorn (FR), Ballet Swan, Choco Penguin (M), Toaster Hat, Cow (FR) | **rxy3e**: Groundhog (MFR) |
-| 09:01 | **DanilloveKrus**: Gingerbread Friend ×4 | **archi_chozza**: Snow Globe Box ×6 |
-| 09:01 | **rabbits48484**: Sheeeeep (MFR), Spring Bunny Hood | **PRODAZA_STARPETS**: Groundhog (MFR), Super Saru (MFR) |
-| 09:01 | **muniradypa**: Reindeer Dragon ×11 | **BREEXO9**: Ride-A-Pet Potion |
-| 09:01 | **ALT_ACCFORAzra78680**: Pet Handler Pro Certificate ×8, Regal Roller, Gingerbread Mansion, Strawberry Shortcake | **kumasfavv**: Candicorn |
-| 09:01 | **poliuul**: Cow (R), Flamingo (R) | **pesnyaups9**: Mini Pig, Caelum Cervi, Black Macaque |
+| 09:11 | **CoolSomeboy38**: Reindeer Dragon ×18 | **Thejokers_here**: Fly-A-Pet Potion |
+| 09:06 | **omog_228**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Hleb_Malako01**: Matcha Cat |
+| 09:06 | **8qgdiw9**: Black-Footed Ferret (MR) | **l_ewes**: Ride-A-Pet Potion |
+| 09:06 | **mommy_vka123**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 | **vincecarlthe1**: Border Collie |
+| 09:06 | **Halimaxonjik1**: Strawberry Tortle | **chhgjgfsd**: Pig (FR) |
+| 09:06 | **nosdreta**: Hedgehog (FR), Fly-A-Pet Potion | **w0onlll**: Cabbit (FR), Sugar Glider |
+| 09:06 | **krytoutwix**: Golden Plantain, Retired Egg ×5 | **okok6767676716**: Ride-A-Pet Potion |
+| 09:06 | **auliya_indo1**: Candicorn (FR), Candicorn (R), Ride-A-Pet Potion | **DeviousScorpioYT**: Cow (FR) |
+| 09:06 | **vincecarlthe1**: Cow (FR) ×2, Fly-A-Pet Potion ×3 | **WHOISY4NAA**: Turtle (FR) ×3 |
+| 09:06 | **EsyaS13**: Turtle (FR) | **Elrayo7v7**: Lion Cub (NFR) |
+| 09:06 | **Dasha122456777**: Turtle (R), Pig (NFR) | **5689kgf02**: Cabbit (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Kitty Biscuit ×2 |
+| 09:06 | **Weluvpinkuh**: 2022 Birthday Party Horn | **tjnymatcha**: Latte Kitsune (NFR) |
+| 09:06 | **BR0OKBLOODPOP**: Ride-A-Pet Potion ×2 | **itsvaleriaotz**: Ice Wolf (R) |
+| 09:06 | **paradiseismillie**: Cabbit (MFR), Giant Panda (FR), African Wild Dog (FR), Goose (FR), Meerkat (NR) | **xulqupi**: Hedgehog (MFR) |
+| 09:06 | **ammadOwO2**: Cow (FR) ×5, Arctic Fox ×2, Crocodile (FR) ×3, Crocodile (R), Bush Elephant (R) | **Yafue0510**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
