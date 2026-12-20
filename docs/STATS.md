@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 20:31 UTC by the scrape workflow._
+_Updated 2026-12-20 20:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 20:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 97,555 | 2026-12-20T20:30 |
-| elve | 40 | 109,208 | 2026-12-20T20:31 |
+| amvgg | 40 | 97,964 | 2026-12-20T20:41 |
+| elve | 40 | 109,748 | 2026-12-20T20:40 |
 
-## AMVGG completed trades: 196,731 total
+## AMVGG completed trades: 196,790 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 5,429 |
+| 2026-12-20 | 5,488 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 20:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:30 | **kaltainxo**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×4 | **qvrrvi**: Tilcayo |
-| 20:30 | **Gretavorxd**: Gecko, Eggnog Dog, Happy Duckling | **jam0khurt**: Ride-A-Pet Potion |
-| 20:30 | **jmarie813**: S'mores Raccoon | **santaqatita**: Ride-A-Pet Potion |
-| 20:30 | **Vasilisa_srt**: Binturong, Scarecrow Cat | **santaqatita**: Ride-A-Pet Potion |
-| 20:30 | **unilums**: Ride-A-Pet Potion ×8 | **BAREHIK20**: Strawberry Hatchlings (FR) |
-| 20:30 | **Aftonsparvsarec00l**: Balloon Unicorn (FR), Strawberry Hatchlings | **kisauuw**: Dalmatian (R), Cabbit (R), Cow (FR), Elephant (R) |
-| 20:30 | **notshino04**: Toy Monkey | **nallaxqo**: Ride-A-Pet Potion |
-| 20:30 | **desirevic**: Crystal Egg ×12 | **alcaccforjahz12**: Lebkuchilla |
-| 20:30 | **catlolchat**: Strawberry Hatchlings, Fly-A-Pet Potion | **Ellie19_0**: Strawberry Hatchlings (FR) |
-| 20:30 | **unilums**: Ride-A-Pet Potion ×7 | **avryeu**: Strawberry Hatchlings |
-| 20:30 | **PolinaCt25**: Glormy Dolphin (N), Glormy Crab (N), Pain au Chat | **veronica22975246**: Fly-A-Pet Potion |
-| 20:30 | **LOLUwUCO**: Yule Log Dog (NR), Billy Goat (NR) | **lilbugnumber1**: Frostbite Bear |
-| 20:30 | **ayeeeAva**: Jekyll Hydra (NFR) | **Hotdog67572**: Sheeeeep (MFR) |
-| 20:30 | **KaysBack**: Goose (R) | **natalka_angel**: Munchkin Cat (R) ×2, Munchkin Cat, Chocolate Dutch Guinea Pig (N), Fly-A-Pet Potion, Spring Bunny Feet |
-| 20:30 | **stefkazzz**: Cow (FR) ×2, Sugar Glider (R), Turtle (FR), Lion (FR), Fly-A-Pet Potion ×2, Pet Handler Pro Certificate | **0MLBRO**: Crow (FR) |
+| 20:41 | **robocapter123**: Ride-A-Pet Potion ×7 | **BIRTHDAYCAKE_123407**: Cozy Cabin |
+| 20:41 | **Cutelover3579**: Fly-A-Pet Potion ×2, Strawberry Shortcake Bat Dragon (FR), Winged Tiger (FR), Brown Bear (R) | **avervuu**: Dalmatian (FR) |
+| 20:41 | **nazanin_201**: Snowshoe Hare (M), Lebkuchilla (N), Picnic Basket, Snowy Bear (N) | **nataliesmwaaa**: Pupcake (MR) |
+| 20:41 | **tory17190**: Strawberry Shortcake Bat Dragon (FR) | **blake_shortie**: Pink Betta Fish (MR), Therapy Dog (MR), Koi Carp (MR), Chipmunk (MR), Tan Chow-Chow (MFR), Goldfish (MR), Sweetheart Rat (MR) |
+| 20:41 | **AdoptmeProcahka_1**: Ghost Dog, Retired Egg, Aztec Egg | **ShadepyHyper2199043**: Candy Cane Mega Neon Paint |
+| 20:41 | **roblox_user_8741108891**: Alley Cat | **arik_135**: Ride-A-Pet Potion ×2 |
+| 20:41 | **adopt_wheel**: Alpaca (NFR), Ride-A-Pet Potion ×2 | **Gvhggvtyfgfcg**: African Wild Dog (FR) |
+| 20:41 | **char1iexoxx**: Ghost Dog (MFR) | **Heyyygirllypopss**: Snowy Fox (M) |
+| 20:41 | **xlux_latte**: Latte Kitsune (NFR) | **gggcdshgg**: Arctic Fox (FR) |
+| 20:41 | **Menininha_gamer123**: Dalmatian (FR), Alpaca (FR), Peppermint Penguin (R), Fairy Bat Dragon (FR), Christmas Pudding Pup (FR), Aurora Fox (R), Ride-A-Pet Potion | **faizanbhai1**: Parrot (FR) |
+| 20:41 | **stoqnhr**: Flying Cloud | **2illiberal**: Chocolate Dutch Guinea Pig |
+| 20:41 | **tdhdhshjeh**: Crystal Egg ×18 | **Zoewiiiiiii**: Ride-A-Pet Potion |
+| 20:41 | **tjnymatcha**: Cerberus (MFR), Field Mouse (NFR), Business Monkey (MFR), Tiny Wings | **Sunset_M00NF4LL**: Rainbow Maker |
+| 20:41 | **Vasilisa_srt**: Gila Monster, Sea Skeleton Panda, Yellow-Lipped Sea Krait, Hermit Crab, Slug, Frogspawn, Pain au Chat, Therapy Dog, Royal Fairytale Egg | **Lda280**: Ride-A-Pet Potion |
+| 20:41 | **alohaxstephhh**: Badger ×3, Bee, Gumball Caterpillar, Little Lamb, Orca ×3 | **Riderkaaa2206**: Gingerbread Friend (N) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
