@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 04:31 UTC by the scrape workflow._
+_Updated 2026-12-20 04:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 04:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 62,971 | 2026-12-20T04:30 |
-| elve | 40 | 71,088 | 2026-12-20T04:30 |
+| amvgg | 40 | 63,296 | 2026-12-20T04:40 |
+| elve | 40 | 71,639 | 2026-12-20T04:40 |
 
-## AMVGG completed trades: 192,168 total
+## AMVGG completed trades: 192,190 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 866 |
+| 2026-12-20 | 888 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 04:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:30 | **j2v73r**: Harp Seal (N), Ice Cream Hermit Crab, Queen Bee, Pupcicle (N), Chocolate Dutch Guinea Pig, Chick (NR), Crimson Cape (M) | **B0z0s8**: Great Pyrenees (MFR), Ride-A-Pet Potion |
-| 04:30 | **ayuriokouo**: Cow (FR) ×4, Flamingo (FR) | **tkmbfr**: Giant Panda (FR) |
-| 04:30 | **Reveknalt1**: Dragonfly ×18 | **Noi1re3**: Ride-A-Pet Potion |
-| 04:30 | **amvggtradingalt9**: Bat Dragon (FR) | **RyukkHolder**: Owl (NFR), Ice Wolf (MFR), Cow (FR), Cow (R) ×2, Sugar Glider, Munchkin Cat (NR), Turtle (FR), Turtle (R), Candicorn (FR), Elephant (R), Arctic Fox (R) ×2, Strawberry Hatchlings (R), Strawberry Hatchlings, Copycat |
-| 04:30 | **bwunniyzabel**: Goose (N) | **kenzsasleep**: Rainbow Maker, 2022 Birthday Party Hat |
-| 04:30 | **supitchayacatmante**: Binturong (MFR) | **MidnightSorority**: Red Sand Dollar (MFR) |
-| 04:30 | **motioun**: Cabbit (FR), Goose, Shark Puppy (R), Rainbow Dragon (NR) | **ariitzuu**: Cabbit (NFR) |
-| 04:30 | **Troop003**: Unicorn, Chihuahua | **Mica6g3**: Lebkuchilla |
-| 04:30 | **killsq1**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×13 | **Bober_19096**: Candyfloss Chick |
-| 04:30 | **EduardaVeilmont**: Eco Brown Earth-Wizard Hat, Copter Hat | **IIpurrfaitII**: Fly-A-Pet Potion |
-| 04:30 | **Arcticreindeertodp**: Candyfloss Chick (R) | **sweethoneyxc**: Candicorn (FR) |
-| 04:30 | **isabelle757683**: Ride-A-Pet Potion ×18 | **Bober_19096**: Kangaroo (FR) |
-| 04:30 | **pisimisisisi**: Orchid Butterfly (FR), Ride-A-Pet Potion | **Weplaygames4321**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
-| 04:30 | **iwanttogetcrow**: Pomeranian (N), Stygian Owl (N), Purrowl ×2 | **prettydeasha**: Gecko |
-| 04:30 | **CrackGG125**: Fairytale Egg ×2 | **prettydeasha**: Tegu ×3 |
+| 04:36 | **FadeToBlackCat**: Rainbow Maker, Rain Cloud Hat | **Sunset_M00NF4LL**: Munchkin Cat (M), Candyfloss Mega Neon Paint, Halloween Slime Mega Neon Paint, Paint Sealer ×2, Christmas Pudding Pup |
+| 04:36 | **Badasspreppygirl**: Flaming Fox (NR), Ride-A-Pet Potion | **Madlilz100**: Strawberry Hatchlings (FR) |
+| 04:36 | **santu_xdnt**: Cow (FR), Harp Seal (N), Aussie Egg | **Urfavorite1225**: Goose (FR) |
+| 04:36 | **pro123445w**: Arctic Fox (FR) | **santu_xdnt**: Matcha Cat (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 04:36 | **iiiPinkyBlossomx**: Crystal Egg ×18 | **Axe1oyy**: Ride-A-Pet Potion |
+| 04:36 | **BasicWeather**: Strawberry Hatchlings (MFR), Cabbit (R), Albino Monkey (FR) | **Xxskibidy67**: Owl (FR) |
+| 04:36 | **is_Hector**: Frost Dragon (FR), Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR) | **Elqueloleeaselacome8**: Owl (FR), Giant Panda (FR) |
+| 04:36 | **12214wrf**: Yule Log Dog | **Yumi_Rose8**: Ride-A-Pet Potion |
+| 04:36 | **CatGirlRunsTheHood**: Skelicorn (N) | **kakaxx20220**: Chihuahua |
+| 04:36 | **Lil1chka1**: Little Lamb (N), Dire Wolf, Chocolate Chow-Chow, Grinmoire (N), Chanekeh, Black Moon Bear | **Adore_Pandaz**: Ride-A-Pet Potion |
+| 04:36 | **CahayaTimurBarat**: Crystal Egg ×18 | **Altapok83**: Ride-A-Pet Potion |
+| 04:36 | **Alissa_lovely90**: Fly-A-Pet Potion, Ride-A-Pet Potion, Harp Seal | **Elmasinsano_392**: Sushi Penguin (N) |
+| 04:36 | **Sirswagalishsus**: Strawberry Hatchlings (NR), Reindeer (FR) | **ra3Iy**: Chocolate Chip Bat Dragon (FR) |
+| 04:36 | **Elmasinsano_392**: Snow Owl ×4 | **YTstaro**: Fly-A-Pet Potion ×2 |
+| 04:36 | **benju_16**: Shark Puppy (NR) | **wysior**: Frost Unicorn (NFR), Zombie Wolf |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
