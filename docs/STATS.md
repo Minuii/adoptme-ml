@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 03:46 UTC by the scrape workflow._
+_Updated 2026-12-20 03:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 03:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 61,399 | 2026-12-20T03:45 |
-| elve | 40 | 69,268 | 2026-12-20T03:46 |
+| amvgg | 40 | 61,751 | 2026-12-20T03:55 |
+| elve | 40 | 69,838 | 2026-12-20T03:55 |
 
-## AMVGG completed trades: 192,018 total
+## AMVGG completed trades: 192,077 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 716 |
+| 2026-12-20 | 775 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 03:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:45 | **CahayaTimurBarat**: Crystal Egg ×18 | **Axe1oyy**: Ride-A-Pet Potion |
-| 03:41 | **fatnekoi**: Snowy Fox ×10 | **zerotogoodpetsadm**: Ride-A-Pet Potion ×6 |
-| 03:41 | **Angelaxxiz**: Unicorn (FR) | **melynagamer3**: Fly-A-Pet Potion |
-| 03:41 | **12214wrf**: Arctic Fox ×2, Polar Bear, Latte Kitsune, Golden Walrus (NR) | **wskdaks**: Turtle (FR) |
-| 03:41 | **DreamybunnyPlaysSnea**: Reindeer Dragon ×12 | **12214wrf**: Ride-A-Pet Potion |
-| 03:41 | **tarrace_house**: Strawberry Hatchlings, Ride-A-Pet Potion | **CaveTown_lovess**: Strawberry Hatchlings (FR) |
-| 03:41 | **audrinab05**: Prismatic Butterfly (R) | **Xxxcottoncandyxx223**: Pupcake ×3 |
-| 03:41 | **NOBIIIEEE11**: Arctic Fox (NFR), Ride-A-Pet Potion | **Bobbyhuddy6**: Matcha Cat (NFR) |
-| 03:41 | **At_lux**: Strawberry Hatchlings (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **mylifeisgood_123453**: Werewolf (FR) |
-| 03:41 | **ekitten9934**: African Wild Dog (FR), Lion Cub (FR) | **amvggtradingalt9**: Mini Pig (FR), Cabbit (R), Goose (R), Ride-A-Pet Potion ×2 |
-| 03:41 | **oscarfeo15**: Giraffe (FR), Arctic Fox (FR) | **CloudyFalconpro4**: Giraffe |
-| 03:41 | **fatalxrv**: Alpaca (R) | **soul1nquestion**: Pretty Pony (M), Turtle (FR), Spring Bunny Nose |
-| 03:41 | **CookieGothic**: Alpaca (MFR), Unicorn Backpack | **jogalucouto**: Orchid Butterfly (NFR), Jekyll Hydra (NFR), Tio De Nadal (NFR) |
-| 03:41 | **AwitaDeLimonn110**: Ride-A-Pet Potion, Paint Sealer ×2 | **Imcute10088**: Dragonfruit Fox |
-| 03:41 | **lxckynagi**: Reindeer Dragon ×12 | **rahzocah_coins**: Ride-A-Pet Potion |
+| 03:56 | **Nanax_8907**: Cabbit (R), Spring Bunny Feet | **Br00klynLightFlash**: Cabbit (FR) |
+| 03:56 | **Mica6g3**: Lebkuchilla | **meller_salltt**: Irish Elk, Leopard Cat, Happy Duckling |
+| 03:56 | **miitashs**: Reindeer Dragon ×2 | **GainnizDizzy**: Paint Sealer ×2 |
+| 03:56 | **g00dxgh0stl**: Fairy Bat Dragon (FR) ×2, Ride-A-Pet Potion | **Pokerheart5621**: Mini Pig (FR) |
+| 03:56 | **RocioJazDaf**: Hooray, Pain au Chat, Toy Poodle, Water Opossum (N), Budgie Witch (N), Pinkypillar (N) | **Thewhitedove_doggy12**: Unicorn |
+| 03:56 | **Robleis_JAJA79**: Cabbit (R) | **Himomitme2**: Unicorn Horn, Spring Bunny Hood, Toaster Hat, Jeff's Nametag, Kitty Biscuit ×2, Ride-A-Pet Potion ×2 |
+| 03:56 | **shy0_X**: Burger Bear (M), Candicorn, Goldfish (MFR), Toasty Red Panda (M) | **MaxxieThePuppy**: Cow (FR) |
+| 03:56 | **Strawberry_Swirls0**: 2022 Birthday Confetti Cannon, 2022 Birthday Party Horn ×2, Super Jetpack, Lamb (MFR), Latte Kitsune (MFR), Peppermint Penguin (FR), Munchkin Cat (NR), Chocolate Dutch Guinea Pig (MR), Leopard Shark (MR), Turtle (FR), Fairy Bat Dragon (FR) ×2, Shark Puppy, Crocodile, Werewolf, Many Mackerel | **mywhimsy**: Hot Doggo (MFR) |
+| 03:56 | **CahayaTimurBarat**: Crystal Egg ×18 | **roadtofrcrow**: Ride-A-Pet Potion |
+| 03:56 | **lxckynagi**: Reindeer Dragon ×12, 2026 Birthday Butterfly | **chunkymunkava0**: Ride-A-Pet Potion |
+| 03:56 | **n34ri4hd4n311e**: Snowy Cookie ×6 | **Usaiaiaaqs**: Ride-A-Pet Potion |
+| 03:56 | **bubblesisnotpink**: Scarebear (NFR), Butter Knife, Grave Owl | **Hell0_kitty7v7xd**: Dragonfruit Fox (NR) |
+| 03:56 | **kyenleesant**: Polar Bear (R), Chocolate Dutch Guinea Pig, Catte, Pain au Chat | **Dennis8042pw07**: Sheeeeep |
+| 03:56 | **Aliztires**: Dalmatian (FR), Alley Cat, Rainbow Stroller | **lydiabunii**: Goose (FR), Candicorn (FR) |
+| 03:56 | **chocomintcutie4**: Cryptid (NFR), Moon Rabbit (MFR), Spring Bunny Nose | **Gabby350095**: Siamese Cat (MFR), Alpaca (R), Cabbit (FR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
