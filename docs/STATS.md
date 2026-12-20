@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 16:35 UTC by the scrape workflow._
+_Updated 2026-12-20 16:37 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 16:35 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 88,186 | 2026-12-20T16:35 |
-| elve | 40 | 98,965 | 2026-12-20T16:35 |
+| amvgg | 40 | 88,306 | 2026-12-20T16:36 |
+| elve | 40 | 98,971 | 2026-12-20T16:36 |
 
-## AMVGG completed trades: 195,237 total
+## AMVGG completed trades: 195,242 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 3,935 |
+| 2026-12-20 | 3,940 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,6 +39,11 @@ _Updated 2026-12-20 16:35 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 16:36 | **PixiePawsTrade**: Snowy Fox ×2 | **XOBVSJAZIONX**: Ride-A-Pet Potion |
+| 16:36 | **510478**: Ezo Flying Squirrel (MFR) | **elizabethcandii**: Fly-A-Pet Potion ×2 |
+| 16:36 | **qeruigo**: Cryptid (FR), Ride-A-Pet Potion | **Army_9290**: Evil Unicorn (FR) |
+| 16:36 | **Sigmas_babygirl**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×4 | **gimanhii**: Candicorn (FR) |
+| 16:36 | **EleNinja11**: Arctic Fox, Chicken (NFR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 | **fightergaming11**: Turtle (FR) |
 | 16:30 | **AASDRT_II**: Cupid Dragon (FR) | **secertsecert_account**: Strawberry Hatchlings (FR) |
 | 16:30 | **XxMiaPl4yzxX**: Winter Buck | **ArrowJSNovawSVanta**: Snowshoe Hare ×5 |
 | 16:30 | **rossstik576**: Fly-A-Pet Potion, Ride-A-Pet Potion ×6, Choco Penguin (MR), S'mores Raccoon (R), Hamster (R), Koala (N), Sunrise Duckling, Cannon Stroller, Galaxy Explorer Helmet, Hippo, Cake Friend, Sour Glider, Tealwood Monster | **Huso3O3**: Albino Monkey (R) |
@@ -49,11 +54,6 @@ _Updated 2026-12-20 16:35 UTC by the scrape workflow._
 | 16:30 | **HOCOKKU**: Gaelic Fae (N) | **kitteranaaw**: Fly-A-Pet Potion ×4 |
 | 16:30 | **ariesdesire**: Mini Pig (MFR), Giant Panda (NFR), Goose (MFR), Cabbit (MFR), Giant Panda (FR), Werewolf (MFR), Honey Badger (MFR), Strawberry Shortcake Bat Dragon (NFR) | **nickknackks**: Giant Panda (MFR), Cabbit (R), Candyfloss Chick (FR) |
 | 16:30 | **aestumi**: Arctic Reindeer (FR), Cabbit (FR), Kangaroo (FR), Cabbit (NFR), Goose (R), Lion | **creomant2**: Frost Dragon (FR) |
-| 16:30 | **sveonghyeon**: Turtle (FR) | **Lerunhi**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×8 |
-| 16:30 | **igaao**: Christmas Pudding Pup (MFR), Candicorn, Fly-A-Pet Potion | **gimanhii**: Pig (MFR), Frost Fury (FR) |
-| 16:30 | **igaao**: Cow (FR) | **MEGABABLGAM**: Golden Lettuce ×14 |
-| 16:30 | **Skott165**: Snowy Bear ×18 | **xoxsasha0**: Ride-A-Pet Potion |
-| 16:30 | **HOUDINI6041**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Zlota_Sofa**: Happy Clam |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
