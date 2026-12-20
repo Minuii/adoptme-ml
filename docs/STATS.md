@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 10:46 UTC by the scrape workflow._
+_Updated 2026-12-20 10:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 10:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 76,104 | 2026-12-20T10:45 |
-| elve | 40 | 85,714 | 2026-12-20T10:46 |
+| amvgg | 40 | 76,495 | 2026-12-20T10:55 |
+| elve | 40 | 86,337 | 2026-12-20T10:55 |
 
-## AMVGG completed trades: 193,371 total
+## AMVGG completed trades: 193,396 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 2,069 |
+| 2026-12-20 | 2,094 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 10:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:45 | **s6tzx**: Moon Rabbit, Great Pyrenees, Koi Carp | **IvAntiiill8970**: Fly-A-Pet Potion |
-| 10:45 | **rotnngrlz**: Wooly Rhino | **itsvaleriaotz**: Ride-A-Pet Potion |
-| 10:45 | **pupcakebunnii**: Alpaca (MFR) | **quinniaqila**: Cabbit (MFR), Unicorn Horn, Candyfloss Chick (FR) |
-| 10:45 | **DioBrando_pidr**: Kangaroo (FR), Ride-A-Pet Potion ×4 | **irisjgh6**: Siamese Cat |
-| 10:45 | **adoptrade12**: Yeti ×3 | **nothingtossbd367**: Ride-A-Pet Potion ×2 |
-| 10:45 | **AnitaGame08**: Evil Unicorn (FR) | **Marishka201410**: Dalmatian (FR), Cow (FR), Ring-Tailed Lemur (FR), Spring Bunny Nose, Ride-A-Pet Potion |
-| 10:45 | **awesotter**: Bloodhound (MFR), Sushi Penguin | **Beutexbenzz**: Reindeer Dragon (MFR) |
-| 10:45 | **niwmergirl**: Goose (FR), Fly-A-Pet Potion | **rkzz1m**: Frost Fury (MFR) |
-| 10:45 | **Abdulazizm_2011**: Golden Unicorn (R), Classic Trade Stand | **No_Well56**: Snow Globe Box ×11 |
-| 10:45 | **Milachkalplp**: Frost Fury (FR), Tuxedo Cat (R), Ride-A-Pet Potion, Narwhal (NR) | **Oneran0**: Tilcayo |
-| 10:45 | **Nastikstanos_2018**: Peppermint Penguin, Ride-A-Pet Potion | **viltpool**: Chocolate Dutch Guinea Pig (M), Ice Cream Cone Hat |
-| 10:45 | **archi_chozza**: Ride-A-Pet Potion ×2 | **Kir4kaa**: Snowy Cookie ×12 |
-| 10:45 | **geon1211552**: Kangaroo (NFR) | **hayunelsa12344**: Cow (FR) |
-| 10:45 | **loveminari_6**: Ride-A-Pet Potion | **Sunfl0werBee17**: Crystal Egg ×18 |
-| 10:45 | **hisforeverndalways**: Gummy Guana (M), Japanese Snow Fairy (M), Ehecatl (N), Toucan (N) | **likedyour3**: Chocolate Dutch Guinea Pig |
+| 10:51 | **stoqnhr**: Turtle (FR) | **coldhotlightdark**: Pancake Stack, Crocodile, Pet Handler Pro Certificate, Ride-A-Pet Potion ×2, Dire Wolf (MR), Jester Dragon, Unicorn (FR) |
+| 10:51 | **XYOBEI1**: Cow (FR), Harp Seal (N) | **blu3berr1z_areBlu3**: Strawberry Shortcake Bat Dragon (FR) |
+| 10:51 | **lilbug9250**: Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR), Kangaroo (FR), Shark Puppy (R), Hedgehog (R), Ram (NFR) | **meisluvadoptme**: Owl (FR) |
+| 10:51 | **ItzKiaraWithIce**: Shadow Dragon Ducky (N) | **3t3rjdu2**: Ride-A-Pet Potion |
+| 10:51 | **DaphiePafie**: Tortuga de la Isla (NR), Blue Dog (FR), Kiwi (N) | **astridhorizon**: Alpaca (FR) |
+| 10:51 | **xul4ri**: Shrew | **fabilikesyoux**: Field Mouse |
+| 10:51 | **Inganta07**: Ride-A-Pet Potion | **ekrrkrk15**: Rhino |
+| 10:51 | **Inganta07**: Ride-A-Pet Potion | **GabbrietteBechteI**: Capybara |
+| 10:51 | **varvara3531**: Pig, Strawberry Penguin (R), Fly-A-Pet Potion | **GR1MSG0R33**: Kangaroo (R) |
+| 10:51 | **WinterDying**: Chocolate Dutch Guinea Pig (N), Chocolate Dutch Guinea Pig, Harp Seal, Ride-A-Pet Potion | **efterbliv3n**: Tiny Wings |
+| 10:51 | **vladmir175**: Fly-A-Pet Potion, Chick Hat | **1536_4**: Ride-A-Pet Potion ×2 |
+| 10:51 | **keonpetholder**: Mole (M) | **sorrowpage**: Ride-A-Pet Potion |
+| 10:51 | **HahaTigrica**: Preppy Capuchin Monkey (NR), Burnt Bites Bait | **24kk_Zayyy**: Fly-A-Pet Potion |
+| 10:51 | **sonih_233**: Sugar Glider (R), Ring-Tailed Lemur, Fly-A-Pet Potion ×5, Pet Handler Pro Certificate, Ride-A-Pet Potion | **sakurasun228**: Mini Pig (FR) |
+| 10:51 | **zxl0106**: Ride-A-Pet Potion ×4 | **Itwillworkouttrust1**: Snowy Cookie (M) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
