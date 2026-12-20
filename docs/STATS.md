@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 07:01 UTC by the scrape workflow._
+_Updated 2026-12-20 07:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 07:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 68,084 | 2026-12-20T07:00 |
-| elve | 40 | 76,973 | 2026-12-20T07:01 |
+| amvgg | 40 | 68,404 | 2026-12-20T07:11 |
+| elve | 40 | 77,618 | 2026-12-20T07:10 |
 
-## AMVGG completed trades: 192,620 total
+## AMVGG completed trades: 192,644 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 1,318 |
+| 2026-12-20 | 1,342 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 07:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:00 | **WhinyBuny**: Owl (FR), Peppermint Penguin (FR) ×2 | **Xxskibidy67**: Frost Dragon (FR) |
-| 07:00 | **msxnr**: Haetyphoon | **Qu33nDQCrimsonO19932**: Unicorn (FR) |
-| 07:00 | **xLesxox**: Lebkuchilla, Reindeer Dragon ×3, White Chef Hat, Glamicorn Purse Pet | **spacekitten163**: Fly-A-Pet Potion |
-| 07:00 | **Yokiimono**: Mochi Meow (N), Retired Egg | **epngle**: Mochi Meow (N) |
-| 07:00 | **Shadx_1553**: Giant Panda (FR), Panda (MFR), Meerkat (R) | **Lilly_Happy3006**: Fairy Bat Dragon (MFR), Toaster Hat |
-| 07:00 | **sightcanbehere**: Reindeer Dragon ×12, Basic Egg | **taffy_unicorn1**: Lebkuchilla |
-| 07:00 | **GPGalayxigirl**: Ride-A-Pet Potion | **sightcanbehere**: Reindeer Dragon ×10 |
-| 07:00 | **dsxrve**: Tilcayo | **Liza_r123456**: Arctic Fox (FR), Lebkuchilla |
-| 07:00 | **asahimystic**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 | **Paipapaprapaa**: Jellyfish |
-| 07:00 | **Mmkayy_byee**: 2022 Birthday Cake | **Adrey0170**: Unicorn Horn |
-| 07:00 | **Nemes_1001**: Munchkin Cat, Zombie Wolf (R), Puffer Fish, Cerberus (R) | **camiilita_7w7**: Crocodile (FR) |
-| 07:00 | **TERENZ_OMG**: Hare (MFR), Mini Pig (R), Hot Doggo (FR), Cabbit (R), Munchkin Cat (NR), Turtle (FR), Tilcayo, Munchkin Cat, Midnight Dragon (FR) | **Slimeswaztaken44**: Frost Dragon (FR) |
-| 07:00 | **CheetahZapz**: Pterodactyl (MFR), Poison Dart Frog (MFR) | **xluvvmel**: Halloween Evil Dachshund (MFR) |
-| 07:00 | **PolinaCatLoveRoblox**: Amami Rabbit (MFR) | **jellyfish1248396**: Horse And Carriage, Husky (NFR) |
-| 07:00 | **peachyhow**: Crystal Egg, Pinkypillar | **roblos32501**: Orbweaver Glider |
+| 07:11 | **angelbunis**: Rainbow Maker | **0bliviousMel**: Strawberry Hatchlings (N), Alpaca (R), Pet Handler Pro Certificate |
+| 07:11 | **HUGCAT89**: Lebkuchilla | **Oleg_KAKAL10**: Ride-A-Pet Potion |
+| 07:11 | **Osman101909**: Sunrise Duckling (MR) | **11Anime_Love1**: Strawberry Hatchlings |
+| 07:11 | **thomasgrey_348**: Cow, Fly-A-Pet Potion | **PH_HYPER**: Strawberry Tortle (R), Munchkin Cat (R) ×2 |
+| 07:11 | **fatnekoi**: Snowy Fox ×3 | **Angel816288**: Fly-A-Pet Potion |
+| 07:11 | **toorevived**: Unicorn (MFR) | **melinaftu**: Partridge (M), Dragonfruit Fox (NFR), Ride-A-Pet Potion |
+| 07:11 | **lovezgerthy**: Halloween Blue Scorpion (N) ×4 | **D1v1ne_Muse**: Lebkuchilla |
+| 07:11 | **WHOISY4NAA**: Pet Handler Pro Certificate ×4 | **araaujo_jsd**: Chihuahua (MFR) |
+| 07:11 | **AmiyahW32**: Midnight Dragon (FR) | **CuentaFake_84**: Ride-A-Pet Potion ×7 |
+| 07:11 | **Dogs_Forever2030**: Ride-A-Pet Potion | **Raccoon_1991**: T-Rex |
+| 07:11 | **Makie0104**: Pig (R), Ride-A-Pet Potion | **PreppyDiianka**: Tiny Wings |
+| 07:11 | **odading12318**: Crow (FR) | **PreppyDiianka**: Hedgehog (FR), Mini Pig, Pig (R), Swan, Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4, Pet Handler Pro Certificate, Tuxedo Cat |
+| 07:11 | **Dogs_Forever2030**: Ride-A-Pet Potion | **Raccoon_1991**: Reindeer (R) |
+| 07:11 | **diedindxsire**: Giant Panda (FR) | **m0chalka_1**: Giant Panda (R) |
+| 07:11 | **Littlebob_31**: Alpaca (R) | **Galer568**: Cabbit (FR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
