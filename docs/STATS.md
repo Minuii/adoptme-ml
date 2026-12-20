@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 09:26 UTC by the scrape workflow._
+_Updated 2026-12-20 09:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 09:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 73,179 | 2026-12-20T09:26 |
-| elve | 40 | 82,510 | 2026-12-20T09:25 |
+| amvgg | 40 | 73,365 | 2026-12-20T09:31 |
+| elve | 40 | 82,534 | 2026-12-20T09:31 |
 
-## AMVGG completed trades: 193,113 total
+## AMVGG completed trades: 193,131 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 1,811 |
+| 2026-12-20 | 1,829 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 09:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:26 | **Irinka717**: Crystal Egg ×9, Admin Abuse Egg ×9 | **Miusa64**: Ride-A-Pet Potion |
-| 09:26 | **Sirivsdropbox**: Latte Kitsune | **Yiju0225**: Ride-A-Pet Potion ×2 |
-| 09:26 | **bigstar19902**: Ezo Flying Squirrel ×18 | **zfjsfitst55**: Ride-A-Pet Potion |
-| 09:26 | **Inganta07**: Fly-A-Pet Potion | **Irinka717**: Haetyphoon |
-| 09:26 | **LyraFusion**: Crystal Egg ×10 | **Yx_k3e**: Burger Bear |
-| 09:26 | **itxannaa**: Tree Decorating Animated Sticker, Well, Actually Walrus Sticker | **Linaf333ff**: Ride-A-Pet Potion |
-| 09:26 | **Laktozik1**: Elephant (NFR), Bush Elephant (R) | **Kotosonoha**: Dalmatian (FR) |
-| 09:26 | **vlxxpire**: Count Slothula, Cake Friend, Horse | **Iatemygrandasdog1245**: Chihuahua ×6 |
-| 09:26 | **Cosmoxuvu**: Super Jetpack | **ice_ido**: Giant Cheetah Mount |
-| 09:26 | **rjjkljmopl**: Hedgehog (FR), Turtle (R) | **forto04111**: Goose (R), Goose, Fly-A-Pet Potion ×5 |
-| 09:26 | **Islaxluca**: Catte ×3 | **not_angelann**: Fly-A-Pet Potion |
-| 09:26 | **ninja_masterlegend66**: Kappakid (MR) | **abhfsgk**: Ride-A-Pet Potion ×4 |
-| 09:26 | **Tenbycat**: Dragonfruit Fox | **Miss_Sonni220113**: Chocolate Dutch Guinea Pig |
-| 09:26 | **svetap112233**: Ride-A-Pet Potion ×2 | **Misses_MetkaLive**: Dire Wolf (M) |
-| 09:21 | **yhg7gt779t**: Rhino (NFR) | **HaileyGamingYTx**: Unicorn (NFR) |
+| 09:31 | **fantaiieesq**: Ride-A-Pet Potion, Fly-A-Pet Potion | **aiiquicid**: Pancake Stack |
+| 09:31 | **mesmerizcd**: Blue Butterfly (M) | **kumaripaskangtakbo**: Paint Sealer ×6 |
+| 09:31 | **diana08759**: Lamb (NR) | **tradeaccountjov**: Pain au Chat (M), Ride-A-Pet Potion ×2 |
+| 09:31 | **caxarberdok**: Pig (FR), Fly-A-Pet Potion ×7, Lava Dragon (FR), Ride-A-Pet Potion ×9 | **WHOISY4NAA**: Cow (FR) |
+| 09:31 | **niivce**: Ride-A-Pet Potion | **unicornashearmy**: Crystal Egg ×18 |
+| 09:31 | **Chancey_Kawaii**: Munchkin Cat (FR), Strawberry Tortle (R), Copycat, Red Dutch Guinea Pig, Field Mouse, Ride-A-Pet Potion, Glyptodon (NR), Chihuahua | **princessanyarina**: Cabbit (FR) |
+| 09:31 | **CEMEH_HOCKOB**: Fly-A-Pet Potion | **Naruto_98673lox**: Skele-Rex (R), Penguin (R) |
+| 09:31 | **cake2014929**: Ezo Flying Squirrel ×2 | **Noobihsuusejjeeejjdj**: Snowy Walrus |
+| 09:31 | **itxannaa**: Cat Plush, Magic House Door | **soraidazibely**: Ride-A-Pet Potion |
+| 09:31 | **cii7z**: Flash Weasel | **Huge_Soda**: Chihuahua ×9 |
+| 09:31 | **Kishka_Rosya**: 2D Kitty (R) | **Nls_Pro2**: Ride-A-Pet Potion |
+| 09:31 | **flower_1851**: Cow (R), Cow, Turtle (R), Kangaroo (FR) ×2, Border Collie, Pancake Stack, Fly-A-Pet Potion, Ride-A-Pet Potion | **NomZixxx**: Crow (FR) |
+| 09:31 | **startadm0**: Cow (FR), Fly-A-Pet Potion | **Nls_Pro2**: Frost Fury (NFR), Vampire Dragon (FR), Cerberus (NFR), Pig (R) |
+| 09:31 | **girlyhaul**: Pig (FR), Pig (R), Pig | **Aubrey_Prism851**: Mermicorn |
+| 09:31 | **simplyychxrr**: Cryptid | **XxLittle_AudreyxX**: Undead Jousting Horse (R), Munchkin Cat (MFR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
