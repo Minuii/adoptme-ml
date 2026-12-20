@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 04:26 UTC by the scrape workflow._
+_Updated 2026-12-20 04:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 04:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 62,799 | 2026-12-20T04:25 |
-| elve | 40 | 71,075 | 2026-12-20T04:25 |
+| amvgg | 40 | 62,971 | 2026-12-20T04:30 |
+| elve | 40 | 71,088 | 2026-12-20T04:30 |
 
-## AMVGG completed trades: 192,148 total
+## AMVGG completed trades: 192,168 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 846 |
+| 2026-12-20 | 866 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 04:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:25 | **kindrgrten0_o**: Harp Seal, Ride-A-Pet Potion | **PH_HYPER**: Bunny Stroller |
-| 04:25 | **sugarcoaht**: Halo | **goId_ie**: 2022 Birthday Party Hat, Pet Handler Pro Certificate, Ice Cream Cone Hat |
-| 04:25 | **sugarcoaht**: Goose ×2, Alpaca, Alpaca (R), Mini Pig, Siamese Cat, Mermicorn (NR), Majestic Pony (MFR) | **Angelfromdarkness_0**: Cabbit (MFR) |
-| 04:25 | **AnaPugYT**: Ride-A-Pet Potion | **Vikic_6767**: Crystal Egg ×18 |
-| 04:21 | **kil_22gg**: 2022 Birthday Party Hat, Golden Lettuce | **24xJoys**: Turtle (FR) |
-| 04:21 | **Babyofy5**: Yeti (NFR), Tree Kangaroo (R) ×2, Brown Springer Spaniel | **altmityanitsa**: Royal Mistletroll |
-| 04:21 | **Icecrymmxm**: Glider, Sushi Penguin, Pudding Cat | **jus4trading**: Ride-A-Pet Potion ×3 |
-| 04:21 | **liofe1**: Shark Swimcap, Snowy Mammoth (M), Dog House Stroller | **albina_52uwu**: Fly-A-Pet Potion |
-| 04:21 | **manucraftyt01tina**: Kangaroo (R) | **Ryoko_TheS1lly**: Candicorn, Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 04:21 | **cxar_25**: Crow (FR) | **Tw1il1ight**: Kangaroo (FR) ×5, Kangaroo ×3, Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 04:21 | **foxxadmier**: Ride-A-Pet Potion, Cockroach | **XWanwanxX**: Lebkuchilla |
-| 04:21 | **lxckynagi**: Lebkuchilla | **mintyacc1**: Ride-A-Pet Potion |
-| 04:21 | **Yourfave_Max**: Jacobin Pigeon (MR) | **Alexasad123**: Skelebat (N) |
-| 04:21 | **DoughnutDucks**: Tortuga de la Isla, Fly-A-Pet Potion | **coffeelovrdiego**: Harp Seal (NFR) |
-| 04:21 | **IsGodGat**: Ring-Tailed Lemur (NFR), Unicorn (MFR), Pretty Pony (NFR) | **Lenny_Isales777**: Peppermint Penguin (FR) |
+| 04:30 | **j2v73r**: Harp Seal (N), Ice Cream Hermit Crab, Queen Bee, Pupcicle (N), Chocolate Dutch Guinea Pig, Chick (NR), Crimson Cape (M) | **B0z0s8**: Great Pyrenees (MFR), Ride-A-Pet Potion |
+| 04:30 | **ayuriokouo**: Cow (FR) ×4, Flamingo (FR) | **tkmbfr**: Giant Panda (FR) |
+| 04:30 | **Reveknalt1**: Dragonfly ×18 | **Noi1re3**: Ride-A-Pet Potion |
+| 04:30 | **amvggtradingalt9**: Bat Dragon (FR) | **RyukkHolder**: Owl (NFR), Ice Wolf (MFR), Cow (FR), Cow (R) ×2, Sugar Glider, Munchkin Cat (NR), Turtle (FR), Turtle (R), Candicorn (FR), Elephant (R), Arctic Fox (R) ×2, Strawberry Hatchlings (R), Strawberry Hatchlings, Copycat |
+| 04:30 | **bwunniyzabel**: Goose (N) | **kenzsasleep**: Rainbow Maker, 2022 Birthday Party Hat |
+| 04:30 | **supitchayacatmante**: Binturong (MFR) | **MidnightSorority**: Red Sand Dollar (MFR) |
+| 04:30 | **motioun**: Cabbit (FR), Goose, Shark Puppy (R), Rainbow Dragon (NR) | **ariitzuu**: Cabbit (NFR) |
+| 04:30 | **Troop003**: Unicorn, Chihuahua | **Mica6g3**: Lebkuchilla |
+| 04:30 | **killsq1**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×13 | **Bober_19096**: Candyfloss Chick |
+| 04:30 | **EduardaVeilmont**: Eco Brown Earth-Wizard Hat, Copter Hat | **IIpurrfaitII**: Fly-A-Pet Potion |
+| 04:30 | **Arcticreindeertodp**: Candyfloss Chick (R) | **sweethoneyxc**: Candicorn (FR) |
+| 04:30 | **isabelle757683**: Ride-A-Pet Potion ×18 | **Bober_19096**: Kangaroo (FR) |
+| 04:30 | **pisimisisisi**: Orchid Butterfly (FR), Ride-A-Pet Potion | **Weplaygames4321**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
+| 04:30 | **iwanttogetcrow**: Pomeranian (N), Stygian Owl (N), Purrowl ×2 | **prettydeasha**: Gecko |
+| 04:30 | **CrackGG125**: Fairytale Egg ×2 | **prettydeasha**: Tegu ×3 |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
