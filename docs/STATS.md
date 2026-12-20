@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 03:41 UTC by the scrape workflow._
+_Updated 2026-12-20 03:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 03:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 61,211 | 2026-12-20T03:41 |
-| elve | 40 | 69,217 | 2026-12-20T03:40 |
+| amvgg | 40 | 61,399 | 2026-12-20T03:45 |
+| elve | 40 | 69,268 | 2026-12-20T03:46 |
 
-## AMVGG completed trades: 192,017 total
+## AMVGG completed trades: 192,018 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 715 |
+| 2026-12-20 | 716 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,6 +39,7 @@ _Updated 2026-12-20 03:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:45 | **CahayaTimurBarat**: Crystal Egg ×18 | **Axe1oyy**: Ride-A-Pet Potion |
 | 03:41 | **fatnekoi**: Snowy Fox ×10 | **zerotogoodpetsadm**: Ride-A-Pet Potion ×6 |
 | 03:41 | **Angelaxxiz**: Unicorn (FR) | **melynagamer3**: Fly-A-Pet Potion |
 | 03:41 | **12214wrf**: Arctic Fox ×2, Polar Bear, Latte Kitsune, Golden Walrus (NR) | **wskdaks**: Turtle (FR) |
@@ -53,7 +54,6 @@ _Updated 2026-12-20 03:41 UTC by the scrape workflow._
 | 03:41 | **CookieGothic**: Alpaca (MFR), Unicorn Backpack | **jogalucouto**: Orchid Butterfly (NFR), Jekyll Hydra (NFR), Tio De Nadal (NFR) |
 | 03:41 | **AwitaDeLimonn110**: Ride-A-Pet Potion, Paint Sealer ×2 | **Imcute10088**: Dragonfruit Fox |
 | 03:41 | **lxckynagi**: Reindeer Dragon ×12 | **rahzocah_coins**: Ride-A-Pet Potion |
-| 03:41 | **PrincessA1496**: Ride-A-Pet Potion ×5 | **vividvvenus**: Aussie Egg |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
