@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 22:26 UTC by the scrape workflow._
+_Updated 2026-12-20 22:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 22:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 101,897 | 2026-12-20T22:25 |
-| elve | 40 | 114,091 | 2026-12-20T22:25 |
+| amvgg | 40 | 102,075 | 2026-12-20T22:30 |
+| elve | 40 | 114,137 | 2026-12-20T22:31 |
 
-## AMVGG completed trades: 197,285 total
+## AMVGG completed trades: 197,286 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 5,983 |
+| 2026-12-20 | 5,984 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,6 +39,7 @@ _Updated 2026-12-20 22:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:30 | **chloe_chia**: Chihuahua ×10 | **Linka2812**: Kitty Bat (NFR) |
 | 22:25 | **CuteGirDaniela**: Unicorn Horn, Cow (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **lovedalx**: Cryptid (FR) |
 | 22:25 | **francii123417**: Rainbow Maker | **Cinzsins**: Moose Calf (MFR), Zombie Wolf (MFR) |
 | 22:25 | **k0daaxx**: Christmas Pudding Pup (NFR), Christmas Pudding Pup, Fly-A-Pet Potion, Ride-A-Pet Potion | **meowieboogie**: Kangaroo (FR) |
@@ -53,7 +54,6 @@ _Updated 2026-12-20 22:26 UTC by the scrape workflow._
 | 22:25 | **LunaMoon_7YT**: Snowshoe Hare (M) | **Rugge_samu**: Snowy Fox ×3 |
 | 22:25 | **Etherpixie4321**: Rainbow Maker | **abejita2011com**: Frost Dragon Backpack, Christmas Pudding Pup (NR), Banana Hat, Butter Knife |
 | 22:25 | **j2941s**: Rice Cake Rabbit (M), Fly-A-Pet Potion | **AeggyWegy**: Rice Cake Rabbit (MFR) |
-| 22:25 | **aceofmea**: Reindeer Dragon ×5 | **moonlightshaniya**: Snow Puma (M) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
