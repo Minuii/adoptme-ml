@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 11:41 UTC by the scrape workflow._
+_Updated 2026-12-20 11:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 11:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 78,079 | 2026-12-20T11:41 |
-| elve | 40 | 88,009 | 2026-12-20T11:40 |
+| amvgg | 40 | 78,279 | 2026-12-20T11:45 |
+| elve | 40 | 88,082 | 2026-12-20T11:46 |
 
-## AMVGG completed trades: 193,612 total
+## AMVGG completed trades: 193,641 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 2,310 |
+| 2026-12-20 | 2,339 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 11:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:41 | **AerialVix**: Ride-A-Pet Potion, Woodpecker (NR) | **snuppiduppi123**: Fly-A-Pet Potion |
-| 11:41 | **Officalyuichi**: Munchkin Cat (R), Tortoiseshell Guinea Pig (R) | **Nastikstanos_2018**: Kangaroo (FR) |
-| 11:41 | **luvyerh**: Balloon Unicorn (FR) | **karamelka486**: Cow (FR) ×2, Cow (R), Peppermint Penguin (R), Fly-A-Pet Potion |
-| 11:41 | **Torika_Chan15**: Strawberry Shortcake Bat Dragon (FR), Werewolf (FR) | **PUP_BUPPY**: Dalmatian (FR) |
-| 11:41 | **Simonegamer16pro**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5 | **im_noob999915**: Arctic Fox (FR) |
-| 11:41 | **Patriot0750**: Goose (R), Phoenix (NFR), Dango Penguins | **daniel_M3suitbertus**: Arctic Reindeer (FR) |
-| 11:41 | **aceofmea**: Ranger Beaver ×5 | **CadenChallenges**: Easter Bunny (M) |
-| 11:41 | **hisforeverndalways**: Chocolate Dutch Guinea Pig (N) ×2, Chocolate Dutch Guinea Pig (NR) | **XxkfirxbushxX**: Candicorn (FR), Ride-A-Pet Potion ×2 |
-| 11:41 | **RipTimesX**: Owlbear (MFR), Spring Bunny Nose, Spring Bunny Feet | **strawberrz_pie**: Aurora Fox (MFR), Tiny Wings |
-| 11:41 | **maryaltacc_02**: Campfire Stories Mega Neon Paint | **Vsqqxx**: Mini Schnauzer |
-| 11:41 | **CheetahZapz**: Billy Goat (MFR), Kitsune (MFR), Angus Bull (MFR), Ermine (MFR), Black Marlin (MFR) | **amazon_duckhead**: Frost Phoenix (MFR) |
-| 11:36 | **Kotosonoha**: Ride-A-Pet Potion ×15, Fly-A-Pet Potion ×2 | **zfjsfitst55**: Kangaroo (FR) |
-| 11:36 | **khalisa5B**: Choco Penguin (N) | **Alime2901**: Ride-A-Pet Potion |
-| 11:36 | **lalafan966**: Sugar Skull Potion | **NoobMxtek**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 11:36 | **itxannaa**: Bunny Stroller | **vladmir175**: Ride-A-Pet Potion |
+| 11:45 | **Soloa_356**: Rock | **Miss_Telegram1**: Ermine |
+| 11:45 | **keonpetholder**: Blue Cat Ear Headphones, Purple Heart Glasses | **priwinxqq**: Ride-A-Pet Potion |
+| 11:45 | **Vip47159**: Drake (R), Choco Penguin (N) | **polina2813lam**: Fly-A-Pet Potion |
+| 11:45 | **CakesKD8**: Ride-A-Pet Potion | **TheRataYTQueso2**: Reindeer Dragon ×5 |
+| 11:45 | **Muamore_4668**: Pig (R), Lava Dragon (FR), Ride-A-Pet Potion ×2 | **soska10104**: Albino Monkey |
+| 11:45 | **R2_D23011**: Arctic Fox (R), Frost Fury (FR), Fly-A-Pet Potion, Dragonfruit Fox | **Kittycatlll49**: Kangaroo (R) |
+| 11:45 | **daanz2**: Ride-A-Pet Potion, Border Collie (F), Bee (MFR) | **likadbsv1**: Arctic Fox, Mule (NR), Puffin (R) |
+| 11:45 | **MakaylaReed07**: Reindeer Dragon ×18 | **Karolishaa01**: Fly-A-Pet Potion |
+| 11:45 | **Materi_teresa**: Ride-A-Pet Potion ×9 | **firtivirti**: Strawberry Hatchlings (FR) |
+| 11:45 | **GamerMarty06_yt**: Candicorn (NR), Candicorn (R), Candicorn, Alpaca (MFR), Goose (MFR) | **AvaCometfish961**: Bat Dragon (FR) |
+| 11:45 | **kaylieee_7**: Puptune (MFR), White Chef Hat | **Sofik_oc**: Scarlet Butterfly (MFR) |
+| 11:45 | **12214wrf**: Bush Elephant, Chocolate Dutch Guinea Pig | **Swan_Couture**: Strawberry Hatchlings, Frost Fury (FR), Ride-A-Pet Potion ×2 |
+| 11:45 | **12214wrf**: Pig | **listikmistic**: Strawberry Hatchlings (FR) |
+| 11:45 | **Esenieya**: Ride-A-Pet Potion ×3, Snowshoe Hare (N) | **Hero_Mystic850**: Red Dutch Guinea Pig |
+| 11:45 | **NatBaduwu**: Chocolate Dutch Guinea Pig (NFR), River Otter (MFR), Sloth (MFR), Dire Wolf (MFR), Black Moon Bear (M), Capuchin Monkey (M), Cake Friend ×2, Space Whale ×2, Ride-A-Pet Potion ×2, Catte ×2, Peachick (M) | **stoqnhr**: Chocolate Dutch Guinea Pig (MFR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
