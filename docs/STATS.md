@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 01:16 UTC by the scrape workflow._
+_Updated 2026-12-20 01:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 01:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 55,986 | 2026-12-20T01:15 |
-| elve | 40 | 62,819 | 2026-12-20T01:16 |
+| amvgg | 40 | 56,350 | 2026-12-20T01:26 |
+| elve | 40 | 63,517 | 2026-12-20T01:25 |
 
-## AMVGG completed trades: 191,578 total
+## AMVGG completed trades: 191,637 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 276 |
+| 2026-12-20 | 335 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 01:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:15 | **notshino04**: Reindeer Dragon ×10 | **nnoixz**: Ride-A-Pet Potion |
-| 01:15 | **KyliAlexus**: Cow (FR), Pig (FR) | **youchi_nagi**: Albino Monkey (NFR) |
-| 01:11 | **f4nolian**: Fly-A-Pet Potion, Amami Rabbit | **Larisa_DiecooleSocke**: Mecha Meow (NR) |
-| 01:11 | **Not_salam1**: Kangaroo (FR), Tilcayo | **chris_0z**: Mermicorn (FR) |
-| 01:11 | **L4nsd**: Bat Dragon (FR), Toaster Hat | **ri0txh**: African Wild Dog (NFR), Mini Pig (MFR) |
-| 01:11 | **lilbugnumber1**: Snowy Cookie | **MoonlightMomma**: Retired Egg ×9 |
-| 01:11 | **M4n0n_02**: Flaming Fox (MFR) | **Lingling111206**: Vanilla Penguin (MFR), 2022 Birthday Party Horn |
-| 01:11 | **fourmissedcalIs**: Snow Owl (MFR), Slimingo (MR), Cow Calf (MR), Sloth (MFR), T-Rex (NFR), Skelicorn (MFR), Influencer Gibbon (NFR), Octopus (NR), Super Saru (NFR) | **amvggtradingalt9**: Mini Pig (FR) |
-| 01:11 | **Sxnny_Kylie**: Goose (FR), Great Pyrenees (MFR) | **mezy_XD**: Dalmatian (FR) |
-| 01:11 | **Samfrava190**: Ride-A-Pet Potion | **wonhotimes**: Crystal Egg ×18 |
-| 01:11 | **minismudgepanda**: Cabbit (R), Ride-A-Pet Potion ×2, Pet Handler Pro Certificate, Chocolate Dutch Guinea Pig | **misakoyr**: Goose |
-| 01:11 | **L4nsd**: African Wild Dog (NFR), Mini Pig (MFR) | **supixee**: Cryptid (MFR) |
-| 01:11 | **Skxnny_777**: Dango Penguins, Kraken | **julkaxdma**: Reindeer Dragon (FR) |
-| 01:11 | **ddelicateblossom**: Hooray ×3 | **Osakana63**: Paint Sealer ×9 |
-| 01:11 | **Derpomtis**: Goose (FR) | **ANDY_245780**: Mule (MR), Mini Schnauzer (MFR) |
+| 01:26 | **victoriabr394**: Ride-A-Pet Potion, Red Crowned Crane, Ornate Horned Frog | **iiiPinkyBlossomx**: Chocolate Dutch Guinea Pig |
+| 01:26 | **TMDung20**: Ride-A-Pet Potion ×4 | **Urfavorite1225**: Aussie Egg |
+| 01:26 | **rabbits48484**: Bush Elephant (MFR), Giant Panda, Goose (MFR), Dalmatian (FR), Owlbear (MFR), Christmas Pudding Pup (MFR) | **kaibodydump**: Cryptid (MFR) |
+| 01:26 | **mylifeisruined11**: Catte, Pupcicle (N), River Otter (M) | **Mayobunni**: Catte (N) |
+| 01:26 | **miasuperq**: Haetae (FR), Fly-A-Pet Potion | **carlosyt_21**: Cabbit (NFR) |
+| 01:26 | **Rainbows2155**: Sasquatch (MFR), Clover Cow (MFR), Aussie Egg ×2, Golden Albatross (NR), Gilded Snake (N), Dark Choccybunny (N), Sloth (NFR) ×2, Ride-A-Pet Potion ×3 | **WhiteJackk4**: Turtle (FR) |
+| 01:26 | **mimirelic**: Lebkuchilla (MFR) | **mizixzy**: Unicorn Horn |
+| 01:26 | **8qgdiw9**: Reindeer Dragon ×10 | **LilybellE_27**: Ride-A-Pet Potion |
+| 01:26 | **llanprolol1**: Hedgehog (FR), Fly-A-Pet Potion | **MarsiuuDP3**: Strawberry Shortcake Bat Dragon (FR), Harp Seal (MFR), Pig |
+| 01:26 | **emigelp22**: Meerkat | **Keityoanpurlo**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
+| 01:26 | **MyMain_Looking4Done**: Sushi Penguin (MFR), Lamb (MFR), Firefly (MFR), Toaster Hat, Halo | **Marystuart42**: Cupid Dragon (MFR) |
+| 01:26 | **zombi_Meow67**: Sakura Spirit (R), Bat (MFR), Ride-A-Pet Potion | **adoptmeplayer293791**: Arctic Fox (R) |
+| 01:26 | **yvjeiin**: Ride-A-Pet Potion | **Alli_jenny6**: Burger Boots |
+| 01:26 | **Tree092109**: Fly-A-Pet Potion ×10 | **iiiPinkyBlossomx**: Ride-A-Pet Potion ×18 |
+| 01:26 | **Lifesword_PlaysYT**: Ride-A-Pet Potion | **iiiPinkyBlossomx**: Crystal Egg ×18 |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
