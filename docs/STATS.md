@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 06:56 UTC by the scrape workflow._
+_Updated 2026-12-20 07:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 06:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 67,901 | 2026-12-20T06:55 |
-| elve | 40 | 76,916 | 2026-12-20T06:55 |
+| amvgg | 40 | 68,084 | 2026-12-20T07:00 |
+| elve | 40 | 76,973 | 2026-12-20T07:01 |
 
-## AMVGG completed trades: 192,594 total
+## AMVGG completed trades: 192,620 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 1,292 |
+| 2026-12-20 | 1,318 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 06:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:55 | **nikito4ka567a**: Candyfloss Chick (R) | **jam0khurt**: Ride-A-Pet Potion ×15, Fly-A-Pet Potion ×2 |
-| 06:55 | **emilyxmaxlove**: Spring Bunny Hood, Spring Bunny Nose, Pink Heart Glasses | **Adoretinyx**: Strawberry Hatchlings (FR), Ride-A-Pet Potion |
-| 06:55 | **Contingency_Queen645**: Sushi Penguin, Chocolate Dutch Guinea Pig | **uqxiyeol**: Pet Handler Pro Certificate, Crystal Egg |
-| 06:55 | **Jollyfun213**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion | **nikito4ka567a**: Turtle (FR) |
-| 06:55 | **sugaryhimes**: Shadow Dragon (NFR), Owl (FR) ×2 | **Franciscobson**: Owl (MFR) |
-| 06:55 | **Va1sXx**: Orange Butterfly ×2 | **tyjei736**: Solaris |
-| 06:55 | **Iadyofneptune**: Paint Sealer ×14 | **melinaftu**: Kid Goat (M) |
-| 06:55 | **reajeamg**: Reindeer Dragon ×18 | **Colossious**: Pet Handler Pro Certificate |
-| 06:55 | **Angelich_MM2**: Hedgehog (FR) | **Retorn011**: Dalmatian (R), Crocodile, Pet Handler Pro Certificate, Ride-A-Pet Potion |
-| 06:55 | **qwlliix**: Cow (FR), Frost Fury (FR), Fly-A-Pet Potion, Gemstone Egg | **ekitten9934**: Goose (FR) |
-| 06:55 | **arcenclaire**: Dragonfruit Fox, Dango Penguins | **Gjhkgjhhfjhkjgl**: Pet Handler Pro Certificate |
-| 06:55 | **noelleroan234**: Kangaroo (FR), 2022 Birthday Cupcake Shoes, Stray Cat Dragon (M), Hooray Pink Mega Neon Paint | **ylioru**: Haetyphoon (MFR) |
-| 06:55 | **Skott165**: Snowy Cookie ×2, Snowy Walrus ×16 | **SerialFlex**: Fly-A-Pet Potion |
-| 06:55 | **Birdee0264**: Zombie Chick (N), Blue Jay (N) | **lawersdcc**: Ride-A-Pet Potion |
-| 06:55 | **preppygirlyalt12**: Reindeer Dragon ×16 | **LagnerVove**: Halloween Slime Mega Neon Paint, Frosty Glow Mega Neon Paint |
+| 07:00 | **WhinyBuny**: Owl (FR), Peppermint Penguin (FR) ×2 | **Xxskibidy67**: Frost Dragon (FR) |
+| 07:00 | **msxnr**: Haetyphoon | **Qu33nDQCrimsonO19932**: Unicorn (FR) |
+| 07:00 | **xLesxox**: Lebkuchilla, Reindeer Dragon ×3, White Chef Hat, Glamicorn Purse Pet | **spacekitten163**: Fly-A-Pet Potion |
+| 07:00 | **Yokiimono**: Mochi Meow (N), Retired Egg | **epngle**: Mochi Meow (N) |
+| 07:00 | **Shadx_1553**: Giant Panda (FR), Panda (MFR), Meerkat (R) | **Lilly_Happy3006**: Fairy Bat Dragon (MFR), Toaster Hat |
+| 07:00 | **sightcanbehere**: Reindeer Dragon ×12, Basic Egg | **taffy_unicorn1**: Lebkuchilla |
+| 07:00 | **GPGalayxigirl**: Ride-A-Pet Potion | **sightcanbehere**: Reindeer Dragon ×10 |
+| 07:00 | **dsxrve**: Tilcayo | **Liza_r123456**: Arctic Fox (FR), Lebkuchilla |
+| 07:00 | **asahimystic**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 | **Paipapaprapaa**: Jellyfish |
+| 07:00 | **Mmkayy_byee**: 2022 Birthday Cake | **Adrey0170**: Unicorn Horn |
+| 07:00 | **Nemes_1001**: Munchkin Cat, Zombie Wolf (R), Puffer Fish, Cerberus (R) | **camiilita_7w7**: Crocodile (FR) |
+| 07:00 | **TERENZ_OMG**: Hare (MFR), Mini Pig (R), Hot Doggo (FR), Cabbit (R), Munchkin Cat (NR), Turtle (FR), Tilcayo, Munchkin Cat, Midnight Dragon (FR) | **Slimeswaztaken44**: Frost Dragon (FR) |
+| 07:00 | **CheetahZapz**: Pterodactyl (MFR), Poison Dart Frog (MFR) | **xluvvmel**: Halloween Evil Dachshund (MFR) |
+| 07:00 | **PolinaCatLoveRoblox**: Amami Rabbit (MFR) | **jellyfish1248396**: Horse And Carriage, Husky (NFR) |
+| 07:00 | **peachyhow**: Crystal Egg, Pinkypillar | **roblos32501**: Orbweaver Glider |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
