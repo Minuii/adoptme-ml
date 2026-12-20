@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 06:46 UTC by the scrape workflow._
+_Updated 2026-12-20 06:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 06:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 67,532 | 2026-12-20T06:45 |
-| elve | 40 | 76,384 | 2026-12-20T06:46 |
+| amvgg | 40 | 67,901 | 2026-12-20T06:55 |
+| elve | 40 | 76,916 | 2026-12-20T06:55 |
 
-## AMVGG completed trades: 192,561 total
+## AMVGG completed trades: 192,594 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 1,259 |
+| 2026-12-20 | 1,292 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 06:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:40 | **mochibbiyo**: Hamster | **Rawr_forme0**: Chihuahua |
-| 06:40 | **giafine**: Water Rabbit (M), Ride-A-Pet Potion | **WinterDying**: Super Saru (MFR) |
-| 06:40 | **oxlvrox**: Chocolate Dutch Guinea Pig | **jellofox2009**: Paint Sealer ×16 |
-| 06:40 | **iiiPinkyBlossomx**: Crystal Egg ×18 | **ariel2014kho**: Ride-A-Pet Potion |
-| 06:40 | **NURSAUKZ**: Cabbit (R), Ride-A-Pet Potion | **KlaraCookieFan**: Fairy Bat Dragon (FR), Candicorn (FR) |
-| 06:40 | **avroranekaya**: Puffer Fish | **Yiju0225**: Ride-A-Pet Potion |
-| 06:40 | **LieuweGeerte07**: Turtle (FR) | **w_dvni**: Lebkuchilla (MFR) |
-| 06:40 | **mesmerizcd**: Peppermint Penguin (MFR), Majestic Pony (MFR), Unicorn (MFR) | **XWanwanxX**: Cabbit (MFR) |
-| 06:40 | **tomioka_giyuv1**: Parrot (FR), Turtle (FR), Kangaroo (FR), Flamingo (R), Harp Seal (MFR), Elephant, Werewolf (R) | **Luna_SanUwuUvu**: Frost Dragon (FR) |
-| 06:40 | **Khadiheart**: Ride-A-Pet Potion | **NEFORKORYAGA**: Mochi Meow (N) ×2 |
-| 06:40 | **fox_100l**: Hot Doggo (R) | **kaiinickk1**: Peppermint Penguin (FR), Many Mackerel |
-| 06:40 | **raccoonybaloony**: Reindeer Dragon ×12 | **LagnerVove**: Ride-A-Pet Potion |
-| 06:40 | **SanjiMyBeloveddd**: Golden Penguin (MFR), Puffin (MFR), Vanilla Penguin (MFR) | **PRODAZA_STARPETS**: Cryptid (FR) |
-| 06:40 | **Gnkhfcd**: Cryptid (FR), Peppermint Penguin, Siamese Cat (FR), Kitty Bat (MFR), Ghostly Cat (M), Fly-A-Pet Potion | **PRODAZA_STARPETS**: Parrot (FR) |
-| 06:40 | **Ipadbetty**: Ride-A-Pet Potion | **lapotaxie_ECM**: Lebkuchilla |
+| 06:55 | **nikito4ka567a**: Candyfloss Chick (R) | **jam0khurt**: Ride-A-Pet Potion ×15, Fly-A-Pet Potion ×2 |
+| 06:55 | **emilyxmaxlove**: Spring Bunny Hood, Spring Bunny Nose, Pink Heart Glasses | **Adoretinyx**: Strawberry Hatchlings (FR), Ride-A-Pet Potion |
+| 06:55 | **Contingency_Queen645**: Sushi Penguin, Chocolate Dutch Guinea Pig | **uqxiyeol**: Pet Handler Pro Certificate, Crystal Egg |
+| 06:55 | **Jollyfun213**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion | **nikito4ka567a**: Turtle (FR) |
+| 06:55 | **sugaryhimes**: Shadow Dragon (NFR), Owl (FR) ×2 | **Franciscobson**: Owl (MFR) |
+| 06:55 | **Va1sXx**: Orange Butterfly ×2 | **tyjei736**: Solaris |
+| 06:55 | **Iadyofneptune**: Paint Sealer ×14 | **melinaftu**: Kid Goat (M) |
+| 06:55 | **reajeamg**: Reindeer Dragon ×18 | **Colossious**: Pet Handler Pro Certificate |
+| 06:55 | **Angelich_MM2**: Hedgehog (FR) | **Retorn011**: Dalmatian (R), Crocodile, Pet Handler Pro Certificate, Ride-A-Pet Potion |
+| 06:55 | **qwlliix**: Cow (FR), Frost Fury (FR), Fly-A-Pet Potion, Gemstone Egg | **ekitten9934**: Goose (FR) |
+| 06:55 | **arcenclaire**: Dragonfruit Fox, Dango Penguins | **Gjhkgjhhfjhkjgl**: Pet Handler Pro Certificate |
+| 06:55 | **noelleroan234**: Kangaroo (FR), 2022 Birthday Cupcake Shoes, Stray Cat Dragon (M), Hooray Pink Mega Neon Paint | **ylioru**: Haetyphoon (MFR) |
+| 06:55 | **Skott165**: Snowy Cookie ×2, Snowy Walrus ×16 | **SerialFlex**: Fly-A-Pet Potion |
+| 06:55 | **Birdee0264**: Zombie Chick (N), Blue Jay (N) | **lawersdcc**: Ride-A-Pet Potion |
+| 06:55 | **preppygirlyalt12**: Reindeer Dragon ×16 | **LagnerVove**: Halloween Slime Mega Neon Paint, Frosty Glow Mega Neon Paint |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
