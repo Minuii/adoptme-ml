@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 15:56 UTC by the scrape workflow._
+_Updated 2026-12-20 16:14 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 15:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 87,045 | 2026-12-20T15:55 |
-| elve | 40 | 97,756 | 2026-12-20T15:55 |
+| amvgg | 40 | 87,239 | 2026-12-20T16:14 |
+| elve | 40 | 97,802 | 2026-12-20T16:14 |
 
-## AMVGG completed trades: 194,991 total
+## AMVGG completed trades: 195,091 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 3,689 |
+| 2026-12-20 | 3,789 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 15:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:55 | **yelliebean1**: Crystal Egg ×18 | **Dangermousefan0**: Ride-A-Pet Potion |
-| 15:55 | **omniprese_nt**: Kangaroo (FR), Nessie (NFR), Kangaroo (NFR) | **RBstela**: Rainbow Maker |
-| 15:55 | **pinkprincesspropro**: Chihuahua | **gachrobl123**: Albino Bat |
-| 15:55 | **Elfqii**: Ride-A-Pet Potion ×12 | **Kotik_22822883**: Munchkin Cat (R) |
-| 15:55 | **OBVRI55**: Clownfish, Bauble Buddies, Puptune, Grave Owl, Chihuahua, Sprout Snail, Mirai Moth, Glyptodon, Scarlet Butterfly, Pink Betta Fish, Chipmunk, Toasty Red Panda, Cow Calf, Koala, Bunny Swirl, Red Squirrel, Squid, Candy Cane Snail | **Dinkarrt**: Chihuahua (MR) |
-| 15:55 | **kisikmeow_3**: Kangaroo (FR), Turtle (FR) | **5689kgf02**: Goose (FR) |
-| 15:51 | **roblox_user_8741108891**: Orchid Butterfly (R), 1000 Bucks Silk Bag | **couldntbe_rey**: Candicorn (NFR), Candicorn (R), Ice Cream Hermit Crab (N), Lebkuchilla (NFR) |
-| 15:51 | **Lizzyl_vr**: Royal Carriage | **pnkstrzfy**: Crystal Egg ×16 |
-| 15:51 | **CloudAMs**: Reindeer Dragon ×15 | **TurningToYou**: Ride-A-Pet Potion |
-| 15:51 | **BambooIThink**: Christmas Pudding Pup (FR), Kitty Bat (MFR) | **pacetes41**: Christmas Pudding Pup (NFR) |
-| 15:51 | **Zehelic**: Dalmatian (FR), Jester Dragon | **harucatx**: Turtle (FR), Kangaroo (FR) ×2 |
-| 15:51 | **makcik_sakinah30**: Ride-A-Pet Potion | **st1rawsiee**: Crystal Egg ×18 |
-| 15:51 | **regina_12z**: Turtle (FR) | **Koshka_Alinka8**: Fly-A-Pet Potion ×14 |
-| 15:51 | **shop_accaunt**: Cryptid (FR), Admin Abuse Box | **1mpactOO**: Haetae (FR) |
-| 15:51 | **kuromibny**: Clementine Owl | **sofa474689**: Retired Egg ×4 |
+| 16:14 | **boba1ovess**: Angel Wings, Ring-Tailed Lemur (NFR), Ride-A-Pet Potion ×2 | **Cinzsins**: Christmas Pudding Pup (MFR) |
+| 16:14 | **Dinkarrt**: Red Squirrel, Chihuahua, Clownfish | **santaqatita**: Ride-A-Pet Potion |
+| 16:14 | **Koshka_Alinka8**: Christmas Pudding Pup | **grijfe8r**: Fly-A-Pet Potion ×2 |
+| 16:14 | **Girl150400**: Endangered Egg ×5 | **vryxsian**: Cracked Egg ×10 |
+| 16:14 | **GONEP12Y**: Candicorn (R) | **Katya_1922**: Jester Dragon (NFR) |
+| 16:14 | **isabff_yt**: Arctic Hare (N), Jacobin Pigeon (M), Alicorn | **vespersil**: Ride-A-Pet Potion |
+| 16:14 | **krytoutwix**: Moonpine, Narwhal, Nurse Shark, Nutcracker Squirrel, Oryx, Ostrich, Ox, Pandaguin Glooptodog, Pilot Gull, Poison Dart Frog, Seahorse, River Otter, Shetland Pony Dark Brown | **imapuddinglover**: Ride-A-Pet Potion |
+| 16:14 | **nataliesmwaaa**: Mochi Meow (MFR) | **ise_0889**: Ezo Flying Squirrel (MFR) |
+| 16:14 | **tutia142582**: Kangaroo (FR), Pig, Spring Bunny Hood, Aussie Egg, Elf Hat, Pink Cat Ear Headphones | **dashadkm**: Cabbit (FR) |
+| 16:14 | **austytedgirl**: Fly-A-Pet Potion ×15, Pet Handler Pro Certificate ×3 | **Basilisk345s**: Cow (FR) |
+| 16:14 | **smurf_578**: Snow Globe Box ×18 | **xoxsasha0**: Ride-A-Pet Potion |
+| 16:14 | **AngelCatPi**: Dragon ×2, Reindeer Dragon, Stray Cat Dragon, Shadow Dragon Ducky, Nutcracker Squirrel ×2, Snowman | **Kartofelina_RU**: Ride-A-Pet Potion |
+| 16:14 | **Lasagnalover391**: Grave Owl (M) | **ashleydumpVv**: Fly-A-Pet Potion ×2 |
+| 16:14 | **Celina_kmz**: Goose (R) | **5ii5tthnrhhn**: Goose, Bready Necklace |
+| 16:14 | **AMINO4KA7U**: Hedgehog (FR), Tanuki (N) | **SkaterPlayzQueen2016**: Ring-Tailed Lemur (FR), Elephant (FR), Sugar Glider (FR), Border Collie (FR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
