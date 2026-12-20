@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 17:11 UTC by the scrape workflow._
+_Updated 2026-12-20 17:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 17:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 89,866 | 2026-12-20T17:11 |
-| elve | 40 | 100,861 | 2026-12-20T17:10 |
+| amvgg | 40 | 90,052 | 2026-12-20T17:15 |
+| elve | 40 | 100,919 | 2026-12-20T17:16 |
 
-## AMVGG completed trades: 195,468 total
+## AMVGG completed trades: 195,517 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 4,166 |
+| 2026-12-20 | 4,215 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 17:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:11 | **surgeek**: Puptune (N), Fly-A-Pet Potion ×3, Lebkuchilla ×2 | **nameless_95**: Puptune (MFR) |
-| 17:11 | **Bixiqz**: Peppermint Penguin (FR) ×2, Candicorn (FR), Candicorn, Panda Pal | **lovelygirlheha**: Evil Unicorn (FR) |
-| 17:11 | **tkmbfr**: Chihuahua | **Maryyxflowerr**: Cat |
-| 17:11 | **3anyda_xd**: Patchy Bear, Otter (N), Dracula Fish, Zombie Chick | **ruuwyiii**: Retired Egg ×10 |
-| 17:11 | **TAYA_CYXAPUK**: Blue Betta Fish, Pain au Chat, Diamond Dragon ×2, Cattuccino, Sneak Weasel (N) | **Altapok83**: Ride-A-Pet Potion |
-| 17:11 | **xen4sz**: Latte Kitsune (MFR), Moose Calf (MFR), Frostbite Cub (MR) | **seanconcannon**: Cabbit (NFR) |
-| 17:11 | **D8RYY**: Lion Cub (MFR), Alley Cat (MFR), Unicorn Horn, Ice Cream Cone Hat, Firefly (MFR) | **Sandy_56780**: Owl (FR) |
-| 17:11 | **mariellastarpets**: Goose (MFR), Ice Cream Cone Hat | **Sunsetsaremine**: Crow (NFR) |
-| 17:11 | **Nasty_7392**: Fairytale Egg | **gachrobl123**: Orangutan |
-| 17:11 | **Nasty_7392**: Fairytale Egg | **gachrobl123**: Parakeet |
-| 17:11 | **mctallicaa**: Siamese Cat (N), Goose (FR), Goose (R) ×2, Goose (N), Kangaroo (FR), Munchkin Cat | **zumiiyz**: Parrot (NFR) |
-| 17:11 | **Cupidschokehold5**: Candyfloss Chick (NR) | **yxvhchcgxyf_1234**: Pink Cat (NFR), Unicorn Horn, Aurora Fox (NFR), Dragonfruit Fox (NR), Fly-A-Pet Potion |
-| 17:11 | **jatinrawat12**: Turtle (FR) | **kollooks**: Fly-A-Pet Potion ×15 |
-| 17:11 | **TERENZ_OMG**: Cabbit (FR) | **21kcloudxX**: Strawberry Shortcake Bat Dragon (FR) |
-| 17:11 | **donnotinteract**: Pelican | **COCN_XNY**: Turtle (R), Unicorn |
+| 17:15 | **AmiyahW32**: Rhino | **Bobalov3raltacc**: Ride-A-Pet Potion |
+| 17:15 | **muniradypa**: Reindeer Dragon ×12 | **Herichounet**: Ride-A-Pet Potion |
+| 17:15 | **Mashka02015**: Ride-A-Pet Potion | **camiilita_7w7**: Great Pyrenees, Frostclaw |
+| 17:15 | **rbatatinha4366**: Ancient Dragon (FR), Dragon ×3, Clockwork Mouse (N), Gumball Caterpillar ×2 | **vermiinqqz**: Ride-A-Pet Potion |
+| 17:15 | **kdksksk10_10**: Lunar Tiger (N), Milk Choccybunny (N), Ocelot (N), Mummy Spider (N), Black Rhino (N), Pandaguin Glooptodog (N), Caramelgeist (N) | **vermiinqqz**: Ride-A-Pet Potion |
+| 17:15 | **so_imJoys**: Chocolate Dutch Guinea Pig (N) | **Cinnamorollofficials**: Dango Penguins ×2, Ride-A-Pet Potion ×4 |
+| 17:15 | **LieuweGeerte07**: Fairy Bat Dragon (FR) | **COOK_hani**: Strawberry Hatchlings ×3 |
+| 17:15 | **sonih_233**: Clockwork Mouse (M), Mouse (N), Pandaguin Glooptodog (N), Thunderfisher (N) | **elizabethcandii**: Ride-A-Pet Potion |
+| 17:15 | **Zarinka564**: Bready Necklace | **Alexsandra22087**: Ride-A-Pet Potion |
+| 17:15 | **ADOPTME_BOT2143**: Cabbit (R), Turtle (FR), Sugar Glider (R) | **Pusteblume_204**: Cryptid (FR) |
+| 17:15 | **itemhouse1**: Siamese Cat (R), Turtle (FR) | **COOK_hani**: Arctic Reindeer (FR) |
+| 17:15 | **koko_di123**: Kangaroo (NFR) | **glxvixlll**: Siamese Cat (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 |
+| 17:15 | **austytedgirl**: Cow (FR) ×2, Cabbit (FR) ×2 | **YUYUKI7_DOSHIRAK**: Crow (FR) |
+| 17:15 | **Laktozik1**: Sugar Glider (FR), Hot Doggo (R) | **SkaterPlayzQueen2016**: Hedgehog (FR) |
+| 17:15 | **luvyerh**: Cow (FR) | **camiilita_7w7**: Pig (FR) ×2, Pig (R), Ride-A-Pet Potion, Puffer Fish, Royal Palace Spaniel (R), Ancient Dragon |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
