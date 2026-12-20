@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 04:16 UTC by the scrape workflow._
+_Updated 2026-12-20 04:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 04:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 62,458 | 2026-12-20T04:15 |
-| elve | 40 | 70,464 | 2026-12-20T04:16 |
+| amvgg | 40 | 62,799 | 2026-12-20T04:25 |
+| elve | 40 | 71,075 | 2026-12-20T04:25 |
 
-## AMVGG completed trades: 192,123 total
+## AMVGG completed trades: 192,148 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 821 |
+| 2026-12-20 | 846 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 04:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:15 | **Sankup928**: Giraffe (FR) | **Marilynbrandt662**: Strawberry Tortle (MFR), Goose (R), Brown Bear (NFR), Peppermint Penguin (FR), Siamese Cat (R), Elephant (FR), Mermicorn (FR) |
-| 04:15 | **Lianana53**: Snow Globe Box ×18 | **nnoixz**: Ride-A-Pet Potion |
-| 04:15 | **AllyySco**: Giant Panda (R) | **girl_scouts192**: Balloon Unicorn (FR), Ride-A-Pet Potion ×2, Cotton Candy Hat, Ghost Bunny, Thinking Hat |
-| 04:15 | **CahayaTimurBarat**: Crystal Egg ×18 | **estrella654319**: Ride-A-Pet Potion |
-| 04:15 | **ilovecatsforeve5**: Blue Ringed Octopus | **tyjei736**: Catte |
-| 04:15 | **Bunviipaws**: Halo ×2, 2022 Birthday Party Hat, 2022 Birthday Cupcake Shoes, Rain Cloud Hat, Pancake Stack, Spring Bunny Feet ×2, Spring Bunny Nose | **vivvlly**: African Wild Dog (FR) |
-| 04:15 | **Snowquey**: Arctic Fox, Ride-A-Pet Potion ×5 | **02_Hxl**: Crocodile (R) |
-| 04:15 | **CheetahZapz**: Bunny Swirl (MFR) | **806abby**: Chipmunk (MR), Ride-A-Pet Potion |
-| 04:15 | **trustaheart**: Crimson Cape | **Army_q110214**: Corgi |
-| 04:15 | **RobinInnit15**: Ranger Beaver (MFR) | **st4raxs_09**: Werewolf (R), Toasty Red Panda |
-| 04:15 | **trecnor**: Alpaca (R), Ride-A-Pet Potion, Kangaroo (FR) | **Jellybeans_8789**: Giant Anteater (NFR), Giant Anteater (N) |
-| 04:15 | **Abdulazizm_2011**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×8 | **vincecarlthe1**: Munchkin Cat |
-| 04:15 | **imsoprettygiirl**: Lebkuchilla (N) | **unicorn59559**: Ride-A-Pet Potion ×6 |
-| 04:15 | **Hungry_Sleppy**: Cryptid (R), Parrot (FR), Matcha Cat (R) | **sophzuki16**: Frost Dragon (FR) |
-| 04:15 | **Rose1616160**: Fly-A-Pet Potion | **SuperIndo_123**: Velocirooster |
+| 04:25 | **kindrgrten0_o**: Harp Seal, Ride-A-Pet Potion | **PH_HYPER**: Bunny Stroller |
+| 04:25 | **sugarcoaht**: Halo | **goId_ie**: 2022 Birthday Party Hat, Pet Handler Pro Certificate, Ice Cream Cone Hat |
+| 04:25 | **sugarcoaht**: Goose ×2, Alpaca, Alpaca (R), Mini Pig, Siamese Cat, Mermicorn (NR), Majestic Pony (MFR) | **Angelfromdarkness_0**: Cabbit (MFR) |
+| 04:25 | **AnaPugYT**: Ride-A-Pet Potion | **Vikic_6767**: Crystal Egg ×18 |
+| 04:21 | **kil_22gg**: 2022 Birthday Party Hat, Golden Lettuce | **24xJoys**: Turtle (FR) |
+| 04:21 | **Babyofy5**: Yeti (NFR), Tree Kangaroo (R) ×2, Brown Springer Spaniel | **altmityanitsa**: Royal Mistletroll |
+| 04:21 | **Icecrymmxm**: Glider, Sushi Penguin, Pudding Cat | **jus4trading**: Ride-A-Pet Potion ×3 |
+| 04:21 | **liofe1**: Shark Swimcap, Snowy Mammoth (M), Dog House Stroller | **albina_52uwu**: Fly-A-Pet Potion |
+| 04:21 | **manucraftyt01tina**: Kangaroo (R) | **Ryoko_TheS1lly**: Candicorn, Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 04:21 | **cxar_25**: Crow (FR) | **Tw1il1ight**: Kangaroo (FR) ×5, Kangaroo ×3, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 04:21 | **foxxadmier**: Ride-A-Pet Potion, Cockroach | **XWanwanxX**: Lebkuchilla |
+| 04:21 | **lxckynagi**: Lebkuchilla | **mintyacc1**: Ride-A-Pet Potion |
+| 04:21 | **Yourfave_Max**: Jacobin Pigeon (MR) | **Alexasad123**: Skelebat (N) |
+| 04:21 | **DoughnutDucks**: Tortuga de la Isla, Fly-A-Pet Potion | **coffeelovrdiego**: Harp Seal (NFR) |
+| 04:21 | **IsGodGat**: Ring-Tailed Lemur (NFR), Unicorn (MFR), Pretty Pony (NFR) | **Lenny_Isales777**: Peppermint Penguin (FR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
