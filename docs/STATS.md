@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 14:31 UTC by the scrape workflow._
+_Updated 2026-12-20 14:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 14:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 83,802 | 2026-12-20T14:30 |
-| elve | 40 | 94,078 | 2026-12-20T14:31 |
+| amvgg | 40 | 84,162 | 2026-12-20T14:40 |
+| elve | 40 | 94,651 | 2026-12-20T14:40 |
 
-## AMVGG completed trades: 194,461 total
+## AMVGG completed trades: 194,521 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 3,159 |
+| 2026-12-20 | 3,219 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 14:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:30 | **mxruth01**: Snowy Fox (M), Fly-A-Pet Potion ×5 | **zerotogoodpetsadm**: Turtle (FR) |
-| 14:30 | **Altapok83**: Ride-A-Pet Potion | **krytoutwix**: Gecko, Ghost Wolf, Gibbon, Gummy Guana, Ibis, Ice Cube, Indian Leopard, Jumpscare, Lunar Tiger, Mexican Wolf, Merhorse, Monkey |
-| 14:30 | **Xyq_QwQ**: Chihuahua | **caxapoK675849**: Retired Egg ×8 |
-| 14:30 | **hyr9fw**: Kangaroo (FR), Pig, Bready Necklace | **Itzz_mee366**: Lamb (MFR) |
-| 14:30 | **theycallmerubbie**: Sailor Cap, Ice Cream Cone Hat | **mikepower240508**: Swan (NFR) |
-| 14:30 | **shykissed**: Alpaca (MFR), Sugar Glider (MFR), Rainbow Maker | **ruralurbanmigration**: Cryptid (MFR) |
-| 14:30 | **sugaraxoltlover**: Siamese Cat (MR), Lion Cub (MFR), Alley Cat (MFR), Rainbow Maker | **vctester1231**: Hot Doggo (MFR), Latte Kitsune (NFR), Tortuga de la Isla (R), Meerkat (R), Fly-A-Pet Potion |
-| 14:30 | **Kooruja**: Ride-A-Pet Potion ×16 | **Adoptmestocks3000**: Bush Elephant |
-| 14:30 | **honeybiscuits24**: Ice Cream Cone Hat | **Mikyy_ri**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 14:30 | **Hokky_q**: Strawberry Hatchlings (FR), Fly-A-Pet Potion | **Gluminnn**: Arctic Fox (FR) |
-| 14:30 | **abscbngma123456**: Crystal Egg ×18 | **CEMEH_HOCKOB**: Ride-A-Pet Potion |
-| 14:30 | **CEMEH_HOCKOB**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
-| 14:30 | **v1may1v**: Cabbit (R) | **dadashghashang**: Munchkin Cat (FR), Sea Slug (FR), Arctic Fox (FR), Dancing Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 14:30 | **Yasaas13**: Harp Seal (N) | **PixiePawsTrade**: Dragonfruit Fox ×5 |
-| 14:30 | **adoptrade12**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×9 | **JOOJAAI**: Turtle (FR) |
+| 14:40 | **Saleco333222**: Chocolate Dutch Guinea Pig (MFR), Yeti (MFR) | **obv1joowe**: Unicorn Horn ×2 |
+| 14:40 | **the6thbaby**: Crystal Egg ×18 | **rxberta_01**: Pain au Chat (N) |
+| 14:40 | **Turbink**: Strawberry Shortcake Bat Dragon (NFR), Candicorn (NFR), Fairy Bat Dragon (FR), Leopard Cat (MR) | **Elwanizk**: Parrot (FR) |
+| 14:40 | **febrinabby**: Rainbow Stroller | **daisyfun234**: Fly-A-Pet Potion |
+| 14:40 | **iisakurarblx**: Peppermint Penguin (NFR), Cow (NFR), Meerkat, Ride-A-Pet Potion | **Patriot0750**: Goose (FR), Cabbit (R), Goose (NFR) |
+| 14:40 | **FiresMiress**: Peppermint Penguin, Honey Badger, Ride-A-Pet Potion | **NomZixxx**: Kangaroo (FR) ×2 |
+| 14:40 | **kittynaam**: Shark Puppy (NFR), Ride-A-Pet Potion, Unicorn (R), Onza (M) | **Yowsplll8**: Hot Doggo (FR) |
+| 14:40 | **alina39482**: Pet Handler Pro Certificate ×7, Ride-A-Pet Potion | **rafael32087**: Border Collie (R) |
+| 14:40 | **AnitaGame08**: Dalmatian (FR), Cow (FR) | **guebocioconsal**: Cryptid (FR) |
+| 14:40 | **Sksisisisiskskjssja**: Birthday Butterfly 2024 (R), Chocolate Labrador (MR), Clockwork Mouse (N) | **guchi_puchi95**: Ride-A-Pet Potion |
+| 14:40 | **Lxdyxx**: Strawberry Hatchlings (N) | **loiol1004**: Chocolate Dutch Guinea Pig (N) ×2, Unicorn Horn, Chocolate Dutch Guinea Pig |
+| 14:40 | **RosuMeIi**: Christmas Pudding Pup (MFR) | **adoptmegolden93**: Arctic Reindeer (FR), Ride-A-Pet Potion |
+| 14:40 | **sunFoxoxx**: Mermicorn (FR) | **hiEE123321**: Tilcayo, Candicorn, Spring Bunny Hood |
+| 14:40 | **ST4RDUST_REAPER**: Scorching Kaijunior, Kiwi Kiwi (N), Respectful Mustache | **Caba7Senpai**: Raccoon (MR) |
+| 14:40 | **svqh12**: Frost Dragon (FR), Cow (NFR), Ram (NFR), Strawberry Hatchlings (NFR) | **Marilynbrandt662**: Giraffe (FR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
