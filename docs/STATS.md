@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 07:56 UTC by the scrape workflow._
+_Updated 2026-12-20 08:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 07:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 69,999 | 2026-12-20T07:56 |
-| elve | 40 | 79,169 | 2026-12-20T07:55 |
+| amvgg | 40 | 70,167 | 2026-12-20T08:01 |
+| elve | 40 | 79,216 | 2026-12-20T08:01 |
 
-## AMVGG completed trades: 192,795 total
+## AMVGG completed trades: 192,799 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 1,493 |
+| 2026-12-20 | 1,497 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,6 +39,10 @@ _Updated 2026-12-20 07:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:01 | **AesthetxcPeach**: Lebkuchilla ×10 | **OBV1XIVA**: Toaster Hat |
+| 08:01 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **Mahogany_cheese**: Lebkuchilla |
+| 08:01 | **DanielgamerXD125**: Owl (FR), Turtle (FR), Flamingo (FR), Kangaroo (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Glyptodon (N) | **skwiizix**: Frost Dragon (FR) |
+| 08:01 | **DRZeBRol**: Fairy Bat Dragon (FR), Ride-A-Pet Potion | **Adrey0170**: Turtle (FR) |
 | 07:56 | **Kooprxz44**: Bat Dragon (FR) ×2, Goose ×6, Cabbit ×3, Cabbit (R), Mini Pig (FR), Peppermint Penguin (FR) | **21kStock**: Giant Panda (MFR) |
 | 07:56 | **DoughnutDucks**: Fly-A-Pet Potion ×2, Spring Bunny Nose | **diupzp**: Harp Seal (NR) |
 | 07:56 | **AYTLOON**: Ride-A-Pet Potion | **Alisalolb0**: Onza (M) |
@@ -50,10 +54,6 @@ _Updated 2026-12-20 07:56 UTC by the scrape workflow._
 | 07:56 | **RobloxIsLif3z**: Zodiac Minion Chick ×3, Toxic Kaijunior ×3, Gemstone Egg, 2021 Uplift Butterfly, Electric Hornet | **zhqwexq**: Ride-A-Pet Potion |
 | 07:56 | **Waq1uxx**: Sweetheart Rat (MR) | **ETM_TOPG**: Fly-A-Pet Potion ×3 |
 | 07:56 | **XxwizzizxX**: Border Collie (R), Violet Butterfly | **pinkytedslovie**: Royal Mistletroll, Strawberry Penguin, Pet Handler Pro Certificate |
-| 07:56 | **Mizumi_yiku**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **love_sry0**: Flaming Fox (NFR) |
-| 07:56 | **zlobniy_mom**: Dark Choccybunny (N), Nautilus, Snowy Bear (N), Admin Abuse Egg, Royal Egg | **DrinkWarmWaer**: Ride-A-Pet Potion |
-| 07:56 | **CheetahZapz**: Frost Phoenix (NFR), Red Panda (MFR) | **Iasthrt**: Golden Jaguar (MFR) |
-| 07:56 | **Wea4ka3**: Fly-A-Pet Potion ×3 | **sjskbdbsnsks**: Danger Egg, Mythic Egg, Ocean Egg, Southeast Asia Egg ×2, Japan Egg ×7, Desert Egg, Moon Egg ×2 |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
