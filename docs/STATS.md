@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 07:46 UTC by the scrape workflow._
+_Updated 2026-12-20 07:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 07:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 69,642 | 2026-12-20T07:45 |
-| elve | 40 | 78,717 | 2026-12-20T07:46 |
+| amvgg | 40 | 69,999 | 2026-12-20T07:56 |
+| elve | 40 | 79,169 | 2026-12-20T07:55 |
 
-## AMVGG completed trades: 192,741 total
+## AMVGG completed trades: 192,795 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 1,439 |
+| 2026-12-20 | 1,493 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 07:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:40 | **likecutie23**: Peppermint Penguin (FR), Kangaroo (FR), Arctic Fox (R) ×2 | **2boots20**: Hedgehog (FR) |
-| 07:40 | **Bunny_189659**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×4 | **02_Hxl**: Pig (FR) |
-| 07:40 | **KebapciHasann**: Goose (NFR), Cow (FR) | **Dogcat9_998**: Shark Puppy (MFR), Frostbite Bear (R) |
-| 07:40 | **candicorn24hrs**: Black-Chested Pheasant (FR) | **letsgaurrbro**: Tilcayo |
-| 07:40 | **chery_2011**: Ram | **vaIxhrtz**: Lebkuchilla |
-| 07:40 | **bellaunicornprincesa**: Easter Bunny (MFR), Moose Calf, Candy Cane Snail ×4 | **isxwseenen**: Strawberry Hatchlings |
-| 07:40 | **lili270811**: Chocolate Chip Bat Dragon (FR) | **c_ischeese**: Majestic Pony (NFR), 2022 Birthday Confetti Cannon, 2022 Birthday Party Horn, Fly-A-Pet Potion |
-| 07:40 | **xLesxox**: Toy Poodle, Dire Wolf, Australian Kelpie, Koi Carp, Halloween Evil Dachshund, Red Fox, Eggnog Hare | **itsvaleriaotz**: Ride-A-Pet Potion |
-| 07:40 | **ekrrkrk15**: Sloth (R), Ancient Dragon (R) | **herb23012**: Ride-A-Pet Potion |
-| 07:40 | **robloxer_3614**: Munchkin Cat, Christmas Pudding Pup (R) | **omlisage_amvgg**: Rain Cloud Hat |
-| 07:40 | **DoughnutDucks**: Spring Bunny Hood, Fly-A-Pet Potion | **PARAZITKA14888**: Harp Seal (N) |
-| 07:40 | **donnotinteract**: Elephant (FR), Ride-A-Pet Potion ×2 | **ihaveacrushk02**: Kangaroo (FR) |
-| 07:40 | **TMDung20**: Ride-A-Pet Potion | **MM2_KP789**: Chocolate Dutch Guinea Pig |
-| 07:40 | **L3mon_Pl4ys**: Fly-A-Pet Potion ×6 | **bermido80**: Pig (R) |
-| 07:40 | **abcdfree22**: Unicorn (R), Fire Stallion (R), Snowy Cookie | **kakasha_156**: Ride-A-Pet Potion ×2 |
+| 07:56 | **Kooprxz44**: Bat Dragon (FR) ×2, Goose ×6, Cabbit ×3, Cabbit (R), Mini Pig (FR), Peppermint Penguin (FR) | **21kStock**: Giant Panda (MFR) |
+| 07:56 | **DoughnutDucks**: Fly-A-Pet Potion ×2, Spring Bunny Nose | **diupzp**: Harp Seal (NR) |
+| 07:56 | **AYTLOON**: Ride-A-Pet Potion | **Alisalolb0**: Onza (M) |
+| 07:56 | **KFC_chicken352**: Pain au Chat (N) | **Nastya_Gownastya**: Ride-A-Pet Potion |
+| 07:56 | **donnotinteract**: Alpaca (R), Jellyfish (F) | **Ranitaisback**: Munchkin Cat (NR), Chipmunk (M), Border Collie |
+| 07:56 | **D1v1ne_Muse**: Ride-A-Pet Potion | **aintjaeyun**: Mrs. Whiskerpips (N), Cherub Chipmunk (N), Old King Coal (N), Donkey (N) |
+| 07:56 | **cookiefanmercat**: Cozy Mistletroll | **Queen_BobaGirlx**: Retired Egg ×4 |
+| 07:56 | **MHE_HOPMkaka2**: Owl (FR), Shark Puppy, Munchkin Cat, Goose (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **isxwseenen**: Frost Dragon (FR) |
+| 07:56 | **RobloxIsLif3z**: Zodiac Minion Chick ×3, Toxic Kaijunior ×3, Gemstone Egg, 2021 Uplift Butterfly, Electric Hornet | **zhqwexq**: Ride-A-Pet Potion |
+| 07:56 | **Waq1uxx**: Sweetheart Rat (MR) | **ETM_TOPG**: Fly-A-Pet Potion ×3 |
+| 07:56 | **XxwizzizxX**: Border Collie (R), Violet Butterfly | **pinkytedslovie**: Royal Mistletroll, Strawberry Penguin, Pet Handler Pro Certificate |
+| 07:56 | **Mizumi_yiku**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **love_sry0**: Flaming Fox (NFR) |
+| 07:56 | **zlobniy_mom**: Dark Choccybunny (N), Nautilus, Snowy Bear (N), Admin Abuse Egg, Royal Egg | **DrinkWarmWaer**: Ride-A-Pet Potion |
+| 07:56 | **CheetahZapz**: Frost Phoenix (NFR), Red Panda (MFR) | **Iasthrt**: Golden Jaguar (MFR) |
+| 07:56 | **Wea4ka3**: Fly-A-Pet Potion ×3 | **sjskbdbsnsks**: Danger Egg, Mythic Egg, Ocean Egg, Southeast Asia Egg ×2, Japan Egg ×7, Desert Egg, Moon Egg ×2 |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
