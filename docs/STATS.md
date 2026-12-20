@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 02:40 UTC by the scrape workflow._
+_Updated 2026-12-20 02:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 02:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 59,107 | 2026-12-20T02:40 |
-| elve | 40 | 66,774 | 2026-12-20T02:40 |
+| amvgg | 40 | 59,281 | 2026-12-20T02:45 |
+| elve | 40 | 66,825 | 2026-12-20T02:46 |
 
-## AMVGG completed trades: 191,849 total
+## AMVGG completed trades: 191,877 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 547 |
+| 2026-12-20 | 575 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 02:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:40 | **1Biahsz_altx**: Ride-A-Pet Potion | **Dogcat9_998**: Nurse Shark (M) |
-| 02:40 | **elfiltx**: Chihuahua | **lleenho**: Gingerbread Friend ×5 |
-| 02:40 | **itsux**: Chihuahua ×2, Gold Mahi Mahi ×2, Pomeranian ×2, Starfish ×2 | **camilastar84**: Kitty Bat |
-| 02:40 | **Yumi_Rose8**: Pet Handler Pro Certificate | **Inoth3r**: Harp Seal (R) |
-| 02:40 | **DefinitelyNotCha6**: Lunar Ox ×4, Salamander, Australian Kelpie ×2, Dilophosaurus ×2, Chick, Halloween Blue Scorpion, Chickatrice, Bat ×2, Prism Snake, Robin, Dolphin ×2 | **Adore_Pandaz**: Fly-A-Pet Potion |
-| 02:40 | **adriel_24k**: Owlbear (NR) | **Kategalx**: German Shepherd (MR) |
-| 02:40 | **Yelyzaveta_125**: Candyfloss Chick (FR), Frost Unicorn (FR), Munchkin Cat (NR), Munchkin Cat (MFR), Parrot (FR), Evil Unicorn (FR), Arctic Reindeer (FR), Lion Cub (MFR), Frost Fury, Ride-A-Pet Potion | **Generatingp**: Giant Panda (NFR) |
-| 02:40 | **Liaaa_sukakucing**: Bush Elephant (MFR), Ring-Tailed Lemur (MFR) | **100doggos123**: Cryptid (NFR), Unicorn Horn ×2, Tiny Wings, Spring Bunny Nose |
-| 02:40 | **Breezyflys312**: Rose Dragon (R), Hamster (MFR) | **JaiStoleMyTacos**: Lebkuchilla ×9 |
-| 02:40 | **Koshka_Alinka8**: Rhino, Sloth (R) | **ekrrkrk15**: Fly-A-Pet Potion |
-| 02:40 | **4curruptdd**: Burning Bunny (MFR) | **fashiongirl_2013**: Reindeer Dragon (M) |
-| 02:40 | **wskdaks**: Mini Pig (FR), Sugar Glider (FR) | **gavinmrgoon**: Cow (R), Turtle (FR), Kangaroo (FR), Meerkat (FR) |
-| 02:40 | **dunkrow2564**: Ride-A-Pet Potion | **feliandfio**: Snow Globe Box ×18 |
-| 02:40 | **elproXD_7v7**: Chihuahua ×10 | **Windylovest**: Ride-A-Pet Potion ×2 |
-| 02:40 | **AXOLOTL_35354**: Cow (FR) | **Containeringranch**: Diamond Butterfly (FR) |
+| 02:45 | **manucraftyt01tina**: Alpaca (R) | **chiibuny**: Chocolate Dutch Guinea Pig (MFR), Ballet Swan (NFR), Ride-A-Pet Potion |
+| 02:45 | **Girlypopgirl_56**: Strawberry Hatchlings (N), Lebkuchilla ×4 | **loiol1004**: Cow (FR) |
+| 02:45 | **Firefrtho12**: Giant Panda (FR) ×2, Cabbit (NFR), Turtle (MFR), Siamese Cat (N) | **ValikLapochka**: Shadow Dragon (FR) |
+| 02:45 | **Farm_hickk**: Sushi Penguin | **iiamxchris**: Snowy Fox, Snowy Cookie |
+| 02:45 | **TMDung20**: Fly-A-Pet Potion ×5 | **ii_xcupid**: Tiny Wings |
+| 02:45 | **lollucio251**: Pain au Chat (N) | **Windylovest**: Ride-A-Pet Potion |
+| 02:45 | **MawY143**: Cabbit | **Deradonum**: Strawberry Shortcake Bat Dragon (FR) |
+| 02:45 | **iamnoonetobehere**: Alpaca (R), Strawberry Penguin, Fly-A-Pet Potion | **fatalxrv**: Alley Cat (MFR) |
+| 02:45 | **watzap6721**: Dango Penguins (MFR) | **thyrrone1**: Turtle (FR) |
+| 02:45 | **DeoKyleSonic**: Christmas Pudding Pup (N) ×2 | **thyrrone1**: Turtle (FR) |
+| 02:45 | **cxar_25**: Owl (FR) ×2, Evil Unicorn (FR), Kangaroo (FR) ×2 | **stargxldani**: Frost Dragon (FR) ×2 |
+| 02:45 | **conputeer**: Dango Penguins (MFR) | **thyrrone1**: Turtle (FR) |
+| 02:45 | **askformyuserinchat7**: Munchkin Cat (NFR), Kangaroo (FR) ×2, Pig (FR) | **Urfavorite1225**: Munchkin Cat (MFR) |
+| 02:45 | **holliberi2003**: Pet Handler Pro Certificate | **mydaymylifeinyt**: Gingerbread Friend (M) |
+| 02:45 | **Cocojoueuseroblox**: Cotton Candy Hat, Velvet Fuchsia Mega Neon Paint | **buddy_pandawa**: Alien Eyes Hat ×2 |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
