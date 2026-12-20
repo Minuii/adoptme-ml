@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 15:01 UTC by the scrape workflow._
+_Updated 2026-12-20 15:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 15:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 84,905 | 2026-12-20T15:01 |
-| elve | 40 | 95,456 | 2026-12-20T15:01 |
+| amvgg | 40 | 85,319 | 2026-12-20T15:11 |
+| elve | 40 | 96,114 | 2026-12-20T15:10 |
 
-## AMVGG completed trades: 194,652 total
+## AMVGG completed trades: 194,712 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 3,350 |
+| 2026-12-20 | 3,410 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 15:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:01 | **pls_donatplsIbeg**: Cow (FR), Ride-A-Pet Potion ×6, Fly-A-Pet Potion | **Syriktt**: Goose (FR) |
-| 15:01 | **HazelParker9**: Matcha Cat | **Baconkingonlyx_x2**: Aussie Egg |
-| 15:01 | **FACTYOU_55**: Reindeer Dragon ×12 | **Xereid4ik**: Ride-A-Pet Potion |
-| 15:01 | **P0PST4Rzzz1**: Tilcayo (R) | **daisyskyes82**: Shark Puppy |
-| 15:01 | **SalsabilaMoon11**: Irish Setter (M) | **leafgirl_2579**: Reindeer Dragon ×6 |
-| 15:01 | **Diavolm3**: Milk Choccybunny ×18 | **Ann_130614**: Snow Globe Box ×2 |
-| 15:01 | **krytoutwix**: Pink Cat Ear Headphones, Bewitched Hat | **hiscutesy**: Fly-A-Pet Potion |
-| 15:01 | **sleepinqpixii**: Stray Cat Dragon (M) | **Leolynas**: Christmas Pudding House |
-| 15:01 | **atr1xry**: Jekyll Hydra (NFR), Sakura Spirit (FR) | **TERENZ_OMG**: Cryptid (FR) |
-| 15:01 | **GirlOnFilm_1**: Mini Pig (R) | **SleepySlumberP4rty**: Arctic Reindeer (R) |
-| 15:01 | **debunicorn78**: Fly-A-Pet Potion | **epvshka**: Harp Seal |
-| 15:01 | **kittybella10480**: African Wild Dog (FR), Cow (R), Cabbit (R), French Bulldog | **jiyounnyang**: Owl (FR) |
-| 15:01 | **Larisa_DiecooleSocke**: Golden Albatross, Green-Chested Pheasant, Crystal Egg | **Altapok83**: Ride-A-Pet Potion |
-| 15:01 | **Robillionnaire**: Toaster Hat | **ErikaJessicaaa**: Arctic Fox |
-| 15:01 | **krovavaya_lyna**: Elf Hat | **riizeli4n**: Fly-A-Pet Potion |
+| 15:11 | **pmpjmg1**: Fly-A-Pet Potion ×2 | **sone4ka_panocik2**: Christmas Spirit (M) |
+| 15:11 | **hyr9fw**: Mini Pig (NFR), Goose (FR) ×3, Goose (R) ×2, Alpaca, Siamese Cat | **Robloxianh3g0x7l5x**: Alpaca (MFR) |
+| 15:11 | **daria_l05**: Cabbit (FR), Owlbear (R), Pupcicle (N) | **Plauer_P**: Goose (FR) |
+| 15:11 | **L1ndoB1ndo**: Mrs. Whiskerpips (N), Mr. Whiskerpips | **rurueirueiieoeo**: Fly-A-Pet Potion |
+| 15:11 | **kacang0106**: Toasty Red Panda (MFR), Ride-A-Pet Potion, Samoyed (M) | **Robloxiano4w4r0n5x**: Pig (FR) |
+| 15:11 | **SwiLilEmmaArmyGaming**: Matcha Cat, Chocolate Dutch Guinea Pig ×2, Ride-A-Pet Potion | **Birdeeno**: Strawberry Hatchlings |
+| 15:11 | **amelsamks**: Frost Dragon (FR), Hedgehog (R), Dalmatian (FR) ×2 | **BawanaEddie**: Frost Dragon (NFR) |
+| 15:11 | **the_queenAmy23**: Fly-A-Pet Potion | **ximenakeni3**: Snowy Fox ×3 |
+| 15:11 | **ILOvEuMops**: Polar Bear | **Madlilz100**: Ride-A-Pet Potion ×3 |
+| 15:11 | **vaniixli**: Mini Pig (FR), Goose (FR) ×2, Cabbit (FR), Candicorn (FR), Pig (R) | **Jocamax10**: Owl (FR) |
+| 15:11 | **op_con0**: Mini Pig (R) | **dushick_123**:  |
+| 15:11 | **dollivyl**: Parrot (FR), Alpaca (FR) | **shadowincool**: Owl (FR) |
+| 15:11 | **GabbrietteBechteI**: Sprout Snail (N) | **MawY143**: Ride-A-Pet Potion |
+| 15:11 | **Fangx_moon**: Flower Power Duckling (R), Diamond Unicorn, Samoyed (N), Snorgle (N), Ghost Chick, Blossom Snake, Snow Leopard, Ladybug, Ankylosaurus, Japanese Snow Fairy (N) | **Vikakelera**: Ride-A-Pet Potion ×2 |
+| 15:11 | **OceanWxves0_0**: Hot Doggo (FR), Goat (NFR), French Bulldog (MFR), Leopard Cat (MFR), White Amazon (M), Fly-A-Pet Potion, Ride-A-Pet Potion | **bunnszi**: Cabbit (NFR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
