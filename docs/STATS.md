@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 21:16 UTC by the scrape workflow._
+_Updated 2026-12-20 21:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 21:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 99,315 | 2026-12-20T21:15 |
-| elve | 40 | 111,003 | 2026-12-20T21:16 |
+| amvgg | 40 | 99,681 | 2026-12-20T21:26 |
+| elve | 40 | 111,621 | 2026-12-20T21:25 |
 
-## AMVGG completed trades: 196,969 total
+## AMVGG completed trades: 197,007 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 5,667 |
+| 2026-12-20 | 5,705 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 21:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:15 | **Dddiiiiaaannnaaaaaaa**: Tilcayo | **lmp_666**: Strawberry Hatchlings, Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 21:15 | **PhobicYa7**: Mexican Wolf (M), Unicorn Ducky (N), Ribbon Seal (M) | **Nothing_Thee55**: Ride-A-Pet Potion |
-| 21:15 | **bonnet1047**: Ocelot (M), Ocelot (N), Purrowl (N) | **Nothing_Thee55**: Ride-A-Pet Potion |
-| 21:15 | **milkixis1**: Cattuccino (N), Snowshoe Hare (N), Thunderfisher (N) | **cbjuegn**: Ride-A-Pet Potion |
-| 21:15 | **GetCursedMwah**: Dango Penguins (NR) | **rikoo234515**: Bald Eagle |
-| 21:15 | **a07lwl**: Turtle (FR), Ride-A-Pet Potion ×5 | **ritvarsburevicss**: Mermicorn (FR) |
-| 21:15 | **deadpo0l293**: Tio De Nadal, Fly-A-Pet Potion | **Gotyta_67**: Pink Cat (R) |
-| 21:15 | **Elve_ii**: Dalmatian (FR), Mini Pig (FR), Goose (R) | **tecomansi**: Crow (FR) |
-| 21:15 | **GameMater112**: Lion Cub (NR) | **caxarberdok**: Turtle (FR) |
-| 21:15 | **artemAGMKW777**: Pom Pom Lemming (M) | **femaIetoji**: Ride-A-Pet Potion |
-| 21:15 | **m4j3st1c_z3r1**: Teddy Bear Friend (M) | **femaIetoji**: Ride-A-Pet Potion |
-| 21:15 | **noemihgvgv**: Snowshoe Hare (M) | **esmeralda2597**: Fly-A-Pet Potion |
-| 21:15 | **0n1yAlaina**: Cow (FR) ×3, Vampire Dragon (FR), Cotton Candy Hat | **FiresMiress**: Arctic Fox (R) ×10, Arctic Fox, Arctic Fox (F) |
-| 21:15 | **PolinaCt25**: Easter Bunny (N), Snowy Cookie, Stray Cat Dragon (N) | **kokako113377**: Ride-A-Pet Potion |
-| 21:15 | **Lolxdbraez**: Christmas Egg | **FiresMiress**: Dodo (MFR) |
+| 21:26 | **IHaveAPusheenPlushie**: Alpaca (NFR) | **mymelodypuff22**: Candicorn (MFR), Mini Schnauzer (M) |
+| 21:26 | **nabozari112**: Flamingo (FR), Fly-A-Pet Potion ×2 | **LostKeksik**: Strawberry Hatchlings (R), Strawberry Hatchlings ×2 |
+| 21:26 | **KOT894225**: Ballet Swan, Ginger Cat (F) | **agato4kaLove**: Fly-A-Pet Potion, Shetland Pony Light Brown (R) |
+| 21:26 | **creating_04**: Copycat | **ibitehm**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 21:26 | **luvs4briix**: Rainbow Maker, Strawberry Tortle (NFR), Strawberry Tortle (NR), Strawberry Hatchlings (N) | **Ava_wave3**: Strawberry Tortle (MFR) |
+| 21:26 | **Kipperlekangaroo**: Strawberry Shortcake Bat Dragon (FR) | **nnoseras**: Cabbit (FR) |
+| 21:26 | **fiz_meh**: Snowy Cookie ×4 | **praisezurxx**: Ride-A-Pet Potion ×2 |
+| 21:26 | **f1_xx1**: Mini Pig (FR), Pink Cat (R) | **ijffjgi**: Cabbit (FR), Crocodile (FR), Ride-A-Pet Potion ×2 |
+| 21:26 | **gimanhii**: Cabbit (FR), Ride-A-Pet Potion | **nnoseras**: Border Collie (NFR) |
+| 21:26 | **heart4paris125**: Candicorn (R), Copycat | **Sonic4567902**: Sushi Penguin (MFR) |
+| 21:26 | **gemst8ne**: Golden Bone, Orca | **carrotina1234**: Cat Plush |
+| 21:26 | **w1inte3r**: Lion (R), Kangaroo (FR), Ride-A-Pet Potion | **DavlatkisK**: Cow (FR) |
+| 21:26 | **sweetlyscar**: Sneak Weasel (N), Sea Turtle, Glyptodon Ducky (N), Mexican Wolf (N), Poodle (N), Retired Egg ×2, Admin Abuse Egg ×2 | **Zhenna20211**: Cattuccino (N) |
+| 21:26 | **hhhauntedddd**: Zombie Wolf (M), Ghost Dog (MFR), Copycat | **ratikasinghal5**: Cabbit (FR) |
+| 21:26 | **Kai_BR3TT**: Mini Pig (FR) ×2, Arctic Reindeer (FR), Goose (FR), Alpaca (R), Cabbit (R), Peppermint Penguin (FR), Crocodile (R) | **Furryinreallaif**: Parrot (NFR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
