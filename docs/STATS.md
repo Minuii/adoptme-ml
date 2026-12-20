@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 22:41 UTC by the scrape workflow._
+_Updated 2026-12-20 22:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 22:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 102,448 | 2026-12-20T22:41 |
-| elve | 40 | 114,670 | 2026-12-20T22:40 |
+| amvgg | 40 | 102,645 | 2026-12-20T22:45 |
+| elve | 40 | 114,692 | 2026-12-20T22:45 |
 
-## AMVGG completed trades: 197,329 total
+## AMVGG completed trades: 197,346 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 6,027 |
+| 2026-12-20 | 6,044 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 22:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:36 | **EHSTASAMKAS**: Owl (R), Cow (FR), Flamingo (FR), Crocodile (R) | **iamsoawsome670**: Frost Dragon (FR) |
-| 22:36 | **mariasnezinka**: Cupid Dragon (N), Candicorn, Ride-A-Pet Potion | **xMilliexKitty**: Goose (FR) |
-| 22:36 | **AMINO4KA7U**: Elephant (FR), Ride-A-Pet Potion | **szoozin**: Ring-Tailed Lemur (R), Polar Bear (R), Pig (R) |
-| 22:36 | **inyiuhf**: Polar Bear | **l3vvby**: Binturong (N), Snowshoe Hare |
-| 22:36 | **aceofmea**: Reindeer Dragon ×4 | **lbtmlover**: Fennec Fox (M) |
-| 22:36 | **roblox_user_8741108891**: Copycat | **remusand_dora**: Ride-A-Pet Potion ×5 |
-| 22:36 | **Xot1ccx**: Yeti (N) | **Elmasinsano_392**: Fly-A-Pet Potion |
-| 22:36 | **Usuario30x**: Evil Unicorn (FR) | **FifuJr282**: Hedgehog (FR), Turtle (FR), Fly-A-Pet Potion ×2 |
-| 22:36 | **cannotaffordme**: Ice Cream Cone Hat | **WhinyBuny**: Santa Hat |
-| 22:36 | **Elmasinsano_392**: Silly Duck | **xnmnzm_offical**: Pet Handler Pro Certificate |
-| 22:36 | **vlados_krash**: Albino Monkey (FR), Elephant (FR), Crocodile (FR) | **enlight0_0**: Arctic Reindeer (FR) |
-| 22:36 | **AyyeLouu**: Munchkin Cat, Unicorn Horn, Christmas Pudding Pup ×2, Ghost Bunny | **Manga11998**: Cabbit |
-| 22:36 | **Oempaloempia1235**: Shark Puppy (MFR), African Wild Dog (FR), Mini Pig (FR), Kangaroo (FR), Spring Bunny Nose | **mariellastarpets**: Crow (NFR) |
-| 22:36 | **kelixnz**: Gorilla | **luvlycalista**: Royal Egg ×18 |
-| 22:36 | **matejs75**: Goose (FR) ×6, Fly-A-Pet Potion | **Yakubiso**: Frost Dragon (FR) |
+| 22:45 | **dannapgrn**: Owl (FR), Giraffe (FR) ×2, Peppermint Penguin (FR) ×2, Sugar Glider (R), Meerkat (R) ×2, Polar Bear (R), Pet Handler Pro Certificate | **Paletazow**: Shadow Dragon (NFR) |
+| 22:45 | **skxlluxsd**: Alley Cat (NFR), Elephant (R), Irish Water Spaniel (FR), Pet Handler Pro Certificate, Fly-A-Pet Potion | **ratatyu345gg**: Alpaca (R) |
+| 22:45 | **Jebrxgig**: Chocolate Dutch Guinea Pig (MFR) | **1m_0LD8**: Frostbite Cub (MFR), Puffer Fish (MR) |
+| 22:45 | **L1ndoB1ndo**: Dolphin (NR), Dolphin (N), Christmas Future Egg | **Noyniya**: Ride-A-Pet Potion ×2 |
+| 22:45 | **RANDYRENO_ALT**: Turtle (FR) | **Comoestasyobuen2**: Fly-A-Pet Potion ×14 |
+| 22:45 | **CbonLesPates1**: Cow | **fwthaclout**: 2022 Birthday Confetti Cannon, 2022 Birthday Party Hat |
+| 22:45 | **marhabbolen**: Reindeer Dragon ×18 | **sycoplayer**: Pet Handler Pro Certificate |
+| 22:45 | **julkaxdma**: Pet Handler Pro Certificate | **Kiana_3o**: Pupcake (N) |
+| 22:45 | **desirevic**: Crystal Egg ×12 | **0002000200021KIY4H**: Chocolate Dutch Guinea Pig |
+| 22:45 | **rokthe_rok**: Ride-A-Pet Potion | **Ruqsye3213**: Dango Penguins |
+| 22:45 | **rqviii**: Coyote, Walrus, Ghost Wolf, Stygian Owl, Brachiosaurus, Cattuccino ×2, Amami Rabbit, Slug, Glyptodon, Malaysian Tapir, Dire Wolf (N) | **iDejaeast**: Lebkuchilla, Bunny Swirl |
+| 22:45 | **Elmasinsano_392**: Unicorn, Diamond Unicorn, Frostclaw | **XzMonolds**: Fly-A-Pet Potion |
+| 22:45 | **happyfluffy510**: Cryptid (R), Parrot (FR), Kangaroo (NFR), Hedgehog (FR), Pig (R) | **0tohero_rahul**: Giraffe (FR) |
+| 22:45 | **Jadameigo**: Dalmatian (FR), Turtle (FR) | **0thwe**: Copycat (MFR) |
+| 22:45 | **by_wisper**: Snowy Cookie ×6, Chocolate Dutch Guinea Pig, 2D Kitty | **Drxwziee**: Millionaire Mansion |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
