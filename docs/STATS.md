@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 02:31 UTC by the scrape workflow._
+_Updated 2026-12-20 02:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 02:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 58,767 | 2026-12-20T02:30 |
-| elve | 40 | 66,105 | 2026-12-20T02:30 |
+| amvgg | 40 | 59,107 | 2026-12-20T02:40 |
+| elve | 40 | 66,774 | 2026-12-20T02:40 |
 
-## AMVGG completed trades: 191,832 total
+## AMVGG completed trades: 191,849 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 530 |
+| 2026-12-20 | 547 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 02:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:30 | **NightfallbDRiftW1111**: Mini Pig (NFR), Turtle (FR) ×2 | **tonyyy133378**: Parrot (FR) |
-| 02:30 | **Baconhellog**: Ride-A-Pet Potion | **MissLadybug611**: Snow Globe Box ×18 |
-| 02:30 | **PulishaPlays**: Goose (R), Goose (FR), Cabbit (R), Flamingo (FR), Ride-A-Pet Potion | **Mary_Jullyy**: Crow (FR) |
-| 02:30 | **AllisonD1357**: Moose Calf (MFR), Ride-A-Pet Potion, Fly-A-Pet Potion | **brookesconfetti**: Polar Bear (MFR) |
-| 02:30 | **Slayallday45454**: Strawberry Hatchlings ×2, Lebkuchilla (N), Polar Bear | **InsideMind_lol**: Unicorn Horn |
-| 02:30 | **Jztrfhvj**: Cherry-On-Top, Bready Necklace | **Raymon_exe**: Angel Wings |
-| 02:30 | **DragonClaw7314**: 2022 Birthday Cupcake Shoes | **24xJoys**: Super Jetpack |
-| 02:30 | **ONLYMYLAB**: Owl (FR) | **Swilure**: Cabbit (FR), Cabbit (R) ×2, Alpaca (R) ×2, Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2 |
-| 02:30 | **Nxthxnvlone**: Ride-A-Pet Potion | **feliandfio**: Snow Globe Box ×18 |
-| 02:30 | **realAva322**: Snow Globe Box ×18 | **nnoixz**: Ride-A-Pet Potion |
-| 02:30 | **DefeatAce**: Goose (FR) | **K1MM007**: Majestic Pony (MFR) |
-| 02:30 | **Kozinak_k**: Goose (FR), Cow (NFR), Dalmatian (FR), Turtle (FR) | **baz33l**: Owl (FR) |
-| 02:30 | **K1MM007**: Green Butterfly (MFR) | **catdonut37**: Vanilla Penguin (MFR) |
-| 02:30 | **GL0Rl0**: Cryptid (FR) | **MXNTYSTAR**: Evil Unicorn (FR) |
-| 02:30 | **elchris2008**: Candicorn (MR) | **amaialolwonder**: Rainbow Maker, Shark Puppy, Cow (R), Pet Handler Pro Certificate |
+| 02:40 | **1Biahsz_altx**: Ride-A-Pet Potion | **Dogcat9_998**: Nurse Shark (M) |
+| 02:40 | **elfiltx**: Chihuahua | **lleenho**: Gingerbread Friend ×5 |
+| 02:40 | **itsux**: Chihuahua ×2, Gold Mahi Mahi ×2, Pomeranian ×2, Starfish ×2 | **camilastar84**: Kitty Bat |
+| 02:40 | **Yumi_Rose8**: Pet Handler Pro Certificate | **Inoth3r**: Harp Seal (R) |
+| 02:40 | **DefinitelyNotCha6**: Lunar Ox ×4, Salamander, Australian Kelpie ×2, Dilophosaurus ×2, Chick, Halloween Blue Scorpion, Chickatrice, Bat ×2, Prism Snake, Robin, Dolphin ×2 | **Adore_Pandaz**: Fly-A-Pet Potion |
+| 02:40 | **adriel_24k**: Owlbear (NR) | **Kategalx**: German Shepherd (MR) |
+| 02:40 | **Yelyzaveta_125**: Candyfloss Chick (FR), Frost Unicorn (FR), Munchkin Cat (NR), Munchkin Cat (MFR), Parrot (FR), Evil Unicorn (FR), Arctic Reindeer (FR), Lion Cub (MFR), Frost Fury, Ride-A-Pet Potion | **Generatingp**: Giant Panda (NFR) |
+| 02:40 | **Liaaa_sukakucing**: Bush Elephant (MFR), Ring-Tailed Lemur (MFR) | **100doggos123**: Cryptid (NFR), Unicorn Horn ×2, Tiny Wings, Spring Bunny Nose |
+| 02:40 | **Breezyflys312**: Rose Dragon (R), Hamster (MFR) | **JaiStoleMyTacos**: Lebkuchilla ×9 |
+| 02:40 | **Koshka_Alinka8**: Rhino, Sloth (R) | **ekrrkrk15**: Fly-A-Pet Potion |
+| 02:40 | **4curruptdd**: Burning Bunny (MFR) | **fashiongirl_2013**: Reindeer Dragon (M) |
+| 02:40 | **wskdaks**: Mini Pig (FR), Sugar Glider (FR) | **gavinmrgoon**: Cow (R), Turtle (FR), Kangaroo (FR), Meerkat (FR) |
+| 02:40 | **dunkrow2564**: Ride-A-Pet Potion | **feliandfio**: Snow Globe Box ×18 |
+| 02:40 | **elproXD_7v7**: Chihuahua ×10 | **Windylovest**: Ride-A-Pet Potion ×2 |
+| 02:40 | **AXOLOTL_35354**: Cow (FR) | **Containeringranch**: Diamond Butterfly (FR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
