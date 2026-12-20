@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 22:16 UTC by the scrape workflow._
+_Updated 2026-12-20 22:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 22:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 101,540 | 2026-12-20T22:15 |
-| elve | 40 | 113,588 | 2026-12-20T22:16 |
+| amvgg | 40 | 101,897 | 2026-12-20T22:25 |
+| elve | 40 | 114,091 | 2026-12-20T22:25 |
 
-## AMVGG completed trades: 197,217 total
+## AMVGG completed trades: 197,285 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 5,915 |
+| 2026-12-20 | 5,983 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 22:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:11 | **kenzuhie**: Glormy Dolphin | **Choihyun1o**: Onza (N) |
-| 22:11 | **frs201109**: African Wild Dog (FR) | **StrawberryMochi498**: Goose (NFR), Alley Cat (NFR) |
-| 22:11 | **JojothePrincess291**: Tiny Wings | **raspberry17370**: Spring Bunny Nose, Spring Bunny Feet, Pancake Stack, Burger Boots, Back Taco, Burger Bun Hat, Bee Hive, Strawberry Clip, Tutu |
-| 22:11 | **Hellopeople1923k**: Rainbow Maker, 2022 Birthday Cupcake Shoes ×2, Unicorn Horn ×2 | **Yakubiso**: Parrot (FR) |
-| 22:11 | **E_RockLOVE123**: Strawberry Shortcake Ducky (M) | **Ihrtz_angel**: Koi Carp (M) |
-| 22:11 | **strawbiemiffy**: Chocolate Dutch Guinea Pig (MR) ×2, Fly-A-Pet Potion | **xlbvsq**: Dalmatian (FR) |
-| 22:11 | **dontRec0mend**: Munchkin Cat (N), Alley Cat, Ride-A-Pet Potion ×9 | **disti1400**: Alpaca (FR) |
-| 22:11 | **disti1400**: Elephant (FR), Spring Bunny Hood | **Ush_8044**: Puffer Fish (MFR) |
-| 22:11 | **uck1ce**: Thunderfisher (M), Camel (N), Red Panda (N), Ms. Muffet (N) ×2 | **Garden_ofrose**: Ride-A-Pet Potion |
-| 22:11 | **bauroy777**: Strawberry Shortcake Bat Dragon (FR) ×6, Cow (FR), Kangaroo (FR), Arctic Fox, Ride-A-Pet Potion ×2 | **eggyyrrahaz**: Parrot (NFR) |
-| 22:11 | **1qwerty6709**: Ballet Swan (MFR) | **ii_xcupid**: Polar Bear (MFR) |
-| 22:11 | **Superawsomegurl75**: Cow (FR), Kangaroo (FR) | **iqneya**: Brown Bear (MFR) |
-| 22:11 | **Shadx_1553**: Goose (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **alyskahh**: Arctic Reindeer (FR) |
-| 22:11 | **0Miss_Ellis0**: Ride-A-Pet Potion ×2 | **XzMonolds**: Pet Handler Pro Certificate |
-| 22:11 | **Dima_98909**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (R), Peppermint Penguin (R), Candyfloss Chick (R) | **kokoMiddleman**: Frost Dragon (FR) |
+| 22:25 | **CuteGirDaniela**: Unicorn Horn, Cow (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **lovedalx**: Cryptid (FR) |
+| 22:25 | **francii123417**: Rainbow Maker | **Cinzsins**: Moose Calf (MFR), Zombie Wolf (MFR) |
+| 22:25 | **k0daaxx**: Christmas Pudding Pup (NFR), Christmas Pudding Pup, Fly-A-Pet Potion, Ride-A-Pet Potion | **meowieboogie**: Kangaroo (FR) |
+| 22:25 | **ImVaniIIa**: Alley Cat (MFR), Ram (MFR) | **ask_xelwixc**: Hedgehog (FR) |
+| 22:25 | **frs201109**: Purrowl ×4 | **STAZ638**: Paint Sealer ×4 |
+| 22:25 | **Snowquey**: Goose (FR), Axolotl (R), Unicorn, Ride-A-Pet Potion | **Poor_2rich20267**: Lion (R), Shark Puppy (R), Munchkin Cat, Pig (R) |
+| 22:25 | **keissitojf**: Chocolate Dutch Guinea Pig (MFR), Ghost Bunny (MFR) | **sashamaison**: Christmas Pudding Pup (MFR) |
+| 22:25 | **Mafers_890**: Angel Wings, Spring Bunny Nose | **Ihavedrewsparents**: Halo |
+| 22:25 | **adoptmegolden93**: Werewolf (NFR), Fly-A-Pet Potion ×2 | **imdaagoatt123**: Haetyphoon (MFR) |
+| 22:25 | **chxeldaniel324**: Turtle (FR) | **aooyliua_bebeha**: Kangaroo (FR), Frost Fury (FR) |
+| 22:25 | **Kety222222222**: Balloon Unicorn (FR) | **000_leo**: Chocolate Chip Bat Dragon (FR) ×3, Winged Tiger (R), Pig, Copycat, Christmas Pudding Pup, Polar Bear, Fly-A-Pet Potion ×2 |
+| 22:25 | **LunaMoon_7YT**: Snowshoe Hare (M) | **Rugge_samu**: Snowy Fox ×3 |
+| 22:25 | **Etherpixie4321**: Rainbow Maker | **abejita2011com**: Frost Dragon Backpack, Christmas Pudding Pup (NR), Banana Hat, Butter Knife |
+| 22:25 | **j2941s**: Rice Cake Rabbit (M), Fly-A-Pet Potion | **AeggyWegy**: Rice Cake Rabbit (MFR) |
+| 22:25 | **aceofmea**: Reindeer Dragon ×5 | **moonlightshaniya**: Snow Puma (M) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
