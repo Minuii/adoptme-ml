@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 09:41 UTC by the scrape workflow._
+_Updated 2026-12-20 09:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 09:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 73,738 | 2026-12-20T09:41 |
-| elve | 40 | 83,143 | 2026-12-20T09:40 |
+| amvgg | 40 | 73,920 | 2026-12-20T09:46 |
+| elve | 40 | 83,183 | 2026-12-20T09:46 |
 
-## AMVGG completed trades: 193,159 total
+## AMVGG completed trades: 193,170 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 1,857 |
+| 2026-12-20 | 1,868 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 09:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:46 | **Hell0_kitty7v7xd**: Dragonfruit Fox (NR) | **bubblesisnotpink**: Scarebear (NFR), Butter Knife |
+| 09:46 | **YaModney**: Cabbit (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion, Snowshoe Hare (N) | **Heartz4_alizee**: Arctic Reindeer (FR) |
+| 09:46 | **shyz_f**: Cryptid (FR) | **obv1joini**: Sheeeeep (MFR) |
+| 09:46 | **D1v1ne_Muse**: Velocirooster (N) | **velvetirony**: Silverback Gorilla, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 09:46 | **imuzoyu11**: Dimension Drifter (MR), Dotted Eggy (MR), Fly-A-Pet Potion | **Pupsidupsi2**: Pig (FR) |
+| 09:46 | **kola_228momi**: Pig (NFR) | **CUTE_120617**: Fairy Bat Dragon |
+| 09:46 | **kurkuma757**: Snowy Bear ×8 | **its_dcn123**: Crystal Egg ×4 |
+| 09:46 | **CUTE_120617**: Dalmatian (FR) ×9, Elephant (FR) | **ljwempire777**: Dalmatian (MFR) |
+| 09:46 | **cwursedletter**: Purrowl ×5 | **itsmyalt_heh**: Snowy Walrus ×4 |
+| 09:46 | **Pinki211212**: Peppermint Penguin (R) | **soytradeadoraadopt**: Munchkin Cat (NR), Fly-A-Pet Potion |
+| 09:46 | **FiresMiress**: Goose (FR), Goth Shoes, Paint Sealer | **Zulia_ii**: Cow (FR), Shark Puppy (R) |
 | 09:41 | **foramvggonlyy**: Blue Ringed Octopus (M) | **simplyymakayla**: Kitty Bat (MFR) |
 | 09:41 | **IDKtbhhhh22**: Goose (FR), Red Dutch Guinea Pig (R), Ride-A-Pet Potion, Forest Sprite (M), Rainbow Trout (M) | **HOUDINI6041**: Mini Pig (FR) |
 | 09:41 | **cutesyxkai**: Sheeeeep (MFR), Field Mouse (MFR), Fallow Deer (MFR), Siamese Cat (MFR) | **naynaycloud3**: Pelican (MFR) |
 | 09:41 | **calzondeawa**: Pig (R), Shrew (FR), Polar Bear (FR), Alley Cat, Fly-A-Pet Potion, Ninja Monkey (R), Dodo (FR), Golden Rat (FR), Reindeer (FR) ×2, Angus Cow (MFR), Puffer Fish, Gargoyle, Cake Friend, Red Squirrel | **BaconxPoorll**: Peppermint Penguin (FR) |
-| 09:41 | **wistfulspell**: Jousting Horse (MFR), Dragonfruit Fox (M), Dango Penguins (MR), Jester Dragon (MFR), Kangaroo (MFR), Unicorn Horn, Copycat | **BaconxPoorll**: Frost Dragon (FR) |
-| 09:41 | **ylihhp**: Werewolf (FR), Frost Fury (FR), Paint Sealer ×2 | **Qwsl9a**: Candicorn |
-| 09:41 | **bebro4ka_lol223**: Arctic Fox (R), Ride-A-Pet Potion | **itzzz_luisa01**: Pig (R) |
-| 09:41 | **iamnoonetobehere**: Kangaroo | **Naruto_98673lox**: Elephant (R), Fly-A-Pet Potion |
-| 09:41 | **GustyClod6115**: Rainbow Dragon (MFR) | **spwrinklss**: Polar Bear (MFR) |
-| 09:41 | **onabananas**: Fly-A-Pet Potion | **kumaripaskangtakbo**: Paint Sealer ×18 |
-| 09:41 | **JsMiauMiau**: Hovercar, Micro Car ×2, Princess Carriage, Witch's Caravan ×3, Clown Car, Harvest Truck, Heart Hoverboard, Neon Blue Skateboard, Cupcake Scooter, Blue Scooter ×2, Blue Snowboard, White Skateboard, Candy Snowmobile, Stocked Santa Sleigh | **queenyelii_22**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 09:41 | **navytones**: Matcha Cat, Tasmanian Devil (NR), Sushi Penguin, Chocolate Dutch Guinea Pig, Ranger Beaver, Moon Rabbit (R), Unfortunate Eyelashes, Glyptodon Ducky (N) ×2 | **Koto2920**: Arctic Fox (FR) |
-| 09:41 | **Whitemen5323**: Ginger Cat (MFR) | **Alisenok010**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 09:41 | **robloxer_3614**: Burger Bear | **YANA_568646**: Clover Cow, Punk Pony, Clementine Owl |
-| 09:41 | **Hasiiiiiiiiiiiii**: Leopard Shark, Snowy Cookie | **Vsqqxx**: Husky |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
