@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 23:41 UTC by the scrape workflow._
+_Updated 2026-12-20 23:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 23:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 104,684 | 2026-12-20T23:41 |
-| elve | 40 | 117,200 | 2026-12-20T23:40 |
+| amvgg | 40 | 104,864 | 2026-12-20T23:45 |
+| elve | 40 | 117,222 | 2026-12-20T23:45 |
 
-## AMVGG completed trades: 197,552 total
+## AMVGG completed trades: 197,556 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 6,250 |
+| 2026-12-20 | 6,254 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,6 +39,10 @@ _Updated 2026-12-20 23:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:45 | **1mochimiffy**: Fairy Bat Dragon (FR) | **JRowski2005**: Candicorn (FR) |
+| 23:45 | **jujuloveunicorne**: Boohoo (M), Halloween White Skeleton Dog (M) | **Andres_agent**: Snowball Pug (MFR) |
+| 23:45 | **TrvstedJaime**: Count Slothula (M) | **furunkl99**: Santa Hat |
+| 23:45 | **narcicil654**: Candicorn (R) | **1m_0LD8**: Unicorn (MFR) |
 | 23:41 | **jumex2j4**: Strawberry Shortcake Bat Dragon (FR) | **Kety222222222**: Winged Tiger (R), Candyfloss Chick (FR), Pink Cat, Pet Handler Pro Certificate |
 | 23:41 | **Snowquey**: Munchkin Cat | **Aone_1q**: Arctic Fox (R), Fly-A-Pet Potion |
 | 23:41 | **q_culvs**: Moose Calf (MFR), Karate Gorilla (MFR), Elf Hat | **kdkejwjsjd**: Red Dutch Guinea Pig (MFR) |
@@ -50,10 +54,6 @@ _Updated 2026-12-20 23:41 UTC by the scrape workflow._
 | 23:41 | **hellokittyfween**: Corgi (MR), Fire Foal (M), Hippo | **Mila_qwe6**: Rain Boots |
 | 23:41 | **KozyTofu**: Fly-A-Pet Potion | **Disurvz**: Reindeer Dragon ×18 |
 | 23:41 | **ForgetTheNuggets**: Groundhog, Thinking Hat | **Amvgg0z**: Fallow Deer |
-| 23:41 | **Steffi_lxy**: Dango Penguins, Ride-A-Pet Potion | **apoll1narya**: Pet Handler Pro Certificate |
-| 23:41 | **minismudgepanda**: Unicorn | **Ador_amy**: Chocolate Dutch Guinea Pig |
-| 23:41 | **Qu33nDQCrimsonO19932**: Reindeer Dragon ×7, Skelicorn | **sOuLs_BrAkE**: Reindeer Dragon (N) |
-| 23:41 | **puro_human102**: Hummingbird (N) | **chocobutterkizz**: Snow Globe Box ×18 |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
