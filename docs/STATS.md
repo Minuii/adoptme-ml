@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 02:56 UTC by the scrape workflow._
+_Updated 2026-12-20 03:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 02:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 59,630 | 2026-12-20T02:56 |
-| elve | 40 | 67,372 | 2026-12-20T02:55 |
+| amvgg | 40 | 59,824 | 2026-12-20T03:00 |
+| elve | 40 | 67,416 | 2026-12-20T03:01 |
 
-## AMVGG completed trades: 191,905 total
+## AMVGG completed trades: 191,920 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 603 |
+| 2026-12-20 | 618 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 02:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:56 | **7DaysInBadMode**: Gumball Caterpillar (M) | **MiluiMaaa**: Ride-A-Pet Potion |
-| 02:56 | **bigpetman9**: Scarebear (MFR) | **tw1nklepompom**: Dango Penguins (MFR) |
-| 02:56 | **chapa4ka579**: Ostrich ×3 | **Bunny_189659**: Ride-A-Pet Potion |
-| 02:56 | **kelixnz**: Choco Penguin | **rawanstarli2**: Retired Egg ×18 |
-| 02:56 | **bumjun0903**: Ride-A-Pet Potion | **fries2like**: Axolotl (R) |
-| 02:56 | **2938x293**: Turtle (NFR) | **Elve_ii**: Mini Pig (FR) |
-| 02:56 | **alohaxstephhh**: Snowy Bear ×12 | **Ayoo_Lara**: Ezo Flying Squirrel ×2 |
-| 02:56 | **MARIAina_1**: Siamese Cat (N), Cabbit (FR), 2022 Birthday Confetti Cannon, Spring Bunny Hood | **corvet20000**: Cabbit (NFR) |
-| 02:56 | **Robloxiana_xxx2011**: Ride-A-Pet Potion ×2 | **needsomemolly**: Snowshoe Hare (M) |
-| 02:56 | **kelixnz**: Angus Calf | **rawanstarli2**: Retired Egg ×18 |
-| 02:56 | **Amiti63920**: Reindeer Dragon ×11 | **Raccoon_1991**: Ride-A-Pet Potion |
-| 02:56 | **Kwiitty_0x0**: Goose, 2022 Birthday Party Hat, Goat (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Kipko_52**: Rainbow Maker |
-| 02:56 | **iloveyukimonocayde**: Irish Water Spaniel (MFR) | **Lingling111206**: Sushi Penguin (MFR), Red Sand Dollar (MFR), Panda (MFR), Golden Chow-Chow (MFR), Leviathan (MFR) |
-| 02:51 | **Deamh_1**: Goose (R), Hot Doggo (R), Peppermint Penguin (R) | **Baldyellowwoman**: Halo, Toaster Hat, Pancake Stack, 2022 Birthday Party Horn, Tiny Wings ×3, 2022 Birthday Confetti Cannon, Spring Bunny Hood ×6 |
-| 02:51 | **XxkfirxbushxX**: Siamese Cat (FR), Mini Pig (FR), Alpaca (R), Cabbit | **MYB505**: Aurora Fox (MFR), Arctic Fox (MFR) |
+| 03:00 | **Cwqxlly**: Ram (MFR), Frostbite Cub (MFR), Ride-A-Pet Potion | **Vanthoria**: Flaming Fox (MFR) |
+| 03:00 | **EggyWeggySandwich**: Candyfloss Chick (FR), Ride-A-Pet Potion ×9, Fly-A-Pet Potion | **TwistedK1tty**: Mermicorn (FR) |
+| 03:00 | **ii_ant4x20c**: Fly-A-Pet Potion | **nothingtossbd367**: Lebkuchilla ×2 |
+| 03:00 | **Rainbows2155**: Turtle Doves (MR), Ostrich (M), Mongoose (MR), White Choccybunny (M), Snowman (MFR), Patchy Bear (MR), Sea Turtle (MR), Chocolate Dutch Guinea Pig (M), Goldfish (MR), Ghost Bunny (MFR), Alpaca (R), Monkey (MFR), Hammerhead Shark (M), Flower Power Duckling (MFR), Jester Dragon (N), Turtle (R) | **amvggtradingalt9**: Balloon Unicorn (FR) |
+| 03:00 | **llthyi**: Ride-A-Pet Potion | **emmaaaaxl**: Snow Globe Box ×15, Gingerbread Friend ×3 |
+| 03:00 | **exlopal**: Rain Cloud Hat | **SavageLegendUwU**: Toaster Hat, Sheeeeep |
+| 03:00 | **1luvchloeee**: Giant Panda (FR), Rainbow Maker, Cryptid (FR), Halo, Unicorn Horn, Tiny Wings, Ride-A-Pet Potion, Fishbone Badge | **Xv_re**: Mini Pig (MFR) |
+| 03:00 | **VIX0IN**: Cerberus (NFR), Chocolate Dutch Guinea Pig (NFR), White Amazon (NFR), Fly-A-Pet Potion | **dlhx_x**: Wild Boar (MFR) |
+| 03:00 | **Dogcat9_998**: Ride-A-Pet Potion ×6, Lionfish (M), Choco Penguin (N) | **123djsjkfhsdk**: Happy Duckling (M) |
+| 03:00 | **kualitibo**: Aestus | **d4rlingjazzy**: Fly-A-Pet Potion |
+| 03:00 | **marhabbolen**: Kiwi Kiwi ×2 | **Adore_Pandaz**: Ride-A-Pet Potion |
+| 03:00 | **Linwtx**: Spring Bunny Hood, Unicorn Backpack, Fly-A-Pet Potion ×2 | **dlhx_x**: 2022 Birthday Party Horn |
+| 03:00 | **SharkuKy_Trades**: Haetyphoon | **dagam78**: Fly-A-Pet Potion |
+| 03:00 | **Zuminkikiki**: Gemstone Egg ×2 | **MATEO9132G**: Crystal Egg ×18 |
+| 03:00 | **zxl0106**: Cow (FR) | **iiiPinkyBlossomx**: Turtle (FR), Ride-A-Pet Potion ×9, Teddy Bear Friend |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
