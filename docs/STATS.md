@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 22:46 UTC by the scrape workflow._
+_Updated 2026-12-20 22:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 22:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 102,645 | 2026-12-20T22:45 |
-| elve | 40 | 114,692 | 2026-12-20T22:45 |
+| amvgg | 40 | 103,024 | 2026-12-20T22:55 |
+| elve | 40 | 115,304 | 2026-12-20T22:55 |
 
-## AMVGG completed trades: 197,346 total
+## AMVGG completed trades: 197,388 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 6,044 |
+| 2026-12-20 | 6,086 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 22:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:45 | **dannapgrn**: Owl (FR), Giraffe (FR) ×2, Peppermint Penguin (FR) ×2, Sugar Glider (R), Meerkat (R) ×2, Polar Bear (R), Pet Handler Pro Certificate | **Paletazow**: Shadow Dragon (NFR) |
-| 22:45 | **skxlluxsd**: Alley Cat (NFR), Elephant (R), Irish Water Spaniel (FR), Pet Handler Pro Certificate, Fly-A-Pet Potion | **ratatyu345gg**: Alpaca (R) |
-| 22:45 | **Jebrxgig**: Chocolate Dutch Guinea Pig (MFR) | **1m_0LD8**: Frostbite Cub (MFR), Puffer Fish (MR) |
-| 22:45 | **L1ndoB1ndo**: Dolphin (NR), Dolphin (N), Christmas Future Egg | **Noyniya**: Ride-A-Pet Potion ×2 |
-| 22:45 | **RANDYRENO_ALT**: Turtle (FR) | **Comoestasyobuen2**: Fly-A-Pet Potion ×14 |
-| 22:45 | **CbonLesPates1**: Cow | **fwthaclout**: 2022 Birthday Confetti Cannon, 2022 Birthday Party Hat |
-| 22:45 | **marhabbolen**: Reindeer Dragon ×18 | **sycoplayer**: Pet Handler Pro Certificate |
-| 22:45 | **julkaxdma**: Pet Handler Pro Certificate | **Kiana_3o**: Pupcake (N) |
-| 22:45 | **desirevic**: Crystal Egg ×12 | **0002000200021KIY4H**: Chocolate Dutch Guinea Pig |
-| 22:45 | **rokthe_rok**: Ride-A-Pet Potion | **Ruqsye3213**: Dango Penguins |
-| 22:45 | **rqviii**: Coyote, Walrus, Ghost Wolf, Stygian Owl, Brachiosaurus, Cattuccino ×2, Amami Rabbit, Slug, Glyptodon, Malaysian Tapir, Dire Wolf (N) | **iDejaeast**: Lebkuchilla, Bunny Swirl |
-| 22:45 | **Elmasinsano_392**: Unicorn, Diamond Unicorn, Frostclaw | **XzMonolds**: Fly-A-Pet Potion |
-| 22:45 | **happyfluffy510**: Cryptid (R), Parrot (FR), Kangaroo (NFR), Hedgehog (FR), Pig (R) | **0tohero_rahul**: Giraffe (FR) |
-| 22:45 | **Jadameigo**: Dalmatian (FR), Turtle (FR) | **0thwe**: Copycat (MFR) |
-| 22:45 | **by_wisper**: Snowy Cookie ×6, Chocolate Dutch Guinea Pig, 2D Kitty | **Drxwziee**: Millionaire Mansion |
+| 22:55 | **diana08759**: Snow Monkey (N) | **Kosmzjud**: Strawberry Hatchlings |
+| 22:55 | **FormedSundew2588**: Gumball Caterpillar (M), Kitty Bat, Dragon | **XzMonolds**: Pet Handler Pro Certificate |
+| 22:55 | **sofochk_aa**: Lava Wolf (FR) | **repentforyourpast**: Ride-A-Pet Potion ×2 |
+| 22:55 | **ilostmyaccountz3alt**: Turtle (R) | **mariasnezinka**: Candyfloss Chick (FR), Ride-A-Pet Potion ×3, Ezo Flying Squirrel (N) |
+| 22:55 | **dogtoafrostdragonz**: Zombie Buffalo (FR) | **Builtitgirlroblix**: Aurora Fox (FR) |
+| 22:55 | **Eris_BiggestFan**: Caelum Cervi | **dogtoafrostdragonz**: Christmas Pudding Pup |
+| 22:55 | **iamfoxy2008**: Mini Schnauzer (N) | **XxrenolovexX1**: Mini Schnauzer, Highland Cow (R), St Bernard, Chihuahua ×2, Koi Carp, Kelp Raider, Halloween White Mummy Cat, Albino Bat (R), Space Whale |
+| 22:55 | **caprisun_0702**: Rainbow Maker | **NummieNummiegirl**: Cow (NFR) |
+| 22:55 | **guiltygrief**: Shadow Dragon (FR), Giant Panda (FR), Sugar Glider (FR), Shark Puppy (FR) | **terrylonsoyjerry**: Giraffe (NFR) |
+| 22:51 | **nnoixz**: Hooray ×5 | **Karin102303**: Snow Globe Box ×18 |
+| 22:51 | **Kety222222222**: Turtle (FR), Crocodile, Drake | **1TSCLA1REX0**: Strawberry Shortcake Bat Dragon (FR) |
+| 22:51 | **VortexKrakenB248**: Sugar Glider (FR), Halloween Evil Dachshund (MFR) | **mikepower240508**: Cupid Dragon (NR), Phantom Dragon, Harp Seal (NR) |
+| 22:51 | **donnotinteract**: Toaster Hat, Arctic Fox (R) | **qsnmnn**: Kangaroo (FR) |
+| 22:51 | **ii_valenO**: Alpaca (R) ×2, Alpaca, Giant Anteater, Toy Poodle (MR), Bready Necklace, Thinking Hat | **uandmeforever8**: Alpaca (NFR) |
+| 22:51 | **milk59012**: Strawberry Hatchlings (R) | **cutiepieloly12**: Humbug (NF), Therapy Dog (NR), Golden Rat (R), Halloween White Skeleton Dog (R), Brachiosaurus (MR), Stygian Owl (M), Red Fox (FR), Chocolate Labrador (MR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
