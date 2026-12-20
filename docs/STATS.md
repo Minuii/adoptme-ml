@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 04:41 UTC by the scrape workflow._
+_Updated 2026-12-20 04:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 04:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 63,296 | 2026-12-20T04:40 |
-| elve | 40 | 71,639 | 2026-12-20T04:40 |
+| amvgg | 40 | 63,470 | 2026-12-20T04:45 |
+| elve | 40 | 71,686 | 2026-12-20T04:46 |
 
-## AMVGG completed trades: 192,190 total
+## AMVGG completed trades: 192,207 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 888 |
+| 2026-12-20 | 905 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 04:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:36 | **FadeToBlackCat**: Rainbow Maker, Rain Cloud Hat | **Sunset_M00NF4LL**: Munchkin Cat (M), Candyfloss Mega Neon Paint, Halloween Slime Mega Neon Paint, Paint Sealer ×2, Christmas Pudding Pup |
-| 04:36 | **Badasspreppygirl**: Flaming Fox (NR), Ride-A-Pet Potion | **Madlilz100**: Strawberry Hatchlings (FR) |
-| 04:36 | **santu_xdnt**: Cow (FR), Harp Seal (N), Aussie Egg | **Urfavorite1225**: Goose (FR) |
-| 04:36 | **pro123445w**: Arctic Fox (FR) | **santu_xdnt**: Matcha Cat (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 04:36 | **iiiPinkyBlossomx**: Crystal Egg ×18 | **Axe1oyy**: Ride-A-Pet Potion |
-| 04:36 | **BasicWeather**: Strawberry Hatchlings (MFR), Cabbit (R), Albino Monkey (FR) | **Xxskibidy67**: Owl (FR) |
-| 04:36 | **is_Hector**: Frost Dragon (FR), Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR) | **Elqueloleeaselacome8**: Owl (FR), Giant Panda (FR) |
-| 04:36 | **12214wrf**: Yule Log Dog | **Yumi_Rose8**: Ride-A-Pet Potion |
-| 04:36 | **CatGirlRunsTheHood**: Skelicorn (N) | **kakaxx20220**: Chihuahua |
-| 04:36 | **Lil1chka1**: Little Lamb (N), Dire Wolf, Chocolate Chow-Chow, Grinmoire (N), Chanekeh, Black Moon Bear | **Adore_Pandaz**: Ride-A-Pet Potion |
-| 04:36 | **CahayaTimurBarat**: Crystal Egg ×18 | **Altapok83**: Ride-A-Pet Potion |
-| 04:36 | **Alissa_lovely90**: Fly-A-Pet Potion, Ride-A-Pet Potion, Harp Seal | **Elmasinsano_392**: Sushi Penguin (N) |
-| 04:36 | **Sirswagalishsus**: Strawberry Hatchlings (NR), Reindeer (FR) | **ra3Iy**: Chocolate Chip Bat Dragon (FR) |
-| 04:36 | **Elmasinsano_392**: Snow Owl ×4 | **YTstaro**: Fly-A-Pet Potion ×2 |
-| 04:36 | **benju_16**: Shark Puppy (NR) | **wysior**: Frost Unicorn (NFR), Zombie Wolf |
+| 04:45 | **RosuMeIi**: Crystal Egg ×18 | **Gabrielle9058**: Ride-A-Pet Potion |
+| 04:45 | **b_cwx**: Ride-A-Pet Potion | **EatTheKitsunes**: Snowshoe Hare ×16 |
+| 04:45 | **qilaslso29lKsow**: Snowman | **Shebby7771**: Paint Sealer |
+| 04:45 | **Aexelles**: Ride-A-Pet Potion, Gingerbread Friend (N) | **m_uf1n**: Angus Calf (M) |
+| 04:45 | **rrstockxadm**: Crystal Egg ×18 | **GauGauSardine**: Ride-A-Pet Potion |
+| 04:45 | **AnaPugYT**: Ride-A-Pet Potion | **rrstockxadm**: Crystal Egg ×18 |
+| 04:45 | **lokazorriti**: Clover Cow (MR), Jekyll Hydra Animated Sticker, Ride-A-Pet Potion | **fall_bean1**: Strawberry Hatchlings |
+| 04:45 | **cannibalyard**: Crow (MFR), Rainbow Maker, 2022 Birthday Party Hat, Owlbear (NR) ×2, Owlbear (NF), Owlbear ×2, Owlbear (R), Haetyphoon (N) | **FXYZOP4**: Haetae (MFR) |
+| 04:45 | **aveilqaa**: Lebkuchilla (MFR), Ride-A-Pet Potion | **Limonchiin**: Turtle (FR) |
+| 04:45 | **Lenny_Isales777**: Ring-Tailed Lemur (NFR), Pretty Pony (NFR), Fly-A-Pet Potion | **thyrrone1**: Turtle (FR) |
+| 04:45 | **itzzme_ken**: Tilcayo ×4 | **thyrrone1**: Goose (FR) |
+| 04:45 | **Akaashi_Love**: Ice Cream Cone Hat, Unicorn Backpack, Propeller Hat | **thyrrone1**: Shark Puppy (FR) |
+| 04:45 | **Cheesepuffs_007**: Harp Seal (MFR), Pig, Pancake Stack, Fly-A-Pet Potion | **yeetimaheadout7**: Alpaca |
+| 04:45 | **a07lwl**: Mermicorn (FR), Goose (FR), Ride-A-Pet Potion | **fernanda_ssq**: Cow (NFR) |
+| 04:45 | **alluresion**: Puptune (MR), Cattuccino (M) | **0RE0m00ncake**: Pupcake (M) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
