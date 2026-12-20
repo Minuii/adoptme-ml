@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 13:41 UTC by the scrape workflow._
+_Updated 2026-12-20 13:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 13:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 82,577 | 2026-12-20T13:41 |
-| elve | 40 | 92,815 | 2026-12-20T13:40 |
+| amvgg | 40 | 82,741 | 2026-12-20T13:45 |
+| elve | 40 | 92,863 | 2026-12-20T13:46 |
 
-## AMVGG completed trades: 194,187 total
+## AMVGG completed trades: 194,229 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 2,885 |
+| 2026-12-20 | 2,927 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 13:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:41 | **Sandy18rgdd**: Sugar Glider (R), Arctic Fox (R) | **kiti30008**: Mermicorn (FR), Munchkin Cat (R), Ride-A-Pet Potion, Strawberry Clip |
-| 13:41 | **ICanBeUrDog**: Sushi Penguin | **qzeifnx_1**: Reindeer Dragon ×3 |
-| 13:41 | **yourprettydeer**: Ezo Flying Squirrel ×5, Snowy Walrus, Snowy Bear ×2 | **Max051812**: Ezo Flying Squirrel (N) |
-| 13:36 | **RuLinG_Edits**: Giraffe (NFR), Cryptid (FR) | **method611491**: Cryptid (MFR) |
-| 13:36 | **mxruth01**: Lebkuchilla (M), Crystal Egg ×17 | **KitKat_435**: Fairy Bat Dragon (FR) |
-| 13:36 | **veta_patr009**: Glormy Dolphin (MFR), Cerberus (FR), Frost Fury (FR), Aussie Egg, Ride-A-Pet Potion, Fly-A-Pet Potion, Unicorn (NFR), T-Rex (R) | **op_con0**: Pig (NR) |
-| 13:36 | **BOTAK_SANGSANG**: Fly-A-Pet Potion | **ynusy56**: Ride-A-Pet Potion ×2 |
-| 13:36 | **xyna68**: Werewolf (N), Sugar Axolotl (NFR), Albino Monkey (FR), Border Collie, 2022 Birthday Party Horn ×3, Tiny Wings, Toaster Hat ×2, Cupid Dragon (R) | **leruval**: Parrot (FR) |
-| 13:36 | **NEFORKORYAGA**: Diamond Egg ×2, Gemstone Egg, Golden Egg, Dire Wolf | **Popp_902**: Fly-A-Pet Potion |
-| 13:36 | **FiresMiress**: Albino Monkey (FR) ×4, Albino Monkey, Lion (R) | **Alisa506g**: Cow (FR) ×2, Turtle (FR) |
-| 13:36 | **itxannaa**: Cauldron Stroller, French Fries Stroller | **gwixxzs**: Ride-A-Pet Potion |
-| 13:36 | **cya_adoptmechallange**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **Meiilia5**: Unicorn (MFR) |
-| 13:36 | **hasegawa_a**: Golden Unicorn | **lilmlp**: Retired Egg ×18 |
-| 13:36 | **hello_oliya**: Cabbit (FR), Cow (FR), Unicorn Horn, Caelum Cervi | **leonbravlstars228**: Cabbit (NFR) |
-| 13:36 | **Svdanurrr**: Mermicorn, Frost Fury (NFR), Tilcayo, Cerberus (NFR), Chocolate Dutch Guinea Pig (M), Bunny Swirl (MFR) ×4, Cow Calf (MFR), Brown Bear (R), Polar Bear (NFR), Border Collie (R), Cow (FR), Lion (FR), Fairy Bat Dragon (FR), Phoenix (MFR), Kitty Bat (MFR) | **kittycutecat11130**: Frost Dragon (FR) |
+| 13:45 | **snowdrift18**: Arctic Fox (R), Puffin | **1TZM3K4T**: Munchkin Cat (FR) |
+| 13:45 | **XxGh0stNs4tan_Ax3lxX**: Cozy Cabin, Axolotl | **Jaji697431**: Many Mackerel (R), Fly-A-Pet Potion |
+| 13:45 | **TaPO4EK817**: Water Rabbit (MFR) | **PrincessArellia**: Crocodile (R) |
+| 13:45 | **Ilovedarya35**: Rhino | **dian_diW**: Ride-A-Pet Potion |
+| 13:45 | **LevelMisisAnastasiya**: Rose Dragon (R) | **hails2780**: Fly-A-Pet Potion ×2, Koala, Komodo Dragon ×2, Metal Ox |
+| 13:45 | **xxhqhxxz**: Harp Seal | **Iti848**: Fly-A-Pet Potion |
+| 13:45 | **Rexgaang39**: Pet Handler Pro Certificate ×4, Fly-A-Pet Potion ×3 | **maks_aa11**: Munchkin Cat (FR) |
+| 13:45 | **itxannaa**: Hospital Home | **vanishlua**: Ride-A-Pet Potion |
+| 13:45 | **gavinmrgoon**: Mini Pig (FR), Chocolate Dutch Guinea Pig (N), Bush Elephant (FR) | **so_imJoys**: Hedgehog (R) |
+| 13:45 | **Lin2a25**: Skelicorn | **melik3sanim3**: Crystal Egg ×3 |
+| 13:45 | **lina09n1**: Reindeer Dragon ×18 | **AceByteArrow3080**: Fly-A-Pet Potion |
+| 13:45 | **Sksisisisiskskjssja**: Dango Penguins | **Prghrdj**: Ride-A-Pet Potion |
+| 13:45 | **ssundylan**: Candicorn | **sjskbdbsnsks**: Chocolate Dutch Guinea Pig ×2, Kiwi, S'mores Raccoon, Blue Ringed Octopus, Gecko ×6, Pupcicle ×2 |
+| 13:45 | **Eldrian06**: Werewolf, Polar Bear | **1nlouv**: Unicorn (MFR) |
+| 13:45 | **trulyyoliv**: Sushi Penguin, Snowy Bear, Love Letter | **Nugg3tsito1**: Sushi Penguin |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
