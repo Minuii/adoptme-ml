@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 02:26 UTC by the scrape workflow._
+_Updated 2026-12-20 02:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 02:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 58,590 | 2026-12-20T02:25 |
-| elve | 40 | 66,070 | 2026-12-20T02:25 |
+| amvgg | 40 | 58,767 | 2026-12-20T02:30 |
+| elve | 40 | 66,105 | 2026-12-20T02:30 |
 
-## AMVGG completed trades: 191,813 total
+## AMVGG completed trades: 191,832 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 511 |
+| 2026-12-20 | 530 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 02:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:25 | **Hamigail**: Lebkuchilla, Snow Globe Box ×14 | **Farm_hickk**: Velocirooster |
-| 02:25 | **Strawberrymilkdreams**: Frostbite Bear (FR), Dango Penguins (N), Jester Dragon, Levitation Potion | **Indivxillie**: Kangaroo (FR) |
-| 02:25 | **wisssoup**: Cabbit (FR), Ride-A-Pet Potion ×2, Spring Bunny Feet | **Dogcat9_998**: Unicorn Horn, Siamese Cat |
-| 02:25 | **zKitsuneSpirit**: Ride-A-Pet Potion ×3 | **heladitoooUnU**: Propeller Hat |
-| 02:25 | **0MG1TSSARAH**: Shiba Inu (MR), Chicken, Fly-A-Pet Potion, Ride-A-Pet Potion, Rosy Maple Moth (N) | **lapulisra**: Strawberry Penguin (R) |
-| 02:25 | **Itz_CoffeeMochi**: Sugar Glider (R), Frankenfeline (M) | **kamariana920**: Irish Water Spaniel (NR), Nautilus (NFR), Ride-A-Pet Potion ×2 |
-| 02:25 | **cutesydals**: Ride-A-Pet Potion | **lus1eu**: Admin Vision Wings |
-| 02:25 | **lildaminii**: Lebkuchilla (N) | **YaZenSep2011**: Lebkuchilla ×4 |
-| 02:25 | **Worstmateee**: Bathtub | **Kgell777**: Ride-A-Pet Potion ×5 |
-| 02:25 | **Dojuuuu1234**: Ice Moth Dragon (MFR), Musk Ox (M), Sasquatch (M) | **firefly_rainbowlett**: Rhino (MFR) |
-| 02:25 | **stayter213**: Mini Pig ×2, Siamese Cat | **Sweetleoxs**: Mini Pig (N) |
-| 02:25 | **alohaxstephhh**: Pom Pom Lemming ×16, Snowy Bear ×2 | **robloxita_oficial10**: Cake Friend |
-| 02:25 | **zflic_55**: Bready Necklace | **NIKO7830153738**: Ride-A-Pet Potion |
-| 02:25 | **wskdaks**: Goose (R) ×2, Candyfloss Chick (FR), Fly-A-Pet Potion | **Valkotsia**: Werewolf (FR), Unicorn (MFR), Lion (NFR), Turtle (NFR) |
-| 02:25 | **nnoixz**: Hooray ×18 | **jus4trading**: Ride-A-Pet Potion ×4 |
+| 02:30 | **NightfallbDRiftW1111**: Mini Pig (NFR), Turtle (FR) ×2 | **tonyyy133378**: Parrot (FR) |
+| 02:30 | **Baconhellog**: Ride-A-Pet Potion | **MissLadybug611**: Snow Globe Box ×18 |
+| 02:30 | **PulishaPlays**: Goose (R), Goose (FR), Cabbit (R), Flamingo (FR), Ride-A-Pet Potion | **Mary_Jullyy**: Crow (FR) |
+| 02:30 | **AllisonD1357**: Moose Calf (MFR), Ride-A-Pet Potion, Fly-A-Pet Potion | **brookesconfetti**: Polar Bear (MFR) |
+| 02:30 | **Slayallday45454**: Strawberry Hatchlings ×2, Lebkuchilla (N), Polar Bear | **InsideMind_lol**: Unicorn Horn |
+| 02:30 | **Jztrfhvj**: Cherry-On-Top, Bready Necklace | **Raymon_exe**: Angel Wings |
+| 02:30 | **DragonClaw7314**: 2022 Birthday Cupcake Shoes | **24xJoys**: Super Jetpack |
+| 02:30 | **ONLYMYLAB**: Owl (FR) | **Swilure**: Cabbit (FR), Cabbit (R) ×2, Alpaca (R) ×2, Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2 |
+| 02:30 | **Nxthxnvlone**: Ride-A-Pet Potion | **feliandfio**: Snow Globe Box ×18 |
+| 02:30 | **realAva322**: Snow Globe Box ×18 | **nnoixz**: Ride-A-Pet Potion |
+| 02:30 | **DefeatAce**: Goose (FR) | **K1MM007**: Majestic Pony (MFR) |
+| 02:30 | **Kozinak_k**: Goose (FR), Cow (NFR), Dalmatian (FR), Turtle (FR) | **baz33l**: Owl (FR) |
+| 02:30 | **K1MM007**: Green Butterfly (MFR) | **catdonut37**: Vanilla Penguin (MFR) |
+| 02:30 | **GL0Rl0**: Cryptid (FR) | **MXNTYSTAR**: Evil Unicorn (FR) |
+| 02:30 | **elchris2008**: Candicorn (MR) | **amaialolwonder**: Rainbow Maker, Shark Puppy, Cow (R), Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
