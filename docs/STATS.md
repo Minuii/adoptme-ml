@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 14:11 UTC by the scrape workflow._
+_Updated 2026-12-20 14:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 14:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 83,612 | 2026-12-20T14:11 |
-| elve | 40 | 94,059 | 2026-12-20T14:10 |
+| amvgg | 40 | 83,802 | 2026-12-20T14:30 |
+| elve | 40 | 94,078 | 2026-12-20T14:31 |
 
-## AMVGG completed trades: 194,365 total
+## AMVGG completed trades: 194,461 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 3,063 |
+| 2026-12-20 | 3,159 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 14:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:11 | **dian_diW**: Pain au Chat (N), Black Tiger (N) | **trysoogyuholic**: Ride-A-Pet Potion |
-| 14:11 | **Diavolm3**: Rubber Ducky ×18 | **XxalswpxX**: Snow Globe Box |
-| 14:11 | **Retorn011**: Cow (R), Elephant (FR), Goat (R) | **djambiz**: Dalmatian (R) |
-| 14:11 | **ValikLapochka**: Giant Panda (FR) ×2, Turtle (MFR), Turtle (R) | **luuuuker1**: Giraffe (FR), Peppermint Penguin |
-| 14:11 | **ac5npi**: Fly-A-Pet Potion | **Iloveaidanr**: Ride-A-Pet Potion ×2 |
-| 14:11 | **Reveknalt1**: Dragonfly ×18 | **just_atrollhere**: Ride-A-Pet Potion |
-| 14:11 | **alexandraelena_d**: Arctic Fox (FR) | **Roblox_Adoptme6777**: Werewolf (FR) |
-| 14:11 | **Iatemygrandasdog1245**: Lebkuchilla ×2 | **meller_salltt**: Sushi Penguin, Musk Ox ×2, Hummingbird |
-| 14:11 | **Maayas_17alt1**: Mythic Egg ×2 | **HOCOKKU**: Ride-A-Pet Potion |
-| 14:06 | **2_pac3107**: Goose (NFR), Goose (R) ×2, Cabbit (FR), Cow (FR), Turtle (FR), Ride-A-Pet Potion ×2 | **IsraaxD007**: Frost Dragon (FR), Elephant (FR) |
-| 14:06 | **Bicicleteiraevent**: Fly-A-Pet Potion ×10 | **superkawai260108**: Ride-A-Pet Potion ×18 |
-| 14:06 | **notAvaParker**: Cabbit (MFR) | **GlitterGremlin_1**: Lion Cub (MFR) ×2, Goose, Cabbit (FR), Hot Doggo (R), Brown Springer Spaniel (MFR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
-| 14:06 | **Aggr0berlin**: Ride-A-Pet Potion | **viltpool**: Crystal Egg ×18 |
-| 14:06 | **maxwertaq**: Kangaroo (FR) ×2 | **Xnixht**: Hot Doggo (FR) |
-| 14:06 | **asteryynn**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×13 | **Nikito4ka_mm2**: Kangaroo (FR) |
+| 14:30 | **mxruth01**: Snowy Fox (M), Fly-A-Pet Potion ×5 | **zerotogoodpetsadm**: Turtle (FR) |
+| 14:30 | **Altapok83**: Ride-A-Pet Potion | **krytoutwix**: Gecko, Ghost Wolf, Gibbon, Gummy Guana, Ibis, Ice Cube, Indian Leopard, Jumpscare, Lunar Tiger, Mexican Wolf, Merhorse, Monkey |
+| 14:30 | **Xyq_QwQ**: Chihuahua | **caxapoK675849**: Retired Egg ×8 |
+| 14:30 | **hyr9fw**: Kangaroo (FR), Pig, Bready Necklace | **Itzz_mee366**: Lamb (MFR) |
+| 14:30 | **theycallmerubbie**: Sailor Cap, Ice Cream Cone Hat | **mikepower240508**: Swan (NFR) |
+| 14:30 | **shykissed**: Alpaca (MFR), Sugar Glider (MFR), Rainbow Maker | **ruralurbanmigration**: Cryptid (MFR) |
+| 14:30 | **sugaraxoltlover**: Siamese Cat (MR), Lion Cub (MFR), Alley Cat (MFR), Rainbow Maker | **vctester1231**: Hot Doggo (MFR), Latte Kitsune (NFR), Tortuga de la Isla (R), Meerkat (R), Fly-A-Pet Potion |
+| 14:30 | **Kooruja**: Ride-A-Pet Potion ×16 | **Adoptmestocks3000**: Bush Elephant |
+| 14:30 | **honeybiscuits24**: Ice Cream Cone Hat | **Mikyy_ri**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 14:30 | **Hokky_q**: Strawberry Hatchlings (FR), Fly-A-Pet Potion | **Gluminnn**: Arctic Fox (FR) |
+| 14:30 | **abscbngma123456**: Crystal Egg ×18 | **CEMEH_HOCKOB**: Ride-A-Pet Potion |
+| 14:30 | **CEMEH_HOCKOB**: Ride-A-Pet Potion | **paldoalways34**: Crystal Egg ×18 |
+| 14:30 | **v1may1v**: Cabbit (R) | **dadashghashang**: Munchkin Cat (FR), Sea Slug (FR), Arctic Fox (FR), Dancing Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 14:30 | **Yasaas13**: Harp Seal (N) | **PixiePawsTrade**: Dragonfruit Fox ×5 |
+| 14:30 | **adoptrade12**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×9 | **JOOJAAI**: Turtle (FR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
