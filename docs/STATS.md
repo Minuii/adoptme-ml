@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 23:16 UTC by the scrape workflow._
+_Updated 2026-12-20 23:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 23:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 103,738 | 2026-12-20T23:15 |
-| elve | 40 | 116,001 | 2026-12-20T23:16 |
+| amvgg | 40 | 104,126 | 2026-12-20T23:26 |
+| elve | 40 | 116,597 | 2026-12-20T23:25 |
 
-## AMVGG completed trades: 197,460 total
+## AMVGG completed trades: 197,485 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 6,158 |
+| 2026-12-20 | 6,183 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 23:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:15 | **Hellopeople1923k**: Unicorn Horn, Angel Wings, Ice Cream Cone Hat, Spring Bunny Hood | **v3lvetRyx**: Jester Dragon (MFR) |
-| 23:15 | **V4mpvaniii**: Dalmatian (FR), Owlbear (MFR), Harp Seal (MFR), Bready Necklace | **ben_ren0**: Siamese Cat (MFR) |
-| 23:15 | **Dianitaa_Zest**: Cryptid (FR) | **Lemmedoit4youu**: Haetae |
-| 23:15 | **Matiasharo06**: Frost Dragon Headband, Tiny Wings ×2, Ride-A-Pet Potion ×3 | **Dima_98909**: Alpaca |
-| 23:15 | **chxeldaniel324**: Kangaroo (FR) | **Nayah206**: Ride-A-Pet Potion ×14, Fly-A-Pet Potion ×3 |
-| 23:15 | **LUCATRY12343**: Ride-A-Pet Potion | **vasilisatrubilina**: Dango Penguins |
-| 23:15 | **XxBspGirliiixX**: Dragonfly | **9xpup**: Donkey |
-| 23:15 | **TT_0qwerty45**: 2022 Birthday Cupcake Shoes, Pretty Pony (MFR) | **aveilqaa**: SSBD Beanie |
-| 23:15 | **D3v1Isq**: Hedgehog (NFR) | **atracttion**: Strawberry Penguin (N), Aurora Fox (MFR), Snow Monkey (MFR), Toaster Hat, Vanilla Penguin (MFR), Diamond Hamster (NFR) |
-| 23:15 | **XxRex_RockxX**: Ruddy Duck (M), Onza (M) | **blwouse**: Pirate Ship House |
-| 23:15 | **shop_accaunt**: Cryptid (FR) | **RamoneTheRamona**: Haetae (FR), Ride-A-Pet Potion |
-| 23:15 | **000_0IINIC0**: Lebkuchilla (N), Pain au Chat (M) | **stvrestial**: Toaster Hat |
-| 23:15 | **RANDYRENO_ALT**: Ghostly Cat (MFR), Fly-A-Pet Potion | **0n1yAlaina**: Royal Mistletroll |
-| 23:15 | **89762348726379420839**: Ginger Cat (MR) | **Sab_Col0rs**: Samoyed (MR) |
-| 23:15 | **evescupid**: Snowball Pet (MFR) | **AstroBerry8082**: Platypus, Ghost Bunny, Yeti, 2D Kitty, Criosphinx, Chameleon, Goldfish, Burger Bear, Albino Bat |
+| 23:26 | **jatinrawat12**: Fly-A-Pet Potion ×9 | **BRATZZZZZX**: Ride-A-Pet Potion ×16 |
+| 23:26 | **Kety222222222**: Fly-A-Pet Potion ×2 | **eimrk55**: Jester Dragon |
+| 23:26 | **Jggxxll**: Owl (FR), Parrot (FR), Crow (FR), Frost Dragon (FR) | **alimohamd00**: Bat Dragon (FR) |
+| 23:26 | **Meko0o_3**: Ride-A-Pet Potion ×5 | **Zephrite25Jake505**: Alley Cat ×2 |
+| 23:26 | **1m_0LD8**: Snowball Pug (MR) | **Fox_3670**: Spring Bunny Hood |
+| 23:26 | **sarahang3la**: Jekyll Hydra (MFR) | **mywhimsy**: Goose (MFR), Chocolate Dutch Guinea Pig (MFR) |
+| 23:26 | **fedsmade**: Cryptid (FR), Dango Penguins ×3 | **model_kisses**: Evil Unicorn (FR) |
+| 23:26 | **YUMIIMOTHZZ**: Happy Clam (NR), Winged Tiger (R), Slimingo (MR), Llama (NR), Toasty Red Panda (MR) | **v3lvetRyx**: Alley Cat (MFR) |
+| 23:26 | **Ladyromijuri**: Siamese Cat (MFR), Siamese Cat (R), Shark Puppy (R), Fairy Bat Dragon (FR), Cabbit (NFR), Happy Duckling (MFR), French Bulldog (MFR), Bunny Swirl (MFR), Ranger Beaver (M) ×2 | **N0ELSV1BE**: Cabbit (MFR) |
+| 23:26 | **Lucky_Bonono10**: Turtle (R), Ride-A-Pet Potion ×2 | **DetectiveTedd**: Jekyll Hydra (R) |
+| 23:26 | **luvh4sya**: Fairy Bat Dragon (NFR) | **Kosmzjud**: Dalmatian (FR) |
+| 23:26 | **unicorn_fratzzzzz**: Cake Friend ×4, Ride-A-Pet Potion | **lostinrest**: Boohoo (M), Skelicorn ×5 |
+| 23:26 | **POKIOS1111**: Parrot (NFR), Tilcayo | **k0daaxx**: Frost Dragon (FR), Cow (FR), Arctic Fox (NFR) |
+| 23:26 | **glok_weronikaSoso**: Giant Panda (FR), 2022 Birthday Cake | **encantaelzorro**: Parrot (FR) |
+| 23:26 | **J43R0M3**: Giant Panda (FR), 2022 Birthday Cake | **glok_weronikaSoso**: Goose (R), Alpaca (R), Mini Pig (R), Shark Puppy (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
