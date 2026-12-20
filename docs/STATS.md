@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 12:01 UTC by the scrape workflow._
+_Updated 2026-12-20 12:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 12:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 78,848 | 2026-12-20T12:01 |
-| elve | 40 | 88,725 | 2026-12-20T12:01 |
+| amvgg | 40 | 79,204 | 2026-12-20T12:11 |
+| elve | 40 | 89,383 | 2026-12-20T12:10 |
 
-## AMVGG completed trades: 193,694 total
+## AMVGG completed trades: 193,752 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 2,392 |
+| 2026-12-20 | 2,450 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 12:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:01 | **Ninimari89**: Cupid Dragon (R) | **wexp0t**: Ride-A-Pet Potion, Latte Kitsune, Fly-A-Pet Potion ×2, Moon Rabbit |
-| 12:01 | **Ira_20086**: Ride-A-Pet Potion | **Sunfl0werBee17**: Crystal Egg ×18 |
-| 12:01 | **peachmango_41**: Ballet Swan (R) | **juda0I**: Alley Cat (R) |
-| 12:01 | **Amirazaman91**: African Wild Dog (FR) | **LilPeepsOneTrueLove**: Turtle (NFR) ×2, Munchkin Cat (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Dodo (MFR) |
-| 12:01 | **PozziBroihs**: Cabbit (R) | **Panda_FoxFox**: Kangaroo (FR) ×2 |
-| 12:01 | **NotSweatyOnion**: Turtle (R), Pain au Chat ×3 | **fishymiss_y**: Candicorn, Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×2 |
-| 12:01 | **VannilleyyLamb**: Strawberry Shortcake Ducky (N) | **MapleLull**: Ride-A-Pet Potion |
-| 12:01 | **VannilleyyLamb**: Skelicorn (MR) | **Xlquirva**: Ride-A-Pet Potion ×3 |
-| 12:01 | **Super_beliy**: Snowy Bear (M) | **ILOVE_ELINA5**: Ride-A-Pet Potion |
-| 12:01 | **Japvaxx**: Goth Shoes | **Cutelikespupcakes**: Pet Handler Pro Certificate ×2 |
-| 12:01 | **PrincessA1496**: Fly-A-Pet Potion ×2 | **malakgamers2**: Spring Bunny Hood |
-| 12:01 | **SavageLegendUwU**: Cabbit (MFR), Goose (MFR), Rainbow Maker, Rain Cloud Hat ×2, Tiny Wings, Pancake Stack | **ChallengeTO_5k**: Bat Dragon (FR) |
-| 12:01 | **PixiePawsTrade**: Dragonfruit Fox ×5 | **ToXiC_milkUwU**: Dragonfruit Fox (N) |
-| 12:01 | **ChallengeTO_5k**: Desert Egg, Mythic Egg, Japan Egg, Moon Egg, Endangered Egg, Aztec Egg ×2, Alicorn | **al_isa122**: Spring Bunny Feet |
-| 12:01 | **rainthatxx**: Evil Unicorn (R), Turtle (NFR) | **PozziBroihs**: Strawberry Hatchlings (MFR) |
+| 12:11 | **Renn112218**: Woodpecker (F) | **CfjgKWwuMKP**: Snow Globe Box ×8 |
+| 12:11 | **Renn112218**: Red Squirrel (R) | **Akame_mrr**: Snow Globe Box ×15 |
+| 12:11 | **Sunsetsaremine**: Drake (MR) | **Bartossssss7**: Strawberry Hatchlings, Copycat |
+| 12:11 | **kashemiro**: Pig, Fly-A-Pet Potion | **DioBrando_pidr**: Munchkin Cat |
+| 12:11 | **LAHNLAHNLAHN**: Ride-A-Pet Potion ×7, Cotton Candy Hat, Marshmallow Friend | **villatoro_17**: Strawberry Hatchlings |
+| 12:11 | **stop_runik**: Frost Dragon (FR) ×2, Ride-A-Pet Potion ×2 | **smechera648**: Shadow Dragon (FR) |
+| 12:11 | **sedssi12**: Elephant (NFR) | **xxxPoZiTiBxxx**: Cabbit (FR), Fly-A-Pet Potion |
+| 12:11 | **Traugiagaming8888**: Kangaroo (NFR), Cow (R), Albino Monkey, Crocodile (R) | **luxsdomain**: Haetae (FR) |
+| 12:11 | **diamond_chocolat**: Cabbit (FR), Cow (FR), Dragonfruit Fox (MFR), Pupcake | **xiivra**: Cryptid (FR) |
+| 12:11 | **Yuka_yuLa**: Munchkin Cat, Black Marlin (M) | **ZasminaKazonn**: Hare (NFR) |
+| 12:11 | **qxciine**: Field Mouse (NFR), Shark Puppy (R) | **wjstnfus**: Peppermint Penguin (R) |
+| 12:11 | **Koshka_Alinka8**: Turtle (FR) ×2 | **NotSweatyOnion**: Mini Pig (FR), Fly-A-Pet Potion |
+| 12:11 | **tradeswlav**: Shark (NFR) | **itsfan_art**: Sheeeeep (R) |
+| 12:11 | **T_GN460**: Arctic Dusk Dragon (MFR), Harp Seal (MFR), Eggnog Dog (M), Mistletroll (MFR), Monkey (MR), Skelebat (M) | **beluga123_Y**: Copycat (MFR) |
+| 12:11 | **sofcheke**: Irish Water Spaniel (MFR) | **lalafan966**: Strawberry Penguin (MFR), Ride-A-Pet Potion, Fly-A-Pet Potion, Unicorn Backpack, Urchin (M), Deathstalker Scorpion (NR), Giant Blue Scarab |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
