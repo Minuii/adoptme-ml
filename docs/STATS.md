@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 14:01 UTC by the scrape workflow._
+_Updated 2026-12-20 14:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 14:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 83,263 | 2026-12-20T14:00 |
-| elve | 40 | 93,448 | 2026-12-20T14:01 |
+| amvgg | 40 | 83,612 | 2026-12-20T14:11 |
+| elve | 40 | 94,059 | 2026-12-20T14:10 |
 
-## AMVGG completed trades: 194,320 total
+## AMVGG completed trades: 194,365 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 3,018 |
+| 2026-12-20 | 3,063 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 14:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:00 | **maksim19835**: Turtle (M), Cryptid (FR), Goose | **TERENZ_OMG**: Frost Dragon (FR) |
-| 14:00 | **dogieburn**: Polar Bear (R), Shiver Wolf (NFR) | **rory_cl0wn**: Moon Rabbit (N), Amami Rabbit (NR), Pupcake (N), Snowball Pug |
-| 14:00 | **Vip47159**: Squid (FR), Peahen | **IRhynie_123I**: Fly-A-Pet Potion |
-| 14:00 | **xGracie_1234x**: Rainbow Maker | **kttyghoulx**: Cabbit (FR), Sugar Glider (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 14:00 | **BOTAK_SANGSANG**: Influencer Gibbon (R) | **nstwxz6**: Ride-A-Pet Potion |
-| 14:00 | **Vander_Dekker**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5 | **BlockJvBuilderKvRock**: Arctic Fox (FR) |
-| 14:00 | **Yumeko_Girl126**: Kangaroo (FR), Puptune (MFR) | **ZockerCelina_20**: Fairy Bat Dragon (FR) |
-| 14:00 | **Caxarok_45641**: Candicorn (NFR) ×4, Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **1Thebigbossboy**: Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (NFR) |
-| 14:00 | **millionmoloko**: Lunar Tiger (NFR) | **nstwxz6**: Ride-A-Pet Potion |
-| 14:00 | **Sophie_0210210**: Dirty Ducky (M) | **brawlstar_221133**: Ride-A-Pet Potion |
-| 14:00 | **Melia_2acc**: Alpaca (FR), Happy Duckling (MR), Fallow Deer (R) | **Mawtcha4lifee**: Siamese Cat (NFR) |
-| 14:00 | **EHSTASAMKAS**: Arctic Fox (R), Pig (R), Arctic Fox (FR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Husky | **luvyerh**: Cow (FR) |
-| 14:00 | **muniradypa**: Reindeer Dragon ×12 | **roolotyp**: Ride-A-Pet Potion |
-| 14:00 | **Yasaas13**: Harp Seal (N) | **itzzJustReign**: Dragonfruit Fox (N) |
-| 14:00 | **L1ndoB1ndo**: Ride-A-Pet Potion, Dragon (F) | **WOW_R63**: Fly-A-Pet Potion |
+| 14:11 | **dian_diW**: Pain au Chat (N), Black Tiger (N) | **trysoogyuholic**: Ride-A-Pet Potion |
+| 14:11 | **Diavolm3**: Rubber Ducky ×18 | **XxalswpxX**: Snow Globe Box |
+| 14:11 | **Retorn011**: Cow (R), Elephant (FR), Goat (R) | **djambiz**: Dalmatian (R) |
+| 14:11 | **ValikLapochka**: Giant Panda (FR) ×2, Turtle (MFR), Turtle (R) | **luuuuker1**: Giraffe (FR), Peppermint Penguin |
+| 14:11 | **ac5npi**: Fly-A-Pet Potion | **Iloveaidanr**: Ride-A-Pet Potion ×2 |
+| 14:11 | **Reveknalt1**: Dragonfly ×18 | **just_atrollhere**: Ride-A-Pet Potion |
+| 14:11 | **alexandraelena_d**: Arctic Fox (FR) | **Roblox_Adoptme6777**: Werewolf (FR) |
+| 14:11 | **Iatemygrandasdog1245**: Lebkuchilla ×2 | **meller_salltt**: Sushi Penguin, Musk Ox ×2, Hummingbird |
+| 14:11 | **Maayas_17alt1**: Mythic Egg ×2 | **HOCOKKU**: Ride-A-Pet Potion |
+| 14:06 | **2_pac3107**: Goose (NFR), Goose (R) ×2, Cabbit (FR), Cow (FR), Turtle (FR), Ride-A-Pet Potion ×2 | **IsraaxD007**: Frost Dragon (FR), Elephant (FR) |
+| 14:06 | **Bicicleteiraevent**: Fly-A-Pet Potion ×10 | **superkawai260108**: Ride-A-Pet Potion ×18 |
+| 14:06 | **notAvaParker**: Cabbit (MFR) | **GlitterGremlin_1**: Lion Cub (MFR) ×2, Goose, Cabbit (FR), Hot Doggo (R), Brown Springer Spaniel (MFR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
+| 14:06 | **Aggr0berlin**: Ride-A-Pet Potion | **viltpool**: Crystal Egg ×18 |
+| 14:06 | **maxwertaq**: Kangaroo (FR) ×2 | **Xnixht**: Hot Doggo (FR) |
+| 14:06 | **asteryynn**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×13 | **Nikito4ka_mm2**: Kangaroo (FR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
