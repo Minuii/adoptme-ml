@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 21:31 UTC by the scrape workflow._
+_Updated 2026-12-20 21:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 21:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 99,868 | 2026-12-20T21:30 |
-| elve | 40 | 111,661 | 2026-12-20T21:31 |
+| amvgg | 40 | 100,249 | 2026-12-20T21:41 |
+| elve | 40 | 112,248 | 2026-12-20T21:40 |
 
-## AMVGG completed trades: 197,043 total
+## AMVGG completed trades: 197,075 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 5,741 |
+| 2026-12-20 | 5,773 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 21:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:30 | **t1mskyy**: Lion | **JaiStoleMyTacos**: Lebkuchilla ×13 |
-| 21:30 | **2125Cel**: Tiny Wings | **Real_Itzxbunnyx**: Ranger Beaver (MR), Ride-A-Pet Potion |
-| 21:30 | **Ava1_1yo**: Black Macaque (MR) | **Wainolaa**: Tiny Wings |
-| 21:30 | **tdhdhshjeh**: Bat Wings, Music Box Hat, Flower Wings, Clam Wings, Ferris Wheel Hat, Ruff, Midnight Wings, Sakura Wings, Watery Wings, Halloween White Skull Hat, Fishbone Badge, Glamicorn Purse Pet, Llamalush Purse Pet, Balloon Dog, Picnic Basket, Puppeteer Hand, Mule Baskets, Eaten Donut | **Locklin24**: Phantom Dragon |
-| 21:30 | **unilums**: Ride-A-Pet Potion | **Alexnaza82**: Blue Boohoo Mega Neon Paint |
-| 21:30 | **angelbunis**: Black Macaque (M) | **Herbert_Hoo**: Strawberry Hatchlings, Skelicorn (N), Butter Knife |
-| 21:30 | **hatkidok**: Moose Calf | **NaLuJoa2**: Kiwi Kiwi (NFR) |
-| 21:30 | **MegalozavrWarface**: Scarebear (MFR) | **0mzxii**: Fairy Bat Dragon (FR) |
-| 21:30 | **Iluvcatstheyarekool**: Turtle (FR) ×2, Arctic Fox (FR) | **salman_SAD123**: Dalmatian (FR) |
-| 21:30 | **EatTheKitsunes**: Bready Necklace, Alien Eyes Hat, Star Sunglasses | **Deamh_1**: Pink Cat Ear Headphones, Butter Knife |
-| 21:30 | **aooyliua_bebeha**: Albino Monkey (FR), Ride-A-Pet Potion, Pain au Chat, Cattuccino | **DavlatkisK**: Kangaroo (FR) |
-| 21:30 | **adoptmetrades2626**: Sugar Glider (MFR), Chef Gorilla (MR) | **suwuteh**: Alpaca (NFR) ×3 |
-| 21:30 | **XSofty_Bear24X**: Hare (R), Lion Cub (R) | **samy_mommy**: Caterpillar (R) |
-| 21:30 | **0mg187**: Tuxedo Cat (MFR) ×2, Maine Coon (MFR) | **ShxlyyXR**: Chocolate Dutch Guinea Pig (MFR) |
-| 21:30 | **AwhxJolin**: Giant Panda (MFR), Rainbow Maker | **Etherpixie4321**: Bat Dragon (NFR), Mini Pig (MFR) |
+| 21:41 | **youchi_nagi**: Sugar Glider (FR), Fly-A-Pet Potion | **Kai_BR3TT**: Flaming Fox (MFR) |
+| 21:41 | **Xxgalaxy_wolf160xX**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings (N), Copycat (NFR) | **obviixcerys**: Strawberry Shortcake Bat Dragon (NFR) |
+| 21:41 | **michaellynch2002**: Amami Rabbit (N) | **Cyxaruk_9877**: Ride-A-Pet Potion ×2 |
+| 21:41 | **Cud1es**: Cryptid (MFR) | **lilia_bane**:  |
+| 21:41 | **RzX_Rainyy**: Little Lamb (M), Ride-A-Pet Potion | **Garden_ofrose**: Ezo Flying Squirrel (M) |
+| 21:41 | **notm4ddieee**: Reindeer Dragon ×2 | **Giada_thebestXD**: Chihuahua |
+| 21:41 | **notm4ddieee**: Ride-A-Pet Potion ×6 | **jaimeegutierre**: Dragonfruit Fox (N) |
+| 21:41 | **notm4ddieee**: Diamond Dragon, Diamond Griffin, Huntsman Robin (N), Mushroom Friend | **VaXaPok_777**: Ride-A-Pet Potion |
+| 21:41 | **roblox_user_8741108891**: Glacier Moth | **JaiStoleMyTacos**: Fly-A-Pet Potion ×2 |
+| 21:41 | **meggy_192**: Sushi Penguin (NFR) | **JsMiauMiau**: Dolphin ×2, Dingo ×3, Crab ×2, Zeopod, Wren ×2, Woolly Mammoth ×3, Woodpecker ×2, Water Opossum, Shetland Pony Dark Brown ×2 |
+| 21:41 | **proneoninferno2017**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion | **tomato_chips11**: Cow (FR), Kangaroo (NFR), Bald Eagle |
+| 21:41 | **Katya_1922**: Candicorn (R) | **wwexank**: Munchkin Cat (R), Ride-A-Pet Potion, Fly-A-Pet Potion ×2 |
+| 21:41 | **Kotik_22822883**: Snowshoe Hare (N), Thunderfisher (N), Pandaguin Glooptodog (N), Clockwork Mouse (N) | **cbjuegn**: Ride-A-Pet Potion |
+| 21:41 | **suwuteh**: Vampire Dragon (MFR) | **santrababaaa**: Sheeeeep (MFR) |
+| 21:41 | **AwhxXiu**: Mini Pig (MFR), Siamese Cat (NFR), Rain Cloud Hat, Cow (FR) | **Etherpixie4321**: Balloon Unicorn (NFR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
