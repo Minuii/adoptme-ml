@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 14:56 UTC by the scrape workflow._
+_Updated 2026-12-20 15:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 14:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 84,704 | 2026-12-20T14:56 |
-| elve | 40 | 95,405 | 2026-12-20T14:55 |
+| amvgg | 40 | 84,905 | 2026-12-20T15:01 |
+| elve | 40 | 95,456 | 2026-12-20T15:01 |
 
-## AMVGG completed trades: 194,607 total
+## AMVGG completed trades: 194,652 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 3,305 |
+| 2026-12-20 | 3,350 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 14:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:51 | **allyoukenzie**: Winged Tiger (MFR), Unicorn Horn | **katxyria**: Jekyll Hydra (NFR) ×2 |
-| 14:51 | **kaccka1**: Albino Bat (MR), Ice Cream Cone Hat, Robin (NFR) | **KinaToons**: Candicorn |
-| 14:51 | **PhoenixEpic85**: Zombie Wolf (MFR) | **gggpppgggppp1**: Golden Lettuce ×9 |
-| 14:51 | **subnauticaho**: Cow, Pig, Ride-A-Pet Potion ×3, Fly-A-Pet Potion, Skelicorn (M), Ermine (N), Stray Cat Dragon (N) | **bunnszi**: Mini Pig |
-| 14:51 | **JakeBoyzz3**: Frankenfeline (MFR), Mouse (MFR) | **zaika131010**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 14:51 | **mira112709**: Latte Kitsune | **PhoenixEpic85**: Snowy Fox ×5 |
-| 14:51 | **apollon_adoptme**: Snowy Fox ×2 | **mlskogen**: Lebkuchilla |
-| 14:51 | **AkbarsDenisomtop**: Latte Kitsune (NFR) | **pmpjmg1**: Pig (FR) |
-| 14:51 | **billiesweetbillie13**: Cerberus (NFR), Swan (NFR), Halloween White Skeleton Dog (M), Reindeer Dragon (N), Teddy Bear Friend (M), Clockwork Mouse (M) | **doisynan**: Christmas Egg |
-| 14:51 | **zerotogoodpetsadm**: Fly-A-Pet Potion | **RuneCjDeltaXjGiga107**: Snowshoe Hare (M) |
-| 14:51 | **AMINO4KA7U**: Ice Wolf (R) | **ka1luvx**: Reindeer Dragon ×18 |
-| 14:51 | **awhjulia2**: Cow (FR), Turtle (FR), Diamond Unicorn (MFR), Goat (R), Reindeer Dragon (M) ×2 | **B4TMAN4L1F3**: Rainbow Maker |
-| 14:51 | **TheRataYTQueso2**: Jester Dragon (FR) | **daisyfun234**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 14:51 | **KNU17**: Haetae (FR), Orchid Butterfly, Siamese Cat (N), Unicorn (NFR), Fallow Deer, Zombie Wolf (NR), Swan (NFR), Werewolf (R), Snow Owl (MFR), Dragon (NR), Pomeranian (MR), Skelicorn (M), Caramelgeist (M) | **AvaCometfish961**: Frost Dragon (FR) |
-| 14:51 | **KsuKsuVzlomali**: Mochi Meow ×2, Alicorn, Stray Cat Dragon, Purrowl ×2, Diamond Mahi Mahi, Black Tiger (N), Poodle (N), Princess Mare (N), Ms. Muffet (N), Crystal Egg | **TTycTwKa**: Ride-A-Pet Potion |
+| 15:01 | **pls_donatplsIbeg**: Cow (FR), Ride-A-Pet Potion ×6, Fly-A-Pet Potion | **Syriktt**: Goose (FR) |
+| 15:01 | **HazelParker9**: Matcha Cat | **Baconkingonlyx_x2**: Aussie Egg |
+| 15:01 | **FACTYOU_55**: Reindeer Dragon ×12 | **Xereid4ik**: Ride-A-Pet Potion |
+| 15:01 | **P0PST4Rzzz1**: Tilcayo (R) | **daisyskyes82**: Shark Puppy |
+| 15:01 | **SalsabilaMoon11**: Irish Setter (M) | **leafgirl_2579**: Reindeer Dragon ×6 |
+| 15:01 | **Diavolm3**: Milk Choccybunny ×18 | **Ann_130614**: Snow Globe Box ×2 |
+| 15:01 | **krytoutwix**: Pink Cat Ear Headphones, Bewitched Hat | **hiscutesy**: Fly-A-Pet Potion |
+| 15:01 | **sleepinqpixii**: Stray Cat Dragon (M) | **Leolynas**: Christmas Pudding House |
+| 15:01 | **atr1xry**: Jekyll Hydra (NFR), Sakura Spirit (FR) | **TERENZ_OMG**: Cryptid (FR) |
+| 15:01 | **GirlOnFilm_1**: Mini Pig (R) | **SleepySlumberP4rty**: Arctic Reindeer (R) |
+| 15:01 | **debunicorn78**: Fly-A-Pet Potion | **epvshka**: Harp Seal |
+| 15:01 | **kittybella10480**: African Wild Dog (FR), Cow (R), Cabbit (R), French Bulldog | **jiyounnyang**: Owl (FR) |
+| 15:01 | **Larisa_DiecooleSocke**: Golden Albatross, Green-Chested Pheasant, Crystal Egg | **Altapok83**: Ride-A-Pet Potion |
+| 15:01 | **Robillionnaire**: Toaster Hat | **ErikaJessicaaa**: Arctic Fox |
+| 15:01 | **krovavaya_lyna**: Elf Hat | **riizeli4n**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
