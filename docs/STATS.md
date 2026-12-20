@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 10:40 UTC by the scrape workflow._
+_Updated 2026-12-20 10:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 10:40 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 75,911 | 2026-12-20T10:40 |
-| elve | 40 | 85,664 | 2026-12-20T10:40 |
+| amvgg | 40 | 76,104 | 2026-12-20T10:45 |
+| elve | 40 | 85,714 | 2026-12-20T10:46 |
 
-## AMVGG completed trades: 193,352 total
+## AMVGG completed trades: 193,371 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 2,050 |
+| 2026-12-20 | 2,069 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 10:40 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:35 | **ThinkStrawbery**: Cow (R), Cabbit (R), Goose (FR), Sugar Glider (FR) | **Elsa_pharaoh**: Crow (FR) |
-| 10:35 | **hisforeverndalways**: Flying Cloud, Boohoo (N) | **fuwausa**: Chocolate Dutch Guinea Pig |
-| 10:35 | **okpromise**: Turtle (FR) | **m4riavq**: Dango Penguins (MFR) |
-| 10:35 | **5689kgf02**: Turtle (R), Pig (NFR), Ring-Tailed Lemur (NR), Tree Kangaroo (R), Cotton Candy Hat, Pumpkin Stroller | **LUVS3MELON**: Goose (FR), Bush Elephant (R), Ring-Tailed Lemur (R), Snowball Pug (M) |
-| 10:35 | **RukkaaStore**: Goose (FR) | **BaconhereXOX**: Candyfloss Chick (R), Pig (FR), Strawberry Hatchlings (R), Sakura Spirit |
-| 10:35 | **XWanwanxX**: Lebkuchilla | **Fan1rooni**: Ride-A-Pet Potion |
-| 10:35 | **RukkaaStore**: Grim Dragon (R) | **wzxsaqz**: Fly-A-Pet Potion ×6, Peacock (FR) |
-| 10:35 | **IWantBGSPets1234**: Cabbit (R), Sugar Glider (R) | **ratatyu345gg**: Hedgehog (FR) |
-| 10:35 | **7nillvhatessoren**: Candicorn (R), Candicorn | **karamelka486**: Munchkin Cat (N), Pet Handler Pro Certificate |
-| 10:35 | **Marysik8754**: Pet Handler Pro Certificate ×3 | **Cutelikespupcakes**: Cozy Cabin |
-| 10:35 | **viellynnnn**: Balloon Unicorn (FR), Arctic Dusk Dragon | **darkmiraccc**: Hedgehog (FR), Mini Pig (FR), Kangaroo (FR) |
-| 10:35 | **00_cxy**: Reindeer Dragon ×11 | **Httpslovels**: Ride-A-Pet Potion |
-| 10:35 | **A_A3193**: Ride-A-Pet Potion ×2 | **KXNlol**: Dragonfruit Fox, Amami Rabbit, Pupcake |
-| 10:35 | **Marwaxadoptme**: Tiny Wings | **WinterDying**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2, Spring Bunny Hood |
-| 10:35 | **A1ixja**: Skelicorn (N) ×2, Dirty Ducky (M), Shiba Inu (NFR), Violet Friend (M), Abyssinian Cat (M), Bluebottle Fly (MF), Teddy Bear Friend (N), Pom Pom Lemming (N) | **unicorn_cupcake7567**: Silly Duck (NFR) |
+| 10:45 | **s6tzx**: Moon Rabbit, Great Pyrenees, Koi Carp | **IvAntiiill8970**: Fly-A-Pet Potion |
+| 10:45 | **rotnngrlz**: Wooly Rhino | **itsvaleriaotz**: Ride-A-Pet Potion |
+| 10:45 | **pupcakebunnii**: Alpaca (MFR) | **quinniaqila**: Cabbit (MFR), Unicorn Horn, Candyfloss Chick (FR) |
+| 10:45 | **DioBrando_pidr**: Kangaroo (FR), Ride-A-Pet Potion ×4 | **irisjgh6**: Siamese Cat |
+| 10:45 | **adoptrade12**: Yeti ×3 | **nothingtossbd367**: Ride-A-Pet Potion ×2 |
+| 10:45 | **AnitaGame08**: Evil Unicorn (FR) | **Marishka201410**: Dalmatian (FR), Cow (FR), Ring-Tailed Lemur (FR), Spring Bunny Nose, Ride-A-Pet Potion |
+| 10:45 | **awesotter**: Bloodhound (MFR), Sushi Penguin | **Beutexbenzz**: Reindeer Dragon (MFR) |
+| 10:45 | **niwmergirl**: Goose (FR), Fly-A-Pet Potion | **rkzz1m**: Frost Fury (MFR) |
+| 10:45 | **Abdulazizm_2011**: Golden Unicorn (R), Classic Trade Stand | **No_Well56**: Snow Globe Box ×11 |
+| 10:45 | **Milachkalplp**: Frost Fury (FR), Tuxedo Cat (R), Ride-A-Pet Potion, Narwhal (NR) | **Oneran0**: Tilcayo |
+| 10:45 | **Nastikstanos_2018**: Peppermint Penguin, Ride-A-Pet Potion | **viltpool**: Chocolate Dutch Guinea Pig (M), Ice Cream Cone Hat |
+| 10:45 | **archi_chozza**: Ride-A-Pet Potion ×2 | **Kir4kaa**: Snowy Cookie ×12 |
+| 10:45 | **geon1211552**: Kangaroo (NFR) | **hayunelsa12344**: Cow (FR) |
+| 10:45 | **loveminari_6**: Ride-A-Pet Potion | **Sunfl0werBee17**: Crystal Egg ×18 |
+| 10:45 | **hisforeverndalways**: Gummy Guana (M), Japanese Snow Fairy (M), Ehecatl (N), Toucan (N) | **likedyour3**: Chocolate Dutch Guinea Pig |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
