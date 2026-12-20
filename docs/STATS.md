@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 08:31 UTC by the scrape workflow._
+_Updated 2026-12-20 08:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 08:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 71,227 | 2026-12-20T08:30 |
-| elve | 40 | 80,244 | 2026-12-20T08:30 |
+| amvgg | 40 | 71,630 | 2026-12-20T08:40 |
+| elve | 40 | 80,748 | 2026-12-20T08:40 |
 
-## AMVGG completed trades: 192,914 total
+## AMVGG completed trades: 192,967 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 1,612 |
+| 2026-12-20 | 1,665 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 08:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:30 | **Vallriena**: Munchkin Cat (MFR), Candy Hare (MFR), Moon Rabbit (MFR), Great Pyrenees (MFR), Chipmunk (MFR), Husky (MFR), Golden Hamster (MFR), Yule Log Dog (MFR), Shiver Wolf (MFR), Ostrich (MFR), Glyptodon (MFR) | **AvaCometfish961**: Frost Dragon (FR) |
-| 08:30 | **calzondeawa**: Sunglider, Blue Whale, Ocelot (N), Milk Choccybunny (N), Fire Foal, Chimera | **ZidronCOl**: Ride-A-Pet Potion |
-| 08:30 | **RobloxIsLif3z**: Ride-A-Pet Potion | **MissLadybug611**: Snow Globe Box ×18 |
-| 08:30 | **giafine**: Happy Clam (M), Wood Pigeon (MR), Water Rabbit (M), Goth Shoes | **beeswarmcatsak5**: Midnight Dragon (MFR) |
-| 08:30 | **KOMOVI9990**: Cabbit (R), Peppermint Penguin, Elephant (R), Arctic Fox (N), Shrew (R), Ice Cream Hermit Crab (NFR), Mistletroll (MR), Ice Cube (MFR), Hare (R), Elephant (FR) | **leruval**: Crow (FR) |
-| 08:30 | **dosh1kk_dasha**: Snowy Bear (M), Snowy Cookie ×2, Snowy Walrus (N) | **leen_yyyus**: Pet Handler Pro Certificate |
-| 08:30 | **muniradypa**: Reindeer Dragon ×12 | **noka_pro6**: Ride-A-Pet Potion |
-| 08:30 | **Brixbrielle17**: Rain Cloud Hat, Werewolf (R), Arctic Fox (FR), Ride-A-Pet Potion | **PugpunterZev**: Werewolf (NFR) |
-| 08:30 | **fouwll**: Mochi Meow (MFR), Ghostly Cat (MR) | **D3LETED_US3R6**: Dragonfruit Fox (NFR) |
-| 08:26 | **Xlebushek_borebushek**: Pig (R), Albino Gorilla (NFR), Ride-A-Pet Potion, Cracked Egg | **dyna911**: Kangaroo (FR) |
-| 08:26 | **Popa_love40**: Elephant (FR), Border Collie (R), Frost Fury (FR), Copycat ×2, Ice Wolf, Eggnog Dog (N) | **NURSAUKZ**: Goose (FR) |
-| 08:26 | **Super_beliy**: Snowy Bear (M) | **Strawberriizs**: Ride-A-Pet Potion |
-| 08:26 | **sightcanbehere**: Reindeer Dragon ×12, Basic Egg ×2 | **amcabota**: Lebkuchilla |
-| 08:26 | **Factghq2**: Water Rabbit (M), Pupcake | **Rawr_forme0**: Moon Rabbit (MR) |
-| 08:26 | **AkylaOvO**: Snow Owl (NFR), Tealwood Monster (N) | **pacifiedxi**: Strawberry Hatchlings |
+| 08:40 | **Sofia653842**: Blue Whale (R), Jacobin Pigeon (M), Dragonfly | **HOCOKKU**: Ride-A-Pet Potion |
+| 08:40 | **asteryynn**: Classic Trade Stand, Magic House Door | **Jacob789977**: Ride-A-Pet Potion |
+| 08:40 | **mysik_p0m**: Pig (FR), Arctic Fox (R), Ride-A-Pet Potion ×5 | **mommy_vka123**: Turtle (FR) |
+| 08:40 | **Cutemislol**: Tiny Wings, Fly-A-Pet Potion | **Fernando_13146**: Shark Puppy |
+| 08:40 | **Hello_555819**: Sushi Penguin | **Sxviyuq**: Ride-A-Pet Potion |
+| 08:40 | **e2kk_121003**: Seabed Creeper, Reindeer Dragon, Choco Penguin, Skelicorn, Boohoo | **EmiliOnlyMyy**: Ride-A-Pet Potion |
+| 08:40 | **ferxfermary**: Sushi Penguin | **Sxviyuq**: Ride-A-Pet Potion |
+| 08:40 | **lopikop59**: Magic House Door, Classic Trade Stand, Hooray | **Sofia0001d**: Ride-A-Pet Potion |
+| 08:40 | **l_ewes**: Ride-A-Pet Potion, Cattuccino (N) | **sahibdew123**: Solaris (R) |
+| 08:40 | **Osxzz222**: Fairy Bat Dragon (NFR), Crocodile (FR), Lion (FR) | **Cmetanka14ca**: Cow (FR), Mini Pig (FR) |
+| 08:40 | **jocie2006_13**: Shadow Dragon (FR), Giraffe (FR), Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Candyfloss Chick (R), Strawberry Hatchlings | **Ugg2888**: Shadow Dragon (NFR) |
+| 08:40 | **Yumi_Rose8**: Ride-A-Pet Potion ×3 | **chloe_dacatXD**: Unicorn Cycle |
+| 08:40 | **4Ieaf_clover**: Evil Unicorn (FR), Ice Cream Hermit Crab, Brown Bear (R) | **Zlota_Sofa**: Goose (N) |
+| 08:40 | **CrosS3dz**: Ballet Swan (MFR), Werewolf (R) ×2, Glormy Dolphin (M), Arctic Fox (R), Scarecrow Cat (M), Pig (NFR), Happy Duckling (MFR), Shiver Wolf (MFR), Shiver Wolf (MR), Tarsier (MR), Eggnog Dog (M), Frostbite Bear (NR), Haetae (NFR), Strawberry Hatchlings (M), Monkey King (NFR), Vanilla Penguin (MR), Gargoyle (MFR) | **AvaCometfish961**: Bat Dragon (FR) |
+| 08:40 | **ferxfermary**: Harp Seal, Glormy Dolphin | **1blissKa**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
