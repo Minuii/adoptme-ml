@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 05:46 UTC by the scrape workflow._
+_Updated 2026-12-20 05:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 05:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 65,475 | 2026-12-20T05:45 |
-| elve | 40 | 74,154 | 2026-12-20T05:46 |
+| amvgg | 40 | 65,835 | 2026-12-20T05:55 |
+| elve | 40 | 74,710 | 2026-12-20T05:55 |
 
-## AMVGG completed trades: 192,371 total
+## AMVGG completed trades: 192,421 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 1,069 |
+| 2026-12-20 | 1,119 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 05:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:45 | **CrazyAlt516**: Cow (NFR), Turtle (FR) | **libertad1103**: Evil Unicorn (FR) |
-| 05:45 | **Beluga_top2**: Sugar Glider (FR), Mini Pig (FR), Goose (R), Hot Doggo (R), Cabbit (FR), Cabbit (R), Pig (FR), Arctic Fox (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **x4AEM**: Frost Dragon (FR) |
-| 05:45 | **needsomemolly**: Frog (R), Skelebat (N), Kakapo (M), Tarantula (N), Pom Pom Lemming (N), Patchy Bear (N), Blue Cat (N), Caramelgeist (N), Muskrat (N) ×2, Princess Mare (N), Alicorn (N) | **ice_cream12princess**: Ride-A-Pet Potion ×3 |
-| 05:45 | **qwelxzz**: Werewolf (FR), Gemstone Egg | **Cloud_fox123456**: Munchkin Cat (R) |
-| 05:45 | **miffy444444**: Lebkuchilla (M), Fly-A-Pet Potion | **qkd8203**: Siamese Cat (R) |
-| 05:45 | **euprism**: Fly-A-Pet Potion | **Adopt_LAFI**: Snow Monkey |
-| 05:45 | **Yafue0510**: Crow (FR), Unicorn Horn, Cupid Dragon (FR), Ram (NR), Brown Bear (FR) | **sDEDSHOTs**: Cabbit (NFR), Cabbit (FR) ×2, Aussie Egg, Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 05:45 | **Sunday_isit**: Mini Pig (FR), Goose (R), Aussie Egg, Snow Monkey | **u66e**: Cryptid (FR) |
-| 05:45 | **anekalubitnaruto**: Strawberry Shortcake Bat Dragon (MFR), Mini Pig (MFR), Unicorn Horn, Spring Bunny Hood ×2 | **0MGXNIA**: Bat Dragon (FR) |
-| 05:45 | **y2kLaloy2k**: Ice Cream Cone Hat, Fly-A-Pet Potion, Pain au Chat | **Zusik_40**: Strawberry Hatchlings |
-| 05:40 | **floralplum**: Electric Tide Mega Neon Paint | **lovrs_woniee**: Velvet Fuchsia Mega Neon Paint |
-| 05:40 | **lqvesbryles**: Unicorn Ducky (M), Grinmoire (M) | **h4_cd**: Ride-A-Pet Potion |
-| 05:40 | **lqvesbryles**: Gold Mahi Mahi (M) ×2 | **h4_cd**: Ride-A-Pet Potion |
-| 05:40 | **goId_ie**: Fly-A-Pet Potion, Gumball Caterpillar (N), Icy Porcupine (N) | **Yuka_yuLa**: Ride-A-Pet Potion ×2 |
-| 05:40 | **xemerees**: Kangaroo (R) ×2 | **2boots20**: Cow (FR) |
+| 05:55 | **WarpxOGlid3z125563**: Strawberry Tortle (R) | **ImLikeCrazy**: Strawberry Tortle |
+| 05:55 | **Nxyl1s_0**: Christmas Pudding House | **itz_chikoandchika**: Harp Seal |
+| 05:55 | **xiomara06279**: Lion Cub, Mochi Meow (R), Sakura Scythe | **ff_princesa2**: Lion Cub (R) |
+| 05:55 | **ggggg113323**: Ghost Bunny (R), Ride-A-Pet Potion | **Windylovest**: Kookaburra |
+| 05:55 | **needsomemolly**: Ride-A-Pet Potion | **m_uf1n**: Chocolate Dutch Guinea Pig |
+| 05:55 | **BR0OKBLOODPOP**: Pet Handler Pro Certificate | **iiiPinkyBlossomx**: Ride-A-Pet Potion, Crystal Egg ×15 |
+| 05:55 | **kaylamicmi**: Strawberry Hatchlings ×2, Strawberry Hatchlings (R) | **Zolombo7**: Monkey King (R) |
+| 05:55 | **Awawasjja**: Angel Wings | **teryyyrttgfy**: Rain Cloud Hat, Toaster Hat, Unicorn Backpack |
+| 05:55 | **mika_cz234**: Hedgehog (FR), Candicorn (R) | **sen_goku123**: Goose (FR), Cabbit, Matcha Cat, Ride-A-Pet Potion |
+| 05:55 | **tomioka_giyuv1**: Strawberry Shortcake Bat Dragon (FR) ×2, Turtle (FR), Candicorn (R), Candicorn, Kangaroo (FR), Arctic Fox (R) | **PozziBroihs**: Parrot (FR) |
+| 05:55 | **fatnekoi**: Snowy Fox ×15 | **loiol1004**: Ride-A-Pet Potion ×9 |
+| 05:55 | **Leshka0304**: Turtle (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **PozziBroihs**: Sugar Glider |
+| 05:55 | **janiireth**: Frogspawn (M), Rubber Ducky (M) | **Gaming123ojggfcrhd**: Schoolhouse Home, Party House |
+| 05:55 | **prolugot**: Strawberry Shortcake Bat Dragon (R) | **Urfavorite1225**: Kangaroo (FR) ×2 |
+| 05:55 | **jjjose112020**: Haetyphoon (MFR) | **MohamedAfj1**: Chocolate Dutch Guinea Pig (MFR), Husky (NR), Jeff's Nametag |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
