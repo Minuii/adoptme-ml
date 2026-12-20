@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 03:26 UTC by the scrape workflow._
+_Updated 2026-12-20 03:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 03:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 60,728 | 2026-12-20T03:26 |
-| elve | 40 | 68,616 | 2026-12-20T03:25 |
+| amvgg | 40 | 60,886 | 2026-12-20T03:31 |
+| elve | 40 | 68,645 | 2026-12-20T03:31 |
 
-## AMVGG completed trades: 191,977 total
+## AMVGG completed trades: 191,991 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 675 |
+| 2026-12-20 | 689 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 03:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:31 | **FAYEeEeEe08**: Black Springer Spaniel | **herfaklo**: Ride-A-Pet Potion |
+| 03:31 | **sunfloraIs**: Reindeer Dragon (R), Reindeer Dragon ×3, Eggnog Dog ×2 | **Y2I01**: Ride-A-Pet Potion |
+| 03:31 | **lovelynica321**: Chicken, Retired Egg ×17 | **Computerdude127**: Fly-A-Pet Potion |
+| 03:31 | **nhuyadoptmex**: Fly-A-Pet Potion | **flopy231985**: Therapy Dog (NR) |
+| 03:31 | **DeaYoug10**: Ride-A-Pet Potion ×2 | **TinyBunnyhere**: Fly-A-Pet Potion |
+| 03:31 | **27Vr7**: Ice Cream Hermit Crab (MFR), Lamb (MFR), Gaelic Fae (MFR), Christmas Pudding Pup (MFR) | **apprehensing**: Giant Panda (FR) |
+| 03:31 | **T1PSYANGEL**: 2021 Uplift Butterfly (NFR) | **123djsjkfhsdk**: Crimson Heatwave Mega Neon Paint |
+| 03:31 | **pranavsen**: Giant Panda (FR), Cryptid, Giant Panda (R), Fly-A-Pet Potion | **AvaNari2010**: Giraffe (FR) |
+| 03:31 | **At_lucy**: Goose (NFR), Reindeer Dragon ×10 | **whoareyou12479**: Albino Monkey (FR), Turtle (FR), Kangaroo (FR), Goose (FR) |
+| 03:31 | **tahliaa56**: Albino Monkey (FR) | **GrindAccount_N1**: Astronaut Gorilla ×2, Cheetah, Haetyphoon ×3, Naughty Mistletroll (R), Queen Bee (R), Queen Bee, Tree Kangaroo (R) |
+| 03:31 | **cuzzjunn1**: Cryptid (FR), Tuxedo Cat (N), Count Slothula (N), Scarecrow Crow (N) | **qrewmii**: Haetae (R) |
+| 03:31 | **Bpdans**: Paint Sealer ×15 | **rahzocah_coins**: Ride-A-Pet Potion |
+| 03:31 | **Xxskibidy67**: Owl (FR), Ride-A-Pet Potion ×3 | **Turoiseplaysz**: Dalmatian (FR), Latte Kitsune (MFR), Cow (FR), Peppermint Penguin (FR), Strawberry Hatchlings (N) |
+| 03:31 | **cutesydals**: Ride-A-Pet Potion | **Lemonz_Die**: Admin Vision Wings |
 | 03:26 | **Y2I01**: Ride-A-Pet Potion ×9 | **PulishaPlays**: Cozy Cabin |
-| 03:26 | **17fragille**: Munchkin Cat (MFR), Ride-A-Pet Potion, Fly-A-Pet Potion, Pet Handler Pro Certificate | **Strawberry_67888899**: Field Mouse (MFR) |
-| 03:26 | **cherrymoon4441**: Lion Cub, Sheeeeep (R), Fly-A-Pet Potion | **Elmasinsano_392**: Shark Puppy (FR) |
-| 03:26 | **abcdfree22**: Red Panda (N), Golden Tortoise Beetle, Christmas Spirit, Reindeer Dragon, Huntsman Robin, Purrowl, Alicorn, Snowy Bear | **Adore_Pandaz**: Ride-A-Pet Potion |
-| 03:26 | **Pancakes7240**: Unicorn Horn, Spring Bunny Hood, Strawberry Hatchlings ×2, Copycat ×2 | **GABYPLAZES**: Tortuga de la Isla (NR) ×2, Reindeer Dragon ×5 |
-| 03:26 | **feliandfio**: Snow Globe Box ×18 | **dunkrow2564**: Ride-A-Pet Potion |
-| 03:26 | **Lesli8927**: Fallow Deer, Harp Seal, Orange Butterfly, Bunny Swirl, Slime, Sprout Snail ×2, Koi Carp ×4, Goldfish, Hamster | **ISTJ_EVE**: Arctic Fox (R) |
-| 03:26 | **psithurism_729**: Skelicorn (M) | **Raymon_exe**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 03:26 | **KFC_chicken352**: 2D Doggy | **rahzocah_coins**: Ride-A-Pet Potion |
-| 03:26 | **nnk_ill**: Ezo Flying Squirrel (M) ×9 | **zerotogoodpetsadm**: Fly-A-Pet Potion ×8 |
-| 03:26 | **Lili_euphoria**: Cabbit (FR), Tiny Wings | **draxqulla**: Christmas Pudding Pup (MFR) |
-| 03:26 | **Legion_Army15**: Turtle (FR), Ride-A-Pet Potion ×9, Snowy Walrus | **zxl0106**: Cow (FR) |
-| 03:26 | **DeepIn_YourSolace**: Tasmanian Tiger (MR) | **XBlaze777_x**: Fly-A-Pet Potion |
-| 03:26 | **Raymon_exe**: Cabbit (MFR), 2022 Birthday Party Hat | **ikki67890**: Giraffe (FR) |
-| 03:26 | **lullbai**: Strawberry Hatchlings, Tiny Wings, Spring Bunny Hood ×4 | **Apocosi10268**: Sugar Glider (R) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
