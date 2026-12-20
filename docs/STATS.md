@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 18:46 UTC by the scrape workflow._
+_Updated 2026-12-20 18:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 18:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 93,417 | 2026-12-20T18:45 |
-| elve | 40 | 104,680 | 2026-12-20T18:45 |
+| amvgg | 40 | 93,812 | 2026-12-20T18:55 |
+| elve | 40 | 105,349 | 2026-12-20T18:55 |
 
-## AMVGG completed trades: 196,065 total
+## AMVGG completed trades: 196,189 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 4,763 |
+| 2026-12-20 | 4,887 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 18:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:45 | **TwelpREAL**: 2022 Birthday Party Horn | **9thd0100**: Amami Rabbit (MFR) |
-| 18:45 | **bearlymakingit16**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Llama (FR) | **luxsdomain**: Kookaburra (N) |
-| 18:45 | **HappyBrenda44**: Shiver Wolf (MFR), Rooster (MFR), English Sheepdog (MFR), Cow Calf (MR) | **VICTOR_AV01**: Cabbit (FR) |
-| 18:45 | **awhxxemxly**: Sushi Penguin, Ride-A-Pet Potion | **Ira_20086**: Fly-A-Pet Potion |
-| 18:45 | **Vasilisa_srt**: Tan Chow-Chow, Indian Leopard, Green Amazon, Red Fox, Steppe Lion, Wildfire Hawk, Wyvern, Praying Mantis | **ania0mg**: Ride-A-Pet Potion |
-| 18:45 | **Vasilisa_srt**: Onza, Waffle Wyrm, Shetland Pony Dark Brown, Merhorse, Singularity Beetle, Seahorse, Emu, Australian Kelpie, Cold Cube, Snowman, Ibex | **ania0mg**: Ride-A-Pet Potion |
-| 18:45 | **uandmeforever8**: Owl (FR), Parrot (FR), Crow, Turtle (NFR), Mini Pig (FR), Goose (FR), Goose, Fairy Bat Dragon (FR), Bush Elephant (FR), Polar Bear (NR), Arctic Dusk Dragon (NFR), Pupcake (MR), Frog (MFR), Fire Mare (MFR), Koi Carp (M), Peachick (M) | **faizanbhai1**: Bat Dragon (FR) |
-| 18:45 | **Valopraa01**: Strawberry Hatchlings (F) ×2, Strawberry Hatchlings ×2 | **alyskahh**: Cow (FR) |
-| 18:41 | **themaddieplayz14**: Tree Kangaroo (R) | **Yumi_Rose8**: Fly-A-Pet Potion |
-| 18:41 | **papuloe737**: Lebkuchilla | **DanyVioletta**: Ride-A-Pet Potion |
-| 18:41 | **Ribbxnbunni0**: Caramelgeist ×7 | **sockswithoutsandalz**: Retired Egg ×7 |
-| 18:41 | **NataliaBrPT**: Snow Globe Box ×18 | **Tatiluvsanamials**: Ride-A-Pet Potion |
-| 18:41 | **Flower_OOC**: Border Collie, Sakura Spirit, Royal Mistletroll, Bunny Swirl (N), Fly-A-Pet Potion ×5 | **Aversa2012**: Cow |
-| 18:41 | **crwavedsins**: Arctic Reindeer (MFR), Cake Friend (MFR) | **goofy_bro20**: Candyfloss Chick (MFR) |
-| 18:41 | **ksjdjsky**: Sugar Glider (FR), Ride-A-Pet Potion | **sawyintq**: Cow (FR) |
+| 18:55 | **strawberrykthv**: Fly-A-Pet Potion | **00z_u**: Reindeer Dragon ×16 |
+| 18:55 | **Tizzyzxh**: Owl (FR), Kitty Bat (MR) | **rkdwlgh0104**: Evil Unicorn (FR), Albino Monkey (NFR), Flamingo (FR), T-Rex (MFR), Bush Elephant (FR), Frost Fury (NFR) |
+| 18:55 | **awhjulia2**: Balloon Unicorn (MFR) | **Shhdhehdneirjndnd**: Crow (MFR), Hedgehog (MFR), Kangaroo (R) |
+| 18:55 | **kiraaqqw**: Cow (FR) ×2, Fairy Bat Dragon (FR) | **KTO_Tbl1440**: Chocolate Chip Bat Dragon (NFR), Snowball Pet (FR) |
+| 18:55 | **deadrailsking310**: Turtle (FR), Elephant (R), Blue Dog (FR), Irish Water Spaniel | **narwhalandjelly24**: Frost Dragon Collar |
+| 18:55 | **Yumi_Rose8**: Pet Handler Pro Certificate | **nastuya_lox**: Harp Seal (R) |
+| 18:55 | **xmarlarx**: Groundhog (NFR), Candicorn (FR), Pupcake (N) | **lapotaxie_ECM**: Cabbit |
+| 18:55 | **cya_adoptmechallange**: Ride-A-Pet Potion ×5 | **BIG_NECKMANI**: Unicorn (NFR) |
+| 18:55 | **Frits_Snoek**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Elina097658**: Jester Dragon (FR) |
+| 18:55 | **flyingmonkeys1929**: Strawberry Hatchlings, Lebkuchilla ×2 | **Xxcutegirlxx1216**: Tiny Wings |
+| 18:55 | **lolkekth3l**: Ride-A-Pet Potion ×4 | **BURN1NG_H34RT**: Jester Dragon |
+| 18:55 | **MidnightSorority**: Goose (NFR) | **wlwlovs_77**: Cryptid (FR), Spring Bunny Feet, Butter Knife, White Chef Hat |
+| 18:55 | **alluresion**: 2022 Birthday Cake | **wlwlovs_77**: Unicorn Horn, Eaten Donut |
+| 18:55 | **v3zxsless**: Biodome Home, Red Squirrel (FR) | **t147336**: Meerkat |
+| 18:55 | **dreamingxmaddiee**: Banana Hat | **200821dasha**: Happy Duckling ×2, Snowy Walrus (N), Snowy Bear (N) ×2, Gingerbread Friend ×2 |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
