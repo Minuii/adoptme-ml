@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 09:11 UTC by the scrape workflow._
+_Updated 2026-12-20 09:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 09:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 72,650 | 2026-12-20T09:11 |
-| elve | 40 | 81,962 | 2026-12-20T09:10 |
+| amvgg | 40 | 72,821 | 2026-12-20T09:16 |
+| elve | 40 | 82,002 | 2026-12-20T09:16 |
 
-## AMVGG completed trades: 193,062 total
+## AMVGG completed trades: 193,085 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 1,760 |
+| 2026-12-20 | 1,783 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 09:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:11 | **CoolSomeboy38**: Reindeer Dragon ×18 | **Thejokers_here**: Fly-A-Pet Potion |
-| 09:06 | **omog_228**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Hleb_Malako01**: Matcha Cat |
-| 09:06 | **8qgdiw9**: Black-Footed Ferret (MR) | **l_ewes**: Ride-A-Pet Potion |
-| 09:06 | **mommy_vka123**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 | **vincecarlthe1**: Border Collie |
-| 09:06 | **Halimaxonjik1**: Strawberry Tortle | **chhgjgfsd**: Pig (FR) |
-| 09:06 | **nosdreta**: Hedgehog (FR), Fly-A-Pet Potion | **w0onlll**: Cabbit (FR), Sugar Glider |
-| 09:06 | **krytoutwix**: Golden Plantain, Retired Egg ×5 | **okok6767676716**: Ride-A-Pet Potion |
-| 09:06 | **auliya_indo1**: Candicorn (FR), Candicorn (R), Ride-A-Pet Potion | **DeviousScorpioYT**: Cow (FR) |
-| 09:06 | **vincecarlthe1**: Cow (FR) ×2, Fly-A-Pet Potion ×3 | **WHOISY4NAA**: Turtle (FR) ×3 |
-| 09:06 | **EsyaS13**: Turtle (FR) | **Elrayo7v7**: Lion Cub (NFR) |
-| 09:06 | **Dasha122456777**: Turtle (R), Pig (NFR) | **5689kgf02**: Cabbit (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Kitty Biscuit ×2 |
-| 09:06 | **Weluvpinkuh**: 2022 Birthday Party Horn | **tjnymatcha**: Latte Kitsune (NFR) |
-| 09:06 | **BR0OKBLOODPOP**: Ride-A-Pet Potion ×2 | **itsvaleriaotz**: Ice Wolf (R) |
-| 09:06 | **paradiseismillie**: Cabbit (MFR), Giant Panda (FR), African Wild Dog (FR), Goose (FR), Meerkat (NR) | **xulqupi**: Hedgehog (MFR) |
-| 09:06 | **ammadOwO2**: Cow (FR) ×5, Arctic Fox ×2, Crocodile (FR) ×3, Crocodile (R), Bush Elephant (R) | **Yafue0510**: Frost Dragon (FR) |
+| 09:16 | **raya1325416**: Santa Hat, Pink Cat Ear Headphones, Ride-A-Pet Potion | **Chrislyn5687**: Nautilus (MFR) |
+| 09:16 | **Skygui777**: Candicorn (FR), Pig | **NomZixxx**: Monkey King (FR) |
+| 09:16 | **alina_535275**: Strawberry Hatchlings (NFR), Ride-A-Pet Potion, French Bulldog | **skdakwoe12677**: Siamese Cat (R), Shark Puppy (FR) |
+| 09:16 | **Xxsunflower_watherxX**: Latte Kitsune (R), Mochi Meow (NR) | **Gigo4_KA**: Fly-A-Pet Potion, Swan |
+| 09:16 | **xLesxox**: Blue Whale, Dark Choccybunny, Dragon, Guardian Lion, Easter Bunny, Golden Dragon, Mochi Meow (N), Purrowl, Huntsman Robin | **jxzhsxhp**: Fly-A-Pet Potion |
+| 09:16 | **1994_Speed**: Pet Handler Pro Certificate, Snowy Cookie, Frankenfeline (N), Gemstone Egg, Snowy Bear (N) | **c_ischeese**: Highland Cow (N), Pomeranian (M) |
+| 09:16 | **Mashka02015**: Fly-A-Pet Potion | **Anikaya23**: Ice Cube (M) |
+| 09:16 | **shy0_X**: Unicorn Horn, Spring Bunny Hood, Spring Bunny Nose, Strawberry Hat, Shrew (R), Christmas Pudding Pup (R) | **Leshka0304**: Sugar Glider, Ride-A-Pet Potion |
+| 09:16 | **NURSAUKZ**: Copycat | **Citadelzz**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 09:16 | **kkxamiii**: Strawberry Shortcake Bat Dragon (MFR), Rainbow Maker | **elielyande**: Cabbit (M), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6, Propeller Hat |
+| 09:16 | **qk14whhh**: Siamese Cat (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Xyq_QwQ**: Mermicorn |
+| 09:16 | **amvggholder**: Elasmosaurus (MR), Raccoon (MR), Fly-A-Pet Potion | **Caba7Senpai**: Billy Goat (MFR) |
+| 09:16 | **mushromsubstrate**: Strawberry Hatchlings ×2 | **Vol4ica77**: Copycat (NFR) |
+| 09:16 | **sleepin9irl**: 2022 Birthday Cake | **EmmaShadowStream**: Unicorn Horn |
+| 09:16 | **Dima_98909**: Cow (NFR), Albino Monkey (FR), Elephant (R), Candicorn, Yeti (MFR), Unicorn (MFR), Platypus, Kitty Bat (N), Fly-A-Pet Potion ×6, Robo Dog, Metal Ox | **GorobetsZP**: Parrot (FR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
