@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 23:31 UTC by the scrape workflow._
+_Updated 2026-12-20 23:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 23:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 104,302 | 2026-12-20T23:30 |
-| elve | 40 | 116,635 | 2026-12-20T23:31 |
+| amvgg | 40 | 104,684 | 2026-12-20T23:41 |
+| elve | 40 | 117,200 | 2026-12-20T23:40 |
 
-## AMVGG completed trades: 197,514 total
+## AMVGG completed trades: 197,552 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 6,212 |
+| 2026-12-20 | 6,250 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 23:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:30 | **Elmasinsano_392**: Unicorn, Golden Dragon, Frostclaw | **XzMonolds**: Fly-A-Pet Potion |
-| 23:30 | **atracttion**: Jester Dragon (MFR) | **Lera7egiw**: Goose (FR), Cheetah (NR), Strawberry Hatchlings (R), Dancing Dragon (R), Lebkuchilla |
-| 23:30 | **eimrk55**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **EleNinja11**: Strawberry Hatchlings (R) |
-| 23:30 | **AVAPAWSXO**: Diamond Butterfly (NFR) | **Broncurrydurant1234**: 2022 Birthday Party Hat, 2022 Birthday Party Horn, 2022 Birthday Cake ×2, Cow (FR), Ice Cream Cone Hat |
-| 23:30 | **victoria95YTpt19za09**: Haetyphoon (MFR) | **kaylamicmi**: Cow (FR), Fly-A-Pet Potion |
-| 23:30 | **shy0_X**: Lebkuchilla, Candicorn (FR), Ice Cream Cone Hat | **anxi15**: Unicorn Horn |
-| 23:30 | **Artem_21a2**: Turtle (NFR), Pet Handler Pro Certificate | **kiyomi_1728**: Turtle (FR) ×2 |
-| 23:30 | **12zzz0**: Fly-A-Pet Potion ×6, Super Saru (N), Ride-A-Pet Potion ×2 | **Boiledfoott**: Albino Monkey |
-| 23:30 | **t1mskyy**: Winged Tiger (FR) | **TTZombeymaudado**: Lebkuchilla ×11 |
-| 23:30 | **cherrymoon4441**: Gemstone Egg ×4 | **WillowQueen593**: Fly-A-Pet Potion |
-| 23:30 | **Noahisthebestaltx**: Frost Dragon (NFR), Peach Owl (MFR), Chocolate Chow-Chow (MFR), 2022 Birthday Party Horn | **xanwatson**: Diamond Butterfly (MFR) |
-| 23:30 | **Chipsbpooooi**: Copycat (NFR), Polar Bear (NFR), Christmas Pudding Pup (NFR), Owlbear (FR), Maine Coon (MFR), Skelicorn (MR), Great Pyrenees (NR), Christmas Pudding Pup (FR), Puffin, Ratatoskr (MR), Turtle Doves (MR), Ice Wolf | **FashionWithPassion**: Cow (NFR) |
-| 23:30 | **ahcthdaygxx**: Cabbit (FR), Mini Pig (FR), Deinonychus (NR) | **maryaltacc_02**: Cow (FR), Flamingo (FR) ×2, Border Collie (FR) |
-| 23:30 | **Aownzis**: Stray Cat Dragon (MR) | **Duckys_2026**: Ride-A-Pet Potion ×3 |
-| 23:30 | **Kaivox0**: Flaming Fox, Pancake Stack | **EM4N1I**: Unicorn Backpack |
+| 23:41 | **jumex2j4**: Strawberry Shortcake Bat Dragon (FR) | **Kety222222222**: Winged Tiger (R), Candyfloss Chick (FR), Pink Cat, Pet Handler Pro Certificate |
+| 23:41 | **Snowquey**: Munchkin Cat | **Aone_1q**: Arctic Fox (R), Fly-A-Pet Potion |
+| 23:41 | **q_culvs**: Moose Calf (MFR), Karate Gorilla (MFR), Elf Hat | **kdkejwjsjd**: Red Dutch Guinea Pig (MFR) |
+| 23:41 | **earlylifecris7s**: Snowy Fox ×8 | **canela_123456789013**: Copycat |
+| 23:41 | **3L1EE**: Goldhorn (R) | **Kety222222222**: Ride-A-Pet Potion, Unicorn Ducky (N), Mochi Meow |
+| 23:41 | **tumulator**: Lebkuchilla (M), Latte Kitsune (M), Balloon Unicorn (FR), Unicorn Horn, Peppermint Penguin (FR), Albino Monkey (FR) | **terrylonsoyjerry**: Frost Dragon (FR) |
+| 23:41 | **Snowquey**: Fly-A-Pet Potion ×6, Pain au Chat (M) | **Boiledfoott**: Albino Monkey |
+| 23:41 | **donnotinteract**: Pig (FR) | **SCP096OMAGAD**: Fly-A-Pet Potion ×3, Pet Handler Pro Certificate, Ride-A-Pet Potion ×4 |
+| 23:41 | **hellokittyfween**: Corgi (MR), Fire Foal (M), Hippo | **Mila_qwe6**: Rain Boots |
+| 23:41 | **KozyTofu**: Fly-A-Pet Potion | **Disurvz**: Reindeer Dragon ×18 |
+| 23:41 | **ForgetTheNuggets**: Groundhog, Thinking Hat | **Amvgg0z**: Fallow Deer |
+| 23:41 | **Steffi_lxy**: Dango Penguins, Ride-A-Pet Potion | **apoll1narya**: Pet Handler Pro Certificate |
+| 23:41 | **minismudgepanda**: Unicorn | **Ador_amy**: Chocolate Dutch Guinea Pig |
+| 23:41 | **Qu33nDQCrimsonO19932**: Reindeer Dragon ×7, Skelicorn | **sOuLs_BrAkE**: Reindeer Dragon (N) |
+| 23:41 | **puro_human102**: Hummingbird (N) | **chocobutterkizz**: Snow Globe Box ×18 |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
