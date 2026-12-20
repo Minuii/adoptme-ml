@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 09:16 UTC by the scrape workflow._
+_Updated 2026-12-20 09:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 09:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 72,821 | 2026-12-20T09:16 |
-| elve | 40 | 82,002 | 2026-12-20T09:16 |
+| amvgg | 40 | 73,179 | 2026-12-20T09:26 |
+| elve | 40 | 82,510 | 2026-12-20T09:25 |
 
-## AMVGG completed trades: 193,085 total
+## AMVGG completed trades: 193,113 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 1,783 |
+| 2026-12-20 | 1,811 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 09:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:16 | **raya1325416**: Santa Hat, Pink Cat Ear Headphones, Ride-A-Pet Potion | **Chrislyn5687**: Nautilus (MFR) |
-| 09:16 | **Skygui777**: Candicorn (FR), Pig | **NomZixxx**: Monkey King (FR) |
-| 09:16 | **alina_535275**: Strawberry Hatchlings (NFR), Ride-A-Pet Potion, French Bulldog | **skdakwoe12677**: Siamese Cat (R), Shark Puppy (FR) |
-| 09:16 | **Xxsunflower_watherxX**: Latte Kitsune (R), Mochi Meow (NR) | **Gigo4_KA**: Fly-A-Pet Potion, Swan |
-| 09:16 | **xLesxox**: Blue Whale, Dark Choccybunny, Dragon, Guardian Lion, Easter Bunny, Golden Dragon, Mochi Meow (N), Purrowl, Huntsman Robin | **jxzhsxhp**: Fly-A-Pet Potion |
-| 09:16 | **1994_Speed**: Pet Handler Pro Certificate, Snowy Cookie, Frankenfeline (N), Gemstone Egg, Snowy Bear (N) | **c_ischeese**: Highland Cow (N), Pomeranian (M) |
-| 09:16 | **Mashka02015**: Fly-A-Pet Potion | **Anikaya23**: Ice Cube (M) |
-| 09:16 | **shy0_X**: Unicorn Horn, Spring Bunny Hood, Spring Bunny Nose, Strawberry Hat, Shrew (R), Christmas Pudding Pup (R) | **Leshka0304**: Sugar Glider, Ride-A-Pet Potion |
-| 09:16 | **NURSAUKZ**: Copycat | **Citadelzz**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 09:16 | **kkxamiii**: Strawberry Shortcake Bat Dragon (MFR), Rainbow Maker | **elielyande**: Cabbit (M), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6, Propeller Hat |
-| 09:16 | **qk14whhh**: Siamese Cat (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Xyq_QwQ**: Mermicorn |
-| 09:16 | **amvggholder**: Elasmosaurus (MR), Raccoon (MR), Fly-A-Pet Potion | **Caba7Senpai**: Billy Goat (MFR) |
-| 09:16 | **mushromsubstrate**: Strawberry Hatchlings ×2 | **Vol4ica77**: Copycat (NFR) |
-| 09:16 | **sleepin9irl**: 2022 Birthday Cake | **EmmaShadowStream**: Unicorn Horn |
-| 09:16 | **Dima_98909**: Cow (NFR), Albino Monkey (FR), Elephant (R), Candicorn, Yeti (MFR), Unicorn (MFR), Platypus, Kitty Bat (N), Fly-A-Pet Potion ×6, Robo Dog, Metal Ox | **GorobetsZP**: Parrot (FR) |
+| 09:26 | **Irinka717**: Crystal Egg ×9, Admin Abuse Egg ×9 | **Miusa64**: Ride-A-Pet Potion |
+| 09:26 | **Sirivsdropbox**: Latte Kitsune | **Yiju0225**: Ride-A-Pet Potion ×2 |
+| 09:26 | **bigstar19902**: Ezo Flying Squirrel ×18 | **zfjsfitst55**: Ride-A-Pet Potion |
+| 09:26 | **Inganta07**: Fly-A-Pet Potion | **Irinka717**: Haetyphoon |
+| 09:26 | **LyraFusion**: Crystal Egg ×10 | **Yx_k3e**: Burger Bear |
+| 09:26 | **itxannaa**: Tree Decorating Animated Sticker, Well, Actually Walrus Sticker | **Linaf333ff**: Ride-A-Pet Potion |
+| 09:26 | **Laktozik1**: Elephant (NFR), Bush Elephant (R) | **Kotosonoha**: Dalmatian (FR) |
+| 09:26 | **vlxxpire**: Count Slothula, Cake Friend, Horse | **Iatemygrandasdog1245**: Chihuahua ×6 |
+| 09:26 | **Cosmoxuvu**: Super Jetpack | **ice_ido**: Giant Cheetah Mount |
+| 09:26 | **rjjkljmopl**: Hedgehog (FR), Turtle (R) | **forto04111**: Goose (R), Goose, Fly-A-Pet Potion ×5 |
+| 09:26 | **Islaxluca**: Catte ×3 | **not_angelann**: Fly-A-Pet Potion |
+| 09:26 | **ninja_masterlegend66**: Kappakid (MR) | **abhfsgk**: Ride-A-Pet Potion ×4 |
+| 09:26 | **Tenbycat**: Dragonfruit Fox | **Miss_Sonni220113**: Chocolate Dutch Guinea Pig |
+| 09:26 | **svetap112233**: Ride-A-Pet Potion ×2 | **Misses_MetkaLive**: Dire Wolf (M) |
+| 09:21 | **yhg7gt779t**: Rhino (NFR) | **HaileyGamingYTx**: Unicorn (NFR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
