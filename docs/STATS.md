@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 04:46 UTC by the scrape workflow._
+_Updated 2026-12-20 04:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 04:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 63,470 | 2026-12-20T04:45 |
-| elve | 40 | 71,686 | 2026-12-20T04:46 |
+| amvgg | 40 | 63,797 | 2026-12-20T04:55 |
+| elve | 40 | 72,321 | 2026-12-20T04:55 |
 
-## AMVGG completed trades: 192,207 total
+## AMVGG completed trades: 192,232 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 905 |
+| 2026-12-20 | 930 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 04:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:45 | **RosuMeIi**: Crystal Egg ×18 | **Gabrielle9058**: Ride-A-Pet Potion |
-| 04:45 | **b_cwx**: Ride-A-Pet Potion | **EatTheKitsunes**: Snowshoe Hare ×16 |
-| 04:45 | **qilaslso29lKsow**: Snowman | **Shebby7771**: Paint Sealer |
-| 04:45 | **Aexelles**: Ride-A-Pet Potion, Gingerbread Friend (N) | **m_uf1n**: Angus Calf (M) |
-| 04:45 | **rrstockxadm**: Crystal Egg ×18 | **GauGauSardine**: Ride-A-Pet Potion |
-| 04:45 | **AnaPugYT**: Ride-A-Pet Potion | **rrstockxadm**: Crystal Egg ×18 |
-| 04:45 | **lokazorriti**: Clover Cow (MR), Jekyll Hydra Animated Sticker, Ride-A-Pet Potion | **fall_bean1**: Strawberry Hatchlings |
-| 04:45 | **cannibalyard**: Crow (MFR), Rainbow Maker, 2022 Birthday Party Hat, Owlbear (NR) ×2, Owlbear (NF), Owlbear ×2, Owlbear (R), Haetyphoon (N) | **FXYZOP4**: Haetae (MFR) |
-| 04:45 | **aveilqaa**: Lebkuchilla (MFR), Ride-A-Pet Potion | **Limonchiin**: Turtle (FR) |
-| 04:45 | **Lenny_Isales777**: Ring-Tailed Lemur (NFR), Pretty Pony (NFR), Fly-A-Pet Potion | **thyrrone1**: Turtle (FR) |
-| 04:45 | **itzzme_ken**: Tilcayo ×4 | **thyrrone1**: Goose (FR) |
-| 04:45 | **Akaashi_Love**: Ice Cream Cone Hat, Unicorn Backpack, Propeller Hat | **thyrrone1**: Shark Puppy (FR) |
-| 04:45 | **Cheesepuffs_007**: Harp Seal (MFR), Pig, Pancake Stack, Fly-A-Pet Potion | **yeetimaheadout7**: Alpaca |
-| 04:45 | **a07lwl**: Mermicorn (FR), Goose (FR), Ride-A-Pet Potion | **fernanda_ssq**: Cow (NFR) |
-| 04:45 | **alluresion**: Puptune (MR), Cattuccino (M) | **0RE0m00ncake**: Pupcake (M) |
+| 04:55 | **shevqn**: Arctic Fox | **c_ischeese**: Frostbite Bear (FR) |
+| 04:55 | **0BV1J3NN1E**: Kangaroo (FR), Sweetheart Rat (N) | **TwelpREAL**: German Shepherd (MFR) |
+| 04:55 | **limohq**: Harp Seal (MFR) ×2 | **kaylamicmi**: Mini Pig (FR), Ride-A-Pet Potion |
+| 04:55 | **pmpjmg1**: Cabbit (FR) | **XA1ysiaX**: Strawberry Hatchlings (N), Strawberry Hatchlings, Maneki-Neko (R) |
+| 04:55 | **plahbaba**: Spring Bunny Hood | **kttyghoulx**: Ride-A-Pet Potion ×4 |
+| 04:55 | **zxl0106**: Turtle (FR) | **SyndromGG**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×11 |
+| 04:55 | **iiiPinkyBlossomx**: Crystal Egg ×18 | **Gabrielle9058**: Ride-A-Pet Potion |
+| 04:55 | **letsgaurrbro**: Pig | **leonel_teamB**: Tilcayo |
+| 04:55 | **AizenLuq**: Ride-A-Pet Potion | **Sunfl0werBee17**: Crystal Egg ×18 |
+| 04:55 | **dagam78**: Cow (FR) | **Xxsunflower_watherxX**: Fly-A-Pet Potion ×18 |
+| 04:55 | **YANAEVA4014**: Arctic Fox | **mylifeisgood_123453**: Strawberry Hatchlings (FR) |
+| 04:51 | **tkmbfr**: Goose (FR), Candicorn | **gogeta_66664**: Orchid Butterfly (FR) |
+| 04:51 | **Vel3vet_yes**: Groundhog | **Yumi_Rose8**: Fly-A-Pet Potion ×2 |
+| 04:51 | **iggy19375**: Alien Eyes Hat, Chocolate Chip Bat Dragon Backpack, Bready Necklace ×2 | **Elmasinsano_392**: Goth Shoes |
+| 04:51 | **Remolacha_ypollo**: Pink Cat (FR), Indian Flying Fox (MFR) | **alluresion**: Unicorn (MFR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
