@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 20:56 UTC by the scrape workflow._
+_Updated 2026-12-20 21:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 20:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 98,550 | 2026-12-20T20:56 |
-| elve | 40 | 110,359 | 2026-12-20T20:55 |
+| amvgg | 40 | 98,723 | 2026-12-20T21:00 |
+| elve | 40 | 110,410 | 2026-12-20T21:01 |
 
-## AMVGG completed trades: 196,873 total
+## AMVGG completed trades: 196,897 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 5,571 |
+| 2026-12-20 | 5,595 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 20:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:56 | **juli_ii2018**: Cryptid (FR), Ram (MFR) | **youchi_nagi**: Harp Seal (MFR), Sugar Glider (NFR), Pet Handler Pro Certificate |
-| 20:56 | **itsbeaspeciale**: Alpaca, Cabbit (FR), 2022 Birthday Party Horn | **Bunviipaws**: Halo ×2, Tiny Wings, Toaster Hat, Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet |
-| 20:56 | **VintageMaxx**: Candyfloss Chick (FR), Ride-A-Pet Potion ×2 | **IHaveAPusheenPlushie**: Sheeeeep (NFR) |
-| 20:56 | **Cupbikaa**: Aurora Fox (FR), Kitty Bat (MFR), Ghost Wolf (NFR), Pupcicle (NFR), Royal Palace Spaniel (NFR), Ghost Wolf (N), Frostbite Bear (FR), Arctic Fox (FR), Christmas Pudding Pup, Strawberry Hatchlings (NFR), Chocolate Dutch Guinea Pig, Strawberry Hatchlings, Candy Cane Mega Neon Paint ×2, Fly-A-Pet Potion, Millionaire Mansion | **faizanbhai1**: Chocolate Chip Bat Dragon (NFR) |
-| 20:56 | **xen4sz**: Munchkin Cat (MFR), Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×2 | **nomnomwiii**: Chocolate Chip Bat Dragon (NFR) |
-| 20:56 | **alejandro_rafaTY**: Fairy Bat Dragon (FR), Border Collie (FR) | **patryska7779**: Chocolate Chip Bat Dragon (FR) |
-| 20:56 | **sickperks**: Alley Cat (NFR), Scarebear (NR) | **dreamcatchers091**: Elephant (R) |
-| 20:56 | **wassupwithu**: African Wild Dog, Dalmatian (FR), Hot Doggo (FR) | **den9ial**: Cow (MFR) |
-| 20:56 | **xxppzziiff0033**: Fly-A-Pet Potion ×3 | **darina_2011m**: Many Mackerel |
-| 20:56 | **Vasilisa_srt**: Kiwi, Turtle Doves | **KitKat_435**: Ride-A-Pet Potion |
-| 20:56 | **lleenho**: Reindeer Dragon ×2 | **Josirene31**: Snowy Cookie |
-| 20:56 | **Vasilisa_srt**: Yeti, Ghost Dog, Water Rabbit (R), White Sand Dollar, Red Sand Dollar, Tuxedo Cat, Peach Owl, English Sheepdog, Rooster (R), Maneki-Neko, Pupcake, Koala, General Sheepdog, Candy Hare, Pupcicle | **Mr_Flowerwasachicken**: Caterpillar (R) |
-| 20:56 | **roblox_user_8741108891**: Alley Cat (R) | **XARYCHIOSI**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 20:56 | **Hekerin771**: Ride-A-Pet Potion, Fly-A-Pet Potion, Firey Aura | **lesya_nyashk**: Mermaid Mansion |
-| 20:56 | **Ashley616_XD**: Peppermint Penguin (FR), Goat | **Thorniquelis**: Alpaca |
+| 21:00 | **Magic_1234nya**: Purrowl ×10 | **Nothing_Thee55**: Ride-A-Pet Potion |
+| 21:00 | **MRRIGHT9111**: Purrowl (N), Alicorn (N) | **Nothing_Thee55**: Unicorn |
+| 21:00 | **nivkke134**: Pretty Pony (MFR), Gaelic Fae (MFR) | **gorevqx**: Many Mackerel (NFR), Goldhorn (MFR) |
+| 21:00 | **xNEWPERSPECTIVEx**: Fairy Bat Dragon (R) | **Sksisisisiskskjssja**: Christmas Egg, Fly-A-Pet Potion ×2 |
+| 21:00 | **Bestyye7**: Goose (FR), Munchkin Cat (NR), Frost Fury (NFR), Chocolate Dutch Guinea Pig (N), Papa Moose, Fleur De Ice (NR) | **LeenHF02**: Evil Unicorn (FR) |
+| 21:00 | **gavinmrgoon**: Candicorn, Elephant (R), Tortoiseshell Guinea Pig | **PVIC124**: Strawberry Shortcake Bat Dragon (FR) |
+| 21:00 | **AnthonyL0714**: Owl (FR), Arctic Reindeer (FR) ×2, Cow (R), Turtle (FR) ×2, Fairy Bat Dragon (FR), Unicorn Horn, Fallow Deer (NFR), Candicorn (FR), Frostbite Bear (R) | **Singxer**: Cryptid, Cheetah (MFR), Jellyfish (NFR), Peppermint Penguin, Mermicorn (R) ×2, Ram (MFR), Many Mackerel (NFR), Harp Seal (MR), Unicorn Horn, Groundhog (NR), Moose Calf (NR), Candicorn ×2, Shark Puppy, Munchkin Cat, Jellyfish, Aestus (NR) |
+| 21:00 | **krytoutwix**: Bolt, Cocoadile, Crab, Dingo, Gila Monster, Irish Setter, Kakapo, Pistachio, Possum, Puma, Red Cardinal, Rock | **Likqissq**: Ride-A-Pet Potion |
+| 21:00 | **roblox_user_8741108891**: Meerkat | **12anastasiya2008**: Fly-A-Pet Potion ×2 |
+| 21:00 | **roblox_user_8741108891**: Frost Fury (R) | **12anastasiya2008**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 21:00 | **Vasilisa_srt**: Black Springer Spaniel (R) | **036daylan**: Ride-A-Pet Potion |
+| 21:00 | **Preppyh4arts**: Goose, Goose (R), Goose (FR) ×2, Mini Pig, Cabbit (R), Sugar Glider (FR) | **flamgofannx**: Orchid Butterfly (NFR), Kangaroo (FR), Shark Puppy (FR), Strawberry Hatchlings (R), Copycat (R), Unicorn Horn, Ride-A-Pet Potion |
+| 21:00 | **kdkejwjsjd**: Monkey King (MFR), Rainbow Maker, Diamond Amazon (MFR), Lion Cub (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **SOMbaddi26**: Alpaca (MFR), Sugar Glider (MFR) |
+| 21:00 | **sofcheke**: Tanuki (N) ×2 | **Cyxaruk_9877**: Fly-A-Pet Potion |
+| 21:00 | **timerlix3**: Sugar Glider, Ride-A-Pet Potion ×3 | **Woolshula_TOP**: Cow (FR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
