@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 00:26 UTC by the scrape workflow._
+_Updated 2026-12-20 00:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 00:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 53,942 | 2026-12-20T00:25 |
-| elve | 40 | 60,885 | 2026-12-20T00:25 |
+| amvgg | 40 | 54,153 | 2026-12-20T00:31 |
+| elve | 40 | 60,906 | 2026-12-20T00:31 |
 
-## AMVGG completed trades: 191,414 total
+## AMVGG completed trades: 191,415 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 112 |
+| 2026-12-20 | 113 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,6 +39,7 @@ _Updated 2026-12-20 00:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:31 | **cutebunnv**: Rainbow Maker ×2, 2022 Birthday Party Hat, 2022 Birthday Party Horn, Halo, Angel Wings, Munchkin Cat (NFR), 2022 Birthday Cake, Christmas Pudding Pup, Arctic Fox (NR), Siamese Cat (FR), Swan, Chick (NFR), Spring Bunny Hood | **t1mskyy**: Peppermint Penguin (MFR) |
 | 00:25 | **adoptme_trader417**: Strawberry Tortle, 2022 Birthday Cupcake Shoes, Brown Bear | **Reeseyrobbo11**: Diamond Butterfly |
 | 00:25 | **YnaryRBLX**: Moose Calf (FR) | **wxmsup**: Ballet Swan (FR) |
 | 00:25 | **Rymi85_2**: Paint Sealer, Teddy Bear Friend | **Strawberrymilkdreams**: Christmas Pudding House |
@@ -53,7 +54,6 @@ _Updated 2026-12-20 00:26 UTC by the scrape workflow._
 | 00:21 | **Tal1a_andth3st4rs**: Peppermint Penguin (MFR), 2022 Birthday Cupcake Shoes | **t1mskyy**: Cabbit (MFR) |
 | 00:21 | **lashasha_123**: Panda (MFR), Panda (NFR), Koi Carp (MFR), Alley Cat | **teetehejej**: Lamb (MFR) |
 | 00:21 | **FuryMoon29021**: Sakura Spirit | **elproXD_7v7**: Ride-A-Pet Potion ×5 |
-| 00:21 | **im_faith2200**: Choco Penguin (MR), Fly-A-Pet Potion, Chocolate Dutch Guinea Pig (MFR) | **vodena1**: Flaming Fox (MFR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
