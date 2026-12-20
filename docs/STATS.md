@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 01:56 UTC by the scrape workflow._
+_Updated 2026-12-20 02:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 01:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 57,491 | 2026-12-20T01:55 |
-| elve | 40 | 64,848 | 2026-12-20T01:55 |
+| amvgg | 40 | 57,696 | 2026-12-20T02:01 |
+| elve | 40 | 64,883 | 2026-12-20T02:01 |
 
-## AMVGG completed trades: 191,717 total
+## AMVGG completed trades: 191,738 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 415 |
+| 2026-12-20 | 436 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 01:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:55 | **June_56298**: Siamese Cat (N) | **zjgdhw**: Shrew (N), Arctic Fox (NFR), Yule Log Dog (NR), Sakura Spirit (R), Lebkuchilla |
-| 01:55 | **uck1ce**: Skelicorn ×15 | **Hanabi_GaminY2**: Ride-A-Pet Potion |
-| 01:55 | **lolapop12340**: Ride-A-Pet Potion | **bakudeku_shipwgf**: Gingerbread Friend ×15 |
-| 01:55 | **erickproari**: Mr. Whiskerpips ×2 | **COCN_XNY**: Ride-A-Pet Potion |
-| 01:55 | **Expiredsprinkles13**: Kitsune (NFR) | **repentforyourpast**: Golden Lettuce |
-| 01:55 | **nnoixz**: Hooray ×18 | **Valerie_12342**: Ride-A-Pet Potion ×4 |
-| 01:55 | **1lydanielcaesar**: Alpaca | **Key_happylife14**: Siamese Cat (FR), Amami Rabbit (MR), Pet Handler Pro Certificate, Bat (MR) |
-| 01:55 | **totally_notlydia**: Chocolate Dutch Guinea Pig (N) | **Zlota_Sofa**: Strawberry Penguin |
-| 01:55 | **ImSorryDidIWin**: Royal Corgi (MFR), Orange Butterfly (MFR) | **Derpomtis**: Goose (FR) |
-| 01:55 | **pasfn**: Reindeer, Butter Knife | **toorevived**: Ride-A-Pet Potion ×2, Urban Egg ×2 |
-| 01:55 | **moezamoza**: Tilcayo (R) | **lowkeyjustfay**: Munchkin Cat |
-| 01:55 | **vcxitb_new**: Cryptid (NFR), Munchkin Cat (MFR), Phoenix (NFR) ×2 | **giggleswagger**: Strawberry Shortcake Bat Dragon (MFR) |
-| 01:51 | **036daylan**: Ride-A-Pet Potion ×2, Pom Pom Lemming | **Rihana_changed**: Lebkuchilla ×2 |
-| 01:51 | **yawmzn**: Horse (MFR), Latte Kitsune (MFR), Blue Ringed Octopus (MFR), Panda (MFR), Leopard Shark (MFR), Rain Cloud Hat, Hare (MFR), Puffin (MFR) | **amvggaltaccxox**: Flamingo (MFR) |
-| 01:51 | **ibitehm**: Candicorn, Arctic Dusk Dragon (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Ryoko_TheS1lly**: Peppermint Penguin (FR) |
+| 02:01 | **pinkalace**: Dragonfruit Fox (N), Ride-A-Pet Potion, Dragonfruit Fox (NR), Dragonfruit Fox | **THINGPOOP67**: Copycat (NR) |
+| 02:01 | **Diec19Nuevec**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **1vrl0l**: Strawberry Hatchlings |
+| 02:01 | **P1nkteeth**: Goldhorn (NFR) | **fayesweet13**: Shooting Star Board |
+| 02:01 | **Hamigail**: Lebkuchilla (N) ×2 | **PixiePawsTrade**: Dango Penguins ×9 |
+| 02:01 | **zerotogoodpetsadm**: Dragonfruit Fox (N) | **PixiePawsTrade**: Snowy Fox ×7 |
+| 02:01 | **nnoixz**: Ride-A-Pet Potion | **zerotogoodpetsadm**: Snow Globe Box ×18 |
+| 02:01 | **ehehghfa**: Haetae (R) | **Vel3vet_yes**: Cryptid (FR) |
+| 02:01 | **A1waysB0r3d**: Rainbow Maker, Dango Penguins (NFR) | **wldnsdlrnldudna**: Latte Kitsune (MFR), Glormy Hound (MFR) |
+| 02:01 | **Hungry_Sleppy**: Owl (FR) | **ONLYMYLAB**: Parrot (FR), Strawberry Shortcake Bat Dragon (FR) |
+| 02:01 | **gavinmrgoon**: Cabbit (FR), Turtle (NFR), Fly-A-Pet Potion ×3 | **pranavsen**: Cryptid (FR) |
+| 02:01 | **justaker123HD**: Snowy Cookie | **Kristia_Mae2009**: Reindeer Dragon ×2 |
+| 02:01 | **pranavsen**: Turtle (FR) ×4 | **Hikonik**: Arctic Reindeer (FR) ×2 |
+| 02:01 | **trade11759**: Candicorn (FR), Arctic Fox (FR), Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **Elrayo7v7**: Goose (FR) |
+| 02:01 | **Colossious**: Pet Handler Pro Certificate | **mlgamer123vb**: Reindeer Dragon ×18 |
+| 02:01 | **Toad_jadon**: Lion Cub (NR), Pig (FR), Frostbite Bear (R), Elf Hat | **Elrayo7v7**: Arctic Reindeer (FR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
