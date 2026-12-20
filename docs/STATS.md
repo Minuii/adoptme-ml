@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 16:48 UTC by the scrape workflow._
+_Updated 2026-12-20 16:58 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 16:48 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 88,872 | 2026-12-20T16:48 |
-| elve | 40 | 99,620 | 2026-12-20T16:48 |
+| amvgg | 40 | 89,251 | 2026-12-20T16:58 |
+| elve | 40 | 100,204 | 2026-12-20T16:57 |
 
-## AMVGG completed trades: 195,328 total
+## AMVGG completed trades: 195,329 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 4,026 |
+| 2026-12-20 | 4,027 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,6 +39,7 @@ _Updated 2026-12-20 16:48 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 16:58 | **boaqzz**: French Bulldog (MFR), Unicorn (N) | **IDINTGIVEAN_nvm**: Puffer Fish (MFR) |
 | 16:46 | **anbospt1234**: Gingerbread Friend (M) | **elizabethcandii**: Ride-A-Pet Potion |
 | 16:46 | **sybreed1337**: Lebkuchilla (MR) | **artemihhx**: Tarsier (MR), Frost Fury (R), Spring Bunny Hood, Fly-A-Pet Potion ×3 |
 | 16:46 | **Dinkarrt**: Lynx, Great Pyrenees, Pupcake | **Kira9975335**: Fly-A-Pet Potion |
@@ -53,7 +54,6 @@ _Updated 2026-12-20 16:48 UTC by the scrape workflow._
 | 16:46 | **Svetik_1237u**: Ride-A-Pet Potion ×11, Chihuahua (N), Mighty Haetyphoon Animated Sticker | **lolasroom123**: Strawberry Tortle |
 | 16:46 | **jiyounnyang**: African Wild Dog (FR), Cow (R), Cryptid (FR) | **nomnomwiii**: Cryptid (NFR) |
 | 16:46 | **sofia250908r**: Crystal Egg ×9 | **Its_niginax**: Gemstone Egg |
-| 16:46 | **SashaaXD0**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×6 | **Vitek_228666**: Turtle (R) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
