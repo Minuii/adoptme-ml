@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 17:46 UTC by the scrape workflow._
+_Updated 2026-12-20 17:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 17:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 91,183 | 2026-12-20T17:45 |
-| elve | 40 | 102,206 | 2026-12-20T17:45 |
+| amvgg | 40 | 91,580 | 2026-12-20T17:55 |
+| elve | 40 | 102,800 | 2026-12-20T17:55 |
 
-## AMVGG completed trades: 195,679 total
+## AMVGG completed trades: 195,742 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 4,377 |
+| 2026-12-20 | 4,440 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 17:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:45 | **chealseaoli**: Spring Bunny Hood, Spring Bunny Nose, Ride-A-Pet Potion, Count Slothula (F) | **zrqkinga**: Strawberry Hatchlings |
-| 17:45 | **just_atrollhere**: Crystal Egg ×18 | **dtOvsq**: Ride-A-Pet Potion |
-| 17:45 | **Shammabackacc**: Ride-A-Pet Potion | **Its_DoffyYT**: Crystal Egg ×18 |
-| 17:45 | **AMINO4KA7U**: Sugar Glider (FR) | **S3rennx**: Candyfloss Chick (R), Fallow Deer (FR), Black Panther (NFR), Moon Rabbit (FR), Lebkuchilla, Ezo Flying Squirrel (M) |
-| 17:45 | **Tree092109**: Retired Egg, Blue Butterfly, Ginger Cat (N), Deinonychus, King Penguin, Endangered Egg, Throwback Egg ×2, Magma Moose, Temple Friend, Black Moon Bear | **666marla_666**: Unicorn |
-| 17:45 | **ll_90dfhj**: Goldhorn (MFR) | **Pastelthebunny1**: Frostbite Cub (MFR), Ghostly Cat (MFR), Mochi Meow (MFR) |
-| 17:45 | **sawakxoo**: Hedgehog | **MM2PRO13131**: Dalmatian (FR), Nessie (FR), Strawberry Hatchlings, Ride-A-Pet Potion, Axolotl (FR) |
-| 17:45 | **branirovana**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **shark_2011193**: Unicorn (NFR) |
-| 17:45 | **fqlfyfujdyj**: Reindeer Dragon ×2 | **F_rankiess**: Gemstone Egg ×2 |
-| 17:45 | **CuentaFake_84**: Turtle (FR) | **DRZeBRol**: Fairy Bat Dragon (FR), Ride-A-Pet Potion |
-| 17:45 | **001_iiFelx00**: Corn Doggo | **Super_beliy**: Gingerbread Friend (M), Snowy Walrus |
-| 17:41 | **bisogoj**: Cow (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×9 | **Vitek_228666**: Turtle (NFR) |
-| 17:41 | **dollxx_zz**: Jester Dragon (NFR), Candicorn (R), Ride-A-Pet Potion ×3, Cryptid (FR) | **anekalubitnaruto**: African Wild Dog (FR) |
-| 17:41 | **stoqnhr**: Fly-A-Pet Potion, Scarlet Butterfly (M) | **adoorqe**: Chocolate Dutch Guinea Pig (N) |
-| 17:41 | **anekalubitnaruto**: Ezo Flying Squirrel ×16 | **Sillyb0iz**: Copycat |
+| 17:55 | **IceCreak2021**: Bloodhound (N) | **lkmkhhj**: Snowshoe Hare (N) |
+| 17:55 | **estrella_atziri**: Ride-A-Pet Potion | **FFGYHSFFH**: Dango Penguins |
+| 17:55 | **awhxxemxly**: Ride-A-Pet Potion ×13 | **prosralakkaynt**: Fly-A-Pet Potion ×7 |
+| 17:55 | **Luna_Loud096**: Puffin (N), T-Rex (NFR), Vanilla Penguin (NR), Bunny Swirl (N), Bauble Buddies (NR) | **ST4Rxii0lli3**: Turtle (FR) |
+| 17:55 | **berovip**: Crimson Cape (N), Princess Mare (N) ×2, Thunderfisher (N), Orangutan (N), Ms. Muffet (N), Clockwork Mouse (N), Purrowl, Cattuccino | **Adore_Pandaz**: Lebkuchilla |
+| 17:55 | **ataraksuu**: Ride-A-Pet Potion | **poly0950**: Chihuahua ×6 |
+| 17:55 | **yhg7gt779t**: Caramelgeist (M), Mummy Spider (M) | **dasha_123qwr**: Ride-A-Pet Potion |
+| 17:55 | **youchi_nagi**: Evil Unicorn (FR) | **its_ShielaOmgCoOL**: Fly-A-Pet Potion ×2, Jester Dragon (M), Cow (R), Moose Calf |
+| 17:55 | **IN3AL0H4**: Owl (NFR) | **EmiXMisty**: Owl (R), Cow (MFR), Brown Bear (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 17:55 | **Yuzukezzy**: Candicorn (MFR) | **ughhjayyy**: Sheeeeep (MFR), Angel Wings |
+| 17:55 | **asgdhfefhfhru1**: Ride-A-Pet Potion ×4 | **mabelmoocat27**: Polar Bear (FR) |
+| 17:55 | **do0m3d_blo0d**: 2022 Birthday Party Hat, Strawberry Shortcake Bat Dragon Backpack | **RipTimesX**: Angel Wings |
+| 17:55 | **xMilliexKitty**: Turtle (FR), Ram, Banana Hat | **blackcherrybooom**: Queen Bee (MFR) |
+| 17:55 | **graceteh1709**: Snow Globe Box ×18 | **sjak696**: Ride-A-Pet Potion |
+| 17:55 | **Katiebloxgaming2026**: Jester Dragon (FR) | **Baki_bns8**: Ride-A-Pet Potion ×5 |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
