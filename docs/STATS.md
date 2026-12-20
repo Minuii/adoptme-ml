@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 10:31 UTC by the scrape workflow._
+_Updated 2026-12-20 10:40 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 10:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 75,546 | 2026-12-20T10:30 |
-| elve | 40 | 85,144 | 2026-12-20T10:30 |
+| amvgg | 40 | 75,911 | 2026-12-20T10:40 |
+| elve | 40 | 85,664 | 2026-12-20T10:40 |
 
-## AMVGG completed trades: 193,305 total
+## AMVGG completed trades: 193,352 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 2,003 |
+| 2026-12-20 | 2,050 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 10:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:30 | **Auds191102**: Llama (MFR) | **Elina54226**: Lavender Dragon (MFR) |
-| 10:30 | **girlfails**: Matcha Cat (MFR) | **Elina54226**: Field Mouse (MFR) |
-| 10:30 | **AlexaAndMia2023**: Jeff's Nametag | **DirectorRobby**: Invisible Wings |
-| 10:30 | **Elina54226**: Flaming Fox (MFR), Kangaroo (FR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **IsraaxD007**: Ballet Swan (MFR) |
-| 10:30 | **kh6rin**: Propeller Hat | **laura_minmi**: Spring Bunny Nose |
-| 10:30 | **qakpnj**: Arctic Reindeer (FR) | **mrBakum1**: Sugar Glider (R), Royal Mistletroll, Matcha Cat (FR), Ride-A-Pet Potion ×2, Chicken (FR) |
-| 10:30 | **astrvns**: Capybara (MFR), Gecko (MR), Golden Hamster (MFR) | **Elina54226**: Werewolf (NFR) |
-| 10:30 | **adoptmel781**: Teddy Bear Friend (M) | **Demjoiko7654**: Ride-A-Pet Potion |
-| 10:30 | **Demjoiko7654**: Ride-A-Pet Potion ×3 | **mascshizuku**: Lebkuchilla ×3 |
-| 10:30 | **HOUDINI6041**: Rainbow Trout (M), Forest Sprite (M), Ant (M) | **KOTNK_20333**: Fly-A-Pet Potion |
-| 10:30 | **obvmelwi**: Kangaroo (R), Crocodile (FR), Burger Boots | **Eyekon4life_meganxo**: Gaelic Fae (MFR) |
-| 10:30 | **flwuent**: Green Butterfly | **userulikk**: Goldhorn |
-| 10:30 | **iwasbornin13000**: Pupcicle (N), Ride-A-Pet Potion | **kh6rin**: Spring Bunny Nose |
-| 10:30 | **Zulia_ii**: Arctic Reindeer (FR), Goose (FR), Ride-A-Pet Potion, Goth Shoes | **dirppyunicorn**: Haetae (FR) |
-| 10:30 | **Lasagnalover391**: Fly-A-Pet Potion | **lopikop59**: Black Springer Spaniel, Brown Springer Spaniel, Bauble Buddies |
+| 10:35 | **ThinkStrawbery**: Cow (R), Cabbit (R), Goose (FR), Sugar Glider (FR) | **Elsa_pharaoh**: Crow (FR) |
+| 10:35 | **hisforeverndalways**: Flying Cloud, Boohoo (N) | **fuwausa**: Chocolate Dutch Guinea Pig |
+| 10:35 | **okpromise**: Turtle (FR) | **m4riavq**: Dango Penguins (MFR) |
+| 10:35 | **5689kgf02**: Turtle (R), Pig (NFR), Ring-Tailed Lemur (NR), Tree Kangaroo (R), Cotton Candy Hat, Pumpkin Stroller | **LUVS3MELON**: Goose (FR), Bush Elephant (R), Ring-Tailed Lemur (R), Snowball Pug (M) |
+| 10:35 | **RukkaaStore**: Goose (FR) | **BaconhereXOX**: Candyfloss Chick (R), Pig (FR), Strawberry Hatchlings (R), Sakura Spirit |
+| 10:35 | **XWanwanxX**: Lebkuchilla | **Fan1rooni**: Ride-A-Pet Potion |
+| 10:35 | **RukkaaStore**: Grim Dragon (R) | **wzxsaqz**: Fly-A-Pet Potion ×6, Peacock (FR) |
+| 10:35 | **IWantBGSPets1234**: Cabbit (R), Sugar Glider (R) | **ratatyu345gg**: Hedgehog (FR) |
+| 10:35 | **7nillvhatessoren**: Candicorn (R), Candicorn | **karamelka486**: Munchkin Cat (N), Pet Handler Pro Certificate |
+| 10:35 | **Marysik8754**: Pet Handler Pro Certificate ×3 | **Cutelikespupcakes**: Cozy Cabin |
+| 10:35 | **viellynnnn**: Balloon Unicorn (FR), Arctic Dusk Dragon | **darkmiraccc**: Hedgehog (FR), Mini Pig (FR), Kangaroo (FR) |
+| 10:35 | **00_cxy**: Reindeer Dragon ×11 | **Httpslovels**: Ride-A-Pet Potion |
+| 10:35 | **A_A3193**: Ride-A-Pet Potion ×2 | **KXNlol**: Dragonfruit Fox, Amami Rabbit, Pupcake |
+| 10:35 | **Marwaxadoptme**: Tiny Wings | **WinterDying**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2, Spring Bunny Hood |
+| 10:35 | **A1ixja**: Skelicorn (N) ×2, Dirty Ducky (M), Shiba Inu (NFR), Violet Friend (M), Abyssinian Cat (M), Bluebottle Fly (MF), Teddy Bear Friend (N), Pom Pom Lemming (N) | **unicorn_cupcake7567**: Silly Duck (NFR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
