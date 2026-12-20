@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 10:56 UTC by the scrape workflow._
+_Updated 2026-12-20 11:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 10:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 76,495 | 2026-12-20T10:55 |
-| elve | 40 | 86,337 | 2026-12-20T10:55 |
+| amvgg | 40 | 76,677 | 2026-12-20T11:01 |
+| elve | 40 | 86,375 | 2026-12-20T11:01 |
 
-## AMVGG completed trades: 193,396 total
+## AMVGG completed trades: 193,421 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 2,094 |
+| 2026-12-20 | 2,119 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 10:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:51 | **stoqnhr**: Turtle (FR) | **coldhotlightdark**: Pancake Stack, Crocodile, Pet Handler Pro Certificate, Ride-A-Pet Potion ×2, Dire Wolf (MR), Jester Dragon, Unicorn (FR) |
-| 10:51 | **XYOBEI1**: Cow (FR), Harp Seal (N) | **blu3berr1z_areBlu3**: Strawberry Shortcake Bat Dragon (FR) |
-| 10:51 | **lilbug9250**: Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR), Kangaroo (FR), Shark Puppy (R), Hedgehog (R), Ram (NFR) | **meisluvadoptme**: Owl (FR) |
-| 10:51 | **ItzKiaraWithIce**: Shadow Dragon Ducky (N) | **3t3rjdu2**: Ride-A-Pet Potion |
-| 10:51 | **DaphiePafie**: Tortuga de la Isla (NR), Blue Dog (FR), Kiwi (N) | **astridhorizon**: Alpaca (FR) |
-| 10:51 | **xul4ri**: Shrew | **fabilikesyoux**: Field Mouse |
-| 10:51 | **Inganta07**: Ride-A-Pet Potion | **ekrrkrk15**: Rhino |
-| 10:51 | **Inganta07**: Ride-A-Pet Potion | **GabbrietteBechteI**: Capybara |
-| 10:51 | **varvara3531**: Pig, Strawberry Penguin (R), Fly-A-Pet Potion | **GR1MSG0R33**: Kangaroo (R) |
-| 10:51 | **WinterDying**: Chocolate Dutch Guinea Pig (N), Chocolate Dutch Guinea Pig, Harp Seal, Ride-A-Pet Potion | **efterbliv3n**: Tiny Wings |
-| 10:51 | **vladmir175**: Fly-A-Pet Potion, Chick Hat | **1536_4**: Ride-A-Pet Potion ×2 |
-| 10:51 | **keonpetholder**: Mole (M) | **sorrowpage**: Ride-A-Pet Potion |
-| 10:51 | **HahaTigrica**: Preppy Capuchin Monkey (NR), Burnt Bites Bait | **24kk_Zayyy**: Fly-A-Pet Potion |
-| 10:51 | **sonih_233**: Sugar Glider (R), Ring-Tailed Lemur, Fly-A-Pet Potion ×5, Pet Handler Pro Certificate, Ride-A-Pet Potion | **sakurasun228**: Mini Pig (FR) |
-| 10:51 | **zxl0106**: Ride-A-Pet Potion ×4 | **Itwillworkouttrust1**: Snowy Cookie (M) |
+| 11:01 | **dogieburn**: Ride-A-Pet Potion | **Karamelk1234000**: Christmas Spirit (FR) |
+| 11:01 | **Erencovar**: Ice Golem (R) | **Mukomi1888**: Ice Golem |
+| 11:01 | **CEMEH_HOCKOB**: Tea Party Set | **WuWravenWuW**: Fly-A-Pet Potion ×2 |
+| 11:01 | **salfetka_manetka**: Fly-A-Pet Potion, Ride-A-Pet Potion | **mambysx**: Flash Weasel (FR) |
+| 11:01 | **feliandfio**: Lebkuchilla | **katya_dura781**: Ride-A-Pet Potion |
+| 11:01 | **sxspicion_alt**: Onza (N) | **lilmlp**: Retired Egg ×18 |
+| 11:01 | **bermido80**: Fly-A-Pet Potion ×6 | **Lola242532**: Pet Handler Pro Certificate ×6 |
+| 11:01 | **euprism**: Fly-A-Pet Potion ×2 | **BUNNIL1PS**: Snow Monkey ×2 |
+| 11:01 | **ilovemysercan**: Siamese Cat (MFR), Alpaca (R), Alley Cat (NFR), Munchkin Cat (NFR), Harp Seal (MR) | **ElFanan_Asser**: Frost Dragon (FR) |
+| 11:01 | **qlltm**: Goose (FR), Goose (R) ×2 | **erenkalbo_ph**: Turtle (MFR), Albino Monkey (FR), Pig (FR), Latte Kitsune |
+| 11:01 | **Althafnnsaa**: Fairy Bat Dragon (FR), Arctic Fox (FR), Ride-A-Pet Potion ×2 | **panf1l0v**: Cow (FR) |
+| 11:01 | **Diego805503**: Shadow Dragon (FR), Turtle (FR), Ride-A-Pet Potion | **Vallriena**: Dalmatian (MFR), Turtle (NFR) |
+| 11:01 | **00_cxy**: Reindeer Dragon ×18 | **misspuggy12345**: Fly-A-Pet Potion |
+| 11:01 | **Vallriena**: Mini Pig (MFR), Unicorn Horn, 2022 Birthday Cake, Halo | **itsAvaduck326**: Dalmatian (MFR) |
+| 11:01 | **meggy_192**: Sushi Penguin (N) | **JsMiauMiau**: Wolpertinger ×4, Tasmanian Tiger ×3, Walrus ×2, Robin ×2, Show Pony ×2, Ground Sloth ×4, Ghost |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
