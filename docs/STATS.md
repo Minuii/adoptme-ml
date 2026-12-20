@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 16:24 UTC by the scrape workflow._
+_Updated 2026-12-20 16:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 16:24 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 87,624 | 2026-12-20T16:24 |
-| elve | 40 | 98,334 | 2026-12-20T16:23 |
+| amvgg | 40 | 87,823 | 2026-12-20T16:25 |
+| elve | 40 | 98,382 | 2026-12-20T16:26 |
 
-## AMVGG completed trades: 195,191 total
+## AMVGG completed trades: 195,199 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 3,889 |
+| 2026-12-20 | 3,897 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,6 +39,14 @@ _Updated 2026-12-20 16:24 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 16:25 | **adoptmejourney83**: Coyote (M) | **mydogepickedthisname**:  |
+| 16:25 | **ladypop_228**: Lion (FR), Arctic Fox (FR), Snowy Walrus ×2, Chanekeh (N), Shih Tzu (N) | **evochkkaq**: Fairy Bat Dragon (FR) |
+| 16:25 | **bbydollzs**: Stygian Owl ×4, Basic Egg ×5 | **vryxsian**: Stygian Owl (N) |
+| 16:25 | **zxl0106**: Ride-A-Pet Potion ×2 | **apollon_adoptme**: Snowy Fox ×3 |
+| 16:25 | **sxqziis**: Mini Pig (R), Goose (FR), Gaelic Fae (MFR), Munchkin Cat (N), Tri-horned Treehopper (NR), Sushi Penguin (MFR), Dodo (MFR), Unicorn Horn, Business Monkey (MFR), Water Rabbit (MFR), Yeti (MR) | **lelesayuru**: Frost Dragon (FR) |
+| 16:25 | **bbydollzs**: Robot ×4, Basic Egg ×5 | **vryxsian**: Robot (N) |
+| 16:25 | **08agucukbugucuk**: Albino Monkey (MFR), Candicorn (MFR), Crocodile (MFR), Pig (NFR), Zombie Buffalo (NFR), Hyena (NFR), Phoenix (MFR), Lava Dragon (MFR), Frost Phoenix (NR), Golden Rat (NFR), Cerberus (MFR), Candicorn (R), Jester Dragon (NFR), Snow Owl (MFR) | **cazzy123abc**: Evil Unicorn (MFR) |
+| 16:25 | **Katiebloxgaming2026**: Hydra ×3, Ladybug, Lionfish, Momma Moose, Mrs. Whiskerpips (N) | **Adore_Pandaz**: Ride-A-Pet Potion |
 | 16:24 | **mario1209z1**: Parrot (NFR), Parrot (FR), Crow (FR), Cow (FR) ×2, Turtle (FR), Moonbeam Peacock (R), Copycat, Arctic Fox (NFR), Siamese Cat (R), Spring Bunny Hood, Fly-A-Pet Potion, Cat (MR), Burger Bun Hat, Ride-A-Pet Potion ×2 | **faizanbhai1**: Bat Dragon (FR) |
 | 16:24 | **xGracie_1234x**: Sugar Glider (FR), Fly-A-Pet Potion, Red Dutch Guinea Pig | **Jellybeans_8789**: Alpaca |
 | 16:24 | **arturo7pose12345**: Chihuahua ×2 | **I_GIRL9112**: Ride-A-Pet Potion |
@@ -46,14 +54,6 @@ _Updated 2026-12-20 16:24 UTC by the scrape workflow._
 | 16:24 | **bounddbyyribbonss**: Fly-A-Pet Potion | **Midnight_Playz7993**: Candyfloss Mega Neon Paint |
 | 16:24 | **ProLegendsOfficial**: Cow (FR), Peppermint Penguin (FR), Peppermint Penguin (R) | **shatasha31**: Cryptid (FR), Ride-A-Pet Potion ×4 |
 | 16:24 | **LazeMash_0**: Yellow-Lipped Sea Krait (FR), Ladybug (R) | **I_GIRL9112**: Dog (MR), Dog (FR) |
-| 16:24 | **jetty9325**: Snowy Cookie ×4 | **cteklo152**: Snowy Fox |
-| 16:24 | **miu_xxiita**: Princess Mare (N) | **nimalina463**: Corgi |
-| 16:24 | **cryinggold29**: Ride-A-Pet Potion ×6, Glyptodon Ducky (R), Royal Egg ×2 | **alipolinax**: Frost Fury (FR) |
-| 16:24 | **apollon_adoptme**: Snowy Fox ×2 | **mrsyxlv**: Lebkuchilla |
-| 16:24 | **apollon_adoptme**: Snowy Fox ×2 | **mira112709**: Lebkuchilla |
-| 16:24 | **skopnwq**: Pom Pom Lemming (M) ×2 | **apollon_adoptme**: Snowy Fox ×3 |
-| 16:24 | **Zlota_Sofa**: Brown Bear | **bad_boss1235**: Ride-A-Pet Potion ×3 |
-| 16:24 | **AL1C3W0RLDD**: Pig (FR) ×2, Pig (R), Ride-A-Pet Potion, Fly-A-Pet Potion | **luvyerh**: Cow (FR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
