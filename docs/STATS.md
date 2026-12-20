@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 02:11 UTC by the scrape workflow._
+_Updated 2026-12-20 02:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 02:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 58,073 | 2026-12-20T02:11 |
-| elve | 40 | 65,438 | 2026-12-20T02:10 |
+| amvgg | 40 | 58,245 | 2026-12-20T02:15 |
+| elve | 40 | 65,484 | 2026-12-20T02:16 |
 
-## AMVGG completed trades: 191,749 total
+## AMVGG completed trades: 191,777 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 447 |
+| 2026-12-20 | 475 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 02:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:11 | **Lurora17**: Spring Bunny Feet, Spring Bunny Hood, Polar Bear (R), Harp Seal (R) | **immimi36**: Pig (FR) |
-| 02:11 | **Vo1d_Playsss**: Admin Abuse Egg ×18 | **SCARLETTSPUPS**: Ride-A-Pet Potion |
-| 02:11 | **dr1foreman**: Owl (FR), Kangaroo (NFR), Ride-A-Pet Potion | **xeri_1488**: Parrot (FR), Cow (FR), Siamese Cat (FR), Candicorn (R) |
-| 02:11 | **ONLYMYLAB**: Arctic Fox | **Kali_girl790**: Ride-A-Pet Potion ×9 |
-| 02:06 | **Limpie_leaf**: African Wild Dog (FR) | **ehehghfa**: Cryptid (FR), Unicorn Horn, Spring Bunny Hood, Spring Bunny Feet |
-| 02:06 | **TMDung20**: Polar Bear | **JaiStoleMyTacos**: Ride-A-Pet Potion ×4 |
-| 02:06 | **datdjmtadatem**: Strawberry Shortcake Bat Dragon (R), Ride-A-Pet Potion, Pig (R) | **Kobe242136**: Mini Pig (R) |
-| 02:06 | **podotrain**: Hedgehog (R), Ride-A-Pet Potion ×3 | **zzingzzing090221**: Rainbow Maker |
-| 02:06 | **DefinitelyNotCha6**: Modern Mansion | **Xxxpandaxxxplayz**: Ride-A-Pet Potion |
-| 02:06 | **XBlaze777_x**: Skelicorn (N), Chameleon | **penjieer**: Ride-A-Pet Potion |
-| 02:06 | **iiiPinkyBlossomx**: Crystal Egg ×18 | **Pxstell_Starz**: Ride-A-Pet Potion |
-| 02:01 | **pinkalace**: Dragonfruit Fox (N), Ride-A-Pet Potion, Dragonfruit Fox (NR), Dragonfruit Fox | **THINGPOOP67**: Copycat (NR) |
-| 02:01 | **Diec19Nuevec**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **1vrl0l**: Strawberry Hatchlings |
-| 02:01 | **P1nkteeth**: Goldhorn (NFR) | **fayesweet13**: Shooting Star Board |
-| 02:01 | **Hamigail**: Lebkuchilla (N) ×2 | **PixiePawsTrade**: Dango Penguins ×9 |
+| 02:15 | **hrjgjnnej**: Sushi Penguin (N) | **4dwesiree**: Ride-A-Pet Potion ×4 |
+| 02:15 | **PrismaticRio**: Strawberry Tortle (FR) | **NOBIIIEEE11**: Orange Butterfly (MFR) |
+| 02:15 | **Leah_Playz150819**: Orange Butterfly (MFR) | **PrismaticRio**: Ride-A-Pet Potion ×13 |
+| 02:15 | **gokubbu**: Shark Puppy | **Australian_panda1**: Strawberry Tortle |
+| 02:15 | **spirifli**: Goat, Arctic Fox, Ride-A-Pet Potion ×3 | **sonicpikmin7**: Kangaroo |
+| 02:15 | **gavinmrgoon**: Goose (NFR) | **Dogcat9_998**: Goose (R), Mini Pig (FR), Fly-A-Pet Potion ×3, Meerkat (FR) |
+| 02:15 | **RoomyFoxy11**: Snowy Bear (N) ×3 | **josselynix**: Gingerbread Mansion |
+| 02:15 | **Yourgrandadpullsfr**: Shadow Dragon (FR), Frost Dragon (FR), Pupcicle (MFR), Banana Hat, Ride-A-Pet Potion, Pancake Stack | **yvckssokskkss**: Giraffe (FR), Crow (FR), Evil Unicorn (FR), Owl (FR) |
+| 02:15 | **lin_ox1**: Ride-A-Pet Potion | **PrincessxKiara12**: Mochi Meow ×10 |
+| 02:15 | **zerotogoodpetsadm**: Fly-A-Pet Potion | **Tswift3013**:  |
+| 02:15 | **zxl0106**: Cow (FR), Ride-A-Pet Potion ×3 | **luis_juega5**: Kangaroo (FR) ×2 |
+| 02:15 | **pjpjash**: Snowy Bear ×18 | **tradingpetsadopt5**: Snowy Fox |
+| 02:15 | **Tree092109**: Albino Bat, Garden Egg, Orangutan (N), Mummy Spider, Gummy Guana, Angus Cow, Chanekeh, Zeopod, Budgie Witch (N), Teddy Bear Friend ×3, Admin Abuse Egg | **M4NDY822**: Ride-A-Pet Potion |
+| 02:15 | **LittleWheelBarrow**: Fairy Bat Dragon (NFR), Jellyfish (NFR) | **PrincessPowerLolz**: Cryptid (FR) |
+| 02:15 | **dvzingz**: Cryptid (FR), Alpaca (FR), Zombie Wolf (NR), Cotton Candy Hat ×2, Corn Doggo (NFR) | **Iluvcatstheyarekool**: Giant Panda (FR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
