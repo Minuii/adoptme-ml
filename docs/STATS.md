@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-20 08:01 UTC by the scrape workflow._
+_Updated 2026-12-20 08:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-20 08:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 40 | 70,167 | 2026-12-20T08:01 |
-| elve | 40 | 79,216 | 2026-12-20T08:01 |
+| amvgg | 40 | 70,523 | 2026-12-20T08:11 |
+| elve | 40 | 79,658 | 2026-12-20T08:10 |
 
-## AMVGG completed trades: 192,799 total
+## AMVGG completed trades: 192,825 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-20 | 1,497 |
+| 2026-12-20 | 1,523 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
 | 2026-12-17 | 4,207 |
@@ -39,21 +39,21 @@ _Updated 2026-12-20 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:01 | **AesthetxcPeach**: Lebkuchilla ×10 | **OBV1XIVA**: Toaster Hat |
-| 08:01 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **Mahogany_cheese**: Lebkuchilla |
-| 08:01 | **DanielgamerXD125**: Owl (FR), Turtle (FR), Flamingo (FR), Kangaroo (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Glyptodon (N) | **skwiizix**: Frost Dragon (FR) |
-| 08:01 | **DRZeBRol**: Fairy Bat Dragon (FR), Ride-A-Pet Potion | **Adrey0170**: Turtle (FR) |
-| 07:56 | **Kooprxz44**: Bat Dragon (FR) ×2, Goose ×6, Cabbit ×3, Cabbit (R), Mini Pig (FR), Peppermint Penguin (FR) | **21kStock**: Giant Panda (MFR) |
-| 07:56 | **DoughnutDucks**: Fly-A-Pet Potion ×2, Spring Bunny Nose | **diupzp**: Harp Seal (NR) |
-| 07:56 | **AYTLOON**: Ride-A-Pet Potion | **Alisalolb0**: Onza (M) |
-| 07:56 | **KFC_chicken352**: Pain au Chat (N) | **Nastya_Gownastya**: Ride-A-Pet Potion |
-| 07:56 | **donnotinteract**: Alpaca (R), Jellyfish (F) | **Ranitaisback**: Munchkin Cat (NR), Chipmunk (M), Border Collie |
-| 07:56 | **D1v1ne_Muse**: Ride-A-Pet Potion | **aintjaeyun**: Mrs. Whiskerpips (N), Cherub Chipmunk (N), Old King Coal (N), Donkey (N) |
-| 07:56 | **cookiefanmercat**: Cozy Mistletroll | **Queen_BobaGirlx**: Retired Egg ×4 |
-| 07:56 | **MHE_HOPMkaka2**: Owl (FR), Shark Puppy, Munchkin Cat, Goose (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **isxwseenen**: Frost Dragon (FR) |
-| 07:56 | **RobloxIsLif3z**: Zodiac Minion Chick ×3, Toxic Kaijunior ×3, Gemstone Egg, 2021 Uplift Butterfly, Electric Hornet | **zhqwexq**: Ride-A-Pet Potion |
-| 07:56 | **Waq1uxx**: Sweetheart Rat (MR) | **ETM_TOPG**: Fly-A-Pet Potion ×3 |
-| 07:56 | **XxwizzizxX**: Border Collie (R), Violet Butterfly | **pinkytedslovie**: Royal Mistletroll, Strawberry Penguin, Pet Handler Pro Certificate |
+| 08:11 | **Shadx_1553**: Hedgehog (FR), Rainbow Maker ×2, Giant Panda | **supixee**: Mini Pig (MFR) |
+| 08:11 | **Spwrinklebun**: Lebkuchilla ×4, Chihuahua ×2, Retired Egg ×6 | **Lovley_000**: Lebkuchilla (N) |
+| 08:11 | **kelixnz**: Bee | **Lovley_000**: Retired Egg ×18 |
+| 08:11 | **Hikonik**: Unicorn Horn, Ice Cream Cone Hat | **EsyaS13**: Turtle (FR) |
+| 08:11 | **Shayreen1234**: Chocolate Dutch Guinea Pig (N) | **Browncowmoooo**: Lebkuchilla ×6 |
+| 08:11 | **flufflypoofballpanda**: Ride-A-Pet Potion ×3 | **luvnekoomi**: Mexican Wolf (N) ×2, Waffle Wyrm (M), Shiba Inu (N), Red Panda (N) ×4, Ginger Cat (N), Dire Wolf, Choco Penguin |
+| 08:11 | **faikubjotch**: Strawberry Hatchlings (R) | **Bartossssss7**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
+| 08:11 | **fikaa_didi**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×6, Strawberry Hatchlings (FR) | **Yumi_Rose8**: Turtle (FR) |
+| 08:11 | **Boiledfoott**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×2 | **Wgirl_IG**: Blue Dog |
+| 08:11 | **RebornToPlayRoblox**: Turtle (NFR) | **mayk3lL0**: Cabbit (FR), Tortoiseshell Guinea Pig, Ride-A-Pet Potion |
+| 08:11 | **Ingamay**: Chef Gorilla (MFR) | **userfin3**: Orange Butterfly (MFR), Mirai Moth (MFR) |
+| 08:11 | **fatnekoi**: Snowy Fox ×3 | **zmwkqbp**: Fly-A-Pet Potion |
+| 08:11 | **c_ischeese**: Unicorn (N) | **sunday0_01**: Ride-A-Pet Potion ×3 |
+| 08:11 | **GabrielHeYuxuan769**: Reindeer Dragon ×13 | **maplesinautumn**: Ride-A-Pet Potion |
+| 08:11 | **dzllia**: Bolt (M), Jacobin Pigeon (M) | **TWINKAK241**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
