@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 15:31 UTC by the scrape workflow._
+_Updated 2026-12-21 15:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 15:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 84,289 | 2026-12-21T15:31 |
-| elve | 41 | 94,954 | 2026-12-21T15:31 |
+| amvgg | 41 | 84,630 | 2026-12-21T15:41 |
+| elve | 41 | 95,504 | 2026-12-21T15:41 |
 
-## AMVGG completed trades: 200,585 total
+## AMVGG completed trades: 200,636 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 2,976 |
+| 2026-12-21 | 3,027 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 15:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:31 | **Nik6329c**: Fly-A-Pet Potion | **cutetel350**: Snowy Fox (N) |
-| 15:31 | **Siskamen22889**: Arctic Fox (R), Candicorn (R), Ride-A-Pet Potion | **josePC245**: Turtle (FR) |
-| 15:31 | **abscbngma123456**: Reindeer Dragon ×15 | **Qwerty6766721**: Ride-A-Pet Potion |
-| 15:31 | **poposopapiso**: Ice Wolf (MFR), Frost Phoenix (MFR) ×3, Yule Log Dog (MFR) | **khloe1234_xcuteangel**: Parrot (FR) |
-| 15:31 | **ALTAMERANO10**: Snowy Fox ×18 | **hukiss_i**: Frostbite Bear |
-| 15:31 | **altforamvgg_x**: Retired Egg ×16 | **matlikow1984**: Snow Globe Box ×9 |
-| 15:31 | **cya_adoptmechallange**: Fly-A-Pet Potion ×3 | **Turbink**: Unicorn (NFR) |
-| 15:31 | **aloiv484**: Honey Badger (N), Sushi Penguin (N), Fly-A-Pet Potion | **unixplode**: Halo |
-| 15:31 | **Kolerocksroblox1234**: Sugar Glider (FR), Arctic Fox (FR) | **yeetimaheadout7**: Goose (FR) |
-| 15:31 | **Azzyyzz_23**: Kitty Bat (NR) | **Zranoob**: Snowy Fox ×5 |
-| 15:31 | **Moon_Kari3**: Glormy Leo (FR), Ride-A-Pet Potion, Chameleon | **Rileyadoptpetzz**: Fallow Deer (R) |
-| 15:31 | **tjyvvg**: Cow, Giant Anteater, Fly-A-Pet Potion | **flower_1851**: Pig ×2, Pig (R) ×2 |
-| 15:31 | **Sirswagalishsus**: Turtle (R), Turtle | **niceeywe**: Arctic Reindeer (R) |
-| 15:31 | **itsmyalt_heh**: Lebkuchilla | **namii_oppa7**: Ride-A-Pet Potion |
-| 15:31 | **mm2profi417**: Ancient Dragon (FR) | **xoxsasha0**: Ride-A-Pet Potion |
+| 15:41 | **arbusss44**: Ride-A-Pet Potion, Purrowl ×2 | **abcdfree22**: St Bernard (N) |
+| 15:41 | **Malika64767**: Sugar Glider (FR), Ride-A-Pet Potion ×2 | **Koshka_Alinka8**: Cow (FR) |
+| 15:41 | **LagnerVove**: Candyfloss Mega Neon Paint, Mermaid Splash Mega Neon Paint, Blue Boohoo Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Candy Flare Mega Neon Paint, Spring Bunny Nose, Candy Cane Mega Neon Paint | **YUMIIMOTHZZ**: Chocolate Dutch Guinea Pig (NR) |
+| 15:41 | **HelloJessie104**: Dragon ×2 | **peanutszr2**: Skunk |
+| 15:41 | **Toyatodoroki056**: Jekyll Hydra | **26xkaru**: Fairy Bat Dragon (FR) |
+| 15:41 | **Lila_Chanbibi**: Goat (R), Fly-A-Pet Potion ×3, Unicorn ×3 | **sheepwoman128**: Unicorn (MFR) |
+| 15:41 | **IshAshtly**: Momma Moose (R) | **peanutszr2**: Waffle Wyrm (N) |
+| 15:41 | **RipTimesX**: Goose | **pupfetiii**: Rain Cloud Hat, Happy Clam (NR), 2022 Birthday Party Horn, Ride-A-Pet Potion ×4 |
+| 15:41 | **reajeamg**: Reindeer Dragon ×18 | **Einhornmagicc**: Pet Handler Pro Certificate |
+| 15:41 | **me1ody_13**: Strawberry Shortcake Bat Dragon (FR) | **cms_6295**: Goose (R) |
+| 15:41 | **kitty_hrin**: Mini Pig, Rainbow Stroller, Quokka (R) | **Motylek908k**: Mini Pig (FR) |
+| 15:41 | **rinaarina70**: Strawberry Hatchlings | **Itz_roblox0982**: Pig (R) |
+| 15:41 | **UnkN0wnS0UL3337**: Peppermint Penguin | **altt_luveuu**: Munchkin Cat (N), Pet Handler Pro Certificate, Water Rabbit, Snowshoe Hare ×3 |
+| 15:41 | **nnoseras**: Jeff's Nametag, Burger Bear | **santaqatita**: Fly-A-Pet Potion |
+| 15:41 | **lxckynagi**: Snowy Fox ×12 | **Kali_girl790**: Ride-A-Pet Potion ×4 |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
