@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 11:46 UTC by the scrape workflow._
+_Updated 2026-12-21 11:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 11:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 76,566 | 2026-12-21T11:45 |
-| elve | 41 | 86,092 | 2026-12-21T11:45 |
+| amvgg | 41 | 76,885 | 2026-12-21T11:55 |
+| elve | 41 | 86,631 | 2026-12-21T11:55 |
 
-## AMVGG completed trades: 199,669 total
+## AMVGG completed trades: 199,687 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 2,060 |
+| 2026-12-21 | 2,078 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 11:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:45 | **Amzner126**: Ride-A-Pet Potion | **lilly455500**: Lebkuchilla |
-| 11:45 | **hi8186571**: Mochi Meow (NR) | **Winter_snowxx0**: Ride-A-Pet Potion |
-| 11:45 | **imsoprettygiirl**: Ride-A-Pet Potion | **Akame_mrr**: Amethyst Skies Mega Neon Paint, Ginger Cat (R) |
-| 11:45 | **kiitty_qx**: Chihuahua (N) | **INZD7**: Reindeer Dragon ×10 |
-| 11:45 | **capitanjuegapro**: Owl (NFR) | **Davy_Officiel**: Giraffe (FR), Rainbow Maker, Unicorn Horn, Ezo Flying Squirrel ×13 |
-| 11:45 | **p001torich**: Magic House Door | **l3vvby**: Cozy Mistletroll (N) |
-| 11:45 | **chikahisoka6**: Haetae (FR) | **amvgg_tradin**: Fairy Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR) |
-| 11:45 | **Lovely191981**: Fairy Bat Dragon (FR), Blue Dog (FR) | **karasikshop_20028**: Kangaroo, Crocodile (R) |
-| 11:45 | **Benzdest1ny**: Ride-A-Pet Potion, Fly-A-Pet Potion ×2, Chameleon, King Bee | **mamiiangeeeee**: Copycat |
-| 11:45 | **Vika4204**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion, Rubber Ducky (M) | **thhtnnv**: Snowy Walrus (N), Frost Fury (R) |
-| 11:45 | **lol_662720**: Many Mackerel, Groundhog, Arctic Dusk Dragon, Latte Kitsune | **Littlelizzie2012**: Strawberry Hatchlings, Pink Heart Glasses, Pink Cat Ear Headphones |
-| 11:45 | **datdjmtadatem**: Mini Pig (R), Sugar Glider, Goth Shoes | **Chaz_Kia**: Alpaca, Goose (R) |
-| 11:45 | **astra_ww8**: Crow (FR) | **Ab0rx**: Fairy Bat Dragon (NFR), Arctic Reindeer (FR), Peppermint Penguin (R), Munchkin Cat, Wood Pigeon (R), Ride-A-Pet Potion |
-| 11:45 | **undetected_shade**: Hawk ×2 | **GYUGYUBINIM**: Ride-A-Pet Potion |
-| 11:45 | **777hihihihih777**: Strawberry Hatchlings | **wiirlutg**: Emu (M), Cerberus (FR), Glormy Dolphin (N), Lebkuchilla, Snow Owl (R), Reindeer Dragon ×12, Ghost (R) |
+| 11:55 | **itzme_Mochiforever**: Phoenix | **asgdhfefhfhru1**: Ride-A-Pet Potion |
+| 11:55 | **vampzhexrt**: Mongoose (MFR) | **lilia_bane**: Malaysian Tapir (MFR) |
+| 11:55 | **laura36p**: Munchkin Cat (R) | **Kmmi_fofinha201**: Happy Duckling (NR), Pig (R) |
+| 11:55 | **frozenVIK**: Gemstone Egg, Huntsman Robin | **Ducky_Pretty**: Retired Egg ×18 |
+| 11:55 | **Aprilshqwers2**: Ram (MFR) | **olibia72981**: Harp Seal (MFR) |
+| 11:55 | **caroesel**: Rainbow Maker | **Cinzsins**: Candy Hare (MFR), Flaming Fox (MFR) |
+| 11:55 | **Iatemygrandasdog1245**: Lebkuchilla | **90sdreamzxx**: Chef Gorilla |
+| 11:55 | **vanilleye3**: Chihuahua, Invisible Wings | **Ell1esxbackup**: Toasty Red Panda ×2 |
+| 11:55 | **al_isa122**: Unicorn Horn, Ice Cream Cone Hat, Happy Clam, Puffin, Propeller Hat | **Jellybeans_8789**: Peppermint Penguin (FR) |
+| 11:55 | **Miley_Hoops12**: Cabbit (FR), Goat (R) | **Trixcaughtlackin**: Goose (FR) |
+| 11:55 | **Dianatorgoo**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×9 | **ADOPTME_TRADER0510**: Turtle (FR) |
+| 11:55 | **m4j3st1c_z3r1**: Gemstone Egg | **Jo42w**: Fairytale Egg ×18 |
+| 11:55 | **hukiss_i**: Strawberry Hatchlings (R) | **lunicorncookies**: Gemstone Egg ×6, Pom Pom Lemming (M), Clockwork Mouse (MR), Pet Handler Pro Certificate, Golden Lettuce, Vol. 2 Pets Plus Sticker Pack, Classic Trade Stand, Paint Sealer ×3 |
+| 11:55 | **Reveknalt1**: Ancient Dragon ×18 | **yearnforme456**: Ride-A-Pet Potion |
+| 11:55 | **Irek3008**: Hot Doggo (FR), Sugar Glider (FR), Candicorn (FR), Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **ILoveCheeseYaey**: Cryptid (FR) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
