@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 05:41 UTC by the scrape workflow._
+_Updated 2026-12-21 05:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 05:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 64,363 | 2026-12-21T05:41 |
-| elve | 41 | 72,674 | 2026-12-21T05:40 |
+| amvgg | 41 | 64,550 | 2026-12-21T05:45 |
+| elve | 41 | 72,689 | 2026-12-21T05:45 |
 
-## AMVGG completed trades: 198,708 total
+## AMVGG completed trades: 198,711 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 1,099 |
+| 2026-12-21 | 1,102 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,6 +39,9 @@ _Updated 2026-12-21 05:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:45 | **12214wrf**: Ride-A-Pet Potion | **El_black2020**: Crystal Egg ×18 |
+| 05:45 | **12214wrf**: Vanilla Penguin | **Fidelia2131415**: Ride-A-Pet Potion |
+| 05:45 | **zpro_jumpeur**: Kiwi Kiwi ×18 | **DeniBosuer**: Unicorn (NFR) |
 | 05:41 | **pantalonefan**: Kitsune, Wyvern ×3, Kaijunior ×2 | **lordityy**: Ride-A-Pet Potion |
 | 05:41 | **qprylle**: Axolotl (FR), Billy Goat, Firefly, Golden Albatross (R), Ice Moth Dragon, Squid, Hawk, Golden King Penguin (R), Golden Griffin (R) | **xSxaz00**: Ride-A-Pet Potion ×5 |
 | 05:41 | **xy3taa0**: Snowy Cookie ×3, Snowy Walrus ×2, Snowy Bear ×6, Hydra | **Wockillzzz2**: Ride-A-Pet Potion |
@@ -51,9 +54,6 @@ _Updated 2026-12-21 05:41 UTC by the scrape workflow._
 | 05:41 | **Vanthoria**: Strawberry Hatchlings | **dagam78**: Arctic Fox |
 | 05:41 | **annikxas**: Strawberry Hatchlings ×4 | **dagam78**: Cow (FR) |
 | 05:41 | **asteryynn**: Kangaroo (FR) ×2 | **astra_ww8**: Cow (FR), Ride-A-Pet Potion ×3 |
-| 05:41 | **starlight_shimmers2**: Chihuahua (M) | **theonlybri_3**: Cow Calf (MFR) |
-| 05:41 | **LLLLLL1283**: Swan (MFR) | **Astro_Queen2749**: Siamese Cat (FR), Copycat |
-| 05:41 | **ImSorryDidIWin**: Ride-A-Pet Potion, Unicorn | **XzMonolds**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
