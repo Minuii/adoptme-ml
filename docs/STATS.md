@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 06:16 UTC by the scrape workflow._
+_Updated 2026-12-21 06:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 06:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 65,596 | 2026-12-21T06:15 |
-| elve | 41 | 74,005 | 2026-12-21T06:16 |
+| amvgg | 41 | 65,927 | 2026-12-21T06:26 |
+| elve | 41 | 74,529 | 2026-12-21T06:25 |
 
-## AMVGG completed trades: 198,783 total
+## AMVGG completed trades: 198,812 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 1,174 |
+| 2026-12-21 | 1,203 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 06:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:15 | **j_dy0810**: Sakura Spirit (MFR), Goose (FR), Cabbit (FR), Kangaroo (NFR), Turtle (FR), Arctic Fox (NFR), Pig | **AvaCometfish961**: Frost Dragon (FR) |
-| 06:11 | **ItsPyroAt55Too**: Cryptid (FR), Arctic Reindeer (FR) ×2, Turtle (NFR) ×2, Hedgehog (FR) ×2, Cow (FR), Silverback Gorilla | **D4ND3L10NS123**: Owl (NFR) |
-| 06:11 | **Starrygutz1**: Harp Seal (MFR), Unicorn Horn | **Koucho_Shinobu01**: Goose (FR) |
-| 06:11 | **1tz_Miki**: Goat (NFR), Canadian Goose (MFR) | **kaylamicmi**: Sugar Glider (FR) |
-| 06:11 | **Awawasjja**: Sugar Glider (R) | **amirixie**: Siamese Cat, Harp Seal (NR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 06:11 | **iamfoxy2008**: Tri-horned Treehopper | **K_KLOPQ**: Arctic Dusk Dragon, Lebkuchilla ×2 |
-| 06:11 | **gigicaina**: Snow Globe Box ×18 | **mira112709**: Ride-A-Pet Potion |
-| 06:11 | **Usudidksk**: Bready Necklace | **mika_cz234**: Rainbow Stroller |
-| 06:11 | **fyffddt5**: Winged Horse (FR), Mushroom Friend | **defffsah**: T-Rex (R) |
-| 06:11 | **RipTimesX**: Unicorn Horn | **J3LLY4H0LDer**: Frost Dragon Headband |
-| 06:11 | **JasperCJ161**: Ballet Swan (MFR), French Bulldog (MFR), Unicorn Horn, Yeti (MFR), Rain Cloud Hat, Toy Monkey (MFR) | **Meown_ii**: Royal Mistletroll (MFR), Jekyll Hydra (FR) |
-| 06:11 | **Fuzzybacon619**: Shark (R) | **poortorichad0ptme012**: Lunar Ox (N), Corgi (N), Ground Sloth (N), Caramelgeist (N) |
-| 06:11 | **inquistorkitty26**: Therapy Dog (N) | **altaccount02037**: Ride-A-Pet Potion |
-| 06:11 | **teryyyrttgfy**: Fly-A-Pet Potion | **just_atrollhere**: Pet Handler Pro Certificate |
-| 06:11 | **Hungry_Sleppy**: Crimson Heatwave Mega Neon Paint, Paint Sealer | **PRIDENPRAISE**: Halloween Slime Mega Neon Paint, Blue Boohoo Mega Neon Paint, Creator Rattle (NewFissy) |
+| 06:21 | **fantaiieesq**: Clownfish (N) | **bffmade**: Lebkuchilla |
+| 06:21 | **fatnekoi**: Snowy Fox ×18 | **ReoPoji**: Ride-A-Pet Potion ×6 |
+| 06:21 | **Moonylighties123**: Peppermint Penguin (MFR), Goose (MFR), Copycat (N) | **kaylamicmi**: Shadow Dragon (FR), Arctic Fox (MFR), Harp Seal (MFR), Cow |
+| 06:21 | **lambpris**: Crow (NFR), Parrot (FR), Cow (MFR), Honey Badger (MFR), Amami Rabbit (MFR), Ice Cream Cone Hat | **Cuteekaitlyn**: Cryptid (MFR) |
+| 06:21 | **chaluvxely**: Tiny Wings | **hojijiji7007**: Purple Butterfly, Lamb, German Shepherd, S'mores Raccoon ×2, Zombie Wolf, Tuxedo Cat, Water Rabbit, Count Slothula, Black Macaque, Musk Ox |
+| 06:21 | **xyzlunar2**: Giant Panda (FR), Jester Dragon (MFR) ×2, Ballet Swan (N), Fallow Deer (R) | **Miusa64**: Frost Dragon (FR) |
+| 06:21 | **teryyyrttgfy**: Ice Cream Cone Hat, Unicorn Backpack | **simplyr0saa**: Tiny Wings |
+| 06:21 | **FortnitePro360God**: Mini Pig (R) | **gulbertt**: Siamese Cat (R), Gecko (MR), Munchkin Cat (FR), Matcha Cat, Cerberus |
+| 06:21 | **admtradeonly**: Ride-A-Pet Potion | **yummymaks12**: Snow Globe Box ×18 |
+| 06:21 | **02_iiiSofi**: Ride-A-Pet Potion ×2, Water Rabbit | **poplif15**: Cheetah |
+| 06:21 | **mananinal**: Munchkin Cat (NR) | **pankrasiia**: Munchkin Cat ×2, Ride-A-Pet Potion ×8, Fly-A-Pet Potion |
+| 06:21 | **MommyMoofer**: Retired Egg ×5 | **pankrasiia**: Paint Sealer ×2 |
+| 06:21 | **mdmdnkevsjsvaj**: Candicorn | **exorriys**: Rain Cloud Hat, Therapy Dog (N), Crystal Egg ×3 |
+| 06:21 | **CorgisAre_Adorable**: Lion Cub (MFR), Cotton Candy Hat | **mhmmbrooke**: Bush Elephant (NFR), Lion Cub (NFR), Mermicorn, Groundhog, Ride-A-Pet Potion |
+| 06:21 | **Avoah_crystal**: Tiny Wings, Lebkuchilla, Munchkin Cat (R), Ride-A-Pet Potion ×2 | **Awawasjja**: Siamese Cat |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
