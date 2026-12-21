@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 13:41 UTC by the scrape workflow._
+_Updated 2026-12-21 13:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 13:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 80,408 | 2026-12-21T13:41 |
-| elve | 41 | 90,600 | 2026-12-21T13:40 |
+| amvgg | 41 | 80,587 | 2026-12-21T13:46 |
+| elve | 41 | 90,622 | 2026-12-21T13:46 |
 
-## AMVGG completed trades: 200,044 total
+## AMVGG completed trades: 200,080 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 2,435 |
+| 2026-12-21 | 2,471 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 13:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:36 | **rwtncrpzs**: Chef Gorilla (MFR) | **xms_rayax**: Corn Doggo (MFR) |
-| 13:36 | **zerotogoodpetsadm**: Ballet Swan (R) | **AHTOH67228**: Ride-A-Pet Potion ×3 |
-| 13:36 | **s1ipknotlov3r**: Pupcicle, Snowball Pug (R), Cozy Mistletroll | **waruKosh**: Ride-A-Pet Potion |
-| 13:36 | **trede_o**: Candicorn ×2, Jester Dragon, Rose Dragon (R) | **Mariacooltime**: Cabbit (FR) |
-| 13:36 | **XxkfirxbushxX**: Hedgehog (FR), Hedgehog, Arctic Reindeer (NFR), Chocolate Dutch Guinea Pig (MR) | **ElFanan_Asser**: Frost Dragon (FR) |
-| 13:36 | **DalePearson8409**: Goose (NFR), Cow (R), Candicorn (FR), Candicorn (R), Crocodile (R), Munchkin Cat (R), Arctic Fox (R), Brown Bear (NFR), Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×4, Pet Handler Pro Certificate ×2, Peppermint Penguin (R) | **ElFanan_Asser**: Frost Dragon (FR) |
-| 13:36 | **Elite_Sana**: Dragon (R), Crystal Egg ×16 | **Yumi_Rose8**: Ride-A-Pet Potion |
-| 13:36 | **Gnome_Ana**: Chihuahua (M), Ride-A-Pet Potion | **24hour_Turtle**: Gemstone Egg ×12 |
-| 13:36 | **vivvlly**: African Wild Dog (NFR), Balloon Unicorn (FR), African Wild Dog (R), Rainbow Maker | **LizzieSpareAccount**: Bat Dragon (FR) |
-| 13:36 | **santii_css**: Jester Dragon (MFR), Great Pyrenees (MFR) | **iix_Y4ki**: Owlbear (MFR) |
-| 13:36 | **Toca_Stars123**: Ride-A-Pet Potion ×2 | **God_123415241**: Lebkuchilla ×2 |
-| 13:36 | **notBlack_Noobnot**: Dalmatian (FR), Cow (FR) | **KATISTRAWBZ**: Arctic Reindeer (NFR) |
-| 13:36 | **Naja_0055**: Goat (FR), Polar Bear (FR) | **ygjyf_1235**: Pig (FR) |
-| 13:36 | **ALTAMERANO10**: Snowy Fox ×18 | **poly0950**: Tilcayo |
-| 13:36 | **Rena06012**: Hot Doggo, Ride-A-Pet Potion | **stqrslo**: Shark Puppy (NFR) |
+| 13:46 | **yuumiuro**: Axolotl (FR) | **Yumi_Rose8**: Ride-A-Pet Potion ×2 |
+| 13:46 | **lunacakes_9911**: Reindeer Dragon ×10 | **bestiedreampet**: Ride-A-Pet Potion |
+| 13:46 | **Lisanka_pon**: Jekyll Hydra | **Toyatodoroki056**: Fairy Bat Dragon (FR) |
+| 13:46 | **KinaToons**: Harp Seal (MFR), Rain Cloud Hat | **dlhx_x**: Wood Pigeon (MFR) |
+| 13:46 | **rageuseTwT**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5 | **00099hh1**: Tiny Wings |
+| 13:46 | **Mnenormalno_0**: Cow (FR), Turtle (FR), Kangaroo (FR), Kangaroo (R), Lion (FR), Tiny Wings, Pig (FR), Border Collie (FR), Fly-A-Pet Potion | **00099hh1**: Crow (FR) |
+| 13:46 | **1tz_Miki**: Cabbit (NFR), Weevil (M), Bakeneko (MFR) | **lqvane**: Velocirooster (MFR), 2022 Birthday Cupcake Shoes, Dango Penguins, Fly-A-Pet Potion, Cow (FR), Toaster Hat |
+| 13:46 | **palimben203**: Strawberry Tortle, Munchkin Cat, Pig (R), Ride-A-Pet Potion | **trade_toshadow02**: Cow (FR) |
+| 13:46 | **Ddwkfmr**: Alpaca, Kangaroo (R), Elephant (R), Ride-A-Pet Potion | **bell_flowers**: Cow (NFR) |
+| 13:46 | **mushromsubstrate**: Strawberry Hatchlings | **valentina_nic90**: Jester Dragon (FR), Lebkuchilla ×3 |
+| 13:46 | **Kachitojero**: Bush Elephant (MFR) | **mikepower240508**: Hare (MFR), Alley Cat (MFR), Happy Clam (MFR), Great Pyrenees (MR) |
+| 13:46 | **lunicorncookies**: Paint Sealer ×18 | **AyoS3B**: Ride-A-Pet Potion |
+| 13:46 | **awhmace**: Lebkuchilla ×4, Space Whale (R) | **SHAIRA_QUIZY**: Lebkuchilla (N) |
+| 13:46 | **dashadkm**: Kangaroo (FR), Elf Hat, Spring Bunny Hood, Aussie Egg | **FiresMiress**: Mermicorn (FR) |
+| 13:46 | **ajdij39wq8d**: Cabbit (FR), Kangaroo (FR) | **Hello_Kitty20932**: Dalmatian (FR), Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
