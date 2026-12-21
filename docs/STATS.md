@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 00:16 UTC by the scrape workflow._
+_Updated 2026-12-21 00:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 00:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 53,225 | 2026-12-21T00:15 |
-| elve | 41 | 59,006 | 2026-12-21T00:16 |
+| amvgg | 41 | 53,601 | 2026-12-21T00:25 |
+| elve | 41 | 59,527 | 2026-12-21T00:25 |
 
-## AMVGG completed trades: 197,686 total
+## AMVGG completed trades: 197,727 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 77 |
+| 2026-12-21 | 118 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 00:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:15 | **the3reveng**: Ride-A-Pet Potion, Kirin (N) | **charmainejane_10**: Wyvern (FR) |
-| 00:15 | **cupcake95312alt**: Ride-A-Pet Potion | **Calliahgwena**: Crystal Egg ×18 |
-| 00:15 | **Steffi_lxy**: Cow, Dango Penguins, Ride-A-Pet Potion, Pain au Chat (N), Indian Flying Fox (N) | **Mlekh1**: Flaming Fox (MFR) |
-| 00:15 | **camantcas**: Ride-A-Pet Potion | **AGYR4IK0**: Mexican Wolf (M) |
-| 00:15 | **Luvkissez**: Alley Cat (MR) | **Lily_famille06**: Christmas Pudding Pup (MFR) |
-| 00:15 | **XxBluey_PlayzX**: Balloon Unicorn (FR), Gecko (MFR), Happy Duckling (MFR), Spring Bunny Hood | **zarmeowz**: Parrot (FR) |
-| 00:15 | **applejuicefaan**: Cupid Dragon (NFR), Eggnog Dog (MFR), Tilcayo (FR) | **cannotaffordme**: Cabbit |
-| 00:15 | **EmiXMisty**: Owl (NFR) | **AltRoblopjd**: Frost Dragon (FR), Owl (FR) |
-| 00:15 | **therousequeen132**: Pet Handler Pro Certificate ×2 | **iamnoonetobehere**: Jester Dragon |
-| 00:15 | **qvsxia**: Owlbear (NFR), Amami Rabbit (M), Moon Rabbit (M), Ride-A-Pet Potion | **seejapan**: Alpaca (FR) |
-| 00:15 | **RandomPersonx626x**: Ride-A-Pet Potion | **ROSIE_AREDEADLY123**: Snowshoe Hare (N) ×2 |
-| 00:15 | **nnoixz**: Hooray ×5 | **twopilled**: Ride-A-Pet Potion |
-| 00:15 | **xSaD_Zzx**: Easter Eggy Box ×3, Kaijunior Box | **wowohaha17**: Fly-A-Pet Potion |
-| 00:15 | **8qgdiw9**: Solaris | **Kitty_1b**: Golden Lettuce |
-| 00:15 | **Amvgglushlife**: Mini Pig (NFR) ×2, Rainbow Maker, Mermicorn (FR), Latte Kitsune (M) | **be4chylala**: Mini Pig (MFR) |
+| 00:26 | **Santicosta4**: Strawberry Shortcake Bat Dragon (MFR) | **z1_u1**: Copycat (MFR) ×3, Copycat ×11 |
+| 00:26 | **ACNHgacha9382**: Aurora Fox (R) | **psycqrrl**: Cake Friend (N), Corn Doggo |
+| 00:26 | **P0PST4Rzzz1**: Haetyphoon | **RainbowRogerCookieFn**: Ride-A-Pet Potion ×2 |
+| 00:26 | **hiiiloveuallsomuhv**: Munchkin Cat (FR), Copycat (R), Spring Bunny Hood | **catcravingz**: Copycat (NFR) |
+| 00:26 | **hy_le0**: Pet Handler Pro Certificate, Royal Crown Carriage, Royal Egg ×10 | **lalizaxw**: Millionaire Mansion |
+| 00:26 | **draike_tzu8262**: Snowy Bear ×2 | **skymartinsky**: Retired Egg ×16 |
+| 00:26 | **l3in_d**: Snowy Fox ×3 | **taijhabaijha90**: Fly-A-Pet Potion |
+| 00:26 | **Ranitaisback**: Border Collie (R) | **Lacey_looloo124**: Christmas Pudding Pup (NFR) |
+| 00:26 | **JaiStoleMyTacos**: Alpaca (R) | **defaultplayer12450**: Peppermint Penguin (FR), Owlbear, Pancake Stack |
+| 00:26 | **CbonLesPates1**: Fly-A-Pet Potion ×3 | **LAROBIKYT**: Sheeeeep |
+| 00:26 | **Z4Z4LORD**: Strawberry Hatchlings (F), Clownfish | **Orchid62311**: Toaster Hat |
+| 00:26 | **1Biahsz_altx**: Ride-A-Pet Potion | **just_atrollhere**: Angus Cow (M) |
+| 00:26 | **Boiledfoott**: Fairytale Egg ×12 | **viktoriapotrivay**: Golden Griffin |
+| 00:26 | **elicoow**: Super Saru (MR) | **daanz2**: Super Saru (M) |
+| 00:26 | **ser3phic**: Candicorn (MFR), Fairy Bat Dragon (NFR), Harp Seal (MFR), Turtle (NFR), Tortuga de la Isla (NFR), Drake (MFR), Glacier Kitsune (NFR), Sushi Penguin (NFR), Christmas Pudding Pup (NFR), Turtle Doves (MFR), Pupcicle (NFR), Strawberry Hatchlings (FR), Moon Rabbit (MFR), Christmas Spirit (MFR), Reindeer Dragon (MFR), Irish Elk (NFR), Gingerbread Reindeer (NFR), Candy Hare (FR) | **LovelinessFluffiness**: Peppermint Penguin (MFR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
