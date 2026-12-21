@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 09:01 UTC by the scrape workflow._
+_Updated 2026-12-21 09:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 09:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 71,057 | 2026-12-21T09:01 |
-| elve | 41 | 80,042 | 2026-12-21T09:01 |
+| amvgg | 41 | 71,369 | 2026-12-21T09:11 |
+| elve | 41 | 80,486 | 2026-12-21T09:10 |
 
-## AMVGG completed trades: 199,202 total
+## AMVGG completed trades: 199,239 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 1,593 |
+| 2026-12-21 | 1,630 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 09:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:01 | **lukita1077**: Snowy Cookie, Snowy Bear ×4 | **Aida_fan3**: Chihuahua |
-| 09:01 | **NiniFomiku**: Snowy Fox | **igiboygamer0611**: Snowy Cookie ×4 |
-| 09:01 | **Elmasinsano_392**: Black Panther, Flower Power Duckling | **zfjsfitst55**: Fly-A-Pet Potion |
-| 09:01 | **Elmasinsano_392**: Lynx (R), Sunrise Duckling, Peachick | **zfjsfitst55**: Fly-A-Pet Potion |
-| 09:01 | **serafima271120**: Cabbit (FR) | **Chancey_Kawaii**: Cabbit, Fly-A-Pet Potion |
-| 09:01 | **TrvstedEmX**: Chihuahua ×10 | **luna_amalthea**: Fly-A-Pet Potion |
-| 09:01 | **mila_milk1710**: Rain Hat | **reewhen**: Pet Egg ×18 |
-| 09:01 | **queenmaya773**: Fairy Bat Dragon (R), Turtle (FR), Stray Cat Dragon (N) | **the_cure0522**: Mini Pig (FR) |
-| 09:01 | **euphvriaz**: Goat (R), Clockwork Mouse (M) | **itsme_zanana**: Seagull (MFR) |
-| 09:01 | **YannaPetHolder**: Snowy Cookie ×9 | **IDK888240**: Ride-A-Pet Potion |
-| 09:01 | **FortnitePro360God**: Santa Hat, S'mores Raccoon (NR), Bunny Swirl (NR) | **Dash_2023crashh**: Grim Dragon (FR) |
-| 09:01 | **pavonaco**: Parrot (R), Turtle (FR) ×2, Aussie Egg, Fly-A-Pet Potion ×2 | **KiaXias**: Safari Egg |
-| 09:01 | **bubbleaxolot**: Owl (FR) | **bellaplaysadoptme_ew**: Elephant, Candicorn, Candyfloss Chick (R), Kangaroo (R), Kangaroo, Crocodile (R), Siamese Cat (R), Cow (FR) ×2, Elephant (FR) |
-| 08:56 | **Computerdude127**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **BOLK_998**: Munchkin Cat (R) |
-| 08:56 | **angACM_M0**: Candicorn, Dragonfruit Fox, Angus Calf, Red Dutch Guinea Pig, Chocolate Dutch Guinea Pig (NR), Winged Tiger (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **nvmh4llow**: Goose |
+| 09:11 | **anjelitodelcielopet**: Panda Pal | **L0NELYCHRISY**: Pet Handler Pro Certificate |
+| 09:11 | **olesiaxxx1**: Waffle Wyrm (MR), Albino Monkey (FR), Nessie (R), Dolphin (NR), Shark (R), Dragonfruit Fox (R), Dragonfly (N), Reindeer Dragon, Toucan (F), Cuddly Candle (FR) | **08catman07**: Turtle (FR) |
+| 09:11 | **zephy664**: Moon Rabbit (MFR) | **ivybrown_idk**: Tuxedo Cat (MFR) |
+| 09:11 | **bunniscope**: Vanilla Penguin (MFR) | **itsyourbestiekato**: Unicorn Horn, Gingerbread Friend (M) |
+| 09:11 | **123Itz_Charlotte**: Ride-A-Pet Potion | **Aodpwsnwo**: Dango Penguins |
+| 09:11 | **nawbex**: Dango Penguins (MR), Shiba Inu (MFR), Clockwork Mouse (M), Ride-A-Pet Potion | **youarereallyobese**: Turtle (R) |
+| 09:11 | **ItsmeOhChanwoo**: Fly-A-Pet Potion | **iiiPinkyBlossomx**: Reindeer Dragon (N) ×3 |
+| 09:11 | **en_oooooo0**: Ride-A-Pet Potion ×3 | **vladmir175**: Black Widow (N) |
+| 09:11 | **Nastia_14729**: Polar Bear (FR) | **avryeu**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 09:11 | **wsezntryw**: Gingerbread Friend (M) | **DalePearson8409**: Fly-A-Pet Potion |
+| 09:11 | **Xsoul_spritXLOL**: Cabbit (R), Spring Bunny Hood | **ru_theresa**: Goose |
+| 09:11 | **JAYKEYUU**: Border Collie (R), Moonbeam Peacock (FR) | **KinaToons**: Candyfloss Chick (FR), Ride-A-Pet Potion ×2 |
+| 09:11 | **Queen0066771**: Chihuahua ×2, Hippo, Koala, Halloween Evil Dachshund | **themudwizard**: Ride-A-Pet Potion |
+| 09:11 | **RobloxIsLif3z**: Peahen, Wyvern (R) | **themudwizard**: Ride-A-Pet Potion |
+| 09:11 | **Deamh_1**: Cute-A-Cabra (M) | **Alaa123918**: Bready Necklace ×2, Butter Knife, White Chef Hat |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
