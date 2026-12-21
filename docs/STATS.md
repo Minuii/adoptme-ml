@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 01:26 UTC by the scrape workflow._
+_Updated 2026-12-21 01:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 01:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 55,859 | 2026-12-21T01:26 |
-| elve | 41 | 62,093 | 2026-12-21T01:25 |
+| amvgg | 41 | 56,029 | 2026-12-21T01:30 |
+| elve | 41 | 62,147 | 2026-12-21T01:31 |
 
-## AMVGG completed trades: 197,898 total
+## AMVGG completed trades: 197,931 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 289 |
+| 2026-12-21 | 322 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 01:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:21 | **cnn1b1lsm**: Grim Dragon (R) | **qwelxzz**: Munchkin Cat, Ride-A-Pet Potion |
-| 01:21 | **carolzinhac2009**: Crocodile (R) | **anote36**: Ride-A-Pet Potion ×13 |
-| 01:21 | **cobwains**: Goose (R) ×2, Alpaca (R), Siamese Cat (FR), Fly-A-Pet Potion | **bakedpotatochiips**: Giant Panda (FR), Gecko (MFR) |
-| 01:21 | **Demon_alternacc**: Zombie Wolf (MFR), Chicken (MR), Drake (NR) | **Whitecandy001**: Arctic Reindeer (FR) |
-| 01:21 | **Tastycrousty9161**: Hot Doggo (MFR), Pelican (MFR), Shark Puppy (MFR) ×2, Jellyfish (MFR), Border Collie (MFR), Caelum Cervi (MFR), Frost Unicorn (MFR), Christmas Pudding Pup (MFR) ×7, Rainbow Maker, Unicorn Horn | **kaylamicmi**: Orchid Butterfly (MFR) ×2 |
-| 01:21 | **L4nsd**: Toaster Hat | **tw1nklepompom**: Mecha Meow (MFR) |
-| 01:21 | **1qwerty6709**: Cabbit (MFR) | **omeIody**: Sugar Glider (MFR), 2022 Birthday Cake, Toaster Hat |
-| 01:21 | **jurenemarj**: Reindeer Dragon ×18 | **xXSmol_Dino**: Pet Handler Pro Certificate |
-| 01:21 | **viktoriapotrivay**: Milk Choccybunny ×9 | **yxxrzzcoow**: Retired Egg ×9 |
-| 01:21 | **Boo_kittykitty**: Maneki-Neko, Peacock, Sushi Penguin, Baku, Blue Betta Fish | **tyjei736**: Fly-A-Pet Potion ×2 |
-| 01:16 | **TwistedK1tty**: Crocodile (R), Pig (NFR), Arctic Fox | **DuckyFanForever1**: Mermicorn, Toaster Hat, Goat (R) |
-| 01:16 | **GameTheoryGirl**: Owl (FR), Dalmatian (FR), Arctic Reindeer (FR), Chocolate Chip Bat Dragon (FR), Arctic Dusk Dragon (FR), Alley Cat (R) | **dar7401611**: Chocolate Chip Bat Dragon (MFR) |
-| 01:16 | **1sabxllaa**: Goose (R), Lebkuchilla (M), Owlbear (N), Strawberry Hatchlings, Unicorn (N), Ezo Flying Squirrel (M), Ride-A-Pet Potion | **Inclemnc**: Strawberry Shortcake Bat Dragon (NFR) |
-| 01:16 | **viongsu**: Amethyst Penguin (R), Cryptid (FR), Goose (NFR) | **buythatsmile**: Frost Dragon (FR) |
-| 01:16 | **Minjowong**: Strawberry Hatchlings, Fly-A-Pet Potion ×9 | **Yakubiso**: Turtle (FR) |
+| 01:30 | **LlLITHH_00**: Pet Handler Pro Certificate | **bielzx_xs**: Dragonfruit Fox |
+| 01:30 | **P0PST4Rzzz1**: Unicorn Horn | **queensisters4l**: Werewolf (R), Tortoiseshell Guinea Pig, White Chef Hat, Ride-A-Pet Potion |
+| 01:30 | **Astr0_ooo**: Goose (FR), Goose, Cabbit, Jekyll Hydra (R) | **pillyboiintown**: Giant Panda (FR) |
+| 01:30 | **adrianffx88**: Rhino | **rawanstarli2**: Dragonfruit Fox |
+| 01:30 | **EmiXMisty**: Arctic Reindeer (FR), Mini Pig (R), Goose (R), Cow (FR), Crocodile, Pig (FR) | **izzztya**: Owl (FR) |
+| 01:30 | **sugardollzs**: Evil Unicorn (FR), Goose (NFR) | **izzztya**: Owl (FR) |
+| 01:30 | **MateoMario56**: Purrowl | **Aipo26**: Reindeer Dragon |
+| 01:30 | **0arigamer**: Cow (FR), Fly-A-Pet Potion, Sugar Glider (R) | **nunnulee_012310**: Hedgehog (FR) |
+| 01:30 | **jabonzote_001**: Peppermint Penguin (R) | **abzordex**: Jellyfish (NR) |
+| 01:30 | **pipa_111112**: Christmas Pudding Pup (FR) | **uwvyuu**: Ice Cream Hermit Crab, Lamb (R), Ride-A-Pet Potion |
+| 01:30 | **TieWearer34**: Bobageist (N) | **rawanstarli2**: Retired Egg ×17 |
+| 01:30 | **Amiti63920**: Snowy Cookie ×14 | **rayofsunsean**: Ride-A-Pet Potion ×2 |
+| 01:30 | **luvsinzx**: Ezo Flying Squirrel (M), Ezo Flying Squirrel ×4, Ride-A-Pet Potion | **updatedjdgw**: Jester Dragon |
+| 01:30 | **Xyzxelle**: Spring Bunny Hood, Elf Hat | **1m_0LD8**: Ice Cream Cone Hat |
+| 01:30 | **PixiePawsTrade**: Snowy Fox ×10 | **Rugge_samu**: Lebkuchilla (N) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
