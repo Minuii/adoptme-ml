@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 05:56 UTC by the scrape workflow._
+_Updated 2026-12-21 06:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 05:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 64,907 | 2026-12-21T05:55 |
-| elve | 41 | 73,322 | 2026-12-21T05:55 |
+| amvgg | 41 | 65,074 | 2026-12-21T06:00 |
+| elve | 41 | 73,374 | 2026-12-21T06:01 |
 
-## AMVGG completed trades: 198,748 total
+## AMVGG completed trades: 198,758 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 1,139 |
+| 2026-12-21 | 1,149 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 05:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:00 | **poortorichad0ptme012**: Moon Rabbit | **liavril**: Flower Power Duckling, Scarlet Butterfly |
+| 06:00 | **Ira_20086**: Fly-A-Pet Potion | **Awawasjja**: Lebkuchilla ×2 |
+| 06:00 | **the_cure0522**: Dalmatian (FR), Glacier Kitsune (NFR) | **Urrfavvbbrunettee**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings (NR) |
+| 06:00 | **MaxxieThePuppy**: Siamese Cat (R), Mirai Moth (N) | **Katkittymeowz**: Goat (NR) |
+| 06:00 | **Alyzam1603**: Mini Pig (R), Ride-A-Pet Potion, Glamicorn Purse Pet, Llamalush Purse Pet | **amvgg_tradin**: Mini Pig (FR) |
+| 06:00 | **shy0_X**: Border Collie, Cow (FR), Christmas Pudding Pup | **calio_nwn**: Christmas Pudding Pup (MFR) |
+| 06:00 | **Shadx_1553**: Alpaca (R) ×3, Alpaca ×3, Cow (R) | **mariawoiksi**: Frost Dragon (FR) |
+| 06:00 | **xxzsushiwalruszxx**: Alpaca (FR), Lamb | **Mrs_tomat1**: Strawberry Hatchlings (R), Strawberry Hatchlings ×4 |
+| 06:00 | **Ingamay**: Glacier Moth (MFR), Lamb (MFR), Wooly Rhino (MFR), Pretty Pony (MFR) ×2, Strawberry Penguin (MFR), Red Squirrel (MFR), Bunny Swirl (MFR), Snow Monkey (N), Berry Cool Cube (MFR), Winter Fawn (MFR), Winter Doe (M) | **kaylamicmi**: Goose (MFR) |
+| 06:00 | **trecnor**: Munchkin Cat (N), Border Collie (R), Munchkin Cat, Arctic Fox (R), Fly-A-Pet Potion | **8272AXEL**: Farm Egg |
 | 05:50 | **Mia_gianna5**: Kangaroo (FR), Candicorn, Owlbear (R) | **avervuu**: Cabbit (FR) |
 | 05:50 | **XxDraco_GamerboyxX21**: Rabbit (MR) | **lkmkhhj**: Snowshoe Hare (N), Bloodhound (N) |
 | 05:50 | **Madison_b33rrr**: Leopard Cat (NR), Sea Skeleton Panda (M), Tuxedo Cat | **Name_robloxx02**: Tanuki (M) |
 | 05:50 | **eggnoobppp**: Ghost (M), Poodle (MR), Tan Chow-Chow (N), Back Taco, Fly-A-Pet Potion | **hecnoob1234**: Rose Dragon (R) |
 | 05:50 | **943049209d**: Fly-A-Pet Potion | **eggnoobppp**: Black Rhino (M), Frankenfeline (M), Cocoadile (M) |
-| 05:50 | **wuwsweet**: Frankenfeline (M) | **eggnoobppp**: Ride-A-Pet Potion |
-| 05:50 | **isabella68078**: Copycat (FR), Fly-A-Pet Potion | **l23Yliashka25l**: Strawberry Hatchlings (R) |
-| 05:50 | **RobloxIsLif3z**: Arctic Hare (N), Black Moon Bear (N), Tree Sasquatch (N), Black Tiger (N) | **pinkytedslovie**: Ride-A-Pet Potion |
-| 05:50 | **Some_possessedperson**: Retired Egg ×3 | **soisomin**: Mole |
-| 05:50 | **MikkieGreen**: Count Slothula | **neonbat0_0**: Toasty Red Panda |
-| 05:50 | **1Thebigbossboy**: Goose | **Lolzz_194**: Chocolate Chip Bat Dragon (FR), Sheeeeep (FR), Ice Cream Hermit Crab, Reindeer Dragon (NR), Gingerbread Friend |
-| 05:50 | **shesheshy**: Strawberry Hatchlings (N) | **megaicyporcupine**: Strawberry Hatchlings (NR) |
-| 05:50 | **Luna_SanUwuUvu**: Arctic Fox (NFR), Flamingo (FR), Cerberus (FR), Ride-A-Pet Potion | **Bunnyrainbowflowers1**: Goose (FR) |
-| 05:50 | **7hualian**: Dragonfruit Fox | **Alissa_lovely90**: Lebkuchilla |
-| 05:50 | **Lqvari**: Siamese Cat (MFR), Lion Cub (MFR), Sheeeeep (MFR), Chocolate Dutch Guinea Pig (M), S'mores Raccoon (MFR), Bunny Swirl (MR), Ice Cream Cone Hat, Unicorn Horn, Slime (N) | **Auaulikestarx**: Frost Dragon (NFR) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
