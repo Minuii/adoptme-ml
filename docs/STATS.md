@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 23:01 UTC by the scrape workflow._
+_Updated 2026-12-21 23:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 23:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 100,667 | 2026-12-21T23:01 |
-| elve | 41 | 113,597 | 2026-12-21T23:01 |
+| amvgg | 41 | 101,015 | 2026-12-21T23:11 |
+| elve | 41 | 114,191 | 2026-12-21T23:10 |
 
-## AMVGG completed trades: 202,786 total
+## AMVGG completed trades: 202,808 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 5,177 |
+| 2026-12-21 | 5,199 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 23:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:55 | **stabedvhrttttt**: Ride-A-Pet Potion, Fly-A-Pet Potion, Chocolate Dutch Guinea Pig (NR) ×2, Chocolate Dutch Guinea Pig (N) ×2, Alley Cat (R) | **Zoalisx**: Strawberry Hatchlings (N) |
-| 22:55 | **MK_gorlovoi42rub**: Happy Clam (MFR), Cow (FR) | **bypalmas**: Turtle (NFR) ×2 |
-| 22:55 | **oolokichdhl**: Triple Stroller ×5 | **Christmas67026**: Ride-A-Pet Potion |
-| 22:55 | **desirevic**: Crystal Egg ×12 | **Layzee90**: Lebkuchilla |
-| 22:55 | **SimplySushi4U**: Paint Sealer ×18 | **xxcloudyxx_skysxx**: Ride-A-Pet Potion |
-| 22:55 | **Adoptme_lover4781**: Giant Panda (FR), Leopard Shark (MFR) | **MlNSKOSNAIL**: Goose (NFR), Naughty Mistletroll (MFR), Lava Wolf (MFR) |
-| 22:55 | **Sonic4567902**: Orchid Butterfly (FR) | **pablopro072006**: Hedgehog (FR) |
-| 22:55 | **XoKI11401_oX**: Pet Handler Pro Certificate, Fly-A-Pet Potion | **the6thbaby**: Dragonfruit Fox, Jeff's Nametag, Reindeer Dragon ×3, Bewitched Hat, Crystal Egg ×4 |
-| 22:55 | **pinkblossom215**: Ride-A-Pet Potion | **L1ndoB1ndo**: Oryx (N) |
-| 22:55 | **ali_xxxxxx0**: Tio De Nadal | **pinkysworn**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 |
-| 22:55 | **Petsimx991100**: Blue Whale | **Vetersfan**: Monkey |
-| 22:55 | **igottogoaway**: Peppermint Penguin (FR), Werewolf (FR), Tilcayo (FR), Velociraptor (M) | **Cutechances**: Dalmatian (FR) |
-| 22:55 | **yu_kitu**: Strawberry Hatchlings, Pig (R), Fly-A-Pet Potion | **Demon_alternacc**: Nessie (NFR) |
-| 22:55 | **frs201109**: Unicorn (NFR), Black Tiger (N), Aztec Egg ×2, Caramelgeist, Kakapo (N), Chocolate Labrador (N) | **Indivxillie**: Dango Penguins (N) |
-| 22:55 | **Asaria8970**: Rubber Ducky (M) ×8 | **sian3110**: Ride-A-Pet Potion ×2 |
+| 23:06 | **Mehroo_123**: Sasquatch (F) | **ttsambabs01**: Fairytale Egg ×18 |
+| 23:06 | **angelicdreamyv**: Groundhog | **admegghatcher8**: Ride-A-Pet Potion ×4 |
+| 23:06 | **Adam_lazrak**: Snowball Pet, Royal Palace Spaniel | **milenagoy5**: Ride-A-Pet Potion |
+| 23:06 | **puravida456789**: Hedgehog (FR), Cow (FR) ×2, Candicorn (FR) | **Diec19Nuevec**: Parrot (FR) |
+| 23:06 | **FACTYOU_55**: Snowy Fox ×3 | **shop_accaunt**: Ride-A-Pet Potion |
+| 23:06 | **ingravved**: Ride-A-Pet Potion | **CHECKMYBIOOO1**: Snowy Walrus (N) ×2 |
+| 23:06 | **columbariums**: Ride-A-Pet Potion, Pro Ghost Blaster ×4 | **Jebollevader1216**: Expandable Luxury Mansion |
+| 23:06 | **itsGabriel_lucky682**: Reindeer Dragon ×18 | **XxMaxyymaxX**: Fly-A-Pet Potion |
+| 23:06 | **Jebollevader1216**: Bready Necklace | **melik3sanim3**: Cherub Chipmunk (M) |
+| 23:06 | **juny0ungroblox**: Clockwork Mouse (M) | **leexi1to**: Ride-A-Pet Potion |
+| 23:06 | **roblox_user_8676283275**: Glacier Moth (MFR) | **cutezxnat**: Diamond Hamster (MFR), Tree Kangaroo (MFR) |
+| 23:06 | **a07lwl**: Pupcicle ×3, Endangered Egg | **felonypaws**: Ride-A-Pet Potion |
+| 23:06 | **Klaysi_flayra**: Blossom Snake, Nebula Snake, Prism Snake, Sea Angel, Gingerbread Mouse, Australian Kelpie, Bloodhound, Ibex, Zombie Chick | **RobloxMea2009**: Ride-A-Pet Potion |
+| 23:06 | **forevrlostintime**: Skelicorn (N), Fly-A-Pet Potion, Alley Cat (R) | **justmylife04**: Mermaid Mansion |
+| 23:06 | **Amiti63920**: Snowy Cookie ×8 | **RobloxMea2009**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
