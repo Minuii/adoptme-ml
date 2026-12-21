@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 10:11 UTC by the scrape workflow._
+_Updated 2026-12-21 10:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 10:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 73,444 | 2026-12-21T10:11 |
-| elve | 41 | 82,543 | 2026-12-21T10:10 |
+| amvgg | 41 | 73,627 | 2026-12-21T10:15 |
+| elve | 41 | 82,599 | 2026-12-21T10:16 |
 
-## AMVGG completed trades: 199,375 total
+## AMVGG completed trades: 199,393 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 1,766 |
+| 2026-12-21 | 1,784 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 10:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:06 | **ccdbgt1**: Ride-A-Pet Potion | **iwanttogetcrow**: Sushi Penguin |
-| 10:06 | **iamnoonetobehere**: Leopard Cat (M), Pet Handler Pro Certificate ×2 | **SuperIndo_123**: Arctic Fox (R) |
-| 10:06 | **CadenChallenges**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×2 | **Demic126**: Kangaroo (FR) |
-| 10:06 | **Frop_drop56**: Arctic Fox (FR) | **Leah_Playz150819**: Chocolate Dutch Guinea Pig (NR), Ride-A-Pet Potion, Pupcake, Toasty Red Panda, Swan |
-| 10:06 | **Lauricx1244**: Crocodile (R) | **CalixsAltgaming**: Unicorn (MFR) |
-| 10:06 | **iaMatthieu1**: Frost Fury (NFR) | **Yzoox7**: Spring Bunny Hood ×3 |
-| 10:06 | **fatalxrv**: Count Slothula | **Ann_130614**: Cocoadile (N) |
-| 10:06 | **GONEP12Y**: Polar Bear (FR), Halloween White Ghost Dragon (FR), Elephant (FR) | **Hi_IamLinet**: Fairy Bat Dragon (FR) |
-| 10:06 | **Youdi_off**: Cow | **Liksi0101**: Kangaroo, Elephant (R) |
-| 10:01 | **itxannaa**: Chick Plush, Phoenix Plush | **ffeih02**: Ride-A-Pet Potion |
-| 10:01 | **Rayyanhadif10**: Candicorn (R), Christmas Pudding Pup, Reindeer Dragon ×3 | **wragom_fikk**: Copycat (N) |
-| 10:01 | **wragom_fikk**: Golden Lettuce, Pet Handler Pro Certificate, Ride-A-Pet Potion | **MarkMasEC**: Sheeeeep |
-| 10:01 | **Nothingtoangoose**: Happy Duckling (M), Mrs. Whiskerpips (MR), Lebkuchilla (R), Chocolate Dutch Guinea Pig, Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **vika777120**: Frost Dragon Headband |
-| 10:01 | **wragom_fikk**: Pig (FR), Frost Fury (FR), Pink Cat (FR), Fly-A-Pet Potion ×6 | **restfulll0ve**: Cow (FR) |
-| 10:01 | **SonicLif3**: Frost Fury (NFR), Strawberry Hatchlings, Pain au Chat (MR) | **c_ats232**: Fairy Bat Dragon (FR) |
+| 10:15 | **FranzKianGeducos10**: Flaming Fox (MFR), Puffer Fish (MR), Fly-A-Pet Potion | **MyMelody8992**: Dalmatian (FR) |
+| 10:15 | **bigpetman9**: Goose (FR), Goose (R), Cabbit (R), Unicorn Horn, Frostbite Cub (MR) | **heartfulfaces**: Grim Dragon (MFR) |
+| 10:15 | **zyl0ttie_0rr**: Sugar Glider (FR), Gumball Caterpillar (R) | **Artemis63747**: Peppermint Penguin (FR), Ride-A-Pet Potion |
+| 10:15 | **9xpup**: Snowy Cookie | **lena_naomi1**: Alicorn |
+| 10:15 | **Emberelf8**: Lion, Ride-A-Pet Potion, Fly-A-Pet Potion, Pain au Chat (N) | **Lama2022000**: Candicorn |
+| 10:15 | **mambysx**: Fly-A-Pet Potion, Ride-A-Pet Potion, Admin Abuse Egg ×5, Fairytale Egg ×3 | **TAYA_CYXAPUK**: Warthog (M) |
+| 10:15 | **Midnight_Playz7993**: Silverback Gorilla, Candicorn | **Lama2022000**: Flamingo |
+| 10:15 | **aylaaloll**: Yule Log Dog (MFR) | **evitadudina**: Wooly Rhino (MFR) |
+| 10:15 | **cheriiannedeg**: Lebkuchilla (R), Caramelgeist (N), Kappakid (R), Bunny (M) | **IRhynie_123I**: Mrs. Whiskerpips (MR) |
+| 10:15 | **Kety222222222**: Pig | **KinaToons**: Moonbeam Peacock (FR) |
+| 10:15 | **Alexe1chXD**: Arctic Fox (R) ×2, Strawberry Hatchlings | **Paipapaprapaa**: Turtle (FR) |
+| 10:15 | **Lumina20265**: Ride-A-Pet Potion | **lemur_live**: Lebkuchilla |
+| 10:15 | **Izanmaru9**: Snow Cat (M), Purrowl, Badger (N), Red Panda (N), Robot (N), Alicorn, Armadillo, Japanese Snow Fairy (N), Parakeet (N) | **Len_8691**: Ride-A-Pet Potion |
+| 10:15 | **undetected_shade**: Fly-A-Pet Potion ×5 | **simlexz**: Ride-A-Pet Potion ×9 |
+| 10:15 | **kus_mawwe**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Natamizz**: Snowy Fox (N) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
