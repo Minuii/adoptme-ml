@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 19:56 UTC by the scrape workflow._
+_Updated 2026-12-21 20:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 19:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 93,823 | 2026-12-21T19:56 |
-| elve | 41 | 106,112 | 2026-12-21T19:55 |
+| amvgg | 41 | 93,988 | 2026-12-21T20:01 |
+| elve | 41 | 106,168 | 2026-12-21T20:01 |
 
-## AMVGG completed trades: 201,960 total
+## AMVGG completed trades: 201,998 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 4,351 |
+| 2026-12-21 | 4,389 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 19:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:56 | **SEALPUP323**: River Otter (M), Shark Puppy, Propeller Hat, Pancake Stack, Meerkat (R) | **Mafers_890**: Unicorn Horn |
-| 19:56 | **riley_gamer12389**: Frost Dragon (FR), Rainbow Maker | **qlltm**: Turtle (MFR), Shrew (MFR), Crow (FR), Pet Handler Pro Certificate, Crab (MR), Frog (NR) |
-| 19:56 | **oreocatking**: Snowy Cookie ×11 | **Zaynah1233345**: Fly-A-Pet Potion |
-| 19:56 | **katniss_drawing**: Ride-A-Pet Potion ×3 | **RobinUwO6**: Alley Cat |
-| 19:56 | **Skygui777**: Crow (NFR) | **Hikonik**: Parrot (FR), Evil Unicorn (FR), Turtle (NFR), Fly-A-Pet Potion ×7 |
-| 19:51 | **Ka3lsn0k759**: Water Rabbit ×9, Frosty Glow Mega Neon Paint | **tyjei736**: Fly-A-Pet Potion ×4 |
-| 19:51 | **puppiesrcute2012**: Red Dutch Guinea Pig | **SpinsStars_8**: Glacier Kitsune |
-| 19:51 | **Ka3lsn0k759**: Gecko ×4, Leopard Cat | **snowdrift18**: Fly-A-Pet Potion |
-| 19:51 | **Zutory_BestSimp**: Chocolate Chip Bat Dragon Backpack, Flower Beret | **violeta128014**: Ride-A-Pet Potion |
-| 19:51 | **Adoptmefan80933**: Fossil Egg ×3, Pretty Pony (NR), Ride-A-Pet Potion | **niceeywe**: Santa Hat |
-| 19:51 | **karamelka486**: Siamese Cat (MFR) | **szoozin**: Siamese Cat (N), Chocolate Chip Bat Dragon (NFR), Chocolate Dutch Guinea Pig, Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 19:51 | **KotMonster7**: Turtle (R), Kangaroo (FR) ×2, Elephant (R), Lion (FR), Fly-A-Pet Potion | **gogolchmogol82**: Cryptid (FR) |
-| 19:51 | **bwunnifection**: Snowshoe Hare (M) | **I_lovecats0233**: Fly-A-Pet Potion |
-| 19:51 | **gamerzarden**: Undead Jousting Horse (NFR) | **Cravecuts**: Cryptid (FR) |
-| 19:51 | **alishakonad1**: Toucan (MFR), Toxic Kaijunior (MR), Black Moon Bear (MFR), Castle Hermit Crab (M), Jumpscare (M), Boohoo (M), Starfish (MFR), Ginger Cat (MFR), Hamster (MFR) | **1tsbraii**: Ram (MFR) |
+| 20:01 | **genirli**: Arctic Fox (FR) | **xikell**: Tilcayo |
+| 20:01 | **iigr1z2ly**: Candyfloss Chick (MFR), Candicorn (NFR), Mini Pig, Rain Cloud Hat | **nicole282758**: Mini Pig (MFR) |
+| 20:01 | **Kishka_Rosya**: T-Rex, Queen Bee, Unicorn, Chocolate Dutch Guinea Pig | **3FFEGREEG**: Ride-A-Pet Potion ×4 |
+| 20:01 | **linkli4**: Dalmatian (FR), Lion (R), Ride-A-Pet Potion | **aurafarmer676742**: Hedgehog (FR) |
+| 20:01 | **lingeredinpurgatory**: Chihuahua (MFR) | **nottangel1na**: Cozy Cabin |
+| 20:01 | **isathe_besttt**: Snow Owl (MFR), Peppermint Penguin (FR), Ride-A-Pet Potion | **pypsikpro_9**: Arctic Reindeer (FR) |
+| 20:01 | **kiborg_ubiytsa16**: Candicorn | **katya_dura781**: Happy Clam (NFR), Ride-A-Pet Potion |
+| 20:01 | **graycie120**: Lebkuchilla, Snowy Cookie | **tinyuggs**: Lebkuchilla |
+| 20:01 | **Fishechkaaaaa**: Fly-A-Pet Potion ×2, Turtle (FR) | **roblox10hii79**: Bat Dragon Cuddle Animated Sticker |
+| 20:01 | **ellielielielieee**: Angel Wings, 2022 Birthday Confetti Cannon | **FancyPhresh**: Cabbit (FR) |
+| 20:01 | **ZaneCrew12**: Pet Handler Pro Certificate ×4 | **Mariyansofi**: Fly-A-Pet Potion ×4 |
+| 20:01 | **Jusluvbrixx2**: Kangaroo (NFR), Fairy Bat Dragon (FR), Moonbeam Peacock (FR) | **roblox_user_11412598337**: Arctic Reindeer (FR), Candicorn (FR) |
+| 20:01 | **MobproDo2**: Fly-A-Pet Potion, Count Slothula (F) | **ZidronCOl**: Ride-A-Pet Potion ×2 |
+| 20:01 | **Dinkarrt**: Great Pyrenees (M), Ride-A-Pet Potion ×2 | **sorrowpage**: Great Pyrenees (MFR) |
+| 20:01 | **lyncshen**: Candyfloss Chick (FR), Ride-A-Pet Potion ×4 | **Naja_0055**: Turtle (FR) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
