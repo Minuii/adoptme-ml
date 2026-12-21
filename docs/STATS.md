@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 20:26 UTC by the scrape workflow._
+_Updated 2026-12-21 20:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 20:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 94,912 | 2026-12-21T20:26 |
-| elve | 41 | 107,301 | 2026-12-21T20:25 |
+| amvgg | 41 | 95,111 | 2026-12-21T20:31 |
+| elve | 41 | 107,342 | 2026-12-21T20:31 |
 
-## AMVGG completed trades: 202,128 total
+## AMVGG completed trades: 202,155 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 4,519 |
+| 2026-12-21 | 4,546 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 20:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:21 | **Sigmas_babygirl**: Candicorn, Ride-A-Pet Potion | **samyul10100**: Strawberry Hatchlings (FR), Strawberry Hatchlings (R) |
-| 20:21 | **Ana84frouzen**: Chihuahua (MR) | **Alphakitten803**: Owlbear (R), Lavender Dragon (FR) |
-| 20:21 | **GermanT_1**: Crystal Egg, Turtle (FR) ×2 | **kiyomi_1728**: Turtle (NFR) |
-| 20:21 | **evilcatsgomeow**: Giant Panda (FR) | **Snowyxplayzz**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR), Peppermint Penguin (FR), Strawberry Tortle |
-| 20:21 | **wikt0ria_xsv**: Ride-A-Pet Potion | **Comoestasyobuen2**: Kitty Biscuit ×2 |
-| 20:21 | **HahaTigrica**: Clover Cow (N) | **kokako113377**: Ride-A-Pet Potion |
-| 20:21 | **HelloSaydee**: Dango Penguins (M) | **pinkslime12345678**: Unicorn Horn |
-| 20:21 | **jujuloveunicorne**: Arctic Fox (R) | **Foodiephia1234**: Strawberry Hatchlings (FR) |
-| 20:21 | **tnyIia**: Waffle Wyrm (M), Rubber Ducky (M) | **wragom_fikk**: Pet Handler Pro Certificate |
-| 20:21 | **bse989**: Lion Cub (FR), Crocodile (R), Strawberry Hatchlings, Arctic Reindeer (FR), Tiny Wings, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **Uoooooorrrrr3**: Arctic Reindeer (NFR) |
-| 20:21 | **epicpulsechaos2024**: Arctic Fox (F) | **wragom_fikk**: Silverback Gorilla (FR), Ride-A-Pet Potion ×2 |
-| 20:21 | **ellielielielieee**: Rain Cloud Hat, Toaster Hat, Unicorn Backpack | **juli_ii2018**: Harp Seal (MFR) |
-| 20:21 | **GhostFusion70965**: Cow (FR) | **DioBrando_pidr**: Fly-A-Pet Potion ×18 |
-| 20:21 | **NomZixxx**: Cow (NFR) | **wragom_fikk**: Candyfloss Chick (NFR), Fly-A-Pet Potion |
-| 20:21 | **didlitown**: Mono-Moped | **Yumi_Rose8**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 20:31 | **Lem0n_org**: Frost Fury (NFR), Billy Goat (MR) | **Mr_Mavinelill1**: Frost Dragon Headband |
+| 20:31 | **roblox10hii79**: Kangaroo (R) | **mimi959599**: Crocodile (R), Scarebear (NR), Ride-A-Pet Potion ×2 |
+| 20:31 | **BIG_NECKMANI**: Arctic Fox (FR) | **Shelly13128**: Ride-A-Pet Potion ×10 |
+| 20:31 | **Adam_lazrak**: Pet Handler Pro Certificate | **izzyisntdizzyy**: Ride-A-Pet Potion ×2 |
+| 20:31 | **luvyerh**: Arctic Fox, Fly-A-Pet Potion, Ride-A-Pet Potion | **Sofixzz122**: Pig (FR) |
+| 20:31 | **carolzinhac2009**: Ice Golem (FR) | **Edward_Cullen85**: Ride-A-Pet Potion ×2 |
+| 20:31 | **cchideraa**: Frost Unicorn (MFR), Bush Elephant (MFR), Alley Cat (MFR), Haetae (MFR) | **Cynthrel**: Owl (MFR) |
+| 20:31 | **carolzinhac2009**: Kangaroo (FR) | **Rexgaang39**: Ride-A-Pet Potion ×18 |
+| 20:31 | **austinstropical**: Hedgehog | **Hi_iamcat2**: Cow (FR) ×2 |
+| 20:31 | **GhostFusion70965**: Cow (FR) | **DioBrando_pidr**: Fly-A-Pet Potion ×18 |
+| 20:31 | **guadi_torta**: St Bernard (R) | **AmyBeestar**: Crystal Egg ×11 |
+| 20:31 | **Adam_lazrak**: Alicorn (N) ×2 | **leonsbrawlstarsa1**: Ride-A-Pet Potion |
+| 20:31 | **999Luzy**: Ride-A-Pet Potion ×2 | **Yumi_Rose8**: Pet Handler Pro Certificate |
+| 20:31 | **unicorncraftdiy**: Fly-A-Pet Potion ×2 | **lamako1999**: Albino Gorilla (R) ×2 |
+| 20:31 | **goodvibez_forlife**: Strawberry Hatchlings (MFR), Golden Chow-Chow (MFR), Moon Rabbit (MFR) | **1qwerty6709**: Blue Dog (MFR) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
