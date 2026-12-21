@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 12:26 UTC by the scrape workflow._
+_Updated 2026-12-21 12:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 12:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 77,861 | 2026-12-21T12:26 |
-| elve | 41 | 87,714 | 2026-12-21T12:25 |
+| amvgg | 41 | 78,025 | 2026-12-21T12:30 |
+| elve | 41 | 87,761 | 2026-12-21T12:31 |
 
-## AMVGG completed trades: 199,774 total
+## AMVGG completed trades: 199,775 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 2,165 |
+| 2026-12-21 | 2,166 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,6 +39,7 @@ _Updated 2026-12-21 12:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:30 | **fiz_meh**: Bat (N), Crab (N), Halloween Blue Scorpion (N) | **Molli_Love2012**: Ride-A-Pet Potion |
 | 12:21 | **tytyty_1357937**: Cabbit (FR), Ride-A-Pet Potion | **juan66670**: Strawberry Shortcake Bat Dragon (FR) |
 | 12:21 | **tifany_kats**: Ride-A-Pet Potion | **9_Aulx**: Leopard Shark |
 | 12:21 | **ydnarplasma**: Haetae (NFR), Strawberry Shortcake Bat Dragon (NFR), Candicorn ×2 | **Zam0cek**: Frost Dragon (NFR) |
@@ -53,7 +54,6 @@ _Updated 2026-12-21 12:26 UTC by the scrape workflow._
 | 12:21 | **Tena_IsPeakfr**: Mermicorn (R) | **Julee_Lov**: Harp Seal, Chocolate Dutch Guinea Pig, Lamb, Leopard Shark, Vanilla Penguin, Goldhorn, Flaming Fox, Brown Springer Spaniel, Catte ×3, Mini Schnauzer, Jellyfish, German Shepherd, Orange Butterfly, Red Sand Dollar, Ranger Beaver, Pupcake |
 | 12:21 | **ukekieran**: Ride-A-Pet Potion | **amvggaltaccxox**: Reindeer Dragon ×10 |
 | 12:21 | **realmp10007**: Frosty Glow Mega Neon Paint | **Deezpois**: Ride-A-Pet Potion |
-| 12:21 | **Computerdude127**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **001pelmen100**: Shrew (R) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
