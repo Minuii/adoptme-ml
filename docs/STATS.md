@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 16:31 UTC by the scrape workflow._
+_Updated 2026-12-21 16:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 16:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 86,375 | 2026-12-21T16:31 |
-| elve | 41 | 97,374 | 2026-12-21T16:31 |
+| amvgg | 41 | 86,729 | 2026-12-21T16:41 |
+| elve | 41 | 97,975 | 2026-12-21T16:41 |
 
-## AMVGG completed trades: 200,915 total
+## AMVGG completed trades: 200,953 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 3,306 |
+| 2026-12-21 | 3,344 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 16:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:31 | **wonheeiixe**: Fairy Bat Dragon (FR), Spring Bunny Hood, Quokka (N), Dango Penguins, Lebkuchilla ×4, Chihuahua | **stvrestial**: Cow |
-| 16:31 | **LIAXMLV**: Cake Friend | **9zllmm**: Lebkuchilla |
-| 16:31 | **Bl0ssom_adoptme**: Turtle (NFR) | **Glitchy3125**: Strawberry Shortcake Bat Dragon (FR) |
-| 16:31 | **zxkaderr**: Mermicorn Animated Sticker | **Whit3_Man52**: Cow Loves This Sticker, Long Ermine Sticker, Round Fallow Deer Sticker |
-| 16:31 | **Kapybara_Serbian**: Snowy Bear (N) | **restlesshills**: Aztec Egg ×4 |
-| 16:31 | **Kipko_52**: Goose (R), Lion | **crazi_kiid**: Dalmatian (FR) |
-| 16:31 | **heart4loresaa**: Parrot (FR), Ride-A-Pet Potion ×2 | **coolunigirl9**: Goose (FR), Cabbit (FR), Alpaca (FR), Alpaca (R) |
-| 16:31 | **v2lx**: Rainbow Stroller | **CharleneLikeDucks**: Ride-A-Pet Potion |
-| 16:31 | **L3yxa1**: Flaming Fox (N), Amami Rabbit (NR) | **stephanie_132**: Amami Rabbit (MR) |
-| 16:31 | **RobloxIsLif3z**: German Shepherd (NR) | **Kavai_Summer3**: Ride-A-Pet Potion ×4 |
-| 16:31 | **BaconxPoorll**: Bush Elephant (MFR), Ride-A-Pet Potion ×2 | **TrikruRiseismymain**: Rainbow Maker, Honey Badger (MFR), Pupcake (M), Santa Hat |
-| 16:31 | **SparkgaFlashKaStormy**: Arctic Reindeer (FR), Cow (NFR), Kangaroo (FR) | **cutebride2**: Dalmatian (NFR) |
-| 16:31 | **Cravecuts**: Matcha Cat (MFR), Velocirooster (NFR) | **stanizumikyouka**: Cryptid (FR) |
-| 16:31 | **cxar_25**: Crow (FR), Siamese Cat | **claire78234**: Frost Unicorn (MFR), Ring-Tailed Lemur (NFR), Lamb (MFR) |
-| 16:31 | **nooballthedays**: Kangaroo (R) | **mushroomsaremyfav2**: Ice Golem (N), Munchkin Cat |
+| 16:36 | **lxckynagi**: Snowy Fox ×5 | **snowdrift18**: Fly-A-Pet Potion |
+| 16:36 | **katya_dura781**: Pupcicle (MR) | **iluvkitties64**: Tuxedo Cat (N), Pet Handler Pro Certificate, Golden Lettuce |
+| 16:36 | **bypalmas**: Candicorn (MFR), Strawberry Hatchlings (N), Sakura Spirit (FR) | **Elfwomen246**: Albino Monkey (MFR) |
+| 16:36 | **euphvriaz**: Pink Cat, Burger Bear (NR), Ride-A-Pet Potion | **skyilmi**: Burger Bear (MR) |
+| 16:36 | **jam0khurt**: Basilisk (R), Garden Snake (FR) | **llkkiop12345**: Ride-A-Pet Potion |
+| 16:36 | **Kittycuty26**: Zombie Wolf (N), Ride-A-Pet Potion ×3 | **stxxry_skyy**: Strawberry Hatchlings |
+| 16:36 | **Maybeimnotbig**: Frost Dragon (FR) | **juie100**:  |
+| 16:36 | **misakoyr**: Crystal Egg ×15 | **Jo42w**: Candy Cane Snail |
+| 16:36 | **HELENA_GUEMER12494**: Field Mouse | **TWINKVADEO**: Matcha Cat |
+| 16:36 | **Luna_Loud096**: Shadow Dragon Ducky (N) | **CharleneLikeDucks**: Ride-A-Pet Potion |
+| 16:36 | **izarexs**: Crystal Egg ×18 | **CEMEH_HOCKOB**: Ride-A-Pet Potion |
+| 16:36 | **OMGITSMACKENZIE6**: Alpaca (R) ×2, Shark Puppy | **luxsdomain**: Werewolf (FR) ×4, Werewolf (R) ×4, Werewolf |
+| 16:36 | **xivitax0000**: Chocolate Dutch Guinea Pig, Retired Egg ×3 | **Cats_95600**: Chocolate Dutch Guinea Pig |
+| 16:36 | **xjvlq**: Sheeeeep, Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **Anny_D780**: Tiny Wings, Ride-A-Pet Potion, Crystal Egg ×5 |
+| 16:36 | **shy0_X**: Shark (R) | **liski_stupidlove**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
