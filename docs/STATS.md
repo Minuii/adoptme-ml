@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 22:11 UTC by the scrape workflow._
+_Updated 2026-12-21 22:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 22:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 98,851 | 2026-12-21T22:11 |
-| elve | 41 | 111,674 | 2026-12-21T22:10 |
+| amvgg | 41 | 99,033 | 2026-12-21T22:15 |
+| elve | 41 | 111,721 | 2026-12-21T22:16 |
 
-## AMVGG completed trades: 202,591 total
+## AMVGG completed trades: 202,612 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 4,982 |
+| 2026-12-21 | 5,003 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 22:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:11 | **Copyology**: Blue Dog (MFR) | **hyr9fw**: Turtle (NFR), Peppermint Penguin (FR) ×3, Turtle, Ride-A-Pet Potion, Candyfloss Chick |
-| 22:11 | **cherrymoon4441**: Giraffe (FR), Parrot (FR), Caelum Cervi, Zebra (MR) | **0tohero_rahul**: Shadow Dragon (FR) |
-| 22:11 | **Dragonalaxxie**: Lebkuchilla, Galapagos Sea Lion (M), Milk Choccybunny (M) | **guadi_torta**: Dango Penguins |
-| 22:11 | **Katiebloxgaming2026**: Strawberry Shortcake Bat Dragon (NFR) ×2, Jekyll Hydra (NFR), Chocolate Dutch Guinea Pig (MFR) | **Livxhze**: Strawberry Shortcake Bat Dragon (MFR) |
-| 22:11 | **STAR_JAYN**: Toasty Red Panda (M) | **kyufrhg**: Chihuahua (M) |
-| 22:11 | **Ush_8044**: Undead Jousting Horse (FR), Rhino (MFR) | **itsnottoolate2live**: Goose (R) |
-| 22:11 | **zxkaderr**: Cherry Blossom Hang Glider | **Katya_1922**: Winged Horse (NFR), Pupcicle (N) |
-| 22:11 | **princess_pizzanice**: Scarebear (N), Octopus (NR), Gilded Snake (NR), Catte (N), Fly-A-Pet Potion, Ride-A-Pet Potion | **NE0M3T4LS0N1C**: Albino Monkey (R) |
-| 22:11 | **alt27011**: Orange Butterfly (MFR), Bush Elephant | **ise_0889**: Mermicorn (R) |
-| 22:11 | **Sxvmss**: Alpaca, Hot Doggo, Hot Doggo (R) ×2 | **24xJoys**: Crow (FR), Ride-A-Pet Potion |
-| 22:11 | **ayeeeAva**: Super Saru (MR), Castle Hermit Crab (M) | **lil_geminixD**: Ghost Bunny (MFR) |
-| 22:11 | **yourprettydeer**: Pink Dog (N), Parakeet (N), Zebra (N), Sour Glider | **irusik_rbx0**: Paint Sealer ×6 |
-| 22:11 | **Mariisei**: Reindeer Dragon (N), Skelicorn (N), Mochi Meow ×2 | **KADJDIS**: Ride-A-Pet Potion |
-| 22:11 | **gimanhii**: Chocolate Dutch Guinea Pig (MFR), Ice Cream Cone Hat, Ride-A-Pet Potion | **melchipo**: Shark Puppy (NFR) |
-| 22:11 | **donnotinteract**: Pig (R) ×2, Shark Puppy | **hillpis88**: Peppermint Penguin |
+| 22:15 | **mikimays2001**: Cabbit (FR), Choco Penguin (NR), Quokka (R), Ride-A-Pet Potion ×4, Pet Handler Pro Certificate, Admin Vision Wings, Snowy Fox, Chihuahua (N) | **alex999036**: Mini Pig (FR) |
+| 22:15 | **ALTACCOUNTTT435**: Chihuahua ×4 | **purifiedblessing**: Seabed Creeper |
+| 22:15 | **Mochi_Bunno**: Unicorn | **kevinlimak_03**: Ride-A-Pet Potion |
+| 22:15 | **OPEX_OPESHIK1**: Cattuccino (N), Little Lamb (N), Purrowl | **kevinlimak_03**: Ride-A-Pet Potion |
+| 22:15 | **gimanhii**: Donut Cycle, Unicorn Cycle | **Agyra11**: Ride-A-Pet Potion ×3 |
+| 22:15 | **iaMatthieu1**: Owlbear (NR) | **unixplode**: Amami Rabbit (M), Sheeeeep (FR), Fly-A-Pet Potion, Harp Seal |
+| 22:15 | **1vKelly**: Rainbow Maker | **MaryMarcial15**: Unicorn Horn, Halo, Tiny Wings, Count Slothula (MR), Strawberry Hatchlings |
+| 22:15 | **ContentOtter9075**: Chocolate Dutch Guinea Pig (N) | **cutepinksugardelite**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 22:15 | **desirevic**: Crystal Egg ×12 | **Ollie_boop**: Lebkuchilla |
+| 22:15 | **desirevic**: Pet Handler Pro Certificate, Retired Egg ×2 | **sian3110**: Ride-A-Pet Potion ×2 |
+| 22:15 | **roxceie**: Sea Turtle (NR) | **sian3110**: Ride-A-Pet Potion |
+| 22:15 | **yk_xlea**: Fly-A-Pet Potion ×2 | **IMAO_Kiy23ALT**: Rat (MFR) |
+| 22:15 | **carolzinhac2009**: Kangaroo (FR) | **Snowquey**: Pet Handler Pro Certificate, Ride-A-Pet Potion ×17 |
+| 22:15 | **StrawberryMochi498**: African Wild Dog (FR), Munchkin Cat (R), Flash Weasel | **luiscae3**: Giant Panda (FR) |
+| 22:15 | **roblox_user_8676283275**: Cow, Mini Pig, Unicorn Horn, Arctic Fox (FR), Tilcayo, Propeller Hat | **DEV4STATINGLY**: Giant Anteater (MFR) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
