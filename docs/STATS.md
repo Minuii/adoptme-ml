@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 11:41 UTC by the scrape workflow._
+_Updated 2026-12-21 11:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 11:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 76,417 | 2026-12-21T11:41 |
-| elve | 41 | 86,074 | 2026-12-21T11:40 |
+| amvgg | 41 | 76,566 | 2026-12-21T11:45 |
+| elve | 41 | 86,092 | 2026-12-21T11:45 |
 
-## AMVGG completed trades: 199,651 total
+## AMVGG completed trades: 199,669 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 2,042 |
+| 2026-12-21 | 2,060 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 11:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:41 | **HIKOMU_HEHUJNA**: Reindeer Dragon | **rbx_angel45**: Snowshoe Hare (N) |
-| 11:41 | **mamiiangeeeee**: Harp Seal | **qwpxxx0**: Ride-A-Pet Potion, Ezo Flying Squirrel |
-| 11:41 | **qwmiia**: Snowy Walrus | **easybruhiii1**: Cattuccino |
-| 11:41 | **robloxminecraft2552**: Retired Egg ×14 | **HIKOMU_HEHUJNA**: Cattuccino ×2 |
-| 11:41 | **daridaridari222**: Peahen, Therapy Dog | **HIKOMU_HEHUJNA**: Ride-A-Pet Potion |
-| 11:41 | **KittyBella72135**: Strawberry Shortcake Ducky | **Super_beliy**: Chick |
-| 11:36 | **agyhxttrxp3**: Hedgehog (FR) | **Paipapaprapaa**: Rose Dragon (MFR), Ride-A-Pet Potion ×5 |
-| 11:36 | **POKIOS1111**: Frost Dragon (FR), Kangaroo (FR) | **Maica_slays**: Crow (FR), Giant Panda (FR), Ride-A-Pet Potion |
-| 11:36 | **Alana2K201**: Ride-A-Pet Potion | **VGLM05**: Candy Cane Mega Neon Paint |
-| 11:36 | **bakedpotatochiips**: Mini Pig (R), Goose (R), Siamese Cat (FR) | **H0LLYSHAUL**: Mini Pig (NFR) |
-| 11:36 | **Zoalisx**: Cow (FR), Fly-A-Pet Potion ×2 | **zzingzzing090221**: Cabbit (R) |
-| 11:36 | **a07lwl**: Mermicorn (FR), Ride-A-Pet Potion ×3 | **grijfe8r**: Sugar Glider |
-| 11:36 | **Special_Foxi**: Frost Fury (FR), Easter Bunny (N) | **koko_di123**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 |
-| 11:36 | **ILove0rca**: Mermicorn (FR) ×2, Mermicorn, Mini Pig (FR), Siamese Cat, Kangaroo (FR), 2022 Birthday Party Hat, 2022 Birthday Party Horn, 2022 Birthday Cake, Unicorn Horn ×2 | **kittycutecat11130**: Frost Dragon (FR) |
-| 11:36 | **tessatimbits**: Fairy Bat Dragon (FR), Pink Cat, Santa Hat, Pancake Stack, Elf Hat, Rain Boots, Fly-A-Pet Potion | **S1cvX**: Alpaca (FR) |
+| 11:45 | **Amzner126**: Ride-A-Pet Potion | **lilly455500**: Lebkuchilla |
+| 11:45 | **hi8186571**: Mochi Meow (NR) | **Winter_snowxx0**: Ride-A-Pet Potion |
+| 11:45 | **imsoprettygiirl**: Ride-A-Pet Potion | **Akame_mrr**: Amethyst Skies Mega Neon Paint, Ginger Cat (R) |
+| 11:45 | **kiitty_qx**: Chihuahua (N) | **INZD7**: Reindeer Dragon ×10 |
+| 11:45 | **capitanjuegapro**: Owl (NFR) | **Davy_Officiel**: Giraffe (FR), Rainbow Maker, Unicorn Horn, Ezo Flying Squirrel ×13 |
+| 11:45 | **p001torich**: Magic House Door | **l3vvby**: Cozy Mistletroll (N) |
+| 11:45 | **chikahisoka6**: Haetae (FR) | **amvgg_tradin**: Fairy Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR) |
+| 11:45 | **Lovely191981**: Fairy Bat Dragon (FR), Blue Dog (FR) | **karasikshop_20028**: Kangaroo, Crocodile (R) |
+| 11:45 | **Benzdest1ny**: Ride-A-Pet Potion, Fly-A-Pet Potion ×2, Chameleon, King Bee | **mamiiangeeeee**: Copycat |
+| 11:45 | **Vika4204**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion, Rubber Ducky (M) | **thhtnnv**: Snowy Walrus (N), Frost Fury (R) |
+| 11:45 | **lol_662720**: Many Mackerel, Groundhog, Arctic Dusk Dragon, Latte Kitsune | **Littlelizzie2012**: Strawberry Hatchlings, Pink Heart Glasses, Pink Cat Ear Headphones |
+| 11:45 | **datdjmtadatem**: Mini Pig (R), Sugar Glider, Goth Shoes | **Chaz_Kia**: Alpaca, Goose (R) |
+| 11:45 | **astra_ww8**: Crow (FR) | **Ab0rx**: Fairy Bat Dragon (NFR), Arctic Reindeer (FR), Peppermint Penguin (R), Munchkin Cat, Wood Pigeon (R), Ride-A-Pet Potion |
+| 11:45 | **undetected_shade**: Hawk ×2 | **GYUGYUBINIM**: Ride-A-Pet Potion |
+| 11:45 | **777hihihihih777**: Strawberry Hatchlings | **wiirlutg**: Emu (M), Cerberus (FR), Glormy Dolphin (N), Lebkuchilla, Snow Owl (R), Reindeer Dragon ×12, Ghost (R) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
