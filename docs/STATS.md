@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 04:56 UTC by the scrape workflow._
+_Updated 2026-12-21 05:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 04:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 62,850 | 2026-12-21T04:56 |
-| elve | 41 | 71,028 | 2026-12-21T04:56 |
+| amvgg | 41 | 63,029 | 2026-12-21T05:00 |
+| elve | 41 | 71,075 | 2026-12-21T05:01 |
 
-## AMVGG completed trades: 198,566 total
+## AMVGG completed trades: 198,585 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 957 |
+| 2026-12-21 | 976 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 04:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:56 | **Yourfave_Max**: Goose (NFR), Mini Pig (NFR) | **Cruel_World21**: Orchid Butterfly (NFR) |
-| 04:56 | **arcoz0309**: Strawberry Hatchlings (MFR), Toaster Hat | **NathanPlayz83**: Siamese Cat (MFR) |
-| 04:56 | **NEFORKORYAGA**: Clover Cow, Koi Carp, Hopbop (N), Swordfish (N), Nebula Snake ×2, Magma Snail, Subzero Scorpion, Ibex, Mecha R4BBIT, Red Fox, Quetzalcoatl, Sneak Weasel, Sunflower Friend | **LaylaObbyRBXHQ07**: Fly-A-Pet Potion |
-| 04:56 | **2kDisappointment**: Chocolate Chip Bat Dragon (R) | **Tricey1w**: Munchkin Cat (NFR) |
-| 04:56 | **Iovekiro**: Cake Friend (MFR), Toaster Hat | **gumiiitooo**: 2022 Birthday Party Hat |
-| 04:56 | **Diamondprinces32**: Frost Dragon (FR), Balloon Unicorn (FR), Giant Panda (FR) | **Iovekiro**: Shadow Dragon (FR) |
-| 04:56 | **ayuriokouo**: Shadow Dragon (FR) | **Iovekiro**: Owl (NFR), Jekyll Hydra (FR), Unicorn Horn, Rain Cloud Hat |
-| 04:56 | **ghfngum1x**: Ride-A-Pet Potion, Burger Bear | **daianne15de**: Haetyphoon |
-| 04:56 | **limesparklingwater2**: Nightmare Owl (MFR), Rose Dragon (R), Butter Knife | **TuchocolatitoOwo**: Unicorn Backpack, Ice Cream Cone Hat |
-| 04:56 | **crazyfanboy42**: Peppermint Penguin, Strawberry Tortle | **Mary_Jullyy**: Goose (FR) |
-| 04:56 | **A_thena09**: Tarsier (N), Propeller Hat, Eggnog Dog, Moon Rabbit | **xcypresshill**: Copycat |
-| 04:56 | **YARDANNNN**: Crow (FR), Strawberry Shortcake Bat Dragon (NFR), Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) ×2, Cow (R), Field Mouse | **qwepeejay123**: Frost Dragon (NFR) |
-| 04:56 | **xoxsasha0**: Fly-A-Pet Potion | **RuneCjDeltaXjGiga107**: Snowshoe Hare (M) |
-| 04:56 | **wakeuparii**: Evil Unicorn (FR), Kookaburra (NFR), Candicorn ×2 | **lovrolox240**: African Wild Dog (FR) |
-| 04:56 | **megamatchacat**: Cow (FR), Candicorn (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **egxdwow**: Dragonfruit Fox (MFR), Catte (MFR), Catte (M) |
+| 05:00 | **Starpie1243**: Hare, Pink Heart Glasses, Bready Necklace | **806abby**: Matcha Cat |
+| 05:00 | **Ohmayui**: Fairy Bat Dragon (FR), Frostbite Cub (MFR) | **youchi_nagi**: Sugar Glider (FR) |
+| 05:00 | **HonetXCake**: Thorny Devil (MR) | **akuzen_Kusuri**: Reindeer Dragon (M) |
+| 05:00 | **smartes1230**: Crocodile (NR), Kangaroo (FR) | **Icnobbadisalt**: Giraffe Backpack |
+| 05:00 | **Sxnny_Kylie**: Fairy Bat Dragon (NFR) | **Kosmzjud**: Dalmatian (FR) |
+| 05:00 | **mhmmbrooke**: Siamese Cat (FR) | **Soondrop_141213**: German Shepherd (MFR), Dragonfruit Fox (R), Arctic Dusk Dragon (FR) |
+| 05:00 | **loveyy232**: King Bee (NFR) | **esther3lla**: Ride-A-Pet Potion ×3 |
+| 05:00 | **xSxaz00**: Frost Fury (FR) | **Ivanzolochevsky7**: Ride-A-Pet Potion ×6 |
+| 05:00 | **mila_ofxxx**: Cozy Mistletroll (N), Gemstone Egg, Skelicorn, 2D Box, Golden Egg | **Arakeona23**: Lebkuchilla |
+| 05:00 | **nastushka_dn**: Reindeer Dragon (N) ×4, Tegu (M), Kid Goat (N) | **CatGirlRunsTheHood**: Reindeer Dragon (M) |
+| 05:00 | **ponchik_3721**: Cow (FR), Leopard Shark (N) | **fenekitfixismymain**: Alpaca (FR), Ride-A-Pet Potion |
+| 05:00 | **kikio123760**: Strawberry Shortcake Bat Dragon (FR) | **fightergaming11**: Goose |
+| 05:00 | **avervuu**: Strawberry Shortcake Bat Dragon (FR) | **w_dvni**: Diamond Butterfly, Head Chef |
+| 05:00 | **ContentOtter9075**: Shark Puppy (R) | **harlyharlyZgirl**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×3 |
+| 05:00 | **Shayreen1234**: Castle Hermit Crab, Hippo, Pain au Chat ×2 | **G1G1S4V1AT0RX0**: Lebkuchilla |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
