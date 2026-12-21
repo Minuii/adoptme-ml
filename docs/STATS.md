@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 01:46 UTC by the scrape workflow._
+_Updated 2026-12-21 01:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 01:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 56,567 | 2026-12-21T01:45 |
-| elve | 41 | 62,825 | 2026-12-21T01:45 |
+| amvgg | 41 | 56,923 | 2026-12-21T01:55 |
+| elve | 41 | 63,486 | 2026-12-21T01:55 |
 
-## AMVGG completed trades: 197,984 total
+## AMVGG completed trades: 198,005 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 375 |
+| 2026-12-21 | 396 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 01:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:45 | **xmarlarx**: Strawberry Penguin (R), Jester Dragon, Momma Moose (M) | **Jasmine_5966**: Border Collie |
-| 01:45 | **THDLYT**: Ride-A-Pet Potion, Magpie (M), Japanese Snow Fairy (M) | **jurenemarj**: Reindeer Dragon ×18 |
-| 01:45 | **001_iiFelx00**: Toasty Red Panda (MR) | **acuiqexE3llla**: Lebkuchilla ×6, Ride-A-Pet Potion |
-| 01:45 | **Sn3akyw0lfBloxgames**: Hot Doggo (MFR), Candy Hare (MFR) | **CL0VR0**: Chocolate Chip Bat Dragon (MFR) |
-| 01:45 | **jurenemarj**: Reindeer Dragon ×9 | **Scarletdni**: Ride-A-Pet Potion |
-| 01:45 | **dumme_kiwi**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×2 | **MATT_2011901**: Goose |
-| 01:45 | **Laila_LoveBunny**: Ride-A-Pet Potion | **marketkaaa_11**: Snowshoe Hare ×4, Amethyst Skies Mega Neon Paint |
-| 01:45 | **KenzKlein13**: Sheeeeep (R) | **eimrk55**: Ride-A-Pet Potion ×6 |
-| 01:45 | **diana6363773**: Copycat (R), Ride-A-Pet Potion | **adrianffx88**: Frost Fury (FR) |
-| 01:45 | **juan66670**: Strawberry Shortcake Bat Dragon (FR) | **HolaestimadasPepos**: Cabbit (FR) |
-| 01:45 | **THEDUDECOUZIN**: Turtle (FR) | **SlayingXavidd**: Kangaroo (FR), Fly-A-Pet Potion, Pet Handler Pro Certificate, Ride-A-Pet Potion ×2, Mummy Spider (M) |
-| 01:45 | **SAMIRA_GACHA0**: Tiny Wings, 2022 Birthday Party Horn, 2022 Birthday Cupcake Shoes, Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet | **dlhx_x**: Angel Wings, 2022 Birthday Cake |
-| 01:45 | **Danic999pvz2**: Chocolate Dutch Guinea Pig | **lvrnkx**: Scarebear (R) |
-| 01:45 | **Hirohitoh3**: Hooray (M) ×5 | **Yakubiso**: Turtle (FR) |
-| 01:45 | **Danic999pvz2**: Snowy Walrus ×10, Snowy Bear ×8 | **defnotririx**: Lebkuchilla |
+| 01:55 | **qu3t3imp0rta_XD**: Lavender Dragon (NFR) | **GrindAccount_N1**: Velocirooster ×4 |
+| 01:55 | **model_kisses**: Cow (FR), Siamese Cat (FR), Lion (FR), Crocodile (FR), Munchkin Cat | **yourloversstaymyage3**: Cryptid (FR) |
+| 01:55 | **model_kisses**: Munchkin Cat | **mikanans**: Ride-A-Pet Potion ×11, Chocolate Dutch Guinea Pig |
+| 01:55 | **FIurryball1234**: Golden Penguin (NR), Winged Horse (NF), Ginger Cat (MFR) | **model_kisses**: Strawberry Tortle |
+| 01:55 | **lockefoo**: Crow (FR), Ride-A-Pet Potion ×12 | **sophzuki16**: Parrot (FR) |
+| 01:55 | **steYamil**: Latte Kitsune (FR), Fly-A-Pet Potion, King Penguin (N) | **LovingZayn23**: Jester Dragon (FR) |
+| 01:55 | **mlmilmcm**: Kangaroo (FR) | **tri_xx19**: 2022 Birthday Confetti Cannon, Lion Cub (R), Ride-A-Pet Potion |
+| 01:55 | **mlmilmcm**: Pupcake (NR), Mini Schnauzer (R), Forest Sprite (M), Kaijunior (NR) | **viktoriapotrivay**: Lebkuchilla ×4 |
+| 01:55 | **Pi5okhhcv**: Reindeer Dragon ×10 | **ninjamatteo2**: Ride-A-Pet Potion |
+| 01:55 | **elproXD_7v7**: Chihuahua ×15 | **TheCringeOreos**: Ride-A-Pet Potion ×3 |
+| 01:55 | **VikeShow7**: Pig (NR), Pig (R) ×2, Ride-A-Pet Potion | **PinkFlamingoPanda10**: Goose (FR) |
+| 01:55 | **abrilxd244**: Corgi (MR) | **ninjamatteo2**: Ride-A-Pet Potion |
+| 01:55 | **diana08759**: Phoenix Plush, Ice Cream Plush, Ukulele, Skull Drum, Panda Pal, Croc Plush, Cradle Stroller, Polar Bear Plush, Cookie Dough Plush, Banana Plush, Pizza Stroller, Cat Plush, Kangaroo Stroller, Bunny Plush, Elephant Plush, Octopus Plush, Netzooka | **L0NELYCHRISY**: Moose Calf (N) |
+| 01:55 | **El_black2020**: Snow Globe Box ×18 | **Flower_Power8706**: Ride-A-Pet Potion |
+| 01:55 | **elproXD_7v7**: Chihuahua ×10 | **1M1n_lvst**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
