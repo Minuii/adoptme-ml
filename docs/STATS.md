@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 02:31 UTC by the scrape workflow._
+_Updated 2026-12-21 02:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 02:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 58,120 | 2026-12-21T02:30 |
-| elve | 41 | 64,845 | 2026-12-21T02:31 |
+| amvgg | 41 | 58,482 | 2026-12-21T02:41 |
+| elve | 41 | 65,418 | 2026-12-21T02:40 |
 
-## AMVGG completed trades: 198,121 total
+## AMVGG completed trades: 198,151 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 512 |
+| 2026-12-21 | 542 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 02:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:26 | **dolledpawz**: Strawberry Hatchlings, Orchid Butterfly, Pet Handler Pro Certificate | **spirit103866**: Cow (NFR) |
-| 02:26 | **candiblcde**: Boohoo (M), Chocolate Dutch Guinea Pig | **raeshiia**: Pet Handler Pro Certificate |
-| 02:26 | **103pickles**: Sugar Glider, Shark Puppy (R), Chocolate Dutch Guinea Pig (MFR), Border Collie | **Astro_Queen2749**: Copycat (MFR) |
-| 02:26 | **Lilypupper42**: Aurora Fox (NFR) | **rubydiamond11122**: Candicorn (FR) |
-| 02:26 | **angelhellololl**: Dragon (M), Persian Cat (M), Red Panda Ducky (M), Mummy Spider (M), Rabbit (M), Koi Carp (M), Rhino | **jojo_rabbt**: Tilcayo |
-| 02:26 | **notshino04**: Reindeer Dragon ×9 | **Harriet_trades**: Ride-A-Pet Potion |
-| 02:26 | **nikito4ka567a**: Kangaroo (FR) | **themudwizard**: Ride-A-Pet Potion ×18 |
-| 02:26 | **RipOof_Lol**: Cow (FR), Bunny Swirl (MFR) | **Sirswagalishsus**: Goose (FR) |
-| 02:26 | **akuzen_Kusuri**: Toy Poodle (MFR) | **Andres_agent**: Frost Fury (FR) |
-| 02:26 | **polya3825**: Coyote (F), Cattuccino (N) | **themudwizard**: Ride-A-Pet Potion |
-| 02:26 | **vlados_krash**: Crocodile (R), Arctic Fox (FR), Arctic Fox (R), Frost Fury (FR) ×3, Unicorn (NFR), Ride-A-Pet Potion ×2 | **RobinUwO6**: Dalmatian (FR) |
-| 02:26 | **loops_456**: Cryptid (FR), Meerkat (M), Frost Fury (MFR) | **polopolopilaes**: Cryptid (NFR) |
-| 02:26 | **snyyyp**: Hedgehog (FR) | **katseye25683**: Strawberry Tortle (R), Dalmatian (FR), Ride-A-Pet Potion ×2 |
-| 02:26 | **Domama413**: Goose (R) | **rqeraee**: Turtle (FR), Crocodile (FR), Polar Bear, Drake, Sunrise Duckling |
-| 02:26 | **deathhrosee**: Turtle (MFR), Glormy Leo (MFR), Cow (R), Candicorn (R) | **mywhimsy**: Parrot, Turtle (FR) ×2 |
+| 02:41 | **stvrestial**: Ballet Swan (R), Strawberry Hatchlings (NR), Fly-A-Pet Potion | **No_puede19**: Nessie (NFR), Green Butterfly (MFR), Warthog (MR) |
+| 02:36 | **roblox_user_8741108891**: Lebkuchilla | **haru_amoe**: Ride-A-Pet Potion |
+| 02:36 | **mariarita2000**: Lunar Moon Bear (R) | **kozuuren**: Criosphinx (R) |
+| 02:36 | **Bebebebebbejsja**: Irish Elk (N) | **ggTyki9_00**: Ride-A-Pet Potion |
+| 02:36 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **10secondaccount_1**: Lebkuchilla |
+| 02:36 | **Annagames0593**: Cow (FR) | **lluevex**: Tree Kangaroo (MFR) |
+| 02:36 | **T0rturedSolaris**: German Shepherd (MFR) | **Kozumory**: Irish Elk (MFR), Toasty Red Panda (MR), Woolly Mammoth (MR) |
+| 02:36 | **cutiepieloly12**: Ladybug (MR), Pupcicle (N), Pangolin (M), Tree Sasquatch (M), Corgi (M), Violet Friend (M) | **ItsBoba_242**: Strawberry Hatchlings |
+| 02:36 | **viktoriapotrivay**: Lebkuchilla ×3 | **AYTLOON**: Ride-A-Pet Potion ×3 |
+| 02:36 | **vxmploser**: Groundhog (MFR), Toaster Hat | **sweetn6thing**: Field Mouse (MFR) |
+| 02:36 | **tea_mot1**: Kitty Bat (R), Chick | **itzz_Keys**: Ride-A-Pet Potion |
+| 02:36 | **C0xrbin**: Ride-A-Pet Potion ×18 | **heladitoooUnU**: Fly-A-Pet Potion ×10 |
+| 02:36 | **wIshmayq**: Ride-A-Pet Potion | **Bebebebebbejsja**: Crystal Egg ×18 |
+| 02:36 | **VannilleyyLamb**: Ice Cream Cone Hat, Ride-A-Pet Potion, Cotton Candy Hat | **Maruchita_com**: Irish Water Spaniel (R) |
+| 02:36 | **DJ_4348**: Bready Necklace, Purrowl | **unicornioflorlindo**: Lebkuchilla |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
