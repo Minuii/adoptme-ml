@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 07:46 UTC by the scrape workflow._
+_Updated 2026-12-21 07:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 07:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 68,627 | 2026-12-21T07:45 |
-| elve | 41 | 77,187 | 2026-12-21T07:46 |
+| amvgg | 41 | 68,969 | 2026-12-21T07:55 |
+| elve | 41 | 77,738 | 2026-12-21T07:55 |
 
-## AMVGG completed trades: 199,015 total
+## AMVGG completed trades: 199,035 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 1,406 |
+| 2026-12-21 | 1,426 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 07:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:45 | **josePC245**: Elephant (FR), Mushroom Friend (NFR), Fire Stallion (M), Ride-A-Pet Potion, Count Slothula (N), Goldhorn (R) | **Tone_ton2**: Turtle (FR) |
-| 07:45 | **Emberelf8**: Candicorn | **aestnins3**: Elephant |
-| 07:45 | **stanzerobqse1**: Cryptid (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **elvebreddUser1**: Evil Unicorn (FR) |
-| 07:45 | **addmysecondaccount**: Rainbow Stroller | **zfjsfitst55**: Fly-A-Pet Potion |
-| 07:45 | **Sigmas_babygirl**: Rainbow Maker, Munchkin Cat (N) | **the_cure0522**: Red Dutch Guinea Pig (MFR), Strawberry Shortcake Bat Dragon (FR) |
-| 07:45 | **euyd0**: Fly-A-Pet Potion, Dragonfly, Mochi Meow, Budgie Witch (N) | **Manga11998**: Ride-A-Pet Potion ×2 |
-| 07:45 | **ppomkoo**: Ride-A-Pet Potion | **LagnerVove**: Hooray Pink Mega Neon Paint |
-| 07:45 | **iaMatthieu1**: Arctic Fox (R) | **hwurtedxx**: Meerkat (R), Sheeeeep (R) |
-| 07:45 | **awfuldxll**: Werewolf, Chef Hat | **hwurtedxx**: Amami Rabbit (MFR) |
-| 07:45 | **Anelchik_i**: Hedgehog (FR), Turtle (FR) | **1Thebigbossboy**: Arctic Reindeer (NFR), Ride-A-Pet Potion |
-| 07:45 | **callistaflorenciatan**: Fly-A-Pet Potion | **Jzii_dump**: Pet Handler Pro Certificate |
-| 07:45 | **RobloxIsLif3z**: Unicorn ×4 | **providentiaIl**: Ride-A-Pet Potion ×4 |
-| 07:41 | **Omar2002548**: Reindeer Dragon ×4 | **staranglehope3**: Snow Globe Box ×9 |
-| 07:41 | **Nicoleta_Andreea666**: Kid Goat (M) | **zfjsfitst55**: Fly-A-Pet Potion |
-| 07:41 | **a07lwl**: Arctic Fox (F), Ride-A-Pet Potion ×7 | **NotSweatyOnion**: Candicorn |
+| 07:55 | **L1ndoB1ndo**: Ride-A-Pet Potion ×3 | **adorbsxmozzi**: Fly-A-Pet Potion ×2 |
+| 07:55 | **RyukkHolder**: Evil Unicorn (FR), Cryptid (FR), Kangaroo (NFR), Cabbit (FR) | **hana3hosn9**: Frost Dragon (FR) |
+| 07:55 | **Cynor0x**: Mini Pig (FR), Mini Pig (R) ×3, Rainbow Maker, Goose (FR), Goose (R) ×3, Mermicorn (R), Mermicorn, Turtle (FR), Moonbeam Peacock (F) | **elhonoodle**: Shadow Dragon (FR) |
+| 07:55 | **MrJanikwaOfficial**: Candicorn (R) | **cool_beans0077**: Strawberry Hatchlings (FR), Strawberry Hatchlings (R), Cattuccino (N), Lebkuchilla |
+| 07:55 | **3uuer**: Shrew (R), Strawberry Hatchlings, Fly-A-Pet Potion ×2, Dragonfruit Fox (R), Business Monkey (FR), Ride-A-Pet Potion ×3, Patchy Bear (M) | **lkmsdfw**: Candyfloss Chick (FR) |
+| 07:55 | **big_momma101dad**: Honey Badger (MFR) | **fabilikesyoux**: Groundhog (MFR), Binturong (MFR), Strawberry Hatchlings |
+| 07:55 | **ya_slay5**: Pterodactyl (MFR) | **aumanpu**: Maine Coon (M), Unicorn (R) |
+| 07:55 | **tonysciela**: Queen Bee (R) | **aleem13u**: Harp Seal |
+| 07:55 | **serafima271120**: Hammerhead Shark (MR) | **poortorichad0ptme012**: Ride-A-Pet Potion ×2 |
+| 07:55 | **kumaripaskangtakbo**: Fly-A-Pet Potion ×6, Lunar Moon Bear (R) | **vincecarlthe1**: Munchkin Cat |
+| 07:55 | **nzl0v**: Ride-A-Pet Potion ×17, Fly-A-Pet Potion | **cafelle2O2**: Kangaroo (FR) |
+| 07:55 | **v6mpireeee**: Pet Handler Pro Certificate ×4, Black Moon Bear (N) | **kalil4456**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
+| 07:55 | **AvaNari2010**: Queen Bee (MFR), Pupcicle (M) | **WaguriMywaifu1**: Cabbit (R) |
+| 07:55 | **08catman07**: Werewolf, Ride-A-Pet Potion ×2 | **Elmasinsano_392**: Ballet Swan (N) |
+| 07:55 | **Slaythekingsheart**: Ride-A-Pet Potion | **oxvivv**: Wooly Rhino |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
