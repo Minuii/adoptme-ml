@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 21:26 UTC by the scrape workflow._
+_Updated 2026-12-21 21:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 21:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 97,123 | 2026-12-21T21:26 |
-| elve | 41 | 110,015 | 2026-12-21T21:25 |
+| amvgg | 41 | 97,360 | 2026-12-21T21:30 |
+| elve | 41 | 110,056 | 2026-12-21T21:31 |
 
-## AMVGG completed trades: 202,411 total
+## AMVGG completed trades: 202,418 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 4,802 |
+| 2026-12-21 | 4,809 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,6 +39,13 @@ _Updated 2026-12-21 21:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 21:30 | **Violet_Moon11AG**: Catte (MR), Ride-A-Pet Potion | **AL0HALILYY**: Hyena (NR) |
+| 21:30 | **L1ndoB1ndo**: Arctic Hare (N) | **cutepinksugardelite**: Ride-A-Pet Potion |
+| 21:30 | **Koshka_Alinka8**: Alpaca (NR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **teroumisu**: Goose (FR), Goose (R), Alpaca (FR) |
+| 21:30 | **ixqsix**: Milk Choccybunny ×4, Retired Egg | **Inezrx**: Milk Choccybunny (N) |
+| 21:30 | **Fav_Anastasija**: Cabbit (FR), Meerkat (NFR), Arctic Fox (NR) | **zwhkyx**: Cow (NFR) |
+| 21:30 | **zwhkyx**: Candicorn (FR), French Bulldog (MFR), Kangaroo (FR), Dango Penguins (NFR), Goat (FR), Giant Anteater, Ride-A-Pet Potion | **Altnikks**: Cow (NFR) |
+| 21:30 | **Doggy_SecretDay1**: Tilcayo, Fly-A-Pet Potion ×2, Gemstone Egg | **Charliebrown_293**: Unicorn (MFR) |
 | 21:26 | **elves_2010**: Candyfloss Chick, Elephant (R), Arctic Fox (FR), Fly-A-Pet Potion, Pet Handler Pro Certificate | **4cosha**: Arctic Reindeer (FR) |
 | 21:26 | **Leahisnotfound**: Lebkuchilla, Scarecrow Crow | **Elmasinsano_392**: Dragonfruit Fox |
 | 21:26 | **Lookatmeange1**: Easter Bunny (M), Mochi Meow (M), Samoyed (MR), Onza (M) | **Mariyansofi**: Ride-A-Pet Potion ×7 |
@@ -47,13 +54,6 @@ _Updated 2026-12-21 21:26 UTC by the scrape workflow._
 | 21:26 | **Sillyseal_026**: Fly-A-Pet Potion | **sofia_xdxdxd**: Ice Cream Hermit Crab |
 | 21:26 | **Snowquey**: Fly-A-Pet Potion ×8, Pet Handler Pro Certificate | **Fedukova777**: Albino Monkey (FR) |
 | 21:26 | **teeminghysteria**: Ride-A-Pet Potion | **godmode_venice267**: Crystal Egg ×18 |
-| 21:26 | **lillybees3**: Ride-A-Pet Potion | **godmode_venice267**: Crystal Egg ×18 |
-| 21:26 | **72bzl**: Unicorn, Maneki-Neko | **0sit0legendari0**: Dragonfruit Fox |
-| 21:26 | **HahaTigrica**: Winged Horse (NFR) | **Soy_Giffany**: Fly-A-Pet Potion ×2 |
-| 21:26 | **maryaltacc_02**: Hot Doggo (R) ×2, Hot Doggo, Campfire Stories Mega Neon Paint | **Sxvmss**: Cryptid (FR), Munchkin Cat (FR), Ice Cream Cone Hat |
-| 21:26 | **kittycatz1329**: Pig (NFR) | **Sofixzz122**: Arctic Fox, Majestic Pony (NFR), Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 21:26 | **welovesleep21**: Harp Seal (MFR), Mule (MFR) | **fahrodupencheng**: Hare (MFR) |
-| 21:26 | **NuayyaYT**: Ermine (MFR) | **kdhnfhfh**: Ride-A-Pet Potion ×5 |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
