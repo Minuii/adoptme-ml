@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 08:26 UTC by the scrape workflow._
+_Updated 2026-12-21 08:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 08:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 69,944 | 2026-12-21T08:26 |
-| elve | 41 | 78,864 | 2026-12-21T08:25 |
+| amvgg | 41 | 70,102 | 2026-12-21T08:30 |
+| elve | 41 | 78,891 | 2026-12-21T08:31 |
 
-## AMVGG completed trades: 199,114 total
+## AMVGG completed trades: 199,119 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 1,505 |
+| 2026-12-21 | 1,510 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,6 +39,11 @@ _Updated 2026-12-21 08:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:30 | **MinsonsCanon**: Gecko Ducky (M) ×2 | **Ushi5528**: Ride-A-Pet Potion |
+| 08:30 | **lemur_live**: Lebkuchilla ×3 | **Jessy85600**: Ride-A-Pet Potion ×3 |
+| 08:30 | **Jessy85600**: Ride-A-Pet Potion ×2, Snowy Bear ×4 | **lamenYT**: Snowy Fox ×4 |
+| 08:30 | **08catman07**: Lebkuchilla | **Jessy85600**: Ride-A-Pet Potion |
+| 08:30 | **Crystal_xyts**: Corn Doggo | **zfjsfitst55**: Fly-A-Pet Potion |
 | 08:26 | **aguamexicana9**: Corn Doggo (MFR), Bready Necklace | **lolipopo_uwu**: Unicorn Horn, Rain Cloud Hat |
 | 08:26 | **simlexz**: Emu (NFR), Wyvern (NR), Bat (NF) | **zfjsfitst55**: Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 08:26 | **wskdaks**: Cow (MFR), Fly-A-Pet Potion ×2 | **higuysitskobe**: Turtle (FR) ×2, Dalmatian (FR) ×2, Pig (FR) ×2, Pig, Strawberry Penguin (FR), Elephant (R) |
@@ -49,11 +54,6 @@ _Updated 2026-12-21 08:26 UTC by the scrape workflow._
 | 08:26 | **GetCursedMwah**: Snowy Walrus | **Farm_hickk**: Purrowl |
 | 08:26 | **Ixberr2256**: Admin Abuse Egg ×18 | **TicTekkToee**: Ride-A-Pet Potion |
 | 08:26 | **Artem_21a2**: Flamingo (R), 2D Doggy (NR), Dodo | **bemyworl**: Turtle (FR) |
-| 08:26 | **lmLestrange**: Cryptid (NFR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR), Cow (FR), Strawberry Tortle (FR), Arctic Fox, Strawberry Hatchlings | **Computerdude127**: Giraffe (FR) |
-| 08:26 | **MedlinXalt**: Crocodile (FR), Arctic Dusk Dragon (NFR) | **08catman07**: Burger Bear (MFR), Cake Friend (MFR) |
-| 08:21 | **Kirillike777**: Alpaca (FR), Fly-A-Pet Potion ×2, Snowy Cookie | **Mexicoisthebest64**: Goose, Ride-A-Pet Potion |
-| 08:21 | **iaMatthieu1**: Unicorn (NR) | **defffsah**: Brown Bear (R) |
-| 08:21 | **155_Andrey**: Ride-A-Pet Potion | **LagnerVove**: Candy Cane Mega Neon Paint |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
