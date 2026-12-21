@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 19:01 UTC by the scrape workflow._
+_Updated 2026-12-21 19:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 19:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 91,722 | 2026-12-21T19:01 |
-| elve | 41 | 103,504 | 2026-12-21T19:01 |
+| amvgg | 41 | 92,077 | 2026-12-21T19:11 |
+| elve | 41 | 104,130 | 2026-12-21T19:10 |
 
-## AMVGG completed trades: 201,716 total
+## AMVGG completed trades: 201,721 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 4,107 |
+| 2026-12-21 | 4,112 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,6 +39,11 @@ _Updated 2026-12-21 19:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 19:06 | **luvsinzx**: Tiny Wings | **shadow_grey1234**: 2022 Birthday Confetti Cannon |
+| 19:06 | **M3ntaIIyUnstabIeGold**: Temple Friend | **luvsinzx**: Bee |
+| 19:06 | **chapa4ka579**: Halloween White Skeleton Dog ×8 | **Elmasinsano_392**: Fly-A-Pet Potion |
+| 19:06 | **fluffybunniii8**: Parrot (FR) | **gr4ylikesc4ts**: 2022 Birthday Party Hat, Alley Cat (MFR), Mini Pig (FR), Cabbit (FR), Ride-A-Pet Potion |
+| 19:06 | **TwiXq0**: S'mores Raccoon | **Mariyansofi**: Ride-A-Pet Potion |
 | 19:01 | **krytoutwix**: Jacobin Pigeon ×18 | **ambberfr3man**: Frog |
 | 19:01 | **busygonejellyfishing**: Turtle (NFR) | **lyncshen**: Mini Pig (FR) |
 | 19:01 | **TheCringeOreos**: Puffer Fish (MFR), Kookaburra (NR) | **gg_01841**: Husky (MFR) |
@@ -49,11 +54,6 @@ _Updated 2026-12-21 19:01 UTC by the scrape workflow._
 | 19:01 | **lifelessdll**: Alley Cat, Polar Bear, Chocolate Dutch Guinea Pig (FR), Chocolate Dutch Guinea Pig, Dango Penguins, Lebkuchilla ×2, Brown Springer Spaniel (NR), Black Springer Spaniel (NR), Chihuahua (N), Sushi Penguin, Sweetheart Rat, Koala, Hare, Gingerbread Reindeer, Amami Rabbit, Praying Mantis, Ezo Flying Squirrel (M) | **AngiluvsTaira**: Fairy Bat Dragon (FR) |
 | 19:01 | **elchris2008**: Alpaca (NFR), Turtle (FR), Happy Duckling (MR), Pet Handler Pro Certificate, Haetyphoon | **milmaviez1**: Parrot (FR) |
 | 19:01 | **cherrymoon4441**: Goose (R), Lion (R) | **NotSerpentine**: Dalmatian (FR) |
-| 19:01 | **the1_whoKill**: Jester Dragon (FR) | **valentina_nic90**: Lebkuchilla ×4 |
-| 19:01 | **KAGURACHAN1234**: Ruff, Glyptodon Van, Candle | **Polita721**: Butter Knife |
-| 19:01 | **Vallriena**: Parrot (NFR), Crow (NFR), Rainbow Maker | **Davy_Officiel**: Giraffe (FR), Cabbit (MFR) |
-| 19:01 | **l_ewes**: Green-Chested Pheasant (FR), Pain au Chat (N), Warthog (NR), Sloth (NR), Skunk (N), Clover Cow (R), Hamster (R), Royal Fairytale Egg | **Twishhex291**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion |
-| 19:01 | **dinuha99**: Mushroom Friend (R), Admin Abuse Box ×4 | **3FFEGREEG**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
