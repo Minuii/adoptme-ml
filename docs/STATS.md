@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 05:31 UTC by the scrape workflow._
+_Updated 2026-12-21 05:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 05:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 63,989 | 2026-12-21T05:30 |
-| elve | 41 | 72,243 | 2026-12-21T05:31 |
+| amvgg | 41 | 64,363 | 2026-12-21T05:41 |
+| elve | 41 | 72,674 | 2026-12-21T05:40 |
 
-## AMVGG completed trades: 198,653 total
+## AMVGG completed trades: 198,708 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 1,044 |
+| 2026-12-21 | 1,099 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 05:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:26 | **OBV1LUCA**: Goose (FR), Goose (R) ×3, Goose, Mini Pig (R), Alpaca (R), Cabbit, Elephant (NFR), Ride-A-Pet Potion | **bunnilvq**: Giraffe (FR) |
-| 05:26 | **Shayreen1234**: Ride-A-Pet Potion ×2 | **TreintaFleur**: Lebkuchilla ×2 |
-| 05:26 | **Omar2002548**: Strawberry Hatchlings ×4, Fire Foal ×14 | **knorwiq**: Strawberry Hatchlings (N) |
-| 05:26 | **ulya_vf**: Fairy Bat Dragon (FR) | **malimbs**: German Shepherd (M) |
-| 05:26 | **Shzxvr**: Diamond Dragon ×9 | **Jniretctliix**: Unicorn |
-| 05:26 | **earlylifecris7s**: Snowy Fox ×2 | **qworxop**: Ride-A-Pet Potion |
-| 05:26 | **tumulator**: Giant Panda (FR), Candyfloss Chick (NFR), Candicorn (NFR), Strawberry Tortle, Kitty Bat (MR) | **ilove_demi123**: Frost Dragon (FR) |
-| 05:26 | **OBVM1LLS_X0**: 2022 Birthday Confetti Cannon, Puppeteer Hand | **Strawwbry_bb**: 2022 Birthday Party Horn |
-| 05:26 | **orlika2009**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **Paipapaprapaa**: Unicorn ×6 |
-| 05:21 | **inquistorkitty26**: Bat (N), Kaijunior (N), Snowman (N) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 05:21 | **Real1st1337**: Ride-A-Pet Potion ×2 | **Itztassi2**: Christmas Spirit (NFR) |
-| 05:21 | **inquistorkitty26**: Sloth (FR), Dragonfly (N) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 05:21 | **Financial_issue**: Chocolate Dutch Guinea Pig (MFR), Jeff's Nametag, Fly-A-Pet Potion, Ride-A-Pet Potion ×6, Chihuahua | **cotte_czs**: Cabbit |
-| 05:21 | **KaysBack**: Goose (MFR), Cow (NFR), Malaysian Tapir (MFR), Ride-A-Pet Potion | **ImSorryDidIWin**: Alpaca (MFR) |
-| 05:21 | **dumme_kiwi**: Strawberry Shortcake Bat Dragon (FR), Lebkuchilla, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Erickztt16**: Goose (FR) |
+| 05:41 | **pantalonefan**: Kitsune, Wyvern ×3, Kaijunior ×2 | **lordityy**: Ride-A-Pet Potion |
+| 05:41 | **qprylle**: Axolotl (FR), Billy Goat, Firefly, Golden Albatross (R), Ice Moth Dragon, Squid, Hawk, Golden King Penguin (R), Golden Griffin (R) | **xSxaz00**: Ride-A-Pet Potion ×5 |
+| 05:41 | **xy3taa0**: Snowy Cookie ×3, Snowy Walrus ×2, Snowy Bear ×6, Hydra | **Wockillzzz2**: Ride-A-Pet Potion |
+| 05:41 | **Reveknalt1**: Ancient Dragon ×18 | **herfaklo**: Ride-A-Pet Potion |
+| 05:41 | **itsByte_hunter73**: Siamese Cat (FR), Munchkin Cat (FR) | **2boots20**: Cabbit (FR) |
+| 05:41 | **minusponda**: Cabbit (NR), 2D Kitty | **nothingtolegendaryJ**: Goose (NFR) |
+| 05:41 | **Rayyanhadif10**: Strawberry Hatchlings (R), Ride-A-Pet Potion, Pet Handler Pro Certificate | **Gluminnn**: Arctic Fox (FR) |
+| 05:41 | **asteryynn**: Turtle (FR) | **Aribugg0915**: Strawberry Hatchlings, Ghost (MFR), Nessie (FR), Royal Palace Spaniel (NFR), Tree Kangaroo (R), Dodo (FR), Dango Penguins, Ram (FR), Ram (R) |
+| 05:41 | **4curruptdd**: Ride-A-Pet Potion ×2 | **cotte_czs**: Snowshoe Hare (M) |
+| 05:41 | **Vanthoria**: Strawberry Hatchlings | **dagam78**: Arctic Fox |
+| 05:41 | **annikxas**: Strawberry Hatchlings ×4 | **dagam78**: Cow (FR) |
+| 05:41 | **asteryynn**: Kangaroo (FR) ×2 | **astra_ww8**: Cow (FR), Ride-A-Pet Potion ×3 |
+| 05:41 | **starlight_shimmers2**: Chihuahua (M) | **theonlybri_3**: Cow Calf (MFR) |
+| 05:41 | **LLLLLL1283**: Swan (MFR) | **Astro_Queen2749**: Siamese Cat (FR), Copycat |
+| 05:41 | **ImSorryDidIWin**: Ride-A-Pet Potion, Unicorn | **XzMonolds**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
