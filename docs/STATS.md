@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 15:55 UTC by the scrape workflow._
+_Updated 2026-12-21 16:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 15:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 85,206 | 2026-12-21T15:55 |
-| elve | 41 | 96,093 | 2026-12-21T15:55 |
+| amvgg | 41 | 85,358 | 2026-12-21T16:01 |
+| elve | 41 | 96,139 | 2026-12-21T16:01 |
 
-## AMVGG completed trades: 200,738 total
+## AMVGG completed trades: 200,743 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 3,129 |
+| 2026-12-21 | 3,134 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,6 +39,11 @@ _Updated 2026-12-21 15:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 16:01 | **muniradypa**: Fly-A-Pet Potion, Teddy Bear Friend (N), Camel (N) | **ac5npi**: Ride-A-Pet Potion ×2 |
+| 16:01 | **Kai_BR3TT**: Ride-A-Pet Potion | **VeroNika174174**: Lebkuchilla |
+| 16:01 | **camilla_preety678**: Candy Hare (MFR) | **12kyanni12k**: S'mores Raccoon (MFR), Mini Schnauzer (MFR), Pet Handler Pro Certificate |
+| 16:01 | **BR4Y4N1027**: Fly-A-Pet Potion | **L0V3L1MXTTY**: Glider |
+| 16:01 | **cjay_pogi**: Guardian Lion (NFR), Golden Hamster (NFR) | **chikahisoka6**: Strawberry Hatchlings |
 | 15:55 | **hdhvdyjx**: Kelp Captain | **juli_ii2018**: Little Lamb (M) |
 | 15:55 | **hxhxjdnkdk2020**: Gemstone Egg ×4 | **xxevaplaysxxx**: Fly-A-Pet Potion |
 | 15:55 | **RobloxIsLif3z**: Pet Handler Pro Certificate, Snowy Cookie, Snow Globe Box ×7 | **renn_123on**: Ride-A-Pet Potion ×2 |
@@ -49,11 +54,6 @@ _Updated 2026-12-21 15:55 UTC by the scrape workflow._
 | 15:55 | **bg_waa**: Albino Monkey (NFR), Kangaroo (MFR), Fairy Bat Dragon (NFR), Shark Puppy (FR), Munchkin Cat | **Dima_98909**: Owl (FR) |
 | 15:55 | **cya_adoptmechallange**: Ride-A-Pet Potion ×5 | **ilovecats674165**: Unicorn (NFR) |
 | 15:55 | **malaakin**: Jester Dragon | **Rugge_samu**: Snowy Fox ×6 |
-| 15:55 | **AnniePlayerOne**: Lebkuchilla | **zoriana595ty**: Ride-A-Pet Potion |
-| 15:55 | **xivitax0000**: Arctic Dusk Dragon (R), Fly-A-Pet Potion, Ride-A-Pet Potion, Pine Marten (N) | **elhonoodle**: Chocolate Dutch Guinea Pig (NR) |
-| 15:55 | **bbydollzs**: Ice Cube ×4, Cracked Egg ×5 | **lil1_xo**: Ice Cube (N) |
-| 15:55 | **onyx11414**: Cabbit (FR) | **wannabeadragon**: 2022 Birthday Party Hat, 2022 Birthday Cake |
-| 15:55 | **draike_tzu8262**: Thunderfisher ×5 | **chiromux**: Retired Egg ×18 |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
