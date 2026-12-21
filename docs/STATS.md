@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 02:41 UTC by the scrape workflow._
+_Updated 2026-12-21 02:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 02:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 58,482 | 2026-12-21T02:41 |
-| elve | 41 | 65,418 | 2026-12-21T02:40 |
+| amvgg | 41 | 58,659 | 2026-12-21T02:45 |
+| elve | 41 | 65,434 | 2026-12-21T02:45 |
 
-## AMVGG completed trades: 198,151 total
+## AMVGG completed trades: 198,175 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 542 |
+| 2026-12-21 | 566 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,41 +39,41 @@ _Updated 2026-12-21 02:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:41 | **stvrestial**: Ballet Swan (R), Strawberry Hatchlings (NR), Fly-A-Pet Potion | **No_puede19**: Nessie (NFR), Green Butterfly (MFR), Warthog (MR) |
-| 02:36 | **roblox_user_8741108891**: Lebkuchilla | **haru_amoe**: Ride-A-Pet Potion |
-| 02:36 | **mariarita2000**: Lunar Moon Bear (R) | **kozuuren**: Criosphinx (R) |
-| 02:36 | **Bebebebebbejsja**: Irish Elk (N) | **ggTyki9_00**: Ride-A-Pet Potion |
-| 02:36 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **10secondaccount_1**: Lebkuchilla |
-| 02:36 | **Annagames0593**: Cow (FR) | **lluevex**: Tree Kangaroo (MFR) |
-| 02:36 | **T0rturedSolaris**: German Shepherd (MFR) | **Kozumory**: Irish Elk (MFR), Toasty Red Panda (MR), Woolly Mammoth (MR) |
-| 02:36 | **cutiepieloly12**: Ladybug (MR), Pupcicle (N), Pangolin (M), Tree Sasquatch (M), Corgi (M), Violet Friend (M) | **ItsBoba_242**: Strawberry Hatchlings |
-| 02:36 | **viktoriapotrivay**: Lebkuchilla ×3 | **AYTLOON**: Ride-A-Pet Potion ×3 |
-| 02:36 | **vxmploser**: Groundhog (MFR), Toaster Hat | **sweetn6thing**: Field Mouse (MFR) |
-| 02:36 | **tea_mot1**: Kitty Bat (R), Chick | **itzz_Keys**: Ride-A-Pet Potion |
-| 02:36 | **C0xrbin**: Ride-A-Pet Potion ×18 | **heladitoooUnU**: Fly-A-Pet Potion ×10 |
-| 02:36 | **wIshmayq**: Ride-A-Pet Potion | **Bebebebebbejsja**: Crystal Egg ×18 |
-| 02:36 | **VannilleyyLamb**: Ice Cream Cone Hat, Ride-A-Pet Potion, Cotton Candy Hat | **Maruchita_com**: Irish Water Spaniel (R) |
-| 02:36 | **DJ_4348**: Bready Necklace, Purrowl | **unicornioflorlindo**: Lebkuchilla |
+| 02:45 | **Brooklyn_Ohio**: Cow (FR), Rain Cloud Hat, Pet Handler Pro Certificate | **st4rrysushi**: Alpaca (FR), Strawberry Tortle |
+| 02:45 | **eulien_37**: Chihuahua ×2, Pain au Chat | **QueenNeverCry1213**: Snow Globe Box ×18 |
+| 02:45 | **Djsjfjdndj**: Red Dutch Guinea Pig (NFR), Fly-A-Pet Potion ×2 | **SpinsStars_8**: Kangaroo (R) |
+| 02:45 | **SHAIRA_QUIZY**: Karate Gorilla | **nallaxqo**: Ride-A-Pet Potion |
+| 02:45 | **p1xZ0n**: Poodle (M) ×3 | **soliwis2**: Ride-A-Pet Potion |
+| 02:45 | **alina39482**: Candicorn (R) | **50yvl**: Border Collie (FR), Ride-A-Pet Potion ×2 |
+| 02:45 | **iloveyukimonocayde**: Sushi Penguin (MFR), Panda (MFR), Red Sand Dollar (MFR) | **qlltm**: Blue Dog (NFR), Moose Calf, Ballet Swan |
+| 02:45 | **josePC245**: Kangaroo, Pupcicle (MR), Snowy Cookie (N) | **AmandaSCXD**: Turtle (FR) |
+| 02:45 | **dagam78**: Cow (FR) | **GrindAccount_N1**: Strawberry Hatchlings ×4 |
+| 02:45 | **Lauricx1244**: Winged Tiger (R) | **Ladyromijuri**: Bunny Swirl (MFR) |
+| 02:45 | **st4rrysushi**: Alpaca, Fly-A-Pet Potion | **isxwseenen**: Alpaca (FR) |
+| 02:45 | **MARIAina_1**: Diamond Butterfly (NFR), Turtle (FR), Chocolate Dutch Guinea Pig (R) | **TheCringeOreos**: Crow (FR) |
+| 02:45 | **JOSUESINIBANANIN**: Cow (FR), Sugar Glider (FR), Copycat (R) | **st4rrysushi**: Rainbow Maker |
+| 02:45 | **renleaf090640**: Owl (FR) | **pollylemonlollyscwol**: Kangaroo (NFR), Kangaroo (NR), Peppermint Penguin (FR) ×2, Candyfloss Chick (FR), Fairy Bat Dragon (R), Kangaroo (FR) |
+| 02:45 | **Ball_lov3r21**: Elephant (R), Back Taco, Winter Fawn (M) | **rubydiamond11122**: Aurora Fox (NFR) |
 
-## Elvebredd value changes: 65,844 since 2023-09-16
+## Elvebredd value changes: 65,918 since 2023-09-16
 
 | When (UTC) | Item | Variant | Old | New |
 |---|---|---|---|---|
-| 2026-12-19 21:26 | Snowy Bear | mega fly ride | 3.25 | 2.8 |
-| 2026-12-19 21:26 | Snowy Bear | neon fly ride | 0.95 | 0.85 |
-| 2026-12-19 21:26 | Snowy Bear | default no potion | 0.05 | 0.03 |
-| 2026-12-19 21:26 | Gingerbread Friend | mega fly ride | 3.25 | 2.8 |
-| 2026-12-19 21:26 | Gingerbread Friend | neon fly ride | 0.95 | 0.85 |
-| 2026-12-19 21:26 | Gingerbread Friend | default no potion | 0.06 | 0.04 |
-| 2026-12-19 21:26 | Snowy Cookie | mega fly ride | 9.5 | 8.95 |
-| 2026-12-19 21:26 | Snowy Cookie | neon fly ride | 2.4 | 2.25 |
-| 2026-12-19 21:26 | Snowy Cookie | default no potion | 0.28 | 0.25 |
-| 2026-12-19 21:26 | Snowy Walrus | mega fly ride | 5.25 | 4.5 |
-| 2026-12-19 21:26 | Snowy Walrus | neon fly ride | 1.35 | 1.2 |
-| 2026-12-19 21:26 | Snowy Walrus | default no potion | 0.12 | 0.09 |
-| 2026-12-19 21:26 | Frost Dragon Headband | default no potion | 36 | 34 |
-| 2026-12-19 21:26 | Frost Dragon Collar | default no potion | 55 | 50 |
-| 2026-12-19 21:26 | Frost Dragon Backpack | default no potion | 80 | 72 |
+| 2026-12-21 01:42 | Snowy Cookie | mega fly ride | 8.95 | 8 |
+| 2026-12-21 01:42 | Snowy Cookie | neon fly ride | 2.25 | 2 |
+| 2026-12-21 01:42 | Snowy Cookie | default no potion | 0.25 | 0.2 |
+| 2026-12-21 01:42 | Snowy Walrus | mega fly ride | 4.5 | 3.5 |
+| 2026-12-21 01:42 | Snowy Walrus | neon fly ride | 1.2 | 1 |
+| 2026-12-21 01:42 | Snowy Walrus | default no potion | 0.09 | 0.05 |
+| 2026-12-21 01:42 | Frost Dragon Headband | default no potion | 34 | 28 |
+| 2026-12-21 01:42 | Frost Dragon Collar | default no potion | 50 | 44 |
+| 2026-12-21 01:42 | Frost Dragon Backpack | default no potion | 72 | 62 |
+| 2026-12-21 01:42 | Tilcayo | mega fly ride | 260 | 248 |
+| 2026-12-21 01:42 | Tilcayo | neon fly ride | 62 | 60 |
+| 2026-12-21 01:42 | Tilcayo | default no potion | 14 | 13.5 |
+| 2026-12-21 01:42 | Amethyst Penguin | mega fly ride | 1586 | 1570 |
+| 2026-12-21 01:42 | Amethyst Penguin | neon fly ride | 392 | 384 |
+| 2026-12-21 01:42 | Amethyst Penguin | default fly ride | 96 | 94 |
 
 ## AMVGG value changes: 9,463 since 2026-06-02
 
