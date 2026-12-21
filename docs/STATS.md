@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 20:16 UTC by the scrape workflow._
+_Updated 2026-12-21 20:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 20:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 94,540 | 2026-12-21T20:15 |
-| elve | 41 | 106,735 | 2026-12-21T20:16 |
+| amvgg | 41 | 94,912 | 2026-12-21T20:26 |
+| elve | 41 | 107,301 | 2026-12-21T20:25 |
 
-## AMVGG completed trades: 202,074 total
+## AMVGG completed trades: 202,128 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 4,465 |
+| 2026-12-21 | 4,519 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 20:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:15 | **sofiiiiiaka**: Strawberry Shortcake Ducky (N) | **undertarred_xm**: Ride-A-Pet Potion |
-| 20:15 | **xGracie_1234x**: Pink Cat (NFR), Tiny Wings | **Rena06012**: Sugar Glider (FR) |
-| 20:15 | **Pusheenthexat**: Great Pyrenees | **QU4CK1TT3N**: Crystal Egg ×15 |
-| 20:15 | **ashe_2006**: Flamingo (FR), Flamingo (R) | **dloxasteq2**: Cabbit (FR) |
-| 20:15 | **24vcelina**: Santa Hat | **FlowerH3artz**: Silverback Gorilla (FR) |
-| 20:15 | **kiraaqqw**: Goose (FR), Goose (R), Goose, Candyfloss Chick (R) | **playpretend2**: Crow (FR) |
-| 20:15 | **berrys_kittys**: Halo, Fly-A-Pet Potion, Ride-A-Pet Potion | **styIeher**: Cow (FR) |
-| 20:15 | **pristiinecat**: Alpaca (R), Dragonfruit Fox (MFR), Harp Seal (MR), Spring Bunny Hood | **itsmeRa3lyn**: Cryptid (FR) |
-| 20:15 | **itsmeRa3lyn**: Cryptid (FR), Alien Eyes Hat, Sugar Glider (FR), Sheeeeep (N) | **W1NT3R_991224**: Giant Panda (FR) |
-| 20:15 | **Lilly_Happy3006**: Goose (FR), Bunny Swirl (M), Ghost Bunny (MFR), Giant Anteater, Polar Bear, Polar Bear (R), Shrew, Maine Coon (MFR), Mule | **Siraj6118**: Cryptid (FR) |
-| 20:11 | **anihao17**: Frost Dragon (FR), Owl (NFR), Crocodile (NFR), Unicorn (MFR) | **alimohamd00**: Bat Dragon (FR) |
-| 20:11 | **liln0ri**: Lebkuchilla | **abrilxd244**: Ride-A-Pet Potion |
-| 20:11 | **MarilynBrandt953**: Cow (FR), Sheeeeep (NFR) | **ZzzTrades7**: Hive Backpack |
-| 20:11 | **ErikaLa_Proxd**: Arctic Fox (R) ×2 | **Vadim_going124**: Kangaroo (FR) |
-| 20:11 | **Starxoxtt2**: Candy Cane Mega Neon Paint, Frosty Glow Mega Neon Paint | **blossopeony**: Fly-A-Pet Potion |
+| 20:21 | **Sigmas_babygirl**: Candicorn, Ride-A-Pet Potion | **samyul10100**: Strawberry Hatchlings (FR), Strawberry Hatchlings (R) |
+| 20:21 | **Ana84frouzen**: Chihuahua (MR) | **Alphakitten803**: Owlbear (R), Lavender Dragon (FR) |
+| 20:21 | **GermanT_1**: Crystal Egg, Turtle (FR) ×2 | **kiyomi_1728**: Turtle (NFR) |
+| 20:21 | **evilcatsgomeow**: Giant Panda (FR) | **Snowyxplayzz**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR), Peppermint Penguin (FR), Strawberry Tortle |
+| 20:21 | **wikt0ria_xsv**: Ride-A-Pet Potion | **Comoestasyobuen2**: Kitty Biscuit ×2 |
+| 20:21 | **HahaTigrica**: Clover Cow (N) | **kokako113377**: Ride-A-Pet Potion |
+| 20:21 | **HelloSaydee**: Dango Penguins (M) | **pinkslime12345678**: Unicorn Horn |
+| 20:21 | **jujuloveunicorne**: Arctic Fox (R) | **Foodiephia1234**: Strawberry Hatchlings (FR) |
+| 20:21 | **tnyIia**: Waffle Wyrm (M), Rubber Ducky (M) | **wragom_fikk**: Pet Handler Pro Certificate |
+| 20:21 | **bse989**: Lion Cub (FR), Crocodile (R), Strawberry Hatchlings, Arctic Reindeer (FR), Tiny Wings, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **Uoooooorrrrr3**: Arctic Reindeer (NFR) |
+| 20:21 | **epicpulsechaos2024**: Arctic Fox (F) | **wragom_fikk**: Silverback Gorilla (FR), Ride-A-Pet Potion ×2 |
+| 20:21 | **ellielielielieee**: Rain Cloud Hat, Toaster Hat, Unicorn Backpack | **juli_ii2018**: Harp Seal (MFR) |
+| 20:21 | **GhostFusion70965**: Cow (FR) | **DioBrando_pidr**: Fly-A-Pet Potion ×18 |
+| 20:21 | **NomZixxx**: Cow (NFR) | **wragom_fikk**: Candyfloss Chick (NFR), Fly-A-Pet Potion |
+| 20:21 | **didlitown**: Mono-Moped | **Yumi_Rose8**: Fly-A-Pet Potion, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
