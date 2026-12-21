@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 01:56 UTC by the scrape workflow._
+_Updated 2026-12-21 02:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 01:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 56,923 | 2026-12-21T01:55 |
-| elve | 41 | 63,486 | 2026-12-21T01:55 |
+| amvgg | 41 | 57,092 | 2026-12-21T02:00 |
+| elve | 41 | 63,535 | 2026-12-21T02:01 |
 
-## AMVGG completed trades: 198,005 total
+## AMVGG completed trades: 198,033 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 396 |
+| 2026-12-21 | 424 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 01:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:55 | **qu3t3imp0rta_XD**: Lavender Dragon (NFR) | **GrindAccount_N1**: Velocirooster ×4 |
-| 01:55 | **model_kisses**: Cow (FR), Siamese Cat (FR), Lion (FR), Crocodile (FR), Munchkin Cat | **yourloversstaymyage3**: Cryptid (FR) |
-| 01:55 | **model_kisses**: Munchkin Cat | **mikanans**: Ride-A-Pet Potion ×11, Chocolate Dutch Guinea Pig |
-| 01:55 | **FIurryball1234**: Golden Penguin (NR), Winged Horse (NF), Ginger Cat (MFR) | **model_kisses**: Strawberry Tortle |
-| 01:55 | **lockefoo**: Crow (FR), Ride-A-Pet Potion ×12 | **sophzuki16**: Parrot (FR) |
-| 01:55 | **steYamil**: Latte Kitsune (FR), Fly-A-Pet Potion, King Penguin (N) | **LovingZayn23**: Jester Dragon (FR) |
-| 01:55 | **mlmilmcm**: Kangaroo (FR) | **tri_xx19**: 2022 Birthday Confetti Cannon, Lion Cub (R), Ride-A-Pet Potion |
-| 01:55 | **mlmilmcm**: Pupcake (NR), Mini Schnauzer (R), Forest Sprite (M), Kaijunior (NR) | **viktoriapotrivay**: Lebkuchilla ×4 |
-| 01:55 | **Pi5okhhcv**: Reindeer Dragon ×10 | **ninjamatteo2**: Ride-A-Pet Potion |
-| 01:55 | **elproXD_7v7**: Chihuahua ×15 | **TheCringeOreos**: Ride-A-Pet Potion ×3 |
-| 01:55 | **VikeShow7**: Pig (NR), Pig (R) ×2, Ride-A-Pet Potion | **PinkFlamingoPanda10**: Goose (FR) |
-| 01:55 | **abrilxd244**: Corgi (MR) | **ninjamatteo2**: Ride-A-Pet Potion |
-| 01:55 | **diana08759**: Phoenix Plush, Ice Cream Plush, Ukulele, Skull Drum, Panda Pal, Croc Plush, Cradle Stroller, Polar Bear Plush, Cookie Dough Plush, Banana Plush, Pizza Stroller, Cat Plush, Kangaroo Stroller, Bunny Plush, Elephant Plush, Octopus Plush, Netzooka | **L0NELYCHRISY**: Moose Calf (N) |
-| 01:55 | **El_black2020**: Snow Globe Box ×18 | **Flower_Power8706**: Ride-A-Pet Potion |
-| 01:55 | **elproXD_7v7**: Chihuahua ×10 | **1M1n_lvst**: Pet Handler Pro Certificate |
+| 02:00 | **caroesel**: Diamond Hamster (MFR), Lamb (MFR), Snowball Pet (MFR), Frost Phoenix (MFR) | **SOMbaddi26**: Diamond Amazon (MFR) |
+| 02:00 | **Dddfhjnk**: Strawberry Shortcake Bat Dragon (FR), Candicorn | **Aguiemiliano6**: Flamingo (FR), Elephant (FR), Unicorn Horn |
+| 02:00 | **fantaiieesq**: Ride-A-Pet Potion, Angus Calf (M) | **iiNaomi_YTBR**: Pet Handler Pro Certificate |
+| 02:00 | **Lottiecake080**: Moon Rabbit (MFR), Irish Water Spaniel (R), Black Springer Spaniel (NF) | **n0tl1ia**: Turtle (FR) |
+| 02:00 | **MATT_2011901**: Cabbit (NFR) | **officially_stupid110**: Alpaca (FR), Unicorn Horn, Cabbit, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 02:00 | **fanndeMARINA**: Candyfloss Chick, Border Collie | **JaiStoleMyTacos**: Peppermint Penguin (FR) |
+| 02:00 | **gigicaina**: Snow Globe Box ×4 | **XxNikollxX5**: Chihuahua |
+| 02:00 | **eimrk55**: Lava Wolf ×2 | **tyjei736**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 02:00 | **XzCryptSQPuls3YzX143**: Owl (FR), Pig (R), Lamb (NFR), Water Rabbit (N) | **crown12256**: Cryptid (NFR) |
+| 02:00 | **Yupiterd**: Arctic Fox | **LoriDreamy123**: Ride-A-Pet Potion ×9 |
+| 02:00 | **POMAHA948**: Gold Circle Glasses, Strawberry Shortcake Bow, Pink Butterfly Wings, Purple & Green Beads, Human Feet Shoes | **PokieSophie89**: Chocolate Dutch Guinea Pig |
+| 02:00 | **Zeyndhan**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **niivce**: Tortuga de la Isla (R) |
+| 02:00 | **adoptmejourney83**: Ride-A-Pet Potion | **not_therealm33**: Blue Whale ×3, Ancient Dragon ×2, Sea Turtle, Huntsman Robin, Diamond Dragon, Purrowl |
+| 02:00 | **silenceddfeelings**: Count Slothula (N) | **iellyzavt**: Wooly Rhino |
+| 02:00 | **Antonipes**: Pet Handler Pro Certificate, Pomeranian (N) | **tannerisaprincess**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
