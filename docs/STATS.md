@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 22:26 UTC by the scrape workflow._
+_Updated 2026-12-21 22:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 22:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 99,443 | 2026-12-21T22:26 |
-| elve | 41 | 112,308 | 2026-12-21T22:25 |
+| amvgg | 41 | 99,650 | 2026-12-21T22:31 |
+| elve | 41 | 112,365 | 2026-12-21T22:31 |
 
-## AMVGG completed trades: 202,677 total
+## AMVGG completed trades: 202,686 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 5,068 |
+| 2026-12-21 | 5,077 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 22:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:31 | **Gogoguwu47**: Dalmatian (MFR) | **anime_freaktehee**: Frost Dragon (NFR), Chocolate Dutch Guinea Pig (MFR), Dragonfruit Fox (MFR) |
+| 22:31 | **anjofragil**: Red Dutch Guinea Pig (R), Chocolate Dutch Guinea Pig (R) | **Winklezinkle**: Fallow Deer (R) |
+| 22:31 | **izzyisntdizzyy**: Frostbite Bear | **jellyfish1248396**: Arctic Fox |
+| 22:31 | **alexdachampion48**: Reindeer Dragon | **XxDraco_GamerboyxX21**: Momma Moose |
+| 22:31 | **elhonoodle**: Cryptid (FR), Cryptid, Strawberry Shortcake Bat Dragon (FR), Siamese Cat (R) | **Flam3UltraRift39**: Frost Dragon (FR) |
+| 22:31 | **EthanNovaZoom2024**: Kangaroo (R) | **Snowquey**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
+| 22:31 | **masalhanimsss**: Spring Bunny Nose, Haetyphoon, Kappakid | **sensitive_oof**: Spring Bunny Hood |
+| 22:31 | **Dima_98909**: Dalmatian (FR), Cow, Brown Bear (R) | **Onyxfrogg**: Cryptid (FR) |
+| 22:31 | **Tuti89975**: Haetyphoon (NFR), Dog | **izxo_exe**: Strawberry Hatchlings, Fly-A-Pet Potion, Ram |
 | 22:26 | **jhamardtm**: Cryptid (FR), Purple Heart Glasses ×2, Bready Necklace, Glider | **benju_16**: Strawberry Shortcake Bat Dragon (NFR) |
 | 22:26 | **QueenNeverCry1213**: Goose (MFR), Rainbow Maker | **cheisrffeldo**: Mini Pig (MFR), Unicorn Horn |
 | 22:26 | **GrowGardenCharlie**: Owl (MFR) | **RealKrispyKris**: Frost Dragon (MFR), Parrot (FR), Turtle (FR) |
 | 22:26 | **evoo_luires**: Turtle (NFR), Arctic Fox (F), Arctic Fox (R) | **NOBIIIEEE11**: Cow ×2 |
 | 22:26 | **defaultplayer12450**: Strawberry Shortcake Bat Dragon (R) | **Retorn011**: Alpaca |
 | 22:26 | **Diec19Nuevec**: Alpaca | **24xJoys**: Cow (FR), Fly-A-Pet Potion |
-| 22:26 | **G0RDATRABA**: Frost Fury (R), Arctic Fox (R), Velocirooster | **Katya_1922**: Albino Monkey (FR) |
-| 22:26 | **Ashley616_XD**: Lion Cub (FR), Coyote | **OnlyMeOlia**: Swan (NFR) |
-| 22:26 | **Morgana_Chanxx**: Skelicorn (MFR), Panda (FR), Tuxedo Cat, Burger Bun Hat, Pupcicle, Ghostly Cat, Raccoon, Hydra, Maine Coon, Rainbow Trout (N), Stray Cat Dragon, Alicorn, Sheepdog Ducky (N), Princess Mare (N) | **Loyal_Sleep**: Strawberry Hatchlings (R) |
-| 22:26 | **1luvchloeee**: Cryptid (NFR), Owl (FR), Munchkin Cat (FR), Unicorn Horn | **1TZM3K4T**: Frost Dragon (NFR) |
-| 22:26 | **ItzzAnnNoob**: Snowy Cookie ×6 | **gerimancho**: Ride-A-Pet Potion |
-| 22:26 | **jennySKAIH**: Chocolate Chip Bat Dragon (FR), Sugar Glider (FR), Werewolf (FR), Strawberry Tortle (R), Spring Bunny Hood, Rose Quartz Glow Mega Neon Paint | **Adopacount**: Cryptid (FR) |
-| 22:26 | **Gap4481**: Pupcicle, Retired Egg | **CukiekawaiiYT**: Water Moon Bear ×4 |
-| 22:26 | **AD0RBSMARI**: Evil Unicorn (NFR), Crocodile (R), Fly-A-Pet Potion | **Lenny_Isales777**: Crow (FR), Goose (FR) |
-| 22:26 | **mhmmbrooke**: Elephant (FR) | **Jemmajustslayy**: Sushi Penguin (NR), Tan Chow-Chow (N), Choco Penguin (N), Punk Pony (N), Raccoon (MR), Coyote (MR), Dango Penguins (R) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
