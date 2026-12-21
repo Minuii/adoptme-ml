@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 06:26 UTC by the scrape workflow._
+_Updated 2026-12-21 06:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 06:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 65,927 | 2026-12-21T06:26 |
-| elve | 41 | 74,529 | 2026-12-21T06:25 |
+| amvgg | 41 | 66,082 | 2026-12-21T06:30 |
+| elve | 41 | 74,554 | 2026-12-21T06:31 |
 
-## AMVGG completed trades: 198,812 total
+## AMVGG completed trades: 198,824 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 1,203 |
+| 2026-12-21 | 1,215 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 06:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:30 | **Vsevolod_7661**: Teddy Bear Friend (M), Violet Friend (N) | **COCN_XNY**: Ride-A-Pet Potion |
+| 06:30 | **Nicoleta_Andreea666**: Angus Cow (M), Aye Aye (M) | **Gjhkgjhhfjhkjgl**: Ride-A-Pet Potion |
+| 06:30 | **Gavrysha_2011**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **thepurestunicorn**: Frost Fury (FR) |
+| 06:30 | **Gluminnn**: Fly-A-Pet Potion ×5 | **8enjineji**: Strawberry Hatchlings (FR) |
+| 06:30 | **EggPalAndFriends**: Sugar Glider (MFR), Goose (FR), Ride-A-Pet Potion | **XxAshleighGamingxX**: Mini Pig (MFR) |
+| 06:30 | **ellah_foxy**: Brown Springer Spaniel | **LIAXMLV**: Lebkuchilla |
+| 06:30 | **Hey_123846**: Arctic Dusk Dragon (MFR), Ice Cream Cone Hat, Pink Heart Glasses | **Hiitsurpookiefarrah**: Puffin (MFR) |
+| 06:30 | **RobloxIsLif3z**: Japanese Snow Fairy (M), Tree Frog (M) | **esther3lla**: Ride-A-Pet Potion |
+| 06:30 | **Rihana_changed**: Ride-A-Pet Potion | **si0ro**: Lebkuchilla |
+| 06:30 | **LoriDreamy123**: Cow (FR) ×2, Cow (R), Turtle (FR), Fairy Bat Dragon (FR), Kangaroo (FR), Candicorn (R) ×2, Candicorn, Crocodile (FR), Munchkin Cat (R), Pig (FR), Pig (R) | **luis_juega5**: Frost Dragon (FR) |
+| 06:30 | **ximblim123**: Silverback Gorilla (MFR), Cow (FR), Wooly Rhino (MR), Midnight Dragon (R) | **kaylamicmi**: Parrot (FR) |
+| 06:30 | **XxSniper_WolfyXx11**: Cow (FR), Ride-A-Pet Potion, Pet Handler Pro Certificate | **daamsel**: Cabbit |
 | 06:21 | **fantaiieesq**: Clownfish (N) | **bffmade**: Lebkuchilla |
 | 06:21 | **fatnekoi**: Snowy Fox ×18 | **ReoPoji**: Ride-A-Pet Potion ×6 |
 | 06:21 | **Moonylighties123**: Peppermint Penguin (MFR), Goose (MFR), Copycat (N) | **kaylamicmi**: Shadow Dragon (FR), Arctic Fox (MFR), Harp Seal (MFR), Cow |
-| 06:21 | **lambpris**: Crow (NFR), Parrot (FR), Cow (MFR), Honey Badger (MFR), Amami Rabbit (MFR), Ice Cream Cone Hat | **Cuteekaitlyn**: Cryptid (MFR) |
-| 06:21 | **chaluvxely**: Tiny Wings | **hojijiji7007**: Purple Butterfly, Lamb, German Shepherd, S'mores Raccoon ×2, Zombie Wolf, Tuxedo Cat, Water Rabbit, Count Slothula, Black Macaque, Musk Ox |
-| 06:21 | **xyzlunar2**: Giant Panda (FR), Jester Dragon (MFR) ×2, Ballet Swan (N), Fallow Deer (R) | **Miusa64**: Frost Dragon (FR) |
-| 06:21 | **teryyyrttgfy**: Ice Cream Cone Hat, Unicorn Backpack | **simplyr0saa**: Tiny Wings |
-| 06:21 | **FortnitePro360God**: Mini Pig (R) | **gulbertt**: Siamese Cat (R), Gecko (MR), Munchkin Cat (FR), Matcha Cat, Cerberus |
-| 06:21 | **admtradeonly**: Ride-A-Pet Potion | **yummymaks12**: Snow Globe Box ×18 |
-| 06:21 | **02_iiiSofi**: Ride-A-Pet Potion ×2, Water Rabbit | **poplif15**: Cheetah |
-| 06:21 | **mananinal**: Munchkin Cat (NR) | **pankrasiia**: Munchkin Cat ×2, Ride-A-Pet Potion ×8, Fly-A-Pet Potion |
-| 06:21 | **MommyMoofer**: Retired Egg ×5 | **pankrasiia**: Paint Sealer ×2 |
-| 06:21 | **mdmdnkevsjsvaj**: Candicorn | **exorriys**: Rain Cloud Hat, Therapy Dog (N), Crystal Egg ×3 |
-| 06:21 | **CorgisAre_Adorable**: Lion Cub (MFR), Cotton Candy Hat | **mhmmbrooke**: Bush Elephant (NFR), Lion Cub (NFR), Mermicorn, Groundhog, Ride-A-Pet Potion |
-| 06:21 | **Avoah_crystal**: Tiny Wings, Lebkuchilla, Munchkin Cat (R), Ride-A-Pet Potion ×2 | **Awawasjja**: Siamese Cat |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
