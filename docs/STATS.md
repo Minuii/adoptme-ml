@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 07:31 UTC by the scrape workflow._
+_Updated 2026-12-21 07:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 07:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 68,129 | 2026-12-21T07:30 |
-| elve | 41 | 76,610 | 2026-12-21T07:31 |
+| amvgg | 41 | 68,463 | 2026-12-21T07:41 |
+| elve | 41 | 77,156 | 2026-12-21T07:40 |
 
-## AMVGG completed trades: 198,947 total
+## AMVGG completed trades: 199,003 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 1,338 |
+| 2026-12-21 | 1,394 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 07:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:21 | **ificial2345**: Candyfloss Chick (FR), Alley Cat (FR) | **taburetkablo**: Siamese Cat (R) |
-| 07:21 | **AlluringMomenti**: Strawberry Tortle (R), Strawberry Tortle (F) | **cuentasvacas4**: Turtle (FR) |
-| 07:21 | **Elijah7267**: Lebkuchilla | **kotemmim**: Unicorn |
-| 07:21 | **just_atrollhere**: Reindeer Dragon ×18 | **kaaris202300**: Pet Handler Pro Certificate |
-| 07:21 | **Humourous_Plays**: Sea Turtle (MFR) | **NotSweatyOnion**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
-| 07:21 | **freakygojo543**: Ride-A-Pet Potion, Ant | **just_atrollhere**: Crystal Egg ×12 |
-| 07:21 | **iiiPinkyBlossomx**: Crystal Egg ×18 | **24kk_Zayyy**: Ride-A-Pet Potion |
-| 07:15 | **LLLLLL1283**: Ballet Swan (R) ×2 | **mushromsubstrate**: Strawberry Hatchlings |
-| 07:15 | **ice_ido**: Alpaca (NFR), Turtle (R) | **sunpnkk**: Giant Panda (FR), 2022 Birthday Party Horn |
-| 07:15 | **nawfa_1212**: Glyptodon (NR), Ezo Flying Squirrel (N), Ride-A-Pet Potion ×2 | **S0L4R3C**: Unicorn (NR) |
-| 07:15 | **12214wrf**: Blue Cat Ear Headphones | **just_atrollhere**: Reindeer Dragon ×4 |
-| 07:15 | **Amiti63920**: Reindeer Dragon ×11 | **elize2315**: Ride-A-Pet Potion |
-| 07:15 | **albina_52uwu**: Goose (R), Happy Clam, Ride-A-Pet Potion | **elize2315**: Turtle (NFR) |
-| 07:15 | **michalandjaslene**: Tiny Wings, Ride-A-Pet Potion | **Roma_1234q**: Giant Cheetah Mount |
-| 07:15 | **C0xrbin**: Siamese Cat (R) | **dermo12327**: Crocodile (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 |
+| 07:41 | **Omar2002548**: Reindeer Dragon ×4 | **staranglehope3**: Snow Globe Box ×9 |
+| 07:41 | **Nicoleta_Andreea666**: Kid Goat (M) | **zfjsfitst55**: Fly-A-Pet Potion |
+| 07:41 | **a07lwl**: Arctic Fox (F), Ride-A-Pet Potion ×7 | **NotSweatyOnion**: Candicorn |
+| 07:41 | **xyzlunar2**: Majestic Pony (MFR), 2022 Birthday Party Hat, Tiny Wings ×4 | **xxhussxm**: Evil Unicorn (FR) |
+| 07:41 | **rasediva**: Fly-A-Pet Potion | **lcqkei**: Dango Penguins |
+| 07:41 | **Lerkooo_111**: Frost Dragon (FR), Mini Pig (FR), Goose (FR), Cow (FR), Pelican (FR), Turtle (FR), Albino Monkey (FR), Candicorn (FR), Jekyll Hydra (FR), Crocodile (R), Tilcayo, Winged Tiger (FR), Strawberry Hatchlings, 2022 Birthday 5 Badge | **krishold3r**: Shadow Dragon (FR) |
+| 07:41 | **Anelchik_i**: Turtle (FR), Yule Log Dog (N) | **IDFeelAnything**: Chocolate Dutch Guinea Pig (MFR) |
+| 07:41 | **w_dvni**: Strawberry Shortcake Bat Dragon (FR), Ring-Tailed Lemur, Strawberry Hatchlings | **H0LLYSHAUL**: Mini Pig (FR) |
+| 07:41 | **Varenik_126735**: Dragon (F), Snowy Bear (N), Starfish, Baku | **oxvivv**: Ride-A-Pet Potion |
+| 07:41 | **just_atrollhere**: Reindeer Dragon ×18 | **kenziewas_notfound**: Ride-A-Pet Potion ×2 |
+| 07:41 | **fufudvjfndj2**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion, Reindeer Dragon (N) | **Thatneyo**: Copycat (FR) |
+| 07:41 | **JsMiauMiau**: Sock Chew Toy, Snowball Launcher, Heart Balloon, Cookie Dough Plush ×3, Candle ×2, Banana Plush, Gift Throw Toy, Elf Plush, Turkey Plush, Santa Rattle, Ornament Throw Toy, Dragon Balloon | **zfjsfitst55**: Fly-A-Pet Potion |
+| 07:41 | **mhmmbrooke**: Lion Cub (MFR), Arctic Dusk Dragon (FR) | **astridhorizon**: Cabbit (NFR), 2022 Birthday Confetti Cannon |
+| 07:41 | **caroesel**: Caelum Cervi (MFR) | **astridhorizon**: Lion Cub (MFR) |
+| 07:41 | **digitalcatgrl**: Tutu | **payungoreng**: Leaf Hat |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
