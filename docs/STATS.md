@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 02:01 UTC by the scrape workflow._
+_Updated 2026-12-21 02:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 02:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 57,092 | 2026-12-21T02:00 |
-| elve | 41 | 63,535 | 2026-12-21T02:01 |
+| amvgg | 41 | 57,437 | 2026-12-21T02:11 |
+| elve | 41 | 64,156 | 2026-12-21T02:10 |
 
-## AMVGG completed trades: 198,033 total
+## AMVGG completed trades: 198,071 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 424 |
+| 2026-12-21 | 462 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 02:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:00 | **caroesel**: Diamond Hamster (MFR), Lamb (MFR), Snowball Pet (MFR), Frost Phoenix (MFR) | **SOMbaddi26**: Diamond Amazon (MFR) |
-| 02:00 | **Dddfhjnk**: Strawberry Shortcake Bat Dragon (FR), Candicorn | **Aguiemiliano6**: Flamingo (FR), Elephant (FR), Unicorn Horn |
-| 02:00 | **fantaiieesq**: Ride-A-Pet Potion, Angus Calf (M) | **iiNaomi_YTBR**: Pet Handler Pro Certificate |
-| 02:00 | **Lottiecake080**: Moon Rabbit (MFR), Irish Water Spaniel (R), Black Springer Spaniel (NF) | **n0tl1ia**: Turtle (FR) |
-| 02:00 | **MATT_2011901**: Cabbit (NFR) | **officially_stupid110**: Alpaca (FR), Unicorn Horn, Cabbit, Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 02:00 | **fanndeMARINA**: Candyfloss Chick, Border Collie | **JaiStoleMyTacos**: Peppermint Penguin (FR) |
-| 02:00 | **gigicaina**: Snow Globe Box ×4 | **XxNikollxX5**: Chihuahua |
-| 02:00 | **eimrk55**: Lava Wolf ×2 | **tyjei736**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 02:00 | **XzCryptSQPuls3YzX143**: Owl (FR), Pig (R), Lamb (NFR), Water Rabbit (N) | **crown12256**: Cryptid (NFR) |
-| 02:00 | **Yupiterd**: Arctic Fox | **LoriDreamy123**: Ride-A-Pet Potion ×9 |
-| 02:00 | **POMAHA948**: Gold Circle Glasses, Strawberry Shortcake Bow, Pink Butterfly Wings, Purple & Green Beads, Human Feet Shoes | **PokieSophie89**: Chocolate Dutch Guinea Pig |
-| 02:00 | **Zeyndhan**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **niivce**: Tortuga de la Isla (R) |
-| 02:00 | **adoptmejourney83**: Ride-A-Pet Potion | **not_therealm33**: Blue Whale ×3, Ancient Dragon ×2, Sea Turtle, Huntsman Robin, Diamond Dragon, Purrowl |
-| 02:00 | **silenceddfeelings**: Count Slothula (N) | **iellyzavt**: Wooly Rhino |
-| 02:00 | **Antonipes**: Pet Handler Pro Certificate, Pomeranian (N) | **tannerisaprincess**: Ride-A-Pet Potion ×2 |
+| 02:11 | **zzingzzing090221**: Cabbit | **Elmasinsano_392**: Fly-A-Pet Potion ×18 |
+| 02:11 | **jollyIewis**: Amami Rabbit (MFR) | **moonl1ghtJest3r**: Chipmunk (MFR), Pet Handler Pro Certificate |
+| 02:11 | **Amiti63920**: Snowy Cookie ×2, Snowy Cookie (N) | **H_e4vennnn**: Ride-A-Pet Potion |
+| 02:11 | **leoncitoUwU12345**: Cow (FR) | **briannaharp**: Jester Dragon (NR), Fly-A-Pet Potion ×2, Zombie Buffalo (FR) |
+| 02:11 | **viktoriapotrivay**: Pupcake (NR) | **Fidelia2131415**: Ride-A-Pet Potion ×2 |
+| 02:11 | **adoptmepoorplayer_19**: Ginger Cat (N), Ride-A-Pet Potion | **whistling246**: Chocolate Dutch Guinea Pig |
+| 02:11 | **Aguiemiliano6**: Crocodile, Unicorn | **lamiapatata150209**: Border Collie, Snowy Walrus (N), Snowy Cookie, Triple Stroller |
+| 02:11 | **adoptmepoorplayer_19**: Clockwork Mouse (M) ×2 | **Yiju0225**: Ride-A-Pet Potion |
+| 02:11 | **avervuu**: Lebkuchilla, Dragonfruit Fox, Chocolate Dutch Guinea Pig, Peachick (MFR), Ride-A-Pet Potion | **Ana84frouzen**: Arctic Fox |
+| 02:11 | **dasharrrka**: Cow (FR), Fairy Bat Dragon (FR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2, Strawberry Clip, Classic Trade Stand, Reindeer Dragon | **zzingzzing090221**: Hedgehog (R) |
+| 02:11 | **Shebby7771**: Ride-A-Pet Potion | **Naye0n_z**: Ezo Flying Squirrel ×16 |
+| 02:11 | **nnoixz**: Hooray ×10 | **RGAKL10**: Ride-A-Pet Potion ×2 |
+| 02:11 | **egorkreedsfan**: Kangaroo (FR) | **TwistedK1tty**: Ride-A-Pet Potion ×17, Fly-A-Pet Potion |
+| 02:11 | **SierraPlayzADM**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×3 | **melynagamer3**: Caterpillar |
+| 02:11 | **elvinjr88**: Ride-A-Pet Potion, Ancient Dragon, Alicorn, Orca | **anitis_baby**: Skele-Rex (R) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
