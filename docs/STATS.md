@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 00:31 UTC by the scrape workflow._
+_Updated 2026-12-21 00:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 00:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 53,771 | 2026-12-21T00:31 |
-| elve | 41 | 59,586 | 2026-12-21T00:31 |
+| amvgg | 41 | 54,155 | 2026-12-21T00:41 |
+| elve | 41 | 60,148 | 2026-12-21T00:40 |
 
-## AMVGG completed trades: 197,730 total
+## AMVGG completed trades: 197,769 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 121 |
+| 2026-12-21 | 160 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 00:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:31 | **Yannacel**: Influencer Gibbon (M) | **ItsDestination**: Maneki-Neko (MFR), Arctic Dusk Dragon (R) |
-| 00:31 | **AMINO4KA7U**: Pig (R), Chick Backpack | **Gentelman_winter**: Reindeer (FR), Llama (R), Glormy Dolphin (NR), Panda (R), White Sand Dollar (R), Christmas Pudding Pup (R), Hippo (R) |
-| 00:31 | **itscatnoirpeople**: Balloon Unicorn (MFR), Fly-A-Pet Potion | **Cinzsins**: Bat Dragon (FR), Shadow Dragon (FR), Parrot (NFR) |
-| 00:26 | **Santicosta4**: Strawberry Shortcake Bat Dragon (MFR) | **z1_u1**: Copycat (MFR) ×3, Copycat ×11 |
-| 00:26 | **ACNHgacha9382**: Aurora Fox (R) | **psycqrrl**: Cake Friend (N), Corn Doggo |
-| 00:26 | **P0PST4Rzzz1**: Haetyphoon | **RainbowRogerCookieFn**: Ride-A-Pet Potion ×2 |
-| 00:26 | **hiiiloveuallsomuhv**: Munchkin Cat (FR), Copycat (R), Spring Bunny Hood | **catcravingz**: Copycat (NFR) |
-| 00:26 | **hy_le0**: Pet Handler Pro Certificate, Royal Crown Carriage, Royal Egg ×10 | **lalizaxw**: Millionaire Mansion |
-| 00:26 | **draike_tzu8262**: Snowy Bear ×2 | **skymartinsky**: Retired Egg ×16 |
-| 00:26 | **l3in_d**: Snowy Fox ×3 | **taijhabaijha90**: Fly-A-Pet Potion |
-| 00:26 | **Ranitaisback**: Border Collie (R) | **Lacey_looloo124**: Christmas Pudding Pup (NFR) |
-| 00:26 | **JaiStoleMyTacos**: Alpaca (R) | **defaultplayer12450**: Peppermint Penguin (FR), Owlbear, Pancake Stack |
-| 00:26 | **CbonLesPates1**: Fly-A-Pet Potion ×3 | **LAROBIKYT**: Sheeeeep |
-| 00:26 | **Z4Z4LORD**: Strawberry Hatchlings (F), Clownfish | **Orchid62311**: Toaster Hat |
-| 00:26 | **1Biahsz_altx**: Ride-A-Pet Potion | **just_atrollhere**: Angus Cow (M) |
+| 00:41 | **Strawluvs_alt2**: Crocodile (NFR), Crocodile (R), Arctic Fox (R), Kangaroo (FR) | **Fartsinadvance**: Owlbear (MFR) |
+| 00:41 | **nnoixz**: Hooray ×5, Cracked Egg | **Miss_Hazelz33**: Snow Globe Box ×18 |
+| 00:41 | **zzingzzing090221**: Crow (R), 2022 Birthday Confetti Cannon, Ride-A-Pet Potion, Fly-A-Pet Potion | **Not_mymain930**: Parrot (FR) |
+| 00:41 | **gorethecure**: Moose Calf (MFR), Great Pyrenees (MR) | **loafactory**: Flash Weasel (MFR), Puffer Fish (MFR) |
+| 00:41 | **doungkk**: Ride-A-Pet Potion ×2 | **plushrafa**: Teleportation Potion |
+| 00:41 | **juliara080**: Sushi Penguin | **katejaynella06**: Lebkuchilla |
+| 00:41 | **AMINO4KA7U**: Ring-Tailed Lemur (NFR), Nutcracker Squirrel (N) | **Deamh_1**: Vanilla Penguin (R), Naga Dragon (R), Swan (FR), Polar Bear (FR), Owlbear (R), Arctic Fox (R) |
+| 00:41 | **hauntingyourscreams**: Lebkuchilla, Christmas Pudding Pup, Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Black-Footed Ferret (N) | **kittycake5550**: Arctic Fox |
+| 00:41 | **loboauuuu7**: Werewolf (FR) | **Usaiaiaaqs**: Tilcayo, Ride-A-Pet Potion |
+| 00:41 | **Eagle_Galaxy620**: Castle Hermit Crab (MFR), Silly Duck (MFR), Red Squirrel (MR) | **33cruze**: Alley Cat (MFR) |
+| 00:41 | **Iluvcatstheyarekool**: Fairy Bat Dragon (NFR), Cabbit (FR), Turtle (FR), Fairy Bat Dragon (FR), Lebkuchilla (N) | **followmyfollowing0**: Crow (FR) |
+| 00:41 | **princessnaviette**: Happy Clam, Kangaroo (FR) ×3, Turtle, Pig, Copycat, Fly-A-Pet Potion | **princess_pizzanice**: Evil Unicorn (FR) |
+| 00:41 | **riverdecay0**: Spring Bunny Hood | **EMiSBOTIQUE**: Toyshop House |
+| 00:41 | **Estrella_LissetteT**: Ride-A-Pet Potion, Dingo (N), Tuxedo Cat | **Koshka_Alinka8**: Fly-A-Pet Potion |
+| 00:41 | **jurenemarj**: Reindeer Dragon ×9 | **dreamzat_faiiryy**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
