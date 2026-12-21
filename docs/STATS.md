@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 02:46 UTC by the scrape workflow._
+_Updated 2026-12-21 02:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 02:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 58,659 | 2026-12-21T02:45 |
-| elve | 41 | 65,434 | 2026-12-21T02:45 |
+| amvgg | 41 | 59,000 | 2026-12-21T02:55 |
+| elve | 41 | 66,092 | 2026-12-21T02:55 |
 
-## AMVGG completed trades: 198,175 total
+## AMVGG completed trades: 198,186 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 566 |
+| 2026-12-21 | 577 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 02:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:50 | **k3a8y0a7**: Zombie Wolf (M), Werewolf (R), Winged Tiger (F) | **dmxdmoi**: Winged Tiger (NFR) |
+| 02:50 | **lxckynagi**: Reindeer Dragon ×12, 2026 Birthday Butterfly | **ItzzAnnNoob**: Ride-A-Pet Potion |
+| 02:50 | **donnotinteract**: Fly-A-Pet Potion ×6, Arctic Fox ×2, Jeff's Nametag | **TwistedK1tty**: Blue Dog (R), Kangaroo (FR) |
+| 02:50 | **Raymon_exe**: Peppermint Penguin | **Jellybeans_8789**: Cherry-On-Top, Fly-A-Pet Potion ×3 |
+| 02:50 | **Awawasjja**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Raymon_exe**: Goth Shoes |
+| 02:50 | **Domama413**: Alpaca (FR) | **alexvaultadpm**: Giant Anteater (NFR), Toaster Hat |
+| 02:50 | **Deamh_1**: Cabbit (FR) ×2 | **whimsyyblues**: Happy Clam (MFR), Munchkin Cat, Chocolate Dutch Guinea Pig (NR), Ride-A-Pet Potion |
+| 02:50 | **Elianaisthebesttt**: Ride-A-Pet Potion, Seafoam Butterfly (N), Sea Turtle (N) | **Lyscras**: Fly-A-Pet Potion |
+| 02:50 | **MidorySenpai12**: Snowy Cookie ×6 | **sweetlittlegf**: Ride-A-Pet Potion |
+| 02:50 | **Lyscras**: Chocolate Chip Bat Dragon (FR), Dango Penguins (N) | **freak2zeke**: Turtle (FR), Shark Puppy (FR) |
+| 02:50 | **abscbngma123456**: Crystal Egg ×18 | **TrixieLulamoon41**: Ride-A-Pet Potion |
 | 02:45 | **Brooklyn_Ohio**: Cow (FR), Rain Cloud Hat, Pet Handler Pro Certificate | **st4rrysushi**: Alpaca (FR), Strawberry Tortle |
 | 02:45 | **eulien_37**: Chihuahua ×2, Pain au Chat | **QueenNeverCry1213**: Snow Globe Box ×18 |
 | 02:45 | **Djsjfjdndj**: Red Dutch Guinea Pig (NFR), Fly-A-Pet Potion ×2 | **SpinsStars_8**: Kangaroo (R) |
 | 02:45 | **SHAIRA_QUIZY**: Karate Gorilla | **nallaxqo**: Ride-A-Pet Potion |
-| 02:45 | **p1xZ0n**: Poodle (M) ×3 | **soliwis2**: Ride-A-Pet Potion |
-| 02:45 | **alina39482**: Candicorn (R) | **50yvl**: Border Collie (FR), Ride-A-Pet Potion ×2 |
-| 02:45 | **iloveyukimonocayde**: Sushi Penguin (MFR), Panda (MFR), Red Sand Dollar (MFR) | **qlltm**: Blue Dog (NFR), Moose Calf, Ballet Swan |
-| 02:45 | **josePC245**: Kangaroo, Pupcicle (MR), Snowy Cookie (N) | **AmandaSCXD**: Turtle (FR) |
-| 02:45 | **dagam78**: Cow (FR) | **GrindAccount_N1**: Strawberry Hatchlings ×4 |
-| 02:45 | **Lauricx1244**: Winged Tiger (R) | **Ladyromijuri**: Bunny Swirl (MFR) |
-| 02:45 | **st4rrysushi**: Alpaca, Fly-A-Pet Potion | **isxwseenen**: Alpaca (FR) |
-| 02:45 | **MARIAina_1**: Diamond Butterfly (NFR), Turtle (FR), Chocolate Dutch Guinea Pig (R) | **TheCringeOreos**: Crow (FR) |
-| 02:45 | **JOSUESINIBANANIN**: Cow (FR), Sugar Glider (FR), Copycat (R) | **st4rrysushi**: Rainbow Maker |
-| 02:45 | **renleaf090640**: Owl (FR) | **pollylemonlollyscwol**: Kangaroo (NFR), Kangaroo (NR), Peppermint Penguin (FR) ×2, Candyfloss Chick (FR), Fairy Bat Dragon (R), Kangaroo (FR) |
-| 02:45 | **Ball_lov3r21**: Elephant (R), Back Taco, Winter Fawn (M) | **rubydiamond11122**: Aurora Fox (NFR) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
