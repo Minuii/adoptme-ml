@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 00:01 UTC by the scrape workflow._
+_Updated 2026-12-21 00:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 00:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 52,637 | 2026-12-21T00:01 |
-| elve | 41 | 58,312 | 2026-12-21T00:01 |
+| amvgg | 41 | 53,041 | 2026-12-21T00:11 |
+| elve | 41 | 58,962 | 2026-12-21T00:10 |
 
-## AMVGG completed trades: 197,636 total
+## AMVGG completed trades: 197,646 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 27 |
+| 2026-12-21 | 37 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 00:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:06 | **PolinaCt25**: Reindeer | **LookingForEmir_1234**: Ride-A-Pet Potion |
+| 00:06 | **sarasg250**: Mule (MFR), Dango Penguins (MFR) | **evescupid**: Ballet Swan (MFR) |
+| 00:06 | **Le_Mew0**: Dalmatian, Goose (FR), Blue Egg, Pink Egg, Corn Doggo (MR), Peacock (MR) | **ice_ido**: Glormy Leo (MFR) |
+| 00:06 | **AllDayAJtv**: Strawberry Shortcake Ducky (M) | **Yumi_Rose8**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 00:06 | **JsMiauMiau**: Bone Wings ×2, RB Battles Trophy Hat, Security Spotlight, Dumpling Friend Hat, Pink Instant Camera, Bee Hive, Founder's Crown, Ghost Hat, Purple Heart Glasses, Pink Designer Backpack | **cxrlos_tungsaur**: Fly-A-Pet Potion |
+| 00:06 | **playwildhay**: Giraffe (FR), Rainbow Maker, Halo, Prismatic Butterfly (MFR), Unicorn Horn, Tiny Wings, Ring-Tailed Lemur, Harp Seal, Candy Cane Mega Neon Paint, Candy Flare Mega Neon Paint | **RyukkHolder**: Shadow Dragon (FR) |
+| 00:06 | **CbonLesPates1**: 2022 Birthday Party Hat | **Aur0ralov**: Strawberry Hatchlings, Jester Dragon, Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Chihuahua (M) |
+| 00:06 | **Tottenhamnw**: Gemstone Egg ×9 | **Urannoyingmummy**: Jester Dragon (FR) |
+| 00:06 | **DuckyMuffinz**: Ride-A-Pet Potion, Fly-A-Pet Potion, Pet Handler Pro Certificate, Golden Lettuce, Candy Cane Mega Neon Paint, Frosty Glow Mega Neon Paint, Mermaid Splash Mega Neon Paint | **snyyyp**: Strawberry Hatchlings |
+| 00:06 | **TheRealAivlis**: Lebkuchilla ×7 | **tiharaxd11**: Strawberry Hatchlings |
 | 00:01 | **wldnsdlrnldudna**: Midnight Dragon (MR), Ride-A-Pet Potion | **1qwerty6709**: Rose Dragon (MFR), Border Collie, Tasmanian Devil (M), Dimorphodon (MFR), Pancake Stack |
 | 00:01 | **robloxcuanne13**: Lebkuchilla | **flower_raisa7**: Ride-A-Pet Potion |
 | 00:01 | **lukita1077**: Ride-A-Pet Potion ×2 | **marketkaaa_11**: Chihuahua ×8 |
 | 00:01 | **alexandmartinareg**: Siamese Cat (MFR), Pig (FR) | **sleepy_s0ren**: Parrot (FR) |
 | 00:01 | **Zeshot_07**: Fairy Bat Dragon (NFR), Peppermint Penguin (FR) | **sleepy_s0ren**: Strawberry Shortcake Bat Dragon (FR) ×2 |
-| 00:01 | **youchi_nagi**: Evil Unicorn (FR) | **Ilyastyconne**: Jousting Horse (MFR), Sugar Glider (FR), Tiny Wings, Fly-A-Pet Potion |
-| 00:01 | **Msmsmsmsjmsmsm8**: Black Macaque (NR) | **nallaxqo**: Lebkuchilla ×4 |
-| 00:01 | **dfwdragonfly**: Cow (FR), Cow (R), Sandwich Hat, Fly-A-Pet Potion | **FiresMiress**: Rainbow Maker |
-| 00:01 | **Joelzoz**: Strawberry Shortcake Bat Dragon (NFR) | **pinkprincess2469**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Flamingo (FR) |
-| 00:01 | **Shaneeiiie**: Ride-A-Pet Potion | **BRATZZZZZX**: Shadow Dragon Ducky (N) |
-| 00:01 | **strawberrykthv**: Reindeer Dragon (N), Reindeer Dragon ×17 | **hopia00**: Reindeer Dragon (M) |
-| 00:01 | **tomioka_giyuv1**: Owl (FR) | **elchris2008**: Arctic Reindeer (NFR), Goose (NFR) |
-| 00:01 | **J3LLY4H0LDer**: Chef Gorilla | **Shinebright122131**: Ride-A-Pet Potion |
-| 00:01 | **DragonClaw7314**: Frost Dragon (FR), Goose (FR), Frostbite Bear | **Cinzsins**: Cryptid (NFR), Many Mackerel (MFR) |
-| 00:01 | **kimmyjane93**: Ezo Flying Squirrel, Amami Rabbit, Purrowl, Wolpertinger (FR) | **PuppyGirlTheAwesome**: Catte |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
