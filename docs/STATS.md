@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 03:26 UTC by the scrape workflow._
+_Updated 2026-12-21 03:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 03:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 59,595 | 2026-12-21T03:25 |
-| elve | 41 | 66,812 | 2026-12-21T03:25 |
+| amvgg | 41 | 59,788 | 2026-12-21T03:30 |
+| elve | 41 | 66,842 | 2026-12-21T03:31 |
 
-## AMVGG completed trades: 198,280 total
+## AMVGG completed trades: 198,286 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 671 |
+| 2026-12-21 | 677 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,6 +39,12 @@ _Updated 2026-12-21 03:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:30 | **WolfiXdevilIpad**: Groundhog (FR), Brown Bear (R), Ms. Muffet (M) | **ClxudsandRxin**: Pupcicle (MFR) |
+| 03:30 | **angelhellololl**: Blue Butterfly (M), Shark Swimcap | **cutecookylover**: Chocolate Dutch Guinea Pig |
+| 03:30 | **Ladyromijuri**: Winged Tiger (R) | **angACM_M0**: Pig |
+| 03:30 | **PrincessArellia**: Cabbit (MFR), Goose (MFR), Alpaca (MFR), Parrot (NFR), Giraffe (FR), Sugar Glider (FR) | **ShadowBluWulf**: Bat Dragon (NFR) |
+| 03:30 | **A1waysB0r3d**: Harp Seal (MFR), Pancake Stack | **C0xrbin**: Angel Wings |
+| 03:30 | **SmileyCFD_515**: Arctic Fox (MFR), Santa Hat | **optibulbulprides**: Nessie (MFR) |
 | 03:25 | **fikaa_didi**: Llama (R) | **MXNTYSTAR**: Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 03:25 | **raspbeiiryy**: Strawberry Tortle | **Alexsandra22087**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×5 |
 | 03:25 | **ariitzuu**: Arctic Reindeer (FR), Shark Puppy (R) | **Vicky92022u8**: Kangaroo (R), Munchkin Cat (NR), Munchkin Cat (R) |
@@ -48,12 +54,6 @@ _Updated 2026-12-21 03:26 UTC by the scrape workflow._
 | 03:25 | **simplyr0saa**: Mini Pig (FR) | **the_cure0522**: Christmas Pudding Pup (MFR) |
 | 03:25 | **lolcryabtit6767**: Kangaroo (MFR), Hare (MR), Pain au Chat (MR) | **Xxskibidy67**: Strawberry Hatchlings (MFR) |
 | 03:25 | **pporcelainangel**: Ice Cream Hermit Crab (MFR), Nessie | **thekingoatttttt**: Alpaca (FR) |
-| 03:25 | **Barssformarss**: Brown Springer Spaniel (MR), Ghost Dog (MR) | **Lingling111206**: Silly Duck (MFR) |
-| 03:25 | **Omar2002548**: Fairy Bat Dragon (FR) | **AnaClara3009**: Ghost Vehicle |
-| 03:25 | **Itwillworkouttrust1**: Reindeer Dragon (M), Reindeer Dragon (N) | **AnaClara3009**: Strawberry Hatchlings |
-| 03:25 | **ixqsix**: Ribbon Seal ×4, Retired Egg ×2 | **soisomin**: Ribbon Seal (N) |
-| 03:25 | **Shzxvr**: Gemstone Egg ×2 | **valxmimx**: Ride-A-Pet Potion |
-| 03:25 | **ice_ido**: Cow (R) | **itIbIush**: Werewolf (NFR) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
