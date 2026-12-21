@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 14:01 UTC by the scrape workflow._
+_Updated 2026-12-21 14:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 14:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 81,093 | 2026-12-21T14:01 |
-| elve | 41 | 91,212 | 2026-12-21T14:01 |
+| amvgg | 41 | 81,455 | 2026-12-21T14:11 |
+| elve | 41 | 91,790 | 2026-12-21T14:10 |
 
-## AMVGG completed trades: 200,132 total
+## AMVGG completed trades: 200,168 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 2,523 |
+| 2026-12-21 | 2,559 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 14:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:01 | **Lola_ant34**: Fly-A-Pet Potion | **urdtdfhgklhljbk**: Ezo Flying Squirrel (M) |
-| 14:01 | **q0wwzxp**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 | **urdtdfhgklhljbk**: Pig (FR) |
-| 14:01 | **catiecatsi**: Christmas Pudding Pup (NFR) | **BambooIThink**: Latte Kitsune (NFR), Great Pyrenees (NFR) |
-| 14:01 | **Sanika211212**: Peppermint Penguin (R), Fly-A-Pet Potion, Robo Dog | **xyudrocher666**: Strawberry Hatchlings (NFR) |
-| 14:01 | **Petyr224**: Cow (NFR) | **DoraYAYAYA**: Turtle (NFR), Turtle (FR) |
-| 14:01 | **Asia_lies**: Binturong (MFR), Yeti (NR) | **4xilax**: Candyfloss Chick (R) |
-| 14:01 | **ingravved**: Snowy Fox, Snowy Cookie, Snowy Bear (N), Snowy Walrus ×2 | **Allona0122**: Ride-A-Pet Potion |
-| 14:01 | **beth_tam10ALT**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **ms_kusa0**: Spring Bunny Hood |
-| 14:01 | **Zqu1ll**: Frostbite Bear (R), Lamb | **saquuix**: Border Collie |
-| 14:01 | **amvggaltaccxox**: Turtle (FR) | **bbddppo78**: Chef Gorilla (MFR) |
-| 14:01 | **Shayreen1234**: Ride-A-Pet Potion ×3 | **poppiecuties**: Lebkuchilla ×3 |
-| 14:01 | **villatoro_17**: Strawberry Hatchlings | **angelbunis**: Ride-A-Pet Potion ×3, Pet Handler Pro Certificate, Cold Cube (M) |
-| 14:01 | **clalouetciedh**: Dragonfly ×18 | **VGLM05**: Ride-A-Pet Potion |
-| 14:01 | **carol90909xd**: Purrowl (N), Alicorn (N) | **Coplex_11**: Ride-A-Pet Potion |
-| 14:01 | **AndreyAtap**: Dalmatian (FR), Cow (FR) ×4, Chocolate Chip Bat Dragon (FR) | **Markopolisen9**: Strawberry Tortle (MFR) |
+| 14:06 | **PrincessA1496**: Ride-A-Pet Potion ×5 | **meextraeliza**: Aussie Egg |
+| 14:06 | **xxzyaltaccount**: Rain Cloud Hat | **CrystalGem_999**: Binturong (MR) |
+| 14:06 | **pawrcelainn**: Chocolate Dutch Guinea Pig (MFR), Ride-A-Pet Potion | **kitvez**: Lamb (MFR) |
+| 14:06 | **Xa_0qw**: Goose (F), Snow Cat (NR) | **margo_rinchik**: Hot Doggo (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 14:06 | **Robik11Bobik**: Zombie Wolf (MR), Kangaroo (R), Pink Betta Fish (MFR) | **igaao**: Strawberry Shortcake Bat Dragon (FR) |
+| 14:06 | **RBstela**: Border Collie (NFR) | **aloiv484**: Nessie (NR), Strawberry Tortle (FR), Arctic Fox |
+| 14:06 | **VGLM05**: Ride-A-Pet Potion | **LagnerVove**: Crimson Heatwave Mega Neon Paint |
+| 14:06 | **luvyerh**: Crocodile (R), Ride-A-Pet Potion | **08catman07**: Crocodile (FR) |
+| 14:06 | **n9ailj**: Garden Egg, Japan Egg, Crystal Egg ×2, Moon Egg, Royal Egg, Fairytale Egg ×4, Rubber Ducky (N), Tree Sasquatch (N) | **iDontKnowYou89844**: Ride-A-Pet Potion |
+| 14:06 | **Mheitz461o**: Strawberry Shortcake Ducky, Deinonychus, Prism Snake, Zombie Chick (N) | **restlesshills**: Tanuki (N) |
+| 14:06 | **08catman07**: Turtle (FR) | **Sharkpuppytofrost**: Golden Chow-Chow (M) |
+| 14:06 | **bigpetman9**: Aestus (MFR), Solaris (M) | **Robloxiana_xxx2011**: Aurora Fox (MFR) |
+| 14:06 | **ilove_milkywayss**: Lebkuchilla ×2 | **Shayreen1234**: Ride-A-Pet Potion ×2 |
+| 14:06 | **OPEX_OPESHIK1**: Ride-A-Pet Potion | **Alli_jenny6**: Onza (M) |
+| 14:06 | **xSaD_Zzx**: Fly-A-Pet Potion ×16, Pet Handler Pro Certificate ×2 | **Hermesfatty**: Cow (FR) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
