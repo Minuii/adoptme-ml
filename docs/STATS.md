@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 08:11 UTC by the scrape workflow._
+_Updated 2026-12-21 08:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 08:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 69,458 | 2026-12-21T08:11 |
-| elve | 41 | 78,274 | 2026-12-21T08:10 |
+| amvgg | 41 | 69,625 | 2026-12-21T08:16 |
+| elve | 41 | 78,315 | 2026-12-21T08:16 |
 
-## AMVGG completed trades: 199,083 total
+## AMVGG completed trades: 199,085 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 1,474 |
+| 2026-12-21 | 1,476 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,6 +39,8 @@ _Updated 2026-12-21 08:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:16 | **zxl0106**: Ride-A-Pet Potion, Fly-A-Pet Potion | **samael_12z**: Flower Truck |
+| 08:16 | **jzmeenkathebben**: Goose (R) | **samael_12z**: Siamese Cat (R), Munchkin Cat (R), Jellyfish |
 | 08:11 | **symon_jety**: Wing Hang Glider | **Melody_thebestq101**: Skeleton Winged Glider |
 | 08:11 | **wldnsdlrnldudna**: Lava Dragon (NFR), Tasmanian Devil (M), Wolf (MFR), Chick (MFR), Pancake Stack ×2, Turkey (FR) | **WaguriMywaifu1**: Alpaca (FR) |
 | 08:11 | **TMDung20**: Ride-A-Pet Potion ×3 | **Linka2812**: Jester Dragon |
@@ -52,8 +54,6 @@ _Updated 2026-12-21 08:11 UTC by the scrape workflow._
 | 08:11 | **fIuorines**: Shadow Dragon (MFR) | **leentimoz**: Giant Panda (MFR), Giraffe (FR), Dalmatian (NFR) |
 | 08:11 | **goId_ie**: Crow (FR), Siamese Cat (FR), Ornate Horned Frog (MR), Lebkuchilla, Ride-A-Pet Potion ×5, Banana Car, Choo Choo Train, Hoverboard | **maks06062000**: Candy Cannon |
 | 08:11 | **Waq1uxx**: Ride-A-Pet Potion, Fly-A-Pet Potion | **RobloxIsLif3z**: Great Pyrenees (NR) |
-| 08:11 | **zxl0106**: Ride-A-Pet Potion | **luubunnii**: Pom Pom Lemming (M) |
-| 08:11 | **dr1foreman**: Kangaroo (R), Fly-A-Pet Potion | **qw_0ex8**: Candyfloss Chick |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
