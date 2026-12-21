@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 14:31 UTC by the scrape workflow._
+_Updated 2026-12-21 14:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 14:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 82,125 | 2026-12-21T14:30 |
-| elve | 41 | 92,446 | 2026-12-21T14:31 |
+| amvgg | 41 | 82,468 | 2026-12-21T14:41 |
+| elve | 41 | 93,040 | 2026-12-21T14:40 |
 
-## AMVGG completed trades: 200,289 total
+## AMVGG completed trades: 200,310 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 2,680 |
+| 2026-12-21 | 2,701 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 14:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:30 | **Japvaxx**: Ride-A-Pet Potion | **Unicorn_ziqing**: Pancake Stack |
-| 14:30 | **Aeonne1380**: Candyfloss Chick (NFR), Ride-A-Pet Potion | **Pxstell_Starz**: Rainbow Maker |
-| 14:30 | **chiiizit**: Evil Rock (MFR), Black Chow-Chow (MFR) | **ms_kusa0**: Mule (MFR) |
-| 14:30 | **lxckynagi**: Snowy Fox ×4 | **SENKU12437**: Fly-A-Pet Potion |
-| 14:30 | **imuzoyu11**: Cabbit (FR), Cupid Dragon (FR), Leopard Cat (MR) | **xMaddieglolx**: Siamese Cat (NFR) |
-| 14:30 | **1nlouv**: Tiny Wings, Polar Bear, Shooting Star Board | **uziizvt**: French Bulldog (M) |
-| 14:30 | **MohamedAfj1**: Silverback Gorilla (MFR) | **joS2MASTER**: Owlbear (MFR), Undead Elk (M), Tiny Wings, Preppy Capuchin Monkey (M), Tarantula (M) |
-| 14:30 | **afissamuzfirah**: Ride-A-Pet Potion ×4 | **restfulll0ve**: Rose Dragon (R) |
-| 14:30 | **gag_gaag**: Jester Dragon | **foreverforethel**: Peahen (N) |
-| 14:30 | **Frits_Snoek**: Reindeer Dragon (N) ×2 | **maplesinautumn**: Reindeer Dragon ×10 |
-| 14:30 | **Notmyrealuser_hahaha**: Mule (N), Shark (R), Cuddly Candle (FR) | **restlesshills**: Kitty Bat (N), Skelicorn (MFR), Scarecrow Horse (N) |
-| 14:30 | **biyafleurxadm**: Crystal Egg ×18 | **chaedOOr**: Ride-A-Pet Potion |
-| 14:30 | **mortmila**: Arctic Fox (R), Fly-A-Pet Potion | **Just_Mattluo**: Pig (FR) |
-| 14:30 | **yourslouie**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4, Quokka | **X3yy22**: Arctic Fox (R) |
-| 14:30 | **Linwtx**: GoKart, Strawberry Clip, White Chef Hat | **joS2MASTER**: Diamond Amazon |
+| 14:41 | **gr4ylikesc4ts**: Crow (FR), Mini Pig (FR) | **libertad1103**: Alpaca (NFR), Cow (NFR) |
+| 14:41 | **carlitosuwuagua**: Mule (MFR) ×2, Spring Bunny Hood, Pet Handler Pro Certificate, Fly-A-Pet Potion, Ride-A-Pet Potion | **Cinzsins**: Dalmatian (FR) |
+| 14:41 | **iisakurarblx**: Goose (FR), Cabbit (R) | **XUnknown_nameless**: Mermicorn (NFR) |
+| 14:41 | **lunacakes_9911**: Pig (R) | **SyndromGG**: Unicorn (NFR) ×2 |
+| 14:41 | **1ThisIsMyAltAcc0unt**: Giant Panda (FR), Fly-A-Pet Potion ×2, Hare, Snow Monkey | **N0vaC0r3cPV0rt3xu126**: Crow (FR) |
+| 14:41 | **clalouetciedh**: Three Blind Mice ×12 | **qzeifnx_1**: Ride-A-Pet Potion |
+| 14:41 | **namii_oppa7**: Alley Cat (MFR), Ride-A-Pet Potion | **SsSxinyue**: Owlbear (NFR), Bunny Swirl (NFR), Red Dutch Guinea Pig (NR), Sakura Spirit (FR), Mistletroll (MFR), Spring Bunny Nose |
+| 14:41 | **namii_oppa7**: Spring Bunny Nose | **LagnerVove**: Candyfloss Mega Neon Paint, Amethyst Skies Mega Neon Paint, Candy Flare Mega Neon Paint |
+| 14:41 | **akardai**: Unicorn Backpack | **nottangel1na**: Space Fleet House |
+| 14:36 | **crzx_lrx**: Halloween Black Axe Guitar Accessory | **avablossom2009**: Fly-A-Pet Potion |
+| 14:36 | **killerman_xd1**: Crystal Egg ×18 | **Artloverpaintlover**: Ride-A-Pet Potion |
+| 14:36 | **lovelynica321**: Candicorn (FR), Strawberry Hatchlings | **Wolfffks**: Fairy Bat Dragon (FR) |
+| 14:36 | **Skygui777**: Haetae (NFR), Strawberry Hatchlings (FR), Propeller Hat, Fly-A-Pet Potion | **tw1nkle3788**: Parrot (NFR) |
+| 14:36 | **HarleysQuinn000YT**: Moon Egg | **ruru7783**: Dolphin |
+| 14:36 | **Vitek_228666**: Frost Dragon (FR) | **Kssu_ya13**: Cabbit (FR), Cow (FR) ×3, Turtle (FR) ×2, Candyfloss Chick (FR), Kangaroo (FR), Pig (FR), Elephant (FR) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
