@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 17:26 UTC by the scrape workflow._
+_Updated 2026-12-21 17:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 17:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 88,283 | 2026-12-21T17:26 |
-| elve | 41 | 99,890 | 2026-12-21T17:25 |
+| amvgg | 41 | 88,467 | 2026-12-21T17:31 |
+| elve | 41 | 99,942 | 2026-12-21T17:31 |
 
-## AMVGG completed trades: 201,180 total
+## AMVGG completed trades: 201,216 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 3,571 |
+| 2026-12-21 | 3,607 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 17:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:21 | **Raccoon_1991**: Jester Dragon (FR), Rhino (NFR), Hyena, Scorching Kaijunior (NR) | **Babysaja8273**: Kangaroo (FR) |
-| 17:21 | **Yourlocalbreadshore**: Bush Elephant (MFR), Sakura Spirit (MFR), Siamese Cat (NFR) | **VintageMaxx**: Crow (NFR), Mouse |
-| 17:21 | **Somebunniii**: Cryptid (NFR) | **King_x506**: Cabbit (NR), Rainbow Maker, Cabbit (FR), Pet Handler Pro Certificate |
-| 17:21 | **wrawixx**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×2, Pet Handler Pro Certificate ×3 | **WhiteJackk4**: Candicorn (FR) |
-| 17:21 | **lovessobutterfly**: Lion (FR) | **ilonka_128**: Sea Slug (FR), Ride-A-Pet Potion ×3 |
-| 17:21 | **popadastr000**: Copycat, Ride-A-Pet Potion ×5 | **FOR3VERL1LS**: Pig (R) |
-| 17:21 | **rokthe_rok**: Fly-A-Pet Potion | **shineforest123**: Ezo Flying Squirrel (M) |
-| 17:21 | **lucilopiparoii**: Gemstone Egg ×2 | **LagnerVove**: Blue Boohoo Mega Neon Paint |
-| 17:21 | **Shelly13128**: Jester Dragon (NFR), Matcha Cat (FR), Phoenix (NFR), Rose Dragon (R), Aurora Fox (R), Polar Bear, Pupcicle (NFR), Gemstone Egg, Pet Handler Pro Certificate ×2, Fly-A-Pet Potion ×3 | **LalayS2z**: Arctic Reindeer (FR) |
-| 17:21 | **Blueskii987**: Burger Bear | **vryxsian**: Snowshoe Hare (N), Pom Pom Lemming ×3 |
-| 17:21 | **love_cat6242**: Yule Log Dog (R) | **Pxstell_Starz**: Fly-A-Pet Potion |
-| 17:21 | **Dima_98909**: Albino Monkey (NFR), Fairy Bat Dragon (NFR), Kangaroo (MFR), Strawberry Shortcake Bat Dragon (FR), Peppermint Penguin, Shark Puppy (FR), Hedgehog (FR), Goose (FR) | **sunFoxoxx**: Giraffe (FR) |
-| 17:21 | **kikio123760**: Turtle (NFR), Goose, Cow (FR), Turtle (FR) | **pop3791020**: Crow (FR) |
-| 17:21 | **L1ndoB1ndo**: Striped Eggy, Floral Eggy (N), Dotted Eggy (N) ×4 | **ILoveBlack084**: Fly-A-Pet Potion |
-| 17:21 | **Pxstell_Starz**: Lebkuchilla (MFR) | **herisqoit**: Lebkuchilla ×18 |
+| 17:31 | **hukiss_i**: Puffin (NFR) | **shyb_0yalt**: Lebkuchilla ×12 |
+| 17:31 | **mamut_524**: Velocirooster (R), Chocolate Dutch Guinea Pig (R) | **qsnmnn**: Kookaburra |
+| 17:31 | **snowdrift18**: Cerberus (NFR), Dodo (NR), Ghost Chick (MR), Chipmunk (NR), Sabertooth (N), Matcha Cat (R) | **I_lovecats0233**: Fairy Bat Dragon (FR) |
+| 17:31 | **3L1EE**: Cow (FR), Arctic Reindeer (R) | **Genowefa_wow**: Kangaroo (MFR), Phoenix (NFR) |
+| 17:31 | **meg2270**: Parrot (FR), Rain Cloud Hat, Hare, Puptune (MFR) | **ZzzTrades7**: Balloon Unicorn (FR), Cow (FR), Spring Bunny Nose |
+| 17:31 | **fiz_meh**: Zeopod (N), Banded Palm Civet (N), Hammerhead Shark (N) | **MapleLull**: Ride-A-Pet Potion |
+| 17:31 | **m3rllw**: Diamond Unicorn, Black Tiger (NFR), Ancient Dragon | **unicat120712**: Ride-A-Pet Potion |
+| 17:31 | **DaniesMas16**: Turtle (FR), Pig (R) | **xmarlonx929**: Cow (FR) |
+| 17:31 | **kokoliam17**: Reindeer Dragon ×10 | **angeIlicc**: Dragonfruit Fox |
+| 17:31 | **AdoptamePoorToRichh**: Elephant (FR) | **defaultplayer12450**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
+| 17:31 | **lipt0n_T0p22867**: Zombie Buffalo (R) | **Nicole_5111**: Fly-A-Pet Potion ×3 |
+| 17:31 | **vicsatoriu**: Ride-A-Pet Potion | **godmode_venice267**: Crystal Egg ×18 |
+| 17:31 | **anglelord900**: Snowy Cookie | **C4T1231**: Reindeer Dragon |
+| 17:31 | **Ethtown123**: Cabbit (FR), Cabbit (R) | **MEGABABLGAM**: Munchkin Cat (N), Border Collie ×2, Arctic Fox (FR), Arctic Fox, Fly-A-Pet Potion, Turkey Plush |
+| 17:31 | **muniradypa**: Puffin | **Deeeshraa**: Arctic Dusk Dragon |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
