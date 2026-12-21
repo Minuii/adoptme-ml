@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 11:11 UTC by the scrape workflow._
+_Updated 2026-12-21 11:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 11:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 75,430 | 2026-12-21T11:11 |
-| elve | 41 | 84,891 | 2026-12-21T11:10 |
+| amvgg | 41 | 75,585 | 2026-12-21T11:15 |
+| elve | 41 | 84,934 | 2026-12-21T11:16 |
 
-## AMVGG completed trades: 199,554 total
+## AMVGG completed trades: 199,578 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 1,945 |
+| 2026-12-21 | 1,969 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 11:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:11 | **ataraksuu**: Golden Rat | **Restthethought**: Drake |
-| 11:11 | **Roblox_1Gal**: Glyptodon (N), Sabertooth (N), Villain Gibbon (N), Praying Mantis (N), 2025 Birthday Butterfly (M), Blue Butterfly (M) | **snowdrift18**: Chocolate Dutch Guinea Pig (N) |
-| 11:11 | **toploppp45**: Golden Griffin, Parakeet, Ms. Muffet | **sweetznoaa_rblx**: Snowshoe Hare ×2 |
-| 11:11 | **LastSurvivorss**: Sour Glider | **Ihope_youknow**: Orbweaver Glider |
-| 11:11 | **iaMatthieu1**: Turtle (R) | **Vxxtykorx**: Siamese Cat (R) |
-| 11:11 | **iaMatthieu1**: Arctic Fox | **al_isa122**: Spring Bunny Hood ×2 |
-| 11:11 | **DodyThePro54**: Onza (N) | **frs201109**: Retired Egg ×18 |
-| 11:11 | **Sofia653842**: Pain au Chat ×6 | **maygllik**: Ride-A-Pet Potion |
-| 11:11 | **lmgettingtired0fthis**: Ghostly Cat (MR) | **qzx_l0ss**: Phantom Dragon (R) |
-| 11:11 | **Vasilisa_srt**: Abyssinian Cat (M), Salamander (FR) | **maygllik**: Ride-A-Pet Potion |
-| 11:11 | **depressedoll**: Cattuccino (M) | **maygllik**: Ride-A-Pet Potion ×2 |
-| 11:11 | **Kavai_Summer3**: Longhorn Cow, Clover Cow, Bloodhound, Pomeranian, Singularity Beetle ×2, Summer Walrus, Sea Angel, Fanghorn Tortoise | **sasuska_22825**: Ride-A-Pet Potion |
-| 11:11 | **Artem_21a2**: Fairy Bat Dragon (FR) ×2, Elephant (FR), Pig (R) | **wskdaks**: Turtle (FR) ×3 |
-| 11:11 | **ZaneCrew12**: Diamond Unicorn ×9 | **ineedmochixc**: Fly-A-Pet Potion |
-| 11:11 | **ulyania411**: Turtle (FR), Pig, Pink Cat Ear Headphones, Butter Knife, Ezo Flying Squirrel (R), Ezo Flying Squirrel ×2, Lebkuchilla | **Sisya_typaya**: Alpaca |
+| 11:15 | **Destinyforreal2**: Queen Bee (MFR), Ride-A-Pet Potion | **App1e_ju1c33**: Cow (FR) |
+| 11:15 | **polya3825**: Burger Bear (F) | **Fidelia2131415**: Ride-A-Pet Potion |
+| 11:15 | **vtylka2287**: Samoyed (N), Old King Coal (N), Leopard Cat, Milk Choccybunny ×2 | **MapleLull**: Ride-A-Pet Potion |
+| 11:15 | **itjustalostcause**: Orca ×17 | **Nxlas_PlayzRblx**: Ride-A-Pet Potion |
+| 11:15 | **iaMatthieu1**: Shark Puppy (FR), Kitty Biscuit | **sunflower103512**: Fallow Deer, Strawberry Hatchlings (R) |
+| 11:15 | **zeejnaa**: Arctic Fox (MFR), Lavender Dragon (MFR), Swan (MFR), Golden King Penguin (MFR) | **Xxkitkat06**: Elephant (MFR) |
+| 11:15 | **PolinaCt25**: DJ Snooze (M), Blue Whale (N) | **chimalangel1**: Pet Handler Pro Certificate ×2 |
+| 11:15 | **cuthbertbean**: Crocodile (MFR), Chocolate Dutch Guinea Pig (MFR) | **Xxkitkat06**: Hare (MFR), Goat (MFR) |
+| 11:15 | **cbmelissa**: Enchanted Broomstick | **Brxtvnny**: Fly-A-Pet Potion |
+| 11:15 | **DRZeBRol**: Pig (FR), Copycat (FR), Aussie Egg, Highland Cow (FR), Lamb, Aestus (FR), Snow Owl (R) | **Doggy_SecretDay1**: Turtle (FR) |
+| 11:15 | **LumDayy**: Great Pyrenees (MR), Puppeteer Hand | **thecutecatma3**: Happy Duckling (MR), Ghost (MFR) |
+| 11:15 | **QueenofNerdssss**: Pelican (FR) | **Lewraynzz**: Head Chef, Santa Hat, Strawberry Penguin, Kappakid (M), Persian Cat (MFR), Ezo Flying Squirrel (NR) |
+| 11:15 | **taburetkablo**: Alley Cat (FR) | **luvyerh**: Fly-A-Pet Potion ×2 |
+| 11:15 | **wx8zqxx**: Blazing Lion Animated Sticker, Heart Hoverboard | **amvggalt1**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion |
+| 11:15 | **deadpo0l293**: Matcha Cat | **Popp_902**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
