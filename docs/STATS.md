@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 12:16 UTC by the scrape workflow._
+_Updated 2026-12-21 12:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 12:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 77,526 | 2026-12-21T12:15 |
-| elve | 41 | 87,231 | 2026-12-21T12:16 |
+| amvgg | 41 | 77,861 | 2026-12-21T12:26 |
+| elve | 41 | 87,714 | 2026-12-21T12:25 |
 
-## AMVGG completed trades: 199,758 total
+## AMVGG completed trades: 199,774 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 2,149 |
+| 2026-12-21 | 2,165 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 12:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:15 | **amerikayaaaah**: Yeti (MFR), Pudding Cat (MR), Clover Cow (MR), Frost Phoenix (NFR) | **Lola_ant34**: Cow (FR) |
-| 12:15 | **alt_izzynumberone**: Lavender Dragon (R) | **jam0khurt**: Ride-A-Pet Potion ×2 |
-| 12:15 | **raccoonybaloony**: Snowy Cookie ×8 | **Xmdc_gabriel72**: Ride-A-Pet Potion |
-| 12:15 | **aumanpu**: Tilcayo (R) | **pelemeshka2014**: Pig (R), Classic Trade Stand, Samoyed ×4 |
-| 12:15 | **so_imJoys**: Ride-A-Pet Potion, Admin Abuse Box | **IRhynie_123I**: Dango Penguins |
-| 12:15 | **Reveknalt1**: Ancient Dragon ×18 | **YourLocalTraderer**: Ride-A-Pet Potion |
-| 12:15 | **avokado_6001**: Billy Goat (N) | **Xxsunflower_watherxX**: Fly-A-Pet Potion |
-| 12:15 | **berrys_kittys**: 2022 Birthday Party Hat | **kaibodydump**: Red Sand Dollar (MFR), Spring Bunny Nose, Latte Kitsune |
-| 12:15 | **ungameablegaming**: Giraffe (NFR), Fallow Deer, Fly-A-Pet Potion, Ride-A-Pet Potion | **Krisps16**: Frost Dragon (FR), Crow (FR), Parrot (NFR) |
-| 12:15 | **VintageMaxx**: Goose (FR), Cabbit, Flamingo (FR) | **sirnasikkedioz**: Goat (MFR) |
-| 12:15 | **shi1vyr**: Ride-A-Pet Potion | **Iamlialina**: Cherry Blossom Flower Sticker ×18 |
-| 12:15 | **cuttiiesara**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 | **DalePearson8409**: Toaster Hat |
-| 12:15 | **bunny79399**: Goose (FR), Ride-A-Pet Potion ×5 | **xHaiitsAlexax**: Mini Pig (FR) |
-| 12:15 | **Kety222222222**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Jellybeans_8789**: Happy Clam |
-| 12:15 | **sunflower103512**: Shark Puppy (FR), Bready Necklace, White Chef Hat, Cattuccino | **tobirama20202009**: Border Collie (R) |
+| 12:21 | **tytyty_1357937**: Cabbit (FR), Ride-A-Pet Potion | **juan66670**: Strawberry Shortcake Bat Dragon (FR) |
+| 12:21 | **tifany_kats**: Ride-A-Pet Potion | **9_Aulx**: Leopard Shark |
+| 12:21 | **ydnarplasma**: Haetae (NFR), Strawberry Shortcake Bat Dragon (NFR), Candicorn ×2 | **Zam0cek**: Frost Dragon (NFR) |
+| 12:21 | **kuromibny**: Snowshoe Hare (M) | **daisyrose1357x**: Pet Handler Pro Certificate |
+| 12:21 | **randhawa00900**: Canadian Goose (MR) | **melinaftu**: Malaysian Tapir (MR) |
+| 12:21 | **molqrx**: Mini Pig (FR) | **rU27na**: Mini Pig |
+| 12:21 | **roblox_user_8676283275**: Diamond King Penguin (MFR), 2022 Birthday Party Horn | **ADORBSXREMY**: Glacier Moth (MFR) |
+| 12:21 | **Milk_Roblox3001**: Chihuahua ×16, Fly-A-Pet Potion, Ride-A-Pet Potion | **P3trobloxz**: Pupcake (M) |
+| 12:21 | **aurawlii**: Copycat, Hotdog Stand | **Higher_Tiers**: Ride-A-Pet Potion ×5, Douglas |
+| 12:21 | **WaguriMywaifu1**: Mini Pig (NFR), Cow (R) | **Xhaunnnnn**: Crow (FR) |
+| 12:21 | **cutetel350**: Dragon ×16 | **ReoPoji**: Ride-A-Pet Potion |
+| 12:21 | **Tena_IsPeakfr**: Mermicorn (R) | **Julee_Lov**: Harp Seal, Chocolate Dutch Guinea Pig, Lamb, Leopard Shark, Vanilla Penguin, Goldhorn, Flaming Fox, Brown Springer Spaniel, Catte ×3, Mini Schnauzer, Jellyfish, German Shepherd, Orange Butterfly, Red Sand Dollar, Ranger Beaver, Pupcake |
+| 12:21 | **ukekieran**: Ride-A-Pet Potion | **amvggaltaccxox**: Reindeer Dragon ×10 |
+| 12:21 | **realmp10007**: Frosty Glow Mega Neon Paint | **Deezpois**: Ride-A-Pet Potion |
+| 12:21 | **Computerdude127**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **001pelmen100**: Shrew (R) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
