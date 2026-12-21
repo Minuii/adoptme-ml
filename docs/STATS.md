@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 08:01 UTC by the scrape workflow._
+_Updated 2026-12-21 08:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 08:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 69,135 | 2026-12-21T08:01 |
-| elve | 41 | 77,767 | 2026-12-21T08:01 |
+| amvgg | 41 | 69,458 | 2026-12-21T08:11 |
+| elve | 41 | 78,274 | 2026-12-21T08:10 |
 
-## AMVGG completed trades: 199,035 total
+## AMVGG completed trades: 199,083 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 1,426 |
+| 2026-12-21 | 1,474 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:55 | **L1ndoB1ndo**: Ride-A-Pet Potion ×3 | **adorbsxmozzi**: Fly-A-Pet Potion ×2 |
-| 07:55 | **RyukkHolder**: Evil Unicorn (FR), Cryptid (FR), Kangaroo (NFR), Cabbit (FR) | **hana3hosn9**: Frost Dragon (FR) |
-| 07:55 | **Cynor0x**: Mini Pig (FR), Mini Pig (R) ×3, Rainbow Maker, Goose (FR), Goose (R) ×3, Mermicorn (R), Mermicorn, Turtle (FR), Moonbeam Peacock (F) | **elhonoodle**: Shadow Dragon (FR) |
-| 07:55 | **MrJanikwaOfficial**: Candicorn (R) | **cool_beans0077**: Strawberry Hatchlings (FR), Strawberry Hatchlings (R), Cattuccino (N), Lebkuchilla |
-| 07:55 | **3uuer**: Shrew (R), Strawberry Hatchlings, Fly-A-Pet Potion ×2, Dragonfruit Fox (R), Business Monkey (FR), Ride-A-Pet Potion ×3, Patchy Bear (M) | **lkmsdfw**: Candyfloss Chick (FR) |
-| 07:55 | **big_momma101dad**: Honey Badger (MFR) | **fabilikesyoux**: Groundhog (MFR), Binturong (MFR), Strawberry Hatchlings |
-| 07:55 | **ya_slay5**: Pterodactyl (MFR) | **aumanpu**: Maine Coon (M), Unicorn (R) |
-| 07:55 | **tonysciela**: Queen Bee (R) | **aleem13u**: Harp Seal |
-| 07:55 | **serafima271120**: Hammerhead Shark (MR) | **poortorichad0ptme012**: Ride-A-Pet Potion ×2 |
-| 07:55 | **kumaripaskangtakbo**: Fly-A-Pet Potion ×6, Lunar Moon Bear (R) | **vincecarlthe1**: Munchkin Cat |
-| 07:55 | **nzl0v**: Ride-A-Pet Potion ×17, Fly-A-Pet Potion | **cafelle2O2**: Kangaroo (FR) |
-| 07:55 | **v6mpireeee**: Pet Handler Pro Certificate ×4, Black Moon Bear (N) | **kalil4456**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
-| 07:55 | **AvaNari2010**: Queen Bee (MFR), Pupcicle (M) | **WaguriMywaifu1**: Cabbit (R) |
-| 07:55 | **08catman07**: Werewolf, Ride-A-Pet Potion ×2 | **Elmasinsano_392**: Ballet Swan (N) |
-| 07:55 | **Slaythekingsheart**: Ride-A-Pet Potion | **oxvivv**: Wooly Rhino |
+| 08:11 | **symon_jety**: Wing Hang Glider | **Melody_thebestq101**: Skeleton Winged Glider |
+| 08:11 | **wldnsdlrnldudna**: Lava Dragon (NFR), Tasmanian Devil (M), Wolf (MFR), Chick (MFR), Pancake Stack ×2, Turkey (FR) | **WaguriMywaifu1**: Alpaca (FR) |
+| 08:11 | **TMDung20**: Ride-A-Pet Potion ×3 | **Linka2812**: Jester Dragon |
+| 08:11 | **simlexz**: Alpaca (R) | **serafima271120**: Mermicorn, Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×5 |
+| 08:11 | **xXjampy7Xx**: Water Opossum (M), Ratatoskr (M), Burger Boots | **ZasminaKazonn**: Haetyphoon |
+| 08:11 | **Jdisoskdjdbd**: African Wild Dog (FR), Rainbow Maker | **1LYFIREX0**: Giant Panda (FR), Christmas Pudding Pup (MFR), Pupcake (NFR), Hare |
+| 08:11 | **RobloxIsLif3z**: Garden Snake (M), Angus Cow (N), Black Rhino (N), Mexican Wolf (N), Granny Wolf ×2 | **funny0rat_TV**: Ride-A-Pet Potion |
+| 08:11 | **FishandChipsQwQ**: Mecha Meow (MR), Arctic Fox, Ride-A-Pet Potion | **nameless_95**: Panda (MFR) |
+| 08:11 | **Angel_cute1339**: Fly-A-Pet Potion ×2 | **Polita721**: Eaten Donut, Star Sunglasses, White Chef Hat, Glamicorn Purse Pet, City Hat, Strawberry Shortcake Bow, Ice Cream Heels, Flying Fairy, Gold Circle Glasses |
+| 08:11 | **florence_23111**: Chocolate Dutch Guinea Pig | **LIAXMLV**: Moon Rabbit ×2 |
+| 08:11 | **fIuorines**: Shadow Dragon (MFR) | **leentimoz**: Giant Panda (MFR), Giraffe (FR), Dalmatian (NFR) |
+| 08:11 | **goId_ie**: Crow (FR), Siamese Cat (FR), Ornate Horned Frog (MR), Lebkuchilla, Ride-A-Pet Potion ×5, Banana Car, Choo Choo Train, Hoverboard | **maks06062000**: Candy Cannon |
+| 08:11 | **Waq1uxx**: Ride-A-Pet Potion, Fly-A-Pet Potion | **RobloxIsLif3z**: Great Pyrenees (NR) |
+| 08:11 | **zxl0106**: Ride-A-Pet Potion | **luubunnii**: Pom Pom Lemming (M) |
+| 08:11 | **dr1foreman**: Kangaroo (R), Fly-A-Pet Potion | **qw_0ex8**: Candyfloss Chick |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
