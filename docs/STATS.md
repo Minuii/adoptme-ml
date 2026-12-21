@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 02:56 UTC by the scrape workflow._
+_Updated 2026-12-21 03:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 02:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 59,000 | 2026-12-21T02:55 |
-| elve | 41 | 66,092 | 2026-12-21T02:55 |
+| amvgg | 41 | 59,175 | 2026-12-21T03:15 |
+| elve | 41 | 66,126 | 2026-12-21T03:16 |
 
-## AMVGG completed trades: 198,186 total
+## AMVGG completed trades: 198,246 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 577 |
+| 2026-12-21 | 637 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 02:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:50 | **k3a8y0a7**: Zombie Wolf (M), Werewolf (R), Winged Tiger (F) | **dmxdmoi**: Winged Tiger (NFR) |
-| 02:50 | **lxckynagi**: Reindeer Dragon ×12, 2026 Birthday Butterfly | **ItzzAnnNoob**: Ride-A-Pet Potion |
-| 02:50 | **donnotinteract**: Fly-A-Pet Potion ×6, Arctic Fox ×2, Jeff's Nametag | **TwistedK1tty**: Blue Dog (R), Kangaroo (FR) |
-| 02:50 | **Raymon_exe**: Peppermint Penguin | **Jellybeans_8789**: Cherry-On-Top, Fly-A-Pet Potion ×3 |
-| 02:50 | **Awawasjja**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Raymon_exe**: Goth Shoes |
-| 02:50 | **Domama413**: Alpaca (FR) | **alexvaultadpm**: Giant Anteater (NFR), Toaster Hat |
-| 02:50 | **Deamh_1**: Cabbit (FR) ×2 | **whimsyyblues**: Happy Clam (MFR), Munchkin Cat, Chocolate Dutch Guinea Pig (NR), Ride-A-Pet Potion |
-| 02:50 | **Elianaisthebesttt**: Ride-A-Pet Potion, Seafoam Butterfly (N), Sea Turtle (N) | **Lyscras**: Fly-A-Pet Potion |
-| 02:50 | **MidorySenpai12**: Snowy Cookie ×6 | **sweetlittlegf**: Ride-A-Pet Potion |
-| 02:50 | **Lyscras**: Chocolate Chip Bat Dragon (FR), Dango Penguins (N) | **freak2zeke**: Turtle (FR), Shark Puppy (FR) |
-| 02:50 | **abscbngma123456**: Crystal Egg ×18 | **TrixieLulamoon41**: Ride-A-Pet Potion |
-| 02:45 | **Brooklyn_Ohio**: Cow (FR), Rain Cloud Hat, Pet Handler Pro Certificate | **st4rrysushi**: Alpaca (FR), Strawberry Tortle |
-| 02:45 | **eulien_37**: Chihuahua ×2, Pain au Chat | **QueenNeverCry1213**: Snow Globe Box ×18 |
-| 02:45 | **Djsjfjdndj**: Red Dutch Guinea Pig (NFR), Fly-A-Pet Potion ×2 | **SpinsStars_8**: Kangaroo (R) |
-| 02:45 | **SHAIRA_QUIZY**: Karate Gorilla | **nallaxqo**: Ride-A-Pet Potion |
+| 03:15 | **medcive**: Fly-A-Pet Potion, Ride-A-Pet Potion ×5 | **TwistedK1tty**: Dango Penguins (NFR) |
+| 03:15 | **Mikaylamareex**: Candicorn (NFR), Frostbite Bear, Haetyphoon | **NotSweatyOnion**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings |
+| 03:15 | **Sweetleoxs**: Mini Pig | **alexvaultadpm**: Strawberry Hatchlings (NR), Strawberry Hatchlings, Strawberry Hatchlings (R) |
+| 03:15 | **ii_xcupid**: Munchkin Cat (MFR), Shark (MFR) | **crown12256**: Silverback Gorilla (MFR) |
+| 03:15 | **anote36**: Pig (FR), Strawberry Hatchlings (FR) | **THEKATARAWATER**: Nessie (NFR) |
+| 03:15 | **cya_adoptmechallange**: Ride-A-Pet Potion ×6 | **MRSWIFTI3**: Sakura Spirit (FR) |
+| 03:15 | **Ivkvkvbjknknlnchhc**: Lebkuchilla ×6, Fly-A-Pet Potion ×2 | **wakeuparii**: Strawberry Hatchlings |
+| 03:15 | **Sirswagalishsus**: Turtle (FR) ×2, Fallow Deer (R), Fly-A-Pet Potion | **3LL1SV1BE**: Strawberry Hatchlings (FR) ×3, Strawberry Hatchlings (R), Strawberry Hatchlings ×3 |
+| 03:15 | **maxxitoou**: Reindeer Dragon (N) | **luvlycalista**: Snow Globe Box ×18 |
+| 03:15 | **CEMEH_HOCKOB**: Unicorn, Crystal Egg | **KiLoProKH007**: Ride-A-Pet Potion |
+| 03:15 | **JAYKEYUU**: Border Collie (R), Strawberry Penguin (R) | **KinaToons**: 2022 Birthday Cake |
+| 03:15 | **shy0_X**: Sheeeeep, Strawberry Shortcake Bat Dragon (FR), Goose, Owlbear (FR) | **Miusa64**: Sheeeeep (MFR) |
+| 03:15 | **venvoker**: Strawberry Hatchlings ×5 | **alyskahh**: Goose (R) |
+| 03:15 | **dfsfsiofjisjigjierji**: Hot Doggo (R), Fly-A-Pet Potion, Gemstone Egg | **NotSweatyOnion**: Candicorn (NFR) |
+| 03:15 | **XxXPanda_Gamer586**: Dalmatian (FR), Elephant (R) | **Usuario30x**: Hedgehog (FR) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
