@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 13:46 UTC by the scrape workflow._
+_Updated 2026-12-21 13:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 13:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 80,587 | 2026-12-21T13:46 |
-| elve | 41 | 90,622 | 2026-12-21T13:46 |
+| amvgg | 41 | 80,923 | 2026-12-21T13:56 |
+| elve | 41 | 91,170 | 2026-12-21T13:55 |
 
-## AMVGG completed trades: 200,080 total
+## AMVGG completed trades: 200,105 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 2,471 |
+| 2026-12-21 | 2,496 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 13:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:46 | **yuumiuro**: Axolotl (FR) | **Yumi_Rose8**: Ride-A-Pet Potion ×2 |
-| 13:46 | **lunacakes_9911**: Reindeer Dragon ×10 | **bestiedreampet**: Ride-A-Pet Potion |
-| 13:46 | **Lisanka_pon**: Jekyll Hydra | **Toyatodoroki056**: Fairy Bat Dragon (FR) |
-| 13:46 | **KinaToons**: Harp Seal (MFR), Rain Cloud Hat | **dlhx_x**: Wood Pigeon (MFR) |
-| 13:46 | **rageuseTwT**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5 | **00099hh1**: Tiny Wings |
-| 13:46 | **Mnenormalno_0**: Cow (FR), Turtle (FR), Kangaroo (FR), Kangaroo (R), Lion (FR), Tiny Wings, Pig (FR), Border Collie (FR), Fly-A-Pet Potion | **00099hh1**: Crow (FR) |
-| 13:46 | **1tz_Miki**: Cabbit (NFR), Weevil (M), Bakeneko (MFR) | **lqvane**: Velocirooster (MFR), 2022 Birthday Cupcake Shoes, Dango Penguins, Fly-A-Pet Potion, Cow (FR), Toaster Hat |
-| 13:46 | **palimben203**: Strawberry Tortle, Munchkin Cat, Pig (R), Ride-A-Pet Potion | **trade_toshadow02**: Cow (FR) |
-| 13:46 | **Ddwkfmr**: Alpaca, Kangaroo (R), Elephant (R), Ride-A-Pet Potion | **bell_flowers**: Cow (NFR) |
-| 13:46 | **mushromsubstrate**: Strawberry Hatchlings | **valentina_nic90**: Jester Dragon (FR), Lebkuchilla ×3 |
-| 13:46 | **Kachitojero**: Bush Elephant (MFR) | **mikepower240508**: Hare (MFR), Alley Cat (MFR), Happy Clam (MFR), Great Pyrenees (MR) |
-| 13:46 | **lunicorncookies**: Paint Sealer ×18 | **AyoS3B**: Ride-A-Pet Potion |
-| 13:46 | **awhmace**: Lebkuchilla ×4, Space Whale (R) | **SHAIRA_QUIZY**: Lebkuchilla (N) |
-| 13:46 | **dashadkm**: Kangaroo (FR), Elf Hat, Spring Bunny Hood, Aussie Egg | **FiresMiress**: Mermicorn (FR) |
-| 13:46 | **ajdij39wq8d**: Cabbit (FR), Kangaroo (FR) | **Hello_Kitty20932**: Dalmatian (FR), Fly-A-Pet Potion |
+| 13:56 | **Sharkie0020**: Peppermint Penguin (FR), Lion Cub (R) | **Nastikstanos_2018**: Cabbit (FR) |
+| 13:56 | **Its_niginax**: Crystal Egg ×6 | **Thebossoflaughter**: Three Blind Mice (R) |
+| 13:56 | **Ugg2888**: Turtle (FR) | **943049209d**: Kangaroo (FR), Pet Handler Pro Certificate ×2, Ride-A-Pet Potion ×2 |
+| 13:56 | **m_uf1n**: Pangolin (M) | **dasha_123qwr**: Ride-A-Pet Potion |
+| 13:56 | **amvggxelveAlt**: Grim Dragon (R), Ice Cream Cone Hat, Chocolate Dutch Guinea Pig (NR), Unicorn Backpack | **A1waysB0r3d**: Angel Wings |
+| 13:56 | **itsnottt_mexx**: Paint Sealer ×18 | **Amvggelvee2**: Ride-A-Pet Potion |
+| 13:56 | **AnDrEy_PrOKiLlEr**: Angel Wings | **francii123417**: Spring Bunny Hood, Harp Seal (MFR) |
+| 13:56 | **6utszz**: Christmas Pudding Pup (NFR), Ride-A-Pet Potion | **ANDY_245780**: Polar Bear (NFR), Crystal Egg ×7 |
+| 13:56 | **archivebni**: Soccer Stadium | **S04LY**: Fly-A-Pet Potion |
+| 13:56 | **Ilovedarya35**: Alpaca | **AncientLady2**: Unicorn Horn, Ice Cream Cone Hat, Unicorn Backpack, Arctic Fox |
+| 13:56 | **Katkittymeowz**: Siamese Cat (R) | **v3zxsless**: Elephant (FR), Goat, Mule |
+| 13:56 | **VIKTORIA_STAr789**: Fairy Bat Dragon (FR), Pig (R), Zombie Buffalo (FR), Zombie Buffalo (R), Halloween White Ghost Dragon (FR), Tree Kangaroo, Fly-A-Pet Potion | **floqixiia**: Arctic Reindeer (FR) |
+| 13:56 | **Konras90**: Maine Coon (MFR) | **cutexindo**: Matcha Cat (R) |
+| 13:56 | **trade_toshadow02**: Pig (R), Fly-A-Pet Potion | **SOFIA_HAN7**: Strawberry Tortle |
+| 13:56 | **genirli**: Ride-A-Pet Potion ×2, Matcha Cat (FR) | **AHTOH67228**: Strawberry Hatchlings |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
