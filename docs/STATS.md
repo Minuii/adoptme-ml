@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 19:11 UTC by the scrape workflow._
+_Updated 2026-12-21 19:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 19:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 92,077 | 2026-12-21T19:11 |
-| elve | 41 | 104,130 | 2026-12-21T19:10 |
+| amvgg | 41 | 92,268 | 2026-12-21T19:15 |
+| elve | 41 | 104,179 | 2026-12-21T19:16 |
 
-## AMVGG completed trades: 201,721 total
+## AMVGG completed trades: 201,784 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 4,112 |
+| 2026-12-21 | 4,175 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 19:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:06 | **luvsinzx**: Tiny Wings | **shadow_grey1234**: 2022 Birthday Confetti Cannon |
-| 19:06 | **M3ntaIIyUnstabIeGold**: Temple Friend | **luvsinzx**: Bee |
-| 19:06 | **chapa4ka579**: Halloween White Skeleton Dog ×8 | **Elmasinsano_392**: Fly-A-Pet Potion |
-| 19:06 | **fluffybunniii8**: Parrot (FR) | **gr4ylikesc4ts**: 2022 Birthday Party Hat, Alley Cat (MFR), Mini Pig (FR), Cabbit (FR), Ride-A-Pet Potion |
-| 19:06 | **TwiXq0**: S'mores Raccoon | **Mariyansofi**: Ride-A-Pet Potion |
-| 19:01 | **krytoutwix**: Jacobin Pigeon ×18 | **ambberfr3man**: Frog |
-| 19:01 | **busygonejellyfishing**: Turtle (NFR) | **lyncshen**: Mini Pig (FR) |
-| 19:01 | **TheCringeOreos**: Puffer Fish (MFR), Kookaburra (NR) | **gg_01841**: Husky (MFR) |
-| 19:01 | **gg_01841**: Fly-A-Pet Potion | **m1lxnav**: Ezo Flying Squirrel (M) |
-| 19:01 | **jatikat**: Swan (NFR) | **OnlyMeOlia**: Fly-A-Pet Potion ×4 |
-| 19:01 | **Ranboo9875**: Fallow Deer (R) | **Jakey_Makeyy**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion |
-| 19:01 | **Alliexxzc**: Ride-A-Pet Potion | **ryisdebeste12**: Vanilla Penguin |
-| 19:01 | **lifelessdll**: Alley Cat, Polar Bear, Chocolate Dutch Guinea Pig (FR), Chocolate Dutch Guinea Pig, Dango Penguins, Lebkuchilla ×2, Brown Springer Spaniel (NR), Black Springer Spaniel (NR), Chihuahua (N), Sushi Penguin, Sweetheart Rat, Koala, Hare, Gingerbread Reindeer, Amami Rabbit, Praying Mantis, Ezo Flying Squirrel (M) | **AngiluvsTaira**: Fairy Bat Dragon (FR) |
-| 19:01 | **elchris2008**: Alpaca (NFR), Turtle (FR), Happy Duckling (MR), Pet Handler Pro Certificate, Haetyphoon | **milmaviez1**: Parrot (FR) |
-| 19:01 | **cherrymoon4441**: Goose (R), Lion (R) | **NotSerpentine**: Dalmatian (FR) |
+| 19:15 | **Xxfortnite401kxX**: Mermicorn (R) | **SonicLif3**: Elephant (FR), Shark Puppy (FR), Kiwi Kiwi (N) |
+| 19:15 | **vasek22112000**: Ocelot (M), Snowshoe Hare (N), Zebra (N), Camel (N), Ant (N) ×2, Mouse (N) | **cbjuegn**: Ride-A-Pet Potion |
+| 19:15 | **Josephiaaa0**: Mule (N) | **meibel_psycho**: Ballet Swan, Latte Kitsune |
+| 19:15 | **Dasha_567495**: Fairy Bat Dragon (FR) | **SonicLif3**: Turtle (FR) |
+| 19:15 | **a07lwl**: Pupcicle ×3 | **C0xrbin**: Ride-A-Pet Potion |
+| 19:15 | **ashsprda**: 2022 Birthday Cake, Unicorn Horn, Chameleon (N), Diamond Dragon (N), Diamond Griffin ×2 | **HuGe_123cAt**: Goose (R) |
+| 19:15 | **Chocxbunn**: Snowshoe Hare (N) ×2, Snowshoe Hare ×4 | **EatenBakery**: Ride-A-Pet Potion |
+| 19:15 | **mushroomsaremyfav2**: Dalmatian (MFR) | **Shhdhehdneirjndnd**: Rainbow Maker, Goose (FR) ×2, Cabbit (R), Mini Pig (FR), Hedgehog (FR), Mini Pig, Crow (FR) |
+| 19:15 | **hell00kittyy0000**: Candicorn (R), Cow Calf (NR) | **L3yxa1**: Rain Cloud Hat, Water Rabbit (N) |
+| 19:15 | **xXDreamqcloudsXx**: Lava Dragon (MFR), Cerberus (MFR), Kid Goat (MR) | **ise_0889**: Ballet Swan (MFR), Lebkuchilla (MR), Mochi Meow (MFR) |
+| 19:15 | **krovavaya_lyna**: Arctic Fox (R), Ride-A-Pet Potion ×2 | **MatiXD12306**: Shark Puppy |
+| 19:15 | **agato4kaLove**: Arctic Fox | **dodaliz**: Tilcayo |
+| 19:15 | **Miltkali_pop**: Snowy Walrus (N), Snowy Bear (N), Clockwork Mouse (N), Zebra (N), Mummy Spider (N), Clumpty (N), Mouse (N) | **Cutechances**: Ride-A-Pet Potion |
+| 19:15 | **AxtroUwUBanana**: Candicorn (FR), Dango Penguins (NR), Pancake Stack ×2, Spring Bunny Nose, Unicorn Backpack, Pet Handler Pro Certificate, Lebkuchilla, Fly-A-Pet Potion, Golden Lettuce | **Brooklyn_Ohio**: Alpaca (FR) |
+| 19:15 | **NastyRu2022**: Pet Handler Pro Certificate ×5, Fly-A-Pet Potion, Ride-A-Pet Potion | **TwiXq0**: Munchkin Cat (R) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
