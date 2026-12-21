@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 13:11 UTC by the scrape workflow._
+_Updated 2026-12-21 13:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 13:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 79,371 | 2026-12-21T13:11 |
-| elve | 41 | 89,345 | 2026-12-21T13:10 |
+| amvgg | 41 | 79,553 | 2026-12-21T13:15 |
+| elve | 41 | 89,403 | 2026-12-21T13:16 |
 
-## AMVGG completed trades: 199,935 total
+## AMVGG completed trades: 199,977 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 2,326 |
+| 2026-12-21 | 2,368 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 13:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:11 | **gosha_sovkaA**: Honey Badger (NFR), Strawberry Shortcake Bow | **nurik819**: Turtle (FR) |
-| 13:11 | **Klaysi_flayra**: Turtle (R) | **LoriDreamy123**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×6 |
-| 13:06 | **Aesd327398**: Gingerbread Reindeer | **vryxsian**: Snow Globe Box ×6 |
-| 13:06 | **s1ipknotlov3r**: Skelicorn ×3, Quokka (R), Shoebill | **Aexelles**: Ride-A-Pet Potion |
-| 13:06 | **Mira_8713**: Bloodhound (M) ×3, Dire Wolf (M) | **alex_858ig**: Tiny Wings |
-| 13:06 | **nana_angel145**: Alpaca (R), Peppermint Penguin (R), Turtle (FR) | **maxwertaq**: Goose (FR), Goose, Arctic Fox (FR) |
-| 13:06 | **UwUpichenkaUwU**: Goose (FR), Border Collie (R), Ride-A-Pet Potion ×2, Golden Unicorn (R) | **Amvgg_2357**: Cow (FR), Turtle (FR) |
-| 13:06 | **Usaiaiaaqs**: Arctic Reindeer (FR), Cow (FR), Fallow Deer (FR), Polar Bear (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **princessnaviette**: Evil Unicorn (FR) |
-| 13:06 | **2iurz**: Candyfloss Chick, 2022 Birthday Party Horn, Caterpillar, Tiny Wings, Pancake Stack | **uwvyuu**: Halloween White Ghost Dragon (MFR) |
-| 13:06 | **lacepistols**: Cryptid (NFR), Angel Wings ×2, Unicorn Horn, Spring Bunny Hood ×2, Rain Cloud Hat | **Vallriena**: Haetae (NFR) |
-| 13:06 | **TrevorIsLonely**: Strawberry Shortcake Bat Dragon (FR), Candicorn (FR), Ride-A-Pet Potion, Pain au Chat ×2, Royal Carriage | **human4691236**: Dalmatian (FR) |
-| 13:06 | **Vallriena**: Candyfloss Chick (NFR), Munchkin Cat (N) | **nvmnvmvnvmnvm**: Mini Pig (NFR) |
-| 13:06 | **qkrbed**: Turtle (FR) ×8 | **sleepy_s0ren**: Owl (FR) |
-| 13:06 | **JakeBoyzz3**: Sasquatch (MR) | **Mashka02015**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 13:06 | **SyndromGG**: Angus Calf (M) | **Plaza_p0toato**: Pet Handler Pro Certificate |
+| 13:15 | **Lola_ant34**: Fly-A-Pet Potion, Inmate Capuchin Monkey | **Ruqsye3213**: Snowshoe Hare (M) |
+| 13:15 | **gavinmrgoon**: Peppermint Penguin (FR), Ice Cream Cone Hat, Ride-A-Pet Potion | **155_Andrey**: Strawberry Shortcake Bat Dragon (FR) |
+| 13:15 | **jaysooo_ntu**: Kangaroo (FR) | **chaika_aa**: Candicorn (FR) |
+| 13:15 | **Dizzy_altxxx**: Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (R), Cow, Turtle (FR), Turtle (R), Kangaroo (FR), Munchkin Cat (NFR), Strawberry Shortcake Bat Dragon | **ElFanan_Asser**: Frost Dragon (FR) |
+| 13:15 | **aloiv484**: Tilcayo ×2 | **loiol1004**: Fly-A-Pet Potion ×10 |
+| 13:15 | **hails2780**: Sushi Penguin (M), Ride-A-Pet Potion | **24hour_Turtle**: Arctic Fox ×2 |
+| 13:15 | **hello_oliya**: Husky | **luvyerh**: Ride-A-Pet Potion |
+| 13:15 | **Dona1234535**: Strawberry Shortcake Bat Dragon (R) ×3, Goose (FR) | **yeetimaheadout7**: Parrot (FR) |
+| 13:15 | **Sarahisthegoat51**: Royal Mistletroll (MFR), Tiny Wings, Ride-A-Pet Potion | **Cinzsins**: Werewolf (MFR) |
+| 13:15 | **Mizu_Mizukii**: Arctic Reindeer (R) | **s_coki**: Goose (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 13:15 | **yourstrulyxia**: Munchkin Cat (NR), Red Dutch Guinea Pig (NR) | **AnnatheDoglol**: Goose (FR) |
+| 13:15 | **bloomysweetea**: Water Rabbit (MFR), Ride-A-Pet Potion | **QnJuegaEstoEn2025**: Kangaroo (R) |
+| 13:15 | **clalouetciedh**: Ancient Dragon ×16 | **Christmas67026**: Ride-A-Pet Potion |
+| 13:15 | **Raccoon41391**: Ride-A-Pet Potion, Ghost | **GabrielHeYuxuan769**: Reindeer Dragon ×12 |
+| 13:15 | **omarcusii**: Bush Elephant (NFR) | **pupfetiii**: Turtle (NFR) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
