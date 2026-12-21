@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 09:16 UTC by the scrape workflow._
+_Updated 2026-12-21 09:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 09:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 71,551 | 2026-12-21T09:15 |
-| elve | 41 | 80,531 | 2026-12-21T09:16 |
+| amvgg | 41 | 71,882 | 2026-12-21T09:26 |
+| elve | 41 | 80,979 | 2026-12-21T09:25 |
 
-## AMVGG completed trades: 199,245 total
+## AMVGG completed trades: 199,262 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 1,636 |
+| 2026-12-21 | 1,653 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 09:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:15 | **sleepjn_g**: Strawberry Hatchlings (FR), Ride-A-Pet Potion | **Gluminnn**: Pig |
-| 09:15 | **alipolinax**: Zombie Wolf | **Slaythekingsheart**: Ride-A-Pet Potion |
-| 09:15 | **undetected_shade**: Fly-A-Pet Potion ×5 | **Madlilz100**: Ride-A-Pet Potion ×9 |
-| 09:15 | **exlopal**: Unicorn Horn | **Megumi_hanabi**: Sushi Penguin (MFR) |
-| 09:15 | **09yaroslava2506**: Biodome Home | **caramelika0318**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 09:15 | **Win234323**: Snow Globe Box ×3 | **maiarbZ**: Bubblegeist |
-| 09:11 | **anjelitodelcielopet**: Panda Pal | **L0NELYCHRISY**: Pet Handler Pro Certificate |
-| 09:11 | **olesiaxxx1**: Waffle Wyrm (MR), Albino Monkey (FR), Nessie (R), Dolphin (NR), Shark (R), Dragonfruit Fox (R), Dragonfly (N), Reindeer Dragon, Toucan (F), Cuddly Candle (FR) | **08catman07**: Turtle (FR) |
-| 09:11 | **zephy664**: Moon Rabbit (MFR) | **ivybrown_idk**: Tuxedo Cat (MFR) |
-| 09:11 | **bunniscope**: Vanilla Penguin (MFR) | **itsyourbestiekato**: Unicorn Horn, Gingerbread Friend (M) |
-| 09:11 | **123Itz_Charlotte**: Ride-A-Pet Potion | **Aodpwsnwo**: Dango Penguins |
-| 09:11 | **nawbex**: Dango Penguins (MR), Shiba Inu (MFR), Clockwork Mouse (M), Ride-A-Pet Potion | **youarereallyobese**: Turtle (R) |
-| 09:11 | **ItsmeOhChanwoo**: Fly-A-Pet Potion | **iiiPinkyBlossomx**: Reindeer Dragon (N) ×3 |
-| 09:11 | **en_oooooo0**: Ride-A-Pet Potion ×3 | **vladmir175**: Black Widow (N) |
-| 09:11 | **Nastia_14729**: Polar Bear (FR) | **avryeu**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 09:26 | **NotSweatyOnion**: Arctic Fox (F) | **1_mHeart**: Ride-A-Pet Potion ×2, Frost Fury (FR), Fly-A-Pet Potion |
+| 09:26 | **lone_cookie**: Mermicorn (FR), Haetyphoon, Ride-A-Pet Potion ×3, Cockroach, Classic Teapot, Bunny (N) | **DollyLol17**: Diamond Butterfly (FR) |
+| 09:26 | **v3azza**: Unicorn Horn | **Mahsenua**: Kangaroo (FR), Ride-A-Pet Potion |
+| 09:26 | **zjgdhw**: Baku (R), Baku, Angus Bull, Alicorn ×2, Halloween Golden Mummy Cat, Goldhorn (R), Royal Capuchin Monkey, Glormy Dolphin, Fire Stallion ×4 | **FinnersFinn11**: Lebkuchilla, Ride-A-Pet Potion ×2, Snow Owl |
+| 09:26 | **lamenYT**: Wolf (N) | **UnicornPotatoelover**: Ride-A-Pet Potion |
+| 09:26 | **alisawwou**: Hedgehog (FR) | **Akame_mrr**: Dalmatian (FR), Pig (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Red Squirrel (R) |
+| 09:26 | **rainthatxx**: Owl (R) | **johnzyrus756**: Crow (FR), Goose (FR) |
+| 09:26 | **dearlyhenry**: Rain Cloud Hat ×3, Halo | **decayedgrief**: Rainbow Maker |
+| 09:26 | **Tuti89975**: Spring Bunny Feet | **f0rev3r_Rosy**: Fly-A-Pet Potion |
+| 09:26 | **Roblokx10298**: Caterpillar, Toaster Hat, Puptune (MFR), Spring Bunny Hood, Propeller Hat, Pancake Stack, Alien Eyes Hat, Cotton Candy Hat, Flaming Fox | **PARAZITKA14888**: Cabbit |
+| 09:26 | **Hiimassr**: Shadow Dragon (FR) | **Slim3_Inf3rno583**: Parrot (NFR), Owl (FR), Turtle (FR), Fly-A-Pet Potion |
+| 09:26 | **Layla999_gamer**: Frost Dragon (FR), Owl (FR) | **Slim3_Inf3rno583**: Owl (NFR) |
+| 09:26 | **Speeddrawaccaount2**: Amami Rabbit (M) | **roseygamergurl8**: Fly-A-Pet Potion ×5 |
+| 09:26 | **Ebere_lesile**: Turtle (FR), Silverback Gorilla (MFR), Pig | **Slim3_Inf3rno583**: Mechapup (MFR) |
+| 09:26 | **lbtmlover**: Dango Penguins, Royal Palace Spaniel (R) | **DalePearson8409**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
