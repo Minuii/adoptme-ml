@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 10:41 UTC by the scrape workflow._
+_Updated 2026-12-21 10:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 10:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 74,429 | 2026-12-21T10:41 |
-| elve | 41 | 83,821 | 2026-12-21T10:40 |
+| amvgg | 41 | 74,598 | 2026-12-21T10:45 |
+| elve | 41 | 83,838 | 2026-12-21T10:45 |
 
-## AMVGG completed trades: 199,468 total
+## AMVGG completed trades: 199,471 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 1,859 |
+| 2026-12-21 | 1,862 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,6 +39,9 @@ _Updated 2026-12-21 10:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:45 | **Anelchik_i**: Evil Unicorn (FR), Arctic Reindeer (NFR), Hedgehog (FR) | **qwepeejay123**: Frost Dragon (FR) |
+| 10:45 | **Sisya_typaya**: Munchkin Cat (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Bullfrog (F) | **sheepwoman128**: Candicorn (R) |
+| 10:45 | **shadowincool**: Peppermint Penguin (NFR), Mini Pig (FR) | **XxBluey_PlayzX**: Parrot (FR) |
 | 10:41 | **just_atrollhere**: Reindeer Dragon ×10 | **sonya_hello1230**: Ride-A-Pet Potion |
 | 10:41 | **elcob65**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Mislis_19**: Matcha Cat |
 | 10:41 | **cutetel350**: Snowy Walrus (M) | **Milanaantonenko**: Ride-A-Pet Potion |
@@ -51,9 +54,6 @@ _Updated 2026-12-21 10:41 UTC by the scrape workflow._
 | 10:41 | **SyndromGG**: Kiwi Kiwi (R), Momma Moose (N) | **vdlad9875**: Fly-A-Pet Potion |
 | 10:41 | **sashakorol12340987**: Poodle (NR), Palanquin Stroller, Rainbow Stroller | **vdlad9875**: Fly-A-Pet Potion |
 | 10:41 | **rezyyK**: Strawberry Hatchlings, Ride-A-Pet Potion, Fly-A-Pet Potion, Zombie Wolf | **Yupiterd**: Alley Cat (NR) |
-| 10:41 | **rurueirueiieoeo**: Ride-A-Pet Potion | **ArcticBlue276**: Mr. Whiskerpips ×3 |
-| 10:41 | **elcob65**: Ride-A-Pet Potion ×9 | **Zhafir20200**: Strawberry Hatchlings (FR) |
-| 10:41 | **LOVELYZ_LISA**: Snowy Cookie, Snowy Walrus ×8, Gemstone Egg | **Twinx033**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
