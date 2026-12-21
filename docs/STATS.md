@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 03:16 UTC by the scrape workflow._
+_Updated 2026-12-21 03:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 03:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 59,175 | 2026-12-21T03:15 |
-| elve | 41 | 66,126 | 2026-12-21T03:16 |
+| amvgg | 41 | 59,595 | 2026-12-21T03:25 |
+| elve | 41 | 66,812 | 2026-12-21T03:25 |
 
-## AMVGG completed trades: 198,246 total
+## AMVGG completed trades: 198,280 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 637 |
+| 2026-12-21 | 671 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 03:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:15 | **medcive**: Fly-A-Pet Potion, Ride-A-Pet Potion ×5 | **TwistedK1tty**: Dango Penguins (NFR) |
-| 03:15 | **Mikaylamareex**: Candicorn (NFR), Frostbite Bear, Haetyphoon | **NotSweatyOnion**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings |
-| 03:15 | **Sweetleoxs**: Mini Pig | **alexvaultadpm**: Strawberry Hatchlings (NR), Strawberry Hatchlings, Strawberry Hatchlings (R) |
-| 03:15 | **ii_xcupid**: Munchkin Cat (MFR), Shark (MFR) | **crown12256**: Silverback Gorilla (MFR) |
-| 03:15 | **anote36**: Pig (FR), Strawberry Hatchlings (FR) | **THEKATARAWATER**: Nessie (NFR) |
-| 03:15 | **cya_adoptmechallange**: Ride-A-Pet Potion ×6 | **MRSWIFTI3**: Sakura Spirit (FR) |
-| 03:15 | **Ivkvkvbjknknlnchhc**: Lebkuchilla ×6, Fly-A-Pet Potion ×2 | **wakeuparii**: Strawberry Hatchlings |
-| 03:15 | **Sirswagalishsus**: Turtle (FR) ×2, Fallow Deer (R), Fly-A-Pet Potion | **3LL1SV1BE**: Strawberry Hatchlings (FR) ×3, Strawberry Hatchlings (R), Strawberry Hatchlings ×3 |
-| 03:15 | **maxxitoou**: Reindeer Dragon (N) | **luvlycalista**: Snow Globe Box ×18 |
-| 03:15 | **CEMEH_HOCKOB**: Unicorn, Crystal Egg | **KiLoProKH007**: Ride-A-Pet Potion |
-| 03:15 | **JAYKEYUU**: Border Collie (R), Strawberry Penguin (R) | **KinaToons**: 2022 Birthday Cake |
-| 03:15 | **shy0_X**: Sheeeeep, Strawberry Shortcake Bat Dragon (FR), Goose, Owlbear (FR) | **Miusa64**: Sheeeeep (MFR) |
-| 03:15 | **venvoker**: Strawberry Hatchlings ×5 | **alyskahh**: Goose (R) |
-| 03:15 | **dfsfsiofjisjigjierji**: Hot Doggo (R), Fly-A-Pet Potion, Gemstone Egg | **NotSweatyOnion**: Candicorn (NFR) |
-| 03:15 | **XxXPanda_Gamer586**: Dalmatian (FR), Elephant (R) | **Usuario30x**: Hedgehog (FR) |
+| 03:25 | **fikaa_didi**: Llama (R) | **MXNTYSTAR**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 03:25 | **raspbeiiryy**: Strawberry Tortle | **Alexsandra22087**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×5 |
+| 03:25 | **ariitzuu**: Arctic Reindeer (FR), Shark Puppy (R) | **Vicky92022u8**: Kangaroo (R), Munchkin Cat (NR), Munchkin Cat (R) |
+| 03:25 | **human4691236**: Cryptid (FR) | **g1selleee_512**: Strawberry Shortcake Bat Dragon (NFR) |
+| 03:25 | **lxckynagi**: Reindeer Dragon ×12, 2026 Birthday Butterfly | **CheetahZapz**: Ride-A-Pet Potion |
+| 03:25 | **WhinyBuny**: Spring Bunny Feet ×5 | **manucraftyt01tina**: Strawberry Hatchlings |
+| 03:25 | **simplyr0saa**: Mini Pig (FR) | **the_cure0522**: Christmas Pudding Pup (MFR) |
+| 03:25 | **lolcryabtit6767**: Kangaroo (MFR), Hare (MR), Pain au Chat (MR) | **Xxskibidy67**: Strawberry Hatchlings (MFR) |
+| 03:25 | **pporcelainangel**: Ice Cream Hermit Crab (MFR), Nessie | **thekingoatttttt**: Alpaca (FR) |
+| 03:25 | **Barssformarss**: Brown Springer Spaniel (MR), Ghost Dog (MR) | **Lingling111206**: Silly Duck (MFR) |
+| 03:25 | **Omar2002548**: Fairy Bat Dragon (FR) | **AnaClara3009**: Ghost Vehicle |
+| 03:25 | **Itwillworkouttrust1**: Reindeer Dragon (M), Reindeer Dragon (N) | **AnaClara3009**: Strawberry Hatchlings |
+| 03:25 | **ixqsix**: Ribbon Seal ×4, Retired Egg ×2 | **soisomin**: Ribbon Seal (N) |
+| 03:25 | **Shzxvr**: Gemstone Egg ×2 | **valxmimx**: Ride-A-Pet Potion |
+| 03:25 | **ice_ido**: Cow (R) | **itIbIush**: Werewolf (NFR) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
