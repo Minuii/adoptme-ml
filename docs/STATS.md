@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 00:26 UTC by the scrape workflow._
+_Updated 2026-12-21 00:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 00:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 53,601 | 2026-12-21T00:25 |
-| elve | 41 | 59,527 | 2026-12-21T00:25 |
+| amvgg | 41 | 53,771 | 2026-12-21T00:31 |
+| elve | 41 | 59,586 | 2026-12-21T00:31 |
 
-## AMVGG completed trades: 197,727 total
+## AMVGG completed trades: 197,730 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 118 |
+| 2026-12-21 | 121 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,6 +39,9 @@ _Updated 2026-12-21 00:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:31 | **Yannacel**: Influencer Gibbon (M) | **ItsDestination**: Maneki-Neko (MFR), Arctic Dusk Dragon (R) |
+| 00:31 | **AMINO4KA7U**: Pig (R), Chick Backpack | **Gentelman_winter**: Reindeer (FR), Llama (R), Glormy Dolphin (NR), Panda (R), White Sand Dollar (R), Christmas Pudding Pup (R), Hippo (R) |
+| 00:31 | **itscatnoirpeople**: Balloon Unicorn (MFR), Fly-A-Pet Potion | **Cinzsins**: Bat Dragon (FR), Shadow Dragon (FR), Parrot (NFR) |
 | 00:26 | **Santicosta4**: Strawberry Shortcake Bat Dragon (MFR) | **z1_u1**: Copycat (MFR) ×3, Copycat ×11 |
 | 00:26 | **ACNHgacha9382**: Aurora Fox (R) | **psycqrrl**: Cake Friend (N), Corn Doggo |
 | 00:26 | **P0PST4Rzzz1**: Haetyphoon | **RainbowRogerCookieFn**: Ride-A-Pet Potion ×2 |
@@ -51,9 +54,6 @@ _Updated 2026-12-21 00:26 UTC by the scrape workflow._
 | 00:26 | **CbonLesPates1**: Fly-A-Pet Potion ×3 | **LAROBIKYT**: Sheeeeep |
 | 00:26 | **Z4Z4LORD**: Strawberry Hatchlings (F), Clownfish | **Orchid62311**: Toaster Hat |
 | 00:26 | **1Biahsz_altx**: Ride-A-Pet Potion | **just_atrollhere**: Angus Cow (M) |
-| 00:26 | **Boiledfoott**: Fairytale Egg ×12 | **viktoriapotrivay**: Golden Griffin |
-| 00:26 | **elicoow**: Super Saru (MR) | **daanz2**: Super Saru (M) |
-| 00:26 | **ser3phic**: Candicorn (MFR), Fairy Bat Dragon (NFR), Harp Seal (MFR), Turtle (NFR), Tortuga de la Isla (NFR), Drake (MFR), Glacier Kitsune (NFR), Sushi Penguin (NFR), Christmas Pudding Pup (NFR), Turtle Doves (MFR), Pupcicle (NFR), Strawberry Hatchlings (FR), Moon Rabbit (MFR), Christmas Spirit (MFR), Reindeer Dragon (MFR), Irish Elk (NFR), Gingerbread Reindeer (NFR), Candy Hare (FR) | **LovelinessFluffiness**: Peppermint Penguin (MFR) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
