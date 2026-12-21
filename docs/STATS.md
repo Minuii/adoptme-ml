@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 18:41 UTC by the scrape workflow._
+_Updated 2026-12-21 18:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 18:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 91,030 | 2026-12-21T18:41 |
-| elve | 41 | 102,817 | 2026-12-21T18:40 |
+| amvgg | 41 | 91,216 | 2026-12-21T18:46 |
+| elve | 41 | 102,830 | 2026-12-21T18:46 |
 
-## AMVGG completed trades: 201,549 total
+## AMVGG completed trades: 201,632 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 3,940 |
+| 2026-12-21 | 4,023 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 18:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:31 | **LadyRozliin**: Kangaroo (FR), Black Scooter, Neon Pink Scooter, Propeller Hat | **XXxOct0pUsxXX**: Fairy Bat Dragon (FR) |
-| 18:31 | **KirbyMineTnite123**: Turtle (NFR), Mini Pig (FR), Goose (FR), Peppermint Penguin, Cow (FR), Kangaroo (NFR), Unicorn (MFR), Angel Wings, Turtle (FR) ×4, Candyfloss Chick (FR), Turtle (R) ×2, Turtle, Kangaroo (R), Bat Dragon (FR) | **joakhidk129**: Mini Pig (FR) ×2, Goose (FR), Mini Pig (R), Goose (MFR), Mini Pig (MFR), Goose (NR), Sugar Glider (NFR), Chicken (FR), Owl (FR), Goose (R), Hot Doggo (FR), Turtle (FR) ×3 |
-| 18:31 | **YORITCI0**: Peahen | **marketkaaa_11**: Pain au Chat ×5 |
-| 18:31 | **restfulll0ve**: Owl (FR), Parrot (FR), Cow (FR), Ride-A-Pet Potion | **Iovekiro**: Giraffe (FR), Unicorn Horn |
-| 18:31 | **0mg187**: Red Sand Dollar, St Bernard | **jujuloveunicorne**: Dragonfruit Fox |
-| 18:31 | **lvrnkx**: Owlbear (NFR), Chihuahua (N), Pain au Chat (N), Choco Penguin (N), Chocolate Chow-Chow | **Tayluh_11**: Arctic Fox (NFR) |
-| 18:31 | **YakubisoSon**: Kangaroo (FR) | **Sugar_Viktoria**: Ride-A-Pet Potion ×18 |
-| 18:31 | **yilldiz08**: Balloon Unicorn (FR) | **funbunicake**: Munchkin Cat (MFR), 2022 Birthday Cake ×2, Unicorn Horn |
-| 18:31 | **Kipperlekangaroo**: Turtle (FR) ×2, Fly-A-Pet Potion, Ride-A-Pet Potion | **caxarok_ponosik52**: Pig (R) ×3, Pig (FR), Pig |
-| 18:31 | **Adoptme_prety**: Pig (NFR), Fly-A-Pet Potion ×2 | **DOLORS18**: Turtle (FR) |
-| 18:31 | **Katiebloxgaming2026**: Chihuahua (N) | **elinareinick4**: Ride-A-Pet Potion |
-| 18:31 | **Leilaniisfangirll**: Ride-A-Pet Potion ×2 | **1vrl0l**: Snowshoe Hare (M) |
-| 18:31 | **ILoveMoM_andDed**: Cow (FR) | **AriaIsTheBestYaaaa**: Alpaca (FR) |
-| 18:31 | **Klaysi_flayra**: Chameleon, Therapy Dog, Frankenfeline (N), Stray Cat Dragon, Purrowl, Ghost, Tarantula | **m3rllw**: Ride-A-Pet Potion |
-| 18:31 | **namii_oppa7**: Lebkuchilla ×4, Candyfloss Mega Neon Paint | **ItzzAnnNoob**: Lebkuchilla (N) |
+| 18:46 | **cutetel350**: Unicorn | **Tswift3013**: Ride-A-Pet Potion |
+| 18:46 | **qwlliix**: Siamese Cat (FR), Candicorn (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2, Cauldron Stroller | **polina_miskaa**: Mini Pig (FR) |
+| 18:46 | **Love_Girl01170**: Kangaroo (MFR), Candicorn (FR), Hamster (NR), Gingerbread Friend (M), Snowy Walrus (M) | **HavingNoLucks**: Turtle (MFR) |
+| 18:46 | **poly0950**: Ride-A-Pet Potion ×5 | **Baby87902**: Unicorn (NFR) |
+| 18:46 | **LAHNLAHNLAHN**: Candyfloss Mega Neon Paint, Frosty Glow Mega Neon Paint | **fav300**: Ride-A-Pet Potion ×2 |
+| 18:46 | **sweetlyscar**: Shark Puppy (R) | **chonin_skz3**: Pig (R), Mistletroll (M) |
+| 18:46 | **iloveJanelle2415**: Rose Quartz Glow Mega Neon Paint, Picnic Basket, Cattuccino | **kakaroto200183**: Candyfloss Mega Neon Paint |
+| 18:46 | **biyafleurxadm**: Crystal Egg ×18 | **jess21059**: Ride-A-Pet Potion |
+| 18:46 | **Aslanyxa1**: Lion Cub (MFR) ×2 | **nmdelusion**: Crow (FR), Cow (FR), Flamingo (FR), Tasmanian Devil (MFR) |
+| 18:46 | **COCAL_941**: Scorching Kaijunior (NR), Ride-A-Pet Potion, Shadow Wings | **Megumi_hanabi**: Pig |
+| 18:46 | **tom_eddsworld557**: Strawberry Tortle, Christmas Pudding Pup, Fly-A-Pet Potion, Ride-A-Pet Potion, Pink Cat Ear Headphones, Rainbow Stroller, Mono-Moped, Ice Cream Truck, Tiffany, Douglas, Axel | **246808532olp**: Kangaroo (FR) |
+| 18:46 | **a07lwl**: Pupcicle (R), Pupcicle | **gihsyhhxuf**: Ride-A-Pet Potion |
+| 18:46 | **Fav_Anastasija**: Evil Unicorn, Werewolf (NFR), Werewolf, Shark (NFR), Golden Penguin (NFR) | **mxrgan66**: Crow (FR) |
+| 18:46 | **VibingMelly**: Parrot (FR), Owlbear, Rain Boots | **atg1006**: Dalmatian (FR), Cow (NFR), Mini Pig (R) |
+| 18:46 | **Account_for9acount**: Dalmatian (FR), Ballet Swan (N), Spring Bunny Nose, Hero Mask, Gemstone Egg ×2, Clockwork Mouse (M), Sushi Penguin, Lebkuchilla, Discosplosion, Ice Queen Sleigh, Imagination Box, Dolphin Cruiser, Spinning Teacup Vehicle, 2D Box, Poltergeist Box, Admin Abuse Egg, Purple Heart Glasses | **Tase4ka_Taya**: Amethyst Penguin |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
