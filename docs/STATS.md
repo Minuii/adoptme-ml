@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 04:22 UTC by the scrape workflow._
+_Updated 2026-12-21 04:24 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 04:22 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 61,553 | 2026-12-21T04:22 |
-| elve | 41 | 69,179 | 2026-12-21T04:22 |
+| amvgg | 41 | 61,649 | 2026-12-21T04:23 |
+| elve | 41 | 69,207 | 2026-12-21T04:24 |
 
-## AMVGG completed trades: 198,465 total
+## AMVGG completed trades: 198,473 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 856 |
+| 2026-12-21 | 864 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,6 +39,14 @@ _Updated 2026-12-21 04:22 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:23 | **cocobunniboy**: 2022 Birthday Party Hat | **poposopapiso**: 2022 Birthday Cupcake Shoes, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 04:23 | **blwusshes**: Lebkuchilla, Pet Handler Pro Certificate | **moesycthe**: Ice Cream Cone Hat |
+| 04:23 | **Yasaas13**: Candicorn (FR), Chef Hat, Thinking Hat | **ii_valenO**: Unicorn Horn |
+| 04:23 | **RandomAccountt144**: Rose Dragon (MFR) | **iquivz4**: Moonbeam Butterfly (MFR), Prismatic Butterfly (MFR) |
+| 04:23 | **Hare_xyz**: Snowshoe Hare (N) | **XxDraco_GamerboyxX21**: Undead Elk (N) |
+| 04:23 | **sen_goku123**: Alpaca (R), Kangaroo (NFR) | **ilovepennypickle**: Cow (NFR) |
+| 04:23 | **mochiloV7**: Crocodile, Retired Egg | **rol_s4rvent**: Grim Dragon (FR) |
+| 04:23 | **Shayreen1234**: Ride-A-Pet Potion ×2 | **ItzMackenzieLol910**: Lebkuchilla ×2 |
 | 04:22 | **blushmewi**: Black Kite ×3, Deathstalker Scorpion ×3, Lionfish, Halloween White Mummy Cat | **ii_xcupid**: Ride-A-Pet Potion |
 | 04:22 | **victiwms**: Dango Penguins (N), Snowshoe Hare (M) | **xxvrainn**: Chocolate Dutch Guinea Pig (N) |
 | 04:22 | **KaysBack**: Goose (R) ×2, Munchkin Cat (R) ×2, Munchkin Cat, Silly Duck (NFR), Chocolate Dutch Guinea Pig (N), Fly-A-Pet Potion, Spring Bunny Feet, Goose (NFR), Strawberry Shortcake Bat Dragon (FR), Arctic Reindeer (FR) | **ContentOtter9075**: Goose (M) |
@@ -46,14 +54,6 @@ _Updated 2026-12-21 04:22 UTC by the scrape workflow._
 | 04:22 | **TieWearer34**: Toasty Red Panda | **nicsbtst**: Retired Egg ×18 |
 | 04:22 | **Quacksypie**: Crocodile, Pig (R) | **dressbyyourslef**: Fairy Bat Dragon (FR) |
 | 04:22 | **margo33249**: Dalmatian (FR), Arctic Reindeer (FR) ×2, Goose (FR), Fly-A-Pet Potion, Pet Handler Pro Certificate | **undetected_shade**: Owl (FR) |
-| 04:22 | **Bunny_189659**: Ride-A-Pet Potion | **jxsst_start**: Black-Footed Ferret (M) |
-| 04:22 | **Mskaelaniii**: Lebkuchilla (M) ×2 | **806abby**: Goose |
-| 04:22 | **clarisa_may21**: Strawberry Hatchlings, Ride-A-Pet Potion | **lolcryabtit6767**: Strawberry Hatchlings (FR) |
-| 04:22 | **florence_23111**: Pancake Stack | **iDejaeast**: Moon Rabbit (N) |
-| 04:22 | **Angel816288**: Bat Wings | **rainbow72679**: Ride-A-Pet Potion |
-| 04:22 | **jose_eduardoX93**: Goose (MFR), 2022 Birthday Cake, Rain Cloud Hat, Spring Bunny Hood, Propeller Hat | **7mzlx**: Cabbit (M) |
-| 04:22 | **mimoiroblox1**: Cryptid (R) ×2, Candyfloss Chick (NFR), Siamese Cat (NFR), Hot Doggo (R), Peppermint Penguin, Turtle (FR), Lion Cub (NR), Albino Monkey (R), Ice Cream Cone Hat, Goat (R), Spring Bunny Hood, Puffin, Ride-A-Pet Potion, 2D Doggy, Pancake Stack, Persian Cat (F) | **TwistedK1tty**: Owl (NFR) |
-| 04:17 | **Ugg2888**: Parrot (NFR), Albino Monkey (NFR), Glacier Kitsune (MFR) | **akari_bayag**: Frost Dragon (FR), Crow (FR) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
