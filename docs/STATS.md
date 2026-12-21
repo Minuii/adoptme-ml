@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 06:11 UTC by the scrape workflow._
+_Updated 2026-12-21 06:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 06:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 65,404 | 2026-12-21T06:11 |
-| elve | 41 | 73,956 | 2026-12-21T06:10 |
+| amvgg | 41 | 65,596 | 2026-12-21T06:15 |
+| elve | 41 | 74,005 | 2026-12-21T06:16 |
 
-## AMVGG completed trades: 198,782 total
+## AMVGG completed trades: 198,783 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 1,173 |
+| 2026-12-21 | 1,174 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,6 +39,7 @@ _Updated 2026-12-21 06:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:15 | **j_dy0810**: Sakura Spirit (MFR), Goose (FR), Cabbit (FR), Kangaroo (NFR), Turtle (FR), Arctic Fox (NFR), Pig | **AvaCometfish961**: Frost Dragon (FR) |
 | 06:11 | **ItsPyroAt55Too**: Cryptid (FR), Arctic Reindeer (FR) ×2, Turtle (NFR) ×2, Hedgehog (FR) ×2, Cow (FR), Silverback Gorilla | **D4ND3L10NS123**: Owl (NFR) |
 | 06:11 | **Starrygutz1**: Harp Seal (MFR), Unicorn Horn | **Koucho_Shinobu01**: Goose (FR) |
 | 06:11 | **1tz_Miki**: Goat (NFR), Canadian Goose (MFR) | **kaylamicmi**: Sugar Glider (FR) |
@@ -53,7 +54,6 @@ _Updated 2026-12-21 06:11 UTC by the scrape workflow._
 | 06:11 | **inquistorkitty26**: Therapy Dog (N) | **altaccount02037**: Ride-A-Pet Potion |
 | 06:11 | **teryyyrttgfy**: Fly-A-Pet Potion | **just_atrollhere**: Pet Handler Pro Certificate |
 | 06:11 | **Hungry_Sleppy**: Crimson Heatwave Mega Neon Paint, Paint Sealer | **PRIDENPRAISE**: Halloween Slime Mega Neon Paint, Blue Boohoo Mega Neon Paint, Creator Rattle (NewFissy) |
-| 06:11 | **JimboPimbo_Esteban**: Strawberry Hatchlings, Pink Cat, Frost Unicorn (R), Ride-A-Pet Potion | **tomskafan04**: Jekyll Hydra (FR) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
