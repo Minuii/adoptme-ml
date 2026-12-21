@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 16:26 UTC by the scrape workflow._
+_Updated 2026-12-21 16:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 16:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 86,203 | 2026-12-21T16:26 |
-| elve | 41 | 97,320 | 2026-12-21T16:25 |
+| amvgg | 41 | 86,375 | 2026-12-21T16:31 |
+| elve | 41 | 97,374 | 2026-12-21T16:31 |
 
-## AMVGG completed trades: 200,879 total
+## AMVGG completed trades: 200,915 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 3,270 |
+| 2026-12-21 | 3,306 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 16:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:21 | **floraeqp**: Scarebear (N), Lunar Tiger (M), Rubber Ducky (M), Pretty Pony, Strawberry Shortcake Ducky, Cotton Candy Hat, Eaten Donut, White Chef Hat | **sxqziis**: Bunny Swirl (M) |
-| 16:21 | **bytsaremyfavourute**: Puffer Fish (MFR), Panda (MFR), Harp Seal (MFR), Ice Cream Hermit Crab (MFR) | **Derpomtis**: Flaming Fox (MFR), Gaelic Fae (MFR), Royal Corgi (MFR) |
-| 16:21 | **artennt**: Hot Doggo, Fly-A-Pet Potion ×4 | **Apelcon_lalmola**: Goose (FR) |
-| 16:21 | **Roblox_nation19**: Parrot (FR), Copycat, Fly-A-Pet Potion | **starlight_nunn6395**: Evil Unicorn (FR), Dalmatian (FR), Candicorn (R) |
-| 16:21 | **traert4**: Candicorn (R), Ermine (NR) | **unicorn_cut10**: Jousting Horse (NFR), Fly-A-Pet Potion ×2 |
-| 16:21 | **zhqwexq**: Ride-A-Pet Potion | **tur_1max**: Pupcake ×2 |
-| 16:21 | **angelhellololl**: Alpaca (NR) | **defaultplayer12450**: Cow (FR), Elephant, Brown Bear (MR), Jekyll Hydra, Unicorn Backpack, Pancake Stack, Oakee Knight (M) |
-| 16:21 | **artennt**: Diamond Butterfly (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **tur_1max**: Cow (FR) |
-| 16:21 | **xxaugie136xx**: Giraffe (FR), Owl (FR), Parrot (FR), Alpaca (R) | **bastiANIT01**: Cryptid (MFR) |
-| 16:21 | **nana_angel145**: Mule (NR), Lion (R), Crocodile (R) | **LoriDreamy123**: Cow |
-| 16:21 | **namii_oppa7**: Snowshoe Hare (MR), Cotton Candy Hat | **Omgoshsuss**: Lebkuchilla ×3 |
-| 16:21 | **Iheartlogan101**: Spring Bunny Hood, Pancake Stack, Banana Hat, Bready Necklace, Flying Fairy | **Elmasinsano_392**: Cupid Dragon (R) |
-| 16:21 | **KilomiXDD**: Ride-A-Pet Potion ×3, Huntsman Robin | **Angelbatista_me2**: Pineapple Owl (R) |
-| 16:21 | **Whitemen5323**: Jester Dragon (N), 2022 Birthday Party Horn, Shark Puppy, Munchkin Cat ×2, Blue Dog (R), Frost Unicorn (FR), Winged Tiger (R) | **Abcalt95**: Haetae (FR) |
-| 16:21 | **marketkaaa_11**: Crystal Egg ×3 | **altaccount67bye**: Orange Betta Fish ×3 |
+| 16:31 | **wonheeiixe**: Fairy Bat Dragon (FR), Spring Bunny Hood, Quokka (N), Dango Penguins, Lebkuchilla ×4, Chihuahua | **stvrestial**: Cow |
+| 16:31 | **LIAXMLV**: Cake Friend | **9zllmm**: Lebkuchilla |
+| 16:31 | **Bl0ssom_adoptme**: Turtle (NFR) | **Glitchy3125**: Strawberry Shortcake Bat Dragon (FR) |
+| 16:31 | **zxkaderr**: Mermicorn Animated Sticker | **Whit3_Man52**: Cow Loves This Sticker, Long Ermine Sticker, Round Fallow Deer Sticker |
+| 16:31 | **Kapybara_Serbian**: Snowy Bear (N) | **restlesshills**: Aztec Egg ×4 |
+| 16:31 | **Kipko_52**: Goose (R), Lion | **crazi_kiid**: Dalmatian (FR) |
+| 16:31 | **heart4loresaa**: Parrot (FR), Ride-A-Pet Potion ×2 | **coolunigirl9**: Goose (FR), Cabbit (FR), Alpaca (FR), Alpaca (R) |
+| 16:31 | **v2lx**: Rainbow Stroller | **CharleneLikeDucks**: Ride-A-Pet Potion |
+| 16:31 | **L3yxa1**: Flaming Fox (N), Amami Rabbit (NR) | **stephanie_132**: Amami Rabbit (MR) |
+| 16:31 | **RobloxIsLif3z**: German Shepherd (NR) | **Kavai_Summer3**: Ride-A-Pet Potion ×4 |
+| 16:31 | **BaconxPoorll**: Bush Elephant (MFR), Ride-A-Pet Potion ×2 | **TrikruRiseismymain**: Rainbow Maker, Honey Badger (MFR), Pupcake (M), Santa Hat |
+| 16:31 | **SparkgaFlashKaStormy**: Arctic Reindeer (FR), Cow (NFR), Kangaroo (FR) | **cutebride2**: Dalmatian (NFR) |
+| 16:31 | **Cravecuts**: Matcha Cat (MFR), Velocirooster (NFR) | **stanizumikyouka**: Cryptid (FR) |
+| 16:31 | **cxar_25**: Crow (FR), Siamese Cat | **claire78234**: Frost Unicorn (MFR), Ring-Tailed Lemur (NFR), Lamb (MFR) |
+| 16:31 | **nooballthedays**: Kangaroo (R) | **mushroomsaremyfav2**: Ice Golem (N), Munchkin Cat |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
