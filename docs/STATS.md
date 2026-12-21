@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 14:26 UTC by the scrape workflow._
+_Updated 2026-12-21 14:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 14:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 81,951 | 2026-12-21T14:26 |
-| elve | 41 | 92,401 | 2026-12-21T14:25 |
+| amvgg | 41 | 82,125 | 2026-12-21T14:30 |
+| elve | 41 | 92,446 | 2026-12-21T14:31 |
 
-## AMVGG completed trades: 200,248 total
+## AMVGG completed trades: 200,289 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 2,639 |
+| 2026-12-21 | 2,680 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 14:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:26 | **1con1c_wowow**: Munchkin Cat | **Whingepant**: Harp Seal (N), Goat (R) |
-| 14:26 | **roblox_user_8741108891**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×4 | **dlhx_x**: Lion (FR) |
-| 14:26 | **Yuqikwqk**: Copycat | **icns7777**: Fly-A-Pet Potion ×3 |
-| 14:26 | **Kavai_Summer3**: Reindeer Dragon, Mochi Meow ×2, Bubblegeist ×2, Diamond Mahi Mahi, Easter Bunny, Ancient Dragon ×4 | **Taia001**: Ride-A-Pet Potion |
-| 14:26 | **iamhannah1223**: Ride-A-Pet Potion ×2 | **YukiPlays_0**: Apple Owl, Chocolate Chow-Chow, Frog, Pain au Chat |
-| 14:26 | **namii_oppa7**: Red Dutch Guinea Pig (NR) | **blackcupkakeuwu**: Unicorn Backpack ×2, Snowshoe Hare (MR), Ride-A-Pet Potion ×2 |
-| 14:26 | **Vallriena**: Shark Puppy (MFR), Irish Water Spaniel (MFR), Flamingo (MFR), Tortuga de la Isla (MFR), Arctic Fox (MFR) ×2, Sakura Spirit (MFR), Pink Cat (MFR), Albino Monkey (MFR), Alley Cat (MFR), Puffer Fish (MFR) | **aleana6267**: Frost Dragon (MFR) |
-| 14:26 | **so_oftly**: 2022 Birthday Party Hat, 2022 Birthday Party Horn, Ranger Beaver (M) | **faebnny**: Latte Kitsune (M) |
-| 14:26 | **iloveicecream23669**: Fly-A-Pet Potion | **eimrk55**: Dango Penguins ×2 |
-| 14:26 | **hyr9fw**: Parrot (FR) | **fatpoopy76567**: Turtle (NFR), Mermicorn (FR) ×3, Kangaroo (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 14:26 | **girlyhaul**: Frost Fury, Solaris, Catte | **abhfsgk**: Lion Cub |
-| 14:26 | **komanda_2280**: Gemstone Egg, Snowy Fox, Snowy Bear (M) | **Dolliexmwahh**: Pet Handler Pro Certificate |
-| 14:26 | **GabrielHeYuxuan769**: Lebkuchilla ×4 | **loiol1004**: Ride-A-Pet Potion ×4 |
-| 14:26 | **510478**: Rainbow Maker, Unicorn Horn, Spring Bunny Hood | **rainbown758**: Cryptid (FR) |
-| 14:26 | **dagam78**: Cow (FR) | **icns7777**: Copycat, Fly-A-Pet Potion ×17 |
+| 14:30 | **Japvaxx**: Ride-A-Pet Potion | **Unicorn_ziqing**: Pancake Stack |
+| 14:30 | **Aeonne1380**: Candyfloss Chick (NFR), Ride-A-Pet Potion | **Pxstell_Starz**: Rainbow Maker |
+| 14:30 | **chiiizit**: Evil Rock (MFR), Black Chow-Chow (MFR) | **ms_kusa0**: Mule (MFR) |
+| 14:30 | **lxckynagi**: Snowy Fox ×4 | **SENKU12437**: Fly-A-Pet Potion |
+| 14:30 | **imuzoyu11**: Cabbit (FR), Cupid Dragon (FR), Leopard Cat (MR) | **xMaddieglolx**: Siamese Cat (NFR) |
+| 14:30 | **1nlouv**: Tiny Wings, Polar Bear, Shooting Star Board | **uziizvt**: French Bulldog (M) |
+| 14:30 | **MohamedAfj1**: Silverback Gorilla (MFR) | **joS2MASTER**: Owlbear (MFR), Undead Elk (M), Tiny Wings, Preppy Capuchin Monkey (M), Tarantula (M) |
+| 14:30 | **afissamuzfirah**: Ride-A-Pet Potion ×4 | **restfulll0ve**: Rose Dragon (R) |
+| 14:30 | **gag_gaag**: Jester Dragon | **foreverforethel**: Peahen (N) |
+| 14:30 | **Frits_Snoek**: Reindeer Dragon (N) ×2 | **maplesinautumn**: Reindeer Dragon ×10 |
+| 14:30 | **Notmyrealuser_hahaha**: Mule (N), Shark (R), Cuddly Candle (FR) | **restlesshills**: Kitty Bat (N), Skelicorn (MFR), Scarecrow Horse (N) |
+| 14:30 | **biyafleurxadm**: Crystal Egg ×18 | **chaedOOr**: Ride-A-Pet Potion |
+| 14:30 | **mortmila**: Arctic Fox (R), Fly-A-Pet Potion | **Just_Mattluo**: Pig (FR) |
+| 14:30 | **yourslouie**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4, Quokka | **X3yy22**: Arctic Fox (R) |
+| 14:30 | **Linwtx**: GoKart, Strawberry Clip, White Chef Hat | **joS2MASTER**: Diamond Amazon |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
