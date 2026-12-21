@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 08:56 UTC by the scrape workflow._
+_Updated 2026-12-21 09:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 08:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 70,877 | 2026-12-21T08:56 |
-| elve | 41 | 80,008 | 2026-12-21T08:55 |
+| amvgg | 41 | 71,057 | 2026-12-21T09:01 |
+| elve | 41 | 80,042 | 2026-12-21T09:01 |
 
-## AMVGG completed trades: 199,189 total
+## AMVGG completed trades: 199,202 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 1,580 |
+| 2026-12-21 | 1,593 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 08:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:01 | **lukita1077**: Snowy Cookie, Snowy Bear ×4 | **Aida_fan3**: Chihuahua |
+| 09:01 | **NiniFomiku**: Snowy Fox | **igiboygamer0611**: Snowy Cookie ×4 |
+| 09:01 | **Elmasinsano_392**: Black Panther, Flower Power Duckling | **zfjsfitst55**: Fly-A-Pet Potion |
+| 09:01 | **Elmasinsano_392**: Lynx (R), Sunrise Duckling, Peachick | **zfjsfitst55**: Fly-A-Pet Potion |
+| 09:01 | **serafima271120**: Cabbit (FR) | **Chancey_Kawaii**: Cabbit, Fly-A-Pet Potion |
+| 09:01 | **TrvstedEmX**: Chihuahua ×10 | **luna_amalthea**: Fly-A-Pet Potion |
+| 09:01 | **mila_milk1710**: Rain Hat | **reewhen**: Pet Egg ×18 |
+| 09:01 | **queenmaya773**: Fairy Bat Dragon (R), Turtle (FR), Stray Cat Dragon (N) | **the_cure0522**: Mini Pig (FR) |
+| 09:01 | **euphvriaz**: Goat (R), Clockwork Mouse (M) | **itsme_zanana**: Seagull (MFR) |
+| 09:01 | **YannaPetHolder**: Snowy Cookie ×9 | **IDK888240**: Ride-A-Pet Potion |
+| 09:01 | **FortnitePro360God**: Santa Hat, S'mores Raccoon (NR), Bunny Swirl (NR) | **Dash_2023crashh**: Grim Dragon (FR) |
+| 09:01 | **pavonaco**: Parrot (R), Turtle (FR) ×2, Aussie Egg, Fly-A-Pet Potion ×2 | **KiaXias**: Safari Egg |
+| 09:01 | **bubbleaxolot**: Owl (FR) | **bellaplaysadoptme_ew**: Elephant, Candicorn, Candyfloss Chick (R), Kangaroo (R), Kangaroo, Crocodile (R), Siamese Cat (R), Cow (FR) ×2, Elephant (FR) |
 | 08:56 | **Computerdude127**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **BOLK_998**: Munchkin Cat (R) |
 | 08:56 | **angACM_M0**: Candicorn, Dragonfruit Fox, Angus Calf, Red Dutch Guinea Pig, Chocolate Dutch Guinea Pig (NR), Winged Tiger (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **nvmh4llow**: Goose |
-| 08:56 | **tkmbfr**: Chihuahua | **hxrmonyskies_xx2**: Ant |
-| 08:51 | **nyanqwix**: Pig, Fly-A-Pet Potion | **why2kv**: Pig (FR) |
-| 08:51 | **25k_Robloxgamer**: Lebkuchilla ×5, Fly-A-Pet Potion, Ride-A-Pet Potion, Spring Bunny Hood | **Aisyzxu**: Blue Ringed Octopus (MFR) |
-| 08:51 | **Rodmix1**: Christmas Pudding Pup (R) | **Dash_2023crashh**: Fly-A-Pet Potion ×2 |
-| 08:51 | **ArinaP064**: Snowshoe Hare (N), Flying Fish (N), Sheepdog Ducky (N) | **lakaishaisthebest**: Fresh Seafoam Mega Neon Paint |
-| 08:51 | **ArinaP064**: Snowshoe Hare (N), Flying Fish (N), Sheepdog Ducky (N) | **lakaishaisthebest**: Fresh Seafoam Mega Neon Paint |
-| 08:51 | **Anna_Pro1271**: Peppermint Penguin (R), Frost Fury (FR), Arctic Fox (R), Ride-A-Pet Potion | **astra_ww8**: Mini Pig (FR) |
-| 08:51 | **amiaaaa20**: Owl (FR) | **maks06062000**: Cow (FR), Siamese Cat (FR), Goose (FR), Strawberry Shortcake Bat Dragon (NFR), Ride-A-Pet Potion |
-| 08:51 | **8qgdiw9**: Lebkuchilla ×2 | **checkdfrauds**: Golden Lettuce |
-| 08:51 | **d3lvq**: Retired Egg ×6 | **Lillimbr09**: Cattuccino |
-| 08:51 | **Joline_lol22**: Chimera (MFR) | **foramvggonlyy**: Kitsune (MFR) |
-| 08:51 | **Psychotic_foxy**: Strawberry Hatchlings, Fly-A-Pet Potion | **lovebbang**: Elephant (R) |
-| 08:51 | **Vickersplays**: Copycat (MFR), Lion (FR), Jester Dragon (MFR), Dragonfruit Fox (NFR), Hippogriff (R) | **Lingling111206**: Hare (NR), Christmas Pudding Pup (NR), Jellyfish (FR), Shark Puppy ×2, Great Pyrenees (M), Werewolf (R), Shiver Wolf (MFR), Jellyfish ×2, Frostbite Cub (MR), Albino Bat (MR), Kiwi Kiwi (M), Wolf (MFR), Halloween White Skeleton Dog (MFR), Pupcicle (M), Hummingbird (MFR), Capricorn (NFR) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
