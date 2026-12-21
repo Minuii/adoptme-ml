@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 18:16 UTC by the scrape workflow._
+_Updated 2026-12-21 18:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 18:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 90,080 | 2026-12-21T18:16 |
-| elve | 41 | 101,588 | 2026-12-21T18:16 |
+| amvgg | 41 | 90,456 | 2026-12-21T18:26 |
+| elve | 41 | 102,135 | 2026-12-21T18:25 |
 
-## AMVGG completed trades: 201,425 total
+## AMVGG completed trades: 201,520 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 3,816 |
+| 2026-12-21 | 3,911 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 18:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:11 | **katamerle**: Alpaca (R), Peppermint Penguin (R), Albino Monkey (FR), Kangaroo (R), Ride-A-Pet Potion | **Kotosonoha**: Peppermint Penguin (NFR) |
-| 18:11 | **GabbrietteBechteI**: Turtle (FR) ×4, Turtle (R), Kangaroo (FR), Kangaroo (R), Candyfloss Chick, Candicorn, Happy Clam, Arctic Fox, Moose Calf (NR) | **blackcupkakeuwu**: Cryptid (NFR) |
-| 18:11 | **BANNY_KROLIK8**: Jester Dragon (FR), Chocolate Dutch Guinea Pig, Toy Monkey (R) | **Laktozik1**: Strawberry Hatchlings |
-| 18:11 | **fluxadm**: Haetae (FR), Fly-A-Pet Potion | **bbbbbbbbbbbbbbiuu**: Cryptid |
-| 18:11 | **qlltm**: Turtle (MFR) ×2, Floating Hand Stroller | **HavingNoLucks**: Turtle (FR) ×6, Turtle (NFR), Mochi Meow (MFR) |
-| 18:11 | **Baki_bns8**: Chihuahua (M) | **sian3110**: Strawberry Hatchlings |
-| 18:11 | **xxaugie136xx**: Cabbit (MFR), Unicorn Horn | **prorobloxplayer_13**: Giraffe (FR) |
-| 18:11 | **Alexaspam21**: Golden Lettuce, Ice Cream Cone Hat | **prorobloxplayer_13**: Glormy Hound (NFR) |
-| 18:11 | **Ohmayui**: Turtle (FR), Butter Knife ×2 | **Kaiser_D3rBeste**: Border Collie (R), Border Collie |
-| 18:11 | **El_black2020**: Reindeer Dragon ×12 | **AsmioTakeW**: Fly-A-Pet Potion |
-| 18:11 | **villatoro_17**: Turtle (R), Ride-A-Pet Potion | **Tradinginadoptme_673**: Turtle (FR) |
-| 18:11 | **w_dvni**: Diamond Butterfly (NFR), Strawberry Hatchlings | **fehrec**: African Wild Dog (R) |
-| 18:11 | **Miki_Anna7**: Alpaca, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **AriaIsTheBestYaaaa**: Strawberry Hatchlings (NFR), Strawberry Hatchlings |
-| 18:11 | **gogosicavesela1**: Strawberry Tortle (MFR), Frost Phoenix (MFR) | **lxceddream**: Frost Dragon (FR) |
-| 18:11 | **ljwempire777**: Unicorn Horn, Fly-A-Pet Potion ×2 | **Marwaxadoptme**: Harp Seal (MR) |
+| 18:26 | **hs07887**: Cow (FR), Goose (FR) ×2, Goose (R), Alpaca (FR), Arctic Reindeer (R), Lion (R) | **cherrymoon4441**: Frost Dragon (FR) |
+| 18:26 | **Musesmia**: Albino Monkey (NFR) | **thegiddys14**: Frost Fury (MFR) |
+| 18:26 | **benju_16**: Pig (R), Ride-A-Pet Potion | **KingKnightCyb3r**: Winged Tiger (FR) |
+| 18:26 | **tessatimbits**: Rainbow Maker | **1vkx3**: Hedgehog (FR), Sailor Cap |
+| 18:26 | **KingKnightCyb3r**: Candicorn (FR) ×2, Caterpillar, Cotton Candy Hat, Pink Instant Camera, Bone Wings, Admin Vision Glasses | **zpdanila2**: Blue Dog (NFR) |
+| 18:26 | **KingKnightCyb3r**: Peppermint Penguin (R), Frost Dragon Backpack, Santa Hat | **vupxric**: African Wild Dog (FR) |
+| 18:26 | **RuLinG_Edits**: Frost Dragon (FR), Owl (FR) | **VibingMelly**: Owl (NFR) |
+| 18:26 | **amvggacc33**: Caterpillar (MFR), Bauble Buddies (MR) | **sofcheke**: Irish Water Spaniel (MFR), Sushi Penguin (MFR), Ram (MFR) |
+| 18:26 | **iamnotvanzzz**: Unicorn (NFR), Unicorn (R), Unicorn ×14 | **Bobalov3raltacc**: Kangaroo (FR) |
+| 18:26 | **Alic_105**: Dalmatian (FR) | **datdjmtadatem**: Goose (R), Arctic Fox (R) ×2 |
+| 18:26 | **its4joo**: Goose | **Gio1devda**: Border Collie (NFR) |
+| 18:26 | **Koshka_unicore**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×7 | **Awawasjja**: Munchkin Cat (FR) |
+| 18:26 | **mirabellexx_0**: Giant Panda (FR), Ezo Flying Squirrel (M), Fly-A-Pet Potion, Bready Necklace | **m1lxnav**: Balloon Unicorn (FR) |
+| 18:26 | **YTKA_StrayKids**: Ride-A-Pet Potion ×13 | **PolinaCt25**: Fly-A-Pet Potion ×7 |
+| 18:21 | **LightningMcken**: Lebkuchilla (MR) | **Dianatorgoo**: Puffer Fish (MFR) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
