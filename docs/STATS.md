@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 23:41 UTC by the scrape workflow._
+_Updated 2026-12-21 23:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 23:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 102,046 | 2026-12-21T23:41 |
-| elve | 41 | 115,360 | 2026-12-21T23:40 |
+| amvgg | 41 | 102,224 | 2026-12-21T23:45 |
+| elve | 41 | 115,373 | 2026-12-21T23:45 |
 
-## AMVGG completed trades: 202,914 total
+## AMVGG completed trades: 202,933 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 5,305 |
+| 2026-12-21 | 5,324 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 23:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:41 | **xMilliexKitty**: Black Springer Spaniel (MR) | **1JJouterbanksP4L**: Jester Dragon (NFR) |
-| 23:41 | **St4rBuks21**: Sunrise Duckling, Caramelgeist (M) | **bubbasee03**: Ride-A-Pet Potion |
-| 23:41 | **6arixia**: Sheeeeep (MFR), Latte Kitsune (MFR), Flaming Fox (MFR), Copycat (NFR), Toaster Hat | **Will0w_LIGHT2021**: Owl (FR) |
-| 23:41 | **ilanah28**: Alien Eyes Hat | **Kats_new**: Pro Ghost Blaster |
-| 23:41 | **Neemu6**: Strawberry Shortcake Bat Dragon (FR), Fairy Bat Dragon (FR), Strawberry Hatchlings (FR), Ram (NR) | **SamSunny3234**: Cow (NFR) |
-| 23:41 | **RyukkHolder**: Strawberry Shortcake Bat Dragon (R) ×3, Red Dutch Guinea Pig | **xMoon_289**: Strawberry Shortcake Bat Dragon (FR) ×3 |
-| 23:41 | **vmprsi**: Dire Wolf (N), Space Whale (R) ×2, Yellow Butterfly, 2021 Uplift Butterfly, Scarlet Butterfly | **archivebni**: Pet Handler Pro Certificate |
-| 23:41 | **Sweetleoxs**: Cabbit (R) | **Mskaelaniii**: Flaming Fox (MFR), Spring Bunny Hood |
-| 23:41 | **Diwk_isgood**: Balloon Unicorn (R), Halloween White Ghost Dragon (FR) | **alimohamd00**: Crow (FR) |
-| 23:41 | **kittyplayz_100s**: Cherry-On-Top ×2, Spring Bunny Hood | **floatiinqz**: Dalmatian (FR) |
-| 23:41 | **jaxtayon**: Strawberry Hatchlings (FR), Lebkuchilla | **CarelessAngelx**: Arctic Fox |
-| 23:41 | **kittyplayz_100s**: Ring-Tailed Lemur | **Itwillworkouttrust1**: Snowy Fox ×11 |
-| 23:41 | **FlowerH3artz**: Honey Badger (MFR), Gumball Caterpillar (N) | **cjay_pogi**: Cryptid (FR) |
-| 23:41 | **kakakammm12993**: Arctic Reindeer (FR), Cow (R), Cow (FR), Siamese Cat (FR), Monkey King (NFR), Diamond Amazon, Kitty Bat (MFR), Jester Dragon, Chipmunk (MR) | **amvggtradingalt9**: Frost Dragon (FR) |
-| 23:41 | **Luna_Loud096**: Glacier Kitsune (NR), Moonbeam Butterfly (NR), Snow Owl (NR) | **TwistedK1tty**: Turtle (FR) |
+| 23:45 | **Randomiix_3**: Diamond Butterfly (NFR), Puffin (N) | **cazzy123abc**: Giant Panda (R) |
+| 23:45 | **iispvv**: Border Collie (FR), Cake Friend (MFR), Dango Penguins (NR) | **BriefCulloden59**: Halo |
+| 23:45 | **22_jaydenx**: Snowy Bear ×5, Black Moon Bear | **Itsmebarbie_Jw**: Snowy Bear (N) |
+| 23:45 | **verazzx700**: Ghost Bunny, Easter Bunny | **Mintsunooi**: Ride-A-Pet Potion |
+| 23:45 | **Sksisisisiskskjssja**: Water Moon Bear (MR) | **RENZSOMERA**: Ride-A-Pet Potion ×4 |
+| 23:45 | **Leonii_kittyuh**: Mini Pig, Goose, Goose (R), 2022 Birthday Cake | **EmryKing2012**: Crow (FR) |
+| 23:45 | **kaikailover1741**: Tilcayo (R) | **Layzee90**: Shark Puppy (R) |
+| 23:45 | **essistinks**: Owlbear (MFR), Dragonfruit Fox (MFR) | **bypalmas**: Moose Calf (MFR), Latte Kitsune (MFR) |
+| 23:45 | **oxvivv**: Lebkuchilla | **reah12_2**: Ride-A-Pet Potion |
+| 23:45 | **deathhrosee**: Shark Puppy (MFR), Cow (FR), Border Collie (R) | **Lelofien**: Sea Slug (MFR) |
+| 23:45 | **auntiexleah**: Albino Monkey (MFR), Vanilla Penguin (MFR) | **Trashgum8**: Turtle (MFR), Kangaroo (MFR) |
+| 23:45 | **ll_90dfhj**: Orange Butterfly (MFR) | **london2cool4u**: Yeti (MFR) |
+| 23:45 | **Cluvdi4**: Lebkuchilla (N), Lebkuchilla ×12, Ezo Flying Squirrel (M), Reindeer Dragon (M) | **Vqmpstqrry**: 2022 Birthday Cupcake Shoes |
+| 23:45 | **Diro1489**: Black Springer Spaniel (MFR) | **london2cool4u**: Ghost Dog (MFR) |
+| 23:45 | **dfwdragonfly**: Ice Cream Cone Hat, Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet | **jaxtayon**: Rain Cloud Hat |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
