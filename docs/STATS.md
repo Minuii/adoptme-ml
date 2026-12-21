@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 17:31 UTC by the scrape workflow._
+_Updated 2026-12-21 17:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 17:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 88,467 | 2026-12-21T17:31 |
-| elve | 41 | 99,942 | 2026-12-21T17:31 |
+| amvgg | 41 | 88,835 | 2026-12-21T17:41 |
+| elve | 41 | 100,432 | 2026-12-21T17:40 |
 
-## AMVGG completed trades: 201,216 total
+## AMVGG completed trades: 201,296 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 3,607 |
+| 2026-12-21 | 3,687 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 17:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:31 | **hukiss_i**: Puffin (NFR) | **shyb_0yalt**: Lebkuchilla ×12 |
-| 17:31 | **mamut_524**: Velocirooster (R), Chocolate Dutch Guinea Pig (R) | **qsnmnn**: Kookaburra |
-| 17:31 | **snowdrift18**: Cerberus (NFR), Dodo (NR), Ghost Chick (MR), Chipmunk (NR), Sabertooth (N), Matcha Cat (R) | **I_lovecats0233**: Fairy Bat Dragon (FR) |
-| 17:31 | **3L1EE**: Cow (FR), Arctic Reindeer (R) | **Genowefa_wow**: Kangaroo (MFR), Phoenix (NFR) |
-| 17:31 | **meg2270**: Parrot (FR), Rain Cloud Hat, Hare, Puptune (MFR) | **ZzzTrades7**: Balloon Unicorn (FR), Cow (FR), Spring Bunny Nose |
-| 17:31 | **fiz_meh**: Zeopod (N), Banded Palm Civet (N), Hammerhead Shark (N) | **MapleLull**: Ride-A-Pet Potion |
-| 17:31 | **m3rllw**: Diamond Unicorn, Black Tiger (NFR), Ancient Dragon | **unicat120712**: Ride-A-Pet Potion |
-| 17:31 | **DaniesMas16**: Turtle (FR), Pig (R) | **xmarlonx929**: Cow (FR) |
-| 17:31 | **kokoliam17**: Reindeer Dragon ×10 | **angeIlicc**: Dragonfruit Fox |
-| 17:31 | **AdoptamePoorToRichh**: Elephant (FR) | **defaultplayer12450**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
-| 17:31 | **lipt0n_T0p22867**: Zombie Buffalo (R) | **Nicole_5111**: Fly-A-Pet Potion ×3 |
-| 17:31 | **vicsatoriu**: Ride-A-Pet Potion | **godmode_venice267**: Crystal Egg ×18 |
-| 17:31 | **anglelord900**: Snowy Cookie | **C4T1231**: Reindeer Dragon |
-| 17:31 | **Ethtown123**: Cabbit (FR), Cabbit (R) | **MEGABABLGAM**: Munchkin Cat (N), Border Collie ×2, Arctic Fox (FR), Arctic Fox, Fly-A-Pet Potion, Turkey Plush |
-| 17:31 | **muniradypa**: Puffin | **Deeeshraa**: Arctic Dusk Dragon |
+| 17:41 | **Twishhex291**: Matcha Cat, Mule, Mini Schnauzer ×2 | **ObvHari_2**: Peachick (MFR), Cerberus (R), Hamster (R), Toy Poodle (R) |
+| 17:41 | **asahimystic**: Fly-A-Pet Potion ×4, Pet Handler Pro Certificate ×2 | **cristotoferyfany**: Jellyfish |
+| 17:41 | **kiselkalala**: Ram | **lilmlp**: Ride-A-Pet Potion ×2 |
+| 17:41 | **yhunannpogi_123**: Snowy Fox ×5 | **cristotoferyfany**: Fly-A-Pet Potion |
+| 17:41 | **Almaz28974**: Strawberry Shortcake Bat Dragon (R), Milk Choccybunny (M), Pupcicle, Purrowl (N), Fire Foal (N) | **qxtvix**: Strawberry Shortcake Bat Dragon (FR) |
+| 17:41 | **aumanpu**: Chocolate Dutch Guinea Pig (N), Red Dutch Guinea Pig, Arctic Fox, Golden Lettuce ×2, Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×3 | **Kipperlekangaroo**: Cow (FR) |
+| 17:41 | **rokthe_rok**: Fly-A-Pet Potion | **cher_namagandaa**: Snowy Fox ×4 |
+| 17:41 | **lyvthegoat12**: Ram, Dugong (R), Flying Fish (N) | **kiselkalala**: Fly-A-Pet Potion |
+| 17:41 | **kikio123760**: Crow (FR), Cow (FR), Cow (R) | **lacandon1235**: Cow (MFR) |
+| 17:41 | **LilyLatte14**: Hero Gibbon (NFR) | **jess21059**: Glormy Leo (NFR) |
+| 17:41 | **Aownzis**: Brown Springer Spaniel (MFR) | **MorvokCrown**: Panda (MFR) |
+| 17:41 | **Aownzis**: Retired Egg ×6 | **abbyissocool_lol**: Hamster |
+| 17:41 | **Sirswagalishsus**: Pet Handler Pro Certificate ×12 | **kxil_008**: Turtle (FR) |
+| 17:41 | **daanz2**: Border Collie (FR), Yeti (R), Bunny Ear Tiara, Purple Heart Glasses, Pink Butterfly Wings, Bee Hive, Santa's Bow, Love Letter | **Onlykaij_junior123**: German Shepherd (FR), French Bulldog (FR), Pet Handler Pro Certificate, Moon Rabbit (N), Arctic Dusk Dragon (R), Frost Fury (FR), Ghost Bunny (R) |
+| 17:41 | **Ka3lsn0k759**: Tarsier, Castle Hermit Crab, Narwhal, Nutcracker Squirrel, Roadrunner, Abyssinian Cat (N), Bloodhound, Starfish, Tan Chow-Chow, Red Fox | **BlingQueen123476**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
