@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-21 01:41 UTC by the scrape workflow._
+_Updated 2026-12-21 01:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 60 | 2026-11-11T1036Z | 2026-12-19T2231Z |
+| elve | 61 | 2026-11-11T1036Z | 2026-12-21T0146Z |
 | amvgg | 158 | 2026-11-11T1036Z | 2026-12-20T1131Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 56,355 | 2026-12-21T01:41 |
-| elve | 41 | 62,799 | 2026-12-21T01:40 |
+| amvgg | 41 | 56,567 | 2026-12-21T01:45 |
+| elve | 41 | 62,825 | 2026-12-21T01:45 |
 
-## AMVGG completed trades: 197,955 total
+## AMVGG completed trades: 197,984 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 346 |
+| 2026-12-21 | 375 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 01:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:41 | **uck1ce**: Mochi Meow (N), Alicorn ×2, Ancient Dragon, Diamond Dragon, Diamond Griffin, Snowy Bear ×6 | **cat_cheek158**: Ride-A-Pet Potion |
-| 01:36 | **KinaToons**: Coconut Friend (MFR) | **eltilin_913**: Frost Phoenix (NFR) |
-| 01:36 | **El_black2020**: Crystal Egg ×18 | **TrixieLulamoon41**: Ride-A-Pet Potion |
-| 01:36 | **mrsyxlv**: Pet Handler Pro Certificate | **Ch3rryL0v33**: Ride-A-Pet Potion ×2 |
-| 01:36 | **PrisonLifePro106**: Siamese Cat, Munchkin Cat, Ride-A-Pet Potion, Forest Sprite (M) | **mlmilmcm**: Kangaroo (NFR) |
-| 01:36 | **PrisonLifePro106**: Yule Log Dog | **fluffybunniii8**: Ride-A-Pet Potion |
-| 01:36 | **mia123alic**: Retired Egg ×10 | **deathhrosee**: Kiwi Kiwi |
-| 01:36 | **puppe54322**: Candicorn (MFR) | **samesame1279**: Chocolate Dutch Guinea Pig (MFR), Rainbow Maker, Winged Horse (MFR), Fly-A-Pet Potion, Blue Boohoo Mega Neon Paint |
-| 01:36 | **ayuriokouo**: Frost Dragon (FR), Parrot (FR), Balloon Unicorn (FR) | **ice_ido**: Shadow Dragon (FR) |
-| 01:36 | **YerlyDiSar45**: Clover Cow (M) | **Alissa_lovely90**: Spring Bunny Hood |
-| 01:36 | **YerlyDiSar45**: Kiwi Kiwi ×2 | **beearc_c**: Ride-A-Pet Potion |
-| 01:36 | **likecutie23**: Strawberry Hatchlings (NFR) | **Yakubiso**: Cow (FR) |
-| 01:36 | **soycutesiono**: Goose (FR), Siamese Cat (FR), Jester Dragon | **SweetMedicines**: Hedgehog (FR) |
-| 01:36 | **Hackeuse01**: Owl (FR) | **TwistedK1tty**: Evil Unicorn (NFR), Turtle (FR) |
-| 01:36 | **PixiePawsTrade**: Snowy Fox ×2 | **magentale12310**: Lebkuchilla |
+| 01:45 | **xmarlarx**: Strawberry Penguin (R), Jester Dragon, Momma Moose (M) | **Jasmine_5966**: Border Collie |
+| 01:45 | **THDLYT**: Ride-A-Pet Potion, Magpie (M), Japanese Snow Fairy (M) | **jurenemarj**: Reindeer Dragon ×18 |
+| 01:45 | **001_iiFelx00**: Toasty Red Panda (MR) | **acuiqexE3llla**: Lebkuchilla ×6, Ride-A-Pet Potion |
+| 01:45 | **Sn3akyw0lfBloxgames**: Hot Doggo (MFR), Candy Hare (MFR) | **CL0VR0**: Chocolate Chip Bat Dragon (MFR) |
+| 01:45 | **jurenemarj**: Reindeer Dragon ×9 | **Scarletdni**: Ride-A-Pet Potion |
+| 01:45 | **dumme_kiwi**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×2 | **MATT_2011901**: Goose |
+| 01:45 | **Laila_LoveBunny**: Ride-A-Pet Potion | **marketkaaa_11**: Snowshoe Hare ×4, Amethyst Skies Mega Neon Paint |
+| 01:45 | **KenzKlein13**: Sheeeeep (R) | **eimrk55**: Ride-A-Pet Potion ×6 |
+| 01:45 | **diana6363773**: Copycat (R), Ride-A-Pet Potion | **adrianffx88**: Frost Fury (FR) |
+| 01:45 | **juan66670**: Strawberry Shortcake Bat Dragon (FR) | **HolaestimadasPepos**: Cabbit (FR) |
+| 01:45 | **THEDUDECOUZIN**: Turtle (FR) | **SlayingXavidd**: Kangaroo (FR), Fly-A-Pet Potion, Pet Handler Pro Certificate, Ride-A-Pet Potion ×2, Mummy Spider (M) |
+| 01:45 | **SAMIRA_GACHA0**: Tiny Wings, 2022 Birthday Party Horn, 2022 Birthday Cupcake Shoes, Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet | **dlhx_x**: Angel Wings, 2022 Birthday Cake |
+| 01:45 | **Danic999pvz2**: Chocolate Dutch Guinea Pig | **lvrnkx**: Scarebear (R) |
+| 01:45 | **Hirohitoh3**: Hooray (M) ×5 | **Yakubiso**: Turtle (FR) |
+| 01:45 | **Danic999pvz2**: Snowy Walrus ×10, Snowy Bear ×8 | **defnotririx**: Lebkuchilla |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
