@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 22:31 UTC by the scrape workflow._
+_Updated 2026-12-21 22:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 22:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 99,650 | 2026-12-21T22:31 |
-| elve | 41 | 112,365 | 2026-12-21T22:31 |
+| amvgg | 41 | 99,975 | 2026-12-21T22:41 |
+| elve | 41 | 112,949 | 2026-12-21T22:40 |
 
-## AMVGG completed trades: 202,686 total
+## AMVGG completed trades: 202,719 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 5,077 |
+| 2026-12-21 | 5,110 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 22:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:31 | **Gogoguwu47**: Dalmatian (MFR) | **anime_freaktehee**: Frost Dragon (NFR), Chocolate Dutch Guinea Pig (MFR), Dragonfruit Fox (MFR) |
-| 22:31 | **anjofragil**: Red Dutch Guinea Pig (R), Chocolate Dutch Guinea Pig (R) | **Winklezinkle**: Fallow Deer (R) |
-| 22:31 | **izzyisntdizzyy**: Frostbite Bear | **jellyfish1248396**: Arctic Fox |
-| 22:31 | **alexdachampion48**: Reindeer Dragon | **XxDraco_GamerboyxX21**: Momma Moose |
-| 22:31 | **elhonoodle**: Cryptid (FR), Cryptid, Strawberry Shortcake Bat Dragon (FR), Siamese Cat (R) | **Flam3UltraRift39**: Frost Dragon (FR) |
-| 22:31 | **EthanNovaZoom2024**: Kangaroo (R) | **Snowquey**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
-| 22:31 | **masalhanimsss**: Spring Bunny Nose, Haetyphoon, Kappakid | **sensitive_oof**: Spring Bunny Hood |
-| 22:31 | **Dima_98909**: Dalmatian (FR), Cow, Brown Bear (R) | **Onyxfrogg**: Cryptid (FR) |
-| 22:31 | **Tuti89975**: Haetyphoon (NFR), Dog | **izxo_exe**: Strawberry Hatchlings, Fly-A-Pet Potion, Ram |
-| 22:26 | **jhamardtm**: Cryptid (FR), Purple Heart Glasses ×2, Bready Necklace, Glider | **benju_16**: Strawberry Shortcake Bat Dragon (NFR) |
-| 22:26 | **QueenNeverCry1213**: Goose (MFR), Rainbow Maker | **cheisrffeldo**: Mini Pig (MFR), Unicorn Horn |
-| 22:26 | **GrowGardenCharlie**: Owl (MFR) | **RealKrispyKris**: Frost Dragon (MFR), Parrot (FR), Turtle (FR) |
-| 22:26 | **evoo_luires**: Turtle (NFR), Arctic Fox (F), Arctic Fox (R) | **NOBIIIEEE11**: Cow ×2 |
-| 22:26 | **defaultplayer12450**: Strawberry Shortcake Bat Dragon (R) | **Retorn011**: Alpaca |
-| 22:26 | **Diec19Nuevec**: Alpaca | **24xJoys**: Cow (FR), Fly-A-Pet Potion |
+| 22:41 | **PulishaPlays**: Mini Pig (FR) | **Over_thebordor**: Cabbit (FR), Christmas Pudding Pup, Ride-A-Pet Potion ×6 |
+| 22:41 | **nhaaaaUwUk**: Spring Bunny Nose | **claustrophiIe**: Rain Boots, Strawberry Clip |
+| 22:41 | **minikajla**: Frosty Glow Mega Neon Paint | **irusik_rbx0**: Paint Sealer ×9 |
+| 22:36 | **zinsunda38**: Flamingo (MFR), Ride-A-Pet Potion | **deathhrosee**: Giant Panda (FR), Goose (R), Flamingo (FR), Turtle (FR) |
+| 22:36 | **nnoixz**: Ride-A-Pet Potion | **deportmango**: Snowshoe Hare ×16 |
+| 22:36 | **Chickengirl_5234**: Pink Cat (FR), Shark Puppy (R) | **donnotinteract**: Rain Cloud Hat |
+| 22:36 | **FACTYOU_55**: Snowy Fox ×4 | **CuentaOriginal95**: Fly-A-Pet Potion |
+| 22:36 | **Shini_lli**: Strawberry Hatchlings | **TadeoOblox123**: Lebkuchilla (N), Lebkuchilla ×3 |
+| 22:36 | **pollylemonlollyscwol**: Ride-A-Pet Potion ×18 | **KyoWeh**: Kangaroo (FR) |
+| 22:36 | **itsGabriel_lucky682**: Reindeer Dragon ×18 | **7livux**: Fly-A-Pet Potion |
+| 22:36 | **omglers**: Gaelic Fae (NR), Yeti (NFR), Scarlet Butterfly (NFR), Pet Handler Pro Certificate, Gingerbread Hare (NFR) | **yk_xlea**: Elephant (FR) |
+| 22:36 | **benju_16**: Bready Necklace, Purple Heart Glasses ×2, Glider | **EggyPerez**: Ride-A-Pet Potion, Pet Handler Pro Certificate |
+| 22:36 | **sweetlyscar**: Mistletroll (M) | **Luna_97932**: Ride-A-Pet Potion, Chocolate Dutch Guinea Pig |
+| 22:36 | **xXCloudyXxFloralXx**: Ghost Bunny (MFR) | **stzrshinex**: Owlbear (NR) |
+| 22:36 | **VITTOBUG1**: Evil Unicorn, African Wild Dog (FR), Lion (R), Lion, Lion Cub (MFR), Kangaroo (MFR), Arctic Reindeer (FR) ×2, Elephant (FR) | **TooddyZinha**: Shadow Dragon (FR) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
