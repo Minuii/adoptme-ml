@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 00:41 UTC by the scrape workflow._
+_Updated 2026-12-21 00:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 00:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 54,155 | 2026-12-21T00:41 |
-| elve | 41 | 60,148 | 2026-12-21T00:40 |
+| amvgg | 41 | 54,382 | 2026-12-21T00:45 |
+| elve | 41 | 60,158 | 2026-12-21T00:45 |
 
-## AMVGG completed trades: 197,769 total
+## AMVGG completed trades: 197,772 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 160 |
+| 2026-12-21 | 163 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,6 +39,9 @@ _Updated 2026-12-21 00:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:45 | **vinifoxybr32**: Parrot (FR), Evil Unicorn (FR), Jellyfish, Fly-A-Pet Potion, Ride-A-Pet Potion | **HolaestimadasPepos**: Frost Dragon (FR) |
+| 00:45 | **alimohamd00**: Jousting Horse (MFR), Red Sand Dollar (MR), Werewolf ×2 | **JasperCJ161**: Ring-Tailed Lemur (MFR), Strawberry Penguin |
+| 00:45 | **2H_CL**: Ice Wolf (R), Lava Wolf, Ghost Dog (NR), Halloween White Skeleton Dog (N), Therapy Dog (NR), Black Springer Spaniel, Brown Springer Spaniel, Halloween Black Ponycycle, Mini Schnauzer | **rubydiamond11122**: Tilcayo |
 | 00:41 | **Strawluvs_alt2**: Crocodile (NFR), Crocodile (R), Arctic Fox (R), Kangaroo (FR) | **Fartsinadvance**: Owlbear (MFR) |
 | 00:41 | **nnoixz**: Hooray ×5, Cracked Egg | **Miss_Hazelz33**: Snow Globe Box ×18 |
 | 00:41 | **zzingzzing090221**: Crow (R), 2022 Birthday Confetti Cannon, Ride-A-Pet Potion, Fly-A-Pet Potion | **Not_mymain930**: Parrot (FR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-21 00:41 UTC by the scrape workflow._
 | 00:41 | **Eagle_Galaxy620**: Castle Hermit Crab (MFR), Silly Duck (MFR), Red Squirrel (MR) | **33cruze**: Alley Cat (MFR) |
 | 00:41 | **Iluvcatstheyarekool**: Fairy Bat Dragon (NFR), Cabbit (FR), Turtle (FR), Fairy Bat Dragon (FR), Lebkuchilla (N) | **followmyfollowing0**: Crow (FR) |
 | 00:41 | **princessnaviette**: Happy Clam, Kangaroo (FR) ×3, Turtle, Pig, Copycat, Fly-A-Pet Potion | **princess_pizzanice**: Evil Unicorn (FR) |
-| 00:41 | **riverdecay0**: Spring Bunny Hood | **EMiSBOTIQUE**: Toyshop House |
-| 00:41 | **Estrella_LissetteT**: Ride-A-Pet Potion, Dingo (N), Tuxedo Cat | **Koshka_Alinka8**: Fly-A-Pet Potion |
-| 00:41 | **jurenemarj**: Reindeer Dragon ×9 | **dreamzat_faiiryy**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
