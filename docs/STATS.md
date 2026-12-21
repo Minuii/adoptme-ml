@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 21:11 UTC by the scrape workflow._
+_Updated 2026-12-21 21:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 21:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 96,565 | 2026-12-21T21:11 |
-| elve | 41 | 109,379 | 2026-12-21T21:10 |
+| amvgg | 41 | 96,766 | 2026-12-21T21:16 |
+| elve | 41 | 109,438 | 2026-12-21T21:16 |
 
-## AMVGG completed trades: 202,344 total
+## AMVGG completed trades: 202,356 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 4,735 |
+| 2026-12-21 | 4,747 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 21:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 21:16 | **zzombigrI**: Tarsier, Peachick, Red Fox | **lonerboyx_x**: Lynx |
+| 21:16 | **jjxaxa_111**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **zxkaderr**: Mermaid Mansion |
+| 21:16 | **gumiiitooo**: Goose (R), Peppermint Penguin (R) | **AnniePlayerOne**: Amethyst Penguin (FR) |
+| 21:16 | **MakaylaReed07**: Fly-A-Pet Potion ×10 | **AvokadoJFKfanat**: Ride-A-Pet Potion ×18 |
+| 21:16 | **un9Iive**: Cattuccino (N) ×2 | **Foodiephia1234**: Catte |
+| 21:16 | **teeminghysteria**: Ride-A-Pet Potion | **CHECKMYBIOOO1**: Crystal Egg ×18 |
+| 21:16 | **Pusheenthexat**: Bunny Swirl | **mm2FORever374**: Crystal Egg ×12 |
+| 21:16 | **omeIody**: Owl (FR) | **Loveflowers871**: African Wild Dog (FR), Fairy Bat Dragon (FR), Cow (FR), Arctic Fox |
+| 21:16 | **alankeke**: Diamond Unicorn (MFR) | **cutepinksugardelite**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6 |
+| 21:16 | **har_uuk**: Snowy Fox ×4 | **birthdaygil**: Ride-A-Pet Potion ×2 |
+| 21:16 | **nastysa14888**: Shark Puppy (FR), Pig (FR), Fly-A-Pet Potion ×3, Pet Handler Pro Certificate ×2, Ride-A-Pet Potion | **Snowquey**: Peppermint Penguin (FR) |
+| 21:16 | **Ichliebeeisweil**: Puffer Fish (MFR), Sushi Penguin (MFR), S'mores Raccoon (MFR), Unicorn Horn | **stella_1bym**: Groundhog (MFR) |
 | 21:11 | **itsnotv343**: Pupcicle (MR), Ride-A-Pet Potion | **ShxlyyXR**: Maine Coon (MFR), Choco Penguin (M) |
 | 21:11 | **iiiPinkyBlossomx**: Crystal Egg ×18 | **Litarina_31**: Ride-A-Pet Potion |
 | 21:11 | **vryxsian**: Pom Pom Lemming ×18 | **nnoixz**: Ride-A-Pet Potion |
-| 21:11 | **0mzxii**: Frostbite Bear (NFR), Ladybug (MFR) | **Fazaliauwu**: Alpaca (FR) |
-| 21:11 | **NoobMxtek**: African Wild Dog (FR) | **hvesser11**: Christmas Egg ×2, Octopus (MFR), Albino Monkey (R), Arctic Fox (R), Halloween White Ghost Dragon (NFR), Gorilla (MR), Grave Owl (NR), Hydra (NR), Dango Penguins (R), Dango Penguins, Dragonfruit Fox, Golden Petunia, Blue Cat Ear Headphones, Candicorn (FR) |
-| 21:11 | **cherrymoon4441**: Dalmatian (FR), Dalmatian, Arctic Reindeer, Arctic Reindeer (R), Goose (FR) ×3, Cow (FR) | **kokoMiddleman**: Giraffe (FR) |
-| 21:11 | **obvmelwi**: Toucan (NFR), Dango Penguins, Halloween Evil Dachshund (FR), Diamond Griffin (N) | **erditiri03**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 21:11 | **evoo_luires**: Crow (FR), Giraffe (FR) | **Kxxr9**: Owl (NFR), Turtle (NFR), Arctic Fox (F) |
-| 21:11 | **PoseForFans**: Water Opossum (N), Shetland Pony Dark Brown (N), Angelfish (N), Snowy Mammoth (N) | **m4rk1ztw**: Ride-A-Pet Potion |
-| 21:11 | **SUPERPENGUIN0111**: Rose Dragon, Unicorn (NR) | **bundledbatss**: Teddy Bear Friend (M), Pinkypillar (M), Ms. Muffet (M), Kakapo (M), Black Tiger (M), Galapagos Sea Lion (M), Princess Mare (M), Budgie Witch (M), Mexican Wolf (M), Pink Dog (M), Blue Cat (M), Clockwork Mouse (M), Badger (M), Red Panda (M) |
-| 21:11 | **v1motvz**: Stray Cat Dragon (MFR), Ride-A-Pet Potion, Fly-A-Pet Potion | **Lisanka_pon**: Matcha Cat (FR) |
-| 21:11 | **sweetlyscar**: Chocolate Dutch Guinea Pig, Cattuccino (M), Great Pyrenees (N) | **21monica**: Dragonfruit Fox (NR) |
-| 21:11 | **v3esoul**: Unicorn (FR), Unicorn ×3, Easter 2020 Egg | **digdogfourty**: Unicorn (NFR) |
-| 21:11 | **Snowquey**: Cow (R) | **HyperEdwin620**: Border Collie, Munchkin Cat (R), Pig (R) |
-| 21:11 | **diego20731**: Sour Glider, Winged Horse | **LagnerVove**: Amethyst Skies Mega Neon Paint |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
