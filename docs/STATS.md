@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 20:01 UTC by the scrape workflow._
+_Updated 2026-12-21 20:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 20:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 93,988 | 2026-12-21T20:01 |
-| elve | 41 | 106,168 | 2026-12-21T20:01 |
+| amvgg | 41 | 94,343 | 2026-12-21T20:11 |
+| elve | 41 | 106,685 | 2026-12-21T20:10 |
 
-## AMVGG completed trades: 201,998 total
+## AMVGG completed trades: 202,064 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 4,389 |
+| 2026-12-21 | 4,455 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 20:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:01 | **genirli**: Arctic Fox (FR) | **xikell**: Tilcayo |
-| 20:01 | **iigr1z2ly**: Candyfloss Chick (MFR), Candicorn (NFR), Mini Pig, Rain Cloud Hat | **nicole282758**: Mini Pig (MFR) |
-| 20:01 | **Kishka_Rosya**: T-Rex, Queen Bee, Unicorn, Chocolate Dutch Guinea Pig | **3FFEGREEG**: Ride-A-Pet Potion ×4 |
-| 20:01 | **linkli4**: Dalmatian (FR), Lion (R), Ride-A-Pet Potion | **aurafarmer676742**: Hedgehog (FR) |
-| 20:01 | **lingeredinpurgatory**: Chihuahua (MFR) | **nottangel1na**: Cozy Cabin |
-| 20:01 | **isathe_besttt**: Snow Owl (MFR), Peppermint Penguin (FR), Ride-A-Pet Potion | **pypsikpro_9**: Arctic Reindeer (FR) |
-| 20:01 | **kiborg_ubiytsa16**: Candicorn | **katya_dura781**: Happy Clam (NFR), Ride-A-Pet Potion |
-| 20:01 | **graycie120**: Lebkuchilla, Snowy Cookie | **tinyuggs**: Lebkuchilla |
-| 20:01 | **Fishechkaaaaa**: Fly-A-Pet Potion ×2, Turtle (FR) | **roblox10hii79**: Bat Dragon Cuddle Animated Sticker |
-| 20:01 | **ellielielielieee**: Angel Wings, 2022 Birthday Confetti Cannon | **FancyPhresh**: Cabbit (FR) |
-| 20:01 | **ZaneCrew12**: Pet Handler Pro Certificate ×4 | **Mariyansofi**: Fly-A-Pet Potion ×4 |
-| 20:01 | **Jusluvbrixx2**: Kangaroo (NFR), Fairy Bat Dragon (FR), Moonbeam Peacock (FR) | **roblox_user_11412598337**: Arctic Reindeer (FR), Candicorn (FR) |
-| 20:01 | **MobproDo2**: Fly-A-Pet Potion, Count Slothula (F) | **ZidronCOl**: Ride-A-Pet Potion ×2 |
-| 20:01 | **Dinkarrt**: Great Pyrenees (M), Ride-A-Pet Potion ×2 | **sorrowpage**: Great Pyrenees (MFR) |
-| 20:01 | **lyncshen**: Candyfloss Chick (FR), Ride-A-Pet Potion ×4 | **Naja_0055**: Turtle (FR) |
+| 20:11 | **anihao17**: Frost Dragon (FR), Owl (NFR), Crocodile (NFR), Unicorn (MFR) | **alimohamd00**: Bat Dragon (FR) |
+| 20:11 | **liln0ri**: Lebkuchilla | **abrilxd244**: Ride-A-Pet Potion |
+| 20:11 | **MarilynBrandt953**: Cow (FR), Sheeeeep (NFR) | **ZzzTrades7**: Hive Backpack |
+| 20:11 | **ErikaLa_Proxd**: Arctic Fox (R) ×2 | **Vadim_going124**: Kangaroo (FR) |
+| 20:11 | **Starxoxtt2**: Candy Cane Mega Neon Paint, Frosty Glow Mega Neon Paint | **blossopeony**: Fly-A-Pet Potion |
+| 20:11 | **Addmymainpls2332**: Elephant (NR), Sugar Glider (FR) ×2, Candyfloss Chick (FR), Cow (FR), Turtle (FR), Copycat, Spring Bunny Hood | **jArYnAa**: Owl (FR) |
+| 20:11 | **hanaaufdieeins1**: Munchkin Cat (MFR) | **montse_b5**: Munchkin Cat (NFR), Christmas Pudding Pup (MFR) |
+| 20:11 | **roblox10hii79**: Frost Dragon (FR) | **Jakey_Makeyy**: Turtle (FR) ×7, Cow (FR) ×2, Kangaroo (R), Fly-A-Pet Potion |
+| 20:11 | **TicTekkToee**: Mexican Wolf ×4, Golden Dragon | **raspberry17370**: Mexican Wolf (N) |
+| 20:11 | **Amelia_another**: Lava Wolf | **snowdrift18**: Chocolate Dutch Guinea Pig |
+| 20:11 | **lilia_bane**: Cryptid (FR), Sugar Glider (FR), Turtle (FR), Pink Cat (MFR) | **Hikonik**: Cryptid (NFR) |
+| 20:11 | **orderingtacos**: Caterpillar (MFR) | **ladycat6108**: Copycat (MFR), Llama (MFR), Hare (MFR) |
+| 20:11 | **LAHNLAHNLAHN**: Fly-A-Pet Potion, Skelicorn ×2 | **Kageyami_Hoshigami**: Ride-A-Pet Potion ×2 |
+| 20:11 | **OffisalUwU**: Pig (R), Majestic Pony (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **Sofixzz122**: Siamese Cat (FR) |
+| 20:11 | **Gyuta003**: Unicorn | **AlesyaEbanytaya**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
