@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 02:11 UTC by the scrape workflow._
+_Updated 2026-12-21 02:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 02:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 57,437 | 2026-12-21T02:11 |
-| elve | 41 | 64,156 | 2026-12-21T02:10 |
+| amvgg | 41 | 57,608 | 2026-12-21T02:15 |
+| elve | 41 | 64,179 | 2026-12-21T02:16 |
 
-## AMVGG completed trades: 198,071 total
+## AMVGG completed trades: 198,083 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 462 |
+| 2026-12-21 | 474 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 02:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:15 | **daanz2**: Strawberry Hatchlings | **cutiepieloly12**: Hare, Flaming Fox (R), Ride-A-Pet Potion ×3, Christmas Spirit (N) |
+| 02:15 | **AlyonaTheLove**: Lebkuchilla ×4, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **marioxd_1252**: Arctic Fox |
+| 02:15 | **Pokerheart5621**: Fairy Bat Dragon (FR), Ride-A-Pet Potion ×3, Cake Friend (N) | **Yupiterd**: Munchkin Cat (N) |
+| 02:15 | **Avokado_MECSI**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **zzingzzing090221**: Spring Bunny Hood |
+| 02:15 | **op_con0**: Alpaca | **rotpargamer**: Sakura Spirit (R), Harp Seal (N), Munchkin Cat (R), Wood Pigeon, Ice Cream Hermit Crab, Chocolate Dutch Guinea Pig (R), Swan, Cerberus (R), Chocolate Dutch Guinea Pig ×3, Zombie Wolf, 2D Doggy, Shark |
+| 02:15 | **omeIody**: Cabbit (MFR) | **sweetn6thing**: Owl (FR), Giant Panda (FR) |
+| 02:15 | **adrianffx88**: Shrew, Frost Fury (FR), Arctic Fox, Pig, Ride-A-Pet Potion | **akeks_74**: Mermicorn (FR) |
+| 02:15 | **fatnekoi**: Pet Handler Pro Certificate | **tyjei736**: Fly-A-Pet Potion |
+| 02:15 | **vincecarlthe1**: Turtle (FR) | **TwistedK1tty**: Fly-A-Pet Potion ×14 |
+| 02:15 | **sashanneontop**: Peppermint Penguin (MFR), Albino Monkey (NFR), Peppermint Penguin (FR), Peppermint Penguin (R), Peppermint Penguin, Sakura Spirit (NR) | **deafjaideyyy**: Dalmatian (MFR) |
+| 02:15 | **TwistedK1tty**: Evil Unicorn (FR), Fly-A-Pet Potion ×2, Capricorn (FR) | **restfulll0ve**: Turtle (NFR), Cow (FR), Kangaroo (FR) |
+| 02:15 | **hails2780**: Snowman (MFR) | **BIRTHDAYCAKE_123407**: Ride-A-Pet Potion ×4 |
 | 02:11 | **zzingzzing090221**: Cabbit | **Elmasinsano_392**: Fly-A-Pet Potion ×18 |
 | 02:11 | **jollyIewis**: Amami Rabbit (MFR) | **moonl1ghtJest3r**: Chipmunk (MFR), Pet Handler Pro Certificate |
 | 02:11 | **Amiti63920**: Snowy Cookie ×2, Snowy Cookie (N) | **H_e4vennnn**: Ride-A-Pet Potion |
-| 02:11 | **leoncitoUwU12345**: Cow (FR) | **briannaharp**: Jester Dragon (NR), Fly-A-Pet Potion ×2, Zombie Buffalo (FR) |
-| 02:11 | **viktoriapotrivay**: Pupcake (NR) | **Fidelia2131415**: Ride-A-Pet Potion ×2 |
-| 02:11 | **adoptmepoorplayer_19**: Ginger Cat (N), Ride-A-Pet Potion | **whistling246**: Chocolate Dutch Guinea Pig |
-| 02:11 | **Aguiemiliano6**: Crocodile, Unicorn | **lamiapatata150209**: Border Collie, Snowy Walrus (N), Snowy Cookie, Triple Stroller |
-| 02:11 | **adoptmepoorplayer_19**: Clockwork Mouse (M) ×2 | **Yiju0225**: Ride-A-Pet Potion |
-| 02:11 | **avervuu**: Lebkuchilla, Dragonfruit Fox, Chocolate Dutch Guinea Pig, Peachick (MFR), Ride-A-Pet Potion | **Ana84frouzen**: Arctic Fox |
-| 02:11 | **dasharrrka**: Cow (FR), Fairy Bat Dragon (FR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2, Strawberry Clip, Classic Trade Stand, Reindeer Dragon | **zzingzzing090221**: Hedgehog (R) |
-| 02:11 | **Shebby7771**: Ride-A-Pet Potion | **Naye0n_z**: Ezo Flying Squirrel ×16 |
-| 02:11 | **nnoixz**: Hooray ×10 | **RGAKL10**: Ride-A-Pet Potion ×2 |
-| 02:11 | **egorkreedsfan**: Kangaroo (FR) | **TwistedK1tty**: Ride-A-Pet Potion ×17, Fly-A-Pet Potion |
-| 02:11 | **SierraPlayzADM**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×3 | **melynagamer3**: Caterpillar |
-| 02:11 | **elvinjr88**: Ride-A-Pet Potion, Ancient Dragon, Alicorn, Orca | **anitis_baby**: Skele-Rex (R) |
 
 ## Elvebredd value changes: 65,844 since 2023-09-16
 
