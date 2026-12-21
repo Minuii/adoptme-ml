@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 04:11 UTC by the scrape workflow._
+_Updated 2026-12-21 04:12 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 04:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 61,109 | 2026-12-21T04:11 |
-| elve | 41 | 68,534 | 2026-12-21T04:10 |
+| amvgg | 41 | 61,200 | 2026-12-21T04:12 |
+| elve | 41 | 68,581 | 2026-12-21T04:12 |
 
-## AMVGG completed trades: 198,435 total
+## AMVGG completed trades: 198,439 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 826 |
+| 2026-12-21 | 830 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,6 +39,10 @@ _Updated 2026-12-21 04:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:12 | **rubydiamond11122**: Mini Schnauzer | **Alejandro_KLD**: Bready Necklace |
+| 04:12 | **ivrquiz**: Mini Pig (FR), Alpaca (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **UN90742210**: Arctic Reindeer (NFR) |
+| 04:12 | **addmymain62**: Reindeer (MFR), Yeti (MFR) ×2, Brown Springer Spaniel (MFR), Kiwi (MFR), Black Widow (MFR), T-Rex (MFR) | **shinukazum**: Strawberry Penguin (MFR) |
+| 04:12 | **miyukiixen**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×6, Rhino (R), Chicken (R) | **EricCasper**: Mini Pig (FR) |
 | 04:11 | **Artem_21a2**: Turtle (FR) ×7, Pig (FR), Pet Handler Pro Certificate, Ride-A-Pet Potion | **skwiizix**: Owl (FR) |
 | 04:11 | **roblox_user_8741108891**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×9 | **skwiizix**: Turtle (FR) |
 | 04:11 | **ahovoj70**: Reindeer Dragon ×12 | **lordityy**: Ride-A-Pet Potion |
@@ -50,10 +54,6 @@ _Updated 2026-12-21 04:11 UTC by the scrape workflow._
 | 04:11 | **Star057127**: Ride-A-Pet Potion | **KBAC_KOLA0**: Dango Penguins |
 | 04:11 | **arikapcrkiyoomii**: Toucan ×2 | **KALEIGHTHEPANDA12**: Cattuccino |
 | 04:11 | **Dayann_39**: Tilcayo (R), Unicorn | **abrilxd244**: Copycat (R), Ice Cream Cone Hat |
-| 04:11 | **SekarDy**: Ride-A-Pet Potion ×2 | **hannahsfaeriixo**: Pet Handler Pro Certificate, Retired Egg ×2 |
-| 04:11 | **BR4Y4N1027**: Crocodile (FR), Pet Handler Pro Certificate | **leesoyul11111111**: Candicorn (R) |
-| 04:11 | **jeqlousy1**: Frost Dragon (FR) | **cuentasvacas4**: Parrot, Hedgehog (FR), Cow |
-| 04:11 | **uck1ce**: Ride-A-Pet Potion ×17, Fly-A-Pet Potion | **TwiXq0**: Kangaroo (R) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
