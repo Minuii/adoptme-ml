@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 18:56 UTC by the scrape workflow._
+_Updated 2026-12-21 19:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 18:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 91,541 | 2026-12-21T18:56 |
-| elve | 41 | 103,448 | 2026-12-21T18:55 |
+| amvgg | 41 | 91,722 | 2026-12-21T19:01 |
+| elve | 41 | 103,504 | 2026-12-21T19:01 |
 
-## AMVGG completed trades: 201,674 total
+## AMVGG completed trades: 201,716 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 4,065 |
+| 2026-12-21 | 4,107 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 18:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:56 | **Caaat_staaar**: Fly-A-Pet Potion | **lerkkss_o**: Chicken (R) |
-| 18:56 | **cloudysara_7**: Strawberry Shortcake Bat Dragon (FR), Pudding Cat (N) | **jilucie2010**: Cabbit (FR) |
-| 18:56 | **alyskahh**: Cow (FR) | **roblox_user_5681012407**: Strawberry Hatchlings ×4 |
-| 18:56 | **Aesd327398**: Strawberry Shortcake Ducky | **ItzSlima**: Snow Globe Box ×10 |
-| 18:56 | **sensntive**: Cabbit (FR) ×2, Cow (FR), Kangaroo (FR), Llama (NFR), Pet Handler Pro Certificate, Ride-A-Pet Potion | **NOTyELL1S**: Balloon Unicorn (FR) |
-| 18:56 | **VisionXzZy**: Candyfloss Chick (R), Elephant (FR) | **Fet4moh**: Cow (FR) |
-| 18:56 | **andersxito123**: Chocolate Dutch Guinea Pig | **missagrostis**: Ride-A-Pet Potion, Gingerbread Friend |
-| 18:56 | **fearedmelancholy**: Candy Hare (NR), Candy Hare (N) ×2, Candy Hare ×3 | **Aeshetics_Uviita**: Shark Puppy (R), Munchkin Cat (R), Ram (R), Sheeeeep (R) |
-| 18:56 | **Baby87902**: Dodo (NFR), Koala (MFR), Ride-A-Pet Potion ×6 | **mowgilimain**: Kangaroo (FR) |
-| 18:56 | **lacandon1235**: Crow (FR), Jester Dragon, Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 | **lolcryabtit6767**: Frost Unicorn (MFR), Strawberry Penguin (NR) |
-| 18:56 | **defaultplayer12450**: Winged Tiger (NFR), Unicorn Horn, Elephant (FR), Candicorn (R), Pet Handler Pro Certificate | **Ella2Kawaiiz**: Cryptid (FR) |
-| 18:56 | **Just_Mattluo**: Peppermint Penguin, Fairy Bat Dragon (FR), Lion (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **4mihka24**: Hedgehog (FR) |
-| 18:56 | **Cupidschokehold5**: Brown Bear (NFR), Christmas Pudding Pup (NFR) | **xXwolfie_foxieXxquen**: Honey Badger (NFR), Sloth (NFR), Cherub Chipmunk (N), Ruddy Duck (N), Hummingbird |
-| 18:56 | **ataraksuu**: Fly-A-Pet Potion ×3, Pet Handler Pro Certificate ×6, Ride-A-Pet Potion | **Phonichan1**: Candicorn |
-| 18:56 | **Phonichan1**: Munchkin Cat, Ice Moth Dragon | **HOUDINI6041**: 2022 Birthday Party Horn |
+| 19:01 | **krytoutwix**: Jacobin Pigeon ×18 | **ambberfr3man**: Frog |
+| 19:01 | **busygonejellyfishing**: Turtle (NFR) | **lyncshen**: Mini Pig (FR) |
+| 19:01 | **TheCringeOreos**: Puffer Fish (MFR), Kookaburra (NR) | **gg_01841**: Husky (MFR) |
+| 19:01 | **gg_01841**: Fly-A-Pet Potion | **m1lxnav**: Ezo Flying Squirrel (M) |
+| 19:01 | **jatikat**: Swan (NFR) | **OnlyMeOlia**: Fly-A-Pet Potion ×4 |
+| 19:01 | **Ranboo9875**: Fallow Deer (R) | **Jakey_Makeyy**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion |
+| 19:01 | **Alliexxzc**: Ride-A-Pet Potion | **ryisdebeste12**: Vanilla Penguin |
+| 19:01 | **lifelessdll**: Alley Cat, Polar Bear, Chocolate Dutch Guinea Pig (FR), Chocolate Dutch Guinea Pig, Dango Penguins, Lebkuchilla ×2, Brown Springer Spaniel (NR), Black Springer Spaniel (NR), Chihuahua (N), Sushi Penguin, Sweetheart Rat, Koala, Hare, Gingerbread Reindeer, Amami Rabbit, Praying Mantis, Ezo Flying Squirrel (M) | **AngiluvsTaira**: Fairy Bat Dragon (FR) |
+| 19:01 | **elchris2008**: Alpaca (NFR), Turtle (FR), Happy Duckling (MR), Pet Handler Pro Certificate, Haetyphoon | **milmaviez1**: Parrot (FR) |
+| 19:01 | **cherrymoon4441**: Goose (R), Lion (R) | **NotSerpentine**: Dalmatian (FR) |
+| 19:01 | **the1_whoKill**: Jester Dragon (FR) | **valentina_nic90**: Lebkuchilla ×4 |
+| 19:01 | **KAGURACHAN1234**: Ruff, Glyptodon Van, Candle | **Polita721**: Butter Knife |
+| 19:01 | **Vallriena**: Parrot (NFR), Crow (NFR), Rainbow Maker | **Davy_Officiel**: Giraffe (FR), Cabbit (MFR) |
+| 19:01 | **l_ewes**: Green-Chested Pheasant (FR), Pain au Chat (N), Warthog (NR), Sloth (NR), Skunk (N), Clover Cow (R), Hamster (R), Royal Fairytale Egg | **Twishhex291**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion |
+| 19:01 | **dinuha99**: Mushroom Friend (R), Admin Abuse Box ×4 | **3FFEGREEG**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
