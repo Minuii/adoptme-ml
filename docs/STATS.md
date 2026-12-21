@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 23:11 UTC by the scrape workflow._
+_Updated 2026-12-21 23:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 23:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 101,015 | 2026-12-21T23:11 |
-| elve | 41 | 114,191 | 2026-12-21T23:10 |
+| amvgg | 41 | 101,206 | 2026-12-21T23:15 |
+| elve | 41 | 114,236 | 2026-12-21T23:16 |
 
-## AMVGG completed trades: 202,808 total
+## AMVGG completed trades: 202,832 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 5,199 |
+| 2026-12-21 | 5,223 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 23:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:06 | **Mehroo_123**: Sasquatch (F) | **ttsambabs01**: Fairytale Egg ×18 |
-| 23:06 | **angelicdreamyv**: Groundhog | **admegghatcher8**: Ride-A-Pet Potion ×4 |
-| 23:06 | **Adam_lazrak**: Snowball Pet, Royal Palace Spaniel | **milenagoy5**: Ride-A-Pet Potion |
-| 23:06 | **puravida456789**: Hedgehog (FR), Cow (FR) ×2, Candicorn (FR) | **Diec19Nuevec**: Parrot (FR) |
-| 23:06 | **FACTYOU_55**: Snowy Fox ×3 | **shop_accaunt**: Ride-A-Pet Potion |
-| 23:06 | **ingravved**: Ride-A-Pet Potion | **CHECKMYBIOOO1**: Snowy Walrus (N) ×2 |
-| 23:06 | **columbariums**: Ride-A-Pet Potion, Pro Ghost Blaster ×4 | **Jebollevader1216**: Expandable Luxury Mansion |
-| 23:06 | **itsGabriel_lucky682**: Reindeer Dragon ×18 | **XxMaxyymaxX**: Fly-A-Pet Potion |
-| 23:06 | **Jebollevader1216**: Bready Necklace | **melik3sanim3**: Cherub Chipmunk (M) |
-| 23:06 | **juny0ungroblox**: Clockwork Mouse (M) | **leexi1to**: Ride-A-Pet Potion |
-| 23:06 | **roblox_user_8676283275**: Glacier Moth (MFR) | **cutezxnat**: Diamond Hamster (MFR), Tree Kangaroo (MFR) |
-| 23:06 | **a07lwl**: Pupcicle ×3, Endangered Egg | **felonypaws**: Ride-A-Pet Potion |
-| 23:06 | **Klaysi_flayra**: Blossom Snake, Nebula Snake, Prism Snake, Sea Angel, Gingerbread Mouse, Australian Kelpie, Bloodhound, Ibex, Zombie Chick | **RobloxMea2009**: Ride-A-Pet Potion |
-| 23:06 | **forevrlostintime**: Skelicorn (N), Fly-A-Pet Potion, Alley Cat (R) | **justmylife04**: Mermaid Mansion |
-| 23:06 | **Amiti63920**: Snowy Cookie ×8 | **RobloxMea2009**: Ride-A-Pet Potion |
+| 23:15 | **DioBrando_pidr**: Peppermint Penguin (FR) | **luxsdomain**: Fly-A-Pet Potion ×18 |
+| 23:15 | **N0ugatt**: Pig (NR) | **Ronald_man96**: Unicorn Horn |
+| 23:15 | **BR4Y4N1027**: Kangaroo (FR), Chocolate Dutch Guinea Pig | **elhonoodle**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×7 |
+| 23:15 | **Jana_ashtetic**: Cabbit (FR), Candicorn, Spring Bunny Hood, Pancake Stack ×2, Rose Dragon (R), Ride-A-Pet Potion ×2, Golden Hamster | **Diec19Nuevec**: Hedgehog (FR) |
+| 23:15 | **sasha271toka**: Sakura Spirit (FR), Santa Hat, Sheeeeep, Tio De Nadal (R), Ghost Wolf (NR) | **NE0M3T4LS0N1C**: Fairy Bat Dragon (FR) |
+| 23:15 | **Witchperson98**: Balloon Unicorn (FR), Goose (R), Strawberry Shortcake Bat Dragon (FR), Elephant (FR), Swan (NFR), Strawberry Hatchlings ×2, Fly-A-Pet Potion | **Aplicator312**: Frost Dragon (FR) |
+| 23:15 | **wwexank**: Arctic Reindeer (R) | **ChenTheFirst**: Goose, Strawberry Hatchlings, Ride-A-Pet Potion ×2 |
+| 23:15 | **Musashxx**: Turtle (FR) | **tSipa12**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×9 |
+| 23:15 | **medineDeTr1**: Strawberry Penguin (R) | **Emma_playzls**: Shooting Star Board, Flying Cloud, Gemstone Egg, Milk Choccybunny (M) |
+| 23:15 | **Hana24643**: Cow (FR) | **xEriChanUwU**: Chocolate Chip Bat Dragon (FR) |
+| 23:15 | **D3RPYBLOK4LIFE**: Cryptid (FR) | **Aftonsparvsarec00l**: Arctic Reindeer (NFR) |
+| 23:15 | **ya_slay5**: Kangaroo | **luxsdomain**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×5 |
+| 23:15 | **Ineedfriends895**: Parrot (FR), Goose (R) | **Hackeuse01**: Owl (FR) |
+| 23:15 | **Vampxx2449**: Goose (FR), Alpaca (FR), Cow (FR), Spring Bunny Hood, French Bulldog (NR) | **atracttion**: Alpaca (NR) |
+| 23:15 | **backsiz**: Giant Panda (FR), Turtle (R), Turtle (FR), Strawberry Hatchlings, Honey Badger | **Kostyabrothebest**: Owl (FR) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
