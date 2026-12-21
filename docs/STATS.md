@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 09:11 UTC by the scrape workflow._
+_Updated 2026-12-21 09:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 09:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 71,369 | 2026-12-21T09:11 |
-| elve | 41 | 80,486 | 2026-12-21T09:10 |
+| amvgg | 41 | 71,551 | 2026-12-21T09:15 |
+| elve | 41 | 80,531 | 2026-12-21T09:16 |
 
-## AMVGG completed trades: 199,239 total
+## AMVGG completed trades: 199,245 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 1,630 |
+| 2026-12-21 | 1,636 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,6 +39,12 @@ _Updated 2026-12-21 09:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:15 | **sleepjn_g**: Strawberry Hatchlings (FR), Ride-A-Pet Potion | **Gluminnn**: Pig |
+| 09:15 | **alipolinax**: Zombie Wolf | **Slaythekingsheart**: Ride-A-Pet Potion |
+| 09:15 | **undetected_shade**: Fly-A-Pet Potion ×5 | **Madlilz100**: Ride-A-Pet Potion ×9 |
+| 09:15 | **exlopal**: Unicorn Horn | **Megumi_hanabi**: Sushi Penguin (MFR) |
+| 09:15 | **09yaroslava2506**: Biodome Home | **caramelika0318**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 09:15 | **Win234323**: Snow Globe Box ×3 | **maiarbZ**: Bubblegeist |
 | 09:11 | **anjelitodelcielopet**: Panda Pal | **L0NELYCHRISY**: Pet Handler Pro Certificate |
 | 09:11 | **olesiaxxx1**: Waffle Wyrm (MR), Albino Monkey (FR), Nessie (R), Dolphin (NR), Shark (R), Dragonfruit Fox (R), Dragonfly (N), Reindeer Dragon, Toucan (F), Cuddly Candle (FR) | **08catman07**: Turtle (FR) |
 | 09:11 | **zephy664**: Moon Rabbit (MFR) | **ivybrown_idk**: Tuxedo Cat (MFR) |
@@ -48,12 +54,6 @@ _Updated 2026-12-21 09:11 UTC by the scrape workflow._
 | 09:11 | **ItsmeOhChanwoo**: Fly-A-Pet Potion | **iiiPinkyBlossomx**: Reindeer Dragon (N) ×3 |
 | 09:11 | **en_oooooo0**: Ride-A-Pet Potion ×3 | **vladmir175**: Black Widow (N) |
 | 09:11 | **Nastia_14729**: Polar Bear (FR) | **avryeu**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 09:11 | **wsezntryw**: Gingerbread Friend (M) | **DalePearson8409**: Fly-A-Pet Potion |
-| 09:11 | **Xsoul_spritXLOL**: Cabbit (R), Spring Bunny Hood | **ru_theresa**: Goose |
-| 09:11 | **JAYKEYUU**: Border Collie (R), Moonbeam Peacock (FR) | **KinaToons**: Candyfloss Chick (FR), Ride-A-Pet Potion ×2 |
-| 09:11 | **Queen0066771**: Chihuahua ×2, Hippo, Koala, Halloween Evil Dachshund | **themudwizard**: Ride-A-Pet Potion |
-| 09:11 | **RobloxIsLif3z**: Peahen, Wyvern (R) | **themudwizard**: Ride-A-Pet Potion |
-| 09:11 | **Deamh_1**: Cute-A-Cabra (M) | **Alaa123918**: Bready Necklace ×2, Butter Knife, White Chef Hat |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
