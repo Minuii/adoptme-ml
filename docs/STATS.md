@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 20:11 UTC by the scrape workflow._
+_Updated 2026-12-21 20:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-21 20:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 94,343 | 2026-12-21T20:11 |
-| elve | 41 | 106,685 | 2026-12-21T20:10 |
+| amvgg | 41 | 94,540 | 2026-12-21T20:15 |
+| elve | 41 | 106,735 | 2026-12-21T20:16 |
 
-## AMVGG completed trades: 202,064 total
+## AMVGG completed trades: 202,074 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-21 | 4,455 |
+| 2026-12-21 | 4,465 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
 | 2026-12-18 | 5,359 |
@@ -39,21 +39,21 @@ _Updated 2026-12-21 20:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 20:15 | **sofiiiiiaka**: Strawberry Shortcake Ducky (N) | **undertarred_xm**: Ride-A-Pet Potion |
+| 20:15 | **xGracie_1234x**: Pink Cat (NFR), Tiny Wings | **Rena06012**: Sugar Glider (FR) |
+| 20:15 | **Pusheenthexat**: Great Pyrenees | **QU4CK1TT3N**: Crystal Egg ×15 |
+| 20:15 | **ashe_2006**: Flamingo (FR), Flamingo (R) | **dloxasteq2**: Cabbit (FR) |
+| 20:15 | **24vcelina**: Santa Hat | **FlowerH3artz**: Silverback Gorilla (FR) |
+| 20:15 | **kiraaqqw**: Goose (FR), Goose (R), Goose, Candyfloss Chick (R) | **playpretend2**: Crow (FR) |
+| 20:15 | **berrys_kittys**: Halo, Fly-A-Pet Potion, Ride-A-Pet Potion | **styIeher**: Cow (FR) |
+| 20:15 | **pristiinecat**: Alpaca (R), Dragonfruit Fox (MFR), Harp Seal (MR), Spring Bunny Hood | **itsmeRa3lyn**: Cryptid (FR) |
+| 20:15 | **itsmeRa3lyn**: Cryptid (FR), Alien Eyes Hat, Sugar Glider (FR), Sheeeeep (N) | **W1NT3R_991224**: Giant Panda (FR) |
+| 20:15 | **Lilly_Happy3006**: Goose (FR), Bunny Swirl (M), Ghost Bunny (MFR), Giant Anteater, Polar Bear, Polar Bear (R), Shrew, Maine Coon (MFR), Mule | **Siraj6118**: Cryptid (FR) |
 | 20:11 | **anihao17**: Frost Dragon (FR), Owl (NFR), Crocodile (NFR), Unicorn (MFR) | **alimohamd00**: Bat Dragon (FR) |
 | 20:11 | **liln0ri**: Lebkuchilla | **abrilxd244**: Ride-A-Pet Potion |
 | 20:11 | **MarilynBrandt953**: Cow (FR), Sheeeeep (NFR) | **ZzzTrades7**: Hive Backpack |
 | 20:11 | **ErikaLa_Proxd**: Arctic Fox (R) ×2 | **Vadim_going124**: Kangaroo (FR) |
 | 20:11 | **Starxoxtt2**: Candy Cane Mega Neon Paint, Frosty Glow Mega Neon Paint | **blossopeony**: Fly-A-Pet Potion |
-| 20:11 | **Addmymainpls2332**: Elephant (NR), Sugar Glider (FR) ×2, Candyfloss Chick (FR), Cow (FR), Turtle (FR), Copycat, Spring Bunny Hood | **jArYnAa**: Owl (FR) |
-| 20:11 | **hanaaufdieeins1**: Munchkin Cat (MFR) | **montse_b5**: Munchkin Cat (NFR), Christmas Pudding Pup (MFR) |
-| 20:11 | **roblox10hii79**: Frost Dragon (FR) | **Jakey_Makeyy**: Turtle (FR) ×7, Cow (FR) ×2, Kangaroo (R), Fly-A-Pet Potion |
-| 20:11 | **TicTekkToee**: Mexican Wolf ×4, Golden Dragon | **raspberry17370**: Mexican Wolf (N) |
-| 20:11 | **Amelia_another**: Lava Wolf | **snowdrift18**: Chocolate Dutch Guinea Pig |
-| 20:11 | **lilia_bane**: Cryptid (FR), Sugar Glider (FR), Turtle (FR), Pink Cat (MFR) | **Hikonik**: Cryptid (NFR) |
-| 20:11 | **orderingtacos**: Caterpillar (MFR) | **ladycat6108**: Copycat (MFR), Llama (MFR), Hare (MFR) |
-| 20:11 | **LAHNLAHNLAHN**: Fly-A-Pet Potion, Skelicorn ×2 | **Kageyami_Hoshigami**: Ride-A-Pet Potion ×2 |
-| 20:11 | **OffisalUwU**: Pig (R), Majestic Pony (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **Sofixzz122**: Siamese Cat (FR) |
-| 20:11 | **Gyuta003**: Unicorn | **AlesyaEbanytaya**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
