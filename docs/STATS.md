@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 09:31 UTC by the scrape workflow._
+_Updated 2026-12-22 09:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 09:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 69,706 | 2026-12-22T09:30 |
-| elve | 42 | 78,617 | 2026-12-22T09:31 |
+| amvgg | 42 | 70,034 | 2026-12-22T09:41 |
+| elve | 42 | 79,152 | 2026-12-22T09:40 |
 
-## AMVGG completed trades: 204,624 total
+## AMVGG completed trades: 204,649 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 1,664 |
+| 2026-12-22 | 1,689 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 09:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:26 | **Shynisocool**: Fly-A-Pet Potion | **BlockGiga305**: Stray Cat Dragon ×18 |
-| 09:26 | **Hahahshejdj**: Shetland Pony Light Brown (N), Diamond Amazon (R), Silverback Gorilla, Christmas Pudding Pup, Super Saru (N), Fly-A-Pet Potion, Villain Gibbon (N), Ride-A-Pet Potion ×3 | **aumanpu**: Jekyll Hydra (FR) |
-| 09:26 | **nunnulee_012310**: Cow (FR) | **tiarathequeen2611**: Strawberry Hatchlings (NFR) |
-| 09:26 | **rodnino123**: Copycat, Rainbow Trout (MR), Little Lamb (NR), Hydra (NR) | **mushromsubstrate**: Strawberry Hatchlings |
-| 09:26 | **DioBrando_pidr**: Arctic Fox (R) | **mowgilimain**: Ride-A-Pet Potion ×10 |
-| 09:26 | **defn0t_aris**: Fresh Seafoam Mega Neon Paint | **sjskbdbsnsks**: Reindeer Dragon ×8 |
-| 09:26 | **xxzsushiwalruszxx**: Caelum Cervi (R), Chocolate Dutch Guinea Pig ×2 | **TAYA_CYXAPUK**: Strawberry Hatchlings |
-| 09:26 | **KiaXias**: Cupid Dragon (N) | **vinagretteissweetest**: Crocodile (R), Shark Puppy, Strawberry Hatchlings, Happy Duckling (N), Snowball Pug (N) |
-| 09:26 | **Martinotschka**: Glacier Moth, Chocolate Dutch Guinea Pig (FR), Caterpillar, Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Pet Handler Pro Certificate | **Littlelizzie2012**: 2022 Birthday Party Hat |
-| 09:26 | **lovrs_woniee**: Pet Handler Pro Certificate ×2 | **PARAZITKA14888**: Brown Bear |
-| 09:26 | **0Shorks0**: White Choccybunny, Snowy Bear ×2, Pom Pom Lemming, Teddy Bear Friend, Clockwork Mouse, Gingerbread Friend, Ehecatl, Snowy Walrus ×3, Ezo Flying Squirrel, Purrowl, Snowshoe Hare, Electric Hornet | **dxmpleseonho**: Snow Owl |
-| 09:26 | **rivekssa**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **karas_mihail**: Hot Doggo |
-| 09:26 | **yeetimaheadout7**: Red Squirrel (FR) | **Mariyansofi**: Ride-A-Pet Potion |
-| 09:26 | **yelllley8**: Samoyed ×8, Orange Betta Fish (NR), Snowy Bear | **Mariyansofi**: Ride-A-Pet Potion |
-| 09:26 | **katxyria**: African Wild Dog (FR), Pet Handler Pro Certificate | **wolf20302035**: Diamond Butterfly (NFR) |
+| 09:41 | **itsGabriel_lucky682**: Reindeer Dragon ×18 | **VioletRose12121**: Fly-A-Pet Potion |
+| 09:41 | **Bunny_189659**: Turtle (FR), Fly-A-Pet Potion ×6 | **mikiles6781**: Cow (FR) |
+| 09:41 | **cookietycoongirl**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
+| 09:41 | **RobloxIsLif3z**: Unicorn ×2 | **hiscutesy**: Fly-A-Pet Potion |
+| 09:41 | **Weatherboy282**: Fly-A-Pet Potion | **ferxfermary**: Sushi Penguin ×2 |
+| 09:41 | **ferxfermary**: Ermine (NR) | **XBlaze777_x**: Ride-A-Pet Potion |
+| 09:41 | **cutetel350**: Purrowl ×18 | **ferxfermary**: Ride-A-Pet Potion |
+| 09:41 | **Martinotschka**: Clockwork Mouse (M) | **7743utu**: Ride-A-Pet Potion |
+| 09:41 | **Martinotschka**: Scarlet Butterfly (N) | **lovexpompompurin**: Ride-A-Pet Potion |
+| 09:41 | **Pinkmalinky123**: Binturong (MFR), Butter Knife | **Swaggie_maggieee**: Lebkuchilla (MFR) |
+| 09:41 | **floralplum**: Ride-A-Pet Potion, Gemstone Egg | **m_uf1n**: Violet Butterfly |
+| 09:41 | **Ava1_1yo**: Cryptid (FR) | **Wolfyprogamer2**: Haetae (FR) |
+| 09:36 | **billiesweetbillie13**: Sushi Penguin, Cheesecake Hat, Chihuahua | **Mizuki_Kira1234**: Dimension Drifter (N) |
+| 09:36 | **MissLadybug611**: Ride-A-Pet Potion ×2 | **123Itz_Charlotte**: Pet Handler Pro Certificate, Pain au Chat |
+| 09:36 | **x3DTON_5**: Reindeer Dragon ×18 | **ALT_ACCFORAzra78680**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
