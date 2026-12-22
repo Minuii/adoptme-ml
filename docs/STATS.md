@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 17:01 UTC by the scrape workflow._
+_Updated 2026-12-22 17:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 17:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 84,776 | 2026-12-22T17:01 |
-| elve | 42 | 96,243 | 2026-12-22T17:01 |
+| amvgg | 42 | 85,112 | 2026-12-22T17:11 |
+| elve | 42 | 96,788 | 2026-12-22T17:10 |
 
-## AMVGG completed trades: 206,343 total
+## AMVGG completed trades: 206,353 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 3,383 |
+| 2026-12-22 | 3,393 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 17:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 17:11 | **Marilynbrandt662**: Strawberry Shortcake Bat Dragon (FR), Rain Cloud Hat | **01_xPhysic**: Pineapple Owl (MFR) |
+| 17:11 | **Snejok_07**: Tilcayo, Jester Dragon (FR), Peahen, Nautilus (F), Count Slothula (N), Magpie (M), River, Count Slothula | **Diec19Nuevec**: Kangaroo (FR) |
+| 17:11 | **baji_sanl**: Pink Cat Ear Headphones, Thinking Hat, Chocolate Chip Bat Dragon Backpack | **itss_paigeex**: Alley Cat (R) |
+| 17:11 | **Milanaam1232**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion ×2 | **YakubisoSon**: Turtle (FR) |
+| 17:11 | **Zukiemido_07**: Reindeer Dragon ×10 | **sasada929**: Lebkuchilla |
+| 17:11 | **ImInYourCloset_Hi1**: Goose (R), Cabbit (FR), Cabbit, Sugar Glider (R), Peppermint Penguin (R), Munchkin Cat, Fly-A-Pet Potion | **EmmaSkaterGamer2014**: Owl (FR) |
+| 17:11 | **frankiex804**: Reindeer Dragon ×15, Broken Egg | **Daniel11122255**: Ride-A-Pet Potion |
+| 17:11 | **4116coolguy**: Hedgehog (FR) | **Gluminnn**: Goose (FR), Siamese Cat (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 17:11 | **LUVS3MELON**: Elephant (NFR), Nessie (FR) | **katerina01739**: Bush Elephant (NFR) |
+| 17:11 | **x3DTON_5**: Reindeer Dragon ×11 | **Foxi_xomi**: Ride-A-Pet Potion |
 | 17:01 | **jokemareirm56**: Munchkin Cat, Hare | **Hotaruqxs**: Strawberry Tortle (FR) |
 | 17:01 | **santiagoxdeleon**: Munchkin Cat (NR), Binturong (MR), Halo, Unicorn Horn | **vyskqn**: Haetae (FR) |
 | 17:01 | **Yumi_Rose8**: Ride-A-Pet Potion ×2 | **nutella_suchti16**: Corn Doggo (R) |
 | 17:01 | **Yumi_Rose8**: Ride-A-Pet Potion | **Levi_44408**: Strawberry Shortcake Ducky (N) |
 | 17:01 | **xaoichaanx**: Cake Friend (R) | **itzz_Keys**: Ride-A-Pet Potion |
-| 17:01 | **Hirohitoh3**: Hooray (M) ×9 | **RussiaNoRmAlNo**: Goose (FR) |
-| 17:01 | **AdamBawaaneh6**: Pink Cat (MFR) | **kaibodydump**: Ballet Swan (R), Cow (NFR), Unicorn Horn |
-| 17:01 | **Dakuxv**: Fly-A-Pet Potion ×14 | **YakubisoSon**: Turtle (FR) |
-| 17:01 | **jetedispas212**: Dango Penguins (M), Ride-A-Pet Potion ×2 | **YakubisoSon**: Turtle (FR) |
-| 17:01 | **ShxlyyXR**: Snowshoe Hare (MR) | **L0V3L1MXTTY**: Sushi Penguin, Ezo Flying Squirrel (M) |
-| 17:01 | **kracoto4ka9**: Werewolf (R), Tiny Wings, Spring Bunny Hood, Ride-A-Pet Potion | **YakubisoSon**: Turtle (FR) |
-| 17:01 | **FORBIDDEN_APOCALYPSE**: Mecha Meow (MFR) | **cat_lover14q**: Space Whale (MFR), Ride-A-Pet Potion |
-| 17:01 | **im_Nastya123321**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×3, Pet Handler Pro Certificate | **french125_12**: Kangaroo (FR) |
-| 17:01 | **flozzabozza07**: Astronaut Gorilla (MFR), Lion Cub (MFR), Majestic Pony (MFR), S'mores Raccoon (MFR), Golden Jaguar (MFR) | **ADORBSXREMY**: Jellyfish (MFR), Pig (MFR) |
-| 17:01 | **Kyrbii1**: Snowman (MFR), Lebkuchilla ×4, Fly-A-Pet Potion, Ride-A-Pet Potion, 2022 Birthday Party Hat, Velocirooster (R), Unicorn ×3 | **Nothingtoangoose**: Cow (FR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
