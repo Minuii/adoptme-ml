@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 01:01 UTC by the scrape workflow._
+_Updated 2026-12-22 01:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 01:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 52,638 | 2026-12-22T01:01 |
-| elve | 42 | 59,870 | 2026-12-22T01:01 |
+| amvgg | 42 | 53,031 | 2026-12-22T01:11 |
+| elve | 42 | 60,419 | 2026-12-22T01:10 |
 
-## AMVGG completed trades: 203,175 total
+## AMVGG completed trades: 203,232 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 215 |
+| 2026-12-22 | 272 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 01:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:56 | **fenekitfixismymain**: Cow (R) | **jr26337**: Munchkin Cat (R), Arctic Fox (FR), Copycat ×2, Hare, Reindeer Dragon ×2, Happy Duckling |
-| 00:56 | **buriedaliveezoie**: Glormy Hound (MFR), Frost Unicorn (R), Kitty Bat (MFR), Ostrich (MFR), Corn Doggo (N), Shrew (FR), Fly-A-Pet Potion, Snowball Pug (MR), Pudding Cat (MR), Apple Owl (MR), Capybara (NR), Zombie Buffalo | **TrapitaAlexa**: Evil Unicorn (FR) |
-| 00:56 | **Xxsunflower_watherxX**: Golden Lettuce | **jmarie813**: Ride-A-Pet Potion ×2 |
-| 00:56 | **q0qwux1**: Arctic Reindeer (M) | **Boo_kittykitty**: Blazing Lion (NFR) |
-| 00:56 | **Garden_ofrose**: Caterpillar (MFR) | **Lingling111206**: Rainbow Maker ×2, 2022 Birthday Party Hat |
-| 00:56 | **kiti_68996556667**: Bewitched Hat | **xxxxxcupcakes**: Gingerbread Mouse |
-| 00:56 | **cxar_25**: Goldhorn (MFR) | **oxoglockz**: Phoenix (MFR) |
-| 00:56 | **TMDung20**: Munchkin Cat (R) | **BR4Y4N1027**: Arctic Fox (FR), Ride-A-Pet Potion ×2 |
-| 00:56 | **EmiXMisty**: Husky (MR), Strawberry Hatchlings | **Marilynbrandt662**: Strawberry Shortcake Bat Dragon |
-| 00:56 | **bella94255**: Unicorn Horn | **bundledbatss**: Irish Elk (MR), Albino Bat (NFR), Badger (MFR), Dire Wolf (M), Irish Elk (N), Onza (N), Rat (NFR), Maine Coon (NR), Hare |
-| 00:56 | **austinstropical**: Cherry-On-Top, Hare (R), Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 | **XzPixel6wCelestializ**: Strawberry Hatchlings (N) |
-| 00:56 | **yhunannpogi_123**: Snowy Fox ×3 | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 00:56 | **Kx_lpe**: Dalmatian (R), Candy Hare (NR) | **kaikikaikiplayz**: Princess Capuchin Monkey (FR) |
-| 00:56 | **sells896**: Cow (FR) ×2 | **Snow_micasita**: Jester Dragon (MFR) |
-| 00:56 | **naynaycloud3**: Lion Cub (MFR) | **qwerty07165**: Goat (MFR) |
+| 01:11 | **uvafiw05**: Crystal Egg ×18 | **TrixieLulamoon41**: Ride-A-Pet Potion |
+| 01:11 | **nolosew22445**: Ballet Swan (MFR) | **mlskogen**: Arctic Reindeer (FR) |
+| 01:11 | **Boypizza132**: Angel Wings, Copycat, Fly-A-Pet Potion, Fanghorn Tortoise (NR) | **deathhrosee**: Cow (FR) |
+| 01:11 | **margo_rinchik**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×7 | **heeseungspookie**: Mini Pig (FR) |
+| 01:11 | **riv6n**: Crystal Egg ×5 | **Itsmebarbie_Jw**: Ezo Flying Squirrel ×5 |
+| 01:11 | **Elwanizk**: Fairy Bat Dragon (FR), Leopard Cat (MR), Pet Handler Pro Certificate | **AbsorbmyHatred_heh**: Sugar Glider |
+| 01:11 | **Australian_panda1**: Copycat ×4, Strawberry Hatchlings, Kangaroo (FR) | **venvoker**: Goose (R), Ride-A-Pet Potion ×3 |
+| 01:11 | **hxmwz1**: Candyfloss Chick (FR), Spring Bunny Hood | **AbsorbmyHatred_heh**: Turtle (R) |
+| 01:11 | **ObvHari_2**: Snowball Pug (MFR), Chihuahua (MR), Pupcicle (N), Cotton Candy Hat, Burger Bun Hat | **Ana84frouzen**: Peachick (MFR), Cerberus (F), Chocolate Dutch Guinea Pig, Dragonfruit Fox, Lebkuchilla, Kitty Biscuit ×3, Toy Poodle (R), Burger Bear, Emberlight, Hamster (R), Royal Palace Spaniel, Cattuccino |
+| 01:11 | **14kersxn**: Mini Pig (NFR), Candyfloss Chick (NR), Pig (FR), Crocodile (R) | **daveshadow_1**: Owl (FR) |
+| 01:11 | **RaxDel3**: Fly-A-Pet Potion ×14 | **piripitiflautica2309**: Turtle (FR) |
+| 01:11 | **viktoriapotrivay**: Pomeranian (N) | **Beijingpeslanian**: Retired Egg ×14 |
+| 01:11 | **LIKAN_0410**: Pink Cat (FR), Quokka (MFR), Golden Rat (FR), Choco Penguin (M), Zombie Chick (MFR), Snow Cat (MFR), Cocoadile (MFR), Corn Doggo (N), Dire Stag (R), Tan Chow-Chow (NR), Ginger Cat (MFR), Milk Choccybunny (M) | **iangealprimero**: Cow (FR) |
+| 01:11 | **m4j3st1c_z3r1**: Gemstone Egg | **SylCat9394**: Fairytale Egg ×18 |
+| 01:11 | **dangomocho**: Fly-A-Pet Potion ×2, Chihuahua ×4, Eel (MFR) | **Andres_agent**: Hooray (M) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
