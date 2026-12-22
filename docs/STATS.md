@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 07:11 UTC by the scrape workflow._
+_Updated 2026-12-22 07:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 07:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 65,222 | 2026-12-22T07:11 |
-| elve | 42 | 74,118 | 2026-12-22T07:10 |
+| amvgg | 42 | 65,395 | 2026-12-22T07:15 |
+| elve | 42 | 74,140 | 2026-12-22T07:16 |
 
-## AMVGG completed trades: 204,290 total
+## AMVGG completed trades: 204,296 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 1,330 |
+| 2026-12-22 | 1,336 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,6 +39,12 @@ _Updated 2026-12-22 07:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:15 | **yeetimaheadout7**: Hyena (MFR), Sheeeeep (MFR), Chocolate Dutch Guinea Pig (MFR), Hare (MR), Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion | **AvaCometfish961**: Frost Dragon (FR) |
+| 07:15 | **youchi_nagi**: Unicorn (MFR), Fly-A-Pet Potion ×3 | **XxRia_AixX**: Unicorn Horn |
+| 07:15 | **clalouetciedh**: Ancient Dragon ×16 | **jejejrfdrdv**: Ride-A-Pet Potion |
+| 07:15 | **El_black2020**: Reindeer Dragon ×11 | **jejejrfdrdv**: Ride-A-Pet Potion |
+| 07:15 | **winzygirl**: Ride-A-Pet Potion | **ilovemiesposito**: Crystal Egg ×18 |
+| 07:15 | **bswWo99**: Ride-A-Pet Potion | **ilovemiesposito**: Crystal Egg ×18 |
 | 07:11 | **shy0_X**: Pain au Chat, Spring Bunny Feet | **wassupwithu**: Winter Fawn (M) |
 | 07:11 | **BlockGiga305**: Skelicorn ×18 | **og_gamez1**: Fly-A-Pet Potion |
 | 07:11 | **Ivycovered**: Peppermint Penguin (FR), Ride-A-Pet Potion, Mrs. Whiskerpips (MR), Eggnog Dog | **karas_mihail**: Chocolate Chip Bat Dragon (FR) |
@@ -48,12 +54,6 @@ _Updated 2026-12-22 07:11 UTC by the scrape workflow._
 | 07:11 | **Ajbojoapple**: Parrot (NFR) | **Marilynbrandt662**: Chocolate Chip Bat Dragon (NFR) ×2, Chocolate Chip Bat Dragon (FR) ×3 |
 | 07:11 | **lynxdvlp**: Unicorn | **b1tternesss**: Ride-A-Pet Potion |
 | 07:11 | **XxAlishaqq**: Fly-A-Pet Potion | **oumwii**: Chihuahua ×18 |
-| 07:11 | **youchi_nagi**: Capricorn (MFR), Fly-A-Pet Potion | **Marystuart42**: 2022 Birthday Party Hat |
-| 07:11 | **Katarina22235**: Ride-A-Pet Potion, Golden Clam | **dollmiaxox**: Gingerbread Friend (M) |
-| 07:11 | **namra2538**: Fairytale Egg ×3 | **fyffddt5**: Ancient Dragon |
-| 07:11 | **kaylamicmi**: Candicorn (R) ×4, Candicorn, Red Squirrel (MFR), Pig ×3, Munchkin Cat, Munchkin Cat (R), Blue Dog (R), Frost Unicorn (FR), Pig (FR), Winged Tiger (R), Red Dutch Guinea Pig, Llama (FR), Copycat | **hoyafangs**: Owl (FR) |
-| 07:11 | **killerman_xd1**: Reindeer Dragon ×18 | **Ad0pT_0mpest**: Fly-A-Pet Potion |
-| 07:11 | **littlepants09**: Chameleon | **NataliaBrPT**: Reindeer Dragon ×4 |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
