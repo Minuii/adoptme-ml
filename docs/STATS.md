@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 13:56 UTC by the scrape workflow._
+_Updated 2026-12-22 14:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 13:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 78,410 | 2026-12-22T13:55 |
-| elve | 42 | 88,825 | 2026-12-22T13:55 |
+| amvgg | 42 | 78,557 | 2026-12-22T14:01 |
+| elve | 42 | 88,869 | 2026-12-22T14:01 |
 
-## AMVGG completed trades: 205,472 total
+## AMVGG completed trades: 205,507 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 2,512 |
+| 2026-12-22 | 2,547 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 13:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:55 | **tarrace_house**: Paint Sealer ×12 | **Aeonne1380**: Fly-A-Pet Potion |
-| 13:55 | **santu_xdnt**: Pink Cat (FR) | **elinareinick4**: Strawberry Hatchlings (FR) |
-| 13:55 | **roblox_user_3388877842**: Turtle (NFR) ×2, Fly-A-Pet Potion ×3 | **WarriorGamerz33**: Turtle (MFR) |
-| 13:55 | **Nakv11**: Cryptid (FR) | **MATT_2011901**: Alpaca (FR), Unicorn Horn, Peppermint Penguin, Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 13:55 | **valya45667iy553445**: Cow (R) | **onlyme_lizal**: Candicorn, Crocodile, Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Magical Girl Car, Chick Backpack |
-| 13:55 | **a07lwl**: Pupcicle ×3, Endangered Egg | **Artdrastic**: Ride-A-Pet Potion |
-| 13:55 | **itxannaa**: Tea Party Set | **Artdrastic**: Ride-A-Pet Potion ×2 |
-| 13:55 | **iam_moon12**: Elephant (FR), Fly-A-Pet Potion, Pet Handler Pro Certificate | **zrqkinga**: Pig (NFR) |
-| 13:55 | **02_Hxl**: Arctic Fox | **8qgdiw9**: Fly-A-Pet Potion ×5 |
-| 13:45 | **leniel266**: Skelicorn (MFR) ×2, Golden Unicorn (MFR), Golden Griffin (MR), Bunny (MR), Golden Unicorn (NFR), Golden Unicorn (NR), Ancient Dragon (NFR) ×3, Ancient Dragon (N), Skelicorn (NR), Golden Griffin (FR), Alicorn (R), Albatross (FR), Owlbear (R) | **Lest_lord228**: Turtle (FR) |
-| 13:45 | **Ashley_Night2089**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion | **Tar1ansa**: Frost Fury (FR) |
-| 13:45 | **R0x_F0xy**: Butter Knife | **Rosalama9**: Kitty Bat, Christmas Pudding House |
-| 13:45 | **Uliana000334**: Turtle (FR) | **waruKosh**: Fly-A-Pet Potion ×14 |
-| 13:45 | **skiperanic**: Panda (R), Candy Hare, Fallow Deer, Pretty Pony, Leopard Cat (NR), Glormy Leo (R), Chocolate Dutch Guinea Pig, Cattuccino (M) | **laycakees**: Candicorn |
-| 13:45 | **Naja_0055**: Munchkin Cat (FR), Lion Cub (R), Panda (R), Ride-A-Pet Potion ×5 | **flower_1851**: Siamese Cat (FR) |
+| 14:01 | **tjnymatcha**: Shark Puppy (R), 2022 Birthday Cake, Cabbit (FR), Spring Bunny Nose | **shi1vyr**: Rainbow Maker |
+| 14:01 | **afissamuzfirah**: Fly-A-Pet Potion ×3, Pet Handler Pro Certificate ×4 | **PARAZITKA14888**: Ride-A-Pet Potion ×13 |
+| 14:01 | **margo33249**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **koshechka_345687**: Copycat |
+| 14:01 | **leonbravlstars228**: Fly-A-Pet Potion | **jsjsjggdg4**: Pet Handler Pro Certificate |
+| 14:01 | **princessunikitty2089**: Slug (NR), Halloween Black Mummy Cat (N) | **Abii_flower**: Ride-A-Pet Potion |
+| 14:01 | **ihaveacrushk02**: Turtle (FR) | **XxBELINDA02xX**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×9 |
+| 14:01 | **TheAnnabelleplay0416**: Snowshoe Hare (M) | **Adrey0170**: Lebkuchilla |
+| 14:01 | **sunFoxoxx**: Albino Monkey (NFR) | **MyFavBoey0_0**: Strawberry Shortcake Bat Dragon (FR) |
+| 14:01 | **AsianIceCold**: Hot Doggo, Shrew (R), Fly-A-Pet Potion | **rkzz1m**: Goose (FR) |
+| 14:01 | **Salt_Shaker226**: Ride-A-Pet Potion ×3 | **princesanaliz**: Hyena |
+| 14:01 | **ReoPoji**: Snowy Fox ×2 | **Sam_CloudXDAlt**: Dragon (FR), Micro Car |
+| 14:01 | **8qgdiw9**: Snowy Fox ×3 | **MapleLull**: Ride-A-Pet Potion |
+| 14:01 | **dermo12327**: Goose | **Risefromdark**: Albino Monkey (NFR) |
+| 14:01 | **kiraaqqw**: Fly-A-Pet Potion ×2 | **just_atrollhere**: Pet Handler Pro Certificate ×2 |
+| 14:01 | **tokki0000**: Moose Calf (MR) | **HAZELNUTTHEHAM**: Mini Pig (FR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
