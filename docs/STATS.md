@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 20:56 UTC by the scrape workflow._
+_Updated 2026-12-22 21:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 20:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 93,082 | 2026-12-22T20:55 |
-| elve | 42 | 106,208 | 2026-12-22T20:55 |
+| amvgg | 42 | 93,269 | 2026-12-22T21:01 |
+| elve | 42 | 106,259 | 2026-12-22T21:01 |
 
-## AMVGG completed trades: 207,469 total
+## AMVGG completed trades: 207,499 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 4,509 |
+| 2026-12-22 | 4,539 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 20:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:55 | **addmysecondaccount**: Sushi Penguin | **LayneAstx**: Ride-A-Pet Potion |
-| 20:55 | **youchi_nagi**: Moon Rabbit (M), Amami Rabbit (MR), Canadian Goose (MFR) | **Puresksxz**: Halo |
-| 20:50 | **Amvvgg1day**: Hedgehog (R) | **dazaiizz_7**: Hedgehog |
-| 20:50 | **amxpayt1**: Skelicorn (MFR), Bubblegeist (M) | **avokado_xer**: Fly-A-Pet Potion ×4 |
-| 20:50 | **fishtaili**: Shark Puppy, Lion Cub, Unicorn | **polina_miskaa**: Kangaroo (R) |
-| 20:50 | **Cwqxlly**: Ride-A-Pet Potion | **chapa4ka579**: St Bernard ×4 |
-| 20:50 | **AwhxAtsuko**: Golden Tortoise Beetle, Golden Egg | **iixfxdinq_rxses**: Mochi Meow ×3 |
-| 20:50 | **awhxxemxly**: Penguin (NR) | **Gewliksik**: Ride-A-Pet Potion |
-| 20:50 | **kwarm_holder**: Giraffe (FR), Strawberry Hatchlings (FR) | **fghgfdcfgdd497**: Giraffe |
-| 20:50 | **Ddwkfmr**: Haetyphoon | **Mincraftwomanfor10**: Fly-A-Pet Potion, Cozy Mistletroll |
-| 20:50 | **Angelbatista_me2**: Crocodile | **deadrailsking310**: Unicorn (MFR) |
-| 20:50 | **Singxer**: Shadow Dragon (FR), Candicorn (FR) | **idctbf11**: Sugar Glider (MFR), Lion Cub (MFR), Goose (R), Goose, Alpaca (R) |
-| 20:50 | **AL1C3W0RLDD**: Candicorn (FR) ×3, Candicorn, Rose Dragon (NFR), Great Pyrenees (MFR), Fly-A-Pet Potion | **DeMoV77**: Evil Unicorn (FR) |
-| 20:50 | **kate215_love**: Ninja Monkey (NFR), Strawberry Penguin (R), Matcha Cat (R), Ancient Dragon (NFR) | **kirill_nyasha**: Kangaroo (FR) |
-| 20:50 | **Nikv00la**: Shark Puppy (R) | **aisha_Xu**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3, Red Dutch Guinea Pig (R) |
+| 21:01 | **Copyology**: Candicorn (R), Snowball Pug (M), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **YakubisoSon**: Turtle (FR) |
+| 21:01 | **Illitfofasbr2**: Peppermint Penguin (FR) | **jeIIyouus**: Strawberry Tortle ×2 |
+| 21:01 | **sunnieFlow**: Cow (FR), Candicorn (FR), Lebkuchilla (N) | **Illitfofasbr2**: Dalmatian (FR) |
+| 21:01 | **krovavaya_lyna**: Dalmatian (FR), Crocodile (FR) | **Illitfofasbr2**: Hedgehog (FR) |
+| 21:01 | **bunnypriincess6767**: Bunny Swirl (MFR), Ride-A-Pet Potion ×2 | **superbutterflywingss**: Tiny Wings |
+| 21:01 | **mikuqzx**: African Wild Dog (R), Haetae (R), Cryptid (R), Strawberry Shortcake Bat Dragon (FR), Turtle (NFR), Goose (R), Cow (R), Flamingo, Shark Puppy (R), Cabbit (R) | **dannysniche**: Shadow Dragon (FR), Ice Cream Cone Hat, Bready Necklace |
+| 21:01 | **cz_Ziad**: Owl (FR) ×2, Hedgehog (R) | **TrapitaAlexa**: Owl (NFR) |
+| 21:01 | **xfreyacon**: Sheeeeep (MFR), Halloween Evil Dachshund (MFR), Dango Penguins (NFR), Unicorn Horn, 2022 Birthday Cake | **GrindAccount_N1**: Giant Panda |
+| 21:01 | **keitaolivija**: Candyfloss Chick (MFR), Gemstone Egg | **Cinzsins**: Strawberry Hatchlings (MFR), Shark Puppy (MFR) |
+| 21:01 | **Koshka_unicore**: Sugar Glider (FR), Ride-A-Pet Potion | **SABlawd**: Munchkin Cat (NFR), Harp Seal ×2, Husky |
+| 21:01 | **sugardollzs**: Crystal Egg ×18 | **sweetlittlegf**: Ride-A-Pet Potion |
+| 21:01 | **GONEP12Y**: Fly-A-Pet Potion ×15, Ride-A-Pet Potion, Crocodile (R) | **RobinUwO6**: Strawberry Shortcake Bat Dragon (FR) |
+| 21:01 | **CbonLesPates1**: Strawberry Shortcake Bat Dragon (FR), Munchkin Cat, Ride-A-Pet Potion ×2 | **forever_summerxx**: Siamese Cat (R), 2022 Birthday Cake, Toaster Hat |
+| 21:01 | **Cboyd112010**: Mini Pig (FR) | **sleepy_s0ren**: Tilcayo (NFR) |
+| 21:01 | **zakytakynooob**: Glormy Hound (MFR), Moonbeam Butterfly (MFR) | **Lingling111206**: Princess Capuchin Monkey (MFR), Scarecrow Cat (MFR), Koi Carp (MFR), Ladybug (MFR), Golden Jaguar (MFR), Green Amazon (MFR), Indian Flying Fox (MFR), Sprout Snail (MFR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
