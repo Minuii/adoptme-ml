@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 14:11 UTC by the scrape workflow._
+_Updated 2026-12-22 14:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 14:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 78,913 | 2026-12-22T14:11 |
-| elve | 42 | 89,390 | 2026-12-22T14:10 |
+| amvgg | 42 | 79,091 | 2026-12-22T14:15 |
+| elve | 42 | 89,439 | 2026-12-22T14:16 |
 
-## AMVGG completed trades: 205,533 total
+## AMVGG completed trades: 205,575 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 2,573 |
+| 2026-12-22 | 2,615 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 14:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:06 | **Its0bvsteph**: Chocolate Chip Bat Dragon (FR) | **clalouetciedh**: Leviathan (MFR) |
-| 14:06 | **killerman_xd1**: Crystal Egg ×18 | **liln0ri**: Ride-A-Pet Potion |
-| 14:06 | **killerman_xd1**: Reindeer Dragon ×12 | **kjagwejavdjvaj**: Ride-A-Pet Potion |
-| 14:06 | **literallybecca7**: Werewolf (FR), Halloween White Ghost Dragon (R) | **uziizvt**: Lynx (MFR) |
-| 14:06 | **undetected_shade**: Fly-A-Pet Potion ×5 | **ProLegendsOfficial**: Ride-A-Pet Potion ×9 |
-| 14:06 | **BLACKCAT202015**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×2 | **Potado01od_3**: Copycat (NR) |
-| 14:06 | **AzamatR11**: Hydra (R) | **krytoutwix**: Modern Mansion |
-| 14:06 | **ukekieran**: Ride-A-Pet Potion | **PrincessA1496**: Reindeer Dragon ×15 |
-| 14:06 | **Auds191102**: Copycat (MFR), Moonbeam Butterfly (M), Candy Hare (MFR) | **miserylit**: Rainbow Maker ×2 |
-| 14:06 | **0xStormii**: Fly-A-Pet Potion ×2 | **9mkii**: Millionaire Mansion |
-| 14:06 | **savynaxdijbxj35**: Ride-A-Pet Potion | **VITAMINKA_YOU2**: Blossom Snake (N) |
-| 14:06 | **velvetirony**: Dragonfruit Fox | **martha_almeyda**: Ride-A-Pet Potion |
-| 14:06 | **L4nsd**: Turtle (FR) ×2, Candyfloss Chick (FR), Sado Mole (M) | **KiaXias**: Candyfloss Chick (NFR) |
-| 14:06 | **krytoutwix**: Red Panda Ducky (M), Sado Mole, Rubber Ducky, Forest Sprite, Clockwork Mouse, Hopbop, Jacobin Pigeon, Pink Dog, Thunderfisher, Malaysian Tapir, Sandfish, Tasmanian Tiger, Stingray, Blue Cat, Otter | **Fruit_Kittie**: Ride-A-Pet Potion |
-| 14:06 | **V1RTU3LL0**: Cabbit (FR), Kitty Bat (R), Owl (FR), Kangaroo (FR), Turtle (R) ×2, Fly-A-Pet Potion ×2 | **Hasannaveed2**: Parrot (NFR) |
+| 14:15 | **LoriDreamy123**: Fly-A-Pet Potion ×3, Pet Handler Pro Certificate ×2 | **02_Hxl**: Arctic Fox |
+| 14:15 | **Mira_20123456**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **jeIIyouus**: Aurora Fox (FR) |
+| 14:15 | **Nere_19000**: Irish Water Spaniel (MFR), Snowy Bear (M) | **rauw0991**: Strawberry Hatchlings (NFR), Rain Cloud Hat ×2, 2022 Birthday Cake, Unicorn Horn ×2, Pink Heart Glasses ×2 |
+| 14:15 | **ariitzuu**: Owlbear, Lava Dragon (R) | **teddybear13842**: Sakura Spirit (FR) |
+| 14:15 | **Annieimnida123go**: Diamond Butterfly (NFR), Goose (NFR), Sheeeeep (MFR), Ride-A-Pet Potion | **AmvggPi0n41K**: Crow (NFR) |
+| 14:15 | **fill_200021**: Cabbit (FR) ×2, Turtle (FR), Kangaroo (FR), Siamese Cat, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **V1RTU3LL0**: Crow |
+| 14:15 | **Cutepatate088**: Kangaroo (FR) | **dadashghashang**: Strawberry Hatchlings ×2, Fly-A-Pet Potion ×2 |
+| 14:15 | **caxarok_ponosik52**: Strawberry Hatchlings, Ride-A-Pet Potion ×2 | **mamiiangeeeee**: Pig (R) |
+| 14:15 | **Rryiiaaaoo**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Lya_vcAcc**: Peachick (M), Slime |
+| 14:15 | **Willis20237**: Skelicorn (MR) | **reimusbasemint**: Fly-A-Pet Potion ×2 |
+| 14:15 | **zxl0106**: Ride-A-Pet Potion | **TY_CILHISHKO**: Flower Aura, Santa's Bow, Unfortunate Eyelashes |
+| 14:15 | **AnonymousSecrecy09**: Sushi Penguin, Chameleon | **OliviaOmega58**: Harp Seal |
+| 14:15 | **cannotaffordme**: Santa Hat ×4 | **aruzhan_student**: Frost Dragon Headband |
+| 14:15 | **rikialt_1234**: Strawberry Tortle, Strawberry Tortle (FR), Ride-A-Pet Potion ×5 | **Shawdie17**: Cabbit (FR) |
+| 14:15 | **Vannesa45123**: Hedgehog (FR), Werewolf (FR), Lebkuchilla (N), Arctic Fox (R) | **MATT_2011901**: Cryptid (FR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
