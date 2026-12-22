@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 16:11 UTC by the scrape workflow._
+_Updated 2026-12-22 16:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 16:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 83,060 | 2026-12-22T16:11 |
-| elve | 42 | 94,484 | 2026-12-22T16:10 |
+| amvgg | 42 | 83,236 | 2026-12-22T16:15 |
+| elve | 42 | 94,531 | 2026-12-22T16:16 |
 
-## AMVGG completed trades: 206,113 total
+## AMVGG completed trades: 206,114 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 3,153 |
+| 2026-12-22 | 3,154 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,6 +39,7 @@ _Updated 2026-12-22 16:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 16:15 | **namii_oppa7**: Lebkuchilla (MFR), Spring Bunny Hood, Snowshoe Hare (M) | **latuk_1119**: Ice Wolf (MFR) |
 | 16:11 | **Tirzah7**: Ride-A-Pet Potion ×2 | **Its_marmeladka0003**: Reindeer Dragon (M) |
 | 16:11 | **orlika2009**: Candyfloss Chick (FR), Flamingo (R), Pig (NR), Frost Fury (FR), Lavender Dragon (NFR), Pig (FR), Hot Doggo, Slimingo (MFR), Groundhog (NFR), Tilcayo | **Lerixiss**: Parrot (FR) |
 | 16:11 | **Its_marmeladka0003**: Ride-A-Pet Potion | **ilycameli**: Crystal Egg ×18 |
@@ -53,7 +54,6 @@ _Updated 2026-12-22 16:11 UTC by the scrape workflow._
 | 16:11 | **UnicornGamer5381**: Kangaroo (FR) | **Divarase1**: Fly-A-Pet Potion, Ride-A-Pet Potion ×17 |
 | 16:11 | **luvyerh**: Cow (FR) | **knaf_198**: Elephant (FR), Lion (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
 | 16:11 | **Xnixht**: Kangaroo (FR) ×2 | **Mary_Jullyy**: Hot Doggo (FR) |
-| 16:11 | **IXaviq**: Ride-A-Pet Potion | **DontTryToHackMe_Alt**: Pom Pom Lemming (M) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
