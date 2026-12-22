@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 02:26 UTC by the scrape workflow._
+_Updated 2026-12-22 02:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 02:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 55,776 | 2026-12-22T02:26 |
-| elve | 42 | 63,606 | 2026-12-22T02:25 |
+| amvgg | 42 | 55,960 | 2026-12-22T02:31 |
+| elve | 42 | 63,654 | 2026-12-22T02:31 |
 
-## AMVGG completed trades: 203,501 total
+## AMVGG completed trades: 203,504 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 541 |
+| 2026-12-22 | 544 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,6 +39,9 @@ _Updated 2026-12-22 02:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:31 | **Jorge4985**: Red Dutch Guinea Pig (R) | **cobayo_cuy**: Brown Bear |
+| 02:31 | **emsstradingg**: Copycat (NFR), Moose Calf (NFR) | **thesef4ngs**: Chocolate Dutch Guinea Pig (MFR), Spring Bunny Hood |
+| 02:31 | **lautyrd5**: Pig (F), Chef Hat, Ride-A-Pet Potion | **abby_43219**: Cheetah (NFR) |
 | 02:26 | **yhunannpogi_123**: Snowy Fox ×3 | **Cate_Luvscats312**: Ride-A-Pet Potion |
 | 02:26 | **00099hh1**: Ice Cream Cone Hat | **ContentOtter9075**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
 | 02:26 | **cake2014929**: Kakapo (MR) | **ELIZABETH_THEAFTON0**: Pom Pom Lemming ×18 |
@@ -51,9 +54,6 @@ _Updated 2026-12-22 02:26 UTC by the scrape workflow._
 | 02:26 | **DDogg949715**: Aussie Egg ×3, Pumpkin Friend (N), Monkey (NFR) | **amvggtradingalt9**: Evil Rock (MFR) |
 | 02:26 | **OL1YSGL4M**: Puffer Fish (MR), German Shepherd (MFR) | **cheekyxbean**: Cow (FR), Koi Carp (M) |
 | 02:26 | **Jeydee2010**: Alicorn | **QueenNeverCry1213**: Snow Globe Box ×2 |
-| 02:26 | **earlylifecris7s**: Arctic Fox | **C0ffex1**: Frostbite Bear |
-| 02:26 | **iicupixd**: Evil Unicorn (FR), Goose (R), Brown Bear, Dire Wolf (MR), Dragon (NFR), Phantom Dragon (N) | **Iluvcatstheyarekool**: Parrot (FR) |
-| 02:26 | **historicalsins**: Moon Rabbit (MFR), Lynx (MFR), Moose Calf (MFR), Toy Monkey (MFR) | **altothirdacc**: Honey Badger (MFR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
