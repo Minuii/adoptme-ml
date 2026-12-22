@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 20:01 UTC by the scrape workflow._
+_Updated 2026-12-22 20:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 20:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 91,119 | 2026-12-22T20:01 |
-| elve | 42 | 103,701 | 2026-12-22T20:01 |
+| amvgg | 42 | 91,464 | 2026-12-22T20:11 |
+| elve | 42 | 104,407 | 2026-12-22T20:10 |
 
-## AMVGG completed trades: 207,227 total
+## AMVGG completed trades: 207,296 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 4,267 |
+| 2026-12-22 | 4,336 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 20:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:01 | **Restthethought**: Ride-A-Pet Potion | **Hehayyudjdbbd**: Teddy Bear Friend (M), Clockwork Mouse (M) |
-| 20:01 | **KOKLETKAr**: Blue Boohoo Mega Neon Paint | **Zutory_BestSimp**: Candy Flare Mega Neon Paint |
-| 20:01 | **Abii_flower**: Ride-A-Pet Potion ×5 | **yzatje**: Owlbear (R) |
-| 20:01 | **Omar2002548**: Frosty Glow Mega Neon Paint | **chocobutterkizz**: Snow Globe Box ×18 |
-| 20:01 | **LIKAN_0410**: Jekyll Hydra (FR) | **YakubisoSon**: Turtle (FR) |
-| 20:01 | **Backturn12**: Turtle (NFR), Turtle (FR), Turtle, Crocodile, Crocodile (FR), Arctic Fox, Albino Monkey (FR), Pig (FR) | **crimsonggs**: Parrot (FR) |
-| 20:01 | **Twiks095**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×9 | **YakubisoSon**: Kangaroo (FR) |
-| 20:01 | **XGeorge_officialX**: Alley Cat (N), Snowman (MFR) | **0Neizvestnost0**: Unicorn (MFR) |
-| 20:01 | **hyr9fw**: Evil Unicorn (NFR), Border Collie, Candicorn | **rosekitten321**: Owl |
-| 20:01 | **itemhouse1**: 2022 Birthday Cupcake Shoes, Pupcake (NFR), Fly-A-Pet Potion | **YakubisoSon**: Turtle (FR) |
-| 20:01 | **so_imJoys**: Pet Handler Pro Certificate | **alisawwou**: Dango Penguins, Cake Friend |
-| 20:01 | **XiaoFaye1433**: Frost Fury (FR) | **inhinakn**: Aestus (N) |
-| 20:01 | **littlemissobsessed5**: Cabbit (FR), Amami Rabbit (MFR) | **Vjzxminee**: Tilcayo (NFR) |
-| 20:01 | **omniprese_nt**: Parrot (FR), Goose (NFR), Fly-A-Pet Potion ×4 | **xxxAudreyGeminixxx**: Frost Dragon (FR) |
-| 20:01 | **Sn3akyw0lfBloxgames**: Chocolate Chip Bat Dragon (MFR), Strawberry Shortcake Bat Dragon (MFR), Elephant (MFR) | **IIzmemories**: Cryptid (MFR), Fly-A-Pet Potion ×4 |
+| 20:11 | **flowrth230**: Siamese Cat (MFR), Turtle (FR), Unicorn Horn, Rain Cloud Hat, Tiny Wings, 2022 Birthday Cake | **Markopolisen9**: Strawberry Tortle (MFR) |
+| 20:11 | **floralplum**: Mermaid Splash Mega Neon Paint | **Pasq_nl**: Ride-A-Pet Potion |
+| 20:11 | **1qwerty6709**: Alley Cat (MFR), Frost Phoenix (MFR), Strawberry Tortle (N), Golden Chow-Chow (MFR), Alpaca (R), Mechapup (N), Strawberry Hatchlings (FR) | **Markopolisen9**: Strawberry Tortle (MFR) |
+| 20:11 | **Shadx_1553**: Goose (R) ×2, Munchkin Cat | **deginsaid67**: Evil Unicorn (FR) |
+| 20:11 | **Vintage_cloudxx**: Siamese Cat (FR), Tilcayo, Ride-A-Pet Potion | **fahrodupencheng**: Peppermint Penguin (FR) |
+| 20:11 | **divinelyxe**: Snow Globe Box ×18 | **Avlyxa**: Ride-A-Pet Potion |
+| 20:11 | **Mexicoisthebest64**: Peppermint Penguin (R) | **daanz2**: Leopard Cat (MFR), Pancake Stack, Glormy Leo (NFR), Moon Rabbit (N), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 20:11 | **theuniwiz**: Dire Wolf (M) | **fabilikesyoux**: Flash Weasel (R) |
+| 20:11 | **Nighty_811**: Goose (R) ×2, Goose, Hedgehog (R), Mini Pig, 2022 Birthday Party Horn, Toaster Hat | **Robillionnaire**: Frost Dragon (FR) |
+| 20:11 | **goodvibez_forlife**: Blue Dog (MFR), Chocolate Dutch Guinea Pig (MFR), Leopard Shark (MFR), 2022 Birthday Cupcake Shoes | **beatsvic**: Strawberry Tortle (MFR) |
+| 20:11 | **mitsuri_w5**: Peppermint Penguin (FR), Cupid Dragon (FR), Fly-A-Pet Potion ×4 | **elhonoodle**: Mini Pig (R) |
+| 20:11 | **tigersx_o**: Ride-A-Pet Potion | **ukekieran**: Ocean Egg, Admin Abuse Egg ×7 |
+| 20:11 | **Lost_inTheCl0uds**: Great Pyrenees (N), Aviator Hat, Reindeer Dragon | **lapotaxie_ECM**: Pupcake (N) ×2, Camping Tent |
+| 20:11 | **K_KLOPQ**: Strawberry Tortle (M) ×4, Strawberry Tortle (MR), Strawberry Tortle (NFR) ×2, Strawberry Tortle (R), Strawberry Tortle ×2 | **flwuent**: Owl (MFR) |
+| 20:11 | **adoptmejourney83**: Jousting Horse | **Belina862**: Ride-A-Pet Potion, Reindeer, Borhyaena Gigantica (M) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
