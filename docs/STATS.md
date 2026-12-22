@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 09:11 UTC by the scrape workflow._
+_Updated 2026-12-22 09:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 09:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 69,074 | 2026-12-22T09:11 |
-| elve | 42 | 78,099 | 2026-12-22T09:10 |
+| amvgg | 42 | 69,201 | 2026-12-22T09:15 |
+| elve | 42 | 78,140 | 2026-12-22T09:16 |
 
-## AMVGG completed trades: 204,590 total
+## AMVGG completed trades: 204,596 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 1,630 |
+| 2026-12-22 | 1,636 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,6 +39,12 @@ _Updated 2026-12-22 09:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:15 | **Ka0ru_obr73**: DJ Snooze (N), Gingerbread Hare, Blue Betta Fish | **nallaxqo**: Ride-A-Pet Potion |
+| 09:15 | **silentsaphiresnake**: Strawberry Shortcake Bat Dragon (FR), Pet Handler Pro Certificate | **karamelka486**: Flamingo (R), Border Collie, Pig |
+| 09:15 | **raizeen_vt**: Evil Unicorn (FR) | **snicktor**: Cryptid (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 09:15 | **TadeoOblox123**: Rose Dragon (MFR) | **BrainAccel0**: Frost Phoenix (MFR) ×2 |
+| 09:15 | **Joe_MamaaaaOoo**: Flamingo (R), Fly-A-Pet Potion, Snowshoe Hare (N), Little Lamb (N) | **xzvojz**: Candyfloss Chick, Ride-A-Pet Potion ×2 |
+| 09:15 | **ly_0zyu**: Clownfish (F) | **Anna_roblox2340**: Clownfish (R) |
 | 09:11 | **peachyvibesssssss**: Snow Cat ×6 | **MeowL_140**: Snow Cat (N) |
 | 09:11 | **Eugenia873**: Alley Cat (MFR), Goose, Ice Cream Cone Hat | **adoorqe**: Cryptid (FR) |
 | 09:11 | **peachyvibesssssss**: Dugong ×5, Ghost, Jiggly Jerboa, Sandfish | **Vexvzr**: Dugong (N) |
@@ -48,12 +54,6 @@ _Updated 2026-12-22 09:11 UTC by the scrape workflow._
 | 09:11 | **m1so_02**: Chocolate Dutch Guinea Pig, Happy Duckling | **KufoXD**: Latte Kitsune |
 | 09:11 | **mor_2346**: Unicorn Horn | **unixplode**: Yule Log Dog (MFR) |
 | 09:11 | **shevqn**: Fairy Bat Dragon (FR) | **Deadpool9016555555**: Arctic Fox, Frostbite Bear, Strawberry Hatchlings |
-| 09:11 | **Kotosonoha**: Cow (FR) ×2, Peppermint Penguin (R) | **florence_23111**: Goat (MFR) |
-| 09:11 | **witheredswan**: Brown Bear (MFR), Tiny Wings | **Baconkingonlyx_x2**: Dalmatian (FR) |
-| 09:11 | **itsGabriel_lucky682**: Reindeer Dragon ×14 | **laimik65**: Ride-A-Pet Potion |
-| 09:11 | **9k_cloudxs**: Fairy Bat Dragon (FR) ×2 | **jellyfish1248396**: Alley Cat (MFR) |
-| 09:11 | **ytter10**: Munchkin Cat (R), Shark Puppy, Pet Handler Pro Certificate ×2, Fly-A-Pet Potion | **s_coki**: Moonbeam Butterfly (M) |
-| 09:06 | **rainthatxx**: Cryptid (R), Dalmatian (FR), Meerkat, Pink Cat (FR) | **TERENZ_OMG**: Parrot (FR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
