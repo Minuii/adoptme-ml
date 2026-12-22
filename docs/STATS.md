@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 12:01 UTC by the scrape workflow._
+_Updated 2026-12-22 12:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 12:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 74,589 | 2026-12-22T12:01 |
-| elve | 42 | 84,055 | 2026-12-22T12:01 |
+| amvgg | 42 | 74,936 | 2026-12-22T12:11 |
+| elve | 42 | 84,557 | 2026-12-22T12:10 |
 
-## AMVGG completed trades: 205,049 total
+## AMVGG completed trades: 205,097 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 2,089 |
+| 2026-12-22 | 2,137 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 12:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:01 | **Froggy_top229**: Pig (R), Fly-A-Pet Potion ×2 | **mamiiangeeeee**: Crocodile (R), Skunk |
-| 12:01 | **JsMiauMiau**: Peacock (R), Purrowl (R), Robo Dog (FR), Stray Cat Dragon (R), Sushi Penguin (F), Sushi Penguin, Winged Horse (FR), Bee (NR), Merry Mistletroll (R), Merry Mistletroll, Harp Seal, Mistletroll, Momma Moose, Bauble Buddies (NR) | **Deradonum**: Fly-A-Pet Potion ×6 |
-| 12:01 | **petrushosz_132**: Frog ×2, Gingerbread Hare | **haruharukaa**: Ride-A-Pet Potion |
-| 12:01 | **Frieda_0130**: Goat, Mr. Whiskerpips (MR) | **haruharukaa**: Munchkin Cat (R) |
-| 12:01 | **clalouetciedh**: Dragonfly ×18 | **h4_cd**: Ride-A-Pet Potion |
-| 12:01 | **clalouetciedh**: Ancient Dragon ×16 | **h4_cd**: Ride-A-Pet Potion |
-| 12:01 | **Vyte_14**: Caramelgeist (N), Bolt (N), Shih Tzu (N), Glyptodon Ducky (N), Rabbit (N), Jiggly Jerboa (N), Rubber Ducky (N), Buffalo (N), Rubber Ducky (M) | **youarereallyobese**: Ride-A-Pet Potion |
-| 12:01 | **clalouetciedh**: Huntsman Robin ×14 | **h4_cd**: Ride-A-Pet Potion |
-| 12:01 | **Amelia_another**: Pink Heart Glasses, Lava Wolf | **XxwellyyyxX**: Fly-A-Pet Potion |
-| 12:01 | **bajsungen62**: Great Pyrenees (N), Catte (N), Moon Rabbit (N), Cerberus (R) | **snowdrift18**: Amami Rabbit (M) |
-| 12:01 | **milla_yourfavgirl**: Lebkuchilla | **Yeycihuy16**: Crystal Egg ×18 |
-| 12:01 | **cannotaffordme**: Kangaroo (FR) | **st4rrysushi**: 2022 Birthday Cupcake Shoes |
-| 12:01 | **Erinmedin**: Cow (FR) ×4, Elephant (NFR), Elephant (FR) ×2, Crocodile (FR), Pig (FR), Turtle (FR) | **LUVS3MELON**: Frost Dragon (FR) |
-| 12:01 | **Katiebloxgaming2026**: Pupcicle ×2, Maine Coon, Hooray ×2 | **avasummerXt**: Ride-A-Pet Potion |
-| 12:01 | **shinukazum**: Huntsman Robin ×12 | **Puvo_DaluYra**: Ride-A-Pet Potion |
+| 12:11 | **Malina1915**: Mighty Haetyphoon Animated Sticker, Frostbite Bear and Cub Animated Sticker | **Slushyunicorn0**: Ride-A-Pet Potion |
+| 12:11 | **FlickCod32015**: Reindeer Dragon ×13 | **Polen462**: Chocolate Dutch Guinea Pig |
+| 12:11 | **kittieqwo**: Fairy Bat Dragon (NFR), Chocolate Chip Bat Dragon (FR), Turtle, Lynx (MFR), Lebkuchilla (N) | **uziizvt**: Werewolf (MFR) |
+| 12:11 | **katyaq00**: Pig (R), Ride-A-Pet Potion ×2, Pretty Pony (R), Irish Setter (M), Magic House Door | **666marla_666**: Lion (R) |
+| 12:11 | **wwexank**: Arctic Reindeer (FR) | **skwiizix**: Turtle (FR) ×2 |
+| 12:11 | **djitconmemay123**: Penguin (NFR), Harp Seal | **Yumi_Rose8**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 12:11 | **shevqn**: Ride-A-Pet Potion, Fly-A-Pet Potion | **essasherynion**: Happy Clam |
+| 12:11 | **daniils140926**: Flaming Fox (MFR) | **chwrrypiiie**: Royal Mistletroll (NFR) |
+| 12:11 | **m_uf1n**: Ride-A-Pet Potion ×8 | **ataraksuu**: Strawberry Hatchlings |
+| 12:11 | **djitconmemay123**: Reindeer Dragon ×9, Mochi Meow | **mynameisbobsmithsjo**: Ride-A-Pet Potion |
+| 12:11 | **model_kisses**: Lion | **hi8186571**: Fly-A-Pet Potion ×7 |
+| 12:11 | **aloiv484**: Ride-A-Pet Potion ×4 | **DRZeBRol**: Groundhog |
+| 12:11 | **BIRTHDAYCAKE_123407**: Chocolate Chip Bat Dragon (MFR), Peppermint Penguin (MFR), Hare | **klaythomp08**: Owl (NFR), Cow (MFR) |
+| 12:11 | **Leonii_kittyuh**: Ride-A-Pet Potion | **O_ORonnyBoo**: Frosty Glow Mega Neon Paint |
+| 12:11 | **PrincessA1496**: Copycat (FR) | **bassie_l3ver**: Unicorn (NFR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
