@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 07:31 UTC by the scrape workflow._
+_Updated 2026-12-22 07:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 07:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 65,896 | 2026-12-22T07:30 |
-| elve | 42 | 74,763 | 2026-12-22T07:31 |
+| amvgg | 42 | 66,192 | 2026-12-22T07:41 |
+| elve | 42 | 75,347 | 2026-12-22T07:40 |
 
-## AMVGG completed trades: 204,348 total
+## AMVGG completed trades: 204,353 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 1,388 |
+| 2026-12-22 | 1,393 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,6 +39,11 @@ _Updated 2026-12-22 07:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:41 | **Meiilia5**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3 | **Traderieeeeeeeee1**: Tiny Wings |
+| 07:41 | **beasty_boi256**: Skele-Rex (NFR) | **Triftxyy**: Ride-A-Pet Potion ×5 |
+| 07:41 | **Meiilia5**: Shark Puppy (R) | **Haha123O_O2**: Tiny Wings, Fly-A-Pet Potion |
+| 07:41 | **Tottenhamnw**: Admin Abuse Egg ×9 | **nonchalantestrellaa**: Gemstone Egg |
+| 07:36 | **ContentOtter9075**: Alley Cat (MFR), Lion (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **wx8zqxx**: Glormy Leo (MFR) |
 | 07:30 | **musiicals**: Pupcicle (N) ×2 | **Lizzaa77**: Ride-A-Pet Potion ×3 |
 | 07:30 | **yeetimaheadout7**: Lebkuchilla ×3, Snowball Pet, Sushi Penguin | **nono_x2301**: Spring Bunny Hood |
 | 07:30 | **avroranekaya**: Ride-A-Pet Potion | **Flowerbunny_90**: Black Panther (R) |
@@ -49,11 +54,6 @@ _Updated 2026-12-22 07:31 UTC by the scrape workflow._
 | 07:30 | **killerman_xd1**: Dragonfly ×15 | **Itz_LynetteBestie**: Ride-A-Pet Potion |
 | 07:30 | **Shaneeiiie**: Ride-A-Pet Potion | **Kurapikx_Kxrta**: Pupcicle (N) |
 | 07:30 | **pinklattegirI**: Bat (MR), Albino Bat (N) | **defffsah**: Unicorn (NR) |
-| 07:30 | **alohaxstephhh**: Snowy Walrus ×5 | **heart_xi1**: Ezo Flying Squirrel ×4 |
-| 07:30 | **whimsyyblues**: Mini Pig (NFR), Tortuga de la Isla (NFR) | **Jdisoskdjdbd**: Giant Panda (FR) |
-| 07:30 | **ammadOwO2**: Strawberry Shortcake Bat Dragon (NFR) ×2, Strawberry Shortcake Bat Dragon (FR), Candicorn | **AvaCometfish961**: Frost Dragon (FR) |
-| 07:30 | **epvshka**: Strawberry Hatchlings (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **addisonlovesducks09**: Pig (FR) |
-| 07:30 | **aurawlii**: Hotdog Stand, Mummy Spider (M) | **S1cvX**: Discosplosion, Heart Hoverboard |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
