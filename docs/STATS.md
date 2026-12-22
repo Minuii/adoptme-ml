@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 18:46 UTC by the scrape workflow._
+_Updated 2026-12-22 18:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 18:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 88,433 | 2026-12-22T18:45 |
-| elve | 42 | 100,319 | 2026-12-22T18:45 |
+| amvgg | 42 | 88,768 | 2026-12-22T18:55 |
+| elve | 42 | 100,934 | 2026-12-22T18:55 |
 
-## AMVGG completed trades: 206,875 total
+## AMVGG completed trades: 206,897 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 3,915 |
+| 2026-12-22 | 3,937 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 18:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:45 | **sup3rc4l1frxg1l1st1c**: Fairytale Egg ×5, Biodome Home | **23k_blury**: Ballet Swan (FR) |
-| 18:45 | **CrosS3dz**: African Wild Dog (FR), Fairy Bat Dragon (NFR), Kangaroo (NFR), Kangaroo (FR), Kangaroo, Hedgehog (FR) ×2, Hedgehog (R), Hedgehog, Siamese Cat (FR), Sugar Glider, Cow (FR) ×4, Turtle (NFR) | **TheRataYTQueso2**: Bat Dragon (FR) |
-| 18:45 | **alohaxstephhh**: Hooray ×2 | **heartsglowlwe**: Bunny Swirl |
-| 18:45 | **ksenoTopnew**: Dragon ×7, Stray Cat Dragon, Reindeer Dragon, Purrowl ×3, Diamond Dragon, Alicorn ×3, Sea Turtle, Mochi Meow | **adoptmejourney83**: Fly-A-Pet Potion |
-| 18:45 | **sensntive**: Sugar Axolotl, Pet Handler Pro Certificate, Ride-A-Pet Potion | **RANDYRENO_ALT**: Sea Slug |
-| 18:45 | **Patito27o98**: Abyssinian Cat (N) | **rawanstarli2**: Black Tiger (N) |
-| 18:45 | **Dinkarrt**: Harp Seal (NR) | **egxdwow**: Catte ×9 |
-| 18:45 | **nazanin_201**: Christmas Pudding House | **SakunAleksandr**:  |
-| 18:45 | **leon7709999999999**: Winter Buck, Starfish | **juli_ii2018**: Reindeer Dragon ×4 |
-| 18:45 | **AmelkaByczk**: Mermicorn (FR), Dango Penguins (N), Amami Rabbit (N) | **SimxplyDaisyYT**: Lion (NFR) |
-| 18:45 | **yesterboni0**: Border Collie (R) | **XxVorcerockXx**: Unicorn (MFR) |
-| 18:45 | **Torporxx**: Panda (R), Tuxedo Cat | **cookiesenpai977727**: Cerberus (FR) |
-| 18:45 | **AutoHasRisen**: Chocolate Chip Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (FR) ×4, Strawberry Shortcake Bat Dragon (R) ×2, Fairy Bat Dragon (FR) ×2 | **notBlack_Noobnot**: Giraffe (FR) |
-| 18:45 | **deyzi_735**: Butter Knife, Moonpine, Bubblegeist | **121bannafreeicecream**: Festive Antlers, Mystic Wing Crown, Leaf Hat, Galaxy Explorer Helmet |
-| 18:45 | **Dariya10023**: Jester Dragon | **minchi606**: Glacier Kitsune (R) |
+| 18:50 | **irusik_rbx0**: Teddy Bear Friend ×9 | **nnoixz**: Pain au Chat ×3 |
+| 18:50 | **T4rncr4yne0164**: Sea Turtle (M) | **isaaaaaaa0921**: Ride-A-Pet Potion ×2 |
+| 18:50 | **Annawowcoolgood**: Snow Owl | **marketkaaa_11**: Snowshoe Hare ×10 |
+| 18:50 | **Dima_sosca**: Pink Egg | **YakubisoSon**: Turtle (FR) |
+| 18:50 | **stoqnhr**: Chocolate Dutch Guinea Pig (MFR) | **Mimi_gamerw**: Dragonfruit Fox (MFR), Pupcake (NR), Ezo Flying Squirrel (M), Ride-A-Pet Potion |
+| 18:50 | **Nola1234512345**: Brown Bear (MFR) | **YakubisoSon**: Turtle (FR) ×2 |
+| 18:50 | **W1NT3R_991224**: Unicorn Horn, 2022 Birthday Party Horn ×2, Toaster Hat ×2, 2022 Birthday Confetti Cannon | **milka2137396**: Rainbow Maker |
+| 18:50 | **HuskyRuslan**: Spinosaurus (NR) | **ellasweetcakelove**: Spring Bunny Nose, Spring Bunny Feet |
+| 18:50 | **Aggr0berlin**: Rubber Ducky (M), Ruddy Duck, Samoyed (N) | **moesycthe**: Blue Ringed Octopus |
+| 18:50 | **snehathebest22**: Ride-A-Pet Potion ×3 | **vivvlly**: Ballet Swan, Chocolate Chip Bat Dragon Backpack |
+| 18:50 | **unixplode**: Rainbow Maker, Ice Cream Cone Hat | **sleepy_s0ren**: Groundhog (MFR) |
+| 18:50 | **bunny79399**: Goose (FR), Munchkin Cat (R) | **maksim7_2019**: Dalmatian |
+| 18:50 | **jzmeenkathebben**: Flamingo (R) | **Kris_Alfa2**: S'mores Raccoon (MFR) |
+| 18:50 | **Abp567**: Parrot (FR), Dragonfly (N), Pomeranian (N), Golden Griffin | **unicornfartzlolzz**: Turtle (NFR), Goose (FR), Elephant (NFR), Cow (FR) |
+| 18:50 | **hyr9fw**: Peppermint Penguin (FR), Turtle (FR) ×3, Kangaroo (R), Candicorn (R), Pig (R) ×2 | **Noob_saber000**: Border Collie (MFR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
