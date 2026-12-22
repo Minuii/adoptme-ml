@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 11:01 UTC by the scrape workflow._
+_Updated 2026-12-22 11:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 11:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 72,515 | 2026-12-22T11:01 |
-| elve | 42 | 81,996 | 2026-12-22T11:01 |
+| amvgg | 42 | 72,869 | 2026-12-22T11:11 |
+| elve | 42 | 82,497 | 2026-12-22T11:10 |
 
-## AMVGG completed trades: 204,831 total
+## AMVGG completed trades: 204,862 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 1,871 |
+| 2026-12-22 | 1,902 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 11:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:01 | **sugardollzs**: Crystal Egg ×18 | **CheerForever_Amyrah**: Ride-A-Pet Potion |
-| 11:01 | **aloiv484**: Ride-A-Pet Potion | **diupzp**: English Sheepdog, Pupcicle |
-| 11:01 | **Linn_Rose20**: Lebkuchilla | **eulien_37**: Ride-A-Pet Potion |
-| 11:01 | **qwertywz55**: Harp Seal, Royal Egg ×12 | **zxl0106**: Fly-A-Pet Potion |
-| 11:01 | **yhunannpogi_123**: Snowy Fox ×15 | **Matilda_Mackon**: Copycat |
-| 11:01 | **bunnilini**: Mini Pig (MFR), Lion Cub (MFR), Cow (FR) | **Mintiecorn**: Balloon Unicorn (NFR) |
-| 11:01 | **addmymain62**: Honey Badger (MFR), Propeller Hat, Sloth (FR) | **BrainAccel0**: Rose Dragon (MFR), Frost Phoenix (MFR) |
-| 11:01 | **likecutie23**: Tilcayo (N), Tilcayo | **Desir3dsphinx**: Polar Bear (MFR) |
-| 11:01 | **aliciameika**: Lebkuchilla | **eulien_37**: Ride-A-Pet Potion |
-| 10:55 | **iPullkz**: 2022 Birthday Party Horn, Spring Bunny Hood | **c0l1sh**: Rain Cloud Hat |
-| 10:55 | **loxxaoon**: Ride-A-Pet Potion | **NotSweatyOnion**: Gingerbread Friend (M) |
-| 10:55 | **NathanPlayz83**: Elephant (NFR), Lion (NFR), Turtle (FR), Kangaroo (NFR), Pupcicle (M) | **Lerunhi**: Turtle (MFR), Latte Kitsune (MFR), Ride-A-Pet Potion |
-| 10:55 | **en_oooooo0**: Tuxedo Cat | **adorbsxmozzi**: Ride-A-Pet Potion |
-| 10:55 | **francii123417**: Strawberry Shortcake Bat Dragon (FR), Fairy Bat Dragon (FR), Fly-A-Pet Potion ×2, Banana Hat, Invisible Wings, Spring Bunny Feet ×2 | **csg8r**: Rainbow Maker |
-| 10:55 | **abscbngma123456**: Reindeer Dragon ×15 | **Rileyadoptpetzz**: Ride-A-Pet Potion |
+| 11:11 | **xemerees**: Arctic Fox | **kirby_ladivoise**: Ride-A-Pet Potion ×9 |
+| 11:11 | **xxxmystical_vibezxxx**: Frost Dragon, Turtle, German Shepherd (MFR) | **lunacolombiana33**: Crow (NFR) |
+| 11:11 | **lqvesbryles**: Swordfish (M), Grinmoire (M), Pain au Chat ×3 | **Nastya_Mihalyk**: Fly-A-Pet Potion |
+| 11:11 | **Yupiterd**: Chocolate Dutch Guinea Pig, Snowman (NR), Pupcicle | **Frosty_Sugar7**: Reindeer Dragon (M) |
+| 11:11 | **TAYA_CYXAPUK**: Caelum Cervi (R), Fly-A-Pet Potion | **Snowy_Icewind**: Strawberry Hatchlings |
+| 11:11 | **OG_Kylen44840**: Cabbit (R) | **imcool123pro**: Strawberry Hatchlings ×5 |
+| 11:11 | **mihIaah**: Lebkuchilla, Snowy Cookie | **LaylaFur_by**: Burning Bunny (N) |
+| 11:11 | **Noorsieyy**: Turtle, Fly-A-Pet Potion | **xxxmystical_vibezxxx**: Turtle (FR) |
+| 11:11 | **Materi_teresa**: Fly-A-Pet Potion | **zkxxai**: Lebkuchilla ×2 |
+| 11:06 | **jiigu0**: Ride-A-Pet Potion, Pumpkin Friend (N), Lava Wolf | **777hihihihih777**: Singularity Pisces (M) |
+| 11:06 | **8_lsr**: Pancake Stack, Bready Necklace, Butter Knife, Banana Hat, Spring Bunny Hood, Santa Hat | **Cutieswirlsforu**: Rain Cloud Hat |
+| 11:06 | **lcmhuman**: Elephant (R) | **jiwo_o9**: Pig (FR), Sheeeeep (FR) |
+| 11:06 | **summerdounut123**: Ride-A-Pet Potion, Winged Horse ×2, Winged Horse (FR) | **TheFllash6**: Winged Horse (NFR) |
+| 11:06 | **Cursinoooo**: Silly Duck (R), Puptune (NR), Snow Cat (N), Kelp Raider (N), Shiba Inu (N), Clumpty (N), Galapagos Sea Lion (M), Jacobin Pigeon (N), Pandaguin Glooptodog (N), Sheepdog Ducky (N), Glyptodon Ducky (N), Orangutan (N), Zebra (N), Chanekeh (N), California Condor (N), Caramelgeist (N), Jumping Spider (N), Cherub Chipmunk (N) | **sarahfox987**: Copycat |
+| 11:06 | **xdlennonYT123**: Frost Dragon (FR), Fly-A-Pet Potion | **C0METHRU**: Owl, Rainbow Maker |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
