@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 21:11 UTC by the scrape workflow._
+_Updated 2026-12-22 21:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 21:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 93,632 | 2026-12-22T21:11 |
-| elve | 42 | 106,757 | 2026-12-22T21:10 |
+| amvgg | 42 | 93,827 | 2026-12-22T21:15 |
+| elve | 42 | 106,784 | 2026-12-22T21:16 |
 
-## AMVGG completed trades: 207,570 total
+## AMVGG completed trades: 207,581 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 4,610 |
+| 2026-12-22 | 4,621 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 21:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 21:15 | **madisontheawsome193**: Lion Cub (F), Ride-A-Pet Potion | **OhioJoseoh**: Cozy Cabin |
+| 21:15 | **jqzle**: Strawberry Hatchlings, Sasquatch (M), Black-Footed Ferret (M) | **LalayS2z**: Moon Rabbit (M) |
+| 21:15 | **zlerxr2ndAccount**: Cow (FR), Strawberry Hatchlings, Spring Bunny Feet | **AnnatheDoglol**: Goose (FR) |
+| 21:15 | **HavingNoLucks**: Christmas Pudding Pup (MFR) | **isa4eternity**: Ghost Bunny (MFR), Albino Monkey (FR), Pig (FR) |
+| 21:15 | **irisjgh6**: Frost Dragon (FR), Cheetah (MFR), Albino Monkey (NFR) | **adoptmegolden93**: Blazing Lion (NFR) |
+| 21:15 | **Vqmpstqrry**: Corn Doggo (MFR), Capricorn (MFR), Goldhorn (MFR), Rain Cloud Hat, Axolotl (MFR), Longhorn Cow (MFR), Chihuahua (MFR), Highland Cow (MFR), Caelum Cervi (R), Pancake Stack | **Sugarfly502**: Sugar Axolotl (MFR) |
+| 21:15 | **starlight_nunn6395**: Balloon Unicorn (FR), Polar Bear (FR), Ride-A-Pet Potion | **sleepy_s0ren**: Crow (FR) |
+| 21:15 | **is_Hector**: Pet Handler Pro Certificate | **Madygirl_14**: Ride-A-Pet Potion ×2 |
+| 21:15 | **xLovey_Doveyyx**: Ride-A-Pet Potion ×4 | **1_1cray**: Jousting Horse (R) |
+| 21:15 | **tobiasbiou**: Werewolf (FR), Burger Boots, Ride-A-Pet Potion | **Gio1devda**: Shark Puppy (FR) |
+| 21:15 | **Dannienka**: Grave Owl (NR) | **jellyfish1248396**: Lunar Gold Tiger (N) |
 | 21:11 | **ARLEKIN4Ok1**: Candicorn (R), Arctic Fox (FR), Spring Bunny Hood ×3, Little Lamb (M), Sushi Penguin, Rain Hat ×2, Gemstone Egg, Back Taco, Amethyst Skies Mega Neon Paint, Paint Sealer ×6 | **ben_ren0**: Candyfloss Chick (FR), Unicorn Horn |
 | 21:11 | **adoptrade12**: Bready Necklace | **Izukumipixel**: Ride-A-Pet Potion |
 | 21:11 | **Nere_19000**: Kangaroo (NFR), Irish Water Spaniel (MFR) | **kaylamicmi**: Border Collie (MFR) |
 | 21:11 | **chapa4ka579**: Halloween White Skeleton Dog ×4 | **DwWsHZ_2003**: Ride-A-Pet Potion |
-| 21:11 | **Koucho_Shinobu01**: Turtle (NFR) | **faith113749**: Mini Pig (FR) |
-| 21:11 | **amvgg_fortrades**: Shark Puppy (MFR) | **tjnymatcha**: Rainbow Maker, Chocolate Dutch Guinea Pig (MFR), Spring Bunny Hood, Unicorn Horn, Pet Handler Pro Certificate, Unicorn |
-| 21:11 | **lizzylvscupcakes**: Arctic Fox, Ride-A-Pet Potion | **Kailaffie**: Toaster Hat |
-| 21:11 | **xxxmystical_vibezxxx**: Ride-A-Pet Potion | **itspartytime097**: Snowshoe Hare ×18 |
-| 21:11 | **daanz2**: Copycat (NR), Mule (N) | **ilovelingwen**: Siamese Cat (FR) |
-| 21:11 | **ALLYXXF0REVER**: Retired Egg ×17 | **RRozaRR28**: Musk Ox |
-| 21:11 | **higuysitskobe**: Pelican (MFR), Rain Cloud Hat | **13eIiii**: Crocodile (MFR), Elephant (MFR), Meerkat (MFR), Arctic Fox (MFR) |
-| 21:11 | **qwtalia**: Sugar Glider (R), Goose (FR), Crow (FR), Caelum Cervi (FR) | **ADORBSXREMY**: Strawberry Tortle (MFR) |
-| 21:11 | **alinka999009**: Ezo Flying Squirrel (M) | **aleja2daria**: Fly-A-Pet Potion |
-| 21:11 | **Mosh13mash**: Alpaca | **xiii_eg00s**: Candicorn (NFR) |
-| 21:11 | **weronika9789**: Dalmatian (FR), Cow, Fallow Deer (R) | **SCARLETTSPUPS**: Arctic Reindeer (NFR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
