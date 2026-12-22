@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 08:41 UTC by the scrape workflow._
+_Updated 2026-12-22 08:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 08:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 68,109 | 2026-12-22T08:41 |
-| elve | 42 | 77,125 | 2026-12-22T08:40 |
+| amvgg | 42 | 68,267 | 2026-12-22T08:45 |
+| elve | 42 | 77,139 | 2026-12-22T08:45 |
 
-## AMVGG completed trades: 204,498 total
+## AMVGG completed trades: 204,512 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 1,538 |
+| 2026-12-22 | 1,552 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 08:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:45 | **AL0HALILYY**: Chihuahua (MR) | **Thomla13**: Amami Rabbit (MR) |
+| 08:45 | **cwanney**: Siamese Cat (FR) | **SohaPoopSlays**: Candy Hare (R), Ride-A-Pet Potion, Sushi Penguin, Candy Hare (NR), Bunny Swirl (MR), Ghost Bunny (N) |
+| 08:45 | **Maria_aulophvfg**: Fly-A-Pet Potion | **xXKan_CanadaXx**: Pet Handler Pro Certificate |
+| 08:45 | **asteryynn**: Ride-A-Pet Potion ×2 | **TwiXq0**: Pet Handler Pro Certificate |
+| 08:45 | **Horrible084**: Cabbit (NFR), Siamese Cat (NFR), Bush Elephant (NFR), Red Dutch Guinea Pig (NR), Munchkin Cat (N), Strawberry Shortcake Bat Dragon (R), Unicorn Horn ×2, Toaster Hat | **TommyTPo1**: Cabbit (MFR) |
+| 08:45 | **heartzz4macii**: African Wild Dog (FR), Cow (FR), Elephant (R), Cupid Dragon (FR), Candicorn | **DylanNeon233227**: Owl (FR) |
+| 08:45 | **Alzhsq_riv**: Kangaroo (FR), Christmas Pudding Pup, Ride-A-Pet Potion ×3 | **08catman07**: Fairy Bat Dragon (FR) |
+| 08:45 | **Yzoox7**: Hot Doggo (FR) | **Ezra_2437**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion |
+| 08:45 | **Ezra_2437**: Elephant (FR), Frost Fury (FR), Border Collie (R) | **Popa_love40**: Cow (FR) |
+| 08:45 | **csg8r**: Turtle (FR), Pig, Arctic Fox (R) ×2, Pink Cat (R), Goat (R), Ring-Tailed Lemur | **flower_1851**: Candyfloss Chick (NFR) |
+| 08:45 | **SHQVElT**: Alpaca (FR), Fairy Bat Dragon (NFR) | **JericMc143**: Cryptid (FR) |
+| 08:45 | **elchris2008**: Cabbit (MFR), 2022 Birthday Party Hat | **adoptrade12**: Giraffe (FR) |
+| 08:45 | **m_uf1n**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **ldfeeode**: Strawberry Hatchlings |
+| 08:45 | **ccdbgt1**: Ride-A-Pet Potion | **MissLadybug611**: Mochi Meow ×10 |
 | 08:41 | **luuuuker1**: Cryptid (FR), Fly-A-Pet Potion | **Iluvxpumkinxitsevaaa**: Evil Unicorn (FR) |
-| 08:41 | **KETwowowowo**: Fly-A-Pet Potion, Ride-A-Pet Potion ×5 | **Dash_2023crashh**: Frost Fury (FR) |
-| 08:41 | **BOLK_998**: Munchkin Cat, Crocodile (FR) | **iq0twix**: Turtle (FR) |
-| 08:41 | **ms_kusa0**: Black Chow-Chow (MFR) | **me1ody_13**: Super Saru (M) |
-| 08:41 | **Arisha90_M**: Goose, Hare (R) ×2, Hare ×2, Harp Seal, Snow Monkey, Cerberus (R), French Bulldog (NR), Nessie (R), Groundhog (R) | **mdmdnkevsjsvaj**: Hedgehog (FR) |
-| 08:41 | **snowy90565**: Strawberry Tortle (FR), Ride-A-Pet Potion | **snyyyp**: Crocodile (FR) |
-| 08:41 | **kkh21700**: Ride-A-Pet Potion ×2 | **Qu33nDQCrimsonO19932**: Snowy Fox ×3 |
-| 08:41 | **antuco_tuco909**: Candicorn, Peachick (M) | **CCLover143**: Kangaroo (FR) |
-| 08:41 | **winwivi**: Mini Pig (R), Kangaroo (FR), Arctic Fox (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **BYSarMY00**: Kangaroo (MFR) |
-| 08:41 | **lyncshen**: Jester Dragon (N) | **Bajjajajajkdks**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×12 |
-| 08:41 | **loopyswag15**: Catte ×2, Firefly (F), Pain au Chat ×2 | **ljwempire777**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 08:41 | **cadybug08**: Giant Anteater (MFR), Feesh (MFR) | **Dy1an9898**: Munchkin Cat (MR), Alley Cat (MFR), Dango Penguins |
-| 08:41 | **luvyerh**: Pet Handler Pro Certificate | **fluttershyqueenpony**: Slime (FR) |
-| 08:41 | **minchi606**: Mini Pig, Strawberry Penguin (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **aliyahhni**: Dalmatian (FR) |
-| 08:41 | **karolinkama**: Alley Cat (R), Ride-A-Pet Potion | **fluttershyqueenpony**: Red Dutch Guinea Pig (FR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
