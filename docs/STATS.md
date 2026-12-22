@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 06:46 UTC by the scrape workflow._
+_Updated 2026-12-22 06:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 06:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 64,432 | 2026-12-22T06:45 |
-| elve | 42 | 73,095 | 2026-12-22T06:45 |
+| amvgg | 42 | 64,736 | 2026-12-22T06:55 |
+| elve | 42 | 73,625 | 2026-12-22T06:55 |
 
-## AMVGG completed trades: 204,227 total
+## AMVGG completed trades: 204,252 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 1,267 |
+| 2026-12-22 | 1,292 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 06:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:45 | **b1tternesss**: Fly-A-Pet Potion | **icecreamncandyy**: Unicorn ×2 |
-| 06:45 | **csg8r**: Ring-Tailed Lemur (NR), Brown Bear, Spring Bunny Feet, Ride-A-Pet Potion | **PARAZITKA14888**: Turtle (FR) |
-| 06:45 | **unixplode**: Candicorn (R), Fly-A-Pet Potion, Pink Cat Ear Headphones | **carl1982uei**: Owlbear (NFR) |
-| 06:45 | **MarilynBrandt953**: Crow (NFR), Strawberry Hatchlings, 2022 Birthday Party Horn | **Jean_20354**: Peppermint Penguin (MFR) |
-| 06:45 | **GhostFusion70965**: Fly-A-Pet Potion ×2 | **luyeiun**: Unicorn (N) |
-| 06:45 | **x3DTON_5**: Reindeer Dragon ×18 | **iamfoxy2008**: Fly-A-Pet Potion |
-| 06:45 | **draike_tzu8262**: Temple Friend ×2 | **itzPrimrose_playz**: Retired Egg ×18 |
-| 06:45 | **Vexvzr**: Little Lamb (M) | **venvoker**: Ride-A-Pet Potion |
-| 06:45 | **miasuperq**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×13 | **pmpjmg1**: Pig (NFR) |
-| 06:45 | **paradiseismillie**: Parrot, Canadian Goose (MFR) | **zovrza**: Rainbow Maker, Goose (NFR) |
-| 06:45 | **kiaa_gandaaa**: Dragonfruit Fox (MFR), Flaming Fox (N) | **zpdanila2**: Strawberry Hatchlings ×4 |
-| 06:45 | **Termovalorizzatore45**: Hare (NFR), Pig (R), Fly-A-Pet Potion, Ride-A-Pet Potion, Ice Cream Heels, Pig | **thisisntjungwon**: Cow (FR), Ride-A-Pet Potion ×2 |
-| 06:41 | **x3DTON_5**: Reindeer Dragon ×18 | **Anny_D780**: Fly-A-Pet Potion |
-| 06:41 | **Its_Sunizt**: Giraffe (FR), Monkey King, Elephant (R) ×2, Elephant, Christmas Egg, Zombie Buffalo (NFR), Hyena (NR), Alley Cat, Vampire Dragon (NFR), Snow Owl (MFR) | **Dollycup23**: Shadow Dragon (FR) |
-| 06:41 | **zxkaderr**: Pineapple Owl (NFR), Dragonfruit Fox (NFR), Pupcicle (MFR), Cattuccino (MR), Tuxedo Cat (N), Ride-A-Pet Potion, Mexican Wolf (MFR) | **Diec19Nuevec**: Candicorn (NFR) |
+| 06:55 | **Waq1uxx**: Strawberry Hatchlings | **Paipapaprapaa**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 |
+| 06:55 | **aleguz12130**: Bakeneko (NR), Admin Abuse Egg ×2 | **Lloyd24615**: Snowy Fox |
+| 06:55 | **9k_cloudxs**: Strawberry Shortcake Bat Dragon (FR), Frost Fury (FR) | **munchaskyworld**: Turtle (NFR) |
+| 06:55 | **undetected_shade**: Snow Owl, Slimingo | **itzz_Keys**: Ride-A-Pet Potion |
+| 06:55 | **luyeiun**: Paint Sealer ×2 | **Xiarra_lovieesss**: Pom Pom Lemming ×5 |
+| 06:55 | **officalyogurt_cherry**: Retired Egg ×16 | **aubrey_plays173**: Fishbone Badge |
+| 06:55 | **officalyogurt_cherry**: Retired Egg ×18 | **aubrey_plays173**: Puddleducks Hood |
+| 06:55 | **GLASS80_0**: Caramelgeist (M), Clockwork Mouse (M), Pomeranian (NR), Otter (N), Clockwork Mouse (N) | **LydsAlt7070**: Ride-A-Pet Potion ×2 |
+| 06:55 | **Doshi_Wtapkax**: Arctic Reindeer (FR), Cow | **itscatnoirpeople**: Candicorn (FR), Alley Cat (NFR), Harp Seal (MFR), Elephant (FR), Polar Bear (FR), Christmas Pudding Pup (R), Fallow Deer (FR) |
+| 06:55 | **zeejnaa**: Jekyll Hydra (NFR), Flaming Fox (MFR) | **the_gido9fan2**: Crocodile (MFR) |
+| 06:55 | **dagam78**: Cow (FR) | **RICHgrowagarden18**: Haetyphoon ×15 |
+| 06:55 | **svetap112233**: Ride-A-Pet Potion | **crypticfawnxw**: Dire Wolf (NR) |
+| 06:51 | **N0ugatt**: Shark Puppy (FR), 2022 Birthday Party Horn, Cow (FR) | **ALISHAOOOOO4**: Unicorn Horn ×3 |
+| 06:51 | **mintyacc1**: Lion Cub (R) | **Itz_CoffeeMochi**: Ride-A-Pet Potion ×6 |
+| 06:51 | **adriel_24k**: Candicorn (FR), Husky (NR), Sloth (FR) | **Yupiterd**: Turtle (R) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
