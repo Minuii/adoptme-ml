@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 05:26 UTC by the scrape workflow._
+_Updated 2026-12-22 05:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 05:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 61,757 | 2026-12-22T05:26 |
-| elve | 42 | 70,359 | 2026-12-22T05:25 |
+| amvgg | 42 | 61,943 | 2026-12-22T05:30 |
+| elve | 42 | 70,389 | 2026-12-22T05:31 |
 
-## AMVGG completed trades: 204,026 total
+## AMVGG completed trades: 204,038 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 1,066 |
+| 2026-12-22 | 1,078 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 05:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:30 | **gyrex111**: Turtle (R) | **CadenChallenges**: Strawberry Hatchlings ×3 |
+| 05:30 | **HEARTS4_MELAINE**: Hooray Pink Mega Neon Paint, Blue Boohoo Mega Neon Paint, Ride-A-Pet Potion | **mrmolletes528**: Frosty Glow Mega Neon Paint, Candyfloss Mega Neon Paint, Velvet Fuchsia Mega Neon Paint |
+| 05:30 | **CadenChallenges**: Lion Cub (R), Pet Handler Pro Certificate | **Gaming123ojggfcrhd**: Strawberry Hatchlings, Australian Kelpie (NR) |
+| 05:30 | **wx8zqxx**: Arctic Reindeer (NFR) | **Vars1a**: Strawberry Shortcake Bat Dragon (N), Silly Duck, Lynx |
+| 05:30 | **mxruth01**: Lebkuchilla (M) | **PixiePawsTrade**: Strawberry Hatchlings ×3 |
+| 05:30 | **soul_club13**: Vampire Dragon (MFR), Jekyll Hydra (FR), Dire Stag (MFR) | **sweetn6thing**: Alpaca (NFR) |
+| 05:30 | **cutetel350**: Purrowl (N) ×4 | **uliiamiqw**: Ride-A-Pet Potion |
+| 05:30 | **silenceddfeelings**: Diamond Unicorn ×2, Bunny Swirl, Snowy Mammoth | **uliiamiqw**: Ride-A-Pet Potion |
+| 05:30 | **Robloxiann4v2o7q6k**: Snowball Pet (R) | **lzxsre**: Ride-A-Pet Potion |
+| 05:30 | **GabrielHeYuxuan769**: Reindeer Dragon ×14 | **nika_dfs2**: Ride-A-Pet Potion |
+| 05:30 | **reii_1723**: Mochi Meow (MFR) | **platafosa**: Matcha Cat |
+| 05:30 | **yeetimaheadout7**: Owl (FR), Turtle (FR) | **vanillybunni**: Balloon Unicorn (FR), Munchkin Cat (MR) |
 | 05:26 | **ReoPoji**: Ride-A-Pet Potion ×6 | **Alishanaresta**: Snowy Fox ×18 |
 | 05:26 | **tokiplayz_omila**: Solaris (N), Glormy Hound (N), Alicorn, Dragonfly ×3 | **abby_43219**: Latte Kitsune (NFR), Water Rabbit (N), Ride-A-Pet Potion |
 | 05:26 | **yhunannpogi_123**: Snowy Fox ×3 | **jenephiie**: Ride-A-Pet Potion |
-| 05:26 | **Gymnasticfruitpunch**: Sugar Glider (R) | **SophiaLyla2014**: Harp Seal (MFR), Warthog (M), Dark Choccybunny (MR), Ratatoskr (MR), Icy Porcupine (M), Abyssinian Cat (M) |
-| 05:26 | **1luvchloeee**: Polar Bear (NF), Polar Bear | **mjay_alt02**: Shark Puppy (R), Ride-A-Pet Potion ×2 |
-| 05:26 | **Marilynbrandt662**: Albino Monkey (FR) | **LoriDreamy123**: Capricorn (FR), Dragonfruit Fox ×3, Dragonfruit Fox (R), Business Monkey (R), Zombie Wolf (NR), French Bulldog (R), Flaming Fox ×2 |
-| 05:26 | **qwo0wer1**: Cow, Chocolate Dutch Guinea Pig (MFR), Candicorn, Pig (R) | **96uwuarroZ**: Field Mouse (MFR) |
-| 05:21 | **Lovet_837**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **mereline178**: Alley Cat (R) |
-| 05:21 | **RobloxianGiaLinh**: Fairy Bat Dragon (FR), Kangaroo (FR) | **Poor_2rich20267**: Goose (FR) |
-| 05:21 | **129x956**: Gaelic Fae (MFR), Astronaut Gorilla (MFR), Ride-A-Pet Potion | **angelicxloves123**: Hyena (MFR) |
-| 05:21 | **m_uf1n**: Red Squirrel (R) | **TenchiKriss**: Ride-A-Pet Potion |
-| 05:21 | **chocomallowdrizzle**: Orca (M) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 05:21 | **JAJAJAN9199**: Cow (NFR), Sugar Glider (FR), Goose (R), Kangaroo (R), Kangaroo (FR), Golden Ladybug (MFR), Albino Monkey (FR), Lion (R), Polar Bear (NR), Phoenix (MFR), Turtle (FR) ×2 | **Hasannaveed2**: Parrot (NFR) |
-| 05:21 | **acevvqq**: Cow (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **sebitapro1234q**: Strawberry Shortcake Bat Dragon (FR) |
-| 05:21 | **adoptmejourney83**: Ride-A-Pet Potion | **Maayas_17alt1**: Stitches (M) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
