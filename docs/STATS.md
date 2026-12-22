@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 16:41 UTC by the scrape workflow._
+_Updated 2026-12-22 16:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 16:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 84,120 | 2026-12-22T16:41 |
-| elve | 42 | 95,618 | 2026-12-22T16:40 |
+| amvgg | 42 | 84,294 | 2026-12-22T16:45 |
+| elve | 42 | 95,639 | 2026-12-22T16:45 |
 
-## AMVGG completed trades: 206,217 total
+## AMVGG completed trades: 206,219 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 3,257 |
+| 2026-12-22 | 3,259 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,6 +39,8 @@ _Updated 2026-12-22 16:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 16:45 | **tjnymatcha**: Cryptid (FR) | **Pala_Gaming**: Goose (FR), Chocolate Dutch Guinea Pig (MFR), Owlbear (NFR), Spring Bunny Hood |
+| 16:45 | **hidbjjs**: Owlbear | **Darkshadowss2**: Ride-A-Pet Potion ×4 |
 | 16:41 | **onyx11414**: Cabbit (FR), Munchkin Cat ×2, Pig, Fly-A-Pet Potion, Pink Butterfly Wings | **09tz7**: Rainbow Maker |
 | 16:41 | **Wriothesleysy**: Fly-A-Pet Potion ×7, Strawberry Hatchlings (FR), Christmas Pudding Pup (R) | **YakubisoSon**: Turtle (FR) |
 | 16:41 | **jetedispas212**: Dango Penguins (M) | **YakubisoSon**: Turtle (FR) |
@@ -52,8 +54,6 @@ _Updated 2026-12-22 16:41 UTC by the scrape workflow._
 | 16:36 | **Sabonadil5**: Giraffe (NFR), Cabbit (FR), Kangaroo (FR) | **slushymynoobs**: Bat Dragon (FR) |
 | 16:36 | **BonieeUwUJxHv**: Bush Elephant, Angel Wings, Propeller Hat ×2, Unicorn Horn, Fly-A-Pet Potion ×2, Glider, Candyfloss Mega Neon Paint, Frosty Glow Mega Neon Paint ×2, Rain Boots, Thinking Hat ×2 | **caxarok_ponosik52**: Rainbow Maker |
 | 16:36 | **luvyerh**: Munchkin Cat | **kwarm_holder**: Pig (FR) |
-| 16:36 | **TheAlrRat**: Matcha Cat | **Nik6329c**: Pet Handler Pro Certificate ×2 |
-| 16:36 | **kittyzxiq**: Ride-A-Pet Potion | **RRegina_07**: Dango Penguins |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
