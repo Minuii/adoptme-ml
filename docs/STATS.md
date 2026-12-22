@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 14:41 UTC by the scrape workflow._
+_Updated 2026-12-22 14:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 14:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 79,954 | 2026-12-22T14:41 |
-| elve | 42 | 90,668 | 2026-12-22T14:40 |
+| amvgg | 42 | 80,094 | 2026-12-22T14:46 |
+| elve | 42 | 90,699 | 2026-12-22T14:46 |
 
-## AMVGG completed trades: 205,683 total
+## AMVGG completed trades: 205,723 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 2,723 |
+| 2026-12-22 | 2,763 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 14:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:41 | **karasikshop_20028**: Fly-A-Pet Potion | **Adrey0170**: Snowshoe Hare (M) |
-| 14:41 | **miqnawi111**: Clumpty ×18 | **angelicdreamyv**: Toucan ×6 |
-| 14:41 | **NataNatali2014**: Kangaroo (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **dermo12327**: Siamese Cat (R) |
-| 14:41 | **X2Game_Over2X**: Copycat, Fly-A-Pet Potion, Ride-A-Pet Potion, Shiba Inu (NFR), Count Slothula | **cutykitty0521**: Strawberry Hatchlings (FR) |
-| 14:41 | **Ka0ru_obr73**: Ranger Beaver, Ostrich, Praying Mantis, Ibex | **angelicdreamyv**: Ride-A-Pet Potion |
-| 14:41 | **lQw0kss**: Ride-A-Pet Potion ×3, Kiwi Kiwi | **kshwjlr**: Dango Penguins ×3 |
-| 14:41 | **Lana_00836**: Alley Cat (NFR) | **autumns_altacc2**: Lion (FR) |
-| 14:41 | **OJC_Star45**: Burger Bear (NR), Ride-A-Pet Potion | **auhingmay**: Kitty Bat (N), Bunny Swirl (NR) |
-| 14:41 | **rreevery**: Cow (FR) | **auhingmay**: Frost Unicorn (NFR) |
-| 14:41 | **aiixyq**: Mermaid Mansion, Shadow Dragon Animated Sticker, Mermicorn Animated Sticker | **ditzycatrena**: Reindeer Dragon (M), Ballet Swan (N) |
-| 14:41 | **Dofamine67**: Super Age-Up Potion | **NoobMxtek**: Fly-A-Pet Potion ×3 |
-| 14:41 | **diorrqts**: Goose (FR), Munchkin Cat (R), Stegosaurus (N) | **HOUDINI6041**: Goose (R), Munchkin Cat, Pet Handler Pro Certificate |
-| 14:41 | **holyrott**: Strawberry Hatchlings (FR), Ride-A-Pet Potion, Pom Pom Lemming | **Ate_rheyaltaccount**: Frostbite Bear (FR) |
-| 14:41 | **sweet1011011**: Christmas Pudding Pup (MFR), Cow, Spring Bunny Hood | **Dy1an9898**: Field Mouse (MFR) |
-| 14:41 | **Mashka02015**: Ride-A-Pet Potion | **Dofamine67**: Puptune, Arctic Hare, Squid |
+| 14:46 | **Lost_ZaNe1**: Crocodile (R) | **jess21059**: Strawberry Hatchlings ×2 |
+| 14:46 | **reimusbasemint**: Fly-A-Pet Potion, Gemstone Egg | **SyndromGG**: Oakee Wizard (M) |
+| 14:46 | **u66e**: Toaster Hat | **kiraaqqw**: Spring Bunny Hood, Spring Bunny Nose, Pet Handler Pro Certificate |
+| 14:46 | **uziizvt**: Halloween White Ghost Dragon (R) | **snehathebest22**: Ride-A-Pet Potion ×3 |
+| 14:46 | **SyndromGG**: Hippogriff (R), Storm Condor (M) | **Za_Zizi**: Fly-A-Pet Potion |
+| 14:46 | **Fan_Bogatyrat**: Munchkin Cat (R), Burger Bear, Puffer Fish | **cookietimethe2**: Border Collie |
+| 14:46 | **Yumberrymochi**: Balloon Unicorn (FR), Goose (NR), Cryptid (R), Turtle (R), Munchkin Cat (R) | **M_hllya**: Blazing Lion (NFR) |
+| 14:46 | **pyanklo**: Sheeeeep (R), Latte Kitsune, Candy Hare (FR) | **gwgzzll**: Strawberry Hatchlings |
+| 14:46 | **kaibodydump**: Evil Unicorn (FR), Shadow Dragon (FR), Goose (NR), Goose | **benju_16**: Bat Dragon (FR) |
+| 14:46 | **1264Foxs**: Bat Dragon (FR) | **RUSIN_BAJS**: Cryptid (MFR), French Bulldog (M) |
+| 14:46 | **Hail_kxopter**: Temple Friend, Dragon, Ancient Dragon, Dragonfly, Purrowl, Huntsman Robin, Retired Egg ×5, Skelebat, Deinonychus | **Kxxxkx782**: Unicorn |
+| 14:46 | **KARIN_ZO5**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×5 | **llkkiop12345**: Kangaroo (FR) |
+| 14:46 | **Yeycihuy16**: Crystal Egg ×3 | **Xiarra_lovieesss**: Gemstone Egg |
+| 14:46 | **RobloxIsLif3z**: Capybara, Capricorn | **dian_diW**: Fly-A-Pet Potion |
+| 14:46 | **adoorqe**: Goose ×2, Bunny Swirl (M), Bat (MFR), Spring Bunny Hood | **wanda_vision680**: Cryptid (FR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
