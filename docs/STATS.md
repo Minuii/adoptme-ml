@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 22:56 UTC by the scrape workflow._
+_Updated 2026-12-22 23:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 22:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 97,304 | 2026-12-22T22:56 |
-| elve | 42 | 110,828 | 2026-12-22T22:55 |
+| amvgg | 42 | 97,474 | 2026-12-22T23:01 |
+| elve | 42 | 110,867 | 2026-12-22T23:01 |
 
-## AMVGG completed trades: 207,988 total
+## AMVGG completed trades: 207,995 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 5,028 |
+| 2026-12-22 | 5,035 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,6 +39,13 @@ _Updated 2026-12-22 22:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:01 | **nucIearseasonss**: Sea Slug (MFR), Owl (FR), Chocolate Dutch Guinea Pig (MFR), Cow (NR), Turtle (FR), Flamingo, Golden Lettuce ×2, Field Mouse (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×6 | **stargxldani**: Shadow Dragon (FR), Toaster Hat |
+| 23:01 | **nfrlilly**: Rain Cloud Hat, Harp Seal (N) | **yearnforme456**: Unicorn Horn |
+| 23:01 | **winter13849**: Black-Footed Ferret (M) | **SafiyaKwt**: Grim Dragon Sticker |
+| 23:01 | **lolojojo10o**: Ride-A-Pet Potion ×9 | **manucraftyt01tina**: Strawberry Hatchlings |
+| 23:01 | **ddeonuml**: Lebkuchilla (MR) | **Danokke**: Tilcayo (FR) |
+| 23:01 | **weoiuds**: Candicorn | **alex999036**: Ride-A-Pet Potion ×17 |
+| 23:01 | **By_millsjos**: Peppermint Penguin (R), Bush Elephant, 2022 Birthday Confetti Cannon, Lebkuchilla | **uziizvt**: Hot Doggo, Royal Mistletroll, Frostbite Bear (R), Merry Mistletroll (M) |
 | 22:56 | **STAZ638**: Ride-A-Pet Potion | **Leo482xxx**: Mochi Meow (N) ×2 |
 | 22:56 | **hhhauntedddd**: Ghost Bunny (FR), Slime, Ghost Bunny (R) | **Elmasinsano_392**: Fly-A-Pet Potion ×2 |
 | 22:51 | **Mashka02015**: Mongoose (M) | **emily_lup36**: Fly-A-Pet Potion, Ride-A-Pet Potion |
@@ -47,13 +54,6 @@ _Updated 2026-12-22 22:56 UTC by the scrape workflow._
 | 22:51 | **terrylonsoyjerry**: Owl (NFR), Shadow Dragon (FR), Evil Unicorn (FR), Giant Panda (FR), Peppermint Penguin (FR), Sugar Glider (FR), Peppermint Penguin (R), Shark Puppy (FR), Chocolate Chip Bat Dragon (NFR), Chocolate Chip Bat Dragon (FR) | **milotaikgamer**: African Wild Dog (MFR) |
 | 22:51 | **Evietrus50**: Polar Bear | **zlxMar1aw**: Dango Penguins, Dragonfruit Fox |
 | 22:51 | **alt_izzynumberone**: Golden Unicorn ×2, Alicorn ×2, Frozen Penguin (N), Snow Puma (N), Chocolate Labrador (N), Pinkypillar (N), Mexican Wolf, Red Panda, Snowy Walrus ×3, Fairytale Egg ×4, Ocelot | **deletedpititegirl**: Ride-A-Pet Potion |
-| 22:51 | **Amelia_another**: Swan (F) | **immimi36**: Fly-A-Pet Potion |
-| 22:51 | **4ngxl_4195**: Ride-A-Pet Potion ×8, Zebra (M) | **1vrl0l**: Strawberry Hatchlings |
-| 22:51 | **faithboo104**: Crow (FR), Ride-A-Pet Potion | **Lerunhi**: Cow (FR) ×2, Fairy Bat Dragon (FR), Kangaroo (FR), Ride-A-Pet Potion, Unicorn Horn, Crocodile (FR) |
-| 22:51 | **hukiss_i**: Fly-A-Pet Potion | **mulkawukolad**: Gemstone Egg ×4 |
-| 22:51 | **XZzJuhGlowZzX**: Alpaca (R), Shark Puppy (R) | **madelineabomb**: Arctic Reindeer (FR) |
-| 22:51 | **xsohb**: Fairy Bat Dragon (FR), Strawberry Hatchlings (FR), Sushi Penguin | **El_t1ntero**: Peppermint Penguin (FR) |
-| 22:51 | **Lugabi_UK**: Lebkuchilla | **soulwhisps**: Dragonfruit Fox |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
