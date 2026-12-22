@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 08:56 UTC by the scrape workflow._
+_Updated 2026-12-22 09:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 08:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 68,610 | 2026-12-22T08:55 |
-| elve | 42 | 77,564 | 2026-12-22T08:55 |
+| amvgg | 42 | 68,762 | 2026-12-22T09:00 |
+| elve | 42 | 77,606 | 2026-12-22T09:01 |
 
-## AMVGG completed trades: 204,562 total
+## AMVGG completed trades: 204,565 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 1,602 |
+| 2026-12-22 | 1,605 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,6 +39,9 @@ _Updated 2026-12-22 08:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:01 | **asteryynn**: Kangaroo (FR) | **W1NT3R_991224**: Strawberry Hatchlings ×2, Sushi Penguin (N) |
+| 09:01 | **kurosibi**: Eggnog Dog (MFR), Cattuccino (N), Ezo Flying Squirrel (N) | **0WARI1**: Frostbite Cub (MR) |
+| 09:01 | **isthistagalog256**: Goose (FR), Reindeer Dragon ×4 | **ssecrettss**: Fairy Bat Dragon (FR), Munchkin Cat (R), Arctic Fox (R) |
 | 08:55 | **Aubrey_Prism851**: Sushi Penguin (MFR), Queen Bee, Ninja Monkey | **diwwiss080**: Crocodile (FR), Lion Cub (FR) |
 | 08:55 | **RANDYRENO_ALT**: Jester Dragon (NFR) | **Bajjajajajkdks**: Fly-A-Pet Potion ×9 |
 | 08:55 | **angelina_gr14**: Cow (FR), Copycat, Ride-A-Pet Potion ×4 | **Gluminnn**: Goose (FR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-22 08:56 UTC by the scrape workflow._
 | 08:55 | **itsGabriel_lucky682**: Reindeer Dragon ×14 | **Candron6**: Ride-A-Pet Potion |
 | 08:55 | **Shqmpraises**: Snowshoe Hare (N), Pom Pom Lemming (N), Zebra (N) ×4, Swordfish (N) ×4, Thunderfisher (N), Cat (N) | **Mousi_good**: Ride-A-Pet Potion |
 | 08:55 | **AaronsAltAcc223**: Rainbow Maker | **deathhrosee**: Lion Cub (NR), Pelican (R), Siamese Cat (R), Dango Penguins (R) |
-| 08:55 | **wx8zqxx**: Pelican (FR) | **frozenVIK**: Turtle (FR), Ride-A-Pet Potion |
-| 08:55 | **witheredswan**: Ram (MFR) | **N0ELSV1BE**: Siamese Cat (FR) |
-| 08:55 | **sillyizzy043**: Cow (FR) ×2, Strawberry Hatchlings (FR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Onza (M), Blue Ringed Octopus (R), Strawberry Tortle (FR), Reindeer Dragon (R) | **Cotton_Candiis**: Evil Unicorn (FR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
