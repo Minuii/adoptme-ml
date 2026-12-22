@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 04:01 UTC by the scrape workflow._
+_Updated 2026-12-22 04:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 04:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 58,968 | 2026-12-22T04:01 |
-| elve | 42 | 67,103 | 2026-12-22T04:01 |
+| amvgg | 42 | 59,290 | 2026-12-22T04:11 |
+| elve | 42 | 67,677 | 2026-12-22T04:10 |
 
-## AMVGG completed trades: 203,775 total
+## AMVGG completed trades: 203,811 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 815 |
+| 2026-12-22 | 851 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 04:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:01 | **lyncshen**: Irish Water Spaniel (R), Border Collie (R) | **Naja_0055**: Candyfloss Chick (FR) |
-| 04:01 | **Wowhelpme8**: Giant Panda (R) | **iam_4444**: Hedgehog, Hedgehog (R) |
-| 04:01 | **Maybiyl**: Waffle Wyrm (MR) | **ramzi0097**: Fly-A-Pet Potion |
-| 04:01 | **Unicorn_ziqing**: Owl (FR), Elephant (NFR), Candicorn (R), Arctic Fox (R) | **02_Hxl**: Frost Dragon (FR) |
-| 04:01 | **ramzi0097**: Fly-A-Pet Potion | **LunaCraft356_YT1**: Skelicorn (M) |
-| 04:01 | **frankiex804**: Reindeer Dragon ×14 | **Ashleymm201s**: Ride-A-Pet Potion |
-| 04:01 | **lovestrqck**: Peppermint Penguin | **benju_16**: Frost Unicorn (NFR) |
-| 04:01 | **ajdij39wq8d**: Frost Dragon (FR), Mini Pig (FR), Arctic Reindeer (FR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 | **Marilynbrandt662**: Giraffe (FR) |
-| 04:01 | **frankiex804**: Reindeer Dragon ×18 | **wertyasd123erty523t**: Fly-A-Pet Potion |
-| 04:01 | **ashe_2006**: Arctic Reindeer (NFR) | **SPYALDRIN**: Cryptid (FR) |
-| 04:01 | **Ventral_ll**: Pancake Stack, Spring Bunny Nose, Chocolate Dutch Guinea Pig | **qrxtsin**: Elf Hat ×2, Rainbow Stroller, Sea Turtle (N), Happy Duckling ×2, Eaten Donut ×9 |
-| 04:01 | **lemur_live**: Ride-A-Pet Potion ×13 | **jhojanpro14**: Strawberry Tortle |
-| 03:55 | **cocob4by**: Haetae (FR), Cryptid (FR) ×2, Munchkin Cat (N), Ride-A-Pet Potion, Fly-A-Pet Potion | **its_ShielaOmgCoOL**: Haetae (N) |
-| 03:55 | **godakr112**: Dire Wolf (MFR) | **Amilieqx**: Unicorn (NFR) |
-| 03:55 | **sdfssdggertfhfg**: Kangaroo (FR), Strawberry Hatchlings (R), Cheetah (R), Golden Jaguar (N), Frosty Glow Mega Neon Paint, Blue Boohoo Mega Neon Paint | **Sag3_O**: Peppermint Penguin (R) |
+| 04:11 | **Joshxchi**: Penguin | **cutiebunnyroblox1234**: Ezo Flying Squirrel ×2 |
+| 04:11 | **cadybug08**: Tortoiseshell Guinea Pig, Red Dutch Guinea Pig, Candy Hare (FR), Chocolate Dutch Guinea Pig (FR) | **Luvv_luxss**: Red Dutch Guinea Pig (NFR) |
+| 04:11 | **GabrielHeYuxuan769**: Lebkuchilla ×5 | **lavender213567**: Unicorn (NFR) |
+| 04:11 | **Alissa_lovely90**: Chihuahua (M) | **L3yxa1**: Lebkuchilla (N) |
+| 04:11 | **XxAlexTheBossVibesxX**: Headless Horse, Cake Friend | **Babyofy5**: Skele-Rex |
+| 04:11 | **jirovx0**: Dragonfruit Fox ×2, Mouse (MR), Roadrunner (NF) | **Etienne_dr**: Jester Dragon |
+| 04:11 | **Ellaplay10342**: Cabbit (NFR) | **jellyfish1248396**: Munchkin Cat (MFR), Bush Elephant |
+| 04:11 | **Angelbruh701**: Crow (MFR), Mini Pig, Chocolate Dutch Guinea Pig (M), Cow | **strqwb3rriies**: Cryptid (MFR), Strawberry Shortcake Bat Dragon (MFR) |
+| 04:11 | **yearnforsaturn**: Candicorn (FR) | **jaliskawaii**: Panda (MFR) |
+| 04:11 | **kaylieee_7**: Scarlet Butterfly (MFR) | **cake170oof**: Pudding Cat (MFR) |
+| 04:11 | **Rayito_Mexicano0**: Mermicorn, Shark Puppy (FR), Lavender Dragon (F), Penguin (NFR), Shark (R), Ride-A-Pet Potion ×4, Black Dog (N), Albino Bat, General Sheepdog | **fernanda_ssq**: Arctic Reindeer (FR) |
+| 04:11 | **puravida456789**: Parrot (FR) ×2, Evil Unicorn (FR), Pig (FR) | **sissycat_237**: Balloon Unicorn (FR) ×3 |
+| 04:11 | **BR4Y4N1027**: Turtle (FR), Arctic Dusk Dragon (FR), Ride-A-Pet Potion | **cutecookylover**: Mermicorn (FR) |
+| 04:11 | **roblox_user_4753536563**: Pet Handler Pro Certificate ×9, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Mary_Jullyy**:  |
+| 04:11 | **nhatleiscool3**: Mochi Meow (M) | **roblox_user_4753536563**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
