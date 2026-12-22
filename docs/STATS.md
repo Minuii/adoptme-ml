@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 03:46 UTC by the scrape workflow._
+_Updated 2026-12-22 03:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 03:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 58,464 | 2026-12-22T03:45 |
-| elve | 42 | 66,539 | 2026-12-22T03:45 |
+| amvgg | 42 | 58,812 | 2026-12-22T03:55 |
+| elve | 42 | 67,053 | 2026-12-22T03:55 |
 
-## AMVGG completed trades: 203,731 total
+## AMVGG completed trades: 203,763 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 771 |
+| 2026-12-22 | 803 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 03:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:45 | **Lov3ly_Zaria**: Rainbow Maker, Nightmare Owl (MR), Fly-A-Pet Potion | **NaLuJoa2**: Goose (FR), Harp Seal (MR), Moon Rabbit (MFR) |
-| 03:45 | **watzap6721**: Chocolate Dutch Guinea Pig, Fly-A-Pet Potion, Harp Seal, Hippo | **Viperbuilder12**: Copycat |
-| 03:45 | **Allieiiiwiw**: Turtle (FR) | **Babyofy5**: Royal Mistletroll, Midnight Dragon, Shark ×2, Spinosaurus, T-Rex, Albino Gorilla, Tio De Nadal (R), Ride-A-Pet Potion |
-| 03:45 | **missy_Artz**: Cabbit (R) | **kittwxuq_754**: Wood Pigeon (MFR) |
-| 03:45 | **Neli_lai**: Dire Wolf (MFR) | **C0xrbin**: Ride-A-Pet Potion ×4 |
-| 03:45 | **C0xrbin**: Parrot (FR) | **jellyfish1248396**: Harp Seal (MFR), Vanilla Penguin (MFR), Amami Rabbit (MFR), Matcha Cat, Ram (N), Silly Duck (MR), Dalmatian (FR), Arctic Fox |
-| 03:45 | **FelixUwUCute**: Ninja Monkey (R) | **LagnerVove**: Candy Cane Mega Neon Paint, Fresh Seafoam Mega Neon Paint |
-| 03:45 | **BR4Y4N1027**: Arctic Fox (R), Candicorn (R) | **Dasupergamer194**: Turtle (FR) |
-| 03:45 | **TERENZ_OMG**: Goose, Sugar Glider (R), Turtle (FR), Fairy Bat Dragon (FR), Kangaroo (FR) ×2 | **Vipeezzfr**: Parrot (FR) |
-| 03:45 | **3uuer**: Ride-A-Pet Potion | **syvk3e**: Gummy Guana (M), Amami Rabbit |
-| 03:45 | **sprxngbonnie**: Cryptid (FR), Spring Bunny Nose | **Iluvcatstheyarekool**: Evil Unicorn (FR) |
-| 03:45 | **Jellybeans_8789**: Unicorn Horn | **Awawasjja**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×9 |
-| 03:45 | **yhunannpogi_123**: Snowy Fox ×3 | **littlesisterV04**: Ride-A-Pet Potion |
-| 03:41 | **DoughnutDucks**: Winged Tiger (MFR), Munchkin Cat (MFR), Latte Kitsune (MFR), Turtle (NFR), Silly Duck (MR), Harp Seal (MFR), Vanilla Penguin (MFR), Water Rabbit (MFR), Golden Walrus (MR), Bush Elephant, Latte Kitsune (NR), Husky (N), Ram (N), Spring Bunny Hood | **jellyfish1248396**: Giant Panda (NFR) |
-| 03:41 | **DontTryToHackMe_Alt**: Kangaroo (FR), Pet Handler Pro Certificate | **elhonoodle**: Munchkin Cat (FR), Pupcake (MR) |
+| 03:55 | **cocob4by**: Haetae (FR), Cryptid (FR) ×2, Munchkin Cat (N), Ride-A-Pet Potion, Fly-A-Pet Potion | **its_ShielaOmgCoOL**: Haetae (N) |
+| 03:55 | **godakr112**: Dire Wolf (MFR) | **Amilieqx**: Unicorn (NFR) |
+| 03:55 | **sdfssdggertfhfg**: Kangaroo (FR), Strawberry Hatchlings (R), Cheetah (R), Golden Jaguar (N), Frosty Glow Mega Neon Paint, Blue Boohoo Mega Neon Paint | **Sag3_O**: Peppermint Penguin (R) |
+| 03:55 | **Xxfish_chipxX**: Cabbit (FR), Siamese Cat (R) | **Jahazi_Roblox**: Dalmatian (FR) |
+| 03:50 | **rasyanoobbacon**: Chocolate Dutch Guinea Pig (MFR), Ride-A-Pet Potion ×3 | **Baileiheyy66**: Golden Chow-Chow (MFR) |
+| 03:50 | **iPullkz**: Cabbit (NFR), Strawberry Hatchlings (NFR), Rain Cloud Hat | **Cristoferpro73739**: Balloon Unicorn (FR) |
+| 03:50 | **yeetimaheadout7**: Crocodile (FR), Fly-A-Pet Potion, Crocodile (R), Ride-A-Pet Potion ×3 | **00099hh1**: Cow (R) |
+| 03:50 | **stefkazzz**: Candyfloss Chick (FR), Jellyfish (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Diec19Nuevec**: Cow (FR) |
+| 03:50 | **N0ugatt**: Mini Pig, Cabbit (FR) | **paradiseismillie**: Fallow Deer (MFR) |
+| 03:50 | **Bear_dar1**: Snowy Fox, Count Slothula, Swan Stroller | **Btsandtxt127**: Lebkuchilla |
+| 03:50 | **sarahunicornio6**: Three Blind Mice (FR) | **LagnerVove**: Amethyst Skies Mega Neon Paint |
+| 03:50 | **lumzwi**: Bat Dragon (FR), Water Rabbit (MFR) | **atracttion**: Owl (NFR), Mini Pig (FR) ×2, Hedgehog (NFR), Goose (R) |
+| 03:50 | **essasherynion**: Cryptid (FR), Fly-A-Pet Potion | **antuco_tuco909**: Cow (NFR), Turtle (FR) |
+| 03:50 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **XxMaxyymaxX**: Lebkuchilla |
+| 03:50 | **pawwiexd**: Unicorn Horn, Ride-A-Pet Potion ×2 | **CUP1DSFRI3ND**: Siamese Cat (R) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
