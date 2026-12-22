@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 09:16 UTC by the scrape workflow._
+_Updated 2026-12-22 09:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 09:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 69,201 | 2026-12-22T09:15 |
-| elve | 42 | 78,140 | 2026-12-22T09:16 |
+| amvgg | 42 | 69,534 | 2026-12-22T09:26 |
+| elve | 42 | 78,569 | 2026-12-22T09:25 |
 
-## AMVGG completed trades: 204,596 total
+## AMVGG completed trades: 204,624 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 1,636 |
+| 2026-12-22 | 1,664 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 09:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:15 | **Ka0ru_obr73**: DJ Snooze (N), Gingerbread Hare, Blue Betta Fish | **nallaxqo**: Ride-A-Pet Potion |
-| 09:15 | **silentsaphiresnake**: Strawberry Shortcake Bat Dragon (FR), Pet Handler Pro Certificate | **karamelka486**: Flamingo (R), Border Collie, Pig |
-| 09:15 | **raizeen_vt**: Evil Unicorn (FR) | **snicktor**: Cryptid (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 09:15 | **TadeoOblox123**: Rose Dragon (MFR) | **BrainAccel0**: Frost Phoenix (MFR) ×2 |
-| 09:15 | **Joe_MamaaaaOoo**: Flamingo (R), Fly-A-Pet Potion, Snowshoe Hare (N), Little Lamb (N) | **xzvojz**: Candyfloss Chick, Ride-A-Pet Potion ×2 |
-| 09:15 | **ly_0zyu**: Clownfish (F) | **Anna_roblox2340**: Clownfish (R) |
-| 09:11 | **peachyvibesssssss**: Snow Cat ×6 | **MeowL_140**: Snow Cat (N) |
-| 09:11 | **Eugenia873**: Alley Cat (MFR), Goose, Ice Cream Cone Hat | **adoorqe**: Cryptid (FR) |
-| 09:11 | **peachyvibesssssss**: Dugong ×5, Ghost, Jiggly Jerboa, Sandfish | **Vexvzr**: Dugong (N) |
-| 09:11 | **Thomatheus12**: Camel (M), Nautilus, Seagull ×2 | **snehathebest22**: Ride-A-Pet Potion |
-| 09:11 | **CheetahZapz**: Paint Sealer ×9, Blue Butterfly (MFR), Show Pony (M) | **aiiquicid**: Subzero Scorpion (M) |
-| 09:11 | **Yasaas13**: Chicken Hat | **Karrah1209**: Respectful Mustache |
-| 09:11 | **m1so_02**: Chocolate Dutch Guinea Pig, Happy Duckling | **KufoXD**: Latte Kitsune |
-| 09:11 | **mor_2346**: Unicorn Horn | **unixplode**: Yule Log Dog (MFR) |
-| 09:11 | **shevqn**: Fairy Bat Dragon (FR) | **Deadpool9016555555**: Arctic Fox, Frostbite Bear, Strawberry Hatchlings |
+| 09:26 | **Shynisocool**: Fly-A-Pet Potion | **BlockGiga305**: Stray Cat Dragon ×18 |
+| 09:26 | **Hahahshejdj**: Shetland Pony Light Brown (N), Diamond Amazon (R), Silverback Gorilla, Christmas Pudding Pup, Super Saru (N), Fly-A-Pet Potion, Villain Gibbon (N), Ride-A-Pet Potion ×3 | **aumanpu**: Jekyll Hydra (FR) |
+| 09:26 | **nunnulee_012310**: Cow (FR) | **tiarathequeen2611**: Strawberry Hatchlings (NFR) |
+| 09:26 | **rodnino123**: Copycat, Rainbow Trout (MR), Little Lamb (NR), Hydra (NR) | **mushromsubstrate**: Strawberry Hatchlings |
+| 09:26 | **DioBrando_pidr**: Arctic Fox (R) | **mowgilimain**: Ride-A-Pet Potion ×10 |
+| 09:26 | **defn0t_aris**: Fresh Seafoam Mega Neon Paint | **sjskbdbsnsks**: Reindeer Dragon ×8 |
+| 09:26 | **xxzsushiwalruszxx**: Caelum Cervi (R), Chocolate Dutch Guinea Pig ×2 | **TAYA_CYXAPUK**: Strawberry Hatchlings |
+| 09:26 | **KiaXias**: Cupid Dragon (N) | **vinagretteissweetest**: Crocodile (R), Shark Puppy, Strawberry Hatchlings, Happy Duckling (N), Snowball Pug (N) |
+| 09:26 | **Martinotschka**: Glacier Moth, Chocolate Dutch Guinea Pig (FR), Caterpillar, Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Pet Handler Pro Certificate | **Littlelizzie2012**: 2022 Birthday Party Hat |
+| 09:26 | **lovrs_woniee**: Pet Handler Pro Certificate ×2 | **PARAZITKA14888**: Brown Bear |
+| 09:26 | **0Shorks0**: White Choccybunny, Snowy Bear ×2, Pom Pom Lemming, Teddy Bear Friend, Clockwork Mouse, Gingerbread Friend, Ehecatl, Snowy Walrus ×3, Ezo Flying Squirrel, Purrowl, Snowshoe Hare, Electric Hornet | **dxmpleseonho**: Snow Owl |
+| 09:26 | **rivekssa**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **karas_mihail**: Hot Doggo |
+| 09:26 | **yeetimaheadout7**: Red Squirrel (FR) | **Mariyansofi**: Ride-A-Pet Potion |
+| 09:26 | **yelllley8**: Samoyed ×8, Orange Betta Fish (NR), Snowy Bear | **Mariyansofi**: Ride-A-Pet Potion |
+| 09:26 | **katxyria**: African Wild Dog (FR), Pet Handler Pro Certificate | **wolf20302035**: Diamond Butterfly (NFR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
