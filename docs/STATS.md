@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 12:31 UTC by the scrape workflow._
+_Updated 2026-12-22 12:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 12:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 75,631 | 2026-12-22T12:30 |
-| elve | 42 | 85,195 | 2026-12-22T12:31 |
+| amvgg | 42 | 75,988 | 2026-12-22T12:41 |
+| elve | 42 | 85,856 | 2026-12-22T12:40 |
 
-## AMVGG completed trades: 205,178 total
+## AMVGG completed trades: 205,186 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 2,218 |
+| 2026-12-22 | 2,226 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,6 +39,14 @@ _Updated 2026-12-22 12:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:41 | **a07lwl**: Pupcicle (R), Pupcicle | **Adore_Pandaz**: Ride-A-Pet Potion |
+| 12:41 | **x3DTON_5**: Reindeer Dragon ×11 | **MapleLull**: Ride-A-Pet Potion |
+| 12:41 | **15oooppp**: Tealwood Monster (N), Skelicorn (N), Little Lamb | **kokako113377**: Ride-A-Pet Potion |
+| 12:41 | **Nathaliexzxd800**: Strawberry Hatchlings | **m_uf1n**: Happy Duckling (M) |
+| 12:41 | **Il0vedishs0ap270**: Retired Egg ×3 | **Hail_kxopter**: Lionfish |
+| 12:41 | **Slim3_Inf3rno583**: Hot Doggo (MFR), Ride-A-Pet Potion | **Phoenixfire_plaz**: Goose (MFR), Panda (MFR), Puffer Fish (MFR) |
+| 12:41 | **Twishhex291**: Fly-A-Pet Potion, Shrew (R), Happy Duckling (N), Ride-A-Pet Potion ×2, Hamster (R) | **AsianIceCold**: Vampire Dragon (FR), Golden Tortoise Beetle (N), Wolf (N), Jeff's Nametag |
+| 12:41 | **Traderieeeeeeeee1**: Haetae, Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **ammadOwO2**: Cabbit (NFR) |
 | 12:30 | **2illiberal**: Water Rabbit | **Gumy_Myka**: Ride-A-Pet Potion |
 | 12:30 | **Itsdouh**: Mule | **purpleshimmerstars**: Ride-A-Pet Potion |
 | 12:30 | **02_Hxl**: Arctic Fox | **COOK_hani**: Fly-A-Pet Potion ×5 |
@@ -46,14 +54,6 @@ _Updated 2026-12-22 12:31 UTC by the scrape workflow._
 | 12:30 | **avasummerXt**: Strawberry Shortcake Bat Dragon (FR), Jellyfish | **bodnarec**: Candicorn (R), Kangaroo (R), Shark Puppy (FR), Sheeeeep (R) |
 | 12:30 | **cutie_friends4**: Snowy Walrus, Admin Abuse Egg | **bl0odyr0ar**: Maine Coon |
 | 12:30 | **agyhxttrxp3**: Velocirooster ×7 | **najla777777**: Munchkin Cat |
-| 12:30 | **Angel_cute1339**: Gemstone Egg | **la1laXx24**: Unfortunate Eyelashes, Triple Stroller |
-| 12:30 | **FlickCod32015**: Reindeer Dragon ×13 | **sanaxqii**: Chocolate Dutch Guinea Pig |
-| 12:30 | **buzzbee86**: Fly-A-Pet Potion, Dragonfly (FR) | **Bamboleylo2026**: Squid (R), Cattuccino (N), Sushi Penguin |
-| 12:30 | **biyafleurxadm**: Crystal Egg ×18 | **liln0ri**: Ride-A-Pet Potion |
-| 12:30 | **RBstela**: Munchkin Cat (R), Ride-A-Pet Potion | **Ulmus_Alm**: Strawberry Tortle |
-| 12:30 | **AzamatR11**: Candyfloss Chick (R), Cracked Egg | **Harukill0**: Pig (R), Arctic Fox (R) |
-| 12:30 | **heaartipods**: Goose (MFR), Unicorn Horn, Elf Hat | **TheRataYTQueso2**: Peppermint Penguin (MFR) |
-| 12:30 | **jux_iess1**: Goose (FR) ×2, Hare (R), Flaming Fox (R), Spring Bunny Hood, Ride-A-Pet Potion | **gothicklover**: Cryptid (FR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
