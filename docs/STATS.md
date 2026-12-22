@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 04:16 UTC by the scrape workflow._
+_Updated 2026-12-22 04:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 04:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 59,479 | 2026-12-22T04:15 |
-| elve | 42 | 67,710 | 2026-12-22T04:16 |
+| amvgg | 42 | 59,788 | 2026-12-22T04:26 |
+| elve | 42 | 68,125 | 2026-12-22T04:25 |
 
-## AMVGG completed trades: 203,832 total
+## AMVGG completed trades: 203,859 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 872 |
+| 2026-12-22 | 899 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 04:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:15 | **killerman_xd1**: Snowy Cookie ×9 | **Xiarra_lovieesss**: Ride-A-Pet Potion |
-| 04:15 | **bcow12345**: Snowy Cookie | **Xiarra_lovieesss**: Chihuahua ×2 |
-| 04:15 | **vryxsian**: Purrowl (N) ×2 | **shellekuu**: Unicorn |
-| 04:15 | **lemur_live**: Ride-A-Pet Potion ×13 | **baconboy0911**: Strawberry Tortle |
-| 04:15 | **chiiizit**: Mule (MFR) | **mitski_lover03**: Rain Cloud Hat, Toaster Hat |
-| 04:15 | **ceasarin0**: Fallow Deer (NFR) | **q7ulv**: Arctic Fox (NFR) |
-| 04:15 | **tokiplayz_omila**: Octopus (NFR), Husky (NFR), French Bulldog (N) | **AbbyIzCoOl1**: Albino Monkey (FR) |
-| 04:15 | **Ash_katss**: Peppermint Penguin (FR), Ring-Tailed Lemur (FR) | **1lydanielcaesar**: Cabbit (FR) |
-| 04:15 | **Liu_1278**: Teddy Bear Friend (M), Snowy Bear ×4 | **IRANIHKAK**: Rainbow Stroller |
-| 04:15 | **robloxminecraft2552**: Purrowl, Retired Egg ×3 | **xXFoxDragiXx**: Cattuccino |
-| 04:15 | **erorr1277**: Cabbit (NFR), Sugar Glider (NFR), Mini Pig (FR), Goose (FR), Goose (R), Sugar Glider (R), Sugar Glider, Cabbit, Candicorn (FR) | **kecoze**: Frost Dragon (NFR) |
-| 04:15 | **Nastya198632**: Pet Handler Pro Certificate | **00_cxy**: Reindeer Dragon ×18 |
-| 04:15 | **kxil_008**: Turtle (FR) | **Nastya198632**: Pet Handler Pro Certificate ×12 |
-| 04:15 | **MakaylaReed07**: Reindeer Dragon ×18 | **Nastya198632**: Pet Handler Pro Certificate |
-| 04:15 | **GhostFusion70965**: Fly-A-Pet Potion ×2 | **ineedmochixc**: Unicorn (N) |
+| 04:26 | **THEKATARAWATER**: Alpaca, Dalmatian (FR) | **SPYALDRIN**: Cryptid (FR) |
+| 04:26 | **CalixsAltgaming**: Siamese Cat (N), Unicorn Horn, Latte Kitsune (NFR), Toasty Red Panda (MFR), Spring Bunny Hood, Butter Knife | **animaewebgirl4friend**: Cryptid (FR) |
+| 04:26 | **q0qwux1**: Arctic Reindeer (M) | **JasperCJ161**: Dalmatian (FR) ×2, Jekyll Hydra (FR), Arctic Reindeer (FR), Albino Monkey (FR), Jousting Horse (MFR), Guardian Lion (MFR), Werewolf ×2, Diamond Ladybug (NFR), Ninja Monkey (M), Red Sand Dollar (MR), Dodo (NR) |
+| 04:26 | **Gear_five3DY2**: Ezo Flying Squirrel ×18 | **1SunHee1**: Lebkuchilla |
+| 04:26 | **PrincessA1496**: Ride-A-Pet Potion | **shadow_grey1234**: Spring Bunny Feet |
+| 04:26 | **therealburgerking0**: Bat Dragon (FR), Arctic Reindeer (FR) | **GL0Rl0**: Giraffe (FR), Owl (FR), Parrot (FR), Evil Unicorn (FR) |
+| 04:26 | **sinalizadores**: Kangaroo (FR), Border Collie (FR), Spring Bunny Hood | **Paipapaprapaa**: Chocolate Chip Bat Dragon (FR) |
+| 04:26 | **benju_16**: Mini Pig (R), Peppermint Penguin, Candicorn (R), Pet Handler Pro Certificate, Ride-A-Pet Potion | **Sprinxgle1**: Evil Unicorn (FR) |
+| 04:26 | **Wspmacyy**: Cryptid (MFR) | **MEOWMEOWMEEOWMEOOW**: Bat Dragon (FR) |
+| 04:26 | **ophyns**: Aestus, Toasty Red Panda | **VId3d0tw0**: Fly-A-Pet Potion |
+| 04:26 | **ophyns**: Lion (R), Crocodile (R), Gilded Snake (MR), King Bee (MFR), Phoenix (NFR), Volcanic Rhino (NR), Ghostly Cat (MR), Basilisk (MR), Monkey (MFR), Cactus Friend (NR), Dire Wolf (MFR), Chimera (NFR), Chocolate Chow-Chow (NR), Ibex (MR), Bloodhound (MR), Kaijunior (MFR), Snowman (MR), Aestus | **poortorichday32**: Evil Unicorn (FR) |
+| 04:26 | **ophyns**: Lion (R), Crocodile (R), Gilded Snake (MR), King Bee (MFR), Pig (R), Phoenix (NFR), Volcanic Rhino (NR), Ghostly Cat (MR), Basilisk (MR), Monkey (MFR), Kaijunior (MFR), Ibex (MR), Bloodhound (MR), Chimera (NFR), Chocolate Chow-Chow (NR), Snowman (MR) | **poortorichday32**: Evil Unicorn (FR) |
+| 04:26 | **alrsienna**: Velocirooster, Skelicorn ×4 | **RGAKL10**: Fly-A-Pet Potion |
+| 04:26 | **Omar2002548**: Fairy Bat Dragon (FR) | **9_Aulx**: Jekyll Hydra (FR) |
+| 04:26 | **rivekssa**: Rose Dragon (FR) | **Xxxxashhhh**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
