@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 02:41 UTC by the scrape workflow._
+_Updated 2026-12-22 02:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 02:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 56,313 | 2026-12-22T02:41 |
-| elve | 42 | 64,215 | 2026-12-22T02:40 |
+| amvgg | 42 | 56,488 | 2026-12-22T02:45 |
+| elve | 42 | 64,237 | 2026-12-22T02:45 |
 
-## AMVGG completed trades: 203,549 total
+## AMVGG completed trades: 203,554 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 589 |
+| 2026-12-22 | 594 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,6 +39,11 @@ _Updated 2026-12-22 02:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:45 | **schrovaa**: Frost Fury (F), Pupcake (NR), Haetyphoon, Ghost Bunny | **LalayS2z**: Werewolf (R) |
+| 02:45 | **Joshstar2829**: Owl (MFR) | **atracttion**: Mechapup (MFR), Candicorn (MFR), Bald Eagle (MFR), Munchkin Cat (MFR), Diamond Hummingbird (MFR), Happy Clam (MR), Owlbear (MFR), Dancing Dragon (MFR), Moose Calf (MFR), Alley Cat (MFR), Albino Gorilla (MFR), Glormy Hound (MFR), Ring-Tailed Lemur (MFR), Nessie (MFR), Flaming Fox (MFR) ×2, Crow (FR), Evil Unicorn (FR) |
+| 02:45 | **dasharrrka**: Cupid Dragon (NFR), Cow (FR), Meerkat | **Koshka_Alinka8**: Peppermint Penguin (FR) ×2, Ride-A-Pet Potion, Mummy Spider (M) |
+| 02:45 | **podoMAX**: Ride-A-Pet Potion ×2 | **roxceie**: Pet Handler Pro Certificate |
+| 02:45 | **Grin900**: Glyptodon (MR), Glyptodon (M), Clover Cow (M), Pancake Stack, Bready Necklace, Red Fox (MR), Love Bird (N) ×2 | **joS2MASTER**: Toy Monkey (MFR) |
 | 02:41 | **Backup_accout146**: Chef Gorilla (MFR) | **Chuchubook19**: Dango Penguins (MFR) |
 | 02:41 | **xXDestroyerCatXx**: Parrot (MFR), Owl (FR), Turtle (FR), Cow (FR), Unicorn Horn | **xNEWPERSPECTIVEx**: Shadow Dragon (NFR) |
 | 02:41 | **Crazez5**: Apple Owl (MFR), Dragonfruit Fox ×8 | **unicornsparkle20097**: Harp Seal (MFR) |
@@ -49,11 +54,6 @@ _Updated 2026-12-22 02:41 UTC by the scrape workflow._
 | 02:41 | **lovestrqck**: Vampire Dragon (NFR), Tree Kangaroo (NR) | **Diwk_isgood**: Peppermint Penguin (FR) |
 | 02:41 | **Nik6329c**: Fly-A-Pet Potion | **jessie_6454**: Snowy Fox ×5 |
 | 02:41 | **jessie_6454**: Snowy Fox ×2 | **stdseg32**: Ride-A-Pet Potion |
-| 02:41 | **abigailrubytail_2**: Fly-A-Pet Potion, Black Chow-Chow | **jessie_6454**: Snowy Fox ×4 |
-| 02:41 | **Axelltooonpro12**: Zombie Wolf (MFR) | **xmarlarx**: S'mores Raccoon (MFR), Red Dutch Guinea Pig, Fly-A-Pet Potion |
-| 02:41 | **x7m4z**: Frostbite Bear, Pomeranian (N), Amber Butterfly (N) | **earlylifecris7s**: Arctic Fox |
-| 02:41 | **Crystallclllear**: Spring Bunny Nose | **earlylifecris7s**: Snowy Fox ×4 |
-| 02:41 | **Chikity19**: Harp Seal (MFR) | **Chuchubook19**: Chef Gorilla (MFR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
