@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 10:26 UTC by the scrape workflow._
+_Updated 2026-12-22 10:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 10:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 71,430 | 2026-12-22T10:26 |
-| elve | 42 | 80,690 | 2026-12-22T10:25 |
+| amvgg | 42 | 71,587 | 2026-12-22T10:30 |
+| elve | 42 | 80,742 | 2026-12-22T10:31 |
 
-## AMVGG completed trades: 204,752 total
+## AMVGG completed trades: 204,757 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 1,792 |
+| 2026-12-22 | 1,797 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,6 +39,11 @@ _Updated 2026-12-22 10:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:30 | **uliana2012but**: Cabbit (NFR), Goose ×2, Cake Friend (MFR) | **adoorqe**: Owl (FR) |
+| 10:30 | **sillybillylilly32345**: Ezo Flying Squirrel (M), Chihuahua (M), Strawberry Hatchlings (N), Santa Hat, Elf Hat | **xxnatlx**: Mini Pig (R) |
+| 10:30 | **RobloxIsLif3z**: Bunny Swirl | **11kiradog**: Ride-A-Pet Potion |
+| 10:30 | **Marines_Natalia**: Fly-A-Pet Potion | **MrIcedKofi**: Unicorn ×2 |
+| 10:30 | **Naja_0055**: Border Collie (R), Ride-A-Pet Potion, Alicorn (N) | **polya3825**: Border Collie (FR) |
 | 10:26 | **elves_2010**: Arctic Reindeer (FR), Cow (FR), Cow | **pillyboiintown**: Evil Unicorn (FR), Flamingo (FR) |
 | 10:21 | **catgirlhaha19**: Great Pyrenees (MFR) | **Linka2812**: Fly-A-Pet Potion ×7 |
 | 10:21 | **SantaniyxRBLX**: Retired Egg ×18 | **khalisa5B**: Shiver Wolf |
@@ -49,11 +54,6 @@ _Updated 2026-12-22 10:26 UTC by the scrape workflow._
 | 10:21 | **AmyBeestar**: Ride-A-Pet Potion, Crystal Egg ×2 | **DontCallMe2nd**: Glyptodon (N) |
 | 10:21 | **lolax1234_xx**: 2022 Birthday Party Hat, 2022 Birthday Party Horn | **deathp1ts**: Strawberry Hatchlings (NFR) |
 | 10:21 | **mali1ies**: Super Jetpack | **Arcticreindeertodp**: Flamingo (R) |
-| 10:21 | **Triftxyy**: Cracked Egg ×18 | **Froggy_top229**: Dragonfly |
-| 10:21 | **abby_43219**: Pig (F), Chef Hat | **iiFr0gs33**: Latte Kitsune (NFR) |
-| 10:21 | **LlLITHH_00**: Ezo Flying Squirrel ×18 | **indigogymnast12**: Fossil Egg |
-| 10:21 | **clalouetciedh**: Dragonfly ×18 | **GabbrietteBechteI**: Ride-A-Pet Potion |
-| 10:21 | **inputw**: Pet Handler Pro Certificate ×2 | **SuperIndo_123**: Snow Leopard (M) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
