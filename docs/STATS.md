@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 15:46 UTC by the scrape workflow._
+_Updated 2026-12-22 15:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 15:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 82,137 | 2026-12-22T15:45 |
-| elve | 42 | 93,276 | 2026-12-22T15:45 |
+| amvgg | 42 | 82,504 | 2026-12-22T15:55 |
+| elve | 42 | 93,795 | 2026-12-22T15:55 |
 
-## AMVGG completed trades: 205,995 total
+## AMVGG completed trades: 206,011 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 3,035 |
+| 2026-12-22 | 3,051 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 15:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:41 | **cya_adoptmechallange**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **Hafvhjji33**: Sakura Spirit (FR) |
-| 15:41 | **SyndromGG**: Lamb (R) | **Chocolatedonut8754**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 15:41 | **YakubisoSon**: Turtle (FR) | **silvergrillx**: Dango Penguins (MFR) |
-| 15:41 | **dasharrrka**: Ram (MFR) | **YakubisoSon**: Turtle (FR) |
-| 15:41 | **petrushosz_132**: Winter Doe ×2, Eggnog Hare, Halloween White Mummy Cat, Ibis, Lunar Tiger, Moonpine, Nutcracker Squirrel, Dracula Parrot | **Irislikesyoufr**: Ride-A-Pet Potion |
-| 15:41 | **defaultplayer12450**: Alpaca (NR) ×2, Alpaca (NFR), Ghost Bunny (MFR), Yeti (NR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **DeMoV77**: Alpaca (MFR) |
-| 15:41 | **polya3825**: Flamingo (R), Fly-A-Pet Potion | **hillpis88**: Pig (R) ×2 |
-| 15:41 | **petrushosz_132**: Koala, Ladybug, Lunar Ox, Gumball Caterpillar, Lunar White Tiger, Momma Moose ×2, Lunar Gold Tiger | **Irislikesyoufr**: Ride-A-Pet Potion |
-| 15:41 | **Snowy_Icewind**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **poliuul**: Caelum Cervi |
-| 15:41 | **LionBlast1597**: Cake Friend (MR) | **dprd22**: Shark Puppy |
-| 15:41 | **gxll_yyx**: Vampire Dragon (FR), Goldhorn, Gumball Caterpillar (M) | **7ckyy**: Strawberry Hatchlings |
-| 15:41 | **Cutepatate088**: Spring Bunny Hood, Fly-A-Pet Potion ×2 | **kisauuw**: Strawberry Hatchlings |
-| 15:41 | **Fangx_moon**: Mochi Meow, Three Blind Mice, Toxic Kaijunior, Weevil, Winter Fawn, Zeopod, Garden Snake, Cat (N), Pomeranian ×3, Blue Jay, Mistletroll, Snowy Mammoth, Orca, Stitches, Ratatoskr, Tree Sasquatch | **JJ_2coo1**: Ride-A-Pet Potion |
-| 15:41 | **petrushosz_132**: Scarlet Butterfly, St Bernard ×2, Stray Cat Dragon, Skelicorn | **Murka_2454**: Ride-A-Pet Potion |
-| 15:41 | **Bambooeater128**: Diamond Dragon | **zlata_220080**: Reindeer Dragon ×2 |
+| 15:51 | **sugar_lover61**: Alpaca, Goose, Shark Puppy, Cupid Dragon (F) | **fox_100l**: Evil Unicorn (FR) |
+| 15:51 | **NomZixxx**: Llama (R), Ballet Swan, Shrew, Fly-A-Pet Potion ×4 | **csg8r**: Bush Elephant (R) |
+| 15:51 | **Klaysi_flayra**: Moon Rabbit, Winter Fawn (N), Australian Kelpie, Fire Stallion | **urfav_athh**: Ride-A-Pet Potion |
+| 15:51 | **Shzxvr**: Ride-A-Pet Potion ×3 | **dprd22**: Red Dutch Guinea Pig |
+| 15:51 | **ilobbitsyyay**: Matcha Cat (N), White Chef Hat | **UltraCircuit506**: Vanilla Penguin (M) |
+| 15:51 | **zxl0106**: Ride-A-Pet Potion | **Shqwty_1maan**: Ranger Beaver ×2 |
+| 15:51 | **aaaaaaaaaaaa7245**: Raccoon | **rayiki99**: Chihuahua |
+| 15:51 | **MecFoxCZ**: Pro Ghost Blaster, Sheepdog Ducky (N) | **Ggyyuhhhj**: Dog (N), Pink Dog (N), Chocolate Labrador (N) ×3, Fennec Fox (N) |
+| 15:51 | **I10q_VeC**: Chihuahua (N) | **Bunny_189659**: Ride-A-Pet Potion |
+| 15:51 | **Habin_two**: Arctic Fox (FR) | **katiicornn**: Jester Dragon (FR), Frost Fury (FR) |
+| 15:51 | **PanyFrom_amvg2**: Alpaca (MFR), Jester Dragon (FR), Copycat | **sunxshine147**: Sugar Glider (MFR), Goose (FR), Sugar Glider |
+| 15:51 | **C0ZYLIVV**: Hot Doggo (MFR), White Amazon (MFR) | **lolapanini21**: Parrot (NFR), Rain Cloud Hat ×2, Pretty Pony (NR), Majestic Pony (NR) |
+| 15:51 | **sincebravery**: Alpaca (R) | **TYTKOT01**: Flamingo (R), Great Pyrenees (MFR), Meerkat, Field Mouse |
+| 15:51 | **ssyymm006**: Happy Clam (NFR), Papa Moose (R), Narwhal (MFR), Seahorse (MFR), Zombie Chick (MFR), Red Fox (MR), Flying Fish (MFR) | **WaguriMywaifu1**: Cabbit (R) |
+| 15:51 | **happyfluffy510**: Pumpkin Friend (MR), Ride-A-Pet Potion | **sabedvhrtt**: Tiny Wings |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
