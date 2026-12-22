@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 18:31 UTC by the scrape workflow._
+_Updated 2026-12-22 18:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 18:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 87,876 | 2026-12-22T18:31 |
-| elve | 42 | 99,781 | 2026-12-22T18:31 |
+| amvgg | 42 | 88,229 | 2026-12-22T18:41 |
+| elve | 42 | 100,295 | 2026-12-22T18:40 |
 
-## AMVGG completed trades: 206,765 total
+## AMVGG completed trades: 206,841 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 3,805 |
+| 2026-12-22 | 3,881 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 18:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:31 | **Lovey_altacc9**: Balloon Unicorn (FR), Cabbit (MFR), Candyfloss Chick (NFR), Strawberry Hatchlings (MFR), Tiny Wings | **angelicxloves123**: Giraffe (NFR) |
-| 18:31 | **0Neizvestnost0**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion, Unicorn (NFR), Unicorn (NR) | **MEGABABLGAM**: Candicorn (FR) |
-| 18:31 | **bibiifate**: Kangaroo (NFR), Flamingo (F), Red Dutch Guinea Pig | **Cute_CocoMouse**: Fairy Bat Dragon (NFR) |
-| 18:31 | **Vicky_200804**: Wooly Rhino (MFR) | **Ameera_109**: Leopard Shark (MFR) |
-| 18:31 | **InkaGurl**: Hamster | **meldoann**: Ermine |
-| 18:31 | **PleaseNoDroppingPets**: Mini Pig (FR) | **ariaeaea**: Turtle (NFR), Ride-A-Pet Potion |
-| 18:31 | **TrapitaAlexa**: Yeti (MR) | **Baileiheyy66**: Strawberry Hatchlings ×2 |
-| 18:31 | **iamnotvanzzz**: Fly-A-Pet Potion | **RavkaonYT**: Unicorn (FR) |
-| 18:31 | **Iluvcatstheyarekool**: Jester Dragon, Alley Cat, Spring Bunny Nose, Mule, Dire Wolf (MR), Clover Cow (M), Ride-A-Pet Potion | **Evelina22super**: Candicorn (FR) |
-| 18:31 | **TradewithSR**: Gemstone Egg ×2 | **On_cloud91**: Ride-A-Pet Potion |
-| 18:31 | **pinkprincess2469**: Teddy Bear Friend (M), Clockwork Mouse (M), Pom Pom Lemming (M), Quokka (FR), Gecko, Flower Power Duckling, Peach Owl, Ezo Flying Squirrel (M), Snowshoe Hare (M) | **FEDEWOPER**: Strawberry Hatchlings |
-| 18:31 | **prettypink123a**: Fly-A-Pet Potion | **msvqmpire**: Ride-A-Pet Potion ×2 |
-| 18:31 | **AD0RBSMARI**: Peppermint Penguin (FR), Hot Doggo (R) | **msvqmpire**: Rainbow Maker |
-| 18:31 | **Annshdchh**: Cabbit (R), Ride-A-Pet Potion ×3 | **AL1C3W0RLDD**: Cake Friend (MFR), Black Springer Spaniel (MFR), Water Rabbit (MR) |
-| 18:31 | **Str3amN0va2024**: Lebkuchilla (M) | **keitaolivija**: Candicorn, Fly-A-Pet Potion ×4 |
+| 18:41 | **atracttion**: Hedgehog (MFR), Frost Dragon (MFR), Owl, Siamese Cat (NFR), Alpaca (FR), 2022 Birthday Party Hat, Fly-A-Pet Potion | **astriiastvr**: Giraffe (MFR) |
+| 18:41 | **iaMatthieu1**: Munchkin Cat | **jellyfish1248396**: Spring Bunny Hood, Rose Dragon (R), Alley Cat (R) |
+| 18:41 | **u548d**: Parrot (MFR), Goat (MFR), Arctic Reindeer (FR), Great Pyrenees (MFR), Blue Ringed Octopus (MFR) | **hvesser11**: Crow (MFR) |
+| 18:41 | **mersito1234**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3 | **sprxngbonnie**: Toaster Hat |
+| 18:41 | **Luna_Loud096**: Cabbit (MFR), Sugar Glider (MFR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **astriiastvr**: Hedgehog (MFR) |
+| 18:41 | **BurakK192**: Strawberry Shortcake Bat Dragon (NFR), Arctic Fox (MFR), Chocolate Chip Bat Dragon (FR) ×4, Peppermint Penguin (R), Unicorn Horn, Fly-A-Pet Potion, Ride-A-Pet Potion | **roblox_user_6159804848**: Giraffe (FR) |
+| 18:41 | **omarcusii**: Albino Monkey (NFR), Sheeeeep (NFR), Pancake Stack, Ride-A-Pet Potion ×5, Mighty Haetyphoon Animated Sticker | **kit_kat5242**: Hedgehog (FR) |
+| 18:41 | **Ajla_king123**: Cake Friend (MFR), Diamond Ladybug (NFR) | **abhfsgk**: Strawberry Tortle (R) |
+| 18:41 | **ly_nxxlk**: Lion Cub | **XxLil_FoxygirlxX**: Giant Anteater |
+| 18:41 | **q_xqwer**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **577_pikmi**: Strawberry Hatchlings (R) |
+| 18:41 | **On_cloud91**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×17 |
+| 18:41 | **4LVSR**: Flamingo (R) | **XSad_CharaX**: Kangaroo (FR) |
+| 18:41 | **IMAO_Kiy23ALT**: Dragonfruit Fox (MR), Flaming Fox (MFR), Harp Seal (MR) | **lxIEllaBellaIxl**: Kangaroo (MFR), Spring Bunny Hood |
+| 18:41 | **userfin3**: Matcha Cat (MFR) | **paradiseismillie**: Puffer Fish (MFR), Panda (MFR), Dango Penguins (MFR), Ranger Beaver (MFR), Cuddly Candle (MFR) |
+| 18:41 | **lavamanos88**: Fairy Bat Dragon (MFR) | **crazy_catlover16**: Honey Badger (NFR), Siamese Cat (R), Tri-horned Treehopper (NFR), Siamese Cat, Copycat (NFR), Ring-Tailed Lemur (NR), Flamingo (R), Jester Dragon (NR), Tilcayo, Amami Rabbit (M) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
