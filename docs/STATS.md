@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 14:46 UTC by the scrape workflow._
+_Updated 2026-12-22 14:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 14:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 80,094 | 2026-12-22T14:46 |
-| elve | 42 | 90,699 | 2026-12-22T14:46 |
+| amvgg | 42 | 80,455 | 2026-12-22T14:56 |
+| elve | 42 | 91,305 | 2026-12-22T14:55 |
 
-## AMVGG completed trades: 205,723 total
+## AMVGG completed trades: 205,775 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 2,763 |
+| 2026-12-22 | 2,815 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 14:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:46 | **Lost_ZaNe1**: Crocodile (R) | **jess21059**: Strawberry Hatchlings ×2 |
-| 14:46 | **reimusbasemint**: Fly-A-Pet Potion, Gemstone Egg | **SyndromGG**: Oakee Wizard (M) |
-| 14:46 | **u66e**: Toaster Hat | **kiraaqqw**: Spring Bunny Hood, Spring Bunny Nose, Pet Handler Pro Certificate |
-| 14:46 | **uziizvt**: Halloween White Ghost Dragon (R) | **snehathebest22**: Ride-A-Pet Potion ×3 |
-| 14:46 | **SyndromGG**: Hippogriff (R), Storm Condor (M) | **Za_Zizi**: Fly-A-Pet Potion |
-| 14:46 | **Fan_Bogatyrat**: Munchkin Cat (R), Burger Bear, Puffer Fish | **cookietimethe2**: Border Collie |
-| 14:46 | **Yumberrymochi**: Balloon Unicorn (FR), Goose (NR), Cryptid (R), Turtle (R), Munchkin Cat (R) | **M_hllya**: Blazing Lion (NFR) |
-| 14:46 | **pyanklo**: Sheeeeep (R), Latte Kitsune, Candy Hare (FR) | **gwgzzll**: Strawberry Hatchlings |
-| 14:46 | **kaibodydump**: Evil Unicorn (FR), Shadow Dragon (FR), Goose (NR), Goose | **benju_16**: Bat Dragon (FR) |
-| 14:46 | **1264Foxs**: Bat Dragon (FR) | **RUSIN_BAJS**: Cryptid (MFR), French Bulldog (M) |
-| 14:46 | **Hail_kxopter**: Temple Friend, Dragon, Ancient Dragon, Dragonfly, Purrowl, Huntsman Robin, Retired Egg ×5, Skelebat, Deinonychus | **Kxxxkx782**: Unicorn |
-| 14:46 | **KARIN_ZO5**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×5 | **llkkiop12345**: Kangaroo (FR) |
-| 14:46 | **Yeycihuy16**: Crystal Egg ×3 | **Xiarra_lovieesss**: Gemstone Egg |
-| 14:46 | **RobloxIsLif3z**: Capybara, Capricorn | **dian_diW**: Fly-A-Pet Potion |
-| 14:46 | **adoorqe**: Goose ×2, Bunny Swirl (M), Bat (MFR), Spring Bunny Hood | **wanda_vision680**: Cryptid (FR) |
+| 14:56 | **VikaK123456A**: Diamond Butterfly (R), Cerberus (R) | **goofy_bro20**: Unicorn Horn, Cake Friend (MFR) |
+| 14:56 | **uziizvt**: Cryptid (NFR), Cryptid, Cow (NFR) ×2, Fairy Bat Dragon (NFR), Hedgehog (FR), Jekyll Hydra (R), Silverback Gorilla, Undead Jousting Horse (R), Mini Schnauzer (M), Dalmatian (R), Arctic Reindeer (FR), Turtle, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **akzoad**: Bat Dragon (FR) |
+| 14:56 | **Joelzoz**: Pet Handler Pro Certificate | **Shr0binson**: Reindeer Dragon ×18 |
+| 14:56 | **odinthorra1**: Mrs. Whiskerpips (M) | **LaSaraaa_2011**: Lebkuchilla ×2 |
+| 14:56 | **cher_namagandaa**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Chocolate Dutch Guinea Pig | **WIINDY_311**: Pink Cat (FR) |
+| 14:56 | **Esdeyne_3719**: Angus Calf (M), Pangolin (M) ×3, Black-Footed Ferret (M), Grinmoire (M), Crocodile (FR), Ride-A-Pet Potion, Dire Wolf (M) | **Baby87902**: Dodo (MFR) |
+| 14:56 | **loxxaoon**: Mini Pig, Goose (FR), Ride-A-Pet Potion ×5, Ice Cream Cone Hat | **adm_trading6741**: Goose (NFR) |
+| 14:56 | **Zak_0250**: Ginger Cat (N), Chihuahua, Lamb (R) | **clawzwhy**: Fly-A-Pet Potion |
+| 14:56 | **Shr0binson**: Reindeer Dragon ×14 | **saf3chok**: Ride-A-Pet Potion |
+| 14:56 | **GLASS80_0**: Polar Bear (R), Latte Kitsune (R), Cattuccino (N), Pom Pom Lemming (N), Muskrat (N) | **lanabananaa21**: Lion Cub (R) |
+| 14:56 | **Robloxiant3x7a4m9v**: Pink Betta Fish (M), Vanilla Penguin (NR) | **kaylieee_7**: Flower Power Duckling (MFR) |
+| 14:56 | **lanabananaa21**: Cerberus (FR), Alley Cat | **wa0yss**: Magic House Door, Lemonade Stand, Hotdog Stand, Money Rattle, Glider, Trike Stroller, Triple Stroller, Popsicle Stroller, Elf Hat, Ox Box |
+| 14:56 | **lol_662720**: Ice Cream Cone Hat, Pet Handler Pro Certificate ×2, Pink Heart Glasses, Pink Cat Ear Headphones | **xchric_x**: Hare (N) |
+| 14:56 | **stasplay9074**: Happy Duckling (N), Jester Dragon (N), Snowy Cookie, Sloth (F) | **SanAndres404**: Candicorn (FR) |
+| 14:56 | **SanAndres404**: Cabbit (F) | **ecodiagnosruuu**: Candicorn, Matcha Cat (N), Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
