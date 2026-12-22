@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-21 23:55 UTC by the scrape workflow._
+_Updated 2026-12-22 00:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,13 +13,14 @@ _Updated 2026-12-21 23:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 41 | 102,608 | 2026-12-21T23:55 |
-| elve | 41 | 115,936 | 2026-12-21T23:55 |
+| amvgg | 42 | 50,282 | 2026-12-22T00:01 |
+| elve | 42 | 57,709 | 2026-12-22T00:01 |
 
-## AMVGG completed trades: 202,960 total
+## AMVGG completed trades: 202,993 total
 
 | Day (UTC) | Trades |
 |---|---|
+| 2026-12-22 | 33 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -33,27 +34,26 @@ _Updated 2026-12-21 23:55 UTC by the scrape workflow._
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
 | 2026-12-09 | 4,274 |
-| 2026-12-08 | 4,945 |
 
 ### Latest 15
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:50 | **dearalesii**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Bunny Swirl | **majrurjeap**: Strawberry Hatchlings |
-| 23:50 | **ShxlyyXR**: Spring Bunny Hood | **tradefoorgood3**: Sushi Penguin (N) |
-| 23:50 | **WillowQueen593**: Ride-A-Pet Potion | **Ice_BearWazx**: Ranger Beaver, Squid, Alicorn, Pink Betta Fish, Tan Chow-Chow |
-| 23:50 | **Flutterieshyy**: Alpaca (R), Crocodile (NFR), Cherry-On-Top, Peppermint Penguin, Elephant (R) | **Emi_Waff**: Crow (FR) |
-| 23:50 | **Aggr0berlin**: Green-Chested Pheasant, Grinmoire (N), Gumball Caterpillar (MR) | **fenekitfixismymain**: Cheetah |
-| 23:50 | **30x_vibingg**: Magic House Door | **pwe_eee**: Ride-A-Pet Potion |
-| 23:50 | **elproXD_7v7**: Pet Handler Pro Certificate, Ride-A-Pet Potion ×3 | **BritishGirlEIN**: Copycat |
-| 23:50 | **tannerisaprincess**: Chocolate Chip Bat Dragon (FR), Kangaroo (FR), Shark Puppy (FR), Jester Dragon, Alley Cat, 2D Kitty (NFR) | **Yupiterd**: Hedgehog (FR) |
-| 23:50 | **NotLiz_sky**: Reindeer Dragon | **Ilovedamon059**: Pupcake |
-| 23:50 | **jxst_isa13**: Kangaroo (NFR), Kangaroo (FR), Kangaroo (R), Lion (NFR), Lion (R), Turtle (FR), Elephant (NFR), Elephant, Goose, Sugar Glider (FR), Shark Puppy, Pig (R), Harp Seal (NR) | **NathanPlayz83**: Strawberry Shortcake Bat Dragon (MFR) |
-| 23:50 | **cowlol898**: Munchkin Cat (R), Flaming Fox (N), Flower Power Duckling (NR), Fly-A-Pet Potion ×6 | **Gio1devda**: Munchkin Cat (NFR) |
-| 23:50 | **jeqlousy1**: Border Collie (FR), Rose Dragon (F), Swan (R), Axolotl, Golden Hamster, Pancake Stack, 2022 Birthday 5 Badge | **Irislikesyoufr**: Unicorn Horn |
-| 23:50 | **lillyspolars**: Cow (NFR), Strawberry Shortcake Bat Dragon (FR) | **Santywut1**: Sugar Glider (NFR), Strawberry Hatchlings, Brown Bear, Copycat |
-| 23:50 | **lillyspolars**: Strawberry Hatchlings (NFR), Chihuahua | **moonnlightqqz**: Strawberry Hatchlings (NFR) |
-| 23:50 | **kokoliam17**: Reindeer Dragon | **Itstiffany2431**: Gingerbread Friend ×3 |
+| 00:01 | **sugardollzs**: Dango Penguins, Chihuahua ×4 | **so_imJoys**: Fly-A-Pet Potion |
+| 00:01 | **platafosa**: Ride-A-Pet Potion ×10 | **chris_0z**: Tilcayo |
+| 00:01 | **Kennethaxelsen**: Pink Cat Ear Headphones ×2 | **gacha_wolfie0806**: Fly-A-Pet Potion ×2 |
+| 00:01 | **nnoixz**: Ezo Flying Squirrel ×18 | **no_name12345654321**: Gingerbread Friend ×18 |
+| 00:01 | **0live2oo9**: Panda (MFR), Ride-A-Pet Potion, Ezo Flying Squirrel (M) | **itznicki_tt**: Unicorn Horn |
+| 00:01 | **itznicki_tt**: Unicorn Horn | **Mary_mxdx**: German Shepherd (MFR) |
+| 00:01 | **faeberryy**: Elf Hat, Arctic Fox (R), Polar Bear | **daanz2**: Border Collie |
+| 00:01 | **Boiledfoott**: Mochi Meow ×7 | **kevinlimak_03**: Ride-A-Pet Potion |
+| 00:01 | **Turbink**: Sea Angel (M), Ride-A-Pet Potion | **TwixxAddict**: Unicorn (NR) |
+| 00:01 | **KARIN_ZO5**: Pig (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Paipapaprapaa**: Crocodile (FR) |
+| 00:01 | **Usaiaiaaqs**: Corgi (N), Starfish (N) | **St4rBuks21**: Retired Egg ×14 |
+| 00:01 | **slothqueengame**: Lebkuchilla (N), Fly-A-Pet Potion, Skunk (N), Gemstone Egg | **la1laXx24**: Strawberry Hatchlings |
+| 00:01 | **XxrenolovexX1**: Cheetah (R) | **skullstreetz**: Lamb, Chocolate Dutch Guinea Pig |
+| 00:01 | **mushroomsaremyfav2**: Frost Dragon (FR) | **plantorcha56**: Parrot (FR), Cow (FR), Turtle (FR) ×2, Kangaroo (FR) |
+| 00:01 | **lock86light9jk**: Owl (NFR), Sea Angel (M), Pupcake (N) | **meg2270**: Peppermint Penguin (MFR), Dalmatian (FR), Hot Doggo, Cow (FR) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
