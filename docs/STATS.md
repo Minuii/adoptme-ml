@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 00:46 UTC by the scrape workflow._
+_Updated 2026-12-22 00:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 00:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 52,068 | 2026-12-22T00:45 |
-| elve | 42 | 59,365 | 2026-12-22T00:46 |
+| amvgg | 42 | 52,444 | 2026-12-22T00:55 |
+| elve | 42 | 59,828 | 2026-12-22T00:55 |
 
-## AMVGG completed trades: 203,141 total
+## AMVGG completed trades: 203,175 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 181 |
+| 2026-12-22 | 215 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 00:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:45 | **liofe1**: Rhino, Chicken Hat | **Mintsunooi**: Fly-A-Pet Potion |
-| 00:45 | **Herlyss08**: Paint Sealer | **manik_043**: Skelicorn |
-| 00:45 | **cheykk36**: Polar Bear (MFR), Bush Elephant (NFR), Cow (R), Kangaroo (R) | **Meowkittiikat**: Siamese Cat (MFR) |
-| 00:45 | **66mint_99**: Ride-A-Pet Potion | **pyetro12579**: Pom Pom Lemming ×18 |
-| 00:45 | **I_IoveScotland**: Giant Gold Scarab | **Sarahi23685**: Pain au Chat (M) |
-| 00:45 | **XxxxxMilo0Xxxxx**: Elephant (FR), Turtle (FR), Lava Wolf | **At_lucy**: Goose (FR) |
-| 00:45 | **cutesydals**: Tiny Wings | **superbutterflywingss**: Flower Power Duckling (MFR) |
-| 00:45 | **Junoixxe**: Waffle Wyrm, Persian Cat, Lionfish, Gingerbread Reindeer, Black-Footed Ferret, Little Lamb, Onza, Toucan, Red Panda, Ginger Cat | **tahliaa56**: Ride-A-Pet Potion |
-| 00:45 | **rubydiamond11122**: Arctic Fox (R), Lebkuchilla | **sweetlilk64**: Seahorse (MFR), Unicorn, Scarebear, Scarebear (R), Red Squirrel (R), Tanuki (R), Pupcicle, Ride-A-Pet Potion |
-| 00:45 | **dqxlliee**: Goose (MFR), Pelican (M), Field Mouse (MFR), Glormy Leo (MFR), Cabbit (NFR) | **mywhimsy**: Crow (MFR) |
-| 00:45 | **itssslee7**: Goose (FR), Alpaca | **koeinaway1**: Copycat (MFR) |
-| 00:45 | **SohaPoopSlays**: Peppermint Penguin (NFR) | **Niarsom4589**: Mini Pig (FR), Goose, Border Collie (FR), Ride-A-Pet Potion |
-| 00:45 | **dollee_scent**: Jekyll Hydra (FR), White Sand Dollar (R), Moose Calf | **Edwinisme4th**: Kangaroo (NFR) |
-| 00:45 | **ranch_tastegood**: Maine Coon (NR), Panda (R), Rat (NFR) | **bundledbatss**: Arctic Dusk Dragon (R) |
-| 00:45 | **sursyrzytxurzutzutz**: Propeller Hat, Cryptid (FR), Black Chow-Chow (NR) | **HaramiHUN**: Goose (NR) |
+| 00:56 | **fenekitfixismymain**: Cow (R) | **jr26337**: Munchkin Cat (R), Arctic Fox (FR), Copycat ×2, Hare, Reindeer Dragon ×2, Happy Duckling |
+| 00:56 | **buriedaliveezoie**: Glormy Hound (MFR), Frost Unicorn (R), Kitty Bat (MFR), Ostrich (MFR), Corn Doggo (N), Shrew (FR), Fly-A-Pet Potion, Snowball Pug (MR), Pudding Cat (MR), Apple Owl (MR), Capybara (NR), Zombie Buffalo | **TrapitaAlexa**: Evil Unicorn (FR) |
+| 00:56 | **Xxsunflower_watherxX**: Golden Lettuce | **jmarie813**: Ride-A-Pet Potion ×2 |
+| 00:56 | **q0qwux1**: Arctic Reindeer (M) | **Boo_kittykitty**: Blazing Lion (NFR) |
+| 00:56 | **Garden_ofrose**: Caterpillar (MFR) | **Lingling111206**: Rainbow Maker ×2, 2022 Birthday Party Hat |
+| 00:56 | **kiti_68996556667**: Bewitched Hat | **xxxxxcupcakes**: Gingerbread Mouse |
+| 00:56 | **cxar_25**: Goldhorn (MFR) | **oxoglockz**: Phoenix (MFR) |
+| 00:56 | **TMDung20**: Munchkin Cat (R) | **BR4Y4N1027**: Arctic Fox (FR), Ride-A-Pet Potion ×2 |
+| 00:56 | **EmiXMisty**: Husky (MR), Strawberry Hatchlings | **Marilynbrandt662**: Strawberry Shortcake Bat Dragon |
+| 00:56 | **bella94255**: Unicorn Horn | **bundledbatss**: Irish Elk (MR), Albino Bat (NFR), Badger (MFR), Dire Wolf (M), Irish Elk (N), Onza (N), Rat (NFR), Maine Coon (NR), Hare |
+| 00:56 | **austinstropical**: Cherry-On-Top, Hare (R), Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 | **XzPixel6wCelestializ**: Strawberry Hatchlings (N) |
+| 00:56 | **yhunannpogi_123**: Snowy Fox ×3 | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 00:56 | **Kx_lpe**: Dalmatian (R), Candy Hare (NR) | **kaikikaikiplayz**: Princess Capuchin Monkey (FR) |
+| 00:56 | **sells896**: Cow (FR) ×2 | **Snow_micasita**: Jester Dragon (MFR) |
+| 00:56 | **naynaycloud3**: Lion Cub (MFR) | **qwerty07165**: Goat (MFR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
