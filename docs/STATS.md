@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 04:31 UTC by the scrape workflow._
+_Updated 2026-12-22 04:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 04:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 59,942 | 2026-12-22T04:30 |
-| elve | 42 | 68,157 | 2026-12-22T04:31 |
+| amvgg | 42 | 60,275 | 2026-12-22T04:41 |
+| elve | 42 | 68,636 | 2026-12-22T04:40 |
 
-## AMVGG completed trades: 203,873 total
+## AMVGG completed trades: 203,877 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 913 |
+| 2026-12-22 | 917 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,6 +39,10 @@ _Updated 2026-12-22 04:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:41 | **kelixnz**: Bee | **loveFire900**: Fairytale Egg ×18 |
+| 04:41 | **iamzaree**: Strawberry Hatchlings (FR), Puptune (MR), Pudding Cat (M) | **Gl1ch3d_St4r**: Kangaroo (FR) |
+| 04:41 | **Lizzosugai**: Giant Anteater | **Amaya10809**: Ride-A-Pet Potion ×8 |
+| 04:41 | **Mincraftwomanfor10**: Red Fox (MFR), Mrs. Whiskerpips (MFR) | **mambysx**: Pupcicle (MFR) |
 | 04:30 | **lavamanos88**: Cabbit (MFR) | **Emmaa23er**: Chocolate Chip Bat Dragon (MFR), Orange Butterfly (MFR) |
 | 04:30 | **RBstela**: Zombie Chick (N) | **magewm**: Reindeer Dragon |
 | 04:30 | **stefkazzz**: Owl (FR), Crow (FR), Cow (FR) ×11, Cow (R), Irish Water Spaniel (R) ×2, Spring Bunny Hood | **Tal_Kazman**: Bat Dragon (FR) |
@@ -50,10 +54,6 @@ _Updated 2026-12-22 04:31 UTC by the scrape workflow._
 | 04:30 | **RobloxIsLif3z**: Snowy Walrus (M) | **adoptmejourney83**: Ride-A-Pet Potion |
 | 04:30 | **FEDEWOPER**: Spring Bunny Feet, Quokka (N), Snowshoe Hare ×2 | **ToberRain**: Spring Bunny Hood |
 | 04:30 | **Brbbrbdnmdk**: Parrot (FR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Kangaroo (FR), Werewolf (FR), Zombie Wolf (NR) | **amvggtradingalt9**: Frost Dragon (FR) |
-| 04:30 | **Deamh_1**: Mini Pig (FR), Alpaca (R), Spring Bunny Hood | **powerof_theM**: Sugar Glider (NFR) |
-| 04:30 | **BlockGiga305**: Fly-A-Pet Potion ×3 | **harina700000**: Unicorn (NFR) |
-| 04:30 | **xvzaxw**: Peppermint Penguin (R), Ride-A-Pet Potion | **LynnDW2**: Mermicorn (R), Lebkuchilla (N) |
-| 04:26 | **THEKATARAWATER**: Alpaca, Dalmatian (FR) | **SPYALDRIN**: Cryptid (FR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
