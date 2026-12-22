@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 19:16 UTC by the scrape workflow._
+_Updated 2026-12-22 19:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 19:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 89,487 | 2026-12-22T19:15 |
-| elve | 42 | 101,651 | 2026-12-22T19:16 |
+| amvgg | 42 | 89,841 | 2026-12-22T19:26 |
+| elve | 42 | 102,310 | 2026-12-22T19:25 |
 
-## AMVGG completed trades: 207,014 total
+## AMVGG completed trades: 207,052 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 4,054 |
+| 2026-12-22 | 4,092 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 19:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:15 | **Slayallday45454**: Cow (FR), Arctic Fox, Ride-A-Pet Potion ×2 | **koko_di123**: Goose (FR) |
-| 19:15 | **LEMENE_PON**: Ride-A-Pet Potion | **awhxxemxly**: Snowball Pug ×2 |
-| 19:15 | **lamiapatata150209**: Teddy Bear Friend, Fairytale Egg, Clockwork Mouse, Camel, Cat | **GabzMDF**: Snowy Cookie |
-| 19:15 | **mommy_vka123**: Cow (FR), Fly-A-Pet Potion ×2 | **dinner_bfisher568**: Cow (R), Shrew (R) |
-| 19:15 | **anette23458**: Hare | **Names_Ar**: Puffin |
-| 19:15 | **miszake**: Candicorn (MFR), Alpaca (NFR) | **Murder_5743**: Strawberry Tortle (MFR) |
-| 19:15 | **bffmade**: Silverback Gorilla (NFR), Mule (MFR), Brown Springer Spaniel (MFR) | **Chase_34796**: Glacier Kitsune (MFR) |
-| 19:15 | **Itz_irchik2**: Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion | **Emileah_Xxa**: Alpaca (FR) |
-| 19:15 | **SyndromGG**: Fly-A-Pet Potion ×8 | **amxpayt1**: Jester Dragon (NFR) |
-| 19:15 | **pinkglitterfartxo**: Spring Bunny Hood | **Shanelleisawesome**: Lebkuchilla ×4 |
-| 19:15 | **oblako290**: Solaris (N) | **stoqnhr**: Puptune (MFR), Quetzalcoatl (R), Sheepdog Ducky (M) |
-| 19:15 | **villa1603**: Electric Hornet | **1vrl0l**: Fairytale Egg ×18 |
-| 19:15 | **minismudgepanda**: Hedgehog (FR), Candyfloss Chick (R), Matcha Cat | **Iluvcatstheyarekool**: Cryptid (FR) |
-| 19:11 | **ohinam**: Goose (FR) ×6 | **sassy_queen123470**: Frost Dragon (FR) |
-| 19:11 | **mk1qez**: Tiny Wings, Pancake Stack, Butter Knife | **kitty2_k**: Happy Clam (N) |
+| 19:26 | **Adidas_Vika**: Bat Dragon (FR) | **omeIody**: Cryptid (MFR), Toaster Hat, Goat (R), Arctic Fox |
+| 19:26 | **HahaTigrica**: Unicorn (R) | **baseballpotato101**: Fly-A-Pet Potion |
+| 19:26 | **DarthNico2010**: Shadow Dragon (FR), Owl (FR), Goose (FR) | **dannysniche**: Bat Dragon (FR) |
+| 19:26 | **kittynaam**: Cryptid (FR), Great Pyrenees (N) | **Mal252678**: Turtle (FR) ×2, Mini Pig (R) |
+| 19:26 | **HellBeeX**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **lalalalavec**: Super Age-Up Potion |
+| 19:26 | **Unldentifying**: Ride-A-Pet Potion | **fabrielpanapro**: Chicken |
+| 19:26 | **YANA_568646**: Retired Egg ×6 | **Ami_Mixed**: Pink Betta Fish |
+| 19:26 | **Milk2097eieu**: Fly-A-Pet Potion ×4 | **exorriys**: Cactus Friend, Diamond Dragon, Dracula Parrot, Dragonfly, Golden Dragon, Golden Griffin, Golden Hamster (R), Golden Ladybug, Hawk, King Bee, Metal Ox, Scarecrow Crow, Drake, Rock (R), Wolf |
+| 19:26 | **xMilliexKitty**: Catte (MFR) | **ljwempire777**: Ezo Flying Squirrel (MR), Matcha Cat (FR), Wood Pigeon, Red Dutch Guinea Pig (R), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 19:26 | **Trixcaughtlackin**: Cabbit (FR), Goat (R), Angel Wings, Rain Cloud Hat, Aurora Fox (R) | **supr3mxcyy**: Blazing Lion (FR) |
+| 19:26 | **a3ay_s1m**: Candicorn (FR), Tio De Nadal, Singularity Beetle (MR), Indian Flying Fox (NFR), Lionfish | **AaronsAltAcc223**: Swan (MFR) |
+| 19:26 | **roblox_user_7839744158**: Moon Rabbit (N) ×2, Arctic Fox (R) | **dear_soI**: Border Collie (FR) |
+| 19:26 | **Manga11998**: Lebkuchilla ×2 | **stvrestial**: Ride-A-Pet Potion ×2 |
+| 19:26 | **Chowiwier**: Frost Dragon (NFR) | **CupidsForgot**: African Wild Dog (FR) ×2, Mini Pig (FR), Alpaca (FR), Goose (FR), Peppermint Penguin (FR), Mermicorn (FR) |
+| 19:26 | **xiii_eg00s**: Turtle (NFR) | **K3NDR4_POOP**: Mini Pig (FR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
