@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 18:01 UTC by the scrape workflow._
+_Updated 2026-12-22 18:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 18:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 86,891 | 2026-12-22T18:01 |
-| elve | 42 | 98,512 | 2026-12-22T18:01 |
+| amvgg | 42 | 87,212 | 2026-12-22T18:11 |
+| elve | 42 | 99,082 | 2026-12-22T18:11 |
 
-## AMVGG completed trades: 206,651 total
+## AMVGG completed trades: 206,654 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 3,691 |
+| 2026-12-22 | 3,694 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,6 +39,9 @@ _Updated 2026-12-22 18:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 18:06 | **lapotaxie_ECM**: Pupcake (N), Snowshoe Hare (M) | **Helloeverybunniii**: Amami Rabbit (N), Moon Rabbit, Burger Bear, Chihuahua |
+| 18:06 | **Kati_U2**: Cabbit (FR), Shiver Wolf (N) | **AmvggPi0n41K**: Strawberry Shortcake Bat Dragon (FR) |
+| 18:06 | **Ella21_s**: Strawberry Shortcake Bat Dragon (FR), Albino Monkey (R), Border Collie (FR), Munchkin Cat (FR), Pig (R), Ride-A-Pet Potion ×2 | **59ghrvs**: Cryptid (FR) |
 | 18:01 | **Zukiemido_07**: Reindeer Dragon ×10 | **queenmaddie_pesta**: Ride-A-Pet Potion |
 | 18:01 | **leen_yyyus**: Harp Seal (N) | **sjskbdbsnsks**: Southeast Asia Egg ×10 |
 | 18:01 | **nikito4ka567a**: Fairy Bat Dragon (FR) | **boomsicals**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×12 |
@@ -51,9 +54,6 @@ _Updated 2026-12-22 18:01 UTC by the scrape workflow._
 | 18:01 | **maaaiaus**: Candicorn (R), Latte Kitsune (FR), Pig (R), Copycat (R) | **manucraftyt01tina**: Cow (R) |
 | 18:01 | **Darkie_UnU**: Hare | **Tena_IsPeakfr**: Naughty Mistletroll (FR) |
 | 18:01 | **polinalollipolly**: Llama (NR), Pet Handler Pro Certificate, Fly-A-Pet Potion, Ride-A-Pet Potion | **dyna911**: Munchkin Cat (FR) |
-| 18:01 | **sweet1011011**: Copycat (M), Dragonfruit Fox (M), Dango Penguins (M), Rain Cloud Hat, Unicorn Backpack | **KARXMMHERE**: Strawberry Hatchlings (MFR) |
-| 18:01 | **krytoutwix**: Christmas Pudding House | **Venus_pl4n3t**: Crystal Egg |
-| 18:01 | **tsitp_secret**: Rainbow Maker, Orange Butterfly (N), Zombie Wolf, Shadow Dragon Ducky (FR), Burger Boots, Kitty Biscuit | **luvmion**: Cabbit (FR) ×2 |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
