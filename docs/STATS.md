@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 05:11 UTC by the scrape workflow._
+_Updated 2026-12-22 05:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 05:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 61,231 | 2026-12-22T05:11 |
-| elve | 42 | 69,772 | 2026-12-22T05:10 |
+| amvgg | 42 | 61,383 | 2026-12-22T05:15 |
+| elve | 42 | 69,818 | 2026-12-22T05:16 |
 
-## AMVGG completed trades: 203,977 total
+## AMVGG completed trades: 203,981 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 1,017 |
+| 2026-12-22 | 1,021 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,6 +39,10 @@ _Updated 2026-12-22 05:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:15 | **ilovepaulbanks**: Ride-A-Pet Potion, Aviator Hat, Fishbone Badge | **Alyssaok_2000**: Snowy Fox ×3 |
+| 05:15 | **dayn_toxic**: Ride-A-Pet Potion ×4 | **RGAKL10**: Fly-A-Pet Potion ×2 |
+| 05:15 | **Nixkuu**: Bat Dragon (FR), Mini Pig (FR), Cow (R), Diamond Butterfly (FR), Winged Tiger (NFR), Candicorn (NFR) ×2, Irish Water Spaniel (NFR), Cupid Dragon (NR) | **mickeydagoat123**: Shadow Dragon (NFR) |
+| 05:15 | **Lola_ant34**: Fly-A-Pet Potion | **Elmasinsano_392**: Rainbow Stroller |
 | 05:11 | **afissamuzfirah**: Fly-A-Pet Potion ×3 | **Lda280**: Unicorn (NFR) |
 | 05:11 | **Chxssxn**: Retired Egg ×9 | **Layzee90**: Snowy Fox |
 | 05:11 | **Eiriswk**: Cow (FR) ×2, Goose (R), Alpaca (R), Cabbit (FR), Ride-A-Pet Potion ×7, Pet Handler Pro Certificate | **Pls_CounterMyTrades**: Owl (FR) |
@@ -50,10 +54,6 @@ _Updated 2026-12-22 05:11 UTC by the scrape workflow._
 | 05:11 | **Snakeattake123**: Ride-A-Pet Potion | **juuxeri**: Clockwork Mouse (M) ×2 |
 | 05:11 | **XxLemon_SunnyxX12345**: Giant Anteater (MFR), Flamingo (FR) | **cadybug08**: Goose (NFR), Shark Puppy (NFR), Emu (MFR) |
 | 05:11 | **Strxberries_Vibez**: Ride-A-Pet Potion ×10 | **Snakeattake123**: Strawberry Hatchlings |
-| 05:11 | **Wendigo_179**: Giraffe (NFR), Frost Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings, Giant Anteater (NFR) | **urstrulykaar1**: Shadow Dragon (NFR) |
-| 05:11 | **heladitoooUnU**: Fly-A-Pet Potion ×9 | **mamiiangeeeee**: Elephant (R) |
-| 05:06 | **6rieving**: Royal Palace Spaniel (MFR), Pupcake (MFR) | **kaiqtzf0**: Lebkuchilla ×17 |
-| 05:06 | **1cb_z**: Strawberry Hatchlings | **TinyBunnyhere**: Cherry Blossom Hang Glider, Paint Sealer ×3 |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
