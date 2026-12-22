@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 14:01 UTC by the scrape workflow._
+_Updated 2026-12-22 14:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 14:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 78,557 | 2026-12-22T14:01 |
-| elve | 42 | 88,869 | 2026-12-22T14:01 |
+| amvgg | 42 | 78,913 | 2026-12-22T14:11 |
+| elve | 42 | 89,390 | 2026-12-22T14:10 |
 
-## AMVGG completed trades: 205,507 total
+## AMVGG completed trades: 205,533 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 2,547 |
+| 2026-12-22 | 2,573 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 14:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:01 | **tjnymatcha**: Shark Puppy (R), 2022 Birthday Cake, Cabbit (FR), Spring Bunny Nose | **shi1vyr**: Rainbow Maker |
-| 14:01 | **afissamuzfirah**: Fly-A-Pet Potion ×3, Pet Handler Pro Certificate ×4 | **PARAZITKA14888**: Ride-A-Pet Potion ×13 |
-| 14:01 | **margo33249**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **koshechka_345687**: Copycat |
-| 14:01 | **leonbravlstars228**: Fly-A-Pet Potion | **jsjsjggdg4**: Pet Handler Pro Certificate |
-| 14:01 | **princessunikitty2089**: Slug (NR), Halloween Black Mummy Cat (N) | **Abii_flower**: Ride-A-Pet Potion |
-| 14:01 | **ihaveacrushk02**: Turtle (FR) | **XxBELINDA02xX**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×9 |
-| 14:01 | **TheAnnabelleplay0416**: Snowshoe Hare (M) | **Adrey0170**: Lebkuchilla |
-| 14:01 | **sunFoxoxx**: Albino Monkey (NFR) | **MyFavBoey0_0**: Strawberry Shortcake Bat Dragon (FR) |
-| 14:01 | **AsianIceCold**: Hot Doggo, Shrew (R), Fly-A-Pet Potion | **rkzz1m**: Goose (FR) |
-| 14:01 | **Salt_Shaker226**: Ride-A-Pet Potion ×3 | **princesanaliz**: Hyena |
-| 14:01 | **ReoPoji**: Snowy Fox ×2 | **Sam_CloudXDAlt**: Dragon (FR), Micro Car |
-| 14:01 | **8qgdiw9**: Snowy Fox ×3 | **MapleLull**: Ride-A-Pet Potion |
-| 14:01 | **dermo12327**: Goose | **Risefromdark**: Albino Monkey (NFR) |
-| 14:01 | **kiraaqqw**: Fly-A-Pet Potion ×2 | **just_atrollhere**: Pet Handler Pro Certificate ×2 |
-| 14:01 | **tokki0000**: Moose Calf (MR) | **HAZELNUTTHEHAM**: Mini Pig (FR) |
+| 14:06 | **Its0bvsteph**: Chocolate Chip Bat Dragon (FR) | **clalouetciedh**: Leviathan (MFR) |
+| 14:06 | **killerman_xd1**: Crystal Egg ×18 | **liln0ri**: Ride-A-Pet Potion |
+| 14:06 | **killerman_xd1**: Reindeer Dragon ×12 | **kjagwejavdjvaj**: Ride-A-Pet Potion |
+| 14:06 | **literallybecca7**: Werewolf (FR), Halloween White Ghost Dragon (R) | **uziizvt**: Lynx (MFR) |
+| 14:06 | **undetected_shade**: Fly-A-Pet Potion ×5 | **ProLegendsOfficial**: Ride-A-Pet Potion ×9 |
+| 14:06 | **BLACKCAT202015**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×2 | **Potado01od_3**: Copycat (NR) |
+| 14:06 | **AzamatR11**: Hydra (R) | **krytoutwix**: Modern Mansion |
+| 14:06 | **ukekieran**: Ride-A-Pet Potion | **PrincessA1496**: Reindeer Dragon ×15 |
+| 14:06 | **Auds191102**: Copycat (MFR), Moonbeam Butterfly (M), Candy Hare (MFR) | **miserylit**: Rainbow Maker ×2 |
+| 14:06 | **0xStormii**: Fly-A-Pet Potion ×2 | **9mkii**: Millionaire Mansion |
+| 14:06 | **savynaxdijbxj35**: Ride-A-Pet Potion | **VITAMINKA_YOU2**: Blossom Snake (N) |
+| 14:06 | **velvetirony**: Dragonfruit Fox | **martha_almeyda**: Ride-A-Pet Potion |
+| 14:06 | **L4nsd**: Turtle (FR) ×2, Candyfloss Chick (FR), Sado Mole (M) | **KiaXias**: Candyfloss Chick (NFR) |
+| 14:06 | **krytoutwix**: Red Panda Ducky (M), Sado Mole, Rubber Ducky, Forest Sprite, Clockwork Mouse, Hopbop, Jacobin Pigeon, Pink Dog, Thunderfisher, Malaysian Tapir, Sandfish, Tasmanian Tiger, Stingray, Blue Cat, Otter | **Fruit_Kittie**: Ride-A-Pet Potion |
+| 14:06 | **V1RTU3LL0**: Cabbit (FR), Kitty Bat (R), Owl (FR), Kangaroo (FR), Turtle (R) ×2, Fly-A-Pet Potion ×2 | **Hasannaveed2**: Parrot (NFR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
