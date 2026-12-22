@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 18:56 UTC by the scrape workflow._
+_Updated 2026-12-22 19:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 18:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 88,768 | 2026-12-22T18:55 |
-| elve | 42 | 100,934 | 2026-12-22T18:55 |
+| amvgg | 42 | 88,963 | 2026-12-22T19:01 |
+| elve | 42 | 100,994 | 2026-12-22T19:01 |
 
-## AMVGG completed trades: 206,897 total
+## AMVGG completed trades: 206,952 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 3,937 |
+| 2026-12-22 | 3,992 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 18:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:50 | **irusik_rbx0**: Teddy Bear Friend ×9 | **nnoixz**: Pain au Chat ×3 |
-| 18:50 | **T4rncr4yne0164**: Sea Turtle (M) | **isaaaaaaa0921**: Ride-A-Pet Potion ×2 |
-| 18:50 | **Annawowcoolgood**: Snow Owl | **marketkaaa_11**: Snowshoe Hare ×10 |
-| 18:50 | **Dima_sosca**: Pink Egg | **YakubisoSon**: Turtle (FR) |
-| 18:50 | **stoqnhr**: Chocolate Dutch Guinea Pig (MFR) | **Mimi_gamerw**: Dragonfruit Fox (MFR), Pupcake (NR), Ezo Flying Squirrel (M), Ride-A-Pet Potion |
-| 18:50 | **Nola1234512345**: Brown Bear (MFR) | **YakubisoSon**: Turtle (FR) ×2 |
-| 18:50 | **W1NT3R_991224**: Unicorn Horn, 2022 Birthday Party Horn ×2, Toaster Hat ×2, 2022 Birthday Confetti Cannon | **milka2137396**: Rainbow Maker |
-| 18:50 | **HuskyRuslan**: Spinosaurus (NR) | **ellasweetcakelove**: Spring Bunny Nose, Spring Bunny Feet |
-| 18:50 | **Aggr0berlin**: Rubber Ducky (M), Ruddy Duck, Samoyed (N) | **moesycthe**: Blue Ringed Octopus |
-| 18:50 | **snehathebest22**: Ride-A-Pet Potion ×3 | **vivvlly**: Ballet Swan, Chocolate Chip Bat Dragon Backpack |
-| 18:50 | **unixplode**: Rainbow Maker, Ice Cream Cone Hat | **sleepy_s0ren**: Groundhog (MFR) |
-| 18:50 | **bunny79399**: Goose (FR), Munchkin Cat (R) | **maksim7_2019**: Dalmatian |
-| 18:50 | **jzmeenkathebben**: Flamingo (R) | **Kris_Alfa2**: S'mores Raccoon (MFR) |
-| 18:50 | **Abp567**: Parrot (FR), Dragonfly (N), Pomeranian (N), Golden Griffin | **unicornfartzlolzz**: Turtle (NFR), Goose (FR), Elephant (NFR), Cow (FR) |
-| 18:50 | **hyr9fw**: Peppermint Penguin (FR), Turtle (FR) ×3, Kangaroo (R), Candicorn (R), Pig (R) ×2 | **Noob_saber000**: Border Collie (MFR) |
+| 19:01 | **ksenoTopnew**: Purrowl ×3, Dragon ×3, Fire Stallion, Golden Griffin ×2, Reindeer Dragon, Alicorn ×3, Blue Whale ×2, Zodiac Minion Chick, Skelicorn, Lunar Gold Tiger | **Aminapro111222**: Fly-A-Pet Potion |
+| 19:01 | **aiiquicid**: Blue Butterfly (MFR), Show Pony (M) | **unicornsun_BD2**: Maine Coon (M) |
+| 19:01 | **vicsatoriu**: Ride-A-Pet Potion | **krxadm3**: Crystal Egg ×18 |
+| 19:01 | **nsjfjfl**: Sushi Penguin, Cattuccino | **TuLuxiDe_Confi**: Reindeer |
+| 19:01 | **Panda39643**: Cryptid (R), Fly-A-Pet Potion | **coolunigirl9**: Haetae (FR) |
+| 19:01 | **noelleroan234**: Frost Fury (FR), Pandaguin Glooptodog | **by_wisper**: Chocolate Dutch Guinea Pig (N) |
+| 19:01 | **Allyjo100**: Arctic Reindeer (NFR), Turtle (FR), Cow (FR) ×2, Cow (R), Boohoo (M) | **tevoraq**: Cow (MFR) |
+| 19:01 | **shi1vyr**: Shark Puppy (R), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3 | **aangelfangs**: Unicorn Horn |
+| 19:01 | **VBBVZVM**: Solaris (NFR) | **stoqnhr**: Gingerbread Reindeer (MR), Bunny Swirl (N) |
+| 19:01 | **bvnnied**: Flamingo (FR) | **hails2780**: Lynx (MFR), Firefly (NFR), Dragonfruit Fox |
+| 19:01 | **Olesya5885**: Spring Bunny Feet, Irish Elk | **AL0HALILYY**: Glider |
+| 19:01 | **K0qwry**: Singularity Beetle (N), Retired Egg ×3, Skelicorn, Three Blind Mice, Sledding Penguin Sticker | **Alex_82723**: Mecha R4BBIT (N) |
+| 19:01 | **noahiix5**: Ranger Beaver (MFR), Green Butterfly (NR) | **Kety222222222**: Aurora Fox (NR) |
+| 19:01 | **Fromzerotohero240**: Reindeer Dragon ×10 | **linoleum_575**: Ride-A-Pet Potion |
+| 19:01 | **L1ndoB1ndo**: Jade Moth Wings, Picnic Basket | **Anastasiia927370**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
