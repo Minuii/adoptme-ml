@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 03:26 UTC by the scrape workflow._
+_Updated 2026-12-22 03:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 03:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 57,838 | 2026-12-22T03:26 |
-| elve | 42 | 65,927 | 2026-12-22T03:25 |
+| amvgg | 42 | 58,008 | 2026-12-22T03:30 |
+| elve | 42 | 65,975 | 2026-12-22T03:31 |
 
-## AMVGG completed trades: 203,692 total
+## AMVGG completed trades: 203,694 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 732 |
+| 2026-12-22 | 734 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,6 +39,8 @@ _Updated 2026-12-22 03:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:30 | **Farm_hickk**: Ezo Flying Squirrel (N) | **XxDraco_GamerboyxX21**: Burger Bun Hat |
+| 03:30 | **El_t1ntero**: Snowy Walrus ×14 | **XxMaxyymaxX**: Snowy Fox, Reindeer Dragon ×2 |
 | 03:26 | **whimsyyblues**: Happy Clam (MFR), Binturong (MFR), Sushi Penguin (MR), Puffer Fish (MFR), Fly-A-Pet Potion ×2 | **atracttion**: Mini Pig (NFR) |
 | 03:26 | **shyb_0yalt**: Puffin (NFR), Evil Unicorn (FR), Cow (FR), Green Butterfly (NR), Pig | **Diec19Nuevec**: Parrot (FR) |
 | 03:26 | **renleaf090640**: Haetae (FR), Fly-A-Pet Potion | **ammadOwO2**: Arctic Reindeer (FR) ×2 |
@@ -52,8 +54,6 @@ _Updated 2026-12-22 03:26 UTC by the scrape workflow._
 | 03:26 | **abbyissocool_lol**: Crystal Egg ×5 | **PuppyGirlTheAwesome**: Punk Pony |
 | 03:26 | **meg_bestie**: Ride-A-Pet Potion ×2, Choco Penguin (N) | **CinnaEmo**: Dragonfruit Fox ×2 |
 | 03:26 | **thesef4ngs**: Chocolate Dutch Guinea Pig (MFR), Spring Bunny Hood, Spring Bunny Nose, Kitty Biscuit | **1m_0LD8**: Cow (FR) |
-| 03:26 | **kaylamicmi**: Border Collie (MFR) ×2, Glormy Leo (MFR), Moose Calf (MFR), Christmas Pudding Pup (MFR), Wood Pigeon (MR), Wooly Rhino (MFR), Lamb (MFR) | **Joshstar2829**: Crow (FR) ×2, Evil Unicorn (FR), Owl (FR) |
-| 03:26 | **oocutxies**: Kangaroo (FR), Matcha Cat | **Gl1ch3d_St4r**: Fairy Bat Dragon (R) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
