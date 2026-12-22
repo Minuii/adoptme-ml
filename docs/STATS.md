@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 06:56 UTC by the scrape workflow._
+_Updated 2026-12-22 07:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 06:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 64,736 | 2026-12-22T06:55 |
-| elve | 42 | 73,625 | 2026-12-22T06:55 |
+| amvgg | 42 | 64,907 | 2026-12-22T07:00 |
+| elve | 42 | 73,671 | 2026-12-22T07:01 |
 
-## AMVGG completed trades: 204,252 total
+## AMVGG completed trades: 204,255 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 1,292 |
+| 2026-12-22 | 1,295 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,6 +39,9 @@ _Updated 2026-12-22 06:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:01 | **M1ssd3ath_x**: Strawberry Hatchlings | **Paipapaprapaa**: Polar Bear ×2 |
+| 07:01 | **elchris2008**: Cryptid (R), 2022 Birthday Party Hat, Siamese Cat (R), 2022 Birthday Cake | **ross98715**: Parrot (FR) |
+| 07:01 | **pmpjmg1**: Ride-A-Pet Potion | **INeverrCap**: Bakeneko (M) |
 | 06:55 | **Waq1uxx**: Strawberry Hatchlings | **Paipapaprapaa**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 |
 | 06:55 | **aleguz12130**: Bakeneko (NR), Admin Abuse Egg ×2 | **Lloyd24615**: Snowy Fox |
 | 06:55 | **9k_cloudxs**: Strawberry Shortcake Bat Dragon (FR), Frost Fury (FR) | **munchaskyworld**: Turtle (NFR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-22 06:56 UTC by the scrape workflow._
 | 06:55 | **zeejnaa**: Jekyll Hydra (NFR), Flaming Fox (MFR) | **the_gido9fan2**: Crocodile (MFR) |
 | 06:55 | **dagam78**: Cow (FR) | **RICHgrowagarden18**: Haetyphoon ×15 |
 | 06:55 | **svetap112233**: Ride-A-Pet Potion | **crypticfawnxw**: Dire Wolf (NR) |
-| 06:51 | **N0ugatt**: Shark Puppy (FR), 2022 Birthday Party Horn, Cow (FR) | **ALISHAOOOOO4**: Unicorn Horn ×3 |
-| 06:51 | **mintyacc1**: Lion Cub (R) | **Itz_CoffeeMochi**: Ride-A-Pet Potion ×6 |
-| 06:51 | **adriel_24k**: Candicorn (FR), Husky (NR), Sloth (FR) | **Yupiterd**: Turtle (R) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
