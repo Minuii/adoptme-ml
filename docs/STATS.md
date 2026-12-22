@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 09:56 UTC by the scrape workflow._
+_Updated 2026-12-22 10:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 09:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 70,500 | 2026-12-22T09:56 |
-| elve | 42 | 79,718 | 2026-12-22T09:55 |
+| amvgg | 42 | 70,648 | 2026-12-22T10:01 |
+| elve | 42 | 79,771 | 2026-12-22T10:01 |
 
-## AMVGG completed trades: 204,685 total
+## AMVGG completed trades: 204,695 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 1,725 |
+| 2026-12-22 | 1,735 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 09:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:01 | **kylebarcebas1**: White Chef Hat ×2, Jeff's Nametag | **Rileyadoptpetzz**: Ride-A-Pet Potion ×2 |
+| 10:01 | **hs07887**: African Wild Dog (FR), Werewolf (FR), Unicorn (MF) | **Rileyadoptpetzz**: Crow (FR) |
+| 10:01 | **akakakka821**: Frost Dragon (FR) | **s_coki**: Alpaca (FR), Alpaca (R), Cabbit (FR), Cabbit, Munchkin Cat (FR), Munchkin Cat (R), Shark Puppy, Jellyfish (FR), Siamese Cat (FR), Candicorn (NFR) |
+| 10:01 | **JojothePrincess291**: Ride-A-Pet Potion ×2 | **stacieinice**: Amami Rabbit (N) |
+| 10:01 | **Sakura_haruno10928**: Ride-A-Pet Potion, Banana Hat, Chick Backpack | **pifi6667**: Propeller Hat |
+| 10:01 | **youchi_nagi**: Frostbite Cub (MFR) ×2 | **REOANLD123**: Green Butterfly (MFR) |
+| 10:01 | **I1Brian1I**: Ride-A-Pet Potion ×3, Droplet Stroller, Boohoo (N), Netzooka, 2D Box | **jejejrfdrdv**: Unicorn Stroller |
+| 10:01 | **BlockGiga305**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate | **fauzan_doll**: Unicorn (NFR) |
+| 10:01 | **beluga123_Y**: Goose (FR), Cabbit (FR) | **qqxqwe**: Copycat (MFR) |
+| 10:01 | **rainthatxx**: Ride-A-Pet Potion | **Axe1oyy**: Lebkuchilla |
 | 09:56 | **iuniblak0**: Strawberry Hatchlings | **zpro_jumpeur**: Kiwi Kiwi ×18 |
 | 09:56 | **lunacakes_9911**: Cow, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **boyangirlxd**: Cabbit (FR) |
 | 09:56 | **deathhrosee**: Cryptid (NFR) | **nuggets0162**: Hare (MR), Alley Cat (MFR), Cow (FR), Ram (MFR), Arctic Fox (NFR), Border Collie, Snowball Pet (MFR), Caterpillar (R) |
 | 09:56 | **itz_smurf1k**: Pet Handler Pro Certificate | **09tz7**: Fly-A-Pet Potion |
 | 09:56 | **HOCOKKU**: Angel Wings, Fly-A-Pet Potion ×4 | **09tz7**: Peppermint Penguin (FR) |
-| 09:56 | **rainthatxx**: Lebkuchilla (MFR) | **Girllrobloxx1324**: White Sand Dollar (MFR) |
-| 09:56 | **itsGabriel_lucky682**: Reindeer Dragon ×18 | **Flower_Power8706**: Fly-A-Pet Potion |
-| 09:56 | **YannaPetHolder**: Reindeer Dragon ×13 | **not_vieza**: Ride-A-Pet Potion |
-| 09:56 | **TinyBunnyhere**: Ride-A-Pet Potion ×2, Spring Bunny Feet | **fearedmelancholy**: Cheetah (R) |
-| 09:56 | **RobloxIsLif3z**: Sushi Penguin | **kevinlimak_03**: Ride-A-Pet Potion |
-| 09:56 | **Xiarra_lovieesss**: Snow Globe Box ×18 | **Flower_Power8706**: Ride-A-Pet Potion |
-| 09:56 | **estetik_gerl23236**: Papa Moose (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **tater_totsforl**: Strawberry Hatchlings (FR) |
-| 09:56 | **YTKA_StrayKids**: Jester Dragon (R) | **Eros3ka**: Ride-A-Pet Potion ×2, Shadow Dragon Ducky (N), Lebkuchilla |
-| 09:56 | **ssjslajanwlzbal9282**: Alpaca (R), Scarebear (MFR), Strawberry Hatchlings (N), Giant Anteater (NR), Tilcayo, German Shepherd (NR) | **Elfwomen246**: African Wild Dog |
-| 09:56 | **YannaPetHolder**: Snowy Cookie ×18 | **Janzynski**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
