@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 20:26 UTC by the scrape workflow._
+_Updated 2026-12-22 20:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 20:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 91,955 | 2026-12-22T20:26 |
-| elve | 42 | 104,980 | 2026-12-22T20:25 |
+| amvgg | 42 | 92,149 | 2026-12-22T20:31 |
+| elve | 42 | 105,033 | 2026-12-22T20:31 |
 
-## AMVGG completed trades: 207,354 total
+## AMVGG completed trades: 207,355 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 4,394 |
+| 2026-12-22 | 4,395 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,6 +39,7 @@ _Updated 2026-12-22 20:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 20:31 | **pheadrus12**: Poodle (M), Purrowl, Retired Egg ×2, Paint Sealer | **v4mp_f1r**: Poodle (MR) |
 | 20:21 | **CbonLesPates1**: Giant Panda (FR) | **marr_foxx**: Goose (FR), Strawberry Shortcake Bat Dragon (FR), Flaming Fox (MR), Bush Elephant (FR), Spring Bunny Hood, Ride-A-Pet Potion, Unfortunate Eyelashes |
 | 20:21 | **spwinkllfetti**: Burger Bear (M) | **cxXxgisellexX**: Gecko (MFR), Catte, Rooster, Puffer Fish, Frostbite Cub, Snowball Pet, Hippo, Bauble Buddies |
 | 20:21 | **jimenita7896321**: Koi Carp (NFR), Puptune (NR), Patchy Bear (MR), Shark Puppy (R), Cactus Friend, Waffle Wyrm (N), Ride-A-Pet Potion, Fly-A-Pet Potion | **Alexsandra22087**: Kangaroo (FR) |
@@ -53,7 +54,6 @@ _Updated 2026-12-22 20:26 UTC by the scrape workflow._
 | 20:21 | **stefkazzz**: Haetyphoon | **Ddwkfmr**: Fly-A-Pet Potion |
 | 20:21 | **Shini_lli**: Spring Bunny Hood | **hugebean544**: Lebkuchilla ×4 |
 | 20:21 | **luvrivx**: T-Rex, Hydra | **XxM15_xX**: Dragonfruit Fox |
-| 20:21 | **TTPrincesslove192**: Gecko (MR), Tanuki (MR), Ride-A-Pet Potion | **ise_0889**: Crocodile (R) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
