@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 05:16 UTC by the scrape workflow._
+_Updated 2026-12-22 05:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 05:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 61,383 | 2026-12-22T05:15 |
-| elve | 42 | 69,818 | 2026-12-22T05:16 |
+| amvgg | 42 | 61,757 | 2026-12-22T05:26 |
+| elve | 42 | 70,359 | 2026-12-22T05:25 |
 
-## AMVGG completed trades: 203,981 total
+## AMVGG completed trades: 204,026 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 1,021 |
+| 2026-12-22 | 1,066 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 05:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:15 | **ilovepaulbanks**: Ride-A-Pet Potion, Aviator Hat, Fishbone Badge | **Alyssaok_2000**: Snowy Fox ×3 |
-| 05:15 | **dayn_toxic**: Ride-A-Pet Potion ×4 | **RGAKL10**: Fly-A-Pet Potion ×2 |
-| 05:15 | **Nixkuu**: Bat Dragon (FR), Mini Pig (FR), Cow (R), Diamond Butterfly (FR), Winged Tiger (NFR), Candicorn (NFR) ×2, Irish Water Spaniel (NFR), Cupid Dragon (NR) | **mickeydagoat123**: Shadow Dragon (NFR) |
-| 05:15 | **Lola_ant34**: Fly-A-Pet Potion | **Elmasinsano_392**: Rainbow Stroller |
-| 05:11 | **afissamuzfirah**: Fly-A-Pet Potion ×3 | **Lda280**: Unicorn (NFR) |
-| 05:11 | **Chxssxn**: Retired Egg ×9 | **Layzee90**: Snowy Fox |
-| 05:11 | **Eiriswk**: Cow (FR) ×2, Goose (R), Alpaca (R), Cabbit (FR), Ride-A-Pet Potion ×7, Pet Handler Pro Certificate | **Pls_CounterMyTrades**: Owl (FR) |
-| 05:11 | **biyafleurxadm**: Crystal Egg ×18 | **LookingForEmir_1234**: Ride-A-Pet Potion |
-| 05:11 | **Xx_Alex1046**: Haetyphoon (MFR) | **Mincraftwomanfor10**: Seagull (MFR), Unicorn (MR), Merhorse (MFR), Ghostly Cat (MFR), Lunar White Tiger (MFR), Toucan (MFR), Skelebat (MFR), Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 05:11 | **Itz_CoffeeMochi**: Snowy Walrus | **K3XYLA**: Retired Egg ×2 |
-| 05:11 | **Snakeattake123**: Ride-A-Pet Potion ×2 | **Eldrian06**: Harp Seal, English Sheepdog |
-| 05:11 | **7lynz2**: Boohoo ×18 | **Snakeattake123**: Ride-A-Pet Potion |
-| 05:11 | **Snakeattake123**: Ride-A-Pet Potion | **juuxeri**: Clockwork Mouse (M) ×2 |
-| 05:11 | **XxLemon_SunnyxX12345**: Giant Anteater (MFR), Flamingo (FR) | **cadybug08**: Goose (NFR), Shark Puppy (NFR), Emu (MFR) |
-| 05:11 | **Strxberries_Vibez**: Ride-A-Pet Potion ×10 | **Snakeattake123**: Strawberry Hatchlings |
+| 05:26 | **ReoPoji**: Ride-A-Pet Potion ×6 | **Alishanaresta**: Snowy Fox ×18 |
+| 05:26 | **tokiplayz_omila**: Solaris (N), Glormy Hound (N), Alicorn, Dragonfly ×3 | **abby_43219**: Latte Kitsune (NFR), Water Rabbit (N), Ride-A-Pet Potion |
+| 05:26 | **yhunannpogi_123**: Snowy Fox ×3 | **jenephiie**: Ride-A-Pet Potion |
+| 05:26 | **Gymnasticfruitpunch**: Sugar Glider (R) | **SophiaLyla2014**: Harp Seal (MFR), Warthog (M), Dark Choccybunny (MR), Ratatoskr (MR), Icy Porcupine (M), Abyssinian Cat (M) |
+| 05:26 | **1luvchloeee**: Polar Bear (NF), Polar Bear | **mjay_alt02**: Shark Puppy (R), Ride-A-Pet Potion ×2 |
+| 05:26 | **Marilynbrandt662**: Albino Monkey (FR) | **LoriDreamy123**: Capricorn (FR), Dragonfruit Fox ×3, Dragonfruit Fox (R), Business Monkey (R), Zombie Wolf (NR), French Bulldog (R), Flaming Fox ×2 |
+| 05:26 | **qwo0wer1**: Cow, Chocolate Dutch Guinea Pig (MFR), Candicorn, Pig (R) | **96uwuarroZ**: Field Mouse (MFR) |
+| 05:21 | **Lovet_837**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **mereline178**: Alley Cat (R) |
+| 05:21 | **RobloxianGiaLinh**: Fairy Bat Dragon (FR), Kangaroo (FR) | **Poor_2rich20267**: Goose (FR) |
+| 05:21 | **129x956**: Gaelic Fae (MFR), Astronaut Gorilla (MFR), Ride-A-Pet Potion | **angelicxloves123**: Hyena (MFR) |
+| 05:21 | **m_uf1n**: Red Squirrel (R) | **TenchiKriss**: Ride-A-Pet Potion |
+| 05:21 | **chocomallowdrizzle**: Orca (M) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 05:21 | **JAJAJAN9199**: Cow (NFR), Sugar Glider (FR), Goose (R), Kangaroo (R), Kangaroo (FR), Golden Ladybug (MFR), Albino Monkey (FR), Lion (R), Polar Bear (NR), Phoenix (MFR), Turtle (FR) ×2 | **Hasannaveed2**: Parrot (NFR) |
+| 05:21 | **acevvqq**: Cow (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **sebitapro1234q**: Strawberry Shortcake Bat Dragon (FR) |
+| 05:21 | **adoptmejourney83**: Ride-A-Pet Potion | **Maayas_17alt1**: Stitches (M) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
