@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 06:26 UTC by the scrape workflow._
+_Updated 2026-12-22 06:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 06:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 63,811 | 2026-12-22T06:26 |
-| elve | 42 | 72,519 | 2026-12-22T06:25 |
+| amvgg | 42 | 63,983 | 2026-12-22T06:30 |
+| elve | 42 | 72,568 | 2026-12-22T06:31 |
 
-## AMVGG completed trades: 204,187 total
+## AMVGG completed trades: 204,191 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 1,227 |
+| 2026-12-22 | 1,231 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,6 +39,10 @@ _Updated 2026-12-22 06:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:30 | **XiaoFaye1433**: Crow (NFR), Goose (FR), Fly-A-Pet Potion | **MarilynBrandt953**: Strawberry Plushie Rider, Buzzing Honeypot Hat, Queen Bee Slippers, Hive Backpack |
+| 06:30 | **paradiseismillie**: Frost Dragon (FR) | **Whitemen5323**: Silverback Gorilla (MFR) ×3 |
+| 06:30 | **ALISHAOOOOO4**: Owlbear (MFR), Dragonfruit Fox (NFR) | **HazelCircuit36**: 2022 Birthday Party Hat, Unicorn Horn ×3 |
+| 06:30 | **nikolqq4**: Munchkin Cat, Fly-A-Pet Potion ×5, Pet Handler Pro Certificate, Ride-A-Pet Potion ×3 | **Paipapaprapaa**: Siamese Cat |
 | 06:26 | **unicrongirl580**: Reindeer Dragon (M), Dire Wolf (M) | **UnicornKitycorns**: Coyote (M) |
 | 06:26 | **Jilliantbh**: Dango Penguins (MR), Ride-A-Pet Potion | **badeselhareketler**: Siamese Cat (R) |
 | 06:26 | **L4nsd**: Elephant (NFR), Border Collie, Happy Duckling (MFR), Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet | **oyuioa**: Cow (NFR) |
@@ -50,10 +54,6 @@ _Updated 2026-12-22 06:26 UTC by the scrape workflow._
 | 06:26 | **rowdync**: Rainbow Maker, Back Taco | **qlltm**: Cabbit, Cow (FR) |
 | 06:21 | **CadenChallenges**: Latte Kitsune (R), Bunny Swirl | **Thomatheus12**: Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 06:21 | **labosss782**: Chocolate Dutch Guinea Pig | **imcool123pro**: Lamb |
-| 06:21 | **ImAFurryWhyNo**: Solaris (NFR), Wood Pigeon (N), T-Rex (NR), Jester Dragon (R), Clover Cow (M), Red Dutch Guinea Pig, Golden Jaguar (N), Golden Jaguar (NR), Ice Wolf (R), Shrew | **YourDevilishBird**: Strawberry Shortcake Bat Dragon (FR) |
-| 06:21 | **Murka_2454**: Goose (FR), Candicorn (R), Peppermint Penguin (FR), Ride-A-Pet Potion, Fly-A-Pet Potion | **tonyyy133378**: Cryptid (FR) |
-| 06:21 | **evilcatsgomeow**: Haetae (FR) | **vh4unted**: Cryptid (FR) |
-| 06:21 | **fit1w**: Dragonfruit Fox (MR), Dragonfruit Fox, Elephant (R) | **snyyyp**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
