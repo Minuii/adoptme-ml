@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 02:55 UTC by the scrape workflow._
+_Updated 2026-12-22 03:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 02:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 56,837 | 2026-12-22T02:55 |
-| elve | 42 | 64,760 | 2026-12-22T02:55 |
+| amvgg | 42 | 57,001 | 2026-12-22T03:00 |
+| elve | 42 | 64,803 | 2026-12-22T03:01 |
 
-## AMVGG completed trades: 203,595 total
+## AMVGG completed trades: 203,620 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 635 |
+| 2026-12-22 | 660 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 02:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:50 | **simf4l**: Catte, Cake Friend | **rawanstarli2**: Ride-A-Pet Potion |
-| 02:50 | **ixqsix**: Blue Dog (MFR), Pig (MFR) | **paradiseismillie**: Latte Kitsune (MFR), Candy Hare (MFR), Dango Penguins (MFR), Crocodile (MFR) |
-| 02:50 | **EmmaShadowStream**: Pancake Stack, Fly-A-Pet Potion, Ride-A-Pet Potion, Bready Necklace | **cunlainy**: Frost Fury (FR) |
-| 02:50 | **astra_ww8**: Crow | **simf4l**: Crow (FR), Ride-A-Pet Potion |
-| 02:50 | **Sumeyay3**: Cryptid (NFR) | **silenceherr**: Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (NFR), Unicorn Horn, Tiny Wings |
-| 02:50 | **Gluminnn**: Pig (FR) | **viktoriapotrivay**: Strawberry Hatchlings (FR), Ride-A-Pet Potion ×2 |
-| 02:50 | **Hellopeople1923k**: Bat Dragon (FR), Unicorn Horn | **LoveRancee**: Shadow Dragon (FR), Frost Dragon (FR) |
-| 02:50 | **Sunfl0werBee17**: Crystal Egg ×18 | **pollito_facherito09**: Puffer Fish |
-| 02:50 | **OBV1XIVA**: St Bernard (MR), Black Macaque (N) ×2, Black Macaque, Chihuahua (N) | **xymaddyxo**: Black Macaque (MFR) |
-| 02:50 | **00_cxy**: Reindeer Dragon ×11 | **xymaddyxo**: Ride-A-Pet Potion |
-| 02:50 | **Jaii12311**: Siamese Cat (R), Dragonfruit Fox, Dango Penguins, Kiwi Kiwi | **pasfn**: Fairy Bat Dragon (FR) |
-| 02:50 | **killerman_xd1**: Crystal Egg ×14, Ride-A-Pet Potion | **Peru0911**: Fly-A-Pet Potion |
-| 02:50 | **restfulll0ve**: Winged Tiger (R), Ride-A-Pet Potion | **BestXhieu08**: Fly-A-Pet Potion ×6 |
-| 02:50 | **wldnsdlrnldudna**: Fly-A-Pet Potion ×6 | **BestXhieu08**: Pig, Ride-A-Pet Potion |
-| 02:50 | **lipton_milksh**: Parrot (FR), Copycat, Owlbear (R), French Bulldog (N), Fly-A-Pet Potion ×5, Pet Handler Pro Certificate ×3, Mochi Meow (M), Ghost (MR), Corn Doggo (R), Naga Dragon (FR), Chocolate Dutch Guinea Pig ×2 | **Diec19Nuevec**: Owl (FR) |
+| 03:00 | **Pxrozcoyg**: Latte Kitsune (M) | **Marilynbrandt662**: Strawberry Shortcake Bat Dragon (FR) |
+| 03:00 | **skyilmi**: Rainbow Maker, Unicorn Horn, Ride-A-Pet Potion | **gergre582**: Cryptid (FR) |
+| 03:00 | **anapaulalolu32**: Cabbit (R), Crystal Egg ×5 | **Reeseyrobbo11**: Alpaca |
+| 03:00 | **McKayla9slime9**: Arctic Reindeer (NFR), Goose (FR), Fairy Bat Dragon (NFR), Arctic Fox (FR) | **puIs9r**: Owl (FR) |
+| 03:00 | **dasharrrka**: Peppermint Penguin (FR) ×2 | **NotSerpentine**: Goose (R), Kangaroo (R), Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Pet Handler Pro Certificate |
+| 03:00 | **cherrymoon4441**: Mahi Mahi (M), Cat (MR) | **LydsAlt7070**: Ride-A-Pet Potion |
+| 03:00 | **Toca_Stars123**: Lebkuchilla (M) | **itIbIush**: German Shepherd (MFR) |
+| 03:00 | **crzx_lrx**: Shrew (R), Meerkat (R), Wild Boar (R) | **fwstargirI**: Pig |
+| 03:00 | **sunsetlivesforyou**: Parrot (FR), Candicorn (NFR) | **Vipeezzfr**: Strawberry Shortcake Bat Dragon (NFR), Goose (N) |
+| 03:00 | **Aizaw4MyLove**: Butter Knife, Bready Necklace, Pancake Stack | **kN0kturnal**: Rose Dragon (FR) |
+| 03:00 | **draike_tzu8262**: Temple Friend ×2 | **Panda_23782**: Retired Egg ×18 |
+| 03:00 | **V4mp_nicolette**: Ancient Dragon (N) | **Panda_23782**: Retired Egg ×18 |
+| 03:00 | **stefkazzz**: Border Collie (FR), Jellyfish (R), Arctic Fox (FR) | **Myobap**: Cow (FR) |
+| 03:00 | **LyraFusion**: Crystal Egg ×4 | **alvaemi1982**: Koala |
+| 03:00 | **aden345683255**: Hare (MFR), Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion, Pet Handler Pro Certificate | **Marilynbrandt662**: Strawberry Shortcake Bat Dragon (NFR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
