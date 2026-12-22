@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 01:26 UTC by the scrape workflow._
+_Updated 2026-12-22 01:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 01:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 53,594 | 2026-12-22T01:26 |
-| elve | 42 | 61,031 | 2026-12-22T01:25 |
+| amvgg | 42 | 53,810 | 2026-12-22T01:30 |
+| elve | 42 | 61,066 | 2026-12-22T01:31 |
 
-## AMVGG completed trades: 203,248 total
+## AMVGG completed trades: 203,261 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 288 |
+| 2026-12-22 | 301 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 01:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:30 | **Memes_forthesoulalt**: Strawberry Hatchlings | **fernbanflooproa**: Ride-A-Pet Potion ×8 |
+| 01:30 | **Koshka_Alinka8**: Peppermint Penguin (NFR) | **idctbf11**: Alpaca (FR), Goose (R), Candyfloss Chick (FR), Pink Heart Glasses, Ride-A-Pet Potion |
+| 01:30 | **lock86light9jk**: Peppermint Penguin (MFR), Cow (MFR), Balloon Unicorn (FR), Dalmatian (FR), Hot Doggo | **wintrIove**: Parrot (MFR) |
+| 01:30 | **mavaplay112112**: Turtle (MFR), Kangaroo (FR) | **sswadi**: Goose (NR), Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×6 |
+| 01:30 | **Yolifek1**: Giant Panda (FR) ×2, Cow (R) | **superhipermegapro11**: Crow (NFR) |
+| 01:30 | **dgaba_png**: Snowy Walrus (N), Snowy Bear (N), Snowy Walrus ×4, Snowy Bear ×3 | **desikardashian_25**: Ride-A-Pet Potion |
+| 01:30 | **plushifyme**: Bat Dragon (NFR), Giant Panda (FR), Crocodile (NFR), Elephant (NFR) | **prorobloxplayer_13**: Giant Panda (MFR) |
+| 01:30 | **fhis64**: Bubblegeist (M) | **reimusbasemint**: Fly-A-Pet Potion ×2 |
+| 01:30 | **BlockGiga305**: Fly-A-Pet Potion ×3 | **harina700000**: Unicorn (NFR) |
+| 01:30 | **Robloxianw8j5p3y1d**: Alley Cat (MR), Strawberry Hatchlings (NFR) | **amvggtradingalt9**: Cow (NFR) |
+| 01:30 | **amerikayaaaah**: Pet Handler Pro Certificate | **tradefoorgood3**: Gecko (N), Ribbon Seal (N) |
+| 01:30 | **snyyyp**: Happy Clam, Latte Kitsune, Ballet Swan, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Gabrielle9058**: Strawberry Tortle |
+| 01:30 | **Hkbethanie7**: Admin Abuse Egg ×9 | **Pxstell_Starz**: Fairytale Egg ×18 |
 | 01:16 | **1l9v3_u**: Sugar Glider (MFR), Goose (FR), Sugar Glider (FR), Border Collie (R), Santa Hat | **heqrts4tae**: Frost Dragon (FR), Parrot (FR) |
 | 01:16 | **earlylifecris7s**: Arctic Fox | **vualohathanh**: Frostbite Bear |
-| 01:16 | **jebiilerium**: Burger Bear (MFR) | **nallaxqo**: Lebkuchilla ×16 |
-| 01:16 | **DirectorRobby**: Groundhog | **angelicdreamyv**: Ride-A-Pet Potion ×4 |
-| 01:16 | **jebiilerium**: Kangaroo (FR) | **Emileah_Xxa**: Lebkuchilla ×18 |
-| 01:16 | **RBstela**: 2022 Birthday Party Hat | **DirectorRobby**: Santa Hat, Unicorn Backpack, Spring Bunny Nose, Banana Hat, Pink Cat Ear Headphones, Strawberry Hat, Spring Bunny Hood, Spring Bunny Feet, Chef Hat |
-| 01:16 | **jebiilerium**: Kangaroo (FR) | **kwan_kwanny01**: Lebkuchilla ×16 |
-| 01:16 | **MyMermaidDiary**: Dalmatian (FR), Fairy Bat Dragon (FR), Toaster Hat, Spring Bunny Hood, Spring Bunny Feet | **rhituaIls**: Haetae (FR) |
-| 01:16 | **nnoixz**: Ezo Flying Squirrel ×9 | **alohaxstephhh**: Clockwork Mouse ×18 |
-| 01:16 | **2_pac3107**: African Wild Dog, Fly-A-Pet Potion | **iamnoonetobehere**: African Wild Dog (FR) |
-| 01:16 | **TrapitaAlexa**: Siamese Cat (R) | **uptillnight**: Chihuahua (MFR), Pupcicle (MFR), Stray Cat Dragon (MFR), Cattuccino (MFR) |
-| 01:16 | **Br0nt3123**: Glormy Dolphin (M), Bee (MR), Snowball Pug (MR), Snowy Mammoth (M), Gorilla (MR), Drake (NR), Capricorn (NFR), Old King Coal (M), Sea Turtle (MFR), Oakee Wizard (M), Quetzalcoatl (M) | **0X1_1X05**: Solaris (MFR) |
-| 01:16 | **zB3rry**: Orchid Butterfly, Dalmatian (FR), Cow (NFR), Turtle (FR) | **amvggtradingalt9**: Owl (FR) |
-| 01:16 | **ll_llllpn**: Candy Hare (NR) | **ixclvoudy**: S'mores Raccoon (NFR) |
-| 01:16 | **3uuer**: Cow (NFR), Candyfloss Chick (FR) | **ykerviic**: Cryptid (FR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
