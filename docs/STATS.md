@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 11:11 UTC by the scrape workflow._
+_Updated 2026-12-22 11:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 11:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 72,869 | 2026-12-22T11:11 |
-| elve | 42 | 82,497 | 2026-12-22T11:10 |
+| amvgg | 42 | 73,056 | 2026-12-22T11:15 |
+| elve | 42 | 82,518 | 2026-12-22T11:16 |
 
-## AMVGG completed trades: 204,862 total
+## AMVGG completed trades: 204,891 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 1,902 |
+| 2026-12-22 | 1,931 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 11:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:11 | **xemerees**: Arctic Fox | **kirby_ladivoise**: Ride-A-Pet Potion ×9 |
-| 11:11 | **xxxmystical_vibezxxx**: Frost Dragon, Turtle, German Shepherd (MFR) | **lunacolombiana33**: Crow (NFR) |
-| 11:11 | **lqvesbryles**: Swordfish (M), Grinmoire (M), Pain au Chat ×3 | **Nastya_Mihalyk**: Fly-A-Pet Potion |
-| 11:11 | **Yupiterd**: Chocolate Dutch Guinea Pig, Snowman (NR), Pupcicle | **Frosty_Sugar7**: Reindeer Dragon (M) |
-| 11:11 | **TAYA_CYXAPUK**: Caelum Cervi (R), Fly-A-Pet Potion | **Snowy_Icewind**: Strawberry Hatchlings |
-| 11:11 | **OG_Kylen44840**: Cabbit (R) | **imcool123pro**: Strawberry Hatchlings ×5 |
-| 11:11 | **mihIaah**: Lebkuchilla, Snowy Cookie | **LaylaFur_by**: Burning Bunny (N) |
-| 11:11 | **Noorsieyy**: Turtle, Fly-A-Pet Potion | **xxxmystical_vibezxxx**: Turtle (FR) |
-| 11:11 | **Materi_teresa**: Fly-A-Pet Potion | **zkxxai**: Lebkuchilla ×2 |
-| 11:06 | **jiigu0**: Ride-A-Pet Potion, Pumpkin Friend (N), Lava Wolf | **777hihihihih777**: Singularity Pisces (M) |
-| 11:06 | **8_lsr**: Pancake Stack, Bready Necklace, Butter Knife, Banana Hat, Spring Bunny Hood, Santa Hat | **Cutieswirlsforu**: Rain Cloud Hat |
-| 11:06 | **lcmhuman**: Elephant (R) | **jiwo_o9**: Pig (FR), Sheeeeep (FR) |
-| 11:06 | **summerdounut123**: Ride-A-Pet Potion, Winged Horse ×2, Winged Horse (FR) | **TheFllash6**: Winged Horse (NFR) |
-| 11:06 | **Cursinoooo**: Silly Duck (R), Puptune (NR), Snow Cat (N), Kelp Raider (N), Shiba Inu (N), Clumpty (N), Galapagos Sea Lion (M), Jacobin Pigeon (N), Pandaguin Glooptodog (N), Sheepdog Ducky (N), Glyptodon Ducky (N), Orangutan (N), Zebra (N), Chanekeh (N), California Condor (N), Caramelgeist (N), Jumping Spider (N), Cherub Chipmunk (N) | **sarahfox987**: Copycat |
-| 11:06 | **xdlennonYT123**: Frost Dragon (FR), Fly-A-Pet Potion | **C0METHRU**: Owl, Rainbow Maker |
+| 11:15 | **kurkuma757**: Ride-A-Pet Potion | **baim_mm298**: Dango Penguins |
+| 11:15 | **Demon_alternacc**: Chocolate Dutch Guinea Pig (MR), Clover Cow (MR), Fly-A-Pet Potion, Ride-A-Pet Potion | **bvnnybite**: Cow (FR) |
+| 11:15 | **biaxsqq**: Chihuahua, Mochi Meow (NR), Pupcicle, Tutu | **ataraksuu**: Fly-A-Pet Potion |
+| 11:15 | **noahiix5**: Ranger Beaver (MFR), Mr. Whiskerpips (MR) | **xv3mpirezZ**: Aurora Fox (NFR) |
+| 11:15 | **mysja8891**: Cabbit (R) | **4f1f4h_1087**: Cow (FR), Ride-A-Pet Potion ×3 |
+| 11:15 | **al_isa122**: Dalmatian (FR), Hot Doggo (R) | **xxxbbcdestroyerxx**: Cryptid (FR) |
+| 11:15 | **angxlbrry**: Sushi Penguin | **Blossomnight321**: Snowshoe Hare ×12 |
+| 11:15 | **Varvara202081**: Kitty Bat, Pain au Chat | **taisiya12300**: Hippogriff |
+| 11:15 | **rainthatxx**: Dalmatian (FR) | **zakatikgacha**: Hare (MFR) |
+| 11:15 | **Fan_iNoobasya**: Rose Dragon (NFR), Candy Hare (NR), Ride-A-Pet Potion | **PH_HYPER**: Turtle (FR) |
+| 11:15 | **LumDayy**: Ghost (MFR), Pet Handler Pro Certificate | **Dianatorgoo**: Chihuahua (M) |
+| 11:15 | **Kooruja**: Fly-A-Pet Potion | **Alicenotalicegamery**: Ride-A-Pet Potion ×2 |
+| 11:15 | **AquatanaOf_Amyr**: Owl (MFR), Cabbit (FR), Cabbit, German Shepherd (MFR) | **CFESG8557777**: African Wild Dog (MFR) |
+| 11:15 | **javvyvt**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×4 | **001shf**: Kangaroo (FR) |
+| 11:15 | **bswWo99**: Crystal Egg ×16 | **VeiledVampp**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
