@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 07:46 UTC by the scrape workflow._
+_Updated 2026-12-22 07:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 07:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 66,349 | 2026-12-22T07:45 |
-| elve | 42 | 75,365 | 2026-12-22T07:45 |
+| amvgg | 42 | 66,653 | 2026-12-22T07:55 |
+| elve | 42 | 75,774 | 2026-12-22T07:55 |
 
-## AMVGG completed trades: 204,363 total
+## AMVGG completed trades: 204,407 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 1,403 |
+| 2026-12-22 | 1,447 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 07:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:45 | **yexacmy**: Crow (FR), Arctic Fox (FR), Fly-A-Pet Potion | **OnlyMeNinik**: Parrot (FR) |
-| 07:45 | **ContentOtter9075**: Goose (R), Munchkin Cat (R), Brachiosaurus (MFR), Spring Bunny Feet | **kotik_2011080**: Happy Clam (MFR) |
-| 07:45 | **snowdrift18**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×6 | **vika777120**: Strawberry Hatchlings (FR), Glacier Kitsune (FR) |
-| 07:45 | **munchaskyworld**: Candicorn, Midnight Dragon (R) ×2 | **08catman07**: Turtle (FR) |
-| 07:45 | **EmoPricolistka**: Business Monkey (MFR) | **Queenplab**: Jester Dragon (NFR) |
-| 07:45 | **AvaNari2010**: Strawberry Hatchlings, Fly-A-Pet Potion, Ride-A-Pet Potion | **Trading_Avmgg**: Frostbite Cub (MFR) |
-| 07:45 | **fyffddt5**: Bobageist (M), Jumpscare (M) | **hdhggco**: Pet Handler Pro Certificate |
-| 07:45 | **nfrmikey1**: Cow (FR) ×2, Giant Anteater (NR), Strawberry Tortle, Nessie (FR) | **maleketchahinez**: Shark Puppy (MFR) |
-| 07:45 | **Z1NCHES**: Blue Dog (NFR), Lion (FR), Christmas Pudding Pup, Reindeer Dragon (N) | **xzvojz**: Pig (MFR) |
-| 07:45 | **imcool123pro**: Strawberry Shortcake Bat Dragon (FR), Cabbit, Cow (FR), Turtle (FR), Haetyphoon (N), Haetyphoon (FR), Cerberus (FR), Haetyphoon ×3 | **snowdrift18**: Crow (FR) |
-| 07:41 | **Meiilia5**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3 | **Traderieeeeeeeee1**: Tiny Wings |
-| 07:41 | **beasty_boi256**: Skele-Rex (NFR) | **Triftxyy**: Ride-A-Pet Potion ×5 |
-| 07:41 | **Meiilia5**: Shark Puppy (R) | **Haha123O_O2**: Tiny Wings, Fly-A-Pet Potion |
-| 07:41 | **Tottenhamnw**: Admin Abuse Egg ×9 | **nonchalantestrellaa**: Gemstone Egg |
-| 07:36 | **ContentOtter9075**: Alley Cat (MFR), Lion (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **wx8zqxx**: Glormy Leo (MFR) |
+| 07:55 | **JAYKEYUU**: Border Collie (R), Shark Puppy (R) | **Lslsn998**: Turtle (FR) |
+| 07:55 | **peperonibltya**: Fairytale Egg ×17, Snowy Bear | **ferxfermary**: Gemstone Egg |
+| 07:55 | **1an4hn**: Cracked Egg ×5 | **SHIBUYAXDDD**: Shiba Inu ×2 |
+| 07:55 | **teddycutie7**: Golden Lettuce | **candicorn24hrs**: Fly-A-Pet Potion |
+| 07:55 | **hdhvdyjx**: Moon Rabbit | **liavril**: Little Lamb (M) |
+| 07:55 | **1GhosT2Face3**: Strawberry Hatchlings (FR), Arctic Fox (FR), Ride-A-Pet Potion, Diamond Albatross, Harp Seal, Fossil Egg | **xent_77**: Fairy Bat Dragon (FR) |
+| 07:55 | **yari_rblx**: Red Dutch Guinea Pig, Black Springer Spaniel | **evochkkaq**: Millionaire Mansion |
+| 07:55 | **yeetimaheadout7**: Pig (R), Munchkin Cat (R), Pig, Hare, Alley Cat (R), Christmas Pudding Pup | **Itsjustchaeeun**: Cabbit (FR) |
+| 07:55 | **zzxlt1**: Ginger Cat (MR), Dango Penguins, Dragonfruit Fox | **baim_mm298**: Matcha Cat |
+| 07:55 | **ONLY_ADOPTMEYTKO**: Dancing Dragon (FR) | **DeepIn_YourSolace**: Rainbow Dragon (FR) |
+| 07:55 | **MissLadybug611**: Sushi Penguin ×2 | **Weatherboy282**: Fly-A-Pet Potion |
+| 07:55 | **not_vieza**: Ice Cream Cone Hat, Snowball Pet (NR), Ride-A-Pet Potion | **MikuDumpIkr**: Tilcayo |
+| 07:55 | **Cookie_lover13232**: Lebkuchilla | **killerman_xd1**: Reindeer Dragon ×9 |
+| 07:55 | **leblancc99**: Strawberry Shortcake Bat Dragon (FR) | **08catman07**: Velocirooster (MFR) |
+| 07:55 | **89762348726379420839**: Spring Bunny Hood, Spring Bunny Nose ×2, Burger Boots, Tortoiseshell Guinea Pig, Hare, Spring Bunny Feet | **iv2yec**: 2022 Birthday Party Hat |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
