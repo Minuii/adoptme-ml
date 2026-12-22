@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 04:11 UTC by the scrape workflow._
+_Updated 2026-12-22 04:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 04:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 59,290 | 2026-12-22T04:11 |
-| elve | 42 | 67,677 | 2026-12-22T04:10 |
+| amvgg | 42 | 59,479 | 2026-12-22T04:15 |
+| elve | 42 | 67,710 | 2026-12-22T04:16 |
 
-## AMVGG completed trades: 203,811 total
+## AMVGG completed trades: 203,832 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 851 |
+| 2026-12-22 | 872 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 04:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:11 | **Joshxchi**: Penguin | **cutiebunnyroblox1234**: Ezo Flying Squirrel ×2 |
-| 04:11 | **cadybug08**: Tortoiseshell Guinea Pig, Red Dutch Guinea Pig, Candy Hare (FR), Chocolate Dutch Guinea Pig (FR) | **Luvv_luxss**: Red Dutch Guinea Pig (NFR) |
-| 04:11 | **GabrielHeYuxuan769**: Lebkuchilla ×5 | **lavender213567**: Unicorn (NFR) |
-| 04:11 | **Alissa_lovely90**: Chihuahua (M) | **L3yxa1**: Lebkuchilla (N) |
-| 04:11 | **XxAlexTheBossVibesxX**: Headless Horse, Cake Friend | **Babyofy5**: Skele-Rex |
-| 04:11 | **jirovx0**: Dragonfruit Fox ×2, Mouse (MR), Roadrunner (NF) | **Etienne_dr**: Jester Dragon |
-| 04:11 | **Ellaplay10342**: Cabbit (NFR) | **jellyfish1248396**: Munchkin Cat (MFR), Bush Elephant |
-| 04:11 | **Angelbruh701**: Crow (MFR), Mini Pig, Chocolate Dutch Guinea Pig (M), Cow | **strqwb3rriies**: Cryptid (MFR), Strawberry Shortcake Bat Dragon (MFR) |
-| 04:11 | **yearnforsaturn**: Candicorn (FR) | **jaliskawaii**: Panda (MFR) |
-| 04:11 | **kaylieee_7**: Scarlet Butterfly (MFR) | **cake170oof**: Pudding Cat (MFR) |
-| 04:11 | **Rayito_Mexicano0**: Mermicorn, Shark Puppy (FR), Lavender Dragon (F), Penguin (NFR), Shark (R), Ride-A-Pet Potion ×4, Black Dog (N), Albino Bat, General Sheepdog | **fernanda_ssq**: Arctic Reindeer (FR) |
-| 04:11 | **puravida456789**: Parrot (FR) ×2, Evil Unicorn (FR), Pig (FR) | **sissycat_237**: Balloon Unicorn (FR) ×3 |
-| 04:11 | **BR4Y4N1027**: Turtle (FR), Arctic Dusk Dragon (FR), Ride-A-Pet Potion | **cutecookylover**: Mermicorn (FR) |
-| 04:11 | **roblox_user_4753536563**: Pet Handler Pro Certificate ×9, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Mary_Jullyy**:  |
-| 04:11 | **nhatleiscool3**: Mochi Meow (M) | **roblox_user_4753536563**: Ride-A-Pet Potion ×2 |
+| 04:15 | **killerman_xd1**: Snowy Cookie ×9 | **Xiarra_lovieesss**: Ride-A-Pet Potion |
+| 04:15 | **bcow12345**: Snowy Cookie | **Xiarra_lovieesss**: Chihuahua ×2 |
+| 04:15 | **vryxsian**: Purrowl (N) ×2 | **shellekuu**: Unicorn |
+| 04:15 | **lemur_live**: Ride-A-Pet Potion ×13 | **baconboy0911**: Strawberry Tortle |
+| 04:15 | **chiiizit**: Mule (MFR) | **mitski_lover03**: Rain Cloud Hat, Toaster Hat |
+| 04:15 | **ceasarin0**: Fallow Deer (NFR) | **q7ulv**: Arctic Fox (NFR) |
+| 04:15 | **tokiplayz_omila**: Octopus (NFR), Husky (NFR), French Bulldog (N) | **AbbyIzCoOl1**: Albino Monkey (FR) |
+| 04:15 | **Ash_katss**: Peppermint Penguin (FR), Ring-Tailed Lemur (FR) | **1lydanielcaesar**: Cabbit (FR) |
+| 04:15 | **Liu_1278**: Teddy Bear Friend (M), Snowy Bear ×4 | **IRANIHKAK**: Rainbow Stroller |
+| 04:15 | **robloxminecraft2552**: Purrowl, Retired Egg ×3 | **xXFoxDragiXx**: Cattuccino |
+| 04:15 | **erorr1277**: Cabbit (NFR), Sugar Glider (NFR), Mini Pig (FR), Goose (FR), Goose (R), Sugar Glider (R), Sugar Glider, Cabbit, Candicorn (FR) | **kecoze**: Frost Dragon (NFR) |
+| 04:15 | **Nastya198632**: Pet Handler Pro Certificate | **00_cxy**: Reindeer Dragon ×18 |
+| 04:15 | **kxil_008**: Turtle (FR) | **Nastya198632**: Pet Handler Pro Certificate ×12 |
+| 04:15 | **MakaylaReed07**: Reindeer Dragon ×18 | **Nastya198632**: Pet Handler Pro Certificate |
+| 04:15 | **GhostFusion70965**: Fly-A-Pet Potion ×2 | **ineedmochixc**: Unicorn (N) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
