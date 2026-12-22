@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 00:11 UTC by the scrape workflow._
+_Updated 2026-12-22 00:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 00:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 50,687 | 2026-12-22T00:11 |
-| elve | 42 | 58,221 | 2026-12-22T00:10 |
+| amvgg | 42 | 50,865 | 2026-12-22T00:16 |
+| elve | 42 | 58,273 | 2026-12-22T00:16 |
 
-## AMVGG completed trades: 203,006 total
+## AMVGG completed trades: 203,032 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 46 |
+| 2026-12-22 | 72 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 00:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:06 | **meg2270**: Owl (NFR), Tiny Wings | **mimoiroblox1**: Giraffe (FR), Cabbit (NFR), Spring Bunny Hood |
-| 00:06 | **Sksisisisiskskjssja**: Chocolate Dutch Guinea Pig (R), Orangutan (NR) | **Itsmebarbie_Jw**: Fly-A-Pet Potion |
-| 00:06 | **dian_diW**: Ride-A-Pet Potion | **hieverithingm**: Panda (R) |
-| 00:06 | **KeimoKaiAlr**: Rain Cloud Hat, Angel Wings, Magic Girl Wings ×2 | **Cutepatate088**: Groundhog (MFR) |
-| 00:06 | **jestembob6**: Mrs. Whiskerpips (N) ×2, Mr. Whiskerpips, Snowy Mammoth | **sophiafushigurooo**: Ride-A-Pet Potion |
-| 00:06 | **myst3rious6**: Strawberry Shortcake Bat Dragon (FR) ×2 | **RyukkHolder**: Rainbow Maker, Fly-A-Pet Potion ×4 |
-| 00:06 | **ly_nxxlk**: Candicorn (R), Candicorn | **wannabeadragon**: Sugar Glider (FR) |
-| 00:06 | **AntydemFoxyWolfBacon**: Goose (FR), Cow (FR), Blue Cat Ear Headphones | **thomasoso12**: Hedgehog (FR), Toaster Hat |
-| 00:06 | **100doggos123**: Bush Elephant (MFR), Ring-Tailed Lemur (MFR) | **TrikruRise**: Frost Dragon (FR) |
-| 00:06 | **Doggylovertucker**: Alpaca (MFR), Spring Bunny Hood, Fly-A-Pet Potion | **rei1na3**: Giant Panda (FR), African Wild Dog (FR), Cryptid (R), Siamese Cat (R), Unicorn Horn |
-| 00:06 | **deathhrosee**: Unicorn Horn, Ice Cream Cone Hat, Pancake Stack | **lhnody**: Angel Wings, Cotton Candy Hat |
-| 00:06 | **itsGabriel_lucky682**: Reindeer Dragon ×18 | **cookie845136**: Fly-A-Pet Potion |
-| 00:06 | **TOY_BONIE1916**: Halo, Monkey King Crown, Dango Penguins (MFR), Capricorn (MFR), Strawberry Hatchlings ×2, Business Monkey (MFR), Spring Bunny Hood, 2D Doggy (M), Green Amazon (MFR), Propeller Hat, Copycat | **Gabrielpro757807**: Frostbite Bear (MFR) |
-| 00:01 | **sugardollzs**: Dango Penguins, Chihuahua ×4 | **so_imJoys**: Fly-A-Pet Potion |
-| 00:01 | **platafosa**: Ride-A-Pet Potion ×10 | **chris_0z**: Tilcayo |
+| 00:16 | **luis_juega5**: Glormy Leo (NFR) | **alex999036**: Candicorn (R) |
+| 00:16 | **marsspixie**: Cabbit ×2, Ride-A-Pet Potion ×4 | **C2pid1xx**: Fallow Deer (MFR) |
+| 00:16 | **NathanPlayz83**: Tortoiseshell Guinea Pig (MFR) | **Fairy_Dvstt**: Munchkin Cat (MFR), Rainbow Maker, Cake Friend (M), Pupcicle (M) |
+| 00:16 | **pawrcelainn**: Owlbear (NFR) | **Jemmajustslayy**: Elephant (FR), Monkey (NFR), Easter Bunny (N) |
+| 00:16 | **Dark_girl375**: Strawberry Hatchlings | **donnotinteract**: Pink Cat (FR) |
+| 00:16 | **1c34furry**: Alpaca (NFR) | **Tavorass**: Haetae (FR), 2022 Birthday Cupcake Shoes, Spring Bunny Hood |
+| 00:16 | **nnoixz**: Ride-A-Pet Potion | **gemstar1244**: Snowshoe Hare ×16 |
+| 00:16 | **stefkazzz**: Ring-Tailed Lemur (FR) | **Funnehfan_208**: Fallow Deer (R) |
+| 00:16 | **vwxsmv**: Kangaroo (NFR) ×2, Kangaroo (FR) ×2, Kangaroo (R) ×2, Elephant | **marlenciaaa**: Parrot (FR) |
+| 00:16 | **sugardollzs**: Crystal Egg ×18 | **TrixieLulamoon41**: Ride-A-Pet Potion |
+| 00:16 | **m1lxnav**: Fly-A-Pet Potion, Reindeer Dragon, Moonpine | **Boiledfoott**: Ride-A-Pet Potion ×2 |
+| 00:16 | **sleepy_s0ren**: Rose Dragon (MFR), Glormy Leo (MFR), Frost Phoenix (MFR) | **cutezxnat**: Parrot (FR) |
+| 00:16 | **marchthenewest**: Parrot (FR) | **Xx6mentos9xX**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Dalmatian, Crocodile (R), Pig (R), Santa Hat |
+| 00:16 | **En2008z**: Caterpillar (MFR), Stitches (MR) | **Sweetleoxs**: Strawberry Hatchlings (MFR) |
+| 00:16 | **TheShayway111**: Giant Cheetah Mount | **joS2MASTER**: Musk Ox (M), Frogspawn (M) |
 
 ## Elvebredd value changes: 65,918 since 2023-09-16
 
