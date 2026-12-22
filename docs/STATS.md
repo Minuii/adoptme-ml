@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 12:46 UTC by the scrape workflow._
+_Updated 2026-12-22 12:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 12:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 76,141 | 2026-12-22T12:45 |
-| elve | 42 | 85,872 | 2026-12-22T12:45 |
+| amvgg | 42 | 76,452 | 2026-12-22T12:55 |
+| elve | 42 | 86,456 | 2026-12-22T12:55 |
 
-## AMVGG completed trades: 205,219 total
+## AMVGG completed trades: 205,244 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 2,259 |
+| 2026-12-22 | 2,284 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 12:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:45 | **y0_0ntofu**: Arctic Fox, Honey Badger, Maine Coon (MFR), Matcha Cat, Ride-A-Pet Potion | **Acorn_24446**: Fairy Bat Dragon (FR) |
-| 12:45 | **melnotnel**: Angus Cow (N) | **strzberries**: Muskrat |
-| 12:45 | **Tris_someone**: Cryptid (FR) | **AntoniaMariaJR**: Undead Jousting Horse (NFR) |
-| 12:45 | **1tz_Miki**: Kookaburra (NFR), Spring Bunny Hood, Ride-A-Pet Potion | **daanz2**: Strawberry Hatchlings ×2 |
-| 12:45 | **aisksiakamxmxdm**: Candicorn (MFR), Rainbow Maker, Ride-A-Pet Potion | **Swan_Couture**: Bush Elephant (MFR), 2022 Birthday Confetti Cannon |
-| 12:45 | **PrincessA1496**: Reindeer Dragon ×15 | **f1_xx1**: Rainbow Stroller |
-| 12:45 | **Luna_Loud096**: Black Springer Spaniel (NR) | **ALINA_NASTA123**: Fly-A-Pet Potion ×2 |
-| 12:45 | **Sugar_theduck**: Rose Quartz Glow Mega Neon Paint, Easter Egg Friends | **truIyfiona**: Lebkuchilla |
-| 12:45 | **clalouetciedh**: Dragonfly ×18 | **GabbrietteBechteI**: Ride-A-Pet Potion |
-| 12:45 | **11Bysinka11**: Ride-A-Pet Potion | **L1ndoB1ndo**: Pomeranian (N) ×2, Pomeranian, Count Slothula, Aztec Egg ×2, Fire Foal (N), Admin Abuse Egg ×2 |
-| 12:45 | **1vKelly**: Strawberry Hatchlings | **ttsambabs01**: Lebkuchilla ×7 |
-| 12:45 | **svetap112233**: Happy Duckling (FR) | **bl0odyr0ar**: Fly-A-Pet Potion |
-| 12:45 | **Adore_IvaXx**: Alley Cat, Ride-A-Pet Potion | **1LoveCattts**: Candy Hare, Yule Log Dog, Ezo Flying Squirrel (N) |
-| 12:45 | **a07lwl**: Pupcicle ×3 | **Adore_Pandaz**: Ride-A-Pet Potion |
-| 12:45 | **q0wwzxp**: Cabbit (FR), Kangaroo (NFR), Turtle (FR) ×2, Kangaroo (FR), Crocodile (FR), Fly-A-Pet Potion | **peachspins**: Parrot (FR) |
+| 12:55 | **AD0RBSMARI**: Golden Gift | **IDFeelAnything**: 2022 Birthday Party Hat |
+| 12:55 | **Tuelucky13**: Ride-A-Pet Potion | **cinnnaabun**: Boohoo (M) |
+| 12:55 | **Uoooooorrrrr3**: Fly-A-Pet Potion, Ride-A-Pet Potion ×6 | **WENZXX2**: Lion Cub (FR) |
+| 12:51 | **AsianIceCold**: Hamster (R), Retired Egg ×17 | **deiliahxo**: Ride-A-Pet Potion |
+| 12:51 | **petrushosz_132**: Skelicorn ×3, Stray Cat Dragon ×2, Zodiac Minion Chick | **deiliahxo**: Ride-A-Pet Potion |
+| 12:51 | **Elfwomen246**: Haetae | **chris_0z**: Fairy Bat Dragon (FR), Kangaroo (FR), Candicorn (FR), Elephant (FR), Munchkin Cat, Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
+| 12:51 | **oursomeday**: Goat (MFR), Tortuga de la Isla (MFR), Rose Dragon (MFR), Siamese Cat (MFR) | **Tibigu123**: Pelican (MFR), Shark Puppy (R), Moonbeam Butterfly |
+| 12:51 | **hotta_whp**: Rainbow Stroller, Cracked Egg | **opkvbdw**: Ride-A-Pet Potion |
+| 12:51 | **ugor1985**: Siamese Cat (MFR), Mini Pig (FR), Ice Cream Hermit Crab (MFR), Honey Badger (NR), Ice Cream Cone Hat | **AvaCometfish961**: Frost Dragon (FR) |
+| 12:51 | **Chicken_Drumsticksss**: Crystal Egg ×18 | **LDRMoneyPowerGlory**: Ride-A-Pet Potion |
+| 12:51 | **biyafleurxadm**: Crystal Egg ×18 | **I_LoveLIAM00**: Ride-A-Pet Potion |
+| 12:51 | **majax1867**: Peppermint Penguin (NFR) | **jiigu0**: Latte Kitsune (MFR), Flaming Fox (MFR), Unicorn Horn |
+| 12:51 | **Kgell777**: Candicorn (NFR), Cuddly Candle (R), Dragonfruit Fox, Fly-A-Pet Potion | **SyndromGG**: Jester Dragon (NFR), Copycat (NFR) |
+| 12:51 | **ljwempire777**: Tarsier (M) | **userfin3**: Matcha Cat (FR) |
+| 12:51 | **omeIody**: Owl (MFR), Cow (FR), Toaster Hat | **selfisho_0**: Owl (NFR), Crow (MFR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
