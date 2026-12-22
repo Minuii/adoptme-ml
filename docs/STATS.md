@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 17:41 UTC by the scrape workflow._
+_Updated 2026-12-22 17:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 17:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 86,180 | 2026-12-22T17:41 |
-| elve | 42 | 97,932 | 2026-12-22T17:40 |
+| amvgg | 42 | 86,372 | 2026-12-22T17:45 |
+| elve | 42 | 97,950 | 2026-12-22T17:46 |
 
-## AMVGG completed trades: 206,533 total
+## AMVGG completed trades: 206,574 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 3,573 |
+| 2026-12-22 | 3,614 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 17:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:41 | **minismudgepanda**: Latte Kitsune | **Chancey_Kawaii**: Moose Calf |
-| 17:41 | **PrensBuzTaha**: Alpaca (R) | **Lizo_queenn**: Chocolate Chip Bat Dragon (FR), Hare (R) |
-| 17:41 | **Dollxcod**: Snowshoe Hare, Tarsier, Seagull, Clover Cow | **adoptmejourney83**: Burger Boots |
-| 17:41 | **dollipawies**: Gemstone Egg, Crystal Egg ×8, Snowy Mammoth | **neonrxse**: Ride-A-Pet Potion |
-| 17:41 | **Pookie_bearrrxxo**: Ride-A-Pet Potion, Snowshoe Hare (M) | **Whitecandy001**: Hare |
-| 17:41 | **guybrain284910**: Snowy Cookie ×3 | **Peaches782014**: Choco Penguin (N) |
-| 17:41 | **FiresMiress**: Turtle (FR), Bat Dragon Sticker | **sleepy_s0ren**: Turtle (FR) |
-| 17:41 | **IXaviq**: Fairy Bat Dragon (FR) | **grijfe8r**: Fly-A-Pet Potion ×13 |
-| 17:41 | **ADORBSXREMY**: Shark Puppy (MFR), Jellyfish (MFR), Unicorn Backpack, Spring Bunny Feet | **nfrlilly**: Frost Dragon (FR) |
-| 17:36 | **0nlyMeBri**: Dragonfruit Fox (MFR), Bunny Swirl (MFR), Ride-A-Pet Potion ×4, Unicorn Backpack | **bunnypriincess6767**: Latte Kitsune (MFR) |
-| 17:36 | **FiresMiress**: Sugar Glider (R), Ride-A-Pet Potion | **AmvggPi0n41K**: Turtle (FR), Arctic Fox (R) |
-| 17:36 | **angelicvvx**: Fly-A-Pet Potion, Ride-A-Pet Potion, Spring Bunny Nose, Harp Seal | **realpdrilla1**: S'mores Raccoon, Therapy Dog (M) |
-| 17:36 | **Eugenia873**: Alpaca (R) | **Dawnavae**: Candicorn (NFR), Cotton Candy Hat |
-| 17:36 | **princess_pizzanice**: Goose (R), Hare (MFR), Fly-A-Pet Potion | **ThePrincessGamerYTC**: Evil Unicorn (FR) |
-| 17:36 | **Zukiemido_07**: Reindeer Dragon ×10 | **BritainsCookie**: Ride-A-Pet Potion |
+| 17:45 | **GabbrietteBechteI**: Cryptid (NFR) | **Dawnavae**: Giant Panda (FR), Hedgehog (FR), Spring Bunny Hood |
+| 17:45 | **4ngelicCanibal**: Praying Mantis ×3, Ringmaster Gibbon | **Altapok83**: Burger Bear |
+| 17:45 | **Thomla13**: Tuxedo Cat (MFR), Puffer Fish (MR) | **DOLORS18**: Crocodile (NFR) |
+| 17:45 | **Ggyyuhhhj**: Poodle (N) ×3, Chocolate Labrador (N) ×3, Rabbit (N) ×2, Parakeet (N) ×2, Bunny (N), Alicorn, Camel (N) | **jellyfish1248396**: Ride-A-Pet Potion |
+| 17:45 | **2_1112210**: Goose (FR), Siamese Cat (FR), Ride-A-Pet Potion ×3, Kitty Biscuit ×2 | **1tzMee_Tia**: Cow (NFR) |
+| 17:45 | **ImSorryDidIWin**: Owl (FR) | **Swan_Couture**: Candicorn (MFR), Rainbow Maker, Ride-A-Pet Potion, Banana Hat |
+| 17:45 | **puIs9r**: Chocolate Dutch Guinea Pig | **Hanakai46**: Dragonfruit Fox |
+| 17:45 | **TrapitaAlexa**: Peppermint Penguin (R), Crocodile (FR) | **GrindAccount_N1**: Giant Gold Scarab (NR), Green Butterfly (N), Lebkuchilla (M) |
+| 17:45 | **hyr9fw**: Cow (FR), Sugar Glider (FR), Turtle (FR) | **higuysitskobe**: Sugar Glider (NFR) |
+| 17:45 | **aisha_Xu**: Black Dog (M), Dire Wolf (M), Tanuki (N), Koala (R), Mahi Mahi (NR), Jiggly Jerboa (M), Jacobin Pigeon (M), Gecko Ducky (M), Kaijunior (N), Badger (N), Jacobin Pigeon (N) | **Milk2097eieu**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×3 |
+| 17:45 | **guineapig15678**: Dragonfruit Fox (NFR) | **cat_lover14q**: Reindeer Dragon (MFR), Fly-A-Pet Potion |
+| 17:45 | **Aesthetic_baconUwU19**: Tilcayo | **Aesthetic_Ariella**: Tiny Wings |
+| 17:45 | **Xv_re**: Cryptid (FR), Strawberry Hatchlings ×2, Unicorn Horn, Tiny Wings, Strawberry Hat | **NItotheKA**: Giant Panda (FR) |
+| 17:45 | **artennt**: Goose (NFR), Cow (FR), Burger Bear (MR), Rain Cloud Hat | **atg1006**: Parrot (FR) |
+| 17:45 | **Restthethought**: Ride-A-Pet Potion ×2 | **cxrlos_tungsaur**: Snowshoe Hare (M) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
