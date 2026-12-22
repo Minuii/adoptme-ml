@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 10:11 UTC by the scrape workflow._
+_Updated 2026-12-22 10:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 10:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 70,954 | 2026-12-22T10:11 |
-| elve | 42 | 80,206 | 2026-12-22T10:11 |
+| amvgg | 42 | 71,112 | 2026-12-22T10:15 |
+| elve | 42 | 80,241 | 2026-12-22T10:16 |
 
-## AMVGG completed trades: 204,726 total
+## AMVGG completed trades: 204,730 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 1,766 |
+| 2026-12-22 | 1,770 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,6 +39,10 @@ _Updated 2026-12-22 10:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:15 | **bananage_07**: Cow (NFR) ×2, Crocodile (NFR), Cow (FR) ×2, 2022 Birthday Party Horn, Fly-A-Pet Potion ×3 | **Yakubiso**: Frost Dragon (FR) |
+| 10:15 | **FlickCod32015**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **Mnenormalno_0**: Unicorn (MFR) |
+| 10:15 | **sugardollzs**: Crystal Egg ×18 | **Axe1oyy**: Ride-A-Pet Potion |
+| 10:15 | **Ethtown123**: Flaming Fox (MFR) | **Auds191102**: Royal Corgi (MFR) |
 | 10:11 | **kittynaam**: Goose (R), Onza (M) | **Aplicator312**: Elephant (FR), Swan (NFR), Kangaroo (FR) |
 | 10:11 | **Albino4ka_1111**: Arctic Fox | **Hronfuzz1045**: Jester Dragon (R), Ride-A-Pet Potion ×3, Fly-A-Pet Potion |
 | 10:11 | **RobloxLove_4ever**: Lebkuchilla | **romisits1573**: Crystal Egg ×15 |
@@ -50,10 +54,6 @@ _Updated 2026-12-22 10:11 UTC by the scrape workflow._
 | 10:06 | **Belle_love888**: Musk Ox | **akusayang275**: Crystal Egg ×9 |
 | 10:06 | **userulikk**: Cow (NFR) | **Mariyansofi**: Cow (FR), Turtle (FR), Munchkin Cat, Ride-A-Pet Potion ×2 |
 | 10:06 | **Mariyansofi**: Candicorn (FR), Fly-A-Pet Potion ×5 | **Crystal_andLisa**: Turtle (FR) |
-| 10:06 | **likecutie23**: Strawberry Shortcake Bat Dragon (FR) ×2 | **NoCakeXD**: Tilcayo (N) ×2, Tilcayo |
-| 10:06 | **Noren130**: Turtle (FR), Brown Springer Spaniel (MR) | **dianka_roblox0**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×6, German Shepherd (MR) |
-| 10:06 | **frankiex804**: Reindeer Dragon ×14 | **CharleneLikeDucks**: Ride-A-Pet Potion |
-| 10:06 | **L0V3L1MXTTY**: Fly-A-Pet Potion, Cracked Egg ×2 | **frankiex804**: Reindeer Dragon ×18 |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
