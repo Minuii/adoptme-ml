@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 08:01 UTC by the scrape workflow._
+_Updated 2026-12-22 08:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-22 08:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 66,834 | 2026-12-22T08:01 |
-| elve | 42 | 75,817 | 2026-12-22T08:01 |
+| amvgg | 42 | 67,134 | 2026-12-22T08:11 |
+| elve | 42 | 76,223 | 2026-12-22T08:10 |
 
-## AMVGG completed trades: 204,407 total
+## AMVGG completed trades: 204,424 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-22 | 1,447 |
+| 2026-12-22 | 1,464 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
 | 2026-12-19 | 6,357 |
@@ -39,21 +39,21 @@ _Updated 2026-12-22 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:55 | **JAYKEYUU**: Border Collie (R), Shark Puppy (R) | **Lslsn998**: Turtle (FR) |
-| 07:55 | **peperonibltya**: Fairytale Egg ×17, Snowy Bear | **ferxfermary**: Gemstone Egg |
-| 07:55 | **1an4hn**: Cracked Egg ×5 | **SHIBUYAXDDD**: Shiba Inu ×2 |
-| 07:55 | **teddycutie7**: Golden Lettuce | **candicorn24hrs**: Fly-A-Pet Potion |
-| 07:55 | **hdhvdyjx**: Moon Rabbit | **liavril**: Little Lamb (M) |
-| 07:55 | **1GhosT2Face3**: Strawberry Hatchlings (FR), Arctic Fox (FR), Ride-A-Pet Potion, Diamond Albatross, Harp Seal, Fossil Egg | **xent_77**: Fairy Bat Dragon (FR) |
-| 07:55 | **yari_rblx**: Red Dutch Guinea Pig, Black Springer Spaniel | **evochkkaq**: Millionaire Mansion |
-| 07:55 | **yeetimaheadout7**: Pig (R), Munchkin Cat (R), Pig, Hare, Alley Cat (R), Christmas Pudding Pup | **Itsjustchaeeun**: Cabbit (FR) |
-| 07:55 | **zzxlt1**: Ginger Cat (MR), Dango Penguins, Dragonfruit Fox | **baim_mm298**: Matcha Cat |
-| 07:55 | **ONLY_ADOPTMEYTKO**: Dancing Dragon (FR) | **DeepIn_YourSolace**: Rainbow Dragon (FR) |
-| 07:55 | **MissLadybug611**: Sushi Penguin ×2 | **Weatherboy282**: Fly-A-Pet Potion |
-| 07:55 | **not_vieza**: Ice Cream Cone Hat, Snowball Pet (NR), Ride-A-Pet Potion | **MikuDumpIkr**: Tilcayo |
-| 07:55 | **Cookie_lover13232**: Lebkuchilla | **killerman_xd1**: Reindeer Dragon ×9 |
-| 07:55 | **leblancc99**: Strawberry Shortcake Bat Dragon (FR) | **08catman07**: Velocirooster (MFR) |
-| 07:55 | **89762348726379420839**: Spring Bunny Hood, Spring Bunny Nose ×2, Burger Boots, Tortoiseshell Guinea Pig, Hare, Spring Bunny Feet | **iv2yec**: 2022 Birthday Party Hat |
+| 08:06 | **GhostFusion70965**: Fly-A-Pet Potion ×2 | **FoxyChanU3U**: Unicorn (N) |
+| 08:06 | **deadlydebutante**: Pig (R), Strawberry Hatchlings (R), Strawberry Hatchlings ×3, Strawberry Penguin (R), Unicorn (NFR), Unicorn (NR), Unicorn (MFR) | **0Neizvestnost0**: Cow (FR), Sugar Glider (FR) |
+| 08:06 | **ldfeeode**: Cabbit (FR), Sugar Glider (FR), Turtle (FR), Peppermint Penguin (R), Hedgehog (R), Hedgehog | **Unicorn_ziqing**: Frost Dragon (FR) |
+| 08:06 | **Hungry_Sleppy**: Cryptid (R), Arctic Dusk Dragon, Ride-A-Pet Potion | **wolf20302035**: Evil Unicorn (FR) |
+| 08:06 | **fIuorines**: Angel Wings, Rain Cloud Hat, 2022 Birthday Cupcake Shoes, Tiny Wings, Ride-A-Pet Potion ×3 | **ziasantos12**: Rainbow Maker |
+| 08:06 | **candih3arted**: Latte Kitsune (R), Red Dutch Guinea Pig (R), Koi Carp | **aisha_Xu**: Zombie Wolf (NFR) |
+| 08:06 | **77iixll**: Vanilla Penguin | **Dontrymeomm**: Ride-A-Pet Potion |
+| 08:06 | **sincebravery**: Turtle (FR), Shark Puppy, Pancake Stack | **sugar_lover61**: Alpaca (R) |
+| 08:06 | **HuGe_123cAt**: Halloween Black Axe Guitar Accessory ×2 | **Werewolves_74**: Ride-A-Pet Potion ×3 |
+| 08:06 | **BlockGiga305**: Skelicorn ×18 | **xzvojz**: Pet Handler Pro Certificate |
+| 08:06 | **89762348726379420839**: Lebkuchilla, Frostbite Cub | **Main_ofroblox4433**: Spring Bunny Feet |
+| 08:06 | **Omar2002548**: Inspector Sherbet Bus | **Xiarra_lovieesss**: Snow Globe Box ×4 |
+| 08:06 | **PrincessA1496**: Reindeer Dragon ×15 | **Joey10_tt**: Rainbow Stroller |
+| 08:06 | **Backupacc67770**: Happy Clam (R), Pineapple Owl | **apppoying0409**: Husky Sled, Snowblower Toboggan, Hoverboard, Banana Car, Unicorn Zombie Ponycycle, Wizard Caravan, Candy Snowmobile, Clown Car, Sunrise Hang Glider, Rainbow Wand, Banana Plush, Orbweaver Glider |
+| 08:06 | **FruityDaSooty**: Chipmunk (MR), Lebkuchilla ×8 | **higuysitskobe**: Bunny Swirl (M) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
