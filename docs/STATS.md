@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 13:01 UTC by the scrape workflow._
+_Updated 2026-12-23 13:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 13:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 75,445 | 2026-12-23T13:01 |
-| elve | 43 | 84,573 | 2026-12-23T13:01 |
+| amvgg | 43 | 75,763 | 2026-12-23T13:11 |
+| elve | 43 | 85,080 | 2026-12-23T13:10 |
 
-## AMVGG completed trades: 210,336 total
+## AMVGG completed trades: 210,372 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 2,175 |
+| 2026-12-23 | 2,211 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 13:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:01 | **qxzwo0**: Unicorn Horn, Rain Cloud Hat, Goth Shoes, Banana Hat, Ride-A-Pet Potion ×4 | **Yasaas13**: Goose (FR) |
-| 13:01 | **itsbeaspeciale**: Goose | **slllp080209**: 2022 Birthday Cake ×2 |
-| 13:01 | **kttyghoulx**: Nebula Snake (N) | **kourabies31415**: Candy Cane Mega Neon Paint |
-| 13:01 | **Lelofien**: Chocolate Chip Bat Dragon (FR) | **nuggets0162**: Candy Cane Snail (MR), Ram (MR) |
-| 13:01 | **fisyach**: Field Mouse (NR) | **SkaterPlayzQueen2016**: Candicorn (FR) |
-| 13:01 | **xR0S4Xx**: Shark Puppy (FR) | **JayceY86**: Arctic Fox (FR), Ride-A-Pet Potion ×2 |
-| 13:01 | **Copyology**: Cow (FR), Turtle (FR) ×2 | **jokemareirm56**: Matcha Cat (MR), Fly-A-Pet Potion |
-| 13:01 | **ZenRaion**: Cow (NR), Frost Fury (NFR), Kangaroo (NFR), Turtle (FR), Turtle (NFR) | **Zolombo7**: Owl (FR) |
-| 13:01 | **hyr9fw**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR), Arctic Fox | **KiaXias**: Turtle (NFR) ×3 |
-| 13:01 | **V3natordZBoltL123618**: Wood Pigeon (N) | **xXLove_SunWukongXx**: Goat |
-| 13:01 | **RBstela**: Candicorn (R), Arctic Fox | **vlados_krash**: Tortuga de la Isla (NFR) |
-| 13:01 | **shevqn**: Pupcicle (N) | **Deezpois**: Fly-A-Pet Potion |
-| 13:01 | **Sharkpuppytofrost**: Violet Butterfly (N) | **albina_52uwu**: Fly-A-Pet Potion ×3 |
-| 13:01 | **syavcas**: Kangaroo (FR) | **MapleLull**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion |
-| 13:01 | **Illitfofasbr2**: Arctic Reindeer (FR) | **alwaysaspy07**: Cupid Dragon (NFR), Strawberry Tortle |
+| 13:11 | **human4691236**: Frost Dragon (FR), Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR) ×3, Strawberry Shortcake Bat Dragon (R), Strawberry Shortcake Bat Dragon, Chocolate Chip Bat Dragon (FR) ×4, Chocolate Chip Bat Dragon | **enokipiki**: Bat Dragon (FR) |
+| 13:11 | **ZidronCOl**: Alicorn (FR) | **XxM15_xX**: Ride-A-Pet Potion |
+| 13:11 | **darina_2011m**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **Den_Rus123**: Strawberry Hatchlings |
+| 13:11 | **KOKLETKAr**: Wailing Mr. Whiskerpips Sticker, Winter Deer Family Sticker | **noor_san0**: Dinner Discourse Cat Sticker |
+| 13:11 | **mira112709**: Starfish ×18 | **Safka221**: Gemstone Egg |
+| 13:11 | **Ayla_Leonie**: Albino Monkey (MFR) | **ADOPTME_TRADE596**: Yeti (MFR), Strawberry Hatchlings (MFR), Spring Bunny Nose |
+| 13:11 | **Cutepatate088**: Strawberry Hatchlings (FR), Strawberry Hatchlings ×3 | **Starrymuraa**: Strawberry Hatchlings (N) |
+| 13:11 | **wa0yss**: Field Mouse (R), Ride-A-Pet Potion | **chickchickboom101**: Ring-Tailed Lemur (FR) |
+| 13:11 | **strawberrz_pie**: Cow (NFR), Pretty Pony (MR), Dragonfruit Fox (MFR), Blue Ringed Octopus (MFR), Spring Bunny Hood, Spring Bunny Feet | **enokipiki**: Shark Puppy (MFR) |
+| 13:06 | **Svitlanasve**: Hedgehog (FR), Latte Kitsune, Silly Duck | **Elal2932**: Strawberry Hatchlings (FR) ×2, Strawberry Hatchlings (F), Strawberry Hatchlings (R) ×2, Frost Fury (FR) ×7 |
+| 13:06 | **b1beHw4tzurnim**: Fly-A-Pet Potion ×3 | **Oliver20717**: Unicorn (NFR) |
+| 13:06 | **loiol1004**: Rattlesnake (N), Bison (N) ×2, Old King Coal (N), Dragonfly, Bee, Jacobin Pigeon ×3, General Sheepdog (N), General Sheepdog ×3, Gummy Guana (N), Gummy Guana | **Milk2097eieu**: Fly-A-Pet Potion ×2 |
+| 13:06 | **b1beHw4tzurnim**: Fly-A-Pet Potion ×3 | **estetik_gerl23236**: Unicorn (NFR) |
+| 13:06 | **Jungkook12647**: Chocolate Dutch Guinea Pig | **2ktay_3637**: Lebkuchilla |
+| 13:06 | **Kurapikx_Kxrta**: Hamster (MFR), Rosy Maple Moth (MFR) | **liannastars_love**: Burger Bear (MFR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
