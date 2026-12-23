@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 06:01 UTC by the scrape workflow._
+_Updated 2026-12-23 06:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 06:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 61,943 | 2026-12-23T06:01 |
-| elve | 43 | 69,196 | 2026-12-23T06:01 |
+| amvgg | 43 | 62,275 | 2026-12-23T06:11 |
+| elve | 43 | 69,628 | 2026-12-23T06:10 |
 
-## AMVGG completed trades: 209,171 total
+## AMVGG completed trades: 209,189 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 1,010 |
+| 2026-12-23 | 1,028 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 06:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:01 | **Omar2002548**: Strawberry Hatchlings ×4, Spring Bunny Feet | **shesheshy**: Strawberry Hatchlings (N) |
-| 06:01 | **atweakk**: Werewolf (FR), Werewolf (R) ×3, Copycat | **Omar2002548**: Lava Dragon (MFR) |
-| 06:01 | **Stylish0Ryze08**: Candicorn (NFR) | **manon_meretreal**: Frost Phoenix (MFR), Nessie (FR), Fly-A-Pet Potion |
-| 06:01 | **Containeringranch**: Mermicorn (R), Jester Dragon (FR), Ride-A-Pet Potion | **AutoHasRisen**: Sugar Glider (FR) |
-| 06:01 | **CaressaBoba**: Snowy Walrus (M) | **Keirywkzxn**: Pet Handler Pro Certificate |
-| 06:01 | **ZeiricX**: Cow (FR) ×2, Ride-A-Pet Potion, Pet Handler Pro Certificate | **ivrquiz**: Cow (NFR) |
-| 06:01 | **renleaf090640**: Goose (FR), Mini Pig (R) | **Ameprosita_5**: Cryptid (FR) |
-| 06:01 | **vryxsian**: Pet Handler Pro Certificate | **Lia_zapasoweKonto**: Ride-A-Pet Potion ×2 |
-| 06:01 | **aumanpu**: Ride-A-Pet Potion ×7 | **heladitoooUnU**: Fly-A-Pet Potion ×4 |
-| 06:01 | **13k_xDevilz**: Turtle (FR) | **roblox_user_7839744158**: Siamese Cat (FR) |
-| 06:01 | **gosyll189**: Spring Bunny Nose | **Unkn0wn_R3y**: Pancake Stack |
-| 06:01 | **zflic_55**: Cotton Candy Hat ×2 | **samanta_lapendex**: Pet Handler Pro Certificate |
-| 06:01 | **deathhrosee**: Turtle (NFR), Unicorn Horn, Rain Cloud Hat, Fly-A-Pet Potion | **crybabydoIl**: Ring-Tailed Lemur (MFR) |
-| 06:01 | **Matt_Proofs**: Caelum Cervi (FR), Matcha Cat (FR), Matcha Cat, Field Mouse (FR), Midnight Dragon (R), Latte Kitsune (R), T-Rex (F), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **M4RISASVIBEXO**: Candicorn (NFR) |
-| 06:01 | **FruityDaSooty**: Peppermint Penguin | **Its0bvsteph**: Fairy Bat Dragon |
+| 06:11 | **AutoHasRisen**: Cow (FR), Turtle (FR), Cabbit | **ABJ_207Xx**: Evil Unicorn (FR) |
+| 06:11 | **Trop1cxlMe1on**: Sheeeeep (MFR), Orange Butterfly (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **youchi_nagi**: Tortuga de la Isla (MFR) |
+| 06:11 | **itsmerainbowrainn**: Ostrich (MR) | **cutepinksugardelite**: Fly-A-Pet Potion ×3 |
+| 06:11 | **67sohb**: Tilcayo | **aumanpu**: Fly-A-Pet Potion ×4 |
+| 06:11 | **iamnoonetobehere**: Goose (R), Goose, Cabbit, Alley Cat | **Ananananmeme**: Crocodile (MFR) |
+| 06:11 | **itspartytime097**: Snowshoe Hare ×16 | **thatdolly_gurl**: Ride-A-Pet Potion |
+| 06:11 | **jesus_yt299**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **Cha13ty**: Peacock (NR) |
+| 06:11 | **royalrobloxianplazz**: Teddy Bear Friend (M), Clockwork Mouse (M) | **chickchickboom101**: Classic Trade Stand, Magic House Door |
+| 06:11 | **Teacup_sama**: Parrot (FR), Frost Dragon (FR), Dalmatian (FR), Goose (FR), Cow, Ram (MFR), Harp Seal (MFR), Cow (FR), Siamese Cat (R), Shrew (MFR), Pink Cat (NFR), Siamese Cat | **qlltm**: Bat Dragon (FR) |
+| 06:11 | **FACTYOU_55**: Reindeer Dragon ×12 | **adelee017**: Ride-A-Pet Potion |
+| 06:11 | **novoan5**: Haetyphoon (M), Solaris (R) | **bermido80**: Solaris (MFR) |
+| 06:11 | **Baldyellowwoman**: Owl (FR) | **Um_HelloImAperson**: Strawberry Shortcake Bat Dragon (FR) ×5 |
+| 06:11 | **Sweetleoxs**: Rain Cloud Hat | **Chowiwier**: Bush Elephant (FR) |
+| 06:11 | **ThatMonkey461**: Lebkuchilla (N) | **NOBIIIEEE11**: Frost Fury |
+| 06:11 | **RipTimesX**: Aurora Fox (MFR), 2022 Birthday Party Horn | **Meown_ii**: Owlbear (MFR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
