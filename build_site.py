@@ -7,6 +7,7 @@ import functools, gzip, json, statistics
 from urllib.parse import quote
 from pathlib import Path
 
+from offer_cache import per_day, signature_of
 from scraper import DATA, GG_SNAP, ELVE_SNAP, NOT_ITEMS, amvgg_variants, elve_canonical, item_key as key, lines
 
 SITE = Path(__file__).parent / "site"
@@ -145,6 +146,7 @@ def complete(h, now):
     return bool(h) and now is not None and abs(h[-1][1] - now) <= now * .01
 
 
+@functools.lru_cache(maxsize=None)  # Elvebredd's are needed twice (value history, track record); callers don't change them
 def snapshot_values(source, folder=None):
     """[(time "YYYY-MM-DDTHH:MM", {item key: {variant: value}})] for every snapshot file, oldest first.
     folder: another folder of whole-list copies in the same format (data/elve_archive: archived copies, named by capture time)."""
@@ -278,9 +280,14 @@ hourly = Counter(t["first_seen"][:13] for t in trades if t["first_seen"][:16] >=
 snaps = {s: sorted((DATA / "values" / s).glob("*.json.gz")) for s in ("elve", "amvgg")}
 
 
-def bot_ads(source, days):
-    """Offers the bot collected in the last `days` days, one per listing id (Elvebredd listings reappear when renewed)."""
-    cut, seen = ago(days), {}
+ACT_DAYS = 7  # the item pages' activity window
+
+
+@functools.lru_cache(maxsize=None)
+def bot_ads(source):
+    """Offers the bot collected in the last ACT_DAYS days, one per listing id (Elvebredd listings reappear when renewed),
+    and how many different ones were posted in the last 24 h."""
+    cut, cut_24h, seen, last_24h = ago(ACT_DAYS), ago(1), {}, set()
     for d in sorted((DATA / "ads" / source).glob("20*")):
         if d.name < cut[:10]:
             continue
@@ -289,10 +296,12 @@ def bot_ads(source, days):
                 a = json.loads(line)
                 if a["t"][:16] >= cut:
                     seen[a["id"]] = a
-    return list(seen.values())
+                    if a["t"][:16] >= cut_24h:
+                        last_24h.add(a["id"])
+    return list(seen.values()), len(last_24h)
 
 
-ads_24h = sum(len(bot_ads(s, 1)) for s in ("amvgg", "elve"))
+ads_24h = sum(bot_ads(s)[1] for s in ("amvgg", "elve"))
 
 stats = {
     "built": now.isoformat(timespec="minutes"),
@@ -343,7 +352,7 @@ ads.sort(key=lambda a: a[1], reverse=True)
 print(len(ads), "ads,", len(tokens), "item tokens,", round((SITE / "ads.json").stat().st_size / 1e6, 2), "MB")
 
 # ---- Item pages: trade activity per item, last 7 days (items only; no trader names or ids) ----
-ACT_DAYS, RECENT = 7, 5
+RECENT = 5
 
 
 @functools.lru_cache(maxsize=None)  # items is final by now; ~10M calls on a few thousand (name, badges) pairs
@@ -441,7 +450,7 @@ print("most traded:", {p: (v["trades"], len(v["rows"])) for p, v in traded_out["
 
 ads_n = {}
 for src, code in (("amvgg", "A"), ("elve", "E")):
-    xs = bot_ads(src, ACT_DAYS)
+    xs = bot_ads(src)[0]
     ads_n[code] = len(xs)
     seen_post = set()  # an item counts once per poster per day per side (repeat posts and spam don't pile up)
     for a in xs:
@@ -476,36 +485,38 @@ def week_of(day):  # the Monday starting the ISO week of a "YYYY-MM-DD" day
 
 
 DEM_FROM = week_of("2026-10-01")  # the chart starts in October 2026 (user request: earlier weeks are a thin sample)
-dem_n, dem_tot, posted, sighted = Counter(), Counter(), set(), set()
-for src, code in (("amvgg", "A"), ("elve", "E")):
-    for f in sorted((DATA / "ads" / src).glob("*/*.jsonl.gz")):
-        # day folders are named YYYY-MM-DD, backfill files YYYY-MM: skip whole files from before the chart's first week
-        if (f.stem.split(".")[0] if f.parent.name == "backfill" else f.parent.name) < DEM_FROM[:7]:
+
+
+def day_demand(rows):
+    """One day's mentions: {(item key, kind, site, wanted 0 / offered 1): count}."""
+    n, posted, sighted = Counter(), set(), set()
+    for code, a in rows:
+        if (code, a["id"], a["t"]) in sighted:  # the bot and the backfill can both hold a sighting
             continue
-        try:
-            with gzip.open(f, "rt", encoding="utf-8") as fh:
-                for line in fh:
-                    a = json.loads(line)
-                    day = a["t"][:10]
-                    if day < DEM_FROM:
-                        continue
-                    if (code, a["id"], a["t"]) in sighted:  # the bot and the backfill can both hold a sighting
-                        continue
-                    sighted.add((code, a["id"], a["t"]))
-                    who = a.get("owner") or ("ad", a["id"])
-                    for side, slot in (("get", 0), ("give", 1)):  # 0 = wanted (asked for), 1 = offered
-                        for k, v in {vk(*x.split("|", 1)) for x in a[side] if not x.startswith("#") and "|" in x}:
-                            if v is None:
-                                continue
-                            kind = v[0] if v != "v" else "v"
-                            if (code, who, day, slot, k, kind) in posted:
-                                continue
-                            posted.add((code, who, day, slot, k, kind))
-                            dem_n[k, kind, code, day, slot] += 1
-                            dem_tot[code, day, slot] += 1
-        except (EOFError, OSError, json.JSONDecodeError):
-            pass  # a file still being written: keep the lines read so far
-del posted, sighted
+        sighted.add((code, a["id"], a["t"]))
+        who = a.get("owner") or ("ad", a["id"])
+        for side, slot in (("get", 0), ("give", 1)):  # 0 = wanted (asked for), 1 = offered
+            for k, v in {vk(*x.split("|", 1)) for x in a[side] if not x.startswith("#") and "|" in x}:
+                if v is None:
+                    continue
+                kind = v[0] if v != "v" else "v"
+                if (code, who, slot, k, kind) in posted:
+                    continue
+                posted.add((code, who, slot, k, kind))
+                n[k, kind, code, slot] += 1
+    return dict(n)
+
+
+# day folders are named YYYY-MM-DD, backfill files YYYY-MM: skip whole files from before the chart's first week
+dem_files = [(code, f) for src, code in (("amvgg", "A"), ("elve", "E")) for f in sorted((DATA / "ads" / src).glob("*/*.jsonl.gz"))
+             if (f.stem.split(".")[0] if f.parent.name == "backfill" else f.parent.name) >= DEM_FROM[:7]]
+# finished days come from the cache; it starts over when an item is added or changes category, or the code changes
+dem_sig = signature_of(__file__, sorted((k, it["cat"] == "pets" and not it.get("single")) for k, it in items.items()))
+dem_n, dem_tot = {}, Counter()
+for day, counts in per_day("demand", dem_files, DEM_FROM, day_demand, dem_sig).items():
+    for (k, kind, code, slot), n in counts.items():
+        dem_n[k, kind, code, day, slot] = n
+        dem_tot[code, day, slot] += n
 dem_days = sorted(d for d in {d for _, d, _ in dem_tot} if d >= DEM_FROM)
 di = {d: i for i, d in enumerate(dem_days)}
 dem_items = defaultdict(lambda: defaultdict(lambda: defaultdict(dict)))

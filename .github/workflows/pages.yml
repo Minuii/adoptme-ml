@@ -4,7 +4,7 @@ on:
   # Rebuilt after every scrape run (every 15 minutes; GitHub's own `schedule:` never fires for this repo), on site edits, or by hand.
   push:
     branches: [main]
-    paths: [site/**, build_site.py, build_offers.py, track_record.py, data_check.py]  # forecast.yml dispatches a rebuild after each daily forecast
+    paths: [site/**, build_site.py, build_offers.py, offer_cache.py, track_record.py, data_check.py]  # forecast.yml dispatches a rebuild after each daily forecast
   workflow_dispatch:
 
 permissions:
@@ -19,7 +19,7 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 14  # ~5 min; a build without the offer cache takes longer. The next build starts at +15
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
@@ -28,9 +28,28 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
+      # Finished days of offers, worked out by earlier builds (offer_cache.py). Saved once an hour: builds in between only
+      # redo today. Safe to lose: without it the same site is built, just slower. The code checks what is still valid.
+      - name: Hour for the cache key
+        id: hour
+        run: echo "h=$(date -u +%Y-%m-%dT%H)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/restore@v6
+        id: cache
+        continue-on-error: true
+        with:
+          path: .cache
+          key: offer-days-${{ steps.hour.outputs.h }}
+          restore-keys: offer-days-
       - run: python build_site.py
       # Offers tab: each item's offers from the last 30 days → site/offers/<item>.json (reads site/data.json)
       - run: python build_offers.py
+      # right after the builds, not at the end of the job: a failed or cancelled deploy must not cost the next build its cache
+      - uses: actions/cache/save@v6
+        if: steps.cache.outputs.cache-hit != 'true'
+        continue-on-error: true
+        with:
+          path: .cache
+          key: offer-days-${{ steps.hour.outputs.h }}
       # discrepancy checks → site/checks.json (Stats tab) and warning annotations on this run; never blocks the deploy
       - run: python data_check.py
         continue-on-error: true

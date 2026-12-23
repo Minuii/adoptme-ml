@@ -12,6 +12,9 @@ Project: https://github.com/Minuii/adoptme-ml (site: https://minuii.github.io/ad
                                     # (H=30 python elve_model.py both -> results/both_model_30d.md)
     python elve_model.py amvgg [N]  # months with AMVGG's own change log (2026-07 on): base vs + AMVGG value moves
                                     # (features/amvgg_features.py), plus the "AMVGG moved first" rule as a baseline -> results/amvgg_model.md
+    python elve_model.py trades [N] # days with completed trades (from 2026-11-18): offers + news, with and without what pets
+                                    # really trade for (features/trade_features.py) -> results/trades_model.md. Needs ~2
+                                    # months of trades to train on, so the first full test month is February 2027
     python elve_model.py size [N]   # how much, not just which way: expected % change + 10-90% range (offers + news),
                                     # tested walk-forward -> results/size_model.md, plus results/forecast.csv for today
     python elve_model.py tiers [N]  # the site's model (offers + news), scored inside value tiers (<= 1, 1-10, 10-60, 60-100,
@@ -28,8 +31,8 @@ Project: https://github.com/Minuii/adoptme-ml (site: https://minuii.github.io/ad
                                     # score into how often it came true -> results/calibration_<H>d.json / .md (~45 min at 30 days)
     python elve_model.py calib-refit # the curves and tables again from the saved predictions (calib_preds_<H>d.csv.gz), seconds
 
-Only pets that AMVGG also lists (802) are modelled. AMVGG's value moves are tested in `amvgg` mode only (short history);
-trades are not features yet.
+Only pets that AMVGG also lists (802) are modelled. AMVGG's value moves and completed trades are tested in
+`amvgg` and `trades` mode only (short histories).
 
 Steps:
   1. Daily value of every pet variant (6 per pet: default/neon/mega x no potion/fly ride), rebuilt from the change log.
@@ -341,6 +344,9 @@ def walk_forward(df, feature_sets=None, last=None):
     # a month is tested only if its training rows (everything up to H days before it) span at least ~2 months;
     # for H=7 that is the same months as before, for H=90 the first ~4 months are skipped instead of training on nothing
     test_months = [m for m in months if m.start_time - pd.Timedelta(days=H) - data.day.min() >= pd.Timedelta(days=50)]
+    if not test_months:
+        sys.exit(f"Not enough history to test yet: usable days start {data.day.min().date()}, and a test month needs "
+                 f"{50 + H} days before it.")
     rows, imp = [], None
     for m in test_months[-last:] if last else test_months:
         test = data[data.day.dt.to_period("M") == m]
@@ -367,7 +373,7 @@ def walk_forward(df, feature_sets=None, last=None):
 
 
 def add_groups(df, V, groups, optional=()):
-    """Merge extra feature groups ("offers", "events", "amvgg") and keep only days where every group exists, except the
+    """Merge extra feature groups ("offers", "events", "amvgg", "trades") and keep only days where every group exists, except the
     groups in `optional`: those are left blank (NaN) before they start, and the rows are kept."""
     pets = sorted(set(V.columns.get_level_values("name")))
     cols, start = {}, df.day.min()
@@ -378,6 +384,9 @@ def add_groups(df, V, groups, optional=()):
         elif g == "amvgg":
             from features.amvgg_features import amvgg_features
             X, on = amvgg_features(V.index, pets), ["day", "name", "kind"]
+        elif g == "trades":
+            from features.trade_features import trade_features
+            X, on = trade_features(V.index, pets), ["day", "name", "kind"]
         else:
             from features.event_features import event_features
             X, on = event_features(V.index, pets), ["day", "name"]
@@ -886,16 +895,20 @@ def main():
         df, cols = add_groups(df, V, ("offers", "events"))
         size_main(df, base + [c for cs in cols.values() for c in cs], V, lab, last)
         return
-    if mode in ("ads", "events", "both", "amvgg"):  # same test with and without extra feature groups
+    if mode in ("ads", "events", "both", "amvgg", "trades"):  # same test with and without extra feature groups
         base = [c for c in df.columns if c not in NOT_FEATURES]
-        groups = {"ads": ("offers",), "events": ("events",), "both": ("offers", "events"), "amvgg": ("amvgg",)}[mode]
+        groups = {"ads": ("offers",), "events": ("events",), "both": ("offers", "events"), "amvgg": ("amvgg",),
+                  "trades": ("offers", "events", "trades")}[mode]
         df, cols = add_groups(df, V, groups)
         sets = {"": base, **{f" + {g}": base + cs for g, cs in cols.items()}}
-        if len(cols) > 1:
+        if mode == "trades":  # the question is what trades add to the site's model
+            site = base + cols["offers"] + cols["events"]
+            sets = {" + offers + events": site, " + offers + events + trades": site + cols["trades"]}
+        elif len(cols) > 1:
             sets[" + offers + events"] = base + [c for cs in cols.values() for c in cs]
         res, (coef, feats) = walk_forward(df, sets, last)
         label = {"ads": "offer", "events": "game-update (news)", "both": "offer and game-update (news)",
-                 "amvgg": "AMVGG value-move"}[mode]
+                 "amvgg": "AMVGG value-move", "trades": "completed-trade"}[mode]
         out, title = f"{mode}_model", f"Elve model with {label} features"
     else:
         res, (coef, feats) = walk_forward(df, last=last)
