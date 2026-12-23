@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 21:11 UTC by the scrape workflow._
+_Updated 2026-12-23 21:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 21:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 92,912 | 2026-12-23T21:11 |
-| elve | 43 | 103,838 | 2026-12-23T21:10 |
+| amvgg | 43 | 93,101 | 2026-12-23T21:15 |
+| elve | 43 | 103,912 | 2026-12-23T21:16 |
 
-## AMVGG completed trades: 212,558 total
+## AMVGG completed trades: 212,600 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 4,397 |
+| 2026-12-23 | 4,439 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 21:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:06 | **amirixie**: 2D Doggy | **london2cool4u**: Ride-A-Pet Potion |
-| 21:06 | **ii_q0wtn**: Christmas Pudding House | **noor_san0**: Crystal Egg ×2 |
-| 21:06 | **iiiPinkyBlossomx**: Crystal Egg ×18 | **Deinabiluana**: Ride-A-Pet Potion |
-| 21:06 | **lynxdvlp**: Siamese Cat (R) | **YakubisoSon**: Turtle (FR) |
-| 21:06 | **Camera_guys225**: Goose (FR), Tiny Wings ×2, Aussie Egg | **YakubisoSon**: Cow (FR) ×2 |
-| 21:06 | **12zzz0**: Munchkin Cat (N), Pig (R), Brown Bear (NFR), Ride-A-Pet Potion ×5 | **McLovin_SuperLoser**: Dalmatian (FR) |
-| 21:06 | **JasperCJ161**: Strawberry Hatchlings (NR), Moon Rabbit (M) | **pawnerd**: Golden Chow-Chow (MFR), Rain Cloud Hat |
-| 21:06 | **donnotinteract**: Water Rabbit (M), Amami Rabbit (M) | **Aurodestrunza**: Kangaroo (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 21:06 | **2Freya222**: Christmas Pudding Pup (MFR), Pancake Stack, Ride-A-Pet Potion | **tjnymatcha**: Angel Wings, Cherry-On-Top |
-| 21:06 | **TAPOK217**: Arctic Fox (R) | **Lyscras**: Irish Water Spaniel, Fly-A-Pet Potion, Chipmunk (N) |
-| 21:06 | **Emidance14**: Ezo Flying Squirrel ×18 | **Hey_123846**: Ride-A-Pet Potion |
-| 21:01 | **Miki_Grovn**: Harp Seal | **lol_662720**: Maine Coon (R) |
-| 21:01 | **C0xrbin**: Fly-A-Pet Potion ×4 | **itsplanetTWB**: Gingerbread Friend (M) ×6 |
-| 21:01 | **raffimonirxx**: Turtle (FR), Ride-A-Pet Potion ×8 | **Mary_Jullyy**: Cow (FR) |
-| 21:01 | **ilike_ice1234**: Mini Pig (MFR), Polar Bear (NR), Tiny Wings, Unicorn Horn, Santa Hat, Brown Springer Spaniel (MR), Peppermint Penguin (NFR) | **AJTU105**: Giant Panda (NFR) |
+| 21:15 | **qrxtsin**: Strawberry Hatchlings (NFR) | **xxKate_lxve**: Cow (FR) |
+| 21:15 | **Fxcxax**: Gecko | **julixmix3**: Frog |
+| 21:15 | **HannaMontanasing**: Diamond Butterfly (MFR) | **Noob_saber000**: Goat (MFR), Lion Cub (MFR), Candicorn (MFR), Nessie (MFR), Turtle (MFR) |
+| 21:15 | **fatzhiiiiii**: Turtle (NFR) | **dwstartertomainchal**: Mini Pig, Ride-A-Pet Potion |
+| 21:15 | **CatalinaApple2**: Owl (FR), Fairy Bat Dragon (NFR), Ballet Swan, Pet Handler Pro Certificate, Fly-A-Pet Potion, Ezo Flying Squirrel (M), Yeti, Flying Fairy, Soulfire Animated Sticker | **Diec19Nuevec**: Frost Dragon (FR) |
+| 21:15 | **JasperCJ161**: 2022 Birthday Party Hat | **teddycutie7**: Tilcayo, Fly-A-Pet Potion, Ride-A-Pet Potion ×7, Chihuahua (MR) |
+| 21:15 | **TOMFORDcouture**: Purrowl (MFR), Ride-A-Pet Potion | **Katalea201333**: Unicorn (NFR) |
+| 21:15 | **Backfr0mth3dead**: Shetland Pony Dark Brown (N), Bakeneko (N), Mistletroll (N) | **TenchiKriss**: Ride-A-Pet Potion |
+| 21:15 | **9vvdx**: Moose Calf | **beluga123_Y**: Spring Bunny Nose |
+| 21:15 | **Tino_g0mez**: Mini Pig (FR) ×2, Hot Doggo (FR) | **6ldmoney**: Shark Puppy (MFR) |
+| 21:15 | **Xxsunflower_watherxX**: Granny Wolf (M), Princess Mare (M) | **Veylielle**: Ride-A-Pet Potion |
+| 21:15 | **iuliandia**: Ride-A-Pet Potion, Snowshoe Hare (N) ×2 | **LagnerVove**: Hooray Pink Mega Neon Paint, Frosty Glow Mega Neon Paint |
+| 21:15 | **Str3amN0va2024**: Turtle (FR) ×2, Lynx (MFR), Arctic Fox, Fly-A-Pet Potion, Reindeer Dragon ×3 | **youchi_nagi**: Rainbow Maker |
+| 21:15 | **24K_SadVibesTwT**: Halloween Slime Mega Neon Paint | **Pirou_Kk**: Candy Cane Mega Neon Paint |
+| 21:15 | **Kssu_ya13**: Cow (R), Shark Puppy, Pig (R), Tanuki (MFR), Copycat (R), Black Panther (NR), Fly-A-Pet Potion | **Dominat0r_Sha**: Hedgehog (FR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
