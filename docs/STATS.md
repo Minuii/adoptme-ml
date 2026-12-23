@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 14:16 UTC by the scrape workflow._
+_Updated 2026-12-23 14:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 14:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 78,003 | 2026-12-23T14:16 |
-| elve | 43 | 87,326 | 2026-12-23T14:16 |
+| amvgg | 43 | 78,326 | 2026-12-23T14:26 |
+| elve | 43 | 87,846 | 2026-12-23T14:25 |
 
-## AMVGG completed trades: 210,607 total
+## AMVGG completed trades: 210,654 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 2,446 |
+| 2026-12-23 | 2,493 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 14:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:11 | **x_rami00**: Mochi Meow (M) | **a1ramssitt4**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 14:11 | **Tuvapowerstar**: Polar Bear (R), Ride-A-Pet Potion, Vulture (N) | **X_xMigExX**: Sheeeeep (R) |
-| 14:11 | **fr44nk0_0**: Hooray Pink Mega Neon Paint | **Christmas67026**: Fresh Seafoam Mega Neon Paint |
-| 14:11 | **janny6734**: Sushi Penguin | **Cattychiee**: Ezo Flying Squirrel ×14 |
-| 14:11 | **oxprado**: Shrew | **princess_pizzanice**: Ride-A-Pet Potion ×4 |
-| 14:11 | **cloudysara_7**: Kangaroo (R), Ride-A-Pet Potion | **Towosunmi**: Candicorn, Kiwi (N) |
-| 14:11 | **Milechka_Pilmeshka**: Fly-A-Pet Potion, Ride-A-Pet Potion | **fluttershyqueenpony**: Puffin |
-| 14:11 | **Goodbyes26**: Crystal Egg ×14 | **ImSickOfTheseZombies**: Ride-A-Pet Potion |
-| 14:11 | **ROLcBkdf**: Royal Mistletroll (MFR), French Bulldog (MFR), Seabed Creeper (MFR) | **Ameera_109**: Strawberry Hatchlings (MFR) |
-| 14:11 | **cowlol898**: Lion Cub (NFR) | **lvcienr**: Border Collie, Cozy Mistletroll (M), Kitty Bat (NR), Alley Cat (R), Ermine (NR), Thunderfisher (M), Black-Footed Ferret (M), Clementine Owl (NR), Corgi (MR) |
-| 14:11 | **Xohy_veroniky**: Slime (N), Ride-A-Pet Potion, Ice Cream Heels, Chocolate Chip Bat Dragon Backpack | **absurdart7**: Arctic Fox |
-| 14:11 | **ccadqy**: Arctic Fox (FR), Lamb, Harp Seal, Tarsier, Coyote | **Adoptmestocks3000**: Munchkin Cat |
-| 14:11 | **Sirrosethesecond**: Siamese Cat | **bffwitch_elsito**:  |
-| 14:11 | **luiscae3**: Owlbear (MFR) | **Gabriele143love**: Strawberry Shortcake Bat Dragon (FR), Siamese Cat, Ride-A-Pet Potion ×7 |
-| 14:11 | **Masky_Girl01**: Ride-A-Pet Potion ×2 | **neonpet145**: Unicorn (FR) |
+| 14:26 | **rhubararian**: Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR) | **66slept**: Giraffe (FR), Fly-A-Pet Potion ×2, Frost Dragon (NFR), Cotton Candy Hat |
+| 14:26 | **yourstrulyxia**: Meerkat (R) | **Yasya_228woman**: Spring Bunny Hood |
+| 14:26 | **CEMEH_HOCKOB**: Fly-A-Pet Potion ×3 | **sofia150600**: Ice Cream Cone Hat |
+| 14:26 | **carolzinhac2009**: Matcha Cat | **robocapter123**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion |
+| 14:26 | **Mr_Mavinelill1**: Vampire Dragon (NFR), Reindeer Dragon ×4, Snowy Bear (N) | **Lest_lord228**: Turtle (FR) |
+| 14:26 | **SparkDriftPix3lat3d2**: Balloon Unicorn (FR), Cabbit (FR), Goose (FR), Cow (FR), Fly-A-Pet Potion ×2 | **kaineo1990**: Frost Dragon (FR) |
+| 14:26 | **vincecarlthe1**: Ride-A-Pet Potion ×18 | **FACTYOU_55**: Fly-A-Pet Potion ×10 |
+| 14:26 | **sleepy_s0ren**: Goose, Alpaca (FR), Cabbit (FR) ×2 | **sh9qi**: Parrot (FR) |
+| 14:26 | **SyndromGG**: Icy Porcupine (M) | **sedvav123**: Fly-A-Pet Potion |
+| 14:26 | **rottingroyaltyyy**: Harp Seal (MFR), Red Dutch Guinea Pig (NR) | **Sleepy_Sonya112**: Cabbit (R) |
+| 14:26 | **LuckyRiderofSpirit**: Ride-A-Pet Potion ×3 | **Hey_123846**: Alley Cat |
+| 14:26 | **prosralakkaynt**: Fairy Bat Dragon (FR) | **robocapter123**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion |
+| 14:26 | **guebocioconsal**: Copycat (NR) | **I_KermitDEATH**: Kangaroo (FR) |
+| 14:26 | **90dlp**: Lebkuchilla, Poodle (M) | **ILove_Maxine9**: Fly-A-Pet Potion |
+| 14:26 | **Myu_myu012**: Tree Sasquatch (MR), Orangutan (MR) | **Zuminkikiki**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
