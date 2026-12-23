@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 20:26 UTC by the scrape workflow._
+_Updated 2026-12-23 20:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 20:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 91,335 | 2026-12-23T20:26 |
-| elve | 43 | 102,066 | 2026-12-23T20:26 |
+| amvgg | 43 | 91,502 | 2026-12-23T20:30 |
+| elve | 43 | 102,115 | 2026-12-23T20:31 |
 
-## AMVGG completed trades: 212,351 total
+## AMVGG completed trades: 212,401 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 4,190 |
+| 2026-12-23 | 4,240 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 20:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:21 | **Sonycahgt**: Gemstone Egg ×3 | **Tirzah7**: Ride-A-Pet Potion |
-| 20:21 | **mistfulmemorie**: Lebkuchilla, Chocolate Dutch Guinea Pig | **cjut1i**: Mrs. Whiskerpips (M) |
-| 20:21 | **Sweet_Butter1049**: Badger (NFR), Pom Pom Lemming | **xoxsasha0**: Ride-A-Pet Potion |
-| 20:21 | **nessuroses**: Fly-A-Pet Potion ×3 | **realacckeira8v**: Goldhorn (NFR) |
-| 20:21 | **cheesypop195**: Fly-A-Pet Potion, Chihuahua | **sofiapopup**: Propeller Hat |
-| 20:21 | **Thorniquelis**: Cryptid (FR), Ride-A-Pet Potion ×2, Unicorn | **Musesmia**: Hedgehog (FR), Pelican (R) |
-| 20:21 | **Dianitaa_Zest**: Turtle (NFR) | **Br00klynLightFlash**: Mini Pig (R) |
-| 20:21 | **bellaunicornprincesa**: Spring Bunny Nose | **coolelay456**: Candy Cane Mega Neon Paint |
-| 20:21 | **marchthenewest**: Sakura Spirit (M), Sheeeeep (MFR), Groundhog (MFR), Arctic Fox (MFR), Glormy Leo (MFR), Lion Cub (MFR), Dango Penguins (M) | **Mhtrading**: Diamond Butterfly (MFR), English Sheepdog (N) |
-| 20:21 | **wuwsweet**: Ride-A-Pet Potion | **iiiPinkyBlossomx**: Mochi Meow ×6 |
-| 20:21 | **gamingwithabby8787**: Diamond Butterfly (MFR), Mechapup (MFR), Tortuga de la Isla (MFR), Copycat (MFR), Kangaroo (MFR), Owlbear (MFR), Jester Dragon (MFR), Tree Kangaroo (MFR), Ram (M), Dire Stag (MFR), Rat (MFR), Southeast Asia Egg, Cake Friend (M), Lavender Dragon (MFR), Dimorphodon (M), Blue Betta Fish (MFR) | **mickeydagoat123**: Amethyst Penguin (MFR) |
-| 20:21 | **wunbjx**: Strawberry Tortle (NFR) | **SeanThePrawn99**: Rain Cloud Hat, Unicorn Horn, Tiny Wings |
-| 20:21 | **hugsformy_sisfinjaa**: Lebkuchilla ×2 | **I1ch0**: Pet Handler Pro Certificate, Maine Coon |
-| 20:21 | **tuckerrrd**: Giraffe (FR), Lion Cub (MFR), Siamese Cat (R), Unicorn Horn, Fanghorn Tortoise (M), Red Dutch Guinea Pig (MFR), King Penguin (MR), Catte (M), Red Squirrel (MFR) | **IIzmemories**: Peppermint Penguin (MFR), Elephant (MFR), Goat (MFR) |
-| 20:21 | **mk1qez**: Lion Cub (NR) | **BLACKCAT202015**: Ring-Tailed Lemur (NFR), Copycat |
+| 20:30 | **AbudyDestroyer**: Tiny Wings, Alpaca | **DAC873**: Mini Pig (FR) |
+| 20:30 | **ponchikshark9**: Ride-A-Pet Potion | **officialkinderu**: Chihuahua ×5 |
+| 20:30 | **Teddyklao**: Ride-A-Pet Potion | **iiiPinkyBlossomx**: Crystal Egg ×18 |
+| 20:30 | **M4ISIESFAVX0**: Gemstone Egg | **tomatosandwish**: Retired Egg ×18 |
+| 20:30 | **cpenk3211**: Latte Kitsune (N) | **kaltainxo**: Tilcayo |
+| 20:30 | **tur_1max**: Arctic Reindeer (FR), Strawberry Hatchlings | **Rayv_S**: Dalmatian (FR) |
+| 20:30 | **picucurt123456**: Dragonfruit Fox | **eshaaxs**: Reindeer (FR) |
+| 20:30 | **Random_AItx**: Sheeeeep (R) | **itxannaa**: Ride-A-Pet Potion ×6 |
+| 20:30 | **caxarok_ponosik52**: Ice Cream Hermit Crab (NFR) | **HamFam1090**: Flaming Fox (NFR) |
+| 20:30 | **1BaconSusMacy**: Peppermint Penguin (NFR), Border Collie (NFR), Siamese Cat (NFR), Frostbite Bear (NFR), Winged Tiger (NFR) | **dreadfulltearr**: Orchid Butterfly (NFR), Dango Penguins (MFR) |
+| 20:30 | **Zlota_Sofa**: Pupcicle (N) | **Klrzon9**: Fly-A-Pet Potion |
+| 20:30 | **diedindxsire**: Undead Jousting Horse (NFR), Tiny Wings, Spring Bunny Nose | **TERENZ_OMG**: Cabbit (NFR) |
+| 20:30 | **cbjuegn**: Fly-A-Pet Potion, Starfish, Diamond Mahi Mahi | **VITAMINKA_YOU2**: Ride-A-Pet Potion ×2 |
+| 20:30 | **DioBrando_pidr**: Peppermint Penguin (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×5 | **Ab0rx**: Siamese Cat (FR), Crocodile (FR) |
+| 20:30 | **Skz_bts176**: French Bulldog (MFR), Munchkin Cat (NFR), Fly-A-Pet Potion | **Monyrgarci**: Siamese Cat (NFR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
