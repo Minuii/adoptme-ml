@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 20:01 UTC by the scrape workflow._
+_Updated 2026-12-23 20:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 20:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 90,449 | 2026-12-23T20:01 |
-| elve | 43 | 100,868 | 2026-12-23T20:01 |
+| amvgg | 43 | 90,822 | 2026-12-23T20:11 |
+| elve | 43 | 101,472 | 2026-12-23T20:11 |
 
-## AMVGG completed trades: 212,258 total
+## AMVGG completed trades: 212,291 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 4,097 |
+| 2026-12-23 | 4,130 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 20:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:01 | **SantaniyxRBLX**: Pet Handler Pro Certificate ×15, Fly-A-Pet Potion ×3 | **Esdeyne_3719**: Kangaroo (NFR) |
-| 20:01 | **S0M3W3IRD_K1D**: Cabbit (FR), Candyfloss Chick | **wa0yss**: Dalmatian (FR), Ride-A-Pet Potion |
-| 20:01 | **LadyRozliin**: Bee (NR), Mecha Meow | **Mimi999Masha678**: Ride-A-Pet Potion |
-| 20:01 | **12zzz0**: Shrew, Phoenix (NFR), Vanilla Penguin (NR), Clover Cow (M), Skelicorn (MR), Zebra (M), Ride-A-Pet Potion | **Alex949472**: Kangaroo (FR) |
-| 20:01 | **amiaaaa20**: Candicorn (R) | **nnk_ill**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×5 |
-| 20:01 | **jellyfish1248396**: Sasquatch (N), Dolphin (N) ×2, Woodpecker (NR) | **MapleLull**: Fly-A-Pet Potion |
-| 20:01 | **blackmysteries**: Unicorn (N) | **aangelfangs**: Pet Handler Pro Certificate, Ride-A-Pet Potion |
-| 20:01 | **Kvas_028473**: Latte Kitsune | **ranch_tastegood**: Ride-A-Pet Potion ×2 |
-| 20:01 | **IMAO_Kiy23ALT**: Hare (MFR) | **Ari_Blays**: Polar Bear (MFR), Ride-A-Pet Potion ×2 |
-| 20:01 | **Thesmallkiddd**: Hedgehog (FR), Arctic Fox (R), Candicorn (FR), Border Collie, Cow (R), Strawberry Hatchlings | **Dominat0r_Sha**: Crow (FR) |
-| 20:01 | **Fromzerotohero240**: Reindeer Dragon ×10 | **Anahila_doll**: Ride-A-Pet Potion |
-| 20:01 | **kenzuhie**: Crow (FR), Rain Cloud Hat | **Thorniquelis**: Parrot (FR) |
-| 20:01 | **Fjd3364**: Pelican (MFR), Goose (MFR), Frost Dragon (FR), Pelican (NFR), Cerberus (MFR) | **mywhimsy**: Hedgehog (MFR), Fairy Bat Dragon (MFR), Frost Unicorn (MFR), Frostbite Bear (MFR) |
-| 20:01 | **mylolovescats**: Ride-A-Pet Potion | **Deku520dd**: Lebkuchilla |
-| 20:01 | **SilaEnte**: Harp Seal (R), Leopard Shark, Ram, French Bulldog, Mini Schnauzer, Unicorn, White Sand Dollar, Horse (FR), Reindeer, Snowball Pet, Ride-A-Pet Potion | **CyclicCrush5525x**: Brown Bear, Matcha Cat, Meerkat |
+| 20:11 | **logic_basilisk**: Orchid Butterfly (NFR), Diamond Butterfly | **sleepy_s0ren**: Frost Dragon (FR) |
+| 20:11 | **DogtoOwl797**: Owlbear (NFR), Chocolate Dutch Guinea Pig (N), Happy Duckling (MFR), Ride-A-Pet Potion | **aborbsxsaph**: Cow (FR) |
+| 20:11 | **Looking_4Jazzy**: Castle Hermit Crab (MR), Gingerbread Reindeer (NR) | **Paipapaprapaa**: Flower Power Duckling (MFR) |
+| 20:11 | **verazzx700**: Munchkin Cat | **ErikaCat43**: Ride-A-Pet Potion ×10, Pet Handler Pro Certificate |
+| 20:11 | **qx0iz**: Cabbit, Ride-A-Pet Potion, Black Macaque | **Calliahgwena**: Cabbit (FR) |
+| 20:11 | **xynnfer**: Kangaroo (FR) | **roshenix**: Arctic Fox (NFR) |
+| 20:11 | **Special_Foxi**: Ride-A-Pet Potion, Squid, Aye Aye (M) | **realpdrilla1**: Fly-A-Pet Potion |
+| 20:11 | **silentsaphiresnake**: Polar Bear | **Navilolp**: Lunar White Tiger (MR) |
+| 20:11 | **jpcrack2858**: Ride-A-Pet Potion | **wsevolyx**: Admin Vision Cap |
+| 20:11 | **amiaaaa20**: Candicorn (R) | **Baba_klava2015**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×13 |
+| 20:11 | **Brandy_Stargirl**: Shark Puppy (MFR), 2022 Birthday Party Horn ×2, 2022 Birthday Cake | **iIiIiIisunnyiIiIiIi**: Blue Dog (MFR) |
+| 20:11 | **CoolSomeboy38**: Reindeer Dragon ×18 | **nattajaei**: Fly-A-Pet Potion |
+| 20:11 | **lavenexx_xx**: Wyvern ×4, Rhino Beetle, Bee ×2, Australian Kelpie ×2 | **Kitimyama**: Ride-A-Pet Potion |
+| 20:11 | **admiries**: Bat Dragon (NFR), African Wild Dog (FR), Frost Fury (FR) | **directscams**: Bat Dragon (N) |
+| 20:11 | **lavenexx_xx**: Koi Carp ×3, Albino Bat, Unicorn Ducky ×3, Crimson Cape | **Maryy20563**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
