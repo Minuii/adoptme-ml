@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 11:16 UTC by the scrape workflow._
+_Updated 2026-12-23 11:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 11:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 71,966 | 2026-12-23T11:15 |
-| elve | 43 | 80,644 | 2026-12-23T11:16 |
+| amvgg | 43 | 72,270 | 2026-12-23T11:26 |
+| elve | 43 | 81,202 | 2026-12-23T11:25 |
 
-## AMVGG completed trades: 210,005 total
+## AMVGG completed trades: 210,028 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 1,844 |
+| 2026-12-23 | 1,867 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 11:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:15 | **aiiquicid**: Maine Coon (M), Ride-A-Pet Potion | **Sweet_Choclate4**: Spring Bunny Hood |
-| 11:15 | **Jadameigo**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion | **monkeyfacelola**: Turtle (FR), Kangaroo (FR) |
-| 11:15 | **syruplicious**: Ostrich (N), Albino Bat (NFR), 2025 Birthday Butterfly, Indian Flying Fox, Maine Coon, Unicorn, Orange Betta Fish | **Sweet_Butter1049**: Shark (NR) |
-| 11:15 | **FACTYOU_55**: Reindeer Dragon ×12 | **avryeu**: Ride-A-Pet Potion |
-| 11:15 | **Aubrey_Prism851**: Fly-A-Pet Potion ×3, Polar Bear (R) | **xqcherie**: Candy Hare (NR) |
-| 11:15 | **NotSweatyOnion**: Fairy Bat Dragon (FR) | **l1vvvj**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×12 |
-| 11:15 | **Shynisocool**: Giant Panda, 2022 Birthday Party Horn, Pancake Stack, Ride-A-Pet Potion | **proneoninferno2017**: Balloon Unicorn (FR) |
-| 11:15 | **LEACHE5**: Cryptid (MFR), Candicorn (R) | **Elenusastar**: Bat Dragon (FR) |
-| 11:15 | **cookie_worId1**: Flaming Fox (MFR), Tarantula (MFR) | **itss_paigeex**: Candy Hare (MFR) |
-| 11:15 | **m0niii_444**: Cheetah (MFR), Cheetah | **sunny_kate8**: Cheetah (M) |
-| 11:15 | **krytoutwix**: Chocolate Dutch Guinea Pig (NFR) | **8enjineji**: Fly-A-Pet Potion ×4 |
-| 11:15 | **Juliet9700**: Gecko (M), Pupcake | **mhmmbrooke**: Pupcake (MR) |
-| 11:15 | **RyukkHolder**: Ring-Tailed Lemur (MFR), Border Collie (FR) | **Dogcat9_998**: Cryptid (FR) |
-| 11:15 | **RoseyGumamela**: Arctic Fox, Snow Monkey, Pupcicle (N), Polar Bear, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **chickchickboom101**: Kangaroo (FR) |
-| 11:15 | **yaso_gh2010**: Dalmatian | **KiaXias**: Winged Tiger (NFR), Munchkin Cat |
+| 11:26 | **Fernando_13146**: Arctic Fox (FR), Ride-A-Pet Potion | **unicornsinufos**: Burger Bear (MFR) |
+| 11:26 | **cii7z**: Dango Penguins ×16, Red Dutch Guinea Pig | **iloveicecream34159**: Sheeeeep (NFR) |
+| 11:26 | **Yasaas13**: Munchkin Cat (MFR) | **Bunviipaws**: Goose (FR), Dragonfruit Fox (MFR), Rain Cloud Hat, Ride-A-Pet Potion |
+| 11:26 | **Ronald_man96**: Unicorn Horn, Ride-A-Pet Potion ×5, Icey Aura | **sleepy_s0ren**: Turtle (FR) |
+| 11:26 | **trixlway**: Ezo Flying Squirrel (N), Skelicorn (N), Hooray | **FleurRolnd**: Ride-A-Pet Potion |
+| 11:21 | **adriellefrr**: Goose (R) | **Evaaster**: Cabbit (FR), Alley Cat (FR), Fly-A-Pet Potion |
+| 11:21 | **838839a**: River Otter (M) | **zxkaderr**: Ezo Flying Squirrel (M) |
+| 11:21 | **TheCuteCat_30**: Giant Cheetah Mount | **realmarkayy**: Goat (R), Hamster (MFR) |
+| 11:21 | **itxannaa**: Frosty Glow Mega Neon Paint, Campfire Stories Mega Neon Paint | **HuGe_123cAt**: Ride-A-Pet Potion |
+| 11:21 | **Kirikocutie8**: Lebkuchilla ×2 | **jajzukoh**: Ride-A-Pet Potion ×2 |
+| 11:21 | **g4briela0_0**: Caterpillar (MFR) | **kenzsasleep**: Mermicorn (FR), Cabbit (FR), Goose (R), Peppermint Penguin (R), Fairy Bat Dragon (R) |
+| 11:21 | **YannaPetHolder**: Snowy Cookie ×18 | **Kirikocutie8**: Fly-A-Pet Potion |
+| 11:21 | **Nanne_s**: Pupcicle (N), Halloween Evil Dachshund (MR), Scarecrow Cat (M) | **txella_tzuyu**: Werewolf (FR) |
+| 11:21 | **tadeo3535S**: Chocolate Dutch Guinea Pig (M) | **jannatseifi**: Turtle (FR) |
+| 11:21 | **cloudy_playz22**: Hamster (MFR), Flying Fairy | **S3raph0n**: Lebkuchilla (N) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
