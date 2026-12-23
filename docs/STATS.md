@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 05:26 UTC by the scrape workflow._
+_Updated 2026-12-23 05:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 05:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 60,747 | 2026-12-23T05:26 |
-| elve | 43 | 68,120 | 2026-12-23T05:25 |
+| amvgg | 43 | 60,915 | 2026-12-23T05:30 |
+| elve | 43 | 68,161 | 2026-12-23T05:31 |
 
-## AMVGG completed trades: 209,098 total
+## AMVGG completed trades: 209,102 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 937 |
+| 2026-12-23 | 941 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,6 +39,10 @@ _Updated 2026-12-23 05:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:30 | **XxCielo_bobaxX**: Purrowl, Orca | **OButterFlyPrincess0**: Clementine Owl |
+| 05:30 | **hijirivs**: Diamond King Penguin (NR) | **RBstela**: Strawberry Tortle |
+| 05:30 | **LEACHE5**: Ride-A-Pet Potion | **Baki_bns8**: Reindeer Dragon ×15 |
+| 05:30 | **Unicorn_ziqing**: Hedgehog | **Kjsggjb**: Peppermint Penguin ×2, Silly Duck (NR) |
 | 05:26 | **angela_umerez4**: Strawberry Hatchlings ×3, Arctic Fox (R) | **Zolombo7**: Glormy Hound (MFR) |
 | 05:26 | **xxxMelodyxxx58**: Golden Lettuce | **MoonintheEarth_Luna**: Reindeer Dragon ×15 |
 | 05:26 | **genesisgameryt504**: Reindeer Dragon ×18 | **Orchid_sketch**: Strawberry Hatchlings |
@@ -50,10 +54,6 @@ _Updated 2026-12-23 05:26 UTC by the scrape workflow._
 | 05:26 | **carolzinhac2009**: Snow Owl (NFR) | **nvissac**: Ride-A-Pet Potion ×4 |
 | 05:26 | **kkh21700**: Strawberry Shortcake Bat Dragon (R), Cow (FR), Strawberry Hatchlings | **kitty_cat5335**: Copycat (MFR) |
 | 05:26 | **Thomatheus12**: Flash Weasel (MR) | **Douglasxprince**: Ice Wolf (MFR) |
-| 05:26 | **Vika_fortrading**: Pet Handler Pro Certificate | **Tone_ton2**: Prismatic Butterfly (FR) |
-| 05:26 | **deadlylifty**: Lebkuchilla | **Lunathegreek**: Ride-A-Pet Potion |
-| 05:26 | **aumanpu**: Happy Duckling (MFR) | **09tz7**: Pig |
-| 05:26 | **ivrquiz**: Cow (NFR), Dalmatian (FR), Rain Cloud Hat | **fitt04_08**: Cow (FR) ×4 |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
