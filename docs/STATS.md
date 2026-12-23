@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 06:31 UTC by the scrape workflow._
+_Updated 2026-12-23 06:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 06:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 62,975 | 2026-12-23T06:30 |
-| elve | 43 | 70,233 | 2026-12-23T06:31 |
+| amvgg | 43 | 63,293 | 2026-12-23T06:41 |
+| elve | 43 | 70,655 | 2026-12-23T06:40 |
 
-## AMVGG completed trades: 209,242 total
+## AMVGG completed trades: 209,268 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 1,081 |
+| 2026-12-23 | 1,107 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 06:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:30 | **11Bysinka11**: Fire Foal (N), Fairytale Egg ×15, Pet Egg ×2 | **alina_alisa135615**: Teddy Bear Friend (N) ×2, Pomeranian ×2, Ezo Flying Squirrel |
-| 06:30 | **Colossious**: Strawberry Hatchlings | **haylie90kmkh**: Ride-A-Pet Potion ×7, Sushi Penguin |
-| 06:30 | **samael_12z**: Kangaroo (R) | **LumDayy**: Candicorn (FR) |
-| 06:30 | **starlight_shimmers2**: Goose (R) | **aphrovina**: Alpaca (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Kiwi Kiwi, Chihuahua |
-| 06:30 | **Dad_TheGamer528**: Strawberry Hatchlings ×4, Ride-A-Pet Potion, Fly-A-Pet Potion, Gemstone Egg, Golden Lettuce, Ketchup and Mustard Jetpack | **Rjgotracks10**: Albino Monkey (NFR) |
-| 06:30 | **kiraaqqw**: Ride-A-Pet Potion, Fly-A-Pet Potion | **Pxrozcoyg**: Spring Bunny Hood |
-| 06:30 | **chase2312344352**: Ride-A-Pet Potion ×4 | **Cha13ty**: Super Saru (NFR) |
-| 06:26 | **benjikza**: Owl (FR), Arctic Reindeer (FR), Kangaroo (R), Ride-A-Pet Potion ×2 | **mae_loveuwu**: Frost Dragon (FR) |
-| 06:26 | **zxl0106**: Ride-A-Pet Potion ×4 | **xwyqnp**: Santa Hat |
-| 06:26 | **love4yew**: Strawberry Tortle (NFR), Strawberry Hatchlings (FR) | **LadyHappyHamsterPlay**: Jester Dragon (MFR) |
-| 06:26 | **megaicyporcupine**: Komodo Dragon (M), Monkey (MFR), Ladybug (MR), Magma Snail (M), Penguin (MR), Evil Basilisk (MFR), Red Panda (MFR), Sloth (NFR) | **youchi_nagi**: Panda (MFR) |
-| 06:26 | **Arzi_playz**: Ride-A-Pet Potion, Lunar White Tiger (N), Reindeer Dragon (N) | **Brxtvnny**: Fly-A-Pet Potion |
-| 06:26 | **itsGabriel_lucky682**: Reindeer Dragon ×14 | **AndresPatato**: Ride-A-Pet Potion |
-| 06:26 | **skyeeeeeeeee_999**: Turtle (NFR) | **littlepupishew_UnU**: Arctic Reindeer (FR) |
-| 06:26 | **ffeih02**: Fly-A-Pet Potion, Lebkuchilla | **Elmasinsano_392**: Puffer Fish ×2 |
+| 06:41 | **KZ_cula**: Pink Cat (R) | **yunaluna9**: Strawberry Hatchlings |
+| 06:41 | **Noob_saber000**: Ride-A-Pet Potion ×16 | **restfulll0ve**: Crocodile (FR) |
+| 06:41 | **Diec19Nuevec**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate ×2 | **aumanpu**: Strawberry Hatchlings |
+| 06:41 | **kakaxx20220**: Reindeer Dragon (N) | **neonuniverse101510**: Fossil Egg, Ocean Egg |
+| 06:41 | **kvasosip**: Well, Actually Walrus Sticker, Slothula Transformation Animated Sticker, Santa Pet Rock Sticker ×4, Lava Dragon Sticker, Skele-Rex Sticker ×3, Dog (N) | **kakasha_156**: Ride-A-Pet Potion |
+| 06:41 | **M4rflb**: Cryptid (NFR), Candicorn (NFR), Undead Jousting Horse (FR) | **Miusa64**: Frost Dragon (FR) |
+| 06:41 | **emanuelll1444**: Cheetah, Tree Kangaroo (R), Tree Kangaroo, Dango Penguins (R), Dango Penguins, Dragonfruit Fox | **Altapok83**: Ride-A-Pet Potion ×9 |
+| 06:41 | **itz_BATMAN0957**: Strawberry Hatchlings (R), Fly-A-Pet Potion | **Diec19Nuevec**: Pig (R) |
+| 06:41 | **Skygui777**: Sugar Glider (NFR), Unicorn (MFR) | **luvaholicc**: Goose (NFR) |
+| 06:41 | **katy_cat1590**: Cow (FR) | **Elmasinsano_392**: Fly-A-Pet Potion ×18 |
+| 06:41 | **Sofa22978**: Frost Fury (FR), Ride-A-Pet Potion | **katy_cat1590**: Cupid Dragon (R) |
+| 06:41 | **xHearts_Forevaax**: Clockwork Mouse ×3, Cracked Egg | **meldoann**: Parakeet |
+| 06:41 | **d1g1tal831**: Kangaroo (FR), Shark Puppy (R), Arctic Fox (R), Wolf (NR) | **o_nwn3**: Elephant (NFR) |
+| 06:41 | **makia34584**: Candy Hare | **Mislis_19**: Fly-A-Pet Potion |
+| 06:36 | **megaicyporcupine**: Sloth (NFR) | **tangerinezzs**: Yeti, Green Amazon (R) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
