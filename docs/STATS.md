@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 23:11 UTC by the scrape workflow._
+_Updated 2026-12-23 23:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 23:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 96,840 | 2026-12-23T23:11 |
-| elve | 43 | 108,599 | 2026-12-23T23:10 |
+| amvgg | 43 | 97,000 | 2026-12-23T23:15 |
+| elve | 43 | 108,645 | 2026-12-23T23:16 |
 
-## AMVGG completed trades: 213,034 total
+## AMVGG completed trades: 213,053 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 4,873 |
+| 2026-12-23 | 4,892 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 23:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:11 | **benib4b3**: Shadow Dragon (FR), Goose ×2, Peppermint Penguin, Cow (FR), Arctic Reindeer (FR), Strawberry Hatchlings ×3, Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Tiny Wings | **lardpole981**: Bat Dragon (FR) |
-| 23:11 | **justacute_girl26**: Crystal Egg ×18 | **Angelinaisthatyou6**: Ride-A-Pet Potion |
-| 23:11 | **fldsmtfr75**: Goose (FR) | **DOTORI_OH7I**: Turtle (FR), Flamingo (FR) |
-| 23:11 | **SM1LY_B2ACH**: Dragonfruit Fox, Sushi Penguin (NR) | **msgarcia4**: Dragonfruit Fox (N) |
-| 23:11 | **desirevic**: Crystal Egg ×18 | **msgarcia4**: Fly-A-Pet Potion |
-| 23:11 | **Yasya_228woman**: French Bulldog (MR), Candicorn (R), Fly-A-Pet Potion, Burger Bear (R) | **Tal_Kazman**: Cow (FR) |
-| 23:11 | **IUwUHello_FriendUwUI**: Cow (N), Fly-A-Pet Potion | **L_person21**: Cabbit (R), Cabbit |
-| 23:06 | **XdkillerCory_Gaming**: Albino Monkey (FR), Albino Gorilla (NFR) | **YakubisoSon**: Turtle (FR) |
-| 23:06 | **Yeycihuy16**: Snowy Fox ×14 | **yoursillestpuppet**: Frost Fury (FR) |
-| 23:06 | **desirevic**: Crystal Egg ×18 | **fuyurki**: Fly-A-Pet Potion |
-| 23:06 | **1sabxllaa**: Unicorn Backpack | **xXCloudyXxFloralXx**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 23:06 | **bwunnifection**: Hyena (MFR), Flower Power Duckling (MFR) | **tokilob_l**: Glacier Kitsune (MFR) |
-| 23:06 | **x_addss**: Toucan (NR) | **YannaPetHolder**: Crystal Egg ×10 |
-| 23:06 | **LolAmelia66**: Unicorn Horn, Jekyll Hydra, Border Collie, 2022 Birthday Confetti Cannon, Tiny Wings | **kakalikays**: Rainbow Maker |
-| 23:06 | **Fxderchen2**: Strawberry Hatchlings (R) | **Paipapaprapaa**: Ride-A-Pet Potion ×8 |
+| 23:15 | **oatsit**: Balloon Unicorn (FR), Emu | **Sparkly5GEchoZ1661**: Haetae (FR), Goose (R), Tiny Wings, Tilcayo (FR) |
+| 23:15 | **anutik_awesome**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **1hnfx**: Tortoiseshell Guinea Pig |
+| 23:15 | **M1n3_4everrrr**: Cotton Candy Hat | **higuysitskobe**: Ocelot (M) |
+| 23:15 | **stitchedeyesholder**: Bush Elephant, Ride-A-Pet Potion ×2 | **nnk_ill**: Candicorn (R) |
+| 23:15 | **marylarodzowicz**: Mini Pig | **amvggacc33**: Pupcake (MFR), S'mores Raccoon (MFR), Moon Rabbit (MFR) |
+| 23:15 | **bellabee7221**: Ride-A-Pet Potion ×2, Reindeer Dragon | **dovelith**: Reindeer Dragon (N), Water Moon Bear (N), Reindeer |
+| 23:15 | **ilona_SHIPER1**: Glormy Crab (R) | **daisyskyes82**: Ride-A-Pet Potion |
+| 23:15 | **cinnabib**: Parrot (NFR), Rain Hat, Flying Fairy | **OBV1K4YLAXO**: Goose (MFR) |
+| 23:15 | **ZeroHASaberZAPrimal1**: Munchkin Cat (R) | **KenjixKobayashi**: Werewolf (FR), Ride-A-Pet Potion |
+| 23:15 | **usingforamvgg44**: Electric Tide Mega Neon Paint, Pink Butterfly Wings | **veiled_nightshade**: Fanghorn Tortoise (N) |
+| 23:15 | **DJslushaa**: Fallow Deer (R) | **looky_baddie**: Meerkat (R), Ride-A-Pet Potion |
+| 23:15 | **alyskahh**: Munchkin Cat (NFR), Munchkin Cat (R), Munchkin Cat ×3, Arctic Fox (FR), Ride-A-Pet Potion | **serkanoy1984**: Munchkin Cat (MFR) |
+| 23:15 | **SIMPLY_F4TUMA**: Black Macaque (MFR), Kappakid (MFR), Chihuahua (M), Copycat, Lionfish (MR), Mini Schnauzer (N) | **starcode_slowww**: Peppermint Penguin (FR) |
+| 23:15 | **hearts_4chicken**: Arctic Reindeer (FR) | **Paipapaprapaa**: Chocolate Dutch Guinea Pig (MFR), 2022 Birthday Cupcake Shoes |
+| 23:15 | **Kalogeras4lif35**: Alley Cat (NR) | **nalu101008**: Golden Dandelion ×2, Kitty Biscuit ×2, Golden Seed Ball, Maple Leaf Treat ×2, Golden Lettuce, Golden Goldfish, Golden Corn |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
