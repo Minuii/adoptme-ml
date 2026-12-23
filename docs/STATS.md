@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 19:56 UTC by the scrape workflow._
+_Updated 2026-12-23 20:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 19:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 90,274 | 2026-12-23T19:55 |
-| elve | 43 | 100,800 | 2026-12-23T19:55 |
+| amvgg | 43 | 90,449 | 2026-12-23T20:01 |
+| elve | 43 | 100,868 | 2026-12-23T20:01 |
 
-## AMVGG completed trades: 212,240 total
+## AMVGG completed trades: 212,258 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 4,079 |
+| 2026-12-23 | 4,097 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 19:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:55 | **marketkaaa_11**: Ride-A-Pet Potion | **asya0xz**: Choco Penguin, Sabertooth, Bison, Catte |
-| 19:55 | **Alissa_lovely90**: Dragonfruit Fox (MFR) | **BiyinerxD**: Pretty Pony (M), Burger Bear (M), Hippo (M) |
-| 19:55 | **Yakkuji**: Clownfish (M) | **jellyfish1248396**: Polar Bear, Pink Cat Ear Headphones |
-| 19:55 | **TheAverageNoob_101**: Frostbite Bear ×3, Ride-A-Pet Potion ×3 | **noahiix5**: Ice Golem (MFR) |
-| 19:55 | **noahiix5**: Diamond King Penguin, Elf Hat | **RBstela**: 2D Kitty (N) |
-| 19:55 | **Ri3verr**: Mini Pig, Munchkin Cat (N), Shark Puppy, Water Rabbit (N) | **jux_iess1**: Cryptid (FR) |
-| 19:55 | **Waq1uxx**: Copycat (NR) | **MrDmitr1y**: Flamingo (R) |
-| 19:55 | **aaaaaisko**: Ride-A-Pet Potion ×11 | **Baba_klava2015**: Pig (R) |
-| 19:55 | **ilovekiwi32**: Blue Dog (NFR), Puffer Fish (MFR), S'mores Raccoon (MFR), Cake Friend (MFR), Tiny Wings | **Copyology**: Tri-horned Treehopper (MFR) |
-| 19:55 | **akyraaui**: Ride-A-Pet Potion ×5 | **eyllvalentina123**: Unicorn (NFR) |
-| 19:55 | **Tase4ka_Taya**: Kangaroo (FR), Albino Monkey (FR) | **Alex949472**: Cow (FR) |
-| 19:55 | **mandasd34**: Dodo (NR) | **N0ELSV1BE**: Ride-A-Pet Potion ×5 |
-| 19:55 | **dqxlliee**: Goose, Cabbit (FR) | **Mylittleheart222**: Rainbow Maker |
-| 19:55 | **kiitty_qx**: Angus Cow (M), Chihuahua (N), White Chef Hat | **Coplex_11**: Pet Handler Pro Certificate |
-| 19:55 | **Gogoguwu47**: Goose (NFR), Siamese Cat (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Dango Penguins (NFR), Bauble Buddies (MFR) | **JasperCJ161**: Crocodile (MFR) |
+| 20:01 | **SantaniyxRBLX**: Pet Handler Pro Certificate ×15, Fly-A-Pet Potion ×3 | **Esdeyne_3719**: Kangaroo (NFR) |
+| 20:01 | **S0M3W3IRD_K1D**: Cabbit (FR), Candyfloss Chick | **wa0yss**: Dalmatian (FR), Ride-A-Pet Potion |
+| 20:01 | **LadyRozliin**: Bee (NR), Mecha Meow | **Mimi999Masha678**: Ride-A-Pet Potion |
+| 20:01 | **12zzz0**: Shrew, Phoenix (NFR), Vanilla Penguin (NR), Clover Cow (M), Skelicorn (MR), Zebra (M), Ride-A-Pet Potion | **Alex949472**: Kangaroo (FR) |
+| 20:01 | **amiaaaa20**: Candicorn (R) | **nnk_ill**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×5 |
+| 20:01 | **jellyfish1248396**: Sasquatch (N), Dolphin (N) ×2, Woodpecker (NR) | **MapleLull**: Fly-A-Pet Potion |
+| 20:01 | **blackmysteries**: Unicorn (N) | **aangelfangs**: Pet Handler Pro Certificate, Ride-A-Pet Potion |
+| 20:01 | **Kvas_028473**: Latte Kitsune | **ranch_tastegood**: Ride-A-Pet Potion ×2 |
+| 20:01 | **IMAO_Kiy23ALT**: Hare (MFR) | **Ari_Blays**: Polar Bear (MFR), Ride-A-Pet Potion ×2 |
+| 20:01 | **Thesmallkiddd**: Hedgehog (FR), Arctic Fox (R), Candicorn (FR), Border Collie, Cow (R), Strawberry Hatchlings | **Dominat0r_Sha**: Crow (FR) |
+| 20:01 | **Fromzerotohero240**: Reindeer Dragon ×10 | **Anahila_doll**: Ride-A-Pet Potion |
+| 20:01 | **kenzuhie**: Crow (FR), Rain Cloud Hat | **Thorniquelis**: Parrot (FR) |
+| 20:01 | **Fjd3364**: Pelican (MFR), Goose (MFR), Frost Dragon (FR), Pelican (NFR), Cerberus (MFR) | **mywhimsy**: Hedgehog (MFR), Fairy Bat Dragon (MFR), Frost Unicorn (MFR), Frostbite Bear (MFR) |
+| 20:01 | **mylolovescats**: Ride-A-Pet Potion | **Deku520dd**: Lebkuchilla |
+| 20:01 | **SilaEnte**: Harp Seal (R), Leopard Shark, Ram, French Bulldog, Mini Schnauzer, Unicorn, White Sand Dollar, Horse (FR), Reindeer, Snowball Pet, Ride-A-Pet Potion | **CyclicCrush5525x**: Brown Bear, Matcha Cat, Meerkat |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
