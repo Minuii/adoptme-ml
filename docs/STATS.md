@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 20:56 UTC by the scrape workflow._
+_Updated 2026-12-23 21:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 20:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 92,418 | 2026-12-23T20:56 |
-| elve | 43 | 103,255 | 2026-12-23T20:55 |
+| amvgg | 43 | 92,584 | 2026-12-23T21:01 |
+| elve | 43 | 103,285 | 2026-12-23T21:01 |
 
-## AMVGG completed trades: 212,522 total
+## AMVGG completed trades: 212,547 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 4,361 |
+| 2026-12-23 | 4,386 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 20:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:55 | **MakaylaReed07**: Reindeer Dragon ×18 | **millixq3**: Pet Handler Pro Certificate |
-| 20:55 | **Nicologrande13**: Cow (FR), Lamb (R) | **iforgoreeeeeeeeeee**: Chocolate Chip Bat Dragon (FR) |
-| 20:55 | **prixere**: Candicorn (NFR), Lion Cub | **worseningdesire**: Goose (FR) |
-| 20:55 | **gag_tradeacc**: Ride-A-Pet Potion ×10 | **noemuik**: Tilcayo |
-| 20:55 | **Doggylovertucker**: Lion Cub (MFR) | **BigNaiLaure**: Alley Cat (MFR), Lamb (MFR), Tuxedo Cat (MFR), Lynx (MFR) |
-| 20:55 | **papaw02468**: Ride-A-Pet Potion | **sugardollzs**: Crystal Egg ×18 |
-| 20:55 | **HIKOMU_HEHUJNA**: Ice Cream Hermit Crab (MFR), Lamb (MFR) | **Joycline2013**: Pig (MFR), Ride-A-Pet Potion ×3 |
-| 20:55 | **Renatakawaiionichan**: Cow (MFR), Dodo (MFR), Chicken (MFR), Rain Cloud Hat | **Paletazow**: Strawberry Tortle (M), Haetyphoon (MFR) |
-| 20:55 | **roxyfalsa090**: Albino Monkey (FR) | **dondron399**: Unicorn ×2, Strawberry Hatchlings (R) |
-| 20:55 | **rbatatinha4366**: Shark Puppy (R) | **alllalalala03**: Munchkin Cat (R) |
-| 20:55 | **M0in_Master1**: Dire Wolf (M) | **guchi_puchi95**: Ride-A-Pet Potion ×2 |
-| 20:55 | **eeveepro236**: Milk Choccybunny (M), Catte, Thunderfisher (M) | **Siren_AriaBlaze**: Ezo Flying Squirrel (M) |
-| 20:55 | **girlgameraaaaaaa**: Golden Lettuce | **Lianana53**: Ride-A-Pet Potion ×2 |
-| 20:55 | **ClxudsandRxin**: Cabbit (FR) | **1dayto100dayrich09**: Unicorn Horn, Ice Cream Cone Hat, Spring Bunny Hood, Pancake Stack ×2, Spring Bunny Feet, Jeff's Nametag, Sunrise Hang Glider, Island Tarsier (MFR) |
-| 20:55 | **dardaruni**: Goose (R) | **Saray12345_1**: Caterpillar (NFR) |
+| 21:01 | **Miki_Grovn**: Harp Seal | **lol_662720**: Maine Coon (R) |
+| 21:01 | **C0xrbin**: Fly-A-Pet Potion ×4 | **itsplanetTWB**: Gingerbread Friend (M) ×6 |
+| 21:01 | **raffimonirxx**: Turtle (FR), Ride-A-Pet Potion ×8 | **Mary_Jullyy**: Cow (FR) |
+| 21:01 | **ilike_ice1234**: Mini Pig (MFR), Polar Bear (NR), Tiny Wings, Unicorn Horn, Santa Hat, Brown Springer Spaniel (MR), Peppermint Penguin (NFR) | **AJTU105**: Giant Panda (NFR) |
+| 21:01 | **Xdragons_layerX**: Haetae (NFR) | **desperate00girl**: Cryptid (NFR), Arctic Reindeer (FR), Candicorn (NFR), 2022 Birthday Party Hat |
+| 21:01 | **veron127089**: Owl (FR), Turtle (NFR), Cow (FR) ×2, Goose, Crocodile (FR) | **V1RTU3LL0**: Giraffe (FR) |
+| 21:01 | **totobello80**: Giraffe (NFR), Cupid Dragon | **sissycat_237**: Cryptid (MFR) |
+| 21:01 | **cbjuegn**: Ride-A-Pet Potion | **irina_lox2323**: Golden Griffin, Golden Dragon, Temple Friend ×2, Fire Stallion, Dragonfly ×4, Sea Turtle |
+| 21:01 | **dfsfsiofjisjigjierji**: Monkey King (FR), Highland Cow (MR), Fly-A-Pet Potion | **kaylamicmi**: Cow |
+| 21:01 | **Jakusik27**: 2022 Birthday Party Hat, Groundhog, Winter Doe (N) | **Ventral_ll**: Rainbow Stroller, Rain Cloud Hat, Munchkin Cat |
+| 21:01 | **tur_1max**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Chocolate Dutch Guinea Pig, Pet Handler Pro Certificate | **camiilita_7w7**: Strawberry Hatchlings |
+| 21:01 | **cjut1i**: Fly-A-Pet Potion ×2, Chipmunk, Pain au Chat | **M0in_Master1**: Skunk (M) |
+| 21:01 | **guchi_puchi95**: Fly-A-Pet Potion | **Tree092109**: Purrowl (M) |
+| 21:01 | **DrakeoTheRuler2021**: Mini Pig (FR) | **Adoptmestocks3000**: Slime (MFR), Puffer Fish (MFR) |
+| 21:01 | **onyx11414**: Shark Puppy (R), Polar Bear | **Adoptmestocks3000**: Rain Cloud Hat |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
