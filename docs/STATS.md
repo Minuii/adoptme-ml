@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 03:56 UTC by the scrape workflow._
+_Updated 2026-12-23 04:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 03:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 57,619 | 2026-12-23T03:55 |
-| elve | 43 | 64,829 | 2026-12-23T03:55 |
+| amvgg | 43 | 57,782 | 2026-12-23T04:01 |
+| elve | 43 | 64,862 | 2026-12-23T04:01 |
 
-## AMVGG completed trades: 208,818 total
+## AMVGG completed trades: 208,821 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 657 |
+| 2026-12-23 | 660 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,6 +39,9 @@ _Updated 2026-12-23 03:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:01 | **amvggtradingalt9**: Cryptid (FR), Tuxedo Cat (MFR) | **G3a7**: Caelum Cervi (MFR), Arctic Fox |
+| 04:01 | **loveyy232**: Ride-A-Pet Potion ×3, Cuddly Candle | **6qzeo**: Owlbear |
+| 04:01 | **josegachataro**: Strawberry Hatchlings (FR), Strawberry Hatchlings ×2, Frost Fury (F), Lion Cub, Frost Fury (R), Copycat, Pig (NFR), Jester Dragon (FR), Strawberry Penguin, Arctic Fox (R), Arctic Dusk Dragon (FR) | **Containeringranch**: Rainbow Maker |
 | 03:55 | **Doesntcarex**: Bready Necklace, Purple Heart Glasses | **Nyahleeboo**: Ride-A-Pet Potion |
 | 03:55 | **0n1yAlaina**: Dango Penguins (N), Ride-A-Pet Potion | **GrindAccount_N1**: T-Rex (R), T-Rex, Royal Corgi, Unicorn Ducky (M), White Choccybunny (M), Milk Choccybunny (M), Angus Cow (MR) |
 | 03:55 | **Megumi_hanabi**: Chocolate Chip Bat Dragon (FR) ×7 | **watatatata022**: Frost Dragon (FR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-23 03:56 UTC by the scrape workflow._
 | 03:55 | **sky_lilly08**: Fly-A-Pet Potion ×6, Pet Handler Pro Certificate | **Japvaxx**: Shark Puppy (FR) |
 | 03:55 | **killerman_xd1**: Reindeer Dragon ×18 | **LagnerVove**: Fly-A-Pet Potion |
 | 03:55 | **LagnerVove**: Candy Cane Mega Neon Paint, Frosty Glow Mega Neon Paint, Candyfloss Mega Neon Paint, Solar Burst Mega Neon Paint, Halloween Slime Mega Neon Paint, Hooray Pink Mega Neon Paint, Crimson Heatwave Mega Neon Paint, Fresh Seafoam Mega Neon Paint, Apple Crumble Mega Neon Paint, Mermaid Splash Mega Neon Paint, Blue Boohoo Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Electric Tide Mega Neon Paint, Amethyst Skies Mega Neon Paint, Frost Fury (FR), Zombie Buffalo (R), Strawberry Hat ×2 | **pavonaco**: Fairy Bat Dragon (FR) |
-| 03:55 | **vivvlly**: Dalmatian (FR), Crocodile (R), 2022 Birthday Party Hat, Pancake Stack | **valitarosada35**: Haetae (FR) |
-| 03:55 | **alwaysaspy07**: Velocirooster, Chilling Spider | **antuco_tuco909**: Pet Handler Pro Certificate |
-| 03:45 | **Ate_rheyaltaccount**: Christmas Pudding Pup ×2 | **Aninha_Lya**: Strawberry Hatchlings (FR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
