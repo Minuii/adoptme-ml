@@ -23,6 +23,10 @@ HORIZON = 30
 # a move under this is "no clear move", as in the model (elve_model.FLAT): 2% at 7 days, 5% at 30, 10% at 90
 FLAT_PCT = {7: 0.02, 30: 0.05, 90: 0.10}
 TOP_K = 20
+# The model version the site shows, per horizon: the ending of its results/direction_<H>d<tag>.csv and forecast_log/<H>d<tag>/.
+# "" = offers + news; "_amvgg" = the same plus amvgg's value moves (7 days, since 2026-12-23; before that it ran as a trial).
+# The other version runs in the background and is scored next to it. Switching means this line and forecast.yml.
+SHOWN = {7: "_amvgg"}
 KEYS = {"default no potion": "r-np", "default fly ride": "r-fr", "neon fly ride": "n-fr", "mega fly ride": "m-fr"}
 
 

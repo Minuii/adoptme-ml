@@ -543,9 +543,9 @@ trade_rows = [[t["first_seen"][:16], *[[tok(f'{i["name"]}|{i.get("badges", "")}'
                                              separators=(",", ":")), encoding="utf-8")
 print(len(trade_rows), "trades for the Trades tab,", round((SITE / "trades.json").stat().st_size / 1e6, 2), "MB")
 
-# ---- Item pages: the model's 30-day direction call (results/direction_<7|30|90>d.csv, written daily by forecast.yml) ----
+# ---- Item pages: the model's 30-day direction call (results/direction_<H>d<tag>.csv, written daily by forecast.yml) ----
 import csv
-from track_record import FLAT_PCT, KEYS as FC_KEY  # the forecast's variant labels and flat bands, defined once
+from track_record import FLAT_PCT, KEYS as FC_KEY, SHOWN  # variant labels, flat bands and the shown model versions, defined once
 
 BACKTEST_MODEL = "gradient boosting + offers + events"  # the same model in elve_model.py's both mode (walk-forward test)
 
@@ -557,8 +557,9 @@ def mean(xs):
 
 def horizon_block(h):
     """The model's call per pet and the walk-forward backtest, for one horizon (days); {} if there is no forecast."""
-    fc_file = DATA.parent / "results" / f"direction_{h}d.csv"
-    bt_file = DATA.parent / "results" / ("both_model_folds.csv" if h == 7 else f"both_model_{h}d_folds.csv")
+    fc_file = DATA.parent / "results" / f"direction_{h}d{SHOWN.get(h, '')}.csv"
+    # 7 days: the test of the version with amvgg (scripts/site_amvgg.py); 30 / 90: elve_model.py both mode
+    bt_file = DATA.parent / "results" / ("site_amvgg_folds.csv" if h == 7 else f"both_model_{h}d_folds.csv")
     if not fc_file.exists():
         return {}
     head, *rows = fc_file.read_text(encoding="utf-8").splitlines()
@@ -574,7 +575,7 @@ def horizon_block(h):
             up, dn = (r["p_up_cal"], r["p_down_cal"]) if cal else (r["p_up"], r["p_down"])
             fc_items.setdefault(it["name"], {})[k] = [round(float(up), 3), round(float(dn), 3), r["call"],
                                                      round(float(r["p_up"]) - float(r["p_down"]), 4)]
-    model = "logistic regression + offers + events" if h >= 90 else BACKTEST_MODEL  # as elve_model.forecast_main uses
+    model = "site + amvgg" if h == 7 else "logistic regression + offers + events" if h >= 90 else BACKTEST_MODEL  # as elve_model.forecast_main uses
     folds = [r for r in csv.DictReader(bt_file.open(encoding="utf-8")) if r["model"] == model] if bt_file.exists() else []
     every = f"top-20, new picks every {h}d"
     backtest = {"months": len(folds), "first": min((r["month"] for r in folds), default=""), "last": max((r["month"] for r in folds), default=""),
@@ -595,16 +596,18 @@ checked_txt = (DATA / "values" / "checked.txt").read_text(encoding="utf-8").stri
 checked_at = datetime.strptime(checked_txt, "%Y-%m-%dT%H%MZ").replace(tzinfo=timezone.utc)
 forecast["record"] = record(DATA.parent / "results" / "forecast_log" / "30d", elve_snaps, checked_at, key)
 for h, block in forecast["h"].items():  # 7 and 90 days: their own records (7 days gives results weekly)
-    block["record"] = record(DATA.parent / "results" / "forecast_log" / f"{h}d", elve_snaps, checked_at, key, int(h))
-# live trial: the same model plus AMVGG's value moves (elve_model.py forecast amvgg), scored on the days it has, next to
-# the real model scored on those same days. Never shown as a forecast.
+    block["record"] = record(DATA.parent / "results" / "forecast_log" / f"{h}d{SHOWN.get(int(h), '')}", elve_snaps, checked_at, key, int(h))
+# with and without AMVGG's value moves (elve_model.py forecast amvgg / forecast), scored on the days both have. One of the
+# two is the shown forecast (SHOWN); the other runs in the background only.
 from track_record import load_log
 for h, block in (("30", forecast), *forecast["h"].items()):
     tdir = DATA.parent / "results" / "forecast_log" / f"{h}d_amvgg"
     if tdir.exists() and "record" in block:
-        days = set(load_log(tdir))
-        block["trial"] = {"amvgg": record(tdir, elve_snaps, checked_at, key, int(h)),
-                          "real": record(DATA.parent / "results" / "forecast_log" / f"{h}d", elve_snaps, checked_at, key, int(h), days)}
+        pdir = DATA.parent / "results" / "forecast_log" / f"{h}d"
+        days = set(load_log(tdir)) & set(load_log(pdir))
+        block["trial"] = {"shown": "amvgg" if SHOWN.get(int(h)) else "plain",
+                          "amvgg": record(tdir, elve_snaps, checked_at, key, int(h), days),
+                          "plain": record(pdir, elve_snaps, checked_at, key, int(h), days)}
 print("track record:", {k: v for k, v in forecast["record"].items() if k != "days"})
 (SITE / "forecast.json").write_text(json.dumps(forecast, separators=(",", ":")), encoding="utf-8")
 print(len(forecast.get("items", {})), "pets with a 30-day direction call, as of", forecast.get("asof", "-"), "| other horizons:",

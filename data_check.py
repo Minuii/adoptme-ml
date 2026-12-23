@@ -19,7 +19,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from scraper import DATA, ELVE_SNAP as ELVE_COL, GG_SNAP as GG_COL, NOT_ITEMS, amvgg_variants, item_key as key
-from track_record import KEYS as FC_KEY
+from track_record import KEYS as FC_KEY, SHOWN
 
 SITE = Path("site")
 RESULTS = Path("results")
@@ -49,7 +49,7 @@ def off(a, b):  # how far apart two positive values are, as a factor (1 = equal)
 #    have caught the frozen normal variants). Flags rows more than 1.5x off; a few % off is normal (the forecast is as
 #    of yesterday, the list is newer).
 for h in (30, 7, 90):
-    f = RESULTS / f"direction_{h}d.csv"
+    f = RESULTS / f"direction_{h}d{SHOWN.get(h, '')}.csv"
     if not f.exists():
         continue
     head, *rows = f.read_text(encoding="utf-8").splitlines()
@@ -139,12 +139,12 @@ for src, name in (("E", "Elvebredd"), ("A", "amvgg")):
         note="Known: Elvebredd logs only some variants, and for many pets only one of the two normal ones; the model "
              "skips the ones its log stopped following. Watch the neon / mega fly ride share: it should stay near 0."
              if src == "E" else "")
-    for k in ("n-fr", "m-fr"):  # Elve: the model trusts these completely. amvgg: only the live amvgg trial uses its log
+    for k in ("n-fr", "m-fr"):  # Elve: the model trusts these completely. amvgg: the 7-day forecast uses its log
         if tot[k]:
             add(f"log_vs_list_{src}_{k}", f"{name}'s log is complete for {k}", per[k], tot[k],
                 f"{k} log histories end more than 5% off the list", [s for _, s in ex if f" {k}:" in s],
                 warn_at=max(3, tot[k] // 100) if src == "E" else tot[k] // 20,
-                note="" if src == "E" else "Only the amvgg trial forecast reads amvgg's log; the real forecast doesn't.")
+                note="" if src == "E" else "The 7-day forecast reads amvgg's log; the 30 and 90-day ones don't.")
 
 # 5. Names in trade offers and completed trades that match no item on the site (a missing alias in NAME_ALIASES, or a
 #    new item one list doesn't have yet). Last 2 days.

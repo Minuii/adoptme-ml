@@ -1031,7 +1031,8 @@ async function drawRise() {
           `${pctTxt(100 * bt.top20)} per ${days} days on average (all pets ${pctTxt(100 * bt.all_pets)})${riseTier === "all" ? "" : "; those figures are for all pets, not this range"}. `
         : `In tests over ${bt.months} months, "likely down" calls dropped ${flat}%+ ${pc(bt.down_precision)} of the time; most values don't move. `)
         : `This ${days}-day model hasn't been fully tested yet; treat it with more caution than the 30-day one. `) +
-      (days === 90 && bt.months ? `The 90-day test covers fewer months than the others, so it is less certain. ` : "") +
+      (days === 90 && bt.months ? `The 90-day test covers fewer months than the 30-day one, so it is less certain. ` : "") +
+      (days === 7 && bt.months ? `This model also uses amvgg's value changes, logged only since June 2026, so its test is short. ` : "") +
       "A model's guess, not a promise."));
 }
 
@@ -1474,19 +1475,21 @@ async function drawRecord() {
       `${R.horizon} days later they are checked against Elvebredd's actual value. These are real calls made before the outcome, ` +
       `unlike the test figures, which come from replaying the past.`)];
   const pct = x => x == null ? "–" : pctTxt(100 * x);
-  // live trial: the same model plus amvgg's value moves, scored on the same days as the real one (build_site.py "trial")
+  // the model with and without amvgg's value moves, scored on the same days; T.shown says which one the site shows (build_site.py)
   const T = blk(recH).trial, trial = !T || !T.amvgg.days_logged ? null : h("div", { class: "card", style: "margin-top:12px" },
-    h("span", { class: "label" }, "Trial: the same model plus amvgg's value moves"),
+    h("span", { class: "label" }, T.shown === "amvgg" ? "With and without amvgg's value moves" : "Trial: the same model plus amvgg's value moves"),
     !T.amvgg.days_scored
       ? h("span", { class: "sub" }, `${T.amvgg.days_logged} daily forecast${T.amvgg.days_logged === 1 ? "" : "s"} saved since ${d(T.amvgg.first)}; first results ${d(T.amvgg.next_result)}.`)
       : h("div", { class: "tablewrap" }, h("table", {},
         h("thead", {}, h("tr", {}, ["", "Up calls right", "Down calls right", "Top 20 change", "Days"].map((t, i) => h("th", { class: i ? "num" : "" }, t)))),
-        h("tbody", {}, [["Real forecast", T.real], ["With amvgg", T.amvgg]].map(([n, X]) => h("tr", {}, h("td", {}, n),
+        h("tbody", {}, (T.shown === "amvgg" ? [["With amvgg (shown)", T.amvgg], ["Without amvgg", T.plain]] : [["Without amvgg (shown)", T.plain], ["With amvgg", T.amvgg]]).map(([n, X]) => h("tr", {}, h("td", {}, n),
           h("td", { class: "num" }, X.up_calls ? `${pc(X.up_rate)} (${X.up_hits}/${X.up_calls})` : "–"),
           h("td", { class: "num" }, X.down_calls ? `${pc(X.down_rate)} (${X.down_hits}/${X.down_calls})` : "–"),
           h("td", { class: "num" }, pct(X.top20)), h("td", { class: "num" }, X.days_scored)))))),
-    h("span", { class: "sub" }, "amvgg's change log only starts in June 2026, too short to prove in a backtest, so this version runs live alongside " +
-      "the real one and isn't shown anywhere else. If it keeps doing better over a few months, it becomes the real forecast."));
+    h("span", { class: "sub" }, T.shown === "amvgg"
+      ? "The version with amvgg has been the shown forecast since 23 December 2026. Before that it ran as a trial, so the record above includes " +
+        "calls saved daily during the trial. The version without amvgg keeps running for comparison and isn't shown anywhere else."
+      : "This version runs live alongside the shown forecast and isn't shown anywhere else. If it does better over a few months, it becomes the shown one."));
   if (!R.days_scored) {
     box.replaceChildren(...head, h("div", { class: "acts" },
       card("Daily forecasts saved", R.days_logged.toLocaleString(), `since ${d(R.first)}`),

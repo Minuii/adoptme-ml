@@ -14,7 +14,7 @@ OUT = ROOT / "checks"
 sys.path.insert(0, str(ROOT))
 from scraper import item_key  # noqa: E402
 
-head, *rows = (ROOT / "results" / "direction_7d.csv").read_text(encoding="utf-8").splitlines()
+head, *rows = (ROOT / "results" / "direction_7d_amvgg.csv").read_text(encoding="utf-8").splitlines()
 asof = head.split()[3]
 check_day = (date.fromisoformat(asof) + timedelta(days=7)).isoformat()
 fc = list(csv.DictReader(rows))

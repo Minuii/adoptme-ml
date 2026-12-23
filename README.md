@@ -20,7 +20,7 @@ Not affiliated with Adopt Me, Uplift Games, Elvebredd or amvgg.
 - **Journal:** every pet and item by category, each with facts from the game's own catalog and update notes (where it
   comes from, which egg, whether it's still sold), its values, trading and the update notes that name it.
 - **Value changes, Compare, Offers, Stats:** the change feed, a two-sided trade calculator, recent trade offers
-  (no trader names), and data totals plus the forecast's live track record (including a live trial of amvgg's value
+  (no trader names), and data totals plus the forecast's live track record (with and without amvgg's value
   moves as extra model input).
 
 ## How it works
@@ -47,15 +47,19 @@ track_record.py                            ->  scores each saved day's calls onc
 
 ## Results
 
-Walk-forward tests, offers + news model, compared with "repeat the last change" and with the average pet.
+Walk-forward tests, offers + news model (plus amvgg's value changes at 7 days), compared with "repeat the last change" and with the average pet.
 "Up calls right" = share of "likely up" calls that rose by the threshold; "top 20" = mean change of the 20 strongest
 up calls, with new picks every horizon so each bet counts once.
 
 | Horizon | Threshold | Test months | Up calls right | Down calls right | Top 20 change | All pets | Repeat last change: up right, top 20 |
 |---|---|---|---|---|---|---|---|
-| 7 days | 2% | 19 | 52% | 57% | +6.2% | 0% | 19%, +1.6% |
+| 7 days | 2% | 5 | 61% | 67% | +10.3% | −0.2% | 20%, +1.9% |
 | **30 days** | 5% | 17 | 46% | 53% | **+15.0%** | +0.2% | 30%, +5.6% |
 | 90 days | 10% | 14 | 49% | 48% | +22% | +0.6% | 36%, +15% |
+
+The 7-day row covers August to 15 December 2026 only, because amvgg's change log starts in June 2026. On the same
+months the version without amvgg scored 56% / 67% / +6.7%; over 19 months it scored 52% / 57% / +6.2%. In live use the
+gain from amvgg has been smaller: the top 20 made +4.9% a week against +3.3% over 34 days.
 
 At 30 days the gain holds without penny pets and for each variant, and the top 20 beat the average pet in
 17 of 17 months (median month +12.5%; the mean is lifted by a few strong months). Most values don't move in a given
@@ -72,8 +76,8 @@ site states the tested rates next to them.
 **What didn't work** (kept here on purpose):
 
 - *amvgg moves first, Elvebredd follows* was the starting idea. As a plain rule it is worse than repeating the last
-  change. As model features it helped at 7 days on the 3 months there is data for; not used until it holds longer.
-  Since 13 Nov 2026 it runs as a live trial next to the real forecast, scored on the Stats tab.
+  change. As model features amvgg's changes do help at 7 days (5 of 5 test months, and live), so the 7-day forecast uses
+  them since 23 Dec 2026. At 30 days they are behind in the live trial and stay out.
 - *Predicting how much* a value will move: the expected change and its 10–90% range barely beat "repeat the last
   change", and the range covered only 29% of real moves. The site shows chances, not amounts.
 - *Gradient boosting at 90 days* lost to plain logistic regression, which the 90-day forecast now uses. (In the

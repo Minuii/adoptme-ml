@@ -2,7 +2,7 @@ name: forecast
 
 on:
   # Started once a day by the scrape workflow's 01:00 UTC run (after Elvebredd's evening value updates), or by hand.
-  # Trains the direction model on all data for 7, 30 and 90 days ahead and writes results/direction_<H>d.csv
+  # Trains the direction model on all data for 7, 30 and 90 days ahead and writes results/direction_<H>d.csv (7 days: direction_7d_amvgg.csv, see SHOWN in track_record.py)
   # (item pages show 30 days; the side panel switches between all three) plus the day's calls in results/forecast_log/.
   workflow_dispatch:
 
@@ -17,7 +17,7 @@ concurrency:
 jobs:
   forecast:
     runs-on: ubuntu-latest
-    timeout-minutes: 150  # ~10-15 min per run: features, one boosting fit on ~1.4M rows (3 real + 2 trial runs)
+    timeout-minutes: 150  # ~10-15 min per run: features, one boosting fit on ~1.4M rows (3 shown + 2 background runs)
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -27,11 +27,13 @@ jobs:
       - run: pip install -q -r requirements.txt
       - run: |
           H=30 python elve_model.py forecast  # item pages and the track record need this one
-          for h in 7 90; do H=$h python elve_model.py forecast || echo "::warning::the $h-day forecast failed; the panel keeps the last one"; done
-      - name: Live trial with AMVGG features (scored on the Stats tab; never blocks the real forecast)
+          H=7 python elve_model.py forecast amvgg || echo "::warning::the 7-day forecast failed; the panel keeps the last one"
+          H=90 python elve_model.py forecast || echo "::warning::the 90-day forecast failed; the panel keeps the last one"
+      - name: Background versions (7 days without amvgg, 30 days with it), scored on the Stats tab; never block the shown forecast
         continue-on-error: true
         run: |
-          for h in 7 30; do H=$h python elve_model.py forecast amvgg || echo "::warning::the $h-day AMVGG trial failed"; done
+          H=7 python elve_model.py forecast || echo "::warning::the 7-day version without amvgg failed"
+          H=30 python elve_model.py forecast amvgg || echo "::warning::the 30-day amvgg trial failed"
       - name: Commit the forecast
         run: |
           git config user.name "github-actions[bot]"

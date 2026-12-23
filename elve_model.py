@@ -25,14 +25,14 @@ Project: https://github.com/Minuii/adoptme-ml (site: https://minuii.github.io/ad
                                     # the newest day up / flat / down -> results/direction_<H>d.csv (the site shows it;
                                     # the daily forecast workflow runs H=30), and keeps a copy in results/forecast_log/<H>d/<day>.csv.gz
                                     # for the live track record (track_record.py). ~10 min, ~5 GB RAM.
-    python elve_model.py forecast amvgg  # live trial: the same plus AMVGG's value moves -> direction_<H>d_amvgg.csv and
-                                    # forecast_log/<H>d_amvgg/ (not shown as a forecast; the Stats tab scores it against the real one)
+    python elve_model.py forecast amvgg  # the same plus AMVGG's value moves -> direction_<H>d_amvgg.csv and
+                                    # forecast_log/<H>d_amvgg/ (the site shows it at 7 days, see track_record.SHOWN; the Stats tab scores both)
     python elve_model.py calib [N]  # walk-forward of the site's model keeping every prediction, then isotonic curves that turn a
                                     # score into how often it came true -> results/calibration_<H>d.json / .md (~45 min at 30 days)
     python elve_model.py calib-refit # the curves and tables again from the saved predictions (calib_preds_<H>d.csv.gz), seconds
 
-Only pets that AMVGG also lists (802) are modelled. AMVGG's value moves and completed trades are tested in
-`amvgg` and `trades` mode only (short histories).
+Only pets that AMVGG also lists (802) are modelled. AMVGG's value moves are used at 7 days only;
+completed trades are tested in `trades` mode only (short history).
 
 Steps:
   1. Daily value of every pet variant (6 per pet: default/neon/mega x no potion/fly ride), rebuilt from the change log.
@@ -869,7 +869,7 @@ def main():
     last = int(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2].isdigit() else None
     if mode == "forecast":
         base = [c for c in df.columns if c not in NOT_FEATURES]
-        # "forecast amvgg": the live trial. Same model and rows as the real forecast, plus AMVGG's value moves (blank
+        # "forecast amvgg": shown at 7 days, a live trial at 30. Same model and rows as the real forecast, plus AMVGG's value moves (blank
         # before 2026-07, when AMVGG's log starts). Saved apart and scored against the real one (track_record.py).
         trial = "amvgg" in sys.argv[2:]
         df, cols = add_groups(df, V, ("offers", "events") + (("amvgg",) if trial else ()), optional=("amvgg",))
