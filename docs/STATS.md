@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 21:16 UTC by the scrape workflow._
+_Updated 2026-12-23 21:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 21:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 93,101 | 2026-12-23T21:15 |
-| elve | 43 | 103,912 | 2026-12-23T21:16 |
+| amvgg | 43 | 93,473 | 2026-12-23T21:26 |
+| elve | 43 | 104,488 | 2026-12-23T21:25 |
 
-## AMVGG completed trades: 212,600 total
+## AMVGG completed trades: 212,660 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 4,439 |
+| 2026-12-23 | 4,499 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 21:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:15 | **qrxtsin**: Strawberry Hatchlings (NFR) | **xxKate_lxve**: Cow (FR) |
-| 21:15 | **Fxcxax**: Gecko | **julixmix3**: Frog |
-| 21:15 | **HannaMontanasing**: Diamond Butterfly (MFR) | **Noob_saber000**: Goat (MFR), Lion Cub (MFR), Candicorn (MFR), Nessie (MFR), Turtle (MFR) |
-| 21:15 | **fatzhiiiiii**: Turtle (NFR) | **dwstartertomainchal**: Mini Pig, Ride-A-Pet Potion |
-| 21:15 | **CatalinaApple2**: Owl (FR), Fairy Bat Dragon (NFR), Ballet Swan, Pet Handler Pro Certificate, Fly-A-Pet Potion, Ezo Flying Squirrel (M), Yeti, Flying Fairy, Soulfire Animated Sticker | **Diec19Nuevec**: Frost Dragon (FR) |
-| 21:15 | **JasperCJ161**: 2022 Birthday Party Hat | **teddycutie7**: Tilcayo, Fly-A-Pet Potion, Ride-A-Pet Potion ×7, Chihuahua (MR) |
-| 21:15 | **TOMFORDcouture**: Purrowl (MFR), Ride-A-Pet Potion | **Katalea201333**: Unicorn (NFR) |
-| 21:15 | **Backfr0mth3dead**: Shetland Pony Dark Brown (N), Bakeneko (N), Mistletroll (N) | **TenchiKriss**: Ride-A-Pet Potion |
-| 21:15 | **9vvdx**: Moose Calf | **beluga123_Y**: Spring Bunny Nose |
-| 21:15 | **Tino_g0mez**: Mini Pig (FR) ×2, Hot Doggo (FR) | **6ldmoney**: Shark Puppy (MFR) |
-| 21:15 | **Xxsunflower_watherxX**: Granny Wolf (M), Princess Mare (M) | **Veylielle**: Ride-A-Pet Potion |
-| 21:15 | **iuliandia**: Ride-A-Pet Potion, Snowshoe Hare (N) ×2 | **LagnerVove**: Hooray Pink Mega Neon Paint, Frosty Glow Mega Neon Paint |
-| 21:15 | **Str3amN0va2024**: Turtle (FR) ×2, Lynx (MFR), Arctic Fox, Fly-A-Pet Potion, Reindeer Dragon ×3 | **youchi_nagi**: Rainbow Maker |
-| 21:15 | **24K_SadVibesTwT**: Halloween Slime Mega Neon Paint | **Pirou_Kk**: Candy Cane Mega Neon Paint |
-| 21:15 | **Kssu_ya13**: Cow (R), Shark Puppy, Pig (R), Tanuki (MFR), Copycat (R), Black Panther (NR), Fly-A-Pet Potion | **Dominat0r_Sha**: Hedgehog (FR) |
+| 21:26 | **hugsformy_sisfinjaa**: Dragonfruit Fox, Dango Penguins (R) | **vinorond**: Reindeer Dragon (M) |
+| 21:26 | **FLUFFFY_MCPE**: Dragon (NFR) | **pro_girl242424**: Ride-A-Pet Potion |
+| 21:26 | **CoolSomeboy38**: Reindeer Dragon ×18 | **notcaiti**: Fly-A-Pet Potion |
+| 21:26 | **FLUFFFY_MCPE**: Golden Albatross (FR) | **Tree092109**: Ride-A-Pet Potion |
+| 21:26 | **Cosmo_syx**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion, Chocolate Dutch Guinea Pig | **karakyla20**: Rain Cloud Hat |
+| 21:26 | **FLUFFFY_MCPE**: Winged Horse (FR) | **Tree092109**: Ride-A-Pet Potion |
+| 21:26 | **Hero_Mystic850**: Strawberry Hatchlings (NR) | **Siren_AriaBlaze**: Turtle (FR), General Sheepdog (MFR) |
+| 21:26 | **ashleyzxx6**: Sakura Spirit (R), Ram (N) | **Ab0rx**: Arctic Fox (FR) |
+| 21:26 | **Lenny_Isales777**: Turtle (MFR), Cow (NFR), Turtle, Ride-A-Pet Potion ×2 | **Diec19Nuevec**: Owl (FR) |
+| 21:26 | **Angel_cute1339**: White Chef Hat, Glamicorn Purse Pet, Gold Circle Glasses | **pporcelainangel**: Ride-A-Pet Potion |
+| 21:26 | **aurafarmer676742**: Dalmatian (FR), Ride-A-Pet Potion | **marq6x**: Goose (FR), Border Collie (R) |
+| 21:26 | **JasperCJ161**: Cabbit (FR), Fly-A-Pet Potion | **fireworkspi**: Tilcayo (N) |
+| 21:26 | **iiiPinkyBlossomx**: Crystal Egg ×18 | **CandyBear373**: Ride-A-Pet Potion |
+| 21:26 | **KebabchikNoRu**: Baby Basket Stroller, Reindeer Stroller | **pporcelainangel**: Fly-A-Pet Potion |
+| 21:26 | **LaraIphone16e**: Feesh | **KOTbl_BOuTEL1**: Arctic Hare, Black-Footed Ferret (N) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
