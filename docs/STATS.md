@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 15:11 UTC by the scrape workflow._
+_Updated 2026-12-23 15:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 15:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 79,859 | 2026-12-23T15:11 |
-| elve | 43 | 89,697 | 2026-12-23T15:10 |
+| amvgg | 43 | 80,036 | 2026-12-23T15:15 |
+| elve | 43 | 89,735 | 2026-12-23T15:16 |
 
-## AMVGG completed trades: 210,866 total
+## AMVGG completed trades: 210,870 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 2,705 |
+| 2026-12-23 | 2,709 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,6 +39,10 @@ _Updated 2026-12-23 15:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 15:15 | **Ethtown123**: Sugar Glider (NFR), Cow (FR) | **jypit0410j**: Irish Water Spaniel (MFR) |
+| 15:15 | **KatsuTatsuya**: Evil Unicorn (FR), Arctic Reindeer (FR), Siamese Cat (FR), Cow (FR), Crocodile (NFR), Kangaroo (FR), Chocolate Dutch Guinea Pig (NFR), Ride-A-Pet Potion | **lucaMT967**: Frost Dragon (FR) |
+| 15:15 | **Feli_152014**: Orangutan (M), Aye Aye (M) | **ewhvhiuu**: Sushi Penguin |
+| 15:15 | **Amelia_another**: Chocolate Dutch Guinea Pig (MFR), Albino Bat (MFR) | **bananage_07**: Ice Cream Hermit Crab (MFR) |
 | 15:11 | **lqvelxa**: Hedgehog (FR), Unicorn Horn, Christmas Pudding Pup (MFR), Fly-A-Pet Potion | **VavilovaEvgesha2012**: Giant Panda (FR) |
 | 15:11 | **realdevreq**: Giraffe (FR), Brown Bear (MFR), Crocodile (FR), Fly-A-Pet Potion ×3 | **Dima_98909**: Frost Dragon (NFR) |
 | 15:11 | **melinaftu**: Chihuahua (MFR), Capricorn (FR) | **Flyffycowboy**: Eggnog Dog (MFR) |
@@ -50,10 +54,6 @@ _Updated 2026-12-23 15:11 UTC by the scrape workflow._
 | 15:11 | **isle_123123**: Strawberry Hatchlings ×3, Hedgehog (FR), Owlbear (R) | **cherryyz2008**: Evil Unicorn (FR) |
 | 15:11 | **Luizxdesire**: Dalmatian (NFR) | **cuteheqrtz**: Rainbow Maker |
 | 15:11 | **krytoutwix**: Royal Egg ×4, Pet Egg ×12, Throwback Egg, Endangered Egg | **K5R9M**: Crystal Egg ×7 |
-| 15:11 | **Milassz62**: Water Rabbit, Pain au Chat, Corgi, Badger | **fitt04_08**: Ride-A-Pet Potion |
-| 15:11 | **Itz_Xxnicole715xX**: Robo Dog, Toasty Red Panda, Tanuki | **Beth_Andrea10**: Ride-A-Pet Potion |
-| 15:11 | **A_A3193**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **Pompompurin34000**: Strawberry Hatchlings |
-| 15:11 | **0Neizvestnost0**: Cow (FR), Ride-A-Pet Potion ×3, Purrowl ×2 | **cookiesenpai977727**: Cabbit (R) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
