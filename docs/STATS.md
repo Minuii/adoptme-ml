@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 19:26 UTC by the scrape workflow._
+_Updated 2026-12-23 19:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 19:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 89,153 | 2026-12-23T19:26 |
-| elve | 43 | 99,752 | 2026-12-23T19:25 |
+| amvgg | 43 | 89,332 | 2026-12-23T19:31 |
+| elve | 43 | 99,783 | 2026-12-23T19:31 |
 
-## AMVGG completed trades: 212,055 total
+## AMVGG completed trades: 212,096 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 3,894 |
+| 2026-12-23 | 3,935 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 19:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:26 | **OOzzZz33**: Ride-A-Pet Potion | **lonely_f0xx**: Pupcake ×2 |
-| 19:26 | **JasperCJ161**: Crocodile (FR) | **dloxasteq2**: Tilcayo (R), Harp Seal (N) |
-| 19:26 | **pifi6667**: Rainbow Maker, Binturong (MFR) | **ItzLanaUxU**: Sheeeeep (MFR) |
-| 19:26 | **Mahsenua**: Puptune | **depressedoll**: Clownfish |
-| 19:26 | **depressedoll**: Shadow Dragon Ducky, Count Slothula, Indian Flying Fox, Pupcicle, Toasty Red Panda, General Sheepdog, Scarlet Butterfly, Halloween White Skeleton Dog, Sprout Snail, Chihuahua ×2, Pain au Chat ×2, Clownfish, Sweetheart Rat, Peachick, Ladybug, Goldfish | **herisqoit**: Giant Anteater |
-| 19:26 | **Preppypig027**: Hyena (NR), Bush Elephant (R), Caelum Cervi (NFR), Caelum Cervi | **Dark_angeliqop**: Strawberry Tortle (NFR) |
-| 19:26 | **desirevic**: Sandwich Hat | **HEYGUYS169**: Fly-A-Pet Potion |
-| 19:26 | **gravestonependent**: African Wild Dog, 2022 Birthday Party Horn, Spring Bunny Hood | **PugpunterZev**: Giant Panda |
-| 19:26 | **Squid_GamerS11**: Bat Dragon (FR) ×2, Ride-A-Pet Potion | **comerwal**: Shadow Dragon (FR), Parrot (MFR), Strawberry Hatchlings (MFR), Cryptid, Dalmatian (FR) |
-| 19:26 | **Fromzerotohero240**: Reindeer Dragon ×18 | **LimDeade**: Fly-A-Pet Potion |
-| 19:26 | **Vyte_14**: Cow (FR), Candyfloss Chick, Crocodile (R), Munchkin Cat, Pig (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **S0M3W3IRD_K1D**: Cryptid (FR) |
-| 19:26 | **Triftxyy**: Cracked Egg ×18 | **PookieIGotBanned0**: Diamond Dragon |
-| 19:26 | **luisa19276**: Crow (FR) | **Artloverpaintlover**: Strawberry Hatchlings (MFR), Candicorn (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 19:26 | **azucar4574l**: Sloth (R) | **korneli4aa**: Catte |
-| 19:26 | **YTKA_StrayKids**: Ride-A-Pet Potion ×18 | **nekoDoraemon**: Kangaroo (FR) |
+| 19:31 | **DestroyWithLove0**: Elephant (FR), Pig (R), Fly-A-Pet Potion ×4 | **Paipapaprapaa**: Sugar Glider (R) |
+| 19:31 | **AquaSplash_0**: Blue Whale (MR) | **gettingmydps_am**: Ride-A-Pet Potion ×2 |
+| 19:31 | **kingyaya1480**: Crocodile (R) | **bestiedreampet**: Latte Kitsune (NFR), Christmas Pudding Pup (R) |
+| 19:31 | **AquaOceanGames**: Candy Corn Hat, Leaf Hat, Buttoned Ushanka | **pjpjash**: Retired Egg ×18 |
+| 19:31 | **youchi_nagi**: Flamingo (R) | **adoptmeamvgg2**: Unicorn Horn |
+| 19:31 | **Bunviipaws**: Purrowl (FR) | **LagnerVove**: Amethyst Skies Mega Neon Paint |
+| 19:31 | **uwvyuu**: Cryptid (FR), Turtle (FR), Ice Cream Cone Hat | **whimsyyblues**: African Wild Dog (FR) |
+| 19:31 | **Deinabiluana**: Unicorn Horn | **ARLEKIN4Ok1**: Flamingo (FR) |
+| 19:31 | **spiderman_12x3**: Jellyfish (MFR) | **iixfxdinq_rxses**: Honey Badger (MFR), Gaelic Fae (MFR) |
+| 19:31 | **alvaro240500**: Ride-A-Pet Potion ×4, Purple Heart Glasses | **GabbrietteBechteI**: Spring Bunny Hood |
+| 19:31 | **Thunderdaze30**: Crocodile (FR) | **gag_gaag**: Ketchup and Mustard Jetpack, Admin Vision Cap ×2, Admin Vision Wings, Mighty Haetyphoon Animated Sticker, Frostbite Bear and Cub Animated Sticker, Strawberry Hatchlings (R) |
+| 19:31 | **Djdjyehsk**: Winter Deer Family Sticker | **elifanaekinci**: Crystal Egg ×7 |
+| 19:31 | **kittyxtedd**: Dango Penguins (N), Glormy Hound (R), Elf Hat | **Prttynbows**: Strawberry Hatchlings |
+| 19:31 | **Andreea_123324**: Moose Calf (MFR), Pig (NFR), Great Pyrenees (N) | **craving_pho**: Rainbow Maker |
+| 19:31 | **im_a1star4**: Parrot (FR), Crocodile (FR), Kangaroo (FR), Spring Bunny Nose, Golden Lettuce | **Vitek_228666**: Owl (FR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
