@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 09:41 UTC by the scrape workflow._
+_Updated 2026-12-23 09:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 09:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 69,074 | 2026-12-23T09:41 |
-| elve | 43 | 77,438 | 2026-12-23T09:40 |
+| amvgg | 43 | 69,224 | 2026-12-23T09:45 |
+| elve | 43 | 77,445 | 2026-12-23T09:45 |
 
-## AMVGG completed trades: 209,748 total
+## AMVGG completed trades: 209,759 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 1,587 |
+| 2026-12-23 | 1,598 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 09:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:45 | **mayk3lL0**: Copycat | **Maulida1325**: Owlbear (FR) |
+| 09:45 | **ivrquiz**: Peach Owl | **little_bun14**: Fishbone Badge, Unfortunate Eyelashes |
+| 09:45 | **crewithing**: Mushroom Friend (MR), Halloween White Skeleton Dog (MFR), Christmas Spirit (MFR), Ride-A-Pet Potion, Fly-A-Pet Potion | **Alex949472**: Turtle (FR) |
+| 09:45 | **ru_theresa**: Copycat | **Thomatheus12**: Spring Bunny Hood |
+| 09:45 | **imcool123pro**: Crow (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2, Lebkuchilla (N) | **S3raph0n**: Owlbear (MFR), Flaming Fox (MFR), Siamese Cat, Undead Jousting Horse (FR) |
+| 09:45 | **BlockGiga305**: Puffin ×3, Fly-A-Pet Potion, Ride-A-Pet Potion, Caelum Cervi (R) | **Milechka_Pilmeshka**: Candicorn (R) |
+| 09:45 | **Itsmeforverandever**: Christmas Pudding Pup (MFR), Fly-A-Pet Potion, Dragonfruit Fox ×2, Sushi Penguin | **CloakClover8169**: Siamese Cat (NFR) |
+| 09:45 | **ysaazik_0**: Goat (MFR), Tortuga de la Isla (MFR), Kangaroo, Fly-A-Pet Potion | **FlamingoJunior4594**: Strawberry Tortle (MFR) |
+| 09:45 | **AwitaDeLimonn110**: Admin Vision Cap | **Nxthxnvlone**: Ride-A-Pet Potion |
+| 09:45 | **AnxhelaHoxha1**: Arctic Reindeer (FR), Little Lamb (M) | **lockefoo**: Mini Pig (FR) |
+| 09:45 | **Zilxnt_Xniqhtz**: Arctic Fox (R), Irish Water Spaniel (R), Elephant (FR), Irish Water Spaniel | **Lyscras**: Cabbit (FR) |
 | 09:41 | **battyxz1**: Magic House Door, Orbweaver Glider, Halloween Slime Mega Neon Paint | **Hyusosite_skamerruye**: Pet Handler Pro Certificate |
 | 09:41 | **Thomatheus12**: Black Springer Spaniel (N) | **catgirlhaha19**: Fly-A-Pet Potion ×2 |
 | 09:41 | **Nathaliexzxd800**: Fly-A-Pet Potion | **supersuslik0408**: Pet Handler Pro Certificate |
 | 09:41 | **lavenexx_xx**: Bubblegeist, Three Blind Mice, Ancient Dragon, Purrowl ×4, Dragonfly, Alicorn, Golden Dragon, Lunar Ox ×7, Aztec Egg | **user444sh**: Ride-A-Pet Potion |
-| 09:41 | **RohanXianCreates_YT**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **8enjineji**: Tio De Nadal (FR) |
-| 09:41 | **LorettaOpal55**: Munchkin Cat | **l3na_0xz10**: Strawberry Hatchlings |
-| 09:41 | **hania70707**: Snowshoe Hare ×16 | **LorettaOpal55**: Ride-A-Pet Potion |
-| 09:41 | **adriel_24k**: Pro Ghost Blaster ×2, Heart Lock Necklace | **Alisiaganiho**: Ride-A-Pet Potion |
-| 09:41 | **frostdragon_furyfree**: Persian Cat (MFR), Baku (NR), Ghost Wolf (N), Caramelgeist (NF), Lunar Moon Bear (R), Shetland Pony White (N), Skelicorn (N) ×4, Wolf (N), Monkey (NR), Halloween White Mummy Cat (N) | **kingyaya1480**: Blue Ringed Octopus (MFR) |
-| 09:36 | **dtOvsq**: Ice Cube (M), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×7 | **o_nwn3**: Shark Puppy (FR) |
-| 09:36 | **carlifer2910**: Ballet Swan (MFR), Tortuga de la Isla (NFR), Tasmanian Devil (MR), Strawberry Hatchlings, Chef Hat, Mistletroll (MR) | **KARXMMHERE**: Copycat (M) |
-| 09:36 | **TMDung20**: Ride-A-Pet Potion ×2 | **cutekitty2409**: Hare |
-| 09:36 | **itscatnoirpeople**: Unicorn (MFR), Gingerbread Friend (MFR), Ride-A-Pet Potion | **Doshi_Wtapkax**: Candicorn (R) |
-| 09:36 | **Alewolfie15**: Strawberry Shortcake Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (R), Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion | **playsfh2**: Parrot (FR), Goat |
-| 09:36 | **LorettaOpal55**: Ride-A-Pet Potion | **cutekitty2409**: Snowy Cookie ×4 |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
