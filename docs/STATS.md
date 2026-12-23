@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 12:31 UTC by the scrape workflow._
+_Updated 2026-12-23 12:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 12:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 74,391 | 2026-12-23T12:31 |
-| elve | 43 | 83,499 | 2026-12-23T12:31 |
+| amvgg | 43 | 74,727 | 2026-12-23T12:41 |
+| elve | 43 | 84,035 | 2026-12-23T12:40 |
 
-## AMVGG completed trades: 210,229 total
+## AMVGG completed trades: 210,282 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 2,068 |
+| 2026-12-23 | 2,121 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 12:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:31 | **F_rankiess**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion, Pet Handler Pro Certificate | **Haha123O_O2**: Strawberry Hatchlings |
-| 12:31 | **rasediva**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **uandmeforever8**: Arctic Dusk Dragon (FR) |
-| 12:31 | **settlingpetals**: Amami Rabbit, Tutu | **cutekitty2409**: Ride-A-Pet Potion |
-| 12:31 | **tokki0000**: English Sheepdog ×3 | **MapleLull**: Fly-A-Pet Potion |
-| 12:31 | **gimanhii**: Sugar Glider, Fly-A-Pet Potion, Ride-A-Pet Potion | **B3_rryx**: Cow (FR) |
-| 12:31 | **itz_variksa**: Peppermint Penguin (R) | **ariadna067S**: Arctic Fox (NR), Shark Puppy (R), Ride-A-Pet Potion |
-| 12:31 | **Zaicastor**: Arctic Fox (NR), Caterpillar (R), Purple Heart Glasses, Red & Yellow Beads | **mom_Sasha1220**: Irish Water Spaniel (NFR) |
-| 12:31 | **avasummerXt**: Fly-A-Pet Potion, Black Macaque (MR) | **mom_Sasha1220**: Goat (R), Lion Cub (R) |
-| 12:31 | **vincecarlthe1**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Pimbo_Peep2011**: Aussie Egg |
-| 12:31 | **henrissy0**: Gingerbread Friend ×18 | **mira112709**: Ride-A-Pet Potion |
-| 12:31 | **kiiko_you**: Dango Penguins | **XxM15_xX**: Fly-A-Pet Potion |
-| 12:31 | **yhg7gt779t**: Chocolate Chip Bat Dragon (NFR), Chocolate Chip Bat Dragon (FR) | **kulveqq**: Turtle (NFR), Goose (FR), Goose (R) |
-| 12:31 | **itsGabriel_lucky682**: Reindeer Dragon ×14 | **ru37due**: Ride-A-Pet Potion |
-| 12:31 | **firstdayxs**: Alpaca, 2022 Birthday Party Hat, Spring Bunny Hood, Spring Bunny Nose, Moose Calf, Jeff's Nametag, Bready Necklace, Burger Boots, Corgi, Ms. Muffet | **pesnyaups9**: Rainbow Maker |
-| 12:31 | **blckswqnn**: Dragonfruit Fox | **unicorn708968**: Ezo Flying Squirrel (M) |
+| 12:41 | **Crazez5**: Dragonfruit Fox ×8 | **Bell_09199**: Fly-A-Pet Potion ×5 |
+| 12:41 | **TwiXq0**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×9, Pet Handler Pro Certificate | **ariitzuu**: Kangaroo (R) |
+| 12:41 | **FACTYOU_55**: Pet Handler Pro Certificate | **cherriebunniex**: Fly-A-Pet Potion |
+| 12:41 | **pink_milk216**: Harp Seal, Sabertooth, Puppeteer Hand | **amirullah324**: Harp Seal (R) |
+| 12:41 | **YourBoySpekles**: Cryptid (FR), Frostbite Cub (MFR) | **its_ShielaOmgCoOL**: Monkey King (NFR) |
+| 12:41 | **likecutie23**: Dango Penguins (N), S'mores Raccoon (N), Classic Trade Stand, Heart Hoverboard | **fauzan_doll**: Arctic Fox |
+| 12:41 | **scaras_wifee**: Haetyphoon (NR) | **masa_loks891**: Frostbite Bear |
+| 12:41 | **nami7870**: Fly-A-Pet Potion ×5 | **0Neizvestnost0**: Strawberry Hatchlings (FR) |
+| 12:41 | **Triftxyy**: Cracked Egg ×18 | **5ii5tthnrhhn**: Purrowl |
+| 12:41 | **mizixzy**: Sloth (R), Ginger Cat (N), Gemstone Egg | **cutekitty2409**: Ride-A-Pet Potion |
+| 12:41 | **CTALUHHH**: Gemstone Egg | **5ii5tthnrhhn**: Snowy Fox |
+| 12:41 | **Cat503180**: Frost Dragon (FR) | **dian_diW**: Owl (FR), Cow (FR), Pig (FR), Fly-A-Pet Potion ×6, Pet Handler Pro Certificate ×7, Ride-A-Pet Potion |
+| 12:41 | **Limwning**: Fairy Bat Dragon (NFR) | **JO4K3Yx**: Strawberry Hatchlings ×8 |
+| 12:41 | **Unkn0wn_R3y**: Cupid Dragon (MFR), Frost Phoenix (N) | **aitana_aiii**: Peppermint Penguin (FR), Siamese Cat (FR), Chocolate Dutch Guinea Pig (MFR), Harp Seal (MFR), Matcha Cat (FR) |
+| 12:41 | **robloxminecraft2552**: Cattuccino (M) | **manuaxolotyorignl**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
