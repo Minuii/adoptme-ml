@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 04:46 UTC by the scrape workflow._
+_Updated 2026-12-23 04:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 04:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 59,365 | 2026-12-23T04:45 |
-| elve | 43 | 66,430 | 2026-12-23T04:45 |
+| amvgg | 43 | 59,710 | 2026-12-23T04:55 |
+| elve | 43 | 67,020 | 2026-12-23T04:55 |
 
-## AMVGG completed trades: 208,974 total
+## AMVGG completed trades: 208,994 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 813 |
+| 2026-12-23 | 833 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 04:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:45 | **cazzy123abc**: Alpaca, Cabbit (R) ×2, Goose ×2, Propeller Hat, Chocolate Chip Bat Dragon (FR) | **Traderie_Acc200**: Orchid Butterfly (NFR) |
-| 04:45 | **KinaToons**: Candicorn (R) | **2facedIove**: Black Springer Spaniel (MFR) |
-| 04:45 | **guiltykarryn**: Frost Fury (R), Strawberry Penguin (FR), Unicorn (NFR), Fly-A-Pet Potion ×2, Kangaroo (FR) | **shamiilovekyle**: Strawberry Shortcake Bat Dragon (FR) |
-| 04:45 | **tjandhannah34**: Rainbow Maker, Gold Crown | **Jadameigo**: Strawberry Shortcake Bat Dragon (FR), Frost Unicorn (R), Toaster Hat ×2, Field Mouse (R) |
-| 04:45 | **vmprsi**: Gold Circle Glasses | **Leo482xxx**: Paint Sealer |
-| 04:45 | **kdkejwjsjd**: Rainbow Maker, Goth Shoes, Sailor Cap | **Nothingtoangoose**: Queen Bee Slippers |
-| 04:45 | **SkyeFok_smart**: Albino Monkey (NFR), Strawberry Hatchlings, Unicorn | **ElMominos**: Arctic Reindeer (FR) |
-| 04:45 | **hhhauntedddd**: Purrowl (N), Ghost (N), Scarecrow (N) | **kokako113377**: Ride-A-Pet Potion |
-| 04:45 | **avtarwater**: Strawberry Hatchlings (NFR), Rain Cloud Hat | **Livxhze**: Mini Pig (FR) |
-| 04:45 | **naninaaa000**: Goose, Unicorn Horn, Tiny Wings, Fly-A-Pet Potion | **ItsMeClarissaWijaya**: Rainbow Maker |
-| 04:45 | **ImInKissland**: Ride-A-Pet Potion ×7 | **Myobap**: Many Mackerel (FR) |
-| 04:45 | **donnotinteract**: Hot Doggo (R), Fly-A-Pet Potion | **Rproroblo2012x**: Crocodile (FR), Turtle (FR) |
-| 04:45 | **zncxxq**: Seabed Creeper (M) | **Feni_doberkon**: Toaster Hat |
-| 04:45 | **K1ttyrenacuaja**: Chocolate Dutch Guinea Pig (N), Longhorn Cow (MR), Hippo (MR), Gecko (M), Dragonfruit Fox, Kiwi Kiwi, Nautilus, Flower Power Duckling, Amami Rabbit | **Sxull_Breakerz**: Chocolate Dutch Guinea Pig (MFR) |
-| 04:45 | **Itsmechair2**: Mini Pig (FR), Goose (FR), Ice Cream Cone Hat | **shina_china15**: Cryptid (FR) |
+| 04:55 | **Bacontop1of100**: Rainbow Maker | **trythisrye8**: Mini Pig (FR), Turtle (FR) |
+| 04:55 | **FleurRolnd**: Fly-A-Pet Potion, Albino Bat ×2 | **xSaD_Zzx**: Cattuccino (M) |
+| 04:55 | **Iwilljusttradeyou2**: Chocolate Dutch Guinea Pig (N) | **dave_roblox011**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion |
+| 04:55 | **yusokini25**: Cow (FR) | **cherryyz2008**: Jellyfish (NFR) |
+| 04:55 | **GabrielHeYuxuan769**: Reindeer Dragon ×14 | **volt_chib1**: Ride-A-Pet Potion |
+| 04:55 | **Vipeezzfr**: Parrot (FR), Ride-A-Pet Potion, Fly-A-Pet Potion | **Fracti0us**: Strawberry Shortcake Bat Dragon (FR) ×4 |
+| 04:55 | **dinerocrackpro**: Goose (FR), Goose, Matcha Cat (NFR), Kangaroo (FR), Frost Phoenix (MFR), Nessie (FR), Cerberus (FR) | **manon_meretreal**: Parrot (FR) |
+| 04:55 | **NOBIIIEEE11**: Mermicorn (R) | **JAYKEYUU**: Dragonfruit Fox (MFR) |
+| 04:55 | **iluvkai55**: Strawberry Shortcake Ducky (N) | **Windylovest**: Pain au Chat (N) |
+| 04:55 | **martha_almeyda**: St Bernard (NR) | **LagnerVove**: Candyfloss Mega Neon Paint |
+| 04:55 | **Mochi_Bunno**: Candyfloss Mega Neon Paint, Tanuki | **L0v3iixoxo**: Blue Boohoo Mega Neon Paint, Bunny Swirl |
+| 04:55 | **deadlylifty**: Pet Handler Pro Certificate | **papita_cocida123XD**: Lebkuchilla ×2 |
+| 04:55 | **Deamh_1**: Harp Seal (MR), Spring Bunny Hood, Spring Bunny Nose | **meldoann**: Unicorn Horn, Munchkin Cat |
+| 04:55 | **valentinaajuwu**: Snow Monkey (MFR), Space Whale (MFR) | **cutesyiza**: Ballet Swan (MFR) |
+| 04:55 | **mochiloV7**: Matcha Cat, Retired Egg ×10 | **puguh_15**: Copycat |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
