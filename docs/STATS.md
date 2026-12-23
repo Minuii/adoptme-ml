@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 04:26 UTC by the scrape workflow._
+_Updated 2026-12-23 04:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 04:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 58,679 | 2026-12-23T04:26 |
-| elve | 43 | 65,857 | 2026-12-23T04:25 |
+| amvgg | 43 | 58,847 | 2026-12-23T04:30 |
+| elve | 43 | 65,893 | 2026-12-23T04:31 |
 
-## AMVGG completed trades: 208,901 total
+## AMVGG completed trades: 208,934 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 740 |
+| 2026-12-23 | 773 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 04:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:26 | **gvoulsx2**: Fallow Deer (NFR) | **obv1camyy**: S'mores Raccoon (M) |
-| 04:26 | **HahaTigrica**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×3 | **d4rlingjazzy**: Candyfloss Chick (FR) |
-| 04:26 | **shadow_grey1234**: Diamond Amazon (NFR), Red Dutch Guinea Pig (NR), Tortoiseshell Guinea Pig (R), Kitsune (MFR), Ride-A-Pet Potion | **Rarajajarara**: Glacier Kitsune (MFR) |
-| 04:21 | **you_jijijr**: Golden Lettuce | **sjskbdbsnsks**: Reindeer Dragon ×18 |
-| 04:21 | **sjskbdbsnsks**: Pink Heart Glasses, Ice Cream Cone Hat, Snowshoe Hare ×9 | **KittyRay1234**: Tiny Wings |
-| 04:21 | **cazador_deitems8**: Meerkat (MFR), Elephant (FR) | **YesidT_T**: Sheeeeep (MFR) |
-| 04:21 | **emily_lup36**: Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate ×2 | **laurent289**: Choco Penguin (M), Maine Coon (M) |
-| 04:21 | **PLSGOOBERBAG**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **Toad_jadon**: 2D Kitty, Red Panda (MR), Show Pony (M), Ice Cream Heels |
-| 04:21 | **MEMEelgatito**: Dalmatian, Candicorn, Owlbear | **GALAXYTRISHKA27**: Owlbear (MFR), Spring Bunny Hood |
-| 04:21 | **piripitiflautica2309**: Fly-A-Pet Potion ×6 | **Maryy20563**: Ride-A-Pet Potion ×11 |
-| 04:21 | **Xxdiamondsea**: Snowy Cookie ×2, Snow Globe Box ×16 | **lyly20YT**: Ride-A-Pet Potion |
-| 04:21 | **bloodwolfcub**: Ketchup and Mustard Jetpack | **Thunderdaze30**: Hot Cocoa Stand |
-| 04:21 | **Aisyzxu**: Copycat, Arctic Fox (FR) | **ItsmesMari**: Candicorn |
-| 04:21 | **xDxvil777**: Alpaca (R), Ride-A-Pet Potion | **Containeringranch**: Cow (FR), Frost Fury (R) |
-| 04:21 | **mmmxo92**: Frost Dragon Backpack, 2022 Birthday Party Hat | **fIuorines**: Rainbow Maker |
+| 04:31 | **smartes1230**: Sea Slug (MFR), Cherry-On-Top | **the_gido9fan2**: Albino Monkey (MFR), Goose |
+| 04:31 | **isabff_yt**: Goldhorn, Mystic Wing Crown | **realmp10007**: Ride-A-Pet Potion |
+| 04:31 | **swettcutecupcake**: Chihuahua | **Star_accdeleted3**: Rice Cake Rabbit |
+| 04:31 | **Lookatmeange1**: Winged Tiger (NFR), Elephant (R), Hare (NFR) | **gracesbiggestttffan**: Candyfloss Chick (NFR) |
+| 04:31 | **ellah_foxy**: Chocolate Chow-Chow (R) | **anayrp**: Ride-A-Pet Potion |
+| 04:31 | **guadi_torta**: Dango Penguins, Sushi Penguin (R) | **dian_diW**: Ride-A-Pet Potion ×2, Crystal Egg, Reindeer Dragon |
+| 04:31 | **akari_bayag**: Frost Dragon (FR) | **Oop_oh435**:  |
+| 04:31 | **ivrquiz**: Rainbow Maker | **kacang0106**: Cow (FR) ×2 |
+| 04:31 | **d4rlingjazzy**: Oakee Knight (N) | **ftrinow**: River Otter ×2 |
+| 04:31 | **300746anx**: Stray Cat Dragon ×18 | **HALLO14527**: Reindeer Dragon ×18 |
+| 04:31 | **Gluminnn**: Ride-A-Pet Potion | **HALLO14527**: Reindeer Dragon ×10 |
+| 04:31 | **chickchickboom101**: Spring Bunny Hood | **iaMatthieu1**: Ring-Tailed Lemur (R) |
+| 04:31 | **Naimaida**: Unicorn Horn, Strawberry Shortcake Bat Dragon Backpack | **miffy444444**: Siamese Cat (FR) |
+| 04:31 | **Harleyy12346**: Unicorn Backpack, Monkey (MFR), River Otter (M), Ride-A-Pet Potion | **antonioslabubu**: Ice Cream Cone Hat |
+| 04:31 | **avervuu**: Candicorn | **j2v73r**: Rain Cloud Hat |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
