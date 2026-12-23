@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 12:16 UTC by the scrape workflow._
+_Updated 2026-12-23 12:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 12:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 73,878 | 2026-12-23T12:15 |
-| elve | 43 | 82,898 | 2026-12-23T12:16 |
+| amvgg | 43 | 74,222 | 2026-12-23T12:26 |
+| elve | 43 | 83,450 | 2026-12-23T12:25 |
 
-## AMVGG completed trades: 210,173 total
+## AMVGG completed trades: 210,211 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 2,012 |
+| 2026-12-23 | 2,050 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 12:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:11 | **marcelaxvxd**: Clover Cow (NR), Starfish (N), Snowy Mammoth, Retired Egg ×4 | **Youknowme_ki**: Pupcake (N) |
-| 12:11 | **TTZombeymaudado**: Fairy Bat Dragon (FR) | **itzz_Keys**: Fairy Bat Dragon, Crystal Egg ×17 |
-| 12:11 | **lybanych**: Ride-A-Pet Potion, Purrowl | **TaaseenLiton**: Dog (MFR) |
-| 12:11 | **Naja_0055**: Jellyfish, Arctic Fox, Ride-A-Pet Potion ×2 | **OkolA30**: Candyfloss Chick (FR) |
-| 12:11 | **komblebs**: Moonbeam Peacock (MFR), Candicorn (MFR), Black Panther (MFR), Scarebear (MFR) | **12kyanni12k**: Parrot (FR) ×2 |
-| 12:11 | **berrys_kittys**: Fly-A-Pet Potion ×5 | **fox_100l**: Toaster Hat |
-| 12:11 | **DioBrando_pidr**: Cake Friend (N), Dragonfruit Fox, Kitty Biscuit | **Yupiterd**: Ride-A-Pet Potion ×4 |
-| 12:11 | **Lerkooo_111**: Goat (FR), Pink Heart Glasses | **robloxer_3614**: Nessie (FR), Hare |
-| 12:11 | **jestembob6**: Samoyed (N), Mrs. Whiskerpips ×3, Corgi ×2, Emu ×2, Zebra ×2, Chanekeh ×3, Lunar Ox, Toucan, Starfish | **MapleLull**: Ride-A-Pet Potion |
-| 12:11 | **asteryynn**: Cow (FR) | **12Ketti**: Turtle (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3, Pupcake |
-| 12:11 | **qaptivated**: Drake, Golden Hummingbird, Cow Calf, Cattuccino | **rasediva**: Pet Handler Pro Certificate |
-| 12:06 | **muniradypa**: Zombie Chick (N) ×4 | **zliweilil**: Fly-A-Pet Potion |
-| 12:06 | **Cupidschokehold5**: Shark Puppy (NFR), Spring Bunny Hood, Cupid Dragon (FR), Fly-A-Pet Potion | **Woolshula_TOP**: Turtle (NFR) |
-| 12:06 | **qwarzss**: Panda (NFR) | **Dolliexmwahh**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
-| 12:06 | **9zllmm**: Pancake Stack | **hi8186571**: Ride-A-Pet Potion ×2, Paint Sealer ×2 |
+| 12:26 | **Zolombo7**: Shadow Dragon (FR) | **Miusa64**: Frost Dragon (FR) ×2 |
+| 12:26 | **tbx_scarlet**: Little Lamb (M) | **rnishse**: Panda |
+| 12:26 | **itsGabriel_lucky682**: Reindeer Dragon ×14 | **snehathebest22**: Ride-A-Pet Potion |
+| 12:26 | **Labubule4**: Blazing Lion (FR) | **nana_angel145**: Hedgehog (FR), Arctic Fox (R), Arctic Fox ×2 |
+| 12:26 | **kylebarcebas1**: Halloween Black Axe Guitar Accessory, Halloween White Skull Hat | **awwaay1**: Ride-A-Pet Potion ×2 |
+| 12:26 | **bwunnifection**: Fly-A-Pet Potion | **Snowcattttt**: Ride-A-Pet Potion ×2 |
+| 12:26 | **soodososnhgf**: Strawberry Hatchlings (FR), Arctic Fox (R), Lebkuchilla | **kracnaia1**: Kangaroo (FR) |
+| 12:26 | **lone_cookie**: Fly-A-Pet Potion | **Snowcattttt**: Ride-A-Pet Potion ×2 |
+| 12:26 | **Diiboxu**: Lebkuchilla (MFR), Ride-A-Pet Potion | **kracnaia1**: Turtle (FR) |
+| 12:26 | **vika777120**: Fly-A-Pet Potion ×6 | **0Neizvestnost0**: Alley Cat (N) |
+| 12:26 | **lilliesautumn**: Jellyfish (NR) | **wispuvrr**: Harp Seal (MR), Chihuahua (M), Spring Bunny Hood |
+| 12:26 | **Sharkpuppytofrost**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion | **fireworkspi**: Frost Dragon Headband |
+| 12:26 | **avokado_xer**: Skelicorn (MFR), Bubblegeist (M), Golden Albatross | **katya_dura781**: Ice Wolf (NFR) |
+| 12:26 | **itsGabriel_lucky682**: Reindeer Dragon ×18 | **WEKOLAD146**: Fly-A-Pet Potion |
+| 12:26 | **kil_22gg**: Frost Dragon (FR), Cryptid (FR), Dalmatian (FR), Arctic Reindeer (FR), Cow, Peppermint Penguin (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **Miusa64**: Shadow Dragon (FR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
