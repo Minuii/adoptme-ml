@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 04:16 UTC by the scrape workflow._
+_Updated 2026-12-23 04:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 04:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 58,325 | 2026-12-23T04:15 |
-| elve | 43 | 65,367 | 2026-12-23T04:16 |
+| amvgg | 43 | 58,679 | 2026-12-23T04:26 |
+| elve | 43 | 65,857 | 2026-12-23T04:25 |
 
-## AMVGG completed trades: 208,857 total
+## AMVGG completed trades: 208,901 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 696 |
+| 2026-12-23 | 740 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 04:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:06 | **defnotrarity**: Crow (FR) | **Iittlx**: Balloon Unicorn (FR), Ride-A-Pet Potion |
-| 04:06 | **6qzeo**: Ride-A-Pet Potion, Wood Pigeon | **HALLO14527**: Reindeer Dragon ×18 |
-| 04:06 | **knorwiq**: Ride-A-Pet Potion ×2 | **jokemareirm56**: Spring Bunny Feet |
-| 04:06 | **Megan_07071**: Chocolate Dutch Guinea Pig | **adopt_me4840**: Skelicorn (NF) |
-| 04:06 | **Hobart143**: Hedgehog (FR), Kitty Biscuit, Fly-A-Pet Potion | **music_988823**: Turtle (FR), Arctic Reindeer (FR) |
-| 04:06 | **Helen080808**: Bush Elephant (NFR), Mini Pig (NFR), Unicorn Horn | **caIImeyourangeI**: Bush Elephant (MFR) |
-| 04:06 | **yearnforme456**: Dango Penguins (MFR), Owlbear (MFR), Panda (MFR), Hippo (MR), Spring Bunny Hood ×2 | **Meown_ii**: Rainbow Maker, Unicorn Horn ×2, Rain Cloud Hat |
-| 04:06 | **chris_0z**: Undead Jousting Horse (R) | **z1_u1**: Siamese Cat (R) |
-| 04:06 | **jebiilerium**: Strawberry Hatchlings | **Nadineunicorn167**: Lebkuchilla ×8 |
-| 04:06 | **foramvggonlyy**: Yeti (MFR) | **ellamaeeangelaa**: Tuxedo Cat (MFR) |
-| 04:06 | **CatGirlRunsTheHood**: Moon Rabbit ×2 | **fries2like**: German Shepherd |
-| 04:06 | **Hobart143**: Mini Pig, Goose (FR), Cabbit (R) | **Bi0nic_guy**: Alpaca (NFR) |
-| 04:06 | **Lda280**: Hedgehog (R) | **mafiu141**: Turtle (NFR), Meerkat (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 04:06 | **Kailiiwo**: Wyvern (NFR) | **Prinssxlq**: Ride-A-Pet Potion |
-| 04:06 | **Caba7Senpai**: Elf Hat | **asanlorenzo**: Fly-A-Pet Potion |
+| 04:26 | **gvoulsx2**: Fallow Deer (NFR) | **obv1camyy**: S'mores Raccoon (M) |
+| 04:26 | **HahaTigrica**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×3 | **d4rlingjazzy**: Candyfloss Chick (FR) |
+| 04:26 | **shadow_grey1234**: Diamond Amazon (NFR), Red Dutch Guinea Pig (NR), Tortoiseshell Guinea Pig (R), Kitsune (MFR), Ride-A-Pet Potion | **Rarajajarara**: Glacier Kitsune (MFR) |
+| 04:21 | **you_jijijr**: Golden Lettuce | **sjskbdbsnsks**: Reindeer Dragon ×18 |
+| 04:21 | **sjskbdbsnsks**: Pink Heart Glasses, Ice Cream Cone Hat, Snowshoe Hare ×9 | **KittyRay1234**: Tiny Wings |
+| 04:21 | **cazador_deitems8**: Meerkat (MFR), Elephant (FR) | **YesidT_T**: Sheeeeep (MFR) |
+| 04:21 | **emily_lup36**: Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate ×2 | **laurent289**: Choco Penguin (M), Maine Coon (M) |
+| 04:21 | **PLSGOOBERBAG**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **Toad_jadon**: 2D Kitty, Red Panda (MR), Show Pony (M), Ice Cream Heels |
+| 04:21 | **MEMEelgatito**: Dalmatian, Candicorn, Owlbear | **GALAXYTRISHKA27**: Owlbear (MFR), Spring Bunny Hood |
+| 04:21 | **piripitiflautica2309**: Fly-A-Pet Potion ×6 | **Maryy20563**: Ride-A-Pet Potion ×11 |
+| 04:21 | **Xxdiamondsea**: Snowy Cookie ×2, Snow Globe Box ×16 | **lyly20YT**: Ride-A-Pet Potion |
+| 04:21 | **bloodwolfcub**: Ketchup and Mustard Jetpack | **Thunderdaze30**: Hot Cocoa Stand |
+| 04:21 | **Aisyzxu**: Copycat, Arctic Fox (FR) | **ItsmesMari**: Candicorn |
+| 04:21 | **xDxvil777**: Alpaca (R), Ride-A-Pet Potion | **Containeringranch**: Cow (FR), Frost Fury (R) |
+| 04:21 | **mmmxo92**: Frost Dragon Backpack, 2022 Birthday Party Hat | **fIuorines**: Rainbow Maker |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
