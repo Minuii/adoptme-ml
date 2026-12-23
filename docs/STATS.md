@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-22 23:56 UTC by the scrape workflow._
+_Updated 2026-12-23 00:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,13 +13,14 @@ _Updated 2026-12-22 23:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 42 | 99,255 | 2026-12-22T23:55 |
-| elve | 42 | 113,143 | 2026-12-22T23:55 |
+| amvgg | 43 | 49,310 | 2026-12-23T00:01 |
+| elve | 43 | 55,528 | 2026-12-23T00:01 |
 
-## AMVGG completed trades: 208,161 total
+## AMVGG completed trades: 208,191 total
 
 | Day (UTC) | Trades |
 |---|---|
+| 2026-12-23 | 30 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -33,27 +34,26 @@ _Updated 2026-12-22 23:56 UTC by the scrape workflow._
 | 2026-12-12 | 6,652 |
 | 2026-12-11 | 5,388 |
 | 2026-12-10 | 4,377 |
-| 2026-12-09 | 4,274 |
 
 ### Latest 15
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:56 | **BlueMoon0verBrooklyn**: Ancient Dragon (N), Dragonfly (N), Clumpty (N), Ancient Dragon | **Egart975**: Ride-A-Pet Potion |
-| 23:56 | **Annshdchh**: Albino Monkey (MFR), Ice Cream Cone Hat, Ride-A-Pet Potion ×2 | **the_gido9fan2**: Cow (FR), Peppermint Penguin (R), Leopard Shark (MFR), Flamingo (FR), Tuxedo Cat (MFR), Flaming Fox (MFR) |
-| 23:56 | **killerman_xd1**: Reindeer Dragon ×12 | **GabbrietteBechteI**: Ride-A-Pet Potion |
-| 23:56 | **YannaPetHolder**: Snowy Cookie ×10 | **Midnight_Playz7993**: Lebkuchilla |
-| 23:56 | **PrincessA1496**: Pet Handler Pro Certificate | **Kit56tyBloxFamhq16**: Spring Bunny Nose |
-| 23:56 | **caroesel**: Matcha Cat (MFR), Firefly (MFR), Ride-A-Pet Potion ×3 | **kori_sansan**: Giant Panda (FR) |
-| 23:56 | **YannaPetHolder**: Reindeer Dragon ×12 | **Midnight_Playz7993**: Lebkuchilla |
-| 23:56 | **zrxsgz**: Cow (FR) | **seongjohanJ**: Fly-A-Pet Potion ×18 |
-| 23:56 | **Marilynbrandt662**: Elephant (MFR), Tiny Wings | **cutezxnat**: Rose Dragon (MFR), Glormy Leo (MFR), Chocolate Dutch Guinea Pig (MFR) |
-| 23:56 | **milksoda_2008**: Reindeer Dragon (N) ×4 | **Twistertay**: Reindeer Dragon (R), Reindeer Dragon ×16 |
-| 23:56 | **sasha_wwg**: African Wild Dog (FR) | **M4t3527**: Goose (FR), Turtle (FR), Siamese Cat (FR) ×2, Pig (R) |
-| 23:56 | **Whitemen5323**: African Wild Dog (FR), Haetae (FR), Candicorn (R), Pig (R) | **PVIC124**: Strawberry Tortle (MFR) |
-| 23:56 | **Schizik_1059**: Ride-A-Pet Potion | **camilarivaa**: Moon Rabbit ×2 |
-| 23:56 | **lolo247243**: Chocolate Dutch Guinea Pig, Platypus | **NEFORKORYAGA**: Ride-A-Pet Potion ×4 |
-| 23:56 | **ddelicateblossom**: Choco Penguin ×4 | **Jqwuop**: Chihuahua ×4 |
+| 00:01 | **MarilynBrandt953**: Owl (FR), Cow (FR), Cow (R), Fairy Bat Dragon (NFR), Candicorn (NFR), 2022 Birthday Party Horn | **dfsfsiofjisjigjierji**: Giraffe (FR) |
+| 00:01 | **WOWTHATSOSICK2**: Parrot (MFR), Lebkuchilla (M), Fly-A-Pet Potion | **pavonaco**: Frost Dragon (FR) ×3 |
+| 00:01 | **Deryn_02**: Unicorn (MFR), Pig (R), Fly-A-Pet Potion | **josePC245**: Turtle (FR) |
+| 00:01 | **killerman_xd1**: Reindeer Dragon ×12 | **GabbrietteBechteI**: Ride-A-Pet Potion |
+| 00:01 | **Trashgum8**: Frostbite Cub (MFR) | **clxdyLana**: Burger Bear (MFR) |
+| 00:01 | **Trashgum8**: Vanilla Penguin (MFR) | **Xavit_860**: Sushi Penguin (MFR) |
+| 00:01 | **rainthatxx**: Cow, Goose | **AsianIceCold**: Cow (NFR) |
+| 00:01 | **amvgg389**: Rainbow Trout (M) ×2 | **Lameexnerdz**: Ride-A-Pet Potion ×2 |
+| 00:01 | **Trashgum8**: Sloth (NFR), Therapy Dog ×3 | **Flo_tine**: Fly-A-Pet Potion |
+| 00:01 | **annpelzer_spamzzzzzz**: Lebkuchilla ×2 | **darksouls_258**: Flash Weasel |
+| 00:01 | **BabyBacon_PoorSad**: Candicorn (MFR), Munchkin Cat (NFR) | **GlitterFartsx1**: Parrot (FR) |
+| 00:01 | **Angel816288**: Golden Hamster (MFR), Musk Ox (MR), Black Springer Spaniel (N), Ride-A-Pet Potion | **Over1_thdtopskzstan**: Turtle (FR) |
+| 00:01 | **kori_sansan**: Firefly (MFR) | **bypalmas**: Candy Cane Snail (MFR) |
+| 00:01 | **loops_456**: Peach Owl (NR) ×2, Peach Owl (N), Peach Owl ×7, Mochi Meow (NR) | **Annshdchh**: Peach Owl (MFR) |
+| 00:01 | **J4DEDUHH**: Royal Mistletroll (NR), Harp Seal (NR), Cute-A-Cabra (MR) | **NamakoX**: Strawberry Hatchlings (NR) |
 
 ## Elvebredd value changes: 66,129 since 2023-09-16
 
