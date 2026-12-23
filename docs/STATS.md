@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 22:01 UTC by the scrape workflow._
+_Updated 2026-12-23 22:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 22:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 94,624 | 2026-12-23T22:01 |
-| elve | 43 | 105,616 | 2026-12-23T22:01 |
+| amvgg | 43 | 94,932 | 2026-12-23T22:11 |
+| elve | 43 | 106,150 | 2026-12-23T22:10 |
 
-## AMVGG completed trades: 212,794 total
+## AMVGG completed trades: 212,830 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 4,633 |
+| 2026-12-23 | 4,669 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 22:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:01 | **blvvyiiskiies**: Shiba Inu (M), Ribbon Seal (M), Glyptodon Ducky (M) | **Pycckuu_Zelobek2009**: Pet Handler Pro Certificate |
-| 22:01 | **monsterfill3**: Goose (FR) | **Volk_koti**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×2 |
-| 22:01 | **L33lynnn**: Pig (FR), Arctic Fox (R) | **noruega54321**: Flamingo (FR) |
-| 22:01 | **Evantime2525**: Copycat (MFR), Nessie (MFR), Royal Corgi (MFR), Angel Wings, Spring Bunny Hood, Spring Bunny Nose | **Cynthrel**: Strawberry Tortle (MFR) |
-| 22:01 | **456mo_1009**: Reindeer Dragon ×2 | **elsa02ma**: Officer Gibbon |
-| 22:01 | **lilmlp**: Ride-A-Pet Potion ×18 | **Paipapaprapaa**: Candicorn |
-| 22:01 | **pranavsen**: Kangaroo, Pig, Strawberry Hatchlings, Pet Handler Pro Certificate | **Paipapaprapaa**: Cow (FR) |
-| 22:01 | **Jqwuop**: Moon Rabbit (N) | **purifiedblessing**: Fly-A-Pet Potion |
-| 22:01 | **Diec19Nuevec**: Turtle (MFR) | **lilia_bane**: Evil Unicorn (FR), Fly-A-Pet Potion ×2 |
-| 22:01 | **Laura_ja1230**: Samoyed (M) | **streylla**: Ride-A-Pet Potion, Reindeer Dragon ×2 |
-| 21:56 | **Fromzerotohero240**: Reindeer Dragon ×18 | **chebiakk**: Fly-A-Pet Potion |
-| 21:56 | **Glockcode17**: Turtle (MFR), Turtle (FR), Queen Bee (NFR), Unicorn (NR), Flash Weasel (FR), Chameleon (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Skelebat (M) | **kittycutecat11130**: Crow (FR) |
-| 21:56 | **Pycckuu_Zelobek2009**: Pig | **Polina1gan**: Copycat (R), Puffer Fish ×2, Harp Seal (R) |
-| 21:56 | **Zlata_031120**: Pig (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **MRX_Games007**: Crocodile (FR) |
-| 21:56 | **akdloma**: Ride-A-Pet Potion | **Makimaoff**: Crystal Egg ×18 |
+| 22:11 | **Cosmo_syx**: Crocodile (FR), Ride-A-Pet Potion | **Mariyansofi**: Fly-A-Pet Potion ×9 |
+| 22:11 | **nnoixz**: Ride-A-Pet Potion | **90dlp**: Pom Pom Lemming ×18 |
+| 22:11 | **sleepy_s0ren**: Easter 2020 Egg | **Navilolp**: Ride-A-Pet Potion |
+| 22:06 | **Cosmo_syx**: Cabbit (R) | **Clarissiehello**: Peppermint Penguin (FR), Unicorn (NFR), Ride-A-Pet Potion |
+| 22:06 | **pawnerd**: Tilcayo, GoKart, Bunny Stroller | **JasperCJ161**: Spinning Cat Animated Sticker |
+| 22:06 | **jam0khurt**: Ride-A-Pet Potion ×2, Pudding Cat | **Tizi_123Witi2**: Cheetah |
+| 22:06 | **vivvlly**: African Wild Dog (NFR), Tiny Wings, Ride-A-Pet Potion, Fly-A-Pet Potion | **hvesser11**: Pelican (MFR), Candicorn (R) ×2, Rain Cloud Hat |
+| 22:06 | **natureking1213**: Lebkuchilla ×2, Green-Chested Pheasant, Cobra (R), Golden Tortoise Beetle, Diamond Unicorn, Golden Walrus, Dire Stag (R), Maneki-Neko, Pupcicle | **adoptmejourney83**: Ride-A-Pet Potion ×7 |
+| 22:06 | **FREDEK0100**: Ghost Dog (MFR), Scarecrow Cat (MFR) | **Lola_ant34**: S'mores Raccoon (MFR) |
+| 22:06 | **evilcatsgomeow**: Reindeer Dragon ×18 | **cookie845136**: Fly-A-Pet Potion |
+| 22:06 | **seenthatangel1**: Gemstone Egg | **la1laXx24**: Mochi Meow (N) |
+| 22:06 | **Ari_Blays**: Ride-A-Pet Potion ×2, Kid Goat (M), Happy Duckling | **veiled_nightshade**: Chihuahua (N), Water Rabbit (N) |
+| 22:06 | **ssw0xxzq**: Tilcayo (R), Pig (R) | **JasperCJ161**: Kangaroo (R) |
+| 22:06 | **BRATZZZZZX**: Ride-A-Pet Potion | **sugardollzs**: Crystal Egg ×18 |
+| 22:06 | **sp4cestx**: Black Widow, Pomeranian | **streylla**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
