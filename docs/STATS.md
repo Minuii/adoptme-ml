@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 06:41 UTC by the scrape workflow._
+_Updated 2026-12-23 06:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 06:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 63,293 | 2026-12-23T06:41 |
-| elve | 43 | 70,655 | 2026-12-23T06:40 |
+| amvgg | 43 | 63,454 | 2026-12-23T06:46 |
+| elve | 43 | 70,670 | 2026-12-23T06:46 |
 
-## AMVGG completed trades: 209,268 total
+## AMVGG completed trades: 209,290 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 1,107 |
+| 2026-12-23 | 1,129 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 06:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:41 | **KZ_cula**: Pink Cat (R) | **yunaluna9**: Strawberry Hatchlings |
-| 06:41 | **Noob_saber000**: Ride-A-Pet Potion ×16 | **restfulll0ve**: Crocodile (FR) |
-| 06:41 | **Diec19Nuevec**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate ×2 | **aumanpu**: Strawberry Hatchlings |
-| 06:41 | **kakaxx20220**: Reindeer Dragon (N) | **neonuniverse101510**: Fossil Egg, Ocean Egg |
-| 06:41 | **kvasosip**: Well, Actually Walrus Sticker, Slothula Transformation Animated Sticker, Santa Pet Rock Sticker ×4, Lava Dragon Sticker, Skele-Rex Sticker ×3, Dog (N) | **kakasha_156**: Ride-A-Pet Potion |
-| 06:41 | **M4rflb**: Cryptid (NFR), Candicorn (NFR), Undead Jousting Horse (FR) | **Miusa64**: Frost Dragon (FR) |
-| 06:41 | **emanuelll1444**: Cheetah, Tree Kangaroo (R), Tree Kangaroo, Dango Penguins (R), Dango Penguins, Dragonfruit Fox | **Altapok83**: Ride-A-Pet Potion ×9 |
-| 06:41 | **itz_BATMAN0957**: Strawberry Hatchlings (R), Fly-A-Pet Potion | **Diec19Nuevec**: Pig (R) |
-| 06:41 | **Skygui777**: Sugar Glider (NFR), Unicorn (MFR) | **luvaholicc**: Goose (NFR) |
-| 06:41 | **katy_cat1590**: Cow (FR) | **Elmasinsano_392**: Fly-A-Pet Potion ×18 |
-| 06:41 | **Sofa22978**: Frost Fury (FR), Ride-A-Pet Potion | **katy_cat1590**: Cupid Dragon (R) |
-| 06:41 | **xHearts_Forevaax**: Clockwork Mouse ×3, Cracked Egg | **meldoann**: Parakeet |
-| 06:41 | **d1g1tal831**: Kangaroo (FR), Shark Puppy (R), Arctic Fox (R), Wolf (NR) | **o_nwn3**: Elephant (NFR) |
-| 06:41 | **makia34584**: Candy Hare | **Mislis_19**: Fly-A-Pet Potion |
-| 06:36 | **megaicyporcupine**: Sloth (NFR) | **tangerinezzs**: Yeti, Green Amazon (R) |
+| 06:46 | **PH_HYPER**: Strawberry Shortcake Bat Dragon (FR) ×2, Harp Seal | **Spooky_Quokka**: Goose (FR) ×2 |
+| 06:46 | **123quavk**: Badger ×3 | **x_Whispy3**: Snow Globe Box |
+| 06:46 | **PARAZITKA14888**: Ride-A-Pet Potion | **x3DTON_5**: Dango Penguins |
+| 06:46 | **makcik_sakinah30**: Ride-A-Pet Potion | **lo0vyyu**: Crystal Egg ×18 |
+| 06:46 | **xyudrocher666**: Peppermint Penguin (NFR), Fly-A-Pet Potion | **brightgreenolive**: Cow (FR), Hare (MFR), Caterpillar, Munchkin Cat |
+| 06:46 | **Traderie_Acc200**: Fly-A-Pet Potion ×16 | **lkmsdfw**: Mermicorn (FR) |
+| 06:46 | **yearnforme456**: Fly-A-Pet Potion | **Itz_CoffeeMochi**: Easter Egg Stroller |
+| 06:46 | **Itz_CoffeeMochi**: Clownfish (N) | **OBVOL1V**: Ride-A-Pet Potion |
+| 06:46 | **TERENZ_OMG**: Dalmatian (FR), Fly-A-Pet Potion ×2 | **obv1crocsinn**: Goose (R), Super Jetpack |
+| 06:46 | **pacetes41**: Christmas Pudding Pup (FR) | **not_vieza**: Fallow Deer |
+| 06:46 | **Skygui777**: Goose (NFR) | **Franciscobson**: Evil Unicorn (FR) |
+| 06:46 | **ccdbgt1**: Ride-A-Pet Potion | **Arinochka854**: Bauble Buddies |
+| 06:46 | **Doenuts000**: Cabbit (FR), Mushroom Friend (NR) | **u_rwx1**: Strawberry Shortcake Bat Dragon (FR) |
+| 06:46 | **Tuti89975**: Frost Fury (FR), Tortuga de la Isla, Lebkuchilla (N), Hyena, Unicorn (NR), Vanilla Penguin (R), Ram ×2, Dragonfruit Fox, Dango Penguins, Ride-A-Pet Potion ×6 | **shwriiimp**: Cow (R) |
+| 06:46 | **ljwempire777**: Hedgehog (MFR) | **QueenFrostChill2005**: Cabbit (MFR), Many Mackerel (MFR), Hare (MFR), Ice Cream Hermit Crab (MFR), Cow (N), Goose (R), Slime (MFR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
