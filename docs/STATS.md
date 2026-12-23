@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 09:11 UTC by the scrape workflow._
+_Updated 2026-12-23 09:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 09:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 68,085 | 2026-12-23T09:11 |
-| elve | 43 | 76,262 | 2026-12-23T09:11 |
+| amvgg | 43 | 68,241 | 2026-12-23T09:15 |
+| elve | 43 | 76,314 | 2026-12-23T09:16 |
 
-## AMVGG completed trades: 209,688 total
+## AMVGG completed trades: 209,702 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 1,527 |
+| 2026-12-23 | 1,541 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 09:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:15 | **ljwempire777**: Goose (MFR), Silly Duck (MFR) | **HazelCircuit36**: Hot Doggo (MFR) |
+| 09:15 | **Shebby7771**: Burger Bear (MR) | **Kozumory**: Candy Hare (N), Dango Penguins |
+| 09:15 | **kiraaqqw**: Peppermint Penguin (FR), Sandwich Hat, Corndog Mustache | **blu3berr1z_areBlu3**: Cow (FR) |
+| 09:15 | **Lovley_000**: Lebkuchilla (N) | **tw1nklepompom**: Lebkuchilla ×4 |
+| 09:15 | **adoptmeprogress1234**: Fly-A-Pet Potion ×4, Candicorn (R), Ride-A-Pet Potion | **Milechka_Pilmeshka**: Turtle (R) |
+| 09:15 | **Callme_Mary45**: Gingerbread Friend (M) | **Kiana_3o**: Ride-A-Pet Potion |
+| 09:15 | **lera_karamelk**: Jellyfish, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×12 | **WhiteJackk4**: Siamese Cat (FR) |
+| 09:15 | **HazeZoomGolden**: Elephant (FR), Strawberry Hatchlings (NR) | **mi5ty_y**: Mini Pig (R), Back Taco, White Chef Hat |
+| 09:15 | **robloxqueen_melina**: Bush Elephant (R), Super Saru (MR), Puffin (R), Hare | **fhtrdtcb**: Peppermint Penguin (FR) |
+| 09:15 | **Karolechek30**: Ice Cream Hermit Crab (MFR) | **HIKOMU_HEHUJNA**: Chocolate Dutch Guinea Pig (M), Royal Palace Spaniel (MFR), Fly-A-Pet Potion |
+| 09:15 | **FuntimeZampa**: Chocolate Dutch Guinea Pig, Lebkuchilla, Snowshoe Hare (M) | **ItsmesMari**: Copycat |
+| 09:15 | **FACTYOU_55**: Reindeer Dragon ×18 | **thongthong26**: Fly-A-Pet Potion |
+| 09:15 | **LorettaOpal55**: Pet Handler Pro Certificate | **cursedqxxx**: Fly-A-Pet Potion |
+| 09:15 | **Imbalacka**: Crow (FR) | **LoriDreamy123**: Strawberry Hatchlings ×18 |
 | 09:11 | **1x130O**: Cow (FR) | **misakoyr**: Llama (MFR) |
-| 09:11 | **MiaE1413**: Strawberry Shortcake Bat Dragon (FR) ×2, Lion, Ride-A-Pet Potion | **ST3LL4_II**: Cryptid (FR) |
-| 09:11 | **dezirese**: Turtle (FR), Arctic Reindeer (FR), Peppermint Penguin (R) | **lelesayuru**: Dodo (MFR), Brown Springer Spaniel (MFR), Business Monkey (MFR), Great Pyrenees (MR), Happy Duckling (MR), Flower Power Duckling (M), Cow Calf (M), Pink Betta Fish (MR), Tree Kangaroo (NFR) |
-| 09:11 | **24kk_Zayyy**: Choco Penguin ×2, Red Squirrel, Pupcicle | **vryxsian**: Ride-A-Pet Potion |
-| 09:11 | **vixyiiz**: Parrot (NFR), Cow (FR), Elephant (R), Pig (FR), Ride-A-Pet Potion ×2 | **cydo0206**: Giraffe (FR) |
-| 09:11 | **ENNARD_010203**: Pink Cat (NFR), Copycat | **Qwexx0ll**: Siamese Cat (FR), Fly-A-Pet Potion |
-| 09:11 | **Leafiieee**: Diamond Egg, Gemstone Egg | **ponchikshark9**: Ride-A-Pet Potion |
-| 09:11 | **BlueMoon0verBrooklyn**: Skelicorn (NR) | **Jkuroma**: Ride-A-Pet Potion |
-| 09:11 | **Lynx12609**: Giraffe (FR), Owl (FR), Fly-A-Pet Potion | **kxltdagoat**: Shadow Dragon (FR), Cow (FR) |
-| 09:11 | **phiilosology**: Giant Anteater (MFR), Strawberry Shortcake Bat Dragon (FR) ×2 | **anekalubitnaruto**: Cryptid (FR) ×2 |
-| 09:11 | **MACAOBRITOSCHOOL**: Cobra (FR) | **Brxtvnny**: Ride-A-Pet Potion |
-| 09:11 | **AL4YANN4A**: Fallow Deer (MFR), Cattuccino (N), Pomeranian (N), Ocelot (N), Winter Doe (N) | **Amvggtrad3r**: Sugar Glider (NFR) |
-| 09:11 | **ljwempire777**: Goose (MFR), Silly Duck (MFR) | **HazelCircuit36**: Hot Doggo (MFR) |
-| 09:06 | **killerman_xd1**: Crystal Egg ×18 | **ddggdjdjy**: Ride-A-Pet Potion |
-| 09:06 | **koko_di123**: Hedgehog (FR), Cow | **dovelith**: Evil Unicorn (FR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
