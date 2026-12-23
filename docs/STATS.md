@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 19:31 UTC by the scrape workflow._
+_Updated 2026-12-23 19:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 19:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 89,332 | 2026-12-23T19:31 |
-| elve | 43 | 99,783 | 2026-12-23T19:31 |
+| amvgg | 43 | 89,716 | 2026-12-23T19:41 |
+| elve | 43 | 100,236 | 2026-12-23T19:41 |
 
-## AMVGG completed trades: 212,096 total
+## AMVGG completed trades: 212,167 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 3,935 |
+| 2026-12-23 | 4,006 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 19:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:31 | **DestroyWithLove0**: Elephant (FR), Pig (R), Fly-A-Pet Potion ×4 | **Paipapaprapaa**: Sugar Glider (R) |
-| 19:31 | **AquaSplash_0**: Blue Whale (MR) | **gettingmydps_am**: Ride-A-Pet Potion ×2 |
-| 19:31 | **kingyaya1480**: Crocodile (R) | **bestiedreampet**: Latte Kitsune (NFR), Christmas Pudding Pup (R) |
-| 19:31 | **AquaOceanGames**: Candy Corn Hat, Leaf Hat, Buttoned Ushanka | **pjpjash**: Retired Egg ×18 |
-| 19:31 | **youchi_nagi**: Flamingo (R) | **adoptmeamvgg2**: Unicorn Horn |
-| 19:31 | **Bunviipaws**: Purrowl (FR) | **LagnerVove**: Amethyst Skies Mega Neon Paint |
-| 19:31 | **uwvyuu**: Cryptid (FR), Turtle (FR), Ice Cream Cone Hat | **whimsyyblues**: African Wild Dog (FR) |
-| 19:31 | **Deinabiluana**: Unicorn Horn | **ARLEKIN4Ok1**: Flamingo (FR) |
-| 19:31 | **spiderman_12x3**: Jellyfish (MFR) | **iixfxdinq_rxses**: Honey Badger (MFR), Gaelic Fae (MFR) |
-| 19:31 | **alvaro240500**: Ride-A-Pet Potion ×4, Purple Heart Glasses | **GabbrietteBechteI**: Spring Bunny Hood |
-| 19:31 | **Thunderdaze30**: Crocodile (FR) | **gag_gaag**: Ketchup and Mustard Jetpack, Admin Vision Cap ×2, Admin Vision Wings, Mighty Haetyphoon Animated Sticker, Frostbite Bear and Cub Animated Sticker, Strawberry Hatchlings (R) |
-| 19:31 | **Djdjyehsk**: Winter Deer Family Sticker | **elifanaekinci**: Crystal Egg ×7 |
-| 19:31 | **kittyxtedd**: Dango Penguins (N), Glormy Hound (R), Elf Hat | **Prttynbows**: Strawberry Hatchlings |
-| 19:31 | **Andreea_123324**: Moose Calf (MFR), Pig (NFR), Great Pyrenees (N) | **craving_pho**: Rainbow Maker |
-| 19:31 | **im_a1star4**: Parrot (FR), Crocodile (FR), Kangaroo (FR), Spring Bunny Nose, Golden Lettuce | **Vitek_228666**: Owl (FR) |
+| 19:41 | **RESTRlCTI0N**: Capricorn (FR) | **xxxxproxxxx5500**: Festive Beard ×3 |
+| 19:41 | **Thexsunken_soulx**: Majestic Pony (NR), Corn Doggo (NFR) | **ashleydumpVv**: Candicorn |
+| 19:41 | **sugardollzs**: Crystal Egg ×18 | **Harleyy12346**: Ride-A-Pet Potion |
+| 19:41 | **Koshka_unicore**: Harp Seal | **Harleyy12346**: Fly-A-Pet Potion |
+| 19:41 | **milka_ret345**: Arctic Fox (FR), Munchkin Cat (R), Fly-A-Pet Potion | **is_Hector**: Fairy Bat Dragon (FR) |
+| 19:41 | **is_Hector**: Propeller Hat, Flamingo (FR), Ride-A-Pet Potion | **iforgoreeeeeeeeeee**: Turtle (R) |
+| 19:41 | **Fromzerotohero240**: Reindeer Dragon ×10 | **Dinadw2**: Ride-A-Pet Potion |
+| 19:41 | **Lenny_Isales777**: Goose (NR) | **qwo0wer1**: Turtle (MFR) |
+| 19:41 | **m1lxnav**: Snowy Walrus (N) ×2, Snowy Walrus ×8, Rain Hat | **Riloo_Wins**: Fly-A-Pet Potion |
+| 19:41 | **Courtstrr**: Crystal Egg ×9, Pain au Chat | **Shailyn09**: Well, Actually Walrus Sticker |
+| 19:41 | **Amvgg_2357**: Angus Cow (M), Golden Unicorn (R), Cracked Egg ×5 | **supersuslik0408**: Sushi Penguin |
+| 19:41 | **Almaz28974**: Dango Penguins (MFR), Frost Fury (FR), Alley Cat (R) | **lauraxo_267**: Peppermint Penguin (FR), Fly-A-Pet Potion |
+| 19:41 | **kwarm_holder**: Strawberry Hatchlings, Ride-A-Pet Potion | **mitskipearl0**: Werewolf |
+| 19:41 | **Gonzpro5858**: Parrot (FR), Mini Pig (FR), Cabbit (R), Kangaroo (R), Hero Gibbon | **Dima_98909**: Frost Dragon (FR) |
+| 19:41 | **Siren_AriaBlaze**: Dragonfruit Fox (R) ×2, Chocolate Dutch Guinea Pig ×2, Kitty Bat (NFR), Rainbow Dragon (FR), Dancing Dragon (FR), Naga Dragon (R), Black Chow-Chow (FR), Capricorn (FR), Vanilla Penguin (FR), Haetyphoon (R), Cerberus (FR), Lunar Moon Bear (FR), Hamster (NFR), Toucan (NFR), Panda (R), Fleur De Ice (R) | **Lemurrie_Blaze**: Mermicorn (R) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
