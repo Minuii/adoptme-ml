@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 07:11 UTC by the scrape workflow._
+_Updated 2026-12-23 07:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 07:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 64,279 | 2026-12-23T07:11 |
-| elve | 43 | 71,845 | 2026-12-23T07:10 |
+| amvgg | 43 | 64,432 | 2026-12-23T07:16 |
+| elve | 43 | 71,889 | 2026-12-23T07:16 |
 
-## AMVGG completed trades: 209,361 total
+## AMVGG completed trades: 209,365 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 1,200 |
+| 2026-12-23 | 1,204 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,6 +39,10 @@ _Updated 2026-12-23 07:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:16 | **SavageLegendUwU**: Bat Dragon (FR) | **yawmzn**: Balloon Unicorn (NFR), Strawberry Penguin (MFR), Chocolate Dutch Guinea Pig (MFR), Brown Springer Spaniel (MFR), Rainbow Maker, Unicorn Horn, Rain Cloud Hat, Tiny Wings, Toaster Hat |
+| 07:16 | **sswadi**: Chocolate Dutch Guinea Pig (MR), Harp Seal (NR), Bunny Swirl (NR) | **Tal_Kazman**: Cow (FR) |
+| 07:16 | **flex0mp**: Panda (MFR) | **elifanaekinci**: Ride-A-Pet Potion ×16 |
+| 07:16 | **Ayla_Leonie**: Arctic Reindeer (MFR), Strawberry Hatchlings (N) | **Anelchik_i**: Strawberry Shortcake Bat Dragon (MFR) |
 | 07:11 | **XLena_HarzerX**: Turtle (NFR), Strawberry Shortcake Bat Dragon (FR), Ballet Swan (NFR), Frostbite Bear, Aussie Egg, Scarecrow Crow (NR), Chocolate Dutch Guinea Pig | **rastafarismo10**: Strawberry Shortcake Bat Dragon (NFR), Arctic Fox (FR) |
 | 07:11 | **Halo_Alt33**: Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR), Kangaroo (FR), Elephant (FR) | **renleaf090640**: Cryptid (FR) |
 | 07:11 | **katy_cat1590**: Cow (FR) | **Kids_535353**: Turtle (FR), Fly-A-Pet Potion ×5 |
@@ -50,10 +54,6 @@ _Updated 2026-12-23 07:11 UTC by the scrape workflow._
 | 07:11 | **wrreyyp**: Frostbite Bear ×4 | **XeaMocha**: Strawberry Shortcake Bat Dragon (FR) |
 | 07:11 | **BurningFlameWrath**: Frostbite Bear, Stray Cat Dragon ×4 | **wrreyyp**: Fly-A-Pet Potion ×8 |
 | 07:11 | **paradiseismillie**: Bat Dragon (FR), Arctic Dusk Dragon (MFR) | **QueenFrostChill2005**: Hedgehog (MFR), Chicken (MFR), Kelp Captain (MFR), Drake (MFR), Lamb (MFR), Pig (MFR) |
-| 07:11 | **uquiragua**: Cryptid (FR), Ride-A-Pet Potion ×2 | **Risefromdark**: Evil Unicorn (FR) |
-| 07:06 | **trade11759**: Dalmatian (FR), Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×2 | **Dogcat9_998**: Hedgehog (FR) |
-| 07:06 | **vika777120**: Strawberry Hatchlings (FR) | **Jzii_dump**: Fly-A-Pet Potion ×5 |
-| 07:06 | **RosalinaUwU200**: Parrot (FR), Peppermint Penguin, Turtle (FR), Unicorn Horn, Crocodile (R), Shark Puppy (R), Munchkin Cat ×2, Fallow Deer (R), Sakura Spirit, Fly-A-Pet Potion ×4, Pet Handler Pro Certificate ×2 | **ashlvyyi**: Strawberry Shortcake Bat Dragon (MFR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
