@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 05:16 UTC by the scrape workflow._
+_Updated 2026-12-23 05:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 05:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 60,398 | 2026-12-23T05:15 |
-| elve | 43 | 67,621 | 2026-12-23T05:16 |
+| amvgg | 43 | 60,747 | 2026-12-23T05:26 |
+| elve | 43 | 68,120 | 2026-12-23T05:25 |
 
-## AMVGG completed trades: 209,068 total
+## AMVGG completed trades: 209,098 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 907 |
+| 2026-12-23 | 937 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 05:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:15 | **KufoXD**: Shark (NFR), Cotton Candy Hat | **ItsYaGurlCRAZYY**: Arctic Dusk Dragon (FR), Fly-A-Pet Potion, Squid (R) |
-| 05:15 | **ajdij39wq8d**: Giraffe (FR) | **fsdgvffsdg**: Goose (NFR), Goose (FR) ×5, Cow (FR), Kangaroo (FR) |
-| 05:15 | **akari_bayag**: Peppermint Penguin (R), Naga Dragon (NFR) | **Annasmdi**: Cow (FR) |
-| 05:15 | **Sweetleoxs**: Field Mouse (MFR), Strawberry Hatchlings (N), Unicorn Horn, Armadillo (MR), Propeller Hat, Latte Kitsune | **smartes1230**: Frostbite Bear (MFR) |
-| 05:15 | **dababis35**: Kitty Bat (NR) | **histroniaa**: Ride-A-Pet Potion ×2 |
-| 05:15 | **Gl1ch3d_St4r**: Pudding Cat (M), Catte (M), Matcha Cat, Ride-A-Pet Potion | **TESTACC1114_0**: Headless Horse (MFR), Halloween White Skeleton Dog (M), Zombie Chick (MR), Frankenfeline (MR), Cattuccino (M) |
-| 05:15 | **sweetpinkcryptid**: Parrot (NFR), Turtle (FR), Ride-A-Pet Potion ×16 | **Noob_saber000**: Cabbit (MFR) |
-| 05:15 | **wx8zqxx**: Turtle (MFR), Chocolate Dutch Guinea Pig (MFR), Binturong (MFR), Flower Power Duckling (MFR), Rain Cloud Hat | **LilithCGEye**: Caterpillar (MFR) |
-| 05:15 | **Lerunhi**: Fly-A-Pet Potion ×9 | **SkyeFok_smart**: Albino Monkey (FR) |
-| 05:15 | **Artemis63747**: Dalmatian (FR) | **tishpretty**: Cabbit (R), Candicorn, Ride-A-Pet Potion ×2, Reindeer Dragon ×2 |
-| 05:15 | **donnotinteract**: Llama | **Huge_Soda**: Fly-A-Pet Potion |
-| 05:15 | **skio_ew6**: Snowshoe Hare (M), Retired Egg | **Diec19Nuevec**: Fly-A-Pet Potion |
-| 05:15 | **FennecTheFoxi**: Goose (FR), Fly-A-Pet Potion ×2 | **manucraftyt01tina**: Strawberry Hatchlings ×6 |
-| 05:15 | **Ajbojoapple**: Strawberry Shortcake Bat Dragon (NFR) | **Xxhund_bikjexX**: Evil Unicorn (FR) |
-| 05:15 | **unicornsparkle20097**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×9 | **piripitiflautica2309**: Turtle (FR) |
+| 05:26 | **angela_umerez4**: Strawberry Hatchlings ×3, Arctic Fox (R) | **Zolombo7**: Glormy Hound (MFR) |
+| 05:26 | **xxxMelodyxxx58**: Golden Lettuce | **MoonintheEarth_Luna**: Reindeer Dragon ×15 |
+| 05:26 | **genesisgameryt504**: Reindeer Dragon ×18 | **Orchid_sketch**: Strawberry Hatchlings |
+| 05:26 | **angeelmatt**: Cheetah (NR), Capybara (NR), Rain Hat, Boohoo (M) | **Orchid_sketch**: Binturong (MFR) |
+| 05:26 | **martins10530**: Turtle (FR) | **paradiseismillie**: Strawberry Hatchlings ×3 |
+| 05:26 | **nvissac**: Polar Bear (MFR), Praying Mantis (MFR) | **mvuneco**: Hare (MFR) |
+| 05:26 | **CupidsForgot**: Munchkin Cat (MFR) | **ADOPTME_BOT2143**: Goose (R) ×2 |
+| 05:26 | **SpaghettiBolognese_w**: Flash Weasel | **Huge_Soda**: Fly-A-Pet Potion |
+| 05:26 | **carolzinhac2009**: Snow Owl (NFR) | **nvissac**: Ride-A-Pet Potion ×4 |
+| 05:26 | **kkh21700**: Strawberry Shortcake Bat Dragon (R), Cow (FR), Strawberry Hatchlings | **kitty_cat5335**: Copycat (MFR) |
+| 05:26 | **Thomatheus12**: Flash Weasel (MR) | **Douglasxprince**: Ice Wolf (MFR) |
+| 05:26 | **Vika_fortrading**: Pet Handler Pro Certificate | **Tone_ton2**: Prismatic Butterfly (FR) |
+| 05:26 | **deadlylifty**: Lebkuchilla | **Lunathegreek**: Ride-A-Pet Potion |
+| 05:26 | **aumanpu**: Happy Duckling (MFR) | **09tz7**: Pig |
+| 05:26 | **ivrquiz**: Cow (NFR), Dalmatian (FR), Rain Cloud Hat | **fitt04_08**: Cow (FR) ×4 |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
