@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 15:41 UTC by the scrape workflow._
+_Updated 2026-12-23 15:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 15:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 80,924 | 2026-12-23T15:41 |
-| elve | 43 | 90,748 | 2026-12-23T15:40 |
+| amvgg | 43 | 81,107 | 2026-12-23T15:45 |
+| elve | 43 | 90,761 | 2026-12-23T15:46 |
 
-## AMVGG completed trades: 210,960 total
+## AMVGG completed trades: 210,963 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 2,799 |
+| 2026-12-23 | 2,802 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,6 +39,9 @@ _Updated 2026-12-23 15:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 15:45 | **FACTYOU_55**: Reindeer Dragon (N) ×2, Reindeer Dragon ×4 | **TradewithSR**: Ride-A-Pet Potion |
+| 15:45 | **p001torich**: Magic House Door | **Arinochka854**: Winter Doe (N) |
+| 15:45 | **fartbag89900**: Evil Unicorn (FR), Flamingo (NFR), Albino Bat (MFR) | **rosekitten321**: Parrot (FR) |
 | 15:41 | **AKI10PLAY**: Pig (R), Arctic Fox, Copycat | **flower_raisa7**: Lebkuchilla (M) |
 | 15:41 | **AmyBeestar**: Harp Seal, Shadow Dragon Ducky, Waffle Wyrm ×2 | **apoll1narya**: Fly-A-Pet Potion |
 | 15:41 | **xS0ulsXpuppyx**: Munchkin Cat (FR), Sandwich Hat | **lapotaxie_ECM**: Border Collie (R) |
@@ -51,9 +54,6 @@ _Updated 2026-12-23 15:41 UTC by the scrape workflow._
 | 15:41 | **lavander_lady**: Alley Cat | **casesiren**: Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 15:41 | **Wea4ka3**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×11, Fairy Wings ×2 | **adoptmejourney83**: Elephant |
 | 15:41 | **N0ELSV1BE**: Arctic Reindeer (NFR) | **nuggets0162**: Hare (MFR), Groundhog (NR), Shark Puppy (R), Alley Cat (NFR), Ride-A-Pet Potion ×2 |
-| 15:41 | **Jjang_987**: Fairy Bat Dragon (FR) ×2, Candyfloss Chick (FR) ×2, Kangaroo (NFR), Candicorn (FR), Border Collie (NFR), Naughty Mistletroll (MFR), Yule Log Dog (MFR), Hamster (MFR), Bunny Swirl (MFR), Stray Cat Dragon (MFR), Ezo Flying Squirrel (MFR) ×2, Halloween Evil Dachshund (MFR), Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 | **crown12256**: Frost Dragon (FR) |
-| 15:41 | **aumanpu**: Octopus, Alicorn, Diamond Dragon, Dragon, Cattuccino, Crimson Cape | **Zyee_xx**: Ride-A-Pet Potion |
-| 15:41 | **P0PST4Rzzz1**: Pet Handler Pro Certificate ×2, Fly-A-Pet Potion, Goat | **Arelysh_Idk**: Munchkin Cat |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
