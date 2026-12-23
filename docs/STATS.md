@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 03:16 UTC by the scrape workflow._
+_Updated 2026-12-23 03:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 03:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 56,309 | 2026-12-23T03:15 |
-| elve | 43 | 63,174 | 2026-12-23T03:16 |
+| amvgg | 43 | 56,622 | 2026-12-23T03:26 |
+| elve | 43 | 63,768 | 2026-12-23T03:25 |
 
-## AMVGG completed trades: 208,714 total
+## AMVGG completed trades: 208,738 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 553 |
+| 2026-12-23 | 577 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 03:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:11 | **Onuxxiih**: Chocolate Dutch Guinea Pig, Kiwi Kiwi, Glormy Dolphin | **dian_diW**: Pet Handler Pro Certificate |
-| 03:11 | **LightningCheetah2451**: Bready Necklace, Butter Knife, Dumpling Friend Hat | **Proivoe98**: Fly-A-Pet Potion |
-| 03:11 | **Proivoe98**: Pig | **iiNaomi_YTBR**: Ride-A-Pet Potion ×10 |
-| 03:11 | **poor2balloonuni**: Cabbit (NFR), Elephant | **horrr_owiw**: Mini Pig (NFR) |
-| 03:11 | **adoptmeuser2747482**: Corn Doggo | **bryanna_yaaa**: Ride-A-Pet Potion ×3 |
-| 03:11 | **WillowpillowpiggyWL**: Strawberry Shortcake Bat Dragon (MFR), Kitty Bat (MFR), Ice Cream Cone Hat | **weerboi3**: Goose (MFR), Lynx (FR) |
-| 03:11 | **Remolacha_ypollo**: Alpaca | **lottieadoptmeacc**: Hot Doggo (FR) |
-| 03:11 | **alexxa091234**: Jekyll Hydra (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **benju_16**: Cryptid (FR) |
-| 03:11 | **foramvggonlyy**: Irish Elk (MFR) | **Juna_Lou**: Quokka (MFR) |
-| 03:11 | **123_supperdupper**: Cabbit (NFR), Alpaca (R) ×2, Kangaroo (FR), Dragonfruit Fox (N), Unicorn (NFR) | **iaMatthieu1**: Owl |
-| 03:11 | **OIIIBAKAA8**: Zombie Chick (M) | **DontCallMe2nd**: Ride-A-Pet Potion ×2 |
-| 03:11 | **AvaNari2010**: Ride-A-Pet Potion | **xangelxpurityx**: Crystal Egg ×18 |
-| 03:11 | **ixclvoudy**: Cryptid (NFR), Werewolf (NFR), Goat (NFR), Siamese Cat (FR), Pain au Chat (MR), Scarebear (NFR), Shrew (R), Gemstone Egg | **ilikeboety**: Parrot (NFR) |
-| 03:11 | **justfortrade_amvgg**: Griffin (NFR), Black Springer Spaniel (R) | **archuletafam2009**: Hyena (R) |
-| 03:11 | **Gianluca774**: Sloth (NR), King Bee (FR), Kitty Bat | **Banquitogamer025**: Ride-A-Pet Potion ×3 |
+| 03:26 | **Toca_Stars123**: Poodle (M) | **rip_indra12345678912**: Cherry Blossom Flower Sticker ×9 |
+| 03:26 | **iaMatthieu1**: Kangaroo | **Dy1an9898**: Unicorn (MFR), Spring Bunny Hood |
+| 03:26 | **cutesyiza**: Matcha Cat (MFR) | **staydqne**: Dango Penguins (MFR), Lamb (MFR), Kiwi (MFR), Water Rabbit (MFR) |
+| 03:26 | **honiipi**: Moon Rabbit (MFR), Unicorn Backpack, Ride-A-Pet Potion | **lapotaxie_ECM**: Groundhog (NFR) |
+| 03:26 | **et3rnaisl33p**: Cattuccino (M) | **xSaD_Zzx**: Snowshoe Hare (M) |
+| 03:26 | **u_rwx1**: Unicorn Horn, Goldhorn (MFR), Lebkuchilla | **ContentOtter9075**: Strawberry Shortcake Bat Dragon (FR) |
+| 03:26 | **Noahisthebestaltx**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×2 | **nad1neAlt**: Chocolate Dutch Guinea Pig (N) |
+| 03:26 | **quinniaqila**: Ride-A-Pet Potion | **xangelxpurityx**: Crystal Egg ×18 |
+| 03:26 | **bastiANIT01**: Mini Pig (FR) ×2, Mini Pig (R) ×2, Mini Pig ×2, Goose (FR) ×2, Goose (R), Goose, Strawberry Shortcake Bat Dragon (FR), Rainbow Maker, Sugar Glider (FR) | **Hobart143**: Balloon Unicorn (FR) ×4 |
+| 03:26 | **Thatneyo**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Yumi_Rose8**: Pet Handler Pro Certificate ×2 |
+| 03:26 | **breedbada**: Strawberry Shortcake Bat Dragon (FR) | **khaoixx**: Ballet Swan (MFR) |
+| 03:26 | **EMMA_12338726**: Toucan (MFR), Banana Hat | **Trading_4ccount2**: Black-Footed Ferret (MFR), Unicorn Ducky (MFR) |
+| 03:26 | **szoozin**: Siamese Cat (MFR), Spring Bunny Hood, Kiwi, Yeti, Ostrich, Pet Handler Pro Certificate, Ride-A-Pet Potion, Fly-A-Pet Potion, Rhino | **yearnforme456**: Parrot (FR) |
+| 03:26 | **SUAA_MYLOVE**: Sushi Penguin | **AdanaysTwT**: S'mores Raccoon |
+| 03:26 | **makaka_00120**: Mini Pig | **unknownuser_shh**: Mini Pig (FR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
