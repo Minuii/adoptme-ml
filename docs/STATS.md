@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 08:41 UTC by the scrape workflow._
+_Updated 2026-12-23 08:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 08:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 67,087 | 2026-12-23T08:41 |
-| elve | 43 | 75,031 | 2026-12-23T08:40 |
+| amvgg | 43 | 67,210 | 2026-12-23T08:45 |
+| elve | 43 | 75,047 | 2026-12-23T08:46 |
 
-## AMVGG completed trades: 209,608 total
+## AMVGG completed trades: 209,611 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 1,447 |
+| 2026-12-23 | 1,450 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,6 +39,9 @@ _Updated 2026-12-23 08:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:45 | **SavageLegendUwU**: Ride-A-Pet Potion | **cxastlez**: Unfortunate Eyelashes ×3 |
+| 08:45 | **rasediva**: Fly-A-Pet Potion | **cxastlez**: Mochi Meow (M) |
+| 08:45 | **eomseong04**: Copycat (NFR) | **broxi079**: Frost Unicorn (FR), Arctic Dusk Dragon (NFR) |
 | 08:41 | **W1NT3R_991224**: Candy Cane Snail (M), Shiver Wolf (M), Ice Cream Cone Hat, Toy Poodle (M), Pancake Stack | **1w1kulka1w1**: Unicorn Horn, 2022 Birthday Confetti Cannon |
 | 08:41 | **Exhowishpers**: Alley Cat (R) | **ClaireyEggs23**: Pet Handler Pro Certificate, Reindeer Dragon ×5 |
 | 08:41 | **wldnsdlrnldudna**: Fly-A-Pet Potion ×3, Candicorn (R) | **Sharpie_pies**: Pig (R), Arctic Fox (FR), Ride-A-Pet Potion |
@@ -51,9 +54,6 @@ _Updated 2026-12-23 08:41 UTC by the scrape workflow._
 | 08:41 | **yanyanocup4**: Cabbit (R) | **FatCaseOOh**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×2 |
 | 08:41 | **cutesyyxharleyss**: Copycat, St Bernard (M), Ezo Flying Squirrel, Frog, Bobageist, Crimson Cape ×2, Gumball Caterpillar | **Lya_vcAcc**: Highland Cow (MR), Fly-A-Pet Potion |
 | 08:36 | **Sunshine_Alicekam**: Owl (FR), Goose (FR), Candicorn (R), Aussie Egg, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **mae_loveuwu**: Frost Dragon (FR) |
-| 08:36 | **Tiktak839**: Ride-A-Pet Potion ×5 | **ZeninCyrus**: Nebula Snake (M), Turtle Doves (M) |
-| 08:36 | **Litschi_270**: Fly-A-Pet Potion | **ClaireyEggs23**: Reindeer Dragon ×18 |
-| 08:36 | **yebooji**: Spring Bunny Hood, Pupcicle | **ghosty_persona**: Unicorn (NFR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
