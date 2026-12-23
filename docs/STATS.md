@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 11:41 UTC by the scrape workflow._
+_Updated 2026-12-23 11:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 11:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 72,739 | 2026-12-23T11:41 |
-| elve | 43 | 81,767 | 2026-12-23T11:40 |
+| amvgg | 43 | 72,893 | 2026-12-23T11:46 |
+| elve | 43 | 81,779 | 2026-12-23T11:46 |
 
-## AMVGG completed trades: 210,082 total
+## AMVGG completed trades: 210,091 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 1,921 |
+| 2026-12-23 | 1,930 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 11:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:46 | **LoriDreamy123**: Arctic Dusk Dragon (MFR), Ram (MFR), Harp Seal (MR), Sushi Penguin (MFR), Drake (MFR), Tuxedo Cat (MFR), Emberlight (MR), Tarsier (MR), Ride-A-Pet Potion | **mali1ies**: Parrot (FR) |
+| 11:46 | **darhwqq**: Arctic Fox (FR), Ride-A-Pet Potion ×10 | **Snowquey**: Kangaroo (FR) |
+| 11:46 | **ItzSlima**: Ginger Cat ×9 | **GracieandBertie**: Kitty Biscuit |
+| 11:46 | **AsianIceCold**: Hedgehog (FR), Cow | **koko_di123**: Evil Unicorn (FR) |
+| 11:46 | **dian_diW**: Shadow Dragon Ducky, Australian Kelpie, Seafoam Butterfly, Onza, Pain au Chat, Crimson Cape (N), Electric Hornet, Crimson Cape, Parakeet (N), Swordfish | **FleurRolnd**: Ride-A-Pet Potion |
+| 11:46 | **YevgenyZiel**: Royal Mistletroll (FR), Snowy Bear (M), Snowy Cookie | **mushromsubstrate**: Strawberry Hatchlings (FR) |
+| 11:46 | **krytoutwix**: Christmas Pudding House | **Rubydxmn**: Crystal Egg ×2 |
+| 11:46 | **master_10099**: Reindeer Dragon ×18 | **EzzOrci_MYT**: Pet Handler Pro Certificate |
+| 11:46 | **Simonegamer16pro**: French Bulldog (MFR) | **HonetXCake**: Goldfish (MFR), Malaysian Tapir (MFR), Nutcracker Squirrel (MFR) |
 | 11:41 | **cannotaffordme**: Kangaroo (FR) | **ki_ra201345**: Frost Dragon Headband |
 | 11:41 | **ddggdjdjy**: Glormy Dolphin (MFR), Ride-A-Pet Potion | **bacongirl1702**: Strawberry Hatchlings (R) |
 | 11:41 | **Janzirra**: Kangaroo (R) | **fallowdeeerz**: Dimension Drifter (M), Mochi Meow (MFR), Squid (MF) |
 | 11:41 | **as_ishere**: Goose (R), Copycat (R) | **silky_moonx0**: Mini Pig (R) |
 | 11:36 | **katya_dura781**: Raccoon (NF) | **123poli4567**: Ride-A-Pet Potion |
 | 11:36 | **human4691236**: Strawberry Shortcake Bat Dragon (R), Strawberry Shortcake Bat Dragon (FR) ×5 | **CredibleEmaballerina**: Frost Dragon (FR) |
-| 11:36 | **Galacticwolfy_Liya9**: Tortuga de la Isla (FR), Ride-A-Pet Potion ×2 | **Lala_zozo23**: Cake Friend (N) ×3 |
-| 11:36 | **Omar2002548**: Frosty Glow Mega Neon Paint | **flyor_Ronix**: Snow Globe Box ×18 |
-| 11:36 | **Mini_andriw**: Goose (FR), Mini Pig (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **im_deandrea**: Evil Unicorn (FR) |
-| 11:36 | **Doki_Dokikawaii**: Bush Elephant | **kalil4456**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×2, Pet Handler Pro Certificate |
-| 11:36 | **NotSweatyOnion**: Ride-A-Pet Potion | **Klaysi_flayra**: Mythic Egg ×2 |
-| 11:36 | **DioBrando_pidr**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×7 | **ikabackflip**: Grim Dragon (FR) |
-| 11:36 | **frankiex804**: Reindeer Dragon ×15 | **Hacfav**: Ride-A-Pet Potion |
-| 11:36 | **p001torich**: Magic House Door | **yaeyrsiyuowaef**: Clementine Owl (N) |
-| 11:36 | **Jinv08**: Pupcake, Ride-A-Pet Potion | **ataraksuu**: Harp Seal |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
