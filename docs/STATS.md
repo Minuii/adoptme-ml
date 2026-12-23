@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 15:56 UTC by the scrape workflow._
+_Updated 2026-12-23 16:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 15:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 81,505 | 2026-12-23T15:55 |
-| elve | 43 | 91,345 | 2026-12-23T15:55 |
+| amvgg | 43 | 81,680 | 2026-12-23T16:01 |
+| elve | 43 | 91,383 | 2026-12-23T16:01 |
 
-## AMVGG completed trades: 211,014 total
+## AMVGG completed trades: 211,038 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 2,853 |
+| 2026-12-23 | 2,877 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 15:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:51 | **dieforthelasttime**: Chocolate Dutch Guinea Pig (MFR) | **tallyx02**: Corn Doggo (MFR) |
-| 15:51 | **sleeepyuri**: Evil Unicorn (FR), Frost Fury (FR) | **galaxygamer_legen**: Munchkin Cat (NFR), Peppermint Penguin (FR), Alpaca (R) |
-| 15:51 | **desirevic**: Lebkuchilla | **ponyab1**: Ride-A-Pet Potion |
-| 15:51 | **itz_grigoriy**: Spring Bunny Feet | **ItsPixieplayzz0**: Fly-A-Pet Potion |
-| 15:51 | **RobloxIsLif3z**: Golden Dragon (R), Three Blind Mice (R) | **m3rllw**: Ride-A-Pet Potion |
-| 15:51 | **Joline_lol22**: Royal Corgi, Unicorn, Ponytail | **adoptmejourney83**: Propeller Hat |
-| 15:51 | **XxelinaXx_gamer**: Alpaca (FR) | **Baconkingonlyx_x2**: Cabbit (FR) |
-| 15:51 | **muniradypa**: Arctic Dusk Dragon, Fly-A-Pet Potion | **AJphantomisheree**: Jester Dragon (FR) |
-| 15:51 | **HAHAHAMUCHA**: Pumpkin Friend (N) | **anbospt1234**: Ride-A-Pet Potion |
-| 15:51 | **mommy_vka123**: Munchkin Cat | **orlika2009**: Fly-A-Pet Potion ×5, Latte Kitsune, Ride-A-Pet Potion |
-| 15:51 | **mommy_vka123**: Crocodile (R), Shrew (R), Brown Bear (R), Rose Dragon (R), Ride-A-Pet Potion ×2 | **csg8r**: Flamingo (FR), Lion Cub (FR), Chocolate Chow-Chow (R) |
-| 15:51 | **xxlovetereza**: Violet Friend (M), Happy Duckling | **rokotonew**: Ride-A-Pet Potion |
-| 15:51 | **Feli_152014**: Gecko Ducky (M), Glyptodon Ducky (M) | **AlisaQwenl**: Ride-A-Pet Potion |
-| 15:51 | **starwcm**: Tortoiseshell Guinea Pig (FR), Ram (R) | **VICTOR_AV01**: Arctic Fox (FR) |
-| 15:51 | **SolevaiTvar**: Arctic Fox (NFR), Candicorn (R), Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate | **Imsupersmartz**: Goose |
+| 16:01 | **Artem_skotina1**: Evil Unicorn (FR), Turtle (FR), Balloon Unicorn (FR) | **meisluvadoptme**: Frost Dragon (FR) |
+| 16:01 | **Cinzsins**: Peppermint Penguin (R) | **Haha123O_O2**: Strawberry Hatchlings ×4 |
+| 16:01 | **SyndromGG**: Vanilla Penguin, Ezo Flying Squirrel, Angus Calf (N) | **FLEEt_LL**: Fly-A-Pet Potion |
+| 16:01 | **SyndromGG**: 2D Kitty, Scarecrow Cat, Persian Cat (N) | **IvAntiiill8970**: Fly-A-Pet Potion |
+| 16:01 | **RealVeronnisaa**: Ice Wolf (MFR), Water Rabbit (MFR) | **Z1NCHES**: Arctic Reindeer (FR) |
+| 16:01 | **XxelinaXx_gamer**: Alpaca (FR), Fly-A-Pet Potion ×2 | **Traitor2510**: Goose (FR) |
+| 16:01 | **MEM583992**: Stray Cat Dragon (M), Monkey (N) | **Armani_Buendia15**: Dango Penguins |
+| 16:01 | **gyrex111**: Kangaroo (FR) | **Pretty_dior24**: Aussie Egg ×4 |
+| 16:01 | **gensuhaxx**: Ride-A-Pet Potion, Purple Heart Glasses | **kakushka_puk5**: Rainbow Stroller |
+| 16:01 | **pupcakkess**: Red Dutch Guinea Pig, Ride-A-Pet Potion | **ella365859**: Mermaid Mansion |
+| 16:01 | **chipsyZdupy183**: Thunderfisher (M) | **lollipopcupacupa**: Paint Sealer ×10 |
+| 16:01 | **catgirlhaha19**: Reindeer Dragon, Yule Log Dog, Snow Cat, Chocolate Labrador, Muskrat, Snow Puma, Sneak Weasel, Cherub Chipmunk ×2, Abyssinian Cat, Gold Mahi Mahi, Teddy Bear Friend, Bloodhound, Blossom Snake, Koi Carp | **bu_altacct727**: Fly-A-Pet Potion |
+| 16:01 | **Neilly_o2**: Cow (FR), Elephant (FR), Ride-A-Pet Potion | **Fracti0us**: Siamese Cat (NR) |
+| 16:01 | **TEMAatyrt**: Strawberry Shortcake Bat Dragon (FR), Cow (FR) | **1Thebigbossboy**: Hedgehog (FR) |
+| 16:01 | **itsGabriel_lucky682**: Reindeer Dragon ×14 | **BURN1NG_H34RT**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
