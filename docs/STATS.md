@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 03:26 UTC by the scrape workflow._
+_Updated 2026-12-23 03:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 03:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 56,622 | 2026-12-23T03:26 |
-| elve | 43 | 63,768 | 2026-12-23T03:25 |
+| amvgg | 43 | 56,793 | 2026-12-23T03:30 |
+| elve | 43 | 63,806 | 2026-12-23T03:31 |
 
-## AMVGG completed trades: 208,738 total
+## AMVGG completed trades: 208,759 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 577 |
+| 2026-12-23 | 598 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 03:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:26 | **Toca_Stars123**: Poodle (M) | **rip_indra12345678912**: Cherry Blossom Flower Sticker ×9 |
-| 03:26 | **iaMatthieu1**: Kangaroo | **Dy1an9898**: Unicorn (MFR), Spring Bunny Hood |
-| 03:26 | **cutesyiza**: Matcha Cat (MFR) | **staydqne**: Dango Penguins (MFR), Lamb (MFR), Kiwi (MFR), Water Rabbit (MFR) |
-| 03:26 | **honiipi**: Moon Rabbit (MFR), Unicorn Backpack, Ride-A-Pet Potion | **lapotaxie_ECM**: Groundhog (NFR) |
-| 03:26 | **et3rnaisl33p**: Cattuccino (M) | **xSaD_Zzx**: Snowshoe Hare (M) |
-| 03:26 | **u_rwx1**: Unicorn Horn, Goldhorn (MFR), Lebkuchilla | **ContentOtter9075**: Strawberry Shortcake Bat Dragon (FR) |
-| 03:26 | **Noahisthebestaltx**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×2 | **nad1neAlt**: Chocolate Dutch Guinea Pig (N) |
-| 03:26 | **quinniaqila**: Ride-A-Pet Potion | **xangelxpurityx**: Crystal Egg ×18 |
-| 03:26 | **bastiANIT01**: Mini Pig (FR) ×2, Mini Pig (R) ×2, Mini Pig ×2, Goose (FR) ×2, Goose (R), Goose, Strawberry Shortcake Bat Dragon (FR), Rainbow Maker, Sugar Glider (FR) | **Hobart143**: Balloon Unicorn (FR) ×4 |
-| 03:26 | **Thatneyo**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Yumi_Rose8**: Pet Handler Pro Certificate ×2 |
-| 03:26 | **breedbada**: Strawberry Shortcake Bat Dragon (FR) | **khaoixx**: Ballet Swan (MFR) |
-| 03:26 | **EMMA_12338726**: Toucan (MFR), Banana Hat | **Trading_4ccount2**: Black-Footed Ferret (MFR), Unicorn Ducky (MFR) |
-| 03:26 | **szoozin**: Siamese Cat (MFR), Spring Bunny Hood, Kiwi, Yeti, Ostrich, Pet Handler Pro Certificate, Ride-A-Pet Potion, Fly-A-Pet Potion, Rhino | **yearnforme456**: Parrot (FR) |
-| 03:26 | **SUAA_MYLOVE**: Sushi Penguin | **AdanaysTwT**: S'mores Raccoon |
-| 03:26 | **makaka_00120**: Mini Pig | **unknownuser_shh**: Mini Pig (FR) |
+| 03:30 | **HALLO14527**: Ride-A-Pet Potion | **xangelxpurityx**: Dango Penguins |
+| 03:30 | **rainbow_donuts62**: Lebkuchilla | **ItsxMaevee**: Unicorn |
+| 03:30 | **FadeToBlackCat**: Munchkin Cat (M), Munchkin Cat (MFR) | **higuysitskobe**: Balloon Unicorn (FR), 2022 Birthday Cupcake Shoes, Dragonfruit Fox, Ride-A-Pet Potion, Lebkuchilla |
+| 03:30 | **Megan_megab**: Ride-A-Pet Potion | **LagnerVove**: Fresh Seafoam Mega Neon Paint |
+| 03:30 | **ENNARD_010203**: Ghost Chick (N), Irish Setter (N), Ezo Flying Squirrel | **Jasmingil00**: Ride-A-Pet Potion |
+| 03:30 | **Werdo_xxX**: Chocolate Chip Bat Dragon (MFR), Rainbow Maker, Cabbit (MFR) | **cazzy123abc**: Cryptid (MFR) |
+| 03:30 | **Flowerbunny_90**: Reindeer (NFR) | **Yumi_Rose8**: Ride-A-Pet Potion ×4 |
+| 03:30 | **staydqne**: Shiver Wolf (MFR), Pupcicle (MFR), Puptune (MFR), Longhorn Cow (MFR), Koala (MFR), Pupcake (MFR) | **WierdoVanilla**: Moose Calf (MFR) |
+| 03:30 | **WierdoVanilla**: Hamster (NR) | **rip_indra12345678912**: Cherry Blossom Flower Sticker ×18 |
+| 03:30 | **GENBENTLY**: Ride-A-Pet Potion | **LagnerVove**: Blue Boohoo Mega Neon Paint |
+| 03:30 | **fawniettee**: Crystal Egg ×18 | **wjsjdgbdjdjf**: Ride-A-Pet Potion |
+| 03:30 | **ItzMackenzieLol910**: Pet Handler Pro Certificate | **DanilloveKrus**: Fly-A-Pet Potion |
+| 03:30 | **Liu_1278**: Christmas Pudding Pup (R) | **Yumi_Rose8**: Fly-A-Pet Potion, Ride-A-Pet Potion, Black Springer Spaniel |
+| 03:30 | **akuzen_Kusuri**: Siamese Cat (R), Ride-A-Pet Potion | **wjsjdgbdjdjf**: Turtle (FR) |
+| 03:30 | **Trqshtalk**: Matcha Cat | **Miltkali_pop**: Fly-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
