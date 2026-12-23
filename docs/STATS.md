@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 16:01 UTC by the scrape workflow._
+_Updated 2026-12-23 16:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 16:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 81,680 | 2026-12-23T16:01 |
-| elve | 43 | 91,383 | 2026-12-23T16:01 |
+| amvgg | 43 | 82,030 | 2026-12-23T16:11 |
+| elve | 43 | 91,848 | 2026-12-23T16:10 |
 
-## AMVGG completed trades: 211,038 total
+## AMVGG completed trades: 211,101 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 2,877 |
+| 2026-12-23 | 2,940 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 16:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:01 | **Artem_skotina1**: Evil Unicorn (FR), Turtle (FR), Balloon Unicorn (FR) | **meisluvadoptme**: Frost Dragon (FR) |
-| 16:01 | **Cinzsins**: Peppermint Penguin (R) | **Haha123O_O2**: Strawberry Hatchlings ×4 |
-| 16:01 | **SyndromGG**: Vanilla Penguin, Ezo Flying Squirrel, Angus Calf (N) | **FLEEt_LL**: Fly-A-Pet Potion |
-| 16:01 | **SyndromGG**: 2D Kitty, Scarecrow Cat, Persian Cat (N) | **IvAntiiill8970**: Fly-A-Pet Potion |
-| 16:01 | **RealVeronnisaa**: Ice Wolf (MFR), Water Rabbit (MFR) | **Z1NCHES**: Arctic Reindeer (FR) |
-| 16:01 | **XxelinaXx_gamer**: Alpaca (FR), Fly-A-Pet Potion ×2 | **Traitor2510**: Goose (FR) |
-| 16:01 | **MEM583992**: Stray Cat Dragon (M), Monkey (N) | **Armani_Buendia15**: Dango Penguins |
-| 16:01 | **gyrex111**: Kangaroo (FR) | **Pretty_dior24**: Aussie Egg ×4 |
-| 16:01 | **gensuhaxx**: Ride-A-Pet Potion, Purple Heart Glasses | **kakushka_puk5**: Rainbow Stroller |
-| 16:01 | **pupcakkess**: Red Dutch Guinea Pig, Ride-A-Pet Potion | **ella365859**: Mermaid Mansion |
-| 16:01 | **chipsyZdupy183**: Thunderfisher (M) | **lollipopcupacupa**: Paint Sealer ×10 |
-| 16:01 | **catgirlhaha19**: Reindeer Dragon, Yule Log Dog, Snow Cat, Chocolate Labrador, Muskrat, Snow Puma, Sneak Weasel, Cherub Chipmunk ×2, Abyssinian Cat, Gold Mahi Mahi, Teddy Bear Friend, Bloodhound, Blossom Snake, Koi Carp | **bu_altacct727**: Fly-A-Pet Potion |
-| 16:01 | **Neilly_o2**: Cow (FR), Elephant (FR), Ride-A-Pet Potion | **Fracti0us**: Siamese Cat (NR) |
-| 16:01 | **TEMAatyrt**: Strawberry Shortcake Bat Dragon (FR), Cow (FR) | **1Thebigbossboy**: Hedgehog (FR) |
-| 16:01 | **itsGabriel_lucky682**: Reindeer Dragon ×14 | **BURN1NG_H34RT**: Ride-A-Pet Potion |
+| 16:11 | **zyl0ttie_0rr**: Fairy Bat Dragon (FR), Jellyfish, Arctic Fox (R) | **ISTJ_EVE**: Goose (FR) |
+| 16:11 | **abhinoor11**: Pain au Chat ×11 | **og_gamez1**: Fly-A-Pet Potion |
+| 16:11 | **og_gamez1**: Chocolate Chip Bat Dragon (FR) | **JO4K3Yx**: Fly-A-Pet Potion ×18 |
+| 16:11 | **BlockGiga305**: Stray Cat Dragon ×18 | **og_gamez1**: Fly-A-Pet Potion |
+| 16:11 | **kksus40**: African Wild Dog, Strawberry Tortle (R), Strawberry Hatchlings, Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Lebkuchilla | **Cinzsins**: Balloon Unicorn (R) |
+| 16:11 | **al_isa122**: Jekyll Hydra (FR), Groundhog (N), Irish Water Spaniel | **j34nKm**: Mini Pig (FR) |
+| 16:11 | **al_isa122**: African Wild Dog (FR), Ponytail, Back Taco | **XxllBurg4liNLx**: Cryptid (R), Dango Penguins (M), Jellyfish (FR) |
+| 16:11 | **teryyyrttgfy**: 2022 Birthday Party Horn | **stanizumikyouka**: 2022 Birthday Confetti Cannon |
+| 16:11 | **olciax2356**: Fairy Bat Dragon (MFR) | **al_isa122**: Ride-A-Pet Potion |
+| 16:11 | **Zeyndhan**: Strawberry Hatchlings | **Mwlexxs**: Lebkuchilla ×8 |
+| 16:11 | **Higher_Tiers**: Fly-A-Pet Potion, Bubblegeist | **Kvetka198**: Ride-A-Pet Potion ×2 |
+| 16:11 | **Mwlexxs**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6 | **vika000rrr**: Strawberry Hatchlings |
+| 16:11 | **Amelia_another**: Glider | **STAR_BE64357**: Fly-A-Pet Potion |
+| 16:11 | **EricCasper**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2, Rhino (R) | **alyskahh**: Munchkin Cat |
+| 16:11 | **daisyrose1357x**: Snowshoe Hare (M) | **amon_amvggaacount**: Snowshoe Hare (N), River Otter (M), Pain au Chat |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
