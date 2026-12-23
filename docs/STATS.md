@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 08:16 UTC by the scrape workflow._
+_Updated 2026-12-23 08:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 08:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 66,277 | 2026-12-23T08:15 |
-| elve | 43 | 74,114 | 2026-12-23T08:16 |
+| amvgg | 43 | 66,616 | 2026-12-23T08:26 |
+| elve | 43 | 74,531 | 2026-12-23T08:25 |
 
-## AMVGG completed trades: 209,535 total
+## AMVGG completed trades: 209,563 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 1,374 |
+| 2026-12-23 | 1,402 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 08:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:15 | **villatoro_17**: Shark Puppy (FR), Pet Handler Pro Certificate | **Idkk_0426**: Crocodile (FR) |
-| 08:15 | **Nikolettees**: Kangaroo (FR), Munchkin Cat (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **00099hh1**: Cow (R) |
-| 08:15 | **Acorn0930**: Fly-A-Pet Potion | **grijfe8r**: Snowy Fox ×4 |
-| 08:15 | **CharleneLikeDucks**: Tiny Wings, Toaster Hat, Ice Cream Cone Hat | **vitya2785**: Silly Duck (MFR) |
-| 08:15 | **FuntimeZampa**: Paint Sealer, Snowshoe Hare ×4 | **pinkunicorngoat8**: Snowshoe Hare (N) |
-| 08:15 | **CupidsForgot**: Giraffe (FR), Frost Dragon (FR), Parrot (FR) | **nic0l3xxe**: Parrot (MFR) |
-| 08:15 | **pushenn112**: Frost Unicorn (MFR), Candicorn (MFR), Arctic Reindeer (NFR), Rainbow Maker, Dango Penguins (MFR), 2022 Birthday Party Hat, Candicorn ×2, Phantom Dragon, Platypus, Wood Pigeon, 2022 Birthday 5 Badge | **AvaCometfish961**: Shadow Dragon (FR) |
-| 08:15 | **youchi_nagi**: Unicorn Horn, Ride-A-Pet Potion | **Unkn0wn_R3y**: Zombie Wolf (MFR) |
-| 08:11 | **Agnesa_hamster1**: Cryptid (FR), Unicorn Horn, Albino Monkey, Arctic Fox (FR), Pig, Ride-A-Pet Potion | **fox_100l**: Crow (FR) |
-| 08:11 | **grijfe8r**: Munchkin Cat (N) | **mizixzy**: Jester Dragon (N), Christmas Pudding Pup (NR), Ride-A-Pet Potion ×2 |
-| 08:11 | **JasperCJ161**: Fly-A-Pet Potion | **NotSweatyOnion**: Pet Handler Pro Certificate |
-| 08:11 | **DuckyMuffinz**: Candy Cane Mega Neon Paint | **asdjasdj1010**: Admin Abuse Egg ×18 |
-| 08:11 | **Icvpid_xx**: Ride-A-Pet Potion ×2, Burger Boots | **Leshka0304**: Spring Bunny Nose |
-| 08:11 | **DuckyMuffinz**: Fresh Seafoam Mega Neon Paint | **asdjasdj1010**: Admin Abuse Egg ×18 |
-| 08:11 | **itsvaleriaotz**: Lebkuchilla | **archi_chozza**: Ride-A-Pet Potion |
+| 08:21 | **esther3lla**: Ride-A-Pet Potion, Fly-A-Pet Potion | **Zlota_Sofa**: Green Butterfly ×3 |
+| 08:21 | **Deinabiluana**: Rain Boots | **Icvpid_xx**: Ride-A-Pet Potion ×2 |
+| 08:21 | **victory_rouge**: Polar Bear, Unicorn ×2, Teddy Bear Friend (N) | **ava_32987**: Unicorn (NFR) |
+| 08:21 | **tensyiiiiiii**: Tri-horned Treehopper (R), Groundhog (R), Chick Plush, Octopus Plush | **L_person21**: Many Mackerel, Tortuga de la Isla |
+| 08:21 | **Xxal0yaxX**: Ride-A-Pet Potion | **ikabackflip**: Mochi Meow ×9 |
+| 08:21 | **TengiJ1**: Shark Puppy, Arctic Fox, Chocolate Dutch Guinea Pig | **deathhrosee**: Toaster Hat, Aurora Fox, Ice Cream Cone Hat, Fly-A-Pet Potion, Ride-A-Pet Potion, Diamond Unicorn |
+| 08:21 | **PARAZITKA14888**: Lebkuchilla | **archi_chozza**: Ride-A-Pet Potion |
+| 08:21 | **ixqsix**: Pink Betta Fish ×4, Retired Egg ×2 | **zyaliciouss**: Pink Betta Fish (N) |
+| 08:21 | **wtsXJulzZzX**: Spring Bunny Nose | **samigriffin**: Rain Boots |
+| 08:21 | **24xJoys**: Strawberry Hatchlings (FR), Ice Cream Cone Hat, Ezo Flying Squirrel ×4 | **iixbby6**: Fallow Deer (NFR) |
+| 08:21 | **regina_12z**: Fly-A-Pet Potion | **polia987650**: Snow Owl (FR) |
+| 08:21 | **rasediva**: Pet Handler Pro Certificate | **OMGXTAYXX**: Dire Wolf (M) |
+| 08:21 | **vryxsian**: Pet Handler Pro Certificate | **partynextd1oor**: Unicorn, Burger Bear, Pupcake |
+| 08:21 | **Cha13ty**: Dancing Dragon (R) | **fhkzsz4**: Ride-A-Pet Potion ×3 |
+| 08:21 | **shamisenwai**: Strawberry Hatchlings (R), Octopus (FR) | **19293sebastian**: Caelum Cervi (R), Field Mouse (R) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
