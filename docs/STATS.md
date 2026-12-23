@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-23 13:41 UTC by the scrape workflow._
+_Updated 2026-12-23 13:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 63 | 2026-11-11T1036Z | 2026-12-23T0045Z |
-| amvgg | 162 | 2026-11-11T1036Z | 2026-12-23T1246Z |
+| amvgg | 163 | 2026-11-11T1036Z | 2026-12-23T1346Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 76,769 | 2026-12-23T13:41 |
-| elve | 43 | 86,291 | 2026-12-23T13:40 |
+| amvgg | 43 | 76,943 | 2026-12-23T13:45 |
+| elve | 43 | 86,301 | 2026-12-23T13:45 |
 
-## AMVGG completed trades: 210,488 total
+## AMVGG completed trades: 210,490 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 2,327 |
+| 2026-12-23 | 2,329 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,6 +39,8 @@ _Updated 2026-12-23 13:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:45 | **AVAPAWSXO**: Turtle (NFR), Turtle (FR) ×8, Kangaroo (FR) ×4, Kangaroo (R) | **ELOSOCURIOSO**: Turtle (NFR) ×4, Siamese Cat (FR), Sugar Glider (R), Cow (FR) ×2, Turtle (FR), Meerkat |
+| 13:45 | **grijfe8r**: Fairy Bat Dragon (FR) ×2 | **chaika_aa**:  |
 | 13:41 | **little_cutething**: Monkey (M) | **Candy_Be4r**: Fly-A-Pet Potion |
 | 13:41 | **Lupaeis**: Sea Slug (R) | **Altapok83**: Strawberry Hatchlings (FR), Tree Kangaroo (R) |
 | 13:41 | **FrNotSummer**: Shark Puppy (MFR), Arctic Fox, Fairy Bat Dragon (NFR), Candicorn (MFR), Dalmatian (FR), Siamese Cat (MFR), Groundhog, Fly-A-Pet Potion ×5 | **AvaCometfish961**: Shadow Dragon (FR) |
@@ -52,8 +54,6 @@ _Updated 2026-12-23 13:41 UTC by the scrape workflow._
 | 13:41 | **V1RTU3LL0**: Parrot (NFR) | **Jakey_Makeyy**: Turtle (FR) ×8, Turtle (R) ×2, Siamese Cat (R), Cow, Ride-A-Pet Potion, Fly-A-Pet Potion ×2 |
 | 13:41 | **Sharkpuppytofrost**: Golden Chow-Chow (MFR), Fly-A-Pet Potion | **luna_BnS1**: Mermicorn (FR) |
 | 13:41 | **DioBrando_pidr**: Fly-A-Pet Potion ×7 | **Icerbx_05**: Ride-A-Pet Potion ×13 |
-| 13:41 | **okapiprincess**: Ride-A-Pet Potion | **St4r1890241**: Paint Sealer ×13 |
-| 13:41 | **grijfe8r**: Pain au Chat ×4 | **notlqvingariaa**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
