@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 16:11 UTC by the scrape workflow._
+_Updated 2026-12-23 16:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 16:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 82,030 | 2026-12-23T16:11 |
-| elve | 43 | 91,848 | 2026-12-23T16:10 |
+| amvgg | 43 | 82,214 | 2026-12-23T16:16 |
+| elve | 43 | 91,890 | 2026-12-23T16:16 |
 
-## AMVGG completed trades: 211,101 total
+## AMVGG completed trades: 211,125 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 2,940 |
+| 2026-12-23 | 2,964 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 16:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:11 | **zyl0ttie_0rr**: Fairy Bat Dragon (FR), Jellyfish, Arctic Fox (R) | **ISTJ_EVE**: Goose (FR) |
-| 16:11 | **abhinoor11**: Pain au Chat ×11 | **og_gamez1**: Fly-A-Pet Potion |
-| 16:11 | **og_gamez1**: Chocolate Chip Bat Dragon (FR) | **JO4K3Yx**: Fly-A-Pet Potion ×18 |
-| 16:11 | **BlockGiga305**: Stray Cat Dragon ×18 | **og_gamez1**: Fly-A-Pet Potion |
-| 16:11 | **kksus40**: African Wild Dog, Strawberry Tortle (R), Strawberry Hatchlings, Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Lebkuchilla | **Cinzsins**: Balloon Unicorn (R) |
-| 16:11 | **al_isa122**: Jekyll Hydra (FR), Groundhog (N), Irish Water Spaniel | **j34nKm**: Mini Pig (FR) |
-| 16:11 | **al_isa122**: African Wild Dog (FR), Ponytail, Back Taco | **XxllBurg4liNLx**: Cryptid (R), Dango Penguins (M), Jellyfish (FR) |
-| 16:11 | **teryyyrttgfy**: 2022 Birthday Party Horn | **stanizumikyouka**: 2022 Birthday Confetti Cannon |
-| 16:11 | **olciax2356**: Fairy Bat Dragon (MFR) | **al_isa122**: Ride-A-Pet Potion |
-| 16:11 | **Zeyndhan**: Strawberry Hatchlings | **Mwlexxs**: Lebkuchilla ×8 |
-| 16:11 | **Higher_Tiers**: Fly-A-Pet Potion, Bubblegeist | **Kvetka198**: Ride-A-Pet Potion ×2 |
-| 16:11 | **Mwlexxs**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6 | **vika000rrr**: Strawberry Hatchlings |
-| 16:11 | **Amelia_another**: Glider | **STAR_BE64357**: Fly-A-Pet Potion |
-| 16:11 | **EricCasper**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2, Rhino (R) | **alyskahh**: Munchkin Cat |
-| 16:11 | **daisyrose1357x**: Snowshoe Hare (M) | **amon_amvggaacount**: Snowshoe Hare (N), River Otter (M), Pain au Chat |
+| 16:16 | **577_pikmi**: Strawberry Hatchlings, Arctic Fox (FR) | **luja_2010**: Candicorn (FR) |
+| 16:16 | **BLOKBLAST1111**: Munchkin Cat, Snowy Walrus | **cookies_135790**: Shark Puppy |
+| 16:16 | **Unicorrn0411**: Bunny Swirl, Glyptodon (N), Snowy Bear (N), Gemstone Egg | **ilovemymumxoxo**: Snowshoe Hare (M) |
+| 16:16 | **pporcelainangel**: Crocodile | **extrawds**: Moon Rabbit (MR) |
+| 16:16 | **stuujkk**: Red Panda (N) ×2, Pomeranian (N), Samoyed (N), Crystal Egg ×4, Gold Mahi Mahi ×2 | **ydjb51409**: Ride-A-Pet Potion |
+| 16:16 | **egoohated**: Chicken, Wolf (N) | **Siaaxq0**: Thinking Hat |
+| 16:16 | **fd43730**: Gemstone Egg ×3 | **thhtnnv**: Ride-A-Pet Potion |
+| 16:16 | **mom_Sasha1220**: Arctic Fox (NR) | **10_10fing**: Sushi Penguin (MFR) |
+| 16:16 | **dogtoafrostdragonz**: Strawberry Hatchlings (M), Ride-A-Pet Potion | **cazzy123abc**: Strawberry Hatchlings ×15, Strawberry Hatchlings (R), Shark Puppy (R), Aussie Egg |
+| 16:16 | **Moonylighties123**: Cow | **Kjsggjb**: Propeller Hat, Arctic Fox, 2022 Birthday Cupcake Shoes |
+| 16:16 | **bytsaremyfavourute**: Wood Pigeon (MFR), Lamb (MFR), Swan (MFR), Puffer Fish (MFR) | **Xavit_860**: Happy Clam (MFR) ×2 |
+| 16:16 | **Beniii_438**: Strawberry Hatchlings | **unicorn59559**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
+| 16:16 | **itsvaleriaotz**: Ride-A-Pet Potion | **chewytzuys**: Hippo, Snowball Pug, Bloodhound, Gingerbread Mouse, Roadrunner |
+| 16:16 | **megaicyporcupine**: Cow (R), Skunk (MR), Dirty Ducky (M), Brachiosaurus (MR), Blue Jay (M), Cow Calf (NR) | **Nik6329c**: Goose (FR) |
+| 16:16 | **darrylin_mendz**: Flower Power Duckling (R), Scarlet Butterfly ×2, Pink Betta Fish, Halloween White Mummy Cat, Waffle Wyrm, Stygian Owl ×2, Gorilla, Green Amazon ×2, Hamster, Pain au Chat, Seafoam Butterfly, Winter Doe, Indian Flying Fox, Gorilla (N) | **IvAntiiill8970**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
