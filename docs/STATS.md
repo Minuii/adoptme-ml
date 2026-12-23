@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 20:46 UTC by the scrape workflow._
+_Updated 2026-12-23 20:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 20:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 92,059 | 2026-12-23T20:45 |
-| elve | 43 | 102,703 | 2026-12-23T20:46 |
+| amvgg | 43 | 92,418 | 2026-12-23T20:56 |
+| elve | 43 | 103,255 | 2026-12-23T20:55 |
 
-## AMVGG completed trades: 212,458 total
+## AMVGG completed trades: 212,522 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 4,297 |
+| 2026-12-23 | 4,361 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 20:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:41 | **Slay_adopt251**: Lion (R), Frost Fury (FR), Frost Fury (NFR), Candy Hare (NR), Groundhog (N) | **Girl150400**: Dalmatian (FR) |
-| 20:41 | **julleeai**: Goose (NFR) | **gag_gaag**: Alpaca ×2, Unicorn Horn |
-| 20:41 | **Galapogus7**: Honey Badger (MFR) | **Doggylovertucker**: Sugar Glider (FR), Siamese Cat (R), Goose |
-| 20:41 | **SeekieWeakie**: Clownfish (NR) | **allotoi000**: Ride-A-Pet Potion, Stray Cat Dragon, Chihuahua |
-| 20:41 | **Will0w_LIGHT2021**: Munchkin Cat (MFR), Moose Calf (MR) | **delreydiaries**: Honey Badger (MFR), Tree Kangaroo (MFR), Ice Cream Cone Hat |
-| 20:41 | **bu_altacct727**: Silly Duck (R) | **Angelulya15**: Koala (NFR) |
-| 20:41 | **Amita277**: Happy Clam, Princess Capuchin Monkey | **negan_rick000**: Princess Capuchin Monkey (N) |
-| 20:41 | **negan_rick000**: Lebkuchilla ×3 | **Deku520dd**: Hare |
-| 20:41 | **LOLEEPOPER9876**: Fly-A-Pet Potion | **theadoptmegrinder24**: Turtle Doves (MR) |
-| 20:41 | **cutecookylover**: Copycat (NR), Sea Slug, Matcha Cat, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate | **babylily61**: Chocolate Chip Bat Dragon (FR) |
-| 20:41 | **Cmetanka14ca**: Mini Pig (FR) | **amvgg_acc7**: Cow (R), Lion (FR) |
-| 20:41 | **ProPixel5432**: Owl (MFR), Ride-A-Pet Potion ×4 | **kaylamicmi**: Owl (FR) ×2, Parrot (FR) ×2, Parrot (NFR), Crow (FR), Evil Unicorn (FR), Goose, Peppermint Penguin (FR), Canadian Goose (MFR), Black Panther (MFR) |
-| 20:41 | **Milisa175**: Cryptid (FR), Giraffe (FR) | **quacks584**: Owl (NFR) |
-| 20:41 | **fawniettee**: Crystal Egg ×18 | **Iosergoose**: Ride-A-Pet Potion |
-| 20:41 | **alfiecatt**: Fly-A-Pet Potion | **carrmenkii**: Mrs. Whiskerpips (M) |
+| 20:55 | **MakaylaReed07**: Reindeer Dragon ×18 | **millixq3**: Pet Handler Pro Certificate |
+| 20:55 | **Nicologrande13**: Cow (FR), Lamb (R) | **iforgoreeeeeeeeeee**: Chocolate Chip Bat Dragon (FR) |
+| 20:55 | **prixere**: Candicorn (NFR), Lion Cub | **worseningdesire**: Goose (FR) |
+| 20:55 | **gag_tradeacc**: Ride-A-Pet Potion ×10 | **noemuik**: Tilcayo |
+| 20:55 | **Doggylovertucker**: Lion Cub (MFR) | **BigNaiLaure**: Alley Cat (MFR), Lamb (MFR), Tuxedo Cat (MFR), Lynx (MFR) |
+| 20:55 | **papaw02468**: Ride-A-Pet Potion | **sugardollzs**: Crystal Egg ×18 |
+| 20:55 | **HIKOMU_HEHUJNA**: Ice Cream Hermit Crab (MFR), Lamb (MFR) | **Joycline2013**: Pig (MFR), Ride-A-Pet Potion ×3 |
+| 20:55 | **Renatakawaiionichan**: Cow (MFR), Dodo (MFR), Chicken (MFR), Rain Cloud Hat | **Paletazow**: Strawberry Tortle (M), Haetyphoon (MFR) |
+| 20:55 | **roxyfalsa090**: Albino Monkey (FR) | **dondron399**: Unicorn ×2, Strawberry Hatchlings (R) |
+| 20:55 | **rbatatinha4366**: Shark Puppy (R) | **alllalalala03**: Munchkin Cat (R) |
+| 20:55 | **M0in_Master1**: Dire Wolf (M) | **guchi_puchi95**: Ride-A-Pet Potion ×2 |
+| 20:55 | **eeveepro236**: Milk Choccybunny (M), Catte, Thunderfisher (M) | **Siren_AriaBlaze**: Ezo Flying Squirrel (M) |
+| 20:55 | **girlgameraaaaaaa**: Golden Lettuce | **Lianana53**: Ride-A-Pet Potion ×2 |
+| 20:55 | **ClxudsandRxin**: Cabbit (FR) | **1dayto100dayrich09**: Unicorn Horn, Ice Cream Cone Hat, Spring Bunny Hood, Pancake Stack ×2, Spring Bunny Feet, Jeff's Nametag, Sunrise Hang Glider, Island Tarsier (MFR) |
+| 20:55 | **dardaruni**: Goose (R) | **Saray12345_1**: Caterpillar (NFR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
