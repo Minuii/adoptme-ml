@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 07:31 UTC by the scrape workflow._
+_Updated 2026-12-23 07:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 07:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 64,907 | 2026-12-23T07:31 |
-| elve | 43 | 72,527 | 2026-12-23T07:31 |
+| amvgg | 43 | 65,225 | 2026-12-23T07:41 |
+| elve | 43 | 73,071 | 2026-12-23T07:40 |
 
-## AMVGG completed trades: 209,424 total
+## AMVGG completed trades: 209,451 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 1,263 |
+| 2026-12-23 | 1,290 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 07:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:31 | **xx_smashxs**: Moose Calf, Unicorn Ducky (N), Burger Bun Hat | **top_love243**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 07:31 | **sincebravery**: Chocolate Dutch Guinea Pig (MFR), Great Pyrenees (MFR), Strawberry Hatchlings (N), Hamster (NR) | **lili270811**: Rainbow Maker |
-| 07:31 | **Nxlas_PlayzRblx**: Amethyst Skies Mega Neon Paint, Velvet Fuchsia Mega Neon Paint, Electric Tide Mega Neon Paint | **ikabackflip**: Fly-A-Pet Potion |
-| 07:31 | **ccadqy**: Lion Cub (R), Puffin (R), Tasmanian Devil | **KFC_chicken352**: Arctic Fox (FR) |
-| 07:31 | **hi8186571**: Border Collie (R) | **MiLkas_20111**: Ride-A-Pet Potion ×15 |
-| 07:31 | **Traderie_Acc200**: Fly-A-Pet Potion ×14 | **Nastymiopi**: Turtle (FR) |
-| 07:31 | **justkeepitcool01**: Arctic Fox (R) | **RBstela**: Chipmunk (MFR) |
-| 07:31 | **tradingadoptmealt2**: Rainbow Maker, Mini Pig (FR) | **spwinkllfetti**: Giraffe Backpack, Giraffe Hat, 2022 Birthday Confetti Cannon |
-| 07:31 | **iiiPinkyBlossomx**: Crystal Egg ×18 | **booneti**: Ride-A-Pet Potion |
-| 07:31 | **qzeifnx_1**: Fly-A-Pet Potion ×13, Pet Handler Pro Certificate ×5 | **aaayyy_bebrik**: Cow (FR) |
-| 07:31 | **youchi_nagi**: Komodo Dragon (M), Monkey (MFR), Ladybug (MR), Magma Snail (M), Penguin (MR), Evil Basilisk (MFR), Red Panda (MFR) | **jellyfish1248396**: 2022 Birthday Party Hat |
-| 07:31 | **battyxz1**: Zombie Buffalo (FR), Ride-A-Pet Potion | **Raee356**: Frost Fury (FR) |
-| 07:31 | **chumemew**: Dango Penguins, Border Collie | **misakoyr**: Strawberry Tortle (FR) |
-| 07:31 | **Thaiteajelly2**: Strawberry Shortcake Bat Dragon (NFR) | **zyl0ttie_0rr**: Arctic Reindeer (NFR) |
-| 07:26 | **Saji_Ls**: Binturong, Sushi Penguin, Ghost Chick, Bat | **FleurRolnd**: Fly-A-Pet Potion |
+| 07:41 | **cutesyknopa**: Crocodile (R), Lion Cub | **kennybear143**: Sushi Penguin (MFR) |
+| 07:41 | **enhypenjaja**: Candicorn (NFR) | **PhoebeRae13**: Strawberry Shortcake Bat Dragon (FR) |
+| 07:41 | **wraithstorm2010yt**: Pet Handler Pro Certificate | **cursedqxxx**: Fly-A-Pet Potion |
+| 07:41 | **s4xnxn9**: Fly-A-Pet Potion, Scarlet Butterfly | **FieryS0ul**: Burger Bear (N) |
+| 07:41 | **mxrm_10k**: Dalmatian (FR), Arctic Fox, Meerkat (R), Fly-A-Pet Potion | **I_BYKASHKA**: Hedgehog (FR) |
+| 07:41 | **VitzVabulous**: Ride-A-Pet Potion | **flower_tentacle**: Crystal Egg ×18 |
+| 07:41 | **HELP_ME2511**: Strawberry Tortle (R) | **hwatsunekit1y**: Lion (R) |
+| 07:41 | **cya_adoptmechallange**: Fly-A-Pet Potion ×3 | **ftrim_56**: Unicorn (NFR) |
+| 07:41 | **Leahisnotfound**: Retired Egg ×12 | **ywakulttx**: Black Moon Bear (N) |
+| 07:41 | **Ilikebeyonce1717**: Cake Friend (M), Ride-A-Pet Potion | **0MGSARAY**: Mecha Meow (MFR) |
+| 07:41 | **Traugiagaming8888**: Candyfloss Chick (NFR) | **VintageMaxx**: Hedgehog (FR) |
+| 07:41 | **itsGabriel_lucky682**: Reindeer Dragon ×14 | **laki912013**: Ride-A-Pet Potion |
+| 07:41 | **zxl0106**: Turtle (FR) | **Kids_535353**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×9 |
+| 07:41 | **Yoamolospandas20yt**: Pom Pom Lemming (M) | **E1ixirz**: Ride-A-Pet Potion |
+| 07:41 | **liviedancess**: Flaming Fox (MFR), Candicorn | **E1ixirz**: Brown Bear (MFR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
