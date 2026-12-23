@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 01:26 UTC by the scrape workflow._
+_Updated 2026-12-23 01:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 01:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 52,574 | 2026-12-23T01:25 |
-| elve | 43 | 59,113 | 2026-12-23T01:25 |
+| amvgg | 43 | 52,745 | 2026-12-23T01:30 |
+| elve | 43 | 59,156 | 2026-12-23T01:31 |
 
-## AMVGG completed trades: 208,422 total
+## AMVGG completed trades: 208,442 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 261 |
+| 2026-12-23 | 281 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 01:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:26 | **IloveBramStoker**: Munchkin Cat (R), Ride-A-Pet Potion | **4realsiesslayallday**: Munchkin Cat (FR) |
-| 01:26 | **DuckyMuffinz**: Candy Cane Mega Neon Paint | **fsdgvffsdg**: Dragonfruit Fox |
-| 01:26 | **sugardollzs**: Crystal Egg ×18 | **hshdxcmz**: Ride-A-Pet Potion |
-| 01:26 | **Blaze_SavageYT**: Chocolate Dutch Guinea Pig (R) | **Yumi_Rose8**: Fly-A-Pet Potion |
-| 01:26 | **zovrza**: 2022 Birthday Party Hat, Rain Cloud Hat, Sandwich Hat | **Doggylovertucker**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 01:26 | **Milka_05157**: Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR) | **roblox_user_8709027442**: Cryptid (FR) |
-| 01:26 | **ItzFr3yBriel1e**: Reindeer Dragon ×10 | **Jsjsnanasn2**: Ride-A-Pet Potion |
-| 01:26 | **killerman_xd1**: Reindeer Dragon ×12 | **amvggbunni_won**: Ride-A-Pet Potion |
-| 01:26 | **GrindAccount_N1**: Puffin (MFR) ×2 | **Zhenxuan2008**: Papa Moose (M) |
-| 01:26 | **TrapitaAlexa**: Bat Dragon (FR), 2022 Birthday Cake | **UhhhFroogiealt**: Shadow Dragon (FR), Frost Dragon (FR) |
-| 01:26 | **pristiinecat**: Ride-A-Pet Potion ×4, Easter Bunny, Black-Footed Ferret | **juanitox646566**: German Shepherd (N) |
-| 01:26 | **Queen_mia747**: Ride-A-Pet Potion | **x3DTON_5**: Reindeer Dragon ×12 |
-| 01:26 | **xstrawbunniii**: Kangaroo (FR), Chocolate Dutch Guinea Pig (NR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate ×2 | **kaylamicmi**: Copycat (NFR), Dango Penguins (NFR) |
-| 01:26 | **FruitcakeSEALS**: Frost Dragon (NFR), Cryptid (FR) | **benju_16**: Shadow Dragon (FR) |
-| 01:26 | **00099hh1**: Cow (R) | **Djsjfjdndj**: Unicorn (MFR) ×2, Fly-A-Pet Potion |
+| 01:30 | **siamalt100**: Evil Unicorn (R), Mini Pig, Sugar Glider (R), Sugar Glider, Munchkin Cat (NR) ×2, Peppermint Penguin (R), Fairy Bat Dragon (NFR), Fairy Bat Dragon (FR) ×8 | **amvggtradingalt9**: Shadow Dragon (FR) |
+| 01:30 | **fartwilly_4**: Slime, Chihuahua ×3 | **MoonintheEarth_Luna**: Pet Handler Pro Certificate |
+| 01:30 | **TinyBunnyhere**: Ride-A-Pet Potion, Snowshoe Hare (N) | **oziloverfood**: Rubber Ducky (M), Mexican Wolf (M), Ocelot (M) |
+| 01:30 | **Avi_22345**: Snow Monkey (MFR), Cow (R), Ride-A-Pet Potion ×2 | **MissAshantiDiorrr**: Rainbow Maker |
+| 01:30 | **iaMatthieu1**: Copycat | **atweakk**: Spring Bunny Hood |
+| 01:30 | **kendrito_garcia**: Cryptid (FR) | **Siredkatty**: Arctic Reindeer (NFR) |
+| 01:30 | **hugs4cai**: Kangaroo (FR), Great Pyrenees (NR), Ride-A-Pet Potion, Spring Bunny Feet | **Paipapaprapaa**: Siamese Cat |
+| 01:30 | **S4R4S3G0**: Lebkuchilla ×4 | **megaicyporcupine**: Gingerbread Hare (MR) |
+| 01:30 | **Dima_98909**: Frostbite Bear (MFR), Sakura Spirit (FR) | **kendrito_garcia**: Crow (FR) |
+| 01:30 | **killerman_xd1**: Reindeer Dragon ×12 | **Crazygirlfire10**: Ride-A-Pet Potion |
+| 01:30 | **Elizabeth22926**: Chocolate Dutch Guinea Pig (M), Ride-A-Pet Potion | **pminiChilllionGaming**: Chocolate Dutch Guinea Pig (NFR), Firefly (MFR) |
+| 01:30 | **levininja46yt**: Munchkin Cat (MFR), Alley Cat (MFR), Lebkuchilla (MR) | **diedinhisgrave**: Strawberry Hatchlings (MFR), Tiny Wings |
+| 01:30 | **gorevqx**: Lion | **AquaSplash_0**: Great Pyrenees (MFR) |
+| 01:30 | **ZZZZ_ZETA**: Jousting Horse, Glormy Leo (R) | **The_Ravengamer36**: Vampire Dragon (R) |
+| 01:30 | **JakesomeNoize10**: Rainbow Maker, 2022 Birthday Party Hat, Ride-A-Pet Potion | **DragonClaw7314**: Many Mackerel (MFR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
