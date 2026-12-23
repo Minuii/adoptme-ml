@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 12:26 UTC by the scrape workflow._
+_Updated 2026-12-23 12:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 12:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 74,222 | 2026-12-23T12:26 |
-| elve | 43 | 83,450 | 2026-12-23T12:25 |
+| amvgg | 43 | 74,391 | 2026-12-23T12:31 |
+| elve | 43 | 83,499 | 2026-12-23T12:31 |
 
-## AMVGG completed trades: 210,211 total
+## AMVGG completed trades: 210,229 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 2,050 |
+| 2026-12-23 | 2,068 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 12:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:26 | **Zolombo7**: Shadow Dragon (FR) | **Miusa64**: Frost Dragon (FR) ×2 |
-| 12:26 | **tbx_scarlet**: Little Lamb (M) | **rnishse**: Panda |
-| 12:26 | **itsGabriel_lucky682**: Reindeer Dragon ×14 | **snehathebest22**: Ride-A-Pet Potion |
-| 12:26 | **Labubule4**: Blazing Lion (FR) | **nana_angel145**: Hedgehog (FR), Arctic Fox (R), Arctic Fox ×2 |
-| 12:26 | **kylebarcebas1**: Halloween Black Axe Guitar Accessory, Halloween White Skull Hat | **awwaay1**: Ride-A-Pet Potion ×2 |
-| 12:26 | **bwunnifection**: Fly-A-Pet Potion | **Snowcattttt**: Ride-A-Pet Potion ×2 |
-| 12:26 | **soodososnhgf**: Strawberry Hatchlings (FR), Arctic Fox (R), Lebkuchilla | **kracnaia1**: Kangaroo (FR) |
-| 12:26 | **lone_cookie**: Fly-A-Pet Potion | **Snowcattttt**: Ride-A-Pet Potion ×2 |
-| 12:26 | **Diiboxu**: Lebkuchilla (MFR), Ride-A-Pet Potion | **kracnaia1**: Turtle (FR) |
-| 12:26 | **vika777120**: Fly-A-Pet Potion ×6 | **0Neizvestnost0**: Alley Cat (N) |
-| 12:26 | **lilliesautumn**: Jellyfish (NR) | **wispuvrr**: Harp Seal (MR), Chihuahua (M), Spring Bunny Hood |
-| 12:26 | **Sharkpuppytofrost**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion | **fireworkspi**: Frost Dragon Headband |
-| 12:26 | **avokado_xer**: Skelicorn (MFR), Bubblegeist (M), Golden Albatross | **katya_dura781**: Ice Wolf (NFR) |
-| 12:26 | **itsGabriel_lucky682**: Reindeer Dragon ×18 | **WEKOLAD146**: Fly-A-Pet Potion |
-| 12:26 | **kil_22gg**: Frost Dragon (FR), Cryptid (FR), Dalmatian (FR), Arctic Reindeer (FR), Cow, Peppermint Penguin (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **Miusa64**: Shadow Dragon (FR) |
+| 12:31 | **F_rankiess**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion, Pet Handler Pro Certificate | **Haha123O_O2**: Strawberry Hatchlings |
+| 12:31 | **rasediva**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **uandmeforever8**: Arctic Dusk Dragon (FR) |
+| 12:31 | **settlingpetals**: Amami Rabbit, Tutu | **cutekitty2409**: Ride-A-Pet Potion |
+| 12:31 | **tokki0000**: English Sheepdog ×3 | **MapleLull**: Fly-A-Pet Potion |
+| 12:31 | **gimanhii**: Sugar Glider, Fly-A-Pet Potion, Ride-A-Pet Potion | **B3_rryx**: Cow (FR) |
+| 12:31 | **itz_variksa**: Peppermint Penguin (R) | **ariadna067S**: Arctic Fox (NR), Shark Puppy (R), Ride-A-Pet Potion |
+| 12:31 | **Zaicastor**: Arctic Fox (NR), Caterpillar (R), Purple Heart Glasses, Red & Yellow Beads | **mom_Sasha1220**: Irish Water Spaniel (NFR) |
+| 12:31 | **avasummerXt**: Fly-A-Pet Potion, Black Macaque (MR) | **mom_Sasha1220**: Goat (R), Lion Cub (R) |
+| 12:31 | **vincecarlthe1**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Pimbo_Peep2011**: Aussie Egg |
+| 12:31 | **henrissy0**: Gingerbread Friend ×18 | **mira112709**: Ride-A-Pet Potion |
+| 12:31 | **kiiko_you**: Dango Penguins | **XxM15_xX**: Fly-A-Pet Potion |
+| 12:31 | **yhg7gt779t**: Chocolate Chip Bat Dragon (NFR), Chocolate Chip Bat Dragon (FR) | **kulveqq**: Turtle (NFR), Goose (FR), Goose (R) |
+| 12:31 | **itsGabriel_lucky682**: Reindeer Dragon ×14 | **ru37due**: Ride-A-Pet Potion |
+| 12:31 | **firstdayxs**: Alpaca, 2022 Birthday Party Hat, Spring Bunny Hood, Spring Bunny Nose, Moose Calf, Jeff's Nametag, Bready Necklace, Burger Boots, Corgi, Ms. Muffet | **pesnyaups9**: Rainbow Maker |
+| 12:31 | **blckswqnn**: Dragonfruit Fox | **unicorn708968**: Ezo Flying Squirrel (M) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
