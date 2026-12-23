@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 03:31 UTC by the scrape workflow._
+_Updated 2026-12-23 03:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 03:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 56,793 | 2026-12-23T03:30 |
-| elve | 43 | 63,806 | 2026-12-23T03:31 |
+| amvgg | 43 | 57,137 | 2026-12-23T03:41 |
+| elve | 43 | 64,263 | 2026-12-23T03:40 |
 
-## AMVGG completed trades: 208,759 total
+## AMVGG completed trades: 208,786 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 598 |
+| 2026-12-23 | 625 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 03:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:30 | **HALLO14527**: Ride-A-Pet Potion | **xangelxpurityx**: Dango Penguins |
-| 03:30 | **rainbow_donuts62**: Lebkuchilla | **ItsxMaevee**: Unicorn |
-| 03:30 | **FadeToBlackCat**: Munchkin Cat (M), Munchkin Cat (MFR) | **higuysitskobe**: Balloon Unicorn (FR), 2022 Birthday Cupcake Shoes, Dragonfruit Fox, Ride-A-Pet Potion, Lebkuchilla |
-| 03:30 | **Megan_megab**: Ride-A-Pet Potion | **LagnerVove**: Fresh Seafoam Mega Neon Paint |
-| 03:30 | **ENNARD_010203**: Ghost Chick (N), Irish Setter (N), Ezo Flying Squirrel | **Jasmingil00**: Ride-A-Pet Potion |
-| 03:30 | **Werdo_xxX**: Chocolate Chip Bat Dragon (MFR), Rainbow Maker, Cabbit (MFR) | **cazzy123abc**: Cryptid (MFR) |
-| 03:30 | **Flowerbunny_90**: Reindeer (NFR) | **Yumi_Rose8**: Ride-A-Pet Potion ×4 |
-| 03:30 | **staydqne**: Shiver Wolf (MFR), Pupcicle (MFR), Puptune (MFR), Longhorn Cow (MFR), Koala (MFR), Pupcake (MFR) | **WierdoVanilla**: Moose Calf (MFR) |
-| 03:30 | **WierdoVanilla**: Hamster (NR) | **rip_indra12345678912**: Cherry Blossom Flower Sticker ×18 |
-| 03:30 | **GENBENTLY**: Ride-A-Pet Potion | **LagnerVove**: Blue Boohoo Mega Neon Paint |
-| 03:30 | **fawniettee**: Crystal Egg ×18 | **wjsjdgbdjdjf**: Ride-A-Pet Potion |
-| 03:30 | **ItzMackenzieLol910**: Pet Handler Pro Certificate | **DanilloveKrus**: Fly-A-Pet Potion |
-| 03:30 | **Liu_1278**: Christmas Pudding Pup (R) | **Yumi_Rose8**: Fly-A-Pet Potion, Ride-A-Pet Potion, Black Springer Spaniel |
-| 03:30 | **akuzen_Kusuri**: Siamese Cat (R), Ride-A-Pet Potion | **wjsjdgbdjdjf**: Turtle (FR) |
-| 03:30 | **Trqshtalk**: Matcha Cat | **Miltkali_pop**: Fly-A-Pet Potion ×3 |
+| 03:41 | **jesus_yt299**: Water Rabbit, Chihuahua | **dekubaku_fan132**: Ride-A-Pet Potion |
+| 03:41 | **lapotaxie_ECM**: Munchkin Cat (NFR), Mini Pig (FR), Groundhog, Shiver Wolf | **skyilmi**: Munchkin Cat (MFR) |
+| 03:41 | **RobinUwO6**: Strawberry Shortcake Bat Dragon (FR), Kangaroo (R), Fairytale Egg | **iaMatthieu1**: Dalmatian, Golden Lettuce, Ride-A-Pet Potion |
+| 03:41 | **4qvssz**: Strawberry Tortle (MFR) | **aqorawoof**: Crocodile (MFR), Red Dutch Guinea Pig (MFR), Mini Pig (R) |
+| 03:41 | **ContentOtter9075**: Lebkuchilla | **victiwms**: Ride-A-Pet Potion |
+| 03:41 | **squishmallowfunsie**: Candy Cane Mega Neon Paint, Apple Crumble Mega Neon Paint, Fresh Seafoam Mega Neon Paint, Candy Flare Mega Neon Paint, Vol. 2 Pets Plus Sticker Pack ×2 | **0n1yAlaina**: Spring Bunny Hood |
+| 03:41 | **antoandpopsrbesties**: Goat (MFR), 2022 Birthday Party Hat, Unicorn Horn, Rain Cloud Hat, 2022 Birthday Party Horn | **Sweetleoxs**: Caterpillar (MFR) |
+| 03:41 | **PrismaticRio**: Owl (FR), Arctic Reindeer (FR), Ride-A-Pet Potion ×2 | **gosha_sovkaA**: Orchid Butterfly (NFR) |
+| 03:41 | **xHearts_Forevaax**: Ezo Flying Squirrel ×14 | **xStrawberrieys**: Retired Egg ×18 |
+| 03:36 | **fabrielpanapro**: Shark Puppy (R), Ride-A-Pet Potion ×2 | **creepercin_234**: Unicorn (MFR) |
+| 03:36 | **aninhakawaiiUwU13**: Retired Egg ×18 | **xStrawberrieys**: Unicorn Ducky (M) |
+| 03:36 | **martha_almeyda**: Ride-A-Pet Potion ×2 | **fhis64**: Fly-A-Pet Potion |
+| 03:36 | **Abp567**: Cow (FR), Elephant (NFR) | **cachorris_XD**: Alpaca (R), Cabbit (R), Chick Backpack |
+| 03:36 | **nvissac**: Arctic Fox (FR) | **dardaruni**: Giant Anteater (FR) |
+| 03:36 | **sashanneontop**: Dalmatian (MFR), Cow (MFR) | **sharksrskary**: Hedgehog (MFR), Latte Kitsune (MFR), Swan (N) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
