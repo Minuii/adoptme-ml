@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 21:56 UTC by the scrape workflow._
+_Updated 2026-12-23 22:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 21:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 94,453 | 2026-12-23T21:56 |
-| elve | 43 | 105,572 | 2026-12-23T21:55 |
+| amvgg | 43 | 94,624 | 2026-12-23T22:01 |
+| elve | 43 | 105,616 | 2026-12-23T22:01 |
 
-## AMVGG completed trades: 212,784 total
+## AMVGG completed trades: 212,794 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 4,623 |
+| 2026-12-23 | 4,633 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 21:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:01 | **blvvyiiskiies**: Shiba Inu (M), Ribbon Seal (M), Glyptodon Ducky (M) | **Pycckuu_Zelobek2009**: Pet Handler Pro Certificate |
+| 22:01 | **monsterfill3**: Goose (FR) | **Volk_koti**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×2 |
+| 22:01 | **L33lynnn**: Pig (FR), Arctic Fox (R) | **noruega54321**: Flamingo (FR) |
+| 22:01 | **Evantime2525**: Copycat (MFR), Nessie (MFR), Royal Corgi (MFR), Angel Wings, Spring Bunny Hood, Spring Bunny Nose | **Cynthrel**: Strawberry Tortle (MFR) |
+| 22:01 | **456mo_1009**: Reindeer Dragon ×2 | **elsa02ma**: Officer Gibbon |
+| 22:01 | **lilmlp**: Ride-A-Pet Potion ×18 | **Paipapaprapaa**: Candicorn |
+| 22:01 | **pranavsen**: Kangaroo, Pig, Strawberry Hatchlings, Pet Handler Pro Certificate | **Paipapaprapaa**: Cow (FR) |
+| 22:01 | **Jqwuop**: Moon Rabbit (N) | **purifiedblessing**: Fly-A-Pet Potion |
+| 22:01 | **Diec19Nuevec**: Turtle (MFR) | **lilia_bane**: Evil Unicorn (FR), Fly-A-Pet Potion ×2 |
+| 22:01 | **Laura_ja1230**: Samoyed (M) | **streylla**: Ride-A-Pet Potion, Reindeer Dragon ×2 |
 | 21:56 | **Fromzerotohero240**: Reindeer Dragon ×18 | **chebiakk**: Fly-A-Pet Potion |
 | 21:56 | **Glockcode17**: Turtle (MFR), Turtle (FR), Queen Bee (NFR), Unicorn (NR), Flash Weasel (FR), Chameleon (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Skelebat (M) | **kittycutecat11130**: Crow (FR) |
 | 21:56 | **Pycckuu_Zelobek2009**: Pig | **Polina1gan**: Copycat (R), Puffer Fish ×2, Harp Seal (R) |
 | 21:56 | **Zlata_031120**: Pig (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **MRX_Games007**: Crocodile (FR) |
 | 21:56 | **akdloma**: Ride-A-Pet Potion | **Makimaoff**: Crystal Egg ×18 |
-| 21:56 | **Xxskibidy67**: Happy Clam (MFR) | **Will0w_LIGHT2021**: Harp Seal (MFR), Tree Kangaroo (MFR) |
-| 21:56 | **002LlA**: Ride-A-Pet Potion | **natureee_sam**: Snowshoe Hare ×12, Ezo Flying Squirrel ×4 |
-| 21:56 | **lilmlp**: Ride-A-Pet Potion ×2 | **begoodcandy**: Gecko (N), Winter Fawn (N) |
-| 21:56 | **irusik_rbx0**: Paint Sealer ×12 | **Iosergoose**: 2D Kitty |
-| 21:56 | **supersuslik0408**: Fairy Bat Dragon (FR), Fly-A-Pet Potion ×5, Pet Handler Pro Certificate, Ride-A-Pet Potion | **Diec19Nuevec**: Cow (FR) |
-| 21:56 | **Mattzilla330**: Frost Dragon (FR), Cow (FR), Turtle (FR), Kangaroo (FR), Evil Unicorn (FR), Irish Water Spaniel (NFR), Munchkin Cat (NFR), Unicorn Horn, Rain Cloud Hat | **1lydanielcaesar**: Shadow Dragon (FR) |
-| 21:56 | **mariarita2000**: Dancing Dragon (R) | **la1laXx24**: Polar Bear |
-| 21:56 | **kittycutecat11130**: Parrot (FR), Fly-A-Pet Potion ×2 | **wolf20302035**: Chocolate Chip Bat Dragon (FR) ×2, Fairy Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (FR) |
-| 21:56 | **aloneinthought**: Reindeer Dragon | **Kiradroma0**: Skelicorn |
-| 21:56 | **maxxitoou**: Ride-A-Pet Potion | **ari36rbxCr3W**: Snowshoe Hare ×16 |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
