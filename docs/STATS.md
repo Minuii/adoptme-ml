@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 10:16 UTC by the scrape workflow._
+_Updated 2026-12-23 10:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 10:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 70,173 | 2026-12-23T10:15 |
-| elve | 43 | 78,512 | 2026-12-23T10:16 |
+| amvgg | 43 | 70,483 | 2026-12-23T10:25 |
+| elve | 43 | 79,034 | 2026-12-23T10:25 |
 
-## AMVGG completed trades: 209,831 total
+## AMVGG completed trades: 209,870 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 1,670 |
+| 2026-12-23 | 1,709 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 10:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:11 | **brainrotsok67**: Shark Puppy (MFR), Lion Cub (MFR), Ring-Tailed Lemur (MFR), Dragonfruit Fox (MFR), Happy Duckling (MFR), German Shepherd (MFR), Indian Flying Fox (MR) | **bloodjed**: Mini Pig (MFR) |
-| 10:11 | **ll_90dfhj**: Inmate Capuchin Monkey, Bee (R) | **taisiya12300**: Burning Bunny |
-| 10:11 | **Tuuu_Madreee2**: Cow ×2, Cow (FR), Peppermint Penguin (FR), Turtle (FR) ×2, Kangaroo (FR) ×3, Halloween White Ghost Dragon (NFR), Glormy Leo (NR) | **prun_es**: Frost Dragon (FR) |
-| 10:11 | **itsGabriel_lucky682**: Reindeer Dragon ×14 | **14k_xsila**: Lebkuchilla |
-| 10:11 | **s6tzx**: Cow (FR) | **KARXMMHERE**: Dragonfruit Fox (M), Toaster Hat, Ride-A-Pet Potion |
-| 10:11 | **leniel266**: Fairy Bat Dragon (FR), Sloth (NFR), Pomeranian (NR) | **Trading_4ccount2**: Turtle (FR) |
-| 10:11 | **Thebossoflaughter**: Chocolate Chip Bat Dragon (NFR) | **Moonylighties123**: Arctic Fox (MFR), Harp Seal (MFR) |
-| 10:11 | **lmaoitsJoseph**: Reindeer Dragon ×12 | **cutesyyxvi**: Ride-A-Pet Potion |
-| 10:11 | **iivadx**: Golden Egg, Royal Fairytale Egg, Snowy Cookie, Alicorn, Easter Bunny, Huntsman Robin, 2026 Birthday Butterfly (N), Mouse (N), Admin Abuse Egg ×4 | **Dizzy_altxxx**: Ride-A-Pet Potion |
-| 10:11 | **itsvaleriaotz**: Dire Wolf (N), Gecko, Bee Hive | **janluvxne**: Ride-A-Pet Potion |
-| 10:11 | **nothingtocrow555**: Elephant, Winged Horse (FR), Ride-A-Pet Potion | **Not_MochiPlayzzYt**: Candicorn (FR) |
-| 10:11 | **radiantremers**: Strawberry Hatchlings | **ezgizemfan23**: Frostbite Bear |
-| 10:11 | **wldnsdlrnldudna**: Tio De Nadal, Ride-A-Pet Potion ×4 | **Chloe_altaccount101**: Pig (R) |
-| 10:11 | **lockefoo**: Strawberry Shortcake Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (FR) ×2 | **chaxvznn**: Parrot (FR) |
-| 10:11 | **Tomcatt66**: Peppermint Penguin (R), Fly-A-Pet Potion ×4 | **wldnsdlrnldudna**: Candicorn (NFR) |
+| 10:26 | **Computerdude127**: Candyfloss Chick | **Iuvqae**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×11 |
+| 10:26 | **al_isa122**: Goose (R), Cow (FR) ×2, Munchkin Cat (NFR) | **dardaruni**: African Wild Dog (FR), Groundhog (N) |
+| 10:26 | **FACTYOU_55**: Fly-A-Pet Potion ×5 | **Koshechkina102**: Ride-A-Pet Potion ×9 |
+| 10:26 | **Niruch_Bearly**: Mini Pig (FR), Shark Puppy (FR), Spring Bunny Hood, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **fitt04_08**: Rainbow Maker |
+| 10:26 | **kartoshka_spogriba**: Ride-A-Pet Potion | **Riksi_152**: Puptune (N) |
+| 10:26 | **Mwshot3HOY**: Turtle (FR), Strawberry Penguin (R) | **Thorniquelis**: Irish Water Spaniel (NFR) |
+| 10:26 | **user444sh**: Ride-A-Pet Potion | **Mariarbx77**: Unicorn |
+| 10:26 | **Shk0tt**: Happy Clam (MFR) | **Xavit_860**: Fairy Bat Dragon (NFR), Haetyphoon |
+| 10:26 | **BebraKY_1012**: Owl (FR), Frostbite Bear, Fly-A-Pet Potion, Ride-A-Pet Potion ×9 | **ciwobae**: Cryptid (NFR) |
+| 10:26 | **wetawd112**: Mini Pig | **ssillymizukii**: Turtle (NFR) |
+| 10:26 | **FlickCod32015**: Reindeer Dragon ×10 | **rnishse**: Dodo |
+| 10:26 | **Bober_19096**: Arctic Fox | **V1BKIYA**: Ride-A-Pet Potion ×9 |
+| 10:26 | **i43sunbf**: Reindeer Dragon ×14 | **XxMeh_SkyxX**: Ride-A-Pet Potion |
+| 10:26 | **rrevings**: Cow (FR), Pig (NFR), Turtle (NFR) | **Gato_Dasha**: Cabbit (NFR) |
+| 10:26 | **123_Victoria4**: Peppermint Penguin (R), Copycat (R) | **purebelly**: Cow (FR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
