@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 02:26 UTC by the scrape workflow._
+_Updated 2026-12-23 02:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 02:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 54,689 | 2026-12-23T02:26 |
-| elve | 43 | 61,496 | 2026-12-23T02:25 |
+| amvgg | 43 | 54,845 | 2026-12-23T02:31 |
+| elve | 43 | 61,532 | 2026-12-23T02:31 |
 
-## AMVGG completed trades: 208,595 total
+## AMVGG completed trades: 208,600 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 434 |
+| 2026-12-23 | 439 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,6 +39,11 @@ _Updated 2026-12-23 02:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:31 | **VIX0IN**: Siamese Cat (R) | **Doggylovertucker**: Great Pyrenees (MFR) ×2 |
+| 02:31 | **90andproud**: Pom Pom Lemming ×18 | **Banquitogamer025**: Fly-A-Pet Potion |
+| 02:31 | **mvuneco**: Tiny Wings, Toaster Hat, Spring Bunny Hood | **iaMatthieu1**: Siamese Cat |
+| 02:31 | **BlockGiga305**: Ride-A-Pet Potion ×11 | **user9461037**: Unicorn (NFR) ×2 |
+| 02:31 | **Pasq_nl**: Ride-A-Pet Potion | **Seeder_white**: Reindeer Dragon (FR) |
 | 02:26 | **acciomass**: Reindeer Dragon ×13 | **llovesagee**: Ride-A-Pet Potion |
 | 02:26 | **GlitterFartsx1**: Candicorn (MFR), Strawberry Hatchlings, Field Mouse (R), Pet Handler Pro Certificate | **Arcyyicyy**: Cryptid (FR), Alpaca (R) |
 | 02:26 | **lildaminii**: Candicorn (FR) | **BlockGiga305**: Pet Handler Pro Certificate ×9 |
@@ -49,11 +54,6 @@ _Updated 2026-12-23 02:26 UTC by the scrape workflow._
 | 02:26 | **hjjjhjjyyj**: Harp Seal (MR), Alley Cat (MFR), Chocolate Dutch Guinea Pig, Pet Handler Pro Certificate | **0llxiCarlosAlexander**: Cow (NFR) |
 | 02:26 | **allulnya**: Gemstone Egg ×4 | **dian_diW**: Fly-A-Pet Potion |
 | 02:26 | **PrincezzNatty**: Candy Cane Snail (MR), Ride-A-Pet Potion | **MissAshantiDiorrr**: Elephant |
-| 02:26 | **janidabarney**: Fairy Bat Dragon (FR) | **Sunshinesylveon11**: Blue Dog (FR), Ride-A-Pet Potion ×13, Crab (N) |
-| 02:26 | **itspartytime097**: Snowshoe Hare ×18 | **Neffiesalt00**: Fly-A-Pet Potion |
-| 02:26 | **Amiti63920**: Crystal Egg ×18 | **paedyn_kai7**: Ride-A-Pet Potion |
-| 02:26 | **Https_lenaa0**: Cryptid, Balloon Unicorn (FR), Ride-A-Pet Potion ×2, Spring Bunny Nose | **Sabonadil5**: Cryptid (NR), Chocolate Dutch Guinea Pig (M) |
-| 02:26 | **Amiti63920**: Crystal Egg ×17, Cracked Egg | **NE0M3T4LS0N1C**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
