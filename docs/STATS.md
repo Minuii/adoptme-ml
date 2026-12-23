@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 12:56 UTC by the scrape workflow._
+_Updated 2026-12-23 13:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 12:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 75,265 | 2026-12-23T12:55 |
-| elve | 43 | 84,519 | 2026-12-23T12:55 |
+| amvgg | 43 | 75,445 | 2026-12-23T13:01 |
+| elve | 43 | 84,573 | 2026-12-23T13:01 |
 
-## AMVGG completed trades: 210,313 total
+## AMVGG completed trades: 210,336 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 2,152 |
+| 2026-12-23 | 2,175 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 12:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:55 | **qwe_550w**: Fairytale Egg ×18 | **anutik_awesome**: Hamster |
-| 12:55 | **matchapanda12**: Bready Necklace | **hnaazr**: Snow Globe Box ×18 |
-| 12:55 | **fyfybaby684**: Grim Dragon (FR) | **qwe_550w**: Werewolf (FR) |
-| 12:55 | **Leon334087**: Amethyst Penguin | **Itz_irchik2**: Dalmatian (FR) |
-| 12:55 | **IWantBGSPets1234**: Werewolf (FR), Ride-A-Pet Potion | **qwe_550w**: Candyfloss Chick (FR) |
-| 12:55 | **brawlstar_221133**: Moonbeam Butterfly (M) | **Rryiiaaaoo**:  |
-| 12:55 | **SkaterPlayzQueen2016**: Mule, Kitsune (FR), Firefly ×2, Karate Gorilla, Business Monkey ×3, Peach Owl ×2, Guardian Lion (R), Peacock (R), Yeti (R), Pink Betta Fish, Reindeer Dragon (R) | **Maririna777**: Yeti (MFR) |
-| 12:51 | **Wolfcolina**: Candyfloss Chick (R) | **OnlyMeOlia**: 2022 Birthday Cake |
-| 12:51 | **alenaa12122**: Pig, Ride-A-Pet Potion ×3 | **PARAZITKA14888**: Munchkin Cat |
-| 12:51 | **NE0M3T4LS0N1C**: Christmas Pudding House | **ttsambabs01**: Fairytale Egg ×10 |
-| 12:51 | **katya_dura781**: Frost Fury (FR) | **hopesq1**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 12:51 | **Phoenix_Goddess0**: Axolotl (FR) | **XxM15_xX**: Fly-A-Pet Potion |
-| 12:51 | **Phoenix_Goddess0**: Snowy Cookie ×10 | **planktond09041**: Ride-A-Pet Potion |
-| 12:51 | **clalouetciedh**: Three Blind Mice ×12 | **a1ramssitt4**: Ride-A-Pet Potion |
-| 12:51 | **Ninja505303**: Goose (FR), Strawberry Shortcake Bat Dragon (FR), Turtle (FR), Kangaroo (R), Turtle (R) | **Mary_Jullyy**: Crow (FR) |
+| 13:01 | **qxzwo0**: Unicorn Horn, Rain Cloud Hat, Goth Shoes, Banana Hat, Ride-A-Pet Potion ×4 | **Yasaas13**: Goose (FR) |
+| 13:01 | **itsbeaspeciale**: Goose | **slllp080209**: 2022 Birthday Cake ×2 |
+| 13:01 | **kttyghoulx**: Nebula Snake (N) | **kourabies31415**: Candy Cane Mega Neon Paint |
+| 13:01 | **Lelofien**: Chocolate Chip Bat Dragon (FR) | **nuggets0162**: Candy Cane Snail (MR), Ram (MR) |
+| 13:01 | **fisyach**: Field Mouse (NR) | **SkaterPlayzQueen2016**: Candicorn (FR) |
+| 13:01 | **xR0S4Xx**: Shark Puppy (FR) | **JayceY86**: Arctic Fox (FR), Ride-A-Pet Potion ×2 |
+| 13:01 | **Copyology**: Cow (FR), Turtle (FR) ×2 | **jokemareirm56**: Matcha Cat (MR), Fly-A-Pet Potion |
+| 13:01 | **ZenRaion**: Cow (NR), Frost Fury (NFR), Kangaroo (NFR), Turtle (FR), Turtle (NFR) | **Zolombo7**: Owl (FR) |
+| 13:01 | **hyr9fw**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (FR), Arctic Fox | **KiaXias**: Turtle (NFR) ×3 |
+| 13:01 | **V3natordZBoltL123618**: Wood Pigeon (N) | **xXLove_SunWukongXx**: Goat |
+| 13:01 | **RBstela**: Candicorn (R), Arctic Fox | **vlados_krash**: Tortuga de la Isla (NFR) |
+| 13:01 | **shevqn**: Pupcicle (N) | **Deezpois**: Fly-A-Pet Potion |
+| 13:01 | **Sharkpuppytofrost**: Violet Butterfly (N) | **albina_52uwu**: Fly-A-Pet Potion ×3 |
+| 13:01 | **syavcas**: Kangaroo (FR) | **MapleLull**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion |
+| 13:01 | **Illitfofasbr2**: Arctic Reindeer (FR) | **alwaysaspy07**: Cupid Dragon (NFR), Strawberry Tortle |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
