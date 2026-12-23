@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 21:26 UTC by the scrape workflow._
+_Updated 2026-12-23 21:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 21:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 93,473 | 2026-12-23T21:26 |
-| elve | 43 | 104,488 | 2026-12-23T21:25 |
+| amvgg | 43 | 93,612 | 2026-12-23T21:31 |
+| elve | 43 | 104,532 | 2026-12-23T21:31 |
 
-## AMVGG completed trades: 212,660 total
+## AMVGG completed trades: 212,683 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 4,499 |
+| 2026-12-23 | 4,522 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 21:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:26 | **hugsformy_sisfinjaa**: Dragonfruit Fox, Dango Penguins (R) | **vinorond**: Reindeer Dragon (M) |
-| 21:26 | **FLUFFFY_MCPE**: Dragon (NFR) | **pro_girl242424**: Ride-A-Pet Potion |
-| 21:26 | **CoolSomeboy38**: Reindeer Dragon ×18 | **notcaiti**: Fly-A-Pet Potion |
-| 21:26 | **FLUFFFY_MCPE**: Golden Albatross (FR) | **Tree092109**: Ride-A-Pet Potion |
-| 21:26 | **Cosmo_syx**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion, Chocolate Dutch Guinea Pig | **karakyla20**: Rain Cloud Hat |
-| 21:26 | **FLUFFFY_MCPE**: Winged Horse (FR) | **Tree092109**: Ride-A-Pet Potion |
-| 21:26 | **Hero_Mystic850**: Strawberry Hatchlings (NR) | **Siren_AriaBlaze**: Turtle (FR), General Sheepdog (MFR) |
-| 21:26 | **ashleyzxx6**: Sakura Spirit (R), Ram (N) | **Ab0rx**: Arctic Fox (FR) |
-| 21:26 | **Lenny_Isales777**: Turtle (MFR), Cow (NFR), Turtle, Ride-A-Pet Potion ×2 | **Diec19Nuevec**: Owl (FR) |
-| 21:26 | **Angel_cute1339**: White Chef Hat, Glamicorn Purse Pet, Gold Circle Glasses | **pporcelainangel**: Ride-A-Pet Potion |
-| 21:26 | **aurafarmer676742**: Dalmatian (FR), Ride-A-Pet Potion | **marq6x**: Goose (FR), Border Collie (R) |
-| 21:26 | **JasperCJ161**: Cabbit (FR), Fly-A-Pet Potion | **fireworkspi**: Tilcayo (N) |
-| 21:26 | **iiiPinkyBlossomx**: Crystal Egg ×18 | **CandyBear373**: Ride-A-Pet Potion |
-| 21:26 | **KebabchikNoRu**: Baby Basket Stroller, Reindeer Stroller | **pporcelainangel**: Fly-A-Pet Potion |
-| 21:26 | **LaraIphone16e**: Feesh | **KOTbl_BOuTEL1**: Arctic Hare, Black-Footed Ferret (N) |
+| 21:31 | **is_Hector**: Turtle (NFR), Arctic Fox (FR), Tuxedo Cat (MR) | **Diec19Nuevec**: Cow (NFR) |
+| 21:31 | **mironlol24**: Dodo (MFR), Kangaroo (FR), Cabbit (FR), Jellyfish (R) | **Moe_Meow**: Dalmatian (FR) |
+| 21:31 | **DuccNuclear**: Amami Rabbit (M), Tasmanian Devil (M), Onza (M), Dragonfruit Fox (M), Kid Goat (M), Chihuahua (N), Pet Handler Pro Certificate ×2 | **Diec19Nuevec**: Turtle (NFR) |
+| 21:31 | **mk1qez**: Munchkin Cat, Irish Water Spaniel (R), Flaming Fox (R) | **Pridify**: Ring-Tailed Lemur (NR) |
+| 21:31 | **teryyyrttgfy**: Unicorn Backpack | **preppi268**: Ride-A-Pet Potion ×4 |
+| 21:31 | **alex2299292_gamer**: Ride-A-Pet Potion ×17 | **katy_cat1590**: Candicorn (FR) |
+| 21:31 | **AhHU0**: Balloon Unicorn (MFR) | **Marilynbrandt662**: Frost Dragon (FR) ×6, Cow (FR), Fly-A-Pet Potion |
+| 21:31 | **Amelia_another**: Diamond Ladybug (R) | **Tree092109**: Ride-A-Pet Potion |
+| 21:31 | **egoohated**: Butter Knife, Chimney Hat, Monkey (N) | **Tree092109**: Thinking Hat |
+| 21:31 | **Rin_It0sh1DM**: Unicorn (MFR), Tilcayo | **Diec19Nuevec**: Fairy Bat Dragon (FR) |
+| 21:31 | **Themiguels6**: Strawberry Tortle (N) | **IMAO_Kiy23ALT**: Polar Bear (MFR), Ride-A-Pet Potion ×4 |
+| 21:31 | **meldoann**: Ride-A-Pet Potion | **Mahogany_cheese**: Candyfloss Mega Neon Paint |
+| 21:31 | **P0PST4Rzzz1**: Haetae (FR) | **Dodkskdhjd**: Cryptid (FR) |
+| 21:31 | **YeleTale**: Flaming Fox | **AJphantomisheree**: Fly-A-Pet Potion |
+| 21:31 | **YeleTale**: Retired Egg ×5 | **picxy_gone3**: Paint Sealer |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
