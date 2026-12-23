@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 06:16 UTC by the scrape workflow._
+_Updated 2026-12-23 06:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 06:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 62,453 | 2026-12-23T06:15 |
-| elve | 43 | 69,673 | 2026-12-23T06:16 |
+| amvgg | 43 | 62,788 | 2026-12-23T06:26 |
+| elve | 43 | 70,194 | 2026-12-23T06:25 |
 
-## AMVGG completed trades: 209,208 total
+## AMVGG completed trades: 209,235 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 1,047 |
+| 2026-12-23 | 1,074 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 06:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:15 | **Rayv_S**: Haetae (FR), Spring Bunny Hood, Ride-A-Pet Potion | **Pxrozcoyg**: Hedgehog (FR), Munchkin Cat (N) |
-| 06:15 | **IRANIHKAK**: Sugar Glider (R), Burger Bear (N), Fossil Egg | **kateloraine02**: Cow (FR) |
-| 06:15 | **Babyofy5**: Alpaca (FR) | **Containeringranch**: Strawberry Hatchlings (FR), Strawberry Hatchlings ×2, Strawberry Penguin (FR), Strawberry Penguin, Ride-A-Pet Potion, Show Pony (M) |
-| 06:15 | **Sirswagalishsus**: Strawberry Hatchlings ×3 | **luiscae3**: Turtle (FR) |
-| 06:15 | **nyanqwix**: Mummy Spider (MR) | **Gewliksik**: Ride-A-Pet Potion |
-| 06:15 | **i6so1**: Strawberry Shortcake Bat Dragon (NFR), Shark (NFR) | **FifuJr282**: Cow (R), Goose, Turtle (FR) |
-| 06:15 | **Ioreliar**: Cryptid (NFR), Bush Elephant | **TERENZ_OMG**: African Wild Dog (FR), Cryptid (R) |
-| 06:15 | **Brooklyn13177**: Fly-A-Pet Potion | **XEllie_12P**: Lebkuchilla ×2 |
-| 06:15 | **deathhrosee**: Scarebear (N) | **Huge_Soda**: Fly-A-Pet Potion ×2 |
-| 06:15 | **aumanpu**: Tilcayo | **ghosty_persona**: Fly-A-Pet Potion ×5 |
-| 06:15 | **Elmasinsano_392**: Ghost Dog (N) | **laycakees**: Fly-A-Pet Potion ×2 |
-| 06:15 | **guest3454_07**: Lion Cub (R) | **Iaeko**: Cozy Cabin |
-| 06:15 | **Dinkarrt**: Harp Seal, Puffer Fish, Ghost Bunny | **laycakees**: Fly-A-Pet Potion ×2 |
-| 06:15 | **Shr0binson**: Reindeer Dragon ×14 | **Vexvzr**: Ride-A-Pet Potion |
-| 06:15 | **YerlyDiSar45**: Reindeer Dragon ×3 | **Ririlewis67**: Dango Penguins |
+| 06:26 | **benjikza**: Owl (FR), Arctic Reindeer (FR), Kangaroo (R), Ride-A-Pet Potion ×2 | **mae_loveuwu**: Frost Dragon (FR) |
+| 06:26 | **zxl0106**: Ride-A-Pet Potion ×4 | **xwyqnp**: Santa Hat |
+| 06:26 | **love4yew**: Strawberry Tortle (NFR), Strawberry Hatchlings (FR) | **LadyHappyHamsterPlay**: Jester Dragon (MFR) |
+| 06:26 | **megaicyporcupine**: Komodo Dragon (M), Monkey (MFR), Ladybug (MR), Magma Snail (M), Penguin (MR), Evil Basilisk (MFR), Red Panda (MFR), Sloth (NFR) | **youchi_nagi**: Panda (MFR) |
+| 06:26 | **Arzi_playz**: Ride-A-Pet Potion, Lunar White Tiger (N), Reindeer Dragon (N) | **Brxtvnny**: Fly-A-Pet Potion |
+| 06:26 | **itsGabriel_lucky682**: Reindeer Dragon ×14 | **AndresPatato**: Ride-A-Pet Potion |
+| 06:26 | **skyeeeeeeeee_999**: Turtle (NFR) | **littlepupishew_UnU**: Arctic Reindeer (FR) |
+| 06:26 | **ffeih02**: Fly-A-Pet Potion, Lebkuchilla | **Elmasinsano_392**: Puffer Fish ×2 |
+| 06:26 | **koko_di123**: Cow (NFR), Siamese Cat (R) | **sleepin9irl**: Arctic Reindeer (FR) ×2 |
+| 06:26 | **Ameprosita_5**: Ride-A-Pet Potion, Alien Eyes Hat | **Vampxx2449**: Fly-A-Pet Potion |
+| 06:26 | **HOUSEPARTY9809**: Parrot (FR) | **CuentaFake_84**: Goose, Peppermint Penguin (R), Shark Puppy (FR), Goat (R), Irish Water Spaniel (R), Goat, Jekyll Hydra (FR), Fairy Bat Dragon (R), Caelum Cervi (FR) |
+| 06:26 | **bytsaremyfavourute**: Albino Monkey (MFR), Hyena (R) | **ContentOtter9075**: Glormy Leo (MFR), Happy Clam (MFR), Candy Hare (MFR) |
+| 06:26 | **itspartytime097**: Snow Globe Box ×18 | **babycaupcakes**: Ride-A-Pet Potion |
+| 06:26 | **meldoann**: Harp Seal, Ride-A-Pet Potion, Pet Handler Pro Certificate | **adoptmejourney83**: Spring Bunny Hood |
+| 06:21 | **Tone_ton2**: Dalmatian (FR), Fly-A-Pet Potion | **HOONMINLIXGYU**: Turtle (FR), Peppermint Penguin (FR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
