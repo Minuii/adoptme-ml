@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 09:55 UTC by the scrape workflow._
+_Updated 2026-12-23 10:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 09:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 69,532 | 2026-12-23T09:55 |
-| elve | 43 | 77,966 | 2026-12-23T09:55 |
+| amvgg | 43 | 69,701 | 2026-12-23T10:01 |
+| elve | 43 | 77,993 | 2026-12-23T10:01 |
 
-## AMVGG completed trades: 209,776 total
+## AMVGG completed trades: 209,794 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 1,615 |
+| 2026-12-23 | 1,633 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 09:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:50 | **YuroMiyuk1**: Onza (M), Mexican Wolf (M), Black Rhino (M) | **zalianns**: Fly-A-Pet Potion |
-| 09:50 | **mediocrebaddiese**: Strawberry Shortcake Bat Dragon (MFR), Spring Bunny Hood, Moose Calf (R), Pink Cat Ear Headphones | **qwtalia**: Cryptid (NFR), Strawberry Shortcake Bat Dragon (NFR) |
-| 09:50 | **Evaaster**: Shrew (FR), Pig (R), Siamese Cat (R) | **R33_gl**: Cabbit (FR) |
-| 09:50 | **aloiv484**: Fly-A-Pet Potion ×3 | **realacckeira8v**: Groundhog, Spring Bunny Feet |
-| 09:50 | **eliminatedrivalslxs**: Pupcicle, Pain au Chat | **dandys_lion**: Bready Necklace |
-| 09:50 | **cgfhfjdh**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **COCAL_941**: Ring-Tailed Lemur |
-| 09:50 | **Lizyn4kaa**: Turtle (FR), Fly-A-Pet Potion ×6 | **flower_1851**: Cow (FR) |
-| 09:50 | **Adm_lovelov3**: Pig (FR), Ride-A-Pet Potion ×2, Red Dutch Guinea Pig | **R2_D23011**: Candicorn |
-| 09:50 | **sasuska_22825**: Unicorn (NFR) | **Dazzling_hazel**: Ride-A-Pet Potion ×5 |
-| 09:50 | **Gillit_ariii**: Ram (M), Fly-A-Pet Potion | **kennybear143**: Turtle (R) |
-| 09:50 | **s0larzxxxx**: Sushi Penguin (MFR) | **the_gido9fan2**: Golden Walrus (MFR), Ride-A-Pet Potion ×2 |
-| 09:50 | **mae_loveuwu**: Fly-A-Pet Potion ×9, Sunglider | **roblox_user_2842597216**: Elephant (FR) |
-| 09:50 | **Mason_lol424**: Candicorn (MFR), Caelum Cervi (NFR) | **cxltwaste**: Balloon Unicorn (FR) |
-| 09:50 | **GABYPLAZES**: Parrot (NFR), Fly-A-Pet Potion | **brbrpatapimmm310**: Turtle (NFR), Siamese Cat (R) ×3, Rainbow Maker, Cow (NFR), Candyfloss Chick (FR), Kangaroo, Candicorn (R), Bat Backpack |
-| 09:50 | **Itsbigg2**: Cow (FR), Amami Rabbit (N), Amami Rabbit ×3, Fly-A-Pet Potion | **Toonie_Loonie67**: Albino Monkey (FR), Zombie Wolf (MFR) |
+| 10:01 | **Arcyyicyy**: Arctic Reindeer (M) | **LilithCGEye**: Mini Pig (MFR) |
+| 10:01 | **NathanPlayz83**: Apple Owl | **pankrasiia**: Paint Sealer ×10 |
+| 10:01 | **pankrasiia**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion | **xaoichaanx**: Munchkin Cat |
+| 10:01 | **Evaaster**: Yeti (NR) | **Jkuroma**: Ride-A-Pet Potion ×3 |
+| 10:01 | **obv1viella0**: King Penguin, Pain au Chat, Pink Betta Fish, Deathstalker Scorpion, Ghost Chick, Clover Cow, Kappakid (NFR), Koi Carp, Narwhal | **Adrianabillie77**: Millionaire Mansion |
+| 10:01 | **vanistillhere**: Cow (FR) | **hi8186571**: Candicorn (FR), Candicorn (R), Ride-A-Pet Potion ×2, Paint Sealer |
+| 10:01 | **rovincer4567**: Ride-A-Pet Potion, Dire Wolf (MFR) | **Zxynbca0**: Mochi Meow (MFR) |
+| 10:01 | **evilcatsgomeow**: Parrot (FR), Giant Panda (R), Mermicorn | **xlottiex3x**: Hedgehog (FR), Diamond Butterfly (FR), Orchid Butterfly, Strawberry Shortcake Bat Dragon (FR), African Wild Dog (R) |
+| 10:01 | **IXaviq**: Siamese Cat | **cinnoman_k1ss**: Tiny Wings, Munchkin Cat |
+| 10:01 | **ksenoTopnew**: Dragon ×4, Purrowl ×3, Skelicorn ×2, Zodiac Minion Chick | **s6tzx**: Ride-A-Pet Potion |
+| 10:01 | **Amiti63920**: Reindeer Dragon ×12 | **s6tzx**: Ride-A-Pet Potion |
+| 10:01 | **RobloxIsLif3z**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **s6tzx**: Aussie Egg |
+| 10:01 | **cya_adoptmechallange**: Fly-A-Pet Potion ×3 | **CharleneAngel23**: Unicorn (NFR) |
+| 10:01 | **lavenexx_xx**: Walrus ×6, Tasmanian Tiger ×3, Stingray ×4, Maleo Bird, Dugong, Beluga Whale, Ash Zebra, Aye Aye | **MapleLull**: Ride-A-Pet Potion |
+| 10:01 | **PrisonLifePro106**: Peppermint Penguin (FR), Turkey, Ride-A-Pet Potion ×3 | **KotMonster7**: Kangaroo (NFR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
