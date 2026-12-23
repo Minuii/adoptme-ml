@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 02:31 UTC by the scrape workflow._
+_Updated 2026-12-23 02:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 02:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 54,845 | 2026-12-23T02:31 |
-| elve | 43 | 61,532 | 2026-12-23T02:31 |
+| amvgg | 43 | 55,167 | 2026-12-23T02:41 |
+| elve | 43 | 62,020 | 2026-12-23T02:40 |
 
-## AMVGG completed trades: 208,600 total
+## AMVGG completed trades: 208,607 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 439 |
+| 2026-12-23 | 446 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,6 +39,13 @@ _Updated 2026-12-23 02:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:41 | **lookmyprofile61**: Cryptid, Fly-A-Pet Potion ×3 | **LegendaryGal10**: Evil Unicorn (FR) |
+| 02:41 | **Its0bvsteph**: Frost Unicorn (MFR) | **vlxxpire**: Cow (FR) ×2, Cow (R), Fairy Bat Dragon, Lebkuchilla ×6, Chihuahua ×2 |
+| 02:41 | **Ayoo_Lara**: Dango Penguins | **itspartytime097**: Snowshoe Hare ×18 |
+| 02:41 | **donnotinteract**: Candicorn (R) ×2, Ride-A-Pet Potion | **XxelinaXx_gamer**: Cow |
+| 02:41 | **lucyrexhd1**: White Choccybunny (M) | **v1rtu4lfangz**: Bunny Swirl |
+| 02:36 | **saad4eever**: Bat Dragon, Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Latte Kitsune | **ben_nontawat**: Parrot (MFR) |
+| 02:36 | **comfyxsundazx**: Pupcake (MFR), Cow Calf (MFR), Capybara (R), Capybara ×3 | **OceanWxves0_0**: Capybara (MFR) |
 | 02:31 | **VIX0IN**: Siamese Cat (R) | **Doggylovertucker**: Great Pyrenees (MFR) ×2 |
 | 02:31 | **90andproud**: Pom Pom Lemming ×18 | **Banquitogamer025**: Fly-A-Pet Potion |
 | 02:31 | **mvuneco**: Tiny Wings, Toaster Hat, Spring Bunny Hood | **iaMatthieu1**: Siamese Cat |
@@ -47,13 +54,6 @@ _Updated 2026-12-23 02:31 UTC by the scrape workflow._
 | 02:26 | **acciomass**: Reindeer Dragon ×13 | **llovesagee**: Ride-A-Pet Potion |
 | 02:26 | **GlitterFartsx1**: Candicorn (MFR), Strawberry Hatchlings, Field Mouse (R), Pet Handler Pro Certificate | **Arcyyicyy**: Cryptid (FR), Alpaca (R) |
 | 02:26 | **lildaminii**: Candicorn (FR) | **BlockGiga305**: Pet Handler Pro Certificate ×9 |
-| 02:26 | **akaMichxxx**: Frost Dragon (FR), Goose | **JxLaYx**: Parrot (NFR) |
-| 02:26 | **sailorguardain**: Giraffe (FR), Shark Puppy (MFR), Giant Panda (NFR), Jekyll Hydra (NFR), Cabbit (FR), Christmas Pudding Pup (MFR), Frostbite Bear | **electrolytia**: Frost Dragon (MFR) |
-| 02:26 | **ILove_OR3OS**: Rose Dragon, Slime, German Shepherd | **Astra_nov**: Honey Badger |
-| 02:26 | **Playxic**: Fly-A-Pet Potion | **5kxfAsh**: Pet Handler Pro Certificate |
-| 02:26 | **hjjjhjjyyj**: Harp Seal (MR), Alley Cat (MFR), Chocolate Dutch Guinea Pig, Pet Handler Pro Certificate | **0llxiCarlosAlexander**: Cow (NFR) |
-| 02:26 | **allulnya**: Gemstone Egg ×4 | **dian_diW**: Fly-A-Pet Potion |
-| 02:26 | **PrincezzNatty**: Candy Cane Snail (MR), Ride-A-Pet Potion | **MissAshantiDiorrr**: Elephant |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
