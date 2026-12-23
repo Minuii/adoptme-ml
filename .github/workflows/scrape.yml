@@ -70,6 +70,19 @@ jobs:
           done
           python3 scraper.py stats
           bash .github/commit_data.sh trades
+      # Offers and trades are moving to their own repo (Minuii/adoptme-data). Until the switch they are saved in both; a
+      # failure here only warns, because this repo still has everything and the next run copies it again.
+      - name: Data repo
+        id: data_repo
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          repository: Minuii/adoptme-data
+          ssh-key: ${{ secrets.DATA_REPO_KEY }}
+          path: adoptme-data
+      - name: Save offers and trades there too
+        if: steps.data_repo.outcome == 'success'
+        run: bash .github/mirror_data.sh || echo "::warning::could not copy offers and trades to the data repo; the next run will"
       # Last, so data is always committed first: fails the run (GitHub emails the owner) if a collector has gone quiet.
       - name: Check every collector is still bringing data
         run: python3 scraper.py health

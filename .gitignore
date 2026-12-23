@@ -13,3 +13,4 @@ site/traded.json
 site/offers/
 results/calib_preds_*.csv.gz
 .cache/
+adoptme-data/
