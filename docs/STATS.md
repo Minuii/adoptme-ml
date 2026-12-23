@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 18:26 UTC by the scrape workflow._
+_Updated 2026-12-23 18:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 18:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 86,945 | 2026-12-23T18:26 |
-| elve | 43 | 97,372 | 2026-12-23T18:25 |
+| amvgg | 43 | 87,101 | 2026-12-23T18:30 |
+| elve | 43 | 97,421 | 2026-12-23T18:31 |
 
-## AMVGG completed trades: 211,783 total
+## AMVGG completed trades: 211,784 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 3,622 |
+| 2026-12-23 | 3,623 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,6 +39,7 @@ _Updated 2026-12-23 18:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 18:30 | **rbxnastyw**: Strawberry Hatchlings ×2, Arctic Fox, Fly-A-Pet Potion ×2, Leopard Shark, Clover Cow (N), Sushi Penguin, Ride-A-Pet Potion | **v6xion**: Cow (FR) |
 | 18:26 | **princesspeachlover_1**: Bat Dragon (FR), Polar Bear (NR), Ice Cream Cone Hat ×2, Spring Bunny Hood | **PuhonaBeri**: Frost Dragon (FR) ×3 |
 | 18:26 | **kakashk2335**: Fly-A-Pet Potion | **KebabchikNoRu**: Snowy Cookie (N), Snowy Fox ×3 |
 | 18:26 | **everyoneisbiggg**: Candyfloss Chick (MFR), Strawberry Penguin (MFR), Diamond Albatross (MFR), Hero Gibbon (MFR), Jester Dragon (MFR), Peppermint Penguin, Kelp Captain (MFR), Puffer Fish (M), Candicorn (R), Strawberry Tortle (FR), Rain Cloud Hat, Unicorn Horn, Water Rabbit (MFR), Moon Rabbit (MFR), Amami Rabbit (MFR), Lebkuchilla (N) ×2 | **pacho_229**: Cryptid (MFR) |
@@ -53,7 +54,6 @@ _Updated 2026-12-23 18:26 UTC by the scrape workflow._
 | 18:26 | **Wolf_milena50**: Pilot Gull (M), Galapagos Sea Lion (M), Diamond Griffin, Purrowl | **AlisaQwenl**: Ride-A-Pet Potion |
 | 18:26 | **kolbasca_top**: Pet Handler Pro Certificate | **PiieCubby**:  |
 | 18:26 | **sleepy_s0ren**: Phoenix (R), Cracked Egg | **fofafofalindinha123**: Ride-A-Pet Potion |
-| 18:26 | **heartvgracee**: Fly-A-Pet Potion, River Otter (M) | **4RTDEC00**: Biodome Home |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
