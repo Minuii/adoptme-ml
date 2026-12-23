@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 01:46 UTC by the scrape workflow._
+_Updated 2026-12-23 01:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 01:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 53,242 | 2026-12-23T01:45 |
-| elve | 43 | 59,660 | 2026-12-23T01:45 |
+| amvgg | 43 | 53,563 | 2026-12-23T01:55 |
+| elve | 43 | 60,240 | 2026-12-23T01:55 |
 
-## AMVGG completed trades: 208,482 total
+## AMVGG completed trades: 208,507 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 321 |
+| 2026-12-23 | 346 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 01:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:45 | **xNEWPERSPECTIVEx**: Blue Egg, Elephant (N), Pink Cat (NFR), Candyfloss Chick, Flamingo (R) ×2, Flamingo, Kangaroo (R) ×2, Meerkat (NFR), Lion (FR), Turtle (FR) | **omniprese_nt**: Frost Dragon (FR) |
-| 01:45 | **Zukosaysloveurself**: Tilcayo, Duck Scooter | **CookiePie_9**: Arctic Fox (FR) |
-| 01:45 | **0Maiass0**: Siamese Cat (NFR), Cow (FR), Sea Slug, Skelicorn (M) | **Niarsom4589**: Haetae (FR) |
-| 01:45 | **Siredkatty**: Hedgehog (FR) | **Yn2kz**: Candyfloss Chick (NFR) |
-| 01:45 | **20O2_s**: Pet Handler Pro Certificate | **TR0LLIES2**: Diamond Hamster, Griffin |
-| 01:45 | **moon_braxton**: Billy Goat (MFR) | **CoastLune**: Mongoose (MFR), Dugong (MFR), Badger (MFR), Camel (MFR) |
-| 01:45 | **Gianluca774**: Ride-A-Pet Potion ×2 | **123Itz_Charlotte**: Purrowl (M) |
-| 01:45 | **CrankyCrowx**: Long Ermine Sticker | **thim_chest90**: Wet Owl Sticker |
-| 01:45 | **junov1i**: Peppermint Penguin (MFR) | **sar1ahkn1ght**: Sugar Glider (MFR) |
-| 01:45 | **rainthatxx**: Candicorn | **maryjanezz04**: Ride-A-Pet Potion ×16 |
-| 01:45 | **just_atrollhere**: Pet Handler Pro Certificate ×7, Ride-A-Pet Potion ×4 | **mamiiangeeeee**: Candicorn (R) |
-| 01:45 | **iaMatthieu1**: Balloon Unicorn (FR), Rainbow Dragon (N) | **Franciscobson**: Rainbow Maker ×2, Aussie Egg ×2 |
-| 01:45 | **vcxitb_new**: Munchkin Cat (MFR) | **landenc9970i**: Ice Wolf (MFR), Arctic Fox (R), Glacier Kitsune (FR), Matcha Cat, Copycat (FR), Lion, Royal Mistletroll (NFR) |
-| 01:45 | **RoboshiRobot**: Bunny Swirl (NR), Mochi Meow (N) | **nicolyi525**: Flash Weasel |
-| 01:45 | **Shhdhehdneirjndnd**: Frost Dragon (NFR) | **Dima_98909**: Cerberus (MFR), Crow (FR) ×2, German Shepherd (MFR), Moose Calf (MFR), Chocolate Dutch Guinea Pig (MFR), Tiny Wings, Mechapup (FR), Glacier Kitsune (FR), Snow Globe Box |
+| 01:55 | **d4rlingjazzy**: Lion, Ride-A-Pet Potion | **felonypaws**: Red Dutch Guinea Pig, Chocolate Dutch Guinea Pig ×2, S'mores Raccoon ×2, Leopard Cat (N), Lamb (R), Aurora Fox, Pupcicle ×3 |
+| 01:55 | **PotatoMode_On**: Sea Slug (MFR) | **GrindAccount_N1**: Royal Mistletroll (MFR), Jousting Horse (MFR) |
+| 01:55 | **Dogcat9_998**: Goose (FR), Mini Pig (FR), Arctic Fox (FR), Mule | **vh4unted**: Goose (NFR) |
+| 01:55 | **Pipe_Welder**: Parrot (FR), Fairy Bat Dragon (NFR), Cabbit (FR), Frost Fury (NFR) | **CuentaFake_84**: Frost Dragon (FR) |
+| 01:55 | **DontCallMe2nd**: Paint Sealer ×13 | **daskin001rus**: Ride-A-Pet Potion |
+| 01:55 | **deutsche_kart0ffell4**: Rain Cloud Hat, Tiny Wings, Frost Dragon (MFR), Parrot (FR) | **artloveraa1**: Owl (MFR) |
+| 01:55 | **rei1na3**: Mini Pig (FR) | **Cupcakee_Cat**: Chocolate Dutch Guinea Pig (MFR), Unicorn Horn |
+| 01:55 | **xkurt_prox**: Parrot (FR) | **leila_adm**: Haetae (FR) ×2 |
+| 01:55 | **Fangx_moon**: Tilcayo, Arctic Fox, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Peyton_kitty1010**: Zombie Wolf (MFR) |
+| 01:55 | **ilovemiesposito**: Harp Seal | **rqyyzz**: Chihuahua ×6 |
+| 01:55 | **L_person21**: Tio De Nadal, Diamond Albatross (R) ×2, Bald Eagle (R) | **ccryingsorrows**: Black-Chested Pheasant (R), Black-Chested Pheasant |
+| 01:55 | **amirixie**: Waffle Wyrm (NR), Tegu (M) | **robloxcoolplayer0123**: Ride-A-Pet Potion |
+| 01:55 | **Mochi_isthebestdogo**: Sushi Penguin (MFR), Happy Duckling (MFR) | **1m_0LD8**: Unicorn Horn, Pupcake (M), Ginger Cat (MFR) |
+| 01:55 | **amvggtradingalt9**: Copycat (M) | **Fabiros1214**: Unicorn (MFR), Tuxedo Cat (MFR), Pig (NR), Strawberry Hatchlings, Chocolate Dutch Guinea Pig (M) |
+| 01:55 | **Werewolves_74**: Ride-A-Pet Potion ×3 | **Megumi_hanabi**: Wing Hang Glider |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
