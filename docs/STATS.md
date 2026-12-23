@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 22:31 UTC by the scrape workflow._
+_Updated 2026-12-23 22:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 22:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 95,611 | 2026-12-23T22:31 |
-| elve | 43 | 106,754 | 2026-12-23T22:31 |
+| amvgg | 43 | 95,919 | 2026-12-23T22:41 |
+| elve | 43 | 107,380 | 2026-12-23T22:40 |
 
-## AMVGG completed trades: 212,883 total
+## AMVGG completed trades: 212,919 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 4,722 |
+| 2026-12-23 | 4,758 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 22:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:26 | **Anyawww07**: Ride-A-Pet Potion | **sugardollzs**: Crystal Egg ×18 |
-| 22:26 | **edgaar_rblx**: Silly Duck (MR) | **Nugget_Courtnee**: Penguin (MFR), Frog (MFR), Clownfish (MR), Leopard Cat (M), Mrs. Whiskerpips (M), Black-Footed Ferret (M), Ruddy Duck (M), Bison (M), Bunny (M) |
-| 22:21 | **llovejxnk**: Tiny Wings | **ShadowStar201848**: Pet Handler Pro Certificate ×4 |
-| 22:21 | **AAEDKJ**: Goose, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Paipapaprapaa**: Mini Pig |
-| 22:21 | **I1ch0**: Cotton Candy Hat, White Chef Hat | **Egyptianunicorn123**: Ride-A-Pet Potion |
-| 22:21 | **yggtf6yfrzr**: Polar Bear (MFR), Strawberry Shortcake Bat Dragon (FR), Ice Cream Cone Hat | **DalkRangerYt**: Evil Unicorn (FR) |
-| 22:21 | **PrincessA1496**: Reindeer Dragon ×15 | **Officialkitty2010**: Ride-A-Pet Potion |
-| 22:21 | **yangor_uzbek100**: Owl (FR), Parrot (FR), Cow (NFR), Mini Pig (FR), Cow (FR), Turtle (FR), Crocodile (FR) | **Geraldinek0**: Giant Panda (NFR) |
-| 22:21 | **shy0_X**: Harp Seal (MR) | **littleeharpseals**: 2022 Birthday Cake |
-| 22:21 | **Snejok_07**: Granny Wolf (M) | **Bl0ssom_adoptme**: Gemstone Egg |
-| 22:21 | **Snejok_07**: Ms. Muffet (M) | **Bl0ssom_adoptme**: Gemstone Egg |
-| 22:21 | **TheShayway111**: Bluebottle Fly (M), Boohoo (M), Starhopper (M), Fanghorn Tortoise (M), Count Slothula (M), Singularity Beetle (M), Royal Corgi | **joS2MASTER**: Goldhorn (MFR) |
-| 22:21 | **yu_kitu**: Munchkin Cat (NR), Meerkat, Goldfish (N) | **Miawkaaaaa**: Kangaroo (FR), Glormy Leo (NFR) |
-| 22:21 | **akaMichxxx**: Parrot (NFR), Silverback Gorilla (N), Arctic Fox, Strawberry Hatchlings | **AlinaAtRoblox**: Cabbit (MFR) |
-| 22:21 | **Shakal_pwq**: Ride-A-Pet Potion | **cbjuegn**: Stray Cat Dragon (N), Cattuccino (N) |
+| 22:36 | **ponyab1**: Kaijunior (M), Milk Choccybunny (M) | **AlisaQwenl**: Fly-A-Pet Potion |
+| 22:36 | **ElceePlaysAdoptMe**: Boohoo (M), Jumpscare (M) | **AlisaQwenl**: Pet Handler Pro Certificate |
+| 22:36 | **kaylamicmi**: Phoenix (NFR) | **colicfo**: Puffin ×2 |
+| 22:36 | **Backfr0mth3dead**: Turtle (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 | **YakubisoSon**: Cow (FR) |
+| 22:36 | **mitskipearl0**: Turkey (NR) | **autumns_altacc2**: Strawberry Hatchlings |
+| 22:36 | **nimalina463**: Zombie Wolf | **aff6ctionnn**: Puffer Fish |
+| 22:36 | **BestXhieu08**: Kangaroo (FR), T-Rex (NR), Ninja Monkey (R), Business Monkey (R) | **YakubisoSon**: Turtle (FR) |
+| 22:36 | **akdloma**: Fly-A-Pet Potion, Ride-A-Pet Potion | **RESTRlCTI0N**: Dancing Dragon |
+| 22:36 | **Malina_90247**: Ride-A-Pet Potion ×3, Tuxedo Cat, Pupcicle, Naga Dragon (FR) | **1Biahsz_altx**: Chocolate Dutch Guinea Pig ×3 |
+| 22:36 | **StinkyGiraffe03**: Jousting Horse (NFR), Chihuahua | **RESTRlCTI0N**: Black-Chested Pheasant (FR), Sugar Axolotl |
+| 22:36 | **RESTRlCTI0N**: Hedgehog (FR), Pig (R) | **JRowski2005**: Candicorn (NFR), Alpaca (R) |
+| 22:36 | **Hamishdogecool**: Harp Seal | **Sunfl0werBee17**: Crystal Egg ×18 |
+| 22:36 | **puuuurrrraaawww**: Ride-A-Pet Potion | **LagnerVove**: Rose Quartz Glow Mega Neon Paint ×2 |
+| 22:36 | **Osakana63**: Rainbow Dragon, Diamond Lavender | **lowerbunny**: Fly-A-Pet Potion, Ride-A-Pet Potion, Heart Bow |
+| 22:36 | **dinas_loverr**: Frost Fury (FR) | **XxxNotNeverx**: Unicorn (NFR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
