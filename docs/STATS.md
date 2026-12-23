@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 09:26 UTC by the scrape workflow._
+_Updated 2026-12-23 09:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 09:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 68,575 | 2026-12-23T09:26 |
-| elve | 43 | 76,844 | 2026-12-23T09:25 |
+| amvgg | 43 | 68,739 | 2026-12-23T09:31 |
+| elve | 43 | 76,884 | 2026-12-23T09:31 |
 
-## AMVGG completed trades: 209,714 total
+## AMVGG completed trades: 209,721 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 1,553 |
+| 2026-12-23 | 1,560 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,6 +39,13 @@ _Updated 2026-12-23 09:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:31 | **MartixYT_Polska**: Amami Rabbit | **Tusk_xxd**: Burger Bear |
+| 09:31 | **Ulianacat1000**: Cow (FR), Turtle (FR), Candicorn (R), Glormy Leo (N), Frost Fury (FR), Halloween White Ghost Dragon (FR), Lebkuchilla | **Alex949472**: Evil Unicorn (FR) |
+| 09:31 | **Bunny_189659**: Fly-A-Pet Potion ×14 | **alina39482**: Turtle (FR) |
+| 09:31 | **foramvggonlyy**: Red Squirrel (MFR) | **spwinkllfetti**: King Bee (MFR) |
+| 09:31 | **venomgamerpanda2011**: Super Saru Animated Sticker | **Nik6329c**: Lebkuchilla |
+| 09:31 | **lemons_7764**: Cabbit (NR), Cabbit (FR), Spring Bunny Hood, Spring Bunny Nose ×2 | **Mia_gianna5**: Balloon Unicorn (FR) |
+| 09:31 | **BrooklynToxicGam3r**: Fly-A-Pet Potion ×3 | **nessuroses**: Sushi Penguin (NFR) |
 | 09:26 | **lavenexx_xx**: Albino Bat, Australian Kelpie, Bee, Badger, Halloween White Skeleton Dog, Penguin, Stitches, Electric Hornet ×2 | **xxxmystical_vibezxxx**: Ride-A-Pet Potion |
 | 09:26 | **padrushka_romashka**: German Shepherd (MR), Strawberry Hatchlings (R), Strawberry Hatchlings, Fly-A-Pet Potion ×3, Pet Handler Pro Certificate | **angelina67238**: Strawberry Shortcake Bat Dragon (FR) |
 | 09:26 | **45rtt45**: Haetae, Ride-A-Pet Potion | **Musesmia**: Cryptid (FR) |
@@ -47,13 +54,6 @@ _Updated 2026-12-23 09:26 UTC by the scrape workflow._
 | 09:26 | **rheiven14**: Shadow Dragon Ducky (NR), Unicorn | **Jkuroma**: Ride-A-Pet Potion ×2 |
 | 09:26 | **Sendi_exx**: Hedgehog (FR) | **lamurrrrka**: Turtle (NFR), Kangaroo (R), Ring-Tailed Lemur (R) |
 | 09:26 | **Singxer**: Alpaca (R), Pig (FR), Pig (R), Pink Cat Ear Headphones | **pangshin**: Pig (MFR) |
-| 09:26 | **heruinss**: Ice Cream Cone Hat | **Nothingtoangoose**: Santa Hat |
-| 09:26 | **strawbearilatte**: Velocirooster (N) | **Snow_Girl123678**: Toaster Hat |
-| 09:26 | **adelee017**: Ride-A-Pet Potion ×17, Pet Handler Pro Certificate | **fightergaming11**: Kangaroo (FR) |
-| 09:26 | **Dontrymeomm**: Crocodile, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **o_nwn3**: Kangaroo (FR) |
-| 09:15 | **ljwempire777**: Goose (MFR), Silly Duck (MFR) | **HazelCircuit36**: Hot Doggo (MFR) |
-| 09:15 | **Shebby7771**: Burger Bear (MR) | **Kozumory**: Candy Hare (N), Dango Penguins |
-| 09:15 | **kiraaqqw**: Peppermint Penguin (FR), Sandwich Hat, Corndog Mustache | **blu3berr1z_areBlu3**: Cow (FR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
