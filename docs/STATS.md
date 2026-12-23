@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-23 04:41 UTC by the scrape workflow._
+_Updated 2026-12-23 04:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-23 04:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 43 | 59,187 | 2026-12-23T04:41 |
-| elve | 43 | 66,421 | 2026-12-23T04:40 |
+| amvgg | 43 | 59,365 | 2026-12-23T04:45 |
+| elve | 43 | 66,430 | 2026-12-23T04:45 |
 
-## AMVGG completed trades: 208,959 total
+## AMVGG completed trades: 208,974 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-23 | 798 |
+| 2026-12-23 | 813 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
@@ -39,21 +39,21 @@ _Updated 2026-12-23 04:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:41 | **killerman_xd1**: Crystal Egg ×18 | **barbiesdreamhousefan**: Ride-A-Pet Potion |
-| 04:41 | **bruh_677714**: Aurora Fox, Winter Fawn (MFR), Drake, Ride-A-Pet Potion | **NE0M3T4LS0N1C**: Frostbite Bear (FR) |
-| 04:41 | **iiCuque**: Albino Monkey (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion, Moose Calf | **higuysitskobe**: Parrot (FR) |
-| 04:41 | **AdamBawaaneh6**: Cow (NFR), Turtle (NFR), Kangaroo (NFR), Ram (MR), Kangaroo (R) | **Br00klynLightFlash**: Owl (R) |
-| 04:41 | **w_dvni**: Mini Pig (FR), Mini Pig (R), S'mores Raccoon (M), Bunny Swirl (MR) | **Br00klynLightFlash**: Mini Pig (NFR) |
-| 04:41 | **Brixer_Holder**: Ghost Bunny (MFR), Apple Owl | **S4R4S3G0**: Puffer Fish (MFR) |
-| 04:41 | **Br00klynLightFlash**: Cabbit (R), Cow (FR) | **Aeonne1380**: Rainbow Maker |
-| 04:41 | **P1nkteeth**: Tiny Wings, Snow Monkey (NFR) | **Hikonik**: Ice Cream Cone Hat ×2, Fly-A-Pet Potion ×4 |
-| 04:36 | **cadybug08**: Alley Cat (MFR), Munchkin Cat (MR), Goose (R), Alpaca (R), Warthog (M) | **StarkeeperzAlt**: Cryptid (NFR) |
-| 04:36 | **isabff_yt**: Toaster Hat, Spring Bunny Nose, Fly-A-Pet Potion ×5, Candy Hare ×2, Ride-A-Pet Potion ×3 | **MoMtobias**: Turtle (FR) |
-| 04:36 | **Ur_l0vexr**: Galaxy Explorer Helmet | **Varenkasizova**: Quokka |
-| 04:36 | **higuysitskobe**: Strawberry Tortle (M) | **Chowiwier**: Parrot (FR), Peppermint Penguin, Strawberry Hatchlings (N), Ice Cream Cone Hat ×2, Castle Hermit Crab (M) |
-| 04:36 | **itz_grigoriy**: Copycat ×3, Ride-A-Pet Potion ×6 | **NateTheOwlbear**: Candyfloss Chick (FR) |
-| 04:36 | **vc6ppp**: Brown Bear (R), Werewolf (R) | **NateTheOwlbear**: Apple Owl (MFR) |
-| 04:36 | **ImAFurryWhyNo**: Dalmatian (FR) | **elvqann**: Copycat (N), Great Pyrenees (MFR), Zombie Wolf (NR), Business Monkey (NR), Midnight Dragon (F), Werewolf (R), Turkey |
+| 04:45 | **cazzy123abc**: Alpaca, Cabbit (R) ×2, Goose ×2, Propeller Hat, Chocolate Chip Bat Dragon (FR) | **Traderie_Acc200**: Orchid Butterfly (NFR) |
+| 04:45 | **KinaToons**: Candicorn (R) | **2facedIove**: Black Springer Spaniel (MFR) |
+| 04:45 | **guiltykarryn**: Frost Fury (R), Strawberry Penguin (FR), Unicorn (NFR), Fly-A-Pet Potion ×2, Kangaroo (FR) | **shamiilovekyle**: Strawberry Shortcake Bat Dragon (FR) |
+| 04:45 | **tjandhannah34**: Rainbow Maker, Gold Crown | **Jadameigo**: Strawberry Shortcake Bat Dragon (FR), Frost Unicorn (R), Toaster Hat ×2, Field Mouse (R) |
+| 04:45 | **vmprsi**: Gold Circle Glasses | **Leo482xxx**: Paint Sealer |
+| 04:45 | **kdkejwjsjd**: Rainbow Maker, Goth Shoes, Sailor Cap | **Nothingtoangoose**: Queen Bee Slippers |
+| 04:45 | **SkyeFok_smart**: Albino Monkey (NFR), Strawberry Hatchlings, Unicorn | **ElMominos**: Arctic Reindeer (FR) |
+| 04:45 | **hhhauntedddd**: Purrowl (N), Ghost (N), Scarecrow (N) | **kokako113377**: Ride-A-Pet Potion |
+| 04:45 | **avtarwater**: Strawberry Hatchlings (NFR), Rain Cloud Hat | **Livxhze**: Mini Pig (FR) |
+| 04:45 | **naninaaa000**: Goose, Unicorn Horn, Tiny Wings, Fly-A-Pet Potion | **ItsMeClarissaWijaya**: Rainbow Maker |
+| 04:45 | **ImInKissland**: Ride-A-Pet Potion ×7 | **Myobap**: Many Mackerel (FR) |
+| 04:45 | **donnotinteract**: Hot Doggo (R), Fly-A-Pet Potion | **Rproroblo2012x**: Crocodile (FR), Turtle (FR) |
+| 04:45 | **zncxxq**: Seabed Creeper (M) | **Feni_doberkon**: Toaster Hat |
+| 04:45 | **K1ttyrenacuaja**: Chocolate Dutch Guinea Pig (N), Longhorn Cow (MR), Hippo (MR), Gecko (M), Dragonfruit Fox, Kiwi Kiwi, Nautilus, Flower Power Duckling, Amami Rabbit | **Sxull_Breakerz**: Chocolate Dutch Guinea Pig (MFR) |
+| 04:45 | **Itsmechair2**: Mini Pig (FR), Goose (FR), Ice Cream Cone Hat | **shina_china15**: Cryptid (FR) |
 
 ## Elvebredd value changes: 66,255 since 2023-09-16
 
