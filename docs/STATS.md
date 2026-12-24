@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 07:41 UTC by the scrape workflow._
+_Updated 2026-12-24 07:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 07:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 65,289 | 2026-12-24T07:41 |
-| elve | 44 | 72,217 | 2026-12-24T07:40 |
+| amvgg | 44 | 65,440 | 2026-12-24T07:46 |
+| elve | 44 | 72,237 | 2026-12-24T07:46 |
 
-## AMVGG completed trades: 214,459 total
+## AMVGG completed trades: 214,466 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,275 |
+| 2026-12-24 | 1,282 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,6 +39,13 @@ _Updated 2026-12-24 07:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:46 | **Yizukixx**: Goose (R) ×2, Sugar Glider (R) ×2, Mermicorn (FR), Tiny Wings, Toaster Hat | **fox_100l**: Owl (FR) |
+| 07:46 | **MarJle1n**: Candicorn (R), Candy Hare | **minimal_juasjuas**: Kangaroo (R) |
+| 07:46 | **ross98715**: Lebkuchilla | **llkkiop12345**: Ride-A-Pet Potion |
+| 07:46 | **AiBike_2akk**: Pom Pom Lemming (M), Onza (N) | **llkkiop12345**: Ride-A-Pet Potion |
+| 07:46 | **Dogcat9_998**: Balloon Unicorn (FR), Goose (FR), Burger Bear (NR), Angelfish (MR), Fly-A-Pet Potion ×2 | **L_person21**: Goose (NFR) ×2 |
+| 07:46 | **Its_Lillyowo**: Golden Lettuce, Ride-A-Pet Potion | **millesww777**: Red Dutch Guinea Pig (R) |
+| 07:46 | **omachitp**: Arctic Reindeer (FR), Cow (FR), Crocodile (R) | **chase2312344352**: Matcha Cat (MFR) |
 | 07:41 | **Ryoko_TheS1lly**: Scarebear (M), Pig | **CYRlSH**: Turtle (FR) |
 | 07:41 | **wragom_fikk**: Pig (FR), Pink Cat (FR), Arctic Fox, Chocolate Dutch Guinea Pig (N), Hare, Fly-A-Pet Potion, Ride-A-Pet Potion | **hi8186571**: Cow (FR) |
 | 07:41 | **TAPOK217**: Irish Water Spaniel | **letsgaurrbro**: Pretty Pony (NR), Shetland Pony Light Brown (NR), Chihuahua ×2 |
@@ -47,13 +54,6 @@ _Updated 2026-12-24 07:41 UTC by the scrape workflow._
 | 07:41 | **Masha_Ilove26**: Crow (FR) | **dr_giggletoe1**: Haetae (FR), Mini Pig (FR), Ride-A-Pet Potion, Fly-A-Pet Potion ×2 |
 | 07:41 | **TAYA_CYXAPUK**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **abrilxd244**: Strawberry Hatchlings |
 | 07:41 | **killerman_xd1**: Crystal Egg ×18 | **alhida040**: Ride-A-Pet Potion |
-| 07:41 | **muniradypa**: Reindeer Dragon ×14 | **abrilxd244**: Ride-A-Pet Potion |
-| 07:41 | **Flxxnaa**: Tortuga de la Isla (MFR) | **2iurz**: Albino Gorilla (MFR), Golden Chow-Chow (MFR), Golden Penguin (MFR) |
-| 07:41 | **SaVvannah_banannaXx**: Ride-A-Pet Potion ×2 | **bermido80**: Pet Handler Pro Certificate |
-| 07:41 | **donloldoll**: Crow (FR) | **AutoHasRisen**: Elephant (FR), Lion (FR), Pig (FR), Kangaroo (FR), Turtle (FR) |
-| 07:41 | **Heybolloboom**: Giraffe (FR), Peppermint Penguin (NFR), Kangaroo (MFR), Crocodile (NFR) | **closethedoorbruh**: Evil Unicorn (MFR), Duckling Box, Walrus Box, Easter Eggy Box, Pony Box, Standard Capuchin Box, Ride-A-Pet Potion ×2, Mighty Haetyphoon Animated Sticker |
-| 07:41 | **niivce**: Chicken (NR), Moose Calf | **en_oooooo0**: Clover Cow (M), Puptune (N), Ride-A-Pet Potion ×2 |
-| 07:41 | **102OSOQQL1**: Werewolf (FR) ×2, Ice Cube (MFR) | **NURSAUKZ**: Turtle (FR) |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
