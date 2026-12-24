@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 12:11 UTC by the scrape workflow._
+_Updated 2026-12-24 12:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 12:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 73,798 | 2026-12-24T12:11 |
-| elve | 44 | 81,877 | 2026-12-24T12:10 |
+| amvgg | 44 | 73,941 | 2026-12-24T12:15 |
+| elve | 44 | 81,927 | 2026-12-24T12:16 |
 
-## AMVGG completed trades: 215,160 total
+## AMVGG completed trades: 215,183 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,976 |
+| 2026-12-24 | 1,999 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 12:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:06 | **hudware**: Strawberry Hatchlings (FR), Fly-A-Pet Potion ×3 | **123fffghl**: Munchkin Cat (FR) |
-| 12:06 | **Pretty6767996girl**: Mummy Spider (M), Bolt (M) | **123poli4567**: Ride-A-Pet Potion |
-| 12:06 | **Fracti0us**: Sugar Glider (FR) | **velvetirony**: Siamese Cat (FR), Snow Monkey (NR) |
-| 12:06 | **gabriella21k**: Tortoiseshell Guinea Pig | **24vcelina**: Fly-A-Pet Potion ×5 |
-| 12:06 | **Sigmas_babygirl**: Tortoiseshell Guinea Pig (NR), Albino Monkey (NFR), Fly-A-Pet Potion ×2, Pink Heart Glasses, Cheesecake Hat, Halloween Slime Mega Neon Paint | **22veils**: Munchkin Cat (MFR) |
-| 12:06 | **102OSOQQL1**: Arctic Fox (R) | **millionmoloko**: Ride-A-Pet Potion ×10 |
-| 12:06 | **Caaat_staaar**: Jester Dragon (FR) | **fyfybaby684**: Jester Dragon, Ride-A-Pet Potion |
-| 12:06 | **XGeorge_officialX**: Ram (MFR), Flaming Fox (MFR), Silly Duck (MFR) | **Tokemon78**: Munchkin Cat (MFR) |
-| 12:06 | **Tofifi_1214**: Albino Monkey (FR), Ride-A-Pet Potion ×2, Pet Handler Pro Certificate ×3 | **RaiXB2**: Fairy Bat Dragon (FR) |
-| 12:06 | **Daryna2013333**: Fly-A-Pet Potion ×12, Spring Bunny Hood | **aydachan200311**: Turtle (FR) |
-| 12:06 | **i_luvanime05**: Jacobin Pigeon (M), Ribbon Seal (M), Hamster (R), Chameleon, Shetland Pony Dark Brown (N), Coyote, Kelp Raider Box, Royal Fairytale Egg ×3 | **CMETAHKA_129444**: Biodome Home |
-| 12:06 | **TERENZ_OMG**: Frostbite Bear ×2, Ninja Monkey (NFR), Silverback Gorilla, Phantom Dragon (R) | **Cookie_nom9**: Peppermint Penguin (FR) |
-| 12:06 | **212212212_2I2**: Rain Cloud Hat, Panda (MFR) | **SxmplexJr**: Halo |
-| 12:06 | **212212212_2I2**: Rain Cloud Hat | **Babielily1**: Tiny Wings, Spring Bunny Hood |
-| 12:06 | **Mharkie162**: Squid ×4 | **Za_Zizi**: Fly-A-Pet Potion |
+| 12:15 | **bubblesisnotpink**: Pupcicle (NFR), Rain Hat | **iitsxMunozz**: Alley Cat (R) |
+| 12:15 | **DFGKR7**: Spring Bunny Hood | **Win234323**: Ride-A-Pet Potion ×4 |
+| 12:15 | **Bunny_189659**: Ride-A-Pet Potion | **kttyghoulx**: Black-Footed Ferret (M) |
+| 12:15 | **Ixvee_amelia**: Fairy Bat Dragon (FR), French Bulldog (MFR) | **Oliver20717**: Cabbit (FR) |
+| 12:15 | **Dima_98909**: Strawberry Hatchlings, Tortuga de la Isla (FR), Munchkin Cat | **Cosmo_syx**: Turtle (FR) |
+| 12:15 | **dfsfwx112**: Turtle (NFR), Lion (FR), Arctic Fox, Fly-A-Pet Potion ×2 | **Oliver20717**: Cow (NFR) |
+| 12:15 | **Maryam040512**: Water Rabbit, Mochi Meow, Paint Sealer | **ugl4st3phan**: Ride-A-Pet Potion |
+| 12:15 | **Desir3dsphinx**: Crocodile | **itsme_zanana**: Moon Rabbit (MR), Pumpkin Friend |
+| 12:15 | **Meow_kiti01**: Pet Handler Pro Certificate ×2 | **fl1xs288**: Ride-A-Pet Potion ×4 |
+| 12:15 | **marinasaudio**: Flamingo | **salmaafg11**: Strawberry Tortle (R), Diamond Unicorn (M) |
+| 12:15 | **ShxlyyXR**: Pain au Chat ×18 | **marinasaudio**: Spring Bunny Hood |
+| 12:15 | **Yzoox7**: Haetae (FR), Ride-A-Pet Potion ×4 | **weisheng010609**: Blazing Lion (FR) |
+| 12:15 | **lolaaaaa22l**: Leviathan (NFR), Bunny Swirl (MR), Castle Hermit Crab (M), Ninja Monkey (NFR), Sugar Axolotl, Violet Butterfly (N) ×2, Prismatic Butterfly (NR), Clownfish (MR), Zombie Wolf (N), Clementine Owl (MFR), Mongoose (MFR), Pirate Hermit Crab (NR), Komodo Dragon (M), Mini Schnauzer (NR), Hero Gibbon (FR), Spider Crab (M), Black Springer Spaniel (NR) | **TheRataYTQueso2**: Sugar Glider (NFR) |
+| 12:15 | **H_isbehindya**: Flaming Fox (MFR), Tree Kangaroo (MFR), Mule (MFR) | **ghxstlillies**: Honey Badger (MFR) |
+| 12:15 | **beearc_c**: Fairy Bat Dragon (N), Pig (R) | **Home_Dome20**: Cow (NFR) |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
