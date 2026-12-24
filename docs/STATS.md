@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 21:46 UTC by the scrape workflow._
+_Updated 2026-12-24 21:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 21:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 94,591 | 2026-12-24T21:45 |
-| elve | 44 | 106,187 | 2026-12-24T21:45 |
+| amvgg | 44 | 94,981 | 2026-12-24T21:55 |
+| elve | 44 | 106,807 | 2026-12-24T21:55 |
 
-## AMVGG completed trades: 217,960 total
+## AMVGG completed trades: 218,015 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 4,776 |
+| 2026-12-24 | 4,831 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 21:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:41 | **Zetk_y**: Ride-A-Pet Potion, Tutu | **alipolinax**: Ghostly Cat (NR) |
-| 21:41 | **bears_loveme**: Unicorn Horn, Tilcayo, Werewolf, Ride-A-Pet Potion ×3 | **yeetimaheadout7**: Water Rabbit (M), Moon Rabbit (MR), Happy Duckling (M), Puptune (MR) |
-| 21:41 | **wxhappy**: Ride-A-Pet Potion, Hooray ×4 | **Eliaam0_0**: Fly-A-Pet Potion |
-| 21:41 | **pporcelainangel**: Harp Seal (MFR) | **atracttion**: Aurelicorn ×2 |
-| 21:41 | **pporcelainangel**: Ride-A-Pet Potion ×3 | **imac_1425**: Moon Rabbit (N) |
-| 21:41 | **Unicorrn0411**: Ride-A-Pet Potion, Glormy Dolphin, S'mores Raccoon, Retired Egg ×2, Marshmallow Stand, Goldhorn, Sneak Weasel (M) | **girlscout127127**: Jester Dragon |
-| 21:41 | **Demon_alternacc**: Candyfloss Chick (R) | **Kiradroma0**: Strawberry Hatchlings, Aurelicorn |
-| 21:41 | **Marilynbrandt662**: Pig (NFR) | **AL1C3W0RLDD**: Aurelicorn ×2 |
-| 21:41 | **Kategalx**: Fly-A-Pet Potion | **Vixen9101**: Paint Sealer ×18 |
-| 21:41 | **Sksisisisiskskjssja**: Turtle (FR), Turtle, Fairy Bat Dragon (FR), Ride-A-Pet Potion | **fishyemma221**: Hedgehog (FR) |
-| 21:41 | **sleepysmi**: Dragonfruit Fox, Amethyst Skies Mega Neon Paint | **DianaKoles5**: Fly-A-Pet Potion |
-| 21:41 | **gato12345129**: Jousting Horse (R) | **wiq0yy**: Flash Weasel, Ride-A-Pet Potion |
-| 21:41 | **barrackpalinka1**: Super Saru (MFR), Axolotl (NFR) | **ContentOtter9075**: Candicorn (FR) |
-| 21:41 | **DENISDENIS34223**: Scarebear (MFR), Werewolf | **L0ving_Mem0ry**: Mermicorn (FR) |
-| 21:41 | **meoooowcatgirl2**: Fairytale Egg ×10 | **Konzeqt**: Chihuahua |
+| 21:55 | **Marikissm**: Skele-Rex (R) | **Yumi_Rose8**: Fly-A-Pet Potion |
+| 21:55 | **Windylovest**: Cerberus | **AMELIA999111666**: Chocolate Dutch Guinea Pig |
+| 21:55 | **Elianatrustedd**: Cupid Dragon (R) | **anutik_awesome**: Majestic Pony (R) ×2, Ride-A-Pet Potion ×2 |
+| 21:55 | **adordzxmari**: Naughty Mistletroll (MFR) | **YeleTale**: Sugar Glider (FR) |
+| 21:55 | **meowmeow15419**: Spring Bunny Hood, Yellow Designer Backpack | **cowlol898**: Cozy Mistletroll (M), Clementine Owl (NR) |
+| 21:55 | **atracttion**: Mule (MFR), Ride-A-Pet Potion | **Karolechek30**: Chocolate Dutch Guinea Pig (M), Fly-A-Pet Potion |
+| 21:55 | **ETM_TOPG**: Orchid Butterfly (FR) | **vupxric**: Aurelicorn ×5 |
+| 21:55 | **Doggylovertucker**: Cryptid (FR) | **Maya44hl**: Munchkin Cat (NFR), Fairy Bat Dragon (NFR), Owlbear (R), Fly-A-Pet Potion |
+| 21:55 | **Yeycihuy16**: Crystal Egg ×15 | **Sausciddon**: Business Monkey |
+| 21:55 | **jeIIyouus**: Fairy Bat Dragon (FR) | **3LL1SV1BE**: Shark Puppy (FR), Unicorn (MR) |
+| 21:55 | **Robloxiana_xxx2011**: French Bulldog (MFR) | **ETM_TOPG**: Aurelicorn |
+| 21:55 | **Mx1shu**: Sailor Cap | **LagnerVove**: Candyfloss Mega Neon Paint, Blue Boohoo Mega Neon Paint |
+| 21:55 | **k_sybom**: Ride-A-Pet Potion | **yoyo72034**: Angelic Mistletroll ×8 |
+| 21:55 | **kittymunicorn**: Solaris, Dango Penguins, Aurelicorn (R) | **luvsinzx**: Strawberry Hatchlings ×2 |
+| 21:55 | **Kjghkkl51**: Gemstone Egg | **nskwlp0**: Mighty Haetyphoon Animated Sticker |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
