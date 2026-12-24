@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 13:46 UTC by the scrape workflow._
+_Updated 2026-12-24 13:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 13:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 76,928 | 2026-12-24T13:45 |
-| elve | 44 | 85,327 | 2026-12-24T13:46 |
+| amvgg | 44 | 77,258 | 2026-12-24T13:55 |
+| elve | 44 | 85,852 | 2026-12-24T13:55 |
 
-## AMVGG completed trades: 215,474 total
+## AMVGG completed trades: 215,501 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 2,290 |
+| 2026-12-24 | 2,317 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 13:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:45 | **RukkaaStore**: German Shepherd (MFR) | **PrensBuzTaha**: Kangaroo (FR) |
-| 13:45 | **mavissx_0**: Husky (MFR), Sneak Weasel (M) | **leora_101**: Malaysian Tapir (MFR), Chocolate Dutch Guinea Pig (MR) |
-| 13:45 | **Flxxnaa**: 2022 Birthday Party Hat, 2022 Birthday Party Horn, Pancake Stack | **lmao_fyp**: Albino Gorilla (MFR) |
-| 13:45 | **catsr0dina**: Happy Duckling | **Mimi999Masha678**: Mecha Meow |
-| 13:45 | **ZenRaion**: Balloon Unicorn (FR), Ride-A-Pet Potion ×4 | **Computerdude127**: Evil Unicorn (FR), Cow (FR), Kangaroo (FR) |
-| 13:45 | **Da_Datao**: Mummy Spider (M), Dracula Parrot (R) | **123poli4567**: Ride-A-Pet Potion |
-| 13:45 | **IlyaNag33**: Cow (FR), Pink Cat Ear Headphones, White Designer Backpack, Bat Wings, Squid, Berry Cool Cube | **Amvgg_2357**: Ice Cream Hermit Crab (NR), Husky (N), Cotton Candy Hat, Butter Knife, Ice Cream Heels, Border Collie (R), Blue Ringed Octopus (R), Pink Cat |
-| 13:45 | **Xiaojun_awa**: Crocodile (R) | **icns7777**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×9 |
-| 13:45 | **im_a1star4**: Evil Unicorn (FR), Arctic Reindeer (FR), Turtle (NFR), Siamese Cat (FR), Turtle (FR), Albino Monkey (R), Arctic Fox, Christmas Spirit (M), Gumball Caterpillar | **SpongyBobbyTheBest**: Frost Dragon (FR) |
-| 13:45 | **floralplum**: Ride-A-Pet Potion | **LagnerVove**: Crimson Heatwave Mega Neon Paint |
-| 13:45 | **mxccrvxr**: Chocolate Dutch Guinea Pig (MFR), Tuxedo Cat (MFR), Water Rabbit (MFR), Cake Friend (MFR), Fly-A-Pet Potion | **Whitz_k**: Meerkat (MFR) |
-| 13:45 | **Xxmelek_123xX**: Ride-A-Pet Potion, Brown Springer Spaniel (MR) | **Xiaojun_awa**: Elephant (R) |
-| 13:45 | **cookiesgirl1122345**: Zombie Buffalo | **Nastya_Gownastya**: Matcha Cat |
-| 13:45 | **Tradecxad**: Hedgehog (FR), Seahorse (MR), Fly-A-Pet Potion | **Enoha324**: Goose (FR), Elephant (FR), Kangaroo (R) |
-| 13:45 | **lovely_203011**: Pig, Midnight Dragon (FR), Ride-A-Pet Potion ×2 | **DioBrando_pidr**: Candicorn (FR) |
+| 13:55 | **JxLaYx**: Owl (NFR), Fly-A-Pet Potion ×2 | **kayladagoatzer**: Giraffe (FR), Cryptid (FR) |
+| 13:55 | **zaika131010**: Gingerbread Mansion, Waffle Wyrm | **Sove_1111**: Ride-A-Pet Potion |
+| 13:55 | **Xxjared47xX**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×7 | **vaqxyy**: Turtle (FR) |
+| 13:55 | **vryxsian**: Unicorn | **orlika2009**: Ride-A-Pet Potion |
+| 13:55 | **lypit843Z6**: Shih Tzu (MR) | **kiselkalala**: Ride-A-Pet Potion |
+| 13:55 | **Sweet_Butter1049**: Tree Kangaroo (R) | **Miss_msb14**: Silly Duck (R) |
+| 13:55 | **yebooji**: Irish Setter (M) | **Demjoiko7654**: Ride-A-Pet Potion |
+| 13:55 | **atracttion**: Kangaroo (MFR), Nessie (MFR), Meerkat (MFR), Zombie Wolf (MFR), Dragonfruit Fox (MFR), Violet Butterfly (MFR), Golden Chow-Chow (MFR), Snowball Pug (MFR) | **pizzupizzpro**: Cabbit (MFR) |
+| 13:55 | **smileforever3000**: Candyfloss Chick (FR), Golden Lettuce, Pet Handler Pro Certificate | **Oliver20717**: Fairy Bat Dragon (FR) |
+| 13:55 | **Desired_Us3rn4m3**: Fly-A-Pet Potion, Cake Friend | **LagnerVove**: Strawberry Hat ×2 |
+| 13:55 | **Popa_love40**: Siamese Cat | **bloomysweetea**: Munchkin Cat ×2 |
+| 13:55 | **The1AndOnlyClyde**: Unicorn Horn, 2022 Birthday Cake, Tiny Wings | **dollete_fe1**: Moose Calf (MFR) |
+| 13:55 | **1rtz10**: Fly-A-Pet Potion ×2 | **kittykatloverrr1**: Diamond Albatross |
+| 13:55 | **Elmasinsano_392**: Fly-A-Pet Potion ×3 | **XzMonolds**: Pet Handler Pro Certificate ×3 |
+| 13:55 | **keitaolivija**: Rain Cloud Hat | **XxxSachaxxX1**: Binturong, Mini Schnauzer, Water Rabbit ×3, French Bulldog, Puffer Fish, White Sand Dollar, Business Monkey, English Sheepdog ×2, Lynx (R), Great Pyrenees, Cake Friend, Blue Ringed Octopus (R), Kitty Bat (FR), Jeff's Nametag |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
