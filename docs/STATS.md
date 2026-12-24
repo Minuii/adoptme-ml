@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 20:41 UTC by the scrape workflow._
+_Updated 2026-12-24 20:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 20:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 92,165 | 2026-12-24T20:41 |
-| elve | 44 | 103,452 | 2026-12-24T20:40 |
+| amvgg | 44 | 92,348 | 2026-12-24T20:45 |
+| elve | 44 | 103,477 | 2026-12-24T20:46 |
 
-## AMVGG completed trades: 217,656 total
+## AMVGG completed trades: 217,681 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 4,472 |
+| 2026-12-24 | 4,497 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 20:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:41 | **llanprolol1**: Frost Fury (NFR) | **FOPER_2019**: Unicorn (MFR) |
-| 20:41 | **yaso_gh2010**: Snowshoe Hare ×18 | **moon_qwert3**: Ride-A-Pet Potion |
-| 20:41 | **Dounghuts_forevX**: Orange Butterfly ×8, Green Butterfly, Puffer Fish, Zombie Wolf, French Bulldog | **spwinkllfetti**: Lion Cub (FR) |
-| 20:41 | **sdjfjhrfkesjdfjs**: Chocolate Chip Bat Dragon (NFR), Cabbit (NFR), Cabbit, Sugar Glider, Munchkin Cat (M), Border Collie (R), Mule (N), Arctic Fox | **FishandChipsQwQ**: Cabbit (MFR) |
-| 20:41 | **Nightxgl0winq**: Lebkuchilla (M) | **yeetimaheadout7**: Dragonfruit Fox (N) ×3 |
-| 20:41 | **yeetimaheadout7**: Glormy Hound (FR), Alley Cat | **adoptmejourney83**: Spring Bunny Hood |
-| 20:41 | **Jacksan_14**: Turtle, Candicorn (R), Aurelicorn | **Ilyastyconne**: Mini Pig (FR) |
-| 20:41 | **RuLinG_Edits**: Cryptid, Arctic Reindeer (FR), Cow (FR), Kangaroo (FR), Golden Penguin, Ride-A-Pet Potion ×2 | **s0fka_star1o**: Owl (FR) |
-| 20:41 | **angelbutterbear**: Ride-A-Pet Potion ×10 | **lowerbunny**: Tiny Wings |
-| 20:41 | **M1SSZ4R1AH**: Frostbite Cub (MFR) | **zenaelbeheryalttt**: Arctic Fox (FR) |
-| 20:41 | **kittykatloverrr1**: Lebkuchilla | **abrilxd244**: Ride-A-Pet Potion |
-| 20:41 | **busygonejellyfishing**: Goose (R), Siamese Cat, Arctic Fox (R), Frost Fury (FR), Ride-A-Pet Potion ×2 | **mynaiiiii**: Ring-Tailed Lemur (MFR) |
-| 20:41 | **negan_rick000**: Chimera, Clockwork Mouse (M) | **PROASO633_2**: Ride-A-Pet Potion |
-| 20:41 | **Zombiebite67**: Cupid Dragon (FR), Mochi Meow (MFR) | **24kCrystxI**: Aurelicorn |
-| 20:41 | **2205keh4**: Shark Puppy (FR), Munchkin Cat, Arctic Fox, Spring Bunny Nose, Moose Calf | **Paipapaprapaa**: Cow (FR) |
+| 20:45 | **xxppzziiff0033**: Fly-A-Pet Potion ×4 | **xxxxproxxxx5500**: Strawberry Hatchlings |
+| 20:45 | **lolguythe5**: Butter Knife | **meowmeow15419**: White Chef Hat |
+| 20:45 | **sxftBlossomBR**: Tortoiseshell Guinea Pig, Pancake Stack | **lofi_samuraii**: Aurelicorn |
+| 20:45 | **spwinkllfetti**: Alpaca (MFR) | **loafactory**: Sugar Glider (MFR), Candyfloss Chick (FR), 2022 Birthday Cupcake Shoes, Unicorn Horn ×2 |
+| 20:45 | **Pxrozcoyg**: Aurelicorn (R), Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×8 | **NahuelElPro1000**: Cow |
+| 20:45 | **ii_xuytr**: Pet Handler Pro Certificate | **iisam_bii**: Ride-A-Pet Potion ×2 |
+| 20:45 | **Etsusiica**: Cabbit (M), Cabbit (NFR), Alpaca, Alpaca (NFR), Rainbow Maker, Owl (FR), Rain Cloud Hat, Giant Panda (FR), Tiny Wings, Pancake Stack | **oqenlove**: Shadow Dragon (NFR) |
+| 20:45 | **Lee_angel666**: Cow (NFR), Ride-A-Pet Potion ×2, Spring Bunny Feet, Spring Bunny Nose, Easter 2020 Egg | **Dofamine67**: Kangaroo (MFR) |
+| 20:45 | **sona8253**: Ride-A-Pet Potion ×18 | **sigma232411**: Elephant (FR) |
+| 20:45 | **kiyomi_1728**: Turtle (NFR), Ride-A-Pet Potion | **FashionWithPassion**: Turtle (FR) ×2 |
+| 20:45 | **tomatosandwish**: Tilcayo | **Shywolfgirl234**: Toaster Hat |
+| 20:45 | **Kenzie_luvvzU**: Arctic Reindeer (FR), Groundhog (MFR), Unicorn Horn, Happy Duckling (M) | **yeetimaheadout7**: Balloon Unicorn (FR) |
+| 20:45 | **LeaNavarro98**: Alpaca (R) | **adoptmecantusee1234**: Candicorn (NFR) |
+| 20:45 | **LondieeebearAlt**: Giant Anteater ×2 | **CheerleaderZD9**: Chihuahua (MR), Pain au Chat (M), Pet Handler Pro Certificate, Cotton Candy Hat |
+| 20:45 | **FashionWithPassion**: Matcha Cat (NFR), Pupcicle (M) | **Paipapaprapaa**: Turtle (FR) |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
