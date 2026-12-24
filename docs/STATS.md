@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 11:46 UTC by the scrape workflow._
+_Updated 2026-12-24 11:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 11:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 72,975 | 2026-12-24T11:45 |
-| elve | 44 | 80,872 | 2026-12-24T11:46 |
+| amvgg | 44 | 73,317 | 2026-12-24T11:55 |
+| elve | 44 | 81,317 | 2026-12-24T11:55 |
 
-## AMVGG completed trades: 215,087 total
+## AMVGG completed trades: 215,128 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,903 |
+| 2026-12-24 | 1,944 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 11:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:41 | **Kyuubi1747**: Lamb (MFR), Ride-A-Pet Potion | **ise_0889**: Tuxedo Cat (MFR), Moon Rabbit (MR) |
-| 11:41 | **yhg7gt779t**: T-Rex (MFR), Vampire Dragon (FR), Frost Fury (FR), Unicorn (NFR) | **lsagifanboy**: Chocolate Chip Bat Dragon (FR) |
-| 11:41 | **heyimpetra**: Dalmatian (R), Primal Kaijunior (NR), Snowball Pug (MR), Glider, Yule Log Dog (R), Lamb, Rhino (R), Scarebear (R), Harp Seal, Fossil Egg | **PurpleQueen149**: Hedgehog (FR) |
-| 11:41 | **Mjames_2010**: Wing Hang Glider, Mighty Haetyphoon Animated Sticker ×2 | **M4n0n_02**: Millionaire Mansion |
-| 11:41 | **soyul_0325**: Ride-A-Pet Potion | **PLSGOOBERBAG**: Lebkuchilla (R) |
-| 11:41 | **Elvevals0**: Shark Puppy, Hippo | **UwUmaks0v0**: Alley Cat (NFR) |
-| 11:41 | **xchric_x**: Hippogriff (FR), Business Monkey (R), Griffin (FR) | **Arisa5t**: Ride-A-Pet Potion ×3 |
-| 11:41 | **KalaKass**: Milk Choccybunny (M) | **WowKeramica1**: Paint Sealer ×5 |
-| 11:41 | **sharmine_langs**: Reindeer Dragon ×3 | **strawberries4jelly**: Ezo Flying Squirrel (N) |
-| 11:41 | **cuteanya_7**: Cabbit, Fly-A-Pet Potion | **Ad0re_xxx**: Siamese Cat (FR), Chihuahua (M), Lebkuchilla (NR), Coyote (MR), Ride-A-Pet Potion |
-| 11:41 | **1TZ_AD0RBSL0IS5**: Ride-A-Pet Potion, Purrowl, Waffle Wyrm | **cofchhh**: Dragonfruit Fox |
-| 11:41 | **Meow_kiti01**: Ride-A-Pet Potion | **Bendi_offi**: Snow Globe Box ×18 |
-| 11:41 | **Da_Datao**: Puffin (NFR) | **Sxnny_Kylie**: Fly-A-Pet Potion ×7 |
-| 11:41 | **cannotaffordme**: Kangaroo (FR) | **510478**: Frost Dragon Headband |
-| 11:41 | **Varvara202081**: Tilcayo, Peppermint Penguin (FR), Golden Bone | **jananana08**: Tilcayo (NFR) |
+| 11:56 | **vampkrov**: Strawberry Hatchlings (FR), Nessie (FR) | **Jinv08**: Munchkin Cat, Harp Seal |
+| 11:56 | **Mharkie162**: Squid ×4 | **Frogs89011**: Fly-A-Pet Potion |
+| 11:56 | **hugsformy_sisfinjaa**: Sugar Glider (FR) | **mxccrvxr**: Tuxedo Cat (MFR), Panda (MFR) |
+| 11:56 | **Mharkie162**: Chameleon ×4 | **Za_Zizi**: Fly-A-Pet Potion |
+| 11:56 | **ItzFr3yBriel1e**: Reindeer Dragon ×10 | **Dfhavhs**: Ride-A-Pet Potion |
+| 11:56 | **XxtropialemoxX**: Munchkin Cat (MFR) | **cuthbertbean**: Munchkin Cat (MR), Ride-A-Pet Potion |
+| 11:56 | **koko_di123**: Hedgehog (R) | **eliijahnextdoor**: Dalmatian (FR), Munchkin Cat (FR), Lebkuchilla |
+| 11:56 | **Amelia_another**: Lava Wolf | **2i2al**: Ride-A-Pet Potion |
+| 11:56 | **adoptmejourney83**: Fly-A-Pet Potion | **Roslin130**: Sea Turtle (M) |
+| 11:56 | **bubbleaxolot**: Peppermint Penguin (NFR) | **bellaplaysadoptme_ew**: Catte (MFR), Koala (MFR), Nautilus (MFR) ×2, Ranger Beaver (MFR), Shiver Wolf (MFR), Canadian Goose (MFR), Burger Bear (MFR) ×2, S'mores Raccoon (MFR) |
+| 11:56 | **Roslin130**: Kangaroo (FR), Pig (R), Jester Dragon, Ride-A-Pet Potion | **Lda280**: Chocolate Chip Bat Dragon (FR) |
+| 11:56 | **loiol1004**: Paint Sealer ×13 | **510478**: Ride-A-Pet Potion |
+| 11:56 | **fisyach**: Kangaroo (NFR) ×2 | **TheRataYTQueso2**: Munchkin Cat (N), Sugar Glider (R), Toaster Hat |
+| 11:56 | **cowlol898**: Border Collie | **mikepower240508**: Matcha Cat (R), Ghostly Cat (MR), Ghostly Cat (M) |
+| 11:56 | **nehaplayz_yt4**: Candicorn (MFR) | **JenPlaysBS**: Red Dutch Guinea Pig (MFR), Unicorn Horn, 2022 Birthday Cupcake Shoes, Albino Monkey (FR), Spring Bunny Hood |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
