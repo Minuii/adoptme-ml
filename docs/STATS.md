@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 12:26 UTC by the scrape workflow._
+_Updated 2026-12-24 12:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 12:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 74,264 | 2026-12-24T12:26 |
-| elve | 44 | 82,506 | 2026-12-24T12:25 |
+| amvgg | 44 | 74,449 | 2026-12-24T12:31 |
+| elve | 44 | 82,555 | 2026-12-24T12:31 |
 
-## AMVGG completed trades: 215,189 total
+## AMVGG completed trades: 215,226 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 2,005 |
+| 2026-12-24 | 2,042 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 12:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:21 | **nonooo1717**: Goldhorn (R) | **admtradeonly**: Ride-A-Pet Potion |
-| 12:21 | **itspartytime097**: Fairytale Egg ×6 | **fantaiieesq**: Samoyed |
-| 12:21 | **Kaiisxe**: Snowy Cookie ×4 | **El_Hinumano**: Ride-A-Pet Potion |
-| 12:21 | **kittykyo77**: Frost Dragon (FR) | **salman_SAD123**: Strawberry Tortle (MFR), Turtle (FR), Kangaroo (FR) |
-| 12:21 | **r_rhydiannumber2**: Turtle (NFR), Turtle (FR), Turtle (R) | **Lurora17**: Strawberry Shortcake Bat Dragon (NFR) |
-| 12:21 | **Ixvee_amelia**: Cabbit (FR), Fly-A-Pet Potion ×10, Ride-A-Pet Potion, Pet Handler Pro Certificate | **astra_ww8**: Dalmatian (FR) |
-| 12:15 | **bubblesisnotpink**: Pupcicle (NFR), Rain Hat | **iitsxMunozz**: Alley Cat (R) |
-| 12:15 | **DFGKR7**: Spring Bunny Hood | **Win234323**: Ride-A-Pet Potion ×4 |
-| 12:15 | **Bunny_189659**: Ride-A-Pet Potion | **kttyghoulx**: Black-Footed Ferret (M) |
-| 12:15 | **Ixvee_amelia**: Fairy Bat Dragon (FR), French Bulldog (MFR) | **Oliver20717**: Cabbit (FR) |
-| 12:15 | **Dima_98909**: Strawberry Hatchlings, Tortuga de la Isla (FR), Munchkin Cat | **Cosmo_syx**: Turtle (FR) |
-| 12:15 | **dfsfwx112**: Turtle (NFR), Lion (FR), Arctic Fox, Fly-A-Pet Potion ×2 | **Oliver20717**: Cow (NFR) |
-| 12:15 | **Maryam040512**: Water Rabbit, Mochi Meow, Paint Sealer | **ugl4st3phan**: Ride-A-Pet Potion |
-| 12:15 | **Desir3dsphinx**: Crocodile | **itsme_zanana**: Moon Rabbit (MR), Pumpkin Friend |
-| 12:15 | **Meow_kiti01**: Pet Handler Pro Certificate ×2 | **fl1xs288**: Ride-A-Pet Potion ×4 |
+| 12:31 | **dfsfwx112**: Strawberry Hatchlings (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **st4rinthesky_sayhi**: Munchkin Cat |
+| 12:31 | **Queenplab**: Fairy Bat Dragon (R), Harp Seal | **deustchla**: Harp Seal (MR) |
+| 12:31 | **SPRINGFIRE357**: Arctic Fox (FR) | **millionmoloko**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×3 |
+| 12:31 | **aliyahhni**: Arctic Fox ×2, Fly-A-Pet Potion | **orlika2009**: Kangaroo (FR) |
+| 12:31 | **TAYA_CYXAPUK**: Golden Chow-Chow, Jacobin Pigeon (M), Snowshoe Hare ×3 | **teddybear13842**: Fly-A-Pet Potion |
+| 12:31 | **Vqmpstqrry**: Sugar Axolotl (MFR), Glormy Hound (MFR), Caelum Cervi (FR) | **Angelic_Cars**: Tortuga de la Isla (MFR), Meerkat (MFR) |
+| 12:31 | **TheRataYTQueso2**: Bunny Swirl (MR) | **Youdi_off**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
+| 12:31 | **KnifeonKeys**: Cow | **cxbvnniz**: Frost Dragon Collar |
+| 12:31 | **PrincessA1496**: Ride-A-Pet Potion ×4, Reindeer Dragon ×14 | **krystal94949484**: Unicorn (NFR) |
+| 12:31 | **Meow_kiti01**: Ride-A-Pet Potion | **okayyyy352**: Snowy Bear ×18 |
+| 12:31 | **Dominat0r_Sha**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×8, Shark Puppy | **orlika2009**: Cow (R) |
+| 12:31 | **Syshsf237**: Snow Monkey (MFR), Sushi Penguin (MFR), Panda (MFR), Apple Owl (MFR), Yeti (MFR), Red Squirrel (MFR), Longhorn Cow (MFR), Clover Cow (M), Elf Hat | **dojejebegsid**: Irish Water Spaniel (MFR) |
+| 12:31 | **AltAccForNeblio**: Owlbear, Ride-A-Pet Potion | **kainah_111**: Rose Dragon (FR) |
+| 12:31 | **Mintiecorn**: Evil Unicorn (NFR), Dalmatian (MFR), Mermicorn (FR), Toaster Hat | **LizzieSpareAccount**: Giraffe (NFR) |
+| 12:31 | **xxxLeikeplas07xxx**: Clockwork Mouse ×6 | **katie29_k**: Bobageist |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
