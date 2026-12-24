@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 01:26 UTC by the scrape workflow._
+_Updated 2026-12-24 01:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 01:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 52,683 | 2026-12-24T01:26 |
-| elve | 44 | 58,218 | 2026-12-24T01:25 |
+| amvgg | 44 | 52,854 | 2026-12-24T01:30 |
+| elve | 44 | 58,243 | 2026-12-24T01:31 |
 
-## AMVGG completed trades: 213,467 total
+## AMVGG completed trades: 213,475 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 283 |
+| 2026-12-24 | 291 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,6 +39,14 @@ _Updated 2026-12-24 01:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:30 | **xRayTheRavenx**: Fly-A-Pet Potion ×4, Pet Handler Pro Certificate ×3, Ride-A-Pet Potion ×11 | **multicuenta_defran**: Fairy Bat Dragon (FR) |
+| 01:30 | **1Natti1**: Peppermint Penguin (NFR), Rain Cloud Hat, Tiny Wings, Ice Cream Cone Hat, Ride-A-Pet Potion | **AvaR16471**: Dalmatian (NFR) |
+| 01:30 | **Adore_Pandaz**: Capuchin Monkey, Black Moon Bear, Pterodactyl, Shetland Pony Dark Brown, Singularity Pisces, Badger, Pomeranian, Toy Poodle, Prism Snake ×2, Snowy Walrus | **skibidiswag85**: Ride-A-Pet Potion |
+| 01:30 | **SeanThePrawn99**: Strawberry Hatchlings ×18 | **DeMoV77**: Parrot (FR) |
+| 01:30 | **TwistedK1tty**: Parrot (FR) ×2, Arctic Reindeer (FR) | **DeMoV77**: Giraffe (FR) |
+| 01:30 | **XxHawkGalaxyxX21**: Goat (MFR), Giant Anteater (NFR), Rain Cloud Hat, Unicorn Horn, Rainbow Maker, 2022 Birthday Party Hat | **DeMoV77**: Frost Dragon (FR) |
+| 01:30 | **nikitaloooll7**: Kraken, Halloween Golden Mummy Cat, Dracula Parrot ×2 | **vespersil**: Ride-A-Pet Potion |
+| 01:30 | **mango4505**: Border Collie (R), Christmas Pudding Pup (R) ×2, Fly-A-Pet Potion, Bakeneko (M), Irish Setter (M) | **Ohmayui**: Fairy Bat Dragon (FR) |
 | 01:21 | **Aileensaltaccount13**: Lebkuchilla | **tradingxxkolaxx**: Teddy Bear Friend (M) |
 | 01:21 | **St0rm_Sniper89**: Blue Ringed Octopus (MFR) | **Esdeyne_3719**: Pet Handler Pro Certificate, Aussie Egg, Red Squirrel (FR) ×2, Orca (M), Pomeranian (M), Gumball Caterpillar (M), Little Lamb (M) |
 | 01:21 | **dfrj_t**: Goose | **Illitfofasbr2**: Albino Monkey (NFR) |
@@ -46,14 +54,6 @@ _Updated 2026-12-24 01:26 UTC by the scrape workflow._
 | 01:21 | **Illitfofasbr2**: Turtle (FR) | **knaf_198**: Strawberry Tortle (FR), Arctic Dusk Dragon (NR) |
 | 01:21 | **Illitfofasbr2**: Hedgehog (R) | **llanprolol1**: Strawberry Tortle ×5 |
 | 01:21 | **Nanaosaki176**: Arctic Fox (R), Goat, Ride-A-Pet Potion ×2 | **Deamh_1**: Candicorn |
-| 01:21 | **mmiiytoj**: Yeti, Ox Box ×3 | **AaronsAltAcc223**: Elf Hat |
-| 01:21 | **ItsRomelYT2010**: Black Panther, Capybara, Drake, Wild Boar, Chicken, Polar Bear, Propeller Hat, Halloween White Ghost Dragon | **Ilove_Pudim120**: Shark Puppy, Goth Shoes |
-| 01:21 | **Hikonik**: Hedgehog (MFR), Irish Water Spaniel (MFR), Turtle (MFR), Dalmatian (FR), Sugar Glider (FR) | **NathanPlayz83**: Orchid Butterfly (MFR) |
-| 01:21 | **HE4RTS_4CECE**: Cheetah (MFR), Tree Kangaroo (MFR), Chocolate Dutch Guinea Pig (MFR), German Shepherd (MFR), Harp Seal (M), Panda (MFR), Space Whale (MFR) | **JasperCJ161**: Tilcayo (MFR) |
-| 01:21 | **Koshka_Alinka8**: Peppermint Penguin (NR) | **Manga11998**: Cryptid (FR), Pancake Stack, Fly-A-Pet Potion ×3, Butter Knife |
-| 01:21 | **jilucie2010**: Lebkuchilla | **M4NDY822**: Ride-A-Pet Potion |
-| 01:21 | **Hey_CYNTHIA92**: Strawberry Shortcake Bat Dragon (R), Cow (FR), Flamingo (FR), Fly-A-Pet Potion, Chihuahua, Clockwork Mouse (N) | **goodnightbuni**: Strawberry Shortcake Bat Dragon (NFR) |
-| 01:21 | **1Biahsz_altx**: Alley Cat ×3, Bunny Swirl, Burger Bear ×2, Candy Cane Snail, Chocolate Dutch Guinea Pig, German Shepherd ×4, Panda, Tuxedo Cat ×2 | **laycakees**: German Shepherd (MFR) |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
