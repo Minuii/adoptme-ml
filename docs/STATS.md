@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 06:31 UTC by the scrape workflow._
+_Updated 2026-12-24 06:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 06:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 62,994 | 2026-12-24T06:31 |
-| elve | 44 | 69,458 | 2026-12-24T06:31 |
+| amvgg | 44 | 63,339 | 2026-12-24T06:41 |
+| elve | 44 | 69,973 | 2026-12-24T06:40 |
 
-## AMVGG completed trades: 214,295 total
+## AMVGG completed trades: 214,311 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,111 |
+| 2026-12-24 | 1,127 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 06:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:31 | **restfulll0ve**: 2D Doggy | **Funnehfan_208**: Ride-A-Pet Potion |
-| 06:31 | **sammrgrc**: Fly-A-Pet Potion | **GabrielHeYuxuan769**: Hooray ×7 |
-| 06:31 | **HOONMINLIXGYU**: Cabbit, Ride-A-Pet Potion | **67sohb**: Flamingo (FR), Munchkin Cat (FR), Strawberry Hatchlings |
-| 06:31 | **kaikikaikiplayz**: Arctic Fox (FR), Frost Fury (FR) | **Baba_klava2015**: Candicorn (R) |
-| 06:31 | **niksvarova**: Arctic Fox (FR), Husky (NFR), Mochi Meow (MFR), Fly-A-Pet Potion ×2 | **Diec19Nuevec**: Turtle (FR) |
-| 06:31 | **n0thingthatsall**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×8 | **saskia_scarlett**: Munchkin Cat (FR) |
-| 06:31 | **loiol1004**: Paint Sealer ×13 | **mistfulmemorie**: Ride-A-Pet Potion |
-| 06:31 | **mmmxo92**: 2D Kitty (NR), Cattuccino (MR) | **lovesforkelly**: Santa Hat |
-| 06:31 | **LagnerVove**: Apple Crumble Mega Neon Paint ×2, Fresh Seafoam Mega Neon Paint, Frosty Glow Mega Neon Paint | **Lenny_Isales777**: Ride-A-Pet Potion ×3 |
-| 06:31 | **abrilxd244**: Three Blind Mice, Cocoadile (N) ×3, Electric Hornet, Culinary Wizard Hat, Purrowl, Dark Choccybunny, Corgi (N) | **itz_gubkabob1**: Ride-A-Pet Potion |
-| 06:31 | **bypalmas**: Munchkin Cat (MFR), Firefly (MFR), German Shepherd (MFR) | **probably_ems**: Crocodile (MFR) |
-| 06:31 | **p001torich**: Magic House Door | **bonnitasarita**: Bison (M) |
-| 06:31 | **Fernando_13146**: Burger Bear (MFR), Happy Duckling (MR), Tiny Wings | **kirahcookies**: Slime (MFR) |
-| 06:31 | **Elijah7267**: Unicorn (M), Unicorn (NR), Unicorn | **kalil4456**: Bush Elephant |
-| 06:31 | **candy_candy928**: Cow (FR) | **Sonix66693**: Kangaroo (NFR) |
+| 06:41 | **igaao**: Chocolate Dutch Guinea Pig (MR) | **liiuoe07**: Dango Penguins (MFR) |
+| 06:41 | **lovesitate293**: Alley Cat (MFR), Latte Kitsune (MFR) ×3, Hare (MFR), Binturong (MFR) | **Justo_cuentasecu**: Frost Dragon (FR) |
+| 06:41 | **sofialeviste**: Turtle (FR) | **sugar_lover61**: Siamese Cat |
+| 06:41 | **VICTOR_AV01**: Pig (FR) | **SAMIAngelok**: Frostbite Cub (MFR) |
+| 06:41 | **lmaoitsJoseph**: Reindeer Dragon ×12 | **atatgggff900**: Ride-A-Pet Potion |
+| 06:41 | **Asdfghjklzy3**: Ballet Swan, Golden Jaguar | **liaIovesyou**: Hare |
+| 06:41 | **kenzuhie**: Alpaca (FR), Winged Tiger | **as_ishere**: Mini Pig (R) |
+| 06:36 | **Looking_4Jazzy**: Snowball Pug (MFR), Royal Palace Spaniel (MFR), Giant Blue Scarab (MR), Ride-A-Pet Potion | **iluvmangoes_z**: Vanilla Penguin (MFR) |
+| 06:36 | **V4mpbrandon15**: Strawberry Hatchlings ×5, Tilcayo, Arctic Dusk Dragon (MFR), Zombie Wolf (NFR), Pupcake (NR), Pet Handler Pro Certificate | **LoriDreamy123**: Evil Unicorn (FR) |
+| 06:36 | **Elijah7267**: Goose (R), Bush Elephant | **Alphaaaa_12**: Dalmatian (FR) |
+| 06:36 | **XxNekito_KawaiiixX2**: Fallow Deer (NR) | **mjay_alt02**: Fallow Deer ×4 |
+| 06:36 | **WEKOLAD146**: Caramelgeist (M), Mrs. Whiskerpips (NR) | **dian_diW**: Pet Handler Pro Certificate |
+| 06:36 | **megaicyporcupine**: Ladybug (N) | **bonnitasarita**: Paint Sealer ×9, Black-Footed Ferret, Ribbon Seal, Chestnut Glyptodon, Bobageist |
+| 06:36 | **3amlaufey**: Vol. 2 Pets Plus Sticker Pack | **Keyskfha**: Lebkuchilla |
+| 06:36 | **TMDung20**: Fly-A-Pet Potion | **Mandarinka_UvU**: Dragonfruit Fox ×2 |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
