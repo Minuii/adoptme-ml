@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 02:46 UTC by the scrape workflow._
+_Updated 2026-12-24 02:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 02:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 55,392 | 2026-12-24T02:46 |
-| elve | 44 | 60,912 | 2026-12-24T02:46 |
+| amvgg | 44 | 55,768 | 2026-12-24T02:56 |
+| elve | 44 | 61,447 | 2026-12-24T02:55 |
 
-## AMVGG completed trades: 213,671 total
+## AMVGG completed trades: 213,685 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 487 |
+| 2026-12-24 | 501 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 02:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:56 | **MarilynBrandt953**: Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (NFR), Chihuahua (M) | **kkjvc**: Owl (FR) |
+| 02:56 | **iccsk_y**: Harp Seal (MFR), Shark Puppy (FR), Spring Bunny Hood, Pink Cat Ear Headphones | **KailaLucy09**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion |
+| 02:56 | **luzz_45637827**: Reindeer Dragon, Snowy Walrus, Snowshoe Hare | **KailaLucy09**: Snowy Bear ×18 |
+| 02:56 | **Mochi_isthebestdogo**: Brown Bear (MFR), Pupcake (M) | **mellyhosten042782**: Alley Cat (MFR), Quokka (MFR), Respectful Mustache |
+| 02:56 | **moosemilkgod35**: Retired Egg ×8 | **conejitosgorditoss**: Pom Pom Lemming (N) |
+| 02:56 | **manuela_shhdhs**: Siamese Cat, Chicken, Black Springer Spaniel | **0FFNINEE**: Border Collie, Munchkin Cat (R) |
+| 02:56 | **Blaze_SavageYT**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion | **Thatneyo**: Kangaroo (FR) |
+| 02:56 | **CUP1DSFRI3ND**: Cabbit (FR) | **Khmerangel4130**: Halo, Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet |
+| 02:56 | **raspberry17370**: Lebkuchilla ×2 | **nnoixz**: Ride-A-Pet Potion ×2 |
+| 02:56 | **4cosha**: Arctic Reindeer | **kaccka1**: Arctic Reindeer (FR) |
+| 02:56 | **XxDrasplatoonxX**: Quokka (MFR) | **Ilove_Pudim120**: Halloween White Ghost Dragon, Leopard Shark, Propeller Hat, Irish Elk (NR) |
+| 02:56 | **Mishh_Gamers**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings | **Nosequeponermetq**: Mini Pig (FR) |
+| 02:56 | **MatiXD12306**: Goose (R) | **Red_FilmShanks**: Cow (FR), Ride-A-Pet Potion ×4, Fly-A-Pet Potion |
+| 02:56 | **chase2312344352**: Christmas Pudding Pup (MFR) | **34kriaa**: Strawberry Hatchlings (NR) |
 | 02:46 | **C4K3YK1TTEN**: Dragon ×5, Ginger Cat (N), Festive Antlers, Triple Stroller, Witch's Caravan, Poltergeist Box | **Dima_Toweo43**: Pet Handler Pro Certificate |
-| 02:46 | **U_sulla**: Cow (FR) | **Imdelulu120**: Strawberry Hatchlings ×4, Ride-A-Pet Potion, Lebkuchilla ×2, Leopard Cat, General Sheepdog |
-| 02:46 | **rivekssa**: Unicorn (NFR) | **Xxsunflower_watherxX**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
-| 02:46 | **Alemys2011**: Strawberry Shortcake Bat Dragon (FR) ×2 | **AIexPIaysRBX**: Goose (FR), Fairy Bat Dragon (FR), Elephant, Ride-A-Pet Potion |
-| 02:46 | **fenekitfixismymain**: Canadian Goose (MR) | **Ashley616_XD**: Glyptodon (MFR), Flaming Fox |
-| 02:46 | **zliweilil**: Tilcayo (R) | **padrequibuloy**: Arctic Fox |
-| 02:46 | **Icecrymmxm**: Royal Corgi | **boundedmoney**: Moon Rabbit, Ride-A-Pet Potion |
-| 02:41 | **justkeepitcool01**: Cow (FR), Ride-A-Pet Potion | **MRX_Games007**: Kangaroo (NFR) |
-| 02:41 | **GabrielHeYuxuan769**: Reindeer Dragon ×14 | **Kipperlekangaroo**: Ride-A-Pet Potion |
-| 02:41 | **Tone_ton2**: Glacier Kitsune (NFR), Snow Owl (MFR), Frost Fury (R) | **scubba0226**: Cow (R) |
-| 02:41 | **Littl3Miss_W3nny**: Candicorn (FR), Candicorn, Arctic Fox (NR) | **Steven_665e**: Mini Pig (FR), Groundhog (R) |
-| 02:41 | **killerman_xd1**: Fly-A-Pet Potion ×10 | **vincecarlthe1**: Ride-A-Pet Potion ×18 |
-| 02:41 | **Kaiisxe**: Crystal Egg ×18 | **Blackrose8735**: Ride-A-Pet Potion |
-| 02:41 | **Blaze_SavageYT**: Sunrise Duckling (N) | **Xxsunflower_watherxX**: Fly-A-Pet Potion |
-| 02:36 | **wendy_fav**: Mini Pig (FR), Strawberry Shortcake Bat Dragon (FR), Lion (R) | **mereline178**: Evil Unicorn (FR) |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
