@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 19:31 UTC by the scrape workflow._
+_Updated 2026-12-24 19:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 19:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 89,412 | 2026-12-24T19:30 |
-| elve | 44 | 99,871 | 2026-12-24T19:31 |
+| amvgg | 44 | 89,818 | 2026-12-24T19:41 |
+| elve | 44 | 100,508 | 2026-12-24T19:40 |
 
-## AMVGG completed trades: 217,243 total
+## AMVGG completed trades: 217,271 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 4,059 |
+| 2026-12-24 | 4,087 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 19:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:30 | **DiamanteRoyale1**: Cow | **DayneSolin**: Aurelicorn ×3 |
-| 19:30 | **YTKA_StrayKids**: Candicorn | **trixiethepretty071**: Toasty Red Panda (MFR), Tan Chow-Chow (MFR), Happy Clam, Harp Seal |
-| 19:30 | **lilmlp**: Pupcicle (MFR), Brown Bear (FR) | **dinadu135**: Aurelicorn |
-| 19:30 | **deadlife_inhell**: Strawberry Shortcake Bat Dragon (R), Dango Penguins (M), 2022 Birthday Confetti Cannon, Tiny Wings, Dragonfruit Fox (NR) ×3, Green Amazon (M) | **yeetimaheadout7**: Strawberry Shortcake Bat Dragon (NFR) |
-| 19:30 | **ehdrea**: Mini Pig (NFR), Fallow Deer, Field Mouse, Meerkat | **VITAMINKA_YOU2**: African Wild Dog (R) |
-| 19:30 | **guillemoran**: African Wild Dog (NFR) | **BethAnnie831**: Frost Dragon (NFR) |
-| 19:30 | **PrincezzNatty**: Aurelicorn, Ride-A-Pet Potion | **baz33l**: Water Rabbit (M) |
-| 19:30 | **MarilynBrandt953**: Tri-horned Treehopper (MFR) ×2 | **higuysitskobe**: Turtle (FR), Candicorn (N), Rainbow Maker, Rain Cloud Hat, 2022 Birthday Party Horn ×2, Tiny Wings |
-| 19:30 | **AJphantomisheree**: Aurelicorn | **Diec19Nuevec**: Pet Handler Pro Certificate ×7 |
-| 19:30 | **1Biahsz_altx**: Snowball Pug (M), Fly-A-Pet Potion | **qwtalia**: Snowball Pug (MFR) |
-| 19:30 | **dimon221221332**: Strawberry Hatchlings | **use1esssq**: Angelic Mistletroll (M) ×2 |
-| 19:30 | **muhuwn**: Cow (FR), Siamese Cat (FR), Aurelicorn (MFR), Aurelicorn (NFR), Aurelicorn | **Yuzukezzy**: Goose (MFR) |
-| 19:30 | **Chiikausgai**: Ride-A-Pet Potion | **wishinguvyjgdghh**: Lebkuchilla |
-| 19:30 | **ChallengeTO_5k**: Goose (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion, Angus Cow (M) | **Yuzukezzy**: Crow (NFR) |
-| 19:30 | **Galapogus7**: Cow (FR), Cerberus (NFR) | **Milka93211**: Alpaca (FR) |
+| 19:41 | **platafosa**: Tortuga de la Isla, Sheeeeep (R), Unicorn | **holixd489632**: Aurelicorn |
+| 19:41 | **CbonLesPates1**: Goose (FR) | **mewwloes**: Peppermint Penguin (R), Arctic Fox (R), Fly-A-Pet Potion |
+| 19:41 | **kittyzxiq**: Pet Handler Pro Certificate ×2 | **TheBeautyOfAnimals**: Mochi Meow (M), Gumball Caterpillar (M), Cocoadile (M), Jiggly Jerboa (M) |
+| 19:36 | **yraroblakc**: Ride-A-Pet Potion ×2 | **krimpriiz**: Golden Lettuce |
+| 19:36 | **user183847274**: Turtle (R), Ride-A-Pet Potion, Cherub Chipmunk (N), Cherub Chipmunk (R), Ant (NR) | **SyndromGG**: 2021 Uplift Butterfly (MFR), Ghost (MFR) ×2, Waffle Wyrm (MFR), Fossa (MR), Arctic Dusk Dragon (FR), Maine Coon (MR) |
+| 19:36 | **Claruchi7485**: Diamond Hummingbird | **RblxInland6822**: Ride-A-Pet Potion ×2, Royal Capuchin Monkey (N) |
+| 19:36 | **GONEP12Y**: Strawberry Shortcake Bat Dragon (FR), Arctic Fox (FR) | **fabrielpanapro**: Arctic Reindeer (FR), Ride-A-Pet Potion ×3 |
+| 19:36 | **Gabi_armyeblink**: Angelic Mistletroll (M) | **MapleLull**: Fly-A-Pet Potion ×2 |
+| 19:36 | **0Neizvestnost0**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×5 | **HelloKittyMR**: Candicorn |
+| 19:36 | **Roblokx10298**: Sheeeeep (R) | **Jemmajustslayy**: Brown Bear (R), Koi Carp ×2, Amami Rabbit, Scarlet Butterfly, Easter Bunny (N) |
+| 19:36 | **lilmlp**: Queen Bee (NFR), Ram (NR) | **realpdrilla1**: Aurelicorn |
+| 19:36 | **tarrace_house**: Reindeer Dragon | **whois_mal**: Snow Globe Box ×8 |
+| 19:36 | **probably_ems**: Munchkin Cat (MFR) | **15kjulqq**: Tree Kangaroo (MFR), Moose Calf (MFR), Spring Bunny Hood |
+| 19:36 | **jobma228**: Harp Seal, Arctic Hare (N) | **dian_diW**: Fly-A-Pet Potion |
+| 19:36 | **Kipperlekangaroo**: Crocodile (R) | **Berryvision_fan**: Red Dutch Guinea Pig, Pig (R) |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
