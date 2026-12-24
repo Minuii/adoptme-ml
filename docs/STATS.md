@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-24 19:41 UTC by the scrape workflow._
+_Updated 2026-12-24 19:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 67 | 2026-11-11T1036Z | 2026-12-24T1846Z |
-| amvgg | 168 | 2026-11-11T1036Z | 2026-12-24T1746Z |
+| amvgg | 169 | 2026-11-11T1036Z | 2026-12-24T1946Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 89,818 | 2026-12-24T19:41 |
-| elve | 44 | 100,508 | 2026-12-24T19:40 |
+| amvgg | 44 | 90,031 | 2026-12-24T19:45 |
+| elve | 44 | 100,531 | 2026-12-24T19:45 |
 
-## AMVGG completed trades: 217,271 total
+## AMVGG completed trades: 217,297 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 4,087 |
+| 2026-12-24 | 4,113 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 19:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:41 | **platafosa**: Tortuga de la Isla, Sheeeeep (R), Unicorn | **holixd489632**: Aurelicorn |
-| 19:41 | **CbonLesPates1**: Goose (FR) | **mewwloes**: Peppermint Penguin (R), Arctic Fox (R), Fly-A-Pet Potion |
-| 19:41 | **kittyzxiq**: Pet Handler Pro Certificate ×2 | **TheBeautyOfAnimals**: Mochi Meow (M), Gumball Caterpillar (M), Cocoadile (M), Jiggly Jerboa (M) |
-| 19:36 | **yraroblakc**: Ride-A-Pet Potion ×2 | **krimpriiz**: Golden Lettuce |
-| 19:36 | **user183847274**: Turtle (R), Ride-A-Pet Potion, Cherub Chipmunk (N), Cherub Chipmunk (R), Ant (NR) | **SyndromGG**: 2021 Uplift Butterfly (MFR), Ghost (MFR) ×2, Waffle Wyrm (MFR), Fossa (MR), Arctic Dusk Dragon (FR), Maine Coon (MR) |
-| 19:36 | **Claruchi7485**: Diamond Hummingbird | **RblxInland6822**: Ride-A-Pet Potion ×2, Royal Capuchin Monkey (N) |
-| 19:36 | **GONEP12Y**: Strawberry Shortcake Bat Dragon (FR), Arctic Fox (FR) | **fabrielpanapro**: Arctic Reindeer (FR), Ride-A-Pet Potion ×3 |
-| 19:36 | **Gabi_armyeblink**: Angelic Mistletroll (M) | **MapleLull**: Fly-A-Pet Potion ×2 |
-| 19:36 | **0Neizvestnost0**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×5 | **HelloKittyMR**: Candicorn |
-| 19:36 | **Roblokx10298**: Sheeeeep (R) | **Jemmajustslayy**: Brown Bear (R), Koi Carp ×2, Amami Rabbit, Scarlet Butterfly, Easter Bunny (N) |
-| 19:36 | **lilmlp**: Queen Bee (NFR), Ram (NR) | **realpdrilla1**: Aurelicorn |
-| 19:36 | **tarrace_house**: Reindeer Dragon | **whois_mal**: Snow Globe Box ×8 |
-| 19:36 | **probably_ems**: Munchkin Cat (MFR) | **15kjulqq**: Tree Kangaroo (MFR), Moose Calf (MFR), Spring Bunny Hood |
-| 19:36 | **jobma228**: Harp Seal, Arctic Hare (N) | **dian_diW**: Fly-A-Pet Potion |
-| 19:36 | **Kipperlekangaroo**: Crocodile (R) | **Berryvision_fan**: Red Dutch Guinea Pig, Pig (R) |
+| 19:45 | **abbyissocool_lol**: Crystal Egg ×5 | **Aownzis**: Pudding Cat |
+| 19:45 | **sedamanga212**: Turtle (FR) | **BUNUIUEWR**: Aurelicorn ×2 |
+| 19:45 | **Pierrots_soulmate**: Ocelot (M), Reindeer Dragon (N) | **larrvqx**: Ride-A-Pet Potion |
+| 19:45 | **dreamingxmaddiee**: Frost Fury (R) | **hamakomiuk**: Snowshoe Hare (M), Ranger Beaver (FR), Lebkuchilla, Mighty Haetyphoon Animated Sticker, Tasmanian Tiger (NR), Oakee Wizard (FR), Ground Sloth (FR), Dragon (R), Golden Dragon, Count Slothula |
+| 19:45 | **fashiongirl_2013**: Cow | **JenPlaysBS**: Aurelicorn ×3 |
+| 19:45 | **Illitfofasbr2**: Arctic Reindeer (FR) | **Shzxvr**: Aurelicorn ×4 |
+| 19:45 | **Pretty6767996girl**: Snowy Cookie ×2, Snowy Bear (N) ×2, Holly Moth (N), Ocelot (N), Crystal Egg ×2 | **NightVoidRealm**: Ride-A-Pet Potion |
+| 19:45 | **CbonLesPates1**: Bush Elephant (FR), Chihuahua (M) | **Kio123ice**: Unicorn Horn |
+| 19:45 | **iiiPinkyBlossomx**: Cow (R), Kitty Biscuit, Crystal Egg ×7 | **AwfulxLilly**: Cow (FR) |
+| 19:45 | **Qu33nDQCrimsonO19932**: Reindeer Dragon ×6 | **iiiPinkyBlossomx**: Reindeer Dragon (N) |
+| 19:45 | **Gvhggvtyfgfcg**: S'mores Raccoon, Sprout Snail, Winter Doe | **Mashka02015**: Fly-A-Pet Potion |
+| 19:45 | **ContentOtter9075**: Polar Bear (MFR), Shark (MFR) | **ST4Rxii0lli3**: Meerkat (MFR) |
+| 19:45 | **im_faith2200**: Wood Pigeon (MFR), Leopard Shark (MFR) | **TheRealXTentacionXX**: Phantom Dragon (MFR) |
+| 19:45 | **lxceddream**: Strawberry Hatchlings (MFR), Silly Duck (MFR), Cherry-On-Top, Frost Dragon Headband | **Marilynbrandt662**: Aurelicorn (MFR) |
+| 19:45 | **blue_robot33**: Diamond Butterfly (FR) | **Vilka08353**: Turtle (FR), Ride-A-Pet Potion, Mighty Haetyphoon Animated Sticker, Racetrack House |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
