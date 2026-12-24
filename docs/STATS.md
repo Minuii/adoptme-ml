@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 09:11 UTC by the scrape workflow._
+_Updated 2026-12-24 09:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 09:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 68,122 | 2026-12-24T09:11 |
-| elve | 44 | 75,476 | 2026-12-24T09:10 |
+| amvgg | 44 | 68,280 | 2026-12-24T09:15 |
+| elve | 44 | 75,514 | 2026-12-24T09:16 |
 
-## AMVGG completed trades: 214,685 total
+## AMVGG completed trades: 214,703 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,501 |
+| 2026-12-24 | 1,519 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 09:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:11 | **itzi1u**: Robo Dog (R), Sea Turtle (NR) | **77iixll**: Harp Seal |
-| 09:11 | **johnzyrus756**: Chocolate Chip Bat Dragon (NFR), Cryptid (FR), Cow (NFR) | **meisluvadoptme**: Frost Dragon (FR) |
-| 09:11 | **nawfa_1212**: Ride-A-Pet Potion ×8 | **8enjineji**: Strawberry Hatchlings |
-| 09:11 | **tysa3957**: Arctic Dusk Dragon (NR) | **rusl_le**: Frostbite Bear |
-| 09:11 | **trade11759**: Munchkin Cat (R), Ride-A-Pet Potion ×12, Fly-A-Pet Potion | **djitconmemay123**: Turtle (FR) |
-| 09:11 | **jupiter_chelsx**: Munchkin Cat (NFR), Koi Carp (MR), Hare, Lamb (FR) | **f1_xx1**: Cabbit (FR) |
-| 09:11 | **lmaoitsJoseph**: Reindeer Dragon ×12 | **Magria_Maria**: Ride-A-Pet Potion |
-| 09:11 | **Dxv1ls_Workxr**: Crow (FR), Cow (FR), Sugar Glider (FR), Shark Puppy (R), Unicorn Horn, Rose Dragon (NFR) | **meisluvadoptme**: Frost Dragon (FR) |
-| 09:11 | **polopolopilaes**: Chocolate Chip Bat Dragon (NFR), Flamingo (NFR), Rainbow Maker, Unicorn Horn, Elephant (FR) | **meisluvadoptme**: Frost Dragon (FR), Fly-A-Pet Potion ×2 |
-| 09:06 | **Robillionnaire**: Golden Hamster (MFR) | **Thebossoflaughter**: 2022 Birthday Party Horn |
-| 09:06 | **nsjfjfl**: Snowy Cookie, Snowy Bear ×3, Three Blind Mice | **realacckeira8v**: Retired Egg ×11 |
-| 09:06 | **Legaspi_Jhonrey**: Orchid Butterfly (FR), Jekyll Hydra (FR), Rhino (NR), St Bernard (NR) | **L_person21**: Cryptid (FR) |
-| 09:06 | **darincha1595**: Goose (FR), Cow (FR), Peppermint Penguin (R), Arctic Fox (NFR), Brown Bear (NFR), Border Collie (R) | **xhyejxini**: Parrot (FR) |
-| 09:06 | **inot_Fallora**: Christmas Pudding House | **yvlsteph**: Ezo Flying Squirrel (M) |
-| 09:06 | **atweakk**: Shark Puppy (FR), Shark Puppy | **L3mon_Pl4ys**: Fairy Bat Dragon (FR) |
+| 09:15 | **Noob_saber000**: Diamond Butterfly (MFR), Nessie (NFR), S'mores Raccoon (MFR), Crocodile (R) | **CupidsForgot**: African Wild Dog (FR), Blazing Lion (FR), Orchid Butterfly (NFR), Orchid Butterfly (FR), Aestus (MFR) |
+| 09:15 | **KrasnayaDevka1000000**: Blue Whale (F) | **DumbBlocky**: Chihuahua ×2 |
+| 09:15 | **Sofiapasazzz**: Hawk, Golden Albatross | **padrushka_romashka**: Ride-A-Pet Potion |
+| 09:15 | **aryari_notfound**: Polar Bear | **lori_cotruta177**: Lamb ×2 |
+| 09:15 | **Evelyn_1022360**: Burger Bear (N), Sushi Penguin (N), Urban Egg, Chameleon (N), Patchy Bear (MR) | **8enjineji**: Strawberry Hatchlings |
+| 09:15 | **siesie09_x**: Munchkin Cat (NFR), Mini Pig (FR) | **Lda280**: Groundhog (MFR), Spring Bunny Hood |
+| 09:15 | **N4TSJ0Y**: Ride-A-Pet Potion | **Dinie_jellyfish**: Choo Choo Train, Shoebill (M) |
+| 09:15 | **prolugot**: RGB Monster Truck | **Dinie_jellyfish**: Latte Motorcycle |
+| 09:15 | **Klaysi_flayra**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **aliciapia123**: Cattuccino (M), Pangolin (M), 2026 Birthday Butterfly (M), Rubber Ducky (M), Mummy Spider (N) |
+| 09:15 | **petwearntoys1**: Rainbow Trout (M), Bison (M) | **angelina67238**: Fly-A-Pet Potion |
+| 09:15 | **Alexitzdracomon**: Baku (NFR), Capricorn (R), Squid, Cotton Candy Hat | **Koto2920**: Owlbear (FR) |
+| 09:15 | **Flufjasi**: Fly-A-Pet Potion, Ride-A-Pet Potion | **89762348726379420839**: Wolf (N) ×2 |
+| 09:15 | **kaylieee_7**: Pink Betta Fish (M), Vanilla Penguin (NR) | **APBYZNK44348**: Pig (FR) |
+| 09:15 | **im_bell067**: Peppermint Penguin (FR), Fly-A-Pet Potion | **renleaf090640**: Sugar Glider (FR) |
+| 09:15 | **katniss_drawing**: Ride-A-Pet Potion | **swrvexx**: Thinking Hat |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
