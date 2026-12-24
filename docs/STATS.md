@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 13:26 UTC by the scrape workflow._
+_Updated 2026-12-24 13:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 13:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 76,243 | 2026-12-24T13:26 |
-| elve | 44 | 84,713 | 2026-12-24T13:25 |
+| amvgg | 44 | 76,411 | 2026-12-24T13:31 |
+| elve | 44 | 84,747 | 2026-12-24T13:31 |
 
-## AMVGG completed trades: 215,387 total
+## AMVGG completed trades: 215,400 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 2,203 |
+| 2026-12-24 | 2,216 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 13:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:31 | **Frenchepaw**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings (FR), Arctic Reindeer (FR), Frost Unicorn (FR), Mr. Whiskerpips (M), Angel Wings | **Cinzsins**: Giant Panda (FR) |
+| 13:31 | **nikitaloooll7**: Brown Springer Spaniel (R) | **cookies_135790**: Ride-A-Pet Potion |
+| 13:31 | **nikitaloooll7**: Business Monkey (R) | **cookies_135790**: Ride-A-Pet Potion |
+| 13:31 | **CAXAPOK_bvd**: Fly-A-Pet Potion ×2, Frost Fury (R) | **I_KermitDEATH**: Arctic Fox |
+| 13:31 | **bannedrobloxfan**: Goose (R) | **CantLoginaa**: Cabbit (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 13:31 | **Maya44hl**: Siamese Cat (NFR), Ride-A-Pet Potion, Fly-A-Pet Potion | **FruitcakeSEALS**: Fairy Bat Dragon (NFR) |
+| 13:31 | **K5R9M**: Golden Lettuce ×2, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **fewwral_sing**: Super Age-Up Potion |
+| 13:31 | **as_ishere**: Shark Puppy (R) | **GONEP12Y**: Pig, Ride-A-Pet Potion ×2 |
+| 13:31 | **edmunds15**: Arctic Fox (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **as_ishere**: Crocodile (R) |
+| 13:31 | **Aminapro111222**: Turtle (FR) | **harina700000**: Elephant (FR), Frost Fury (FR), Sea Turtle (MFR) |
+| 13:31 | **nsjfjfl**: Purrowl ×2, Pelican Stroller | **khalisa5B**: Retired Egg ×8 |
+| 13:31 | **irmao_mlof**: Irish Water Spaniel, Many Mackerel, Tuxedo Cat (N), Mini Schnauzer, Ride-A-Pet Potion | **bundledbatss**: Spinning Cat Animated Sticker |
+| 13:31 | **no_anniaomg**: Crow (FR), Giant Panda (FR), Strawberry Shortcake Bat Dragon (NFR), Dalmatian (FR), Munchkin Cat (MFR) | **Rint0ru**: Giant Panda (NFR) |
 | 13:26 | **fr_alex8**: Puffin, Pain au Chat ×14 | **At_lucy**: Copycat |
 | 13:26 | **angelicdreamyv**: Chocolate Dutch Guinea Pig (N) | **akksnyla1**: Ride-A-Pet Potion ×6 |
-| 13:26 | **Ksenka866**: Turtle (FR), Caterpillar (R) | **L_person21**: Mermicorn (FR), Goat (R) |
-| 13:26 | **benllienkaaaaa**: Toy Monkey (R) | **addmymain62**: Wooly Rhino |
-| 13:21 | **Fxderchen2**: Lebkuchilla (N) | **uianshu**: Ride-A-Pet Potion ×6 |
-| 13:21 | **wolf20302035**: Parrot (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3 | **cnjsdmonlu**: Evil Unicorn (NFR) |
-| 13:21 | **kainah_111**: Strawberry Hatchlings (FR), Polar Bear (R), Axolotl (FR) | **lcmhuman**: Crocodile (R) |
-| 13:21 | **vryxsian**: Paint Sealer ×3 | **XxTaooxX**: Ezo Flying Squirrel ×7 |
-| 13:21 | **TheRataYTQueso2**: Ninja Monkey (NFR) | **zfjsfitst55**: Fly-A-Pet Potion ×4 |
-| 13:21 | **ADOPTME_TRADER0510**: Turtle (FR) | **Z1NCHES**: Pig (NFR), Fly-A-Pet Potion ×2 |
-| 13:21 | **Palestine_2801**: Balloon Unicorn (FR) | **yanxirb**: Jellyfish (MFR), Bunny Swirl (MFR), Fly-A-Pet Potion |
-| 13:21 | **Rpvsophia**: Bush Elephant (MFR), Water Rabbit (M), Mini Schnauzer (N), Snowshoe Hare ×2 | **arronmamark**: Goat (MFR), Sheeeeep (MFR) |
-| 13:21 | **tamaramillka097**: Persian Cat (N) | **Jolla9999**: Christmas Pudding House |
-| 13:21 | **WillyUwU0**: Cryptid (FR), Turtle (NFR), Irish Water Spaniel (R) | **kkjvc**: Crow (FR) |
-| 13:21 | **iwantfruitlove**: Hamster (MFR), Birthday Butterfly 2024 (MFR), Waffle Wyrm (M), Kelp Crewmate (M), Snowshoe Hare (N), Snowy Mammoth (N), Clockwork Mouse (M), Ride-A-Pet Potion ×3, Water Opossum (N), Blue Cat (N), Classic Trade Stand, Tree Frog (N), Clockwork Mouse (N) | **Tropicxl_vibessz**: Frost Fury (NFR) |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
