@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 12:31 UTC by the scrape workflow._
+_Updated 2026-12-24 12:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 12:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 74,449 | 2026-12-24T12:31 |
-| elve | 44 | 82,555 | 2026-12-24T12:31 |
+| amvgg | 44 | 74,798 | 2026-12-24T12:41 |
+| elve | 44 | 83,004 | 2026-12-24T12:40 |
 
-## AMVGG completed trades: 215,226 total
+## AMVGG completed trades: 215,250 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 2,042 |
+| 2026-12-24 | 2,066 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 12:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:31 | **dfsfwx112**: Strawberry Hatchlings (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **st4rinthesky_sayhi**: Munchkin Cat |
-| 12:31 | **Queenplab**: Fairy Bat Dragon (R), Harp Seal | **deustchla**: Harp Seal (MR) |
-| 12:31 | **SPRINGFIRE357**: Arctic Fox (FR) | **millionmoloko**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion ×3 |
-| 12:31 | **aliyahhni**: Arctic Fox ×2, Fly-A-Pet Potion | **orlika2009**: Kangaroo (FR) |
-| 12:31 | **TAYA_CYXAPUK**: Golden Chow-Chow, Jacobin Pigeon (M), Snowshoe Hare ×3 | **teddybear13842**: Fly-A-Pet Potion |
-| 12:31 | **Vqmpstqrry**: Sugar Axolotl (MFR), Glormy Hound (MFR), Caelum Cervi (FR) | **Angelic_Cars**: Tortuga de la Isla (MFR), Meerkat (MFR) |
-| 12:31 | **TheRataYTQueso2**: Bunny Swirl (MR) | **Youdi_off**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
-| 12:31 | **KnifeonKeys**: Cow | **cxbvnniz**: Frost Dragon Collar |
-| 12:31 | **PrincessA1496**: Ride-A-Pet Potion ×4, Reindeer Dragon ×14 | **krystal94949484**: Unicorn (NFR) |
-| 12:31 | **Meow_kiti01**: Ride-A-Pet Potion | **okayyyy352**: Snowy Bear ×18 |
-| 12:31 | **Dominat0r_Sha**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×8, Shark Puppy | **orlika2009**: Cow (R) |
-| 12:31 | **Syshsf237**: Snow Monkey (MFR), Sushi Penguin (MFR), Panda (MFR), Apple Owl (MFR), Yeti (MFR), Red Squirrel (MFR), Longhorn Cow (MFR), Clover Cow (M), Elf Hat | **dojejebegsid**: Irish Water Spaniel (MFR) |
-| 12:31 | **AltAccForNeblio**: Owlbear, Ride-A-Pet Potion | **kainah_111**: Rose Dragon (FR) |
-| 12:31 | **Mintiecorn**: Evil Unicorn (NFR), Dalmatian (MFR), Mermicorn (FR), Toaster Hat | **LizzieSpareAccount**: Giraffe (NFR) |
-| 12:31 | **xxxLeikeplas07xxx**: Clockwork Mouse ×6 | **katie29_k**: Bobageist |
+| 12:41 | **blossomypinks**: Bunny Swirl ×2 | **Xxchloe_lovebud**: Fly-A-Pet Potion |
+| 12:41 | **millka11111111**: Ghost Dog | **Xxchloe_lovebud**: Ride-A-Pet Potion |
+| 12:41 | **obvirome6**: African Wild Dog (MFR), Tri-horned Treehopper (MFR) | **1dayto100dayrich09**: Blazing Lion (MFR) |
+| 12:41 | **gothicklover**: Unicorn (NFR), Strawberry Shortcake Bat Dragon (R), Fly-A-Pet Potion ×2 | **megsvcaccount**: Turtle (NFR) |
+| 12:41 | **Str3amN0va2024**: Rainbow Maker, Candicorn, Rain Cloud Hat, Fly-A-Pet Potion | **YuroMiyuk1**: Frost Dragon Backpack, Frost Dragon Headband, Frost Dragon Collar |
+| 12:41 | **Vip47159**: Crocodile (FR), Unicorn (NFR) | **asteryynn**: Kangaroo (FR) |
+| 12:41 | **NastyaCat_Play2**: Fly-A-Pet Potion ×5, Pet Handler Pro Certificate ×6, Ride-A-Pet Potion ×6 | **nuceho**: Turtle (FR) |
+| 12:41 | **errerrerereder_eder**: Mochi Meow ×6 | **itz_gubkabob1**: Ride-A-Pet Potion |
+| 12:41 | **Moommybirh**: Turkey, Husky, Alley Cat (FR), Ride-A-Pet Potion ×4, Moon Rabbit, Indian Leopard, Angus Bull | **dtOvsq**: Arctic Fox (FR) |
+| 12:41 | **qw1lxI**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×13 | **Kayla_frog45**: Kangaroo (FR) |
+| 12:41 | **Rosey_0674**: Elephant (FR) | **wompwomp23401**: Bush Elephant (R) |
+| 12:41 | **Xiaojun_awa**: Shrew (FR) | **icns7777**: Fly-A-Pet Potion ×3 |
+| 12:41 | **kkjvc**: Cryptid (NFR) | **NEFORKORYAGA**: Crow (FR), Fairy Bat Dragon (NFR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2 |
+| 12:36 | **ccadqy**: Burger Boots | **melik3sanim3**: Retired Egg ×18 |
+| 12:36 | **muniradypa**: Reindeer Dragon ×14 | **Amvvgg1day**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
