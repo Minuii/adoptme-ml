@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 21:01 UTC by the scrape workflow._
+_Updated 2026-12-24 21:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 21:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 92,937 | 2026-12-24T21:01 |
-| elve | 44 | 104,179 | 2026-12-24T21:01 |
+| amvgg | 44 | 93,280 | 2026-12-24T21:11 |
+| elve | 44 | 104,750 | 2026-12-24T21:10 |
 
-## AMVGG completed trades: 217,746 total
+## AMVGG completed trades: 217,804 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 4,562 |
+| 2026-12-24 | 4,620 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 21:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:01 | **Thanatoswantstobeok**: Husky (MFR), Haetyphoon (N) | **stvrcasm**: Haetyphoon (MFR) |
-| 21:01 | **natu234190**: Teddy Bear Friend (N), Hermit Crab | **Qualisiti**: Angelic Mistletroll, Holly Moth |
-| 21:01 | **bitterfullove**: Parrot (FR) | **kellisynh**: Crow (FR), 2022 Birthday Party Horn, Ride-A-Pet Potion |
-| 21:01 | **ajuntaora**: Irish Water Spaniel (NFR), Frost Fury (FR), Meerkat (FR), Unicorn (N), Strawberry Hatchlings (R) ×3, Strawberry Hatchlings (FR), Kangaroo (R), Fly-A-Pet Potion ×2, Cow (FR), Kangaroo (FR) ×3, Kangaroo (NFR), Ride-A-Pet Potion ×2 | **Miusa64**: Flamingo (MFR) |
-| 21:01 | **gris_anahi**: Strawberry Hatchlings, Yeti (MFR) | **recoverafterawhile**: Aurelicorn ×2 |
-| 21:01 | **Navilolp**: Unicorn | **Tusk_xxd**: Ride-A-Pet Potion |
-| 21:01 | **XUnknown_nameless**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×4 | **Paipapaprapaa**: Shark Puppy (FR) |
-| 21:01 | **unicornsparkle20097**: Cryptid (FR), Turtle (FR) ×2, Turtle (R) ×2, Harp Seal (NR), Ride-A-Pet Potion | **URF4VLUM1N3**: Owl (FR) |
-| 21:01 | **Shailyn09**: Ride-A-Pet Potion ×11 | **bl0xby**: Tiny Wings |
-| 20:56 | **siesie09_x**: Happy Duckling (N) | **Evancito1972**: Mrs. Whiskerpips (M) |
-| 20:56 | **michu23angmk**: Angelic Mistletroll ×10, Clockwork Mouse | **zerotogoodpetsadm**: Ride-A-Pet Potion |
-| 20:56 | **ContentOtter9075**: Silly Duck (NFR) | **K3NDR4_POOP**: Fly-A-Pet Potion ×4 |
-| 20:56 | **bellaoreo22**: Lebkuchilla ×4, Ride-A-Pet Potion | **Martu_xd0**: Field Mouse |
-| 20:56 | **xxEzqui450xx**: Chocolate Chip Bat Dragon (NFR) | **Lucky_Moon803**: Strawberry Shortcake Bat Dragon (NFR) |
-| 20:56 | **nnoixz**: Reindeer Dragon ×2 | **vryxsian**: Clockwork Mouse ×9 |
+| 21:11 | **Adoptme_guru9**: Lebkuchilla | **WOMANROSE2**: Angelic Mistletroll ×7 |
+| 21:11 | **86L0iL0i89**: Endangered Egg ×6 | **Serena10665**: Green Amazon |
+| 21:11 | **Marie_gamer201**: Snowy Bear (N), Snowy Walrus | **plsRpets**: Retired Egg ×9 |
+| 21:11 | **NOBIIIEEE11**: Snow Monkey (MFR) | **Serena10665**: Candy Hare (MFR) |
+| 21:11 | **Lumina20265**: Ride-A-Pet Potion ×6 | **Zetk_y**: Phantom Dragon (FR) |
+| 21:11 | **Sayuri_23149**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **1vrl0l**: Copycat |
+| 21:11 | **Sayuri_23149**: Cherry Blossom Hang Glider | **Mightymasterlad385**: Ride-A-Pet Potion ×5 |
+| 21:11 | **BanineRBLXX**: Flamingo (R), Fly-A-Pet Potion ×9 | **llkkiop12345**: Cow (FR) |
+| 21:11 | **rastafarismo10**: Aurelicorn (N) ×3, Aurelicorn ×4, Fly-A-Pet Potion, Ride-A-Pet Potion | **Aero_Rafa**: Owl (FR) |
+| 21:11 | **bears_loveme**: Goose (FR), Cabbit (FR), Peppermint Penguin (FR), Kangaroo (R), Elephant, Arctic Fox (R), Ride-A-Pet Potion ×2 | **PRODAZA_STARPETS**: Toy Monkey (MFR), Apple Owl (MFR), Chocolate Chow-Chow (MFR), Karate Gorilla (MFR), Cake Friend (M), Castle Hermit Crab (MFR), Ranger Beaver (M), Pumpkin Friend (MR), Bunny Swirl (MR), Musk Ox (MR), Pupcake (M), Tarsier (M), Gecko (M), Berry Cool Cube (MFR) |
+| 21:11 | **rastafarismo10**: Pupcake (MFR), Water Rabbit (MR), Burger Bear (M), Dragonfruit Fox (MFR), Cabbit (FR) | **Xxdiamondsea**: Cabbit (NFR) |
+| 21:11 | **Yvette_JR**: Crow (FR), Unicorn (NFR), Koala (MFR), Cake Friend | **Reterirbair1989**: Parrot (FR) |
+| 21:11 | **Aplicator312**: Balloon Unicorn (FR), Turtle (FR) ×2, Ride-A-Pet Potion | **evilcatsgomeow**: Owl (FR) |
+| 21:11 | **michu23angmk**: Angelic Mistletroll ×10, Clockwork Mouse | **ItssMeBrookie**: Ride-A-Pet Potion |
+| 21:11 | **Diec19Nuevec**: Pig, Ride-A-Pet Potion ×2 | **addser45**: Aurelicorn |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
