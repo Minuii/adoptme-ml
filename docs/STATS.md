@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 02:01 UTC by the scrape workflow._
+_Updated 2026-12-24 02:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 02:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 53,881 | 2026-12-24T02:01 |
-| elve | 44 | 59,200 | 2026-12-24T02:01 |
+| amvgg | 44 | 54,199 | 2026-12-24T02:11 |
+| elve | 44 | 59,780 | 2026-12-24T02:10 |
 
-## AMVGG completed trades: 213,552 total
+## AMVGG completed trades: 213,585 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 368 |
+| 2026-12-24 | 401 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 02:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:55 | **thefroghouse101**: Goldhorn (NFR) | **Deradonum**: Fly-A-Pet Potion ×3 |
-| 01:55 | **gergre582**: Golden Penguin (NR) | **Thomatheus12**: Fly-A-Pet Potion ×3 |
-| 01:55 | **liza8498**: Cabbit (NR), Ride-A-Pet Potion | **KingFir3Gam3r200769**: Cabbit (NFR) |
-| 01:55 | **Madeinchina1324**: Fairy Bat Dragon (FR) | **Martu_xd0**: Tri-horned Treehopper (NFR) |
-| 01:55 | **friends_ismagic**: Flamingo (NFR), Ride-A-Pet Potion ×2 | **wwexank**: Dalmatian (FR) |
-| 01:55 | **dovelith**: Crow (FR), Lion (FR) | **SkaterPlayzQueen2016**: Parrot (FR) |
-| 01:55 | **Honeymochi_oo**: Orchid Butterfly (MFR), Diamond Butterfly (MFR), Cow | **Shhdhehdneirjndnd**: African Wild Dog (MFR), Goldhorn (MFR) |
-| 01:55 | **Aownzis**: Catte | **SylCat9394**: Crystal Egg ×12 |
-| 01:55 | **jogalucouto**: Unicorn Horn, African Wild Dog (N), 2022 Birthday Cupcake Shoes, Rain Cloud Hat, Spring Bunny Hood | **D3adlyrav3Nn**: Cabbit (MFR), Siamese Cat (MFR) |
-| 01:55 | **killerman_xd1**: Crystal Egg ×18 | **lottiehrt**: Ride-A-Pet Potion |
-| 01:55 | **8qgdiw9**: Ride-A-Pet Potion ×5 | **alpaca_25230519**: Aussie Egg |
-| 01:55 | **z_vmi**: Bee (N) | **siyolipops**: Retired Egg ×18 |
-| 01:55 | **EtherEthereaI**: Retired Egg ×18 | **Swimguwin**: Kage Crow |
-| 01:55 | **Noahisthebestaltx**: Toasty Red Panda (M) | **unicorn_sobear1**: Chocolate Dutch Guinea Pig (NR) |
-| 01:55 | **krystal0l**: Arctic Dusk Dragon (MFR), Shadow Dragon Ducky (N) | **Catsdogsandblogs**: Alley Cat (MFR) |
+| 02:11 | **tokki0000**: Frost Dragon (FR), Ice Cream Cone Hat | **HolaestimadasPepos**: Owl (FR), Cow (NFR) |
+| 02:11 | **spriybe**: Peppermint Penguin (FR) ×2, Peppermint Penguin (R), Peppermint Penguin ×2 | **pranavsen**: Parrot (FR) |
+| 02:11 | **IloveBramStoker**: Caelum Cervi (R) ×2, Caelum Cervi, Cotton Candy Hat | **Reyfordf09**: Bush Elephant, Christmas Pudding Pup |
+| 02:11 | **02_iiiSofi**: Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 | **1w1kulka1w1**: Pancake Stack, Alien Eyes Hat |
+| 02:11 | **egoohated**: Rainbow Maker, Spring Bunny Hood, Husky (MR) | **qlltm**: Cabbit (NFR), Pink Cat Ear Headphones |
+| 02:11 | **TrapitaAlexa**: Aurora Fox (NFR), Cotton Candy Hat | **ixkIsaa**: Kitty Bat (M), Skelicorn (MFR), Stray Cat Dragon (MFR) |
+| 02:11 | **MoonintheEarth_Luna**: Latte Kitsune (R) | **crystalluz14**: Alley Cat |
+| 02:11 | **aumanpu**: Arctic Fox (FR) | **PARAZITKA14888**: Pig |
+| 02:11 | **Humourous_Plays**: Reindeer Dragon ×5 | **Traii237**: Reindeer Dragon (N) |
+| 02:11 | **Clarissiehello**: Cryptid (FR), Cabbit (R), Fairy Bat Dragon (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Diec19Nuevec**: Parrot (FR) |
+| 02:11 | **Your_GoodEnough**: Goose (FR), Shark Puppy (NR), Mini Pig, Alpaca (R) | **pru4226**: Balloon Unicorn (FR), Shark Puppy |
+| 02:11 | **lalaDREAM8787**: Gargoyle (FR) | **bunnimunch**: Chocolate Dutch Guinea Pig |
+| 02:06 | **Officialkitty2010**: Liger | **TheEndlessFlower**: Ride-A-Pet Potion |
+| 02:06 | **uandmeforever8**: Strawberry Shortcake Bat Dragon (FR) ×5, Siamese Cat | **RyukkHolder**: Strawberry Shortcake Bat Dragon (NFR) ×2, Chocolate Chip Bat Dragon (FR) |
+| 02:06 | **maplesinautumn**: Reindeer Dragon ×18 | **dawg1723**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
