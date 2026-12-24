@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 09:16 UTC by the scrape workflow._
+_Updated 2026-12-24 09:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 09:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 68,280 | 2026-12-24T09:15 |
-| elve | 44 | 75,514 | 2026-12-24T09:16 |
+| amvgg | 44 | 68,594 | 2026-12-24T09:26 |
+| elve | 44 | 75,950 | 2026-12-24T09:25 |
 
-## AMVGG completed trades: 214,703 total
+## AMVGG completed trades: 214,742 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,519 |
+| 2026-12-24 | 1,558 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 09:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:15 | **Noob_saber000**: Diamond Butterfly (MFR), Nessie (NFR), S'mores Raccoon (MFR), Crocodile (R) | **CupidsForgot**: African Wild Dog (FR), Blazing Lion (FR), Orchid Butterfly (NFR), Orchid Butterfly (FR), Aestus (MFR) |
-| 09:15 | **KrasnayaDevka1000000**: Blue Whale (F) | **DumbBlocky**: Chihuahua ×2 |
-| 09:15 | **Sofiapasazzz**: Hawk, Golden Albatross | **padrushka_romashka**: Ride-A-Pet Potion |
-| 09:15 | **aryari_notfound**: Polar Bear | **lori_cotruta177**: Lamb ×2 |
-| 09:15 | **Evelyn_1022360**: Burger Bear (N), Sushi Penguin (N), Urban Egg, Chameleon (N), Patchy Bear (MR) | **8enjineji**: Strawberry Hatchlings |
-| 09:15 | **siesie09_x**: Munchkin Cat (NFR), Mini Pig (FR) | **Lda280**: Groundhog (MFR), Spring Bunny Hood |
-| 09:15 | **N4TSJ0Y**: Ride-A-Pet Potion | **Dinie_jellyfish**: Choo Choo Train, Shoebill (M) |
-| 09:15 | **prolugot**: RGB Monster Truck | **Dinie_jellyfish**: Latte Motorcycle |
-| 09:15 | **Klaysi_flayra**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **aliciapia123**: Cattuccino (M), Pangolin (M), 2026 Birthday Butterfly (M), Rubber Ducky (M), Mummy Spider (N) |
-| 09:15 | **petwearntoys1**: Rainbow Trout (M), Bison (M) | **angelina67238**: Fly-A-Pet Potion |
-| 09:15 | **Alexitzdracomon**: Baku (NFR), Capricorn (R), Squid, Cotton Candy Hat | **Koto2920**: Owlbear (FR) |
-| 09:15 | **Flufjasi**: Fly-A-Pet Potion, Ride-A-Pet Potion | **89762348726379420839**: Wolf (N) ×2 |
-| 09:15 | **kaylieee_7**: Pink Betta Fish (M), Vanilla Penguin (NR) | **APBYZNK44348**: Pig (FR) |
-| 09:15 | **im_bell067**: Peppermint Penguin (FR), Fly-A-Pet Potion | **renleaf090640**: Sugar Glider (FR) |
-| 09:15 | **katniss_drawing**: Ride-A-Pet Potion | **swrvexx**: Thinking Hat |
+| 09:26 | **what_isthisanyway**: Cow (FR) ×2, Crocodile (FR), Ice Cream Cone Hat | **tokki0000**: Cryptid (FR) |
+| 09:26 | **unirkx**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6 | **Itz_Xxnicole715xX**: Arctic Fox |
+| 09:26 | **yawapiste12345679**: Strawberry Shortcake Bat Dragon (FR) ×2, Frost Fury (FR) | **kitty19ro**: Cryptid (FR) |
+| 09:26 | **happy_lollipop902**: Christmas Egg, Frost Fury (FR), Aussie Egg ×2, Fly-A-Pet Potion | **baconboy0911**: Alpaca |
+| 09:26 | **realacckeira8v**: Lebkuchilla, Bunch Of Balloons, Star Sunglasses | **90dlp**: Chocolate Dutch Guinea Pig |
+| 09:26 | **Sonix66693**: Cow (FR), Owlbear (R), Fairy Bat Dragon (NFR) | **Miusa64**: Cryptid (FR) |
+| 09:26 | **angelishkaaaaaa3**: Turtle (R), Fly-A-Pet Potion | **iq0twix**: Crocodile (FR), Shark Puppy |
+| 09:26 | **IlyaNag33**: Elephant (R), Icey Aura | **obv1manya**: Candicorn (FR) |
+| 09:26 | **yeetimaheadout7**: Munchkin Cat (MR), Hare (MFR), Tiny Wings, Ride-A-Pet Potion ×2 | **Rint0ru**: Crow (FR) |
+| 09:26 | **ashplayingrobloxwith**: Crocodile (R), Shark Puppy (R), Arctic Fox (R), Goat, Fairytale Egg | **as_ishere**: Cabbit (FR) |
+| 09:26 | **Deryn_02**: Unicorn (MFR), Snow Monkey (NR), Fly-A-Pet Potion, Pet Handler Pro Certificate | **yusokini25**: Turtle (FR) |
+| 09:26 | **CEMEH_HOCKOB**: Fly-A-Pet Potion ×7 | **djitconmemay123**: Ride-A-Pet Potion ×13 |
+| 09:26 | **rasediva**: Fly-A-Pet Potion | **vahnpot**: Reindeer Dragon (M) |
+| 09:26 | **Moon_Cloud609859**: Snowy Fox (M) | **AKI10PLAY**: Kangaroo (FR) |
+| 09:26 | **0XrbvsX0**: Cryptid (FR), Munchkin Cat | **Moon_Cloud609859**: Cabbit (NFR) |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
