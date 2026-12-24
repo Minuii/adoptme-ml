@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 23:16 UTC by the scrape workflow._
+_Updated 2026-12-24 23:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 23:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 97,828 | 2026-12-24T23:15 |
-| elve | 44 | 110,143 | 2026-12-24T23:16 |
+| amvgg | 44 | 98,166 | 2026-12-24T23:26 |
+| elve | 44 | 110,770 | 2026-12-24T23:25 |
 
-## AMVGG completed trades: 218,303 total
+## AMVGG completed trades: 218,335 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 5,119 |
+| 2026-12-24 | 5,151 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 23:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:15 | **boaqzz**: Siamese Cat (MFR) | **ciroelmaspro_13**: Balloon Unicorn (FR), Red Dutch Guinea Pig (R) |
-| 23:15 | **Alexiaxn777**: Ancient Dragon, Cat, Donkey, Poodle | **rawanstarli2**: Retired Egg ×5 |
-| 23:15 | **edgarsroblox2013**: Hedgehog (FR), Goose (R), Cabbit (FR), Spring Bunny Hood, Pet Handler Pro Certificate, Ride-A-Pet Potion, Mule | **elsalinat**: Parrot (FR) |
-| 23:11 | **lmaoitsJoseph**: Reindeer Dragon ×12 | **BasicWeather**: Ride-A-Pet Potion |
-| 23:11 | **Sarahi23685**: Holly Moth (M) | **looter_love**: Ride-A-Pet Potion ×2 |
-| 23:11 | **HazelParker9**: Strawberry Hatchlings ×3, Dog | **XxxMorennoxxX726**: Aurelicorn ×2 |
-| 23:11 | **000_0IINIC0**: Red Dutch Guinea Pig, Ice Cream Cone Hat, Goth Shoes, Pancake Stack ×2, Fly-A-Pet Potion ×2, Propeller Hat | **playpretend2**: Lebkuchilla (MFR) |
-| 23:11 | **1JJouterbanksP4L**: Strawberry Hatchlings ×4, Phoenix | **ToberRain**: Strawberry Hatchlings (N) |
-| 23:11 | **Esmaexavfc**: Toaster Hat, Spring Bunny Feet | **AltForGgg1**: Aurelicorn |
-| 23:11 | **AizenLuq**: Ride-A-Pet Potion | **AugustTrading2025**: Crystal Egg ×18 |
-| 23:11 | **adorinnXD**: Frost Dragon (FR), Parrot (FR), Hedgehog (FR) | **frevelynnnn**: Owl (NFR), Lion Cub (NFR) |
-| 23:11 | **MarioDonutReal**: Polar Bear (MFR), Munchkin Cat (FR), Munchkin Cat (R), Ride-A-Pet Potion | **linytaaaaa5aa**: Cow (NFR) |
-| 23:11 | **AVAO_120201**: Angelic Mistletroll (N) | **Etwa_wish**: Ride-A-Pet Potion |
-| 23:11 | **Mjames_2010**: Giraffe (FR), Frost Dragon (FR), Rainbow Maker, Mermicorn (FR), Shark Puppy (FR), 2022 Birthday Party Horn, Gold Crown, Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Burger Boots | **0tohero_rahul**: Bat Dragon (FR) |
-| 23:11 | **angel1cdqll**: Munchkin Cat (R) | **GisouGlow**: Aurelicorn (FR) |
+| 23:26 | **Rsweett**: Mr. Whiskerpips ×4, Golden Unicorn, Ancient Dragon | **fabrielpanapro**: Mr. Whiskerpips (N) |
+| 23:26 | **wuwsweet**: Fly-A-Pet Potion | **laki912013**: Dango Penguins |
+| 23:26 | **GONEP12Y**: Pig (R), Arctic Fox (FR), Arctic Fox ×2 | **s_ixu**: Cow (FR), Fly-A-Pet Potion ×2 |
+| 23:26 | **XxwelcomenoobxX**: Strawberry Hatchlings | **ROSHAN9865**: Copycat |
+| 23:26 | **maks070706**: Purrowl (MR) | **RobinRoosjes**: Ride-A-Pet Potion ×3 |
+| 23:26 | **Milka_05157**: Turtle (FR), Candicorn (FR), Frost Fury (FR), French Bulldog, Ginger Cat (MR) | **COALA_Coala006**: Aurelicorn (NFR) |
+| 23:26 | **beatsvic**: Pet Handler Pro Certificate | **master_200057**: Fly-A-Pet Potion |
+| 23:21 | **zoe_2677**: Owlbear (NR) | **lostinroanoke**: Candicorn (FR) |
+| 23:21 | **Kotosonoha**: Ride-A-Pet Potion ×16, Fly-A-Pet Potion ×2 | **karina0097162**: Kangaroo (FR) |
+| 23:21 | **wavehrt**: White Chef Hat, Burger Bun Hat, Chick Hat | **aittekanashiine**: Ride-A-Pet Potion |
+| 23:21 | **im_faith2200**: Aurelicorn ×4 | **dustup34**: Goose (FR) |
+| 23:21 | **GrindAccount_N1**: Arctic Dusk Dragon (MFR), Choco Penguin ×2, Capricorn (R), Red Fox (N), Scarlet Butterfly (N) | **EM4N1I**: Chocolate Dutch Guinea Pig (MFR), Burger Bear (MFR), Strawberry Hatchlings |
+| 23:21 | **Poor_toor1ch4**: Shark Puppy (MFR) | **JasperCJ161**: Werewolf (MFR) |
+| 23:21 | **GetCursedMwah**: Snowy Cookie | **sokyincito**: Bubblegeist |
+| 23:21 | **crytpfinalboss**: Mini Pig (FR) | **Pawn358**: Aurelicorn (NFR) |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
