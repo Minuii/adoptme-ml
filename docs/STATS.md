@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 05:26 UTC by the scrape workflow._
+_Updated 2026-12-24 05:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 05:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 60,827 | 2026-12-24T05:26 |
-| elve | 44 | 67,327 | 2026-12-24T05:25 |
+| amvgg | 44 | 60,985 | 2026-12-24T05:31 |
+| elve | 44 | 67,387 | 2026-12-24T05:31 |
 
-## AMVGG completed trades: 214,123 total
+## AMVGG completed trades: 214,125 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 939 |
+| 2026-12-24 | 941 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,6 +39,8 @@ _Updated 2026-12-24 05:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:31 | **kurkuma757**: Cow (FR) ×2, Mermicorn (FR), Turtle (FR), Kangaroo (FR), Lion (FR), Fly-A-Pet Potion | **ashlvyyi**: Parrot (FR) |
+| 05:31 | **pupgenderr**: Bat Dragon (FR), Chocolate Chip Bat Dragon (NFR), Strawberry Shortcake Bat Dragon (R), Jekyll Hydra (NFR), Fairy Bat Dragon (FR), Honey Badger (NR), Cerberus (NFR), Ride-A-Pet Potion, Fly-A-Pet Potion | **Elve_ii**: Shadow Dragon (NFR) |
 | 05:26 | **artloveraa1**: Strawberry Shortcake Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (FR) ×3, Dalmatian (FR), Fairy Bat Dragon (FR) | **noob1962963**: Crow (NFR) |
 | 05:26 | **loveturtlencow**: Lebkuchilla, Gemstone Egg ×2 | **Andrea148275899**: Ice Cream Hermit Crab |
 | 05:26 | **shfjgkfhskg33**: Crocodile | **kaylamicmi**: Ride-A-Pet Potion ×13 |
@@ -52,8 +54,6 @@ _Updated 2026-12-24 05:26 UTC by the scrape workflow._
 | 05:26 | **zxk4u**: Glormy Leo (NFR), Flower Power Duckling (MR), Frostbite Bear (R) ×2, Blue Ringed Octopus (M), Meerkat (NFR), Polar Bear, 2022 Birthday Confetti Cannon | **cosa_azul**: Kangaroo (MFR) |
 | 05:26 | **m0rbid_cat**: Ride-A-Pet Potion | **Cattychiee**: Ezo Flying Squirrel ×18 |
 | 05:26 | **myBestiVlad2380**: Elephant (R), Ride-A-Pet Potion ×4 | **Paipapaprapaa**: Kangaroo (FR) |
-| 05:26 | **killerman_xd1**: Reindeer Dragon ×12 | **XxAlyssa_PlayzxX4**: Ride-A-Pet Potion |
-| 05:26 | **medineDeTr1**: Strawberry Hatchlings (NF) | **Erum667**: Goat (NR), Werewolf |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
