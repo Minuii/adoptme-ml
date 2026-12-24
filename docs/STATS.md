@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 08:01 UTC by the scrape workflow._
+_Updated 2026-12-24 08:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 08:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 65,945 | 2026-12-24T08:01 |
-| elve | 44 | 72,838 | 2026-12-24T08:01 |
+| amvgg | 44 | 66,255 | 2026-12-24T08:11 |
+| elve | 44 | 73,432 | 2026-12-24T08:10 |
 
-## AMVGG completed trades: 214,515 total
+## AMVGG completed trades: 214,519 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,331 |
+| 2026-12-24 | 1,335 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,6 +39,10 @@ _Updated 2026-12-24 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:06 | **frostshadowyal**: Pet Handler Pro Certificate | **ferxfermary**: Unicorn ×2 |
+| 08:06 | **tingsMum**: Border Collie, Glacier Kitsune (FR), Aurora Fox (FR), Aurora Fox, Shark Puppy | **XxElmmzxX**: Cow (FR) |
+| 08:06 | **PrismaticRio**: Orchid Butterfly (NFR) ×3, Strawberry Shortcake Bat Dragon (FR), Pink Cat (N) | **kitipasa34gamer**: Bat Dragon (FR) |
+| 08:06 | **lavenexx_xx**: Snowy Mammoth, Frozen Penguin, Electric Hornet, Sasquatch ×3, Evil Chickatrice, Woodpecker, Merhorse, Starfish, Snow Puma ×3, Puma ×2, Donkey ×3 | **Linoshek_67**: Ride-A-Pet Potion |
 | 08:01 | **maplesinautumn**: Reindeer Dragon ×18 | **Nastya198632**: Pet Handler Pro Certificate |
 | 08:01 | **MoonintheEarth_Luna**: Reindeer Dragon ×18 | **Nastya198632**: Pet Handler Pro Certificate |
 | 08:01 | **KARXMMHERE**: Ballet Swan (MFR), Unicorn Backpack | **LMR1V**: Arctic Reindeer (FR) |
@@ -50,10 +54,6 @@ _Updated 2026-12-24 08:01 UTC by the scrape workflow._
 | 08:01 | **XxLemon_SunnyxX12345**: Ranger Beaver (M) | **Adore_Pandaz**: Ride-A-Pet Potion ×9 |
 | 08:01 | **ajdij39wq8d**: Soccer Stadium | **syharik231**: Ride-A-Pet Potion |
 | 08:01 | **lavenexx_xx**: Sprout Snail, St Bernard, Snowy Mammoth ×3, Sloth, Toucan ×3, Salamander ×2, Sabertooth ×3, Red Panda ×2, Red Crowned Crane, Jacobin Pigeon | **Linoshek_67**: Ride-A-Pet Potion ×2 |
-| 08:01 | **dagam78**: Cabbit (R) | **FatCaseOOh**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 08:01 | **beaaarr2**: Cow (FR), Border Collie (R) | **as_ishere**: Mini Pig (R), Ride-A-Pet Potion |
-| 08:01 | **Cheesepuffs_007**: Cow (FR), Chocolate Dutch Guinea Pig (MFR), Siamese Cat (R), Candicorn (R) | **AmWillowHi**: Cabbit (NFR) |
-| 07:56 | **liaIovesyou**: Ezo Flying Squirrel (F), Count Slothula | **Tifteli9**: Ezo Flying Squirrel (NR) |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
