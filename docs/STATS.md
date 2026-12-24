@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 18:46 UTC by the scrape workflow._
+_Updated 2026-12-24 18:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 18:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 87,700 | 2026-12-24T18:46 |
-| elve | 44 | 97,717 | 2026-12-24T18:46 |
+| amvgg | 44 | 88,088 | 2026-12-24T18:56 |
+| elve | 44 | 98,355 | 2026-12-24T18:55 |
 
-## AMVGG completed trades: 216,917 total
+## AMVGG completed trades: 217,057 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 3,733 |
+| 2026-12-24 | 3,873 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 18:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:46 | **Honeymochi_oo**: Owl (MFR) | **adordzxmari**: Shark Puppy (MFR), Jellyfish (MFR) ×2, Lion Cub (MFR), Caelum Cervi (MFR), Tortuga de la Isla (MFR) ×2, Shrew (MFR), Owlbear (M), Happy Clam (MFR) ×4, Platypus (M), Hero Gibbon (M), Astronaut Gorilla (MFR), Firefly (MFR), Flaming Fox (MFR) |
-| 18:46 | **wxhappy**: Ride-A-Pet Potion, Hooray ×4 | **hanako_1360**: Fly-A-Pet Potion |
-| 18:46 | **Copyology**: Aurelicorn ×2 | **fightergaming11**: Turtle (FR) |
-| 18:46 | **alipolinax**: French Bulldog | **Amvvgg1day**: Ride-A-Pet Potion |
-| 18:46 | **SweetieFoxReaI**: Aurelicorn, Phoenix (NFR), Flying Fish (M), Arctic Fox (R) | **Tiana_gamerT**: Turtle (FR) |
-| 18:46 | **arinikxx0**: Frost Fury (FR), Strawberry Hatchlings (R), Fly-A-Pet Potion ×2, Zombie Wolf (R), Gemstone Egg | **ikabackflip**: Kangaroo (FR) |
-| 18:46 | **poly0950**: Ride-A-Pet Potion ×5 | **fernanditazitazinhak**: Aussie Egg |
-| 18:46 | **EuLucker12**: Pet Handler Pro Certificate, Glormy Hound (N), Kitty Bat (NR) | **kiwi_pumkin123**: Aurelicorn |
-| 18:46 | **kishabyea**: Ride-A-Pet Potion ×11, Chihuahua | **zxl0106**: Aurelicorn |
-| 18:46 | **xLovey_Doveyyx**: Ride-A-Pet Potion ×2 | **rooz_thedemon266**: Banana Hat |
-| 18:46 | **picucurt123456**: Fly-A-Pet Potion | **Bwnana_031**: Reindeer (FR) |
-| 18:46 | **lovezgerthy**: Snow Leopard (NR) | **Alians2111jeje**: Angelic Mistletroll ×9 |
-| 18:46 | **LevelMisisAnastasiya**: Arctic Fox (FR), Fly-A-Pet Potion ×9 | **Lena32511**: Siamese Cat (FR) |
-| 18:46 | **MorYta87**: Strawberry Hatchlings, White Chef Hat | **genirli**: Ride-A-Pet Potion ×6, Fly-A-Pet Potion |
-| 18:46 | **RukkaaStore**: Ride-A-Pet Potion ×11 | **vcxitb_new**: Aurelicorn (R) |
+| 18:56 | **gdhdgxtd**: Strawberry Hatchlings | **LizardingLex**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
+| 18:56 | **Kategalx**: Fly-A-Pet Potion | **SamiauGamer_YT1**: Dog House Stroller, Donut Stroller, Swan Stroller, Lunar Stroller, Turkey Plush, Heart Balloon, Dragon Balloon, Gift Throw Toy, Classic Trade Stand |
+| 18:56 | **Evachka_Soloveva**: Amethyst Skies Mega Neon Paint, Apple Crumble Mega Neon Paint, Candy Cane Mega Neon Paint | **florence_23111**: Fly-A-Pet Potion |
+| 18:56 | **cheese_swirlli**: Snowshoe Hare (N) ×3 | **Yazzyboba**: Ride-A-Pet Potion |
+| 18:56 | **56kNika**: Skele-Rex (NR) | **hrusechka**: Shark Puppy |
+| 18:56 | **katxyria**: Sheeeeep (MFR) | **Aztecboo911**: Copycat (MFR), Quad Stroller, Ezo Flying Squirrel (M) |
+| 18:56 | **LittleCloutMaker**: Aurelicorn (N) ×2 | **Marilynbrandt662**: Copycat (M) |
+| 18:56 | **ccortiemma**: Ride-A-Pet Potion, Pudding Cat, Clownfish, Pain au Chat | **karamelka486**: Golden Chow-Chow |
+| 18:56 | **Onionlover_07**: Kangaroo (MFR), 2022 Birthday Party Hat | **Dofamine67**: Evil Unicorn (FR) |
+| 18:56 | **Zetk_y**: Waffle Wyrm (M) | **Mashka02015**: Ride-A-Pet Potion |
+| 18:56 | **LIFERANDOM5**: Peppermint Penguin (NFR) | **Tashalt2nd**: Alpaca (NFR) |
+| 18:56 | **Nutty_1352**: Strawberry Tortle (R) | **ZuzaOnlyMy**: Aurelicorn (FR) |
+| 18:56 | **Juandre10**: Lebkuchilla ×9 | **CatToBat0405**: Strawberry Hatchlings |
+| 18:56 | **By_millsjos**: Pet Handler Pro Certificate | **5XxprettyxX2**: Angelic Mistletroll ×12 |
+| 18:56 | **Jst_Kiddng**: Hedgehog (R), Mermicorn, Puptune, Ginger Cat ×2 | **Cocicka272**: Goose (N) |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
