@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 11:41 UTC by the scrape workflow._
+_Updated 2026-12-24 11:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,8 +13,8 @@ _Updated 2026-12-24 11:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 72,814 | 2026-12-24T11:41 |
-| elve | 44 | 80,856 | 2026-12-24T11:40 |
+| amvgg | 44 | 72,975 | 2026-12-24T11:45 |
+| elve | 44 | 80,872 | 2026-12-24T11:46 |
 
 ## AMVGG completed trades: 215,087 total
 
@@ -75,22 +75,22 @@ _Updated 2026-12-24 11:41 UTC by the scrape workflow._
 | 2026-12-23 22:16 | 2D Doggy | neon fly ride | 7 | 6.65 |
 | 2026-12-23 22:16 | 2D Doggy | default no potion | 1 | 0.95 |
 
-## AMVGG value changes: 9,613 since 2026-06-02
+## AMVGG value changes: 9,622 since 2026-06-02
 
 | When (UTC) | Item | Changes |
 |---|---|---|
+| 2026-12-24 11:45 | Siamese Cat | Regular 0.1825 → 0.185, Neon 0.39 → 0.4, Mega 1.1 → 1.11 |
+| 2026-12-24 11:45 | Peppermint Penguin | Neon 0.775 → 0.76, Mega 2.4 → 2.35 |
+| 2026-12-24 11:45 | Amethyst Penguin | Regular 0.52 → 0.5, Neon 2.125 → 2.05, Mega 8.7 → 8.4 |
+| 2026-12-24 11:45 | Diamond Butterfly | Neon 0.95 → 0.92, Mega 3.75 → 3.65 |
+| 2026-12-24 11:44 | Orchid Butterfly | Regular 0.47 → 0.46, Neon 1.825 → 1.75, Mega 7.3 → 7.025 |
+| 2026-12-24 11:44 | Haetae | Mega 8.3 → 8.35 |
+| 2026-12-24 11:44 | Blazing Lion | Regular 0.69 → 0.72, Neon 2.675 → 2.75, Mega 10.6 → 10.9 |
+| 2026-12-24 11:44 | Cryptid | Mega 5.6 → 5.55 |
+| 2026-12-24 11:43 | Balloon Unicorn | Regular 1.07 → 1.085, Neon 3.64 → 3.68 |
 | 2026-12-23 12:37 | Purple Butterfly | Regular 0.023 → 0.0235, Neon 0.0925 → 0.095, Mega 0.37 → 0.38 |
 | 2026-12-23 12:29 | Super Age-Up Potion | Item 0.0325 → 0.035 |
 | 2026-12-23 12:28 | 2022 Birthday Cake | Item 0.1475 → 0.15 |
 | 2026-12-23 12:28 | Tiny Wings | Item 0.07 → 0.0725 |
 | 2026-12-23 12:28 | Rain Cloud Hat | Item 0.105 → 0.1075 |
 | 2026-12-23 12:27 | 2022 Birthday Cupcake Shoes | Item 0.135 → 0.14 |
-| 2026-12-23 12:26 | Unicorn Horn | Item 0.145 → 0.15 |
-| 2026-12-23 12:26 | 2022 Birthday Party Hat | Item 0.1625 → 0.165 |
-| 2026-12-23 12:25 | Angel Wings | Item 0.2 → 0.205 |
-| 2026-12-23 12:25 | Halo | Item 0.225 → 0.23 |
-| 2026-12-23 12:25 | Rainbow Maker | Item 0.53 → 0.54 |
-| 2026-12-23 12:25 | Hive Backpack | Item 0.36 → 0.37 |
-| 2026-12-23 12:25 | Queen Bee Slippers | Item 0.56 → 0.59 |
-| 2026-12-23 12:25 | Buzzing Honeypot Hat | Item 0.74 → 0.76 |
-| 2026-12-23 12:24 | SSBD Beanie | Item 0.235 → 0.24 |
