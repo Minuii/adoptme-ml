@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 23:46 UTC by the scrape workflow._
+_Updated 2026-12-24 23:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 23:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 98,867 | 2026-12-24T23:45 |
-| elve | 44 | 111,378 | 2026-12-24T23:46 |
+| amvgg | 44 | 99,202 | 2026-12-24T23:55 |
+| elve | 44 | 112,072 | 2026-12-24T23:55 |
 
-## AMVGG completed trades: 218,390 total
+## AMVGG completed trades: 218,433 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 5,206 |
+| 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 23:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:41 | **Banquitogamer025**: Cupid Dragon (F), Snowy Walrus | **ItzEvelinchik**: Frost Phoenix (R), Dragonfruit Fox ×2, Unicorn, Pretty Pony (R), Black Chow-Chow (R), Cake Friend (R) |
-| 23:41 | **emi28na**: Dalmatian (MFR), Mechapup (NFR), Yeti (MFR) | **0bvsjamesy**: Frostbite Bear (MFR) ×3, Zombie Buffalo (MFR), Christmas Pudding Pup (MFR), 2D Kitty (MFR) |
-| 23:41 | **70daysofsuffering**: Frost Dragon (FR), Hedgehog (MFR), Giraffe (FR), Frost Dragon (MFR), Border Collie (R) | **mywhimsy**: Shadow Dragon (MFR) |
-| 23:41 | **Will0w_LIGHT2021**: Copycat (MFR), Flower Power Duckling (MR) | **Sugarfly502**: Alley Cat (MR), Yeti (MFR), Puffer Fish (MFR), Lynx (MR) |
-| 23:41 | **egoohated**: Snowman, Emu (N), Snowy Mammoth (N), Rat ×3 | **XxxSachaxxX1**: Unfortunate Eyelashes |
-| 23:41 | **L1ndoB1ndo**: Halloween Hotel, Racetrack House | **pennychan2010**: Ride-A-Pet Potion |
-| 23:41 | **lmaoitsJoseph**: Reindeer Dragon ×18 | **cupcakecuty281**: Pet Handler Pro Certificate |
-| 23:41 | **k_sybom**: Angelic Mistletroll ×6 | **mlskogen**: Ride-A-Pet Potion |
-| 23:41 | **MilkaAa_uVuh**: Tarsier | **Catyuushy**: Pupcicle, Stray Cat Dragon |
-| 23:41 | **gabsotuff**: Aurelicorn (N), Aurelicorn, Alley Cat (NR) | **Panda_Ice46**: Rainbow Maker |
-| 23:41 | **dylankm16**: Turtle (NFR), Cow (FR) ×2, Albino Monkey (FR) | **mywhimsy**: Tio De Nadal (MFR) |
-| 23:41 | **ddelicateblossom**: Hooray ×2 | **Swirl_ice12**: Cherry Blossom Flower Sticker ×9, Cherry Blossom Tree Sticker ×6 |
-| 23:41 | **wxhappy**: Hooray ×5 | **Afkfor_S**: Ride-A-Pet Potion |
-| 23:41 | **Panda_Ice46**: Sugar Glider (FR) | **starxights**: Aurelicorn ×3 |
-| 23:41 | **yellowbeargirl1**: Werewolf (MFR), Giant Anteater, Ride-A-Pet Potion ×2, Canadian Goose (M) | **cxltwaste**: Strawberry Hatchlings (NFR), Strawberry Shortcake Bat Dragon (NFR) |
+| 23:55 | **Flutterieshyy**: Owl (FR), Kangaroo (R) | **RuLinG_Edits**: Cow (FR) ×4, Turtle (FR) ×3 |
+| 23:55 | **AlisaQwenl**: Retired Egg ×18 | **9mikoo9**: Pupcicle |
+| 23:55 | **kreker0900**: Paint Sealer ×16 | **Jqwuop**: Ride-A-Pet Potion |
+| 23:55 | **mywhimsy**: Arctic Reindeer (NFR), Albino Monkey (FR), Kangaroo (FR), Turtle (NFR), Cow (FR) ×2, Frost Fury (NFR), Shrew (R) | **o0age**: Frost Dragon (FR) |
+| 23:55 | **Anya_131418**: Unicorn | **Fearless2alt3**: Ride-A-Pet Potion |
+| 23:55 | **lacecqt**: Ride-A-Pet Potion | **unixplode**: Ezo Flying Squirrel (M) |
+| 23:55 | **narcicil654**: Albino Monkey (FR) ×2, Kangaroo (FR) ×2, Cabbit (R), Mermicorn, Strawberry Penguin (FR), Chocolate Dutch Guinea Pig | **PozziBroihs**: Crow (FR) |
+| 23:55 | **Dima_98909**: Goose, Goose (FR), Strawberry Shortcake Bat Dragon (FR) ×2, Cow (FR), Cow (R), Siamese Cat (FR), Siamese Cat, Kangaroo (FR), Kangaroo (R), Candicorn (FR), Candicorn (R), Unicorn (MR) | **PozziBroihs**: Giraffe (FR) |
+| 23:55 | **donnotinteract**: Pig (R), Bready Necklace | **BRATZZZZZX**: Spring Bunny Nose, Spring Bunny Feet ×4, Pancake Stack, Tutu |
+| 23:55 | **Realmilky_Mary**: Balloon Unicorn (FR), Aurelicorn (N), Spring Bunny Hood | **Alexa183199**: Owl (FR) |
+| 23:55 | **Fayleza**: Goldhorn (MFR), Banana Plush | **RaccoonClawss**: Aurelicorn ×2 |
+| 23:55 | **0MGXALIS**: Burger Bear (MFR) | **L_person21**: Ice Cream Hermit Crab (NR) |
+| 23:55 | **auntiexleah**: Albino Monkey (MFR) | **Marilynbrandt662**: Lion (MFR) |
+| 23:55 | **AL1C3W0RLDD**: Candicorn (FR) ×2, Candicorn (R), Candicorn, Pig (NFR), Groundhog (R), Phoenix (NFR) | **PozziBroihs**: Evil Unicorn (FR) |
+| 23:55 | **lamiapatata150209**: Dango Penguins | **vika_4kafili**: Mule |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
