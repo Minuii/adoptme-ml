@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 04:11 UTC by the scrape workflow._
+_Updated 2026-12-24 04:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 04:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 58,321 | 2026-12-24T04:11 |
-| elve | 44 | 64,306 | 2026-12-24T04:10 |
+| amvgg | 44 | 58,487 | 2026-12-24T04:16 |
+| elve | 44 | 64,367 | 2026-12-24T04:16 |
 
-## AMVGG completed trades: 213,902 total
+## AMVGG completed trades: 213,933 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 718 |
+| 2026-12-24 | 749 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 04:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:06 | **D3tacheds0ull**: German Shepherd (NR), German Shepherd, Cattuccino (M), Shrew | **Tamara_dieloste2010**: Caterpillar (FR) |
-| 04:06 | **dagam78**: Unicorn Horn | **Gato_Dasha**: Pig (NFR) |
-| 04:06 | **Kosmzjud**: Arctic Fox, Polar Bear (FR), Kiwi (R), Yeti (R) | **dagam78**: Crocodile (FR) |
-| 04:06 | **shy0_X**: Headless Horse (R), Feesh, Koi Carp | **nwksuv**: Ride-A-Pet Potion |
-| 04:06 | **zyl0ttie_0rr**: Hedgehog (FR), Arctic Reindeer (FR), Cow (FR) ×2, Siamese Cat (FR), Candyfloss Chick (FR), Unicorn Horn, Arctic Fox (R), Ride-A-Pet Potion | **dagam78**: Frost Dragon (FR) |
-| 04:06 | **Mary_mxdx**: Ice Cream Truck, Magic House Door | **nwksuv**: Ride-A-Pet Potion |
-| 04:06 | **vincecarlthe1**: Cow (R) | **4mihka24**: Kangaroo (FR), Fly-A-Pet Potion ×8, Ride-A-Pet Potion |
-| 04:06 | **ii_ant4x20c**: Ride-A-Pet Potion | **aloneinthought**: Reindeer Dragon ×10 |
-| 04:06 | **katewastaken18**: Ice Cream Heels | **ii_valenO**: Ride-A-Pet Potion |
-| 04:06 | **alrsienna**: T-Rex (NFR), Halloween Golden Mummy Cat (NFR) | **xXNarynaryXx**: Frost Fury (FR) |
-| 04:06 | **LIKAN_0410**: Christmas Pudding Pup (NFR), Ride-A-Pet Potion | **florence_23111**: Polar Bear (NFR) |
-| 04:06 | **INZD7**: Royal Palace Spaniel (R), Cotton Candy Hat, Space Whale (R), Witch's Caravan, Cocoadile Sticker, Candicorn Sticker, Santa Pet Rock Sticker, Kappakid Sticker, Coconut Friend Sticker, Kelp Captain Sticker, Mini Pig Sticker, Pelican Sticker, African Painted Dog Sticker, Cheesecake Hat, Security Spotlight | **ryan_pasta12**: Millionaire Mansion |
-| 04:06 | **360Noah111**: Goose (NFR), Irish Water Spaniel (NFR), Cabbit (R), Sugar Glider ×2, Kangaroo (R), Munchkin Cat (R), Harp Seal (M), Lion Cub (R), Hot Doggo (R), Frost Dragon Headband, Rain Cloud Hat, 2022 Birthday Cupcake Shoes | **Luna_SanUwuUvu**: Giraffe (FR) |
-| 04:06 | **xxEzqui450xx**: Fairy Bat Dragon (NFR), Strawberry Hatchlings (NFR), Fly-A-Pet Potion | **cuteanya_7**: Arctic Reindeer (NFR) |
-| 04:06 | **skyeeeeeeeee_999**: Dango Penguins | **Maybiyl**: Fly-A-Pet Potion |
+| 04:16 | **Cutepatate088**: Strawberry Shortcake Bat Dragon (MFR), Spring Bunny Hood, Ride-A-Pet Potion | **CloakClover8169**: Cryptid (FR), Cow (MFR) |
+| 04:16 | **En2008z**: Owlbear (MFR), Copycat, Fly-A-Pet Potion ×2 | **XzPixel6wCelestializ**: Copycat (M) |
+| 04:16 | **Ventral_ll**: Elf Hat ×3 | **rslynxq**: Candy Cane Snail (N), Chihuahua (N) |
+| 04:16 | **dulzvra**: Cow | **cosa_azul**: Unicorn Horn, Munchkin Cat |
+| 04:16 | **sinuhbum**: Brown Bear (NFR) | **lovrs_woniee**: Ride-A-Pet Potion ×14 |
+| 04:16 | **MatiXD12306**: Strawberry Shortcake Bat Dragon (FR), Cow (FR) ×2, Arctic Fox (R), Ride-A-Pet Potion ×7, Fly-A-Pet Potion | **3Womp_Womp5**: African Wild Dog (FR) |
+| 04:16 | **Ioreliar**: Dalmatian (FR), Tortoiseshell Guinea Pig, Quokka (MFR), Hyena | **kaylamicmi**: Cow (NFR) |
+| 04:16 | **fenekitfixismymain**: Strawberry Hatchlings, Ride-A-Pet Potion, Fly-A-Pet Potion ×2 | **pinkquen1995**: Munchkin Cat (R) |
+| 04:16 | **josePC245**: Fallow Deer (NR), Astronaut Gorilla (NR) | **Diec19Nuevec**: Turtle (FR) |
+| 04:16 | **vincecarlthe1**: Ride-A-Pet Potion ×18 | **heladitoooUnU**: Fly-A-Pet Potion ×10 |
+| 04:16 | **Boypizza132**: Wild Boar, Black Panther, Longhorn Cow (N), Komodo Dragon | **lapulisra**: Christmas Pudding Pup |
+| 04:16 | **7mzlx**: Chocolate Chip Bat Dragon (NFR), Rain Cloud Hat ×2 | **katxyria**: Alpaca (NFR) |
+| 04:16 | **vincecarlthe1**: Cow, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Brxken_InTime**: Kangaroo (FR) ×2 |
+| 04:16 | **uralexkz**: Turtle (R), Ride-A-Pet Potion | **carolzinhac2009**: Many Mackerel (NFR) |
+| 04:16 | **carolzinhac2009**: Velocirooster | **OscarSantiss**: Ride-A-Pet Potion ×4 |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
