@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 11:31 UTC by the scrape workflow._
+_Updated 2026-12-24 11:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 11:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 72,466 | 2026-12-24T11:31 |
-| elve | 44 | 80,298 | 2026-12-24T11:31 |
+| amvgg | 44 | 72,814 | 2026-12-24T11:41 |
+| elve | 44 | 80,856 | 2026-12-24T11:40 |
 
-## AMVGG completed trades: 215,066 total
+## AMVGG completed trades: 215,087 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,882 |
+| 2026-12-24 | 1,903 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 11:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:31 | **Alesis719**: Strawberry Hatchlings | **SHallow_dreamX**: Irish Water Spaniel |
-| 11:31 | **Elfwomen246**: French Bulldog (MFR), Fly-A-Pet Potion ×9, Ride-A-Pet Potion | **Sxnny_Kylie**: Albino Monkey (FR) ×2 |
-| 11:31 | **Alesis719**: Strawberry Shortcake Bat Dragon (FR), Queen Bee | **4mihka24**: Dalmatian (FR) |
-| 11:31 | **Yazzyboba**: Elephant (FR), Kangaroo (R) | **LivingDoll_Luna**: Cow (R) |
-| 11:31 | **Lucky_Moon803**: Dalmatian (FR), Owlbear (MFR), Chocolate Dutch Guinea Pig (MR), Candicorn (NFR), Turtle (FR) | **bloodymedsss**: Cow (MFR) |
-| 11:31 | **v0rmix_01wq**: Sandbox Island, Ride-A-Pet Potion | **Lucky_Moon803**: Candyfloss Chick (FR) |
-| 11:31 | **reimovrse**: Dragonfruit Fox | **Anexa99**: German Shepherd |
-| 11:31 | **nonooo1717**: Tuxedo Cat, Nurse Shark (N), Ocelot (N) ×2 | **Yurika_Xleb**: Ride-A-Pet Potion |
-| 11:31 | **19391pancho**: Cabbit (NFR) | **kacang0106**: Rainbow Maker, 2022 Birthday Party Hat |
-| 11:31 | **fyfybaby684**: Beluga Whale (MR), Hermit Crab (N) | **Arisa5t**: Ride-A-Pet Potion ×2 |
-| 11:31 | **Win234323**: Ride-A-Pet Potion, Fly-A-Pet Potion | **jejejrfdrdv**: Hyena |
-| 11:31 | **PU7FN**: Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (R), Albino Monkey (FR), Kangaroo (NFR), Kangaroo (FR) | **BUBBLESGIRL5678**: Parrot (FR) |
-| 11:31 | **XxjustbenicexX1**: Cerberus (R) | **masacresss2017**: Ride-A-Pet Potion ×2 |
-| 11:31 | **Grays_777**: Zombie Chick (N) ×3, Clumpty (N) ×2 | **Mariarbx77**: Fly-A-Pet Potion |
-| 11:31 | **csg8r**: Goose (R) | **tosha0410**: Border Collie (R), Munchkin Cat (R), Vampire Dragon (FR), Dire Wolf (MFR), Jousting Horse (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 11:41 | **Kyuubi1747**: Lamb (MFR), Ride-A-Pet Potion | **ise_0889**: Tuxedo Cat (MFR), Moon Rabbit (MR) |
+| 11:41 | **yhg7gt779t**: T-Rex (MFR), Vampire Dragon (FR), Frost Fury (FR), Unicorn (NFR) | **lsagifanboy**: Chocolate Chip Bat Dragon (FR) |
+| 11:41 | **heyimpetra**: Dalmatian (R), Primal Kaijunior (NR), Snowball Pug (MR), Glider, Yule Log Dog (R), Lamb, Rhino (R), Scarebear (R), Harp Seal, Fossil Egg | **PurpleQueen149**: Hedgehog (FR) |
+| 11:41 | **Mjames_2010**: Wing Hang Glider, Mighty Haetyphoon Animated Sticker ×2 | **M4n0n_02**: Millionaire Mansion |
+| 11:41 | **soyul_0325**: Ride-A-Pet Potion | **PLSGOOBERBAG**: Lebkuchilla (R) |
+| 11:41 | **Elvevals0**: Shark Puppy, Hippo | **UwUmaks0v0**: Alley Cat (NFR) |
+| 11:41 | **xchric_x**: Hippogriff (FR), Business Monkey (R), Griffin (FR) | **Arisa5t**: Ride-A-Pet Potion ×3 |
+| 11:41 | **KalaKass**: Milk Choccybunny (M) | **WowKeramica1**: Paint Sealer ×5 |
+| 11:41 | **sharmine_langs**: Reindeer Dragon ×3 | **strawberries4jelly**: Ezo Flying Squirrel (N) |
+| 11:41 | **cuteanya_7**: Cabbit, Fly-A-Pet Potion | **Ad0re_xxx**: Siamese Cat (FR), Chihuahua (M), Lebkuchilla (NR), Coyote (MR), Ride-A-Pet Potion |
+| 11:41 | **1TZ_AD0RBSL0IS5**: Ride-A-Pet Potion, Purrowl, Waffle Wyrm | **cofchhh**: Dragonfruit Fox |
+| 11:41 | **Meow_kiti01**: Ride-A-Pet Potion | **Bendi_offi**: Snow Globe Box ×18 |
+| 11:41 | **Da_Datao**: Puffin (NFR) | **Sxnny_Kylie**: Fly-A-Pet Potion ×7 |
+| 11:41 | **cannotaffordme**: Kangaroo (FR) | **510478**: Frost Dragon Headband |
+| 11:41 | **Varvara202081**: Tilcayo, Peppermint Penguin (FR), Golden Bone | **jananana08**: Tilcayo (NFR) |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
