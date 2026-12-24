@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 18:16 UTC by the scrape workflow._
+_Updated 2026-12-24 18:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 18:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 86,483 | 2026-12-24T18:15 |
-| elve | 44 | 96,304 | 2026-12-24T18:16 |
+| amvgg | 44 | 86,902 | 2026-12-24T18:26 |
+| elve | 44 | 96,888 | 2026-12-24T18:25 |
 
-## AMVGG completed trades: 216,773 total
+## AMVGG completed trades: 216,830 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 3,589 |
+| 2026-12-24 | 3,646 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 18:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:15 | **DiamanteRoyale1**: Cow (FR) | **Nayzix2202**: Aurelicorn ×3 |
-| 18:15 | **MATEO9132G**: Kangaroo (FR), Jellyfish (R), Pig (FR) | **lQw0kss**: Strawberry Shortcake Bat Dragon (FR) |
-| 18:15 | **SecretlyRage**: Ride-A-Pet Potion ×14, Phantom Dragon, Jester Dragon, Cheetah, Hyena | **limohq**: Siamese Cat |
-| 18:15 | **ShAdow_Blue2021**: Angelic Mistletroll (M), Angelic Mistletroll ×14 | **Nyxie_OwO**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 18:15 | **H_ADFSO**: Elf Bandana | **woman_6767767**: Snowshoe Hare ×2 |
-| 18:15 | **Furryinreallaif**: Unicorn Ducky (N) | **imsIump**: Angelic Mistletroll |
-| 18:15 | **yomoiki**: Unicorn Horn | **kaylamicmi**: Quokka (MFR), Eggnog Dog (MR), Mongoose (M) |
-| 18:15 | **lvrsiim**: Penguin (FR), Chihuahua, Skelicorn | **Mimi999Masha678**: Ride-A-Pet Potion |
-| 18:15 | **Alina_02445**: Balloon Dog, Shark Swimcap, Flower Aura, Gold Tiara, Easter Egg Friends, Elf Bandana, Elf Hat, Chick Backpack, Chick Hat, Ghost Hat, Ghost Kitty Backpack, Halloween White Skull Hat, RB Battles Trophy Hat | **MilkaAa_uVuh**: Trapdoor Snail (MR) |
-| 18:15 | **Squid_GamerS11**: Cryptid (M), Ride-A-Pet Potion | **ThatTh1rdPers0n**: Bat Dragon (FR) |
-| 18:15 | **vrykiiann**: Alpaca (MFR), Alpaca (NFR), Goose (NFR), Halo, Angel Wings, Rainbow Maker, German Shepherd (MFR), Kangaroo | **kaibodydump**: Bat Dragon (FR) |
-| 18:15 | **CIU2004**: Ride-A-Pet Potion ×8 | **nnoixz**: Strawberry Hatchlings |
-| 18:15 | **Deathgamerz999**: Shark Puppy (R), Lebkuchilla | **manucraftyt01tina**: Water Rabbit (M) |
-| 18:15 | **22veils**: Angelic Mistletroll (M) | **vvsxlxx**: Fly-A-Pet Potion ×2 |
-| 18:15 | **paudoblepe**: Gingerbread Friend ×3 | **Lindaunicornio30990**: Choco Penguin |
+| 18:26 | **GONEP12Y**: Crocodile | **Sxnny_Kylie**: Unicorn (MFR) |
+| 18:26 | **vaIxhrtz**: Ride-A-Pet Potion | **florence_23111**: Angelic Mistletroll ×6, Holly Moth ×2 |
+| 18:26 | **Marilynbrandt662**: Strawberry Shortcake Bat Dragon (FR) | **Jessy85600**: Aurelicorn ×4 |
+| 18:26 | **22veils**: Lebkuchilla (MFR), Leaf | **zzz1msleepy**: Harp Seal (MFR) |
+| 18:26 | **orlika2011**: Aurelicorn ×2, Aurelicorn (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Xiaojun_awa**: Hot Doggo (R) |
+| 18:26 | **ttttttttttyyyyyyyy22**: Strawberry Penguin, Snowball Pet, Aurora Fox | **luvhariiz**: Aurelicorn |
+| 18:26 | **Xiaojun_awa**: Fly-A-Pet Potion ×12 | **bsap11**: Aurelicorn ×2 |
+| 18:26 | **KardanAdam38ytr**: Blossom Snake (MR), Strawberry Tortle, Strawberry Hatchlings ×2, Zombie Buffalo (FR), Ride-A-Pet Potion, Fairy Bat Dragon (R), Cow (FR) | **faizanbhai1**: Evil Unicorn (FR) |
+| 18:26 | **XL4IL4_FGYX**: Leopard Shark (MFR), Glormy Leo (NR), Ghost Dog (MFR) | **langjsjs**: Christmas Pudding Pup (MFR) |
+| 18:26 | **Just_Mattluo**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×4 | **N0vaC0r3cPV0rt3xu126**: Crocodile (FR) |
+| 18:26 | **thankosbigbang**: Cabbit (MFR), Chocolate Dutch Guinea Pig (MFR), Tiny Wings, Alley Cat (NFR) | **pizzupizzpro**: Strawberry Tortle (M), Sea Slug (MFR) |
+| 18:26 | **pizza96783355**: Aurelicorn | **Star_Margarine9**: Fly-A-Pet Potion ×6 |
+| 18:26 | **Jadeyjasmine5**: Cryptid | **lyystaarrr**: Aurelicorn ×8 |
+| 18:26 | **Emilylikescaks**: Cow (FR), Elephant (FR), Kangaroo (FR), Turtle (FR), Ride-A-Pet Potion | **Ak246868**: Evil Unicorn (FR) |
+| 18:26 | **sweetlyscar**: Crystal Egg ×3 | **booneti**: Angelic Mistletroll |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
