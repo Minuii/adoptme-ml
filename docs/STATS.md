@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 18:26 UTC by the scrape workflow._
+_Updated 2026-12-24 18:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 18:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 86,902 | 2026-12-24T18:26 |
-| elve | 44 | 96,888 | 2026-12-24T18:25 |
+| amvgg | 44 | 87,115 | 2026-12-24T18:31 |
+| elve | 44 | 96,960 | 2026-12-24T18:31 |
 
-## AMVGG completed trades: 216,830 total
+## AMVGG completed trades: 216,863 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 3,646 |
+| 2026-12-24 | 3,679 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 18:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:26 | **GONEP12Y**: Crocodile | **Sxnny_Kylie**: Unicorn (MFR) |
-| 18:26 | **vaIxhrtz**: Ride-A-Pet Potion | **florence_23111**: Angelic Mistletroll ×6, Holly Moth ×2 |
-| 18:26 | **Marilynbrandt662**: Strawberry Shortcake Bat Dragon (FR) | **Jessy85600**: Aurelicorn ×4 |
-| 18:26 | **22veils**: Lebkuchilla (MFR), Leaf | **zzz1msleepy**: Harp Seal (MFR) |
-| 18:26 | **orlika2011**: Aurelicorn ×2, Aurelicorn (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Xiaojun_awa**: Hot Doggo (R) |
-| 18:26 | **ttttttttttyyyyyyyy22**: Strawberry Penguin, Snowball Pet, Aurora Fox | **luvhariiz**: Aurelicorn |
-| 18:26 | **Xiaojun_awa**: Fly-A-Pet Potion ×12 | **bsap11**: Aurelicorn ×2 |
-| 18:26 | **KardanAdam38ytr**: Blossom Snake (MR), Strawberry Tortle, Strawberry Hatchlings ×2, Zombie Buffalo (FR), Ride-A-Pet Potion, Fairy Bat Dragon (R), Cow (FR) | **faizanbhai1**: Evil Unicorn (FR) |
-| 18:26 | **XL4IL4_FGYX**: Leopard Shark (MFR), Glormy Leo (NR), Ghost Dog (MFR) | **langjsjs**: Christmas Pudding Pup (MFR) |
-| 18:26 | **Just_Mattluo**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×4 | **N0vaC0r3cPV0rt3xu126**: Crocodile (FR) |
-| 18:26 | **thankosbigbang**: Cabbit (MFR), Chocolate Dutch Guinea Pig (MFR), Tiny Wings, Alley Cat (NFR) | **pizzupizzpro**: Strawberry Tortle (M), Sea Slug (MFR) |
-| 18:26 | **pizza96783355**: Aurelicorn | **Star_Margarine9**: Fly-A-Pet Potion ×6 |
-| 18:26 | **Jadeyjasmine5**: Cryptid | **lyystaarrr**: Aurelicorn ×8 |
-| 18:26 | **Emilylikescaks**: Cow (FR), Elephant (FR), Kangaroo (FR), Turtle (FR), Ride-A-Pet Potion | **Ak246868**: Evil Unicorn (FR) |
-| 18:26 | **sweetlyscar**: Crystal Egg ×3 | **booneti**: Angelic Mistletroll |
+| 18:31 | **iiiPinkyBlossomx**: Crystal Egg ×18 | **xaoichaanx**: Ride-A-Pet Potion |
+| 18:31 | **YTKA_StrayKids**: Pig (FR), Werewolf (FR), Pig, Werewolf | **aylacool45**: Strawberry Shortcake Bat Dragon (FR) |
+| 18:31 | **mmilavvv**: Aurelicorn | **deidara_saijo28**: Arctic Fox (FR) |
+| 18:31 | **N0T_ASQ1T**: Owl (FR), Chocolate Chip Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (FR), Cow (FR), Turtle (FR) | **RealArianaGrande_55**: Giraffe (FR) |
+| 18:31 | **ziferana3**: Pet Handler Pro Certificate, Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **itskayeeee**: Frost Unicorn (FR) |
+| 18:31 | **SierraPlayzADM**: Retired Egg ×15 | **melissa123456789abc**: Winter Buck |
+| 18:31 | **User458_45**: Aurelicorn (FR), Reindeer (R) | **yeetimaheadout7**: Grim Dragon (FR) |
+| 18:31 | **Sonic4567902**: Mini Pig (FR), Candyfloss Chick (FR), Candicorn (R), Irish Water Spaniel (R), Ride-A-Pet Potion, Influencer Gibbon (R), Snowball Pug (R) | **fridda1987**: Orchid Butterfly (R), Diamond Butterfly |
+| 18:31 | **labuburobot67676**: Pig (R), Pet Handler Pro Certificate | **Snowquey**: Shark Puppy |
+| 18:31 | **nnoixz**: Ride-A-Pet Potion | **KamKa_38**: Snowshoe Hare ×17 |
+| 18:31 | **EatenBakery**: Arctic Fox (R), Dragonfruit Fox | **0728311**: Aurelicorn |
+| 18:31 | **Ypaosan123**: Werewolf (MFR) ×2, Werewolf (FR) | **JasperCJ161**: Arctic Reindeer (MFR) |
+| 18:31 | **fightergaming11**: Cow (R) | **TreasureChest033**: Aurelicorn ×2, Pig (FR) |
+| 18:31 | **Jababysws**: Aurelicorn (R), Aestus (N), Red Dutch Guinea Pig, Strawberry Hatchlings, Chocolate Dutch Guinea Pig (N) ×2, Chocolate Dutch Guinea Pig ×2, Christmas Future Egg | **vcxitb_new**: Strawberry Shortcake Bat Dragon (FR) |
+| 18:31 | **Lovey_altacc9**: Tuxedo Cat (N) | **inyiuhf**: Angelic Mistletroll (M) |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
