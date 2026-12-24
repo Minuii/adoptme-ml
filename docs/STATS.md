@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 00:41 UTC by the scrape workflow._
+_Updated 2026-12-24 00:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 00:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 50,958 | 2026-12-24T00:41 |
-| elve | 44 | 56,561 | 2026-12-24T00:40 |
+| amvgg | 44 | 51,141 | 2026-12-24T00:45 |
+| elve | 44 | 56,588 | 2026-12-24T00:45 |
 
-## AMVGG completed trades: 213,301 total
+## AMVGG completed trades: 213,303 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 117 |
+| 2026-12-24 | 119 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,6 +39,8 @@ _Updated 2026-12-24 00:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:45 | **Dr3mi4000**: Lebkuchilla ×8, Fly-A-Pet Potion | **adjdmgd**: Lebkuchilla (N) ×2 |
+| 00:45 | **Elmasinsano_392**: Vanilla Penguin (N) | **obviixcerys**: Fly-A-Pet Potion ×3 |
 | 00:41 | **stevsaviator**: Hare (MFR), Strawberry Hatchlings ×8 | **J4DEDUHH**: Goat (MFR) |
 | 00:41 | **2kvibesvx**: Owl (FR), Frost Fury (NFR) | **iclockallyallst**: Parrot, Mini Pig (R) |
 | 00:41 | **Blaze_SavageYT**: Brown Bear (NFR) | **jaxxdooo**: Fly-A-Pet Potion ×8 |
@@ -52,8 +54,6 @@ _Updated 2026-12-24 00:41 UTC by the scrape workflow._
 | 00:41 | **higuysitskobe**: Orchid Butterfly (NFR), Turkey (NFR), Ranger Beaver (MFR), Kangaroo (FR), Turtle (NFR), Spring Bunny Hood, Mermicorn (NR), Rain Cloud Hat, Emberlight (MFR), Diamond Butterfly (NFR), Diamond Butterfly, Monkey King (R), Turtle (MFR), Strawberry Hatchlings (N), Unicorn Horn, Ghost Dog (NR), Zeopod (M), Cotton Candy Hat | **yasukie7u7**: Bat Dragon (FR) |
 | 00:41 | **wldnsdlrnldudna**: Hedgehog (R), Albino Monkey (R), Border Collie, Arctic Fox (FR), Pig, Happy Duckling (MR), Chocolate Chip Bat Dragon Backpack | **yasukie7u7**: Diamond Butterfly (NFR) |
 | 00:41 | **RyukkHolder**: Orchid Butterfly, Diamond Butterfly, Cryptid, Chocolate Dutch Guinea Pig (MFR), Siamese Cat (R), Ice Cream Cone Hat, Dragonfly (N) ×4 | **yasukie7u7**: Orchid Butterfly (NFR) |
-| 00:41 | **Hsjaialalamabba828**: Clementine Owl | **itIbIush**: Retired Egg ×6 |
-| 00:41 | **kaylamicmi**: Frost Dragon (FR) ×5 | **Addmymainpls2332**: Balloon Unicorn (NFR), Owl (FR), Parrot (FR), Goose (NFR), Evil Unicorn (FR), Sugar Glider (NFR), Arctic Reindeer (FR), Cow (FR) ×2, Arctic Fox (NFR), Moose Calf (MFR) |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
