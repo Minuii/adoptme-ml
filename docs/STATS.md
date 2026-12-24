@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 07:31 UTC by the scrape workflow._
+_Updated 2026-12-24 07:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 07:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 64,969 | 2026-12-24T07:31 |
-| elve | 44 | 71,608 | 2026-12-24T07:31 |
+| amvgg | 44 | 65,289 | 2026-12-24T07:41 |
+| elve | 44 | 72,217 | 2026-12-24T07:40 |
 
-## AMVGG completed trades: 214,434 total
+## AMVGG completed trades: 214,459 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,250 |
+| 2026-12-24 | 1,275 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 07:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:31 | **66K_WON99**: Jacobin Pigeon | **headshotw0**: Teddy Bear Friend |
-| 07:31 | **yeetimaheadout7**: Eggnog Dog (MR), Eggnog Dog (N), Burger Bear (N), Pupcake (N), Bunny Swirl | **jellyfish1248396**: 2022 Birthday Party Horn |
-| 07:31 | **yeetimaheadout7**: Copycat, Frost Fury, Ride-A-Pet Potion | **jellyfish1248396**: Tiny Wings |
-| 07:31 | **ThatMonkey461**: Strawberry Hatchlings, Frost Fury (R), Octopus | **mhar1530**: Lion (R) |
-| 07:31 | **Nathaliexzxd800**: French Bulldog (M), Chocolate Dutch Guinea Pig (N), Ride-A-Pet Potion ×2 | **Testforuselol**: Harp Seal (MFR) |
-| 07:31 | **natkristjan**: Fly-A-Pet Potion | **INeverrCap**: Skeleton Winged Glider |
-| 07:31 | **Lauricx1244**: Shark Puppy (R) | **chezzycherrie08756**: Bunny Swirl (MFR) |
-| 07:31 | **ibadqawi**: Strawberry Hatchlings (N), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Chick Hat | **cupidbow_9**: Cabbit |
-| 07:31 | **carolzinhac2009**: Goth Shoes | **DivasssDelight**: Ride-A-Pet Potion ×3 |
-| 07:31 | **carolzinhac2009**: Dango Penguins (NFR) | **quietlyangel**: Ride-A-Pet Potion ×10 |
-| 07:31 | **KADJDIS**: Ride-A-Pet Potion ×12, Fly-A-Pet Potion ×2 | **carolzinhac2009**: Candicorn |
-| 07:31 | **danyypizza121**: Ride-A-Pet Potion, Mistletroll (N) | **M3ikho**: Nautilus (N) |
-| 07:31 | **iLuvS4nrio**: Cow | **Mightymasterlad385**: Strawberry Hatchlings (N) |
-| 07:26 | **XxVortexxBxy**: Ride-A-Pet Potion | **Cattychiee**: Crystal Egg ×18 |
-| 07:26 | **nothingtossbd367**: Castle Hermit Crab (N) | **gwixxzs**: Fly-A-Pet Potion |
+| 07:41 | **Ryoko_TheS1lly**: Scarebear (M), Pig | **CYRlSH**: Turtle (FR) |
+| 07:41 | **wragom_fikk**: Pig (FR), Pink Cat (FR), Arctic Fox, Chocolate Dutch Guinea Pig (N), Hare, Fly-A-Pet Potion, Ride-A-Pet Potion | **hi8186571**: Cow (FR) |
+| 07:41 | **TAPOK217**: Irish Water Spaniel | **letsgaurrbro**: Pretty Pony (NR), Shetland Pony Light Brown (NR), Chihuahua ×2 |
+| 07:41 | **Sofiii275**: Strawberry Hatchlings (NR), Strawberry Hatchlings, Jellyfish (NR), Wood Pigeon, Banana Hat | **bbunzie2**: Owlbear (MFR) |
+| 07:41 | **bbunzie2**: Pink Cat Ear Headphones | **BABA_ZLATA09**: Gingerbread Friend (M) |
+| 07:41 | **Masha_Ilove26**: Crow (FR) | **dr_giggletoe1**: Haetae (FR), Mini Pig (FR), Ride-A-Pet Potion, Fly-A-Pet Potion ×2 |
+| 07:41 | **TAYA_CYXAPUK**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **abrilxd244**: Strawberry Hatchlings |
+| 07:41 | **killerman_xd1**: Crystal Egg ×18 | **alhida040**: Ride-A-Pet Potion |
+| 07:41 | **muniradypa**: Reindeer Dragon ×14 | **abrilxd244**: Ride-A-Pet Potion |
+| 07:41 | **Flxxnaa**: Tortuga de la Isla (MFR) | **2iurz**: Albino Gorilla (MFR), Golden Chow-Chow (MFR), Golden Penguin (MFR) |
+| 07:41 | **SaVvannah_banannaXx**: Ride-A-Pet Potion ×2 | **bermido80**: Pet Handler Pro Certificate |
+| 07:41 | **donloldoll**: Crow (FR) | **AutoHasRisen**: Elephant (FR), Lion (FR), Pig (FR), Kangaroo (FR), Turtle (FR) |
+| 07:41 | **Heybolloboom**: Giraffe (FR), Peppermint Penguin (NFR), Kangaroo (MFR), Crocodile (NFR) | **closethedoorbruh**: Evil Unicorn (MFR), Duckling Box, Walrus Box, Easter Eggy Box, Pony Box, Standard Capuchin Box, Ride-A-Pet Potion ×2, Mighty Haetyphoon Animated Sticker |
+| 07:41 | **niivce**: Chicken (NR), Moose Calf | **en_oooooo0**: Clover Cow (M), Puptune (N), Ride-A-Pet Potion ×2 |
+| 07:41 | **102OSOQQL1**: Werewolf (FR) ×2, Ice Cube (MFR) | **NURSAUKZ**: Turtle (FR) |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
