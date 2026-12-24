@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 06:41 UTC by the scrape workflow._
+_Updated 2026-12-24 06:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 06:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 63,339 | 2026-12-24T06:41 |
-| elve | 44 | 69,973 | 2026-12-24T06:40 |
+| amvgg | 44 | 63,507 | 2026-12-24T06:45 |
+| elve | 44 | 69,996 | 2026-12-24T06:45 |
 
-## AMVGG completed trades: 214,311 total
+## AMVGG completed trades: 214,314 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,127 |
+| 2026-12-24 | 1,130 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,6 +39,9 @@ _Updated 2026-12-24 06:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:45 | **zalianns**: Fly-A-Pet Potion | **sorrowpage**: Samoyed (M) |
+| 06:45 | **NURSAUKZ**: Frost Fury (R), Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **katy_cat1590**: Kangaroo (FR) |
+| 06:45 | **Yasaas13**: Arctic Fox (R) | **Jdisoskdjdbd**: Tiny Wings |
 | 06:41 | **igaao**: Chocolate Dutch Guinea Pig (MR) | **liiuoe07**: Dango Penguins (MFR) |
 | 06:41 | **lovesitate293**: Alley Cat (MFR), Latte Kitsune (MFR) ×3, Hare (MFR), Binturong (MFR) | **Justo_cuentasecu**: Frost Dragon (FR) |
 | 06:41 | **sofialeviste**: Turtle (FR) | **sugar_lover61**: Siamese Cat |
@@ -51,9 +54,6 @@ _Updated 2026-12-24 06:41 UTC by the scrape workflow._
 | 06:36 | **Elijah7267**: Goose (R), Bush Elephant | **Alphaaaa_12**: Dalmatian (FR) |
 | 06:36 | **XxNekito_KawaiiixX2**: Fallow Deer (NR) | **mjay_alt02**: Fallow Deer ×4 |
 | 06:36 | **WEKOLAD146**: Caramelgeist (M), Mrs. Whiskerpips (NR) | **dian_diW**: Pet Handler Pro Certificate |
-| 06:36 | **megaicyporcupine**: Ladybug (N) | **bonnitasarita**: Paint Sealer ×9, Black-Footed Ferret, Ribbon Seal, Chestnut Glyptodon, Bobageist |
-| 06:36 | **3amlaufey**: Vol. 2 Pets Plus Sticker Pack | **Keyskfha**: Lebkuchilla |
-| 06:36 | **TMDung20**: Fly-A-Pet Potion | **Mandarinka_UvU**: Dragonfruit Fox ×2 |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
