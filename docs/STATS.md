@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 02:56 UTC by the scrape workflow._
+_Updated 2026-12-24 03:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 02:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 55,768 | 2026-12-24T02:56 |
-| elve | 44 | 61,447 | 2026-12-24T02:55 |
+| amvgg | 44 | 55,947 | 2026-12-24T03:01 |
+| elve | 44 | 61,481 | 2026-12-24T03:01 |
 
-## AMVGG completed trades: 213,685 total
+## AMVGG completed trades: 213,689 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 501 |
+| 2026-12-24 | 505 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,6 +39,10 @@ _Updated 2026-12-24 02:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:01 | **aryyqv**: English Sheepdog (MFR), Cupid Dragon (FR), Chihuahua (MR), Pig, Pain au Chat (M), Chocolate Dutch Guinea Pig (NR) | **beethethinguaretobee**: Turtle (NFR) |
+| 03:01 | **mhmmbrooke**: Sheeeeep (MFR), Cryptid (FR), Flaming Fox (MFR), Gecko (M), Coyote (MR), Black Springer Spaniel (MR), Burger Bear (MR), German Shepherd (MFR), Cake Friend (MFR) | **Tates1ush**: Harp Seal (MFR), Ram (MFR), Majestic Pony (NFR), Red Sand Dollar (MFR), Corn Doggo (MFR), Toasty Red Panda (MFR), Candy Hare (NR), French Bulldog (MFR), Sakura Spirit (NFR), Happy Clam (NFR), Owlbear (MFR), Mule (MFR), Blue Ringed Octopus (N), Unicorn |
+| 03:01 | **nnoixz**: Ride-A-Pet Potion ×2 | **GabrielHeYuxuan769**: Lebkuchilla ×2 |
+| 03:01 | **zrxsgz**: Ride-A-Pet Potion | **KenzKlein13**: Crystal Egg ×18 |
 | 02:56 | **MarilynBrandt953**: Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (NFR), Chihuahua (M) | **kkjvc**: Owl (FR) |
 | 02:56 | **iccsk_y**: Harp Seal (MFR), Shark Puppy (FR), Spring Bunny Hood, Pink Cat Ear Headphones | **KailaLucy09**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion |
 | 02:56 | **luzz_45637827**: Reindeer Dragon, Snowy Walrus, Snowshoe Hare | **KailaLucy09**: Snowy Bear ×18 |
@@ -50,10 +54,6 @@ _Updated 2026-12-24 02:56 UTC by the scrape workflow._
 | 02:56 | **raspberry17370**: Lebkuchilla ×2 | **nnoixz**: Ride-A-Pet Potion ×2 |
 | 02:56 | **4cosha**: Arctic Reindeer | **kaccka1**: Arctic Reindeer (FR) |
 | 02:56 | **XxDrasplatoonxX**: Quokka (MFR) | **Ilove_Pudim120**: Halloween White Ghost Dragon, Leopard Shark, Propeller Hat, Irish Elk (NR) |
-| 02:56 | **Mishh_Gamers**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings | **Nosequeponermetq**: Mini Pig (FR) |
-| 02:56 | **MatiXD12306**: Goose (R) | **Red_FilmShanks**: Cow (FR), Ride-A-Pet Potion ×4, Fly-A-Pet Potion |
-| 02:56 | **chase2312344352**: Christmas Pudding Pup (MFR) | **34kriaa**: Strawberry Hatchlings (NR) |
-| 02:46 | **C4K3YK1TTEN**: Dragon ×5, Ginger Cat (N), Festive Antlers, Triple Stroller, Witch's Caravan, Poltergeist Box | **Dima_Toweo43**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
