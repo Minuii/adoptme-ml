@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 10:16 UTC by the scrape workflow._
+_Updated 2026-12-24 10:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 10:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 70,130 | 2026-12-24T10:16 |
-| elve | 44 | 77,536 | 2026-12-24T10:16 |
+| amvgg | 44 | 70,466 | 2026-12-24T10:26 |
+| elve | 44 | 77,996 | 2026-12-24T10:25 |
 
-## AMVGG completed trades: 214,857 total
+## AMVGG completed trades: 214,859 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,673 |
+| 2026-12-24 | 1,675 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,6 +39,8 @@ _Updated 2026-12-24 10:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:21 | **z1_u1**: Turtle (FR) | **darino4ka201210**: Undead Jousting Horse (FR) |
+| 10:21 | **Mariia_milkii**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **CadenChallenges**: Copycat |
 | 10:16 | **lunazayas12**: St Bernard, Mrs. Whiskerpips, Ladybug, Kelp Hunter, Gingerbread Mouse, Icy Porcupine, Snowy Mammoth, Starfish, Pomeranian, Stitches, Ginger Cat | **RblxInland6822**: Ghostly Cat (N) |
 | 10:16 | **xxddwql**: Crow, 2022 Birthday Party Horn | **Russian_pepa12780**: Parrot (FR) |
 | 10:16 | **cryptidrebound**: Lebkuchilla, Snowy Bear ×17 | **MapleLull**: Ride-A-Pet Potion |
@@ -52,8 +54,6 @@ _Updated 2026-12-24 10:16 UTC by the scrape workflow._
 | 10:16 | **lounaa_sbst**: Owlbear (NR) | **realuseris_sh191125**: Candicorn (R), Pupcake, Peachick |
 | 10:16 | **orlika2009**: Cabbit (FR), Fairy Bat Dragon (NFR), Turtle (FR), Pig (FR), Elephant (R), Border Collie (R) | **JOVT9776**: Parrot (FR) |
 | 10:16 | **k0nz4x**: Fly-A-Pet Potion, Tan Chow-Chow (N) | **frozenVIK**: Pet Handler Pro Certificate |
-| 10:16 | **bswWo99**: Ginger Cat (M) | **zalianns**: Fly-A-Pet Potion |
-| 10:16 | **lolaaaaa22l**: Ballet Swan (MFR), Jellyfish (NFR), Jester Dragon (N), Jousting Horse (NR), Undead Jousting Horse ×2, Tortuga de la Isla (NFR) ×2, Winged Tiger (MFR), Vanilla Penguin (MFR), Axolotl (MFR), Brown Bear (NR), Polar Bear (NR), Grim Dragon (FR), King Bee (MFR), Peppermint Penguin (FR), Scarebear (MR), Elephant (R) | **iiPurplegalaxy127**: Diamond Butterfly (MFR) |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
