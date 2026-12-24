@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 14:46 UTC by the scrape workflow._
+_Updated 2026-12-24 14:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 14:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 78,839 | 2026-12-24T14:45 |
-| elve | 44 | 87,576 | 2026-12-24T14:46 |
+| amvgg | 44 | 79,188 | 2026-12-24T14:55 |
+| elve | 44 | 88,072 | 2026-12-24T14:55 |
 
-## AMVGG completed trades: 215,691 total
+## AMVGG completed trades: 215,720 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 2,507 |
+| 2026-12-24 | 2,536 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 14:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:45 | **qx0iz**: Turtle (FR), Pet Handler Pro Certificate ×4 | **villatoro_17**: Peppermint Penguin (R) |
-| 14:45 | **Megumi_hanabi**: Kangaroo (FR) ×7, Arctic Fox | **faizanbhai1**: Crow (FR) |
-| 14:45 | **minchik1n**: Candyfloss Chick (NFR) | **BBugMal**: Winged Tiger (NFR), Fallow Deer (NFR) |
-| 14:45 | **svetap112233**: Ride-A-Pet Potion | **ttripside**: Dango Penguins |
-| 14:45 | **Prettyme9110**: Cabbit (NFR), Unicorn Horn, Hare | **minchik1n**: Alpaca (NFR) |
-| 14:45 | **gwixxzs**: Snowy Bear (M) ×3 | **kiborg_ubiytsa16**: Ride-A-Pet Potion ×2 |
-| 14:45 | **activexchxrli**: Frost Dragon (FR) ×2 | **dannysniche**: Shadow Dragon (FR) |
-| 14:45 | **fuyurki**: Spring Bunny Hood, Toaster Hat, Rain Cloud Hat | **Mx1shu**: Angel Wings |
-| 14:45 | **katxyria**: Frostbite Bear (MFR) ×3, Happy Clam (MFR) | **atracttion**: Diamond Butterfly (MFR) |
-| 14:45 | **katxyria**: Chocolate Chip Bat Dragon (NFR), 2022 Birthday Cupcake Shoes | **sashalox13345**: Diamond Butterfly (NFR) |
-| 14:45 | **krytoutwix**: Emu (N), Jumpscare (N), Pandaguin Glooptodog (N), Retired Egg | **AJasonistic**: Ride-A-Pet Potion |
-| 14:45 | **xSaD_Zzx**: Gemstone Egg ×2 | **14k_jay5**: Unicorn |
-| 14:45 | **AmberStarKB**: Kangaroo (FR) ×2, Arctic Fox (FR) | **dannysniche**: Turtle (NFR) |
-| 14:45 | **Papitascongaseosa_xD**: Crystal Egg ×12 | **falcnto**: Ride-A-Pet Potion |
-| 14:45 | **343fghdtyu**: Clumpty (M), Mistletroll (N), Icy Porcupine (N), Shetland Pony Dark Brown, Winter Fawn | **Mimi999Masha678**: Harp Seal |
+| 14:55 | **guiltfilles**: Fly-A-Pet Potion, Ride-A-Pet Potion, Dragonfruit Fox | **Milechka_Pilmeshka**: Mini Schnauzer (N) |
+| 14:55 | **kittykatloverrr1**: Reindeer Dragon ×4 | **PmasterNeo18**: Lunar Ox (N), Dingo (N), Ground Sloth (N), Bandicoot (N) |
+| 14:55 | **kirigirix2**: Toyshop House | **catbonbon23**: Pet Handler Pro Certificate, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 14:55 | **Dilka_sigma42**: Albino Monkey (R), Pig (R), Pig, Lion Cub (FR) | **flower_raisa7**: Strawberry Shortcake Bat Dragon (FR) |
+| 14:55 | **ghoul1000_7uwu**: German Shepherd (NR), Volcanic Rhino | **isabella68078**: Sheeeeep |
+| 14:55 | **AzamatR11**: Ride-A-Pet Potion ×2, Peppermint Penguin (R), Pet Handler Pro Certificate | **millmellll**: Kangaroo (NFR) |
+| 14:50 | **RukkaaStore**: Ezo Flying Squirrel ×18 | **myaemi83**: Ride-A-Pet Potion |
+| 14:50 | **imalexa194**: Balloon Unicorn (FR) | **maryaltacc_02**: Owlbear (MFR), Cabbit (FR), Husky (MFR) |
+| 14:50 | **sarchive27**: Parrot (FR) ×2 | **gogosicavesela1**: Strawberry Tortle (MFR), Sugar Glider, Turtle (FR), Albino Monkey (FR), Border Collie (FR), Frost Unicorn (R), Ride-A-Pet Potion |
+| 14:50 | **leaIicia**: Prism Snake ×3, Nebula Snake ×2, Glyptodon Ducky (N) | **K1rby_Dreamland**: Reindeer (FR) |
+| 14:50 | **floppa_elgatu**: Ride-A-Pet Potion ×3, Sunrise Hang Glider, Burger Boots | **iwanttogetcrow**: Harp Seal ×2 |
+| 14:50 | **DRZeBRol**: Chocolate Chip Bat Dragon (FR), Strawberry Hatchlings | **Lem0n_org**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion |
+| 14:50 | **krytoutwix**: Crystal Egg ×18 | **Ira_20086**: Ride-A-Pet Potion |
+| 14:50 | **Elwanizk**: Strawberry Shortcake Bat Dragon (FR) | **puppydogkill99**: Alpaca (FR) |
+| 14:50 | **Jaeebirddd**: Ride-A-Pet Potion, Therapy Dog | **qx0iz**: Paint Sealer ×15 |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
