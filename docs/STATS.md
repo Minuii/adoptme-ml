@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 08:31 UTC by the scrape workflow._
+_Updated 2026-12-24 08:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 08:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 66,862 | 2026-12-24T08:30 |
-| elve | 44 | 73,949 | 2026-12-24T08:31 |
+| amvgg | 44 | 67,183 | 2026-12-24T08:41 |
+| elve | 44 | 74,425 | 2026-12-24T08:40 |
 
-## AMVGG completed trades: 214,598 total
+## AMVGG completed trades: 214,610 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,414 |
+| 2026-12-24 | 1,426 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 08:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:41 | **Dad_TheGamer528**: Ice Cream Hermit Crab (MFR), Copycat (NFR), Jester Dragon (NFR), Ballet Swan (NFR), Mr. Whiskerpips (MR), Mrs. Whiskerpips (M), Strawberry Hatchlings, Sea Turtle (M), Ride-A-Pet Potion, Gemstone Egg, Caramelgeist (M), Alien Eyes Hat, Vol. 2 Pets Plus Sticker Pack, Candy Cane Snail ×2 | **closethedoorbruh**: Peppermint Penguin (NFR) |
+| 08:41 | **SwxIIenThoughts**: Evil Unicorn (FR), Hedgehog, Strawberry Shortcake Bat Dragon (FR), Ice Cream Cone Hat | **uziizvt**: Cryptid (NFR) |
+| 08:41 | **H34RYSFORIDK**: Strawberry Hatchlings (N) | **Notreal_elve20**: Peppermint Penguin (FR) |
+| 08:41 | **PARAZITKA14888**: Happy Duckling (N) | **llkkiop12345**: Fly-A-Pet Potion |
+| 08:41 | **Star_skyee10**: Lebkuchilla ×4 | **llkkiop12345**: Ride-A-Pet Potion ×4 |
+| 08:41 | **Clxntneau1**: Ride-A-Pet Potion ×12, Fly-A-Pet Potion ×5 | **iq0twix**: Unicorn (NFR) ×2, Unicorn (NR) ×2 |
+| 08:41 | **frankiex804**: Reindeer Dragon ×14 | **Biablum2010**: Ride-A-Pet Potion |
+| 08:41 | **lixococite**: Ancient Dragon (R), Ancient Dragon ×3, Onza (N), Swordfish (N), Gecko Ducky (M) | **Anny_D780**: Ride-A-Pet Potion |
+| 08:41 | **adoptmetrading_4uguy**: Parrot (NFR), Evil Unicorn (FR), Alpaca (FR) ×2, Goose (FR), Alpaca (R), Alpaca, Goose (R) ×4 | **xhyejxini**: Bat Dragon (FR) |
+| 08:36 | **dearlyhenry**: Ride-A-Pet Potion ×2 | **NottJaffeth**: Pet Handler Pro Certificate |
+| 08:36 | **kenzuhie**: Lebkuchilla | **realacckeira8v**: Bat Wings |
+| 08:36 | **AmvggPi0n41K**: Cow | **evilcatsgomeow**: Diamond Butterfly (FR) |
 | 08:30 | **GONEP12Y**: Arctic Fox (R) | **L3mon_Pl4ys**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
 | 08:30 | **Sayuri_23149**: Snowshoe Hare (MR) | **llkkiop12345**: Ride-A-Pet Potion ×2 |
 | 08:30 | **Althafnnsaa**: Alpaca (FR), Cow (FR), Siamese Cat (FR), Siamese Cat (R), Munchkin Cat (FR) | **iwasbornin13000**: Giant Panda (FR) |
-| 08:30 | **Itz_ANG3LLL2**: Pom Pom Lemming, Grinmoire ×4 | **PSPH_ShinX**: Purrowl |
-| 08:30 | **Emidance14**: Ezo Flying Squirrel ×12 | **Anny_D780**: Ride-A-Pet Potion |
-| 08:30 | **kenzuhie**: Fly-A-Pet Potion, Lebkuchilla | **xMilliexKitty**: Amami Rabbit (N) |
-| 08:30 | **kiraeatsicecrean**: Strawberry Shortcake Bat Dragon (FR), Cryptid (FR), Strawberry Hatchlings ×2, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **lkmsdfw**: Crow (FR) |
-| 08:30 | **Scphiaaxbxdcr**: Dalmatian (FR), Rain Cloud Hat, Mr. Whiskerpips (MR), Ice Cream Hermit Crab | **admtradeonly**: Goose, Alpaca |
-| 08:30 | **mk1qez**: Peppermint Penguin (NR), Fly-A-Pet Potion ×2 | **cjay_pogi**: Haetae (FR), Frost Fury (FR), Strawberry Hatchlings (FR) |
-| 08:30 | **cjay_pogi**: Fly-A-Pet Potion, Narwhal (MR), Burger Bear (N), Mochi Meow (NR) | **Kristia_Mae2009**: Strawberry Hatchlings |
-| 08:30 | **luvyerh**: Pig, Ride-A-Pet Potion ×2 | **hi8186571**: Pig (FR) |
-| 08:30 | **MiaLillyalt67**: Ride-A-Pet Potion ×2, Pet Handler Pro Certificate | **ORUO_love**: Jester Dragon |
-| 08:30 | **ThePink_Sunshine**: Purrowl | **itzi1u**: Alicorn |
-| 08:30 | **Gluminnn**: Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (FR) | **LLLLLL1283**: Strawberry Hatchlings (MFR) |
-| 08:30 | **islandicsinger**: Kangaroo (FR), Bobageist (N), White Choccybunny (N) | **Speeddrawaccaount2**: Frost Fury (NFR), Pet Handler Pro Certificate, Fly-A-Pet Potion, Ride-A-Pet Potion ×4 |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
