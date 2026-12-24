@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 08:46 UTC by the scrape workflow._
+_Updated 2026-12-24 08:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 08:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 67,331 | 2026-12-24T08:45 |
-| elve | 44 | 74,446 | 2026-12-24T08:45 |
+| amvgg | 44 | 67,656 | 2026-12-24T08:55 |
+| elve | 44 | 74,928 | 2026-12-24T08:55 |
 
-## AMVGG completed trades: 214,626 total
+## AMVGG completed trades: 214,646 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,442 |
+| 2026-12-24 | 1,462 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 08:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:45 | **lunicorncookies**: Vol. 2 Pets Plus Sticker Pack ×2, Paint Sealer ×3, Retired Egg ×13 | **florence_23111**: Ride-A-Pet Potion |
-| 08:45 | **luvyerh**: Arctic Fox (R), Fly-A-Pet Potion | **as_ishere**: Pig (FR) |
-| 08:45 | **lmaoitsJoseph**: Ride-A-Pet Potion ×6, Fly-A-Pet Potion | **X_DaRkX16**: Strawberry Hatchlings (R) |
-| 08:45 | **fyfybaby684**: Choco Penguin (R), Pomeranian (R), Ruddy Duck (M), Hopbop (MF), Dragon | **HOCOKKU**: Ride-A-Pet Potion ×3 |
-| 08:45 | **chzhfkEp0**: Cow (R) | **daanz2**: Strawberry Hatchlings (NFR) |
-| 08:45 | **noahiix5**: Aurora Fox (MFR), Slime (MFR), Bush Elephant | **RandomPerson2pO**: Tortuga de la Isla (MFR) |
-| 08:45 | **polinchhikk**: Ride-A-Pet Potion, Eggnog Dog (N) | **Lolashka_679**: Schoolhouse Home |
-| 08:45 | **lmaoitsJoseph**: Reindeer Dragon ×12 | **Lolashka_679**: Ride-A-Pet Potion |
-| 08:45 | **Demjoiko7654**: Pet Handler Pro Certificate ×2 | **xtentacion148**: Glacier Kitsune (FR) |
-| 08:45 | **riley_gamer12389**: Milk Choccybunny (M) ×2, Starfish (N), Retired Egg ×3 | **Demjoiko7654**: Ride-A-Pet Potion |
-| 08:45 | **Fracti0us**: Pig, Arctic Fox (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **Miku_haat**: Unicorn Horn |
-| 08:45 | **fox_100l**: Peppermint Penguin (FR), Pig, Many Mackerel | **Miku_haat**: Turtle (NFR) |
-| 08:45 | **Eli_Ukraine12**: Crocodile (FR), Ram (NR), Ride-A-Pet Potion | **angelishkaaaaaa3**: Candyfloss Chick (FR) |
-| 08:45 | **102OSOQQL1**: Turtle (FR) | **orlika2009**: Fly-A-Pet Potion ×14 |
-| 08:45 | **Spedcoke2**: Cryptid (MFR) ×2 | **BotchedKourtney**: Blazing Lion (MFR) |
+| 08:55 | **dearlyhenry**: Rainbow Maker | **littleeharpseals**: Unicorn Horn ×3, Toaster Hat |
+| 08:55 | **Clxntneau1**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **orlika2009**: Arctic Dusk Dragon (F), Arctic Dusk Dragon (R) |
+| 08:55 | **nothingtossbd367**: Fly-A-Pet Potion ×2 | **jellyfish1248396**: Mule (R), Panda (FR), Grave Owl (NR) |
+| 08:51 | **Elmasinsano_392**: Drake, Cattuccino, Punk Pony, Snowy Bear ×3, Snowy Walrus ×3 | **rasediva**: Fly-A-Pet Potion |
+| 08:51 | **Pelmeshek_3218**: Siamese Cat (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×10 | **AmvggPi0n41K**: Cabbit (FR) |
+| 08:51 | **RESTRlCTI0N**: Lebkuchilla ×4 | **raspberry17370**: Shetland Pony Light Brown (N) |
+| 08:51 | **luvyerh**: Happy Clam | **kjrsnfkjsns**: Harp Seal (R), Ride-A-Pet Potion |
+| 08:51 | **ashplayingrobloxwith**: Cow (R) | **catiecatsi**: Sugar Glider (FR) |
+| 08:51 | **laurwntiuz_18**: Reindeer Dragon ×18 | **Wooddd4565**: Fly-A-Pet Potion |
+| 08:51 | **VibingMelly**: Hedgehog (MFR), Zombie Buffalo (NFR) | **S1cvX**: Peppermint Penguin (MFR), Goose (NR), Turtle (NFR), Arctic Reindeer (R), Alpaca (FR), Cow (FR), Evil Unicorn (FR) |
+| 08:51 | **crazi_kiid**: Albino Monkey (FR), Wood Pigeon (N) | **manucraftyt01tina**: Turtle (FR) |
+| 08:51 | **DANIELLAASHTAR**: Kangaroo (FR) | **estelle_wisso**: Corn Doggo (NR), Royal Palace Spaniel (N) ×3, Bunny Swirl (M) |
+| 08:51 | **petwearntoys1**: Angus Cow (N) ×4, Chanekeh (N), Gold Mahi Mahi (N), Glyptodon Ducky (N) ×2, Gummy Guana (N) | **Yurika_Xleb**: Fly-A-Pet Potion |
+| 08:51 | **sunflower103512**: Harp Seal (R), Nessie | **not_vieza**: Fallow Deer (R) |
+| 08:51 | **cherryyz2008**: Strawberry Shortcake Bat Dragon (R) | **manucraftyt01tina**: Strawberry Hatchlings ×5 |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
