@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 04:46 UTC by the scrape workflow._
+_Updated 2026-12-24 04:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 04:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 59,482 | 2026-12-24T04:45 |
-| elve | 44 | 65,575 | 2026-12-24T04:46 |
+| amvgg | 44 | 59,803 | 2026-12-24T04:55 |
+| elve | 44 | 66,184 | 2026-12-24T04:55 |
 
-## AMVGG completed trades: 213,999 total
+## AMVGG completed trades: 214,042 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 815 |
+| 2026-12-24 | 858 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 04:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:41 | **amnadastuven**: Ride-A-Pet Potion, Chairlift | **PulishaPlays**: Modern Mansion |
-| 04:41 | **Stormcutter1221**: Parrot (FR), Strawberry Shortcake Bat Dragon (NFR), Crocodile (R) | **Jollyfun213**: Frost Dragon (FR) |
-| 04:41 | **flopy231985**: Pupcicle ×4, Stray Cat Dragon (N), Stitches (N) | **Gaming123ojggfcrhd**: Pupcicle (N) |
-| 04:41 | **lizzylvscupcakes**: Hare (MFR), Mini Pig (FR) | **lovesitate293**: Hot Doggo (NFR), Christmas Pudding Pup |
-| 04:41 | **Diamondprinces32**: Frost Dragon (FR) | **kaylamicmi**: Rainbow Maker ×3, Angel Wings |
-| 04:41 | **iiiPinkyBlossomx**: Crystal Egg ×18 | **2i2al**: Ride-A-Pet Potion |
-| 04:41 | **HOONMINLIXGYU**: Mini Pig (R), Spring Bunny Hood | **DuckyFanForever1**: Cow (FR), Elephant (FR) |
-| 04:41 | **XxwelcomenoobxX**: Kangaroo (FR), Strawberry Shortcake Bat Dragon (NFR), Siamese Cat, Strawberry Tortle | **Xxskibidy67**: Parrot (FR) |
-| 04:41 | **menjivarm**: Dalmatian (F) | **Alphaaaa_12**: Dalmatian (R) |
-| 04:41 | **Deamh_1**: Owl (FR), Ride-A-Pet Potion ×2, Pet Handler Pro Certificate ×2 | **L3mon_Pl4ys**: Cryptid (FR), Cow (FR), Shark Puppy (FR), Mermicorn (FR), Sugar Glider (FR) |
-| 04:41 | **Frits_Snoek**: Stray Cat Dragon (M) | **Plasmaember27**: Stray Cat Dragon ×16, Sushi Penguin |
-| 04:41 | **ii_valenO**: Ride-A-Pet Potion ×3 | **4mihka24**: Spring Bunny Nose |
-| 04:41 | **Gianluca774**: Ride-A-Pet Potion ×2 | **itspartytime097**: Purrowl (M) |
-| 04:41 | **Donutcat679**: Cryptid (FR), Siamese Cat | **stargxldani**: Mini Pig (NFR) |
-| 04:36 | **love4yew**: Jester Dragon (MFR), Goose (FR) | **xJI_CHx**: Cryptid (FR) |
+| 04:55 | **DawnL9Lighti9Chill19**: Ride-A-Pet Potion ×2 | **LagnerVove**: Candy Cane Mega Neon Paint, Crimson Heatwave Mega Neon Paint |
+| 04:55 | **beluga123_Y**: Arctic Reindeer (FR) | **JiMiNbTsKoOkOoK2**: Mini Pig (FR) |
+| 04:55 | **iiiPinkyBlossomx**: Reindeer Dragon ×10 | **anto_kitty110**: Ride-A-Pet Potion |
+| 04:55 | **zhongli_nice**: Fly-A-Pet Potion, Red Fox, Shetland Pony Dark Brown | **Venus_pl4n3t**: Ride-A-Pet Potion ×2 |
+| 04:55 | **Zydac1**: Dango Penguins ×5 | **nicolasceci444**: Ride-A-Pet Potion ×5 |
+| 04:55 | **KZ_cula**: Ride-A-Pet Potion | **cinnnaabun**: Lebkuchilla |
+| 04:55 | **qwarzss**: Cherry Blossom Hang Glider | **Irish_181**: Ride-A-Pet Potion ×5 |
+| 04:55 | **wuishdwqkjsh**: Diamond Mahi Mahi ×2 | **cwooard_x**: Rainbow Dragon Hat |
+| 04:55 | **xpaladincurse9**: Ride-A-Pet Potion | **duudettes**: Pom Pom Lemming (M) |
+| 04:55 | **Mira_8713**: Pig | **HoopedGrade9285**: Ride-A-Pet Potion ×10 |
+| 04:55 | **sOuLs_BrAkE**: Ride-A-Pet Potion ×3 | **YuroMiyuk1**: Ballet Swan (FR) |
+| 04:55 | **fsdgvffsdg**: Goose (R) ×7, Turtle (FR) | **cantevencompete**: Sugar Glider (MFR) |
+| 04:55 | **Cherripxt_Playz**: Spring Bunny Hood | **Mimi_gamerw**: Ezo Flying Squirrel (MFR), Black Panther |
+| 04:55 | **shy0_X**: Tuxedo Cat (MFR) | **aguamexicana9**: Rain Cloud Hat |
+| 04:51 | **Imbalacka**: Arctic Reindeer (FR) | **france11106**: Strawberry Hatchlings ×6 |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
