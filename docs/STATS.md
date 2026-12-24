@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 23:11 UTC by the scrape workflow._
+_Updated 2026-12-24 23:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 23:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 97,630 | 2026-12-24T23:11 |
-| elve | 44 | 110,104 | 2026-12-24T23:10 |
+| amvgg | 44 | 97,828 | 2026-12-24T23:15 |
+| elve | 44 | 110,143 | 2026-12-24T23:16 |
 
-## AMVGG completed trades: 218,300 total
+## AMVGG completed trades: 218,303 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 5,116 |
+| 2026-12-24 | 5,119 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,6 +39,9 @@ _Updated 2026-12-24 23:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:15 | **boaqzz**: Siamese Cat (MFR) | **ciroelmaspro_13**: Balloon Unicorn (FR), Red Dutch Guinea Pig (R) |
+| 23:15 | **Alexiaxn777**: Ancient Dragon, Cat, Donkey, Poodle | **rawanstarli2**: Retired Egg ×5 |
+| 23:15 | **edgarsroblox2013**: Hedgehog (FR), Goose (R), Cabbit (FR), Spring Bunny Hood, Pet Handler Pro Certificate, Ride-A-Pet Potion, Mule | **elsalinat**: Parrot (FR) |
 | 23:11 | **lmaoitsJoseph**: Reindeer Dragon ×12 | **BasicWeather**: Ride-A-Pet Potion |
 | 23:11 | **Sarahi23685**: Holly Moth (M) | **looter_love**: Ride-A-Pet Potion ×2 |
 | 23:11 | **HazelParker9**: Strawberry Hatchlings ×3, Dog | **XxxMorennoxxX726**: Aurelicorn ×2 |
@@ -51,9 +54,6 @@ _Updated 2026-12-24 23:11 UTC by the scrape workflow._
 | 23:11 | **AVAO_120201**: Angelic Mistletroll (N) | **Etwa_wish**: Ride-A-Pet Potion |
 | 23:11 | **Mjames_2010**: Giraffe (FR), Frost Dragon (FR), Rainbow Maker, Mermicorn (FR), Shark Puppy (FR), 2022 Birthday Party Horn, Gold Crown, Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Burger Boots | **0tohero_rahul**: Bat Dragon (FR) |
 | 23:11 | **angel1cdqll**: Munchkin Cat (R) | **GisouGlow**: Aurelicorn (FR) |
-| 23:11 | **peachiebunniii**: Pirate Hermit Crab, Pomeranian | **Lisalove_398**: Ride-A-Pet Potion |
-| 23:11 | **Le_Mew0**: Lion (R) | **Ann_Bg45**: Aurelicorn |
-| 23:11 | **cupidcreamee**: Dango Penguins (MFR), Sushi Penguin (MFR), Lion Cub (MFR), Sheeeeep (MFR) | **mxccrvxr**: Strawberry Tortle (MFR) |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
