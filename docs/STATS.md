@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 14:11 UTC by the scrape workflow._
+_Updated 2026-12-24 14:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 14:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 77,726 | 2026-12-24T14:11 |
-| elve | 44 | 86,416 | 2026-12-24T14:10 |
+| amvgg | 44 | 77,879 | 2026-12-24T14:15 |
+| elve | 44 | 86,462 | 2026-12-24T14:16 |
 
-## AMVGG completed trades: 215,567 total
+## AMVGG completed trades: 215,574 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 2,383 |
+| 2026-12-24 | 2,390 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,6 +39,13 @@ _Updated 2026-12-24 14:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 14:15 | **tayloryy_6**: Stitches (MFR), Mexican Wolf (M), Burger Bear (N), Dire Wolf (M), Gingerbread Reindeer (MR), Snowball Pug (M), Pomeranian (MR), Sasquatch (MFR), Glyptodon (MR) | **stoqnhr**: Dragonfruit Fox (MFR) |
+| 14:15 | **tayloryy_6**: Dragonfruit Fox (MFR), Haetyphoon (MFR), 2022 Birthday Party Hat, Spring Bunny Hood, Kitty Bat (NFR), Gingerbread Reindeer (MR) | **stoqnhr**: Cryptid (FR) |
+| 14:15 | **Xnixht**: Turtle (FR) ×2, Turtle (R) ×2 | **SpongyBobbyTheBest**: Evil Unicorn (FR), Fly-A-Pet Potion |
+| 14:15 | **tayloryy_6**: Reindeer Dragon (MFR), Haetyphoon (N), Dire Stag (N), Skelicorn (M) | **dqxlliee**: Haetyphoon (MFR) |
+| 14:15 | **sssssalll1**: Candicorn (NR), Ride-A-Pet Potion ×2 | **Hyperglitterfox11**: Strawberry Shortcake Bat Dragon (FR) |
+| 14:15 | **Frenchepaw**: Unicorn (MFR) ×3 | **fabrielpanapro**: Strawberry Shortcake Bat Dragon (FR) |
+| 14:15 | **diego20731**: Doge Scooter | **Noradorani**: Crystal Egg ×18 |
 | 14:11 | **Xx6mentos9xX**: Owl (FR), Dalmatian (R), Cow (FR) | **Gluminnn**: Frost Dragon (FR), Reindeer Dragon, Elephant (R), Lebkuchilla |
 | 14:11 | **Hannahlovesplayimg**: Arctic Fox (R) | **as_ishere**: Winged Tiger |
 | 14:11 | **Pretty6767996girl**: Reindeer Dragon (N), Snowy Walrus (N), Snowy Bear (N), Stitches (N), Black Rhino (N) | **Fire93_7Chill**: Ride-A-Pet Potion |
@@ -47,13 +54,6 @@ _Updated 2026-12-24 14:11 UTC by the scrape workflow._
 | 14:11 | **michu_78645**: Tiny Wings, Candyfloss Chick (R) | **melchipo**: Chocolate Dutch Guinea Pig (MFR) |
 | 14:11 | **michu_78645**: Royal Palace Spaniel (MR) | **Katiebloxgaming2026**: Ride-A-Pet Potion ×7 |
 | 14:11 | **RukkaaStore**: Ezo Flying Squirrel ×18 | **XKR1ST1NAxxx**: Ride-A-Pet Potion |
-| 14:11 | **Sharpie_pies**: Kangaroo (FR), Gingerbread Reindeer (N) | **PrensBuzTaha**: Candyfloss Chick (R) |
-| 14:11 | **terezabatrin**: Samoyed (MR), Pancake Stack, Spring Bunny Hood | **Ruqsye3213**: Strawberry Hatchlings (R) |
-| 14:11 | **Fahjiko_543017**: Strawberry Shortcake Bat Dragon (R), Strawberry Shortcake Bat Dragon, Candicorn | **SpongyBobbyTheBest**: Evil Unicorn (FR) |
-| 14:11 | **Russian_pepa12780**: Peach Owl (N) | **marinasaudio**: Arctic Dusk Dragon (FR) |
-| 14:11 | **ButterIsVeryChewy**: Strawberry Hatchlings (N) ×3, Strawberry Hatchlings ×2, Pet Handler Pro Certificate ×2 | **Cinzsins**: Mini Pig (NFR) |
-| 14:11 | **lcmhuman**: Strawberry Hatchlings (FR), Axolotl (FR), Chick | **fafanopuy**: Arctic Fox (FR) |
-| 14:11 | **steve1v23**: Rubber Ducky Box ×8, Snow Globe Box | **Its_besty0**: Snowy Cookie |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
