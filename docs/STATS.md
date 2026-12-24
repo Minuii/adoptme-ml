@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 03:41 UTC by the scrape workflow._
+_Updated 2026-12-24 03:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 03:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 57,319 | 2026-12-24T03:41 |
-| elve | 44 | 63,163 | 2026-12-24T03:40 |
+| amvgg | 44 | 57,475 | 2026-12-24T03:45 |
+| elve | 44 | 63,177 | 2026-12-24T03:45 |
 
-## AMVGG completed trades: 213,820 total
+## AMVGG completed trades: 213,825 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 636 |
+| 2026-12-24 | 641 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,6 +39,11 @@ _Updated 2026-12-24 03:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:45 | **Hungry_Sleppy**: Giraffe (FR), Frost Dragon (FR), Crow (FR), Balloon Unicorn (R) | **sultan123idk**: Orchid Butterfly (MFR) |
+| 03:45 | **pira9000**: Fly-A-Pet Potion | **killerman_xd1**: Ride-A-Pet Potion, Crystal Egg ×9 |
+| 03:45 | **lxckynagi**: Reindeer Dragon ×12 | **Bunny_189659**: Ride-A-Pet Potion |
+| 03:45 | **itIbIush**: Skunk (N) | **emily_lup36**: Pain au Chat ×4 |
+| 03:45 | **colopokcemon**: Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR), Siamese Cat (R), Jester Dragon (R), Snow Monkey, Fly-A-Pet Potion | **benib4b3**: African Wild Dog (FR) |
 | 03:41 | **XOMGXELLIEXO**: Parrot (NFR), Dire Wolf | **roblox_user_4403208933**: Goose (R) ×2, Goose (FR), Sugar Glider (FR), Strawberry Shortcake Bat Dragon (FR), Candicorn (R), Elephant (R), Elephant, Crocodile (R), Pig ×2, Pink Cat ×2, Unicorn (NFR), Albino Gorilla (NFR) |
 | 03:41 | **Ush_8044**: Tiny Wings, Spring Bunny Hood | **aumanpu**: Strawberry Tortle (R) |
 | 03:41 | **Gillit_ariii**: Ranger Beaver (M) | **cazzy123abc**: Hare, Royal Mistletroll |
@@ -49,11 +54,6 @@ _Updated 2026-12-24 03:41 UTC by the scrape workflow._
 | 03:41 | **shy0_X**: Pain au Chat, Zombie Wolf | **cat_cheek158**: Ride-A-Pet Potion |
 | 03:41 | **Akiskis_caxap**: Cow (FR), Christmas Pudding Pup (R), Schoolhouse Home | **S1cvX**: Elephant (NFR) |
 | 03:41 | **Myr_maychik**: Choco Penguin (NF) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 03:41 | **lumina2015**: Goose (R), Arctic Fox (NR), 2022 Birthday Party Horn | **man_4658**: Rainbow Maker |
-| 03:41 | **egoohated**: Spring Bunny Feet, Pink Cat Ear Headphones, Thinking Hat, Butter Knife | **angACM_M0**: Spring Bunny Hood |
-| 03:41 | **Spider_BearXx**: Unicorn | **Hippo_meow67**: Snowball Pet |
-| 03:41 | **raspberry17370**: Pumpkin Carriage, Gingerbread Sleigh, Giant Snowball | **Flying_SpaceUnitato**: Ride-A-Pet Potion ×2 |
-| 03:41 | **jeffgamerbonito**: Ride-A-Pet Potion | **irais1e**: Admin Abuse Egg ×17 |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
