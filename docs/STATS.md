@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 04:16 UTC by the scrape workflow._
+_Updated 2026-12-24 04:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 04:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 58,487 | 2026-12-24T04:16 |
-| elve | 44 | 64,367 | 2026-12-24T04:16 |
+| amvgg | 44 | 58,843 | 2026-12-24T04:26 |
+| elve | 44 | 64,916 | 2026-12-24T04:25 |
 
-## AMVGG completed trades: 213,933 total
+## AMVGG completed trades: 213,937 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 749 |
+| 2026-12-24 | 753 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,6 +39,10 @@ _Updated 2026-12-24 04:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:26 | **MoonintheEarth_Luna**: Red Panda (N) | **Og_67gang**: Purrowl ×2 |
+| 04:26 | **guillemoran**: Peppermint Penguin (MFR), Arctic Reindeer (R), Ice Cream Hermit Crab (NR) | **S1cvX**: Giraffe (FR) |
+| 04:26 | **MayFlower0589**: Sakura Spirit Sticker | **Og_67gang**: Candicorn Sticker |
+| 04:26 | **deadlylifty**: Kiwi Kiwi ×4 | **Bunny_189659**: Ride-A-Pet Potion |
 | 04:16 | **Cutepatate088**: Strawberry Shortcake Bat Dragon (MFR), Spring Bunny Hood, Ride-A-Pet Potion | **CloakClover8169**: Cryptid (FR), Cow (MFR) |
 | 04:16 | **En2008z**: Owlbear (MFR), Copycat, Fly-A-Pet Potion ×2 | **XzPixel6wCelestializ**: Copycat (M) |
 | 04:16 | **Ventral_ll**: Elf Hat ×3 | **rslynxq**: Candy Cane Snail (N), Chihuahua (N) |
@@ -50,10 +54,6 @@ _Updated 2026-12-24 04:16 UTC by the scrape workflow._
 | 04:16 | **josePC245**: Fallow Deer (NR), Astronaut Gorilla (NR) | **Diec19Nuevec**: Turtle (FR) |
 | 04:16 | **vincecarlthe1**: Ride-A-Pet Potion ×18 | **heladitoooUnU**: Fly-A-Pet Potion ×10 |
 | 04:16 | **Boypizza132**: Wild Boar, Black Panther, Longhorn Cow (N), Komodo Dragon | **lapulisra**: Christmas Pudding Pup |
-| 04:16 | **7mzlx**: Chocolate Chip Bat Dragon (NFR), Rain Cloud Hat ×2 | **katxyria**: Alpaca (NFR) |
-| 04:16 | **vincecarlthe1**: Cow, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Brxken_InTime**: Kangaroo (FR) ×2 |
-| 04:16 | **uralexkz**: Turtle (R), Ride-A-Pet Potion | **carolzinhac2009**: Many Mackerel (NFR) |
-| 04:16 | **carolzinhac2009**: Velocirooster | **OscarSantiss**: Ride-A-Pet Potion ×4 |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
