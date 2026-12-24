@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 04:01 UTC by the scrape workflow._
+_Updated 2026-12-24 04:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 04:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 57,993 | 2026-12-24T04:01 |
-| elve | 44 | 63,725 | 2026-12-24T04:01 |
+| amvgg | 44 | 58,321 | 2026-12-24T04:11 |
+| elve | 44 | 64,306 | 2026-12-24T04:10 |
 
-## AMVGG completed trades: 213,883 total
+## AMVGG completed trades: 213,902 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 699 |
+| 2026-12-24 | 718 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 04:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:01 | **dagam78**: Shark Puppy (R) | **Mentaxfavorhablame**: Pig (FR) |
-| 04:01 | **disti1400**: Strawberry Hatchlings (N), Fly-A-Pet Potion, Ride-A-Pet Potion | **dagam78**: Cow (FR) |
-| 04:01 | **RDypa231**: Crocodile (FR), Arctic Fox (FR), Strawberry Hatchlings (FR), Ride-A-Pet Potion | **dagam78**: Sugar Glider (FR) |
-| 04:01 | **Marilynbrandt662**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Kangaroo (FR) | **Luvv_luxss**: Strawberry Shortcake Bat Dragon (NFR) |
-| 04:01 | **StankFart_Jr**: Cabbit (MFR), Giraffe (FR), Alpaca (FR), Frost Dragon Headband | **kaylamicmi**: Bat Dragon (FR) |
-| 04:01 | **lapulisra**: Candyfloss Chick (R) | **cari_heart**: Unicorn Horn |
-| 04:01 | **510478**: Peppermint Penguin (FR), Pet Handler Pro Certificate | **candy_candy928**: Sugar Glider (FR) |
-| 04:01 | **zarmeowz**: Golden Walrus (MR), Christmas Pudding Pup | **lapulisra**: Gecko (MFR), Glyptodon (MFR), Leopard Cat (MR) |
-| 04:01 | **Fjd3364**: Fairy Bat Dragon (MFR), Frostbite Bear (MFR), Pelican (NFR), Strawberry Shortcake Bat Dragon (NFR), Moon Rabbit (MFR) | **CrosS3dz**: Dalmatian (MFR) |
-| 04:01 | **1Lawellynn**: Cryptid (FR), Cow (FR), Turtle (R) | **JN_Justamobileplayer**: Crow (FR) |
-| 04:01 | **BobiLeGorille**: Red Dutch Guinea Pig | **Kipperlekangaroo**: Fly-A-Pet Potion ×2 |
-| 04:01 | **Rryiiaaaoo**: Fly-A-Pet Potion | **cinnnaabun**: Lebkuchilla ×2 |
-| 04:01 | **Meown_ii**: Bat Dragon (FR), Purrowl (M) | **lavamanos88**: Peppermint Penguin (MFR), Fairy Bat Dragon (MFR), Strawberry Shortcake Bat Dragon (MFR) |
-| 04:01 | **PoltergeistSB**: Strawberry Shortcake Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (R), Chocolate Chip Bat Dragon (FR) ×2 | **Xxhund_bikjexX**: Parrot (FR), Cow (FR), Pancake Stack |
-| 04:01 | **killerman_xd1**: Ride-A-Pet Potion, Crystal Egg ×15 | **Loverliere4**: Fly-A-Pet Potion |
+| 04:06 | **D3tacheds0ull**: German Shepherd (NR), German Shepherd, Cattuccino (M), Shrew | **Tamara_dieloste2010**: Caterpillar (FR) |
+| 04:06 | **dagam78**: Unicorn Horn | **Gato_Dasha**: Pig (NFR) |
+| 04:06 | **Kosmzjud**: Arctic Fox, Polar Bear (FR), Kiwi (R), Yeti (R) | **dagam78**: Crocodile (FR) |
+| 04:06 | **shy0_X**: Headless Horse (R), Feesh, Koi Carp | **nwksuv**: Ride-A-Pet Potion |
+| 04:06 | **zyl0ttie_0rr**: Hedgehog (FR), Arctic Reindeer (FR), Cow (FR) ×2, Siamese Cat (FR), Candyfloss Chick (FR), Unicorn Horn, Arctic Fox (R), Ride-A-Pet Potion | **dagam78**: Frost Dragon (FR) |
+| 04:06 | **Mary_mxdx**: Ice Cream Truck, Magic House Door | **nwksuv**: Ride-A-Pet Potion |
+| 04:06 | **vincecarlthe1**: Cow (R) | **4mihka24**: Kangaroo (FR), Fly-A-Pet Potion ×8, Ride-A-Pet Potion |
+| 04:06 | **ii_ant4x20c**: Ride-A-Pet Potion | **aloneinthought**: Reindeer Dragon ×10 |
+| 04:06 | **katewastaken18**: Ice Cream Heels | **ii_valenO**: Ride-A-Pet Potion |
+| 04:06 | **alrsienna**: T-Rex (NFR), Halloween Golden Mummy Cat (NFR) | **xXNarynaryXx**: Frost Fury (FR) |
+| 04:06 | **LIKAN_0410**: Christmas Pudding Pup (NFR), Ride-A-Pet Potion | **florence_23111**: Polar Bear (NFR) |
+| 04:06 | **INZD7**: Royal Palace Spaniel (R), Cotton Candy Hat, Space Whale (R), Witch's Caravan, Cocoadile Sticker, Candicorn Sticker, Santa Pet Rock Sticker, Kappakid Sticker, Coconut Friend Sticker, Kelp Captain Sticker, Mini Pig Sticker, Pelican Sticker, African Painted Dog Sticker, Cheesecake Hat, Security Spotlight | **ryan_pasta12**: Millionaire Mansion |
+| 04:06 | **360Noah111**: Goose (NFR), Irish Water Spaniel (NFR), Cabbit (R), Sugar Glider ×2, Kangaroo (R), Munchkin Cat (R), Harp Seal (M), Lion Cub (R), Hot Doggo (R), Frost Dragon Headband, Rain Cloud Hat, 2022 Birthday Cupcake Shoes | **Luna_SanUwuUvu**: Giraffe (FR) |
+| 04:06 | **xxEzqui450xx**: Fairy Bat Dragon (NFR), Strawberry Hatchlings (NFR), Fly-A-Pet Potion | **cuteanya_7**: Arctic Reindeer (NFR) |
+| 04:06 | **skyeeeeeeeee_999**: Dango Penguins | **Maybiyl**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
