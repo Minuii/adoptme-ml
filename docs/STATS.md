@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 10:46 UTC by the scrape workflow._
+_Updated 2026-12-24 10:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 10:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 71,063 | 2026-12-24T10:45 |
-| elve | 44 | 78,545 | 2026-12-24T10:46 |
+| amvgg | 44 | 71,355 | 2026-12-24T10:55 |
+| elve | 44 | 79,072 | 2026-12-24T10:55 |
 
-## AMVGG completed trades: 214,940 total
+## AMVGG completed trades: 214,958 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,756 |
+| 2026-12-24 | 1,774 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 10:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:45 | **hachi2826**: Easter Bunny (NFR) | **f1_xx1**: Naga Dragon (FR) |
-| 10:45 | **hyr9fw**: Strawberry Shortcake Bat Dragon (FR), Golden Lettuce | **iiPurplegalaxy127**: Ballet Swan (MFR) |
-| 10:45 | **KailaLucy09**: Pink Cat Ear Headphones, Ride-A-Pet Potion | **pelemeni_ta5**: Alley Cat |
-| 10:45 | **Meow_kiti01**: Pet Handler Pro Certificate | **lsagifanboy**: Ride-A-Pet Potion ×2 |
-| 10:45 | **fyfybaby684**: Camel (MFR) | **s0larzxxxx**: Ride-A-Pet Potion |
-| 10:45 | **Demon_alternacc**: Moose Calf, Bunny Swirl (NR), Ram, Criosphinx (R), Unicorn, Goldhorn (R) | **loveadoptmebee**: Strawberry Hatchlings (FR) |
-| 10:45 | **Ira_20086**: Ride-A-Pet Potion | **LyraFusion**: Crystal Egg ×18 |
-| 10:45 | **makcik_sakinah30**: Ride-A-Pet Potion | **flower_tentacle**: Crystal Egg ×18 |
-| 10:45 | **aloiv484**: Strawberry Hatchlings ×2, Strawberry Hatchlings (FR) ×2 | **U_sulla**: Cow (FR) |
-| 10:45 | **negan_rick000**: Pancake Stack | **Jaii12311**: Alley Cat |
-| 10:45 | **silnnedUWU**: Water Rabbit, Giant Blue Scarab, Zombie Wolf, Ram, Ghost Bunny, Snowball Pet, Fanghorn Tortoise, Blue Ringed Octopus, Chocolate Dutch Guinea Pig, Nightmare Owl, Preppy Capuchin Monkey, Sprout Snail, Toasty Red Panda, Shadow Dragon Ducky, Sloth, Moonlight Moth, Hawk, Pancake Stack | **marinasaudio**: Panda (MFR) |
-| 10:45 | **510478**: Hare (NFR), Candicorn (FR), Turtle (NFR) | **VGLM05**: Rainbow Maker |
-| 10:45 | **dannysniche**: Kangaroo (NFR), Dodo (NFR) | **iccsk_y**: Strawberry Shortcake Bat Dragon (FR) |
-| 10:45 | **NathanPlayz83**: Flamingo (MFR), Cow | **MohamedAfj1**: Tortoiseshell Guinea Pig (MFR), Ring-Tailed Lemur (MFR), Brown Bear (NFR) |
-| 10:41 | **orlika2009**: Arctic Fox (R), Frost Fury (R), Ride-A-Pet Potion, Christmas Pudding Pup | **yusokini25**: Kangaroo (FR) |
+| 10:55 | **marialovespupies**: Retired Egg ×7 | **AquaOceanGames**: Pea Pod Stroller |
+| 10:55 | **dzllia**: Fairytale Egg ×3 | **Terackls**: Poodle (N) |
+| 10:55 | **Gabriele143love**: Frost Dragon (FR), Peppermint Penguin, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **KARXMMHERE**: Strawberry Shortcake Bat Dragon (MFR) |
+| 10:55 | **ana_hatake928**: Gold Fairy Crown | **AquaOceanGames**: City Hat |
+| 10:55 | **j3_xsz**: Dodo (FR) | **Reallavinaforevs3**: Ride-A-Pet Potion ×2 |
+| 10:55 | **Itsdouh**: Tree Kangaroo, Snowball Pet | **Dinkarrt**: Ride-A-Pet Potion ×2 |
+| 10:55 | **Nick_on1Ipad**: Parrot (FR) | **Sonix66693**: Cryptid (FR), Goose, Owlbear (NR), Caterpillar (R) |
+| 10:55 | **wixxoql**: Flaming Fox | **9framed**: Ride-A-Pet Potion ×2 |
+| 10:55 | **alex2299292_gamer**: Ride-A-Pet Potion ×9 | **xXsleepydaisyX**: Strawberry Hatchlings (FR) |
+| 10:55 | **syxnonym**: Cow (NFR), Cow (R) ×2, Copycat ×2 | **Yakkuji**: Balloon Unicorn (FR) |
+| 10:55 | **Babielily1**: Ride-A-Pet Potion, Eaten Donut | **cookie_lilymagic**: Electric Tide Mega Neon Paint, Rose Quartz Glow Mega Neon Paint |
+| 10:55 | **teA_cUpPs4**: Turtle (FR), Arctic Fox (NR), Munchkin Cat, Husky (MFR) | **morze68**: Munchkin Cat (M) |
+| 10:55 | **savasxwor1d**: Frostbite Cub (N) | **ikabackflip**: Fly-A-Pet Potion |
+| 10:55 | **Danva95**: Moon Egg ×12 | **so_funnylike**: Ride-A-Pet Potion |
+| 10:55 | **CUP1DSFRI3ND**: Halo, Spring Bunny Feet, Spring Bunny Hood | **aloiv484**: Unicorn Horn, Rain Cloud Hat |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
