@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 13:16 UTC by the scrape workflow._
+_Updated 2026-12-24 13:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 13:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 75,925 | 2026-12-24T13:15 |
-| elve | 44 | 84,201 | 2026-12-24T13:16 |
+| amvgg | 44 | 76,243 | 2026-12-24T13:26 |
+| elve | 44 | 84,713 | 2026-12-24T13:25 |
 
-## AMVGG completed trades: 215,370 total
+## AMVGG completed trades: 215,387 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 2,186 |
+| 2026-12-24 | 2,203 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 13:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:15 | **Rint0ru**: Bat Dragon (FR) | **LeonardOP748**: Frost Dragon (NFR), Dalmatian (R), Chocolate Chip Bat Dragon (FR), Cow (MFR), Kangaroo (FR), Shiver Wolf (MR) |
-| 13:15 | **Flxxnaa**: Ride-A-Pet Potion, Halloween White Skeleton Dog | **tradeaccountjov**: 2D Doggy |
-| 13:15 | **CEMEH_HOCKOB**: Mecha Meow (MFR), Spring Bunny Hood, Propeller Hat | **nehaplayz_yt4**: Albino Monkey (FR) |
-| 13:15 | **lavenexx_xx**: Eel, Gila Monster, Halloween Blue Scorpion ×3, Glyptodon ×2, Chickatrice ×3, Bat ×2, Woolly Mammoth ×3, Momma Moose, Halloween Golden Mummy Cat, Halloween White Mummy Cat | **Materi_teresa**: Ride-A-Pet Potion ×2 |
-| 13:15 | **Xiaojun_awa**: Frost Fury (FR) | **asteryynn**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 13:15 | **petwearntoys1**: Boohoo (N) ×5, Mr. Whiskerpips, Chanekeh (N) | **xXKan_CanadaXx**: Fly-A-Pet Potion |
-| 13:15 | **billiesweetbillie13**: Aurora Fox (NFR), Reindeer Dragon (N), Bunch Of Balloons, Oakee Box, Rubber Ducky Box | **euphvriaz**: Happy Clam (N), Dolphin (M) |
-| 13:15 | **Z1NCHES**: Water Rabbit (MFR), Arctic Fox (NR), Tree Kangaroo (NR), Snowshoe Hare (MFR) | **tjnymatcha**: Alley Cat (MFR) |
-| 13:15 | **XxChoco_WhitebunnyxX**: Snowy Walrus (N), Snowy Bear (N) ×2, Snowshoe Hare (N), Snowy Walrus ×2, Snowy Bear ×2 | **LagnerVove**: Amethyst Skies Mega Neon Paint |
-| 13:15 | **dudinha1712**: Pig, Arctic Fox | **Alex9867235**: Candicorn (FR) |
-| 13:15 | **candy_SHEIK**: Munchkin Cat (NR), Alley Cat (R), Ride-A-Pet Potion | **minchik1n**: Cow (R), Rain Hat |
-| 13:15 | **abhfsgk**: Balloon Unicorn (FR) | **ttttooxxiicc**:  |
-| 13:15 | **LUVS3MELON**: Siamese Cat (FR) | **rosekitten321**: Moon Rabbit (MR), Albino Bat (MFR), Hare, Ride-A-Pet Potion |
-| 13:15 | **minchik1n**: Siamese Cat (NFR), Ride-A-Pet Potion | **kaisithefirist**: Strawberry Shortcake Bat Dragon (FR), Copycat ×2, Dancing Dragon (FR) |
-| 13:15 | **pinkunicorngoat8**: Lion Cub (N) | **Opsequl**: Siamese Cat, Ride-A-Pet Potion |
+| 13:26 | **fr_alex8**: Puffin, Pain au Chat ×14 | **At_lucy**: Copycat |
+| 13:26 | **angelicdreamyv**: Chocolate Dutch Guinea Pig (N) | **akksnyla1**: Ride-A-Pet Potion ×6 |
+| 13:26 | **Ksenka866**: Turtle (FR), Caterpillar (R) | **L_person21**: Mermicorn (FR), Goat (R) |
+| 13:26 | **benllienkaaaaa**: Toy Monkey (R) | **addmymain62**: Wooly Rhino |
+| 13:21 | **Fxderchen2**: Lebkuchilla (N) | **uianshu**: Ride-A-Pet Potion ×6 |
+| 13:21 | **wolf20302035**: Parrot (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3 | **cnjsdmonlu**: Evil Unicorn (NFR) |
+| 13:21 | **kainah_111**: Strawberry Hatchlings (FR), Polar Bear (R), Axolotl (FR) | **lcmhuman**: Crocodile (R) |
+| 13:21 | **vryxsian**: Paint Sealer ×3 | **XxTaooxX**: Ezo Flying Squirrel ×7 |
+| 13:21 | **TheRataYTQueso2**: Ninja Monkey (NFR) | **zfjsfitst55**: Fly-A-Pet Potion ×4 |
+| 13:21 | **ADOPTME_TRADER0510**: Turtle (FR) | **Z1NCHES**: Pig (NFR), Fly-A-Pet Potion ×2 |
+| 13:21 | **Palestine_2801**: Balloon Unicorn (FR) | **yanxirb**: Jellyfish (MFR), Bunny Swirl (MFR), Fly-A-Pet Potion |
+| 13:21 | **Rpvsophia**: Bush Elephant (MFR), Water Rabbit (M), Mini Schnauzer (N), Snowshoe Hare ×2 | **arronmamark**: Goat (MFR), Sheeeeep (MFR) |
+| 13:21 | **tamaramillka097**: Persian Cat (N) | **Jolla9999**: Christmas Pudding House |
+| 13:21 | **WillyUwU0**: Cryptid (FR), Turtle (NFR), Irish Water Spaniel (R) | **kkjvc**: Crow (FR) |
+| 13:21 | **iwantfruitlove**: Hamster (MFR), Birthday Butterfly 2024 (MFR), Waffle Wyrm (M), Kelp Crewmate (M), Snowshoe Hare (N), Snowy Mammoth (N), Clockwork Mouse (M), Ride-A-Pet Potion ×3, Water Opossum (N), Blue Cat (N), Classic Trade Stand, Tree Frog (N), Clockwork Mouse (N) | **Tropicxl_vibessz**: Frost Fury (NFR) |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
