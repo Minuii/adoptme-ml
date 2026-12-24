@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 06:26 UTC by the scrape workflow._
+_Updated 2026-12-24 06:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 06:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 62,820 | 2026-12-24T06:26 |
-| elve | 44 | 69,420 | 2026-12-24T06:25 |
+| amvgg | 44 | 62,994 | 2026-12-24T06:31 |
+| elve | 44 | 69,458 | 2026-12-24T06:31 |
 
-## AMVGG completed trades: 214,264 total
+## AMVGG completed trades: 214,295 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,080 |
+| 2026-12-24 | 1,111 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 06:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:21 | **HomiiAfton**: Haetyphoon, Frost Phoenix, Fly-A-Pet Potion, Paint Sealer ×3 | **Elmasinsano_392**: Frost Fury |
-| 06:21 | **Elmasinsano_392**: Crystal Egg ×3 | **Omar2002548**: Jimothy |
-| 06:21 | **M4n0n_02**: Schoolhouse Home | **LoveeSpongeBob**: Snow Cloud Wings, Lunar New Year Shoes |
-| 06:21 | **itz_Tashaplays**: Rainbow Trout (M), Black Rhino (M), Glyptodon Ducky (M) | **rasediva**: Fly-A-Pet Potion |
-| 06:21 | **Paipapaprapaa**: Lebkuchilla (M), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Diec19Nuevec**: Turtle (FR) |
-| 06:21 | **HotdogTzzy**: Parrot (FR), Grim Dragon (FR), Frost Unicorn (FR), Swan (N), Strawberry Hatchlings (R), Cow (R), Strawberry Tortle (R), Dancing Dragon (R), Guardian Lion (NFR), Kiwi Kiwi (NR), Platypus (NR), Fly-A-Pet Potion | **XxAl4nbadxX**: Frost Dragon (FR) |
-| 06:21 | **dashe4kavbb**: Jekyll Hydra (FR), Jekyll Hydra (R) | **Icerbx_05**: Turtle (NFR) |
-| 06:21 | **Jdisoskdjdbd**: Red Sand Dollar (MFR) | **SARAH_KYOT123**: Elephant (FR) |
-| 06:21 | **cadybug08**: Bush Elephant (MFR), Mini Pig (R), Cow (R), Goat, Shooting Star Board | **Cosbape**: Frost Dragon (FR) |
-| 06:21 | **its_ShielaOmgCoOL**: Lebkuchilla | **irais1e**: Crystal Egg ×18 |
-| 06:21 | **Urfavorite1225**: Hare (NFR), Kangaroo (FR), Candicorn (FR) | **510478**: Turtle (NFR) |
-| 06:21 | **Rexgaang39**: Fly-A-Pet Potion ×10, Candyfloss Mega Neon Paint, Ride-A-Pet Potion | **restfulll0ve**: Kangaroo (FR) |
-| 06:21 | **sweetznoaa_rblx**: Easter Bunny, Golden Griffin | **krytoutwix**: Cracked Egg ×18 |
-| 06:15 | **layla_Marie456**: Fly-A-Pet Potion | **Sashweqxs**: Pom Pom Lemming (M), Pom Pom Lemming ×7 |
-| 06:15 | **MenfGrizz**: Reindeer Dragon ×16 | **lxavender_lilac**: Ride-A-Pet Potion |
+| 06:31 | **restfulll0ve**: 2D Doggy | **Funnehfan_208**: Ride-A-Pet Potion |
+| 06:31 | **sammrgrc**: Fly-A-Pet Potion | **GabrielHeYuxuan769**: Hooray ×7 |
+| 06:31 | **HOONMINLIXGYU**: Cabbit, Ride-A-Pet Potion | **67sohb**: Flamingo (FR), Munchkin Cat (FR), Strawberry Hatchlings |
+| 06:31 | **kaikikaikiplayz**: Arctic Fox (FR), Frost Fury (FR) | **Baba_klava2015**: Candicorn (R) |
+| 06:31 | **niksvarova**: Arctic Fox (FR), Husky (NFR), Mochi Meow (MFR), Fly-A-Pet Potion ×2 | **Diec19Nuevec**: Turtle (FR) |
+| 06:31 | **n0thingthatsall**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×8 | **saskia_scarlett**: Munchkin Cat (FR) |
+| 06:31 | **loiol1004**: Paint Sealer ×13 | **mistfulmemorie**: Ride-A-Pet Potion |
+| 06:31 | **mmmxo92**: 2D Kitty (NR), Cattuccino (MR) | **lovesforkelly**: Santa Hat |
+| 06:31 | **LagnerVove**: Apple Crumble Mega Neon Paint ×2, Fresh Seafoam Mega Neon Paint, Frosty Glow Mega Neon Paint | **Lenny_Isales777**: Ride-A-Pet Potion ×3 |
+| 06:31 | **abrilxd244**: Three Blind Mice, Cocoadile (N) ×3, Electric Hornet, Culinary Wizard Hat, Purrowl, Dark Choccybunny, Corgi (N) | **itz_gubkabob1**: Ride-A-Pet Potion |
+| 06:31 | **bypalmas**: Munchkin Cat (MFR), Firefly (MFR), German Shepherd (MFR) | **probably_ems**: Crocodile (MFR) |
+| 06:31 | **p001torich**: Magic House Door | **bonnitasarita**: Bison (M) |
+| 06:31 | **Fernando_13146**: Burger Bear (MFR), Happy Duckling (MR), Tiny Wings | **kirahcookies**: Slime (MFR) |
+| 06:31 | **Elijah7267**: Unicorn (M), Unicorn (NR), Unicorn | **kalil4456**: Bush Elephant |
+| 06:31 | **candy_candy928**: Cow (FR) | **Sonix66693**: Kangaroo (NFR) |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
