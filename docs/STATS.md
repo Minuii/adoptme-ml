@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 20:31 UTC by the scrape workflow._
+_Updated 2026-12-24 20:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 20:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 91,793 | 2026-12-24T20:30 |
-| elve | 44 | 102,695 | 2026-12-24T20:31 |
+| amvgg | 44 | 92,165 | 2026-12-24T20:41 |
+| elve | 44 | 103,452 | 2026-12-24T20:40 |
 
-## AMVGG completed trades: 217,592 total
+## AMVGG completed trades: 217,656 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 4,408 |
+| 2026-12-24 | 4,472 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 20:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:30 | **aylacool45**: Cabbit (FR), Cabbit (NFR), Goose (FR), Kangaroo (NFR), Turtle (FR), Fly-A-Pet Potion, Kangaroo (FR), Ride-A-Pet Potion | **jArYnAa**: Frost Dragon (FR) |
-| 20:30 | **marsspixie**: Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR), Turtle (NFR), Turtle (R) | **jArYnAa**: Parrot (FR) |
-| 20:30 | **ITZLIZADOPTME**: Chocolate Dutch Guinea Pig (MFR), Tortuga de la Isla (R), Cerberus (R), Turkey (R) | **lupoouu2**: Werewolf (NFR) |
-| 20:30 | **Little_Skuz**: Werewolf (R) | **aloha9800**: Aurelicorn |
-| 20:30 | **kkwrss**: Bunny Swirl (M), Pupcicle (NFR), Red Dutch Guinea Pig | **amolanutellaxdxd**: Aurelicorn |
-| 20:30 | **dian_diW**: Ride-A-Pet Potion, Rattlesnake (N) | **alipolinax**: Snowball Pug (NR) |
-| 20:30 | **Sksisisisiskskjssja**: Ancient Dragon (NFR), Ezo Flying Squirrel (NR) | **GavinK908**: Fly-A-Pet Potion |
-| 20:30 | **bobamermaidlove**: Dango Penguins (MR), Catte (MFR), Ride-A-Pet Potion ×2 | **XxVorcerockXx**: Cabbit (FR) |
-| 20:30 | **awhmeliqs**: Unicorn Horn, Halo, 2022 Birthday Confetti Cannon, Peppermint Penguin (FR), Ride-A-Pet Potion ×2, Elf Hat, Ginger Cat (MR) | **Frdvhev**: Evil Unicorn (FR) |
-| 20:30 | **shop_accaunt**: Aurelicorn (F) | **El_t1ntero**: Great Pyrenees (MFR), Vanilla Penguin |
-| 20:30 | **zpro_jumpeur**: Turtle (FR) | **GoldenYeeter1**: Aurelicorn ×2 |
-| 20:30 | **XGhoul_SonX**: Sheeeeep (MFR), Ice Cream Hermit Crab (MFR) | **nfrlilly**: African Wild Dog (FR) |
-| 20:30 | **Sksisisisiskskjssja**: Chipmunk (NR) | **dian_diW**: Fly-A-Pet Potion |
-| 20:30 | **fridda1987**: Candyfloss Chick (FR) | **uskewjjw**: Copycat (NR), Ride-A-Pet Potion ×2 |
-| 20:30 | **Mishelle1679**: Rose Dragon (FR), Squid | **0k_al11**: Fallow Deer |
+| 20:41 | **llanprolol1**: Frost Fury (NFR) | **FOPER_2019**: Unicorn (MFR) |
+| 20:41 | **yaso_gh2010**: Snowshoe Hare ×18 | **moon_qwert3**: Ride-A-Pet Potion |
+| 20:41 | **Dounghuts_forevX**: Orange Butterfly ×8, Green Butterfly, Puffer Fish, Zombie Wolf, French Bulldog | **spwinkllfetti**: Lion Cub (FR) |
+| 20:41 | **sdjfjhrfkesjdfjs**: Chocolate Chip Bat Dragon (NFR), Cabbit (NFR), Cabbit, Sugar Glider, Munchkin Cat (M), Border Collie (R), Mule (N), Arctic Fox | **FishandChipsQwQ**: Cabbit (MFR) |
+| 20:41 | **Nightxgl0winq**: Lebkuchilla (M) | **yeetimaheadout7**: Dragonfruit Fox (N) ×3 |
+| 20:41 | **yeetimaheadout7**: Glormy Hound (FR), Alley Cat | **adoptmejourney83**: Spring Bunny Hood |
+| 20:41 | **Jacksan_14**: Turtle, Candicorn (R), Aurelicorn | **Ilyastyconne**: Mini Pig (FR) |
+| 20:41 | **RuLinG_Edits**: Cryptid, Arctic Reindeer (FR), Cow (FR), Kangaroo (FR), Golden Penguin, Ride-A-Pet Potion ×2 | **s0fka_star1o**: Owl (FR) |
+| 20:41 | **angelbutterbear**: Ride-A-Pet Potion ×10 | **lowerbunny**: Tiny Wings |
+| 20:41 | **M1SSZ4R1AH**: Frostbite Cub (MFR) | **zenaelbeheryalttt**: Arctic Fox (FR) |
+| 20:41 | **kittykatloverrr1**: Lebkuchilla | **abrilxd244**: Ride-A-Pet Potion |
+| 20:41 | **busygonejellyfishing**: Goose (R), Siamese Cat, Arctic Fox (R), Frost Fury (FR), Ride-A-Pet Potion ×2 | **mynaiiiii**: Ring-Tailed Lemur (MFR) |
+| 20:41 | **negan_rick000**: Chimera, Clockwork Mouse (M) | **PROASO633_2**: Ride-A-Pet Potion |
+| 20:41 | **Zombiebite67**: Cupid Dragon (FR), Mochi Meow (MFR) | **24kCrystxI**: Aurelicorn |
+| 20:41 | **2205keh4**: Shark Puppy (FR), Munchkin Cat, Arctic Fox, Spring Bunny Nose, Moose Calf | **Paipapaprapaa**: Cow (FR) |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
