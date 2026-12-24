@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 19:46 UTC by the scrape workflow._
+_Updated 2026-12-24 19:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 19:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 90,031 | 2026-12-24T19:45 |
-| elve | 44 | 100,531 | 2026-12-24T19:45 |
+| amvgg | 44 | 90,461 | 2026-12-24T19:55 |
+| elve | 44 | 101,177 | 2026-12-24T19:55 |
 
-## AMVGG completed trades: 217,297 total
+## AMVGG completed trades: 217,346 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 4,113 |
+| 2026-12-24 | 4,162 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 19:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:45 | **abbyissocool_lol**: Crystal Egg ×5 | **Aownzis**: Pudding Cat |
-| 19:45 | **sedamanga212**: Turtle (FR) | **BUNUIUEWR**: Aurelicorn ×2 |
-| 19:45 | **Pierrots_soulmate**: Ocelot (M), Reindeer Dragon (N) | **larrvqx**: Ride-A-Pet Potion |
-| 19:45 | **dreamingxmaddiee**: Frost Fury (R) | **hamakomiuk**: Snowshoe Hare (M), Ranger Beaver (FR), Lebkuchilla, Mighty Haetyphoon Animated Sticker, Tasmanian Tiger (NR), Oakee Wizard (FR), Ground Sloth (FR), Dragon (R), Golden Dragon, Count Slothula |
-| 19:45 | **fashiongirl_2013**: Cow | **JenPlaysBS**: Aurelicorn ×3 |
-| 19:45 | **Illitfofasbr2**: Arctic Reindeer (FR) | **Shzxvr**: Aurelicorn ×4 |
-| 19:45 | **Pretty6767996girl**: Snowy Cookie ×2, Snowy Bear (N) ×2, Holly Moth (N), Ocelot (N), Crystal Egg ×2 | **NightVoidRealm**: Ride-A-Pet Potion |
-| 19:45 | **CbonLesPates1**: Bush Elephant (FR), Chihuahua (M) | **Kio123ice**: Unicorn Horn |
-| 19:45 | **iiiPinkyBlossomx**: Cow (R), Kitty Biscuit, Crystal Egg ×7 | **AwfulxLilly**: Cow (FR) |
-| 19:45 | **Qu33nDQCrimsonO19932**: Reindeer Dragon ×6 | **iiiPinkyBlossomx**: Reindeer Dragon (N) |
-| 19:45 | **Gvhggvtyfgfcg**: S'mores Raccoon, Sprout Snail, Winter Doe | **Mashka02015**: Fly-A-Pet Potion |
-| 19:45 | **ContentOtter9075**: Polar Bear (MFR), Shark (MFR) | **ST4Rxii0lli3**: Meerkat (MFR) |
-| 19:45 | **im_faith2200**: Wood Pigeon (MFR), Leopard Shark (MFR) | **TheRealXTentacionXX**: Phantom Dragon (MFR) |
-| 19:45 | **lxceddream**: Strawberry Hatchlings (MFR), Silly Duck (MFR), Cherry-On-Top, Frost Dragon Headband | **Marilynbrandt662**: Aurelicorn (MFR) |
-| 19:45 | **blue_robot33**: Diamond Butterfly (FR) | **Vilka08353**: Turtle (FR), Ride-A-Pet Potion, Mighty Haetyphoon Animated Sticker, Racetrack House |
+| 19:55 | **RoxieFoxie123r**: Cattuccino, Snowy Bear (N), Dragonfly, Orca, Ginger Cat, Persian Cat (N), Ant (N), Chick Hat | **SELVIS2027**: Ride-A-Pet Potion |
+| 19:55 | **unirkx**: Kangaroo (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Albino Monkey (R) | **Karinafgdhfhad**: Alpaca (R) |
+| 19:55 | **Baki_bns8**: Reindeer Dragon ×14 | **aoqweza**: Ride-A-Pet Potion |
+| 19:55 | **eggwambo**: Owl (FR), Lion (FR), Grim Dragon (FR), Werewolf (FR), Werewolf, Hot Doggo (R), Blue Dog (FR), Jellyfish (R), Goat (FR), Lion Cub (R) | **dannysniche**: Parrot (NFR) |
+| 19:55 | **xluvvmel**: Unicorn Horn, Tiny Wings, Ice Cream Cone Hat, Spring Bunny Hood | **natalka_1q1**: Goose (R), Copter Hat |
+| 19:55 | **WeirdKage**: Shadow Dragon (NFR), Strawberry Shortcake Bat Dragon Backpack | **BebraKY_1012**: Bat Dragon (FR), Cryptid (NFR), Copycat (MR) |
+| 19:55 | **daran_waren**: Frosty Glow Mega Neon Paint | **planktond09041**: Ride-A-Pet Potion |
+| 19:55 | **gyrex111**: Goose (FR) | **MooxieYT**: Aurelicorn ×4 |
+| 19:55 | **KotMonster7**: Turkey | **Bailey_anneK**: Fly-A-Pet Potion |
+| 19:55 | **Presley36549**: Cryptid (FR), Harp Seal (NFR) | **Water_ballll**: Honey Badger (MFR) |
+| 19:55 | **The1AndOnlyClyde**: Unicorn Horn ×2 | **70daysofsuffering**: Candy Hare (MFR) |
+| 19:55 | **trade11759**: Turtle (FR) | **MaRthebebe**: Aurelicorn (FR) ×2 |
+| 19:55 | **smurf_578**: Alley Cat (FR), Ride-A-Pet Potion ×4, Gemstone Egg | **Caxapok_12345564**: Fallow Deer (R) |
+| 19:55 | **x1tzNaex**: Goose (FR), Fallow Deer (R) | **Caxapok_12345564**: Mini Pig (FR) |
+| 19:55 | **Meelay358**: Cupid Dragon (NFR), Lion (R) | **UknownUserrx**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
