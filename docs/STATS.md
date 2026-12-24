@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 19:11 UTC by the scrape workflow._
+_Updated 2026-12-24 19:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 19:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 88,631 | 2026-12-24T19:11 |
-| elve | 44 | 99,110 | 2026-12-24T19:10 |
+| amvgg | 44 | 88,811 | 2026-12-24T19:15 |
+| elve | 44 | 99,160 | 2026-12-24T19:16 |
 
-## AMVGG completed trades: 217,088 total
+## AMVGG completed trades: 217,151 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 3,904 |
+| 2026-12-24 | 3,967 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 19:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:11 | **infellowish**: Snow Globe Box ×15 | **sintoo_0**: Ride-A-Pet Potion |
-| 19:11 | **xoxoVictoria_2**: Ice Cream Cone Hat, Ride-A-Pet Potion ×2, Gemstone Egg ×2 | **unixplode**: Burger Bear (M) |
-| 19:11 | **nabozari112**: Peppermint Penguin (FR) | **disti1400**: Strawberry Hatchlings ×4, Fly-A-Pet Potion |
-| 19:11 | **KnifeonKeys**: 2022 Birthday Party Horn | **percelobesme**: Aurelicorn |
-| 19:11 | **Fantasticgameyy**: Kangaroo (FR), Fly-A-Pet Potion | **Artem_21a2**: Unicorn Horn |
-| 19:11 | **Lerixiss**: Jester Dragon (NFR), Mighty Haetyphoon Animated Sticker | **kehlani544**: Albino Monkey (FR) |
-| 19:11 | **izumii_yuna**: Lebkuchilla, Kappakid | **Altapok83**: Ride-A-Pet Potion |
-| 19:11 | **pizza96783355**: Aurelicorn | **AJphantomisheree**: Fly-A-Pet Potion ×6 |
-| 19:11 | **verqira**: Unicorn Horn | **The1AndOnlyClyde**: Lebkuchilla (MFR) |
-| 19:11 | **Twishhex291**: Ride-A-Pet Potion ×11, Sheepdog Ducky (N), Pilot Gull (N) | **666marla_666**: Pig (R) |
-| 19:11 | **Pesc0lon3All4h**: Ring-Tailed Lemur, Jekyll Hydra Animated Sticker | **dsusdsa_9**: Giant Anteater |
-| 19:11 | **donnotinteract**: Border Collie, Amami Rabbit | **whoaanowmike**: Munchkin Cat, Ride-A-Pet Potion, Bready Necklace, Paint Sealer |
-| 19:11 | **edelinliu**: Aurelicorn ×4, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Tiana_gamerT**: Arctic Reindeer (FR) |
-| 19:11 | **Fxderchen2**: Lebkuchilla ×2 | **debani1135**: Angelic Mistletroll ×13 |
-| 19:11 | **detective_emilly**: Munchkin Cat (NFR), Strawberry Shortcake Bat Dragon (FR) | **Sigmas_babygirl**: Rainbow Maker |
+| 19:15 | **donnotinteract**: Candicorn, Spring Bunny Feet ×2 | **catbonbon23**: Kangaroo (FR) |
+| 19:15 | **alipolinax**: Royal Palace Spaniel (NFR) | **123poli4567**: Fly-A-Pet Potion |
+| 19:15 | **atweakk**: Tortoiseshell Guinea Pig (FR), Fly-A-Pet Potion | **blackcupkakeuwu**: Aurelicorn |
+| 19:15 | **Mariarbx77**: Badger (M) | **K3NDR4_POOP**: Ride-A-Pet Potion |
+| 19:15 | **Kai_dump0**: 2026 Birthday Butterfly (N), Boohoo (N), Shetland Pony Dark Brown (N), Mosquito (N), Dragonfly, Purrowl ×2 | **K3NDR4_POOP**: Ride-A-Pet Potion |
+| 19:15 | **jeffgamerbonito**: Ride-A-Pet Potion | **arina_1738**: Luxury Apartments, Gingerbread Mansion |
+| 19:15 | **Gretavorxd**: Ride-A-Pet Potion, Golden Albatross | **jejejrfdrdv**: Silly Duck |
+| 19:15 | **jorloforlo**: Aurelicorn (FR) | **Gamerqueen1255**: Gemstone Egg ×18 |
+| 19:15 | **alipolinax**: Groundhog (R) | **niava6700**: Ride-A-Pet Potion ×4 |
+| 19:15 | **seb_ihhh**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 | **Behheds**: Aurelicorn |
+| 19:15 | **For_given2**: Capuchin Monkey (FR) | **01xfzv**: Reindeer Dragon ×4 |
+| 19:15 | **Vip47159**: Dragonfruit Fox (N), Ride-A-Pet Potion | **dian_diW**: Frost Fury (FR) |
+| 19:15 | **alipolinax**: Alley Cat (R) | **kartoshka_spogriba**: Ride-A-Pet Potion ×2 |
+| 19:15 | **cosa_azul**: Australian Kelpie (R), Poodle (NR), Pupcicle | **xoxsasha0**: Ride-A-Pet Potion |
+| 19:15 | **cosa_azul**: Bullfrog (NR), Orangutan (NR) | **xoxsasha0**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
