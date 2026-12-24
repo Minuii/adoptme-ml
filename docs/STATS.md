@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 12:01 UTC by the scrape workflow._
+_Updated 2026-12-24 12:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 12:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 73,485 | 2026-12-24T12:01 |
-| elve | 44 | 81,366 | 2026-12-24T12:01 |
+| amvgg | 44 | 73,798 | 2026-12-24T12:11 |
+| elve | 44 | 81,877 | 2026-12-24T12:10 |
 
-## AMVGG completed trades: 215,128 total
+## AMVGG completed trades: 215,160 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,944 |
+| 2026-12-24 | 1,976 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 12:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:56 | **vampkrov**: Strawberry Hatchlings (FR), Nessie (FR) | **Jinv08**: Munchkin Cat, Harp Seal |
-| 11:56 | **Mharkie162**: Squid ×4 | **Frogs89011**: Fly-A-Pet Potion |
-| 11:56 | **hugsformy_sisfinjaa**: Sugar Glider (FR) | **mxccrvxr**: Tuxedo Cat (MFR), Panda (MFR) |
-| 11:56 | **Mharkie162**: Chameleon ×4 | **Za_Zizi**: Fly-A-Pet Potion |
-| 11:56 | **ItzFr3yBriel1e**: Reindeer Dragon ×10 | **Dfhavhs**: Ride-A-Pet Potion |
-| 11:56 | **XxtropialemoxX**: Munchkin Cat (MFR) | **cuthbertbean**: Munchkin Cat (MR), Ride-A-Pet Potion |
-| 11:56 | **koko_di123**: Hedgehog (R) | **eliijahnextdoor**: Dalmatian (FR), Munchkin Cat (FR), Lebkuchilla |
-| 11:56 | **Amelia_another**: Lava Wolf | **2i2al**: Ride-A-Pet Potion |
-| 11:56 | **adoptmejourney83**: Fly-A-Pet Potion | **Roslin130**: Sea Turtle (M) |
-| 11:56 | **bubbleaxolot**: Peppermint Penguin (NFR) | **bellaplaysadoptme_ew**: Catte (MFR), Koala (MFR), Nautilus (MFR) ×2, Ranger Beaver (MFR), Shiver Wolf (MFR), Canadian Goose (MFR), Burger Bear (MFR) ×2, S'mores Raccoon (MFR) |
-| 11:56 | **Roslin130**: Kangaroo (FR), Pig (R), Jester Dragon, Ride-A-Pet Potion | **Lda280**: Chocolate Chip Bat Dragon (FR) |
-| 11:56 | **loiol1004**: Paint Sealer ×13 | **510478**: Ride-A-Pet Potion |
-| 11:56 | **fisyach**: Kangaroo (NFR) ×2 | **TheRataYTQueso2**: Munchkin Cat (N), Sugar Glider (R), Toaster Hat |
-| 11:56 | **cowlol898**: Border Collie | **mikepower240508**: Matcha Cat (R), Ghostly Cat (MR), Ghostly Cat (M) |
-| 11:56 | **nehaplayz_yt4**: Candicorn (MFR) | **JenPlaysBS**: Red Dutch Guinea Pig (MFR), Unicorn Horn, 2022 Birthday Cupcake Shoes, Albino Monkey (FR), Spring Bunny Hood |
+| 12:06 | **hudware**: Strawberry Hatchlings (FR), Fly-A-Pet Potion ×3 | **123fffghl**: Munchkin Cat (FR) |
+| 12:06 | **Pretty6767996girl**: Mummy Spider (M), Bolt (M) | **123poli4567**: Ride-A-Pet Potion |
+| 12:06 | **Fracti0us**: Sugar Glider (FR) | **velvetirony**: Siamese Cat (FR), Snow Monkey (NR) |
+| 12:06 | **gabriella21k**: Tortoiseshell Guinea Pig | **24vcelina**: Fly-A-Pet Potion ×5 |
+| 12:06 | **Sigmas_babygirl**: Tortoiseshell Guinea Pig (NR), Albino Monkey (NFR), Fly-A-Pet Potion ×2, Pink Heart Glasses, Cheesecake Hat, Halloween Slime Mega Neon Paint | **22veils**: Munchkin Cat (MFR) |
+| 12:06 | **102OSOQQL1**: Arctic Fox (R) | **millionmoloko**: Ride-A-Pet Potion ×10 |
+| 12:06 | **Caaat_staaar**: Jester Dragon (FR) | **fyfybaby684**: Jester Dragon, Ride-A-Pet Potion |
+| 12:06 | **XGeorge_officialX**: Ram (MFR), Flaming Fox (MFR), Silly Duck (MFR) | **Tokemon78**: Munchkin Cat (MFR) |
+| 12:06 | **Tofifi_1214**: Albino Monkey (FR), Ride-A-Pet Potion ×2, Pet Handler Pro Certificate ×3 | **RaiXB2**: Fairy Bat Dragon (FR) |
+| 12:06 | **Daryna2013333**: Fly-A-Pet Potion ×12, Spring Bunny Hood | **aydachan200311**: Turtle (FR) |
+| 12:06 | **i_luvanime05**: Jacobin Pigeon (M), Ribbon Seal (M), Hamster (R), Chameleon, Shetland Pony Dark Brown (N), Coyote, Kelp Raider Box, Royal Fairytale Egg ×3 | **CMETAHKA_129444**: Biodome Home |
+| 12:06 | **TERENZ_OMG**: Frostbite Bear ×2, Ninja Monkey (NFR), Silverback Gorilla, Phantom Dragon (R) | **Cookie_nom9**: Peppermint Penguin (FR) |
+| 12:06 | **212212212_2I2**: Rain Cloud Hat, Panda (MFR) | **SxmplexJr**: Halo |
+| 12:06 | **212212212_2I2**: Rain Cloud Hat | **Babielily1**: Tiny Wings, Spring Bunny Hood |
+| 12:06 | **Mharkie162**: Squid ×4 | **Za_Zizi**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
