@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 06:46 UTC by the scrape workflow._
+_Updated 2026-12-24 06:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 06:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 63,507 | 2026-12-24T06:45 |
-| elve | 44 | 69,996 | 2026-12-24T06:45 |
+| amvgg | 44 | 63,839 | 2026-12-24T06:55 |
+| elve | 44 | 70,522 | 2026-12-24T06:55 |
 
-## AMVGG completed trades: 214,314 total
+## AMVGG completed trades: 214,348 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,130 |
+| 2026-12-24 | 1,164 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 06:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:45 | **zalianns**: Fly-A-Pet Potion | **sorrowpage**: Samoyed (M) |
-| 06:45 | **NURSAUKZ**: Frost Fury (R), Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **katy_cat1590**: Kangaroo (FR) |
-| 06:45 | **Yasaas13**: Arctic Fox (R) | **Jdisoskdjdbd**: Tiny Wings |
-| 06:41 | **igaao**: Chocolate Dutch Guinea Pig (MR) | **liiuoe07**: Dango Penguins (MFR) |
-| 06:41 | **lovesitate293**: Alley Cat (MFR), Latte Kitsune (MFR) ×3, Hare (MFR), Binturong (MFR) | **Justo_cuentasecu**: Frost Dragon (FR) |
-| 06:41 | **sofialeviste**: Turtle (FR) | **sugar_lover61**: Siamese Cat |
-| 06:41 | **VICTOR_AV01**: Pig (FR) | **SAMIAngelok**: Frostbite Cub (MFR) |
-| 06:41 | **lmaoitsJoseph**: Reindeer Dragon ×12 | **atatgggff900**: Ride-A-Pet Potion |
-| 06:41 | **Asdfghjklzy3**: Ballet Swan, Golden Jaguar | **liaIovesyou**: Hare |
-| 06:41 | **kenzuhie**: Alpaca (FR), Winged Tiger | **as_ishere**: Mini Pig (R) |
-| 06:36 | **Looking_4Jazzy**: Snowball Pug (MFR), Royal Palace Spaniel (MFR), Giant Blue Scarab (MR), Ride-A-Pet Potion | **iluvmangoes_z**: Vanilla Penguin (MFR) |
-| 06:36 | **V4mpbrandon15**: Strawberry Hatchlings ×5, Tilcayo, Arctic Dusk Dragon (MFR), Zombie Wolf (NFR), Pupcake (NR), Pet Handler Pro Certificate | **LoriDreamy123**: Evil Unicorn (FR) |
-| 06:36 | **Elijah7267**: Goose (R), Bush Elephant | **Alphaaaa_12**: Dalmatian (FR) |
-| 06:36 | **XxNekito_KawaiiixX2**: Fallow Deer (NR) | **mjay_alt02**: Fallow Deer ×4 |
-| 06:36 | **WEKOLAD146**: Caramelgeist (M), Mrs. Whiskerpips (NR) | **dian_diW**: Pet Handler Pro Certificate |
+| 06:55 | **puravida456789**: Goose (FR), Alpaca (FR), Munchkin Cat (FR) | **puppydogkill99**: Blazing Lion (FR) |
+| 06:55 | **kaikikaikiplayz**: Candicorn, Candicorn (R), Albino Monkey, Milk Choccybunny (M) | **Thebirdsmurdy**: Mini Pig (R) |
+| 06:55 | **GL0Rl0**: Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (R), Strawberry Hatchlings (R), Strawberry Hatchlings ×2, Harp Seal (MR), Cherry-On-Top, Unicorn Horn, Rainbow Maker | **Rint0ru**: Bat Dragon (NFR) |
+| 06:55 | **dreamcatchers091**: Alicorn (MR) | **FollowMek_0**: Cattuccino (M) |
+| 06:55 | **Pecaboo15**: Ride-A-Pet Potion | **Evachka_Soloveva**: Mermaid Splash Mega Neon Paint |
+| 06:55 | **Evachka_Soloveva**: Frosty Glow Mega Neon Paint, Candyfloss Mega Neon Paint, Halloween Slime Mega Neon Paint, Hooray Pink Mega Neon Paint, Mermaid Splash Mega Neon Paint, Apple Crumble Mega Neon Paint, Candy Cane Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Amethyst Skies Mega Neon Paint | **puuuurrrraaawww**: Blue Boohoo Mega Neon Paint ×9 |
+| 06:55 | **probably_ems**: German Shepherd (MFR), Firefly (MFR), Fly-A-Pet Potion ×3, Tanuki (M) | **lalafan966**: Latte Kitsune (MFR), Dog House Stroller, Rock Pigeon (N) |
+| 06:55 | **SmallestMascot**: Dalmatian (FR) | **yeetimaheadout7**: Flamingo (NFR) |
+| 06:55 | **KZ_cula**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 | **Buhalunka23**: Pig (R) |
+| 06:55 | **Dinkarrt**: Snowball Pug, Amami Rabbit | **Gjhkgjhhfjhkjgl**: Ride-A-Pet Potion |
+| 06:55 | **AireynfaithBitaizar**: Cow (FR), Fly-A-Pet Potion ×2 | **AutoHasRisen**: Cabbit (FR) |
+| 06:55 | **Eunice2759**: Cabbit (R), Fly-A-Pet Potion | **as_ishere**: Alpaca (FR) |
+| 06:55 | **1qwerty6709**: 2022 Birthday Party Hat | **ssofiiiaa997**: Dango Penguins (MFR) |
+| 06:55 | **Moonie_8631**: Snowshoe Hare (N) ×2 | **zdobit**: Chihuahua ×4 |
+| 06:55 | **MarilynBrandt953**: Candicorn (MFR), Candicorn (NR), Pupcake | **PoltergeistSB**: Parrot (FR) |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
