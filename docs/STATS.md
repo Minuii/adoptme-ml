@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 22:41 UTC by the scrape workflow._
+_Updated 2026-12-24 22:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 22:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 96,603 | 2026-12-24T22:41 |
-| elve | 44 | 108,820 | 2026-12-24T22:40 |
+| amvgg | 44 | 96,761 | 2026-12-24T22:45 |
+| elve | 44 | 108,842 | 2026-12-24T22:45 |
 
-## AMVGG completed trades: 218,190 total
+## AMVGG completed trades: 218,218 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 5,006 |
+| 2026-12-24 | 5,034 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 22:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:41 | **higuysitskobe**: Chocolate Chip Bat Dragon (MFR), Crocodile (MFR), Albino Monkey (MFR), Pineapple Owl (MFR), Tri-horned Treehopper (MFR), Ice Cream Cone Hat ×2 | **mywhimsy**: Undead Jousting Horse (MFR), Pelican (MFR) |
-| 22:41 | **quesidella**: Aurelicorn ×2 | **Marilynbrandt662**: Caterpillar (FR), Tiny Wings |
-| 22:41 | **Esmaexavfc**: Candicorn, Astronaut Gorilla, Glyptodon, Golden Dragon | **TheEndlessFlower**: Candicorn (FR) |
-| 22:41 | **86L0iL0i89**: Ribbon Seal (M), Persian Cat (M) | **AlisaQwenl**: Fly-A-Pet Potion |
-| 22:41 | **AMINO4KA7U**: Kangaroo (FR) | **SkaterPlayzQueen2016**: Cupid Dragon (FR), Frost Fury (FR), Owlbear (FR), Diamond Dragon (R) |
-| 22:41 | **sparklepepper5**: Owl (FR), Gaelic Fae (MFR) | **dannysniche**: Fairy Bat Dragon (MFR), Rainbow Maker |
-| 22:41 | **Squirrel5656**: Dalmatian (FR), Chocolate Dutch Guinea Pig (N), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **bqringg**: Hedgehog (FR) |
-| 22:41 | **actinglikebrokendoll**: Munchkin Cat (R), Ride-A-Pet Potion | **mochi_noob815**: Border Collie (R) |
-| 22:41 | **adopt_mefan2939939**: Strawberry Hatchlings (NFR), Ride-A-Pet Potion, Shetland Pony White (N) | **vmpiahs**: Chocolate Chip Bat Dragon (FR) |
-| 22:41 | **1an4hn**: Snowy Bear (M), Snowy Walrus (N) | **thelisaandlena**: Ride-A-Pet Potion |
-| 22:41 | **zerotogoodpetsadm**: Spring Bunny Hood | **vedx4jj**: Angelic Mistletroll (M) |
-| 22:41 | **lunagamer11345**: Arctic Fox, Christmas Pudding Pup (FR) | **Jolla9999**: Aurelicorn |
-| 22:41 | **allenkaizer_21**: Fly-A-Pet Potion ×2, Cattuccino (N) | **dtOvsq**: Jester Dragon (R) |
-| 22:41 | **vladmir175**: Frostbite Bear | **kitty_cat5335**: Unicorn (NFR), Ride-A-Pet Potion ×2, Great Pyrenees (N) |
-| 22:41 | **muhuwn**: Aurelicorn ×6, Fly-A-Pet Potion ×3 | **im_faith2200**: Phantom Dragon (MFR) |
+| 22:45 | **Elmasinsano_392**: Bready Necklace | **Pensaremus**: Thinking Hat |
+| 22:45 | **Dominat0r_Sha**: Frost Dragon (FR), Cow (FR) ×6, Cow (R), Strawberry Hatchlings ×2, Golden Lettuce ×5 | **endgame0551**: Shadow Dragon (FR) |
+| 22:45 | **Basikdead**: Fly-A-Pet Potion | **ruuwyiii**: Reindeer Dragon (M) |
+| 22:45 | **Jollyfun213**: Balloon Unicorn (FR), Bush Elephant (R), Candicorn (FR), Goose, Cow (FR), Ice Cream Cone Hat, Spring Bunny Hood, Ride-A-Pet Potion | **Dima_98909**: Frost Dragon (FR) |
+| 22:45 | **azunvx**: Spring Bunny Feet | **Bexs531**: Baby Basket Stroller |
+| 22:45 | **ilobapplesz**: Unicorn Horn | **looter_love**: Aurelicorn ×2 |
+| 22:45 | **onabananas**: Fly-A-Pet Potion | **cxastlez**: Snow Globe Box ×18 |
+| 22:45 | **ccrowfeather**: Spring Bunny Hood, Pancake Stack | **omachitp**: Shark (NFR) |
+| 22:45 | **Lola_ant34**: Golden Hummingbird (MFR) | **cazzy123abc**: Rock Pigeon (MFR), Hamster (MFR), Golden Hamster (N), Pink Cat Ear Headphones |
+| 22:45 | **Mary_202401**: Fairy Bat Dragon (R) | **TheEndlessFlower**: Aurelicorn ×3 |
+| 22:45 | **Ddwkfmr**: Zombie Wolf, Retired Egg ×17 | **AlisaQwenl**: Fly-A-Pet Potion |
+| 22:45 | **Basikdead**: Fly-A-Pet Potion | **Flyffycowboy**: Snowshoe Hare (M) |
+| 22:45 | **Lee_angel666**: Evil Unicorn (FR), Kangaroo (MFR), Christmas Spirit (MFR) | **sleepy_s0ren**: Evil Unicorn (NFR) |
+| 22:45 | **qvsxia**: Turtle (FR) | **im_faith2200**: Aurelicorn (FR) ×2 |
+| 22:45 | **Marilynbrandt662**: Peppermint Penguin, Cow, Turtle (FR) ×2, Fairy Bat Dragon (FR) ×2, Crocodile (R) | **LizzieSpareAccount**: Evil Unicorn (NFR) |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
