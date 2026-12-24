@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 20:46 UTC by the scrape workflow._
+_Updated 2026-12-24 20:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 20:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 92,348 | 2026-12-24T20:45 |
-| elve | 44 | 103,477 | 2026-12-24T20:46 |
+| amvgg | 44 | 92,748 | 2026-12-24T20:56 |
+| elve | 44 | 104,149 | 2026-12-24T20:55 |
 
-## AMVGG completed trades: 217,681 total
+## AMVGG completed trades: 217,737 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 4,497 |
+| 2026-12-24 | 4,553 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 20:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:45 | **xxppzziiff0033**: Fly-A-Pet Potion ×4 | **xxxxproxxxx5500**: Strawberry Hatchlings |
-| 20:45 | **lolguythe5**: Butter Knife | **meowmeow15419**: White Chef Hat |
-| 20:45 | **sxftBlossomBR**: Tortoiseshell Guinea Pig, Pancake Stack | **lofi_samuraii**: Aurelicorn |
-| 20:45 | **spwinkllfetti**: Alpaca (MFR) | **loafactory**: Sugar Glider (MFR), Candyfloss Chick (FR), 2022 Birthday Cupcake Shoes, Unicorn Horn ×2 |
-| 20:45 | **Pxrozcoyg**: Aurelicorn (R), Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×8 | **NahuelElPro1000**: Cow |
-| 20:45 | **ii_xuytr**: Pet Handler Pro Certificate | **iisam_bii**: Ride-A-Pet Potion ×2 |
-| 20:45 | **Etsusiica**: Cabbit (M), Cabbit (NFR), Alpaca, Alpaca (NFR), Rainbow Maker, Owl (FR), Rain Cloud Hat, Giant Panda (FR), Tiny Wings, Pancake Stack | **oqenlove**: Shadow Dragon (NFR) |
-| 20:45 | **Lee_angel666**: Cow (NFR), Ride-A-Pet Potion ×2, Spring Bunny Feet, Spring Bunny Nose, Easter 2020 Egg | **Dofamine67**: Kangaroo (MFR) |
-| 20:45 | **sona8253**: Ride-A-Pet Potion ×18 | **sigma232411**: Elephant (FR) |
-| 20:45 | **kiyomi_1728**: Turtle (NFR), Ride-A-Pet Potion | **FashionWithPassion**: Turtle (FR) ×2 |
-| 20:45 | **tomatosandwish**: Tilcayo | **Shywolfgirl234**: Toaster Hat |
-| 20:45 | **Kenzie_luvvzU**: Arctic Reindeer (FR), Groundhog (MFR), Unicorn Horn, Happy Duckling (M) | **yeetimaheadout7**: Balloon Unicorn (FR) |
-| 20:45 | **LeaNavarro98**: Alpaca (R) | **adoptmecantusee1234**: Candicorn (NFR) |
-| 20:45 | **LondieeebearAlt**: Giant Anteater ×2 | **CheerleaderZD9**: Chihuahua (MR), Pain au Chat (M), Pet Handler Pro Certificate, Cotton Candy Hat |
-| 20:45 | **FashionWithPassion**: Matcha Cat (NFR), Pupcicle (M) | **Paipapaprapaa**: Turtle (FR) |
+| 20:56 | **siesie09_x**: Happy Duckling (N) | **Evancito1972**: Mrs. Whiskerpips (M) |
+| 20:56 | **michu23angmk**: Angelic Mistletroll ×10, Clockwork Mouse | **zerotogoodpetsadm**: Ride-A-Pet Potion |
+| 20:56 | **ContentOtter9075**: Silly Duck (NFR) | **K3NDR4_POOP**: Fly-A-Pet Potion ×4 |
+| 20:56 | **bellaoreo22**: Lebkuchilla ×4, Ride-A-Pet Potion | **Martu_xd0**: Field Mouse |
+| 20:56 | **xxEzqui450xx**: Chocolate Chip Bat Dragon (NFR) | **Lucky_Moon803**: Strawberry Shortcake Bat Dragon (NFR) |
+| 20:56 | **nnoixz**: Reindeer Dragon ×2 | **vryxsian**: Clockwork Mouse ×9 |
+| 20:56 | **Emidance14**: Fly-A-Pet Potion ×2 | **1w1kulka1w1**: Groundhog |
+| 20:56 | **Demoniha111**: Aurelicorn | **Tigrlutim**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
+| 20:56 | **kreker0900**: Paint Sealer ×16 | **luvhlily**: Ride-A-Pet Potion |
+| 20:56 | **linxzcss**: Evil Unicorn (FR), Sugar Glider (NFR), Sugar Glider (FR), Goose (R), Santa's Bow | **Bucksa5**: Frost Dragon (FR) |
+| 20:56 | **tamednleashed**: Jellyfish (R) | **za3500pj**: Cupid Dragon, Matcha Cat |
+| 20:56 | **yelllley8**: Copycat, Jester Dragon | **grijfe8r**: Ride-A-Pet Potion ×8 |
+| 20:56 | **Splinkosaurus**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **RBstela**: Thinking Hat, Aviator Hat, Bat Wings, Cowboy Saddle |
+| 20:56 | **girlfails**: Field Mouse (MFR), 2022 Birthday Party Hat | **6ldmoney**: Honey Badger (MFR) |
+| 20:56 | **imac_1425**: Dragonfruit Fox (MFR) | **adoptmeamvgg2**: Dragonfruit Fox (NR), Toasty Red Panda (M), Angus Bull (M), Moon Rabbit (N), Sunrise Duckling (NR), Alley Cat, Zombie Wolf, Drake |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
