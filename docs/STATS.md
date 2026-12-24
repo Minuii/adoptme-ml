@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 18:56 UTC by the scrape workflow._
+_Updated 2026-12-24 19:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 18:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 88,088 | 2026-12-24T18:56 |
-| elve | 44 | 98,355 | 2026-12-24T18:55 |
+| amvgg | 44 | 88,278 | 2026-12-24T19:01 |
+| elve | 44 | 98,417 | 2026-12-24T19:01 |
 
-## AMVGG completed trades: 217,057 total
+## AMVGG completed trades: 217,069 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 3,873 |
+| 2026-12-24 | 3,885 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 18:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 19:01 | **G0RDATRABA**: Arctic Reindeer (NFR), Unicorn (FR) | **Mary_mxdx**: Evil Unicorn (FR) |
+| 19:01 | **Nik6329c**: Fairy Bat Dragon (FR), Turtle (FR) | **Lola242532**: Aurelicorn (N) |
+| 19:01 | **Nik6329c**: Lebkuchilla | **Rryiiaaaoo**: Angelic Mistletroll ×4 |
+| 19:01 | **Ketofenia**: Crocodile (FR) | **OlivijaCheri**: Arctic Fox (R), Shrew (R), Ride-A-Pet Potion ×2 |
+| 19:01 | **Dark_ch0c0lat**: Hedgehog (FR) ×2, Dalmatian (FR), Mini Pig (R), Goose (FR), Cabbit (R), Cow (R), 2022 Birthday Cake ×2, Kangaroo (FR), Shark Puppy, Frostbite Cub (MR) | **XOMGXELLIEXO**: Frost Dragon (NFR) |
+| 19:01 | **Donutser2**: Cryptid (NFR), Alpaca (FR), Unicorn Horn, Spring Bunny Nose, Spring Bunny Feet | **FoxyChanU3U**: Candyfloss Chick (MFR) |
+| 19:01 | **Iateyourdogstoenail1**: Aurelicorn (R), Chocolate Dutch Guinea Pig (MR), Candyfloss Chick (R) | **meeeeowey2**: Cow, Unicorn Horn |
+| 19:01 | **vampzhexrt**: Violet Butterfly (MFR), 2022 Birthday Party Hat, Guardian Lion (MFR), Albino Bat (MFR), Indian Flying Fox (MFR), Hummingbird (MFR), Tanuki (M), Toy Poodle (MFR), Seahorse (MFR), Sea Angel (M), Nutcracker Squirrel (MR), Coyote (MR), Cute-A-Cabra (M), Frogspawn (MR), Fly-A-Pet Potion, Bauble Buddies (NFR), Bauble Buddies (N), Bison (M) | **dojejebegsid**: Frostbite Bear (MFR) |
+| 19:01 | **ttripside**: Strawberry Hatchlings, Mochi Meow (R) | **Paipapaprapaa**: Reindeer Dragon (MFR), Fly-A-Pet Potion ×2 |
+| 19:01 | **stacieinice**: Urban Egg, Christmas Future Egg ×4, Southeast Asia Egg, Desert Egg, Golden Egg, Aztec Egg, Throwback Egg, Basic Egg, Crystal Egg, Ice Tray, Spider Gift, Box of Jokes, Admin Abuse Box, Choccybunny Box, Rubber Ducky Box | **sinuhbum**: Ride-A-Pet Potion ×5 |
+| 19:01 | **U_uogty**: Admin Abuse Box ×9 | **themilkeywayz**: Admin Abuse Egg ×9 |
+| 19:01 | **LunitaJere**: Sea Angel (M), S'mores Raccoon | **Quinn_Izzie**: S'mores Raccoon (N) |
 | 18:56 | **gdhdgxtd**: Strawberry Hatchlings | **LizardingLex**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
 | 18:56 | **Kategalx**: Fly-A-Pet Potion | **SamiauGamer_YT1**: Dog House Stroller, Donut Stroller, Swan Stroller, Lunar Stroller, Turkey Plush, Heart Balloon, Dragon Balloon, Gift Throw Toy, Classic Trade Stand |
 | 18:56 | **Evachka_Soloveva**: Amethyst Skies Mega Neon Paint, Apple Crumble Mega Neon Paint, Candy Cane Mega Neon Paint | **florence_23111**: Fly-A-Pet Potion |
-| 18:56 | **cheese_swirlli**: Snowshoe Hare (N) ×3 | **Yazzyboba**: Ride-A-Pet Potion |
-| 18:56 | **56kNika**: Skele-Rex (NR) | **hrusechka**: Shark Puppy |
-| 18:56 | **katxyria**: Sheeeeep (MFR) | **Aztecboo911**: Copycat (MFR), Quad Stroller, Ezo Flying Squirrel (M) |
-| 18:56 | **LittleCloutMaker**: Aurelicorn (N) ×2 | **Marilynbrandt662**: Copycat (M) |
-| 18:56 | **ccortiemma**: Ride-A-Pet Potion, Pudding Cat, Clownfish, Pain au Chat | **karamelka486**: Golden Chow-Chow |
-| 18:56 | **Onionlover_07**: Kangaroo (MFR), 2022 Birthday Party Hat | **Dofamine67**: Evil Unicorn (FR) |
-| 18:56 | **Zetk_y**: Waffle Wyrm (M) | **Mashka02015**: Ride-A-Pet Potion |
-| 18:56 | **LIFERANDOM5**: Peppermint Penguin (NFR) | **Tashalt2nd**: Alpaca (NFR) |
-| 18:56 | **Nutty_1352**: Strawberry Tortle (R) | **ZuzaOnlyMy**: Aurelicorn (FR) |
-| 18:56 | **Juandre10**: Lebkuchilla ×9 | **CatToBat0405**: Strawberry Hatchlings |
-| 18:56 | **By_millsjos**: Pet Handler Pro Certificate | **5XxprettyxX2**: Angelic Mistletroll ×12 |
-| 18:56 | **Jst_Kiddng**: Hedgehog (R), Mermicorn, Puptune, Ginger Cat ×2 | **Cocicka272**: Goose (N) |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
