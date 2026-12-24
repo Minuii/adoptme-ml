@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 09:31 UTC by the scrape workflow._
+_Updated 2026-12-24 09:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 09:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 68,746 | 2026-12-24T09:31 |
-| elve | 44 | 75,984 | 2026-12-24T09:31 |
+| amvgg | 44 | 69,061 | 2026-12-24T09:41 |
+| elve | 44 | 76,498 | 2026-12-24T09:41 |
 
-## AMVGG completed trades: 214,742 total
+## AMVGG completed trades: 214,784 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,558 |
+| 2026-12-24 | 1,600 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 09:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:26 | **what_isthisanyway**: Cow (FR) ×2, Crocodile (FR), Ice Cream Cone Hat | **tokki0000**: Cryptid (FR) |
-| 09:26 | **unirkx**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6 | **Itz_Xxnicole715xX**: Arctic Fox |
-| 09:26 | **yawapiste12345679**: Strawberry Shortcake Bat Dragon (FR) ×2, Frost Fury (FR) | **kitty19ro**: Cryptid (FR) |
-| 09:26 | **happy_lollipop902**: Christmas Egg, Frost Fury (FR), Aussie Egg ×2, Fly-A-Pet Potion | **baconboy0911**: Alpaca |
-| 09:26 | **realacckeira8v**: Lebkuchilla, Bunch Of Balloons, Star Sunglasses | **90dlp**: Chocolate Dutch Guinea Pig |
-| 09:26 | **Sonix66693**: Cow (FR), Owlbear (R), Fairy Bat Dragon (NFR) | **Miusa64**: Cryptid (FR) |
-| 09:26 | **angelishkaaaaaa3**: Turtle (R), Fly-A-Pet Potion | **iq0twix**: Crocodile (FR), Shark Puppy |
-| 09:26 | **IlyaNag33**: Elephant (R), Icey Aura | **obv1manya**: Candicorn (FR) |
-| 09:26 | **yeetimaheadout7**: Munchkin Cat (MR), Hare (MFR), Tiny Wings, Ride-A-Pet Potion ×2 | **Rint0ru**: Crow (FR) |
-| 09:26 | **ashplayingrobloxwith**: Crocodile (R), Shark Puppy (R), Arctic Fox (R), Goat, Fairytale Egg | **as_ishere**: Cabbit (FR) |
-| 09:26 | **Deryn_02**: Unicorn (MFR), Snow Monkey (NR), Fly-A-Pet Potion, Pet Handler Pro Certificate | **yusokini25**: Turtle (FR) |
-| 09:26 | **CEMEH_HOCKOB**: Fly-A-Pet Potion ×7 | **djitconmemay123**: Ride-A-Pet Potion ×13 |
-| 09:26 | **rasediva**: Fly-A-Pet Potion | **vahnpot**: Reindeer Dragon (M) |
-| 09:26 | **Moon_Cloud609859**: Snowy Fox (M) | **AKI10PLAY**: Kangaroo (FR) |
-| 09:26 | **0XrbvsX0**: Cryptid (FR), Munchkin Cat | **Moon_Cloud609859**: Cabbit (NFR) |
+| 09:41 | **enadalhade**: Apple Owl (N), Sunglider (NR), Easter Bunny (N) | **lunazayas12**: Mule (N) |
+| 09:41 | **x3DTON_5**: Golden Unicorn, Golden Dragon (R), Pomeranian (N), Unicorn Ducky (N), Teddy Bear Friend ×4, Orca | **oxvivv**: Ride-A-Pet Potion |
+| 09:41 | **lhfshkg**: Fly-A-Pet Potion ×7 | **djitconmemay123**: Munchkin Cat (R) |
+| 09:41 | **lunicorncookies**: Golden Lettuce ×2 | **Huge_Soda**: Fly-A-Pet Potion ×2 |
+| 09:41 | **bswWo99**: Crystal Egg ×16 | **booneti**: Ride-A-Pet Potion |
+| 09:41 | **crybabydoIl**: Arctic Fox | **Aisyzxu**: Ring-Tailed Lemur, Rose Dragon (R), Ride-A-Pet Potion |
+| 09:41 | **poly0950**: Ride-A-Pet Potion ×5 | **jorgehjrgjthjf357**: Aussie Egg |
+| 09:41 | **Danva95**: Gummy Guana (MR) | **Bunny_189659**: Ride-A-Pet Potion |
+| 09:41 | **lmaoitsJoseph**: Reindeer Dragon ×18 | **Pau531**: Fly-A-Pet Potion |
+| 09:41 | **Huge_Soda**: Aussie Egg ×2 | **poly0950**: Ride-A-Pet Potion ×10 |
+| 09:41 | **Huge_Soda**: Aussie Egg | **poly0950**: Ride-A-Pet Potion ×5 |
+| 09:41 | **petwearntoys1**: Chestnut Glyptodon (M), Gummy Guana (M), Mummy Spider (N), Amber Butterfly (N), Pilot Gull (N) | **Grays_777**: Fly-A-Pet Potion |
+| 09:41 | **rasediva**: Fly-A-Pet Potion | **Danva95**: Dragonfruit Fox (R), Kiwi Kiwi |
+| 09:41 | **YTKA_StrayKids**: Golden Clam | **Lianana53**: Crystal Egg ×16 |
+| 09:41 | **cupidbow_9**: Fly-A-Pet Potion | **yuujchaan**: Snowshoe Hare (M) |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
