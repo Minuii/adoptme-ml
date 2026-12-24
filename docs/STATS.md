@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 00:26 UTC by the scrape workflow._
+_Updated 2026-12-24 00:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 00:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 50,356 | 2026-12-24T00:26 |
-| elve | 44 | 56,012 | 2026-12-24T00:25 |
+| amvgg | 44 | 50,562 | 2026-12-24T00:31 |
+| elve | 44 | 56,046 | 2026-12-24T00:31 |
 
-## AMVGG completed trades: 213,259 total
+## AMVGG completed trades: 213,264 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 75 |
+| 2026-12-24 | 80 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,6 +39,11 @@ _Updated 2026-12-24 00:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:31 | **LadyRozliin**: Koala (N), Robin (N) | **Xxsunflower_watherxX**: Fly-A-Pet Potion |
+| 00:31 | **Mousepiggyofc**: Irish Setter ×8, Bolt (N) ×2, Chestnut Glyptodon ×4, Purrowl ×2, Bobageist, Electric Hornet | **LagnerVove**: Candy Cane Mega Neon Paint |
+| 00:31 | **puuuurrrraaawww**: Moon Rabbit | **LagnerVove**: Rose Quartz Glow Mega Neon Paint |
+| 00:31 | **Nothingtoangoose**: Santa Hat | **zlizyl**: Gemstone Egg ×11 |
+| 00:31 | **Win234323**: Ride-A-Pet Potion | **LagnerVove**: Candyfloss Mega Neon Paint |
 | 00:21 | **8qgdiw9**: Reindeer Dragon ×12 | **RHALFE430**: Ride-A-Pet Potion |
 | 00:21 | **Mangenku09**: Cryptid (NFR) ×3, Goose (R), Goose ×2 | **Preppyoaktree**: Cryptid (MFR) |
 | 00:21 | **max1703F**: Cabbit (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **gorevqx**: Goose (R) |
@@ -49,11 +54,6 @@ _Updated 2026-12-24 00:26 UTC by the scrape workflow._
 | 00:21 | **sissycat_237**: 2026 Birthday Butterfly (MR) | **jurenemarj**: Donkey (M), Tarantula (N), Tegu (N) |
 | 00:21 | **Slitwirez**: Flash Weasel, Lebkuchilla, Pet Handler Pro Certificate | **juli_ii2018**: Copycat |
 | 00:21 | **ximblim123**: Bat Dragon (FR) | **sweetn6thing**: Peppermint Penguin (MFR) ×2, Crow (FR), Spring Bunny Hood, Matcha Cat (R) |
-| 00:21 | **luvv4xeo**: Cow (FR) | **sleepy_s0ren**: Crocodile (NFR) |
-| 00:21 | **Flying_SpaceUnitato**: Snowy Fox ×12, Snowy Fox (N), Pupcicle (N), Ride-A-Pet Potion | **Vika_20075051**: Snowy Fox (M) |
-| 00:21 | **Reale_V**: Strawberry Hatchlings (FR), Ride-A-Pet Potion, Pain au Chat ×3, Pandaguin Glooptodog (N) | **hannahlove_meh**: Munchkin Cat |
-| 00:21 | **alyssaistuffyy**: Turtle (FR), Fly-A-Pet Potion ×6 | **Cosmo_syx**: Cow (FR) |
-| 00:21 | **elgato34681**: Munchkin Cat (R) | **booluqx**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
