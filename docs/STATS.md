@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 22:46 UTC by the scrape workflow._
+_Updated 2026-12-24 22:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 22:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 96,761 | 2026-12-24T22:45 |
-| elve | 44 | 108,842 | 2026-12-24T22:45 |
+| amvgg | 44 | 97,115 | 2026-12-24T22:55 |
+| elve | 44 | 109,450 | 2026-12-24T22:55 |
 
-## AMVGG completed trades: 218,218 total
+## AMVGG completed trades: 218,248 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 5,034 |
+| 2026-12-24 | 5,064 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 22:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:45 | **Elmasinsano_392**: Bready Necklace | **Pensaremus**: Thinking Hat |
-| 22:45 | **Dominat0r_Sha**: Frost Dragon (FR), Cow (FR) ×6, Cow (R), Strawberry Hatchlings ×2, Golden Lettuce ×5 | **endgame0551**: Shadow Dragon (FR) |
-| 22:45 | **Basikdead**: Fly-A-Pet Potion | **ruuwyiii**: Reindeer Dragon (M) |
-| 22:45 | **Jollyfun213**: Balloon Unicorn (FR), Bush Elephant (R), Candicorn (FR), Goose, Cow (FR), Ice Cream Cone Hat, Spring Bunny Hood, Ride-A-Pet Potion | **Dima_98909**: Frost Dragon (FR) |
-| 22:45 | **azunvx**: Spring Bunny Feet | **Bexs531**: Baby Basket Stroller |
-| 22:45 | **ilobapplesz**: Unicorn Horn | **looter_love**: Aurelicorn ×2 |
-| 22:45 | **onabananas**: Fly-A-Pet Potion | **cxastlez**: Snow Globe Box ×18 |
-| 22:45 | **ccrowfeather**: Spring Bunny Hood, Pancake Stack | **omachitp**: Shark (NFR) |
-| 22:45 | **Lola_ant34**: Golden Hummingbird (MFR) | **cazzy123abc**: Rock Pigeon (MFR), Hamster (MFR), Golden Hamster (N), Pink Cat Ear Headphones |
-| 22:45 | **Mary_202401**: Fairy Bat Dragon (R) | **TheEndlessFlower**: Aurelicorn ×3 |
-| 22:45 | **Ddwkfmr**: Zombie Wolf, Retired Egg ×17 | **AlisaQwenl**: Fly-A-Pet Potion |
-| 22:45 | **Basikdead**: Fly-A-Pet Potion | **Flyffycowboy**: Snowshoe Hare (M) |
-| 22:45 | **Lee_angel666**: Evil Unicorn (FR), Kangaroo (MFR), Christmas Spirit (MFR) | **sleepy_s0ren**: Evil Unicorn (NFR) |
-| 22:45 | **qvsxia**: Turtle (FR) | **im_faith2200**: Aurelicorn (FR) ×2 |
-| 22:45 | **Marilynbrandt662**: Peppermint Penguin, Cow, Turtle (FR) ×2, Fairy Bat Dragon (FR) ×2, Crocodile (R) | **LizzieSpareAccount**: Evil Unicorn (NFR) |
+| 22:55 | **YTKA_StrayKids**: Unicorn | **ENNARD_010203**: Fleur De Ice, Halloween Golden Mummy Cat, Retired Egg ×16 |
+| 22:55 | **alvaro240500**: Shark Puppy (R), Pupcake | **loboauuuu7**: Snowball Pet (MFR) |
+| 22:55 | **Murka314**: Gemstone Egg | **Pinkipopq**: Pupcicle |
+| 22:55 | **egoohated**: Lebkuchilla ×3 | **candi1222255**: Spring Bunny Nose |
+| 22:55 | **Adoptme_prety**: Owlbear (NR) | **MarissaQuinn19**: Candicorn (FR) |
+| 22:55 | **70daysofsuffering**: Shadow Dragon (FR), Crow (FR), Ride-A-Pet Potion ×3 | **Secondcutestcatever**: Hedgehog (MFR), Border Collie (R) |
+| 22:55 | **ThatMonkey461**: Arctic Fox | **olivo5412**: Strawberry Hatchlings (FR) |
+| 22:55 | **DarkWolf_000000**: Ride-A-Pet Potion | **wkittenm**: Paint Sealer ×18 |
+| 22:55 | **Simplylssxx**: Owlbear (NR), Munchkin Cat (R), Burger Bear (N) | **angel1cdqll**: Munchkin Cat (NFR) |
+| 22:55 | **wkittenm**: Paint Sealer ×18 | **Jaeebirddd**: Ride-A-Pet Potion |
+| 22:55 | **itsTinytoonOFFICIAL3**: Wailing Mr. Whiskerpips Sticker, Round Fallow Deer Sticker, Cherry Blossom Flower Sticker, Cherry Blossom Tree Sticker, Candyfloss Chick Sticker, Christmas Dog Sticker | **pjpjash**: Mighty Haetyphoon Animated Sticker, Slothula Transformation Animated Sticker |
+| 22:55 | **princess_pizzanice**: Bat Dragon (FR), Balloon Unicorn (NFR), Goose (NFR), Evil Unicorn (FR), Parrot (FR), Kangaroo (FR) ×2, Kangaroo (R), Alpaca (FR), Elephant ×2, Brown Bear, Ride-A-Pet Potion | **BethAnnie831**: Bat Dragon (NFR) |
+| 22:55 | **Va1sXx**: Munchkin Cat | **rb_feel**: Firefly, Golden Walrus, Influencer Gibbon, Ride-A-Pet Potion ×3, Golden Hummingbird, Golden Hamster, Mushroom Friend, Blue Betta Fish, Dimorphodon, Maneki-Neko, Primal Kaijunior, Villain Gibbon, Influencer Gibbon (N) |
+| 22:55 | **Va1sXx**: Tuxedo Cat (N), Tuxedo Cat (R), Tuxedo Cat ×11, Hamster, Hummingbird, Bloodhound | **Desir3dsphinx**: Tuxedo Cat (MFR) |
+| 22:55 | **miniuwu8765**: Chocolate Dutch Guinea Pig ×2, Tuxedo Cat ×3 | **ToberRain**: Hamster (MFR) |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
