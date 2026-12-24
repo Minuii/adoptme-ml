@@ -1102,3 +1102,4 @@
 {"id": "6b2d06f927f127cc0e8927d8", "itemName": "Reindeer Dragon", "itemCategory": "Pets", "previousRegularValue": "0.00475", "newRegularValue": "0.0045", "previousNeonValue": "0.0095", "newNeonValue": "0.009", "previousMegaValue": "0.0325", "newMegaValue": "0.03", "updatedAt": "2026-12-24T11:50:17.019Z"}
 {"id": "6b2d070627f127cc0e8927d9", "itemName": "Snowshoe Hare", "itemCategory": "Pets", "previousRegularValue": "0.00425", "newRegularValue": "0.004", "previousNeonValue": "0.0085", "newNeonValue": "0.008", "previousMegaValue": "0.0275", "newMegaValue": "0.025", "updatedAt": "2026-12-24T11:50:30.077Z"}
 {"id": "6b2d07a627f127cc0e8927da", "itemName": "Haetae", "itemCategory": "Pets", "previousRegularValue": "0.7", "newRegularValue": "0.715", "previousMegaValue": "8.3", "newMegaValue": "8.35", "updatedAt": "2026-12-24T11:53:10.827Z"}
+{"id": "6b2d4e9127f127cc0e8927de", "itemName": "Aurelicorn", "itemCategory": "Pets", "updatedAt": "2026-12-24T16:55:45.571Z"}

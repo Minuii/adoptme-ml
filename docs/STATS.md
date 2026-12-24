@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-24 17:41 UTC by the scrape workflow._
+_Updated 2026-12-24 17:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 66 | 2026-11-11T1036Z | 2026-12-24T1646Z |
-| amvgg | 167 | 2026-11-11T1036Z | 2026-12-24T1646Z |
+| amvgg | 168 | 2026-11-11T1036Z | 2026-12-24T1746Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 85,049 | 2026-12-24T17:41 |
-| elve | 44 | 94,786 | 2026-12-24T17:40 |
+| amvgg | 44 | 85,237 | 2026-12-24T17:45 |
+| elve | 44 | 94,804 | 2026-12-24T17:45 |
 
-## AMVGG completed trades: 216,523 total
+## AMVGG completed trades: 216,545 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 3,339 |
+| 2026-12-24 | 3,361 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,26 +39,32 @@ _Updated 2026-12-24 17:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:41 | **kimchieyyxx**: Snowshoe Hare ×16 | **peachieskiwi**: Ride-A-Pet Potion |
-| 17:41 | **Valzynxx**: Mushroom Friend (MFR) | **kaylamicmi**: Bunny Swirl (M), Zodiac Minion Chick (MR) |
-| 17:41 | **mandarinka1982763**: Mini Pig (FR), Hot Doggo (FR), Sugar Glider (FR) ×2, Siamese Cat (R), Candyfloss Chick (FR), Pig (NR) | **Marilynbrandt662**: Cow (MFR) |
-| 17:41 | **Victorrexis**: Space Whale (MR), Pink Cat Ear Headphones, Chocolate Dutch Guinea Pig | **KALEIGHTHEPANDA12**: Aurelicorn |
-| 17:41 | **kamariana920**: Frostbite Bear, Ride-A-Pet Potion ×2 | **KALEIGHTHEPANDA12**: Aurelicorn |
-| 17:41 | **faresquares**: Parrot (FR) ×2, Balloon Unicorn (FR) | **yeetimaheadout7**: Owl (NFR) |
-| 17:41 | **PearlPlaysAlot**: Lebkuchilla (N), Lebkuchilla ×12, Ezo Flying Squirrel (M), Skelicorn (M), Snowy Fox ×3 | **cutesyaeris**: German Shepherd (M) |
-| 17:41 | **kalil4456**: Albino Monkey (FR) | **lolaaaaa22l**: Solaris (FR), Squid (N), Purrowl (MFR), Hero Gibbon, Pomeranian (MR) ×2, Corgi (MR) ×2, Onza (M) ×2, Corgi (M) ×2, Mrs. Whiskerpips (M) ×5, Tree Kangaroo |
-| 17:41 | **vscovex**: Strawberry Hatchlings | **rblxkelly123**: Happy Clam, Christmas Pudding Pup |
-| 17:41 | **grijfe8r**: Fly-A-Pet Potion ×2 | **slime1080hd**: Angelic Mistletroll (M) |
-| 17:41 | **omniprese_nt**: Meerkat (NFR), Aurora Fox (NFR), Groundhog | **iccsk_y**: Kangaroo (NFR) |
-| 17:41 | **marinasaudio**: Caterpillar (MFR) | **makynlee_125**:  |
-| 17:41 | **themostskinnypreppy**: Alpaca (NFR), Cabbit (NFR), Giant Panda (FR), Border Collie (R) | **Frenchfries123356**: Giraffe (FR) |
-| 17:41 | **TrapitaAlexa**: Dalmatian (FR), Ballet Swan (NR) | **Douglasxprince**: Moonbeam Peacock (NFR), Tri-horned Treehopper (N), Midnight Dragon (F) |
-| 17:41 | **c_ischeese**: Mexican Wolf ×9 | **fishymiss_y**: Retired Egg ×6 |
+| 17:45 | **OG_Kylen44840**: Evil Unicorn (NFR), 2022 Birthday Party Horn | **90smalikk**: Cryptid (FR) ×2 |
+| 17:45 | **WhyAreYouSoooDumb**: Ride-A-Pet Potion | **Hiimaroblo2y**: Angelic Mistletroll (N) |
+| 17:45 | **daria7581659**: Fly-A-Pet Potion | **SEMTREXYYYY**: Holly Moth (M) |
+| 17:45 | **JIKONOI**: Gingerbread Reindeer (MR), Alley Cat (R), Scarlet Butterfly (NR) | **KALEIGHTHEPANDA12**: Aurelicorn |
+| 17:45 | **adoptmegolden93**: Owl (FR), Pig | **princess_pizzanice**: Aurelicorn (MFR) |
+| 17:45 | **FR4YASWORLD**: Fairy Bat Dragon (FR) ×2, Binturong (MFR), Tarsier (MFR), Quokka (MFR), Flaming Fox (N) | **avabaska**: Ring-Tailed Lemur (MFR) |
+| 17:45 | **Mariisei**: Gumball Caterpillar (N), Mochi Meow (N), Electric Hornet (N) | **super_dishik**: Ride-A-Pet Potion |
+| 17:45 | **ContentOtter9075**: Snow Monkey (MFR), Nautilus (MFR) | **cr777mm_0**: Husky (MFR), Water Rabbit (MFR) |
+| 17:45 | **bae_hyeinie**: Sushi Penguin (MFR), Dango Penguins (MFR) | **Hey_123846**: Ballet Swan (MFR) |
+| 17:45 | **skfjssf**: Dragonfruit Fox (N), Dragonfruit Fox (NR) | **Vip47159**: Husky (N), Golden Walrus (NR) |
+| 17:45 | **Asi_niki**: 2022 Birthday Cake, Polar Bear (FR), Dragonfruit Fox, Snowshoe Hare (M) | **1TSCLA1REX0**: Cherry-On-Top |
+| 17:45 | **kimchieyyxx**: Fly-A-Pet Potion, Ride-A-Pet Potion ×9 | **fifi0939**: Aurelicorn |
+| 17:45 | **AlinaAW16**: Ezo Flying Squirrel ×15 | **Cloudyii_Safari**: Pet Handler Pro Certificate |
+| 17:45 | **sweetlyscar**: Ride-A-Pet Potion | **cheese_swirlli**: Angelic Mistletroll ×6 |
+| 17:45 | **StankFart_Jr**: Werewolf (R), Balloon Dog, Eaten Donut | **medineDeTr1**: Aurelicorn (R) |
 
-## Elvebredd value changes: 66,368 since 2023-09-16
+## Elvebredd value changes: 66,374 since 2023-09-16
 
 | When (UTC) | Item | Variant | Old | New |
 |---|---|---|---|---|
+| 2026-12-24 16:44 | Aurelicorn | mega fly ride | - | 200 |
+| 2026-12-24 16:44 | Aurelicorn | mega no potion | - | 197 |
+| 2026-12-24 16:44 | Aurelicorn | neon fly ride | - | 48 |
+| 2026-12-24 16:44 | Aurelicorn | neon no potion | - | 46 |
+| 2026-12-24 16:44 | Aurelicorn | default fly ride | - | 13 |
+| 2026-12-24 16:44 | Aurelicorn | default no potion | - | 11.5 |
 | 2026-12-23 22:16 | Snowy Fox | mega fly ride | 13.25 | 12.45 |
 | 2026-12-23 22:16 | Snowy Fox | neon fly ride | 3.4 | 3.2 |
 | 2026-12-23 22:16 | Snowy Fox | default no potion | 0.48 | 0.44 |
@@ -68,17 +74,12 @@ _Updated 2026-12-24 17:41 UTC by the scrape workflow._
 | 2026-12-23 22:16 | Kiwi Kiwi | mega fly ride | 15.7 | 13.25 |
 | 2026-12-23 22:16 | Kiwi Kiwi | neon fly ride | 4.025 | 3.4 |
 | 2026-12-23 22:16 | Kiwi Kiwi | default no potion | 0.575 | 0.48 |
-| 2026-12-23 22:16 | Strawberry Tortle | mega fly ride | 278 | 285 |
-| 2026-12-23 22:16 | Strawberry Tortle | neon fly ride | 68 | 70 |
-| 2026-12-23 22:16 | Strawberry Tortle | default no potion | 15.5 | 16 |
-| 2026-12-23 22:16 | 2D Doggy | mega fly ride | 30 | 26.9 |
-| 2026-12-23 22:16 | 2D Doggy | neon fly ride | 7 | 6.65 |
-| 2026-12-23 22:16 | 2D Doggy | default no potion | 1 | 0.95 |
 
-## AMVGG value changes: 9,638 since 2026-06-02
+## AMVGG value changes: 9,639 since 2026-06-02
 
 | When (UTC) | Item | Changes |
 |---|---|---|
+| 2026-12-24 16:55 | Aurelicorn |  |
 | 2026-12-24 11:53 | Haetae | Regular 0.7 → 0.715, Mega 8.3 → 8.35 |
 | 2026-12-24 11:50 | Snowshoe Hare | Regular 0.00425 → 0.004, Neon 0.0085 → 0.008, Mega 0.0275 → 0.025 |
 | 2026-12-24 11:50 | Reindeer Dragon | Regular 0.00475 → 0.0045, Neon 0.0095 → 0.009, Mega 0.0325 → 0.03 |
@@ -93,4 +94,3 @@ _Updated 2026-12-24 17:41 UTC by the scrape workflow._
 | 2026-12-24 11:47 | Silverback Gorilla | Regular 0.04 → 0.0375, Neon 0.16 → 0.15, Mega 0.64 → 0.6 |
 | 2026-12-24 11:46 | Strawberry Tortle | Regular demand High → Medium, Neon demand High → Medium, Mega demand High → Medium |
 | 2026-12-24 11:46 | Border Collie | Neon 0.3 → 0.305, Mega 1.18 → 1.2 |
-| 2026-12-24 11:46 | Candicorn | Mega 0.9 → 0.92 |
