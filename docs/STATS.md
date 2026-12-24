@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 15:16 UTC by the scrape workflow._
+_Updated 2026-12-24 15:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 15:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 79,821 | 2026-12-24T15:15 |
-| elve | 44 | 88,654 | 2026-12-24T15:16 |
+| amvgg | 44 | 80,150 | 2026-12-24T15:26 |
+| elve | 44 | 89,147 | 2026-12-24T15:25 |
 
-## AMVGG completed trades: 215,812 total
+## AMVGG completed trades: 215,844 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 2,628 |
+| 2026-12-24 | 2,660 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 15:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:15 | **Cattychiee**: Ezo Flying Squirrel ×18 | **Br0nt3123**: Pet Handler Pro Certificate |
-| 15:15 | **ToinTapion**: Ride-A-Pet Potion | **xRayTheRavenx**: S'mores Raccoon |
-| 15:15 | **lhfshkg**: Alley Cat, Ballet Swan, Giant Anteater (F) | **LalayS2z**: Munchkin Cat |
-| 15:15 | **AllAreas_GodlyUnbox**: Celebrity Mansion | **BarburuchiGamer**:  |
-| 15:15 | **Sksisisisiskskjssja**: Flamingo (FR), Kangaroo (FR) | **mommy_vka123**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 15:15 | **Noaaa_2215**: Wood Pigeon (R) | **Apple_pepl228**: Pink Cat Ear Headphones, Pink Butterfly Wings |
-| 15:15 | **clearlythorn**: Great Pyrenees, Ice Cube, Longhorn Cow, Admin Abuse Egg ×2 | **Aleksandra_1828**: Ride-A-Pet Potion |
-| 15:15 | **crybabydoIl**: Munchkin Cat (FR) | **rb_feel**: Strawberry Penguin (FR), Ice Cream Cone Hat |
-| 15:15 | **LagnerVove**: Werewolf (FR), Frosty Glow Mega Neon Paint, Candyfloss Mega Neon Paint, Halloween Slime Mega Neon Paint | **nazanin_201**: Golden Lettuce ×3, Ram (NR) |
-| 15:15 | **pegasus23234**: Frost Unicorn (R) | **skittlespopakeklinoo**: Ride-A-Pet Potion ×17, Fly-A-Pet Potion |
-| 15:06 | **josegachataro**: Strawberry Hatchlings, Jester Dragon (FR), Jester Dragon, Kitsune (NFR) | **vixxilu**: Yeti (MFR) |
-| 15:06 | **savvi027**: Ancient Dragon, Chameleon, Diamond Griffin, Golden Dragon, Three Blind Mice, Kiwi Kiwi | **Tifteli9**: Ride-A-Pet Potion |
-| 15:06 | **karamelka486**: Alpaca (R), Cow (R) ×2, Sugar Glider, Peppermint Penguin (FR) ×2, Turtle (FR) ×4, Zodiac Minion Chick (N), Candy Flare Mega Neon Paint, Bready Necklace, Shadow Dragon Ducky (R) | **SpongyBobbyTheBest**: Parrot (NFR) |
-| 15:06 | **towerlove_gg**: Glyptodon (MR) | **charli_fan49**: Fly-A-Pet Potion ×3 |
-| 15:06 | **hieverithingm**: Goose (FR), Ride-A-Pet Potion, Vanilla Penguin | **kitty_mllig**: Alley Cat (MR) |
+| 15:26 | **natesctrl**: Fly-A-Pet Potion ×6 | **liza050993**: Amami Rabbit (MFR) |
+| 15:26 | **itsplanetTWB**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **KennyMcCormick067**: Pig (R) |
+| 15:26 | **jhojanpro14**: Ride-A-Pet Potion ×2, Turtle (FR), Fly-A-Pet Potion | **KennyMcCormick067**: Mermicorn (R) |
+| 15:26 | **Qeen_3050**: Little Lamb (M) | **lowkeyy_kiwii**: Reindeer Dragon (N) |
+| 15:21 | **AMOANICOLE78**: Harp Seal, Ride-A-Pet Potion | **menjivarm**: Alley Cat |
+| 15:21 | **kylegeian**: Ride-A-Pet Potion ×7 | **ItsBoba_242**: Strawberry Hatchlings |
+| 15:21 | **XARYCHIOSI**: Fly-A-Pet Potion ×2 | **NEFORKORYAGA**: Chocolate Dutch Guinea Pig, Zombie Wolf, Golden Rat, Pudding Cat, Endangered Egg ×10 |
+| 15:21 | **seek0300**: Castle Hermit Crab (N) | **By_millsjos**: Pet Handler Pro Certificate |
+| 15:21 | **Maria_lutskia**: Mini Pig (FR) ×2, Mini Pig (R) ×2, Kangaroo (FR), Fly-A-Pet Potion ×2 | **Ronaldo_779731**: Cow (MFR) |
+| 15:21 | **IvAntiiill8970**: Fly-A-Pet Potion ×2 | **mumiowwi**: Great Pyrenees (N), Great Pyrenees ×2 |
+| 15:21 | **Ellakobra**: Giant Anteater (NFR), Harp Seal (MFR), Unicorn Horn | **Auds191102**: Rainbow Maker |
+| 15:21 | **nabozari112**: Kangaroo (FR), Pig, Fly-A-Pet Potion, Ride-A-Pet Potion | **thomasgrey_348**: Strawberry Hatchlings ×3, Strawberry Hatchlings (R) |
+| 15:21 | **Jemmajustslayy**: German Shepherd (NR) | **STAZ638**: Raccoon (MR) |
+| 15:21 | **crybabydoIl**: Ride-A-Pet Potion ×8 | **lynagirl_xxx**: Strawberry Penguin, Fly-A-Pet Potion |
+| 15:21 | **DRZeBRol**: Goose (R) | **Lem0n_org**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
