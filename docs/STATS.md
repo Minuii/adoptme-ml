@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 21:31 UTC by the scrape workflow._
+_Updated 2026-12-24 21:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 21:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 94,023 | 2026-12-24T21:30 |
-| elve | 44 | 105,522 | 2026-12-24T21:31 |
+| amvgg | 44 | 94,390 | 2026-12-24T21:41 |
+| elve | 44 | 106,159 | 2026-12-24T21:40 |
 
-## AMVGG completed trades: 217,926 total
+## AMVGG completed trades: 217,960 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 4,742 |
+| 2026-12-24 | 4,776 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 21:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:30 | **Schizik_1059**: Caelum Cervi (R), Fly-A-Pet Potion, Ram (R), Ride-A-Pet Potion | **aangelss11**: Sea Slug |
-| 21:30 | **kriyaSen2021**: Skelicorn (MFR), Mochi Meow (MFR), Chanekeh (M) | **Why_mebro706**: Strawberry Hatchlings |
-| 21:30 | **x3DTON_5**: Reindeer Dragon ×18 | **Raymon_exe**: Fly-A-Pet Potion |
-| 21:30 | **isabff_yt**: Lava Wolf, Maneki-Neko | **SantaniyxRBLX**: Fly-A-Pet Potion |
-| 21:30 | **ranch_tastegood**: Lunar Tiger (N), Sea Turtle ×2 | **BlueSakura9310**: Ms. Muffet (M) |
-| 21:30 | **fearedmelancholy**: Cow (FR) | **EarthStereo**: Lebkuchilla (NR), Puffer Fish (N), Turtle (FR), Castle Hermit Crab (N), Ride-A-Pet Potion |
-| 21:30 | **juliashka000**: Hedgehog (FR), Ride-A-Pet Potion | **sofia250908r**: Arctic Reindeer (FR), Fairy Bat Dragon (FR), Ride-A-Pet Potion |
-| 21:30 | **toypokemo8**: Owl (FR) | **kaibodydump**: Rainbow Maker, German Shepherd (MFR), Queen Bee Slippers, Rain Cloud Hat |
-| 21:30 | **s0larzxxxx**: Camel (MFR), Clownfish (F), Crystal Egg ×6 | **TxM_Finn**: Ride-A-Pet Potion ×2 |
-| 21:30 | **loafactory**: Arctic Fox, Meerkat | **Julee_Lov**: 2022 Birthday Party Horn |
-| 21:30 | **wixxoql**: Eggnog Dog (N) | **random_cxxkie**: Ride-A-Pet Potion ×2 |
-| 21:30 | **svphoria**: Strawberry Shortcake Bat Dragon (FR), S'mores Raccoon (MR), Copycat, Flash Weasel | **bwunnifection**: Glacier Kitsune (MFR), Ride-A-Pet Potion ×2 |
-| 21:30 | **Aeonne1380**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Paipapaprapaa**: Spring Bunny Nose |
-| 21:30 | **agyhxttrxp3**: Blazing Lion (FR), Shark Puppy, Velocirooster | **ammadOwO2**: Cupid Dragon (MFR) |
-| 21:30 | **xXHrvatska_DinoXx**: Angelic Mistletroll (M) | **zerotogoodpetsadm**: Fly-A-Pet Potion ×2 |
+| 21:41 | **Zetk_y**: Ride-A-Pet Potion, Tutu | **alipolinax**: Ghostly Cat (NR) |
+| 21:41 | **bears_loveme**: Unicorn Horn, Tilcayo, Werewolf, Ride-A-Pet Potion ×3 | **yeetimaheadout7**: Water Rabbit (M), Moon Rabbit (MR), Happy Duckling (M), Puptune (MR) |
+| 21:41 | **wxhappy**: Ride-A-Pet Potion, Hooray ×4 | **Eliaam0_0**: Fly-A-Pet Potion |
+| 21:41 | **pporcelainangel**: Harp Seal (MFR) | **atracttion**: Aurelicorn ×2 |
+| 21:41 | **pporcelainangel**: Ride-A-Pet Potion ×3 | **imac_1425**: Moon Rabbit (N) |
+| 21:41 | **Unicorrn0411**: Ride-A-Pet Potion, Glormy Dolphin, S'mores Raccoon, Retired Egg ×2, Marshmallow Stand, Goldhorn, Sneak Weasel (M) | **girlscout127127**: Jester Dragon |
+| 21:41 | **Demon_alternacc**: Candyfloss Chick (R) | **Kiradroma0**: Strawberry Hatchlings, Aurelicorn |
+| 21:41 | **Marilynbrandt662**: Pig (NFR) | **AL1C3W0RLDD**: Aurelicorn ×2 |
+| 21:41 | **Kategalx**: Fly-A-Pet Potion | **Vixen9101**: Paint Sealer ×18 |
+| 21:41 | **Sksisisisiskskjssja**: Turtle (FR), Turtle, Fairy Bat Dragon (FR), Ride-A-Pet Potion | **fishyemma221**: Hedgehog (FR) |
+| 21:41 | **sleepysmi**: Dragonfruit Fox, Amethyst Skies Mega Neon Paint | **DianaKoles5**: Fly-A-Pet Potion |
+| 21:41 | **gato12345129**: Jousting Horse (R) | **wiq0yy**: Flash Weasel, Ride-A-Pet Potion |
+| 21:41 | **barrackpalinka1**: Super Saru (MFR), Axolotl (NFR) | **ContentOtter9075**: Candicorn (FR) |
+| 21:41 | **DENISDENIS34223**: Scarebear (MFR), Werewolf | **L0ving_Mem0ry**: Mermicorn (FR) |
+| 21:41 | **meoooowcatgirl2**: Fairytale Egg ×10 | **Konzeqt**: Chihuahua |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
