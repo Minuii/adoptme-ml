@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 05:11 UTC by the scrape workflow._
+_Updated 2026-12-24 05:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 05:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 60,323 | 2026-12-24T05:11 |
-| elve | 44 | 66,693 | 2026-12-24T05:10 |
+| amvgg | 44 | 60,487 | 2026-12-24T05:16 |
+| elve | 44 | 66,729 | 2026-12-24T05:16 |
 
-## AMVGG completed trades: 214,081 total
+## AMVGG completed trades: 214,098 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 897 |
+| 2026-12-24 | 914 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 05:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:06 | **Willis20237**: Goose (FR), Cow (FR), Kangaroo (FR) | **munchaskyworld**: Evil Unicorn (FR) |
-| 05:06 | **yasxzsss**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **ronsjhemel23**: Jester Dragon |
-| 05:06 | **sqkuraxdd**: Owl, Fly-A-Pet Potion ×2 | **fernanditazitazinhak**: Owl (FR), Tiny Wings |
-| 05:06 | **little_cutething**: Munchkin Cat (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **jaimeafterdawn**: Candicorn (R) |
-| 05:06 | **prolugot**: Ride-A-Pet Potion | **Mandarinka_UvU**: Urban Egg ×2 |
-| 05:06 | **prolugot**: Fly-A-Pet Potion | **Mandarinka_UvU**: Urban Egg ×3 |
-| 05:06 | **Mikasa_Ackerman385**: Ezo Flying Squirrel ×18 | **SunFlower_Females**: Fly-A-Pet Potion |
-| 05:06 | **Gretavorxd**: Choco Penguin (NR) | **Lindaunicornio30990**: Ride-A-Pet Potion |
-| 05:06 | **honeybiscuits24**: Albino Monkey (FR), Fly-A-Pet Potion, Unicorn Ducky (M) | **I_KermitDEATH**: Pig, Arctic Fox |
-| 05:06 | **abcdefghilovececi**: African Wild Dog (FR), Siamese Cat | **XMARSS557**: Balloon Unicorn (FR) |
-| 05:06 | **iiiPinkyBlossomx**: Gingerbread Friend ×18 | **skibidiswag85**: Ride-A-Pet Potion |
-| 05:06 | **mickeydagoat123**: Giraffe (FR), Crow (MFR), Peppermint Penguin (NFR), Kangaroo (MFR), Caelum Cervi, Ride-A-Pet Potion ×3 | **Heybolloboom**: African Wild Dog (MFR) |
-| 05:06 | **ross98715**: Ride-A-Pet Potion ×8 | **Colossious**: Strawberry Hatchlings |
-| 05:06 | **beluga123_Y**: Mini Pig (FR), Cabbit (FR) | **SaTrTyty**: Blazing Lion (FR) |
-| 05:06 | **shy0_X**: Bunny, Flaming Fox | **nwksuv**: Ride-A-Pet Potion |
+| 05:16 | **mitskipearl0**: Fairy Bat Dragon (FR), Strawberry Hatchlings ×2, Unicorn (NFR) | **Sirswagalishsus**: Strawberry Shortcake Bat Dragon (FR) |
+| 05:16 | **Lilydash2022**: Strawberry Shortcake Bat Dragon (FR) | **Loverliere4**: Goose |
+| 05:16 | **silvergrillx**: Clockwork Mouse ×18 | **ii_notxberryx**: Cherry Blossom Tree Sticker ×5 |
+| 05:16 | **M4kCh3z**: Arctic Fox (R), Kitsune (FR), Goldhorn (NFR), Unicorn | **24kk_Zayyy**: Crocodile (FR) |
+| 05:16 | **HE4RTS_4CECE**: Owlbear (NR) | **catialili123_45**: Water Rabbit (MFR) |
+| 05:16 | **shy0_X**: Crystal Egg ×3 | **thunderzjn**: Paint Sealer |
+| 05:16 | **liofe1**: Fly-A-Pet Potion ×9, Rain Hat ×2, Ride-A-Pet Potion, Pink Cat Ear Headphones, Halloween White Skeleton Dog (NR) | **emma_31767**: Unicorn Horn |
+| 05:16 | **Ellaspring5**: Moon Rabbit | **LagnerVove**: Amethyst Skies Mega Neon Paint |
+| 05:16 | **BobiLeGorille**: Arctic Fox (FR) | **merist3**: Fly-A-Pet Potion ×6 |
+| 05:16 | **z1_u1**: Turtle (FR) | **Addmymainpls2332**: Undead Jousting Horse (FR) |
+| 05:16 | **Alzhsq_riv**: Fairy Bat Dragon (FR), Pig (FR) | **hootie_fruit3e**: Cow (FR) |
+| 05:16 | **aden345683255**: Strawberry Shortcake Bat Dragon (R) ×2, Strawberry Shortcake Bat Dragon, Cow (R), Fairy Bat Dragon, Turtle (FR), Grim Dragon (FR), Strawberry Hatchlings (FR), Strawberry Shortcake Bat Dragon (FR) | **RavenupLightc1268**: Frost Dragon (FR) |
+| 05:16 | **Adoptmefan80933**: Ribbon Seal (MR) | **2i2al**: Ride-A-Pet Potion |
+| 05:16 | **XTDremo**: Fly-A-Pet Potion | **deadlylifty**: Pet Handler Pro Certificate |
+| 05:16 | **abhfsgk**: Ride-A-Pet Potion, Fly-A-Pet Potion | **yesterboni0**: Momma Moose (M) |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
