@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 23:31 UTC by the scrape workflow._
+_Updated 2026-12-24 23:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 23:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 98,344 | 2026-12-24T23:31 |
-| elve | 44 | 110,815 | 2026-12-24T23:31 |
+| amvgg | 44 | 98,686 | 2026-12-24T23:41 |
+| elve | 44 | 111,351 | 2026-12-24T23:40 |
 
-## AMVGG completed trades: 218,335 total
+## AMVGG completed trades: 218,390 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 5,151 |
+| 2026-12-24 | 5,206 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 23:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:26 | **Rsweett**: Mr. Whiskerpips ×4, Golden Unicorn, Ancient Dragon | **fabrielpanapro**: Mr. Whiskerpips (N) |
-| 23:26 | **wuwsweet**: Fly-A-Pet Potion | **laki912013**: Dango Penguins |
-| 23:26 | **GONEP12Y**: Pig (R), Arctic Fox (FR), Arctic Fox ×2 | **s_ixu**: Cow (FR), Fly-A-Pet Potion ×2 |
-| 23:26 | **XxwelcomenoobxX**: Strawberry Hatchlings | **ROSHAN9865**: Copycat |
-| 23:26 | **maks070706**: Purrowl (MR) | **RobinRoosjes**: Ride-A-Pet Potion ×3 |
-| 23:26 | **Milka_05157**: Turtle (FR), Candicorn (FR), Frost Fury (FR), French Bulldog, Ginger Cat (MR) | **COALA_Coala006**: Aurelicorn (NFR) |
-| 23:26 | **beatsvic**: Pet Handler Pro Certificate | **master_200057**: Fly-A-Pet Potion |
-| 23:21 | **zoe_2677**: Owlbear (NR) | **lostinroanoke**: Candicorn (FR) |
-| 23:21 | **Kotosonoha**: Ride-A-Pet Potion ×16, Fly-A-Pet Potion ×2 | **karina0097162**: Kangaroo (FR) |
-| 23:21 | **wavehrt**: White Chef Hat, Burger Bun Hat, Chick Hat | **aittekanashiine**: Ride-A-Pet Potion |
-| 23:21 | **im_faith2200**: Aurelicorn ×4 | **dustup34**: Goose (FR) |
-| 23:21 | **GrindAccount_N1**: Arctic Dusk Dragon (MFR), Choco Penguin ×2, Capricorn (R), Red Fox (N), Scarlet Butterfly (N) | **EM4N1I**: Chocolate Dutch Guinea Pig (MFR), Burger Bear (MFR), Strawberry Hatchlings |
-| 23:21 | **Poor_toor1ch4**: Shark Puppy (MFR) | **JasperCJ161**: Werewolf (MFR) |
-| 23:21 | **GetCursedMwah**: Snowy Cookie | **sokyincito**: Bubblegeist |
-| 23:21 | **crytpfinalboss**: Mini Pig (FR) | **Pawn358**: Aurelicorn (NFR) |
+| 23:41 | **Banquitogamer025**: Cupid Dragon (F), Snowy Walrus | **ItzEvelinchik**: Frost Phoenix (R), Dragonfruit Fox ×2, Unicorn, Pretty Pony (R), Black Chow-Chow (R), Cake Friend (R) |
+| 23:41 | **emi28na**: Dalmatian (MFR), Mechapup (NFR), Yeti (MFR) | **0bvsjamesy**: Frostbite Bear (MFR) ×3, Zombie Buffalo (MFR), Christmas Pudding Pup (MFR), 2D Kitty (MFR) |
+| 23:41 | **70daysofsuffering**: Frost Dragon (FR), Hedgehog (MFR), Giraffe (FR), Frost Dragon (MFR), Border Collie (R) | **mywhimsy**: Shadow Dragon (MFR) |
+| 23:41 | **Will0w_LIGHT2021**: Copycat (MFR), Flower Power Duckling (MR) | **Sugarfly502**: Alley Cat (MR), Yeti (MFR), Puffer Fish (MFR), Lynx (MR) |
+| 23:41 | **egoohated**: Snowman, Emu (N), Snowy Mammoth (N), Rat ×3 | **XxxSachaxxX1**: Unfortunate Eyelashes |
+| 23:41 | **L1ndoB1ndo**: Halloween Hotel, Racetrack House | **pennychan2010**: Ride-A-Pet Potion |
+| 23:41 | **lmaoitsJoseph**: Reindeer Dragon ×18 | **cupcakecuty281**: Pet Handler Pro Certificate |
+| 23:41 | **k_sybom**: Angelic Mistletroll ×6 | **mlskogen**: Ride-A-Pet Potion |
+| 23:41 | **MilkaAa_uVuh**: Tarsier | **Catyuushy**: Pupcicle, Stray Cat Dragon |
+| 23:41 | **gabsotuff**: Aurelicorn (N), Aurelicorn, Alley Cat (NR) | **Panda_Ice46**: Rainbow Maker |
+| 23:41 | **dylankm16**: Turtle (NFR), Cow (FR) ×2, Albino Monkey (FR) | **mywhimsy**: Tio De Nadal (MFR) |
+| 23:41 | **ddelicateblossom**: Hooray ×2 | **Swirl_ice12**: Cherry Blossom Flower Sticker ×9, Cherry Blossom Tree Sticker ×6 |
+| 23:41 | **wxhappy**: Hooray ×5 | **Afkfor_S**: Ride-A-Pet Potion |
+| 23:41 | **Panda_Ice46**: Sugar Glider (FR) | **starxights**: Aurelicorn ×3 |
+| 23:41 | **yellowbeargirl1**: Werewolf (MFR), Giant Anteater, Ride-A-Pet Potion ×2, Canadian Goose (M) | **cxltwaste**: Strawberry Hatchlings (NFR), Strawberry Shortcake Bat Dragon (NFR) |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
