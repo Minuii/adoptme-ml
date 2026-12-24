@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 19:26 UTC by the scrape workflow._
+_Updated 2026-12-24 19:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 19:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 89,213 | 2026-12-24T19:26 |
-| elve | 44 | 99,817 | 2026-12-24T19:25 |
+| amvgg | 44 | 89,412 | 2026-12-24T19:30 |
+| elve | 44 | 99,871 | 2026-12-24T19:31 |
 
-## AMVGG completed trades: 217,214 total
+## AMVGG completed trades: 217,243 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 4,030 |
+| 2026-12-24 | 4,059 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 19:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:26 | **louisalovesspurs**: Silverback Gorilla (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **idonttrustanyone_9**: Dango Penguins (MFR) |
-| 19:26 | **savhrtlocket**: Harp Seal (MR), Pink Cat Ear Headphones | **FashionWithPassion**: Christmas Pudding Pup (NFR), Mini Schnauzer (N), Maine Coon (MFR), Catte (N), Puffin, Fly-A-Pet Potion |
-| 19:26 | **YaModney**: Cryptid (FR) | **verr0ne**: Aurelicorn (NFR), Dalmatian (FR) |
-| 19:26 | **90dlp**: Vanilla Penguin (N) | **fggkjtfv**: Spring Bunny Hood, S'mores Stroller, Unfortunate Eyelashes |
-| 19:26 | **itspartytime097**: Cabbit (NFR), Goose (FR), Cabbit (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **aylacool45**: Cryptid (FR) ×2 |
-| 19:26 | **yesterboni0**: Werewolf, Werewolf (FR), Crocodile (R), Pig, Pig (FR), Candicorn, Turtle (FR) | **YTKA_StrayKids**: Cryptid (FR) |
-| 19:26 | **CarlyArtzVA**: Aurelicorn ×4, Fly-A-Pet Potion | **Eqq_dog**: Aurelicorn (N) |
-| 19:26 | **smartfor_Alex**: Giant Panda (FR) | **maddylikesdogs3**: Cabbit (FR), Cabbit, Owlbear (NFR), S'mores Raccoon (MFR), Dango Penguins (NFR), Dango Penguins (N), Border Collie, Field Mouse (FR), Fly-A-Pet Potion |
-| 19:26 | **atracttion**: Parrot (NFR), Owl (FR) ×2, Crocodile (NFR), Kangaroo (NFR) | **lildaminii**: Bat Dragon (FR) |
-| 19:26 | **Chickengirl_5234**: Moose Calf, Pineapple Owl, Solaris, Flaming Fox, Happy Clam, Love Bird (N) | **Lisfps123**: 2022 Birthday Party Horn |
-| 19:26 | **dayn_okda12**: Aurelicorn (R) | **frozenVIK**: Fly-A-Pet Potion ×7 |
-| 19:26 | **Klaysi_flayra**: Ride-A-Pet Potion ×3, Kitty Biscuit, Pet Handler Pro Certificate | **po_lusha1**:  |
-| 19:26 | **lavenexx_xx**: Halloween Black Mummy Cat ×7, Mistletroll, Rattlesnake, Red Cardinal ×2, Ground Sloth ×3, Hopbop, Royal Fairytale Egg, Mahi Mahi (N), Mouse (N) | **Likqissq**: Ride-A-Pet Potion |
-| 19:26 | **KotMonster7**: Strawberry Hatchlings (R) | **aryyqv**: Pupcicle (N), Jeff's Nametag, Jester Dragon, Ride-A-Pet Potion ×2 |
-| 19:26 | **Klaysi_flayra**: Buffalo (MFR), Hopbop (M) | **maxim2511top**: Ride-A-Pet Potion ×2 |
+| 19:30 | **DiamanteRoyale1**: Cow | **DayneSolin**: Aurelicorn ×3 |
+| 19:30 | **YTKA_StrayKids**: Candicorn | **trixiethepretty071**: Toasty Red Panda (MFR), Tan Chow-Chow (MFR), Happy Clam, Harp Seal |
+| 19:30 | **lilmlp**: Pupcicle (MFR), Brown Bear (FR) | **dinadu135**: Aurelicorn |
+| 19:30 | **deadlife_inhell**: Strawberry Shortcake Bat Dragon (R), Dango Penguins (M), 2022 Birthday Confetti Cannon, Tiny Wings, Dragonfruit Fox (NR) ×3, Green Amazon (M) | **yeetimaheadout7**: Strawberry Shortcake Bat Dragon (NFR) |
+| 19:30 | **ehdrea**: Mini Pig (NFR), Fallow Deer, Field Mouse, Meerkat | **VITAMINKA_YOU2**: African Wild Dog (R) |
+| 19:30 | **guillemoran**: African Wild Dog (NFR) | **BethAnnie831**: Frost Dragon (NFR) |
+| 19:30 | **PrincezzNatty**: Aurelicorn, Ride-A-Pet Potion | **baz33l**: Water Rabbit (M) |
+| 19:30 | **MarilynBrandt953**: Tri-horned Treehopper (MFR) ×2 | **higuysitskobe**: Turtle (FR), Candicorn (N), Rainbow Maker, Rain Cloud Hat, 2022 Birthday Party Horn ×2, Tiny Wings |
+| 19:30 | **AJphantomisheree**: Aurelicorn | **Diec19Nuevec**: Pet Handler Pro Certificate ×7 |
+| 19:30 | **1Biahsz_altx**: Snowball Pug (M), Fly-A-Pet Potion | **qwtalia**: Snowball Pug (MFR) |
+| 19:30 | **dimon221221332**: Strawberry Hatchlings | **use1esssq**: Angelic Mistletroll (M) ×2 |
+| 19:30 | **muhuwn**: Cow (FR), Siamese Cat (FR), Aurelicorn (MFR), Aurelicorn (NFR), Aurelicorn | **Yuzukezzy**: Goose (MFR) |
+| 19:30 | **Chiikausgai**: Ride-A-Pet Potion | **wishinguvyjgdghh**: Lebkuchilla |
+| 19:30 | **ChallengeTO_5k**: Goose (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion, Angus Cow (M) | **Yuzukezzy**: Crow (NFR) |
+| 19:30 | **Galapogus7**: Cow (FR), Cerberus (NFR) | **Milka93211**: Alpaca (FR) |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
