@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 08:16 UTC by the scrape workflow._
+_Updated 2026-12-24 08:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 08:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 66,406 | 2026-12-24T08:15 |
-| elve | 44 | 73,454 | 2026-12-24T08:16 |
+| amvgg | 44 | 66,713 | 2026-12-24T08:26 |
+| elve | 44 | 73,895 | 2026-12-24T08:25 |
 
-## AMVGG completed trades: 214,542 total
+## AMVGG completed trades: 214,563 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,358 |
+| 2026-12-24 | 1,379 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 08:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:15 | **Korzenesska_rbx**: Purrowl (N) | **Alfonso12889**: Bat Dragon Sticker |
-| 08:15 | **OBV1M4Y4X0**: Shrew (MFR), Arctic Fox (MFR), Latte Kitsune (MFR), Alpaca (R), Alpaca, Castle Hermit Crab (MR) | **jellyfish1248396**: Goose (NFR), Goose (R), Cabbit (FR), Hot Doggo, Groundhog (NFR), Water Rabbit (MFR), Jellyfish (R), Copycat, Candy Hare (NR) |
-| 08:15 | **MISCHANYA1890**: Chocolate Dutch Guinea Pig ×2 | **llkkiop12345**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 08:15 | **AmvggPi0n41K**: Frostbite Bear (FR) | **LYIZA_1976**: Strawberry Hatchlings (FR) |
-| 08:15 | **meglyx1**: Arctic Fox (NR), Munchkin Cat, Dire Wolf (MFR) | **teA_cUpPs4**: Sugar Glider (FR) |
-| 08:15 | **Emidance14**: Ezo Flying Squirrel ×12, Fairytale Egg | **juradoboy**: Ride-A-Pet Potion |
-| 08:15 | **Sayuri_23149**: Ride-A-Pet Potion ×2 | **doluvie**: Snowshoe Hare (MR) |
-| 08:15 | **anaataccia**: Ride-A-Pet Potion ×5 | **RblxInland6822**: Copycat |
-| 08:15 | **en20205**: Cow (NFR), Fly-A-Pet Potion | **makynlee_125**: Rainbow Maker |
-| 08:15 | **luvyerh**: Ride-A-Pet Potion, Gemstone Egg | **fifa_67418**: Chocolate Dutch Guinea Pig |
-| 08:15 | **lvdalt**: Kangaroo (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Pet Handler Pro Certificate | **manucraftyt01tina**: Turtle (FR) |
-| 08:15 | **0wzxc**: Pine Marten (N), Glyptodon, Charon's Boat, Retired Egg | **MapleLull**: Ride-A-Pet Potion |
-| 08:15 | **Nathaliexzxd800**: Harp Seal (MFR), Pancake Stack | **sleepysmi**: Cherry-On-Top |
-| 08:15 | **Dddana20058**: Turtle (FR) | **uziizvt**: Fly-A-Pet Potion ×14 |
-| 08:15 | **Coco_Blxssxm**: Black Macaque (M) | **sdddi40**: Fly-A-Pet Potion, Ride-A-Pet Potion ×7 |
+| 08:26 | **Mariyansofi**: Ride-A-Pet Potion, Ghost Wolf (N) | **Klaysi_flayra**: Hippo (N) |
+| 08:26 | **Backupdoinky**: Arctic Reindeer (FR), Alpaca (R) ×2, Fly-A-Pet Potion | **Suki_boys0**: Shark Puppy (MFR) |
+| 08:26 | **Doshi_Wtapkax**: Kangaroo (FR) | **jellyfish1248396**: Latte Kitsune, Pupcake (N), Ice Cream Hermit Crab, Chocolate Dutch Guinea Pig ×2, Dragonfruit Fox, Spring Bunny Hood ×2, Mr. Whiskerpips (N) |
+| 08:26 | **menjivarm**: Catte, Ginger Cat, Pupcicle, Dog | **nothingtossbd367**: Ride-A-Pet Potion |
+| 08:26 | **luvyerh**: Stray Cat Dragon (N), Pink Cat Ear Headphones, Fairytale Egg ×6 | **Mariyansofi**: Fly-A-Pet Potion |
+| 08:26 | **Idsncouchwoudnc**: Arctic Fox, Fly-A-Pet Potion | **wldnsdlrnldudna**: Pig (R) |
+| 08:26 | **PROASO633_2**: Lava Wolf (NR), Shetland Pony Light Brown (NR) | **letsgaurrbro**: Irish Water Spaniel |
+| 08:26 | **Anyawww07**: Fly-A-Pet Potion ×9 | **igaao**: Strawberry Hatchlings ×2 |
+| 08:26 | **blossopeony**: Cheetah | **Dash_2023crashh**: Burger Bear (N) |
+| 08:26 | **lmaoitsJoseph**: Reindeer Dragon ×12 | **Amvvgg1day**: Ride-A-Pet Potion |
+| 08:26 | **CEMEH_HOCKOB**: Catte, Chef Gorilla | **igaao**: Fly-A-Pet Potion |
+| 08:26 | **WHOISY4NAA**: Pet Handler Pro Certificate ×4 | **FlowersAreTheBest_16**: Chihuahua (MFR) |
+| 08:26 | **piyal2piyul**: Peppermint Penguin (FR), Arctic Fox (R) | **Your_girly23**: Strawberry Shortcake Bat Dragon (FR) |
+| 08:26 | **oren20050**: Cryptid | **soytradeadoraadopt**: Arctic Reindeer (FR), Goose (FR) |
+| 08:26 | **Jansel1500**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate | **SyndromGG**: Shark (NR) |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
