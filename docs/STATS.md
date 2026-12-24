@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 09:46 UTC by the scrape workflow._
+_Updated 2026-12-24 09:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 09:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 69,223 | 2026-12-24T09:45 |
-| elve | 44 | 76,518 | 2026-12-24T09:46 |
+| amvgg | 44 | 69,552 | 2026-12-24T09:55 |
+| elve | 44 | 77,029 | 2026-12-24T09:55 |
 
-## AMVGG completed trades: 214,784 total
+## AMVGG completed trades: 214,797 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,600 |
+| 2026-12-24 | 1,613 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 09:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:51 | **Georgy30015**: Cow (FR), Fly-A-Pet Potion ×4 | **AmvggPi0n41K**: Siamese Cat (FR), Candicorn (FR) |
+| 09:51 | **AbbyMishell**: Mochi Meow (N), Love Letter | **nonooo1717**: Rose Quartz Glow Mega Neon Paint |
+| 09:51 | **akuzen_Kusuri**: Kangaroo (FR) ×2 | **karina0097162**: Strawberry Shortcake Bat Dragon (R) |
+| 09:51 | **Dominat0r_Sha**: Strawberry Hatchlings | **aloha9800**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
+| 09:51 | **Naianora**: Moon Rabbit (MFR), Ranger Beaver (MFR), Leopard Cat (MR), Ghostly Cat (MFR), Grave Owl (MFR), Propeller Hat | **amvggacc33**: Arctic Dusk Dragon (MFR) |
+| 09:51 | **02_Hxl**: Turtle (R) | **Kai_dump0**: Kangaroo (FR), Ride-A-Pet Potion ×5 |
+| 09:51 | **taburetkablo**: Kangaroo (R) | **Roman44675**: Strawberry Tortle (FR), Ride-A-Pet Potion ×4 |
+| 09:51 | **Chiki_cou**: Fairy Bat Dragon (FR), Ride-A-Pet Potion | **XLena_HarzerX**: Jekyll Hydra (FR) |
+| 09:51 | **roblox_user_8676283275**: Munchkin Cat (MFR), Pig (NFR) | **stoqnhr**: Bald Eagle (MFR) |
+| 09:51 | **Murka_2454**: Dalmatian (FR), Goose, Ride-A-Pet Potion ×2 | **doyoumissmyloveyet**: Goose (NFR) |
+| 09:51 | **k1tty_goals**: Crow (FR), Copycat | **prun_es**: Goose, Sugar Glider (FR), Cow, Turtle (FR), Kangaroo (FR) |
+| 09:51 | **ukekieran**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4, Reindeer Dragon ×3 | **dnaiisturn**: Strawberry Hatchlings |
+| 09:51 | **Loveflowers871**: Sugar Glider (MFR), Bush Elephant (MFR), African Wild Dog, Goat (MFR), Cow (FR) | **amazingdietcoke**: Bat Dragon (FR) |
 | 09:41 | **enadalhade**: Apple Owl (N), Sunglider (NR), Easter Bunny (N) | **lunazayas12**: Mule (N) |
 | 09:41 | **x3DTON_5**: Golden Unicorn, Golden Dragon (R), Pomeranian (N), Unicorn Ducky (N), Teddy Bear Friend ×4, Orca | **oxvivv**: Ride-A-Pet Potion |
-| 09:41 | **lhfshkg**: Fly-A-Pet Potion ×7 | **djitconmemay123**: Munchkin Cat (R) |
-| 09:41 | **lunicorncookies**: Golden Lettuce ×2 | **Huge_Soda**: Fly-A-Pet Potion ×2 |
-| 09:41 | **bswWo99**: Crystal Egg ×16 | **booneti**: Ride-A-Pet Potion |
-| 09:41 | **crybabydoIl**: Arctic Fox | **Aisyzxu**: Ring-Tailed Lemur, Rose Dragon (R), Ride-A-Pet Potion |
-| 09:41 | **poly0950**: Ride-A-Pet Potion ×5 | **jorgehjrgjthjf357**: Aussie Egg |
-| 09:41 | **Danva95**: Gummy Guana (MR) | **Bunny_189659**: Ride-A-Pet Potion |
-| 09:41 | **lmaoitsJoseph**: Reindeer Dragon ×18 | **Pau531**: Fly-A-Pet Potion |
-| 09:41 | **Huge_Soda**: Aussie Egg ×2 | **poly0950**: Ride-A-Pet Potion ×10 |
-| 09:41 | **Huge_Soda**: Aussie Egg | **poly0950**: Ride-A-Pet Potion ×5 |
-| 09:41 | **petwearntoys1**: Chestnut Glyptodon (M), Gummy Guana (M), Mummy Spider (N), Amber Butterfly (N), Pilot Gull (N) | **Grays_777**: Fly-A-Pet Potion |
-| 09:41 | **rasediva**: Fly-A-Pet Potion | **Danva95**: Dragonfruit Fox (R), Kiwi Kiwi |
-| 09:41 | **YTKA_StrayKids**: Golden Clam | **Lianana53**: Crystal Egg ×16 |
-| 09:41 | **cupidbow_9**: Fly-A-Pet Potion | **yuujchaan**: Snowshoe Hare (M) |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
