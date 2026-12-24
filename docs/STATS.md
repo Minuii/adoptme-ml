@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 03:26 UTC by the scrape workflow._
+_Updated 2026-12-24 03:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 03:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 56,795 | 2026-12-24T03:26 |
-| elve | 44 | 62,594 | 2026-12-24T03:25 |
+| amvgg | 44 | 56,961 | 2026-12-24T03:30 |
+| elve | 44 | 62,640 | 2026-12-24T03:31 |
 
-## AMVGG completed trades: 213,777 total
+## AMVGG completed trades: 213,790 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 593 |
+| 2026-12-24 | 606 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 03:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:30 | **Mcdonaldsofaustralia**: Giraffe (FR) | **kaylamicmi**: Balloon Unicorn (R), Cow (R), Arctic Reindeer (FR), Cow (FR) ×4 |
+| 03:30 | **yesterboni0**: Love Bird (MR), Bloodhound (MFR), Pink Betta Fish (MR), Frostbite Cub (MR), Brachiosaurus (MFR), Ermine (MFR), Narwhal (MFR), Phoenix (MFR) | **zarmeowz**: Dalmatian (FR) |
+| 03:30 | **Groyidd_gg**: Copycat (R) | **realmp10007**: Fly-A-Pet Potion ×3 |
+| 03:30 | **akuzen_Kusuri**: Strawberry Hatchlings (R) ×2, Strawberry Hatchlings ×2, Pig, Fly-A-Pet Potion | **kualitibo**: Goose (FR) |
+| 03:30 | **altothirdacc**: Brown Springer Spaniel (MFR), Burger Bear (MFR) | **itzPrimrose_playz**: Chocolate Dutch Guinea Pig (MFR) |
+| 03:30 | **zeejnaa**: Goose (MFR), Unicorn Horn | **dawg1723**: Caterpillar (MFR), Tortoiseshell Guinea Pig (MFR) |
+| 03:30 | **HelloJessie104**: Arctic Fox (R), Cozy Mistletroll (M) | **wrreyyp**: Shark Puppy (FR) |
+| 03:30 | **CadenChallenges**: Squid, Golden Unicorn, Skelicorn, Three Blind Mice, Choo Choo Train, Clementine Owl | **Emily222266**: Ride-A-Pet Potion |
+| 03:30 | **atracttion**: Spring Bunny Hood ×8, Spring Bunny Nose | **sou_curuja**: Cow (FR) |
+| 03:30 | **dfwdragonfly**: 2022 Birthday Party Horn, Rain Cloud Hat, Ride-A-Pet Potion, White Chef Hat | **XxDrasplatoonxX**: Angel Wings |
+| 03:30 | **RANDYRENO_ALT**: Shark Puppy (R), Shark Puppy, Fly-A-Pet Potion ×2 | **Marilynbrandt662**: Royal Mistletroll (NFR) |
+| 03:30 | **euprism**: Fly-A-Pet Potion | **MasaKo_disc**: Snow Monkey |
+| 03:30 | **patricia124ballz**: Goat (MFR), Husky (MFR) | **MasaKo_disc**: Shark Puppy (MFR) |
 | 03:26 | **ILuvTradingInRoblox**: Crow (FR), Parrot (FR) | **bitterfullove**: Mermicorn (MFR), 2022 Birthday Party Horn |
 | 03:26 | **Elqueloleeaselacome8**: Turtle (FR), Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **eggandyhaha**: Orchid Butterfly (FR) |
-| 03:26 | **cadybug08**: Red Dutch Guinea Pig (NFR), Ride-A-Pet Potion | **Kipperlekangaroo**: Munchkin Cat (R), Goat |
-| 03:26 | **Heartss4_yu**: Bush Elephant (NFR) | **anutik_awesome**: Ice Cream Cone Hat, Owlbear, Red Dutch Guinea Pig, Polar Bear, Latte Kitsune, Tortoiseshell Guinea Pig, Winged Tiger (R), Copycat, Jester Dragon, Ride-A-Pet Potion |
-| 03:26 | **iheartwings00**: 2022 Birthday Confetti Cannon, Ride-A-Pet Potion ×3 | **Trading_Avmgg**: Rain Cloud Hat |
-| 03:26 | **Falxxrie**: Tilcayo | **Sam_CloudXDAlt**: Frost Phoenix (NFR) |
-| 03:26 | **Bell_09199**: Copycat (N), Candicorn (R), Sakura Spirit | **SxmplexJr**: Candicorn (NR) |
-| 03:26 | **mae_loveuwu**: Owl (FR), Cow (FR), Turtle (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **TR0LLIES2**: Frost Dragon (FR) |
-| 03:26 | **mickeydagoat123**: Arctic Reindeer (FR), Evil Unicorn (FR), Fly-A-Pet Potion | **Elis_thxx**: Balloon Unicorn (FR) |
-| 03:26 | **x3DTON_5**: Reindeer Dragon ×12 | **ItsRomelYT2010**: Ride-A-Pet Potion |
-| 03:26 | **Diva_231285**: Alpaca | **Hikonik**: Sugar Glider (FR) |
-| 03:26 | **jala_boi**: Matcha Cat (NFR), Strawberry Tortle | **rianasfanboy**: Strawberry Shortcake Bat Dragon (FR), Ice Cream Cone Hat |
-| 03:26 | **as_ishere**: Goose (NR) | **JRowski2005**: Mini Pig (R), Cow (FR), Pig (R), Pet Handler Pro Certificate ×2, Fly-A-Pet Potion, Golden Petunia, Hamster Selfie Sticker |
-| 03:26 | **chanelrose126**: Red Squirrel | **TR0LLIES2**: Berry Cool Cube |
-| 03:21 | **aleeahsweets**: Gingerbread Friend ×8 | **maxxitoou**: Ezo Flying Squirrel ×8 |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
