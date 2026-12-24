@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 21:26 UTC by the scrape workflow._
+_Updated 2026-12-24 21:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 21:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 93,852 | 2026-12-24T21:26 |
-| elve | 44 | 105,473 | 2026-12-24T21:25 |
+| amvgg | 44 | 94,023 | 2026-12-24T21:30 |
+| elve | 44 | 105,522 | 2026-12-24T21:31 |
 
-## AMVGG completed trades: 217,870 total
+## AMVGG completed trades: 217,926 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 4,686 |
+| 2026-12-24 | 4,742 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,21 +39,21 @@ _Updated 2026-12-24 21:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:21 | **Dominat0r_Sha**: Cow (R) ×5, Peppermint Penguin (FR), Peppermint Penguin (R), Kangaroo (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×8 | **KaosDragneel**: Frost Dragon (FR) |
-| 21:21 | **DiamanteRoyale1**: Cow (FR) | **adoptme19396**: Aurelicorn ×3 |
-| 21:21 | **beearc_c**: Pet Handler Pro Certificate | **Sun_nemi**: Happy Duckling (N) |
-| 21:21 | **Catnio0**: Pet Handler Pro Certificate ×5, Fly-A-Pet Potion | **miliazozo1234**: Aurelicorn |
-| 21:21 | **Steysi_3569**: Goose (MFR), Cherry-On-Top | **Xxskibidy67**: Hot Doggo (MFR) |
-| 21:21 | **dustup34**: Parrot (FR) | **Marilynbrandt662**: Aurelicorn ×13 |
-| 21:21 | **Sxnny_Kylie**: Puffin (NFR) | **Whitz_k**: Cake Friend (MFR) |
-| 21:21 | **Pvnk_0x**: Ram (MR), Gaelic Fae (NR), Snowball Pug (M), Cake Friend (N) | **Paipapaprapaa**: Cow (FR) |
-| 21:21 | **Splinkosaurus**: Border Collie, 2022 Birthday Party Horn, Toaster Hat, Fly-A-Pet Potion, Ride-A-Pet Potion | **detective_emilly**: Chocolate Chip Bat Dragon (FR) |
-| 21:21 | **desperate00girl**: Owl (FR) ×2, Solaris (MFR), 2D Doggy (MFR), Praying Mantis (MFR), Silverback Gorilla (R), Space Whale (MFR) | **6ldmoney**: Owl (NFR) |
-| 21:21 | **Hungry_Sleppy**: Crow (NFR), Cherry-On-Top | **brpatapimpim**: Crow (FR), Owl (FR) |
-| 21:21 | **isabff_yt**: Dragonfly ×2, Dark Choccybunny, Golden Dragon, Easter Bunny, Alicorn ×4, Golden Unicorn, Diamond Griffin | **dollyscuti**: Ride-A-Pet Potion |
-| 21:21 | **xxxxproxxxx5500**: Fly-A-Pet Potion | **thre_1339**: Unicorn (FR) |
-| 21:21 | **mihmih1122**: Strawberry Hatchlings (N), Rain Cloud Hat | **Dulix16**: Aurelicorn (NFR) |
-| 21:21 | **ciroelmaspro_13**: Candicorn (NFR), Cabbit (R), Hot Doggo (R), Elephant (NFR), Toaster Hat | **Hel_a1na**: Border Collie (MFR) |
+| 21:30 | **Schizik_1059**: Caelum Cervi (R), Fly-A-Pet Potion, Ram (R), Ride-A-Pet Potion | **aangelss11**: Sea Slug |
+| 21:30 | **kriyaSen2021**: Skelicorn (MFR), Mochi Meow (MFR), Chanekeh (M) | **Why_mebro706**: Strawberry Hatchlings |
+| 21:30 | **x3DTON_5**: Reindeer Dragon ×18 | **Raymon_exe**: Fly-A-Pet Potion |
+| 21:30 | **isabff_yt**: Lava Wolf, Maneki-Neko | **SantaniyxRBLX**: Fly-A-Pet Potion |
+| 21:30 | **ranch_tastegood**: Lunar Tiger (N), Sea Turtle ×2 | **BlueSakura9310**: Ms. Muffet (M) |
+| 21:30 | **fearedmelancholy**: Cow (FR) | **EarthStereo**: Lebkuchilla (NR), Puffer Fish (N), Turtle (FR), Castle Hermit Crab (N), Ride-A-Pet Potion |
+| 21:30 | **juliashka000**: Hedgehog (FR), Ride-A-Pet Potion | **sofia250908r**: Arctic Reindeer (FR), Fairy Bat Dragon (FR), Ride-A-Pet Potion |
+| 21:30 | **toypokemo8**: Owl (FR) | **kaibodydump**: Rainbow Maker, German Shepherd (MFR), Queen Bee Slippers, Rain Cloud Hat |
+| 21:30 | **s0larzxxxx**: Camel (MFR), Clownfish (F), Crystal Egg ×6 | **TxM_Finn**: Ride-A-Pet Potion ×2 |
+| 21:30 | **loafactory**: Arctic Fox, Meerkat | **Julee_Lov**: 2022 Birthday Party Horn |
+| 21:30 | **wixxoql**: Eggnog Dog (N) | **random_cxxkie**: Ride-A-Pet Potion ×2 |
+| 21:30 | **svphoria**: Strawberry Shortcake Bat Dragon (FR), S'mores Raccoon (MR), Copycat, Flash Weasel | **bwunnifection**: Glacier Kitsune (MFR), Ride-A-Pet Potion ×2 |
+| 21:30 | **Aeonne1380**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Paipapaprapaa**: Spring Bunny Nose |
+| 21:30 | **agyhxttrxp3**: Blazing Lion (FR), Shark Puppy, Velocirooster | **ammadOwO2**: Cupid Dragon (MFR) |
+| 21:30 | **xXHrvatska_DinoXx**: Angelic Mistletroll (M) | **zerotogoodpetsadm**: Fly-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
