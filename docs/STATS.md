@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-24 12:16 UTC by the scrape workflow._
+_Updated 2026-12-24 12:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-24 12:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 44 | 73,941 | 2026-12-24T12:15 |
-| elve | 44 | 81,927 | 2026-12-24T12:16 |
+| amvgg | 44 | 74,264 | 2026-12-24T12:26 |
+| elve | 44 | 82,506 | 2026-12-24T12:25 |
 
-## AMVGG completed trades: 215,183 total
+## AMVGG completed trades: 215,189 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-24 | 1,999 |
+| 2026-12-24 | 2,005 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
@@ -39,6 +39,12 @@ _Updated 2026-12-24 12:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:21 | **nonooo1717**: Goldhorn (R) | **admtradeonly**: Ride-A-Pet Potion |
+| 12:21 | **itspartytime097**: Fairytale Egg ×6 | **fantaiieesq**: Samoyed |
+| 12:21 | **Kaiisxe**: Snowy Cookie ×4 | **El_Hinumano**: Ride-A-Pet Potion |
+| 12:21 | **kittykyo77**: Frost Dragon (FR) | **salman_SAD123**: Strawberry Tortle (MFR), Turtle (FR), Kangaroo (FR) |
+| 12:21 | **r_rhydiannumber2**: Turtle (NFR), Turtle (FR), Turtle (R) | **Lurora17**: Strawberry Shortcake Bat Dragon (NFR) |
+| 12:21 | **Ixvee_amelia**: Cabbit (FR), Fly-A-Pet Potion ×10, Ride-A-Pet Potion, Pet Handler Pro Certificate | **astra_ww8**: Dalmatian (FR) |
 | 12:15 | **bubblesisnotpink**: Pupcicle (NFR), Rain Hat | **iitsxMunozz**: Alley Cat (R) |
 | 12:15 | **DFGKR7**: Spring Bunny Hood | **Win234323**: Ride-A-Pet Potion ×4 |
 | 12:15 | **Bunny_189659**: Ride-A-Pet Potion | **kttyghoulx**: Black-Footed Ferret (M) |
@@ -48,12 +54,6 @@ _Updated 2026-12-24 12:16 UTC by the scrape workflow._
 | 12:15 | **Maryam040512**: Water Rabbit, Mochi Meow, Paint Sealer | **ugl4st3phan**: Ride-A-Pet Potion |
 | 12:15 | **Desir3dsphinx**: Crocodile | **itsme_zanana**: Moon Rabbit (MR), Pumpkin Friend |
 | 12:15 | **Meow_kiti01**: Pet Handler Pro Certificate ×2 | **fl1xs288**: Ride-A-Pet Potion ×4 |
-| 12:15 | **marinasaudio**: Flamingo | **salmaafg11**: Strawberry Tortle (R), Diamond Unicorn (M) |
-| 12:15 | **ShxlyyXR**: Pain au Chat ×18 | **marinasaudio**: Spring Bunny Hood |
-| 12:15 | **Yzoox7**: Haetae (FR), Ride-A-Pet Potion ×4 | **weisheng010609**: Blazing Lion (FR) |
-| 12:15 | **lolaaaaa22l**: Leviathan (NFR), Bunny Swirl (MR), Castle Hermit Crab (M), Ninja Monkey (NFR), Sugar Axolotl, Violet Butterfly (N) ×2, Prismatic Butterfly (NR), Clownfish (MR), Zombie Wolf (N), Clementine Owl (MFR), Mongoose (MFR), Pirate Hermit Crab (NR), Komodo Dragon (M), Mini Schnauzer (NR), Hero Gibbon (FR), Spider Crab (M), Black Springer Spaniel (NR) | **TheRataYTQueso2**: Sugar Glider (NFR) |
-| 12:15 | **H_isbehindya**: Flaming Fox (MFR), Tree Kangaroo (MFR), Mule (MFR) | **ghxstlillies**: Honey Badger (MFR) |
-| 12:15 | **beearc_c**: Fairy Bat Dragon (N), Pig (R) | **Home_Dome20**: Cow (NFR) |
 
 ## Elvebredd value changes: 66,368 since 2023-09-16
 
