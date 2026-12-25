@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 11:41 UTC by the scrape workflow._
+_Updated 2026-12-25 11:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 11:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 74,542 | 2026-12-25T11:41 |
-| elve | 45 | 84,318 | 2026-12-25T11:40 |
+| amvgg | 45 | 74,737 | 2026-12-25T11:45 |
+| elve | 45 | 84,340 | 2026-12-25T11:45 |
 
-## AMVGG completed trades: 220,321 total
+## AMVGG completed trades: 220,328 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 1,888 |
+| 2026-12-25 | 1,895 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,6 +39,13 @@ _Updated 2026-12-25 11:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:45 | **DeWoChKa_2282280**: Sloth (R), Purrowl (R) | **dessertsanddrinks**: Ride-A-Pet Potion |
+| 11:45 | **tutu41648**: Ezo Flying Squirrel (NR) | **dessertsanddrinks**: Ride-A-Pet Potion |
+| 11:45 | **Monkeys_fly777**: Bat Dragon (FR), Papa Moose, Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **rhubararian**: Shadow Dragon (FR), Parrot (FR), Hedgehog (FR), Kangaroo (FR) |
+| 11:45 | **ii_q0wtn**: Crystal Egg ×18 | **TicTekkToee**: Ride-A-Pet Potion |
+| 11:45 | **yawmzn**: Frost Dragon (MFR), Chocolate Chip Bat Dragon (MFR), Peppermint Penguin (MFR), Elephant (MFR), Rainbow Maker, Halo, Cherry-On-Top, Unicorn Horn ×2, 2022 Birthday Cake, 2022 Birthday Party Horn, Rain Cloud Hat, Spring Bunny Hood, Spring Bunny Feet | **Squid_GamerS11**: Giraffe (MFR) |
+| 11:45 | **Yzoox7**: Haetae (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Ashpotong**: Blazing Lion (FR) |
+| 11:45 | **12x4600**: Frost Dragon (FR), Crow (FR), Frost Unicorn (MFR), Copycat (MFR), Matcha Cat (MFR), Crocodile (FR), Arctic Fox (FR), Arctic Fox (R), Fallow Deer (N), Pig (R) ×2 | **akzoad**: Bat Dragon (FR) |
 | 11:41 | **2kDisappointment**: Aurelicorn (NR) | **Shzxvr**: Strawberry Shortcake Bat Dragon |
 | 11:41 | **5fupz**: Peppermint Penguin, Arctic Fox, Snowy Bear (M) | **jauzyp**: Tuxedo Cat (MR), Turtle (FR), Glormy Dolphin (N) |
 | 11:41 | **krishold3r**: Dalmatian (FR) | **sleepy_s0ren**: Aurelicorn ×5 |
@@ -47,13 +54,6 @@ _Updated 2026-12-25 11:41 UTC by the scrape workflow._
 | 11:41 | **BABA_ZLATA09**: Peppermint Penguin (NFR), Dalmatian (R), Goose (R), Goose, Siamese Cat (FR) | **dunllx**: Frost Dragon (FR) |
 | 11:41 | **siesie09_x**: Mini Pig (R), Peppermint Penguin (R), Meerkat (NFR), Pancake Stack | **CyclicCrush5525x**: Cabbit (NR) |
 | 11:41 | **Sanster47**: Strawberry Shortcake Bat Dragon (FR) | **janetherabb1t**: Cow (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 |
-| 11:41 | **qqxichan**: Goose, Goose (R) | **nxmber0ne**: Mermicorn (NFR) |
-| 11:41 | **DioBrando_pidr**: Pig, Robot ×2 | **IIIJavixIII**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion |
-| 11:41 | **Mahsenua**: Goat (FR), Pink Cat Ear Headphones ×2, Fishbone Badge, Blue Cat Ear Headphones, Mr. Whiskerpips | **sofinemesh**: Black Macaque (MFR) |
-| 11:41 | **jellofox2009**: Celestial Carrier, Dragonster, Hoverboard, Frost Phoenix Flyer, Halloween Black Ponycycle | **nwksuv**: Fly-A-Pet Potion |
-| 11:41 | **Ohmayui**: Border Collie (R), Giant Anteater (FR) | **katarab1aze_01**: Fairy Bat Dragon (FR) |
-| 11:41 | **Delvin20235**: German Shepherd (MFR), Red Dutch Guinea Pig, Chocolate Dutch Guinea Pig, Ghostly Cat (R), Candyfloss Mega Neon Paint, Orbweaver Glider, Sneak Weasel (M), Black Dog, Classic Trade Stand, Amethyst Skies Mega Neon Paint, Paint Sealer, Bobageist ×2, Onza, Winter Fawn, Mexican Wolf (N) ×2 | **Lolaa_chn**: Chocolate Dutch Guinea Pig (M) |
-| 11:41 | **Tottenhamnw**: Dancing Dragon (NFR) | **Tizzyzxh**: Halloween White Ghost Dragon (NFR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
