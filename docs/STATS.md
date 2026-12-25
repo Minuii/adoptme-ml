@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 18:31 UTC by the scrape workflow._
+_Updated 2026-12-25 18:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 18:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 88,868 | 2026-12-25T18:30 |
-| elve | 45 | 100,427 | 2026-12-25T18:31 |
+| amvgg | 45 | 89,260 | 2026-12-25T18:41 |
+| elve | 45 | 101,033 | 2026-12-25T18:40 |
 
-## AMVGG completed trades: 222,203 total
+## AMVGG completed trades: 222,245 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 3,770 |
+| 2026-12-25 | 3,812 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 18:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:30 | **ZenRaion**: Pink Cat (R), Ride-A-Pet Potion ×5 | **ii_xuytr**: Pig (FR) |
-| 18:30 | **adorinnXD**: Owl (NFR), Lion Cub (NFR), Aurelicorn | **generalphysicss**: Owl (FR) ×2, Cryptid (FR) |
-| 18:30 | **chapa4ka579**: Punk Pony ×8 | **1ST4RXZ51**: Fly-A-Pet Potion |
-| 18:30 | **lofi_samuraii**: Shark Puppy (R), Pancake Stack, Pet Handler Pro Certificate ×2, Fly-A-Pet Potion, Ride-A-Pet Potion | **ONNYchiiwa**: Candyfloss Chick (R) |
-| 18:30 | **Any_Rosesred**: African Wild Dog (FR), Spring Bunny Nose, Spring Bunny Feet, Butter Knife, Pom Pom Lemming (M), Frostbite Bear and Cub Animated Sticker, Ezo Flying Squirrel (N) ×4 | **Exhowishpers**: Giant Panda (FR) |
-| 18:30 | **ONNYchiiwa**: Lebkuchilla | **itzPrimrose_playz**: Ride-A-Pet Potion |
-| 18:30 | **robloxer_3614**: Arctic Hare (R) | **Belle_love888**: Oryx (R) |
-| 18:30 | **Marwaxadoptme**: Spring Bunny Hood, Ride-A-Pet Potion ×7 | **CEMEH_HOCKOB**: Tiny Wings |
-| 18:30 | **ksantii_bc**: Clover Cow (MR) | **laura_minmi**: Spring Bunny Hood |
-| 18:30 | **leafgirl_2579**: Owl (FR), Balloon Unicorn (FR) | **knaf_198**: Arctic Reindeer (FR), Goose (NFR), Cabbit (FR), Munchkin Cat (NFR), Turtle (FR), Flamingo (FR), Kangaroo (FR), Crocodile, Arctic Fox (R) |
-| 18:30 | **donnotinteract**: Pet Handler Pro Certificate ×4, Fly-A-Pet Potion ×2, Tutu, Strawberry Shortcake Bow, Butter Knife, Ride-A-Pet Potion ×5 | **KALEIGHTHEPANDA12**: Candicorn (FR) |
-| 18:30 | **Fxderchen2**: Lebkuchilla ×2 | **rw9lx1**: Angelic Mistletroll ×17 |
-| 18:30 | **kittykatloverrr1**: Lebkuchilla | **Larry_stylinson91940**: Dragonfruit Fox |
-| 18:30 | **harina700000**: Frost Fury (FR) | **cheese_swirlli**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 18:30 | **ainbowmaster66**: Chocolate Dutch Guinea Pig, Count Slothula, Pain au Chat, Tiny Whiskerpips | **dreamingxmaddiee**: Unicorn ×2 |
+| 18:36 | **proneoninferno2017**: Aurelicorn ×15, Siamese Cat (R) | **LLLLLL1283**: Owl (FR) |
+| 18:36 | **Catlissy789**: Jester Dragon | **whereismyl0ver**: Flash Weasel, Skelicorn (M) |
+| 18:36 | **itsGabriel_lucky682**: Reindeer Dragon ×14 | **1nickibella1**: Lebkuchilla |
+| 18:36 | **MakaylaReed07**: Reindeer Dragon ×18 | **dummydum5555**: Ride-A-Pet Potion ×2 |
+| 18:36 | **cheese_swirlli**: Santasquatch ×6 | **goodman10043**: Ride-A-Pet Potion |
+| 18:36 | **MakaylaReed07**: Reindeer Dragon ×18 | **ItzSlima**: Fly-A-Pet Potion |
+| 18:36 | **baophuonghan**: Panda (R), Caramelgeist (M) | **dian_diW**: Pet Handler Pro Certificate |
+| 18:36 | **Shaqsoocool**: Strawberry Shortcake Bat Dragon (FR) ×2, Strawberry Hatchlings, Aurelicorn | **dannysniche**: Strawberry Shortcake Bat Dragon (NFR) |
+| 18:36 | **TheRataYTQueso2**: Turtle (NFR), Turtle (FR) ×14, Mini Pig (FR), Elephant (NFR), Kangaroo (NFR) | **KARABOCEKAM1**: Shadow Dragon (FR) |
+| 18:36 | **mira112709**: Ride-A-Pet Potion | **Shannyx_x**: Angelic Mistletroll ×12 |
+| 18:36 | **ContentOtter9075**: Flaming Fox (MFR), Turtle (FR), Munchkin Cat (R) | **aitana_aiii**: Arctic Fox (MFR) |
+| 18:36 | **Amikusiausia**: Pink Butterfly Wings, Ride-A-Pet Potion, Ezo Flying Squirrel (N), Mole (N), Snow Globe Box ×5 | **Engel924**: Golden Lettuce |
+| 18:36 | **mvuneco**: Polar Bear (MFR), Hare (MR), Chocolate Dutch Guinea Pig ×2 | **kaktusijag**: Cabbit (NFR) |
+| 18:36 | **xstar_lightz232**: Bready Necklace | **cj_hndsm**: Paint Sealer ×12 |
+| 18:36 | **mqlatim**: Witch's Caravan, Stocked Santa Sleigh | **cj_hndsm**: Paint Sealer ×2 |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
