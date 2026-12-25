@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 10:31 UTC by the scrape workflow._
+_Updated 2026-12-25 10:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 10:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 72,269 | 2026-12-25T10:30 |
-| elve | 45 | 81,525 | 2026-12-25T10:31 |
+| amvgg | 45 | 72,574 | 2026-12-25T10:41 |
+| elve | 45 | 82,097 | 2026-12-25T10:40 |
 
-## AMVGG completed trades: 220,104 total
+## AMVGG completed trades: 220,144 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 1,671 |
+| 2026-12-25 | 1,711 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 10:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:30 | **ferxfermary**: Sunrise Duckling, Golden Ladybug | **Star057127**: Ride-A-Pet Potion |
-| 10:30 | **not_bety1**: Crystal Egg ×18 | **mineko0i**: Ride-A-Pet Potion |
-| 10:30 | **Mandarinka_UvU**: Candicorn (R), Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×2 | **KotMonster7**: Cow (FR) |
-| 10:30 | **harina700000**: Pirate Hermit Crab, Emberlight, Kraken (R) | **FleurRolnd**: Ride-A-Pet Potion ×2 |
-| 10:30 | **itz_variksa**: Unicorn Horn | **sandouda222**: Flamingo (FR), Puppeteer Hand |
-| 10:26 | **aristonamar231**: Aurelicorn ×2 | **aha_3321**: Fairy Bat Dragon (FR) |
-| 10:26 | **Felix_itsnotme**: Chef Hat | **Tusk_xxd**: White Chef Hat |
-| 10:26 | **kawaiMiku11**: Chocolate Dutch Guinea Pig (N) | **al_isa122**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 10:26 | **iiSadMango**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Gemstone Egg | **dessertsanddrinks**: Spring Bunny Hood |
-| 10:26 | **wassupwithu**: Lebkuchilla (MFR), Latte Kitsune (R) | **LieuweGeerte07**: Turtle (FR) |
-| 10:26 | **Its_marmeladka0003**: Frost Fury (FR), Ride-A-Pet Potion ×3, Pet Handler Pro Certificate, Zodiac Minion Chick (R) | **8enjineji**: Aurelicorn |
-| 10:26 | **OofitOlly**: Balloon Unicorn (FR), Alpaca (NFR), Mini Pig (FR), Unicorn Horn, Ice Cream Cone Hat, Spring Bunny Nose | **Txskiicatzz**: Cabbit (MFR) |
-| 10:26 | **ellxsu**: Ride-A-Pet Potion | **marketkaaa_11**: Ginger Cat (M) |
-| 10:26 | **FishandChipsQwQ**: Evil Unicorn (FR), Mini Pig (FR), Arctic Reindeer (FR), Cow (FR), Kangaroo (FR) ×2 | **addAquaskycode2015**: Frost Dragon (FR) |
-| 10:26 | **adriel_24k**: Strawberry Tortle (R) | **Oreo_Sofija**: Aurelicorn (R), Golden Lettuce, Ride-A-Pet Potion |
+| 10:41 | **xiomara06279**: Fly-A-Pet Potion ×2, Firefly | **OdysseyPee**: Matcha Cat |
+| 10:41 | **Angelbite161lol**: Cabbit (FR), Pupcake (NR), Flash Weasel | **Iluvcatstheyarekool**: Strawberry Shortcake Bat Dragon (FR) |
+| 10:36 | **myAccountKLASSHO_MHE**: Chocolate Dutch Guinea Pig (FR), Ride-A-Pet Potion | **Its_Dolletta**: Christmas Pudding Pup (R) |
+| 10:36 | **whdydtjs**: Ride-A-Pet Potion | **marketkaaa_11**: Ezo Flying Squirrel ×18 |
+| 10:36 | **shy0_X**: Groundhog (R) | **Ctul2286**: Christmas Pudding Pup |
+| 10:36 | **Vxmptomato**: Pig (FR), Chick (N) | **anutik_awesome**: 2022 Birthday Party Horn |
+| 10:36 | **kirill543550**: Kangaroo (FR), Lebkuchilla (NFR), Lebkuchilla (R) | **PARAZITKA14888**: Turtle (FR) |
+| 10:36 | **kirill543550**: Kangaroo (FR), Fly-A-Pet Potion ×3, Pet Handler Pro Certificate | **hi8186571**: Turtle (FR) |
+| 10:36 | **Emidance14**: Ride-A-Pet Potion ×4 | **xXhell0kittyl0verXx6**: Groundhog |
+| 10:36 | **adoptmel781**: Axolotl (MFR), Fly-A-Pet Potion, Silverback Gorilla | **qakpnj**: Kangaroo (FR), Drake (N) |
+| 10:36 | **clalouetciedh**: Dragonfly ×18 | **TradewithSR**: Ride-A-Pet Potion |
+| 10:36 | **wassupwithu**: Elephant (FR), Border Collie, German Shepherd (NR), Pet Handler Pro Certificate | **Lyscras**: Cow (FR) |
+| 10:36 | **Miiluwe**: Harp Seal (N), Rain Cloud Hat, Bready Necklace, Ride-A-Pet Potion, Snowball Pug (N), Bunny Swirl, White Chef Hat, Yule Log Dog, Spring Bunny Nose | **marionetad0**: Siamese Cat |
+| 10:36 | **Ugg2888**: 2022 Birthday Cake | **anutik_awesome**: Matcha Cat (N) |
+| 10:36 | **ContentOtter9075**: Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Ride-A-Pet Potion | **Yiju0225**: Toaster Hat |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
