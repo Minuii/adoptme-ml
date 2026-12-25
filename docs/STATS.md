@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 02:26 UTC by the scrape workflow._
+_Updated 2026-12-25 02:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 02:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 55,624 | 2026-12-25T02:26 |
-| elve | 45 | 63,142 | 2026-12-25T02:25 |
+| amvgg | 45 | 55,822 | 2026-12-25T02:31 |
+| elve | 45 | 63,178 | 2026-12-25T02:31 |
 
-## AMVGG completed trades: 218,838 total
+## AMVGG completed trades: 218,867 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 405 |
+| 2026-12-25 | 434 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 02:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:21 | **Road_ToLeg**: 2D Kitty | **Mrbingo_O16**: Ride-A-Pet Potion |
-| 02:21 | **deadlife_inhell**: Strawberry Shortcake Bat Dragon (FR), Arctic Fox (R), Swan (NFR), Strawberry Penguin (R), Ice Cream Cone Hat, Fly-A-Pet Potion ×4 | **Marilynbrandt662**: Rainbow Maker |
-| 02:21 | **LyraFusion**: Crystal Egg ×18 | **juanitox646566**: Brown Springer Spaniel |
-| 02:21 | **hensij3n**: Tiny Wings ×2, Cotton Candy Hat | **jiyounnyang**: Unicorn Horn |
-| 02:21 | **strqwb3rriies**: Cow, Chihuahua (M) | **Brainrot_rebird**: Snow Monkey (MFR) |
-| 02:21 | **KitKat_435**: Moon Rabbit (MFR), Ride-A-Pet Potion ×3, Happy Duckling (N) | **strqwb3rriies**: S'mores Raccoon (MFR) |
-| 02:21 | **0n1yAlaina**: Ride-A-Pet Potion, Cow Loves This Sticker | **monte_mt3OwO**: Pink Dog (M), Blue Cat (M) |
-| 02:21 | **chapa4ka579**: Glyptodon ×8 | **the3reveng**: Fly-A-Pet Potion |
-| 02:21 | **lxlsoullxl**: Mecha Meow (MFR) | **Duckys_2026**: Lebkuchilla ×11 |
-| 02:21 | **Paipapaprapaa**: Lebkuchilla (MR) | **savage132709**: Sheeeeep (R), Unicorn (NFR), Reindeer Dragon (MFR), Queen Bee (FR) |
-| 02:21 | **Harp_seaaal**: Werewolf (FR) | **MinecraftPPXM**: Tilcayo |
-| 02:21 | **cotoncolector**: Pig (R), Unicorn, Retired Egg ×4, Admin Abuse Egg | **csg8r**: Aurelicorn |
-| 02:21 | **ixkIsaa**: Shiver Wolf (MFR), Ride-A-Pet Potion, Cotton Candy Hat | **deathhrosee**: Kitsune (MFR), Latte Kitsune (R) |
-| 02:21 | **Abaddon_Kisser666**: Goat (MFR), Ram (MR), 2022 Birthday Cupcake Shoes | **NathanPlayz83**: Strawberry Hatchlings (MFR) |
-| 02:21 | **dogtoafrostdragonz**: Aussie Egg, Dango Penguins (N) | **PixiePawsTrade**: Aurelicorn |
+| 02:31 | **cowicutesy**: Aurelicorn | **Marilynbrandt662**: Ranger Beaver (MFR) |
+| 02:31 | **Marilynbrandt662**: Arctic Dusk Dragon (NFR) | **AutoHasRisen**: Aurelicorn |
+| 02:31 | **Valethrus**: Strawberry Hatchlings (FR), Fly-A-Pet Potion, Pupcake (R), Grinmoire (M) | **Cdg91400**: Aurelicorn |
+| 02:31 | **Marilynbrandt662**: Hare (MR), Polar Bear (MFR), Silly Duck (MFR) | **M1SSZ4R1AH**: Aurelicorn (N), Aurelicorn ×7 |
+| 02:31 | **Katiebloxgaming2026**: Sloth, Tan Chow-Chow, Toasty Red Panda, Toxic Kaijunior, Wyvern, Australian Kelpie | **DwWsHZ_2003**: Ride-A-Pet Potion |
+| 02:31 | **necrofagos**: Arctic Reindeer (NFR), Cabbit (FR), Hare (NR) | **Marilynbrandt662**: Lion Cub (MFR), Pig (NR) |
+| 02:31 | **gvttedsouI**: Storm Condor (M) | **the3reveng**: Snow Globe Box ×15 |
+| 02:31 | **gvttedsouI**: Stygian Owl (M) | **the3reveng**: Snow Globe Box ×13 |
+| 02:31 | **Bexsnok507**: Hedgehog (FR), Hedgehog (F), Santa Hat, Dragon Breath Animated Sticker | **1TZPA1G3**: Crow (FR) |
+| 02:31 | **HEX4yov**: Ride-A-Pet Potion | **abhinoor11**: Pain au Chat ×7 |
+| 02:31 | **NerdeoKy**: Ride-A-Pet Potion | **RukkaaStore**: Ezo Flying Squirrel ×18 |
+| 02:31 | **tishpretty**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×7, Pet Handler Pro Certificate | **bebi_gerl0p0**: Aurelicorn (R) |
+| 02:31 | **phonky_phonkacc2**: Arctic Fox (FR) | **MILKY_GALAXYGUMMY**: Strawberry Hatchlings, Amami Rabbit (N), Leopard Cat (N) |
+| 02:31 | **layla_Marie456**: Ride-A-Pet Potion | **noemihgvgv**: Holly Moth ×18 |
+| 02:31 | **mdmdnkevsjsvaj**: Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR), Jester Dragon (FR) | **Livxhze**: Chocolate Dutch Guinea Pig (MFR), Dragonfruit Fox (MFR), Jellyfish |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
