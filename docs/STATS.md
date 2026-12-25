@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 07:45 UTC by the scrape workflow._
+_Updated 2026-12-25 07:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 07:45 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 66,653 | 2026-12-25T07:45 |
-| elve | 45 | 75,088 | 2026-12-25T07:45 |
+| amvgg | 45 | 66,997 | 2026-12-25T07:55 |
+| elve | 45 | 75,699 | 2026-12-25T07:55 |
 
-## AMVGG completed trades: 219,663 total
+## AMVGG completed trades: 219,684 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 1,230 |
+| 2026-12-25 | 1,251 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 07:45 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:45 | **Rodrifloo21**: Strawberry Hatchlings (MR) | **Hihey123456123**: Crow (FR), Munchkin Cat ×2, Shiver Wolf (M), Coyote (M), Dire Wolf (M), Fly-A-Pet Potion ×4, Cobra (R) |
-| 07:45 | **doluvie**: Summer Walrus | **TAPOK217**: Chihuahua |
-| 07:45 | **Catnio0**: Border Collie | **unixplode**: Aurelicorn (FR), Ride-A-Pet Potion |
-| 07:45 | **InfinityLuckx**: Mini Pig (FR) | **AT9EATE**: Aurelicorn (NFR) |
-| 07:45 | **Lovely191981**: Dalmatian (R), Goose (R) | **awhmeliqs**: Evil Unicorn (FR) |
-| 07:45 | **RukkaaStore**: Ezo Flying Squirrel ×18 | **Foddy_1**: Ride-A-Pet Potion |
-| 07:41 | **Lali1ana**: Siamese Cat (NFR), Candyfloss Chick | **qwertyy_xx01**: Cow (NFR), Ride-A-Pet Potion |
-| 07:41 | **KOTNKDASHA56**: Candyfloss Chick (R), Pig (R), Classic Trade Stand | **ONNYchiiwa**: Peppermint Penguin |
-| 07:41 | **lin_ox1**: Ride-A-Pet Potion, Fly-A-Pet Potion | **1seov**: Subzero Popsicle Bait ×9, Shiver Cone Bait ×9 |
-| 07:41 | **ii_Quinns**: Shark Puppy | **sjhaxbfieabzk**: Ride-A-Pet Potion ×12 |
-| 07:41 | **ririryry_rerehi**: Admin Abuse Egg, Throwback Egg | **ii_q0wtn**: Futuristic House |
-| 07:41 | **rybdsey**: Aurelicorn | **sincasts**: Majestic Pony, Haetyphoon, Latte Kitsune, Capricorn (FR), Dragonfruit Fox, Axolotl (R), Dango Penguins, Chocolate Chow-Chow ×2, Sushi Penguin, Chameleon |
-| 07:41 | **Yuzukezzy**: Evil Unicorn (R) | **Joehabibti**: Aurelicorn (N) ×2 |
-| 07:41 | **lizicast2323**: Copycat, Husky | **Bl00di3d_canines**: Glormy Leo, Cheetah |
-| 07:41 | **Chadreedpalmares07**: Strawberry Shortcake Bat Dragon (FR), Owlbear (NFR), Ride-A-Pet Potion | **evilcatsgomeow**: Orchid Butterfly |
+| 07:50 | **XlilaccsX**: Ride-A-Pet Potion ×2, Chocolate Dutch Guinea Pig | **realacckeira8v**: Arctic Dusk Dragon |
+| 07:50 | **tahliaa56**: Clover Cow (MFR) | **PartyBratJaylaaaa**: Dango Penguins (N) |
+| 07:50 | **MedlinXalt**: Strawberry Shortcake Bat Dragon (FR), Arctic Fox (R) | **enadalhade**: Rain Cloud Hat, 2022 Birthday Party Hat, 2022 Birthday Party Horn |
+| 07:50 | **dtOvsq**: Christmas Pudding Pup | **peachieskiwi**: Fly-A-Pet Potion ×2 |
+| 07:50 | **Foddy_1**: Goose (R) ×3, Arctic Fox (NR), Moose Calf (NFR), Fly-A-Pet Potion | **rejectwed**: Parrot (FR) |
+| 07:50 | **chacha_mincute**: Chocolate Chip Bat Dragon, Turkey, Cow Calf (N) | **pawispiwis**: Chocolate Chip Bat Dragon (FR) |
+| 07:50 | **Yiju0225**: Ride-A-Pet Potion | **pilot_1x2x**: Puffer Fish |
+| 07:50 | **s09op13**: Turtle (FR) | **kimjennieti34**: Aurelicorn (FR), Aurelicorn (R) |
+| 07:50 | **imperfectllly**: Hot Doggo | **1LYFIREX0**: Strawberry Hatchlings (NFR) |
+| 07:50 | **ii_Quinns**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **D4isy_mxx321**: Strawberry Hatchlings |
+| 07:50 | **PsychoBlueWolf**: Fly-A-Pet Potion | **qwmiia**: Pet Handler Pro Certificate |
+| 07:50 | **OnePieceLiveAction01**: Tilcayo, Sushi Penguin, Kiwi Kiwi, Alley Cat ×2, Snow Monkey, Mule, Chocolate Dutch Guinea Pig, Owlbear (R), Red Sand Dollar, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate, Chihuahua | **lalafan966**: Fairy Bat Dragon (FR) |
+| 07:50 | **aha_3321**: Candicorn (NR) | **Dad_TheGamer528**: Aurelicorn ×3, Ride-A-Pet Potion ×2 |
+| 07:50 | **pantalonefan**: Halloween Evil Dachshund (R), Leopard Cat, Ibis | **ikabackflip**: Ride-A-Pet Potion |
+| 07:50 | **TheGodx555**: Cow (FR) | **Jtariu**: Frost Fury (FR) ×2, Frost Fury (R), Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2, Merhorse (FR), Dolphin (R), Pig (R) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
