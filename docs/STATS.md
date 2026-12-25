@@ -1,20 +1,20 @@
 # Collected data
 
-_Updated 2026-12-25 21:41 UTC by the scrape workflow._
+_Updated 2026-12-25 21:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 68 | 2026-11-11T1036Z | 2026-12-25T0146Z |
-| amvgg | 174 | 2026-11-11T1036Z | 2026-12-25T2046Z |
+| amvgg | 175 | 2026-11-11T1036Z | 2026-12-25T2146Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 95,951 | 2026-12-25T21:41 |
-| elve | 45 | 108,658 | 2026-12-25T21:40 |
+| amvgg | 45 | 96,130 | 2026-12-25T21:45 |
+| elve | 45 | 108,675 | 2026-12-25T21:46 |
 
 ## AMVGG completed trades: 223,302 total
 
@@ -75,10 +75,11 @@ _Updated 2026-12-25 21:41 UTC by the scrape workflow._
 | 2026-12-25 01:25 | Holly Moth | neon fly ride | - | 0.8 |
 | 2026-12-25 01:25 | Holly Moth | neon no potion | - | 0.25 |
 
-## AMVGG value changes: 9,733 since 2026-06-02
+## AMVGG value changes: 9,734 since 2026-06-02
 
 | When (UTC) | Item | Changes |
 |---|---|---|
+| 2026-12-25 21:04 | Aurelicorn | Regular 0.09 → 0.085, Neon 0.37 → 0.35, Mega 1.525 → 1.45 |
 | 2026-12-25 14:18 | Angelic Mistletroll | Regular 0.0055 → 0.005, Neon 0.011 → 0.01, Mega 0.04 → 0.035 |
 | 2026-12-25 14:17 | Super Age-Up Potion | Item 0.035 → 0.04 |
 | 2026-12-25 14:16 | Elf Hat | Item 0.011 → 0.01 |
@@ -93,4 +94,3 @@ _Updated 2026-12-25 21:41 UTC by the scrape workflow._
 | 2026-12-25 14:14 | 2022 Birthday Party Hat | Item 0.165 → 0.1675 |
 | 2026-12-25 14:13 | Angel Wings | Item 0.205 → 0.21 |
 | 2026-12-25 14:13 | Halo | Item 0.23 → 0.235 |
-| 2026-12-25 14:13 | Rainbow Maker | Item 0.54 → 0.55 |

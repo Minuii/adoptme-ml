@@ -1197,3 +1197,4 @@
 {"id": "6b2e7ad427f127cc0e89283e", "itemName": "Elf Hat", "itemCategory": "PetWear", "previousItemValue": "0.011", "newItemValue": "0.01", "updatedAt": "2026-12-25T14:16:52.947Z"}
 {"id": "6b2e7ade27f127cc0e89283f", "itemName": "Super Age-Up Potion", "itemCategory": "Food", "previousItemValue": "0.035", "newItemValue": "0.04", "updatedAt": "2026-12-25T14:17:02.027Z"}
 {"id": "6b2e7b3227f127cc0e892840", "itemName": "Angelic Mistletroll", "itemCategory": "Pets", "previousRegularValue": "0.0055", "newRegularValue": "0.005", "previousNeonValue": "0.011", "newNeonValue": "0.01", "previousMegaValue": "0.04", "newMegaValue": "0.035", "updatedAt": "2026-12-25T14:18:26.933Z"}
+{"id": "6b2eda4027f127cc0e89284c", "itemName": "Aurelicorn", "itemCategory": "Pets", "previousRegularValue": "0.09", "newRegularValue": "0.085", "previousNeonValue": "0.37", "newNeonValue": "0.35", "previousMegaValue": "1.525", "newMegaValue": "1.45", "updatedAt": "2026-12-25T21:04:00.731Z"}
