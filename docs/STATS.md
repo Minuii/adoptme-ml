@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 09:11 UTC by the scrape workflow._
+_Updated 2026-12-25 09:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 09:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 69,521 | 2026-12-25T09:11 |
-| elve | 45 | 78,618 | 2026-12-25T09:10 |
+| amvgg | 45 | 69,682 | 2026-12-25T09:15 |
+| elve | 45 | 78,652 | 2026-12-25T09:16 |
 
-## AMVGG completed trades: 219,882 total
+## AMVGG completed trades: 219,890 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 1,449 |
+| 2026-12-25 | 1,457 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,6 +39,14 @@ _Updated 2026-12-25 09:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:16 | **z1_u1**: Turtle (FR) | **polina11562**: Undead Jousting Horse (FR) |
+| 09:16 | **nuceho**: Headless Horse (MFR), Tilcayo (R), Puptune (MR), Pet Handler Pro Certificate ×3, Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **Pugfan947**: Alpaca (R) |
+| 09:16 | **CadenChallenges**: Harp Seal, Reindeer Dragon ×4 | **ENNARD_010203**: Ride-A-Pet Potion |
+| 09:16 | **dianadonatlove**: Copycat, Strawberry Hatchlings (FR), Glormy Leo (R), Pet Handler Pro Certificate, Ride-A-Pet Potion | **qwxlied**: Kangaroo (FR) |
+| 09:16 | **Love_AnimeXxxxx**: Strawberry Hatchlings, Flash Weasel, S'mores Raccoon | **JakesomeNoize10**: Aurelicorn |
+| 09:16 | **music_4everr7**: Bat Dragon (FR), Cow (FR) | **deathhrosee**: Strawberry Shortcake Bat Dragon (MFR), Owl (NFR), Mini Pig (FR) |
+| 09:16 | **jauzyp**: Ride-A-Pet Potion ×2 | **Chxssxn**: Shiver Wolf (N) |
+| 09:16 | **affecting**: Dalmatian (FR) | **ba3gach2ka**: Turtle (FR) ×2 |
 | 09:11 | **Copyology**: Groundhog (N), Owlbear (NR), Candicorn (R), Ride-A-Pet Potion | **Rint0ru**: Hare (MFR) |
 | 09:06 | **Shr0binson**: Reindeer Dragon ×12 | **jauzyp**: Lebkuchilla |
 | 09:06 | **sehoois_girl**: Undead Jousting Horse (R), Jekyll Hydra (FR), Jellyfish | **s_coki**: Dalmatian (FR) |
@@ -46,14 +54,6 @@ _Updated 2026-12-25 09:11 UTC by the scrape workflow._
 | 09:06 | **cyberccr**: Turtle (NFR), Ride-A-Pet Potion | **Dolores_Sosolove**: Turtle (FR) ×2 |
 | 09:06 | **Ak246868**: Goose (R) | **iccsk_y**: Strawberry Shortcake Bat Dragon (FR) |
 | 09:06 | **avuiqi**: Aurelicorn | **ilove_amvgg**: Shiver Wolf (M) |
-| 09:06 | **im_Nastya123321**: Ride-A-Pet Potion | **hi8186571**: Mochi Meow ×4 |
-| 09:06 | **Vxmptomato**: Siamese Cat (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Feni_doberkon**: 2022 Birthday Cupcake Shoes, Toaster Hat |
-| 09:06 | **LLDoNiL**: Hot Doggo, Ride-A-Pet Potion ×7 | **dnei30fast**: Aurelicorn ×4 |
-| 09:06 | **realpdrilla1**: Brown Springer Spaniel (NR) | **lynagirl_xxx**: Candy Hare, Bunny Swirl, Ride-A-Pet Potion |
-| 09:06 | **everyoneloveztyler**: Halo, Tiny Wings | **hnzsqx**: Haetyphoon (MFR) |
-| 09:06 | **JakesomeNoize10**: Albino Bat (MFR), French Bulldog (MR), Snow Monkey (NFR) | **LUVS3MELON**: Flaming Fox (MFR) |
-| 09:06 | **mushromsubstrate**: Strawberry Hatchlings ×2 | **awita_92729**: Jester Dragon (NFR) |
-| 09:06 | **Maria_lutskia**: Halloween Evil Dachshund (MR), Ride-A-Pet Potion | **Yourfave_Max**: Lavender Dragon (NFR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
