@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 05:46 UTC by the scrape workflow._
+_Updated 2026-12-25 05:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 05:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 62,592 | 2026-12-25T05:45 |
-| elve | 45 | 70,679 | 2026-12-25T05:46 |
+| amvgg | 45 | 62,910 | 2026-12-25T05:55 |
+| elve | 45 | 71,193 | 2026-12-25T05:55 |
 
-## AMVGG completed trades: 219,360 total
+## AMVGG completed trades: 219,388 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 927 |
+| 2026-12-25 | 955 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 05:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:45 | **lveenorl**: Unicorn (NFR) | **BlockGiga305**: Fly-A-Pet Potion ×3 |
-| 05:45 | **dollcloud**: Strawberry Hatchlings (N) ×3, Strawberry Hatchlings ×2 | **xx_sunny2003**: Owl (FR) |
-| 05:45 | **XxChoco_WhitebunnyxX**: Tanuki (M), Dugong (M) | **fgfhhkjy**: Peachick (MFR) |
-| 05:45 | **silenceddfeelings**: Canadian Goose (MFR), Shark Puppy (FR) | **WillowpillowpiggyWL**: Ring-Tailed Lemur (NFR) |
-| 05:45 | **Sabanaoepd9**: Frost Dragon (FR) | **dawg1723**: Strawberry Shortcake Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (R), Chocolate Chip Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (R), Werewolf (R) |
-| 05:45 | **TheRealXTentacionXX**: Arctic Reindeer (NFR), Dog | **awepolarbear**: Aurelicorn (N), Aurelicorn ×4, Ride-A-Pet Potion ×3 |
-| 05:45 | **ilove_milkywayss**: Ride-A-Pet Potion ×6 | **melynagamer3**: Ice Cream Cone Hat |
-| 05:45 | **jetty9325**: Ride-A-Pet Potion | **sugardollzs**: Crystal Egg ×18 |
-| 05:45 | **Reveknalt1**: Dragonfly ×18 | **Trading_Avmgg**: Ride-A-Pet Potion |
-| 05:45 | **ItssLizz00**: Caelum Cervi (MFR), Frostbite Cub (MFR), Pretty Pony (MFR), Yeti (MR), Black Macaque (M), Pupcake (M) | **Marilynbrandt662**: Strawberry Hatchlings (MFR) |
-| 05:45 | **Torporxx**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings ×2 | **noob1962963**: Dalmatian (FR) |
-| 05:45 | **LIKAN_0410**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Torporxx**: Aussie Egg |
-| 05:45 | **cotoncolector**: Shark Puppy | **cookiesgirl1122345**: Aurelicorn |
-| 05:45 | **little_giant03**: Owlbear (NR), Pancake Stack | **hqt7fw**: German Shepherd (MFR) |
-| 05:45 | **jay_jay1047**: Ride-A-Pet Potion | **wsgxlucyy**: Paint Sealer ×13 |
+| 05:55 | **kitty_cat5335**: Fairy Bat Dragon (FR), Strawberry Hatchlings, Ginger Cat (M) | **Rosalilagu**: Strawberry Hatchlings (NFR) |
+| 05:55 | **zxl0106**: Cow (FR), Fly-A-Pet Potion | **j3hr5**: Chocolate Chip Bat Dragon (FR) |
+| 05:55 | **JaslynSalvatore**: Santa Hat | **zxl0106**: Christmas Pudding Pup (R) |
+| 05:55 | **sysstemofadownn**: Munchkin Cat (MFR) | **NaLuJoa2**: Unicorn Horn, Munchkin Cat (N), Border Collie (FR), Moon Rabbit (MFR), Spring Bunny Hood, Fly-A-Pet Potion, Spring Bunny Feet, Ride-A-Pet Potion |
+| 05:55 | **CatFace0810**: Alpaca (N), Bunny Swirl (M) | **BarbieDaisy6**: Werewolf (MFR) |
+| 05:55 | **alisawwou**: Nessie (NFR), Copycat (R), Aestus | **Candy_Cats73**: Turtle (FR) |
+| 05:55 | **RukkaaStore**: Ride-A-Pet Potion ×5 | **mxruth01**: Angelic Mistletroll (M) |
+| 05:55 | **ELL4SV1BEY**: Zombie Wolf (MFR), Ride-A-Pet Potion ×2, Emberlight | **uianshu**: Turtle (FR) |
+| 05:55 | **bunniidollyy**: Unicorn Horn | **Emi_Waff**: 2022 Birthday Cupcake Shoes, Ride-A-Pet Potion |
+| 05:55 | **coolbarelygrace**: Aurora Fox (NR) | **kittenslovetunaa**: Aurelicorn (FR) |
+| 05:55 | **unicornioflorlindo**: Fallow Deer (R), Harp Seal, Cake Friend (R), Spring Bunny Hood, Bready Necklace, Butter Knife | **kunneshc**: Candicorn |
+| 05:55 | **fatnekoi**: Snowy Walrus (M) ×11 | **dnei30fast**: Aurelicorn |
+| 05:55 | **fatnekoi**: Angelic Mistletroll (M) ×3 | **dnei30fast**: Aurelicorn |
+| 05:55 | **depoxxxx0**: Frost Phoenix, Thinking Hat | **ziah_yvanna**: Fly-A-Pet Potion |
+| 05:55 | **Abaddon_Kisser666**: Cryptid, Goth Shoes, Banana Hat, Butter Knife ×2, Ice Cream Heels ×2 | **lavamanos88**: Chocolate Chip Bat Dragon (NFR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
