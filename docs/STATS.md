@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 00:01 UTC by the scrape workflow._
+_Updated 2026-12-25 00:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,13 +13,14 @@ _Updated 2026-12-25 00:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 50,152 | 2026-12-25T00:01 |
-| elve | 45 | 57,224 | 2026-12-25T00:01 |
+| amvgg | 45 | 50,569 | 2026-12-25T00:11 |
+| elve | 45 | 57,778 | 2026-12-25T00:10 |
 
-## AMVGG completed trades: 218,433 total
+## AMVGG completed trades: 218,483 total
 
 | Day (UTC) | Trades |
 |---|---|
+| 2026-12-25 | 50 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -33,27 +34,26 @@ _Updated 2026-12-25 00:01 UTC by the scrape workflow._
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
 | 2026-12-12 | 6,652 |
-| 2026-12-11 | 5,388 |
 
 ### Latest 15
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:55 | **Flutterieshyy**: Owl (FR), Kangaroo (R) | **RuLinG_Edits**: Cow (FR) ×4, Turtle (FR) ×3 |
-| 23:55 | **AlisaQwenl**: Retired Egg ×18 | **9mikoo9**: Pupcicle |
-| 23:55 | **kreker0900**: Paint Sealer ×16 | **Jqwuop**: Ride-A-Pet Potion |
-| 23:55 | **mywhimsy**: Arctic Reindeer (NFR), Albino Monkey (FR), Kangaroo (FR), Turtle (NFR), Cow (FR) ×2, Frost Fury (NFR), Shrew (R) | **o0age**: Frost Dragon (FR) |
-| 23:55 | **Anya_131418**: Unicorn | **Fearless2alt3**: Ride-A-Pet Potion |
-| 23:55 | **lacecqt**: Ride-A-Pet Potion | **unixplode**: Ezo Flying Squirrel (M) |
-| 23:55 | **narcicil654**: Albino Monkey (FR) ×2, Kangaroo (FR) ×2, Cabbit (R), Mermicorn, Strawberry Penguin (FR), Chocolate Dutch Guinea Pig | **PozziBroihs**: Crow (FR) |
-| 23:55 | **Dima_98909**: Goose, Goose (FR), Strawberry Shortcake Bat Dragon (FR) ×2, Cow (FR), Cow (R), Siamese Cat (FR), Siamese Cat, Kangaroo (FR), Kangaroo (R), Candicorn (FR), Candicorn (R), Unicorn (MR) | **PozziBroihs**: Giraffe (FR) |
-| 23:55 | **donnotinteract**: Pig (R), Bready Necklace | **BRATZZZZZX**: Spring Bunny Nose, Spring Bunny Feet ×4, Pancake Stack, Tutu |
-| 23:55 | **Realmilky_Mary**: Balloon Unicorn (FR), Aurelicorn (N), Spring Bunny Hood | **Alexa183199**: Owl (FR) |
-| 23:55 | **Fayleza**: Goldhorn (MFR), Banana Plush | **RaccoonClawss**: Aurelicorn ×2 |
-| 23:55 | **0MGXALIS**: Burger Bear (MFR) | **L_person21**: Ice Cream Hermit Crab (NR) |
-| 23:55 | **auntiexleah**: Albino Monkey (MFR) | **Marilynbrandt662**: Lion (MFR) |
-| 23:55 | **AL1C3W0RLDD**: Candicorn (FR) ×2, Candicorn (R), Candicorn, Pig (NFR), Groundhog (R), Phoenix (NFR) | **PozziBroihs**: Evil Unicorn (FR) |
-| 23:55 | **lamiapatata150209**: Dango Penguins | **vika_4kafili**: Mule |
+| 00:11 | **Amvvgg1day**: Castle Hermit Crab (M), Golden Lettuce | **Levi_44408**: Aurelicorn |
+| 00:11 | **HO_B3LOM**: Lion Cub (R), Fly-A-Pet Potion, Ride-A-Pet Potion, Snowshoe Hare (N) | **CloudiiDreamerx**: Frost Unicorn (R) |
+| 00:11 | **blessedconnections**: Lebkuchilla, Cattuccino (M), Billy Goat | **okidokischoki24**: Angelic Mistletroll (M) |
+| 00:11 | **Maritza_seok**: Dalmatian (FR), Goose (R), Cow (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **Behheds**: Giant Panda (FR) |
+| 00:11 | **Kriss_LOVE2637**: Ride-A-Pet Potion | **frozenVIK**:  |
+| 00:11 | **forto04111**: Owl (FR), Chocolate Chip Bat Dragon (FR), Munchkin Cat (NFR), Pink Cat (NFR), Kangaroo (FR), Ghost Dog (MFR), Shark Puppy (R), Munchkin Cat, Tiny Wings, Toaster Hat, Phantom Dragon (F) | **crytpfinalboss**: Giraffe (FR) |
+| 00:11 | **maryaltacc_02**: Cow (FR), Tilcayo | **DOdoubleGnumber1**: Goose (FR) |
+| 00:11 | **Sacredkira7934**: Silverback Gorilla (MFR) ×12 | **Shhdhehdneirjndnd**: Orchid Butterfly (MFR) |
+| 00:11 | **HannaMontanasing**: Candicorn (MFR), Majestic Pony (MFR), Siamese Cat | **NathanPlayz83**: Pink Cat (MFR), Tortuga de la Isla (MFR) |
+| 00:11 | **jArYnAa**: Owl (FR) | **DodyThePro54**: Cow (FR), Turtle (FR), Turtle (R), Kangaroo (FR) ×4, Albino Monkey (FR), Candicorn (R) |
+| 00:11 | **stanizumikyouka**: Chihuahua (M), Ice Cream Cone Hat | **genie12345genie**: Aurelicorn |
+| 00:11 | **Buflinne**: Purrowl ×2 | **Ameliexki**: Reindeer Dragon |
+| 00:11 | **Cinzsins**: Bat Dragon (FR) | **Elal2932**: Haetae (NFR), Parrot (FR), Copycat (MFR), Queen Bee Slippers, Mule (MFR), Cow (FR), Unicorn Horn ×3, 2022 Birthday Party Hat |
+| 00:11 | **deathhrosee**: Strawberry Shortcake Bat Dragon (NFR), Latte Kitsune (FR), Chameleon (FR) | **playsfordays05**: Rainbow Maker, Angel Wings |
+| 00:11 | **iigr1z2ly**: Owl (FR), Crow (FR), Shark Puppy (NFR), Goose (NFR), Candyfloss Chick (R) | **disparadact**: Balloon Unicorn (NFR) |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
