@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 17:01 UTC by the scrape workflow._
+_Updated 2026-12-25 17:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 17:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 85,629 | 2026-12-25T17:01 |
-| elve | 45 | 97,190 | 2026-12-25T17:01 |
+| amvgg | 45 | 85,971 | 2026-12-25T17:11 |
+| elve | 45 | 97,700 | 2026-12-25T17:10 |
 
-## AMVGG completed trades: 221,675 total
+## AMVGG completed trades: 221,694 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 3,242 |
+| 2026-12-25 | 3,261 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 17:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:01 | **cxltwaste**: Strawberry Tortle (MFR), Strawberry Shortcake Bat Dragon (FR) | **KARABOCEKAM1**: Frost Dragon (FR) |
-| 17:01 | **hunterwarrior378**: Strawberry Tortle (M) | **snyyyp**: Strawberry Tortle ×16 |
-| 17:01 | **LIKAN_0410**: Lebkuchilla (N) ×3, Christmas Pudding Pup (NR) ×2 | **CEMEH_HOCKOB**: Cow (FR) |
-| 17:01 | **000200AMS**: Ride-A-Pet Potion ×2 | **dian_diW**: Pet Handler Pro Certificate |
-| 17:01 | **maks070706**: Arctic Fox (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **Adop_mi03112**: Aurelicorn (FR) |
-| 17:01 | **cuentasvacas4**: Arctic Fox (R), Ram (NR) | **sunnycap8**: Aurelicorn (FR), Ride-A-Pet Potion ×6 |
-| 17:01 | **Aeonne1380**: Unicorn Horn, Spring Bunny Nose, Spring Bunny Feet | **ykaylx**: Harp Seal (MFR) |
-| 17:01 | **Vitalina2384**: Owlbear (FR) | **renakaka1l**: Tiny Whiskerpips (M) |
-| 17:01 | **cary1621**: Cabbit (FR), Puffer Fish, Harp Seal, Gemstone Egg | **tyviull**: Strawberry Shortcake Bat Dragon (FR) |
-| 17:01 | **SemmyWither**: Copycat | **PixelBolt7455**: Pet Handler Pro Certificate ×3 |
-| 17:01 | **dontRec0mend**: Chick (R) | **vfmduc**: Red Squirrel |
-| 17:01 | **XzNovaLoDragonOzX53**: Owl (FR), Aurelicorn ×5, Mechapup (FR), Vampire Dragon (FR), Fly-A-Pet Potion | **crytpfinalboss**: Frost Dragon (FR) |
-| 17:01 | **Penutbutter1567**: Tiny Whiskerpips (N) | **MapleLull**: Ride-A-Pet Potion |
-| 17:01 | **C0PHYAK**: Ride-A-Pet Potion ×11, Pet Handler Pro Certificate | **KotMonster7**: Munchkin Cat |
-| 17:01 | **Fxderchen2**: Jester Dragon | **MiaLillyalt67**: Ride-A-Pet Potion ×4 |
+| 17:06 | **rw9lx1**: Angelic Mistletroll ×12 | **dwqnimeow**: Ride-A-Pet Potion |
+| 17:06 | **ii_xuytr**: Wood Pigeon (N), Pet Handler Pro Certificate | **ewnessa6**: Pig (FR) |
+| 17:06 | **Xxx6d2o7vxxX**: Husky | **rvsca_l**: Harp Seal |
+| 17:06 | **Hotaruqxs**: Peppermint Penguin, Ride-A-Pet Potion ×3 | **CloudzAndChaos**: Cow (R) |
+| 17:06 | **wonheeiixe**: Fly-A-Pet Potion | **partynextd1oor**: Harp Seal, Paint Sealer ×2 |
+| 17:06 | **Amelia_another**: Happy Duckling (MFR), Cake Friend (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Cinzsins**: Mule (MFR) |
+| 17:06 | **clumsibunsi**: Ice Cream Cone Hat | **partynextd1oor**: Heart Stroller |
+| 17:06 | **DeffnotLIV_8**: Aurelicorn, Strawberry Hatchlings ×4 | **horusbo111**: Strawberry Shortcake Bat Dragon (FR), Pet Handler Pro Certificate, Ride-A-Pet Potion |
+| 17:06 | **Machaddkkj**: Tiny Whiskerpips ×5 | **MapleLull**: Ride-A-Pet Potion |
+| 17:06 | **vincecarlthe1**: Pig (FR) | **gettingmydps_am**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
+| 17:06 | **pexchx_lynn**: Galapagos Sea Lion (M), Puma (M) | **stesh_q**: Ride-A-Pet Potion |
+| 17:06 | **KPACNBA4056**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Donkey (MR), King Bee (R), Albino Bat (R), Sloth (R), Dog (MR), Bullfrog (NR), Gemstone Egg, Preppy Capuchin Monkey | **cosa_azul**: Frostbite Bear (R) |
+| 17:06 | **lolcryabtit6767**: Unicorn Horn | **cuteesyyxzooe**: Copycat (N) |
+| 17:06 | **Gyuta003**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **00cute_froggy00**: Cupid Dragon (FR) |
+| 17:06 | **Girl_love951**: Lebkuchilla (N), Fly-A-Pet Potion ×5, Pet Handler Pro Certificate ×9, Ride-A-Pet Potion ×2 | **missdashalike2007**: Munchkin Cat (NR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
