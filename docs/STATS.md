@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 20:26 UTC by the scrape workflow._
+_Updated 2026-12-25 20:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 20:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 93,249 | 2026-12-25T20:26 |
-| elve | 45 | 105,387 | 2026-12-25T20:25 |
+| amvgg | 45 | 93,415 | 2026-12-25T20:31 |
+| elve | 45 | 105,442 | 2026-12-25T20:31 |
 
-## AMVGG completed trades: 222,892 total
+## AMVGG completed trades: 222,898 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 4,459 |
+| 2026-12-25 | 4,465 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,6 +39,12 @@ _Updated 2026-12-25 20:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 20:31 | **Babyofy5**: Naughty Mistletroll ×2, Ice Wolf ×2, Albino Gorilla | **Dianatorgoo**: Strawberry Hatchlings |
+| 20:31 | **Ddwkfmr**: Bat Dragon (M) ×2 | **Aminapro111222**: Giraffe (FR), Giraffe (NFR), Giraffe (MFR), Frost Dragon (FR), Frost Dragon (NFR), Frost Dragon (MFR), Shadow Dragon (FR), Shadow Dragon (NFR), Shadow Dragon (MFR), Owl (FR), Owl (NFR), Owl (MFR), Balloon Unicorn (FR) ×2 |
+| 20:31 | **ariadna_grey**: Fly-A-Pet Potion ×2, Boohoo (M), Ride-A-Pet Potion ×2, Alien Eyes Hat, Spring Bunny Nose | **calm_moon2848**: Aurelicorn |
+| 20:31 | **kokoroganao**: African Wild Dog (FR), Evil Unicorn (MFR), Aurelicorn (NFR), Aurelicorn | **drewasmile**: Cryptid (MFR) |
+| 20:31 | **Tiana_gamerT**: Blazing Lion (R), Lunar Moon Bear | **RILPLUS**: Mini Pig (R), Chocolate Chip Bat Dragon (FR), Kangaroo (FR) |
+| 20:31 | **Irislikesyoufr**: Ride-A-Pet Potion | **sweetlittlegf**: Cherry Blossom Flower Sticker ×2, Cherry Blossom Tree Sticker ×2, Round Fallow Deer Sticker, Cow Loves This Sticker |
 | 20:26 | **Lupaeis**: Koi Carp (N), Seahorse (N) | **LaLas_2009**: Mr. Whiskerpips (N) |
 | 20:26 | **m_a122712**: Ranger Beaver | **KsyushaBelova**: Santasquatch ×5 |
 | 20:26 | **CEMEH_HOCKOB**: Ride-A-Pet Potion ×2 | **SafiyaKwt**: Propeller Hat |
@@ -48,12 +54,6 @@ _Updated 2026-12-25 20:26 UTC by the scrape workflow._
 | 20:26 | **trectororiginal**: Reindeer Dragon ×15 | **peachycat107**: Sushi Penguin, Kirin (M) |
 | 20:26 | **superrcricchio**: Tiny Whiskerpips ×7, Santasquatch | **edelinliu**: Lebkuchilla |
 | 20:26 | **OFFLINExHEREE**: Octopus (NR), Elasmosaurus (N), Pink Dog (N) | **j2v73r**: Santa Hat |
-| 20:26 | **Swilure**: Crow (FR) | **macystropics**: Strawberry Hatchlings (M), Strawberry Hatchlings, Fly-A-Pet Potion |
-| 20:26 | **TracyPierce85644**: Hot Doggo (NFR), Groundhog (NFR) | **Extraalt_forval**: Cryptid (FR), 2022 Birthday Cake |
-| 20:26 | **m2gG8**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **CharaSouls521**: Aurelicorn |
-| 20:26 | **liofe1**: Ermine, Bready Necklace | **aittekanashiine**: Ride-A-Pet Potion |
-| 20:26 | **Frizabrkk**: Crystal Egg ×18 | **Leahisnotfound**: Ride-A-Pet Potion, Cat |
-| 20:26 | **kittykatloverrr1**: Lebkuchilla ×2 | **SafiyaKwt**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
