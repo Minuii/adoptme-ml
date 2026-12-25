@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 19:11 UTC by the scrape workflow._
+_Updated 2026-12-25 19:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 19:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 90,408 | 2026-12-25T19:11 |
-| elve | 45 | 102,261 | 2026-12-25T19:11 |
+| amvgg | 45 | 90,566 | 2026-12-25T19:15 |
+| elve | 45 | 102,315 | 2026-12-25T19:16 |
 
-## AMVGG completed trades: 222,439 total
+## AMVGG completed trades: 222,473 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 4,006 |
+| 2026-12-25 | 4,040 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 19:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:06 | **abrilxd244**: Lebkuchilla, Horse (R) | **BunnyspSprinkles**: Ezo Flying Squirrel (M) |
-| 19:06 | **en20205**: Jellyfish (NFR), Copycat (N), Unicorn Backpack, Werewolf (R) | **HyperEdwin620**: Glormy Leo (MFR) |
-| 19:06 | **UnLego_Inocente**: Tiny Whiskerpips ×6 | **voidfaiiryxo**: Ride-A-Pet Potion |
-| 19:06 | **Cluvdi4**: Alpaca | **TANSKlN**: Chocolate Dutch Guinea Pig (MFR), Ice Cream Cone Hat |
-| 19:06 | **UnLego_Inocente**: Tiny Whiskerpips ×6, Moon Egg | **moxlls**: Ride-A-Pet Potion |
-| 19:06 | **UnLego_Inocente**: Tiny Whiskerpips ×7 | **Kathleen_Zero1094**: Ride-A-Pet Potion |
-| 19:06 | **MatinBoring**: Gingerbread Reindeer (N) | **pizzatree5**: Ride-A-Pet Potion |
-| 19:06 | **JasperCJ161**: Alpaca, Sushi Penguin | **0XPotatoesX0**: Puffer Fish (M), Sakura Spirit (NFR) |
-| 19:06 | **so_imJoys**: Fly-A-Pet Potion | **jzmeenkathebben**: Dango Penguins, Snow Owl, Easter Bunny |
-| 19:06 | **Unicornfav_animal**: Parrot (FR), Midnight Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Purrowl (N) | **Bucksa5**: Evil Unicorn (FR), Goose (R), Sugar Glider (FR) |
-| 19:06 | **kaltainxo**: Bison (M) | **XxMaxyymaxX**: Tiny Whiskerpips ×3 |
-| 19:06 | **tinkermate**: Ride-A-Pet Potion ×2 | **Varenik_zabivnoi**: Frost Phoenix |
-| 19:06 | **itsGabriel_lucky682**: Reindeer Dragon ×14 | **1SunHee1**: Lebkuchilla |
-| 19:06 | **Sonya171475**: Ring-Tailed Lemur (R) | **missdashalike2007**: Pet Handler Pro Certificate ×2 |
-| 19:06 | **ReoPoji**: Snowy Fox ×2 | **xItzBirdTamerx**: Santasquatch ×9 |
+| 19:15 | **Sonic_678899**: Strawberry Hatchlings | **Str3amN0va2024**: Lebkuchilla ×8 |
+| 19:15 | **Rosalilagu**: Ginger Cat (M), Black Tiger (M) | **dian_diW**: Ride-A-Pet Potion |
+| 19:15 | **MayMayMayGirl**: Lion Cub (NFR) | **soulbnni**:  |
+| 19:15 | **imac_1425**: Flaming Fox (MFR), Ride-A-Pet Potion, Ghost (MFR) | **anngee**: Alpaca (R) |
+| 19:15 | **AvokadoJFKfanat**: Owl (FR) | **Sillymeow326**: Evil Unicorn (NFR), Fly-A-Pet Potion ×6, Pet Handler Pro Certificate, Ratatoskr (M), Ride-A-Pet Potion ×9 |
+| 19:15 | **SnowChannel_yt**: Kiwi Kiwi ×2 | **bruceee707**: Ride-A-Pet Potion |
+| 19:15 | **bikegirl79**: Water Rabbit (N) | **Chancey_Kawaii**: Ride-A-Pet Potion ×3 |
+| 19:15 | **fairydaisy51**: Munchkin Cat (NR), Goldhorn (MFR) | **xXNorthenlightX**: Aurelicorn (NFR) |
+| 19:15 | **bikegirl79**: Golden Egg, Mrs. Whiskerpips (N) ×2, Ribbon Seal (R) | **mo2752401**: Ride-A-Pet Potion |
+| 19:15 | **blackwing429**: Ride-A-Pet Potion ×2, Spring Bunny Feet, Chef Hat, Husky, White Sand Dollar, Tiny Whiskerpips ×10, Yeti, Binturong | **Hellokittyfan3192**: Aurelicorn |
+| 19:15 | **emmaaaaxl**: Snow Globe Box ×18 | **panch_008**: Ride-A-Pet Potion |
+| 19:15 | **Tedi3113**: Turtle (FR), Fly-A-Pet Potion ×6 | **Djsjfjdndj**: Cow (FR) |
+| 19:15 | **ammadOwO2**: Hare (MFR), Hare (MR), Goose, Goose (FR), Mini Pig (FR), Kangaroo (FR), Border Collie, Unfortunate Eyelashes | **kokoMiddleman**: Frost Dragon (FR) |
+| 19:15 | **Bl31Z_01**: Turtle (FR) | **ronsjhemel23**: Aurelicorn (FR) ×2 |
+| 19:15 | **AdoptMe_pro6969**: Tree Frog (N), Clockwork Mouse (N), Teddy Bear Friend (N), Pom Pom Lemming (N), Gingerbread Friend (N), Crimson Cape (N), Holly Moth (N) | **bu_altacct727**: Dango Penguins |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
