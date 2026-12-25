@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 19:16 UTC by the scrape workflow._
+_Updated 2026-12-25 19:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 19:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 90,566 | 2026-12-25T19:15 |
-| elve | 45 | 102,315 | 2026-12-25T19:16 |
+| amvgg | 45 | 90,946 | 2026-12-25T19:26 |
+| elve | 45 | 102,947 | 2026-12-25T19:25 |
 
-## AMVGG completed trades: 222,473 total
+## AMVGG completed trades: 222,537 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 4,040 |
+| 2026-12-25 | 4,104 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 19:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:15 | **Sonic_678899**: Strawberry Hatchlings | **Str3amN0va2024**: Lebkuchilla ×8 |
-| 19:15 | **Rosalilagu**: Ginger Cat (M), Black Tiger (M) | **dian_diW**: Ride-A-Pet Potion |
-| 19:15 | **MayMayMayGirl**: Lion Cub (NFR) | **soulbnni**:  |
-| 19:15 | **imac_1425**: Flaming Fox (MFR), Ride-A-Pet Potion, Ghost (MFR) | **anngee**: Alpaca (R) |
-| 19:15 | **AvokadoJFKfanat**: Owl (FR) | **Sillymeow326**: Evil Unicorn (NFR), Fly-A-Pet Potion ×6, Pet Handler Pro Certificate, Ratatoskr (M), Ride-A-Pet Potion ×9 |
-| 19:15 | **SnowChannel_yt**: Kiwi Kiwi ×2 | **bruceee707**: Ride-A-Pet Potion |
-| 19:15 | **bikegirl79**: Water Rabbit (N) | **Chancey_Kawaii**: Ride-A-Pet Potion ×3 |
-| 19:15 | **fairydaisy51**: Munchkin Cat (NR), Goldhorn (MFR) | **xXNorthenlightX**: Aurelicorn (NFR) |
-| 19:15 | **bikegirl79**: Golden Egg, Mrs. Whiskerpips (N) ×2, Ribbon Seal (R) | **mo2752401**: Ride-A-Pet Potion |
-| 19:15 | **blackwing429**: Ride-A-Pet Potion ×2, Spring Bunny Feet, Chef Hat, Husky, White Sand Dollar, Tiny Whiskerpips ×10, Yeti, Binturong | **Hellokittyfan3192**: Aurelicorn |
-| 19:15 | **emmaaaaxl**: Snow Globe Box ×18 | **panch_008**: Ride-A-Pet Potion |
-| 19:15 | **Tedi3113**: Turtle (FR), Fly-A-Pet Potion ×6 | **Djsjfjdndj**: Cow (FR) |
-| 19:15 | **ammadOwO2**: Hare (MFR), Hare (MR), Goose, Goose (FR), Mini Pig (FR), Kangaroo (FR), Border Collie, Unfortunate Eyelashes | **kokoMiddleman**: Frost Dragon (FR) |
-| 19:15 | **Bl31Z_01**: Turtle (FR) | **ronsjhemel23**: Aurelicorn (FR) ×2 |
-| 19:15 | **AdoptMe_pro6969**: Tree Frog (N), Clockwork Mouse (N), Teddy Bear Friend (N), Pom Pom Lemming (N), Gingerbread Friend (N), Crimson Cape (N), Holly Moth (N) | **bu_altacct727**: Dango Penguins |
+| 19:26 | **Squid_GamerS11**: Peppermint Penguin (MFR), Frostbite Bear (MFR), Peppermint Penguin (N), Parrot (FR), Crocodile (FR) | **simbgnst**: Giraffe (NFR) |
+| 19:26 | **YuroMiyuk1**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×4, Fly-A-Pet Potion, Dog | **G0RDATRABA**: Mini Pig |
+| 19:26 | **Dolli1126**: Cryptid (FR), Pig (R) | **Zaicastor**: Cow (NFR), Irish Water Spaniel (NFR) |
+| 19:26 | **cuentasvacas4**: Goose (R) | **Tizzyzxh**: Aurelicorn ×4 |
+| 19:26 | **YuiNotFound_22**: Ride-A-Pet Potion ×4, Cat | **hanna3x3montanna**: Tiny Whiskerpips (M) |
+| 19:26 | **lambpris**: Aurelicorn (R), Aurelicorn | **challenge_orchidlol**: Unicorn Horn |
+| 19:26 | **Akikoshail**: Tiny Whiskerpips | **Bunnyyfluttershy**: Angelic Mistletroll, Reindeer Dragon |
+| 19:26 | **abrilxd244**: Lebkuchilla, Sasquatch (NR) | **Bunnyyfluttershy**: Ride-A-Pet Potion ×2 |
+| 19:26 | **Gribj1**: Axolotl (FR) | **Aguiemiliano6**: Long Ermine Sticker, Paint Sealer ×2 |
+| 19:26 | **Siren_AriaBlaze**: Candyfloss Mega Neon Paint | **rose1237cool**: Candy Cane Mega Neon Paint |
+| 19:26 | **TheRataYTQueso2**: Kangaroo (NFR) ×3, Cow (FR) ×3, Cow (R) ×2, Alpaca, Shrew (N), Elephant (FR), Fly-A-Pet Potion ×2 | **kokoMiddleman**: Giraffe (FR) |
+| 19:26 | **sofa474689**: Tiny Whiskerpips (M) | **AKI10PLAY**: Ride-A-Pet Potion ×5 |
+| 19:26 | **silvergrillx**: Clockwork Mouse ×17 | **OHMY_GYUATT**: Pom Pom Lemming ×8 |
+| 19:26 | **ShAdow_Blue2021**: Angelic Mistletroll ×7 | **Nikaa_Milka**: Ride-A-Pet Potion |
+| 19:26 | **monstrannn**: Ride-A-Pet Potion, Royal Palace Spaniel (R) | **zalsskw**: Mr. Whiskerpips (N) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
