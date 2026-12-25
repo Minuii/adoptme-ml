@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 05:26 UTC by the scrape workflow._
+_Updated 2026-12-25 05:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 05:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 61,892 | 2026-12-25T05:26 |
-| elve | 45 | 70,184 | 2026-12-25T05:25 |
+| amvgg | 45 | 62,073 | 2026-12-25T05:31 |
+| elve | 45 | 70,213 | 2026-12-25T05:31 |
 
-## AMVGG completed trades: 219,312 total
+## AMVGG completed trades: 219,313 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 879 |
+| 2026-12-25 | 880 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,6 +39,7 @@ _Updated 2026-12-25 05:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:31 | **Emillysnowcat6**: Golden Penguin | **whimpaw**: Frosty Glow Mega Neon Paint |
 | 05:26 | **Sankup928**: Haetae (FR) | **Kaia_KayL**: Aurelicorn ×9 |
 | 05:26 | **iiCuque**: Turtle (NFR) | **LOVE_LANKYBOX2011**: Mini Pig (FR) |
 | 05:26 | **2raw2eat**: Owl (FR) | **yeetimaheadout7**: Munchkin Cat, Strawberry Shortcake Bat Dragon (R) ×2, Alpaca (FR), Cow, 2022 Birthday Party Hat, Arctic Fox |
@@ -53,7 +54,6 @@ _Updated 2026-12-25 05:26 UTC by the scrape workflow._
 | 05:21 | **bounddbyyribbonss**: Lebkuchilla | **sugardollzs**: Crystal Egg ×18 |
 | 05:21 | **amvggtradinggg**: Oakee Wizard (M), Tealwood Monster (M) ×2, Grinmoire (M), Gumball Caterpillar (M), Rainbow Trout (M) ×2, Seafoam Butterfly (M), Skunk (M), Unicorn Ducky (M) ×2, Jumpscare (M), Dirty Ducky (M), Flying Fish (MR), Ratatoskr (MFR) | **4ssure**: Firefly (MFR) |
 | 05:21 | **4ssure**: Chocolate Dutch Guinea Pig (MFR), Swan (NFR) | **NOBIIIEEE11**: Cow (FR) |
-| 05:21 | **NaLuJoa2**: Ibis (N), Skelicorn (N), Stray Cat Dragon (N), Purrowl (N), Sea Skeleton Panda (N), Hammerhead Shark (N), Halloween Blue Scorpion (N), Tawny Frogmouth (N) | **Star057127**: Ride-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
