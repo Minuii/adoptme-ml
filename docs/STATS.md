@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 07:55 UTC by the scrape workflow._
+_Updated 2026-12-25 08:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 07:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 66,997 | 2026-12-25T07:55 |
-| elve | 45 | 75,699 | 2026-12-25T07:55 |
+| amvgg | 45 | 67,164 | 2026-12-25T08:01 |
+| elve | 45 | 75,723 | 2026-12-25T08:01 |
 
-## AMVGG completed trades: 219,684 total
+## AMVGG completed trades: 219,688 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 1,251 |
+| 2026-12-25 | 1,255 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,6 +39,10 @@ _Updated 2026-12-25 07:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:01 | **XiuLi1234**: Hare (NR), Partridge (MFR) | **Jvli3_1z**: Panda (MFR) |
+| 08:01 | **ZeninCyrus**: Harp Seal | **vmplysri**: Ride-A-Pet Potion |
+| 08:01 | **peopleyyyy11**: Dire Wolf (M) | **zalianns**: Ride-A-Pet Potion ×2 |
+| 08:01 | **kelsey_1815**: Ride-A-Pet Potion | **PulishaPlays**: Holly Moth ×18 |
 | 07:50 | **XlilaccsX**: Ride-A-Pet Potion ×2, Chocolate Dutch Guinea Pig | **realacckeira8v**: Arctic Dusk Dragon |
 | 07:50 | **tahliaa56**: Clover Cow (MFR) | **PartyBratJaylaaaa**: Dango Penguins (N) |
 | 07:50 | **MedlinXalt**: Strawberry Shortcake Bat Dragon (FR), Arctic Fox (R) | **enadalhade**: Rain Cloud Hat, 2022 Birthday Party Hat, 2022 Birthday Party Horn |
@@ -50,10 +54,6 @@ _Updated 2026-12-25 07:55 UTC by the scrape workflow._
 | 07:50 | **imperfectllly**: Hot Doggo | **1LYFIREX0**: Strawberry Hatchlings (NFR) |
 | 07:50 | **ii_Quinns**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **D4isy_mxx321**: Strawberry Hatchlings |
 | 07:50 | **PsychoBlueWolf**: Fly-A-Pet Potion | **qwmiia**: Pet Handler Pro Certificate |
-| 07:50 | **OnePieceLiveAction01**: Tilcayo, Sushi Penguin, Kiwi Kiwi, Alley Cat ×2, Snow Monkey, Mule, Chocolate Dutch Guinea Pig, Owlbear (R), Red Sand Dollar, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate, Chihuahua | **lalafan966**: Fairy Bat Dragon (FR) |
-| 07:50 | **aha_3321**: Candicorn (NR) | **Dad_TheGamer528**: Aurelicorn ×3, Ride-A-Pet Potion ×2 |
-| 07:50 | **pantalonefan**: Halloween Evil Dachshund (R), Leopard Cat, Ibis | **ikabackflip**: Ride-A-Pet Potion |
-| 07:50 | **TheGodx555**: Cow (FR) | **Jtariu**: Frost Fury (FR) ×2, Frost Fury (R), Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2, Merhorse (FR), Dolphin (R), Pig (R) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
