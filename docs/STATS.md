@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 04:55 UTC by the scrape workflow._
+_Updated 2026-12-25 05:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 04:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 60,812 | 2026-12-25T04:55 |
-| elve | 45 | 69,016 | 2026-12-25T04:55 |
+| amvgg | 45 | 61,018 | 2026-12-25T05:01 |
+| elve | 45 | 69,061 | 2026-12-25T05:01 |
 
-## AMVGG completed trades: 219,249 total
+## AMVGG completed trades: 219,251 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 816 |
+| 2026-12-25 | 818 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,6 +39,8 @@ _Updated 2026-12-25 04:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:01 | **Marilynbrandt662**: Rain Cloud Hat, Swan (NFR), Ride-A-Pet Potion | **LoveWatermelon_YT**: Aurelicorn ×2 |
+| 05:01 | **Machaddkkj**: Ride-A-Pet Potion ×5, Chocolate Chip Bat Dragon Backpack | **BlueSakura9310**: Strawberry Shortcake Bat Dragon Backpack |
 | 04:55 | **en20205**: Harp Seal (MFR), Ride-A-Pet Potion | **flopy231985**: Frostbite Cub (MFR), Burger Bear (M), Mirai Moth (MR) |
 | 04:55 | **pwxnii**: Pupcake (NFR), Tasmanian Devil (N), Ride-A-Pet Potion, Sushi Penguin, Ezo Flying Squirrel (N) ×2, Banana Hat, Eggnog Hare (N), Pomeranian ×3 | **Xx_Desi23**: Tasmanian Devil (MFR) |
 | 04:55 | **hnzsqx**: Giraffe (MFR) | **Shhdhehdneirjndnd**: Evil Unicorn (MFR), Diamond Butterfly (MFR) ×2, Jekyll Hydra (NFR) ×2, Silverback Gorilla (MFR) ×5, Amethyst Penguin (FR), Happy Clam (MFR), Haetyphoon (MFR) |
@@ -52,8 +54,6 @@ _Updated 2026-12-25 04:55 UTC by the scrape workflow._
 | 04:55 | **Robloxian663027334**: Giraffe (NFR), King Bee ×2, Giant Blue Scarab | **kaylamicmi**: Frost Dragon (NFR), Frost Dragon (FR), Octopus (FR) |
 | 04:55 | **cbmelissa**: Bunny Swirl (M), Ride-A-Pet Potion | **Sirswagalishsus**: Pet Handler Pro Certificate ×5 |
 | 04:55 | **ThisIsntMyAcc9**: Dalmatian (FR), Gemstone Egg | **Harleylizzyqueen**: Orchid Butterfly (FR) |
-| 04:55 | **IIWANTTHEW**: Dalmatian (MFR), 2022 Birthday Cake, Unicorn Horn | **disparadact**: Balloon Unicorn (NFR) |
-| 04:55 | **TMDung20**: Peppermint Penguin (R) | **dnei30fast**: Aurelicorn ×3 |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
