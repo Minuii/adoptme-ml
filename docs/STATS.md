@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 15:31 UTC by the scrape workflow._
+_Updated 2026-12-25 15:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 15:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 82,503 | 2026-12-25T15:30 |
-| elve | 45 | 93,460 | 2026-12-25T15:31 |
+| amvgg | 45 | 82,865 | 2026-12-25T15:41 |
+| elve | 45 | 94,052 | 2026-12-25T15:40 |
 
-## AMVGG completed trades: 221,214 total
+## AMVGG completed trades: 221,248 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 2,781 |
+| 2026-12-25 | 2,815 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 15:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:30 | **Adoptmestocks3000**: Solaris (NFR) | **sunnycap8**: Ride-A-Pet Potion ×8 |
-| 15:30 | **WHOISY4NAA**: 2022 Birthday Party Hat | **bysinka4515**: Aurelicorn ×2 |
-| 15:30 | **LieuweGeerte07**: 2022 Birthday Cake | **mxruth01**: Lebkuchilla (M) |
-| 15:30 | **roblox_Sean5000**: Cabbit (MFR), Cabbit (NFR), Highland Cow (MR) | **kaibodydump**: Border Collie (MFR), Shark Puppy (MFR), Field Mouse (MFR), Moose Calf (MFR), Chocolate Dutch Guinea Pig (MFR) |
-| 15:30 | **itslachlan_X**: Jester Dragon | **malaakin**: Burger Bear (NFR) |
-| 15:30 | **takdjo_zhenia**: Aurelicorn | **Ksysha0204**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3, Snowy Bear (M), Hooray, Oakee Box, Alicorn ×3, Choco Penguin, Orca (N) |
-| 15:30 | **TMDung20**: Fairy Bat Dragon (FR) | **Ronniesw4ffles**: Aurelicorn (FR) ×2 |
-| 15:30 | **laylaangel1309**: Haetyphoon (N), Haetyphoon | **yasxzsss**: Aurelicorn |
-| 15:30 | **mofuwia**: Cryptid (NFR), Alpaca (NFR), Cabbit (NFR), Owlbear (MFR) | **AhHU0**: Balloon Unicorn (NFR) |
-| 15:30 | **lera_karamelk**: Ribbon Seal (N), Dotted Eggy (N), Caramelgeist (N), Blue Cat (N), Pink Dog (N), Patchy Bear (N), Rubber Ducky (N), Budgie Witch (N), Alicorn | **K3NDR4_POOP**: Ride-A-Pet Potion |
-| 15:30 | **badbollenbadbollar**: Frost Dragon (FR), Hedgehog (FR), Shrew (NR), Mushroom Friend (MFR), Ride-A-Pet Potion, Puffer Fish ×2, Platypus (FR) | **crown12256**: Giraffe (FR) |
-| 15:30 | **Vegueta32354rt4**: Aurelicorn | **Caleycookie12**: Werewolf (FR) |
-| 15:30 | **reivcxza**: Sushi Penguin, Ride-A-Pet Potion ×2, Penguin (R), Rice Cake Rabbit (NFR) | **dinopengu4**: Velocirooster |
-| 15:30 | **Kittyqueen052411**: Snow Monkey (MFR), Purple Butterfly | **hanaaufdieeins1**: Cabbit |
-| 15:30 | **FuntimeLolbit1279**: Cryptid (FR), Arctic Reindeer (FR), Spring Bunny Hood, Ride-A-Pet Potion ×2 | **Sunny_Frinch**: Balloon Unicorn (FR) |
+| 15:41 | **xyudrocher666**: Aurelicorn (MFR), African Wild Dog (FR), Candicorn, Munchkin Cat (R), Caterpillar | **theseller63**: Giraffe (FR) |
+| 15:41 | **CutestAstro**: Kangaroo (FR), Candicorn (FR) | **sleepy_s0ren**: Kangaroo (NFR) |
+| 15:41 | **good_vibesgirl09**: Snowball Pug (MFR) | **sunnycap8**: Ride-A-Pet Potion ×6 |
+| 15:41 | **MaxxieThePuppy**: Alpaca | **daxa468**: Candicorn (R), Elephant (R), Chocolate Dutch Guinea Pig, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 15:41 | **dirkjekaptijn**: Dango Penguins (NFR) | **raspberry17370**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×2 |
+| 15:41 | **iiSadMango**: Spring Bunny Hood ×2, Ride-A-Pet Potion ×2 | **CarelessAngelx**: Arctic Fox (R) |
+| 15:41 | **priwinxqq**: Celebrity Mansion | **Mula09717**: Black Macaque (NR) |
+| 15:41 | **Dandy_Word445**: Ride-A-Pet Potion ×15, Pet Handler Pro Certificate | **Adoptmestocks3000**: Jester Dragon (NFR) |
+| 15:41 | **Iamabaconboilol**: Aurelicorn ×4 | **iccsk_y**: Strawberry Shortcake Bat Dragon (FR) |
+| 15:41 | **Kyuubi1747**: Ride-A-Pet Potion | **Lotteisking**: Paint Sealer ×13 |
+| 15:41 | **deidara_saijo28**: Turtle (FR), Ride-A-Pet Potion | **TT1doRAs**: Siamese Cat (FR) |
+| 15:41 | **cherryyz2008**: Goose (FR) | **growagaeden54**: Aurelicorn (NFR) |
+| 15:36 | **Lotteisking**: Icey Aura | **LagnerVove**: Candy Cane Mega Neon Paint |
+| 15:36 | **jauzyp**: Lebkuchilla ×8 | **natalka_1q1**: Strawberry Hatchlings |
+| 15:36 | **Vika_20075051**: Aurelicorn, Lebkuchilla ×5, Fly-A-Pet Potion, Ride-A-Pet Potion, Pupcicle | **Laurinha_cake**: Kangaroo (FR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
