@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 01:16 UTC by the scrape workflow._
+_Updated 2026-12-25 01:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 01:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 53,114 | 2026-12-25T01:15 |
-| elve | 45 | 60,282 | 2026-12-25T01:16 |
+| amvgg | 45 | 53,464 | 2026-12-25T01:26 |
+| elve | 45 | 60,906 | 2026-12-25T01:25 |
 
-## AMVGG completed trades: 218,643 total
+## AMVGG completed trades: 218,669 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 210 |
+| 2026-12-25 | 236 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 01:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:15 | **w1shingw3llI**: Turtle (FR), Happy Clam, Goth Shoes | **archuletafam2009**: Mermicorn (FR) |
-| 01:15 | **Meckaaa05**: Poodle (N) | **AMM1CA**: Retired Egg ×4 |
-| 01:15 | **skittlekoialts**: Sailor Cap | **TuchocolatitoOwo**: Corn Doggo |
-| 01:15 | **slyfox_goyjsk123459**: Angelic Mistletroll ×4 | **Cattychiee**: Crystal Egg ×11 |
-| 01:15 | **shy0_X**: Caterpillar (FR) | **PARAZITKA14888**: Caterpillar |
-| 01:15 | **Lana_00836**: Dango Penguins (MR) | **PurpleQueen_1021**: Turtle (FR) |
-| 01:15 | **pro123445w**: Red Dutch Guinea Pig (NR), Tiny Wings | **Elmasinsano_392**: Chocolate Dutch Guinea Pig ×16 |
-| 01:15 | **hjlgoyyy**: Fairy Bat Dragon (FR) | **starxights**: Aurelicorn ×2 |
-| 01:15 | **PixiePawsTrade**: Angelic Mistletroll (M) ×2 | **K1m0rah_luv**: Lebkuchilla (N) |
-| 01:15 | **CheetahZapz**: Aurelicorn, Happy Duckling (MFR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **Sarnai3**: Chocolate Dutch Guinea Pig (MFR) |
-| 01:15 | **rei_victimX**: Copycat | **Paipapaprapaa**: Spring Bunny Hood |
-| 01:15 | **vlados_krash**: Pig (FR) ×3, Arctic Fox (R) | **startadm0**: Albino Monkey, Border Collie (R), Munchkin Cat (R), Fly-A-Pet Potion |
-| 01:15 | **renalavani**: Cabbit (R), Fly-A-Pet Potion ×2 | **Kozumory**: Sea Slug (NFR) |
-| 01:15 | **Alt03399**: Giraffe (FR) | **L_person21**: Balloon Unicorn (FR), Orchid Butterfly (FR), Goose (FR), Mini Pig (NR) |
-| 01:15 | **m0rqannnn**: Fly-A-Pet Potion | **putridiecro**: Dumpling Friend Hat, Cotton Candy Hat |
+| 01:21 | **kaitttttttttt333**: Balloon Unicorn (NFR) | **KnifeonKeys**: Parrot (NFR), Arctic Reindeer (NFR), Rainbow Maker, Unicorn Horn |
+| 01:21 | **PugpunterZev**: Crow (FR) | **TwistedK1tty**: Cow (FR) ×3, Rain Cloud Hat, Turtle (FR), Pet Handler Pro Certificate, Ride-A-Pet Potion |
+| 01:21 | **Paipapaprapaa**: Pupcicle (M) | **Xl0vvbunii**: Gecko (MFR), Pink Betta Fish (NFR) |
+| 01:21 | **1w1kulka1w1**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Blubblubblub094**: Moose Calf, Kaijunior (N), Pupcicle (R) |
+| 01:21 | **blushbyelle**: Peppermint Penguin (R), Candyfloss Chick (FR) | **milkwars**: Aurelicorn (NFR) |
+| 01:21 | **wldnsdlrnldudna**: Diamond Butterfly (NFR), Pig (R) ×2, Fly-A-Pet Potion ×2 | **Konzeqt**: Balloon Unicorn (FR) |
+| 01:21 | **Dogs3674**: Dalmatian (FR), Goose (FR) | **is_Hector**: Strawberry Shortcake Bat Dragon (NFR) |
+| 01:21 | **Angelbatista_me2**: Cabbit (FR), Aurelicorn | **Shzxvr**: Unicorn (MFR) ×3, Red Dutch Guinea Pig ×3 |
+| 01:21 | **zxc_ph0enix**: Frost Fury (FR) | **Swimguwin**: Fallow Deer |
+| 01:21 | **brunobeaam**: Chocolate Chip Bat Dragon (FR) | **zxc_ph0enix**: Strawberry Hatchlings (F), Strawberry Hatchlings ×2 |
+| 01:21 | **zxc_ph0enix**: Strawberry Hatchlings, Fly-A-Pet Potion ×2 | **Tofifi_1214**: Pig (FR) |
+| 01:21 | **9P1NK**: Aurelicorn, Lebkuchilla, Pet Handler Pro Certificate, Chocolate Dutch Guinea Pig | **Paipapaprapaa**: Border Collie (R) |
+| 01:21 | **Fan_deJennaO**: Aurelicorn (MFR) ×2, Arctic Reindeer (FR) | **kiostockers**: Giraffe (FR), Evil Unicorn (FR) |
+| 01:21 | **Sksisisisiskskjssja**: Albino Bat (FR), Clockwork Mouse (N) | **vika_4kafili**: Ride-A-Pet Potion |
+| 01:21 | **Jstnxs_Halloween**: Ride-A-Pet Potion | **Karolechek30**: Fool Egg |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
