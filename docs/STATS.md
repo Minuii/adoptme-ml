@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 15:26 UTC by the scrape workflow._
+_Updated 2026-12-25 15:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 15:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 82,329 | 2026-12-25T15:26 |
-| elve | 45 | 93,407 | 2026-12-25T15:25 |
+| amvgg | 45 | 82,503 | 2026-12-25T15:30 |
+| elve | 45 | 93,460 | 2026-12-25T15:31 |
 
-## AMVGG completed trades: 221,197 total
+## AMVGG completed trades: 221,214 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 2,764 |
+| 2026-12-25 | 2,781 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 15:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:26 | **anutik_awesome**: Chick (N), Mushroom Friend | **ugl4st3phan**: Fly-A-Pet Potion |
-| 15:26 | **ILYUKHA_200**: Fly-A-Pet Potion ×11 | **st4rinthesky_sayhi**: Kangaroo (FR) |
-| 15:26 | **irfannaku**: Pupcake, Flower Power Duckling, Snowshoe Hare ×2 | **Evelina22super**: Ride-A-Pet Potion |
-| 15:26 | **xiomara06279**: Matcha Cat (NFR), Matcha Cat (N) ×3, Ride-A-Pet Potion | **Kyuubi1747**: Rainbow Maker, Toaster Hat |
-| 15:26 | **lbtmlover**: Huntsman Robin, Diamond Dragon, Diamond Mahi Mahi, Dragon, Dragonfly, Chameleon, Skelicorn | **ssofiiiaa997**: Ride-A-Pet Potion |
-| 15:26 | **Vicky_200804**: Binturong (MFR) | **Bonzo_H**: Water Rabbit (MFR) |
-| 15:26 | **crytpfinalboss**: Fairy Bat Dragon (NFR) | **Equdxzi**: Aurelicorn (NFR) |
-| 15:26 | **vincecarlthe1**: Cow (R) | **dtOvsq**: Albino Monkey (FR), Fly-A-Pet Potion ×10 |
-| 15:26 | **lera_karamelk**: Samoyed (N), Ermine (N), Jacobin Pigeon (N), Golden Unicorn, Golden Griffin | **alina39482**: Ride-A-Pet Potion |
-| 15:26 | **vampkrov**: Crocodile (FR), Snow Owl ×5 | **moonl1ghtsoul**: Albino Monkey (FR) |
-| 15:26 | **TheKindAndOnly**: Aurelicorn (MFR) | **xyudrocher666**: Owl (FR) |
-| 15:26 | **khaoixx**: Endangered Egg ×18 | **Pipkaaaa7**: Ride-A-Pet Potion |
-| 15:26 | **iiiPinkyBlossomx**: Crystal Egg ×18 | **GauGauSardine**: Ride-A-Pet Potion |
-| 15:26 | **atsvmux**: Ride-A-Pet Potion | **hojijiji7007**: Mandarin's Hat |
-| 15:26 | **iamnoonetobehere**: Crystal Egg ×2, Retired Egg ×6 | **sthupMarissa**: Pudding Cat |
+| 15:30 | **Adoptmestocks3000**: Solaris (NFR) | **sunnycap8**: Ride-A-Pet Potion ×8 |
+| 15:30 | **WHOISY4NAA**: 2022 Birthday Party Hat | **bysinka4515**: Aurelicorn ×2 |
+| 15:30 | **LieuweGeerte07**: 2022 Birthday Cake | **mxruth01**: Lebkuchilla (M) |
+| 15:30 | **roblox_Sean5000**: Cabbit (MFR), Cabbit (NFR), Highland Cow (MR) | **kaibodydump**: Border Collie (MFR), Shark Puppy (MFR), Field Mouse (MFR), Moose Calf (MFR), Chocolate Dutch Guinea Pig (MFR) |
+| 15:30 | **itslachlan_X**: Jester Dragon | **malaakin**: Burger Bear (NFR) |
+| 15:30 | **takdjo_zhenia**: Aurelicorn | **Ksysha0204**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3, Snowy Bear (M), Hooray, Oakee Box, Alicorn ×3, Choco Penguin, Orca (N) |
+| 15:30 | **TMDung20**: Fairy Bat Dragon (FR) | **Ronniesw4ffles**: Aurelicorn (FR) ×2 |
+| 15:30 | **laylaangel1309**: Haetyphoon (N), Haetyphoon | **yasxzsss**: Aurelicorn |
+| 15:30 | **mofuwia**: Cryptid (NFR), Alpaca (NFR), Cabbit (NFR), Owlbear (MFR) | **AhHU0**: Balloon Unicorn (NFR) |
+| 15:30 | **lera_karamelk**: Ribbon Seal (N), Dotted Eggy (N), Caramelgeist (N), Blue Cat (N), Pink Dog (N), Patchy Bear (N), Rubber Ducky (N), Budgie Witch (N), Alicorn | **K3NDR4_POOP**: Ride-A-Pet Potion |
+| 15:30 | **badbollenbadbollar**: Frost Dragon (FR), Hedgehog (FR), Shrew (NR), Mushroom Friend (MFR), Ride-A-Pet Potion, Puffer Fish ×2, Platypus (FR) | **crown12256**: Giraffe (FR) |
+| 15:30 | **Vegueta32354rt4**: Aurelicorn | **Caleycookie12**: Werewolf (FR) |
+| 15:30 | **reivcxza**: Sushi Penguin, Ride-A-Pet Potion ×2, Penguin (R), Rice Cake Rabbit (NFR) | **dinopengu4**: Velocirooster |
+| 15:30 | **Kittyqueen052411**: Snow Monkey (MFR), Purple Butterfly | **hanaaufdieeins1**: Cabbit |
+| 15:30 | **FuntimeLolbit1279**: Cryptid (FR), Arctic Reindeer (FR), Spring Bunny Hood, Ride-A-Pet Potion ×2 | **Sunny_Frinch**: Balloon Unicorn (FR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
