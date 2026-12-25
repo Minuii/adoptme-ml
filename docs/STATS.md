@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 10:41 UTC by the scrape workflow._
+_Updated 2026-12-25 10:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 10:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 72,574 | 2026-12-25T10:41 |
-| elve | 45 | 82,097 | 2026-12-25T10:40 |
+| amvgg | 45 | 72,728 | 2026-12-25T10:46 |
+| elve | 45 | 82,115 | 2026-12-25T10:46 |
 
-## AMVGG completed trades: 220,144 total
+## AMVGG completed trades: 220,168 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 1,711 |
+| 2026-12-25 | 1,735 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 10:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:41 | **xiomara06279**: Fly-A-Pet Potion ×2, Firefly | **OdysseyPee**: Matcha Cat |
-| 10:41 | **Angelbite161lol**: Cabbit (FR), Pupcake (NR), Flash Weasel | **Iluvcatstheyarekool**: Strawberry Shortcake Bat Dragon (FR) |
-| 10:36 | **myAccountKLASSHO_MHE**: Chocolate Dutch Guinea Pig (FR), Ride-A-Pet Potion | **Its_Dolletta**: Christmas Pudding Pup (R) |
-| 10:36 | **whdydtjs**: Ride-A-Pet Potion | **marketkaaa_11**: Ezo Flying Squirrel ×18 |
-| 10:36 | **shy0_X**: Groundhog (R) | **Ctul2286**: Christmas Pudding Pup |
-| 10:36 | **Vxmptomato**: Pig (FR), Chick (N) | **anutik_awesome**: 2022 Birthday Party Horn |
-| 10:36 | **kirill543550**: Kangaroo (FR), Lebkuchilla (NFR), Lebkuchilla (R) | **PARAZITKA14888**: Turtle (FR) |
-| 10:36 | **kirill543550**: Kangaroo (FR), Fly-A-Pet Potion ×3, Pet Handler Pro Certificate | **hi8186571**: Turtle (FR) |
-| 10:36 | **Emidance14**: Ride-A-Pet Potion ×4 | **xXhell0kittyl0verXx6**: Groundhog |
-| 10:36 | **adoptmel781**: Axolotl (MFR), Fly-A-Pet Potion, Silverback Gorilla | **qakpnj**: Kangaroo (FR), Drake (N) |
-| 10:36 | **clalouetciedh**: Dragonfly ×18 | **TradewithSR**: Ride-A-Pet Potion |
-| 10:36 | **wassupwithu**: Elephant (FR), Border Collie, German Shepherd (NR), Pet Handler Pro Certificate | **Lyscras**: Cow (FR) |
-| 10:36 | **Miiluwe**: Harp Seal (N), Rain Cloud Hat, Bready Necklace, Ride-A-Pet Potion, Snowball Pug (N), Bunny Swirl, White Chef Hat, Yule Log Dog, Spring Bunny Nose | **marionetad0**: Siamese Cat |
-| 10:36 | **Ugg2888**: 2022 Birthday Cake | **anutik_awesome**: Matcha Cat (N) |
-| 10:36 | **ContentOtter9075**: Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Ride-A-Pet Potion | **Yiju0225**: Toaster Hat |
+| 10:46 | **Lola_ant34**: Lebkuchilla (M) | **ItzEvelinchik**: Chipmunk (MFR), Ladybug (MR), Ghostly Cat (MR), Halloween Blue Scorpion (MR), Red Cardinal (MR) |
+| 10:46 | **Bananasummers12123**: Strawberry Hatchlings, Hare | **SyndromGG**: Werewolf |
+| 10:46 | **clalouetciedh**: Ancient Dragon ×16 | **GabbrietteBechteI**: Ride-A-Pet Potion |
+| 10:46 | **clalouetciedh**: Golden Dragon ×12 | **GabbrietteBechteI**: Ride-A-Pet Potion |
+| 10:46 | **dfsfwx112**: Aurelicorn (NFR), Strawberry Hatchlings (FR) | **Artemis63747**: Dalmatian (FR) |
+| 10:46 | **girlgameraaaaaaa**: Chocolate Dutch Guinea Pig | **Harp_seaaal**: Dragonfruit Fox |
+| 10:46 | **El_t1ntero**: Snowy Cookie ×18 | **gaby_lorin**: Ride-A-Pet Potion ×2 |
+| 10:46 | **Ritylik_breynrot**: Fairy Bat Dragon (FR), Aurelicorn, Polar Bear (FR) | **chhgjgfsd**: Chocolate Chip Bat Dragon (FR) |
+| 10:46 | **TZY530**: Strawberry Shortcake Bat Dragon (FR), Cryptid (R), Mini Pig (NR), Jekyll Hydra (NFR), Alley Cat (N), Rainbow Maker, Jousting Horse (NR), Siamese Cat | **divineproblem**: Frost Dragon (NFR) |
+| 10:46 | **CEMEH_HOCKOB**: Shiba Inu (NFR) | **dian_diW**: Ride-A-Pet Potion |
+| 10:46 | **blklt**: Milk Choccybunny (M) | **Sonic_1234567876**: Snowshoe Hare (N) |
+| 10:46 | **mo2752401**: Ride-A-Pet Potion | **GYUGYUBINIM**: Scarlet Butterfly (FR), Reindeer Dragon |
+| 10:46 | **Kvammletitraketa**: Owl (F), Crocodile (FR), Polar Bear (R) | **67sohb**: Orchid Butterfly (NFR) |
+| 10:46 | **april87411**: Ride-A-Pet Potion ×6, Butter Knife | **Keona_Zoy**: Strawberry Penguin (R) |
+| 10:46 | **LaGuNa1347e**: Pain au Chat (N) | **gaby_lorin**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
