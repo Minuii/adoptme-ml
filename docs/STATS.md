@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 11:11 UTC by the scrape workflow._
+_Updated 2026-12-25 11:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 11:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 73,556 | 2026-12-25T11:11 |
-| elve | 45 | 83,202 | 2026-12-25T11:10 |
+| amvgg | 45 | 73,703 | 2026-12-25T11:15 |
+| elve | 45 | 83,235 | 2026-12-25T11:16 |
 
-## AMVGG completed trades: 220,225 total
+## AMVGG completed trades: 220,227 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 1,792 |
+| 2026-12-25 | 1,794 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,6 +39,8 @@ _Updated 2026-12-25 11:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:15 | **xynnfer**: Pig (R), Ride-A-Pet Potion ×2 | **M1NKIY**: Munchkin Cat |
+| 11:15 | **estetik_gerl23236**: Fly-A-Pet Potion ×12, Pet Handler Pro Certificate ×4, Ride-A-Pet Potion | **admegghatcher8**: Mermicorn (FR) |
 | 11:11 | **natalka_1q1**: Frost Dragon (FR), Peppermint Penguin (NFR) | **spwinkllfetti**: Cabbit (MFR) |
 | 11:11 | **LAHNLAHNLAHN**: Lebkuchilla | **123Fifa4566**: Ride-A-Pet Potion |
 | 11:11 | **Evelina22super**: Strawberry Penguin (FR) | **Wazabbis**: Cupid Dragon (FR) |
@@ -52,8 +54,6 @@ _Updated 2026-12-25 11:11 UTC by the scrape workflow._
 | 11:06 | **evvevq**: Sugar Glider (R), Fallow Deer, Dango Penguins | **Candy_Be4r**: Alpaca (R) |
 | 11:01 | **Tyatya03**: Candicorn (FR), Golden Lettuce | **fatpigcorn5**: Kangaroo (FR) |
 | 11:01 | **samesame1279**: Moose Calf (MFR), Turtle (R), Dragonfruit Fox | **sergiotaku2009**: Rainbow Maker |
-| 11:01 | **cubbosss**: Strawberry Hatchlings (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **R2_D23011**: Shark Puppy (R) |
-| 11:01 | **dessertsanddrinks**: Fly-A-Pet Potion, Amethyst Skies Mega Neon Paint, Gemstone Egg | **Obvst4r12**: Happy Duckling (NR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
