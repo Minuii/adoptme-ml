@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 01:31 UTC by the scrape workflow._
+_Updated 2026-12-25 01:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 01:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 53,615 | 2026-12-25T01:30 |
-| elve | 45 | 60,955 | 2026-12-25T01:31 |
+| amvgg | 45 | 54,001 | 2026-12-25T01:41 |
+| elve | 45 | 61,431 | 2026-12-25T01:40 |
 
-## AMVGG completed trades: 218,707 total
+## AMVGG completed trades: 218,719 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 274 |
+| 2026-12-25 | 286 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 01:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:41 | **Marilynbrandt662**: Pupcake (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **nanlscott2**: Aurelicorn |
+| 01:41 | **symon_jety**: Black Macaque (MFR), Propeller Hat | **Dinis30157**: Pupcake (MFR), Hamster (MFR) |
+| 01:41 | **CacoLatina**: Arctic Fox (R) ×2, Strawberry Hatchlings (R) | **sleepy_s0ren**: Turtle (FR) |
+| 01:41 | **SoAngel00**: Goat (NFR), Albino Bat (MFR) | **leora_101**: Strawberry Hatchlings (NFR) |
+| 01:41 | **PARAZITKA14888**: Groundhog | **mommy_vka123**: Ride-A-Pet Potion ×4 |
+| 01:41 | **nucIearseasonss**: Crocodile | **Ciara2104_8th**: Shark Puppy (R), Clockwork Mouse (M), Thunderfisher (M) |
+| 01:41 | **nailaivx**: Gummy Guana (M) ×2 | **q4uxa**: Ride-A-Pet Potion |
+| 01:41 | **unixplode**: Alley Cat (MFR), Owlbear (MFR), Hare (MFR), Rain Cloud Hat | **DirectorRobby**: Bush Elephant (MFR) |
+| 01:41 | **c_ischeese**: Milk Choccybunny ×18 | **CatsandBTS367**: Retired Egg ×9 |
+| 01:41 | **FREDEK0100**: Hedgehog (FR) ×2 | **bounddbyyribbonss**: Strawberry Hatchlings (MFR) |
+| 01:41 | **Yeycihuy16**: Crystal Egg ×12 | **Baby_bady57**: Yeti |
+| 01:41 | **Tigrlutim**: Aurelicorn, Fly-A-Pet Potion ×5 | **OG_Kylen44840**: Flamingo (R) |
 | 01:30 | **crytpfinalboss**: Frost Dragon (FR) | **WeAreTheStars_3**: Aurelicorn (N) ×5 |
 | 01:30 | **3uuer**: Aurelicorn (R), Tilcayo (R), Unicorn (NFR), Ninja Monkey (R) | **Cha13ty**: Turtle (FR) |
 | 01:30 | **muhuwn**: Fly-A-Pet Potion | **Lunrun4566**: Mrs. Whiskerpips (M) |
-| 01:30 | **Lolbrothought0**: Christmas Pudding Pup (MFR), Burger Bear (MFR), Snowshoe Hare (MFR) | **kaktusijag**: Siamese Cat (NFR), Toaster Hat |
-| 01:30 | **ilovejlll**: Fleur De Ice (MFR), Gingerbread Reindeer (MFR) | **user183847274**: Elephant (R) |
-| 01:30 | **V4mpbrandon15**: Frost Dragon (FR), Aurelicorn ×4, Strawberry Hatchlings | **crytpfinalboss**: Parrot (NFR) |
-| 01:30 | **phisho7is**: Crocodile (R), Ride-A-Pet Potion ×3 | **hi8186571**: Candicorn |
-| 01:30 | **crazi_kiid**: Cabbit (FR), Turtle (FR) ×2, Candicorn (FR), Kangaroo (NFR), Kangaroo (FR) | **jArYnAa**: Parrot (FR) |
-| 01:30 | **Hungry_Sleppy**: Frost Dragon (NFR), Turtle (R) | **DramaBadChild**: Frost Dragon (FR), Owl (FR) |
-| 01:30 | **AutoHasRisen**: Ride-A-Pet Potion | **8_lsr**: Snowy Bear (M) |
-| 01:30 | **heinpluseunchae**: Admin Abuse Egg ×18 | **Dreamgiver89**: Ride-A-Pet Potion |
-| 01:30 | **Frits_Snoek**: Admin Abuse Egg ×16 | **Dreamgiver89**: Ride-A-Pet Potion |
-| 01:30 | **Violetano03**: Admin Abuse Egg ×18 | **Dreamgiver89**: Ride-A-Pet Potion |
-| 01:30 | **nallaxqo**: Lebkuchilla ×9 | **fayesweet13**: Red Dutch Guinea Pig, Goldhorn (NFR) |
-| 01:30 | **L1ndoB1ndo**: Chestnut Glyptodon ×18 | **Dreamgiver89**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
