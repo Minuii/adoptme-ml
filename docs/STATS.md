@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 14:26 UTC by the scrape workflow._
+_Updated 2026-12-25 14:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 14:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 80,258 | 2026-12-25T14:26 |
-| elve | 45 | 90,962 | 2026-12-25T14:25 |
+| amvgg | 45 | 80,439 | 2026-12-25T14:31 |
+| elve | 45 | 91,011 | 2026-12-25T14:31 |
 
-## AMVGG completed trades: 220,937 total
+## AMVGG completed trades: 220,938 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 2,504 |
+| 2026-12-25 | 2,505 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,6 +39,7 @@ _Updated 2026-12-25 14:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 14:31 | **sananebe168**: Unicorn | **oxprado**: Ride-A-Pet Potion |
 | 14:26 | **uu2i3iy**: Sakura Spirit (F) | **Madlilz100**: Fly-A-Pet Potion ×3 |
 | 14:26 | **ccryingsorrows**: Moonbeam Peacock | **iellyzavt**: Bald Eagle, Diamond Albatross |
 | 14:26 | **Home_Dome20**: Aurelicorn (NFR) | **komanda_2280**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings, Lamb |
@@ -53,7 +54,6 @@ _Updated 2026-12-25 14:26 UTC by the scrape workflow._
 | 14:26 | **Nastya_367367**: Aurelicorn (R), Ride-A-Pet Potion ×3 | **Skygui777**: Lion (FR) |
 | 14:26 | **amirixie**: Snowy Bear (N), Pangolin (N), Caramelgeist (N), Ocelot (N) ×2, Bunny (N), Mexican Wolf (N), Rabbit (N), Jiggly Jerboa (N) | **vespersil**: Ride-A-Pet Potion |
 | 14:26 | **01xfzv**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Kitty Biscuit | **neverforgetmexD1**: Dango Penguins (N) |
-| 14:26 | **70daysofsuffering**: Bat Dragon (FR), Giraffe (FR) ×2, Puffin (MFR), Candicorn (R), Unicorn Horn | **theseller63**: Owl (MFR), Owl (FR), Hot Doggo (FR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
