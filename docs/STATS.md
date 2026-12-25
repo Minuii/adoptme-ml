@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 10:26 UTC by the scrape workflow._
+_Updated 2026-12-25 10:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 10:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 72,096 | 2026-12-25T10:26 |
-| elve | 45 | 81,483 | 2026-12-25T10:25 |
+| amvgg | 45 | 72,269 | 2026-12-25T10:30 |
+| elve | 45 | 81,525 | 2026-12-25T10:31 |
 
-## AMVGG completed trades: 220,099 total
+## AMVGG completed trades: 220,104 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 1,666 |
+| 2026-12-25 | 1,671 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,6 +39,11 @@ _Updated 2026-12-25 10:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:30 | **ferxfermary**: Sunrise Duckling, Golden Ladybug | **Star057127**: Ride-A-Pet Potion |
+| 10:30 | **not_bety1**: Crystal Egg ×18 | **mineko0i**: Ride-A-Pet Potion |
+| 10:30 | **Mandarinka_UvU**: Candicorn (R), Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×2 | **KotMonster7**: Cow (FR) |
+| 10:30 | **harina700000**: Pirate Hermit Crab, Emberlight, Kraken (R) | **FleurRolnd**: Ride-A-Pet Potion ×2 |
+| 10:30 | **itz_variksa**: Unicorn Horn | **sandouda222**: Flamingo (FR), Puppeteer Hand |
 | 10:26 | **aristonamar231**: Aurelicorn ×2 | **aha_3321**: Fairy Bat Dragon (FR) |
 | 10:26 | **Felix_itsnotme**: Chef Hat | **Tusk_xxd**: White Chef Hat |
 | 10:26 | **kawaiMiku11**: Chocolate Dutch Guinea Pig (N) | **al_isa122**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
@@ -49,11 +54,6 @@ _Updated 2026-12-25 10:26 UTC by the scrape workflow._
 | 10:26 | **ellxsu**: Ride-A-Pet Potion | **marketkaaa_11**: Ginger Cat (M) |
 | 10:26 | **FishandChipsQwQ**: Evil Unicorn (FR), Mini Pig (FR), Arctic Reindeer (FR), Cow (FR), Kangaroo (FR) ×2 | **addAquaskycode2015**: Frost Dragon (FR) |
 | 10:26 | **adriel_24k**: Strawberry Tortle (R) | **Oreo_Sofija**: Aurelicorn (R), Golden Lettuce, Ride-A-Pet Potion |
-| 10:26 | **beatsvic**: Shark Puppy (MFR), Candicorn (MFR), Sakura Spirit (MFR), Munchkin Cat (MFR) | **bytsaremyfavourute**: Field Mouse (MFR) ×2, Nessie (MFR), Happy Clam (MFR), Pig (MFR), Tree Kangaroo (MFR), Flaming Fox (MFR) |
-| 10:26 | **1Niosha2**: Muskrat (M) ×2, Galapagos Sea Lion (M), Purrowl (N) | **Coplex_11**: Pet Handler Pro Certificate |
-| 10:26 | **Cocojoueuseroblox**: Goose (R) | **isxwseenen**: Munchkin Cat (NR), Munchkin Cat |
-| 10:26 | **ikeumw**: Pain au Chat (MR) | **divineproblem**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
-| 10:26 | **Amelie_Schnei**: Ride-A-Pet Potion | **silenceddfeelings**: Ginger Cat (M) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
