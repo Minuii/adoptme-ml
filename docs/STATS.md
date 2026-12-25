@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 22:46 UTC by the scrape workflow._
+_Updated 2026-12-25 22:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 22:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 98,274 | 2026-12-25T22:46 |
-| elve | 45 | 111,344 | 2026-12-25T22:46 |
+| amvgg | 45 | 98,643 | 2026-12-25T22:55 |
+| elve | 45 | 111,979 | 2026-12-25T22:55 |
 
-## AMVGG completed trades: 223,603 total
+## AMVGG completed trades: 223,660 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 5,170 |
+| 2026-12-25 | 5,227 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 22:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:46 | **12brjul**: Arctic Reindeer (NFR), Strawberry Shortcake Bat Dragon (FR), Cow (FR), Aurora Fox (NFR), Jester Dragon (NFR) | **FoxyChanU3U**: Owl (FR) |
-| 22:46 | **Siren_AriaBlaze**: Ride-A-Pet Potion | **LagnerVove**: Fresh Seafoam Mega Neon Paint |
-| 22:46 | **Maayas_17alt1**: Werewolf (NFR), Sheeeeep (NR) | **abejita2011com**: Christmas Pudding Pup (MFR), Zombie Wolf ×2 |
-| 22:46 | **kandiisweetzz**: Tilcayo (FR) | **hazyhakucho**: Turtle (R) |
-| 22:46 | **z1_u1**: Turtle (FR) | **Bonzo_H**: Undead Jousting Horse (FR) |
-| 22:46 | **LOVE_LANKYBOX2011**: Turtle (NFR), Tri-horned Treehopper | **EHSTASAMKAS**: Mini Pig (FR) |
-| 22:46 | **silenceddfeelings**: Crocodile (FR), White Chef Hat | **gator_Gus**: Glormy Leo (NFR) |
-| 22:46 | **werwsdfertg**: Ride-A-Pet Potion | **sa_shafan**: Tiny Whiskerpips ×6 |
-| 22:46 | **Nastiya1213**: Turtle (FR), Fly-A-Pet Potion ×6 | **Lem0n_org**: Cow (FR) |
-| 22:46 | **sugardollzs**: Crystal Egg ×18 | **uczro**: Ride-A-Pet Potion |
-| 22:46 | **MakaylaReed07**: Reindeer Dragon ×9 | **Herbert_Hoo**: Cracked Egg, Ride-A-Pet Potion |
-| 22:46 | **chikilina12345679**: Tiny Whiskerpips ×3 | **lovezgerthy**: Bee ×4 |
-| 22:46 | **nachto100**: Pig (FR) | **trecnor**: Aurelicorn (FR) |
-| 22:46 | **Kids_535353**: Ride-A-Pet Potion | **olik_2305**: Tiny Whiskerpips ×5, Santasquatch |
-| 22:46 | **piripitiflautica2309**: Cabbit (FR), Candicorn | **paulinadui**: Dalmatian (FR) |
+| 22:56 | **mo0nyii**: Onza (N), Waffle Wyrm (N), Tiny Whiskerpips, Mrs. Whiskerpips (N) | **Adore_Pandaz**: Lebkuchilla |
+| 22:56 | **pifi6667**: Highland Cow (MFR), Nautilus (MFR), Bunny Swirl (MFR), Frostbite Cub (MFR), Blue Ringed Octopus (MFR), Puffer Fish (MFR), English Sheepdog (MFR) | **Lisfps123**: Field Mouse (MFR) |
+| 22:56 | **aryyqv**: Purrowl (N), Purrowl, Royal Fairytale Egg | **SkyyM_8**: Catte |
+| 22:56 | **pepapepa333**: Puffin (MFR), Strawberry Shortcake Bat Dragon (FR) | **Laglateo**: Chocolate Chip Bat Dragon (NFR) |
+| 22:56 | **jeffgamerbonito**: Kangaroo (NFR), Farm Egg, Cryptid (FR), Aussie Egg | **kittycutecat11130**: Owl (FR) |
+| 22:56 | **MistletoeMeg**: Ride-A-Pet Potion | **10mitko10**: Tiny Whiskerpips ×9 |
+| 22:56 | **Robloxiana_xxx2011**: Christmas Pudding Pup (MFR) | **ImANiceDude_J**: Unicorn Horn, Chocolate Dutch Guinea Pig (MFR) |
+| 22:56 | **Sole_172030**: Harp Seal (N), Unicorn (FR), Harp Seal | **Insano_V48**: Strawberry Hatchlings |
+| 22:56 | **Joey10_tt**: Fly-A-Pet Potion | **mothra30563**: Pet Handler Pro Certificate |
+| 22:56 | **be4chylala**: Hot Doggo (FR), Owlbear (NR), Mini Pig (NFR), Goose, Jellyfish, Rain Cloud Hat | **xlottiex3x**: Cabbit (NFR), Giant Panda (R), Fly-A-Pet Potion |
+| 22:56 | **TAPOK217**: Tiny Whiskerpips ×4, Santasquatch, Angelic Mistletroll ×2 | **xicrak133**: Ride-A-Pet Potion |
+| 22:56 | **Yoamolospandas20yt**: Ocean Egg, Blue Ringed Octopus, Snowball Pet (R), Water Rabbit | **baba_gur09**: Latte Kitsune (R) |
+| 22:56 | **NE0M3T4LS0N1C**: Pet Handler Pro Certificate | **sugardollzs**: Ride-A-Pet Potion, Crystal Egg ×17 |
+| 22:56 | **Skygui777**: Swan (MFR), Crocodile (FR), Frost Phoenix | **AlexKinght02**: Goose (FR) |
+| 22:56 | **dings1221**: Ride-A-Pet Potion | **SillySausage707**: Well, Actually Walrus Sticker |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
