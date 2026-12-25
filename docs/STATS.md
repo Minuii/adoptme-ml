@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 00:46 UTC by the scrape workflow._
+_Updated 2026-12-25 00:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 00:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 51,913 | 2026-12-25T00:46 |
-| elve | 45 | 59,093 | 2026-12-25T00:46 |
+| amvgg | 45 | 52,310 | 2026-12-25T00:56 |
+| elve | 45 | 59,669 | 2026-12-25T00:55 |
 
-## AMVGG completed trades: 218,579 total
+## AMVGG completed trades: 218,604 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 146 |
+| 2026-12-25 | 171 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 00:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:46 | **Abaddon_Kisser666**: Unicorn Horn | **4gij**: Aurelicorn ×2 |
-| 00:46 | **mommy_vka123**: Fly-A-Pet Potion ×7, Pet Handler Pro Certificate ×2 | **restfulll0ve**: Elephant (R) |
-| 00:46 | **altfortradingfrfr**: Clover Cow (N), Red Panda (N) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 00:46 | **Elmasinsano_392**: Spring Bunny Feet | **02_iiiSofi**: Halloween Black Axe Guitar Accessory |
-| 00:46 | **lmaoitsJoseph**: Reindeer Dragon ×12 | **ladybug989810**: Ride-A-Pet Potion |
-| 00:46 | **Gamerqueen1255**: Gemstone Egg ×18 | **NatKirby_JDM**: Tilcayo |
-| 00:46 | **IamCool123Andunot**: Evil Unicorn (FR) | **Leqn_20**: French Bulldog (M), Binturong (MFR), Candy Cane Snail (MFR), Golden Albatross (MFR), Seabed Creeper (M), Burger Bear (MR), Pupcake (MFR), Count Slothula (M), Partridge (MR) |
-| 00:46 | **twomochmilk**: Aurelicorn ×4 | **sleepy_s0ren**: Strawberry Shortcake Bat Dragon (FR) |
-| 00:46 | **guillemoran**: Elephant (FR), Kangaroo (NFR), Goose (R), Munchkin Cat (MFR), Munchkin Cat, Pet Handler Pro Certificate | **fridda1987**: Owl (FR) |
-| 00:46 | **necrofagos**: Ram (MFR), Pink Betta Fish (MFR) | **amvggtradingalt9**: Cerberus (MFR) |
-| 00:46 | **uziizvt**: Peppermint Penguin (R), Fly-A-Pet Potion, Ride-A-Pet Potion, Hamster Selfie Sticker | **panch_008**: Cow (FR) |
-| 00:46 | **wektorei01**: Guardian Lion (FR) | **is_Hector**: Ride-A-Pet Potion |
-| 00:46 | **iiixcafe**: Great Pyrenees (N), Lebkuchilla | **elvqann**: Chihuahua (N) ×3 |
-| 00:46 | **ValikLapochka**: Fly-A-Pet Potion ×7 | **Foddy_1**: Ride-A-Pet Potion ×13 |
-| 00:46 | **irlbatdragon**: Peppermint Penguin (NR), Peppermint Penguin ×5, Peppermint Penguin (R), Peppermint Penguin (FR) ×2 | **Meown_ii**: Peppermint Penguin (MFR) |
+| 00:56 | **RosuMeIi**: Ride-A-Pet Potion | **iiiPinkyBlossomx**: Crystal Egg ×18 |
+| 00:56 | **langjsjs**: Leopard Shark (MFR), Ghost Dog (MFR), Capybara (N) | **Chrislyn5687**: Alley Cat (MFR) |
+| 00:56 | **xMoon_289**: Strawberry Shortcake Bat Dragon (R) ×3, Chocolate Chip Bat Dragon (FR), Red Dutch Guinea Pig | **Lazygardencatz**: Parrot (FR) |
+| 00:56 | **raisagamer1902**: Lebkuchilla (M) | **shop_accaunt**: Papa Moose, Happy Clam (N), Ride-A-Pet Potion ×2 |
+| 00:56 | **FLUFFFY_MCPE**: Unicorn | **TreintaFleur**: Ride-A-Pet Potion |
+| 00:56 | **phonky_phonkacc2**: Arctic Fox | **Kxxr9**: Aurelicorn |
+| 00:56 | **isabff_yt**: Purple Heart Glasses, Winter Buck, Griffin | **Zahnreus**: Ride-A-Pet Potion |
+| 00:56 | **Amvggaltacoount**: Happy Clam, Canadian Goose, Horse | **nallaxqo**: Ride-A-Pet Potion ×4 |
+| 00:56 | **zxl0106**: Ride-A-Pet Potion | **O_ZIROX4**: Snowy Bear (M) |
+| 00:56 | **zxl0106**: Fly-A-Pet Potion | **O_ZIROX4**: Snowy Walrus (M) |
+| 00:56 | **Marilynbrandt662**: Blue Ringed Octopus (MFR) | **add1wxDDD**: Aurelicorn |
+| 00:56 | **nicole282758**: Giraffe (FR), Shark Puppy (R), Toaster Hat | **TwistedK1tty**: Giant Panda, Cryptid (R), Parrot (FR) |
+| 00:56 | **renspych**: Amami Rabbit (M), River Otter (M), Bat (MFR) | **maymayz321**: Munchkin Cat (R) |
+| 00:56 | **iisam_bii**: Ride-A-Pet Potion | **AmNotCool_556**: Alicorn (N), Mochi Meow (N), Little Lamb (N) |
+| 00:51 | **Marilynbrandt662**: Harp Seal (M) | **deathhrosee**: Aurelicorn ×2 |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
