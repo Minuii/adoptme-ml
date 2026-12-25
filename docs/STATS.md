@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 22:11 UTC by the scrape workflow._
+_Updated 2026-12-25 22:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 22:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 97,031 | 2026-12-25T22:11 |
-| elve | 45 | 109,928 | 2026-12-25T22:10 |
+| amvgg | 45 | 97,186 | 2026-12-25T22:15 |
+| elve | 45 | 109,986 | 2026-12-25T22:16 |
 
-## AMVGG completed trades: 223,430 total
+## AMVGG completed trades: 223,433 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 4,997 |
+| 2026-12-25 | 5,000 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,6 +39,9 @@ _Updated 2026-12-25 22:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:15 | **PuppyGirlTheAwesome**: Clementine Owl (N) | **coveteddheart**: Crystal Egg ×12 |
+| 22:15 | **little_lady140**: Arctic Reindeer (NFR), Fairy Bat Dragon (NFR), Lynx (NR) | **TradeMehOnMahMain**: Fairy Bat Dragon (MFR) |
+| 22:15 | **nyanqwix**: Aurelicorn (R) | **Th3_fRu1tBaT**: Strawberry Hatchlings (FR) |
 | 22:11 | **X3_MarzBar**: Cow (FR), Sugar Glider (R), Munchkin Cat, Dango Penguins (NR), Aurelicorn | **Iluvcatstheyarekool**: Cryptid (FR) |
 | 22:11 | **Lavandochka_134**: Tilcayo | **The_snowmen2358**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
 | 22:11 | **obvmelwi**: Dalmatian (FR), Ice Cream Hermit Crab (MFR), Sushi Penguin (MFR), Yeti (MFR), Pupcake (R) | **bloodjed**: Shark Puppy (MFR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-25 22:11 UTC by the scrape workflow._
 | 22:11 | **NonyCarama**: Elephant (FR), Fly-A-Pet Potion, Angelic Mistletroll, Tiny Whiskerpips, Santasquatch | **Xnixht**: Kangaroo (FR) |
 | 22:11 | **Sacrificarse**: Chocolate Dutch Guinea Pig (N) ×2, Spring Bunny Hood, Golden Lettuce ×2 | **loafactory**: Unicorn Horn |
 | 22:11 | **pollylemonlollyscwol**: Aurelicorn ×8, Turtle (FR), Chocolate Chip Bat Dragon (FR) | **kittycutecat11130**: Crow (FR) |
-| 22:11 | **lookingfordone**: Happy Clam (MFR), Glormy Leo (MFR), Pink Cat (MFR), Toaster Hat, Ice Cream Cone Hat, Moose Calf (MFR) | **MyMain_Looking4Done**: Irish Water Spaniel (MFR), Caelum Cervi (MFR), Hare (MFR) |
-| 22:11 | **ECC0NY**: Goose (FR), Mermicorn (R), Siamese Cat, Flamingo (FR), Kangaroo (FR), Crocodile (FR), Frostbite Cub (MFR) | **Xxskibidy67**: Parrot (FR) |
-| 22:11 | **wtsXJulzZzX**: Chihuahua | **giftzwerg86**: Angus Calf, Onza, Choco Penguin |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
