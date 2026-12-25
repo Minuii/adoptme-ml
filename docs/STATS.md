@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 23:11 UTC by the scrape workflow._
+_Updated 2026-12-25 23:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 23:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 99,181 | 2026-12-25T23:11 |
-| elve | 45 | 112,621 | 2026-12-25T23:10 |
+| amvgg | 45 | 99,368 | 2026-12-25T23:15 |
+| elve | 45 | 112,661 | 2026-12-25T23:16 |
 
-## AMVGG completed trades: 223,728 total
+## AMVGG completed trades: 223,734 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 5,295 |
+| 2026-12-25 | 5,301 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,6 +39,12 @@ _Updated 2026-12-25 23:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:15 | **ImAkirra**: Ride-A-Pet Potion | **awlanix**: Santasquatch ×6 |
+| 23:15 | **24kpvx0**: Strawberry Tortle | **hi8186571**: Fly-A-Pet Potion ×7 |
+| 23:15 | **bleedquiet**: Chameleon | **marketkaaa_11**: Crystal Egg ×8 |
+| 23:15 | **NathanPlayz83**: Munchkin Cat (MFR), Tortuga de la Isla (MFR) | **oopchqr**: Bush Elephant (MFR) |
+| 23:15 | **MaW_KOTNK**: Fly-A-Pet Potion | **C4K3YK1TTEN**: Samoyed (M), Thunderfisher (N), Cattuccino ×2 |
+| 23:15 | **Fxderchen2**: Ride-A-Pet Potion | **nickiminjajshart**: Angelic Mistletroll ×12 |
 | 23:11 | **20O2_s**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Winterbauble_05**: Snowball Pet (NR) |
 | 23:11 | **l3ve_lee**: Purple Butterfly | **graycie120**: Violet Butterfly |
 | 23:11 | **uck1ce**: Admin Abuse Egg ×18 | **p1ercedmemories**: Ride-A-Pet Potion |
@@ -48,12 +54,6 @@ _Updated 2026-12-25 23:11 UTC by the scrape workflow._
 | 23:11 | **naivelittlebunnie**: Zombie Wolf (MFR), Ride-A-Pet Potion | **Maychacho**: Dango Penguins (MFR) |
 | 23:11 | **qvsxia**: Chocolate Chip Bat Dragon (FR), Strawberry Tortle (FR), Ride-A-Pet Potion ×3 | **bellaroo765**: Christmas Pudding Pup (MFR) |
 | 23:11 | **hihellohihello6788**: Aurelicorn ×3, Aurelicorn (FR), Lava Dragon (R) | **Bacon_Pro019287**: Lava Dragon (MFR) |
-| 23:11 | **Mitsuki10982**: Ride-A-Pet Potion, River Otter (M) | **duuu0605**: Pet Handler Pro Certificate |
-| 23:11 | **Lerixiss**: Black-Footed Ferret (M) | **providentiaIl**: Ride-A-Pet Potion |
-| 23:11 | **angeI_bIxom**: Alley Cat (R), Australian Kelpie, Koi Carp, Red Fox, Ginger Cat | **1w1kulka1w1**: Unicorn (NR) |
-| 23:11 | **FORSHADOWSKU**: Amami Rabbit, Toasty Red Panda, Tarsier | **Mariyansofi**: Ride-A-Pet Potion |
-| 23:11 | **mushroomsaremyfav2**: Cryptid (FR), Munchkin Cat (NFR), Snowy Walrus (M), Fly-A-Pet Potion | **Shhdhehdneirjndnd**: Christmas Pudding Pup (NFR), Kelp Captain (MFR), Queen Bee (MFR), Gaelic Fae (MFR), Dango Penguins (M), Orange Butterfly (MFR) |
-| 23:11 | **giqxzo**: 2022 Birthday Party Hat, Unicorn Horn, 2022 Birthday Party Horn ×2, Tiny Wings ×2, Moon Rabbit (MFR), Candy Cane Snail (MFR), Spring Bunny Hood ×2, Toaster Hat, Rooster (MFR) | **pollylemonlollyscwol**: Aurelicorn (FR), Aurelicorn ×11 |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
