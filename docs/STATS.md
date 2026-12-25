@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 16:11 UTC by the scrape workflow._
+_Updated 2026-12-25 16:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 16:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 83,914 | 2026-12-25T16:11 |
-| elve | 45 | 95,207 | 2026-12-25T16:10 |
+| amvgg | 45 | 84,059 | 2026-12-25T16:15 |
+| elve | 45 | 95,244 | 2026-12-25T16:16 |
 
-## AMVGG completed trades: 221,434 total
+## AMVGG completed trades: 221,450 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 3,001 |
+| 2026-12-25 | 3,017 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 16:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:11 | **Babielily1**: Rainbow Maker | **onyx11414**: Christmas Pudding Pup (NR), Rain Cloud Hat ×3, Ride-A-Pet Potion ×2, Candicorn |
-| 16:11 | **roblox_user_5681012407**: Candicorn, Fly-A-Pet Potion, Ride-A-Pet Potion, Strawberry Hatchlings | **TT1doRAs**: Turtle (FR) |
-| 16:11 | **jagarelsa2007**: Golden Lettuce | **hiwhat043**: Ride-A-Pet Potion ×2 |
-| 16:11 | **someone80725**: Munchkin Cat (R), Shark Puppy, Brown Bear | **dearlyhenry**: Unicorn Horn, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
-| 16:11 | **CadenChallenges**: Angus Calf (MFR) | **Itz_koraaaa0**: Fly-A-Pet Potion ×2 |
-| 16:11 | **AmiJullia**: Pink Betta Fish ×4, Cracked Egg | **keisha_123654**: Pink Betta Fish (N) |
-| 16:11 | **Cakeicorn6**: Cryptid (FR) | **Rayv_S**: Rainbow Maker, Candicorn (FR) |
-| 16:11 | **Yakkuji**: Frost Fury (FR), Copycat | **vvsbvvss**: Caterpillar |
-| 16:11 | **Doshi_Wtapkax**: Ice Cream Hermit Crab | **St4rr88**: Pupcake ×2 |
-| 16:11 | **tulipa100000**: French Bulldog, Crystal Egg | **rbxx_tess**: Ride-A-Pet Potion |
-| 16:11 | **fyiiarii**: Sakura Spirit | **ARLEKIN4Ok1**: Spring Bunny Hood |
-| 16:11 | **Remihah_a**: Pupcake (MR), Pupcicle (N) | **maymayz321**: Amami Rabbit (M) |
-| 16:11 | **makaka90049**: Turtle (R), Elephant (R), Candicorn (FR), Fly-A-Pet Potion ×4, Munchkin Cat (NR) | **Torporxx**: Cryptid (FR) |
-| 16:11 | **floralplum**: Paint Sealer ×11 | **fyfybaby684**: Cold Cube (N), Tree Sasquatch (N) |
-| 16:11 | **hgtyurtey**: Angelic Mistletroll (N) ×2, Angelic Mistletroll ×6, Snowy Cookie | **pl4ntttitaw**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 16:15 | **kassieluvsyou3**: Aurelicorn | **yeetimaheadout7**: Werewolf (R) |
+| 16:15 | **Garret_Rbx**: Lion (FR), Ride-A-Pet Potion | **Danva95**: Bush Elephant (FR) |
+| 16:15 | **zephyrgoatt**: Goldfish ×2, Kappakid, Gingerbread Mouse ×2, Sea Angel, Brown-Chested Pheasant, Choco Penguin, Firefighter Gibbon, Giant Black Scarab, Green Amazon ×2, Hamster ×2, Dotted Eggy | **Mariyansofi**: Fly-A-Pet Potion |
+| 16:15 | **manucraftyt01tina**: Bready Necklace | **Syzmnshxcm**: Cotton Candy Hat |
+| 16:15 | **peppeRBXx**: Snowy Bear ×18 | **Youllneverknow2012**: Ride-A-Pet Potion |
+| 16:15 | **Pvnk_0x**: Balloon Unicorn (R), Bready Necklace | **uqxiyeol**: Balloon Unicorn (FR) |
+| 16:15 | **vincecarlthe1**: Albino Monkey (FR) | **kaywinxclub1**: Ride-A-Pet Potion ×18 |
+| 16:15 | **lovelydove480**: Rainbow Maker | **aisha_Xu**: Cow (NFR) |
+| 16:15 | **14kersxn**: Cryptid (FR), Arctic Reindeer (FR), Pet Handler Pro Certificate ×2, Fly-A-Pet Potion, Ride-A-Pet Potion, Mexican Wolf (M) | **XxxMorennoxxX726**: Crow (FR) |
+| 16:15 | **sugar_lover61**: Arctic Reindeer (FR), Kangaroo (NFR), Turtle (FR), Turtle (R), Fairy Bat Dragon (FR), Silverback Gorilla (NFR) ×2, Fly-A-Pet Potion ×2 | **Reterirbair1989**: Owl (FR) |
+| 16:15 | **kittykatloverrr1**: Reindeer Dragon | **Happy_Rainbowgirls**: Pain au Chat |
+| 16:15 | **AdamBawaaneh6**: Parrot (FR), Peppermint Penguin, Fly-A-Pet Potion ×4 | **999Luzy**: Owl (FR) |
+| 16:15 | **MrIcedKofi**: Lebkuchilla, Sloth (R) | **GI4MMAGL4SMX0**: Fly-A-Pet Potion |
+| 16:15 | **obv1camyy**: Goose | **AncientLady2**: Alpaca (FR), Puffin |
+| 16:15 | **Vxmptomato**: Spring Bunny Hood, Ride-A-Pet Potion | **Mahsenua**: Cherry Blossom Hang Glider |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
