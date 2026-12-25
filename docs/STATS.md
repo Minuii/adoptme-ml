@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-25 22:41 UTC by the scrape workflow._
+_Updated 2026-12-25 22:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 68 | 2026-11-11T1036Z | 2026-12-25T0146Z |
-| amvgg | 175 | 2026-11-11T1036Z | 2026-12-25T2146Z |
+| amvgg | 176 | 2026-11-11T1036Z | 2026-12-25T2246Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 98,083 | 2026-12-25T22:41 |
-| elve | 45 | 111,330 | 2026-12-25T22:40 |
+| amvgg | 45 | 98,274 | 2026-12-25T22:46 |
+| elve | 45 | 111,344 | 2026-12-25T22:46 |
 
-## AMVGG completed trades: 223,587 total
+## AMVGG completed trades: 223,603 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 5,154 |
+| 2026-12-25 | 5,170 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 22:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:41 | **RS_CurrentGrind**: Border Collie (NR), Turtle (FR), Unicorn Horn, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6 | **GABYPLAZES**: Haetae |
-| 22:41 | **awhxxemxly**: Spring Bunny Feet, Star Sunglasses | **Mariyansofi**: Fly-A-Pet Potion |
-| 22:41 | **santixz112**: Aurelicorn ×2, Strawberry Hatchlings ×2 | **Surebee_64**: Alpaca |
-| 22:41 | **deliaetarerau**: Ride-A-Pet Potion | **LagnerVove**: Rose Quartz Glow Mega Neon Paint, Velvet Fuchsia Mega Neon Paint |
-| 22:41 | **Xxxasiaprincess**: Cow (FR), Cabbit (R), Turtle (FR) | **vivvlly**: Evil Unicorn (FR) |
-| 22:41 | **1m_0LD8**: Ermine (MR) | **kitkat08496**: Pancake Stack |
-| 22:41 | **onlyme_lizal**: Turtle (R) | **Daniel_Sparkly262**: Kangaroo (FR), Slime (NR) |
-| 22:41 | **SawChan_7u7**: Pirate Hat, Bewitched Hat, Taco ×2, Growing Flower Hat | **aittekanashiine**: Fly-A-Pet Potion |
-| 22:41 | **m1lxnav**: Tiny Whiskerpips ×8 | **Charlottesstxr**: Dragonfruit Fox |
-| 22:41 | **Markopolisen9**: Giraffe (NFR), Dalmatian (FR), Frost Fury, Fly-A-Pet Potion | **luvmamir**: Bat Dragon (FR) |
-| 22:41 | **miyukibryl**: Ride-A-Pet Potion ×5 | **SawChan_7u7**: Head Chef |
-| 22:41 | **Amvggtrades70**: Frostbite Bear (R), Maine Coon (M), Wood Pigeon | **Kuboyasu_saiki**: Werewolf (R) |
-| 22:41 | **Groyidd_gg**: Ride-A-Pet Potion, Fly-A-Pet Potion | **SawChan_7u7**: Snowy Cookie, Snowy Fox, Robin (N), Wolf (N), Elf Hat, Ancient Dragon, Ribbon Seal, Orangutan, Granny Wolf |
-| 22:41 | **Bot_202l**: Turtle (NFR), Peppermint Penguin (R) | **iiCoffee_Crazeii**: Mermicorn (NFR) |
-| 22:41 | **Kylian_Mbappe10FC**: Cabbit (NFR), Ride-A-Pet Potion ×4, Mexican Wolf (M), Alicorn, Gibbon | **giqxzo**: Peppermint Penguin (NFR) |
+| 22:46 | **12brjul**: Arctic Reindeer (NFR), Strawberry Shortcake Bat Dragon (FR), Cow (FR), Aurora Fox (NFR), Jester Dragon (NFR) | **FoxyChanU3U**: Owl (FR) |
+| 22:46 | **Siren_AriaBlaze**: Ride-A-Pet Potion | **LagnerVove**: Fresh Seafoam Mega Neon Paint |
+| 22:46 | **Maayas_17alt1**: Werewolf (NFR), Sheeeeep (NR) | **abejita2011com**: Christmas Pudding Pup (MFR), Zombie Wolf ×2 |
+| 22:46 | **kandiisweetzz**: Tilcayo (FR) | **hazyhakucho**: Turtle (R) |
+| 22:46 | **z1_u1**: Turtle (FR) | **Bonzo_H**: Undead Jousting Horse (FR) |
+| 22:46 | **LOVE_LANKYBOX2011**: Turtle (NFR), Tri-horned Treehopper | **EHSTASAMKAS**: Mini Pig (FR) |
+| 22:46 | **silenceddfeelings**: Crocodile (FR), White Chef Hat | **gator_Gus**: Glormy Leo (NFR) |
+| 22:46 | **werwsdfertg**: Ride-A-Pet Potion | **sa_shafan**: Tiny Whiskerpips ×6 |
+| 22:46 | **Nastiya1213**: Turtle (FR), Fly-A-Pet Potion ×6 | **Lem0n_org**: Cow (FR) |
+| 22:46 | **sugardollzs**: Crystal Egg ×18 | **uczro**: Ride-A-Pet Potion |
+| 22:46 | **MakaylaReed07**: Reindeer Dragon ×9 | **Herbert_Hoo**: Cracked Egg, Ride-A-Pet Potion |
+| 22:46 | **chikilina12345679**: Tiny Whiskerpips ×3 | **lovezgerthy**: Bee ×4 |
+| 22:46 | **nachto100**: Pig (FR) | **trecnor**: Aurelicorn (FR) |
+| 22:46 | **Kids_535353**: Ride-A-Pet Potion | **olik_2305**: Tiny Whiskerpips ×5, Santasquatch |
+| 22:46 | **piripitiflautica2309**: Cabbit (FR), Candicorn | **paulinadui**: Dalmatian (FR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
