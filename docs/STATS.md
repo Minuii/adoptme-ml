@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 04:46 UTC by the scrape workflow._
+_Updated 2026-12-25 04:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 04:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 60,502 | 2026-12-25T04:45 |
-| elve | 45 | 68,433 | 2026-12-25T04:45 |
+| amvgg | 45 | 60,812 | 2026-12-25T04:55 |
+| elve | 45 | 69,016 | 2026-12-25T04:55 |
 
-## AMVGG completed trades: 219,219 total
+## AMVGG completed trades: 219,249 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 786 |
+| 2026-12-25 | 816 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 04:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:45 | **DeffnotLIV_8**: Musk Ox (MFR) | **sutsujid_6**: Strawberry Hatchlings |
-| 04:45 | **whimsyyblues**: Jekyll Hydra (FR) | **Jdisoskdjdbd**: Tortuga de la Isla (NFR) |
-| 04:45 | **beatrizilda123**: Strawberry Hatchlings (NR) | **LOVE_LANKYBOX2011**: Sugar Axolotl (NFR) |
-| 04:45 | **Danic999pvz2**: Chocolate Dutch Guinea Pig | **hardtolovegently**: Golden Rat |
-| 04:45 | **TwistedK1tty**: Turtle (NFR), Cow (FR) ×2, Strawberry Shortcake Bat Dragon (FR) | **SayohyeahHoa12**: Parrot (FR) |
-| 04:45 | **streylla**: Nessie (FR), Haetyphoon | **9_Aulx**: Frost Fury (FR) |
-| 04:45 | **HyperEdwin620**: Chocolate Dutch Guinea Pig (MFR), Moonbeam Peacock (NFR), Seagull Yell Animated Sticker, Blazing Lion Animated Sticker, Peppermint Penguin (FR), Turtle (FR), Tiny Wings | **AutoHasRisen**: Crow (FR) |
-| 04:45 | **LieuweGeerte07**: Ride-A-Pet Potion ×3 | **xDxvil777**: Cake Friend (N) |
-| 04:45 | **Dad_TheGamer528**: Strawberry Hatchlings | **Mary_Biscuit**: Mr. Whiskerpips (M), Mrs. Whiskerpips (M) |
-| 04:45 | **pinky_96702**: Frosty Glow Mega Neon Paint | **Paimonde**: Hooray Pink Mega Neon Paint |
-| 04:45 | **vivvlly**: Arctic Fox (R), Shark Puppy (FR), Ride-A-Pet Potion ×2 | **02_Hxl**: Siamese Cat (R) |
-| 04:45 | **pmpjmg1**: Aurelicorn | **Parisirisx**: Strawberry Hatchlings (FR), Fly-A-Pet Potion |
-| 04:45 | **hollywoodwow1**: Candyfloss Chick (MFR) | **panconteso**: Frostbite Bear (MFR) ×2 |
-| 04:45 | **y0urquican**: Gemstone Egg ×3 | **MINIBLOX_GAMER2**: Ride-A-Pet Potion |
-| 04:36 | **dyna911**: Fly-A-Pet Potion ×5, Cracked Egg | **pollosmvg3**: Arctic Fox |
+| 04:55 | **en20205**: Harp Seal (MFR), Ride-A-Pet Potion | **flopy231985**: Frostbite Cub (MFR), Burger Bear (M), Mirai Moth (MR) |
+| 04:55 | **pwxnii**: Pupcake (NFR), Tasmanian Devil (N), Ride-A-Pet Potion, Sushi Penguin, Ezo Flying Squirrel (N) ×2, Banana Hat, Eggnog Hare (N), Pomeranian ×3 | **Xx_Desi23**: Tasmanian Devil (MFR) |
+| 04:55 | **hnzsqx**: Giraffe (MFR) | **Shhdhehdneirjndnd**: Evil Unicorn (MFR), Diamond Butterfly (MFR) ×2, Jekyll Hydra (NFR) ×2, Silverback Gorilla (MFR) ×5, Amethyst Penguin (FR), Happy Clam (MFR), Haetyphoon (MFR) |
+| 04:55 | **Imdelulu120**: Skelicorn (M), 2026 Birthday Butterfly (M), Ratatoskr (M), Halloween Black Mummy Cat (N), Pterodactyl (N) | **Ilovedamon059**: Ride-A-Pet Potion ×4 |
+| 04:55 | **ailiniscool2**: Strawberry Hatchlings, Snowy Bear (N), Snowy Bear ×2, Bobageist, Snowshoe Hare ×2 | **princesspeachlover_1**: Strawberry Hatchlings (R) |
+| 04:55 | **pinky_96702**: Hooray Pink Mega Neon Paint | **Biskiterr**: Candyfloss Mega Neon Paint |
+| 04:55 | **Cottontail2006**: Frosty Glow Mega Neon Paint | **Biskiterr**: Campfire Stories Mega Neon Paint |
+| 04:55 | **LieuweGeerte07**: Ride-A-Pet Potion | **notxxcloudysky**: Burger Bear |
+| 04:55 | **zxl0106**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **PretheproYT**: Glacier Kitsune (R) |
+| 04:55 | **everleighduck**: Grave Owl (M) | **dyna911**: Pet Handler Pro Certificate ×2 |
+| 04:55 | **Robloxian663027334**: Giraffe (NFR), King Bee ×2, Giant Blue Scarab | **kaylamicmi**: Frost Dragon (NFR), Frost Dragon (FR), Octopus (FR) |
+| 04:55 | **cbmelissa**: Bunny Swirl (M), Ride-A-Pet Potion | **Sirswagalishsus**: Pet Handler Pro Certificate ×5 |
+| 04:55 | **ThisIsntMyAcc9**: Dalmatian (FR), Gemstone Egg | **Harleylizzyqueen**: Orchid Butterfly (FR) |
+| 04:55 | **IIWANTTHEW**: Dalmatian (MFR), 2022 Birthday Cake, Unicorn Horn | **disparadact**: Balloon Unicorn (NFR) |
+| 04:55 | **TMDung20**: Peppermint Penguin (R) | **dnei30fast**: Aurelicorn ×3 |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
