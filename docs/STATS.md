@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 01:46 UTC by the scrape workflow._
+_Updated 2026-12-25 01:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 01:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 54,186 | 2026-12-25T01:46 |
-| elve | 45 | 61,453 | 2026-12-25T01:46 |
+| amvgg | 45 | 54,549 | 2026-12-25T01:56 |
+| elve | 45 | 61,973 | 2026-12-25T01:55 |
 
-## AMVGG completed trades: 218,744 total
+## AMVGG completed trades: 218,769 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 311 |
+| 2026-12-25 | 336 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 01:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:46 | **addAquaskycode2015**: Turtle (R), Cow, Shark Puppy (FR) | **vcxitb_new**: Aurelicorn ×6 |
-| 01:46 | **OG_Kylen44840**: Turtle | **luvhtildaxx**: Catte (MR), Aurelicorn |
-| 01:46 | **uandmeforever8**: Cow (NR) | **IMAO_Kiy23ALT**: Cow (FR) ×2, Ride-A-Pet Potion ×2, Halloween Slime Mega Neon Paint |
-| 01:46 | **doumalov34**: Nessie (R) | **Hikooji8**: Red Fox (MFR) |
-| 01:46 | **kins946**: Sugar Glider, Werewolf (FR) | **merli_21222**: Goose (R) |
-| 01:46 | **WhyAreYouSoooDumb**: Aurelicorn ×3, Fly-A-Pet Potion ×2 | **shfjgkfhskg33**: Chocolate Chip Bat Dragon (FR) |
-| 01:46 | **diswcordkitty**: Rainbow Maker | **Noob_saber000**: Queen Bee Slippers |
-| 01:46 | **ixkIsaa**: Copycat (NR), Fly-A-Pet Potion | **fridda1987**: Arctic Fox (NR), Ride-A-Pet Potion |
-| 01:46 | **kenzsasleep**: Parrot (FR), Siamese Cat (R), Fly-A-Pet Potion | **Kipperlekangaroo**: Sushi Penguin (MFR), Hare (MFR) ×2, Red Dutch Guinea Pig (MFR) |
-| 01:46 | **Yuixxx_000**: Cotton Candy Hat | **Selma5510**: Bewitched Hat |
-| 01:46 | **Huge_Soda**: Fallow Deer (R) | **cliuic**: Fly-A-Pet Potion ×4 |
-| 01:46 | **egoohated**: Bready Necklace | **liza8498**: Unfortunate Eyelashes |
-| 01:46 | **starlight_shimmers2**: Pancake Stack | **rei_victimX**: Schoolhouse Home |
-| 01:46 | **CamilleandJustina100**: Alpaca ×2, Cabbit (R) ×2, Alpaca (R), Cabbit (FR), Crocodile (FR), Spring Bunny Feet | **savemychickensui**: Balloon Unicorn (FR), Cryptid, Tiny Wings |
-| 01:46 | **SakuralordSG**: Border Collie (MFR) | **vlxxpire**: Aurelicorn ×14 |
+| 01:56 | **KrypticKyanite333**: Werewolf (FR) | **EdgyXvX**: Grim Dragon |
+| 01:56 | **vivvlly**: Balloon Unicorn (R) | **levininja46yt**: Giant Panda (FR), Tiny Wings |
+| 01:56 | **x3DTON_5**: Reindeer Dragon ×11 | **leenH2009**: Ride-A-Pet Potion |
+| 01:56 | **csg8r**: Siamese Cat (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **mommy_vka123**: Elephant (R), Arctic Fox (FR), Groundhog, Chocolate Labrador (NR) |
+| 01:56 | **Lixxxvy**: Husky (NFR) | **CadenChallenges**: Ride-A-Pet Potion ×7 |
+| 01:56 | **sologatos16**: Admin Abuse Egg ×4 | **MakeupGirl_2008**: Snowshoe Hare |
+| 01:56 | **shfjgkfhskg33**: Pig | **yesterboni0**: Ride-A-Pet Potion ×10 |
+| 01:56 | **CadenChallenges**: Catte (R) | **loiol1004**: Ride-A-Pet Potion |
+| 01:56 | **mywhimsy**: Hedgehog (MFR), Rain Cloud Hat | **awhhzaii**: Sakura Spirit (MFR), Hare (MFR), Polar Bear (MFR), Dalmatian (MFR) |
+| 01:56 | **menjivarm**: Chihuahua ×5, Purrowl | **LAHNLAHNLAHN**: Ride-A-Pet Potion |
+| 01:56 | **Shhdhehdneirjndnd**: Silverback Gorilla (MFR) ×6, White Amazon (MFR) | **pupsoflove**: Diamond Butterfly (MFR) |
+| 01:56 | **user183847274**: 2021 Uplift Butterfly (MFR), Fossa (MR), Mrs. Whiskerpips (MFR) | **Lola_ant34**: Bunny Swirl (MFR) |
+| 01:56 | **Usuario30x**: Dalmatian (FR) | **dountflame**: Hot Doggo (FR), Elephant (FR), Ride-A-Pet Potion |
+| 01:56 | **PunkPudd1e**: Gemstone Egg ×3 | **FrontalSphere85**: Ride-A-Pet Potion |
+| 01:56 | **YakubisoSon**: Ride-A-Pet Potion ×12 | **laylaangel1309**: Aurelicorn |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
