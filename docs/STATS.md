@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 05:41 UTC by the scrape workflow._
+_Updated 2026-12-25 05:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 05:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 62,407 | 2026-12-25T05:41 |
-| elve | 45 | 70,658 | 2026-12-25T05:40 |
+| amvgg | 45 | 62,592 | 2026-12-25T05:45 |
+| elve | 45 | 70,679 | 2026-12-25T05:46 |
 
-## AMVGG completed trades: 219,333 total
+## AMVGG completed trades: 219,360 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 900 |
+| 2026-12-25 | 927 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 05:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:36 | **LumDayy**: Ride-A-Pet Potion ×2, Pet Handler Pro Certificate | **addmeon_mymain**: Kappakid (M) |
-| 05:36 | **sirena2677**: Shark Puppy, Arctic Fox ×2, Irish Water Spaniel (FR), Matcha Cat (R), Matcha Cat, Llama, Ride-A-Pet Potion | **snowdrift18**: Midnight Dragon (R), Tri-horned Treehopper (R), Sakura Spirit (R), Rose Dragon (FR), Nessie (R), Phantom Dragon (R), Arctic Dusk Dragon (FR), Dancing Dragon (FR), Halloween White Ghost Dragon, Latte Kitsune (FR), Puffin, Kookaburra |
-| 05:36 | **aumanpu**: Ride-A-Pet Potion ×5 | **heladitoooUnU**: Fly-A-Pet Potion ×3 |
-| 05:36 | **sct_sct1999**: Ride-A-Pet Potion | **hojijiji7007**: Lebkuchilla |
-| 05:36 | **aqwrty9**: Fly-A-Pet Potion, Yellow Instant Camera | **mamba_670**: Celebrity Mansion |
-| 05:36 | **aqwrty9**: Chocolate Dutch Guinea Pig (M), Arctic Fox, Castle Hermit Crab (MR), Husky (NR), Zombie Wolf (R), Easter Bunny (M), Ghost (M) | **lardpole981**: Dalmatian (FR) |
-| 05:36 | **Xxskibidy67**: Peppermint Penguin | **xxlazypiggyxx**: Fairy Bat Dragon (FR), Cow Calf (M), Mexican Wolf (M) |
-| 05:36 | **ImAFurryWhyNo**: Mini Pig (R), Ghost (M) | **aqwrty9**: Arctic Reindeer (FR) |
-| 05:36 | **Sp1nd_sh**: Tilcayo (FR), Werewolf (FR), Majestic Pony (NFR) | **Rosalilagu**: Werewolf (NFR) |
-| 05:36 | **JUSTZICX**: Aurelicorn (NR) | **wldnsdlrnldudna**: Turtle (R), Turtle (FR) |
-| 05:36 | **wkittenm**: Alicorn ×18 | **emily_lup36**: Dango Penguins |
-| 05:36 | **PlisRidePet089**: Cow (FR) | **aqwrty9**: Scarebear (MR), Tiny Wings, Spring Bunny Hood |
-| 05:36 | **prokilers7**: Arctic Reindeer (MFR) | **lockefoo**: Frost Dragon (FR) |
-| 05:36 | **ccdbgt1**: Fly-A-Pet Potion | **FancyPhresh**: Llama |
-| 05:36 | **yanyanocup4**: Ice Cream Hermit Crab (MFR), Pet Handler Pro Certificate, Binturong | **Cyxaruk_9877**: Candicorn (NFR) |
+| 05:45 | **lveenorl**: Unicorn (NFR) | **BlockGiga305**: Fly-A-Pet Potion ×3 |
+| 05:45 | **dollcloud**: Strawberry Hatchlings (N) ×3, Strawberry Hatchlings ×2 | **xx_sunny2003**: Owl (FR) |
+| 05:45 | **XxChoco_WhitebunnyxX**: Tanuki (M), Dugong (M) | **fgfhhkjy**: Peachick (MFR) |
+| 05:45 | **silenceddfeelings**: Canadian Goose (MFR), Shark Puppy (FR) | **WillowpillowpiggyWL**: Ring-Tailed Lemur (NFR) |
+| 05:45 | **Sabanaoepd9**: Frost Dragon (FR) | **dawg1723**: Strawberry Shortcake Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon (R), Chocolate Chip Bat Dragon (FR) ×3, Chocolate Chip Bat Dragon (R), Werewolf (R) |
+| 05:45 | **TheRealXTentacionXX**: Arctic Reindeer (NFR), Dog | **awepolarbear**: Aurelicorn (N), Aurelicorn ×4, Ride-A-Pet Potion ×3 |
+| 05:45 | **ilove_milkywayss**: Ride-A-Pet Potion ×6 | **melynagamer3**: Ice Cream Cone Hat |
+| 05:45 | **jetty9325**: Ride-A-Pet Potion | **sugardollzs**: Crystal Egg ×18 |
+| 05:45 | **Reveknalt1**: Dragonfly ×18 | **Trading_Avmgg**: Ride-A-Pet Potion |
+| 05:45 | **ItssLizz00**: Caelum Cervi (MFR), Frostbite Cub (MFR), Pretty Pony (MFR), Yeti (MR), Black Macaque (M), Pupcake (M) | **Marilynbrandt662**: Strawberry Hatchlings (MFR) |
+| 05:45 | **Torporxx**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings ×2 | **noob1962963**: Dalmatian (FR) |
+| 05:45 | **LIKAN_0410**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Torporxx**: Aussie Egg |
+| 05:45 | **cotoncolector**: Shark Puppy | **cookiesgirl1122345**: Aurelicorn |
+| 05:45 | **little_giant03**: Owlbear (NR), Pancake Stack | **hqt7fw**: German Shepherd (MFR) |
+| 05:45 | **jay_jay1047**: Ride-A-Pet Potion | **wsgxlucyy**: Paint Sealer ×13 |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
