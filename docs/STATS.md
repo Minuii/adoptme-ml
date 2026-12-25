@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 14:16 UTC by the scrape workflow._
+_Updated 2026-12-25 14:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 14:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 79,873 | 2026-12-25T14:15 |
-| elve | 45 | 90,371 | 2026-12-25T14:16 |
+| amvgg | 45 | 80,258 | 2026-12-25T14:26 |
+| elve | 45 | 90,962 | 2026-12-25T14:25 |
 
-## AMVGG completed trades: 220,888 total
+## AMVGG completed trades: 220,937 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 2,455 |
+| 2026-12-25 | 2,504 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 14:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:15 | **ggjrtemuw**: Pet Handler Pro Certificate ×6 | **CantLoginaa**: Arctic Fox (FR) |
-| 14:15 | **Nastya_367367**: Aurelicorn | **dagam78**: Pig (FR) |
-| 14:15 | **renleaf090640**: Aurelicorn ×2, Ride-A-Pet Potion | **dagam78**: Turtle (FR) |
-| 14:15 | **daran_waren**: Phoenix (MFR), Arctic Dusk Dragon, Ride-A-Pet Potion | **Kerimverse**: 2022 Birthday Party Hat |
-| 14:15 | **rurueirueiieoeo**: Fly-A-Pet Potion | **Icerbx_05**: Angus Cow (M), Frozen Penguin, Angelic Mistletroll, Snow Globe Box, Holly Moth ×4, Soulfire Animated Sticker |
-| 14:15 | **Dolce_Milk408**: Lunar White Tiger (N), Scarecrow Horse (N), Toucan (N) | **vespersil**: Ride-A-Pet Potion |
-| 14:15 | **DontCallMe2nd**: Ride-A-Pet Potion ×11 | **realdevreq**: Aurelicorn |
-| 14:15 | **C2222BA**: Ride-A-Pet Potion ×4 | **padrequibuloy**: Jester Dragon |
-| 14:15 | **llkkiop12345**: Arctic Fox (FR) | **Tree092109**: Ride-A-Pet Potion ×10 |
-| 14:15 | **behwead**: Cow (MFR) | **jaceisdabest1012**: Pig (MFR), Glormy Leo (MFR), Hare (MFR), Kookaburra (MFR) |
-| 14:15 | **lbtmlover**: 2D Doggy | **nejnuu9**: Lebkuchilla |
-| 14:15 | **manucraftyt01tina**: Strawberry Shortcake Bat Dragon (R) | **Maexnzz**: Candyfloss Chick (R), Werewolf, English Sheepdog (N), English Sheepdog (R), English Sheepdog ×3, Pet Handler Pro Certificate ×2, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
-| 14:15 | **ENNARD_010203**: Catte, Hooray, Diamond Griffin, Rubber Ducky | **anaa_adt**: Ride-A-Pet Potion |
-| 14:15 | **CeRHIMON**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **axnuchu**: Copycat |
-| 14:15 | **66mint_99**: Ride-A-Pet Potion | **itspartytime097**: Angelic Mistletroll ×12 |
+| 14:26 | **uu2i3iy**: Sakura Spirit (F) | **Madlilz100**: Fly-A-Pet Potion ×3 |
+| 14:26 | **ccryingsorrows**: Moonbeam Peacock | **iellyzavt**: Bald Eagle, Diamond Albatross |
+| 14:26 | **Home_Dome20**: Aurelicorn (NFR) | **komanda_2280**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings, Lamb |
+| 14:26 | **Va1sXx**: Ride-A-Pet Potion ×11, Fly-A-Pet Potion ×2 | **popadastr000**: Border Collie (R) |
+| 14:26 | **lounaa_sbst**: Puddleducks Hood, Waterfall Hat | **FIurryball1234**: Butter Knife |
+| 14:26 | **Iovelettersinjapan**: Polar Bear (R), Pirate Hat | **01xfzv**: Ghostly Cat (M) |
+| 14:26 | **anutik_awesome**: Sunglider (N), Puppeteer Hand | **qtsxblings**: Pet Handler Pro Certificate |
+| 14:26 | **str4wberry_e**: Snowball Pug (M) | **nebosplav**: Spring Bunny Hood |
+| 14:26 | **ChinamiLun**: Golden Dragon ×3, Ancient Dragon ×2, Alicorn ×3, Hooray, Pain au Chat ×2 | **arielel_elfirfiicf**: Lebkuchilla |
+| 14:26 | **EMAE_ty0**: Shark Puppy (R), Pig (R) | **elsalinat**: Turtle (FR) |
+| 14:26 | **Copyology**: Strawberry Shortcake Bat Dragon (FR) | **PleaseNoDroppingPets**: Arctic Dusk Dragon (MFR) |
+| 14:26 | **Nastya_367367**: Aurelicorn (R), Ride-A-Pet Potion ×3 | **Skygui777**: Lion (FR) |
+| 14:26 | **amirixie**: Snowy Bear (N), Pangolin (N), Caramelgeist (N), Ocelot (N) ×2, Bunny (N), Mexican Wolf (N), Rabbit (N), Jiggly Jerboa (N) | **vespersil**: Ride-A-Pet Potion |
+| 14:26 | **01xfzv**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Kitty Biscuit | **neverforgetmexD1**: Dango Penguins (N) |
+| 14:26 | **70daysofsuffering**: Bat Dragon (FR), Giraffe (FR) ×2, Puffin (MFR), Candicorn (R), Unicorn Horn | **theseller63**: Owl (MFR), Owl (FR), Hot Doggo (FR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
