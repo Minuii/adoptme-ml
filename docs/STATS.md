@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 03:11 UTC by the scrape workflow._
+_Updated 2026-12-25 03:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 03:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 57,295 | 2026-12-25T03:11 |
-| elve | 45 | 64,812 | 2026-12-25T03:10 |
+| amvgg | 45 | 57,478 | 2026-12-25T03:15 |
+| elve | 45 | 64,850 | 2026-12-25T03:16 |
 
-## AMVGG completed trades: 218,988 total
+## AMVGG completed trades: 218,993 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 555 |
+| 2026-12-25 | 560 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,6 +39,11 @@ _Updated 2026-12-25 03:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:15 | **01_xPhysic**: Kitty Bat (N) | **Cyxaruk_9877**: Fly-A-Pet Potion |
+| 03:15 | **Gonzpro5858**: Fly-A-Pet Potion ×9 | **uziizvt**: Ride-A-Pet Potion ×16 |
+| 03:15 | **Puppylover227331**: Cow (FR), Cow (R) | **Jansel1500**: Pet Handler Pro Certificate, Rainbow Maker |
+| 03:15 | **peachty_flowerss**: Border Collie (NR), Werewolf (FR), Flaming Fox (R), Cerberus (R), Ride-A-Pet Potion | **sliperyslopess**: Dalmatian (FR) |
+| 03:15 | **mae_loveuwu**: Kangaroo (NFR) | **GONEP12Y**: Cow (FR) |
 | 03:11 | **Kitelia1**: Frost Fury (R), Ride-A-Pet Potion ×3, Pet Handler Pro Certificate | **Oneran0**: Pig (R) |
 | 03:11 | **xikell**: Gemstone Egg, Angelic Mistletroll ×2, Holly Moth | **XxwelcomenoobxX**: Ride-A-Pet Potion |
 | 03:11 | **nnoixz**: Pain au Chat ×11 | **corruptedbyIove**: Fly-A-Pet Potion |
@@ -49,11 +54,6 @@ _Updated 2026-12-25 03:11 UTC by the scrape workflow._
 | 03:06 | **RukkaaStore**: Ezo Flying Squirrel ×18 | **reajeamg**: Ride-A-Pet Potion |
 | 03:06 | **CarlyArtzVA**: Ride-A-Pet Potion, Angelic Mistletroll ×16 | **Samykmr**: Angelic Mistletroll (M) |
 | 03:06 | **Kssu_ya13**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×5, Pet Handler Pro Certificate | **zzingzzing090221**: Kangaroo (FR) |
-| 03:06 | **Lovely191981**: Mini Schnauzer (M), Kangaroo | **Will0w_LIGHT2021**: 2022 Birthday Party Hat, 2022 Birthday Party Horn |
-| 03:06 | **Henryzlx**: Ring-Tailed Lemur (N), Fly-A-Pet Potion ×3 | **KALEIGHTHEPANDA12**: Aurelicorn ×2 |
-| 03:06 | **weisheng010609**: Haetae (FR) | **ice_ido**: Sheeeeep (MFR) |
-| 03:06 | **encantaelzorro**: Giant Panda (FR), Giant Panda, Evil Unicorn (FR), Ride-A-Pet Potion | **ice_ido**: Giraffe (FR) |
-| 03:06 | **The_MONSTERmx**: Aestus, Fanghorn Tortoise | **20girlgirlqween20**: Velocirooster |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
