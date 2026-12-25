@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 03:31 UTC by the scrape workflow._
+_Updated 2026-12-25 03:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 03:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 58,011 | 2026-12-25T03:30 |
-| elve | 45 | 65,458 | 2026-12-25T03:31 |
+| amvgg | 45 | 58,326 | 2026-12-25T03:41 |
+| elve | 45 | 66,041 | 2026-12-25T03:40 |
 
-## AMVGG completed trades: 219,043 total
+## AMVGG completed trades: 219,067 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 610 |
+| 2026-12-25 | 634 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 03:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:30 | **c0l1sh**: Spring Bunny Hood, Ride-A-Pet Potion | **vlxxpire**: Harp Seal (N) |
-| 03:30 | **Lvrsbrii**: Angelic Mistletroll (M) | **dangomocho**: Peachick (MFR) |
-| 03:30 | **02_Hxl**: Pig (FR) | **fenekitfixismymain**: Arctic Fox (FR), Ride-A-Pet Potion |
-| 03:30 | **dangomocho**: Aurora Fox (MFR), Aestus (MFR), Gargoyle (MFR), Super Saru (MFR), Rainbow Maker, Rain Cloud Hat, Seabed Creeper (MFR), Guardian Lion (MFR), Crystal Egg ×5 | **Marilynbrandt662**: Aurelicorn (MFR) |
-| 03:30 | **Skygui777**: Giant Panda (FR), Nessie (MFR), Crocodile (R), Unicorn (MFR), Blue Dog (FR), Spring Bunny Hood, Pink Cat (FR), Ride-A-Pet Potion ×2 | **higuysitskobe**: Haetae (FR), Parrot (FR) |
-| 03:30 | **c_ischeese**: Black Rhino ×6 | **imsIump**: Retired Egg ×4 |
-| 03:30 | **Marilynbrandt662**: Dango Penguins (MR) | **PixiePawsTrade**: Aurelicorn ×2 |
-| 03:30 | **mvikasaa**: Peppermint Penguin (FR), Fly-A-Pet Potion ×5 | **DalkRangerYt**: Strawberry Shortcake Bat Dragon (FR) |
-| 03:30 | **Thecl0wny_friend**: Siamese Cat (R) | **LeedleX_X**: Kangaroo (FR), Ride-A-Pet Potion ×3 |
-| 03:30 | **Marilynbrandt662**: Christmas Pudding Pup, Rose Dragon, Groundhog, Black Chow-Chow | **ssillymizukii**: Aurelicorn |
-| 03:30 | **L_person21**: Green Butterfly (MFR), Orange Butterfly (MFR), Cerberus (MFR), Zombie Wolf (MR), Burger Bear (MFR), Silverback Gorilla (MR) | **itmemyayall123**: Evil Unicorn (NFR) |
-| 03:30 | **jayjay080309**: Kangaroo (FR) | **syddeknee**: Frost Dragon Headband |
-| 03:30 | **peopleyyyy11**: Emperor Gorilla (FR), Emperor Gorilla (R) ×2 | **fluffyunicorns_932**: Jekyll Hydra (FR) |
-| 03:30 | **Milechka_Pilmeshka**: Fly-A-Pet Potion | **kenzuhie**: Wood Pigeon |
-| 03:30 | **chuuyahearts**: Turtle (FR) ×2 | **01_xPhysic**: Aurelicorn (NFR) |
+| 03:41 | **fluffyunicorns_932**: Owl (R) | **jellyfish1248396**: Arctic Fox (MFR), Rainbow Maker, Latte Kitsune (MFR), Arctic Fox |
+| 03:41 | **lmaoitsJoseph**: Pain au Chat ×12 | **Eunjaepretty**: Fly-A-Pet Potion |
+| 03:41 | **em0ollie**: Chocolate Chip Bat Dragon (MFR), Strawberry Shortcake Bat Dragon (MFR), Arctic Reindeer (FR), Halo, Fairy Bat Dragon (FR), Puffer Fish (MR), Candicorn (R), Slimingo (M) | **marchthenewest**: Bat Dragon (FR) |
+| 03:41 | **CandyCat151009_YX**: Angelic Mistletroll (N) ×4 | **Le_Mew0**: Fly-A-Pet Potion ×2 |
+| 03:41 | **Sc4rsp4wzz**: Latte Kitsune (MFR), Glormy Hound (NFR) | **kaktusijag**: Arctic Reindeer (FR) |
+| 03:41 | **chendalong**: Border Collie (MFR) | **bloodymedsss**: Rain Cloud Hat, Goose (FR), Goose (NFR), Ride-A-Pet Potion ×2 |
+| 03:41 | **0021xv**: Shark Puppy, Arctic Fox | **sirena2677**: Strawberry Hatchlings, Sugar Axolotl (R), Field Mouse (FR) |
+| 03:41 | **xxPoorToRichBebxx**: Angel Wings, Fly-A-Pet Potion ×2, Golden Lettuce | **Sarnai3**: Halo |
+| 03:41 | **PUPPY_ST4RR**: German Shepherd (NR) | **f1_xx1**: Meerkat (R) |
+| 03:41 | **Ani_StarYT**: Retired Egg ×18 | **shhakirraaaa**: Angelic Mistletroll ×4 |
+| 03:41 | **ADMBlazingLion2**: Elephant (FR) | **cat_cheek158**: Ride-A-Pet Potion ×18 |
+| 03:41 | **fyiiarii**: Candy Hare (NR), Corn Doggo (NR), Panda (MR), Love Bird (NR), Bee (MFR), Toucan (MFR) | **HelloKittyMR**: Candy Hare (MFR) |
+| 03:41 | **sugardollzs**: Crystal Egg ×18 | **Subtle_05**: Ride-A-Pet Potion |
+| 03:41 | **Shayreen1234**: Tuxedo Cat | **florence_23111**: Angelic Mistletroll ×6 |
+| 03:41 | **6cottonn_candyy9**: Ride-A-Pet Potion ×5 | **tarrace_house**: Gemstone Egg ×10 |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
