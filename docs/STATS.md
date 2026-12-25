@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 07:01 UTC by the scrape workflow._
+_Updated 2026-12-25 07:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 07:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 65,073 | 2026-12-25T07:01 |
-| elve | 45 | 73,394 | 2026-12-25T07:01 |
+| amvgg | 45 | 65,417 | 2026-12-25T07:11 |
+| elve | 45 | 73,910 | 2026-12-25T07:10 |
 
-## AMVGG completed trades: 219,549 total
+## AMVGG completed trades: 219,587 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 1,116 |
+| 2026-12-25 | 1,154 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 07:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:01 | **zxl0106**: Cow, Fly-A-Pet Potion ×2 | **ILoveCheeseYaey**: Chocolate Chip Bat Dragon (FR) |
-| 07:01 | **deadlylifty**: Angelic Mistletroll (M) | **RukkaaStore**: Ride-A-Pet Potion ×4 |
-| 07:01 | **XxElmmzxX**: Cow | **unixplode**: Aurelicorn ×3 |
-| 07:01 | **zxl0106**: Arctic Reindeer (FR), Ride-A-Pet Potion ×9 | **piripitiflautica2309**: Dalmatian (FR) |
-| 07:01 | **BlueMoon0verBrooklyn**: Stocked Santa Sleigh, Clockwork Mouse (N), Snowy Cookie, Orangutan (N), Zebra (N), Muskrat (N), Dragonfly ×2, Ancient Dragon ×2, Purrowl | **Althafnnsaa**: Ride-A-Pet Potion |
-| 07:01 | **leidibug2024**: Rubber Ducky | **wowohaha17**: Clumpty |
-| 07:01 | **Home_Dome20**: Glacier Kitsune (FR), Hyena (R), Latte Kitsune (FR), Jousting Horse (R) | **itz_variksa**: Aurelicorn (FR) |
-| 07:01 | **Segzee_Bij**: Angelic Mistletroll | **soisomin**: Retired Egg ×12 |
-| 06:55 | **ccdbgt1**: Fly-A-Pet Potion | **ETM_TOPG**: Swan |
-| 06:55 | **Raee356**: Pilot Gull (M), Velociraptor (M) | **IvAntiiill8970**: Fly-A-Pet Potion |
-| 06:55 | **1tz_Miki**: Boohoo (N), Purrowl, Orca | **essasherynion**: Angelic Mistletroll ×2 |
-| 06:50 | **IvAntiiill8970**: Fly-A-Pet Potion | **Calloway1738**: Kappakid ×3, Choco Penguin, Red Fox, Ermine, Shetland Pony Dark Brown, Koala, Lunar White Tiger, Narwhal, Winter Fawn, Ash Zebra, Black Moon Bear (N) |
-| 06:50 | **kipoSan0**: Aurelicorn, Ride-A-Pet Potion ×4 | **andriellesz**: Crocodile (FR) |
-| 06:50 | **Lemonadesweer1**: Candicorn (MFR), Chocolate Chow-Chow (MFR) | **KeimoKaiAlr**: Shark Puppy (MFR) |
-| 06:50 | **Proivoe98**: Giant Panda (FR), Cryptid (FR) ×4, Cryptid (R) | **KeimoKaiAlr**: Dalmatian (MFR), Unicorn Horn |
+| 07:11 | **bubuBUbu0897**: Red Dutch Guinea Pig, Rose Dragon (R), Pet Handler Pro Certificate ×2 | **mama_mays6**: Aurelicorn |
+| 07:11 | **AsianIceCold**: Bunny Swirl (N) | **ugl4st3phan**: Ride-A-Pet Potion ×2 |
+| 07:11 | **Preppypig027**: Aurelicorn ×9 | **anekalubitnaruto**: Cryptid (FR) |
+| 07:11 | **vincecarlthe1**: Munchkin Cat (NFR) | **alina39482**: Fly-A-Pet Potion ×18 |
+| 07:11 | **Alishie262**: Strawberry Hatchlings (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **aiixyq**: Arctic Dusk Dragon (N) |
+| 07:11 | **Somebunniii**: Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 | **sacphie**: Spring Bunny Hood |
+| 07:11 | **krytoutwix**: Purrowl, Chanekeh (N), Snow Cat (N), Teddy Bear Friend (N), Ribbon Seal, Abyssinian Cat, Angus Cow, Kelp Raider, Teddy Bear Friend, Jumpscare, Chickatrice, Bullfrog (N), Fairytale Egg | **TenchiKriss**: Ride-A-Pet Potion |
+| 07:11 | **bebi_gerl0p0**: Abyssinian Cat (M), Zebra (M) | **Veylielle**: Ride-A-Pet Potion |
+| 07:11 | **dtOvsq**: Cattuccino (N), Angus Bull, Salamander, Indian Leopard | **MapleLull**: Ride-A-Pet Potion |
+| 07:11 | **dearlyhenry**: Crocodile (R) | **Bexsnok507**: Ride-A-Pet Potion ×11, Fly-A-Pet Potion, Pet Handler Pro Certificate |
+| 07:11 | **67sohb**: Brown Bear (NFR) | **Bacon_Pro019287**: Aurelicorn (FR) |
+| 07:11 | **christine103010**: Strawberry Hatchlings, Unicorn (NR) | **fayesweet13**: Aurelicorn |
+| 07:11 | **TizMasterGeneral**: Chocolate Chip Bat Dragon, Arctic Fox (R), Cupid Dragon (FR), Fly-A-Pet Potion | **Ravachy28**: Strawberry Tortle (N) |
+| 07:11 | **fyiiarii**: Ride-A-Pet Potion | **RukkaaStore**: Ezo Flying Squirrel ×18 |
+| 07:11 | **affecting**: Toaster Hat, Turtle (FR) | **Yiju0225**: Cow (FR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
