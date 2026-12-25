@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 00:41 UTC by the scrape workflow._
+_Updated 2026-12-25 00:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 00:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 51,726 | 2026-12-25T00:41 |
-| elve | 45 | 59,069 | 2026-12-25T00:40 |
+| amvgg | 45 | 51,913 | 2026-12-25T00:46 |
+| elve | 45 | 59,093 | 2026-12-25T00:46 |
 
-## AMVGG completed trades: 218,540 total
+## AMVGG completed trades: 218,579 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 107 |
+| 2026-12-25 | 146 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 00:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:31 | **Aggr0berlin**: Cute-A-Cabra (N), Cuddly Candle (N), Dango Penguins | **neverforgetmexD1**: Shrew |
-| 00:31 | **fayesweet13**: Harp Seal (NR), Harp Seal (N) | **mqlatim**: Lebkuchilla ×12 |
-| 00:31 | **user183847274**: Dalmatian (FR), Reindeer Dragon (NFR) | **RuLinG_Edits**: Strawberry Shortcake Bat Dragon (FR), Elephant (R) |
-| 00:31 | **mommy_vka123**: Kangaroo (FR) | **nevermorxe**: Arctic Fox (FR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×4 |
-| 00:31 | **roaster_ash456**: Arctic Fox (FR) | **nevermorxe**: Cupid Dragon (FR) |
-| 00:31 | **kikio123760**: Cow (MFR) | **ariaeaea**: Owl (FR) |
-| 00:31 | **muylliiw**: Frost Fury (FR), Chihuahua | **PrincessNayaraOfc**: Fallow Deer (R) |
-| 00:31 | **petwearntoys1**: Snowshoe Hare (M) | **elizabethcandii**: Fly-A-Pet Potion |
-| 00:31 | **alicex3x3**: Dalmatian (FR) | **Callme_juuuh**: 2022 Birthday Cake, Chocolate Dutch Guinea Pig (MFR), Fly-A-Pet Potion ×2, Harp Seal, Pet Handler Pro Certificate, Sushi Penguin, Ride-A-Pet Potion, Chameleon |
-| 00:31 | **bpbestgigivvs**: Ride-A-Pet Potion ×9, Guardian Lion (FR), Milk Choccybunny (M), Sheepdog Ducky (M) | **wektorei01**: Ballet Swan (NFR) |
-| 00:31 | **Amvgg_nul**: Pelican (F) | **lupoouu2**: Munchkin Cat (FR), Royal Palace Spaniel (MFR), Chocolate Dutch Guinea Pig (N) |
-| 00:31 | **Hello_90552**: Goose (FR), Ballet Swan (NFR), Pirate Ghost Capuchin Monkey (R) | **wektorei01**: Aurelicorn, Aurelicorn (N) |
-| 00:31 | **Stringcheese288**: Glormy Hound | **nallaxqo**: Unicorn, Mushroom Friend, Toasty Red Panda |
-| 00:31 | **x3DTON_5**: Reindeer Dragon ×18 | **Vikusia666fan**: Fly-A-Pet Potion |
-| 00:31 | **cazzy123abc**: Honey Badger (MFR) | **boycrved**: Frost Fury (MFR), Ice Wolf (MFR), Red Dutch Guinea Pig (NFR), Chocolate Dutch Guinea Pig (N) |
+| 00:46 | **Abaddon_Kisser666**: Unicorn Horn | **4gij**: Aurelicorn ×2 |
+| 00:46 | **mommy_vka123**: Fly-A-Pet Potion ×7, Pet Handler Pro Certificate ×2 | **restfulll0ve**: Elephant (R) |
+| 00:46 | **altfortradingfrfr**: Clover Cow (N), Red Panda (N) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 00:46 | **Elmasinsano_392**: Spring Bunny Feet | **02_iiiSofi**: Halloween Black Axe Guitar Accessory |
+| 00:46 | **lmaoitsJoseph**: Reindeer Dragon ×12 | **ladybug989810**: Ride-A-Pet Potion |
+| 00:46 | **Gamerqueen1255**: Gemstone Egg ×18 | **NatKirby_JDM**: Tilcayo |
+| 00:46 | **IamCool123Andunot**: Evil Unicorn (FR) | **Leqn_20**: French Bulldog (M), Binturong (MFR), Candy Cane Snail (MFR), Golden Albatross (MFR), Seabed Creeper (M), Burger Bear (MR), Pupcake (MFR), Count Slothula (M), Partridge (MR) |
+| 00:46 | **twomochmilk**: Aurelicorn ×4 | **sleepy_s0ren**: Strawberry Shortcake Bat Dragon (FR) |
+| 00:46 | **guillemoran**: Elephant (FR), Kangaroo (NFR), Goose (R), Munchkin Cat (MFR), Munchkin Cat, Pet Handler Pro Certificate | **fridda1987**: Owl (FR) |
+| 00:46 | **necrofagos**: Ram (MFR), Pink Betta Fish (MFR) | **amvggtradingalt9**: Cerberus (MFR) |
+| 00:46 | **uziizvt**: Peppermint Penguin (R), Fly-A-Pet Potion, Ride-A-Pet Potion, Hamster Selfie Sticker | **panch_008**: Cow (FR) |
+| 00:46 | **wektorei01**: Guardian Lion (FR) | **is_Hector**: Ride-A-Pet Potion |
+| 00:46 | **iiixcafe**: Great Pyrenees (N), Lebkuchilla | **elvqann**: Chihuahua (N) ×3 |
+| 00:46 | **ValikLapochka**: Fly-A-Pet Potion ×7 | **Foddy_1**: Ride-A-Pet Potion ×13 |
+| 00:46 | **irlbatdragon**: Peppermint Penguin (NR), Peppermint Penguin ×5, Peppermint Penguin (R), Peppermint Penguin (FR) ×2 | **Meown_ii**: Peppermint Penguin (MFR) |
 
 ## Elvebredd value changes: 66,374 since 2023-09-16
 
