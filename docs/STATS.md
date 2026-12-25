@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 05:56 UTC by the scrape workflow._
+_Updated 2026-12-25 06:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 05:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 62,910 | 2026-12-25T05:55 |
-| elve | 45 | 71,193 | 2026-12-25T05:55 |
+| amvgg | 45 | 63,065 | 2026-12-25T06:01 |
+| elve | 45 | 71,245 | 2026-12-25T06:01 |
 
-## AMVGG completed trades: 219,388 total
+## AMVGG completed trades: 219,408 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 955 |
+| 2026-12-25 | 975 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 05:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:55 | **kitty_cat5335**: Fairy Bat Dragon (FR), Strawberry Hatchlings, Ginger Cat (M) | **Rosalilagu**: Strawberry Hatchlings (NFR) |
-| 05:55 | **zxl0106**: Cow (FR), Fly-A-Pet Potion | **j3hr5**: Chocolate Chip Bat Dragon (FR) |
-| 05:55 | **JaslynSalvatore**: Santa Hat | **zxl0106**: Christmas Pudding Pup (R) |
-| 05:55 | **sysstemofadownn**: Munchkin Cat (MFR) | **NaLuJoa2**: Unicorn Horn, Munchkin Cat (N), Border Collie (FR), Moon Rabbit (MFR), Spring Bunny Hood, Fly-A-Pet Potion, Spring Bunny Feet, Ride-A-Pet Potion |
-| 05:55 | **CatFace0810**: Alpaca (N), Bunny Swirl (M) | **BarbieDaisy6**: Werewolf (MFR) |
-| 05:55 | **alisawwou**: Nessie (NFR), Copycat (R), Aestus | **Candy_Cats73**: Turtle (FR) |
-| 05:55 | **RukkaaStore**: Ride-A-Pet Potion ×5 | **mxruth01**: Angelic Mistletroll (M) |
-| 05:55 | **ELL4SV1BEY**: Zombie Wolf (MFR), Ride-A-Pet Potion ×2, Emberlight | **uianshu**: Turtle (FR) |
-| 05:55 | **bunniidollyy**: Unicorn Horn | **Emi_Waff**: 2022 Birthday Cupcake Shoes, Ride-A-Pet Potion |
-| 05:55 | **coolbarelygrace**: Aurora Fox (NR) | **kittenslovetunaa**: Aurelicorn (FR) |
-| 05:55 | **unicornioflorlindo**: Fallow Deer (R), Harp Seal, Cake Friend (R), Spring Bunny Hood, Bready Necklace, Butter Knife | **kunneshc**: Candicorn |
-| 05:55 | **fatnekoi**: Snowy Walrus (M) ×11 | **dnei30fast**: Aurelicorn |
-| 05:55 | **fatnekoi**: Angelic Mistletroll (M) ×3 | **dnei30fast**: Aurelicorn |
-| 05:55 | **depoxxxx0**: Frost Phoenix, Thinking Hat | **ziah_yvanna**: Fly-A-Pet Potion |
-| 05:55 | **Abaddon_Kisser666**: Cryptid, Goth Shoes, Banana Hat, Butter Knife ×2, Ice Cream Heels ×2 | **lavamanos88**: Chocolate Chip Bat Dragon (NFR) |
+| 06:01 | **as_ishere**: Pet Handler Pro Certificate ×2, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **vincecarlthe1**: Munchkin Cat |
+| 06:01 | **MomOG9615**: Candicorn, Strawberry Tortle, Fly-A-Pet Potion ×2 | **Breezyflys312**: Aurelicorn ×3 |
+| 06:01 | **Breezyflys312**: Lebkuchilla (N) ×4 | **lxlsoullxl**: Panda (MFR), Burger Boots, Bready Necklace |
+| 06:01 | **shfjgkfhskg33**: Kangaroo | **Paipapaprapaa**: Ride-A-Pet Potion ×17 |
+| 06:01 | **needsomemolly**: Lebkuchilla (N), Ice Cream Cone Hat, Pet Handler Pro Certificate | **belovez_21**: Aurelicorn |
+| 06:01 | **Horrible084**: Lebkuchilla ×8 | **knorwiq**: Strawberry Hatchlings |
+| 06:01 | **zizua1s**: Giant Panda (FR), Aurelicorn | **AhHU0**: Crow (FR) |
+| 06:01 | **ugor1985**: Goose (NFR), Candyfloss Chick (NFR), Alley Cat (MFR) ×3, Alpaca (FR), Shark Puppy (NFR), Munchkin Cat (NFR), Shark Puppy (R), Ice Cream Hermit Crab (NFR), Spring Bunny Feet, Ride-A-Pet Potion | **twixlover256**: Frost Dragon (NFR) |
+| 06:01 | **Hikonik**: Strawberry Shortcake Bat Dragon (FR), Strawberry Shortcake Bat Dragon, Chocolate Chip Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (R) | **chaxvznn**: Owl (FR) |
+| 06:01 | **know_iknowmyabc**: Aurelicorn, Harp Seal (MFR), Strawberry Hatchlings (R) | **cherryyz2008**: Strawberry Shortcake Bat Dragon (FR) |
+| 06:01 | **TERENZ_OMG**: Cryptid (FR) ×2, Pink Cat (FR) | **HUHppyBirthday**: Owl (FR) |
+| 06:01 | **fayesweet13**: Munchkin Cat (NFR), Fly-A-Pet Potion | **4cosha**: Aurelicorn ×3 |
+| 06:01 | **L_person21**: Moose Calf (MR), Ride-A-Pet Potion, Fly-A-Pet Potion ×4 | **Astro_Queen2749**: Sugar Glider, Fairy Bat Dragon (R) |
+| 06:01 | **ssillymizukii**: Aurelicorn, Sandwich Hat | **dagam78**: Munchkin Cat, Respectful Mustache |
+| 06:01 | **chery_2011**: Ride-A-Pet Potion, Cake Friend | **Officialkitty2010**: Leopard Cat (NR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
