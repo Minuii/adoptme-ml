@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 08:01 UTC by the scrape workflow._
+_Updated 2026-12-25 08:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 08:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 67,164 | 2026-12-25T08:01 |
-| elve | 45 | 75,723 | 2026-12-25T08:01 |
+| amvgg | 45 | 67,506 | 2026-12-25T08:11 |
+| elve | 45 | 76,230 | 2026-12-25T08:10 |
 
-## AMVGG completed trades: 219,688 total
+## AMVGG completed trades: 219,725 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 1,255 |
+| 2026-12-25 | 1,292 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:01 | **XiuLi1234**: Hare (NR), Partridge (MFR) | **Jvli3_1z**: Panda (MFR) |
-| 08:01 | **ZeninCyrus**: Harp Seal | **vmplysri**: Ride-A-Pet Potion |
-| 08:01 | **peopleyyyy11**: Dire Wolf (M) | **zalianns**: Ride-A-Pet Potion ×2 |
-| 08:01 | **kelsey_1815**: Ride-A-Pet Potion | **PulishaPlays**: Holly Moth ×18 |
-| 07:50 | **XlilaccsX**: Ride-A-Pet Potion ×2, Chocolate Dutch Guinea Pig | **realacckeira8v**: Arctic Dusk Dragon |
-| 07:50 | **tahliaa56**: Clover Cow (MFR) | **PartyBratJaylaaaa**: Dango Penguins (N) |
-| 07:50 | **MedlinXalt**: Strawberry Shortcake Bat Dragon (FR), Arctic Fox (R) | **enadalhade**: Rain Cloud Hat, 2022 Birthday Party Hat, 2022 Birthday Party Horn |
-| 07:50 | **dtOvsq**: Christmas Pudding Pup | **peachieskiwi**: Fly-A-Pet Potion ×2 |
-| 07:50 | **Foddy_1**: Goose (R) ×3, Arctic Fox (NR), Moose Calf (NFR), Fly-A-Pet Potion | **rejectwed**: Parrot (FR) |
-| 07:50 | **chacha_mincute**: Chocolate Chip Bat Dragon, Turkey, Cow Calf (N) | **pawispiwis**: Chocolate Chip Bat Dragon (FR) |
-| 07:50 | **Yiju0225**: Ride-A-Pet Potion | **pilot_1x2x**: Puffer Fish |
-| 07:50 | **s09op13**: Turtle (FR) | **kimjennieti34**: Aurelicorn (FR), Aurelicorn (R) |
-| 07:50 | **imperfectllly**: Hot Doggo | **1LYFIREX0**: Strawberry Hatchlings (NFR) |
-| 07:50 | **ii_Quinns**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **D4isy_mxx321**: Strawberry Hatchlings |
-| 07:50 | **PsychoBlueWolf**: Fly-A-Pet Potion | **qwmiia**: Pet Handler Pro Certificate |
+| 08:11 | **KiraChalaya**: Lebkuchilla | **3uneo**: Ride-A-Pet Potion |
+| 08:06 | **Chuyaria3**: Goose (R), Goose, Unicorn Horn, Bunny Swirl (MFR), Amami Rabbit (MR), Count Slothula (MFR) | **lalafan966**: Alpaca (NFR), Count Slothula (M) |
+| 08:06 | **MrIcedKofi**: Chocolate Dutch Guinea Pig ×2 | **itslachlan_X**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 08:06 | **iiiPinkyBlossomx**: Candicorn (FR), Ride-A-Pet Potion ×3, Crystal Egg ×14 | **Sharpie_pies**: Candyfloss Chick (R) |
+| 08:06 | **nightgamerz101**: Stray Cat Dragon (M), Crystal Egg | **roblox_user_4753536563**: Fly-A-Pet Potion, Purple Heart Glasses |
+| 08:06 | **asteryynn**: Cow (FR) | **lokazorriti**: Turtle (FR), Solaris (FR), Strawberry Hatchlings |
+| 08:06 | **Star_Lord010**: Frost Dragon (FR), Unicorn Horn, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Cristelmylovelove**: Haetae (FR) ×3 |
+| 08:06 | **Clxntneau1**: Fly-A-Pet Potion ×3 | **namakusasa**: Unicorn (NFR) |
+| 08:06 | **kil_22gg**: Ride-A-Pet Potion | **ferxfermary**: Brown Springer Spaniel |
+| 08:06 | **Madi_Gamer365**: Admin Abuse Egg ×3 | **Kittenlovergerry**: Parakeet ×10 |
+| 08:06 | **rachacrib**: Unicorn ×2, Fly-A-Pet Potion, Rabbit (N) | **ferxfermary**: Unicorn (N) |
+| 08:06 | **Snow_Girl123678**: 2022 Birthday Party Horn | **XdkillerCory_Gaming**: Moonbeam Peacock (FR) |
+| 08:06 | **Dolores_Sosolove**: Unicorn Horn, Ride-A-Pet Potion, Ice Cream Cone Hat | **lotusadmiration**: Turtle (FR) |
+| 08:06 | **YANA_568646**: Ride-A-Pet Potion ×2, Ice Cream Hermit Crab, Ratatoskr (M), Sushi Penguin, Peach Owl, Gemstone Egg, Kelp Crewmate (N), Admin Abuse Egg ×9 | **Mula09717**: Pink Betta Fish (MFR) |
+| 08:06 | **lotusadmiration**: Strawberry Shortcake Bat Dragon (FR), Sugar Glider (FR) | **avtarwater**: Aurelicorn (NFR), Turtle (FR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
