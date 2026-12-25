@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 04:01 UTC by the scrape workflow._
+_Updated 2026-12-25 04:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 04:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 58,972 | 2026-12-25T04:00 |
-| elve | 45 | 66,652 | 2026-12-25T04:01 |
+| amvgg | 45 | 59,300 | 2026-12-25T04:11 |
+| elve | 45 | 67,140 | 2026-12-25T04:10 |
 
-## AMVGG completed trades: 219,116 total
+## AMVGG completed trades: 219,145 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 683 |
+| 2026-12-25 | 712 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 04:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:55 | **VICTORIA_PLAYZ723**: 2022 Birthday Cake, Unicorn Horn, Harp Seal (MFR), Aurelicorn | **ykaylx**: Rainbow Maker |
-| 03:55 | **Gl1ch3d_St4r**: Cerberus (NFR), Zombie Chick (MR), Frankenfeline (MR) | **Ceviche_970**: Alley Cat (NR) |
-| 03:55 | **tss162457**: Shark Puppy (R), Ride-A-Pet Potion | **R4kert**: Cuddly Candle (MFR) |
-| 03:55 | **retro1nd1go**: Ride-A-Pet Potion ×2 | **x3DTON_5**: Reindeer Dragon ×18 |
-| 03:55 | **Naja_0055**: Angelic Mistletroll ×2, Holly Moth ×2 | **Itsyourgirl_Yen**: Snowball Pug |
-| 03:55 | **PH_HYPER**: Haetae (FR) | **vitya2785**: Arctic Reindeer (FR), Candicorn, Crocodile (R), Tiny Wings, Toaster Hat, Ride-A-Pet Potion ×2 |
-| 03:55 | **L_person21**: Evil Unicorn (NFR), Tortuga de la Isla (R), Fly-A-Pet Potion | **Myrahfls9**: Rainbow Maker ×2, Cow (FR) |
-| 03:55 | **212212212_2I2**: Mini Pig (MFR), Cabbit (MFR), Dango Penguins (MFR), Halo, Spring Bunny Hood, Drake (MFR) | **Sofi02575**: Cryptid (MFR) |
-| 03:55 | **amvggaltaccxox**: Unicorn Horn, Ice Cream Cone Hat, Rain Cloud Hat | **212212212_2I2**: Arctic Fox (R), Flaming Fox (MFR) |
-| 03:55 | **NotVane_14**: Bunny Swirl, Pupcake ×2, Puptune, Leopard Cat (NR), S'mores Raccoon ×3 | **Lili_euphoria**: Unicorn (NFR) |
-| 03:55 | **cxltwaste**: 2022 Birthday Cake | **NatnYas**: Unicorn Horn |
-| 03:55 | **HOONMINLIXGYU**: Alpaca (R), Tiny Wings, Ride-A-Pet Potion | **Ahipith**: Cabbit (R), Bush Elephant (R) |
-| 03:55 | **umutt3413**: Cabbit (MFR), Alpaca (MFR), Werewolf (FR), Pig | **212212212_2I2**: Cryptid (MFR) |
-| 03:55 | **Althafnnsaa**: Snowshoe Hare (N) ×3 | **axuerilyt**: Ride-A-Pet Potion |
-| 03:55 | **02_Hxl**: Albino Monkey, Fly-A-Pet Potion | **Kota_soka**: Pig (FR), Santa Hat |
+| 04:11 | **Cocos_co7**: Arctic Fox, Arctic Dusk Dragon (NFR), Arctic Dusk Dragon ×2, Nessie (R), Border Collie (R), Latte Kitsune ×2, Bat (MR) | **hxppy_smilxs**: Arctic Reindeer (FR) |
+| 04:11 | **AgaT_Wayy**: Sushi Penguin (MR) | **Cinzsins**: Bush Elephant (R), Aestus (FR), Ride-A-Pet Potion |
+| 04:11 | **shamisenwai**: Munchkin Cat | **Luckibloc_alan**: Frost Fury (FR) ×2 |
+| 04:11 | **Zuminkikiki**: Ride-A-Pet Potion | **awdolliegrly**: Strawberry Shortcake Ducky (FR) |
+| 04:11 | **OG_Kylen44840**: Cow (FR), Fly-A-Pet Potion ×2 | **MaryanaKoys**: Candicorn (NFR) |
+| 04:11 | **oreocatking**: Angelic Mistletroll ×12 | **Shayreen1234**: Fly-A-Pet Potion |
+| 04:11 | **hannahlove_meh**: Chocolate Dutch Guinea Pig (MR) | **xmarlarx**: Siamese Cat (FR) |
+| 04:11 | **lovelydove480**: Turtle (FR), Shark Puppy (FR) | **kateloraine02**: Hot Doggo (R) |
+| 04:11 | **1XxtHeRaMeNxX1**: Aurelicorn ×3, Ride-A-Pet Potion ×5, Fly-A-Pet Potion | **pmpjmg1**: Cow (FR) |
+| 04:11 | **bell_flowers**: Aurelicorn (NFR) | **AiBike_2akk**: Arctic Reindeer (FR) |
+| 04:11 | **kittenslovetunaa**: Groundhog (M) | **Noahisthebestaltx**: Groundhog (MFR) |
+| 04:11 | **22_jaydenx**: Dolphin (N), Snowy Cookie, Golden Egg | **vespersil**: Ride-A-Pet Potion |
+| 04:11 | **mariah_13x2**: Chocolate Dutch Guinea Pig (N) | **shy0_X**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 04:06 | **starswirl_64**: Toy Poodle ×4 | **22_jaydenx**: Ride-A-Pet Potion |
+| 04:06 | **iiLorexrblx**: Chocolate Chip Bat Dragon (FR), Candicorn (NR) | **Jana_ashtetic**: Cow (NFR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
