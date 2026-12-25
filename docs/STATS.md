@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 02:31 UTC by the scrape workflow._
+_Updated 2026-12-25 02:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 02:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 55,822 | 2026-12-25T02:31 |
-| elve | 45 | 63,178 | 2026-12-25T02:31 |
+| amvgg | 45 | 56,182 | 2026-12-25T02:41 |
+| elve | 45 | 63,717 | 2026-12-25T02:40 |
 
-## AMVGG completed trades: 218,867 total
+## AMVGG completed trades: 218,873 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 434 |
+| 2026-12-25 | 440 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,6 +39,12 @@ _Updated 2026-12-25 02:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:41 | **CuteGirDaniela**: Mini Pig | **SlayingXavidd**: Arctic Fox (FR), Arctic Fox (R), Arctic Fox ×3 |
+| 02:41 | **ll5AZ**: Cow (FR), Turtle, Goose | **Sabanaoepd9**: Evil Unicorn (FR) |
+| 02:41 | **0021xv**: Bush Elephant, Rat (NR) | **Kyrbii1**: Strawberry Hatchlings ×2 |
+| 02:41 | **maadiis0n**: Munchkin Cat (N), Arctic Fox (R), Aurelicorn | **GothicRaven3**: Mini Pig (FR) |
+| 02:41 | **Adorbsxtropil**: Fairy Bat Dragon (MFR), Nessie (MFR), Zombie Wolf (MFR), Halloween White Ghost Dragon (NFR), Royal Mistletroll (FR), Latte Kitsune (NFR), Goldhorn (MFR), Canadian Goose (MFR), Phantom Dragon (FR), Pig (FR) | **Krisps16**: Goose (MFR) |
+| 02:36 | **BunnyxxLiana**: Bush Elephant (MFR), Cryptid (FR), Siamese Cat (NFR) | **iiEmilyo**: Goose (MFR) |
 | 02:31 | **cowicutesy**: Aurelicorn | **Marilynbrandt662**: Ranger Beaver (MFR) |
 | 02:31 | **Marilynbrandt662**: Arctic Dusk Dragon (NFR) | **AutoHasRisen**: Aurelicorn |
 | 02:31 | **Valethrus**: Strawberry Hatchlings (FR), Fly-A-Pet Potion, Pupcake (R), Grinmoire (M) | **Cdg91400**: Aurelicorn |
@@ -48,12 +54,6 @@ _Updated 2026-12-25 02:31 UTC by the scrape workflow._
 | 02:31 | **gvttedsouI**: Storm Condor (M) | **the3reveng**: Snow Globe Box ×15 |
 | 02:31 | **gvttedsouI**: Stygian Owl (M) | **the3reveng**: Snow Globe Box ×13 |
 | 02:31 | **Bexsnok507**: Hedgehog (FR), Hedgehog (F), Santa Hat, Dragon Breath Animated Sticker | **1TZPA1G3**: Crow (FR) |
-| 02:31 | **HEX4yov**: Ride-A-Pet Potion | **abhinoor11**: Pain au Chat ×7 |
-| 02:31 | **NerdeoKy**: Ride-A-Pet Potion | **RukkaaStore**: Ezo Flying Squirrel ×18 |
-| 02:31 | **tishpretty**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×7, Pet Handler Pro Certificate | **bebi_gerl0p0**: Aurelicorn (R) |
-| 02:31 | **phonky_phonkacc2**: Arctic Fox (FR) | **MILKY_GALAXYGUMMY**: Strawberry Hatchlings, Amami Rabbit (N), Leopard Cat (N) |
-| 02:31 | **layla_Marie456**: Ride-A-Pet Potion | **noemihgvgv**: Holly Moth ×18 |
-| 02:31 | **mdmdnkevsjsvaj**: Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR), Jester Dragon (FR) | **Livxhze**: Chocolate Dutch Guinea Pig (MFR), Dragonfruit Fox (MFR), Jellyfish |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
