@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 12:26 UTC by the scrape workflow._
+_Updated 2026-12-25 12:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 12:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 76,027 | 2026-12-25T12:26 |
-| elve | 45 | 86,040 | 2026-12-25T12:25 |
+| amvgg | 45 | 76,193 | 2026-12-25T12:31 |
+| elve | 45 | 86,082 | 2026-12-25T12:31 |
 
-## AMVGG completed trades: 220,441 total
+## AMVGG completed trades: 220,490 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 2,008 |
+| 2026-12-25 | 2,057 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 12:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:21 | **strawbiemiffy**: Chocolate Dutch Guinea Pig (M), Paint Sealer | **sleepin9irl**: Turtle (FR) |
-| 12:21 | **snula33**: Burger Bear (NR), Ram (F) | **Milk2097eieu**: Ride-A-Pet Potion ×4 |
-| 12:21 | **Andres_agent**: Squid, Chameleon | **nothingtossbd367**: Ride-A-Pet Potion |
-| 12:21 | **Andres_agent**: Squid ×2 | **nothingtossbd367**: Ride-A-Pet Potion |
-| 12:21 | **Laurel_Ferret**: Munchkin Cat, Lebkuchilla (N) | **LLDoNiL**: Candicorn (R) |
-| 12:21 | **Andres_agent**: Chameleon ×2 | **nothingtossbd367**: Ride-A-Pet Potion |
-| 12:21 | **Ctzy_naa**: Flash Weasel | **Laura_ja1230**: Kage Crow (N), Halloween Black Witch Hat Stroller |
-| 12:21 | **kobii_x**: Persian Cat (M) | **Yurika_Xleb**: Fly-A-Pet Potion |
-| 12:21 | **Redfewk**: Cabbit (R), Ride-A-Pet Potion ×3, Pet Handler Pro Certificate | **Lyscras**: Strawberry Shortcake Bat Dragon (FR) |
-| 12:21 | **002002002002002P**: Goose (MFR), Field Mouse (MFR), Highland Cow (MFR), Icy Porcupine (MFR), Cabbit (NFR) | **cutesyxkai**: Dalmatian (MFR) |
-| 12:21 | **essasherynion**: Owl (FR), Evil Unicorn (FR), Cabbit (R), Alpaca (FR) | **V1RTU3LL0**: Giraffe (FR) |
-| 12:21 | **isabella123er2**: Arctic Reindeer (NFR), Cow (NFR) | **Lewraynzz**: Jellyfish (MFR), Alpaca (R) |
-| 12:21 | **Xvostya14012008**: Fly-A-Pet Potion | **dian_diW**: Water Opossum (M), Caramelgeist (M) |
-| 12:21 | **jobma228**: Mexican Wolf (M), Pudding Cat (N) | **bekon2789**: Fly-A-Pet Potion |
-| 12:21 | **Arcyyicyy**: Lebkuchilla (M) | **Doxsylo**: Unicorn Horn |
+| 12:31 | **agyhxttrxp3**: Strawberry Shortcake Bat Dragon (FR) ×3, Goose ×2, Shark Puppy (R), Pig (R), Arctic Fox (R), Unicorn (MR) ×2, Fly-A-Pet Potion ×2 | **addAquaskycode2015**: Frost Dragon (FR) |
+| 12:31 | **hunterwarrior378**: Aurelicorn (NR) | **2kDisappointment**: Aurelicorn ×3, Strawberry Hatchlings ×2 |
+| 12:31 | **Vegetasggacc2**: Rain Cloud Hat | **glittersprinkles2718**: Mermicorn Animated Sticker, 2022 Birthday Party Horn, Hamster Selfie Sticker |
+| 12:31 | **Fantasticgameyy**: Chocolate Chip Bat Dragon (NFR), Peppermint Penguin (R), Flamingo (FR), Ride-A-Pet Potion ×5 | **cwandii**: Balloon Unicorn (FR) |
+| 12:31 | **ashplayingrobloxwith**: Lebkuchilla, Ride-A-Pet Potion | **LieutenantRossi_01**: Fly-A-Pet Potion |
+| 12:31 | **araunicornku**: Crocodile | **shy0_X**: Moon Rabbit (M), Ride-A-Pet Potion |
+| 12:31 | **777hihihihih777**: Pangolin (MR), Jacobin Pigeon (MR) | **avokado_6001**: Fly-A-Pet Potion |
+| 12:31 | **Roslin130**: Siamese Cat (NFR), Strawberry Shortcake Bat Dragon (FR), Cabbit (R), Pig (FR), Glormy Hound (NFR), Ride-A-Pet Potion | **Luna_Loud096**: Siamese Cat (MFR) |
+| 12:31 | **Keona_Zoy**: Strawberry Tortle | **hunterwarrior378**: Aurelicorn, Ride-A-Pet Potion ×2 |
+| 12:31 | **xMilliexKitty**: Hot Doggo (FR) | **Luxxluxs**: Cow (R), Frost Unicorn (FR) |
+| 12:31 | **2sqes**: Cryptid (R), Sugar Glider (R), Mermicorn (R), Munchkin Cat (N), Munchkin Cat, Spring Bunny Hood, Ride-A-Pet Potion, Alley Cat, Spring Bunny Feet | **Frdvhev**: Owl (FR) |
+| 12:31 | **RemplVibe**: Arctic Fox | **Accountgotbanned105**: Reindeer Dragon (MFR) ×2 |
+| 12:31 | **lounaa_sbst**: Unicorn, Black Tiger (MR), Cat Backpack | **XxLimonXx89**: Snowshoe Hare (M) |
+| 12:31 | **Ohmayui**: Aurelicorn (FR) | **zxkaderr**: Border Collie (R) |
+| 12:31 | **dtOvsq**: Arctic Fox (R), Arctic Fox | **Kolerocksroblox1234**: Kangaroo (FR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
