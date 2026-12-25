@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 23:26 UTC by the scrape workflow._
+_Updated 2026-12-25 23:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 23:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 99,682 | 2026-12-25T23:26 |
-| elve | 45 | 113,175 | 2026-12-25T23:25 |
+| amvgg | 45 | 99,844 | 2026-12-25T23:30 |
+| elve | 45 | 113,217 | 2026-12-25T23:31 |
 
-## AMVGG completed trades: 223,789 total
+## AMVGG completed trades: 223,821 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 5,356 |
+| 2026-12-25 | 5,388 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 23:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:26 | **ketcapliix**: Clementine Owl (M), Gummy Guana (M) ×2 | **namcymacdonie**: Pink Cat Ear Headphones, Aviator Hat, Pink Heart Glasses |
-| 23:26 | **royaltyrose91**: Bat (N), Old King Coal (N), Australian Kelpie (N), California Condor (N), Shoebill (N), Cocoadile (N), Caramelgeist (N), Blue Cat (N), Black Tiger (N), Sneak Weasel (N), Samoyed (N), River Otter (N), Mummy Spider (N), Milk Choccybunny (N), Gummy Guana (N), Chanekeh (N), Black Moon Bear (N), Beaver (N) | **namcymacdonie**: Alley Cat |
-| 23:26 | **OlivijaCheri**: Cabbit (FR), Ice Cream Cone Hat | **BawanaEddie**: Goose (FR) |
-| 23:26 | **gato12345129**: Pig (R) | **NutsLovee**: Fly-A-Pet Potion ×6 |
-| 23:26 | **nanno_hauwu**: Blue Whale (M) | **ElceePlaysAdoptMe**: Pet Handler Pro Certificate |
-| 23:26 | **Twilxghtscybr**: Chocolate Dutch Guinea Pig | **LagnerVove**: Candyfloss Mega Neon Paint |
-| 23:26 | **Alexa627a72HUHG**: Ride-A-Pet Potion | **LagnerVove**: Candyfloss Mega Neon Paint |
-| 23:26 | **Bober_19096**: Ride-A-Pet Potion ×15 | **LagnerVove**: Fly-A-Pet Potion ×9 |
-| 23:26 | **sugardollzs**: Crystal Egg ×18 | **ItzPeyxton**:  |
-| 23:26 | **izarexs**: Ride-A-Pet Potion | **LagnerVove**: Velvet Fuchsia Mega Neon Paint, Amethyst Skies Mega Neon Paint |
-| 23:26 | **Robmix_officials4**: Rain Cloud Hat, Toaster Hat ×3, Unicorn Horn ×2, 2022 Birthday Party Hat, 2022 Birthday Confetti Cannon ×2 | **Vampxx2449**: Giant Panda (FR) |
-| 23:26 | **0kayGhoul**: Caterpillar (FR) | **heladitoooUnU**: Fly-A-Pet Potion ×6 |
-| 23:26 | **Sanster47**: Lebkuchilla (N) | **Twistertay**: Lebkuchilla ×4 |
-| 23:26 | **Gnkhfcd**: Cryptid (FR), Arctic Reindeer (FR), Kangaroo (FR) | **NeroNdodo**: Parrot (FR) |
-| 23:26 | **uziizvt**: Strawberry Shortcake Bat Dragon (NFR), Cow (FR) ×3, Siamese Cat (FR), Unicorn Horn, 2022 Birthday Party Horn, Butter Knife | **NeroNdodo**: Frost Dragon (FR) |
+| 23:30 | **ritualitz**: Christmas Pudding Pup (MFR) | **Adoptme_lover4781**: Bunny Swirl (M), Burger Bear (MFR), Great Pyrenees (MFR), S'mores Raccoon (MFR) |
+| 23:30 | **Heartsfor_Leah89**: Arctic Reindeer (NFR), Cow (NFR) | **ice_ido**: Parrot (FR) |
+| 23:30 | **pearlyhazee**: Golden Egg | **X_xMigExX**: Reindeer Dragon ×2 |
+| 23:30 | **KsyushaBelova**: Meerkat (FR), Clover Cow (MR) | **Leni_alostgirl**: Tiny Wings |
+| 23:30 | **affecting**: Hot Doggo (FR), Sugar Glider, Aussie Egg | **der_dummkopf32**: Cow (NFR) |
+| 23:30 | **ellamonsters**: Ride-A-Pet Potion, Snow Cat | **LinlaseFalmily**: Tiny Whiskerpips ×6 |
+| 23:30 | **blueuser331**: Strawberry Hatchlings ×2, Dango Penguins, Ride-A-Pet Potion, Pupcake (M) | **clarisse_tubeuse**: Dango Penguins (MFR) |
+| 23:30 | **LimeLumen**: Parrot (FR), Peppermint Penguin (R), Siamese Cat, Candyfloss Chick, Unicorn Horn, Pig | **NeroNdodo**: Frost Dragon (FR) |
+| 23:30 | **uziizvt**: Rainbow Maker, 2022 Birthday Cake, 2022 Birthday Cupcake Shoes, Unicorn Horn ×2, Mini Pig (R), Cow, Turtle (FR), Ride-A-Pet Potion ×3 | **NeroNdodo**: Frost Dragon (FR) |
+| 23:30 | **guillemoran**: Munchkin Cat (MFR), Chocolate Chip Bat Dragon (FR), Jester Dragon (NR), Peppermint Penguin (FR), Goose (R), Albino Monkey (FR), Munchkin Cat (R), Frost Dragon (FR), Turtle (R) | **NeroNdodo**: Shadow Dragon (FR) |
+| 23:30 | **Eren1234678910111213**: Border Collie (R) | **1_1cray**: Lion (FR) |
+| 23:30 | **Catlou2012**: California Condor (M), Bison (N), Blue Jay (NR) | **MapleLull**: Ride-A-Pet Potion |
+| 23:30 | **Sofia437484**: Lebkuchilla | **superrcricchio**: Tiny Whiskerpips ×7 |
+| 23:30 | **00_cxy**: Snowy Fox | **I_L0veYa01**: Ride-A-Pet Potion |
+| 23:30 | **Lee_angel666**: Momma Moose ×2 | **Ronja1882**: Golden Unicorn ×2 |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
