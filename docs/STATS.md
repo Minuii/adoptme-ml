@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 17:55 UTC by the scrape workflow._
+_Updated 2026-12-25 18:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 17:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 87,550 | 2026-12-25T17:55 |
-| elve | 45 | 99,178 | 2026-12-25T17:55 |
+| amvgg | 45 | 87,731 | 2026-12-25T18:01 |
+| elve | 45 | 99,225 | 2026-12-25T18:01 |
 
-## AMVGG completed trades: 221,890 total
+## AMVGG completed trades: 221,971 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 3,457 |
+| 2026-12-25 | 3,538 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 17:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:50 | **wolfish53**: Holly Moth ×18 | **goodman10043**: Ride-A-Pet Potion |
-| 17:50 | **Lovey_altacc9**: Cow (NFR), Dalmatian (MFR), Cow (R), Cow, Turtle (FR), Turtle (R), Kangaroo (FR) | **prorabik_krytou**: Giraffe (NFR), Vanilla Penguin (FR), Ride-A-Pet Potion |
-| 17:50 | **86L0iL0i89**: Arctic Reindeer (FR), Nessie (FR), Lebkuchilla, Ride-A-Pet Potion ×4 | **raraa_cute61**: Dalmatian (FR) |
-| 17:50 | **Gyuta003**: Ride-A-Pet Potion | **ZasminaKazonn**: S'mores Raccoon |
-| 17:50 | **lelele676767544**: Gemstone Egg | **Vegueta32354rt4**: Snow Globe Box ×9 |
-| 17:50 | **jypit0410j**: Owl (FR) ×2, Aurelicorn (NFR) ×2, Kangaroo (FR), Capybara (MFR) | **watatatata022**: Shadow Dragon (FR) |
-| 17:50 | **Imadillydally_lol**: Spring Bunny Hood, Propeller Hat, Sandwich Hat, Burger Boots, Butter Knife, Fly-A-Pet Potion | **VICTORIA_PLAYZ723**: Aurelicorn |
-| 17:50 | **tjdjgxxzi**: Peppermint Penguin (R), Fly-A-Pet Potion | **Sprinxgle1**: Sugar Glider (FR) |
-| 17:50 | **uiogfhrry**: Tiny Wings | **MEI901209**: Strawberry Hatchlings (R) |
-| 17:50 | **aitana_aiii**: Albino Monkey (R) | **Sharksharkshar93**: Candicorn (R) |
-| 17:50 | **alex_858ig**: Owl (FR), Fly-A-Pet Potion | **crimsonggs**: Cabbit (NFR), Goose (NR) |
-| 17:50 | **iivadx**: Fly-A-Pet Potion, Admin Abuse Egg ×3 | **GavinK908**: Ride-A-Pet Potion ×2 |
-| 17:50 | **grijfe8r**: Lebkuchilla ×2 | **itzPrimrose_playz**: Ride-A-Pet Potion ×2 |
-| 17:50 | **harina700000**: Arctic Fox | **Murka_2454**: Frost Fury (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
-| 17:50 | **yk_xlea**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate ×2 | **harina700000**: St Bernard (MFR) |
+| 18:01 | **Backfr0mth3dead**: Orca (N), Shetland Pony Dark Brown (N), Pangolin (N), Black-Footed Ferret (N), Ant (N) | **K3NDR4_POOP**: Ride-A-Pet Potion |
+| 18:01 | **chapa4ka579**: Halloween Evil Dachshund ×3 | **22_jaydenx**: Ride-A-Pet Potion |
+| 18:01 | **beetifuIaIa**: Frost Unicorn | **Reyfordf09**: Nessie (R), Christmas Pudding Pup (R), Snow Monkey |
+| 18:01 | **cutetel350**: Dragon ×18 | **bad_boss1235**: Fly-A-Pet Potion |
+| 18:01 | **5ST4R_PLAYER**: Puptune (R) | **BIGBACK_6000000**: Tiny Whiskerpips |
+| 18:01 | **KawaiiGauges**: Lebkuchilla | **oreocatking**: Angelic Mistletroll ×7 |
+| 18:01 | **tisha_sally**: Snowy Bear (N) ×2, Ezo Flying Squirrel (N), Hooray ×2 | **Sleepaaholic**: Ride-A-Pet Potion |
+| 18:01 | **Groyidd_gg**: Kitty Biscuit ×2 | **ItzSlima**: Fly-A-Pet Potion |
+| 18:01 | **FACTYOU_55**: Angelic Mistletroll ×10 | **Sleepaaholic**: Ride-A-Pet Potion |
+| 18:01 | **jellycatedie**: Head Chef, Hare, Wood Pigeon, Harp Seal, Raccoon (N), Pancake Stack, Lynx | **XxPreppysunixXx**: Rain Cloud Hat |
+| 18:01 | **danyypizza121**: Ice Cube (MR) | **vetch_090**: Ride-A-Pet Potion ×3 |
+| 18:01 | **Kitsune0976**: Sea Turtle (MR), Dire Wolf (MR) | **zalianns**: Fly-A-Pet Potion ×3 |
+| 18:01 | **WHOISY4NAA**: Cow (FR) | **Robol_9**: Aurelicorn ×3, Fly-A-Pet Potion |
+| 18:01 | **ILoveMoM_andDed**: Goose (FR), Siamese Cat, Candyfloss Chick (FR), Flamingo (FR), Candicorn (FR), Caterpillar (R) ×2 | **Reterirbair1989**: Balloon Unicorn (FR) |
+| 18:01 | **Bogdaha955**: Shiba Inu (NR) | **Gian_adolo12**: Tiny Whiskerpips ×4 |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
