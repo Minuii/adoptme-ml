@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 06:55 UTC by the scrape workflow._
+_Updated 2026-12-25 07:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 06:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 64,923 | 2026-12-25T06:55 |
-| elve | 45 | 73,358 | 2026-12-25T06:55 |
+| amvgg | 45 | 65,073 | 2026-12-25T07:01 |
+| elve | 45 | 73,394 | 2026-12-25T07:01 |
 
-## AMVGG completed trades: 219,541 total
+## AMVGG completed trades: 219,549 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 1,108 |
+| 2026-12-25 | 1,116 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,6 +39,14 @@ _Updated 2026-12-25 06:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:01 | **zxl0106**: Cow, Fly-A-Pet Potion ×2 | **ILoveCheeseYaey**: Chocolate Chip Bat Dragon (FR) |
+| 07:01 | **deadlylifty**: Angelic Mistletroll (M) | **RukkaaStore**: Ride-A-Pet Potion ×4 |
+| 07:01 | **XxElmmzxX**: Cow | **unixplode**: Aurelicorn ×3 |
+| 07:01 | **zxl0106**: Arctic Reindeer (FR), Ride-A-Pet Potion ×9 | **piripitiflautica2309**: Dalmatian (FR) |
+| 07:01 | **BlueMoon0verBrooklyn**: Stocked Santa Sleigh, Clockwork Mouse (N), Snowy Cookie, Orangutan (N), Zebra (N), Muskrat (N), Dragonfly ×2, Ancient Dragon ×2, Purrowl | **Althafnnsaa**: Ride-A-Pet Potion |
+| 07:01 | **leidibug2024**: Rubber Ducky | **wowohaha17**: Clumpty |
+| 07:01 | **Home_Dome20**: Glacier Kitsune (FR), Hyena (R), Latte Kitsune (FR), Jousting Horse (R) | **itz_variksa**: Aurelicorn (FR) |
+| 07:01 | **Segzee_Bij**: Angelic Mistletroll | **soisomin**: Retired Egg ×12 |
 | 06:55 | **ccdbgt1**: Fly-A-Pet Potion | **ETM_TOPG**: Swan |
 | 06:55 | **Raee356**: Pilot Gull (M), Velociraptor (M) | **IvAntiiill8970**: Fly-A-Pet Potion |
 | 06:55 | **1tz_Miki**: Boohoo (N), Purrowl, Orca | **essasherynion**: Angelic Mistletroll ×2 |
@@ -46,14 +54,6 @@ _Updated 2026-12-25 06:55 UTC by the scrape workflow._
 | 06:50 | **kipoSan0**: Aurelicorn, Ride-A-Pet Potion ×4 | **andriellesz**: Crocodile (FR) |
 | 06:50 | **Lemonadesweer1**: Candicorn (MFR), Chocolate Chow-Chow (MFR) | **KeimoKaiAlr**: Shark Puppy (MFR) |
 | 06:50 | **Proivoe98**: Giant Panda (FR), Cryptid (FR) ×4, Cryptid (R) | **KeimoKaiAlr**: Dalmatian (MFR), Unicorn Horn |
-| 06:50 | **andriellesz**: Royal Palace Spaniel (NFR) | **yukichan_senpai123**: Chihuahua (N) ×2 |
-| 06:50 | **THOLING1232**: Candicorn (R), Lavender Dragon (N) | **Omar2002548**: Fairy Bat Dragon (FR), Snow Globe Box ×3 |
-| 06:50 | **belindaguo25**: Squid, Cattuccino (N) | **ella_ratlol234**: Reindeer |
-| 06:50 | **fatnekoi**: Snowy Walrus (M) ×11 | **4cosha**: Aurelicorn |
-| 06:50 | **pao_gard**: Ancient Dragon (M) | **ssofiiiaa997**: Ride-A-Pet Potion ×2 |
-| 06:50 | **TYU110989**: Cow (FR), Spring Bunny Nose | **samanxyxy2**: Unicorn Horn, 2022 Birthday Confetti Cannon, Elf Hat |
-| 06:50 | **zxl0106**: Ride-A-Pet Potion ×2 | **xXcupcake012009**: Angelic Mistletroll ×18 |
-| 06:45 | **Violetta_Queen1023**: Candicorn (FR) | **ragingcake_3**: Kangaroo (FR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
