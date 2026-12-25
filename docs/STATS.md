@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 03:46 UTC by the scrape workflow._
+_Updated 2026-12-25 03:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 03:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 58,489 | 2026-12-25T03:45 |
-| elve | 45 | 66,056 | 2026-12-25T03:45 |
+| amvgg | 45 | 58,811 | 2026-12-25T03:55 |
+| elve | 45 | 66,612 | 2026-12-25T03:55 |
 
-## AMVGG completed trades: 219,086 total
+## AMVGG completed trades: 219,116 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 653 |
+| 2026-12-25 | 683 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 03:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:45 | **depoxxxx0**: Cow (FR), Peppermint Penguin (R), Peppermint Penguin, Goose (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **sassy_queen123470**: Crow (FR) |
-| 03:45 | **aintjaeyun**: Ride-A-Pet Potion ×5 | **unirkx**: Unicorn (NFR) |
-| 03:45 | **Cinzsins**: Haetae (FR) ×2 | **yangese**: Owl (FR) |
-| 03:45 | **mxruth01**: Angelic Mistletroll (M) ×3 | **Le_Mew0**: Aurelicorn |
-| 03:45 | **lvglckk**: Unicorn Horn | **YY0ZU**: 2022 Birthday Cake |
-| 03:45 | **Clxntneau1**: Ride-A-Pet Potion ×18 | **user9461037**: Unicorn (NFR) ×3 |
-| 03:45 | **Katiebloxgaming2026**: Ezo Flying Squirrel ×4, Pain au Chat ×5 | **curlsn1**: Ride-A-Pet Potion |
-| 03:45 | **Onlybutterfly6**: Ride-A-Pet Potion | **nickiminjajshart**: Angelic Mistletroll ×10 |
-| 03:45 | **Jemmajustslayy**: Crocodile | **pupcakesprinkle_00**: Dragonfruit Fox (R), Dire Wolf (M), Alley Cat (FR), Pupcake (NR), Leopard Cat (NR), Brachiosaurus (MR), Fly-A-Pet Potion |
-| 03:45 | **102OSOQQL1**: Pink Betta Fish (MFR) | **Katiebloxgaming2026**: Ride-A-Pet Potion ×8 |
-| 03:45 | **blushbyelle**: Cabbit (FR), Tiny Wings | **pmpjmg1**: Aurelicorn ×4 |
-| 03:45 | **hensij3n**: Dalmatian | **likecutie23**: Goose (FR), Munchkin Cat (R) |
-| 03:45 | **henamilinxoml**: Arctic Dusk Dragon (N) | **herisqoit**: Alley Cat (N) |
-| 03:45 | **wenny_blurw**: Tanuki (M), Pink Heart Glasses | **ALTAMERANO10**: Angelic Mistletroll (M) |
-| 03:45 | **Rainbowbrown52**: Munchkin Cat (NR), Chihuahua, Pain au Chat, Peachick, Flying Fairy, Long Ermine Sticker | **xLovey_Doveyyx**: Munchkin Cat (NFR) |
+| 03:55 | **VICTORIA_PLAYZ723**: 2022 Birthday Cake, Unicorn Horn, Harp Seal (MFR), Aurelicorn | **ykaylx**: Rainbow Maker |
+| 03:55 | **Gl1ch3d_St4r**: Cerberus (NFR), Zombie Chick (MR), Frankenfeline (MR) | **Ceviche_970**: Alley Cat (NR) |
+| 03:55 | **tss162457**: Shark Puppy (R), Ride-A-Pet Potion | **R4kert**: Cuddly Candle (MFR) |
+| 03:55 | **retro1nd1go**: Ride-A-Pet Potion ×2 | **x3DTON_5**: Reindeer Dragon ×18 |
+| 03:55 | **Naja_0055**: Angelic Mistletroll ×2, Holly Moth ×2 | **Itsyourgirl_Yen**: Snowball Pug |
+| 03:55 | **PH_HYPER**: Haetae (FR) | **vitya2785**: Arctic Reindeer (FR), Candicorn, Crocodile (R), Tiny Wings, Toaster Hat, Ride-A-Pet Potion ×2 |
+| 03:55 | **L_person21**: Evil Unicorn (NFR), Tortuga de la Isla (R), Fly-A-Pet Potion | **Myrahfls9**: Rainbow Maker ×2, Cow (FR) |
+| 03:55 | **212212212_2I2**: Mini Pig (MFR), Cabbit (MFR), Dango Penguins (MFR), Halo, Spring Bunny Hood, Drake (MFR) | **Sofi02575**: Cryptid (MFR) |
+| 03:55 | **amvggaltaccxox**: Unicorn Horn, Ice Cream Cone Hat, Rain Cloud Hat | **212212212_2I2**: Arctic Fox (R), Flaming Fox (MFR) |
+| 03:55 | **NotVane_14**: Bunny Swirl, Pupcake ×2, Puptune, Leopard Cat (NR), S'mores Raccoon ×3 | **Lili_euphoria**: Unicorn (NFR) |
+| 03:55 | **cxltwaste**: 2022 Birthday Cake | **NatnYas**: Unicorn Horn |
+| 03:55 | **HOONMINLIXGYU**: Alpaca (R), Tiny Wings, Ride-A-Pet Potion | **Ahipith**: Cabbit (R), Bush Elephant (R) |
+| 03:55 | **umutt3413**: Cabbit (MFR), Alpaca (MFR), Werewolf (FR), Pig | **212212212_2I2**: Cryptid (MFR) |
+| 03:55 | **Althafnnsaa**: Snowshoe Hare (N) ×3 | **axuerilyt**: Ride-A-Pet Potion |
+| 03:55 | **02_Hxl**: Albino Monkey, Fly-A-Pet Potion | **Kota_soka**: Pig (FR), Santa Hat |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
