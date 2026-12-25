@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 04:41 UTC by the scrape workflow._
+_Updated 2026-12-25 04:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 04:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 60,343 | 2026-12-25T04:41 |
-| elve | 45 | 68,418 | 2026-12-25T04:40 |
+| amvgg | 45 | 60,502 | 2026-12-25T04:45 |
+| elve | 45 | 68,433 | 2026-12-25T04:45 |
 
-## AMVGG completed trades: 219,205 total
+## AMVGG completed trades: 219,219 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 772 |
+| 2026-12-25 | 786 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 04:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:45 | **DeffnotLIV_8**: Musk Ox (MFR) | **sutsujid_6**: Strawberry Hatchlings |
+| 04:45 | **whimsyyblues**: Jekyll Hydra (FR) | **Jdisoskdjdbd**: Tortuga de la Isla (NFR) |
+| 04:45 | **beatrizilda123**: Strawberry Hatchlings (NR) | **LOVE_LANKYBOX2011**: Sugar Axolotl (NFR) |
+| 04:45 | **Danic999pvz2**: Chocolate Dutch Guinea Pig | **hardtolovegently**: Golden Rat |
+| 04:45 | **TwistedK1tty**: Turtle (NFR), Cow (FR) ×2, Strawberry Shortcake Bat Dragon (FR) | **SayohyeahHoa12**: Parrot (FR) |
+| 04:45 | **streylla**: Nessie (FR), Haetyphoon | **9_Aulx**: Frost Fury (FR) |
+| 04:45 | **HyperEdwin620**: Chocolate Dutch Guinea Pig (MFR), Moonbeam Peacock (NFR), Seagull Yell Animated Sticker, Blazing Lion Animated Sticker, Peppermint Penguin (FR), Turtle (FR), Tiny Wings | **AutoHasRisen**: Crow (FR) |
+| 04:45 | **LieuweGeerte07**: Ride-A-Pet Potion ×3 | **xDxvil777**: Cake Friend (N) |
+| 04:45 | **Dad_TheGamer528**: Strawberry Hatchlings | **Mary_Biscuit**: Mr. Whiskerpips (M), Mrs. Whiskerpips (M) |
+| 04:45 | **pinky_96702**: Frosty Glow Mega Neon Paint | **Paimonde**: Hooray Pink Mega Neon Paint |
+| 04:45 | **vivvlly**: Arctic Fox (R), Shark Puppy (FR), Ride-A-Pet Potion ×2 | **02_Hxl**: Siamese Cat (R) |
+| 04:45 | **pmpjmg1**: Aurelicorn | **Parisirisx**: Strawberry Hatchlings (FR), Fly-A-Pet Potion |
+| 04:45 | **hollywoodwow1**: Candyfloss Chick (MFR) | **panconteso**: Frostbite Bear (MFR) ×2 |
+| 04:45 | **y0urquican**: Gemstone Egg ×3 | **MINIBLOX_GAMER2**: Ride-A-Pet Potion |
 | 04:36 | **dyna911**: Fly-A-Pet Potion ×5, Cracked Egg | **pollosmvg3**: Arctic Fox |
-| 04:36 | **xiomara06279**: Ride-A-Pet Potion ×3, Yeti, Royal Palace Spaniel (R), Water Rabbit | **pretty_siblings**: Matcha Cat |
-| 04:36 | **bytsaremyfavourute**: Glormy Leo (MFR), Rainbow Dragon (MFR), Hare (MFR), Ice Cream Hermit Crab (MFR), Candy Hare (MFR), Tree Kangaroo (MFR) | **fluffyunicorns_932**: Caelum Cervi (MFR), Field Mouse (MFR) ×2 |
-| 04:36 | **ItzSilvia_Latte**: Retired Egg ×18 | **abbyissocool_lol**: Ride-A-Pet Potion |
-| 04:36 | **v_hollowed**: Shrew (N) | **TheRataYTQueso2**: Violet Butterfly (N) ×2, Zombie Wolf (N) |
-| 04:36 | **pipets_42**: Snowy Walrus (M) | **22_jaydenx**: Ride-A-Pet Potion |
-| 04:36 | **addmeon_mymain**: Cupid Dragon (NR), Dracula Parrot (MFR), Ride-A-Pet Potion ×2 | **yusokini25**: Cow (FR) |
-| 04:36 | **pipets_42**: Fly-A-Pet Potion, Ride-A-Pet Potion ×4, Pomeranian (NR) | **renarii0**: Frost Fury (FR) |
-| 04:36 | **XWanwanxX**: Peppermint Penguin (MFR) | **lipgloss**: Aurelicorn (MFR), Rainbow Maker, Tiny Wings, Unicorn Horn |
-| 04:36 | **awrriah**: Giant Panda (FR) ×2, Parrot (FR), Balloon Unicorn (FR), Goose (NFR), Cabbit (R) ×2, Cherry-On-Top | **bwyyann**: Bat Dragon (FR) |
-| 04:36 | **Powerpopo1234**: Toaster Hat | **Babyofy5**: Strawberry Hatchlings (FR) |
-| 04:36 | **Dad_TheGamer528**: Aurelicorn ×4 | **Konzeqt**: Candicorn (NFR) |
-| 04:36 | **MarilynBrandt953**: Frost Dragon (FR), Owl (FR), Parrot (FR), Siamese Cat (MFR) | **higuysitskobe**: Bat Dragon (FR) |
-| 04:30 | **dagam78**: Munchkin Cat (NFR) | **dnei30fast**: Aurelicorn ×3 |
-| 04:30 | **mdz_1219**: Owl (FR), Cow (FR), Kangaroo (FR), 2022 Birthday Cake | **Vxtrs_Oyenz**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
