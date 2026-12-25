@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 05:16 UTC by the scrape workflow._
+_Updated 2026-12-25 05:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 05:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 61,522 | 2026-12-25T05:15 |
-| elve | 45 | 69,734 | 2026-12-25T05:16 |
+| amvgg | 45 | 61,892 | 2026-12-25T05:26 |
+| elve | 45 | 70,184 | 2026-12-25T05:25 |
 
-## AMVGG completed trades: 219,288 total
+## AMVGG completed trades: 219,312 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 855 |
+| 2026-12-25 | 879 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 05:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:15 | **Sophi_16765**: Crow (MFR), Cryptid (NFR), Cryptid (FR), Dragonfruit Fox (MFR), 2022 Birthday Party Hat | **Xcardi_fighterX**: Haetae (MFR) |
-| 05:15 | **m1m1ww33**: Evil Unicorn (FR), Glormy Leo, Bunny Swirl (N), Llama, Mr. Whiskerpips (N) | **FancyPhresh**: Blazing Lion (FR) |
-| 05:15 | **quinniaqila**: Starfish (MR) | **izzyisntdizzyy**: Ride-A-Pet Potion |
-| 05:15 | **Reveknalt1**: Ancient Dragon ×18 | **ttsambabs01**: Ride-A-Pet Potion |
-| 05:15 | **dunkrow2564**: Arctic Fox | **Splinkosaurus**: Ride-A-Pet Potion ×8 |
-| 05:15 | **sct_sct1999**: Fly-A-Pet Potion | **TreintaFleur**: Ride-A-Pet Potion ×2 |
-| 05:15 | **lollucio251**: Pain au Chat (N) | **Kssisjhshshxhx**: Ride-A-Pet Potion |
-| 05:15 | **Star_skyee10**: Retired Egg ×18 | **jom_7ok**: Amami Rabbit |
-| 05:15 | **Trashgum8**: Bat Box | **lily360720**: Ride-A-Pet Potion |
-| 05:15 | **l0l_Hell**: Turtle (FR), Arctic Fox (R) | **Hahahehelove3**: Cow (FR) |
-| 05:15 | **Mashasuper_368**: Purrowl (N) ×4 | **larrvqx**: Fly-A-Pet Potion |
-| 05:15 | **mikeymonje**: Strawberry Shortcake Bat Dragon (FR) | **lovegirl64783**: Aurelicorn ×4 |
-| 05:06 | **agyhxttrxp3**: Werewolf (FR) | **TMDung20**: Fly-A-Pet Potion ×5 |
-| 05:06 | **4ngxl_4195**: Llama (NFR), Strawberry Hatchlings, Catte (NR), Dango Penguins (R) | **26_Christos**: Candicorn (R) |
-| 05:06 | **Flowerbunny_90**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6, Corn Doggo (R) | **pmpjmg1**: Aurelicorn |
+| 05:26 | **Sankup928**: Haetae (FR) | **Kaia_KayL**: Aurelicorn ×9 |
+| 05:26 | **iiCuque**: Turtle (NFR) | **LOVE_LANKYBOX2011**: Mini Pig (FR) |
+| 05:26 | **2raw2eat**: Owl (FR) | **yeetimaheadout7**: Munchkin Cat, Strawberry Shortcake Bat Dragon (R) ×2, Alpaca (FR), Cow, 2022 Birthday Party Hat, Arctic Fox |
+| 05:21 | **HewoFunkyShark**: Peppermint Penguin (NFR), Shark Puppy (NFR), Glormy Leo (MFR), Spring Bunny Hood | **Quizzaff**: Owl (FR) |
+| 05:21 | **Meraunicornio**: Dire Wolf ×16 | **STAR_JAYN**: Dire Wolf (M) |
+| 05:21 | **prorabik_krytou**: Alpaca (MFR), Goose (FR), Chocolate Chip Bat Dragon (FR), Alpaca | **lipgloss**: Aurelicorn (MFR), Candyfloss Chick (MFR), Aurelicorn ×3, Ride-A-Pet Potion, Fly-A-Pet Potion, Elf Hat |
+| 05:21 | **gatitoclover**: Kangaroo (FR), Crocodile | **manucraftyt01tina**: Strawberry Hatchlings (FR), Strawberry Hatchlings ×3 |
+| 05:21 | **xx_xxbummrr**: Rain Cloud Hat, Head Chef, Butter Knife | **ShinjiDallas2010**: Unicorn Horn |
+| 05:21 | **Reveknalt1**: Ancient Dragon ×18 | **Boiledfoott**: Ride-A-Pet Potion |
+| 05:21 | **deidara_saijo28**: Tortoiseshell Guinea Pig (FR), Ride-A-Pet Potion ×2 | **4cosha**: Aurelicorn |
+| 05:21 | **myipdk**: Lava Dragon (MFR) | **Paipapaprapaa**: Cow (FR) |
+| 05:21 | **bounddbyyribbonss**: Lebkuchilla | **sugardollzs**: Crystal Egg ×18 |
+| 05:21 | **amvggtradinggg**: Oakee Wizard (M), Tealwood Monster (M) ×2, Grinmoire (M), Gumball Caterpillar (M), Rainbow Trout (M) ×2, Seafoam Butterfly (M), Skunk (M), Unicorn Ducky (M) ×2, Jumpscare (M), Dirty Ducky (M), Flying Fish (MR), Ratatoskr (MFR) | **4ssure**: Firefly (MFR) |
+| 05:21 | **4ssure**: Chocolate Dutch Guinea Pig (MFR), Swan (NFR) | **NOBIIIEEE11**: Cow (FR) |
+| 05:21 | **NaLuJoa2**: Ibis (N), Skelicorn (N), Stray Cat Dragon (N), Purrowl (N), Sea Skeleton Panda (N), Hammerhead Shark (N), Halloween Blue Scorpion (N), Tawny Frogmouth (N) | **Star057127**: Ride-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
