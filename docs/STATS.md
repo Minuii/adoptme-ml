@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 03:41 UTC by the scrape workflow._
+_Updated 2026-12-25 03:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 03:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 58,326 | 2026-12-25T03:41 |
-| elve | 45 | 66,041 | 2026-12-25T03:40 |
+| amvgg | 45 | 58,489 | 2026-12-25T03:45 |
+| elve | 45 | 66,056 | 2026-12-25T03:45 |
 
-## AMVGG completed trades: 219,067 total
+## AMVGG completed trades: 219,086 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 634 |
+| 2026-12-25 | 653 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 03:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:41 | **fluffyunicorns_932**: Owl (R) | **jellyfish1248396**: Arctic Fox (MFR), Rainbow Maker, Latte Kitsune (MFR), Arctic Fox |
-| 03:41 | **lmaoitsJoseph**: Pain au Chat ×12 | **Eunjaepretty**: Fly-A-Pet Potion |
-| 03:41 | **em0ollie**: Chocolate Chip Bat Dragon (MFR), Strawberry Shortcake Bat Dragon (MFR), Arctic Reindeer (FR), Halo, Fairy Bat Dragon (FR), Puffer Fish (MR), Candicorn (R), Slimingo (M) | **marchthenewest**: Bat Dragon (FR) |
-| 03:41 | **CandyCat151009_YX**: Angelic Mistletroll (N) ×4 | **Le_Mew0**: Fly-A-Pet Potion ×2 |
-| 03:41 | **Sc4rsp4wzz**: Latte Kitsune (MFR), Glormy Hound (NFR) | **kaktusijag**: Arctic Reindeer (FR) |
-| 03:41 | **chendalong**: Border Collie (MFR) | **bloodymedsss**: Rain Cloud Hat, Goose (FR), Goose (NFR), Ride-A-Pet Potion ×2 |
-| 03:41 | **0021xv**: Shark Puppy, Arctic Fox | **sirena2677**: Strawberry Hatchlings, Sugar Axolotl (R), Field Mouse (FR) |
-| 03:41 | **xxPoorToRichBebxx**: Angel Wings, Fly-A-Pet Potion ×2, Golden Lettuce | **Sarnai3**: Halo |
-| 03:41 | **PUPPY_ST4RR**: German Shepherd (NR) | **f1_xx1**: Meerkat (R) |
-| 03:41 | **Ani_StarYT**: Retired Egg ×18 | **shhakirraaaa**: Angelic Mistletroll ×4 |
-| 03:41 | **ADMBlazingLion2**: Elephant (FR) | **cat_cheek158**: Ride-A-Pet Potion ×18 |
-| 03:41 | **fyiiarii**: Candy Hare (NR), Corn Doggo (NR), Panda (MR), Love Bird (NR), Bee (MFR), Toucan (MFR) | **HelloKittyMR**: Candy Hare (MFR) |
-| 03:41 | **sugardollzs**: Crystal Egg ×18 | **Subtle_05**: Ride-A-Pet Potion |
-| 03:41 | **Shayreen1234**: Tuxedo Cat | **florence_23111**: Angelic Mistletroll ×6 |
-| 03:41 | **6cottonn_candyy9**: Ride-A-Pet Potion ×5 | **tarrace_house**: Gemstone Egg ×10 |
+| 03:45 | **depoxxxx0**: Cow (FR), Peppermint Penguin (R), Peppermint Penguin, Goose (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **sassy_queen123470**: Crow (FR) |
+| 03:45 | **aintjaeyun**: Ride-A-Pet Potion ×5 | **unirkx**: Unicorn (NFR) |
+| 03:45 | **Cinzsins**: Haetae (FR) ×2 | **yangese**: Owl (FR) |
+| 03:45 | **mxruth01**: Angelic Mistletroll (M) ×3 | **Le_Mew0**: Aurelicorn |
+| 03:45 | **lvglckk**: Unicorn Horn | **YY0ZU**: 2022 Birthday Cake |
+| 03:45 | **Clxntneau1**: Ride-A-Pet Potion ×18 | **user9461037**: Unicorn (NFR) ×3 |
+| 03:45 | **Katiebloxgaming2026**: Ezo Flying Squirrel ×4, Pain au Chat ×5 | **curlsn1**: Ride-A-Pet Potion |
+| 03:45 | **Onlybutterfly6**: Ride-A-Pet Potion | **nickiminjajshart**: Angelic Mistletroll ×10 |
+| 03:45 | **Jemmajustslayy**: Crocodile | **pupcakesprinkle_00**: Dragonfruit Fox (R), Dire Wolf (M), Alley Cat (FR), Pupcake (NR), Leopard Cat (NR), Brachiosaurus (MR), Fly-A-Pet Potion |
+| 03:45 | **102OSOQQL1**: Pink Betta Fish (MFR) | **Katiebloxgaming2026**: Ride-A-Pet Potion ×8 |
+| 03:45 | **blushbyelle**: Cabbit (FR), Tiny Wings | **pmpjmg1**: Aurelicorn ×4 |
+| 03:45 | **hensij3n**: Dalmatian | **likecutie23**: Goose (FR), Munchkin Cat (R) |
+| 03:45 | **henamilinxoml**: Arctic Dusk Dragon (N) | **herisqoit**: Alley Cat (N) |
+| 03:45 | **wenny_blurw**: Tanuki (M), Pink Heart Glasses | **ALTAMERANO10**: Angelic Mistletroll (M) |
+| 03:45 | **Rainbowbrown52**: Munchkin Cat (NR), Chihuahua, Pain au Chat, Peachick, Flying Fairy, Long Ermine Sticker | **xLovey_Doveyyx**: Munchkin Cat (NFR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
