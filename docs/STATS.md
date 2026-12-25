@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 11:16 UTC by the scrape workflow._
+_Updated 2026-12-25 11:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 11:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 73,703 | 2026-12-25T11:15 |
-| elve | 45 | 83,235 | 2026-12-25T11:16 |
+| amvgg | 45 | 74,053 | 2026-12-25T11:26 |
+| elve | 45 | 83,738 | 2026-12-25T11:25 |
 
-## AMVGG completed trades: 220,227 total
+## AMVGG completed trades: 220,261 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 1,794 |
+| 2026-12-25 | 1,828 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 11:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:15 | **xynnfer**: Pig (R), Ride-A-Pet Potion ×2 | **M1NKIY**: Munchkin Cat |
-| 11:15 | **estetik_gerl23236**: Fly-A-Pet Potion ×12, Pet Handler Pro Certificate ×4, Ride-A-Pet Potion | **admegghatcher8**: Mermicorn (FR) |
-| 11:11 | **natalka_1q1**: Frost Dragon (FR), Peppermint Penguin (NFR) | **spwinkllfetti**: Cabbit (MFR) |
-| 11:11 | **LAHNLAHNLAHN**: Lebkuchilla | **123Fifa4566**: Ride-A-Pet Potion |
-| 11:11 | **Evelina22super**: Strawberry Penguin (FR) | **Wazabbis**: Cupid Dragon (FR) |
-| 11:11 | **zkxxai**: Chipmunk (N) ×2 | **Kvas_028473**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 11:11 | **AdorbsxMadzxx**: Sugar Glider (NFR), Hedgehog (R) | **777pawzz**: Alpaca (NFR) |
-| 11:11 | **caxarberdok**: Munchkin Cat, Peppermint Penguin (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **Dragonlegend2130**: Alley Cat (MFR) |
-| 11:11 | **xx_xxbummrr**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×10 | **emsstradingg**: Rain Cloud Hat |
-| 11:11 | **nevoa2909**: Retired Egg ×18 | **lomedyfrv**: Slothula Transformation Animated Sticker |
-| 11:11 | **yTka2937_2akk**: Cow (R), Ride-A-Pet Potion | **Baba_klava2015**: Candyfloss Chick (FR), Crocodile (R) |
-| 11:06 | **XWanwanxX**: Rainbow Maker ×3 | **Babielily1**: Aurelicorn (MFR), Rain Cloud Hat |
-| 11:06 | **evvevq**: Sugar Glider (R), Fallow Deer, Dango Penguins | **Candy_Be4r**: Alpaca (R) |
-| 11:01 | **Tyatya03**: Candicorn (FR), Golden Lettuce | **fatpigcorn5**: Kangaroo (FR) |
-| 11:01 | **samesame1279**: Moose Calf (MFR), Turtle (R), Dragonfruit Fox | **sergiotaku2009**: Rainbow Maker |
+| 11:21 | **zkxxai**: Lebkuchilla (MFR), Flash Weasel (MFR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **pawnerd**: Unicorn Horn ×2, 2022 Birthday Party Hat |
+| 11:21 | **anime_top247**: Strawberry Hatchlings, Polar Bear (R), Ride-A-Pet Potion ×7, Fly-A-Pet Potion | **gaby_lorin**: Flamingo (R) |
+| 11:21 | **KOTbl_BOuTEL1**: Fly-A-Pet Potion | **oziloverfood**: Violet Friend (M), Gumball Caterpillar (M) |
+| 11:21 | **bisogoj**: Fairy Bat Dragon (NFR), Purrowl (N), Ride-A-Pet Potion, Dire Wolf (N) | **BLEIZY1378**: Dalmatian (FR) |
+| 11:21 | **Reveknalt1**: Dragonfly ×18 | **WEKOLAD45**: Ride-A-Pet Potion |
+| 11:21 | **Reveknalt1**: Dragonfly ×18 | **nothingtossbd367**: Ride-A-Pet Potion |
+| 11:21 | **XzB3arL3Synth7zX1088**: Ride-A-Pet Potion, Admin Abuse Egg ×2 | **Kavontae94**: Angus Calf (M) |
+| 11:21 | **Qu33nDQCrimsonO19932**: Ride-A-Pet Potion ×15 | **Oliver20717**: Unicorn (MFR) |
+| 11:21 | **peopleyyyy11**: Wolf (NR), Pom Pom Lemming (M) | **Xxsunflower_watherxX**: Ride-A-Pet Potion ×2 |
+| 11:21 | **Lolsuprise128_o**: Aurelicorn ×4 | **q2kachu**: Arctic Reindeer (FR) |
+| 11:21 | **melinaherzfeldt**: Aurelicorn ×2, Ride-A-Pet Potion ×3, Fly-A-Pet Potion, Arctic Fox | **mira112709**: Cow (FR) |
+| 11:21 | **0xxSkyYTxx0**: Chocolate Chip Bat Dragon (FR) | **Sunny_Frinch**: Golden Rat (MFR), Harp Seal (M) |
+| 11:21 | **Sandy18rgdd**: Mermicorn (FR), Arctic Fox (FR), Ride-A-Pet Potion ×2 | **admegghatcher8**: Strawberry Shortcake Bat Dragon (FR) |
+| 11:21 | **cherryyz2008**: Aurelicorn ×8, Owlbear (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **aha_3321**: Strawberry Shortcake Bat Dragon (NFR) |
+| 11:21 | **justacute_girl26**: Gingerbread Friend (M) | **duuu0605**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
