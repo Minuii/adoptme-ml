@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 09:16 UTC by the scrape workflow._
+_Updated 2026-12-25 09:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 09:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 69,682 | 2026-12-25T09:15 |
-| elve | 45 | 78,652 | 2026-12-25T09:16 |
+| amvgg | 45 | 70,011 | 2026-12-25T09:26 |
+| elve | 45 | 79,168 | 2026-12-25T09:25 |
 
-## AMVGG completed trades: 219,890 total
+## AMVGG completed trades: 219,927 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 1,457 |
+| 2026-12-25 | 1,494 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 09:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:16 | **z1_u1**: Turtle (FR) | **polina11562**: Undead Jousting Horse (FR) |
-| 09:16 | **nuceho**: Headless Horse (MFR), Tilcayo (R), Puptune (MR), Pet Handler Pro Certificate ×3, Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **Pugfan947**: Alpaca (R) |
-| 09:16 | **CadenChallenges**: Harp Seal, Reindeer Dragon ×4 | **ENNARD_010203**: Ride-A-Pet Potion |
-| 09:16 | **dianadonatlove**: Copycat, Strawberry Hatchlings (FR), Glormy Leo (R), Pet Handler Pro Certificate, Ride-A-Pet Potion | **qwxlied**: Kangaroo (FR) |
-| 09:16 | **Love_AnimeXxxxx**: Strawberry Hatchlings, Flash Weasel, S'mores Raccoon | **JakesomeNoize10**: Aurelicorn |
-| 09:16 | **music_4everr7**: Bat Dragon (FR), Cow (FR) | **deathhrosee**: Strawberry Shortcake Bat Dragon (MFR), Owl (NFR), Mini Pig (FR) |
-| 09:16 | **jauzyp**: Ride-A-Pet Potion ×2 | **Chxssxn**: Shiver Wolf (N) |
-| 09:16 | **affecting**: Dalmatian (FR) | **ba3gach2ka**: Turtle (FR) ×2 |
-| 09:11 | **Copyology**: Groundhog (N), Owlbear (NR), Candicorn (R), Ride-A-Pet Potion | **Rint0ru**: Hare (MFR) |
-| 09:06 | **Shr0binson**: Reindeer Dragon ×12 | **jauzyp**: Lebkuchilla |
-| 09:06 | **sehoois_girl**: Undead Jousting Horse (R), Jekyll Hydra (FR), Jellyfish | **s_coki**: Dalmatian (FR) |
-| 09:06 | **irfannaku**: Snowshoe Hare ×16 | **Xxchloe_lovebud**: Ride-A-Pet Potion |
-| 09:06 | **cyberccr**: Turtle (NFR), Ride-A-Pet Potion | **Dolores_Sosolove**: Turtle (FR) ×2 |
-| 09:06 | **Ak246868**: Goose (R) | **iccsk_y**: Strawberry Shortcake Bat Dragon (FR) |
-| 09:06 | **avuiqi**: Aurelicorn | **ilove_amvgg**: Shiver Wolf (M) |
+| 09:26 | **dalmatianarchives**: Strawberry Tortle (MFR), Cow, Turtle (FR), Crocodile | **LunaAqua5849**: Mermicorn (MFR) |
+| 09:26 | **aurorasfox**: Giant Panda (MFR), Peppermint Penguin (MFR), Queen Bee (MFR), Golden Penguin (MFR), Drake (MFR), Chicken (MFR), Silly Duck (MFR) | **iconicdollist**: Shadow Dragon (MFR) |
+| 09:26 | **kaineo1990**: Kangaroo (FR) ×2, Fly-A-Pet Potion | **rokcu_y2k**: Strawberry Shortcake Bat Dragon (FR) |
+| 09:26 | **aha_3321**: Munchkin Cat (MFR), Parrot (FR), Munchkin Cat, Pet Handler Pro Certificate ×4 | **NeroNdodo**: Frost Dragon (FR) |
+| 09:26 | **JakesomeNoize10**: Strawberry Hatchlings, Flash Weasel, Lebkuchilla | **0nIyj4z**: Werewolf |
+| 09:26 | **yTka2937_2akk**: Peppermint Penguin (FR) | **Violetta_Queen1023**: Albino Monkey (FR), Crocodile (R), Pet Handler Pro Certificate |
+| 09:26 | **avuiqi**: Aurelicorn | **Isabella_W0lf2012**: Shiver Wolf (MR) |
+| 09:26 | **PrismaticRio**: Giraffe (NFR), Ballet Swan (MFR), Undead Jousting Horse (FR) | **divineproblem**: Bat Dragon (FR) |
+| 09:26 | **Talia_Tulip123**: Strawberry Hatchlings ×2, Peppermint Penguin (FR), Turtle (FR), Ride-A-Pet Potion, Snowy Cookie, Reindeer Dragon (N) | **U_sulla**: Cow (NFR) |
+| 09:21 | **everyoneloveztyler**: Albino Monkey (FR) | **incognitada121**: Aurelicorn (FR), Ride-A-Pet Potion ×2 |
+| 09:21 | **xiiiireh**: Ride-A-Pet Potion ×3, Shadow Aura | **kenkencute2012**: Guardian Lion (NFR) |
+| 09:21 | **bears_loveme**: Mini Pig, Vanilla Penguin (NR) | **adoptmetrades2626**: French Bulldog (MR), Mini Schnauzer (MFR), Amami Rabbit (MFR) |
+| 09:21 | **01peuguin**: Albino Monkey (FR), Pet Handler Pro Certificate ×2, Ride-A-Pet Potion | **Violetta_Queen1023**: Kangaroo (FR) |
+| 09:21 | **Sugar_Viktoria**: Show Pony (MFR), Chimera (N), Woolly Mammoth (NR), Hamster (NR), Tegu (MR), Chimera (R), Vol. 2 Pets Plus Sticker Pack | **ssiwyen**: Strawberry Hatchlings |
+| 09:21 | **linksss12401**: Chameleon ×4 | **Za_Zizi**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
