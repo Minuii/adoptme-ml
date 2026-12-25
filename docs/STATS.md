@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 14:11 UTC by the scrape workflow._
+_Updated 2026-12-25 14:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 14:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 79,686 | 2026-12-25T14:11 |
-| elve | 45 | 90,319 | 2026-12-25T14:10 |
+| amvgg | 45 | 79,873 | 2026-12-25T14:15 |
+| elve | 45 | 90,371 | 2026-12-25T14:16 |
 
-## AMVGG completed trades: 220,868 total
+## AMVGG completed trades: 220,888 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 2,435 |
+| 2026-12-25 | 2,455 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 14:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:11 | **dtOvsq**: Shark Puppy | **Naja_0055**: Arctic Fox (FR), Ride-A-Pet Potion, Snowball Pug |
-| 14:11 | **Swilure**: Goose (NFR), Mini Pig (FR) ×2, Sugar Glider (FR), Strawberry Shortcake Bat Dragon (FR) | **y0ur1mee**: Frost Dragon (FR) |
-| 14:11 | **ADOPTME_TRADE596**: Albino Monkey (MFR), Mini Pig (NFR), Giant Panda (R), Dalmatian, Goose (FR) | **pushenn112**: Dalmatian (MFR) |
-| 14:11 | **music_4everr7**: Owl (NFR), Strawberry Shortcake Bat Dragon (FR) | **marshmealooo**: Balloon Unicorn (NFR) |
-| 14:11 | **Maexnzz**: Fly-A-Pet Potion | **ilikereadinggaybooks**: Sushi Penguin ×2 |
-| 14:11 | **Skygui777**: Flamingo (R) | **black5786t**: Lion (FR), Ride-A-Pet Potion ×4 |
-| 14:11 | **24vcelina**: Alpaca (FR), Mermicorn (FR) | **Maexnzz**: Amethyst Penguin (R) |
-| 14:11 | **Alineva123123**: Owl (FR), Unicorn (NFR) | **14kersxn**: Parrot (FR), Goose (FR) |
-| 14:11 | **robloxer_3614**: Lebkuchilla, Panda, Bunny Swirl | **guinpen67**: Ice Golem (R), Cow Calf, Tarsier |
-| 14:11 | **rainbowpie1230y3t**: Mini Pig (FR), Ride-A-Pet Potion ×9 | **iouioute**: Dalmatian (FR) |
-| 14:11 | **kkirugi0228**: Pig (FR) | **fewwral_sing**: Aurelicorn |
-| 14:11 | **zoe_italiania**: Ride-A-Pet Potion, Fly-A-Pet Potion | **p001torich**: Alley Cat |
-| 14:11 | **Vxmptomato**: Goose, Skelicorn (N) ×2 | **shadowxxx14jl**: Tiny Wings, Peppermint Penguin (FR) |
-| 14:11 | **Spooky_Quokka**: Goose (R) | **lalalalalala388382**: Candicorn (NFR), Fly-A-Pet Potion |
-| 14:11 | **wanda_vision680**: Frost Fury (NFR), Bat (MFR), Fly-A-Pet Potion ×2 | **n0fxxl1ngs**: Black Widow (MFR) |
+| 14:15 | **ggjrtemuw**: Pet Handler Pro Certificate ×6 | **CantLoginaa**: Arctic Fox (FR) |
+| 14:15 | **Nastya_367367**: Aurelicorn | **dagam78**: Pig (FR) |
+| 14:15 | **renleaf090640**: Aurelicorn ×2, Ride-A-Pet Potion | **dagam78**: Turtle (FR) |
+| 14:15 | **daran_waren**: Phoenix (MFR), Arctic Dusk Dragon, Ride-A-Pet Potion | **Kerimverse**: 2022 Birthday Party Hat |
+| 14:15 | **rurueirueiieoeo**: Fly-A-Pet Potion | **Icerbx_05**: Angus Cow (M), Frozen Penguin, Angelic Mistletroll, Snow Globe Box, Holly Moth ×4, Soulfire Animated Sticker |
+| 14:15 | **Dolce_Milk408**: Lunar White Tiger (N), Scarecrow Horse (N), Toucan (N) | **vespersil**: Ride-A-Pet Potion |
+| 14:15 | **DontCallMe2nd**: Ride-A-Pet Potion ×11 | **realdevreq**: Aurelicorn |
+| 14:15 | **C2222BA**: Ride-A-Pet Potion ×4 | **padrequibuloy**: Jester Dragon |
+| 14:15 | **llkkiop12345**: Arctic Fox (FR) | **Tree092109**: Ride-A-Pet Potion ×10 |
+| 14:15 | **behwead**: Cow (MFR) | **jaceisdabest1012**: Pig (MFR), Glormy Leo (MFR), Hare (MFR), Kookaburra (MFR) |
+| 14:15 | **lbtmlover**: 2D Doggy | **nejnuu9**: Lebkuchilla |
+| 14:15 | **manucraftyt01tina**: Strawberry Shortcake Bat Dragon (R) | **Maexnzz**: Candyfloss Chick (R), Werewolf, English Sheepdog (N), English Sheepdog (R), English Sheepdog ×3, Pet Handler Pro Certificate ×2, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 14:15 | **ENNARD_010203**: Catte, Hooray, Diamond Griffin, Rubber Ducky | **anaa_adt**: Ride-A-Pet Potion |
+| 14:15 | **CeRHIMON**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **axnuchu**: Copycat |
+| 14:15 | **66mint_99**: Ride-A-Pet Potion | **itspartytime097**: Angelic Mistletroll ×12 |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
