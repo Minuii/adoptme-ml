@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 06:41 UTC by the scrape workflow._
+_Updated 2026-12-25 06:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 06:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 64,436 | 2026-12-25T06:41 |
-| elve | 45 | 72,827 | 2026-12-25T06:40 |
+| amvgg | 45 | 64,607 | 2026-12-25T06:45 |
+| elve | 45 | 72,841 | 2026-12-25T06:45 |
 
-## AMVGG completed trades: 219,522 total
+## AMVGG completed trades: 219,527 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 1,089 |
+| 2026-12-25 | 1,094 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,6 +39,11 @@ _Updated 2026-12-25 06:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:45 | **Violetta_Queen1023**: Candicorn (FR) | **ragingcake_3**: Kangaroo (FR) |
+| 06:45 | **Ingamay**: Goose (M) | **ulxtraviolence**: Goose (MFR), Honey |
+| 06:45 | **ikeumw**: Fly-A-Pet Potion | **xXcupcake012009**: Angelic Mistletroll ×11 |
+| 06:45 | **cnjsdmonlu**: Giraffe (R), Owl (NFR) | **NinjaXDHI**: Crow (FR) ×2, Parrot (FR), Frost Dragon (FR), Evil Unicorn (FR) |
+| 06:45 | **SilverPearl_100**: Angelic Mistletroll ×7 | **zxl0106**: Ride-A-Pet Potion |
 | 06:41 | **cherryyz2008**: Strawberry Shortcake Bat Dragon (NFR), Aurelicorn ×4, Candicorn | **Zolombo7**: Parrot (FR) |
 | 06:41 | **maplesinautumn**: Reindeer Dragon ×18 | **asteryynn**: Fly-A-Pet Potion |
 | 06:41 | **liliyruze**: Strawberry Shortcake Bat Dragon (FR) | **Mightymasterlad385**: Aurelicorn ×3 |
@@ -49,11 +54,6 @@ _Updated 2026-12-25 06:41 UTC by the scrape workflow._
 | 06:41 | **choco_47k**: Harp Seal (M) | **kaiqtzf0**: Strawberry Hatchlings ×3 |
 | 06:41 | **brookesconfetti**: Mule (MFR), German Shepherd (MFR) | **youngmi363**: Majestic Pony (MFR) |
 | 06:41 | **Silv_ry**: Balloon Unicorn, Ride-A-Pet Potion ×2 | **Amorg2443**: Peppermint Penguin (NFR), Aurelicorn, Aurelicorn (FR), Candicorn (FR), Arctic Fox (FR) |
-| 06:41 | **JaiStoleMyTacos**: Kangaroo (FR), Shark Puppy (R), Tortoiseshell Guinea Pig | **ILoveCheeseYaey**: Cabbit (R), Ride-A-Pet Potion |
-| 06:41 | **thecutecatma3**: Goose (R), Goose, Munchkin Cat, Kappakid | **Chuyaria3**: Owlbear (MFR), S'mores Raccoon (MR), Maine Coon (MFR) |
-| 06:41 | **GermidOMika**: Ride-A-Pet Potion ×12, Fly-A-Pet Potion | **unixplode**: Aurelicorn (FR) |
-| 06:41 | **gamingwithfika2019**: Cryptid (FR), French Bulldog (N), Moose Calf, Ride-A-Pet Potion | **wldnsdlrnldudna**: Goose (NFR) |
-| 06:41 | **Arina123412324**: Frost Fury (FR), Tortuga de la Isla (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Unicorn (R) | **Vinni_love3**: Super Jetpack |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
