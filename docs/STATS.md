@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 02:01 UTC by the scrape workflow._
+_Updated 2026-12-25 02:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 02:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 54,752 | 2026-12-25T02:00 |
-| elve | 45 | 62,000 | 2026-12-25T02:01 |
+| amvgg | 45 | 55,089 | 2026-12-25T02:11 |
+| elve | 45 | 62,549 | 2026-12-25T02:10 |
 
-## AMVGG completed trades: 218,769 total
+## AMVGG completed trades: 218,784 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 336 |
+| 2026-12-25 | 351 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 02:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:56 | **KrypticKyanite333**: Werewolf (FR) | **EdgyXvX**: Grim Dragon |
-| 01:56 | **vivvlly**: Balloon Unicorn (R) | **levininja46yt**: Giant Panda (FR), Tiny Wings |
-| 01:56 | **x3DTON_5**: Reindeer Dragon ×11 | **leenH2009**: Ride-A-Pet Potion |
-| 01:56 | **csg8r**: Siamese Cat (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **mommy_vka123**: Elephant (R), Arctic Fox (FR), Groundhog, Chocolate Labrador (NR) |
-| 01:56 | **Lixxxvy**: Husky (NFR) | **CadenChallenges**: Ride-A-Pet Potion ×7 |
-| 01:56 | **sologatos16**: Admin Abuse Egg ×4 | **MakeupGirl_2008**: Snowshoe Hare |
-| 01:56 | **shfjgkfhskg33**: Pig | **yesterboni0**: Ride-A-Pet Potion ×10 |
-| 01:56 | **CadenChallenges**: Catte (R) | **loiol1004**: Ride-A-Pet Potion |
-| 01:56 | **mywhimsy**: Hedgehog (MFR), Rain Cloud Hat | **awhhzaii**: Sakura Spirit (MFR), Hare (MFR), Polar Bear (MFR), Dalmatian (MFR) |
-| 01:56 | **menjivarm**: Chihuahua ×5, Purrowl | **LAHNLAHNLAHN**: Ride-A-Pet Potion |
-| 01:56 | **Shhdhehdneirjndnd**: Silverback Gorilla (MFR) ×6, White Amazon (MFR) | **pupsoflove**: Diamond Butterfly (MFR) |
-| 01:56 | **user183847274**: 2021 Uplift Butterfly (MFR), Fossa (MR), Mrs. Whiskerpips (MFR) | **Lola_ant34**: Bunny Swirl (MFR) |
-| 01:56 | **Usuario30x**: Dalmatian (FR) | **dountflame**: Hot Doggo (FR), Elephant (FR), Ride-A-Pet Potion |
-| 01:56 | **PunkPudd1e**: Gemstone Egg ×3 | **FrontalSphere85**: Ride-A-Pet Potion |
-| 01:56 | **YakubisoSon**: Ride-A-Pet Potion ×12 | **laylaangel1309**: Aurelicorn |
+| 02:06 | **hjlgoyyy**: Cow (FR) | **zxc_ph0enix**: Aurelicorn ×3 |
+| 02:06 | **CadenChallenges**: Pupcicle (R) | **ikabackflip**: Ride-A-Pet Potion |
+| 02:06 | **CadenChallenges**: T-Rex, Hamster (R), Reindeer Dragon ×4 | **ikabackflip**: Fly-A-Pet Potion |
+| 02:06 | **stefkazzz**: Pig (FR), Sheeeeep (R), Brown Bear (R), Fly-A-Pet Potion | **Soncts00**: Candyfloss Chick (FR) |
+| 02:06 | **Mouses_2513**: Cow (NFR) | **rotpargamer**: Cabbit (R), Sugar Glider (FR), Fly-A-Pet Potion |
+| 02:06 | **9vvdx**: Hot Doggo (FR), Spring Bunny Hood | **deprssdgirls**: Siamese Cat (FR), Candicorn (FR) |
+| 02:06 | **Marilynbrandt662**: Jellyfish (FR) | **watzap6721**: Aurelicorn |
+| 02:06 | **hrtlovr**: Ride-A-Pet Potion ×7 | **vupxric**: Harp Seal (NFR) |
+| 02:06 | **Dewin073**: Snowy Fox (M) | **lxngingheart**: Strawberry Hatchlings ×2 |
+| 02:06 | **france11106**: Giant Panda (FR), Arctic Dusk Dragon, Ride-A-Pet Potion | **AltACCnotBOTk**: Cryptid (FR), Turtle (NFR) |
+| 02:06 | **france11106**: Aurelicorn ×10, Meerkat (NR), Strawberry Hatchlings (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **Panda_Ice46**: Giant Panda (FR) |
+| 02:06 | **5kYki**: Cozy Mistletroll (M) | **ruinedbree**: Ride-A-Pet Potion ×3 |
+| 02:06 | **KatsuTatsuya**: Turtle (NFR), Sugar Glider (FR), Sugar Glider (R), Cow (FR), Arctic Fox (FR) | **jArYnAa**: Parrot (FR) |
+| 02:06 | **santii_css**: Mermicorn (MFR) | **local_waffIe**: Jousting Horse (MFR), Honey Badger (MFR), Copycat (MFR), Prismatic Butterfly (MFR), Binturong (MFR), Feesh (MFR), Pretty Pony (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 02:06 | **Justformoneybrolol**: Shadow Dragon (R) | **shatasha31**: Parrot (NFR), Frostbite Bear (M), Honey Badger (MFR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
