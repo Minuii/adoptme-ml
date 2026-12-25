@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 17:11 UTC by the scrape workflow._
+_Updated 2026-12-25 17:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 17:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 85,971 | 2026-12-25T17:11 |
-| elve | 45 | 97,700 | 2026-12-25T17:10 |
+| amvgg | 45 | 86,147 | 2026-12-25T17:15 |
+| elve | 45 | 97,719 | 2026-12-25T17:16 |
 
-## AMVGG completed trades: 221,694 total
+## AMVGG completed trades: 221,738 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 3,261 |
+| 2026-12-25 | 3,305 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 17:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:06 | **rw9lx1**: Angelic Mistletroll ×12 | **dwqnimeow**: Ride-A-Pet Potion |
-| 17:06 | **ii_xuytr**: Wood Pigeon (N), Pet Handler Pro Certificate | **ewnessa6**: Pig (FR) |
-| 17:06 | **Xxx6d2o7vxxX**: Husky | **rvsca_l**: Harp Seal |
-| 17:06 | **Hotaruqxs**: Peppermint Penguin, Ride-A-Pet Potion ×3 | **CloudzAndChaos**: Cow (R) |
-| 17:06 | **wonheeiixe**: Fly-A-Pet Potion | **partynextd1oor**: Harp Seal, Paint Sealer ×2 |
-| 17:06 | **Amelia_another**: Happy Duckling (MFR), Cake Friend (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Cinzsins**: Mule (MFR) |
-| 17:06 | **clumsibunsi**: Ice Cream Cone Hat | **partynextd1oor**: Heart Stroller |
-| 17:06 | **DeffnotLIV_8**: Aurelicorn, Strawberry Hatchlings ×4 | **horusbo111**: Strawberry Shortcake Bat Dragon (FR), Pet Handler Pro Certificate, Ride-A-Pet Potion |
-| 17:06 | **Machaddkkj**: Tiny Whiskerpips ×5 | **MapleLull**: Ride-A-Pet Potion |
-| 17:06 | **vincecarlthe1**: Pig (FR) | **gettingmydps_am**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
-| 17:06 | **pexchx_lynn**: Galapagos Sea Lion (M), Puma (M) | **stesh_q**: Ride-A-Pet Potion |
-| 17:06 | **KPACNBA4056**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Donkey (MR), King Bee (R), Albino Bat (R), Sloth (R), Dog (MR), Bullfrog (NR), Gemstone Egg, Preppy Capuchin Monkey | **cosa_azul**: Frostbite Bear (R) |
-| 17:06 | **lolcryabtit6767**: Unicorn Horn | **cuteesyyxzooe**: Copycat (N) |
-| 17:06 | **Gyuta003**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **00cute_froggy00**: Cupid Dragon (FR) |
-| 17:06 | **Girl_love951**: Lebkuchilla (N), Fly-A-Pet Potion ×5, Pet Handler Pro Certificate ×9, Ride-A-Pet Potion ×2 | **missdashalike2007**: Munchkin Cat (NR) |
+| 17:15 | **FACTYOU_55**: Angelic Mistletroll ×10 | **HPMHALEXK**: Ride-A-Pet Potion |
+| 17:15 | **cannotaffordme**: Kangaroo (FR) | **divineproblem**: Magic Girl Wings |
+| 17:15 | **iamfoxy2008**: Shark Puppy (R) | **nastya_grigorets**: Aurora Fox (FR), Arctic Dusk Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 17:15 | **lexcor3**: Lamb (MFR), Peppermint Penguin (FR), Strawberry Hatchlings (N), Alley Cat (MFR) | **Marilynbrandt662**: Cabbit (FR), Cabbit (R), Brown Bear (M), Pet Handler Pro Certificate ×3, Happy Clam, Fly-A-Pet Potion |
+| 17:15 | **123Itz_Charlotte**: Ghostly Cat (MR) | **vetch_090**: Ride-A-Pet Potion ×5 |
+| 17:15 | **cutetel350**: Snowy Walrus (N) ×3 | **pl4ntttitaw**: Ride-A-Pet Potion |
+| 17:15 | **margo_rinchik**: Mochi Meow (N), Pink Butterfly Wings | **mo2752401**: Ride-A-Pet Potion |
+| 17:15 | **mo2752401**: Ride-A-Pet Potion, Admin Abuse Egg | **margo_rinchik**: Ratatoskr (M) |
+| 17:15 | **onlyme_lizal**: Frost Fury (FR) ×2, Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Gemstone Egg | **Naci67809**: Albino Monkey (FR) |
+| 17:15 | **luvab3lle**: Pain au Chat ×6 | **Johan_adc4w**: Crystal Egg ×18 |
+| 17:15 | **sarifley**: Shark Puppy | **Red_Spider228**: Dango Penguins (N), Slimingo (N), Dango Penguins (R), Dango Penguins ×2, Chameleon (FR) |
+| 17:15 | **Marilynbrandt662**: Owl (FR), Fly-A-Pet Potion | **stxrm_m1ss1ng**: Strawberry Shortcake Bat Dragon (NFR), Strawberry Hatchlings, Spring Bunny Hood, Aurelicorn (NR), Aurelicorn ×4 |
+| 17:15 | **foovva**: Kangaroo (FR) | **jafridiya4**: Frost Fury (FR) ×3 |
+| 17:15 | **Amelie_Schnei**: Koi Carp | **awkward1852**: Australian Kelpie |
+| 17:15 | **Amelie_Schnei**: Ride-A-Pet Potion | **natesctrl**: Australian Kelpie (N), Pomeranian (NR), Starfish (N) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
