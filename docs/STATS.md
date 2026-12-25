@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 05:01 UTC by the scrape workflow._
+_Updated 2026-12-25 05:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 05:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 61,018 | 2026-12-25T05:01 |
-| elve | 45 | 69,061 | 2026-12-25T05:01 |
+| amvgg | 45 | 61,367 | 2026-12-25T05:11 |
+| elve | 45 | 69,687 | 2026-12-25T05:10 |
 
-## AMVGG completed trades: 219,251 total
+## AMVGG completed trades: 219,276 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 818 |
+| 2026-12-25 | 843 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 05:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:01 | **Marilynbrandt662**: Rain Cloud Hat, Swan (NFR), Ride-A-Pet Potion | **LoveWatermelon_YT**: Aurelicorn ×2 |
-| 05:01 | **Machaddkkj**: Ride-A-Pet Potion ×5, Chocolate Chip Bat Dragon Backpack | **BlueSakura9310**: Strawberry Shortcake Bat Dragon Backpack |
-| 04:55 | **en20205**: Harp Seal (MFR), Ride-A-Pet Potion | **flopy231985**: Frostbite Cub (MFR), Burger Bear (M), Mirai Moth (MR) |
-| 04:55 | **pwxnii**: Pupcake (NFR), Tasmanian Devil (N), Ride-A-Pet Potion, Sushi Penguin, Ezo Flying Squirrel (N) ×2, Banana Hat, Eggnog Hare (N), Pomeranian ×3 | **Xx_Desi23**: Tasmanian Devil (MFR) |
-| 04:55 | **hnzsqx**: Giraffe (MFR) | **Shhdhehdneirjndnd**: Evil Unicorn (MFR), Diamond Butterfly (MFR) ×2, Jekyll Hydra (NFR) ×2, Silverback Gorilla (MFR) ×5, Amethyst Penguin (FR), Happy Clam (MFR), Haetyphoon (MFR) |
-| 04:55 | **Imdelulu120**: Skelicorn (M), 2026 Birthday Butterfly (M), Ratatoskr (M), Halloween Black Mummy Cat (N), Pterodactyl (N) | **Ilovedamon059**: Ride-A-Pet Potion ×4 |
-| 04:55 | **ailiniscool2**: Strawberry Hatchlings, Snowy Bear (N), Snowy Bear ×2, Bobageist, Snowshoe Hare ×2 | **princesspeachlover_1**: Strawberry Hatchlings (R) |
-| 04:55 | **pinky_96702**: Hooray Pink Mega Neon Paint | **Biskiterr**: Candyfloss Mega Neon Paint |
-| 04:55 | **Cottontail2006**: Frosty Glow Mega Neon Paint | **Biskiterr**: Campfire Stories Mega Neon Paint |
-| 04:55 | **LieuweGeerte07**: Ride-A-Pet Potion | **notxxcloudysky**: Burger Bear |
-| 04:55 | **zxl0106**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **PretheproYT**: Glacier Kitsune (R) |
-| 04:55 | **everleighduck**: Grave Owl (M) | **dyna911**: Pet Handler Pro Certificate ×2 |
-| 04:55 | **Robloxian663027334**: Giraffe (NFR), King Bee ×2, Giant Blue Scarab | **kaylamicmi**: Frost Dragon (NFR), Frost Dragon (FR), Octopus (FR) |
-| 04:55 | **cbmelissa**: Bunny Swirl (M), Ride-A-Pet Potion | **Sirswagalishsus**: Pet Handler Pro Certificate ×5 |
-| 04:55 | **ThisIsntMyAcc9**: Dalmatian (FR), Gemstone Egg | **Harleylizzyqueen**: Orchid Butterfly (FR) |
+| 05:06 | **agyhxttrxp3**: Werewolf (FR) | **TMDung20**: Fly-A-Pet Potion ×5 |
+| 05:06 | **4ngxl_4195**: Llama (NFR), Strawberry Hatchlings, Catte (NR), Dango Penguins (R) | **26_Christos**: Candicorn (R) |
+| 05:06 | **Flowerbunny_90**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6, Corn Doggo (R) | **pmpjmg1**: Aurelicorn |
+| 05:06 | **sugardollzs**: Crystal Egg ×18 | **MINIBLOX_GAMER2**: Ride-A-Pet Potion |
+| 05:06 | **donnotinteract**: Water Rabbit, S'mores Raccoon, Volcanic Rhino, Golden King Penguin, Dragonfruit Fox, Unicorn, Strawberry Shortcake Bow | **KALEIGHTHEPANDA12**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 05:06 | **dessertsanddrinks**: Angelic Mistletroll (MFR), Pancake Stack, Ride-A-Pet Potion | **Gutx17**: Strawberry Hatchlings (FR) |
+| 05:06 | **vincecarlthe1**: Munchkin Cat | **procrastinatinqq**: Ride-A-Pet Potion ×13 |
+| 05:06 | **PunkPudd1e**: Gemstone Egg ×3 | **FrontalSphere85**: Ride-A-Pet Potion |
+| 05:06 | **Myrahfls9**: Lebkuchilla (M), Lebkuchilla (N), Aurelicorn | **NOBIIIEEE11**: Cow (FR) |
+| 05:06 | **NOBIIIEEE11**: Polar Bear (NFR) | **Askforeeal**: Moon Rabbit (MR) |
+| 05:06 | **1_mHeart**: Fly-A-Pet Potion | **WEKOLAD45**: Pet Handler Pro Certificate |
+| 05:06 | **HOONMINLIXGYU**: Jekyll Hydra (FR), Strawberry Hatchlings ×2 | **acc3m_400**: Alpaca |
+| 05:06 | **LagnerVove**: Frosty Glow Mega Neon Paint ×2, Candyfloss Mega Neon Paint, Halloween Slime Mega Neon Paint, Fresh Seafoam Mega Neon Paint, Candy Cane Mega Neon Paint, Blue Boohoo Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Tropical Surge Mega Neon Paint, Velvet Fuchsia Mega Neon Paint, Amethyst Skies Mega Neon Paint, Electric Tide Mega Neon Paint, Candy Flare Mega Neon Paint, Fly-A-Pet Potion | **ALTERNATIVEACCKAY**: Aurelicorn |
+| 05:06 | **tishpretty**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×2 | **acc3m_400**: Abyssinian Cat (M) ×6, Gecko Ducky (M) ×6, Jiggly Jerboa (M) ×3, Tealwood Monster (N) ×3 |
+| 05:06 | **ZeninCyrus**: Turtle (R), Phoenix (R) | **Xbonbonx006**: Turtle (FR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
