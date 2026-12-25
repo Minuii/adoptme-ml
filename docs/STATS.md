@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-25 18:41 UTC by the scrape workflow._
+_Updated 2026-12-25 18:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 68 | 2026-11-11T1036Z | 2026-12-25T0146Z |
-| amvgg | 171 | 2026-11-11T1036Z | 2026-12-25T1646Z |
+| amvgg | 172 | 2026-11-11T1036Z | 2026-12-25T1846Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 89,260 | 2026-12-25T18:41 |
-| elve | 45 | 101,033 | 2026-12-25T18:40 |
+| amvgg | 45 | 89,467 | 2026-12-25T18:45 |
+| elve | 45 | 101,056 | 2026-12-25T18:45 |
 
-## AMVGG completed trades: 222,245 total
+## AMVGG completed trades: 222,304 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 3,812 |
+| 2026-12-25 | 3,871 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 18:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:36 | **proneoninferno2017**: Aurelicorn ×15, Siamese Cat (R) | **LLLLLL1283**: Owl (FR) |
-| 18:36 | **Catlissy789**: Jester Dragon | **whereismyl0ver**: Flash Weasel, Skelicorn (M) |
-| 18:36 | **itsGabriel_lucky682**: Reindeer Dragon ×14 | **1nickibella1**: Lebkuchilla |
-| 18:36 | **MakaylaReed07**: Reindeer Dragon ×18 | **dummydum5555**: Ride-A-Pet Potion ×2 |
-| 18:36 | **cheese_swirlli**: Santasquatch ×6 | **goodman10043**: Ride-A-Pet Potion |
-| 18:36 | **MakaylaReed07**: Reindeer Dragon ×18 | **ItzSlima**: Fly-A-Pet Potion |
-| 18:36 | **baophuonghan**: Panda (R), Caramelgeist (M) | **dian_diW**: Pet Handler Pro Certificate |
-| 18:36 | **Shaqsoocool**: Strawberry Shortcake Bat Dragon (FR) ×2, Strawberry Hatchlings, Aurelicorn | **dannysniche**: Strawberry Shortcake Bat Dragon (NFR) |
-| 18:36 | **TheRataYTQueso2**: Turtle (NFR), Turtle (FR) ×14, Mini Pig (FR), Elephant (NFR), Kangaroo (NFR) | **KARABOCEKAM1**: Shadow Dragon (FR) |
-| 18:36 | **mira112709**: Ride-A-Pet Potion | **Shannyx_x**: Angelic Mistletroll ×12 |
-| 18:36 | **ContentOtter9075**: Flaming Fox (MFR), Turtle (FR), Munchkin Cat (R) | **aitana_aiii**: Arctic Fox (MFR) |
-| 18:36 | **Amikusiausia**: Pink Butterfly Wings, Ride-A-Pet Potion, Ezo Flying Squirrel (N), Mole (N), Snow Globe Box ×5 | **Engel924**: Golden Lettuce |
-| 18:36 | **mvuneco**: Polar Bear (MFR), Hare (MR), Chocolate Dutch Guinea Pig ×2 | **kaktusijag**: Cabbit (NFR) |
-| 18:36 | **xstar_lightz232**: Bready Necklace | **cj_hndsm**: Paint Sealer ×12 |
-| 18:36 | **mqlatim**: Witch's Caravan, Stocked Santa Sleigh | **cj_hndsm**: Paint Sealer ×2 |
+| 18:45 | **trulyyoliv**: Ride-A-Pet Potion, Angelic Mistletroll ×4 | **leylany_altt**: German Shepherd |
+| 18:45 | **sofhi786**: Strawberry Shortcake Bat Dragon (FR) ×10, Chocolate Chip Bat Dragon (FR) ×2 | **RavenupLightc1268**: Shadow Dragon (FR) |
+| 18:45 | **Vyte_14**: Gingerbread Mouse (R), Snow Cat (NR), Burger Bun Hat, Classic Trade Stand | **Groyidd_gg**: Fly-A-Pet Potion |
+| 18:45 | **Belle_love888**: Snowy Fox | **nithere_moon**:  |
+| 18:45 | **MM2_love30**: Candyfloss Chick (R), Mini Pig (R), Ride-A-Pet Potion ×4 | **Outside_Cookie**: Owlbear (MFR) |
+| 18:45 | **Baconkingonlyx_x2**: Aurelicorn (R) ×2 | **pote01351**: Turtle (FR) |
+| 18:45 | **TD_ROJOS**: Strawberry Hatchlings ×5, Aestus (NFR) | **pote01351**: Mini Pig (FR) |
+| 18:45 | **Siyunmeow**: Strawberry Hatchlings ×16, Pet Handler Pro Certificate ×2 | **pote01351**: Giant Panda |
+| 18:45 | **cuentasvacas4**: Candicorn (R) | **iccsk_y**: Aurelicorn (FR), Fly-A-Pet Potion, Pet Handler Pro Certificate, Ride-A-Pet Potion |
+| 18:45 | **trapledy31**: Spider Crab (NR) | **pizzatree5**: Ride-A-Pet Potion |
+| 18:45 | **munchiells**: Ride-A-Pet Potion | **pote01351**: Crystal Egg ×18 |
+| 18:45 | **HoliviaGold**: Lamb (MFR) ×2, Unicorn Horn ×2 | **fluffyunicorns_932**: Diamond Hamster (MFR) ×2 |
+| 18:45 | **mimi02929**: Propeller Hat, Rain Boots | **Babielily1**: Goth Shoes |
+| 18:45 | **Elfqii**: Ride-A-Pet Potion ×18 | **pote01351**: Candicorn (FR) |
+| 18:45 | **zerotogoodpetsadm**: Ride-A-Pet Potion | **nellik_karomelik**: Tiny Whiskerpips (N) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
