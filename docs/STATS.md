@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 03:16 UTC by the scrape workflow._
+_Updated 2026-12-25 03:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 03:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 57,478 | 2026-12-25T03:15 |
-| elve | 45 | 64,850 | 2026-12-25T03:16 |
+| amvgg | 45 | 57,832 | 2026-12-25T03:26 |
+| elve | 45 | 65,422 | 2026-12-25T03:25 |
 
-## AMVGG completed trades: 218,993 total
+## AMVGG completed trades: 219,014 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 560 |
+| 2026-12-25 | 581 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 03:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:15 | **01_xPhysic**: Kitty Bat (N) | **Cyxaruk_9877**: Fly-A-Pet Potion |
-| 03:15 | **Gonzpro5858**: Fly-A-Pet Potion ×9 | **uziizvt**: Ride-A-Pet Potion ×16 |
-| 03:15 | **Puppylover227331**: Cow (FR), Cow (R) | **Jansel1500**: Pet Handler Pro Certificate, Rainbow Maker |
-| 03:15 | **peachty_flowerss**: Border Collie (NR), Werewolf (FR), Flaming Fox (R), Cerberus (R), Ride-A-Pet Potion | **sliperyslopess**: Dalmatian (FR) |
-| 03:15 | **mae_loveuwu**: Kangaroo (NFR) | **GONEP12Y**: Cow (FR) |
-| 03:11 | **Kitelia1**: Frost Fury (R), Ride-A-Pet Potion ×3, Pet Handler Pro Certificate | **Oneran0**: Pig (R) |
-| 03:11 | **xikell**: Gemstone Egg, Angelic Mistletroll ×2, Holly Moth | **XxwelcomenoobxX**: Ride-A-Pet Potion |
-| 03:11 | **nnoixz**: Pain au Chat ×11 | **corruptedbyIove**: Fly-A-Pet Potion |
-| 03:11 | **shibbyvsps**: Orca (N), Bobageist (N) | **randellOM**: Burger Bun Hat |
-| 03:11 | **chapa4ka579**: Summer Walrus ×7, St Bernard | **Mincraftwomanfor10**: Fly-A-Pet Potion |
-| 03:11 | **ash_nurai**: Fly-A-Pet Potion | **Mightymasterlad385**: Ride-A-Pet Potion ×2 |
-| 03:06 | **alankeke**: Copycat (NR), Retired Egg | **Roblo_mmm**: Copycat (N) |
-| 03:06 | **RukkaaStore**: Ezo Flying Squirrel ×18 | **reajeamg**: Ride-A-Pet Potion |
-| 03:06 | **CarlyArtzVA**: Ride-A-Pet Potion, Angelic Mistletroll ×16 | **Samykmr**: Angelic Mistletroll (M) |
-| 03:06 | **Kssu_ya13**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×5, Pet Handler Pro Certificate | **zzingzzing090221**: Kangaroo (FR) |
+| 03:26 | **AhmadCraft6**: Cupid Dragon (FR), Shark Puppy (R), Ride-A-Pet Potion ×5 | **faelxxq**: Fairy Bat Dragon (FR) |
+| 03:26 | **killerman_xd1**: Reindeer Dragon ×12 | **Magic_1234nya**: Ride-A-Pet Potion |
+| 03:26 | **Bripol1234**: Frostbite Cub (MFR), Aurelicorn ×2, Siamese Cat, Chocolate Dutch Guinea Pig | **LoveWatermelon_YT**: Arctic Reindeer (FR) |
+| 03:26 | **MilothefoxYT56**: Haetyphoon, Angelic Mistletroll ×3, Pom Pom Lemming (M) | **OBV1SUMSUM**: Angelic Mistletroll (M) |
+| 03:26 | **GenePool0808**: Candyfloss Mega Neon Paint, Crocodile | **auntiexleah**: Meerkat (NFR) |
+| 03:26 | **Hinibi1**: Ride-A-Pet Potion ×8 | **tacoalad444**: Strawberry Hatchlings |
+| 03:26 | **02_Hxl**: Matcha Cat | **RGAKL10**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion |
+| 03:26 | **Gigglepoop123hehe**: Ride-A-Pet Potion | **sugardollzs**: Crystal Egg ×18 |
+| 03:26 | **sissycat_237**: Cupid Dragon | **riamellouise1313**: Angelic Mistletroll (M), Spring Bunny Nose |
+| 03:26 | **Milk2097eieu**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Pet Handler Pro Certificate ×2, Winter Fawn (MR) | **Fartsinadvance**: Aurelicorn |
+| 03:21 | **Lewraynzz**: Frost Dragon (FR), Fly-A-Pet Potion ×4, Spring Bunny Feet, Snowy Mammoth (M) | **Wowhelpme8**: Parrot (FR), Hedgehog (R), Alley Cat (MFR) |
+| 03:21 | **Lola_ant34**: Lebkuchilla ×2, Paint Sealer ×2 | **PsychoBlueWolf**: Hooray Pink Mega Neon Paint, Blue Boohoo Mega Neon Paint, Nurse Shark (M) |
+| 03:21 | **0021xv**: Cabbit (F), Jester Dragon, Alley Cat | **dasharrrka**: Strawberry Hatchlings (NFR), Arctic Fox |
+| 03:21 | **itsplanetTWB**: Pig (R) | **Jtariu**: Ride-A-Pet Potion ×10, Fly-A-Pet Potion |
+| 03:21 | **Ezzasway9**: Werewolf | **Isabella_W0lf2012**: Coyote (M), Cute-A-Cabra (MR), Mexican Wolf (M) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
