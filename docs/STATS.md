@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 14:01 UTC by the scrape workflow._
+_Updated 2026-12-25 14:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 14:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 79,300 | 2026-12-25T14:01 |
-| elve | 45 | 89,741 | 2026-12-25T14:01 |
+| amvgg | 45 | 79,686 | 2026-12-25T14:11 |
+| elve | 45 | 90,319 | 2026-12-25T14:10 |
 
-## AMVGG completed trades: 220,838 total
+## AMVGG completed trades: 220,868 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 2,405 |
+| 2026-12-25 | 2,435 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 14:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:01 | **FACTYOU_55**: Pet Handler Pro Certificate | **sh1azamn**: Fly-A-Pet Potion |
-| 14:01 | **sh1azamn**: Copycat (R) | **mikepower240508**: Cherry Blossom Hang Glider |
-| 14:01 | **fyfybaby684**: Ride-A-Pet Potion ×6 | **roblox_user_1554000708**: Halloween Black Axe Guitar Accessory, Bat Backpack, Ghost Kitty Backpack, Police Cap, White Chef Hat, Buttoned Ushanka, Unfortunate Eyelashes, Winter Bow Wings, Love Letter, Ghost Hat, Heart Ribbon, Heart Bow, Bear Hood |
-| 14:01 | **teamindonesiamu**: Mermicorn (FR), Kangaroo (FR) | **LilacxxC4ts**: Arctic Reindeer (FR) |
-| 14:01 | **ramzi0097**: Werewolf (FR) | **iclockallyallst**: Frost Fury (NFR) |
-| 14:01 | **sonic_86822**: Tuxedo Cat, Caramelgeist (M) | **MapleLull**: Ride-A-Pet Potion |
-| 14:01 | **Jayd_enLight36**: Clumpty, Granny Wolf | **yummymaks12**: Oakee |
-| 14:01 | **Leahisnotfound**: Ride-A-Pet Potion, Lebkuchilla | **m_uf1n**: Dango Penguins (R) |
-| 14:01 | **adordzxmari**: Sea Slug (NFR) | **lilalovadiva**: Solaris (MFR), Sea Slug (R), Fly-A-Pet Potion |
-| 14:01 | **runa00g**: Gemstone Egg, Garden Egg, Golden Egg | **Popp_902**: Ride-A-Pet Potion |
-| 14:01 | **PARAZITKA14888**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion | **taliza_lol**: Aurelicorn, Red Dutch Guinea Pig, Naughty Mistletroll, Chocolate Dutch Guinea Pig, Haetyphoon, Sushi Penguin, Drake, Quokka |
-| 14:01 | **Selestia_magic**: Harp Seal (NFR), Fly-A-Pet Potion | **revcakee**: Irish Water Spaniel (FR) |
-| 14:01 | **cookie_mybaby7**: Fly-A-Pet Potion ×3 | **sh1azamn**: Unicorn (NFR) |
-| 14:01 | **Mr_Robot1020**: Strawberry Shortcake Bat Dragon (NFR) | **sude_altaccount**: Strawberry Shortcake Bat Dragon (FR), Peppermint Penguin (FR), Kangaroo (FR), Frost Fury (FR) |
-| 14:01 | **Soul4093**: Turtle (FR) ×2 | **kaisithefirist**: Turtle (NFR), Fly-A-Pet Potion |
+| 14:11 | **dtOvsq**: Shark Puppy | **Naja_0055**: Arctic Fox (FR), Ride-A-Pet Potion, Snowball Pug |
+| 14:11 | **Swilure**: Goose (NFR), Mini Pig (FR) ×2, Sugar Glider (FR), Strawberry Shortcake Bat Dragon (FR) | **y0ur1mee**: Frost Dragon (FR) |
+| 14:11 | **ADOPTME_TRADE596**: Albino Monkey (MFR), Mini Pig (NFR), Giant Panda (R), Dalmatian, Goose (FR) | **pushenn112**: Dalmatian (MFR) |
+| 14:11 | **music_4everr7**: Owl (NFR), Strawberry Shortcake Bat Dragon (FR) | **marshmealooo**: Balloon Unicorn (NFR) |
+| 14:11 | **Maexnzz**: Fly-A-Pet Potion | **ilikereadinggaybooks**: Sushi Penguin ×2 |
+| 14:11 | **Skygui777**: Flamingo (R) | **black5786t**: Lion (FR), Ride-A-Pet Potion ×4 |
+| 14:11 | **24vcelina**: Alpaca (FR), Mermicorn (FR) | **Maexnzz**: Amethyst Penguin (R) |
+| 14:11 | **Alineva123123**: Owl (FR), Unicorn (NFR) | **14kersxn**: Parrot (FR), Goose (FR) |
+| 14:11 | **robloxer_3614**: Lebkuchilla, Panda, Bunny Swirl | **guinpen67**: Ice Golem (R), Cow Calf, Tarsier |
+| 14:11 | **rainbowpie1230y3t**: Mini Pig (FR), Ride-A-Pet Potion ×9 | **iouioute**: Dalmatian (FR) |
+| 14:11 | **kkirugi0228**: Pig (FR) | **fewwral_sing**: Aurelicorn |
+| 14:11 | **zoe_italiania**: Ride-A-Pet Potion, Fly-A-Pet Potion | **p001torich**: Alley Cat |
+| 14:11 | **Vxmptomato**: Goose, Skelicorn (N) ×2 | **shadowxxx14jl**: Tiny Wings, Peppermint Penguin (FR) |
+| 14:11 | **Spooky_Quokka**: Goose (R) | **lalalalalala388382**: Candicorn (NFR), Fly-A-Pet Potion |
+| 14:11 | **wanda_vision680**: Frost Fury (NFR), Bat (MFR), Fly-A-Pet Potion ×2 | **n0fxxl1ngs**: Black Widow (MFR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
