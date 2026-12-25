@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 07:41 UTC by the scrape workflow._
+_Updated 2026-12-25 07:45 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 07:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 66,478 | 2026-12-25T07:41 |
-| elve | 45 | 75,065 | 2026-12-25T07:40 |
+| amvgg | 45 | 66,653 | 2026-12-25T07:45 |
+| elve | 45 | 75,088 | 2026-12-25T07:45 |
 
-## AMVGG completed trades: 219,657 total
+## AMVGG completed trades: 219,663 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 1,224 |
+| 2026-12-25 | 1,230 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,6 +39,12 @@ _Updated 2026-12-25 07:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:45 | **Rodrifloo21**: Strawberry Hatchlings (MR) | **Hihey123456123**: Crow (FR), Munchkin Cat ×2, Shiver Wolf (M), Coyote (M), Dire Wolf (M), Fly-A-Pet Potion ×4, Cobra (R) |
+| 07:45 | **doluvie**: Summer Walrus | **TAPOK217**: Chihuahua |
+| 07:45 | **Catnio0**: Border Collie | **unixplode**: Aurelicorn (FR), Ride-A-Pet Potion |
+| 07:45 | **InfinityLuckx**: Mini Pig (FR) | **AT9EATE**: Aurelicorn (NFR) |
+| 07:45 | **Lovely191981**: Dalmatian (R), Goose (R) | **awhmeliqs**: Evil Unicorn (FR) |
+| 07:45 | **RukkaaStore**: Ezo Flying Squirrel ×18 | **Foddy_1**: Ride-A-Pet Potion |
 | 07:41 | **Lali1ana**: Siamese Cat (NFR), Candyfloss Chick | **qwertyy_xx01**: Cow (NFR), Ride-A-Pet Potion |
 | 07:41 | **KOTNKDASHA56**: Candyfloss Chick (R), Pig (R), Classic Trade Stand | **ONNYchiiwa**: Peppermint Penguin |
 | 07:41 | **lin_ox1**: Ride-A-Pet Potion, Fly-A-Pet Potion | **1seov**: Subzero Popsicle Bait ×9, Shiver Cone Bait ×9 |
@@ -48,12 +54,6 @@ _Updated 2026-12-25 07:41 UTC by the scrape workflow._
 | 07:41 | **Yuzukezzy**: Evil Unicorn (R) | **Joehabibti**: Aurelicorn (N) ×2 |
 | 07:41 | **lizicast2323**: Copycat, Husky | **Bl00di3d_canines**: Glormy Leo, Cheetah |
 | 07:41 | **Chadreedpalmares07**: Strawberry Shortcake Bat Dragon (FR), Owlbear (NFR), Ride-A-Pet Potion | **evilcatsgomeow**: Orchid Butterfly |
-| 07:41 | **pokemandanlv3**: Fly-A-Pet Potion, Ride-A-Pet Potion | **UmmBakrAlCali**: Angelic Mistletroll ×16 |
-| 07:41 | **dtOvsq**: Red Panda (NR), Gummy Guana (NR), Moon Rabbit | **ikabackflip**: Fly-A-Pet Potion |
-| 07:41 | **XxGalaxyCatxX123x123**: Cabbit (NFR) | **misakoyr**: Rainbow Maker, Unicorn Horn, Spring Bunny Hood |
-| 07:41 | **tw1nkleTw1tes**: Owl (FR), Parrot (FR), Kangaroo (FR) | **amiaaaa20**: Giraffe (FR) |
-| 07:41 | **mineko0i**: Ride-A-Pet Potion | **flower_tentacle**: Crystal Egg ×18 |
-| 07:41 | **Fahjiko_543017**: Parrot (FR), Munchkin Cat (FR), Fly-A-Pet Potion, Peach Owl | **1nlouv**: Hedgehog (NFR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
