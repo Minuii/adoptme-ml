@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 10:16 UTC by the scrape workflow._
+_Updated 2026-12-25 10:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 10:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 71,718 | 2026-12-25T10:15 |
-| elve | 45 | 80,946 | 2026-12-25T10:16 |
+| amvgg | 45 | 72,096 | 2026-12-25T10:26 |
+| elve | 45 | 81,483 | 2026-12-25T10:25 |
 
-## AMVGG completed trades: 220,074 total
+## AMVGG completed trades: 220,099 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 1,641 |
+| 2026-12-25 | 1,666 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 10:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:15 | **alvaro240500**: Spring Bunny Hood | **wldnsdlrnldudna**: French Bulldog (N) |
-| 10:15 | **AmelkaByczk**: English Sheepdog, Gemstone Egg | **Rymi85_2**: Ride-A-Pet Potion |
-| 10:15 | **1_mHeart**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate, Australian Kelpie (N), Capuchin Monkey (N), Pandaguin Glooptodog (N) | **Elista86**: Frost Fury (FR) |
-| 10:15 | **juanitox646566**: French Bulldog (MFR) | **potato_llover5**: Ride-A-Pet Potion ×18 |
-| 10:15 | **c0l1sh**: Werewolf (FR), Shark Puppy (R), Pupcicle, Purrowl, Sunglider | **Pou_8639**: Siamese Cat |
-| 10:15 | **bbydollzs**: Pomeranian ×4, Cracked Egg ×5 | **xMr_stitchx**: Pomeranian (N) |
-| 10:15 | **youchi_nagi**: Aurelicorn | **lera_karamelk**: Fly-A-Pet Potion ×7 |
-| 10:15 | **caritafachera7w7**: Jellyfish | **juanitox646566**: Aurelicorn |
-| 10:15 | **ELL4SV1BEY**: Turtle (FR) | **carlotta_2317**: Mule (MFR) |
-| 10:15 | **Douglasxprince**: Fairy Bat Dragon (FR), Fly-A-Pet Potion | **Rint0ru**: Groundhog (N), Leviathan (NR) |
-| 10:15 | **Sirswagalishsus**: Strawberry Penguin ×2 | **xslweep**: Bunny Swirl (MFR) |
-| 10:15 | **Xz_ToxicjDSparksDWar**: Chocolate Chip Bat Dragon (FR) | **chhgjgfsd**: Jekyll Hydra (FR), Spring Bunny Hood |
-| 10:15 | **Traugiagaming8888**: Peppermint Penguin (NFR) | **marionetad0**: Blazing Lion (FR) |
-| 10:15 | **Enderbro360931**: Goose (FR), Ride-A-Pet Potion ×5, Fly-A-Pet Potion | **Oliver20717**: Arctic Reindeer (FR) |
-| 10:15 | **archi_chozza**: Aurelicorn | **jake_yeetboy**: Ride-A-Pet Potion ×12 |
+| 10:26 | **aristonamar231**: Aurelicorn ×2 | **aha_3321**: Fairy Bat Dragon (FR) |
+| 10:26 | **Felix_itsnotme**: Chef Hat | **Tusk_xxd**: White Chef Hat |
+| 10:26 | **kawaiMiku11**: Chocolate Dutch Guinea Pig (N) | **al_isa122**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 10:26 | **iiSadMango**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Gemstone Egg | **dessertsanddrinks**: Spring Bunny Hood |
+| 10:26 | **wassupwithu**: Lebkuchilla (MFR), Latte Kitsune (R) | **LieuweGeerte07**: Turtle (FR) |
+| 10:26 | **Its_marmeladka0003**: Frost Fury (FR), Ride-A-Pet Potion ×3, Pet Handler Pro Certificate, Zodiac Minion Chick (R) | **8enjineji**: Aurelicorn |
+| 10:26 | **OofitOlly**: Balloon Unicorn (FR), Alpaca (NFR), Mini Pig (FR), Unicorn Horn, Ice Cream Cone Hat, Spring Bunny Nose | **Txskiicatzz**: Cabbit (MFR) |
+| 10:26 | **ellxsu**: Ride-A-Pet Potion | **marketkaaa_11**: Ginger Cat (M) |
+| 10:26 | **FishandChipsQwQ**: Evil Unicorn (FR), Mini Pig (FR), Arctic Reindeer (FR), Cow (FR), Kangaroo (FR) ×2 | **addAquaskycode2015**: Frost Dragon (FR) |
+| 10:26 | **adriel_24k**: Strawberry Tortle (R) | **Oreo_Sofija**: Aurelicorn (R), Golden Lettuce, Ride-A-Pet Potion |
+| 10:26 | **beatsvic**: Shark Puppy (MFR), Candicorn (MFR), Sakura Spirit (MFR), Munchkin Cat (MFR) | **bytsaremyfavourute**: Field Mouse (MFR) ×2, Nessie (MFR), Happy Clam (MFR), Pig (MFR), Tree Kangaroo (MFR), Flaming Fox (MFR) |
+| 10:26 | **1Niosha2**: Muskrat (M) ×2, Galapagos Sea Lion (M), Purrowl (N) | **Coplex_11**: Pet Handler Pro Certificate |
+| 10:26 | **Cocojoueuseroblox**: Goose (R) | **isxwseenen**: Munchkin Cat (NR), Munchkin Cat |
+| 10:26 | **ikeumw**: Pain au Chat (MR) | **divineproblem**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 10:26 | **Amelie_Schnei**: Ride-A-Pet Potion | **silenceddfeelings**: Ginger Cat (M) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
