@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-25 14:41 UTC by the scrape workflow._
+_Updated 2026-12-25 14:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 68 | 2026-11-11T1036Z | 2026-12-25T0146Z |
-| amvgg | 169 | 2026-11-11T1036Z | 2026-12-24T1946Z |
+| amvgg | 170 | 2026-11-11T1036Z | 2026-12-25T1446Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 80,777 | 2026-12-25T14:41 |
-| elve | 45 | 91,572 | 2026-12-25T14:40 |
+| amvgg | 45 | 80,936 | 2026-12-25T14:45 |
+| elve | 45 | 91,594 | 2026-12-25T14:45 |
 
-## AMVGG completed trades: 221,001 total
+## AMVGG completed trades: 221,002 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 2,568 |
+| 2026-12-25 | 2,569 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,6 +39,7 @@ _Updated 2026-12-25 14:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 14:45 | **clairextdi**: Rose Dragon (MFR), Harp Seal (MFR) | **CallMehMigz**: Munchkin Cat (MFR) |
 | 14:41 | **Jenniea264**: Owlbear (FR) | **wadecarlos24**: Spring Bunny Nose ×2 |
 | 14:41 | **lolazocup1d**: Heart Bow, White Chef Hat | **Jenniea264**: Ice Cream Heels |
 | 14:41 | **kitten_snn**: Ride-A-Pet Potion | **DuhaIam**: Pain au Chat ×4 |
@@ -53,7 +54,6 @@ _Updated 2026-12-25 14:41 UTC by the scrape workflow._
 | 14:41 | **uu2i3iy**: Stray Cat Dragon (M), Fly-A-Pet Potion | **Lori_frit**: Scarebear (NR) |
 | 14:41 | **Romashka47684**: Turtle (FR) | **illchingyou**: Aurelicorn (FR) ×2 |
 | 14:41 | **6sugarpawz6**: Siamese Cat (FR), Harp Seal (MR) | **xvzyqh**: Mini Pig |
-| 14:41 | **Abdulazizm_2011**: Strawberry Hatchlings (FR), Gemstone Egg ×2 | **0Neizvestnost0**: Frostbite Bear (R) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
@@ -75,22 +75,22 @@ _Updated 2026-12-25 14:41 UTC by the scrape workflow._
 | 2026-12-25 01:25 | Holly Moth | neon fly ride | - | 0.8 |
 | 2026-12-25 01:25 | Holly Moth | neon no potion | - | 0.25 |
 
-## AMVGG value changes: 9,639 since 2026-06-02
+## AMVGG value changes: 9,733 since 2026-06-02
 
 | When (UTC) | Item | Changes |
 |---|---|---|
-| 2026-12-24 16:55 | Aurelicorn |  |
-| 2026-12-24 11:53 | Haetae | Regular 0.7 → 0.715, Mega 8.3 → 8.35 |
-| 2026-12-24 11:50 | Snowshoe Hare | Regular 0.00425 → 0.004, Neon 0.0085 → 0.008, Mega 0.0275 → 0.025 |
-| 2026-12-24 11:50 | Reindeer Dragon | Regular 0.00475 → 0.0045, Neon 0.0095 → 0.009, Mega 0.0325 → 0.03 |
-| 2026-12-24 11:49 | Snowy Fox | Regular 0.0075 → 0.007, Neon 0.0225 → 0.02, Mega 0.09 → 0.08, Neon demand Medium → Low |
-| 2026-12-24 11:49 | Phantom Dragon | Neon 0.13 → 0.125, Mega 0.52 → 0.5 |
-| 2026-12-24 11:48 | Halloween White Ghost Dragon | Neon 0.1 → 0.095, Mega 0.4 → 0.38 |
-| 2026-12-24 11:48 | Lava Dragon | Neon 0.085 → 0.0825, Mega 0.34 → 0.33 |
-| 2026-12-24 11:48 | Tilcayo | Regular 0.075 → 0.07, Neon 0.31 → 0.29, Mega 1.275 → 1.2 |
-| 2026-12-24 11:48 | Fallow Deer | Regular 0.045 → 0.0475, Neon 0.15 → 0.155, Mega 0.58 → 0.6 |
-| 2026-12-24 11:47 | Aurora Fox | Regular 0.028 → 0.0275, Neon 0.1125 → 0.11, Mega 0.45 → 0.44 |
-| 2026-12-24 11:47 | Ballet Swan | Regular 0.02 → 0.019, Neon 0.08 → 0.0775, Mega 0.32 → 0.31 |
-| 2026-12-24 11:47 | Silverback Gorilla | Regular 0.04 → 0.0375, Neon 0.16 → 0.15, Mega 0.64 → 0.6 |
-| 2026-12-24 11:46 | Strawberry Tortle | Regular demand High → Medium, Neon demand High → Medium, Mega demand High → Medium |
-| 2026-12-24 11:46 | Border Collie | Neon 0.3 → 0.305, Mega 1.18 → 1.2 |
+| 2026-12-25 14:18 | Angelic Mistletroll | Regular 0.0055 → 0.005, Neon 0.011 → 0.01, Mega 0.04 → 0.035 |
+| 2026-12-25 14:17 | Super Age-Up Potion | Item 0.035 → 0.04 |
+| 2026-12-25 14:16 | Elf Hat | Item 0.011 → 0.01 |
+| 2026-12-25 14:16 | Santa Hat | Item 0.042 → 0.039 |
+| 2026-12-25 14:16 | Tiny Wings | Item 0.0725 → 0.075 |
+| 2026-12-25 14:16 | 2022 Birthday Confetti Cannon | Item 0.0825 → 0.085 |
+| 2026-12-25 14:15 | 2022 Birthday Party Horn | Item 0.0825 → 0.085 |
+| 2026-12-25 14:15 | Rain Cloud Hat | Item 0.1075 → 0.11 |
+| 2026-12-25 14:15 | 2022 Birthday Cupcake Shoes | Item 0.14 → 0.1425 |
+| 2026-12-25 14:14 | 2022 Birthday Cake | Item 0.15 → 0.1525 |
+| 2026-12-25 14:14 | Unicorn Horn | Item 0.15 → 0.155 |
+| 2026-12-25 14:14 | 2022 Birthday Party Hat | Item 0.165 → 0.1675 |
+| 2026-12-25 14:13 | Angel Wings | Item 0.205 → 0.21 |
+| 2026-12-25 14:13 | Halo | Item 0.23 → 0.235 |
+| 2026-12-25 14:13 | Rainbow Maker | Item 0.54 → 0.55 |
