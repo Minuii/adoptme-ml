@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 14:46 UTC by the scrape workflow._
+_Updated 2026-12-25 14:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 14:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 80,936 | 2026-12-25T14:45 |
-| elve | 45 | 91,594 | 2026-12-25T14:45 |
+| amvgg | 45 | 81,330 | 2026-12-25T14:55 |
+| elve | 45 | 92,133 | 2026-12-25T14:55 |
 
-## AMVGG completed trades: 221,002 total
+## AMVGG completed trades: 221,020 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 2,569 |
+| 2026-12-25 | 2,587 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 14:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:45 | **clairextdi**: Rose Dragon (MFR), Harp Seal (MFR) | **CallMehMigz**: Munchkin Cat (MFR) |
-| 14:41 | **Jenniea264**: Owlbear (FR) | **wadecarlos24**: Spring Bunny Nose ×2 |
-| 14:41 | **lolazocup1d**: Heart Bow, White Chef Hat | **Jenniea264**: Ice Cream Heels |
-| 14:41 | **kitten_snn**: Ride-A-Pet Potion | **DuhaIam**: Pain au Chat ×4 |
-| 14:41 | **ksmak71**: Christmas Pudding Pup, Drake | **sos_lolka1**: Christmas Pudding Pup (R) |
-| 14:41 | **ARLEKIN4Ok1**: Fly-A-Pet Potion | **Krevetka1057**: Pet Handler Pro Certificate |
-| 14:41 | **sweetlilk64**: Ride-A-Pet Potion, Arctic Fox (FR) | **sonic_512398**: Pig (FR) |
-| 14:41 | **qwlliix**: Arctic Fox (NFR), Aurelicorn | **SIMPLY_F4TUMA**: Peppermint Penguin (FR) |
-| 14:41 | **ILYUKHA_200**: Pet Handler Pro Certificate ×4 | **AyiGamerUwu**: Fly-A-Pet Potion ×4 |
-| 14:41 | **dalmatianarchives**: Strawberry Tortle (MFR), Cracked Egg | **megaorchidbutterfly9**: Werewolf (MFR), Velocirooster (MFR), Aurelicorn ×4, Toaster Hat, Ice Cream Cone Hat, Spring Bunny Hood, Strawberry Hatchlings |
-| 14:41 | **Bl31Z_01**: Pig (R), Red Dutch Guinea Pig (NFR) | **dashadkm**: Turtle (FR) |
-| 14:41 | **oiuboyo**: White Amazon (NFR) | **morqve_cvqiid**: Halloween White Ghost Dragon (FR) |
-| 14:41 | **uu2i3iy**: Stray Cat Dragon (M), Fly-A-Pet Potion | **Lori_frit**: Scarebear (NR) |
-| 14:41 | **Romashka47684**: Turtle (FR) | **illchingyou**: Aurelicorn (FR) ×2 |
-| 14:41 | **6sugarpawz6**: Siamese Cat (FR), Harp Seal (MR) | **xvzyqh**: Mini Pig |
+| 14:51 | **cutesyxkai**: Candyfloss Chick (MFR), Cabbit (NFR), French Bulldog (MFR), Highland Cow (MFR) | **roblox_Sean5000**: Alpaca (MFR) |
+| 14:51 | **Whattosaywedonthave**: Strawberry Shortcake Bat Dragon (FR), Polar Bear (NR), Arctic Fox, Chocolate Dutch Guinea Pig (MR), Harp Seal (N) | **mushroomsaremyfav2**: Cryptid (FR) |
+| 14:51 | **muniradypa**: Pain au Chat ×12 | **dian_diW**: Fly-A-Pet Potion |
+| 14:51 | **petwearntoys1**: Pet Handler Pro Certificate | **AyiGamerUwu**: Ride-A-Pet Potion ×2 |
+| 14:51 | **Niarsom4589**: Siamese Cat (MFR), Haetae, Cow (FR), Candicorn, Matcha Cat, Ride-A-Pet Potion ×5 | **DENVERYOURSS**: Haetae (NFR) |
+| 14:51 | **DellaxKenneth**: Christmas Pudding Pup, Shiver Wolf (MR) | **LYIZA_1976**: Aurelicorn |
+| 14:51 | **roblox_user_8676283275**: Munchkin Cat (MFR), Tree Kangaroo (MFR), French Bulldog (MFR), Count Slothula (MFR) | **shimmerwheel**: Lion (MFR) |
+| 14:51 | **AyiGamerUwu**: Puma (M), Mouse (M), Hatched Egg Stroller, High Heel Stroller | **zfjsfitst55**: Ride-A-Pet Potion |
+| 14:51 | **lakaishaisthebest**: Shiba Inu (NR), Elephant Stroller | **Bogdaha955**: Chocolate Chip Bat Dragon Backpack |
+| 14:51 | **cheese_swirlli**: Crystal Egg ×18 | **avasummerXt**: Ride-A-Pet Potion |
+| 14:51 | **kittykyo77**: Pig (R), Fly-A-Pet Potion | **Manga11998**: Munchkin Cat |
+| 14:51 | **oziloverfood**: Goldhorn (M), Dire Stag (M), Blue Dog (R), Chimera (MR), Fly-A-Pet Potion | **GrindAccount_N1**: Jousting Horse (MFR) |
+| 14:51 | **mmilavvv**: Arctic Fox (FR) | **malakgamers2**: Aurelicorn |
+| 14:51 | **Lolbrothought0**: Golden Jaguar (MR) | **GrindAccount_N1**: Alicorn, Diamond Ladybug (R), Glormy Hound, Lavender Dragon (R), Rosy Maple Moth (N), Vanilla Penguin, Brown-Chested Pheasant, Chocolate Dutch Guinea Pig, Clementine Owl |
+| 14:51 | **nutella_suchti16**: Ride-A-Pet Potion ×5 | **Girl_love951**: Matcha Cat (R) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
