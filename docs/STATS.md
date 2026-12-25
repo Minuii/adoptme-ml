@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 11:26 UTC by the scrape workflow._
+_Updated 2026-12-25 11:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 11:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 74,053 | 2026-12-25T11:26 |
-| elve | 45 | 83,738 | 2026-12-25T11:25 |
+| amvgg | 45 | 74,211 | 2026-12-25T11:30 |
+| elve | 45 | 83,777 | 2026-12-25T11:31 |
 
-## AMVGG completed trades: 220,261 total
+## AMVGG completed trades: 220,292 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 1,828 |
+| 2026-12-25 | 1,859 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 11:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:21 | **zkxxai**: Lebkuchilla (MFR), Flash Weasel (MFR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **pawnerd**: Unicorn Horn ×2, 2022 Birthday Party Hat |
-| 11:21 | **anime_top247**: Strawberry Hatchlings, Polar Bear (R), Ride-A-Pet Potion ×7, Fly-A-Pet Potion | **gaby_lorin**: Flamingo (R) |
-| 11:21 | **KOTbl_BOuTEL1**: Fly-A-Pet Potion | **oziloverfood**: Violet Friend (M), Gumball Caterpillar (M) |
-| 11:21 | **bisogoj**: Fairy Bat Dragon (NFR), Purrowl (N), Ride-A-Pet Potion, Dire Wolf (N) | **BLEIZY1378**: Dalmatian (FR) |
-| 11:21 | **Reveknalt1**: Dragonfly ×18 | **WEKOLAD45**: Ride-A-Pet Potion |
-| 11:21 | **Reveknalt1**: Dragonfly ×18 | **nothingtossbd367**: Ride-A-Pet Potion |
-| 11:21 | **XzB3arL3Synth7zX1088**: Ride-A-Pet Potion, Admin Abuse Egg ×2 | **Kavontae94**: Angus Calf (M) |
-| 11:21 | **Qu33nDQCrimsonO19932**: Ride-A-Pet Potion ×15 | **Oliver20717**: Unicorn (MFR) |
-| 11:21 | **peopleyyyy11**: Wolf (NR), Pom Pom Lemming (M) | **Xxsunflower_watherxX**: Ride-A-Pet Potion ×2 |
-| 11:21 | **Lolsuprise128_o**: Aurelicorn ×4 | **q2kachu**: Arctic Reindeer (FR) |
-| 11:21 | **melinaherzfeldt**: Aurelicorn ×2, Ride-A-Pet Potion ×3, Fly-A-Pet Potion, Arctic Fox | **mira112709**: Cow (FR) |
-| 11:21 | **0xxSkyYTxx0**: Chocolate Chip Bat Dragon (FR) | **Sunny_Frinch**: Golden Rat (MFR), Harp Seal (M) |
-| 11:21 | **Sandy18rgdd**: Mermicorn (FR), Arctic Fox (FR), Ride-A-Pet Potion ×2 | **admegghatcher8**: Strawberry Shortcake Bat Dragon (FR) |
-| 11:21 | **cherryyz2008**: Aurelicorn ×8, Owlbear (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **aha_3321**: Strawberry Shortcake Bat Dragon (NFR) |
-| 11:21 | **justacute_girl26**: Gingerbread Friend (M) | **duuu0605**: Ride-A-Pet Potion |
+| 11:30 | **Hey_CYNTHIA92**: Strawberry Shortcake Bat Dragon (NFR), Fly-A-Pet Potion | **Kety222222222**: Siamese Cat (R) ×3, Munchkin Cat ×2 |
+| 11:30 | **beatsvic**: Strawberry Hatchlings (MFR), Chocolate Dutch Guinea Pig (MFR), Flaming Fox (MFR), 2022 Birthday Cupcake Shoes | **Dima_98909**: Flamingo (MFR) |
+| 11:30 | **p001torich**: Magic House Door | **Shizuko_Kat**: Peachick (N) |
+| 11:30 | **Rsweett**: Frostbite Bear (M), Mr. Whiskerpips (M), Glormy Dolphin (N) ×3 | **Dima_98909**: Strawberry Hatchlings (MFR) |
+| 11:30 | **rikialt_1234**: Ride-A-Pet Potion ×4 | **Zullivand**: Halloween White Ghost Dragon (FR) |
+| 11:30 | **WillowpillowpiggyWL**: Gaelic Fae (FR), Flaming Fox | **robloxer_3614**: Christmas Pudding Pup (R) |
+| 11:30 | **KotMonster7**: Arctic Fox (R) | **123djsjkfhsdk**: Ballet Swan (NR) |
+| 11:30 | **AMINO4KA7U**: Crocodile (FR) | **Gigo4_KA**: Copycat (R), Phantom Dragon (FR), Ride-A-Pet Potion, Fly-A-Pet Potion, Latte Kitsune, Samoyed (R) |
+| 11:30 | **Nikolettees**: Lion (R) | **itsme_zanana**: Crocodile (R) |
+| 11:30 | **Marwaxadoptme**: Pangolin (N), Swordfish (N), Robot (N), Pandaguin Glooptodog (N), Royal Fairytale Egg | **24kYigitxq**: Ride-A-Pet Potion |
+| 11:30 | **gyrex111**: Parrot (FR) | **Meloks980**: Aurelicorn ×14 |
+| 11:30 | **rayhancristanuel**: Siamese Cat (FR), Grim Dragon (FR), 2022 Birthday Confetti Cannon | **s_coki**: Arctic Reindeer (FR) |
+| 11:30 | **sanakutty2012**: Alicorn (NFR) | **tysa3957**: Ride-A-Pet Potion |
+| 11:30 | **minchik1n**: Candyfloss Chick (R) | **Its0bvsteph**: Fallow Deer (NR) |
+| 11:30 | **ii_q0wtn**: Snow Globe Box ×18 | **ReraFinny**: Crystal Egg ×9 |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
