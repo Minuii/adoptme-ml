@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 05:31 UTC by the scrape workflow._
+_Updated 2026-12-25 05:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 05:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 62,073 | 2026-12-25T05:31 |
-| elve | 45 | 70,213 | 2026-12-25T05:31 |
+| amvgg | 45 | 62,407 | 2026-12-25T05:41 |
+| elve | 45 | 70,658 | 2026-12-25T05:40 |
 
-## AMVGG completed trades: 219,313 total
+## AMVGG completed trades: 219,333 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 880 |
+| 2026-12-25 | 900 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 05:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:31 | **Emillysnowcat6**: Golden Penguin | **whimpaw**: Frosty Glow Mega Neon Paint |
-| 05:26 | **Sankup928**: Haetae (FR) | **Kaia_KayL**: Aurelicorn ×9 |
-| 05:26 | **iiCuque**: Turtle (NFR) | **LOVE_LANKYBOX2011**: Mini Pig (FR) |
-| 05:26 | **2raw2eat**: Owl (FR) | **yeetimaheadout7**: Munchkin Cat, Strawberry Shortcake Bat Dragon (R) ×2, Alpaca (FR), Cow, 2022 Birthday Party Hat, Arctic Fox |
-| 05:21 | **HewoFunkyShark**: Peppermint Penguin (NFR), Shark Puppy (NFR), Glormy Leo (MFR), Spring Bunny Hood | **Quizzaff**: Owl (FR) |
-| 05:21 | **Meraunicornio**: Dire Wolf ×16 | **STAR_JAYN**: Dire Wolf (M) |
-| 05:21 | **prorabik_krytou**: Alpaca (MFR), Goose (FR), Chocolate Chip Bat Dragon (FR), Alpaca | **lipgloss**: Aurelicorn (MFR), Candyfloss Chick (MFR), Aurelicorn ×3, Ride-A-Pet Potion, Fly-A-Pet Potion, Elf Hat |
-| 05:21 | **gatitoclover**: Kangaroo (FR), Crocodile | **manucraftyt01tina**: Strawberry Hatchlings (FR), Strawberry Hatchlings ×3 |
-| 05:21 | **xx_xxbummrr**: Rain Cloud Hat, Head Chef, Butter Knife | **ShinjiDallas2010**: Unicorn Horn |
-| 05:21 | **Reveknalt1**: Ancient Dragon ×18 | **Boiledfoott**: Ride-A-Pet Potion |
-| 05:21 | **deidara_saijo28**: Tortoiseshell Guinea Pig (FR), Ride-A-Pet Potion ×2 | **4cosha**: Aurelicorn |
-| 05:21 | **myipdk**: Lava Dragon (MFR) | **Paipapaprapaa**: Cow (FR) |
-| 05:21 | **bounddbyyribbonss**: Lebkuchilla | **sugardollzs**: Crystal Egg ×18 |
-| 05:21 | **amvggtradinggg**: Oakee Wizard (M), Tealwood Monster (M) ×2, Grinmoire (M), Gumball Caterpillar (M), Rainbow Trout (M) ×2, Seafoam Butterfly (M), Skunk (M), Unicorn Ducky (M) ×2, Jumpscare (M), Dirty Ducky (M), Flying Fish (MR), Ratatoskr (MFR) | **4ssure**: Firefly (MFR) |
-| 05:21 | **4ssure**: Chocolate Dutch Guinea Pig (MFR), Swan (NFR) | **NOBIIIEEE11**: Cow (FR) |
+| 05:36 | **LumDayy**: Ride-A-Pet Potion ×2, Pet Handler Pro Certificate | **addmeon_mymain**: Kappakid (M) |
+| 05:36 | **sirena2677**: Shark Puppy, Arctic Fox ×2, Irish Water Spaniel (FR), Matcha Cat (R), Matcha Cat, Llama, Ride-A-Pet Potion | **snowdrift18**: Midnight Dragon (R), Tri-horned Treehopper (R), Sakura Spirit (R), Rose Dragon (FR), Nessie (R), Phantom Dragon (R), Arctic Dusk Dragon (FR), Dancing Dragon (FR), Halloween White Ghost Dragon, Latte Kitsune (FR), Puffin, Kookaburra |
+| 05:36 | **aumanpu**: Ride-A-Pet Potion ×5 | **heladitoooUnU**: Fly-A-Pet Potion ×3 |
+| 05:36 | **sct_sct1999**: Ride-A-Pet Potion | **hojijiji7007**: Lebkuchilla |
+| 05:36 | **aqwrty9**: Fly-A-Pet Potion, Yellow Instant Camera | **mamba_670**: Celebrity Mansion |
+| 05:36 | **aqwrty9**: Chocolate Dutch Guinea Pig (M), Arctic Fox, Castle Hermit Crab (MR), Husky (NR), Zombie Wolf (R), Easter Bunny (M), Ghost (M) | **lardpole981**: Dalmatian (FR) |
+| 05:36 | **Xxskibidy67**: Peppermint Penguin | **xxlazypiggyxx**: Fairy Bat Dragon (FR), Cow Calf (M), Mexican Wolf (M) |
+| 05:36 | **ImAFurryWhyNo**: Mini Pig (R), Ghost (M) | **aqwrty9**: Arctic Reindeer (FR) |
+| 05:36 | **Sp1nd_sh**: Tilcayo (FR), Werewolf (FR), Majestic Pony (NFR) | **Rosalilagu**: Werewolf (NFR) |
+| 05:36 | **JUSTZICX**: Aurelicorn (NR) | **wldnsdlrnldudna**: Turtle (R), Turtle (FR) |
+| 05:36 | **wkittenm**: Alicorn ×18 | **emily_lup36**: Dango Penguins |
+| 05:36 | **PlisRidePet089**: Cow (FR) | **aqwrty9**: Scarebear (MR), Tiny Wings, Spring Bunny Hood |
+| 05:36 | **prokilers7**: Arctic Reindeer (MFR) | **lockefoo**: Frost Dragon (FR) |
+| 05:36 | **ccdbgt1**: Fly-A-Pet Potion | **FancyPhresh**: Llama |
+| 05:36 | **yanyanocup4**: Ice Cream Hermit Crab (MFR), Pet Handler Pro Certificate, Binturong | **Cyxaruk_9877**: Candicorn (NFR) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
