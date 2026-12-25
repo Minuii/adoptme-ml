@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 16:31 UTC by the scrape workflow._
+_Updated 2026-12-25 16:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 16:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 84,579 | 2026-12-25T16:31 |
-| elve | 45 | 95,909 | 2026-12-25T16:31 |
+| amvgg | 45 | 84,919 | 2026-12-25T16:41 |
+| elve | 45 | 96,540 | 2026-12-25T16:40 |
 
-## AMVGG completed trades: 221,492 total
+## AMVGG completed trades: 221,540 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 3,059 |
+| 2026-12-25 | 3,107 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 16:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:31 | **colacokiebubbly**: Cherub Chipmunk (N) | **kittykatloverrr1**: Reindeer Dragon |
-| 16:31 | **YakubisoSon**: Cow (FR) | **CEMEH_HOCKOB**: Aurelicorn ×3 |
-| 16:31 | **FancyPhresh**: Fly-A-Pet Potion, Ride-A-Pet Potion | **vova_nehr**: Energy Aura Feet, Propeller Hat |
-| 16:31 | **cutetel350**: Snowy Walrus (M) ×3 | **svetap112233**: Fly-A-Pet Potion |
-| 16:31 | **hi8186571**: Frost Fury (FR) | **chxlsea_rubino**: Ride-A-Pet Potion ×7 |
-| 16:31 | **jagarelsa2007**: Ride-A-Pet Potion | **flower_tentacle**: Crystal Egg ×18 |
-| 16:31 | **vxmpcxy**: Rainbow Maker, Christmas Pudding Pup (MFR) | **vcxitb_new**: Cabbit (N), Unicorn Horn |
-| 16:31 | **khanm22422**: Irish Elk (MFR), Frostbite Bear (FR) | **Duckys_2026**: Lebkuchilla ×18 |
-| 16:31 | **Namul908**: Giant Anteater, Cattuccino (FR) | **lariszzxx**: Pupcicle (MFR) |
-| 16:31 | **ucancallmerumy_0**: Chipmunk (MR), Ride-A-Pet Potion ×3 | **1tz_Miki**: Latte Kitsune (NFR) |
-| 16:31 | **zeysdubai**: Munchkin Cat, Sugar Glider, Copycat, Red Dutch Guinea Pig | **wysior**: Hare (MFR) |
-| 16:31 | **lovenewjeans98**: Dalmatian (FR), Arctic Reindeer (FR), Goose (NR), Unicorn Horn, Cabbit (FR), Fly-A-Pet Potion ×2 | **Altaccount310042**: Frost Dragon (FR) |
-| 16:31 | **loafactory**: Cabbit (MFR) | **Lelofien**: Harp Seal (MFR), Shark Puppy (MFR), Groundhog (MFR), Rainbow Maker, Angel Wings, Rain Cloud Hat |
-| 16:31 | **nnoixz**: Pain au Chat ×5 | **xStrawberrieys**: Pom Pom Lemming ×18 |
-| 16:31 | **hi8186571**: Pancake Stack | **tyjei736**: Ride-A-Pet Potion ×3 |
+| 16:41 | **wragom_fikk**: Aurelicorn (R) | **OG_Kylen44840**: Pig (FR) |
+| 16:41 | **Nik6329c**: Lebkuchilla | **idkwhyimdointhis6**: Angelic Mistletroll (N) ×2 |
+| 16:41 | **ronsjhemel23**: Cabbit (R) | **bswWo99**: Cow (FR), Fly-A-Pet Potion, Horse (R) |
+| 16:41 | **Cluvdi4**: Unicorn, Chihuahua | **Ella21_s**: Tiny Whiskerpips (N) |
+| 16:41 | **Cutiexbooo**: Rainbow Maker | **julleeai**: Unicorn Horn ×2, Rain Cloud Hat ×2 |
+| 16:41 | **ssofiiiaa997**: Fly-A-Pet Potion | **TWISTED_BLISSED**: Onza (M), Abyssinian Cat (M) |
+| 16:41 | **545364536vc**: Strawberry Tortle (R), Tilcayo | **Swaga1945**: Candyfloss Chick (FR) |
+| 16:41 | **thea1s**: Puffin (N), Caterpillar (R), Ride-A-Pet Potion | **ewnessa6**: Fairy Bat Dragon (FR) |
+| 16:41 | **545364536vc**: African Wild Dog (FR), Cryptid (FR), Cow, Elephant (FR) | **depoxxxx0**: Frost Dragon (FR) |
+| 16:41 | **545364536vc**: Arctic Fox (R), Frost Fury (R), Copycat, Golden Unicorn (MR), Goth Shoes, Turkey (R), Ice Cream Cone Hat, Fly-A-Pet Potion, Ride-A-Pet Potion | **cutykitty0521**: Cow (FR) |
+| 16:41 | **1XXX_JOJO1**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **ItzViolet_Plays**: Arctic Dusk Dragon (FR) |
+| 16:41 | **XxLimonXx89**: Gemstone Egg ×5 | **dian_diW**: Pet Handler Pro Certificate |
+| 16:41 | **shop_accaunt**: Bush Elephant, Puffin (NR), Mule (N), Ride-A-Pet Potion | **y0ur1mee**: Strawberry Hatchlings (N), Chihuahua (N) |
+| 16:41 | **Ohmayui**: Fairy Bat Dragon (FR), Border Collie (R) ×2, Arctic Fox (R) | **Hastaha4**: Dalmatian (FR) |
+| 16:41 | **dethxhellgrl**: Ride-A-Pet Potion | **Rymi85_2**: Retired Egg ×18 |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
