@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 16:26 UTC by the scrape workflow._
+_Updated 2026-12-25 16:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 16:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 84,408 | 2026-12-25T16:26 |
-| elve | 45 | 95,866 | 2026-12-25T16:25 |
+| amvgg | 45 | 84,579 | 2026-12-25T16:31 |
+| elve | 45 | 95,909 | 2026-12-25T16:31 |
 
-## AMVGG completed trades: 221,474 total
+## AMVGG completed trades: 221,492 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 3,041 |
+| 2026-12-25 | 3,059 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 16:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:21 | **polinochka040114**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×5, Lebkuchilla (N) | **Paipapaprapaa**: Elephant (R) |
-| 16:21 | **Blabubu_x**: Evil Unicorn (NFR), Peppermint Penguin (NFR), Cow (NFR), Cow (FR) ×3, Siamese Cat (FR), Mechapup (R), Ride-A-Pet Potion, Strawberry Shortcake Bat Dragon (FR), Red Dutch Guinea Pig | **akhikic**: Shadow Dragon (FR) |
-| 16:21 | **galaxygamer_legen**: Glacier Moth (MFR), Pancake Stack, Banana Hat | **lona262**: Shrew (MFR) |
-| 16:21 | **roblox_user_9559902919**: Ride-A-Pet Potion, Irish Elk (N), Candy Hare | **aloiv484**: Pet Handler Pro Certificate ×2 |
-| 16:21 | **zkxxai**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 | **kiraaqqw**: Tiny Wings |
-| 16:21 | **Account_for9acount**: Frost Unicorn (R), Gemstone Egg, Oryx (N), Pain au Chat, Roadrunner | **skullstreetz**: Aurelicorn |
-| 16:21 | **torivfr**: Fly-A-Pet Potion | **Evachka_Soloveva**: Amethyst Skies Mega Neon Paint ×2, Candy Cane Mega Neon Paint |
-| 16:21 | **kaineo1990**: Aurelicorn ×3, Strawberry Shortcake Bat Dragon (MFR), Strawberry Shortcake Bat Dragon (FR), Ice Cream Cone Hat, Fly-A-Pet Potion, Spring Bunny Feet, Butter Knife | **crytpfinalboss**: Giraffe (FR) |
-| 16:21 | **omango_orange**: Balloon Unicorn (FR), Crow (FR) ×2, African Wild Dog ×2, Alpaca, Jekyll Hydra (R), Cow (R) | **Snoxs545**: Bat Dragon (FR) |
-| 16:21 | **cutetel350**: Snowy Walrus (M) ×3 | **avokado_6001**: Pet Handler Pro Certificate |
-| 16:21 | **CEMEH_HOCKOB**: Ride-A-Pet Potion ×11 | **itz_smurf1k**: Aurelicorn |
-| 16:21 | **itemhouse1**: Ram (NR) | **extraaccforadm67**: Ride-A-Pet Potion ×8 |
-| 16:21 | **Den_Rus123**: Sakura Spirit (FR) | **sunday0_01**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 16:21 | **NORM_BRO4**: Ride-A-Pet Potion | **Xereid4ik**: Reindeer Dragon ×10 |
-| 16:21 | **Haku_BeeSwarm**: Balloon Unicorn (FR), Owl (FR), Mermicorn (MFR), Orchid Butterfly (FR) | **crytpfinalboss**: Giraffe (NFR) |
+| 16:31 | **colacokiebubbly**: Cherub Chipmunk (N) | **kittykatloverrr1**: Reindeer Dragon |
+| 16:31 | **YakubisoSon**: Cow (FR) | **CEMEH_HOCKOB**: Aurelicorn ×3 |
+| 16:31 | **FancyPhresh**: Fly-A-Pet Potion, Ride-A-Pet Potion | **vova_nehr**: Energy Aura Feet, Propeller Hat |
+| 16:31 | **cutetel350**: Snowy Walrus (M) ×3 | **svetap112233**: Fly-A-Pet Potion |
+| 16:31 | **hi8186571**: Frost Fury (FR) | **chxlsea_rubino**: Ride-A-Pet Potion ×7 |
+| 16:31 | **jagarelsa2007**: Ride-A-Pet Potion | **flower_tentacle**: Crystal Egg ×18 |
+| 16:31 | **vxmpcxy**: Rainbow Maker, Christmas Pudding Pup (MFR) | **vcxitb_new**: Cabbit (N), Unicorn Horn |
+| 16:31 | **khanm22422**: Irish Elk (MFR), Frostbite Bear (FR) | **Duckys_2026**: Lebkuchilla ×18 |
+| 16:31 | **Namul908**: Giant Anteater, Cattuccino (FR) | **lariszzxx**: Pupcicle (MFR) |
+| 16:31 | **ucancallmerumy_0**: Chipmunk (MR), Ride-A-Pet Potion ×3 | **1tz_Miki**: Latte Kitsune (NFR) |
+| 16:31 | **zeysdubai**: Munchkin Cat, Sugar Glider, Copycat, Red Dutch Guinea Pig | **wysior**: Hare (MFR) |
+| 16:31 | **lovenewjeans98**: Dalmatian (FR), Arctic Reindeer (FR), Goose (NR), Unicorn Horn, Cabbit (FR), Fly-A-Pet Potion ×2 | **Altaccount310042**: Frost Dragon (FR) |
+| 16:31 | **loafactory**: Cabbit (MFR) | **Lelofien**: Harp Seal (MFR), Shark Puppy (MFR), Groundhog (MFR), Rainbow Maker, Angel Wings, Rain Cloud Hat |
+| 16:31 | **nnoixz**: Pain au Chat ×5 | **xStrawberrieys**: Pom Pom Lemming ×18 |
+| 16:31 | **hi8186571**: Pancake Stack | **tyjei736**: Ride-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
