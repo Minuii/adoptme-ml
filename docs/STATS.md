@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 02:41 UTC by the scrape workflow._
+_Updated 2026-12-25 02:45 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-25 02:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 56,182 | 2026-12-25T02:41 |
-| elve | 45 | 63,717 | 2026-12-25T02:40 |
+| amvgg | 45 | 56,393 | 2026-12-25T02:45 |
+| elve | 45 | 63,732 | 2026-12-25T02:45 |
 
-## AMVGG completed trades: 218,873 total
+## AMVGG completed trades: 218,894 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-25 | 440 |
+| 2026-12-25 | 461 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
 | 2026-12-22 | 5,201 |
@@ -39,21 +39,21 @@ _Updated 2026-12-25 02:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:41 | **CuteGirDaniela**: Mini Pig | **SlayingXavidd**: Arctic Fox (FR), Arctic Fox (R), Arctic Fox ×3 |
-| 02:41 | **ll5AZ**: Cow (FR), Turtle, Goose | **Sabanaoepd9**: Evil Unicorn (FR) |
-| 02:41 | **0021xv**: Bush Elephant, Rat (NR) | **Kyrbii1**: Strawberry Hatchlings ×2 |
-| 02:41 | **maadiis0n**: Munchkin Cat (N), Arctic Fox (R), Aurelicorn | **GothicRaven3**: Mini Pig (FR) |
-| 02:41 | **Adorbsxtropil**: Fairy Bat Dragon (MFR), Nessie (MFR), Zombie Wolf (MFR), Halloween White Ghost Dragon (NFR), Royal Mistletroll (FR), Latte Kitsune (NFR), Goldhorn (MFR), Canadian Goose (MFR), Phantom Dragon (FR), Pig (FR) | **Krisps16**: Goose (MFR) |
-| 02:36 | **BunnyxxLiana**: Bush Elephant (MFR), Cryptid (FR), Siamese Cat (NFR) | **iiEmilyo**: Goose (MFR) |
-| 02:31 | **cowicutesy**: Aurelicorn | **Marilynbrandt662**: Ranger Beaver (MFR) |
-| 02:31 | **Marilynbrandt662**: Arctic Dusk Dragon (NFR) | **AutoHasRisen**: Aurelicorn |
-| 02:31 | **Valethrus**: Strawberry Hatchlings (FR), Fly-A-Pet Potion, Pupcake (R), Grinmoire (M) | **Cdg91400**: Aurelicorn |
-| 02:31 | **Marilynbrandt662**: Hare (MR), Polar Bear (MFR), Silly Duck (MFR) | **M1SSZ4R1AH**: Aurelicorn (N), Aurelicorn ×7 |
-| 02:31 | **Katiebloxgaming2026**: Sloth, Tan Chow-Chow, Toasty Red Panda, Toxic Kaijunior, Wyvern, Australian Kelpie | **DwWsHZ_2003**: Ride-A-Pet Potion |
-| 02:31 | **necrofagos**: Arctic Reindeer (NFR), Cabbit (FR), Hare (NR) | **Marilynbrandt662**: Lion Cub (MFR), Pig (NR) |
-| 02:31 | **gvttedsouI**: Storm Condor (M) | **the3reveng**: Snow Globe Box ×15 |
-| 02:31 | **gvttedsouI**: Stygian Owl (M) | **the3reveng**: Snow Globe Box ×13 |
-| 02:31 | **Bexsnok507**: Hedgehog (FR), Hedgehog (F), Santa Hat, Dragon Breath Animated Sticker | **1TZPA1G3**: Crow (FR) |
+| 02:45 | **dawg1723**: Happy Clam (MFR), Cryptid (FR) ×2, Frostbite Bear (NFR) | **vereltt**: Frost Dragon (FR) |
+| 02:45 | **genesis_5098**: Angelic Mistletroll (M) ×4 | **deadlylifty**: Aurelicorn |
+| 02:45 | **muhuwn**: Aurelicorn ×3 | **OG_Kylen44840**: Peppermint Penguin |
+| 02:45 | **Kakamakapaka98**: Mini Pig (FR), Cow (R), Munchkin Cat (N), Copycat (N) | **Roblo_mmm**: Jellyfish (MFR) |
+| 02:45 | **lovesforkelly**: Cattuccino (MR), Winter Fawn (MR) | **Why_mebro706**: Copycat |
+| 02:45 | **HannaMontanasing**: Rain Cloud Hat, Shark Puppy (R) | **hopeitsu**: Mule (MFR) |
+| 02:45 | **9vvdx**: Ghost Bunny (R), Tree Kangaroo (R), Latte Kitsune, Frost Phoenix (FR), Queen Bee (FR) | **Moondolllescent7**: Ranger Beaver (MR) |
+| 02:45 | **nailaivx**: Milk Choccybunny (M) ×2 | **DwWsHZ_2003**: Ride-A-Pet Potion |
+| 02:45 | **El_tacosbs**: Candyfloss Chick (FR) | **AizenLuq**: Lebkuchilla (MFR) |
+| 02:45 | **AizenLuq**: Ride-A-Pet Potion ×2 | **heladitoooUnU**: Fly-A-Pet Potion |
+| 02:45 | **KingKenzo678**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **Veka12352cz**: Aurelicorn (R), Aurelicorn ×3 |
+| 02:45 | **silver4silver**: Siamese Cat (R), Werewolf (R) | **Thecl0wny_friend**: Chocolate Chip Bat Dragon (FR) |
+| 02:45 | **rr3verb**: Shadow Dragon (MFR), Strawberry Shortcake Bat Dragon (FR) | **IM4NNEX0**: Giraffe (NFR), Shadow Dragon (NFR), Frost Dragon (NFR), Parrot (NFR) |
+| 02:45 | **AbsorbmyHatred_heh**: Goose (R) | **FatCaseOOh**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion |
+| 02:45 | **chapa4ka579**: Summer Walrus ×8 | **ikabackflip**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
