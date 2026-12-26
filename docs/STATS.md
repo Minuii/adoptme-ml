@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 17:11 UTC by the scrape workflow._
+_Updated 2026-12-26 17:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 17:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 87,413 | 2026-12-26T17:11 |
-| elve | 46 | 98,793 | 2026-12-26T17:10 |
+| amvgg | 46 | 87,592 | 2026-12-26T17:15 |
+| elve | 46 | 98,833 | 2026-12-26T17:16 |
 
-## AMVGG completed trades: 228,011 total
+## AMVGG completed trades: 228,066 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 4,106 |
+| 2026-12-26 | 4,161 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 17:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:11 | **eggnoobppp**: Cotton Candy Hat | **xXhell0kittyl0verXx6**: Dumpling Friend Hat |
-| 17:11 | **AzWasntTaken**: Crystal Egg ×18 | **ddqnii**: Ride-A-Pet Potion |
-| 17:11 | **queen_lizzy28763**: Tiny Whiskerpips ×4 | **hanako_1360**: Pain au Chat ×3 |
-| 17:11 | **svetap112233**: Ride-A-Pet Potion ×2, Golden Griffin (F) | **000200020002TYS**: Pain au Chat ×18 |
-| 17:11 | **Deriks_rBxr**: Snowy Bear ×4 | **HIKOMU_HEHUJNA**: Snowman |
-| 17:11 | **HIKOMU_HEHUJNA**: Stray Cat Dragon ×4, Retired Egg, Admin Abuse Egg | **tazxkyts**: Stray Cat Dragon (N) |
-| 17:11 | **Pilgrimsk**: Green Butterfly (NFR), Zombie Wolf (NR), Influencer Gibbon (N), Happy Clam (R), Lynx (NR), Latte Kitsune (R), Latte Kitsune, Lavender Dragon (R) | **WhiteJackk4**: Turtle (FR) |
-| 17:11 | **Bbnossss11**: Christmas Pudding Pup | **XFroggyL**: Ride-A-Pet Potion ×3 |
-| 17:11 | **Ikefjiwcdncdiwjndwc**: Arctic Fox, Fly-A-Pet Potion, Ride-A-Pet Potion | **Sisya_typaya**: Munchkin Cat |
-| 17:11 | **ferrofl7**: Unicorn | **theyall_fwbella**: Ride-A-Pet Potion |
-| 17:11 | **Anar45678**: Fly-A-Pet Potion | **StarryiPBaneb91**: Pet Handler Pro Certificate |
-| 17:11 | **Mashka_nyashka05**: Sloth (NR) | **pelemeni_ta5**: Pink Cat Ear Headphones |
-| 17:11 | **okidokischoki24**: Tiny Whiskerpips (M) | **ddolls1nss**: Tiny Whiskerpips ×16, Spring Bunny Feet, Spring Bunny Nose |
-| 17:11 | **A2trblxadoptmedaily**: Copycat (MFR), Ninja Monkey (MFR), Hot Doggo, Husky (MFR), Unicorn (MFR) ×2, Lebkuchilla, Ninja Monkey (FR) | **chrxmaxc**: Owl (FR) |
-| 17:11 | **VALERIAcordova**: Ratatoskr (R), Peach Owl, Reindeer Dragon | **princess_pizzanice**: Ride-A-Pet Potion |
+| 17:15 | **Martinotschka**: Goose (R) | **NauMilena**:  |
+| 17:15 | **Bluefoxie8001**: Angus Cow (MR), Bee (NR), Dragonfruit Fox, Shetland Pony Light Brown (R) | **dawtqwq**: Reindeer Dragon (MR) |
+| 17:15 | **margo_rinchik**: Strawberry Hatchlings (FR), Matcha Cat (FR) | **oreo_34579**: Border Collie (FR) |
+| 17:15 | **suzy072211**: Fly-A-Pet Potion, Ride-A-Pet Potion | **ManisIndo1**: Reindeer Dragon (M) |
+| 17:15 | **miyukibryl**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **ehheheeehehehejeejej**: Head Chef |
+| 17:15 | **supersuspens**: Angelic Mistletroll ×3 | **vzpxhq**: Crystal Egg ×3 |
+| 17:15 | **k_sybom**: Snowy Bear (M) | **elizabethcandii**: Ride-A-Pet Potion |
+| 17:15 | **cutetel350**: Snowy Bear (M) ×3 | **Kvetka198**: Ride-A-Pet Potion |
+| 17:15 | **xxxmystical_vibezxxx**: Ezo Flying Squirrel Glider, Orbweaver Glider, Holly Moth ×5 | **DEDELOLOH**: Magic House Door |
+| 17:15 | **valor_6f4**: Galaxy Explorer Helmet, Puppeteer Hand, Santasquatch ×2, Angelic Mistletroll, Dracula Parrot | **brookxx44**: Ride-A-Pet Potion |
+| 17:15 | **Shadx_1553**: Siamese Cat (MFR), Pink Egg, Ride-A-Pet Potion ×6 | **DylanHeartBlazing**: Hedgehog (NFR), Arctic Fox (NFR) |
+| 17:15 | **qkd8203**: Cow (NFR), Munchkin Cat (R) | **B0z0s8**: Aurelicorn ×9 |
+| 17:15 | **xiomara06279**: Snowball Pug, Sabertooth, Kelp Hunter, Praying Mantis, Ghost Chick, Sasquatch, Pink Betta Fish, Pudding Cat, Momma Moose | **waruKosh**: Pet Handler Pro Certificate |
+| 17:15 | **26xdevxxil**: Alpaca, Kangaroo (R), Shark Puppy (R) | **UNISWETT233**: Jungle Egg |
+| 17:15 | **livyourelove**: Icy Porcupine, Snowball Pug, Gumball Caterpillar, Waffle Wyrm | **marketkaaa_11**: Chihuahua ×2 |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
