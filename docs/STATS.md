@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 13:31 UTC by the scrape workflow._
+_Updated 2026-12-26 13:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 13:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 79,298 | 2026-12-26T13:31 |
-| elve | 46 | 89,240 | 2026-12-26T13:31 |
+| amvgg | 46 | 79,710 | 2026-12-26T13:41 |
+| elve | 46 | 89,787 | 2026-12-26T13:40 |
 
-## AMVGG completed trades: 226,829 total
+## AMVGG completed trades: 226,864 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 2,924 |
+| 2026-12-26 | 2,959 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 13:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:31 | **imnotkrash_liza**: Lion (FR), Fly-A-Pet Potion | **CutestAstro**: Candicorn (R) |
-| 13:31 | **CutestAstro**: Flamingo (FR), Naughty Mistletroll (NFR), Nessie (FR), Ghostly Cat (M), Snowshoe Hare (M), Pomeranian (M), Black-Footed Ferret (M), Spring Bunny Feet, Elf Hat | **Oliver20717**: Kangaroo (FR), Kangaroo (R) |
-| 13:31 | **wavehrt**: Cotton Candy Hat, Tutu, White Chef Hat, Eaten Donut, Love Letter, Glamicorn Purse Pet, Sakura Scythe | **ikeumw**: Ride-A-Pet Potion ×3 |
-| 13:31 | **TrapitaAlexa**: Owl (MFR), Giraffe (FR), Werewolf (R) | **zeejnaa**: Bat Dragon (NFR) |
-| 13:31 | **rvsca_l**: French Bulldog (N) | **amvgg_account1233**: Groundhog |
-| 13:31 | **NastyRu2022**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×8 | **GrowingMYlnvln1week**: Turtle (FR) |
-| 13:31 | **EvilJessOfficial**: Golden Bone, Golden Petunia | **RBstela**: Ride-A-Pet Potion |
-| 13:31 | **lu_chan02**: Ride-A-Pet Potion | **Berryvision_fan**: Ginger Cat (NFR) |
-| 13:31 | **Ilove_Pudim120**: Ride-A-Pet Potion, Purrowl | **krytoutwix**: Soccer Stadium |
-| 13:31 | **theseller63**: Parrot (MFR), Parrot (FR) | **AD0RBSMARI**: Giraffe (FR), Crow (NFR), Owl (FR), Aurelicorn, Siamese Cat, Shark Puppy |
-| 13:31 | **Msmsmsmsjmsmsm8**: Tri-horned Treehopper (NFR), Catte (MFR), Snowball Pet (MFR), Golden Hamster (MFR), Koala (MFR), Chihuahua (MFR) | **dojejebegsid**: Groundhog (MFR) |
-| 13:31 | **rikiiuniverse**: Polar Bear (R), Ride-A-Pet Potion | **alina39482**: French Bulldog (N) |
-| 13:31 | **Poltarashka9872**: Nautilus (MR) | **NummieNummiegirl**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
-| 13:31 | **gggpppgggppp1**: Ride-A-Pet Potion | **itspartytime097**: Tiny Whiskerpips ×9 |
-| 13:31 | **muniradypa**: Snowy Cookie ×11 | **Jay_famouslove2331**: Ride-A-Pet Potion |
+| 13:41 | **loafactory**: Goose (R) | **black5786t**: 2022 Birthday Party Hat, 2022 Birthday Party Horn, Spring Bunny Hood |
+| 13:41 | **sigmasigma579123**: Tiny Whiskerpips ×14 | **Blue_icekream**: Fly-A-Pet Potion |
+| 13:41 | **sleepysmi**: Cherry-On-Top, Rain Cloud Hat, 2022 Birthday Party Horn, Tiny Wings, Unicorn Backpack, Banana Hat, Christmas Pudding Pup (R), Bready Necklace | **Ilovedarya35**: Owlbear (MFR) |
+| 13:41 | **dayn_okda12**: Strawberry Hatchlings (FR) | **MATEO9132G**: Fly-A-Pet Potion ×5 |
+| 13:41 | **GALAXY_STARGIRL132**: Purrowl ×3, 2026 Birthday Butterfly (N) | **PwacifyLia**: Tiny Whiskerpips ×3 |
+| 13:41 | **ebatka1**: Candicorn (NFR) | **HAHAHAMUCHA**: Shark Puppy (FR), Honey Badger (NR) |
+| 13:41 | **lizzikk101**: Chocolate Dutch Guinea Pig (MFR) ×2, Yeti (MFR) | **hariusaa**: Meerkat (MFR) |
+| 13:41 | **rizz3nd**: Kiwi Kiwi, Moon Rabbit, Ermine, Nutcracker Squirrel | **missagrostis**: Ram |
+| 13:41 | **ebatka1**: Yeti (N) | **bekon2789**: Fly-A-Pet Potion |
+| 13:41 | **Ladydebby1**: Candicorn (NFR), Jester Dragon ×2, Chocolate Chip Bat Dragon Backpack, Flying Fairy, Pomeranian (N) ×2 | **AquatanaOf_Amyr**: Arctic Reindeer (FR) |
+| 13:41 | **JenPlaysBS**: Cabbit (R), Mini Pig, Fly-A-Pet Potion | **whiteangle12345123**: Fallow Deer (MFR) |
+| 13:41 | **archi_chozza**: Kiwi Kiwi | **saebyeok12345674**: Santasquatch ×4 |
+| 13:41 | **Doggylovertucker**: Munchkin Cat (NFR), Fly-A-Pet Potion ×2, Sandwich Hat, Ride-A-Pet Potion | **Bebra132005**: Hot Doggo |
+| 13:41 | **DontCallMe2nd**: Magma Moose (N), Glyptodon (N) | **XxBad_2PotatoxX**: Ride-A-Pet Potion ×2 |
+| 13:41 | **Qu33nDQCrimsonO19932**: Angelic Mistletroll ×18 | **Ayona1v**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
