@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 02:01 UTC by the scrape workflow._
+_Updated 2026-12-26 02:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 02:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 55,499 | 2026-12-26T02:01 |
-| elve | 46 | 61,827 | 2026-12-26T02:01 |
+| amvgg | 46 | 55,867 | 2026-12-26T02:11 |
+| elve | 46 | 62,422 | 2026-12-26T02:11 |
 
-## AMVGG completed trades: 224,371 total
+## AMVGG completed trades: 224,394 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 466 |
+| 2026-12-26 | 489 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 02:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:01 | **pinkgalaxy78**: Cabbit (NFR), Zombie Wolf (MFR), Rose Dragon, Maine Coon (M), Mrs. Whiskerpips (M) | **JIAKI_55**: Dalmatian (NFR) |
-| 02:01 | **harina700000**: Lion | **Bananasummers12123**: Aurelicorn, Fly-A-Pet Potion, Chocolate Dutch Guinea Pig |
-| 02:01 | **digdogfourty**: Kangaroo (FR), Arctic Fox (FR), Polar Bear, Hyena (R), Munchkin Cat (R), Ride-A-Pet Potion ×2 | **Paipapaprapaa**: Arctic Reindeer (FR) |
-| 02:01 | **landenc9970i**: Munchkin Cat (MFR), Cattuccino (M) | **iquivz4**: Sheeeeep (MFR) |
-| 02:01 | **AlexanderBluepilledC**: Siamese Cat (FR), Llama (NFR), Dango Penguins (R) | **4ngxl_4195**: Cow |
-| 02:01 | **Illitfofasbr2**: Cow (NFR) | **gabsotuff**: Aurelicorn ×5, Aurelicorn (FR) |
-| 02:01 | **sugarsaltacc2_0**: Aurelicorn ×7, Pet Handler Pro Certificate | **cjay_pogi**: Rainbow Maker |
-| 02:01 | **FrontalSphere85**: Ride-A-Pet Potion | **kisi_kisimisi**: Lebkuchilla |
-| 02:01 | **fernan5819**: Frost Dragon (FR), Parrot (FR), Ride-A-Pet Potion ×2 | **XxAl4nbadxX**: Frost Dragon (NFR) |
-| 02:01 | **akeks_74**: Aurelicorn ×5 | **austin_1230003**: Mini Pig (FR) |
-| 02:01 | **ilovebelleblossom**: Parrot (FR), Albino Monkey (NFR), Kangaroo (NFR), Kangaroo (FR), Arctic Fox, Ninja Monkey (NFR) | **Gabriele143love**: Frost Dragon (FR) |
-| 02:01 | **ellamonsters**: Ride-A-Pet Potion | **alt_izzynumberone**: Tiny Whiskerpips ×7 |
-| 02:01 | **rawanstarli2**: Retired Egg ×8 | **CutieMelon131**: Chihuahua |
-| 02:01 | **veiixzlj**: Lebkuchilla (NR) | **vixxilu**: Lebkuchilla (N), Angelic Mistletroll, Tiny Whiskerpips |
-| 02:01 | **ellamonsters**: Ride-A-Pet Potion, Admin Abuse Egg | **lucyrexhd1**: Tiny Whiskerpips ×7 |
+| 02:11 | **Azamiscrt**: Tiny Whiskerpips ×6 | **themudwizard**: Ride-A-Pet Potion |
+| 02:11 | **xGracie_1234x**: Flaming Fox (N), Spring Bunny Feet, Fly-A-Pet Potion | **Alyssaok_2000**: Latte Kitsune (NFR) |
+| 02:11 | **xGothiycx**: Rain Cloud Hat, Tiny Wings, Cow (FR) | **Itz_CoffeeMochi**: Halo, Angel Wings |
+| 02:11 | **san_b116**: Giraffe (FR), Invisible Wings, Lebkuchilla, Blue Boohoo Mega Neon Paint, Reindeer Dragon (N), Kiwi Kiwi | **abcdefghilovececi**: Blazing Lion (NFR) |
+| 02:11 | **Z03_Str3am20**: Strawberry Hatchlings | **Angelbatista_me2**: Pancake Stack ×2 |
+| 02:11 | **Barssformarss**: Unicorn Ducky (M), Ride-A-Pet Potion | **dizeri_sak**: Tiny Whiskerpips (N) ×2 |
+| 02:11 | **Memory3425**: Aurelicorn ×3, Cupid Dragon, Strawberry Hatchlings | **PH_HYPER**: Strawberry Shortcake Bat Dragon (FR) |
+| 02:11 | **Xxsunflower_watherxX**: Ride-A-Pet Potion ×3 | **DefinitelyNotCha6**: Bandicoot (M) ×2, Buffalo (MFR), Robin (N) |
+| 02:11 | **abraxxs**: Strawberry Hatchlings, Fly-A-Pet Potion, Samoyed (M) | **cxrlos_tungsaur**: Aurelicorn |
+| 02:11 | **deathhrosee**: Spring Bunny Hood, Fly-A-Pet Potion, Flying Fairy | **lotusadmiration**: Ice Cream Cone Hat |
+| 02:11 | **JUSTC4TZ**: Bat Dragon (FR), Haetae (NFR), Strawberry Shortcake Bat Dragon (FR), Unicorn Horn | **Theguruguruslay**: Haetae (MFR) |
+| 02:11 | **Robloxianf0t3d6v9f**: Jester Dragon (MFR), Aestus (MFR), Lion (R), Giant Anteater, Mr. Whiskerpips (M) | **bypalmas**: Cupid Dragon (MFR) |
+| 02:11 | **ttripside**: Strawberry Hatchlings (FR) | **Kvuqio**: Tilcayo (FR) |
+| 02:11 | **IH3ARTJaden**: Lebkuchilla (M), Shark Puppy (FR), Alley Cat (N), Longhorn Cow (MR) | **Gabriele143love**: Christmas Pudding Pup (MR) |
+| 02:11 | **j2v73r**: Gingerbread Reindeer, Scarecrow Cat, Amami Rabbit ×2, Partridge, Koi Carp | **AlisaQwenl**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
