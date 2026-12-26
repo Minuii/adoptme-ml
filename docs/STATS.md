@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 23:41 UTC by the scrape workflow._
+_Updated 2026-12-26 23:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 23:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 101,297 | 2026-12-26T23:41 |
-| elve | 46 | 115,249 | 2026-12-26T23:40 |
+| amvgg | 46 | 101,456 | 2026-12-26T23:45 |
+| elve | 46 | 115,260 | 2026-12-26T23:45 |
 
-## AMVGG completed trades: 230,126 total
+## AMVGG completed trades: 230,158 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 6,221 |
+| 2026-12-26 | 6,253 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 23:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:41 | **ETM_TOPG**: Parrot (FR), Ride-A-Pet Potion ×2 | **Ush_8044**: Aurelicorn (FR), Aurelicorn (R) ×2, Aurelicorn ×14 |
-| 23:41 | **pablopro072006**: Ride-A-Pet Potion, Guardian Lion (R) | **lmaoitsJoseph**: Snowy Cookie ×18 |
-| 23:41 | **ghostdiscos**: Cow (R) | **jilljaz**: Snow Monkey (M) |
-| 23:41 | **doggytoinfinitepro**: Rainbow Maker ×2, Halo ×2, Unicorn Horn ×2, Tiny Wings, Toaster Hat ×2, Undead Jousting Horse (FR), Aussie Egg, Pancake Stack ×2 | **Cinzsins**: Ride-A-Pet Potion ×2, Parrot (NFR), Fly-A-Pet Potion |
-| 23:41 | **Goodbyes26**: Crystal Egg ×12 | **NE0M3T4LS0N1C**: Vol. 2 Pets Plus Sticker Pack |
-| 23:41 | **kawaiMiku11**: Chef Hat | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 23:41 | **Autumnisacutie123**: Ride-A-Pet Potion ×11, Fly-A-Pet Potion, Pet Handler Pro Certificate | **ManisIndo1**: Koala (MR), Happy Duckling (M) |
-| 23:41 | **littlefelonies**: Balloon Unicorn (NFR), Groundhog (NR), Albino Bat (MFR), Dire Wolf (M), Pet Handler Pro Certificate, Fly-A-Pet Potion ×2, Unicorn (FR), Bubblegeist (N), Unicorn ×3 | **ayuriokouo**: Shadow Dragon (FR) |
-| 23:41 | **catsbarbie**: Mr. Whiskerpips, Mrs. Whiskerpips ×2 | **inputw**: Ezo Flying Squirrel ×6 |
-| 23:41 | **No_R3gretz**: Bat Dragon (FR), Frostbite Bear (M) | **Skygui777**: Giraffe (NFR), Crocodile (NFR), Giant Panda (FR), Kangaroo (FR) |
-| 23:41 | **kaibodydump**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion | **noahiix5**: Rain Cloud Hat |
-| 23:41 | **David43672**: Glacier Kitsune (MFR), Glormy Hound (MFR) | **pizzupizzpro**: Jekyll Hydra (NFR) |
-| 23:41 | **esigelec**: Cow (FR) ×2 | **maks06062000**: Hedgehog (FR) |
-| 23:41 | **jacksluhvr**: Siamese Cat (MFR), Alley Cat (MFR) | **JWorldIndoraptor**: Owl (FR) |
-| 23:41 | **darrylin_mendz**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Albino Bat | **mikimays2001**: Fallow Deer (R) |
+| 23:45 | **tarrace_house**: Gemstone Egg ×3 | **ClxudsandRxin**: Fly-A-Pet Potion |
+| 23:45 | **Sunset_Honeyz**: Chocolate Chip Bat Dragon (R), Ride-A-Pet Potion ×6 | **Proivoe98**: Majestic Pony (MFR) |
+| 23:45 | **RileyforSure28**: Owl (FR), Candicorn (R), Crocodile (FR), Pig (FR), Munchkin Cat (R), Lion (R) | **Diec19Nuevec**: Frost Dragon (FR) |
+| 23:45 | **Katsu_Yoon**: Tree Kangaroo (MFR) | **Y4_Y4Y4**: Dragonfruit Fox (MFR), Burger Bear (N), Bready Necklace, Pancake Stack, Peachick (N) |
+| 23:45 | **chxmtt**: Turtle (FR), Lion (FR) | **dannysniche**: Candicorn (NFR) |
+| 23:45 | **xMilliexKitty**: Pink Heart Glasses | **pacho_229**: Pink Cat Ear Headphones |
+| 23:45 | **xveziox**: Butter Knife | **no_name12345654321**: Picnic Basket, Pain au Chat ×2 |
+| 23:45 | **Leahplayss546**: Strawberry Tortle, Ride-A-Pet Potion | **Frizabrkk**: Albino Monkey |
+| 23:45 | **chapa4ka579**: Halloween White Skeleton Dog ×4 | **GYUGYUBINIM**: Ride-A-Pet Potion |
+| 23:45 | **galaxy_moonster**: Ride-A-Pet Potion ×4 | **JustDo_It097**: Spring Bunny Hood |
+| 23:45 | **Katsu_Yoon**: Burger Bear (M) | **Yupiterd**: Ride-A-Pet Potion ×10 |
+| 23:45 | **MILKY_GALAXYGUMMY**: Dire Wolf ×12 | **Katsu_Yoon**: Ride-A-Pet Potion |
+| 23:45 | **Hubxciak**: Hare (MFR) | **mushroomsaremyfav2**: Snowball Pet (MFR), Mule (MFR), Brown Springer Spaniel (MFR) |
+| 23:45 | **manicpov**: Golden Lettuce | **KailaLucy09**: Solar Burst Mega Neon Paint, Electric Tide Mega Neon Paint, Blue Boohoo Mega Neon Paint, Thunderfisher (N) |
+| 23:45 | **3Womp_Womp5**: Snowy Cookie ×6 | **sassy_queen123470**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
