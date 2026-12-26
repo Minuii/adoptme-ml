@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 22:01 UTC by the scrape workflow._
+_Updated 2026-12-26 22:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 22:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 97,930 | 2026-12-26T22:01 |
-| elve | 46 | 110,953 | 2026-12-26T22:01 |
+| amvgg | 46 | 98,267 | 2026-12-26T22:11 |
+| elve | 46 | 111,596 | 2026-12-26T22:10 |
 
-## AMVGG completed trades: 229,668 total
+## AMVGG completed trades: 229,717 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 5,763 |
+| 2026-12-26 | 5,812 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 22:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:56 | **Lolllllsima**: Water Rabbit (MFR), Aurelicorn ×3 | **starcode_slowww**: Goose (FR) |
-| 21:56 | **wakakayanrh**: Siamese Cat (R), Alley Cat (NR) | **KotMonster7**: Cow (FR) |
-| 21:56 | **krxadm3**: Crystal Egg ×18 | **abbyissocool_lol**: Ride-A-Pet Potion |
-| 21:56 | **nabozari112**: Turtle (FR) ×2, Arctic Fox (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **restlesshills**: Strawberry Hatchlings (FR), Strawberry Hatchlings (R), Strawberry Hatchlings ×6 |
-| 21:56 | **ALTACCOUNTTT435**: Fly-A-Pet Potion | **lvrvqll**: Albino Gorilla |
-| 21:56 | **mariamgoo**: Robo Dog (FR), Ermine (R) | **Klrzon9**: Lamb (R) |
-| 21:56 | **grijfe8r**: Ride-A-Pet Potion ×9 | **adordzxmari**: Aurelicorn |
-| 21:56 | **Pupsidupsi2**: Fly-A-Pet Potion | **2illiberal**: Pet Handler Pro Certificate |
-| 21:56 | **Milenaas07**: Mermaid Mansion | **olik_2305**: Ride-A-Pet Potion ×3 |
-| 21:56 | **bananage_07**: Pink Cat Ear Headphones, Pink Heart Glasses, Cotton Candy Hat | **ahcthdaygxx**: Millionaire Mansion |
-| 21:56 | **ktyixx**: Burger Bear | **Kennyisstinky0**: Kiwi |
-| 21:56 | **onyx11414**: Mini Pig (FR), Unicorn Horn, Spring Bunny Hood | **Pelmeshek_3218**: Rainbow Maker |
-| 21:56 | **LagnerVove**: Halloween Slime Mega Neon Paint, Candy Cane Mega Neon Paint, Candyfloss Mega Neon Paint | **lowerbunny**: Ride-A-Pet Potion ×2 |
-| 21:56 | **L1ndoB1ndo**: Garden Egg ×3, Aztec Egg ×3, Endangered Egg ×3 | **siyahmucize**: Ride-A-Pet Potion |
-| 21:56 | **stoqnhr**: Evil Unicorn (FR) | **twontbh**: Alpaca (FR), Munchkin Cat (NFR), Candicorn, Arctic Fox (FR), Ride-A-Pet Potion |
+| 22:06 | **3uuer**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5, Copycat (FR), Arctic Dusk Dragon (R), Puffin, Pet Handler Pro Certificate ×3 | **starcode_slowww**: Turtle (FR) |
+| 22:06 | **itz_sweert**: Kangaroo (NFR), Arctic Fox (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Sendi_exx**: Turtle (NFR) |
+| 22:06 | **ruji9010**: Dango Penguins (NR), Fly-A-Pet Potion, Lebkuchilla ×4 | **Sole_172030**: Aurelicorn |
+| 22:06 | **24xJoys**: Albino Gorilla (NFR) | **challenge_orchidlol**: Spring Bunny Hood |
+| 22:06 | **TZY530**: Reindeer Dragon ×9 | **bYtSeNb**: Ride-A-Pet Potion |
+| 22:06 | **xXNorthenlightX**: Angel Wings, Goldhorn (MFR), Angelic Mistletroll (N) | **ImJustBug**: Arctic Reindeer (FR) |
+| 22:06 | **krytoutwix**: Millionaire Mansion | **Cris009411**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 22:06 | **Denisova2012_1**: Ride-A-Pet Potion | **bYtSeNb**: Dango Penguins |
+| 22:06 | **NastyaCat_Play2**: Owl (FR), Parrot (FR), Crow (FR), Evil Unicorn (FR), Cow (FR) ×4, Kangaroo (FR) | **t1mskyy**: Bat Dragon (FR) |
+| 22:06 | **airiska_iriska3**: Snowy Cookie (N), Snowy Cookie ×3 | **m0llqwez**: Fly-A-Pet Potion |
+| 22:06 | **getmobilethings**: Ride-A-Pet Potion | **sugardollzs**: Crystal Egg ×18 |
+| 22:06 | **loafactory**: Munchkin Cat (MR) | **ContentOtter9075**: Polar Bear (MFR), Chocolate Dutch Guinea Pig (MFR), Toaster Hat |
+| 22:06 | **m0llqwez**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **Hastaha4**: Strawberry Hatchlings |
+| 22:06 | **Aownzis**: Ride-A-Pet Potion, Peahen | **HettyTheWitch123**: Fly-A-Pet Potion |
+| 22:06 | **ThatBaconDude_1234**: Ribbon Seal (M), Frankenfeline (M), 2026 Birthday Butterfly (M) | **Sone4ka_cloudlet**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
