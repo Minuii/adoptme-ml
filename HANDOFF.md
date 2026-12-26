@@ -96,7 +96,7 @@ Recall is low everywhere (the model calls few moves, but is right about half the
 
 ## Current state (2026-12-05)
 
-- **Time filters (26 Dec):** the Offers and Trades tabs have a Time filter (last hour up to 7 days, 30 days on Trades, or custom From / To dates in the viewer's time zone), kept in the link. `timeRange()` in `site/index.html`. Without an item the Offers tab only holds about the last hour (`ads.json`), and says so.
+- **Time filters (26 Dec):** the Offers and Trades tabs have a Time filter (last hour up to 7 days, 30 days on Trades, or custom From / To dates in the viewer's time zone), kept in the link. `timeRange()` in `site/index.html`. Without an item the Offers tab only holds about the last hour (`ads.json`), and says so. Item pages' Latest trades list every completed trade of the selected variant (or all variants), 20 at a time, with the same filter (`drawLatest()`); they load `trades.json` (2.5 MB zipped, growing ~1.7 MB a month) when the section comes near the screen: split it per item when that gets slow. So the Trades tab's code no longer hides much.
 
 - **Non-pet items (5 and 12 Dec):** toys, pet wear, vehicles, food and gifts have too few item-by-item value changes to forecast (the top 47 vehicles / food / toys / gifts: 367 changes in all history, mostly in list-wide relists; log.md). The Stats tab's "Top items by value" tracks them instead (top 20 vehicles, 10 food, 10 toys, 7 gifts, 20 pet wear; `TOP_KINDS` in `site/index.html`): values, changes, sparkline, trades, wanted / offered.
 

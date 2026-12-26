@@ -583,7 +583,7 @@ const $ = s => document.querySelector(s);
 // Old links ("#tab=wanted&src=both&...", "#item=Frost+Dragon") still open the same view.
 const slug = n => n.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const DEF = { tab: "list", src: "both", var: "r", pot: "fr", cat: "pets", dem: "", sort: "val", q: "", rar: "", item: "",
-  ca: "", cb: "", ag: "", ak: "", as: "both", av: "", ap: "", al: "A", adeal: "", amin: "", asort: "new", at: "", af: "", au: "", tt: "", tdf: "", tdu: "",  // time filters: hours back or "c" + from / to dates
+  ca: "", cb: "", ag: "", ak: "", as: "both", av: "", ap: "", al: "A", adeal: "", amin: "", asort: "new", at: "", af: "", au: "", tt: "", tdf: "", tdu: "", lv: "", lt: "", lf: "", lu: "",  // lv: item page trades, "all" = every variant; time filters: hours back or "c" + from / to dates
   wq: "", ws: "both", wc: "pets", wv: "", wp: "", wsort: "want", hr: "",
   jc: "", j: "", jq: "", jr: "", js: "val" };  // journal: category, entry (slug), search, rarity, sort  // hr: value-history range ("3m", "1y", "2026-01-01_2026-03-31")
 const TABS = ["list", "updates", "compare", "ads", "wanted", "trades", "journal", "stats"];
@@ -598,7 +598,7 @@ function load() {
 }
 load();
 // the keys each view uses (other tabs' filters stay in memory, just not in the link)
-const VIEW_KEYS = { item: ["var", "pot", "src", "hr"], list: ["q", "src", "var", "pot", "cat", "rar", "dem", "sort"],
+const VIEW_KEYS = { item: ["var", "pot", "src", "hr", "lv", "lt", "lf", "lu"], list: ["q", "src", "var", "pot", "cat", "rar", "dem", "sort"],
   updates: ["q", "src", "var", "pot", "cat", "rar", "dem"], compare: ["ca", "cb"], stats: [],
   ads: ["ag", "ak", "as", "av", "ap", "al", "adeal", "amin", "asort", "at", "af", "au"], trades: ["tt", "tdf", "tdu"], wanted: ["wq", "ws", "wc", "wv", "wp", "wsort"], journal: ["jc", "j", "jq", "jr", "js"] };
 let lastView = "";  // the view the current history entry belongs to (see save)
@@ -1144,17 +1144,55 @@ async function drawActivity(box, it, latestBox) {
   cards.push(h("div", { class: "card" }, h("span", { class: "label" }, `Traded vs its value, last ${ACT.days} days${pet ? " · " + vname : ""}`),
     h("span", { class: "sub", style: "margin-bottom:4px" }, "Completed trades where one side was only this item: what the other side was worth, by each list's values now."),
     payLine("A"), payLine("E")));
-  const worthLine = w => !w ? null : h("span", { class: "when" }, ["A", "E"].filter(s => w[s] && w[s][0] && w[s][1]).map(s => {
+  drawLatest(latestBox, it, a.r);
+  box.replaceChildren(h("h2", {}, "Trading activity"), h("div", { class: "acts" }, cards),
+    h("p", { class: "note" }, "Completed trades come from amvgg's trade page, checked every few minutes; a busy hour can slip through. Offers are sampled from both sites' trade centres and count each item once per person per day, so compare wanted against offered rather than the raw counts. Trader names are left out."));
+}
+
+// ---- item page: every completed trade with this item (site/trades.json, loaded once the section is near the screen) ----
+function drawLatest(box, it, recent) {
+  const pet = isPet(it), k = vkey(it), list = h("div", { class: "card", style: "gap:0" }), count = h("span", { "aria-live": "polite" }), more = h("button", { class: "more", hidden: true }, "Show more");
+  const worthLine = w => h("span", { class: "when" }, ["A", "E"].filter(s => w[s] && w[s][0] && w[s][1]).map(s => {
     const [x, y] = w[s], g = sideGap(x, y);  // the first trader gave x and got y
     return `${SRC[s]} ${fmt(x)} ⇄ ${fmt(y)}${g < FAIR ? " (fair)" : ` (${y > x ? "first" : "second"} trader got ${Math.round(g * 100)}% more value)`}`;
   }).join(" · ") || "Not every item has a value on either list");
-  const recent = a.r.length ? h("div", { class: "card", style: "gap:0" },
-    a.r.map(([t, x, y, w]) => h("div", { class: "rtrade" }, h("span", { class: "when" }, `${ago(t)} · ${t.replace("T", " ")} UTC`), worthLine(w),
-      h("div", { class: "chips" }, x.map(nameChip)), h("div", { class: "arrow", "aria-hidden": "true" }, "⇄"), h("div", { class: "chips" }, y.map(nameChip)))))
-    : h("p", { class: "empty" }, `No completed amvgg trades with this item in the last ${ACT.days} days.`);
-  latestBox.replaceChildren(h("h2", {}, "Latest trades"), recent);
-  box.replaceChildren(h("h2", {}, "Trading activity"), h("div", { class: "acts" }, cards),
-    h("p", { class: "note" }, "Completed trades come from amvgg's trade page, checked every few minutes; a busy hour can slip through. Offers are sampled from both sites' trade centres and count each item once per person per day, so compare wanted against offered rather than the raw counts. Trader names are left out."));
+  const row = ([t, x, y, w]) => h("div", { class: "rtrade" }, h("span", { class: "when" }, `${ago(t)} · ${t.replace("T", " ")} UTC`), w ? worthLine(w) : null,
+    h("div", { class: "chips" }, x.map(nameChip)), h("div", { class: "arrow", "aria-hidden": "true" }, "⇄"), h("div", { class: "chips" }, y.map(nameChip)));
+  const side = ids => [...d3.rollup(ids, v => v.length, i => i)].map(([i, n]) => [TR.tokens[i][0], TR.tokens[i][1], n]);
+  const full = ([t, x, y]) => [t, side(x), side(y), Object.fromEntries(["A", "E"].map(s => [s, [adSideValue(x, s, TR), adSideValue(y, s, TR)]]))];
+  let hits = [], shown = 0;
+  const page = () => {
+    list.append(...hits.slice(shown, shown + 20).map(t => row(full(t))));
+    shown = Math.min(shown + 20, hits.length);
+    more.hidden = shown >= hits.length; list.hidden = !hits.length;
+  };
+  const draw = () => {
+    dateFields("lt", "lf", "lu", TR.trades.length ? ts(TR.trades.at(-1)[0]) : Date.now());
+    const mine = new Set(TR.tokens.flatMap(([n, b], i) => n === it.name && (!pet || S.lv === "all" || tagKey(b) === k) ? [i] : []));
+    const rg = timeRange(S.lt, S.lf, S.lu), has = i => mine.has(i);
+    hits = TR.trades.filter(([t, x, y]) => (x.some(has) || y.some(has)) && (!S.lt || inRange(rg, t)));
+    const as = pet ? (S.lv === "all" ? ", all variants" : ` as ${keyTxt(it, k)}`) : "";
+    count.textContent = hits.length ? `${hits.length.toLocaleString()} completed trade${hits.length === 1 ? "" : "s"}${as}` : `No completed trades${as}${S.lt ? " in this time" : ""}.`;
+    shown = 0; list.replaceChildren(); page();
+  };
+  more.addEventListener("click", page);
+  const set = id => e => { S[id] = e.target.value; save(); if (TR) draw(); };
+  const time = h("select", { id: "lt", onchange: set("lt") }, [...$("#tt").options].map(o => h("option", { value: o.value }, o.text)));
+  const date = (id, lbl) => h("label", { class: "field", hidden: S.lt !== "c" }, h("span", { class: "label" }, lbl), h("input", { id, class: "input", type: "date", value: S[id], onchange: set(id) }));
+  const which = pet ? h("select", { onchange: set("lv") }, h("option", { value: "" }, keyTxt(it, k)), h("option", { value: "all" }, "All variants")) : null;
+  time.value = S.lt; if (which) which.value = S.lv;
+  const field = (lbl, el) => h("label", { class: "field" }, h("span", { class: "label" }, lbl), el);
+  box.replaceChildren(h("h2", {}, "Latest trades"), h("div", { class: "controls" }, which ? field("Variant", which) : null, field("Time", time), date("lf", "From"), date("lu", "To")),
+    h("div", { class: "status" }, count, h("span", {}, "amvgg trades since 11 Nov 2026, newest first")), list, more);
+  if (TR) return draw();
+  count.textContent = "Loading every trade…";  // until then: the newest few, any variant
+  list.append(...recent.map(row)); list.hidden = !recent.length;
+  const io = new IntersectionObserver(es => {
+    if (!es.some(e => e.isIntersecting)) return;
+    io.disconnect();
+    loadTrades().then(() => { if (list.isConnected) draw(); }, () => { count.textContent = "Couldn't load every trade; these are the newest, any variant. Try refreshing."; });
+  }, { rootMargin: "400px" });
+  io.observe(box);
 }
 
 // ---- charts (d3) ----
@@ -1922,8 +1960,10 @@ async function drawAds(reset = true) {
 
 // ---- Trades tab (site/trades.json: every completed amvgg trade, items only), behind a code ----
 // ponytail: the code only hides the tab; trades.json is public like every file on the site (it has no trader names)
-let TR, trShown = 0, trCurrent = [], trUnlocked = false, tqt;
+let TR, trLoad, trShown = 0, trCurrent = [], trUnlocked = false, tqt;
 const TCODE = "6767";
+// ponytail: one file for all trades (2.5 MB zipped on 26 Dec, +1.7 MB a month); split it per item when it gets slow
+const loadTrades = () => trLoad ||= fetch("trades.json").then(r => r.json()).then(d => TR = d).catch(e => { trLoad = null; throw e; });
 try { trUnlocked = localStorage.getItem("trades") === TCODE; } catch {}
 const trHas = (ids, q) => ids.some(i => nameHit(TR.tokens[i][0], q));
 function trDeal(tr) {
@@ -1957,7 +1997,7 @@ async function drawTrades(reset = true) {
   $("#tlock").hidden = trUnlocked; $("#tbody").hidden = !trUnlocked;
   if (!trUnlocked) return $("#tcode").focus();
   if (!TR) {
-    try { TR = await fetch("trades.json").then(r => r.json()); }
+    try { await loadTrades(); }
     catch { $("#tcount").textContent = "Couldn't load the trades. Try refreshing."; return; }
     if (S.tab !== "trades" || S.item) return;
   }
