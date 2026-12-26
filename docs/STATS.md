@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 07:01 UTC by the scrape workflow._
+_Updated 2026-12-26 07:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 07:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 66,076 | 2026-12-26T07:01 |
-| elve | 46 | 73,681 | 2026-12-26T07:01 |
+| amvgg | 46 | 66,431 | 2026-12-26T07:11 |
+| elve | 46 | 74,159 | 2026-12-26T07:10 |
 
-## AMVGG completed trades: 225,385 total
+## AMVGG completed trades: 225,408 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,480 |
+| 2026-12-26 | 1,503 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 07:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:01 | **undetected_shade**: Scarecrow Crow ×3 | **nothingtossbd367**: Ride-A-Pet Potion |
-| 07:01 | **lvingonu**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **letsgaurrbro**: Silverback Gorilla |
-| 07:01 | **Sloww7364**: Angelic Mistletroll ×16 | **zhaidsito8**: Ride-A-Pet Potion |
-| 07:01 | **tomaspro8904**: Jester Dragon, Lebkuchilla ×2, Mrs. Whiskerpips (N), Halloween Blue Scorpion (M), Pupcicle (N) | **chikahisoka6**: Strawberry Hatchlings |
-| 07:01 | **FunnaTakeurBed**: Mochi Meow (MFR), Irish Setter (N), Shiba Inu (N), Momma Moose | **esther3lla**: Green Butterfly (N) |
-| 07:01 | **Werewolves_74**: Guardian Lion (NFR), Guardian Lion | **Harp_seaaal**: Ride-A-Pet Potion ×4 |
-| 07:01 | **purepurinbun**: Balloon Unicorn (MFR), Cabbit (NFR), Cabbit (FR), Cow (FR) ×2, Peppermint Penguin (FR), Crocodile (FR), Mini Pig (FR), Polar Bear (MFR), Candicorn | **Firefrtho12**: Giant Panda (MFR) |
-| 07:01 | **helloguyshelloguys67**: Chocolate Dutch Guinea Pig (M), Gemstone Egg | **L_person21**: Turtle (FR) |
-| 07:01 | **YuroMiyuk1**: Ride-A-Pet Potion ×4 | **BasicWeather**: Spring Bunny Hood |
-| 07:01 | **Sachinyopagodna**: Golden Egg | **TZY530**: Reindeer Dragon |
-| 07:01 | **00_cxy**: Pet Handler Pro Certificate | **fizzpoints**: Ride-A-Pet Potion ×2 |
-| 07:01 | **DefinitelyNotCha6**: Modern Mansion | **KaiSevyn**: Ride-A-Pet Potion |
-| 07:01 | **Alexey_Vi**: Fly-A-Pet Potion ×8, Pet Handler Pro Certificate ×10 | **piripitiflautica2309**: Cow (FR) |
-| 07:01 | **FACTYOU_55**: Angelic Mistletroll ×18 | **Poopyunicorn123xx**: Fly-A-Pet Potion |
-| 07:01 | **0428qaz**: Frost Unicorn (FR) ×2, Frost Unicorn (R), Frost Unicorn, Arctic Dusk Dragon | **Computerdude127**: Strawberry Shortcake Bat Dragon (FR) |
+| 07:11 | **eheg072**: Red Dutch Guinea Pig (R) | **DMatina**: Alley Cat (FR) |
+| 07:11 | **Rainbowsandun_0**: Moose Calf (MFR) | **flossbossa**: Christmas Pudding Pup (MFR) |
+| 07:11 | **aylaaloll**: Wood Pigeon (MFR) | **kaylamicmi**: Alpaca |
+| 07:11 | **Marwaxadoptme**: Santasquatch (N), Chestnut Glyptodon ×15, Snowy Walrus (N) | **so_funnylike**: Ride-A-Pet Potion |
+| 07:06 | **Shxlliiee**: Fairy Bat Dragon (NFR) | **Hikonik**: Strawberry Hatchlings (NR), Kangaroo (FR) |
+| 07:06 | **heladitoooUnU**: Fly-A-Pet Potion ×14 | **CEMEH_HOCKOB**: Jekyll Hydra (FR) |
+| 07:06 | **SPRINGFIRE357**: Crocodile (FR) | **Masha_160840**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion |
+| 07:06 | **Awawasjja**: 2022 Birthday Party Hat, Fly-A-Pet Potion, Ride-A-Pet Potion | **Slyctix**: Turtle (FR) |
+| 07:06 | **likecutie23**: Strawberry Hatchlings (NR), Many Mackerel, Fly-A-Pet Potion ×3, Punk Pony (N) | **Swaga1945**: Goose (FR) |
+| 07:06 | **landon_love1207**: Munchkin Cat (NR), Winged Tiger (FR), English Sheepdog (MR), Lebkuchilla (N), Chihuahua (M) | **4cosha**: Glormy Leo (MFR) |
+| 07:06 | **Marilynbrandt662**: Jester Dragon (FR), Harp Seal, Dumpling Friend Hat, 2D Doggy, Propeller Hat, 2D Kitty | **hunterwarrior378**: Aurelicorn |
+| 07:06 | **KazIgopEra**: Lion Cub (R) | **neforeno4ek666**: Frost Fury (FR) |
+| 07:06 | **janluvsu2**: Santasquatch ×3, Santasquatch (N) ×3 | **xicrak133**: Ice Cream Hermit Crab |
+| 07:06 | **admtradeonly**: Ride-A-Pet Potion | **Lovie_bubbie**: Gingerbread Friend (M) |
+| 07:06 | **wowohaha17**: Pet Handler Pro Certificate | **safir_va**: Lebkuchilla, Angelic Mistletroll ×14 |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
