@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 12:26 UTC by the scrape workflow._
+_Updated 2026-12-26 12:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 12:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 77,071 | 2026-12-26T12:26 |
-| elve | 46 | 86,648 | 2026-12-26T12:25 |
+| amvgg | 46 | 77,250 | 2026-12-26T12:31 |
+| elve | 46 | 86,709 | 2026-12-26T12:31 |
 
-## AMVGG completed trades: 226,527 total
+## AMVGG completed trades: 226,529 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 2,622 |
+| 2026-12-26 | 2,624 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,6 +39,8 @@ _Updated 2026-12-26 12:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:31 | **vasilisabod_1**: Fly-A-Pet Potion ×18 | **Koshechkina102**: Peppermint Penguin (FR) |
+| 12:31 | **Yashizure**: Frost Dragon (FR) ×10, Parrot (FR), Parrot, Giraffe (FR) ×3, Bat Dragon (FR) | **theseller63**: Bat Dragon (MFR) |
 | 12:26 | **itspartytime097**: Tiny Whiskerpips ×16 | **013xdais**: Fly-A-Pet Potion |
 | 12:21 | **fyfybaby684**: Robin (MR), Blue Butterfly (M), Bullfrog (NR), Aye Aye (N), Emberlight, Dracula Parrot | **2703lery**: Ride-A-Pet Potion ×5 |
 | 12:21 | **jagarelsa2007**: Ride-A-Pet Potion | **Sunfl0werBee17**: Crystal Egg ×18 |
@@ -52,8 +54,6 @@ _Updated 2026-12-26 12:26 UTC by the scrape workflow._
 | 12:21 | **Blackpink_18291**: Alpaca, Cow (R), Unicorn Horn, Spring Bunny Hood, Ride-A-Pet Potion, Spring Bunny Feet | **divineproblem**: Goose (NFR) |
 | 12:21 | **preppy4life4444**: Sugar Glider (FR), Strawberry Hatchlings, Lebkuchilla (N), Honey Badger | **kevinnx_25**: Mini Pig (FR) |
 | 12:21 | **yanxirb**: Diamond Amazon, Ring-Tailed Lemur (R) | **Elmasinsano_392**: Arctic Fox (FR) |
-| 12:21 | **rubyluisa25**: Many Mackerel (FR) | **Thomatheus12**: Fly-A-Pet Potion ×3 |
-| 12:21 | **KOqin10**: Harp Seal (MR) | **noahiix5**: Husky (MFR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
