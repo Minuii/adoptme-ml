@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 06:41 UTC by the scrape workflow._
+_Updated 2026-12-26 06:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 06:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 65,380 | 2026-12-26T06:41 |
-| elve | 46 | 73,067 | 2026-12-26T06:40 |
+| amvgg | 46 | 65,546 | 2026-12-26T06:45 |
+| elve | 46 | 73,098 | 2026-12-26T06:45 |
 
-## AMVGG completed trades: 225,321 total
+## AMVGG completed trades: 225,333 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,416 |
+| 2026-12-26 | 1,428 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 06:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:45 | **Charlottesstxr**: Chihuahua (N) ×2 | **XxD3V1LY2KxX**: Fly-A-Pet Potion |
+| 06:45 | **bypalmas**: Lebkuchilla | **XxD3V1LY2KxX**: Ride-A-Pet Potion |
+| 06:45 | **XxZoeMasterPhoenixxX**: Fly-A-Pet Potion ×8 | **iamnoonetobehere**: Shark Puppy (FR) |
+| 06:45 | **Reimii00**: Strawberry Hatchlings, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **XxD3V1LY2KxX**: Siamese Cat (FR) |
+| 06:45 | **wolfish53**: Holly Moth ×18 | **Cut_Soyul**: Ride-A-Pet Potion |
+| 06:45 | **Miner_Beast34**: Arctic Fox | **Lifeontheseaaaa**: Aurelicorn |
+| 06:45 | **Fruit_Kittie**: Fly-A-Pet Potion ×5 | **xR0S4Xx**: Ride-A-Pet Potion ×9 |
+| 06:45 | **mymylamoo1**: Space Fleet House | **starlight_shimmers2**: Ride-A-Pet Potion ×2 |
+| 06:45 | **Charlottesstxr**: Catte ×2 | **starlight_shimmers2**: Ride-A-Pet Potion |
+| 06:45 | **lovezgerthy**: Rhino | **Roblox_IsLife77**: Tiny Whiskerpips ×9 |
+| 06:45 | **justacute_girl26**: Crystal Egg ×18 | **yopteria**: Ride-A-Pet Potion |
+| 06:45 | **tkmbfr**: Cow (FR) | **Lem0n_org**: Diamond Butterfly (FR), Ride-A-Pet Potion ×2 |
 | 06:41 | **Zranoob**: Aurelicorn ×3 | **kit2805**: Munchkin Cat (NFR) |
 | 06:41 | **tkmbfr**: Goose (FR) | **anaabananaaa11**: Bush Elephant (R), Frostbite Cub (MFR), Pig, Sakura Spirit (FR), Diamond Hummingbird |
 | 06:41 | **lxckynagi**: Angelic Mistletroll ×18 | **Elmasinsano_392**: Fly-A-Pet Potion |
-| 06:41 | **cottoncandyhair2019**: Blazing Lion (NFR) | **Laktozik1**: Giraffe (FR) |
-| 06:41 | **Iloveolderwomen2009**: Tiny Whiskerpips ×16, Boohoo (M) | **Elmasinsano_392**: Angelic Mistletroll ×15 |
-| 06:41 | **prorabik_krytou**: Peppermint Penguin (MFR), Kangaroo (FR), Cow (NFR), Cow, Turtle (FR), Turtle (R), Elephant (FR) | **lock86light9jk**: Dalmatian (MFR), Maine Coon (M) |
-| 06:41 | **Elmasinsano_392**: German Shepherd | **Glindasbubble2**: Fly-A-Pet Potion |
-| 06:41 | **nako5674**: Cryptid (FR), Strawberry Hatchlings (FR) | **Swaga1945**: Hedgehog (FR), Cow (FR) |
-| 06:41 | **dulzvra**: Cryptid | **hunterwarrior378**: Aurelicorn ×8 |
-| 06:41 | **max89pasifico**: Fly-A-Pet Potion ×3 | **hijodefrutaXdd9**: Tiny Whiskerpips (M) |
-| 06:41 | **hellomin0824**: Cow (FR) ×2, Turtle (FR) | **s_ixu**: Haetae (FR) |
-| 06:41 | **rizz3nd**: Snowy Bear (M), Snowy Walrus ×2 | **dummydum5555**: Ride-A-Pet Potion |
-| 06:41 | **b1beHw4tzurnim**: Snow Globe Box ×18 | **sha4rn4_21**: Lebkuchilla |
-| 06:41 | **pupgenderr**: Ride-A-Pet Potion | **AzWasntTaken**: Crystal Egg ×18 |
-| 06:41 | **Ira_20086**: Ride-A-Pet Potion | **AzWasntTaken**: Crystal Egg ×18 |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
