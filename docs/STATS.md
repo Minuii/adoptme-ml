@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 20:11 UTC by the scrape workflow._
+_Updated 2026-12-26 20:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 20:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 93,955 | 2026-12-26T20:11 |
-| elve | 46 | 106,321 | 2026-12-26T20:10 |
+| amvgg | 46 | 94,145 | 2026-12-26T20:15 |
+| elve | 46 | 106,381 | 2026-12-26T20:16 |
 
-## AMVGG completed trades: 229,084 total
+## AMVGG completed trades: 229,107 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 5,179 |
+| 2026-12-26 | 5,202 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 20:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:11 | **noahsalvvi**: Copycat, Christmas Spirit, Blue Whale, Diamond Mahi Mahi | **0021xv**: Ride-A-Pet Potion ×5 |
-| 20:11 | **amazingskibidi1**: Honey Badger (MFR), Ermine (MR), Starfish (M) | **beth_tam10ALT**: Peppermint Penguin (NFR) |
-| 20:11 | **Hasiiiiiiiiiiiii**: Water Rabbit (N) | **Yodkalike**: Ride-A-Pet Potion ×2, Chocolate Dutch Guinea Pig |
-| 20:11 | **millesww777**: Turtle (FR), Gemstone Egg | **Ddwkfmr**: Pig (R), Crocodile (FR) |
-| 20:11 | **Meow_kiti01**: Ride-A-Pet Potion | **noahsalvvi**: Skating Globe Animated Sticker ×7 |
-| 20:11 | **L1ndoB1ndo**: Donkey (M), Cat (M), Mouse (M), Rubber Ducky ×6 | **FRIK_RR**: Ride-A-Pet Potion |
-| 20:11 | **minchik1n**: Siamese Cat, Cattuccino (N) | **challenge_orchidlol**: Rain Cloud Hat, Tiny Wings |
-| 20:11 | **natfrmct**: Fly-A-Pet Potion, Pupcicle | **RRebeca_06**: Latte Kitsune |
-| 20:11 | **m2gG8**: Lebkuchilla (N) | **Lowtraderwok**: Copycat |
-| 20:11 | **RBstela**: Ride-A-Pet Potion ×3 | **Hugchamb**: Wolf Box, Halloween Mummy Cat Box, Pony Box, Ox Box, Moon Bear Box |
-| 20:11 | **Eva12345Treee**: Peppermint Penguin | **sonosuoradaunpo**: Dragonfruit Fox (MFR), Buffalo (MR), Alicorn (R), Bee (R) |
-| 20:11 | **notm4ddieee**: Sushi Penguin, Admin Abuse Egg ×5 | **Hello_kitty220514**: Ride-A-Pet Potion |
-| 20:11 | **RESTRlCTI0N**: Solaris | **Hello_kitty220514**: Ride-A-Pet Potion |
-| 20:11 | **L1ndoB1ndo**: Halloween 2024 Sticker Pack ×2, Fossil Sticker Pack, Hot Doggo Sticker, Candyfloss Chick Sticker, Candicorn Sticker | **scienpop**: Ride-A-Pet Potion |
-| 20:11 | **jannajojo20142**: Lebkuchilla, Purrowl (N), Purrowl ×2 | **Hello_kitty220514**: Ride-A-Pet Potion |
+| 20:15 | **Dyghjhhf**: Blazing Lion (R) | **kfyhdr**: Cabbit, Cow (FR), Candicorn, Pig (R) |
+| 20:15 | **Sksisisisiskskjssja**: Tealwood Monster (MR) | **ZidronCOl**: Ride-A-Pet Potion ×2 |
+| 20:15 | **tjnymatcha**: 2022 Birthday Party Hat, Ride-A-Pet Potion ×2 | **elgft_88**: Dragonfruit Fox (MFR) |
+| 20:15 | **elgft_88**: Matcha Cat, Bunny Swirl (NFR), Ride-A-Pet Potion, Admin Vision Wings | **TrapyEdits**: Strawberry Hatchlings |
+| 20:15 | **EduardaVeilmont**: Balloon Unicorn, Capybara | **lovealleycats**: Balloon Unicorn (FR) |
+| 20:15 | **Mimi_gamerw**: Crystal Egg ×11 | **goddess_godcatreal**: Pain au Chat ×4 |
+| 20:15 | **Blaze_SavageYT**: Evil Chick (R), Reindeer Dragon (N), Chocolate Chow-Chow, King Bee, Squid, Long Ermine Sticker, Chick | **Kira9975335**: Ride-A-Pet Potion ×3 |
+| 20:15 | **MobproDo2**: Fly-A-Pet Potion ×3 | **Mariyansofi**: Ride-A-Pet Potion ×5 |
+| 20:15 | **paraparcosas897**: Fly-A-Pet Potion | **LagnerVove**: Frosty Glow Mega Neon Paint, Candy Cane Mega Neon Paint |
+| 20:15 | **Marilynbrandt662**: Crow (NFR), Shark Puppy (R) | **iLoveChoiS0obin**: Parrot (FR), Kangaroo (MFR), Hare (MFR), Strawberry Shortcake Bat Dragon (FR) |
+| 20:15 | **eulien_37**: Candyfloss Chick (FR) | **6cottonn_candyy9**: Aurelicorn, Aurelicorn (FR) |
+| 20:15 | **t9h5v**: Bready Necklace, Gemstone Egg ×2 | **SOFIA_HAN7**: Snowshoe Hare (M) |
+| 20:15 | **camantcas**: Latte Kitsune (R) | **12qazwsxqaz**: Alley Cat |
+| 20:15 | **add1wxDDD**: Apple Owl, Hooray | **OlivijaCheri**: Ride-A-Pet Potion |
+| 20:15 | **Persephonesv**: Flaming Fox (N) | **Paipapaprapaa**: Fly-A-Pet Potion ×4 |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
