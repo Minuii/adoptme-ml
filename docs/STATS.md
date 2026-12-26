@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 02:16 UTC by the scrape workflow._
+_Updated 2026-12-26 02:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 02:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 56,069 | 2026-12-26T02:16 |
-| elve | 46 | 62,475 | 2026-12-26T02:16 |
+| amvgg | 46 | 56,407 | 2026-12-26T02:26 |
+| elve | 46 | 63,087 | 2026-12-26T02:25 |
 
-## AMVGG completed trades: 224,415 total
+## AMVGG completed trades: 224,466 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 510 |
+| 2026-12-26 | 561 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 02:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:16 | **Robloxianb5o0o6y4n**: Peacock (R) | **zbingzjjjjj**: Tiny Whiskerpips ×7 |
-| 02:16 | **princessolivahehe**: Lebkuchilla ×16, Ride-A-Pet Potion ×2 | **VGLM05**: Candicorn (FR) |
-| 02:16 | **traashaq**: Bready Necklace | **S1lver_gotbanned**: Ride-A-Pet Potion |
-| 02:16 | **cxar_25**: Turtle (FR) | **mariah_13x2**: Chocolate Dutch Guinea Pig (MFR) |
-| 02:16 | **cutetel350**: Snowy Walrus (M) ×2 | **Xxsunflower_watherxX**: Fly-A-Pet Potion |
-| 02:16 | **cutetel350**: Dragon ×18 | **LagnerVove**: Fly-A-Pet Potion |
-| 02:16 | **elvqann**: Vampire Dragon (R), Phoenix | **sandrew429**: Strawberry Penguin (R) |
-| 02:16 | **sugar_lover61**: Dalmatian (FR), Mini Pig (FR), Goose (FR), Alpaca ×3, Cabbit (R), Flamingo (R), Fairy Bat Dragon (R), Spring Bunny Hood, Siamese Cat (FR) | **dreamyyelise**: Giraffe (FR) |
-| 02:16 | **chase_ufficial1**: Blue Dog (NR) | **pigalatto22**: Elephant (NFR) |
-| 02:16 | **Remolacha_ypollo**: Lebkuchilla | **Evelyn_Ar3**: Golden Hamster (FR) |
-| 02:16 | **chapa4ka579**: Punk Pony ×16 | **Elmasinsano_392**: Fly-A-Pet Potion ×2 |
-| 02:16 | **Elmasinsano_392**: Maneki-Neko, Criosphinx, Indian Flying Fox | **AlisaQwenl**: Fly-A-Pet Potion |
-| 02:16 | **FoxyChanU3U**: Turtle (NFR) ×2, Leopard Shark (MFR), Ram (MFR), Many Mackerel (NR), Jester Dragon (NFR), Aurora Fox (NFR), Halloween White Ghost Dragon (NFR), Frost Fury (NFR), Latte Kitsune (NR), Snow Monkey (NR), Toasty Red Panda (M), Chihuahua (MR), Phoenix (NFR), Pain au Chat (M), Red Fox (MR), Propeller Hat | **3SLYOUSSEF**: Frost Dragon (FR) |
-| 02:16 | **deadpo0l293**: Candicorn (R), Fly-A-Pet Potion, Brown Bear (R) | **Gcivycn**: Unicorn Horn |
-| 02:16 | **Its1Slipp**: Strawberry Tortle | **Gcivycn**: 2022 Birthday Party Horn |
+| 02:26 | **revzaos**: Goose, Pet Handler Pro Certificate | **dntwnabinluv**: Goose (FR) |
+| 02:26 | **Daniel_Sparkly262**: Cryptid, Dango Penguins (N), Dango Penguins | **Iluvcatstheyarekool**: Evil Unicorn (FR) |
+| 02:26 | **soapybunnie_0**: Lebkuchilla (M), Pupcicle, Kitty Biscuit, Ice Cream Heels | **L0V4ERR**: Lebkuchilla (MFR) |
+| 02:26 | **Eliaam0_0**: Ride-A-Pet Potion | **Angelbatista_me2**: Sushi Penguin |
+| 02:26 | **jiinogl**: Copycat, Husky, Water Rabbit, Ladybug (NFR), Red Squirrel (NR), Fly-A-Pet Potion, Gemstone Egg | **hunterwarrior378**: Aurelicorn (FR) |
+| 02:26 | **cxastlez**: Ride-A-Pet Potion | **teryyyrttgfy**: Thinking Hat |
+| 02:26 | **visualdesigners**: Sugar Axolotl (MFR), Ride-A-Pet Potion, Lamb (MFR), Pancake Stack | **iquivz4**: Munchkin Cat (MFR), Owlbear (MFR) |
+| 02:26 | **GWAPONGDALIRE**: 2022 Birthday Party Hat | **Robloxiana_xxx2011**: Unicorn Horn |
+| 02:26 | **DudisAmobi**: Tuxedo Cat (MFR) | **Mizumi_yiku**: Burger Bear (MFR), Narwhal (MR) |
+| 02:26 | **Marilynbrandt662**: Peppermint Penguin (NFR), Strawberry Hatchlings (MFR), Cerberus (MFR), Meerkat | **crytpfinalboss**: Frost Dragon (FR) |
+| 02:26 | **itsByte_hunter73**: Flaming Fox (NFR), Dango Penguins (N) | **SuperIndo_123**: Munchkin Cat |
+| 02:26 | **yumiiharuu**: Ride-A-Pet Potion ×4 | **bell_flowers**: Hamster (M) |
+| 02:26 | **yam6766**: Sushi Penguin, Crystal Egg ×16 | **Eliaam0_0**: Fly-A-Pet Potion |
+| 02:26 | **vryxsian**: Mummy Spider (N) | **Dianeplaysdti**: Christmas Pudding House |
+| 02:26 | **01xfzv**: Aurelicorn ×2, Polar Bear (R) | **op_con0**: Turtle (FR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
