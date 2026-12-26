@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 08:26 UTC by the scrape workflow._
+_Updated 2026-12-26 08:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 08:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 68,999 | 2026-12-26T08:26 |
-| elve | 46 | 77,023 | 2026-12-26T08:25 |
+| amvgg | 46 | 69,141 | 2026-12-26T08:30 |
+| elve | 46 | 77,070 | 2026-12-26T08:31 |
 
-## AMVGG completed trades: 225,649 total
+## AMVGG completed trades: 225,652 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,744 |
+| 2026-12-26 | 1,747 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,6 +39,9 @@ _Updated 2026-12-26 08:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:30 | **ppp82683**: Aurelicorn (R) | **mycatmauzerfan**: Strawberry Hatchlings (FR), Fly-A-Pet Potion |
+| 08:30 | **skyeeeeeeeee_999**: Turtle (NFR) | **cubsheen**: Aurelicorn ×5 |
+| 08:30 | **Andres_agent**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **agyhxttrxp3**: Strawberry Hatchlings |
 | 08:26 | **FruityChristine**: Strawberry Hatchlings, Fly-A-Pet Potion, Ride-A-Pet Potion, Eco Brown Earth-Wizard Hat | **itz_smurf1k**: Aurelicorn |
 | 08:26 | **Ww_ded123**: Burger Bear, Chihuahua, Mrs. Whiskerpips | **skibidiswag85**: Ride-A-Pet Potion |
 | 08:26 | **asxi_dtm**: Strawberry Shortcake Bat Dragon (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **SmallestMascot**: Goose (NFR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-26 08:26 UTC by the scrape workflow._
 | 08:26 | **Brixer_Holder**: Pain au Chat ×13 | **super_dishik**: Ride-A-Pet Potion ×2 |
 | 08:21 | **Waykon_72j**: Deinonychus (MFR) | **Lon02lon**: Fly-A-Pet Potion, Vanilla Penguin, Ride-A-Pet Potion, Dango Penguins |
 | 08:21 | **XstrcyAlt**: Christmas Pudding House | **emci144**: Pain au Chat |
-| 08:21 | **Werfalos**: Cabbit (FR), Strawberry Hatchlings, Fly-A-Pet Potion ×16 | **agyhxttrxp3**: Hedgehog (FR) |
-| 08:21 | **02_Hxl**: Arctic Fox (FR) | **agyhxttrxp3**: Fly-A-Pet Potion ×6 |
-| 08:21 | **DeepIn_YourSolace**: Poodle (M), Budgie Witch (M), Eggnog Hare ×2 | **svetap112233**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
