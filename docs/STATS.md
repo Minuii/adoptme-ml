@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 09:31 UTC by the scrape workflow._
+_Updated 2026-12-26 09:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 09:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 71,179 | 2026-12-26T09:30 |
-| elve | 46 | 79,495 | 2026-12-26T09:31 |
+| amvgg | 46 | 71,533 | 2026-12-26T09:41 |
+| elve | 46 | 80,043 | 2026-12-26T09:40 |
 
-## AMVGG completed trades: 225,823 total
+## AMVGG completed trades: 225,876 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,918 |
+| 2026-12-26 | 1,971 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 09:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:26 | **C0PHYAK**: Blue Dog (R) | **AmberStarKB**: Arctic Fox (R) |
-| 09:26 | **tis_mis**: Rainbow Maker | **kitik199**: Pineapple Owl (MFR), Snowball Pet (MFR) |
-| 09:26 | **EjenHarley**: Longhorn Cow (MFR), Pupcake (MR), Summer Walrus (M), Ice Cream Cone Hat | **001pelmen100**: Turtle (FR) |
-| 09:26 | **kasistrek**: Goose (R) | **dnei30fast**: Aurelicorn ×4 |
-| 09:26 | **00iAngell**: Ride-A-Pet Potion ×8, Gold Tiara, Paint Sealer | **Adop_mi03112**: Pupcake (M) |
-| 09:26 | **its_ALOov**: Kangaroo (FR), Fly-A-Pet Potion, Polar Bear (R) | **mariasnezinka**: Turtle (R) |
-| 09:26 | **orlika2009**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion ×3 | **Nastymiopi**: Turtle (FR) |
-| 09:26 | **02_Hxl**: Arctic Fox | **urm0m_6o9**: Ride-A-Pet Potion ×10 |
-| 09:26 | **Nico78_C**: Ride-A-Pet Potion | **darklightermooni9**: Snowshoe Hare ×17 |
-| 09:26 | **lothen7**: Ride-A-Pet Potion | **Cherntao**: Tiny Whiskerpips ×4, Standard Capuchin Box |
-| 09:26 | **amvggbunni_won**: Bunny Swirl (R) | **eniaska_4**: Bunny Swirl, Clockwork Mouse ×4, Tiny Whiskerpips, Holly Moth |
-| 09:26 | **linksss12401**: Squid ×4 | **asteryynn**: Fly-A-Pet Potion |
-| 09:26 | **nnk_ill**: Lebkuchilla, Pupcicle, Marshmallow Friend, Snowy Bear, Black Tiger, Otter | **iixuml**: Ride-A-Pet Potion, Gemstone Egg |
-| 09:26 | **akuzen_Kusuri**: Halloween White Ghost Dragon (MFR), Kangaroo (NFR), Pig (FR) | **FifuJr282**: Evil Unicorn (FR) |
-| 09:26 | **YourBoySpekles**: Cow (FR), Kangaroo (FR), Gemstone Egg | **Nikito4ka_mm2**: Dalmatian (R) |
+| 09:36 | **kroko182**: Winged Tiger (MFR) | **deathhrosee**: Border Collie (MFR), Black Dog (M) |
+| 09:36 | **estetic_glamurnkei39**: Ancient Dragon, Alicorn, Snowy Mammoth | **KALEIGHTHEPANDA12**: Tiny Whiskerpips ×4 |
+| 09:36 | **nfrparrotkonahack**: Unicorn (MFR), Fly-A-Pet Potion, Vanilla Penguin (R) | **Angelbatista_me2**: Candicorn |
+| 09:36 | **Nikito4ka_mm2**: Strawberry Hatchlings | **HahaTigrica**: Ride-A-Pet Potion ×7 |
+| 09:36 | **kittykyo77**: Arctic Fox (FR), Pet Handler Pro Certificate ×2, Ride-A-Pet Potion ×4 | **Oneran0**: Candicorn (FR) |
+| 09:36 | **nfrparrotkonahack**: Aurelicorn ×3, Ride-A-Pet Potion, Fly-A-Pet Potion | **op_con0**: Cow (FR) |
+| 09:36 | **BlueMoon0verBrooklyn**: Ancient Dragon (N), Sasquatch, Tiny Whiskerpips, Dire Wolf, Ancient Dragon ×2, Santasquatch ×2 | **sasquatchsunset**: Ride-A-Pet Potion |
+| 09:36 | **Kathleen_Zero1094**: Fly-A-Pet Potion, Ride-A-Pet Potion | **thaisla92**: Tiny Whiskerpips ×18 |
+| 09:36 | **zerotogoodpetsadm**: Fly-A-Pet Potion | **thaisla92**: Tiny Whiskerpips (N) ×2 |
+| 09:36 | **lovezgerthy**: Lammergeier ×4 | **thaisla92**: Tiny Whiskerpips ×4 |
+| 09:36 | **0wzxc**: Unicorn (NFR), Fly-A-Pet Potion | **Ineffa08**: Frost Fury (FR) |
+| 09:36 | **Diane6282011**: Happy Duckling (N), Pupcicle (N), Harp Seal | **AllHallowEvening**: Copycat |
+| 09:36 | **pebbl3s_3**: Strawberry Hatchlings (MFR), Stray Cat Dragon (NFR) | **dollhomestead**: Giant Panda (FR) |
+| 09:36 | **Fracti0us**: Chocolate Dutch Guinea Pig (N), Fly-A-Pet Potion | **pesnyaups9**: Strawberry Hatchlings |
+| 09:36 | **biskas_cat555**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2, Amami Rabbit, Easter Bunny (N), Dark Choccybunny, Gingerbread Hare, Arctic Hare, Snowshoe Hare (N) | **eheg072**: Arctic Fox (R) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
