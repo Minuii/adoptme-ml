@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 06:46 UTC by the scrape workflow._
+_Updated 2026-12-26 06:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 06:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 65,546 | 2026-12-26T06:45 |
-| elve | 46 | 73,098 | 2026-12-26T06:45 |
+| amvgg | 46 | 65,903 | 2026-12-26T06:55 |
+| elve | 46 | 73,647 | 2026-12-26T06:55 |
 
-## AMVGG completed trades: 225,333 total
+## AMVGG completed trades: 225,343 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,428 |
+| 2026-12-26 | 1,438 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 06:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:50 | **CEMEH_HOCKOB**: Christmas Pudding Pup (NR) ×2, Ride-A-Pet Potion | **silentsinnerr**: Golden Penguin (MFR) |
+| 06:50 | **lvingonu**: Fly-A-Pet Potion, Ride-A-Pet Potion | **PsychoBlueWolf**: Alley Cat |
+| 06:50 | **PsychoBlueWolf**: Reindeer Dragon (M), Reindeer Dragon (N), Christmas Pudding House | **zxkaderr**: Biodome Home |
+| 06:50 | **JethroPlayzR**: Sprout Snail (NFR) | **qO_Opli**: Fly-A-Pet Potion |
+| 06:50 | **Happynara2019**: Ride-A-Pet Potion | **Elmasinsano_392**: Tiny Whiskerpips ×8 |
+| 06:50 | **Sillymeow326**: African Wild Dog (FR), Cow (FR) | **ang3lz_ab0v3**: Parrot (FR) |
+| 06:50 | **shkibidi_tigan**: Cryptid (R), Orange Betta Fish (N), Tanuki (N), Shetland Pony Dark Brown (N), Cherub Chipmunk (N), Gummy Guana (N) | **ImAFurryWhyNo**: Cryptid (FR) |
+| 06:50 | **unicorn59559**: Kangaroo (FR) | **THEDUDECOUZIN**: Strawberry Hatchlings (FR) ×2 |
+| 06:50 | **Jtariu**: Kangaroo (R), Werewolf, Lion Cub, Ride-A-Pet Potion ×2 | **Verncony**: Cow (FR) |
+| 06:50 | **Polufabrikatik_465**: Hedgehog (FR), Aurelicorn (FR), Strawberry Hatchlings (R), Strawberry Hatchlings | **Dddana20058**: Evil Unicorn (FR) |
 | 06:45 | **Charlottesstxr**: Chihuahua (N) ×2 | **XxD3V1LY2KxX**: Fly-A-Pet Potion |
 | 06:45 | **bypalmas**: Lebkuchilla | **XxD3V1LY2KxX**: Ride-A-Pet Potion |
 | 06:45 | **XxZoeMasterPhoenixxX**: Fly-A-Pet Potion ×8 | **iamnoonetobehere**: Shark Puppy (FR) |
 | 06:45 | **Reimii00**: Strawberry Hatchlings, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **XxD3V1LY2KxX**: Siamese Cat (FR) |
 | 06:45 | **wolfish53**: Holly Moth ×18 | **Cut_Soyul**: Ride-A-Pet Potion |
-| 06:45 | **Miner_Beast34**: Arctic Fox | **Lifeontheseaaaa**: Aurelicorn |
-| 06:45 | **Fruit_Kittie**: Fly-A-Pet Potion ×5 | **xR0S4Xx**: Ride-A-Pet Potion ×9 |
-| 06:45 | **mymylamoo1**: Space Fleet House | **starlight_shimmers2**: Ride-A-Pet Potion ×2 |
-| 06:45 | **Charlottesstxr**: Catte ×2 | **starlight_shimmers2**: Ride-A-Pet Potion |
-| 06:45 | **lovezgerthy**: Rhino | **Roblox_IsLife77**: Tiny Whiskerpips ×9 |
-| 06:45 | **justacute_girl26**: Crystal Egg ×18 | **yopteria**: Ride-A-Pet Potion |
-| 06:45 | **tkmbfr**: Cow (FR) | **Lem0n_org**: Diamond Butterfly (FR), Ride-A-Pet Potion ×2 |
-| 06:41 | **Zranoob**: Aurelicorn ×3 | **kit2805**: Munchkin Cat (NFR) |
-| 06:41 | **tkmbfr**: Goose (FR) | **anaabananaaa11**: Bush Elephant (R), Frostbite Cub (MFR), Pig, Sakura Spirit (FR), Diamond Hummingbird |
-| 06:41 | **lxckynagi**: Angelic Mistletroll ×18 | **Elmasinsano_392**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
