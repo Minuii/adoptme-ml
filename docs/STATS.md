@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 20:01 UTC by the scrape workflow._
+_Updated 2026-12-26 20:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 20:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 93,616 | 2026-12-26T20:01 |
-| elve | 46 | 105,682 | 2026-12-26T20:01 |
+| amvgg | 46 | 93,955 | 2026-12-26T20:11 |
+| elve | 46 | 106,321 | 2026-12-26T20:10 |
 
-## AMVGG completed trades: 229,035 total
+## AMVGG completed trades: 229,084 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 5,130 |
+| 2026-12-26 | 5,179 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 20:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:01 | **Robert_mila**: Strawberry Shortcake Bat Dragon (NFR) | **Liksi0101**: Evil Unicorn (FR) |
-| 20:01 | **nnoixz**: Glormy Hound (R) | **Panci_Terbang33**: Ride-A-Pet Potion ×2 |
-| 20:01 | **dahoody2k3**: Ride-A-Pet Potion | **muniradypa**: Snowy Cookie ×9 |
-| 20:01 | **ammadOwO2**: Rainbow Maker ×7 | **kiostockers**: Frost Dragon (FR) ×2 |
-| 20:01 | **adrncldrn**: Lebkuchilla ×13 | **xiixii270**: Munchkin Cat |
-| 20:01 | **Satanistka007**: Christmas Pudding Pup (R) | **Ami_Mixed**: Ride-A-Pet Potion ×5 |
-| 20:01 | **ise_0889**: Mini Pig (NFR), Chocolate Chip Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon (R), Husky (MR), Pink Cat (NFR), Cerberus (MFR), Skele-Rex (MFR), Werewolf (FR) | **NoobMxtek**: Chocolate Chip Bat Dragon (MFR) |
-| 20:01 | **Marilynbrandt662**: Copycat (MFR) | **mxccrvxr**: Black-Chested Pheasant (FR), Robo Dog (MFR), Brown Springer Spaniel (MR), Chocolate Dutch Guinea Pig (MR), Yeti (MFR), Ice Cream Cone Hat, Spring Bunny Nose, Toaster Hat |
-| 20:01 | **Sksisisisiskskjssja**: Kitty Bat (MR) | **mariaanno4**: Ride-A-Pet Potion ×7 |
-| 20:01 | **xXBananana6**: Strawberry Hatchlings (NFR) | **KARXMMHERE**: Elephant (FR), Aurelicorn, Pet Handler Pro Certificate, Nessie (R) |
-| 20:01 | **daka_oficial**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion | **Thevoi133**: Albino Monkey (FR) |
-| 20:01 | **softlyakira**: Dalmatian (FR) | **velvetirony**: Sugar Glider (FR), Shark Puppy, Ride-A-Pet Potion, Toaster Hat, Snowshoe Hare (M) |
-| 20:01 | **Sugar_smetankaLiza22**: Strawberry Hatchlings | **mommy_vka123**: Pet Handler Pro Certificate ×4 |
-| 20:01 | **sillykitty0820**: Monkey Box | **RBstela**: Fly-A-Pet Potion |
-| 20:01 | **fluffyunicorns_932**: Moonbeam Butterfly (MFR) | **jauzyp**: French Bulldog (MFR), Reindeer (MFR) |
+| 20:11 | **noahsalvvi**: Copycat, Christmas Spirit, Blue Whale, Diamond Mahi Mahi | **0021xv**: Ride-A-Pet Potion ×5 |
+| 20:11 | **amazingskibidi1**: Honey Badger (MFR), Ermine (MR), Starfish (M) | **beth_tam10ALT**: Peppermint Penguin (NFR) |
+| 20:11 | **Hasiiiiiiiiiiiii**: Water Rabbit (N) | **Yodkalike**: Ride-A-Pet Potion ×2, Chocolate Dutch Guinea Pig |
+| 20:11 | **millesww777**: Turtle (FR), Gemstone Egg | **Ddwkfmr**: Pig (R), Crocodile (FR) |
+| 20:11 | **Meow_kiti01**: Ride-A-Pet Potion | **noahsalvvi**: Skating Globe Animated Sticker ×7 |
+| 20:11 | **L1ndoB1ndo**: Donkey (M), Cat (M), Mouse (M), Rubber Ducky ×6 | **FRIK_RR**: Ride-A-Pet Potion |
+| 20:11 | **minchik1n**: Siamese Cat, Cattuccino (N) | **challenge_orchidlol**: Rain Cloud Hat, Tiny Wings |
+| 20:11 | **natfrmct**: Fly-A-Pet Potion, Pupcicle | **RRebeca_06**: Latte Kitsune |
+| 20:11 | **m2gG8**: Lebkuchilla (N) | **Lowtraderwok**: Copycat |
+| 20:11 | **RBstela**: Ride-A-Pet Potion ×3 | **Hugchamb**: Wolf Box, Halloween Mummy Cat Box, Pony Box, Ox Box, Moon Bear Box |
+| 20:11 | **Eva12345Treee**: Peppermint Penguin | **sonosuoradaunpo**: Dragonfruit Fox (MFR), Buffalo (MR), Alicorn (R), Bee (R) |
+| 20:11 | **notm4ddieee**: Sushi Penguin, Admin Abuse Egg ×5 | **Hello_kitty220514**: Ride-A-Pet Potion |
+| 20:11 | **RESTRlCTI0N**: Solaris | **Hello_kitty220514**: Ride-A-Pet Potion |
+| 20:11 | **L1ndoB1ndo**: Halloween 2024 Sticker Pack ×2, Fossil Sticker Pack, Hot Doggo Sticker, Candyfloss Chick Sticker, Candicorn Sticker | **scienpop**: Ride-A-Pet Potion |
+| 20:11 | **jannajojo20142**: Lebkuchilla, Purrowl (N), Purrowl ×2 | **Hello_kitty220514**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
