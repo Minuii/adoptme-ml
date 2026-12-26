@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 05:16 UTC by the scrape workflow._
+_Updated 2026-12-26 05:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 05:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 62,529 | 2026-12-26T05:15 |
-| elve | 46 | 69,752 | 2026-12-26T05:16 |
+| amvgg | 46 | 62,868 | 2026-12-26T05:26 |
+| elve | 46 | 70,279 | 2026-12-26T05:25 |
 
-## AMVGG completed trades: 225,055 total
+## AMVGG completed trades: 225,087 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,150 |
+| 2026-12-26 | 1,182 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 05:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:15 | **BMReuter**: Jellyfish (MFR) | **Will0w_LIGHT2021**: Candicorn (MFR) |
-| 05:15 | **Turbink**: Shiba Inu (N) ×3 | **KALEIGHTHEPANDA12**: Ride-A-Pet Potion |
-| 05:15 | **KatsuTatsuya**: Evil Unicorn (FR), Crow (FR), Turtle (FR) | **AvokadoJFKfanat**: Frost Dragon (FR), Ride-A-Pet Potion ×2 |
-| 05:15 | **pororo_stay**: Chocolate Dutch Guinea Pig (M), Dimorphodon (MR) | **bypalmas**: Royal Corgi (MFR) |
-| 05:15 | **CoastLune**: Billy Goat (MFR) | **Qt_niyahboo**: Lionfish (MFR), Leopard Cat (MFR) |
-| 05:15 | **1LYYLONDYN**: Aurelicorn | **akeks_74**: Head Chef, Spring Bunny Hood, Back Taco, Banana Hat |
-| 05:15 | **Piter_planet**: Tilcayo, Goth Shoes | **dnei30fast**: Aurelicorn |
-| 05:15 | **Tuti89975**: Polar Bear (NR) | **LovelyMagnoliaa**: Pet Handler Pro Certificate ×7 |
-| 05:15 | **HectorAburrudo**: Amami Rabbit (MFR) | **1m_0LD8**: Butter Knife, Happy Duckling (MFR), Kitty Biscuit |
-| 05:15 | **y2k_sally**: Copycat | **R4kert**: Lebkuchilla (N) |
-| 05:15 | **marchthenewest**: Strawberry Shortcake Bat Dragon (MFR), Chocolate Dutch Guinea Pig (MFR), Candicorn (R), Ride-A-Pet Potion ×2 | **lavamanos88**: Cabbit (MFR) |
-| 05:15 | **SharkuKy_Trades**: Siamese Cat (FR), Ride-A-Pet Potion, Fly-A-Pet Potion, Frost Fury (FR) | **Swaga1945**: Cow (FR) |
-| 05:15 | **itsmiacatherine**: Aurelicorn ×14 | **lIlIlI_lIIIlll**: Giant Panda (FR) |
-| 05:11 | **fayesweet13**: Chocolate Dutch Guinea Pig (NR), Sushi Penguin, Squid | **catdonut37**: Strawberry Hatchlings |
-| 05:11 | **jpcrack2858**: Owl (FR), Aurelicorn ×7 | **peopleyyyy11**: Frost Dragon (FR) |
+| 05:26 | **Charlottesstxr**: Tiny Whiskerpips (M) ×2, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Vitalina2384**: Aurelicorn |
+| 05:26 | **1GhosT2Face3**: Cow (FR), Dire Wolf (M) | **yeetimaheadout7**: Cerberus (MFR), Werewolf (R) |
+| 05:26 | **dagam78**: Evil Unicorn (FR) | **akeks_74**: Aurelicorn ×9, Fly-A-Pet Potion |
+| 05:26 | **uqxiyeol**: Pet Handler Pro Certificate | **xxmannuxxn**: Cotton Candy Hat, Butter Knife |
+| 05:26 | **Keona_Zoy**: Fly-A-Pet Potion ×3 | **jemailah_playzuh**: Unicorn (NFR) |
+| 05:21 | **xDxvil777**: Aurelicorn (NFR), Elephant (R), Pig (R) | **stella_37731**: Cow (FR) ×2 |
+| 05:21 | **ilove67adoptme0**: Black Chow-Chow (NR), Flaming Fox ×2 | **m1lxnav**: Shrew |
+| 05:21 | **Xiarra_lovieesss**: Angelic Mistletroll, Clockwork Mouse (N), Holly Moth ×5 | **ItssMeBrookie**: Ride-A-Pet Potion |
+| 05:21 | **fox997130**: Aurelicorn, Snow Leopard (MR) | **whoaanowmike**: Munchkin Cat (FR) |
+| 05:21 | **4lluixa**: Balloon Unicorn (FR), Giant Panda (FR), Cryptid (FR), Cryptid, Hedgehog (FR), Arctic Reindeer (FR), Goose (FR), Cabbit (FR), Cow (FR), Candicorn (FR), Candicorn (R), Shark Puppy (FR), Arctic Fox, Polar Bear, Fly-A-Pet Potion ×2 | **Your_GoodEnough**: Bat Dragon (FR) |
+| 05:21 | **LumDayy**: Mr. Whiskerpips (MR) | **nnk_ill**: Eggnog Dog (MR) |
+| 05:21 | **dmxdmoi**: Amami Rabbit (M) | **Elmasinsano_392**: Fly-A-Pet Potion ×5 |
+| 05:21 | **kennedypennedy4321**: Emberlight (MR), Blue Ringed Octopus (MR) | **Elmasinsano_392**: Spinosaurus (MR) |
+| 05:21 | **ice_ido**: Jekyll Hydra | **Memory3425**: Aurelicorn ×3 |
+| 05:21 | **15oooppp**: Snow Globe Box ×2 | **Luumce000**: Reindeer Dragon |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
