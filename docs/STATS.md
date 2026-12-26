@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 18:16 UTC by the scrape workflow._
+_Updated 2026-12-26 18:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 18:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 89,853 | 2026-12-26T18:15 |
-| elve | 46 | 101,200 | 2026-12-26T18:16 |
+| amvgg | 46 | 90,217 | 2026-12-26T18:26 |
+| elve | 46 | 101,777 | 2026-12-26T18:25 |
 
-## AMVGG completed trades: 228,426 total
+## AMVGG completed trades: 228,470 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 4,521 |
+| 2026-12-26 | 4,565 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 18:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:11 | **alluresion**: Cake Friend (N) | **qtdrrs**: Spring Bunny Feet, Banana Hat |
-| 18:11 | **shatasha31**: Ice Cream Cone Hat, Admin Abuse Egg | **Popp_902**: Ride-A-Pet Potion ×6 |
-| 18:11 | **Ent3r_UsernameHere**: Ride-A-Pet Potion ×2 | **sugardollzs**: Fly-A-Pet Potion, Crystal Egg ×2 |
-| 18:11 | **dishkaaa_qqii**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×3, Pet Handler Pro Certificate ×6, Ox Box | **GabbrietteBechteI**: Fairy Bat Dragon (FR) |
-| 18:11 | **vaqudo8**: Dragonfly, Dragon, Fire Stallion, Red Panda (N), Corgi, Frozen Penguin, Inmate Capuchin Monkey, Sea Angel, Arctic Hare, Mistletroll, Japanese Snow Fairy, Turtle Doves, Water Opossum, Tree Sasquatch | **Princess_sru**: Ride-A-Pet Potion |
-| 18:11 | **Demon_alternacc**: Border Collie, Hero Gibbon | **Rileyadoptpetzz**: Strawberry Hatchlings ×2, Ride-A-Pet Potion |
-| 18:11 | **zephyrgoatt**: Fly-A-Pet Potion ×16, Ride-A-Pet Potion | **dearlyhenry**: Munchkin Cat (N) |
-| 18:11 | **Aileensaltaccount13**: Ride-A-Pet Potion | **pvm71**: Snow Globe Box ×18 |
-| 18:11 | **Hotaruqxs**: Ride-A-Pet Potion, Moon Rabbit, Shadow Dragon Ducky | **SantaniyxRBLX**: Fly-A-Pet Potion |
-| 18:11 | **BaconxPoorll**: Arctic Dusk Dragon (MFR) | **aikouwu27**: Aurelicorn (N) |
-| 18:11 | **CaressaBoba**: Rubber Ducky (M) ×7, Glyptodon Ducky (M) | **kltynsmm**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 18:11 | **waruKosh**: Strawberry Shortcake Bat Dragon (FR), Mermicorn (FR), Fly-A-Pet Potion | **Oliver20717**: Hedgehog (FR) |
-| 18:11 | **Morphe_altr**: Pet Handler Pro Certificate | **Gamerqueen1255**: Gemstone Egg ×4 |
-| 18:11 | **IXaviq**: Ride-A-Pet Potion | **anya_kotik4638**: Angelic Mistletroll ×4, Snow Globe Box ×14 |
-| 18:11 | **70daysofsuffering**: Owl (MFR), Crow (MFR), Ride-A-Pet Potion | **AquatanaOf_Amyr**: Bat Dragon (NFR), Owl (NFR), Hedgehog (FR), Siamese Cat (FR), Elephant (FR) |
+| 18:21 | **itsbeaspeciale**: Parrot (NFR), Spring Bunny Hood | **pluma_elgato2**: Haetae (NFR) |
+| 18:21 | **Markopolisen9**: Haetae (FR), Haetae (N), Siamese Cat ×3, Candyfloss Chick (FR), Pig (N), 2022 Birthday Party Horn, Goose (NFR), Mini Pig (NFR), Strawberry Hatchlings (R), Strawberry Hatchlings, Giant Anteater | **itsbeaspeciale**: Bat Dragon (FR) |
+| 18:21 | **yyyoonmii**: Munchkin Cat, Aurelicorn (R), Fly-A-Pet Potion, Gemstone Egg, Corn Doggo, Zombie Wolf | **Baba_klava2015**: Turtle (R) |
+| 18:21 | **kxtenshi**: Flash Weasel (N) | **kittyxtedd**: Aurelicorn |
+| 18:21 | **inquistorkitty26**: Peppermint Penguin (FR), Ride-A-Pet Potion ×3, Bready Necklace | **terkabezro**: Kangaroo (NFR) |
+| 18:21 | **cutetel350**: Snowy Bear (M) ×4 | **LizaTomura15**: Fly-A-Pet Potion |
+| 18:21 | **imacutelittlebunni**: African Wild Dog (FR) | **julleeai**: Blazing Lion (FR), Siamese Cat (FR) |
+| 18:21 | **Hashshddifi**: Frost Dragon (FR), Spring Bunny Hood | **XxkfirxbushxX**: Lion Cub (MFR), Sheeeeep (MFR), Nessie (MFR) |
+| 18:21 | **aristonamar231**: Aurelicorn ×4, Matcha Cat ×2 | **Pusheen_unicorn118**: Fairy Bat Dragon (FR) ×2 |
+| 18:21 | **Chuuyyyaaaaa**: Strawberry Hatchlings, Fanghorn Tortoise (M) | **aristonamar231**: Aurelicorn |
+| 18:21 | **Potato124398**: Strawberry Shortcake Bat Dragon (NFR) | **sleepy_s0ren**: Hedgehog (FR), Drake (M) |
+| 18:21 | **DarkDissolve**: Fairy Bat Dragon (MFR), Pink Cat (FR) | **0021xv**: Parrot (FR) |
+| 18:21 | **Termovalorizzatore45**: Strawberry Shortcake Bat Dragon (FR), Cow (FR) | **minchik1n**: Rainbow Maker, Arctic Dusk Dragon (FR) |
+| 18:21 | **NASTOK5674**: Mini Pig (R), Mermicorn (FR), Arctic Fox (NR) | **bloodymedsss**: Evil Unicorn (FR) |
+| 18:21 | **LulusiaKoza123**: Cake Friend (M), Dancing Dragon (FR) | **Sonya73p**: Grim Dragon (FR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
