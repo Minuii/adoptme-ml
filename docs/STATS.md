@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 19:01 UTC by the scrape workflow._
+_Updated 2026-12-26 19:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 19:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 91,504 | 2026-12-26T19:01 |
-| elve | 46 | 103,078 | 2026-12-26T19:01 |
+| amvgg | 46 | 91,850 | 2026-12-26T19:11 |
+| elve | 46 | 103,659 | 2026-12-26T19:11 |
 
-## AMVGG completed trades: 228,661 total
+## AMVGG completed trades: 228,723 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 4,756 |
+| 2026-12-26 | 4,818 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 19:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:01 | **b3rrychiz**: Naughty Mistletroll (MFR) | **Paipapaprapaa**: Turtle (FR), Ride-A-Pet Potion ×2 |
-| 19:01 | **mistfulmemorie**: Chocolate Dutch Guinea Pig, Lebkuchilla, Kitty Biscuit, Ride-A-Pet Potion | **quinniaqila**: Tiny Whiskerpips (M) |
-| 19:01 | **HahaTigrica**: Koala (NFR) | **Kavai_Summer3**: Ride-A-Pet Potion ×2 |
-| 19:01 | **xdeklin**: Retired Egg ×8 | **GagaPapa114**: Admin Abuse Egg ×4 |
-| 19:01 | **oatsit**: Frost Fury (NFR), Pig (NR), Flamingo (R), Kangaroo (FR) ×3, Fairy Bat Dragon (FR), Peppermint Penguin (R), Peppermint Penguin, Crocodile (NR), Elephant (FR) ×2, Bird of Paradise (MR), Ride-A-Pet Potion | **kxil_008**: Frost Dragon (FR) |
-| 19:01 | **aksof11**: Cuddly Candle | **Zoescats111**: Pupcake |
-| 19:01 | **adoptme_lo811**: Water Walking Potion ×15 | **nutella_suchti16**: Cracked Egg |
-| 19:01 | **UpscaleBar**: Crow (FR), Cow (NFR), Goose (NFR), Strawberry Hatchlings ×2 | **PugpunterZev**: Giant Panda (FR), Cryptid (FR) ×2 |
-| 19:01 | **Hehayyudjdbbd**: Clumpty (N), Clumpty, Tegu (N) ×2, Tegu, Caramelgeist (N) | **Shizuko_Kat**: Cat (M) |
-| 19:01 | **xDevStryx**: Lava Wolf (MFR), Ice Wolf (MFR) | **kaktusijag**: Dalmatian (FR) |
-| 19:01 | **Doggylovertucker**: Candicorn (FR) | **Hiro_WEoeo**: Sheeeeep (FR), Tortoiseshell Guinea Pig (R), Ride-A-Pet Potion ×3 |
-| 19:01 | **JRowski2005**: Goose (NFR), Tuxedo Cat (N), Arctic Dusk Dragon (FR), Sweetheart Rat (MR), Rosy Maple Moth (MR), St Bernard (MR) | **Lemon_Sealion**: Aurelicorn ×13 |
-| 19:01 | **urfavasiancat01**: Ride-A-Pet Potion | **7ixiinn**: Pom Pom Lemming ×18 |
-| 19:01 | **02_Hxl**: Arctic Fox (FR), King Bee | **SoSo_Sonnixx**: Fly-A-Pet Potion ×6 |
-| 19:01 | **xXYoshikyXx**: Reindeer, Otter (NFR) | **KALEIGHTHEPANDA12**: Ezo Flying Squirrel (M) |
+| 19:06 | **splead565**: Fairy Bat Dragon (MFR), Fly-A-Pet Potion ×3 | **T1naturn3r**: Fairy Bat Dragon (M) |
+| 19:06 | **HeroShadow58003**: Strawberry Shortcake Bat Dragon (FR) | **minchik1n**: Munchkin Cat (NR), Arctic Fox (FR) |
+| 19:06 | **AMINO4KA7U**: Velocirooster | **SoyNoel11**: Chocolate Dutch Guinea Pig |
+| 19:06 | **nnoixz**: Angelic Mistletroll ×2 | **sophie_unicorn777**: Santasquatch |
+| 19:06 | **Youbrokemesilently**: Rain Hat, Blue Cat Ear Headphones | **nonooo1717**: Ride-A-Pet Potion |
+| 19:06 | **ferrofl7**: Glyptodon, Feesh, Black Kite, Narwhal, Ground Sloth, Ghost Wolf, Arctic Hare, Snowy Walrus | **xikell**: Ride-A-Pet Potion |
+| 19:06 | **itsGabriel_lucky682**: Snowy Cookie ×15 | **Aileensaltaccount13**: Ride-A-Pet Potion |
+| 19:06 | **meeeeowey2**: Dalmatian (R), Copycat (R), Fennec Fox (NFR), Bunny Stroller, Admin Vision Wings, 2022 Birthday Confetti Drape, Web Stroller, Strawberry Shortcake Bow | **MobproDo2**: Amethyst Penguin |
+| 19:06 | **FAYEeEeEe08**: Catte (M) | **SKPNBjaywon**: Munchkin Cat |
+| 19:06 | **Bomba333555777**: Mighty Haetyphoon Animated Sticker ×3, Gemstone Egg ×2 | **k0nz4x**: Polar Bear (R) |
+| 19:06 | **Meow_kiti01**: Ride-A-Pet Potion | **nhwbluelemon**: Snowy Walrus ×18 |
+| 19:06 | **ukieors7**: Arctic Reindeer (FR), Grim Dragon (R) | **zloebankas**: Dalmatian (FR) |
+| 19:06 | **Ddwkfmr**: Strawberry Penguin (R), Arctic Fox (R), Ride-A-Pet Potion | **Paipapaprapaa**: Albino Monkey (FR) |
+| 19:06 | **PurpleQueen_1021**: Cryptid (FR), Siamese Cat (NFR), S'mores Raccoon (NR) | **XxLovelyEvanxX**: Balloon Unicorn (FR) |
+| 19:06 | **N0t_3r1k**: Golden Lettuce, Ride-A-Pet Potion | **Adaria45**: Snowy Fox, Snowy Cookie, Snowy Walrus, Snowy Bear, Snowshoe Hare, Gingerbread Friend, Pom Pom Lemming, Teddy Bear Friend, Holly Moth, Ezo Flying Squirrel, Angelic Mistletroll |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
