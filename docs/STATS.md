@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 11:26 UTC by the scrape workflow._
+_Updated 2026-12-26 11:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 11:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 75,002 | 2026-12-26T11:26 |
-| elve | 46 | 84,240 | 2026-12-26T11:25 |
+| amvgg | 46 | 75,188 | 2026-12-26T11:30 |
+| elve | 46 | 84,285 | 2026-12-26T11:31 |
 
-## AMVGG completed trades: 226,275 total
+## AMVGG completed trades: 226,303 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 2,370 |
+| 2026-12-26 | 2,398 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 11:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:26 | **piyal2piyul**: Alpaca (R), Ride-A-Pet Potion, Fly-A-Pet Potion | **fayeandwho**: Strawberry Shortcake Bat Dragon (FR) |
-| 11:26 | **PrincessA1496**: Ride-A-Pet Potion ×5 | **imcool123pro**: Aussie Egg |
-| 11:26 | **KatsuTatsuya**: Evil Unicorn (FR), Crow (FR), Turtle (FR) | **Imbalacka**: Frost Dragon (FR), Ride-A-Pet Potion ×2 |
-| 11:26 | **pecrylover123**: Haetyphoon ×9 | **imcool123pro**: Fly-A-Pet Potion ×9 |
-| 11:26 | **chocoladka131107**: Haetyphoon | **imcool123pro**: Lebkuchilla ×2 |
-| 11:26 | **Aslie_17**: Traveling House | **afissamuzfirah**: Ride-A-Pet Potion |
-| 11:26 | **padrequibuloy**: Grim Dragon (R) | **adoptmelover12345183**: Strawberry Tortle |
-| 11:26 | **vikab_229**: Arctic Fox (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **realacckeira8v**: Turtle (R) |
-| 11:26 | **3uneo**: Unicorn (NFR) | **divinedollieee**: Spring Bunny Hood |
-| 11:26 | **ZuzaOnlyMy**: Burning Bunny (R) | **8enjineji**: Ride-A-Pet Potion |
-| 11:26 | **nokemon456**: Arctic Fox (R), Ride-A-Pet Potion ×3 | **hiwhat043**: Munchkin Cat (R) |
-| 11:26 | **dora_004**: Latte Kitsune, Ride-A-Pet Potion, Kitty Biscuit, Clockwork Mouse (M) | **eupfdiva**: Groundhog (R) |
-| 11:26 | **PrincessA1496**: Reindeer Dragon ×15 | **xXDreamqcloudsXx**: Spring Bunny Feet |
-| 11:21 | **Samir_1782**: 2022 Birthday Party Hat, Tiny Wings, Toaster Hat, Irish Water Spaniel (R), Pancake Stack | **1bleedsparkles**: Christmas Pudding Pup (MFR) |
-| 11:21 | **00020002000200024J**: Orchid Butterfly (FR) ×2 | **BabyBacon_PoorSad**: Candicorn (MFR) |
+| 11:30 | **alipolinax**: Moon Rabbit, Black-Footed Ferret ×2, Fire Foal ×4, Little Lamb (N), Oakee Knight ×2, Persian Cat | **Evelina22super**: Ride-A-Pet Potion |
+| 11:30 | **Mrs_tomat1**: Strawberry Hatchlings | **Str3amN0va2024**: Lebkuchilla ×8 |
+| 11:30 | **TheRataYTQueso2**: Fly-A-Pet Potion ×18 | **Nikito4ka_mm2**: Cow (FR) |
+| 11:30 | **Jayjaylovexxx1**: Pomeranian (M), Ride-A-Pet Potion ×2 | **Mula09717**: Pomeranian (MFR) |
+| 11:30 | **dannysniche**: Fairy Bat Dragon (MFR), Rain Cloud Hat | **Abaddon_Kisser666**: Chocolate Chip Bat Dragon (NFR), Rainbow Maker |
+| 11:30 | **cherryyz2008**: Ice Cream Cone Hat, Fly-A-Pet Potion ×2 | **zkxxai**: Aurelicorn |
+| 11:30 | **deadpo0l293**: Ride-A-Pet Potion ×4 | **lonelys0ul1**: Rose Dragon |
+| 11:30 | **alipolinax**: Respectful Mustache | **RealVeronnisaa**: Ride-A-Pet Potion |
+| 11:30 | **dunllx**: Copycat | **RBstela**: Ghost Bunny (N) |
+| 11:30 | **Yasya_228woman**: Crocodile (FR), Ride-A-Pet Potion ×8, Unicorn (N) | **dearlyhenry**: Siamese Cat |
+| 11:30 | **jypit0410j**: Dragonfruit Fox ×4, Dragonfruit Fox (N), Hyena (FR), Strawberry Penguin (FR) | **Dy1an9898**: Kangaroo (FR) |
+| 11:30 | **HahaTigrica**: Fly-A-Pet Potion ×9, Halloween Black Axe Guitar Accessory, Burnt Bites Bait, Admin Abuse Box | **divineproblem**: Elephant (FR) |
+| 11:30 | **pancakepandapal**: Owl (MFR), 2022 Birthday Party Hat, Frost Unicorn (R) | **OnlyMeNinik**: Blazing Lion (MFR) |
+| 11:30 | **lilliesautumn**: Harp Seal (MR), Ride-A-Pet Potion | **Zinaogzina**: Silly Duck (MR) |
+| 11:30 | **der_dummkopf32**: Evil Unicorn (NFR), Peppermint Penguin (NFR), Silverback Gorilla | **byrmalda5269**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
