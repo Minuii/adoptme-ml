@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 15:01 UTC by the scrape workflow._
+_Updated 2026-12-26 15:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 15:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 82,685 | 2026-12-26T15:01 |
-| elve | 46 | 92,917 | 2026-12-26T15:01 |
+| amvgg | 46 | 83,043 | 2026-12-26T15:11 |
+| elve | 46 | 93,587 | 2026-12-26T15:11 |
 
-## AMVGG completed trades: 227,270 total
+## AMVGG completed trades: 227,338 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 3,365 |
+| 2026-12-26 | 3,433 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 15:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:01 | **Gluminnn**: Aurelicorn | **Kitsune2287**: Jester Dragon (FR) ×2 |
-| 15:01 | **uck1ce**: Tiny Whiskerpips ×7, Snowy Cookie ×3 | **Kitsune2287**: Ride-A-Pet Potion |
-| 15:01 | **idktobehonestkj**: Pain au Chat ×12 | **Grblxi3**: Ride-A-Pet Potion ×2 |
-| 15:01 | **bretty_137**: Honey Badger (NR), Pig (FR) | **chase_ufficial1**: Frost Unicorn (NFR) |
-| 15:01 | **BaceluHa_iHelp**: Peppermint Penguin (R), Fairy Bat Dragon (FR), Arctic Fox (FR), Lion Cub, Christmas Pudding Pup, Turkey (NFR), Shrew (R) ×2, Hedgehog (FR) | **cayg1004**: Parrot (FR) |
-| 15:01 | **Realunbothrd**: Kangaroo (FR), Gemstone Egg | **peopleyyyy11**: Aurelicorn ×2 |
-| 15:01 | **xUnknown789**: Dragonfruit Fox, Zombie Wolf, Ride-A-Pet Potion, Kiwi Kiwi | **Alexguy1023**: Christmas Pudding Pup |
-| 15:01 | **hails2780**: Bat Dragon (FR) | **H0ra5**: Balloon Unicorn (FR), Giant Panda (NR), Goat (MFR) |
-| 15:01 | **donot_answerx**: Malaysian Tapir (M), Magpie (M), Angus Bull | **mambysx**: Malaysian Tapir (MR) |
-| 15:01 | **arina_1738**: Otter, Cat ×3, Dog, Ant, Fire Foal, Milk Choccybunny, 2026 Birthday Butterfly, Stygian Owl | **Shizuko_Kat**: Mochi Meow |
-| 15:01 | **fens46cdw**: Peppermint Penguin (FR), Cabbit (FR) | **Roger_Hi01x**: Hedgehog (FR) |
-| 15:01 | **Babyofy5**: Aurelicorn ×2, Golden Chow-Chow, Show Pony (M) | **LalayS2z**: Harp Seal (MFR) |
-| 15:01 | **likecutie23**: Lebkuchilla (N) | **Lowtraderwok**: Copycat |
-| 15:01 | **Jinv08**: Strawberry Hatchlings (FR), Candicorn (FR), Harp Seal ×3, Caramelgeist (M) | **SELVIS2027**: Mermicorn (FR) |
-| 15:01 | **he4rttws**: Rainbow Maker, Candyfloss Chick (FR) | **dirkjekaptijn**: Cryptid (FR) |
+| 15:11 | **dummydum5555**: Fly-A-Pet Potion ×2, Snowy Walrus ×3 | **Marwaxadoptme**: Tiny Whiskerpips (M) |
+| 15:11 | **lotusadmiration**: Siamese Cat (R), Aurelicorn, Ride-A-Pet Potion ×2 | **girlrobklo**: Chocolate Chip Bat Dragon (FR) |
+| 15:11 | **zephyrgoatt**: Water Moon Bear (R), Blossom Snake, Ringmaster Gibbon, Tan Chow-Chow ×2, Winter Doe, Monkey, Ermine, Narwhal, Indian Leopard ×2 | **Panci_Terbang33**: Fly-A-Pet Potion |
+| 15:11 | **Yumichu_Lovekisa**: Cow (FR), Toucan (NFR) | **THOLING1232**: Turtle (FR), Pig (FR) |
+| 15:11 | **pwupi_spwinkl**: Soulfire Animated Sticker | **r_vn08**: Angelic Mistletroll |
+| 15:11 | **TYTkuza23**: Fly-A-Pet Potion ×5 | **tishpretty**: Ride-A-Pet Potion ×9 |
+| 15:11 | **Kai_dump0**: Ancient Dragon, Alicorn, Golden Tortoise Beetle, Reindeer Dragon, Purrowl, Diamond Unicorn, Diamond Griffin | **yuni89**: Ride-A-Pet Potion |
+| 15:11 | **begobulego**: Strawberry Hatchlings (R), Cerberus (R) | **lillexoo_oo**: Yeti (MR) |
+| 15:06 | **phisho7is**: Ride-A-Pet Potion ×2 | **Yiju0225**: Pet Handler Pro Certificate |
+| 15:06 | **krytoutwix**: Frostbite Bear and Cub Animated Sticker, Mighty Haetyphoon Animated Sticker | **Trashgum8**: Ride-A-Pet Potion |
+| 15:06 | **martin_ag77**: Jacobin Pigeon (M) | **Miss_Hazelz33**: Ice Cream Truck |
+| 15:06 | **Shadx_1553**: Turtle (FR) ×10, Candicorn | **ImNotKesnielGaming**: Frost Dragon (FR) |
+| 15:06 | **sadmanjahin**: Teddy Bear Friend (M) | **dummydum5555**: Ride-A-Pet Potion |
+| 15:06 | **krishold3r**: Fly-A-Pet Potion, Candicorn (F) | **Lera_HikPik**: Aurelicorn, Strawberry Hatchlings |
+| 15:06 | **Gluminnn**: Fly-A-Pet Potion ×2 | **HoliviaGold**: Tiny Whiskerpips (M) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
