@@ -33,12 +33,12 @@ items = {key(it["name"]): it for it in site["items"]}
 checks = []
 
 
-def add(cid, title, bad, total, what, examples, warn_at=0, note="", info=False):
+def add(cid, title, bad, total, what, examples, warn_at=0, note="", info=False, summary=None):
     """bad / total = rows failing; warn when bad > warn_at. examples: short strings. info: a count to know about, never
     a pass or a fail (shown grey, left out of the pass count)."""
     status = "info" if info else "warn" if bad > warn_at else "ok"
     checks.append({"id": cid, "title": title, "status": status, "bad": bad, "total": total,
-                   "summary": f"{bad:,} of {total:,} {what}", "note": note, "examples": examples[:8]})
+                   "summary": summary or f"{bad:,} of {total:,} {what}.", "note": note, "examples": examples[:8]})
 
 
 def off(a, b):  # how far apart two positive values are, as a factor (1 = equal)
@@ -65,14 +65,16 @@ for h in (30, 7, 90):
         if x and x > 1.5:
             bad += 1
             ex.append(f'{r["name"]} {r["label"]}: model {float(r["value"]):g}, list {now_v:g}')
-    add(f"model_vs_list_{h}d", f"{h}-day forecast uses the list's value", bad, total,
-        "forecast rows are more than 1.5x off Elvebredd's value today", sorted(ex, key=len))
-    add(f"forecast_pets_{h}d", f"{h}-day forecast covers the usual pets", int(len(pets) < MIN_FC_PETS), 1,
-        f"forecasts cover fewer than {MIN_FC_PETS} pets ({len(pets)} pets)", [])
+    add(f"model_vs_list_{h}d", f"The {h}-day forecast starts from the right values", bad, total,
+        "forecasts start from a value far away from Elvebredd's value today", sorted(ex, key=len))
+    add(f"forecast_pets_{h}d", f"The {h}-day forecast covers enough pets", int(len(pets) < MIN_FC_PETS), 1,
+        "", [],
+        summary=f"It covers {len(pets)} pets. We expect at least {MIN_FC_PETS}.")
     asof = datetime.strptime(head.removeprefix("# as of ")[:10], "%Y-%m-%d").replace(tzinfo=timezone.utc)
     age = (now - asof).days
-    add(f"forecast_age_{h}d", f"{h}-day forecast is recent", int(age > 3), 1,
-        f"forecast files are over 3 days old (as of {asof.date()}, {age} days ago)", [])
+    add(f"forecast_age_{h}d", f"The {h}-day forecast is recent", int(age > 3), 1,
+        "", [],
+        summary=f"It was made on {asof:%d %B %Y}. We expect one from the last 3 days.")
 
 # 2. Same pet, two lists: in Frost Dragon units the lists should roughly agree. A pet 4x+ apart is usually a name
 #    matched to the wrong item, a list typo, or one list not updating that pet.
@@ -91,10 +93,10 @@ if fd:
             if x and x > 4:
                 ex.append((x, f'{it["name"]} {k}: Elvebredd {e:g}, amvgg {a:g} ({x:.1f}x apart in Frost Dragons)'))
     ex.sort(reverse=True)
-    add("lists_agree", "The two lists roughly agree", len(ex), pairs,
-        "pet variants (worth 1+ on Elvebredd) are 4x+ apart between the lists, in Frost Dragon units",
+    add("lists_agree", "The two lists roughly agree with each other", len(ex), pairs,
+        "pet versions are worth at least 4 times more on one list than on the other, counted in Frost Dragons",
         [s for _, s in ex], warn_at=max(10, pairs // 50),
-        note="Some disagreement is normal; a long or growing list, or a pet far apart on every variant, is worth a look.")
+        note="It's normal for the lists to disagree now and then. It only matters if there are many of these, or if every version of a pet is far apart.")
 
 # 3. Neon >= normal and mega >= neon on each list (same potion). Breaking it usually means a parsing or matching error.
 bad, total, ex = 0, 0, []
@@ -111,10 +113,12 @@ for it in items.values():
                     bad += 1
                     ex.append(f'{it["name"]} {"Elvebredd" if src == "E" else "amvgg"} {p}: normal {r:g}, neon {n:g}, mega {m:g}')
 add("kind_order", "Neon is worth more than normal, mega more than neon", bad, total,
-    "pet / potion combinations break that order on a list", ex, warn_at=5)
+    "times a list has it the other way round", ex, warn_at=5)
 
 # 4. The change log vs the list: a variant whose logged history doesn't end at today's value. The site falls back to its
 #    own snapshots for these, but the model has no such fallback, so this is the list of values it may have wrong.
+NAMES = {f"{a}-{b}": f"{x} {y}" for a, x in (("r", "normal"), ("n", "neon"), ("m", "mega"))
+         for b, y in (("fr", "fly ride"), ("f", "fly"), ("r", "ride"), ("np", "no potion"))} | {"v": "items without versions"}
 for src, name in (("E", "Elvebredd"), ("A", "amvgg")):
     per, ex = Counter(), []
     tot = Counter()
@@ -132,19 +136,21 @@ for src, name in (("E", "Elvebredd"), ("A", "amvgg")):
     ex.sort(reverse=True)
     bad = sum(per.values())
     # the model's own variants are the ones that matter; the rest are listed for information
-    shares = ", ".join(f"{k} {per[k] / tot[k]:.0%}" for k in sorted(tot, key=lambda k: -per[k] / tot[k]) if per[k])
-    add(f"log_vs_list_{src}", f"{name}'s change log ends at today's value", bad, sum(tot.values()),
-        "logged variants end more than 5% away from the list (share off, by variant: " + (shares or "none") + ")",
+    shares = ", ".join(f"{NAMES.get(k, k)} {per[k] / tot[k]:.0%}" for k in sorted(tot, key=lambda k: -per[k] / tot[k]) if per[k])
+    add(f"log_vs_list_{src}", f"The changes {name} published lead to today's value", bad, sum(tot.values()),
+        "value histories end more than 5% away from today's value, because some changes were never published "
+        "(" + (shares or "none") + ")",
         [s for _, s in ex], info=True,  # informational: most of these are known unlogged variants
-        note="Known: Elvebredd logs only some variants, and for many pets only one of the two normal ones; the model "
-             "skips the ones its log stopped following. Watch the neon / mega fly ride share: it should stay near 0."
+        note="We know about this. Elvebredd doesn't publish every version's changes, and for many pets only one of the two "
+             "normal ones. The forecast skips the versions it stopped publishing."
              if src == "E" else "")
-    for k in ("n-fr", "m-fr"):  # Elve: the model trusts these completely. amvgg: the 7-day forecast uses its log
+    FULL = {"n-fr": "neon fly ride pets", "m-fr": "mega fly ride pets"}
+    for k in FULL:  # Elve: the model trusts these completely. amvgg: the 7-day forecast uses its log
         if tot[k]:
-            add(f"log_vs_list_{src}_{k}", f"{name}'s log is complete for {k}", per[k], tot[k],
-                f"{k} log histories end more than 5% off the list", [s for _, s in ex if f" {k}:" in s],
+            add(f"log_vs_list_{src}_{k}", f"We have all of {name}'s changes for {FULL[k]}", per[k], tot[k],
+                f"{FULL[k][:-5]} histories end more than 5% away from today's value", [s for _, s in ex if f" {k}:" in s],
                 warn_at=max(3, tot[k] // 100) if src == "E" else tot[k] // 20,
-                note="" if src == "E" else "The 7-day forecast reads amvgg's log; the 30 and 90-day ones don't.")
+                note="" if src == "E" else "Only the 7-day forecast uses amvgg's changes.")
 
 # 5. Names in trade offers and completed trades that match no item on the site (a missing alias in NAME_ALIASES, or a
 #    new item one list doesn't have yet). Last 2 days.
@@ -181,14 +187,14 @@ for f in sorted((DATA / "trades").glob("*.jsonl")):
                 if key(i["name"]) not in items:
                     miss[i["name"]] += 1
 bad = sum(miss.values())
-add("names_match", "Item names in offers and trades are recognised", bad, seen,
-    f"item mentions in the last 2 days' offers and trades match no item on the site ({len(miss)} names)",
+add("names_match", "We recognise the items in offers and trades", bad, seen,
+    f"items in offers and trades from the last 2 days have a name we don't know ({len(miss)} different names)",
     [f"{n} ({c:,}x)" for n, c in miss.most_common(8)], warn_at=seen // 200)
 
 # 6. Two site items whose names match the same way (would merge data from different items).
 k2 = Counter(key(it["name"]) for it in site["items"])
 dup = [f"{k} ({c} items)" for k, c in k2.items() if c > 1]
-add("names_unique", "Every site item has its own name key", len(dup), len(k2), "name keys are shared by more than one item", dup)
+add("names_unique", "No two items are mixed up", len(dup), len(k2), "names belong to more than one item", dup)
 
 # 7. Values that can't be right: zero, negative, or not numbers.
 bad, total, ex = 0, 0, []
@@ -199,7 +205,7 @@ for it in items.values():
             if not isinstance(v, (int, float)) or v <= 0:
                 bad += 1
                 ex.append(f'{it["name"]} {src} {k}: {v!r}')
-add("values_positive", "All values are positive numbers", bad, total, "values are zero, negative or not numbers", ex)
+add("values_positive", "Every value is a real number above zero", bad, total, "values are zero, below zero or not a number", ex)
 
 # 8. The site shows what each list says: every value in data.json against the list's newest saved copy (0.1% tolerance).
 #    Catches build-side bugs the other checks can't see, because they read the site's own numbers (until 1 Dec, values
@@ -231,9 +237,9 @@ for src, folder, name, cols in (("E", "elve", "Elvebredd", ELVE_COL), ("A", "amv
         if not any(abs(v - x) <= x * 0.001 for x in xs):
             bad += 1
             ex.append(f'{it["name"]} {k}: site {v:g}, {name} {"/".join(f"{x:g}" for x in xs)}')
-    add(f"site_matches_{folder}", f"The site shows {name}'s values", bad, total,
-        f"values on the site differ from {name}'s newest saved list", ex,
-        note="The site is built from the same copy, so any difference is a bug in the site build.")
+    add(f"site_matches_{folder}", f"This site shows the same values as {name}", bad, total,
+        f"values on this site are different from {name}'s newest list", ex,
+        note="These should always be the same. If not, it's a mistake on our side.")
 
 # 9. How fresh the lists are in the site data (the collectors' own health check covers the raw data).
 for src, at in (("Elvebredd", site.get("elve_at")), ("amvgg", site.get("amvgg_at"))):
@@ -241,7 +247,8 @@ for src, at in (("Elvebredd", site.get("elve_at")), ("amvgg", site.get("amvgg_at
         t = datetime.fromisoformat(at.replace("Z", "+00:00"))
         t = t if t.tzinfo else t.replace(tzinfo=timezone.utc)
         hrs = (now - t).total_seconds() / 3600
-        add(f"fresh_{src.lower()}", f"{src}'s list is fresh", int(hrs > 3), 1, f"lists last checked over 3 hours ago ({hrs:.0f} h)", [])
+        add(f"fresh_{src.lower()}", f"{src}'s list is up to date", int(hrs > 3), 1, "", [],
+            summary=f"We last checked it {hrs:.1f} hours ago. That should never be more than 3 hours.")
 
 warn = [c for c in checks if c["status"] == "warn"]
 scored = [c for c in checks if c["status"] != "info"]

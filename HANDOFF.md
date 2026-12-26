@@ -63,6 +63,7 @@ Top level: the six programs the bot, the site build and Kaggle run by name (`scr
 - **Commit identity:** the repo uses the GitHub no-reply email. Don't commit with a personal email.
 - **Permissions:** Elvebredd's robots.txt disallows `/api`. Its head value manager (David) approved using the trade listings, and on 2026-12-01 up to 15x the original ~240 requests a day (3,600 a day; the bot makes ~3,300). Stay under that, and don't add new Elve `/api` collectors without asking. amvgg (Jung) allowed 3x the original load on 2026-12-05: at most ~1,150 offer-feed requests a day (4 pages per poll, 3 polls a run); its offers API has been behind a Cloudflare check since 5 Dec ~01:00 UTC, never try to get around it. playadopt.me is fine.
 - **Wording:** write "amvgg" in lowercase in everything people read (site, README); the user prefers it. Code names and these notes can stay as they are.
+- **Site text (user, 26 Dec):** everyday words a player knows and full short sentences that explain the number; no rows of fragments joined with "·", no model jargon (calls, precision, calibrated, variant, log). Fine print goes in a folded `help("How does this work?", ...)`.
 - **Site privacy:** the site shows aggregates and items only. No trader names or ids on the site (raw data in the repo is public, which the user accepted).
 - **Name matching:** always go through `scraper.item_key()` and `elve_canonical()`. Sites differ in case, accents, "The", and typos (`NAME_ALIASES`).
 - **Model universe:** only the 802 pets AMVGG also lists. Only 3 variants are predicted (default no potion, neon fly ride, mega fly ride), because Elve logs the other three unreliably.
@@ -95,6 +96,8 @@ used the looser scoring:
 Recall is low everywhere (the model calls few moves, but is right about half the time). **30 days is the chosen horizon.**
 
 ## Current state (2026-12-05)
+
+- **Site wording rewritten (26 Dec):** every page (log.md). Menu names changed: Offers -> Trade offers, Compare -> Trade calculator, Trades -> Completed trades, Stats & track record -> Forecast results & stats. Links (`#ads`, `#compare`, `#trades`, `#stats`) are the same; older notes here use the old names.
 
 - **Time filters (26 Dec):** the Offers and Trades tabs have a Time filter (last hour up to 7 days, 30 days on Trades, or custom From / To dates in the viewer's time zone), kept in the link. `timeRange()` in `site/index.html`. Without an item the Offers tab only holds about the last hour (`ads.json`), and says so. Item pages' Latest trades list every completed trade of the selected variant (or all variants), 20 at a time, with the same filter (`drawLatest()`); they load `trades.json` (2.5 MB zipped, growing ~1.7 MB a month) when the section comes near the screen: split it per item when that gets slow. So the Trades tab's code no longer hides much.
 

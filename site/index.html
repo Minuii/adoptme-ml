@@ -46,7 +46,8 @@ h1 { font: 400 clamp(28px, 4vw, 38px)/1.15 var(--serif); margin: 0; text-wrap: b
 h2 { font-size: 17px; font-weight: 600; margin: 0; }
 .lede { margin: 4px 0 0; color: var(--muted); max-width: 72ch; }
 .lede b { color: var(--fg); font-weight: 600; font-variant-numeric: tabular-nums; }
-.note { font-size: 13px; color: var(--muted); margin: 0; max-width: 75ch; line-height: 1.45; }
+.note { font-size: 14px; color: var(--muted); margin: 0; max-width: 72ch; line-height: 1.55; }
+th .dim { text-transform: none; font-weight: 400; } .help summary { cursor: pointer; color: var(--fg); font-weight: 500; width: fit-content; } .help p { margin: 8px 0 0; }
 .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
 .tabs::-webkit-scrollbar { display: none; }
 .tab { background: none; border: 0; border-bottom: 2px solid transparent; padding: 8px 12px; margin-bottom: -1px; color: var(--muted); cursor: pointer; white-space: nowrap; }
@@ -58,7 +59,7 @@ h2 { font-size: 17px; font-weight: 600; margin: 0; }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .label { font-size: 12px; color: var(--muted); letter-spacing: .02em; }
 .big { font: 400 30px/1.1 var(--serif); font-variant-numeric: tabular-nums; }
-.sub { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.sub { font-size: 13px; line-height: 1.45; color: var(--muted); font-variant-numeric: tabular-nums; }
 .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; }
 
 /* controls */
@@ -169,7 +170,7 @@ tr.click { cursor: pointer; } tr.click:hover td { background: var(--hover); }
 .der { color: var(--muted); text-decoration: underline dotted var(--faint); text-underline-offset: 3px; cursor: help; }
 .ref { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .acts .big { font-size: 22px; }
-.acts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 12px; }
+.acts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(195px, 100%), 1fr)); gap: 12px; }
 .meter { display: flex; height: 6px; border-radius: 3px; overflow: hidden; background: var(--grid); margin-top: 6px; }
 .meter i { display: block; }
 .browse-grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 24px; align-items: start; }
@@ -202,7 +203,7 @@ tr.click { cursor: pointer; } tr.click:hover td { background: var(--hover); }
 .card.fcon { border-color: var(--fg); }
 .rtrade { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: start; padding: 10px 0; border-bottom: 1px solid var(--line); }
 .rtrade:last-child { border-bottom: 0; }
-.rtrade .when { grid-column: 1 / -1; font-size: 12px; color: var(--muted); }
+.rtrade .when { grid-column: 1 / -1; font-size: 13px; color: var(--muted); }
 details { font-size: 13px; color: var(--muted); line-height: 1.5; }
 details ul { margin: 8px 0 0; padding-left: 18px; }
 /* compare */
@@ -369,21 +370,21 @@ footer a { color: var(--muted); }
 <body>
 <div class="shell">
 <aside class="side">
-  <a class="brand" href="#" aria-label="Adopt Me value tracker, home"><span><b>Adopt Me Values</b><small>amvgg · Elvebredd tracker</small></span></a>
+  <a class="brand" href="#" aria-label="Adopt Me value tracker, home"><span><b>Adopt Me Values</b><small>Values from amvgg and Elvebredd</small></span></a>
   <nav class="sidenav" role="tablist" aria-label="Pages">
     <div class="navgroup"><span class="navlabel">Market</span>
       <button class="tab" role="tab" data-tab="list"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Values</button>
       <button class="tab" role="tab" data-tab="updates"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>Value changes</button>
       <button class="tab" role="tab" data-tab="wanted"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Most wanted</button>
-      <button class="tab" role="tab" data-tab="ads"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4L3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg>Offers</button>
-      <button class="tab" role="tab" data-tab="compare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></svg>Compare</button>
-      <button class="tab" role="tab" data-tab="trades"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Trades</button>
+      <button class="tab" role="tab" data-tab="ads"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4L3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg>Trade offers</button>
+      <button class="tab" role="tab" data-tab="compare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></svg>Trade calculator</button>
+      <button class="tab" role="tab" data-tab="trades"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Completed trades</button>
     </div>
     <div class="navgroup"><span class="navlabel">Info</span>
       <button class="tab" role="tab" data-tab="journal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2zM4 19V5M9 7h7M9 11h5"/></svg>Journal</button>
     </div>
-    <div class="navgroup"><span class="navlabel">Model</span>
-      <button class="tab" role="tab" data-tab="stats"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V11M10 20V4M16 20v-8M2 20h20"/></svg>Stats &amp; track record</button>
+    <div class="navgroup"><span class="navlabel">Forecast</span>
+      <button class="tab" role="tab" data-tab="stats"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V11M10 20V4M16 20v-8M2 20h20"/></svg>Forecast results &amp; stats</button>
     </div>
   </nav>
   <div class="sidefoot" id="sidefoot"></div>
@@ -400,7 +401,7 @@ footer a { color: var(--muted); }
    <div class="browse-main">
     <div class="controls" id="filters">
       <label class="field grow"><span class="label">Search</span><input id="q" class="input" type="search" placeholder="Item name" autocomplete="off"></label>
-      <div class="field"><span class="label">List</span><div class="seg" data-key="src" role="group" aria-label="List">
+      <div class="field"><span class="label">Value list</span><div class="seg" data-key="src" role="group" aria-label="List">
         <button data-v="both">Both</button><button data-v="A">amvgg</button><button data-v="E">Elvebredd</button></div></div>
       <div class="field pet-only"><span class="label">Fly, Ride, Neon, Mega</span><div id="frnmSlot"></div></div>
       <label class="field"><span class="label">Category</span><select id="cat"></select></label>
@@ -408,10 +409,11 @@ footer a { color: var(--muted); }
       <label class="field"><span class="label">amvgg demand</span><select id="dem"><option value="">Any</option><option>High</option><option>Medium</option><option>Low</option></select></label>
       <label class="field list-only"><span class="label">Sort</span><select id="sort">
         <option value="val">Highest value</option><option value="low">Lowest value</option>
-        <option value="rise">Biggest rise (30 days)</option><option value="drop">Biggest drop (30 days)</option>
-        <option value="gap">amvgg vs Elve gap</option><option value="az">A to Z</option></select></label>
+        <option value="rise">Went up most in 30 days</option><option value="drop">Went down most in 30 days</option>
+        <option value="gap">Lists disagree the most</option><option value="az">A to Z</option></select></label>
     </div>
     <div class="status"><span id="count" aria-live="polite">Loading…</span><span id="when"></span></div>
+    <p class="note list-only">The small green or red number after a value is how much it changed in the last 30 days. A tag like ▲ 49% next to a pet's name is our forecast: a 49% chance that its Elvebredd value goes up 5% or more in the next 30 days (▼ means down).</p>
     <div class="tablewrap"><table id="tbl"></table></div>
     <button class="more" id="more" hidden>Show more</button>
    </div>
@@ -422,7 +424,7 @@ footer a { color: var(--muted); }
   <section class="page" id="item" hidden></section>
 
   <section class="page" id="compare" hidden>
-    <p class="note">Add items to each side to compare them on both lists. Use the F / R / N / M buttons on a row to change that pet's variant. Each list is totalled on its own scale.</p>
+    <p class="note">Put what you give on side A and what you get on side B. You'll see which side is worth more on each list. Tap F, R, N or M next to a pet to make it Fly, Ride, Neon or Mega.</p>
     <div class="sides" id="sides"></div>
     <div class="verdict" id="verdict"></div>
     <section class="section" id="cmpHist"></section>
@@ -430,31 +432,35 @@ footer a { color: var(--muted); }
 
   <section class="page" id="ads" hidden>
     <div class="controls">
-      <label class="field grow"><span class="label">Offering (they give)</span><input id="ag" class="input" type="search" placeholder="e.g. Frost Dragon" autocomplete="off"></label>
-      <label class="field grow"><span class="label">Looking for (they want)</span><input id="ak" class="input" type="search" placeholder="e.g. Shadow Dragon" autocomplete="off"></label>
-      <div class="field"><span class="label">Site</span><div class="seg" data-key="as" role="group" aria-label="Site">
+      <label class="field grow"><span class="label">They give</span><input id="ag" class="input" type="search" placeholder="e.g. Frost Dragon" autocomplete="off"></label>
+      <label class="field grow"><span class="label">They want</span><input id="ak" class="input" type="search" placeholder="e.g. Shadow Dragon" autocomplete="off"></label>
+      <div class="field"><span class="label">Trading site</span><div class="seg" data-key="as" role="group" aria-label="Site">
         <button data-v="both">Both</button><button data-v="A">amvgg</button><button data-v="E">Elvebredd</button></div></div>
-      <label class="field"><span class="label">Variant</span><select id="av"><option value="">Any</option><option value="r">Normal</option><option value="n">Neon</option><option value="m">Mega</option></select></label>
-      <label class="field"><span class="label">Potion</span><select id="ap"><option value="">Any</option><option value="fr">Fly Ride</option><option value="f">Fly</option><option value="r">Ride</option><option value="np">No Potion</option></select></label>
-      <div class="field"><span class="label">Value with</span><div class="seg" data-key="al" role="group" aria-label="Value with">
+      <label class="field"><span class="label">Neon or Mega</span><select id="av"><option value="">Any</option><option value="r">Normal</option><option value="n">Neon</option><option value="m">Mega</option></select></label>
+      <label class="field"><span class="label">Fly or Ride</span><select id="ap"><option value="">Any</option><option value="fr">Fly Ride</option><option value="f">Fly</option><option value="r">Ride</option><option value="np">No Potion</option></select></label>
+      <div class="field"><span class="label">Use values from</span><div class="seg" data-key="al" role="group" aria-label="Value with">
         <button data-v="A">amvgg</button><button data-v="E">Elvebredd</button></div></div>
-      <label class="field"><span class="label">Deal</span><select id="adeal"><option value="">Any</option><option value="over">Overpays 5%+</option><option value="real">Overpays 5–100% (hide bait)</option>
-        <option value="fair">Fair (within 5%)</option><option value="under">Asks for 5%+ more</option><option value="valued">Can be valued</option></select></label>
-      <label class="field"><span class="label">Worth at least</span><input id="amin" class="input" type="number" min="0" step="any" inputmode="decimal" placeholder="Any"></label>
+      <label class="field"><span class="label">Is it a good deal?</span><select id="adeal"><option value="">Any</option><option value="over">They overpay</option><option value="real">They overpay (hide likely scams)</option>
+        <option value="fair">Fair trade</option><option value="under">They want more than they give</option><option value="valued">Any offer we can value</option></select></label>
+      <label class="field"><span class="label">They give at least</span><input id="amin" class="input" type="number" min="0" step="any" inputmode="decimal" placeholder="Any"></label>
       <label class="field"><span class="label">Time</span><select id="at"><option value="">Any time</option><option value="1">Last hour</option><option value="6">Last 6 hours</option><option value="24">Last 24 hours</option>
         <option value="72">Last 3 days</option><option value="168">Last 7 days</option><option value="c">Custom dates</option></select></label>
       <label class="field" hidden><span class="label">From</span><input id="af" class="input" type="date"></label>
       <label class="field" hidden><span class="label">To</span><input id="au" class="input" type="date"></label>
-      <label class="field"><span class="label">Sort</span><select id="asort"><option value="new">Newest</option><option value="over">Overpay, most %</option>
-        <option value="overv">Overpay, most value</option><option value="ask">Asks most extra %</option><option value="big">Biggest offers</option></select></label>
+      <label class="field"><span class="label">Sort</span><select id="asort"><option value="new">Newest</option><option value="over">Biggest overpay in %</option>
+        <option value="overv">Biggest overpay in value</option><option value="ask">Wants the most extra</option><option value="big">Biggest offers</option></select></label>
     </div>
     <div class="status"><span id="adcount" aria-live="polite">Loading…</span><span id="adwhen"></span></div>
     <div class="agwrap">
-      <div class="ag-head" aria-hidden="true"><span>Looking for</span><span>Offering</span><span>Deal</span><span>Posted</span></div>
+      <div class="ag-head" aria-hidden="true"><span>They want</span><span>They give</span><span>Is it fair?</span><span>Posted</span></div>
       <div class="adlist" id="adlist"></div>
     </div>
     <button class="more" id="admore" hidden>Show more</button>
-    <p class="note">The newest offers (trade listings) from the amvgg and Elvebredd trade centres. Type or pick an item name in "Offering" or "Looking for" to see that item's offers from the last 30 days (a poster listing the same offer again the same day counts once; on busy days the site keeps 100 of them, spread over the day). The Time filter uses when an offer was posted; without an item name only about the last hour is loaded. They're collected every 15 minutes, and the site picks them up right after, so the newest is at most about 20 minutes old. Trader names are left out. "Offering" is what the poster gives; "Wants" is what they ask for. Values come from the list you pick. If that list doesn't carry an item, or the offer asks for something like "Add", the offer can't be valued.</p>
+    <details class="note help"><summary>How does this work?</summary>
+      <p>These are trade offers people posted on amvgg and Elvebredd. "They give" is what the person would trade away, and "They want" is what they ask for. We never show who posted an offer.</p>
+      <p><b>To see older offers,</b> pick an item in "They give" or "They want". You then get that item's offers from the last 30 days. Without an item you only see the newest ones, from about the last hour or two. Popular items get too many offers to keep them all, so we keep 100 a day, spread over the day.</p>
+      <p><b>Fair, overpay or not:</b> we add up both sides with the value list you pick. A gap under 5% counts as fair. If an item isn't on that list, or the person asks for something like "Add", we can't value the offer.</p>
+      <p>New offers show up here within about 20 minutes. If someone posts the same offer again on the same day, it counts once when you look up an item.</p></details>
   </section>
 
   <section class="page" id="trades" hidden>
@@ -466,58 +472,63 @@ footer a { color: var(--muted); }
     <div id="tbody" hidden>
       <div class="controls">
         <label class="field grow"><span class="label">Item</span><input id="tq" class="input" type="search" placeholder="e.g. Frost Dragon" autocomplete="off"></label>
-        <label class="field grow"><span class="label">Traded for (optional)</span><input id="tf" class="input" type="search" placeholder="e.g. Shadow Dragon" autocomplete="off"></label>
-        <div class="field"><span class="label">Value with</span><div class="seg" data-key="al" role="group" aria-label="Value with">
+        <label class="field grow"><span class="label">Traded for this item (optional)</span><input id="tf" class="input" type="search" placeholder="e.g. Shadow Dragon" autocomplete="off"></label>
+        <div class="field"><span class="label">Use values from</span><div class="seg" data-key="al" role="group" aria-label="Value with">
           <button data-v="A">amvgg</button><button data-v="E">Elvebredd</button></div></div>
         <label class="field"><span class="label">Time</span><select id="tt"><option value="">Any time</option><option value="1">Last hour</option><option value="6">Last 6 hours</option><option value="24">Last 24 hours</option>
         <option value="72">Last 3 days</option><option value="168">Last 7 days</option><option value="720">Last 30 days</option><option value="c">Custom dates</option></select></label>
       <label class="field" hidden><span class="label">From</span><input id="tdf" class="input" type="date"></label>
       <label class="field" hidden><span class="label">To</span><input id="tdu" class="input" type="date"></label>
-      <label class="field"><span class="label">Sort</span><select id="tsort"><option value="new">Newest</option><option value="big">Biggest trades</option><option value="lop">Most lopsided</option></select></label>
+      <label class="field"><span class="label">Sort</span><select id="tsort"><option value="new">Newest</option><option value="big">Biggest trades</option><option value="lop">Most unfair trades</option></select></label>
       </div>
       <div class="status"><span id="tcount" aria-live="polite">Loading…</span><span id="twhen"></span></div>
       <div class="agwrap">
-        <div class="ag-head" aria-hidden="true"><span>One side</span><span>Other side</span><span>Deal</span><span>Seen</span></div>
+        <div class="ag-head" aria-hidden="true"><span>First trader gave</span><span>Second trader gave</span><span>Was it fair?</span><span>When</span></div>
         <div class="adlist" id="tlist"></div>
       </div>
       <button class="more" id="tmore" hidden>Show more</button>
-      <p class="note">Every completed trade on amvgg's trade page since 11 Nov 2026, items only (trader names are left out). The Time filter uses when the site first saw a trade, usually within 5 to 15 minutes of it. Values are today's, from the list you pick.</p>
+      <details class="note help"><summary>How does this work?</summary>
+        <p>These are trades that were really completed on amvgg, saved since 11 November 2026. We never show who traded.</p>
+        <p>The time is when we first saw the trade, usually 5 to 15 minutes after it happened. The values are today's, not the ones from the day of the trade, so an old trade can look unfair just because a value changed since.</p></details>
     </div>
   </section>
 
   <section class="page" id="wanted" hidden>
     <div class="controls">
       <label class="field grow"><span class="label">Search</span><input id="wq" class="input" type="search" placeholder="Item name" autocomplete="off"></label>
-      <div class="field"><span class="label">Site</span><div class="seg" data-key="ws" role="group" aria-label="Site">
+      <div class="field"><span class="label">Trading site</span><div class="seg" data-key="ws" role="group" aria-label="Site">
         <button data-v="both">Both</button><button data-v="A">amvgg</button><button data-v="E">Elvebredd</button></div></div>
       <label class="field"><span class="label">Category</span><select id="wc"></select></label>
-      <label class="field"><span class="label">Variant</span><select id="wv"><option value="">Any</option><option value="r">Normal</option><option value="n">Neon</option><option value="m">Mega</option></select></label>
-      <label class="field"><span class="label">Potion</span><select id="wp"><option value="">Any</option><option value="fr">Fly Ride</option><option value="f">Fly</option><option value="r">Ride</option><option value="np">No Potion</option></select></label>
-      <label class="field"><span class="label">Sort</span><select id="wsort"><option value="want">Most wanted</option><option value="ratio">Wanted more than offered</option><option value="off">Most offered</option></select></label>
+      <label class="field"><span class="label">Neon or Mega</span><select id="wv"><option value="">Any</option><option value="r">Normal</option><option value="n">Neon</option><option value="m">Mega</option></select></label>
+      <label class="field"><span class="label">Fly or Ride</span><select id="wp"><option value="">Any</option><option value="fr">Fly Ride</option><option value="f">Fly</option><option value="r">Ride</option><option value="np">No Potion</option></select></label>
+      <label class="field"><span class="label">Sort</span><select id="wsort"><option value="want">Most wanted</option><option value="ratio">Hardest to find (wanted, rarely offered)</option><option value="off">Most offered</option></select></label>
     </div>
     <div class="status"><span id="wcount" aria-live="polite">Loading…</span><span id="wwhen"></span></div>
     <div class="tablewrap"><table id="wtbl"></table></div>
     <button class="more" id="wmore" hidden>Show more</button>
-    <p class="note">How often each item (each pet variant on its own row) was asked for in trade offers on amvgg and Elvebredd over the last 7 days, against how often it was offered. A pet is counted once per offer. The two sites are sampled at different rates, so with "Both" the ranking uses each site's share (mentions per 1,000 offers collected there), averaged. "Wanted more than offered" only ranks items with at least 10 mentions.</p>
+    <details class="note help"><summary>How does this work?</summary>
+      <p>We go through the trade offers posted on amvgg and Elvebredd in the last 7 days. For every item we count how often people ask for it and how often they offer it. The same person counts once per day.</p>
+      <p>Neon, Mega, Fly and Ride versions of a pet each get their own row.</p>
+      <p>We don't collect the same number of offers from both sites. So when you pick "Both", we first work out how common the item is on each site and then take the average. That way the bigger site doesn't decide everything. "Hardest to find" leaves out items that came up fewer than 10 times.</p></details>
   </section>
 
   <section class="page" id="stats" hidden>
     <section class="section" id="record"></section>
-    <div class="kpis" id="kpis"></div>
+    <section class="section"><h2>What we have collected so far</h2><div class="kpis" id="kpis"></div></section>
     <section class="section">
-      <h2>Value changes per month</h2>
+      <h2>How many values change each month</h2>
       <div class="legend toggles" id="monthly-legend"><button type="button" data-s="E" aria-pressed="true" title="Show or hide this line"><i style="background:var(--elve)"></i>Elvebredd</button><button type="button" data-s="A" aria-pressed="true" title="Show or hide this line"><i style="background:var(--amvgg)"></i>amvgg</button></div>
       <div class="chart" id="monthly"></div>
-      <p class="note">One change is one variant of one item moving (for example Frost Dragon, neon fly ride). Elvebredd's history goes back to September 2023; amvgg's starts in June 2026.</p>
+      <p class="note">If the Neon Fly Ride Frost Dragon gets a new value, that counts as one change. We have Elvebredd's changes since September 2023 and amvgg's since June 2026.</p>
     </section>
     <section class="section">
-      <h2>Completed trades collected per hour</h2>
+      <h2>Completed trades per hour</h2>
       <div class="chart" id="hourly"></div>
-      <p class="note">The collector checks amvgg's completed trades every 15 minutes. The page only holds the last 15–30 minutes of trades, so a missed run leaves a dip.</p>
+      <p class="note">We check amvgg for new completed trades every few minutes. A sudden gap usually means one of our checks was missed, not that people stopped trading.</p>
     </section>
     <section class="section" id="mosttraded"></section>
     <section class="section" id="topother"></section>
-    <section class="section"><h2>Most often revalued, last 90 days</h2><div class="tablewrap"><table id="busy"></table></div></section>
+    <section class="section"><h2>Values that changed most often in the last 90 days</h2><div class="tablewrap"><table id="busy"></table></div></section>
     <section class="section" id="checks"></section>
   </section>
 
@@ -531,10 +542,11 @@ footer a { color: var(--muted); }
   <details>
     <summary>Where this data comes from</summary>
     <ul>
-      <li>Elvebredd: the full value list, and every change on elvebredd.com/value-updates since September 2023.</li>
-      <li>amvgg: the full value list (pets and every other category), and its value-updates feed since 2 June 2026.</li>
-      <li>Completed trades: amvgg.com/trades/completed, checked every 15 minutes.</li>
-      <li>The two lists use different scales, so compare an item's value within one list.</li>
+      <li><b>Elvebredd:</b> its full value list, and every value change it has published since September 2023.</li>
+      <li><b>amvgg:</b> its full value list, and every value change it has published since 2 June 2026.</li>
+      <li><b>Completed trades:</b> amvgg's page of completed trades, which we check every few minutes.</li>
+      <li><b>Trade offers:</b> the offers people post on amvgg and Elvebredd.</li>
+      <li>The two lists don't use the same numbers, so only compare an item with others on the same list.</li>
     </ul>
   </details>
   <footer><span id="credits">Values from <a href="https://amvgg.com" rel="noopener">amvgg</a> and <a href="https://elvebredd.com" rel="noopener">Elvebredd</a>; pictures and item facts from <a href="https://www.playadopt.me/discover" rel="noopener">playadopt.me</a> (houses from amvgg). Not affiliated with Adopt Me, Uplift Games, amvgg or Elvebredd.</span> · <a href="https://github.com/Minuii/adoptme-ml" rel="noopener">Source on GitHub</a></footer>
@@ -624,6 +636,10 @@ function h(tag, attrs = {}, ...kids) {
 }
 const fmt = v => v == null ? "—" : v >= 1000 ? Math.round(v).toLocaleString() : (+(+v).toPrecision(4)).toLocaleString(undefined, { maximumFractionDigits: 4 });
 const pctTxt = p => p == null ? "" : (p = Math.abs(p) < .05 ? 0 : p, (p > 0 ? "+" : p < 0 ? "−" : "") + Math.abs(p).toFixed(Math.abs(p) < 10 ? 1 : 0) + "%");
+// a change as words: "Up 9.1% in 30 days"
+const moveTxt = (p, when) => Math.abs(p) < .05 ? `No change ${when}` : `${p > 0 ? "Up" : "Down"} ${pctTxt(p).slice(1)} ${when}`;
+// a folded explanation: help("How does this work?", "paragraph", ["parts", node], ...)
+const help = (title, ...ps) => h("details", { class: "note help" }, h("summary", {}, title), ps.filter(Boolean).map(p => h("p", {}, p)));
 const pctCls = p => p == null || Math.abs(p) < .05 ? "flat" : p > 0 ? "up" : "down";
 const ts = t => Date.parse(t + "Z");
 // name search: a full item name ("candy cane") matches only that item; anything else matches names containing it ("dragon")
@@ -691,9 +707,9 @@ function change(it, s, days = 30, k = vkey(it)) {
 function noChangeWhy(it, s, k = vkey(it)) {
   const { hst, now } = histFor(it, s, k);
   if (!complete(hst, now)) return s === "A" && isPet(it) && !k.endsWith("-fr")
-    ? "amvgg only logs fly ride changes, so there is no change history for this variant."
-    : `${SRC[s]}'s change log for this variant doesn't end at today's value (some changes weren't logged), so the 30-day change is unknown.`;
-  return `The history for this variant doesn't reach back 30 days yet, or a change in that window wasn't logged.`;
+    ? "amvgg only publishes changes for the fly ride version, so we don't know how this one moved."
+    : `Some of ${SRC[s]}'s changes to this version were never published, so we don't know how it moved in the last 30 days.`;
+  return `We don't have 30 full days of history for this one yet.`;
 }
 // Frost Dragon (fly ride) as a common unit: the two lists use different scales, but "how many Frost Dragons" compares across both
 const REF_NAME = "Frost Dragon", REF_K = "r-fr";
@@ -707,7 +723,7 @@ const refTxt = x => {  // 2 significant digits, so a cheap item isn't "≈ 0" (C
 };
 // amvgg lists ride / fly / no-potion values for only a few pets; the rest are calculated from the fly ride value
 const derived = (it, s, k = vkey(it)) => s === "A" && (it.Ad || []).includes(k);
-const DERIVED_TIP = "Calculated, not listed: amvgg works this out from the fly ride value with its potion multipliers.";
+const DERIVED_TIP = "amvgg doesn't set this value by hand. It works it out from the fly ride value.";
 const sources = () => S.src === "both" ? ["A", "E"] : [S.src];
 const demandOf = (it, k = vkey(it)) => (it.demand || {})[k];
 const matches = it => (S.cat === "all" || it.cat === S.cat) && (!S.q.trim() || nameHit(it.name, S.q.trim().toLowerCase())) &&
@@ -826,7 +842,7 @@ const variantTxt = it => isPet(it) ? `${VAR[S.var]} ${POT[S.pot]}` : it.cat;
 function listHead() {
   const srcs = sources();
   return h("thead", {}, h("tr", {}, h("th", { class: "icocell" }), h("th", {}, "Item"),
-    srcs.map(s => h("th", { class: "num" }, SRC[s], h("span", { class: "dim hide-sm" }, " · 30d"))),
+    srcs.map(s => h("th", { class: "num" }, SRC[s], h("div", { class: "dim hide-sm" }, "and 30-day change"))),
     S.src !== "E" ? h("th", { class: "hide-sm" }, "Demand") : null));
 }
 // the 30-day call as a small chip next to the name (only "likely up" / "likely down"), and only when the model calls
@@ -836,8 +852,8 @@ function outlookChip(it) {
   const f = FC && (FC.items || {})[it.name], k = `${S.var}-${S.pot}`, c = f && f[k];
   if (!c || c[2] === "flat") return null;
   const up = c[2] === "up", p = up ? c[0] : c[1], bt = FC.backtest || {};
-  return h("span", { class: "oc " + (up ? "up" : "down"), title: `30-day forecast, ${FC_KEYS[k]}: ${pctOf(FC, p, `a 5%+ ${up ? "rise" : "drop"}`)} on Elvebredd (as of ${FC.asof}). ` +
-      (FC.calibrated ? "That is how often calls with this model score came true in tests." :
+  return h("span", { class: "oc " + (up ? "up" : "down"), title: `Our 30-day forecast for the ${FC_KEYS[k]} version: ${pctOf(FC, p, `its Elvebredd value going ${up ? "up" : "down"} 5% or more`)}. ` +
+      (FC.calibrated ? "That is how often similar predictions came true in tests." :
         bt.months ? `In tests, "likely ${up ? "up" : "down"}" calls came true ${pc(up ? bt.up_precision : bt.down_precision)} of the time.` : "") },
     `${up ? "▲" : "▼"} ${pc(p)}`);
 }
@@ -859,13 +875,13 @@ function listRow(it) {
 }
 // ---- Value changes table ----
 function feedHead() {
-  return h("thead", {}, h("tr", {}, h("th", {}, "When (UTC)"), h("th", {}, "List"), h("th", { class: "icocell hide-sm" }), h("th", {}, "Item"),
-    h("th", { class: "num hide-sm" }, "Old"), h("th", { class: "num" }, "New"), h("th", { class: "num" }, "Change")));
+  return h("thead", {}, h("tr", {}, h("th", {}, "When"), h("th", {}, "List"), h("th", { class: "icocell hide-sm" }), h("th", {}, "Item"),
+    h("th", { class: "num hide-sm" }, "Old value"), h("th", { class: "num" }, "New value"), h("th", { class: "num" }, "Change")));
 }
 function feedRow([t, it, s, old, now]) {
   const p = (now - old) / old * 100;
   return h("tr", { class: "click", onclick: () => openItem(it) },
-    h("td", { style: "white-space:nowrap" }, t.slice(0, 10), h("span", { class: "dim hide-sm" }, " " + t.slice(11, 16))),
+    h("td", { style: "white-space:nowrap" }, dateTxt(t), h("span", { class: "dim hide-sm" }, " " + new Date(ts(t)).toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" }))),
     h("td", {}, h("span", { class: "pill " + s }, SRC[s])),
     h("td", { class: "icocell hide-sm" }, icon(it)),
     h("td", {}, h("div", { class: "nm" }, it.name), h("div", { class: "dim" }, variantTxt(it))),
@@ -922,13 +938,14 @@ function drawItem() {
   const nowCell = s => {
     const v = value(it, s), p = change(it, s), p365 = change(it, s, 365), d = s === "A" ? demandOf(it) : null;
     const isRef = it.name === REF_NAME && vkey(it) === REF_K;
-    return h("div", {}, h("span", { class: "label" }, `${SRC[s]} value now`),
+    return h("div", {}, h("span", { class: "label" }, `${SRC[s]} value`),
       h("span", { class: "big", style: `color:${COL[s]}` }, Object.keys(it[s]).length ? fmt(v) : "—",
-        v != null && derived(it, s) ? h("span", { class: "der", title: DERIVED_TIP, style: "font-size:13px;margin-left:6px;font-family:var(--sans)" }, "calculated") : null),
-      h("span", { class: "sub" }, !Object.keys(it[s]).length ? "not on this list" : v == null ? "not listed for this variant"
-        : [p != null ? `30d ${pctTxt(p)}` : "30d –", p365 != null ? `1y ${pctTxt(p365)}` : "", d ? `demand ${d}` : ""].filter(Boolean).join(" · ")),
-      v != null ? h("span", { class: "ref", title: "Frost Dragon (fly ride) is the yardstick: it compares across both lists, which use different scales." },
-        isRef ? "The yardstick: 1 Frost Dragon (FR)" : refTxt(inRef(v, s))) : null);
+        v != null && derived(it, s) ? h("span", { class: "der", title: DERIVED_TIP, style: "font-size:13px;margin-left:6px;font-family:var(--sans)" }, "worked out") : null),
+      v == null ? h("span", { class: "sub" }, !Object.keys(it[s]).length ? "This item isn't on this list" : "This version isn't on the list")
+        : [p != null ? h("span", { class: "sub " + pctCls(p) }, moveTxt(p, "in 30 days")) : h("span", { class: "sub", title: noChangeWhy(it, s), style: "cursor:help" }, "30-day change not known"),
+          p365 != null ? h("span", { class: "sub " + pctCls(p365) }, moveTxt(p365, "in a year")) : null, d ? h("span", { class: "sub" }, `Demand: ${d}`) : null],
+      v != null ? h("span", { class: "ref", title: "The two lists use different numbers. Counting in Fly Ride Frost Dragons lets you compare them." },
+        isRef ? "We measure other items against this one" : refTxt(inRef(v, s)).replace("≈ less", "Worth less").replace("≈", "Worth about")) : null);
   };
   const table = s => !pet || !Object.keys(it[s]).length ? null : h("div", { class: "tablewrap" }, h("table", { class: "vt" },
     h("thead", {}, h("tr", {}, h("th", {}, SRC[s]), Object.values(POT).map(l => h("th", { class: "num" }, l)))),
@@ -939,25 +956,21 @@ function drawItem() {
           der ? h("span", { class: "der", title: DERIVED_TIP }, fmt(it[s][k])) : fmt(it[s][k]));
       })))),
     s === "A" && (it.Ad || []).length ? h("caption", { class: "note", style: "caption-side:bottom;text-align:left;padding-top:6px" },
-      "Dotted values are calculated by amvgg from the fly ride value, not listed separately.") : null));
-  const activity = h("section", { class: "section" }, h("h2", {}, "Trading activity"), h("p", { class: "empty" }, "Loading…"));
+      "amvgg doesn't set the dotted values by hand. It works them out from the fly ride value.") : null));
+  const activity = h("section", { class: "section" }, h("h2", {}, "What traders are doing"), h("p", { class: "empty" }, "Loading…"));
   const latest = h("section", { class: "section" });  // order: trading activity, value histories, then the latest trades
   const outlook = pet ? h("section", { class: "section" }) : null;
   const charts = ["E", "A"].map(s => {
     const el = h("div", { class: "chart" }), sum = h("div", { class: "hrsum" });
-    return [h("section", { class: "section" }, h("h2", {}, `${SRC[s]} value history`), sum, el, table(s)), () => historyChart(el, it, s, sum)];
+    return [h("section", { class: "section" }, h("h2", {}, `Value history on ${SRC[s]}`), sum, el, table(s)), () => historyChart(el, it, s, sum)];
   });
   const demEl = h("div", { class: "chart" }), demSum = h("div", { class: "hrsum" });
-  const demHelp = h("details", { class: "note" }, h("summary", {}, "How to read this?"),
-    h("p", {}, h("b", {}, "Lines moving together: "), "the pet is getting more (or less) attention, but buyers and sellers stay in balance, " +
-      "so its value usually holds. The gap between the lines matters more than their height."),
-    h("p", {}, h("b", {}, "Lines splitting apart: "), "the balance is shifting. Wanted up and offered down means people are holding on to it, " +
-      "which often comes before a rise. Offered up and wanted down means people are dumping it, which often comes before a drop."),
-    h("p", {}, "Compare with the pet's usual gap (popular pets are always wanted more), and look for a split that lasts 3–4 weeks, not one spike. " +
-      "Day shows the newest moves but is noisy (weekends differ, one busy trader shows up); Week smooths that out. " +
-      "% is a share of all offers, so a big new release can pull every other pet down for a while. " +
-      "A hint, not a promise: the forecast model already uses this, and it helps only a little."));
-  charts.push([h("section", { class: "section" }, h("h2", {}, "Wanted vs offered"), demSum, demEl, demHelp), () => demandChart(demEl, it, demSum)]);
+  const demHelp = help("How do I read this chart?",
+    [h("b", {}, "The green line is how much people want it, the red line is how much they offer it. "), "Popular pets are almost always wanted more than offered, so look at how the gap changes, not at how high the lines are."],
+    [h("b", {}, "If the lines move together, "), "the pet is just getting more or less attention. Its value usually stays about the same."],
+    [h("b", {}, "If more people want it and fewer offer it, "), "owners are holding on to it. That often comes before a rise. If more people offer it and fewer want it, they are trying to get rid of it, which often comes before a drop."],
+    "Look for a change that lasts 3 to 4 weeks. One spike can come from a weekend or a single busy trader, and a big new release can push every other pet down for a while. This is a hint, not a promise.");
+  charts.push([h("section", { class: "section" }, h("h2", {}, "How many people want it, and how many offer it"), demSum, demEl, demHelp), () => demandChart(demEl, it, demSum)]);
   const rangeBar = h("section", { class: "section hrbar", "aria-label": "Value history range" });
   const redraw = hrRedraw = () => { save(); drawRangeBar(rangeBar, redraw); charts.forEach(c => c[1]()); };
   box.replaceChildren(
@@ -966,18 +979,19 @@ function drawItem() {
       h("div", { class: "itemimg" }, it.img ? h("img", { src: it.img, alt: it.name, referrerpolicy: "no-referrer", onerror: e => e.target.replaceWith("No picture") }) : "No picture"),
       h("div", { class: "iteminfo" },
         h("div", { class: "itemname" }, h("h2", {}, (pet && S.var !== "r" ? VAR[S.var] + " " : "") + it.name), badges(it)),
-        h("span", { class: "sub" }, [it.rarity && it.rarity[0].toUpperCase() + it.rarity.slice(1), it.cat !== "pets" && it.cat, it.origin, pet && POT[S.pot]].filter(Boolean).join(" · ")),
+        h("span", { class: "sub" }, `${it.rarity ? it.rarity[0].toUpperCase() + it.rarity.slice(1) + " " : ""}${it.cat === "pets" ? "pet" : `item (${it.cat})`}${it.origin ? ` from ${it.origin}` : ""}.`.replace(/^./, c => c.toUpperCase()),
+          pet ? ` You're looking at the ${keyTxt(it, `${S.var}-${S.pot}`)} version. Tap the letters to change it.` : ""),
         pet ? frnm() : null,
         h("div", { class: "vals" }, nowCell("E"), nowCell("A")),
-        h("div", { class: "cmpadd" }, h("span", { class: "label" }, "Compare:"),
+        h("div", { class: "cmpadd" }, h("span", { class: "label" }, "Trade calculator:"),
           ["ca", "cb"].map((sd, n) => h("button", { class: "btn", onclick: () => { addTo(sd, it, pet ? `${S.var}-${S.pot}` : "v"); S.item = ""; S.tab = "compare"; scrollTo(0, 0); render(); } },
-            `Add to side ${"AB"[n]}`)), h("button", { class: "btn", onclick: () => openEntry(it) }, "Journal entry")))),
+            `Add to side ${"AB"[n]}`)), h("button", { class: "btn", onclick: () => openEntry(it) }, "About this item")))),
     outlook || "",
     activity,
     rangeBar,
     ...charts.map(c => c[0]),
     latest,
-    h("p", { class: "note" }, "Drag across a chart to zoom in on those dates; double-click it to zoom back out. The two lists use different scales, so compare an item with other items on the same list. Elvebredd's log starts in September 2023 and amvgg's in June 2026; a few variants were changed without being logged, so their chart is hidden."));
+    h("p", { class: "note" }, "Tip: drag across a value chart to zoom in on those dates, and double-click it to zoom back out."));
   drawRangeBar(rangeBar, redraw);
   charts.forEach(c => c[1]());
   drawActivity(activity, it, latest);
@@ -988,7 +1002,7 @@ function drawItem() {
 const RISE_N = 20, RISE_SHORT = 5;
 let riseOpen = false, riseMode = "up", riseH = "30", riseTier = "all";
 // value tiers (Elvebredd value): a 5% move means something different at 5 than at 500 (results/tiers_model_30d.md)
-const RISE_TIERS = { all: ["All", 0, Infinity], t10: ["≤10", 0, 10], t60: ["10–60", 10, 60], t100: ["60–100", 60, 100], top: ["100+", 100, Infinity] };
+const RISE_TIERS = { all: ["Any", 0, Infinity], t10: ["0–10", 0, 10], t60: ["10–60", 10, 60], t100: ["60–100", 60, 100], top: ["100+", 100, Infinity] };
 const fcFor = hz => hz === "30" ? FC : (FC.h || {})[hz];  // forecast block for a horizon (days)
 async function drawRise() {
   const box = $("#rise");
@@ -1018,30 +1032,34 @@ async function drawRise() {
     h("h2", {}, up ? "Most likely to rise" : "Most likely to drop"),
     h("div", { class: "rtoggles" }, h("div", { class: "seg", role: "group", "aria-label": "Rise or drop" }, mode("up", "Rise"), mode("down", "Drop")),
       h("div", { class: "seg", role: "group", "aria-label": "How far ahead" }, hz("7"), hz("30"), hz("90")),
+      h("span", { class: "label", style: "flex-basis:100%" }, "Only pets with an Elvebredd value of"),
       h("div", { class: "seg tiers", role: "group", "aria-label": "Value range" }, Object.entries(RISE_TIERS).map(([t, [label]]) =>
         h("button", { "aria-pressed": String(riseTier === t), onclick: () => { riseTier = t; drawRise(); } }, label)))),
-    h("span", { class: "sub" }, `${F.calibrated ? "Chance" : "Model score"} of a ${flat}%+ ${word} on Elvebredd in the next ${days} days · as of ${F.asof}`),
+    h("span", { class: "sub" }, `${F.calibrated ? "The chance" : "How strongly our forecast says"} that a pet's Elvebredd value goes ${up ? "up" : "down"} by ${flat}% or more in the next ${days} days. Last updated ${dateTxt(F.asof + "T00:00")}.`),
     rows.length ? "" : h("p", { class: "empty" }, "No pets in this value range."),
-    h("ol", {}, show.map((r, i) => h("li", { tabindex: 0, role: "link", title: `${r.it.name} · ${keyTxt(r.it, r.k)}: ${pctOf(F, r.p, `a ${flat}%+ ${word}`)} in ${days} days`,
+    h("ol", {}, show.map((r, i) => h("li", { tabindex: 0, role: "link", title: `${keyTxt(r.it, r.k)} ${r.it.name}: ${pctOf(F, r.p, `a ${word} of ${flat}% or more`)} in ${days} days`,
         onclick: () => go(r), onkeydown: e => { if (e.key === "Enter") go(r); } },
       h("span", { class: "rk" }, i + 1), icon(r.it) || h("span"),
       h("span", { class: "nm" }, h("b", {}, r.it.name), h("span", { class: "sub" }, r.k === "r-np" ? "No potion" : bdgs(badgeTags(r.k)),
-        r.it.E[r.k] != null ? ` · value ${fmt(r.it.E[r.k])}` : "")),
+        r.it.E[r.k] != null ? ` worth ${fmt(r.it.E[r.k])}` : "")),
       h("span", { class: "pct", style: `color:${col}` }, pc(r.p)),
       h("span", { class: "bar" }, h("i", { style: `width:${100 * r.p}%;background:${col}` }))))),
     narrow && rows.length > RISE_SHORT ? h("button", { class: "more", onclick: () => { riseOpen = !riseOpen; drawRise(); } },
       riseOpen ? "Show fewer" : `Show all ${rows.length}`) : "",
-    h("p", { class: "note" }, `One row per pet, its strongest variant${riseTier === "all" ? "" : " in this value range"}. ` +
-      (F.calibrated ? `The % is how often calls with this model score came true in tests (calibrated). `
-        : `The % is the model's score, not a measured chance: scores run higher than how often calls came true in tests. `) +
-      (riseTier === "t10" && up ? "Rise calls are least reliable on cheap pets, whose values rarely move. " : "") +
-      (bt.months ? (up ? `In tests over ${bt.months} months, "likely up" calls rose ${flat}%+ ${pc(bt.up_precision)} of the time, and the top 20 gained ` +
-          `${pctTxt(100 * bt.top20)} per ${days} days on average (all pets ${pctTxt(100 * bt.all_pets)})${riseTier === "all" ? "" : "; those figures are for all pets, not this range"}. `
-        : `In tests over ${bt.months} months, "likely down" calls dropped ${flat}%+ ${pc(bt.down_precision)} of the time; most values don't move. `)
-        : `This ${days}-day model hasn't been fully tested yet; treat it with more caution than the 30-day one. `) +
-      (days === 90 && bt.months ? `The 90-day test covers fewer months than the 30-day one, so it is less certain. ` : "") +
-      (days === 7 && bt.months ? `This model also uses amvgg's value changes, logged only since June 2026, so its test is short. ` : "") +
-      "A model's guess, not a promise."));
+    h("p", { class: "note" }, "This is a computer's guess, not a promise." +
+      (riseTier === "t10" && up ? " Be extra careful with cheap pets: their values rarely move, so these guesses are the least reliable." : "")),
+    help("How does this work?",
+      "Every day a program looks at how each pet's value moved before, how many people want or offer it, and the game's news. " +
+        (days === 7 ? "For the 7-day forecast it also looks at amvgg's value changes. " : "") + "Then it guesses what happens next on Elvebredd. " +
+        "Each pet is listed once, with its strongest version.",
+      F.calibrated ? "The percentage is how often similar guesses came true when we tested it on past values."
+        : "The percentage shows how strong the guess is. It is not a real chance: guesses come true less often than the number suggests.",
+      bt.months ? `We tested it on ${bt.months} months of past values. When it said a value would go ${up ? "up" : "down"}, it was right ${pc(up ? bt.up_precision : bt.down_precision)} of the time. ` +
+        (up ? `The 20 pets it liked most changed by ${pctTxt(100 * bt.top20)} in ${days} days on average, against ${pctTxt(100 * bt.all_pets)} for all pets.` : "Most values don't move at all in that time.") +
+        (riseTier === "all" ? "" : " Those results are for all pets, not just this value range.")
+        : `We haven't fully tested the ${days}-day forecast yet, so trust it less than the 30-day one.`,
+      days === 90 && bt.months ? "The 90-day test covers fewer months than the 30-day one, so we are less sure about it."
+        : days === 7 && bt.months ? "The 7-day test is short, because amvgg only started publishing its changes in June 2026." : null));
 }
 
 // ---- item page: the model's 30-day direction call (site/forecast.json, refreshed weekly) ----
@@ -1049,12 +1067,12 @@ let FC;
 let fcLoading;  // one request, however many callers wait on it (two used to start on a cold load)
 const loadFC = async () => { if (!FC) { fcLoading ||= fetch("forecast.json").then(r => r.json()).catch(() => ({})); FC = await fcLoading; } return FC; };
 const FC_KEYS = { "r-np": "Normal No Potion", "r-fr": "Normal Fly Ride", "n-fr": "Neon Fly Ride", "m-fr": "Mega Fly Ride" };
-const CALL = { up: ["Likely up", "up"], down: ["Likely down", "down"], flat: ["No clear move", "flat"] };
+const CALL = { up: ["Likely to go up", "up"], down: ["Likely to go down", "down"], flat: ["No big change expected", "flat"] };
 // how a forecast % is described: calibrated forecasts (forecast.json "calibrated") show how often calls with that
 // score came true in the walk-forward test; raw ones are model scores, which ran higher than that
-const pctWord = F => F && F.calibrated ? "chance" : "model score";
-const pctOf = (F, p, what) => F && F.calibrated ? `${pc(p)} chance of ${what}` : `model score ${pc(p)} for ${what}`;  // "36% chance of a 5%+ rise"
-const callTxt = (call, p) => call !== "flat" && p < .5 ? [`Leaning ${call}`, call] : CALL[call];  // a call under 50% isn't "likely"
+const pctWord = F => F && F.calibrated ? "chance" : "score that";
+const pctOf = (F, p, what) => F && F.calibrated ? `${pc(p)} chance of ${what}` : `forecast score ${pc(p)} for ${what}`;  // "36% chance of a 5%+ rise"
+const callTxt = (call, p) => call !== "flat" && p < .5 ? [`Might go ${call}`, call] : CALL[call];  // a call under 50% isn't "likely"
 const pc = x => x == null ? "–" : Math.round(100 * x) + "%";
 async function drawForecast(box, it) {
   if (!FC) { await loadFC(); if (S.item !== it.name) return; }
@@ -1066,31 +1084,29 @@ async function drawForecast(box, it) {
     return h("div", { class: "card" + (key === k ? " fcon" : ""), role: key === k ? null : "button", tabindex: key === k ? null : 0,
       title: key === k ? null : `Show ${FC_KEYS[key]}`,
       onclick: key === k ? null : () => { [S.var, S.pot] = key.split("-"); render(); } },
-      h("span", { class: "label" }, FC_KEYS[key] + (key === k ? " · shown above" : "")),
+      h("span", { class: "label" }, FC_KEYS[key] + (key === k ?  " (selected)" : "")),
       h("span", { class: "big " + cls }, txt),
-      h("div", { class: "meter", title: `rise ${pc(up)}, no clear move ${pc(flat)}, drop ${pc(dn)}` },
+      h("div", { class: "meter", title: `Up ${pc(up)}, about the same ${pc(flat)}, down ${pc(dn)}` },
         h("i", { style: `width:${100 * up}%;background:var(--up)` }), h("i", { style: `width:${100 * flat}%;background:var(--grid)` }),
         h("i", { style: `width:${100 * dn}%;background:var(--down)` })),
-      h("span", { class: "sub" }, `${pctWord(FC)}: rise 5%+ ${pc(up)} · drop 5%+ ${pc(dn)}`));
+      h("span", { class: "sub" }, `${pc(up)} ${pctWord(FC)} it goes up 5% or more`), h("span", { class: "sub" }, `${pc(dn)} ${pctWord(FC)} it goes down 5% or more`));
   };
   const keys = Object.keys(FC_KEYS).filter(x => f[x]);
-  const months = bt.months ? `${bt.months} months (${bt.first} to ${bt.last})` : "";
+  const months = bt.months ? `${bt.months} months of past values (${bt.first} to ${bt.last})` : "";
   box.replaceChildren(
-    h("h2", {}, `Next ${days} days: model outlook`),
+    h("h2", {}, `What could happen in the next ${days} days`),
     h("div", { class: "acts" }, keys.map(card)),
-    h("p", { class: "note" }, (f[k] ? "" : `The model only calls ${keys.map(x => FC_KEYS[x]).join(", ")}; tap one to switch. `) +
-      `A model's guess about Elvebredd's value, as of ${FC.asof}. ` + (FC.calibrated
-        ? "Each % is how often calls with the same model score came true in tests. "
-        : `The scores run higher than how often calls came true` +
-          (bt.months ? ` (in tests, "likely up" ${pc(bt.up_precision)}, "likely down" ${pc(bt.down_precision)})` : "") + ". ") +
-      `Not a promise: values are set by people and can jump on news.`),
-    h("details", { class: "note" }, h("summary", {}, "How reliable is this?"),
-      `It uses the pet's Elvebredd value history, how often it is wanted vs offered in trade ads, and game news. ` +
-      (bt.months ? `In a test over ${months}, its "likely up" calls rose 5%+ within ${days} days ${pc(bt.up_precision)} of the time ` +
-        `and its "likely down" calls dropped 5%+ ${pc(bt.down_precision)} of the time; most values don't move in a month. ` +
-        `Its 20 strongest up calls each month gained ${pctTxt(100 * bt.top20)} on average, against ${pctTxt(100 * bt.all_pets)} for all pets` +
-        (bt.months_beating != null ? `, and did better in ${Math.round(bt.months_beating * bt.months)} of ${bt.months} months. ` : ". ") : "") +
-      "", h("a", { href: "#", onclick: e => { e.preventDefault(); S.item = ""; S.tab = "stats"; scrollTo(0, 0); render(); } }, "See the live track record.")));
+    h("p", { class: "note" }, (f[k] ? "" : `We don't have a forecast for the version you picked. We have one for ${keys.map(x => FC_KEYS[x]).join(", ")}. Tap one to switch. `) +
+      `This is a computer's guess about the Elvebredd value, made on ${dateTxt(FC.asof + "T00:00")}. It's not a promise: people set the values, and news can change them overnight.`),
+    help("How reliable is this?",
+      "A program looks at how this pet's value moved before, how many people want or offer it, and the game's news. " + (FC.calibrated
+        ? "The percentages are how often similar guesses came true when we tested it on past values."
+        : "The scores show how strong the guess is. Guesses come true less often than the number suggests."),
+      bt.months ? `We tested it on ${months}. When it said a value would go up, it rose 5% or more ${pc(bt.up_precision)} of the time. When it said a value would go down, ` +
+        `it dropped 5% or more ${pc(bt.down_precision)} of the time. Most values don't move at all in a month.` : null,
+      bt.months ? `The 20 pets it liked most each month changed by ${pctTxt(100 * bt.top20)} on average, against ${pctTxt(100 * bt.all_pets)} for all pets` +
+        (bt.months_beating != null ? `. They beat the average pet in ${Math.round(bt.months_beating * bt.months)} of ${bt.months} months.` : ".") : null,
+      h("a", { href: "#", onclick: e => { e.preventDefault(); S.item = ""; S.tab = "stats"; scrollTo(0, 0); render(); } }, "See how the forecast has done since it went live")));
 }
 function closeItem() { S.item = ""; render(); }
 
@@ -1107,56 +1123,62 @@ const nameChip = ([name, badge, n]) => {
 async function drawActivity(box, it, latestBox) {
   if (!ACT) {
     try { ACT = await fetch("activity.json").then(r => r.json()); }
-    catch { box.replaceChildren(h("h2", {}, "Trading activity"), h("p", { class: "empty" }, "Couldn't load trading activity.")); return; }
+    catch { box.replaceChildren(h("h2", {}, "What traders are doing"), h("p", { class: "empty" }, "Couldn't load the trading data. Try refreshing.")); return; }
     if (S.item !== it.name) return;
   }
   const a = ACT.items[it.name] || { t: {}, o: {}, r: [] }, k = vkey(it), pet = isPet(it);
   const sum = o => Object.values(o || {}).reduce((x, y) => x + y, 0);
   const vname = pet ? `${VAR[S.var].toLowerCase()} ${POT[S.pot].toLowerCase()}` : "";
   const tTot = a.n ?? sum(a.t), tVar = a.t[k] || 0;  // n: each trade once (a trade with two variants of it isn't two)
-  const cards = [h("div", { class: "card" }, h("span", { class: "label" }, `Completed amvgg trades, last ${ACT.days} days`),
+  const cards = [h("div", { class: "card" }, h("span", { class: "label" }, `Completed trades on amvgg in the last ${ACT.days} days`),
     h("span", { class: "big" }, tTot.toLocaleString()),
-    h("span", { class: "sub" }, pet ? `${tVar.toLocaleString()} as ${vname}` : " ",
-      ` · of ${ACT.trades.toLocaleString()} trades collected`))];
+    pet ? h("span", { class: "sub" }, `${tVar.toLocaleString()} of them included the ${vname} version.`) : null,
+    h("span", { class: "sub" }, `We saw ${ACT.trades.toLocaleString()} trades in total.`))];
   for (const s of ["A", "E"]) {
     const o = (a.o || {})[s] || {}, off = sum(Object.values(o).map(x => x[0])), want = sum(Object.values(o).map(x => x[1]));
     const [vo, vw] = o[k] || [0, 0], tot = off + want;
     // the verdict is about the variant being viewed when it has enough offers (the totals above are all variants)
-    const [lw, lo, who] = pet && vw + vo >= 10 ? [vw, vo, `${vname}: `] : [want, off, pet ? "all kinds: " : ""];
-    const lean = lw + lo < 10 ? "Too few offers to tell" : who + (lw > lo * 1.3 ? "more people want it than offer it"
-      : lo > lw * 1.3 ? "offered more often than wanted" : "wanted about as often as offered");
-    cards.push(h("div", { class: "card" }, h("span", { class: "label" }, `${SRC[s]} offers, last ${ACT.days} days`),
-      h("span", { class: "big" }, `${want.toLocaleString()} wanted · ${off.toLocaleString()} offered`),
-      tot ? h("div", { class: "meter", title: `${want} wanted, ${off} offered` },
+    const [lw, lo, who] = pet && vw + vo >= 10 ? [vw, vo, `the ${vname} version`] : [want, off, "it"];
+    const lean = lw + lo < 10 ? "There are too few offers to say more."
+      : (lw > lo * 1.3 ? `More people want ${who} than offer it` : lo > lw * 1.3 ? `More people offer ${who} than want it` : `About as many people want ${who} as offer it`) +
+        (who === "it" ? "." : ` (${lw.toLocaleString()} want it, ${lo.toLocaleString()} offer it).`);
+    cards.push(h("div", { class: "card" }, h("span", { class: "label" }, `Trade offers on ${SRC[s]} in the last ${ACT.days} days`),
+      h("span", { class: "big" }, `${want.toLocaleString()} want it, ${off.toLocaleString()} offer it`),
+      tot ? h("div", { class: "meter", title: `${want} want it, ${off} offer it` },
         h("i", { style: `width:${100 * want / tot}%;background:var(--up)` }), h("i", { style: `width:${100 * off / tot}%;background:${COL[s]}` })) : null,
-      h("span", { class: "sub" }, lean[0].toUpperCase() + lean.slice(1) + (pet && tot ? ` (${vname}: ${vw} wanted, ${vo} offered)` : "")),
-      h("span", { class: "sub" }, `out of ${(ACT.ads[s] || 0).toLocaleString()} offers sampled`)));
+      h("span", { class: "sub" }, lean),
+      h("span", { class: "sub" }, `We looked at ${(ACT.ads[s] || 0).toLocaleString()} offers.`)));
   }
   // how it trades against its value: trades where one side was only this item (this variant)
   const payLine = s => {
     const q = ((a.p || {})[s] || {})[k];
-    if (!q || q[0] < 3) return h("span", { class: "sub" }, `${SRC[s]}: ${q ? q[0] : 0} such trade${q && q[0] === 1 ? "" : "s"}, too few to tell`);
+    if (!q || q[0] < 3) return h("span", { class: "sub" }, `${SRC[s]}: not enough trades to tell yet.`);
     const [n, med, over, under] = q, pcv = Math.round((med - 1) * 100);
     return h("span", { class: "sub" }, h("b", { class: pcv >= 5 ? "up" : pcv <= -5 ? "down" : "" },
-      `${SRC[s]}: ${pcv === 0 ? "at value" : pcv > 0 ? `${pcv}% over value` : `${-pcv}% under value`}`),
-      ` · median of ${n} trades · ${over} over by 5%+, ${under} under by 5%+, ${n - over - under} within 5%`);
+      `${SRC[s]}: ${pcv === 0 ? "people pay its full value" : `people pay ${Math.abs(pcv)}% ${pcv > 0 ? "more" : "less"} than its value`}.`),
+      ` Out of ${n.toLocaleString()} trades, ${(n - over - under).toLocaleString()} were fair, ${over.toLocaleString()} paid more and ${under.toLocaleString()} paid less.`);
   };
-  cards.push(h("div", { class: "card" }, h("span", { class: "label" }, `Traded vs its value, last ${ACT.days} days${pet ? " · " + vname : ""}`),
-    h("span", { class: "sub", style: "margin-bottom:4px" }, "Completed trades where one side was only this item: what the other side was worth, by each list's values now."),
+  cards.push(h("div", { class: "card" }, h("span", { class: "label" }, `Do people pay its full value?${pet ? ` (${vname})` : ""}`),
+    h("span", { class: "sub", style: "margin-bottom:4px" }, `Trades from the last ${ACT.days} days where someone gave only this item. We compare what they got with today's values and show the middle result.`),
     payLine("A"), payLine("E")));
   drawLatest(latestBox, it, a.r);
-  box.replaceChildren(h("h2", {}, "Trading activity"), h("div", { class: "acts" }, cards),
-    h("p", { class: "note" }, "Completed trades come from amvgg's trade page, checked every few minutes; a busy hour can slip through. Offers are sampled from both sites' trade centres and count each item once per person per day, so compare wanted against offered rather than the raw counts. Trader names are left out."));
+  box.replaceChildren(h("h2", {}, "What traders are doing"), h("div", { class: "acts" }, cards),
+    help("Where do these numbers come from?",
+      "We save completed trades from amvgg every few minutes. In a very busy hour we can miss a few.",
+      "We also collect trade offers from amvgg and Elvebredd, but not every single one. Someone who posts the same item many times counts once per day. So look at whether more people want it or offer it, not at the exact numbers."));
 }
 
 // ---- item page: every completed trade with this item (site/trades.json, loaded once the section is near the screen) ----
 function drawLatest(box, it, recent) {
   const pet = isPet(it), k = vkey(it), list = h("div", { class: "card", style: "gap:0" }), count = h("span", { "aria-live": "polite" }), more = h("button", { class: "more", hidden: true }, "Show more");
-  const worthLine = w => h("span", { class: "when" }, ["A", "E"].filter(s => w[s] && w[s][0] && w[s][1]).map(s => {
-    const [x, y] = w[s], g = sideGap(x, y);  // the first trader gave x and got y
-    return `${SRC[s]} ${fmt(x)} ⇄ ${fmt(y)}${g < FAIR ? " (fair)" : ` (${y > x ? "first" : "second"} trader got ${Math.round(g * 100)}% more value)`}`;
-  }).join(" · ") || "Not every item has a value on either list");
-  const row = ([t, x, y, w]) => h("div", { class: "rtrade" }, h("span", { class: "when" }, `${ago(t)} · ${t.replace("T", " ")} UTC`), w ? worthLine(w) : null,
+  const worthLine = w => {
+    const xs = ["A", "E"].filter(s => w[s] && w[s][0] && w[s][1]).map(s => {
+      const [x, y] = w[s], g = sideGap(x, y);  // the first trader gave x and got y
+      return h("span", { class: "when" }, `On ${SRC[s]}: ${fmt(x)} for ${fmt(y)}. ` + (g < FAIR ? "Fair trade." : `The ${y > x ? "first" : "second"} trader got ${Math.round(g * 100)}% more.`));
+    });
+    return xs.length ? xs : [h("span", { class: "when" }, "We can't value this trade, because an item isn't on the lists.")];
+  };
+  const row = ([t, x, y, w]) => h("div", { class: "rtrade" }, h("span", { class: "when" }, h("b", {}, ago(t)), ` (${whenTxt(t)})`), ...(w ? worthLine(w) : []),
     h("div", { class: "chips" }, x.map(nameChip)), h("div", { class: "arrow", "aria-hidden": "true" }, "⇄"), h("div", { class: "chips" }, y.map(nameChip)));
   const side = ids => [...d3.rollup(ids, v => v.length, i => i)].map(([i, n]) => [TR.tokens[i][0], TR.tokens[i][1], n]);
   const full = ([t, x, y]) => [t, side(x), side(y), Object.fromEntries(["A", "E"].map(s => [s, [adSideValue(x, s, TR), adSideValue(y, s, TR)]]))];
@@ -1171,26 +1193,26 @@ function drawLatest(box, it, recent) {
     const mine = new Set(TR.tokens.flatMap(([n, b], i) => n === it.name && (!pet || S.lv === "all" || tagKey(b) === k) ? [i] : []));
     const rg = timeRange(S.lt, S.lf, S.lu), has = i => mine.has(i);
     hits = TR.trades.filter(([t, x, y]) => (x.some(has) || y.some(has)) && (!S.lt || inRange(rg, t)));
-    const as = pet ? (S.lv === "all" ? ", all variants" : ` as ${keyTxt(it, k)}`) : "";
-    count.textContent = hits.length ? `${hits.length.toLocaleString()} completed trade${hits.length === 1 ? "" : "s"}${as}` : `No completed trades${as}${S.lt ? " in this time" : ""}.`;
+    const as = pet ? (S.lv === "all" ? " with any version" : ` with the ${keyTxt(it, k)} version`) : "";
+    count.textContent = hits.length ? `${hits.length.toLocaleString()} completed trade${hits.length === 1 ? "" : "s"}${as}` : `We haven't seen any completed trades${as}${S.lt ? " in this time" : ""}.`;
     shown = 0; list.replaceChildren(); page();
   };
   more.addEventListener("click", page);
   const set = id => e => { S[id] = e.target.value; save(); if (TR) draw(); };
   const time = h("select", { id: "lt", onchange: set("lt") }, [...$("#tt").options].map(o => h("option", { value: o.value }, o.text)));
   const date = (id, lbl) => h("label", { class: "field", hidden: S.lt !== "c" }, h("span", { class: "label" }, lbl), h("input", { id, class: "input", type: "date", value: S[id], onchange: set(id) }));
-  const which = pet ? h("select", { onchange: set("lv") }, h("option", { value: "" }, keyTxt(it, k)), h("option", { value: "all" }, "All variants")) : null;
+  const which = pet ? h("select", { onchange: set("lv") }, h("option", { value: "" }, keyTxt(it, k)), h("option", { value: "all" }, "Every version")) : null;
   time.value = S.lt; if (which) which.value = S.lv;
   const field = (lbl, el) => h("label", { class: "field" }, h("span", { class: "label" }, lbl), el);
-  box.replaceChildren(h("h2", {}, "Latest trades"), h("div", { class: "controls" }, which ? field("Variant", which) : null, field("Time", time), date("lf", "From"), date("lu", "To")),
-    h("div", { class: "status" }, count, h("span", {}, "amvgg trades since 11 Nov 2026, newest first")), list, more);
+  box.replaceChildren(h("h2", {}, "Latest trades"), h("div", { class: "controls" }, which ? field("Version", which) : null, field("Time", time), date("lf", "From"), date("lu", "To")),
+    h("div", { class: "status" }, count, h("span", {}, "Newest first. We started saving amvgg trades on 11 Nov 2026.")), list, more);
   if (TR) return draw();
   count.textContent = "Loading every trade…";  // until then: the newest few, any variant
   list.append(...recent.map(row)); list.hidden = !recent.length;
   const io = new IntersectionObserver(es => {
     if (!es.some(e => e.isIntersecting)) return;
     io.disconnect();
-    loadTrades().then(() => { if (list.isConnected) draw(); }, () => { count.textContent = "Couldn't load every trade; these are the newest, any variant. Try refreshing."; });
+    loadTrades().then(() => { if (list.isConnected) draw(); }, () => { count.textContent = "Couldn't load all trades, so these are just the newest few. Try refreshing."; });
   }, { rootMargin: "400px" });
   io.observe(box);
 }
@@ -1252,8 +1274,8 @@ function drawRangeBar(box, redraw) {
       if (v[0] > v[1]) v[1 - i] = v[i];
       set(v.join("_"));
     } }));
-  box.replaceChildren(h("div", { class: "field" }, h("span", { class: "label" }, "Value history range"),
-    h("div", { class: "seg", role: "group", "aria-label": "Range" }, btn("1m", "1M"), btn("3m", "3M"), btn("6m", "6M"), btn("1y", "1Y"), btn("all", "All"))),
+  box.replaceChildren(h("div", { class: "field" }, h("span", { class: "label" }, "Show the value history of the last"),
+    h("div", { class: "seg", role: "group", "aria-label": "Range" }, btn("1m", "Month"), btn("3m", "3 months"), btn("6m", "6 months"), btn("1y", "Year"), btn("all", "All time"))),
     date("From", 0), date("To", 1),
     ...(S.hr && !HR[S.hr] ? [h("button", { class: "btn", onclick: () => set("") }, "Reset zoom")] : []));
 }
@@ -1264,10 +1286,10 @@ function historyChart(el, it, s, sumEl) {
   const { hst, own, nLog, now, logged } = histFor(it, s, k);
   if (!complete(hst, now)) {
     el.style.minHeight = "0";
-    el.replaceChildren(h("p", { class: "empty" }, !Object.keys(it[s]).length ? `Not on the ${SRC[s]} list.`
-      : hst?.length ? `The log for this variant stops on ${dateTxt(hst.at(-1)[0])} and doesn't match today's value, so there is no chart.`
-      : s === "A" && isPet(it) && S.pot !== "fr" ? "amvgg only logs fly ride value changes. The current value is shown above."
-      : "No value changes recorded for this variant yet."));
+    el.replaceChildren(h("p", { class: "empty" }, !Object.keys(it[s]).length ? `This item isn't on the ${SRC[s]} list.`
+      : hst?.length ? `${SRC[s]} stopped publishing changes for this version on ${dateTxt(hst.at(-1)[0])}, and the value is different now. A chart would be wrong, so we don't show one.`
+      : s === "A" && isPet(it) && S.pot !== "fr" ? "amvgg only publishes changes for fly ride versions, so there is no chart for this one. Its current value is shown above."
+      : "This version's value hasn't changed since we started tracking it."));
     return;
   }
   el.style.minHeight = "";
@@ -1285,9 +1307,10 @@ function historyChart(el, it, s, sumEl) {
   }
   if (sumEl) {
     const first = pts[0].v, last = pts.at(-1).v, n = pts.filter(p => !p.edge && !p.now).length, pc = first ? (last - first) / first * 100 : null;
-    sumEl.replaceChildren(r ? `${utcDay(+pts[0].t)} – ${utcDay(+pts.at(-1).t)}: ` : `Since ${utcDay(+pts[0].t)}: `,
-      h("b", { class: pctCls(pc) }, pc == null ? "–" : pctTxt(pc)),
-      ` (${fmt(first)} → ${fmt(last)}) · ${n} change${n === 1 ? "" : "s"} in view`);
+    const from = r ? `From ${utcDay(+pts[0].t)} to ${utcDay(+pts.at(-1).t)}` : `Since ${utcDay(+pts[0].t)}`;
+    sumEl.replaceChildren(...(pc == null || Math.abs(pc) < .05 ? [`${from} the value started and ended at ${fmt(last)}.`]
+      : [`${from} the value went `, h("b", { class: pctCls(pc) }, `${pc > 0 ? "up" : "down"} ${pctTxt(pc).slice(1)}`), `, from ${fmt(first)} to ${fmt(last)}.`]),
+      ` It changed ${n === 1 ? "once" : `${n} times`}.`);
   }
   let lo = d3.min(pts, p => p.v), hi = d3.max(pts, p => p.v);
   if (lo === hi) { lo *= .9; hi = hi * 1.1 || 1; }
@@ -1340,25 +1363,24 @@ function historyChart(el, it, s, sumEl) {
       guide.attr("x1", px).attr("x2", px).attr("visibility", "visible");
       const pc = prev && !p.now && prev.v ? (p.v - prev.v) / prev.v * 100 : null;
       show(px, py, [p.now ? "Now" : d3.utcFormat("%-d %b %Y, %H:%M UTC")(p.t), `Value: ${fmt(p.v)}${pc != null ? `  (${pctTxt(pc)})` : ""}`,
-        ...(p.gap ? [`Changed without a ${SRC[s]} log entry, some time between ${utcDay(+p.gap)} and ${utcDay(+p.t)}`]
-          : !p.now && own && !p.log && !arch(p) ? ["From this site's own check of the list"] : []),
-        ...(arch(p) && !p.gap ? [`From an archived copy of ${SRC[s]} (web.archive.org)`] : [])]);
+        ...(p.gap ? [`${SRC[s]} didn't publish this change. It happened between ${utcDay(+p.gap)} and ${utcDay(+p.t)}`]
+          : !p.now && own && !p.log && !arch(p) ? ["We saw this value on the list ourselves"] : []),
+        ...(arch(p) && !p.gap ? [`From a saved copy of ${SRC[s]} on web.archive.org`] : [])]);
     })
     .on("pointerleave", () => { guide.attr("visibility", "hidden"); show(); });
   if (ggFrom && (!own || nLog) && +pts[0].t < ggFrom) el.append(h("p", { class: "note", style: "margin-top:6px" },
-    "Hollow points, before June 2026: amvgg's values on the days web.archive.org saved a copy of its pages (amvgg's own change log starts on 2 June 2026). A change between two hollow points happened some time in between."));
+    "The hollow dots are older values from copies of amvgg's pages saved on web.archive.org, because amvgg only started publishing its changes on 2 June 2026. We know the value on those days, but not exactly when it changed in between."));
   const archived = own && !nLog && +ts(hst[0][0]) < ownFrom, ownStart = nLog ? hst[nLog]?.[0] : hst[0][0];
   if (own) el.append(h("p", { class: "note", style: "margin-top:6px" },
-    (nLog ? `Up to ${dateTxt(hst[nLog - 1][0])}: ${SRC[s]}'s change log. From ${dateTxt(ownStart)}: ` +
-      (ts(ownStart) < ownFrom ? `archived copies of the list (web.archive.org), then this site's own checks from ${dateTxt(DATA.obs_from)}` : "this site's own checks of the list") +
-      (pts.some(p => p.gap) ? ", and the change marked in yellow happened in between without a log entry. " : ". ")
-      : archived ?`Hollow points: ${SRC[s]}'s values on the days web.archive.org saved a copy of its calculator (a change between two of them happened some time in between). ` +
-      `Filled points: this site's own checks since ${dateTxt(DATA.obs_from)}. `
-      : `From this site's own checks of the ${SRC[s]} list since ${dateTxt(hst[0][0])}: `) +
-    (s === "E" ? (logged?.length > 2 ? "Elvebredd's change log stopped matching this variant's value." : "Elvebredd's change log doesn't record this variant.")
-      : k === "v" || k.endsWith("-fr") ? (logged?.length ? "amvgg's change log stopped matching this value." : "amvgg's change log (since June 2026) has no changes for it.")
-      : "amvgg's change log only covers fly ride values.") +
-    (archived ? "" : " It gets longer every day.")));
+    (nLog ? `Until ${dateTxt(hst[nLog - 1][0])} this chart uses the changes ${SRC[s]} published. From ${dateTxt(ownStart)} it uses ` +
+      (ts(ownStart) < ownFrom ? `copies of the list saved on web.archive.org, and our own checks since ${dateTxt(DATA.obs_from)}. ` : "our own checks of the list. ") +
+      (pts.some(p => p.gap) ? "The yellow dot is a change that was never published, so we only know roughly when it happened. " : "")
+      : archived ? `The hollow dots are values from copies of ${SRC[s]}'s calculator saved on web.archive.org, so we don't know exactly when each change happened. ` +
+      `The solid dots are our own checks since ${dateTxt(DATA.obs_from)}. `
+      : `This chart uses our own checks of the ${SRC[s]} list since ${dateTxt(hst[0][0])}. `) +
+    (s === "E" ? (logged?.length > 2 ? "We do this because the changes Elvebredd published no longer match this version's value." : "We do this because Elvebredd doesn't publish changes for this version.")
+      : k === "v" || k.endsWith("-fr") ? (logged?.length ? "We do this because the changes amvgg published no longer match this value." : "We do this because amvgg hasn't published any change for it since June 2026.")
+      : "We do this because amvgg only publishes changes for fly ride versions.")));
 }
 
 // ---- Stats tab (site/stats.json) ----
@@ -1370,9 +1392,9 @@ async function drawStats() {
   }
   const T = STATS.totals, n = v => (v ?? 0).toLocaleString(), day = s => s ? dateTxt(s + "T00:00") : "—";
   $("#kpis").replaceChildren(...[
-    ["Elvebredd value changes", T.elve_changes, `since ${day(T.elve_first)}`], ["amvgg value changes", T.amvgg_changes, `since ${day(T.amvgg_first)}`],
-    ["amvgg demand changes", T.amvgg_demand, `since ${day(T.amvgg_first)}`], ["Completed trades collected", T.trades, `since ${day(T.trades_first)}`],
-    ["Trades, last 24 hours", T.trades_24h, ""], ["Offers collected, last 24 hours", T.ads_24h, "amvgg + Elvebredd trade centres"],
+    ["Value changes on Elvebredd", T.elve_changes, `since ${day(T.elve_first)}`], ["Value changes on amvgg", T.amvgg_changes, `since ${day(T.amvgg_first)}`],
+    ["Demand changes on amvgg", T.amvgg_demand, `since ${day(T.amvgg_first)}`], ["Completed trades", T.trades, `since ${day(T.trades_first)}`],
+    ["Trades in the last 24 hours", T.trades_24h, "on amvgg"], ["Trade offers in the last 24 hours", T.ads_24h, "on amvgg and Elvebredd together"],
   ].map(([l, v, s]) => h("div", { class: "card" }, h("span", { class: "label" }, l), h("span", { class: "big" }, n(v)), h("span", { class: "sub" }, s || " "))));
   monthlyChart($("#monthly"));
   hourlyChart($("#hourly"));
@@ -1384,14 +1406,14 @@ async function drawStats() {
         cols.map(c => h("td", { class: c ? "num" : "" }, c ? n(r[c]) : r[0],
           c === barCol ? h("span", { class: "bar", style: `width:${Math.round(50 * r[c] / max)}px;background:var(--amvgg)` }) : null)))))];
   };
-  $("#busy").replaceChildren(...bars(STATS.busy_90d.map(([nm, e, a]) => [nm, e, a, e + a]), [0, 1, 2, 3], ["Item", "Elvebredd", "amvgg", "Total"], 3));
+  $("#busy").replaceChildren(...bars(STATS.busy_90d.map(([nm, e, a]) => [nm, e, a, e + a]), [0, 1, 2, 3], ["Item", "Changes on Elvebredd", "Changes on amvgg", "Total"], 3));
   drawTraded();
   drawTopOther();
   drawChecks();
 }
 // ---- Stats tab: most traded items by period (site/traded.json, completed amvgg trades) ----
 let TRD, trdP = "7", trdCat = "all", trdQ = "";
-const TRD_P = { "1": "24 hours", "7": "7 days", "30": "30 days", all: "All" };
+const TRD_P = { "1": "24 hours", "7": "7 days", "30": "30 days", all: "All time" };
 async function drawTraded(rowsOnly = false) {
   const box = $("#mosttraded");
   if (!TRD) { try { TRD = await fetch("traded.json").then(r => r.json()); } catch { box.replaceChildren(); return; } }
@@ -1411,7 +1433,7 @@ async function drawTraded(rowsOnly = false) {
   const variant = r => r[4] === "v" ? h("span", { class: "dim" }, "–")
     : h("span", {}, r[4] === "r-np" ? "No potion " : "", bdgs(badgeTags(r[4])), h("span", { class: "dim" }, ` ${Math.round(100 * r[5] / r[2])}%`));
   const table = rows.length ? h("div", { class: "tablewrap" }, h("table", {},
-      h("thead", {}, h("tr", {}, ["#", "Item", "Trades", "Share of trades", showVs ? "vs previous " + TRD_P[trdP] : null, "Most traded as"].map((t, i) =>
+      h("thead", {}, h("tr", {}, ["#", "Item", "Trades", "Share of all trades", showVs ? `Change from the ${TRD_P[trdP]} before` : null, "Usually traded as"].map((t, i) =>
         t == null ? null : h("th", { class: i === 1 || i === 5 ? "" : "num" }, t)))),
       h("tbody", {}, rows.map((r, i) => {
         const it = BYNAME.get(r[0]);
@@ -1427,14 +1449,15 @@ async function drawTraded(rowsOnly = false) {
   if (rowsOnly && box.querySelector(".trdrows")) return box.querySelector(".trdrows").replaceChildren(table);
   const input = h("input", { class: "input", type: "search", placeholder: "Search items", "aria-label": "Search items", value: trdQ,
     oninput: e => { trdQ = e.target.value; drawTraded(true); } });
-  box.replaceChildren(h("h2", {}, "Most traded"),
+  box.replaceChildren(h("h2", {}, "Most traded items"),
     h("div", { class: "rtoggles" }, seg(trdP, TRD_P, v => { trdP = v; }, "Period"),
       seg(trdCat, { all: "All", pets: "Pets", other: "Other" }, v => { trdCat = v; }, "Kind of item"), input),
-    h("span", { class: "sub" }, `${P.trades.toLocaleString()} completed amvgg trades ${trdP === "all" ? `since ${dateTxt(TRD.first + "T00:00")}` : `in the last ${TRD_P[trdP]}`}`),
+    h("span", { class: "sub" }, `Counted from ${P.trades.toLocaleString()} completed amvgg trades ${trdP === "all" ? `since ${dateTxt(TRD.first + "T00:00")}` : `in the last ${TRD_P[trdP]}`}. Tap an item to open it.`),
     h("div", { class: "trdrows" }, table),
-    h("p", { class: "note" }, "A trade counts once per item, whichever side it is on. Share = the share of all trades that period that include the item. " +
-      "\"vs previous\" compares that share with the period before, so it isn't thrown off by how many trades were collected. " +
-      `Trades are collected from ${dateTxt(TRD.first + "T00:00")}. Tap an item to open it.`));
+    help("How do I read this table?",
+      "\"Share of all trades\" is how many of all trades had the item in them. 7% means the item was in 7 out of every 100 trades. A trade counts once, even if someone gave several of the item.",
+      "\"Change\" shows whether that share went up or down compared with the same amount of time before. \"New\" means it wasn't traded at all back then.",
+      "\"Usually traded as\" is the version people trade most, and how often it's that one."));
 }
 // ---- Stats tab: top items by Elvebredd value for the non-pet kinds (data.json + activity.json). Tracking only: no forecast,
 // their values change too rarely, mostly in list-wide relists (log.md, 5 and 12 Dec) ----
@@ -1468,8 +1491,8 @@ async function drawTopOther() {
     return [(a?.n ?? Object.values(a?.t || {}).reduce((x, y) => x + y, 0)).toLocaleString(),
       h("span", {}, h("b", {}, want.toLocaleString()), h("span", { class: "dim" }, " / " + off.toLocaleString()))];
   };
-  const heads = ["#", "Item", "Elvebredd", "30 d", "1 y", "Last year", "Last change", "amvgg", "30 d", "Trades, 7 d", "Wanted / offered, 7 d"];
-  box.replaceChildren(h("h2", {}, "Top items by value"),
+  const heads = ["#", "Item", "Elvebredd value", "In 30 days", "In a year", "Past year", "Last changed", "amvgg value", "In 30 days", "Trades in 7 days", "Want it / offer it in 7 days"];
+  box.replaceChildren(h("h2", {}, "Most valuable items that aren't pets"),
     h("div", { class: "rtoggles" }, h("div", { class: "seg", role: "group", "aria-label": "Kind of item" },
       TOP_KINDS.map(([v, l, n]) => h("button", { "aria-pressed": String(topCat === v), onclick: () => { topCat = v; drawTopOther(); } }, `${l} (top ${n})`)))),
     h("div", { class: "tablewrap" }, h("table", {},
@@ -1481,9 +1504,8 @@ async function drawTopOther() {
           h("td", {}, spark(it)), h("td", { class: "num", style: "white-space:nowrap;color:var(--muted)" }, last(it)),
           h("td", { class: "num" }, fmt(value(it, "A", "v"))), h("td", { class: "num" }, chg(it, "A", 30)),
           h("td", { class: "num" }, tr), h("td", { class: "num" }, wo)); })))),
-    h("p", { class: "note" }, `The ${topN} most valuable on Elvebredd's list,` + " with each list's value and change, the last year of Elvebredd's value, " +
-      "completed amvgg trades and offers that want / offer the item (both sites) in the last 7 days. Tracking only: these values change too " +
-      "rarely, and mostly in list-wide updates, for a forecast. Tap an item to open it."));
+    h("p", { class: "note" }, `These are the ${topN} most valuable ones on Elvebredd's list. The small line shows how the Elvebredd value moved over the past year. ` +
+      "We don't make forecasts for these, because their values change too rarely. Tap an item to open it."));
 }
 // ---- Stats tab: data checks (site/checks.json, written by data_check.py on every site build) ----
 async function drawChecks() {
@@ -1492,13 +1514,13 @@ async function drawChecks() {
   try { C = await fetch("checks.json").then(r => r.json()); } catch { box.replaceChildren(); return; }
   const warn = C.checks.filter(c => c.status === "warn"), scored = C.checks.filter(c => c.status !== "info");
   const row = c => h("details", { class: "chk " + c.status },
-    h("summary", {}, h("span", { class: "dot" }), h("b", {}, c.title), h("span", { class: "sub" }, " · " + c.summary)),
+    h("summary", {}, h("span", { class: "dot" }), h("b", {}, c.title), h("div", { class: "sub", style: "margin-left:17px" }, c.summary)),
     c.note ? h("p", { class: "note" }, c.note) : "",
     c.examples.length ? h("ul", {}, c.examples.map(e => h("li", {}, e))) : "");
-  box.replaceChildren(h("h2", {}, "Data checks"),
-    h("p", { class: "note" }, `Automatic checks for discrepancies between the lists, their change logs, the trade data and the forecast, ` +
-      `run on every site update (last ${new Date(C.built).toLocaleString(undefined, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}). ${warn.length ? `${warn.length} of ${scored.length} need a look` : `All ${scored.length} pass`}. ` +
-      "Tap a check for examples. Grey ones are counts for information, not pass / fail."),
+  box.replaceChildren(h("h2", {}, "Is our data correct?"),
+    h("p", { class: "note" }, `Every time the site updates, it checks its own numbers for mistakes. The last check was on ${new Date(C.built).toLocaleString(undefined, { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })}. ` +
+      (warn.length ? `${warn.length} of the ${scored.length} checks found something to look at. ` : `All ${scored.length} checks were fine. `) +
+      "Tap a line to see more. Grey lines are just for information."),
     ...warn.map(row), ...C.checks.filter(c => c.status === "ok").map(row), ...C.checks.filter(c => c.status === "info").map(row));
 }
 // ---- Stats tab: live track record of the daily 30-day forecast (forecast.json "record", track_record.py) ----
@@ -1513,49 +1535,49 @@ async function drawRecord() {
   const hz = x => has(x) ? h("button", { "aria-pressed": String(recH === x), onclick: () => { recH = x; drawRecord(); } }, `${x} days`) : null;
   const toggle = h("div", { class: "seg", role: "group", "aria-label": "Forecast horizon", style: "align-self:flex-start" }, hz("7"), hz("30"), hz("90"));
   const d = s => s ? dateTxt(s + "T00:00") : "—";
-  const vs = (live, test) => test == null ? "" : `test: ${typeof test === "number" && Math.abs(test) < 1.5 ? pc(test) : test}`;
+  const inTest = (x, f = pc) => x == null ? "" : ` In tests on past values it was ${f(x)}.`;
   const card = (label, big, sub, cls = "") => h("div", { class: "card" }, h("span", { class: "label" }, label),
     h("span", { class: "big " + cls }, big), h("span", { class: "sub" }, sub || " "));
-  const head = [h("h2", {}, "Forecast track record (live)"), toggle,
-    h("p", { class: "note" }, `Every day the model calls each pet's Elvebredd value for the next ${R.horizon} days. Each day's calls are saved, and ` +
-      `${R.horizon} days later they are checked against Elvebredd's actual value. These are real calls made before the outcome, ` +
-      `unlike the test figures, which come from replaying the past.`)];
+  const head = [h("h2", {}, "How good is our forecast?"), toggle,
+    h("p", { class: "note" }, `Every day we save a guess for each pet: will its Elvebredd value go up, go down, or stay about the same in the next ${R.horizon} days? ` +
+      `Once those ${R.horizon} days are over, we check what really happened. These are the results so far.`)];
   const pct = x => x == null ? "–" : pctTxt(100 * x);
   // the model with and without amvgg's value moves, scored on the same days; T.shown says which one the site shows (build_site.py)
   const T = blk(recH).trial, trial = !T || !T.amvgg.days_logged ? null : h("div", { class: "card", style: "margin-top:12px" },
-    h("span", { class: "label" }, T.shown === "amvgg" ? "With and without amvgg's value moves" : "Trial: the same model plus amvgg's value moves"),
+    h("span", { class: "label" }, T.shown === "amvgg" ? "Does looking at amvgg's value changes help?" : "Experiment: would amvgg's value changes make the forecast better?"),
     !T.amvgg.days_scored
-      ? h("span", { class: "sub" }, `${T.amvgg.days_logged} daily forecast${T.amvgg.days_logged === 1 ? "" : "s"} saved since ${d(T.amvgg.first)}; first results ${d(T.amvgg.next_result)}.`)
+      ? h("span", { class: "sub" }, `We have saved ${T.amvgg.days_logged} daily forecast${T.amvgg.days_logged === 1 ? "" : "s"} since ${d(T.amvgg.first)}. The first results come on ${d(T.amvgg.next_result)}.`)
       : h("div", { class: "tablewrap" }, h("table", {},
-        h("thead", {}, h("tr", {}, ["", "Up calls right", "Down calls right", "Top 20 change", "Days"].map((t, i) => h("th", { class: i ? "num" : "" }, t)))),
-        h("tbody", {}, (T.shown === "amvgg" ? [["With amvgg (shown)", T.amvgg], ["Without amvgg", T.plain]] : [["Without amvgg (shown)", T.plain], ["With amvgg", T.amvgg]]).map(([n, X]) => h("tr", {}, h("td", {}, n),
-          h("td", { class: "num" }, X.up_calls ? `${pc(X.up_rate)} (${X.up_hits}/${X.up_calls})` : "–"),
-          h("td", { class: "num" }, X.down_calls ? `${pc(X.down_rate)} (${X.down_hits}/${X.down_calls})` : "–"),
+        h("thead", {}, h("tr", {}, ["", "Right about going up", "Right about going down", "Its 20 best picks", "Days checked"].map((t, i) => h("th", { class: i ? "num" : "" }, t)))),
+        h("tbody", {}, (T.shown === "amvgg" ? [["With amvgg (on this site)", T.amvgg], ["Without amvgg", T.plain]] : [["Without amvgg (on this site)", T.plain], ["With amvgg", T.amvgg]]).map(([n, X]) => h("tr", {}, h("td", {}, n),
+          h("td", { class: "num" }, X.up_calls ? `${pc(X.up_rate)} (${X.up_hits} of ${X.up_calls})` : "–"),
+          h("td", { class: "num" }, X.down_calls ? `${pc(X.down_rate)} (${X.down_hits} of ${X.down_calls})` : "–"),
           h("td", { class: "num" }, pct(X.top20)), h("td", { class: "num" }, X.days_scored)))))),
     h("span", { class: "sub" }, T.shown === "amvgg"
-      ? "The version with amvgg has been the shown forecast since 23 December 2026. Before that it ran as a trial, so the record above includes " +
-        "calls saved daily during the trial. The version without amvgg keeps running for comparison and isn't shown anywhere else."
-      : "This version runs live alongside the shown forecast and isn't shown anywhere else. If it does better over a few months, it becomes the shown one."));
+      ? "Both versions make a guess every day, and we check them on the same days. Since 23 December 2026 this site shows the one that also looks at amvgg. " +
+        "Before that it was an experiment, so the results above include guesses it saved while we were still testing it."
+      : "This version makes its own guess every day, but we don't show those guesses on the site. If it does better over a few months, we'll switch to it."));
   if (!R.days_scored) {
     box.replaceChildren(...head, h("div", { class: "acts" },
-      card("Daily forecasts saved", R.days_logged.toLocaleString(), `since ${d(R.first)}`),
-      card("First results", d(R.next_result), `when the first forecast's ${R.horizon} days are over`),
-      card("To beat (from tests)", `${pc(bt.up_precision)} · ${pc(bt.down_precision)}`, `"likely up" calls that rose ${fp}%+ · "likely down" calls that dropped ${fp}%+`)), trial);
+      card("Forecasts saved so far", R.days_logged.toLocaleString(), `One a day since ${d(R.first)}.`),
+      card("First results", d(R.next_result), `That is when the first forecast's ${R.horizon} days are over.`),
+      card("What it did in tests", `${pc(bt.up_precision)} and ${pc(bt.down_precision)}`, `How often it was right about a value going up, and about a value going down, by ${fp}% or more.`)), trial);
     return;
   }
   box.replaceChildren(...head, h("div", { class: "acts" },
-      card(`"Likely up" calls that rose ${fp}%+`, pc(R.up_rate), `${R.up_hits.toLocaleString()} of ${R.up_calls.toLocaleString()} · ${vs(R.up_rate, bt.up_precision)}`, "up"),
-      card(`"Likely down" calls that dropped ${fp}%+`, pc(R.down_rate), `${R.down_hits.toLocaleString()} of ${R.down_calls.toLocaleString()} · ${vs(R.down_rate, bt.down_precision)}`, "down"),
-      card(`Top 20 picks, ${R.horizon}-day change`, pct(R.top20), `all pets ${pct(R.all)} · test: ${pct(bt.top20)}`),
-      card("Days checked", R.days_scored.toLocaleString(), `${R.days_waiting} still running · next ${d(R.next_result)}`)),
+      card("When it said a value would go up", `Right ${pc(R.up_rate)} of the time`, `${R.up_hits.toLocaleString()} of ${R.up_calls.toLocaleString()} went up ${fp}% or more.${inTest(bt.up_precision)}`),
+      card("When it said a value would go down", `Right ${pc(R.down_rate)} of the time`, `${R.down_hits.toLocaleString()} of ${R.down_calls.toLocaleString()} went down ${fp}% or more.${inTest(bt.down_precision)}`),
+      card("The 20 pets it liked most each day", pct(R.top20), `That is their average change after ${R.horizon} days. The average pet changed by ${pct(R.all)}.${inTest(bt.top20, pct)}`),
+      card("Days checked so far", R.days_scored.toLocaleString(), `${R.days_waiting} more are still waiting for their result. The next one comes on ${d(R.next_result)}.`)),
+    h("details", { class: "help" }, h("summary", {}, "See the result of every day"),
     h("div", { class: "tablewrap" }, h("table", {},
-      h("thead", {}, h("tr", {}, ["Forecast of", "Checked", "Up calls right", "Down calls right", "Top 20 change", "All pets"].map((t, i) => h("th", { class: i > 1 ? "num" : "" }, t)))),
+      h("thead", {}, h("tr", {}, ["Forecast from", "Checked on", "Right about going up", "Right about going down", "Its 20 best picks", "Average pet"].map((t, i) => h("th", { class: i > 1 ? "num" : "" }, t)))),
       h("tbody", {}, R.days.slice().reverse().map(x => h("tr", {}, h("td", {}, d(x.asof)), h("td", {}, d(x.scored_on)),
-        h("td", { class: "num" }, x.up_calls ? `${x.up_hits} / ${x.up_calls}` : "–"), h("td", { class: "num" }, x.down_calls ? `${x.down_hits} / ${x.down_calls}` : "–"),
-        h("td", { class: "num" }, pct(x.top20)), h("td", { class: "num" }, pct(x.all))))))),
-    h("p", { class: "note" }, `Daily forecasts overlap (each covers ${R.horizon} days), so neighbouring days share most of their outcome, ` +
-      "and the counts above include the same pet once for every day it was called: they are pet-days, not separate bets. " +
-      "Judge the record over months, not days. Values come from this site's own checks of Elvebredd's list."), trial);
+        h("td", { class: "num" }, x.up_calls ? `${x.up_hits} of ${x.up_calls}` : "–"), h("td", { class: "num" }, x.down_calls ? `${x.down_hits} of ${x.down_calls}` : "–"),
+        h("td", { class: "num" }, pct(x.top20)), h("td", { class: "num" }, pct(x.all)))))))),
+    help("What should I keep in mind?",
+      `Each forecast covers ${R.horizon} days, so the forecasts of two days in a row are mostly about the same thing. A pet we guessed right five days in a row also counts five times. That makes good and bad weeks look bigger than they are, so judge the forecast over months.`,
+      "\"In tests\" means we let the program guess on old values where we already knew the answer. The results on this page are different: those guesses were saved before anyone knew what would happen."), trial);
 }
 // ---- item page: wanted vs offered over time (site/demand.json, daily counts from both sites' trade offers) ----
 // Days are shown as they are or added up into weeks (Monday to Sunday). Each site's count is turned into a share of all
@@ -1575,7 +1597,7 @@ async function demandChart(el, it, sumEl) {
     if (S.item !== it.name) return;
   }
   const kind = isPet(it) ? S.var : "v", raw = ((DEM.items || {})[it.name] || {})[kind] || {};
-  const kindTxt = isPet(it) ? `${VAR[S.var]} ${it.name}, any potion` : it.name;
+  const kindTxt = isPet(it) ? `the ${VAR[S.var]} ${it.name}, with or without Fly and Ride` : it.name;
   const days = (DEM.days || []).map(x => Date.parse(x + "T00:00Z")), byDay = demStep === "d";
   // bucket of each day: the day itself, or the Monday starting its week
   const start = byDay ? days : days.map(t => t - ((new Date(t).getUTCDay() + 6) % 7) * DAY);
@@ -1612,14 +1634,14 @@ async function demandChart(el, it, sumEl) {
   const dot = col => h("span", { class: "dot", style: `background:${col}` });
   const controls = h("div", { class: "demctl" },
     h("div", { class: "seg", role: "group", "aria-label": "Lines shown" },
-      btn(demLines.w, "Show or hide the wanted line", () => { demLines.w = !demLines.w; }, dot("var(--up)"), "Wanted"),
-      btn(demLines.o, "Show or hide the offered line", () => { demLines.o = !demLines.o; }, dot("var(--down)"), "Offered")),
+      btn(demLines.w, "Show or hide the line for people who want it", () => { demLines.w = !demLines.w; }, dot("var(--up)"), "Want it"),
+      btn(demLines.o, "Show or hide the line for people who offer it", () => { demLines.o = !demLines.o; }, dot("var(--down)"), "Offer it")),
     h("div", { class: "seg", role: "group", "aria-label": "Show as" },
-      btn(pct, `Share of all asks / offers that ${unit} (fair across sites and time)`, () => { demMode = "pct"; }, "%"),
-      btn(!pct, `Number of asks / offers that ${unit}, both sites added up`, () => { demMode = "n"; }, "Number")),
+      btn(pct, `Out of everything people want or offer that ${unit}. Best for comparing over time.`, () => { demMode = "pct"; }, "Percent"),
+      btn(!pct, `How many times people wanted or offered it that ${unit}, both sites together`, () => { demMode = "n"; }, "Count")),
     h("div", { class: "seg", role: "group", "aria-label": "Step" },
-      btn(byDay, "One point per day (noisier, most useful for the last few weeks)", () => { demStep = "d"; }, "Day"),
-      btn(!byDay, "One point per week, Monday to Sunday", () => { demStep = "w"; }, "Week")),
+      btn(byDay, "One point per day. Jumps around more." , () => { demStep = "d"; }, "By day"),
+      btn(!byDay, "One point per week, Monday to Sunday", () => { demStep = "w"; }, "By week")),
     // dates: weeks that overlap From–To are shown
     ...[["From", demFrom, v => { demFrom = v; }], ["To", demTo, v => { demTo = v; }]].map(([lbl, v, set]) =>
       h("label", { class: "demdate" }, h("span", { class: "label" }, lbl), h("input", { class: "input", type: "date", value: v,
@@ -1628,18 +1650,18 @@ async function demandChart(el, it, sumEl) {
   const any = pts.some(p => p.w > 0 || p.o > 0);
   if (!any) {
     el.style.minHeight = "0";
-    el.replaceChildren(h("p", { class: "empty" }, `No trade offers mention ${kindTxt} in this range.`));
+    el.replaceChildren(h("p", { class: "empty" }, `Nobody wanted or offered this in the dates you picked.`));
     sumEl.replaceChildren(controls);
     return;
   }
   el.style.minHeight = "";
   const recent = pts.slice(byDay ? -7 : -4), rw = mean(recent.map(p => p.w)), ro = mean(recent.map(p => p.o));
-  const last = byDay ? "Last 7 days" : "Last 4 weeks";
+  const last = byDay ? "the last 7 days" : "the last 4 weeks";
   sumEl.replaceChildren(controls, h("span", { class: "sub" }, pct
-    ? `${kindTxt}: the item's share of all asks or all offers each ${unit}, both sites averaged. ${last}: wanted ${fmtV(rw)}, ` +
-      `offered ${fmtV(ro)}` + (rw && ro ? ` (its share of asks is ${(rw / ro).toFixed(1)}× its share of offers).` : ".")
-    : `${kindTxt}: asks and offers counted each ${unit}, both sites added up (once per person per day). ${last}: ${fmtV(rw)} wanted, ` +
-      `${fmtV(ro)} offered a ${unit}. Counts also follow how many offers were collected (amvgg's in full only since 1 Dec 2026, about 6 times more), so use % to compare over time.`));
+    ? `This is about ${kindTxt}. Over ${last}, it made up ${fmtV(rw)} of everything people want in trade offers, and ${fmtV(ro)} of everything they offer.` +
+      (rw && ro ? (rw >= ro * 1.05 ? ` Compared with the average item, it is wanted ${(rw / ro).toFixed(1)} times as much as it is offered.` : ro >= rw * 1.05 ? ` Compared with the average item, it is offered ${(ro / rw).toFixed(1)} times as much as it is wanted.` : " That is about the same balance as the average item.") : "")
+    : `This is about ${kindTxt}. Over ${last}, people wanted it about ${fmtV(rw)} times a ${unit} and offered it about ${fmtV(ro)} times a ${unit}. ` +
+      `We only collect all of amvgg's offers since 1 Dec 2026, about 6 times more than before, so use Percent to compare with older dates.`));
   const lines = [["w", "var(--up)", "Wanted"], ["o", "var(--down)", "Offered"]].filter(([k]) => demLines[k]);
   const hi = d3.max(pts, p => Math.max(...lines.map(([k]) => p[k] ?? 0))) || (pct ? 0.01 : 1);
   const { svg, x, y, H, m, show } = frame(el, 240, [0, hi], d3.extent(pts, p => p.t), pct ? v => shareTxt(v) : d3.format("~s"), d3.utcFormat(pts.length > 20 && !byDay ? "%b %Y" : "%-d %b"));
@@ -1647,14 +1669,14 @@ async function demandChart(el, it, sumEl) {
     svg.append("path").datum(pts).attr("fill", "none").style("stroke", col).attr("stroke-width", 2)
       .attr("d", d3.line().defined(p => p[k] != null).curve(d3.curveMonotoneX).x(p => x(p.t)).y(p => y(p[k])));
   const guide = svg.append("line").attr("y1", m.t).attr("y2", H - m.b).style("stroke", "var(--axis)").attr("visibility", "hidden");
-  const site = (c, i) => S2[c][0][i] == null ? null : `${SRC[c]}: wanted ${fmtV(S2[c][0][i])}, offered ${fmtV(S2[c][1][i])}`;
+  const site = (c, i) => S2[c][0][i] == null ? null : `${SRC[c]}: ${fmtV(S2[c][0][i])} want it, ${fmtV(S2[c][1][i])} offer it`;
   svg.append("rect").attr("x", m.l).attr("y", m.t).attr("width", x.range()[1] - m.l).attr("height", H - m.t - m.b).attr("fill", "transparent")
     .on("pointermove pointerdown", e => {
       const [px, py] = d3.pointer(e, el), p = pts[d3.leastIndex(pts, q => Math.abs(x(q.t) - px))];
       guide.attr("x1", x(p.t)).attr("x2", x(p.t)).attr("visibility", "visible");
       const sofar = p.t + step > Date.parse(DEM.built) ? " (so far)" : "";  // the newest day / week isn't over yet
-      show(px, py, [`${byDay ? "" : "Week of "}${d3.utcFormat(byDay ? "%a %-d %b %Y" : "%-d %b %Y")(p.t)}${sofar}`, `Wanted: ${fmtV(p.w)}${pct ? " of all asks" : ""}`,
-        `Offered: ${fmtV(p.o)}${pct ? " of all offers" : ""}`, site("A", p.i), site("E", p.i)].filter(Boolean));
+      show(px, py, [`${byDay ? "" : "Week of "}${d3.utcFormat(byDay ? "%a %-d %b %Y" : "%-d %b %Y")(p.t)}${sofar}`, `Want it: ${fmtV(p.w)}${pct ? " of everything wanted" : ""}`,
+        `Offer it: ${fmtV(p.o)}${pct ? " of everything offered" : ""}`, site("A", p.i), site("E", p.i)].filter(Boolean));
     })
     .on("pointerleave", () => { guide.attr("visibility", "hidden"); show(); });
 }
@@ -1690,7 +1712,7 @@ function monthlyChart(el) {
       const [px, py] = d3.pointer(e, el), p = pts[d3.leastIndex(pts, q => Math.abs(x(q.t) - px))];
       guide.attr("x1", x(p.t)).attr("x2", x(p.t)).attr("visibility", "visible");
       show(px, py, [d3.utcFormat("%B %Y")(p.t), on.includes("E") && `Elvebredd: ${fmt(p.E)}`,
-        on.includes("A") && `amvgg: ${p.A == null ? "no log yet" : fmt(p.A)}`].filter(Boolean));
+        on.includes("A") && `amvgg: ${p.A == null ? "not published yet" : fmt(p.A)}`].filter(Boolean));
     })
     .on("pointerleave", () => { guide.attr("visibility", "hidden"); show(); });
 }
@@ -1729,13 +1751,13 @@ function drawCompare() {
       h("td", {}, h("button", { class: "x", title: "Remove", "aria-label": `Remove ${e.it.name}`, onclick: () => { list.splice(i, 1); setSide(sd, list); render(); } }, "×"))));
     const tot = ["A", "E"].map(s => total(list, s));
     return h("div", { class: "card side" },
-      h("h2", {}, `Side ${"AB"[n]}`, list.length ? h("button", { class: "x", style: "font-size:13px", onclick: () => { S[sd] = ""; render(); } }, "Clear") : null),
+      h("h2", {}, n ? "Side B (you get)" : "Side A (you give)", list.length ? h("button", { class: "x", style: "font-size:13px", onclick: () => { S[sd] = ""; render(); } }, "Clear") : null),
       box,
       list.length ? h("div", { class: "tablewrap" }, h("table", {},
         h("thead", {}, h("tr", {}, h("th", { class: "icocell" }), h("th", {}, "Item"), h("th", { class: "num" }, "amvgg"), h("th", { class: "num" }, "Elvebredd"), h("th"))),
         h("tbody", {}, rows, h("tr", { class: "tot" }, h("td"), h("td", {}, "Total"),
-          tot.map(t => h("td", { class: "num" }, fmt(t.sum), t.miss ? h("div", { class: "dim", style: "text-transform:none;font-weight:400" }, `${t.miss} not listed`) : null)), h("td")))))
-        : h("p", { class: "empty" }, "No items yet. Search above, or open an item and use “Add to side”."));
+          tot.map(t => h("td", { class: "num" }, fmt(t.sum), t.miss ? h("div", { class: "dim", style: "text-transform:none;font-weight:400" }, `${t.miss} not on this list`) : null)), h("td")))))
+        : h("p", { class: "empty" }, "Nothing here yet. Search for an item above to add it."));
   };
   $("#sides").replaceChildren(sideCard("ca", 0), sideCard("cb", 1));
   // verdict per list
@@ -1743,12 +1765,12 @@ function drawCompare() {
   $("#verdict").replaceChildren(...(!both ? [] : ["A", "E"].map(s => {
     const a = total(sides.ca, s), b = total(sides.cb, s), miss = a.miss + b.miss;
     const g = sideGap(a.sum, b.sum);
-    const txt = g == null ? "Can't compare" : g < FAIR ? "About even"
+    const txt = g == null ? "We can't compare these" : g < FAIR ? "Fair trade"
       : `Side ${b.sum > a.sum ? "B" : "A"} is worth ${pctTxt(g * 100).slice(1)} more`;
     return h("div", { class: "card" }, h("span", { class: "label" }, `On ${SRC[s]}`),
       h("span", { class: "big", style: `color:${COL[s]}` }, txt),
-      h("span", { class: "sub" }, `${fmt(a.sum)} vs ${fmt(b.sum)}` + (miss ? ` · ${miss} item${miss > 1 ? "s" : ""} not on this list, left out` : "")),
-      refVal(s) ? h("span", { class: "ref" }, `In Frost Dragons (FR): ${refTxt(inRef(a.sum, s)).slice(2).replace(/ Frost Dragons? \(FR\)/, "")} vs ${refTxt(inRef(b.sum, s)).slice(2).replace(/ Frost Dragons? \(FR\)/, "")}`) : null);
+      h("span", { class: "sub" }, `Side A adds up to ${fmt(a.sum)} and side B to ${fmt(b.sum)}.` + (miss ? ` ${miss} item${miss > 1 ? "s aren't" : " isn't"} on this list, so we left ${miss > 1 ? "them" : "it"} out.` : "")),
+      refVal(s) ? h("span", { class: "ref" }, `Counted in Fly Ride Frost Dragons: side A is ${refTxt(inRef(a.sum, s)).slice(2).replace(/ Frost Dragons? \(FR\)/, "")}, side B is ${refTxt(inRef(b.sum, s)).slice(2).replace(/ Frost Dragons? \(FR\)/, "")}`) : null);
   })));
   // overlaid history, one chart per list
   const all = [...sides.ca.map(e => ({ ...e, side: "A" })), ...sides.cb.map(e => ({ ...e, side: "B" }))];
@@ -1758,7 +1780,7 @@ function drawCompare() {
   box.replaceChildren(h("h2", {}, "Value history"),
     h("div", { class: "legend" }, all.map(e => h("span", {},
       h("i", { style: e.side === "B" ? `background:none;border-top:2px dashed ${e.col}` : `background:${e.col}` }),
-      `${e.it.name}${isPet(e.it) ? " · " + keyTxt(e.it, e.k) : ""} (side ${e.side})`))));
+      `${isPet(e.it) ? keyTxt(e.it, e.k) + " " : ""}${e.it.name} (side ${e.side})`))));
   const draws = [];
   for (const s of ["E", "A"]) {
     const el = h("div", { class: "chart" });
@@ -1775,7 +1797,7 @@ function cmpChart(el, all, s) {
   });
   if (!series.length) {
     el.style.minHeight = "0";
-    el.replaceChildren(h("p", { class: "empty" }, `No usable ${SRC[s]} history for these items and variants` + (s === "A" ? " (amvgg only logs fly ride changes)." : ".")));
+    el.replaceChildren(h("p", { class: "empty" }, `We have no ${SRC[s]} value history for these.` + (s === "A" ? " amvgg only publishes changes for fly ride versions." : "")));
     return;
   }
   el.style.minHeight = "";
@@ -1874,6 +1896,7 @@ function adList() {
   const by = { over: x => x.d, overv: x => x.g - x.w, ask: x => 1 / (1 + x.d) - 1, big: x => x.g }[S.asort];
   return xs.map(a => [a, adDeal(a)]).filter(([, x]) => x.d != null).map(([a, x]) => [a, by(x)]).sort((p, q) => q[1] - p[1]).map(x => x[0]);
 }
+const whenTxt = t => new Date(ts(t)).toLocaleString(undefined, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });  // the viewer's own time
 const ago = t => { const m = Math.max(0, Math.round((Date.now() - ts(t)) / 6e4)); return m < 60 ? `${m} min ago` : m < 48 * 60 ? `${Math.round(m / 60)} h ago` : `${Math.round(m / 1440)} days ago`; };
 // amvgg-style item tiles: the picture with its variant badges in the corner; repeats are grouped as "×3"
 function tiles(ids, q, T = ADS) {
@@ -1896,24 +1919,24 @@ function adCard(ad) {
   const why = () => {
     const ts = give.concat(get).map(i => tokInfo(i)), ph = [...new Set(ts.filter(t => !t.it).map(t => `“${t.name}”`))];
     const miss = [...new Set(ts.filter(t => t.it && t.it[s][t.k] == null).map(t => t.name))];
-    if (!give.length || !get.length) return "one side is empty";
-    if (ph.length) return `includes ${ph.join(", ")}`;
-    if (miss.length) return `${miss.slice(0, 2).join(", ")}${miss.length > 2 ? "…" : ""}: no ${SRC[s]} value`;
-    return `no ${SRC[s]} value`;
+    if (!give.length || !get.length) return "One side is empty";
+    if (ph.length) return `It includes ${ph.join(", ")}`;
+    if (miss.length) return `${miss.slice(0, 2).join(", ")}${miss.length > 2 ? " and more" : ""} ${miss.length > 1 ? "aren't" : "isn't"} on ${SRC[s]}`;
+    return `Not on ${SRC[s]}`;
   };
-  const deal = d == null ? h("div", { class: "ag-deal na" }, h("b", {}, "Can't value"), h("span", {}, why()))
-    : sideGap(g, w) < FAIR ? h("div", { class: "ag-deal fair" }, h("b", {}, "Fair"), h("span", {}, `${fmt(g)} for ${fmt(w)}`))
-    : d > 0 ? h("div", { class: "ag-deal over" }, h("b", {}, `+${Math.round(d * 100)}% overpay`), h("span", {}, `${fmt(g)} for ${fmt(w)}`),
-        d >= BAIT ? h("span", { class: "ag-bait", title: "Offers worth twice what they ask or more are usually scam bait or a typo." }, "⚠ too good to be true?") : null)
-    : h("div", { class: "ag-deal under" }, h("b", {}, `asks +${Math.round((1 / (1 + d) - 1) * 100)}%`), h("span", {}, `${fmt(g)} for ${fmt(w)}`));
+  const deal = d == null ? h("div", { class: "ag-deal na" }, h("b", {}, "We can't value this"), h("span", {}, why()))
+    : sideGap(g, w) < FAIR ? h("div", { class: "ag-deal fair" }, h("b", {}, "Fair"), h("span", {}, `gives ${fmt(g)}, wants ${fmt(w)}`))
+    : d > 0 ? h("div", { class: "ag-deal over" }, h("b", {}, `Overpays by ${Math.round(d * 100)}%`), h("span", {}, `gives ${fmt(g)}, wants ${fmt(w)}`),
+        d >= BAIT ? h("span", { class: "ag-bait", title: "They give at least twice what they ask for. That's usually a scam or a typing mistake." }, "⚠ Probably a scam or a typo") : null)
+    : h("div", { class: "ag-deal under" }, h("b", {}, `Wants ${Math.round((1 / (1 + d) - 1) * 100)}% more`), h("span", {}, `gives ${fmt(g)}, wants ${fmt(w)}`));
   const sum = (ids, x) => h("span", { class: "ag-sum" }, x != null ? `${SRC[s]} ${fmt(x)}` : "");
   return h("article", { class: "ag-row" },
-    h("div", { class: "ag-col" }, h("span", { class: "ag-lbl" }, "Looking for"),
-      h("div", { class: "ag-tiles" }, get.length ? tiles(get, S.ak.trim().toLowerCase()) : h("span", { class: "ag-none" }, "Offers")), sum(get, w)),
-    h("div", { class: "ag-col" }, h("span", { class: "ag-lbl" }, "Offering"),
+    h("div", { class: "ag-col" }, h("span", { class: "ag-lbl" }, "They want"),
+      h("div", { class: "ag-tiles" }, get.length ? tiles(get, S.ak.trim().toLowerCase()) : h("span", { class: "ag-none" }, "Any offers")), sum(get, w)),
+    h("div", { class: "ag-col" }, h("span", { class: "ag-lbl" }, "They give"),
       h("div", { class: "ag-tiles" }, give.length ? tiles(give, S.ag.trim().toLowerCase()) : h("span", { class: "ag-none" }, "Nothing listed")), sum(give, g)),
     deal,
-    h("div", { class: "ag-when" }, h("span", { class: "ag-src " + src }, SRC[src]), h("span", { title: t.replace("T", " ") + " UTC" }, ago(t))));
+    h("div", { class: "ag-when" }, h("span", { class: "ag-src " + src }, SRC[src]), h("span", { title: whenTxt(t) }, ago(t))));
 }
 // A full item name in "Offering" or "Looking for" loads that item's offers from the last 30 days (site/offers/<slug>.json,
 // built by build_offers.py); otherwise the tab shows the newest offers (ads.json). ADS is whichever set is in use.
@@ -1948,14 +1971,14 @@ async function drawAds(reset = true) {
   $("#adlist").append(...next.map(adCard));
   adShown += next.length;
   $("#admore").hidden = adShown >= adCurrent.length;
-  $("#adcount").textContent = adCurrent.length ? `${adCurrent.length.toLocaleString()} offer${adCurrent.length === 1 ? "" : "s"}` + (S.asort !== "new" || S.adeal || parseFloat(S.amin) > 0 ? `, valued on ${SRC[S.al]}` : "") : "No offers match these filters.";
+  $("#adcount").textContent = adCurrent.length ? `${adCurrent.length.toLocaleString()} offer${adCurrent.length === 1 ? "" : "s"} found` : "No offers match these filters.";
   if (ADS.item) {
     const n = Object.values(ADS.counts).reduce((a, b) => a + b, 0), trimmed = Object.values(ADS.counts).some(c => c > ADS.per_day);
-    $("#adwhen").textContent = `${ADS.item}: ${n.toLocaleString()} offers in the last ${ADS.days} days` +
-      (trimmed ? ` · ${ADS.ads.length.toLocaleString()} shown (busy days: ${ADS.per_day} a day, spread over the day)` : "");
+    $("#adwhen").textContent = `${ADS.item} was in ${n.toLocaleString()} offers in the last ${ADS.days} days.` +
+      (trimmed ? ` That's too many to keep, so we saved up to ${ADS.per_day} a day.` : "");
   } else if (S.at && ADS.ads.length && timeRange(S.at, S.af, S.au)[0] < ts(ADS.ads.at(-1)[1])) {
-    $("#adwhen").textContent = `Without an item, only the newest ${ADS.ads.length.toLocaleString()} offers are loaded (since ${ago(ADS.ads.at(-1)[1])}) · pick an item name to go back up to 30 days`;
-  } else $("#adwhen").textContent = ADS.ads.length ? `Newest offer ${ago(ADS.ads[0][1])} · ${ADS.ads.length.toLocaleString()} offers loaded · pick an item name to see its last 30 days` : "";
+    $("#adwhen").textContent = `These are only the newest offers, back to ${ago(ADS.ads.at(-1)[1])}. Pick an item to see up to 30 days.`;
+  } else $("#adwhen").textContent = ADS.ads.length ? `The newest one was posted ${ago(ADS.ads[0][1])}. Pick an item to see its last 30 days.` : "";
 }
 
 // ---- Trades tab (site/trades.json: every completed amvgg trade, items only), behind a code ----
@@ -1987,11 +2010,11 @@ function trCard(tr) {
   const [t, a, b] = tr, { a: va, b: vb, d } = trDeal(tr), q = $("#tq").value.trim().toLowerCase();
   const side = (ids, v) => h("div", { class: "ag-col" }, h("div", { class: "ag-tiles" }, tiles(ids, q, TR)),
     h("span", { class: "ag-sum" }, v != null ? `${SRC[S.al]} ${fmt(v)}` : ""));
-  const deal = d == null ? h("div", { class: "ag-deal na" }, h("b", {}, "Can't value"))
-    : d < FAIR ? h("div", { class: "ag-deal fair" }, h("b", {}, "Fair"), h("span", {}, `${fmt(va)} for ${fmt(vb)}`))
-    : h("div", { class: "ag-deal over" }, h("b", {}, `${vb > va ? "First" : "Second"} side got ${Math.round(d * 100)}% more`), h("span", {}, `${fmt(va)} for ${fmt(vb)}`));
+  const deal = d == null ? h("div", { class: "ag-deal na" }, h("b", {}, "We can't value this"))
+    : d < FAIR ? h("div", { class: "ag-deal fair" }, h("b", {}, "Fair"), h("span", {}, `first gave ${fmt(va)}, second gave ${fmt(vb)}`))
+    : h("div", { class: "ag-deal over" }, h("b", {}, `${vb > va ? "First" : "Second"} trader got ${Math.round(d * 100)}% more`), h("span", {}, `first gave ${fmt(va)}, second gave ${fmt(vb)}`));
   return h("article", { class: "ag-row" }, side(a, va), side(b, vb), deal,
-    h("div", { class: "ag-when" }, h("span", { title: t.replace("T", " ") + " UTC" }, ago(t))));
+    h("div", { class: "ag-when" }, h("span", { title: whenTxt(t) }, ago(t))));
 }
 async function drawTrades(reset = true) {
   $("#tlock").hidden = trUnlocked; $("#tbody").hidden = !trUnlocked;
@@ -2007,8 +2030,8 @@ async function drawTrades(reset = true) {
   $("#tlist").append(...next.map(trCard));
   trShown += next.length;
   $("#tmore").hidden = trShown >= trCurrent.length;
-  $("#tcount").textContent = trCurrent.length ? `${trCurrent.length.toLocaleString()} trade${trCurrent.length === 1 ? "" : "s"}` : "No trades match.";
-  $("#twhen").textContent = `${TR.trades.length.toLocaleString()} trades${TR.trades.length ? ` since ${dateTxt(TR.trades.at(-1)[0])}` : ""}`;
+  $("#tcount").textContent = trCurrent.length ? `${trCurrent.length.toLocaleString()} trade${trCurrent.length === 1 ? "" : "s"} found` : "No trades match these filters.";
+  $("#twhen").textContent = TR.trades.length ? `We have saved ${TR.trades.length.toLocaleString()} trades since ${dateTxt(TR.trades.at(-1)[0])}.` : "";
 }
 $("#tlock").addEventListener("submit", e => {
   e.preventDefault();
@@ -2055,7 +2078,7 @@ function wantedRow(r, i) {
     h("td", {}, h("div", { class: "nm" }, r.it.name, pet ? bdgs(badgeTags(r.k)) : null),
       h("div", { class: "dim" }, pet ? keyTxt(r.it, r.k) : r.it.cat)),
     srcs.map(s => h("td", { class: "num" }, h("b", {}, r.by[s][1].toLocaleString()), h("span", { class: "dim" }, " / " + r.by[s][0].toLocaleString()))),
-    h("td", { class: "hide-sm", style: "min-width:120px" }, tot ? h("div", { class: "meter", title: `${r.want} wanted, ${r.off} offered` },
+    h("td", { class: "hide-sm", style: "min-width:120px" }, tot ? h("div", { class: "meter", title: `${r.want} want it, ${r.off} offer it` },
       h("i", { style: `width:${100 * r.wS / tot}%;background:var(--up)` }), h("i", { style: `width:${100 * r.oS / tot}%;background:var(--muted)` })) : null));
 }
 async function drawWanted(reset = true) {
@@ -2067,27 +2090,27 @@ async function drawWanted(reset = true) {
   if (reset) {
     wShown = 0; wCurrent = wantedRows();
     $("#wtbl").replaceChildren(h("thead", {}, h("tr", {}, h("th", { class: "num" }, "#"), h("th", { class: "icocell" }), h("th", {}, "Item"),
-      srcs.map(s => h("th", { class: "num" }, SRC[s], h("span", { class: "dim" }, " wanted / offered"))),
-      h("th", { class: "hide-sm" }, "Wanted vs offered"))), h("tbody"));
+      srcs.map(s => h("th", { class: "num" }, SRC[s], h("div", { class: "dim" }, "want it / offer it"))),
+      h("th", { class: "hide-sm", title: "Green: people who want it. Grey: people who offer it." }, "Want it (green) or offer it (grey)"))), h("tbody"));
   }
   const next = wCurrent.slice(wShown, wShown + PAGE);
   $("#wtbl").tBodies[0].append(...next.map((r, i) => wantedRow(r, wShown + i)));
   wShown += next.length;
   $("#wmore").hidden = wShown >= wCurrent.length;
   $("#wcount").textContent = wCurrent.length ? `${wCurrent.length.toLocaleString()} item${wCurrent.length === 1 ? "" : "s"}` : "Nothing matches these filters.";
-  $("#wwhen").textContent = `Last ${ACT.days} days · ${srcs.map(s => `${(ACT.ads[s] || 0).toLocaleString()} ${SRC[s]} offers`).join(", ")} · built ${ago(ACT.built.slice(0, 16))}`;
+  $("#wwhen").textContent = `Counted from ${srcs.map(s => `${(ACT.ads[s] || 0).toLocaleString()} ${SRC[s]} offers`).join(" and ")} in the last ${ACT.days} days. Updated ${ago(ACT.built.slice(0, 16))}.`;
 }
 
 // ---- page titles (header above every tab) ----
 const PAGES = {
-  list: ["Values", "amvgg and Elvebredd values side by side, with every logged value change."],
-  updates: ["Value changes", "Every value change on both lists, newest first."],
-  wanted: ["Most wanted", "What traders asked for most in the last 7 days, against what they offered."],
-  ads: ["Offers", "The newest trade offers from the amvgg and Elvebredd trade centres."],
-  trades: ["Trades", "Every completed amvgg trade we have collected, searchable by item."],
-  compare: ["Compare", "Price two sides of a trade on both lists."],
-  journal: ["Journal", "Every pet and item: where it comes from, what it does, and how it trades."],
-  stats: ["Stats & track record", "What has been collected, and how the forecasts are doing."],
+  list: ["Values", "Look up what any Adopt Me item is worth on amvgg and Elvebredd."],
+  updates: ["Value changes", "Every time amvgg or Elvebredd changes a value, it shows up here. The newest changes come first."],
+  wanted: ["Most wanted", "See which items people ask for most in trade offers, and how often others offer them."],
+  ads: ["Trade offers", "See what people are offering and asking for right now on amvgg and Elvebredd, and whether it's a fair deal."],
+  trades: ["Completed trades", "See what people really traded on amvgg. Search for an item to find out what others got for it."],
+  compare: ["Trade calculator", "Check whether a trade is fair before you accept it."],
+  journal: ["Journal", "Find out where every pet and item comes from, whether you can still get it, and what it's worth."],
+  stats: ["Forecast results & stats", "See how often our forecasts were right, what gets traded most, and how much data we've collected."],
 };
 let LEDE = null;
 
@@ -2127,8 +2150,7 @@ async function drawJournal() {
         h("div", { class: "jstack" }, [top[1], top[0], top[2]].filter(Boolean).map(i => h("img", { src: i.img, alt: "", referrerpolicy: "no-referrer", onerror: e => e.target.remove() }))),
         h("b", {}, label), h("span", { class: "sub" }, `${xs.length.toLocaleString()} ${xs.length === 1 ? "item" : "items"}`));
     })),
-    h("p", { class: "note" }, "Facts (where an item comes from, which egg it hatches from, whether it's still sold) come from the game's own item catalog on playadopt.me " +
-      "and update notes. Values, history and trading come from this site's own collection of amvgg and Elvebredd data."));
+    h("p", { class: "note" }, "The facts about each item come from the official Adopt Me site, playadopt.me. The values and trades come from amvgg and Elvebredd."));
 }
 
 function drawJCat(box) {
@@ -2174,8 +2196,8 @@ async function drawEntry(box, it) {
     ["Rarity", it.rarity ? h("span", { class: "rar", style: `--rc:${RC[it.rarity] || "var(--muted)"}` }, it.rarity) : null],
     ["Comes from", f.origin || it.origin],
     ["Hatches from", f.egg ? (eggIt ? h("a", { href: "#", onclick: e => { e.preventDefault(); openEntry(eggIt); } }, f.egg) : f.egg) : null],
-    ["Sold in the game now", yn(f.sale, "Yes", "No, only by trading")],
-    ["Event currency", f.cur ? (f.cost ? `${f.cost.toLocaleString()} ${f.cur}` : f.cur) : null],
+    ["Can you still get it in the game?", yn(f.sale, "Yes", "No, only by trading")],
+    ["Price in the event", f.cur ? (f.cost ? `${f.cost.toLocaleString()} ${f.cur}` : f.cur) : null],
     ["Worn on", f.slot], ["Uses", f.uses], ["Helps when your pet is", f.boost],
     ["Is an egg", f.isegg ? "Yes" : null],
   ].filter(([, v]) => v != null && v !== "");
@@ -2184,16 +2206,16 @@ async function drawEntry(box, it) {
   const mk = s => {
     const v = it[s][k], hst = it.hist[s][k] || [];
     if (v == null) return [];
-    const out = [card(`${SRC[s]} value${kTxt ? " · " + kTxt : ""}`, fmt(v), (p => p == null ? "30-day change unknown" : `30 days ${pctTxt(p)}`)(change(it, s, 30, k)))];
+    const out = [card(`${SRC[s]} value${kTxt ? ` (${kTxt})` : ""}`, fmt(v), (p => p == null ? "30-day change not known" : moveTxt(p, "in 30 days"))(change(it, s, 30, k)))];
     if (complete(hst, v) && hst.length > 1) {
       const top = hst.reduce((a, b) => b[1] >= a[1] ? b : a), first = hst[0];
-      out.push(card(`${SRC[s]} all-time high`, fmt(top[1]), top[1] > v ? `${dateTxt(top[0])} · now ${pctTxt((v - top[1]) / top[1] * 100)}` : `${dateTxt(top[0])} · it's there now`));
-      if (s === "E") out.push(card("Since Elvebredd's log began", pctTxt((v - first[1]) / first[1] * 100), `${fmt(first[1])} on ${dateTxt(first[0])} → ${fmt(v)} now`, pctCls((v - first[1]) / first[1] * 100)));
+      out.push(card(`Highest ${SRC[s]} value we know of`, fmt(top[1]), top[1] > v ? `On ${dateTxt(top[0])}. It is ${pctTxt((v - top[1]) / top[1] * 100).slice(1)} lower now.` : `Reached on ${dateTxt(top[0])}, and it's still there.`));
+      if (s === "E") out.push(card("Change since our first record", pctTxt((v - first[1]) / first[1] * 100), `From ${fmt(first[1])} on ${dateTxt(first[0])} to ${fmt(v)} now, on Elvebredd.`, pctCls((v - first[1]) / first[1] * 100)));
     }
     return out;
   };
   const dem = (it.demand || {})[k];
-  const market = h("div", { class: "acts" }, mk("E"), mk("A"), dem ? card("amvgg demand", dem, kTxt) : null);
+  const market = h("div", { class: "acts" }, mk("E"), mk("A"), dem ? card("Demand on amvgg", dem, kTxt ? `For the ${kTxt} version.` : "") : null);
   const trade = h("div", { class: "acts" });
   const siblings = (f.origin || it.origin) ? DATA.items.filter(i => i !== it && i.origin && i.origin === (f.origin || it.origin)).sort((a, b) => worth(b) - worth(a)) : [];
   const chip = i => h("span", { class: "chip click", role: "link", tabindex: 0, title: i.name, onclick: () => openEntry(i), onkeydown: e => e.key === "Enter" && openEntry(i) }, icon(i), i.name);
@@ -2205,24 +2227,24 @@ async function drawEntry(box, it) {
         h("h2", {}, it.name),
         h("dl", { class: "facts" }, facts.flatMap(([t, v]) => [h("dt", {}, t), h("dd", {}, v)])),
         h("div", { class: "cmpadd" },
-          h("button", { class: "btn", onclick: () => { if (pet) [S.var, S.pot] = ["r", "fr"]; S.j = ""; openItem(it); } }, "Values, history & trades →")))),
-    h("section", { class: "section" }, h("h2", {}, "On the value lists"), market.children.length ? market : h("p", { class: "empty" }, "Neither list values it.")),
-    h("section", { class: "section" }, h("h2", {}, `Trading, last 7 days${kTxt ? " · all variants" : ""}`), trade),
+          h("button", { class: "btn", onclick: () => { if (pet) [S.var, S.pot] = ["r", "fr"]; S.j = ""; openItem(it); } }, "See its values and trades →")))),
+    h("section", { class: "section" }, h("h2", {}, "What it's worth"), market.children.length ? market : h("p", { class: "empty" }, "This item isn't on either value list.")),
+    h("section", { class: "section" }, h("h2", {}, `Trades and offers in the last 7 days${kTxt ? " (every version)" : ""}`), trade),
     siblings.length ? h("section", { class: "section" }, h("h2", {}, `Also from ${f.origin || it.origin}`),
-      h("div", { class: "chips" }, siblings.slice(0, 30).map(chip)), siblings.length > 30 ? h("p", { class: "note" }, `and ${siblings.length - 30} more.`) : null) : null,
-    h("section", { class: "section" }, h("h2", {}, "In the official update notes"),
+      h("div", { class: "chips" }, siblings.slice(0, 30).map(chip)), siblings.length > 30 ? h("p", { class: "note" }, `And ${siblings.length - 30} more.`) : null) : null,
+    h("section", { class: "section" }, h("h2", {}, "Mentioned in Adopt Me news"),
       news.length ? h("ul", { class: "jnews" }, news.map(([sl, title, d]) => h("li", {}, h("time", { datetime: d }, d ? dateTxt(d + "T00:00") : ""),
         h("a", { href: `https://www.playadopt.me/news/${sl}`, target: "_blank", rel: "noopener" }, title))))
-        : h("p", { class: "empty" }, "No update note on playadopt.me names it (they go back to 2020).")));
+        : h("p", { class: "empty" }, "We found no news post on playadopt.me that mentions it. We looked back to 2020.")));
   // trading from activity.json (shared with the item pages)
-  try { await loadAct(); } catch { trade.replaceWith(h("p", { class: "empty" }, "Couldn't load trading activity.")); return; }
+  try { await loadAct(); } catch { trade.replaceWith(h("p", { class: "empty" }, "Couldn't load the trading data. Try refreshing.")); return; }
   if (S.tab !== "journal" || slug(it.name) !== S.j) return;
   const a = ACT.items[it.name] || { t: {}, o: {} }, sum = o => Object.values(o || {}).reduce((x, y) => x + y, 0);
   const side = s => { const o = (a.o || {})[s] || {}; return [sum(Object.values(o).map(x => x[1])), sum(Object.values(o).map(x => x[0]))]; };
   const [wA, oA] = side("A"), [wE, oE] = side("E");
-  trade.replaceChildren(card("Completed amvgg trades", (a.n ?? sum(a.t)).toLocaleString(), `of ${ACT.trades.toLocaleString()} collected`),
-    card("Wanted in offers", (wA + wE).toLocaleString(), `amvgg ${wA.toLocaleString()} · Elvebredd ${wE.toLocaleString()}`),
-    card("Offered in offers", (oA + oE).toLocaleString(), `amvgg ${oA.toLocaleString()} · Elvebredd ${oE.toLocaleString()}`));
+  trade.replaceChildren(card("Completed trades on amvgg", (a.n ?? sum(a.t)).toLocaleString(), `Out of ${ACT.trades.toLocaleString()} trades we saw.`),
+    card("Times people asked for it", (wA + wE).toLocaleString(), `${wA.toLocaleString()} on amvgg and ${wE.toLocaleString()} on Elvebredd.`),
+    card("Times people offered it", (oA + oE).toLocaleString(), `${oA.toLocaleString()} on amvgg and ${oE.toLocaleString()} on Elvebredd.`));
 }
 
 // ---- controls ----
@@ -2262,18 +2284,15 @@ fetch("data.json").then(r => r.json()).then(d => {
   BYSLUG = new Map(d.items.map(i => [slug(i.name), i]));
   const cats = [...new Set(d.items.map(i => i.cat))].sort((a, b) => (a !== "pets") - (b !== "pets") || a.localeCompare(b));
   for (const id of ["#cat", "#wc"]) $(id).append(h("option", { value: "all" }, "All categories"), ...cats.map(c => h("option", { value: c }, c[0].toUpperCase() + c.slice(1))));
-  const nA = d.items.filter(i => Object.keys(i.A).length).length, nE = d.items.filter(i => Object.keys(i.E).length).length;
-  const nH = d.items.reduce((n, i) => n + Object.values(i.hist.A).concat(Object.values(i.hist.E)).reduce((m, x) => m + x.length, 0), 0);
-  LEDE = ["Tracking ", h("b", {}, d.items.length.toLocaleString()), " items: ", h("b", {}, nA.toLocaleString()), " on amvgg and ",
-    h("b", {}, nE.toLocaleString()), " on Elvebredd, with ", h("b", {}, nH.toLocaleString()), " logged values going back to September 2023."];
+  LEDE = ["Look up what any Adopt Me item is worth. We follow ", h("b", {}, d.items.length.toLocaleString()), " items on two value lists, amvgg and Elvebredd."];
+  if (refVal("A") && refVal("E")) LEDE.push(` The lists use different numbers: a Fly Ride Frost Dragon is ${fmt(refVal("A"))} on amvgg and ${fmt(refVal("E"))} on Elvebredd. So only compare items within the same list.`);
   $("#when").textContent = "Updated " + new Date(NOW).toLocaleString(undefined, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
-  $("#sidefoot").textContent = "Values " + $("#when").textContent.toLowerCase();
+  $("#sidefoot").textContent = $("#when").textContent.replace("Updated", "Values updated");
   sync(); render();
   loadFC().then(() => { if (S.tab === "list" && !S.item) render(); });  // adds the outlook chips to the list
   const hrs = (Date.now() - NOW) / 3600e3;
   if (hrs > 3) $(".pagehead").before(h("p", { class: "stale", role: "status" },
-    `Heads up: the value lists were last checked ${hrs > 48 ? Math.round(hrs / 24) + " days" : Math.round(hrs) + " hours"} ago (normally every hour). ` +
-    "The collector may be stuck, so values and forecasts here can be out of date."));
+    `Careful, these values may be old. We last checked the lists ${hrs > 48 ? Math.round(hrs / 24) + " days" : Math.round(hrs) + " hours"} ago. Normally we do that every hour, so something is probably stuck.`));
 }).catch(() => { $("#count").textContent = "Couldn't load the value data. Try refreshing."; });
 </script>
 </body>
