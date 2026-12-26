@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 23:46 UTC by the scrape workflow._
+_Updated 2026-12-26 23:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 23:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 101,456 | 2026-12-26T23:45 |
-| elve | 46 | 115,260 | 2026-12-26T23:45 |
+| amvgg | 46 | 101,750 | 2026-12-26T23:55 |
+| elve | 46 | 115,779 | 2026-12-26T23:55 |
 
-## AMVGG completed trades: 230,158 total
+## AMVGG completed trades: 230,196 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 6,253 |
+| 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 23:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:45 | **tarrace_house**: Gemstone Egg ×3 | **ClxudsandRxin**: Fly-A-Pet Potion |
-| 23:45 | **Sunset_Honeyz**: Chocolate Chip Bat Dragon (R), Ride-A-Pet Potion ×6 | **Proivoe98**: Majestic Pony (MFR) |
-| 23:45 | **RileyforSure28**: Owl (FR), Candicorn (R), Crocodile (FR), Pig (FR), Munchkin Cat (R), Lion (R) | **Diec19Nuevec**: Frost Dragon (FR) |
-| 23:45 | **Katsu_Yoon**: Tree Kangaroo (MFR) | **Y4_Y4Y4**: Dragonfruit Fox (MFR), Burger Bear (N), Bready Necklace, Pancake Stack, Peachick (N) |
-| 23:45 | **chxmtt**: Turtle (FR), Lion (FR) | **dannysniche**: Candicorn (NFR) |
-| 23:45 | **xMilliexKitty**: Pink Heart Glasses | **pacho_229**: Pink Cat Ear Headphones |
-| 23:45 | **xveziox**: Butter Knife | **no_name12345654321**: Picnic Basket, Pain au Chat ×2 |
-| 23:45 | **Leahplayss546**: Strawberry Tortle, Ride-A-Pet Potion | **Frizabrkk**: Albino Monkey |
-| 23:45 | **chapa4ka579**: Halloween White Skeleton Dog ×4 | **GYUGYUBINIM**: Ride-A-Pet Potion |
-| 23:45 | **galaxy_moonster**: Ride-A-Pet Potion ×4 | **JustDo_It097**: Spring Bunny Hood |
-| 23:45 | **Katsu_Yoon**: Burger Bear (M) | **Yupiterd**: Ride-A-Pet Potion ×10 |
-| 23:45 | **MILKY_GALAXYGUMMY**: Dire Wolf ×12 | **Katsu_Yoon**: Ride-A-Pet Potion |
-| 23:45 | **Hubxciak**: Hare (MFR) | **mushroomsaremyfav2**: Snowball Pet (MFR), Mule (MFR), Brown Springer Spaniel (MFR) |
-| 23:45 | **manicpov**: Golden Lettuce | **KailaLucy09**: Solar Burst Mega Neon Paint, Electric Tide Mega Neon Paint, Blue Boohoo Mega Neon Paint, Thunderfisher (N) |
-| 23:45 | **3Womp_Womp5**: Snowy Cookie ×6 | **sassy_queen123470**: Ride-A-Pet Potion |
+| 23:55 | **Sofia_dia123**: Ride-A-Pet Potion | **ClxudsandRxin**: Crystal Egg ×18 |
+| 23:55 | **svjski**: Chocolate Dutch Guinea Pig | **1TSCLA1REX0**: Cannon Stroller |
+| 23:55 | **KotMonster7**: Polar Bear | **Elisawayy**: Fly-A-Pet Potion ×2 |
+| 23:55 | **AvOkAdo_Li8**: Moon Egg ×4 | **Jdiwbakva**: Amami Rabbit |
+| 23:55 | **ander3322**: Cow (FR), Kangaroo (FR), Lebkuchilla ×2, Fly-A-Pet Potion | **anihao17**: Orchid Butterfly |
+| 23:55 | **piano29th**: Candicorn, Matcha Cat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **YakubisoSon**: Turtle (FR) |
+| 23:55 | **1Biahsz_altx**: Pupcicle ×3 | **j2941s**: Ride-A-Pet Potion |
+| 23:55 | **Kuboyasu_saiki**: Dingo (M), Ratatoskr (M), Hopbop (M), Japanese Snow Fairy (M), Aye Aye (M), Oakee (M), Island Tarsier (M) | **BURN1NG_H34RT**: Copycat |
+| 23:55 | **25K_ILove**: Mini Pig (FR), Goose (FR), Sneak Weasel (MR), Boohoo (M), Spring Bunny Nose | **so_imJoys**: Cryptid (FR) |
+| 23:55 | **Fernando_13146**: Fly-A-Pet Potion, Flower Power Duckling | **ENNARD_010203**: Ride-A-Pet Potion ×2 |
+| 23:55 | **hollywoodwow1**: Siamese Cat (MFR) | **deathhrosee**: Hero Gibbon (MFR), Hero Gibbon (M), Strawberry Hatchlings (N) |
+| 23:55 | **SPovitzki**: Ride-A-Pet Potion ×17, Yellow Designer Backpack | **Paipapaprapaa**: Fly-A-Pet Potion ×9 |
+| 23:55 | **TeezYeez**: Angel Wings | **sleepy_s0ren**: Siamese Cat (FR) |
+| 23:55 | **unicornsparkle20097**: Mushroom Friend (NR), Polar Bear, Fly-A-Pet Potion, Wolf (NFR), Spring Bunny Feet, Chicken (FR), Squid (FR), Ride-A-Pet Potion ×2, Golden Albatross (F), Chimera (R), Horse (R) | **Diec19Nuevec**: Crocodile (FR) |
+| 23:55 | **jess21059**: Fly-A-Pet Potion | **0kayGhoul**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
