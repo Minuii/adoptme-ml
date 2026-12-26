@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 08:56 UTC by the scrape workflow._
+_Updated 2026-12-26 09:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 08:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 69,965 | 2026-12-26T08:55 |
-| elve | 46 | 78,256 | 2026-12-26T08:55 |
+| amvgg | 46 | 70,130 | 2026-12-26T09:00 |
+| elve | 46 | 78,292 | 2026-12-26T09:01 |
 
-## AMVGG completed trades: 225,729 total
+## AMVGG completed trades: 225,752 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,824 |
+| 2026-12-26 | 1,847 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 08:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:55 | **nraleci**: Turtle (FR), Wolf (NR), Ride-A-Pet Potion ×5, Pom Pom Lemming (M) | **peopleyyyy11**: Peppermint Penguin |
-| 08:55 | **nraleci**: Peppermint Penguin | **popadastr000**: Aurelicorn ×3 |
-| 08:55 | **nraleci**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3, Ballet Swan (FR), Pinkypillar (M) | **sightcanbehere**: Aurelicorn |
-| 08:55 | **zpro_jumpeur**: Angelic Mistletroll (N) ×18 | **Fartboy1502**: Aurelicorn |
-| 08:55 | **Imbalacka**: Crow (FR) | **TibetanMotor5122**: Aurelicorn ×14 |
-| 08:55 | **myBestiVlad2380**: Kangaroo (FR), Ride-A-Pet Potion ×5, Pet Handler Pro Certificate | **Sillymeow326**: Turtle (FR) |
-| 08:55 | **spwinkllfetti**: Moon Rabbit (M), Toaster Hat | **vaul_bestie**: Matcha Cat (NFR) |
-| 08:55 | **stargerthings_fan198**: Fly-A-Pet Potion ×2 | **jirehabi**: Jester Dragon |
-| 08:55 | **Spr1nkle_Wh1t3**: Bat Dragon (FR), Spring Bunny Nose ×3 | **dloxasteq2**: Owl (FR), Parrot (FR), Crow (FR) ×2, Evil Unicorn (FR), Turtle (R) |
-| 08:55 | **Emman_123388**: Strawberry Shortcake Bat Dragon (FR) | **dhfyreifje**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×5 |
-| 08:51 | **xslweep**: Strawberry Penguin ×2, Ride-A-Pet Potion | **sleepysmi**: Strawberry Tortle |
-| 08:51 | **ii_q0wtn**: Christmas Pudding House | **rbxkamily**: Crystal Egg |
-| 08:51 | **OnlyMeNika9**: Harp Seal (MFR) | **wjstnfus**: Spring Bunny Hood, 2022 Birthday Cupcake Shoes |
-| 08:51 | **bakedpotatochiips**: Mini Pig (NFR), Unicorn Horn | **chanell3xo**: Giant Panda (FR) |
-| 08:51 | **dontworrygirligotyou**: Stray Cat Dragon (MFR), Pom Pom Lemming (N), Snowy Bear (N), Cattuccino ×3 | **dreamcatchers091**: Scarebear (NR) |
+| 09:00 | **xMilliexKitty**: Balloon Unicorn, Butter Knife | **imalexa194**: Cabbit (FR), Mini Pig (FR), Owlbear (MFR) |
+| 09:00 | **candyocean_1**: Munchkin Cat (R) | **Dilyara_cat09**: Aurelicorn (FR) |
+| 09:00 | **lalafan966**: Firefly (MFR), Amami Rabbit (MR), Alley Cat, Ride-A-Pet Potion ×2, Mule, Ranger Beaver (N), Yeti, Owlbear (R), Kiwi Kiwi | **Lda280**: Harp Seal (M), Puffer Fish (MR), Lava Wolf |
+| 09:00 | **vikab_229**: Arctic Fox (R), Ride-A-Pet Potion | **arina_kir2**: Pig |
+| 09:00 | **evilcatsgomeow**: Ghost Bunny (MFR) | **painkissed**: 2022 Birthday Party Hat |
+| 09:00 | **CEMEH_HOCKOB**: Aurelicorn | **Flomyth**: Pupcicle (N), Pudding Cat, Choco Penguin ×2, Fly-A-Pet Potion ×3, Ice Moth Dragon, Lamb, Waffle Wyrm (N), Gummy Guana (N), White Choccybunny (M) |
+| 09:00 | **Mimi_gamerw**: Eggnog Dog (N), Elf Hat, Robin (NFR), Red Fox (N), Cattuccino (N), Ghost Kitty Backpack | **twixxik6**: Pancake Stack ×2 |
+| 09:00 | **anihao17**: Ride-A-Pet Potion ×18 | **Nikito4ka_mm2**: Kangaroo (FR) |
+| 09:00 | **Megumi_hanabi**: Amethyst Penguin | **Lola242532**: Aurelicorn ×7 |
+| 09:00 | **speachles3**: Water Rabbit (MFR), Crocodile (R) | **cxar_25**: Chocolate Dutch Guinea Pig (MFR) |
+| 09:00 | **symon_jety**: Balloon Unicorn (FR) | **itz_Tashaplays**: Candicorn (MFR), Prismatic Butterfly (M), Gingerbread Mouse (MR) |
+| 09:00 | **Ugg2888**: Cryptid (FR) | **kaisithefirist**: Cow (R), Turtle (FR), Cow |
+| 09:00 | **pokachemy1**: Magpie (NR), Mouse (N), Zebra (NR) | **Iamnctwishsakuya**: Ride-A-Pet Potion |
+| 09:00 | **kotik_murka666**: Shadow Dragon Ducky (NR), Aye Aye (M) | **zpance**: Shadow Dragon Ducky (NFR) |
+| 09:00 | **zkxxai**: Pancake Stack, Golden Lettuce | **sunday0_01**: Ride-A-Pet Potion ×4 |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
