@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 22:56 UTC by the scrape workflow._
+_Updated 2026-12-26 23:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 22:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 99,752 | 2026-12-26T22:55 |
-| elve | 46 | 113,472 | 2026-12-26T22:55 |
+| amvgg | 46 | 99,947 | 2026-12-26T23:01 |
+| elve | 46 | 113,533 | 2026-12-26T23:01 |
 
-## AMVGG completed trades: 229,948 total
+## AMVGG completed trades: 229,963 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 6,043 |
+| 2026-12-26 | 6,058 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 22:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:55 | **MakaylaReed07**: Reindeer Dragon ×9 | **Prxtty_Do11ie**: Cracked Egg, Ride-A-Pet Potion |
-| 22:55 | **grutehkc_56723**: Forest Sprite (M) | **Alina_Cola5**: Classic Trade Stand |
-| 22:55 | **krytoutwix**: Admin Abuse Egg ×4, Crystal Egg ×14 | **Kalm783**: Ride-A-Pet Potion |
-| 22:55 | **Cutepatate088**: Panda (MFR) | **ALTACCOUNTTT435**: Elephant (R) |
-| 22:55 | **ksjdjsky**: Kangaroo (R), Thunderfisher (N) | **L_person21**: Munchkin Cat (R), Ring-Tailed Lemur (R), Ride-A-Pet Potion |
-| 22:55 | **stefkazzz**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×9 | **KotMonster7**: Candyfloss Chick (FR) |
-| 22:55 | **santrababaaa**: Owl (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **ansatasiiaa**: Mini Pig (NFR), Ring-Tailed Lemur (NR), Hot Doggo, Goose (R) |
-| 22:55 | **aboutmebelowyou**: Tiny Whiskerpips (M) | **ssillymizukii**: Christmas Pudding Pup |
-| 22:55 | **Rin_It0sh1DM**: Dalmatian (FR) | **jpcrack2858**: Aurelicorn ×6 |
-| 22:55 | **ALTACCOUNTTT435**: Ride-A-Pet Potion ×2 | **LitaMira58**: Albino Gorilla |
-| 22:55 | **flweersaritaa**: Count Slothula (N), Pain au Chat (N), Ride-A-Pet Potion ×9 | **Sofiii275**: Tiny Wings |
-| 22:55 | **xXx1luck**: Crow (FR), Rose Dragon | **winwivi**: Balloon Unicorn (FR) |
-| 22:55 | **zxzx_eliza**: Toy Poodle, Kiwi Kiwi | **sselfishmachiness**: Mexican Wolf (N) ×3 |
-| 22:55 | **voiceli2**: Purrowl (N) | **BlueSakura9310**: Thunderfisher ×18 |
-| 22:55 | **altothirdacc**: 2D Kitty (MFR), Chocolate Dutch Guinea Pig (MFR), Burger Bear (MFR), Flower Power Duckling (MFR) | **bloodjed**: Rose Dragon (MFR) |
+| 23:01 | **PrincezzNatty**: Turtle (FR), Tan Chow-Chow (MR), Ride-A-Pet Potion | **GOPNIK_05055**: Aurelicorn ×3 |
+| 23:01 | **Littlebob_31**: Fairy Bat Dragon (FR), Kangaroo (FR), Ride-A-Pet Potion | **xiomara06279**: Goose (FR) |
+| 23:01 | **Kirkbackup1**: Lebkuchilla ×4, Scarlet Butterfly | **Its_Isabella1999s**: Lebkuchilla (N) |
+| 23:01 | **r3nnrxz**: Frost Dragon (NFR), Owlbear (MFR), Chocolate Dutch Guinea Pig (MR) | **kaylamicmi**: Shadow Dragon (FR) |
+| 23:01 | **Cheesepuffs_007**: Chocolate Dutch Guinea Pig (MFR), Ride-A-Pet Potion | **m1so_02**: Tiny Wings, Border Collie (R), Clover Cow (MR) |
+| 23:01 | **9XxCookie_GachaxX9**: Matcha Cat (NR) | **sleepy_s0ren**: Kangaroo (FR) |
+| 23:01 | **love28194**: Snowshoe Hare ×16 | **j2941s**: Ride-A-Pet Potion |
+| 23:01 | **XxGumXDropxX**: Elephant (FR) | **dtogol**: Aurora Fox (N) |
+| 23:01 | **yoyo72034**: Robo Dog (R), Tan Chow-Chow, Ermine | **Pwr1q**: Puffer Fish |
+| 23:01 | **qSaori**: Mighty Haetyphoon Animated Sticker ×2 | **S1cvX**: Reindeer Dragon ×10 |
+| 23:01 | **0MGITSAXIE**: Ride-A-Pet Potion ×2 | **restlesshills**: Ketchup and Mustard Jetpack |
+| 23:01 | **balen_112**: Kangaroo (NFR) | **winwivi**: Cow (FR) |
+| 23:01 | **Lemarkbobo**: Ride-A-Pet Potion, Pink Butterfly Wings, Pink Hightops | **guadi_torta**: Modern Mansion |
+| 23:01 | **xXhawa_xX**: Groundhog (N), Spring Bunny Hood, Propeller Hat, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6 | **leafgirl_2579**: Sugar Glider (FR) |
+| 23:01 | **Katya_1922**: Binturong ×2, Toasty Red Panda, Influencer Gibbon, Red Sand Dollar, Puffer Fish, Ram, Chocolate Dutch Guinea Pig | **Dinkarrt**: Tortuga de la Isla (FR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
