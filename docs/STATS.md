@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 02:56 UTC by the scrape workflow._
+_Updated 2026-12-26 03:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 02:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 57,534 | 2026-12-26T02:55 |
-| elve | 46 | 64,244 | 2026-12-26T02:55 |
+| amvgg | 46 | 57,722 | 2026-12-26T03:01 |
+| elve | 46 | 64,278 | 2026-12-26T03:01 |
 
-## AMVGG completed trades: 224,580 total
+## AMVGG completed trades: 224,582 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 675 |
+| 2026-12-26 | 677 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,6 +39,8 @@ _Updated 2026-12-26 02:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:01 | **bandagedarm**: Owl (NFR), Arctic Reindeer, Strawberry Shortcake Bat Dragon (FR), Sugar Glider (FR), Cabbit (R), Cherry-On-Top, Candicorn (NFR) ×2, Turtle (FR) | **LovelinessFluffiness**: Cryptid (MFR) |
+| 03:01 | **kr74289**: Alpaca (MFR), Mini Pig (MFR), Spring Bunny Hood | **hipiggyya**: Bat Dragon (FR) |
 | 02:55 | **KENZINMARS**: Dolphin (MFR), Ladybug (MFR), Choco Penguin (M), Chihuahua (M), Cake Friend (N) | **Sunnyskims**: Kangaroo (FR) |
 | 02:55 | **JuJu200LoL10**: Pet Handler Pro Certificate | **CadenChallenges**: Reindeer Dragon ×18 |
 | 02:55 | **Corgilover_kotlc**: Fly-A-Pet Potion, Ride-A-Pet Potion | **iTzJoshua30**: Santasquatch (M) |
@@ -52,8 +54,6 @@ _Updated 2026-12-26 02:56 UTC by the scrape workflow._
 | 02:55 | **Orchid62311**: Dalmatian (R), Dalmatian, Alpaca | **loserr_blxssoms**: Crow |
 | 02:55 | **PH_HYPER**: Aurelicorn ×9 | **watatatata022**: Buzzing Honeypot Hat |
 | 02:55 | **justacute_girl26**: Pet Handler Pro Certificate, Pain au Chat | **TradingIie**: Ride-A-Pet Potion ×2 |
-| 02:55 | **TD_ROJOS**: Dalmatian (MFR) | **Thiagokobiec639**: Evil Unicorn (FR), Arctic Reindeer (FR), Cabbit (FR), Peppermint Penguin (FR), Peppermint Penguin (R), Mermicorn (R), Midnight Dragon (NFR), Harp Seal (MFR), Fairy Bat Dragon (R), Unicorn Horn, Flamingo (FR), Kangaroo (R), Albino Monkey (FR), Albino Monkey, Crocodile (FR), Chocolate Chow-Chow (MFR), Monkey King (FR), Puffin (R) |
-| 02:55 | **chaecherie**: Owl (FR), Dalmatian (FR), Unicorn (MFR), Fly-A-Pet Potion ×2 | **LovelinessFluffiness**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
