@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 07:26 UTC by the scrape workflow._
+_Updated 2026-12-26 07:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 07:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 66,956 | 2026-12-26T07:26 |
-| elve | 46 | 74,690 | 2026-12-26T07:25 |
+| amvgg | 46 | 67,134 | 2026-12-26T07:31 |
+| elve | 46 | 74,729 | 2026-12-26T07:31 |
 
-## AMVGG completed trades: 225,468 total
+## AMVGG completed trades: 225,479 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,563 |
+| 2026-12-26 | 1,574 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 07:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:31 | **Ctzy_naa**: Retired Egg ×11, Thunderfisher (M) | **ADOPTMEPRO_1765**: Lebkuchilla |
+| 07:31 | **Doshi_Wtapkax**: Ice Cream Hermit Crab | **F4TTYMCP4TTYS**: Pupcake, Dragonfruit Fox |
+| 07:31 | **tkmbfr**: Aurelicorn (FR) | **YasQueenQwErTy**: Frostbite Cub (MR), Toasty Red Panda (N), Unfortunate Eyelashes, Mochi Meow |
+| 07:31 | **chipsodaqueenpop**: Crow (FR), Dalmatian (FR) | **RealBlackOstrich**: Parrot (FR), Goose (FR) |
+| 07:31 | **FiresMiress**: Christmas Egg | **Yulixx133**: Ride-A-Pet Potion ×15, Fly-A-Pet Potion ×3 |
+| 07:31 | **maddyquinn_1**: Aurelicorn ×3, Fly-A-Pet Potion | **DiamanteRoyale1**: Cow |
+| 07:31 | **S1cvX**: Reindeer Dragon ×10 | **Alex_330678**: Ride-A-Pet Potion |
+| 07:31 | **Omar2002548**: Panda (MFR) | **Fevrxemi**: Green-Chested Pheasant (MR), Tan Chow-Chow (MFR) |
+| 07:31 | **FiresMiress**: Crocodile (R) ×2, Arctic Fox (R) | **4cosha**: Cow (FR), Fly-A-Pet Potion |
+| 07:31 | **XGiveMeUrFoodX**: Owl (FR), Chocolate Dutch Guinea Pig (N), Lion Cub, Spring Bunny Hood ×2, Polar Bear (R) | **S1cvX**: Mini Pig (R), Alpaca (R), Cabbit (R), Evil Unicorn (FR) |
+| 07:31 | **maxxitoou**: Ride-A-Pet Potion | **x_Whispy3**: Pom Pom Lemming ×18 |
 | 07:26 | **TZY530**: Reindeer Dragon ×9 | **Nico78_C**: Ride-A-Pet Potion |
 | 07:26 | **FiresMiress**: Crocodile (R) | **nasti_a9**: Fly-A-Pet Potion ×8 |
 | 07:26 | **boost_lover0**: Red Dutch Guinea Pig (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **itz_smurf1k**: Aurelicorn |
 | 07:26 | **candygirllover73**: Arctic Reindeer (MFR) | **APA11234567891**: Red Dutch Guinea Pig (MFR), Glormy Leo (MFR), Cheetah (MFR), Matcha Cat (MFR) |
-| 07:26 | **justacute_girl26**: Crystal Egg ×18 | **SwiftKey12484**: Ride-A-Pet Potion |
-| 07:26 | **CatToBat0405**: Pet Handler Pro Certificate | **vryxsian**: Angelic Mistletroll ×16 |
-| 07:26 | **moop1234321**: Aurelicorn ×4, Ride-A-Pet Potion ×2 | **mira112709**: Strawberry Shortcake Bat Dragon (FR) |
-| 07:26 | **xzlunxa_16**: Horse (R), Sloth, Thunderfisher (N), Bunny (N) | **esther3lla**: Tiny Whiskerpips ×4, Santasquatch ×5 |
-| 07:26 | **esther3lla**: Purple Heart Glasses, Pink Hightops, Gold Tiara, Gold Circle Glasses, Bunny Ear Tiara | **Nanaosaki176**: Ride-A-Pet Potion |
-| 07:26 | **FACTYOU_55**: Angelic Mistletroll ×18 | **MorveiIs**: Fly-A-Pet Potion |
-| 07:26 | **donnotinteract**: Cabbit (NFR), Pancake Stack, Pig (FR), Ride-A-Pet Potion ×2, Pet Handler Pro Certificate | **Isagames109p**: Cabbit (FR), Cabbit, Arctic Reindeer |
-| 07:26 | **shabsiscute**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion | **estetik_gerl23236**: Arctic Fox |
-| 07:26 | **Davy_Officiel**: Shadow Dragon (NFR), Crow (NFR), Strawberry Hatchlings | **xxxXima_chickenXxxx**: Owl (MFR) |
-| 07:26 | **8Tamiki8**: Cattuccino (M), Count Slothula (N) | **A1d3n_L1ve**: Unicorn (NR) |
-| 07:26 | **L_person21**: Brown Bear, Meerkat (F), Shrew, Chocolate Dutch Guinea Pig (M) | **closethedoorbruh**: Ice Cream Hermit Crab (MFR), Lamb (R) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
