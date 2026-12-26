@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 20:16 UTC by the scrape workflow._
+_Updated 2026-12-26 20:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 20:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 94,145 | 2026-12-26T20:15 |
-| elve | 46 | 106,381 | 2026-12-26T20:16 |
+| amvgg | 46 | 94,495 | 2026-12-26T20:26 |
+| elve | 46 | 107,000 | 2026-12-26T20:25 |
 
-## AMVGG completed trades: 229,107 total
+## AMVGG completed trades: 229,203 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 5,202 |
+| 2026-12-26 | 5,298 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 20:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:15 | **Dyghjhhf**: Blazing Lion (R) | **kfyhdr**: Cabbit, Cow (FR), Candicorn, Pig (R) |
-| 20:15 | **Sksisisisiskskjssja**: Tealwood Monster (MR) | **ZidronCOl**: Ride-A-Pet Potion ×2 |
-| 20:15 | **tjnymatcha**: 2022 Birthday Party Hat, Ride-A-Pet Potion ×2 | **elgft_88**: Dragonfruit Fox (MFR) |
-| 20:15 | **elgft_88**: Matcha Cat, Bunny Swirl (NFR), Ride-A-Pet Potion, Admin Vision Wings | **TrapyEdits**: Strawberry Hatchlings |
-| 20:15 | **EduardaVeilmont**: Balloon Unicorn, Capybara | **lovealleycats**: Balloon Unicorn (FR) |
-| 20:15 | **Mimi_gamerw**: Crystal Egg ×11 | **goddess_godcatreal**: Pain au Chat ×4 |
-| 20:15 | **Blaze_SavageYT**: Evil Chick (R), Reindeer Dragon (N), Chocolate Chow-Chow, King Bee, Squid, Long Ermine Sticker, Chick | **Kira9975335**: Ride-A-Pet Potion ×3 |
-| 20:15 | **MobproDo2**: Fly-A-Pet Potion ×3 | **Mariyansofi**: Ride-A-Pet Potion ×5 |
-| 20:15 | **paraparcosas897**: Fly-A-Pet Potion | **LagnerVove**: Frosty Glow Mega Neon Paint, Candy Cane Mega Neon Paint |
-| 20:15 | **Marilynbrandt662**: Crow (NFR), Shark Puppy (R) | **iLoveChoiS0obin**: Parrot (FR), Kangaroo (MFR), Hare (MFR), Strawberry Shortcake Bat Dragon (FR) |
-| 20:15 | **eulien_37**: Candyfloss Chick (FR) | **6cottonn_candyy9**: Aurelicorn, Aurelicorn (FR) |
-| 20:15 | **t9h5v**: Bready Necklace, Gemstone Egg ×2 | **SOFIA_HAN7**: Snowshoe Hare (M) |
-| 20:15 | **camantcas**: Latte Kitsune (R) | **12qazwsxqaz**: Alley Cat |
-| 20:15 | **add1wxDDD**: Apple Owl, Hooray | **OlivijaCheri**: Ride-A-Pet Potion |
-| 20:15 | **Persephonesv**: Flaming Fox (N) | **Paipapaprapaa**: Fly-A-Pet Potion ×4 |
+| 20:26 | **amiaaaa20**: Cow (FR) | **missbubblegumpop_3**: Aurelicorn ×4 |
+| 20:26 | **holewy75**: Snowy Cookie ×15 | **Burnin_Nick**: Ride-A-Pet Potion |
+| 20:26 | **BeefRash**: Elephant (MFR), Cow (FR), Cow (R) | **2009Hermoine**: Cow (MFR) |
+| 20:26 | **lovealleycats**: Bready Necklace | **piskagriz_011**: Ride-A-Pet Potion |
+| 20:26 | **doksiad0or**: Siamese Cat (MFR) | **sleepy_s0ren**: Balloon Unicorn (FR) |
+| 20:26 | **TinyBunnyhere**: Ride-A-Pet Potion | **Jansel1500**: Sakura Spirit Sticker ×9, Cherry Blossom Flower Sticker ×9 |
+| 20:26 | **thecutecatma3**: Sakura Spirit Sticker, Cherry Blossom Flower Sticker ×7, Cherry Blossom Tree Sticker ×5, Soulfire Animated Sticker, Christmas Dog Sticker ×2, Sledding Penguin Sticker | **TinyBunnyhere**: Ride-A-Pet Potion |
+| 20:26 | **adorqsflaurie**: Peachick (MFR) | **mylolovescats**: Hamster (MFR) |
+| 20:26 | **TinyBunnyhere**: Ride-A-Pet Potion | **meeeeowey2**: Easter Bunny Plush, Balloon Unicorn Sticker |
+| 20:26 | **anielisangel123**: Candy Hare | **1LYARIYAXO**: German Shepherd |
+| 20:26 | **obv1crocsinn**: Peppermint Penguin (FR), Arctic Fox (NFR), Fly-A-Pet Potion | **lordsmobile104**: Siamese Cat (NFR) |
+| 20:26 | **jauzyp**: Peppermint Penguin | **qxoqixi**: Kangaroo (R), Arctic Fox (R), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 20:26 | **nickiminjajshart**: Snowshoe Hare (M), Ride-A-Pet Potion ×2, Round Fallow Deer Sticker | **mwental4ling**: Snowshoe Hare (MFR) |
+| 20:26 | **rimas77713**: Pain au Chat (N) | **dumme_kiwi**: Pain au Chat ×6 |
+| 20:26 | **dieforthelasttime**: Yeti (MFR), Cuddly Candle | **Ad0ptm3_g1ve**: Peach Owl (MR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
