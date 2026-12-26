@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 13:11 UTC by the scrape workflow._
+_Updated 2026-12-26 13:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 13:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 78,612 | 2026-12-26T13:11 |
-| elve | 46 | 88,555 | 2026-12-26T13:10 |
+| amvgg | 46 | 78,780 | 2026-12-26T13:15 |
+| elve | 46 | 88,601 | 2026-12-26T13:16 |
 
-## AMVGG completed trades: 226,696 total
+## AMVGG completed trades: 226,739 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 2,791 |
+| 2026-12-26 | 2,834 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 13:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:06 | **bomi_2013**: Mini Pig (MFR) | **Wizard_6321**: Giraffe (FR) |
-| 13:06 | **clalouetciedh**: Dragonfly ×18 | **k6zn0**: Ride-A-Pet Potion |
-| 13:06 | **ii_q0wtn**: Snow Globe Box ×18 | **Cdg91400**: Crystal Egg ×9 |
-| 13:06 | **n0vqw5**: Ride-A-Pet Potion | **LadyHappyHamsterPlay**: Mr. Whiskerpips, Tiny Whiskerpips, Mrs. Whiskerpips |
-| 13:06 | **artennt**: Arctic Reindeer (FR), Hedgehog (FR), Mermicorn (R) | **RILPLUS**: Balloon Unicorn (FR) |
-| 13:06 | **CeRHIMON**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Ezra_2437**: Copycat |
-| 13:06 | **ask_xelwixc**: Strawberry Shortcake Bat Dragon (FR) ×2, Ride-A-Pet Potion ×2, Pig (FR) | **nafilow**: Chocolate Chip Bat Dragon (NFR) |
-| 13:06 | **Adapanino**: Crocodile (FR), Rose Dragon (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5, Corn Doggo, Lebkuchilla ×2, Clementine Owl (M) | **Wsoaaa2006**: Peppermint Penguin (R) |
-| 13:06 | **berry_karie**: Jekyll Hydra Animated Sticker | **GertrudeImogenHailey**: Spring Bunny Feet, Elf Hat |
-| 13:06 | **astra_ww8**: Christmas Pudding Pup, Orbweaver Glider | **akeks_74**: Fly-A-Pet Potion ×2 |
-| 13:06 | **Sweet_Choclate4**: Santasquatch | **JoycelynIsMad**: Tree Sasquatch |
-| 13:06 | **Jjang_987**: Solaris (R) | **phhamhanni**: Santasquatch ×9 |
-| 13:01 | **Lero_9019**: Rhino, Ride-A-Pet Potion, Capricorn (FR) | **newerex_1**: Jester Dragon |
-| 13:01 | **noahiix5**: Golden Tortoise Beetle (NR) | **MikoTM_18**: Ride-A-Pet Potion |
-| 13:01 | **Lalala22664**: Cow (FR), Ride-A-Pet Potion ×7, Fly-A-Pet Potion | **starlight_shimmers2**: Goose (FR) |
+| 13:15 | **Kozinak_k**: Cow (FR), Mini Pig (FR), Elephant (FR), Elephant, Albino Monkey (R), Candicorn (R) | **topcik_568011**: Crow (FR) |
+| 13:15 | **Jelliyuew1**: Jester Dragon ×2, Ride-A-Pet Potion | **Ilovdsonics**: Cupid Dragon (FR) |
+| 13:15 | **yeetimaheadout7**: Cow (FR), Reindeer (NFR), Shrew (R) ×2, Turkey (NFR), Reindeer (R), Hedgehog (FR), Cow, Ride-A-Pet Potion | **BaceluHa_iHelp**: Parrot (FR) |
+| 13:15 | **Azamiscrt**: Skelicorn | **lola_adoptme70**: Tiny Whiskerpips |
+| 13:15 | **qxoqixi**: Frost Fury (FR), Ride-A-Pet Potion ×3 | **er4e1**: Arctic Fox (R) |
+| 13:15 | **Danya_80706**: Lion Cub (R), Catte, Chameleon | **drovitialss**: Strawberry Hatchlings |
+| 13:15 | **Sarah72042**: Rainbow Maker ×2, Unicorn Horn ×2, Tiny Wings ×2, Ice Cream Cone Hat ×3, Spring Bunny Hood ×2, Pink Cat Ear Headphones, Bready Necklace, Thinking Hat, Burger Boots, Cotton Candy Hat, Ice Cream Heels, Butter Knife | **o0age**: Frost Dragon (FR) |
+| 13:15 | **krytoutwix**: Christmas Pudding House | **qruinty**: Crystal Egg |
+| 13:15 | **angxlbrry**: Strawberry Hatchlings | **dovalyu**: Pet Handler Pro Certificate ×4 |
+| 13:15 | **dolginlao**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6 | **FoxySofi0**: Arctic Fox (FR) |
+| 13:15 | **DanilloveKrus**: Aurelicorn, Ride-A-Pet Potion | **Uli_Miz11**: Shark Puppy |
+| 13:15 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **keisha_123654**: Ride-A-Pet Potion |
+| 13:15 | **Kety222222222**: Candicorn (FR) | **gowtaq12**: Strawberry Hatchlings (FR), Matcha Cat, S'mores Raccoon (NR), Ermine (N) |
+| 13:15 | **Aky_Saya399**: Copycat (NFR), Kangaroo (FR) | **MawY143**: Strawberry Hatchlings (NR), Caelum Cervi (R) |
+| 13:15 | **The1AndOnlyClyde**: Strawberry Penguin (MFR), Copycat (MFR), Field Mouse (MFR), Honey Badger (MFR), Goat (MFR), Glacier Moth (MFR), Lion Cub (MFR), Pink Cat (MFR), Red Dutch Guinea Pig (MFR), Happy Clam (MFR), Glormy Leo (MFR), Moose Calf (MFR), Chocolate Dutch Guinea Pig (MFR) ×2, Candy Hare (MFR), Dango Penguins (MFR), Water Rabbit (MFR), Cherry-On-Top | **theseller63**: Haetae (MFR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
