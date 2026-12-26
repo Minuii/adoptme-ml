@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 22:16 UTC by the scrape workflow._
+_Updated 2026-12-26 22:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 22:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 98,429 | 2026-12-26T22:15 |
-| elve | 46 | 111,633 | 2026-12-26T22:16 |
+| amvgg | 46 | 98,745 | 2026-12-26T22:26 |
+| elve | 46 | 112,202 | 2026-12-26T22:25 |
 
-## AMVGG completed trades: 229,769 total
+## AMVGG completed trades: 229,776 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 5,864 |
+| 2026-12-26 | 5,871 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,6 +39,13 @@ _Updated 2026-12-26 22:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:21 | **1tsbraii**: French Bulldog (NR), Great Pyrenees (MR), Puptune (MR) | **blueplaysphearts**: Sushi Penguin (MFR) |
+| 22:21 | **krytoutwix**: Snow Globe Box ×18 | **0Miss_Ellis0**: Crystal Egg ×9 |
+| 22:21 | **sultan123idk**: Elephant (MFR), Spring Bunny Hood ×2 | **Brainrot_rebird**: Albino Monkey (MFR) |
+| 22:21 | **fluffyunicorns_932**: Hare (MFR), Yule Log Dog (MFR), Chocolate Dutch Guinea Pig (MFR) ×2 | **Allyjo100**: African Wild Dog (FR), Bunny Swirl (MFR) |
+| 22:21 | **Allyjo100**: Hare (MFR) | **cutezxnat**: Snow Monkey (MFR), Black Chow-Chow (MFR) |
+| 22:21 | **Lebron_thegoat193**: Balloon Unicorn (NFR) | **iigr1z2ly**: Alpaca (MFR) |
+| 22:21 | **sgHappiness1238**: Polar Bear (MFR), Rainbow Maker | **Marilynbrandt662**: Frost Unicorn (MFR) |
 | 22:16 | **AL1C3W0RLDD**: Fly-A-Pet Potion ×10, Pet Handler Pro Certificate ×2, Ride-A-Pet Potion ×5 | **KotMonster7**: Turtle (FR) |
 | 22:16 | **Blaze_SavageYT**: Volcanic Rhino | **kittenevens**: Ride-A-Pet Potion |
 | 22:16 | **adrncldrn**: Lebkuchilla ×2 | **Kiana_3o**: Fly-A-Pet Potion |
@@ -47,13 +54,6 @@ _Updated 2026-12-26 22:16 UTC by the scrape workflow._
 | 22:16 | **sigma232411**: Turtle (FR) | **KotMonster7**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×10 |
 | 22:16 | **Norah14m**: Copycat (MFR), Hedgehog (FR) | **hweartskitty**: Siamese Cat (MFR) |
 | 22:16 | **antonioslabubu**: Apple Crumble Mega Neon Paint | **anime_suchtie1573**: Ice Queen Mega Neon Paint |
-| 22:16 | **lovinqmandi**: Albino Monkey (FR) | **Pipkaaaa7**: Ride-A-Pet Potion ×18 |
-| 22:16 | **Fan_iNoobasya**: Turtle (FR), Kangaroo (FR) | **sentrysunicorns**: Goose (FR), Ride-A-Pet Potion |
-| 22:16 | **shinzowaskilled**: Kangaroo (FR), Ride-A-Pet Potion ×15 | **MasterForeL**: Peppermint Penguin (FR) |
-| 22:16 | **bwunnifection**: Strawberry Shortcake Bat Dragon (FR), Matcha Cat (NR), Ride-A-Pet Potion | **Addisonraeee25**: Jousting Horse (MFR), Golden Jaguar (MFR) |
-| 22:16 | **ExoticVqmp**: Goldhorn (NFR), Ride-A-Pet Potion | **25x296**: Hamster (MFR) |
-| 22:16 | **prost1opoly**: Pig (R), Arctic Hare (M), Shadow Dragon Ducky (MFR), Tuxedo Cat, Chocolate Dutch Guinea Pig, Leopard Cat | **starcode_slowww**: Turtle (FR) |
-| 22:16 | **gddggd232**: Aurelicorn ×2, Irish Water Spaniel (R), Copycat, Maine Coon (MR) | **carolzinhac2009**: Cow |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
