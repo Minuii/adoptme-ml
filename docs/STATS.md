@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 06:16 UTC by the scrape workflow._
+_Updated 2026-12-26 06:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 06:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 64,535 | 2026-12-26T06:16 |
-| elve | 46 | 71,999 | 2026-12-26T06:16 |
+| amvgg | 46 | 64,870 | 2026-12-26T06:26 |
+| elve | 46 | 72,589 | 2026-12-26T06:25 |
 
-## AMVGG completed trades: 225,244 total
+## AMVGG completed trades: 225,281 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,339 |
+| 2026-12-26 | 1,376 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 06:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:16 | **kaylamicmi**: Fairy Bat Dragon (MFR) | **Camera_guys225**: Strawberry Hatchlings (NFR) ×2, Solaris (NFR), Fairy Bat Dragon (R), Strawberry Hatchlings ×3, Arctic Fox (FR), Lava Dragon (FR), Platypus (FR), Santa Hat, Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×2, Christmas Pudding Pup, Caterpillar |
-| 06:16 | **xxlazypiggyxx**: Abyssinian Cat (M), Easter Bunny, Garden Snake, Bandicoot, Black-Footed Ferret, Halloween Black Mummy Cat, Clockwork Mouse, Pink Dog, Gecko Ducky, Rubber Ducky (N), Ms. Muffet (N), Lunar Tiger, Ginger Cat | **OfficialAaliyahchan**: Ride-A-Pet Potion |
-| 06:16 | **angel270114fg**: Goose (R), Albino Monkey (FR), Strawberry Hatchlings ×2, Pink Cat (R), Pet Handler Pro Certificate ×13 | **depoxxxx0**: Evil Unicorn (FR) |
-| 06:16 | **Ezra_2437**: Cabbit (FR), Tuxedo Cat (N) | **12Ketti**: Strawberry Shortcake Bat Dragon (FR) |
-| 06:16 | **goodddd105**: Flamingo (FR) | **flower_1851**: Ride-A-Pet Potion ×12, Fly-A-Pet Potion ×5 |
-| 06:16 | **XWanwanxX**: Owl (FR), Tiny Wings | **nvissac**: Aurelicorn (MFR), Unicorn Horn |
-| 06:11 | **benjikza**: Pig | **Salamander_5432**: Arctic Fox (R) |
-| 06:11 | **mxrm_10k**: Arctic Fox, Red Dutch Guinea Pig, Ride-A-Pet Potion | **GabbrietteBechteI**: Crocodile |
-| 06:11 | **AsianIceCold**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Goose | **allthatbubblegum**: Turtle (NFR) |
-| 06:11 | **Lenny_Isales777**: Turtle (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **allthatbubblegum**: Turtle (FR) ×2 |
-| 06:11 | **little_giant03**: Burger Boots | **JethroPlayzR**: Ride-A-Pet Potion |
-| 06:11 | **sleepyanita**: Strawberry Hatchlings, Lebkuchilla, Tuxedo Cat, Ride-A-Pet Potion | **jauzyp**: Aurelicorn |
-| 06:11 | **Slyctix**: African Wild Dog (MFR) | **goId_ie**: Blazing Lion (MFR), Unicorn Horn |
-| 06:11 | **Tree092109**: Fly-A-Pet Potion ×10 | **vincecarlthe1**: Ride-A-Pet Potion ×18 |
-| 06:11 | **CEMEH_HOCKOB**: Sushi Penguin (M) | **Igothacked065432**: White Sand Dollar (NFR), White Sand Dollar (N) ×2, Puffer Fish (N), Ride-A-Pet Potion |
+| 06:26 | **wolfish53**: Holly Moth ×18 | **Alex_330678**: Ride-A-Pet Potion |
+| 06:26 | **nhuyadoptmex**: Fly-A-Pet Potion ×4 | **ii_gohan123**: General Sheepdog (M) |
+| 06:26 | **asprettyaslana**: Holly Moth (M) | **OBV1M4Y4X0**: Ride-A-Pet Potion |
+| 06:26 | **wjredmind**: Unicorn Horn, Crocodile (FR), Candy Hare (FR) | **Lda280**: Christmas Pudding Pup (R), Owlbear, Jester Dragon ×2, Red Dutch Guinea Pig (R), Christmas Pudding Pup (FR), Shrew, Copycat (R), Tri-horned Treehopper, Glacier Kitsune (R) |
+| 06:26 | **wehijj52**: Mini Pig (R), Ride-A-Pet Potion, Thunderfisher (N) | **xoxoren_x02q0331**: Cow (FR), Crocodile (R) |
+| 06:26 | **xoxoren_x02q0331**: Goose (NR), Cow (FR) | **kxtrennn**: Giant Panda (FR) |
+| 06:26 | **Sisya_typaya**: Turtle (FR) | **PARAZITKA14888**: Pig (R), Arctic Fox (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 06:26 | **Xxskibidy67**: Giant Panda (R) | **diiorrvi**: Scarebear (MFR), Flaming Fox (MFR), Shiver Wolf (MFR), Flower Power Duckling (MFR), Panda (MFR), Groundhog (NFR), Border Collie, Bauble Buddies (MFR), Red Squirrel (MFR), Corn Doggo |
+| 06:26 | **Sunset_M00NF4LL**: Thunderfisher (M) | **Ctzy_naa**: Mighty Haetyphoon Animated Sticker, Retired Egg ×7 |
+| 06:26 | **Gewliksik**: Dragonfruit Fox (NFR) | **Pupsidupsi2**: Ride-A-Pet Potion ×7 |
+| 06:26 | **Ami_Mixed**: Poodle (M), Camel (M), Donkey (M), Black Tiger (M), Gecko Ducky (M) | **kunneshc**: Fly-A-Pet Potion |
+| 06:26 | **Gewliksik**: Mummy Spider (MR) | **sestrionki**: Ride-A-Pet Potion |
+| 06:26 | **Beronika_40**: Pain au Chat ×5 | **Gewliksik**: Ride-A-Pet Potion |
+| 06:26 | **KOTA_MAMN**: Munchkin Cat, Toaster Hat, Ice Cream Hermit Crab, Hare, Pupcake (N) | **manucraftyt01tina**: Siamese Cat (FR) |
+| 06:26 | **skyeeeeeeeee_999**: Fairy Bat Dragon (FR), Kangaroo, Ride-A-Pet Potion | **Backfr0mth3dead**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
