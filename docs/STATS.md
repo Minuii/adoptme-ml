@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 22:46 UTC by the scrape workflow._
+_Updated 2026-12-26 22:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 22:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 99,410 | 2026-12-26T22:45 |
-| elve | 46 | 112,872 | 2026-12-26T22:45 |
+| amvgg | 46 | 99,752 | 2026-12-26T22:55 |
+| elve | 46 | 113,472 | 2026-12-26T22:55 |
 
-## AMVGG completed trades: 229,913 total
+## AMVGG completed trades: 229,948 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 6,008 |
+| 2026-12-26 | 6,043 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 22:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:45 | **Jorge4985**: Sugar Axolotl (FR) | **Harriet_trades**: Alley Cat, Cheetah, Happy Duckling (NR), Royal Palace Spaniel (R), Yeti (R), Ride-A-Pet Potion |
-| 22:45 | **obv1kks**: Hare (MFR) | **Rosalaguerita**: Kangaroo (FR), Flamingo (FR), Jellyfish (R), Ride-A-Pet Potion ×2 |
-| 22:45 | **Katya700100**: Octopus Plush, Ornament Throw Toy, Ice Cream Plush, Donut Rattle, Dragonfly | **Tena_IsPeakfr**: Ride-A-Pet Potion |
-| 22:45 | **Oliver20717**: Dalmatian (FR), Arctic Reindeer (NFR), Strawberry Shortcake Bat Dragon (FR), Alpaca (FR), Cow (FR), Peppermint Penguin (FR), Monkey King (R), Albino Monkey (NFR), Albino Monkey (FR) ×2, Mermicorn (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Honeymochi_oo**: Frost Dragon (NFR) |
-| 22:45 | **beearc_c**: Strawberry Hatchlings (R) | **huntssr**: Pet Handler Pro Certificate ×4 |
-| 22:45 | **fiiniff**: Spring Bunny Hood, Strawberry Hatchlings (R) | **sunday0_01**: Werewolf (FR) |
-| 22:45 | **kdkejwjsjd**: Alpaca ×2, Pancake Stack | **DAI5IE5**: Queen Bee Slippers |
-| 22:45 | **k_sybom**: Ride-A-Pet Potion | **shortlows**: Angelic Mistletroll ×8 |
-| 22:45 | **petbunniii**: Ride-A-Pet Potion | **knorwiq**: Spring Bunny Feet |
-| 22:45 | **megaorchidbutterfly9**: Moose Calf (MFR), Ballet Swan (MFR), Elephant (NFR), Alpaca (FR), Alpaca (R), Alpaca, Shark Puppy (FR), Shark Puppy (R), Candicorn (FR) ×3, Turtle (FR) ×2, Matcha Cat | **Honeymochi_oo**: Undead Jousting Horse (MFR) |
-| 22:45 | **Ruby2112212**: Goose (FR) | **bacon092631**: Slime (M), Puffer Fish (M) |
-| 22:45 | **XxXxLunightxXxX**: Ride-A-Pet Potion ×5 | **ing_men06**: Giant Gold Scarab |
-| 22:45 | **Lerixiss**: Pig (R), St Bernard (MR), Pet Handler Pro Certificate, Winged Horse (F) | **Kinl3ann**: Kangaroo (FR) |
-| 22:45 | **mylolovescats**: Ride-A-Pet Potion | **LagnerVove**: Rose Quartz Glow Mega Neon Paint |
-| 22:45 | **rotpargamer**: Ride-A-Pet Potion | **qrwcnu**: Reindeer (R) |
+| 22:55 | **MakaylaReed07**: Reindeer Dragon ×9 | **Prxtty_Do11ie**: Cracked Egg, Ride-A-Pet Potion |
+| 22:55 | **grutehkc_56723**: Forest Sprite (M) | **Alina_Cola5**: Classic Trade Stand |
+| 22:55 | **krytoutwix**: Admin Abuse Egg ×4, Crystal Egg ×14 | **Kalm783**: Ride-A-Pet Potion |
+| 22:55 | **Cutepatate088**: Panda (MFR) | **ALTACCOUNTTT435**: Elephant (R) |
+| 22:55 | **ksjdjsky**: Kangaroo (R), Thunderfisher (N) | **L_person21**: Munchkin Cat (R), Ring-Tailed Lemur (R), Ride-A-Pet Potion |
+| 22:55 | **stefkazzz**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×9 | **KotMonster7**: Candyfloss Chick (FR) |
+| 22:55 | **santrababaaa**: Owl (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **ansatasiiaa**: Mini Pig (NFR), Ring-Tailed Lemur (NR), Hot Doggo, Goose (R) |
+| 22:55 | **aboutmebelowyou**: Tiny Whiskerpips (M) | **ssillymizukii**: Christmas Pudding Pup |
+| 22:55 | **Rin_It0sh1DM**: Dalmatian (FR) | **jpcrack2858**: Aurelicorn ×6 |
+| 22:55 | **ALTACCOUNTTT435**: Ride-A-Pet Potion ×2 | **LitaMira58**: Albino Gorilla |
+| 22:55 | **flweersaritaa**: Count Slothula (N), Pain au Chat (N), Ride-A-Pet Potion ×9 | **Sofiii275**: Tiny Wings |
+| 22:55 | **xXx1luck**: Crow (FR), Rose Dragon | **winwivi**: Balloon Unicorn (FR) |
+| 22:55 | **zxzx_eliza**: Toy Poodle, Kiwi Kiwi | **sselfishmachiness**: Mexican Wolf (N) ×3 |
+| 22:55 | **voiceli2**: Purrowl (N) | **BlueSakura9310**: Thunderfisher ×18 |
+| 22:55 | **altothirdacc**: 2D Kitty (MFR), Chocolate Dutch Guinea Pig (MFR), Burger Bear (MFR), Flower Power Duckling (MFR) | **bloodjed**: Rose Dragon (MFR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
