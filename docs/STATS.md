@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 08:01 UTC by the scrape workflow._
+_Updated 2026-12-26 08:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 08:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 68,152 | 2026-12-26T08:01 |
-| elve | 46 | 75,917 | 2026-12-26T08:01 |
+| amvgg | 46 | 68,517 | 2026-12-26T08:11 |
+| elve | 46 | 76,462 | 2026-12-26T08:10 |
 
-## AMVGG completed trades: 225,569 total
+## AMVGG completed trades: 225,611 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,664 |
+| 2026-12-26 | 1,706 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:01 | **Just_Kerri4nnnnn**: Panda (MFR), Chef Gorilla (MFR), Harp Seal (MFR), Pupcicle | **staydqne**: Red Dutch Guinea Pig (MFR) |
-| 08:01 | **ikeumw**: Ghost (MFR), Ermine (MR) | **so_funnylike**: Ride-A-Pet Potion ×7 |
-| 08:01 | **asgf122**: Royal Palace Spaniel (MFR) | **mambysx**: Coyote (M) |
-| 08:01 | **YuroMiyuk1**: Strawberry Shortcake Bat Dragon (FR) ×2, Alpaca (R), Ride-A-Pet Potion ×2 | **minchik1n**: Alpaca (N), Spring Bunny Nose |
-| 08:01 | **retrywe24**: Ride-A-Pet Potion | **AzWasntTaken**: Crystal Egg ×18 |
-| 08:01 | **meliodas123e0e**: Baku (R), Baku ×2, Space Whale | **pqpq_aa**: Naughty Mistletroll |
-| 08:01 | **pqpq_aa**: Munchkin Cat | **growkittycat325**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3 |
-| 08:01 | **AzWasntTaken**: Crystal Egg ×18 | **ariitzuu**: Ride-A-Pet Potion |
-| 08:01 | **chipsodaqueenpop**: Diamond Dragon ×3, Golden Unicorn ×2, Diamond Griffin, Golden Griffin, Huntsman Robin, Purrowl, Ancient Dragon, Dragon, Three Blind Mice | **anaabananaaa11**: Ride-A-Pet Potion |
-| 08:01 | **super_dishik**: Retired Egg ×4 | **Kanria_03**: Pomeranian ×2 |
-| 08:01 | **Jtariu**: Cow (FR), Ride-A-Pet Potion | **arshiapurva**: Kangaroo (NFR) |
-| 08:01 | **Halimaxonjik1**: Pig (FR), Ride-A-Pet Potion ×9, Fly-A-Pet Potion | **dfhffjyrh**: Kangaroo (FR) |
-| 08:01 | **Vika4ka20q**: Aurelicorn, Ice Cube (M) | **traumabruises**: Bush Elephant (FR) |
-| 08:01 | **en20205**: Cow (FR), Bald Eagle | **min_chie13**: Gecko (MR), Orange Butterfly (MFR), Peachick (M), Baku (MFR), Clownfish (MFR) |
-| 08:01 | **DioBrando_pidr**: Crocodile (FR) | **lmp_666**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×3 |
+| 08:11 | **1nlouv**: Munchkin Cat (FR), Goldfish (MFR), Frost Phoenix, Koi Carp | **ThatsNotBunnii**: Toaster Hat, Aurelicorn |
+| 08:11 | **lockefoo**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 | **DanilloveKrus**: Aurelicorn |
+| 08:11 | **cutebunnv**: Chocolate Dutch Guinea Pig, Dark Choccybunny, Tan Chow-Chow, Skelicorn, Chihuahua, Choco Penguin, Dire Wolf, Shadow Dragon Ducky, Purrowl, Royal Palace Spaniel, Mochi Meow, Pistachio, Golden Unicorn, Hamster ×3, Dolphin, Ancient Dragon | **nothingtossbd367**: Ride-A-Pet Potion ×4 |
+| 08:11 | **ataraksuu**: Strawberry Hatchlings | **Andres_agent**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
+| 08:11 | **codasty15**: Puffer Fish, Donut Stroller | **Doshi_Wtapkax**: Ride-A-Pet Potion |
+| 08:11 | **Alekey_Zar**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **spacekitten163**: Aurelicorn |
+| 08:11 | **WEKOLAD45**: Dragonfly ×18 | **anaabananaaa11**: Pet Handler Pro Certificate |
+| 08:11 | **3uneo**: Fly-A-Pet Potion | **Gewliksik**: Pet Handler Pro Certificate |
+| 08:11 | **ledydeath4657**: Hooray ×4 | **Flomyth**: Ride-A-Pet Potion |
+| 08:11 | **Zukiemido_07**: Aurelicorn (FR) ×2 | **ZJ_2330**: Turtle (FR) |
+| 08:11 | **Vannesa45123**: Cryptid (NFR), Cryptid (R) | **mcdonaldscookies24**: Goose (MFR) |
+| 08:11 | **VGLM05**: Ride-A-Pet Potion ×2 | **kolbasca_top**: Fly-A-Pet Potion |
+| 08:11 | **Isaac_Echo201040**: Ride-A-Pet Potion | **ars123_ste1p56**: Amber Butterfly (M) |
+| 08:11 | **iv2yec**: Brown Bear | **Alexis_Shana**: Toyshop House |
+| 08:11 | **asteryynn**: Magic House Door ×3, Classic Trade Stand ×3 | **gosha_sovkaA**: Ride-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
