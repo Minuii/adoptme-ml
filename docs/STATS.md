@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 08:46 UTC by the scrape workflow._
+_Updated 2026-12-26 08:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 08:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 69,642 | 2026-12-26T08:45 |
-| elve | 46 | 77,660 | 2026-12-26T08:46 |
+| amvgg | 46 | 69,965 | 2026-12-26T08:55 |
+| elve | 46 | 78,256 | 2026-12-26T08:55 |
 
-## AMVGG completed trades: 225,702 total
+## AMVGG completed trades: 225,729 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,797 |
+| 2026-12-26 | 1,824 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 08:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:45 | **vaqxyy**: Cabbit (FR) | **cyrus1nfecting**: Aurelicorn ×4 |
-| 08:45 | **Diane6282011**: Chocolate Dutch Guinea Pig, Puptune (N), Pain au Chat (N), Ride-A-Pet Potion, Golden Jaguar | **sensntive**: Copycat |
-| 08:45 | **02_Hxl**: Aurelicorn | **CAXAROK2015052**: Arctic Fox, Ride-A-Pet Potion |
-| 08:45 | **ALT_ACOUNT785**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×9 | **camilaa7920**: Jellyfish (FR) |
-| 08:45 | **cya_adoptmechallange**: Ride-A-Pet Potion ×6 | **dunllx**: Unicorn (NFR) |
-| 08:45 | **Traii237**: Tiny Whiskerpips ×2 | **Flaming_aquas**: Snow Globe Box ×8 |
-| 08:45 | **RMargorita**: Pinkypillar, Muskrat, Gingerbread Friend, Teddy Bear Friend, Red Panda, Shiba Inu, Ground Sloth, Tarantula, Red Cardinal, Kirin, Persian Cat, Triceratops, Lunar White Tiger, Halloween White Mummy Cat, Emu, Woolly Mammoth, Wyvern, Lunar Ox | **vespersil**: Ride-A-Pet Potion |
-| 08:45 | **cya_adoptmechallange**: Ride-A-Pet Potion ×6 | **La_danonee**: Unicorn (NFR) |
-| 08:45 | **Hel_a1na**: Polar Bear (NFR), Giant Anteater (R), Ride-A-Pet Potion | **Dilnoz177**: Rain Cloud Hat |
-| 08:45 | **Jjang_987**: Haetae (FR) | **Clxntneau1**: Aurelicorn (FR), Aurelicorn ×8 |
-| 08:45 | **Snow132002**: Mythic Egg ×2 | **kunneshc**: Ride-A-Pet Potion |
-| 08:45 | **ccdbgt1**: Fly-A-Pet Potion | **adorbsxmozzi**: Flaming Fox |
-| 08:45 | **Amvgg_Amvggg**: Dango Penguins | **mycenlia**: Ride-A-Pet Potion ×2 |
-| 08:41 | **liiylvm**: Hedgehog (NFR), Alpaca (FR), Copycat (NR), Aurelicorn ×4 | **abcdefghilovececi**: Frost Dragon (FR) |
-| 08:41 | **kolbaca091**: Ballet Swan (R) | **cHarMing_ActOr12**: Jester Dragon (R) |
+| 08:55 | **nraleci**: Turtle (FR), Wolf (NR), Ride-A-Pet Potion ×5, Pom Pom Lemming (M) | **peopleyyyy11**: Peppermint Penguin |
+| 08:55 | **nraleci**: Peppermint Penguin | **popadastr000**: Aurelicorn ×3 |
+| 08:55 | **nraleci**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3, Ballet Swan (FR), Pinkypillar (M) | **sightcanbehere**: Aurelicorn |
+| 08:55 | **zpro_jumpeur**: Angelic Mistletroll (N) ×18 | **Fartboy1502**: Aurelicorn |
+| 08:55 | **Imbalacka**: Crow (FR) | **TibetanMotor5122**: Aurelicorn ×14 |
+| 08:55 | **myBestiVlad2380**: Kangaroo (FR), Ride-A-Pet Potion ×5, Pet Handler Pro Certificate | **Sillymeow326**: Turtle (FR) |
+| 08:55 | **spwinkllfetti**: Moon Rabbit (M), Toaster Hat | **vaul_bestie**: Matcha Cat (NFR) |
+| 08:55 | **stargerthings_fan198**: Fly-A-Pet Potion ×2 | **jirehabi**: Jester Dragon |
+| 08:55 | **Spr1nkle_Wh1t3**: Bat Dragon (FR), Spring Bunny Nose ×3 | **dloxasteq2**: Owl (FR), Parrot (FR), Crow (FR) ×2, Evil Unicorn (FR), Turtle (R) |
+| 08:55 | **Emman_123388**: Strawberry Shortcake Bat Dragon (FR) | **dhfyreifje**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×5 |
+| 08:51 | **xslweep**: Strawberry Penguin ×2, Ride-A-Pet Potion | **sleepysmi**: Strawberry Tortle |
+| 08:51 | **ii_q0wtn**: Christmas Pudding House | **rbxkamily**: Crystal Egg |
+| 08:51 | **OnlyMeNika9**: Harp Seal (MFR) | **wjstnfus**: Spring Bunny Hood, 2022 Birthday Cupcake Shoes |
+| 08:51 | **bakedpotatochiips**: Mini Pig (NFR), Unicorn Horn | **chanell3xo**: Giant Panda (FR) |
+| 08:51 | **dontworrygirligotyou**: Stray Cat Dragon (MFR), Pom Pom Lemming (N), Snowy Bear (N), Cattuccino ×3 | **dreamcatchers091**: Scarebear (NR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
