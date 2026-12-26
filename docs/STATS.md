@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 06:31 UTC by the scrape workflow._
+_Updated 2026-12-26 06:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 06:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 65,038 | 2026-12-26T06:30 |
-| elve | 46 | 72,625 | 2026-12-26T06:31 |
+| amvgg | 46 | 65,380 | 2026-12-26T06:41 |
+| elve | 46 | 73,067 | 2026-12-26T06:40 |
 
-## AMVGG completed trades: 225,285 total
+## AMVGG completed trades: 225,321 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,380 |
+| 2026-12-26 | 1,416 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 06:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:30 | **llkkiop12345**: Cow (NFR) | **Mia114701**: Aurelicorn ×7 |
-| 06:30 | **xneliia**: Pupcicle ×2 | **Pepsiar_bbn**: Ride-A-Pet Potion, Dog |
-| 06:30 | **HahaTigrica**: Aurelicorn, Lunar New Year Gift Box | **lockefoo**: Zombie Buffalo (R), Ice Cream Cone Hat |
-| 06:30 | **asprettyaslana**: Holly Moth (M) | **missdashalike2007**: Ride-A-Pet Potion |
-| 06:26 | **wolfish53**: Holly Moth ×18 | **Alex_330678**: Ride-A-Pet Potion |
-| 06:26 | **nhuyadoptmex**: Fly-A-Pet Potion ×4 | **ii_gohan123**: General Sheepdog (M) |
-| 06:26 | **asprettyaslana**: Holly Moth (M) | **OBV1M4Y4X0**: Ride-A-Pet Potion |
-| 06:26 | **wjredmind**: Unicorn Horn, Crocodile (FR), Candy Hare (FR) | **Lda280**: Christmas Pudding Pup (R), Owlbear, Jester Dragon ×2, Red Dutch Guinea Pig (R), Christmas Pudding Pup (FR), Shrew, Copycat (R), Tri-horned Treehopper, Glacier Kitsune (R) |
-| 06:26 | **wehijj52**: Mini Pig (R), Ride-A-Pet Potion, Thunderfisher (N) | **xoxoren_x02q0331**: Cow (FR), Crocodile (R) |
-| 06:26 | **xoxoren_x02q0331**: Goose (NR), Cow (FR) | **kxtrennn**: Giant Panda (FR) |
-| 06:26 | **Sisya_typaya**: Turtle (FR) | **PARAZITKA14888**: Pig (R), Arctic Fox (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 06:26 | **Xxskibidy67**: Giant Panda (R) | **diiorrvi**: Scarebear (MFR), Flaming Fox (MFR), Shiver Wolf (MFR), Flower Power Duckling (MFR), Panda (MFR), Groundhog (NFR), Border Collie, Bauble Buddies (MFR), Red Squirrel (MFR), Corn Doggo |
-| 06:26 | **Sunset_M00NF4LL**: Thunderfisher (M) | **Ctzy_naa**: Mighty Haetyphoon Animated Sticker, Retired Egg ×7 |
-| 06:26 | **Gewliksik**: Dragonfruit Fox (NFR) | **Pupsidupsi2**: Ride-A-Pet Potion ×7 |
-| 06:26 | **Ami_Mixed**: Poodle (M), Camel (M), Donkey (M), Black Tiger (M), Gecko Ducky (M) | **kunneshc**: Fly-A-Pet Potion |
+| 06:41 | **Zranoob**: Aurelicorn ×3 | **kit2805**: Munchkin Cat (NFR) |
+| 06:41 | **tkmbfr**: Goose (FR) | **anaabananaaa11**: Bush Elephant (R), Frostbite Cub (MFR), Pig, Sakura Spirit (FR), Diamond Hummingbird |
+| 06:41 | **lxckynagi**: Angelic Mistletroll ×18 | **Elmasinsano_392**: Fly-A-Pet Potion |
+| 06:41 | **cottoncandyhair2019**: Blazing Lion (NFR) | **Laktozik1**: Giraffe (FR) |
+| 06:41 | **Iloveolderwomen2009**: Tiny Whiskerpips ×16, Boohoo (M) | **Elmasinsano_392**: Angelic Mistletroll ×15 |
+| 06:41 | **prorabik_krytou**: Peppermint Penguin (MFR), Kangaroo (FR), Cow (NFR), Cow, Turtle (FR), Turtle (R), Elephant (FR) | **lock86light9jk**: Dalmatian (MFR), Maine Coon (M) |
+| 06:41 | **Elmasinsano_392**: German Shepherd | **Glindasbubble2**: Fly-A-Pet Potion |
+| 06:41 | **nako5674**: Cryptid (FR), Strawberry Hatchlings (FR) | **Swaga1945**: Hedgehog (FR), Cow (FR) |
+| 06:41 | **dulzvra**: Cryptid | **hunterwarrior378**: Aurelicorn ×8 |
+| 06:41 | **max89pasifico**: Fly-A-Pet Potion ×3 | **hijodefrutaXdd9**: Tiny Whiskerpips (M) |
+| 06:41 | **hellomin0824**: Cow (FR) ×2, Turtle (FR) | **s_ixu**: Haetae (FR) |
+| 06:41 | **rizz3nd**: Snowy Bear (M), Snowy Walrus ×2 | **dummydum5555**: Ride-A-Pet Potion |
+| 06:41 | **b1beHw4tzurnim**: Snow Globe Box ×18 | **sha4rn4_21**: Lebkuchilla |
+| 06:41 | **pupgenderr**: Ride-A-Pet Potion | **AzWasntTaken**: Crystal Egg ×18 |
+| 06:41 | **Ira_20086**: Ride-A-Pet Potion | **AzWasntTaken**: Crystal Egg ×18 |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
