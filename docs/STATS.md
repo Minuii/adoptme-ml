@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 02:26 UTC by the scrape workflow._
+_Updated 2026-12-26 02:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 02:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 56,407 | 2026-12-26T02:26 |
-| elve | 46 | 63,087 | 2026-12-26T02:25 |
+| amvgg | 46 | 56,593 | 2026-12-26T02:31 |
+| elve | 46 | 63,141 | 2026-12-26T02:31 |
 
-## AMVGG completed trades: 224,466 total
+## AMVGG completed trades: 224,496 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 561 |
+| 2026-12-26 | 591 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 02:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:26 | **revzaos**: Goose, Pet Handler Pro Certificate | **dntwnabinluv**: Goose (FR) |
-| 02:26 | **Daniel_Sparkly262**: Cryptid, Dango Penguins (N), Dango Penguins | **Iluvcatstheyarekool**: Evil Unicorn (FR) |
-| 02:26 | **soapybunnie_0**: Lebkuchilla (M), Pupcicle, Kitty Biscuit, Ice Cream Heels | **L0V4ERR**: Lebkuchilla (MFR) |
-| 02:26 | **Eliaam0_0**: Ride-A-Pet Potion | **Angelbatista_me2**: Sushi Penguin |
-| 02:26 | **jiinogl**: Copycat, Husky, Water Rabbit, Ladybug (NFR), Red Squirrel (NR), Fly-A-Pet Potion, Gemstone Egg | **hunterwarrior378**: Aurelicorn (FR) |
-| 02:26 | **cxastlez**: Ride-A-Pet Potion | **teryyyrttgfy**: Thinking Hat |
-| 02:26 | **visualdesigners**: Sugar Axolotl (MFR), Ride-A-Pet Potion, Lamb (MFR), Pancake Stack | **iquivz4**: Munchkin Cat (MFR), Owlbear (MFR) |
-| 02:26 | **GWAPONGDALIRE**: 2022 Birthday Party Hat | **Robloxiana_xxx2011**: Unicorn Horn |
-| 02:26 | **DudisAmobi**: Tuxedo Cat (MFR) | **Mizumi_yiku**: Burger Bear (MFR), Narwhal (MR) |
-| 02:26 | **Marilynbrandt662**: Peppermint Penguin (NFR), Strawberry Hatchlings (MFR), Cerberus (MFR), Meerkat | **crytpfinalboss**: Frost Dragon (FR) |
-| 02:26 | **itsByte_hunter73**: Flaming Fox (NFR), Dango Penguins (N) | **SuperIndo_123**: Munchkin Cat |
-| 02:26 | **yumiiharuu**: Ride-A-Pet Potion ×4 | **bell_flowers**: Hamster (M) |
-| 02:26 | **yam6766**: Sushi Penguin, Crystal Egg ×16 | **Eliaam0_0**: Fly-A-Pet Potion |
-| 02:26 | **vryxsian**: Mummy Spider (N) | **Dianeplaysdti**: Christmas Pudding House |
-| 02:26 | **01xfzv**: Aurelicorn ×2, Polar Bear (R) | **op_con0**: Turtle (FR) |
+| 02:31 | **hexamyls**: Lebkuchilla | **evilchu666**: Pom Pom Lemming (M) |
+| 02:31 | **kimchieyyxx**: Santasquatch ×4, Tiny Whiskerpips ×4 | **yavewi**: Fly-A-Pet Potion |
+| 02:31 | **littlebanboo321**: Guardian Lion (NFR) | **Alyssaok_2000**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 02:31 | **Magic_1234nya**: Reindeer Dragon ×9 | **caprimami**: Ride-A-Pet Potion |
+| 02:31 | **traashaq**: Mr. Whiskerpips (R) | **xxitzmeleeahxx**: Ride-A-Pet Potion |
+| 02:31 | **mitskiixmywakix**: Aurelicorn, Banana Hat | **LagnerVove**: Fly-A-Pet Potion ×6 |
+| 02:31 | **Djsjfjdndj**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×2 | **Dy1an9898**: Peahen (MR) |
+| 02:31 | **mikepeped**: Tiny Whiskerpips | **Charlottesstxr**: Shiba Inu ×6 |
+| 02:31 | **efigrx**: Aurelicorn, Cattuccino | **Eunjaepretty**: Aurelicorn |
+| 02:31 | **lovesforkelly**: 2D Kitty (NR) | **Steven_665e**: Copycat |
+| 02:31 | **Ronald_man96**: Turtle (FR), Aurelicorn, Ride-A-Pet Potion ×4 | **Steven_665e**: Cabbit (FR) |
+| 02:31 | **vincecarlthe1**: Cow (FR) | **CadenChallenges**: Turtle (FR), Fly-A-Pet Potion ×6 |
+| 02:31 | **gSeoul**: Apple Crumble Mega Neon Paint | **LagnerVove**: Fresh Seafoam Mega Neon Paint |
+| 02:31 | **LagnerVove**: Fairy Bat Dragon (FR) | **Its_Skyler136**: Aurelicorn ×2, Pink Cat Ear Headphones, Dire Wolf (M) |
+| 02:31 | **discodancer562123**: Aurelicorn, Fly-A-Pet Potion, Kitsune (NFR), Spring Bunny Hood, Hare, Alley Cat, Ride-A-Pet Potion | **op_con0**: Turtle (FR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
