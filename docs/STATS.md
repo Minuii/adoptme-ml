@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 17:01 UTC by the scrape workflow._
+_Updated 2026-12-26 17:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 17:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 87,073 | 2026-12-26T17:01 |
-| elve | 46 | 98,225 | 2026-12-26T17:01 |
+| amvgg | 46 | 87,413 | 2026-12-26T17:11 |
+| elve | 46 | 98,793 | 2026-12-26T17:10 |
 
-## AMVGG completed trades: 227,953 total
+## AMVGG completed trades: 228,011 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 4,048 |
+| 2026-12-26 | 4,106 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 17:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:01 | **unicorngirl_89890**: 2022 Birthday Party Hat, Bush Elephant (R), Caterpillar (FR) | **ItsmeOhChanwoo**: Strawberry Hatchlings (NR) |
-| 17:01 | **angelhellololl**: Orchid Butterfly (NFR), Goose (NFR), Amethyst Penguin (R) | **anihao17**: Blazing Lion (NFR), Werewolf |
-| 17:01 | **xeri_1488**: Fly-A-Pet Potion | **Wolfik0124**: Glormy Hound (R) |
-| 17:01 | **xxxxxmbin**: Strawberry Hatchlings (NR) | **Demon_alternacc**: Peppermint Penguin (FR) |
-| 17:01 | **CadenChallenges**: Sushi Penguin (R) | **xoxsasha0**: Ride-A-Pet Potion |
-| 17:01 | **Patriot0750**: Owl | **AdamBawaaneh6**: Owl (FR) |
-| 17:01 | **PLunTikTV**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Peachick (N) | **Santan0chka**: German Shepherd (N) |
-| 17:01 | **Kanria_03**: Thunderfisher (N) | **Thewhitedove_doggy12**: Retired Egg ×7 |
-| 17:01 | **Libertybell27**: Sugar Glider (FR), Flamingo (R), Unicorn Backpack, Eggnog Dog (N) | **Cosmo_syx**: Dalmatian (FR) |
-| 17:01 | **Jeheon07**: Bush Elephant (MFR), Munchkin Cat (M), Strawberry Hatchlings | **theseller63**: Frost Dragon (FR) |
-| 17:01 | **Jeheon07**: Giraffe (FR) | **xxunicornxx791**: Frost Dragon (FR), Blazing Lion (FR) |
-| 17:01 | **doraatje122**: Giraffe (FR), Bush Elephant (MFR), Frostbite Bear (M), Munchkin Cat (M), Cupid Dragon (FR) | **Jeheon07**: Bat Dragon (FR) |
-| 17:01 | **ElishaJade12341**: Alpaca (FR), Fly-A-Pet Potion | **sarahue0336**: Strawberry Shortcake Bat Dragon (FR) |
-| 16:55 | **Goldieismydoge**: Aurelicorn (FR), Aurelicorn ×3 | **airwk2340**: Aurelicorn (NFR) |
-| 16:55 | **kiruuz0**: Arctic Reindeer (NFR), Sea Turtle (M), Three Blind Mice (MR), Angelic Mistletroll (M), Mummy Spider (M) ×2 | **ErikaJessicaaa**: Peppermint Penguin (NR) |
+| 17:11 | **eggnoobppp**: Cotton Candy Hat | **xXhell0kittyl0verXx6**: Dumpling Friend Hat |
+| 17:11 | **AzWasntTaken**: Crystal Egg ×18 | **ddqnii**: Ride-A-Pet Potion |
+| 17:11 | **queen_lizzy28763**: Tiny Whiskerpips ×4 | **hanako_1360**: Pain au Chat ×3 |
+| 17:11 | **svetap112233**: Ride-A-Pet Potion ×2, Golden Griffin (F) | **000200020002TYS**: Pain au Chat ×18 |
+| 17:11 | **Deriks_rBxr**: Snowy Bear ×4 | **HIKOMU_HEHUJNA**: Snowman |
+| 17:11 | **HIKOMU_HEHUJNA**: Stray Cat Dragon ×4, Retired Egg, Admin Abuse Egg | **tazxkyts**: Stray Cat Dragon (N) |
+| 17:11 | **Pilgrimsk**: Green Butterfly (NFR), Zombie Wolf (NR), Influencer Gibbon (N), Happy Clam (R), Lynx (NR), Latte Kitsune (R), Latte Kitsune, Lavender Dragon (R) | **WhiteJackk4**: Turtle (FR) |
+| 17:11 | **Bbnossss11**: Christmas Pudding Pup | **XFroggyL**: Ride-A-Pet Potion ×3 |
+| 17:11 | **Ikefjiwcdncdiwjndwc**: Arctic Fox, Fly-A-Pet Potion, Ride-A-Pet Potion | **Sisya_typaya**: Munchkin Cat |
+| 17:11 | **ferrofl7**: Unicorn | **theyall_fwbella**: Ride-A-Pet Potion |
+| 17:11 | **Anar45678**: Fly-A-Pet Potion | **StarryiPBaneb91**: Pet Handler Pro Certificate |
+| 17:11 | **Mashka_nyashka05**: Sloth (NR) | **pelemeni_ta5**: Pink Cat Ear Headphones |
+| 17:11 | **okidokischoki24**: Tiny Whiskerpips (M) | **ddolls1nss**: Tiny Whiskerpips ×16, Spring Bunny Feet, Spring Bunny Nose |
+| 17:11 | **A2trblxadoptmedaily**: Copycat (MFR), Ninja Monkey (MFR), Hot Doggo, Husky (MFR), Unicorn (MFR) ×2, Lebkuchilla, Ninja Monkey (FR) | **chrxmaxc**: Owl (FR) |
+| 17:11 | **VALERIAcordova**: Ratatoskr (R), Peach Owl, Reindeer Dragon | **princess_pizzanice**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
