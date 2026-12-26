@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 03:55 UTC by the scrape workflow._
+_Updated 2026-12-26 04:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 03:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 59,746 | 2026-12-26T03:55 |
-| elve | 46 | 66,719 | 2026-12-26T03:55 |
+| amvgg | 46 | 59,912 | 2026-12-26T04:01 |
+| elve | 46 | 66,750 | 2026-12-26T04:01 |
 
-## AMVGG completed trades: 224,794 total
+## AMVGG completed trades: 224,806 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 889 |
+| 2026-12-26 | 901 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 03:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:01 | **Flying_SpaceUnitato**: Ride-A-Pet Potion, Chihuahua, Snowy Fox | **NathalieFuns**: Tiny Whiskerpips ×11 |
+| 04:01 | **Yt_Tokem2**: German Shepherd (MFR), Candicorn (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **Kategalx**: Candicorn (NFR) |
+| 04:01 | **Kathleen_Zero1094**: Ride-A-Pet Potion | **david203600**: Tiny Whiskerpips ×8 |
+| 04:01 | **Marilynbrandt662**: Black Macaque (M), Skele-Rex, Ghost Chick (N), Starhopper (N) | **hunterwarrior378**: Aurelicorn |
+| 04:01 | **kevin36470**: Arctic Reindeer (FR) | **hieverithingm**: Turtle (NFR), Ride-A-Pet Potion |
+| 04:01 | **david203600**: Cow (FR) | **JasperCJ161**: Werewolf (FR), Frost Unicorn (FR), Pig (R) |
+| 04:01 | **ItsmeOhChanwoo**: Turtle (FR) | **Pycckuu_Zelobek2009**: 2022 Birthday Party Horn, Toaster Hat, Pet Handler Pro Certificate ×2, Ride-A-Pet Potion, Candy Cane Wings |
+| 04:01 | **1salesman1997_SGS**: Turtle (NFR), Aurelicorn | **L_person21**: Dalmatian (FR) |
+| 04:01 | **22_jaydenx**: Tiny Whiskerpips ×4, Pain au Chat, Angus Cow, Amber Butterfly | **Blossomnight321**: Tiny Whiskerpips (N) |
+| 04:01 | **xMoon_289**: Ride-A-Pet Potion | **x3DTON_5**: Reindeer Dragon ×11 |
+| 04:01 | **chxrrq**: Hare (NFR), Candy Hare (NFR), Puffer Fish (N) | **ewnessa6**: Turtle (FR), Ride-A-Pet Potion |
+| 04:01 | **jpcrack2858**: Giraffe (FR), Strawberry Shortcake Bat Dragon (FR), Evil Unicorn (FR), Aurelicorn ×3 | **LovelinessFluffiness**: Shadow Dragon (FR) |
 | 03:55 | **mae_loveuwu**: Crow (FR), Goose (FR), Cow (FR), Turtle (FR), Pig (R), Lion Cub | **Boypizza132**: Frost Dragon (FR) |
 | 03:55 | **Benutzername3707**: Frostbite Bear | **LayouHeart347**: Strawberry Penguin, Ride-A-Pet Potion ×2 |
 | 03:55 | **lunacakes_9911**: Cabbit (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **enhypenjaja**: Strawberry Shortcake Bat Dragon (FR) |
-| 03:55 | **baconboy0911**: Ride-A-Pet Potion ×13 | **eomseong04**: Frost Unicorn (FR) |
-| 03:55 | **Quibs_gone**: Jester Dragon, Ride-A-Pet Potion ×4 | **Ciaranumnum**: Strawberry Hatchlings |
-| 03:55 | **akeks_74**: Aurelicorn ×10 | **TibetanMotor5122**: Cryptid (FR) |
-| 03:55 | **Roma_1234q**: Angelic Mistletroll ×7, Holly Moth ×2 | **eulien_37**: Yeti (R) |
-| 03:55 | **kaikikaikiplayz**: Chocolate Chip Bat Dragon (NFR), Sea Turtle (N) | **aurafarmer676742**: Goose (FR), Turtle (FR), Munchkin Cat (FR), Munchkin Cat, Ride-A-Pet Potion, Pet Handler Pro Certificate |
-| 03:55 | **The_officia1brat**: Pet Handler Pro Certificate | **Avilesoquend25**: Tiny Whiskerpips ×10 |
-| 03:55 | **Vitalina2384**: Owlbear (R) | **mychemgeek**: Tiny Whiskerpips (M) |
-| 03:55 | **ferxfermary**: Tuxedo Cat (R) | **Fidelia2131415**: Ride-A-Pet Potion |
-| 03:55 | **Auds191102**: Pig (R), Christmas Pudding Pup (MFR), Moon Rabbit (MR) | **Paipapaprapaa**: Owlbear (MFR) |
-| 03:55 | **Xxjared47xX**: Giant Blue Scarab, Giant Black Scarab ×2, Albino Bat, Chicken, Reindeer, Rhino, Black Panther, Wild Boar | **Linka2812**: Fly-A-Pet Potion ×3 |
-| 03:55 | **kassieluvsyou3**: Cow (FR), Sunglider (MFR), Lebkuchilla (N), Pet Handler Pro Certificate, Ride-A-Pet Potion, Bready Necklace, Muskrat (MFR) | **astra_ww8**: Arctic Reindeer (FR) |
-| 03:55 | **wozuji**: Peppermint Penguin (FR), Rain Cloud Hat | **Just_Kerri4nnnnn**: Flash Weasel (MFR), Tiny Wings |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
