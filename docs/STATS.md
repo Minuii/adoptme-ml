@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 16:01 UTC by the scrape workflow._
+_Updated 2026-12-26 16:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 16:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 84,838 | 2026-12-26T16:01 |
-| elve | 46 | 95,644 | 2026-12-26T16:01 |
+| amvgg | 46 | 85,200 | 2026-12-26T16:11 |
+| elve | 46 | 96,329 | 2026-12-26T16:11 |
 
-## AMVGG completed trades: 227,641 total
+## AMVGG completed trades: 227,689 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 3,736 |
+| 2026-12-26 | 3,784 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 16:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:01 | **AG_CUTEko**: Crystal Egg ×18 | **xMr_stitchx**: Ride-A-Pet Potion |
-| 16:01 | **zzingzzing090221**: Cabbit (FR) | **Melki_kite**: Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 16:01 | **xtrwln**: Ride-A-Pet Potion ×8 | **er4e1**: Strawberry Hatchlings |
-| 16:01 | **LVNA_XVZ**: German Shepherd (MFR) | **000200020002TYS**: Ghost Bunny (MFR) |
-| 16:01 | **raizeen_vt**: Owl (FR) | **Horrifyinglysilly**: Blazing Lion (FR), Evil Unicorn (FR) |
-| 16:01 | **AnimeQDHHH1**: Frost Dragon (FR), Evil Unicorn (FR) ×2, Cow (NFR), Cow (FR) ×4, Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR) | **RavenupLightc1268**: Bat Dragon (FR) |
-| 16:01 | **ii_q0wtn**: Crystal Egg ×18 | **TrixieLulamoon41**: Ride-A-Pet Potion |
-| 16:01 | **Sundaymeto**: Elephant (FR) | **imjsaverage**: Strawberry Hatchlings (FR), Strawberry Hatchlings |
-| 16:01 | **Gian_adolo12**: Frost Fury (NFR) | **t54df4tj**: Lion (R) |
-| 16:01 | **Fycsias**: Arctic Fox (FR) | **realacckeira8v**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3, Jeff's Nametag, Gingerbread Sleigh, Inspector Sherbet Bus |
-| 16:01 | **iquivz4**: Glormy Leo (MFR), Goose, Strawberry Shortcake Bat Dragon (FR), Majestic Pony (MFR), Flaming Fox (MFR), Lamb (MFR), Diamond Ladybug (MFR), Prismatic Butterfly (M), Pig (NFR), Arctic Fox (NFR), Kangaroo (FR), Binturong (MFR), Robo Dog (MFR), Red Squirrel (MFR), Jellyfish, Husky (NFR), Frostbite Bear, Sugar Axolotl (R) | **b3rrychiz**: Sugar Axolotl (MFR) |
-| 16:01 | **pmpjmg1**: Ride-A-Pet Potion | **DoumaDONOKK**: Tiny Whiskerpips ×9 |
-| 16:01 | **eliasjosh8**: Boohoo (M), Bolt (M) | **Coplex_11**: Pet Handler Pro Certificate |
-| 16:01 | **CAXAPOK8888_52**: Coconut Friend (MFR), Ride-A-Pet Potion | **pepapepa333**: Pom Pom Lemming (MFR), Snowshoe Hare (MFR), Pancake Stack |
-| 16:01 | **MenfGrizz**: Magic House Door | **taffy7266**: Crystal Egg ×12 |
+| 16:11 | **ZockerCelina_20**: Goose | **divineproblem**: Fairy Bat Dragon (FR), Candicorn (R), Lebkuchilla, Ride-A-Pet Potion |
+| 16:11 | **pluma_elgato2**: Kangaroo (FR), Haetae (R) | **zN0t_4ng3l**: Hedgehog (FR), Arctic Reindeer (FR) |
+| 16:11 | **sunFoxoxx**: Giraffe (FR) ×2, Cow Calf (MR), Toasty Red Panda (M), Strawberry Hatchlings (R), Spring Bunny Hood | **sashalox13345**: Bat Dragon (FR) |
+| 16:11 | **AutoHasRisen**: Goose | **SilverPearl_100**: Strawberry Shortcake Bat Dragon (R), Ride-A-Pet Potion ×2 |
+| 16:11 | **MateoMario56**: Classic Trade Stand, Ladybug (R), Admin Abuse Egg ×3 | **user444sh**: Ride-A-Pet Potion |
+| 16:11 | **Belle_love888**: Sweetheart Rat (N) | **stepidystep**: Lebkuchilla |
+| 16:11 | **ask0lw**: Ride-A-Pet Potion ×13 | **Koshechkina102**: Fly-A-Pet Potion ×7 |
+| 16:11 | **stoqnhr**: Candicorn (MFR), Strawberry Hatchlings, Pig (R) | **Swan_Couture**: Haetae (FR), Rose Dragon (MFR) |
+| 16:11 | **myAccountKLASSHO_MHE**: White Sand Dollar, Ermine | **Fidelia2131415**: Ride-A-Pet Potion |
+| 16:11 | **0079zuma3**: Santasquatch ×2, Tiny Whiskerpips ×6, Gemstone Egg, Pupcicle ×2 | **Zeyndhan**: Ride-A-Pet Potion ×2 |
+| 16:11 | **02_Hxl**: Aurelicorn (NR), Fly-A-Pet Potion ×4 | **airwk2340**: Arctic Reindeer (FR) |
+| 16:11 | **krytoutwix**: Discosplosion, Vampire Teeth Grappling Hook, Rose Quartz Glow Mega Neon Paint, Caticorn Rattle | **zfjsfitst55**: Fly-A-Pet Potion |
+| 16:11 | **krytoutwix**: Banana Car, Dino Truck, Hovercar, Hot Air Balloon | **zfjsfitst55**: Ride-A-Pet Potion |
+| 16:11 | **al_isa122**: Peppermint Penguin (NR), Banana Hat, Hot Doggo (FR) | **Allyjo100**: Giant Panda (FR) |
+| 16:11 | **MecFoxCZ**: Lunar Gold Tiger (NR) | **Vxughnmm2**: Gargoyle (FR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
