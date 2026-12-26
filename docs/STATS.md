@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 22:31 UTC by the scrape workflow._
+_Updated 2026-12-26 22:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 22:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 98,906 | 2026-12-26T22:30 |
-| elve | 46 | 112,250 | 2026-12-26T22:31 |
+| amvgg | 46 | 99,256 | 2026-12-26T22:41 |
+| elve | 46 | 112,857 | 2026-12-26T22:40 |
 
-## AMVGG completed trades: 229,817 total
+## AMVGG completed trades: 229,867 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 5,912 |
+| 2026-12-26 | 5,962 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 22:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:30 | **licycosmic**: Elasmosaurus ×2, Seafoam Butterfly | **RileyforSure28**: Karate Gorilla |
-| 22:30 | **Agathyaaaaaa**: Lebkuchilla | **Cats_95600**: Amethyst Skies Mega Neon Paint |
-| 22:30 | **King2921028**: Cryptid, Arctic Fox (FR), Diamond Amazon | **12kyanni12k**: Husky (MFR), Harp Seal (MFR), Christmas Pudding Pup (MFR) |
-| 22:30 | **MiLkas_20111**: Fly-A-Pet Potion ×7, Pet Handler Pro Certificate ×2, Aurelicorn (R), Aurelicorn (F) | **jeffgamerbonito**: Cow (FR) |
-| 22:30 | **Lovely_Fairy55**: Strawberry Shortcake Bat Dragon (NFR) | **sleepy_s0ren**: Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion |
-| 22:30 | **Qwexx0ll**: Dalmatian (R), Mini Pig, Peppermint Penguin (FR), Turtle (FR), Cow (FR) | **starcode_slowww**: Owl (FR) |
-| 22:30 | **CahayaTimurBarat**: S'mores Raccoon | **XxwizzizxX**: Lebkuchilla |
-| 22:30 | **krytoutwix**: Christmas Pudding House | **yavewi**: Crystal Egg ×2 |
-| 22:30 | **moop1234321**: Aurelicorn ×4, Fly-A-Pet Potion | **b3rrychiz**: Strawberry Shortcake Bat Dragon (FR) |
-| 22:30 | **Marilynbrandt662**: Haetae (NFR), Werewolf (NFR), Munchkin Cat (M), Peppermint Penguin (NFR), Toaster Hat | **Slyctix**: Shadow Dragon (FR) |
-| 22:30 | **Krisps16**: Undead Jousting Horse (FR), Sheeeeep, Frost Fury (FR) | **EvanYEAAAH**: Cow (FR) |
-| 22:30 | **Nyxenor**: Dragonfly (MFR) | **Diwk_isgood**: Silverback Gorilla |
-| 22:30 | **Skymono_o**: Snowshoe Hare (M) | **Mermaid_Tale7**: Fly-A-Pet Potion |
-| 22:30 | **elffycomb361112**: Husky (MFR) | **obv1joowe**: Chocolate Dutch Guinea Pig (MFR), Propeller Hat |
-| 22:30 | **draike_tzu8262**: Thunderfisher ×2 | **nots3lenee4**: Retired Egg ×9 |
+| 22:41 | **DarkgvLightA82**: Glormy Dolphin ×2 | **x1qzw5**: Reindeer Dragon (N) |
+| 22:41 | **Ad0ptm3_g1ve**: Yeti (MFR), Partridge (MFR), Toasty Red Panda (N), Orange Butterfly (R), Cuddly Candle, Puffer Fish ×4 | **Fishechkaaaaa**: Chocolate Dutch Guinea Pig (MFR) |
+| 22:41 | **obv1joowe**: Chocolate Dutch Guinea Pig (MFR), Santa Hat | **KiraChalaya**: Queen Bee (MFR), Influencer Gibbon, Koala, Star Sunglasses |
+| 22:41 | **Niki_Sun1**: Ride-A-Pet Potion | **TinyBunnyhere**: Paint Sealer ×14 |
+| 22:41 | **Ad0ptm3_g1ve**: Yeti (MFR) | **kittenevens**: Ride-A-Pet Potion ×16 |
+| 22:41 | **s0fka_star1o**: Copycat, Groundhog, Glacier Moth, Glacier Kitsune, Polar Bear, Brown Bear, Aurora Fox, Christmas Pudding Pup | **KotMonster7**: Turtle (FR) |
+| 22:36 | **Preppy_brillitos**: German Shepherd (MFR), Amami Rabbit (M), Chef Hat, Pancake Stack, Dango Penguins | **deathp1ts**: Werewolf (NFR) |
+| 22:36 | **Flomyth**: Fly-A-Pet Potion, Ride-A-Pet Potion ×5, Pet Handler Pro Certificate | **sunday0_01**: Strawberry Hatchlings (R) |
+| 22:36 | **progalaksi22**: Candyfloss Mega Neon Paint | **LagnerVove**: Hooray Pink Mega Neon Paint |
+| 22:36 | **itscatnoirpeople**: Chocolate Chip Bat Dragon (FR), Cabbit (R) | **Wyvernilla**: Diamond Butterfly ×2, Aussie Egg |
+| 22:36 | **Varogh6421**: Mistletroll ×4, Beluga Whale ×3 | **ruuwyiii**: Luxury Apartments |
+| 22:36 | **itscatnoirpeople**: Diamond Butterfly (FR) | **Sonic4567902**: Diamond Butterfly |
+| 22:36 | **werwsdfertg**: Ride-A-Pet Potion | **cat20112027**: Tiny Whiskerpips ×8 |
+| 22:36 | **wavehrt**: Tiny Wings, Glamicorn Purse Pet, Burger Bun Hat ×2 | **ritsglazer**: Jellyfish (R) |
+| 22:36 | **nokia23pop**: Werewolf (R) | **shio892**: Copycat ×2 |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
