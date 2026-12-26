@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 16:46 UTC by the scrape workflow._
+_Updated 2026-12-26 16:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 16:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 86,484 | 2026-12-26T16:45 |
-| elve | 46 | 97,575 | 2026-12-26T16:45 |
+| amvgg | 46 | 86,880 | 2026-12-26T16:55 |
+| elve | 46 | 98,191 | 2026-12-26T16:55 |
 
-## AMVGG completed trades: 227,851 total
+## AMVGG completed trades: 227,940 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 3,946 |
+| 2026-12-26 | 4,035 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 16:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:45 | **Beeshrxxms**: Pupcake | **iris2012septiembre1**: Admin Abuse Box ×18 |
-| 16:45 | **iggy19375**: Magma Snail (M), Clover Cow (M) | **Caramelpower2012**: Strawberry Hatchlings |
-| 16:45 | **Aeonne1380**: Water Rabbit (MFR), Amami Rabbit (MFR), Shiver Wolf (MFR) | **Paipapaprapaa**: 2022 Birthday Party Hat, 2022 Birthday Party Horn |
-| 16:45 | **NummieNummiegirl**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **gh0steddsoull**: Tasmanian Devil (MR) |
-| 16:45 | **k_sybom**: Ride-A-Pet Potion | **cutetel350**: Angelic Mistletroll ×15 |
-| 16:45 | **5689kgf02**: Fairy Bat Dragon | **Lososik201**: Flamingo (FR), Fly-A-Pet Potion, Zodiac Minion Egg |
-| 16:45 | **weabrem**: Aurelicorn | **shio892**: Ride-A-Pet Potion ×8 |
-| 16:45 | **lttlstbunni**: Ride-A-Pet Potion ×2 | **7wraeth**: Purrowl (M) |
-| 16:45 | **fuyurki**: Fly-A-Pet Potion | **DuhaIam**: Crystal Egg ×18 |
-| 16:45 | **G0lden7QBuilderG1362**: Bush Elephant (R) | **Slay_adopt251**: Border Collie (R) |
-| 16:45 | **sillykitty0820**: Gingerbread Reindeer (FR), Candy Cane Snail (R), Angus Calf (R), Reindeer Dragon (F) | **akardai**: Fly-A-Pet Potion |
-| 16:45 | **sillykitty0820**: Robin (F), Flying Fish (R), Bluebottle Fly (R), Classic Teapot (N) | **keiiwwq**: Ride-A-Pet Potion |
-| 16:45 | **Marilynbrandt662**: Frost Dragon (MFR), Shadow Dragon (NFR) ×2, Giraffe (NFR), Hedgehog (MFR), Crow (FR), Evil Unicorn, Turtle (MFR), Kangaroo (FR) | **petsfordoh**: Bat Dragon (MFR), Kangaroo (NFR), Turtle (FR), Siamese Cat, Elf Hat |
-| 16:45 | **sillykitty0820**: Summer Walrus (R), Goldfish (R) | **theyall_fwbella**: Ride-A-Pet Potion |
-| 16:45 | **Ally_0020**: Bush Elephant (FR), Shark Puppy (FR), Shark Puppy (R), Strawberry Penguin, Caelum Cervi, Llama (R), Harp Seal, Golden Lettuce, Ride-A-Pet Potion ×4 | **Kozinak_k**: Orchid Butterfly |
+| 16:55 | **Goldieismydoge**: Aurelicorn (FR), Aurelicorn ×3 | **airwk2340**: Aurelicorn (NFR) |
+| 16:55 | **kiruuz0**: Arctic Reindeer (NFR), Sea Turtle (M), Three Blind Mice (MR), Angelic Mistletroll (M), Mummy Spider (M) ×2 | **ErikaJessicaaa**: Peppermint Penguin (NR) |
+| 16:55 | **qrewmii**: Lebkuchilla | **celestee_228**: River Otter (M) |
+| 16:55 | **rachacrib**: Coyote | **celestee_228**: Snowball Pug |
+| 16:55 | **Meow_kiti01**: Ride-A-Pet Potion | **pheadrus12**: Gingerbread Friend ×18 |
+| 16:55 | **kentuckygirl96**: Mini Pig (FR) | **man_4658**: Caterpillar, Alpaca |
+| 16:55 | **cyberwarriorsuper**: Santasquatch ×4 | **Fycsias**: Ride-A-Pet Potion |
+| 16:55 | **kimmyjane93**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion, Chocolate Dutch Guinea Pig, Purple Heart Glasses, Magic House Door | **bubbleyish**: Strawberry Hatchlings |
+| 16:55 | **Dudossik**: Turtle (FR), Candicorn (R) | **Dipezz_top553**: Strawberry Shortcake Bat Dragon (FR) |
+| 16:55 | **laurwntiuz_18**: Snowy Cookie ×10 | **FrilzaLilza**: Ride-A-Pet Potion |
+| 16:55 | **adoptmel781**: Fly-A-Pet Potion | **Pipkaaaa7**: Dango Penguins |
+| 16:55 | **uhugin18**: Candicorn ×2, Ride-A-Pet Potion ×10 | **narwal_colepapa**: Candicorn (NFR) |
+| 16:55 | **ataraksuu**: Pig | **hbvgfhjvsbvvbhcv5**: Fly-A-Pet Potion ×6 |
+| 16:55 | **sonic_86822**: Sugar Glider (FR), Pig (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Butter Knife | **CuentaFake_84**: Arctic Reindeer (R) |
+| 16:55 | **Kipperlekangaroo**: Pet Handler Pro Certificate ×2 | **Fashion_alexis1**: Red Dutch Guinea Pig, Dog |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
