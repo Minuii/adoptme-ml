@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 04:26 UTC by the scrape workflow._
+_Updated 2026-12-26 04:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 04:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 60,809 | 2026-12-26T04:26 |
-| elve | 46 | 67,988 | 2026-12-26T04:25 |
+| amvgg | 46 | 60,976 | 2026-12-26T04:30 |
+| elve | 46 | 68,032 | 2026-12-26T04:31 |
 
-## AMVGG completed trades: 224,912 total
+## AMVGG completed trades: 224,919 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,007 |
+| 2026-12-26 | 1,014 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,6 +39,13 @@ _Updated 2026-12-26 04:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:30 | **Gwenypoo5555**: Arctic Dusk Dragon (MFR), Latte Kitsune (MFR) | **st4rrysushi**: Unicorn Horn, Rain Cloud Hat ×2, 2022 Birthday Confetti Cannon, Strawberry Tortle |
+| 04:30 | **Yk_Who2400**: Goose (FR), Goose (R), Cabbit (FR), Cow (R), Ride-A-Pet Potion | **tomioka_giyuv1**: Parrot (FR) |
+| 04:30 | **ldfeeode**: Parrot (NFR), Goose, Kangaroo (FR) | **Plopy1_0**: Giraffe (FR) |
+| 04:30 | **tomioka_giyuv1**: Sheeeeep, Hare, Cerberus (FR), Cerberus (R), Capricorn (F) | **pmpjmg1**: Arctic Fox (FR) |
+| 04:30 | **Xxsunflower_watherxX**: Lebkuchilla | **Alexis_Shana**: Ride-A-Pet Potion |
+| 04:30 | **max89pasifico**: Unicorn Horn, 2022 Birthday Cupcake Shoes, Fly-A-Pet Potion | **Kennyismymom**: Chocolate Chip Bat Dragon (FR) |
+| 04:30 | **Daniel_Sparkly262**: Crow (FR), Turtle (R) | **iccsk_y**: Parrot (FR) |
 | 04:26 | **iPullkz**: Cow (FR), Bush Elephant | **vivvlly**: Bush Elephant (NFR) |
 | 04:26 | **graysonafkgrinding**: Balloon Unicorn (FR), Munchkin Cat (MFR), Silverback Gorilla (MFR), Bunny Swirl (M) | **luuuuker1**: Parrot (NFR) |
 | 04:26 | **znvsol**: Arctic Reindeer (FR), Matcha Cat (NFR), Siamese Cat (FR), Grim Dragon (FR) | **hetzelII**: Evil Unicorn (FR) |
@@ -47,13 +54,6 @@ _Updated 2026-12-26 04:26 UTC by the scrape workflow._
 | 04:26 | **AMINO4KA7U**: Christmas Pudding Pup | **CieldeCaprio**: Vanilla Penguin (R), Chocolate Dutch Guinea Pig, Peahen |
 | 04:26 | **nnk_ill**: Shrew, Great Pyrenees (NR), Elf Hat | **akeks_74**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 |
 | 04:26 | **Marilynbrandt662**: Field Mouse, Snow Monkey, Tree Kangaroo, Lamb (R), Axolotl (FR), Happy Clam, Owlbear, Seahorse (NFR), Choco Penguin (N), Zombie Chick (N) ×2, Turtle Doves (NR), Dire Wolf (N), Turtle Doves (N), Bobageist (N), Black-Footed Ferret (N) ×2, Amber Butterfly (N) | **hunterwarrior378**: Aurelicorn ×2 |
-| 04:26 | **Purple_galaxy009**: Samoyed (N), Mistletroll (NFR), Tree Sasquatch | **dwin0078**: Fly-A-Pet Potion |
-| 04:26 | **tonyPfd39**: Candyfloss Chick (FR), Unicorn Horn | **Tal_Kazman**: Goose (FR) |
-| 04:26 | **hudware**: Gemstone Egg | **caycay060**: Dire Wolf ×2 |
-| 04:26 | **777sophs**: Unicorn Horn | **NaLuJoa2**: Pig (NFR) |
-| 04:26 | **Bekslan_O1**: Strawberry Hatchlings ×4 | **dagam78**: Cow (FR) |
-| 04:26 | **jellyous194**: Ride-A-Pet Potion | **T1REDOFYOUU**: Santasquatch ×8 |
-| 04:26 | **dagam78**: Munchkin Cat (R) | **Trixcaughtlackin**: Aurelicorn (FR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
