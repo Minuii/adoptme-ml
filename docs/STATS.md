@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 09:16 UTC by the scrape workflow._
+_Updated 2026-12-26 09:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 09:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 70,646 | 2026-12-26T09:15 |
-| elve | 46 | 78,839 | 2026-12-26T09:16 |
+| amvgg | 46 | 71,002 | 2026-12-26T09:26 |
+| elve | 46 | 79,437 | 2026-12-26T09:25 |
 
-## AMVGG completed trades: 225,801 total
+## AMVGG completed trades: 225,823 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,896 |
+| 2026-12-26 | 1,918 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 09:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:15 | **billiesweetbillie13**: Fairy Bat Dragon (F), Golden Lettuce | **02_Hxl**: Turtle (FR) |
-| 09:15 | **Kylian_Mbappe10FC**: Siamese Cat, Pig (R), Fly-A-Pet Potion | **divineproblem**: Pig (R) ×3, Owlbear (R) |
-| 09:15 | **xLesxox**: Elephant (R) | **Nikito4ka_mm2**: Skele-Rex (MFR) |
-| 09:15 | **sliperyslopess**: Unicorn Horn, 2022 Birthday Cake, Chocolate Dutch Guinea Pig ×2 | **polar_bear807**: Latte Kitsune (MFR) |
-| 09:15 | **b1beHw4tzurnim**: Snow Globe Box ×18 | **sintoo_0**: Ride-A-Pet Potion |
-| 09:15 | **C0METHRU**: Giraffe (FR), Owl (FR), Zombie Buffalo (R) | **Hello_555819**: Frost Dragon (FR) ×2, Albino Monkey (FR) |
-| 09:11 | **gffhgdg_1**: Sakura Spirit (FR), Santa Throne, Hotdog Stand, Pro Ghost Blaster, Haetyphoon, Chocolate Chip Bat Dragon Backpack, Husky Sled, Festive Deliveries Sleigh, Heart Hoverboard | **dnei30fast**: Aurelicorn |
-| 09:11 | **akhikic**: Frost Dragon (NFR), Arctic Reindeer (FR), Candicorn, Lunar Moon Bear (MFR) | **Shadx_1553**: Balloon Unicorn (NFR) |
-| 09:11 | **violencesoul**: Harp Seal (MFR), German Shepherd (MFR) | **KiraChalaya**: Wood Pigeon (MFR), Black Macaque, Cactus Friend, Grave Owl, Toasty Red Panda, Ghost Chick ×3, Sea Turtle (M) |
-| 09:11 | **Ira_20086**: Ride-A-Pet Potion | **AzWasntTaken**: Crystal Egg ×18 |
-| 09:11 | **3uneo**: Fly-A-Pet Potion | **3mm1_Cat**: Spring Bunny Feet |
-| 09:11 | **cristii2015**: Aurelicorn, Ride-A-Pet Potion ×3, Fly-A-Pet Potion, Sugar Glider (FR) | **KikinLuvvv**: Arctic Reindeer (FR) |
-| 09:11 | **Rozo4ka20112**: Strawberry Shortcake Bat Dragon (FR), Pineapple Owl, Alley Cat, Pretty Pony, Ice Golem, Blossom Snake (N) | **minchik1n**: Arctic Reindeer (FR) |
-| 09:11 | **softlyakira**: Arctic Reindeer (FR), Harp Seal (NFR), Snowshoe Hare (M), Pet Handler Pro Certificate | **SOFIA_HAN7**: Dalmatian (FR) |
-| 09:11 | **hiwhat043**: Ride-A-Pet Potion | **wsevolyx**: Diamond Lavender |
+| 09:26 | **C0PHYAK**: Blue Dog (R) | **AmberStarKB**: Arctic Fox (R) |
+| 09:26 | **tis_mis**: Rainbow Maker | **kitik199**: Pineapple Owl (MFR), Snowball Pet (MFR) |
+| 09:26 | **EjenHarley**: Longhorn Cow (MFR), Pupcake (MR), Summer Walrus (M), Ice Cream Cone Hat | **001pelmen100**: Turtle (FR) |
+| 09:26 | **kasistrek**: Goose (R) | **dnei30fast**: Aurelicorn ×4 |
+| 09:26 | **00iAngell**: Ride-A-Pet Potion ×8, Gold Tiara, Paint Sealer | **Adop_mi03112**: Pupcake (M) |
+| 09:26 | **its_ALOov**: Kangaroo (FR), Fly-A-Pet Potion, Polar Bear (R) | **mariasnezinka**: Turtle (R) |
+| 09:26 | **orlika2009**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion ×3 | **Nastymiopi**: Turtle (FR) |
+| 09:26 | **02_Hxl**: Arctic Fox | **urm0m_6o9**: Ride-A-Pet Potion ×10 |
+| 09:26 | **Nico78_C**: Ride-A-Pet Potion | **darklightermooni9**: Snowshoe Hare ×17 |
+| 09:26 | **lothen7**: Ride-A-Pet Potion | **Cherntao**: Tiny Whiskerpips ×4, Standard Capuchin Box |
+| 09:26 | **amvggbunni_won**: Bunny Swirl (R) | **eniaska_4**: Bunny Swirl, Clockwork Mouse ×4, Tiny Whiskerpips, Holly Moth |
+| 09:26 | **linksss12401**: Squid ×4 | **asteryynn**: Fly-A-Pet Potion |
+| 09:26 | **nnk_ill**: Lebkuchilla, Pupcicle, Marshmallow Friend, Snowy Bear, Black Tiger, Otter | **iixuml**: Ride-A-Pet Potion, Gemstone Egg |
+| 09:26 | **akuzen_Kusuri**: Halloween White Ghost Dragon (MFR), Kangaroo (NFR), Pig (FR) | **FifuJr282**: Evil Unicorn (FR) |
+| 09:26 | **YourBoySpekles**: Cow (FR), Kangaroo (FR), Gemstone Egg | **Nikito4ka_mm2**: Dalmatian (R) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
