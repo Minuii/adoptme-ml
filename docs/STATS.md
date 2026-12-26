@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 23:01 UTC by the scrape workflow._
+_Updated 2026-12-26 23:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 23:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 99,947 | 2026-12-26T23:01 |
-| elve | 46 | 113,533 | 2026-12-26T23:01 |
+| amvgg | 46 | 100,295 | 2026-12-26T23:11 |
+| elve | 46 | 114,064 | 2026-12-26T23:10 |
 
-## AMVGG completed trades: 229,963 total
+## AMVGG completed trades: 229,970 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 6,058 |
+| 2026-12-26 | 6,065 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,6 +39,13 @@ _Updated 2026-12-26 23:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:06 | **t1mskyy**: Evil Unicorn (FR) | **Itz_irchik2**: Aurelicorn ×10 |
+| 23:06 | **good_dayforchil**: Aurelicorn | **M1cahsWRLD**: Rainbow Dragon (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 |
+| 23:06 | **iiixcafe**: Shark Puppy | **aloiv484**: Great Pyrenees (M), Well, Actually Walrus Sticker |
+| 23:06 | **aedmeloshatepage**: Elephant (NFR), Crocodile (NFR), Husky (MFR), Undead Jousting Horse (FR), Elephant, Pineapple Owl (MFR), Hero Gibbon (MFR), Groundhog (MFR), Ice Cream Cone Hat | **pizzupizzpro**: Cabbit (MFR) |
+| 23:06 | **xxsaturn_galaxiesxx**: Strawberry Hatchlings, Ride-A-Pet Potion ×2, Tarsier, Moon Rabbit | **xxxxxcupcakes**: Aurelicorn |
+| 23:06 | **floralplum**: Gemstone Egg ×4 | **hukiss_i**: Fly-A-Pet Potion |
+| 23:06 | **jnsduqk**: Giant Panda (FR) | **kaktusijag**: Chocolate Chip Bat Dragon (NFR), Arctic Dusk Dragon (MFR) |
 | 23:01 | **PrincezzNatty**: Turtle (FR), Tan Chow-Chow (MR), Ride-A-Pet Potion | **GOPNIK_05055**: Aurelicorn ×3 |
 | 23:01 | **Littlebob_31**: Fairy Bat Dragon (FR), Kangaroo (FR), Ride-A-Pet Potion | **xiomara06279**: Goose (FR) |
 | 23:01 | **Kirkbackup1**: Lebkuchilla ×4, Scarlet Butterfly | **Its_Isabella1999s**: Lebkuchilla (N) |
@@ -47,13 +54,6 @@ _Updated 2026-12-26 23:01 UTC by the scrape workflow._
 | 23:01 | **9XxCookie_GachaxX9**: Matcha Cat (NR) | **sleepy_s0ren**: Kangaroo (FR) |
 | 23:01 | **love28194**: Snowshoe Hare ×16 | **j2941s**: Ride-A-Pet Potion |
 | 23:01 | **XxGumXDropxX**: Elephant (FR) | **dtogol**: Aurora Fox (N) |
-| 23:01 | **yoyo72034**: Robo Dog (R), Tan Chow-Chow, Ermine | **Pwr1q**: Puffer Fish |
-| 23:01 | **qSaori**: Mighty Haetyphoon Animated Sticker ×2 | **S1cvX**: Reindeer Dragon ×10 |
-| 23:01 | **0MGITSAXIE**: Ride-A-Pet Potion ×2 | **restlesshills**: Ketchup and Mustard Jetpack |
-| 23:01 | **balen_112**: Kangaroo (NFR) | **winwivi**: Cow (FR) |
-| 23:01 | **Lemarkbobo**: Ride-A-Pet Potion, Pink Butterfly Wings, Pink Hightops | **guadi_torta**: Modern Mansion |
-| 23:01 | **xXhawa_xX**: Groundhog (N), Spring Bunny Hood, Propeller Hat, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6 | **leafgirl_2579**: Sugar Glider (FR) |
-| 23:01 | **Katya_1922**: Binturong ×2, Toasty Red Panda, Influencer Gibbon, Red Sand Dollar, Puffer Fish, Ram, Chocolate Dutch Guinea Pig | **Dinkarrt**: Tortuga de la Isla (FR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
