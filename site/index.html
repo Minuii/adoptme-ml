@@ -441,6 +441,10 @@ footer a { color: var(--muted); }
       <label class="field"><span class="label">Deal</span><select id="adeal"><option value="">Any</option><option value="over">Overpays 5%+</option><option value="real">Overpays 5–100% (hide bait)</option>
         <option value="fair">Fair (within 5%)</option><option value="under">Asks for 5%+ more</option><option value="valued">Can be valued</option></select></label>
       <label class="field"><span class="label">Worth at least</span><input id="amin" class="input" type="number" min="0" step="any" inputmode="decimal" placeholder="Any"></label>
+      <label class="field"><span class="label">Time</span><select id="at"><option value="">Any time</option><option value="1">Last hour</option><option value="6">Last 6 hours</option><option value="24">Last 24 hours</option>
+        <option value="72">Last 3 days</option><option value="168">Last 7 days</option><option value="c">Custom dates</option></select></label>
+      <label class="field" hidden><span class="label">From</span><input id="af" class="input" type="date"></label>
+      <label class="field" hidden><span class="label">To</span><input id="au" class="input" type="date"></label>
       <label class="field"><span class="label">Sort</span><select id="asort"><option value="new">Newest</option><option value="over">Overpay, most %</option>
         <option value="overv">Overpay, most value</option><option value="ask">Asks most extra %</option><option value="big">Biggest offers</option></select></label>
     </div>
@@ -450,7 +454,7 @@ footer a { color: var(--muted); }
       <div class="adlist" id="adlist"></div>
     </div>
     <button class="more" id="admore" hidden>Show more</button>
-    <p class="note">The newest offers (trade listings) from the amvgg and Elvebredd trade centres. Type or pick an item name in "Offering" or "Looking for" to see that item's offers from the last 30 days (a poster listing the same offer again the same day counts once; on busy days the site keeps 100 of them, spread over the day). They're collected every 15 minutes, and the site picks them up right after, so the newest is at most about 20 minutes old. Trader names are left out. "Offering" is what the poster gives; "Wants" is what they ask for. Values come from the list you pick. If that list doesn't carry an item, or the offer asks for something like "Add", the offer can't be valued.</p>
+    <p class="note">The newest offers (trade listings) from the amvgg and Elvebredd trade centres. Type or pick an item name in "Offering" or "Looking for" to see that item's offers from the last 30 days (a poster listing the same offer again the same day counts once; on busy days the site keeps 100 of them, spread over the day). The Time filter uses when an offer was posted; without an item name only about the last hour is loaded. They're collected every 15 minutes, and the site picks them up right after, so the newest is at most about 20 minutes old. Trader names are left out. "Offering" is what the poster gives; "Wants" is what they ask for. Values come from the list you pick. If that list doesn't carry an item, or the offer asks for something like "Add", the offer can't be valued.</p>
   </section>
 
   <section class="page" id="trades" hidden>
@@ -465,7 +469,11 @@ footer a { color: var(--muted); }
         <label class="field grow"><span class="label">Traded for (optional)</span><input id="tf" class="input" type="search" placeholder="e.g. Shadow Dragon" autocomplete="off"></label>
         <div class="field"><span class="label">Value with</span><div class="seg" data-key="al" role="group" aria-label="Value with">
           <button data-v="A">amvgg</button><button data-v="E">Elvebredd</button></div></div>
-        <label class="field"><span class="label">Sort</span><select id="tsort"><option value="new">Newest</option><option value="big">Biggest trades</option><option value="lop">Most lopsided</option></select></label>
+        <label class="field"><span class="label">Time</span><select id="tt"><option value="">Any time</option><option value="1">Last hour</option><option value="6">Last 6 hours</option><option value="24">Last 24 hours</option>
+        <option value="72">Last 3 days</option><option value="168">Last 7 days</option><option value="720">Last 30 days</option><option value="c">Custom dates</option></select></label>
+      <label class="field" hidden><span class="label">From</span><input id="tdf" class="input" type="date"></label>
+      <label class="field" hidden><span class="label">To</span><input id="tdu" class="input" type="date"></label>
+      <label class="field"><span class="label">Sort</span><select id="tsort"><option value="new">Newest</option><option value="big">Biggest trades</option><option value="lop">Most lopsided</option></select></label>
       </div>
       <div class="status"><span id="tcount" aria-live="polite">Loading…</span><span id="twhen"></span></div>
       <div class="agwrap">
@@ -473,7 +481,7 @@ footer a { color: var(--muted); }
         <div class="adlist" id="tlist"></div>
       </div>
       <button class="more" id="tmore" hidden>Show more</button>
-      <p class="note">Every completed trade on amvgg's trade page since 11 Nov 2026, items only (trader names are left out). Values are today's, from the list you pick.</p>
+      <p class="note">Every completed trade on amvgg's trade page since 11 Nov 2026, items only (trader names are left out). The Time filter uses when the site first saw a trade, usually within 5 to 15 minutes of it. Values are today's, from the list you pick.</p>
     </div>
   </section>
 
@@ -575,7 +583,7 @@ const $ = s => document.querySelector(s);
 // Old links ("#tab=wanted&src=both&...", "#item=Frost+Dragon") still open the same view.
 const slug = n => n.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const DEF = { tab: "list", src: "both", var: "r", pot: "fr", cat: "pets", dem: "", sort: "val", q: "", rar: "", item: "",
-  ca: "", cb: "", ag: "", ak: "", as: "both", av: "", ap: "", al: "A", adeal: "", amin: "", asort: "new",
+  ca: "", cb: "", ag: "", ak: "", as: "both", av: "", ap: "", al: "A", adeal: "", amin: "", asort: "new", at: "", af: "", au: "", tt: "", tdf: "", tdu: "",  // time filters: hours back or "c" + from / to dates
   wq: "", ws: "both", wc: "pets", wv: "", wp: "", wsort: "want", hr: "",
   jc: "", j: "", jq: "", jr: "", js: "val" };  // journal: category, entry (slug), search, rarity, sort  // hr: value-history range ("3m", "1y", "2026-01-01_2026-03-31")
 const TABS = ["list", "updates", "compare", "ads", "wanted", "trades", "journal", "stats"];
@@ -592,7 +600,7 @@ load();
 // the keys each view uses (other tabs' filters stay in memory, just not in the link)
 const VIEW_KEYS = { item: ["var", "pot", "src", "hr"], list: ["q", "src", "var", "pot", "cat", "rar", "dem", "sort"],
   updates: ["q", "src", "var", "pot", "cat", "rar", "dem"], compare: ["ca", "cb"], stats: [],
-  ads: ["ag", "ak", "as", "av", "ap", "al", "adeal", "amin", "asort"], wanted: ["wq", "ws", "wc", "wv", "wp", "wsort"], journal: ["jc", "j", "jq", "jr", "js"] };
+  ads: ["ag", "ak", "as", "av", "ap", "al", "adeal", "amin", "asort", "at", "af", "au"], trades: ["tt", "tdf", "tdu"], wanted: ["wq", "ws", "wc", "wv", "wp", "wsort"], journal: ["jc", "j", "jq", "jr", "js"] };
 let lastView = "";  // the view the current history entry belongs to (see save)
 function save() {
   const keys = VIEW_KEYS[S.item ? "item" : S.tab] || [];
@@ -1755,6 +1763,19 @@ function cmpChart(el, all, s) {
     .on("pointerleave", () => { guide.attr("visibility", "hidden"); show(); });
 }
 
+// ---- time filter (Offers and Trades tabs) ----
+// [from, to) in ms: the last N hours, or whole days in the viewer's own time zone; an empty date leaves that end open
+function timeRange(t, from, to) {
+  const day = (d, add) => { const [y, m, n] = d.split("-").map(Number); return new Date(y, m - 1, n + add).getTime(); };  // a local day can be 23 or 25 h
+  if (t !== "c") return [+t > 0 ? Date.now() - t * 36e5 : -Infinity, Infinity];
+  return [(from && day(from, 0)) || -Infinity, (to && day(to, 1)) || Infinity];
+}
+const inRange = ([a, b], t) => { t = ts(t); return t >= a && t < b; };
+function dateFields(t, from, to, first) {  // the From / To boxes show only for custom dates, limited to the days there is data for
+  const iso = x => { const d = new Date(x); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+  for (const id of [from, to]) { const e = $("#" + id); e.parentNode.hidden = S[t] !== "c"; e.min = iso(first); e.max = iso(Date.now()); }
+}
+
 // ---- Offers tab (site/ads.json) ----
 let ADS, adShown = 0, adCurrent = [];
 const tagKey = b => `${b.includes("M") ? "m" : b.includes("N") ? "n" : "r"}-${potOf(b.includes("F"), b.includes("R"))}`;
@@ -1809,7 +1830,8 @@ function adMatches(ad) {
   return true;
 }
 function adList() {
-  const xs = ADS.ads.filter(adMatches);
+  const rg = timeRange(S.at, S.af, S.au);
+  const xs = ADS.ads.filter(a => (!S.at || inRange(rg, a[1])) && adMatches(a));
   if (S.asort === "new") return xs;
   const by = { over: x => x.d, overv: x => x.g - x.w, ask: x => 1 / (1 + x.d) - 1, big: x => x.g }[S.asort];
   return xs.map(a => [a, adDeal(a)]).filter(([, x]) => x.d != null).map(([a, x]) => [a, by(x)]).sort((p, q) => q[1] - p[1]).map(x => x[0]);
@@ -1869,6 +1891,7 @@ async function itemAds(it) {
   return ITEM_ADS.get(it.name);
 }
 async function drawAds(reset = true) {
+  dateFields("at", "af", "au", Date.now() - 30 * 864e5);
   if (!NEWEST) {
     try { NEWEST = await fetch("ads.json").then(r => r.json()); }
     catch { $("#adcount").textContent = "Couldn't load the offers. Try refreshing."; return; }
@@ -1892,6 +1915,8 @@ async function drawAds(reset = true) {
     const n = Object.values(ADS.counts).reduce((a, b) => a + b, 0), trimmed = Object.values(ADS.counts).some(c => c > ADS.per_day);
     $("#adwhen").textContent = `${ADS.item}: ${n.toLocaleString()} offers in the last ${ADS.days} days` +
       (trimmed ? ` · ${ADS.ads.length.toLocaleString()} shown (busy days: ${ADS.per_day} a day, spread over the day)` : "");
+  } else if (S.at && ADS.ads.length && timeRange(S.at, S.af, S.au)[0] < ts(ADS.ads.at(-1)[1])) {
+    $("#adwhen").textContent = `Without an item, only the newest ${ADS.ads.length.toLocaleString()} offers are loaded (since ${ago(ADS.ads.at(-1)[1])}) · pick an item name to go back up to 30 days`;
   } else $("#adwhen").textContent = ADS.ads.length ? `Newest offer ${ago(ADS.ads[0][1])} · ${ADS.ads.length.toLocaleString()} offers loaded · pick an item name to see its last 30 days` : "";
 }
 
@@ -1907,8 +1932,9 @@ function trDeal(tr) {
 }
 function trList() {
   const q = $("#tq").value.trim().toLowerCase(), f = $("#tf").value.trim().toLowerCase(), sort = $("#tsort").value;
-  const xs = TR.trades.filter(([, a, b]) => !f ? !q || trHas(a, q) || trHas(b, q)
-    : ((!q || trHas(a, q)) && trHas(b, f)) || ((!q || trHas(b, q)) && trHas(a, f)));
+  const rg = timeRange(S.tt, S.tdf, S.tdu);
+  const xs = TR.trades.filter(([t, a, b]) => (!S.tt || inRange(rg, t)) && (!f ? !q || trHas(a, q) || trHas(b, q)
+    : ((!q || trHas(a, q)) && trHas(b, f)) || ((!q || trHas(b, q)) && trHas(a, f))));
   if (sort === "new") return xs;
   const by = sort === "big" ? x => x.a + x.b : x => x.d;
   // "most lopsided": only trades where both sides are worth something (1% of a Frost Dragon); else a 0.0001 side
@@ -1935,6 +1961,7 @@ async function drawTrades(reset = true) {
     catch { $("#tcount").textContent = "Couldn't load the trades. Try refreshing."; return; }
     if (S.tab !== "trades" || S.item) return;
   }
+  dateFields("tt", "tdf", "tdu", TR.trades.length ? ts(TR.trades.at(-1)[0]) : Date.now());
   if (reset) { trShown = 0; trCurrent = trList(); $("#tlist").replaceChildren(); }
   const next = trCurrent.slice(trShown, trShown + 50);
   $("#tlist").append(...next.map(trCard));
@@ -2165,6 +2192,7 @@ function sync() {
   $("#q").value = S.q; $("#cat").value = S.cat; $("#dem").value = S.dem; $("#sort").value = S.sort; $("#rar").value = S.rar;
   $("#ag").value = S.ag; $("#ak").value = S.ak; $("#av").value = S.av; $("#ap").value = S.ap; $("#asort").value = S.asort;
   $("#adeal").value = S.adeal; $("#amin").value = S.amin;
+  for (const id of ["at", "af", "au", "tt", "tdf", "tdu"]) $("#" + id).value = S[id];
   $("#wq").value = S.wq; $("#wc").value = S.wc; $("#wv").value = S.wv; $("#wp").value = S.wp; $("#wsort").value = S.wsort;
 }
 document.querySelectorAll(".seg[data-key]").forEach(g => g.addEventListener("click", e => {
@@ -2178,7 +2206,7 @@ suggest($("#jfind"), it => { $("#jfind").value = ""; openEntry(it); });
 for (const id of ["ag", "ak", "amin", "wq"]) $("#" + id).addEventListener("input", e => { clearTimeout(aqt); aqt = setTimeout(() => { S[id] = e.target.value; render(); }, 200); });
 $("#admore").addEventListener("click", () => render(false));
 $("#wmore").addEventListener("click", () => render(false));
-for (const id of ["cat", "dem", "sort", "rar", "av", "ap", "asort", "adeal", "wc", "wv", "wp", "wsort"]) $("#" + id).addEventListener("change", e => { S[id] = e.target.value; rankCache = {}; render(); });
+for (const id of ["cat", "dem", "sort", "rar", "av", "ap", "asort", "adeal", "at", "af", "au", "tt", "tdf", "tdu", "wc", "wv", "wp", "wsort"]) $("#" + id).addEventListener("change", e => { S[id] = e.target.value; rankCache = {}; render(); });
 $("#more").addEventListener("click", () => render(false));
 // a pasted or clicked link to another view of this page (replaceState in save() doesn't fire this)
 addEventListener("hashchange", () => { load(); rankCache = {}; sync(); render(); scrollTo(0, 0); });
