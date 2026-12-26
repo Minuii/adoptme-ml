@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 21:31 UTC by the scrape workflow._
+_Updated 2026-12-26 21:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 21:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 96,885 | 2026-12-26T21:31 |
-| elve | 46 | 109,699 | 2026-12-26T21:31 |
+| amvgg | 46 | 97,233 | 2026-12-26T21:41 |
+| elve | 46 | 110,291 | 2026-12-26T21:40 |
 
-## AMVGG completed trades: 229,522 total
+## AMVGG completed trades: 229,568 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 5,617 |
+| 2026-12-26 | 5,663 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 21:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:26 | **divineproblem**: Bat Dragon (FR), Rain Cloud Hat | **luvhtildaxx**: Owl (NFR), Balloon Unicorn (FR), Strawberry Shortcake Bat Dragon (NFR), Goose (R), Cow (FR) |
-| 21:26 | **Fxderchen2**: Ride-A-Pet Potion | **chitafu123**: Angelic Mistletroll ×12 |
-| 21:26 | **tory17190**: Aurelicorn ×2 | **wolfzahn2001**: Zombie Wolf (MFR) |
-| 21:26 | **Anelchik_i**: Fairy Bat Dragon (FR), Ride-A-Pet Potion | **KindFord8218**: Strawberry Hatchlings ×2, Strawberry Hatchlings (R), Gold Tiara |
-| 21:26 | **atweakk**: Chocolate Chip Bat Dragon (FR), Crocodile (R), Shark Puppy (FR), Munchkin Cat (R), Shark Puppy (R), Strawberry Hatchlings | **voidkissed**: Cryptid (FR) |
-| 21:26 | **kee4687**: Discosplosion ×5 | **Samittfff**: Kiwi Kiwi (N) |
-| 21:26 | **IT_0o3**: Reindeer Dragon, Pet Handler Pro Certificate, Lebkuchilla | **kingfromswedenbab**: Reindeer Dragon (M) |
-| 21:26 | **cxte_gxrlyy**: Pain au Chat (N) ×2, Black Macaque (N), Ride-A-Pet Potion | **kaedav12**: Pain au Chat (M) |
-| 21:26 | **CutestAstro**: Flaming Fox (NFR) | **ShadowStar201848**: Fly-A-Pet Potion ×4 |
-| 21:26 | **GL0Rl0**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 | **Sksisisisiskskjssja**: Arctic Fox |
-| 21:26 | **minchik1n**: Jellyfish (R) | **unsentvows**: Ice Cream Cone Hat, Unicorn (NFR) |
-| 21:26 | **fox_100l**: Peppermint Penguin (NR) | **Sunny29071**: Evil Unicorn (FR) |
-| 21:26 | **kelsey_1815**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Hungry_Sleppy**: Boohoo (M), Gingerbread Friend (M) |
-| 21:26 | **ttsambabs01**: Tiny Whiskerpips | **st4rIvciies**: Santasquatch |
-| 21:26 | **TheRataYTQueso2**: Fairy Bat Dragon (FR) ×4, Peppermint Penguin (FR) ×2, Cabbit (FR) ×2, Lion (FR) | **Cryptoscryptooo**: Frost Dragon (FR) |
+| 21:41 | **sunsetdaniiii**: Mule (M) | **ms_kusa0**: Unicorn Horn |
+| 21:41 | **add1wxDDD**: Clover Cow (MR) | **jellyfish1248396**: Ride-A-Pet Potion ×5 |
+| 21:41 | **irlaugust13**: Balloon Unicorn (NFR) | **divineproblem**: Owl (NFR), Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 21:41 | **Reimii00**: Pink Cat (NR), Ride-A-Pet Potion | **zflic_55**: Fairy Bat Dragon (FR) |
+| 21:41 | **M4NDY822**: Cabbit (FR) | **Koshka_unicore**: Munchkin Cat (NFR), Pet Handler Pro Certificate, Fly-A-Pet Potion ×3 |
+| 21:41 | **Panci_Terbang33**: Fly-A-Pet Potion, Kraken | **SPovitzki**: Horse (NFR) |
+| 21:41 | **sigma232411**: Candicorn (FR) | **erickproari**: Ride-A-Pet Potion ×18 |
+| 21:41 | **onyx11414**: Cow (FR) | **luvhlily**: Unicorn Horn, Tiny Wings, Spring Bunny Hood |
+| 21:41 | **un9Iive**: Lebkuchilla ×2 | **PixiePawsTrade**: Snowshoe Hare (M) |
+| 21:41 | **kentuckygirl96**: Snowy Walrus (N), Angelic Mistletroll (N) | **sunflowerXsun23**: Lebkuchilla |
+| 21:41 | **cuentasvacas4**: Bush Elephant | **AL1C3W0RLDD**: Strawberry Hatchlings ×2 |
+| 21:41 | **itscatnoirpeople**: Candyfloss Chick, Water Rabbit (MFR) | **MaYA_puttYU**: Diamond Butterfly (FR) |
+| 21:41 | **wtsXJulzZzX**: Vanilla Penguin | **PandaL0St0rmyV**: Chocolate Chow-Chow, Rosy Maple Moth, Squid |
+| 21:41 | **LilacxxC4ts**: Strawberry Shortcake Bat Dragon (R), Chocolate Chip Bat Dragon (FR), Chocolate Chip Bat Dragon (NFR) | **Louise_Rblx7**: Evil Unicorn (NFR) |
+| 21:41 | **santii_css**: Ride-A-Pet Potion ×3 | **kylebarcebas1**: Gold Crown |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
