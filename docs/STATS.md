@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 11:31 UTC by the scrape workflow._
+_Updated 2026-12-26 11:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 11:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 75,188 | 2026-12-26T11:30 |
-| elve | 46 | 84,285 | 2026-12-26T11:31 |
+| amvgg | 46 | 75,544 | 2026-12-26T11:41 |
+| elve | 46 | 84,822 | 2026-12-26T11:40 |
 
-## AMVGG completed trades: 226,303 total
+## AMVGG completed trades: 226,355 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 2,398 |
+| 2026-12-26 | 2,450 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 11:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:30 | **alipolinax**: Moon Rabbit, Black-Footed Ferret ×2, Fire Foal ×4, Little Lamb (N), Oakee Knight ×2, Persian Cat | **Evelina22super**: Ride-A-Pet Potion |
-| 11:30 | **Mrs_tomat1**: Strawberry Hatchlings | **Str3amN0va2024**: Lebkuchilla ×8 |
-| 11:30 | **TheRataYTQueso2**: Fly-A-Pet Potion ×18 | **Nikito4ka_mm2**: Cow (FR) |
-| 11:30 | **Jayjaylovexxx1**: Pomeranian (M), Ride-A-Pet Potion ×2 | **Mula09717**: Pomeranian (MFR) |
-| 11:30 | **dannysniche**: Fairy Bat Dragon (MFR), Rain Cloud Hat | **Abaddon_Kisser666**: Chocolate Chip Bat Dragon (NFR), Rainbow Maker |
-| 11:30 | **cherryyz2008**: Ice Cream Cone Hat, Fly-A-Pet Potion ×2 | **zkxxai**: Aurelicorn |
-| 11:30 | **deadpo0l293**: Ride-A-Pet Potion ×4 | **lonelys0ul1**: Rose Dragon |
-| 11:30 | **alipolinax**: Respectful Mustache | **RealVeronnisaa**: Ride-A-Pet Potion |
-| 11:30 | **dunllx**: Copycat | **RBstela**: Ghost Bunny (N) |
-| 11:30 | **Yasya_228woman**: Crocodile (FR), Ride-A-Pet Potion ×8, Unicorn (N) | **dearlyhenry**: Siamese Cat |
-| 11:30 | **jypit0410j**: Dragonfruit Fox ×4, Dragonfruit Fox (N), Hyena (FR), Strawberry Penguin (FR) | **Dy1an9898**: Kangaroo (FR) |
-| 11:30 | **HahaTigrica**: Fly-A-Pet Potion ×9, Halloween Black Axe Guitar Accessory, Burnt Bites Bait, Admin Abuse Box | **divineproblem**: Elephant (FR) |
-| 11:30 | **pancakepandapal**: Owl (MFR), 2022 Birthday Party Hat, Frost Unicorn (R) | **OnlyMeNinik**: Blazing Lion (MFR) |
-| 11:30 | **lilliesautumn**: Harp Seal (MR), Ride-A-Pet Potion | **Zinaogzina**: Silly Duck (MR) |
-| 11:30 | **der_dummkopf32**: Evil Unicorn (NFR), Peppermint Penguin (NFR), Silverback Gorilla | **byrmalda5269**: Frost Dragon (FR) |
+| 11:41 | **Queen0066771**: Chocolate Dutch Guinea Pig, Shadow Dragon Ducky, Scarlet Butterfly, Evil Basilisk | **nothingtossbd367**: Fly-A-Pet Potion |
+| 11:41 | **zeejnaa**: Balloon Unicorn (FR) | **Chuchubook19**: 2022 Birthday Party Horn, Halo, Hive Backpack, Frost Dragon Headband, Frost Dragon Collar |
+| 11:41 | **P01ina235**: Goose (R) | **Kjsggjb**: Cabbit (FR), Hare |
+| 11:41 | **1chaechek1**: Turtle (FR), Arctic Fox | **akeks_74**: Aurelicorn ×3, Ride-A-Pet Potion ×3 |
+| 11:41 | **karamelka486**: Jellyfish (R), Caterpillar (R), Irish Water Spaniel (FR), Giant Anteater, Honey Badger (R), Sakura Spirit (R), Munchkin Cat, Border Collie, Fly-A-Pet Potion | **enadalhade**: Cow (NR) |
+| 11:41 | **Shadx_1553**: Copycat, Owlbear (R), Zombie Wolf (N) | **padrequibuloy**: Strawberry Tortle |
+| 11:41 | **Liya_na078**: Border Collie (FR), Strawberry Hatchlings | **you_mybro9**: Fairy Bat Dragon (FR) |
+| 11:41 | **wadecarlos24**: Mini Pig (R), Ride-A-Pet Potion ×4, Invisible Wings ×2 | **CAXAPOK8888_52**: Goose (FR), Caterpillar |
+| 11:41 | **hellaswaggg1**: Haetae (FR) | **crazy_catlover16**: Chocolate Chip Bat Dragon (FR), Amethyst Penguin (FR) |
+| 11:41 | **stasplay9074**: Choco Penguin (NR), Golden Ladybug (FR), Clementine Owl (NR) | **Xxsunflower_watherxX**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 11:41 | **maksim7_2019**: Pet Handler Pro Certificate | **SECRET_AGENT5054**: Fly-A-Pet Potion |
+| 11:41 | **stasplay9074**: Choco Penguin (NR) | **alina39482**: Ride-A-Pet Potion |
+| 11:41 | **gigicaina**: Holly Moth (M) | **NightVoidRealm**: Ride-A-Pet Potion |
+| 11:41 | **namii_oppa7**: Tiny Whiskerpips ×4, Snowy Walrus, Holly Moth, Parakeet, Pomeranian, Corgi, Snow Globe Box | **shinejing**: Tiny Whiskerpips (N) |
+| 11:41 | **bonnitasarita**: Baku ×4, Tanuki, Lammergeier ×3, Warthog, Nutcracker Squirrel ×2, Kaijunior ×3, Bakeneko ×2, Garden Snake ×2 | **hannibalspreo**: Ride-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
