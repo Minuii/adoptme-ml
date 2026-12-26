@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 01:46 UTC by the scrape workflow._
+_Updated 2026-12-26 01:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 01:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 54,944 | 2026-12-26T01:45 |
-| elve | 46 | 61,185 | 2026-12-26T01:46 |
+| amvgg | 46 | 55,302 | 2026-12-26T01:55 |
+| elve | 46 | 61,787 | 2026-12-26T01:55 |
 
-## AMVGG completed trades: 224,332 total
+## AMVGG completed trades: 224,340 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 427 |
+| 2026-12-26 | 435 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,6 +39,14 @@ _Updated 2026-12-26 01:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:55 | **mldcjvk1983**: Crystal Egg ×15 | **holixd489632**: Cotton Candy Hat |
+| 01:55 | **traashaq**: Ghost Wolf (NR) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 01:55 | **Lem0n_org**: Copycat | **luevixx**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 01:55 | **1_1cray**: Skelebat (MFR) | **NAHOMI23490**: Silverback Gorilla |
+| 01:55 | **genesisgameryt504**: Groundhog (R) | **lulvsxfiaa**: Tiny Whiskerpips (M) |
+| 01:55 | **Kifibara_good234**: Cow (FR), Turtle (FR), Kangaroo (FR), Candicorn (FR), Candicorn, Flamingo, Crocodile (FR), Crocodile, Ride-A-Pet Potion, Sushi Penguin | **jArYnAa**: Parrot (FR) |
+| 01:55 | **micca_0996**: Ginger Cat (MFR) | **PearlPlaysAlot**: Lebkuchilla ×3 |
+| 01:55 | **maplesinautumn**: Reindeer Dragon ×10 | **lduwogu1**: Ride-A-Pet Potion |
 | 01:45 | **GWAPONGDALIRE**: 2022 Birthday Party Hat | **liiuoe07**: Unicorn Horn |
 | 01:45 | **Vitalina2384**: Tilcayo | **iTzJoshua30**: Tiny Whiskerpips (M) ×2 |
 | 01:45 | **GrindAccount_N1**: Crocodile (NFR), Crocodile (N), Crocodile, Crocodile (R) ×4, Flamingo (NFR), Flamingo (FR), Flamingo (R), Caterpillar (R), Monkey King (FR) | **3SLYOUSSEF**: Frost Dragon (FR) |
@@ -46,14 +54,6 @@ _Updated 2026-12-26 01:46 UTC by the scrape workflow._
 | 01:45 | **AdoptMeAlt8931**: Golden Lettuce, Royal Palace Spaniel, Hamster | **2_chaeyoung**: Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 01:45 | **Sksisisisiskskjssja**: Frostclaw (R), Brachiosaurus (R), Donkey (N), Mouse (N) | **Vikus_366**: Ride-A-Pet Potion |
 | 01:45 | **QueenFrostChill2005**: Ice Cream Hermit Crab (MFR), Quokka (MR) | **Cinzsins**: Diamond Hamster (MFR) |
-| 01:45 | **michu23angmk**: Bubblegeist, Angelic Mistletroll ×2, Tiny Whiskerpips ×5 | **Vikus_366**: Ride-A-Pet Potion |
-| 01:45 | **PunkPudd1e**: Granny Wolf (M), Snowy Mammoth (N), Nurse Shark (N), Ancient Dragon | **Vikus_366**: Ride-A-Pet Potion |
-| 01:45 | **sunshine_princess545**: Red Dutch Guinea Pig (R) | **anutik_awesome**: Cake Friend, Tuxedo Cat, Ice Cream Hermit Crab |
-| 01:45 | **Micro691Nesian**: Jester Dragon | **Ronja1882**: Tiny Whiskerpips ×18 |
-| 01:45 | **89762348726379420839**: Werewolf (R), White Chef Hat, Butter Knife | **kylea299**: Hare (NR) |
-| 01:45 | **Slahyyyter**: Amami Rabbit (M) | **Elmasinsano_392**: Fly-A-Pet Potion ×5 |
-| 01:45 | **Isabellalinto9610**: Munchkin Cat (MFR) ×2, Christmas Pudding Pup (MFR) ×2, Alley Cat (MFR), Moon Rabbit (MR), Amami Rabbit (MR), Pig (R) | **Auds191102**: Diamond King Penguin (MFR), Diamond Amazon (MFR), Giant Gold Scarab (MFR), Diamond Hamster (MFR) ×2 |
-| 01:45 | **lamiapatata150209**: Ghost Bunny, Admin Abuse Box ×2 | **so_imJoys**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
