@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 14:41 UTC by the scrape workflow._
+_Updated 2026-12-26 14:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 14:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 81,943 | 2026-12-26T14:41 |
-| elve | 46 | 92,266 | 2026-12-26T14:40 |
+| amvgg | 46 | 82,144 | 2026-12-26T14:45 |
+| elve | 46 | 92,278 | 2026-12-26T14:45 |
 
-## AMVGG completed trades: 227,180 total
+## AMVGG completed trades: 227,181 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 3,275 |
+| 2026-12-26 | 3,276 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,6 +39,7 @@ _Updated 2026-12-26 14:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 14:45 | **MaW_KOTNK**: Catte, Mochi Meow ×4 | **Evelina22super**: Ride-A-Pet Potion |
 | 14:41 | **T0LMU**: Cow (NFR), Swan (NFR), Rainbow Dragon (NFR), Fly-A-Pet Potion ×2 | **Jellyfisyh**: Honey Badger (MFR) |
 | 14:41 | **Almaz28974**: Strawberry Shortcake Bat Dragon (FR), Peppermint Penguin (FR), Arctic Fox, Frost Fury (FR), Fly-A-Pet Potion, Firefly (R), Ride-A-Pet Potion ×9 | **XxXxLunightxXxX**: Evil Unicorn (FR) |
 | 14:41 | **xzlunxa_16**: Danger Egg, Urban Egg, Christmas Future Egg, Mythic Egg, Ocean Egg, Southeast Asia Egg, Woodland Egg, Japan Egg, Crystal Egg ×4, Flower Beret | **urumi_143**: Puffer Fish, Pineapple Owl, Chocolate Dutch Guinea Pig |
@@ -53,7 +54,6 @@ _Updated 2026-12-26 14:41 UTC by the scrape workflow._
 | 14:41 | **INZD7**: Ride-A-Pet Potion, Pet Handler Pro Certificate, Ladybug (R), Dragon (R), Ancient Dragon (R) | **Yiju0225**: Santa Hat |
 | 14:41 | **nhuyadoptmex**: Aurelicorn (FR) | **akeks_74**: Fly-A-Pet Potion ×6 |
 | 14:41 | **bikegirl79**: Caramelgeist (N), Jumping Spider (N), Halloween Black Mummy Cat (N), Old King Coal (N) | **Shizuko_Kat**: Ride-A-Pet Potion |
-| 14:41 | **MakaylaReed07**: Reindeer Dragon ×18 | **Tino_g0mez**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
