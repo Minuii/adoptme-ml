@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 03:16 UTC by the scrape workflow._
+_Updated 2026-12-26 03:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 03:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 58,236 | 2026-12-26T03:15 |
-| elve | 46 | 64,927 | 2026-12-26T03:16 |
+| amvgg | 46 | 58,600 | 2026-12-26T03:25 |
+| elve | 46 | 65,548 | 2026-12-26T03:25 |
 
-## AMVGG completed trades: 224,635 total
+## AMVGG completed trades: 224,664 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 730 |
+| 2026-12-26 | 759 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 03:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:15 | **0FILIP08**: Crystal Egg ×9 | **A1DENSTR0P1C**: Ride-A-Pet Potion |
-| 03:15 | **mitskiixmywakix**: Rain Boots | **dnaiisturn**: Fly-A-Pet Potion |
-| 03:15 | **justacute_girl26**: Crystal Egg ×18 | **A1DENSTR0P1C**: Ride-A-Pet Potion |
-| 03:15 | **PugpunterZev**: Cow (NFR) ×2, Cow (FR), 2022 Birthday Confetti Cannon | **jArYnAa**: Owl (FR) |
-| 03:15 | **PugpunterZev**: Cow (NFR) ×2, Cow (FR), 2022 Birthday Party Horn | **jArYnAa**: Owl (FR) |
-| 03:15 | **ContentOtter9075**: Castle Hermit Crab (MFR), Kitty Bat (MFR), Happy Duckling (MFR) | **XzB3arL3Synth7zX1088**: Cerberus (MFR) |
-| 03:15 | **Lasagnalover391**: Crystal Egg ×18 | **nika_dfs2**: Ride-A-Pet Potion |
-| 03:15 | **Marilynbrandt662**: Royal Palace Spaniel (NR), Bunny Swirl (N), Great Pyrenees (N) ×2, Ride-A-Pet Potion, Quokka (N) | **hunterwarrior378**: Aurelicorn |
-| 03:15 | **Marilynbrandt662**: Nessie, Meerkat, Jester Dragon | **hunterwarrior378**: Aurelicorn |
-| 03:15 | **fourmissedcalIs**: Munchkin Cat, Fly-A-Pet Potion ×6 | **Paipapaprapaa**: Amami Rabbit (MFR) |
-| 03:15 | **lemcnix**: Alpaca (MFR), Pancake Stack | **kaylamicmi**: Candyfloss Chick (MFR), Rainbow Maker, Albino Monkey (NFR) |
-| 03:15 | **iccsk_y**: Giraffe (NFR) | **electrolytia**: Shadow Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Parrot (FR) |
-| 03:15 | **24tyra**: Cryptid (NFR), Double Stroller | **Uni11corn90**: Cryptid (N) |
-| 03:15 | **RESTRlCTI0N**: Tri-horned Treehopper (R) | **Alyssaok_2000**: Ride-A-Pet Potion ×5 |
-| 03:15 | **Jossxh71**: Holly Moth (M) | **jaundita23**: Tiny Whiskerpips ×5 |
+| 03:21 | **Artem_milkSG**: Fly-A-Pet Potion ×7, Pet Handler Pro Certificate ×4 | **dearlyhenry**: Kangaroo (FR) |
+| 03:21 | **ZuzaOnlyMy**: Billy Goat (N) | **K3NDR4_POOP**: Fly-A-Pet Potion |
+| 03:21 | **Feli_152014**: Huntsman Robin (N), Snowshoe Hare (N), Lunar Tiger (N) | **K3NDR4_POOP**: Ride-A-Pet Potion |
+| 03:21 | **TheCringeOreos**: Platypus, Chicken, Wild Boar, Reindeer, Black Panther, Albino Bat, Rhino, Giant Blue Scarab, Giant Black Scarab ×2, Hyena | **Xxjared47xX**: Aurelicorn |
+| 03:21 | **RESTRlCTI0N**: Puffin | **akeks_74**: Ride-A-Pet Potion ×2 |
+| 03:21 | **sirena2677**: Frosty Glow Mega Neon Paint | **kawaiMiku11**: Halloween Slime Mega Neon Paint |
+| 03:21 | **Tena_IsPeakfr**: Dango Penguins (MFR) | **acuiqexE3llla**: Brown Springer Spaniel (MFR), Dragonfruit Fox (R), Ice Cream Hermit Crab, Pretty Pony (NFR) |
+| 03:21 | **Alyssaok_2000**: Tri-horned Treehopper (R), Fly-A-Pet Potion, Tuxedo Cat (FR) | **Lilbr0_XD**: Vampire Dragon (R) |
+| 03:21 | **m_uf1n**: Wood Pigeon (N) | **acuiqexE3llla**: Ride-A-Pet Potion ×9 |
+| 03:21 | **Nanaosaki176**: Ride-A-Pet Potion | **Queen_CK26**: Thinking Hat |
+| 03:21 | **PVIC124**: African Wild Dog (FR), Yellow Designer Backpack | **bastiANIT01**: Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR), Fairy Bat Dragon (FR), Strawberry Hatchlings (R) |
+| 03:21 | **ellxsu**: Aurelicorn, Ride-A-Pet Potion ×3 | **syudeu2**: Munchkin Cat (FR) |
+| 03:21 | **DrinklngMilk**: Retired Egg ×8, Cracked Egg | **prettydeasha**: Floral Eggy, Salamander |
+| 03:21 | **Marilynbrandt662**: Llama (FR), Rain Boots, Ice Cream Hermit Crab (R), Hawk (NFR), Blue Ringed Octopus (NR) | **Adore_Pandaz**: Aurelicorn |
+| 03:21 | **NokadotakAU3U**: Shiver Wolf ×2, Ride-A-Pet Potion | **Unicorntoucherr**: Shiver Wolf (N) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
