@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 02:41 UTC by the scrape workflow._
+_Updated 2026-12-26 02:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 02:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 56,966 | 2026-12-26T02:41 |
-| elve | 46 | 63,713 | 2026-12-26T02:40 |
+| amvgg | 46 | 57,147 | 2026-12-26T02:45 |
+| elve | 46 | 63,728 | 2026-12-26T02:46 |
 
-## AMVGG completed trades: 224,521 total
+## AMVGG completed trades: 224,525 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 616 |
+| 2026-12-26 | 620 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,6 +39,10 @@ _Updated 2026-12-26 02:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:45 | **pacho_229**: Strawberry Shortcake Bat Dragon (MFR), Candyfloss Chick (MFR), Frostbite Bear (MFR), Toaster Hat, Candicorn (R), Ride-A-Pet Potion | **Cinzsins**: Hedgehog (MFR), Silly Duck (MFR), Leopard Shark (MFR), Fly-A-Pet Potion, Pet Handler Pro Certificate |
+| 02:45 | **Islaxluca**: Vol. 2 Pets Plus Sticker Pack ×2 | **LagnerVove**: Candy Cane Mega Neon Paint, Fresh Seafoam Mega Neon Paint |
+| 02:45 | **wtsXJulzZzX**: Rain Boots | **Islaxluca**: Vol. 2 Pets Plus Sticker Pack ×2 |
+| 02:45 | **skibidiswag85**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **kawaiMiku11**: Matcha Cat |
 | 02:36 | **janluvsu2**: Snow Leopard (M) | **dashxsquirrel18**: Ride-A-Pet Potion ×4 |
 | 02:36 | **sleepyymichael**: Rainbow Maker, Cow (FR), 2022 Birthday Party Horn, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **ibunnydolls**: African Wild Dog (FR) |
 | 02:36 | **Alyssaok_2000**: Flaming Fox (N) | **akeks_74**: Ride-A-Pet Potion ×8 |
@@ -50,10 +54,6 @@ _Updated 2026-12-26 02:41 UTC by the scrape workflow._
 | 02:36 | **ItssManguito**: Punk Pony (MR), Spinosaurus (NFR), Seafoam Butterfly (MFR), Penguin (MFR), Aurelicorn, Ride-A-Pet Potion ×2, Dragonfruit Fox, Fly-A-Pet Potion | **TheKingOfKings_4**: Kangaroo (NFR) |
 | 02:36 | **Kipperlekangaroo**: Fly-A-Pet Potion ×2 | **Umoyaees**: Red Dutch Guinea Pig |
 | 02:36 | **MiaxLia_preppy**: Tuxedo Cat (MFR), Ride-A-Pet Potion | **sirena2677**: Tri-horned Treehopper (R), Shrew, Latte Kitsune (FR), Puffin, Kookaburra |
-| 02:36 | **Charlottesstxr**: Hooray (N) | **xxitzmeleeahxx**: Ride-A-Pet Potion |
-| 02:36 | **Charlottesstxr**: Pain au Chat (M) | **xxitzmeleeahxx**: Ride-A-Pet Potion ×4 |
-| 02:36 | **is_Hector**: Burger Bear (MR) | **6cottonn_candyy9**: Aurelicorn (FR) |
-| 02:36 | **imsoprettygiirl**: Copycat (NFR), Ride-A-Pet Potion | **cowlol898**: Bunny Swirl (MFR), Spring Bunny Hood, Mr. Whiskerpips (MR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
