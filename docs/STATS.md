@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 19:46 UTC by the scrape workflow._
+_Updated 2026-12-26 19:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 19:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 93,079 | 2026-12-26T19:45 |
-| elve | 46 | 105,028 | 2026-12-26T19:45 |
+| amvgg | 46 | 93,432 | 2026-12-26T19:55 |
+| elve | 46 | 105,624 | 2026-12-26T19:55 |
 
-## AMVGG completed trades: 228,960 total
+## AMVGG completed trades: 229,008 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 5,055 |
+| 2026-12-26 | 5,103 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 19:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:45 | **NightfallbDRiftW1111**: Frost Dragon (FR), Evil Unicorn (FR) ×2, Parrot (FR), Cow (FR) ×3, Turtle (FR) ×3, Nessie | **Mcdonaldsofaustralia**: Crow (NFR), Evil Unicorn (NFR), Parrot (NFR) |
-| 19:45 | **MK_gorlovoi42rub**: Pet Handler Pro Certificate ×9, Ride-A-Pet Potion ×2 | **Frizabrkk**: Kangaroo (FR) |
-| 19:45 | **cookiepup13ax**: Pupcicle | **awlanix**: Santasquatch ×3 |
-| 19:45 | **keisha_123654**: Invisible Wings, Clementine Owl | **Varenkarciktwo**: Count Slothula (N) |
-| 19:45 | **MakaylaReed07**: Reindeer Dragon ×18 | **catucata28**: Pet Handler Pro Certificate |
-| 19:45 | **july2819275**: 2022 Birthday Party Hat, Tilcayo, Dango Penguins ×3 | **lottiehrt**: Aurelicorn ×3 |
-| 19:45 | **octopus321cyech**: Peppermint Penguin (NFR) | **Snooziekittenz**: Cryptid (FR) |
-| 19:45 | **LadyRozliin**: Marsh Plush, Axe Rattle, Heart Hoverboard | **kttyghoulx**: Ride-A-Pet Potion |
-| 19:45 | **Star_skyee10**: Retired Egg ×8 | **nicornejaun**: Chihuahua |
-| 19:45 | **ZuzaOnlyMy**: Giant Panda | **mayangel_67**: Blazing Lion (FR), Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×2 |
-| 19:45 | **AlanDAVID9999**: Fairy Bat Dragon (FR) | **zxkaderr**: Aurelicorn (FR) ×2 |
-| 19:45 | **itscatnoirpeople**: Albino Monkey (FR) ×2 | **Marilynbrandt662**: Diamond Butterfly |
-| 19:45 | **sillykitty0820**: Fossil Egg ×4 | **Kira9975335**: Ride-A-Pet Potion ×2 |
-| 19:45 | **Feli_152014**: Ride-A-Pet Potion ×10, Sushi Penguin | **mariaanno4**: Arctic Fox (FR) |
-| 19:45 | **amvggacc33**: Lebkuchilla, Reindeer Dragon ×13 | **idkwhouaree222**: Fly-A-Pet Potion |
+| 19:55 | **Key300111**: Kangaroo (FR), Red Dutch Guinea Pig (FR) | **Eugenia873**: Candyfloss Chick (FR) |
+| 19:55 | **AmberStarKB**: Ancient Dragon (R), Santasquatch (R), Crab (R) | **Jorge4985**: Ride-A-Pet Potion |
+| 19:55 | **Mexicoisthebest64**: Bush Elephant, Clover Cow (M), Moon Rabbit (N), Cow Calf (N), Fly-A-Pet Potion ×3, Lebkuchilla (N), Maine Coon (N) | **UltraCircuit506**: Sugar Glider (R) |
+| 19:55 | **Tuti89975**: Business Monkey (N), Latte Kitsune, Pet Handler Pro Certificate, Fly-A-Pet Potion, Ride-A-Pet Potion | **Alina_Cola5**: Arctic Fox (R) |
+| 19:55 | **xxxarix20**: Elephant (NFR) | **Madygirl_14**: Goose (FR) |
+| 19:55 | **Hugchamb**: Sushi Penguin, Parakeet | **Kira9975335**: Ride-A-Pet Potion |
+| 19:55 | **NastyaCat_Play2**: Alpaca (FR), Cow (FR), Turtle (FR), Border Collie (R), Platypus (NR), Pig (R), Arctic Fox (FR), Arctic Fox (R), Ride-A-Pet Potion ×3 | **giraffe3815**: Parrot (FR) |
+| 19:55 | **minchik1n**: Siamese Cat | **bincujuli**: Strawberry Hatchlings, Sakura Spirit (FR), Unicorn (NFR) ×2, Chocolate Dutch Guinea Pig, Skele-Rex (FR) |
+| 19:55 | **avlxdk**: Mini Pig (FR) | **4Sleepyhead_4**: Turtle (NFR), Fly-A-Pet Potion |
+| 19:55 | **Cosmo_syx**: Cow (R), Ride-A-Pet Potion | **Singxer**: Tiny Wings, Unicorn Backpack, Pancake Stack ×2, Aussie Egg, Unicorn (MR) |
+| 19:55 | **vxzzz632**: Harp Seal (NR), Candy Hare (NR), Spring Bunny Hood, Fly-A-Pet Potion ×2 | **ivx3e**: Unicorn Horn |
+| 19:55 | **bincujuli**: Blazing Lion (FR), Copycat (NR), Rose Dragon (NFR), Toy Poodle (MFR), Snowball Pug (MFR), Lion (FR) | **Icnobbadisalt**: Parrot (FR) |
+| 19:55 | **jauzyp**: Peppermint Penguin (FR) | **Home_Dome20**: Giraffe Hat, Spring Bunny Nose, Harp Seal |
+| 19:55 | **PolinaCt25**: Kangaroo, Ride-A-Pet Potion, Fire Stallion (N) | **bemybnni**: Kangaroo (FR) |
+| 19:55 | **rexy_7830**: Bat Dragon (NFR), Turtle (FR), Sheeeeep (R), Happy Clam (R), Standard Capuchin Box | **ii_xcupid**: Balloon Unicorn (MFR), Rainbow Maker ×2 |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
