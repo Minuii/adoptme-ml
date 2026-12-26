@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 07:46 UTC by the scrape workflow._
+_Updated 2026-12-26 07:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 07:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 67,616 | 2026-12-26T07:46 |
-| elve | 46 | 75,323 | 2026-12-26T07:46 |
+| amvgg | 46 | 67,969 | 2026-12-26T07:55 |
+| elve | 46 | 75,874 | 2026-12-26T07:55 |
 
-## AMVGG completed trades: 225,516 total
+## AMVGG completed trades: 225,531 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,611 |
+| 2026-12-26 | 1,626 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 07:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:46 | **ikeumw**: Bandicoot (NR), Penguin (F) | **Yiju0225**: Ride-A-Pet Potion |
-| 07:46 | **Yourgrandadpullsfr**: Parrot (FR), Crow (FR), Cryptid (FR), Arctic Reindeer (FR), Mermicorn (NR) | **3JlOU_XJlEBUIIlEK**: Shadow Dragon (FR) |
-| 07:46 | **KaiSevyn**: Ride-A-Pet Potion ×3 | **Yulixx133**: Black Hightops, Purple & Green Beads, Dog Backpack, Candy Corn Hat, Chick Hat, Purple Heart Glasses, Buttoned Ushanka, Discosplosion, Octopus Plush, Strawberry Toast Flying Disc, Teddy Bear, Love Letter |
-| 07:41 | **daikinnw1**: Crystal Egg ×18 | **dnaiisturn**: Ride-A-Pet Potion |
-| 07:41 | **asteryynn**: Snow Monkey (R) | **VvK1e**: Ride-A-Pet Potion ×2 |
-| 07:41 | **THESERGIUKING**: Ride-A-Pet Potion | **UMR_0701**: Tiny Whiskerpips ×9 |
-| 07:41 | **yummymaks12**: Harp Seal (M), Back Taco | **ixslzz**: Burger Bear (MFR), Cake Friend (MFR) |
-| 07:41 | **apollon_adoptme**: Aurelicorn | **dagam78**: Sea Slug (FR) |
-| 07:41 | **asteryynn**: Magic House Door, Classic Trade Stand, Australian Kelpie | **juunoppar**: Ride-A-Pet Potion |
-| 07:41 | **ates_yurek**: Bat Dragon (FR), Evil Unicorn (NFR) | **Slyctix**: Crow (MFR) |
-| 07:41 | **Roma_1234q**: Peppermint Penguin (R) | **Paipapaprapaa**: Fly-A-Pet Potion ×18 |
-| 07:41 | **luvyerh**: Fly-A-Pet Potion, Ride-A-Pet Potion ×13, Pig (FR) | **DioBrando_pidr**: Turtle (FR) |
-| 07:41 | **BOTAK_SANGSANG**: Ride-A-Pet Potion ×13 | **luvyerh**: Aurelicorn (FR) |
-| 07:41 | **AaronsAltAcc223**: Cupid Dragon (R) | **1234567890ami02**: Sheeeeep, Beluga Whale (M), Banded Palm Civet (M), Fly-A-Pet Potion, Nautilus |
-| 07:41 | **EjenHarley**: Unicorn (NR), Harp Seal (NR) | **CEMEH_HOCKOB**: Pupcake (MR) |
+| 07:56 | **fyfybaby684**: Poodle (MF), Jumping Spider (NR), Frankenfeline (MR) | **so_funnylike**: Ride-A-Pet Potion ×3 |
+| 07:56 | **Rin_It0sh1DM**: Rain Cloud Hat, Fly-A-Pet Potion, Ride-A-Pet Potion | **vivvlly**: Kangaroo (FR) |
+| 07:56 | **ghulohkos**: Crystal Egg ×18 | **LizaTomura15**: Ride-A-Pet Potion |
+| 07:56 | **krytoutwix**: Reindeer Dragon (N), Frozen Penguin, Lunar White Tiger, Onza, Pain au Chat, Ribbon Seal, Black Rhino, River Otter, Woodpecker, Chocolate Labrador, Fennec Fox, Kakapo, Puma, Shih Tzu, Snowy Bear | **Goldpreez**: Ride-A-Pet Potion |
+| 07:56 | **coolbarelygrace**: Scarebear (MFR), Fly-A-Pet Potion | **min_chie13**: Aurelicorn ×2 |
+| 07:56 | **Insano_V48**: Blazing Lion (FR), Giant Panda (R), Goose (R), Blue Dog (R), Harp Seal (N), Glormy Dolphin (NR) | **Httpslovels**: Giraffe (FR) |
+| 07:56 | **Panda_Ice46**: Mini Pig (FR) | **Insano_V48**: Jester Dragon (NFR), Strawberry Shortcake Ducky (MFR), Glormy Dolphin (NR), Pupcake (R) |
+| 07:56 | **ilovefashionn1111**: Catte | **XDonaltroniskersonX**: Cattuccino |
+| 07:56 | **Andres_agent**: Frost Fury (FR), Boohoo (M) | **sjdjtdhd**: Strawberry Hatchlings |
+| 07:56 | **Bamboleylo2026**: Turtle (FR) ×2, Albino Monkey (FR), Shark Puppy, Arctic Fox (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×8 | **hisofia3**: Evil Unicorn (FR) |
+| 07:56 | **Nxdya_1439**: Frost Dragon (NFR), Alley Cat (MFR), Goose (FR), Puptune (MR), Fly-A-Pet Potion, Ride-A-Pet Potion | **corruptedbyIove**: Frost Dragon (FR) ×2 |
+| 07:56 | **HahaTigrica**: Unicorn (NFR) | **cya_adoptmechallange**: Fly-A-Pet Potion ×3 |
+| 07:56 | **daikinnw1**: Admin Abuse Egg ×18 | **ariitzuu**: Ride-A-Pet Potion |
+| 07:56 | **nanhibo**: Glormy Dolphin (MFR) | **Cat5050013**: Strawberry Hatchlings |
+| 07:56 | **ferxfermary**: Ride-A-Pet Potion, Peahen | **Gewliksik**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
