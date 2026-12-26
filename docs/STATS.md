@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 16:41 UTC by the scrape workflow._
+_Updated 2026-12-26 16:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 16:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 86,294 | 2026-12-26T16:41 |
-| elve | 46 | 97,560 | 2026-12-26T16:40 |
+| amvgg | 46 | 86,484 | 2026-12-26T16:45 |
+| elve | 46 | 97,575 | 2026-12-26T16:45 |
 
-## AMVGG completed trades: 227,822 total
+## AMVGG completed trades: 227,851 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 3,917 |
+| 2026-12-26 | 3,946 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 16:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:36 | **KPACOTKA_346y**: Pet Handler Pro Certificate | **Fllo_1357**: Hospital Home |
-| 16:36 | **EmilyO_ORobloxbeste**: Ride-A-Pet Potion | **linytaaaaa5aa**: Snowshoe Hare ×18 |
-| 16:36 | **qtdrrs**: Ride-A-Pet Potion | **iixfxdinq_rxses**: Cactus Friend, Easter Bunny |
-| 16:36 | **apartapathy**: Lebkuchilla, Ride-A-Pet Potion | **Paipapaprapaa**: Harp Seal |
-| 16:36 | **kakalikays**: Owl (FR), Cow (FR), Peppermint Penguin (FR), Ride-A-Pet Potion, King Bee | **02_Hxl**: Frost Dragon (FR) |
-| 16:36 | **amiaaaa20**: Bush Elephant (FR) | **Allxka_v**: Aurelicorn ×2 |
-| 16:36 | **WillowpillowpiggyWL**: General Sheepdog (MR) | **ilovepaulbanks**: Pupcicle (NR), Mistletroll (NF), Ride-A-Pet Potion ×3, Jeff's Nametag, Pink Cat Ear Headphones |
-| 16:36 | **mineko0i**: Ride-A-Pet Potion | **aloneinthought**: Reindeer Dragon ×12 |
-| 16:36 | **hEhE_random07**: Frostbite Cub (MFR) | **Alana2K201**: Aurelicorn |
-| 16:36 | **Frogi_Girllove**: Golden Ladybug (NFR), Sunglider (NR), Winter Buck (N), Ice Moth Dragon (N), Sea Turtle (N), Dark Choccybunny (N) | **228rorlo23**: Ride-A-Pet Potion ×7 |
-| 16:36 | **AmishRobloxYT**: Rainbow Maker ×2, Aurelicorn ×7, Strawberry Hatchlings ×5 | **theseller63**: Frost Dragon (FR) |
-| 16:36 | **Sisya_typaya**: Ride-A-Pet Potion ×6, Pig (R) | **OutOfAbyss**: Elephant (R) |
-| 16:36 | **krishold3r**: Nessie (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **Insano_V48**: Strawberry Hatchlings |
-| 16:36 | **Tusk_xxd**: Cabbit, Chocolate Dutch Guinea Pig (MFR) | **Ashleigh_HE123**: Red Dutch Guinea Pig (MFR) |
-| 16:36 | **FACTYOU_55**: Snowy Cookie ×10 | **BURN1NG_H34RT**: Ride-A-Pet Potion |
+| 16:45 | **Beeshrxxms**: Pupcake | **iris2012septiembre1**: Admin Abuse Box ×18 |
+| 16:45 | **iggy19375**: Magma Snail (M), Clover Cow (M) | **Caramelpower2012**: Strawberry Hatchlings |
+| 16:45 | **Aeonne1380**: Water Rabbit (MFR), Amami Rabbit (MFR), Shiver Wolf (MFR) | **Paipapaprapaa**: 2022 Birthday Party Hat, 2022 Birthday Party Horn |
+| 16:45 | **NummieNummiegirl**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **gh0steddsoull**: Tasmanian Devil (MR) |
+| 16:45 | **k_sybom**: Ride-A-Pet Potion | **cutetel350**: Angelic Mistletroll ×15 |
+| 16:45 | **5689kgf02**: Fairy Bat Dragon | **Lososik201**: Flamingo (FR), Fly-A-Pet Potion, Zodiac Minion Egg |
+| 16:45 | **weabrem**: Aurelicorn | **shio892**: Ride-A-Pet Potion ×8 |
+| 16:45 | **lttlstbunni**: Ride-A-Pet Potion ×2 | **7wraeth**: Purrowl (M) |
+| 16:45 | **fuyurki**: Fly-A-Pet Potion | **DuhaIam**: Crystal Egg ×18 |
+| 16:45 | **G0lden7QBuilderG1362**: Bush Elephant (R) | **Slay_adopt251**: Border Collie (R) |
+| 16:45 | **sillykitty0820**: Gingerbread Reindeer (FR), Candy Cane Snail (R), Angus Calf (R), Reindeer Dragon (F) | **akardai**: Fly-A-Pet Potion |
+| 16:45 | **sillykitty0820**: Robin (F), Flying Fish (R), Bluebottle Fly (R), Classic Teapot (N) | **keiiwwq**: Ride-A-Pet Potion |
+| 16:45 | **Marilynbrandt662**: Frost Dragon (MFR), Shadow Dragon (NFR) ×2, Giraffe (NFR), Hedgehog (MFR), Crow (FR), Evil Unicorn, Turtle (MFR), Kangaroo (FR) | **petsfordoh**: Bat Dragon (MFR), Kangaroo (NFR), Turtle (FR), Siamese Cat, Elf Hat |
+| 16:45 | **sillykitty0820**: Summer Walrus (R), Goldfish (R) | **theyall_fwbella**: Ride-A-Pet Potion |
+| 16:45 | **Ally_0020**: Bush Elephant (FR), Shark Puppy (FR), Shark Puppy (R), Strawberry Penguin, Caelum Cervi, Llama (R), Harp Seal, Golden Lettuce, Ride-A-Pet Potion ×4 | **Kozinak_k**: Orchid Butterfly |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
