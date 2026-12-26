@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 06:26 UTC by the scrape workflow._
+_Updated 2026-12-26 06:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 06:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 64,870 | 2026-12-26T06:26 |
-| elve | 46 | 72,589 | 2026-12-26T06:25 |
+| amvgg | 46 | 65,038 | 2026-12-26T06:30 |
+| elve | 46 | 72,625 | 2026-12-26T06:31 |
 
-## AMVGG completed trades: 225,281 total
+## AMVGG completed trades: 225,285 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,376 |
+| 2026-12-26 | 1,380 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,6 +39,10 @@ _Updated 2026-12-26 06:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:30 | **llkkiop12345**: Cow (NFR) | **Mia114701**: Aurelicorn ×7 |
+| 06:30 | **xneliia**: Pupcicle ×2 | **Pepsiar_bbn**: Ride-A-Pet Potion, Dog |
+| 06:30 | **HahaTigrica**: Aurelicorn, Lunar New Year Gift Box | **lockefoo**: Zombie Buffalo (R), Ice Cream Cone Hat |
+| 06:30 | **asprettyaslana**: Holly Moth (M) | **missdashalike2007**: Ride-A-Pet Potion |
 | 06:26 | **wolfish53**: Holly Moth ×18 | **Alex_330678**: Ride-A-Pet Potion |
 | 06:26 | **nhuyadoptmex**: Fly-A-Pet Potion ×4 | **ii_gohan123**: General Sheepdog (M) |
 | 06:26 | **asprettyaslana**: Holly Moth (M) | **OBV1M4Y4X0**: Ride-A-Pet Potion |
@@ -50,10 +54,6 @@ _Updated 2026-12-26 06:26 UTC by the scrape workflow._
 | 06:26 | **Sunset_M00NF4LL**: Thunderfisher (M) | **Ctzy_naa**: Mighty Haetyphoon Animated Sticker, Retired Egg ×7 |
 | 06:26 | **Gewliksik**: Dragonfruit Fox (NFR) | **Pupsidupsi2**: Ride-A-Pet Potion ×7 |
 | 06:26 | **Ami_Mixed**: Poodle (M), Camel (M), Donkey (M), Black Tiger (M), Gecko Ducky (M) | **kunneshc**: Fly-A-Pet Potion |
-| 06:26 | **Gewliksik**: Mummy Spider (MR) | **sestrionki**: Ride-A-Pet Potion |
-| 06:26 | **Beronika_40**: Pain au Chat ×5 | **Gewliksik**: Ride-A-Pet Potion |
-| 06:26 | **KOTA_MAMN**: Munchkin Cat, Toaster Hat, Ice Cream Hermit Crab, Hare, Pupcake (N) | **manucraftyt01tina**: Siamese Cat (FR) |
-| 06:26 | **skyeeeeeeeee_999**: Fairy Bat Dragon (FR), Kangaroo, Ride-A-Pet Potion | **Backfr0mth3dead**: Strawberry Shortcake Bat Dragon (FR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
