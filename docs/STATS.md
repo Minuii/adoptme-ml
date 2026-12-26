@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 10:11 UTC by the scrape workflow._
+_Updated 2026-12-26 10:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 10:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 72,552 | 2026-12-26T10:11 |
-| elve | 46 | 81,227 | 2026-12-26T10:10 |
+| amvgg | 46 | 72,722 | 2026-12-26T10:15 |
+| elve | 46 | 81,256 | 2026-12-26T10:16 |
 
-## AMVGG completed trades: 226,014 total
+## AMVGG completed trades: 226,021 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 2,109 |
+| 2026-12-26 | 2,116 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,6 +39,13 @@ _Updated 2026-12-26 10:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:15 | **maksim7_2019**: Copycat (NR), Munchkin Cat (R), Munchkin Cat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **Cmetanka14ca**: Mini Pig (FR) |
+| 10:15 | **kristi_matv2287**: Turtle (R) | **petwearntoys1**: Shark (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 10:15 | **omarcusii**: Copycat ×18 | **hunterwarrior378**: Aurelicorn ×8 |
+| 10:15 | **mira112709**: Ride-A-Pet Potion | **duudettes**: Holly Moth ×18 |
+| 10:15 | **xchric_x**: Arctic Fox | **Winterbauble_05**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
+| 10:15 | **Laktozik1**: Strawberry Hatchlings ×2, Aurelicorn, Unicorn (NFR) | **nraleci**: Mermicorn (FR) |
+| 10:15 | **Sachinyopagodna**: Starfish | **Barbar1971**: Bunny ×2 |
 | 10:11 | **PrincessA1496**: Reindeer Dragon ×15 | **GR1MSG0R33**: Ride-A-Pet Potion |
 | 10:11 | **krytoutwix**: Schoolhouse Home | **bananage_07**: Fly-A-Pet Potion, Crystal Egg ×5 |
 | 10:11 | **Azamiscrt**: Tiny Whiskerpips ×12 | **Kenny_Leon777**: Ride-A-Pet Potion ×2 |
@@ -47,13 +54,6 @@ _Updated 2026-12-26 10:11 UTC by the scrape workflow._
 | 10:11 | **Car1os_xd**: Undead Jousting Horse | **roronoazoro1gg**: Turtle (FR) |
 | 10:11 | **svetap112233**: Fly-A-Pet Potion | **fyffddt5**: Mirai Moth (N), Shiba Inu (NR) |
 | 10:11 | **TheRataYTQueso2**: Clover Cow (MR) | **Abdulazizm_2011**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 10:11 | **Kipko_52**: Mini Pig (R), Goose (FR), Peppermint Penguin, Ice Cream Cone Hat | **Lovely191981**: Dalmatian (NFR) |
-| 10:11 | **Iixy_XD**: Ride-A-Pet Potion | **cre1me**: Holly Moth (M) |
-| 10:11 | **CadenChallenges**: Christmas Spirit (R) ×2 | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 10:11 | **alipolinax**: Alicorn (M) | **Xxsunflower_watherxX**: Ride-A-Pet Potion ×2 |
-| 10:11 | **jj1vely**: Hot Doggo (FR), Lion Cub (NFR), Ram (MFR), French Bulldog (MFR), Pig (R) | **divineproblem**: Mini Pig (NR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 10:11 | **dian_diW**: Frost Fury (R) | **TheRataYTQueso2**: Dragonfruit Fox (N) |
-| 10:06 | **rejectwed**: Stray Cat Dragon, Fire Foal ×4, Three Blind Mice, Pangolin | **kittykatloverrr1**: Chihuahua |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
