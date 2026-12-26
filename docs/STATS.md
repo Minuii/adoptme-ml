@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 20:56 UTC by the scrape workflow._
+_Updated 2026-12-26 21:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 20:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 95,595 | 2026-12-26T20:55 |
-| elve | 46 | 108,302 | 2026-12-26T20:55 |
+| amvgg | 46 | 95,795 | 2026-12-26T21:01 |
+| elve | 46 | 108,363 | 2026-12-26T21:01 |
 
-## AMVGG completed trades: 229,377 total
+## AMVGG completed trades: 229,398 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 5,472 |
+| 2026-12-26 | 5,493 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 20:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:55 | **achraf777pro**: Ride-A-Pet Potion | **MetaWin_cel**: Blue Ringed Octopus ×2 |
-| 20:55 | **Sandra_GG689**: Angus Calf | **marketkaaa_11**: Orca |
-| 20:55 | **spiritqueen_582**: Parrot (FR), Cow (FR), Ride-A-Pet Potion ×3 | **ImHelaSlow**: Owl (FR) |
-| 20:55 | **SHHH_6080**: Fly-A-Pet Potion | **Pasq_nl**: Wood Pigeon |
-| 20:55 | **millesww777**: Crocodile (FR) | **TwiXq0**: Munchkin Cat (R), Ride-A-Pet Potion ×2 |
-| 20:55 | **Kipperlekangaroo**: Pet Handler Pro Certificate ×2 | **5kxfAsh**: Red Dutch Guinea Pig |
-| 20:55 | **lacedribbns**: Ride-A-Pet Potion ×2 | **Gabriel06122011**: Fly-A-Pet Potion |
-| 20:55 | **bataracoc**: Mochi Meow ×4 | **Bunnliix**: Catte |
-| 20:55 | **33048a9297**: Arctic Reindeer (FR), Alpaca (FR), Sugar Glider, Heart Hoverboard | **Lda280**: Arctic Reindeer (NFR), Crocodile (FR), Munchkin Cat (R) |
-| 20:55 | **manucraftyt01tina**: Munchkin Cat | **yunyaaf**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×9, Pet Handler Pro Certificate |
-| 20:55 | **bnnyls**: Schoolhouse Home, Pet Handler Pro Certificate | **Drxwziee**: Toyshop House |
-| 20:55 | **IsraaxD007**: Red Dutch Guinea Pig | **Elmasinsano_392**: Fly-A-Pet Potion ×2 |
-| 20:55 | **hdheuedu6**: Aurelicorn (R), Aurelicorn, Fly-A-Pet Potion | **blyszd**: Candyfloss Chick (FR) |
-| 20:55 | **mommy_tyt890**: Corn Doggo (R) | **Yumi_Rose8**: Pet Handler Pro Certificate, Retired Egg |
-| 20:55 | **Hello_kitty220514**: Fly-A-Pet Potion ×14 | **b3rrychiz**: Turtle (FR) |
+| 21:01 | **sillykitty0820**: Monkey Box | **AlisaQwenl**: Ride-A-Pet Potion ×2 |
+| 21:01 | **sefvioo**: Blazing Lion (FR) | **Polina12038**:  |
+| 21:01 | **AerialVix**: Frost Dragon (FR), Turtle (FR) ×2 | **Hitoshi_Casey66**: Crow (NFR) |
+| 21:01 | **Deagonkiid**: Haetyphoon (FR) | **Yumi_Rose8**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 21:01 | **Xavit_860**: Tortuga de la Isla (MFR), Pig (MFR) | **Vivixpups**: Moonbeam Peacock (MFR) |
+| 21:01 | **MakaylaReed07**: Reindeer Dragon ×18 | **BURN1NG_H34RT**: Ride-A-Pet Potion ×2 |
+| 21:01 | **Elenaasooo**: Crow (MFR), Giant Panda (FR), Harp Seal | **ise_0889**: Shadow Dragon (FR), Chocolate Chip Bat Dragon (MFR), Owl (FR), Albino Monkey (FR), Strawberry Hatchlings |
+| 21:01 | **24xJoys**: Alpaca | **arik_135**: Lion Cub (FR), Irish Water Spaniel (R), Shark Puppy (R), Munchkin Cat (R), Ride-A-Pet Potion, Puptune ×2 |
+| 21:01 | **op_pol09**: Fly-A-Pet Potion ×5 | **fhrhrhefnr**: Aurelicorn (R) |
+| 21:01 | **PolinaCt25**: Fly-A-Pet Potion ×16 | **ElveKati_U2**: Siamese Cat (FR) |
+| 21:01 | **KARABOCEKAM1**: Emperor Gorilla (MFR), Fly-A-Pet Potion ×3 | **1vkx3**: Ring-Tailed Lemur (MFR), Owlbear (MFR) |
+| 21:01 | **anaabananaaa11**: Goose (FR), Emu (N) | **JacobeanLifestyle**: Strawberry Shortcake Bat Dragon (FR), White Amazon (N) |
+| 21:01 | **Rymi85_2**: Spring Bunny Feet | **icqnicy**: Fly-A-Pet Potion |
+| 21:01 | **adxrbd**: Candicorn (R), Bunny Swirl (NR), Fly-A-Pet Potion, Ride-A-Pet Potion | **AMINO4KA7U**: Candyfloss Chick (FR) |
+| 21:01 | **Livxhze**: Chocolate Chip Bat Dragon (NFR), Dalmatian (FR), Rain Cloud Hat, Jellyfish (R), Happy Duckling (MR), Jester Dragon (FR), Christmas Pudding Pup, Chocolate Dutch Guinea Pig (R), Chocolate Dutch Guinea Pig | **Siraj6118**: Owl (FR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
