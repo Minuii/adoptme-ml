@@ -545,7 +545,7 @@ print(len(trade_rows), "trades for the Trades tab,", round((SITE / "trades.json"
 
 # ---- Item pages: the model's 30-day direction call (results/direction_<H>d<tag>.csv, written daily by forecast.yml) ----
 import csv
-from track_record import FLAT_PCT, KEYS as FC_KEY, SHOWN  # variant labels, flat bands and the shown model versions, defined once
+from track_record import FLAT_PCT, KEYS as FC_KEY, SHOWN, SURE_DOWN  # variant labels, flat bands and the shown model versions, defined once
 
 BACKTEST_MODEL = "gradient boosting + offers + events"  # the same model in elve_model.py's both mode (walk-forward test)
 
@@ -575,6 +575,8 @@ def horizon_block(h):
             up, dn = (r["p_up_cal"], r["p_down_cal"]) if cal else (r["p_up"], r["p_down"])
             fc_items.setdefault(it["name"], {})[k] = [round(float(up), 3), round(float(dn), 3), r["call"],
                                                      round(float(r["p_up"]) - float(r["p_down"]), 4)]
+            if h in SURE_DOWN and r["call"] == "down" and float(r["p_down"]) > SURE_DOWN[h]:
+                fc_items[it["name"]][k].append(1)  # a sure drop call: "Likely to drop" on the site, the others "Might drop"
     model = "site + amvgg" if h == 7 else "logistic regression + offers + events" if h >= 90 else BACKTEST_MODEL  # as elve_model.forecast_main uses
     folds = [r for r in csv.DictReader(bt_file.open(encoding="utf-8")) if r["model"] == model] if bt_file.exists() else []
     every = f"top-20, new picks every {h}d"
@@ -583,6 +585,11 @@ def horizon_block(h):
                 "top20": mean(r.get(every, "") for r in folds), "all_pets": mean(r["universe mean change"] for r in folds),
                 "months_beating": mean(float(r[every]) > float(r["universe mean change"]) for r in folds
                                        if r.get(every) not in (None, "", "nan"))} if folds else {}
+    lv_file = DATA.parent / "results" / f"drop_levels_{h}d.csv"  # how often each level came true in the test
+    if h in SURE_DOWN and lv_file.exists():
+        lv = list(csv.DictReader(lv_file.open(encoding="utf-8")))
+        n = lambda c: sum(int(r[c]) for r in lv)
+        backtest["levels"] = {"months": len(lv), "sure": n("sure_right") / n("sure_calls"), "other": n("other_right") / n("other_calls")}
     return {"asof": head.removeprefix("# as of ")[:10], "note": head.lstrip("# "), "days": h, "flat": round(FLAT_PCT[h] * 100),
             "backtest": backtest, "calibrated": calibrated, "items": fc_items}
 

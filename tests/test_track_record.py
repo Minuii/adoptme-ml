@@ -40,6 +40,16 @@ def test_score_day():
     assert abs(r["all"] - (0.06 + 0.04 - 0.10 + 0) / 4) < 1e-9
 
 
+def test_sure_drop_calls():
+    base, after = {"cat": {"r-np": 10, "n-fr": 10, "m-fr": 10}}, {"cat": {"r-np": 9, "n-fr": 10, "m-fr": 9}}
+    r = rows(("Cat", "default no potion", .1, .8, "down"),  # sure, dropped
+             ("Cat", "neon fly ride", .1, .75, "down"),     # sure, didn't move
+             ("Cat", "mega fly ride", .2, .6, "down"))      # a weaker call, dropped
+    s = score_day(r, base, after, key, 0.02, 0.7)
+    assert (s["down_calls"], s["down_hits"], s["sure_calls"], s["sure_hits"]) == (3, 2, 2, 1)
+    assert score_day(r, base, after, key, 0.02)["sure_calls"] == 0  # horizons without levels
+
+
 def test_threshold_follows_the_horizon():
     base, after = {"cat": {"r-np": 10}}, {"cat": {"r-np": 10.3}}  # +3%: a hit at 7 days (2%), a miss at 30 days (5%)
     r = rows(("Cat", "default no potion", .7, .1, "up"))

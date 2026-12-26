@@ -27,6 +27,9 @@ TOP_K = 20
 # "" = offers + news; "_amvgg" = the same plus amvgg's value moves (7 days, since 2026-12-23; before that it ran as a trial).
 # The other version runs in the background and is scored next to it. Switching means this line and forecast.yml.
 SHOWN = {7: "_amvgg"}
+# 7-day drop calls come in two levels on the site: raw P(down) above this = "likely to drop", the other calls "might drop"
+# (26 Dec 2026: above it 78% came true in 8 test months, below it about half; results/drop_levels_7d.csv)
+SURE_DOWN = {7: 0.7}
 KEYS = {"default no potion": "r-np", "default fly ride": "r-fr", "neon fly ride": "n-fr", "mega fly ride": "m-fr"}
 
 
@@ -50,9 +53,10 @@ def value_at(snapshots, t):
     return best
 
 
-def score_day(rows, base, after, key, flat=0.05):
+def score_day(rows, base, after, key, flat=0.05, sure=None):
     """Scores for one day's calls. base / after: snapshot values at the end of the as-of day / H days later.
-    flat: the move (as a fraction) a call must reach to count as right."""
+    flat: the move (as a fraction) a call must reach to count as right.
+    sure: raw P(down) above which a drop call counts as a sure one (SURE_DOWN), or None."""
     FLAT = math.log1p(flat)
     moves = []  # (row, log change)
     for r in rows:
@@ -62,11 +66,13 @@ def score_day(rows, base, after, key, flat=0.05):
             moves.append((r, math.log(a / b)))
     up = [m for r, m in moves if r["call"] == "up"]
     dn = [m for r, m in moves if r["call"] == "down"]
+    sd = [m for r, m in moves if r["call"] == "down" and sure is not None and float(r["p_down"]) > sure]
     ranked = sorted(((float(r["p_up"]) - float(r["p_down"]), m) for r, m in moves), key=lambda x: -x[0])
     top = [m for s, m in ranked if s > 0][:TOP_K]
     mean = lambda xs: sum(math.expm1(x) for x in xs) / len(xs) if xs else None
     return {"n": len(moves), "up_calls": len(up), "up_hits": sum(m > FLAT for m in up),
             "down_calls": len(dn), "down_hits": sum(m < -FLAT for m in dn),
+            "sure_calls": len(sd), "sure_hits": sum(m < -FLAT for m in sd),
             "top20": mean(top), "all": mean([m for _, m in moves])}
 
 
@@ -88,7 +94,7 @@ def record(log_folder, snapshots, checked_at, key, horizon=HORIZON, only_days=No
         if base is None or after is None:  # no list snapshot that far back: can't be scored, and won't ever be
             continue
         scored.append({"asof": d.isoformat(), "scored_on": (end.date() - timedelta(days=1)).isoformat(),
-                       **score_day(rows, base, after, key, flat)})
+                       **score_day(rows, base, after, key, flat, SURE_DOWN.get(horizon))})
     tot = lambda f: sum(s[f] for s in scored)
     avg = lambda f: (lambda xs: sum(xs) / len(xs) if xs else None)([s[f] for s in scored if s[f] is not None])
     return {
@@ -96,6 +102,7 @@ def record(log_folder, snapshots, checked_at, key, horizon=HORIZON, only_days=No
         "days_logged": len(log), "days_scored": len(scored), "days_waiting": len(waiting),
         "next_result": (min(waiting) + timedelta(days=horizon + 1)).isoformat() if waiting else None,
         "up_calls": tot("up_calls"), "up_hits": tot("up_hits"), "down_calls": tot("down_calls"), "down_hits": tot("down_hits"),
+        "sure_calls": tot("sure_calls"), "sure_hits": tot("sure_hits"),
         "up_rate": tot("up_hits") / tot("up_calls") if scored and tot("up_calls") else None,
         "down_rate": tot("down_hits") / tot("down_calls") if scored and tot("down_calls") else None,
         "top20": avg("top20"), "all": avg("all"),
