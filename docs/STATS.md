@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 07:11 UTC by the scrape workflow._
+_Updated 2026-12-26 07:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 07:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 66,431 | 2026-12-26T07:11 |
-| elve | 46 | 74,159 | 2026-12-26T07:10 |
+| amvgg | 46 | 66,620 | 2026-12-26T07:15 |
+| elve | 46 | 74,205 | 2026-12-26T07:16 |
 
-## AMVGG completed trades: 225,408 total
+## AMVGG completed trades: 225,441 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,503 |
+| 2026-12-26 | 1,536 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 07:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:11 | **eheg072**: Red Dutch Guinea Pig (R) | **DMatina**: Alley Cat (FR) |
-| 07:11 | **Rainbowsandun_0**: Moose Calf (MFR) | **flossbossa**: Christmas Pudding Pup (MFR) |
-| 07:11 | **aylaaloll**: Wood Pigeon (MFR) | **kaylamicmi**: Alpaca |
-| 07:11 | **Marwaxadoptme**: Santasquatch (N), Chestnut Glyptodon ×15, Snowy Walrus (N) | **so_funnylike**: Ride-A-Pet Potion |
-| 07:06 | **Shxlliiee**: Fairy Bat Dragon (NFR) | **Hikonik**: Strawberry Hatchlings (NR), Kangaroo (FR) |
-| 07:06 | **heladitoooUnU**: Fly-A-Pet Potion ×14 | **CEMEH_HOCKOB**: Jekyll Hydra (FR) |
-| 07:06 | **SPRINGFIRE357**: Crocodile (FR) | **Masha_160840**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion |
-| 07:06 | **Awawasjja**: 2022 Birthday Party Hat, Fly-A-Pet Potion, Ride-A-Pet Potion | **Slyctix**: Turtle (FR) |
-| 07:06 | **likecutie23**: Strawberry Hatchlings (NR), Many Mackerel, Fly-A-Pet Potion ×3, Punk Pony (N) | **Swaga1945**: Goose (FR) |
-| 07:06 | **landon_love1207**: Munchkin Cat (NR), Winged Tiger (FR), English Sheepdog (MR), Lebkuchilla (N), Chihuahua (M) | **4cosha**: Glormy Leo (MFR) |
-| 07:06 | **Marilynbrandt662**: Jester Dragon (FR), Harp Seal, Dumpling Friend Hat, 2D Doggy, Propeller Hat, 2D Kitty | **hunterwarrior378**: Aurelicorn |
-| 07:06 | **KazIgopEra**: Lion Cub (R) | **neforeno4ek666**: Frost Fury (FR) |
-| 07:06 | **janluvsu2**: Santasquatch ×3, Santasquatch (N) ×3 | **xicrak133**: Ice Cream Hermit Crab |
-| 07:06 | **admtradeonly**: Ride-A-Pet Potion | **Lovie_bubbie**: Gingerbread Friend (M) |
-| 07:06 | **wowohaha17**: Pet Handler Pro Certificate | **safir_va**: Lebkuchilla, Angelic Mistletroll ×14 |
+| 07:15 | **irais1e**: Snow Globe Box ×6 | **Traii237**: Tiny Whiskerpips ×2 |
+| 07:15 | **xchric_x**: Brachiosaurus (MR) | **cloudWavedog87**: Ride-A-Pet Potion ×2 |
+| 07:15 | **8qgdiw9**: Snowy Fox ×3 | **zmwkqbp**: Ride-A-Pet Potion |
+| 07:15 | **ajdij39wq8d**: Cow (FR), Magic House Door | **Santywut1**: Kangaroo (FR), Elephant (FR) |
+| 07:15 | **DefinitelyNotCha6**: Shiba Inu ×3, Tasmanian Tiger ×2, Show Pony, Chick, Shih Tzu, Crab, Red Panda ×2, Dingo ×3, Pomeranian, Lunar Ox, Persian Cat, Halloween Black Mummy Cat | **Fruit_Kittie**: Ride-A-Pet Potion |
+| 07:15 | **Ameliyah1002**: St Bernard (MFR), Puffer Fish | **ToMuchCats22**: Chocolate Dutch Guinea Pig (NFR) |
+| 07:15 | **Marinette45623**: Hare, Ride-A-Pet Potion | **himariiwooosh**: Glormy Leo (R) |
+| 07:15 | **torivfr**: Toaster Hat | **bvnxqt**: Ice Cream Cone Hat, Propeller Hat, Sandwich Hat |
+| 07:15 | **pebbl3s_3**: Bat Dragon (FR), Frost Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **Caveenx**: Shadow Dragon (NFR) |
+| 07:15 | **minsun1313**: Arctic Fox (R) | **Nanaosaki176**: Aurelicorn |
+| 07:15 | **SHINYXRAYED**: Goose (MFR) | **Pxrozcoyg**: Frost Dragon (FR), Candicorn (NFR) |
+| 07:15 | **Feni_doberkon**: Chocolate Dutch Guinea Pig (MFR), Lion Cub | **Thorniquelis**: Turtle (FR), Majestic Pony (NR) |
+| 07:15 | **AcuteRasberry**: Tiny Whiskerpips ×16 | **ivancornejo_fan011**: Reindeer Dragon ×16 |
+| 07:15 | **hi8186571**: Ice Queen Mega Neon Paint | **vvsxlxx**: Ride-A-Pet Potion |
+| 07:15 | **chris_0z**: Siamese Cat (NFR), Ride-A-Pet Potion | **donnotinteract**: Siamese Cat (R), Candicorn (FR), Border Collie (R) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
