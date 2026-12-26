@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 05:56 UTC by the scrape workflow._
+_Updated 2026-12-26 06:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 05:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 63,861 | 2026-12-26T05:55 |
-| elve | 46 | 71,408 | 2026-12-26T05:55 |
+| amvgg | 46 | 64,044 | 2026-12-26T06:01 |
+| elve | 46 | 71,449 | 2026-12-26T06:01 |
 
-## AMVGG completed trades: 225,194 total
+## AMVGG completed trades: 225,212 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,289 |
+| 2026-12-26 | 1,307 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 05:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:55 | **Pls_Donat99965**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion | **piripitiflautica2309**: Aurelicorn |
-| 05:55 | **15oooppp**: Glormy Crab ×2, Diamond Griffin, Golden Dragon, Purrowl ×2, Alicorn, Corgi, Little Lamb, Clumpty ×3, Granny Wolf ×3, Mummy Spider, Parakeet ×2 | **KALEIGHTHEPANDA12**: Ride-A-Pet Potion |
-| 05:55 | **Raine0328**: Aurelicorn ×3, Strawberry Hatchlings, Fly-A-Pet Potion ×3 | **D4isy_mxx321**: Goose (FR) |
-| 05:55 | **addmymain_onprofile**: Ride-A-Pet Potion | **daizzy009**: Candy Cane Mega Neon Paint |
-| 05:55 | **mambysx**: Fly-A-Pet Potion ×2 | **Waykon_72j**: Coyote (M) |
-| 05:55 | **shy0_X**: Snowshoe Hare (M) | **marshmellowdjchris**: Ride-A-Pet Potion |
-| 05:55 | **XxwizzizxX**: Pet Handler Pro Certificate ×3 | **hdthsthysr**: Silverback Gorilla (R) |
-| 05:55 | **Miss_Akashaii**: Ghostly Cat (M) | **IXaviq**: Angelic Mistletroll (M) |
-| 05:55 | **cutebunnv**: Cotton Candy Hat | **claustrophiIe**: Mochi Meow Tumble Animated Sticker |
-| 05:55 | **alopmiiiiii**: Candicorn (R), Swan | **akeks_74**: Strawberry Hatchlings, Aurelicorn |
-| 05:55 | **kylebarcebas1**: Snow Monkey, Mule | **Dash_2023crashh**: Ride-A-Pet Potion ×3 |
-| 05:55 | **safiqa99**: Kangaroo (FR) | **hi8186571**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×16 |
-| 05:55 | **Sakura_haruno10928**: Binturong (N), Moon Rabbit (N), Cotton Candy Hat | **pretty_siblings**: Frost Fury (FR) |
-| 05:55 | **Elmasinsano_392**: Happy Clam (R) | **fairylih**: Fly-A-Pet Potion ×2 |
-| 05:55 | **XxwizzizxX**: Ride-A-Pet Potion ×5 | **hdthsthysr**: Field Mouse (R) |
+| 06:01 | **qlltm**: Ram (MFR), Harp Seal (MFR), Husky (MR) | **saturnsvheart**: Strawberry Shortcake Bat Dragon (NFR) |
+| 06:01 | **smhalann**: Giant Panda (R) ×2 | **Xxskibidy67**: Peppermint Penguin (MFR) |
+| 06:01 | **Marilynbrandt662**: Dalmatian (R), Kangaroo (NFR) ×2, Cow (FR), Cow (R), Mermicorn (R), Fairy Bat Dragon (FR), Candicorn | **Icnobbadisalt**: Frost Dragon (FR) |
+| 06:01 | **bubuBUbu0897**: Aurelicorn (R) | **elgato727272**: Jellyfish |
+| 06:01 | **shy0_X**: Pet Handler Pro Certificate | **hi8186571**: Ride-A-Pet Potion |
+| 06:01 | **kylebarcebas1**: Elf Hat | **abrilxd244**: Reindeer Dragon ×14 |
+| 06:01 | **Aninha_Lya**: Rain Hat, Red & Yellow Beads, Unfortunate Eyelashes, Chick Hat | **nnk_ill**: Ride-A-Pet Potion |
+| 06:01 | **tarrace_house**: Reindeer Dragon ×2 | **Artdrastic**: Angelic Mistletroll ×3 |
+| 06:01 | **GONEP12Y**: Werewolf (FR), Aurelicorn (FR), Fly-A-Pet Potion | **3lsa1rr**: Fairy Bat Dragon (FR) |
+| 06:01 | **DJ_4348**: Lebkuchilla, Spring Bunny Hood, Pupcicle, Hooray | **abrilxd244**: Ezo Flying Squirrel (M), Snowshoe Hare (M), Reindeer Dragon (M) |
+| 06:01 | **alhida040**: Strawberry Hatchlings (NFR), Frost Fury (R), Ride-A-Pet Potion | **Swaga1945**: Strawberry Shortcake Bat Dragon (FR) |
+| 06:01 | **amiaaaa20**: Spring Bunny Hood, Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **xyza_starsmonica**: Aurelicorn |
+| 06:01 | **Avilesoquend25**: Tiny Whiskerpips ×12 | **rinkoi_1023**: Angelic Mistletroll (M) |
+| 06:01 | **JxstLxxo**: Owl (FR), Mini Pig (NFR), Goose, Hot Doggo (FR), Owlbear (NR), Rain Cloud Hat, Jellyfish | **be4chylala**: Frost Dragon (NFR) |
+| 06:01 | **Crybaby_earthling46**: Sugar Glider, Siamese Cat (R), Unicorn Horn, Moon Rabbit (MFR), Spring Bunny Hood | **DuhaIam**: Cryptid (R) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
