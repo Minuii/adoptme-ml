@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 07:41 UTC by the scrape workflow._
+_Updated 2026-12-26 07:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 07:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 67,474 | 2026-12-26T07:41 |
-| elve | 46 | 75,298 | 2026-12-26T07:40 |
+| amvgg | 46 | 67,616 | 2026-12-26T07:46 |
+| elve | 46 | 75,323 | 2026-12-26T07:46 |
 
-## AMVGG completed trades: 225,513 total
+## AMVGG completed trades: 225,516 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,608 |
+| 2026-12-26 | 1,611 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,6 +39,9 @@ _Updated 2026-12-26 07:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:46 | **ikeumw**: Bandicoot (NR), Penguin (F) | **Yiju0225**: Ride-A-Pet Potion |
+| 07:46 | **Yourgrandadpullsfr**: Parrot (FR), Crow (FR), Cryptid (FR), Arctic Reindeer (FR), Mermicorn (NR) | **3JlOU_XJlEBUIIlEK**: Shadow Dragon (FR) |
+| 07:46 | **KaiSevyn**: Ride-A-Pet Potion ×3 | **Yulixx133**: Black Hightops, Purple & Green Beads, Dog Backpack, Candy Corn Hat, Chick Hat, Purple Heart Glasses, Buttoned Ushanka, Discosplosion, Octopus Plush, Strawberry Toast Flying Disc, Teddy Bear, Love Letter |
 | 07:41 | **daikinnw1**: Crystal Egg ×18 | **dnaiisturn**: Ride-A-Pet Potion |
 | 07:41 | **asteryynn**: Snow Monkey (R) | **VvK1e**: Ride-A-Pet Potion ×2 |
 | 07:41 | **THESERGIUKING**: Ride-A-Pet Potion | **UMR_0701**: Tiny Whiskerpips ×9 |
@@ -51,9 +54,6 @@ _Updated 2026-12-26 07:41 UTC by the scrape workflow._
 | 07:41 | **BOTAK_SANGSANG**: Ride-A-Pet Potion ×13 | **luvyerh**: Aurelicorn (FR) |
 | 07:41 | **AaronsAltAcc223**: Cupid Dragon (R) | **1234567890ami02**: Sheeeeep, Beluga Whale (M), Banded Palm Civet (M), Fly-A-Pet Potion, Nautilus |
 | 07:41 | **EjenHarley**: Unicorn (NR), Harp Seal (NR) | **CEMEH_HOCKOB**: Pupcake (MR) |
-| 07:41 | **justacute_girl26**: Crystal Egg ×18 | **ke3lz**: Ride-A-Pet Potion |
-| 07:36 | **pqpq_aa**: Munchkin Cat (NR) | **hunterwarrior378**: Aurelicorn ×3 |
-| 07:36 | **Varenik_zabivnoi**: Ride-A-Pet Potion ×2, Husky (NR) | **DMatina**: Strawberry Hatchlings (FR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
