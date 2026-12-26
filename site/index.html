@@ -157,15 +157,19 @@ tr.click { cursor: pointer; } tr.click:hover td { background: var(--hover); }
 /* item page */
 .back { align-self: flex-start; background: none; border: 0; color: var(--muted); cursor: pointer; padding: 4px 0; }
 .back:hover { color: var(--fg); }
-.itemcard { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; }
-.itemimg { width: 112px; height: 112px; display: grid; place-items: center; flex: none; color: var(--faint); font-size: 12px; }
-.itemimg img { max-width: 100px; max-height: 100px; }
-.iteminfo { display: flex; flex-direction: column; gap: 8px; min-width: 0; flex: 1; }
-.itemname { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
-.itemname h2 { font: 400 26px/1.15 var(--serif); }
-.vals { display: flex; flex-wrap: wrap; gap: 28px; }
-.vals > div { display: flex; flex-direction: column; gap: 2px; }
-.vals .big { font-size: 26px; }
+.itemcard { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 28px; align-items: stretch; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 24px; }
+.itemimg { min-height: 240px; display: grid; place-items: center; background: var(--bg); border-radius: 12px; color: var(--faint); font-size: 12px; }
+.itemimg img { width: 200px; height: 200px; object-fit: contain; }
+.iteminfo { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.itemname { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.itemname + .sub { margin-top: -10px; font-size: 14px; }
+.itemname h2 { font: 400 32px/1.15 var(--serif); }
+.vals { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 32px; border-top: 1px solid var(--line); padding-top: 18px; }
+.vals > div { display: flex; flex-direction: column; gap: 6px; }
+.vals .label { font-size: 13px; } .vals .big { font-size: 38px; }
+.vrows { display: grid; gap: 8px; margin-top: 8px; }
+.vrow { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.vrow b { font-weight: 500; text-align: right; } .vrow b:not(.up):not(.down) { color: var(--fg); }
 .vt { font-size: 13px; }
 .vt td.on { background: var(--hover); box-shadow: inset 0 -2px 0 var(--fg); }
 .der { color: var(--muted); text-decoration: underline dotted var(--faint); text-underline-offset: 3px; cursor: help; }
@@ -364,7 +368,8 @@ footer a { color: var(--muted); }
   .hide-sm { display: none; }
   .big { font-size: 24px; }
   .trade, .rtrade { grid-template-columns: 1fr; gap: 6px; } .arrow { padding: 0; transform: rotate(90deg); justify-self: start; }
-  .itemimg { width: 80px; height: 80px; } .itemimg img { max-width: 72px; max-height: 72px; }
+  .itemcard { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 16px; } .itemimg { min-height: 0; padding: 12px; } .itemimg img { width: 150px; height: 150px; }
+  .itemname h2 { font-size: 27px; } .vals { gap: 22px; } .vals .big { font-size: 32px; }
 }
 </style>
 </head>
@@ -939,14 +944,17 @@ function drawItem() {
   const nowCell = s => {
     const v = value(it, s), p = change(it, s), p365 = change(it, s, 365), d = s === "A" ? demandOf(it) : null;
     const isRef = it.name === REF_NAME && vkey(it) === REF_K;
+    const row = (label, val, cls = "", tip = null) => h("div", { class: "vrow", title: tip }, h("span", {}, label), h("b", { class: cls }, val));
     return h("div", {}, h("span", { class: "label" }, `${SRC[s]} value`),
       h("span", { class: "big", style: `color:${COL[s]}` }, Object.keys(it[s]).length ? fmt(v) : "—",
         v != null && derived(it, s) ? h("span", { class: "der", title: DERIVED_TIP, style: "font-size:13px;margin-left:6px;font-family:var(--sans)" }, "worked out") : null),
       v == null ? h("span", { class: "sub" }, !Object.keys(it[s]).length ? "This item isn't on this list" : "This version isn't on the list")
-        : [p != null ? h("span", { class: "sub " + pctCls(p) }, moveTxt(p, "in 30 days")) : h("span", { class: "sub", title: noChangeWhy(it, s), style: "cursor:help" }, "30-day change not known"),
-          p365 != null ? h("span", { class: "sub " + pctCls(p365) }, moveTxt(p365, "in a year")) : null, d ? h("span", { class: "sub" }, `Demand: ${d}`) : null],
-      v != null ? h("span", { class: "ref", title: "The two lists use different numbers. Counting in Fly Ride Frost Dragons lets you compare them." },
-        isRef ? "We measure other items against this one" : refTxt(inRef(v, s)).replace("≈ less", "Worth less").replace("≈", "Worth about")) : null);
+        : h("div", { class: "vrows" },
+          p != null ? row("In the last 30 days", moveTxt(p, "").trim(), pctCls(p)) : row("In the last 30 days", "Not known", "", noChangeWhy(it, s)),
+          p365 != null ? row("In the last year", moveTxt(p365, "").trim(), pctCls(p365)) : null,
+          d ? row("Demand", d) : null,
+          isRef ? null : row("Worth in Frost Dragons (FR)", refTxt(inRef(v, s)).replace("≈ less", "Less").replace("≈", "About").replace(/ Frost Dragons?( \(FR\))?/, ""), "",
+            "The two lists use different numbers. Counting in Fly Ride Frost Dragons lets you compare them.")));
   };
   const table = s => !pet || !Object.keys(it[s]).length ? null : h("div", { class: "tablewrap" }, h("table", { class: "vt" },
     h("thead", {}, h("tr", {}, h("th", {}, SRC[s]), Object.values(POT).map(l => h("th", { class: "num" }, l)))),
@@ -979,10 +987,9 @@ function drawItem() {
     h("div", { class: "itemcard" },
       h("div", { class: "itemimg" }, it.img ? h("img", { src: it.img, alt: it.name, referrerpolicy: "no-referrer", onerror: e => e.target.replaceWith("No picture") }) : "No picture"),
       h("div", { class: "iteminfo" },
-        h("div", { class: "itemname" }, h("h2", {}, (pet && S.var !== "r" ? VAR[S.var] + " " : "") + it.name), badges(it)),
+        h("div", { class: "itemname" }, h("h2", {}, (pet && S.var !== "r" ? VAR[S.var] + " " : "") + it.name), pet ? frnm() : badges(it)),
         h("span", { class: "sub" }, `${it.rarity ? it.rarity[0].toUpperCase() + it.rarity.slice(1) + " " : ""}${it.cat === "pets" ? "pet" : `item (${it.cat})`}${it.origin ? ` from ${it.origin}` : ""}.`.replace(/^./, c => c.toUpperCase()),
           pet ? ` You're looking at the ${keyTxt(it, `${S.var}-${S.pot}`)} version. Tap the letters to change it.` : ""),
-        pet ? frnm() : null,
         h("div", { class: "vals" }, nowCell("E"), nowCell("A")),
         h("div", { class: "cmpadd" }, h("span", { class: "label" }, "Trade calculator:"),
           ["ca", "cb"].map((sd, n) => h("button", { class: "btn", onclick: () => { addTo(sd, it, pet ? `${S.var}-${S.pot}` : "v"); S.item = ""; S.tab = "compare"; scrollTo(0, 0); render(); } },
