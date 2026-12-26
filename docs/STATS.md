@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 22:11 UTC by the scrape workflow._
+_Updated 2026-12-26 22:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 22:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 98,267 | 2026-12-26T22:11 |
-| elve | 46 | 111,596 | 2026-12-26T22:10 |
+| amvgg | 46 | 98,429 | 2026-12-26T22:15 |
+| elve | 46 | 111,633 | 2026-12-26T22:16 |
 
-## AMVGG completed trades: 229,717 total
+## AMVGG completed trades: 229,769 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 5,812 |
+| 2026-12-26 | 5,864 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 22:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:06 | **3uuer**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5, Copycat (FR), Arctic Dusk Dragon (R), Puffin, Pet Handler Pro Certificate ×3 | **starcode_slowww**: Turtle (FR) |
-| 22:06 | **itz_sweert**: Kangaroo (NFR), Arctic Fox (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Sendi_exx**: Turtle (NFR) |
-| 22:06 | **ruji9010**: Dango Penguins (NR), Fly-A-Pet Potion, Lebkuchilla ×4 | **Sole_172030**: Aurelicorn |
-| 22:06 | **24xJoys**: Albino Gorilla (NFR) | **challenge_orchidlol**: Spring Bunny Hood |
-| 22:06 | **TZY530**: Reindeer Dragon ×9 | **bYtSeNb**: Ride-A-Pet Potion |
-| 22:06 | **xXNorthenlightX**: Angel Wings, Goldhorn (MFR), Angelic Mistletroll (N) | **ImJustBug**: Arctic Reindeer (FR) |
-| 22:06 | **krytoutwix**: Millionaire Mansion | **Cris009411**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 22:06 | **Denisova2012_1**: Ride-A-Pet Potion | **bYtSeNb**: Dango Penguins |
-| 22:06 | **NastyaCat_Play2**: Owl (FR), Parrot (FR), Crow (FR), Evil Unicorn (FR), Cow (FR) ×4, Kangaroo (FR) | **t1mskyy**: Bat Dragon (FR) |
-| 22:06 | **airiska_iriska3**: Snowy Cookie (N), Snowy Cookie ×3 | **m0llqwez**: Fly-A-Pet Potion |
-| 22:06 | **getmobilethings**: Ride-A-Pet Potion | **sugardollzs**: Crystal Egg ×18 |
-| 22:06 | **loafactory**: Munchkin Cat (MR) | **ContentOtter9075**: Polar Bear (MFR), Chocolate Dutch Guinea Pig (MFR), Toaster Hat |
-| 22:06 | **m0llqwez**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 | **Hastaha4**: Strawberry Hatchlings |
-| 22:06 | **Aownzis**: Ride-A-Pet Potion, Peahen | **HettyTheWitch123**: Fly-A-Pet Potion |
-| 22:06 | **ThatBaconDude_1234**: Ribbon Seal (M), Frankenfeline (M), 2026 Birthday Butterfly (M) | **Sone4ka_cloudlet**: Fly-A-Pet Potion |
+| 22:16 | **AL1C3W0RLDD**: Fly-A-Pet Potion ×10, Pet Handler Pro Certificate ×2, Ride-A-Pet Potion ×5 | **KotMonster7**: Turtle (FR) |
+| 22:16 | **Blaze_SavageYT**: Volcanic Rhino | **kittenevens**: Ride-A-Pet Potion |
+| 22:16 | **adrncldrn**: Lebkuchilla ×2 | **Kiana_3o**: Fly-A-Pet Potion |
+| 22:16 | **marialovespupies**: Seafoam Butterfly, Vermilion Butterfly, Birthday Butterfly 2023, Amber Butterfly, 2025 Birthday Butterfly, Reindeer (R) | **Serena10665**: Swan |
+| 22:16 | **asgdhfefhfhru1**: Aurelicorn | **C0PHYAK**: Pet Handler Pro Certificate ×5 |
+| 22:16 | **sigma232411**: Turtle (FR) | **KotMonster7**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×10 |
+| 22:16 | **Norah14m**: Copycat (MFR), Hedgehog (FR) | **hweartskitty**: Siamese Cat (MFR) |
+| 22:16 | **antonioslabubu**: Apple Crumble Mega Neon Paint | **anime_suchtie1573**: Ice Queen Mega Neon Paint |
+| 22:16 | **lovinqmandi**: Albino Monkey (FR) | **Pipkaaaa7**: Ride-A-Pet Potion ×18 |
+| 22:16 | **Fan_iNoobasya**: Turtle (FR), Kangaroo (FR) | **sentrysunicorns**: Goose (FR), Ride-A-Pet Potion |
+| 22:16 | **shinzowaskilled**: Kangaroo (FR), Ride-A-Pet Potion ×15 | **MasterForeL**: Peppermint Penguin (FR) |
+| 22:16 | **bwunnifection**: Strawberry Shortcake Bat Dragon (FR), Matcha Cat (NR), Ride-A-Pet Potion | **Addisonraeee25**: Jousting Horse (MFR), Golden Jaguar (MFR) |
+| 22:16 | **ExoticVqmp**: Goldhorn (NFR), Ride-A-Pet Potion | **25x296**: Hamster (MFR) |
+| 22:16 | **prost1opoly**: Pig (R), Arctic Hare (M), Shadow Dragon Ducky (MFR), Tuxedo Cat, Chocolate Dutch Guinea Pig, Leopard Cat | **starcode_slowww**: Turtle (FR) |
+| 22:16 | **gddggd232**: Aurelicorn ×2, Irish Water Spaniel (R), Copycat, Maine Coon (MR) | **carolzinhac2009**: Cow |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
