@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 00:26 UTC by the scrape workflow._
+_Updated 2026-12-26 00:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 00:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 51,878 | 2026-12-26T00:26 |
-| elve | 46 | 58,307 | 2026-12-26T00:25 |
+| amvgg | 46 | 52,071 | 2026-12-26T00:31 |
+| elve | 46 | 58,353 | 2026-12-26T00:31 |
 
-## AMVGG completed trades: 224,010 total
+## AMVGG completed trades: 224,052 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 105 |
+| 2026-12-26 | 147 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 00:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:21 | **fashiongirl_2013**: Strawberry Hatchlings (FR) | **SalmonBananaa**: Aurelicorn |
-| 00:21 | **Shebby7771**: Red Dutch Guinea Pig | **namii_oppa7**: Hamster (N) ×2, Hamster (NR), Cotton Candy Hat |
-| 00:21 | **ellamonsters**: Ride-A-Pet Potion | **omachitp**: Tiny Whiskerpips ×7 |
-| 00:21 | **ratatyu345gg**: Pig, Winged Tiger (R), Arctic Fox, Vanilla Penguin (N), Ride-A-Pet Potion | **ydebzz**: Cow (R) |
-| 00:21 | **paulvibesss**: Haetae (FR), Parrot (FR), Mini Pig (R), Candicorn | **kaktusijag**: Sugar Glider (MFR) |
-| 00:21 | **MiaxLia_preppy**: Aurelicorn, Great Pyrenees (N) | **sanikaniyork**: Great Pyrenees (MFR) |
-| 00:21 | **Inclemnc**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **lizzieluvvs**: Aurelicorn |
-| 00:21 | **DOTORI_OH7I**: Samoyed (MR) | **slinx5267**: Fly-A-Pet Potion |
-| 00:21 | **tigrfan4life**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **Paipapaprapaa**: Strawberry Hatchlings |
-| 00:21 | **zxl0106**: Cow (FR), Ride-A-Pet Potion ×2 | **JAJAJAN9199**: Chocolate Chip Bat Dragon (FR) |
-| 00:21 | **EmpezandoRe0**: Aurora Fox (NFR) | **August_lizard1217**: Aurelicorn, Fly-A-Pet Potion ×2 |
-| 00:21 | **TradingIie**: Rubber Ducky (M), Ant (M), Mahi Mahi (M) | **mociiiiiihayhay**: Ride-A-Pet Potion |
-| 00:21 | **xaxaxxxaxazza**: Lebkuchilla | **Norah14m**: Dango Penguins |
-| 00:21 | **123Flow321**: Aurelicorn ×4, Ride-A-Pet Potion ×2 | **op_con0**: Goose (FR) |
-| 00:21 | **Inclemnc**: Wood Pigeon (NFR), Ride-A-Pet Potion | **4cosha**: Aurelicorn |
+| 00:31 | **Piper_pig130408**: Ride-A-Pet Potion | **marketkaaa_11**: Crystal Egg ×18 |
+| 00:31 | **Imcool1257lol**: Cryptid (FR), Alley Cat (MR), Pig, Goth Shoes | **BLAIRSTR0PIC**: Siamese Cat (MFR) |
+| 00:31 | **Wowhelpme8**: Hedgehog, Fly-A-Pet Potion, Ride-A-Pet Potion | **Snajehehuwwu**: Rainbow Maker |
+| 00:31 | **Anos_59**: Mighty Haetyphoon Animated Sticker, Ride-A-Pet Potion, Pain au Chat, Angelic Mistletroll ×4 | **zhaixlia**: Latte Kitsune |
+| 00:31 | **loafactory**: Munchkin Cat (MFR), Red Dutch Guinea Pig (MFR), Rainbow Maker, 2022 Birthday Party Hat, 2022 Birthday Party Horn ×2, Unicorn Horn, Christmas Pudding Pup (NFR) | **1LYFIREX0**: Strawberry Shortcake Bat Dragon (MFR) |
+| 00:31 | **vermiinqqz**: Ride-A-Pet Potion | **riley_gamer12389**: Robin ×3, Glyptodon Ducky (N), Purrowl ×3, Dark Choccybunny, Galapagos Sea Lion (N), Ms. Muffet (N), Crimson Cape, Clumpty ×2, Otter (N) |
+| 00:31 | **Zroxxxxx**: Cow (NFR) | **ROSIEANDMAZIE**: Aurelicorn ×7 |
+| 00:31 | **Manggo_Pie40**: Cow (FR) | **4cosha**: Aurelicorn ×3, Ride-A-Pet Potion ×4 |
+| 00:31 | **tomato_chips11**: Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Cow (FR) ×2, Ride-A-Pet Potion | **2009Hermoine**: Owl (FR), Octopus, Sushi Penguin, White Amazon, Squid, Kitsune, Narwhal (R), Goldhorn, Firefly |
+| 00:31 | **Hiidkyou484**: Chipmunk ×2, Indian Flying Fox | **Likqissq**: Ride-A-Pet Potion |
+| 00:31 | **khrisanime_92**: Diamond Hamster, Frost Phoenix (R) | **Dianatorgoo**: Fly-A-Pet Potion ×2 |
+| 00:31 | **KsyushaBelova**: Admin Abuse Egg ×9 | **chitafu123**: Cherry Blossom Flower Sticker ×9, Cherry Blossom Tree Sticker ×8 |
+| 00:31 | **KsyushaBelova**: Angus Calf (N) | **chitafu123**: Cherry Blossom Flower Sticker ×3, Cherry Blossom Tree Sticker ×4 |
+| 00:31 | **chitafu123**: Ride-A-Pet Potion | **XGhoul_SonX**: Mighty Haetyphoon Animated Sticker, Skating Globe Animated Sticker, Dance of Hatchlings Sticker |
+| 00:31 | **Ayayayyasab**: Spring Bunny Hood, Spring Bunny Nose, White Sand Dollar (N) | **shinobukoX3**: Pain au Chat (M), Ballet Swan, Red Sand Dollar (N) |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
