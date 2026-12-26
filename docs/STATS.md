@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 15:11 UTC by the scrape workflow._
+_Updated 2026-12-26 15:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 15:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 83,043 | 2026-12-26T15:11 |
-| elve | 46 | 93,587 | 2026-12-26T15:11 |
+| amvgg | 46 | 83,215 | 2026-12-26T15:15 |
+| elve | 46 | 93,656 | 2026-12-26T15:16 |
 
-## AMVGG completed trades: 227,338 total
+## AMVGG completed trades: 227,346 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 3,433 |
+| 2026-12-26 | 3,441 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,6 +39,14 @@ _Updated 2026-12-26 15:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 15:15 | **avryeu**: Cryptid (FR), Aurelicorn ×6 | **ImNotKesnielGaming**: Balloon Unicorn (FR) |
+| 15:15 | **Catliver377**: Werewolf (NFR), Pancake Stack, Jester Dragon (R), Moonbeam Butterfly, Count Slothula (N) | **sophzuki16**: Aurelicorn (N) |
+| 15:15 | **gyrex111**: Turtle (FR) | **MissCukes**: Aussie Egg ×5 |
+| 15:15 | **MakaylaReed07**: Reindeer Dragon ×18 | **kotik_tortik280**: Fly-A-Pet Potion |
+| 15:15 | **amvgg39**: Royal Mistletroll (MFR), Candicorn (FR) | **TheKindAndOnly**: Royal Mistletroll (M) |
+| 15:15 | **its_ShielaOmgCoOL**: Tuxedo Cat | **ruji9010**: Crystal Egg ×18 |
+| 15:15 | **julleeai**: Rainbow Maker ×2, Munchkin Cat (FR) | **itsbeaspeciale**: Parrot (FR) |
+| 15:15 | **Qu33nDQCrimsonO19932**: Angelic Mistletroll ×10 | **zuczeknaobiad**: Ride-A-Pet Potion |
 | 15:11 | **dummydum5555**: Fly-A-Pet Potion ×2, Snowy Walrus ×3 | **Marwaxadoptme**: Tiny Whiskerpips (M) |
 | 15:11 | **lotusadmiration**: Siamese Cat (R), Aurelicorn, Ride-A-Pet Potion ×2 | **girlrobklo**: Chocolate Chip Bat Dragon (FR) |
 | 15:11 | **zephyrgoatt**: Water Moon Bear (R), Blossom Snake, Ringmaster Gibbon, Tan Chow-Chow ×2, Winter Doe, Monkey, Ermine, Narwhal, Indian Leopard ×2 | **Panci_Terbang33**: Fly-A-Pet Potion |
@@ -46,14 +54,6 @@ _Updated 2026-12-26 15:11 UTC by the scrape workflow._
 | 15:11 | **pwupi_spwinkl**: Soulfire Animated Sticker | **r_vn08**: Angelic Mistletroll |
 | 15:11 | **TYTkuza23**: Fly-A-Pet Potion ×5 | **tishpretty**: Ride-A-Pet Potion ×9 |
 | 15:11 | **Kai_dump0**: Ancient Dragon, Alicorn, Golden Tortoise Beetle, Reindeer Dragon, Purrowl, Diamond Unicorn, Diamond Griffin | **yuni89**: Ride-A-Pet Potion |
-| 15:11 | **begobulego**: Strawberry Hatchlings (R), Cerberus (R) | **lillexoo_oo**: Yeti (MR) |
-| 15:06 | **phisho7is**: Ride-A-Pet Potion ×2 | **Yiju0225**: Pet Handler Pro Certificate |
-| 15:06 | **krytoutwix**: Frostbite Bear and Cub Animated Sticker, Mighty Haetyphoon Animated Sticker | **Trashgum8**: Ride-A-Pet Potion |
-| 15:06 | **martin_ag77**: Jacobin Pigeon (M) | **Miss_Hazelz33**: Ice Cream Truck |
-| 15:06 | **Shadx_1553**: Turtle (FR) ×10, Candicorn | **ImNotKesnielGaming**: Frost Dragon (FR) |
-| 15:06 | **sadmanjahin**: Teddy Bear Friend (M) | **dummydum5555**: Ride-A-Pet Potion |
-| 15:06 | **krishold3r**: Fly-A-Pet Potion, Candicorn (F) | **Lera_HikPik**: Aurelicorn, Strawberry Hatchlings |
-| 15:06 | **Gluminnn**: Fly-A-Pet Potion ×2 | **HoliviaGold**: Tiny Whiskerpips (M) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
