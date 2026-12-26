@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 23:11 UTC by the scrape workflow._
+_Updated 2026-12-26 23:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 23:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 100,295 | 2026-12-26T23:11 |
-| elve | 46 | 114,064 | 2026-12-26T23:10 |
+| amvgg | 46 | 100,450 | 2026-12-26T23:15 |
+| elve | 46 | 114,116 | 2026-12-26T23:16 |
 
-## AMVGG completed trades: 229,970 total
+## AMVGG completed trades: 230,020 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 6,065 |
+| 2026-12-26 | 6,115 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 23:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:06 | **t1mskyy**: Evil Unicorn (FR) | **Itz_irchik2**: Aurelicorn ×10 |
-| 23:06 | **good_dayforchil**: Aurelicorn | **M1cahsWRLD**: Rainbow Dragon (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 |
-| 23:06 | **iiixcafe**: Shark Puppy | **aloiv484**: Great Pyrenees (M), Well, Actually Walrus Sticker |
-| 23:06 | **aedmeloshatepage**: Elephant (NFR), Crocodile (NFR), Husky (MFR), Undead Jousting Horse (FR), Elephant, Pineapple Owl (MFR), Hero Gibbon (MFR), Groundhog (MFR), Ice Cream Cone Hat | **pizzupizzpro**: Cabbit (MFR) |
-| 23:06 | **xxsaturn_galaxiesxx**: Strawberry Hatchlings, Ride-A-Pet Potion ×2, Tarsier, Moon Rabbit | **xxxxxcupcakes**: Aurelicorn |
-| 23:06 | **floralplum**: Gemstone Egg ×4 | **hukiss_i**: Fly-A-Pet Potion |
-| 23:06 | **jnsduqk**: Giant Panda (FR) | **kaktusijag**: Chocolate Chip Bat Dragon (NFR), Arctic Dusk Dragon (MFR) |
-| 23:01 | **PrincezzNatty**: Turtle (FR), Tan Chow-Chow (MR), Ride-A-Pet Potion | **GOPNIK_05055**: Aurelicorn ×3 |
-| 23:01 | **Littlebob_31**: Fairy Bat Dragon (FR), Kangaroo (FR), Ride-A-Pet Potion | **xiomara06279**: Goose (FR) |
-| 23:01 | **Kirkbackup1**: Lebkuchilla ×4, Scarlet Butterfly | **Its_Isabella1999s**: Lebkuchilla (N) |
-| 23:01 | **r3nnrxz**: Frost Dragon (NFR), Owlbear (MFR), Chocolate Dutch Guinea Pig (MR) | **kaylamicmi**: Shadow Dragon (FR) |
-| 23:01 | **Cheesepuffs_007**: Chocolate Dutch Guinea Pig (MFR), Ride-A-Pet Potion | **m1so_02**: Tiny Wings, Border Collie (R), Clover Cow (MR) |
-| 23:01 | **9XxCookie_GachaxX9**: Matcha Cat (NR) | **sleepy_s0ren**: Kangaroo (FR) |
-| 23:01 | **love28194**: Snowshoe Hare ×16 | **j2941s**: Ride-A-Pet Potion |
-| 23:01 | **XxGumXDropxX**: Elephant (FR) | **dtogol**: Aurora Fox (N) |
+| 23:15 | **pawz4pawzii**: Ride-A-Pet Potion ×2 | **mrmolletes528**: Fresh Seafoam Mega Neon Paint, Apple Crumble Mega Neon Paint |
+| 23:15 | **justacute_girl26**: Crystal Egg ×18 | **Elolodu16**: Ride-A-Pet Potion |
+| 23:15 | **krytoutwix**: Honey, Patterns Egg | **24xJoys**: Ride-A-Pet Potion |
+| 23:15 | **luvnxt**: Harp Seal (MFR), Harp Seal (MR), Scarebear (MFR), Pain au Chat (M), Flaming Fox (MFR), Leopard Cat (MR), Quokka (NR), Catte (MR), Tiny Wings, Ezo Flying Squirrel (M), Dango Penguins | **Siraj6118**: Giant Panda (FR) |
+| 23:15 | **dloxasteq2**: Shadow Dragon (FR), Parrot (FR), Turtle (NFR), Glormy Hound (MFR), Irish Setter | **Markopolisen9**: Bat Dragon (FR) |
+| 23:15 | **lopo_10**: Caterpillar (MFR) ×2, Blue Dog (NFR), Aurelicorn (NR) | **Rams87851237**: Monkey King (MFR) |
+| 23:15 | **kevinlimak_03**: Burger Bear | **jilljaz**: Lebkuchilla |
+| 23:15 | **kaibodydump**: Turtle (FR), Fly-A-Pet Potion | **ilvher4ever**: Cherry-On-Top |
+| 23:15 | **Shynekoprincess**: Candicorn (R) | **lotiedoll**: Aurelicorn, Ice Cream Cone Hat |
+| 23:15 | **winwivi**: Arctic Fox (FR), Frost Fury (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×8 | **GOPNIK_05055**: Turtle (FR) |
+| 23:15 | **urfav_saiko**: 2022 Birthday Party Hat | **fizzpoints**: 2022 Birthday Confetti Cannon ×2 |
+| 23:15 | **milka_pinka200**: Snowshoe Hare ×4, Santasquatch, Gold Mahi Mahi | **m1lxnav**: Snowshoe Hare (N) |
+| 23:15 | **deidara_saijo28**: Copycat (NR), Arctic Fox (NFR) | **Ardnola230811**: Strawberry Shortcake Bat Dragon (FR) |
+| 23:15 | **sacphie**: Arctic Reindeer | **kaylynt5**: Aurelicorn ×5 |
+| 23:15 | **Zozo10102010**: Fly-A-Pet Potion, Paint Sealer | **Beowama**: Tiny Whiskerpips ×12 |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
