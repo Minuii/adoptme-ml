@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 01:01 UTC by the scrape workflow._
+_Updated 2026-12-26 01:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 01:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 53,254 | 2026-12-26T01:01 |
-| elve | 46 | 59,530 | 2026-12-26T01:01 |
+| amvgg | 46 | 53,647 | 2026-12-26T01:11 |
+| elve | 46 | 60,053 | 2026-12-26T01:10 |
 
-## AMVGG completed trades: 224,146 total
+## AMVGG completed trades: 224,195 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 241 |
+| 2026-12-26 | 290 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 01:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:01 | **nevaehthefirst10**: Aurelicorn | **Paipapaprapaa**: Lion Cub (R) |
-| 01:01 | **torivfr**: Fly-A-Pet Potion | **DirectorRobby**: Aviator Hat, Chicken Hat |
-| 01:01 | **S0ul151**: Polar Bear (NFR), Snowball Pet (NR) | **Pineapple_GirlXDD**: Polar Bear, Aurelicorn, Ride-A-Pet Potion |
-| 01:01 | **lapotaxie_ECM**: German Shepherd (N), Water Rabbit | **Powerpopo1234**: German Shepherd (NR) |
-| 01:01 | **candi1222255**: Unicorn Horn ×5, 2022 Birthday Cake ×2, 2022 Birthday Cupcake Shoes, Tiny Wings | **sacrificingmyself19**: Owl (FR) |
-| 01:01 | **luevixx**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **chip40060**: Copycat |
-| 01:01 | **MenfGrizz**: Crystal Egg ×18 | **mlskogen**: Ride-A-Pet Potion |
-| 01:01 | **bastiANIT01**: Fairy Bat Dragon (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **j4ffren**: Siamese Cat (R) |
-| 01:01 | **elproXD_7v7**: Chihuahua ×15 | **mxytva**: Ride-A-Pet Potion ×3 |
-| 01:01 | **SylCat9394**: Great Pyrenees (M), Ghost Dog, Feesh, Tuxedo Cat | **Sdcijbsj**: Great Pyrenees (MFR) |
-| 01:01 | **DirectorRobby**: Owlbear (MFR), Hare (MFR), Alley Cat (MFR), 2022 Birthday Party Hat, Rain Cloud Hat | **Potatolover123yay**: Cryptid (NFR) |
-| 01:01 | **DirectorRobby**: Groundhog (MFR), Spring Bunny Hood, Goth Shoes ×2, Propeller Hat, Spring Bunny Feet | **aaonesgf**: Undead Jousting Horse (NFR) |
-| 01:01 | **lupsgrl**: Moon Rabbit (MFR), Tarsier (MR), Pink Cat Ear Headphones, Dragonfruit Fox | **xymaddyxo**: Dango Penguins (MFR) |
-| 01:01 | **tnt0237**: Cupid Dragon (FR), Peppermint Penguin (R), Fly-A-Pet Potion, Purrowl ×3 | **XYoureaDISGRACE**: Strawberry Shortcake Bat Dragon (FR) |
-| 01:01 | **0MGXALIS**: Ice Cream Hermit Crab (MFR) | **kaylamicmi**: Lebkuchilla (MFR), Frostbite Cub (MFR) |
+| 01:11 | **sunshine_princess545**: Ride-A-Pet Potion ×2 | **runw1thscissorz**: Rain Boots |
+| 01:11 | **Flora_nuage**: Gemstone Egg, Strawberry Hatchlings, River Otter (MR), Starfish (N), Ms. Muffet (N), Crimson Cape (N), Heart Bow, Heart Lock Necklace, Frosty Glow Mega Neon Paint, Burger Bun Hat | **Lovely_Jula123**: Aurelicorn |
+| 01:11 | **Popstarsingel**: Arctic Fox (FR) | **soniks554**: Ride-A-Pet Potion ×11 |
+| 01:11 | **gosyll189**: Frosty Glow Mega Neon Paint | **sirena2677**: Ride-A-Pet Potion |
+| 01:11 | **3L1EE**: Flaming Fox (MFR), Harp Seal (MFR), Pancake Stack, Ride-A-Pet Potion, Cake Friend (NR) | **sunshine_princess545**: Owlbear (MFR) |
+| 01:11 | **Qoqolka**: Halo, Unicorn Horn | **jamacian_men**: Giraffe Backpack |
+| 01:11 | **Vipeezzfr**: Dalmatian (NFR) | **Goldieismydoge**: Aurelicorn (FR), Aurelicorn ×13 |
+| 01:11 | **St4r_567895**: Mochi Meow (M), Sea Turtle (M), Skelicorn (M), Strawberry Shortcake Ducky (MFR), Chihuahua (MFR), Hamster (MFR), S'mores Raccoon (MFR), Cow (FR), Polar Bear (NR), Werewolf, Golden Unicorn (NR), Skelicorn (N), Snowball Pet, Zebra (N) ×3 | **xDxvil777**: Cryptid (FR) |
+| 01:11 | **rogerxmilanka**: Chocolate Dutch Guinea Pig, Dango Penguins | **bazuka4876**: Reindeer Dragon ×2, Reindeer Dragon (R) |
+| 01:11 | **Sofachka1105**: Tiny Whiskerpips (N) ×2 | **Kenny_Leon777**: Ride-A-Pet Potion ×2 |
+| 01:11 | **Jossxh71**: Holly Moth (M) | **Estrella999119**: Tiny Whiskerpips ×5 |
+| 01:11 | **Charlottesstxr**: Sour Glider ×4 | **nothingtossbd367**: Ride-A-Pet Potion |
+| 01:11 | **eepify**: Cow (FR), Frost Fury (FR) | **sol_solemno**: Flash Weasel (MFR) |
+| 01:11 | **livelycouture**: African Wild Dog (FR), Chocolate Dutch Guinea Pig (NFR) | **izzyisntdizzyy**: Goose (FR), Sugar Glider (FR), Candicorn, Border Collie, Shark Puppy (FR), Munchkin Cat, Ride-A-Pet Potion |
+| 01:06 | **Xxsunflower_watherxX**: Billy Goat (R), Apple Owl | **Gentelman_winter**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
