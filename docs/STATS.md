@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 13:26 UTC by the scrape workflow._
+_Updated 2026-12-26 13:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 13:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 79,120 | 2026-12-26T13:26 |
-| elve | 46 | 89,175 | 2026-12-26T13:25 |
+| amvgg | 46 | 79,298 | 2026-12-26T13:31 |
+| elve | 46 | 89,240 | 2026-12-26T13:31 |
 
-## AMVGG completed trades: 226,777 total
+## AMVGG completed trades: 226,829 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 2,872 |
+| 2026-12-26 | 2,924 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 13:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:26 | **liavril**: Chocolate Dutch Guinea Pig (NFR) | **gigigiguhuhuh**: Ride-A-Pet Potion ×7 |
-| 13:21 | **luvxbiii**: Aurelicorn | **Dreamerphoenix**: Bobageist (MFR), Ice Cream Cone Hat |
-| 13:21 | **TrapitaAlexa**: Kitty Bat (M), Ride-A-Pet Potion | **Special_Foxi**: Skelicorn (MFR), Stray Cat Dragon (MFR) |
-| 13:21 | **Winterrose1282**: Alley Cat (MFR), Lion Cub (N), Lion Cub (FR), Lion Cub (R), Water Rabbit (MFR), Red Sand Dollar (MFR) | **anekalubitnaruto**: Lion Cub (MFR) |
-| 13:21 | **TieWearer34**: Pink Betta Fish | **marketkaaa_11**: Retired Egg ×11, Royal Egg ×7 |
-| 13:21 | **loafactory**: Frost Dragon (FR) | **cuthbertbean**: Shrew (MFR), Christmas Pudding Pup (MR), Mini Pig, Goose (R), Munchkin Cat, Unicorn Horn, Amami Rabbit (MFR) |
-| 13:21 | **daka_oficial**: Admin Abuse Egg ×18 | **Pr3ppyL1vFor3ver**: Crystal Egg ×18 |
-| 13:21 | **PrincessA1496**: Reindeer Dragon ×15 | **lina09n1**: Ride-A-Pet Potion |
-| 13:21 | **RajaJawa0404**: Ezo Flying Squirrel ×18 | **celineesxx**: Pet Handler Pro Certificate |
-| 13:21 | **MEGABABLGAM**: Fly-A-Pet Potion | **Jasmyne_viviam**: Golden Bone, Kitty Biscuit |
-| 13:21 | **realdevreq**: Aurelicorn (R) | **toorevived**: Frostbite Cub (MFR) |
-| 13:21 | **obv1xwixx5**: Reindeer Dragon ×4 | **Meiilia5**: Tiny Whiskerpips ×3 |
-| 13:21 | **thankosbigbang**: Haetae, Vanilla Penguin (MFR), Unicorn Horn | **amvgg_acc7**: Grim Dragon (MFR) |
-| 13:21 | **laurwntiuz_18**: Snowy Cookie ×16 | **UMR_0701**: Fly-A-Pet Potion |
-| 13:21 | **rainthatxx**: Panda (MFR) | **J3LLY4H0LDer**: Rain Cloud Hat |
+| 13:31 | **imnotkrash_liza**: Lion (FR), Fly-A-Pet Potion | **CutestAstro**: Candicorn (R) |
+| 13:31 | **CutestAstro**: Flamingo (FR), Naughty Mistletroll (NFR), Nessie (FR), Ghostly Cat (M), Snowshoe Hare (M), Pomeranian (M), Black-Footed Ferret (M), Spring Bunny Feet, Elf Hat | **Oliver20717**: Kangaroo (FR), Kangaroo (R) |
+| 13:31 | **wavehrt**: Cotton Candy Hat, Tutu, White Chef Hat, Eaten Donut, Love Letter, Glamicorn Purse Pet, Sakura Scythe | **ikeumw**: Ride-A-Pet Potion ×3 |
+| 13:31 | **TrapitaAlexa**: Owl (MFR), Giraffe (FR), Werewolf (R) | **zeejnaa**: Bat Dragon (NFR) |
+| 13:31 | **rvsca_l**: French Bulldog (N) | **amvgg_account1233**: Groundhog |
+| 13:31 | **NastyRu2022**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×8 | **GrowingMYlnvln1week**: Turtle (FR) |
+| 13:31 | **EvilJessOfficial**: Golden Bone, Golden Petunia | **RBstela**: Ride-A-Pet Potion |
+| 13:31 | **lu_chan02**: Ride-A-Pet Potion | **Berryvision_fan**: Ginger Cat (NFR) |
+| 13:31 | **Ilove_Pudim120**: Ride-A-Pet Potion, Purrowl | **krytoutwix**: Soccer Stadium |
+| 13:31 | **theseller63**: Parrot (MFR), Parrot (FR) | **AD0RBSMARI**: Giraffe (FR), Crow (NFR), Owl (FR), Aurelicorn, Siamese Cat, Shark Puppy |
+| 13:31 | **Msmsmsmsjmsmsm8**: Tri-horned Treehopper (NFR), Catte (MFR), Snowball Pet (MFR), Golden Hamster (MFR), Koala (MFR), Chihuahua (MFR) | **dojejebegsid**: Groundhog (MFR) |
+| 13:31 | **rikiiuniverse**: Polar Bear (R), Ride-A-Pet Potion | **alina39482**: French Bulldog (N) |
+| 13:31 | **Poltarashka9872**: Nautilus (MR) | **NummieNummiegirl**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
+| 13:31 | **gggpppgggppp1**: Ride-A-Pet Potion | **itspartytime097**: Tiny Whiskerpips ×9 |
+| 13:31 | **muniradypa**: Snowy Cookie ×11 | **Jay_famouslove2331**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
