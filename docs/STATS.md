@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 11:55 UTC by the scrape workflow._
+_Updated 2026-12-26 12:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 11:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 76,024 | 2026-12-26T11:55 |
-| elve | 46 | 85,366 | 2026-12-26T11:55 |
+| amvgg | 46 | 76,199 | 2026-12-26T12:01 |
+| elve | 46 | 85,429 | 2026-12-26T12:01 |
 
-## AMVGG completed trades: 226,392 total
+## AMVGG completed trades: 226,417 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 2,487 |
+| 2026-12-26 | 2,512 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 11:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:50 | **fewfwqsdv**: Onza (R), Jumpscare (N), Gemstone Egg | **Kotttqwo**: Ride-A-Pet Potion |
-| 11:50 | **hkyjlugb**: Turtle (FR), Puptune (MR), Ride-A-Pet Potion | **chaika_aa**:  |
-| 11:50 | **loxxaoon**: Goose (F) | **Ksenka866**: Mermicorn (FR), Goat (R), Ride-A-Pet Potion ×8 |
-| 11:50 | **anyto4ka_ss**: Great Pyrenees (MFR) | **mermaidcali2361**: Pig (FR) |
-| 11:50 | **XGeorge_officialX**: Corn Doggo (MFR), Vanilla Penguin (MFR), Royal Corgi (MFR), Chipmunk (MFR), Squid (MFR) | **DANIELLAASHTAR**: Evil Unicorn (FR) |
-| 11:50 | **harllini**: Chestnut Glyptodon (M), Jacobin Pigeon (M) | **q4uxa**: Ride-A-Pet Potion |
-| 11:50 | **marketkaaa_11**: Crystal Egg ×18 | **jagarelsa2007**: Ride-A-Pet Potion |
-| 11:50 | **ledydeath4657**: Hooray ×4 | **Flomyth**: Ride-A-Pet Potion |
-| 11:50 | **cutebunnv**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **gothicklover**: Maine Coon (MFR) |
-| 11:50 | **Poltarashka9872**: Burger Bear (M) | **NummieNummiegirl**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 |
-| 11:50 | **Martinotschka**: Cow (FR), Kangaroo (FR), Shark Puppy, Sugar Glider (R), Caterpillar (R), Elephant (FR), Munchkin Cat (R), Pet Handler Pro Certificate ×4, Fly-A-Pet Potion, Ride-A-Pet Potion | **divineproblem**: Crow (FR) |
-| 11:50 | **Diec19Nuevec**: Ride-A-Pet Potion ×12 | **ashot2oo**: Aurelicorn |
-| 11:50 | **Siren_AriaBlaze**: Ride-A-Pet Potion | **lovesforkelly**: Ice Queen Mega Neon Paint |
-| 11:50 | **Blueskii987**: Retired Egg ×2 | **wxnsz_11**: Pom Pom Lemming |
-| 11:50 | **yusri297**: Pupcicle ×3 | **nothingtossbd367**: Ride-A-Pet Potion |
+| 12:01 | **Hasiiiiiiiiiiiii**: Chocolate Dutch Guinea Pig (NFR) | **liavril**: Chocolate Dutch Guinea Pig (N), Ride-A-Pet Potion |
+| 12:01 | **Skott165**: Dalmatian (R), Ride-A-Pet Potion | **AnitaGame08**: Dalmatian (FR) |
+| 12:01 | **ashypashiee**: Copycat, Cheetah, Ginger Cat (M), Reindeer, Lynx, Panda, Chameleon, Black Panther | **grijfe8r**: Werewolf (R) |
+| 12:01 | **santixz112**: Alpaca (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **piyal2piyul**: Strawberry Shortcake Bat Dragon (FR) |
+| 12:01 | **11Anime_Love1**: Strawberry Hatchlings (R) | **DeMoV77**: Frostbite Bear (FR) |
+| 12:01 | **amvggtrades24**: Water Rabbit | **kittykatloverrr1**: Cake Friend |
+| 12:01 | **marketkaaa_11**: Crystal Egg ×18 | **jagarelsa2007**: Ride-A-Pet Potion |
+| 12:01 | **cutielavv**: Owlbear (NFR), English Sheepdog (MFR), Llama (NFR), Castle Hermit Crab (MFR), Strawberry Hatchlings, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5, Pet Handler Pro Certificate ×5 | **Fix00_5**: Cow (NFR) |
+| 12:01 | **caehoon**: Christmas Pudding Pup (NR) | **Isle_8989**: Aurelicorn (FR) |
+| 12:01 | **Ctzy_naa**: Lebkuchilla, Tuxedo Cat | **0WIght0**: Frostclaw (N) |
+| 12:01 | **Tanay_789**: Aurelicorn (R) | **TT1doRAs**: Strawberry Hatchlings (FR), Fly-A-Pet Potion |
+| 12:01 | **stasplay9074**: Ride-A-Pet Potion | **flower_tentacle**: Crystal Egg ×18 |
+| 12:01 | **myAccountKLASSHO_MHE**: Arctic Fox | **qxoqixi**: Pink Cat (R), Ride-A-Pet Potion ×3 |
+| 12:01 | **jagarelsa2007**: Ride-A-Pet Potion | **flower_tentacle**: Crystal Egg ×18 |
+| 12:01 | **Isle_8989**: Irish Water Spaniel (NFR), Blue Ringed Octopus (MR) | **KiraChalaya**: Alpaca (R) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
