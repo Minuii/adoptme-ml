@@ -86,12 +86,13 @@ th .dim { text-transform: none; font-weight: 400; } .help summary { cursor: poin
 [aria-disabled=true] { opacity: .4; pointer-events: none; }
 /* F / R / N / M, colors from elvebredd.com */
 .frnm { display: flex; gap: 6px; }
-.tog { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line); background: var(--panel); color: var(--muted); font-weight: 800; cursor: pointer; padding: 0; }
+.tog { width: 36px; height: 36px; border-radius: 50%; border: 0; background: var(--hover); color: var(--muted); font-weight: 800; cursor: pointer; padding: 0; }
+#frnmSlot .frnm { justify-content: center; align-items: center; height: 40px; }
 .tog:hover { color: var(--fg); }
-.tog[aria-pressed=true], .bdg { color: #fff; border-color: transparent; text-shadow: 0 1px 1px rgba(0,0,0,.35); }
-.tog-f[aria-pressed=true], .bdg.f { background: linear-gradient(135deg, #8ecae8, #2f98cc 50%, #0086c8); }
-.tog-r[aria-pressed=true], .bdg.r { background: linear-gradient(135deg, #ffc5dc, #ed2c79 50%, #ff0065); }
-.tog-n[aria-pressed=true], .bdg.n { background: linear-gradient(135deg, #c1ff6e, #8cc63f 50%, #13720b); }
+.tog[aria-pressed=true], .bdg { color: #fff; text-shadow: 0 1px 1px rgba(0,0,0,.35); }
+.tog-f[aria-pressed=true], .bdg.f { background: linear-gradient(135deg, #4db0e0, #2f98cc 50%, #0086c8); }
+.tog-r[aria-pressed=true], .bdg.r { background: linear-gradient(135deg, #ff6fa8, #ed2c79 50%, #ff0065); }
+.tog-n[aria-pressed=true], .bdg.n { background: linear-gradient(135deg, #a3dc55, #8cc63f 50%, #13720b); }
 .tog-m[aria-pressed=true], .bdg.m { background: linear-gradient(135deg, #bb50fd, #4503c6 50%, #511cb6); }
 .badges { display: inline-flex; gap: 4px; vertical-align: middle; margin-left: 8px; }
 .rise .badges, .chip .badges, .ag .badges, .itemname .badges { margin-left: 0; }  /* these already space their parts */
@@ -403,7 +404,7 @@ footer a { color: var(--muted); }
       <label class="field grow"><span class="label">Search</span><input id="q" class="input" type="search" placeholder="Item name" autocomplete="off"></label>
       <div class="field"><span class="label">Value list</span><div class="seg" data-key="src" role="group" aria-label="List">
         <button data-v="both">Both</button><button data-v="A">amvgg</button><button data-v="E">Elvebredd</button></div></div>
-      <div class="field pet-only"><span class="label">Fly, Ride, Neon, Mega</span><div id="frnmSlot"></div></div>
+      <div class="field pet-only"><div id="frnmSlot"></div></div>
       <label class="field"><span class="label">Category</span><select id="cat"></select></label>
       <label class="field"><span class="label">Rarity</span><select id="rar"><option value="">Any</option><option>common</option><option>uncommon</option><option>rare</option><option>ultra rare</option><option>legendary</option></select></label>
       <label class="field"><span class="label">amvgg demand</span><select id="dem"><option value="">Any</option><option>High</option><option>Medium</option><option>Low</option></select></label>
@@ -1040,7 +1041,7 @@ async function drawRise() {
     h("ol", {}, show.map((r, i) => h("li", { tabindex: 0, role: "link", title: `${keyTxt(r.it, r.k)} ${r.it.name}: ${pctOf(F, r.p, `a ${word} of ${flat}% or more`)} in ${days} days`,
         onclick: () => go(r), onkeydown: e => { if (e.key === "Enter") go(r); } },
       h("span", { class: "rk" }, i + 1), icon(r.it) || h("span"),
-      h("span", { class: "nm" }, h("b", {}, r.it.name), h("span", { class: "sub" }, r.k === "r-np" ? "No potion" : bdgs(badgeTags(r.k)),
+      h("span", { class: "nm" }, h("b", {}, r.it.name), h("span", { class: "sub" }, r.k === "r-np" ? "No potion," : bdgs(badgeTags(r.k)),
         r.it.E[r.k] != null ? ` worth ${fmt(r.it.E[r.k])}` : "")),
       h("span", { class: "pct", style: `color:${col}` }, pc(r.p)),
       h("span", { class: "bar" }, h("i", { style: `width:${100 * r.p}%;background:${col}` }))))),
@@ -2079,7 +2080,7 @@ function wantedRow(r, i) {
       h("div", { class: "dim" }, pet ? keyTxt(r.it, r.k) : r.it.cat)),
     srcs.map(s => h("td", { class: "num" }, h("b", {}, r.by[s][1].toLocaleString()), h("span", { class: "dim" }, " / " + r.by[s][0].toLocaleString()))),
     h("td", { class: "hide-sm", style: "min-width:120px" }, tot ? h("div", { class: "meter", title: `${r.want} want it, ${r.off} offer it` },
-      h("i", { style: `width:${100 * r.wS / tot}%;background:var(--up)` }), h("i", { style: `width:${100 * r.oS / tot}%;background:var(--muted)` })) : null));
+      h("i", { style: `width:${100 * r.wS / tot}%;background:var(--up)` }), h("i", { style: `width:${100 * r.oS / tot}%;background:var(--down)` })) : null));
 }
 async function drawWanted(reset = true) {
   if (!ACT) {
@@ -2091,7 +2092,7 @@ async function drawWanted(reset = true) {
     wShown = 0; wCurrent = wantedRows();
     $("#wtbl").replaceChildren(h("thead", {}, h("tr", {}, h("th", { class: "num" }, "#"), h("th", { class: "icocell" }), h("th", {}, "Item"),
       srcs.map(s => h("th", { class: "num" }, SRC[s], h("div", { class: "dim" }, "want it / offer it"))),
-      h("th", { class: "hide-sm", title: "Green: people who want it. Grey: people who offer it." }, "Want it (green) or offer it (grey)"))), h("tbody"));
+      h("th", { class: "hide-sm", title: "How often people want it, next to how often they offer it" }, h("span", { style: "color:var(--up)" }, "Want it"), " or ", h("span", { style: "color:var(--down)" }, "offer it")))), h("tbody"));
   }
   const next = wCurrent.slice(wShown, wShown + PAGE);
   $("#wtbl").tBodies[0].append(...next.map((r, i) => wantedRow(r, wShown + i)));
