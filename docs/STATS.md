@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 20:26 UTC by the scrape workflow._
+_Updated 2026-12-26 20:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 20:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 94,495 | 2026-12-26T20:26 |
-| elve | 46 | 107,000 | 2026-12-26T20:25 |
+| amvgg | 46 | 94,669 | 2026-12-26T20:31 |
+| elve | 46 | 107,072 | 2026-12-26T20:31 |
 
-## AMVGG completed trades: 229,203 total
+## AMVGG completed trades: 229,226 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 5,298 |
+| 2026-12-26 | 5,321 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 20:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:26 | **amiaaaa20**: Cow (FR) | **missbubblegumpop_3**: Aurelicorn ×4 |
-| 20:26 | **holewy75**: Snowy Cookie ×15 | **Burnin_Nick**: Ride-A-Pet Potion |
-| 20:26 | **BeefRash**: Elephant (MFR), Cow (FR), Cow (R) | **2009Hermoine**: Cow (MFR) |
-| 20:26 | **lovealleycats**: Bready Necklace | **piskagriz_011**: Ride-A-Pet Potion |
-| 20:26 | **doksiad0or**: Siamese Cat (MFR) | **sleepy_s0ren**: Balloon Unicorn (FR) |
-| 20:26 | **TinyBunnyhere**: Ride-A-Pet Potion | **Jansel1500**: Sakura Spirit Sticker ×9, Cherry Blossom Flower Sticker ×9 |
-| 20:26 | **thecutecatma3**: Sakura Spirit Sticker, Cherry Blossom Flower Sticker ×7, Cherry Blossom Tree Sticker ×5, Soulfire Animated Sticker, Christmas Dog Sticker ×2, Sledding Penguin Sticker | **TinyBunnyhere**: Ride-A-Pet Potion |
-| 20:26 | **adorqsflaurie**: Peachick (MFR) | **mylolovescats**: Hamster (MFR) |
-| 20:26 | **TinyBunnyhere**: Ride-A-Pet Potion | **meeeeowey2**: Easter Bunny Plush, Balloon Unicorn Sticker |
-| 20:26 | **anielisangel123**: Candy Hare | **1LYARIYAXO**: German Shepherd |
-| 20:26 | **obv1crocsinn**: Peppermint Penguin (FR), Arctic Fox (NFR), Fly-A-Pet Potion | **lordsmobile104**: Siamese Cat (NFR) |
-| 20:26 | **jauzyp**: Peppermint Penguin | **qxoqixi**: Kangaroo (R), Arctic Fox (R), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 20:26 | **nickiminjajshart**: Snowshoe Hare (M), Ride-A-Pet Potion ×2, Round Fallow Deer Sticker | **mwental4ling**: Snowshoe Hare (MFR) |
-| 20:26 | **rimas77713**: Pain au Chat (N) | **dumme_kiwi**: Pain au Chat ×6 |
-| 20:26 | **dieforthelasttime**: Yeti (MFR), Cuddly Candle | **Ad0ptm3_g1ve**: Peach Owl (MR) |
+| 20:31 | **j2941s**: Ride-A-Pet Potion ×4, Snowshoe Hare (N) | **TinyBunnyhere**: Easter Bunny (MFR) |
+| 20:31 | **Milachkalplp**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings | **minchik1n**: Arctic Reindeer (FR) |
+| 20:31 | **secretsofyakushima**: Jeff's Nametag, Bready Necklace ×2, Alien Eyes Hat, Sailor Cap, Copter Hat, Burger Boots ×2, Strawberry Shortcake Bow, Mule Baskets | **mariskibidi6767**: Ride-A-Pet Potion ×11 |
+| 20:31 | **ferrofl7**: Praying Mantis, Ghost Chick, Spider Crab, Partridge, Arctic Hare, Chihuahua, Snowy Walrus | **themudwizard**: Ride-A-Pet Potion |
+| 20:31 | **ferrofl7**: Golden Jaguar, Partridge, Zodiac Minion Chick, Angelic Mistletroll | **themudwizard**: Ride-A-Pet Potion |
+| 20:31 | **Dalduka**: Turtle (FR), Fly-A-Pet Potion ×6 | **Mary_Jullyy**: Cow (FR) |
+| 20:31 | **jboonw**: Bee (R), Red Squirrel (R), Sabertooth (R), Starfish (R), Angus Cow (N), Bunny (R), Zebra (N) | **Panci_Terbang33**: Ride-A-Pet Potion ×2 |
+| 20:31 | **AugustTrading2025**: Jellyfish | **Panci_Terbang33**: Aurelicorn, Ride-A-Pet Potion |
+| 20:31 | **yReehxz**: Great Pyrenees (N) | **Panci_Terbang33**: Ride-A-Pet Potion ×2 |
+| 20:31 | **murrrsix**: Fly-A-Pet Potion ×4 | **Brok3n_Clocks**: Strawberry Hatchlings |
+| 20:31 | **Secondcutestcatever**: Burger Bear (N) | **qtsxblings**: Fly-A-Pet Potion ×2 |
+| 20:31 | **Secondcutestcatever**: Rainbow Maker | **nucIearseasonss**: 2022 Birthday Party Hat, 2022 Birthday Cupcake Shoes, 2022 Birthday Party Horn, Shark Puppy (R), Toaster Hat |
+| 20:31 | **ezgizemfan23**: Balloon Unicorn (FR), Hot Doggo (FR), Mini Pig, Sugar Glider (FR), Goose (FR), Strawberry Hatchlings (FR) | **superawesome0528**: Sugar Glider (MFR) |
+| 20:31 | **JacobeanLifestyle**: Goose (R), Goose, Golden Hamster (MFR) | **LilButterfliesShine**: Cryptid (FR) |
+| 20:31 | **Azamiscrt**: Tiny Whiskerpips ×6 | **themudwizard**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
