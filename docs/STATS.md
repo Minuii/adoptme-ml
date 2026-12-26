@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-25 23:56 UTC by the scrape workflow._
+_Updated 2026-12-26 00:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,13 +13,14 @@ _Updated 2026-12-25 23:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 45 | 100,673 | 2026-12-25T23:55 |
-| elve | 45 | 114,279 | 2026-12-25T23:55 |
+| amvgg | 46 | 50,853 | 2026-12-26T00:01 |
+| elve | 46 | 57,147 | 2026-12-26T00:01 |
 
-## AMVGG completed trades: 223,905 total
+## AMVGG completed trades: 223,908 total
 
 | Day (UTC) | Trades |
 |---|---|
+| 2026-12-26 | 3 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -33,12 +34,14 @@ _Updated 2026-12-25 23:56 UTC by the scrape workflow._
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
 | 2026-12-13 | 6,935 |
-| 2026-12-12 | 6,652 |
 
 ### Latest 15
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:01 | **Splinkosaurus**: Arctic Fox, Ride-A-Pet Potion | **4cosha**: Aurelicorn |
+| 00:01 | **EMPRAYY**: Scarlet Butterfly (MR) | **4cosha**: Spring Bunny Hood |
+| 00:01 | **uck1ce**: Snowy Walrus ×18 | **mociiiiiihayhay**: Ride-A-Pet Potion |
 | 23:55 | **LolAmelia66**: Goose (R), Alpaca, 2022 Birthday Cake, Rain Cloud Hat, Christmas Pudding Pup ×2 | **galaxy_moonster**: Alpaca (NFR) |
 | 23:55 | **LIKAN_0410**: Peppermint Penguin, Kangaroo (FR), Munchkin Cat, Fallow Deer, Strawberry Shortcake Bat Dragon Backpack, Ride-A-Pet Potion ×2 | **Adoptmestocks3000**: Rainbow Maker |
 | 23:55 | **maymaycat64**: Boohoo (M), Hooray (M), Platypus, Shark (FR), Magic House Door | **Hare_xyz**: Aurelicorn |
@@ -51,9 +54,6 @@ _Updated 2026-12-25 23:56 UTC by the scrape workflow._
 | 23:55 | **Nanaosaki176**: Ride-A-Pet Potion | **lavenexx_xx**: Back Taco, Pink Instant Camera |
 | 23:55 | **damiris_32**: Rainbow Maker ×2, Dragonfruit Fox (N) | **NeroNdodo**: Elephant (MFR) |
 | 23:55 | **Straightxvibezz**: Jekyll Hydra (R), Werewolf (R), Werewolf, Turtle, Unicorn Horn, 2022 Birthday Party Horn, Kangaroo (FR), Swan | **NeroNdodo**: Crow (FR) |
-| 23:55 | **wwexank**: Aurelicorn (R), Aurelicorn, Fly-A-Pet Potion ×12 | **Fazaliauwu**: Strawberry Shortcake Bat Dragon (FR) |
-| 23:55 | **Mya_strawberryz**: Ride-A-Pet Potion ×2 | **marketkaaa_11**: Pain au Chat ×12 |
-| 23:51 | **p00lzen08**: Crystal Egg ×18 | **Ming_rm**: Zombie Wolf |
 
 ## Elvebredd value changes: 66,620 since 2023-09-16
 
