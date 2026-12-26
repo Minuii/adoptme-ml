@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 03:11 UTC by the scrape workflow._
+_Updated 2026-12-26 03:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 03:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 58,069 | 2026-12-26T03:11 |
-| elve | 46 | 64,896 | 2026-12-26T03:10 |
+| amvgg | 46 | 58,236 | 2026-12-26T03:15 |
+| elve | 46 | 64,927 | 2026-12-26T03:16 |
 
-## AMVGG completed trades: 224,606 total
+## AMVGG completed trades: 224,635 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 701 |
+| 2026-12-26 | 730 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 03:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:11 | **Shynisocool**: Ride-A-Pet Potion | **TinyBunnyhere**: Paint Sealer ×18 |
-| 03:11 | **TinyBunnyhere**: Ride-A-Pet Potion ×13, Balloon Dog | **02_Hxl**: Shark Puppy (FR) |
-| 03:11 | **marketkaaa_11**: Chihuahua ×11 | **cotte_czs**: Ride-A-Pet Potion ×2 |
-| 03:11 | **not_bety1**: Crystal Egg ×18 | **Pugfan947**: Ride-A-Pet Potion |
-| 03:11 | **williamn14**: Dalmatian (FR), Fairy Bat Dragon (FR), Strawberry Tortle (R) | **Ananananmeme**: Cryptid (FR) |
-| 03:11 | **Vasilisa_srt**: Crow (R), Cow (R), Turtle (FR), Kangaroo (FR), Albino Monkey, Lion (R), Shark Puppy, Pig (R), Arctic Fox (FR), Strawberry Hatchlings, Husky (NFR), Many Mackerel (R), Copycat, Spring Bunny Hood, Jester Dragon | **minho0593**: Crow (NFR) |
-| 03:11 | **Elal2932**: Frost Dragon (FR), Owl (FR), Parrot (FR), Crow, Emperor Gorilla (FR) | **minho0593**: Bat Dragon (FR) |
-| 03:11 | **xXhell0kittyl0verXx6**: Butter Knife, Ghost Kitty Backpack | **Echo_isathome**: Ride-A-Pet Potion |
-| 03:06 | **Charlottesstxr**: Dango Penguins | **alt_izzynumberone**: Tiny Whiskerpips ×8 |
-| 03:06 | **Marilynbrandt662**: Bunny Swirl (MR), Flaming Fox | **hunterwarrior378**: Aurelicorn |
-| 03:06 | **desiredcupcakee**: Aurelicorn ×11 | **piripitiflautica2309**: Cabbit (FR) ×2, Alpaca (R) |
-| 03:06 | **is_Hector**: Snowy Cookie ×8 | **mada_thz**: Ride-A-Pet Potion |
-| 03:06 | **mada_thz**: Ride-A-Pet Potion ×2 | **EmiXMisty**: Snowy Fox ×3, Snowy Cookie ×5 |
-| 03:06 | **Twehx**: Jellyfish (NR), Jellyfish (N), Grim Dragon ×4, Cabbit | **L_person21**: Grim Dragon (MFR) |
-| 03:06 | **danyypizza121**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion | **Mary_Biscuit**: Snow Monkey (NR) |
+| 03:15 | **0FILIP08**: Crystal Egg ×9 | **A1DENSTR0P1C**: Ride-A-Pet Potion |
+| 03:15 | **mitskiixmywakix**: Rain Boots | **dnaiisturn**: Fly-A-Pet Potion |
+| 03:15 | **justacute_girl26**: Crystal Egg ×18 | **A1DENSTR0P1C**: Ride-A-Pet Potion |
+| 03:15 | **PugpunterZev**: Cow (NFR) ×2, Cow (FR), 2022 Birthday Confetti Cannon | **jArYnAa**: Owl (FR) |
+| 03:15 | **PugpunterZev**: Cow (NFR) ×2, Cow (FR), 2022 Birthday Party Horn | **jArYnAa**: Owl (FR) |
+| 03:15 | **ContentOtter9075**: Castle Hermit Crab (MFR), Kitty Bat (MFR), Happy Duckling (MFR) | **XzB3arL3Synth7zX1088**: Cerberus (MFR) |
+| 03:15 | **Lasagnalover391**: Crystal Egg ×18 | **nika_dfs2**: Ride-A-Pet Potion |
+| 03:15 | **Marilynbrandt662**: Royal Palace Spaniel (NR), Bunny Swirl (N), Great Pyrenees (N) ×2, Ride-A-Pet Potion, Quokka (N) | **hunterwarrior378**: Aurelicorn |
+| 03:15 | **Marilynbrandt662**: Nessie, Meerkat, Jester Dragon | **hunterwarrior378**: Aurelicorn |
+| 03:15 | **fourmissedcalIs**: Munchkin Cat, Fly-A-Pet Potion ×6 | **Paipapaprapaa**: Amami Rabbit (MFR) |
+| 03:15 | **lemcnix**: Alpaca (MFR), Pancake Stack | **kaylamicmi**: Candyfloss Chick (MFR), Rainbow Maker, Albino Monkey (NFR) |
+| 03:15 | **iccsk_y**: Giraffe (NFR) | **electrolytia**: Shadow Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Parrot (FR) |
+| 03:15 | **24tyra**: Cryptid (NFR), Double Stroller | **Uni11corn90**: Cryptid (N) |
+| 03:15 | **RESTRlCTI0N**: Tri-horned Treehopper (R) | **Alyssaok_2000**: Ride-A-Pet Potion ×5 |
+| 03:15 | **Jossxh71**: Holly Moth (M) | **jaundita23**: Tiny Whiskerpips ×5 |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
