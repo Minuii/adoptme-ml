@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 08:31 UTC by the scrape workflow._
+_Updated 2026-12-26 08:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 08:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 69,141 | 2026-12-26T08:30 |
-| elve | 46 | 77,070 | 2026-12-26T08:31 |
+| amvgg | 46 | 69,475 | 2026-12-26T08:41 |
+| elve | 46 | 77,630 | 2026-12-26T08:40 |
 
-## AMVGG completed trades: 225,652 total
+## AMVGG completed trades: 225,689 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,747 |
+| 2026-12-26 | 1,784 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 08:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:30 | **ppp82683**: Aurelicorn (R) | **mycatmauzerfan**: Strawberry Hatchlings (FR), Fly-A-Pet Potion |
-| 08:30 | **skyeeeeeeeee_999**: Turtle (NFR) | **cubsheen**: Aurelicorn ×5 |
-| 08:30 | **Andres_agent**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **agyhxttrxp3**: Strawberry Hatchlings |
-| 08:26 | **FruityChristine**: Strawberry Hatchlings, Fly-A-Pet Potion, Ride-A-Pet Potion, Eco Brown Earth-Wizard Hat | **itz_smurf1k**: Aurelicorn |
-| 08:26 | **Ww_ded123**: Burger Bear, Chihuahua, Mrs. Whiskerpips | **skibidiswag85**: Ride-A-Pet Potion |
-| 08:26 | **asxi_dtm**: Strawberry Shortcake Bat Dragon (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **SmallestMascot**: Goose (NFR) |
-| 08:26 | **vincecarlthe1**: Turtle (FR) | **Zhykpererostushhu**: Fly-A-Pet Potion ×14, Ride-A-Pet Potion |
-| 08:26 | **Megumi_hanabi**: Aurelicorn ×2 | **dagam78**: Munchkin Cat ×2 |
-| 08:26 | **ikeumw**: Candicorn (FR), Strawberry Tortle (FR), Ride-A-Pet Potion | **15crisnel**: Halo |
-| 08:26 | **Hell0_kitty7v7xd**: Strawberry Hatchlings (FR) | **Pau531**: Arctic Fox (FR) |
-| 08:26 | **AceByteArrow3080**: Pet Handler Pro Certificate ×2 | **AlphadMChaseeMZ00m**: Ride-A-Pet Potion ×4 |
-| 08:26 | **minchik1n**: Kangaroo (FR), Fly-A-Pet Potion | **FiresMiress**: Unicorn Horn |
-| 08:26 | **Brixer_Holder**: Pain au Chat ×13 | **super_dishik**: Ride-A-Pet Potion ×2 |
-| 08:21 | **Waykon_72j**: Deinonychus (MFR) | **Lon02lon**: Fly-A-Pet Potion, Vanilla Penguin, Ride-A-Pet Potion, Dango Penguins |
-| 08:21 | **XstrcyAlt**: Christmas Pudding House | **emci144**: Pain au Chat |
+| 08:41 | **liiylvm**: Hedgehog (NFR), Alpaca (FR), Copycat (NR), Aurelicorn ×4 | **abcdefghilovececi**: Frost Dragon (FR) |
+| 08:41 | **kolbaca091**: Ballet Swan (R) | **cHarMing_ActOr12**: Jester Dragon (R) |
+| 08:41 | **Waykon_72j**: Jester Dragon (R), Tanuki (M) | **Zhykpererostushhu**: Fly-A-Pet Potion ×4 |
+| 08:41 | **realdevreq**: Aurelicorn | **adsgottu**: Strawberry Hatchlings, Horse (NR), Skelicorn (M), Spinosaurus, Snowy Bear (M) |
+| 08:41 | **C0PHYAK**: Pig (FR) ×2, Pig (R), Red Squirrel (R), Pet Handler Pro Certificate | **progirlinst**: Cow (FR) |
+| 08:41 | **00099hh1**: Cow (FR) | **progirlinst**: Turtle (FR), Frost Fury (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 08:41 | **Tuti89975**: Aurelicorn ×2, Aurelicorn (R), Pet Handler Pro Certificate | **Siuyuiq654**: Cow (FR) |
+| 08:41 | **swa66ed**: Cow (NFR), Cabbit (R) ×2 | **sweetpinkcryptid**: Crow (FR), Ride-A-Pet Potion ×2 |
+| 08:41 | **Itz_head11**: Strawberry Tortle (FR), Ride-A-Pet Potion | **9_Aulx**: Bush Elephant (FR) |
+| 08:41 | **Ermtheworm16**: Cupid Dragon (FR), Fly-A-Pet Potion, Dragonfruit Fox | **sightcanbehere**: Aurelicorn |
+| 08:41 | **Amvgg_Amvggg**: Mini Pig (NFR), Peppermint Penguin (FR), Peppermint Penguin, Siamese Cat ×2, Lion, Cabbit (FR), Goose (FR), Chocolate Chip Bat Dragon (FR), Owlbear, Turkey, Strawberry Hatchlings | **Laktozik1**: Giraffe (FR) |
+| 08:41 | **DeepIn_YourSolace**: Arctic Hare ×4, Rock Pigeon ×3, Chickatrice, Winter Fawn, Gila Monster ×4 | **vespersil**: Ride-A-Pet Potion |
+| 08:41 | **rkdwlgh0104**: Ox (MR), Kitsune (FR), Indian Leopard (MR) | **Trawaxs**: Frost Fury (FR) |
+| 08:41 | **cya_adoptmechallange**: Fly-A-Pet Potion ×3 | **CEMEH_HOCKOB**: Unicorn (NFR) |
+| 08:41 | **renleaf090640**: Cabbit (FR), Siamese Cat, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3, Turtle (FR), Kangaroo (FR), Fairy Bat Dragon (FR) | **Kuliptori**: Giant Panda (FR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
