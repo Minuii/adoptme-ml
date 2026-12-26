@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 11:16 UTC by the scrape workflow._
+_Updated 2026-12-26 11:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 11:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 74,686 | 2026-12-26T11:15 |
-| elve | 46 | 83,713 | 2026-12-26T11:16 |
+| amvgg | 46 | 75,002 | 2026-12-26T11:26 |
+| elve | 46 | 84,240 | 2026-12-26T11:25 |
 
-## AMVGG completed trades: 226,230 total
+## AMVGG completed trades: 226,275 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 2,325 |
+| 2026-12-26 | 2,370 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 11:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:11 | **rbx_angel45**: Snowshoe Hare (N), Diamond Unicorn, Purrowl, Stray Cat Dragon, Diamond Griffin, Forest Sprite (N) | **Vyte_14**: Ride-A-Pet Potion |
-| 11:11 | **amiaaaa20**: Ride-A-Pet Potion ×10 | **Jjang_987**: Aurelicorn |
-| 11:11 | **asteryynn**: Turtle (FR), Fly-A-Pet Potion | **sereinithea**: Aurelicorn (FR) ×2 |
-| 11:11 | **cristii2015**: Mini Pig (R) | **al_isa122**: Elephant (FR), Ride-A-Pet Potion, Mermicorn (FR) |
-| 11:11 | **Ohmayui**: Dalmatian (FR), Bush Elephant (R), Ride-A-Pet Potion ×2 | **bodnarec**: Fairy Bat Dragon (NFR), Dodo (MFR) |
-| 11:11 | **lionsafeacc**: Bat Dragon (FR) | **IsraaxD007**: Giraffe (FR) ×2, Turtle (FR), Ride-A-Pet Potion ×2 |
-| 11:11 | **AILSAZDHBW**: Harp Seal, Kiwi Kiwi | **Evelina22super**: Fly-A-Pet Potion |
-| 11:11 | **HuGe_123cAt**: Flaming Fox (N), Rodeo Bull (N), Crab (N) | **floraelscent**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×2 |
-| 11:11 | **Lerixiss**: Rubber Ducky (M) ×3 | **Adop_mi03112**: Ride-A-Pet Potion |
-| 11:11 | **b1beHw4tzurnim**: Ride-A-Pet Potion ×5 | **yoylecube**: Unicorn (NFR) |
-| 11:11 | **mcdoreomcflurryy**: Peppermint Penguin (FR), Ride-A-Pet Potion, Fly-A-Pet Potion | **Nikito4ka_mm2**: Chocolate Chip Bat Dragon (FR) |
-| 11:11 | **IsraaxD007**: Goose (NFR), Crow (FR), Ride-A-Pet Potion ×3, Albino Monkey (FR) | **divineproblem**: Frost Dragon (FR) |
-| 11:11 | **ask_xelwixc**: Fly-A-Pet Potion ×2, Cabbit, Pet Handler Pro Certificate | **maksim7_2019**: Goose (FR) |
-| 11:11 | **mae_loveuwu**: Pig (FR), Frost Dragon (FR) | **TherealKongewow**: Owl (FR), Goose (R) ×2 |
-| 11:11 | **labosss782**: Irish Water Spaniel (R) | **Dolli1126**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 |
+| 11:26 | **piyal2piyul**: Alpaca (R), Ride-A-Pet Potion, Fly-A-Pet Potion | **fayeandwho**: Strawberry Shortcake Bat Dragon (FR) |
+| 11:26 | **PrincessA1496**: Ride-A-Pet Potion ×5 | **imcool123pro**: Aussie Egg |
+| 11:26 | **KatsuTatsuya**: Evil Unicorn (FR), Crow (FR), Turtle (FR) | **Imbalacka**: Frost Dragon (FR), Ride-A-Pet Potion ×2 |
+| 11:26 | **pecrylover123**: Haetyphoon ×9 | **imcool123pro**: Fly-A-Pet Potion ×9 |
+| 11:26 | **chocoladka131107**: Haetyphoon | **imcool123pro**: Lebkuchilla ×2 |
+| 11:26 | **Aslie_17**: Traveling House | **afissamuzfirah**: Ride-A-Pet Potion |
+| 11:26 | **padrequibuloy**: Grim Dragon (R) | **adoptmelover12345183**: Strawberry Tortle |
+| 11:26 | **vikab_229**: Arctic Fox (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **realacckeira8v**: Turtle (R) |
+| 11:26 | **3uneo**: Unicorn (NFR) | **divinedollieee**: Spring Bunny Hood |
+| 11:26 | **ZuzaOnlyMy**: Burning Bunny (R) | **8enjineji**: Ride-A-Pet Potion |
+| 11:26 | **nokemon456**: Arctic Fox (R), Ride-A-Pet Potion ×3 | **hiwhat043**: Munchkin Cat (R) |
+| 11:26 | **dora_004**: Latte Kitsune, Ride-A-Pet Potion, Kitty Biscuit, Clockwork Mouse (M) | **eupfdiva**: Groundhog (R) |
+| 11:26 | **PrincessA1496**: Reindeer Dragon ×15 | **xXDreamqcloudsXx**: Spring Bunny Feet |
+| 11:21 | **Samir_1782**: 2022 Birthday Party Hat, Tiny Wings, Toaster Hat, Irish Water Spaniel (R), Pancake Stack | **1bleedsparkles**: Christmas Pudding Pup (MFR) |
+| 11:21 | **00020002000200024J**: Orchid Butterfly (FR) ×2 | **BabyBacon_PoorSad**: Candicorn (MFR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
