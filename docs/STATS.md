@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-26 08:41 UTC by the scrape workflow._
+_Updated 2026-12-26 08:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-26 08:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 46 | 69,475 | 2026-12-26T08:41 |
-| elve | 46 | 77,630 | 2026-12-26T08:40 |
+| amvgg | 46 | 69,642 | 2026-12-26T08:45 |
+| elve | 46 | 77,660 | 2026-12-26T08:46 |
 
-## AMVGG completed trades: 225,689 total
+## AMVGG completed trades: 225,702 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-26 | 1,784 |
+| 2026-12-26 | 1,797 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
 | 2026-12-23 | 5,023 |
@@ -39,21 +39,21 @@ _Updated 2026-12-26 08:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:45 | **vaqxyy**: Cabbit (FR) | **cyrus1nfecting**: Aurelicorn ×4 |
+| 08:45 | **Diane6282011**: Chocolate Dutch Guinea Pig, Puptune (N), Pain au Chat (N), Ride-A-Pet Potion, Golden Jaguar | **sensntive**: Copycat |
+| 08:45 | **02_Hxl**: Aurelicorn | **CAXAROK2015052**: Arctic Fox, Ride-A-Pet Potion |
+| 08:45 | **ALT_ACOUNT785**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×9 | **camilaa7920**: Jellyfish (FR) |
+| 08:45 | **cya_adoptmechallange**: Ride-A-Pet Potion ×6 | **dunllx**: Unicorn (NFR) |
+| 08:45 | **Traii237**: Tiny Whiskerpips ×2 | **Flaming_aquas**: Snow Globe Box ×8 |
+| 08:45 | **RMargorita**: Pinkypillar, Muskrat, Gingerbread Friend, Teddy Bear Friend, Red Panda, Shiba Inu, Ground Sloth, Tarantula, Red Cardinal, Kirin, Persian Cat, Triceratops, Lunar White Tiger, Halloween White Mummy Cat, Emu, Woolly Mammoth, Wyvern, Lunar Ox | **vespersil**: Ride-A-Pet Potion |
+| 08:45 | **cya_adoptmechallange**: Ride-A-Pet Potion ×6 | **La_danonee**: Unicorn (NFR) |
+| 08:45 | **Hel_a1na**: Polar Bear (NFR), Giant Anteater (R), Ride-A-Pet Potion | **Dilnoz177**: Rain Cloud Hat |
+| 08:45 | **Jjang_987**: Haetae (FR) | **Clxntneau1**: Aurelicorn (FR), Aurelicorn ×8 |
+| 08:45 | **Snow132002**: Mythic Egg ×2 | **kunneshc**: Ride-A-Pet Potion |
+| 08:45 | **ccdbgt1**: Fly-A-Pet Potion | **adorbsxmozzi**: Flaming Fox |
+| 08:45 | **Amvgg_Amvggg**: Dango Penguins | **mycenlia**: Ride-A-Pet Potion ×2 |
 | 08:41 | **liiylvm**: Hedgehog (NFR), Alpaca (FR), Copycat (NR), Aurelicorn ×4 | **abcdefghilovececi**: Frost Dragon (FR) |
 | 08:41 | **kolbaca091**: Ballet Swan (R) | **cHarMing_ActOr12**: Jester Dragon (R) |
-| 08:41 | **Waykon_72j**: Jester Dragon (R), Tanuki (M) | **Zhykpererostushhu**: Fly-A-Pet Potion ×4 |
-| 08:41 | **realdevreq**: Aurelicorn | **adsgottu**: Strawberry Hatchlings, Horse (NR), Skelicorn (M), Spinosaurus, Snowy Bear (M) |
-| 08:41 | **C0PHYAK**: Pig (FR) ×2, Pig (R), Red Squirrel (R), Pet Handler Pro Certificate | **progirlinst**: Cow (FR) |
-| 08:41 | **00099hh1**: Cow (FR) | **progirlinst**: Turtle (FR), Frost Fury (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 08:41 | **Tuti89975**: Aurelicorn ×2, Aurelicorn (R), Pet Handler Pro Certificate | **Siuyuiq654**: Cow (FR) |
-| 08:41 | **swa66ed**: Cow (NFR), Cabbit (R) ×2 | **sweetpinkcryptid**: Crow (FR), Ride-A-Pet Potion ×2 |
-| 08:41 | **Itz_head11**: Strawberry Tortle (FR), Ride-A-Pet Potion | **9_Aulx**: Bush Elephant (FR) |
-| 08:41 | **Ermtheworm16**: Cupid Dragon (FR), Fly-A-Pet Potion, Dragonfruit Fox | **sightcanbehere**: Aurelicorn |
-| 08:41 | **Amvgg_Amvggg**: Mini Pig (NFR), Peppermint Penguin (FR), Peppermint Penguin, Siamese Cat ×2, Lion, Cabbit (FR), Goose (FR), Chocolate Chip Bat Dragon (FR), Owlbear, Turkey, Strawberry Hatchlings | **Laktozik1**: Giraffe (FR) |
-| 08:41 | **DeepIn_YourSolace**: Arctic Hare ×4, Rock Pigeon ×3, Chickatrice, Winter Fawn, Gila Monster ×4 | **vespersil**: Ride-A-Pet Potion |
-| 08:41 | **rkdwlgh0104**: Ox (MR), Kitsune (FR), Indian Leopard (MR) | **Trawaxs**: Frost Fury (FR) |
-| 08:41 | **cya_adoptmechallange**: Fly-A-Pet Potion ×3 | **CEMEH_HOCKOB**: Unicorn (NFR) |
-| 08:41 | **renleaf090640**: Cabbit (FR), Siamese Cat, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3, Turtle (FR), Kangaroo (FR), Fairy Bat Dragon (FR) | **Kuliptori**: Giant Panda (FR) |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
