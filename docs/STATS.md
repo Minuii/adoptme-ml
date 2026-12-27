@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 04:11 UTC by the scrape workflow._
+_Updated 2026-12-27 04:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 04:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 60,296 | 2026-12-27T04:11 |
-| elve | 47 | 69,670 | 2026-12-27T04:10 |
+| amvgg | 47 | 60,446 | 2026-12-27T04:16 |
+| elve | 47 | 69,709 | 2026-12-27T04:16 |
 
-## AMVGG completed trades: 231,031 total
+## AMVGG completed trades: 231,053 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 835 |
+| 2026-12-27 | 857 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 04:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:11 | **Lapiseroch2**: Latte Kitsune (MFR), Ice Cream Hermit Crab (MFR), Alley Cat (MFR), Fly-A-Pet Potion ×5, Pet Handler Pro Certificate ×2 | **kokoliam17**: Candicorn (MFR) |
-| 04:11 | **idktobehonestkj**: Pain au Chat ×18 | **blessedconnections**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 04:11 | **iscarielle**: Crystal Egg ×18 | **kitty_303303303**: Ride-A-Pet Potion |
-| 04:11 | **Iambeast7756**: California Condor (M) ×12 | **ameyyass**: Fly-A-Pet Potion ×2 |
-| 04:11 | **apprehensing**: Gaelic Fae (MFR), Kangaroo (NFR) | **marchthenewest**: Silverback Gorilla (MFR) |
-| 04:11 | **ameyyass**: Ride-A-Pet Potion ×2 | **pao_gard**: Tealwood Monster (M) |
-| 04:11 | **2000sidol**: Elephant (R), Copter Hat, Shadow Aura | **Celestelikespizza**: Christmas Egg |
-| 04:11 | **2000sidol**: Bush Elephant (R), Pumpkin Carriage | **L_person21**: Bush Elephant |
-| 04:11 | **mxruth01**: Ride-A-Pet Potion ×4, Crystal Egg ×14 | **memes_arereal378**: Aussie Egg |
-| 04:11 | **Iambeast7756**: Waffle Wyrm (M) | **ameyyass**: Fly-A-Pet Potion |
-| 04:11 | **2000sidol**: Nautilus, Irish Elk ×3, Amami Rabbit | **Bow_trader**: Soulfire Animated Sticker ×9 |
-| 04:11 | **Sachinyopagodna**: Robot ×4 | **dondron399**: Retired Egg ×3 |
-| 04:11 | **Alissa_lovely90**: Panda (MFR) | **juliszxy**: Strawberry Hatchlings, Panda (NR), Lebkuchilla (N) |
-| 04:11 | **nafilow**: Dalmatian (FR) | **LEACHE5**: Aurelicorn ×6 |
-| 04:11 | **luvlyful**: Cow (NFR), Dalmatian (FR), Reindeer (NR), Unicorn (MR) | **adoptmetrades2626**: Candicorn (MFR) |
+| 04:16 | **xHearts_Forevaax**: Snowshoe Hare (N) | **Komoboko_8**: Bunny ×14 |
+| 04:16 | **lvrsiim**: Strawberry Hatchlings, Ride-A-Pet Potion ×3 | **TuAmigo137**: Aurelicorn |
+| 04:16 | **SLAYYYYY_4527**: Strawberry Hatchlings ×2, Pupcicle | **sleepysyamz**: Candicorn (R) |
+| 04:16 | **iixfxdinq_rxses**: Haetyphoon | **jus4trading**: Lebkuchilla ×2 |
+| 04:16 | **snowlyprince**: Fallow Deer (NR), Lebkuchilla (N), Strawberry Hatchlings (FR), Hamster (N), Chocolate Dutch Guinea Pig, Aurelicorn (FR) | **stxrssemma**: Cabbit |
+| 04:16 | **nnoixz**: Pain au Chat ×11 | **aguamexicana9**: Fly-A-Pet Potion |
+| 04:16 | **WHOISY4NAA**: Fly-A-Pet Potion ×4 | **menjivarm**: Chihuahua (MFR) |
+| 04:16 | **wskdaks**: Cow (FR) | **sweetpinkcryptid**: Siamese Cat (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×7 |
+| 04:16 | **LightningMcken**: Unicorn Horn, Polar Bear (MFR) | **lluevex**: Candyfloss Chick (NFR) |
+| 04:16 | **Mrcatsyz**: Cow, Pig (NR), Arctic Fox (R), Arctic Fox ×2, Frost Fury (FR) ×2, Harp Seal (R), Ride-A-Pet Potion ×4 | **JAJAJAN9199**: Goose (NFR) |
+| 04:16 | **knaf_198**: Arctic Fox (R), Pupcicle | **X14_xiaa**: Tortoiseshell Guinea Pig (R), Chocolate Dutch Guinea Pig |
+| 04:16 | **butterfly46butter**: Lebkuchilla (N) ×2, Lebkuchilla ×8 | **RzX_Rainyy**: Candicorn (R) |
+| 04:16 | **q_culvs**: Vanilla Penguin (MFR), Apple Owl (MFR), English Sheepdog (MFR) | **AMELIESFABXO**: Great Pyrenees (MFR), Mini Schnauzer (MFR), Happy Duckling (MFR), Pretty Pony (MFR) |
+| 04:16 | **jasminesep16**: Alley Cat (MFR), Chocolate Dutch Guinea Pig (MFR), Black Springer Spaniel (MR), Burger Bear (MFR), Snowball Pet (MR), Great Pyrenees (MR), Pupcake (MR), Blue Ringed Octopus (MR), Red Fox (MFR), Binturong (NR), Majestic Pony | **Tal_Kazman**: Crow (FR) |
+| 04:16 | **B0BSPREPPYL1FE**: Dalmatian (FR), Polar Bear (NR), Momma Moose (MR), Irish Water Spaniel (FR), Irish Water Spaniel, Tortuga de la Isla (R), Goat, Hamster (MFR), Panda (N) | **ItzEvelinchik**: Turtle (MFR) |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
