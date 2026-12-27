@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 17:01 UTC by the scrape workflow._
+_Updated 2026-12-27 17:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 17:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 87,141 | 2026-12-27T17:01 |
-| elve | 47 | 100,132 | 2026-12-27T17:01 |
+| amvgg | 47 | 87,467 | 2026-12-27T17:11 |
+| elve | 47 | 100,698 | 2026-12-27T17:10 |
 
-## AMVGG completed trades: 234,173 total
+## AMVGG completed trades: 234,227 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 3,977 |
+| 2026-12-27 | 4,031 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 17:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:01 | **naxnczyyy555**: Fly-A-Pet Potion, Pet Handler Pro Certificate | **TheRataYTQueso2**: Santa Hat |
-| 17:01 | **cookieuxblox**: Owl (FR), Cow (FR), Kangaroo (FR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×10 | **DarkPixel818**: Frost Dragon (FR) |
-| 17:01 | **kfclover5506**: Strawberry Shortcake Bat Dragon (R), Strawberry Tortle (R), Strawberry Tortle, Strawberry Hatchlings ×7, Chocolate Chip Bat Dragon (R) | **sleepy_s0ren**: Crow (FR) |
-| 17:01 | **sizu_core**: Water Moon Bear (N), Skelebat (N), Angler Fish (N) | **MapleLull**: Fly-A-Pet Potion |
-| 17:01 | **kenzsasleep**: Haetae (FR), Sakura Spirit (MFR), Strawberry Penguin (MFR), Lamb (MFR) | **QueenFrostChill2005**: Sugar Glider (MFR), Spring Bunny Hood |
-| 17:01 | **floraeqp**: Gingerbread Friend (M), Purple Heart Glasses | **ittz_astro**: Gingerbread Reindeer (N) |
-| 17:01 | **3_ireee**: Turtle (FR), Hedgehog (FR) | **ReggieM1109**: Evil Unicorn (FR) |
-| 17:01 | **BERKEcanzerotwo**: Ancient Dragon (M) | **Danger_devil14**: Fly-A-Pet Potion |
-| 17:01 | **SEBY6105**: Brown Bear | **Kerimverse**: Ride-A-Pet Potion ×3 |
-| 17:01 | **XxZoeMasterPhoenixxX**: Mr. Whiskerpips (MR) | **isabff_yt**: Ride-A-Pet Potion ×5 |
-| 17:01 | **eomseong04**: Cupid Dragon (NFR), Tiny Wings, Phantom Dragon (R), Ride-A-Pet Potion | **peppaskolim**: Goose (FR) |
-| 17:01 | **itspartytime097**: Crystal Egg ×18 | **kkillsix**: Ride-A-Pet Potion |
-| 17:01 | **dyna911**: Fly-A-Pet Potion ×6 | **PARAZITKA14888**: Arctic Fox (R) |
-| 17:01 | **Chocolate_crush10**: Strawberry Hatchlings, Arctic Fox, Tiny Wings, Unicorn Horn, 2022 Birthday Confetti Cannon, Toaster Hat, Harp Seal (N), Cheetah | **detective_emilly**: Rainbow Maker |
-| 17:01 | **Zoescats111**: Aurelicorn, Binturong (MFR) | **SkaterPlayzQueen2016**: Dango Penguins (MFR), Fly-A-Pet Potion |
+| 17:11 | **ekitten9934**: Sugar Glider (R), Glider, Sandwich Hat, Therapy Dog (N) | **jauzyp**: Hot Doggo (R) |
+| 17:11 | **venvoker**: Parrot (FR), Peppermint Penguin, Copycat ×2 | **PuhonaBeri**: Owl (FR) |
+| 17:11 | **b1beHw4tzurnim**: Snow Globe Box ×18 | **papalla007xd**: Cactus Friend |
+| 17:11 | **myAccountKLASSHO_MHE**: Clover Cow (N), Ride-A-Pet Potion | **MapleLull**: Fly-A-Pet Potion |
+| 17:11 | **urstrulykaar1**: Frost Dragon (FR) ×4 | **egoosmegos**: Crow (MFR), Albino Monkey (MFR), Frostbite Bear, Fly-A-Pet Potion |
+| 17:11 | **jessie_6454**: Purrowl ×12 | **memes_arereal378**: Ride-A-Pet Potion |
+| 17:11 | **xeonxxvibes**: Lion Cub | **persikk12401**: Snowball Pet (NFR), Bunny Swirl (NR), Snowman (NR) |
+| 17:11 | **artennt**: Aurelicorn (R), Aurelicorn, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Pusheen_unicorn118**: Fairy Bat Dragon (FR) |
+| 17:11 | **806abby**: Ride-A-Pet Potion ×2 | **awrarii**: Unicorn Plush |
+| 17:11 | **zxk4u**: Cryptid (FR), Ride-A-Pet Potion | **xmikaeq**: Chocolate Chip Bat Dragon (NFR) |
+| 17:11 | **juie100**: Caterpillar (NFR), Caterpillar | **Doggylovertucker**: 2022 Birthday Cupcake Shoes, Rain Cloud Hat, 2022 Birthday Party Horn |
+| 17:11 | **luvhlily**: Ride-A-Pet Potion | **Ad0ptm3_g1ve**: Maneki-Neko, Kitty Bat |
+| 17:11 | **aguamexicana9**: Pig | **Mas0n_Playz7339**: Fly-A-Pet Potion ×6 |
+| 17:11 | **JenPlaysBS**: Mini Pig (FR), Strawberry Shortcake Bat Dragon (FR) ×2 | **KAIZENHANASAN**: Candicorn (MFR) |
+| 17:11 | **salman_SAD123**: Munchkin Cat (FR) | **Idci08**: Spinning Cat Animated Sticker |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
