@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 01:41 UTC by the scrape workflow._
+_Updated 2026-12-27 01:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 01:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 55,217 | 2026-12-27T01:41 |
-| elve | 47 | 63,571 | 2026-12-27T01:40 |
+| amvgg | 47 | 55,384 | 2026-12-27T01:45 |
+| elve | 47 | 63,600 | 2026-12-27T01:45 |
 
-## AMVGG completed trades: 230,555 total
+## AMVGG completed trades: 230,571 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 359 |
+| 2026-12-27 | 375 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 01:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:36 | **l_i8ra7**: Influencer Gibbon (N) | **OJC_Star45**: Fly-A-Pet Potion ×2 |
-| 01:36 | **MatiXD12306**: Pig (FR), Sweetheart Rat (M) | **jellyfish1248396**: Elephant |
-| 01:36 | **airwk2340**: Goat | **CantLoginaa**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 01:36 | **Its_Isabella1999s**: Tilcayo, Chihuahua ×3 | **ClxudsandRxin**: Pink Cat Ear Headphones, Cotton Candy Hat, Tutu, Pink Heart Glasses, Snowshoe Hare (M), Banana Hat |
-| 01:36 | **amys_happy**: Evil Unicorn (FR), Siamese Cat, Candicorn (R), Haetyphoon (M), Frostbite Bear (NR) | **NOBIIIEEE11**: Owl (FR) |
-| 01:36 | **Sksisisisiskskjssja**: Bee (NFR) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 01:36 | **ShadepyHyper2199043**: Toasty Red Panda (M) | **ohChiyu**: Fossil Egg ×9 |
-| 01:36 | **1LYFIREX0**: Parrot (FR), Albino Monkey (MFR), Frostbite Bear (M), Munchkin Cat (MFR), Ring-Tailed Lemur (MFR), Rose Dragon (MFR), Red Dutch Guinea Pig (MFR), Chocolate Dutch Guinea Pig (MFR) | **BrxkenMirrxr_Http**: Bat Dragon (FR) |
-| 01:36 | **dmxdmoi**: Water Rabbit (MR) | **9vvdx**: Flaming Fox (NR), Snowball Pug (M), Ride-A-Pet Potion |
-| 01:36 | **polya3825**: Ride-A-Pet Potion, Kitty Biscuit | **dmxdmoi**: Fly-A-Pet Potion |
-| 01:36 | **05CL4MPZ**: Aurelicorn ×4, Strawberry Hatchlings ×2 | **GainnizDizzy**: Turtle (NFR) |
-| 01:36 | **MaryMarcial15**: Amami Rabbit | **balen_112**: Mighty Haetyphoon Animated Sticker |
-| 01:36 | **xyza_starsmonica**: Jester Dragon (NFR), Ride-A-Pet Potion | **Diane6282011**: Arctic Fox, Strawberry Hatchlings |
-| 01:36 | **deadlylifty**: Pet Handler Pro Certificate | **SHIBUYAXDDD**: Fly-A-Pet Potion |
-| 01:36 | **1lydanielcaesar**: Rainbow Maker ×2, Tiny Wings | **donutdext**: Parrot (FR) |
+| 01:45 | **missbubblegumpop_3**: Cryptid (FR), Cow (FR), Chocolate Chip Bat Dragon (FR), Tilcayo (NFR), Ride-A-Pet Potion | **Diec19Nuevec**: Owl (FR) |
+| 01:45 | **Zeyndhan**: Ride-A-Pet Potion ×2 | **RotAwayForYou**: Mr. Whiskerpips ×9 |
+| 01:45 | **jellyous194**: Ride-A-Pet Potion ×6, Fly-A-Pet Potion ×6 | **basharenorley**: Candicorn (R) |
+| 01:45 | **Masha_102527**: Amethyst Penguin (FR) | **Sonic_678899**: Grim Dragon (R), Ride-A-Pet Potion ×2, Vanilla Penguin (NFR), Lebkuchilla (N) ×2, Fly-A-Pet Potion, Siamese Cat, Grim Dragon (FR) |
+| 01:45 | **Sloww7364**: Angelic Mistletroll ×16 | **cxXxgisellexX**: Ride-A-Pet Potion |
+| 01:45 | **model_kisses**: Aurelicorn ×17 | **NOBIIIEEE11**: Parrot (FR) |
+| 01:45 | **elizabethcandii**: Fly-A-Pet Potion | **Lovie_bubbie**: Snowy Walrus (M) |
+| 01:45 | **solkabuai**: Blue Boohoo Mega Neon Paint | **ariyenae**: Chihuahua ×4 |
+| 01:45 | **2i2al**: Ride-A-Pet Potion | **Cattychiee**: Ezo Flying Squirrel ×18 |
+| 01:45 | **Andres_agent**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Pet Handler Pro Certificate ×2 | **Georgy30015**: Strawberry Hatchlings |
+| 01:45 | **nfrparrotkonahack**: Cabbit (FR), Chocolate Chip Bat Dragon (FR), Chocolate Dutch Guinea Pig (MFR) | **enadalhade**: Cabbit (NFR) |
+| 01:45 | **Yupiterd**: Turtle (FR), Ride-A-Pet Potion | **munchaskyworld**: Strawberry Hatchlings, Candicorn (FR), Fly-A-Pet Potion |
+| 01:45 | **FatCaseOOh**: Fly-A-Pet Potion | **TreintaFleur**: Ride-A-Pet Potion ×2 |
+| 01:45 | **Azamiscrt**: Tiny Whiskerpips ×13 | **skippy_141524**: Ride-A-Pet Potion ×2 |
+| 01:45 | **u_rwx1**: Mini Pig, Hot Doggo (FR), Glacier Kitsune (NFR), Aurora Fox (NFR), Elephant, Rain Cloud Hat, 2022 Birthday Party Horn | **Pou_8639**: Balloon Unicorn (FR), Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
