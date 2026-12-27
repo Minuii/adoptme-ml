@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 03:41 UTC by the scrape workflow._
+_Updated 2026-12-27 03:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 03:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 59,300 | 2026-12-27T03:41 |
-| elve | 47 | 68,529 | 2026-12-27T03:40 |
+| amvgg | 47 | 59,454 | 2026-12-27T03:45 |
+| elve | 47 | 68,543 | 2026-12-27T03:45 |
 
-## AMVGG completed trades: 230,930 total
+## AMVGG completed trades: 230,946 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 734 |
+| 2026-12-27 | 750 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 03:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:41 | **Nathaliexzxd800**: Siamese Cat (NFR) | **useIess_goddess**: Fairy Bat Dragon (NFR) |
-| 03:41 | **loafactory**: Tortoiseshell Guinea Pig (MFR) | **higuysitskobe**: Siamese Cat (MFR) |
-| 03:41 | **yurivoices**: Castle Hermit Crab (MFR), Spring Bunny Hood, Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **806abby**: Rain Cloud Hat |
-| 03:41 | **BloxySupremePlaysYT**: African Wild Dog, Ride-A-Pet Potion ×3 | **vivvlly**: Mini Pig (FR), Chocolate Chip Bat Dragon (FR), Goose |
-| 03:41 | **Caua08_Games**: Mini Pig, 2022 Birthday Party Hat, 2022 Birthday Cupcake Shoes, 2022 Birthday Party Horn, Tiny Wings, Ice Cream Cone Hat, Goose (FR) | **tradeaccount_ca**: Parrot (FR) |
-| 03:41 | **wskdaks**: Cabbit (R) | **SPring_I3H**: Siamese Cat (R), Arctic Fox, Ride-A-Pet Potion ×5 |
-| 03:41 | **str4wberry_e**: Diamond Griffin | **silenceddfeelings**: Purrowl |
-| 03:41 | **idktobehonestkj**: Pain au Chat ×6 | **hania70707**: Ride-A-Pet Potion |
-| 03:41 | **AllHallowEvening**: Ride-A-Pet Potion | **RukkaaStore**: Ezo Flying Squirrel ×18 |
-| 03:41 | **draike_tzu8262**: Santasquatch | **7lynz2**: Retired Egg ×18 |
-| 03:41 | **mikuqzx**: Pink Cat (FR) | **Xxroses_DraculaxX**: Bunny Carriage |
-| 03:41 | **showrtcake**: Ride-A-Pet Potion | **roxceie**: Dance of Hatchlings Sticker |
-| 03:41 | **miraculer_maste**: Ride-A-Pet Potion | **thokkiiii**: Icey Aura, Gemstone Egg |
-| 03:41 | **Sachinyopagodna**: Toxic Kaijunior (NR) | **AvokadoJFKfanat**: Reindeer Dragon ×6 |
-| 03:36 | **ThatBaconDude_1234**: Pangolin (M), Ratatoskr (M) | **dian_diW**: Fly-A-Pet Potion |
+| 03:45 | **Cyxaruk_9877**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Ieahpy**: Red Squirrel (NFR) |
+| 03:45 | **Masnbobasn**: Shadow Dragon (MFR) | **higuysitskobe**: Shadow Dragon (NFR), Shadow Dragon (FR), Frost Dragon (NFR), Owl (NFR) |
+| 03:45 | **bincujuli**: Parrot (FR), Strawberry Shortcake Bat Dragon (FR) | **sleepy_s0ren**: Owl (FR) |
+| 03:45 | **bincujuli**: Alley Cat (MR) | **sleepy_s0ren**: Strawberry Shortcake Bat Dragon (FR) |
+| 03:45 | **Marilynbrandt662**: Sugar Glider (FR) ×3, Cow (FR) ×3, Siamese Cat (FR), Siamese Cat (R), Toaster Hat | **ElFanan_Asser**: Frost Dragon (FR) |
+| 03:45 | **5A2here**: Aurelicorn ×3, Ride-A-Pet Potion ×4 | **Diec19Nuevec**: Peppermint Penguin (FR) |
+| 03:45 | **ashleyzxx6**: Sushi Penguin | **DoughnutLover_26**: French Bulldog |
+| 03:45 | **fervblox_vv**: Fly-A-Pet Potion ×5, Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 | **Addmymainpls2332**: Water Rabbit (M) |
+| 03:45 | **nallaxqo**: Lebkuchilla ×4 | **doumalov34**: Hare |
+| 03:45 | **spotted_123456**: Giraffe (NFR), Turtle (NFR), Elephant (FR) | **em0ollie**: Bat Dragon (FR) |
+| 03:45 | **rabbits48484**: Goose (MFR), Super Saru (MFR), Solaris (MFR), Toaster Hat | **lovesitate293**: Undead Jousting Horse (MFR) |
+| 03:45 | **Martinez_123405**: Ride-A-Pet Potion ×2, Black Tiger (M), Ancient Dragon ×2 | **dovalyu**: King Bee (NR) |
+| 03:45 | **misakoyr**: Peppermint Penguin (NFR), Mini Pig (R), Aurora Fox (R) | **Nora24JustPixelEmber**: Balloon Unicorn (FR) |
+| 03:45 | **XWanwanxX**: Turtle (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×7 | **wskdaks**: Cow (FR) |
+| 03:45 | **Newble_hello**: Fly-A-Pet Potion | **MaryMarcial15**: Elf Hat, Elf Bandana |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
