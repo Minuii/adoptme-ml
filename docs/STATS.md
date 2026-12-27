@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 21:46 UTC by the scrape workflow._
+_Updated 2026-12-27 21:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 21:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 97,006 | 2026-12-27T21:45 |
-| elve | 47 | 111,887 | 2026-12-27T21:45 |
+| amvgg | 47 | 97,368 | 2026-12-27T21:55 |
+| elve | 47 | 112,595 | 2026-12-27T21:55 |
 
-## AMVGG completed trades: 235,706 total
+## AMVGG completed trades: 235,769 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 5,510 |
+| 2026-12-27 | 5,573 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 21:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:45 | **kaylamicmi**: Meerkat (MFR), Unicorn Horn, Ride-A-Pet Potion, Ox (M) | **Mor0rojenka**: Cow (NFR), Ring-Tailed Lemur (NR) |
-| 21:45 | **HOUDINI6041**: Samoyed (M) | **dian_diW**: Fly-A-Pet Potion |
-| 21:45 | **Masha_Zh234**: Skelicorn, Stray Cat Dragon, Squid, Priceless Shrimp, Purrowl | **olslaio**: Ride-A-Pet Potion |
-| 21:45 | **24kCH3RRY**: Evil Unicorn (FR), Cabbit (FR), Fairy Bat Dragon (FR), Munchkin Cat | **stacieinice**: Parrot (FR) |
-| 21:45 | **mommy_vka123**: Strawberry Hatchlings (R), Matcha Cat, Ride-A-Pet Potion | **ZzzTrades7**: Spring Bunny Hood, Arctic Fox |
-| 21:45 | **Fouzloozmooz**: Ride-A-Pet Potion | **AzWasntTaken**: Crystal Egg ×18 |
-| 21:45 | **Azamiscrt**: Snowshoe Hare ×18 | **gggpppgggppp1**: Ride-A-Pet Potion |
-| 21:45 | **StandUpAir**: Field Mouse (NR) | **Otobuse123**: Field Mouse (N) |
-| 21:45 | **loadinqlila**: Possum (M) | **KALEIGHTHEPANDA12**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 21:45 | **Trinchera_2022**: Arctic Fox (FR), Bunny Swirl (NR), Squid | **itz_variksa**: Munchkin Cat |
-| 21:45 | **catialili123_45**: Fairy Bat Dragon (FR) | **Katya700100**: Jekyll Hydra |
-| 21:45 | **Sparktrike**: Crocodile ×2 | **Kxxr9**: Turtle (FR), Ride-A-Pet Potion |
-| 21:45 | **Lilsx10x**: Alpaca (MFR) | **Vqmpstqrry**: Shark Puppy (MFR), Cupid Dragon (MFR), Goat (MFR), Brown Bear (MFR) |
-| 21:45 | **firtivirti**: Holly Moth (M) ×2, Angelic Mistletroll (M) | **MYM3L0ODY**: Copycat |
-| 21:45 | **FelixUwUCute**: Merhorse (MFR), Vanilla Penguin | **willowliights**: Glormy Leo (FR) |
+| 21:55 | **st3fa74**: Shark Puppy (R), Red Dutch Guinea Pig, Latte Kitsune | **Sophiaaaaaa019**: Albino Monkey (FR) |
+| 21:55 | **Listen_UrHeart**: Jester Dragon (FR), Jester Dragon, Tegu (M) | **roblox_user_4753536563**: Aurelicorn |
+| 21:55 | **youlied32**: Lion Cub (MFR) | **HectorAburrudo**: Blazing Lion, Pancake Stack |
+| 21:55 | **Zetk_y**: Kangaroo (FR), German Shepherd (N), Kitty Bat (NR), Ghostly Cat (NR), Pancake Stack, Ride-A-Pet Potion ×4 | **Moommybirh**: Peppermint Penguin (R) |
+| 21:55 | **Cinzsins**: Unicorn Horn ×9, Tiny Wings ×3, Toaster Hat, Spring Bunny Hood ×2 | **meisluvadoptme**: Frost Dragon (FR) |
+| 21:55 | **dawajinjennajin**: Husky | **zielona0_3**: Chocolate Dutch Guinea Pig |
+| 21:55 | **000200AMS**: Fly-A-Pet Potion | **Melinakift12**: Ice Wolf |
+| 21:55 | **Its_Isabella1999s**: Golden Lettuce, Dragonfruit Fox, Zombie Wolf | **Lon02lon**: Pain au Chat (M) |
+| 21:55 | **Iluvcatstheyarekool**: Parrot (NFR), Werewolf (FR), Golden Hamster (N), Ballet Swan (R) | **Tizzyzxh**: Crow (NFR) |
+| 21:55 | **Kwiitty_0x0**: Alley Cat (MFR), Cracked Egg | **Larisa_DiecooleSocke**: Candy Hare (MFR), Meerkat, Bunny Swirl (N), Pupcake (N), Angelic Mistletroll (M) |
+| 21:55 | **diamonuhhhhh41**: Moon Rabbit (N), Great Pyrenees (N), Santasquatch (N) | **Iosergoose**: Goat |
+| 21:55 | **egoosmegos**: Bat Dragon (MFR), Owl (FR) | **GrindAccount_N1**: Frost Dragon (FR) ×18 |
+| 21:55 | **sugardollzs**: Crystal Egg ×18 | **Astral_Knight3**: Ride-A-Pet Potion |
+| 21:55 | **kotik_2011080**: Platypus | **BunnyspSprinkles**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 21:55 | **Andres_agent**: Fly-A-Pet Potion ×5 | **CocosScarlet1**: Strawberry Hatchlings, Diamond Unicorn, Emberlight, Diamond Dragon, Diamond Griffin, Golden Dragon, Golden Griffin |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
