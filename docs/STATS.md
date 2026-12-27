@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 16:46 UTC by the scrape workflow._
+_Updated 2026-12-27 16:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 16:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 86,594 | 2026-12-27T16:45 |
-| elve | 47 | 99,546 | 2026-12-27T16:46 |
+| amvgg | 47 | 86,962 | 2026-12-27T16:55 |
+| elve | 47 | 100,084 | 2026-12-27T16:55 |
 
-## AMVGG completed trades: 234,096 total
+## AMVGG completed trades: 234,147 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 3,900 |
+| 2026-12-27 | 3,951 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 16:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:45 | **NadiaLP**: Pet Handler Pro Certificate ×2 | **mujizv**: Toyshop House |
-| 16:45 | **Depondip**: Turtle (R), Crocodile (R), Unicorn (N), Panda (R), Panda | **karamelka486**: Albino Monkey (NFR) |
-| 16:45 | **paulvibesss**: Giraffe (FR), Owl (FR), Balloon Unicorn (FR), Haetae (FR), Evil Unicorn (FR), Bald Eagle (MFR), Happy Clam (MFR), Jester Dragon (MFR), Lava Dragon (MFR), Moose Calf (MFR), Gaelic Fae (MFR), Strawberry Shortcake Bat Dragon (FR), Peppermint Penguin (FR), Axolotl (NFR), Candicorn | **lovesitate293**: Owl (MFR) |
-| 16:45 | **Klaysi_flayra**: Ice Cube (M), Gemstone Egg | **storyg12990**: Fly-A-Pet Potion |
-| 16:45 | **4sleepybunny**: Golden Lettuce | **PARAZITKA14888**: Spring Bunny Nose |
-| 16:45 | **Sofiii275**: Tiny Wings | **Adoptmepip_6**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5 |
-| 16:45 | **Milk2097eieu**: Ride-A-Pet Potion | **fatnekoi**: Holly Moth (M) |
-| 16:45 | **amelsamks**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×6 | **yulia_pelmen14**: Flamingo (R) |
-| 16:45 | **sublocer**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×2 | **Ichigo_Mat23**: Majestic Pony (N) |
-| 16:45 | **iamfoxy2008**: Border Collie (R) | **Lulu2011fs**: Strawberry Tortle |
-| 16:45 | **ILoveMoM_andDed**: Cake Friend (M), Tilcayo, Puffer Fish | **Nxx_1208**: Elephant (FR) |
-| 16:45 | **Jemmajustslayy**: Harp Seal | **leuxoria**: Reindeer Dragon ×3 |
-| 16:45 | **actinglikebrokendoll**: Fly-A-Pet Potion, Chihuahua | **Whitz_k**: Ride-A-Pet Potion ×2 |
-| 16:45 | **Sev3n777_official**: Strawberry Shortcake Bat Dragon (FR), Crocodile (R) | **0nionkitty**: Cow (FR) |
-| 16:41 | **Pink1_tea**: Strawberry Shortcake Bat Dragon (NFR), Unicorn Horn | **AkioSullivan**: Alpaca (NFR) |
+| 16:51 | **EvanSlack10**: Winged Tiger (MFR), Cerberus (MFR), Silverback Gorilla (MFR), Munchkin Cat (MFR) | **lynvela**: Chocolate Chip Bat Dragon (MFR) |
+| 16:51 | **JO4K3Yx**: Owl (FR) ×2, Aurelicorn ×6 | **Im_trash52627**: Frost Dragon (NFR) |
+| 16:51 | **zzxlt1**: Candyfloss Mega Neon Paint, Candy Cane Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Amethyst Skies Mega Neon Paint, French Bulldog (N) | **starktyi**: Tilcayo |
+| 16:51 | **waruKosh**: Aurelicorn | **AmethystSkies1**: Fly-A-Pet Potion ×6 |
+| 16:51 | **MiloZheng**: Koi Carp | **OButterFlyPrincess0**: Purrowl, Orca, Snowy Bear |
+| 16:51 | **donnotinteract**: Cow, Spring Bunny Nose | **Mas0n_Playz7339**: Turtle (FR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
+| 16:51 | **starlight_shimmers2**: Ride-A-Pet Potion | **chapa4ka579**: Musk Ox ×3 |
+| 16:51 | **HelloPiggiiiZi**: Ride-A-Pet Potion, Robot ×2, Swordfish | **Ananas_87690**: Blue Whale (N), Shih Tzu (N), Mochi Meow (N), Badger (N) |
+| 16:51 | **lyka_45yy**: Snowy Bear (M), Pom Pom Lemming (N), Snowy Walrus (N) | **memes_arereal378**: Ride-A-Pet Potion |
+| 16:51 | **is_Hector**: Angelic Mistletroll (N) ×3, Angelic Mistletroll ×6 | **Danger_devil14**: Fly-A-Pet Potion |
+| 16:51 | **chapa4ka579**: Musk Ox ×3 | **soonki_0325**: Ride-A-Pet Potion |
+| 16:51 | **womenben**: Ride-A-Pet Potion ×6, Poodle (N), Ant (N) | **snuppyisflufy**: Frost Fury (FR) |
+| 16:51 | **VvK1e**: Chocolate Dutch Guinea Pig (R) | **Dropirkor**: Fly-A-Pet Potion |
+| 16:51 | **ESAHAHAHA**: Many Mackerel, Easter Bunny (MR) | **3CaptianHook3**: Aurelicorn |
+| 16:51 | **chapa4ka579**: Ride-A-Pet Potion | **h4_cd**: Pupcake ×2 |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
