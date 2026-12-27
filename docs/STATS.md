@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 18:46 UTC by the scrape workflow._
+_Updated 2026-12-27 18:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 18:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 91,003 | 2026-12-27T18:45 |
-| elve | 47 | 104,395 | 2026-12-27T18:45 |
+| amvgg | 47 | 91,370 | 2026-12-27T18:55 |
+| elve | 47 | 105,054 | 2026-12-27T18:55 |
 
-## AMVGG completed trades: 234,774 total
+## AMVGG completed trades: 234,848 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 4,578 |
+| 2026-12-27 | 4,652 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 18:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:45 | **wn1xrss**: Sushi Penguin (MR) | **Ghxstlyr1n**: Hamster (MFR), Pet Handler Pro Certificate, Latte Kitsune (NFR), Black Hightops, Unfortunate Eyelashes, Pink Butterfly Wings |
-| 18:45 | **2ilxma**: Reindeer Dragon ×18 | **Kipperlekangaroo**: Pet Handler Pro Certificate |
-| 18:45 | **kaikailover1741**: Candyfloss Chick (R) | **jaysxp_x**: Siamese Cat (R) |
-| 18:45 | **PREPPYXJ4Z**: Seahorse, Punk Pony | **Nicoleta_Andreea666**: Retired Egg ×14 |
-| 18:45 | **xyudrocher666**: Frost Dragon (FR), Ride-A-Pet Potion | **Krismasterdang**: Peppermint Penguin (R) ×2, Flamingo (R), Goose (FR), Hot Doggo (R), Cabbit (FR), Mini Pig, Turtle (FR) |
-| 18:45 | **xdlennonYT123**: Cryptid (NFR) | **Flyffycowboy**: Cryptid (R) ×2, Munchkin Cat (NFR) |
-| 18:45 | **HoliviaGold**: Ring-Tailed Lemur (MFR) ×2 | **Marilynbrandt662**: Moonbeam Peacock (MFR) |
-| 18:45 | **Zhykpererostushhu**: Tanuki (M), Pain au Chat | **m0rqannnn**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 18:45 | **Sofiii275**: Rainbow Maker | **Kaivox0**: Jousting Horse (MFR), 2022 Birthday Cake |
-| 18:45 | **santixz112**: Amethyst Penguin | **starsOwners**: Matcha Cat (NFR), Bush Elephant (R), Aurelicorn, Frostbite Bear, Sakura Spirit (FR), Copycat, Zombie Wolf (R), Dragonfruit Fox |
-| 18:45 | **en_oooooo0**: Crocodile (R) | **gbhdnnv090**: Pig, Ride-A-Pet Potion ×4 |
-| 18:45 | **venvoker**: Ride-A-Pet Potion | **Melinakift12**: Shark Swimcap, Halloween Evil Barrel Backpack, Chick Hat |
-| 18:45 | **AizenLuq**: Ride-A-Pet Potion | **sugardollzs**: Crystal Egg ×18 |
-| 18:45 | **mwental4ling**: Peppermint Penguin (FR) ×2, Arctic Fox (R), Flaming Fox (R), Matcha Cat (R), Strawberry Hatchlings | **vereltt**: Munchkin Cat (M) |
-| 18:45 | **pecii1234567890**: Purrowl | **eragon1000bc**: Cracked Egg ×18 |
+| 18:55 | **starsOwners**: Diamond Butterfly (FR) | **blakrrrr32**: Diamond Butterfly |
+| 18:55 | **PREPPYXJ4Z**: Ringmaster Gibbon ×2 | **rawanstarli2**: Retired Egg ×9 |
+| 18:55 | **kdkejwjsjd**: Strawberry Penguin (MFR) | **lastformilo**: Rainbow Maker, Unicorn Horn, Robo Dog (MFR), Slimingo (MFR), Matcha Cat |
+| 18:55 | **ShinyWrenl213hv**: Reindeer Dragon ×15 | **superbutterflywingss**: Ride-A-Pet Potion |
+| 18:55 | **SweetieStrawberryw**: Ride-A-Pet Potion | **yfhro**: Unicorn |
+| 18:55 | **ggioens_sbnnnii6**: Goose (NFR) | **b3rrychiz**: Rainbow Maker |
+| 18:55 | **PrensBuzTaha**: Dalmatian (R) | **Zyniathebaddie1**: Fairy Bat Dragon (NFR), Mr. Whiskerpips (N), Chocolate Dutch Guinea Pig |
+| 18:55 | **TheRataYTQueso2**: Vanilla Penguin | **waruKosh**: Ride-A-Pet Potion |
+| 18:55 | **vlxxpire**: Giant Anteater (MFR), Owlbear (MFR), Pupcake (MFR) | **Cinzsins**: Fairy Bat Dragon (MFR), Jousting Horse (MFR) |
+| 18:55 | **yun4xss**: Sugar Glider ×9, Goat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **thesuperkid0**: Parrot (NFR) |
+| 18:55 | **7lynz2**: Paint Sealer ×18 | **0live2oo9**: Ride-A-Pet Potion |
+| 18:55 | **jauzyp**: Turtle (NFR), Turtle (FR), Ride-A-Pet Potion | **Twiiinkel**: Rainbow Maker |
+| 18:55 | **Jassychi**: Ride-A-Pet Potion | **sugardollzs**: Crystal Egg ×18 |
+| 18:55 | **Cat_123840**: Granny Wolf (N) | **luyeiun**: Three Blind Mice |
+| 18:55 | **Dark_angeliqop**: Great Pyrenees (MFR) | **wolfssenpai**: Arctic Fox, Fly-A-Pet Potion, Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
