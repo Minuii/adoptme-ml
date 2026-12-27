@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 02:26 UTC by the scrape workflow._
+_Updated 2026-12-27 02:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 02:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 56,730 | 2026-12-27T02:26 |
-| elve | 47 | 65,535 | 2026-12-27T02:25 |
+| amvgg | 47 | 56,881 | 2026-12-27T02:30 |
+| elve | 47 | 65,592 | 2026-12-27T02:31 |
 
-## AMVGG completed trades: 230,699 total
+## AMVGG completed trades: 230,715 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 503 |
+| 2026-12-27 | 519 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 02:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:26 | **NOBIIIEEE11**: Harp Seal (MR) | **Grandeurer13**: Lebkuchilla (M), Ride-A-Pet Potion ×3, Fly-A-Pet Potion |
-| 02:26 | **Sloww7364**: Ride-A-Pet Potion ×5 | **cheesewaterchicken**: Aussie Egg |
-| 02:26 | **Powerpopo1234**: Cotton Candy Hat, Picnic Basket | **Pensaremus**: Bready Necklace |
-| 02:26 | **Angelbatista_me2**: Cow (R) | **lotusadmiration**: Chocolate Dutch Guinea Pig (MFR), Spring Bunny Hood, Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 02:26 | **Jellykakerry**: Fairy Bat Dragon (MFR) | **artloveraa1**: Monkey King (NFR), Cow (FR), Pig (FR), Fly-A-Pet Potion |
-| 02:26 | **iccsk_y**: Shadow Dragon (FR), Crow (FR), Mini Pig (FR), Chocolate Dutch Guinea Pig (MFR), Kangaroo (FR) | **artloveraa1**: Parrot (MFR) |
-| 02:26 | **Princess_sru**: Snowy Bear (M), Snowy Bear ×4 | **Taryr**: Ride-A-Pet Potion |
-| 02:26 | **renalavani**: Sugar Glider (R), Goose (R), Mermicorn (FR), Siamese Cat (FR), 2022 Birthday Party Hat, Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **giqxzo**: Parrot (FR) |
-| 02:26 | **nhuyadoptmex**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **kaywinxclub1**: Toy Poodle (M) |
-| 02:26 | **08xlarissa**: Pupcicle | **KaylaGirl1509**: Dance of Hatchlings Sticker |
-| 02:26 | **akeks_74**: Mini Pig (R) | **Lilz1067**: Cow (FR), Aurelicorn, Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Unicorn |
-| 02:26 | **gorevqx**: Golden Albatross (MFR) | **frostycupcake707**: Tiny Wings |
-| 02:26 | **Adoptme_issues**: Reindeer Dragon ×12 | **UhhhFroogiealt**: Ride-A-Pet Potion |
-| 02:26 | **spookyShadowcake**: Pom Pom Lemming (N) | **Aibot000222**: African Painted Dog Sticker |
-| 02:26 | **NokadotakAU3U**: Ride-A-Pet Potion | **winwivi**: Paint Sealer ×18 |
+| 02:30 | **opkvbdw**: Ride-A-Pet Potion | **vanillaefluer**: Strawberry Shortcake Ducky |
+| 02:30 | **9fr4356**: Goose (NFR), Strawberry Hatchlings (N), Ice Cream Cone Hat | **milkwars**: Strawberry Hatchlings (MFR) |
+| 02:30 | **yyt9nf**: Stray Cat Dragon (MR) | **Jose2408100**: Ride-A-Pet Potion ×3 |
+| 02:30 | **Angelaxxiz**: Pupcake (M), Yeti (N) | **Tradinguptoturtle06**: Tiny Wings |
+| 02:30 | **Galaxia_17233**: Flying Fairy, Paint Sealer, Blue Jay | **rbatatinha4366**: Puppeteer Hand |
+| 02:30 | **winwivi**: Crow (FR), Ride-A-Pet Potion | **Yzoox7**: Balloon Unicorn (FR) |
+| 02:30 | **AutoHasRisen**: Albino Monkey | **Yonaofledawn**: Castle Hermit Crab (MFR), Strawberry Hatchlings (FR), Enchanted Broomstick |
+| 02:30 | **iisunflower_sunyy**: Retired Egg ×18 | **IsayAli72014**: Pom Pom Lemming ×13 |
+| 02:30 | **moop1234321**: Aurelicorn ×4, Ride-A-Pet Potion, Fly-A-Pet Potion | **Ardnola230811**: Strawberry Shortcake Bat Dragon (FR) |
+| 02:30 | **Ohmygahisthatit**: Jester Dragon (MFR) | **Memes_forthesoulalt**: Haetyphoon (MFR), Ram (MFR) |
+| 02:30 | **amvgg_tradin**: Strawberry Hatchlings, Shrew (R), Strawberry Tortle (NFR), Halloween White Ghost Dragon (FR), Ride-A-Pet Potion ×2 | **Myrahfls9**: Rainbow Maker |
+| 02:30 | **thegiddys14**: Cow (NFR), Dodo (MFR), Super Saru (MFR), Crocodile (FR) | **lluevex**: Rose Dragon (MFR), Unicorn Horn, Albino Monkey (NFR) |
+| 02:30 | **ClxudsandRxin**: Count Slothula (MFR), Ride-A-Pet Potion | **frostycupcake707**: Tilcayo |
+| 02:30 | **XxxWeirdoThingXxx**: Pain au Chat (N) | **vanillaefluer**: Ride-A-Pet Potion |
+| 02:30 | **a1yszsa**: Amami Rabbit (MFR), Moon Rabbit (MFR), Water Rabbit (M), Ride-A-Pet Potion ×3, Red Dutch Guinea Pig | **cutebunnv**: Goose (R) |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
