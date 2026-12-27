@@ -1,20 +1,20 @@
 # Collected data
 
-_Updated 2026-12-27 00:41 UTC by the scrape workflow._
+_Updated 2026-12-27 00:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 69 | 2026-11-11T1036Z | 2026-12-26T0146Z |
+| elve | 70 | 2026-11-11T1036Z | 2026-12-27T0046Z |
 | amvgg | 182 | 2026-11-11T1036Z | 2026-12-26T2146Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 52,871 | 2026-12-27T00:41 |
-| elve | 47 | 60,723 | 2026-12-27T00:40 |
+| amvgg | 47 | 53,078 | 2026-12-27T00:45 |
+| elve | 47 | 60,741 | 2026-12-27T00:45 |
 
 ## AMVGG completed trades: 230,369 total
 
@@ -55,25 +55,25 @@ _Updated 2026-12-27 00:41 UTC by the scrape workflow._
 | 00:41 | **Jorge4985**: Puffin (NR), Ice Cream Hermit Crab (N), Ice Wolf (NR) | **jellyfish1248396**: Pig (R), Arctic Fox (FR), Christmas Pudding Pup (FR), Ride-A-Pet Potion, Lebkuchilla ×2 |
 | 00:41 | **itsnottoolate2live**: Polar Bear (MFR) | **Naglak2007v8**: Turtle (NFR) |
 
-## Elvebredd value changes: 66,794 since 2023-09-16
+## Elvebredd value changes: 66,938 since 2023-09-16
 
 | When (UTC) | Item | Variant | Old | New |
 |---|---|---|---|---|
-| 2026-12-26 01:41 | Tilcayo | mega fly ride | 208 | 184 |
-| 2026-12-26 01:41 | Tilcayo | neon fly ride | 50 | 44 |
-| 2026-12-26 01:41 | Tilcayo | default no potion | 11 | 9.5 |
-| 2026-12-26 01:41 | Count Slothula | mega fly ride | 12.2 | 11.2 |
-| 2026-12-26 01:41 | Count Slothula | neon fly ride | 2.8 | 2.55 |
-| 2026-12-26 01:41 | Count Slothula | default no potion | 0.4 | 0.35 |
-| 2026-12-26 01:41 | Amethyst Penguin | mega fly ride | 1416 | 1384 |
-| 2026-12-26 01:41 | Amethyst Penguin | neon fly ride | 344 | 336 |
-| 2026-12-26 01:41 | Amethyst Penguin | default fly ride | 84 | 82 |
-| 2026-12-26 01:41 | Queen Bee Slippers | default no potion | 80 | 85 |
-| 2026-12-26 01:41 | Panda Cap | default no potion | 2200 | 2300 |
-| 2026-12-26 01:41 | Candicorn | mega fly ride | 160 | 166 |
-| 2026-12-26 01:41 | Candicorn | neon fly ride | 50 | 52 |
-| 2026-12-26 01:41 | Candicorn | default fly ride | 22 | 22.5 |
-| 2026-12-26 01:41 | SSBD Sunnies | default no potion | 172 | 176 |
+| 2026-12-26 23:59 | Santasquatch | mega fly ride | - | 4.5 |
+| 2026-12-26 23:59 | Santasquatch | mega no potion | - | 2.75 |
+| 2026-12-26 23:59 | Santasquatch | neon fly ride | - | 1.2 |
+| 2026-12-26 23:59 | Santasquatch | neon no potion | - | 0.65 |
+| 2026-12-26 23:59 | Santasquatch | default fly ride | - | 0.55 |
+| 2026-12-26 23:59 | Santasquatch | default no potion | - | 0.1 |
+| 2026-12-26 23:59 | Angelic Mistletroll | mega fly ride | 4.75 | 4 |
+| 2026-12-26 23:59 | Angelic Mistletroll | neon fly ride | 1.25 | 1.1 |
+| 2026-12-26 23:59 | Holly Moth | mega fly ride | 2.6 | 2.3 |
+| 2026-12-26 23:59 | Holly Moth | neon fly ride | 0.8 | 0.75 |
+| 2026-12-26 23:59 | Angelic Mistletroll | default no potion | 0.1 | 0.07 |
+| 2026-12-26 23:59 | Aurelicorn | default no potion | 13 | 12.5 |
+| 2026-12-26 23:59 | Snowy Cookie | mega fly ride | 6.5 | 6.25 |
+| 2026-12-26 23:59 | Snowy Cookie | neon fly ride | 1.8 | 1.75 |
+| 2026-12-26 23:59 | Snowy Cookie | default no potion | 0.16 | 0.15 |
 
 ## AMVGG value changes: 9,759 since 2026-06-02
 
