@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 08:55 UTC by the scrape workflow._
+_Updated 2026-12-27 09:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 08:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 70,132 | 2026-12-27T08:55 |
-| elve | 47 | 81,253 | 2026-12-27T08:55 |
+| amvgg | 47 | 70,278 | 2026-12-27T09:01 |
+| elve | 47 | 81,299 | 2026-12-27T09:01 |
 
-## AMVGG completed trades: 231,990 total
+## AMVGG completed trades: 232,021 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 1,794 |
+| 2026-12-27 | 1,825 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 08:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:45 | **Ent3r_UsernameHere**: Bakeneko (MR) | **pelemeni_ta5**: Solaris |
-| 08:45 | **zloebankas**: Peppermint Penguin (FR), Turtle (FR) | **BESTIESGOALCHALLENGE**: Dalmatian (FR) |
-| 08:45 | **Jelliyuew1**: Lebkuchilla (N) | **idkwhyimdointhis6**: Lebkuchilla ×4 |
-| 08:45 | **Puvo_DaluYra**: Ice Cream Heels, Soulfire Animated Sticker | **shatasha31**: Ride-A-Pet Potion |
-| 08:45 | **knaf_198**: Snow Owl (NR) | **Xxsunflower_watherxX**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 08:45 | **Mitsuko_3299**: Elephant (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6 | **ajdij39wq8d**: Turtle (FR) |
-| 08:45 | **Alyssaok_2000**: Ride-A-Pet Potion ×4, Pet Handler Pro Certificate, Halloween Black Axe Guitar Accessory | **jauzyp**: Vampire Dragon (R) |
-| 08:45 | **Sonya73p**: Candicorn (FR), Fly-A-Pet Potion ×3, Chihuahua | **apollon_adoptme**: Harp Seal (M) |
-| 08:45 | **Sonya73p**: Kangaroo (FR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **apollon_adoptme**: Dango Penguins (MFR) |
-| 08:45 | **Vika4ka20q**: Fly-A-Pet Potion ×11, Pet Handler Pro Certificate ×7 | **llkkiop12345**: Peppermint Penguin (FR) |
-| 08:45 | **undetected_shade**: Scarecrow Crow ×3 | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 08:45 | **Hug0_Fr3ddi3**: Jester Dragon ×2, Silverback Gorilla (FR) | **Bell_09199**: Fly-A-Pet Potion ×6 |
-| 08:41 | **Ciaranumnum**: Ride-A-Pet Potion ×3 | **myAccountKLASSHO_MHE**: Polar Bear |
-| 08:41 | **Baba_klava2015**: Goat | **justinlanda1221**: Ride-A-Pet Potion ×6 |
-| 08:41 | **kittencute_gamerXD**: Princess Carriage, Royal Carriage, Ride-A-Pet Potion | **yxvhchcgxyf_1234**: Kitty Bat (N) |
+| 09:01 | **L0ganBlaz3609**: King Bee (FR), Ride-A-Pet Potion | **TZY530**: Reindeer Dragon ×18 |
+| 09:01 | **Jester_coll**: Yeti (NR) | **LisaRuby2**: Ride-A-Pet Potion ×3 |
+| 09:01 | **im_faith2200**: Turtle (FR), Shark (MFR), Fly-A-Pet Potion | **Kittycatdaisy265**: Polar Bear (MFR) |
+| 09:01 | **RobloxianGiaLinh**: Choco Penguin (NFR) | **Jkuroma**: Ride-A-Pet Potion ×2 |
+| 09:01 | **0000allo**: Jacobin Pigeon (M), Orangutan (M) | **DaPashPash**: Ride-A-Pet Potion |
+| 09:01 | **undetected_shade**: Lunar Moon Bear ×3 | **carterbl0xJax89**: Ride-A-Pet Potion |
+| 09:01 | **Prinssxlq**: Lebkuchilla, Pain au Chat | **kotya_nyakh12345**: Dango Penguins |
+| 09:01 | **crimsonOliviagang85**: Holly Moth (N) ×2, Ride-A-Pet Potion | **malpjcr**: Harp Seal |
+| 09:01 | **hipiggyya**: Turtle (MFR), Shrew (MFR), Kangaroo (NFR), Harp Seal (MFR), Turkey (MFR), Black Macaque (MFR), Ice Cream Cone Hat, Spring Bunny Hood | **kittykyo77**: Frost Dragon (FR) |
+| 09:01 | **lillyspolars**: Kiwi (MFR), Strawberry Hatchlings, Aurelicorn, Candy Hare (NR), Ride-A-Pet Potion ×2 | **youchi_nagi**: Snow Monkey (MFR) |
+| 09:01 | **francii123417**: Giant Panda (NFR), Unicorn Backpack | **MeigoEigo**: Candyfloss Chick (MFR), Sheeeeep (MFR), Owlbear (MFR), Hot Doggo (NFR) |
+| 09:01 | **xXflloraxxXx**: Ride-A-Pet Potion | **yshikza**: Crystal Egg ×18 |
+| 09:01 | **xXflloraxxXx**: Sloth (R) | **Stary_str**: Cherry Blossom Flower Sticker ×18 |
+| 09:01 | **RANDYRENO_ALT**: Sakura Spirit, Fly-A-Pet Potion, Squid | **mushromsubstrate**: Strawberry Hatchlings |
+| 09:01 | **ang3lz_ab0v3**: Parrot (FR), Koala (MFR), Fly-A-Pet Potion | **TibetanMotor5122**: Crow (FR), Dango Penguins (MR) |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
