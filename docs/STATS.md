@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 20:16 UTC by the scrape workflow._
+_Updated 2026-12-27 20:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 20:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 94,255 | 2026-12-27T20:15 |
-| elve | 47 | 108,429 | 2026-12-27T20:16 |
+| amvgg | 47 | 94,609 | 2026-12-27T20:26 |
+| elve | 47 | 109,024 | 2026-12-27T20:25 |
 
-## AMVGG completed trades: 235,302 total
+## AMVGG completed trades: 235,347 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 5,106 |
+| 2026-12-27 | 5,151 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 20:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:15 | **sonosuoradaunpo**: Peppermint Penguin | **Skygui777**: Giraffe Hat |
-| 20:15 | **iconic_eb**: Elephant (FR), Arctic Fox (R), Polar Bear, Skelicorn (M) | **sunflowerXsun23**: Peppermint Penguin (FR) |
-| 20:15 | **ucancallmerumy_0**: Rain Cloud Hat, Toaster Hat, Ride-A-Pet Potion | **coldgoodbyes**: Dragonfruit Fox (MFR) |
-| 20:15 | **higuysitskobe**: Kangaroo (NFR), Ice Cream Cone Hat, Fly-A-Pet Potion | **b3rrychiz**: Majestic Pony (MFR) |
-| 20:15 | **Leck_aia181**: Candyfloss Chick (MFR), Chocolate Dutch Guinea Pig (MFR) | **Adopacount**: Peppermint Penguin (MFR) |
-| 20:15 | **chapa4ka579**: St Bernard ×8 | **lol_662720**: Ride-A-Pet Potion ×2 |
-| 20:15 | **Selenix80037**: Holly Moth (M) | **loxxaoon**: Ride-A-Pet Potion |
-| 20:15 | **MarilynBrandt953**: Mini Pig (MFR), Cherry-On-Top | **higuysitskobe**: Pelican (MFR) |
-| 20:15 | **keisha_123654**: Panda | **Krumcute**: S'mores Raccoon |
-| 20:15 | **Fromzerotohero240**: Reindeer Dragon ×8 | **TanjiroKamdo24**: Lebkuchilla |
-| 20:15 | **undetected_shade**: Baku ×2 | **imfriedyesfriedlol**: Ride-A-Pet Potion |
-| 20:15 | **prorabik_krytou**: Sheeeeep (MFR), Strawberry Shortcake Bat Dragon (R), Cabbit (R) | **XiaoFaye1433**: Candy Cannon |
-| 20:15 | **Feli_152014**: Gumball Caterpillar (N), Robot (N), Little Lamb (N), Toucan (N), Magpie (N), Nurse Shark (N) | **nerrisaaa1**: Ride-A-Pet Potion |
-| 20:15 | **atracttion**: Kangaroo (R), Candyfloss Chick (FR), Kangaroo (FR), Candicorn (R), Munchkin Cat (R), Ride-A-Pet Potion | **lazavolimacke**: Munchkin Cat (MFR) |
-| 20:15 | **Iyonxss**: Munchkin Cat (NR), Ride-A-Pet Potion | **princessolivahehe**: Jellyfish (NFR) |
+| 20:26 | **Kathleen_Zero1094**: Aurelicorn ×4, Ride-A-Pet Potion ×4 | **vmprsinner**: Strawberry Shortcake Bat Dragon (FR) |
+| 20:26 | **amthatxox**: Goat (NFR), Kappakid (MR), Castle Hermit Crab (M), Scarlet Butterfly (M), Bauble Buddies (M), Chocolate Chip Bat Dragon Backpack | **kamkamsistersquad1**: Mini Pig (R) |
+| 20:26 | **Banana60986alt**: Fly-A-Pet Potion, Mechapup (R), Ride-A-Pet Potion, Purrowl | **littledebbiecakez**: Werewolf (R) |
+| 20:26 | **make_waitin**: Aurelicorn (R) | **Bcnbffb**: Ride-A-Pet Potion ×11 |
+| 20:26 | **kaducando1**: Unicorn Stroller, Bunny Stroller, Easter Egg Stroller, Half Egg Stroller, Kangaroo Stroller | **Chichi_1883**: Strawberry Hatchlings |
+| 20:26 | **lili270811**: Border Collie (NFR), Jellyfish (NFR) | **renalavani**: Alpaca, Tiny Wings, Shark Puppy, Border Collie |
+| 20:26 | **carolsosisok**: Frost Dragon (FR), Border Collie (FR), Cerberus (FR) | **IavaxIush**: Peppermint Penguin (MFR) |
+| 20:26 | **callocat06**: Balloon Unicorn (NFR), Balloon Unicorn (FR), Cabbit (NFR), Arctic Dusk Dragon (NFR) ×2 | **Marilynbrandt662**: Bat Dragon (FR) |
+| 20:26 | **OOzzZz33**: Ride-A-Pet Potion | **HorsegirlEms12**: S'mores Raccoon |
+| 20:26 | **Joelzoz**: Ride-A-Pet Potion | **iscarielle**: Crystal Egg ×18 |
+| 20:26 | **cloudysxdaa**: Dango Penguins (M) | **EmpezandoRe0**: Aurelicorn (R), Aurelicorn, Ride-A-Pet Potion |
+| 20:26 | **zkxxai**: Harp Seal (MFR), Ride-A-Pet Potion | **astridhorizon**: Dragonfruit Fox (MFR) |
+| 20:26 | **SUJI_FUJI**: Frost Fury (FR) | **Persephonesv**: Red Dutch Guinea Pig ×2 |
+| 20:26 | **Tsukkii_0011**: Retired Egg ×16 | **MakaylaReed07**: Reindeer Dragon |
+| 20:26 | **7nillvhatessoren**: Munchkin Cat (M) | **bloodxlusts**: Goose ×2 |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
