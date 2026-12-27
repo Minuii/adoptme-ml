@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 06:11 UTC by the scrape workflow._
+_Updated 2026-12-27 06:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 06:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 64,542 | 2026-12-27T06:11 |
-| elve | 47 | 74,646 | 2026-12-27T06:10 |
+| amvgg | 47 | 64,731 | 2026-12-27T06:15 |
+| elve | 47 | 74,692 | 2026-12-27T06:16 |
 
-## AMVGG completed trades: 231,466 total
+## AMVGG completed trades: 231,469 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 1,270 |
+| 2026-12-27 | 1,273 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,6 +39,9 @@ _Updated 2026-12-27 06:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:15 | **0cho_1**: Santasquatch (N), Jumpscare (N), Admin Abuse Egg ×4 | **Dad_TheGamer528**: Ride-A-Pet Potion |
+| 06:15 | **tabanhhghsbsjd**: Evil Unicorn | **AlinaAtRoblox**: Dalmatian (R), Cow (FR), Ride-A-Pet Potion ×3, Pet Handler Pro Certificate, Jiggly Jerboa (M) |
+| 06:15 | **510478**: Aurelicorn (NF), Rain Cloud Hat, Pet Handler Pro Certificate | **afissamuzfirah**: Dalmatian (FR) |
 | 06:11 | **simlexz**: Elephant (R) | **Lxzvinq**: Ride-A-Pet Potion ×17 |
 | 06:11 | **sammrgrc**: Ride-A-Pet Potion | **RukkaaStore**: Ezo Flying Squirrel ×17 |
 | 06:11 | **femaIetoji**: Halo ×3, Angel Wings ×3, Cherry-On-Top ×3, 2022 Birthday Party Hat ×3, Unicorn Horn ×2, Rainbow Maker, Chocolate Chip Bat Dragon (NFR), Frost Dragon (FR) | **Diamondpros1234**: Bat Dragon (FR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-27 06:11 UTC by the scrape workflow._
 | 06:11 | **RGAKL10**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×12 | **flex0mp**: Fairy Bat Dragon (FR) |
 | 06:11 | **flex0mp**: Turtle | **NotSerpentine**: Kangaroo (FR), Ride-A-Pet Potion ×4 |
 | 06:11 | **lillyspolars**: Strawberry Hatchlings (NFR) | **cuentasvacas4**: Turtle (FR), Strawberry Hatchlings, Strawberry Stroller |
-| 06:11 | **bl00Dsp11t**: Frost Fury, Ride-A-Pet Potion, Pupcicle (N) | **Insano_V48**: Strawberry Hatchlings |
-| 06:11 | **T1PSYANGEL**: Flash Weasel (MFR) | **qvsxia**: Mini Pig (FR) |
-| 06:06 | **cazzy123abc**: Alpaca, Lava Dragon (FR) | **yeetimaheadout7**: Strawberry Hatchlings (N), Arctic Fox (R) |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
