@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 03:56 UTC by the scrape workflow._
+_Updated 2026-12-27 04:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 03:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 59,773 | 2026-12-27T03:55 |
-| elve | 47 | 69,094 | 2026-12-27T03:55 |
+| amvgg | 47 | 59,940 | 2026-12-27T04:01 |
+| elve | 47 | 69,135 | 2026-12-27T04:01 |
 
-## AMVGG completed trades: 230,981 total
+## AMVGG completed trades: 231,002 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 785 |
+| 2026-12-27 | 806 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 03:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:55 | **Cherridoll76**: Crow (NFR), St Bernard (M) | **jeffgamerbonito**: Owl (FR), African Wild Dog (FR) |
-| 03:55 | **Dashchr**: Reindeer Dragon ×13 | **jackieiqp**: Ride-A-Pet Potion |
-| 03:55 | **Dashchr**: Reindeer Dragon ×18 | **K1llerK4y**: Fly-A-Pet Potion |
-| 03:55 | **deathhrosee**: Moonbeam Peacock (MFR), Black-Chested Pheasant (MFR) | **visualdesigners**: Lion Cub (MFR), Groundhog (MFR), Munchkin Cat (MFR), Hare (MFR), Snowball Pug (M), Fly-A-Pet Potion ×3 |
-| 03:55 | **barthsimso2006**: Turtle (FR) | **Paipapaprapaa**: Fly-A-Pet Potion ×14 |
-| 03:55 | **barthsimso2006**: Peppermint Penguin (FR) | **patasconqueso242**: Fly-A-Pet Potion ×18 |
-| 03:55 | **Sloww7364**: Angelic Mistletroll ×16 | **Alviann09**: Ride-A-Pet Potion |
-| 03:55 | **Raplegend493**: Peppermint Penguin (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Rainbow Dragon (R), Peahen, Black Chow-Chow | **barthsimso2006**: Alpaca (FR) |
-| 03:55 | **Xnixht**: Evil Unicorn (FR) ×3 | **endgame0551**: Frost Dragon (FR), Turtle (FR) |
-| 03:55 | **PhoenixEpic85**: Snowy Cookie ×18 | **Hxnette**: Fly-A-Pet Potion |
-| 03:55 | **OliviaOmega58**: 2022 Birthday Cupcake Shoes, Dango Penguins | **iiR3ALPEBBL3Sii**: 2022 Birthday Cake |
-| 03:55 | **XxFabianarblx**: Hare, Glyptodon (MFR) | **erickproari**: Lebkuchilla ×10 |
-| 03:55 | **cwupidbrae**: Goose (MFR) | **K3XYLA**: Strawberry Hatchlings (MFR), Aurelicorn (MFR) |
-| 03:55 | **Bebra132005**: Arctic Fox (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **topcik_568011**: Crocodile (R) |
-| 03:55 | **Ruusu_01**: Candicorn (NR) | **Fevrxemi**: Chocolate Chip Bat Dragon (FR) |
+| 04:01 | **x3DTON_5**: Reindeer Dragon ×12 | **sight3d**: Ride-A-Pet Potion |
+| 04:01 | **rottingzmbie**: Cow (MFR), Evil Unicorn (NFR) | **unicornsparkle20097**: Goose (MFR), Peppermint Penguin (FR), Cow (FR) |
+| 04:01 | **yxniile**: Crystal Egg ×6, White Choccybunny, Snowy Cookie | **Bxy_crwm**: Pupcicle |
+| 04:01 | **MinnieLadyYT**: Reindeer Dragon (NR) | **zmwkqbp**: Ride-A-Pet Potion |
+| 04:01 | **adoptmel781**: Chocolate Dutch Guinea Pig (NFR), Chocolate Dutch Guinea Pig (NR) | **SythrixMT**: Lion |
+| 04:01 | **Vallriena**: Candy Hare (MFR), Chef Gorilla (MFR), Panda (MFR), Puffer Fish (MFR), Ghost Bunny (MFR), Leopard Shark (MFR), Pig (MFR), Happy Duckling (MFR), Peach Owl (MFR), Apple Owl (MFR) | **Slimeswaztaken44**: Frost Dragon (FR) |
+| 04:01 | **palomitas238901**: Retired Egg ×12, Tarsier, Starfish, Toucan, Gumball Caterpillar, Mexican Wolf, Granny Wolf | **rubydiamond11122**: Unicorn |
+| 04:01 | **Dashchr**: Reindeer Dragon ×12 | **ikabackflip**: Lebkuchilla |
+| 04:01 | **Nora24JustPixelEmber**: Mini Pig (R) | **Angelaxxiz**: Alpaca (FR) |
+| 04:01 | **yunaluvscats**: Tiny Whiskerpips (M) | **zmwkqbp**: Ride-A-Pet Potion ×3 |
+| 04:01 | **Jorge4985**: Flaming Fox (NR), Ride-A-Pet Potion, Burger Boots, Butter Knife | **panch_008**: Aurelicorn |
+| 04:01 | **lxckynagi**: Angelic Mistletroll ×12 | **ghxstlyfriend**: Ride-A-Pet Potion |
+| 04:01 | **Kittycuty26**: Ride-A-Pet Potion ×2 | **DogtoOwl797**: Japan Egg ×9 |
+| 04:01 | **St0rm_Sniper89**: Sugar Glider (R), Fairy Bat Dragon (FR), Candicorn (FR), Kangaroo (FR) | **BUBBLESGIRL5678**: Cerberus (MFR), Chocolate Dutch Guinea Pig (MFR), Brown Springer Spaniel (MFR), Horse (MFR), Puptune (MFR), Giant Blue Scarab (MFR) |
+| 04:01 | **Yvanille_hxvn**: Aurelicorn (MFR), Sugar Glider (FR), Cow (R), Unicorn Horn, Unicorn (N) | **Slimeswaztaken44**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
