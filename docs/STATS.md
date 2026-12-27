@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 13:56 UTC by the scrape workflow._
+_Updated 2026-12-27 14:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 13:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 80,424 | 2026-12-27T13:56 |
-| elve | 47 | 92,895 | 2026-12-27T13:55 |
+| amvgg | 47 | 80,596 | 2026-12-27T14:01 |
+| elve | 47 | 92,939 | 2026-12-27T14:01 |
 
-## AMVGG completed trades: 233,202 total
+## AMVGG completed trades: 233,213 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 3,006 |
+| 2026-12-27 | 3,017 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 13:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 14:01 | **sisyohityeah90**: Ladybug (M) | **Thorniquelis**: Ride-A-Pet Potion ×2 |
+| 14:01 | **Princenezha23**: Owl (FR), Fly-A-Pet Potion | **akramovitch2008**: Blazing Lion (FR) ×2 |
+| 14:01 | **EmmaShadowStream**: Fallow Deer (R), Ride-A-Pet Potion | **ugl4st3phan**: Fly-A-Pet Potion ×5 |
+| 14:01 | **lauraxo_267**: Alley Cat (MFR), Dragonfruit Fox (MFR), Mule (MFR) | **Cinzsins**: Munchkin Cat (MFR), Hamster (MFR), Pet Handler Pro Certificate |
+| 14:01 | **Cocoa_top123**: Sugar Axolotl (N) | **tkmbfr**: Siamese Cat (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 14:01 | **Helper_dod**: Flamingo (FR) | **ljwempire777**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×4 |
+| 14:01 | **coloma1000_7**: Gemstone Egg | **kittywera5465**: Dance of Hatchlings Sticker |
+| 14:01 | **Selenix80037**: Holly Moth (M) | **NOBODYknows_1100**: Ride-A-Pet Potion |
+| 14:01 | **M1NKIY**: Pet Handler Pro Certificate | **Peresmechnik**: Fly-A-Pet Potion |
+| 14:01 | **M1NKIY**: Peppermint Penguin (R), Ride-A-Pet Potion | **Vilka08353**: Peppermint Penguin (FR) |
+| 14:01 | **kwonosuu**: 2022 Birthday Cake, Unicorn Horn | **cherryyz2008**: Strawberry Shortcake Bat Dragon (FR) |
 | 13:56 | **chapa4ka579**: Ride-A-Pet Potion | **MapleLull**: Pupcake ×2 |
 | 13:56 | **chapa4ka579**: Ride-A-Pet Potion | **MapleLull**: Pupcake ×2 |
 | 13:56 | **kttyghoulx**: Ride-A-Pet Potion | **psykotikxx_x**: Shadow Dragon Animated Sticker |
 | 13:56 | **AmWillowHi**: Nautilus, Unicorn, Pain au Chat | **MapleLull**: Ride-A-Pet Potion |
-| 13:56 | **rats4441**: Ride-A-Pet Potion | **Albinka_formanchuk9**: Violet Friend (M) |
-| 13:56 | **kevinnx_25**: Sugar Glider (FR), Lebkuchilla (M), Bush Elephant, Honey Badger, Lebkuchilla (N) | **KebapciHasann**: Rainbow Maker |
-| 13:56 | **abscbngma123456**: Reindeer Dragon ×16 | **Noi1re3**: Ride-A-Pet Potion |
-| 13:56 | **Cut_Soyul**: Ride-A-Pet Potion ×4 | **minu_0YT**: Ballet Swan (FR) |
-| 13:56 | **Margolikalo**: Pig (R), Ride-A-Pet Potion, Mythic Egg | **itz_variksa**: Munchkin Cat |
-| 13:56 | **awvanibbg**: Sugar Axolotl (N), Chocolate Dutch Guinea Pig (N) | **Cocoa_top123**: Strawberry Hatchlings ×4 |
-| 13:56 | **avid_101XD**: Strawberry Hatchlings (R), Ride-A-Pet Potion | **Lupaeis**: Strawberry Hatchlings (FR) |
-| 13:56 | **virtueror**: Ride-A-Pet Potion, Security Spotlight | **tessadegroot2009**: Preppy Capuchin Monkey, Pink Betta Fish, Hamster ×2, Green Amazon, Gingerbread Mouse |
-| 13:56 | **lmaoitsJoseph**: Reindeer Dragon ×18 | **dfrj_t**: Fly-A-Pet Potion |
-| 13:56 | **BUNUIUEWR**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings, Arctic Fox (R), Arctic Fox, Turtle (FR), Fly-A-Pet Potion ×2 | **Red_Spider228**: Cryptid (FR) |
-| 13:56 | **CutestAstro**: Lion (FR), Fly-A-Pet Potion ×3 | **princess_pizzanice**: Kangaroo (FR) |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
