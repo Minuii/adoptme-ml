@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 01:26 UTC by the scrape workflow._
+_Updated 2026-12-27 01:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 01:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 54,653 | 2026-12-27T01:26 |
-| elve | 47 | 62,884 | 2026-12-27T01:25 |
+| amvgg | 47 | 54,877 | 2026-12-27T01:30 |
+| elve | 47 | 62,941 | 2026-12-27T01:31 |
 
-## AMVGG completed trades: 230,500 total
+## AMVGG completed trades: 230,521 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 304 |
+| 2026-12-27 | 325 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 01:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:26 | **OG_Kylen44840**: King Bee (MFR) | **unxknwww177**: Aurelicorn (R) |
-| 01:26 | **kiastropicaal**: Fly-A-Pet Potion, Pomeranian | **Ami_Mixed**: Ride-A-Pet Potion ×2 |
-| 01:26 | **NeZoX_10**: Rain Cloud Hat | **nnk_ill**: Fly-A-Pet Potion ×9 |
-| 01:26 | **earth2starnyy**: Flaming Fox (MR) | **zackattack11990alt2**: Chocolate Dutch Guinea Pig (MR), Longhorn Cow (MR), Ghost (MFR) |
-| 01:26 | **Sloww7364**: Angelic Mistletroll ×16 | **Vicloqe**: Ride-A-Pet Potion |
-| 01:26 | **mariamgoo**: Dimension Drifter | **OfficialAaliyahchan**: Eggnog Dog |
-| 01:26 | **BYBUCKSSTORAGE**: Undead Jousting Horse (MFR) ×10, Mini Pig (NFR), Kangaroo (MFR), Dancing Dragon (MFR), Unicorn Horn, 2022 Birthday Party Horn, Tiny Wings, Cow (R) | **lovesitate293**: Frost Dragon (FR) ×9, Owl ×2, Owl (FR), Parrot (FR) ×3, Crow (FR) ×2 |
-| 01:26 | **el_anto8roblox**: Lebkuchilla (N) | **SafiyaKwt**: Lebkuchilla ×5 |
-| 01:26 | **u_rwx1**: Evil Unicorn (FR), Arctic Reindeer (FR), Fly-A-Pet Potion ×3, Golden Lettuce, Rainbow Stroller | **Yzoox7**: Balloon Unicorn (FR) |
-| 01:26 | **addmymain_onprofile**: Aurelicorn (R) | **nnoseras**: Aurora Fox (R), Butter Knife ×2, Rain Hat, White Chef Hat ×2, Burger Boots, Strawberry Shortcake Bow, Tutu, Nature's Crown, Star Sunglasses, Toasty Red Panda, Highland Cow, Stray Cat Dragon ×2, Reindeer Dragon ×2 |
-| 01:26 | **santrababaaa**: Parrot (FR) ×2, Blazing Lion (R), Mini Pig (NFR), Haetae (FR), Arctic Reindeer (FR), Cabbit, Hot Doggo | **Str_ge46**: Bat Dragon (FR) |
-| 01:21 | **AlyoshaKaramaazov**: Evil Unicorn (FR), Grim Dragon (NFR), Strawberry Hatchlings, Border Collie | **munchaskyworld**: Crow (FR) |
-| 01:21 | **LadyHackYT**: Strawberry Hatchlings, Aestus, Solaris | **Herlyss08**: Aurelicorn |
-| 01:21 | **rainpub**: Crocodile (FR), Pig (R), Rose Dragon (R), Strawberry Hatchlings (R) | **Hikonik**: Lion (NFR) |
-| 01:21 | **Tino_g0mez**: Shark Puppy (MFR), Shark Puppy (FR) ×4 | **JasperCJ161**: Sea Slug (MFR), Ride-A-Pet Potion |
+| 01:30 | **gosyll189**: Frosty Glow Mega Neon Paint | **lowkeykylax**: Ride-A-Pet Potion |
+| 01:30 | **1pika12**: S'mores Raccoon, Dracula Fish (N) | **Rofodifigofo**: Zombie Wolf |
+| 01:30 | **Sunset_Honeyz**: Majestic Pony (MFR) | **boundedmoney**: Strawberry Shortcake Bat Dragon (FR) |
+| 01:30 | **Angelbatista_me2**: Dalmatian (FR) | **UNPOLLO777_XD**: Unicorn (MFR) ×4 |
+| 01:30 | **Idktbhplsshush**: Brown Bear (MFR), Jousting Horse (MFR), Moose Calf (MFR) | **kaylamicmi**: Elephant (MFR) |
+| 01:30 | **AzureMinesAreCool**: Ride-A-Pet Potion | **sugardollzs**: Crystal Egg ×18 |
+| 01:30 | **gyrex111**: White Amazon (MFR) | **Siren_AriaBlaze**: Aurelicorn, Fly-A-Pet Potion ×2 |
+| 01:30 | **Enzochettoss**: Candyfloss Chick (FR), Kangaroo (FR) | **Swaga1945**: Alpaca (FR) |
+| 01:30 | **Babyofy5**: Strawberry Penguin, French Bulldog (N), Black Springer Spaniel (NR), Jester Dragon, Golden Chow-Chow, Candy Cane Snail, Cake Friend, Leopard Cat, Chihuahua, Headless Horse, Black Macaque, Castle Hermit Crab ×2, Pupcake, Kitsune, Buffalo | **MegaPoslaTV**: Strawberry Hatchlings ×3 |
+| 01:30 | **cafelle2O2**: Albino Monkey (R) | **michmommy**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×6 |
+| 01:30 | **amys_happy**: Frostbite Bear (NFR), Frostbite Bear, Jester Dragon, Spring Bunny Hood | **Lnax4x**: Siamese Cat, Candicorn (R) |
+| 01:30 | **fawnmariex**: Dalmatian (FR) | **AbsorbmyHatred_heh**: Peppermint Penguin (FR), Candicorn (FR), Sheeeeep, Spring Bunny Hood |
+| 01:30 | **Antonnyalexander2009**: Hot Doggo (MFR), Red Sand Dollar (MFR), Lion Cub (FR), Groundhog (R), Ice Cream Cone Hat | **palomitaKawaiXD**: Mini Pig (MFR) |
+| 01:30 | **Sksisisisiskskjssja**: Candicorn | **XSad_CharaX**: Fly-A-Pet Potion ×9 |
+| 01:30 | **TESTACC1114_0**: Blue Boohoo Mega Neon Paint, Candy Cane Mega Neon Paint, Hooray Pink Mega Neon Paint, Candy Flare Mega Neon Paint | **lowkeykylax**: Fly-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
