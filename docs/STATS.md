@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 00:11 UTC by the scrape workflow._
+_Updated 2026-12-27 00:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 00:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 51,638 | 2026-12-27T00:11 |
-| elve | 47 | 59,234 | 2026-12-27T00:10 |
+| amvgg | 47 | 51,827 | 2026-12-27T00:15 |
+| elve | 47 | 59,314 | 2026-12-27T00:16 |
 
-## AMVGG completed trades: 230,239 total
+## AMVGG completed trades: 230,243 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 43 |
+| 2026-12-27 | 47 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,6 +39,10 @@ _Updated 2026-12-27 00:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:16 | **girlgameraaaaaaa**: Fly-A-Pet Potion ×3 | **roxceie**: Dango Penguins (N) |
+| 00:16 | **Aguiemiliano6**: Tilcayo, Ride-A-Pet Potion, Clownfish (NR), Cattuccino (N) | **Elve_ii**: Aurelicorn |
+| 00:16 | **Boypizza132**: Alpaca (R) | **Ilovewaffles1707**: Turtle (R), Munchkin Cat (R) |
+| 00:16 | **chikilina12345679**: Kangaroo (NFR), Tan Chow-Chow (FR) | **hskthrblx**: Chocolate Chip Bat Dragon (FR) |
 | 00:11 | **sassy_queen123470**: Ride-A-Pet Potion | **Kashii_ya**: Snowy Fox |
 | 00:11 | **stoqnhr**: Rose Dragon (MFR) | **1krl9**: Slime (MFR), Zombie Wolf (MFR), Tiny Wings, Flaming Fox, Puffer Fish, Lebkuchilla ×2, Pupcicle, Ice Cream Hermit Crab ×2, Count Slothula, Chihuahua, Shadow Dragon Ducky |
 | 00:11 | **michu23angmk**: Tiny Whiskerpips ×10 | **Azamiscrt**: Ride-A-Pet Potion |
@@ -50,10 +54,6 @@ _Updated 2026-12-27 00:11 UTC by the scrape workflow._
 | 00:06 | **hii_addmeinmymain**: Unicorn Horn, Nessie (R), Ride-A-Pet Potion ×3, Moon Rabbit | **Cinzsins**: Angel Wings |
 | 00:06 | **loafactory**: Caterpillar (MFR) | **kaibodydump**: Halo, Unicorn Horn, Rain Cloud Hat, Cherry-On-Top, Rainbow Maker |
 | 00:06 | **xDxvil777**: Ride-A-Pet Potion ×5 | **heladitoooUnU**: Fly-A-Pet Potion ×3 |
-| 00:06 | **ixcyzyy**: Hare (MFR), Harp Seal (MFR) | **SELVIS2027**: Cow (NFR) |
-| 00:06 | **6Dead_cat**: Mistletoe Mimic Dust, Motorized Sofa, Reindeer Dragon | **deidara_saijo28**: Ride-A-Pet Potion |
-| 00:06 | **ilove_amvgg**: Ezo Flying Squirrel (M), Ocelot (M) | **33K_O**: Reindeer Dragon (M) |
-| 00:06 | **Valopraa01**: Unicorn Horn, Aurelicorn (FR), Aurelicorn, Copycat, Spring Bunny Hood | **Sundaymeto**: Arctic Reindeer (FR), Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
