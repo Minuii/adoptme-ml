@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 23:11 UTC by the scrape workflow._
+_Updated 2026-12-27 23:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 23:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 100,027 | 2026-12-27T23:11 |
-| elve | 47 | 115,737 | 2026-12-27T23:10 |
+| amvgg | 47 | 100,214 | 2026-12-27T23:15 |
+| elve | 47 | 115,775 | 2026-12-27T23:16 |
 
-## AMVGG completed trades: 236,111 total
+## AMVGG completed trades: 236,143 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 5,915 |
+| 2026-12-27 | 5,947 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 23:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:11 | **Lingling111206**: Mini Schnauzer (MR), S'mores Raccoon (M), Business Monkey (MR), Snow Owl (MFR), Ghost Dog (MR) | **dojejebegsid**: Nessie (MFR), Golden Unicorn (M) |
-| 23:11 | **aryyqv**: Skelebat (N), Clockwork Mouse (M), Thunderfisher (M) | **TheEndlessFlower**: Ride-A-Pet Potion ×2 |
-| 23:11 | **TheMaddiePlayzYT101**: Cryptid (FR), Dancing Dragon (FR) | **lustxxz**: Cabbit (FR), Dalmatian (R) |
-| 23:11 | **yuni89**: Arctic Dusk Dragon (NFR) | **NottJaffeth**: Ride-A-Pet Potion ×12 |
-| 23:11 | **Sinn9d**: Summer Walrus Sunhat | **oceanxxvv**: Retired Egg ×18 |
-| 23:11 | **Hatersgonhate44**: Majestic Pony (MFR), Bunny Swirl (MFR), Moon Rabbit (MFR), Happy Duckling (MFR), Pupcake (MFR) | **brwuisedmyheart**: Fallow Deer (MFR) |
-| 23:11 | **J3LLY4H0LDer**: Tiny Whiskerpips (N), Pupcicle ×2 | **jimni13300**: Ride-A-Pet Potion |
-| 23:11 | **Anna_Flora1**: Ride-A-Pet Potion ×6 | **CakeRose17**: Bald Eagle |
-| 23:11 | **shesheshy**: Strawberry Hatchlings, Ride-A-Pet Potion | **pvstel_mint**: Aurelicorn |
-| 23:11 | **silvergrillx**: Christmas Pudding Pup (MFR), Dango Penguins (MFR), Honey Badger (MFR), Pom Pom Lemming (M), Candyfloss Mega Neon Paint | **obv1kylxx**: Border Collie (MFR) |
-| 23:11 | **MissySendy**: Frost Dragon (FR), Cabbit (R), Dalmatian (R), Ride-A-Pet Potion ×7 | **21kStock**: Giraffe (FR) |
-| 23:11 | **Max051812**: Fairy Bat Dragon (NFR), Gemstone Egg ×3, White Chef Hat | **Emberlight_Warriors**: Siamese Cat (NFR) |
-| 23:11 | **PH_dylan2**: Angelic Mistletroll ×12 | **TheEndlessFlower**: Ride-A-Pet Potion |
-| 23:11 | **sopiqqw**: Fly-A-Pet Potion, Purrowl | **Ananas_87690**: Ride-A-Pet Potion ×2 |
-| 23:11 | **yuni89**: Arctic Dusk Dragon (N) | **sunday0_01**: Ride-A-Pet Potion ×11 |
+| 23:15 | **Mashka02015**: Fly-A-Pet Potion ×4 | **tyviull**: Fallow Deer |
+| 23:15 | **0Neizvestnost0**: Harp Seal (N) | **AJphantomisheree**: Fly-A-Pet Potion ×3 |
+| 23:15 | **wkittenm**: Alicorn ×9 | **cupcakesquad2097**: Ride-A-Pet Potion |
+| 23:15 | **Robloxiana_xxx2011**: Tiny Whiskerpips ×15 | **Poo7221h**: Fly-A-Pet Potion |
+| 23:15 | **aryyqv**: Scarecrow Crow | **GabyOtak00**: Snowy Fox |
+| 23:15 | **ReiHanna30**: Ruddy Duck (N) | **GabyOtak00**: Ezo Flying Squirrel (N) |
+| 23:15 | **lovealleycats**: Unicorn | **Maddeemonkey**: Ride-A-Pet Potion |
+| 23:15 | **dtxttrad**: Frost Dragon (NFR), Alpaca (MFR), Mini Pig (MFR), African Wild Dog (FR), Hot Doggo (FR), 2022 Birthday Cake, French Bulldog (MR), Puffer Fish (MR), Unicorn Horn, Copycat ×2 | **P1PS1E**: African Wild Dog (MFR) |
+| 23:15 | **Lovescows100**: Alley Cat (MFR) | **Xxkitkat06**: Toy Monkey (MFR), Wooly Rhino (MR) |
+| 23:15 | **jeffgamerbonito**: Peppermint Penguin (MFR), Parrot (FR), Goose (FR), Peppermint Penguin (R), Frost Fury (FR) | **ii_xcupid**: Shadow Dragon (FR) |
+| 23:15 | **VictoriaDimond12345**: Ride-A-Pet Potion, Teddy Bear Friend (M) | **nicornejaun**: Fly-A-Pet Potion |
+| 23:15 | **OBV1XIVA**: Arctic Dusk Dragon | **xaoichaanx**: Alley Cat |
+| 23:15 | **moonlightshaniya**: Ride-A-Pet Potion | **fefepandapro**: Black Panther |
+| 23:15 | **Mimi_gamerw**: Dragonfruit Fox, Ride-A-Pet Potion, Eaten Donut, St Bernard | **xv3mpirezZ**: Spring Bunny Nose |
+| 23:15 | **05CL4MPZ**: Fairy Bat Dragon (FR), Candicorn (FR), Strawberry Hatchlings | **Kxrma_Zero**: Turtle (NFR) |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
