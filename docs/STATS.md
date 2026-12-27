@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 04:01 UTC by the scrape workflow._
+_Updated 2026-12-27 04:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 04:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 59,940 | 2026-12-27T04:01 |
-| elve | 47 | 69,135 | 2026-12-27T04:01 |
+| amvgg | 47 | 60,296 | 2026-12-27T04:11 |
+| elve | 47 | 69,670 | 2026-12-27T04:10 |
 
-## AMVGG completed trades: 231,002 total
+## AMVGG completed trades: 231,031 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 806 |
+| 2026-12-27 | 835 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 04:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:01 | **x3DTON_5**: Reindeer Dragon ×12 | **sight3d**: Ride-A-Pet Potion |
-| 04:01 | **rottingzmbie**: Cow (MFR), Evil Unicorn (NFR) | **unicornsparkle20097**: Goose (MFR), Peppermint Penguin (FR), Cow (FR) |
-| 04:01 | **yxniile**: Crystal Egg ×6, White Choccybunny, Snowy Cookie | **Bxy_crwm**: Pupcicle |
-| 04:01 | **MinnieLadyYT**: Reindeer Dragon (NR) | **zmwkqbp**: Ride-A-Pet Potion |
-| 04:01 | **adoptmel781**: Chocolate Dutch Guinea Pig (NFR), Chocolate Dutch Guinea Pig (NR) | **SythrixMT**: Lion |
-| 04:01 | **Vallriena**: Candy Hare (MFR), Chef Gorilla (MFR), Panda (MFR), Puffer Fish (MFR), Ghost Bunny (MFR), Leopard Shark (MFR), Pig (MFR), Happy Duckling (MFR), Peach Owl (MFR), Apple Owl (MFR) | **Slimeswaztaken44**: Frost Dragon (FR) |
-| 04:01 | **palomitas238901**: Retired Egg ×12, Tarsier, Starfish, Toucan, Gumball Caterpillar, Mexican Wolf, Granny Wolf | **rubydiamond11122**: Unicorn |
-| 04:01 | **Dashchr**: Reindeer Dragon ×12 | **ikabackflip**: Lebkuchilla |
-| 04:01 | **Nora24JustPixelEmber**: Mini Pig (R) | **Angelaxxiz**: Alpaca (FR) |
-| 04:01 | **yunaluvscats**: Tiny Whiskerpips (M) | **zmwkqbp**: Ride-A-Pet Potion ×3 |
-| 04:01 | **Jorge4985**: Flaming Fox (NR), Ride-A-Pet Potion, Burger Boots, Butter Knife | **panch_008**: Aurelicorn |
-| 04:01 | **lxckynagi**: Angelic Mistletroll ×12 | **ghxstlyfriend**: Ride-A-Pet Potion |
-| 04:01 | **Kittycuty26**: Ride-A-Pet Potion ×2 | **DogtoOwl797**: Japan Egg ×9 |
-| 04:01 | **St0rm_Sniper89**: Sugar Glider (R), Fairy Bat Dragon (FR), Candicorn (FR), Kangaroo (FR) | **BUBBLESGIRL5678**: Cerberus (MFR), Chocolate Dutch Guinea Pig (MFR), Brown Springer Spaniel (MFR), Horse (MFR), Puptune (MFR), Giant Blue Scarab (MFR) |
-| 04:01 | **Yvanille_hxvn**: Aurelicorn (MFR), Sugar Glider (FR), Cow (R), Unicorn Horn, Unicorn (N) | **Slimeswaztaken44**: Frost Dragon (FR) |
+| 04:11 | **Lapiseroch2**: Latte Kitsune (MFR), Ice Cream Hermit Crab (MFR), Alley Cat (MFR), Fly-A-Pet Potion ×5, Pet Handler Pro Certificate ×2 | **kokoliam17**: Candicorn (MFR) |
+| 04:11 | **idktobehonestkj**: Pain au Chat ×18 | **blessedconnections**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 04:11 | **iscarielle**: Crystal Egg ×18 | **kitty_303303303**: Ride-A-Pet Potion |
+| 04:11 | **Iambeast7756**: California Condor (M) ×12 | **ameyyass**: Fly-A-Pet Potion ×2 |
+| 04:11 | **apprehensing**: Gaelic Fae (MFR), Kangaroo (NFR) | **marchthenewest**: Silverback Gorilla (MFR) |
+| 04:11 | **ameyyass**: Ride-A-Pet Potion ×2 | **pao_gard**: Tealwood Monster (M) |
+| 04:11 | **2000sidol**: Elephant (R), Copter Hat, Shadow Aura | **Celestelikespizza**: Christmas Egg |
+| 04:11 | **2000sidol**: Bush Elephant (R), Pumpkin Carriage | **L_person21**: Bush Elephant |
+| 04:11 | **mxruth01**: Ride-A-Pet Potion ×4, Crystal Egg ×14 | **memes_arereal378**: Aussie Egg |
+| 04:11 | **Iambeast7756**: Waffle Wyrm (M) | **ameyyass**: Fly-A-Pet Potion |
+| 04:11 | **2000sidol**: Nautilus, Irish Elk ×3, Amami Rabbit | **Bow_trader**: Soulfire Animated Sticker ×9 |
+| 04:11 | **Sachinyopagodna**: Robot ×4 | **dondron399**: Retired Egg ×3 |
+| 04:11 | **Alissa_lovely90**: Panda (MFR) | **juliszxy**: Strawberry Hatchlings, Panda (NR), Lebkuchilla (N) |
+| 04:11 | **nafilow**: Dalmatian (FR) | **LEACHE5**: Aurelicorn ×6 |
+| 04:11 | **luvlyful**: Cow (NFR), Dalmatian (FR), Reindeer (NR), Unicorn (MR) | **adoptmetrades2626**: Candicorn (MFR) |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
