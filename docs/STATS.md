@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 10:41 UTC by the scrape workflow._
+_Updated 2026-12-27 10:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 10:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 73,615 | 2026-12-27T10:41 |
-| elve | 47 | 85,115 | 2026-12-27T10:40 |
+| amvgg | 47 | 73,774 | 2026-12-27T10:45 |
+| elve | 47 | 85,132 | 2026-12-27T10:45 |
 
-## AMVGG completed trades: 232,383 total
+## AMVGG completed trades: 232,404 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 2,187 |
+| 2026-12-27 | 2,208 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 10:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:41 | **Nick_on1Ipad**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Strawberry Hatchlings (NFR), Strawberry Hatchlings (NF), Candicorn, Fly-A-Pet Potion | **Princenezha23**: Parrot (FR) |
-| 10:41 | **Sunshineyskies**: 2022 Birthday Party Hat, Mini Schnauzer | **alolalolaloa**: Dango Penguins (MFR) |
-| 10:41 | **Imbalacka**: Strawberry Hatchlings (R) ×2 | **RANDYRENO_ALT**: Strawberry Hatchlings ×2 |
-| 10:41 | **sabrina_zhjw**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×7, Pet Handler Pro Certificate ×3 | **myAccountKLASSHO_MHE**: Kangaroo (FR) |
-| 10:41 | **cluvkix**: Ride-A-Pet Potion | **sjskbdbsnsks**: Pets Plus Sticker Pack |
-| 10:41 | **Vadim_199618**: Cabbit (FR) | **Adopt_MeLover123454**: Siamese Cat, Munchkin Cat (R), Ride-A-Pet Potion ×2 |
-| 10:41 | **IUwUHello_FriendUwUI**: Ride-A-Pet Potion | **CharlotteLuvsLattes3**:  |
-| 10:41 | **Mariia_milkii**: Unicorn, Gold Tiara | **user444sh**: Ride-A-Pet Potion |
-| 10:41 | **bl00Dsp11t**: Cattuccino | **KOT_229922**: Choco Penguin |
-| 10:41 | **Nola1234512345**: Shrew (NFR), Polar Bear (NFR) | **vextvz**: Golden Dragon (M), Golden Unicorn (M), Golden Griffin (M), Diamond Dragon (M), Diamond Unicorn (M), Diamond Griffin (M), Unicorn (M), Dragon (MFR) |
-| 10:41 | **fr_alex8**: Pain au Chat ×3, Purrowl ×2 | **super_dishik**: Magic House Door |
-| 10:41 | **VGLM05**: Ride-A-Pet Potion | **LagnerVove**: Ice Queen Mega Neon Paint |
-| 10:41 | **NariMarryMee**: Octopus (NR) | **Polina_kotik193821**: Cake Friend ×5 |
-| 10:41 | **cute_Marshmellow124**: Waffle Wyrm (M), Milk Choccybunny (N) | **dollxx_zz**: Fly-A-Pet Potion |
-| 10:41 | **5gn6tfl**: Angelic Mistletroll ×18 | **sintoo_0**: Ride-A-Pet Potion |
+| 10:45 | **catgirlhaha19**: Amami Rabbit (MR) | **uianshu**: Ride-A-Pet Potion ×10 |
+| 10:45 | **kirschchenHD**: Ride-A-Pet Potion | **Cattychiee**: Crystal Egg ×18 |
+| 10:45 | **Dashchr**: Reindeer Dragon ×13 | **BURN1NG_H34RT**: Ride-A-Pet Potion |
+| 10:45 | **itz_sweert**: Zodiac Minion Chick (R), Snowy Walrus (N), 2026 Birthday Butterfly (N) | **funny0rat_TV**: Ride-A-Pet Potion |
+| 10:45 | **ilovemcdofries4**: Fly-A-Pet Potion | **Siren_AriaBlaze**: Golden Penguin (R) |
+| 10:45 | **whereismyl0ver**: Jester Dragon, Ride-A-Pet Potion, Pet Handler Pro Certificate, Hooray (N), Chihuahua (N), Tuxedo Cat, Royal Palace Spaniel, Berry Cool Cube | **addmymain_onprofile**: Aurelicorn |
+| 10:45 | **Jayd_enLight36**: Pet Handler Pro Certificate ×10, Fly-A-Pet Potion, Ride-A-Pet Potion | **DalePearson8409**: Candyfloss Chick (FR) |
+| 10:45 | **ElveKati_U2**: Lion (FR), Candyfloss Chick (FR) | **yuioedf**: Cow (FR) |
+| 10:45 | **HahaTigrica**: Kangaroo (R) | **eer5d4y**: Pig (F), Aurelicorn (R) |
+| 10:45 | **5gn6tfl**: Angelic Mistletroll ×16 | **w1_ixo**: Ride-A-Pet Potion |
+| 10:45 | **1kweezzee**: Flamingo (R) | **amirixie**: Munchkin Cat, Pink Cat Ear Headphones, Spring Bunny Feet, Ride-A-Pet Potion ×6 |
+| 10:45 | **mia123alic**: Pain au Chat | **Midnight_Playz7993**: Snowy Cookie ×2 |
+| 10:45 | **krytoutwix**: Lemonade Stand, Snow Cone Stand, Caticorn Rattle | **zfjsfitst55**: Ride-A-Pet Potion |
+| 10:45 | **wichi_1l**: Aurelicorn ×2 | **XOBVSJAZIONX**: Kangaroo (FR) |
+| 10:45 | **Loloxxys**: Skelicorn ×5 | **RatFire1461**: Reindeer Dragon ×5 |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
