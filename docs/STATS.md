@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 00:01 UTC by the scrape workflow._
+_Updated 2026-12-27 00:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,13 +13,14 @@ _Updated 2026-12-27 00:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 51,213 | 2026-12-27T00:01 |
-| elve | 47 | 58,715 | 2026-12-27T00:01 |
+| amvgg | 47 | 51,638 | 2026-12-27T00:11 |
+| elve | 47 | 59,234 | 2026-12-27T00:10 |
 
-## AMVGG completed trades: 230,196 total
+## AMVGG completed trades: 230,239 total
 
 | Day (UTC) | Trades |
 |---|---|
+| 2026-12-27 | 43 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -33,27 +34,26 @@ _Updated 2026-12-27 00:01 UTC by the scrape workflow._
 | 2026-12-16 | 4,321 |
 | 2026-12-15 | 4,378 |
 | 2026-12-14 | 5,013 |
-| 2026-12-13 | 6,935 |
 
 ### Latest 15
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:55 | **Sofia_dia123**: Ride-A-Pet Potion | **ClxudsandRxin**: Crystal Egg ×18 |
-| 23:55 | **svjski**: Chocolate Dutch Guinea Pig | **1TSCLA1REX0**: Cannon Stroller |
-| 23:55 | **KotMonster7**: Polar Bear | **Elisawayy**: Fly-A-Pet Potion ×2 |
-| 23:55 | **AvOkAdo_Li8**: Moon Egg ×4 | **Jdiwbakva**: Amami Rabbit |
-| 23:55 | **ander3322**: Cow (FR), Kangaroo (FR), Lebkuchilla ×2, Fly-A-Pet Potion | **anihao17**: Orchid Butterfly |
-| 23:55 | **piano29th**: Candicorn, Matcha Cat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **YakubisoSon**: Turtle (FR) |
-| 23:55 | **1Biahsz_altx**: Pupcicle ×3 | **j2941s**: Ride-A-Pet Potion |
-| 23:55 | **Kuboyasu_saiki**: Dingo (M), Ratatoskr (M), Hopbop (M), Japanese Snow Fairy (M), Aye Aye (M), Oakee (M), Island Tarsier (M) | **BURN1NG_H34RT**: Copycat |
-| 23:55 | **25K_ILove**: Mini Pig (FR), Goose (FR), Sneak Weasel (MR), Boohoo (M), Spring Bunny Nose | **so_imJoys**: Cryptid (FR) |
-| 23:55 | **Fernando_13146**: Fly-A-Pet Potion, Flower Power Duckling | **ENNARD_010203**: Ride-A-Pet Potion ×2 |
-| 23:55 | **hollywoodwow1**: Siamese Cat (MFR) | **deathhrosee**: Hero Gibbon (MFR), Hero Gibbon (M), Strawberry Hatchlings (N) |
-| 23:55 | **SPovitzki**: Ride-A-Pet Potion ×17, Yellow Designer Backpack | **Paipapaprapaa**: Fly-A-Pet Potion ×9 |
-| 23:55 | **TeezYeez**: Angel Wings | **sleepy_s0ren**: Siamese Cat (FR) |
-| 23:55 | **unicornsparkle20097**: Mushroom Friend (NR), Polar Bear, Fly-A-Pet Potion, Wolf (NFR), Spring Bunny Feet, Chicken (FR), Squid (FR), Ride-A-Pet Potion ×2, Golden Albatross (F), Chimera (R), Horse (R) | **Diec19Nuevec**: Crocodile (FR) |
-| 23:55 | **jess21059**: Fly-A-Pet Potion | **0kayGhoul**: Ride-A-Pet Potion ×2 |
+| 00:11 | **sassy_queen123470**: Ride-A-Pet Potion | **Kashii_ya**: Snowy Fox |
+| 00:11 | **stoqnhr**: Rose Dragon (MFR) | **1krl9**: Slime (MFR), Zombie Wolf (MFR), Tiny Wings, Flaming Fox, Puffer Fish, Lebkuchilla ×2, Pupcicle, Ice Cream Hermit Crab ×2, Count Slothula, Chihuahua, Shadow Dragon Ducky |
+| 00:11 | **michu23angmk**: Tiny Whiskerpips ×10 | **Azamiscrt**: Ride-A-Pet Potion |
+| 00:11 | **officially_stupid110**: Strawberry Hatchlings (FR), S'mores Raccoon (M), Lebkuchilla (NFR), Spring Bunny Hood, Spring Bunny Nose | **amvggalt1**: Munchkin Cat (NFR) |
+| 00:11 | **empty09898**: Happy Clam (MFR), Flaming Fox (MR), Swan (NR), Fly-A-Pet Potion | **earth2starnyy**: Strawberry Shortcake Bat Dragon (NFR) |
+| 00:11 | **Adoptme_issues**: Reindeer Dragon ×13 | **kylebarcebas1**: Ride-A-Pet Potion |
+| 00:11 | **Adoptme_issues**: Reindeer Dragon ×18 | **lvrvqll**: Fly-A-Pet Potion |
+| 00:11 | **BALLERINA_EMI**: Paint Sealer ×18 | **Eloooalsoalos**: Ride-A-Pet Potion |
+| 00:06 | **hii_addmeinmymain**: Unicorn Horn, Nessie (R), Ride-A-Pet Potion ×3, Moon Rabbit | **Cinzsins**: Angel Wings |
+| 00:06 | **loafactory**: Caterpillar (MFR) | **kaibodydump**: Halo, Unicorn Horn, Rain Cloud Hat, Cherry-On-Top, Rainbow Maker |
+| 00:06 | **xDxvil777**: Ride-A-Pet Potion ×5 | **heladitoooUnU**: Fly-A-Pet Potion ×3 |
+| 00:06 | **ixcyzyy**: Hare (MFR), Harp Seal (MFR) | **SELVIS2027**: Cow (NFR) |
+| 00:06 | **6Dead_cat**: Mistletoe Mimic Dust, Motorized Sofa, Reindeer Dragon | **deidara_saijo28**: Ride-A-Pet Potion |
+| 00:06 | **ilove_amvgg**: Ezo Flying Squirrel (M), Ocelot (M) | **33K_O**: Reindeer Dragon (M) |
+| 00:06 | **Valopraa01**: Unicorn Horn, Aurelicorn (FR), Aurelicorn, Copycat, Spring Bunny Hood | **Sundaymeto**: Arctic Reindeer (FR), Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,794 since 2023-09-16
 
