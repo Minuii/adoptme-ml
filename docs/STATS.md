@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 17:46 UTC by the scrape workflow._
+_Updated 2026-12-27 17:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 17:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 88,743 | 2026-12-27T17:45 |
-| elve | 47 | 101,861 | 2026-12-27T17:45 |
+| amvgg | 47 | 89,121 | 2026-12-27T17:55 |
+| elve | 47 | 102,499 | 2026-12-27T17:55 |
 
-## AMVGG completed trades: 234,442 total
+## AMVGG completed trades: 234,509 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 4,246 |
+| 2026-12-27 | 4,313 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 17:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:45 | **StankFart_Jr**: Frost Dragon Backpack, Lunar Gold Tiger (MFR), Ice Cream Cone Hat | **Queen_CK26**: Silverback Gorilla (MFR) |
-| 17:45 | **mobimaa**: Owl (FR) | **Rains_YT**: Dalmatian (FR), Cabbit (FR), Alpaca (R), Goose (R), Ring-Tailed Lemur (NR), Ride-A-Pet Potion |
-| 17:45 | **kdkejwjsjd**: Lion Cub (MFR), Tilcayo (N) | **Mamabean0807**: Tilcayo (MFR) |
-| 17:45 | **129x956**: Albino Monkey (MFR) | **SkaterPlayzQueen2016**: Field Mouse (MFR), Cheetah (MR), Prismatic Butterfly (MFR), Kookaburra |
-| 17:45 | **koducki**: Strawberry Hatchlings (NFR), Tiny Wings | **AXOLOTL_35354**: Aurelicorn (NFR) |
-| 17:45 | **The1AndOnlyClyde**: 2022 Birthday Cupcake Shoes, Unicorn Backpack | **Avg_nimka**: 2022 Birthday Cake |
-| 17:45 | **0021xv**: Goat (FR), Cupid Dragon, Ride-A-Pet Potion | **luevixx**: Strawberry Tortle (FR) |
-| 17:45 | **TheRataYTQueso2**: Angus Calf (M) | **kartoshka_spogriba**: Ride-A-Pet Potion |
-| 17:45 | **Flaptzyy_16**: Brown Bear ×2 | **Sweet_Butter1049**: Aurelicorn |
-| 17:45 | **KADJDIS**: Crocodile (R) | **dopad13**: Alley Cat, Fly-A-Pet Potion ×2, Golden Lettuce ×2, Ride-A-Pet Potion ×2, Golden Bone, Pet Handler Pro Certificate |
-| 17:45 | **coffeebeanworld**: Ride-A-Pet Potion ×5 | **PALKAdereva67**: Owlbear |
-| 17:45 | **cloudysxdaa**: Arctic Reindeer (NFR), Chocolate Chip Bat Dragon (FR), Strawberry Hatchlings | **Demon_alternacc**: Strawberry Hatchlings (MFR) |
-| 17:45 | **Luhvcherry67**: Cake Friend | **KaixVert067**: Ride-A-Pet Potion |
-| 17:45 | **Its_love59**: Goat, Many Mackerel (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **Addme589**: Shark Puppy (FR) |
-| 17:45 | **beatsvic**: Munchkin Cat (MFR) | **luvxbiii**: Aurelicorn ×9, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 17:55 | **karamelka486**: Peppermint Penguin (R), Mermicorn, Turtle (R), Albino Monkey (FR), Elephant (R), Crocodile (R), Turtle (FR), Fly-A-Pet Potion, Pet Handler Pro Certificate | **op_con0**: Parrot (FR) |
+| 17:55 | **m3iiiko**: Owlbear (NFR), Pain au Chat | **Bunni_Rainbowpop**: Matcha Cat (NR) |
+| 17:55 | **LieuweGeerte07**: Ride-A-Pet Potion | **UnBrawlero**: Bunny Swirl |
+| 17:55 | **Flaptzyy_16**: Black-Chested Pheasant (R) | **im_deandrea**: Aurelicorn |
+| 17:55 | **cupcakestar786**: Pig (FR) | **beautiful_moonUwU1**: Fly-A-Pet Potion ×7 |
+| 17:55 | **Sofiko777789**: Dalmatian (FR), Strawberry Hatchlings (R), Tan Chow-Chow (MFR), Unicorn (N) | **MobproDo2**: Hedgehog (FR) |
+| 17:55 | **Adoptme_prety**: Strawberry Hatchlings ×3, Ride-A-Pet Potion ×4 | **Robloxiana_xxx2011**: Turtle (FR) |
+| 17:55 | **mobimaa**: Dalmatian (FR) | **1auv3y**: Cow (FR), Candyfloss Chick (R), Ride-A-Pet Potion ×2 |
+| 17:55 | **Robloxiana_xxx2011**: Turtle (FR) | **PARAZITKA14888**: Kangaroo (FR), Ride-A-Pet Potion ×4, Golden Lettuce |
+| 17:55 | **vAnqeIx**: Kangaroo (FR), Pig (FR), Candicorn (F), Ride-A-Pet Potion | **vxmp1refxngs**: Arctic Reindeer (R) |
+| 17:55 | **Adop_mi03112**: Kangaroo (FR), Candicorn (F), Ride-A-Pet Potion | **taburetkablo**: Ride-A-Pet Potion, Peppermint Penguin, Spring Bunny Hood, Gemstone Egg |
+| 17:55 | **loadinqlila**: Christmas Spirit (MFR), Red Panda (M), Frozen Penguin (M), Firefighter Gibbon (N), Tegu (M), Walrus (N), Headless Horse (M) | **neptun_chik**: Mini Schnauzer (MFR) |
+| 17:55 | **daka_oficial**: Admin Abuse Egg ×18 | **Alaa123918**: Crystal Egg ×18 |
+| 17:55 | **jeffgamerbonito**: Strawberry Hatchlings (MFR), Ice Golem (MFR), Lebkuchilla (M), Cozy Mistletroll (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Swan_Couture**: Owl (FR) |
+| 17:55 | **TheRataYTQueso2**: Copycat | **PARAZITKA14888**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
