@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 01:16 UTC by the scrape workflow._
+_Updated 2026-12-27 01:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 01:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 54,262 | 2026-12-27T01:15 |
-| elve | 47 | 62,317 | 2026-12-27T01:16 |
+| amvgg | 47 | 54,653 | 2026-12-27T01:26 |
+| elve | 47 | 62,884 | 2026-12-27T01:25 |
 
-## AMVGG completed trades: 230,480 total
+## AMVGG completed trades: 230,500 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 284 |
+| 2026-12-27 | 304 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 01:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:11 | **qweertyuiooppd**: Blazing Lion (FR) | **akramovitch2008**: Aurelicorn (R) ×2, Aurelicorn ×8 |
-| 01:11 | **hails2780**: Goat (MFR) | **beatsvic**: Rainbow Maker, Angel Wings |
-| 01:11 | **Aciixlnyy1**: Shadow Dragon Ducky (MFR), Puptune (M) | **MiLkas_20111**: Aurelicorn |
-| 01:11 | **tamednleashed**: Aurelicorn ×5 | **wjeessy**: Turtle (NFR) |
-| 01:11 | **Jessie129122**: Icy Porcupine (MR), White Choccybunny (M) | **adoptmeslayy2025**: Fly-A-Pet Potion |
-| 01:11 | **Naryto5anime**: Tiny Wings | **Awsomelovely1352**: Aurelicorn (FR) |
-| 01:11 | **Jessie129122**: Villain Gibbon (MR), Milk Choccybunny (M), Unicorn Ducky (M), Nurse Shark (M) | **vanibambibabi**: Strawberry Hatchlings |
-| 01:11 | **atracttion**: Mini Pig (FR), Spring Bunny Hood | **Martinatu11111**: Hot Doggo (FR), Red Sand Dollar (MR) |
-| 01:11 | **glittercoveredcutie**: Tilcayo | **chaiennie01**: Giant Anteater |
-| 01:11 | **fwluffie**: Cerberus (MFR) | **PrettyPastelsPlease**: Siamese Cat (FR), Rain Boots |
-| 01:11 | **Akauri_1**: Mini Pig (FR), Cabbit (FR), Mermicorn (FR) | **dannysniche**: Cabbit (NFR) |
-| 01:11 | **bunniesofie**: Kangaroo (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Nothing_toNturtles**: Fairy Bat Dragon |
-| 01:11 | **samesame1279**: Strawberry Hatchlings ×4, Moose Calf, Latte Kitsune (R) | **shfjgkfhskg33**: Cow (FR) |
-| 01:11 | **Berryavenueslag**: Cow (MFR), Kangaroo (MFR), Strawberry Shortcake Bat Dragon (FR), Velocirooster (NR), Fly-A-Pet Potion | **ise_0889**: Hot Doggo (MFR) |
-| 01:11 | **teryyyrttgfy**: Unicorn Backpack | **cwursedsins**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
+| 01:26 | **OG_Kylen44840**: King Bee (MFR) | **unxknwww177**: Aurelicorn (R) |
+| 01:26 | **kiastropicaal**: Fly-A-Pet Potion, Pomeranian | **Ami_Mixed**: Ride-A-Pet Potion ×2 |
+| 01:26 | **NeZoX_10**: Rain Cloud Hat | **nnk_ill**: Fly-A-Pet Potion ×9 |
+| 01:26 | **earth2starnyy**: Flaming Fox (MR) | **zackattack11990alt2**: Chocolate Dutch Guinea Pig (MR), Longhorn Cow (MR), Ghost (MFR) |
+| 01:26 | **Sloww7364**: Angelic Mistletroll ×16 | **Vicloqe**: Ride-A-Pet Potion |
+| 01:26 | **mariamgoo**: Dimension Drifter | **OfficialAaliyahchan**: Eggnog Dog |
+| 01:26 | **BYBUCKSSTORAGE**: Undead Jousting Horse (MFR) ×10, Mini Pig (NFR), Kangaroo (MFR), Dancing Dragon (MFR), Unicorn Horn, 2022 Birthday Party Horn, Tiny Wings, Cow (R) | **lovesitate293**: Frost Dragon (FR) ×9, Owl ×2, Owl (FR), Parrot (FR) ×3, Crow (FR) ×2 |
+| 01:26 | **el_anto8roblox**: Lebkuchilla (N) | **SafiyaKwt**: Lebkuchilla ×5 |
+| 01:26 | **u_rwx1**: Evil Unicorn (FR), Arctic Reindeer (FR), Fly-A-Pet Potion ×3, Golden Lettuce, Rainbow Stroller | **Yzoox7**: Balloon Unicorn (FR) |
+| 01:26 | **addmymain_onprofile**: Aurelicorn (R) | **nnoseras**: Aurora Fox (R), Butter Knife ×2, Rain Hat, White Chef Hat ×2, Burger Boots, Strawberry Shortcake Bow, Tutu, Nature's Crown, Star Sunglasses, Toasty Red Panda, Highland Cow, Stray Cat Dragon ×2, Reindeer Dragon ×2 |
+| 01:26 | **santrababaaa**: Parrot (FR) ×2, Blazing Lion (R), Mini Pig (NFR), Haetae (FR), Arctic Reindeer (FR), Cabbit, Hot Doggo | **Str_ge46**: Bat Dragon (FR) |
+| 01:21 | **AlyoshaKaramaazov**: Evil Unicorn (FR), Grim Dragon (NFR), Strawberry Hatchlings, Border Collie | **munchaskyworld**: Crow (FR) |
+| 01:21 | **LadyHackYT**: Strawberry Hatchlings, Aestus, Solaris | **Herlyss08**: Aurelicorn |
+| 01:21 | **rainpub**: Crocodile (FR), Pig (R), Rose Dragon (R), Strawberry Hatchlings (R) | **Hikonik**: Lion (NFR) |
+| 01:21 | **Tino_g0mez**: Shark Puppy (MFR), Shark Puppy (FR) ×4 | **JasperCJ161**: Sea Slug (MFR), Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
