@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 19:26 UTC by the scrape workflow._
+_Updated 2026-12-27 19:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 19:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 92,451 | 2026-12-27T19:26 |
-| elve | 47 | 106,334 | 2026-12-27T19:25 |
+| amvgg | 47 | 92,654 | 2026-12-27T19:31 |
+| elve | 47 | 106,379 | 2026-12-27T19:31 |
 
-## AMVGG completed trades: 235,021 total
+## AMVGG completed trades: 235,033 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 4,825 |
+| 2026-12-27 | 4,837 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 19:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 19:31 | **ferxfermary**: Kitsune (R), Diamond Unicorn | **0428qaz**: Ride-A-Pet Potion |
+| 19:31 | **Tirzah7**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Alicorn | **K3XYLA**: Unicorn (NR) |
+| 19:31 | **OButterFlyPrincess0**: Zombie Chick | **funfnyy**: Retired Egg ×5 |
+| 19:31 | **u1zn07w**: Harp Seal | **kartoshka_spogriba**: Fly-A-Pet Potion |
+| 19:31 | **Super_beliy**: Pet Handler Pro Certificate ×6 | **RoshenTWINK**: Munchkin Cat |
+| 19:31 | **hillstone_jkk**: Golden Hummingbird, Kitty Bat, Diamond Griffin | **Kisa0308**: Ride-A-Pet Potion |
+| 19:31 | **chapa4ka579**: Fly-A-Pet Potion | **lol_662720**: Pupcake ×4 |
+| 19:31 | **Kiana_3o**: Strawberry Shortcake Bat Dragon (FR), Peppermint Penguin (FR), Turtle (FR) | **xlux_latte**: Strawberry Shortcake Bat Dragon (NFR) |
+| 19:31 | **goldsunflower00**: Candy Cane Snail (MFR), Chocolate Dutch Guinea Pig (NFR), Sugar Axolotl, Sheeeeep | **justmylife04**: Halo |
+| 19:31 | **chapa4ka579**: Ride-A-Pet Potion | **lol_662720**: Pupcicle ×3 |
+| 19:31 | **kgpurple7**: Hare (MFR), Rainbow Maker ×2, Unicorn | **70daysofsuffering**: Owl (FR) |
+| 19:31 | **Gamerqueen1255**: Gemstone Egg ×18 | **nellik_karomelik**: Tilcayo |
 | 19:26 | **Skythecutiepie4**: Strawberry Hatchlings, Aurelicorn, Crocodile, Mecha Meow (NFR), Caelum Cervi, Silly Duck, Chocolate Dutch Guinea Pig | **Demon_alternacc**: Cow (R) |
 | 19:26 | **Starrhilton**: Candyfloss Chick (NFR), Great Pyrenees (MFR), Ice Cream Cone Hat | **NikaBond3**: Sugar Glider (NFR) |
 | 19:26 | **leniel266**: Chocolate Chip Bat Dragon (FR), Aurelicorn (R), Copycat, Jester Dragon (R), Scarebear (R), Royal Palace Spaniel (R) | **mjay_alt02**: Fairy Bat Dragon (NFR) |
-| 19:26 | **loafactory**: Cabbit (MFR) | **dogbvite**: Siamese Cat (MFR), Munchkin Cat (MFR), Christmas Pudding Pup (MFR), Latte Kitsune (MFR) |
-| 19:26 | **uwuv_kapibares**: Aurelicorn (NFR) | **ElishaJade12341**: Alpaca (FR) |
-| 19:26 | **hmmm_wow123**: Gemstone Egg ×13 | **Joelzoz**: Frost Fury (FR) |
-| 19:26 | **leniel266**: Lebkuchilla, Purrowl, Mouse (NR), Gummy Guana | **Littlenullity_0**: Ride-A-Pet Potion |
-| 19:26 | **coralthefishh**: Lion Cub (MFR), Yule Log Dog (M), Snow Owl (NFR), Dire Wolf (M) | **poortorichday32**: Shark Puppy (MFR) |
-| 19:26 | **luxsdomain**: Fly-A-Pet Potion ×2 | **neznauxaxa**: Millionaire Mansion |
-| 19:26 | **starrykniightt**: Cabbit (R), Cabbit, Albino Monkey (FR) | **galaxy_moonster**: Haetae (FR) |
-| 19:26 | **sought_aft3r**: Ring-Tailed Lemur (MFR), Jester Dragon (NFR) | **RealJamille_YT**: Pink Cat (MFR) |
-| 19:26 | **Jast2Monika**: Peppermint Penguin | **Skygui777**: Crocodile (FR), Elephant (R) |
-| 19:26 | **Vinni_love3**: Kookaburra (R), Glider | **robloxer_3614**: Propeller Hat, Pink Heart Glasses |
-| 19:26 | **chapa4ka579**: Summer Walrus ×8 | **lol_662720**: Fly-A-Pet Potion |
-| 19:26 | **octopus321cyech**: Kitty Biscuit | **marketkaaa_11**: Holly Moth ×18 |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
