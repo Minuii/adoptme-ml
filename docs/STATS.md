@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 00:55 UTC by the scrape workflow._
+_Updated 2026-12-27 01:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 00:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 53,470 | 2026-12-27T00:55 |
-| elve | 47 | 61,488 | 2026-12-27T00:55 |
+| amvgg | 47 | 53,655 | 2026-12-27T01:01 |
+| elve | 47 | 61,549 | 2026-12-27T01:01 |
 
-## AMVGG completed trades: 230,387 total
+## AMVGG completed trades: 230,439 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 191 |
+| 2026-12-27 | 243 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 00:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:50 | **SkaterPlayzQueen2016**: Fairy Bat Dragon (FR) | **Vivia_fyyiy**: Matcha Cat (N), Owlbear, Ride-A-Pet Potion |
-| 00:50 | **cookiepup13ax**: Pupcicle | **Buflinne**: Gingerbread Friend ×8 |
-| 00:50 | **ytushaa**: Owl (FR), Siamese Cat (MFR), Turtle (NFR), Aurelicorn ×5, Rain Cloud Hat | **ilovebelleblossom**: Owl (NFR) |
-| 00:50 | **electrolytia**: Sugar Glider (R), Shark Puppy (NFR), Pig (FR), Cupid Dragon (FR) | **everyonehatesmeWHYME**: Sheeeeep (MFR) |
-| 00:50 | **AryaBran12114**: Yeti (MFR), Hare (R) | **burplordnatita**: Chipmunk (MFR), Quokka (MFR) |
-| 00:50 | **cxlliomiaw**: Choco Penguin (NR), Choco Penguin (R), Snowball Pug | **ivx3e**: Harp Seal (R) |
-| 00:50 | **Elfqii**: Ride-A-Pet Potion ×2 | **cxlliomiaw**: Harp Seal (R) |
-| 00:50 | **hukiss_i**: Fly-A-Pet Potion ×6 | **Nyxenor**: Aurelicorn (F) |
-| 00:50 | **Teddyklao**: Chocolate Dutch Guinea Pig (MR), Fly-A-Pet Potion | **AstoDoncic**: Turtle (FR) |
-| 00:50 | **Thiagokobiec639**: Blazing Lion (NFR) | **Solcher_Ship**: Haetae (FR), Blazing Lion (FR) ×2, 2022 Birthday Party Hat, Emberlight (MFR), Leopard Shark (MFR), Bunny Swirl (MFR), Therapy Dog (MFR), Peregrine Falcon (MFR) |
-| 00:50 | **qw_bbl**: Cryptid (FR), Mermicorn ×16 | **360Noah111**: Frost Dragon (FR) ×2 |
-| 00:50 | **akuzen_Kusuri**: Spring Bunny Nose, Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **minu_0YT**: Strawberry Hatchlings |
-| 00:50 | **Svnset_st4r2Xx**: Copycat (NFR), Chocolate Dutch Guinea Pig (NFR), Dragonfruit Fox (NFR) | **iikawaii2020**: Cow (FR) |
-| 00:50 | **sjkshwiei**: Ride-A-Pet Potion | **ruivabelaaj**: Strawberry Shortcake Bow, Bee Hive, Modern Jetpack |
-| 00:50 | **bobbabffs**: Queen Bee (R) | **sjkshwiei**: Ride-A-Pet Potion |
+| 01:01 | **kakaxx20220**: Ride-A-Pet Potion | **nayenrs**: Spinosaurus (R) |
+| 01:01 | **xiomara06279**: Arctic Fox (R) | **NotSerpentine**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
+| 01:01 | **haylie90kmkh**: Goat, Moose Calf | **Insano_V48**: Strawberry Hatchlings |
+| 01:01 | **nhuyadoptmex**: Fly-A-Pet Potion ×10 | **MoMtobias**: German Shepherd (M) |
+| 01:01 | **yingyangwolf859**: Flaming Fox | **Noragamix11**: Chef Hat |
+| 01:01 | **LaylaRhode67**: Lebkuchilla (M) | **Swaga1945**: Kangaroo (FR) |
+| 01:01 | **alushka_kity**: Harp Seal (MFR), Unicorn Horn, Gemstone Egg | **Nyxie_OwO**: Hare (MFR) |
+| 01:01 | **JuanitoAlcachofas7W7**: Pandaguin Glooptodog ×2 | **Alexasad123**: Paint Sealer |
+| 01:01 | **Panci_Terbang33**: Aurelicorn ×2, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **taigo77**: Fairy Bat Dragon (FR) |
+| 01:01 | **AXOLOTL_35354**: Bush Elephant (R) | **doggytoinfinitepro**: Candy Cane Snail (M) |
+| 01:01 | **acciomass**: Ride-A-Pet Potion ×16, Fly-A-Pet Potion ×2 | **kwonosuu**: Kangaroo |
+| 01:01 | **Lebron_thegoat193**: Alpaca (NFR), Unicorn Horn ×2 | **Slyctix**: Evil Unicorn (NFR) |
+| 01:01 | **Amvggaltacoount**: Arctic Fox | **elvqann**: Alley Cat, Snow Monkey, Husky (R), Harp Seal, Slime, Happy Duckling, Reindeer, Tuxedo Cat |
+| 01:01 | **cutezxnat**: Alley Cat (MFR), Dango Penguins (MFR), T-Rex (MFR), Squid (MFR), Squid (M), Happy Duckling (MFR), Chameleon (MFR), Dodo (MFR), Slime (MR), Bunny Swirl (MFR), Reindeer (NFR), Yule Log Dog (MFR) | **thedayigotcatfished**: Cow (MFR) |
+| 01:01 | **deadpo0l293**: Ride-A-Pet Potion | **SharkuKy_Trades**: Cotton Candy Hat |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
