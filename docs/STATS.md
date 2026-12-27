@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 23:41 UTC by the scrape workflow._
+_Updated 2026-12-27 23:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 23:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 101,113 | 2026-12-27T23:41 |
-| elve | 47 | 117,081 | 2026-12-27T23:40 |
+| amvgg | 47 | 101,284 | 2026-12-27T23:45 |
+| elve | 47 | 117,105 | 2026-12-27T23:45 |
 
-## AMVGG completed trades: 236,227 total
+## AMVGG completed trades: 236,249 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 6,031 |
+| 2026-12-27 | 6,053 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 23:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:41 | **wkittenm**: Alicorn ×9 | **Angela019291**: Ride-A-Pet Potion |
-| 23:41 | **Mashka02015**: Fly-A-Pet Potion | **Iz0mi**: Puptune (N), Beluga Whale (NR) |
-| 23:41 | **Bl00dySxam**: Fly-A-Pet Potion | **milenakazarian1**: Unicorn (R) |
-| 23:41 | **Vampxx2449**: Bat Dragon (FR), Cow, Toaster Hat | **iiqIuvxx**: Frost Dragon (FR), Shadow Dragon (FR) |
-| 23:41 | **visceraIlove**: Tiny Whiskerpips ×8, Crystal Egg, Electric Hornet, Thunderfisher ×3 | **cupidx_skyz**: Ride-A-Pet Potion |
-| 23:41 | **1nt0x1csweet**: Mermicorn, Candyfloss Chick (FR), Copycat (NFR) | **RBstela**: Hedgehog (FR) |
-| 23:41 | **Vqmpstqrry**: Ring-Tailed Lemur (MFR), Golden Chow-Chow (MFR), Tanuki (MFR) | **jayywoniex**: Frost Unicorn (MFR) |
-| 23:41 | **CFESG8557777**: Parrot (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Bexsnok507**: Crow (FR) ×2, Brown Bear (NFR) |
-| 23:41 | **tyviull**: Arctic Fox (FR), Ice Cream Cone Hat, Ride-A-Pet Potion, Fly-A-Pet Potion | **zalianns**: Kangaroo (FR) |
-| 23:41 | **LAYLA_PRXPPY1**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Turtle (FR) | **alisawwou**: Evil Unicorn (FR), Sandbox Island ×2 |
-| 23:41 | **ImANiceDude_J**: Owlbear (MFR), Christmas Pudding Pup (MFR), Lion (FR) | **diorscrime**: Diamond Butterfly (NFR), Diamond Butterfly |
-| 23:41 | **andro012233**: Kangaroo (FR), Ride-A-Pet Potion | **stoqnhr**: Black Panther (MFR) |
-| 23:41 | **Alissa_lovely90**: Lebkuchilla (M), Spring Bunny Nose, Dragonfruit Fox | **Troop003**: Lynx (MFR), Aurelicorn |
-| 23:41 | **fawnlured**: Owl (FR), Strawberry Shortcake Bat Dragon (R), Munchkin Cat, Papa Moose | **KennyMcCormick067**: Frost Dragon |
-| 23:41 | **lolojojo10o**: Pupcicle (MFR), German Shepherd (MFR) | **Xtremepoe**: Dango Penguins (MFR) |
+| 23:45 | **Dad_TheGamer528**: Strawberry Hatchlings, Ride-A-Pet Potion | **Oreo_Milkshakequeen**: Ballet Swan (NFR) |
+| 23:45 | **MaryMarcial15**: Snowshoe Hare (M) | **lbethke1**: Fly-A-Pet Potion |
+| 23:45 | **itzzdxavid**: SSBD Sunnies, Candicorn | **MARIATISHKA**: Strawberry Shortcake Bat Dragon (FR) ×2, Cow, Turtle (FR) ×2 |
+| 23:45 | **Kabachok_119**: Unicorn (MFR) | **j867harley**: Candicorn (FR) |
+| 23:45 | **Awawasjja**: Lebkuchilla ×4 | **branquinha_1817**: Pet Handler Pro Certificate ×2 |
+| 23:45 | **itzzdxavid**: Aurelicorn (MFR), Kangaroo (FR) | **Kelly_lovezz**: SSBD Sunnies, Aurelicorn (N) |
+| 23:45 | **superawesome0528**: Cow (NFR), Cow (FR), Peppermint Penguin (FR) | **itzzdxavid**: Balloon Unicorn (FR) |
+| 23:45 | **iloveadoptm547**: Pom Pom Lemming (M) | **vanillybunni**: Paint Sealer ×12 |
+| 23:45 | **mldcjvk1983**: Crystal Egg ×18 | **Truthfulverse**: Ride-A-Pet Potion |
+| 23:45 | **trysoogyuholic**: Snowshoe Hare ×12, Snowshoe Hare (N) | **nnoixz**: Ride-A-Pet Potion |
+| 23:45 | **visceraIlove**: Tiny Whiskerpips ×9 | **dr3amer_09**: Ride-A-Pet Potion |
+| 23:45 | **SPovitzki**: Strawberry Hatchlings, Fly-A-Pet Potion | **Awawasjja**: Aurelicorn |
+| 23:45 | **3L1EE**: Glider | **12anastasiya2008**: Fly-A-Pet Potion |
+| 23:45 | **achraf777pro**: Ride-A-Pet Potion | **Dreamcraft_roblox12**: Pupcake ×2 |
+| 23:45 | **zeejnaa**: Giraffe (FR), Happy Clam, Fly-A-Pet Potion | **LYAL0HAT1MBER**: Cow (MFR), Parrot (FR) |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
