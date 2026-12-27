@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 03:31 UTC by the scrape workflow._
+_Updated 2026-12-27 03:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 03:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 58,945 | 2026-12-27T03:30 |
-| elve | 47 | 68,007 | 2026-12-27T03:31 |
+| amvgg | 47 | 59,300 | 2026-12-27T03:41 |
+| elve | 47 | 68,529 | 2026-12-27T03:40 |
 
-## AMVGG completed trades: 230,877 total
+## AMVGG completed trades: 230,930 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 681 |
+| 2026-12-27 | 734 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 03:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:30 | **gogetjiggy**: Cow (R), Alicorn (M), Bee (NFR), Ride-A-Pet Potion | **munchaskyworld**: Grim Dragon (NFR) |
-| 03:30 | **8qgdiw9**: Peahen, Magma Moose | **DrinklngMilk**: Ride-A-Pet Potion |
-| 03:30 | **cazzy123abc**: Frostbite Bear (MFR), Frostbite Cub (MFR), Binturong (MFR) | **sparklepepper5**: Fairy Bat Dragon (MFR) |
-| 03:30 | **TYU110989**: Unicorn Horn, Rain Cloud Hat, 2022 Birthday Confetti Cannon, Tiny Wings | **Cinzsins**: Angel Wings, Cherry-On-Top, Cotton Candy Hat, Pink Cat Ear Headphones |
-| 03:30 | **Caua08_Games**: Strawberry Hatchlings ×3, Fallow Deer (NFR) | **Diec19Nuevec**: Mini Pig (FR) |
-| 03:30 | **crvedsk1n**: Dango Penguins, Violet Friend (M), Stygian Owl (M) | **avengersbets**: Dragonfruit Fox |
-| 03:30 | **Michael_stive**: Frost Fury (R) | **lnH3II**: Jester Dragon (FR) |
-| 03:30 | **Michael_stive**: Reindeer (FR) | **camip101**: Strawberry Shortcake Ducky (FR) |
-| 03:30 | **spotted_123456**: Bat Dragon (FR) | **bubbleaxolot**: Giraffe (NFR), Turtle (NFR), Tasmanian Devil (M), Chick (MFR) |
-| 03:30 | **benib4b3**: Haetae (NFR), Fly-A-Pet Potion, Snow Monkey, Arctic Fox (FR) ×2, Arctic Fox (R) | **cheekysnail329**: Cabbit (MFR) |
-| 03:30 | **flower_1851**: Ezo Flying Squirrel (R), Hamster (FR) | **ItzArnettePanget**: Ride-A-Pet Potion |
-| 03:30 | **fashiongirl_2013**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **cinnnaabun**: Aurelicorn |
-| 03:30 | **flower_1851**: German Shepherd (NFR) | **Teeny_Kat**: Ride-A-Pet Potion ×5 |
-| 03:30 | **nighttrvedsss**: Stray Cat Dragon (M), Skelicorn (M) | **KALEIGHTHEPANDA12**: Gingerbread Reindeer (MR) |
-| 03:21 | **Sloww7364**: Angelic Mistletroll (M) | **XelloX12345**: Ride-A-Pet Potion ×3 |
+| 03:41 | **Nathaliexzxd800**: Siamese Cat (NFR) | **useIess_goddess**: Fairy Bat Dragon (NFR) |
+| 03:41 | **loafactory**: Tortoiseshell Guinea Pig (MFR) | **higuysitskobe**: Siamese Cat (MFR) |
+| 03:41 | **yurivoices**: Castle Hermit Crab (MFR), Spring Bunny Hood, Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **806abby**: Rain Cloud Hat |
+| 03:41 | **BloxySupremePlaysYT**: African Wild Dog, Ride-A-Pet Potion ×3 | **vivvlly**: Mini Pig (FR), Chocolate Chip Bat Dragon (FR), Goose |
+| 03:41 | **Caua08_Games**: Mini Pig, 2022 Birthday Party Hat, 2022 Birthday Cupcake Shoes, 2022 Birthday Party Horn, Tiny Wings, Ice Cream Cone Hat, Goose (FR) | **tradeaccount_ca**: Parrot (FR) |
+| 03:41 | **wskdaks**: Cabbit (R) | **SPring_I3H**: Siamese Cat (R), Arctic Fox, Ride-A-Pet Potion ×5 |
+| 03:41 | **str4wberry_e**: Diamond Griffin | **silenceddfeelings**: Purrowl |
+| 03:41 | **idktobehonestkj**: Pain au Chat ×6 | **hania70707**: Ride-A-Pet Potion |
+| 03:41 | **AllHallowEvening**: Ride-A-Pet Potion | **RukkaaStore**: Ezo Flying Squirrel ×18 |
+| 03:41 | **draike_tzu8262**: Santasquatch | **7lynz2**: Retired Egg ×18 |
+| 03:41 | **mikuqzx**: Pink Cat (FR) | **Xxroses_DraculaxX**: Bunny Carriage |
+| 03:41 | **showrtcake**: Ride-A-Pet Potion | **roxceie**: Dance of Hatchlings Sticker |
+| 03:41 | **miraculer_maste**: Ride-A-Pet Potion | **thokkiiii**: Icey Aura, Gemstone Egg |
+| 03:41 | **Sachinyopagodna**: Toxic Kaijunior (NR) | **AvokadoJFKfanat**: Reindeer Dragon ×6 |
+| 03:36 | **ThatBaconDude_1234**: Pangolin (M), Ratatoskr (M) | **dian_diW**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
