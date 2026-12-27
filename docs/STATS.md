@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 16:01 UTC by the scrape workflow._
+_Updated 2026-12-27 16:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 16:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 85,020 | 2026-12-27T16:00 |
-| elve | 47 | 97,745 | 2026-12-27T16:01 |
+| amvgg | 47 | 85,378 | 2026-12-27T16:11 |
+| elve | 47 | 98,303 | 2026-12-27T16:10 |
 
-## AMVGG completed trades: 233,873 total
+## AMVGG completed trades: 233,902 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 3,677 |
+| 2026-12-27 | 3,706 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 16:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:00 | **Deinabiluana**: Jellyfish (R) | **Kurapikx_Kxrta**: Burger Bear (MFR) |
-| 16:00 | **mimi_andtom**: Irish Setter (M), Rock (N), Hippogriff, Sunglider (R), Jacobin Pigeon (M) | **xxmannuxxn**: Hare |
-| 16:00 | **5gn6tfl**: Angelic Mistletroll ×17 | **DanyVioletta**: Ride-A-Pet Potion |
-| 16:00 | **peopleyyyy11**: Giant Panda, Dalmatian (FR), Glacier Kitsune (MFR), Munchkin Cat (FR), Ride-A-Pet Potion ×8, Glider, Chinese Lantern ×2 | **jW54gJY35h6pO7X9N722**: Frost Dragon (FR) |
-| 16:00 | **st3fa74**: Unicorn (NFR) | **EmmaShadowStream**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 16:00 | **Xnixht**: Admin Abuse Egg ×8 | **LotusEr11**: Gemstone Egg |
-| 16:00 | **Chickens_044**: Sunrise Duckling (MR), Pumpkin Friend (MR), Unicorn Horn, Cherry-On-Top, Binturong (MFR), Chihuahua (MR), Peachick (MFR), Zombie Wolf (NFR) | **Arenn_1010**: Haetae (FR) |
-| 16:00 | **heiressinlace**: Diamond Dragon ×4, Glormy Crab ×3, Skelicorn, Alicorn | **kaylaaaaaaaaaxox**: Ride-A-Pet Potion |
-| 16:00 | **Exorqicst**: Crocodile (FR), Crocodile (R) ×2, Ride-A-Pet Potion | **XxXxLunightxXxX**: Goose (FR) |
-| 16:00 | **TheKindAndOnly**: Frost Dragon (FR) | **JRowski2005**: Frostbite Bear (MFR), Copycat (MFR), Silverback Gorilla (MFR), Jester Dragon (NFR), Ice Cream Cone Hat |
-| 16:00 | **Aero_Rafa**: Ice Cream Cone Hat, 2022 Birthday Party Horn, Cherry Blossom Hang Glider | **Preppyh4arts**: 2022 Birthday Cupcake Shoes |
-| 16:00 | **millionmoloko**: Arctic Reindeer (FR), Strawberry Hatchlings (R), Tuxedo Cat | **Kitty_22152**: Peppermint Penguin (FR), Turtle (FR) |
-| 16:00 | **czuk0423**: Ride-A-Pet Potion ×2 | **luvhlily**: Pet Handler Pro Certificate |
-| 16:00 | **sleeping4lone**: Kappakid (N) ×2 | **the3reveng**: Fly-A-Pet Potion |
-| 16:00 | **Car1os_xd**: Goose (R) ×2, Goose | **vivvlly**: African Wild Dog (FR) |
+| 16:11 | **mambysx**: Mr. Whiskerpips | **Itz_twstary1**: Gumball Caterpillar (N), Crimson Cape |
+| 16:11 | **Kids_535353**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×8, Lebkuchilla | **Slender202404**: Siamese Cat (NFR) |
+| 16:11 | **kitikss_71**: Lava Dragon (FR), Haetyphoon, Dragonfruit Fox, Ride-A-Pet Potion | **SoloRaeee**: Lion Cub (R) |
+| 16:11 | **swirlycupcake29**: Ride-A-Pet Potion ×8 | **melynagamer3**: Strawberry Hatchlings |
+| 16:11 | **cupidcreamee**: Ride-A-Pet Potion | **Xwebbr**: Unfortunate Eyelashes |
+| 16:11 | **vecscv**: Cow (NFR) | **Rint0ru**: Mini Pig (FR), Nessie (NFR), Tarsier (M) |
+| 16:11 | **Valopraa01**: Japan Egg, Alicorn (FR), Lunar Moon Bear (R), Royal Moon Egg, Fool Egg | **Binzipilia228**: Ride-A-Pet Potion ×4 |
+| 16:11 | **CieldeCaprio**: Weevil ×2 | **Thewhitedove_doggy12**: Retired Egg ×6 |
+| 16:11 | **astra_ww8**: Arctic Fox (R), Arctic Fox, Fly-A-Pet Potion ×10, Ride-A-Pet Potion | **lockefoo**: Cow (FR) |
+| 16:11 | **shinyanqel**: Strawberry Shortcake Ducky (N) ×2 | **Vikakelera**: Pet Handler Pro Certificate |
+| 16:11 | **Annshdchh**: Peppermint Penguin (FR), Ride-A-Pet Potion ×3 | **dirppyunicorn**: Ice Cream Hermit Crab (MFR) |
+| 16:11 | **holewy75**: Snowy Cookie ×15 | **iiCindyxBella**: Ride-A-Pet Potion |
+| 16:11 | **Arabic228xyi**: Ride-A-Pet Potion | **ItzSlima**: Tiny Whiskerpips ×6 |
+| 16:11 | **Yozuriri**: Classic Trade Stand, Frosty Glow Mega Neon Paint | **DremekutifoX**: Ride-A-Pet Potion |
+| 16:11 | **mr_nuve**: Aurelicorn (R) | **BunnixHops**: Ride-A-Pet Potion ×11 |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
