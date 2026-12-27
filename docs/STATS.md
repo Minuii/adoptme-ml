@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 20:26 UTC by the scrape workflow._
+_Updated 2026-12-27 20:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 20:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 94,609 | 2026-12-27T20:26 |
-| elve | 47 | 109,024 | 2026-12-27T20:25 |
+| amvgg | 47 | 94,774 | 2026-12-27T20:30 |
+| elve | 47 | 109,089 | 2026-12-27T20:31 |
 
-## AMVGG completed trades: 235,347 total
+## AMVGG completed trades: 235,385 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 5,151 |
+| 2026-12-27 | 5,189 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 20:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:26 | **Kathleen_Zero1094**: Aurelicorn ×4, Ride-A-Pet Potion ×4 | **vmprsinner**: Strawberry Shortcake Bat Dragon (FR) |
-| 20:26 | **amthatxox**: Goat (NFR), Kappakid (MR), Castle Hermit Crab (M), Scarlet Butterfly (M), Bauble Buddies (M), Chocolate Chip Bat Dragon Backpack | **kamkamsistersquad1**: Mini Pig (R) |
-| 20:26 | **Banana60986alt**: Fly-A-Pet Potion, Mechapup (R), Ride-A-Pet Potion, Purrowl | **littledebbiecakez**: Werewolf (R) |
-| 20:26 | **make_waitin**: Aurelicorn (R) | **Bcnbffb**: Ride-A-Pet Potion ×11 |
-| 20:26 | **kaducando1**: Unicorn Stroller, Bunny Stroller, Easter Egg Stroller, Half Egg Stroller, Kangaroo Stroller | **Chichi_1883**: Strawberry Hatchlings |
-| 20:26 | **lili270811**: Border Collie (NFR), Jellyfish (NFR) | **renalavani**: Alpaca, Tiny Wings, Shark Puppy, Border Collie |
-| 20:26 | **carolsosisok**: Frost Dragon (FR), Border Collie (FR), Cerberus (FR) | **IavaxIush**: Peppermint Penguin (MFR) |
-| 20:26 | **callocat06**: Balloon Unicorn (NFR), Balloon Unicorn (FR), Cabbit (NFR), Arctic Dusk Dragon (NFR) ×2 | **Marilynbrandt662**: Bat Dragon (FR) |
-| 20:26 | **OOzzZz33**: Ride-A-Pet Potion | **HorsegirlEms12**: S'mores Raccoon |
-| 20:26 | **Joelzoz**: Ride-A-Pet Potion | **iscarielle**: Crystal Egg ×18 |
-| 20:26 | **cloudysxdaa**: Dango Penguins (M) | **EmpezandoRe0**: Aurelicorn (R), Aurelicorn, Ride-A-Pet Potion |
-| 20:26 | **zkxxai**: Harp Seal (MFR), Ride-A-Pet Potion | **astridhorizon**: Dragonfruit Fox (MFR) |
-| 20:26 | **SUJI_FUJI**: Frost Fury (FR) | **Persephonesv**: Red Dutch Guinea Pig ×2 |
-| 20:26 | **Tsukkii_0011**: Retired Egg ×16 | **MakaylaReed07**: Reindeer Dragon |
-| 20:26 | **7nillvhatessoren**: Munchkin Cat (M) | **bloodxlusts**: Goose ×2 |
+| 20:30 | **Imrahmirthegreat9**: Kangaroo (NFR), Llama (NR) | **viktoriapotrivay**: Turtle (FR), Elephant (FR) |
+| 20:30 | **THESERGIUKING**: Pain au Chat ×13, Crystal Egg ×2 | **mariaanno4**: Alley Cat |
+| 20:30 | **SnowChannel_yt**: Caterpillar (FR) | **TornCuiped**: 2022 Birthday Party Horn |
+| 20:30 | **bluebell200923**: Glormy Dolphin (M) | **ElenitsaTitan**: Silverback Gorilla |
+| 20:30 | **Rac00nii0**: Cryptid (FR), Harp Seal (N) | **Slayallday_ooo**: Strawberry Shortcake Bat Dragon (FR), Fairy Bat Dragon (FR), Munchkin Cat (NFR) |
+| 20:30 | **Danila121219**: Arctic Fox | **lyka_45yy**: Strawberry Penguin (FR), Ride-A-Pet Potion ×3 |
+| 20:30 | **TeezYeez**: Aurelicorn ×4 | **PAT0R0BL0X**: Cow (FR) |
+| 20:30 | **xRayTheRavenx**: Goose (FR) ×2, Munchkin Cat (NR), Munchkin Cat | **Uid3003**: African Wild Dog (FR) |
+| 20:30 | **isabelaxx2344**: Fly-A-Pet Potion | **Giulia_SatoruPs4**: Crystal Egg ×18 |
+| 20:30 | **raccoonybaloony**: Crystal Egg ×18 | **isabelaxx2344**: Fly-A-Pet Potion |
+| 20:30 | **xoxoxxxoxxoxoxoxoxxo**: Balloon Unicorn (FR), Ox (M) | **kaylamicmi**: Balloon Unicorn, Cotton Candy Hat, Kitty Biscuit |
+| 20:30 | **purelygraced**: Tiny Wings | **Mimi_gamerw**: Spring Bunny Hood ×2, Snowshoe Hare (M), Ride-A-Pet Potion |
+| 20:30 | **Emmaa23er**: Fairy Bat Dragon (MFR), Elephant (MFR), Dango Penguins (MFR) | **osezemen**: Sugar Glider (MFR) |
+| 20:30 | **ljwempire777**: Cow (N), Candyfloss Chick (NFR), Arctic Fox (FR) | **dn_xwq**: Albino Monkey (MFR) |
+| 20:30 | **xikell**: Ride-A-Pet Potion | **Maja_LoveLiveta**: Clover Cow (R), Dire Wolf, Ghostly Cat, Winter Fawn |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
