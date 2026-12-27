@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 03:46 UTC by the scrape workflow._
+_Updated 2026-12-27 03:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 03:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 59,454 | 2026-12-27T03:45 |
-| elve | 47 | 68,543 | 2026-12-27T03:45 |
+| amvgg | 47 | 59,773 | 2026-12-27T03:55 |
+| elve | 47 | 69,094 | 2026-12-27T03:55 |
 
-## AMVGG completed trades: 230,946 total
+## AMVGG completed trades: 230,981 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 750 |
+| 2026-12-27 | 785 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 03:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:45 | **Cyxaruk_9877**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Ieahpy**: Red Squirrel (NFR) |
-| 03:45 | **Masnbobasn**: Shadow Dragon (MFR) | **higuysitskobe**: Shadow Dragon (NFR), Shadow Dragon (FR), Frost Dragon (NFR), Owl (NFR) |
-| 03:45 | **bincujuli**: Parrot (FR), Strawberry Shortcake Bat Dragon (FR) | **sleepy_s0ren**: Owl (FR) |
-| 03:45 | **bincujuli**: Alley Cat (MR) | **sleepy_s0ren**: Strawberry Shortcake Bat Dragon (FR) |
-| 03:45 | **Marilynbrandt662**: Sugar Glider (FR) ×3, Cow (FR) ×3, Siamese Cat (FR), Siamese Cat (R), Toaster Hat | **ElFanan_Asser**: Frost Dragon (FR) |
-| 03:45 | **5A2here**: Aurelicorn ×3, Ride-A-Pet Potion ×4 | **Diec19Nuevec**: Peppermint Penguin (FR) |
-| 03:45 | **ashleyzxx6**: Sushi Penguin | **DoughnutLover_26**: French Bulldog |
-| 03:45 | **fervblox_vv**: Fly-A-Pet Potion ×5, Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 | **Addmymainpls2332**: Water Rabbit (M) |
-| 03:45 | **nallaxqo**: Lebkuchilla ×4 | **doumalov34**: Hare |
-| 03:45 | **spotted_123456**: Giraffe (NFR), Turtle (NFR), Elephant (FR) | **em0ollie**: Bat Dragon (FR) |
-| 03:45 | **rabbits48484**: Goose (MFR), Super Saru (MFR), Solaris (MFR), Toaster Hat | **lovesitate293**: Undead Jousting Horse (MFR) |
-| 03:45 | **Martinez_123405**: Ride-A-Pet Potion ×2, Black Tiger (M), Ancient Dragon ×2 | **dovalyu**: King Bee (NR) |
-| 03:45 | **misakoyr**: Peppermint Penguin (NFR), Mini Pig (R), Aurora Fox (R) | **Nora24JustPixelEmber**: Balloon Unicorn (FR) |
-| 03:45 | **XWanwanxX**: Turtle (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×7 | **wskdaks**: Cow (FR) |
-| 03:45 | **Newble_hello**: Fly-A-Pet Potion | **MaryMarcial15**: Elf Hat, Elf Bandana |
+| 03:55 | **Cherridoll76**: Crow (NFR), St Bernard (M) | **jeffgamerbonito**: Owl (FR), African Wild Dog (FR) |
+| 03:55 | **Dashchr**: Reindeer Dragon ×13 | **jackieiqp**: Ride-A-Pet Potion |
+| 03:55 | **Dashchr**: Reindeer Dragon ×18 | **K1llerK4y**: Fly-A-Pet Potion |
+| 03:55 | **deathhrosee**: Moonbeam Peacock (MFR), Black-Chested Pheasant (MFR) | **visualdesigners**: Lion Cub (MFR), Groundhog (MFR), Munchkin Cat (MFR), Hare (MFR), Snowball Pug (M), Fly-A-Pet Potion ×3 |
+| 03:55 | **barthsimso2006**: Turtle (FR) | **Paipapaprapaa**: Fly-A-Pet Potion ×14 |
+| 03:55 | **barthsimso2006**: Peppermint Penguin (FR) | **patasconqueso242**: Fly-A-Pet Potion ×18 |
+| 03:55 | **Sloww7364**: Angelic Mistletroll ×16 | **Alviann09**: Ride-A-Pet Potion |
+| 03:55 | **Raplegend493**: Peppermint Penguin (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Rainbow Dragon (R), Peahen, Black Chow-Chow | **barthsimso2006**: Alpaca (FR) |
+| 03:55 | **Xnixht**: Evil Unicorn (FR) ×3 | **endgame0551**: Frost Dragon (FR), Turtle (FR) |
+| 03:55 | **PhoenixEpic85**: Snowy Cookie ×18 | **Hxnette**: Fly-A-Pet Potion |
+| 03:55 | **OliviaOmega58**: 2022 Birthday Cupcake Shoes, Dango Penguins | **iiR3ALPEBBL3Sii**: 2022 Birthday Cake |
+| 03:55 | **XxFabianarblx**: Hare, Glyptodon (MFR) | **erickproari**: Lebkuchilla ×10 |
+| 03:55 | **cwupidbrae**: Goose (MFR) | **K3XYLA**: Strawberry Hatchlings (MFR), Aurelicorn (MFR) |
+| 03:55 | **Bebra132005**: Arctic Fox (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **topcik_568011**: Crocodile (R) |
+| 03:55 | **Ruusu_01**: Candicorn (NR) | **Fevrxemi**: Chocolate Chip Bat Dragon (FR) |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
