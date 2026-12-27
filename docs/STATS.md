@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 13:16 UTC by the scrape workflow._
+_Updated 2026-12-27 13:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 13:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 78,997 | 2026-12-27T13:15 |
-| elve | 47 | 91,113 | 2026-12-27T13:16 |
+| amvgg | 47 | 79,333 | 2026-12-27T13:26 |
+| elve | 47 | 91,736 | 2026-12-27T13:25 |
 
-## AMVGG completed trades: 233,014 total
+## AMVGG completed trades: 233,075 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 2,818 |
+| 2026-12-27 | 2,879 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 13:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:15 | **Slay_adopt251**: Pig (FR), Tasmanian Devil, Gumball Caterpillar (N), Lammergeier, Maine Coon | **SyndromGG**: Tasmanian Devil (MR), Pain au Chat (M) |
-| 13:15 | **rei_victimX**: Lebkuchilla (M), Ride-A-Pet Potion ×2 | **xMilliexKitty**: Owlbear (NFR) |
-| 13:15 | **beluga123_Y**: Lebkuchilla | **angelbunis**: Butter Knife |
-| 13:15 | **jauzyp**: Tasmanian Devil (MFR), Ice Cream Cone Hat, Ride-A-Pet Potion ×7 | **Hubxciak**: Shiver Wolf (MFR), Snowball Pet (MFR) |
-| 13:15 | **chase_ufficial1**: Kangaroo, Rhino (NR), Frost Fury (R), Ride-A-Pet Potion, Yeti (R), Snow Owl, Turkey (R), Gemstone Egg | **BanFishASHy**: Frost Unicorn (NFR) |
-| 13:15 | **dashadkm**: Pig (R), Pig | **little_cutething**: Candyfloss Chick (FR) |
-| 13:11 | **COCOPAMONE**: Teddy Bear Friend (MR), Reindeer | **uusiki1p**: Ride-A-Pet Potion ×2 |
-| 13:11 | **Hasiiiiiiiiiiiii**: Halo | **Lil1chka1**: Munchkin Cat (FR), Crocodile (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 13:11 | **ZzzTrades7**: Frost Dragon (FR), Frost Dragon (NFR), Giraffe (FR), Shadow Dragon (FR) | **egoosmegos**: Jekyll Hydra (M), Cryptid (M), Undead Jousting Horse (MFR), Grim Dragon (M), Frostbite Bear ×2 |
-| 13:11 | **RarePriya**: Elasmosaurus (N), Toucan (N), Lunar Ox (N) | **the3reveng**: Fly-A-Pet Potion |
-| 13:11 | **Komoboko_8**: Unicorn (NFR), Pet Handler Pro Certificate, Mr. Whiskerpips | **riizeli4n**: Fallow Deer |
-| 13:11 | **Boiledfoott**: Albino Monkey | **angela_umerez4**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion |
-| 13:11 | **bestfriend373737**: Chocolate Chip Bat Dragon (R) | **nuggets0162**: Field Mouse (NR), Candicorn (R) |
-| 13:11 | **Catyuushy**: Tarsier | **smitanka_25**: Bee (R) |
-| 13:11 | **Stopan820**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×9 | **10_popasuh**: Jekyll Hydra (FR) |
+| 13:26 | **velvetirony**: Stray Cat Dragon (M) | **Hugchamb**: Fly-A-Pet Potion |
+| 13:26 | **zloebankas**: Elephant (FR) | **minymi29**: Lion (R), Ride-A-Pet Potion ×4 |
+| 13:26 | **herb23012**: Ride-A-Pet Potion ×2 | **Robert_mila**: Fly-A-Pet Potion |
+| 13:26 | **NURSAUKZ**: Albino Monkey (FR), Albino Monkey (R), Humbug (N) ×2, Dragonfly | **DE0RETY**: Peppermint Penguin (FR), Magic House Door |
+| 13:26 | **lawersdcc**: Oakee (M), Ratatoskr (M) | **Dianatorgoo**: Fly-A-Pet Potion |
+| 13:26 | **67hvttestchip**: Lebkuchilla, Sweetheart Rat (MR), Chocolate Dutch Guinea Pig | **angelbunis**: Pupcicle (M) |
+| 13:26 | **HoliviaGold**: Strawberry Shortcake Bat Dragon (NFR) | **sleepy_s0ren**: Cow (NFR), Tiny Wings, Pet Handler Pro Certificate |
+| 13:26 | **stasplay9074**: Fly-A-Pet Potion | **realacckeira8v**: Donut Cycle, Axel, Hoverboard |
+| 13:26 | **LieuweGeerte07**: Ride-A-Pet Potion | **caxarok_matilda**: Bunny Swirl |
+| 13:26 | **BAPBAPA200**: Pet Handler Pro Certificate, Reindeer Dragon ×4, Chocolate Dutch Guinea Pig (N) | **wjeessy**: Aurelicorn |
+| 13:26 | **ordinarythingsx**: Retired Egg ×6 | **kitti_FoxExi**: Ezo Flying Squirrel |
+| 13:26 | **PrincessA1496**: Reindeer Dragon ×15 | **Acorn_24446**: Ride-A-Pet Potion |
+| 13:26 | **Penutbutter1567**: Great Pyrenees (MFR) | **RENZSOMERA**: Ride-A-Pet Potion ×12 |
+| 13:26 | **abscbngma123456**: Crystal Egg ×18 | **Acorn_24446**: Ride-A-Pet Potion |
+| 13:26 | **briarbweauty**: Dalmatian (FR), Munchkin Cat (NR), Tiny Wings | **Preppyh4arts**: Honey Badger (MFR) |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
