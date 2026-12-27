@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 02:56 UTC by the scrape workflow._
+_Updated 2026-12-27 03:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 02:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 57,733 | 2026-12-27T02:55 |
-| elve | 47 | 66,808 | 2026-12-27T02:55 |
+| amvgg | 47 | 57,888 | 2026-12-27T03:01 |
+| elve | 47 | 66,849 | 2026-12-27T03:01 |
 
-## AMVGG completed trades: 230,778 total
+## AMVGG completed trades: 230,787 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 582 |
+| 2026-12-27 | 591 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 02:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:01 | **amvgg8989**: Amethyst Penguin (FR) ×2, Undead Jousting Horse (NFR) | **sleepy_s0ren**: Owl (FR) |
+| 03:01 | **CadenChallenges**: Possum (MR) | **xosleepybunny**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 03:01 | **Dy1an9898**: Dragonfruit Fox (N), Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2 | **000200020002000200FW**: Aurelicorn (FR) |
+| 03:01 | **idkwhatuwantttttt**: Chocolate Chip Bat Dragon (MFR), Peppermint Penguin (MFR), Frost Dragon (FR), Strawberry Shortcake Bat Dragon (NFR), Shark Puppy (MFR), Cow (NFR), Arctic Reindeer (FR), Evil Unicorn (FR), Hot Doggo (NFR), Rainbow Maker, Goose (FR) ×2, Unicorn Horn ×3, Chocolate Chip Bat Dragon (FR), Crocodile (NFR), Owlbear (NFR) | **sultan123idk**: Bat Dragon (NFR) |
+| 03:01 | **rvosette**: Mermicorn (FR), Siamese Cat (R), Munchkin Cat ×2 | **amvgg_tradin**: Rainbow Maker |
+| 03:01 | **freebabu1**: Aurelicorn | **uo103734**: Arctic Fox (FR) |
+| 03:01 | **Adopacount**: Rooster (MFR), Kangaroo (FR) | **Alex949472**: Turtle (FR) |
+| 03:01 | **JuanJoHo1**: Evil Unicorn (FR), Fly-A-Pet Potion ×2 | **bielzajwenn**: Blazing Lion (FR) |
+| 03:01 | **jpcrack2858**: Strawberry Shortcake Bat Dragon (R), Aurelicorn | **AutoHasRisen**: Monkey King |
 | 02:51 | **Bloodly_Demon**: Fly-A-Pet Potion ×2 | **nenadlry4**: Lava Dragon (FR) |
 | 02:51 | **jujubak2892**: Tiny Whiskerpips ×2, Ermine (MR) | **yjfdhchd**: Tiny Whiskerpips (M) |
 | 02:51 | **Good_plane13**: Snowy Walrus ×12, Snowy Cookie ×2, Snowy Bear ×4 | **skymartinsky**: Ride-A-Pet Potion |
 | 02:51 | **Omar2002548**: Aurelicorn (N), Reindeer Dragon ×3, Ride-A-Pet Potion | **TTZombeymaudado**: Aurelicorn (N) |
 | 02:51 | **LEMENE_PON**: Ride-A-Pet Potion | **ManisIndo1**: Snowball Pug ×3 |
 | 02:51 | **xSxaz000**: Strawberry Shortcake Bat Dragon (NFR), Axolotl (FR) | **NIKA647374**: Blazing Lion (FR) |
-| 02:51 | **jose_eduardoX93**: Lebkuchilla (N), Lebkuchilla ×12, Fly-A-Pet Potion, Ride-A-Pet Potion | **CL0VR0**: Lebkuchilla (MFR) |
-| 02:45 | **Berryavenueslag**: Moose Calf (MFR), Billy Goat (MFR), Fly-A-Pet Potion | **Maria_lutskia**: Happy Clam (MFR) |
-| 02:45 | **idktobehonestkj**: Pain au Chat ×11 | **jannatseifi**: Fly-A-Pet Potion |
-| 02:45 | **idktobehonestkj**: Pain au Chat ×12 | **Penutbutter1567**: Ride-A-Pet Potion ×2 |
-| 02:45 | **Headless_143**: Aurelicorn (NFR), Aurelicorn ×8 | **BruisingSky**: Zombie Buffalo (M), Jester Dragon (M), Lebkuchilla (M) |
-| 02:45 | **XAJXINZ**: Balloon Unicorn (FR), Cabbit (FR), Rain Cloud Hat, Spring Bunny Hood, Spring Bunny Feet | **CatGirlOnTheBlox**: Cryptid (NFR) |
-| 02:45 | **Its0bvsteph**: Arctic Fox, Peppermint Penguin, Peppermint Penguin (FR) | **mwental4ling**: Groundhog (MFR) |
-| 02:45 | **SkaterPlayzQueen2016**: Matcha Cat (MR), Mini Schnauzer (MFR), Gaelic Fae (MFR), Hare (MFR), Kangaroo (NFR) | **cutezxnat**: Cow (MFR) |
-| 02:45 | **Konzeqt**: Turtle (MFR), Ice Cream Hermit Crab (NFR), Fly-A-Pet Potion ×2 | **ItzEvelinchik**: Turtle (NFR), Aurelicorn (NFR), Lebkuchilla (M) |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
