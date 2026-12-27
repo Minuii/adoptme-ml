@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 11:41 UTC by the scrape workflow._
+_Updated 2026-12-27 11:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 11:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 75,610 | 2026-12-27T11:41 |
-| elve | 47 | 87,433 | 2026-12-27T11:40 |
+| amvgg | 47 | 75,774 | 2026-12-27T11:45 |
+| elve | 47 | 87,444 | 2026-12-27T11:45 |
 
-## AMVGG completed trades: 232,623 total
+## AMVGG completed trades: 232,656 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 2,427 |
+| 2026-12-27 | 2,460 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 11:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:41 | **orderingtacos**: Copycat ×2, Pancake Stack, Propeller Hat, Chocolate Chip Bat Dragon Backpack | **Merjaine**: Catte (MFR) |
-| 11:41 | **zliweilil**: Dragonfly, Gold Mahi Mahi, Golden Unicorn, Golden Dragon, Snowy Walrus ×3, Crimson Cape, Ezo Flying Squirrel, Gorilla ×3, Teddy Bear Friend ×2, Snowy Bear ×2, Ant, Purrowl | **qwerty_67v1**: Ride-A-Pet Potion |
-| 11:41 | **abscbngma123456**: Ezo Flying Squirrel ×18 | **Samuelpro0748**: Ride-A-Pet Potion |
-| 11:41 | **Popa67742**: Brown Springer Spaniel | **ElemikaPlay**: Spinosaurus |
-| 11:41 | **sorrowpage**: Fly-A-Pet Potion, Ride-A-Pet Potion, Ocelot (N), Bunny (N), Retired Egg ×14 | **softlyakira**: Lavender Dragon, Snowshoe Hare (M) |
-| 11:41 | **chhgjgfsd**: Goose (FR) | **da_lalala13**: Peppermint Penguin (FR), Honey Badger (R), Fly-A-Pet Potion ×3, Chihuahua (N) ×2 |
-| 11:41 | **krytoutwix**: Steampunk Clock Hat, Flying Fairy | **Mintto123i**: Ride-A-Pet Potion |
-| 11:41 | **Farm_hickk**: Gingerbread Mouse | **Parlak_98**: Santasquatch |
-| 11:41 | **ZOmbi_kittyXD**: Diamond Griffin, Snowy Cookie ×3, Purrowl (N), Orca, Red Crowned Crane, Ribbon Seal | **ponchikshark9**: Ride-A-Pet Potion |
-| 11:36 | **niceplayeruwu**: Ride-A-Pet Potion ×2 | **dwyames**: Monkey Box |
-| 11:36 | **sleezyzzx**: Strawberry Hatchlings | **HIKOMU_HEHUJNA**: Royal Palace Spaniel (MFR) |
-| 11:36 | **HELP_ME2511**: Royal Capuchin Monkey, Alicorn (F) | **R4kert**: Ride-A-Pet Potion |
-| 11:36 | **Fluermarr**: Hamster (NR), Panda (R), Pupcicle | **4xclizx**: Alley Cat |
-| 11:36 | **zxl0106**: Fly-A-Pet Potion | **da_lalala13**: Swan (R) |
-| 11:36 | **AURELIA45669**: Lebkuchilla, Santasquatch | **xOGYRCHIKx**: Ride-A-Pet Potion |
+| 11:45 | **kttyghoulx**: Reindeer Dragon (M) | **varmitrof**: Ride-A-Pet Potion ×2 |
+| 11:45 | **gazan_6786**: Peppermint Penguin (FR), Candicorn (R) | **Imjuliecokiewhite**: Mini Pig (FR) |
+| 11:45 | **CAXAPOKmrgx**: Cow (FR), Flamingo (FR), Shark Puppy (R), Cake Friend (N), Fly-A-Pet Potion | **cafelle2O2**: Hedgehog (FR) |
+| 11:45 | **Sachinyopagodna**: Reindeer Dragon | **cypirr**: Retired Egg ×6 |
+| 11:45 | **fandesevolie4**: Ride-A-Pet Potion | **2ktay_3637**: Snowy Fox, Gingerbread Friend (N), Snowy Bear (N) |
+| 11:45 | **Sachinyopagodna**: Dire Wolf (R) | **lovee_juliee27**: Panda (R) |
+| 11:45 | **AikoCrystalMaiden**: Zombie Chick (NR), Monkey (NR) | **Kira9975335**: Fly-A-Pet Potion |
+| 11:45 | **onyx11414**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Tiixaar**: Golden Ladybug (R), Golden Dragon, Ancient Dragon ×4, Cattuccino ×2, Thunderfisher (N), Snowy Bear (N), Clockwork Mouse (N), Teddy Bear Friend (N) |
+| 11:45 | **blushiibuns**: Fly-A-Pet Potion | **sleezyzzx**: Lebkuchilla ×2 |
+| 11:45 | **dinopengu4**: Purrowl (N) ×2, Purrowl ×6, Ancient Dragon (N), Alicorn | **rimas77713**: Purrowl (M) |
+| 11:45 | **cya_adoptmechallange**: Ride-A-Pet Potion ×4 | **kamilek998998**: Unicorn (NR) |
+| 11:45 | **raechelxvc**: Chocolate Dutch Guinea Pig | **Pwr1q**: Harp Seal |
+| 11:45 | **oren_kira**: Fly-A-Pet Potion | **sleezyzzx**: Lebkuchilla ×2 |
+| 11:45 | **kenzsasleep**: Rain Cloud Hat ×2, Alley Cat (R) | **kittietaiI**: Halo |
+| 11:45 | **Mohamila_319**: Frost Dragon Headband, Munchkin Cat (R) | **itsbeaspeciale**: Siamese Cat, Head Chef |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
@@ -75,10 +75,13 @@ _Updated 2026-12-27 11:41 UTC by the scrape workflow._
 | 2026-12-26 23:59 | Snowy Cookie | neon fly ride | 1.8 | 1.75 |
 | 2026-12-26 23:59 | Snowy Cookie | default no potion | 0.16 | 0.15 |
 
-## AMVGG value changes: 9,759 since 2026-06-02
+## AMVGG value changes: 9,762 since 2026-06-02
 
 | When (UTC) | Item | Changes |
 |---|---|---|
+| 2026-12-27 11:44 | Shadow Dragon | Regular 4 → 4.05 |
+| 2026-12-27 11:44 | Bat Dragon | Regular 5.76 → 5.8, Neon 13.05 → 13.1, Mega 36.85 → 36.9 |
+| 2026-12-27 11:43 | Frost Dragon | Regular 2 → 2.05, Neon 3.28 → 3.31 |
 | 2026-12-26 12:56 | Elf Hat | Item 0.01 → 0.009 |
 | 2026-12-26 12:56 | Santa Hat | Item 0.039 → 0.035 |
 | 2026-12-26 12:55 | Holly Moth | Regular 0.0035 → 0.00325, Neon 0.007 → 0.0065, Mega 0.02 → 0.0165 |
@@ -91,6 +94,3 @@ _Updated 2026-12-27 11:41 UTC by the scrape workflow._
 | 2026-12-26 12:53 | Chocolate Dutch Guinea Pig | Regular 0.013 → 0.0125, Neon 0.0525 → 0.05, Mega 0.21 → 0.2 |
 | 2026-12-26 12:53 | Tilcayo | Regular 0.065 → 0.06, Neon 0.26 → 0.24, Mega 1.075 → 1 |
 | 2026-12-26 12:52 | Aurelicorn | Regular 0.085 → 0.08, Neon 0.35 → 0.33, Mega 1.45 → 1.35 |
-| 2026-12-26 12:52 | Lebkuchilla | Regular 0.0105 → 0.01, Neon 0.0425 → 0.04, Mega 0.17 → 0.16, Regular demand High → Medium, Neon demand High → Medium, Mega demand High → Medium |
-| 2026-12-26 12:51 | Frostbite Bear | Regular 0.0675 → 0.0625, Neon 0.255 → 0.24, Mega 1 → 0.96 |
-| 2026-12-26 12:51 | Silverback Gorilla | Regular 0.035 → 0.031, Neon 0.14 → 0.125, Mega 0.56 → 0.5 |
