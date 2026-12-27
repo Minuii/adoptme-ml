@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 19:16 UTC by the scrape workflow._
+_Updated 2026-12-27 19:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 19:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 92,105 | 2026-12-27T19:15 |
-| elve | 47 | 105,714 | 2026-12-27T19:16 |
+| amvgg | 47 | 92,451 | 2026-12-27T19:26 |
+| elve | 47 | 106,334 | 2026-12-27T19:25 |
 
-## AMVGG completed trades: 234,942 total
+## AMVGG completed trades: 235,021 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 4,746 |
+| 2026-12-27 | 4,825 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 19:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:11 | **Containeringranch**: Owl (NFR), Rainbow Maker, Ride-A-Pet Potion ×2 | **aitana_aiii**: Shadow Dragon (FR) |
-| 19:11 | **RealKrispyKris**: Aurelicorn ×4 | **vitya2785**: Cow (FR) |
-| 19:11 | **PhoenixEpic85**: Angelic Mistletroll (N) ×3 | **MapleLull**: Ride-A-Pet Potion |
-| 19:11 | **mineko0i**: Ride-A-Pet Potion | **sugardollzs**: Crystal Egg ×18 |
-| 19:11 | **angel1cdqll**: Owlbear (NR), Arctic Fox | **emmmsxaa**: Dragonfruit Fox (MFR) |
-| 19:11 | **Itz_irchik2**: Aurelicorn (FR) | **TT1doRAs**: Aurelicorn, Ride-A-Pet Potion |
-| 19:11 | **StankFart_Jr**: Silverback Gorilla (MFR) | **Bella294958**: Arctic Dusk Dragon (MFR), Elephant (FR) |
-| 19:11 | **c0l1sh**: Caelum Cervi (NFR), Cow (R) | **1auv3y**: Dalmatian (FR) |
-| 19:11 | **xDevStryx**: Mini Pig (FR) ×2, Goose (R), Strawberry Shortcake Bat Dragon (FR), Cabbit (FR), Strawberry Shortcake Bat Dragon (R), Blue Dog (R) | **Anafofis0991**: Frost Dragon (FR) |
-| 19:11 | **Queenas_World**: Ram (NR) | **floraelscent**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2 |
-| 19:11 | **Kabachok_119**: Aurelicorn (FR), Ride-A-Pet Potion ×4, St Bernard (FR) | **iicherry_penguii**: Unicorn (MFR) |
-| 19:11 | **pelotocino320jdjej**: Puffer Fish | **waruKosh**: Ride-A-Pet Potion |
-| 19:11 | **onlybroshka**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **b3rrychiz**: Pirate Ghost Capuchin Monkey (FR) |
-| 19:11 | **CamilleandJustina100**: Fallow Deer (R), Cerberus (R) | **Sweet_Butter1049**: Aurelicorn |
-| 19:11 | **Itsme_Anna2000**: Fly-A-Pet Potion | **blake_shortie**: Glider |
+| 19:26 | **Skythecutiepie4**: Strawberry Hatchlings, Aurelicorn, Crocodile, Mecha Meow (NFR), Caelum Cervi, Silly Duck, Chocolate Dutch Guinea Pig | **Demon_alternacc**: Cow (R) |
+| 19:26 | **Starrhilton**: Candyfloss Chick (NFR), Great Pyrenees (MFR), Ice Cream Cone Hat | **NikaBond3**: Sugar Glider (NFR) |
+| 19:26 | **leniel266**: Chocolate Chip Bat Dragon (FR), Aurelicorn (R), Copycat, Jester Dragon (R), Scarebear (R), Royal Palace Spaniel (R) | **mjay_alt02**: Fairy Bat Dragon (NFR) |
+| 19:26 | **loafactory**: Cabbit (MFR) | **dogbvite**: Siamese Cat (MFR), Munchkin Cat (MFR), Christmas Pudding Pup (MFR), Latte Kitsune (MFR) |
+| 19:26 | **uwuv_kapibares**: Aurelicorn (NFR) | **ElishaJade12341**: Alpaca (FR) |
+| 19:26 | **hmmm_wow123**: Gemstone Egg ×13 | **Joelzoz**: Frost Fury (FR) |
+| 19:26 | **leniel266**: Lebkuchilla, Purrowl, Mouse (NR), Gummy Guana | **Littlenullity_0**: Ride-A-Pet Potion |
+| 19:26 | **coralthefishh**: Lion Cub (MFR), Yule Log Dog (M), Snow Owl (NFR), Dire Wolf (M) | **poortorichday32**: Shark Puppy (MFR) |
+| 19:26 | **luxsdomain**: Fly-A-Pet Potion ×2 | **neznauxaxa**: Millionaire Mansion |
+| 19:26 | **starrykniightt**: Cabbit (R), Cabbit, Albino Monkey (FR) | **galaxy_moonster**: Haetae (FR) |
+| 19:26 | **sought_aft3r**: Ring-Tailed Lemur (MFR), Jester Dragon (NFR) | **RealJamille_YT**: Pink Cat (MFR) |
+| 19:26 | **Jast2Monika**: Peppermint Penguin | **Skygui777**: Crocodile (FR), Elephant (R) |
+| 19:26 | **Vinni_love3**: Kookaburra (R), Glider | **robloxer_3614**: Propeller Hat, Pink Heart Glasses |
+| 19:26 | **chapa4ka579**: Summer Walrus ×8 | **lol_662720**: Fly-A-Pet Potion |
+| 19:26 | **octopus321cyech**: Kitty Biscuit | **marketkaaa_11**: Holly Moth ×18 |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
