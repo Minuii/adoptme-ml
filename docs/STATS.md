@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 22:01 UTC by the scrape workflow._
+_Updated 2026-12-27 22:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 22:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 97,566 | 2026-12-27T22:01 |
-| elve | 47 | 112,640 | 2026-12-27T22:01 |
+| amvgg | 47 | 97,898 | 2026-12-27T22:11 |
+| elve | 47 | 113,277 | 2026-12-27T22:10 |
 
-## AMVGG completed trades: 235,769 total
+## AMVGG completed trades: 235,796 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 5,573 |
+| 2026-12-27 | 5,600 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 22:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:55 | **st3fa74**: Shark Puppy (R), Red Dutch Guinea Pig, Latte Kitsune | **Sophiaaaaaa019**: Albino Monkey (FR) |
-| 21:55 | **Listen_UrHeart**: Jester Dragon (FR), Jester Dragon, Tegu (M) | **roblox_user_4753536563**: Aurelicorn |
-| 21:55 | **youlied32**: Lion Cub (MFR) | **HectorAburrudo**: Blazing Lion, Pancake Stack |
-| 21:55 | **Zetk_y**: Kangaroo (FR), German Shepherd (N), Kitty Bat (NR), Ghostly Cat (NR), Pancake Stack, Ride-A-Pet Potion ×4 | **Moommybirh**: Peppermint Penguin (R) |
-| 21:55 | **Cinzsins**: Unicorn Horn ×9, Tiny Wings ×3, Toaster Hat, Spring Bunny Hood ×2 | **meisluvadoptme**: Frost Dragon (FR) |
-| 21:55 | **dawajinjennajin**: Husky | **zielona0_3**: Chocolate Dutch Guinea Pig |
-| 21:55 | **000200AMS**: Fly-A-Pet Potion | **Melinakift12**: Ice Wolf |
-| 21:55 | **Its_Isabella1999s**: Golden Lettuce, Dragonfruit Fox, Zombie Wolf | **Lon02lon**: Pain au Chat (M) |
-| 21:55 | **Iluvcatstheyarekool**: Parrot (NFR), Werewolf (FR), Golden Hamster (N), Ballet Swan (R) | **Tizzyzxh**: Crow (NFR) |
-| 21:55 | **Kwiitty_0x0**: Alley Cat (MFR), Cracked Egg | **Larisa_DiecooleSocke**: Candy Hare (MFR), Meerkat, Bunny Swirl (N), Pupcake (N), Angelic Mistletroll (M) |
-| 21:55 | **diamonuhhhhh41**: Moon Rabbit (N), Great Pyrenees (N), Santasquatch (N) | **Iosergoose**: Goat |
-| 21:55 | **egoosmegos**: Bat Dragon (MFR), Owl (FR) | **GrindAccount_N1**: Frost Dragon (FR) ×18 |
-| 21:55 | **sugardollzs**: Crystal Egg ×18 | **Astral_Knight3**: Ride-A-Pet Potion |
-| 21:55 | **kotik_2011080**: Platypus | **BunnyspSprinkles**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 21:55 | **Andres_agent**: Fly-A-Pet Potion ×5 | **CocosScarlet1**: Strawberry Hatchlings, Diamond Unicorn, Emberlight, Diamond Dragon, Diamond Griffin, Golden Dragon, Golden Griffin |
+| 22:06 | **dollyyssz**: Unicorn, Ghostly Cat, Fairytale Egg ×16 | **qxciine**: Pink Heart Glasses |
+| 22:06 | **Jvlausy**: Ride-A-Pet Potion ×3 | **LagnerVove**: Ice Queen Mega Neon Paint, Candy Cane Mega Neon Paint, Fresh Seafoam Mega Neon Paint, Mermaid Splash Mega Neon Paint |
+| 22:06 | **estevyxs**: 2022 Birthday Party Horn | **0nionkitty**: Grim Dragon (FR) |
+| 22:06 | **egoosmegos**: Parrot (NFR) ×3 | **ItssManguito**: Frost Dragon (FR) ×3, Evil Unicorn (FR) |
+| 22:06 | **abcdefghilovececi**: Frost Dragon (FR), Cow | **ItssManguito**: Parrot (NFR) |
+| 22:06 | **Blaze_SavageYT**: Fly-A-Pet Potion ×14 | **ii_xcupid**: Turtle (FR) |
+| 22:06 | **sofiapopup**: Fly-A-Pet Potion | **mopink33**: Ride-A-Pet Potion, Lebkuchilla |
+| 22:06 | **Baltic027**: Holly Moth (N), Red Panda (N), Retired Egg ×4 | **BlueICEE_TSLP**: Pupcake |
+| 22:06 | **Prinssxlq**: Ride-A-Pet Potion, Pain au Chat | **Girllrobloxx1324**: Dango Penguins |
+| 22:06 | **r1avtt**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×15 | **piripitiflautica2309**: Kangaroo (FR) |
+| 22:06 | **chapa4ka579**: Therapy Dog ×9 | **waruKosh**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 22:06 | **chapa4ka579**: Therapy Dog ×6 | **waruKosh**: Fly-A-Pet Potion |
+| 22:06 | **ariaeaea**: Alicorn (NFR), Choco Penguin (N) | **qewrtytuu**: Ride-A-Pet Potion |
+| 22:06 | **C0okie_girl08**: Owl (FR), Hedgehog, Fly-A-Pet Potion ×2 | **0021xv**: Frost Dragon (FR) |
+| 22:06 | **xxnatlx**: Owl (NFR), Parrot (FR), Hedgehog (FR), Dalmatian (FR) | **nvmh4llow**: Cryptid (MFR) |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
