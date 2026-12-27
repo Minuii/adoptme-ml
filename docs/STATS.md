@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 18:41 UTC by the scrape workflow._
+_Updated 2026-12-27 18:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 18:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 90,798 | 2026-12-27T18:41 |
-| elve | 47 | 104,364 | 2026-12-27T18:40 |
+| amvgg | 47 | 91,003 | 2026-12-27T18:45 |
+| elve | 47 | 104,395 | 2026-12-27T18:45 |
 
-## AMVGG completed trades: 234,746 total
+## AMVGG completed trades: 234,774 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 4,550 |
+| 2026-12-27 | 4,578 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 18:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:41 | **sunny_kate8**: Snowy Cookie ×10 | **lunapinkkaway**: Ride-A-Pet Potion |
-| 18:41 | **Kartkiirus**: Moon Rabbit (MFR), 2022 Birthday Party Horn | **Kozinak_k**: Chef Gorilla (MFR) |
-| 18:41 | **CrystalGem_999**: Cow (FR), Penguin (MFR) | **ElishaJade12341**: Cabbit (FR) |
-| 18:41 | **DioBrando_pidr**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **TYTkuza23**: Mermicorn (FR) |
-| 18:41 | **Slender202404**: Retired Egg ×4, Aztec Egg | **rayiki99**: Hooray |
-| 18:41 | **Capybarabingchiling1**: Ride-A-Pet Potion ×2, Ash Zebra | **0wzxc**: Bat Wings, Blue Cat Ear Headphones, Strawberry Clip |
-| 18:41 | **TheRataYTQueso2**: Clover Cow (MFR) | **1TZ_AD0RBSL0IS5**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 18:41 | **abrilxd244**: Elf Hat | **snehathebest22**: Ride-A-Pet Potion |
-| 18:41 | **LagnerVove**: Candyfloss Mega Neon Paint, Hooray Pink Mega Neon Paint, Amethyst Skies Mega Neon Paint | **PENGUIN0054**: Ride-A-Pet Potion ×2 |
-| 18:41 | **ruivabelaaj**: Ride-A-Pet Potion ×3 | **Ponchik12U**: Space Fleet House |
-| 18:41 | **Oneran0**: Mermicorn (FR), Frost Fury (FR), Ride-A-Pet Potion | **yesterboni0**: Chocolate Chip Bat Dragon (FR) |
-| 18:41 | **kaktusijag**: Alpaca (MFR), Halo, Angel Wings | **fuyurki**: Hot Doggo (MFR), Munchkin Cat (MFR), Unicorn Horn |
-| 18:41 | **vxmp1refxngs**: Cabbit (R), Kangaroo (FR), Candicorn (F), Tilcayo (R), Goat (R), Pig (FR), Lion Cub (R), Arctic Dusk Dragon (FR) | **lulvsxfiaa**: Cabbit (NFR) |
-| 18:41 | **nnoixz**: Pet Handler Pro Certificate, Pain au Chat | **kolbasca_top**: Ride-A-Pet Potion ×2 |
-| 18:41 | **Banana60986alt**: Gecko (MFR) | **tvgirl63**: Strawberry Hatchlings, Ride-A-Pet Potion |
+| 18:45 | **wn1xrss**: Sushi Penguin (MR) | **Ghxstlyr1n**: Hamster (MFR), Pet Handler Pro Certificate, Latte Kitsune (NFR), Black Hightops, Unfortunate Eyelashes, Pink Butterfly Wings |
+| 18:45 | **2ilxma**: Reindeer Dragon ×18 | **Kipperlekangaroo**: Pet Handler Pro Certificate |
+| 18:45 | **kaikailover1741**: Candyfloss Chick (R) | **jaysxp_x**: Siamese Cat (R) |
+| 18:45 | **PREPPYXJ4Z**: Seahorse, Punk Pony | **Nicoleta_Andreea666**: Retired Egg ×14 |
+| 18:45 | **xyudrocher666**: Frost Dragon (FR), Ride-A-Pet Potion | **Krismasterdang**: Peppermint Penguin (R) ×2, Flamingo (R), Goose (FR), Hot Doggo (R), Cabbit (FR), Mini Pig, Turtle (FR) |
+| 18:45 | **xdlennonYT123**: Cryptid (NFR) | **Flyffycowboy**: Cryptid (R) ×2, Munchkin Cat (NFR) |
+| 18:45 | **HoliviaGold**: Ring-Tailed Lemur (MFR) ×2 | **Marilynbrandt662**: Moonbeam Peacock (MFR) |
+| 18:45 | **Zhykpererostushhu**: Tanuki (M), Pain au Chat | **m0rqannnn**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 18:45 | **Sofiii275**: Rainbow Maker | **Kaivox0**: Jousting Horse (MFR), 2022 Birthday Cake |
+| 18:45 | **santixz112**: Amethyst Penguin | **starsOwners**: Matcha Cat (NFR), Bush Elephant (R), Aurelicorn, Frostbite Bear, Sakura Spirit (FR), Copycat, Zombie Wolf (R), Dragonfruit Fox |
+| 18:45 | **en_oooooo0**: Crocodile (R) | **gbhdnnv090**: Pig, Ride-A-Pet Potion ×4 |
+| 18:45 | **venvoker**: Ride-A-Pet Potion | **Melinakift12**: Shark Swimcap, Halloween Evil Barrel Backpack, Chick Hat |
+| 18:45 | **AizenLuq**: Ride-A-Pet Potion | **sugardollzs**: Crystal Egg ×18 |
+| 18:45 | **mwental4ling**: Peppermint Penguin (FR) ×2, Arctic Fox (R), Flaming Fox (R), Matcha Cat (R), Strawberry Hatchlings | **vereltt**: Munchkin Cat (M) |
+| 18:45 | **pecii1234567890**: Purrowl | **eragon1000bc**: Cracked Egg ×18 |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
