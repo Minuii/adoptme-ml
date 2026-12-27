@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 13:11 UTC by the scrape workflow._
+_Updated 2026-12-27 13:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 13:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 78,815 | 2026-12-27T13:11 |
-| elve | 47 | 91,079 | 2026-12-27T13:10 |
+| amvgg | 47 | 78,997 | 2026-12-27T13:15 |
+| elve | 47 | 91,113 | 2026-12-27T13:16 |
 
-## AMVGG completed trades: 233,008 total
+## AMVGG completed trades: 233,014 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 2,812 |
+| 2026-12-27 | 2,818 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,6 +39,12 @@ _Updated 2026-12-27 13:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:15 | **Slay_adopt251**: Pig (FR), Tasmanian Devil, Gumball Caterpillar (N), Lammergeier, Maine Coon | **SyndromGG**: Tasmanian Devil (MR), Pain au Chat (M) |
+| 13:15 | **rei_victimX**: Lebkuchilla (M), Ride-A-Pet Potion ×2 | **xMilliexKitty**: Owlbear (NFR) |
+| 13:15 | **beluga123_Y**: Lebkuchilla | **angelbunis**: Butter Knife |
+| 13:15 | **jauzyp**: Tasmanian Devil (MFR), Ice Cream Cone Hat, Ride-A-Pet Potion ×7 | **Hubxciak**: Shiver Wolf (MFR), Snowball Pet (MFR) |
+| 13:15 | **chase_ufficial1**: Kangaroo, Rhino (NR), Frost Fury (R), Ride-A-Pet Potion, Yeti (R), Snow Owl, Turkey (R), Gemstone Egg | **BanFishASHy**: Frost Unicorn (NFR) |
+| 13:15 | **dashadkm**: Pig (R), Pig | **little_cutething**: Candyfloss Chick (FR) |
 | 13:11 | **COCOPAMONE**: Teddy Bear Friend (MR), Reindeer | **uusiki1p**: Ride-A-Pet Potion ×2 |
 | 13:11 | **Hasiiiiiiiiiiiii**: Halo | **Lil1chka1**: Munchkin Cat (FR), Crocodile (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
 | 13:11 | **ZzzTrades7**: Frost Dragon (FR), Frost Dragon (NFR), Giraffe (FR), Shadow Dragon (FR) | **egoosmegos**: Jekyll Hydra (M), Cryptid (M), Undead Jousting Horse (MFR), Grim Dragon (M), Frostbite Bear ×2 |
@@ -48,12 +54,6 @@ _Updated 2026-12-27 13:11 UTC by the scrape workflow._
 | 13:11 | **bestfriend373737**: Chocolate Chip Bat Dragon (R) | **nuggets0162**: Field Mouse (NR), Candicorn (R) |
 | 13:11 | **Catyuushy**: Tarsier | **smitanka_25**: Bee (R) |
 | 13:11 | **Stopan820**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×9 | **10_popasuh**: Jekyll Hydra (FR) |
-| 13:11 | **onyx11414**: Rainbow Maker | **jdjcnfjdjxfjfjxjcj**: Cow (FR), Siamese Cat (FR), Munchkin Cat, Ride-A-Pet Potion |
-| 13:11 | **daamsel**: Fairy Bat Dragon (FR), Strawberry Hatchlings, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **bebro4ka_lol223**: Cabbit |
-| 13:11 | **kaltainxo**: Matcha Cat, Ballet Swan (NFR) | **M1cahsWRLD**: Border Collie |
-| 13:11 | **TYTkuza23**: Kangaroo (FR) | **kartoshka_spogriba**: Fly-A-Pet Potion ×11 |
-| 13:11 | **TYTkuza23**: Cow (FR) | **CadenChallenges**: Kangaroo (FR), Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
-| 13:11 | **realuseris_sh191125**: German Shepherd (NFR), Ghost Bunny (NFR), Red Sand Dollar (NFR), Ranger Beaver (NFR), Gaelic Fae (FR), Burger Bear (NFR), Happy Duckling (N), Brown Springer Spaniel (N), Singularity Pisces (N) | **Hasiiiiiiiiiiiii**: Strawberry Penguin (NFR) |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
