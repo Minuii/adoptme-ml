@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 12:31 UTC by the scrape workflow._
+_Updated 2026-12-27 12:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 12:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 77,367 | 2026-12-27T12:30 |
-| elve | 47 | 89,309 | 2026-12-27T12:31 |
+| amvgg | 47 | 77,685 | 2026-12-27T12:41 |
+| elve | 47 | 89,923 | 2026-12-27T12:40 |
 
-## AMVGG completed trades: 232,854 total
+## AMVGG completed trades: 232,906 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 2,658 |
+| 2026-12-27 | 2,710 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 12:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:30 | **nuggets0162**: Polar Bear (MFR), Turtle (NFR), Cabbit (R), Peppermint Penguin (R), Peppermint Penguin, Field Mouse (NR), Latte Kitsune (N), Unicorn (NR), Brown Bear | **mad333wow**:  |
-| 12:30 | **Nikolka5290**: Crystal Egg ×18 | **kitty_303303303**: Ride-A-Pet Potion |
-| 12:30 | **Oofboykieran**: Cabbit (FR), Turtle (FR) | **ba3gach2ka**: Dalmatian (FR) |
-| 12:30 | **mali1ies**: Ride-A-Pet Potion | **Azamiscrt**: Snowshoe Hare ×18 |
-| 12:30 | **Maks_15520**: Hyena (N) | **vikusha12908**: Pig (FR) |
-| 12:30 | **nonooo1717**: Fly-A-Pet Potion, Angelic Mistletroll, Snowy Cookie | **BlueMoon0verBrooklyn**: Ride-A-Pet Potion ×2 |
-| 12:30 | **nastyaswaga057**: Cabbit (FR), Fly-A-Pet Potion | **FuntimeLolbit1279**: Border Collie (NR) |
-| 12:30 | **bunnicao**: Alley Cat (MFR), Haetae | **villatoro_17**: Strawberry Shortcake Bat Dragon (FR), Turtle (FR), Crocodile (FR), Shark Puppy (R) ×2, Munchkin Cat, Pig (FR) |
-| 12:30 | **CheetahZapz**: Fly-A-Pet Potion | **Meowplz17**: Bewitched Hat, Heart Bow, Purple Heart Glasses, Sakura Scythe, Gold Tiara |
-| 12:30 | **muniradypa**: Hooray ×5 | **Shizuko_Kat**: Ride-A-Pet Potion |
-| 12:30 | **Milana_aaaza**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **gogolchmogol82**: Matcha Cat (FR) |
-| 12:30 | **katejaynella06**: Red Dutch Guinea Pig | **ljwempire777**: Black Macaque, Burger Bear, Burger Bear (R), Catte ×2 |
-| 12:30 | **CocaKate07**: Amami Rabbit (N) | **nonooo1717**: Ride-A-Pet Potion ×2 |
-| 12:30 | **calampianojames**: Black-Chested Pheasant | **J3LLY4H0LDer**: Bunny Swirl (M) |
-| 12:30 | **maxwertaq**: Flamingo | **ufxgjsjsdh_1**: Kangaroo (FR) |
+| 12:41 | **roronoazoro1gg**: Copycat ×4, Copycat (R) | **khloelolkate**: Undead Jousting Horse (FR) |
+| 12:41 | **minismudgepanda**: Pretty Pony | **ElemikaPlay**: Brown Springer Spaniel |
+| 12:41 | **Luna_Loud096**: Silverback Gorilla (MFR), Cabbit (R), Fairy Bat Dragon (NFR) | **jananana08**: Crow (FR) |
+| 12:41 | **Risefromdark**: Fly-A-Pet Potion ×3 | **12321rak**: Frost Fury (R) |
+| 12:41 | **Lem0n_org**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **12321rak**: Strawberry Hatchlings (R) |
+| 12:41 | **capybar536**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×2, Red Dutch Guinea Pig (R), Hippo (R) | **canihavepromoo**: Border Collie (R) |
+| 12:41 | **CieldeCaprio**: Wren ×4 | **Can3ycane1522**: Retired Egg ×9 |
+| 12:41 | **Ttsglw**: Glyptodon (N) | **the3reveng**: Ride-A-Pet Potion |
+| 12:41 | **LLLLLL1283**: Strawberry Shortcake Bat Dragon (MFR), Fly-A-Pet Potion ×2 | **Panda246_official**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Arctic Reindeer (FR) ×2, Dalmatian, Hedgehog |
+| 12:41 | **sleezyzzx**: Werewolf (R), Fly-A-Pet Potion ×4 | **Fish_Fish148i8**: Albino Monkey (R) |
+| 12:41 | **Nicckie_Min42**: Velocirooster | **TenchiKriss**: Pet Handler Pro Certificate |
+| 12:41 | **Like_youall59**: Ride-A-Pet Potion ×3 | **jauzyp**: Red Dutch Guinea Pig |
+| 12:41 | **h4shtagswagg**: Copycat | **SunfIower_playz**: Fly-A-Pet Potion ×3 |
+| 12:41 | **h4ppysunsh1ine**: Peppermint Penguin (R) | **Nathaliexzxd800**: Arctic Fox (NFR), Hare, Ice Cream Cone Hat |
+| 12:41 | **GONEP12Y**: Alpaca (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **gergre582**: Kangaroo (FR), Turtle (FR) |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
