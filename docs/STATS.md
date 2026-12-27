@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 07:46 UTC by the scrape workflow._
+_Updated 2026-12-27 07:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 07:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 67,858 | 2026-12-27T07:46 |
-| elve | 47 | 78,509 | 2026-12-27T07:46 |
+| amvgg | 47 | 68,179 | 2026-12-27T07:56 |
+| elve | 47 | 79,070 | 2026-12-27T07:55 |
 
-## AMVGG completed trades: 231,785 total
+## AMVGG completed trades: 231,807 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 1,589 |
+| 2026-12-27 | 1,611 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 07:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:41 | **laurwntiuz_18**: Snowy Cookie ×17 | **hrtsgrqce**: Fly-A-Pet Potion |
-| 07:41 | **Panda_Ice46**: Dalmatian (FR), Mini Pig (FR), Dalmatian (R), Cow, Albino Monkey (FR) | **Factghq2**: Cryptid (NFR) |
-| 07:41 | **fofafofalindinha123**: Pig (R), Shark Puppy (R) | **kwonosuu**: Fairy Bat Dragon (R) |
-| 07:41 | **tarrace_house**: Rubber Ducky Box ×18 | **mociiiiiihayhay**: Ride-A-Pet Potion |
-| 07:41 | **mociiiiiihayhay**: Fly-A-Pet Potion | **hotfoxy2020**: Little Lamb (M) |
-| 07:41 | **boyuancool123**: Platypus (FR) | **Unicornwoman256**: Matcha Cat |
-| 07:41 | **cya_adoptmechallange**: Ride-A-Pet Potion ×6 | **Mosh13mash**: Unicorn (NFR) |
-| 07:41 | **I0veaddict**: Snowy Mammoth (M) | **Dada103730**: Chocolate Dutch Guinea Pig |
-| 07:41 | **towerlove_gg**: Dire Wolf (MFR) | **Dada103730**: Fly-A-Pet Potion, Pet Handler Pro Certificate |
-| 07:41 | **kytsune7777**: Woolly Mammoth (N), Punk Pony (N) | **Dada103730**: Fly-A-Pet Potion |
-| 07:41 | **Moon_Kari3**: Fairy Bat Dragon (FR), Ride-A-Pet Potion | **boyyyzz0**: Siamese Cat |
-| 07:41 | **electrolytia**: Mini Pig (R) | **keoss1579**: Cheetah (MFR) |
-| 07:41 | **dummydum5555**: Ride-A-Pet Potion, Fly-A-Pet Potion, Snowy Bear (M) | **iamnotfloriaz**: Dolphin (M) |
-| 07:41 | **JsMiauMiau**: Snowball Launcher, Heart Balloon, Gift Throw Toy, Cookie Dough Plush ×3, Caticorn Rattle, Candle ×2, Turkey Plush, Ornament Throw Toy, Dragon Balloon ×2, Donut Rattle, Banana Pogo, Sleigh Bells Rattle ×3 | **storyg12990**: Fly-A-Pet Potion |
-| 07:41 | **vaqudo8**: Dalmatian (FR), Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×2, Capricorn (R), Skele-Rex (R), Robo Dog (R), Kitsune (R) ×2, Toucan (NR), Turtle Doves (NR), Sasquatch (NR), Rainbow Stroller, Banana Car | **inquistorkitty26**: Hedgehog (FR) |
+| 07:56 | **XxKAM_DimochkaxXx**: Evil Unicorn (FR), Cow (FR), Siamese Cat (NR), Arctic Fox (R), Ride-A-Pet Potion | **shamiilovekyle**: Owl (FR) |
+| 07:56 | **FACTYOU_55**: Snowy Cookie ×12 | **HazelQueen0822**: Ride-A-Pet Potion |
+| 07:56 | **mdmdnkevsjsvaj**: Chihuahua | **mariah_13x2**: Bunny ×4 |
+| 07:56 | **yanxirb**: Arctic Fox (FR), Chocolate Dutch Guinea Pig, Vanilla Penguin (R), Ride-A-Pet Potion ×3 | **Jjjba_4**: Bush Elephant (FR) |
+| 07:56 | **saad4eever**: Giraffe (NFR), Evil Unicorn (FR), Hare (MFR), Ice Cream Hermit Crab (MFR), Siamese Cat (NFR) | **2U908**: Crow (MFR) |
+| 07:51 | **Feni_doberkon**: Arctic Fox (R), Arctic Fox | **Fluffy123chan**: Kangaroo (FR) |
+| 07:51 | **avlxdk**: Lava Racer, Hovertible, Celestial Carrier | **Risefromdark**: Ride-A-Pet Potion |
+| 07:51 | **FACTYOU_55**: Dancing Dragon, Solaris | **sunday0_01**: Ride-A-Pet Potion ×4 |
+| 07:51 | **Dash_2023crashh**: Zombie Wolf (N) | **sarahtalksstuff**: Ride-A-Pet Potion ×5 |
+| 07:51 | **preppygirlyalt12**: Ride-A-Pet Potion ×2, Ice Cream Heels | **mizixzy**: Alley Cat |
+| 07:51 | **AquaSplash_0**: Aurelicorn (N) | **kleosi110**: Aurelicorn (FR), Aurelicorn ×3, Ride-A-Pet Potion |
+| 07:51 | **missdashalike2007**: Kangaroo (FR), Christmas Spirit | **anicyhot**: Sushi Penguin (M), Fly-A-Pet Potion |
+| 07:51 | **stingraybgn_476**: Fly-A-Pet Potion, Tan Chow-Chow | **q_Polikss**: Pet Handler Pro Certificate |
+| 07:51 | **dearlyhenry**: Chocolate Dutch Guinea Pig ×2 | **adorbsxmozzi**: Ride-A-Pet Potion ×3 |
+| 07:51 | **LEACHE5**: Husky (MFR), Hare | **Account_for9acount**: Mermicorn (R) |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
