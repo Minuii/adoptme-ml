@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 08:01 UTC by the scrape workflow._
+_Updated 2026-12-27 08:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 08:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 68,358 | 2026-12-27T08:01 |
-| elve | 47 | 79,111 | 2026-12-27T08:01 |
+| amvgg | 47 | 68,681 | 2026-12-27T08:11 |
+| elve | 47 | 79,558 | 2026-12-27T08:10 |
 
-## AMVGG completed trades: 231,833 total
+## AMVGG completed trades: 231,863 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 1,637 |
+| 2026-12-27 | 1,667 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:01 | **LagnerVove**: Hooray Pink Mega Neon Paint, Mermaid Splash Mega Neon Paint, Apple Crumble Mega Neon Paint, Candy Cane Mega Neon Paint, Ice Queen Mega Neon Paint, Blue Boohoo Mega Neon Paint, Halloween Slime Mega Neon Paint | **morqve_cvqiid**: Ancient Dragon (FR), Axolotl (FR), Frost Phoenix (R), Ice Moth Dragon (FR) |
-| 08:01 | **vitaaasn**: Candy Hare (R), Teddy Bear Friend (M), Purrowl (N) | **tur_1max**: Candy Hare (FR) |
-| 08:01 | **Feni_doberkon**: Werewolf | **WHOISY4NAA**: Aurelicorn |
-| 08:01 | **katosika124**: Unicorn (MFR) ×4 | **Aideslecoolll**: Turtle (NFR) |
-| 08:01 | **cya_adoptmechallange**: Ride-A-Pet Potion ×6 | **Valerie_12342**: Unicorn (NFR) |
-| 08:01 | **Eunjaepretty**: Ancient Dragon, Christmas Spirit, King Bee | **Exleer**: Pain au Chat ×4 |
-| 08:01 | **imonnicent143**: Queen Bee (R) | **soniks554**: Fly-A-Pet Potion |
-| 08:01 | **SeanThePrawn99**: Harp Seal | **Paifrennnn**: Fly-A-Pet Potion |
-| 08:01 | **Miusa64**: Arctic Reindeer (MFR), Ride-A-Pet Potion ×6 | **Artem_21a2**: Frost Dragon (FR) |
-| 08:01 | **Gjhkgjhhfjhkjgl**: Turtle (FR) ×3, Fly-A-Pet Potion ×11 | **Jjjba_4**: Cryptid (FR) |
-| 08:01 | **Nevaeh_sxfte**: Crystal Egg ×11 | **MakaylaReed07**: Reindeer Dragon ×5 |
-| 08:01 | **Nevaeh_sxfte**: Chihuahua ×3, Pain au Chat ×2, Crimson Cape (N), Pomeranian | **aleenaeng**: Ride-A-Pet Potion |
-| 08:01 | **wf4s**: Strawberry Shortcake Bat Dragon (FR) ×7, Strawberry Shortcake Bat Dragon (R) ×3, Chocolate Chip Bat Dragon (NFR) | **PrttyGirl_x**: Shadow Dragon (FR) |
-| 08:01 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **kakakadis07**: Ride-A-Pet Potion, Cracked Egg |
-| 08:01 | **Love77_sckaly**: Fairy Bat Dragon (FR) | **the3reveng**: Fly-A-Pet Potion ×13 |
+| 08:06 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **RANDYRENO_ALT**: Ride-A-Pet Potion |
+| 08:06 | **urtukasltu11**: Irish Water Spaniel (NFR), Werewolf (R), Flash Weasel | **Aversa2012**: Strawberry Shortcake Bat Dragon (FR) |
+| 08:06 | **2019khwjueg**: Giraffe, Arctic Reindeer (FR), Unicorn (NFR), Brown Bear (R) | **qw_bbl**: Owl (NFR) |
+| 08:06 | **nomnomnomnonmnomnom**: Christmas Pudding Pup | **LagnerVove**: Candyfloss Mega Neon Paint, Hooray Pink Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Amethyst Skies Mega Neon Paint |
+| 08:06 | **gxvupx**: Purrowl | **LLcoolLeah**: Paint Sealer |
+| 08:06 | **gxvupx**: Golden Dragon | **LLcoolLeah**: Paint Sealer |
+| 08:06 | **DeepIn_YourSolace**: Sea Skeleton Panda (N) | **LLcoolLeah**: Retired Egg ×12 |
+| 08:06 | **RajaJawa0404**: Ezo Flying Squirrel ×12 | **kholst14**: Ride-A-Pet Potion, Cracked Egg |
+| 08:06 | **inquistorkitty26**: Kitsune (R) ×2, Robo Dog (R) | **pmpjmg1**: Ride-A-Pet Potion ×2 |
+| 08:06 | **CAXAROK2015052**: Candicorn, Crocodile (R), Jousting Horse | **sky117721**: Peppermint Penguin (R) |
+| 08:06 | **wf4s**: Shadow Dragon (FR), Chocolate Chip Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon, Sugar Glider (FR), Cow (R), Peppermint Penguin (FR), Turtle (FR) | **elvqann**: Bat Dragon (FR) |
+| 08:06 | **lmaoitsJoseph**: Snowy Cookie ×12 | **ga0nxdh**: Ride-A-Pet Potion |
+| 08:06 | **RileyforSure28**: Farm Egg | **worseningdesire**: Hedgehog (FR) |
+| 08:06 | **Vxughnmm2**: Kitsune (NFR), Burger Bear (NR), Lunar Gold Tiger (NR), Ice Golem (R) | **Insano_V48**: Strawberry Hatchlings |
+| 08:06 | **LagnerVove**: Frosty Glow Mega Neon Paint, Candy Cane Mega Neon Paint, Halloween Slime Mega Neon Paint | **Zephyren2k**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
