@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 14:31 UTC by the scrape workflow._
+_Updated 2026-12-27 14:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 14:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 81,694 | 2026-12-27T14:30 |
-| elve | 47 | 94,133 | 2026-12-27T14:31 |
+| amvgg | 47 | 82,075 | 2026-12-27T14:41 |
+| elve | 47 | 94,717 | 2026-12-27T14:40 |
 
-## AMVGG completed trades: 233,414 total
+## AMVGG completed trades: 233,470 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 3,218 |
+| 2026-12-27 | 3,274 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 14:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:30 | **Jenny_N0rth**: Sasquatch (MFR), Ride-A-Pet Potion | **axna_cutii**: Frost Fury (R) |
-| 14:30 | **LUCATRY12343**: Frosty Glow Mega Neon Paint | **glotznd_1324**: Amethyst Skies Mega Neon Paint |
-| 14:30 | **obv1crocsinn**: Siamese Cat (NFR), Glider | **Itsmeforverandever**: Dalmatian (FR) |
-| 14:30 | **LagnerVove**: Velvet Fuchsia Mega Neon Paint, Tropical Surge Mega Neon Paint, Frosty Glow Mega Neon Paint | **queenofcatszs**: Ride-A-Pet Potion ×2 |
-| 14:30 | **Dashchr**: Reindeer Dragon ×13 | **Shizuko_Kat**: Ride-A-Pet Potion |
-| 14:30 | **karasikshop_20028**: Arctic Fox | **Sendi_exx**: Aurelicorn |
-| 14:30 | **liyahbestiegorwl**: Dango Penguins (MFR) | **jennas_pookiee**: Dango Penguins (NR), Fly-A-Pet Potion, Candicorn (FR) |
-| 14:30 | **Dark_ch0c0lat**: Owl (NFR), Strawberry Hatchlings (NFR) | **Marilynbrandt662**: Dalmatian (MFR) |
-| 14:30 | **sleepyissie**: Blue Butterfly (M), Ribbon Seal (M), Bakeneko (M), Dingo (M), Abyssinian Cat (M), Fire Foal (M) | **ilovemysercan**: Copycat |
-| 14:30 | **Spongebobgivingbirth**: Strawberry Tortle | **ilovemysercan**: Strawberry Hatchlings |
-| 14:30 | **Madlilz100**: Skelicorn (N), Space Whale (R) | **Brxtvnny**: Ride-A-Pet Potion |
-| 14:30 | **roblox_user_8741108891**: Hamster (NFR) | **the3reveng**: Fly-A-Pet Potion |
-| 14:30 | **Madlilz100**: Fly-A-Pet Potion | **Angel_332089**: Unicorn (FR) |
-| 14:30 | **vuxsa1t**: Fly-A-Pet Potion, Ride-A-Pet Potion, Hermit Crab (N) | **Hana_Player666**: Vampire Stroller |
-| 14:30 | **CEMEH_HOCKOB**: Capricorn (NR), Ride-A-Pet Potion | **LilacxxC4ts**: Fly-A-Pet Potion ×3 |
+| 14:41 | **vcloss**: Leopard Shark | **Sirivsdropbox**: Lebkuchilla |
+| 14:41 | **Psycho_cvts**: Ezo Flying Squirrel (M) | **baim_mm298**: Ride-A-Pet Potion ×2 |
+| 14:41 | **xlilbeaunny**: Cerberus (NFR) | **erickproari**: Lebkuchilla ×7 |
+| 14:41 | **TrikruRise**: Winged Tiger (MFR), Harp Seal (MFR), Rainbow Maker | **Zhenxuan2008**: Frost Dragon (FR) |
+| 14:41 | **oatsit**: Aurelicorn, Kangaroo (R), Fly-A-Pet Potion | **rrixxxee**: Munchkin Cat (R), Shark Puppy, Pink Cat (FR) |
+| 14:41 | **200821dasha**: Musk Ox, Red Fox, Sabertooth, Ginger Cat ×2, Corgi ×2, Orca ×2 | **the3reveng**: Ride-A-Pet Potion |
+| 14:41 | **karolek_8**: Choco Penguin (NFR) | **the3reveng**: Fly-A-Pet Potion |
+| 14:41 | **DJ_4348**: Lebkuchilla (N) | **SunfIower_playz**: Spring Bunny Hood |
+| 14:41 | **Imjuliecokiewhite**: Unicorn Horn ×2, 2022 Birthday Cake | **Tildurvildurhajkalas**: Arctic Reindeer (FR), Llama, Shark Puppy (R), Ride-A-Pet Potion |
+| 14:41 | **chapa4ka579**: Glyptodon ×8 | **the3reveng**: Fly-A-Pet Potion |
+| 14:41 | **Leehan_fangirl**: Huntsman Robin, Snowy Walrus ×4, Retired Egg ×6, Well, Actually Walrus Sticker | **Laktozik1**: Snowy Fox |
+| 14:41 | **Natali_2684**: Chicken (NR) ×2, Chicken (NFR), Puptune (M), Dire Wolf (NFR), Cerberus (R), Red Panda (MR), Koala (NFR), Peachick (N), Poodle (MFR) | **unknownbihxx**: Candyfloss Chick (FR) |
+| 14:41 | **Aero_Rafa**: Fairy Bat Dragon (FR) | **towerlove_gg**: Unicorn Horn |
+| 14:41 | **xmarlarx**: Sheeeeep, Arctic Fox, Ride-A-Pet Potion ×2 | **rrixxxee**: Candicorn |
+| 14:41 | **virtueror**: Ride-A-Pet Potion | **alinaksd0**: Bauble Buddies, Mirai Moth, Nautilus, Goldfish |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
