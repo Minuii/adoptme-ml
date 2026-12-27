@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 12:56 UTC by the scrape workflow._
+_Updated 2026-12-27 13:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 12:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 78,259 | 2026-12-27T12:55 |
-| elve | 47 | 90,508 | 2026-12-27T12:55 |
+| amvgg | 47 | 78,434 | 2026-12-27T13:01 |
+| elve | 47 | 90,573 | 2026-12-27T13:01 |
 
-## AMVGG completed trades: 232,928 total
+## AMVGG completed trades: 232,976 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 2,732 |
+| 2026-12-27 | 2,780 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 12:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:51 | **ssofiiiaa997**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate | **maxwertaq**: Albino Monkey (FR) |
-| 12:51 | **sarahang3la**: Aurelicorn (NFR), Pet Handler Pro Certificate | **Kinsley3DJadeBoy19**: Latte Kitsune (MFR) |
-| 12:51 | **Slay_adopt251**: Bush Elephant (R), Dancing Dragon, Kraken (NR), Lebkuchilla | **noname_22813**: Panda (MFR), Hamster (MR) |
-| 12:51 | **narwal_colepapa**: Candicorn | **wondet7654**: Strawberry Hatchlings (FR), Strawberry Hatchlings |
-| 12:51 | **PrincessPowerLolz**: Candyfloss Chick (R) | **makaka_00120**: Pupcake (MR), Jellyfish (FR) |
-| 12:51 | **qwo0wer1**: Arctic Reindeer (FR), Cow (FR), Kangaroo (R) | **Valopraa01**: Lion Cub (MFR) |
-| 12:51 | **Max_game751**: 2022 Birthday Party Horn | **Keyla123hk**: Burger Bear (MFR) |
-| 12:51 | **xyudrocher666**: 2022 Birthday Party Hat, 2022 Birthday Cake, Candicorn, Mr. Whiskerpips (MR), Lebkuchilla (N), Matcha Cat | **Dreamerphoenix**: Rainbow Maker |
-| 12:51 | **ItsmeOhChanwoo**: Aurelicorn (F), Emberlight | **AugustTrading2025**: Aurelicorn (FR) |
-| 12:51 | **Tusk_xxd**: Halo, Sushi Penguin (MFR), Lynx (MFR), Leopard Cat (MFR), Fallow Deer | **ContentOtter9075**: Rainbow Maker |
-| 12:51 | **Xtremepoe**: Aurelicorn, Copycat (N) | **Mona07021**: Dango Penguins (MFR), Mr. Whiskerpips (M) |
-| 12:51 | **milenagoy5**: Peppermint Penguin | **Jast2Monika**: Lion (R), Munchkin Cat (R), Fly-A-Pet Potion, Dango Penguins (FR), Ride-A-Pet Potion, Poodle (NFR), Kiwi Kiwi, Bunny (F) |
-| 12:51 | **harina700000**: Sugar Glider (FR) | **KotMonster7**: Kangaroo (FR), Fly-A-Pet Potion ×8, Ride-A-Pet Potion |
-| 12:45 | **vetch_090**: Turtle (R), Cupid Dragon (FR), Pet Handler Pro Certificate, Ride-A-Pet Potion ×2, Pom Pom Lemming (M) | **cloudysara_7**: Cow (R) |
-| 12:45 | **eliycara**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **Poltarashka9872**: Quokka (MR) |
+| 13:01 | **Kgell777**: Bathtub | **vampisun**: Biodome Home |
+| 13:01 | **yuinacompteban**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Chihuahua, Pain au Chat | **Sofia0001d**: Tilcayo |
+| 13:01 | **Sukuna_14330**: Border Collie, Moose Calf (N), Latte Kitsune (NFR) | **M1cahsWRLD**: Arctic Fox (R), Arctic Fox, Strawberry Penguin (FR), Husky (NR), Pink Cat Ear Headphones |
+| 13:01 | **Sofia0001d**: Cheesecake Hat, Flying Fairy | **Fluffbxiii25**: Chick Backpack |
+| 13:01 | **Cupidschokehold5**: Irish Water Spaniel (NFR), Aurelicorn, Pet Handler Pro Certificate ×2 | **Shzxvr**: Aurelicorn (NFR) |
+| 13:01 | **botoxedbody**: Velocirooster (N), Ride-A-Pet Potion | **Eliplazroblox800**: Aurelicorn |
+| 13:01 | **xoxnft123879nftxox**: Ride-A-Pet Potion, Ginger Cat (N), Hero Mask, Picnic Basket, Puppeteer Hand, Pink Butterfly Wings, Heart Lock Necklace, Bee Hive, Crescent Moon Head Ornament, Yellow Designer Backpack | **verazzx700**: Cattuccino (M) |
+| 13:01 | **spezi4lifee**: Halo, Spring Bunny Hood, Goth Shoes | **Hasiiiiiiiiiiiii**: Cow (FR) |
+| 13:01 | **aminka_wq1**: Fairy Bat Dragon | **iam_moon12**: Flamingo (FR), Ride-A-Pet Potion |
+| 13:01 | **Ru36755**: Ride-A-Pet Potion ×4, Hare ×2, Nessie (R), Husky (NR), Husky | **MiLkas_20111**: Kangaroo (FR) |
+| 13:01 | **Kathleen_Zero1094**: Ride-A-Pet Potion | **XL1v_0014**: Tiny Whiskerpips ×8 |
+| 13:01 | **Dianatorgoo**: Pet Handler Pro Certificate | **perda_66675**:  |
+| 13:01 | **Machaddkkj**: Tiny Wings | **xrikq3**: Aurelicorn (FR), Ride-A-Pet Potion |
+| 13:01 | **xaoichaanx**: 2022 Birthday Party Horn, Koala (R) | **jdjcnfjdjxfjfjxjcj**: Munchkin Cat |
+| 13:01 | **bestfriend373737**: Shark Puppy (R), Winged Tiger (R) | **enero29266**: Tri-horned Treehopper (NR) |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
