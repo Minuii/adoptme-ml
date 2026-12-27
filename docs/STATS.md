@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 15:56 UTC by the scrape workflow._
+_Updated 2026-12-27 16:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 15:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 84,844 | 2026-12-27T15:55 |
-| elve | 47 | 97,709 | 2026-12-27T15:55 |
+| amvgg | 47 | 85,020 | 2026-12-27T16:00 |
+| elve | 47 | 97,745 | 2026-12-27T16:01 |
 
-## AMVGG completed trades: 233,835 total
+## AMVGG completed trades: 233,873 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 3,639 |
+| 2026-12-27 | 3,677 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 15:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:55 | **trapledy31**: Ginger Cat (N), Stitches (N), Kelp Crewmate (N), Black Marlin (N), Sheepdog Ducky (N) | **ivx3e**: Ride-A-Pet Potion |
-| 15:55 | **c_ischeese**: Chanekeh ×6, Camel ×6, Zebra ×6 | **Nicoleta_Andreea666**: Retired Egg ×15 |
-| 15:55 | **KIAZER_A**: Lebkuchilla ×4 | **EMiSBOTIQUE**:  |
-| 15:55 | **Dinkarrt**: Pupcake, Yellow Butterfly | **bazychko**: Pretty Pony |
-| 15:55 | **Sugar_theduck**: Aurelicorn (FR) | **Ash0_0Aiko**: Pig (FR) |
-| 15:55 | **patasconqueso242**: Mermicorn | **Pelmeshek_3218**: Candyfloss Chick (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6 |
-| 15:55 | **xTrxstedCodee**: Chocolate Chip Bat Dragon | **Zaur9353**: Turtle (FR), Pig, Ride-A-Pet Potion ×2 |
-| 15:55 | **karamelka486**: Turtle (NFR), Cabbit (FR) | **Kxrma_Zero**: Fallow Deer (MFR) |
-| 15:55 | **mikepabloroblox**: Mini Pig (R) ×2, Turtle (FR), Glormy Leo | **Some_possessedperson**: Alpaca (NFR) |
-| 15:55 | **Mimi_edits40**: Crow (FR) | **canadiana_5491**:  |
-| 15:55 | **FiresMiress**: Mermicorn (R) | **Yafue0510**: Turtle (FR), Fly-A-Pet Potion |
-| 15:55 | **farcat77**: Cabbit (R), Chameleon (NFR) | **Sillymeow326**: Alpaca (FR) |
-| 15:55 | **laichiminola**: Arctic Reindeer (FR) | **TeezYeez**: Aurelicorn ×2, Aurelicorn (R) ×2, Aurelicorn (F), Ride-A-Pet Potion |
-| 15:55 | **wkittenm**: Alicorn ×9 | **Computerdude127**: Ride-A-Pet Potion |
-| 15:55 | **beluga123_Y**: Goose (NR), Elf Hat, Halloween Slime Mega Neon Paint | **OG_Kylen44840**: Blazing Lion (FR) |
+| 16:00 | **Deinabiluana**: Jellyfish (R) | **Kurapikx_Kxrta**: Burger Bear (MFR) |
+| 16:00 | **mimi_andtom**: Irish Setter (M), Rock (N), Hippogriff, Sunglider (R), Jacobin Pigeon (M) | **xxmannuxxn**: Hare |
+| 16:00 | **5gn6tfl**: Angelic Mistletroll ×17 | **DanyVioletta**: Ride-A-Pet Potion |
+| 16:00 | **peopleyyyy11**: Giant Panda, Dalmatian (FR), Glacier Kitsune (MFR), Munchkin Cat (FR), Ride-A-Pet Potion ×8, Glider, Chinese Lantern ×2 | **jW54gJY35h6pO7X9N722**: Frost Dragon (FR) |
+| 16:00 | **st3fa74**: Unicorn (NFR) | **EmmaShadowStream**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 16:00 | **Xnixht**: Admin Abuse Egg ×8 | **LotusEr11**: Gemstone Egg |
+| 16:00 | **Chickens_044**: Sunrise Duckling (MR), Pumpkin Friend (MR), Unicorn Horn, Cherry-On-Top, Binturong (MFR), Chihuahua (MR), Peachick (MFR), Zombie Wolf (NFR) | **Arenn_1010**: Haetae (FR) |
+| 16:00 | **heiressinlace**: Diamond Dragon ×4, Glormy Crab ×3, Skelicorn, Alicorn | **kaylaaaaaaaaaxox**: Ride-A-Pet Potion |
+| 16:00 | **Exorqicst**: Crocodile (FR), Crocodile (R) ×2, Ride-A-Pet Potion | **XxXxLunightxXxX**: Goose (FR) |
+| 16:00 | **TheKindAndOnly**: Frost Dragon (FR) | **JRowski2005**: Frostbite Bear (MFR), Copycat (MFR), Silverback Gorilla (MFR), Jester Dragon (NFR), Ice Cream Cone Hat |
+| 16:00 | **Aero_Rafa**: Ice Cream Cone Hat, 2022 Birthday Party Horn, Cherry Blossom Hang Glider | **Preppyh4arts**: 2022 Birthday Cupcake Shoes |
+| 16:00 | **millionmoloko**: Arctic Reindeer (FR), Strawberry Hatchlings (R), Tuxedo Cat | **Kitty_22152**: Peppermint Penguin (FR), Turtle (FR) |
+| 16:00 | **czuk0423**: Ride-A-Pet Potion ×2 | **luvhlily**: Pet Handler Pro Certificate |
+| 16:00 | **sleeping4lone**: Kappakid (N) ×2 | **the3reveng**: Fly-A-Pet Potion |
+| 16:00 | **Car1os_xd**: Goose (R) ×2, Goose | **vivvlly**: African Wild Dog (FR) |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
