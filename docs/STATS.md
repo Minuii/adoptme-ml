@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 16:31 UTC by the scrape workflow._
+_Updated 2026-12-27 16:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 16:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 86,086 | 2026-12-27T16:30 |
-| elve | 47 | 98,971 | 2026-12-27T16:31 |
+| amvgg | 47 | 86,414 | 2026-12-27T16:41 |
+| elve | 47 | 99,518 | 2026-12-27T16:40 |
 
-## AMVGG completed trades: 233,998 total
+## AMVGG completed trades: 234,082 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 3,802 |
+| 2026-12-27 | 3,886 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 16:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:26 | **uczro**: Chocolate Dutch Guinea Pig, Ladybug (MFR), Vol. 2 Pets Plus Sticker Pack | **TTZombeymaudado**: Lebkuchilla ×6 |
-| 16:26 | **Savkin123n**: Fly-A-Pet Potion ×5 | **WikuseQ85**: Strawberry Hatchlings (FR) |
-| 16:26 | **iisakurarblx**: Parrot (FR), Crow (FR), Strawberry Hatchlings (FR), Strawberry Hatchlings | **DesignedRose**: Crow (NFR) |
-| 16:26 | **itz_sofia0014**: Ride-A-Pet Potion | **Egorgoric13**: Giant Snowball, Tractor, Harvest Truck, Balloon Dog, Mistletoe Mimic Dust |
-| 16:26 | **jauzyp**: Pain au Chat ×2 | **Yiyilewis**: Skating Globe Animated Sticker |
-| 16:26 | **holewy75**: Snowy Cookie ×16 | **Alesta_2021**: Ride-A-Pet Potion |
-| 16:26 | **Computerdude127**: Ride-A-Pet Potion ×13 | **e443tefrh5rft**: Shark Puppy (R) |
-| 16:26 | **Ush_8044**: Aurelicorn, Turtle (FR), Hedgehog (FR), Peppermint Penguin, Cupid Dragon (NFR) | **dashe4kavbb**: Parrot (FR) |
-| 16:26 | **PARAZITKA14888**: Octopus, Amami Rabbit, White Choccybunny, Ancient Dragon, Diamond Griffin, Golden Griffin | **soonki_0325**: Fly-A-Pet Potion |
-| 16:26 | **ki_ra201345**: Cobra (R), Chihuahua, Zodiac Minion Chick, Catte, Bee, Dragonfly | **zelashant4206767**: Fly-A-Pet Potion |
-| 16:26 | **lunacakes_9911**: Reindeer Dragon ×12 | **sonic_512398**: Ride-A-Pet Potion |
-| 16:26 | **serenexenia**: Pupcake (MR), Ride-A-Pet Potion | **fuyurki**: Strawberry Hatchlings, Spring Bunny Nose |
-| 16:26 | **zzxlt1**: Catte (NR), Dango Penguins (R), Moon Rabbit, Amami Rabbit ×2 | **Varenkarciktwo**: Tilcayo |
-| 16:26 | **henrissy0**: Angelic Mistletroll ×15 | **JASMINISMEIL6**: Ride-A-Pet Potion |
-| 16:26 | **Sharkpuppytofrost**: Violet Butterfly (N) | **NEFORKORYAGA**: Fly-A-Pet Potion ×3 |
+| 16:41 | **Pink1_tea**: Strawberry Shortcake Bat Dragon (NFR), Unicorn Horn | **AkioSullivan**: Alpaca (NFR) |
+| 16:41 | **m_uf1n**: Sushi Penguin | **8enjineji**: Ride-A-Pet Potion |
+| 16:41 | **PhoenixEpic85**: Snowy Cookie ×18 | **Tyyyyy_tyy1**: Fly-A-Pet Potion |
+| 16:41 | **pinponkgoku2**: Goose (FR) | **avarisxx8**: Polar Bear (MFR) |
+| 16:41 | **llkkiop12345**: Arctic Fox (FR) | **dtOvsq**: Ride-A-Pet Potion ×11 |
+| 16:41 | **0Miss_Ellis0**: Purrowl, Quetzalcoatl, Snow Globe Box | **kittykatloverrr1**: Bee |
+| 16:41 | **N0T_ASQ1T**: Frost Dragon (FR), Goose (NFR) | **RILPLUS**: Giraffe (FR) |
+| 16:41 | **Ilyastyconne**: Cow (NFR), Hedgehog (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **L0VE_SPELLS**: Crow (FR) |
+| 16:41 | **eggandyhaha**: Giant Panda (FR) | **zovrza**: Halo, Angel Wings, 2022 Birthday Party Hat, 2022 Birthday Cupcake Shoes ×2, 2022 Birthday Party Horn, Toaster Hat |
+| 16:41 | **uck1ce**: Gemstone Egg, Admin Abuse Egg ×8, Rubber Ducky ×4, Clockwork Mouse ×4 | **Abricos_loveQwQ**: Ride-A-Pet Potion |
+| 16:41 | **Woopang0108**: Cattuccino (N), Lunar Tiger Box ×4, Pig (FR), Ride-A-Pet Potion | **uck1ce**: Crocodile (R) |
+| 16:41 | **street_vault**: Crow (FR), Arctic Reindeer (FR), Strawberry Hatchlings (FR) | **maxwertaq**: Evil Unicorn (NFR), Turtle (FR), Fly-A-Pet Potion |
+| 16:41 | **SLMSUNG321**: Albino Monkey (NFR) | **topssgf5**: Peppermint Penguin (FR), Aurelicorn |
+| 16:41 | **minnie_41797**: Snowy Cookie ×17 | **Danger_devil14**: Fly-A-Pet Potion |
+| 16:41 | **aLiEnGiRl_e**: Cow, Fly-A-Pet Potion | **xMoon_289**: Cow (FR) |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
