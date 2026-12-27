@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 19:31 UTC by the scrape workflow._
+_Updated 2026-12-27 19:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 19:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 92,654 | 2026-12-27T19:31 |
-| elve | 47 | 106,379 | 2026-12-27T19:31 |
+| amvgg | 47 | 93,003 | 2026-12-27T19:41 |
+| elve | 47 | 107,007 | 2026-12-27T19:40 |
 
-## AMVGG completed trades: 235,033 total
+## AMVGG completed trades: 235,116 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 4,837 |
+| 2026-12-27 | 4,920 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 19:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:31 | **ferxfermary**: Kitsune (R), Diamond Unicorn | **0428qaz**: Ride-A-Pet Potion |
-| 19:31 | **Tirzah7**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Alicorn | **K3XYLA**: Unicorn (NR) |
-| 19:31 | **OButterFlyPrincess0**: Zombie Chick | **funfnyy**: Retired Egg ×5 |
-| 19:31 | **u1zn07w**: Harp Seal | **kartoshka_spogriba**: Fly-A-Pet Potion |
-| 19:31 | **Super_beliy**: Pet Handler Pro Certificate ×6 | **RoshenTWINK**: Munchkin Cat |
-| 19:31 | **hillstone_jkk**: Golden Hummingbird, Kitty Bat, Diamond Griffin | **Kisa0308**: Ride-A-Pet Potion |
-| 19:31 | **chapa4ka579**: Fly-A-Pet Potion | **lol_662720**: Pupcake ×4 |
-| 19:31 | **Kiana_3o**: Strawberry Shortcake Bat Dragon (FR), Peppermint Penguin (FR), Turtle (FR) | **xlux_latte**: Strawberry Shortcake Bat Dragon (NFR) |
-| 19:31 | **goldsunflower00**: Candy Cane Snail (MFR), Chocolate Dutch Guinea Pig (NFR), Sugar Axolotl, Sheeeeep | **justmylife04**: Halo |
-| 19:31 | **chapa4ka579**: Ride-A-Pet Potion | **lol_662720**: Pupcicle ×3 |
-| 19:31 | **kgpurple7**: Hare (MFR), Rainbow Maker ×2, Unicorn | **70daysofsuffering**: Owl (FR) |
-| 19:31 | **Gamerqueen1255**: Gemstone Egg ×18 | **nellik_karomelik**: Tilcayo |
-| 19:26 | **Skythecutiepie4**: Strawberry Hatchlings, Aurelicorn, Crocodile, Mecha Meow (NFR), Caelum Cervi, Silly Duck, Chocolate Dutch Guinea Pig | **Demon_alternacc**: Cow (R) |
-| 19:26 | **Starrhilton**: Candyfloss Chick (NFR), Great Pyrenees (MFR), Ice Cream Cone Hat | **NikaBond3**: Sugar Glider (NFR) |
-| 19:26 | **leniel266**: Chocolate Chip Bat Dragon (FR), Aurelicorn (R), Copycat, Jester Dragon (R), Scarebear (R), Royal Palace Spaniel (R) | **mjay_alt02**: Fairy Bat Dragon (NFR) |
+| 19:41 | **FACTYOU_55**: Angelic Mistletroll (N) ×5 | **AmYoru_1**: Fly-A-Pet Potion |
+| 19:41 | **dreksyqq**: Black Moon Bear (M) | **KALEIGHTHEPANDA12**: Pet Handler Pro Certificate |
+| 19:41 | **You_kwin666**: Aye Aye (M), Pangolin (N), Golden Egg, Gemstone Egg | **illinsav_111**: Ride-A-Pet Potion |
+| 19:41 | **Flufjasi**: Lebkuchilla, Pain au Chat, Ginger Cat (N) | **encasiales_qoq189**: Wolf (N) |
+| 19:41 | **amvgg189**: Chocolate Chip Bat Dragon (FR), Candicorn (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **usuaria_1008291928**: Siamese Cat (NFR) |
+| 19:41 | **qw0wxx_ii**: Unicorn (N), Little Lamb (N) | **lol_662720**: Fly-A-Pet Potion ×2 |
+| 19:41 | **yhunannpogi_123**: Hooray ×18 | **jellyous194**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
+| 19:41 | **E9mila_2011**: Peachick (NR), Peachick (N) ×2, Peacock (R), Gemstone Egg ×2, Glormy Crab, Retired Egg ×2 | **XOBVSJAZIONX**: Peachick (MFR) |
+| 19:41 | **MeanMomma74**: Dodo, Ride-A-Pet Potion | **BlackCatPro_11**: Dodo (FR) |
+| 19:41 | **ChloeLovxly**: Albino Monkey (FR), Strawberry Hatchlings, Shark Puppy, Fly-A-Pet Potion | **x1tzNaex**: Cabbit (FR) |
+| 19:41 | **amii24xy**: Zombie Wolf, Chocolate Dutch Guinea Pig | **zzxlt1**: Dragonfruit Fox |
+| 19:41 | **gg986gg**: Snow Globe Box ×14, Wolf, Electric Hornet | **Tree092109**: Ride-A-Pet Potion |
+| 19:41 | **idk_girl537**: Balloon Unicorn (FR), Goose (R) | **angelsssfounderr**: Hedgehog (N), Panda (MFR), Shadow Dragon Animated Sticker |
+| 19:41 | **KZ_cula**: Flaming Fox, Ride-A-Pet Potion ×5 | **sleepysmi**: Caelum Cervi (FR) |
+| 19:41 | **linxzcss**: Parrot (NFR) ×2, Cherry-On-Top, Lamb (MFR), Cow (FR) | **egoosmegos**: Giraffe (NFR), Fly-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
