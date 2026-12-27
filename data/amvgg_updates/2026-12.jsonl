@@ -1303,3 +1303,4 @@
 {"id": "6b30ff3627f127cc0e8928b5", "itemName": "Santa Hat", "itemCategory": "PetWear", "previousItemValue": "0.035", "newItemValue": "0.03", "updatedAt": "2026-12-27T12:06:14.037Z"}
 {"id": "6b30ff4127f127cc0e8928b6", "itemName": "Super Age-Up Potion", "itemCategory": "Food", "previousItemValue": "0.04", "newItemValue": "0.045", "updatedAt": "2026-12-27T12:06:25.163Z"}
 {"id": "6b31036a27f127cc0e8928b7", "itemName": "Hedgehog", "itemCategory": "Pets", "previousRegularValue": "0.535", "newRegularValue": "0.54", "updatedAt": "2026-12-27T12:24:10.218Z"}
+{"id": "6b310fc727f127cc0e8928b8", "itemName": "Candyfloss Chick", "itemCategory": "Pets", "previousRegularValue": "0.1575", "newRegularValue": "0.16", "previousNeonValue": "0.53", "newNeonValue": "0.54", "previousMegaValue": "2.01", "newMegaValue": "2.03", "updatedAt": "2026-12-27T13:16:55.917Z"}
