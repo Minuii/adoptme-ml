@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-27 08:11 UTC by the scrape workflow._
+_Updated 2026-12-27 08:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-27 08:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 47 | 68,681 | 2026-12-27T08:11 |
-| elve | 47 | 79,558 | 2026-12-27T08:10 |
+| amvgg | 47 | 68,829 | 2026-12-27T08:15 |
+| elve | 47 | 79,591 | 2026-12-27T08:16 |
 
-## AMVGG completed trades: 231,863 total
+## AMVGG completed trades: 231,874 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-27 | 1,667 |
+| 2026-12-27 | 1,678 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
 | 2026-12-24 | 5,249 |
@@ -39,21 +39,21 @@ _Updated 2026-12-27 08:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:15 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **reavessz**: Ride-A-Pet Potion, Ant |
+| 08:15 | **p001torich**: Magic House Door | **SillySausage707**: Officer Gibbon (N) |
+| 08:15 | **Woopang0108**: Pineapple Owl, Ride-A-Pet Potion ×8 | **Sisya_typaya**: Arctic Fox (R) |
+| 08:15 | **jeangot19**: Purrowl (M) | **mociiiiiihayhay**: Ride-A-Pet Potion ×2 |
+| 08:15 | **RADUGAuwuWoW**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **kokoliam17**: Kiwi Kiwi ×17 |
+| 08:15 | **Youmyrii**: Peppermint Penguin (R) | **Itsurbestiemaddie14**: Munchkin Cat (NFR) |
+| 08:15 | **kokoliam17**: Kiwi Kiwi ×16 | **Paypaysspamacc**: Pancake Stack, Pet Handler Pro Certificate, Pink Butterfly Wings, Admin Abuse Egg ×5 |
+| 08:15 | **Itznell123**: Kangaroo (R), Arctic Fox (R) | **HahaTigrica**: Turtle (FR) |
+| 08:15 | **448cyn844**: Island Tarsier (M) | **TenchiKriss**: Ride-A-Pet Potion |
+| 08:15 | **hensij3n**: Hot Doggo (FR), Cow (FR), Munchkin Cat (NFR), 2022 Birthday Party Hat | **khloelolkate**: African Wild Dog (FR) |
+| 08:15 | **khloelolkate**: 2022 Birthday Party Hat | **yfr234s**: Unicorn Horn, Fly-A-Pet Potion ×2 |
 | 08:06 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **RANDYRENO_ALT**: Ride-A-Pet Potion |
 | 08:06 | **urtukasltu11**: Irish Water Spaniel (NFR), Werewolf (R), Flash Weasel | **Aversa2012**: Strawberry Shortcake Bat Dragon (FR) |
 | 08:06 | **2019khwjueg**: Giraffe, Arctic Reindeer (FR), Unicorn (NFR), Brown Bear (R) | **qw_bbl**: Owl (NFR) |
 | 08:06 | **nomnomnomnonmnomnom**: Christmas Pudding Pup | **LagnerVove**: Candyfloss Mega Neon Paint, Hooray Pink Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Amethyst Skies Mega Neon Paint |
-| 08:06 | **gxvupx**: Purrowl | **LLcoolLeah**: Paint Sealer |
-| 08:06 | **gxvupx**: Golden Dragon | **LLcoolLeah**: Paint Sealer |
-| 08:06 | **DeepIn_YourSolace**: Sea Skeleton Panda (N) | **LLcoolLeah**: Retired Egg ×12 |
-| 08:06 | **RajaJawa0404**: Ezo Flying Squirrel ×12 | **kholst14**: Ride-A-Pet Potion, Cracked Egg |
-| 08:06 | **inquistorkitty26**: Kitsune (R) ×2, Robo Dog (R) | **pmpjmg1**: Ride-A-Pet Potion ×2 |
-| 08:06 | **CAXAROK2015052**: Candicorn, Crocodile (R), Jousting Horse | **sky117721**: Peppermint Penguin (R) |
-| 08:06 | **wf4s**: Shadow Dragon (FR), Chocolate Chip Bat Dragon (FR) ×2, Chocolate Chip Bat Dragon, Sugar Glider (FR), Cow (R), Peppermint Penguin (FR), Turtle (FR) | **elvqann**: Bat Dragon (FR) |
-| 08:06 | **lmaoitsJoseph**: Snowy Cookie ×12 | **ga0nxdh**: Ride-A-Pet Potion |
-| 08:06 | **RileyforSure28**: Farm Egg | **worseningdesire**: Hedgehog (FR) |
-| 08:06 | **Vxughnmm2**: Kitsune (NFR), Burger Bear (NR), Lunar Gold Tiger (NR), Ice Golem (R) | **Insano_V48**: Strawberry Hatchlings |
-| 08:06 | **LagnerVove**: Frosty Glow Mega Neon Paint, Candy Cane Mega Neon Paint, Halloween Slime Mega Neon Paint | **Zephyren2k**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 66,938 since 2023-09-16
 
