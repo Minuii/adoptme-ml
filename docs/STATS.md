@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 18:31 UTC by the scrape workflow._
+_Updated 2026-12-28 18:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 18:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 89,537 | 2026-12-28T18:31 |
-| elve | 48 | 102,979 | 2026-12-28T18:31 |
+| amvgg | 48 | 89,928 | 2026-12-28T18:41 |
+| elve | 48 | 103,577 | 2026-12-28T18:40 |
 
-## AMVGG completed trades: 240,639 total
+## AMVGG completed trades: 240,683 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 4,369 |
+| 2026-12-28 | 4,413 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 18:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:31 | **divineproblem**: Frostbite Bear (MFR) | **M4ple_Y**: Siamese Cat (NFR) |
-| 18:31 | **67cheesecakee**: Pig, Chef Hat | **ZeroHASaberZAPrimal1**: Tiny Wings |
-| 18:31 | **Katze_mimi08**: Cow (FR), Alpaca, Ride-A-Pet Potion | **adrianxxdio**: Cow (NFR) |
-| 18:31 | **bluhlawn**: Ram (MFR) | **Caxapok_12345564**: Dango Penguins (MFR) |
-| 18:31 | **csg8r**: Cow (FR), Clementine Owl (MFR), Lava Dragon (R), Albino Bat (NFR), Albino Bat (NR), Bunny Ear Tiara | **Vadim_going124**: Turtle (FR), Pig (FR), Pig (R) |
-| 18:31 | **ElevensStorage**: Frost Fury (FR), Frost Phoenix (R) | **Monino_comeback**: Fallow Deer (R) |
-| 18:31 | **MathildeFX924**: Gecko ×3 | **CrystalChrysothemis**: Ride-A-Pet Potion |
-| 18:31 | **Faviola_HD**: Ride-A-Pet Potion | **Jstnxs_Halloween**: Reindeer Dragon ×12 |
-| 18:31 | **Alyssaok_2000**: Ride-A-Pet Potion | **Mariia_milkii**: Campfire Stories Mega Neon Paint |
-| 18:31 | **Flaptzyy_16**: Lebkuchilla (M), Ride-A-Pet Potion | **the_cure0522**: Aurelicorn ×2 |
-| 18:31 | **sweetcutesquirrel**: Ride-A-Pet Potion | **ethereallx07**: Reindeer Dragon ×12 |
-| 18:31 | **Marilynbrandt662**: Aurelicorn (N), Latte Kitsune (NFR), Latte Kitsune (NR) ×2, Latte Kitsune (FR), Skele-Rex (NFR), Sugar Axolotl, Alpaca, Chocolate Dutch Guinea Pig (MFR), Ice Cream Hermit Crab (NR), Evil Basilisk (MFR), Lion Cub (R), Water Rabbit (MFR), Siamese Cat (NR), Tuxedo Cat (N), Water Rabbit (M), Polar Bear (R) | **Siraj6118**: Frost Dragon (FR) |
-| 18:31 | **ppixilated**: Mini Pig (NFR) | **Somebunniii**: Cabbit (NFR), 2022 Birthday Party Horn, Cherry Blossom Tree Sticker ×5, Cherry Blossom Flower Sticker ×5 |
-| 18:31 | **muniradypa**: Reindeer Dragon ×13 | **weabrem**: Ride-A-Pet Potion |
-| 18:31 | **ethereallx07**: Reindeer Dragon ×16 | **vxntageghost_67**: Ride-A-Pet Potion, Cracked Egg ×3 |
+| 18:41 | **Marilynbrandt662**: Evil Unicorn (FR) ×2, Rainbow Maker, Glacier Kitsune | **CamilleandJustina100**: Frost Dragon (FR) |
+| 18:41 | **unipupssi**: Ezo Flying Squirrel (M), Flying Fairy | **XSunnyX906**: Pet Handler Pro Certificate |
+| 18:41 | **dagydag**: Ride-A-Pet Potion ×5, Santasquatch ×3, Koala | **1vKelly**: Unicorn (NFR) |
+| 18:41 | **adorxsean**: Candicorn (MFR) | **12kyanni12k**: Hyena (MFR), Latte Kitsune (MFR), Capricorn (MFR), Guardian Lion (MFR), Zombie Buffalo (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 18:36 | **iloveadoptm547**: Dango Penguins (M) | **ROCKY999reign18**: 2022 Birthday Cake |
+| 18:36 | **Expelliarmus36**: Haetae (FR), Coconut Friend (MFR) | **Panda246_official**: Blazing Lion (FR) |
+| 18:36 | **sunFoxoxx**: Pink Egg | **iforgoreeeeeeeeeee**: Arctic Dusk Dragon (NFR), Caterpillar, Pet Handler Pro Certificate, Ride-A-Pet Potion ×3 |
+| 18:36 | **AmaBarbiGirl_666**: Snowshoe Hare | **oxvivv**: Purrowl |
+| 18:36 | **xlilbeaunny**: Sushi Penguin | **Picchu_12**: Ride-A-Pet Potion |
+| 18:36 | **iiR3ALPEBBL3Sii**: Chocolate Dutch Guinea Pig (MFR) | **luvfranns**: 2022 Birthday Cake |
+| 18:36 | **Ohhyuk_0**: Bakeneko (M) | **Anetta230313**: Ride-A-Pet Potion |
+| 18:36 | **Emci_02**: Strawberry Hatchlings ×2, Harp Seal (MR), Goose (FR), Ice Cream Cone Hat, Jester Dragon (FR) | **FoxyChanU3U**: Fallow Deer (MFR) |
+| 18:36 | **har_uuk**: Holly Moth (M) | **Rizz67sigmaBrain**: Ride-A-Pet Potion |
+| 18:36 | **0MGSARAY**: Ermine (MR), Samoyed (MFR) | **AdamBawaaneh6**: Ballet Swan (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 18:36 | **Dollxcod**: Panda (MFR) | **YTjazmin_anime**: Rain Cloud Hat |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
