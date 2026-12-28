@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 11:56 UTC by the scrape workflow._
+_Updated 2026-12-28 12:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 11:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 75,810 | 2026-12-28T11:56 |
-| elve | 48 | 86,821 | 2026-12-28T11:55 |
+| amvgg | 48 | 75,968 | 2026-12-28T12:01 |
+| elve | 48 | 86,877 | 2026-12-28T12:01 |
 
-## AMVGG completed trades: 238,680 total
+## AMVGG completed trades: 238,687 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 2,410 |
+| 2026-12-28 | 2,417 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,6 +39,13 @@ _Updated 2026-12-28 11:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:01 | **cloudWavedog87**: Ride-A-Pet Potion | **xx_smashxs**: Black Dog (M) |
+| 12:01 | **Okeypo56**: Ride-A-Pet Potion ×2 | **snula33**: German Shepherd, Yeti |
+| 12:01 | **alipolinax**: Pig (NFR) | **Nastiya1213**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×5 |
+| 12:01 | **PandaAnnabel**: Tree Kangaroo (MFR), Ride-A-Pet Potion, Fly-A-Pet Potion | **dogbvite**: Cow (FR) |
+| 12:01 | **sonico018377**: Cow (FR) ×3 | **lkmsdfw**: Hedgehog (FR) |
+| 12:01 | **02_Hxl**: Arctic Fox (FR) | **R_mane444**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 |
+| 12:01 | **LevelMisisAnastasiya**: Crocodile (R), Fly-A-Pet Potion | **krabik_514**: Pig (R), Ride-A-Pet Potion ×3, Hare |
 | 11:56 | **IXaviq**: Parrot (FR), Fly-A-Pet Potion | **Oliver20717**: Cow (FR) ×3, Sugar Glider (FR), Flamingo (FR) |
 | 11:56 | **Cat2_gir**: Ride-A-Pet Potion ×3 | **ia_pud0r463791**: Spring Bunny Nose |
 | 11:56 | **likecutie23**: Jester Dragon (NR), Copycat (NR), Copycat, Ride-A-Pet Potion ×4 | **lxnxlyXfrxvxr**: Goose |
@@ -47,13 +54,6 @@ _Updated 2026-12-28 11:56 UTC by the scrape workflow._
 | 11:56 | **AHAHAC0907**: Hedgehog (FR), Yellow Designer Backpack | **peopleyyyy11**: Candyfloss Chick (NFR) |
 | 11:56 | **0ksushaa0**: Shark Puppy (R), Arctic Fox (R), Alley Cat (F), Llama (R) | **reishieo**: Siamese Cat (FR) |
 | 11:56 | **arina_kir2**: Strawberry Hatchlings (R), Ride-A-Pet Potion ×3 | **kh6rin**: Aurelicorn (FR) |
-| 11:56 | **efterbliv3n**: Chocolate Dutch Guinea Pig | **Challenge1_12**: Ride-A-Pet Potion |
-| 11:56 | **booluqx**: Aurelicorn, Fly-A-Pet Potion | **kokolo138**: Snowshoe Hare (M) ×3, Shadow Dragon Ducky (NR), Fleur De Ice (N), Rhino (R), Peach Owl (R), Violet Friend (N), Skelicorn (N) ×3 |
-| 11:56 | **dmxdmoi**: Jellyfish (NFR), Border Collie (FR) | **justacute_girl26**: Strawberry Shortcake Bat Dragon (FR), Goat |
-| 11:56 | **AmberStarKB**: Fly-A-Pet Potion ×10 | **shhakirraaaa**: Albino Monkey (FR) |
-| 11:56 | **Elfwomen246**: Evil Unicorn | **dtOvsq**: Arctic Fox ×4, Munchkin Cat (NR), Frost Fury, Fly-A-Pet Potion, Kangaroo (FR), Chocolate Dutch Guinea Pig, Ride-A-Pet Potion |
-| 11:56 | **Dihg1tal**: Owl (FR), Evil Unicorn (FR), Aurelicorn, Kangaroo (R) | **Unicornfav_animal**: Parrot (NFR), Lion (FR), Ride-A-Pet Potion |
-| 11:56 | **backsiz**: Ride-A-Pet Potion | **fjffjdhdjg**: Robo Dog (FR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
