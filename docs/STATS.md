@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 12:11 UTC by the scrape workflow._
+_Updated 2026-12-28 12:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 12:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 76,269 | 2026-12-28T12:11 |
-| elve | 48 | 87,440 | 2026-12-28T12:10 |
+| amvgg | 48 | 76,437 | 2026-12-28T12:15 |
+| elve | 48 | 87,488 | 2026-12-28T12:16 |
 
-## AMVGG completed trades: 238,746 total
+## AMVGG completed trades: 238,754 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 2,476 |
+| 2026-12-28 | 2,484 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,6 +39,14 @@ _Updated 2026-12-28 12:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:15 | **millionrose2**: Angelic Mistletroll ×18 | **Furryinreallaif**: Ride-A-Pet Potion |
+| 12:15 | **Azamiscrt**: Angelic Mistletroll ×18 | **Tyriquestarby11**: Ride-A-Pet Potion |
+| 12:15 | **gras_ack**: Alien Eyes Hat, Glormy Hound, Blue Butterfly (N) | **lol_662720**: Fly-A-Pet Potion ×2 |
+| 12:15 | **armixx5678**: Gingerbread Reindeer, Burning Bunny, Green-Chested Pheasant | **aphrovina**: Ride-A-Pet Potion |
+| 12:15 | **76Skynet76**: Gemstone Egg, Royal Fairytale Egg | **iNyandre**: Reindeer Dragon ×2 |
+| 12:15 | **dianadonatlove**: Drake (R), French Bulldog | **KOTbl_BOuTEL1**: Fly-A-Pet Potion |
+| 12:15 | **car_vicky**: Elephant (MFR), Parrot (FR) | **blushbyelle**: Parrot (NFR) |
+| 12:15 | **igottogoaway**: French Bulldog (MFR), Goat (FR), Jester Dragon (FR), Sushi Penguin (N), Copycat | **hamhamhamll**: Cow (FR) |
 | 12:11 | **camilaa7920**: Ride-A-Pet Potion, Pomeranian (N) | **Yana_candyy**: Chocolate Dutch Guinea Pig |
 | 12:11 | **LLDoNiL**: Arctic Reindeer (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **LoganTouchGrass**: Aurelicorn ×6 |
 | 12:11 | **Cowa_437**: Fly-A-Pet Potion, Ride-A-Pet Potion | **dianadonatlove**: Raccoon, Canadian Goose, 2021 Uplift Butterfly, Coyote, Glyptodon, Lobster, Snow Leopard, Seagull, Subzero Scorpion, Trapdoor Snail, 2022 Uplift Butterfly, Cute-A-Cabra, Sea Angel, Green Amazon, Indian Leopard, Ladybug, Momma Moose, Urchin (R) |
@@ -46,14 +54,6 @@ _Updated 2026-12-28 12:11 UTC by the scrape workflow._
 | 12:11 | **GNX_thugiev**: Pupcake (MFR), Chick (FR) | **TWISTED_BLISSED**: Arctic Fox (R) |
 | 12:11 | **super_dishik**: Spring Bunny Hood, Unicorn Ducky (M) | **woofwizz**: Tuxedo Cat (N), Cattuccino (N), Burger Boots |
 | 12:11 | **Marwaxadoptme**: Ezo Flying Squirrel (N) ×3, Pet Handler Pro Certificate | **xxunicornxx791**: Easter Bunny (M) |
-| 12:11 | **krovavaya_lyna**: Alpaca (R) | **laki912013**: Hot Doggo (FR) |
-| 12:11 | **Katalra**: Ladybug (R), Chihuahua, Pain au Chat, Crystal Egg, Holly Moth ×2, Fairytale Egg ×2, Grinmoire, Snowy Walrus, Teddy Bear Friend, Shih Tzu | **W1nged_pearl134**: Ride-A-Pet Potion |
-| 12:11 | **M4ISIESFAVX0**: Gemstone Egg | **Sailor_1234567**: Retired Egg ×18 |
-| 12:11 | **doluvie**: Pink Betta Fish (N) | **wuwsweet**: Ride-A-Pet Potion |
-| 12:11 | **victorasangel**: Candicorn (FR) | **luuuuker1**: Meerkat (NFR) |
-| 12:11 | **Okeypo56**: Arctic Fox, Lava Dragon | **Hellokittybot8**: Aurelicorn |
-| 12:06 | **ilovebikes100**: Meerkat (N) | **caxarberdok**: Albino Monkey (R) |
-| 12:06 | **gugugaga676767841**: Haetae (FR) | **katamerle**: Hedgehog (FR), Fairy Bat Dragon (FR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
