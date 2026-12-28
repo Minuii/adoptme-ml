@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 01:26 UTC by the scrape workflow._
+_Updated 2026-12-28 01:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 01:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 54,136 | 2026-12-28T01:26 |
-| elve | 48 | 62,618 | 2026-12-28T01:25 |
+| amvgg | 48 | 54,334 | 2026-12-28T01:30 |
+| elve | 48 | 62,667 | 2026-12-28T01:31 |
 
-## AMVGG completed trades: 236,622 total
+## AMVGG completed trades: 236,642 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 352 |
+| 2026-12-28 | 372 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 01:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:26 | **AnnaAzanovicn**: Matcha Cat (N) | **Summ3rLuvsyou**: Shrew (N) |
-| 01:26 | **Summ3rLuvsyou**: Shrew (NFR), Puffer Fish (N) | **Bobbyhuddy6**: Matcha Cat (NFR) |
-| 01:26 | **Adore_Pandaz**: Kiwi Kiwi (N) | **pakhet_10**: Ride-A-Pet Potion |
-| 01:26 | **roblox_user_8741108891**: Frostbite Cub (N) | **Avyisachud**: Ride-A-Pet Potion ×2 |
-| 01:26 | **TrapitaAlexa**: Shrew (FR), Sushi Penguin | **teryyyrttgfy**: Strawberry Shortcake Bat Dragon Backpack |
-| 01:26 | **starsapphirxe**: Fly-A-Pet Potion | **LagnerVove**: Candyfloss Mega Neon Paint |
-| 01:26 | **VikaQuiet**: Ride-A-Pet Potion ×2 | **LagnerVove**: Fresh Seafoam Mega Neon Paint, Ice Queen Mega Neon Paint, Candy Cane Mega Neon Paint |
-| 01:26 | **lalasocute_12**: Ride-A-Pet Potion | **deadlylifty**: Snowy Cookie ×12 |
-| 01:26 | **akuzen_Kusuri**: Aurelicorn, Turtle (FR) | **Alex949472**: Kangaroo (NFR) |
-| 01:26 | **000200AMS**: Vanilla Penguin | **lalasocute_12**: Mini Schnauzer |
-| 01:26 | **millieisswaggy**: Snowy Cookie, Cozy Mistletroll | **lunapinkkaway**: Dance of Hatchlings Sticker |
-| 01:26 | **mesmerizcd**: Fly-A-Pet Potion ×2 | **Foddy_1**: Pet Handler Pro Certificate ×2 |
-| 01:26 | **Daisyflowerlover1i**: Shadow Dragon (NFR), Cow (NFR), Goose (FR), Elephant (FR) | **Miusa64**: Frost Dragon (MFR) |
-| 01:26 | **traashaq**: Albino Monkey (FR) | **itz_creezz**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×8 |
-| 01:26 | **LagnerVove**: Halloween Slime Mega Neon Paint, Solar Burst Mega Neon Paint, Fresh Seafoam Mega Neon Paint, Tropical Surge Mega Neon Paint, Velvet Fuchsia Mega Neon Paint, Electric Tide Mega Neon Paint, Candy Flare Mega Neon Paint, Frosty Glow Mega Neon Paint, Ice Queen Mega Neon Paint, Mermaid Splash Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Amethyst Skies Mega Neon Paint | **raspbeiiryy**: Flower Power Duckling (M) |
+| 01:30 | **Andzelika_12131**: Polar Bear (NFR) | **heavenlywounded_333**: Werewolf (FR), Gemstone Egg |
+| 01:30 | **digitalcatgrl**: Great Pyrenees (MR) | **myfishdrownedinpee**: Aurelicorn (FR) |
+| 01:30 | **Sofachka1105**: Tiny Whiskerpips (N) | **leexi1to**: Ride-A-Pet Potion |
+| 01:30 | **justforfun02188**: Strawberry Hatchlings (R) | **kulithecat**: Ride-A-Pet Potion ×8 |
+| 01:30 | **Dima_sosca**: Chocolate Dutch Guinea Pig (MFR), Ride-A-Pet Potion ×6, Ezo Flying Squirrel (N), Witch's Caravan | **pine_applegrl123456**: Strawberry Hatchlings (NR) |
+| 01:30 | **SanrioUwu47577283BAK**: Bat Dragon (FR), Business Monkey (MFR) | **2i2al**: Parrot (MFR) |
+| 01:30 | **JEN_NZY**: Puffin (MFR), Jousting Horse (MFR), Cabbit (FR), Lion (R), Caelum Cervi | **Marilynbrandt662**: Parrot (FR) |
+| 01:30 | **pollosmvg3**: Frost Dragon (FR) ×2, Evil Unicorn (FR), Cow (FR) | **keepitgoinrandee**: Giraffe (NFR) |
+| 01:30 | **Midnight_Playz7993**: Snowy Fox (N), Snowy Fox | **JumpingFangs**: Tiny Whiskerpips ×18 |
+| 01:30 | **Adore_Pandaz**: Hawk (NFR) | **Xxsunflower_watherxX**: Ride-A-Pet Potion ×2 |
+| 01:30 | **der_dummkopf32**: Cabbit (MFR), Dragonfruit Fox (MR), Black Dog (MFR), Skelicorn (M) | **brpatapimpim**: Giraffe (FR) |
+| 01:30 | **littledebbiecakez**: Fly-A-Pet Potion | **ll5AZ**: Pet Handler Pro Certificate |
+| 01:30 | **RLY_Vpxx**: Red Dutch Guinea Pig (R) | **Xxsunflower_watherxX**: Fly-A-Pet Potion |
+| 01:30 | **AvaNari2010**: Pupcicle | **Ami_Mixed**: Gingerbread Friend ×18 |
+| 01:30 | **Star_skyee10**: Dalmatian (R), Goose (FR) | **Ninaquilltina**: Cabbit (NFR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
