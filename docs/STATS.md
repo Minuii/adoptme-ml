@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 12:46 UTC by the scrape workflow._
+_Updated 2026-12-28 12:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 12:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 77,365 | 2026-12-28T12:45 |
-| elve | 48 | 88,780 | 2026-12-28T12:46 |
+| amvgg | 48 | 77,707 | 2026-12-28T12:56 |
+| elve | 48 | 89,339 | 2026-12-28T12:55 |
 
-## AMVGG completed trades: 238,867 total
+## AMVGG completed trades: 238,915 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 2,597 |
+| 2026-12-28 | 2,645 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 12:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:45 | **Felix_itsnotme**: Haetae (NFR), Cow (FR), Unicorn Horn ×2, Haetyphoon (MFR) | **welovesleep15**: Monkey King (MFR) |
-| 12:45 | **Xxsunflower_watherxX**: Ride-A-Pet Potion | **annnwwy9**: Space Whale (R), Sprout Snail |
-| 12:45 | **bl00Dsp11t**: Cattuccino | **Beth_Andrea10**: Waffle Wyrm |
-| 12:45 | **DRZeBRol**: Silverback Gorilla | **laycakees**: Fly-A-Pet Potion ×2 |
-| 12:45 | **Valera_YoY**: Fossil Egg, Hippo, Clockwork Mouse | **rewwii_u0**: Ride-A-Pet Potion |
-| 12:45 | **cinni_xx**: Werewolf (MFR), Vanilla Penguin (MFR) | **lopo_10**: Candicorn (MFR) |
-| 12:41 | **Adoptme_issues**: Reindeer Dragon ×12 | **Bembi_Flowers**: Ride-A-Pet Potion |
-| 12:41 | **dusty_chicken5**: Papa Moose (MFR), Yeti (MFR), Ice Golem (MFR) | **JasperCJ161**: Crow (FR) |
-| 12:41 | **biochecking01**: Highland Cow (MR) | **Brianx694**: Leopard Cat (MR) |
-| 12:41 | **flora_Love8**: African Wild Dog (FR) | **xMilliexKitty**: Dalmatian (NFR) |
-| 12:41 | **vryxsian**: Halloween White Skeleton Dog, Hummingbird, Lionfish, Vulture | **uianshu**: Ride-A-Pet Potion |
-| 12:41 | **aloratropicx**: Panda (MFR), Mirai Moth (M), Spring Bunny Hood | **Izzumpio**: Vanilla Penguin (MFR) |
-| 12:41 | **yeetimaheadout7**: Arctic Fox (R), Aurelicorn (FR), Ride-A-Pet Potion | **gaby_lorin**: Kangaroo (FR), Fly-A-Pet Potion |
-| 12:41 | **dtOvsq**: White Sand Dollar (NFR), Ermine (MFR) | **hunterwarrior378**: Arctic Fox |
-| 12:41 | **NobleOtterntwsn4**: Reindeer Dragon ×15 | **Yumi_Nyan**: Ride-A-Pet Potion |
+| 12:56 | **loiol1004**: Paint Sealer ×13 | **XxBluey_PlayzX**: Ride-A-Pet Potion |
+| 12:56 | **oda_dozaa037**: Easter 2020 Egg, Guardian Lion (R), Skelicorn (NR), Vanilla Penguin (R) | **Milk2097eieu**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 12:56 | **cutesyleana**: Cabbit (NFR) ×2, Harp Seal (MFR), Unicorn Horn ×3, Aurora Fox (NR), Gecko (MFR) | **Felix_itsnotme**: Haetae (NFR) |
+| 12:56 | **EthanNovaZoom2024**: Fairy Bat Dragon (FR) | **Allyanaph124**: Pet Handler Pro Certificate ×12, Ride-A-Pet Potion |
+| 12:56 | **micca_0996**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate ×3, Ride-A-Pet Potion ×2 | **Helo_imonyouwalls**: Pig |
+| 12:56 | **muniradypa**: Snowy Cookie ×13 | **Tyriquestarby11**: Ride-A-Pet Potion |
+| 12:56 | **cartieronmywristt**: Fly-A-Pet Potion | **Masha_plus2013**: Dragonfruit Fox (R) |
+| 12:56 | **EMPRAYY**: Werewolf (R) | **lo24renzo**: Super Age-Up Potion |
+| 12:56 | **cartieronmywristt**: Fly-A-Pet Potion | **Jvhfhhgjnvjhgj**: Dragonfruit Fox (R) |
+| 12:56 | **02_Hxl**: Arctic Fox (FR) | **Lera_HikPik**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 |
+| 12:56 | **Lolxdbraez**: Flaming Fox (N) | **neverforgetmexD1**: Shadow Dragon Ducky (MFR) |
+| 12:56 | **Official_Izachar3**: Siamese Cat | **yyyoonmii**: Turtle (R), Princess Capuchin Monkey (R), Fly-A-Pet Potion, Flash Weasel |
+| 12:56 | **Lizasi466**: Dragonfruit Fox (R) | **cartieronmywristt**: Fly-A-Pet Potion |
+| 12:56 | **gergre582**: Alpaca (R) ×2, Candicorn | **deadpo0l293**: Cryptid (FR) |
+| 12:56 | **ZimpLkzxk**: Jumpscare (M), Bolt (M) | **sasquatchsunset**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
