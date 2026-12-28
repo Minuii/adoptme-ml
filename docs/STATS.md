@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 14:31 UTC by the scrape workflow._
+_Updated 2026-12-28 14:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 14:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 80,877 | 2026-12-28T14:31 |
-| elve | 48 | 92,976 | 2026-12-28T14:31 |
+| amvgg | 48 | 81,227 | 2026-12-28T14:41 |
+| elve | 48 | 93,582 | 2026-12-28T14:40 |
 
-## AMVGG completed trades: 239,340 total
+## AMVGG completed trades: 239,401 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 3,070 |
+| 2026-12-28 | 3,131 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 14:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:31 | **2000honk**: Candicorn, Bunny Swirl ×4 | **yuni89**: Aurelicorn ×2 |
-| 14:31 | **Milk_67371**: Ride-A-Pet Potion ×12 | **fiiwbtrjket_2**: Pig (R) |
-| 14:31 | **MOONSTAR_121**: Stitches (N), Bobageist (N), Jumpscare (N), Mummy Spider (N), Bolt (N), Caramelgeist (N) ×2, Shoebill (N) | **Chtokapcto**: Ride-A-Pet Potion |
-| 14:31 | **DenzelGraham1969**: Grinmoire (M) ×13 | **FRIK_RR**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 14:31 | **67sohb**: Snowshoe Hare ×18 | **shatasha31**: Ride-A-Pet Potion |
-| 14:31 | **67sohb**: Ezo Flying Squirrel (N), Glormy Dolphin (N), Diamond Dragon (N) ×2, Golden Dragon (N), Golden Unicorn (N), Golden Griffin (N), Alicorn (N), Kiwi Kiwi (N) | **bxkznzbxj**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 14:31 | **Armybtsluv12**: Fly-A-Pet Potion | **sasada929**: Ride-A-Pet Potion ×2 |
-| 14:31 | **jboonw**: Koala ×2, Orca, Frog, Little Lamb | **spongebobfairly**: Ride-A-Pet Potion |
-| 14:31 | **killerman_xd1**: Angelic Mistletroll ×18 | **P_door6767**: Ride-A-Pet Potion |
-| 14:31 | **IIzmemories**: Dalmatian (FR) | **VEESW0RLD**: Husky (MFR), Fairy Bat Dragon (FR), Strawberry Hatchlings, Ermine (MFR) |
-| 14:31 | **aleonio_ses**: Ride-A-Pet Potion | **hillstone_jkk**: Green Amazon (R), Corgi (R), Hydra (R) |
-| 14:31 | **woofwizz**: Snowshoe Hare (M) | **FACTYOU_55**: Angelic Mistletroll (N) ×4 |
-| 14:31 | **777_reg3712**: Thunderfisher (N), Penguin (R), Admin Abuse Egg, Royal Egg, Fairytale Egg ×2 | **cookie_polina454**: Cake Friend (R) |
-| 14:31 | **William_17735**: Sheeeeep (MFR), Aurelicorn (FR), Zombie Chick (M) | **zeysdubai**: Matcha Cat (MFR) |
-| 14:31 | **Tigrlutim**: Fairy Bat Dragon (R), Fly-A-Pet Potion ×2, Kid Goat (N) | **panda_nana7**: Siamese Cat |
+| 14:41 | **ThatsNotBunnii**: Mr. Whiskerpips, Angus Calf (N), Villain Gibbon, Caramelgeist (M) | **Vikakelera**: Ride-A-Pet Potion |
+| 14:41 | **Nimje29**: Aurelicorn, Rose Dragon (FR), Lebkuchilla, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **Dreamerphoenix**: Kangaroo (FR) |
+| 14:41 | **esddier**: Jekyll Hydra (FR), Chocolate Dutch Guinea Pig ×2 | **pru4226**: Flamingo, Strawberry Hatchlings |
+| 14:41 | **jypit0410j**: Monkey King (MFR), Alpaca (MFR), Cow (MFR), Kangaroo (MFR) ×2, Groundhog (MFR), Hare (MFR), Christmas Pudding Pup (MFR) | **tom2mcg**: Owl (MFR) |
+| 14:41 | **NoraBacon2m3l**: Mermicorn (FR), Border Collie (R), Snowshoe Hare (M) | **harusitan**: Goose (FR) |
+| 14:41 | **Pls_CounterMyTrades**: Aurelicorn (R), Aurelicorn ×2, Arctic Fox | **TOXVeiI**: Sugar Glider (FR), Copycat |
+| 14:41 | **Xyzxelle**: Arctic Fox (FR) | **TOXVeiI**: Tiny Wings |
+| 14:41 | **girlrobklo**: Munchkin Cat (MFR), Siamese Cat (R), Clementine Owl (N) | **AxtroUwUBanana**: Siamese Cat (NFR), Munchkin Cat (NFR), Shark Puppy (FR), Ghost Bunny (NFR), Pancake Stack, Water Rabbit (N) |
+| 14:41 | **ameyyass**: Ride-A-Pet Potion ×4 | **micca_0996**: Polar Bear (R) |
+| 14:41 | **Koshechka_8279**: 2021 Uplift Butterfly (NFR) | **the3reveng**: Fly-A-Pet Potion |
+| 14:41 | **xTrxstedCodee**: Gingerbread Friend (M), Snowy Cookie | **mambysx**: Ride-A-Pet Potion |
+| 14:41 | **kitties4life53175**: Unicorn (MFR), Arctic Reindeer (FR) | **anekalubitnaruto**: Pink Cat (NFR), Cow (FR) |
+| 14:41 | **m_uf1n**: Lebkuchilla | **sofiapopup**: Ride-A-Pet Potion |
+| 14:41 | **add1wxDDD**: Frost Fury (FR), Ride-A-Pet Potion | **ahmedobsessed**: Strawberry Hatchlings |
+| 14:41 | **shatasha31**: Mini Pig (R), Goose (R) | **mizixzy**: Cabbit, Siamese Cat, Munchkin Cat, Jellyfish, Alley Cat, Burger Bear (N) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
