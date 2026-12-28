@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 02:46 UTC by the scrape workflow._
+_Updated 2026-12-28 02:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 02:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 57,147 | 2026-12-28T02:45 |
-| elve | 48 | 66,018 | 2026-12-28T02:45 |
+| amvgg | 48 | 57,471 | 2026-12-28T02:55 |
+| elve | 48 | 66,536 | 2026-12-28T02:55 |
 
-## AMVGG completed trades: 236,889 total
+## AMVGG completed trades: 236,914 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 619 |
+| 2026-12-28 | 644 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 02:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:45 | **3yntkl**: Pet Handler Pro Certificate | **wavehrt**: Respectful Mustache, Puddleducks Hood, Back Taco, Cattuccino |
-| 02:45 | **fluffycutey2**: Evil Unicorn (FR), Dragonfruit Fox | **addmain3000**: Blazing Lion (FR) |
-| 02:45 | **ItsOscarYT6233**: Glormy Leo (MFR), Undead Jousting Horse (NFR), Turtle (FR) ×2 | **Marilynbrandt662**: Owl (FR) |
-| 02:45 | **LivingDoll_Luna**: Dalmatian (FR), Fly-A-Pet Potion, Pet Handler Pro Certificate, Ride-A-Pet Potion ×7, English Sheepdog | **em0ollie**: Lion Cub (NFR), Flamingo (FR), 2022 Birthday Party Hat |
-| 02:45 | **JesusChristSaves19**: Ride-A-Pet Potion | **asdro11**: Rabbit (NFR) |
-| 02:45 | **Ashleycat222666**: Chocolate Dutch Guinea Pig (R) | **camilaa7920**: Fly-A-Pet Potion |
-| 02:45 | **Meowkittiikat**: Cryptid (MFR), Unicorn Horn | **cottoncandyhair2019**: Bat Dragon (FR) |
-| 02:45 | **najwalov**: 2022 Birthday Cake, Butter Knife | **atsvmux**: Unicorn Horn |
-| 02:45 | **orlika2009**: Turtle (NFR), Siamese Cat, Phantom Dragon (NR), Arctic Dusk Dragon (N), Ride-A-Pet Potion | **Jtariu**: Evil Unicorn (FR) |
-| 02:45 | **anutik_awesome**: Lebkuchilla | **lapandaloca43**: Ride-A-Pet Potion |
-| 02:45 | **LeiruuSo**: Snowy Cookie ×10 | **HibbaLovesBiryani**: Ride-A-Pet Potion |
-| 02:45 | **kodakplazroblox**: Evil Unicorn (FR), Monkey King (MFR) | **Marilynbrandt662**: Balloon Unicorn (NFR) |
-| 02:45 | **aaaaaaaaaaaa7245**: Many Mackerel (N) | **orlika2009**: Candicorn, Fly-A-Pet Potion ×4 |
-| 02:45 | **AmmarDaKing**: Snow Globe Box ×17 | **lapandaloca43**: Ride-A-Pet Potion |
-| 02:45 | **Jemmajustslayy**: Lebkuchilla ×2 | **lapandaloca43**: Ride-A-Pet Potion ×2 |
+| 02:55 | **bombdevil017**: Easter Bunny (N), Easter Bunny ×13 | **L3aaa3**: Fly-A-Pet Potion |
+| 02:55 | **kreste_2000life**: Fly-A-Pet Potion | **twilightvd_chicken**: Sea Turtle (N) ×4 |
+| 02:55 | **beearc_c**: Strawberry Hatchlings | **m_uf1n**: Ride-A-Pet Potion ×8 |
+| 02:55 | **Althafnnsaa**: Snowshoe Hare (N) ×3 | **Aslie_17**: Ride-A-Pet Potion |
+| 02:50 | **LAJoseph12014**: Harp Seal (R), Chimera (R) | **SoyNoel11**: Queen Bee (FR) |
+| 02:50 | **Solo_0792**: Lamb (NFR), Glyptodon (MFR), Spring Bunny Hood, Catte (N) | **lelesayuru**: Candicorn (FR) |
+| 02:50 | **alena12345_alena**: Goose (FR), Bubblegeist | **trertyyuuiiiiuuute**: Alpaca, Many Mackerel |
+| 02:50 | **EMT2871**: Balloon Unicorn (R), Parrot (NFR) | **defen42h**: Frost Dragon (NFR) |
+| 02:50 | **Cinzsins**: Mermicorn (FR), Cerberus (MFR), Dragonfruit Fox (MFR), Tortuga de la Isla (NFR), Fairy Bat Dragon (FR) ×3, Lebkuchilla (MFR), Phoenix (MFR), Tuxedo Cat (MFR), Latte Kitsune (NR), Ranger Beaver (MFR), Grim Dragon (R), Lavender Dragon (NR) | **Zolombo7**: Frost Dragon (FR) |
+| 02:50 | **platafosa**: Pupcake (N) | **cre1me**: Holly Moth (MR) |
+| 02:50 | **GrindAccount_N1**: Dalmatian (R), Golden Albatross (NFR) | **Space_TeddyBear**: Strawberry Tortle, Jester Dragon (MR) |
+| 02:50 | **Epic777378**: Cow (FR) | **Summ3rLuvsyou**: Aurelicorn ×4 |
+| 02:50 | **IngoAlchemyPro**: Ride-A-Pet Potion ×4 | **Epic777378**: Pet Handler Pro Certificate ×2 |
+| 02:50 | **Diego805503**: Dalmatian (MFR), Parrot (FR), Turtle (MFR), Aurelicorn, Fly-A-Pet Potion, Ride-A-Pet Potion, Strawberry Hatchlings (FR), Pig (R), Royal Egg ×4, Ghoul Mobile | **ljwempire777**: Parrot (MFR) |
+| 02:50 | **rayofsunsean**: Owl, Alpaca (FR), Cow | **MM234861**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
