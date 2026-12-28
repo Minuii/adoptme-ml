@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 22:46 UTC by the scrape workflow._
+_Updated 2026-12-28 22:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 22:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 98,613 | 2026-12-28T22:45 |
-| elve | 48 | 112,954 | 2026-12-28T22:46 |
+| amvgg | 48 | 98,952 | 2026-12-28T22:55 |
+| elve | 48 | 113,520 | 2026-12-28T22:55 |
 
-## AMVGG completed trades: 242,074 total
+## AMVGG completed trades: 242,120 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 5,804 |
+| 2026-12-28 | 5,850 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 22:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:45 | **fewwral_sing**: Snowy Cookie (M) | **layla_Marie456**: Ride-A-Pet Potion ×2 |
-| 22:45 | **XCinnqm0n**: Aurelicorn (NR) | **florateaa**: Strawberry Shortcake Bat Dragon (FR) |
-| 22:45 | **Zephyr1930**: Chanekeh (NFR), Unicorn Ducky (FR), Ride-A-Pet Potion | **star_shock4**: Holly Moth (NFR) |
-| 22:45 | **georgamybloodcIot**: Munchkin Cat (MFR), Chocolate Dutch Guinea Pig (MFR), Puffer Fish (MR), German Shepherd (MFR), Burger Bear (MFR), Rooster (MR), Banana Hat, Pink Cat Ear Headphones, Pink Heart Glasses | **patryska7779**: Border Collie (MFR) |
-| 22:45 | **hiyoo689**: Halo, Unicorn (NR) ×2, Vanilla Penguin (MFR) | **GrindAccount_N1**: Glacier Kitsune (MFR) |
-| 22:45 | **Sugar_theduck**: Sugar Glider (FR), Ring-Tailed Lemur (FR), Snowy Bear (M) | **Likeer76856**: Siamese Cat (FR), Munchkin Cat (FR) |
-| 22:45 | **Evancito1972**: Fly-A-Pet Potion ×4 | **Persephonesv**: Frost Fury (FR) |
-| 22:45 | **IsraaxD007**: Parrot (FR), Dalmatian (FR), Arctic Reindeer (FR), Fly-A-Pet Potion ×2 | **glf9exe**: Frost Dragon (FR) |
-| 22:45 | **Iggyottoe**: Kangaroo (FR), Fly-A-Pet Potion | **nikolyu817191jsjkw1**: Pig ×2 |
-| 22:45 | **INCUBATION8**: Holly Moth (M) | **piggyking1234567sis**: Lebkuchilla |
-| 22:45 | **DuckyMuffinz**: Ice Queen Mega Neon Paint | **HomiiAfton**: Admin Abuse Egg ×18 |
-| 22:45 | **Almaz28974**: Eggnog Dog (R), Ratatoskr (R), Maleo Bird (R) | **ENNARD_010203**: Ride-A-Pet Potion |
-| 22:45 | **DuckyMuffinz**: Candy Cane Mega Neon Paint | **HomiiAfton**: Admin Abuse Egg ×18 |
-| 22:41 | **voxy_evergreen**: Ring-Tailed Lemur, Strawberry Hatchlings | **stsyb1**: Giant Anteater |
-| 22:41 | **dr3amer_09**: Lebkuchilla ×2 | **HELENA_GUEMER12494**: Pet Handler Pro Certificate |
+| 22:55 | **avokado_xer**: Ice Wolf (NFR) | **qaavin**: Fly-A-Pet Potion ×5 |
+| 22:55 | **juju201048**: Harp Seal | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 22:55 | **1Biahsz_altx**: Ride-A-Pet Potion | **Cassian_057**: River Otter (M) |
+| 22:55 | **1Biahsz_altx**: Ride-A-Pet Potion | **milenakazarian1**: Irish Setter (M) |
+| 22:55 | **kxttybag**: Ermine, Dark Choccybunny ×2, Snowshoe Hare, Red Fox, Hermit Crab, Pom Pom Lemming, Gingerbread Mouse ×2, Indian Leopard, Praying Mantis, Bubblegeist, Koi Carp ×2, Skunk, Puptune ×2, Chihuahua | **OBV1XIVA**: Alley Cat |
+| 22:55 | **vyciygctf**: Arctic Reindeer (NFR), Spring Bunny Hood | **TheBeautyOfAnimals**: Evil Unicorn (FR) |
+| 22:55 | **AutoHasRisen**: Crow | **SkaterPlayzQueen2016**: Ice Wolf (MFR), Husky (MFR), Ram (MFR), German Shepherd (MFR), Binturong (MFR), Snowball Pet (MFR), Bunny Swirl (MR), Bunny Swirl (M), Leopard Cat (MR) |
+| 22:55 | **Doom145778809**: Aurelicorn ×4, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **hijodefrutaXdd9**: Goose (FR) |
+| 22:55 | **v1rulence**: Fly-A-Pet Potion ×4 | **Fycsias**: Cupid Dragon (R) |
+| 22:55 | **Ichliebeeisweil**: Mule (MFR), Chocolate Dutch Guinea Pig (MFR) | **mhmmbrooke**: Moose Calf (MFR) |
+| 22:55 | **saebyeok12345674**: Bunny Swirl | **fun123455678910**: Unicorn |
+| 22:55 | **backsiz**: Pig | **IUwUHello_FriendUwUI**: Ride-A-Pet Potion ×11 |
+| 22:51 | **Vampxx2449**: Shadow Dragon (FR), Crow (NFR) | **sought_aft3r**: Bat Dragon (FR), Rainbow Maker, Toaster Hat, Mrs. Whiskerpips (MR) |
+| 22:51 | **murderinthefrontdoor**: Elf Hat, 2D Doggy | **BunnyspSprinkles**: Pet Handler Pro Certificate |
+| 22:51 | **M4n0n_02**: Arctic Fox (FR) | **Blaze_SavageYT**: Aurelicorn, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
