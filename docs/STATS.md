@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 01:31 UTC by the scrape workflow._
+_Updated 2026-12-28 01:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 01:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 54,334 | 2026-12-28T01:30 |
-| elve | 48 | 62,667 | 2026-12-28T01:31 |
+| amvgg | 48 | 54,712 | 2026-12-28T01:41 |
+| elve | 48 | 63,345 | 2026-12-28T01:40 |
 
-## AMVGG completed trades: 236,642 total
+## AMVGG completed trades: 236,666 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 372 |
+| 2026-12-28 | 396 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 01:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:30 | **Andzelika_12131**: Polar Bear (NFR) | **heavenlywounded_333**: Werewolf (FR), Gemstone Egg |
-| 01:30 | **digitalcatgrl**: Great Pyrenees (MR) | **myfishdrownedinpee**: Aurelicorn (FR) |
-| 01:30 | **Sofachka1105**: Tiny Whiskerpips (N) | **leexi1to**: Ride-A-Pet Potion |
-| 01:30 | **justforfun02188**: Strawberry Hatchlings (R) | **kulithecat**: Ride-A-Pet Potion ×8 |
-| 01:30 | **Dima_sosca**: Chocolate Dutch Guinea Pig (MFR), Ride-A-Pet Potion ×6, Ezo Flying Squirrel (N), Witch's Caravan | **pine_applegrl123456**: Strawberry Hatchlings (NR) |
-| 01:30 | **SanrioUwu47577283BAK**: Bat Dragon (FR), Business Monkey (MFR) | **2i2al**: Parrot (MFR) |
-| 01:30 | **JEN_NZY**: Puffin (MFR), Jousting Horse (MFR), Cabbit (FR), Lion (R), Caelum Cervi | **Marilynbrandt662**: Parrot (FR) |
-| 01:30 | **pollosmvg3**: Frost Dragon (FR) ×2, Evil Unicorn (FR), Cow (FR) | **keepitgoinrandee**: Giraffe (NFR) |
-| 01:30 | **Midnight_Playz7993**: Snowy Fox (N), Snowy Fox | **JumpingFangs**: Tiny Whiskerpips ×18 |
-| 01:30 | **Adore_Pandaz**: Hawk (NFR) | **Xxsunflower_watherxX**: Ride-A-Pet Potion ×2 |
-| 01:30 | **der_dummkopf32**: Cabbit (MFR), Dragonfruit Fox (MR), Black Dog (MFR), Skelicorn (M) | **brpatapimpim**: Giraffe (FR) |
-| 01:30 | **littledebbiecakez**: Fly-A-Pet Potion | **ll5AZ**: Pet Handler Pro Certificate |
-| 01:30 | **RLY_Vpxx**: Red Dutch Guinea Pig (R) | **Xxsunflower_watherxX**: Fly-A-Pet Potion |
-| 01:30 | **AvaNari2010**: Pupcicle | **Ami_Mixed**: Gingerbread Friend ×18 |
-| 01:30 | **Star_skyee10**: Dalmatian (R), Goose (FR) | **Ninaquilltina**: Cabbit (NFR) |
+| 01:41 | **givinguponroblox**: Cabbit (FR), Cabbit (R) | **desiredcupcakee**: Copycat (MFR) |
+| 01:41 | **IoveEU**: Retired Egg ×10 | **lasfurrauwu**: Water Moon Bear |
+| 01:41 | **SafiyaKwt**: Lebkuchilla (N), Pom Pom Lemming (M) | **SELVIS2027**: Harp Seal (N) |
+| 01:41 | **itsByte_hunter73**: Evil Unicorn (FR), Ride-A-Pet Potion | **Kozumory**: Strawberry Shortcake Bat Dragon (NFR) |
+| 01:41 | **TwinShazy**: Electric Hornet (M), Fire Foal (M), Wrapped Doll, Gemstone Egg, King Penguin (FR) | **XxBalcombexX**: Jester Dragon |
+| 01:41 | **pollosmvg3**: Canadian Goose (MR), Irish Water Spaniel (R), Skunk (MR) | **Bunex_bun683**: Candicorn (FR) |
+| 01:41 | **deadlylifty**: Snowy Cookie ×18 | **SAYGEDONTCAREE**: Dragonfruit Fox |
+| 01:41 | **Pxstell_Starz**: Tiny Wings ×2 | **Callme_juuuh**: 2022 Birthday Cupcake Shoes |
+| 01:41 | **Sugar_theduck**: Red Dutch Guinea Pig | **soul1nquestion**: Alley Cat (FR) |
+| 01:41 | **Pxstell_Starz**: Unicorn Horn ×2, Cherry-On-Top, Tiny Wings, Toaster Hat, Rain Cloud Hat | **510478**: Cabbit (NFR) |
+| 01:41 | **Skygui777**: Bush Elephant (NFR) | **fall_bean1**: Albino Monkey (NFR), Ride-A-Pet Potion ×2 |
+| 01:41 | **Pxstell_Starz**: 2022 Birthday Cupcake Shoes | **806abby**: Shark Puppy, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 01:41 | **lowkeykylax**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Blaze_SavageYT**: Harp Seal ×2 |
+| 01:41 | **Gluminnn**: Fly-A-Pet Potion, Ride-A-Pet Potion | **aiaauka_00**: Latte Kitsune (FR) |
+| 01:41 | **hellguy1214**: Rainbow Maker, Chocolate Dutch Guinea Pig (N), Spring Bunny Feet | **The1AndOnlyClyde**: Unicorn Horn, 2022 Birthday Cake, 2022 Birthday Cupcake Shoes, Cherry-On-Top |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
