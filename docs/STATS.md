@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 05:11 UTC by the scrape workflow._
+_Updated 2026-12-28 05:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 05:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 62,311 | 2026-12-28T05:11 |
-| elve | 48 | 71,667 | 2026-12-28T05:10 |
+| amvgg | 48 | 62,497 | 2026-12-28T05:15 |
+| elve | 48 | 71,711 | 2026-12-28T05:16 |
 
-## AMVGG completed trades: 237,388 total
+## AMVGG completed trades: 237,401 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 1,118 |
+| 2026-12-28 | 1,131 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 05:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:15 | **Chikity19**: Moonbeam Butterfly (MFR), Ride-A-Pet Potion | **TradingInD**: S'mores Raccoon (MFR), Cake Friend (MFR) |
+| 05:15 | **Dashchr**: Reindeer Dragon ×13 | **playwitmeokk**: Ride-A-Pet Potion |
+| 05:15 | **IDK888240**: Ride-A-Pet Potion | **5gn6tfl**: Angelic Mistletroll ×18 |
+| 05:15 | **iggy19375**: Moon Rabbit (N) ×2, Red Sand Dollar (N), Clementine Owl (M), Cassowary (M), Rock (M) | **dyna911**: Aurelicorn ×2 |
+| 05:15 | **lumzwi**: Fairy Bat Dragon (R) | **zxry_f0**: 2022 Birthday Cake |
+| 05:15 | **ibunnydolls**: Mighty Haetyphoon Animated Sticker, African Painted Dog Sticker, Candicorn Sticker | **Ohmygahisthatit**: Tree Decorating Animated Sticker |
+| 05:15 | **KikinLuvvv**: Turtle (R) | **venvoker**: Strawberry Hatchlings ×3 |
+| 05:15 | **DuckyMuffinz**: Ice Queen Mega Neon Paint | **Iriziko**: Admin Abuse Egg ×18 |
+| 05:15 | **peachesuniie**: Moon Rabbit (MR), Feesh (MR), Irish Elk (N) | **Ykcharlesduh**: German Shepherd (MFR) |
+| 05:15 | **MondraKillersDRS**: Kitty Bat (FR), Glormy Dolphin (NR), Pomeranian, Gingerbread Mouse, Corgi, Merhorse | **so_funnylike**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 05:15 | **Cattychiee**: Ezo Flying Squirrel ×12 | **iva1022nn**: Holly Moth ×18 |
+| 05:15 | **TYTkuza23**: Kangaroo (FR) | **josePC245**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×2 |
+| 05:15 | **FishyBloxYT2_0**: Walrus (NR), Ocelot (M) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
 | 05:11 | **qpqpqpioooo**: Goose (NR) | **Joelzoz**: Blazing Lion (FR) |
 | 05:11 | **mia123alic**: Chihuahua | **aliencatzzzz**: Snowy Cookie ×2 |
-| 05:11 | **yjfdhchd**: Ermine (MR) | **ysabelagulay**: Owlbear |
-| 05:11 | **xXcupcake012009**: Snow Globe Box ×14 | **MAGIC_player14**: Halloween Chick Box, Orangutan (N) |
-| 05:11 | **softlyakira**: Strawberry Hatchlings, Flaming Fox | **jokemareirm56**: Strawberry Hatchlings (FR) |
-| 05:11 | **iloveadoptm547**: Strawberry Shortcake Bat Dragon (NFR) | **Its0bvsteph**: Snow Monkey (MFR), 2022 Birthday Party Horn, Siamese Cat, Moon Rabbit (MFR), Cake Friend (MFR) |
-| 05:11 | **Cluvdi4**: Ride-A-Pet Potion | **clalouetciedh**: Ezo Flying Squirrel ×16 |
-| 05:11 | **deathhrosee**: Turtle (NFR), Fairy Bat Dragon (NFR), Fly-A-Pet Potion ×2, Dango Penguins, Blue Ringed Octopus, Nautilus | **Its0bvsteph**: Lava Dragon (MFR), Rose Dragon (MFR) |
-| 05:11 | **wolf20302035**: Mule (MFR) | **vxn_ny**: Turtle (FR) |
-| 05:11 | **PandaL0St0rmyV**: Fallow Deer (R) | **akeks_74**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×3 |
-| 05:11 | **BadRedPhoenix**: Arctic Fox | **scooterkidamy**: Strawberry Hatchlings (FR), Ride-A-Pet Potion |
-| 05:11 | **Yukitooo123**: Purrowl (N) | **Thewhitedove_doggy12**: Purrowl ×5 |
-| 05:11 | **xlilbeaunny**: Bobageist (N), Lunar Tiger (NF) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 05:11 | **Marilynbrandt662**: African Wild Dog (FR) ×2, Albino Monkey (FR), Ride-A-Pet Potion | **nicole282758**: Frost Dragon (FR) |
-| 05:11 | **vanteluvstaee**: Gecko (M), Santa Hat, Ride-A-Pet Potion, Golden Lettuce | **bubblerap1238**: Toaster Hat |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
