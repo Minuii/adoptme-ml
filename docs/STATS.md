@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 06:46 UTC by the scrape workflow._
+_Updated 2026-12-28 06:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 06:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 65,473 | 2026-12-28T06:46 |
-| elve | 48 | 75,134 | 2026-12-28T06:46 |
+| amvgg | 48 | 65,802 | 2026-12-28T06:55 |
+| elve | 48 | 75,672 | 2026-12-28T06:55 |
 
-## AMVGG completed trades: 237,681 total
+## AMVGG completed trades: 237,705 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 1,411 |
+| 2026-12-28 | 1,435 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 06:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:46 | **BlaackDoggie**: Ancient Dragon (MFR), Snow Owl (NFR), Fly-A-Pet Potion, Elf Hat, Galaxy Explorer Helmet | **Seeder_white**: Aurelicorn (FR) |
-| 06:46 | **Laura_ja1230**: Aurelicorn, Ride-A-Pet Potion | **Seeder_white**: Werewolf (FR) |
-| 06:46 | **Diiboxu**: Jekyll Hydra (FR), Owlbear (NFR), Copycat (FR), French Bulldog (NR) | **fill_200021**: Mini Pig (FR) |
-| 06:46 | **Hug0_Fr3ddi3**: Chocolate Chip Bat Dragon (FR), Shark Puppy (NFR), Border Collie, Lion ×2, German Shepherd (M), Leopard Cat (MFR), Elephant (FR), Elephant, Jester Dragon, Goth Shoes, Copycat (NR), Hamster (MR), Ride-A-Pet Potion | **leruval**: Owl (FR) |
-| 06:46 | **gogosicavesela1**: Candicorn (MFR) ×2 | **bastiANIT01**: Frost Dragon (FR) |
-| 06:46 | **gogosicavesela1**: Candicorn (MFR) ×2, Fly-A-Pet Potion | **bastiANIT01**: Frost Dragon (FR) |
-| 06:46 | **rvsca_l**: Gemstone Egg | **TradewithSR**: Dance of Hatchlings Sticker |
-| 06:46 | **oqenlove**: Toaster Hat | **ItsPixieplayzz0**: Aurelicorn |
-| 06:46 | **cazzy123abc**: Strawberry Hatchlings (NFR) ×2, Strawberry Hatchlings (N) ×2, Christmas Pudding Pup (R), Snowy Cookie (M) | **Chowiwier**: Strawberry Hatchlings (MFR) |
-| 06:46 | **itsbeaspeciale**: Siamese Cat (FR), Sushi Penguin | **ander3322**: Lebkuchilla (M), Aurelicorn |
-| 06:46 | **Panci_Terbang33**: Ride-A-Pet Potion, Shrew (R) | **k4azt**: Frost Fury (R) |
-| 06:46 | **NOBIIIEEE11**: Frost Phoenix (MFR) | **adoptmetrade_1827**: Dragonfruit Fox (MFR) |
-| 06:46 | **Panci_Terbang33**: Santasquatch ×6 | **Flaming_aquas**: Ride-A-Pet Potion |
-| 06:46 | **MochiMilki_yt**: Peppermint Penguin (FR), Koi Carp (MFR) | **05CL4MPZ**: Chocolate Chip Bat Dragon (FR) |
-| 06:46 | **sofiiiiiaka**: Aurelicorn | **payaccandmau**: Fly-A-Pet Potion ×5 |
+| 06:55 | **Kleopatra24072013**: Hedgehog (R), Chipmunk (MFR), Meerkat (R), Ice Cream Cone Hat, Pancake Stack, Propeller Hat, Banana Hat | **pesnyaups9**: Hot Doggo (NFR) |
+| 06:55 | **BlueHairandTinyLegs**: Maine Coon (M) | **Yulinkarrr**: Angelic Mistletroll (M) |
+| 06:55 | **Robinesmino**: Angelic Mistletroll (N) ×3 | **SaVvannah_banannaXx**: Ride-A-Pet Potion |
+| 06:55 | **Hello_555819**: Strawberry Hatchlings ×2 | **luvv4xeo**: Crocodile (FR) |
+| 06:55 | **Johana_yvve**: Aurelicorn ×2 | **b3rrychiz**: Candicorn (FR) |
+| 06:55 | **zxl0106**: Ride-A-Pet Potion | **Disurvz**: Snowshoe Hare ×17 |
+| 06:55 | **SeanThePrawn99**: Goose (FR), Cow (FR) ×3 | **jaevizio**: Crow (FR) |
+| 06:55 | **khiaragocong12**: Samoyed | **iDejaeast**: Pomeranian |
+| 06:55 | **Panci_Terbang33**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **topcik_568011**: Polar Bear (R) |
+| 06:55 | **Anelchik_i**: Evil Unicorn (R), Arctic Reindeer (FR), Turtle (FR) | **Doxsylo**: Aurelicorn (MFR) |
+| 06:55 | **Baby_CuteJenny**: Fly-A-Pet Potion ×3 | **ReallyRaimeee**: Ride-A-Pet Potion ×6 |
+| 06:55 | **Panci_Terbang33**: Santasquatch ×6 | **Jessy85600**: Ride-A-Pet Potion |
+| 06:55 | **Kuboyasu_saiki**: Elephant (FR) | **kaywinxclub1**: Albino Monkey (FR) |
+| 06:55 | **Zeshot_07**: Sushi Penguin (R) ×4, Sushi Penguin (F), Sushi Penguin ×4 | **the3reveng**: Fly-A-Pet Potion ×5 |
+| 06:55 | **pinksanriopIushy**: Unicorn Horn, 2022 Birthday Cupcake Shoes | **lovinqmandi**: Latte Kitsune (MFR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
