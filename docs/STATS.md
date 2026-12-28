@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 01:11 UTC by the scrape workflow._
+_Updated 2026-12-28 01:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 01:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 53,510 | 2026-12-28T01:11 |
-| elve | 48 | 61,941 | 2026-12-28T01:10 |
+| amvgg | 48 | 53,725 | 2026-12-28T01:15 |
+| elve | 48 | 62,003 | 2026-12-28T01:16 |
 
-## AMVGG completed trades: 236,558 total
+## AMVGG completed trades: 236,565 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 288 |
+| 2026-12-28 | 295 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,6 +39,13 @@ _Updated 2026-12-28 01:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:15 | **Talia_Tulip123**: Arctic Reindeer (NFR), Ride-A-Pet Potion ×4, Ezo Flying Squirrel (N) | **Iluvcatstheyarekool**: Blazing Lion (FR) |
+| 01:15 | **kawaiicathold**: Frostbite Bear (NFR), Frostbite Bear (NR), Arctic Reindeer (NFR), Giant Anteater (MFR), Kangaroo (FR), Caterpillar, Lava Dragon (FR) | **milkwars**: Frost Dragon (FR) |
+| 01:15 | **123zik13**: Corndog Mustache, Chick Backpack | **Itz_LynetteBestie**: Ride-A-Pet Potion |
+| 01:15 | **ush102738**: Balloon Unicorn (NFR), Rain Cloud Hat, Santa Hat, Spring Bunny Hood | **P1PS1E**: Frost Dragon (NFR), Jellyfish (MFR) |
+| 01:15 | **Powerpopo1234**: Aurelicorn (N) | **cafelle2O2**: Alpaca (FR) |
+| 01:15 | **DINO_PAN65**: Peppermint Penguin (NFR), Arctic Fox (R) | **Fer_TheCat3**: Cabbit (NFR) |
+| 01:15 | **kamaphernelia**: Dingo (M), Stray Cat Dragon (M), Moonpine (M) | **RainBOW_Vam47**: Haetyphoon ×2 |
 | 01:11 | **blindforIove**: Crow (FR) | **goth1c_faerie**: Aurelicorn ×17 |
 | 01:11 | **sveonghyeon**: Reindeer Dragon ×16 | **Brooklyn13177**: Ride-A-Pet Potion ×2 |
 | 01:11 | **0002callum**: Albino Monkey (MFR), 2022 Birthday Party Horn, Ride-A-Pet Potion | **adoptmetrades2626**: Chef Gorilla (MFR), Mule (MFR), Puffer Fish (MFR), Toy Monkey (MFR), Ghost Bunny (MFR), Astronaut Gorilla (MFR), Flaming Fox (MR) |
@@ -47,13 +54,6 @@ _Updated 2026-12-28 01:11 UTC by the scrape workflow._
 | 01:11 | **Lupaeis**: Bandicoot (N) | **luana773778**: Stegosaurus |
 | 01:11 | **Lara123Popy**: Alley Cat (R) | **DevilHacer**: Bunny Swirl (N) |
 | 01:11 | **Hccjc28**: Strawberry Hatchlings, Pomeranian (M), Pudding Cat (N), Lebkuchilla, Reindeer Dragon (N) ×3, Reindeer Dragon ×4, Pom Pom Lemming (N) ×3, Pom Pom Lemming ×4 | **laufeyylove**: Black Macaque (M) |
-| 01:11 | **FrostClub5**: Turtle (NFR) | **allotoi000**: Tiny Wings, Crocodile (R), Kangaroo (FR), Jester Dragon (FR) |
-| 01:11 | **wassupwithu**: Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR), Spring Bunny Hood, Pet Handler Pro Certificate | **zarmeowz**: Arctic Reindeer (NFR) |
-| 01:11 | **xTvnee**: Sakura Spirit (FR), White Amazon, Dragonfly (R), Black Chow-Chow, Pirate Hat, Galaxy Explorer Helmet, Golden Hair, Cauldron Stroller, Kangaroo Stroller, Ride-A-Pet Potion, Maneki-Neko | **dnei30fast**: Aurelicorn |
-| 01:11 | **CheetahZapz**: Ride-A-Pet Potion ×2 | **xX1Kur0mi1Xx**: Reindeer Dragon (N) ×3, Reindeer Dragon ×6 |
-| 01:11 | **xxrannaxx2019**: Pink Betta Fish (M), Liger (MR), Pudding Cat (M), Glyptodon (MR), Raccoon (MR) | **nae_naeKillua89**: Vanilla Penguin (MFR) |
-| 01:11 | **Ilovehearts332**: Haetae (FR) | **evilcatsgomeow**: Aurelicorn ×5, Strawberry Hatchlings (R), Strawberry Hatchlings ×3, Pet Handler Pro Certificate, Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 01:11 | **graysonafkgrinding**: Cabbit (MFR), Strawberry Hatchlings, Dragonfruit Fox (MR), Black Dog (MFR) | **der_dummkopf32**: Giraffe (FR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
