@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 02:41 UTC by the scrape workflow._
+_Updated 2026-12-28 02:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 02:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 56,971 | 2026-12-28T02:41 |
-| elve | 48 | 66,005 | 2026-12-28T02:40 |
+| amvgg | 48 | 57,147 | 2026-12-28T02:45 |
+| elve | 48 | 66,018 | 2026-12-28T02:45 |
 
-## AMVGG completed trades: 236,863 total
+## AMVGG completed trades: 236,889 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 593 |
+| 2026-12-28 | 619 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 02:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:41 | **Zjosep_00**: Water Rabbit (MFR), Shiver Wolf (MFR) | **McModdle**: Dango Penguins (MFR) |
-| 02:41 | **SharkuKy_Trades**: Evil Unicorn (FR) | **Lovely191981**: Mini Pig (FR) ×2 |
-| 02:41 | **4ngxl_4195**: Ride-A-Pet Potion | **Kavontae94**: Chocolate Dutch Guinea Pig |
-| 02:41 | **DellaxKenneth**: Aurelicorn | **Layla_defr123**: Aurelicorn |
-| 02:41 | **lmaoitsJoseph**: Reindeer Dragon ×18 | **sofiapopup**: Fly-A-Pet Potion |
-| 02:41 | **ZeiricX**: Cow (NFR) | **wassupwithu**: Cow (FR) ×2, Fly-A-Pet Potion ×2 |
-| 02:41 | **rainthatxx**: Diamond Butterfly (NFR), Sugar Glider (FR), Flamingo (MFR), Ride-A-Pet Potion | **lavamanos88**: Blazing Lion (NFR) |
-| 02:41 | **9fr4356**: Bat Dragon (FR) ×2, Hedgehog (FR), Strawberry Hatchlings | **21kStock**: Balloon Unicorn (MFR) |
-| 02:41 | **shinzowaskilled**: Cow (FR), Ride-A-Pet Potion ×2 | **1kwxc**: Chocolate Chip Bat Dragon (FR) |
-| 02:41 | **Ad0ptme_TV**: Fairy Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **princessmaliaaa2**: Turtle (FR) |
-| 02:41 | **mango_robloxx101**: Pink Cat (MFR), Christmas Pudding Pup (MFR), Latte Kitsune (MFR), Flash Weasel (M) | **Marilynbrandt662**: Cryptid (NFR), Spring Bunny Hood |
-| 02:41 | **hellobyeand_darkness**: Lebkuchilla | **XXL0YALFOR3V3RXX**: Crystal Egg ×18 |
-| 02:41 | **Bwnana_031**: Tiny Whiskerpips (N), Hooray, Chihuahua | **m4x3fs**: Ride-A-Pet Potion |
-| 02:41 | **nhuyadoptmex**: Fly-A-Pet Potion | **nhaaaaUwUk**: Ice Wolf |
-| 02:41 | **littlshylover**: Turtle (FR), Choco Penguin (MFR), Alley Cat (R), Kangaroo (FR) | **KinaToons**: Hare (MFR) |
+| 02:45 | **3yntkl**: Pet Handler Pro Certificate | **wavehrt**: Respectful Mustache, Puddleducks Hood, Back Taco, Cattuccino |
+| 02:45 | **fluffycutey2**: Evil Unicorn (FR), Dragonfruit Fox | **addmain3000**: Blazing Lion (FR) |
+| 02:45 | **ItsOscarYT6233**: Glormy Leo (MFR), Undead Jousting Horse (NFR), Turtle (FR) ×2 | **Marilynbrandt662**: Owl (FR) |
+| 02:45 | **LivingDoll_Luna**: Dalmatian (FR), Fly-A-Pet Potion, Pet Handler Pro Certificate, Ride-A-Pet Potion ×7, English Sheepdog | **em0ollie**: Lion Cub (NFR), Flamingo (FR), 2022 Birthday Party Hat |
+| 02:45 | **JesusChristSaves19**: Ride-A-Pet Potion | **asdro11**: Rabbit (NFR) |
+| 02:45 | **Ashleycat222666**: Chocolate Dutch Guinea Pig (R) | **camilaa7920**: Fly-A-Pet Potion |
+| 02:45 | **Meowkittiikat**: Cryptid (MFR), Unicorn Horn | **cottoncandyhair2019**: Bat Dragon (FR) |
+| 02:45 | **najwalov**: 2022 Birthday Cake, Butter Knife | **atsvmux**: Unicorn Horn |
+| 02:45 | **orlika2009**: Turtle (NFR), Siamese Cat, Phantom Dragon (NR), Arctic Dusk Dragon (N), Ride-A-Pet Potion | **Jtariu**: Evil Unicorn (FR) |
+| 02:45 | **anutik_awesome**: Lebkuchilla | **lapandaloca43**: Ride-A-Pet Potion |
+| 02:45 | **LeiruuSo**: Snowy Cookie ×10 | **HibbaLovesBiryani**: Ride-A-Pet Potion |
+| 02:45 | **kodakplazroblox**: Evil Unicorn (FR), Monkey King (MFR) | **Marilynbrandt662**: Balloon Unicorn (NFR) |
+| 02:45 | **aaaaaaaaaaaa7245**: Many Mackerel (N) | **orlika2009**: Candicorn, Fly-A-Pet Potion ×4 |
+| 02:45 | **AmmarDaKing**: Snow Globe Box ×17 | **lapandaloca43**: Ride-A-Pet Potion |
+| 02:45 | **Jemmajustslayy**: Lebkuchilla ×2 | **lapandaloca43**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
