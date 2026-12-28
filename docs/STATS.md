@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 13:01 UTC by the scrape workflow._
+_Updated 2026-12-28 13:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 13:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 77,893 | 2026-12-28T13:01 |
-| elve | 48 | 89,387 | 2026-12-28T13:01 |
+| amvgg | 48 | 78,206 | 2026-12-28T13:11 |
+| elve | 48 | 89,983 | 2026-12-28T13:10 |
 
-## AMVGG completed trades: 238,915 total
+## AMVGG completed trades: 238,976 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 2,645 |
+| 2026-12-28 | 2,706 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 13:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:56 | **loiol1004**: Paint Sealer ×13 | **XxBluey_PlayzX**: Ride-A-Pet Potion |
-| 12:56 | **oda_dozaa037**: Easter 2020 Egg, Guardian Lion (R), Skelicorn (NR), Vanilla Penguin (R) | **Milk2097eieu**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 12:56 | **cutesyleana**: Cabbit (NFR) ×2, Harp Seal (MFR), Unicorn Horn ×3, Aurora Fox (NR), Gecko (MFR) | **Felix_itsnotme**: Haetae (NFR) |
-| 12:56 | **EthanNovaZoom2024**: Fairy Bat Dragon (FR) | **Allyanaph124**: Pet Handler Pro Certificate ×12, Ride-A-Pet Potion |
-| 12:56 | **micca_0996**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate ×3, Ride-A-Pet Potion ×2 | **Helo_imonyouwalls**: Pig |
-| 12:56 | **muniradypa**: Snowy Cookie ×13 | **Tyriquestarby11**: Ride-A-Pet Potion |
-| 12:56 | **cartieronmywristt**: Fly-A-Pet Potion | **Masha_plus2013**: Dragonfruit Fox (R) |
-| 12:56 | **EMPRAYY**: Werewolf (R) | **lo24renzo**: Super Age-Up Potion |
-| 12:56 | **cartieronmywristt**: Fly-A-Pet Potion | **Jvhfhhgjnvjhgj**: Dragonfruit Fox (R) |
-| 12:56 | **02_Hxl**: Arctic Fox (FR) | **Lera_HikPik**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 |
-| 12:56 | **Lolxdbraez**: Flaming Fox (N) | **neverforgetmexD1**: Shadow Dragon Ducky (MFR) |
-| 12:56 | **Official_Izachar3**: Siamese Cat | **yyyoonmii**: Turtle (R), Princess Capuchin Monkey (R), Fly-A-Pet Potion, Flash Weasel |
-| 12:56 | **Lizasi466**: Dragonfruit Fox (R) | **cartieronmywristt**: Fly-A-Pet Potion |
-| 12:56 | **gergre582**: Alpaca (R) ×2, Candicorn | **deadpo0l293**: Cryptid (FR) |
-| 12:56 | **ZimpLkzxk**: Jumpscare (M), Bolt (M) | **sasquatchsunset**: Ride-A-Pet Potion |
+| 13:11 | **muniradypa**: Hooray ×10 | **Liverpool_Rules2009**: Ride-A-Pet Potion ×2 |
+| 13:11 | **deadpo0l293**: Siamese Cat (R) | **randxm_gurke**: Fallow Deer (NFR), Ride-A-Pet Potion ×2 |
+| 13:11 | **Sharkpuppytofrost**: Aurelicorn | **Kira9975335**: Fly-A-Pet Potion ×5 |
+| 13:11 | **Alxwnd_Alt**: Dragonfruit Fox (NR), Fly-A-Pet Potion | **Benzdest1ny**: Strawberry Hatchlings |
+| 13:11 | **Lolaa_chn**: Chocolate Chip Bat Dragon (FR) ×2, Kangaroo (FR), Ride-A-Pet Potion | **deadpo0l293**: Cryptid (FR) |
+| 13:11 | **Furryinreallaif**: Fly-A-Pet Potion | **Robinesmino**: Angelic Mistletroll (N) ×8 |
+| 13:11 | **Robinesmino**: Angelic Mistletroll (N) ×4 | **Furryinreallaif**: Ride-A-Pet Potion |
+| 13:11 | **Binzipilia228**: Ms. Muffet (M), Clockwork Mouse (M) | **sasquatchsunset**: Ride-A-Pet Potion |
+| 13:11 | **itsme_claire000**: Purrowl (N) ×2 | **M4ISIESFAVX0**: Ride-A-Pet Potion |
+| 13:11 | **andzdza**: Glormy Leo (MFR), Happy Clam (MFR), Dango Penguins (MFR) ×2, French Bulldog (MFR), Panda (MFR), Influencer Gibbon (MFR) | **Sandy_56780**: Cow (MFR), Fly-A-Pet Potion ×2 |
+| 13:11 | **Sandy_56780**: Candyfloss Chick | **WhinyBuny**: Brown Springer Spaniel (MFR) |
+| 13:11 | **Alxwnd_Alt**: Hare (NR), Strawberry Hatchlings, Seabed Creeper (N), Cerberus (R), Bready Necklace | **hunterwarrior378**: Fairy Bat Dragon (FR) |
+| 13:11 | **Gentelman_winter**: Dalmatian (FR), Orangutan (M) | **oren_kira**: Cow (FR), Lebkuchilla (N) ×4, Ride-A-Pet Potion ×5, Glacier Kitsune (R) |
+| 13:11 | **xxnatlx**: Balloon Unicorn (NFR), Spring Bunny Hood | **Tokemon78**: Balloon Unicorn (N) |
+| 13:11 | **CadenChallenges**: Nautilus (FR), Reindeer Dragon ×4 | **the3reveng**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
