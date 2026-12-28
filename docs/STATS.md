@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 11:46 UTC by the scrape workflow._
+_Updated 2026-12-28 11:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 11:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 75,493 | 2026-12-28T11:46 |
-| elve | 48 | 86,317 | 2026-12-28T11:46 |
+| amvgg | 48 | 75,810 | 2026-12-28T11:56 |
+| elve | 48 | 86,821 | 2026-12-28T11:55 |
 
-## AMVGG completed trades: 238,664 total
+## AMVGG completed trades: 238,680 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 2,394 |
+| 2026-12-28 | 2,410 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 11:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:46 | **playsfh2**: Mini Pig (R) | **Alisenok010**: Aurelicorn (R) ×2, Aurelicorn ×3 |
-| 11:46 | **beatsvic**: Ride-A-Pet Potion | **TinyBunnyhere**: Paint Sealer ×15 |
-| 11:46 | **ysabelagulay**: Fly-A-Pet Potion | **TinyBunnyhere**: Snowshoe Hare (M), Space Whale (F) |
-| 11:46 | **Manggo_Pie40**: Purrowl ×12 | **HE_SHAU3**: Ride-A-Pet Potion |
-| 11:46 | **TinyBunnyhere**: Paint Sealer ×18 | **nothingtossbd367**: Ride-A-Pet Potion |
-| 11:46 | **vampire2169**: Peppermint Penguin (NFR), Elephant (NFR), Albino Monkey (R), Tilcayo, Strawberry Penguin, German Shepherd (NFR), Kangaroo (FR), Shark Puppy (FR) | **al_isa122**: Owl (FR) |
-| 11:46 | **as_ishere**: Cabbit (FR) ×2, Peppermint Penguin, Fairy Bat Dragon (FR), Aestus (NR), Sheeeeep, Chef Hat, Pink Cat Ear Headphones, Ride-A-Pet Potion ×3, Pig (R) | **lxnxlyXfrxvxr**: Parrot (FR) |
-| 11:46 | **Tena_IsPeakfr**: Fly-A-Pet Potion | **dianadonatlove**: Peach Owl, Lynx (R) |
-| 11:46 | **Djfjjdp**: Arctic Fox (NFR) | **lkmsdfw**: Strawberry Hatchlings ×2 |
-| 11:46 | **lkmsdfw**: Parrot (FR) | **ELVEAMVGGTRADER890**: Fairy Bat Dragon (FR), Turtle (FR), Cow (FR) ×2, Kangaroo (FR), Pig (NFR) |
-| 11:46 | **soficaramelito890**: Cow (FR) ×2, Mermicorn (R), Jester Dragon, Snowball Pug, Samoyed (N) | **lkmsdfw**: Evil Unicorn (FR) |
-| 11:46 | **CheetahZapz**: Strawberry Hatchlings, Billy Goat (MR) | **ZzzTrades7**: Panda (MFR), Ride-A-Pet Potion |
-| 11:46 | **sharmine_langs**: Crystal Egg ×18 | **2_gaq**: Ride-A-Pet Potion |
-| 11:46 | **berrixiea**: Cow (FR), Ride-A-Pet Potion ×5, Poodle (NR) | **grijfe8r**: Alpaca (FR) |
-| 11:46 | **unicornulrosu2**: Cattuccino (N) | **woofwizz**: Rain Hat |
+| 11:56 | **IXaviq**: Parrot (FR), Fly-A-Pet Potion | **Oliver20717**: Cow (FR) ×3, Sugar Glider (FR), Flamingo (FR) |
+| 11:56 | **Cat2_gir**: Ride-A-Pet Potion ×3 | **ia_pud0r463791**: Spring Bunny Nose |
+| 11:56 | **likecutie23**: Jester Dragon (NR), Copycat (NR), Copycat, Ride-A-Pet Potion ×4 | **lxnxlyXfrxvxr**: Goose |
+| 11:56 | **wadecarlos24**: Mexican Wolf (MR) | **duuu0605**: Ride-A-Pet Potion |
+| 11:56 | **l4vcina**: Ezo Flying Squirrel ×6, Pom Pom Lemming ×12 | **VortexKrakenB248**: Ride-A-Pet Potion |
+| 11:56 | **AHAHAC0907**: Hedgehog (FR), Yellow Designer Backpack | **peopleyyyy11**: Candyfloss Chick (NFR) |
+| 11:56 | **0ksushaa0**: Shark Puppy (R), Arctic Fox (R), Alley Cat (F), Llama (R) | **reishieo**: Siamese Cat (FR) |
+| 11:56 | **arina_kir2**: Strawberry Hatchlings (R), Ride-A-Pet Potion ×3 | **kh6rin**: Aurelicorn (FR) |
+| 11:56 | **efterbliv3n**: Chocolate Dutch Guinea Pig | **Challenge1_12**: Ride-A-Pet Potion |
+| 11:56 | **booluqx**: Aurelicorn, Fly-A-Pet Potion | **kokolo138**: Snowshoe Hare (M) ×3, Shadow Dragon Ducky (NR), Fleur De Ice (N), Rhino (R), Peach Owl (R), Violet Friend (N), Skelicorn (N) ×3 |
+| 11:56 | **dmxdmoi**: Jellyfish (NFR), Border Collie (FR) | **justacute_girl26**: Strawberry Shortcake Bat Dragon (FR), Goat |
+| 11:56 | **AmberStarKB**: Fly-A-Pet Potion ×10 | **shhakirraaaa**: Albino Monkey (FR) |
+| 11:56 | **Elfwomen246**: Evil Unicorn | **dtOvsq**: Arctic Fox ×4, Munchkin Cat (NR), Frost Fury, Fly-A-Pet Potion, Kangaroo (FR), Chocolate Dutch Guinea Pig, Ride-A-Pet Potion |
+| 11:56 | **Dihg1tal**: Owl (FR), Evil Unicorn (FR), Aurelicorn, Kangaroo (R) | **Unicornfav_animal**: Parrot (NFR), Lion (FR), Ride-A-Pet Potion |
+| 11:56 | **backsiz**: Ride-A-Pet Potion | **fjffjdhdjg**: Robo Dog (FR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
