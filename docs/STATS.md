@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 08:55 UTC by the scrape workflow._
+_Updated 2026-12-28 09:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 08:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 69,875 | 2026-12-28T08:55 |
-| elve | 48 | 80,201 | 2026-12-28T08:55 |
+| amvgg | 48 | 70,025 | 2026-12-28T09:01 |
+| elve | 48 | 80,251 | 2026-12-28T09:01 |
 
-## AMVGG completed trades: 238,047 total
+## AMVGG completed trades: 238,057 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 1,777 |
+| 2026-12-28 | 1,787 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 08:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:01 | **Panci_Terbang33**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **undetected_shade**: Polar Bear (R) |
+| 09:01 | **YuiNotFound_22**: Ride-A-Pet Potion ×2 | **Cocoeverlucks**: Pet Handler Pro Certificate |
+| 09:01 | **yhunannpogi_123**: Sakura Spirit (FR) | **Panci_Terbang33**: Ride-A-Pet Potion ×6 |
+| 09:01 | **Kroshka_Lero4ka**: Sneak Weasel (M), Samoyed (N) | **bekon2789**: Ride-A-Pet Potion |
+| 09:01 | **Komo4ek_IIIePsTu**: Ride-A-Pet Potion | **beaannika1128**: Angelic Mistletroll ×18 |
+| 09:01 | **akari_bayag**: Arctic Reindeer (FR), Turtle (NFR) | **patriciaBULLDOG28**: Evil Unicorn (FR) |
+| 09:01 | **simplytheoo15s_alt**: Clockwork Mouse (M) | **mira112709**: Retired Egg ×18 |
+| 09:01 | **grijfe8r**: Lebkuchilla | **tory17190**: Ride-A-Pet Potion |
+| 09:01 | **karamelka486**: Strawberry Tortle | **Restthethought**: Aurelicorn (R), Fly-A-Pet Potion ×2 |
+| 09:01 | **broxi079**: Scarebear (MFR), Water Rabbit (NFR) | **Lil1chka1**: Munchkin Cat (R), Kitty Bat (MFR) |
 | 08:55 | **venvoker**: Ride-A-Pet Potion ×2, Mexican Wolf (M), Pupcicle | **eupfdiva**: Frosty Glow Mega Neon Paint, Candy Cane Mega Neon Paint, Halloween Slime Mega Neon Paint |
 | 08:55 | **Tiqahlope**: Ride-A-Pet Potion ×2 | **MissAarohiOfficial**: Chipmunk (NR) |
 | 08:55 | **itsGabriel_lucky682**: Reindeer Dragon ×14 | **1nickibella1**: Lebkuchilla |
 | 08:55 | **Its_thexk**: Caramelgeist (M) | **c_ischeese**: Retired Egg ×18 |
 | 08:55 | **tomaspro8904**: Fairy Bat Dragon (FR), Ride-A-Pet Potion, Pupcicle (N), Little Lamb (M) | **venvoker**: Turtle (FR) |
-| 08:55 | **luvhtildaxx**: Dragonfruit Fox, Cotton Candy Hat | **Vika4ka20q**: Pet Handler Pro Certificate |
-| 08:55 | **Katya_1922**: Kangaroo (FR), Turtle (FR) | **IXaviq**: Hot Doggo (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 08:55 | **Panci_Terbang33**: Aurelicorn (R) | **camiilita_7w7**: Golden Rat (NR), Horse (NFR), Cerberus (R), Snow Owl (R), Frog (R), Southeast Asia Egg |
-| 08:55 | **Sunfl0werBee17**: Crystal Egg ×18 | **Vika4ka20q**: Ride-A-Pet Potion |
-| 08:55 | **Chocxbunn**: Bakeneko (FR), Violet Friend (FR) | **jiaye925**: Ride-A-Pet Potion |
-| 08:55 | **gogolchmogol82**: Winter Fawn, Woolly Mammoth, Arctic Hare, Emu, Amber Butterfly, Pine Marten, Angler Fish, Merhorse, Deinonychus, Hydra, Australian Kelpie, Trapdoor Snail, Scarecrow Horse, Sabertooth, Temple Friend | **55lvr**: Fly-A-Pet Potion |
-| 08:55 | **Robinesmino**: Angelic Mistletroll (N) ×3 | **adinaalinano**: Ride-A-Pet Potion |
-| 08:55 | **Lilystomp_0**: Reindeer Dragon ×15 | **panda_nana7**: Ride-A-Pet Potion |
-| 08:55 | **nonooo1717**: Ride-A-Pet Potion ×2, Stray Cat Dragon, Purrowl ×3, Magma Moose | **irfannaku**: Cattuccino (M) |
-| 08:55 | **ppomkoo**: Fly-A-Pet Potion, Dirty Ducky | **Mashka02015**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
