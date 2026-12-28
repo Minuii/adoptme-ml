@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 17:56 UTC by the scrape workflow._
+_Updated 2026-12-28 18:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 17:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 88,267 | 2026-12-28T17:56 |
-| elve | 48 | 101,707 | 2026-12-28T17:55 |
+| amvgg | 48 | 88,448 | 2026-12-28T18:01 |
+| elve | 48 | 101,752 | 2026-12-28T18:01 |
 
-## AMVGG completed trades: 240,441 total
+## AMVGG completed trades: 240,490 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 4,171 |
+| 2026-12-28 | 4,220 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 17:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:55 | **Xv_re**: Tortoiseshell Guinea Pig (MFR), Toaster Hat, Ice Cream Cone Hat | **Cinzsins**: Queen Bee Slippers, 2022 Birthday Party Hat ×3 |
-| 17:55 | **Adam_lazrak**: Ride-A-Pet Potion | **sofik_limonchik**: Gemstone Egg ×3 |
-| 17:55 | **battlefort2013**: Matcha Cat | **Cutepatate088**: Alley Cat ×2 |
-| 17:55 | **bikegirl79**: Water Rabbit, Rain Hat | **lovealleycats**: Ride-A-Pet Potion |
-| 17:55 | **Tusk_xxd**: Dragonfruit Fox (MFR) | **000_0IINIC0**: Lebkuchilla (MFR), Fly-A-Pet Potion ×2, Cattuccino ×2, Back Taco, Jeff's Nametag |
-| 17:55 | **keepitgoinrandee**: Owl (NFR), Cow (R), Turtle (FR), Werewolf (NFR), Pink Cat (FR) | **SPAR3KL7S**: Frost Dragon (FR) ×2 |
-| 17:55 | **uziizvt**: Turtle (FR), Munchkin Cat (FR) | **Noi1re3**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 17:55 | **LeopardTail5652**: Latte Kitsune (NR), Strawberry Shortcake Bat Dragon (MFR), Chocolate Chip Bat Dragon (MFR), Chameleon (N) | **Marilynbrandt662**: Shadow Dragon (FR), Chocolate Chip Bat Dragon (NFR) |
-| 17:55 | **Ggg00org**: Cryptid (FR), Cryptid (R), Cryptid, 2022 Birthday Party Hat | **dannysniche**: Mermicorn (MFR) |
-| 17:55 | **luvliehanni**: Holly Moth (M) ×2 | **Trawaxs**: Fly-A-Pet Potion |
-| 17:55 | **millionrose2**: Angelic Mistletroll ×18 | **zqwuhl**: Ride-A-Pet Potion |
-| 17:55 | **Imbalacka**: Shadow Dragon (FR), Rain Cloud Hat | **pepeino103**: Frost Dragon (FR) ×2 |
-| 17:55 | **Moloko_93**: African Wild Dog (R) | **Uid3003**: Cryptid (FR), Munchkin Cat (NR) |
-| 17:55 | **Mashka_nyashka05**: Tiny Wings | **lera_573038**: Candy Hare (NFR), Ride-A-Pet Potion |
-| 17:55 | **muniradypa**: Reindeer Dragon ×13 | **y4zzxy**: Ride-A-Pet Potion |
+| 18:01 | **grid_alien**: Shark Puppy (R) ×3 | **hunterwarrior378**: Shark Puppy (NFR) |
+| 18:01 | **grid_alien**: Hot Doggo (R) | **dquispe1984**: Shark Puppy (FR) ×3 |
+| 18:01 | **Krovociss**: Bat Wings ×3 | **hggfyj456**: Fly-A-Pet Potion |
+| 18:01 | **Vicloqe**: Alpaca ×2 | **grid_alien**: Nessie (MFR) |
+| 18:01 | **Nafi_413**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate ×2, Caramelgeist (M) | **8srwe**: Tiny Wings |
+| 18:01 | **LLLLLL1283**: Frost Dragon (FR), Fairy Bat Dragon (NFR), Hedgehog (FR), Fly-A-Pet Potion | **Cinzsins**: Owl (FR) ×2 |
+| 18:01 | **Dollxcod**: Munchkin Cat (N), Alley Cat (N), Rain Cloud Hat, Burger Boots | **Okayokay78123**: Siamese Cat (NFR) |
+| 18:01 | **V1RTU3LL0**: Turtle (NFR), Arctic Reindeer (FR), Kangaroo (NFR), Cow (R) ×2, Peppermint Penguin (FR), Turtle (FR), Pig, Elephant (FR), Cow (FR), Goose (FR) | **rickybubbles3000**: Giraffe (FR) |
+| 18:01 | **nikolyu817191jsjkw1**: Flamingo (FR) | **Aminapro111222**: Kangaroo (FR), Ride-A-Pet Potion |
+| 18:01 | **is_Hector**: Ride-A-Pet Potion | **n34ri4hd4n311e**: Snowy Fox ×4 |
+| 18:01 | **rickybubbles3000**: Cow (FR) | **228rorlo23**: Aurelicorn ×4 |
+| 18:01 | **ysaazik_0**: Pet Handler Pro Certificate ×8 | **MK_gorlovoi42rub**: Strawberry Tortle |
+| 18:01 | **Doggylovertucker**: Arctic Fox (R) | **sannu2008**: Christmas Pudding Pup (N) |
+| 18:01 | **magic_shop134043**: Chihuahua | **lxwkey_ari**: Nautilus |
+| 18:01 | **svetap112233**: Fly-A-Pet Potion | **Vika_saha23**: Golden Lettuce |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
