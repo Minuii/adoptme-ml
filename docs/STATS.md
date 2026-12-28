@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 18:11 UTC by the scrape workflow._
+_Updated 2026-12-28 18:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 18:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 88,800 | 2026-12-28T18:11 |
-| elve | 48 | 102,256 | 2026-12-28T18:10 |
+| amvgg | 48 | 88,978 | 2026-12-28T18:15 |
+| elve | 48 | 102,323 | 2026-12-28T18:16 |
 
-## AMVGG completed trades: 240,530 total
+## AMVGG completed trades: 240,555 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 4,260 |
+| 2026-12-28 | 4,285 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 18:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:11 | **uziizvt**: Munchkin Cat, Fly-A-Pet Potion ×2 | **lnactiveWords**: Rain Cloud Hat |
-| 18:11 | **Carl54331**: Snowshoe Hare ×16 | **Taia001**: Ride-A-Pet Potion |
-| 18:11 | **Sora_fromcam**: Glormy Leo, Flash Weasel, Invisible Wings | **payaccandmau**: Frost Fury (FR) |
-| 18:11 | **Zloi_Vasilik**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **ImHelaSlow**: Frost Fury (FR) |
-| 18:11 | **kobii_x**: Mule (MFR), Spring Bunny Hood, Toaster Hat | **iloveadoptm547**: Majestic Pony (M) |
-| 18:11 | **Matilda_Mackon**: Alpaca (FR), Santasquatch, Tiny Whiskerpips | **l1ngenrr**: Hot Doggo (R), Christmas Pudding Pup |
-| 18:11 | **103pickles**: Ride-A-Pet Potion | **lxwkey_ari**: Chihuahua ×6 |
-| 18:11 | **Sonya73p**: Evil Unicorn (FR), Ride-A-Pet Potion | **Noob_saber000**: Dragonfruit Fox (MR), Dango Penguins (MR), Rain Cloud Hat ×2, Harp Seal (MR) |
-| 18:11 | **rainbow_shiny152**: Shark Puppy (MR), Sugar Glider | **QueenofNerdssss**: Siamese Cat (MFR) |
-| 18:11 | **provider**: Alpaca (MFR) | **Baby_Plushy1**: Chocolate Chip Bat Dragon (MFR), Cow (MFR) |
-| 18:11 | **ates_yurek**: Siamese Cat (NFR), Strawberry Shortcake Bat Dragon (R), Cow (FR), Siamese Cat (FR), Candyfloss Chick (FR) ×2, Crocodile (FR), Munchkin Cat (R), Shark Puppy (R), Arctic Fox (FR), Tiny Wings, Arctic Fox (R) | **josuelovesunicorns**: Peppermint Penguin (MFR) |
-| 18:11 | **kirbyyman**: Giraffe (MFR) | **Baby_Plushy1**: Giant Panda (MFR), Giraffe (FR) |
-| 18:11 | **piripitiflautica2309**: Turtle (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Sora_fromcam**: Turtle (FR) ×2 |
-| 18:06 | **frankiex804**: Reindeer Dragon ×16 | **Shizuko_Kat**: Ride-A-Pet Potion, Cracked Egg ×2 |
-| 18:06 | **kamariana920**: Hot Doggo, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **MagiaTodo3457**: Cabbit (FR) |
+| 18:15 | **HeroShadow58003**: Ride-A-Pet Potion, Reindeer Dragon ×16 | **kingfromswedenbab**: Reindeer Dragon (M) |
+| 18:15 | **fashiongirl_2013**: Velocirooster ×5 | **Slaystyl**: Aurelicorn |
+| 18:15 | **Nastya_21Y**: Ride-A-Pet Potion | **frankiex804**: Reindeer Dragon ×16 |
+| 18:15 | **ALISHAOOOOO4**: Cow (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Pancake Stack | **uziizvt**: Goose (R) |
+| 18:15 | **rurueirueiieoeo**: Fly-A-Pet Potion | **O_o2hoj**: Mrs. Whiskerpips (M) |
+| 18:15 | **37Diamonds**: Dragonfruit Fox, Gingerbread Reindeer, Grave Owl, Mrs. Whiskerpips, Skelebat | **dasha_123qwr**: Pet Handler Pro Certificate |
+| 18:15 | **krnss73**: Parrot (FR), Chocolate Chip Bat Dragon (FR) | **Diec19Nuevec**: Owl (FR) |
+| 18:15 | **Dashchr**: Reindeer Dragon ×12 | **Alicia_Emmins24**: Lebkuchilla |
+| 18:15 | **alittlerandomthing**: Ride-A-Pet Potion | **marketkaaa_11**: Snow Globe Box ×18 |
+| 18:15 | **Oneran0**: Tilcayo (FR), Tilcayo ×3, Santa Hat, Ride-A-Pet Potion | **SillySausage707**: Mermicorn (FR) |
+| 18:15 | **fishymiss_y**: Pain au Chat ×2, Kitty Bat | **Joey10_tt**: Ride-A-Pet Potion |
+| 18:15 | **Super_beliy**: Pom Pom Lemming (M) | **Bestiesrestiesmile**: Ride-A-Pet Potion |
+| 18:15 | **PossiblyBilled369**: Flash Weasel (MFR), Winged Tiger | **lureits**: Winged Tiger (NFR) |
+| 18:15 | **blahblud**: Ride-A-Pet Potion | **JamesCookiie**: Unicorn |
+| 18:15 | **Pipuka0109**: Candyfloss Chick (FR), Pig (R), Fly-A-Pet Potion ×3 | **myBestieYesenia**: Cow (FR), Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
