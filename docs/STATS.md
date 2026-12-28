@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 19:56 UTC by the scrape workflow._
+_Updated 2026-12-28 20:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 19:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 92,642 | 2026-12-28T19:55 |
-| elve | 48 | 106,646 | 2026-12-28T19:55 |
+| amvgg | 48 | 92,840 | 2026-12-28T20:01 |
+| elve | 48 | 106,701 | 2026-12-28T20:01 |
 
-## AMVGG completed trades: 241,146 total
+## AMVGG completed trades: 241,190 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 4,876 |
+| 2026-12-28 | 4,920 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 19:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:55 | **Maryan_904**: Aurelicorn ×4, Space Whale (NR), Snow Monkey | **1aleishakym**: Strawberry Shortcake Bat Dragon (FR) |
-| 19:55 | **xikell**: Ride-A-Pet Potion | **jboonw**: Panda, St Bernard |
-| 19:55 | **Rblxedenx**: Chocolate Dutch Guinea Pig (MFR) | **IH3ARTJaden**: Ram (MFR) |
-| 19:55 | **lizzy_th3phenomena**: Ballet Swan (MFR), Snowy Cookie ×16 | **IsaBolachinha_Fofa**: Arctic Dusk Dragon (MFR) |
-| 19:55 | **5689kgf02**: Peppermint Penguin (R), Ride-A-Pet Potion ×2 | **rainbowpuply_cute**: French Bulldog (N), Giant Anteater (R), Caterpillar, Strawberry Tortle |
-| 19:55 | **Josefine30082011**: Chihuahua, White Chef Hat | **IAmSoLucky_08**: Sakura Wings |
-| 19:55 | **OBVM1LLS_X0**: Turtle (FR) ×2, Kangaroo (FR), Pig (R) | **VitorHugoRoblox10**: Copycat (MFR) |
-| 19:55 | **Vera2009_prokop**: Kangaroo (FR), Ride-A-Pet Potion ×7 | **TradeMehOnMahMain**: Turtle (FR) |
-| 19:55 | **bruh_itslucyy**: Cherry-On-Top | **dannysniche**: 2022 Birthday Party Hat |
-| 19:55 | **apollon_adoptme**: Goose (FR), Siamese Cat (FR) | **jaxtayon**: Hedgehog (FR) |
-| 19:55 | **Nikolka5290**: Capricorn (R) | **Gentelman_winter**: Ride-A-Pet Potion |
-| 19:55 | **godakr112**: Arctic Fox (FR), Gingerbread Reindeer (MFR) | **nimeitachou**: Munchkin Cat (FR) |
-| 19:55 | **altaccount02037**: Ride-A-Pet Potion | **AD0RBS_EMMY**: Hooray ×5 |
-| 19:55 | **AD0RBS_EMMY**: Ride-A-Pet Potion | **kttyghoulx**: Bison (M) ×2 |
-| 19:55 | **JustAVibeLoner**: Moon Rabbit (N) | **catgirlhaha19**: Ride-A-Pet Potion ×3 |
+| 20:01 | **Nikolka5290**: Grave Owl, Count Slothula, Momma Moose ×2, King Penguin ×2, Ringmaster Gibbon | **Sdcijbsj**: Ride-A-Pet Potion |
+| 20:01 | **Ddwkfmr**: Pudding Cat (N), Flaming Zebra (R) | **MapleLull**: Fly-A-Pet Potion |
+| 20:01 | **sunny_kate8**: Holly Moth (M) | **natikajsand**: Ride-A-Pet Potion |
+| 20:01 | **loafactory**: Unicorn Horn, Toaster Hat | **JasperCJ161**: Apple Owl (MFR), Happy Duckling (MFR) |
+| 20:01 | **FrostyLife8382**: Rain Cloud Hat | **sleepy_s0ren**: Ride-A-Pet Potion ×16 |
+| 20:01 | **caxarok_matilda**: Ancient Dragon ×2, Diamond Dragon, Irish Elk (R) | **Gentelman_winter**: Ride-A-Pet Potion |
+| 20:01 | **XxLalu24xX**: Tiny Wings | **H0LLYSHAUL**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
+| 20:01 | **Itsdouh**: Spring Bunny Feet, Spring Bunny Nose | **ruivabelaaj**: Ride-A-Pet Potion ×4 |
+| 20:01 | **bounddbyyribbonss**: Show Pony (M) | **Khyruii**: Fresh Seafoam Mega Neon Paint |
+| 20:01 | **itsGabriel_lucky682**: Snowy Cookie ×16 | **JuJu200LoL10**: Ride-A-Pet Potion |
+| 20:01 | **hollywoodwow1**: Frostbite Bear (MFR) ×2 | **khloe1234_xcuteangel**: Orchid Butterfly (NFR) |
+| 20:01 | **imdaagoatt123**: Strawberry Hatchlings (FR), Strawberry Hatchlings ×3, Fly-A-Pet Potion | **xxxmystical_vibezxxx**: Strawberry Hatchlings (NFR) |
+| 20:01 | **nacvaikok**: Ride-A-Pet Potion ×2, Aurora Fox, Cerberus (NFR) | **xx_bo0x**: Pig (FR) |
+| 20:01 | **Fubukingss**: Ride-A-Pet Potion | **iiiPinkyBlossomx**: Crystal Egg ×18 |
+| 20:01 | **Markopolisen9**: Owlbear (MFR), Dango Penguins (MFR), Alley Cat (MFR), Gaelic Fae (MFR), Turtle (MFR), Jester Dragon (MFR), Lion Cub (MFR), Christmas Pudding Pup (MFR), Ice Cream Cone Hat | **pr6ttyisntpretty**: Blue Dog (MFR) ×2, Albino Monkey (MFR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
