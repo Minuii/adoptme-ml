@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 04:16 UTC by the scrape workflow._
+_Updated 2026-12-28 04:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 04:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 60,366 | 2026-12-28T04:15 |
-| elve | 48 | 69,357 | 2026-12-28T04:16 |
+| amvgg | 48 | 60,692 | 2026-12-28T04:26 |
+| elve | 48 | 69,914 | 2026-12-28T04:25 |
 
-## AMVGG completed trades: 237,230 total
+## AMVGG completed trades: 237,250 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 960 |
+| 2026-12-28 | 980 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 04:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:15 | **cyberwarriorsuper**: Ride-A-Pet Potion | **dntwnabinluv**: Mini Schnauzer |
-| 04:15 | **femaIetoji**: Ice Cream Cone Hat ×4 | **1Thebigbossboy**: 2022 Birthday Cake |
-| 04:15 | **merchanteastph**: Cabbit (FR) | **PAVOLODOG**: Fallow Deer (NFR), Ghost Bunny (NFR), Shadow Dragon Ducky (NR), Flaming Fox (N) |
-| 04:15 | **Raccoon41391**: Ride-A-Pet Potion, Choco Penguin | **Azamiscrt**: Angelic Mistletroll ×18 |
-| 04:15 | **luisitogardinero03**: Chocolate Dutch Guinea Pig (M) | **frxzl1am**: Count Slothula (MR), Mr. Whiskerpips (M), Mrs. Whiskerpips (M), Mochi Meow (M), Dark Choccybunny (M) |
-| 04:15 | **CAXAPOKmrgx**: Drake (N), Bat (NFR) | **zflic_55**: Golden Lettuce ×2 |
-| 04:15 | **zflic_55**: Burger Bear, Burger Bear (R) | **izkzari**: Fly-A-Pet Potion |
-| 04:15 | **Dashchr**: Reindeer Dragon ×13 | **altaccount02037**: Ride-A-Pet Potion |
-| 04:15 | **tw1nkleTw1tes**: Frost Dragon (FR) ×2, Evil Unicorn (FR) ×2, Cryptid (FR) | **21kStock**: Bat Dragon (FR), Hedgehog (FR) |
-| 04:15 | **mimirules21**: Candyfloss Mega Neon Paint | **jeanierosei**: Ride-A-Pet Potion |
-| 04:15 | **og_gamez1**: Rainbow Maker ×2, Unicorn Horn ×2, 2022 Birthday Party Hat, Tiny Wings ×2, Ice Cream Cone Hat ×2, Cryptid (FR) | **Cinzsins**: Tortuga de la Isla (MFR), Groundhog (MFR), Border Collie (MFR) |
-| 04:15 | **chunlihasora**: Diamond Butterfly (NFR) | **ii_xcupid**: Evil Unicorn (FR), Kangaroo (R), Happy Duckling (M) |
-| 04:15 | **rexo_387**: Alpaca (R), Munchkin Cat (R) | **m1yaaau**: Mini Pig (FR), Ride-A-Pet Potion, Fly-A-Pet Potion, Beaver (NF) |
-| 04:15 | **Nicole41762**: Tiny Whiskerpips | **strawberryth7262827w**: Santasquatch |
-| 04:15 | **shamisenwai**: Munchkin Cat (R), Fly-A-Pet Potion, Pom Pom Lemming (N), Snowshoe Hare (N), Donkey (N) | **procrastinatinqq**: Crocodile (FR) |
+| 04:26 | **hii_addmeinmymain**: Arctic Fox (FR), Pig (R), Candyfloss Mega Neon Paint | **liofe1**: Unicorn Horn |
+| 04:26 | **sugardollzs**: Crystal Egg ×18 | **NottJaffeth**: Ride-A-Pet Potion |
+| 04:26 | **Nyxenor**: Fly-A-Pet Potion ×3 | **Zolombo7**: Ride-A-Pet Potion ×6 |
+| 04:26 | **yhunannpogi_123**: Ride-A-Pet Potion ×5 | **pebbl3s_3**: Unicorn (NFR) |
+| 04:26 | **123Itz_Charlotte**: Dire Wolf (M) | **syzreenn**: Ride-A-Pet Potion ×2 |
+| 04:26 | **xchric_x**: Strawberry Hatchlings (R) | **fbeomi**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
+| 04:26 | **Charlottesstxr**: Pain au Chat (M) | **dancoutryball**: Fly-A-Pet Potion ×2 |
+| 04:26 | **Xyzxelle**: Unicorn Backpack | **vova_nehr**: Pink Cat Ear Headphones, Pink Heart Glasses, Chef Hat |
+| 04:26 | **kakalikays**: Hedgehog (R), Goose (FR), Cabbit (R), Hot Doggo, Mermicorn (FR), Siamese Cat ×2 | **osezemen**: Frost Dragon (FR) |
+| 04:21 | **Nyxenor**: Hare | **RaiseitAmillion**: Ride-A-Pet Potion ×3 |
+| 04:21 | **kaikaipogihehe**: Ride-A-Pet Potion ×7, Pet Handler Pro Certificate | **Dazai_osamis**: Aurelicorn |
+| 04:21 | **kaywinxclub1**: Ride-A-Pet Potion ×8 | **lilbugnumber1**: Fly-A-Pet Potion ×4 |
+| 04:21 | **bl1tqz**: African Wild Dog (FR), Arctic Reindeer (FR) | **mohammedgameing4**: Parrot (FR) |
+| 04:21 | **Joelzoz**: Ram (MFR), Dango Penguins (M), Puffer Fish (MFR), Catte (MFR), Candicorn (R), Tombstone Ghostify, Strawberry Hatchlings, Tilcayo, Peacock (NFR) | **Prosito456**: Crow (FR) |
+| 04:21 | **Riikka_Takanashiii**: Albino Monkey (MFR), Albino Monkey, Crow (FR), Fly-A-Pet Potion | **Marilynbrandt662**: Crow (NFR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
