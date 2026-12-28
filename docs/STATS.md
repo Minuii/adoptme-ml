@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 20:26 UTC by the scrape workflow._
+_Updated 2026-12-28 20:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 20:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 93,764 | 2026-12-28T20:26 |
-| elve | 48 | 107,924 | 2026-12-28T20:25 |
+| amvgg | 48 | 93,943 | 2026-12-28T20:31 |
+| elve | 48 | 107,994 | 2026-12-28T20:31 |
 
-## AMVGG completed trades: 241,334 total
+## AMVGG completed trades: 241,352 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 5,064 |
+| 2026-12-28 | 5,082 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 20:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:26 | **pushenn112**: Hot Doggo (MFR) | **slaypookieperspn**: Goat (MFR), Groundhog (MFR), Honey Badger (MFR), Shrew (MFR) |
-| 20:26 | **0wzxc**: Aurelicorn (FR), Fly-A-Pet Potion | **mara_2015154**: Pig (FR) |
-| 20:26 | **kobii_x**: Dango Penguins ×16, Mistletroll (M) | **Honeymoney522**: Dango Penguins (M) |
-| 20:26 | **uehkkgfcg**: Strawberry Shortcake Bat Dragon (FR) ×3, Ride-A-Pet Potion | **byanncat123**: African Wild Dog |
-| 20:21 | **72_px**: Ram, Pain au Chat ×2 | **Jana_ashtetic**: Harp Seal |
-| 20:21 | **lovezgerthy**: Robo Dog (FR) | **cmikyn**: Tiny Whiskerpips ×9 |
-| 20:21 | **xXXxL4V3NDERxXXx**: Cabbit (FR), Goose (R), Candicorn, Butter Knife, Cotton Candy Hat | **terezabatrin**: Cabbit (NFR) |
-| 20:21 | **robloxplayerzzxxc**: Mermicorn (R), Ride-A-Pet Potion ×2, Turtle (R), Kangaroo (FR) | **lolguythe5**: Rainbow Maker |
-| 20:21 | **afissamuzfirah**: Fly-A-Pet Potion ×3 | **kstjvj**: Unicorn (NFR) |
-| 20:21 | **v4mpxjs**: Clockwork Mouse (M) ×2 | **rrstockxadm**: Crystal Egg ×18 |
-| 20:21 | **CamilleandJustina100**: Meerkat (R), Ride-A-Pet Potion, Golden Bone | **manu111qqqdxxx**: Goat |
-| 20:21 | **vivicacke17**: Chick (R) | **caxarok_matilda**: Chick, Snowy Bear ×17 |
-| 20:21 | **H4RUHIK0**: Ride-A-Pet Potion ×6, Happy Duckling | **Adore_Pandaz**: Frost Fury (FR) |
-| 20:21 | **oOTonitruaOo**: English Sheepdog (MFR) | **Kokoshibu_gei**: Rain Cloud Hat |
-| 20:21 | **tjnymatcha**: Arctic Reindeer (NFR) | **Javis014599**: Cryptid (FR) |
+| 20:31 | **kourabies31415**: Matcha Cat (R) | **wivvyys**: Sheeeeep (R) |
+| 20:31 | **Pensaremus**: Alien Eyes Hat | **teryyyrttgfy**: Burger Boots |
+| 20:31 | **aaaaaisko**: Mochi Meow (MFR) | **the3reveng**: Ride-A-Pet Potion ×4 |
+| 20:31 | **Valenchdd2**: Chocolate Dutch Guinea Pig (MFR), Yeti (MFR), Sushi Penguin (MFR), Puffer Fish (MFR), Pink Cat Ear Headphones | **Mouses_2513**: Field Mouse (MFR) |
+| 20:31 | **806abby**: Turtle (FR) | **GalaxyCat_X5**: Unicorn Horn, Spring Bunny Feet, Ride-A-Pet Potion ×2 |
+| 20:31 | **OnlyMeNika9**: Well, Actually Walrus Sticker, Frostbite Bear and Cub Animated Sticker | **kaykayrules2012**: Ride-A-Pet Potion |
+| 20:31 | **Omar2002548**: Aurelicorn | **russeltj**: Shooting Star Board, Spring Bunny Hood, Pancake Stack |
+| 20:31 | **ElveKati_U2**: Gumball Caterpillar (N), Persian Cat (N), Chanekeh (N), Parakeet (N), Swordfish (N) | **Yazzyboba**: Ride-A-Pet Potion |
+| 20:31 | **TrvstedEmX**: Chihuahua ×10 | **traashaq**: Fly-A-Pet Potion |
+| 20:31 | **Zaicastor**: Pig (R), Candicorn (R) | **Milu_milke**: Pig (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×5 |
+| 20:31 | **leonbravlstars228**: Space Whale (MFR), Pet Handler Pro Certificate | **sona6839**: Quokka (M), Toy Poodle (MR) |
+| 20:31 | **QiQi_123aaa45**: Cabbit (FR), Cabbit, Cow (FR) ×2, Turtle (FR), Siamese Cat ×2, Kangaroo (FR), Cupid Dragon (FR), Cattuccino (M), Quokka (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×6 | **ElFanan_Asser**: Frost Dragon (FR) |
+| 20:31 | **dannysniche**: Shadow Dragon (FR), Frost Unicorn | **charlenebeij**: Balloon Unicorn (NFR), Candicorn (NR) |
+| 20:31 | **FL0W3RL0V3R8**: Copycat | **JaxlshO**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Tiny Whiskerpips ×2 |
+| 20:31 | **IsraaxD007**: Haetyphoon | **Khyruii**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
