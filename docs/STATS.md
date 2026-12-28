@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 02:31 UTC by the scrape workflow._
+_Updated 2026-12-28 02:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 02:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 56,616 | 2026-12-28T02:30 |
-| elve | 48 | 65,395 | 2026-12-28T02:31 |
+| amvgg | 48 | 56,971 | 2026-12-28T02:41 |
+| elve | 48 | 66,005 | 2026-12-28T02:40 |
 
-## AMVGG completed trades: 236,813 total
+## AMVGG completed trades: 236,863 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 543 |
+| 2026-12-28 | 593 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 02:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:30 | **deadpo0l293**: Cow (R) | **WeirdKage**: Candicorn (FR) ×2 |
-| 02:30 | **deadlylifty**: Snowy Cookie ×18 | **crybabyemo**: Dango Penguins |
-| 02:30 | **SeanThePrawn99**: Alicorn (NFR) | **the3reveng**: Fly-A-Pet Potion |
-| 02:26 | **iiFloral_Rxseii**: Aurelicorn ×3 | **the3reveng**: Turtle (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 02:26 | **St3llaisMy_BFF**: Goose (NFR), Alpaca (R) | **Iateyourdogstoenail1**: Rainbow Maker, Angel Wings, Halo, Ride-A-Pet Potion ×2 |
-| 02:26 | **roblox_user_7336608936**: Alley Cat (MFR) ×2, Chocolate Dutch Guinea Pig (MFR) | **Cinzsins**: Clownfish (MR), Koi Carp (M), Quokka (MR), Cake Friend (MFR), Great Pyrenees (MFR), Red Squirrel (MFR), Brown Springer Spaniel (MFR), Puffer Fish (MR), German Shepherd (MFR), Shark Puppy (R) |
-| 02:26 | **deadlylifty**: Snowy Cookie ×18 | **DakotaInLA**: Pet Handler Pro Certificate |
-| 02:26 | **itsnottoolate2live**: Monkey King (FR), Hyena, Ride-A-Pet Potion | **Aftonsparvsarec00l**: Queen Bee (MFR) |
-| 02:26 | **camilaa7920**: Ride-A-Pet Potion, Gumball Caterpillar (N) | **jeIIyouus**: Chocolate Dutch Guinea Pig |
-| 02:26 | **silenceddfeelings**: Dango Penguins (NR) | **chris_0z**: Dragonfruit Fox ×2, Chocolate Dutch Guinea Pig, Llama (R) |
-| 02:26 | **Elenaasooo**: Cow (FR), Kitty Bat (MFR) | **Lil1chka1**: Pig, Halo |
-| 02:26 | **youchi_nagi**: Peppermint Penguin (FR) ×2, Peppermint Penguin (R), Arctic Fox | **saturnestee**: Frostbite Bear (MFR) |
-| 02:26 | **salememitskiano**: Husky, Lebkuchilla, Eaten Donut | **kins946**: Spring Bunny Nose |
-| 02:26 | **Cheesepuffs_007**: Hedgehog (FR), Siamese Cat (R) | **xd_xd3493**: Arctic Reindeer (NFR), Ride-A-Pet Potion ×2 |
-| 02:26 | **Lilystomp_0**: Reindeer Dragon ×14 | **dailygrowtopia1**: Ride-A-Pet Potion |
+| 02:41 | **Zjosep_00**: Water Rabbit (MFR), Shiver Wolf (MFR) | **McModdle**: Dango Penguins (MFR) |
+| 02:41 | **SharkuKy_Trades**: Evil Unicorn (FR) | **Lovely191981**: Mini Pig (FR) ×2 |
+| 02:41 | **4ngxl_4195**: Ride-A-Pet Potion | **Kavontae94**: Chocolate Dutch Guinea Pig |
+| 02:41 | **DellaxKenneth**: Aurelicorn | **Layla_defr123**: Aurelicorn |
+| 02:41 | **lmaoitsJoseph**: Reindeer Dragon ×18 | **sofiapopup**: Fly-A-Pet Potion |
+| 02:41 | **ZeiricX**: Cow (NFR) | **wassupwithu**: Cow (FR) ×2, Fly-A-Pet Potion ×2 |
+| 02:41 | **rainthatxx**: Diamond Butterfly (NFR), Sugar Glider (FR), Flamingo (MFR), Ride-A-Pet Potion | **lavamanos88**: Blazing Lion (NFR) |
+| 02:41 | **9fr4356**: Bat Dragon (FR) ×2, Hedgehog (FR), Strawberry Hatchlings | **21kStock**: Balloon Unicorn (MFR) |
+| 02:41 | **shinzowaskilled**: Cow (FR), Ride-A-Pet Potion ×2 | **1kwxc**: Chocolate Chip Bat Dragon (FR) |
+| 02:41 | **Ad0ptme_TV**: Fairy Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **princessmaliaaa2**: Turtle (FR) |
+| 02:41 | **mango_robloxx101**: Pink Cat (MFR), Christmas Pudding Pup (MFR), Latte Kitsune (MFR), Flash Weasel (M) | **Marilynbrandt662**: Cryptid (NFR), Spring Bunny Hood |
+| 02:41 | **hellobyeand_darkness**: Lebkuchilla | **XXL0YALFOR3V3RXX**: Crystal Egg ×18 |
+| 02:41 | **Bwnana_031**: Tiny Whiskerpips (N), Hooray, Chihuahua | **m4x3fs**: Ride-A-Pet Potion |
+| 02:41 | **nhuyadoptmex**: Fly-A-Pet Potion | **nhaaaaUwUk**: Ice Wolf |
+| 02:41 | **littlshylover**: Turtle (FR), Choco Penguin (MFR), Alley Cat (R), Kangaroo (FR) | **KinaToons**: Hare (MFR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
