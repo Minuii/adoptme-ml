@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 14:11 UTC by the scrape workflow._
+_Updated 2026-12-28 14:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 14:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 80,182 | 2026-12-28T14:11 |
-| elve | 48 | 92,360 | 2026-12-28T14:11 |
+| amvgg | 48 | 80,376 | 2026-12-28T14:15 |
+| elve | 48 | 92,425 | 2026-12-28T14:16 |
 
-## AMVGG completed trades: 239,258 total
+## AMVGG completed trades: 239,261 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 2,988 |
+| 2026-12-28 | 2,991 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,6 +39,9 @@ _Updated 2026-12-28 14:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 14:15 | **72_px**: Unicorn (N) | **VvK1e**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 14:15 | **hillstone_jkk**: Gingerbread Hare, Persian Cat ×2, Mr. Whiskerpips, Cold Cube, Onza, Grave Owl, Frog, Goldfish | **Koshka_Alinka8**: Ride-A-Pet Potion |
+| 14:15 | **Sofiii275**: Ride-A-Pet Potion | **Binzipilia228**: Sneak Weasel (N), Snowshoe Hare (N) ×2, Pinkypillar (N), Kid Goat (N) |
 | 14:11 | **AL1C3W0RLDD**: Elephant (FR) ×2, Elephant (R), Albino Monkey (FR), Candicorn (FR), Kangaroo (FR), Pig (FR) ×3, Crocodile (FR), Pelican (FR), Pig, Arctic Fox (R) | **cannotaffordme**: Owl (FR) |
 | 14:11 | **jm_xyq**: Cow (FR), Turtle (FR) | **Flydershaa**: Dalmatian (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
 | 14:11 | **5EurInBankAcc**: Fairy Bat Dragon (FR) | **ilonka_128**: Unicorn Horn |
@@ -51,9 +54,6 @@ _Updated 2026-12-28 14:11 UTC by the scrape workflow._
 | 14:11 | **Cloudyxkangaroo**: Chocolate Dutch Guinea Pig (MFR), Strawberry Shortcake Bat Dragon (FR) | **pokoy_pokoy**: Arctic Fox (MFR) |
 | 14:11 | **kuyang_gabut**: Cabbit (FR), Fly-A-Pet Potion | **optzqas**: Strawberry Shortcake Bat Dragon (FR) |
 | 14:11 | **Cinzsins**: Unicorn Horn ×11 | **Guest2000_1**: Frost Dragon (FR) |
-| 14:11 | **yln11111**: Crow (FR) | **Lulabelle045**: Strawberry Shortcake Bat Dragon, Kangaroo (NFR), Cow (FR), Cow (R), Strawberry Hatchlings, 2D Doggy |
-| 14:11 | **PrincessA1496**: Reindeer Dragon ×15 | **BabyUnicornSlayTheFu**: Ride-A-Pet Potion |
-| 14:11 | **I_KermitDEATH**: Arctic Fox (FR), Arctic Fox | **xXDestroyerCatXx**: White Sand Dollar (MFR), Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
