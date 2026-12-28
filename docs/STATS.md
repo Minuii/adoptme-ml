@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 08:46 UTC by the scrape workflow._
+_Updated 2026-12-28 08:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 08:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 69,563 | 2026-12-28T08:45 |
-| elve | 48 | 79,655 | 2026-12-28T08:45 |
+| amvgg | 48 | 69,875 | 2026-12-28T08:55 |
+| elve | 48 | 80,201 | 2026-12-28T08:55 |
 
-## AMVGG completed trades: 238,007 total
+## AMVGG completed trades: 238,047 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 1,737 |
+| 2026-12-28 | 1,777 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 08:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:41 | **whereismyl0ver**: Mouse ×15 | **star252596**: Purrowl |
-| 08:41 | **Squirrel5656**: Crocodile (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Ninimari89**: Kangaroo (FR) |
-| 08:41 | **Charlottesstxr**: Lebkuchilla (M) | **karamelka486**: Aurelicorn, Fly-A-Pet Potion |
-| 08:41 | **xikizoueh**: Jester Dragon | **Anney_2986**: Ride-A-Pet Potion ×4 |
-| 08:41 | **Elmasinsano_392**: Fly-A-Pet Potion ×3 | **XzMonolds**: Pet Handler Pro Certificate ×3 |
-| 08:41 | **farkilig**: Ride-A-Pet Potion, Fly-A-Pet Potion ×2 | **Powerpopo1234**: Snowball Pug (M) |
-| 08:41 | **Hahahehelove3**: Chocolate Chip Bat Dragon (FR), Chocolate Dutch Guinea Pig (M), Sushi Penguin (M) | **RariOfficialll**: Cow (NFR) |
-| 08:41 | **hunterwarrior378**: Arctic Fox | **Komoboko_8**: Fallow Deer, Latte Kitsune (R), Mr. Whiskerpips ×3 |
-| 08:41 | **lovd_2772**: Teddy Bear Friend (M), Jacobin Pigeon (M), Santasquatch | **Farts_085**: Ride-A-Pet Potion |
-| 08:41 | **Nakv11**: Arctic Fox (FR), Siamese Cat (R) | **ueaindeayong**: Cow (FR) |
-| 08:41 | **hunterwarrior378**: Aurelicorn ×4 | **juanayala1500**: Siamese Cat, Munchkin Cat |
-| 08:41 | **TheLegendaryCode**: Shark Puppy (FR) | **lovd_2772**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×2 |
-| 08:41 | **Snoolyaday1**: Llama (R) | **xikizoueh**: Fly-A-Pet Potion |
-| 08:41 | **xikell**: Fly-A-Pet Potion ×4 | **Xbonbonx006**: Strawberry Hatchlings |
-| 08:41 | **Noob_saber000**: Frost Dragon (FR), Parrot (R), African Wild Dog, Frost Unicorn (MFR), Blazing Lion (FR), Strawberry Shortcake Bat Dragon (NFR), Cryptid (FR), Dalmatian (FR), Arctic Reindeer (FR), Candicorn (NFR), Cow (FR), Kangaroo (NFR), Cow (R), Peppermint Penguin (FR), Cherry-On-Top, Turtle (FR) ×2, Kangaroo (FR) | **Cristelmylovelove**: Owl (MFR) |
+| 08:55 | **venvoker**: Ride-A-Pet Potion ×2, Mexican Wolf (M), Pupcicle | **eupfdiva**: Frosty Glow Mega Neon Paint, Candy Cane Mega Neon Paint, Halloween Slime Mega Neon Paint |
+| 08:55 | **Tiqahlope**: Ride-A-Pet Potion ×2 | **MissAarohiOfficial**: Chipmunk (NR) |
+| 08:55 | **itsGabriel_lucky682**: Reindeer Dragon ×14 | **1nickibella1**: Lebkuchilla |
+| 08:55 | **Its_thexk**: Caramelgeist (M) | **c_ischeese**: Retired Egg ×18 |
+| 08:55 | **tomaspro8904**: Fairy Bat Dragon (FR), Ride-A-Pet Potion, Pupcicle (N), Little Lamb (M) | **venvoker**: Turtle (FR) |
+| 08:55 | **luvhtildaxx**: Dragonfruit Fox, Cotton Candy Hat | **Vika4ka20q**: Pet Handler Pro Certificate |
+| 08:55 | **Katya_1922**: Kangaroo (FR), Turtle (FR) | **IXaviq**: Hot Doggo (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 08:55 | **Panci_Terbang33**: Aurelicorn (R) | **camiilita_7w7**: Golden Rat (NR), Horse (NFR), Cerberus (R), Snow Owl (R), Frog (R), Southeast Asia Egg |
+| 08:55 | **Sunfl0werBee17**: Crystal Egg ×18 | **Vika4ka20q**: Ride-A-Pet Potion |
+| 08:55 | **Chocxbunn**: Bakeneko (FR), Violet Friend (FR) | **jiaye925**: Ride-A-Pet Potion |
+| 08:55 | **gogolchmogol82**: Winter Fawn, Woolly Mammoth, Arctic Hare, Emu, Amber Butterfly, Pine Marten, Angler Fish, Merhorse, Deinonychus, Hydra, Australian Kelpie, Trapdoor Snail, Scarecrow Horse, Sabertooth, Temple Friend | **55lvr**: Fly-A-Pet Potion |
+| 08:55 | **Robinesmino**: Angelic Mistletroll (N) ×3 | **adinaalinano**: Ride-A-Pet Potion |
+| 08:55 | **Lilystomp_0**: Reindeer Dragon ×15 | **panda_nana7**: Ride-A-Pet Potion |
+| 08:55 | **nonooo1717**: Ride-A-Pet Potion ×2, Stray Cat Dragon, Purrowl ×3, Magma Moose | **irfannaku**: Cattuccino (M) |
+| 08:55 | **ppomkoo**: Fly-A-Pet Potion, Dirty Ducky | **Mashka02015**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
