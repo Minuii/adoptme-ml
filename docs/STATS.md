@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 04:31 UTC by the scrape workflow._
+_Updated 2026-12-28 04:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 04:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 60,861 | 2026-12-28T04:31 |
-| elve | 48 | 69,980 | 2026-12-28T04:31 |
+| amvgg | 48 | 61,206 | 2026-12-28T04:41 |
+| elve | 48 | 70,493 | 2026-12-28T04:40 |
 
-## AMVGG completed trades: 237,267 total
+## AMVGG completed trades: 237,294 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 997 |
+| 2026-12-28 | 1,024 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 04:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:31 | **josegachataro**: Frost Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Siamese Cat (R), Fallow Deer (NFR), Flamingo (FR), Alley Cat (R), Mochi Meow (NFR) | **osezemen**: Mini Pig (MFR) |
-| 04:31 | **sww_tea**: Ride-A-Pet Potion ×4 | **Dy1an9898**: Hyena (FR) |
-| 04:31 | **Nik6329c**: Ranger Beaver (N) | **dr1foreman**: Kitty Bat (N) |
-| 04:31 | **Luhvcherry67**: Mighty Haetyphoon Animated Sticker ×6 | **chase2312344352**: Ride-A-Pet Potion |
-| 04:31 | **LeslyRVA**: Red Panda Ducky (N) | **pepecherri6**: Purrowl |
-| 04:31 | **Gonzpro5858**: Fly-A-Pet Potion ×10 | **kaywinxclub1**: Ride-A-Pet Potion ×18 |
-| 04:31 | **whosapizza**: Chipmunk (NR), Snow Cat (N) ×4, Rabbit (N) ×2, Aye Aye (N), Galapagos Sea Lion (N), Crystal Egg ×3, Fairytale Egg ×3 | **yjfdhchd**: Ginger Cat |
-| 04:31 | **winterkde**: Unicorn (NFR), Skelicorn | **TheKingOfKings_4**: Reindeer Dragon (MFR) |
-| 04:31 | **PH_HYPER**: Cow (R), Siamese Cat, Kangaroo (R), Border Collie (FR), Shark Puppy (R), Pig, Arctic Fox (NFR), Turtle (FR) | **ljwempire777**: Parrot (FR) |
-| 04:31 | **ksfhwihfishf**: Kangaroo (FR) | **Ava1_1yo**: Rain Cloud Hat |
-| 04:31 | **archi_chozza**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion | **SaberFrostFire89**: Strawberry Hatchlings (FR) |
-| 04:31 | **Azamiscrt**: Angelic Mistletroll ×18 | **iloveicecream34159**: Ride-A-Pet Potion |
-| 04:31 | **wavehrt**: Pet Handler Pro Certificate, Fly-A-Pet Potion ×5, Back Taco | **DieMir123xD**: Jellyfish |
-| 04:31 | **129x956**: Munchkin Cat (MFR), 2022 Birthday Cake, Fairy Bat Dragon (R) | **jace_jones3392**: Tilcayo (MFR) |
-| 04:31 | **shibbyvsps**: Ride-A-Pet Potion, Dark Choccybunny (N) | **m_uf1n**: Raccoon (NR) |
+| 04:41 | **xXcupcake012009**: Snow Leopard (NR) | **belindaguo25**: Panda, Unicorn |
+| 04:41 | **mewklekittys**: Kitty Bat, King Bee | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 04:41 | **Alyna20003**: Pet Handler Pro Certificate | **qstnv1i**: Ezo Flying Squirrel (M) |
+| 04:41 | **qstnv1i**: Count Slothula ×3 | **syzreenn**: Ride-A-Pet Potion |
+| 04:41 | **sooyaa_chae**: Cryptid (FR), Cryptid (R), Owlbear (MFR), Pet Handler Pro Certificate | **Lewraynzz**: Owl (FR), Dalmatian (FR), Lebkuchilla |
+| 04:41 | **chxlsea_rubino**: Ride-A-Pet Potion ×6 | **Sansyhot**: Unicorn (NFR) |
+| 04:41 | **LaLolanda374**: Tio De Nadal (R) | **TradewithSR**: Gemstone Egg ×18 |
+| 04:41 | **Callme_Mary45**: Leopard Cat (M) | **Sawaydaog**: Burning Bunny (M) |
+| 04:36 | **KikinLuvvv**: Emperor Gorilla (NR) | **Xdragons_layerX**: Strawberry Hatchlings (NFR) |
+| 04:36 | **Bailey4471**: Bolt (N), Castle Hermit Crab, Black Dog, Cracked Egg, Retired Egg ×4, S'mores Raccoon | **cutesyluupaws**: Stray Cat Dragon (M) |
+| 04:36 | **jhojanpro14**: Turtle (FR), Frost Fury (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **00099hh1**: Cow (FR) |
+| 04:36 | **RobloxRules_890**: Golden King Penguin (R) | **xXcupcake012009**: Snow Globe Box ×18 |
+| 04:36 | **Kipperlekangaroo**: Ride-A-Pet Potion | **frankiex804**: Reindeer Dragon ×15 |
+| 04:36 | **chxlsea_rubino**: Ride-A-Pet Potion ×6 | **Enotik111444**: Unicorn (NFR) |
+| 04:36 | **Noob_saber000**: Irish Water Spaniel (MFR), Bush Elephant, Matcha Cat | **malaikaiscute1**: Lion Cub (MFR), Alley Cat (MFR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
