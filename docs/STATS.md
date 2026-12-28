@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 19:01 UTC by the scrape workflow._
+_Updated 2026-12-28 19:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 19:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 90,656 | 2026-12-28T19:01 |
-| elve | 48 | 104,236 | 2026-12-28T19:01 |
+| amvgg | 48 | 91,016 | 2026-12-28T19:11 |
+| elve | 48 | 104,759 | 2026-12-28T19:10 |
 
-## AMVGG completed trades: 240,807 total
+## AMVGG completed trades: 240,874 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 4,537 |
+| 2026-12-28 | 4,604 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 19:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:01 | **NotSergioRoblox**: Haetyphoon (MR) | **vlxxpire**: Aurelicorn ×4 |
-| 19:01 | **Riokukun13**: Dragonfruit Fox (FR), Jester Dragon, Ride-A-Pet Potion ×4, French Bulldog, Pupcake, Koala, Maine Coon (N) | **lowkeykylax**: Pig |
-| 19:01 | **flufflypoofballpanda**: Werewolf (MFR), Cow (NFR) | **UnknownSplat**: Owl (FR) |
-| 19:01 | **Tyatya03**: Irish Water Spaniel (R), Snow Monkey (N), Ride-A-Pet Potion, Pet Handler Pro Certificate | **Siren_AriaBlaze**: Albino Monkey (FR) |
-| 19:01 | **bxllqve**: Aurelicorn (FR), Aurelicorn ×3, Lebkuchilla (N) | **vqst4r**: Goose (FR) |
-| 19:01 | **millionrose2**: Angelic Mistletroll ×18 | **Maiiia556**: Ride-A-Pet Potion |
-| 19:01 | **Maiiia556**: Ride-A-Pet Potion | **ethereallx07**: Reindeer Dragon ×14 |
-| 19:01 | **quesodrilo**: Siamese Cat (FR), Copycat (R) | **SCLspuk**: Peppermint Penguin (FR) |
-| 19:01 | **Cuteekaitlyn**: Cow (MFR), Honey Badger (MFR), Amami Rabbit (MFR), 2022 Birthday Cake, Frostbite Cub (MR), Ice Cream Cone Hat | **Malissa_Sc**: Giraffe (FR) |
-| 19:01 | **n34ri4hd4n311e**: Snowy Fox ×4 | **Hibihibkgbtvy5vyfg**: Ride-A-Pet Potion |
-| 19:01 | **Cirilokawai**: Cryptid (FR) | **Iluvcatstheyarekool**: Peppermint Penguin (NFR) |
-| 19:01 | **Doshi_Wtapkax**: Mini Pig (R) | **TheGargantuanBacon**: Siamese Cat (FR), Strawberry Hatchlings, Fallow Deer, Bee (MFR), Monkey (MFR), Gargoyle (NFR), Stray Cat Dragon (NR) |
-| 19:01 | **806abby**: Harp Seal (MFR), Butter Knife | **fefepandapro**: Turtle (FR) |
-| 18:55 | **arch1vestacy**: Matcha Cat, Winged Horse (FR) | **vskaltz**: Goat |
-| 18:55 | **Caua08_Games**: Dalmatian (FR) ×2, Peppermint Penguin (FR), Ninja Monkey (R), Aurelicorn (FR) | **YakubisoSon**: Parrot (FR) |
+| 19:11 | **raizeen_vt**: Arctic Reindeer (NFR) | **CyIapso**: Cryptid (FR) |
+| 19:11 | **LevelMisisAnastasiya**: Lava Wolf, Pretty Pony | **Amvggaltacoount**: Fly-A-Pet Potion |
+| 19:11 | **cupcakemagiccookie**: Musk Ox (MR) | **YourLocalCorndog**: Lion Cub |
+| 19:11 | **zlobniy_mom**: Latte Kitsune (R), Green-Chested Pheasant (R), Orca | **cupcakemagiccookie**: Ride-A-Pet Potion ×5 |
+| 19:11 | **Oneran0**: Peppermint Penguin (FR) | **thokkiiii**: Mermicorn (FR), Ride-A-Pet Potion ×2 |
+| 19:11 | **Kir4kaaa**: Musk Ox ×4 | **cupcakemagiccookie**: Ride-A-Pet Potion ×2 |
+| 19:11 | **Sundaymeto**: Ride-A-Pet Potion ×9 | **tracksmylove**: Frostbite Bear (FR) |
+| 19:11 | **Demon_alternacc**: Tuxedo Cat (MR), Sushi Penguin (MR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Yoiuhave_nofother**: Cow (FR) |
+| 19:11 | **itz_sweert**: Balloon Unicorn (R), Pig (R) | **Star_skyee10**: Parrot (FR) |
+| 19:11 | **TrvstedEmX**: Chihuahua ×10 | **traashaq**: Fly-A-Pet Potion |
+| 19:11 | **Tokiortz**: Owl (NFR), Fairy Bat Dragon (R) | **Shinebright122131**: Giraffe (FR), Sugar Glider (NFR), Elephant (R) |
+| 19:11 | **Axel_2892719**: Crystal Egg ×18 | **FishyBloxYT2_0**: Ride-A-Pet Potion |
+| 19:11 | **HHLLPP**: Giant Anteater (MFR), Cow (FR), Ice Cream Cone Hat | **LAYLA_PRXPPY1**: Border Collie (MFR) |
+| 19:11 | **ii_xcupid**: Cheetah (NFR), Alley Cat (NR), Fly-A-Pet Potion ×3 | **artemisidee**: Violet Butterfly (M) |
+| 19:11 | **siesie09_x**: Pancake Stack, Ride-A-Pet Potion, Inmate Capuchin Monkey | **St0rmy0100**: Unicorn Backpack |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
