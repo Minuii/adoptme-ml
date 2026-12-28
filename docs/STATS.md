@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 09:01 UTC by the scrape workflow._
+_Updated 2026-12-28 09:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 09:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 70,025 | 2026-12-28T09:01 |
-| elve | 48 | 80,251 | 2026-12-28T09:01 |
+| amvgg | 48 | 70,336 | 2026-12-28T09:11 |
+| elve | 48 | 80,706 | 2026-12-28T09:10 |
 
-## AMVGG completed trades: 238,057 total
+## AMVGG completed trades: 238,087 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 1,787 |
+| 2026-12-28 | 1,817 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 09:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:01 | **Panci_Terbang33**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion | **undetected_shade**: Polar Bear (R) |
-| 09:01 | **YuiNotFound_22**: Ride-A-Pet Potion ×2 | **Cocoeverlucks**: Pet Handler Pro Certificate |
-| 09:01 | **yhunannpogi_123**: Sakura Spirit (FR) | **Panci_Terbang33**: Ride-A-Pet Potion ×6 |
-| 09:01 | **Kroshka_Lero4ka**: Sneak Weasel (M), Samoyed (N) | **bekon2789**: Ride-A-Pet Potion |
-| 09:01 | **Komo4ek_IIIePsTu**: Ride-A-Pet Potion | **beaannika1128**: Angelic Mistletroll ×18 |
-| 09:01 | **akari_bayag**: Arctic Reindeer (FR), Turtle (NFR) | **patriciaBULLDOG28**: Evil Unicorn (FR) |
-| 09:01 | **simplytheoo15s_alt**: Clockwork Mouse (M) | **mira112709**: Retired Egg ×18 |
-| 09:01 | **grijfe8r**: Lebkuchilla | **tory17190**: Ride-A-Pet Potion |
-| 09:01 | **karamelka486**: Strawberry Tortle | **Restthethought**: Aurelicorn (R), Fly-A-Pet Potion ×2 |
-| 09:01 | **broxi079**: Scarebear (MFR), Water Rabbit (NFR) | **Lil1chka1**: Munchkin Cat (R), Kitty Bat (MFR) |
-| 08:55 | **venvoker**: Ride-A-Pet Potion ×2, Mexican Wolf (M), Pupcicle | **eupfdiva**: Frosty Glow Mega Neon Paint, Candy Cane Mega Neon Paint, Halloween Slime Mega Neon Paint |
-| 08:55 | **Tiqahlope**: Ride-A-Pet Potion ×2 | **MissAarohiOfficial**: Chipmunk (NR) |
-| 08:55 | **itsGabriel_lucky682**: Reindeer Dragon ×14 | **1nickibella1**: Lebkuchilla |
-| 08:55 | **Its_thexk**: Caramelgeist (M) | **c_ischeese**: Retired Egg ×18 |
-| 08:55 | **tomaspro8904**: Fairy Bat Dragon (FR), Ride-A-Pet Potion, Pupcicle (N), Little Lamb (M) | **venvoker**: Turtle (FR) |
+| 09:11 | **muniradypa**: Hooray ×10 | **themudwizard**: Ride-A-Pet Potion ×2 |
+| 09:11 | **Magic_1234nya**: Peahen, Strawberry Shortcake Ducky | **themudwizard**: Ride-A-Pet Potion |
+| 09:11 | **Cowa_437**: Ride-A-Pet Potion ×4 | **dianadonatlove**: Mushroom Friend, Blue Betta Fish, Golden Hamster, Lunar White Tiger, Lunar Ox, Chilling Spider, Bee, Halloween White Mummy Cat, Moon Egg, Stray Cat Dragon, Sea Turtle, Mochi Meow, Toasty Red Panda, Mr. Whiskerpips, Pudding Cat, Pupcicle, Shadow Dragon Ducky |
+| 09:11 | **iaMatthieu1**: Arctic Fox (NFR) | **JstArtemis**: Unicorn Horn |
+| 09:11 | **Drainyt4**: Unicorn (NFR), Ladybug (MF), Polar Bear (FR), Fly-A-Pet Potion ×3, Capricorn (FR), Unicorn (R), Purrowl (NFR), Ride-A-Pet Potion ×4, Lunar Gold Tiger (R), Emu (NR), Golden Griffin (NR) | **M4RISASVIBEXO**: Siamese Cat (FR) |
+| 09:11 | **supitchayacatmante**: Panda (MFR), Unicorn | **isabella68078**: Ghost Dog (MFR), Panda (NFR) |
+| 09:11 | **Tree092109**: Fly-A-Pet Potion ×6 | **MK_gorlovoi42rub**: Arctic Fox (R) |
+| 09:11 | **DanielgamerXD125**: Frost Dragon (FR) ×2 | **keepitgoinrandee**: Shadow Dragon (FR), Fairy Bat Dragon (FR) |
+| 09:11 | **Hanonah2020**: Clover Cow (MFR) | **pro_girl242424**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 09:11 | **AJTU105**: Parrot (FR), Crocodile (R), Pretty Pony (M), Tilcayo, Slug (M), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Diec19Nuevec**: Owl (FR) |
+| 09:11 | **iSxmple_xx**: Candyfloss Chick (FR) | **Isle_8989**: Unicorn Horn |
+| 09:11 | **2000sidol**: Strawberry Hatchlings (N), Gaelic Fae (N), Cracked Egg | **hiwhat043**: Mermicorn |
+| 09:11 | **camiilita_7w7**: Pig, Dog (NR) | **fanNeruya**: Irish Water Spaniel (R), Santa Hat |
+| 09:11 | **Y0urLocalPro**: Angelic Mistletroll ×18 | **wovyin**: Lebkuchilla |
+| 09:11 | **minnie_41797**: Reindeer Dragon ×18 | **Treat1trynew**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
