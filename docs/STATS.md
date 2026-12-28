@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-28 12:41 UTC by the scrape workflow._
+_Updated 2026-12-28 12:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 71 | 2026-11-11T1036Z | 2026-12-28T0046Z |
-| amvgg | 187 | 2026-11-11T1036Z | 2026-12-27T2046Z |
+| amvgg | 188 | 2026-11-11T1036Z | 2026-12-28T1246Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 77,191 | 2026-12-28T12:41 |
-| elve | 48 | 88,763 | 2026-12-28T12:40 |
+| amvgg | 48 | 77,365 | 2026-12-28T12:45 |
+| elve | 48 | 88,780 | 2026-12-28T12:46 |
 
-## AMVGG completed trades: 238,861 total
+## AMVGG completed trades: 238,867 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 2,591 |
+| 2026-12-28 | 2,597 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,6 +39,12 @@ _Updated 2026-12-28 12:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:45 | **Felix_itsnotme**: Haetae (NFR), Cow (FR), Unicorn Horn ×2, Haetyphoon (MFR) | **welovesleep15**: Monkey King (MFR) |
+| 12:45 | **Xxsunflower_watherxX**: Ride-A-Pet Potion | **annnwwy9**: Space Whale (R), Sprout Snail |
+| 12:45 | **bl00Dsp11t**: Cattuccino | **Beth_Andrea10**: Waffle Wyrm |
+| 12:45 | **DRZeBRol**: Silverback Gorilla | **laycakees**: Fly-A-Pet Potion ×2 |
+| 12:45 | **Valera_YoY**: Fossil Egg, Hippo, Clockwork Mouse | **rewwii_u0**: Ride-A-Pet Potion |
+| 12:45 | **cinni_xx**: Werewolf (MFR), Vanilla Penguin (MFR) | **lopo_10**: Candicorn (MFR) |
 | 12:41 | **Adoptme_issues**: Reindeer Dragon ×12 | **Bembi_Flowers**: Ride-A-Pet Potion |
 | 12:41 | **dusty_chicken5**: Papa Moose (MFR), Yeti (MFR), Ice Golem (MFR) | **JasperCJ161**: Crow (FR) |
 | 12:41 | **biochecking01**: Highland Cow (MR) | **Brianx694**: Leopard Cat (MR) |
@@ -48,12 +54,6 @@ _Updated 2026-12-28 12:41 UTC by the scrape workflow._
 | 12:41 | **yeetimaheadout7**: Arctic Fox (R), Aurelicorn (FR), Ride-A-Pet Potion | **gaby_lorin**: Kangaroo (FR), Fly-A-Pet Potion |
 | 12:41 | **dtOvsq**: White Sand Dollar (NFR), Ermine (MFR) | **hunterwarrior378**: Arctic Fox |
 | 12:41 | **NobleOtterntwsn4**: Reindeer Dragon ×15 | **Yumi_Nyan**: Ride-A-Pet Potion |
-| 12:41 | **Robinesmino**: Angelic Mistletroll (N) ×4 | **imapuddinglover**: Ride-A-Pet Potion |
-| 12:41 | **victorasangel**: Candicorn (FR) | **Dilnoz177**: Meerkat (NFR) |
-| 12:41 | **molqrx**: Crystal Egg ×4 | **72_px**: Peachick |
-| 12:41 | **Robloxianb5o0o6y4n**: Quokka (N), Snowball Pet (R) | **Ficus_366**: Pet Handler Pro Certificate |
-| 12:41 | **nushido02**: Fly-A-Pet Potion | **xxxMs_kiraxxx**: Dango Penguins (FR) |
-| 12:41 | **Guest2000_1**: Frost Dragon (FR) | **Gluminnn**: Owl (FR), Siamese Cat (FR), Fly-A-Pet Potion ×8, Elephant (FR), Ride-A-Pet Potion ×4 |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
