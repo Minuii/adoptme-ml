@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 12:16 UTC by the scrape workflow._
+_Updated 2026-12-28 12:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 12:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 76,437 | 2026-12-28T12:15 |
-| elve | 48 | 87,488 | 2026-12-28T12:16 |
+| amvgg | 48 | 76,746 | 2026-12-28T12:26 |
+| elve | 48 | 88,146 | 2026-12-28T12:25 |
 
-## AMVGG completed trades: 238,754 total
+## AMVGG completed trades: 238,792 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 2,484 |
+| 2026-12-28 | 2,522 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 12:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:15 | **millionrose2**: Angelic Mistletroll ×18 | **Furryinreallaif**: Ride-A-Pet Potion |
-| 12:15 | **Azamiscrt**: Angelic Mistletroll ×18 | **Tyriquestarby11**: Ride-A-Pet Potion |
-| 12:15 | **gras_ack**: Alien Eyes Hat, Glormy Hound, Blue Butterfly (N) | **lol_662720**: Fly-A-Pet Potion ×2 |
-| 12:15 | **armixx5678**: Gingerbread Reindeer, Burning Bunny, Green-Chested Pheasant | **aphrovina**: Ride-A-Pet Potion |
-| 12:15 | **76Skynet76**: Gemstone Egg, Royal Fairytale Egg | **iNyandre**: Reindeer Dragon ×2 |
-| 12:15 | **dianadonatlove**: Drake (R), French Bulldog | **KOTbl_BOuTEL1**: Fly-A-Pet Potion |
-| 12:15 | **car_vicky**: Elephant (MFR), Parrot (FR) | **blushbyelle**: Parrot (NFR) |
-| 12:15 | **igottogoaway**: French Bulldog (MFR), Goat (FR), Jester Dragon (FR), Sushi Penguin (N), Copycat | **hamhamhamll**: Cow (FR) |
-| 12:11 | **camilaa7920**: Ride-A-Pet Potion, Pomeranian (N) | **Yana_candyy**: Chocolate Dutch Guinea Pig |
-| 12:11 | **LLDoNiL**: Arctic Reindeer (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **LoganTouchGrass**: Aurelicorn ×6 |
-| 12:11 | **Cowa_437**: Fly-A-Pet Potion, Ride-A-Pet Potion | **dianadonatlove**: Raccoon, Canadian Goose, 2021 Uplift Butterfly, Coyote, Glyptodon, Lobster, Snow Leopard, Seagull, Subzero Scorpion, Trapdoor Snail, 2022 Uplift Butterfly, Cute-A-Cabra, Sea Angel, Green Amazon, Indian Leopard, Ladybug, Momma Moose, Urchin (R) |
-| 12:11 | **M4ISIESFAVX0**: Ride-A-Pet Potion | **Tyriquestarby11**: Mochi Meow (N) ×2 |
-| 12:11 | **GNX_thugiev**: Pupcake (MFR), Chick (FR) | **TWISTED_BLISSED**: Arctic Fox (R) |
-| 12:11 | **super_dishik**: Spring Bunny Hood, Unicorn Ducky (M) | **woofwizz**: Tuxedo Cat (N), Cattuccino (N), Burger Boots |
-| 12:11 | **Marwaxadoptme**: Ezo Flying Squirrel (N) ×3, Pet Handler Pro Certificate | **xxunicornxx791**: Easter Bunny (M) |
+| 12:26 | **pavlin3033**: Flower Power Duckling (MR) | **SupremeMel28**: Ride-A-Pet Potion ×8 |
+| 12:26 | **Furryinreallaif**: Fly-A-Pet Potion, Tanuki | **Kartofelina_RU**: Ride-A-Pet Potion ×2 |
+| 12:26 | **xTrxstedCodee**: Turtle (FR), Pig, Aurelicorn | **XxDucTaoxX**: Hot Doggo, Indian Flying Fox (M) |
+| 12:26 | **Sophichen_2010**: Puffin | **anx_209**: Alley Cat |
+| 12:26 | **Doors_uvvu**: Cow (NFR), Owlbear (MFR), Tiny Wings | **hii_addmeinmymain**: Balloon Unicorn (FR) |
+| 12:26 | **02_Hxl**: Arctic Fox (FR) | **flower_tentacle**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 |
+| 12:26 | **awhxxemxly**: Lebkuchilla ×3 | **Shizuko_Kat**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 12:26 | **Adoptemebotx2**: Strawberry Shortcake Bat Dragon (NFR), Badger (F) | **Cristelmylovelove**: Blazing Lion (FR) |
+| 12:26 | **itsxxazra**: Pain au Chat ×8 | **VortexKrakenB248**: Ride-A-Pet Potion |
+| 12:26 | **LiamSWC**: Caelum Cervi (NR), German Shepherd (MFR), Black Panther (MFR), Crocodile (R) | **Teddy4324444**: Rainbow Maker |
+| 12:26 | **Sharpie_pies**: Siamese Cat (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **dsfcvgbhnjmdctfv**: Mermicorn (R) |
+| 12:26 | **Compte_secours563**: Dragonfruit Fox (MFR), Retired Egg | **0002callum**: Siamese Cat (R) |
+| 12:26 | **kittykatloverrr1**: Stray Cat Dragon (N) | **Jonah_errai122**: Reindeer Dragon (N) |
+| 12:26 | **mealiepops**: Dalmatian (FR), Cow (FR), Mrs. Whiskerpips (NFR) | **LeeMinho_Ceremony**: Cryptid (R) |
+| 12:26 | **gdhdgxtd**: Crocodile (R), Pig | **Cmetanka14ca**: Fairy Bat Dragon (FR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
