@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 23:26 UTC by the scrape workflow._
+_Updated 2026-12-28 23:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 23:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 99,976 | 2026-12-28T23:26 |
-| elve | 48 | 114,856 | 2026-12-28T23:25 |
+| amvgg | 48 | 100,130 | 2026-12-28T23:31 |
+| elve | 48 | 114,907 | 2026-12-28T23:31 |
 
-## AMVGG completed trades: 242,228 total
+## AMVGG completed trades: 242,273 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 5,958 |
+| 2026-12-28 | 6,003 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 23:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:26 | **ldfeeode**: Bat Dragon (MFR), Bat Dragon (FR) | **Noahisthebestaltx**: Bat Dragon (M) |
-| 23:26 | **tjwjjjej1**: Strawberry Hatchlings (R) | **Mimisette**: Happy Duckling (MFR), Panda (NFR) |
-| 23:26 | **hwan8915**: Squid, Snow Puma (N), Ginger Cat (N), Black-Footed Ferret (N), Three Blind Mice | **W1nged_pearl134**: Ride-A-Pet Potion |
-| 23:26 | **xxxarix20**: Dalmatian (R), Munchkin Cat (NFR) | **givinguponroblox**: Copycat (MFR) |
-| 23:26 | **Eldrian06**: Aurelicorn (F) | **ol9fg**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×2 |
-| 23:26 | **xxxarix20**: Dalmatian, Munchkin Cat (NFR) | **Emma_playzls**: Munchkin Cat (MFR) |
-| 23:26 | **Aplicator312**: Haetae (FR), Mini Pig (FR) | **herfinalvow**: Balloon Unicorn (FR) |
-| 23:26 | **addmymain_onprofile**: Crystal Egg ×18 | **Ashandkia53**: Ride-A-Pet Potion |
-| 23:26 | **lolojojo10o**: White Amazon (MFR), Golden Hamster (MFR), Great Pyrenees (MFR) | **Skythecutiepie4**: Ice Cream Hermit Crab (MFR) |
-| 23:26 | **nnoixz**: Snowy Fox ×18 | **Shade2560**: Ride-A-Pet Potion ×4 |
-| 23:26 | **CS1_X**: Bat Dragon (NFR), Rainbow Maker | **sskullcandied**: Bat Dragon (FR), Bat Dragon, Frost Dragon |
-| 23:26 | **Puppylover227331**: Frosty Glow Mega Neon Paint | **Alexa183199**: Ride-A-Pet Potion |
-| 23:26 | **acciomass**: Crystal Egg ×18 | **Calabaza_5654**: Ride-A-Pet Potion |
-| 23:26 | **holaplatano21**: Candicorn (R), Ride-A-Pet Potion ×3 | **Cardenochka**: Kangaroo (FR) |
-| 23:26 | **sologatos16**: Culinary Wizard Hat | **Shizuko_Kat**: Angelic Mistletroll |
+| 23:31 | **desiredcupcakee**: Cherry-On-Top | **Lil1chka1**: Unicorn Horn, Harp Seal, Ride-A-Pet Potion ×2 |
+| 23:31 | **JasperCJ161**: Lion Cub (MFR) | **pugq33n23**: Cheetah (MFR), Alley Cat (MFR), Strawberry Shortcake Bat Dragon Backpack, Count Slothula (M) |
+| 23:31 | **qvrrvi**: Snowshoe Hare (M), Ezo Flying Squirrel (M) | **jaliskawaii**: Cherub Chipmunk (MR), Show Pony (NFR), Ride-A-Pet Potion |
+| 23:31 | **Thecupofkindness**: Great Pyrenees (MR), Flower Power Duckling (MR) | **xRayTheRavenx**: Puffer Fish (MFR) |
+| 23:31 | **haiI3yyyy**: Dragonfruit Fox (M), Unicorn Horn, Pancake Stack, Ride-A-Pet Potion | **Cinzsins**: Turtle (NFR) |
+| 23:31 | **Elmasinsano_392**: Amami Rabbit, Karate Gorilla, Therapy Dog, Pom Pom Lemming ×6 | **App1e_ju1c33**: Fly-A-Pet Potion |
+| 23:31 | **wkittenm**: Alicorn ×18 | **ziiwca**: Fly-A-Pet Potion |
+| 23:31 | **flopy231985**: Pancake Stack, Pupcicle (N) ×4 | **tonysciela**: Pupcicle (MR) |
+| 23:31 | **Isaic12335**: Leopard Shark (MFR), Catte (MFR) | **summerg6mes**: Flaming Fox (MFR) |
+| 23:31 | **ruji9010**: Cotton Candy Hat, Choccybunny Box ×8 | **xikell**: Ride-A-Pet Potion |
+| 23:31 | **darrylin_mendz**: Haetae (FR) | **deadlydebutante**: Arctic Fox (R), Strawberry Hatchlings (FR), Tilcayo (R), Pink Cat (R), Matcha Cat (R), Dango Penguins (N), Copycat ×2, Spring Bunny Hood, Crocodile (R), Aurelicorn (FR), Strawberry Hatchlings, Latte Kitsune, Tuxedo Cat (NFR), Brown Bear, Spring Bunny Nose |
+| 23:31 | **xv3mpirezZ**: Deinonychus (N) | **SpinosaurusLover4Eva**: Ride-A-Pet Potion |
+| 23:31 | **iaMatthieu1**: Arctic Fox | **dulcetise**: Fallow Deer (R), Ride-A-Pet Potion ×2, Lionfish (N), Turtle Doves |
+| 23:31 | **PrettyxDino**: Snowball Pet (MFR) | **Lda280**: Chocolate Chow-Chow (MFR) |
+| 23:31 | **abrilxd244**: Lebkuchilla | **melynagamer3**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
