@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 07:55 UTC by the scrape workflow._
+_Updated 2026-12-28 08:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 07:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 67,889 | 2026-12-28T07:55 |
-| elve | 48 | 78,013 | 2026-12-28T07:55 |
+| amvgg | 48 | 68,068 | 2026-12-28T08:01 |
+| elve | 48 | 78,071 | 2026-12-28T08:01 |
 
-## AMVGG completed trades: 237,859 total
+## AMVGG completed trades: 237,887 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 1,589 |
+| 2026-12-28 | 1,617 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 07:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:55 | **mizixzy**: Skelicorn (NR) | **pawispiwis**: Ride-A-Pet Potion |
-| 07:55 | **Xxsunflower_watherxX**: Ride-A-Pet Potion ×2 | **depoxxxx0**: Amami Rabbit (N) |
-| 07:55 | **Vampxx2449**: Frost Dragon (FR), Mini Pig, Amami Rabbit (N) | **depoxxxx0**: Crow (NFR) |
-| 07:55 | **LieuweGeerte07**: Dango Penguins ×7 | **ugl4st3phan**: Strawberry Hatchlings |
-| 07:55 | **sutclifflol**: Crystal Egg ×18 | **Harleyy12346**: Ride-A-Pet Potion |
-| 07:55 | **Kerim2010game**: Ermine, Cockroach, Kid Goat | **goldengragon9**: Ride-A-Pet Potion |
-| 07:55 | **Citadelzz**: Pig | **arik_135**: Fallow Deer (FR) |
-| 07:55 | **tryadoptme1**: Fly-A-Pet Potion | **daxalikee2001**: Santasquatch ×2, Tiny Whiskerpips, Snowshoe Hare, Gingerbread Friend, Elf Hat, Elasmosaurus |
-| 07:55 | **IxIAng3lIxI**: Ride-A-Pet Potion | **Azamiscrt**: Snowshoe Hare ×18 |
-| 07:55 | **equi4nox**: Pelican (NFR) | **kingjimmy_the16th**: Vampire Dragon (MFR) |
-| 07:45 | **xXL0TTY**: Arctic Reindeer (FR) | **kaylamicmi**: Candicorn (NFR), Dango Penguins (R), Strawberry Penguin (R), Chocolate Dutch Guinea Pig |
-| 07:45 | **Cottontail2006**: Ice Queen Mega Neon Paint | **mrmolletes528**: Blue Boohoo Mega Neon Paint |
-| 07:45 | **Merjaine**: Catte (MFR), Cattuccino (N) ×4, Choco Penguin, Clementine Owl ×2, Pain au Chat | **HiyoriTG**: Candicorn |
-| 07:45 | **zla_niedobra**: Frost Dragon (FR), Goth Shoes, Pancake Stack, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2, Beluga Whale (M) | **Sevendarkmoon**: Peppermint Penguin (MFR) |
-| 07:45 | **Dashchr**: Fly-A-Pet Potion | **agyhxttrxp3**: Lebkuchilla ×2 |
+| 08:01 | **Panci_Terbang33**: Shark Puppy (FR), Pig, Fly-A-Pet Potion | **Hamelpatel**: Candyfloss Chick (FR), Owlbear |
+| 08:01 | **DeepIn_YourSolace**: Japanese Snow Fairy (N), Pandaguin Glooptodog (N), Poodle (N), Beaver (N), Shih Tzu (N), Ms. Muffet (N), Purrowl ×2, Goldhorn (R), Teddy Bear Friend ×6, Tawny Frogmouth ×3 | **Panci_Terbang33**: Fly-A-Pet Potion |
+| 08:01 | **disorderline**: Snowshoe Hare (M), Snowy Walrus ×2, Royal Egg ×2 | **Evelina22super**: Fly-A-Pet Potion |
+| 08:01 | **pinkytedslovie**: Pomeranian (N) ×2, Yellow-Lipped Sea Krait, Ride-A-Pet Potion | **Farts_085**: Highland Cow (N) |
+| 08:01 | **Elenaasooo**: Giraffe (NFR) | **Annsjdnsnjs**: African Wild Dog (NFR), Alpaca (NFR), Giant Panda (R), Toaster Hat |
+| 08:01 | **sandrew429**: Ride-A-Pet Potion ×7 | **qwarzss**: Strawberry Penguin (R), Choco Penguin |
+| 08:01 | **Cowa_437**: Mini Pig (R), Ride-A-Pet Potion | **youlied32**: Mini Pig (FR) |
+| 08:01 | **Lilystomp_0**: Reindeer Dragon ×15 | **lordityy**: Ride-A-Pet Potion |
+| 08:01 | **Expiredsprinkles13**: Ocelot (MR) | **x_Whispy3**: Snowshoe Hare (N) ×2 |
+| 08:01 | **Iz0mi**: Nebula Snake (N), Ocelot (M), Snorgle (N), Bunny Ear Tiara | **goldengragon9**: Fly-A-Pet Potion |
+| 08:01 | **lynvela**: Cerberus (MFR), Jester Dragon (NFR), Hyena (NFR), Pupcake (MR), Strawberry Hatchlings ×2, Pirate Ghost Capuchin Monkey (R), Copycat (R), Alicorn (NFR), Jester Dragon (FR), Peachick (N) | **mezocat**: Evil Unicorn (FR) |
+| 08:01 | **12kyanni12k**: Pink Cat (NFR) | **soytradeadoraadopt**: Strawberry Hatchlings ×3 |
+| 08:01 | **Cinzsins**: Unicorn Horn ×11, Tiny Wings | **LLLLLL1283**: Frost Dragon (FR) |
+| 08:01 | **Erinmedin**: Cow (FR), Elephant (FR), Crocodile (FR), Lion (FR), Arctic Fox (FR) ×2, Pig (FR) ×6, Pig (NFR) | **lkmsdfw**: Owl (FR) |
+| 08:01 | **Ate_rheyaltaccount**: Aurelicorn ×3 | **HB_GALSAN**: Crocodile (NFR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
