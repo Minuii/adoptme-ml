@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 05:26 UTC by the scrape workflow._
+_Updated 2026-12-28 05:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 05:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 62,858 | 2026-12-28T05:26 |
-| elve | 48 | 72,235 | 2026-12-28T05:25 |
+| amvgg | 48 | 63,043 | 2026-12-28T05:31 |
+| elve | 48 | 72,286 | 2026-12-28T05:31 |
 
-## AMVGG completed trades: 237,427 total
+## AMVGG completed trades: 237,440 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 1,157 |
+| 2026-12-28 | 1,170 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 05:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:31 | **josegachataro**: Cerberus (R), Bee (FR) | **Ilovdsonics**: Pink Cat Ear Headphones |
+| 05:31 | **lovesitate293**: Phantom Dragon (MFR), Jester Dragon (MFR) ×2, Lava Dragon (MFR), Albino Monkey (NFR) | **21kStock**: Frost Dragon (FR) |
+| 05:31 | **ladybug989810**: Pet Handler Pro Certificate ×2 | **Jhonell_ROBLOX**: Banana Hat, Jeff's Nametag |
+| 05:31 | **kaywinxclub1**: Chocolate Dutch Guinea Pig (N) | **Doom145778809**: Fly-A-Pet Potion ×3 |
+| 05:31 | **jessie_6454**: Purrowl ×14 | **MISCHANYA1890**: Ride-A-Pet Potion |
+| 05:31 | **MISCHANYA1890**: Purrowl ×12 | **VGLM05**: Ride-A-Pet Potion |
+| 05:31 | **Siredkatty**: Cryptid (NFR) ×2, Cryptid (N), Cryptid (FR) | **21kStock**: Cryptid (MFR) |
+| 05:31 | **Alexasad123**: Shadow Rider, Husky Sled | **venvoker**: Unicorn (R) |
+| 05:31 | **LieuweGeerte07**: Ride-A-Pet Potion | **dianadonatlove**: Cake Friend |
+| 05:31 | **holewy75**: Snowy Cookie ×15 | **SmileyYeloow**: Ride-A-Pet Potion |
+| 05:31 | **CuentaFake_84**: Kangaroo (FR) | **dianadonatlove**: Candicorn (R), Ride-A-Pet Potion ×2, Coconut Friend (R) |
+| 05:31 | **Miap_up**: Dalmatian (R), Jekyll Hydra (FR) | **Diiboxu**: Hedgehog (FR) |
+| 05:31 | **Omar2002548**: Reindeer Dragon ×4 | **Miliana939**: Tiny Whiskerpips ×4 |
 | 05:26 | **H0LLYSHAUL**: Giraffe (FR), Parrot (FR), Evil Unicorn (FR), Candyfloss Chick (NFR), Candyfloss Chick (N), Aurora Fox (MFR), Mini Pig (NFR), Irish Water Spaniel (MFR), Dalmatian (FR), Rainbow Maker, Sugar Glider (NFR), Flamingo (NFR), Strawberry Shortcake Bat Dragon (FR), Mini Pig (FR), Monkey King (FR) | **Marilynbrandt662**: African Wild Dog (MFR) |
 | 05:26 | **ellxsu**: Bush Elephant (FR), Hare, Gaelic Fae, Snow Owl | **restfulll0ve**: Kangaroo (FR) |
-| 05:26 | **oren20050**: Strawberry Shortcake Bat Dragon, Aurelicorn | **Em7930**: Arctic Reindeer (FR) |
-| 05:26 | **makia34584**: Turtle (FR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×6 | **xikizoueh**: Cabbit (FR) |
-| 05:26 | **peachiebunniii**: Hooray ×2 | **0k_al11**: Happy Duckling |
-| 05:26 | **Xxsunflower_watherxX**: Ride-A-Pet Potion, Cocoadile (N) ×2 | **be_sabo**: Kraken (N) |
-| 05:26 | **MISCHANYA1890**: Purrowl ×12 | **Thaly_vz**: Ride-A-Pet Potion |
-| 05:26 | **platafosa**: Angelic Mistletroll (M) | **its_phu0ng10**: Ride-A-Pet Potion ×2 |
-| 05:26 | **VGLM05**: Blue Boohoo Mega Neon Paint | **expwergo**: Ride-A-Pet Potion |
-| 05:26 | **method611491**: Kangaroo (R), Siamese Cat ×2, Fairy Bat Dragon (FR), Kangaroo (FR), Copycat (N), Brown Bear (MFR), Turtle (NFR), Ride-A-Pet Potion | **1LYFIREX0**: Orchid Butterfly (NFR) |
-| 05:26 | **ZhimmyBob**: Parrot (FR) | **FaithSad18**: Siamese Cat (MFR) |
-| 05:26 | **Berryavenueslag**: Strawberry Tortle (NFR), Mini Pig (FR), Cow (FR), Snow Monkey (MR), Sugar Glider (R), Mermicorn (FR), Siamese Cat (FR), Candyfloss Chick (FR), Puptune (MFR), Vanilla Penguin (NR), Ghostly Cat (MR), Alley Cat, Little Lamb (MFR) | **Mhtrading**: Strawberry Shortcake Bat Dragon (MFR) |
-| 05:26 | **bincujuli**: Strawberry Shortcake Bat Dragon (FR), Cabbit (FR), Candicorn (NR), Turtle (FR), Crocodile (FR), Siamese Cat, Aurelicorn, Kelp Captain (N), Ride-A-Pet Potion, Fly-A-Pet Potion | **YakubisoSon**: Owl (FR) |
-| 05:26 | **Qt_niyahboo**: Chicken | **nejnuu9**: Vanilla Penguin |
-| 05:26 | **si1yya**: Strawberry Hatchlings | **flutteringtulips**: Harp Seal (NFR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
