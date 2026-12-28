@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 14:01 UTC by the scrape workflow._
+_Updated 2026-12-28 14:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 14:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 79,874 | 2026-12-28T14:01 |
-| elve | 48 | 91,779 | 2026-12-28T14:01 |
+| amvgg | 48 | 80,182 | 2026-12-28T14:11 |
+| elve | 48 | 92,360 | 2026-12-28T14:11 |
 
-## AMVGG completed trades: 239,204 total
+## AMVGG completed trades: 239,258 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 2,934 |
+| 2026-12-28 | 2,988 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 14:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:01 | **ingravved**: Holly Moth ×3, Snowy Bear ×3 | **Aggr0berlin**: Dugong |
-| 14:01 | **vryxsian**: Feesh, Capuchin Monkey ×2, Gumball Caterpillar ×3 | **uianshu**: Ride-A-Pet Potion |
-| 14:01 | **GoldCi_go**: Matcha Cat | **xXhell0kittyl0verXx6**: Cotton Candy Hat, Ice Cream Heels, Butter Knife, Easter Egg Friends, White Designer Backpack, Ride-A-Pet Potion |
-| 14:01 | **decayedgrief**: Blue Cat (N), Sushi Penguin | **hollycashy123**: Ride-A-Pet Potion |
-| 14:01 | **mewkaiso**: African Wild Dog (R) | **Baconkingonlyx_x2**: Strawberry Shortcake Bat Dragon (FR), Cabbit (FR), Sugar Glider (FR), Arctic Fox (FR) |
-| 14:01 | **rabbit0910114**: Ride-A-Pet Potion | **Bumble_b33783**: Snowy Cookie ×16 |
-| 14:01 | **ThatTh1rdPers0n**: Cow (R), Ride-A-Pet Potion, Pain au Chat | **ifartedanditstinksQ**: Cow (FR) |
-| 14:01 | **Cutewolflexi1**: Kangaroo (FR) | **starla345734**: Kangaroo (R), Snowy Bear (M), Mahi Mahi (N) |
-| 14:01 | **HiyoriTG**: Aurelicorn (N) | **Nxx_1208**: Cabbit (FR) |
-| 14:01 | **WHOISY4NAA**: Fly-A-Pet Potion ×4 | **xHaiitsAlexax**: Chihuahua (MFR) |
-| 14:01 | **Car1os_xd**: Parrot (FR) | **nhwbluelemon**: Crow (FR), Jellyfish (R), Ride-A-Pet Potion |
-| 14:01 | **THESERGIUKING**: Pain au Chat ×6 | **hania70707**: Ride-A-Pet Potion |
-| 14:01 | **graceteh1709**: Holly Moth (M) | **Aexelles**: Ride-A-Pet Potion |
-| 14:01 | **millionrose2**: Angelic Mistletroll ×18 | **Koshka_Alinka8**: Ride-A-Pet Potion |
-| 14:01 | **Mayyliiiin**: Pig (FR), Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×2 | **mariah_13x2**: Candicorn (FR) |
+| 14:11 | **AL1C3W0RLDD**: Elephant (FR) ×2, Elephant (R), Albino Monkey (FR), Candicorn (FR), Kangaroo (FR), Pig (FR) ×3, Crocodile (FR), Pelican (FR), Pig, Arctic Fox (R) | **cannotaffordme**: Owl (FR) |
+| 14:11 | **jm_xyq**: Cow (FR), Turtle (FR) | **Flydershaa**: Dalmatian (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 14:11 | **5EurInBankAcc**: Fairy Bat Dragon (FR) | **ilonka_128**: Unicorn Horn |
+| 14:11 | **Anwwzd**: Ginger Cat (N), Buffalo (NR), Otter (NR) | **xoxsasha0**: Ride-A-Pet Potion |
+| 14:11 | **AL1C3W0RLDD**: Cow (FR) ×4, Cow (R) ×2, Cow (NFR), Turtle (NFR), Kangaroo (NFR), Ride-A-Pet Potion | **V1RTU3LL0**: Giraffe (FR) |
+| 14:11 | **micca_0996**: Ride-A-Pet Potion | **super_dishik**: Unicorn |
+| 14:11 | **123zik13**: Sugar Glider (FR), Fly-A-Pet Potion | **tabanhhghsbsjd**: Cow (FR) |
+| 14:11 | **asteryynn**: Ride-A-Pet Potion ×3 | **jboonw**: Griffin (F), Guardian Lion (R), Robo Dog (FR), Robo Dog (R) |
+| 14:11 | **Gettingrich93**: Fly-A-Pet Potion | **daxalikee2001**: Admin Abuse Egg ×12, Ride-A-Pet Potion, Poodle (N), Taco |
+| 14:11 | **Cloudyxkangaroo**: Chocolate Dutch Guinea Pig (MFR), Strawberry Shortcake Bat Dragon (FR) | **pokoy_pokoy**: Arctic Fox (MFR) |
+| 14:11 | **kuyang_gabut**: Cabbit (FR), Fly-A-Pet Potion | **optzqas**: Strawberry Shortcake Bat Dragon (FR) |
+| 14:11 | **Cinzsins**: Unicorn Horn ×11 | **Guest2000_1**: Frost Dragon (FR) |
+| 14:11 | **yln11111**: Crow (FR) | **Lulabelle045**: Strawberry Shortcake Bat Dragon, Kangaroo (NFR), Cow (FR), Cow (R), Strawberry Hatchlings, 2D Doggy |
+| 14:11 | **PrincessA1496**: Reindeer Dragon ×15 | **BabyUnicornSlayTheFu**: Ride-A-Pet Potion |
+| 14:11 | **I_KermitDEATH**: Arctic Fox (FR), Arctic Fox | **xXDestroyerCatXx**: White Sand Dollar (MFR), Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
