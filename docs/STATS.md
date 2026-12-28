@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 23:16 UTC by the scrape workflow._
+_Updated 2026-12-28 23:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 23:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 99,642 | 2026-12-28T23:15 |
-| elve | 48 | 114,369 | 2026-12-28T23:16 |
+| amvgg | 48 | 99,976 | 2026-12-28T23:26 |
+| elve | 48 | 114,856 | 2026-12-28T23:25 |
 
-## AMVGG completed trades: 242,180 total
+## AMVGG completed trades: 242,228 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 5,910 |
+| 2026-12-28 | 5,958 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 23:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:11 | **OffisalUwU**: Zombie Buffalo (R) | **Drxppypxmps**: Fly-A-Pet Potion ×3 |
-| 23:11 | **LaChina0146**: Deinonychus (R) | **lrayrayl22**: Burger Bear |
-| 23:11 | **grianpogi123**: Reindeer Dragon ×12 | **Hn_nahX**: Ride-A-Pet Potion |
-| 23:11 | **Almaz28974**: Reindeer Dragon (N), Little Lamb (N), Gumball Caterpillar (N), Ribbon Seal (N), Toucan (N) | **Pumpkinnxdd**: Ride-A-Pet Potion |
-| 23:11 | **8qgdiw9**: Reindeer Dragon ×12, Cracked Egg | **morgen67svo**: Ride-A-Pet Potion |
-| 23:06 | **Gamerqueen1255**: Rain Cloud Hat, Tiny Wings | **jobenroy123456**: Dragonfruit Fox (MFR) |
-| 23:06 | **dannysniche**: Frost Dragon (MFR), Halloween White Ghost Dragon (FR) | **Ebonyaqt**: Balloon Unicorn (NFR), Alpaca (MFR), Rainbow Maker ×2, 2022 Birthday Cake ×2, Unicorn Horn ×2, 2022 Birthday Cupcake Shoes, Rain Cloud Hat |
-| 23:06 | **saturnsvheart**: Unicorn (MFR), Boohoo (M), Kirin (MFR) | **ise_0889**: Jester Dragon (N) |
-| 23:06 | **ameyyass**: Santasquatch ×6 | **Drxppypxmps**: Ride-A-Pet Potion |
-| 23:06 | **linytaaaaa5aa**: Ride-A-Pet Potion, Golden Bone, Southeast Asia Egg | **Nik6329c**: Fly-A-Pet Potion |
-| 23:06 | **ponchik_56017**: Unicorn | **ImScared7690**: Lebkuchilla |
-| 23:06 | **nardoii**: Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Turtle (FR), Fairy Bat Dragon, Dango Penguins (M), Kangaroo, Arctic Fox (R), Strawberry Hatchlings, Cupid Dragon (FR) | **Marilynbrandt662**: Irish Water Spaniel (MFR), Crocodile (MFR) |
-| 23:06 | **bananajoc00**: Pancake Stack ×2, Summer Straw Hat, Retired Egg ×9 | **alwayslittt247**: Astronaut Gorilla (NR) |
-| 23:06 | **nnoixz**: Snowy Fox ×10 | **Burnin_Nick**: Ride-A-Pet Potion ×2 |
-| 23:06 | **PH_dylan2**: Angelic Mistletroll ×18 | **Burnin_Nick**: Ride-A-Pet Potion |
+| 23:26 | **ldfeeode**: Bat Dragon (MFR), Bat Dragon (FR) | **Noahisthebestaltx**: Bat Dragon (M) |
+| 23:26 | **tjwjjjej1**: Strawberry Hatchlings (R) | **Mimisette**: Happy Duckling (MFR), Panda (NFR) |
+| 23:26 | **hwan8915**: Squid, Snow Puma (N), Ginger Cat (N), Black-Footed Ferret (N), Three Blind Mice | **W1nged_pearl134**: Ride-A-Pet Potion |
+| 23:26 | **xxxarix20**: Dalmatian (R), Munchkin Cat (NFR) | **givinguponroblox**: Copycat (MFR) |
+| 23:26 | **Eldrian06**: Aurelicorn (F) | **ol9fg**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×2 |
+| 23:26 | **xxxarix20**: Dalmatian, Munchkin Cat (NFR) | **Emma_playzls**: Munchkin Cat (MFR) |
+| 23:26 | **Aplicator312**: Haetae (FR), Mini Pig (FR) | **herfinalvow**: Balloon Unicorn (FR) |
+| 23:26 | **addmymain_onprofile**: Crystal Egg ×18 | **Ashandkia53**: Ride-A-Pet Potion |
+| 23:26 | **lolojojo10o**: White Amazon (MFR), Golden Hamster (MFR), Great Pyrenees (MFR) | **Skythecutiepie4**: Ice Cream Hermit Crab (MFR) |
+| 23:26 | **nnoixz**: Snowy Fox ×18 | **Shade2560**: Ride-A-Pet Potion ×4 |
+| 23:26 | **CS1_X**: Bat Dragon (NFR), Rainbow Maker | **sskullcandied**: Bat Dragon (FR), Bat Dragon, Frost Dragon |
+| 23:26 | **Puppylover227331**: Frosty Glow Mega Neon Paint | **Alexa183199**: Ride-A-Pet Potion |
+| 23:26 | **acciomass**: Crystal Egg ×18 | **Calabaza_5654**: Ride-A-Pet Potion |
+| 23:26 | **holaplatano21**: Candicorn (R), Ride-A-Pet Potion ×3 | **Cardenochka**: Kangaroo (FR) |
+| 23:26 | **sologatos16**: Culinary Wizard Hat | **Shizuko_Kat**: Angelic Mistletroll |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
