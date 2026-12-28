@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 08:26 UTC by the scrape workflow._
+_Updated 2026-12-28 08:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 08:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 68,916 | 2026-12-28T08:26 |
-| elve | 48 | 79,027 | 2026-12-28T08:25 |
+| amvgg | 48 | 69,069 | 2026-12-28T08:30 |
+| elve | 48 | 79,068 | 2026-12-28T08:31 |
 
-## AMVGG completed trades: 237,946 total
+## AMVGG completed trades: 237,976 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 1,676 |
+| 2026-12-28 | 1,706 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 08:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:26 | **Arisa5t**: Aurelicorn (FR), Aurelicorn ×3 | **HyPeR_YT135**: Chocolate Chip Bat Dragon (FR) |
-| 08:21 | **nushido02**: Ride-A-Pet Potion ×5 | **Firevun213**: Silverback Gorilla (FR) |
-| 08:21 | **R0tt1ng_4Yu**: Fly-A-Pet Potion | **TreintaFleur**: Ride-A-Pet Potion ×2 |
-| 08:21 | **eulien_37**: Ride-A-Pet Potion | **5gn6tfl**: Angelic Mistletroll ×18 |
-| 08:21 | **AdorbsxMadzxx**: Alpaca (FR), Munchkin Cat | **Dyra_228050**: Hare (MFR) |
-| 08:21 | **lavruswa1**: Harp Seal (MFR) | **Dyra_228050**: Bush Elephant (FR), Ram (NR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 08:21 | **pmpjmg1**: Hare, Crystal Egg ×8 | **Dyra_228050**: Ride-A-Pet Potion, Leviathan |
-| 08:21 | **kosemxaep**: Candy Cane Snail (R) | **harukk1111**:  |
-| 08:21 | **eliycara**: Ride-A-Pet Potion, Icey Aura | **MISCHANYA1890**: Purrowl ×16 |
-| 08:21 | **Alissa_lovely90**: Aurelicorn, Spring Bunny Nose, Ranger Beaver | **XxZoomWolfBanexX**: Moose Calf (NFR) |
-| 08:21 | **jpcrack2858**: Kangaroo (MFR) | **CalixsAltgaming**: Chocolate Chip Bat Dragon (FR), Cerberus (MFR), Arctic Fox, Polar Bear, Ride-A-Pet Potion ×2 |
-| 08:21 | **ALTAMERANO10**: Sasquatch (M), Ride-A-Pet Potion ×6 | **Sxnny_Kylie**: Strawberry Hatchlings |
-| 08:21 | **Xx_Alex1046**: Unicorn (MR) | **hiimeeeelenaa**: Angelic Mistletroll (MFR), Holly Moth (MFR), Pet Handler Pro Certificate |
-| 08:21 | **00iAngell**: White Chef Hat, Eaten Donut, Unfortunate Eyelashes | **Harleyy12346**: Ride-A-Pet Potion |
-| 08:21 | **happy_lollipop902**: Field Mouse (NR), Arctic Fox, Pink Cat, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **puppiiieeebf**: Alpaca |
+| 08:30 | **Lilystomp_0**: Reindeer Dragon ×15 | **cliuic**: Ride-A-Pet Potion |
+| 08:30 | **kirstenaraha**: Bandicoot (NFR) | **gxxuxucuc**: Ride-A-Pet Potion |
+| 08:30 | **Jstnxs_Halloween**: Pet Handler Pro Certificate, Oakee (M) | **CadenChallenges**: Ride-A-Pet Potion ×2 |
+| 08:30 | **CheesecakeLifestyle**: Rainbow Maker, Arctic Fox (FR) | **Nakv11**: Mini Pig (FR), Cow (FR), Ride-A-Pet Potion |
+| 08:30 | **l1lvcss**: Giant Panda (FR) | **Sunset_Honeyz**: Giant Panda (R), Ride-A-Pet Potion |
+| 08:30 | **Vol4ica77**: Copycat (MFR), Strawberry Hatchlings ×3 | **Feni_doberkon**: Strawberry Shortcake Bat Dragon (NFR) |
+| 08:30 | **Tree092109**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **KotMonster7**: Arctic Fox |
+| 08:30 | **ContentOtter9075**: Sushi Penguin (MFR), Yeti (MFR), Blue Ringed Octopus (MR), Fly-A-Pet Potion, Ride-A-Pet Potion | **tory17190**: Alley Cat (MFR) |
+| 08:30 | **pifi6667**: Yeti (MFR), Happy Duckling (MFR), White Sand Dollar (MFR), Chef Gorilla (MFR), Flaming Fox (MFR) | **bloodjed**: Lion Cub (MFR) |
+| 08:30 | **Robinesmino**: Angelic Mistletroll (N) ×3 | **bxkznzbxj**: Ride-A-Pet Potion |
+| 08:30 | **Ashiveii**: Strawberry Shortcake Bat Dragon (NFR), Monkey King (NFR), Amethyst Penguin, Copycat (R), Many Mackerel | **Diec19Nuevec**: Frost Dragon (FR) |
+| 08:30 | **Panci_Terbang33**: Candyfloss Chick (FR), Ride-A-Pet Potion ×2 | **Wgirl_IG**: Fairy Bat Dragon (FR) |
+| 08:30 | **scyo_lysc**: Strawberry Hatchlings (FR), Jester Dragon (FR), Dragonfruit Fox, Chihuahua (N), Butter Knife, Cotton Candy Hat, White Chef Hat, Puppeteer Hand, Ezo Flying Squirrel (N), Eggnog Dog, Pupcicle | **Diec19Nuevec**: Candicorn (FR) |
+| 08:30 | **Lovley_000**: Lebkuchilla (N) | **xiixii270**: Lebkuchilla ×4, Ezo Flying Squirrel ×4 |
+| 08:30 | **mizixzy**: Swan, Reindeer Dragon ×4 | **svetap112233**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
