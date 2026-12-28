@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 05:01 UTC by the scrape workflow._
+_Updated 2026-12-28 05:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 05:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 61,932 | 2026-12-28T05:01 |
-| elve | 48 | 71,166 | 2026-12-28T05:01 |
+| amvgg | 48 | 62,311 | 2026-12-28T05:11 |
+| elve | 48 | 71,667 | 2026-12-28T05:10 |
 
-## AMVGG completed trades: 237,339 total
+## AMVGG completed trades: 237,388 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 1,069 |
+| 2026-12-28 | 1,118 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 05:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:01 | **modelosbuildyourdin**: Crow (FR) | **Star_skyee10**: Hedgehog, Cow (R), Turtle (FR), Flamingo (FR) |
-| 05:01 | **510478**: Tiny Wings ×2 | **1Thebigbossboy**: Unicorn Horn |
-| 05:01 | **vanteluvstaee**: Human Feet Shoes, Frostbite Bear and Cub Animated Sticker, African Painted Dog Sticker, Eaten Donut | **Miner_Void20083**: Ride-A-Pet Potion |
-| 05:01 | **add_itspartytime097**: Angelic Mistletroll ×18 | **AXOLOTLLOVE2012**: Fly-A-Pet Potion |
-| 05:01 | **wavehrt**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **itskayeeee**: Munchkin Cat (R) |
-| 05:01 | **At_lux**: Aurelicorn, Sakura Spirit (FR) | **Vixinnty**: Dire Wolf (MR), Shiver Wolf (MR) |
-| 05:01 | **PrincessA1496**: Ride-A-Pet Potion ×5 | **Paipapaprapaa**: Aussie Egg |
-| 05:01 | **MarilynBrandt953**: Pelican (MFR), Alpaca (MFR), Owlbear (MFR), Sugar Glider (FR), Halo, Rain Cloud Hat | **Marilynbrandt662**: Crow (MFR) |
-| 04:55 | **Azamiscrt**: Angelic Mistletroll ×18 | **BasicWeather**: Ride-A-Pet Potion |
-| 04:51 | **har_uuk**: Angelic Mistletroll ×14 | **sskulxz**: Ride-A-Pet Potion |
-| 04:51 | **its_ShielaOmgCoOL**: Sugar Glider (R) | **CAXAROK2015052**: Snow Monkey (MFR) |
-| 04:51 | **AlianaRosees**: Sushi Penguin, Cattuccino ×2, Chihuahua ×2 | **xXcupcake012009**: Angelic Mistletroll ×18 |
-| 04:51 | **chunlihasora**: Shadow Dragon (FR), Evil Unicorn (FR) ×2, Diamond Butterfly, Kangaroo (R), Tilcayo | **Marilynbrandt662**: Crow (NFR), Owl (NFR) |
-| 04:51 | **mxrshhll**: Strawberry Hatchlings, Shiver Wolf (MR), Pain au Chat, Evil Basilisk, Indian Flying Fox, Hamster | **lola_winterstt**: Candicorn (R) |
-| 04:51 | **ADOPTME_amvg**: Parrot (NFR), Cow (FR) | **IIzmemories**: Crow (NFR), Black Macaque (MFR) |
+| 05:11 | **qpqpqpioooo**: Goose (NR) | **Joelzoz**: Blazing Lion (FR) |
+| 05:11 | **mia123alic**: Chihuahua | **aliencatzzzz**: Snowy Cookie ×2 |
+| 05:11 | **yjfdhchd**: Ermine (MR) | **ysabelagulay**: Owlbear |
+| 05:11 | **xXcupcake012009**: Snow Globe Box ×14 | **MAGIC_player14**: Halloween Chick Box, Orangutan (N) |
+| 05:11 | **softlyakira**: Strawberry Hatchlings, Flaming Fox | **jokemareirm56**: Strawberry Hatchlings (FR) |
+| 05:11 | **iloveadoptm547**: Strawberry Shortcake Bat Dragon (NFR) | **Its0bvsteph**: Snow Monkey (MFR), 2022 Birthday Party Horn, Siamese Cat, Moon Rabbit (MFR), Cake Friend (MFR) |
+| 05:11 | **Cluvdi4**: Ride-A-Pet Potion | **clalouetciedh**: Ezo Flying Squirrel ×16 |
+| 05:11 | **deathhrosee**: Turtle (NFR), Fairy Bat Dragon (NFR), Fly-A-Pet Potion ×2, Dango Penguins, Blue Ringed Octopus, Nautilus | **Its0bvsteph**: Lava Dragon (MFR), Rose Dragon (MFR) |
+| 05:11 | **wolf20302035**: Mule (MFR) | **vxn_ny**: Turtle (FR) |
+| 05:11 | **PandaL0St0rmyV**: Fallow Deer (R) | **akeks_74**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×3 |
+| 05:11 | **BadRedPhoenix**: Arctic Fox | **scooterkidamy**: Strawberry Hatchlings (FR), Ride-A-Pet Potion |
+| 05:11 | **Yukitooo123**: Purrowl (N) | **Thewhitedove_doggy12**: Purrowl ×5 |
+| 05:11 | **xlilbeaunny**: Bobageist (N), Lunar Tiger (NF) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 05:11 | **Marilynbrandt662**: African Wild Dog (FR) ×2, Albino Monkey (FR), Ride-A-Pet Potion | **nicole282758**: Frost Dragon (FR) |
+| 05:11 | **vanteluvstaee**: Gecko (M), Santa Hat, Ride-A-Pet Potion, Golden Lettuce | **bubblerap1238**: Toaster Hat |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
