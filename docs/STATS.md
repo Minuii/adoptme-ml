@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 04:41 UTC by the scrape workflow._
+_Updated 2026-12-28 04:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 04:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 61,206 | 2026-12-28T04:41 |
-| elve | 48 | 70,493 | 2026-12-28T04:40 |
+| amvgg | 48 | 61,376 | 2026-12-28T04:45 |
+| elve | 48 | 70,502 | 2026-12-28T04:46 |
 
-## AMVGG completed trades: 237,294 total
+## AMVGG completed trades: 237,312 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 1,024 |
+| 2026-12-28 | 1,042 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 04:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:41 | **xXcupcake012009**: Snow Leopard (NR) | **belindaguo25**: Panda, Unicorn |
-| 04:41 | **mewklekittys**: Kitty Bat, King Bee | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 04:41 | **Alyna20003**: Pet Handler Pro Certificate | **qstnv1i**: Ezo Flying Squirrel (M) |
-| 04:41 | **qstnv1i**: Count Slothula ×3 | **syzreenn**: Ride-A-Pet Potion |
-| 04:41 | **sooyaa_chae**: Cryptid (FR), Cryptid (R), Owlbear (MFR), Pet Handler Pro Certificate | **Lewraynzz**: Owl (FR), Dalmatian (FR), Lebkuchilla |
-| 04:41 | **chxlsea_rubino**: Ride-A-Pet Potion ×6 | **Sansyhot**: Unicorn (NFR) |
-| 04:41 | **LaLolanda374**: Tio De Nadal (R) | **TradewithSR**: Gemstone Egg ×18 |
-| 04:41 | **Callme_Mary45**: Leopard Cat (M) | **Sawaydaog**: Burning Bunny (M) |
-| 04:36 | **KikinLuvvv**: Emperor Gorilla (NR) | **Xdragons_layerX**: Strawberry Hatchlings (NFR) |
-| 04:36 | **Bailey4471**: Bolt (N), Castle Hermit Crab, Black Dog, Cracked Egg, Retired Egg ×4, S'mores Raccoon | **cutesyluupaws**: Stray Cat Dragon (M) |
-| 04:36 | **jhojanpro14**: Turtle (FR), Frost Fury (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **00099hh1**: Cow (FR) |
-| 04:36 | **RobloxRules_890**: Golden King Penguin (R) | **xXcupcake012009**: Snow Globe Box ×18 |
-| 04:36 | **Kipperlekangaroo**: Ride-A-Pet Potion | **frankiex804**: Reindeer Dragon ×15 |
-| 04:36 | **chxlsea_rubino**: Ride-A-Pet Potion ×6 | **Enotik111444**: Unicorn (NFR) |
-| 04:36 | **Noob_saber000**: Irish Water Spaniel (MFR), Bush Elephant, Matcha Cat | **malaikaiscute1**: Lion Cub (MFR), Alley Cat (MFR) |
+| 04:45 | **DontCallMe2nd**: Tarsier (N), Gemstone Egg | **HahaTigrica**: Fly-A-Pet Potion |
+| 04:45 | **bruh_itslucyy**: Goose (MFR) | **evokefairy**: Siamese Cat (MFR), Munchkin Cat (MFR), Alley Cat (MFR), 2022 Birthday Party Horn, Strawberry Tortle |
+| 04:45 | **vlxxpire**: Werewolf (MFR), Phantom Dragon (MFR), Copycat (MFR) | **Marilynbrandt662**: Pink Cat (MFR), Flash Weasel (MFR), Christmas Pudding Pup (MFR), Hare (MFR), Unicorn Horn, Spring Bunny Hood ×2, Clover Cow (M) |
+| 04:45 | **kaywinxclub1**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion | **M_oonLuv**: Candicorn (FR) |
+| 04:45 | **Baddiesking8**: Aurelicorn | **foramvggonlyy**: Count Slothula (MFR) |
+| 04:45 | **hello_oliya**: Goose | **tiffanyayayay**: Cow (R), Werewolf |
+| 04:45 | **harina700000**: Turtle (NFR), Ride-A-Pet Potion ×2 | **bassie123284**: Turtle (FR) ×2 |
+| 04:45 | **Sakura_haruno10928**: Toaster Hat | **flufflyyxiaaa**: Ride-A-Pet Potion ×10 |
+| 04:45 | **ukekieran**: Arctic Fox | **chxrrq**: Aurelicorn |
+| 04:45 | **Zombie_8803**: African Wild Dog (FR), Spring Bunny Hood, Pancake Stack, Ice Cream Cone Hat, Pet Handler Pro Certificate | **jaxtayon**: Giant Panda (FR) |
+| 04:45 | **DontCallMe2nd**: Gemstone Egg ×2 | **ivancornejo_fan011**: Ride-A-Pet Potion |
+| 04:45 | **obv1camyy**: Cabbit (R) | **4lluixa**: Unicorn Horn, Arctic Fox (R), Fly-A-Pet Potion ×3, Bunny Swirl, Ride-A-Pet Potion ×2, Chocolate Dutch Guinea Pig |
+| 04:45 | **ll5AZ**: Snowy Fox, Dragon ×2, Pangolin (N) ×2 | **KATIE_30566**: Ride-A-Pet Potion |
+| 04:45 | **Marilynbrandt662**: Cow (FR) ×3, Cow (R), Candyfloss Chick (FR), Candyfloss Chick (R), Turtle (FR) ×2, Turtle (R), Lion (R) | **YANSKIEWORLDWIDE**: Frost Dragon (FR) |
+| 04:45 | **fox997130**: Golden Lettuce | **bunnilvq**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
