@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 03:56 UTC by the scrape workflow._
+_Updated 2026-12-28 04:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 03:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 59,647 | 2026-12-28T03:56 |
-| elve | 48 | 68,813 | 2026-12-28T03:55 |
+| amvgg | 48 | 59,846 | 2026-12-28T04:01 |
+| elve | 48 | 68,850 | 2026-12-28T04:01 |
 
-## AMVGG completed trades: 237,160 total
+## AMVGG completed trades: 237,173 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 890 |
+| 2026-12-28 | 903 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 03:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:01 | **FACTYOU_55**: Snowy Cookie ×18 | **Hippo_meow67**: Fly-A-Pet Potion |
+| 04:01 | **ADMBlazingLion2**: Lion (FR) | **juan66670**: Ride-A-Pet Potion ×16 |
+| 04:01 | **chungusbrayan**: Groundhog | **CuentaFake_84**: Pet Handler Pro Certificate ×2 |
+| 04:01 | **TMDung20**: Ride-A-Pet Potion | **agyhxttrxp3**: Chocolate Dutch Guinea Pig |
+| 04:01 | **roronoazoro1gg**: Copycat ×5 | **woglyh**: Undead Jousting Horse |
+| 04:01 | **Valerie_12342**: Ride-A-Pet Potion ×4 | **PATITODeChill1234**: Aurora Fox (FR) |
+| 04:01 | **alexlee1595121**: Tiny Wings | **koeinaway1**: 2022 Birthday Confetti Cannon |
+| 04:01 | **tourabali14**: Tuxedo Cat | **xXcupcake012009**: Snow Globe Box ×18 |
+| 04:01 | **l3vvby**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×10 | **adoptmegolden93**: Munchkin Cat |
+| 04:01 | **qwertyy_xx01**: Ride-A-Pet Potion, Purple Heart Glasses | **agyhxttrxp3**: Chocolate Dutch Guinea Pig |
+| 04:01 | **itsplanetTWB**: Ride-A-Pet Potion ×9, Mighty Haetyphoon Animated Sticker | **Not_Pinky128**: Aurelicorn |
+| 04:01 | **FACTYOU_55**: Snowy Cookie ×14 | **sarahtalksstuff**: Ride-A-Pet Potion |
+| 04:01 | **eimrk55**: Admin Abuse Egg | **nidakaw123**: Retired Egg |
 | 03:56 | **histroniaa**: Ride-A-Pet Potion | **Matthewbl09**: Dylan, Halloween White Skull Hat |
 | 03:56 | **bvyarr**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion, Candy Hare, Lebkuchilla, Unicorn, Great Pyrenees | **shinejing**: Shark Puppy |
-| 03:56 | **Ate_rheyaltaccount**: Peachick (MR), Clover Cow (M), Velocirooster, Purrowl (N) | **XOBVSJAZIONX**: Aurelicorn |
-| 03:56 | **Samira_pro10**: Pretty Please Snowball Sticker | **Lemonz_Die**: Mighty Haetyphoon Animated Sticker |
-| 03:56 | **Catcatanda99**: Round Fallow Deer Sticker, Cow Loves This Sticker | **Lemonz_Die**: Mighty Haetyphoon Animated Sticker |
-| 03:51 | **Shxlliiee**: Kangaroo (FR) | **fofafofalindinha123**: Werewolf (FR), Chocolate Dutch Guinea Pig (NFR), Ride-A-Pet Potion |
-| 03:51 | **wkittenm**: Alicorn ×9 | **tory17190**: Ride-A-Pet Potion |
-| 03:51 | **Inkstarcommet_sunny**: Orange Neon Snowboard, Australian Kelpie (NR) | **AvokadoJFKfanat**: Teddy Skele |
-| 03:51 | **Stormcutter1221**: Owl (FR), Evil Unicorn (FR), Kangaroo (R) | **Dihg1tal**: Parrot (NFR) |
-| 03:51 | **dhusjsbshdhsj**: Ride-A-Pet Potion ×2 | **lowkeykylax**: Harp Seal (R) |
-| 03:51 | **Plasmaember27**: Evil Unicorn (MFR), Evil Unicorn (FR), Giraffe (FR), Frost Dragon (FR) ×4, Kangaroo (FR), 2022 Birthday Party Hat, 2022 Birthday Party Horn, 2022 Birthday Confetti Cannon, Copycat (NFR), Strawberry Hatchlings (MFR), Pelican (FR), 2022 Birthday Cupcake Shoes | **cazzy123abc**: Panda Cap |
-| 03:51 | **VIIIYXZ**: Hot Doggo (MFR), Flamingo (MFR), Purple Butterfly (MFR) | **pushenn112**: Caterpillar (MFR), Albino Monkey (MFR), Goat (MFR), Nessie (MFR), Arctic Dusk Dragon (MFR), Peppermint Penguin (R), 2022 Birthday Cupcake Shoes |
-| 03:51 | **Snakeattake123**: Ride-A-Pet Potion, Pupcicle, Ant | **m_uf1n**: Rosy Maple Moth (N), 2026 Birthday Butterfly (N) |
-| 03:51 | **TrvstedEmX**: Pain au Chat ×11 | **luhuzivertical55**: Fly-A-Pet Potion |
-| 03:51 | **FranzKianGeducos10**: Cabbit (R) | **Adoptmecrazy040**: Strawberry Hatchlings (N), Chocolate Dutch Guinea Pig (N), Ghost Dog (NFR), Reindeer Dragon (M) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
