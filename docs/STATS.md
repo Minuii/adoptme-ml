@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 20:01 UTC by the scrape workflow._
+_Updated 2026-12-28 20:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 20:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 92,840 | 2026-12-28T20:01 |
-| elve | 48 | 106,701 | 2026-12-28T20:01 |
+| amvgg | 48 | 93,228 | 2026-12-28T20:11 |
+| elve | 48 | 107,316 | 2026-12-28T20:10 |
 
-## AMVGG completed trades: 241,190 total
+## AMVGG completed trades: 241,256 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 4,920 |
+| 2026-12-28 | 4,986 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 20:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:01 | **Nikolka5290**: Grave Owl, Count Slothula, Momma Moose ×2, King Penguin ×2, Ringmaster Gibbon | **Sdcijbsj**: Ride-A-Pet Potion |
-| 20:01 | **Ddwkfmr**: Pudding Cat (N), Flaming Zebra (R) | **MapleLull**: Fly-A-Pet Potion |
-| 20:01 | **sunny_kate8**: Holly Moth (M) | **natikajsand**: Ride-A-Pet Potion |
-| 20:01 | **loafactory**: Unicorn Horn, Toaster Hat | **JasperCJ161**: Apple Owl (MFR), Happy Duckling (MFR) |
-| 20:01 | **FrostyLife8382**: Rain Cloud Hat | **sleepy_s0ren**: Ride-A-Pet Potion ×16 |
-| 20:01 | **caxarok_matilda**: Ancient Dragon ×2, Diamond Dragon, Irish Elk (R) | **Gentelman_winter**: Ride-A-Pet Potion |
-| 20:01 | **XxLalu24xX**: Tiny Wings | **H0LLYSHAUL**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
-| 20:01 | **Itsdouh**: Spring Bunny Feet, Spring Bunny Nose | **ruivabelaaj**: Ride-A-Pet Potion ×4 |
-| 20:01 | **bounddbyyribbonss**: Show Pony (M) | **Khyruii**: Fresh Seafoam Mega Neon Paint |
-| 20:01 | **itsGabriel_lucky682**: Snowy Cookie ×16 | **JuJu200LoL10**: Ride-A-Pet Potion |
-| 20:01 | **hollywoodwow1**: Frostbite Bear (MFR) ×2 | **khloe1234_xcuteangel**: Orchid Butterfly (NFR) |
-| 20:01 | **imdaagoatt123**: Strawberry Hatchlings (FR), Strawberry Hatchlings ×3, Fly-A-Pet Potion | **xxxmystical_vibezxxx**: Strawberry Hatchlings (NFR) |
-| 20:01 | **nacvaikok**: Ride-A-Pet Potion ×2, Aurora Fox, Cerberus (NFR) | **xx_bo0x**: Pig (FR) |
-| 20:01 | **Fubukingss**: Ride-A-Pet Potion | **iiiPinkyBlossomx**: Crystal Egg ×18 |
-| 20:01 | **Markopolisen9**: Owlbear (MFR), Dango Penguins (MFR), Alley Cat (MFR), Gaelic Fae (MFR), Turtle (MFR), Jester Dragon (MFR), Lion Cub (MFR), Christmas Pudding Pup (MFR), Ice Cream Cone Hat | **pr6ttyisntpretty**: Blue Dog (MFR) ×2, Albino Monkey (MFR) |
+| 20:11 | **a_7qx**: Giraffe (NFR), Cow (FR), Turtle (FR) | **j4sp3r101**: Bat Dragon (FR) |
+| 20:11 | **j4sp3r101**: Hedgehog (FR), Arctic Reindeer (FR), 2022 Birthday Cake | **Cutepatate088**: Strawberry Hatchlings (MFR) |
+| 20:11 | **silvergrillx**: Lion Cub (MFR), Clockwork Mouse (N) | **2yzkk**: Cabbit (NFR) |
+| 20:11 | **grianpogi123**: Reindeer Dragon ×14 | **JuJu200LoL10**: Ride-A-Pet Potion |
+| 20:11 | **gimanhii**: Mermicorn (FR) ×2, Candicorn, Copycat (FR) | **doraatje122**: Mermicorn (NFR) |
+| 20:11 | **Lda280**: Fly-A-Pet Potion ×2 | **Siren_AriaBlaze**: Super Saru (NFR) |
+| 20:11 | **Oliviakitti3003**: Fallow Deer | **atarashi_GAKKOU1**: Goat, Mule |
+| 20:11 | **KBAC_KOLA0**: Ride-A-Pet Potion ×3 | **fall_bean1**: Alley Cat, Amami Rabbit (R) |
+| 20:11 | **caxarberdok**: Cattuccino (M) | **Monyrgarci**: Alley Cat |
+| 20:11 | **Lycoris_Achlys**: Aurelicorn | **SANTA0603**: Ride-A-Pet Potion ×10 |
+| 20:11 | **YunjinSweetCandy**: Gingerbread Reindeer, Toy Poodle ×2 | **Jorge4985**: Catte |
+| 20:11 | **nardoii**: Turtle (FR), Elephant (FR), Strawberry Hatchlings, Strawberry Penguin (R), Frost Fury (FR), Frost Fury (R), Dango Penguins (NR) | **XxPastelliox**: Owlbear (MFR) |
+| 20:11 | **YrzTrulyRaphi**: African Wild Dog (FR), Alpaca (NFR), Fly-A-Pet Potion, Cheetah | **kaylamicmi**: Bush Elephant (MFR), Arctic Fox (MFR) |
+| 20:11 | **Al3xisplays_123**: Siamese Cat (R), Lebkuchilla, Ermine, Mongoose | **p1rcze**: Siamese Cat (FR) |
+| 20:11 | **Random_AItx**: Hot Doggo (FR) | **lovelydove480**: Turtle (FR), Munchkin Cat (FR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
