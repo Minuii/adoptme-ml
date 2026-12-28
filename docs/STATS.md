@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 01:41 UTC by the scrape workflow._
+_Updated 2026-12-28 01:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 01:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 54,712 | 2026-12-28T01:41 |
-| elve | 48 | 63,345 | 2026-12-28T01:40 |
+| amvgg | 48 | 54,916 | 2026-12-28T01:45 |
+| elve | 48 | 63,373 | 2026-12-28T01:45 |
 
-## AMVGG completed trades: 236,666 total
+## AMVGG completed trades: 236,690 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 396 |
+| 2026-12-28 | 420 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 01:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:41 | **givinguponroblox**: Cabbit (FR), Cabbit (R) | **desiredcupcakee**: Copycat (MFR) |
-| 01:41 | **IoveEU**: Retired Egg ×10 | **lasfurrauwu**: Water Moon Bear |
-| 01:41 | **SafiyaKwt**: Lebkuchilla (N), Pom Pom Lemming (M) | **SELVIS2027**: Harp Seal (N) |
-| 01:41 | **itsByte_hunter73**: Evil Unicorn (FR), Ride-A-Pet Potion | **Kozumory**: Strawberry Shortcake Bat Dragon (NFR) |
-| 01:41 | **TwinShazy**: Electric Hornet (M), Fire Foal (M), Wrapped Doll, Gemstone Egg, King Penguin (FR) | **XxBalcombexX**: Jester Dragon |
-| 01:41 | **pollosmvg3**: Canadian Goose (MR), Irish Water Spaniel (R), Skunk (MR) | **Bunex_bun683**: Candicorn (FR) |
-| 01:41 | **deadlylifty**: Snowy Cookie ×18 | **SAYGEDONTCAREE**: Dragonfruit Fox |
-| 01:41 | **Pxstell_Starz**: Tiny Wings ×2 | **Callme_juuuh**: 2022 Birthday Cupcake Shoes |
-| 01:41 | **Sugar_theduck**: Red Dutch Guinea Pig | **soul1nquestion**: Alley Cat (FR) |
-| 01:41 | **Pxstell_Starz**: Unicorn Horn ×2, Cherry-On-Top, Tiny Wings, Toaster Hat, Rain Cloud Hat | **510478**: Cabbit (NFR) |
-| 01:41 | **Skygui777**: Bush Elephant (NFR) | **fall_bean1**: Albino Monkey (NFR), Ride-A-Pet Potion ×2 |
-| 01:41 | **Pxstell_Starz**: 2022 Birthday Cupcake Shoes | **806abby**: Shark Puppy, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 01:41 | **lowkeykylax**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Blaze_SavageYT**: Harp Seal ×2 |
-| 01:41 | **Gluminnn**: Fly-A-Pet Potion, Ride-A-Pet Potion | **aiaauka_00**: Latte Kitsune (FR) |
-| 01:41 | **hellguy1214**: Rainbow Maker, Chocolate Dutch Guinea Pig (N), Spring Bunny Feet | **The1AndOnlyClyde**: Unicorn Horn, 2022 Birthday Cake, 2022 Birthday Cupcake Shoes, Cherry-On-Top |
+| 01:45 | **AyiGamerUwu**: Cherry Blossom Flower Sticker ×18 | **useIess_goddess**: Ride-A-Pet Potion |
+| 01:45 | **useIess_goddess**: Siamese Cat (NFR), Cow (FR) | **Hikonik**: Goose (R), Siamese Cat, Snow Monkey (NFR), Ringmaster Gibbon (M), Fossil Egg, Leopard Cat (NR), Tiny Wings, Primal Kaijunior |
+| 01:45 | **deadlylifty**: Snowy Cookie ×18 | **SunfIower_playz**: Pet Handler Pro Certificate |
+| 01:45 | **tacoalad444**: African Wild Dog (FR), Burger Bear | **karla_qq**: Mermicorn (FR), Evil Unicorn (FR) |
+| 01:45 | **IoveEU**: Retired Egg ×18 | **abbyissocool_lol**: Pupcicle |
+| 01:45 | **bombdevil017**: Crystal Egg ×18 | **Officialkitty2010**: Ride-A-Pet Potion |
+| 01:45 | **Giovello1241**: Blue Dog (FR), Elephant (FR) | **TH_lox0**: Turtle (FR), Ride-A-Pet Potion ×2 |
+| 01:45 | **knoxeros0**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **Adoptme_issues**: Strawberry Hatchlings |
+| 01:45 | **KARABOCEKAM1**: Owl (FR), Hedgehog (FR) | **eve2legit2**: Frost Dragon (FR) |
+| 01:45 | **2i2al**: Ride-A-Pet Potion ×3 | **ttripside**: Glormy Leo (R) |
+| 01:45 | **2_pac3107**: Strawberry Hatchlings | **Ami_Mixed**: Fly-A-Pet Potion ×5 |
+| 01:45 | **teryyyrttgfy**: Ride-A-Pet Potion | **jugajucris3**: Sunrise Hang Glider |
+| 01:45 | **tarrace_house**: Rubber Ducky Box ×18 | **hbvgfhjvsbvvbhcv5**: Snow Globe Box ×18 |
+| 01:45 | **dtOvsq**: Arctic Fox (FR), Arctic Fox (R), Puffer Fish (MFR), Shark Puppy, Fly-A-Pet Potion, Tiny Wings, Ride-A-Pet Potion, Peppermint Penguin (R) | **catpod49**: Evil Unicorn (FR) |
+| 01:45 | **Marilynbrandt662**: Shadow Dragon (FR), 2022 Birthday Confetti Cannon | **Mxso_soup8**: Frost Dragon (FR) ×2 |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
