@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 22:56 UTC by the scrape workflow._
+_Updated 2026-12-28 23:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 22:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 98,952 | 2026-12-28T22:55 |
-| elve | 48 | 113,520 | 2026-12-28T22:55 |
+| amvgg | 48 | 99,143 | 2026-12-28T23:01 |
+| elve | 48 | 113,583 | 2026-12-28T23:01 |
 
-## AMVGG completed trades: 242,120 total
+## AMVGG completed trades: 242,153 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 5,850 |
+| 2026-12-28 | 5,883 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 22:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:55 | **avokado_xer**: Ice Wolf (NFR) | **qaavin**: Fly-A-Pet Potion ×5 |
-| 22:55 | **juju201048**: Harp Seal | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 22:55 | **1Biahsz_altx**: Ride-A-Pet Potion | **Cassian_057**: River Otter (M) |
-| 22:55 | **1Biahsz_altx**: Ride-A-Pet Potion | **milenakazarian1**: Irish Setter (M) |
-| 22:55 | **kxttybag**: Ermine, Dark Choccybunny ×2, Snowshoe Hare, Red Fox, Hermit Crab, Pom Pom Lemming, Gingerbread Mouse ×2, Indian Leopard, Praying Mantis, Bubblegeist, Koi Carp ×2, Skunk, Puptune ×2, Chihuahua | **OBV1XIVA**: Alley Cat |
-| 22:55 | **vyciygctf**: Arctic Reindeer (NFR), Spring Bunny Hood | **TheBeautyOfAnimals**: Evil Unicorn (FR) |
-| 22:55 | **AutoHasRisen**: Crow | **SkaterPlayzQueen2016**: Ice Wolf (MFR), Husky (MFR), Ram (MFR), German Shepherd (MFR), Binturong (MFR), Snowball Pet (MFR), Bunny Swirl (MR), Bunny Swirl (M), Leopard Cat (MR) |
-| 22:55 | **Doom145778809**: Aurelicorn ×4, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **hijodefrutaXdd9**: Goose (FR) |
-| 22:55 | **v1rulence**: Fly-A-Pet Potion ×4 | **Fycsias**: Cupid Dragon (R) |
-| 22:55 | **Ichliebeeisweil**: Mule (MFR), Chocolate Dutch Guinea Pig (MFR) | **mhmmbrooke**: Moose Calf (MFR) |
-| 22:55 | **saebyeok12345674**: Bunny Swirl | **fun123455678910**: Unicorn |
-| 22:55 | **backsiz**: Pig | **IUwUHello_FriendUwUI**: Ride-A-Pet Potion ×11 |
-| 22:51 | **Vampxx2449**: Shadow Dragon (FR), Crow (NFR) | **sought_aft3r**: Bat Dragon (FR), Rainbow Maker, Toaster Hat, Mrs. Whiskerpips (MR) |
-| 22:51 | **murderinthefrontdoor**: Elf Hat, 2D Doggy | **BunnyspSprinkles**: Pet Handler Pro Certificate |
-| 22:51 | **M4n0n_02**: Arctic Fox (FR) | **Blaze_SavageYT**: Aurelicorn, Ride-A-Pet Potion |
+| 23:01 | **val7ue**: Pet Handler Pro Certificate | **chxrrq**: Ezo Flying Squirrel (M) |
+| 23:01 | **boycrved**: Frostbite Cub (MR), Ride-A-Pet Potion ×3 | **narwhalslov**: Blue Ringed Octopus (MFR) |
+| 23:01 | **Gamerqueen1255**: Dango Penguins (M) | **Honeymoney522**: Dango Penguins ×16 |
+| 23:01 | **Alexasad123**: Lunar Tiger (MFR) | **frostdragon_furyfree**: Unicorn ×2 |
+| 23:01 | **Vickyvaiii**: Ride-A-Pet Potion | **Fycsias**: Dumpling Friend Hat |
+| 23:01 | **Vickyvaiii**: Pet Handler Pro Certificate | **Fycsias**: Jeff's Nametag |
+| 23:01 | **Megan_07071**: Red Sand Dollar (MFR), Crocodile (R) | **poortorichday32**: Elasmosaurus (MR), Feesh (MR), Skele-Rex (NFR), Toy Poodle (MFR), Hippogriff (NFR), Snow Owl (NFR), Polar Bear (R) |
+| 23:01 | **Siren_AriaBlaze**: Munchkin Cat, Pet Handler Pro Certificate | **Kittycat1234_z**: Matcha Cat, Aurelicorn (R) |
+| 23:01 | **Pumpkinnxdd**: Ride-A-Pet Potion | **davidlover12346**: Holly Moth (M) |
+| 23:01 | **Tusk_xxd**: Ice Cube (MR), Cactus Friend (R) | **daanz2**: Dragonfruit Fox, Sandwich Hat |
+| 23:01 | **millionrose2**: Angelic Mistletroll ×18 | **allotoi000**: Ride-A-Pet Potion |
+| 23:01 | **AdoptMeN0thingToCrow**: Werewolf (NFR) | **David43672**: Peppermint Penguin (FR) |
+| 23:01 | **Bexsnok507**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Candyyourfavie**: Celebrity Mansion |
+| 23:01 | **NotTia_2012**: Dalmatian (FR), Christmas Egg, 2022 Birthday Party Horn, Fossil Egg | **corvet20000**: Goose (R), Goose (FR) |
+| 23:01 | **Mouses_2513**: Ring-Tailed Lemur (MFR) | **Lda280**: Vanilla Penguin (MFR), Mini Schnauzer (MR), French Bulldog (MR), Yeti (MFR), Super Saru (MFR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
