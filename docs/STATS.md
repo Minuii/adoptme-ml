@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 10:16 UTC by the scrape workflow._
+_Updated 2026-12-28 10:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 10:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 72,512 | 2026-12-28T10:15 |
-| elve | 48 | 82,876 | 2026-12-28T10:16 |
+| amvgg | 48 | 72,815 | 2026-12-28T10:26 |
+| elve | 48 | 83,355 | 2026-12-28T10:25 |
 
-## AMVGG completed trades: 238,305 total
+## AMVGG completed trades: 238,333 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 2,035 |
+| 2026-12-28 | 2,063 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 10:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:15 | **GYUGYUBINIM**: Mistletoe Mimic Dust | **fjffjdhdjg**: Clockwork Mouse ×18 |
-| 10:15 | **aaonesgf**: Lamb (MFR) | **ise_0889**: Emberlight (M), Scarecrow Cat (MFR), Fanghorn Tortoise (MFR), Black Kite (MFR), Clownfish (MR) |
-| 10:15 | **Singxer**: Clementine Owl (M) | **xX1Kur0mi1Xx**: Swan, Turkey |
-| 10:15 | **JstArtemis**: Hot Doggo, Dango Penguins, Dragonfruit Fox | **Lda280**: Candicorn (NFR) |
-| 10:15 | **BLACKGLITTERKITTY**: Cow (NFR) ×2 | **lkmsdfw**: Crow (FR) |
-| 10:15 | **florence_23111**: Ride-A-Pet Potion ×16 | **lkmsdfw**: Candicorn (FR) |
-| 10:15 | **lkmsdfw**: Cabbit (R) | **crimsonggs**: Crocodile (FR), Pig (FR), Arctic Fox, Shrew (R) |
-| 10:15 | **millionrose2**: Reindeer Dragon ×11 | **Meow_kiti01**: Ride-A-Pet Potion |
-| 10:15 | **TheLegendaryCode**: Turtle (R), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×5 | **dummydum5555**: Cow (FR) |
-| 10:15 | **Idkjustwhynot_3**: Frost Dragon (FR), Crow (FR) ×2, Crow, Arctic Reindeer (FR), Dalmatian (FR), Turtle (NFR), Kangaroo (NFR), Turtle (FR) | **qlltm**: Crow (MFR) |
-| 10:15 | **chuuyahearts**: Kangaroo (FR) | **deerimii**: Rain Cloud Hat |
-| 10:15 | **Carperleon06**: Ride-A-Pet Potion | **Sunfl0werBee17**: Crystal Egg ×18 |
-| 10:15 | **XYOBEI1**: Dango Penguins, Golden Bone | **kartoshka_spogriba**: Pet Handler Pro Certificate |
-| 10:15 | **Laviitzkovich**: Alpaca (R) | **Jadameigo**: Albino Monkey (FR), Flamingo, Pupcake (NR) |
-| 10:15 | **sab_1712**: Ride-A-Pet Potion ×2, Ant (MR) | **Sashahz66600060**: Griffin (NFR) |
+| 10:26 | **usben1apple**: Jester Dragon (MFR), Jester Dragon (NFR), Strawberry Hatchlings (NFR), Pig (R), Strawberry Hatchlings, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **dirppyunicorn**: African Wild Dog (FR) |
+| 10:26 | **VortexKrakenB248**: Werewolf (FR) | **XMiss_MusicX**: Strawberry Hatchlings (FR) |
+| 10:26 | **miffysbread**: Crocodile (R), Burger Boots | **Sloth_poppy1**: Shark Puppy, Fly-A-Pet Potion, Pet Handler Pro Certificate |
+| 10:26 | **Furryinreallaif**: Strawberry Hatchlings (FR) | **milathygirl**: Strawberry Hatchlings, Ride-A-Pet Potion |
+| 10:26 | **MEGABABLGAM**: Kangaroo (FR), Ride-A-Pet Potion ×3 | **asadddil**: Strawberry Hatchlings ×3 |
+| 10:26 | **NOBIIIEEE11**: Strawberry Shortcake Bat Dragon (FR) | **Bi0z0mb1e**: Lebkuchilla (MFR) ×2 |
+| 10:26 | **Gabriele143love**: Werewolf (FR) | **kh6rin**: Amami Rabbit (MFR) |
+| 10:26 | **Computerdude127**: Fly-A-Pet Potion ×7 | **M1cahsWRLD**: Shark Puppy |
+| 10:26 | **kamiqwees**: Balloon Unicorn (FR) | **Layla999_gamer**: Strawberry Hatchlings (N) ×2, Aurelicorn ×8, Strawberry Hatchlings (FR) |
+| 10:26 | **annnwwy9**: Red Squirrel (R) | **dia40r**: Ride-A-Pet Potion |
+| 10:26 | **the3reveng**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×8, Koala | **lkmsdfw**: Fairy Bat Dragon (FR) |
+| 10:26 | **Ichabodsblood**: Owlbear (NFR), Fallow Deer (NFR) | **ru_theresa**: Candicorn (NFR), Ermine (N) |
+| 10:26 | **lkmsdfw**: Evil Unicorn (NFR) | **varmitrof**: Hot Doggo (FR), Cow (FR), Fairy Bat Dragon (R), Flamingo, Crocodile (FR), Border Collie, Arctic Fox (R), Arctic Fox, Strawberry Hatchlings, Frost Fury (FR) |
+| 10:26 | **the3reveng**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×8, Squid | **lkmsdfw**: Fairy Bat Dragon (FR) |
+| 10:26 | **Tree092109**: Ride-A-Pet Potion | **dianadonatlove**: Panda, Ginger Cat |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
