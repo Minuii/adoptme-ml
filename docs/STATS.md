@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 09:26 UTC by the scrape workflow._
+_Updated 2026-12-28 09:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 09:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 70,806 | 2026-12-28T09:26 |
-| elve | 48 | 81,264 | 2026-12-28T09:25 |
+| amvgg | 48 | 70,971 | 2026-12-28T09:31 |
+| elve | 48 | 81,301 | 2026-12-28T09:31 |
 
-## AMVGG completed trades: 238,126 total
+## AMVGG completed trades: 238,145 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 1,856 |
+| 2026-12-28 | 1,875 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 09:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:21 | **millesww777**: Candicorn (R), Crocodile (R), Ride-A-Pet Potion ×2 | **awakeiukw**: Munchkin Cat (NFR) |
-| 09:21 | **Yourgrandadpullsfr**: Parrot (NFR), Owl (FR), Elephant (NFR), Peppermint Penguin (NFR), Kangaroo (NFR), Kangaroo (FR) ×2, Albino Monkey (R), Elephant (FR), Strawberry Penguin, German Shepherd (NFR) | **vampire2169**: Bat Dragon (FR) |
-| 09:21 | **kenzsasleep**: Mini Pig (NR) | **Ayayayyasab**: Strawberry Penguin (MFR) |
-| 09:21 | **krytoutwix**: Lemonade Stand, Elf Plush, Gift Throw Toy, Teddy Bear, Carrot Friend Plushie, Inflatable Sword | **zfjsfitst55**: Ride-A-Pet Potion |
-| 09:21 | **MrsAngelss**: Onza (N) | **mcxniie_ju**: Chihuahua |
-| 09:21 | **TieWearer34**: Castle Hermit Crab | **c_ischeese**: Retired Egg ×17, Black Kite |
-| 09:21 | **TMDung20**: Angelic Mistletroll (M) | **gihsyhhxuf**: Ride-A-Pet Potion ×2 |
-| 09:21 | **itspartytime097**: Crystal Egg ×18 | **ItzSlima**: Ride-A-Pet Potion |
-| 09:21 | **Hiimn_42**: African Wild Dog (FR), Rain Cloud Hat, Copycat, Spring Bunny Feet | **boyuancool123**: Giant Panda (FR) |
-| 09:21 | **ItzSlima**: Fly-A-Pet Potion | **tackgooo**: Ride-A-Pet Potion, Kitty Biscuit |
-| 09:21 | **LieuweGeerte07**: Dragonfruit Fox ×2 | **wuwsweet**: Ride-A-Pet Potion ×3 |
-| 09:21 | **Ashleycat222666**: Frost Fury (R) | **ahmedobsessed**: Copycat |
-| 09:21 | **FruityChristine**: Goat (R) | **CHOZABRETOOOOOO**: Fly-A-Pet Potion ×4 |
-| 09:21 | **XxAshleighGamingxX**: Turtle (FR) ×3, Kangaroo (FR) ×2, Kangaroo (R), Candicorn (FR) ×2, Candicorn, Crocodile (FR), Lion (R) | **victorasangel**: Owl (FR), Munchkin Cat |
-| 09:21 | **Computerdude127**: Turtle (R) | **TheLegendaryCode**: Fly-A-Pet Potion ×14 |
+| 09:31 | **utyryuto**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×6, Pet Handler Pro Certificate | **DioBrando_pidr**: Elephant (FR) |
+| 09:31 | **DioBrando_pidr**: Crocodile (FR) | **Dashechka168**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×9 |
+| 09:31 | **yarr921**: Black-Footed Ferret | **tina_7088**: Ezo Flying Squirrel |
+| 09:31 | **LucaG9999**: Kangaroo (FR), Lion (R), Latte Kitsune, Ride-A-Pet Potion | **KotMonster7**: Cow (FR) |
+| 09:31 | **LieuweGeerte07**: Dragonfruit Fox ×2 | **cliuic**: Ride-A-Pet Potion ×3 |
+| 09:31 | **slushymynoobs**: Snowshoe Hare (M), Chihuahua | **Evelina22super**: Fly-A-Pet Potion |
+| 09:31 | **Persephonesv**: Red Dutch Guinea Pig ×4 | **Luvvibb**: Choco Penguin (M), Bat (MF), Quokka (NFR), Leopard Cat (NR), Pupcicle (N), Capybara, Ride-A-Pet Potion, Apple Owl, Burger Bear |
+| 09:31 | **Yourfave_Max**: Unicorn Horn ×4, Toaster Hat, Fly-A-Pet Potion ×3 | **Cinzsins**: Goose (NFR) |
+| 09:31 | **THESERGIUKING**: Hooray ×5 | **diliBOBJoeHasNuggets**: Ride-A-Pet Potion |
+| 09:31 | **karamelka486**: Orchid Butterfly (R), Fallow Deer (R), Fallow Deer, Fly-A-Pet Potion, Ride-A-Pet Potion | **Breezyflys312**: Candicorn, Panda (MFR), Strawberry Tortle, Aurelicorn ×3 |
+| 09:31 | **palimben203**: Hedgehog (R) | **amerikayaaaah**: Rainbow Dragon (NFR), Pig ×2, Arctic Fox, Aurelicorn, Musk Ox (MR), Munchkin Cat, Ride-A-Pet Potion |
+| 09:31 | **lilpepeng150**: Pancake Stack ×2 | **AL0HAXABII**: Ice Cream Cone Hat |
+| 09:31 | **puppy_2011owo**: Dango Penguins (M) | **yusokini25**: Unicorn Horn |
+| 09:31 | **TMDung20**: Aurelicorn | **unicorn59559**: Ride-A-Pet Potion ×11 |
+| 09:31 | **antuco_tuco909**: Aurelicorn ×2, Strawberry Hatchlings ×2, Pancake Stack | **yusokini25**: Cow (FR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
