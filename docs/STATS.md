@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 23:01 UTC by the scrape workflow._
+_Updated 2026-12-28 23:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 23:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 99,143 | 2026-12-28T23:01 |
-| elve | 48 | 113,583 | 2026-12-28T23:01 |
+| amvgg | 48 | 99,473 | 2026-12-28T23:11 |
+| elve | 48 | 114,314 | 2026-12-28T23:10 |
 
-## AMVGG completed trades: 242,153 total
+## AMVGG completed trades: 242,180 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 5,883 |
+| 2026-12-28 | 5,910 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 23:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:01 | **val7ue**: Pet Handler Pro Certificate | **chxrrq**: Ezo Flying Squirrel (M) |
-| 23:01 | **boycrved**: Frostbite Cub (MR), Ride-A-Pet Potion ×3 | **narwhalslov**: Blue Ringed Octopus (MFR) |
-| 23:01 | **Gamerqueen1255**: Dango Penguins (M) | **Honeymoney522**: Dango Penguins ×16 |
-| 23:01 | **Alexasad123**: Lunar Tiger (MFR) | **frostdragon_furyfree**: Unicorn ×2 |
-| 23:01 | **Vickyvaiii**: Ride-A-Pet Potion | **Fycsias**: Dumpling Friend Hat |
-| 23:01 | **Vickyvaiii**: Pet Handler Pro Certificate | **Fycsias**: Jeff's Nametag |
-| 23:01 | **Megan_07071**: Red Sand Dollar (MFR), Crocodile (R) | **poortorichday32**: Elasmosaurus (MR), Feesh (MR), Skele-Rex (NFR), Toy Poodle (MFR), Hippogriff (NFR), Snow Owl (NFR), Polar Bear (R) |
-| 23:01 | **Siren_AriaBlaze**: Munchkin Cat, Pet Handler Pro Certificate | **Kittycat1234_z**: Matcha Cat, Aurelicorn (R) |
-| 23:01 | **Pumpkinnxdd**: Ride-A-Pet Potion | **davidlover12346**: Holly Moth (M) |
-| 23:01 | **Tusk_xxd**: Ice Cube (MR), Cactus Friend (R) | **daanz2**: Dragonfruit Fox, Sandwich Hat |
-| 23:01 | **millionrose2**: Angelic Mistletroll ×18 | **allotoi000**: Ride-A-Pet Potion |
-| 23:01 | **AdoptMeN0thingToCrow**: Werewolf (NFR) | **David43672**: Peppermint Penguin (FR) |
-| 23:01 | **Bexsnok507**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Candyyourfavie**: Celebrity Mansion |
-| 23:01 | **NotTia_2012**: Dalmatian (FR), Christmas Egg, 2022 Birthday Party Horn, Fossil Egg | **corvet20000**: Goose (R), Goose (FR) |
-| 23:01 | **Mouses_2513**: Ring-Tailed Lemur (MFR) | **Lda280**: Vanilla Penguin (MFR), Mini Schnauzer (MR), French Bulldog (MR), Yeti (MFR), Super Saru (MFR) |
+| 23:11 | **OffisalUwU**: Zombie Buffalo (R) | **Drxppypxmps**: Fly-A-Pet Potion ×3 |
+| 23:11 | **LaChina0146**: Deinonychus (R) | **lrayrayl22**: Burger Bear |
+| 23:11 | **grianpogi123**: Reindeer Dragon ×12 | **Hn_nahX**: Ride-A-Pet Potion |
+| 23:11 | **Almaz28974**: Reindeer Dragon (N), Little Lamb (N), Gumball Caterpillar (N), Ribbon Seal (N), Toucan (N) | **Pumpkinnxdd**: Ride-A-Pet Potion |
+| 23:11 | **8qgdiw9**: Reindeer Dragon ×12, Cracked Egg | **morgen67svo**: Ride-A-Pet Potion |
+| 23:06 | **Gamerqueen1255**: Rain Cloud Hat, Tiny Wings | **jobenroy123456**: Dragonfruit Fox (MFR) |
+| 23:06 | **dannysniche**: Frost Dragon (MFR), Halloween White Ghost Dragon (FR) | **Ebonyaqt**: Balloon Unicorn (NFR), Alpaca (MFR), Rainbow Maker ×2, 2022 Birthday Cake ×2, Unicorn Horn ×2, 2022 Birthday Cupcake Shoes, Rain Cloud Hat |
+| 23:06 | **saturnsvheart**: Unicorn (MFR), Boohoo (M), Kirin (MFR) | **ise_0889**: Jester Dragon (N) |
+| 23:06 | **ameyyass**: Santasquatch ×6 | **Drxppypxmps**: Ride-A-Pet Potion |
+| 23:06 | **linytaaaaa5aa**: Ride-A-Pet Potion, Golden Bone, Southeast Asia Egg | **Nik6329c**: Fly-A-Pet Potion |
+| 23:06 | **ponchik_56017**: Unicorn | **ImScared7690**: Lebkuchilla |
+| 23:06 | **nardoii**: Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Turtle (FR), Fairy Bat Dragon, Dango Penguins (M), Kangaroo, Arctic Fox (R), Strawberry Hatchlings, Cupid Dragon (FR) | **Marilynbrandt662**: Irish Water Spaniel (MFR), Crocodile (MFR) |
+| 23:06 | **bananajoc00**: Pancake Stack ×2, Summer Straw Hat, Retired Egg ×9 | **alwayslittt247**: Astronaut Gorilla (NR) |
+| 23:06 | **nnoixz**: Snowy Fox ×10 | **Burnin_Nick**: Ride-A-Pet Potion ×2 |
+| 23:06 | **PH_dylan2**: Angelic Mistletroll ×18 | **Burnin_Nick**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
