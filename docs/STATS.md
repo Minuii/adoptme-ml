@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 09:41 UTC by the scrape workflow._
+_Updated 2026-12-28 09:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 09:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 71,307 | 2026-12-28T09:41 |
-| elve | 48 | 81,735 | 2026-12-28T09:40 |
+| amvgg | 48 | 71,459 | 2026-12-28T09:45 |
+| elve | 48 | 81,754 | 2026-12-28T09:45 |
 
-## AMVGG completed trades: 238,181 total
+## AMVGG completed trades: 238,186 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 1,911 |
+| 2026-12-28 | 1,916 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,6 +39,11 @@ _Updated 2026-12-28 09:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:45 | **Rainbow_kitty5050**: Flying Fairy, Cheesecake Hat, Human Feet Shoes | **0starrr0**: Strawberry Clip |
+| 09:45 | **Rainbow_kitty5050**: Hooray Pink Mega Neon Paint | **Abff217593**: S'mores Raccoon |
+| 09:45 | **Rainbow_kitty5050**: Hoverboard | **leonsbrawlstarsa1**: Retired Egg ×18 |
+| 09:45 | **bloodxlusts**: Munchkin Cat (M) | **Y4r3tzy09**: Munchkin Cat (NR) ×2, Border Collie (FR), Husky (N), Spring Bunny Hood |
+| 09:45 | **hasegawa_a**: Unicorn ×2 | **kronl10**: Fly-A-Pet Potion |
 | 09:41 | **Dad_TheGamer528**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Panci_Terbang33**: Santasquatch ×18 |
 | 09:41 | **ShinjiDallas2010**: Tiny Wings, Rain Cloud Hat, Ice Cream Cone Hat ×2 | **Sigmas_babygirl**: Giraffe Hat |
 | 09:41 | **hamhamhamll**: Dango Penguins, Unicorn | **so_imJoys**: Pet Handler Pro Certificate, Admin Abuse Box |
@@ -49,11 +54,6 @@ _Updated 2026-12-28 09:41 UTC by the scrape workflow._
 | 09:41 | **watzap6721**: Cow (FR) | **timurstar67**: Pelican (FR), Ice Cream Cone Hat ×2, Ride-A-Pet Potion |
 | 09:41 | **Steysi_3569**: Giraffe (FR) | **chaxvznn**: Mini Pig (MFR) |
 | 09:41 | **mehak_739**: Cattuccino ×3 | **lariszzxx**: Cattuccino (R) |
-| 09:41 | **Binzipilia228**: Sea Turtle, Sea Angel, Rubber Ducky (N), Scarecrow Horse, Milk Choccybunny, Mummy Spider, Blue Cat (N), Shetland Pony Dark Brown, Angus Cow (N), Bauble Buddies, Boohoo, Clownfish | **xikell**: Ride-A-Pet Potion |
-| 09:41 | **SweetJunjun20**: Cabbit (FR), Ride-A-Pet Potion | **gergre582**: Alpaca (FR) |
-| 09:36 | **ErenYeager_4367**: Fly-A-Pet Potion, Ride-A-Pet Potion | **disorderline**: Snowy Fox ×7 |
-| 09:36 | **frankiex804**: Reindeer Dragon ×15 | **pororo00oo**: Ride-A-Pet Potion |
-| 09:36 | **Emidance14**: Ride-A-Pet Potion ×2 | **iluvkitties64**: Corn Doggo (FR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
