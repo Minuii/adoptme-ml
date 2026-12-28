@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 03:41 UTC by the scrape workflow._
+_Updated 2026-12-28 03:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 03:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 59,140 | 2026-12-28T03:41 |
-| elve | 48 | 68,231 | 2026-12-28T03:40 |
+| amvgg | 48 | 59,300 | 2026-12-28T03:46 |
+| elve | 48 | 68,246 | 2026-12-28T03:46 |
 
-## AMVGG completed trades: 237,110 total
+## AMVGG completed trades: 237,123 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 840 |
+| 2026-12-28 | 853 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 03:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:46 | **Cinzsins**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) | **1m_0LD8**: Unicorn Horn ×2, Rain Cloud Hat, Spring Bunny Hood ×4, Pancake Stack |
+| 03:46 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **tryadoptme1**: Ride-A-Pet Potion, Cracked Egg |
+| 03:46 | **chocolbos**: Skelicorn (MFR) | **xchric_x**: Cerberus, Reindeer Dragon ×13, Pink Cat Ear Headphones, Strawberry Hat |
+| 03:46 | **justacute_girl26**: Crystal Egg ×18 | **clxudiiteddy**: Ride-A-Pet Potion |
+| 03:46 | **Andres_agent**: Snowy Cookie ×18 | **Drxppypxmps**: Fly-A-Pet Potion |
+| 03:46 | **bayroncol**: Balloon Unicorn (FR), Goose (NFR), Tiny Wings, 2022 Birthday Party Horn | **Poco234923**: Frost Dragon (FR) |
+| 03:46 | **itsxxazra**: Black Chow-Chow ×4 | **ICholestrol**: Fly-A-Pet Potion |
+| 03:46 | **Fortnite_gawd59onyt**: Orchid Butterfly (MFR), Diamond Butterfly (MFR), Orchid Butterfly (NFR), Diamond Butterfly (NFR), Albino Monkey (NFR) | **adoptmetrades2626**: Bat Dragon (NFR) |
+| 03:46 | **itsxxazra**: Tan Chow-Chow ×5, Chocolate Chow-Chow | **MillieCndy**: Ride-A-Pet Potion |
+| 03:46 | **itsxxazra**: Chocolate Chow-Chow ×3 | **Elmasinsano_392**: Ride-A-Pet Potion |
+| 03:46 | **FairyGigi93**: Ride-A-Pet Potion | **beaannika1128**: Angelic Mistletroll ×14 |
+| 03:46 | **sunnyflowerys**: Unicorn (R), Unicorn | **exhumedcorpses**: Unicorn (FR) |
+| 03:46 | **Raccoon41391**: Ride-A-Pet Potion | **5gn6tfl**: Angelic Mistletroll ×15 |
 | 03:41 | **justacute_girl26**: Crystal Egg ×18 | **Tiffanyplay64**: Ride-A-Pet Potion |
 | 03:41 | **RajaJawa0404**: Angelic Mistletroll ×2, Ezo Flying Squirrel ×16 | **Mary_Jullyy**: Fly-A-Pet Potion |
-| 03:41 | **jorloforlo**: Unicorn (NFR) | **Gamerqueen1255**: Gemstone Egg ×9 |
-| 03:41 | **Meowkittiikat**: Bat Dragon (FR), Peppermint Penguin (MFR) | **MayaTychon**: Shadow Dragon (NFR), Munchkin Cat (N) |
-| 03:41 | **GONEP12Y**: Strawberry Hatchlings | **unicorn59559**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
-| 03:41 | **wearyx_v**: Majestic Pony (MFR), Chocolate Dutch Guinea Pig (MFR), Chef Gorilla (MFR), Dango Penguins (MFR), Lebkuchilla (MFR), Tuxedo Cat (MFR), Orange Butterfly (MFR) | **GrindAccount_N1**: Balloon Unicorn (FR) |
-| 03:41 | **Sageysaurus2**: Goose (NFR), Siamese Cat (NFR), Kangaroo (FR), Arctic Fox, Shark Puppy (R), Polar Bear (R) | **Marilynbrandt662**: Owl (FR) |
-| 03:41 | **Cammyitz**: Giant Panda (FR) ×2, Cryptid (FR), Peppermint Penguin (NFR), Cow (FR), Copycat (NFR) | **Mhtrading**: Giant Panda (NFR), Pancake Stack |
-| 03:41 | **Louiseisverycho**: Mini Pig (NFR), Siamese Cat, 2022 Birthday Party Horn, Ride-A-Pet Potion, Cow (FR), Aurelicorn | **bincujuli**: Balloon Unicorn (FR), Goose (FR) |
-| 03:41 | **xlilbeaunny**: Aurelicorn ×2, Ride-A-Pet Potion ×3, Lebkuchilla | **unicorn59559**: Fairy Bat Dragon (FR) |
-| 03:41 | **iiqIuvxx**: Goat (MFR), Peppermint Penguin (R) | **pushenn112**: African Wild Dog (FR) |
-| 03:41 | **Tiditdfoyfiyfoy_me**: Ride-A-Pet Potion ×2, Golden Bone, Candicorn | **Lil1chka1**: Kangaroo (FR) |
-| 03:41 | **m_uf1n**: Puffer Fish | **Fidelia2131415**: Ride-A-Pet Potion |
-| 03:41 | **khyzertumirangtres**: Alley Cat (NR) | **daamsel**: Bunny Swirl (MFR) |
-| 03:41 | **Epic777378**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 | **ljwempire777**: Aurelicorn |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
