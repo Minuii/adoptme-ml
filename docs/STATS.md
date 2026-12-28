@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 21:46 UTC by the scrape workflow._
+_Updated 2026-12-28 21:58 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 21:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 96,564 | 2026-12-28T21:45 |
-| elve | 48 | 111,057 | 2026-12-28T21:46 |
+| amvgg | 48 | 96,889 | 2026-12-28T21:57 |
+| elve | 48 | 111,167 | 2026-12-28T21:53 |
 
-## AMVGG completed trades: 241,787 total
+## AMVGG completed trades: 241,830 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 5,517 |
+| 2026-12-28 | 5,560 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 21:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:45 | **Angelou_04**: Fairy Bat Dragon, Gemstone Egg ×3 | **nasoc93**: Fairy Bat Dragon (FR) |
-| 21:45 | **Junoixxe**: Munchkin Cat (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **St0rmy0100**: Kangaroo (FR) |
-| 21:45 | **TheKindAndOnly**: Fairy Bat Dragon (FR), Aurelicorn (R), Praying Mantis (MR), Alley Cat, French Bulldog (N), Lebkuchilla | **dwqnimeow**: Strawberry Shortcake Bat Dragon (FR) |
-| 21:45 | **sunny_kate8**: Holly Moth (M) ×2 | **notcaiti**: Fly-A-Pet Potion |
-| 21:45 | **bellinghammygoat18**: Ride-A-Pet Potion | **Dasherg2**: French Bulldog |
-| 21:45 | **Peterplutaxs**: Siamese Cat (N), Munchkin Cat (NR), Fly-A-Pet Potion | **louisalovesspurs**: Siamese Cat (R), Munchkin Cat (R), Chocolate Chip Bat Dragon (R), Arctic Fox (R), Unicorn (R), Robo Dog (R) |
-| 21:45 | **maplesinautumn**: Reindeer Dragon ×10 | **the_randomgirl1812**: Ride-A-Pet Potion |
-| 21:45 | **Littlenullity_0**: Turtle Doves (MR) | **Vikakelera**: Fly-A-Pet Potion |
-| 21:45 | **Peterplutaxs**: African Wild Dog (FR) | **GOINGTOBEGOD5**: Siamese Cat (N), Munchkin Cat (NR), Aurelicorn (N) |
-| 21:45 | **traashaq**: Ride-A-Pet Potion ×17, Fly-A-Pet Potion | **cafelle2O2**: Aurelicorn (R), Aurelicorn |
-| 21:45 | **booseoks0on**: Respectful Mustache | **wavehrt**: Burger Boots |
-| 21:45 | **Gonzpro5858**: Fly-A-Pet Potion ×9 | **kronl10**: Ride-A-Pet Potion ×16 |
-| 21:45 | **xxPoorToRichBebxx**: Halo | **hiyoo689**: Strawberry Hatchlings (N) |
-| 21:45 | **safiqa99**: Kangaroo (R) | **kronl10**: Ride-A-Pet Potion ×16 |
-| 21:45 | **donnotinteract**: Kangaroo (FR) ×2, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **cafelle2O2**: Goose (FR) |
+| 21:52 | **cookie_worId1**: Kiwi Kiwi | **Kitty_1b**: Eaten Donut |
+| 21:52 | **Papapouane**: Dalmatian (FR), Groundhog | **shyb_0yalt**: Blue Dog (NFR), Zombie Buffalo (NFR) |
+| 21:52 | **Blaze_SavageYT**: Gingerbread Friend (M) | **olslaio**: Ride-A-Pet Potion |
+| 21:52 | **Cherryyphoria**: Moonbeam Peacock (FR) | **KaiSevyn**: Moonbeam Peacock |
+| 21:52 | **Honeymochi_oo**: Fairy Bat Dragon, Flamingo (R), Kangaroo (FR) ×4, Candicorn (FR) ×2, Candicorn (R), Candicorn, Lion (FR), Munchkin Cat (R), Shark Puppy (R) ×2, Platypus (NR), Puffin (NR), French Bulldog (N), Zombie Wolf (NR) | **crytpfinalboss**: Frost Dragon (FR) |
+| 21:52 | **juamihk**: Sheepdog Ducky (M), Irish Setter (M) | **soniks554**: Ride-A-Pet Potion |
+| 21:52 | **sugardollzs**: Strawberry Shortcake Bat Dragon (MFR) | **m9rvelous**: Mini Pig (MFR) |
+| 21:52 | **sugardollzs**: Chick (MFR) | **m9rvelous**: Chick (M) |
+| 21:52 | **teutza600**: Alpaca (R), 2022 Birthday Cake | **sss0und**: Siamese Cat (NFR) |
+| 21:52 | **theseller63**: Strawberry Tortle (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **ViscaBarca_44**: Rainbow Maker, Siamese Cat (NFR), Cow (FR), Cow (R), Munchkin Cat (NR) |
+| 21:52 | **Doom145778809**: Pet Handler Pro Certificate ×5, Ride-A-Pet Potion | **burakpr11**: Aurelicorn |
+| 21:52 | **jboonw**: Bandicoot ×18 | **xikell**: Ride-A-Pet Potion |
+| 21:52 | **C0PHYAK**: Arctic Fox (R) ×3, Pet Handler Pro Certificate ×2, Ride-A-Pet Potion ×3 | **manucraftyt01tina**: Cow (FR) |
+| 21:52 | **12M060**: Pet Handler Pro Certificate | **cbjuegn**: Lebkuchilla ×2 |
+| 21:52 | **ryan_pasta12**: Samoyed (NFR) | **Aslie_17**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
