@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 23:41 UTC by the scrape workflow._
+_Updated 2026-12-28 23:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 23:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 100,440 | 2026-12-28T23:41 |
-| elve | 48 | 115,520 | 2026-12-28T23:40 |
+| amvgg | 48 | 100,617 | 2026-12-28T23:45 |
+| elve | 48 | 115,534 | 2026-12-28T23:46 |
 
-## AMVGG completed trades: 242,326 total
+## AMVGG completed trades: 242,333 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 6,056 |
+| 2026-12-28 | 6,063 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,6 +39,13 @@ _Updated 2026-12-28 23:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:45 | **sunny_kate8**: Holly Moth (M) | **GainnizDizzy**: Ride-A-Pet Potion |
+| 23:45 | **atracttion**: Siamese Cat (MFR), Munchkin Cat (MFR), Chocolate Dutch Guinea Pig (MFR) | **zarmeowz**: Peppermint Penguin (MFR) |
+| 23:45 | **xXNienchenXx**: Cow (FR), Sugar Glider (NFR), Brown Bear (FR), Shrew (FR), Chocolate Chip Bat Dragon (FR) | **Masha_Kasha1488**: Aurelicorn (MFR) |
+| 23:45 | **kamushek_1**: Kiwi Kiwi ×4, Snowy Bear (N), Snowy Cookie, Ice Moth Dragon, Ginger Cat ×3 | **Beautyqueen3088**: Ride-A-Pet Potion ×2 |
+| 23:45 | **shadowss1s**: Tiny Whiskerpips ×3 | **JENIKOIH**: Malaysian Tapir |
+| 23:45 | **stargxldani**: Chocolate Dutch Guinea Pig (MFR), Field Mouse (NFR), Tortoiseshell Guinea Pig (FR), Shark Puppy, Pink Cat (R) | **Chichi_1883**: Nessie (MFR) |
+| 23:45 | **9_ijj**: Unicorn Horn | **Chichi_1883**: Chef Gorilla (MFR) |
 | 23:41 | **gosyll189**: Frosty Glow Mega Neon Paint | **FrilzaLilza**: Ride-A-Pet Potion |
 | 23:41 | **Tiki_barbi**: Ride-A-Pet Potion ×2 | **Beautyqueen3088**: Fly-A-Pet Potion |
 | 23:41 | **lavamanos88**: Parrot (FR), Cryptid (R), Arctic Reindeer (NFR), Arctic Reindeer (FR), Goose (FR), Strawberry Hatchlings (NFR), Munchkin Cat (NR), Mini Pig (FR), Cow ×2, Turtle (NFR), Goose, Siamese Cat (FR), Kangaroo (R), Cupid Dragon (FR) | **autumn_blossommmm**: Bat Dragon (FR) |
@@ -47,13 +54,6 @@ _Updated 2026-12-28 23:41 UTC by the scrape workflow._
 | 23:41 | **foreverforethel**: Strawberry Hatchlings, Strawberry Hatchlings (FR) | **WraithOfTheDragons**: Candicorn (R) |
 | 23:41 | **harusitan**: Cow (FR), Jellyfish, Fly-A-Pet Potion | **thomasgrey_348**: Mini Pig (FR) |
 | 23:41 | **3uneo**: Fly-A-Pet Potion ×2 | **0kayGhoul**: Spring Bunny Hood |
-| 23:41 | **cbjuegn**: Patchy Bear (N), Cattuccino (N), Zebra (N) ×2, Electric Hornet ×2 | **jellyfish1248396**: Ride-A-Pet Potion |
-| 23:41 | **wkittenm**: Alicorn ×18 | **dwqnimeow**: Fly-A-Pet Potion |
-| 23:41 | **Epic777378**: Turtle (FR) | **noraxa_2007**: Fly-A-Pet Potion ×16 |
-| 23:41 | **H4RUHIK0**: Frost Fury (FR) ×2 | **Paipapaprapaa**: Pig (FR) |
-| 23:41 | **guchi_puchi95**: Pet Handler Pro Certificate, Snowshoe Hare | **yakiraA21**: Ride-A-Pet Potion ×2 |
-| 23:41 | **anime_freaktehee**: Alley Cat (MFR), Spring Bunny Hood, Fly-A-Pet Potion | **Lya_vcAcc**: Hare (MFR) |
-| 23:41 | **sunxshine147**: Unicorn Horn, Arctic Fox (R) | **Lda280**: Mule (MFR), Highland Cow (MR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
