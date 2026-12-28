@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 13:26 UTC by the scrape workflow._
+_Updated 2026-12-28 13:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 13:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 78,733 | 2026-12-28T13:26 |
-| elve | 48 | 90,555 | 2026-12-28T13:25 |
+| amvgg | 48 | 78,882 | 2026-12-28T13:31 |
+| elve | 48 | 90,614 | 2026-12-28T13:31 |
 
-## AMVGG completed trades: 239,029 total
+## AMVGG completed trades: 239,061 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 2,759 |
+| 2026-12-28 | 2,791 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 13:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:26 | **Oceane_chicalinda**: Reindeer Dragon, Golden Dragon | **mialol123463**: Chihuahua |
-| 13:26 | **usben1apple**: Peppermint Penguin (R), Bunny Swirl (MR), Dango Penguins, Ride-A-Pet Potion | **aitana_aiii**: Strawberry Shortcake Bat Dragon (FR) |
-| 13:26 | **jagarelsa2007**: Ride-A-Pet Potion | **Some_possessedperson**: Candyfloss Mega Neon Paint |
-| 13:26 | **itsxxazra**: Puptune (NR) | **safeinthebuble**: Vanilla Penguin |
-| 13:26 | **itsxxazra**: Blue Betta Fish ×4 | **Alviann09**: Fly-A-Pet Potion |
-| 13:26 | **Catlissy789**: Purple & Green Beads, Red & Yellow Beads, Kiwi Kiwi ×2 | **Shannyx_x**: Angelic Mistletroll ×11 |
-| 13:26 | **itsxxazra**: Pupcicle ×6 | **vahnpot**: Fly-A-Pet Potion |
-| 13:26 | **24kk_Zayyy**: Turtle (FR), Candicorn (R) | **heildi997**: Strawberry Shortcake Bat Dragon (FR) |
-| 13:26 | **HahaTigrica**: Pupcicle, Wyvern, Burnt Bites Bait | **sua_protection**: Ride-A-Pet Potion |
-| 13:26 | **Yuko_167**: Cattuccino (M), Burger Bear (N) | **Nik6329c**: Lebkuchilla (N) |
-| 13:26 | **jebh82ok**: Pupcake (NFR), Chihuahua, Peachick | **RobinRoosjes**: Majestic Pony (FR) |
-| 13:26 | **happy_lollipop902**: Bat Dragon (FR), African Wild Dog, Farm Egg, Jester Dragon (MFR), Alpaca ×2, Cow (FR), Crocodile (N), Mermicorn, Irish Water Spaniel (NR), Papa Moose (NR), Meerkat (NFR), Diamond Amazon (NR), Ram (MFR), Glacier Moth (NR), Brown Bear (NR), Lava Dragon (NFR) | **diego20731**: Owl (MFR) |
-| 13:26 | **09tz7**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **sabrina_7284lm**: Pupcake (NFR), Candy Hare (NFR) |
-| 13:26 | **00099hh1**: Cow (FR) | **fauzan_doll**: Turtle (FR), Arctic Fox (FR) |
-| 13:26 | **00099hh1**: Cow (FR) | **VEESW0RLD**: Peppermint Penguin (FR), Ride-A-Pet Potion ×4 |
+| 13:31 | **LevelMisisAnastasiya**: Pig, Pink Betta Fish, Sweetheart Rat | **coqoqek**: Pet Handler Pro Certificate ×2, Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
+| 13:31 | **Galaxy_Magda02**: Snowshoe Hare (M), Gumball Caterpillar (N) | **xXxLunightxXx**: Fly-A-Pet Potion |
+| 13:31 | **NobleOtterntwsn4**: Reindeer Dragon ×16 | **Sunfisheii**: Ride-A-Pet Potion |
+| 13:31 | **tysuayzh**: Arctic Fox (FR), Ride-A-Pet Potion ×3 | **klpxsbek**: Munchkin Cat (FR) |
+| 13:31 | **yuni89**: Ride-A-Pet Potion ×6 | **wxhappy**: Snowy Fox ×14 |
+| 13:31 | **ou00t6**: Snowy Walrus (R) | **WillyUwU0**: Happy Duckling |
+| 13:31 | **yyanf4i**: Santasquatch ×2, Tiny Whiskerpips ×2 | **DONT_BEPICKY0**: Snowy Fox |
+| 13:31 | **heltobrex**: Mini Pig (NFR), Sugar Glider, Racetrack House | **hace_zy**: Haetae (FR), Tiny Wings, 2022 Birthday Confetti Cannon, Mermicorn |
+| 13:31 | **RMargorita**: Yeti, St Bernard, Australian Kelpie | **sweetie_pi48**: Ride-A-Pet Potion |
+| 13:31 | **aloiv484**: Ride-A-Pet Potion | **adopt_me4840**: Eggnog Dog, Christmas Spirit, Choco Penguin, Ermine, Dire Wolf |
+| 13:31 | **ruivabelaaj**: Ride-A-Pet Potion ×3 | **Zilxnt_Xniqhtz**: Millionaire Mansion |
+| 13:31 | **King_x506**: Frostbite Bear (N) | **angelicvpuppii**: Turtle (FR) |
+| 13:31 | **the3reveng**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×2, King Bee | **0RizzukuHimdoriya0**: Skele-Rex (MFR) |
+| 13:31 | **JumpingFangs**: Pancake Stack ×2 | **krytoutwix**: Celebrity Mansion |
+| 13:31 | **licycosmic**: Unicorn, White Amazon, Rhino | **PrincessPowerLolz**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
