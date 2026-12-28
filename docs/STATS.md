@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 12:01 UTC by the scrape workflow._
+_Updated 2026-12-28 12:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 12:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 75,968 | 2026-12-28T12:01 |
-| elve | 48 | 86,877 | 2026-12-28T12:01 |
+| amvgg | 48 | 76,269 | 2026-12-28T12:11 |
+| elve | 48 | 87,440 | 2026-12-28T12:10 |
 
-## AMVGG completed trades: 238,687 total
+## AMVGG completed trades: 238,746 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 2,417 |
+| 2026-12-28 | 2,476 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 12:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:01 | **cloudWavedog87**: Ride-A-Pet Potion | **xx_smashxs**: Black Dog (M) |
-| 12:01 | **Okeypo56**: Ride-A-Pet Potion ×2 | **snula33**: German Shepherd, Yeti |
-| 12:01 | **alipolinax**: Pig (NFR) | **Nastiya1213**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×5 |
-| 12:01 | **PandaAnnabel**: Tree Kangaroo (MFR), Ride-A-Pet Potion, Fly-A-Pet Potion | **dogbvite**: Cow (FR) |
-| 12:01 | **sonico018377**: Cow (FR) ×3 | **lkmsdfw**: Hedgehog (FR) |
-| 12:01 | **02_Hxl**: Arctic Fox (FR) | **R_mane444**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 |
-| 12:01 | **LevelMisisAnastasiya**: Crocodile (R), Fly-A-Pet Potion | **krabik_514**: Pig (R), Ride-A-Pet Potion ×3, Hare |
-| 11:56 | **IXaviq**: Parrot (FR), Fly-A-Pet Potion | **Oliver20717**: Cow (FR) ×3, Sugar Glider (FR), Flamingo (FR) |
-| 11:56 | **Cat2_gir**: Ride-A-Pet Potion ×3 | **ia_pud0r463791**: Spring Bunny Nose |
-| 11:56 | **likecutie23**: Jester Dragon (NR), Copycat (NR), Copycat, Ride-A-Pet Potion ×4 | **lxnxlyXfrxvxr**: Goose |
-| 11:56 | **wadecarlos24**: Mexican Wolf (MR) | **duuu0605**: Ride-A-Pet Potion |
-| 11:56 | **l4vcina**: Ezo Flying Squirrel ×6, Pom Pom Lemming ×12 | **VortexKrakenB248**: Ride-A-Pet Potion |
-| 11:56 | **AHAHAC0907**: Hedgehog (FR), Yellow Designer Backpack | **peopleyyyy11**: Candyfloss Chick (NFR) |
-| 11:56 | **0ksushaa0**: Shark Puppy (R), Arctic Fox (R), Alley Cat (F), Llama (R) | **reishieo**: Siamese Cat (FR) |
-| 11:56 | **arina_kir2**: Strawberry Hatchlings (R), Ride-A-Pet Potion ×3 | **kh6rin**: Aurelicorn (FR) |
+| 12:11 | **camilaa7920**: Ride-A-Pet Potion, Pomeranian (N) | **Yana_candyy**: Chocolate Dutch Guinea Pig |
+| 12:11 | **LLDoNiL**: Arctic Reindeer (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **LoganTouchGrass**: Aurelicorn ×6 |
+| 12:11 | **Cowa_437**: Fly-A-Pet Potion, Ride-A-Pet Potion | **dianadonatlove**: Raccoon, Canadian Goose, 2021 Uplift Butterfly, Coyote, Glyptodon, Lobster, Snow Leopard, Seagull, Subzero Scorpion, Trapdoor Snail, 2022 Uplift Butterfly, Cute-A-Cabra, Sea Angel, Green Amazon, Indian Leopard, Ladybug, Momma Moose, Urchin (R) |
+| 12:11 | **M4ISIESFAVX0**: Ride-A-Pet Potion | **Tyriquestarby11**: Mochi Meow (N) ×2 |
+| 12:11 | **GNX_thugiev**: Pupcake (MFR), Chick (FR) | **TWISTED_BLISSED**: Arctic Fox (R) |
+| 12:11 | **super_dishik**: Spring Bunny Hood, Unicorn Ducky (M) | **woofwizz**: Tuxedo Cat (N), Cattuccino (N), Burger Boots |
+| 12:11 | **Marwaxadoptme**: Ezo Flying Squirrel (N) ×3, Pet Handler Pro Certificate | **xxunicornxx791**: Easter Bunny (M) |
+| 12:11 | **krovavaya_lyna**: Alpaca (R) | **laki912013**: Hot Doggo (FR) |
+| 12:11 | **Katalra**: Ladybug (R), Chihuahua, Pain au Chat, Crystal Egg, Holly Moth ×2, Fairytale Egg ×2, Grinmoire, Snowy Walrus, Teddy Bear Friend, Shih Tzu | **W1nged_pearl134**: Ride-A-Pet Potion |
+| 12:11 | **M4ISIESFAVX0**: Gemstone Egg | **Sailor_1234567**: Retired Egg ×18 |
+| 12:11 | **doluvie**: Pink Betta Fish (N) | **wuwsweet**: Ride-A-Pet Potion |
+| 12:11 | **victorasangel**: Candicorn (FR) | **luuuuker1**: Meerkat (NFR) |
+| 12:11 | **Okeypo56**: Arctic Fox, Lava Dragon | **Hellokittybot8**: Aurelicorn |
+| 12:06 | **ilovebikes100**: Meerkat (N) | **caxarberdok**: Albino Monkey (R) |
+| 12:06 | **gugugaga676767841**: Haetae (FR) | **katamerle**: Hedgehog (FR), Fairy Bat Dragon (FR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
