@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 10:46 UTC by the scrape workflow._
+_Updated 2026-12-28 10:55 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 10:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 73,491 | 2026-12-28T10:45 |
-| elve | 48 | 83,996 | 2026-12-28T10:45 |
+| amvgg | 48 | 73,841 | 2026-12-28T10:55 |
+| elve | 48 | 84,474 | 2026-12-28T10:55 |
 
-## AMVGG completed trades: 238,403 total
+## AMVGG completed trades: 238,461 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 2,133 |
+| 2026-12-28 | 2,191 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,21 +39,21 @@ _Updated 2026-12-28 10:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:45 | **certifi3d_char**: Flamingo (FR), Lebkuchilla (MFR), Pet Handler Pro Certificate | **iq0twix**: Cabbit (FR) |
-| 10:45 | **MathildeFX924**: Puptune ×2 | **cutesyaeris**: Lebkuchilla |
-| 10:45 | **You_kwin666**: Ride-A-Pet Potion | **Azamiscrt**: Angelic Mistletroll ×18 |
-| 10:45 | **skywxIkerr**: Strawberry Hatchlings (NFR) | **Sunday_isit**: Aurelicorn ×3, Cake Friend (N) |
-| 10:45 | **loeanii**: Fly-A-Pet Potion, Reindeer Dragon ×4, Purrowl (N) | **Julzy_Gacha13**: Reindeer Dragon (M) |
-| 10:45 | **ooxinzz**: Tutu, Purple Heart Glasses, Knitted Pumpkin Hat | **miamarlow**: Ride-A-Pet Potion |
-| 10:45 | **BRATZZZZZX**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **yk_xlea**: Strawberry Tortle |
-| 10:45 | **cxar_25**: Turtle (FR) ×5, Goose (R), Goose ×2, Kangaroo (FR) | **Sevendarkmoon**: Frost Dragon (FR) |
-| 10:45 | **24kk_Zayyy**: Ride-A-Pet Potion | **AzWasntTaken**: Crystal Egg ×18 |
-| 10:45 | **sutclifflol**: Crystal Egg ×18 | **24kk_Zayyy**: Ride-A-Pet Potion |
-| 10:45 | **tackgooo**: Haetae (R), Fly-A-Pet Potion | **Lovely191981**: Evil Unicorn (FR) |
-| 10:45 | **Mr_Robot1020**: Candicorn (MFR), Candicorn (NR), African Wild Dog (R), Dalmatian (FR), Hedgehog (FR), Strawberry Shortcake Bat Dragon (FR), Peppermint Penguin (R), Meerkat, Ice Cream Hermit Crab (NR), Ride-A-Pet Potion ×2 | **AvaCometfish961**: Shadow Dragon (FR) |
-| 10:45 | **maplesinautumn**: Reindeer Dragon ×6 | **CTALUHHH**: Reindeer Dragon (N) |
-| 10:45 | **Mariia_milkii**: Hedgehog (FR), Ride-A-Pet Potion ×3, Lava Racer, Ghost Kitty Backpack | **Christmas12345604759**: Cow (NFR) |
-| 10:45 | **Deezpois**: Ride-A-Pet Potion | **jaundita23**: Dumpling Friend Hat |
+| 10:55 | **Admtrading58**: Frost Fury (R), Clover Cow (NR) | **mislilka12**: Strawberry Hatchlings (R) |
+| 10:55 | **millionrose2**: Reindeer Dragon ×18 | **VortexKrakenB248**: Pet Handler Pro Certificate |
+| 10:55 | **lkmsdfw**: Hot Doggo (FR), Ride-A-Pet Potion ×2 | **puppiesxpawws**: Goose (FR) |
+| 10:55 | **lkmsdfw**: Cow (FR) | **sunnieFlow**: Strawberry Hatchlings, Pig (FR), Munchkin Cat (R), Ride-A-Pet Potion |
+| 10:55 | **lkmsdfw**: Cow (FR) | **gag_gaag**: Lion (FR), Arctic Fox (FR), Arctic Fox (R) |
+| 10:55 | **KSigmaK_676**: Cryptid (MFR), Unicorn Horn | **elielyande**: Bat Dragon (FR) |
+| 10:55 | **OOzzZz33**: Ride-A-Pet Potion ×2 | **Alls530**: Llama (R) |
+| 10:55 | **IhateEveryone_Slay**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **LumDayy**: Dango Penguins (NFR) |
+| 10:55 | **Pxrozcoyg**: Aurelicorn, Santa Hat, Koala (MR) | **xXDreamqcloudsXx**: Kangaroo (FR) |
+| 10:55 | **fhkzsz4**: Kangaroo (FR), Lava Wolf (NR) | **dummydum5555**: Turtle (FR) |
+| 10:55 | **riceb4II**: Puptune (MR), Lamb (R), Corn Doggo (R), Unicorn, Pretty Pony, Lebkuchilla, Amami Rabbit | **xXHoneyO_oXx**: Werewolf (R) |
+| 10:55 | **desireahe**: Cabbit (FR) | **elgato727272**: Siamese Cat, Tilcayo |
+| 10:55 | **uziizvt**: Goose (FR), Alpaca | **MK_gorlovoi42rub**: Cow (FR), Turtle (FR), Arctic Fox (FR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
+| 10:55 | **luvhtildaxx**: Mermicorn, Rain Cloud Hat, Ice Cream Cone Hat | **TheTrollerEvie_xx**: Christmas Pudding Pup (MFR) |
+| 10:55 | **H23rtCrush**: Bunny Swirl (MR), Spring Bunny Hood | **LailaKaufman3**: Munchkin Cat |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
