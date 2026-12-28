@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-28 20:11 UTC by the scrape workflow._
+_Updated 2026-12-28 20:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-28 20:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 48 | 93,228 | 2026-12-28T20:11 |
-| elve | 48 | 107,316 | 2026-12-28T20:10 |
+| amvgg | 48 | 93,417 | 2026-12-28T20:15 |
+| elve | 48 | 107,368 | 2026-12-28T20:16 |
 
-## AMVGG completed trades: 241,256 total
+## AMVGG completed trades: 241,257 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-28 | 4,986 |
+| 2026-12-28 | 4,987 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
 | 2026-12-25 | 5,472 |
@@ -39,6 +39,7 @@ _Updated 2026-12-28 20:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 20:15 | **Pycckuu_Zelobek2009**: Strawberry Shortcake Bat Dragon Backpack | **sunday0_01**: Fly-A-Pet Potion ×3 |
 | 20:11 | **a_7qx**: Giraffe (NFR), Cow (FR), Turtle (FR) | **j4sp3r101**: Bat Dragon (FR) |
 | 20:11 | **j4sp3r101**: Hedgehog (FR), Arctic Reindeer (FR), 2022 Birthday Cake | **Cutepatate088**: Strawberry Hatchlings (MFR) |
 | 20:11 | **silvergrillx**: Lion Cub (MFR), Clockwork Mouse (N) | **2yzkk**: Cabbit (NFR) |
@@ -53,7 +54,6 @@ _Updated 2026-12-28 20:11 UTC by the scrape workflow._
 | 20:11 | **nardoii**: Turtle (FR), Elephant (FR), Strawberry Hatchlings, Strawberry Penguin (R), Frost Fury (FR), Frost Fury (R), Dango Penguins (NR) | **XxPastelliox**: Owlbear (MFR) |
 | 20:11 | **YrzTrulyRaphi**: African Wild Dog (FR), Alpaca (NFR), Fly-A-Pet Potion, Cheetah | **kaylamicmi**: Bush Elephant (MFR), Arctic Fox (MFR) |
 | 20:11 | **Al3xisplays_123**: Siamese Cat (R), Lebkuchilla, Ermine, Mongoose | **p1rcze**: Siamese Cat (FR) |
-| 20:11 | **Random_AItx**: Hot Doggo (FR) | **lovelydove480**: Turtle (FR), Munchkin Cat (FR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
