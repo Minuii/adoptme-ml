@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 21:46 UTC by the scrape workflow._
+_Updated 2026-12-29 21:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 21:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 94,785 | 2026-12-29T21:46 |
-| elve | 49 | 109,806 | 2026-12-29T21:46 |
+| amvgg | 49 | 95,146 | 2026-12-29T21:56 |
+| elve | 49 | 110,473 | 2026-12-29T21:55 |
 
-## AMVGG completed trades: 247,570 total
+## AMVGG completed trades: 247,618 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 5,209 |
+| 2026-12-29 | 5,257 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 21:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:46 | **onyx11414**: Candicorn, Spring Bunny Hood | **BXNNIELoVE**: 2022 Birthday Cake |
-| 21:46 | **cheekymonkey0126**: Garden Egg ×2 | **whereismyl0ver**: Skunk, Retired Egg |
-| 21:46 | **mm2profi417**: Ride-A-Pet Potion ×2 | **supersuspens**: Fly-A-Pet Potion |
-| 21:46 | **wqqwsu**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×3 | **0nionkitty**: Elephant (FR) |
-| 21:46 | **faithfulfareedah**: Peppermint Penguin (NFR) | **Ceviche_970**: Cryptid (FR) |
-| 21:46 | **wherearewenow5**: Bat Dragon (NFR), Chocolate Chip Bat Dragon (NR) | **xChill_Willx**: Bat Dragon (FR) ×2, Frost Dragon (FR), Jester Dragon (NFR) |
-| 21:46 | **yaelthebannana**: Happy Duckling, Tasmanian Devil, Cow Calf | **abbyissocool_lol**: Ride-A-Pet Potion |
-| 21:46 | **Valopraa01**: Hedgehog (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Adopt_MeTrading245**: Cow (NFR) |
-| 21:46 | **ROCKY999reign18**: Slime | **lQw0kss**: Kiwi Kiwi ×6 |
-| 21:46 | **jboonw**: Banana Car ×4, Hoverboard, Hovercar, Ice Cream Truck, Imagination Box, Princess Carriage, Galleon, RGB UFO, Spinning Teacup Vehicle, Stocked Santa Sleigh, Camper Van, Candy Camper | **VeiledVampp**: Ride-A-Pet Potion ×3 |
-| 21:46 | **HahaTigrica**: Matcha Cat | **jiigu0**: Fly-A-Pet Potion ×3 |
-| 21:46 | **Demonslayerlover_55**: Soulfire Animated Sticker ×5, Candicorn Sticker ×4, Sledding Penguin Sticker | **Itz_CoffeeMochi**: Blue Cat Ear Headphones |
-| 21:46 | **Cutepatate088**: Tilcayo (MFR), Kiwi (M) | **obvirome6**: Hare (MFR), Cabbit (NFR), Red Dutch Guinea Pig |
-| 21:46 | **piggyking1234567sis**: Lebkuchilla | **1dayto100dayrich09**: Angelic Mistletroll (N), Angelic Mistletroll ×8 |
-| 21:46 | **xXxLunightxXx**: Aurelicorn | **Liksi0101**: Ride-A-Pet Potion ×9 |
+| 21:56 | **ZaneCrew12**: Snowy Fox ×12, Chihuahua ×6 | **0UwUCuteGirlUwU0**: Ride-A-Pet Potion ×6 |
+| 21:56 | **wragom_fikk**: Arctic Reindeer (FR) | **noamchocolatito**: Mini Pig (FR) |
+| 21:56 | **Fur0kan_344**: 2D Kitty (MR), Ride-A-Pet Potion ×3 | **divineproblem**: Kangaroo (FR) |
+| 21:56 | **hello_meu33**: Chocolate Chip Bat Dragon (FR), Turtle (FR) ×2, Turtle (R), Kangaroo (FR), Fairy Bat Dragon, Sugar Axolotl (FR) | **Fur0kan_344**: Albino Monkey (MFR) |
+| 21:56 | **cuttiiesara**: Toaster Hat, Ice Cream Cone Hat, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **adoptmejourney83**: Kangaroo (FR) |
+| 21:56 | **cutiemoonplalmira**: Strawberry Shortcake Bat Dragon (NFR), Cryptid (FR), Hot Doggo (NR), Alpaca (NR), Dalmatian (FR) ×2, Dalmatian, Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) ×2, Mini Pig (FR), Kangaroo (NFR), Cow (FR), Peppermint Penguin | **kiostockers**: Cryptid (MFR) |
+| 21:56 | **SPovitzki**: Chameleon (M) | **MonkeyNxah**: Aurelicorn |
+| 21:56 | **alisvqqi**: Ride-A-Pet Potion, Lebkuchilla | **GrigaSoldado**: Fly-A-Pet Potion |
+| 21:56 | **xBabybunnie0**: Cryptid (MFR), Cryptid (NFR), Alpaca (NFR), Tiny Wings | **roxceie**: Haetae (MFR) |
+| 21:56 | **Cutepatate088**: Pig (FR) | **KotMonster7**: Fly-A-Pet Potion, Ride-A-Pet Potion ×11 |
+| 21:56 | **Kitti_59350**: Chimera, Red Squirrel, Purrowl | **Alexistee1**: Ride-A-Pet Potion |
+| 21:56 | **GONEP12Y**: Hedgehog (FR), Lion (FR), Strawberry Hatchlings, Frost Fury (R) | **sigmaizzmailovvvv2**: Evil Unicorn (FR) |
+| 21:56 | **Just_Mattluo**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **sonka_02280**: Pig (R) |
+| 21:56 | **James2_tuff**: Dalmatian (FR), Cherub Chipmunk (M), Ride-A-Pet Potion | **1ghun9Gy**: Cow (FR), Fairy Bat Dragon (FR) |
+| 21:56 | **AMINO4KA7U**: Pig (FR) | **cha1nk1ss**: T-Rex (N), Dodo (R), Green Butterfly (R), Golden Ladybug (FR), Winged Horse (R), Chimera (R), Rat (NR), Zombie Wolf, Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
