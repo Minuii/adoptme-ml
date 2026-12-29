@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 03:31 UTC by the scrape workflow._
+_Updated 2026-12-29 03:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 03:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 58,204 | 2026-12-29T03:31 |
-| elve | 49 | 65,706 | 2026-12-29T03:31 |
+| amvgg | 49 | 58,571 | 2026-12-29T03:41 |
+| elve | 49 | 66,374 | 2026-12-29T03:41 |
 
-## AMVGG completed trades: 243,097 total
+## AMVGG completed trades: 243,121 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 736 |
+| 2026-12-29 | 760 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 03:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:31 | **TheGamerNoob555Xd**: Propeller Hat | **1kOwls**: Haetyphoon (FR) |
-| 03:31 | **CuentaFake_84**: Copycat | **Masiyiko**: Glacier Moth, Kookaburra (F) |
-| 03:31 | **OPlegend08**: Aurelicorn ×2 | **MOCHI_WOLFICECREAM**: Sakura Spirit (NFR) |
-| 03:31 | **vaniixli**: Tiny Wings, Ride-A-Pet Potion | **minchik1n**: Shark Puppy |
-| 03:31 | **restfulll0ve**: Zombie Wolf (MR), Pet Handler Pro Certificate ×2, Pink Cat Ear Headphones, Ride-A-Pet Potion | **000200020002000200FW**: Turtle (FR) |
-| 03:31 | **Miusa64**: Kangaroo (NFR), Sugar Glider (FR), Werewolf (NFR), Werewolf (FR), Chocolate Chip Bat Dragon (R), Frost Fury (FR), Caelum Cervi (NFR), Harp Seal (MR), Jester Dragon | **dashe4kavbb**: Owl (FR) |
-| 03:31 | **alohaxstephhh**: Badger (N) | **inquistorkitty26**: Snowshoe Hare ×2 |
-| 03:31 | **PARAZITKA14888**: Kangaroo (R), Ride-A-Pet Potion | **37Diamonds**: Kangaroo (FR) |
-| 03:31 | **pinkhumanbarbie**: Caterpillar (MFR), Border Collie (MFR), Bunny Swirl (MFR), Ezo Flying Squirrel (MFR) | **nicole282758**: Cabbit (MFR) |
-| 03:31 | **vladploh**: Strawberry Hatchlings | **m_uf1n**: Ride-A-Pet Potion ×8 |
-| 03:31 | **ContentOtter9075**: Groundhog (MFR), French Bulldog (MFR), Spring Bunny Hood | **staydqne**: Honey Badger (MFR) |
-| 03:31 | **Iloveaboptme12519**: Crocodile (R) | **WellOne123**: Cozy Cabin |
-| 03:31 | **Myrahfls9**: Chihuahua (MR), Bloodhound (MR), Musk Ox (MR), Maine Coon (MFR), Punk Pony (MR), Seahorse (MFR), Ice Cream Cone Hat | **OPlegend08**: Strawberry Hatchlings (NFR), Paint Sealer |
-| 03:31 | **manucraftyt01tina**: Strawberry Hatchlings | **NotSoAfraid**: S'mores Raccoon (NR), Ride-A-Pet Potion ×3 |
-| 03:31 | **manucraftyt01tina**: Strawberry Hatchlings ×5 | **manuaxolotyorignl**: Cabbit (R) |
+| 03:41 | **nnoixz**: Snowy Fox ×10 | **IDK888240**: Ride-A-Pet Potion ×2 |
+| 03:41 | **M4rflb**: Feesh (NR), Feesh (N), Reindeer Dragon (F) | **Y4r3tzy09**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 03:41 | **killerman_xd1**: Reindeer Dragon ×12 | **CakeRose17**: Ride-A-Pet Potion |
+| 03:41 | **piripripir**: Shiver Wolf (N) | **Itz_CoffeeMochi**: Rainbow Stroller, Strawberry Stroller |
+| 03:41 | **Blaze_SavageYT**: Snowshoe Hare (M) | **Stony_PlayzYT**: Fly-A-Pet Potion |
+| 03:41 | **sorryimsweetx_v**: Lebkuchilla (MFR), S'mores Raccoon (MFR), Tuxedo Cat (MFR), Panda (MFR) ×2, Black Springer Spaniel (MFR), Water Rabbit (MFR), Binturong (MFR) ×2, Catte (MFR), Yeti (MFR), Irish Water Spaniel (MFR) | **Supermazitom**: Candyfloss Chick (MFR) |
+| 03:41 | **fefepandapro**: Flaming Fox (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **ImBrokee_0**: Cabbit (R) |
+| 03:41 | **LieutenantRossi_01**: Brown Bear, Platypus, Rhino, Hare (NFR) | **PARAZITKA14888**: Kangaroo (FR) |
+| 03:41 | **Nyxenor**: Fly-A-Pet Potion ×3 | **musiicals**: Ride-A-Pet Potion ×6 |
+| 03:41 | **kaylamicmi**: Orchid Butterfly (MFR), Orchid Butterfly (NFR), Diamond Butterfly (MFR) | **atracttion**: Crow (MFR), Frost Dragon (FR), Cow (MFR), Cupid Dragon (MFR), Puffer Fish (MFR), Ride-A-Pet Potion |
+| 03:41 | **ASCRR179**: Snow Globe Box ×18 | **charlio2013**: Lebkuchilla |
+| 03:41 | **Adoptmetradingalt82**: Sea Slug (MFR), Puffer Fish (MFR) | **Urf4v_earthling**: Bush Elephant (MFR) |
+| 03:41 | **yam6766**: Harp Seal (MFR), Fly-A-Pet Potion | **Jokes0nHer**: Golden Penguin (MFR) |
+| 03:41 | **usben1apple**: African Wild Dog (FR) | **Notcat_zz**: Cryptid (FR) |
+| 03:36 | **liofe1**: Burger Bear, Castle Hermit Crab, Black Macaque, Ghost Kitty Backpack | **Amberkat23**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
