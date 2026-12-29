@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 11:31 UTC by the scrape workflow._
+_Updated 2026-12-29 11:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 11:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 73,431 | 2026-12-29T11:31 |
-| elve | 49 | 82,246 | 2026-12-29T11:31 |
+| amvgg | 49 | 73,777 | 2026-12-29T11:41 |
+| elve | 49 | 82,746 | 2026-12-29T11:40 |
 
-## AMVGG completed trades: 244,649 total
+## AMVGG completed trades: 244,652 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 2,288 |
+| 2026-12-29 | 2,291 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,6 +39,9 @@ _Updated 2026-12-29 11:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:41 | **Agnesa_hamster1**: Mini Pig (FR), Kangaroo (NFR), Kangaroo (FR), Pig (FR), Arctic Fox (R) ×2, Ring-Tailed Lemur (NR), Harp Seal, Ride-A-Pet Potion ×3 | **snyyyp**: Balloon Unicorn (FR) |
+| 11:41 | **ruzana627373**: Munchkin Cat ×2, Husky | **iiStxberryMilkx**: Siamese Cat |
+| 11:36 | **alisvqqi**: Arctic Fox (R), Crocodile (R), Ride-A-Pet Potion | **vveliemj**: Turtle (FR) |
 | 11:31 | **you_mybro9**: German Shepherd (NR), Lunar Gold Tiger | **ia_pud0r463791**: Copycat, Strawberry Clip |
 | 11:31 | **Deezpois**: Field Mouse | **watzap6721**: Spring Bunny Nose, Harp Seal, Pupcicle |
 | 11:31 | **super_dishik**: Boohoo (N) | **fwaiza**: Retired Egg ×8 |
@@ -51,9 +54,6 @@ _Updated 2026-12-29 11:31 UTC by the scrape workflow._
 | 11:31 | **fayesweet13**: Aurelicorn | **TBNRhydra2**: Strawberry Hatchlings, Ride-A-Pet Potion ×2 |
 | 11:31 | **wragom_fikk**: Arctic Fox (FR) ×2 | **shabsiscute**: Candyfloss Chick (FR) |
 | 11:31 | **Robok66_5**: Fly-A-Pet Potion ×4, Strawberry Hatchlings, Ride-A-Pet Potion | **lkmsdfw**: Crocodile (FR) |
-| 11:31 | **jypit7p179**: Munchkin Cat, Strawberry Hatchlings ×2, Strawberry Hatchlings (F) | **Katty_1232288**: Strawberry Hatchlings (NFR) |
-| 11:31 | **liayrsa**: Lebkuchilla ×2 | **Jemmajustslayy**: Ice Cream Hermit Crab |
-| 11:31 | **marketkaaa_11**: Ginger Cat ×18 | **retrywe24**: Kitty Biscuit |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
