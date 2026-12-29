@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 10:31 UTC by the scrape workflow._
+_Updated 2026-12-29 10:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 10:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 71,286 | 2026-12-29T10:31 |
-| elve | 49 | 80,143 | 2026-12-29T10:31 |
+| amvgg | 49 | 71,646 | 2026-12-29T10:41 |
+| elve | 49 | 80,650 | 2026-12-29T10:40 |
 
-## AMVGG completed trades: 244,418 total
+## AMVGG completed trades: 244,444 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 2,057 |
+| 2026-12-29 | 2,083 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 10:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:31 | **lol_kotuk34**: Kangaroo (FR), Aurelicorn, Strawberry Hatchlings, Ride-A-Pet Potion | **lyncshen**: Cow (FR) |
-| 10:31 | **cnjsdmonlu**: Owl (NFR) ×2 | **iuytghjbnm**: Frost Dragon (FR) ×2, Owl (FR), Parrot (FR) |
-| 10:31 | **mediumrarebalot**: Australian Kelpie | **Xnixht**: Christmas Pudding House |
-| 10:31 | **RajaJawa0404**: Ezo Flying Squirrel ×18 | **amado2317**: Fly-A-Pet Potion |
-| 10:31 | **t0mbston2e**: Matcha Cat | **Galaxy_King245**: Gold Crown |
-| 10:31 | **Youtube_kuyang**: Caterpillar (NFR) | **5689kgf02**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion |
-| 10:31 | **urtukasltu11**: Frost Unicorn (MFR), Lebkuchilla (M) | **symon_jety**: Candicorn (MFR) |
-| 10:31 | **graceteh1709**: Chihuahua ×4 | **H4RUHIK0**: Ride-A-Pet Potion |
-| 10:31 | **Headless_143**: Aurelicorn (N), Ride-A-Pet Potion | **Babielily1**: Aurelicorn (N) |
-| 10:31 | **rikialt_1234**: Strawberry Tortle (FR), Strawberry Penguin (FR), Jester Dragon (FR), Golden Penguin (FR), Gaelic Fae (NFR), Ride-A-Pet Potion | **Diec19Nuevec**: Cow (FR) |
-| 10:31 | **Diiboxu**: Turtle (R), Fairy Bat Dragon (FR), Kangaroo (R), Arctic Fox (R), Fly-A-Pet Potion | **pooby428**: Cow (NFR) |
-| 10:31 | **PrincessA1496**: Fly-A-Pet Potion, Ancient Dragon ×2, Skelicorn ×2 | **nastyatsq**: Pet Handler Pro Certificate |
-| 10:31 | **FrontalSphere85**: Lebkuchilla (N), Ride-A-Pet Potion | **Babielily1**: Spring Bunny Hood |
-| 10:31 | **C2222BA**: Crocodile (FR) ×2, Pig (R) | **Babielily1**: Aurelicorn (N) |
-| 10:31 | **Fernando_13146**: Cake Friend, Hawk | **itsvaleriaotz**: Ride-A-Pet Potion |
+| 10:41 | **slynyan**: Dragonfruit Fox (R), Fire Foal (N) ×2, Snowshoe Hare (N), Cherub Chipmunk ×2 | **Joey10_tt**: Ride-A-Pet Potion ×2 |
+| 10:41 | **Mandarinka_UvU**: Ride-A-Pet Potion, Glormy Dolphin ×3 | **snehathebest22**: Fly-A-Pet Potion |
+| 10:41 | **TwinShazy**: Cradle Stroller | **MilkandClip**: Ride-A-Pet Potion |
+| 10:41 | **Elijah7267**: Beaver (M), Snow Puma (M), Bison (N) | **rats4441**: Ride-A-Pet Potion |
+| 10:41 | **sofik_limonchik**: Gemstone Egg ×5 | **Pipkaaaa7**: Ride-A-Pet Potion ×2 |
+| 10:41 | **mitsuri_w5**: Ride-A-Pet Potion ×12, Fly-A-Pet Potion ×5 | **jiigu0**: Kangaroo (FR) |
+| 10:41 | **pasha_zara**: Ride-A-Pet Potion ×4 | **Sharkie0020**: Robin (MFR) |
+| 10:36 | **StealthShadow9682**: Ride-A-Pet Potion ×10 | **123sonya_228**: Aurelicorn |
+| 10:36 | **SHHH_6080**: Fly-A-Pet Potion | **123sonya_228**: Wood Pigeon |
+| 10:36 | **K0LB13H**: Strawberry Hatchlings (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **XxwalaylingawxX**: Strawberry Tortle |
+| 10:36 | **kk1a777**: Blazing Lion (NFR), Strawberry Shortcake Bat Dragon (FR), Aurelicorn (N), Strawberry Hatchlings (NFR) | **katxyria**: African Wild Dog (NFR) |
+| 10:36 | **p4lerii**: Peach Owl | **Syrinice_Playz**: Tuxedo Cat |
+| 10:36 | **XxrenolovexX1**: Leopard Cat, Indian Flying Fox ×2, Mr. Whiskerpips, Scarlet Butterfly, Albino Bat, Gingerbread Hare, Gingerbread Reindeer, Castle Hermit Crab, Toasty Red Panda ×2, Pupcake, Chocolate Dutch Guinea Pig, Burning Bunny | **Alicenotalicegamery**: Sheeeeep |
+| 10:36 | **r8sejuniorr**: Seagull Yell Animated Sticker | **vlv_var1kiz1488868**: Ride-A-Pet Potion ×9 |
+| 10:36 | **beth_tam10ALT**: Goat, Copycat, Field Mouse, Dango Penguins (N), Spring Bunny Hood | **Lda280**: Unicorn Horn |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
