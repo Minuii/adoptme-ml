@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 09:11 UTC by the scrape workflow._
+_Updated 2026-12-29 09:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 09:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 69,177 | 2026-12-29T09:11 |
-| elve | 49 | 77,847 | 2026-12-29T09:10 |
+| amvgg | 49 | 69,338 | 2026-12-29T09:15 |
+| elve | 49 | 77,882 | 2026-12-29T09:16 |
 
-## AMVGG completed trades: 244,158 total
+## AMVGG completed trades: 244,169 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 1,797 |
+| 2026-12-29 | 1,808 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 09:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:15 | **dylanhyperfan1000**: Hare (MFR), Alley Cat (MFR), Flaming Fox (MFR), S'mores Raccoon (MFR) | **gavinmrgoon**: Candicorn (MFR) |
+| 09:15 | **v1amt**: Haetae (NFR), Cryptid (NFR), African Wild Dog (NFR), Strawberry Shortcake Bat Dragon (NFR), Rainbow Maker | **OL1YSGL4M**: Haetae (MFR) |
+| 09:15 | **v1amt**: Peppermint Penguin (NFR), Hare (MFR), Moose Calf (MFR), Unicorn Horn | **amirarth**: Cryptid (NFR) |
+| 09:15 | **har_uuk**: Holly Moth (M) | **Hanabi_GaminY2**: Ride-A-Pet Potion |
+| 09:15 | **luiscae3**: Hedgehog | **AnitaGame08**: Dalmatian (R), Pig, Ride-A-Pet Potion, Pet Handler Pro Certificate |
+| 09:15 | **Just_Kerri4nnnnn**: Harp Seal (MFR) ×2 | **mwahssclara**: Moose Calf (MFR) |
+| 09:15 | **n1qsh**: Elephant (NFR), Cow (FR), Flamingo (FR), Unicorn Horn, Border Collie, Candicorn (R), Ride-A-Pet Potion ×3 | **gogolchmogol82**: Balloon Unicorn (FR) |
+| 09:15 | **codasty15**: Border Collie (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×10 | **annoarrchikk**: Turtle (FR) |
+| 09:15 | **Rita_4862**: Ride-A-Pet Potion ×9 | **yeetimaheadout7**: Strawberry Hatchlings (FR) |
+| 09:15 | **oda_dozaa037**: Fly-A-Pet Potion | **GamerPonPonPlayer**: Black Scooter |
+| 09:15 | **bisogoj**: Frostbite Bear | **OPlegend08**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Leopard Cat ×2 |
 | 09:11 | **Kooruja**: Squid | **013xdais**: Ride-A-Pet Potion |
 | 09:11 | **Vasilisa_srt**: Cryptid (R), Peppermint Penguin (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **usben1apple**: African Wild Dog (FR) |
 | 09:11 | **Ira_20086**: Ride-A-Pet Potion | **Sunfl0werBee17**: Crystal Egg ×18 |
 | 09:11 | **Krismasterdang**: Evil Unicorn (FR), Goose (FR) ×3, Goose, Ride-A-Pet Potion ×6 | **BLACKFROG7891**: Frost Dragon (FR) |
-| 09:11 | **tradefoorgood3**: Snowy Bear, Snow Globe Box ×17 | **zqwuhl**: Ride-A-Pet Potion |
-| 09:11 | **iiqxomi**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate, Ice Golem (R), Ride-A-Pet Potion | **Catcik_UA**: Strawberry Hatchlings |
-| 09:11 | **cyberwarriorsuper**: Ride-A-Pet Potion ×2 | **TrvstedEmX**: Chihuahua ×10 |
-| 09:11 | **itsvaleriaotz**: Ride-A-Pet Potion | **ItsMeNoah6745**: King Penguin, Halloween Evil Dachshund, Evil Basilisk, Lammergeier, Shetland Pony White, Bird of Paradise |
-| 09:11 | **MironDalbaeb19let19**: Dalmatian (FR), Goose (FR), Alpaca, Flamingo (FR) ×2, Crocodile (R), Pig (R) ×2, Lebkuchilla | **Fox2Fi**: Cow (MFR) |
-| 09:11 | **n34ri4hd4n311e**: Ride-A-Pet Potion ×9 | **heladitoooUnU**: Fly-A-Pet Potion ×5 |
-| 09:11 | **TZY530**: Frost Fury (NFR), 2022 Birthday Party Horn, Ride-A-Pet Potion | **yusokini25**: Turtle (FR) |
-| 09:11 | **onlysiennaxc**: Giant Anteater (MFR), Giant Anteater (NFR), Bush Elephant | **igaao**: Sea Slug (MFR) |
-| 09:11 | **ColonelThanadol**: Mini Pig (NFR), Chocolate Chip Bat Dragon (R), Cow (FR), Kangaroo (FR) | **iamsoawsome670**: Owl (FR) |
-| 09:11 | **Furina5556**: Buffalo (N) ×3 | **mokafiles**: Buffalo ×12 |
-| 09:11 | **Dihg1tal**: Lion (FR), Tiny Wings | **Some_possessedperson**: Turtle (FR) |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
