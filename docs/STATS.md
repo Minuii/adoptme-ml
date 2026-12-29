@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 13:01 UTC by the scrape workflow._
+_Updated 2026-12-29 13:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 13:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 75,974 | 2026-12-29T13:01 |
-| elve | 49 | 85,121 | 2026-12-29T13:01 |
+| amvgg | 49 | 76,312 | 2026-12-29T13:11 |
+| elve | 49 | 85,670 | 2026-12-29T13:10 |
 
-## AMVGG completed trades: 244,944 total
+## AMVGG completed trades: 244,973 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 2,583 |
+| 2026-12-29 | 2,612 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 13:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:01 | **izzyxrblx00**: Pudding Cat ×3 | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 13:01 | **s0ul1n1**: Moose Calf (NFR), Ride-A-Pet Potion, Fly-A-Pet Potion | **Hasiiiiiiiiiiiii**: Munchkin Cat (FR) |
-| 13:01 | **Doggy_SecretDay1**: Turtle (FR) | **paurg300**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×9 |
-| 13:01 | **stargerthings_fan198**: Rain Cloud Hat, Head Chef, Fly-A-Pet Potion | **1tz_Miki**: Unicorn Horn |
-| 13:01 | **anutik_awesome**: Strawberry Shortcake Bat Dragon (FR) | **MOPC1982**: Hot Doggo (R), Ride-A-Pet Potion, Fly-A-Pet Potion, Slimingo (N), Kid Goat (NFR) |
-| 13:01 | **Theboy24689199**: Ride-A-Pet Potion ×9 | **just_monika1137**: Aurelicorn |
-| 13:01 | **STAZ638**: Ride-A-Pet Potion | **ASH4PL4YS**: Easter Bunny (N), Samoyed (N), Birthday Butterfly 2024 (N) |
-| 13:01 | **PrincessA1496**: Reindeer Dragon ×15 | **77732nikol**: Ride-A-Pet Potion |
-| 13:01 | **Mariarbx77**: Solaris (NFR), Ride-A-Pet Potion | **AnnaSezbian99**: Fallow Deer (FR) |
-| 13:01 | **lemur_live**: Ancient Dragon ×9, Retired Egg ×2 | **sasquatchsunset**: Ride-A-Pet Potion |
-| 13:01 | **xXNienchenXx**: Rainbow Maker, Unicorn Horn, Elephant (NFR), Mermicorn (FR), Siamese Cat (FR), Goose (FR), Fairy Bat Dragon (FR), Mini Pig (FR) | **rip_indra12345678912**: Parrot (NFR) |
-| 13:01 | **whonarci**: Copycat | **yamma_lamma3546**: Polar Bear, Harp Seal |
-| 12:56 | **abscbngma123456**: Reindeer Dragon ×16 | **itsirish5**: Ride-A-Pet Potion |
-| 12:56 | **rbxkamily**: Reindeer Dragon ×15 | **itsirish5**: Ride-A-Pet Potion |
-| 12:56 | **xisaa_sr**: Snowshoe Hare (M) | **SoapSellerr**: Fly-A-Pet Potion |
+| 13:11 | **kkh21700**: Ride-A-Pet Potion | **bellinghammygoat18**: Admin Vision Glasses |
+| 13:11 | **kuromi_8181**: Fly-A-Pet Potion ×11 | **Infinite_yuri2**: Kangaroo (FR) |
+| 13:11 | **ccortiemma**: Arctic Dusk Dragon (NR), Glacier Moth | **wisxxv_way**: Happy Clam (N) |
+| 13:11 | **the_randomgirl1812**: Ride-A-Pet Potion, Fossil Egg | **oh_eql**: Ezo Flying Squirrel (M) |
+| 13:11 | **anutik_awesome**: Slimingo (N) | **superk51103**: Fly-A-Pet Potion |
+| 13:11 | **anutik_awesome**: Scarlet Butterfly (M) | **Koshka_Alinka8**: Pancake Stack ×2 |
+| 13:11 | **melotea0**: Quokka (NR) | **ikabackflip**: Fly-A-Pet Potion |
+| 13:11 | **sunny_kate8**: Holly Moth (M) | **MohamedAmine4Ever**: Ride-A-Pet Potion |
+| 13:11 | **yuioedf**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×6 | **archi_chozza**: Kangaroo (FR) |
+| 13:11 | **XEIOyuH**: Fairy Bat Dragon (FR) | **uzoth99463**: Flamingo (FR), Fly-A-Pet Potion ×2 |
+| 13:11 | **12M060**: Ride-A-Pet Potion ×2 | **lunweup**: Pet Handler Pro Certificate |
+| 13:11 | **Ana_Thereza7**: Snowy Cookie ×15 | **STAZ638**: Ride-A-Pet Potion |
+| 13:11 | **Zaraza_Kahtan1**: Ratatoskr (M) | **wanda_vision680**: Ride-A-Pet Potion |
+| 13:11 | **victorasangel**: Orchid Butterfly ×2, Orchid Butterfly (R), Siamese Cat, Munchkin Cat, Strawberry Penguin (NFR), Latte Kitsune (MFR), Meerkat (MFR), 2022 Birthday Cake | **AvaCometfish961**: Giraffe (FR) |
+| 13:11 | **001shf**: Strawberry Shortcake Bat Dragon (FR), Cracked Egg | **aintr4y**: Aurelicorn, Strawberry Hatchlings (FR) ×2, Strawberry Hatchlings (R), Strawberry Hatchlings |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
