@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 22:41 UTC by the scrape workflow._
+_Updated 2026-12-29 22:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 22:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 96,755 | 2026-12-29T22:41 |
-| elve | 49 | 112,774 | 2026-12-29T22:40 |
+| amvgg | 49 | 96,916 | 2026-12-29T22:45 |
+| elve | 49 | 112,838 | 2026-12-29T22:46 |
 
-## AMVGG completed trades: 247,807 total
+## AMVGG completed trades: 247,841 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 5,446 |
+| 2026-12-29 | 5,480 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 22:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:41 | **Kwiitty_0x0**: Bunny Swirl (N) | **silenceddfeelings**: Sushi Penguin ×2, Koi Carp |
-| 22:41 | **DarkDissolve**: Cabbit (R), Ride-A-Pet Potion | **desiredcupcakee**: Cabbit (FR) |
-| 22:41 | **chloem0616**: Arctic Fox (NR), Pink Betta Fish (MR) | **godli_my5**: Turtle (FR) |
-| 22:41 | **URF4VLUM1N3**: Cryptid (FR) ×2, Goose, Cabbit, Dragonfruit Fox, Dango Penguins, Lebkuchilla | **NeroNdodo**: Frost Dragon (FR) |
-| 22:41 | **pollosmvg3**: Parrot (R), Siamese Cat (NFR), Goose (R), Frost Fury (NFR) | **NeroNdodo**: Frost Dragon (FR) |
-| 22:41 | **LightningCheetah2451**: Butter Knife, 2022 Birthday 5 Badge, Rain Hat | **XGhoul_SonX**: Ride-A-Pet Potion |
-| 22:41 | **Certifiedbwunnii**: Goose (FR), 2022 Birthday Party Hat ×2, Fly-A-Pet Potion ×2 | **IavaxIush**: Christmas Pudding Pup (MFR), Unicorn Horn, 2022 Birthday Cake, Ride-A-Pet Potion |
-| 22:41 | **elvqann**: Dango Penguins (N), Great Pyrenees (N), Llama (R), Majestic Pony, Lavender Dragon | **Cutewolflexi1**: Munchkin Cat |
-| 22:41 | **nhuyadoptmex**: Ride-A-Pet Potion ×2 | **aEzerinoskoo**: Poodle (M), Dingo (M) |
-| 22:41 | **Not_Graxe**: Fly-A-Pet Potion | **aEzerinoskoo**: Glyptodon (NFR) |
-| 22:41 | **cutexindo**: Matcha Cat (N) | **DioBrando_pidr**: Kangaroo (FR), Fly-A-Pet Potion |
-| 22:41 | **minchik1n**: Shark Puppy | **Syriktt**: Matcha Cat, Unicorn (NFR), Latte Kitsune |
-| 22:41 | **Drfplroz20852**: Strawberry Hatchlings | **defaultplayer12450**: Ride-A-Pet Potion ×9 |
-| 22:41 | **Kenny_Leon777**: Ride-A-Pet Potion | **aEzerinoskoo**: Aye Aye (M), River Otter (N), Black Dog (N) |
-| 22:41 | **RESTRlCTI0N**: Balloon Unicorn (FR), Frost Unicorn (MFR), Mermicorn (R) | **Thaaqueen_kk**: Haetae (NFR) |
+| 22:45 | **xGracie_1234x**: Halloween White Skeleton Dog (N), Rice Cake Rabbit (N), Spider Crab (N), Liger (N), Icy Porcupine (N) ×2, Snowy Mammoth (N) | **adoptmejourney83**: Ride-A-Pet Potion ×4 |
+| 22:45 | **vyciygctf**: Pig (NFR), Pig (FR), Pig (R) ×2, Ice Wolf (F) | **Sonic_678899**: Dalmatian (FR) |
+| 22:45 | **minchik1n**: Peppermint Penguin, Ride-A-Pet Potion | **coooker_adoptme**: 2022 Birthday Party Hat, Spring Bunny Hood, Ice Cream Cone Hat |
+| 22:45 | **24xJoys**: Bush Elephant (FR) | **lacedinpinkbows**: Rain Cloud Hat |
+| 22:45 | **jannatseifi**: Harp Seal (MFR), German Shepherd (MFR) | **Livxhze**: Latte Kitsune (MFR) |
+| 22:45 | **Aireycrumbs**: Aurelicorn, Golden Lettuce, Fly-A-Pet Potion ×2 | **cuentasvacas4**: Brown Bear (N) |
+| 22:45 | **noahiix5**: Balloon Unicorn Sticker | **awhxxemxly**: Orange Butterfly Sticker, Mini Pig Sticker, Octopus Sticker, Shark Sticker, Sakura Spirit Sticker |
+| 22:45 | **ccryingsorrows**: Rain Cloud Hat | **viviinlovewithcats**: Spring Bunny Hood, Royal Mistletroll (R), Diamond Albatross (R) |
+| 22:45 | **jboonw**: Stegosaurus ×18 | **glossyjuniorj9**: Ride-A-Pet Potion ×2 |
+| 22:45 | **facu_elpro75**: Water Rabbit ×2, Moon Rabbit | **juli_ii2018**: Flash Weasel |
+| 22:45 | **Elmasinsano_392**: Llama, Tree Kangaroo, Royal Corgi | **lowerbunny**: Fly-A-Pet Potion ×4 |
+| 22:45 | **Elmasinsano_392**: Green Butterfly, Priceless Shrimp | **lowerbunny**: Fly-A-Pet Potion |
+| 22:45 | **Elmasinsano_392**: Choco Penguin ×2, King Penguin, Halloween White Skeleton Dog ×3, Magma Snail ×2, Momma Moose | **Aslie_17**: Fly-A-Pet Potion |
+| 22:45 | **MaW_KOTNK**: Fly-A-Pet Potion | **jellyfish1248396**: Birthday Butterfly 2023 (N), 2026 Birthday Butterfly (M), Sheepdog Ducky (M) |
+| 22:45 | **TinyBunnyhere**: Ride-A-Pet Potion ×5, Cotton Candy Hat | **LIKAN_0410**: Cherry Blossom Hang Glider |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
