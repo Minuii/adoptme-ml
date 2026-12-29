@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 15:56 UTC by the scrape workflow._
+_Updated 2026-12-29 16:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 15:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 82,072 | 2026-12-29T15:56 |
-| elve | 49 | 92,403 | 2026-12-29T15:55 |
+| amvgg | 49 | 82,254 | 2026-12-29T16:01 |
+| elve | 49 | 92,436 | 2026-12-29T16:01 |
 
-## AMVGG completed trades: 245,745 total
+## AMVGG completed trades: 245,749 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 3,384 |
+| 2026-12-29 | 3,388 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,6 +39,10 @@ _Updated 2026-12-29 15:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 16:01 | **Shinebright122131**: Owl (NFR), Fairy Bat Dragon (FR), Grim Dragon, Tombstone Ghostify, Aurelicorn (R), Strawberry Hatchlings | **xsohb**: Shadow Dragon (FR) |
+| 16:01 | **q0wwzxp**: Pumpkin, Ride-A-Pet Potion | **Cutepatate088**: Arctic Fox (F) |
+| 16:01 | **ZeninCyrus**: Ezo Flying Squirrel (MR) | **H08ni**: Fly-A-Pet Potion |
+| 16:01 | **kyle_A1T**: Ghostly Cat (M), White Chef Hat | **xaliciaemmabgxx**: Ghostly Cat (MR) |
 | 15:56 | **Potato_Chipz336**: Fairy Bat Dragon (NFR), Chocolate Dutch Guinea Pig (N) | **wenermend**: Dalmatian (FR) |
 | 15:56 | **Eros3ka**: Ice Cream Heels, Purple Heart Glasses, Rotating Periscope, Orbweaver Glider, Paint Sealer ×3, Yellow Designer Backpack ×4 | **Vikakelera**: Ride-A-Pet Potion |
 | 15:56 | **TrxstedAinhoken**: Christmas Pudding Pup (MFR) | **cxXxgisellexX**: Spring Bunny Hood, Unicorn Backpack, Alley Cat (MFR), Propeller Hat, Sandwich Hat, Cotton Candy Hat |
@@ -50,10 +54,6 @@ _Updated 2026-12-29 15:56 UTC by the scrape workflow._
 | 15:56 | **vincecarlthe1**: Munchkin Cat (N), Fly-A-Pet Potion ×2 | **sigm1_1488**: Turtle (FR), Arctic Fox (R) |
 | 15:56 | **GoldenGlarings**: Giant Panda (FR) | **4qvssz**: Emperor Gorilla (MFR) |
 | 15:56 | **krabik_514**: Capuchin Monkey (NR), Three Blind Mice (N) | **pawwsweet**: Ride-A-Pet Potion |
-| 15:56 | **itsxxazra**: Robo Dog ×2 | **Delilahpink04**: Ride-A-Pet Potion |
-| 15:56 | **tpax_dashy**: Pet Handler Pro Certificate ×3 | **Koshka_Alinka8**: Harp Seal (N) |
-| 15:56 | **q0wwzxp**: Goose (NFR) | **itsprecky**: Evil Unicorn (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 15:56 | **itsprecky**: Silverback Gorilla (MFR), Slime (MFR), Black Macaque (MFR) ×2 | **Mufubunny**: Evil Unicorn (FR) |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
