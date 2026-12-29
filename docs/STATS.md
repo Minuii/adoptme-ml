@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 00:56 UTC by the scrape workflow._
+_Updated 2026-12-29 01:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 00:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 52,658 | 2026-12-29T00:56 |
-| elve | 49 | 59,628 | 2026-12-29T00:55 |
+| amvgg | 49 | 52,854 | 2026-12-29T01:01 |
+| elve | 49 | 59,667 | 2026-12-29T01:01 |
 
-## AMVGG completed trades: 242,578 total
+## AMVGG completed trades: 242,596 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 217 |
+| 2026-12-29 | 235 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 00:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:56 | **marketkaaa_11**: Crystal Egg ×18 | **rottfawn**: Ride-A-Pet Potion |
-| 00:56 | **Cutepatate088**: Candicorn (MFR), Crocodile (R) | **sashanneontop**: SSBD Sunnies |
-| 00:56 | **ADOPTME_BOT2143**: Tilcayo | **Hell0_kitty7v7xd**: Strawberry Hatchlings, Ride-A-Pet Potion |
-| 00:56 | **carlothegemer_ph**: Shark Puppy (R) | **Pxstell_Starz**: Ride-A-Pet Potion ×14 |
-| 00:51 | **Katsu_Yoon**: Dango Penguins (NR), Dango Penguins (N), Fly-A-Pet Potion, Ride-A-Pet Potion ×12 | **0MGN4SX**: Dango Penguins (MFR) |
-| 00:51 | **0MGN4SX**: Ride-A-Pet Potion | **marketkaaa_11**: Alicorn ×9 |
-| 00:51 | **xaoichaanx**: Owlbear (FR), Arctic Dusk Dragon | **multicuenta24283**: Strawberry Hatchlings |
-| 00:51 | **sonya_hello1230**: Copycat | **princess_pizzanice**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 00:51 | **max1703F**: Blazing Lion (FR), Goose (FR), Fly-A-Pet Potion | **misswoodhouseyear1**: Giant Panda (R) |
-| 00:51 | **BenjaminEagle9398**: Cryptid (NFR), Tiny Wings, Happy Clam, Irish Elk (NR) | **vaniixli**: Goose (NFR), Mini Pig, Cabbit ×2 |
-| 00:51 | **r1avtt**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×15 | **KyoWeh**: Kangaroo (FR) |
-| 00:51 | **places_unknown**: Diamond Amazon (R) | **marketkaaa_11**: Ride-A-Pet Potion ×7 |
-| 00:51 | **milasblush2**: Giant Panda (MFR) | **angelsssfounderr**: Orchid Butterfly (MFR), Cabbit (MFR), Mini Pig (MFR), Wood Pigeon (MFR), Sheeeeep (MFR), Cow (MFR), Hare (MFR) |
-| 00:51 | **fifi_kikie**: Crow (MFR) | **Lda280**: Goose (MFR), Ring-Tailed Lemur (MFR), Copycat (MFR), Nessie (MFR), Owlbear (MFR), Jester Dragon (MFR), Jousting Horse (MFR), Polar Bear (MFR), Snow Monkey (MFR), Snowball Pet (MFR), Musk Ox (MFR), Prismatic Butterfly (MFR), Turtle (R), Unicorn Horn, 2022 Birthday Party Horn, Golden Rat (MFR) |
-| 00:51 | **daisyrose1357x**: Pet Handler Pro Certificate ×2 | **lchinfy**: Tan Chow-Chow (MR) |
+| 01:01 | **tumblelina_123**: Boohoo (M) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 01:01 | **liofe1**: Back Taco, Bat Backpack | **xMilliexKitty**: Ride-A-Pet Potion |
+| 01:01 | **22_jaydenx**: Reindeer Dragon | **gamergirlunicorn3333**: Santasquatch |
+| 01:01 | **russeltj**: Munchkin Cat (N), Aurelicorn | **Elmasinsano_392**: Cabbit (FR) |
+| 01:01 | **alipolinax**: Pig | **adx_lissa**: Ride-A-Pet Potion ×11 |
+| 01:01 | **luvliehanni**: Holly Moth (M) | **ikabackflip**: Ride-A-Pet Potion |
+| 01:01 | **pepeino103**: Siamese Cat (NR), Pet Handler Pro Certificate, Holly Moth (M) | **ander3322**: Arctic Reindeer (FR), Aurelicorn |
+| 01:01 | **killerman_xd1**: Angelic Mistletroll ×18 | **omachitp**: Ride-A-Pet Potion |
+| 01:01 | **dfwdragonfly**: Angel Wings, Cotton Candy Hat ×2 | **oqenlove**: Cheetah (NFR), 2022 Birthday Cake |
+| 01:01 | **KATEKOBZIK456**: Mochi Meow (FR) | **Aslie_17**: Ride-A-Pet Potion |
+| 01:01 | **ROCKY999reign18**: Highland Cow (M) | **AdoptMe_pro6969**: Shadow Dragon Ducky (N), Cozy Mistletroll (NR), Sweetheart Rat (N), Skunk (N), Love Bird (N), Trapdoor Snail (N), Clownfish (N), Clementine Owl (N), Ladybug (N) |
+| 01:01 | **Skygui777**: Haetae (FR) | **worseningdesire**: Cryptid (FR) |
+| 01:01 | **marr_foxx**: Ride-A-Pet Potion, Easter Bunny, Rubber Ducky (M) | **XxxSachaxxX1**: 2022 Birthday 5 Badge, Chick Hat, Bunch Of Balloons |
+| 01:01 | **Alt444044**: Ride-A-Pet Potion | **AMOANICOLE78**: Alien Eyes Hat |
+| 01:01 | **0nIysla**: Ride-A-Pet Potion | **Sushinegl0w**: Skelicorn ×10 |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
