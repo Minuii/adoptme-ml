@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 04:41 UTC by the scrape workflow._
+_Updated 2026-12-29 05:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 04:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 60,607 | 2026-12-29T04:41 |
-| elve | 49 | 68,605 | 2026-12-29T04:40 |
+| amvgg | 49 | 60,819 | 2026-12-29T05:01 |
+| elve | 49 | 68,616 | 2026-12-29T05:01 |
 
-## AMVGG completed trades: 243,324 total
+## AMVGG completed trades: 243,379 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 963 |
+| 2026-12-29 | 1,018 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 04:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:41 | **ImAFurryWhyNo**: Aurelicorn, Munchkin Cat, Dango Penguins | **minquiz2**: Ninja Monkey (FR), Golden Penguin (FR), Wooly Rhino, Slimingo (NR), Frog (NFR), Peachick (NR), Ginger Cat (MR), Shiba Inu (MFR), Sakura Spirit (F), Jester Dragon, Puma (MR) |
-| 04:41 | **SmallestMascot**: Monkey King (FR), Strawberry Hatchlings (FR) | **YakubisoSon**: Cow (FR) |
-| 04:41 | **Xx20NoAh**: Unicorn, Ribbon Seal, Little Lamb | **MoonintheEarth_Luna**: Reindeer Dragon ×3 |
-| 04:41 | **Jimmyfish350**: Catte, Irish Elk | **abbyissocool_lol**: Ride-A-Pet Potion |
-| 04:41 | **Azamiscrt**: Copycat | **Paipapaprapaa**: Ride-A-Pet Potion ×4 |
-| 04:41 | **Sunfl0werBee17**: Crystal Egg ×18 | **bell_flowers**: Ride-A-Pet Potion |
-| 04:41 | **abscbngma123456**: Reindeer Dragon ×16 | **Lindaunicornio30990**: Ride-A-Pet Potion |
-| 04:41 | **zakytakynooob**: Golden King Penguin (MFR) | **Aesthetic_Ariella**: Ermine (MFR), Therapy Dog (MFR) |
-| 04:41 | **Winterunicorn128**: Candy Cane Snail (N) | **dollcloud**: S'mores Raccoon, Chihuahua, Ride-A-Pet Potion |
-| 04:41 | **lavamanos88**: Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **PookiePlayzADM**: Tilcayo |
-| 04:41 | **Chancey_Kawaii**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Kira4top**: Latte Kitsune |
-| 04:41 | **Chicken_Drumsticksss**: Owl (FR), Ride-A-Pet Potion ×2 | **kaylamicmi**: Balloon Unicorn (FR), Mini Pig (R) |
-| 04:41 | **GrindAccount_N1**: Husky (MR) | **x123nicolex**: Leopard Shark (MFR), Leopard Cat (NR) |
-| 04:41 | **usben1apple**: Shadow Dragon Ducky (MR) | **xxunicornxx791**: Fly-A-Pet Potion ×3 |
-| 04:41 | **CloudAMs**: Reindeer Dragon ×16 | **3ndM3AAlt**: Ride-A-Pet Potion |
+| 05:01 | **Traderieeeeeeeee1**: Parrot (FR) | **kaylamicmi**: Chocolate Chip Bat Dragon (NFR), Goose (R), Unicorn Horn |
+| 05:01 | **FL0W3RL0V3R8**: Christmas Pudding Pup | **UltraCircuit506**: Moon Rabbit (N), Maine Coon (N) |
+| 05:01 | **GiroWolf5fog5**: Hopbop (M), Caramelgeist (M), Hooray | **FL0W3RL0V3R8**: Fly-A-Pet Potion |
+| 05:01 | **DoughnutDucks**: Lion (NFR), Crocodile (NFR), Kangaroo (FR) | **awhxelv**: Sheeeeep (MFR) |
+| 05:01 | **sofcheke**: Strawberry Penguin (MFR), Cherry-On-Top, Vanilla Penguin (MFR), Longhorn Cow (MFR), Propeller Hat, Pet Handler Pro Certificate | **BrxkenMirrxr_Http**: Caterpillar (MFR) |
+| 05:01 | **8qgdiw9**: Reindeer Dragon ×12 | **Dxnica_chixsson25**: Ride-A-Pet Potion |
+| 05:01 | **GWAPONGDALIRE**: 2022 Birthday Cake | **FruitcakeSEALS**: 2022 Birthday Cupcake Shoes |
+| 05:01 | **LovelyMagnoliaa**: Pet Handler Pro Certificate ×5 | **Blaze_SavageYT**: Pupcake (M) |
+| 05:01 | **little_cutething**: Frost Fury (FR), Arctic Dusk Dragon, Ride-A-Pet Potion | **EmiXMisty**: Aurelicorn |
+| 05:01 | **little_cutething**: Frost Fury (FR), Great Pyrenees (N), Ride-A-Pet Potion | **EmiXMisty**: Aurelicorn |
+| 05:01 | **asteryynn**: Salamander (R), Ice Cube (R) | **AndresPatato**: Ride-A-Pet Potion |
+| 05:01 | **cwutiiestars**: Admin Abuse Egg ×10 | **melik3sanim3**: Gemstone Egg |
+| 05:01 | **CloudAMs**: Reindeer Dragon ×16 | **JuJu200LoL10**: Ride-A-Pet Potion |
+| 05:01 | **abscbngma123456**: Reindeer Dragon ×16 | **cherry_blossomh7568**: Ride-A-Pet Potion |
+| 05:01 | **Chikity19**: Peppermint Penguin (R) | **IMAO_Kiy23ALT**: Royal Corgi (MFR) |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
