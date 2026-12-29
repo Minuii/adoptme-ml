@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 23:11 UTC by the scrape workflow._
+_Updated 2026-12-29 23:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 23:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 97,802 | 2026-12-29T23:11 |
-| elve | 49 | 114,296 | 2026-12-29T23:10 |
+| amvgg | 49 | 97,991 | 2026-12-29T23:15 |
+| elve | 49 | 114,315 | 2026-12-29T23:16 |
 
-## AMVGG completed trades: 247,952 total
+## AMVGG completed trades: 247,959 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 5,591 |
+| 2026-12-29 | 5,598 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,6 +39,13 @@ _Updated 2026-12-29 23:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:15 | **DiamanteRoyale1**: Cow (FR) | **Slaythedayaway992**: Aurelicorn ×4 |
+| 23:15 | **Blaze_SavageYT**: Burning Bunny (N) | **Amvggaltacoount**: Ride-A-Pet Potion |
+| 23:15 | **adopti_asya**: Reindeer Dragon ×16 | **Popopipila1**: Ride-A-Pet Potion |
+| 23:15 | **Sisya_typaya**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×2 | **Dreemka_rbx**: Kangaroo (R) |
+| 23:15 | **ALTAMERANO10**: Gingerbread Sleigh | **Popopipila1**: Ride-A-Pet Potion |
+| 23:15 | **muniradypa**: Reindeer Dragon ×13 | **Popopipila1**: Ride-A-Pet Potion |
+| 23:15 | **NonyCarama**: Pupcicle (N) | **Islaxluca**: Fly-A-Pet Potion |
 | 23:11 | **chunlihasora**: Strawberry Shortcake Bat Dragon | **Ethtown123**: Arctic Dusk Dragon (NR), Cupid Dragon (NFR), Ride-A-Pet Potion ×2 |
 | 23:11 | **transxripts**: Fallow Deer (NFR), Pupcake (N), Ride-A-Pet Potion | **chunlihasora**: Rain Cloud Hat, Tiny Wings |
 | 23:11 | **agyhxttrxp3**: Ice Cream Cone Hat | **Jaxi_playz**: Ride-A-Pet Potion ×6 |
@@ -47,13 +54,6 @@ _Updated 2026-12-29 23:11 UTC by the scrape workflow._
 | 23:11 | **yuni89**: Strawberry Hatchlings (N) | **Siren_AriaBlaze**: Strawberry Hatchlings ×4 |
 | 23:11 | **Nosequeponermetq**: Goose (FR) | **not_farid1**: Turtle (FR), Kangaroo (FR) |
 | 23:11 | **fahrodupencheng**: Frost Dragon (FR), Ride-A-Pet Potion | **Fur0kan_344**: Turtle (FR) ×2, Flamingo (FR), Kangaroo (FR) ×3, Kangaroo (R), Arctic Reindeer (FR), Cow (FR), Siamese Cat (FR), Elephant (FR) |
-| 23:11 | **0Neizvestnost0**: Hyena (R) | **dummydum5555**: Fly-A-Pet Potion ×2 |
-| 23:11 | **Cutepatate088**: Albino Monkey | **camiilita_7w7**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×6 |
-| 23:11 | **cupid_bow2**: Moose Calf (MFR) | **xHaiitsAlexax**: Christmas Pudding Pup (MFR) |
-| 23:11 | **Kleolomhe**: Ghost Wolf, Toucan, Violet Friend, Zombie Chick, Arctic Hare, Winter Fawn, Woodpecker, Dolphin ×2, Snowy Mammoth, Clownfish | **Robert_mila**: Ride-A-Pet Potion |
-| 23:11 | **eragon1000bc**: Count Slothula ×2 | **mehnameiskawaii**: Retired Egg ×18 |
-| 23:11 | **dannysniche**: Flamingo (R) | **3mm1_Cat**: Tortoiseshell Guinea Pig, Tiny Wings |
-| 23:11 | **Depondip**: Huntsman Robin (N), Dragonfly (N), Purrowl ×4, Ginger Cat ×4, Purrowl (N) | **dummydum5555**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
