@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 04:11 UTC by the scrape workflow._
+_Updated 2026-12-29 04:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 04:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 59,641 | 2026-12-29T04:11 |
-| elve | 49 | 67,580 | 2026-12-29T04:10 |
+| amvgg | 49 | 59,830 | 2026-12-29T04:15 |
+| elve | 49 | 67,617 | 2026-12-29T04:16 |
 
-## AMVGG completed trades: 243,226 total
+## AMVGG completed trades: 243,230 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 865 |
+| 2026-12-29 | 869 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,6 +39,10 @@ _Updated 2026-12-29 04:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:15 | **JakesomeNoize10**: Lion Cub (MFR), Cherry-On-Top, 2022 Birthday Confetti Cannon | **femaIetoji**: Emperor Gorilla (MFR) |
+| 04:15 | **Klim_mons**: Ride-A-Pet Potion ×2 | **empty09898**: Mochi Meow ×18 |
+| 04:15 | **minchik1n**: Sugar Glider | **donnotinteract**: Angel Wings, Spring Bunny Hood |
+| 04:15 | **Gogoguwu47**: Pelican (MFR), Caterpillar (MFR), Crocodile (MFR) | **marshmealooo**: Hedgehog (MFR), Turtle (FR), Ice Cream Cone Hat |
 | 04:11 | **AMELIESFABXO**: Peppermint Penguin, Alpaca (R), Caterpillar | **Jadameigo**: Copycat (MFR) |
 | 04:11 | **Gogoguwu47**: Hot Doggo (MFR), Turtle (FR), Ice Cream Cone Hat | **Malteln**: Mini Pig (MFR) |
 | 04:11 | **ensayr21**: Kangaroo (FR) | **Paipapaprapaa**: Ride-A-Pet Potion ×16, Fly-A-Pet Potion ×2 |
@@ -50,10 +54,6 @@ _Updated 2026-12-29 04:11 UTC by the scrape workflow._
 | 04:11 | **Svnset_st4r2Xx**: Kangaroo (R), Polar Bear (NFR), Ghost Bunny (NFR) | **Fox2Fi**: Munchkin Cat (NFR) |
 | 04:06 | **JellaBean13**: Harp Seal (N) | **settlingpetals**: Tortuga de la Isla |
 | 04:01 | **feelinlovable**: Cryptid (FR) | **gabbie09209**: Peppermint Penguin (NFR), Unicorn (NFR) |
-| 04:01 | **1kOwls**: Banana Hat | **killerman_xd1**: Reindeer Dragon ×14 |
-| 04:01 | **alisawwou**: Candyfloss Chick (NFR), Goldhorn (MFR), Strawberry Hatchlings | **penjieer**: Evil Unicorn (FR) |
-| 04:01 | **iuliandia**: Coyote, Admin Abuse Egg ×4 | **Brooklyn13177**: Dance of Hatchlings Sticker |
-| 04:01 | **mushroomsaremyfav2**: Cheetah (MFR), Kiwi (M), Strawberry Hatchlings, Ranger Beaver (MR), Latte Kitsune (NFR) | **fortress0f**: Cryptid (FR) |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
