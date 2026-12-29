@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 00:41 UTC by the scrape workflow._
+_Updated 2026-12-29 00:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 00:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 52,090 | 2026-12-29T00:41 |
-| elve | 49 | 58,969 | 2026-12-29T00:40 |
+| amvgg | 49 | 52,271 | 2026-12-29T00:46 |
+| elve | 49 | 58,989 | 2026-12-29T00:46 |
 
-## AMVGG completed trades: 242,545 total
+## AMVGG completed trades: 242,552 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 184 |
+| 2026-12-29 | 191 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,6 +39,13 @@ _Updated 2026-12-29 00:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:46 | **N1ghtLoom**: Haetyphoon (MFR), Ride-A-Pet Potion ×2 | **9fr4356**: Chocolate Chip Bat Dragon (FR) |
+| 00:46 | **Asi_niki**: Skunk, Snowshoe Hare (N) ×2, Tiny Whiskerpips, Angelic Mistletroll | **N1ghtLoom**: Lebkuchilla |
+| 00:46 | **tater_totsforl**: Frostbite Bear (FR), Jester Dragon (FR) | **avokado_xer**: Werewolf (FR) |
+| 00:46 | **Ihnver**: Haetae (FR) | **KingSantix05**: Vampire Dragon (MFR) |
+| 00:46 | **LionFireSky1482**: Fly-A-Pet Potion | **Hochhaus7282**: Lamb |
+| 00:46 | **Trejray**: Emperor Gorilla | **0n1yAlaina**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion, Crystal Egg ×4 |
+| 00:46 | **eliza09876543216**: Owl (NFR), Arctic Fox | **LilacxxC4ts**: Parrot (NFR), Arctic Reindeer (NFR), Mermicorn (FR), Kangaroo (FR), Arctic Fox (NFR) |
 | 00:41 | **sweetestx_v**: Rainbow Maker ×2, Owlbear (MFR), Cabbit (FR), Winged Tiger (NFR), Spring Bunny Hood | **AquatanaOf_Amyr**: Haetae (NFR) |
 | 00:41 | **xoxoren_x02q0331**: Strawberry Shortcake Bat Dragon (NFR) | **Cirilokawai**: Peppermint Penguin (NFR), Silverback Gorilla |
 | 00:41 | **putridiecro**: Pelican (R), Werewolf (R) | **LAYLA_PRXPPY1**: Kangaroo (NFR) |
@@ -47,13 +54,6 @@ _Updated 2026-12-29 00:41 UTC by the scrape workflow._
 | 00:41 | **Kuliptori**: Cabbit (FR), Mini Pig (FR), Siamese Cat (FR), Goose (FR), Llama, Husky, Pink Heart Glasses | **iupegalera**: Parrot (FR) |
 | 00:41 | **princesanaliz**: Rhino (NFR), Cozy Mistletroll (M) | **TheKingOfKings_4**: Unicorn (NFR) |
 | 00:41 | **HeartAcheForHim**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **Diec19Nuevec**: Pig (FR) |
-| 00:41 | **orixnnay**: Arctic Fox (FR) | **hiwhat043**: Fallow Deer (R), Ride-A-Pet Potion ×2 |
-| 00:41 | **XxLovelyEvanxX**: Dalmatian (FR), Glacier Kitsune (FR) | **AwhxJolin**: Fairy Bat Dragon (NFR), Strawberry Hatchlings |
-| 00:41 | **Daisie117**: Puma (N), Shiba Inu | **luzz_45637827**: Teddy Bear Friend ×2 |
-| 00:41 | **7w7XsempaiX7w7**: Christmas Pudding Pup (N), Flaming Fox (NR), Munchkin Cat, Candy Hare (NR), Snow Monkey (NR) | **wwexank**: Aurelicorn (NFR) |
-| 00:41 | **tocino_chocolate**: Cow, Unicorn ×2 | **iixFroggiee**: Cow (FR) |
-| 00:41 | **kyufrhg**: Crystal Egg ×8 | **Isa_Belle36**: Pain au Chat ×2, Tan Chow-Chow |
-| 00:41 | **RosaDarling011**: Black Springer Spaniel (FR) | **Xxxcottoncandyxx223**: French Bulldog (R) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
