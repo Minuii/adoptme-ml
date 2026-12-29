@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 11:11 UTC by the scrape workflow._
+_Updated 2026-12-29 11:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 11:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 72,733 | 2026-12-29T11:11 |
-| elve | 49 | 81,597 | 2026-12-29T11:10 |
+| amvgg | 49 | 72,902 | 2026-12-29T11:15 |
+| elve | 49 | 81,643 | 2026-12-29T11:16 |
 
-## AMVGG completed trades: 244,547 total
+## AMVGG completed trades: 244,583 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 2,186 |
+| 2026-12-29 | 2,222 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 11:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:11 | **rostyslavpro666**: Angelic Mistletroll (N) ×8 | **xX1Kur0mi1Xx**: Ride-A-Pet Potion ×2 |
-| 11:11 | **mholliz**: Sushi Penguin, Seagull | **Nara1234712**: Ride-A-Pet Potion |
-| 11:11 | **s0larzxxxx**: Panda (MR) | **elliema_4**: Count Slothula (MR), Elasmosaurus (MR), Toy Poodle (M) |
-| 11:11 | **roblox_user_1554000708**: Ride-A-Pet Potion ×2, Thunderfisher ×4, Fairytale Egg ×4 | **hieverithingm**: Reindeer Dragon (M) |
-| 11:11 | **svyuia**: Catte | **K1KASPL4N3T**: Red Squirrel |
-| 11:11 | **raya1325416**: Irish Water Spaniel (MFR), Lion Cub (MFR), Owlbear (MFR), Mini Pig (FR), Chocolate Dutch Guinea Pig (MFR), Many Mackerel (FR) | **Speeddrawaccaount2**: Mini Pig (MFR) |
-| 11:11 | **Girl_love951**: Munchkin Cat (NR) | **baim_mm298**: Strawberry Hatchlings (NFR) |
-| 11:11 | **PrincessA1496**: Reindeer Dragon ×15 | **Girl_love951**: Ride-A-Pet Potion |
-| 11:11 | **Hikittymiauokbai**: Bush Elephant (R) | **Pou_8639**: Tiny Wings |
-| 11:11 | **katy_cat1590**: Sugar Glider (FR) | **Pandalovedogss**: Turtle (FR), Ride-A-Pet Potion ×9 |
-| 11:11 | **sunny_kate8**: Holly Moth (M) | **ikabackflip**: Ride-A-Pet Potion |
-| 11:11 | **Cut_Soyul**: Ride-A-Pet Potion | **Seshoorang**: Snowshoe Hare ×18 |
-| 11:11 | **Fernando_13146**: Fly-A-Pet Potion, Stripes Egg | **Ariana_Gamer1st**: Ride-A-Pet Potion ×2 |
-| 11:11 | **BezaToFemb_7woy**: Border Collie (R) | **alien_lol34**: Ring-Tailed Lemur, Spring Bunny Hood, Spring Bunny Feet, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
-| 11:11 | **Nugget_amvgg**: Strawberry Shortcake Bat Dragon (MFR), Brown Bear (MFR), Hummingbird (MFR) | **TheAddictedSpider**: Cabbit (MFR) |
+| 11:15 | **STAZ638**: Holly Moth (M) | **Shizuko_Kat**: Angelic Mistletroll ×16 |
+| 11:15 | **woofwizz**: Snowshoe Hare (M) | **dianadonatlove**: Teddy Bear Friend (M), Shetland Pony Dark Brown (N) |
+| 11:15 | **stacieinice**: Parrot (FR), Kangaroo (FR), Arctic Fox (FR), Arctic Fox | **Butyeli**: Owl (R) |
+| 11:15 | **MOONSTAR_121**: Sloth (FR), Lemonade Stand | **Vesailll**: Ride-A-Pet Potion |
+| 11:15 | **Marshall_061101**: Tree Sasquatch (M) | **Vesailll**: Ride-A-Pet Potion |
+| 11:15 | **cii7z**: Villain Gibbon (NR) | **the3reveng**: Fly-A-Pet Potion |
+| 11:15 | **Elmasinsano_392**: Scarecrow Horse ×12, Stray Cat Dragon ×6 | **the3reveng**: Fly-A-Pet Potion |
+| 11:15 | **Sunfl0werBee17**: Crystal Egg ×18 | **mineko0i**: Ride-A-Pet Potion |
+| 11:15 | **CAXAROK2015052**: Golden Lettuce ×4, Fly-A-Pet Potion | **sos_lolka1**: Arctic Fox (R), Koala (R) |
+| 11:15 | **super_dishik**: Cattuccino (N) | **Itz_CoffeeMochi**: Retired Egg ×18 |
+| 11:15 | **EchoesOfKaIos**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion, Pet Handler Pro Certificate, Lebkuchilla | **Alexe1chXD**: Alley Cat (MFR) |
+| 11:15 | **Marwaxadoptme**: White Sand Dollar (N) | **cloudWavedog87**: Ride-A-Pet Potion ×4 |
+| 11:15 | **COCAL_941**: Munchkin Cat, Siamese Cat (R) | **Angel_020601**: Cow (FR), Fly-A-Pet Potion |
+| 11:15 | **kaylieee_7**: Pig (FR) | **Kavai_Summer3**: Tan Chow-Chow (MFR), Yellow Butterfly (MFR), Koala (NFR), Woolly Mammoth (NFR) |
+| 11:15 | **cookiefanmercat**: Chocolate Dutch Guinea Pig | **cloudWavedog87**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
