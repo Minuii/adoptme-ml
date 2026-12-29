@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 14:02 UTC by the scrape workflow._
+_Updated 2026-12-29 14:12 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 14:02 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 78,048 | 2026-12-29T14:01 |
-| elve | 49 | 87,650 | 2026-12-29T14:02 |
+| amvgg | 49 | 78,394 | 2026-12-29T14:12 |
+| elve | 49 | 88,157 | 2026-12-29T14:11 |
 
-## AMVGG completed trades: 245,177 total
+## AMVGG completed trades: 245,242 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 2,816 |
+| 2026-12-29 | 2,881 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 14:02 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:01 | **HUHppyBirthday**: Candicorn (R) ×2, Slime (NR) | **Yasya_228woman**: Candicorn (NFR) |
-| 14:01 | **rbxkamily**: Reindeer Dragon ×15 | **sarahtalksstuff**: Ride-A-Pet Potion |
-| 14:01 | **Cherriidew**: Dalmatian (FR), Peppermint Penguin, Pet Handler Pro Certificate, Fly-A-Pet Potion, Snowshoe Hare (N), Holly Moth (N), Snowy Bear (N) | **givinguponroblox**: Peppermint Penguin (NR) |
-| 14:01 | **Kavai_Summer3**: Crystal Egg ×5, Gingerbread Mouse, Temple Friend, Indian Leopard, Gibbon, Hooray ×2, Toucan | **Redfewk**: Ride-A-Pet Potion |
-| 14:01 | **HyperChaseOrbit20052**: Parrot (FR), Crow (NFR), Peppermint Penguin (R) | **gimanhii**: Balloon Unicorn (NFR) |
-| 14:01 | **sleepin9irl**: Peppermint Penguin (FR), Ride-A-Pet Potion ×3 | **killer_ewq**: Cow (FR) |
-| 14:01 | **walterthefoodguy**: Bat Dragon (FR) | **129x956**: Hedgehog (MFR), Halo, Rainbow Dragon (MFR), Rain Cloud Hat, Fairy Bat Dragon (R) |
-| 14:01 | **anjgnana**: Hedgehog (R), Frost Fury (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Saa_mj**: Kangaroo (NFR), Turtle (FR), Kangaroo (FR) |
-| 14:01 | **charmspup**: English Sheepdog (MFR) | **benllienkaaaaa**: Pretty Pony (MFR), Ice Cream Hermit Crab |
-| 14:01 | **TrvstedEmX**: Hooray ×10 | **Alezha_obuxov**: Fly-A-Pet Potion |
-| 14:01 | **yangese**: Owl (FR), Cow (FR), Cow, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **02_Hxl**: Frost Dragon (FR) |
-| 14:01 | **lilimaster2222**: Candicorn (FR), Golden Unicorn (MFR), Ride-A-Pet Potion | **Mcdonaldsofaustralia**: Fairy Bat Dragon (FR) |
-| 14:01 | **Svetllana2d**: Candyfloss Chick (FR), Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **ZockerCelina_20**: Turtle (FR) |
-| 14:01 | **anna_ryan332**: Alicorn | **KOT_MATPOS4**: Starmite |
-| 14:01 | **vaniIIazheartx**: Fairy Bat Dragon (FR), Flaming Fox (NR), Jester Dragon, Fly-A-Pet Potion | **Yupiterd**: Cow (R) |
+| 14:12 | **empressmiracle3**: Water Rabbit, Kiwi (MFR) | **Yakkuji**: Black Springer Spaniel (MFR) |
+| 14:12 | **rbxkamily**: Reindeer Dragon ×15 | **Urfavgirlcamii15**: Ride-A-Pet Potion |
+| 14:12 | **muniradypa**: Snowy Cookie ×18 | **nasoc93**: Fly-A-Pet Potion |
+| 14:12 | **PIZZA_6197**: Stray Cat Dragon (MR), Hyena, Fly-A-Pet Potion ×3, Little Lamb (M), Muskrat (M), Frost Fury (FR) | **thyrrone1**: Elephant (FR) |
+| 14:12 | **mushroomsaremyfav2**: Binturong ×2, Burger Bear, Catte ×2, Flower Power Duckling, Frog ×2, Golden Jaguar, Lebkuchilla, Koala, Giant Black Scarab ×2, Chihuahua, Indian Flying Fox, Pain au Chat, Praying Mantis, Scarlet Butterfly | **alinus1006**: Pupcake (M), Mirai Moth (MR) |
+| 14:12 | **blossopeony**: Ride-A-Pet Potion ×12, Fly-A-Pet Potion | **ross98715**: Munchkin Cat |
+| 14:12 | **jean1234r**: Jekyll Hydra (FR), Ride-A-Pet Potion | **Kirikocutie8**: Undead Jousting Horse (FR) |
+| 14:12 | **ilona_SHIPER1**: Snowshoe Hare (N) | **buriedxc0rpse**: Crystal Egg ×6 |
+| 14:12 | **mario1209z1**: Hedgehog (FR), Fly-A-Pet Potion ×2 | **Fedukova777**: Rainbow Maker |
+| 14:12 | **Adduser_rruinedsoul**: Ride-A-Pet Potion | **Seok_jin78**: Snowy Cookie ×16 |
+| 14:12 | **s0fka_star1o**: Mini Pig (NFR), Golden Rat (R) | **austin_1230003**: Mini Pig (N) |
+| 14:12 | **shardy535**: Fairy Bat Dragon (R), Ride-A-Pet Potion ×6 | **hamhamhamll**: Siamese Cat (R) |
+| 14:12 | **qwrx141**: Mermaid Mansion, Cattuccino (N) | **XxLimonXx89**: Fly-A-Pet Potion ×2 |
+| 14:12 | **CloudAMs**: Reindeer Dragon ×16 | **gigiaeeging111**: Ride-A-Pet Potion |
+| 14:12 | **Squid_GamerS11**: Owl (MFR), Giraffe (NFR), Peppermint Penguin | **5pacific**: Giraffe (MFR) |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
