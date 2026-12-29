@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 09:31 UTC by the scrape workflow._
+_Updated 2026-12-29 09:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 09:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 69,849 | 2026-12-29T09:31 |
-| elve | 49 | 78,459 | 2026-12-29T09:31 |
+| amvgg | 49 | 70,149 | 2026-12-29T09:41 |
+| elve | 49 | 78,972 | 2026-12-29T09:40 |
 
-## AMVGG completed trades: 244,191 total
+## AMVGG completed trades: 244,242 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 1,830 |
+| 2026-12-29 | 1,881 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 09:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:31 | **Kittycuty26**: Ride-A-Pet Potion ×9 | **yeetimaheadout7**: Strawberry Hatchlings (FR) |
-| 09:31 | **keisha_123654**: Puffer Fish (N), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **kkubulla**: Bunny Swirl (M) |
-| 09:26 | **VIVILOVE_775**: Angel Wings, 2022 Birthday Party Hat | **Eyekon4life_meganxo**: Strawberry Shortcake Bat Dragon (FR) |
-| 09:26 | **tamadlang01**: Cow (FR) ×3, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **TYTkuza23**: Strawberry Shortcake Bat Dragon (NFR), Kangaroo (FR) |
-| 09:26 | **rostyslavpro666**: Angelic Mistletroll (N) ×4 | **Princes_Eliza1234**: Ride-A-Pet Potion |
-| 09:26 | **luvxwvny**: Strawberry Shortcake Ducky, Dark Choccybunny, Eggnog Dog (N) | **lawersdcc**: Harp Seal |
-| 09:26 | **FCJOKT**: Ride-A-Pet Potion ×11, Fly-A-Pet Potion | **Catcik_UA**: Pig (R) |
-| 09:26 | **sammrgrc**: Pet Handler Pro Certificate | **TrvstedEmX**: Chihuahua ×10 |
-| 09:26 | **ItsMeNoah6745**: Black Dog (N), Wyvern ×3 | **Noyniya**: Ride-A-Pet Potion |
-| 09:26 | **hearshshsh**: Mini Pig (NFR), Mini Pig (R), Hot Doggo (R), Mummy Spider (M) | **k1tty_goals**: Owl (FR) |
-| 09:26 | **ItsMeNoah6745**: Sunrise Duckling, Eggnog Dog, Pine Marten | **arik_135**: Ride-A-Pet Potion |
-| 09:26 | **IsraaxD007**: Kangaroo (FR), Snow Leopard (MFR), Happy Duckling (MFR) | **yusokini25**: Cow (FR) |
-| 09:26 | **horusbo111**: Dalmatian (FR) | **SanAndres404**: Aurelicorn ×3, Strawberry Hatchlings ×4 |
-| 09:26 | **Computerdude127**: Fly-A-Pet Potion ×5 | **VibeSouls7**: Frost Unicorn |
-| 09:21 | **wakisha05**: Unicorn | **TreintaFleur**: Ride-A-Pet Potion |
+| 09:41 | **DioBrando_pidr**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 | **tishpretty**: Arctic Fox (FR) |
+| 09:41 | **Janzirra**: Strawberry Hatchlings (N) ×2 | **kaylamicmi**: Farm Egg |
+| 09:41 | **xMilliexKitty**: Munchkin Cat (N) | **CCLover143**: Werewolf (NFR) |
+| 09:41 | **kirapaketkifira8**: Tuxedo Cat, Santasquatch | **luvvss_her**: Ride-A-Pet Potion |
+| 09:41 | **Tates1ush**: Haetae (NFR), Bat Dragon (FR), Haetae (FR) | **Mintiecorn**: Frost Dragon (MFR) |
+| 09:36 | **9vvdx**: Goldhorn (NFR), Purple Heart Glasses | **lxnxlyXfrxvxr**: Vanilla Penguin (NFR) |
+| 09:36 | **AsianIceCold**: Ranger Beaver, Muskrat ×2, Oryx, Mochi Meow, Admin Abuse Egg, Frozen Penguin, Pomeranian, Cherub Chipmunk, Paint Sealer ×2, Bolt, Walrus | **itsvaleriaotz**: Ride-A-Pet Potion |
+| 09:36 | **obv1crocsinn**: Mummy Spider (M), Seahorse (F) | **Princes_Eliza1234**: Ride-A-Pet Potion |
+| 09:36 | **fjffjdhdjg**: Frost Fury (FR), Ride-A-Pet Potion, Mrs. Whiskerpips (M), Kaijunior (M), Ladybug (F), Ant (NR) | **Eliza_WaY12**: Arctic Fox (FR) |
+| 09:36 | **Kittycuty26**: Ride-A-Pet Potion ×8 | **mar_myrss**: Strawberry Hatchlings |
+| 09:36 | **Amelia_another**: Violet Butterfly (R) | **MilothefoxYT56**: Pet Handler Pro Certificate |
+| 09:36 | **mm2profi417**: Mochi Meow (FR) | **Brxtvnny**: Ride-A-Pet Potion |
+| 09:36 | **mediumrarebalot**: Mini Pig (R), Mouse (MR), Ghost (NR) | **Vinni_love3**: Arctic Reindeer (FR) |
+| 09:36 | **p001torich**: Magic House Door | **Milana6928288383**: Yellow Butterfly (N) |
+| 09:36 | **roblox_user_4753536563**: Aurelicorn | **Sillymeow326**: Jester Dragon (FR), Jester Dragon |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
