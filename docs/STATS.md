@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 23:01 UTC by the scrape workflow._
+_Updated 2026-12-29 23:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 23:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 97,431 | 2026-12-29T23:01 |
-| elve | 49 | 113,662 | 2026-12-29T23:01 |
+| amvgg | 49 | 97,802 | 2026-12-29T23:11 |
+| elve | 49 | 114,296 | 2026-12-29T23:10 |
 
-## AMVGG completed trades: 247,893 total
+## AMVGG completed trades: 247,952 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 5,532 |
+| 2026-12-29 | 5,591 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 23:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:01 | **depoxxxx0**: Zombie Wolf (NR) | **Andres_190809**: Ride-A-Pet Potion ×5 |
-| 23:01 | **gggpppgggppp1**: Kitty Biscuit ×2 | **Imt0uchu**: Pet Handler Pro Certificate |
-| 23:01 | **hyr9fw**: Evil Unicorn (FR) | **Santan0chka**: Evil Unicorn |
-| 22:56 | **llacrizotiekk**: Fallow Deer, Chocolate Dutch Guinea Pig | **Brooklyn13177**: Lion Cub (FR) |
-| 22:56 | **fifi_kikie**: Fallow Deer | **camiilita_7w7**: Fly-A-Pet Potion ×4 |
-| 22:56 | **fifi_kikie**: Winged Horse (NFR) | **catgirlhaha19**: Fly-A-Pet Potion ×2 |
-| 22:56 | **jannatseifi**: Mini Pig (FR), Kangaroo (FR), Crocodile (R) | **qwtalia**: Copycat (MFR), Fly-A-Pet Potion ×2 |
-| 22:56 | **ulxtraviolence**: Rainbow Maker | **Certifiedbwunnii**: Owlbear (MFR) |
-| 22:56 | **BRATZZZZZX**: Ride-A-Pet Potion | **sugardollzs**: Crystal Egg ×18 |
-| 22:56 | **Iamgroot2044**: Frost Fury (R), Latte Kitsune | **amogus_228q**: Strawberry Hatchlings |
-| 22:56 | **tallulahrosedayxx**: Snowy Cookie ×9 | **mysticalluminousgirl**: Lebkuchilla |
-| 22:56 | **tatianachan1713**: Ostrich ×2, Clownfish, Sprout Snail, Trapdoor Snail ×2, Tan Chow-Chow, Gecko, Longhorn Cow, Eggnog Dog ×2, Eggnog Hare, Mistletroll ×4, Kappakid, Ermine | **Aslie_17**: Hamster (M) |
-| 22:56 | **Miawkaaaaa**: Munchkin Cat (NR), Ride-A-Pet Potion ×6, Punk Pony | **AMINO4KA7U**: Chocolate Chip Bat Dragon (FR) |
-| 22:56 | **jr26337**: Werewolf (FR) | **Livvvvyx0**:  |
-| 22:56 | **AmvggPi0n41K**: Aurelicorn ×5, Goose (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **lxIEllaBellaIxl**: Peppermint Penguin (NFR) |
+| 23:11 | **chunlihasora**: Strawberry Shortcake Bat Dragon | **Ethtown123**: Arctic Dusk Dragon (NR), Cupid Dragon (NFR), Ride-A-Pet Potion ×2 |
+| 23:11 | **transxripts**: Fallow Deer (NFR), Pupcake (N), Ride-A-Pet Potion | **chunlihasora**: Rain Cloud Hat, Tiny Wings |
+| 23:11 | **agyhxttrxp3**: Ice Cream Cone Hat | **Jaxi_playz**: Ride-A-Pet Potion ×6 |
+| 23:11 | **cooperpurple12345**: African Wild Dog, Mini Pig (FR) ×2, Goose (FR), Alpaca (FR), Cabbit (FR), Alpaca (R), Alpaca, Cabbit, Chocolate Chip Bat Dragon (FR), Unicorn Horn, Spring Bunny Hood | **1vrl0l**: Shadow Dragon (FR) |
+| 23:11 | **KittyKouture2**: Crow (FR), Ram (NR) | **stoqnhr**: Balloon Unicorn (FR) |
+| 23:11 | **yuni89**: Strawberry Hatchlings (N) | **Siren_AriaBlaze**: Strawberry Hatchlings ×4 |
+| 23:11 | **Nosequeponermetq**: Goose (FR) | **not_farid1**: Turtle (FR), Kangaroo (FR) |
+| 23:11 | **fahrodupencheng**: Frost Dragon (FR), Ride-A-Pet Potion | **Fur0kan_344**: Turtle (FR) ×2, Flamingo (FR), Kangaroo (FR) ×3, Kangaroo (R), Arctic Reindeer (FR), Cow (FR), Siamese Cat (FR), Elephant (FR) |
+| 23:11 | **0Neizvestnost0**: Hyena (R) | **dummydum5555**: Fly-A-Pet Potion ×2 |
+| 23:11 | **Cutepatate088**: Albino Monkey | **camiilita_7w7**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×6 |
+| 23:11 | **cupid_bow2**: Moose Calf (MFR) | **xHaiitsAlexax**: Christmas Pudding Pup (MFR) |
+| 23:11 | **Kleolomhe**: Ghost Wolf, Toucan, Violet Friend, Zombie Chick, Arctic Hare, Winter Fawn, Woodpecker, Dolphin ×2, Snowy Mammoth, Clownfish | **Robert_mila**: Ride-A-Pet Potion |
+| 23:11 | **eragon1000bc**: Count Slothula ×2 | **mehnameiskawaii**: Retired Egg ×18 |
+| 23:11 | **dannysniche**: Flamingo (R) | **3mm1_Cat**: Tortoiseshell Guinea Pig, Tiny Wings |
+| 23:11 | **Depondip**: Huntsman Robin (N), Dragonfly (N), Purrowl ×4, Ginger Cat ×4, Purrowl (N) | **dummydum5555**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
