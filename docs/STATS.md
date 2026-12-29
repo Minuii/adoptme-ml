@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 05:16 UTC by the scrape workflow._
+_Updated 2026-12-29 05:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 05:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 61,397 | 2026-12-29T05:15 |
-| elve | 49 | 69,230 | 2026-12-29T05:16 |
+| amvgg | 49 | 61,767 | 2026-12-29T05:26 |
+| elve | 49 | 69,773 | 2026-12-29T05:25 |
 
-## AMVGG completed trades: 243,432 total
+## AMVGG completed trades: 243,466 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 1,071 |
+| 2026-12-29 | 1,105 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 05:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:15 | **Leonaptx**: Rose Dragon | **TadeoOblox123**: Lebkuchilla ×4 |
-| 05:15 | **IMAO_Kiy23ALT**: Fly-A-Pet Potion ×6 | **places_unknown**: Blue Dog, Ride-A-Pet Potion |
-| 05:15 | **Phoenix_Goddess0**: Rainbow Stroller | **theyfeltlikehome**: Fly-A-Pet Potion |
-| 05:15 | **Orchid_sketch**: Arctic Reindeer (FR), Jester Dragon (NFR), Sheeeeep ×3, Puffin, Silly Duck ×3, Aurelicorn, Arctic Fox | **INeverrCap**: Cryptid (FR) |
-| 05:15 | **robloxminecraft2552**: Retired Egg ×7 | **Gonzpro5858**: Cattuccino |
-| 05:15 | **Alyssaok_2000**: Aurelicorn (FR), Ride-A-Pet Potion ×2 | **Yummycat_Game**: Tilcayo, Harp Seal (NFR) |
-| 05:15 | **TheDuckKing355**: Ezo Flying Squirrel (M) | **RajaJawa0404**: Ezo Flying Squirrel ×18 |
-| 05:15 | **Cottontail2006**: Frosty Glow Mega Neon Paint | **Galaxia_17233**: Crimson Heatwave Mega Neon Paint |
-| 05:15 | **3ndM3AAlt**: Reindeer Dragon ×11 | **Gonzpro5858**: Ride-A-Pet Potion |
-| 05:15 | **xxxarix20**: Strawberry Shortcake Bat Dragon, Strawberry Shortcake Bat Dragon (FR) | **LutfianasOver**: Mermicorn (NFR) |
-| 05:15 | **Milu_milke**: Arctic Reindeer (FR) ×3, Munchkin Cat (NFR), Pig (FR), Pig (R) | **xxxarix20**: Owl (FR) |
-| 05:15 | **nnoixz**: Snowy Fox ×9 | **mira112709**: Ride-A-Pet Potion ×2 |
-| 05:15 | **obvmelwi**: Turtle (FR) ×2, Ice Cream Cone Hat, Gingerbread Reindeer (N) | **xxxarix20**: Happy Clam (MFR) |
-| 05:11 | **chxrrq**: Turtle (FR), Ice Cream Cone Hat, Ermine (M), Flower Power Duckling (N) | **Victoraxd263**: Cow (FR) |
-| 05:11 | **AdorableStarGirl64**: Green Amazon (NR) | **the3reveng**: Fly-A-Pet Potion |
+| 05:21 | **IanBaileyAmber**: Unicorn Horn, Water Rabbit | **obv1camyy**: 2022 Birthday Party Hat |
+| 05:21 | **fefepandapro**: Turtle (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Gemstone Egg, Crystal Egg ×2 | **kfr_9190**: Strawberry Hatchlings (N) |
+| 05:21 | **Kolerocksroblox1234**: Matcha Cat, Owlbear (R), Great Pyrenees (MR), Dango Penguins (NFR), Ride-A-Pet Potion ×3 | **Ariwsfx**: Siamese Cat (FR) |
+| 05:21 | **ghostqsinz**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6, Chocolate Dutch Guinea Pig ×2, Lebkuchilla ×2 | **casper20628**: Strawberry Tortle (R) |
+| 05:21 | **4evxer**: Copycat | **Why_mebro706**: Skelicorn (MFR) |
+| 05:21 | **PrincessA1496**: Ride-A-Pet Potion ×5 | **pastelstars12346**: Aussie Egg |
+| 05:21 | **xj_045x**: Siamese Cat (MFR), Sheeeeep (MFR), Rainbow Maker | **sought_aft3r**: Goose (MFR), Panda (R) |
+| 05:21 | **TheKindAndOnly**: Strawberry Shortcake Bat Dragon (R), Kraken (N), Ride-A-Pet Potion | **DreamHannah37**: Strawberry Shortcake Bat Dragon (FR) |
+| 05:21 | **cicisluv**: Sushi Penguin | **0MGN4SX**: Ride-A-Pet Potion |
+| 05:21 | **Zuminkikiki**: Fly-A-Pet Potion ×3 | **facelessjack2021**: Sushi Penguin ×6 |
+| 05:21 | **Zuminkikiki**: Fly-A-Pet Potion | **facelessjack2021**: Sushi Penguin ×2 |
+| 05:21 | **PARAZITKA14888**: Copycat (N), Copycat (R), Copycat, Platypus, Fly-A-Pet Potion ×4 | **Iuvsxc**: Cow (FR), Drake, Leopard Shark |
+| 05:21 | **Slimeswaztaken44**: Evil Unicorn (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **luisa19276**: Evil Unicorn (NFR) |
+| 05:21 | **asteryynn**: Strawberry Hatchlings ×3, Ride-A-Pet Potion ×3 | **yusokini25**: Turtle (FR) |
+| 05:21 | **mewdiekd**: Apple Owl | **0MGN4SX**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
