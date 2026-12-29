@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 19:01 UTC by the scrape workflow._
+_Updated 2026-12-29 19:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 19:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 88,808 | 2026-12-29T19:01 |
-| elve | 49 | 101,040 | 2026-12-29T19:01 |
+| amvgg | 49 | 89,170 | 2026-12-29T19:11 |
+| elve | 49 | 101,850 | 2026-12-29T19:10 |
 
-## AMVGG completed trades: 246,689 total
+## AMVGG completed trades: 246,758 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 4,328 |
+| 2026-12-29 | 4,397 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 19:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:01 | **allotoi000**: Bat Dragon (NFR) | **astriiastvr**: Bat Dragon (FR), Owl (R), Haetae (NFR), Arctic Reindeer (NFR), Hedgehog (FR), Hedgehog, Dalmatian (FR), Arctic Reindeer (FR) ×2, Strawberry Shortcake Bat Dragon (FR), Rose Dragon (NR) |
-| 19:01 | **PRODAZA_STARPETS**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×10, Pet Handler Pro Certificate | **Lapiseroch2**: Puffer Fish (MFR) |
-| 19:01 | **DeWoChKa_2282280**: Santasquatch ×2, Robo Dog (R) | **Kvetka198**: Ride-A-Pet Potion |
-| 19:01 | **Blaze_SavageYT**: Green Amazon (N) | **procreate_unicorn**: Ride-A-Pet Potion |
-| 19:01 | **ll5AZ**: Quetzalcoatl ×3, Rosy Maple Moth ×2, Purrowl ×2, Fire Stallion (N) ×2 | **pinkytedslovie**: Fly-A-Pet Potion |
-| 19:01 | **cupidbow_9**: 2022 Birthday Cupcake Shoes, Fly-A-Pet Potion, Ride-A-Pet Potion | **cbmelissa**: 2022 Birthday Cake |
-| 19:01 | **ICanBeUrDog**: Royal Moon Egg | **roxceie**: Ride-A-Pet Potion |
-| 19:01 | **kamushek_1**: Unicorn, Holly Moth ×2 | **ENNARD_010203**: Ride-A-Pet Potion |
-| 19:01 | **Eros3ka**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×2, Chocolate Dutch Guinea Pig, Pupcicle, Punk Pony | **Adoptmestocks3000**: Grim Dragon (R) |
-| 19:01 | **izxokii**: Elf Hat | **LagnerVove**: Frosty Glow Mega Neon Paint |
-| 19:01 | **ZimpLkzxk**: Dango Penguins (M) | **yam6766**: Puffer Fish (MFR), Ride-A-Pet Potion |
-| 19:01 | **imafreesouIja**: Toy Poodle (MFR) | **jellyfish1248396**: Chocolate Dutch Guinea Pig (NR) |
-| 19:01 | **MohamedAfj1**: Lion Cub (MFR), Ride-A-Pet Potion ×2 | **Skythecutiepie4**: Pig (MFR), Alley Cat (MFR) |
-| 19:01 | **ceasarin0**: Cabbit (NFR) ×2, Giant Panda (FR) | **Yasaas13**: Cabbit (MFR) |
-| 19:01 | **xXDestroyerCatXx**: Shadow Dragon Ducky (N) | **LagnerVove**: Rose Quartz Glow Mega Neon Paint |
+| 19:11 | **Evaftcatmuskat1**: Fly-A-Pet Potion, Ice Cube (N) | **SemmyWither**: Pet Handler Pro Certificate |
+| 19:11 | **cowto_neoncow**: Flaming Fox (NR), Ride-A-Pet Potion | **darlinafr**: Aurelicorn |
+| 19:11 | **Yozuriri**: Chihuahua ×3 | **K0POBKA_2000**: Catte |
+| 19:11 | **ST3LL4_II**: Black Chow-Chow (MFR) | **zarmeowz**: 2022 Birthday Confetti Cannon |
+| 19:11 | **menjivarm**: Fly-A-Pet Potion ×7 | **WuWravenWuW**: Ride-A-Pet Potion ×13 |
+| 19:11 | **oh_eql**: Sloth (N) | **procreate_unicorn**: Ride-A-Pet Potion |
+| 19:11 | **jboonw**: Fossil Egg ×2 | **roxceie**: Ride-A-Pet Potion |
+| 19:11 | **jiigu0**: Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **iiSimplyYool**: Matcha Cat (R) |
+| 19:11 | **Challenge1_12**: Holly Moth | **littledebbiecakez**: Retired Egg |
+| 19:11 | **xRayTheRavenx**: Chocolate Dutch Guinea Pig (MFR) | **en_oooooo0**: Arctic Fox (NFR) |
+| 19:11 | **en_oooooo0**: Fairy Bat Dragon (FR) | **wwexank**: Arctic Fox (NFR), Fly-A-Pet Potion |
+| 19:11 | **NomZixxx**: Zombie Wolf ×2, Lebkuchilla ×3, Water Rabbit ×2, Moon Rabbit, Cake Friend, Headless Horse ×2, Ranger Beaver ×2, Nautilus, Highland Cow, Amami Rabbit, Pupcake, Albino Bat | **mushroomsaremyfav2**: Elephant (FR) |
+| 19:11 | **gt86yiu57tud5uw4ufy**: Peppermint Penguin (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **goodvibes_only211**: Cow (R) |
+| 19:11 | **Cosmo_syx**: Aurelicorn, Fly-A-Pet Potion | **MEI901209**: Tiny Wings |
+| 19:11 | **roblox_user_8741108891**: Bird of Paradise (M) | **siyahmucize**: Ride-A-Pet Potion ×4 |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
