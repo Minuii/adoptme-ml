@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 23:26 UTC by the scrape workflow._
+_Updated 2026-12-29 23:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 23:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 98,345 | 2026-12-29T23:26 |
-| elve | 49 | 115,094 | 2026-12-29T23:25 |
+| amvgg | 49 | 98,542 | 2026-12-29T23:31 |
+| elve | 49 | 115,170 | 2026-12-29T23:31 |
 
-## AMVGG completed trades: 247,985 total
+## AMVGG completed trades: 248,000 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 5,624 |
+| 2026-12-29 | 5,639 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 23:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:21 | **arroz5639**: Black Chow-Chow | **itz_LowkeyAshley**: Golden Ladybug |
-| 23:21 | **Dddfhjnk**: Pig (FR), Elephant (FR), Kangaroo (R), Candyfloss Chick (R), Turtle (FR), Cow, Ride-A-Pet Potion, Lebkuchilla | **jebh82ok**: African Wild Dog (FR) |
-| 23:21 | **MimikriaHorosh**: Owl (FR) | **kerw3ssa**: Siamese Cat (MFR) |
-| 23:21 | **estetik_gerl23236**: Ride-A-Pet Potion | **wsxzzq0**: Kid Goat (M) |
-| 23:21 | **DianaKoles5**: Pet Handler Pro Certificate, Ride-A-Pet Potion ×10 | **KotMonster7**: Arctic Fox (FR) |
-| 23:21 | **adoptmejourney83**: Ride-A-Pet Potion ×4 | **LudaHaZabiv**: Christmas Pudding Pup, Bison (M) |
-| 23:21 | **avokado_xer**: Jester Dragon (FR), Golden Egg, Glamicorn Purse Pet | **hello_kittyelover05**: Skele-Rex (NFR) |
-| 23:21 | **Skott165**: Cactus Friend (R), St Bernard (R) | **Fytiona**: Fly-A-Pet Potion |
-| 23:21 | **mjlilera**: Spring Bunny Nose, Retired Egg ×17 | **watk9571**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 23:21 | **adoptmetrades2626**: Frost Dragon (FR) ×2, Frost Dragon, Dalmatian (FR), Arctic Reindeer (FR), Turtle (FR) | **Paletazow**: Goose (MFR), Cow (MFR), Bush Elephant (MFR), Candyfloss Chick (MFR) |
-| 23:21 | **CrystalGem_999**: Tuxedo Cat (MFR), Spring Bunny Hood | **SmithT20134**: Unicorn Horn |
-| 23:21 | **HahaTigrica**: Tilcayo, Lunar New Year Gift Box | **Elisawayy**: Fly-A-Pet Potion ×4 |
-| 23:21 | **GTXZR9_z**: Peppermint Penguin (FR) ×2, Peppermint Penguin ×2, Cow | **Brooklyn_Ohio**: Parrot (FR) |
-| 23:21 | **GamerMarty06_yt**: Crow (FR) | **dihanasaur**: Mini Pig (R), Goose (R), Cabbit (R), Caterpillar (R), Sheeeeep (R), Brown Bear (R), Pet Handler Pro Certificate, Chocolate Dutch Guinea Pig |
-| 23:21 | **DuckyMuffinz**: Mistletoe Mimic Dust | **DILGERDAV**: Paint Sealer ×10 |
+| 23:31 | **summer448345**: Dragonfruit Fox (MFR), Chocolate Dutch Guinea Pig (MR), Pretty Pony (MR), Emberlight (M), Happy Duckling (MFR), Gecko (MR), Highland Cow (M), Hippo (MFR), Pink Betta Fish (MR), Mirai Moth (MR), Sprout Snail (MFR), Praying Mantis (M) | **drewsy234yolo**: Giant Panda (FR) |
+| 23:31 | **SZAismyworld0**: Strawberry Shortcake Bat Dragon (FR), Spring Bunny Hood, Harp Seal, Ermine (MFR) | **Hallsbj303**: Goose (R) |
+| 23:31 | **grianpogi123**: Reindeer Dragon ×14 | **LightningCheetah2451**: Ride-A-Pet Potion |
+| 23:31 | **sammrgrc**: Fly-A-Pet Potion | **Gamerqueen1255**: Hooray ×7 |
+| 23:31 | **S3raph0n**: Winter Fawn (M), Flying Fairy | **p1ercedmemories**: Moon Rabbit (N) |
+| 23:31 | **cbmelissa**: 2022 Birthday Cupcake Shoes, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **XxValen_CookiexX**: Unicorn Horn |
+| 23:31 | **rainthatxx**: T-Rex (NR) | **XxValen_CookiexX**: Reindeer Dragon (MFR) |
+| 23:31 | **limonUwUbober**: Lynx, Purrowl, Snowshoe Hare (N), Little Lamb | **FL0W3RL0V3R8**: Hopbop (M) |
+| 23:31 | **avasquad367**: Yeti (MFR), Skelicorn (MFR), Peachick (MFR), Three Blind Mice (MFR) | **jellyfish1248396**: Ladybug (MR), Penguin (MR), Sloth (MFR), Toy Poodle (MFR), Praying Mantis (MR), Clownfish (M) |
+| 23:31 | **meowmeow15419**: Ride-A-Pet Potion | **sugardollzs**: Crystal Egg ×18 |
+| 23:31 | **JRowski2005**: Toaster Hat, Ice Cream Cone Hat | **Vampxx2449**: Rain Cloud Hat |
+| 23:31 | **Ieatyewbumsup**: French Bulldog (N) | **giddi65**: Millionaire Mansion |
+| 23:31 | **Elijah7267**: Retired Egg ×5 | **ElenaTigga58**: Purrowl |
+| 23:31 | **jebh82ok**: Siamese Cat, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **caxarberdok**: Elephant (FR), Shark Puppy |
+| 23:31 | **swxzf0**: Mini Pig (FR), Alpaca (R), Cabbit (FR), Turtle (FR), Kangaroo (FR) ×2, Arctic Fox (R), Copycat | **MasterForeL**: Owl (FR) |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
