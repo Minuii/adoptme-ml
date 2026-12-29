@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 11:01 UTC by the scrape workflow._
+_Updated 2026-12-29 11:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 11:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 72,410 | 2026-12-29T11:01 |
-| elve | 49 | 81,195 | 2026-12-29T11:01 |
+| amvgg | 49 | 72,733 | 2026-12-29T11:11 |
+| elve | 49 | 81,597 | 2026-12-29T11:10 |
 
-## AMVGG completed trades: 244,507 total
+## AMVGG completed trades: 244,547 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 2,146 |
+| 2026-12-29 | 2,186 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 11:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:56 | **issyandcutefoxwold**: Dire Stag (MFR), Golden Jaguar (MR), Skelicorn (M), Vampire Dragon (NFR), Jousting Horse, Jester Dragon | **FerTu58**: Halloween White Ghost Dragon (MFR) |
-| 10:56 | **Cutewolflexi1**: Shark Puppy | **kawaii_kOokiE23123**: Frost Fury (FR), Yule Log Dog (NR) |
-| 10:56 | **snyyyp**: Strawberry Hatchlings, Ride-A-Pet Potion | **leora_101**: Highland Cow (MFR) |
-| 10:56 | **Elfwomen246**: Kangaroo (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **wwexank**: Pig (FR) ×2 |
-| 10:56 | **Headless_143**: Aurelicorn (N), Ride-A-Pet Potion | **yourloversstaymyage3**: Aurelicorn (N) |
-| 10:56 | **MatchaL0veer**: Pet Handler Pro Certificate | **MirilialYappy**: Sunrise Hang Glider |
-| 10:56 | **LEMENE_PON**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×15 | **lkmsdfw**: Elephant (FR) |
-| 10:56 | **1Biahsz_altx**: Ride-A-Pet Potion | **sasquatchsunset**: Little Lamb (M) |
-| 10:56 | **clalouetciedh**: Dragonfly ×18 | **pasha_zara**: Ride-A-Pet Potion |
-| 10:56 | **xTrxstedCodee**: Snowshoe Hare (M) | **K3yDisire**: Ride-A-Pet Potion |
-| 10:56 | **kfyhdr**: Easter Bunny (M), Royal Capuchin Monkey, Dragonfly | **mitsuri_w5**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 10:56 | **dianadonatlove**: Zombie Chick (N), Orange Betta Fish (N) | **Usaiaiaaqs**: Ride-A-Pet Potion |
-| 10:56 | **nevaa_0962**: Pig (R), Ride-A-Pet Potion | **kawaii_kOokiE23123**: Shark Puppy |
-| 10:56 | **wterikk**: Christmas Pudding Pup | **xhvz_m**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 10:56 | **adelee017**: Ride-A-Pet Potion | **clalouetciedh**: Ezo Flying Squirrel ×15 |
+| 11:11 | **rostyslavpro666**: Angelic Mistletroll (N) ×8 | **xX1Kur0mi1Xx**: Ride-A-Pet Potion ×2 |
+| 11:11 | **mholliz**: Sushi Penguin, Seagull | **Nara1234712**: Ride-A-Pet Potion |
+| 11:11 | **s0larzxxxx**: Panda (MR) | **elliema_4**: Count Slothula (MR), Elasmosaurus (MR), Toy Poodle (M) |
+| 11:11 | **roblox_user_1554000708**: Ride-A-Pet Potion ×2, Thunderfisher ×4, Fairytale Egg ×4 | **hieverithingm**: Reindeer Dragon (M) |
+| 11:11 | **svyuia**: Catte | **K1KASPL4N3T**: Red Squirrel |
+| 11:11 | **raya1325416**: Irish Water Spaniel (MFR), Lion Cub (MFR), Owlbear (MFR), Mini Pig (FR), Chocolate Dutch Guinea Pig (MFR), Many Mackerel (FR) | **Speeddrawaccaount2**: Mini Pig (MFR) |
+| 11:11 | **Girl_love951**: Munchkin Cat (NR) | **baim_mm298**: Strawberry Hatchlings (NFR) |
+| 11:11 | **PrincessA1496**: Reindeer Dragon ×15 | **Girl_love951**: Ride-A-Pet Potion |
+| 11:11 | **Hikittymiauokbai**: Bush Elephant (R) | **Pou_8639**: Tiny Wings |
+| 11:11 | **katy_cat1590**: Sugar Glider (FR) | **Pandalovedogss**: Turtle (FR), Ride-A-Pet Potion ×9 |
+| 11:11 | **sunny_kate8**: Holly Moth (M) | **ikabackflip**: Ride-A-Pet Potion |
+| 11:11 | **Cut_Soyul**: Ride-A-Pet Potion | **Seshoorang**: Snowshoe Hare ×18 |
+| 11:11 | **Fernando_13146**: Fly-A-Pet Potion, Stripes Egg | **Ariana_Gamer1st**: Ride-A-Pet Potion ×2 |
+| 11:11 | **BezaToFemb_7woy**: Border Collie (R) | **alien_lol34**: Ring-Tailed Lemur, Spring Bunny Hood, Spring Bunny Feet, Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 11:11 | **Nugget_amvgg**: Strawberry Shortcake Bat Dragon (MFR), Brown Bear (MFR), Hummingbird (MFR) | **TheAddictedSpider**: Cabbit (MFR) |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
