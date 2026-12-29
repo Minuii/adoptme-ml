@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 17:32 UTC by the scrape workflow._
+_Updated 2026-12-29 17:42 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 17:32 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 85,472 | 2026-12-29T17:31 |
-| elve | 49 | 96,423 | 2026-12-29T17:32 |
+| amvgg | 49 | 85,839 | 2026-12-29T17:41 |
+| elve | 49 | 97,102 | 2026-12-29T17:41 |
 
-## AMVGG completed trades: 246,203 total
+## AMVGG completed trades: 246,285 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 3,842 |
+| 2026-12-29 | 3,924 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 17:32 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:31 | **x_rami00**: Husky (N) | **honzaaxqx**: Ride-A-Pet Potion ×7 |
-| 17:31 | **ssonny0**: Ride-A-Pet Potion, Fly-A-Pet Potion | **moon_XWV**: Pet Handler Pro Certificate |
-| 17:31 | **1Sxphii1**: Ride-A-Pet Potion | **honzaaxqx**: Snowshoe Hare ×17 |
-| 17:31 | **splattoonlol**: Teddy Bear Friend (M), Kid Goat (MR) | **gogpoff**: Pet Handler Pro Certificate |
-| 17:31 | **zzzmimiis**: Parrot (FR) | **Some_possessedperson**: Balloon Unicorn (FR) |
-| 17:31 | **ShinyRobinb5qv18**: Reindeer Dragon ×18 | **Super_beliy**: Chocolate Dutch Guinea Pig |
-| 17:31 | **Slay_adopt251**: Arctic Fox, Crocodile | **deadpo0l293**: Chocolate Dutch Guinea Pig (MR) |
-| 17:31 | **frankiex804**: Reindeer Dragon ×16 | **sseutepani**: Ride-A-Pet Potion |
-| 17:26 | **undetected_shade**: Fly-A-Pet Potion | **Alineva123123**: Ride-A-Pet Potion ×2 |
-| 17:26 | **killerman_xd1**: Reindeer Dragon ×15 | **Shizuko_Kat**: Ride-A-Pet Potion |
-| 17:26 | **Ilikebeyonce1717**: Mecha Meow (MR), Hare (NFR), Butter Knife | **Manga11998**: Dango Penguins (MFR) |
-| 17:26 | **Islaxluca**: Sushi Penguin (M) | **FinnSquad22**: Ghost Dog (MR), Pupcicle (N), Ballet Swan |
-| 17:26 | **n34ri4hd4n311e**: Snowy Fox ×10, Thunderfisher ×4 | **lkyle_klyel**: Fly-A-Pet Potion |
-| 17:26 | **elreycharmander2402**: Golden Albatross, Snow Globe Box ×17 | **Tree092109**: Ride-A-Pet Potion |
-| 17:26 | **vyciygctf**: Munchkin Cat (MFR), Rose Dragon (MFR), Latte Kitsune (MFR) | **Speeddrawaccaount2**: Irish Water Spaniel (MFR), Mini Pig (FR), Border Collie (R), Jester Dragon (FR), Fly-A-Pet Potion ×2 |
+| 17:41 | **christina70x**: Brown Bear, Shrew (R), Chicken (NR) | **ilf13245**: Crocodile |
+| 17:41 | **EcommonSense**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **Pycckuu_Zelobek2009**: Strawberry Penguin |
+| 17:41 | **l0o_55**: Little Lamb (M) | **christina70x**: Dragonfly ×13 |
+| 17:41 | **superawesome0528**: Cabbit (NFR), Goose (NFR), Dalmatian (R), Arctic Reindeer (FR), Kangaroo (R), Albino Monkey (R), Ride-A-Pet Potion | **karamelka486**: Cabbit (MFR) |
+| 17:41 | **Ardnola230811**: Shiver Wolf (N) | **yasya_mina567**: Fly-A-Pet Potion |
+| 17:41 | **savynaxdijbxj35**: Castle Hermit Crab (MFR), Canadian Goose (N) | **alakayla_yea**: Pumpkin Friend (MFR) |
+| 17:41 | **DestroyWithLove0**: Turtle (FR), Matcha Cat, Polar Bear (FR), Brown Bear (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **4ssure**: Cabbit (R) |
+| 17:41 | **lilSereniti**: Christmas Pudding Pup | **WuWravenWuW**: Brown Bear |
+| 17:41 | **amor4lxxl**: Dingo (N) ×2 | **Cat_gun18**: Hooray Pink Mega Neon Paint |
+| 17:41 | **pairofdogs2018**: African Wild Dog (FR), Munchkin Cat (NFR), Strawberry Hatchlings (FR), Fly-A-Pet Potion | **KnifeonKeys**: Winged Tiger (MFR) |
+| 17:41 | **addser45**: Majestic Pony (R), Fly-A-Pet Potion ×3, Spring Bunny Hood, Ride-A-Pet Potion ×7, Pet Handler Pro Certificate | **mada_thz**: Kangaroo (FR) |
+| 17:41 | **Ctzy_naa**: Metal Ox, Deinonychus, Ladybug, Ancient Dragon, Purrowl | **Challenge1_12**: Mighty Haetyphoon Animated Sticker |
+| 17:41 | **cazzy123abc**: Giraffe (NFR), Sugar Glider (MFR), Alpaca | **strqwb3rriies**: Crow (MFR), Shark Puppy (MFR) |
+| 17:41 | **cazzy123abc**: Aurelicorn ×4, Santa Hat | **likecutie23**: Aurelicorn (N) |
+| 17:41 | **nzxarisz**: Border Collie (R) | **cazzy123abc**: Cotton Candy Hat, DJ Snooze (M), Ermine (MR), Ghostly Cat (MR), Raccoon (M) |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
