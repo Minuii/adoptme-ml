@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 21:56 UTC by the scrape workflow._
+_Updated 2026-12-29 22:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 21:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 95,146 | 2026-12-29T21:56 |
-| elve | 49 | 110,473 | 2026-12-29T21:55 |
+| amvgg | 49 | 95,344 | 2026-12-29T22:01 |
+| elve | 49 | 110,536 | 2026-12-29T22:01 |
 
-## AMVGG completed trades: 247,618 total
+## AMVGG completed trades: 247,623 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 5,257 |
+| 2026-12-29 | 5,262 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,6 +39,11 @@ _Updated 2026-12-29 21:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:01 | **natfrmct**: Water Rabbit (MFR) | **xHaiitsAlexax**: Bush Elephant (FR) |
+| 22:01 | **itzfoxpawzzz**: Ride-A-Pet Potion, Banana Hat | **Luvrslace_3**: Ghost Wolf (M) |
+| 22:01 | **Prinssxlq**: Tiny Whiskerpips | **sweetlittlegf**: Purrowl ×4 |
+| 22:01 | **Star_skyee10**: Bat Dragon (FR), Balloon Unicorn (FR) | **Thebestaltyo2**: Frost Dragon (NFR), Frost Dragon (FR), Owl (FR) |
+| 22:01 | **whereismyl0ver**: Puffin, Jacobin Pigeon (M), Singularity Pisces, Retired Egg ×2 | **Thaly_vz**: Christmas Pudding Pup |
 | 21:56 | **ZaneCrew12**: Snowy Fox ×12, Chihuahua ×6 | **0UwUCuteGirlUwU0**: Ride-A-Pet Potion ×6 |
 | 21:56 | **wragom_fikk**: Arctic Reindeer (FR) | **noamchocolatito**: Mini Pig (FR) |
 | 21:56 | **Fur0kan_344**: 2D Kitty (MR), Ride-A-Pet Potion ×3 | **divineproblem**: Kangaroo (FR) |
@@ -49,11 +54,6 @@ _Updated 2026-12-29 21:56 UTC by the scrape workflow._
 | 21:56 | **alisvqqi**: Ride-A-Pet Potion, Lebkuchilla | **GrigaSoldado**: Fly-A-Pet Potion |
 | 21:56 | **xBabybunnie0**: Cryptid (MFR), Cryptid (NFR), Alpaca (NFR), Tiny Wings | **roxceie**: Haetae (MFR) |
 | 21:56 | **Cutepatate088**: Pig (FR) | **KotMonster7**: Fly-A-Pet Potion, Ride-A-Pet Potion ×11 |
-| 21:56 | **Kitti_59350**: Chimera, Red Squirrel, Purrowl | **Alexistee1**: Ride-A-Pet Potion |
-| 21:56 | **GONEP12Y**: Hedgehog (FR), Lion (FR), Strawberry Hatchlings, Frost Fury (R) | **sigmaizzmailovvvv2**: Evil Unicorn (FR) |
-| 21:56 | **Just_Mattluo**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **sonka_02280**: Pig (R) |
-| 21:56 | **James2_tuff**: Dalmatian (FR), Cherub Chipmunk (M), Ride-A-Pet Potion | **1ghun9Gy**: Cow (FR), Fairy Bat Dragon (FR) |
-| 21:56 | **AMINO4KA7U**: Pig (FR) | **cha1nk1ss**: T-Rex (N), Dodo (R), Green Butterfly (R), Golden Ladybug (FR), Winged Horse (R), Chimera (R), Rat (NR), Zombie Wolf, Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
