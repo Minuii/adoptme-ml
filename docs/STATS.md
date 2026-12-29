@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 01:01 UTC by the scrape workflow._
+_Updated 2026-12-29 01:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 01:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 52,854 | 2026-12-29T01:01 |
-| elve | 49 | 59,667 | 2026-12-29T01:01 |
+| amvgg | 49 | 53,233 | 2026-12-29T01:11 |
+| elve | 49 | 60,215 | 2026-12-29T01:10 |
 
-## AMVGG completed trades: 242,596 total
+## AMVGG completed trades: 242,620 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 235 |
+| 2026-12-29 | 259 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 01:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:01 | **tumblelina_123**: Boohoo (M) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 01:01 | **liofe1**: Back Taco, Bat Backpack | **xMilliexKitty**: Ride-A-Pet Potion |
-| 01:01 | **22_jaydenx**: Reindeer Dragon | **gamergirlunicorn3333**: Santasquatch |
-| 01:01 | **russeltj**: Munchkin Cat (N), Aurelicorn | **Elmasinsano_392**: Cabbit (FR) |
-| 01:01 | **alipolinax**: Pig | **adx_lissa**: Ride-A-Pet Potion ×11 |
-| 01:01 | **luvliehanni**: Holly Moth (M) | **ikabackflip**: Ride-A-Pet Potion |
-| 01:01 | **pepeino103**: Siamese Cat (NR), Pet Handler Pro Certificate, Holly Moth (M) | **ander3322**: Arctic Reindeer (FR), Aurelicorn |
-| 01:01 | **killerman_xd1**: Angelic Mistletroll ×18 | **omachitp**: Ride-A-Pet Potion |
-| 01:01 | **dfwdragonfly**: Angel Wings, Cotton Candy Hat ×2 | **oqenlove**: Cheetah (NFR), 2022 Birthday Cake |
-| 01:01 | **KATEKOBZIK456**: Mochi Meow (FR) | **Aslie_17**: Ride-A-Pet Potion |
-| 01:01 | **ROCKY999reign18**: Highland Cow (M) | **AdoptMe_pro6969**: Shadow Dragon Ducky (N), Cozy Mistletroll (NR), Sweetheart Rat (N), Skunk (N), Love Bird (N), Trapdoor Snail (N), Clownfish (N), Clementine Owl (N), Ladybug (N) |
-| 01:01 | **Skygui777**: Haetae (FR) | **worseningdesire**: Cryptid (FR) |
-| 01:01 | **marr_foxx**: Ride-A-Pet Potion, Easter Bunny, Rubber Ducky (M) | **XxxSachaxxX1**: 2022 Birthday 5 Badge, Chick Hat, Bunch Of Balloons |
-| 01:01 | **Alt444044**: Ride-A-Pet Potion | **AMOANICOLE78**: Alien Eyes Hat |
-| 01:01 | **0nIysla**: Ride-A-Pet Potion | **Sushinegl0w**: Skelicorn ×10 |
+| 01:06 | **Joelzoz**: Goose (NR) | **thisisacoolaltmaybeh**: Alpaca (FR), Fairy Bat Dragon (FR), Arctic Fox (FR), Moonbeam Butterfly (NFR), Slime (NFR), Happy Clam (NFR) |
+| 01:06 | **Xxxasiaprincess**: Ride-A-Pet Potion ×3, Quokka (N) | **nad1neAlt**: Fly-A-Pet Potion ×2 |
+| 01:06 | **BLACKGLITTERKITTY**: Black Rhino (M), Tiny Whiskerpips | **providentiaIl**: Ride-A-Pet Potion |
+| 01:06 | **jogalucouto**: Goat (NFR) ×2, Bunny Swirl (M), Burger Bear (MFR) ×2, Cake Friend (M), Chocolate Dutch Guinea Pig (MFR), Flaming Fox (MFR), Ice Cream Hermit Crab | **NOBIIIEEE11**: Crow (FR) |
+| 01:06 | **NOBIIIEEE11**: Husky (MFR) | **AwfulxLilly**: Dragonfruit Fox (MFR) |
+| 01:06 | **Marilynbrandt662**: Alpaca ×3, Alpaca (R), Hot Doggo (FR), Hot Doggo (R), Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion | **Xxskibidy67**: Frost Dragon (FR) |
+| 01:06 | **poor_torich0076**: Little Lamb (M) | **MRSWIFTI3**: Ride-A-Pet Potion |
+| 01:06 | **traashaq**: Bee (NR) | **Tettta4**: Ride-A-Pet Potion |
+| 01:06 | **Ex_t1cA**: Strawberry Hatchlings, Maine Coon (NR) | **cadybug08**: Shiver Wolf (MR) |
+| 01:06 | **wkittenm**: Alicorn ×10 | **0MGN4SX**: Ride-A-Pet Potion |
+| 01:06 | **chacha_mincute**: Turtle (R) | **Anna_316890**: Lion Cub (FR) ×3 |
+| 01:06 | **LovelyMagnoliaa**: Pet Handler Pro Certificate ×9 | **sokiulou**: Ghost Dog (MFR) |
+| 01:06 | **GraysonFrostHawk89**: Peppermint Penguin (R), Fly-A-Pet Potion ×3 | **Adrobinbob_2**: Kangaroo (NFR) |
+| 01:06 | **Mexicoisthebest64**: Goose (FR), Fly-A-Pet Potion, Pet Handler Pro Certificate, Star Sunglasses | **Swirl_ice12**: Unicorn Horn, Toaster Hat, Tiny Wings, Count Slothula (M) |
+| 01:06 | **Mexicoisthebest64**: Goose (FR), Fly-A-Pet Potion, Pet Handler Pro Certificate, Star Sunglasses | **Swirl_ice12**: Unicorn Horn, Toaster Hat, Tiny Wings, Count Slothula (M) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
