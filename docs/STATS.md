@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 15:16 UTC by the scrape workflow._
+_Updated 2026-12-29 15:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 15:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 80,693 | 2026-12-29T15:16 |
-| elve | 49 | 90,671 | 2026-12-29T15:16 |
+| amvgg | 49 | 81,058 | 2026-12-29T15:26 |
+| elve | 49 | 91,250 | 2026-12-29T15:25 |
 
-## AMVGG completed trades: 245,544 total
+## AMVGG completed trades: 245,580 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 3,183 |
+| 2026-12-29 | 3,219 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 15:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:16 | **Will0w_LIGHT2021**: Giraffe (FR) ×3, Happy Clam (MFR), Alley Cat (MFR), Honey Badger (MFR), Elephant (R) | **akzoad**: Owl (MFR) |
-| 15:16 | **Azamiscrt**: Angelic Mistletroll (N) ×8 | **rukiecookiewho**: Ride-A-Pet Potion ×2 |
-| 15:16 | **Ad0ptm3_g1ve**: Ride-A-Pet Potion ×2 | **Kittycatlll49**: Pet Handler Pro Certificate |
-| 15:16 | **02_Hxl**: Albino Monkey (FR) | **noobme123456768**: Fly-A-Pet Potion ×10 |
-| 15:16 | **02_Hxl**: Arctic Fox (R) | **minu_0YT**: Ride-A-Pet Potion ×11 |
-| 15:16 | **infrxmniiq**: African Wild Dog (FR), Cryptid (FR), Sugar Glider (FR), Mini Pig (FR), Hot Doggo (FR), Siamese Cat (R), Unicorn Horn | **Thebossoflaughter**: Alpaca (NFR), Goose (NFR), Cow (NFR), Munchkin Cat (MFR) |
-| 15:16 | **j3_xsz**: Pig (R), Pet Handler Pro Certificate, Ride-A-Pet Potion | **jebh82ok**: Shark Puppy (FR) |
-| 15:16 | **Ayenagaming_15**: Parrot (FR), Cow (NFR), Siamese Cat (FR), Fairy Bat Dragon | **MawY143**: Frost Dragon |
-| 15:16 | **XLena_HarzerX**: Ride-A-Pet Potion | **frankiex804**: Reindeer Dragon ×16 |
-| 15:16 | **Sofiii275**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×2 | **MyWorldBloxGamer**: Munchkin Cat (FR), Matcha Cat (NFR) |
-| 15:16 | **its_phu0ng10**: Orangutan (N) | **enardo004**: Angelic Mistletroll |
-| 15:16 | **Aminapro111222**: Peppermint Penguin (FR), Ghost Bunny (NFR), Velocirooster | **santixz112**: Werewolf (FR), Tortuga de la Isla (FR), Lion Cub (R), Matcha Cat, Nessie (R), Slime (R), Ghost Bunny (FR), Slime, Lebkuchilla, Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 15:16 | **hamhamhamll**: Fly-A-Pet Potion, Ride-A-Pet Potion ×7, Pet Handler Pro Certificate | **sleepysmi**: Happy Duckling (MFR) |
-| 15:16 | **Mousi_good**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Zebra (M), Purrowl (M) | **hamhamhamll**: Strawberry Hatchlings |
-| 15:16 | **AliveorDeadchoose**: Hooray ×4 | **sokyincito**: Dance of Hatchlings Sticker |
+| 15:26 | **luvliehanni**: Angelic Mistletroll ×18 | **polka_616**: Ride-A-Pet Potion |
+| 15:26 | **Nikito4ka_mm2**: Cow (FR) | **xemerees**: Fly-A-Pet Potion ×18 |
+| 15:26 | **Baldlim60**: Bat Dragon (FR), Blue Dog (NFR), Sheeeeep, Mule, Pineapple Owl | **adoptmetrades2626**: Crow (NFR), Cryptid (NFR), Mini Pig (NFR), Albino Monkey (MFR) |
+| 15:26 | **Zyzymiki**: Angelic Mistletroll ×16 | **the_randomgirl1812**: Ride-A-Pet Potion |
+| 15:26 | **rainthatxx**: Farm Egg | **fifi_kikie**: Jester Dragon (MFR) |
+| 15:21 | **Itwillworkouttrust1**: Snowy Fox (M) | **the_randomgirl1812**: Super Age-Up Potion |
+| 15:21 | **Adoptme_prety**: Evil Unicorn (NFR), Alpaca, Mini Pig (R), Arctic Fox (FR) | **khyoon0210**: Frost Dragon (FR) |
+| 15:21 | **kittynaam**: Evil Unicorn (FR), Swan (NFR) | **lvnzag**: Goose (FR), Mermicorn (R), Peppermint Penguin (FR) |
+| 15:21 | **THOLING1232**: Turtle (FR), Unicorn (MFR) | **ajoloteflac1900**: Cow (FR), Ride-A-Pet Potion |
+| 15:21 | **Chamelyonm**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×4 | **robios_225**: Kangaroo (FR) |
+| 15:21 | **fyfybaby684**: Chocolate Dutch Guinea Pig, Happy Duckling | **Joey10_tt**: Husky |
+| 15:21 | **luvyerh**: Ice Cream Cone Hat | **Marwaxadoptme**: Ride-A-Pet Potion ×6 |
+| 15:21 | **Lanota151**: Turtle (R), Jester Dragon | **ROSHAN9865**: Monkey King (FR) |
+| 15:21 | **xxlazypiggyxx**: Kangaroo (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **carolzinhac2009**: Unicorn Horn |
+| 15:21 | **irusik_rbx0**: Santasquatch (N) ×2 | **NightVoidRealm**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
