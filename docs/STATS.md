@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 08:46 UTC by the scrape workflow._
+_Updated 2026-12-29 08:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 08:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 68,372 | 2026-12-29T08:45 |
-| elve | 49 | 76,838 | 2026-12-29T08:46 |
+| amvgg | 49 | 68,699 | 2026-12-29T08:56 |
+| elve | 49 | 77,330 | 2026-12-29T08:55 |
 
-## AMVGG completed trades: 244,080 total
+## AMVGG completed trades: 244,105 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 1,719 |
+| 2026-12-29 | 1,744 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 08:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:45 | **maegrie7**: Yeti (MFR) | **addmymain62**: Binturong (MFR) |
-| 08:45 | **Omar2002548**: Skating Globe Animated Sticker | **Sarahi23685**: Reindeer Dragon ×2 |
-| 08:45 | **Flo_tine**: Ride-A-Pet Potion | **ItsMeNoah6745**: Kelp Hunter, Elasmosaurus, Shetland Pony White, Clementine Owl, King Penguin, Trapdoor Snail, Ladybug |
-| 08:45 | **David43672**: Munchkin Cat, Candy Hare (NR) | **adoptmefanqwerty1**: Aurelicorn ×2 |
-| 08:45 | **kristi_matv2287**: Sea Angel (N), Granny Wolf (N) | **nerrisaaa1**: Ride-A-Pet Potion |
-| 08:45 | **Mistik_Faren**: Fallow Deer (R) | **Nastikstanos_2018**: Frost Fury (FR), Ride-A-Pet Potion |
-| 08:41 | **LucaG9999**: Fly-A-Pet Potion | **Ami_Mixed**: Ride-A-Pet Potion ×2 |
-| 08:41 | **PhoenixEpic85**: Angelic Mistletroll (N) ×7 | **m0rbid_cat**: Fly-A-Pet Potion |
-| 08:41 | **Banana60986alt**: Arctic Reindeer (MFR), Christmas Pudding Pup (MFR) ×4, Shrew (M), Arctic Fox (MFR), Glacier Kitsune (MFR), Candicorn (NFR), Zombie Buffalo (NFR), Giant Panda (FR), Mermicorn (FR), Chocolate Chip Bat Dragon (FR), Sugar Glider (FR) | **awfulbrant**: Crow (MFR) |
-| 08:41 | **hensij3n**: Latte Kitsune (MFR) | **awfulbrant**: Mini Pig (FR) |
-| 08:41 | **CuentaFake_84**: Strawberry Hatchlings (NR) | **Izzzz_RiRi4Life**: Strawberry Hatchlings ×4, Pet Handler Pro Certificate |
-| 08:41 | **itsvaleriaotz**: Strawberry Shortcake Ducky, Snow Owl | **ugl4st3phan**: Ride-A-Pet Potion |
-| 08:41 | **awfulbrant**: Ice Golem (MFR), Christmas Pudding Pup (MFR) | **Its0bvsteph**: Groundhog (MFR) |
-| 08:41 | **cottoncandyhair2019**: Evil Unicorn (FR) ×2, Toaster Hat | **Hobart143**: Blazing Lion (FR) ×2 |
-| 08:41 | **Azamiscrt**: Angelic Mistletroll (N) ×4 | **xskechx**: Ride-A-Pet Potion |
+| 08:51 | **kaylamicmi**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×4 | **HuGe_123cAt**: Spinning Cat Animated Sticker |
+| 08:51 | **StarAizenz**: Ride-A-Pet Potion ×2 | **kaisithefirist**: Snowy Walrus (N), Sunglider (N) |
+| 08:51 | **dearlyhenry**: Ride-A-Pet Potion | **Mariia_milkii**: Candyfloss Mega Neon Paint |
+| 08:51 | **vika777120**: Albino Bat, Pudding Cat, Shadow Dragon Ducky | **ugl4st3phan**: Ride-A-Pet Potion |
+| 08:51 | **hojijiji7007**: Ram | **luvvss_her**: Lava Wolf |
+| 08:51 | **yguli23**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×5 | **yeagsr**: Crocodile (R) |
+| 08:51 | **HyperEdwin620**: Siamese Cat (NFR), Arctic Reindeer (FR), Turtle (FR) ×2, Kangaroo, Elephant (FR), Elephant, Aurelicorn ×4, Strawberry Hatchlings ×2, Arctic Fox (R), Zombie Buffalo (FR) | **Slimeswaztaken44**: Frost Dragon (FR) |
+| 08:51 | **Willis20237**: Strawberry Shortcake Bat Dragon (FR) | **DRZeBRol**: Fairy Bat Dragon (FR), Pig (FR), Fly-A-Pet Potion ×2, Pet Handler Pro Certificate, Ride-A-Pet Potion ×4 |
+| 08:51 | **L0velyCh4e**: Moose Calf (FR), Red Dutch Guinea Pig (R), Ride-A-Pet Potion | **Breezyflys312**: Fallow Deer (FR) |
+| 08:51 | **kristi_matv2287**: Clubtail Dragonfly ×3 | **dafipawz**: Ginger Cat |
+| 08:51 | **ItsMeNoah6745**: Halloween White Skeleton Dog, Hummingbird, Ornate Horned Frog, Pine Marten, Trapdoor Snail, Wyvern | **rainbow72679**: Ride-A-Pet Potion |
+| 08:51 | **proneoninferno2017**: Fairy Bat Dragon (MFR), Spring Bunny Hood | **FlyingMoonWah**: Crow (FR) |
+| 08:51 | **Demon_alternacc**: Strawberry Tortle (M) | **Sjsjjsjsjsjsjsjaoap**: Cow (FR) ×3, Cow (R), Mini Pig (FR), Goose (FR), Candicorn (FR) |
+| 08:51 | **itsvaleriaotz**: Puffin (R) | **Althafnnsaa**: Ride-A-Pet Potion ×3 |
+| 08:51 | **Dimadyra00**: Cow (NFR), Frostbite Bear and Cub Animated Sticker, Catte | **nastya_klassnaya057**: Siamese Cat (FR), Kangaroo (FR), Kangaroo (R), Pig (FR) |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
