@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 11:16 UTC by the scrape workflow._
+_Updated 2026-12-29 11:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 11:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 72,902 | 2026-12-29T11:15 |
-| elve | 49 | 81,643 | 2026-12-29T11:16 |
+| amvgg | 49 | 73,250 | 2026-12-29T11:26 |
+| elve | 49 | 82,199 | 2026-12-29T11:25 |
 
-## AMVGG completed trades: 244,583 total
+## AMVGG completed trades: 244,616 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 2,222 |
+| 2026-12-29 | 2,255 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 11:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:15 | **STAZ638**: Holly Moth (M) | **Shizuko_Kat**: Angelic Mistletroll ×16 |
-| 11:15 | **woofwizz**: Snowshoe Hare (M) | **dianadonatlove**: Teddy Bear Friend (M), Shetland Pony Dark Brown (N) |
-| 11:15 | **stacieinice**: Parrot (FR), Kangaroo (FR), Arctic Fox (FR), Arctic Fox | **Butyeli**: Owl (R) |
-| 11:15 | **MOONSTAR_121**: Sloth (FR), Lemonade Stand | **Vesailll**: Ride-A-Pet Potion |
-| 11:15 | **Marshall_061101**: Tree Sasquatch (M) | **Vesailll**: Ride-A-Pet Potion |
-| 11:15 | **cii7z**: Villain Gibbon (NR) | **the3reveng**: Fly-A-Pet Potion |
-| 11:15 | **Elmasinsano_392**: Scarecrow Horse ×12, Stray Cat Dragon ×6 | **the3reveng**: Fly-A-Pet Potion |
-| 11:15 | **Sunfl0werBee17**: Crystal Egg ×18 | **mineko0i**: Ride-A-Pet Potion |
-| 11:15 | **CAXAROK2015052**: Golden Lettuce ×4, Fly-A-Pet Potion | **sos_lolka1**: Arctic Fox (R), Koala (R) |
-| 11:15 | **super_dishik**: Cattuccino (N) | **Itz_CoffeeMochi**: Retired Egg ×18 |
-| 11:15 | **EchoesOfKaIos**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion, Pet Handler Pro Certificate, Lebkuchilla | **Alexe1chXD**: Alley Cat (MFR) |
-| 11:15 | **Marwaxadoptme**: White Sand Dollar (N) | **cloudWavedog87**: Ride-A-Pet Potion ×4 |
-| 11:15 | **COCAL_941**: Munchkin Cat, Siamese Cat (R) | **Angel_020601**: Cow (FR), Fly-A-Pet Potion |
-| 11:15 | **kaylieee_7**: Pig (FR) | **Kavai_Summer3**: Tan Chow-Chow (MFR), Yellow Butterfly (MFR), Koala (NFR), Woolly Mammoth (NFR) |
-| 11:15 | **cookiefanmercat**: Chocolate Dutch Guinea Pig | **cloudWavedog87**: Ride-A-Pet Potion |
+| 11:26 | **daka_oficial**: Admin Abuse Egg ×18 | **disorderline**: Crystal Egg ×18 |
+| 11:26 | **Agnesa_hamster1**: Mini Pig (FR), Kangaroo (FR), Kangaroo (NFR), Pig (FR), Arctic Fox (R) ×2, Ring-Tailed Lemur (NR), Ride-A-Pet Potion ×3 | **snyyyp**: Balloon Unicorn (FR) |
+| 11:26 | **Jhonell_ROBLOX**: Burger Boots | **et3rnaisl33p**: Fly-A-Pet Potion |
+| 11:26 | **Alexa183199**: Border Collie (MFR), Copycat (MFR), Capybara (MFR), Candy Cane Snail (MR) | **astridhorizon**: Candyfloss Chick (MFR) |
+| 11:26 | **rostyslavpro666**: Angelic Mistletroll (N) ×4 | **Vesailll**: Ride-A-Pet Potion |
+| 11:26 | **sunny_kate8**: Holly Moth (M) ×2 | **hi_baby284**: Fly-A-Pet Potion |
+| 11:26 | **awrarii**: Fly-A-Pet Potion | **PARAZITKA14888**: Pet Handler Pro Certificate |
+| 11:26 | **Renn112218**: Unicorn | **nic0le1jr**: Reindeer Dragon ×10 |
+| 11:26 | **jW54gJY35h6pO7X9N722**: Dalmatian (FR) ×3, Dalmatian (R), Arctic Reindeer (FR) | **kamiqwees**: Frost Dragon (FR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 |
+| 11:26 | **Sofiii275**: Candicorn, Winged Tiger (FR), Rain Cloud Hat, Ride-A-Pet Potion | **Thebossoflaughter**: Latte Kitsune (MFR) |
+| 11:26 | **super_dishik**: Cattuccino (N) | **Midnightdolores**: Retired Egg ×18 |
+| 11:26 | **ThisIsntMyAcc9**: Siamese Cat (NFR), Pancake Stack, Catte, Burger Bun Hat, Puppeteer Hand | **S_adakooo**: Siamese Cat (FR), Sugar Glider (FR) |
+| 11:26 | **xTrxstedCodee**: Ancient Dragon ×4, Alicorn ×2, Golden Unicorn (N), Golden Unicorn, Reindeer Dragon | **arik_135**: Ride-A-Pet Potion |
+| 11:26 | **salman_SAD123**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×2 | **Arisa5t**: Candicorn (NFR) |
+| 11:26 | **atrocious_angel**: Unicorn (FR) | **elfania_3**: Unicorn ×2 |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
