@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-29 16:11 UTC by the scrape workflow._
+_Updated 2026-12-29 16:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 73 | 2026-11-11T1036Z | 2026-12-29T0346Z |
-| amvgg | 192 | 2026-11-11T1036Z | 2026-12-29T1516Z |
+| amvgg | 193 | 2026-11-11T1036Z | 2026-12-29T1616Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 82,590 | 2026-12-29T16:11 |
-| elve | 49 | 93,026 | 2026-12-29T16:10 |
+| amvgg | 49 | 82,793 | 2026-12-29T16:15 |
+| elve | 49 | 93,042 | 2026-12-29T16:16 |
 
-## AMVGG completed trades: 245,814 total
+## AMVGG completed trades: 245,819 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 3,453 |
+| 2026-12-29 | 3,458 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,6 +39,11 @@ _Updated 2026-12-29 16:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 16:15 | **K1MM007**: Slime (MFR), Lavender Dragon (NR), Queen Bee (NFR), Goth Shoes | **thyrrone1**: Arctic Reindeer (FR) |
+| 16:15 | **Siredkatty**: Chocolate Chow-Chow (N), Binturong (N), Highland Cow (N), Red Crowned Crane (N), Yellow-Lipped Sea Krait (N), Maleo Bird (N), Persian Cat (N), Icy Porcupine (N), Ibis (N) | **en20205**: Baku (MFR) |
+| 16:15 | **Zahrailla6**: Albino Monkey (NFR), Strawberry Hatchlings | **Its_besty0**: Arctic Reindeer (FR) |
+| 16:15 | **Venus_pl4n3t**: Siamese Cat (NR), Rain Cloud Hat, Unicorn Horn, Amami Rabbit (M) | **thyrrone1**: Cryptid (FR), Ride-A-Pet Potion |
+| 16:15 | **dsxrve**: Tuxedo Cat (M), Shiver Wolf (MR), Strawberry Shortcake Bow | **thyrrone1**: Turtle (FR) |
 | 16:11 | **Gamerqueen1255**: Gemstone Egg ×18 | **puguh_15**: Tilcayo |
 | 16:11 | **6Ivrqz**: Moose Calf, Flaming Fox ×2, Chocolate Dutch Guinea Pig, Groundhog (R), Ghost Wolf (M) | **puguh_15**: 2022 Birthday Party Horn |
 | 16:11 | **ItzKiaraWithIce**: Choccybunny Box ×4 | **1a25l5**: Santasquatch |
@@ -49,11 +54,6 @@ _Updated 2026-12-29 16:11 UTC by the scrape workflow._
 | 16:11 | **Certifiedbwunnii**: 2022 Birthday Party Hat, Fly-A-Pet Potion | **ben_ren0**: Chocolate Dutch Guinea Pig (MFR) |
 | 16:11 | **Xxmidnight_DarkxX963**: Peppermint Penguin, Majestic Pony (NR), Pancake Stack | **yeetimaheadout7**: Majestic Pony (MFR) |
 | 16:11 | **ImScared7690**: Spring Bunny Hood | **siyahmucize**: Ride-A-Pet Potion ×4 |
-| 16:11 | **honzaaxqx**: Glormy Dolphin (MFR) | **so_funnylike**: Ride-A-Pet Potion ×6 |
-| 16:11 | **GrumpyGravyCatMan_21**: African Wild Dog, Cryptid (FR), Unicorn Horn, Bald Eagle (N), Crocodile (R), Red Panda (N) | **der_dummkopf32**: Frost Dragon (FR) |
-| 16:11 | **sweetbwunnii**: French Bulldog (MFR), Stray Cat Dragon (M), Snowshoe Hare (M) | **XPEH_VAM1**: Lebkuchilla (MFR) |
-| 16:11 | **babybnie**: Owlbear (MFR), Siamese Cat (FR) | **dannysniche**: Haetae (FR) |
-| 16:11 | **Lda280**: Arctic Fox (R) ×2, Golden Walrus (NFR), Ride-A-Pet Potion | **yusokini25**: Turtle (FR) |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
