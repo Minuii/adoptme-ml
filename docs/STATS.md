@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 07:06 UTC by the scrape workflow._
+_Updated 2026-12-29 07:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 07:06 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 64,923 | 2026-12-29T07:06 |
-| elve | 49 | 73,076 | 2026-12-29T07:06 |
+| amvgg | 49 | 65,259 | 2026-12-29T07:16 |
+| elve | 49 | 73,558 | 2026-12-29T07:16 |
 
-## AMVGG completed trades: 243,800 total
+## AMVGG completed trades: 243,825 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 1,439 |
+| 2026-12-29 | 1,464 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 07:06 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:05 | **Ashybella0**: Alpaca (FR), Jester Dragon (FR), Aurelicorn, Pet Handler Pro Certificate, Fly-A-Pet Potion ×2 | **usrnessa**: Dalmatian (FR) |
-| 07:05 | **Braeeadopt**: Ride-A-Pet Potion | **Yiyilewis**: Crimson Heatwave Mega Neon Paint |
-| 07:05 | **rainthatxx**: Ride-A-Pet Potion ×2, Goat, Strawberry Tortle (R) | **SoFa_sWeEtDope**: 2022 Birthday Cake |
-| 07:05 | **PH_HYPER**: Buzzing Honeypot Hat, Hive Backpack | **Ingamay**: Goat (MFR), 2022 Birthday Cake ×2, Tiny Wings ×2 |
-| 07:05 | **M4n0n_02**: Cryptid (FR), Strawberry Hatchlings (MFR) | **kittykyo77**: Cryptid (NFR), Magic Girl Wings |
-| 07:05 | **gimanhii**: Arctic Fox (R) ×3, Polar Bear (FR), Ride-A-Pet Potion ×2 | **holdsheck008**: Cow (FR) |
-| 07:05 | **Moqqiz**: Parrot (NFR), Arctic Fox (FR) | **MariaLanuka**: Evil Unicorn (NFR), Arctic Reindeer (NFR), Turtle (NFR) |
-| 07:05 | **archi_chozza**: Ride-A-Pet Potion ×8 | **ariana205098**: Strawberry Hatchlings |
-| 07:05 | **archi_chozza**: Ride-A-Pet Potion ×8 | **Harleyy12346**: Strawberry Hatchlings |
-| 07:05 | **Azamiscrt**: Angelic Mistletroll (N) ×4 | **doidinha52349k**: Ride-A-Pet Potion |
-| 07:05 | **Emmaa23er**: Peppermint Penguin (MFR), Leopard Cat (M) | **kaylamicmi**: Elephant (MFR), Irish Water Spaniel (MFR) |
-| 07:05 | **cbmelissa**: Munchkin Cat, Ghost Kitty Backpack | **xiormiryy01**: Great Pyrenees (MR) |
-| 07:05 | **woglyh**: Rain Cloud Hat | **thesef4ngs**: Copycat ×3, Ride-A-Pet Potion |
-| 07:05 | **currentlyunseen**: Strawberry Shortcake Bat Dragon (FR), Flash Weasel | **Gxnein**: Goose (R) |
-| 07:05 | **SanAndres404**: Aurelicorn (R), Aurelicorn ×2, Strawberry Hatchlings (R), Red Dutch Guinea Pig | **deepspokenthoughts**: Cabbit (FR) |
+| 07:16 | **undeadpriincess**: Purrowl | **wxnda_7**: Ginger Cat |
+| 07:16 | **Hellomyfriends1679**: Count Slothula (MR) | **megaicyporcupine**: Merry Mistletroll (M), Paint Sealer, Snow Globe Box |
+| 07:16 | **Mhtrading**: Cryptid (NFR) | **cutesygirl143**: Owl (FR), Unicorn (MFR), Spring Bunny Hood |
+| 07:16 | **ellielielielieee**: Fairy Bat Dragon (NFR), Alpaca (R) | **DiegoPro29328**: Peppermint Penguin (NFR) |
+| 07:16 | **Marwaxadoptme**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×10, Golden Lettuce | **AsianIceCold**: S'mores Raccoon (MR) |
+| 07:16 | **AD0RAB11E**: Kangaroo (FR) | **sweetlilk64**: Sushi Penguin (MFR) |
+| 07:16 | **Bunny_GamesYTP**: Pig (NFR) | **gimanhii**: Candyfloss Chick (FR) |
+| 07:16 | **tomaspro8904**: Tilcayo, Ride-A-Pet Potion, Ribbon Seal (M) | **strawberrycornettos**: Strawberry Hatchlings |
+| 07:16 | **bbibbippoppo11**: Pig (R), Frost Phoenix (NR) | **stasplay9074**: Crocodile (FR) |
+| 07:11 | **kaylamicmi**: Peppermint Penguin (MFR), Fairy Bat Dragon (NFR), Alpaca (R) | **ellielielielieee**: Giraffe (FR) |
+| 07:11 | **leniel266**: Kangaroo (NFR), Turtle (FR), Shark Puppy (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **KarenSmith_MeanDiva**: Cow (NFR) |
+| 07:11 | **Doom145778809**: Fly-A-Pet Potion ×5, Diamond Griffin | **dnei30fast**: Aurelicorn |
+| 07:11 | **Oneran0**: Fly-A-Pet Potion ×2 | **safeinthebuble**: Arctic Dusk Dragon (R) |
+| 07:11 | **TreintaFleur**: Turtle (R) | **raineeyums**: Fairy Bat Dragon (FR), Ride-A-Pet Potion ×2 |
+| 07:11 | **Ajbojoapple**: Haetae (F) | **lavamanos88**: Cryptid (FR) |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
