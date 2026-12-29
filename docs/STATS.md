@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 12:56 UTC by the scrape workflow._
+_Updated 2026-12-29 13:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 12:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 75,801 | 2026-12-29T12:56 |
-| elve | 49 | 85,062 | 2026-12-29T12:55 |
+| amvgg | 49 | 75,974 | 2026-12-29T13:01 |
+| elve | 49 | 85,121 | 2026-12-29T13:01 |
 
-## AMVGG completed trades: 244,932 total
+## AMVGG completed trades: 244,944 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 2,571 |
+| 2026-12-29 | 2,583 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 12:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:01 | **izzyxrblx00**: Pudding Cat ×3 | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 13:01 | **s0ul1n1**: Moose Calf (NFR), Ride-A-Pet Potion, Fly-A-Pet Potion | **Hasiiiiiiiiiiiii**: Munchkin Cat (FR) |
+| 13:01 | **Doggy_SecretDay1**: Turtle (FR) | **paurg300**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×9 |
+| 13:01 | **stargerthings_fan198**: Rain Cloud Hat, Head Chef, Fly-A-Pet Potion | **1tz_Miki**: Unicorn Horn |
+| 13:01 | **anutik_awesome**: Strawberry Shortcake Bat Dragon (FR) | **MOPC1982**: Hot Doggo (R), Ride-A-Pet Potion, Fly-A-Pet Potion, Slimingo (N), Kid Goat (NFR) |
+| 13:01 | **Theboy24689199**: Ride-A-Pet Potion ×9 | **just_monika1137**: Aurelicorn |
+| 13:01 | **STAZ638**: Ride-A-Pet Potion | **ASH4PL4YS**: Easter Bunny (N), Samoyed (N), Birthday Butterfly 2024 (N) |
+| 13:01 | **PrincessA1496**: Reindeer Dragon ×15 | **77732nikol**: Ride-A-Pet Potion |
+| 13:01 | **Mariarbx77**: Solaris (NFR), Ride-A-Pet Potion | **AnnaSezbian99**: Fallow Deer (FR) |
+| 13:01 | **lemur_live**: Ancient Dragon ×9, Retired Egg ×2 | **sasquatchsunset**: Ride-A-Pet Potion |
+| 13:01 | **xXNienchenXx**: Rainbow Maker, Unicorn Horn, Elephant (NFR), Mermicorn (FR), Siamese Cat (FR), Goose (FR), Fairy Bat Dragon (FR), Mini Pig (FR) | **rip_indra12345678912**: Parrot (NFR) |
+| 13:01 | **whonarci**: Copycat | **yamma_lamma3546**: Polar Bear, Harp Seal |
 | 12:56 | **abscbngma123456**: Reindeer Dragon ×16 | **itsirish5**: Ride-A-Pet Potion |
 | 12:56 | **rbxkamily**: Reindeer Dragon ×15 | **itsirish5**: Ride-A-Pet Potion |
 | 12:56 | **xisaa_sr**: Snowshoe Hare (M) | **SoapSellerr**: Fly-A-Pet Potion |
-| 12:56 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **SCP096OMAGAD**: Ride-A-Pet Potion, Cracked Egg |
-| 12:56 | **zxl0106**: Ride-A-Pet Potion ×2 | **Gamerqueen1255**: Hooray ×10 |
-| 12:51 | **BezaToFemb_7woy**: Hot Doggo (R) | **Bebra132005**: Unicorn Horn, 2022 Birthday Confetti Cannon, Fly-A-Pet Potion, Sandwich Hat, Ride-A-Pet Potion, Chick Hat, Chihuahua |
-| 12:51 | **Lurora17**: Alley Cat, Mongoose (N) | **noollhpp**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 12:51 | **lovenewjeans98**: Owl (FR), Balloon Unicorn (FR), Evil Unicorn, Peppermint Penguin (MFR), Undead Jousting Horse, Munchkin Cat, Bready Necklace | **lawawayorona_78**: Bat Dragon (FR) |
-| 12:51 | **Hunatere**: Cryptid | **xyudrocher666**: Aurelicorn (NR), Peppermint Penguin (R), Flamingo (R) |
-| 12:51 | **ghxstland**: Aurelicorn, Toucan (N), Ancient Dragon, Ladybug, Purrowl, Metal Ox, Deinonychus | **Ctzy_naa**: Aurelicorn (R) |
-| 12:51 | **CloudAMs**: Reindeer Dragon ×16 | **RMargorita**: Ride-A-Pet Potion |
-| 12:51 | **lady_black13x**: Blue Ringed Octopus (MR), Green Amazon (MFR), Tan Chow-Chow (MR), Hamster (MFR), Ladybug (MFR), Ostrich (MR), Toy Poodle (MR) | **HarperTurbo66**: Kangaroo (NFR), Ride-A-Pet Potion |
-| 12:51 | **yeetimaheadout7**: Sea Slug (MFR) | **L14MSW0RLD**: Parrot (FR) |
-| 12:51 | **Bebra132005**: Mrs. Whiskerpips, Mr. Whiskerpips, Cattuccino, Glormy Backpack, Bee Hive | **superk51103**: Ride-A-Pet Potion |
-| 12:51 | **Ka3lsn0k759**: Binturong ×2, Black Macaque (R), Black Macaque ×3 | **ugl4st3phan**: Fly-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
