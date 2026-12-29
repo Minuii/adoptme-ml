@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 03:46 UTC by the scrape workflow._
+_Updated 2026-12-29 03:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 03:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 58,742 | 2026-12-29T03:45 |
-| elve | 49 | 66,404 | 2026-12-29T03:46 |
+| amvgg | 49 | 59,091 | 2026-12-29T03:55 |
+| elve | 49 | 67,073 | 2026-12-29T03:55 |
 
-## AMVGG completed trades: 243,132 total
+## AMVGG completed trades: 243,169 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 771 |
+| 2026-12-29 | 808 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 03:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:45 | **rabbit0910114**: Gemstone Egg ×18 | **charlio2013**: Aurelicorn |
-| 03:45 | **Fer_TheCat3**: Fairy Bat Dragon (FR), Arctic Fox (R), Copycat (R) | **Zetk_y**: Chocolate Chip Bat Dragon (FR) |
-| 03:45 | **Mila_lolca1**: Fire Foal (N), Milk Choccybunny (N), Chestnut Glyptodon | **shinukazum**: Chihuahua |
-| 03:45 | **Official_Izachar3**: Strawberry Hatchlings (NFR), Fly-A-Pet Potion | **fefepandapro**: Candicorn (FR), Border Collie (R) |
-| 03:45 | **shinukazum**: Sushi Penguin | **0MGN4SX**: Ride-A-Pet Potion |
-| 03:45 | **Blaze_SavageYT**: Angelic Mistletroll (M) | **Jokes0nHer**: Fly-A-Pet Potion |
-| 03:45 | **ioleex**: Strawberry Shortcake Bat Dragon (NFR), Siamese Cat, Candicorn ×2, Munchkin Cat | **Crowler066**: Parrot (FR) |
-| 03:45 | **pop3791020**: Ranger Beaver (NR), Mr. Whiskerpips (NFR), Stray Cat Dragon (M), Teddy Bear Friend (M), Mrs. Whiskerpips (NR), Frog (R), Kirin (FR), Strawberry Shortcake Bow, Gemstone Egg | **Traderie_Acc200**: Aurelicorn |
-| 03:45 | **alohaxstephhh**: Fairytale Egg ×8 | **Fouzloozmooz**: Gingerbread Friend |
-| 03:45 | **ENNARD_010203**: Arctic Fox (FR), Alley Cat | **Super_beliy**: Munchkin Cat |
-| 03:45 | **HUGONITEYT99999**: Cow (FR) | **Blaze_SavageYT**: Aurelicorn ×4 |
-| 03:41 | **nnoixz**: Snowy Fox ×10 | **IDK888240**: Ride-A-Pet Potion ×2 |
-| 03:41 | **M4rflb**: Feesh (NR), Feesh (N), Reindeer Dragon (F) | **Y4r3tzy09**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 03:41 | **killerman_xd1**: Reindeer Dragon ×12 | **CakeRose17**: Ride-A-Pet Potion |
-| 03:41 | **piripripir**: Shiver Wolf (N) | **Itz_CoffeeMochi**: Rainbow Stroller, Strawberry Stroller |
+| 03:51 | **alohaxstephhh**: Fairytale Egg ×9 | **shinukazum**: Angelic Mistletroll |
+| 03:51 | **alohaxstephhh**: Fairytale Egg ×8 | **shinukazum**: Holly Moth |
+| 03:51 | **Mentaxfavorhablame**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **seongjohanJ**: Aurelicorn |
+| 03:51 | **Lumina20265**: Fly-A-Pet Potion, Ride-A-Pet Potion ×6 | **melynagamer3**: Strawberry Hatchlings |
+| 03:51 | **Itwillworkouttrust1**: Reindeer Dragon (M) | **dalebreex**: Strawberry Hatchlings |
+| 03:51 | **Cyxaruk_9877**: Field Mouse, Ram (N), Tanuki (N), Amami Rabbit (N), Shiba Inu (N) | **FL0W3RL0V3R8**: Munchkin Cat |
+| 03:51 | **Itwillworkouttrust1**: Lebkuchilla | **iixfxdinq_rxses**: Candy Cane Snail |
+| 03:51 | **moNDcMXNayO**: Pet Handler Pro Certificate, Ride-A-Pet Potion ×6, Ocean Egg ×2 | **ttripside**: Strawberry Hatchlings (R) |
+| 03:51 | **fabrielpanapro**: Aurelicorn (FR) ×2, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **Ella_Sharkyy**: Turtle (FR) |
+| 03:51 | **JakeEatsFoodAndMilk**: Cryptid (NFR), Strawberry Shortcake Bat Dragon (FR), Caelum Cervi (NFR) | **Miusa64**: Frost Dragon (FR) |
+| 03:51 | **ttripside**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings (FR), Strawberry Hatchlings (R) | **N1ghtLoom**: Dalmatian (FR) |
+| 03:51 | **ollxcq**: Lebkuchilla ×6, Sea Angel (M) | **swietx**: Strawberry Hatchlings |
+| 03:51 | **SomeoneStoleMyChance**: Pet Handler Pro Certificate | **Adore_Pandaz**: Ride-A-Pet Potion ×2 |
+| 03:51 | **hensij3n**: Happy Clam (MR), 2022 Birthday Party Hat | **kaibodydump**: Rainbow Maker, Spring Bunny Hood |
+| 03:51 | **Ksenka866**: Strawberry Shortcake Bat Dragon (FR) | **GrumpyGravyCatMan_21**: Peppermint Penguin (FR), Strawberry Hatchlings (R), Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
