@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 01:31 UTC by the scrape workflow._
+_Updated 2026-12-29 01:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 01:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 54,023 | 2026-12-29T01:30 |
-| elve | 49 | 60,904 | 2026-12-29T01:31 |
+| amvgg | 49 | 54,374 | 2026-12-29T01:41 |
+| elve | 49 | 61,344 | 2026-12-29T01:40 |
 
-## AMVGG completed trades: 242,702 total
+## AMVGG completed trades: 242,730 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 341 |
+| 2026-12-29 | 369 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 01:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:30 | **XxPrincess_WinniexX**: Cow (NFR), Aurelicorn | **flora_Love8**: Ring-Tailed Lemur (MFR) |
-| 01:30 | **joon492**: Strawberry Shortcake Bat Dragon (FR), Candicorn (NFR), Red Dutch Guinea Pig (NFR), Werewolf (FR), Werewolf (R), Santa Hat, Flamingo (FR), Golden Lettuce, Elf Hat, Pig | **PR0BMEMO**: Crow (FR) |
-| 01:30 | **BuNoahskat3sOfficial**: Lebkuchilla (NR), Black Macaque (M), Black Macaque (N), Spring Bunny Feet, Spring Bunny Hood | **egoohated**: Lebkuchilla (M) |
-| 01:30 | **UNICORNBUNNYLILLY**: Frosty Glow Mega Neon Paint | **luvv4xeo**: Snowshoe Hare (M) |
-| 01:30 | **cxXxgisellexX**: Peppermint Penguin (NR) | **iquivz4**: Alley Cat (MFR), Strawberry Shortcake Bat Dragon (FR) |
-| 01:30 | **abrilxd244**: Australian Kelpie (N), Angelic Mistletroll ×2, Reindeer Dragon ×4 | **altaccount02037**: Ride-A-Pet Potion |
-| 01:30 | **TeezYeez**: Ride-A-Pet Potion ×3 | **polarsitaisabebe**: Kitsune (NFR) |
-| 01:30 | **TeezYeez**: Clover Cow (MFR) | **SillySausage707**: Unicorn (NFR) |
-| 01:30 | **ContentOtter9075**: Arctic Fox | **Lda280**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
-| 01:30 | **TaffyChiara_yt**: Arctic Reindeer (MFR), Strawberry Hatchlings, Unicorn Horn, Aurelicorn | **May_haves80std**: Parrot (NFR) |
-| 01:30 | **CocoVelmont**: Holly Moth (M) ×4 | **kunneshc**: Fly-A-Pet Potion ×2 |
-| 01:26 | **Y4r3tzy09**: Wren (M), Cozy Mistletroll (M), Ghost Wolf (M), Patchy Bear (MR) | **LudaHaZabiv**: Pirate Ghost Capuchin Monkey |
-| 01:26 | **Bad_angel0006**: Chocolate Dutch Guinea Pig ×3 | **llkkiop12345**: Fly-A-Pet Potion ×2 |
-| 01:26 | **GiroWolf5fog5**: Hooray ×8 | **Petsimx991100**: Ride-A-Pet Potion ×2 |
-| 01:26 | **Cherridoll76**: Blazing Lion (FR) | **Noob_saber000**: Zombie Buffalo (MFR), Yule Log Dog (MFR) |
+| 01:41 | **VictoriaDimond12345**: Urban Egg, Albino Bat | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 01:41 | **LovelyMagnoliaa**: Pet Handler Pro Certificate ×3, Ride-A-Pet Potion ×4 | **Paipapaprapaa**: Fallow Deer (FR) |
+| 01:41 | **faizanbhai1**: Bat Dragon, Goose, Unicorn (MFR), Arctic Fox | **ShadowBluWulf**: Frost Dragon (FR) ×3 |
+| 01:41 | **Awawasjja**: Tiny Wings, Rain Boots | **Desir3dsphinx**: 2022 Birthday Confetti Cannon |
+| 01:41 | **Azamiscrt**: Angelic Mistletroll ×18 | **altaccount02037**: Ride-A-Pet Potion |
+| 01:41 | **fefepandapro**: Aurelicorn, Harp Seal (MFR), Fly-A-Pet Potion | **NOBIIIEEE11**: Flaming Fox (MFR) |
+| 01:41 | **Kayliaxoxoia**: Dango Penguins, Dragonfruit Fox | **spongebobfairly**: Ride-A-Pet Potion ×3 |
+| 01:41 | **RainyssBestie**: Munchkin Cat (MFR), Dalmatian, 2022 Birthday Cake, Fly-A-Pet Potion ×2 | **IHaveAPusheenPlushie**: Caterpillar (MFR) |
+| 01:41 | **palomitaKawaiXD**: Evil Unicorn (FR), Cryptid (NFR) | **dannysniche**: Parrot (NFR) |
+| 01:41 | **cbmelissa**: Tiny Wings, Ride-A-Pet Potion | **corvet20000**: 2022 Birthday Confetti Cannon |
+| 01:41 | **camilaa7920**: Snowy Fox ×2, Pomeranian (N) | **Snakeattake123**: Ride-A-Pet Potion |
+| 01:41 | **Snakeattake123**: Ride-A-Pet Potion | **Gnkhfcd**: Snowy Fox ×3 |
+| 01:41 | **dearlyhenry**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×7 | **xiomara06279**: Unicorn Horn |
+| 01:41 | **lili270811**: Christmas Pudding Pup (R), Hare (R), Alley Cat (R), Red Dutch Guinea Pig, Nessie (R) | **Albaliala5**: Dango Penguins (MFR) |
+| 01:41 | **killerman_xd1**: Reindeer Dragon ×14 | **Miki_Anna7**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
