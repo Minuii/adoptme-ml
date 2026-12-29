@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 11:26 UTC by the scrape workflow._
+_Updated 2026-12-29 11:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 11:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 73,250 | 2026-12-29T11:26 |
-| elve | 49 | 82,199 | 2026-12-29T11:25 |
+| amvgg | 49 | 73,431 | 2026-12-29T11:31 |
+| elve | 49 | 82,246 | 2026-12-29T11:31 |
 
-## AMVGG completed trades: 244,616 total
+## AMVGG completed trades: 244,649 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 2,255 |
+| 2026-12-29 | 2,288 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 11:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:26 | **daka_oficial**: Admin Abuse Egg ×18 | **disorderline**: Crystal Egg ×18 |
-| 11:26 | **Agnesa_hamster1**: Mini Pig (FR), Kangaroo (FR), Kangaroo (NFR), Pig (FR), Arctic Fox (R) ×2, Ring-Tailed Lemur (NR), Ride-A-Pet Potion ×3 | **snyyyp**: Balloon Unicorn (FR) |
-| 11:26 | **Jhonell_ROBLOX**: Burger Boots | **et3rnaisl33p**: Fly-A-Pet Potion |
-| 11:26 | **Alexa183199**: Border Collie (MFR), Copycat (MFR), Capybara (MFR), Candy Cane Snail (MR) | **astridhorizon**: Candyfloss Chick (MFR) |
-| 11:26 | **rostyslavpro666**: Angelic Mistletroll (N) ×4 | **Vesailll**: Ride-A-Pet Potion |
-| 11:26 | **sunny_kate8**: Holly Moth (M) ×2 | **hi_baby284**: Fly-A-Pet Potion |
-| 11:26 | **awrarii**: Fly-A-Pet Potion | **PARAZITKA14888**: Pet Handler Pro Certificate |
-| 11:26 | **Renn112218**: Unicorn | **nic0le1jr**: Reindeer Dragon ×10 |
-| 11:26 | **jW54gJY35h6pO7X9N722**: Dalmatian (FR) ×3, Dalmatian (R), Arctic Reindeer (FR) | **kamiqwees**: Frost Dragon (FR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 |
-| 11:26 | **Sofiii275**: Candicorn, Winged Tiger (FR), Rain Cloud Hat, Ride-A-Pet Potion | **Thebossoflaughter**: Latte Kitsune (MFR) |
-| 11:26 | **super_dishik**: Cattuccino (N) | **Midnightdolores**: Retired Egg ×18 |
-| 11:26 | **ThisIsntMyAcc9**: Siamese Cat (NFR), Pancake Stack, Catte, Burger Bun Hat, Puppeteer Hand | **S_adakooo**: Siamese Cat (FR), Sugar Glider (FR) |
-| 11:26 | **xTrxstedCodee**: Ancient Dragon ×4, Alicorn ×2, Golden Unicorn (N), Golden Unicorn, Reindeer Dragon | **arik_135**: Ride-A-Pet Potion |
-| 11:26 | **salman_SAD123**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×2 | **Arisa5t**: Candicorn (NFR) |
-| 11:26 | **atrocious_angel**: Unicorn (FR) | **elfania_3**: Unicorn ×2 |
+| 11:31 | **you_mybro9**: German Shepherd (NR), Lunar Gold Tiger | **ia_pud0r463791**: Copycat, Strawberry Clip |
+| 11:31 | **Deezpois**: Field Mouse | **watzap6721**: Spring Bunny Nose, Harp Seal, Pupcicle |
+| 11:31 | **super_dishik**: Boohoo (N) | **fwaiza**: Retired Egg ×8 |
+| 11:31 | **kayleigh_kennedi**: Lion Cub (N), Fallow Deer (NFR), Happy Clam (N), Field Mouse (N), Ride-A-Pet Potion | **yanxirb**: Kangaroo (MFR) |
+| 11:31 | **Darinksssss_7**: Chef Gorilla, Frostbite Cub, Leopard Cat, Tarsier, Green Amazon ×2, Cat (MR), Dog (MR) | **hiitsmekent10**: Fly-A-Pet Potion |
+| 11:31 | **Jaji697431**: Ride-A-Pet Potion, Snowy Fox ×2, Snowy Cookie ×6 | **amado2317**: Reindeer Dragon (M) |
+| 11:31 | **Polina_kotik51683**: Dragonfruit Fox, Happy Duckling | **ugl4st3phan**: Fly-A-Pet Potion |
+| 11:31 | **backsiz**: Christmas Egg ×2, Ram (N) | **adobongtinola1209**: Arctic Reindeer (FR) |
+| 11:31 | **adoptmecute468**: Honey Badger (MFR) | **Supermazitom**: Cryptid (FR) |
+| 11:31 | **fayesweet13**: Aurelicorn | **TBNRhydra2**: Strawberry Hatchlings, Ride-A-Pet Potion ×2 |
+| 11:31 | **wragom_fikk**: Arctic Fox (FR) ×2 | **shabsiscute**: Candyfloss Chick (FR) |
+| 11:31 | **Robok66_5**: Fly-A-Pet Potion ×4, Strawberry Hatchlings, Ride-A-Pet Potion | **lkmsdfw**: Crocodile (FR) |
+| 11:31 | **jypit7p179**: Munchkin Cat, Strawberry Hatchlings ×2, Strawberry Hatchlings (F) | **Katty_1232288**: Strawberry Hatchlings (NFR) |
+| 11:31 | **liayrsa**: Lebkuchilla ×2 | **Jemmajustslayy**: Ice Cream Hermit Crab |
+| 11:31 | **marketkaaa_11**: Ginger Cat ×18 | **retrywe24**: Kitty Biscuit |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
