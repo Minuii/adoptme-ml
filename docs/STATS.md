@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 22:31 UTC by the scrape workflow._
+_Updated 2026-12-29 22:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 22:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 96,402 | 2026-12-29T22:30 |
-| elve | 49 | 112,046 | 2026-12-29T22:31 |
+| amvgg | 49 | 96,755 | 2026-12-29T22:41 |
+| elve | 49 | 112,774 | 2026-12-29T22:40 |
 
-## AMVGG completed trades: 247,757 total
+## AMVGG completed trades: 247,807 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 5,396 |
+| 2026-12-29 | 5,446 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 22:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:25 | **Emma_123962**: Fallow Deer (R) | **Hello_kitty122097**: Strawberry Hatchlings |
-| 22:25 | **8qgdiw9**: Reindeer Dragon ×10 | **Hello_kitty122097**: Lebkuchilla |
-| 22:25 | **naizr_8**: Christmas Pudding Pup (MFR) | **UNS0ULED_K1TTY**: Alpaca, Tiny Wings |
-| 22:25 | **Karin102303**: Snow Globe Box ×7 | **Mimisette**: Reindeer Dragon ×3 |
-| 22:25 | **barthsimso2006**: Turtle (FR) | **Kristiana201010**: Fly-A-Pet Potion ×14, Ride-A-Pet Potion |
-| 22:25 | **anaban4n42**: Goose (FR), Goose, Strawberry Shortcake Bat Dragon (FR), Copycat (NR), Candicorn (R) | **dannysniche**: Balloon Unicorn (FR) |
-| 22:25 | **01peuguin**: Undead Jousting Horse (FR) | **Jachby98**: Turtle |
-| 22:25 | **lolo247243**: Brown Bear (R), Ride-A-Pet Potion | **jinmyzone**: Meerkat (R) |
-| 22:25 | **vyciygctf**: Crocodile (FR) ×3, Crocodile (R) ×2, Crocodile, Arctic Fox (R) | **GrumpDummy**: Evil Unicorn (FR) |
-| 22:25 | **barthsimso2006**: Candyfloss Chick (FR) | **Kristiana201010**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×13 |
-| 22:25 | **barthsimso2006**: Frost Fury (FR) | **Cmetanka14ca**: Ride-A-Pet Potion ×6 |
-| 22:25 | **laylaxox6789**: Red Squirrel (R) | **nimalina463**: Sushi Penguin |
-| 22:25 | **LudaHaZabiv**: Slimingo, Happy Duckling, Chestnut Glyptodon (M) | **arik_135**: Ride-A-Pet Potion |
-| 22:25 | **bikegirl79**: Fly-A-Pet Potion ×4, Pet Handler Pro Certificate, Ride-A-Pet Potion | **KotMonster7**: Arctic Fox |
-| 22:25 | **MilothefoxYT56**: Violet Butterfly (R) | **aksajs3**: Reindeer Dragon (M) |
+| 22:41 | **Kwiitty_0x0**: Bunny Swirl (N) | **silenceddfeelings**: Sushi Penguin ×2, Koi Carp |
+| 22:41 | **DarkDissolve**: Cabbit (R), Ride-A-Pet Potion | **desiredcupcakee**: Cabbit (FR) |
+| 22:41 | **chloem0616**: Arctic Fox (NR), Pink Betta Fish (MR) | **godli_my5**: Turtle (FR) |
+| 22:41 | **URF4VLUM1N3**: Cryptid (FR) ×2, Goose, Cabbit, Dragonfruit Fox, Dango Penguins, Lebkuchilla | **NeroNdodo**: Frost Dragon (FR) |
+| 22:41 | **pollosmvg3**: Parrot (R), Siamese Cat (NFR), Goose (R), Frost Fury (NFR) | **NeroNdodo**: Frost Dragon (FR) |
+| 22:41 | **LightningCheetah2451**: Butter Knife, 2022 Birthday 5 Badge, Rain Hat | **XGhoul_SonX**: Ride-A-Pet Potion |
+| 22:41 | **Certifiedbwunnii**: Goose (FR), 2022 Birthday Party Hat ×2, Fly-A-Pet Potion ×2 | **IavaxIush**: Christmas Pudding Pup (MFR), Unicorn Horn, 2022 Birthday Cake, Ride-A-Pet Potion |
+| 22:41 | **elvqann**: Dango Penguins (N), Great Pyrenees (N), Llama (R), Majestic Pony, Lavender Dragon | **Cutewolflexi1**: Munchkin Cat |
+| 22:41 | **nhuyadoptmex**: Ride-A-Pet Potion ×2 | **aEzerinoskoo**: Poodle (M), Dingo (M) |
+| 22:41 | **Not_Graxe**: Fly-A-Pet Potion | **aEzerinoskoo**: Glyptodon (NFR) |
+| 22:41 | **cutexindo**: Matcha Cat (N) | **DioBrando_pidr**: Kangaroo (FR), Fly-A-Pet Potion |
+| 22:41 | **minchik1n**: Shark Puppy | **Syriktt**: Matcha Cat, Unicorn (NFR), Latte Kitsune |
+| 22:41 | **Drfplroz20852**: Strawberry Hatchlings | **defaultplayer12450**: Ride-A-Pet Potion ×9 |
+| 22:41 | **Kenny_Leon777**: Ride-A-Pet Potion | **aEzerinoskoo**: Aye Aye (M), River Otter (N), Black Dog (N) |
+| 22:41 | **RESTRlCTI0N**: Balloon Unicorn (FR), Frost Unicorn (MFR), Mermicorn (R) | **Thaaqueen_kk**: Haetae (NFR) |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
