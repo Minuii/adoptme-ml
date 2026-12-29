@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 12:46 UTC by the scrape workflow._
+_Updated 2026-12-29 12:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 12:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 75,467 | 2026-12-29T12:45 |
-| elve | 49 | 84,510 | 2026-12-29T12:46 |
+| amvgg | 49 | 75,801 | 2026-12-29T12:56 |
+| elve | 49 | 85,062 | 2026-12-29T12:55 |
 
-## AMVGG completed trades: 244,900 total
+## AMVGG completed trades: 244,932 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 2,539 |
+| 2026-12-29 | 2,571 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 12:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:45 | **dianadonatlove**: Ride-A-Pet Potion, Mochi Meow (N), Dracula Fish (N), Rabbit (N) | **realpdrilla1**: Fly-A-Pet Potion |
-| 12:45 | **plooosn**: Elephant (NR), Aurelicorn (NFR), Prismatic Butterfly (M), Moonbeam Butterfly (M), Siamese Cat (FR) | **ZzzTrades7**: Balloon Unicorn (FR) |
-| 12:45 | **zZzKIYOSHIIzZz**: Tiny Wings ×2, Ride-A-Pet Potion, Snowy Cookie | **xxzsushiwalruszxx**: Unicorn Horn |
-| 12:45 | **Blossomnight321**: Gingerbread Friend ×8 | **Belle_love888**: Leopard Cat |
-| 12:45 | **Kavai_Summer3**: Lunar Tiger (MR), Snowy Bear (N) | **ikabackflip**: Fly-A-Pet Potion |
-| 12:45 | **Lda280**: Arctic Reindeer (FR), Aurora Fox (FR), Chocolate Chow-Chow (R) | **CAXAROK2015052**: Mermicorn (R), Crocodile (R), Arctic Fox (R) |
-| 12:45 | **6evesvokhaha**: Fly-A-Pet Potion | **qwtalia**: Ride-A-Pet Potion, Snowy Bear ×17 |
-| 12:45 | **Car1os_xd**: Admin Abuse Egg | **whereismyl0ver**: Paint Sealer |
-| 12:45 | **liayrsa**: Lebkuchilla ×2 | **abby_43219**: Ice Cream Hermit Crab |
-| 12:45 | **nafilow**: Peppermint Penguin (FR), Elephant | **AlphaTitan3822**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×4 |
-| 12:45 | **hejdjdjdjdjjsj0**: Strawberry Hatchlings, Ranger Beaver (M), Butter Knife | **Gl1ch3d_St4r**: Dire Stag (MR) |
-| 12:45 | **dolletemeows**: Goose (R) | **LimeLumen**: Cabbit (R), Fly-A-Pet Potion ×2, Momma Moose |
-| 12:41 | **TrvstedEmX**: Chihuahua ×10 | **ikabackflip**: Fly-A-Pet Potion |
-| 12:41 | **11Anime_Love1**: Aurelicorn | **e443tefrh5rft**: Ride-A-Pet Potion ×10 |
-| 12:41 | **mychemgeek**: Fairy Bat Dragon (F), Puffer Fish (MR) | **ndnrkdjej**: Alpaca |
+| 12:56 | **abscbngma123456**: Reindeer Dragon ×16 | **itsirish5**: Ride-A-Pet Potion |
+| 12:56 | **rbxkamily**: Reindeer Dragon ×15 | **itsirish5**: Ride-A-Pet Potion |
+| 12:56 | **xisaa_sr**: Snowshoe Hare (M) | **SoapSellerr**: Fly-A-Pet Potion |
+| 12:56 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **SCP096OMAGAD**: Ride-A-Pet Potion, Cracked Egg |
+| 12:56 | **zxl0106**: Ride-A-Pet Potion ×2 | **Gamerqueen1255**: Hooray ×10 |
+| 12:51 | **BezaToFemb_7woy**: Hot Doggo (R) | **Bebra132005**: Unicorn Horn, 2022 Birthday Confetti Cannon, Fly-A-Pet Potion, Sandwich Hat, Ride-A-Pet Potion, Chick Hat, Chihuahua |
+| 12:51 | **Lurora17**: Alley Cat, Mongoose (N) | **noollhpp**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 12:51 | **lovenewjeans98**: Owl (FR), Balloon Unicorn (FR), Evil Unicorn, Peppermint Penguin (MFR), Undead Jousting Horse, Munchkin Cat, Bready Necklace | **lawawayorona_78**: Bat Dragon (FR) |
+| 12:51 | **Hunatere**: Cryptid | **xyudrocher666**: Aurelicorn (NR), Peppermint Penguin (R), Flamingo (R) |
+| 12:51 | **ghxstland**: Aurelicorn, Toucan (N), Ancient Dragon, Ladybug, Purrowl, Metal Ox, Deinonychus | **Ctzy_naa**: Aurelicorn (R) |
+| 12:51 | **CloudAMs**: Reindeer Dragon ×16 | **RMargorita**: Ride-A-Pet Potion |
+| 12:51 | **lady_black13x**: Blue Ringed Octopus (MR), Green Amazon (MFR), Tan Chow-Chow (MR), Hamster (MFR), Ladybug (MFR), Ostrich (MR), Toy Poodle (MR) | **HarperTurbo66**: Kangaroo (NFR), Ride-A-Pet Potion |
+| 12:51 | **yeetimaheadout7**: Sea Slug (MFR) | **L14MSW0RLD**: Parrot (FR) |
+| 12:51 | **Bebra132005**: Mrs. Whiskerpips, Mr. Whiskerpips, Cattuccino, Glormy Backpack, Bee Hive | **superk51103**: Ride-A-Pet Potion |
+| 12:51 | **Ka3lsn0k759**: Binturong ×2, Black Macaque (R), Black Macaque ×3 | **ugl4st3phan**: Fly-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
