@@ -1,20 +1,20 @@
 # Collected data
 
-_Updated 2026-12-29 17:11 UTC by the scrape workflow._
+_Updated 2026-12-29 17:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 73 | 2026-11-11T1036Z | 2026-12-29T0346Z |
-| amvgg | 193 | 2026-11-11T1036Z | 2026-12-29T1616Z |
+| amvgg | 194 | 2026-11-11T1036Z | 2026-12-29T1716Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 84,730 | 2026-12-29T17:11 |
-| elve | 49 | 95,792 | 2026-12-29T17:11 |
+| amvgg | 49 | 84,939 | 2026-12-29T17:16 |
+| elve | 49 | 95,802 | 2026-12-29T17:16 |
 
 ## AMVGG completed trades: 246,123 total
 
@@ -75,10 +75,12 @@ _Updated 2026-12-29 17:11 UTC by the scrape workflow._
 | 2026-12-29 02:16 | Strawberry Tortle | neon fly ride | 74 | 75 |
 | 2026-12-29 02:16 | Strawberry Tortle | default no potion | 17 | 17.5 |
 
-## AMVGG value changes: 9,945 since 2026-06-02
+## AMVGG value changes: 9,947 since 2026-06-02
 
 | When (UTC) | Item | Changes |
 |---|---|---|
+| 2026-12-29 16:51 | Rainbow Maker | Item 0.57 → 0.575 |
+| 2026-12-29 16:51 | Cow | Regular 0.275 → 0.2775, Neon 0.57 → 0.575 |
 | 2026-12-29 13:10 | Neon Black Scooter | Item 2.6 → 2.7 |
 | 2026-12-29 13:09 | Elf Hat | Item 0.009 → 0.007 |
 | 2026-12-29 13:09 | Santa Hat | Item 0.025 → 0.02 |
@@ -92,5 +94,3 @@ _Updated 2026-12-29 17:11 UTC by the scrape workflow._
 | 2026-12-29 13:07 | 2022 Birthday Cupcake Shoes | Item 0.145 → 0.1475 |
 | 2026-12-29 13:07 | 2022 Birthday Cake | Item 0.1575 → 0.1625 |
 | 2026-12-29 13:07 | 2022 Birthday Party Hat | Item 0.17 → 0.1725 |
-| 2026-12-29 13:06 | Unicorn Horn | Item 0.165 → 0.17 |
-| 2026-12-29 13:06 | Rainbow Maker | Item 0.56 → 0.57 |
