@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 01:26 UTC by the scrape workflow._
+_Updated 2026-12-29 01:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 01:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 53,851 | 2026-12-29T01:26 |
-| elve | 49 | 60,850 | 2026-12-29T01:25 |
+| amvgg | 49 | 54,023 | 2026-12-29T01:30 |
+| elve | 49 | 60,904 | 2026-12-29T01:31 |
 
-## AMVGG completed trades: 242,691 total
+## AMVGG completed trades: 242,702 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 330 |
+| 2026-12-29 | 341 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 01:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:30 | **XxPrincess_WinniexX**: Cow (NFR), Aurelicorn | **flora_Love8**: Ring-Tailed Lemur (MFR) |
+| 01:30 | **joon492**: Strawberry Shortcake Bat Dragon (FR), Candicorn (NFR), Red Dutch Guinea Pig (NFR), Werewolf (FR), Werewolf (R), Santa Hat, Flamingo (FR), Golden Lettuce, Elf Hat, Pig | **PR0BMEMO**: Crow (FR) |
+| 01:30 | **BuNoahskat3sOfficial**: Lebkuchilla (NR), Black Macaque (M), Black Macaque (N), Spring Bunny Feet, Spring Bunny Hood | **egoohated**: Lebkuchilla (M) |
+| 01:30 | **UNICORNBUNNYLILLY**: Frosty Glow Mega Neon Paint | **luvv4xeo**: Snowshoe Hare (M) |
+| 01:30 | **cxXxgisellexX**: Peppermint Penguin (NR) | **iquivz4**: Alley Cat (MFR), Strawberry Shortcake Bat Dragon (FR) |
+| 01:30 | **abrilxd244**: Australian Kelpie (N), Angelic Mistletroll ×2, Reindeer Dragon ×4 | **altaccount02037**: Ride-A-Pet Potion |
+| 01:30 | **TeezYeez**: Ride-A-Pet Potion ×3 | **polarsitaisabebe**: Kitsune (NFR) |
+| 01:30 | **TeezYeez**: Clover Cow (MFR) | **SillySausage707**: Unicorn (NFR) |
+| 01:30 | **ContentOtter9075**: Arctic Fox | **Lda280**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
+| 01:30 | **TaffyChiara_yt**: Arctic Reindeer (MFR), Strawberry Hatchlings, Unicorn Horn, Aurelicorn | **May_haves80std**: Parrot (NFR) |
+| 01:30 | **CocoVelmont**: Holly Moth (M) ×4 | **kunneshc**: Fly-A-Pet Potion ×2 |
 | 01:26 | **Y4r3tzy09**: Wren (M), Cozy Mistletroll (M), Ghost Wolf (M), Patchy Bear (MR) | **LudaHaZabiv**: Pirate Ghost Capuchin Monkey |
 | 01:26 | **Bad_angel0006**: Chocolate Dutch Guinea Pig ×3 | **llkkiop12345**: Fly-A-Pet Potion ×2 |
 | 01:26 | **GiroWolf5fog5**: Hooray ×8 | **Petsimx991100**: Ride-A-Pet Potion ×2 |
 | 01:26 | **Cherridoll76**: Blazing Lion (FR) | **Noob_saber000**: Zombie Buffalo (MFR), Yule Log Dog (MFR) |
-| 01:26 | **Sofiii275**: Tortoiseshell Guinea Pig (MFR), Unicorn Horn, Red Dutch Guinea Pig (MFR) | **OBV1K4YLAXO**: Siamese Cat (MFR), Munchkin Cat, Tiny Wings, Alpaca (R), Dragonfruit Fox (MFR), Ride-A-Pet Potion |
-| 01:26 | **kingdontay123456**: Owlbear (NR) | **wwexank**: Christmas Pudding Pup (N), Ride-A-Pet Potion ×6 |
-| 01:26 | **Sarahi23685**: Angelic Mistletroll (N) ×3 | **m1xn13**: Ride-A-Pet Potion |
-| 01:26 | **Mouses_2513**: Yeti (MFR), Mini Schnauzer (MFR), French Bulldog (MFR), Ride-A-Pet Potion ×2 | **Max_game751**: Red Sand Dollar (MFR), Pretty Pony (MFR), Burger Bear (MFR), Happy Duckling (MFR) |
-| 01:26 | **cheisrffeldo**: Rainbow Maker | **juli_ii2018**: Jellyfish (NFR), Alpaca (R), Pancake Stack |
-| 01:21 | **hihihihihihihahahah2**: Goose (FR) | **GiroWolf5fog5**: Vampire Dragon (FR), Jester Dragon (NR), Owlbear, Goat (R), Peacock (NR), Pet Handler Pro Certificate, Cupid Dragon (FR) |
-| 01:21 | **Koshka_Alinka8**: Crocodile (R) | **Bad_angel0006**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×4 |
-| 01:21 | **ruji9010**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×15 | **Paipapaprapaa**: Candicorn (FR) |
-| 01:21 | **crimsonOliviagang85**: Fly-A-Pet Potion, Pom Pom Lemming | **Paipapaprapaa**: Pet Handler Pro Certificate |
-| 01:21 | **flweersaritaa**: Rainbow Maker, Tiny Wings, Spring Bunny Hood ×2 | **fayeandwho**: Sugar Glider (NFR) |
-| 01:21 | **Boypizza132**: Turtle (R) | **xMoon_289**: German Shepherd (N), Puffer Fish ×2, Black Springer Spaniel ×2, Cake Friend, Pet Handler Pro Certificate, Ride-A-Pet Potion ×5, Platypus (R), Ghost Bunny (NR), Chocolate Dutch Guinea Pig (N), Chocolate Dutch Guinea Pig |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
