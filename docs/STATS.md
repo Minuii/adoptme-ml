@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 12:31 UTC by the scrape workflow._
+_Updated 2026-12-29 12:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 12:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 74,983 | 2026-12-29T12:31 |
-| elve | 49 | 83,919 | 2026-12-29T12:31 |
+| amvgg | 49 | 75,301 | 2026-12-29T12:41 |
+| elve | 49 | 84,452 | 2026-12-29T12:40 |
 
-## AMVGG completed trades: 244,851 total
+## AMVGG completed trades: 244,888 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 2,490 |
+| 2026-12-29 | 2,527 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 12:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:31 | **v77lz**: Momma Moose (N) | **YsawolfMisty**: Ride-A-Pet Potion |
-| 12:31 | **wraithstorm2010yt**: Ride-A-Pet Potion, Blue Butterfly (M) | **apoll1narya**: Fly-A-Pet Potion |
-| 12:31 | **rickybubbles3000**: Ride-A-Pet Potion ×4 | **GavinK908**: Santasquatch (M) |
-| 12:31 | **Lizasi466**: Ride-A-Pet Potion ×7, Fly-A-Pet Potion ×2, Pet Handler Pro Certificate | **JCTaripe16**: Caterpillar (FR) |
-| 12:31 | **uziizvt**: Lebkuchilla (NR), Turtle (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **rickybubbles3000**: Peppermint Penguin (FR) |
-| 12:31 | **rickybubbles3000**: Cow (R), Turtle (FR) | **Kozinak_k**: Aurelicorn ×6 |
-| 12:31 | **taffy7266**: Glyptodon (MR), Polar Bear (R), Crystal Egg ×7 | **9uq02**: Strawberry Hatchlings (R) |
-| 12:31 | **rickybubbles3000**: Black Macaque (MFR) | **good_dayforchil**: Snowy Fox (M) |
-| 12:31 | **Rose2890d**: Ermine (M) | **Rileyadoptpetzz**: Ride-A-Pet Potion ×3 |
-| 12:31 | **Hasiiiiiiiiiiiii**: Cat (NFR) | **xoxsasha0**: Ride-A-Pet Potion |
-| 12:31 | **Littlefriesdanceing**: Mule (MFR), Brown Springer Spaniel (MFR), Horse (MFR) | **YourBoySpekles**: Brown Bear (MFR) |
-| 12:31 | **Ingamay**: Happy Clam ×2, Puffer Fish ×3, Red Sand Dollar (R), Red Sand Dollar, White Sand Dollar (R), White Sand Dollar ×2, Berry Cool Cube ×7 | **Sofiii275**: Rain Cloud Hat |
-| 12:31 | **ET_9709**: Fly-A-Pet Potion ×3, Blazing Lion (R) | **raizeen_vt**: Hedgehog (FR), Peppermint Penguin (R) |
-| 12:31 | **amvggtrades27**: Cozy Mistletroll (M) | **ameyyass**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 12:31 | **ameyyass**: Ride-A-Pet Potion ×2 | **0nionkitty**: Easter Bunny (M) |
+| 12:41 | **TrvstedEmX**: Chihuahua ×10 | **ikabackflip**: Fly-A-Pet Potion |
+| 12:41 | **11Anime_Love1**: Aurelicorn | **e443tefrh5rft**: Ride-A-Pet Potion ×10 |
+| 12:41 | **mychemgeek**: Fairy Bat Dragon (F), Puffer Fish (MR) | **ndnrkdjej**: Alpaca |
+| 12:41 | **zenapork_alt**: Aurelicorn | **Blue_icekream**: Frost Fury (FR), Sushi Penguin, Snowy Fox, Lunar Tiger Box ×3, Halloween Mummy Cat Box ×2, Tiny Whiskerpips |
+| 12:41 | **lxnxlyXfrxvxr**: Bubblegeist ×2, Chameleon, Black-Footed Ferret ×2, Gingerbread Friend (N), Gingerbread Friend | **canadiana_5491**: Ride-A-Pet Potion |
+| 12:41 | **lemur_live**: Ancient Dragon ×10 | **canadiana_5491**: Ride-A-Pet Potion |
+| 12:41 | **Tiqahlope**: Strawberry Hatchlings, Red Dutch Guinea Pig, Ride-A-Pet Potion ×2 | **Special_Foxi**: Shark Puppy (R) |
+| 12:41 | **justacute_girl26**: Crystal Egg ×18 | **Linneaalt9**: Ride-A-Pet Potion |
+| 12:41 | **Yasaas13**: Cryptid (R), Hot Doggo (FR), Spring Bunny Hood, Spring Bunny Nose, Pancake Stack | **nyu7771**: Giant Panda (FR) |
+| 12:41 | **Tusk_xxd**: Burger Bear, White Choccybunny (M) | **KOMOVI9990**: Ride-A-Pet Potion |
+| 12:41 | **sleepysmi**: Flaming Fox | **mitsuri_w5**: Fly-A-Pet Potion |
+| 12:41 | **Butalua09**: Turtle (FR), Kangaroo (FR), Pig (FR), Aurelicorn, Frost Fury (FR), Frost Fury (R), Pirate Hermit Crab, Cuddly Candle (R), Princess Mare (NR), Golden Griffin | **Oudommm**: Kangaroo (MFR) |
+| 12:41 | **koyamaJP**: Cuddly Candle (R), Black Chow-Chow (R) | **ikabackflip**: Fly-A-Pet Potion |
+| 12:41 | **Ingamay**: Berry Cool Cube ×4, Fleur De Ice ×4, Fleur De Ice (MFR) | **Sofiii275**: Tiny Wings |
+| 12:41 | **DashaHike**: Ride-A-Pet Potion ×18 | **INeverrCap**: Jester Dragon (NFR) |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
