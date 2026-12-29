@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 02:26 UTC by the scrape workflow._
+_Updated 2026-12-29 02:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 02:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 55,969 | 2026-12-29T02:26 |
-| elve | 49 | 63,203 | 2026-12-29T02:25 |
+| amvgg | 49 | 56,131 | 2026-12-29T02:30 |
+| elve | 49 | 63,242 | 2026-12-29T02:31 |
 
-## AMVGG completed trades: 242,915 total
+## AMVGG completed trades: 242,921 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 554 |
+| 2026-12-29 | 560 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,6 +39,12 @@ _Updated 2026-12-29 02:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:30 | **anbospt1234**: Kangaroo (FR), Ride-A-Pet Potion ×3 | **GrindAccount_N1**: Frost Phoenix (R), Frost Phoenix ×2, Frostbite Bear ×3 |
+| 02:30 | **RageShotxx**: Angelic Mistletroll ×15 | **Josephine_Playz15**: Ride-A-Pet Potion |
+| 02:30 | **zeejnaa**: Scorching Kaijunior (MFR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **recos0401**: Frost Dragon Backpack |
+| 02:30 | **Hanabi_GaminY2**: Bunny (MR) | **syzreenn**: Ride-A-Pet Potion |
+| 02:30 | **CarlyArtzVA**: Fly-A-Pet Potion, Ride-A-Pet Potion, Snowy Fox ×16 | **santiagoxdeleon**: Snowy Fox (M) |
+| 02:30 | **AXOLOTLLOVE2012**: Fly-A-Pet Potion | **Elmasinsano_392**: Naga Dragon (R) |
 | 02:26 | **CuentaFake_84**: Pet Handler Pro Certificate | **putridiecro**: Ice Wolf |
 | 02:26 | **celestee_228**: Shadow Aura | **Batpawsz**: Ride-A-Pet Potion ×2 |
 | 02:26 | **eri_pfr**: Siamese Cat | **kirapaketkifira8**: Crocodile, Shark Puppy (R), Ride-A-Pet Potion, Peacock (F) |
@@ -48,12 +54,6 @@ _Updated 2026-12-29 02:26 UTC by the scrape workflow._
 | 02:26 | **edmunds15**: Crocodile (R), Pig (R), Arctic Fox (R), Ride-A-Pet Potion | **j3ll0k1tt13**: Cow (FR) |
 | 02:26 | **starsapphirxe**: Crow (NFR), Parrot (NFR), Goose, Turtle (FR) | **crytpfinalboss**: Giraffe (NFR) |
 | 02:26 | **Adoptmetradingalt82**: Giraffe (MFR) | **bunnii4everr**: Cabbit (MFR), Groundhog (MFR), Nessie (MFR), Giant Anteater (MFR), Tortoiseshell Guinea Pig (MFR), Arctic Reindeer (MFR) |
-| 02:26 | **Marilynbrandt662**: Candicorn (MFR), Irish Water Spaniel (MFR), Crocodile (R) | **Pxrozcoyg**: Frost Dragon (FR) |
-| 02:26 | **Nombredeususarios**: Flamingo (R), Aurelicorn (R) | **MikeyXJenna**: Siamese Cat (FR) |
-| 02:26 | **maplesinautumn**: Reindeer Dragon ×18 | **xjamiebond**: Fly-A-Pet Potion |
-| 02:26 | **Num1BakuDekushipper**: Admin Abuse Egg ×18 | **MikeyXJenna**: Ride-A-Pet Potion |
-| 02:26 | **CTALUHHH**: Reindeer Dragon (N) | **maplesinautumn**: Reindeer Dragon ×5 |
-| 02:26 | **GST_unicorn**: Munchkin Cat, Harp Seal (NR), Ride-A-Pet Potion ×2 | **mellyhosten042782**: Ghost Bunny (MFR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
