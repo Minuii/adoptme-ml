@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 21:41 UTC by the scrape workflow._
+_Updated 2026-12-29 21:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 21:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 94,605 | 2026-12-29T21:41 |
-| elve | 49 | 109,744 | 2026-12-29T21:40 |
+| amvgg | 49 | 94,785 | 2026-12-29T21:46 |
+| elve | 49 | 109,806 | 2026-12-29T21:46 |
 
-## AMVGG completed trades: 247,541 total
+## AMVGG completed trades: 247,570 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 5,180 |
+| 2026-12-29 | 5,209 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 21:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:41 | **EchoBlock40480**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4, Snow Monkey (R), Back Taco, Bunny Ear Tiara | **adoptme6_a**: Pig (R) |
-| 21:41 | **blackcupkakeuwu**: Candyfloss Chick, Cake Friend | **Hotdog67572**: Unicorn Horn |
-| 21:41 | **undetected_shade**: Lunar Moon Bear ×3 | **AlisaQwenl**: Ride-A-Pet Potion |
-| 21:41 | **gensuhaxx**: Fly-A-Pet Potion, Ride-A-Pet Potion ×9 | **XzPowerABShredEzX159**: Arctic Fox (R) |
-| 21:41 | **natalli7a**: Paint Sealer ×13 | **Couchpotato23565**: Ride-A-Pet Potion |
-| 21:41 | **speciale0n**: Frost Dragon (FR), Haetae (FR), Lion (FR) | **DanilloveKrus**: Giraffe (FR) |
-| 21:41 | **mxccrvxr**: Field Mouse (MFR), Chocolate Dutch Guinea Pig (MFR), Happy Duckling (N) ×4, Ranger Beaver (N), Ranger Beaver ×11 | **junklatch**: Groundhog (M), Hare (M) |
-| 21:41 | **l1dxllz07**: Ride-A-Pet Potion, Chef Hat, Pom Pom Lemming (N) | **Victoraxd263**: Ice Cream Hermit Crab |
-| 21:41 | **Liksi0101**: 2022 Birthday Confetti Drape ×2 | **24xJoys**: Ride-A-Pet Potion |
-| 21:41 | **ShadowBluWulf**: Cryptid (FR), Balloon Unicorn (FR), Candicorn | **wiloo_3j**: Frost Dragon (FR) |
-| 21:41 | **JUN3GEM1N1**: Yeti (MFR), Ghost Bunny (MFR), Clementine Owl (M), Pink Cat Ear Headphones | **123456lenaR**: Snow Monkey (MFR) |
-| 21:41 | **fabrielpanapro**: Evil Unicorn (FR), Turtle (NFR), Sugar Glider, Pig (NR), Ride-A-Pet Potion | **sigmaizzmailovvvv2**: Owl (FR) |
-| 21:41 | **heyhey_max1**: Arctic Dusk Dragon (MFR), Latte Kitsune (N) | **lizzy_th3phenomena**: Silverback Gorilla (MFR) |
-| 21:41 | **jboonw**: Fly-A-Pet Potion, Paint Sealer, Taco ×2 | **0oo0Anime0oo0**: Ride-A-Pet Potion ×2 |
-| 21:41 | **oocutxies**: Strawberry Shortcake Bat Dragon (FR), Alley Cat | **rainbowpower0125**: Goose (FR) |
+| 21:46 | **onyx11414**: Candicorn, Spring Bunny Hood | **BXNNIELoVE**: 2022 Birthday Cake |
+| 21:46 | **cheekymonkey0126**: Garden Egg ×2 | **whereismyl0ver**: Skunk, Retired Egg |
+| 21:46 | **mm2profi417**: Ride-A-Pet Potion ×2 | **supersuspens**: Fly-A-Pet Potion |
+| 21:46 | **wqqwsu**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×3 | **0nionkitty**: Elephant (FR) |
+| 21:46 | **faithfulfareedah**: Peppermint Penguin (NFR) | **Ceviche_970**: Cryptid (FR) |
+| 21:46 | **wherearewenow5**: Bat Dragon (NFR), Chocolate Chip Bat Dragon (NR) | **xChill_Willx**: Bat Dragon (FR) ×2, Frost Dragon (FR), Jester Dragon (NFR) |
+| 21:46 | **yaelthebannana**: Happy Duckling, Tasmanian Devil, Cow Calf | **abbyissocool_lol**: Ride-A-Pet Potion |
+| 21:46 | **Valopraa01**: Hedgehog (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Adopt_MeTrading245**: Cow (NFR) |
+| 21:46 | **ROCKY999reign18**: Slime | **lQw0kss**: Kiwi Kiwi ×6 |
+| 21:46 | **jboonw**: Banana Car ×4, Hoverboard, Hovercar, Ice Cream Truck, Imagination Box, Princess Carriage, Galleon, RGB UFO, Spinning Teacup Vehicle, Stocked Santa Sleigh, Camper Van, Candy Camper | **VeiledVampp**: Ride-A-Pet Potion ×3 |
+| 21:46 | **HahaTigrica**: Matcha Cat | **jiigu0**: Fly-A-Pet Potion ×3 |
+| 21:46 | **Demonslayerlover_55**: Soulfire Animated Sticker ×5, Candicorn Sticker ×4, Sledding Penguin Sticker | **Itz_CoffeeMochi**: Blue Cat Ear Headphones |
+| 21:46 | **Cutepatate088**: Tilcayo (MFR), Kiwi (M) | **obvirome6**: Hare (MFR), Cabbit (NFR), Red Dutch Guinea Pig |
+| 21:46 | **piggyking1234567sis**: Lebkuchilla | **1dayto100dayrich09**: Angelic Mistletroll (N), Angelic Mistletroll ×8 |
+| 21:46 | **xXxLunightxXx**: Aurelicorn | **Liksi0101**: Ride-A-Pet Potion ×9 |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
