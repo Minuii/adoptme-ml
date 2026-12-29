@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 23:16 UTC by the scrape workflow._
+_Updated 2026-12-29 23:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 23:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 97,991 | 2026-12-29T23:15 |
-| elve | 49 | 114,315 | 2026-12-29T23:16 |
+| amvgg | 49 | 98,345 | 2026-12-29T23:26 |
+| elve | 49 | 115,094 | 2026-12-29T23:25 |
 
-## AMVGG completed trades: 247,959 total
+## AMVGG completed trades: 247,985 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 5,598 |
+| 2026-12-29 | 5,624 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 23:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:15 | **DiamanteRoyale1**: Cow (FR) | **Slaythedayaway992**: Aurelicorn ×4 |
-| 23:15 | **Blaze_SavageYT**: Burning Bunny (N) | **Amvggaltacoount**: Ride-A-Pet Potion |
-| 23:15 | **adopti_asya**: Reindeer Dragon ×16 | **Popopipila1**: Ride-A-Pet Potion |
-| 23:15 | **Sisya_typaya**: Fly-A-Pet Potion ×10, Ride-A-Pet Potion ×2 | **Dreemka_rbx**: Kangaroo (R) |
-| 23:15 | **ALTAMERANO10**: Gingerbread Sleigh | **Popopipila1**: Ride-A-Pet Potion |
-| 23:15 | **muniradypa**: Reindeer Dragon ×13 | **Popopipila1**: Ride-A-Pet Potion |
-| 23:15 | **NonyCarama**: Pupcicle (N) | **Islaxluca**: Fly-A-Pet Potion |
-| 23:11 | **chunlihasora**: Strawberry Shortcake Bat Dragon | **Ethtown123**: Arctic Dusk Dragon (NR), Cupid Dragon (NFR), Ride-A-Pet Potion ×2 |
-| 23:11 | **transxripts**: Fallow Deer (NFR), Pupcake (N), Ride-A-Pet Potion | **chunlihasora**: Rain Cloud Hat, Tiny Wings |
-| 23:11 | **agyhxttrxp3**: Ice Cream Cone Hat | **Jaxi_playz**: Ride-A-Pet Potion ×6 |
-| 23:11 | **cooperpurple12345**: African Wild Dog, Mini Pig (FR) ×2, Goose (FR), Alpaca (FR), Cabbit (FR), Alpaca (R), Alpaca, Cabbit, Chocolate Chip Bat Dragon (FR), Unicorn Horn, Spring Bunny Hood | **1vrl0l**: Shadow Dragon (FR) |
-| 23:11 | **KittyKouture2**: Crow (FR), Ram (NR) | **stoqnhr**: Balloon Unicorn (FR) |
-| 23:11 | **yuni89**: Strawberry Hatchlings (N) | **Siren_AriaBlaze**: Strawberry Hatchlings ×4 |
-| 23:11 | **Nosequeponermetq**: Goose (FR) | **not_farid1**: Turtle (FR), Kangaroo (FR) |
-| 23:11 | **fahrodupencheng**: Frost Dragon (FR), Ride-A-Pet Potion | **Fur0kan_344**: Turtle (FR) ×2, Flamingo (FR), Kangaroo (FR) ×3, Kangaroo (R), Arctic Reindeer (FR), Cow (FR), Siamese Cat (FR), Elephant (FR) |
+| 23:21 | **arroz5639**: Black Chow-Chow | **itz_LowkeyAshley**: Golden Ladybug |
+| 23:21 | **Dddfhjnk**: Pig (FR), Elephant (FR), Kangaroo (R), Candyfloss Chick (R), Turtle (FR), Cow, Ride-A-Pet Potion, Lebkuchilla | **jebh82ok**: African Wild Dog (FR) |
+| 23:21 | **MimikriaHorosh**: Owl (FR) | **kerw3ssa**: Siamese Cat (MFR) |
+| 23:21 | **estetik_gerl23236**: Ride-A-Pet Potion | **wsxzzq0**: Kid Goat (M) |
+| 23:21 | **DianaKoles5**: Pet Handler Pro Certificate, Ride-A-Pet Potion ×10 | **KotMonster7**: Arctic Fox (FR) |
+| 23:21 | **adoptmejourney83**: Ride-A-Pet Potion ×4 | **LudaHaZabiv**: Christmas Pudding Pup, Bison (M) |
+| 23:21 | **avokado_xer**: Jester Dragon (FR), Golden Egg, Glamicorn Purse Pet | **hello_kittyelover05**: Skele-Rex (NFR) |
+| 23:21 | **Skott165**: Cactus Friend (R), St Bernard (R) | **Fytiona**: Fly-A-Pet Potion |
+| 23:21 | **mjlilera**: Spring Bunny Nose, Retired Egg ×17 | **watk9571**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 23:21 | **adoptmetrades2626**: Frost Dragon (FR) ×2, Frost Dragon, Dalmatian (FR), Arctic Reindeer (FR), Turtle (FR) | **Paletazow**: Goose (MFR), Cow (MFR), Bush Elephant (MFR), Candyfloss Chick (MFR) |
+| 23:21 | **CrystalGem_999**: Tuxedo Cat (MFR), Spring Bunny Hood | **SmithT20134**: Unicorn Horn |
+| 23:21 | **HahaTigrica**: Tilcayo, Lunar New Year Gift Box | **Elisawayy**: Fly-A-Pet Potion ×4 |
+| 23:21 | **GTXZR9_z**: Peppermint Penguin (FR) ×2, Peppermint Penguin ×2, Cow | **Brooklyn_Ohio**: Parrot (FR) |
+| 23:21 | **GamerMarty06_yt**: Crow (FR) | **dihanasaur**: Mini Pig (R), Goose (R), Cabbit (R), Caterpillar (R), Sheeeeep (R), Brown Bear (R), Pet Handler Pro Certificate, Chocolate Dutch Guinea Pig |
+| 23:21 | **DuckyMuffinz**: Mistletoe Mimic Dust | **DILGERDAV**: Paint Sealer ×10 |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
