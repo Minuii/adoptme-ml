@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 22:56 UTC by the scrape workflow._
+_Updated 2026-12-29 23:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 22:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 97,251 | 2026-12-29T22:56 |
-| elve | 49 | 113,588 | 2026-12-29T22:55 |
+| amvgg | 49 | 97,431 | 2026-12-29T23:01 |
+| elve | 49 | 113,662 | 2026-12-29T23:01 |
 
-## AMVGG completed trades: 247,890 total
+## AMVGG completed trades: 247,893 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 5,529 |
+| 2026-12-29 | 5,532 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,6 +39,9 @@ _Updated 2026-12-29 22:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:01 | **depoxxxx0**: Zombie Wolf (NR) | **Andres_190809**: Ride-A-Pet Potion ×5 |
+| 23:01 | **gggpppgggppp1**: Kitty Biscuit ×2 | **Imt0uchu**: Pet Handler Pro Certificate |
+| 23:01 | **hyr9fw**: Evil Unicorn (FR) | **Santan0chka**: Evil Unicorn |
 | 22:56 | **llacrizotiekk**: Fallow Deer, Chocolate Dutch Guinea Pig | **Brooklyn13177**: Lion Cub (FR) |
 | 22:56 | **fifi_kikie**: Fallow Deer | **camiilita_7w7**: Fly-A-Pet Potion ×4 |
 | 22:56 | **fifi_kikie**: Winged Horse (NFR) | **catgirlhaha19**: Fly-A-Pet Potion ×2 |
@@ -51,9 +54,6 @@ _Updated 2026-12-29 22:56 UTC by the scrape workflow._
 | 22:56 | **Miawkaaaaa**: Munchkin Cat (NR), Ride-A-Pet Potion ×6, Punk Pony | **AMINO4KA7U**: Chocolate Chip Bat Dragon (FR) |
 | 22:56 | **jr26337**: Werewolf (FR) | **Livvvvyx0**:  |
 | 22:56 | **AmvggPi0n41K**: Aurelicorn ×5, Goose (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **lxIEllaBellaIxl**: Peppermint Penguin (NFR) |
-| 22:56 | **Azamiscrt**: Angelic Mistletroll (N) ×4 | **mada_thz**: Ride-A-Pet Potion |
-| 22:56 | **sisyohityeah90**: Turtle (NFR), Turtle (FR), Kangaroo (FR), Ice Cream Hermit Crab (NFR) | **zeejnaa**: Strawberry Shortcake Bat Dragon (NFR) |
-| 22:56 | **NuclearTurtlee**: Candicorn (FR), Polar Bear (FR), Turtle (FR), Pig (R) | **gimanhii**: Jester Dragon (MFR) |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
