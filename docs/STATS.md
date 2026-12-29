@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 21:11 UTC by the scrape workflow._
+_Updated 2026-12-29 21:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 21:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 93,580 | 2026-12-29T21:11 |
-| elve | 49 | 108,260 | 2026-12-29T21:11 |
+| amvgg | 49 | 93,768 | 2026-12-29T21:15 |
+| elve | 49 | 108,276 | 2026-12-29T21:16 |
 
-## AMVGG completed trades: 247,380 total
+## AMVGG completed trades: 247,388 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 5,019 |
+| 2026-12-29 | 5,027 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,6 +39,14 @@ _Updated 2026-12-29 21:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 21:15 | **lizziqyy**: Spring Bunny Hood, Jeff's Nametag, Bready Necklace, Butter Knife | **XT1_0ss3rv0X**: Irish Water Spaniel (R) |
+| 21:15 | **aaaaaisko**: Ride-A-Pet Potion ×9 | **sanakutty2012**: Strawberry Hatchlings (FR) |
+| 21:15 | **camiilita_7w7**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×12 | **wsxzzq0**: Lion (R) |
+| 21:15 | **Charlottesstxr**: Snowshoe Hare (N), Black-Footed Ferret (M) | **Navilolp**: Ride-A-Pet Potion |
+| 21:15 | **saad4eever**: Shadow Dragon (NFR) | **caandynecklaces**: Dalmatian (MFR), Owl (NFR), Rainbow Maker |
+| 21:15 | **Noradorani**: Crystal Egg ×18 | **Truthfulverse**: Ride-A-Pet Potion |
+| 21:15 | **sigmaizzmailovvvv2**: African Wild Dog (NFR) | **crotun72**: Frost Dragon (FR), Crow (FR) |
+| 21:15 | **wixxoql**: Ride-A-Pet Potion ×13, Pet Handler Pro Certificate ×4 | **basharenorley**: Kangaroo (FR) |
 | 21:11 | **Varvara15079**: Kaijunior (N), Jacobin Pigeon (N), Snowy Bear (N), Hopbop (N), Sheepdog Ducky (N), Hooray (F) | **nerrisaaa1**: Ride-A-Pet Potion |
 | 21:11 | **JustDo_It097**: Aurelicorn (R) | **Strawberrymilkdreams**: Aurelicorn |
 | 21:11 | **qxciine**: Elephant (R), Ride-A-Pet Potion | **VortexKrakenB248**: Candicorn (R) |
@@ -46,14 +54,6 @@ _Updated 2026-12-29 21:11 UTC by the scrape workflow._
 | 21:11 | **ario_na01**: Admin Vision Glasses, Admin Vision Cap | **Marsh0ll1**: Ride-A-Pet Potion ×2 |
 | 21:11 | **lolojojo10o**: Latte Kitsune (MFR) | **exxcllips3**: Ballet Swan (MFR) |
 | 21:11 | **andreitaaaok**: Pancake Stack | **P1nkteeth**: Jousting Horse |
-| 21:11 | **mango_robloxx101**: Ride-A-Pet Potion ×4 | **Ate_rheyaltaccount**: Toyshop House |
-| 21:11 | **yeetimaheadout7**: Nutcracker Squirrel (M), Giant Anteater, Ride-A-Pet Potion | **Hotdog67572**: Tiny Wings |
-| 21:11 | **cbmelissa**: Fairy Bat Dragon (R) | **Dilyara_cat09**: Candicorn (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 21:11 | **tula4322212**: Fairy Bat Dragon (FR) | **allotoi000**: Rose Dragon (NR), Halloween Evil Dachshund (NR), Ride-A-Pet Potion ×4, Bakeneko (N), Snowman (N), Ruddy Duck (M), Irish Setter (M) |
-| 21:11 | **turtlereef24**: Unicorn | **YAMAT0_00**: Unicorn, Fairytale Egg ×3 |
-| 21:11 | **ekaryfaaa**: Dragonfruit Fox (MR), Ice Cream Cone Hat | **barrackpalinka1**: Binturong (MFR), Koala (MFR), Goldfish (MFR) |
-| 21:11 | **LLDoNiL**: Sugar Glider (R), Munchkin Cat (R), Munchkin Cat, Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×8 | **snkkis**: Hedgehog (FR) |
-| 21:11 | **UnikittyQwQ_l**: Chocolate Dutch Guinea Pig | **itsplanetTWB**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
