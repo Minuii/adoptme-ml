@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 09:41 UTC by the scrape workflow._
+_Updated 2026-12-29 09:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 09:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 70,149 | 2026-12-29T09:41 |
-| elve | 49 | 78,972 | 2026-12-29T09:40 |
+| amvgg | 49 | 70,305 | 2026-12-29T09:45 |
+| elve | 49 | 79,012 | 2026-12-29T09:46 |
 
-## AMVGG completed trades: 244,242 total
+## AMVGG completed trades: 244,262 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 1,881 |
+| 2026-12-29 | 1,901 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 09:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:41 | **DioBrando_pidr**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 | **tishpretty**: Arctic Fox (FR) |
-| 09:41 | **Janzirra**: Strawberry Hatchlings (N) ×2 | **kaylamicmi**: Farm Egg |
-| 09:41 | **xMilliexKitty**: Munchkin Cat (N) | **CCLover143**: Werewolf (NFR) |
-| 09:41 | **kirapaketkifira8**: Tuxedo Cat, Santasquatch | **luvvss_her**: Ride-A-Pet Potion |
-| 09:41 | **Tates1ush**: Haetae (NFR), Bat Dragon (FR), Haetae (FR) | **Mintiecorn**: Frost Dragon (MFR) |
-| 09:36 | **9vvdx**: Goldhorn (NFR), Purple Heart Glasses | **lxnxlyXfrxvxr**: Vanilla Penguin (NFR) |
-| 09:36 | **AsianIceCold**: Ranger Beaver, Muskrat ×2, Oryx, Mochi Meow, Admin Abuse Egg, Frozen Penguin, Pomeranian, Cherub Chipmunk, Paint Sealer ×2, Bolt, Walrus | **itsvaleriaotz**: Ride-A-Pet Potion |
-| 09:36 | **obv1crocsinn**: Mummy Spider (M), Seahorse (F) | **Princes_Eliza1234**: Ride-A-Pet Potion |
-| 09:36 | **fjffjdhdjg**: Frost Fury (FR), Ride-A-Pet Potion, Mrs. Whiskerpips (M), Kaijunior (M), Ladybug (F), Ant (NR) | **Eliza_WaY12**: Arctic Fox (FR) |
-| 09:36 | **Kittycuty26**: Ride-A-Pet Potion ×8 | **mar_myrss**: Strawberry Hatchlings |
-| 09:36 | **Amelia_another**: Violet Butterfly (R) | **MilothefoxYT56**: Pet Handler Pro Certificate |
-| 09:36 | **mm2profi417**: Mochi Meow (FR) | **Brxtvnny**: Ride-A-Pet Potion |
-| 09:36 | **mediumrarebalot**: Mini Pig (R), Mouse (MR), Ghost (NR) | **Vinni_love3**: Arctic Reindeer (FR) |
-| 09:36 | **p001torich**: Magic House Door | **Milana6928288383**: Yellow Butterfly (N) |
-| 09:36 | **roblox_user_4753536563**: Aurelicorn | **Sillymeow326**: Jester Dragon (FR), Jester Dragon |
+| 09:45 | **TheLegendaryCode**: Goose (FR) | **sdfssdggertfhfg**: Peppermint Penguin (R), Frostbite Cub (M), Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 09:45 | **melik3sanim3**: Ride-A-Pet Potion, Ezo Flying Squirrel (N) | **Shynisocool**: Candyfloss Mega Neon Paint |
+| 09:45 | **Cookie0Girls**: Chocolate Dutch Guinea Pig | **spacekitten163**: Harp Seal |
+| 09:45 | **Martinotschka**: Unicorn (NFR), Bunny Swirl (N) | **Doshi_Wtapkax**: Fallow Deer (R), Gingerbread Reindeer |
+| 09:45 | **Over1_thdtopskzstan**: Fly-A-Pet Potion, Merry Mistletroll ×2 | **amvggsalt**: Sushi Penguin, Binturong |
+| 09:45 | **Vip47159**: Munchkin Cat (R), Arctic Fox (R), Frost Fury (FR), Fly-A-Pet Potion ×4 | **yusokini25**: Cow (FR) |
+| 09:45 | **rainbow103359**: Snowy Walrus ×18 | **IDK888240**: Ride-A-Pet Potion |
+| 09:45 | **XiaoFaye1433**: Cow (R) | **yeetimaheadout7**: Werewolf (NFR), Fly-A-Pet Potion |
+| 09:45 | **katniss_drawing**: Jeff's Nametag | **safeinthebuble**: Chocolate Dutch Guinea Pig |
+| 09:45 | **Jjang_987**: Ride-A-Pet Potion ×2 | **disorderline**: Snowy Fox ×7 |
+| 09:45 | **usben1apple**: Strawberry Hatchlings (NFR), Peppermint Penguin (R), Unicorn Horn, Strawberry Hatchlings, Ride-A-Pet Potion | **Skygui777**: Cryptid (FR) |
+| 09:45 | **Nathaliexzxd800**: Munchkin Cat (NR), Tiny Wings, White Chef Hat | **g_mamiqwert**: Goose (R) |
+| 09:45 | **aumanpu**: Arctic Fox (R) | **fanNeruya**: Pig |
+| 09:45 | **stacieinice**: Ancient Dragon (N), Cold Cube, Easter Bunny, Dilophosaurus, Liger, Weevil, Woodpecker, Arctic Hare, Walrus, Birthday Butterfly 2024, Mrs. Whiskerpips, Dotted Eggy, Winter Fawn, Borhyaena Gigantica, Crab, Fossa, Gila Monster, Red Cardinal | **MapleLull**: Ride-A-Pet Potion |
+| 09:45 | **DioBrando_pidr**: Ride-A-Pet Potion ×13 | **heladitoooUnU**: Fly-A-Pet Potion ×7 |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
