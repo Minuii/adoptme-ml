@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 17:26 UTC by the scrape workflow._
+_Updated 2026-12-29 17:32 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 17:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 85,313 | 2026-12-29T17:26 |
-| elve | 49 | 96,336 | 2026-12-29T17:25 |
+| amvgg | 49 | 85,472 | 2026-12-29T17:31 |
+| elve | 49 | 96,423 | 2026-12-29T17:32 |
 
-## AMVGG completed trades: 246,195 total
+## AMVGG completed trades: 246,203 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 3,834 |
+| 2026-12-29 | 3,842 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,6 +39,14 @@ _Updated 2026-12-29 17:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 17:31 | **x_rami00**: Husky (N) | **honzaaxqx**: Ride-A-Pet Potion ×7 |
+| 17:31 | **ssonny0**: Ride-A-Pet Potion, Fly-A-Pet Potion | **moon_XWV**: Pet Handler Pro Certificate |
+| 17:31 | **1Sxphii1**: Ride-A-Pet Potion | **honzaaxqx**: Snowshoe Hare ×17 |
+| 17:31 | **splattoonlol**: Teddy Bear Friend (M), Kid Goat (MR) | **gogpoff**: Pet Handler Pro Certificate |
+| 17:31 | **zzzmimiis**: Parrot (FR) | **Some_possessedperson**: Balloon Unicorn (FR) |
+| 17:31 | **ShinyRobinb5qv18**: Reindeer Dragon ×18 | **Super_beliy**: Chocolate Dutch Guinea Pig |
+| 17:31 | **Slay_adopt251**: Arctic Fox, Crocodile | **deadpo0l293**: Chocolate Dutch Guinea Pig (MR) |
+| 17:31 | **frankiex804**: Reindeer Dragon ×16 | **sseutepani**: Ride-A-Pet Potion |
 | 17:26 | **undetected_shade**: Fly-A-Pet Potion | **Alineva123123**: Ride-A-Pet Potion ×2 |
 | 17:26 | **killerman_xd1**: Reindeer Dragon ×15 | **Shizuko_Kat**: Ride-A-Pet Potion |
 | 17:26 | **Ilikebeyonce1717**: Mecha Meow (MR), Hare (NFR), Butter Knife | **Manga11998**: Dango Penguins (MFR) |
@@ -46,14 +54,6 @@ _Updated 2026-12-29 17:26 UTC by the scrape workflow._
 | 17:26 | **n34ri4hd4n311e**: Snowy Fox ×10, Thunderfisher ×4 | **lkyle_klyel**: Fly-A-Pet Potion |
 | 17:26 | **elreycharmander2402**: Golden Albatross, Snow Globe Box ×17 | **Tree092109**: Ride-A-Pet Potion |
 | 17:26 | **vyciygctf**: Munchkin Cat (MFR), Rose Dragon (MFR), Latte Kitsune (MFR) | **Speeddrawaccaount2**: Irish Water Spaniel (MFR), Mini Pig (FR), Border Collie (R), Jester Dragon (FR), Fly-A-Pet Potion ×2 |
-| 17:26 | **Not_ari128**: Polar Bear | **reixylz_8**: Ride-A-Pet Potion ×3 |
-| 17:26 | **lkyle_klyel**: Ride-A-Pet Potion, Hooray | **minu_0YT**: Chocolate Dutch Guinea Pig |
-| 17:26 | **j867harley**: Pet Handler Pro Certificate | **reverieivory**: Kitty Biscuit ×2 |
-| 17:26 | **quesodrilo**: Ride-A-Pet Potion | **Cat_Tioma**: French Bulldog |
-| 17:26 | **kakakakakalalasan**: Crystal Egg ×18 | **nikki_gamer001**: Ride-A-Pet Potion |
-| 17:26 | **Siren_AriaBlaze**: Shark Puppy, Fly-A-Pet Potion | **popsy_rbx**: Moonbeam Peacock (FR), Coyote (MR) |
-| 17:26 | **lowkeykylax**: Fly-A-Pet Potion | **Dragronfruitt_fox**: Harp Seal |
-| 17:26 | **wragom_fikk**: Cow (FR) ×2, Turtle (FR), Ride-A-Pet Potion | **JustMeYito**: Evil Unicorn (FR) |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
