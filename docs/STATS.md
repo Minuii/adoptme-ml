@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 03:26 UTC by the scrape workflow._
+_Updated 2026-12-29 03:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 03:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 58,042 | 2026-12-29T03:26 |
-| elve | 49 | 65,668 | 2026-12-29T03:25 |
+| amvgg | 49 | 58,204 | 2026-12-29T03:31 |
+| elve | 49 | 65,706 | 2026-12-29T03:31 |
 
-## AMVGG completed trades: 243,078 total
+## AMVGG completed trades: 243,097 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 717 |
+| 2026-12-29 | 736 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 03:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:26 | **imtiredofyallfr**: Ride-A-Pet Potion ×2 | **CuentaFake_84**: Pet Handler Pro Certificate |
-| 03:26 | **AdorableStarGirl64**: Ride-A-Pet Potion | **ander3322**: Holly Moth (M) |
-| 03:26 | **Baconhellog**: Aviator Hat | **clavio000**: Ride-A-Pet Potion |
-| 03:26 | **frevelynnnn**: Candicorn (FR), Praying Mantis | **CuentaFake_84**: Candicorn (FR) |
-| 03:26 | **1ThisIsMyAltAcc0unt**: Cow (MFR), Snow Monkey, Hare | **Fox2Fi**: Giant Panda (FR), Rainbow Maker |
-| 03:26 | **z_vmi**: Hedgehog (R), Arctic Reindeer ×3, Arctic Reindeer (FR), Nessie, Reindeer (N) | **rastafarismo10**: Frost Dragon (FR) |
-| 03:26 | **RBstela**: Dango Penguins, Fly-A-Pet Potion, Pretty Pony, Frostbite Cub, Red Squirrel, Wood Pigeon (N), Ride-A-Pet Potion, Pupcicle | **mc_swagg2012**: Strawberry Tortle |
-| 03:26 | **Surebee_64**: Alpaca (FR), Alpaca (R), Hare (MFR) | **sweetlyscar**: Alpaca (NFR) |
-| 03:26 | **chlo333_alt**: Owlbear (FR) | **kaykayrules2012**: Copycat |
-| 03:26 | **crytpfinalboss**: Goose | **Fishechkaaaaa**: Aurelicorn (NFR) |
-| 03:26 | **yhunannpogi_123**: Ride-A-Pet Potion ×5 | **iiFloral_Rxseii**: Copycat |
-| 03:26 | **atracttion**: Alpaca (MFR), Chocolate Chip Bat Dragon (NFR), Honey Badger (MFR), Cow (NFR), Balloon Unicorn (FR), Copycat (MFR) | **kaylamicmi**: Orchid Butterfly (MFR) |
-| 03:26 | **AHTOH67228**: Ride-A-Pet Potion ×9 | **penguindonor**: Strawberry Hatchlings (FR) |
-| 03:26 | **Awawasjja**: Lebkuchilla ×4 | **eulien_37**: Pet Handler Pro Certificate ×2 |
-| 03:26 | **fluffycutey2**: Strawberry Shortcake Bow, Pink Designer Backpack | **Itz_LynetteBestie**: Ride-A-Pet Potion |
+| 03:31 | **TheGamerNoob555Xd**: Propeller Hat | **1kOwls**: Haetyphoon (FR) |
+| 03:31 | **CuentaFake_84**: Copycat | **Masiyiko**: Glacier Moth, Kookaburra (F) |
+| 03:31 | **OPlegend08**: Aurelicorn ×2 | **MOCHI_WOLFICECREAM**: Sakura Spirit (NFR) |
+| 03:31 | **vaniixli**: Tiny Wings, Ride-A-Pet Potion | **minchik1n**: Shark Puppy |
+| 03:31 | **restfulll0ve**: Zombie Wolf (MR), Pet Handler Pro Certificate ×2, Pink Cat Ear Headphones, Ride-A-Pet Potion | **000200020002000200FW**: Turtle (FR) |
+| 03:31 | **Miusa64**: Kangaroo (NFR), Sugar Glider (FR), Werewolf (NFR), Werewolf (FR), Chocolate Chip Bat Dragon (R), Frost Fury (FR), Caelum Cervi (NFR), Harp Seal (MR), Jester Dragon | **dashe4kavbb**: Owl (FR) |
+| 03:31 | **alohaxstephhh**: Badger (N) | **inquistorkitty26**: Snowshoe Hare ×2 |
+| 03:31 | **PARAZITKA14888**: Kangaroo (R), Ride-A-Pet Potion | **37Diamonds**: Kangaroo (FR) |
+| 03:31 | **pinkhumanbarbie**: Caterpillar (MFR), Border Collie (MFR), Bunny Swirl (MFR), Ezo Flying Squirrel (MFR) | **nicole282758**: Cabbit (MFR) |
+| 03:31 | **vladploh**: Strawberry Hatchlings | **m_uf1n**: Ride-A-Pet Potion ×8 |
+| 03:31 | **ContentOtter9075**: Groundhog (MFR), French Bulldog (MFR), Spring Bunny Hood | **staydqne**: Honey Badger (MFR) |
+| 03:31 | **Iloveaboptme12519**: Crocodile (R) | **WellOne123**: Cozy Cabin |
+| 03:31 | **Myrahfls9**: Chihuahua (MR), Bloodhound (MR), Musk Ox (MR), Maine Coon (MFR), Punk Pony (MR), Seahorse (MFR), Ice Cream Cone Hat | **OPlegend08**: Strawberry Hatchlings (NFR), Paint Sealer |
+| 03:31 | **manucraftyt01tina**: Strawberry Hatchlings | **NotSoAfraid**: S'mores Raccoon (NR), Ride-A-Pet Potion ×3 |
+| 03:31 | **manucraftyt01tina**: Strawberry Hatchlings ×5 | **manuaxolotyorignl**: Cabbit (R) |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
