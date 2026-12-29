@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 06:55 UTC by the scrape workflow._
+_Updated 2026-12-29 07:05 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 06:55 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 64,516 | 2026-12-29T06:54 |
-| elve | 49 | 72,566 | 2026-12-29T06:55 |
+| amvgg | 49 | 64,843 | 2026-12-29T07:05 |
+| elve | 49 | 73,060 | 2026-12-29T07:04 |
 
-## AMVGG completed trades: 243,770 total
+## AMVGG completed trades: 243,800 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 1,409 |
+| 2026-12-29 | 1,439 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 06:55 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:54 | **MEGABABLGAM**: Siamese Cat (FR), Brown Bear (R), Fly-A-Pet Potion, Ride-A-Pet Potion, Unicorn, Pink Cat Ear Headphones | **grijfe8r**: Candicorn (R) ×2 |
-| 06:54 | **sarah_91321**: Sloth (MFR) | **im_faith2200**: Ride-A-Pet Potion ×6 |
-| 06:54 | **LieuweGeerte07**: Dragonfruit Fox ×4 | **XxKhanhNangxX2011**: Aussie Egg |
-| 06:54 | **disorderline**: Snowy Fox ×11 | **partydoggie123**: Fly-A-Pet Potion ×2 |
-| 06:54 | **yhell_08**: Crystal Egg ×18 | **ThegamerMC4**: Ride-A-Pet Potion |
-| 06:54 | **Cdg91400**: Pupcicle | **wtsXJulzZzX**: Snow Globe Box ×18 |
-| 06:54 | **Robloxiana_xxx2011**: Strawberry Hatchlings | **viksksq**: Lebkuchilla ×9 |
-| 06:54 | **dianadonatlove**: Glormy Leo | **Ciaranumnum**: Ride-A-Pet Potion ×3, Chick |
-| 06:54 | **grijfe8r**: Turtle (FR) | **xxlazypiggyxx**: Unicorn Horn, Fly-A-Pet Potion, Ride-A-Pet Potion, Hamster Selfie Sticker, Gemstone Egg |
-| 06:54 | **kartoshka_spogriba**: Pink Cat Ear Headphones | **Skat3rRogu3Primal49**: Ride-A-Pet Potion |
-| 06:54 | **Allyanaph124**: Kangaroo (FR) ×2, Turtle (FR) ×2, Peppermint Penguin, Peppermint Penguin (R), Jellyfish, Ride-A-Pet Potion | **Tuti89975**: Parrot (FR) |
-| 06:54 | **Miner_Void20083**: Peppermint Penguin (FR), Crocodile (FR) | **igaao**: Unicorn Horn ×2 |
-| 06:54 | **SyndromGG**: Diamond Dragon (FR), Spider Crab (FR) | **SelfL0vktwt**: Fly-A-Pet Potion |
-| 06:54 | **horusbo111**: Hedgehog | **Sillymeow326**: Chocolate Chip Bat Dragon, Elephant, Strawberry Tortle, Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 06:54 | **itsvaleriaotz**: Ride-A-Pet Potion | **kakady114**: Ginger Cat ×4, Evil Chickatrice, Ancient Dragon, Nightmare Owl, Angelic Mistletroll |
+| 07:05 | **Ashybella0**: Alpaca (FR), Jester Dragon (FR), Aurelicorn, Pet Handler Pro Certificate, Fly-A-Pet Potion ×2 | **usrnessa**: Dalmatian (FR) |
+| 07:05 | **Braeeadopt**: Ride-A-Pet Potion | **Yiyilewis**: Crimson Heatwave Mega Neon Paint |
+| 07:05 | **rainthatxx**: Ride-A-Pet Potion ×2, Goat, Strawberry Tortle (R) | **SoFa_sWeEtDope**: 2022 Birthday Cake |
+| 07:05 | **PH_HYPER**: Buzzing Honeypot Hat, Hive Backpack | **Ingamay**: Goat (MFR), 2022 Birthday Cake ×2, Tiny Wings ×2 |
+| 07:05 | **M4n0n_02**: Cryptid (FR), Strawberry Hatchlings (MFR) | **kittykyo77**: Cryptid (NFR), Magic Girl Wings |
+| 07:05 | **gimanhii**: Arctic Fox (R) ×3, Polar Bear (FR), Ride-A-Pet Potion ×2 | **holdsheck008**: Cow (FR) |
+| 07:05 | **Moqqiz**: Parrot (NFR), Arctic Fox (FR) | **MariaLanuka**: Evil Unicorn (NFR), Arctic Reindeer (NFR), Turtle (NFR) |
+| 07:05 | **archi_chozza**: Ride-A-Pet Potion ×8 | **ariana205098**: Strawberry Hatchlings |
+| 07:05 | **archi_chozza**: Ride-A-Pet Potion ×8 | **Harleyy12346**: Strawberry Hatchlings |
+| 07:05 | **Azamiscrt**: Angelic Mistletroll (N) ×4 | **doidinha52349k**: Ride-A-Pet Potion |
+| 07:05 | **Emmaa23er**: Peppermint Penguin (MFR), Leopard Cat (M) | **kaylamicmi**: Elephant (MFR), Irish Water Spaniel (MFR) |
+| 07:05 | **cbmelissa**: Munchkin Cat, Ghost Kitty Backpack | **xiormiryy01**: Great Pyrenees (MR) |
+| 07:05 | **woglyh**: Rain Cloud Hat | **thesef4ngs**: Copycat ×3, Ride-A-Pet Potion |
+| 07:05 | **currentlyunseen**: Strawberry Shortcake Bat Dragon (FR), Flash Weasel | **Gxnein**: Goose (R) |
+| 07:05 | **SanAndres404**: Aurelicorn (R), Aurelicorn ×2, Strawberry Hatchlings (R), Red Dutch Guinea Pig | **deepspokenthoughts**: Cabbit (FR) |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
