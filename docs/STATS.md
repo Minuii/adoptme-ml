@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 09:26 UTC by the scrape workflow._
+_Updated 2026-12-29 09:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 09:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 69,684 | 2026-12-29T09:26 |
-| elve | 49 | 78,416 | 2026-12-29T09:25 |
+| amvgg | 49 | 69,849 | 2026-12-29T09:31 |
+| elve | 49 | 78,459 | 2026-12-29T09:31 |
 
-## AMVGG completed trades: 244,189 total
+## AMVGG completed trades: 244,191 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 1,828 |
+| 2026-12-29 | 1,830 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,6 +39,8 @@ _Updated 2026-12-29 09:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:31 | **Kittycuty26**: Ride-A-Pet Potion ×9 | **yeetimaheadout7**: Strawberry Hatchlings (FR) |
+| 09:31 | **keisha_123654**: Puffer Fish (N), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **kkubulla**: Bunny Swirl (M) |
 | 09:26 | **VIVILOVE_775**: Angel Wings, 2022 Birthday Party Hat | **Eyekon4life_meganxo**: Strawberry Shortcake Bat Dragon (FR) |
 | 09:26 | **tamadlang01**: Cow (FR) ×3, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **TYTkuza23**: Strawberry Shortcake Bat Dragon (NFR), Kangaroo (FR) |
 | 09:26 | **rostyslavpro666**: Angelic Mistletroll (N) ×4 | **Princes_Eliza1234**: Ride-A-Pet Potion |
@@ -52,8 +54,6 @@ _Updated 2026-12-29 09:26 UTC by the scrape workflow._
 | 09:26 | **horusbo111**: Dalmatian (FR) | **SanAndres404**: Aurelicorn ×3, Strawberry Hatchlings ×4 |
 | 09:26 | **Computerdude127**: Fly-A-Pet Potion ×5 | **VibeSouls7**: Frost Unicorn |
 | 09:21 | **wakisha05**: Unicorn | **TreintaFleur**: Ride-A-Pet Potion |
-| 09:21 | **ItsMeNoah6745**: Spider Crab, Wyvern, Trapdoor Snail, Clementine Owl, Pine Marten ×2, Hydra | **itsvaleriaotz**: Ride-A-Pet Potion |
-| 09:21 | **SyndromGG**: Fly-A-Pet Potion ×17, Ride-A-Pet Potion | **CloudyFalconpro4**: Crocodile (NFR) |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
