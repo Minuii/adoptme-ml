@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 03:16 UTC by the scrape workflow._
+_Updated 2026-12-29 03:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 03:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 57,699 | 2026-12-29T03:15 |
-| elve | 49 | 65,036 | 2026-12-29T03:16 |
+| amvgg | 49 | 58,042 | 2026-12-29T03:26 |
+| elve | 49 | 65,668 | 2026-12-29T03:25 |
 
-## AMVGG completed trades: 243,054 total
+## AMVGG completed trades: 243,078 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 693 |
+| 2026-12-29 | 717 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 03:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:15 | **Ent3r_UsernameHere**: Chocolate Chip Bat Dragon (R) | **Bic_hoSwiftiee**: Munchkin Cat (FR), Pig (R), Arctic Fox (R), Latte Kitsune |
-| 03:15 | **xSnowflakeq**: Alpaca (R) | **manucraftyt01tina**: Strawberry Hatchlings ×5 |
-| 03:15 | **xiomara06279**: Unicorn Horn | **Lda280**: Ride-A-Pet Potion ×11, Fly-A-Pet Potion ×7 |
-| 03:15 | **jellyfish1248396**: Bobageist (N), Clockwork Mouse (N), Caramelgeist (N), Bolt (N), Mummy Spider (N), Pink Dog (N), Humbug (N), Blue Cat (N), Jacobin Pigeon (N) | **mociiiiiihayhay**: Ride-A-Pet Potion |
-| 03:15 | **Andres_agent**: Reindeer Dragon ×9 | **dargoshar**: Squid ×2 |
-| 03:15 | **celestee_228**: Aviator Hat | **clavio000**: Ride-A-Pet Potion |
-| 03:15 | **meowmeow15419**: Ride-A-Pet Potion | **wonhotimes**: Crystal Egg ×18 |
-| 03:15 | **foxytay09**: Lebkuchilla (N) | **abzordex**: Groundhog |
-| 03:15 | **add1wxDDD**: Fallow Deer (NFR) | **Dinmammaehorabre**: Fairy Bat Dragon (FR) |
-| 03:15 | **Paipapaprapaa**: Pupcake (M) | **CHOPPER_DTX**: Strawberry Hatchlings, Ride-A-Pet Potion, Black Springer Spaniel |
-| 03:15 | **ii_q0wtn**: Purrowl, Crystal Egg ×17 | **bell_flowers**: Ride-A-Pet Potion |
-| 03:11 | **lillyspolars**: Black Springer Spaniel (MR) | **minchik1n**: Border Collie (R) |
-| 03:11 | **Azamiscrt**: Angelic Mistletroll (N) ×4 | **cjland102**: Ride-A-Pet Potion |
-| 03:11 | **luvv4xeo**: Goth Shoes | **LagnerVove**: Hooray Pink Mega Neon Paint, Ice Queen Mega Neon Paint, Blue Boohoo Mega Neon Paint |
-| 03:11 | **livelycouture**: Giraffe (FR), Flamingo (FR), Lion (FR) | **Moonlightstars_31**: Arctic Reindeer (FR), Goose (FR), Alpaca (FR), Cabbit (FR), Shark Puppy (NFR), Sugar Glider (R), Sugar Glider, Munchkin Cat (NR), Mermicorn (FR), Turtle (R), Kangaroo (FR), Candicorn (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 |
+| 03:26 | **imtiredofyallfr**: Ride-A-Pet Potion ×2 | **CuentaFake_84**: Pet Handler Pro Certificate |
+| 03:26 | **AdorableStarGirl64**: Ride-A-Pet Potion | **ander3322**: Holly Moth (M) |
+| 03:26 | **Baconhellog**: Aviator Hat | **clavio000**: Ride-A-Pet Potion |
+| 03:26 | **frevelynnnn**: Candicorn (FR), Praying Mantis | **CuentaFake_84**: Candicorn (FR) |
+| 03:26 | **1ThisIsMyAltAcc0unt**: Cow (MFR), Snow Monkey, Hare | **Fox2Fi**: Giant Panda (FR), Rainbow Maker |
+| 03:26 | **z_vmi**: Hedgehog (R), Arctic Reindeer ×3, Arctic Reindeer (FR), Nessie, Reindeer (N) | **rastafarismo10**: Frost Dragon (FR) |
+| 03:26 | **RBstela**: Dango Penguins, Fly-A-Pet Potion, Pretty Pony, Frostbite Cub, Red Squirrel, Wood Pigeon (N), Ride-A-Pet Potion, Pupcicle | **mc_swagg2012**: Strawberry Tortle |
+| 03:26 | **Surebee_64**: Alpaca (FR), Alpaca (R), Hare (MFR) | **sweetlyscar**: Alpaca (NFR) |
+| 03:26 | **chlo333_alt**: Owlbear (FR) | **kaykayrules2012**: Copycat |
+| 03:26 | **crytpfinalboss**: Goose | **Fishechkaaaaa**: Aurelicorn (NFR) |
+| 03:26 | **yhunannpogi_123**: Ride-A-Pet Potion ×5 | **iiFloral_Rxseii**: Copycat |
+| 03:26 | **atracttion**: Alpaca (MFR), Chocolate Chip Bat Dragon (NFR), Honey Badger (MFR), Cow (NFR), Balloon Unicorn (FR), Copycat (MFR) | **kaylamicmi**: Orchid Butterfly (MFR) |
+| 03:26 | **AHTOH67228**: Ride-A-Pet Potion ×9 | **penguindonor**: Strawberry Hatchlings (FR) |
+| 03:26 | **Awawasjja**: Lebkuchilla ×4 | **eulien_37**: Pet Handler Pro Certificate ×2 |
+| 03:26 | **fluffycutey2**: Strawberry Shortcake Bow, Pink Designer Backpack | **Itz_LynetteBestie**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
