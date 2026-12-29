@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 23:31 UTC by the scrape workflow._
+_Updated 2026-12-29 23:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 23:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 98,542 | 2026-12-29T23:31 |
-| elve | 49 | 115,170 | 2026-12-29T23:31 |
+| amvgg | 49 | 98,878 | 2026-12-29T23:41 |
+| elve | 49 | 115,930 | 2026-12-29T23:40 |
 
-## AMVGG completed trades: 248,000 total
+## AMVGG completed trades: 248,026 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 5,639 |
+| 2026-12-29 | 5,665 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 23:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:31 | **summer448345**: Dragonfruit Fox (MFR), Chocolate Dutch Guinea Pig (MR), Pretty Pony (MR), Emberlight (M), Happy Duckling (MFR), Gecko (MR), Highland Cow (M), Hippo (MFR), Pink Betta Fish (MR), Mirai Moth (MR), Sprout Snail (MFR), Praying Mantis (M) | **drewsy234yolo**: Giant Panda (FR) |
-| 23:31 | **SZAismyworld0**: Strawberry Shortcake Bat Dragon (FR), Spring Bunny Hood, Harp Seal, Ermine (MFR) | **Hallsbj303**: Goose (R) |
-| 23:31 | **grianpogi123**: Reindeer Dragon ×14 | **LightningCheetah2451**: Ride-A-Pet Potion |
-| 23:31 | **sammrgrc**: Fly-A-Pet Potion | **Gamerqueen1255**: Hooray ×7 |
-| 23:31 | **S3raph0n**: Winter Fawn (M), Flying Fairy | **p1ercedmemories**: Moon Rabbit (N) |
-| 23:31 | **cbmelissa**: 2022 Birthday Cupcake Shoes, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **XxValen_CookiexX**: Unicorn Horn |
-| 23:31 | **rainthatxx**: T-Rex (NR) | **XxValen_CookiexX**: Reindeer Dragon (MFR) |
-| 23:31 | **limonUwUbober**: Lynx, Purrowl, Snowshoe Hare (N), Little Lamb | **FL0W3RL0V3R8**: Hopbop (M) |
-| 23:31 | **avasquad367**: Yeti (MFR), Skelicorn (MFR), Peachick (MFR), Three Blind Mice (MFR) | **jellyfish1248396**: Ladybug (MR), Penguin (MR), Sloth (MFR), Toy Poodle (MFR), Praying Mantis (MR), Clownfish (M) |
-| 23:31 | **meowmeow15419**: Ride-A-Pet Potion | **sugardollzs**: Crystal Egg ×18 |
-| 23:31 | **JRowski2005**: Toaster Hat, Ice Cream Cone Hat | **Vampxx2449**: Rain Cloud Hat |
-| 23:31 | **Ieatyewbumsup**: French Bulldog (N) | **giddi65**: Millionaire Mansion |
-| 23:31 | **Elijah7267**: Retired Egg ×5 | **ElenaTigga58**: Purrowl |
-| 23:31 | **jebh82ok**: Siamese Cat, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **caxarberdok**: Elephant (FR), Shark Puppy |
-| 23:31 | **swxzf0**: Mini Pig (FR), Alpaca (R), Cabbit (FR), Turtle (FR), Kangaroo (FR) ×2, Arctic Fox (R), Copycat | **MasterForeL**: Owl (FR) |
+| 23:41 | **nyxiviaa**: Pig (FR), Fly-A-Pet Potion ×2 | **noruega54321**: Crocodile (FR) |
+| 23:41 | **itsByte_hunter73**: Fly-A-Pet Potion, Munchkin Cat, Red Dutch Guinea Pig, Hare (R) | **dinosaursrawr39**: Kangaroo (FR) |
+| 23:41 | **Muchnoe228**: Fly-A-Pet Potion ×6 | **MonkeyNxah**: Aurelicorn (FR) |
+| 23:41 | **robloxminecraft2552**: Purrowl, Retired Egg ×3 | **Nicoleta_Andreea666**: Cattuccino |
+| 23:41 | **Car1os_xd**: Siamese Cat (NR) | **naizr_8**: Unicorn Horn ×2, Tiny Wings |
+| 23:41 | **Z3bra_girly**: Dragonfruit Fox (MFR), Pancake Stack, Sweetheart Rat (MR) | **llovesagee**: Sugar Glider (R) |
+| 23:41 | **Itz_CoffeeMochi**: Hot Doggo, Goth Shoes, Rainbow Stroller | **skyilmi**: Strawberry Shortcake Bat Dragon (FR) |
+| 23:41 | **jeqlousy1**: Strawberry Shortcake Bat Dragon (FR), White Amazon, Burning Bunny ×2, 2022 Birthday 5 Badge, Influencer Gibbon, Ghost Bunny | **galaxy_moonster**: Goose (FR) |
+| 23:41 | **ise_0889**: Ride-A-Pet Potion ×10 | **berovip**: Snowy Cookie (M) ×3, Snowy Cookie (N) ×6, Thunderfisher (N), Bobageist (N), Snowy Cookie ×3, Purrowl ×4 |
+| 23:41 | **GONEP12Y**: Matcha Cat | **bloodymedsss**: Ride-A-Pet Potion ×5 |
+| 23:41 | **l1n_yourgf**: Bunny Swirl (MR) | **saweta112**: Spring Bunny Hood, Goth Shoes, Pancake Stack, Butter Knife, Chef Hat |
+| 23:41 | **Lxlly_tiktock**: Fly-A-Pet Potion, Ride-A-Pet Potion | **adoptmejourney83**: Goth Shoes |
+| 23:41 | **s4nfullove**: Pelican (NFR) | **Smileydreamx21**: Cryptid (FR) |
+| 23:41 | **Elmasinsano_392**: Orange Butterfly, Lynx | **wtsXJulzZzX**: Fly-A-Pet Potion |
+| 23:41 | **edgarsroblox2013**: Copycat ×4, Paint Sealer ×3 | **Tord_kuba**: Candicorn, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
