@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-29 00:26 UTC by the scrape workflow._
+_Updated 2026-12-29 00:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-29 00:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 49 | 51,515 | 2026-12-29T00:26 |
-| elve | 49 | 58,354 | 2026-12-29T00:26 |
+| amvgg | 49 | 51,711 | 2026-12-29T00:31 |
+| elve | 49 | 58,398 | 2026-12-29T00:31 |
 
-## AMVGG completed trades: 242,473 total
+## AMVGG completed trades: 242,510 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-29 | 112 |
+| 2026-12-29 | 149 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
 | 2026-12-26 | 6,291 |
@@ -39,21 +39,21 @@ _Updated 2026-12-29 00:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:26 | **RBstela**: Fallow Deer (R), Polar Bear (R), Alley Cat (R), Tree Kangaroo (R) | **afterIoveee**: Strawberry Tortle (R) |
-| 00:26 | **GH0XT3D_QUACK1TY**: Cryptid (R), Cow (FR), Unicorn Horn | **swa66ed**: Crow (FR) |
-| 00:26 | **Ikergutrdz**: Copycat ×7 | **Paipapaprapaa**: Mermicorn (FR) |
-| 00:26 | **fahrodupencheng**: Owl (FR) | **hetzelII**: Arctic Reindeer (FR), Turtle (FR) ×2, Turtle (R), Siamese Cat (FR), Unicorn Horn, Matcha Cat (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 00:26 | **bluehulk1586**: Retired Egg ×18 | **Monyrgarci**: Lava Racer |
-| 00:26 | **spezi4lifee**: Strawberry Hatchlings, Dango Penguins (N) | **VortexKrakenB248**: Arctic Fox (FR) |
-| 00:21 | **viksksq**: Lebkuchilla ×9 | **GainnizDizzy**: Strawberry Hatchlings |
-| 00:21 | **Youbrokemesilently**: Tilcayo | **Jeepkbk**: Ride-A-Pet Potion ×7 |
-| 00:21 | **chikibamboniill**: Angel Wings, Tiny Wings, Goose, Hedgehog, Strawberry Shortcake Bat Dragon (R), Elephant | **dannysniche**: Owl |
-| 00:21 | **Elmasinsano_392**: Praying Mantis ×2, Pink Betta Fish ×2, Peachick ×2, Pine Marten ×2, Persian Cat | **qaavin**: Fly-A-Pet Potion |
-| 00:21 | **Elmasinsano_392**: Lebkuchilla, Rice Cake Rabbit, Summer Walrus, Scarlet Butterfly | **qaavin**: Fly-A-Pet Potion |
-| 00:21 | **Elmasinsano_392**: Warthog ×2, Wild Boar, Wildfire Hawk | **qaavin**: Fly-A-Pet Potion |
-| 00:21 | **Bunte_Tomate**: Parrot (FR) | **Xnixht**: Evil Unicorn (FR), Siamese Cat (FR), Sugar Glider (R) |
-| 00:21 | **bearity02**: Cabbit (FR), Cow Calf (MR) | **TOXVeiI**: Latte Kitsune (MFR) |
-| 00:21 | **brookesconfetti**: Ride-A-Pet Potion ×4 | **Kitty5645129**: Wooly Rhino ×3 |
+| 00:31 | **Blueskii987**: Cracked Egg ×3 | **ivx3e**: Teddy Bear Friend |
+| 00:31 | **marr_foxx**: Mini Pig (FR), Bush Elephant (FR) | **Thebossoflaughter**: Copycat (N), Unicorn Horn, Candicorn (R), Spring Bunny Hood, Spring Bunny Nose |
+| 00:31 | **Pxstell_Starz**: Crystal Egg ×18 | **smkealoot**: Ride-A-Pet Potion |
+| 00:31 | **Pxstell_Starz**: Fly-A-Pet Potion, Choco Penguin (N) | **Banana60986alt**: Ride-A-Pet Potion ×2 |
+| 00:31 | **sought_aft3r**: Crow (NFR) | **johnjojo524**: Goose (MFR), Cake Friend, Panda (R), Sea Turtle (M), Silly Duck, Ghost (M) |
+| 00:31 | **Davethefluffcat**: Ride-A-Pet Potion ×2 | **AJphantomisheree**: Pet Handler Pro Certificate |
+| 00:31 | **Lda280**: Poodle (MR) | **ToMuchCats22**: Ride-A-Pet Potion |
+| 00:31 | **Elmasinsano_392**: Leopard Cat, Cow Calf, Canadian Goose, Purrowl ×9 | **qaavin**: Fly-A-Pet Potion |
+| 00:31 | **AniAlex_500**: Kangaroo (R), Corn Doggo, Fly-A-Pet Potion, Ride-A-Pet Potion, Spring Bunny Nose | **khaivorixx**: Undead Jousting Horse (R) |
+| 00:31 | **lujustIu**: Chocolate Chip Bat Dragon (FR) | **Enjin0209**: Chocolate Chip Bat Dragon, Ride-A-Pet Potion |
+| 00:31 | **honzaaxqx**: Snowshoe Hare (M) | **azucar4574l**: Ride-A-Pet Potion |
+| 00:31 | **Mariyansofi**: Crocodile (FR), Copycat, Fly-A-Pet Potion ×9, Ride-A-Pet Potion | **YakubisoSon**: Cow (FR) |
+| 00:31 | **Adoptme_issues**: Reindeer Dragon ×18 | **Puppyunicornmaster28**: Pet Handler Pro Certificate |
+| 00:31 | **Bearfrostcloud115425**: Fly-A-Pet Potion, Ride-A-Pet Potion ×6 | **donnotinteract**: Giant Anteater (R) |
+| 00:31 | **jogalucouto**: Green Butterfly (MFR), Ice Golem (MFR), Nessie (NFR), Octopus (MFR), Royal Mistletroll (NFR), Sakura Spirit (NFR), Squid (MR), Munchkin Cat (R), Capybara (NFR) | **DenzelGraham1969**: Parrot (FR) |
 
 ## Elvebredd value changes: 67,120 since 2023-09-16
 
