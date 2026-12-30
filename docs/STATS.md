@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 05:31 UTC by the scrape workflow._
+_Updated 2026-12-30 05:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 05:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 61,238 | 2026-12-30T05:31 |
-| elve | 50 | 77,317 | 2026-12-30T05:31 |
+| amvgg | 50 | 61,602 | 2026-12-30T05:41 |
+| elve | 50 | 78,016 | 2026-12-30T05:40 |
 
-## AMVGG completed trades: 249,207 total
+## AMVGG completed trades: 249,239 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 1,083 |
+| 2026-12-30 | 1,115 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 05:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:31 | **chapa4ka579**: St Bernard ×4 | **Sdcijbsj**: Ride-A-Pet Potion |
-| 05:31 | **P1nkteeth**: Christmas Pudding Pup (NFR), Flaming Fox (NFR), Tiny Wings | **chealseaoli**: Tilcayo (NFR) |
-| 05:31 | **CloudAMs**: Reindeer Dragon ×16 | **gihsyhhxuf**: Ride-A-Pet Potion |
-| 05:31 | **NoahRift5224**: Mule (MR), Strawberry Hatchlings | **layan0hs**: Dragonfruit Fox (MFR) |
-| 05:31 | **lxulxulemon**: Reindeer Dragon (N), Clockwork Mouse, Pom Pom Lemming (N), Teddy Bear Friend (N), Snowshoe Hare (N) | **fluffycutey2**: Onza (M) |
-| 05:31 | **abscbngma123456**: Reindeer Dragon ×16 | **jordiyordi**: Ride-A-Pet Potion |
-| 05:31 | **killerman_xd1**: Reindeer Dragon ×15 | **Meke_LonelyPerson**: Ride-A-Pet Potion |
-| 05:31 | **BlueWeaponStriker1**: Ride-A-Pet Potion | **beaannika1128**: Snowshoe Hare ×18 |
-| 05:31 | **kittyxtedd**: Toasty Red Panda (N), Ride-A-Pet Potion | **MiniAbbychan**: Shiver Wolf (N) |
-| 05:31 | **AXOLOTL_35354**: Goose | **Doom145778809**: Aurelicorn ×4, Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 05:31 | **Shinroa6**: Harp Seal (N) | **OnlyMeNinik**: Unicorn (NFR) |
-| 05:31 | **sought_aft3r**: Shadow Dragon (FR) | **kaylamicmi**: Mini Pig (FR) ×2, Mini Pig (R) ×2, Goose (R) ×4, Cow (FR) ×2, Cow (R), Cow, 2022 Birthday Party Hat, Fly-A-Pet Potion |
-| 05:31 | **1Lawellynn**: Security Spotlight ×2, Cat Backpack, Balloon Dog, Mexican Wolf | **Joey10_tt**: Cotton Candy Hat |
-| 05:31 | **josePC245**: Spring Bunny Hood | **Cutieunicorn56798**: Ride-A-Pet Potion ×5 |
-| 05:31 | **Aheli135**: Ride-A-Pet Potion, Fly-A-Pet Potion | **n34ri4hd4n311e**: Snowy Fox ×15 |
+| 05:41 | **killerman_xd1**: Reindeer Dragon ×15, Cat | **JuJu200LoL10**: Ride-A-Pet Potion |
+| 05:41 | **pisapopakakashecki**: Dingo (MFR) | **facelessjack2021**: Tiny Whiskerpips (M) |
+| 05:41 | **OphelieQueen17**: Island Tarsier (M), Garden Snake (M), Pangolin (M), Jiggly Jerboa (M), Milk Choccybunny (M) | **ADOPTMEPRO_1765**: Narwhal (MR) |
+| 05:41 | **s_coki**: Cabbit (R), Alpaca (FR), Kangaroo (FR), Arctic Fox (NFR), Turtle (R), Siamese Cat (R), Pig (FR), Elephant (FR), Siamese Cat (FR), Bush Elephant (FR), Candicorn, Strawberry Hatchlings, Brown Bear (R), Fly-A-Pet Potion, Ride-A-Pet Potion, Teleportation Potion | **Slimeswaztaken44**: Frost Dragon (FR) |
+| 05:41 | **PrincessA1496**: Reindeer Dragon ×17 | **Ongumi**: Ride-A-Pet Potion |
+| 05:41 | **Lqvari**: Winged Tiger (MFR), Goat (MFR), Cow (FR) | **luvpearlys**: Cabbit (MFR) |
+| 05:41 | **rbxkamily**: Reindeer Dragon ×15 | **gihsyhhxuf**: Ride-A-Pet Potion |
+| 05:41 | **karamelka486**: Dango Penguins, Choco Penguin (NR), Skelicorn (NR) | **noollhpp**: Fly-A-Pet Potion ×2 |
+| 05:41 | **iise_lov**: Angelic Mistletroll (N) ×4 | **Alqmylaa**: Ride-A-Pet Potion |
+| 05:41 | **Charlottesstxr**: Peahen ×2 | **ENNARD_010203**: Ride-A-Pet Potion |
+| 05:41 | **SleepySxturnn**: Retired Egg ×18 | **iisam_bii**: Red Panda ×3 |
+| 05:41 | **nuggets0162**: Goose (NFR) | **bacon_loverrrrrr123**: Shark Puppy (NFR), Pig (NFR), Caterpillar (NFR) |
+| 05:41 | **ESAHAHAHA**: Ice Cream Cone Hat | **lttlstbwunni**: Aurelicorn |
+| 05:41 | **ESAHAHAHA**: Candicorn (R) | **xIDawn_WoodsIx**: Aurelicorn (FR), Aurelicorn |
+| 05:41 | **ItsmeLucy95**: Ice Cream Cone Hat | **ESAHAHAHA**: Tiny Whiskerpips (M) |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
