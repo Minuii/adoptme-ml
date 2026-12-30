@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 09:16 UTC by the scrape workflow._
+_Updated 2026-12-30 09:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 09:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 68,684 | 2026-12-30T09:16 |
-| elve | 50 | 89,060 | 2026-12-30T09:16 |
+| amvgg | 50 | 69,050 | 2026-12-30T09:26 |
+| elve | 50 | 89,767 | 2026-12-30T09:25 |
 
-## AMVGG completed trades: 249,853 total
+## AMVGG completed trades: 249,893 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 1,729 |
+| 2026-12-30 | 1,769 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 09:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:16 | **aaiyat1789**: Royal Mistletroll, Ride-A-Pet Potion ×2 | **mushromsubstrate**: Strawberry Hatchlings |
-| 09:16 | **fayesweet13**: Fairy Bat Dragon (R) | **dressbyyourslef**: Strawberry Hatchlings ×3 |
-| 09:16 | **khloelolkate**: Spring Bunny Hood, Copycat (NR) | **auuia**: Goat (NR) |
-| 09:16 | **00099hh1**: Elephant (FR) | **Usuario30x**: Lion (FR), Ride-A-Pet Potion ×2 |
-| 09:16 | **piyal2piyul**: Chocolate Dutch Guinea Pig (N) | **Hanabi_GaminY2**: Matcha Cat |
-| 09:16 | **Xxsunflower_watherxX**: Water Moon Bear (FR), Shadow Dragon Ducky (F) | **SwiftKey12484**: Fly-A-Pet Potion |
-| 09:16 | **Sonya73p**: Kangaroo (FR), Ride-A-Pet Potion ×3 | **CalixsAltgaming**: Harp Seal (M) |
-| 09:16 | **n34ri4hd4n311e**: Ride-A-Pet Potion | **astrii_xx**: Sushi Penguin |
-| 09:16 | **Kathleen_Zero1094**: Fly-A-Pet Potion | **Star_Margarine9**: Tiny Whiskerpips ×16 |
-| 09:16 | **Inganta07**: Fly-A-Pet Potion ×2 | **roblox559902**: Jester Dragon |
-| 09:16 | **jard_shid**: Frost Dragon (FR), Undead Jousting Horse (R), Goose, Fly-A-Pet Potion, Ride-A-Pet Potion | **marblezlost**: Cabbit (MFR) |
-| 09:16 | **jagarelsa2007**: Fallow Deer | **Chicken_Drumsticksss**: Ride-A-Pet Potion ×7 |
-| 09:16 | **usben1apple**: Unicorn Horn, Spring Bunny Hood, Cow (R), Fly-A-Pet Potion, Aurelicorn (NFR), Harp Seal (FR) | **iixuml**: Dalmatian (R), Chocolate Dutch Guinea Pig (MR), Turtle |
-| 09:16 | **Manzanitamoax**: Spring Bunny Nose | **RajaJawa0404**: Pet Handler Pro Certificate |
-| 09:16 | **Manzanitamoax**: Hot Doggo (MFR), Mini Pig (MFR), Shark Puppy (MFR), Munchkin Cat (M), Honey Badger (MFR), Tri-horned Treehopper (M), Goat (NFR), Turtle (FR) | **caandynecklaces**: Frost Dragon (MFR) |
+| 09:26 | **INeverrCap**: Ride-A-Pet Potion ×8 | **Xax5901**: Strawberry Hatchlings |
+| 09:26 | **roblox_user_4753536563**: Aurelicorn ×2, Dog (MFR) | **Hastaha4**: Pig (R), Queen Bee (NFR) |
+| 09:26 | **winwivi**: Kangaroo (MFR) | **asa_ahyeonbaemon**: Cow (FR), Cow |
+| 09:26 | **zflic_55**: Fairy Bat Dragon (FR) | **Alls530**: Kangaroo (FR), Ride-A-Pet Potion ×5 |
+| 09:26 | **nastia7845lover**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×5 | **safiqa99**: Pig (FR) |
+| 09:26 | **Candy_Mishti**: Fly-A-Pet Potion | **grianpogi123**: Lebkuchilla ×2 |
+| 09:26 | **Ytpsjanegjx**: Polar Bear (R) | **justacatlovergirlxx**: Alley Cat (FR) |
+| 09:26 | **KotMonster7**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×12, Pet Handler Pro Certificate ×3 | **Mirra_Cot0**: Turtle (R) |
+| 09:26 | **Mirra_Cot0**: Turtle (FR) | **SOY_Ariiii1234**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×12 |
+| 09:26 | **Mirra_Cot0**: Border Collie (R), Arctic Fox (R) | **Popp_902**: Ride-A-Pet Potion ×12, Fly-A-Pet Potion ×6 |
+| 09:26 | **Mila02888**: Crocodile (F), Pig (R), Strawberry Penguin (R) | **Mirra_Cot0**: Cow |
+| 09:26 | **myAccountKLASSHO_MHE**: Turtle (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×10 | **Mirra_Cot0**: Cow (FR) |
+| 09:26 | **Mirra_Cot0**: Elephant | **Satanistka007**: Ride-A-Pet Potion ×15 |
+| 09:26 | **ugl4st3phan**: Blue Ringed Octopus, Rice Cake Rabbit | **0tomach1**: Ride-A-Pet Potion |
+| 09:26 | **ambersugoi**: Fly-A-Pet Potion | **Siggma794**: Pet Handler Pro Certificate |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
