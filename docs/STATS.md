@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 20:31 UTC by the scrape workflow._
+_Updated 2026-12-30 20:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 20:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 91,637 | 2026-12-30T20:31 |
-| elve | 50 | 122,146 | 2026-12-30T20:31 |
+| amvgg | 50 | 91,960 | 2026-12-30T20:41 |
+| elve | 50 | 122,957 | 2026-12-30T20:40 |
 
-## AMVGG completed trades: 252,746 total
+## AMVGG completed trades: 252,799 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 4,622 |
+| 2026-12-30 | 4,675 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 20:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:31 | **Amvgg_Amvggg**: Crow (FR), Turtle (NFR), Turtle (FR), Kangaroo (FR), Albino Monkey (FR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 | **YakubisoSon**: Frost Dragon (FR) |
-| 20:31 | **23ghtccccc**: Fly-A-Pet Potion | **XxxN4mb3rOne**: Red Squirrel (N) |
-| 20:31 | **caandynecklaces**: Strawberry Tortle, Strawberry Tortle (R) | **CFXFPOK30124**: Strawberry Hatchlings (NFR) |
-| 20:31 | **Iz0mi**: Island Tarsier (M) | **stich_life1234**: Ride-A-Pet Potion |
-| 20:31 | **Tiltedtyler2012**: Turtle (FR) | **Mini_andriw**: Fly-A-Pet Potion ×15 |
-| 20:31 | **Tttrgtgtygr356**: Clockwork Mouse (M), Ginger Cat (N), Pink Dog (N), Blue Cat (N) | **JennyFromTheBloc8**: Pom Pom Lemming (M) |
-| 20:31 | **MaW_KOTNK**: Ride-A-Pet Potion | **Irislikesyoufr**: Badger (M), Winter Doe |
-| 20:31 | **undetected_shade**: Chocolate Chip Bat Dragon (FR) | **Izzzz_RiRi4Life**: Turtle (FR), Ride-A-Pet Potion ×13 |
-| 20:31 | **Louise_Rblx7**: Cabbit (NFR) | **XxVorcerockXx**: Goose (N), Fly-A-Pet Potion |
-| 20:31 | **YunjinSweetCandy**: Snow Owl (R), Spinosaurus | **pro_mm22202**: Fly-A-Pet Potion |
-| 20:31 | **adoorqe**: Diamond King Penguin (R) | **aaaaaaaaaaaa7245**: Diamond King Penguin |
-| 20:31 | **Fire_Zoom1987**: Strawberry Tortle (NFR) | **salman_SAD123**: Strawberry Tortle ×3, Strawberry Tortle (R), Ride-A-Pet Potion |
-| 20:31 | **LLDoNiL**: Strawberry Hatchlings (R), Peppermint Penguin (FR), Balloon Unicorn (FR), Golden Lettuce ×3 | **Diec19Nuevec**: Owl (FR) |
-| 20:31 | **Bro_imcool100**: Propeller Hat, Bunny Swirl (NR) | **klpxsbek**: Field Mouse (R) |
-| 20:31 | **aitana_aiii**: Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR), Arctic Reindeer (FR), Ride-A-Pet Potion | **creomant2**: Crow (FR) |
+| 20:41 | **Cmetanka14ca**: Shrew (R), Fly-A-Pet Potion ×4 | **jr26337**: Pig (R) |
+| 20:41 | **GWAPONGDALIRE**: Evil Unicorn (FR), Turtle (NFR), 2022 Birthday Party Hat, Ice Cream Cone Hat, Spring Bunny Hood | **Krisps16**: Evil Unicorn (NFR) |
+| 20:41 | **DestroyWithLove0**: Cabbit (R), Fly-A-Pet Potion ×2 | **Redfewk**: Strawberry Shortcake Bat Dragon (FR) |
+| 20:41 | **Sofia7432b**: Dalmatian (FR), Dalmatian, Peppermint Penguin (FR), Fallow Deer | **Paipapaprapaa**: Crow (FR), Ride-A-Pet Potion |
+| 20:41 | **lolkekth3l**: Ride-A-Pet Potion ×3, Arctic Fox | **Paipapaprapaa**: Pig (FR) |
+| 20:41 | **Sugar_Viktoria**: Strawberry Hatchlings, Chocolate Dutch Guinea Pig (N) ×2, Chocolate Dutch Guinea Pig (NR), Spring Bunny Hood, Drake (NFR), Ride-A-Pet Potion | **wrreyyp**: Strawberry Hatchlings (NR) |
+| 20:41 | **Furryinreallaif**: Fairy Bat Dragon (R) | **rottenbllood**: Chocolate Dutch Guinea Pig (MFR) |
+| 20:41 | **Isevyra**: Siamese Cat, Kangaroo (FR), Ride-A-Pet Potion | **kurkuma757**: Crocodile (NFR), Shark Puppy (R), Harp Seal |
+| 20:41 | **Azamiscrt**: Angelic Mistletroll ×18 | **Tyyyyy_tyy1**: Ride-A-Pet Potion |
+| 20:41 | **pepe20365**: Snow Globe Box | **dianadonatlove**: Retired Egg ×2 |
+| 20:41 | **Elena_Biscuits2**: Ginger Cat (MR) | **SantaniyxRBLX**: Fly-A-Pet Potion |
+| 20:41 | **dianadonatlove**: Amber Butterfly, Retired Egg ×4 | **pepe20365**: Reindeer Dragon |
+| 20:41 | **caandynecklaces**: Chocolate Dutch Guinea Pig (MFR) | **asidohagevr**: 2022 Birthday Party Hat, Ride-A-Pet Potion |
+| 20:41 | **LikkiiiOF**: Fairy Bat Dragon (FR), Turtle (FR) | **T3sne10**: Sugar Glider (FR), Pig (FR) |
+| 20:41 | **bibi04ep**: Teddy Bear Friend (M), Clockwork Mouse (M), Golden King Penguin (R), 2022 Birthday 5 Badge, Aviator Hat, Frost Phoenix, Koala (MFR), Green Amazon (MFR), Slime (N), Flaming Fox, Ice Wolf, Pink Cat Ear Headphones | **AngiluvsTaira**: Slime (MFR) |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
