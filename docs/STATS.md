@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 11:16 UTC by the scrape workflow._
+_Updated 2026-12-30 11:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 11:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 72,640 | 2026-12-30T11:15 |
-| elve | 50 | 94,689 | 2026-12-30T11:16 |
+| amvgg | 50 | 72,933 | 2026-12-30T11:25 |
+| elve | 50 | 95,364 | 2026-12-30T11:25 |
 
-## AMVGG completed trades: 250,231 total
+## AMVGG completed trades: 250,278 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 2,107 |
+| 2026-12-30 | 2,154 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 11:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:15 | **Hasiiiiiiiiiiiii**: Moose Calf (NFR) | **Fish_Fish148i8**: Moose Calf (N), Ride-A-Pet Potion |
-| 11:15 | **VENOMGO2458**: Cow (FR), Kangaroo (FR), Golden Lettuce | **wldnsdlrnldudna**: Dalmatian (FR) |
-| 11:15 | **rokcu_y2k**: Alpaca (FR), Fly-A-Pet Potion | **Kosmi_Kinga**: Peppermint Penguin (FR), Arctic Fox (R) |
-| 11:15 | **marblezlost**: Goose | **Lewraynzz**: Alpaca |
-| 11:15 | **StarAxolotl1**: Dragonfruit Fox (M) | **LieuweGeerte07**: Strawberry Hatchlings ×3 |
-| 11:15 | **sonya_hello1230**: Banana Hat | **Jansel1500**: Ride-A-Pet Potion |
-| 11:15 | **sunny_kate8**: Hooray ×5 | **LadyChatys**: Ride-A-Pet Potion |
-| 11:15 | **16y97**: Candy Hare (NR) | **sleepysmi**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
-| 11:15 | **arinikxx0**: Shark Puppy (R), Ride-A-Pet Potion ×3 | **xtentacion148**: Crocodile (FR) |
-| 11:15 | **Willis20237**: Fairy Bat Dragon (FR), Pig (FR) | **xJI_CHx**: Sugar Glider (FR) |
-| 11:15 | **Hasiiiiiiiiiiiii**: Fly-A-Pet Potion | **mxelzyy**: Unicorn, Red Sand Dollar |
-| 11:15 | **M1ssDaniah**: Bee (MFR) | **XxxN4mb3rOne**: Fly-A-Pet Potion ×2 |
-| 11:15 | **NoAoyama**: Frost Dragon, Parrot, Balloon Unicorn, Siamese Cat (M), Latte Kitsune, Wood Pigeon | **aziatka_247**: Bat Dragon |
-| 11:15 | **Robinesmino**: Angelic Mistletroll (N) ×9 | **morgen_strn24**: Fly-A-Pet Potion |
-| 11:15 | **Oneran0**: Tilcayo | **PixiePawsTrade**: Ride-A-Pet Potion ×7 |
+| 11:25 | **millionmoloko**: Peppermint Penguin (FR), Lion (R), Spring Bunny Nose, Ride-A-Pet Potion | **xuehua881**: Arctic Reindeer (FR) |
+| 11:25 | **dalmatianarchives**: Jellyfish (FR), Tortuga de la Isla (R), Ride-A-Pet Potion | **Sfkggd222**: Copycat (N) |
+| 11:25 | **FerTu58**: Nessie (MFR), Vampire Dragon (NFR) | **kiostockers**: Evil Unicorn (FR) |
+| 11:25 | **Lda280**: Candyfloss Chick (R), Pig (FR), Pig (R), Pig, Arctic Fox (FR), Arctic Fox (R), Arctic Fox, Ride-A-Pet Potion, Pink Butterfly Wings | **Trixcaughtlackin**: Elephant, Goat (R) ×2, Papa Moose, Wood Pigeon (NFR), Goose (FR) |
+| 11:25 | **kaikikaikiplayz**: Ride-A-Pet Potion ×8 | **roykingoftheworld**: Fallow Deer (R) |
+| 11:25 | **hechenfei**: Ride-A-Pet Potion ×5 | **floralplum**: S'mores Raccoon (NR) |
+| 11:25 | **lopo_10**: Mini Pig (MFR), Unicorn Horn, Vanilla Penguin (MFR), Copycat (MFR), Rainbow Maker, Flamingo (FR) | **cr777mm_0**: Hedgehog (MFR) |
+| 11:25 | **al_isa122**: Tilcayo, Fly-A-Pet Potion | **XzPowerABShredEzX159**: Aurelicorn |
+| 11:25 | **al_isa122**: Hedgehog (FR), Elephant (NFR) ×2 | **Lewraynzz**: Fairy Bat Dragon (MFR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
+| 11:25 | **archie_290**: Munchkin Cat (NFR), Crocodile (R) | **AL1C3W0RLDD**: Unicorn Horn ×2 |
+| 11:25 | **revzaos**: Parrot (NFR), Spring Bunny Hood ×2 | **rayo2018r**: Frost Dragon (FR), Cow (FR) |
+| 11:25 | **vreg42**: Polar Bear (R) | **safiawasnthere**: Ride-A-Pet Potion ×4 |
+| 11:25 | **bb2nes**: Pom Pom Lemming (M) ×4 | **PatrickPatrickStarSt**: Ride-A-Pet Potion ×3 |
+| 11:25 | **Hasiiiiiiiiiiiii**: Cow (NFR), Lemonade Stand, Paint Sealer ×2 | **Cat503180**: Cow ×2, Ride-A-Pet Potion ×7 |
+| 11:25 | **Elfwomen246**: Arctic Fox (R), Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate | **AnitaGame08**: Arctic Fox, Field Mouse (R) |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
