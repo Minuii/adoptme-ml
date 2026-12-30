@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 06:01 UTC by the scrape workflow._
+_Updated 2026-12-30 06:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 06:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 62,298 | 2026-12-30T06:01 |
-| elve | 50 | 78,943 | 2026-12-30T06:01 |
+| amvgg | 50 | 62,627 | 2026-12-30T06:11 |
+| elve | 50 | 79,688 | 2026-12-30T06:10 |
 
-## AMVGG completed trades: 249,282 total
+## AMVGG completed trades: 249,333 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 1,158 |
+| 2026-12-30 | 1,209 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 06:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:01 | **abrilxd244**: River Otter (N), Reindeer Dragon ×4, Choco Penguin, Hamster, Mexican Wolf (N), Nutcracker Squirrel | **me0owyysz**: Ride-A-Pet Potion |
-| 06:01 | **n34ri4hd4n311e**: Ride-A-Pet Potion | **DontCallMe2nd**: Sushi Penguin |
-| 06:01 | **rubydiamond11122**: Peppermint Penguin | **justagoodolalt4**: Munchkin Cat, Strawberry Hatchlings, Flower Power Duckling (MR), Sweetheart Rat (M), Reindeer Dragon (N) |
-| 06:01 | **Sl1m_shAdsy**: Giant Anteater (N) | **FL0W3RL0V3R8**: Ghost Dog (MFR), Snowball Pet (MFR), Clover Cow (MFR) |
-| 06:01 | **yoboy73**: Aurelicorn (N), Pet Handler Pro Certificate, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **x30lyxkt**: Goose (FR) |
-| 06:01 | **ophxicc**: Tortoiseshell Guinea Pig | **StrwberriesN_Cream**: Gemstone Egg, Fly-A-Pet Potion, Pet Handler Pro Certificate, Ride-A-Pet Potion ×5 |
-| 06:01 | **sigmasigma579123**: Purrowl (M) | **the3reveng**: Fly-A-Pet Potion |
-| 06:01 | **soonki_0325**: Ride-A-Pet Potion, Glyptodon Ducky (N) | **Its_thexk**: Lava Wolf |
-| 06:01 | **Lerahkats**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion | **CuentaFake_84**: Kangaroo (FR) ×2 |
-| 06:01 | **summeriscomin24**: Frost Dragon (FR), Crow (FR), Strawberry Shortcake Bat Dragon (FR) | **blushbyelle**: Siamese Cat (MFR), Goose (MFR) |
-| 06:01 | **kaylamicmi**: Glormy Leo (MFR), Santa Hat | **josselynix**: Siamese Cat (R), Sheeeeep (NR), Kangaroo (FR) |
-| 06:01 | **Over1_thdtopskzstan**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **Mentaxfavorhablame**: Snowball Pet (MR) |
-| 06:01 | **rivROBLOX9**: Toaster Hat | **PumpkinLover_65**: Arctic Fox (FR) |
-| 05:56 | **cazzy123abc**: Fairy Bat Dragon (FR), Mermicorn, Pig | **vynn1e_0**: Amethyst Penguin |
-| 05:56 | **ueaindeayong**: Hedgehog (R), Dalmatian (FR), Mini Pig (R), Elephant (R), Pig | **ghxulbeing**: Owl (FR) |
+| 06:11 | **nattajaei**: Goose (FR) ×3 | **Tokiortz**: Alpaca (NFR) |
+| 06:11 | **MarilynBrandt953**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion | **nafilow**: Kangaroo (FR) |
+| 06:11 | **RESTRlCTI0N**: Alicorn (MR) | **That0n3DumbG1rl**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 06:11 | **lvdalt**: Turtle (NFR), Ride-A-Pet Potion | **katy_cat1590**: Mini Pig (R) |
+| 06:11 | **xhyejxini**: Aurelicorn ×4, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Vxtrs_Oyenz**: Cow (FR) |
+| 06:11 | **irfannaku**: Chihuahua ×10 | **abrilxd244**: Ride-A-Pet Potion ×2 |
+| 06:11 | **Caxarok_45641**: Eggnog Dog (M), Kid Goat (M) | **11XXxxMAR1ANAxxXX11**: Strawberry Hatchlings |
+| 06:11 | **fashiongirl_2013**: Snowy Cookie ×11 | **75k_vnic**: Ride-A-Pet Potion |
+| 06:11 | **w1shingw3llI**: Mermicorn (R), Lamb (R) | **CuentaFake_84**: Mermicorn (FR) |
+| 06:11 | **Sharpie_pies**: Turtle (FR), Ride-A-Pet Potion ×7 | **Watterying**: Peppermint Penguin (FR) |
+| 06:11 | **SammyniSpyberevent**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Aurelicorn ×4 | **abejita2011com**: Aurelicorn (NFR) |
+| 06:11 | **RajaJawa0404**: Purrowl (N) ×4 | **Marines_Natalia**: Fly-A-Pet Potion |
+| 06:11 | **jeangot19**: Crystal Egg ×18 | **cheeziwings**: Ride-A-Pet Potion |
+| 06:11 | **rikiiuniverse**: Shark Puppy | **Hell0_kitty7v7xd**: Pig (FR) |
+| 06:11 | **itslachlan_X**: Dango Penguins (MFR), Axolotl (MFR), Mini Schnauzer (MFR), Brown Springer Spaniel (MFR), Peach Owl (MFR), Water Rabbit (MFR), Yeti (MFR), Cuddly Candle (MFR), Snowball Pet (MFR), Burger Bear (MFR) | **staydqne**: Lion Cub (MFR), Ram (MFR), Mule (MFR), Spring Bunny Hood |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
