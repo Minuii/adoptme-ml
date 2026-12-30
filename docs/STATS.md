@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 06:31 UTC by the scrape workflow._
+_Updated 2026-12-30 06:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 06:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 63,277 | 2026-12-30T06:31 |
-| elve | 50 | 80,449 | 2026-12-30T06:31 |
+| amvgg | 50 | 63,593 | 2026-12-30T06:41 |
+| elve | 50 | 81,274 | 2026-12-30T06:41 |
 
-## AMVGG completed trades: 249,364 total
+## AMVGG completed trades: 249,408 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 1,240 |
+| 2026-12-30 | 1,284 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 06:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:21 | **Bisky_baconNow**: Chanekeh (NF), Chocolate Labrador (M), Dog (N), Rabbit (M), Donkey (N), Red Panda (N), Retired Egg ×12 | **the3reveng**: Fly-A-Pet Potion |
-| 06:21 | **minchik1n**: Ring-Tailed Lemur (M), Peppermint Penguin | **Altdegamito198**: Corn Doggo (MFR), Siamese Cat (R), Rain Cloud Hat ×2, Angel Wings |
-| 06:21 | **wafer_vi**: Ride-A-Pet Potion ×11, Fly-A-Pet Potion ×2, Mochi Meow (R) | **roykingoftheworld**: Munchkin Cat (FR) |
-| 06:21 | **ars_lastww**: Turtle (FR), Albino Monkey (FR) | **josePC245**: Albino Monkey (NFR) |
-| 06:21 | **Caveenx**: Pet Handler Pro Certificate, Retired Egg ×2 | **sugxrcxre**: Ride-A-Pet Potion ×2 |
-| 06:21 | **roykingoftheworld**: Candicorn (R) | **segrig72**: Aurelicorn ×2 |
-| 06:21 | **josefinelove999**: Dark Choccybunny (N), Cat (M), Stray Cat Dragon, Sea Turtle | **mewmew_mew12**: Ride-A-Pet Potion |
-| 06:21 | **Iieupldr**: Cabbit (NFR), Cow (FR), Munchkin Cat (MFR), Aurelicorn ×6, Strawberry Hatchlings ×9 | **Imbalacka**: Cabbit (M) |
-| 06:21 | **GhostFusion70965**: Peppermint Penguin (FR) | **the3reveng**: Fly-A-Pet Potion ×18 |
-| 06:21 | **PhoenixEpic85**: Angelic Mistletroll (N) ×7 | **zhaidsito8**: Fly-A-Pet Potion |
-| 06:21 | **helloworldimurqueen**: Alicorn, Camel (N), Kakapo (N), River Otter (N), Ginger Cat ×2, Lunar Tiger, Black-Footed Ferret ×2, Stygian Owl ×3, Bobageist, Persian Cat ×2, Tiny Whiskerpips, Fairytale Egg ×2 | **zhaidsito8**: Ride-A-Pet Potion |
-| 06:21 | **Girlypopgirl_56**: Purrowl, Reindeer Dragon, Stray Cat Dragon ×2, Cold Cube ×2, Stitches ×3, Toucan, Black Rhino, Bunny ×5, Koi Carp | **zhaidsito8**: Ride-A-Pet Potion |
-| 06:21 | **Tokiortz**: Strawberry Shortcake Bat Dragon (NFR), Evil Unicorn (FR) | **Fr0stTig3r962**: Owl (FR) |
-| 06:21 | **1LYFIREX0**: Parrot (FR) ×2, Owl (FR), Frost Dragon (FR), Crow (FR), Hedgehog (R), Goose (FR), Kangaroo (R) | **Manco_Xpress**: Shadow Dragon (NFR), Peppermint Penguin (NFR), Golden Lettuce ×3 |
-| 06:21 | **Charlottesstxr**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **deIicatefauIt**: Aurelicorn |
+| 06:41 | **thebiteof87x7**: Fly-A-Pet Potion ×15 | **TYTkuza23**: Turtle (FR) |
+| 06:41 | **JustDo_It097**: Black Widow (N) | **Siren_AriaBlaze**: Ride-A-Pet Potion ×3 |
+| 06:41 | **Depondip**: Three Blind Mice ×7, Retired Egg ×9 | **mewmew_mew12**: Ride-A-Pet Potion |
+| 06:41 | **lvdalt**: Mini Pig (R) | **music_4everr7**: Silverback Gorilla (MFR) |
+| 06:41 | **C0SMICBL4ST**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×15 | **Reya426**: Mule (NR), Copycat, Ram (NR), Burger Boots, Jeff's Nametag |
+| 06:41 | **Brooklyn13177**: Munchkin Cat (FR) | **caandynecklaces**: Banana Hat, Jeff's Nametag, Cotton Candy Hat, Gecko (M), Ride-A-Pet Potion ×4 |
+| 06:41 | **Milu_milke**: Sugar Glider (FR), Pancake Stack, Spring Bunny Feet | **Srt_Naomi**: Cabbit |
+| 06:41 | **milathygirl**: Ride-A-Pet Potion, Squid | **CuentaFake_84**: Husky |
+| 06:41 | **roykingoftheworld**: Zombie Buffalo (NFR), Reindeer (MFR), Polar Bear (FR), T-Rex (FR) | **abejita2011com**: Aurelicorn ×4 |
+| 06:41 | **Emilycake_03**: Alicorn (R), Space Whale (R), Snowshoe Hare (N) | **hiitsmekent10**: Ride-A-Pet Potion |
+| 06:41 | **neversawyouu**: Copycat ×2 | **archie_290**: Tilcayo, Pet Handler Pro Certificate |
+| 06:36 | **psycqrrl**: Fairy Bat Dragon (FR), Coyote (M) | **jessica020705**: Siamese Cat (R) |
+| 06:36 | **AyiGamerUwu**: Cotton Candy Hat | **K3XYLA**: Ride-A-Pet Potion |
+| 06:36 | **24xJoys**: Unicorn Horn, Harp Seal (MR), Peppermint Penguin (R) | **cutielavv**: Rainbow Maker |
+| 06:36 | **24xJoys**: Fairy Bat Dragon (FR), Fly-A-Pet Potion | **Babielily1**: Unicorn Horn |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
