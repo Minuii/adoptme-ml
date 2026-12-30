@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 13:16 UTC by the scrape workflow._
+_Updated 2026-12-30 13:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 13:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 76,522 | 2026-12-30T13:16 |
-| elve | 50 | 100,380 | 2026-12-30T13:16 |
+| amvgg | 50 | 76,909 | 2026-12-30T13:26 |
+| elve | 50 | 101,087 | 2026-12-30T13:25 |
 
-## AMVGG completed trades: 250,697 total
+## AMVGG completed trades: 250,700 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 2,573 |
+| 2026-12-30 | 2,576 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,6 +39,9 @@ _Updated 2026-12-30 13:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:21 | **Cowboy_thatsme**: Jeff's Nametag | **helloworldimurqueen**: Ride-A-Pet Potion, Mochi Meow ×2 |
+| 13:21 | **AL1C3W0RLDD**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×5, Pet Handler Pro Certificate ×3 | **02_Hxl**: Elephant (R) |
+| 13:21 | **pepe20365**: Snow Globe Box ×2 | **vieqns**: Retired Egg ×3 |
 | 13:16 | **add1wxDDD**: Hedgehog (FR), Fly-A-Pet Potion ×2 | **Jinv08**: Goose (R), Halo |
 | 13:16 | **cutielavv**: Ice Cream Cone Hat ×2, Owlbear | **Sillyseal_026**: Brown Bear (FR), Great Pyrenees (NR), Water Rabbit (N), Chocolate Dutch Guinea Pig (NR) |
 | 13:16 | **jagarelsa2007**: Golden Dragon (M) | **kartoshka_spogriba**: Fly-A-Pet Potion |
@@ -51,9 +54,6 @@ _Updated 2026-12-30 13:16 UTC by the scrape workflow._
 | 13:16 | **Sillymeow326**: Goose, Arctic Reindeer (FR), Pet Handler Pro Certificate | **dghgghhfghghghn**: Candyfloss Chick (NR), Undead Jousting Horse (R) |
 | 13:16 | **ADDOPTMEFARM4**: Lebkuchilla ×9 | **LVNA_XVZ**: Aurelicorn |
 | 13:16 | **KatsuTatsuya**: Kangaroo (FR) ×2, Elephant (FR), Albino Monkey (FR), Unicorn Horn, Fly-A-Pet Potion ×2 | **Daniel_Sparkly262**: Evil Unicorn (FR) |
-| 13:16 | **PrincessA1496**: Pet Handler Pro Certificate, Ride-A-Pet Potion, Reindeer Dragon ×15 | **me0wnessa**: Spring Bunny Hood |
-| 13:16 | **Nikolas_alfa**: Puffer Fish | **BIGBACK_6000000**: German Shepherd |
-| 13:16 | **sunny_kate8**: Holly Moth (M) ×2 | **mambysx**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
