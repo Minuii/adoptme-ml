@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 11:26 UTC by the scrape workflow._
+_Updated 2026-12-30 11:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 11:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 72,933 | 2026-12-30T11:25 |
-| elve | 50 | 95,364 | 2026-12-30T11:25 |
+| amvgg | 50 | 73,099 | 2026-12-30T11:30 |
+| elve | 50 | 95,415 | 2026-12-30T11:31 |
 
-## AMVGG completed trades: 250,278 total
+## AMVGG completed trades: 250,279 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 2,154 |
+| 2026-12-30 | 2,155 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,6 +39,7 @@ _Updated 2026-12-30 11:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:31 | **asidohagevr**: Rainbow Maker | **pizza234567810**: Hedgehog (FR) |
 | 11:25 | **millionmoloko**: Peppermint Penguin (FR), Lion (R), Spring Bunny Nose, Ride-A-Pet Potion | **xuehua881**: Arctic Reindeer (FR) |
 | 11:25 | **dalmatianarchives**: Jellyfish (FR), Tortuga de la Isla (R), Ride-A-Pet Potion | **Sfkggd222**: Copycat (N) |
 | 11:25 | **FerTu58**: Nessie (MFR), Vampire Dragon (NFR) | **kiostockers**: Evil Unicorn (FR) |
@@ -53,7 +54,6 @@ _Updated 2026-12-30 11:26 UTC by the scrape workflow._
 | 11:25 | **vreg42**: Polar Bear (R) | **safiawasnthere**: Ride-A-Pet Potion ×4 |
 | 11:25 | **bb2nes**: Pom Pom Lemming (M) ×4 | **PatrickPatrickStarSt**: Ride-A-Pet Potion ×3 |
 | 11:25 | **Hasiiiiiiiiiiiii**: Cow (NFR), Lemonade Stand, Paint Sealer ×2 | **Cat503180**: Cow ×2, Ride-A-Pet Potion ×7 |
-| 11:25 | **Elfwomen246**: Arctic Fox (R), Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate | **AnitaGame08**: Arctic Fox, Field Mouse (R) |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
