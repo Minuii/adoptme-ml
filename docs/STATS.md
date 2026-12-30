@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 22:31 UTC by the scrape workflow._
+_Updated 2026-12-30 22:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 22:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 95,728 | 2026-12-30T22:31 |
-| elve | 50 | 128,316 | 2026-12-30T22:31 |
+| amvgg | 50 | 96,055 | 2026-12-30T22:41 |
+| elve | 50 | 129,009 | 2026-12-30T22:40 |
 
-## AMVGG completed trades: 253,276 total
+## AMVGG completed trades: 253,328 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 5,152 |
+| 2026-12-30 | 5,204 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 22:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:31 | **vitorZzica**: Candicorn (NFR), Ride-A-Pet Potion | **calzondeawa**: Strawberry Shortcake Bat Dragon (FR) |
-| 22:31 | **Xxdiamondsea**: Cabbit (FR), Water Rabbit (MR), Burger Bear (M), Kangaroo (NFR), Nessie, Ride-A-Pet Potion ×2 | **Xxskibidy67**: Cabbit (NFR) |
-| 22:31 | **6EJIO4KA10**: Cryptid (FR), Strawberry Hatchlings (NFR), Pig (FR), Kangaroo (FR), Halloween White Ghost Dragon (R) | **Xxskibidy67**: Parrot (FR) |
-| 22:31 | **impsycho1234im**: Aurelicorn (N), Chocolate Dutch Guinea Pig (N) | **Bacon_Pro019287**: Cow (FR) |
-| 22:31 | **selestuaLudenberg**: Thunderfisher (N), Little Lamb (N), Fennec Fox (N), Black Tiger (N), Ms. Muffet (M), Zebra (N) | **KATIE_30566**: Ride-A-Pet Potion |
-| 22:31 | **fall_bean1**: Turtle (R), Ring-Tailed Lemur, Red Dutch Guinea Pig, Unicorn (N), Lava Dragon (FR), Ride-A-Pet Potion | **Addmyaccount16**: Cabbit (FR) |
-| 22:31 | **ChinamiLun**: Retired Egg ×18 | **frikeyenjoyer**: Crystal Egg ×5 |
-| 22:31 | **AlinaAW16**: Pet Handler Pro Certificate ×5, Ride-A-Pet Potion ×4 | **dogto_shadow16**:  |
-| 22:21 | **adoptmetrades2626**: Rose Dragon (MFR), Majestic Pony (MFR), Halo | **RBstela**: Emperor Gorilla (MFR) |
-| 22:21 | **Godzishin030**: Tortuga de la Isla (NFR) | **Layla_defr123**: Fairy Bat Dragon (FR) |
-| 22:21 | **jzmeenkathebben**: Siamese Cat (R) | **Mexicoisthebest64**: Border Collie, Munchkin Cat |
-| 22:21 | **viktoriapotrivay**: Puptune, Diamond Egg, Bat | **LjaljaKurazh84**: Ride-A-Pet Potion |
-| 22:21 | **aloneinthought**: Kangaroo (R), Kiwi Kiwi, Bunny Swirl | **yuni89**: Copycat (NR) |
-| 22:21 | **XxBalcombexX**: Cozy Cabin | **Roblox97909786**: Dango Penguins (NR), Stray Cat Dragon (N), Gemstone Egg ×2, Pet Handler Pro Certificate |
-| 22:21 | **xTrxstedCodee**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×10 | **Kayla_frog45**: Fairy Bat Dragon (FR) |
+| 22:41 | **dianadonatlove**: Throwback Egg ×3, Retired Egg ×3, Endangered Egg, Admin Abuse Egg, Cracked Egg ×5 | **payungoreng**: Zodiac Minion Chick |
+| 22:41 | **Blaze_SavageYT**: Tegu (MF) | **Luna_Loud096**: Ride-A-Pet Potion |
+| 22:41 | **Blaze_SavageYT**: Pudding Cat (M) | **Luna_Loud096**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 22:41 | **ttrillaaa**: Flower Power Duckling, Happy Duckling (MR), Chocolate Dutch Guinea Pig | **806abby**: Flower Power Duckling (MFR) |
+| 22:41 | **hvesser11**: Crow (FR), Jellyfish (MFR), Parrot (FR), Cow (FR) ×2, Ram (MFR), Mecha Meow (N) | **yoursocksstink2**: Shadow Dragon (FR), Majestic Pony |
+| 22:41 | **IMAO_Kiy23ALT**: Arctic Fox (FR) | **Reimii00**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
+| 22:41 | **harusitan**: Ride-A-Pet Potion | **justacute_girl26**: Crystal Egg ×18 |
+| 22:41 | **Charlottesstxr**: Dango Penguins | **3grindeacc**: Ride-A-Pet Potion |
+| 22:41 | **cbjuegn**: Cattuccino (N), Yellow-Lipped Sea Krait (N), Frankenfeline (N) | **Sartebonne**: Ride-A-Pet Potion |
+| 22:41 | **Xnixht**: Arctic Reindeer (FR) ×2, Evil Unicorn (FR) | **kokoMiddleman**: Owl (FR) |
+| 22:41 | **super_dishik**: Spring Bunny Nose, Clockwork Mouse (M) | **realpdrilla1**: Pine Marten (M) |
+| 22:41 | **wwexank**: Owl (FR), Kangaroo (FR) ×2, Toaster Hat, Ride-A-Pet Potion | **a1ramssitt4**: Dalmatian (NFR), Alpaca (N) |
+| 22:41 | **Skygui777**: Giant Panda (FR), Toaster Hat, Flower Power Duckling (MR) | **MAKS_TOKS2**: Balloon Unicorn (FR) |
+| 22:41 | **Shinebright122131**: Flamingo (NFR) | **Xgamingwith_billiex**: Fairy Bat Dragon (NFR) |
+| 22:41 | **ruinedbleeded**: Rainbow Maker, Siamese Cat (R), Siamese Cat, Candicorn (R) | **misterthejester**: Candicorn (MFR) |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
