@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 17:11 UTC by the scrape workflow._
+_Updated 2026-12-30 17:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 17:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 84,686 | 2026-12-30T17:11 |
-| elve | 50 | 112,248 | 2026-12-30T17:10 |
+| amvgg | 50 | 84,839 | 2026-12-30T17:15 |
+| elve | 50 | 112,264 | 2026-12-30T17:16 |
 
-## AMVGG completed trades: 251,744 total
+## AMVGG completed trades: 251,774 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 3,620 |
+| 2026-12-30 | 3,650 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 17:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:11 | **Martinotschka**: Holly Moth (M) ×3, Blue Cat | **k_sybom**: Ride-A-Pet Potion |
-| 17:11 | **cgfsghj**: Turtle (FR) | **Kavai_Summer3**: Dragonfruit Fox (N), Green Amazon (MFR), Fly-A-Pet Potion, Boohoo (M), Puffin (R), Moose Calf (NR) |
-| 17:11 | **mila3hejje**: Rain Cloud Hat, Mini Pig (FR), Shark Puppy (R) | **Trixcaughtlackin**: Rainbow Maker |
-| 17:11 | **dopojdho1234**: Pet Handler Pro Certificate, Snowy Cookie (N) | **ilovemyelliemae**: Samoyed (N), Chihuahua, Choco Penguin, Harp Seal, Dragon |
-| 17:11 | **unicornio120957**: Patchy Bear (M), Kappakid (N), Tiny Whiskerpips | **Milk2097eieu**: Fly-A-Pet Potion |
-| 17:11 | **chapa4ka579**: St Bernard ×6, Musk Ox | **lizzieluvvs**: Fly-A-Pet Potion |
-| 17:11 | **elchuli4**: Fly-A-Pet Potion | **12emanuel07**: Pet Handler Pro Certificate |
-| 17:11 | **mehnameiskawaii**: Snowy Cookie | **12emanuel07**: Snow Globe Box ×2 |
-| 17:11 | **realpdrilla1**: Fly-A-Pet Potion ×3 | **VIdFairy**: Chihuahua (M) |
-| 17:11 | **donnotinteract**: Chocolate Chip Bat Dragon (FR), Hooray Pink Mega Neon Paint, Fly-A-Pet Potion | **Sonic_678899**: Alpaca (R) |
-| 17:11 | **LavaSaber476**: Lamb (MFR), Love Bird (M) | **Koucho_Shinobu01**: Gaelic Fae (MFR) |
-| 17:11 | **itz_variksa**: Arctic Fox (R) | **PACF1Y**: Aurelicorn (FR), Christmas Pudding Pup |
-| 17:11 | **jboonw**: Strawberry Shortcake Bow, Chick Hat, Eaten Donut, Bear Hood, Red & Yellow Beads, Star Sunglasses, Pink Hightops | **estetik_gerl23236**: Ride-A-Pet Potion |
-| 17:11 | **lilyypaige**: Strawberry Hatchlings ×3 | **jose12345uwuxd**: Fairy Bat Dragon (FR) |
-| 17:11 | **Martinotschka**: Holly Moth (M) ×3 | **estetik_gerl23236**: Ride-A-Pet Potion |
+| 17:16 | **lilyypaige**: Dango Penguins (MFR), Dragonfruit Fox (R), Pomeranian (M), Snowball Pug (M) | **YakubisoSon**: Turtle (FR) |
+| 17:16 | **willonwx**: Siamese Cat (FR) | **Ilyastyconne**: Elephant (R), Aurelicorn (R), Fly-A-Pet Potion, Dirty Ducky (N) |
+| 17:16 | **realgeibot**: Goose, Patterns Egg | **ezzzzyy3**: Goose (R) |
+| 17:16 | **estetik_gerl23236**: Ride-A-Pet Potion ×2 | **c3yan_n**: Milk Choccybunny (M), Ratatoskr (M), Pain au Chat, Gingerbread Reindeer, Zombie Chick |
+| 17:16 | **sanihka42**: Holly Moth (M) ×4 | **estetik_gerl23236**: Ride-A-Pet Potion ×2 |
+| 17:16 | **grindingondump**: Tiny Whiskerpips (N) ×2 | **XxAL1NASD1ARYxX**: Ride-A-Pet Potion |
+| 17:16 | **anasarubio**: Chihuahua ×5 | **sithusari346**: Golden Walrus |
+| 17:16 | **treydagoy77**: Evil Unicorn (FR), Ride-A-Pet Potion | **penguindonor**: Strawberry Shortcake Bat Dragon (NFR) |
+| 17:16 | **Flyjenta**: Holly Moth (M) ×2 | **Manugueta22b**: Ride-A-Pet Potion |
+| 17:16 | **jagarelsa2007**: Bubblegeist ×4, Blue Whale ×2, Alicorn ×4 | **1nv4lidus3r07**: Ride-A-Pet Potion |
+| 17:16 | **ninja847310**: Ride-A-Pet Potion | **RobloxModerador11**: Angelic Mistletroll ×18 |
+| 17:16 | **ninja847310**: Ride-A-Pet Potion | **Lindaunicornio30990**: Ezo Flying Squirrel ×18 |
+| 17:16 | **fearedmelancholy**: Strawberry Hatchlings ×7, Strawberry Hatchlings (FR), Turtle (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Imbalacka**: Munchkin Cat (MFR) |
+| 17:16 | **DED_XD60**: Haetyphoon, Water Moon Bear | **NotxChexlsea**: Flash Weasel |
+| 17:16 | **minsun1313**: Pig (FR) | **fearedmelancholy**: Aurelicorn, Ride-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
