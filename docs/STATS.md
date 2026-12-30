@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 15:01 UTC by the scrape workflow._
+_Updated 2026-12-30 15:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 15:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 80,178 | 2026-12-30T15:01 |
-| elve | 50 | 105,372 | 2026-12-30T15:01 |
+| amvgg | 50 | 80,529 | 2026-12-30T15:11 |
+| elve | 50 | 106,173 | 2026-12-30T15:10 |
 
-## AMVGG completed trades: 251,124 total
+## AMVGG completed trades: 251,215 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 3,000 |
+| 2026-12-30 | 3,091 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 15:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:56 | **DioBrando_pidr**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×2 | **xiomara06279**: Arctic Fox (FR) |
-| 14:56 | **KatsuTatsuya**: Chocolate Chip Bat Dragon (R), Strawberry Shortcake Bat Dragon (R), Mini Pig (R), Arctic Reindeer (FR), Elephant (FR), Ermine (MFR), Pet Handler Pro Certificate ×2, Ride-A-Pet Potion | **itz_Ema1745**: Owl (FR) |
-| 14:56 | **Azamiscrt**: Angelic Mistletroll (N) ×5 | **coopcoop402**: Ride-A-Pet Potion |
-| 14:56 | **cutielavv**: Great Pyrenees (NR), Chocolate Dutch Guinea Pig (NR), Brown Bear (FR) | **myfishdrownedinpee**: Great Pyrenees (MFR) |
-| 14:56 | **khyoon0210**: Goose (R), Kangaroo (R) | **Coconut_92j**: Dalmatian (FR) |
-| 14:56 | **00ARNX**: Owl (FR), Parrot (FR), Goose (NFR), Hedgehog (FR), Dalmatian (FR), Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (NFR), Cow (FR) | **lysae_08**: Bat Dragon (FR) |
-| 14:56 | **Merjaine**: Catte (MFR) | **so_funnylike**: Ride-A-Pet Potion ×14 |
-| 14:56 | **11Anime_Love1**: Strawberry Hatchlings (NR), Fly-A-Pet Potion | **Cuppa10wo**: Sugar Glider (FR) |
-| 14:56 | **rani_0906**: Lebkuchilla | **YOLO_HAILEYTEAL**: Ride-A-Pet Potion |
-| 14:56 | **XzCrimsonj9Nova8zX14**: Chihuahua (M), Leopard Cat (N), Nutcracker Squirrel (M) | **suzylovesroblox3**: Pupcake (M) |
-| 14:56 | **2ilxma**: Reindeer Dragon ×18 | **gufijj**: Pet Handler Pro Certificate |
-| 14:56 | **abrilxd244**: Dingo (NR), Raccoon (R) | **Kartofelina_RU**: Ride-A-Pet Potion |
-| 14:56 | **nnn_fjd**: Golden Penguin (NR) | **dawg1723**: Ride-A-Pet Potion ×6 |
-| 14:56 | **krovostokova**: Parrot (FR), Border Collie (FR), Munchkin Cat (FR), Spring Bunny Nose ×2, Spring Bunny Feet ×2, Fly-A-Pet Potion ×2 | **Lilia_5ks**: Owl (FR) |
-| 14:56 | **BunnyDaOnee**: Tilcayo | **za_rdd**: Copycat, Ride-A-Pet Potion ×2 |
+| 15:11 | **cutielavv**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Purple Heart Glasses | **iiSimplyYool**: Chihuahua (M) |
+| 15:11 | **PixiePawsTrade**: Chihuahua ×6 | **abrilxd244**: Ride-A-Pet Potion |
+| 15:11 | **kxrinavsp**: Ballet Swan (MR), Copycat | **m4txTo**: Goose (R) |
+| 15:11 | **amvggvaluesacc**: Ram (R), Giant Black Scarab, Red Crowned Crane | **sad_maxi12**: Lamb (R) |
+| 15:11 | **sarasg250**: Parrot (NFR), Fallow Deer | **Izzzz_RiRi4Life**: Siamese Cat (MFR), Fairy Bat Dragon (MFR) |
+| 15:11 | **Zukiemido_07**: Snowy Fox ×4 | **lttlstbunni**: Ride-A-Pet Potion |
+| 15:11 | **HUGEFanAkk**: Candyfloss Chick (FR) | **jagarelsa2007**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×12 |
+| 15:11 | **airryyx**: Jester Dragon (FR) | **juamihk**: Ride-A-Pet Potion ×5 |
+| 15:11 | **mavissx_0**: Golden Penguin (MFR), River Otter (M) | **ayeeeAva**: Binturong (MFR), Yeti (MFR) |
+| 15:11 | **mehnameiskawaii**: Rubber Ducky (M) | **inputw**: Snow Globe Box ×7 |
+| 15:11 | **5943s**: Crow (NFR), Cryptid (FR), Strawberry Shortcake Bat Dragon (FR) | **ggggxddddnh**: Diamond Butterfly (MFR) |
+| 15:11 | **elcob65**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×9 | **roykingoftheworld**: Octopus (MFR) |
+| 15:11 | **CL0VR0**: Red Dutch Guinea Pig | **flyor_Ronix**: Bunny Swirl, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 15:11 | **tarrace_house**: Fly-A-Pet Potion | **xItzBirdTamerx**: Lebkuchilla ×2 |
+| 15:11 | **alien_lol34**: Caelum Cervi, Fly-A-Pet Potion, Rain Boots, Ice Cream Cone Hat | **Aespafancy**: Border Collie (R) |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
