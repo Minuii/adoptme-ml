@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 22:01 UTC by the scrape workflow._
+_Updated 2026-12-30 22:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 22:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 94,685 | 2026-12-30T22:01 |
-| elve | 50 | 126,879 | 2026-12-30T22:01 |
+| amvgg | 50 | 95,032 | 2026-12-30T22:11 |
+| elve | 50 | 127,482 | 2026-12-30T22:10 |
 
-## AMVGG completed trades: 253,150 total
+## AMVGG completed trades: 253,208 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 5,026 |
+| 2026-12-30 | 5,084 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 22:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:01 | **loafactory**: Ice Cream Cone Hat | **galleta2015789**: Spring Bunny Hood |
-| 22:01 | **luyeiun**: Evil Unicorn (FR), Turtle (FR), Aurelicorn (MFR) | **jeffgamerbonito**: Frost Dragon (FR) |
-| 22:01 | **Horrible084**: Field Mouse | **cutterui1**: Ride-A-Pet Potion ×5 |
-| 22:01 | **caxarok_ponosik52**: Alley Cat ×2, Latte Kitsune (R), Lion Cub, Pet Handler Pro Certificate ×3, Fly-A-Pet Potion | **Diec19Nuevec**: Kangaroo (FR) |
-| 22:01 | **Valopraa01**: Aurelicorn, Kangaroo (FR), Fly-A-Pet Potion, Cuddly Candle (R) | **Diec19Nuevec**: Peppermint Penguin (FR) |
-| 22:01 | **XGhoul_SonX**: Snowy Cookie ×12 | **idkwhouaree222**: Ride-A-Pet Potion |
-| 22:01 | **fifi_kikie**: Albino Monkey (MFR) | **Lisfps123**: Rainbow Maker ×2 |
-| 22:01 | **fncywon**: Fly-A-Pet Potion | **pepapepa333**: Jeff's Nametag |
-| 22:01 | **Chuchubook19**: 2022 Birthday Party Hat ×2, Tiny Wings ×2, Ice Cream Cone Hat, Rain Boots, Propeller Hat, Copter Hat, Banana Hat | **By_millsjos**: Hot Doggo, Giant Anteater (FR), Frostbite Bear (R), Tri-horned Treehopper, Ring-Tailed Lemur, Goat, Nessie, Glacier Moth |
-| 22:01 | **sanihka42**: Holly Moth (M) ×4 | **Manugueta22b**: Ride-A-Pet Potion ×2 |
-| 22:01 | **Santan0chka**: Siamese Cat (NFR), Goose (R) ×2, Matcha Cat (R), Onza (N), Magic House Door, Long Ermine Sticker, Gingerbread Mansion | **Tal_Kazman**: Crow (FR) |
-| 22:01 | **tico0100**: Strawberry Tortle ×2, Dragonfruit Fox | **cjay_pogi**: Strawberry Hatchlings ×2 |
-| 22:01 | **Lem0n_org**: Ride-A-Pet Potion ×8 | **Colossious**: Strawberry Hatchlings |
-| 22:01 | **YunaFofis_Br**: Ride-A-Pet Potion ×2, Reindeer Dragon, Sneak Weasel (N), Marsh Plush, Caticorn Rattle | **irais1e**: Haetyphoon |
-| 22:01 | **Hi_YenLing**: Strawberry Shortcake Bat Dragon (FR) | **Karan_005005**: Candicorn (NFR) |
+| 22:11 | **Gabeygames12**: Owl (FR), Sugar Glider (FR), Albino Monkey (FR), Albino Monkey (R), Pig (FR) | **sleepy_s0ren**: Frost Dragon (FR) |
+| 22:11 | **heyy_123021**: Unicorn Horn, Berry Cool Cube | **littleeharpseals**: Panda (MFR), Pancake Stack, Pet Handler Pro Certificate |
+| 22:11 | **malaakin**: Pet Handler Pro Certificate | **just_atrollhere**: Reindeer Dragon ×18 |
+| 22:11 | **Siredkatty**: Wooly Rhino (R) | **llacrizotiekk**: Dragonfruit Fox (R) |
+| 22:11 | **gggpppgggppp1**: Hedgehog ×2, Lion | **em0ollie**: Crow |
+| 22:11 | **kittyzxiq**: Pet Handler Pro Certificate ×2 | **Tusk_xxd**: Pupcake (N), Gumball Caterpillar (M), Pain au Chat (N) |
+| 22:11 | **imsoprettygiirl**: Tilcayo, Spring Bunny Hood | **idontknowman981**: Pig |
+| 22:11 | **ksms0450**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **js8nsbux9**: Aussie Egg |
+| 22:11 | **Realunbothrd**: Cryptid (FR), Sugar Glider (FR), Aye Aye (M), Cattuccino | **liza25liza12**: Giant Panda |
+| 22:11 | **Nastia_14729**: Ride-A-Pet Potion | **roblox_user_7914262515**: Kitty Bat, Happy Duckling, Chihuahua |
+| 22:11 | **Nastia_14729**: Ride-A-Pet Potion, Fly-A-Pet Potion, Chihuahua | **jebh82ok**: Stray Cat Dragon (MR) |
+| 22:11 | **aliwcorn**: Flying Fairy | **justacute_girl26**: Snowshoe Hare ×3 |
+| 22:11 | **faye_22xo**: Kitty Bat (MFR), Purple Butterfly | **Remolacha_ypollo**: Aurelicorn (FR) |
+| 22:11 | **Brandy_Stargirl**: Blue Dog (MFR), Cryptid (NFR) | **palomitaKawaiXD**: Mini Pig (MFR) |
+| 22:11 | **mineko0i**: Diamond Mahi Mahi, Poodle, Muskrat, Donkey, Snowshoe Hare, Holly Moth, Hooray ×2, Ezo Flying Squirrel, Angelic Mistletroll ×2, Orca, Pomeranian | **Sartebonne**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
