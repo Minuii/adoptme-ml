@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 11:56 UTC by the scrape workflow._
+_Updated 2026-12-30 12:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 11:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 73,875 | 2026-12-30T11:56 |
-| elve | 50 | 96,763 | 2026-12-30T11:55 |
+| amvgg | 50 | 74,042 | 2026-12-30T12:01 |
+| elve | 50 | 96,829 | 2026-12-30T12:01 |
 
-## AMVGG completed trades: 250,381 total
+## AMVGG completed trades: 250,405 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 2,257 |
+| 2026-12-30 | 2,281 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 11:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:56 | **PARAZITKA14888**: Ride-A-Pet Potion ×2 | **svetap112233**: Fly-A-Pet Potion |
-| 11:56 | **OnlyMeOlia**: Fly-A-Pet Potion ×14 | **02_Hxl**: Turtle (R) |
-| 11:56 | **PARAZITKA14888**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Arctic Fox (R), Happy Duckling | **02_Hxl**: Crocodile (FR) |
-| 11:56 | **profein7**: Giraffe (FR), Elephant (NFR), Turtle (FR) | **littlshylover**: Frost Dragon (NFR) |
-| 11:56 | **nata565642**: Reindeer Dragon ×14 | **nvxdekma**: Ride-A-Pet Potion |
-| 11:56 | **littledebbiecakez**: Ladybug (N) | **molqrx**: Crystal Egg ×13 |
-| 11:56 | **nata565642**: Ride-A-Pet Potion | **ShinyRobinb5qv18**: Reindeer Dragon ×17 |
-| 11:56 | **rikialt_1234**: Lebkuchilla, Ginger Cat, Pomeranian | **nata565642**: Ride-A-Pet Potion |
-| 11:56 | **Fayba42123**: Golden Unicorn ×2 | **Amelia_loll22**: Lunar White Tiger (R) |
-| 11:56 | **uziizvt**: Rain Cloud Hat, Goose (R) | **lmria009**: Cabbit (FR), Unicorn Horn |
-| 11:56 | **RajaJawa0404**: Purrowl ×18 | **mewmew_mew12**: Fly-A-Pet Potion |
-| 11:56 | **PrincessA1496**: Ride-A-Pet Potion ×5 | **sprvinkle_xx**: Aussie Egg |
-| 11:56 | **hellomin0824**: Arctic Reindeer | **mewmew_mew12**: Aurelicorn ×7 |
-| 11:56 | **kich1qu**: Ice Wolf (N) | **MapleLull**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 11:56 | **Koshka_Alinka8**: Ride-A-Pet Potion | **Inaistcool234**: Vanilla Penguin |
+| 12:01 | **jagarelsa2007**: Vanilla Penguin | **Koshka_Alinka8**: Ride-A-Pet Potion |
+| 12:01 | **Elfwomen246**: Arctic Fox (R), Pig (FR), Ride-A-Pet Potion ×2 | **Maria_lutskia**: Arctic Fox, Munchkin Cat, Fly-A-Pet Potion |
+| 12:01 | **RajaJawa0404**: Pet Handler Pro Certificate | **K1MM007**: Ride-A-Pet Potion ×2 |
+| 12:01 | **TaehoKoken04**: Ride-A-Pet Potion ×4 | **PURPLEYOONJI**: Arctic Dusk Dragon (FR) |
+| 12:01 | **mgjgmwg**: Goose (R), Sugar Glider (R), Pig (FR) | **ksu2012089**: Chocolate Chip Bat Dragon (NFR) |
+| 12:01 | **Venochka08**: Ride-A-Pet Potion, Zombie Chick (N) | **oh_eql**: Three Blind Mice (NR), 2021 Uplift Butterfly (R) |
+| 12:01 | **Coolbrandon101111**: Chocolate Dutch Guinea Pig, Black Springer Spaniel | **Broad_LOVE**: Fly-A-Pet Potion |
+| 12:01 | **ROLcBkdf**: Peppermint Penguin (FR) | **Vip47159**: Aurelicorn ×3, Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 12:01 | **ii_q0wtn**: Abyssinian Cat, Dilophosaurus, Merhorse, Pterodactyl, Rabbit, Thunderfisher, Water Opossum, Woolly Mammoth, Bolt, Caramelgeist, Frogspawn, Glyptodon, Kirin, Mole, Rattlesnake, Red Cardinal, Triceratops, Classic Teapot | **Prghrdj**: Ride-A-Pet Potion |
+| 12:01 | **Robinesmino**: Angelic Mistletroll (N) ×9 | **Sleepy_Sonya112**: Fly-A-Pet Potion |
+| 12:01 | **reeettettft**: Kangaroo (FR), Amethyst Penguin (R) | **treydagoy77**: Strawberry Shortcake Bat Dragon (FR) ×2 |
+| 12:01 | **000200ABELLA**: Balloon Unicorn (NFR), Bush Elephant (NFR), Peppermint Penguin (NFR), Cow (NFR), Dango Penguins (MFR), Unicorn Horn | **expwergo**: Cryptid (MFR) |
+| 12:01 | **ii_q0wtn**: Abyssinian Cat, Boohoo, Dilophosaurus, Ghost Wolf, Indian Leopard, Marabou Stork, Merhorse, Oryx, Pterodactyl, Rabbit, Rat, Red Fox, Seahorse, Thunderfisher, Water Opossum, Woodpecker, Glyptodon Ducky, Wren | **tyiekx10**: Ride-A-Pet Potion |
+| 12:01 | **winwivi**: Werewolf, Gemstone Egg | **Pegasus16gamer**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×7 |
+| 12:01 | **rikialt_1234**: Cow (R), Ride-A-Pet Potion, Pro Ghost Blaster, Sour Glider | **winwivi**: Cow (FR) |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
