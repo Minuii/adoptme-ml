@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 04:01 UTC by the scrape workflow._
+_Updated 2026-12-30 04:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 04:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 58,096 | 2026-12-30T04:01 |
-| elve | 50 | 72,693 | 2026-12-30T04:01 |
+| amvgg | 50 | 58,436 | 2026-12-30T04:11 |
+| elve | 50 | 73,387 | 2026-12-30T04:10 |
 
-## AMVGG completed trades: 248,937 total
+## AMVGG completed trades: 248,959 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 813 |
+| 2026-12-30 | 835 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 04:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:01 | **rabbit0910114**: Reindeer Dragon | **jordiyordi**: Gemstone Egg |
-| 04:01 | **April_AnimeFan**: Blazing Lion | **supercoolfiend**: Cryptid (FR) |
-| 04:01 | **killirwYo**: Chocolate Chip Bat Dragon (FR), Vanilla Penguin, Unicorn (R), Ride-A-Pet Potion | **LudaHaZabiv**: Alpaca |
-| 04:01 | **wtsXJulzZzX**: Ride-A-Pet Potion | **Po_1ka**: Catte ×2 |
-| 04:01 | **kwonosuu**: Albino Monkey (FR), Crocodile (FR), Spring Bunny Hood | **sos666653**: Cow (FR) |
-| 04:01 | **Cammyitz**: Blazing Lion (FR), Chocolate Chip Bat Dragon (NFR), 2022 Birthday Party Hat | **Cinnabunni23**: Cryptid (NFR) |
-| 03:56 | **shevqn**: Canadian Goose (MR) | **cii7z**: Mr. Whiskerpips (MFR) |
-| 03:56 | **Vxnicxe**: Pig (FR) | **Ddwkfmr**: Aurelicorn, Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 03:56 | **abscbngma123456**: Ezo Flying Squirrel ×18 | **RecomplyTaker**: Ride-A-Pet Potion |
-| 03:56 | **Jemmajustslayy**: Fly-A-Pet Potion, S'mores Raccoon, Pet Handler Pro Certificate, Ride-A-Pet Potion ×10 | **Kawaii_Toga900**: Moon Rabbit (MFR) |
-| 03:56 | **madmadsunset34555**: Lebkuchilla | **shinukazum2**: Crystal Egg ×18 |
-| 03:56 | **TheGamerNoob555Xd**: Sugar Glider (NFR), Ice Cream Cone Hat | **Imatellya1**: Cryptid (R), Water Moon Bear (M), Water Opossum (N) |
-| 03:56 | **nctmidz**: Giraffe (FR), German Shepherd (MFR), Unicorn (MFR), Unicorn (NFR) ×3, Dalmatian (FR), Cabbit (FR), Siamese Cat (FR) | **unirkx**: Shadow Dragon (FR) |
-| 03:56 | **depoxxxx0**: Giraffe (FR) | **p0fflyb0n**: Frost Dragon (FR), Dalmatian (R), Sugar Glider (R), Pink Cat (R) |
-| 03:56 | **lovezgerthy**: Wolf (N) | **Safari_Slushie**: Tiny Whiskerpips ×8 |
+| 04:06 | **Mouse702**: Frost Dragon (FR), Turtle (FR) | **shindti**: Parrot (NFR) |
+| 04:06 | **jamescomeros16**: Candicorn (R), Chocolate Dutch Guinea Pig, Fly-A-Pet Potion | **xIDawn_WoodsIx**: Aurelicorn ×3 |
+| 04:06 | **atracttion**: Cabbit (MFR), Alpaca (MFR) | **alittlerandomthing**: Bat Dragon (FR) |
+| 04:06 | **euprism**: Reindeer Dragon | **jordiyordi**: Gemstone Egg |
+| 04:06 | **ShxlyyXR**: Milk Choccybunny ×18 | **imfriedyesfriedlol**: Ride-A-Pet Potion |
+| 04:06 | **ddahhyuunn**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **personadel20011**: Unicorn (NFR) |
+| 04:06 | **zlerxr2ndAccount**: Toaster Hat, Arctic Fox | **dearlyhenry**: Rain Cloud Hat |
+| 04:06 | **ripindra350**: Aurelicorn ×2, Phoenix (NR), Ride-A-Pet Potion ×3 | **RottenHails**: Turtle (FR) |
+| 04:06 | **ProLegendsOfficial**: Strawberry Shortcake Bat Dragon (NFR), Aurelicorn, Fly-A-Pet Potion | **Zage_16**: Turtle (FR) ×4, Pig |
+| 04:06 | **Kota_soka**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **piripitiflautica2309**: Pig (FR) |
+| 04:06 | **Gl1ch3d_St4r**: Black Hightops, Human Feet Shoes | **Meke_LonelyPerson**: Eaten Donut |
+| 04:06 | **abscbngma123456**: Ezo Flying Squirrel ×18 | **Luc4r14141**: Ride-A-Pet Potion |
+| 04:06 | **Werdo_xxX**: Siamese Cat (MFR) | **HE4RTS_4CECE**: Strawberry Hatchlings (MFR), Pancake Stack, Moon Rabbit (MFR), Tiny Wings |
+| 04:06 | **llacrizotiekk**: Fairy Bat Dragon (FR), Aurelicorn (R), Strawberry Hatchlings (F), Ride-A-Pet Potion | **dalunciomaicra**: Strawberry Shortcake Bat Dragon (FR) |
+| 04:06 | **Gloowboo**: Ezo Flying Squirrel ×4, Kakapo (N), Snow Puma (N), Jiggly Jerboa (N), Ms. Muffet ×8 | **me0owyysz**: Happy Duckling |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
