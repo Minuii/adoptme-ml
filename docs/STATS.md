@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 03:01 UTC by the scrape workflow._
+_Updated 2026-12-30 03:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 03:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 56,063 | 2026-12-30T03:01 |
-| elve | 50 | 69,435 | 2026-12-30T03:01 |
+| amvgg | 50 | 56,424 | 2026-12-30T03:11 |
+| elve | 50 | 70,370 | 2026-12-30T03:10 |
 
-## AMVGG completed trades: 248,736 total
+## AMVGG completed trades: 248,812 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 612 |
+| 2026-12-30 | 688 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 03:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:56 | **qxciine**: Flamingo (R) | **rayofsunsean**: Kangaroo (FR) |
-| 02:56 | **rainbowd0II**: Aurelicorn | **branquinha_1817**: Tilcayo |
-| 02:56 | **rayofsunsean**: Turtle (FR), Ride-A-Pet Potion ×3 | **Naja_0055**: Shark Puppy, Elephant (R) |
-| 02:56 | **rayofsunsean**: Shadow Dragon (FR), Spring Bunny Hood ×2 | **podotrain**: Cabbit (MFR), Owl |
-| 02:56 | **michu23angmk**: Ride-A-Pet Potion ×8, Cracked Egg | **BreadPlayz20**: Strawberry Hatchlings |
-| 02:56 | **Noob_saber000**: Hedgehog (MFR), Mini Pig (MFR), Albino Monkey (MFR), Arctic Reindeer (FR), Snow Monkey (MFR), Strawberry Hatchlings (N), 2022 Birthday Party Hat ×2 | **kdkejwjsjd**: Owl (MFR) |
-| 02:56 | **Chuyaria3**: Cryptid (FR), Flaming Fox (MFR), Goose (R), Banana Hat | **robloxnaomi3**: Balloon Unicorn (FR), Lebkuchilla (MR) |
-| 02:56 | **HITMANH2WO**: Snowy Fox ×4 | **S0DAxxP0P**: Pet Handler Pro Certificate |
-| 02:56 | **DuckyMuffinz**: Mistletoe Mimic Dust | **c_ischeese**: Retired Egg ×18 |
-| 02:56 | **WeAreTheStars_3**: Fairytale Egg ×18 | **Serena10665**: Blue Cat Ear Headphones |
-| 02:56 | **Brooklyn13177**: Siamese Cat (NFR) | **PugpunterZev**: Ram (MFR), Harp Seal (MR), Ride-A-Pet Potion, Tiny Wings |
-| 02:56 | **Dazzling_hazel**: Lebkuchilla ×5, Raccoon ×2 | **angelbunis**: Sweetheart Rat (MR) |
-| 02:56 | **Maty575ayk**: Aurelicorn (R) | **KaiSevyn**: Ride-A-Pet Potion ×10 |
-| 02:56 | **Koshka_Alinka8**: Fly-A-Pet Potion | **lzxsre**: Frog, Toasty Red Panda ×3, Pudding Cat ×2, Snowy Mammoth |
-| 02:56 | **aideimplesiona**: Zombie Wolf (NR), Kaijunior (M), Cerberus (R), Chihuahua (N), Bready Necklace, 2D Kitty, Magic House Door, Rainbow Trout (M) | **Lil1chka1**: Strawberry Hatchlings (R), Winged Horse (NFR) |
+| 03:11 | **Abii_flower**: Ride-A-Pet Potion | **Sofem319**: Shoebill (N), Water Opossum (N), Winter Fawn (N), Samoyed (N) |
+| 03:11 | **KatsuTatsuya**: Diamond Amazon (NR), Candicorn (FR), Cow (FR), Siamese Cat, Fly-A-Pet Potion, Ride-A-Pet Potion, Crow (FR), Lion (R), Pet Handler Pro Certificate | **qpicni**: Frost Dragon (FR) |
+| 03:11 | **iiCuque**: Ride-A-Pet Potion ×2 | **tomioka_giyuv1**: Easter Bunny (M) |
+| 03:11 | **just_atrollhere**: Crystal Egg ×18 | **QuickAvery123**: Ride-A-Pet Potion |
+| 03:11 | **YAMAT0_00**: Unicorn (NR), Unicorn (N) ×3, Dragonfruit Fox | **wrreyyp**: Strawberry Hatchlings ×2 |
+| 03:11 | **Xxstraw_berryxXfan**: Candicorn (FR), Pet Handler Pro Certificate, Ride-A-Pet Potion ×6 | **xaviel_8**: Siamese Cat |
+| 03:11 | **cyberccr**: Candicorn (R), Arctic Fox (FR) | **rip_indra12345678912**: Siamese Cat (FR) |
+| 03:11 | **issyandcutefoxwold**: Chocolate Dutch Guinea Pig (MR) | **evilcatsgomeow**: Zombie Wolf (MR) |
+| 03:11 | **Azamiscrt**: Angelic Mistletroll (N) ×4 | **Ethan14ee0**: Ride-A-Pet Potion |
+| 03:11 | **Ush_8044**: Tiny Wings, Spring Bunny Hood, Jester Dragon (FR), Alley Cat (FR), Nessie (R), Fallow Deer (R), Ride-A-Pet Potion | **DakotaInLA**: Chocolate Dutch Guinea Pig (M), Snowball Pet (MR) |
+| 03:11 | **DakotaInLA**: Queen Bee (NFR), Fallow Deer (R) | **Paipapaprapaa**: Werewolf (FR) |
+| 03:11 | **ilove_amvgg**: Tuxedo Cat | **maarcos2020**: Amethyst Skies Mega Neon Paint |
+| 03:11 | **mochiloV7**: Werewolf (FR), Halloween Black Axe Guitar Accessory, Amethyst Skies Mega Neon Paint, Crystal Egg | **maarcos2020**: Grim Dragon (FR) |
+| 03:11 | **jeangot19**: Crystal Egg ×18 | **juan66670**: Ride-A-Pet Potion |
+| 03:11 | **kxtrennn**: Cabbit (FR), Winged Tiger (FR) | **flora_Love8**: Turtle (NFR) |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
