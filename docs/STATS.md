@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 01:26 UTC by the scrape workflow._
+_Updated 2026-12-30 01:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 01:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 52,589 | 2026-12-30T01:25 |
-| elve | 50 | 64,216 | 2026-12-30T01:25 |
+| amvgg | 50 | 52,777 | 2026-12-30T01:31 |
+| elve | 50 | 64,285 | 2026-12-30T01:31 |
 
-## AMVGG completed trades: 248,441 total
+## AMVGG completed trades: 248,444 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 317 |
+| 2026-12-30 | 320 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,6 +39,9 @@ _Updated 2026-12-30 01:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:31 | **SunsetNightFires**: Ice Cream Cone Hat, Spring Bunny Feet, Ride-A-Pet Potion ×2, Majestic Pony, Harp Seal ×2, Unicorn | **chuuyahearts**: Rain Cloud Hat |
+| 01:31 | **its_ShielaOmgCoOL**: Frost Dragon (FR), Haetae (FR) | **gioplayz_rbx7**: Giraffe (FR) |
+| 01:31 | **its_ShielaOmgCoOL**: Reindeer | **Takeitraw2**: Fly-A-Pet Potion |
 | 01:25 | **vv1ryy**: Giraffe (R), Giant Panda, African Wild Dog (FR), Rainbow Maker, 2022 Birthday Party Hat, 2022 Birthday Party Horn, Munchkin Cat (NR) | **millys1uv**: Bat Dragon (FR) |
 | 01:25 | **iupegalera**: Bat, Toy Monkey, Australian Kelpie ×2, Emu, Koala, Crystal Egg, Bandicoot, Endangered Egg ×3, Fairytale Egg ×3, Aztec Egg ×2 | **superk51103**: Ride-A-Pet Potion ×2 |
 | 01:25 | **Solcher_Ship**: Pupcicle (MR) | **Coconut_playz1010**: Tarsier (M) |
@@ -51,9 +54,6 @@ _Updated 2026-12-30 01:26 UTC by the scrape workflow._
 | 01:25 | **mazinbeast**: Arctic Dusk Dragon (MFR) | **0MGLOVEY**:  |
 | 01:25 | **Web_miah100**: Strawberry Shortcake Bat Dragon (FR), Hot Doggo (FR) | **VEESW0RLD**: Hedgehog (FR), Tan Chow-Chow (MFR), Santa Hat, Pet Handler Pro Certificate |
 | 01:25 | **bxjfbxhfnfb4**: Parrot (FR) | **Frenchfries123356**: Giant Panda (FR), Border Collie (R), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 01:25 | **Gamerqueen1255**: Hooray ×16 | **DakotaInLA**: Spring Bunny Hood |
-| 01:25 | **histroniaa**: Pain au Chat (N) | **ketikvin55**: Lebkuchilla |
-| 01:25 | **sugardollzs**: Crystal Egg ×18 | **QuickAvery123**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
