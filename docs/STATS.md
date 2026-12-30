@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 22:46 UTC by the scrape workflow._
+_Updated 2026-12-30 22:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 22:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 96,229 | 2026-12-30T22:45 |
-| elve | 50 | 129,075 | 2026-12-30T22:46 |
+| amvgg | 50 | 96,609 | 2026-12-30T22:56 |
+| elve | 50 | 129,816 | 2026-12-30T22:55 |
 
-## AMVGG completed trades: 253,359 total
+## AMVGG completed trades: 253,390 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 5,235 |
+| 2026-12-30 | 5,266 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 22:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:45 | **yuni89**: Ride-A-Pet Potion | **H34RTSF0R_J3NTRY**: Snowy Fox ×5 |
-| 22:45 | **Valopraa302**: Chicken (R) | **Dianatorgoo**: Fly-A-Pet Potion |
-| 22:45 | **Valopraa302**: Llama | **Dianatorgoo**: Fly-A-Pet Potion |
-| 22:45 | **Gumbalots**: Cheetah (NR), Ring-Tailed Lemur (NR), Majestic Pony (NFR), King Bee (NR), Fleur De Ice (NR) | **Tone_ton2**: Bush Elephant (NFR) |
-| 22:45 | **barrackpalinka1**: Firefly (MFR), Robo Dog (MFR) | **AshNeedsTheHolyWater**: Lavender Dragon (MFR) |
-| 22:45 | **ErikaLa_Proxd**: Aurelicorn (FR) | **HoppyRabbity**: Lebkuchilla (N), Christmas Pudding Pup, Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 22:45 | **Ballparkrange**: Buffalo (MFR) | **mateo204133**: Ride-A-Pet Potion |
-| 22:45 | **BCOOLECAT11**: Bush Elephant (MFR) | **PrincessArellia**: Evil Unicorn (NFR), Polar Bear, Ride-A-Pet Potion |
-| 22:45 | **Kimsxker**: Fairy Bat Dragon (FR), Ride-A-Pet Potion | **Ellaplayz91206**: Honey Badger (N) |
-| 22:45 | **Gluminnn**: Arctic Fox (FR) | **putridiecro**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6 |
-| 22:45 | **rexy_7830**: Angel Wings, Copycat, Fly-A-Pet Potion, Ride-A-Pet Potion | **minchik1n**: Cow (FR) |
-| 22:45 | **Fantasticgameyy**: Balloon Unicorn (FR), Tiny Wings | **JenPlaysBS**: Siamese Cat (MFR) |
-| 22:45 | **kiruuz0**: Giraffe (FR), Turtle (FR) ×2, Turtle (R), Pig (R) | **maxwertaq**: Owl (NFR) |
-| 22:45 | **GrindAccount_N1**: Orchid Butterfly (R), Orchid Butterfly, Diamond Butterfly (FR), Unicorn Backpack | **C2pid1xx**: Balloon Unicorn (FR) |
-| 22:45 | **obviixcerys**: Nessie (FR) | **OlsbySkog_314**: Snowy Fox ×18 |
+| 22:51 | **gggpppgggppp1**: Ranger Beaver (M) | **Luna_Loud096**: Ride-A-Pet Potion ×9 |
+| 22:51 | **manucraftyt01tina**: Mini Pig (N), Arctic Fox (R) ×2, Pig, Purple Butterfly | **mushroomsaremyfav2**: Giant Panda (FR) |
+| 22:51 | **Egor114812**: Ride-A-Pet Potion | **Swech_Viksisvi**: Alicorn, Huntsman Robin |
+| 22:51 | **GrindAccount_N1**: Aurora Fox (MFR), Slime (MFR) | **sgHappiness1238**: Sakura Spirit (MFR) |
+| 22:51 | **Jemmajustslayy**: Pet Handler Pro Certificate | **frxstedhoney**: Ride-A-Pet Potion ×2 |
+| 22:51 | **AriSuperGirl2021**: Dalmatian (FR), Chocolate Chip Bat Dragon (FR) | **Bugged_Buggy**: Chocolate Chip Bat Dragon (NFR) |
+| 22:51 | **Straawb3rr_y**: 2D Doggy | **malika_bubba1**: Ride-A-Pet Potion |
+| 22:51 | **67denalialt**: Aurelicorn (NFR), Strawberry Hatchlings (FR), Strawberry Hatchlings | **Osaldo4510**: Turtle (NFR) |
+| 22:51 | **Chuchubook19**: Sheeeeep (NFR), Hare (NR), Pancake Stack | **cuentasvacas4**: Shark Puppy (FR), Shark Puppy (R), Sheeeeep (FR) |
+| 22:51 | **p1xZ0n**: Crow (NFR), Turtle (NFR), Fly-A-Pet Potion ×4 | **mimoiroblox1**: Giraffe (FR) |
+| 22:51 | **Amojiio_5**: Irish Water Spaniel | **Itz_Labyrinth**: Sushi Penguin (NFR), Snowshoe Hare (M), Mighty Haetyphoon Animated Sticker |
+| 22:51 | **kr74289**: Shadow Dragon (NFR), Bat Dragon (FR), Frost Dragon (FR), Cabbit (MFR), Siamese Cat | **Adoptme_Trading2027**: Shadow Dragon (MFR) |
+| 22:51 | **hvesser11**: Shadow Dragon Ducky (N), Inmate Capuchin Monkey (N), Firefly (R), Cattuccino (N), Scarecrow Horse (N), Thorny Devil (N), Criosphinx, Yellow-Lipped Sea Krait (N), Ice Cube (N), Primal Kaijunior, Snowshoe Hare (N) ×2, Golden Griffin | **Sukuna_14330**: Husky (NR) |
+| 22:51 | **thankosbigbang**: Unicorn Horn ×3, Rain Cloud Hat, Tiny Wings | **oumwii**: Christmas Pudding Pup (MFR), Latte Kitsune (MFR) |
+| 22:51 | **Baran0danadoptme**: Ice Cream Cone Hat | **bwunnifection**: Harp Seal (N), Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
