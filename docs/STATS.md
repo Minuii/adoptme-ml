@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 07:41 UTC by the scrape workflow._
+_Updated 2026-12-30 07:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 07:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 65,530 | 2026-12-30T07:41 |
-| elve | 50 | 84,558 | 2026-12-30T07:40 |
+| amvgg | 50 | 65,693 | 2026-12-30T07:45 |
+| elve | 50 | 84,614 | 2026-12-30T07:46 |
 
-## AMVGG completed trades: 249,604 total
+## AMVGG completed trades: 249,613 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 1,480 |
+| 2026-12-30 | 1,489 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 07:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:45 | **Say0ri_oo**: Copycat | **hhrtfeltt**: Fly-A-Pet Potion ×3 |
+| 07:45 | **qwxlied**: Strawberry Hatchlings (NFR), Frost Fury (R), Ride-A-Pet Potion | **rainthatxx**: Alpaca (R) |
+| 07:45 | **Home_Dome20**: Turtle (FR) | **dearlyhenry**: Unicorn Horn, Fly-A-Pet Potion |
+| 07:45 | **digitalcatgrl**: Angelic Mistletroll (M), Ezo Flying Squirrel (M), Lebkuchilla | **SunfIower_playz**: Ride-A-Pet Potion ×4 |
+| 07:45 | **elcob65**: Fly-A-Pet Potion, Ride-A-Pet Potion | **bisogoj**: Stingray (MFR) |
+| 07:45 | **CAXAPOK_bvd**: Hyena, Ride-A-Pet Potion ×2 | **csg8r**: Phantom Dragon (FR) |
+| 07:45 | **n34ri4hd4n311e**: Ride-A-Pet Potion | **abrilxd244**: Sushi Penguin |
+| 07:45 | **vrtualreaper**: Ride-A-Pet Potion, Snowball Pet (R), Snowball Pet ×3, Royal Palace Spaniel (R) | **Ezzasway9**: Space Fleet House |
+| 07:45 | **personal_stalker69**: Flamingo (FR), Seahorse (MFR), Ride-A-Pet Potion, Royal Fairytale Egg | **miraahuntrix**: Turtle (FR) |
 | 07:41 | **ErikaLa_Proxd**: Aurelicorn ×3 | **roykingoftheworld**: Kangaroo (FR), Dango Penguins (NFR), Fly-A-Pet Potion |
 | 07:41 | **TYTkuza23**: Evil Unicorn (FR), Ride-A-Pet Potion ×4 | **camiilita_7w7**: Turtle (FR) ×4 |
 | 07:41 | **neonbat0_0**: Toasty Red Panda (NFR) | **0MGN4SX**: Ride-A-Pet Potion, Fly-A-Pet Potion |
 | 07:41 | **Charlottesstxr**: Ballet Swan | **0MGN4SX**: Ride-A-Pet Potion ×2 |
 | 07:41 | **Cat503180**: Evil Unicorn (FR), Kangaroo (FR) ×4, Turtle (FR), Siamese Cat (R), Cow, Crocodile | **RavenupLightc1268**: Frost Dragon (FR) |
 | 07:41 | **Flower_Power8706**: Diamond Hamster | **Syrinice_Playz**: Ride-A-Pet Potion ×2 |
-| 07:41 | **naizr_8**: Siamese Cat (NR) | **XxxDonut_queenxxX100**: Peppermint Penguin (FR), Siamese Cat |
-| 07:41 | **ukekieran**: Pig | **jamescomeros16**: Aurelicorn, Ride-A-Pet Potion ×2 |
-| 07:41 | **jamescomeros16**: Aurelicorn ×2 | **roykingoftheworld**: Kangaroo |
-| 07:41 | **Cristal2792**: Ride-A-Pet Potion | **Mira_12398rah**: Prismatic Butterfly (R) |
-| 07:41 | **zpro_jumpeur**: Holly Moth (M) ×15 | **Meke_LonelyPerson**: Aurelicorn |
-| 07:41 | **deathhrosee**: Goose (FR), Fly-A-Pet Potion | **benjikza**: 2022 Birthday Party Hat ×2 |
-| 07:41 | **Blaze_SavageYT**: Angus Calf (MR) | **Sleepy_Sonya112**: Fly-A-Pet Potion |
-| 07:41 | **ikeumw**: Panda (R), Wolpertinger (R), Chanekeh (F), Mexican Wolf (M), Angelic Mistletroll (MR) | **Sleepy_Sonya112**: Ride-A-Pet Potion ×4 |
-| 07:41 | **Imbalacka**: Aurelicorn | **strawberrycornettos**: Strawberry Hatchlings, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
