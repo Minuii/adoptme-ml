@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 08:31 UTC by the scrape workflow._
+_Updated 2026-12-30 08:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 08:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 67,138 | 2026-12-30T08:31 |
-| elve | 50 | 86,902 | 2026-12-30T08:31 |
+| amvgg | 50 | 67,509 | 2026-12-30T08:41 |
+| elve | 50 | 87,632 | 2026-12-30T08:40 |
 
-## AMVGG completed trades: 249,718 total
+## AMVGG completed trades: 249,751 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 1,594 |
+| 2026-12-30 | 1,627 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 08:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:31 | **Licowera**: Crocodile (R) | **Koshechka_8279**: Arctic Fox (FR), Fly-A-Pet Potion ×2 |
-| 08:31 | **RA6GAMER**: Burger Bear | **Belen7267**: Catte |
-| 08:31 | **nnoixz**: Snowy Fox ×13 | **Belen7267**: Ride-A-Pet Potion ×3 |
-| 08:31 | **Abilka_lololoshka2**: Siamese Cat (N) | **nightsindec**: Dalmatian (FR) |
-| 08:31 | **addmysecondaccount**: Fairytale Egg ×18 | **Komoboko_8**: Retired Egg ×18 |
-| 08:31 | **lovelydove480**: Peppermint Penguin (FR), Albino Monkey (FR) | **xiomara06279**: Arctic Reindeer (FR) |
-| 08:31 | **Fish_Fish148i8**: Lion Cub (NFR), Pupcicle (M), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2, Ocelot (M) ×3 | **Diec19Nuevec**: Strawberry Shortcake Bat Dragon (FR) |
-| 08:31 | **jagarelsa2007**: Golden Rat, Hawk ×2 | **XzMonolds**: Fly-A-Pet Potion |
-| 08:31 | **anbospt1234**: Cotton Candy Hat, Butter Knife, Unfortunate Eyelashes | **Lovie_bubbie**: Ride-A-Pet Potion ×2 |
-| 08:31 | **retrywe24**: Bubblegeist (N) ×2 | **Kitty_1b**: Fly-A-Pet Potion |
-| 08:31 | **Doshi_Wtapkax**: Spring Bunny Feet | **Lovie_bubbie**: Pupcake ×3 |
-| 08:31 | **yulilovessprite**: Sea Turtle (MR), Frostbite Cub (M), Preppy Capuchin Monkey (MR), Clementine Owl (MR), Hamster (NR) | **08catman07**: Giant Gold Scarab (NFR) |
-| 08:31 | **restfulll0ve**: Arctic Fox (FR) | **putridiecro**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
-| 08:26 | **pesnyaups9**: Owl (FR), Sugar Glider (R), Hedgehog (R), Kangaroo (FR) ×2, Candicorn (FR), Elephant (FR) | **ulxtraviolence**: Giraffe (FR) |
-| 08:26 | **RajaJawa0404**: Fly-A-Pet Potion ×13 | **XzMonolds**: Pet Handler Pro Certificate ×13 |
+| 08:41 | **lkmsdfw**: Kangaroo (R) | **PARAZITKA14888**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×10 |
+| 08:41 | **jagarelsa2007**: Shark | **syzreenn**: Ride-A-Pet Potion |
+| 08:41 | **xyudrocher666**: Bat Dragon (FR) | **vika000rrr**: Frost Dragon (FR), Owl (FR), Cryptid (FR), Giant Panda (R), Hot Doggo, Ride-A-Pet Potion ×8, Fly-A-Pet Potion ×2 |
+| 08:41 | **Sharkpuppytofrost**: Fly-A-Pet Potion ×10 | **Savkin123n**: Ride-A-Pet Potion ×18 |
+| 08:41 | **shotvzn**: Tortoiseshell Guinea Pig, Frost Fury (FR), Elephant (FR) | **Baconkingonlyx_x2**: Mermicorn (FR) |
+| 08:41 | **katniss_drawing**: Chocolate Dutch Guinea Pig ×2 | **ugl4st3phan**: Fly-A-Pet Potion |
+| 08:41 | **itspartytime097**: Angelic Mistletroll ×16 | **huyichan9130**: Ride-A-Pet Potion |
+| 08:36 | **bbbbbbbbbbbbbbiuu**: Frost Dragon (FR), Halo, Spring Bunny Feet | **caandynecklaces**: Goose (MFR) |
+| 08:36 | **08catman07**: Peppermint Penguin (R), Ride-A-Pet Potion | **aiaauka_00**: Albino Monkey (R), Albino Monkey |
+| 08:36 | **Stxrrynight0303**: Fly-A-Pet Potion ×2 | **airiska_iriska3**: Chameleon, Blue Boohoo Mega Neon Paint, Pink Butterfly Wings, Snowy Cookie, Bubblegeist (N), Candy Cane (Pet Wear), Paint Sealer ×2, Christmas Spirit, Pupcicle, Candy Cane Wings |
+| 08:36 | **CloudAMs**: Reindeer Dragon ×16 | **Noob12368f**: Ride-A-Pet Potion |
+| 08:36 | **Eden_Rose2011**: Ride-A-Pet Potion, Cracked Egg | **Noob12368f**: Lebkuchilla |
+| 08:36 | **FedoraQuins**: Retired Egg ×18 | **AAdopt_me1213**: Ride-A-Pet Potion |
+| 08:36 | **Ajbojoapple**: Goose (R), Turtle (FR), Rainbow Maker, 2022 Birthday Cupcake Shoes | **uziizvt**: Parrot (FR) |
+| 08:36 | **CEMEH_HOCKOB**: Cactus Friend (N), Goldhorn (NR), Ride-A-Pet Potion | **Hanabi_GaminY2**: Aurelicorn |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
