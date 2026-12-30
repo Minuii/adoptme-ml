@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 22:26 UTC by the scrape workflow._
+_Updated 2026-12-30 22:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 22:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 95,548 | 2026-12-30T22:26 |
-| elve | 50 | 128,240 | 2026-12-30T22:25 |
+| amvgg | 50 | 95,728 | 2026-12-30T22:31 |
+| elve | 50 | 128,316 | 2026-12-30T22:31 |
 
-## AMVGG completed trades: 253,268 total
+## AMVGG completed trades: 253,276 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 5,144 |
+| 2026-12-30 | 5,152 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,6 +39,14 @@ _Updated 2026-12-30 22:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:31 | **vitorZzica**: Candicorn (NFR), Ride-A-Pet Potion | **calzondeawa**: Strawberry Shortcake Bat Dragon (FR) |
+| 22:31 | **Xxdiamondsea**: Cabbit (FR), Water Rabbit (MR), Burger Bear (M), Kangaroo (NFR), Nessie, Ride-A-Pet Potion ×2 | **Xxskibidy67**: Cabbit (NFR) |
+| 22:31 | **6EJIO4KA10**: Cryptid (FR), Strawberry Hatchlings (NFR), Pig (FR), Kangaroo (FR), Halloween White Ghost Dragon (R) | **Xxskibidy67**: Parrot (FR) |
+| 22:31 | **impsycho1234im**: Aurelicorn (N), Chocolate Dutch Guinea Pig (N) | **Bacon_Pro019287**: Cow (FR) |
+| 22:31 | **selestuaLudenberg**: Thunderfisher (N), Little Lamb (N), Fennec Fox (N), Black Tiger (N), Ms. Muffet (M), Zebra (N) | **KATIE_30566**: Ride-A-Pet Potion |
+| 22:31 | **fall_bean1**: Turtle (R), Ring-Tailed Lemur, Red Dutch Guinea Pig, Unicorn (N), Lava Dragon (FR), Ride-A-Pet Potion | **Addmyaccount16**: Cabbit (FR) |
+| 22:31 | **ChinamiLun**: Retired Egg ×18 | **frikeyenjoyer**: Crystal Egg ×5 |
+| 22:31 | **AlinaAW16**: Pet Handler Pro Certificate ×5, Ride-A-Pet Potion ×4 | **dogto_shadow16**:  |
 | 22:21 | **adoptmetrades2626**: Rose Dragon (MFR), Majestic Pony (MFR), Halo | **RBstela**: Emperor Gorilla (MFR) |
 | 22:21 | **Godzishin030**: Tortuga de la Isla (NFR) | **Layla_defr123**: Fairy Bat Dragon (FR) |
 | 22:21 | **jzmeenkathebben**: Siamese Cat (R) | **Mexicoisthebest64**: Border Collie, Munchkin Cat |
@@ -46,14 +54,6 @@ _Updated 2026-12-30 22:26 UTC by the scrape workflow._
 | 22:21 | **aloneinthought**: Kangaroo (R), Kiwi Kiwi, Bunny Swirl | **yuni89**: Copycat (NR) |
 | 22:21 | **XxBalcombexX**: Cozy Cabin | **Roblox97909786**: Dango Penguins (NR), Stray Cat Dragon (N), Gemstone Egg ×2, Pet Handler Pro Certificate |
 | 22:21 | **xTrxstedCodee**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×10 | **Kayla_frog45**: Fairy Bat Dragon (FR) |
-| 22:21 | **alisawwou**: Candicorn, Albino Monkey (R), Tree Kangaroo (NR), Pig (FR), Kangaroo (R), Ride-A-Pet Potion | **meowmeow15419**: Hot Doggo (R), Munchkin Cat (NFR) |
-| 22:21 | **coooker_adoptme**: Chocolate Dutch Guinea Pig (MR), Angelic Mistletroll ×4 | **minchik1n**: German Shepherd (MFR) |
-| 22:21 | **caandynecklaces**: Orchid Butterfly (NFR), Diamond Butterfly, Strawberry Hatchlings, Spring Bunny Feet, Undead Jousting Horse (FR), Admin Vision Cap, Bready Necklace | **xlLeaflx**: Frost Dragon (FR) |
-| 22:21 | **sseutepani**: Snowman (MFR) | **Luna_Loud096**: Ride-A-Pet Potion ×5 |
-| 22:21 | **xezviii**: 2022 Birthday Cupcake Shoes, Tiny Wings, Ice Cream Cone Hat | **dfwdragonfly**: SSBD Beanie |
-| 22:21 | **xItzBirdTamerx**: Gemstone Egg, Cherub Chipmunk (N), Milk Choccybunny (N), Pangolin (N), Galapagos Sea Lion (N), Granny Wolf (N), Wildfire Hawk | **Jadengotgame0**: Ride-A-Pet Potion |
-| 22:21 | **77iixll**: Chocolate Dutch Guinea Pig (N), Goldhorn (NR), Silverback Gorilla (FR) | **arik_135**: Reindeer (MFR) |
-| 22:21 | **roblox_user_7914262515**: Mochi Meow, Alicorn, Snowy Bear (N), Waffle Wyrm, Onza, Samoyed, Irish Setter, Bunny, Unicorn Ducky | **Kathleen_Zero1094**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
