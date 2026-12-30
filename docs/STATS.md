@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 18:46 UTC by the scrape workflow._
+_Updated 2026-12-30 18:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 18:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 88,032 | 2026-12-30T18:45 |
-| elve | 50 | 116,873 | 2026-12-30T18:46 |
+| amvgg | 50 | 88,365 | 2026-12-30T18:56 |
+| elve | 50 | 117,532 | 2026-12-30T18:55 |
 
-## AMVGG completed trades: 252,194 total
+## AMVGG completed trades: 252,270 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 4,070 |
+| 2026-12-30 | 4,146 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 18:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:45 | **dizzliw**: Snow Monkey (NR), Chocolate Dutch Guinea Pig (NR), Majestic Pony (R) | **cgfsghj**: Crocodile (FR) |
-| 18:45 | **Goodbyes26**: Crystal Egg ×14 | **jenlisa13445**: Snowy Cookie ×7 |
-| 18:45 | **12emanuel07**: Angelic Mistletroll (N) ×8 | **mymylamoo1**: Fly-A-Pet Potion |
-| 18:45 | **Kuus675**: Tortoiseshell Guinea Pig | **clecle_roblox44**: Amami Rabbit (MR) |
-| 18:41 | **Alissa_lovely90**: Latte Kitsune (NR) | **angeIlicc**: Ram (N), Brown Bear, Sunrise Duckling (N), Flying Fairy |
-| 18:41 | **PrincessA1496**: Reindeer Dragon ×17 | **LadyHackYT**: Ride-A-Pet Potion |
-| 18:41 | **emyu721**: Pink Cat Ear Headphones, Cotton Candy Hat, Pink Butterfly Wings, Gold Tiara, Sour Glider | **renjdudjdjjd**: Millionaire Mansion |
-| 18:41 | **booseoks0on**: Snowshoe Hare (M) | **Albaliala5**: Sushi Penguin ×2 |
-| 18:41 | **viktoriapotrivay**: English Sheepdog (MFR), Ride-A-Pet Potion ×3, Hooray | **mai_chaannn**: Albino Monkey (FR) |
-| 18:41 | **meowqeeeks**: Fly-A-Pet Potion, Pet Handler Pro Certificate | **reixylz_8**: Eggnog Dog (N), Quokka (N), Flower Power Duckling |
-| 18:41 | **myAccountKLASSHO_MHE**: Pom Pom Lemming (M), Snowy Bear (M), Catte | **phuongbons4**: Fly-A-Pet Potion |
-| 18:41 | **Cherry_25053**: Ride-A-Pet Potion | **pinksummer2000**: Dango Penguins |
-| 18:41 | **xzktoxzk**: Fairy Bat Dragon (FR) | **marymastar8390**: Kangaroo (FR), Pet Handler Pro Certificate ×2 |
-| 18:41 | **Wilkiksxx**: Clockwork Mouse (M), Hydra (R), Snowy Cookie | **Bluberry040**: Ride-A-Pet Potion |
-| 18:41 | **Ddwkfmr**: Tortuga de la Isla (FR), Frost Fury (FR), Strawberry Hatchlings (FR), Cerberus (F), Axolotl (FR), Frost Phoenix, Ice Golem (R) | **melynagamer3**: Turtle (FR) |
+| 18:56 | **llkkiop12345**: Pig (FR) | **Agyra11**: Ride-A-Pet Potion ×13 |
+| 18:56 | **kawaii_cake143**: Reindeer Dragon ×15 | **Planteskud**: Ride-A-Pet Potion |
+| 18:56 | **iwantbaguettepls**: Giant Panda (FR), Werewolf (FR), Snowy Walrus (M), Dog (MFR), Rubber Ducky (M), Stray Cat Dragon (N), Little Lamb (N), Pomeranian (N) | **iisakurarblx**: Crow (FR) |
+| 18:56 | **xadorbs_millyx**: Happy Duckling (NFR), Koala, Ezo Flying Squirrel, Alley Cat (R) | **rimas77713**: St Bernard (M) |
+| 18:56 | **Chel_WoWlike1234**: Ride-A-Pet Potion, Swordfish, Snowy Bear | **gogolchmogol82**: Dango Penguins |
+| 18:56 | **GalaxyDreamHorse**: Frost Dragon (MFR), Unicorn Horn | **Cinzsins**: Shadow Dragon (NFR), Balloon Unicorn (FR) |
+| 18:56 | **honeydew_pancakes101**: Retired Egg ×6 | **Love_Girl01170**: Snowy Bear ×5 |
+| 18:56 | **muniradypa**: Holly Moth (M) ×2 | **aksof11**: Ride-A-Pet Potion |
+| 18:56 | **nejnuu9**: Ghost Bunny, Poltergeist Box, Water Opossum, Halloween Blue Scorpion, Santasquatch | **121bannafreeicecream**: Ghost Bunny (R) |
+| 18:56 | **oh_eql**: Yeti (R), Purrowl | **MONKEYBINGS**: Ride-A-Pet Potion |
+| 18:56 | **esabella0_o**: Peppermint Penguin (MFR) | **vcxitb_new**: Cryptid (NFR), Angel Wings |
+| 18:51 | **Elena_Biscuits2**: Ghost Chick (NR), Scarlet Butterfly, Ladybug, Ginger Cat ×2 | **popst4rz_111**: Ginger Cat (MR) |
+| 18:51 | **kaylamicmi**: Owl (FR) ×2, Crow (FR) ×2, Parrot, Parrot (NFR), Arctic Reindeer (NFR), Arctic Fox (FR), Albino Monkey (FR) ×2, Royal Mistletroll (R) | **kokoMiddleman**: Owl (MFR) |
+| 18:51 | **raizeen_vt**: Copycat (NFR), Dalmatian (FR), Sugar Glider (R), Peppermint Penguin (FR) | **C4K3YK1TTEN**: Giant Panda (FR) |
+| 18:51 | **Slay_adopt251**: Cake Friend (MFR), Field Mouse | **desperate00girl**: Snowball Pet (MR), Goat |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
