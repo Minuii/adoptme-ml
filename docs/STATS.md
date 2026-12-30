@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 06:11 UTC by the scrape workflow._
+_Updated 2026-12-30 06:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 06:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 62,627 | 2026-12-30T06:11 |
-| elve | 50 | 79,688 | 2026-12-30T06:10 |
+| amvgg | 50 | 62,799 | 2026-12-30T06:15 |
+| elve | 50 | 79,704 | 2026-12-30T06:16 |
 
-## AMVGG completed trades: 249,333 total
+## AMVGG completed trades: 249,345 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 1,209 |
+| 2026-12-30 | 1,221 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 06:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:15 | **kaze_19364**: Snow Globe Box ×18 | **grlfrwauds**: Ride-A-Pet Potion |
+| 06:15 | **crytpfinalboss**: Frost Dragon (F), Strawberry Tortle | **Marilynbrandt662**: Unicorn Horn ×2, Angel Wings, Frost Dragon Headband, 2022 Birthday Cupcake Shoes, Rain Cloud Hat ×3, Tiny Wings, Ice Cream Cone Hat ×3, Polar Bear (MFR) ×2, Red Dutch Guinea Pig |
+| 06:15 | **yuioedf**: Cow (FR), Kangaroo (FR), Albino Monkey (R), Arctic Fox (FR), Arctic Fox (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **Guest2000_1**: Evil Unicorn (FR) |
+| 06:15 | **elcob65**: Ice Cream Hermit Crab (NR) | **yyanf4i**: Leopard Cat (MFR), Sasquatch (NR) |
+| 06:15 | **Charlottesstxr**: Bubblegeist (N) ×2 | **retrywe24**: Fly-A-Pet Potion |
+| 06:15 | **Galaxia_17233**: Classic Trade Stand ×2, Cracked Egg | **mcfloatp**: Crimson Heatwave Mega Neon Paint |
+| 06:15 | **jagarelsa2007**: Unicorn | **darkgodzilla12345**: Ride-A-Pet Potion |
+| 06:15 | **scawful**: Fairy Bat Dragon (NFR), Kangaroo (NFR), Strawberry Hatchlings ×2 | **superfangirlofponies**: Evil Unicorn (FR) |
+| 06:15 | **zpro_jumpeur**: Holly Moth (M) ×15 | **flexy_to**: Aurelicorn |
+| 06:15 | **Meown_ii**: Velocirooster (MFR), Snow Monkey (MFR), Chocolate Dutch Guinea Pig (MFR), Dango Penguins (MFR), Puffer Fish (MFR), Sushi Penguin (MFR), French Bulldog (MFR), Mini Schnauzer (MR), Yeti (MFR) | **Marilynbrandt662**: Owl (FR) |
+| 06:15 | **cwursedletter**: Ginger Cat (MR) | **svetap112233**: Ride-A-Pet Potion ×2 |
+| 06:15 | **itsGabriel_lucky682**: Reindeer Dragon ×14 | **1SunHee1**: Lebkuchilla |
 | 06:11 | **nattajaei**: Goose (FR) ×3 | **Tokiortz**: Alpaca (NFR) |
 | 06:11 | **MarilynBrandt953**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion | **nafilow**: Kangaroo (FR) |
 | 06:11 | **RESTRlCTI0N**: Alicorn (MR) | **That0n3DumbG1rl**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 06:11 | **lvdalt**: Turtle (NFR), Ride-A-Pet Potion | **katy_cat1590**: Mini Pig (R) |
-| 06:11 | **xhyejxini**: Aurelicorn ×4, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Vxtrs_Oyenz**: Cow (FR) |
-| 06:11 | **irfannaku**: Chihuahua ×10 | **abrilxd244**: Ride-A-Pet Potion ×2 |
-| 06:11 | **Caxarok_45641**: Eggnog Dog (M), Kid Goat (M) | **11XXxxMAR1ANAxxXX11**: Strawberry Hatchlings |
-| 06:11 | **fashiongirl_2013**: Snowy Cookie ×11 | **75k_vnic**: Ride-A-Pet Potion |
-| 06:11 | **w1shingw3llI**: Mermicorn (R), Lamb (R) | **CuentaFake_84**: Mermicorn (FR) |
-| 06:11 | **Sharpie_pies**: Turtle (FR), Ride-A-Pet Potion ×7 | **Watterying**: Peppermint Penguin (FR) |
-| 06:11 | **SammyniSpyberevent**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Aurelicorn ×4 | **abejita2011com**: Aurelicorn (NFR) |
-| 06:11 | **RajaJawa0404**: Purrowl (N) ×4 | **Marines_Natalia**: Fly-A-Pet Potion |
-| 06:11 | **jeangot19**: Crystal Egg ×18 | **cheeziwings**: Ride-A-Pet Potion |
-| 06:11 | **rikiiuniverse**: Shark Puppy | **Hell0_kitty7v7xd**: Pig (FR) |
-| 06:11 | **itslachlan_X**: Dango Penguins (MFR), Axolotl (MFR), Mini Schnauzer (MFR), Brown Springer Spaniel (MFR), Peach Owl (MFR), Water Rabbit (MFR), Yeti (MFR), Cuddly Candle (MFR), Snowball Pet (MFR), Burger Bear (MFR) | **staydqne**: Lion Cub (MFR), Ram (MFR), Mule (MFR), Spring Bunny Hood |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
