@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 02:01 UTC by the scrape workflow._
+_Updated 2026-12-30 02:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 02:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 53,879 | 2026-12-30T02:01 |
-| elve | 50 | 65,804 | 2026-12-30T02:01 |
+| amvgg | 50 | 54,267 | 2026-12-30T02:11 |
+| elve | 50 | 66,641 | 2026-12-30T02:10 |
 
-## AMVGG completed trades: 248,539 total
+## AMVGG completed trades: 248,551 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 415 |
+| 2026-12-30 | 427 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 02:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:11 | **Trashgum8**: Rainbow Maker | **kaibodydump**: Glacier Moth (MFR), Ride-A-Pet Potion, Fly-A-Pet Potion ×2 |
+| 02:11 | **Adoptme_prety**: Turtle (MFR), Ride-A-Pet Potion, Albino Bat, Angelic Mistletroll (N) | **Trashgum8**: Evil Unicorn (FR) |
+| 02:11 | **rastafarismo10**: Frost Dragon (FR), Arctic Reindeer (FR) | **jeffgamerbonito**: Parrot (FR) ×2 |
+| 02:11 | **eg0r_vaz**: Sugar Glider (R), Candicorn (NR), Lion (R), Aurelicorn, Onza (M) | **Hello_kitty45Mty**: Blazing Lion (FR) |
+| 02:11 | **summer_harris14**: Silly Duck (NR), Field Mouse, Mule ×2, Golden Lettuce, Harp Seal, Yeti | **missbetty62**: Flamingo (FR) |
+| 02:11 | **ST3LL4_II**: 2022 Birthday Confetti Cannon, Ride-A-Pet Potion ×3 | **XxelinaXx_gamer**: Bush Elephant (R) |
+| 02:11 | **killerman_xd1**: Reindeer Dragon ×15 | **GabbrietteBechteI**: Ride-A-Pet Potion |
+| 02:11 | **1Biahsz_altx**: Ride-A-Pet Potion | **Fanofxarinopzloveher**: Irish Setter (M) |
+| 02:11 | **ChilicheeseONtopss**: Ring-Tailed Lemur (N), Gingerbread Reindeer (MFR), Chocolate Dutch Guinea Pig (N), Ride-A-Pet Potion | **q7ulv**: Albino Monkey ×2 |
+| 02:11 | **epiccing**: Jekyll Hydra (FR) | **AlanParrow_07**: Fairy Bat Dragon (FR) |
+| 02:11 | **Milk_million40**: Fly-A-Pet Potion ×2 | **AmYoru_1**: Pet Handler Pro Certificate ×2 |
+| 02:11 | **ZF_adoptme123**: Goose (NFR), Scarebear (MFR) | **flower_raisa7**: Pink Cat (MFR), Slime (MFR), Propeller Hat, Unicorn |
 | 02:01 | **usben1apple**: Aurelicorn (NR), Aurelicorn, Strawberry Hatchlings, Elephant (NFR), Chocolate Chip Bat Dragon (FR) | **Chowiwier**: African Wild Dog (FR), Fly-A-Pet Potion |
 | 02:01 | **Sleezy_Try**: Aurelicorn, Pig, Strawberry Hatchlings | **Lem0n_org**: Turtle (FR) |
 | 02:01 | **cbmelissa**: Fly-A-Pet Potion, Spring Bunny Hood | **unicornuwuboyhaha**: Goat (R) |
-| 02:01 | **sugardollzs**: Crystal Egg ×18 | **Shynisocool**: Ride-A-Pet Potion |
-| 02:01 | **EtherEthereaI**: Strawberry Hatchlings, Muskrat (M), Cherub Chipmunk (N) | **XxCXxVi**: Aurelicorn |
-| 02:01 | **Ana_Thereza7**: Holly Moth (M) | **Cknighty_21**: Ride-A-Pet Potion |
-| 02:01 | **JimboPimbo_Esteban**: Siamese Cat (N), Frost Fury (FR) | **xSheLost**: Siamese Cat (R) ×2, Tiny Wings |
-| 02:01 | **AlluringMomenti**: Albino Monkey (FR) | **yeicoplks**: Ride-A-Pet Potion ×18 |
-| 02:01 | **BabyBlue_Lynx1**: Dance of Hatchlings Sticker | **Cloudy_cute2013**: Dragon Breath Animated Sticker |
-| 02:01 | **Lovescows100**: Dango Penguins (MFR) | **LeleJolien123**: Ride-A-Pet Potion, German Shepherd (MR), Cake Friend (MFR), Princess Capuchin Monkey (MR) |
-| 02:01 | **deqthwishez**: Turtle (R), Nessie (MFR) | **Imatellya1**: Cryptid (FR) |
-| 02:01 | **kaylamicmi**: Munchkin Cat (M), Chocolate Dutch Guinea Pig (MR) | **probably_ems**: Tortoiseshell Guinea Pig (N), Strawberry Hatchlings (N), Angel Wings, Spring Bunny Hood, Toaster Hat |
-| 02:01 | **NotSerpentine**: Shark Puppy (R), Shark Puppy, Pig (F) | **Diec19Nuevec**: Cow (FR) |
-| 02:01 | **Reeseyrobbo11**: Axolotl (MFR) | **MongoBongo1234**: Strawberry Tortle (R), Dragonfruit Fox ×2 |
-| 01:56 | **No_R3gretz**: Lion Cub (MFR) | **panconteso**: Hare (MFR) ×2 |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
