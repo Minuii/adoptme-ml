@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 01:01 UTC by the scrape workflow._
+_Updated 2026-12-30 01:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 01:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 51,596 | 2026-12-30T01:01 |
-| elve | 50 | 62,668 | 2026-12-30T01:01 |
+| amvgg | 50 | 51,993 | 2026-12-30T01:11 |
+| elve | 50 | 63,437 | 2026-12-30T01:10 |
 
-## AMVGG completed trades: 248,347 total
+## AMVGG completed trades: 248,354 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 223 |
+| 2026-12-30 | 230 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,6 +39,13 @@ _Updated 2026-12-30 01:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:06 | **adriel_24k**: Strawberry Shortcake Bow, Llamalush Purse Pet, Cotton Candy Hat | **mychemgeek**: Fly-A-Pet Potion |
+| 01:06 | **cutterui1**: Ride-A-Pet Potion ×6 | **watzap6721**: Field Mouse |
+| 01:06 | **fashiongirl_2013**: Snowy Cookie ×12 | **Ub40ne**: Ride-A-Pet Potion |
+| 01:06 | **Depondip**: Dragonfly ×12 | **SmileyYeloow**: Ride-A-Pet Potion |
+| 01:06 | **pollosmvg3**: Turtle (NFR), Turtle (FR), Albino Monkey, Kangaroo (FR), Kangaroo, Elephant, Pig (R), Pig | **JRowski2005**: Parrot (FR) |
+| 01:06 | **forg_297**: Cryptid (FR) | **CrystalGem_999**: Copycat (MFR), Copycat |
+| 01:06 | **affecting**: Strawberry Hatchlings, Arctic Fox | **Dr3mi4000**: Elephant (FR) |
 | 01:01 | **Eren1234678910111213**: Candicorn (R), Strawberry Hatchlings, RGB Monster Truck, Icy Porcupine | **Dr3mi4000**: Turtle (FR) |
 | 01:01 | **ShinyRobinb5qv18**: Reindeer Dragon ×16 | **Hewdry**: Ride-A-Pet Potion |
 | 01:01 | **ShinyRobinb5qv18**: Reindeer Dragon ×18 | **Pwr1q**: Chocolate Dutch Guinea Pig |
@@ -47,13 +54,6 @@ _Updated 2026-12-30 01:01 UTC by the scrape workflow._
 | 01:01 | **hazeboundangell**: Cryptid (FR), Kangaroo (MFR), Elephant (NFR), Unicorn (NFR) | **usben1apple**: Cryptid (NFR) |
 | 01:01 | **conejiTAXSAA**: Bunny Ear Tiara, Chick Backpack, Chick Hat, Snowy Walrus | **Inaxii77**: Ride-A-Pet Potion |
 | 01:01 | **piripitiflautica2309**: Turtle (FR) | **AgaT_Wayy**: Fly-A-Pet Potion ×15 |
-| 01:01 | **rubyluisa25**: Crystal Egg ×18 | **rottfawn**: Ride-A-Pet Potion |
-| 01:01 | **SZAismyworld0**: Crystal Egg ×18 | **rottfawn**: Ride-A-Pet Potion |
-| 01:01 | **Rams87851237**: Mini Pig (MFR), Pig, Pet Handler Pro Certificate | **syzvki**: Siamese Cat (MFR), Alpaca (NFR), Goose (NFR) |
-| 01:01 | **chelbie_2345**: Summer Straw Hat | **Girlypopgirl_56**: Pupcicle |
-| 01:01 | **xxsunnydayzxxOwO**: Happy Duckling (MFR), Blue Ringed Octopus (MFR), Lamb (MFR) | **xHaiitsAlexax**: Moose Calf (MFR) |
-| 01:01 | **bubblerap1238**: Albino Monkey (MFR) | **Noob_saber000**: Chocolate Dutch Guinea Pig (MFR), 2022 Birthday Party Horn, Puffer Fish (MFR), Albino Monkey (FR) ×2, Black Macaque (MFR) ×2, Pupcake (MR), Skunk (MFR), 2022 Birthday Party Hat, Tan Chow-Chow (MR), Stitches (MFR) |
-| 01:01 | **tallulahrosedayxx**: Reindeer Dragon ×6 | **kitty_303303303**: Snowy Cookie ×5 |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
