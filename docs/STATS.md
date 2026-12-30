@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 00:46 UTC by the scrape workflow._
+_Updated 2026-12-30 00:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 00:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 50,982 | 2026-12-30T00:45 |
-| elve | 50 | 61,890 | 2026-12-30T00:46 |
+| amvgg | 50 | 51,373 | 2026-12-30T00:56 |
+| elve | 50 | 62,610 | 2026-12-30T00:55 |
 
-## AMVGG completed trades: 248,274 total
+## AMVGG completed trades: 248,278 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 150 |
+| 2026-12-30 | 154 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,6 +39,10 @@ _Updated 2026-12-30 00:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:51 | **B0BSPREPPYL1FE**: Dodo (MFR), Octopus (NFR), Vanilla Penguin (NFR), Mushroom Friend (MFR), Hamster (MFR), Starfish (MFR) | **Kio123ice**: Platypus (MFR) |
+| 00:51 | **candy11246**: Giant Panda (NFR), Balloon Unicorn (FR), Cryptid (MFR), 2022 Birthday Cake, Burger Bear (MR), Royal Palace Spaniel (MFR) | **H0LLYSHAUL**: African Wild Dog (MFR) |
+| 00:51 | **mdmdnkevsjsvaj**: Snowshoe Hare (M), Chef Hat | **Roblokx10298**: Mochi Meow (MR) |
+| 00:51 | **zahidomar23**: Ride-A-Pet Potion ×2, Ketchup and Mustard Jetpack, Lebkuchilla | **Keith_goned**: Shooting Star Board |
 | 00:41 | **hollywoodwow1**: Mini Pig | **Applewoo62**: Moose Calf (MFR) |
 | 00:41 | **AwhxDaffa**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 | **seongjohanJ**: Aurelicorn |
 | 00:41 | **Sofiii275**: Ride-A-Pet Potion ×3 | **Unicornfav_animal**: Berry Cool Cube, Pet Handler Pro Certificate, Tiny Whiskerpips, Jumpscare, Shiba Inu (N), Snowy Cookie |
@@ -50,10 +54,6 @@ _Updated 2026-12-30 00:46 UTC by the scrape workflow._
 | 00:41 | **addisonaebersold**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Arctic Fox (NFR) | **luhxkell**: Goose (NFR) |
 | 00:41 | **xLilli_Marie**: Unicorn (FR) | **minismudgepanda**: German Shepherd (FR) |
 | 00:41 | **Azamiscrt**: Angelic Mistletroll (N) ×4 | **abrilxd244**: Ride-A-Pet Potion |
-| 00:41 | **lolllbarbzv**: Ginger Cat ×3 | **TheRealPsikhBogdanov**: Paint Sealer |
-| 00:41 | **LutfianasOver**: Strawberry Shortcake Bat Dragon (FR) ×2, Strawberry Shortcake Bat Dragon, Chocolate Chip Bat Dragon (R), Dalmatian (FR), Dalmatian | **crotun72**: Frost Dragon (FR) |
-| 00:41 | **bl00Dsp11t**: Pain au Chat | **Catlissy789**: Chihuahua |
-| 00:36 | **TrapitaAlexa**: Peppermint Penguin (FR), Ride-A-Pet Potion | **HyperChaseOrbit20052**: Bald Eagle (NFR), Bald Eagle (FR) |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
