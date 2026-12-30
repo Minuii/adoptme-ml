@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 12:46 UTC by the scrape workflow._
+_Updated 2026-12-30 12:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 12:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 75,562 | 2026-12-30T12:45 |
-| elve | 50 | 99,117 | 2026-12-30T12:46 |
+| amvgg | 50 | 75,884 | 2026-12-30T12:56 |
+| elve | 50 | 99,696 | 2026-12-30T12:55 |
 
-## AMVGG completed trades: 250,565 total
+## AMVGG completed trades: 250,619 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 2,441 |
+| 2026-12-30 | 2,495 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 12:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:41 | **ysaazik_0**: Jacobin Pigeon (M), Lion (R) | **dian_diW**: Strawberry Tortle |
-| 12:41 | **itsGabriel_lucky682**: Snowy Cookie ×16 | **Koushik810**: Lebkuchilla |
-| 12:41 | **Xnixht**: Turtle (FR) ×2 | **vavonka_game**: Arctic Reindeer (FR) |
-| 12:41 | **beeswarmcatsak5**: Kangaroo (NFR) | **aumanpu**: Arctic Fox, Pig (R), Pig, Ride-A-Pet Potion ×4 |
-| 12:41 | **benllienkaaaaa**: Nessie (R) | **facelessjack2021**: Field Mouse (R) |
-| 12:41 | **svetap112233**: Ride-A-Pet Potion ×2 | **deeplyblessed**: Harp Seal ×2 |
-| 12:41 | **Unicorn_fan22123**: Orangutan (NFR), Water Moon Bear (FR), Abyssinian Cat (NFR), Shadow Dragon Ducky (F) | **Xxsunflower_watherxX**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 12:41 | **Fifiosi0**: Ride-A-Pet Potion | **natfrmct**: Gingerbread Friend, Clockwork Mouse (N), Pom Pom Lemming (N), Gingerbread Friend (N), Snowshoe Hare (N), Lebkuchilla |
-| 12:41 | **meller_salltt**: Giant Black Scarab, Pudding Cat, Ghostly Cat, Gingerbread Mouse ×3, Halloween White Skeleton Dog | **MapleLull**: Ride-A-Pet Potion |
-| 12:41 | **meller_salltt**: Tarsier ×2, Mythic Egg, Koi Carp, Clementine Owl, Robin | **ydjb51409**: Fly-A-Pet Potion |
-| 12:41 | **mehnameiskawaii**: Count Slothula | **123_Hilary**: Snow Globe Box ×5 |
-| 12:41 | **yeetimaheadout7**: Crow (FR), Mini Pig (R) | **ilyaubrrey**: Owl (FR) |
-| 12:41 | **vereltt**: Parrot (FR), Cow (R) | **No_R3gretz**: Brown Bear (MFR), Ice Cream Hermit Crab (MFR), Ice Golem (MFR), Capricorn (MFR), Yeti (MFR), Sushi Penguin (MR), Ghost Dog (MFR), Golden Hamster (MFR), Pupcake (MFR) |
-| 12:41 | **X3uphoria**: Parrot (FR), Owl (FR), Candicorn (FR), Goose (FR), Crocodile (R), Pet Handler Pro Certificate, Ride-A-Pet Potion, Kitsune (NFR) | **johnzyrus756**: Frost Dragon (NFR) |
-| 12:41 | **Jeheon07**: Strawberry Hatchlings | **frostdragon_furyfree**: Diamond Unicorn (MR) |
+| 12:56 | **Erinmedin**: Polar Bear (R), Arctic Dusk Dragon ×2, Ride-A-Pet Potion ×3 | **4cosha**: Arctic Fox (FR) |
+| 12:56 | **jadecute11111**: Water Rabbit, Husky | **Josephiaaa0**: Ballet Swan |
+| 12:56 | **mrsuave_143**: Hammerhead Shark (MR) | **XxXxLunightxXxX**: Fly-A-Pet Potion ×2 |
+| 12:56 | **shainikss**: Fly-A-Pet Potion | **IAM_BackMissedMe**: Angelic Mistletroll (M) |
+| 12:56 | **IAM_BackMissedMe**: Ride-A-Pet Potion | **Cristal2792**: Chihuahua ×4 |
+| 12:56 | **Copyology**: Bald Eagle (MFR), Ride-A-Pet Potion, Fly-A-Pet Potion ×2 | **NathanPlayz83**: Bald Eagle (M) |
+| 12:56 | **anaataccia**: Fly-A-Pet Potion | **Roblox_coki13**: Flaming Fox |
+| 12:56 | **Jeheon07**: Fairy Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **w0x23**: Chipmunk (MR), Super Jetpack |
+| 12:56 | **Arisa5t**: Strawberry Shortcake Bat Dragon (FR) | **I_disneygirl9**: Chocolate Chip Bat Dragon (FR) |
+| 12:56 | **foramvggonlyy**: Merry Mistletroll (M), Fly-A-Pet Potion | **kamilek998998**: Golden Tortoise Beetle (MFR) |
+| 12:56 | **CFredelicious**: Island Tarsier (M), Boohoo (N) | **n0n_x8x30**: Snowshoe Hare (M) |
+| 12:56 | **kartoshka_spogriba**: Kangaroo (FR), Crocodile (R), Ride-A-Pet Potion, Metal Ox (R) | **nateplayz2345**: Cow |
+| 12:56 | **kiostockers**: Evil Unicorn (FR) | **itzbintangofficial**: Vampire Dragon (MFR) |
+| 12:56 | **Infinite_yuri2**: Chihuahua (M), Polar Bear (FR), Ride-A-Pet Potion | **Jennie_Unxiee**: Aurelicorn |
+| 12:56 | **RohanXianCreates_YT**: Urban Egg | **anaataccia**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
