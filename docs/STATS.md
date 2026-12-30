@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 07:26 UTC by the scrape workflow._
+_Updated 2026-12-30 07:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 07:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 65,033 | 2026-12-30T07:25 |
-| elve | 50 | 83,723 | 2026-12-30T07:25 |
+| amvgg | 50 | 65,203 | 2026-12-30T07:31 |
+| elve | 50 | 83,781 | 2026-12-30T07:31 |
 
-## AMVGG completed trades: 249,562 total
+## AMVGG completed trades: 249,568 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 1,438 |
+| 2026-12-30 | 1,444 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,6 +39,12 @@ _Updated 2026-12-30 07:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:31 | **Xxsunflower_watherxX**: Merhorse (NR), Seahorse (N) | **albina_52uwu**: Fly-A-Pet Potion |
+| 07:31 | **sleepysmi**: Green Butterfly (MFR) | **2iurz**: Glormy Leo, Puffin, Leviathan, Snow Monkey, Husky, Lamb, Lava Wolf, Leopard Shark, Ram, Binturong, Puffer Fish, Pirate Hermit Crab, Water Rabbit ×2, Candy Cane Snail, Pupcake, Ride-A-Pet Potion, Naga Dragon |
+| 07:31 | **Ayenagaming_15**: Quad Stroller, Jester Dragon (FR), Cuddly Candle (N), Cattuccino (M), Dango Penguins ×2 | **LornaPepip**: Munchkin Cat |
+| 07:31 | **loiol1004**: Paint Sealer ×13 | **Vallmzq**: Ride-A-Pet Potion |
+| 07:31 | **rowdync**: Copycat (M) | **kokoliam17**: Latte Kitsune (MFR), Ice Cream Hermit Crab (MFR), Pancake Stack |
+| 07:31 | **IIIWatchTheMoon0**: Flamingo (R) | **dearlyhenry**: Rain Cloud Hat, Pancake Stack, Ride-A-Pet Potion ×2 |
 | 07:25 | **kokoliam17**: Tuxedo Cat (N) | **sana202624**: Lebkuchilla (N) |
 | 07:25 | **roykingoftheworld**: Alley Cat (MFR), Harp Seal (FR) | **usben1apple**: Aurelicorn ×5 |
 | 07:25 | **itsvaleriaotz**: Cake Friend, Purple Heart Glasses | **albina_52uwu**: Ride-A-Pet Potion |
@@ -48,12 +54,6 @@ _Updated 2026-12-30 07:26 UTC by the scrape workflow._
 | 07:25 | **dianirish**: Ribbon Seal (M), Cherub Chipmunk (M) | **albina_52uwu**: Ride-A-Pet Potion |
 | 07:25 | **dianirish**: Tree Sasquatch (N), Zombie Chick (N), Eggnog Dog | **albina_52uwu**: Ride-A-Pet Potion |
 | 07:25 | **isabella68078**: Giant Panda (R), Pelican (FR), Sugar Glider (R), Ride-A-Pet Potion | **crytpfinalboss**: Owl (FR) |
-| 07:25 | **Doom145778809**: Lebkuchilla (R), Clockwork Mouse (M) | **XxXxLunightxXxX**: Fly-A-Pet Potion |
-| 07:25 | **DuckyMuffinz**: Mistletoe Mimic Dust | **hellnahcae**: Admin Abuse Egg ×12 |
-| 07:25 | **hellnahcae**: Aurelicorn | **Frits_Snoek**: Ride-A-Pet Potion ×9 |
-| 07:25 | **jagarelsa2007**: Arctic Dusk Dragon (R) | **KotMonster7**: Ride-A-Pet Potion ×3 |
-| 07:25 | **INeverrCap**: Aurelicorn | **Poorhomeless2020**: Ride-A-Pet Potion ×10 |
-| 07:25 | **Lerisa_Boba**: Dragon | **Zukosaysloveurself**: Purrowl |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
