@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 17:26 UTC by the scrape workflow._
+_Updated 2026-12-30 17:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 17:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 85,205 | 2026-12-30T17:25 |
-| elve | 50 | 112,943 | 2026-12-30T17:25 |
+| amvgg | 50 | 85,380 | 2026-12-30T17:31 |
+| elve | 50 | 113,016 | 2026-12-30T17:31 |
 
-## AMVGG completed trades: 251,797 total
+## AMVGG completed trades: 251,819 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 3,673 |
+| 2026-12-30 | 3,695 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 17:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:25 | **deadlylifty**: Angelic Mistletroll (N) ×4 | **meowwweweww**: Ride-A-Pet Potion |
-| 17:25 | **Dalduka**: Turtle (FR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **piripitiflautica2309**: Cow (FR) |
-| 17:25 | **dianadonatlove**: Retired Egg ×4 | **awhxxemxly**: Choccybunny Box, Oakee Box, Rubber Ducky Box |
-| 17:25 | **Yuko_167**: Goose (R), Cabbit (R), Lebkuchilla (M) | **hmpfwoof**: Cryptid (FR) |
-| 17:25 | **caandynecklaces**: Strawberry Tortle (M) | **likecutie23**: Giant Panda (FR), Goose (R), Undead Jousting Horse (FR), Flamingo (FR), Strawberry Tortle (R), Munchkin Cat |
-| 17:25 | **Cinzsins**: Rain Cloud Hat ×6, Toaster Hat ×7, Tiny Wings ×2, Rainbow Maker | **lucaMT967**: Frost Dragon (FR) |
-| 17:25 | **Rin_It0sh1DM**: Strawberry Shortcake Bat Dragon (FR), Sugar Glider (R), Unicorn Horn ×2, Candicorn, Arctic Fox (FR), Jester Dragon | **lucaMT967**: Crow (FR) |
-| 17:25 | **Lilsx10x**: Goat (MFR), Cupid Dragon (MFR) | **Markopolisen9**: Candy Hare (MFR), Glormy Hound (MFR), Slime (MFR), Wood Pigeon (MFR), Dragonfruit Fox (MFR), Dango Penguins (MFR), Golden Rat (MFR) |
-| 17:25 | **Qu33nDQCrimsonO19932**: Holly Moth (M) ×2 | **Maryy20563**: Ride-A-Pet Potion |
-| 17:25 | **obviixcerys**: Chocolate Dutch Guinea Pig (M), Tortoiseshell Guinea Pig | **HazelParker9**: Jester Dragon (NFR) ×2 |
-| 17:25 | **St3llaisMy_BFF**: Cow (NFR), Ride-A-Pet Potion | **Lucika5hun**: Rainbow Maker |
-| 17:25 | **liamstar_019**: Snowy Walrus ×2, Snowy Bear ×7 | **sussiecute12**: White Chef Hat |
-| 17:25 | **kylemkaa0**: Kitty Biscuit | **chuhnyy**: Pupcake |
-| 17:21 | **mirabella1129**: Milk Choccybunny (M), Milk Choccybunny (N), Milk Choccybunny ×3 | **strawberryth7262827w**: Bunny Swirl |
-| 17:21 | **noob1962963**: Standard Gibbon Box ×18 | **Kittycuty26**: Fly-A-Pet Potion, Dog |
+| 17:31 | **chuhnyy**: Snowy Cookie ×10 | **canadiana_5491**: Ride-A-Pet Potion |
+| 17:31 | **Jackson1adoptme8**: Snowy Cookie (N) ×2 | **Hellokittyfan3192**: Ride-A-Pet Potion |
+| 17:31 | **meowwweweww**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 | **herisqoit**: Jellyfish (R) |
+| 17:31 | **roblox_user_4753536563**: Candicorn (R), Mermicorn (R), Sugar Glider, Pig (R), Queen Bee (NFR) | **MLOK_VIP**: Cryptid (FR) |
+| 17:31 | **adoorqe**: Cabbit (MFR) | **Doggylovertucker**: African Wild Dog (FR), Cabbit (NFR), Candicorn (NFR), Unicorn Horn, Red Dutch Guinea Pig (NFR), Brown Springer Spaniel (MFR), Shark Puppy (FR) |
+| 17:31 | **Qu33nDQCrimsonO19932**: Holly Moth (M) ×2 | **Manugueta22b**: Ride-A-Pet Potion |
+| 17:31 | **Whitechocolee**: St Bernard, Flower Power Duckling | **AlisaQwenl**: Ride-A-Pet Potion |
+| 17:31 | **BLACKCAT202015**: Cryptid (N), Fly-A-Pet Potion, Ride-A-Pet Potion | **pleaseno_underpay**: Cryptid, Goose (R), Alpaca (R), Siamese Cat, Munchkin Cat (FR) |
+| 17:31 | **cwursedletter**: Ride-A-Pet Potion ×2 | **Fartzbigtoezbackup**: Candy Hare |
+| 17:31 | **OlenaBros**: Holly Moth (M) ×2 | **Gewliksik**: Ride-A-Pet Potion |
+| 17:31 | **Gewliksik**: Elephant (FR), Fly-A-Pet Potion | **QiQi_123aaa45**: Crocodile (R), Ride-A-Pet Potion ×5 |
+| 17:31 | **Kssu_ya13**: Cow (FR) ×2, Turtle (FR), Candyfloss Chick (FR), Crocodile (FR), Pig (FR), Arctic Fox (FR) ×2, Pig, Arctic Fox, Red Dutch Guinea Pig, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 | **akeks_74**: Owl (FR) |
+| 17:31 | **Dresstoimressxx**: Candy Hare (R) | **sophiesteps**: Happy Duckling (N) |
+| 17:31 | **jagarelsa2007**: Squid, Baku, Dragon | **Creepycandybunny49**: Ride-A-Pet Potion |
+| 17:31 | **lovesitate293**: Haetae (FR) ×2, Haetae (R), Haetae, Cow (FR), Turtle (R) | **Clarissiehello**: Frost Dragon (NFR) |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
