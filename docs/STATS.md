@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 01:41 UTC by the scrape workflow._
+_Updated 2026-12-30 01:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 01:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 53,147 | 2026-12-30T01:41 |
-| elve | 50 | 64,989 | 2026-12-30T01:40 |
+| amvgg | 50 | 53,337 | 2026-12-30T01:45 |
+| elve | 50 | 65,048 | 2026-12-30T01:46 |
 
-## AMVGG completed trades: 248,492 total
+## AMVGG completed trades: 248,497 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 368 |
+| 2026-12-30 | 373 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,6 +39,11 @@ _Updated 2026-12-30 01:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:45 | **doksiad0or**: Goat (MFR), Hare (MFR) | **DoughnutDucks**: Siamese Cat (MFR), Tiny Wings |
+| 01:45 | **19kvejnuusq**: Kangaroo (FR), Alicorn (MFR) ×2, Corgi (MFR), Fly-A-Pet Potion, Ginger Cat (MFR), Shiba Inu (MFR), Fire Foal (N) ×3 | **Diec19Nuevec**: Kangaroo (NFR) |
+| 01:45 | **deadlylifty**: Shadow Dragon Ducky (N) | **ugl4st3phan**: Ride-A-Pet Potion |
+| 01:45 | **Diec19Nuevec**: Shark Puppy | **lovel_ons**: Fly-A-Pet Potion ×7 |
+| 01:45 | **kamibearz**: Mini Pig (MFR) | **Cinzsins**: Cabbit (MFR), 2022 Birthday Cake |
 | 01:41 | **restfulll0ve**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×8 | **archi_chozza**: Kangaroo (FR) |
 | 01:41 | **kayzilea**: Eggnog Dog (MFR), Stray Cat Dragon (MFR), Dugong (MFR), Snowshoe Hare (MFR), Teddy Bear Friend (MFR), Pancake Stack | **CloudyApple8**: Dango Penguins (MFR) |
 | 01:41 | **Carperleon06**: Dango Penguins (MFR), Turtle (NFR) | **CloudyApple8**: Cow (NFR) |
@@ -49,11 +54,6 @@ _Updated 2026-12-30 01:41 UTC by the scrape workflow._
 | 01:41 | **nucIearseasonss**: Mini Pig (FR), Candicorn, Cow (NFR), Cow (FR), Crocodile (FR), Pig (FR) | **cookienugget20**: Owl (FR) |
 | 01:41 | **calzondeawa**: Alpaca (R), Sea Slug | **casieky**: Arctic Reindeer (FR) |
 | 01:41 | **Deadpool9016555555**: Chocolate Chip Bat Dragon (NFR), Cow, Fairy Bat Dragon (R) | **LudaHaZabiv**: Crow (FR) |
-| 01:41 | **DakotaInLA**: Yeti (MFR) | **Its0bvsteph**: Werewolf (FR) |
-| 01:41 | **anxiousloveletters**: Red Dutch Guinea Pig (FR), Red Dutch Guinea Pig | **AMOANICOLE78**: Field Mouse (FR) |
-| 01:41 | **CrystalGem_999**: Cozy Mistletroll (M), Snowy Fox ×3, Praying Mantis (MR), Orange Betta Fish (M) | **manucraftyt01tina**: Arctic Fox |
-| 01:41 | **liofe1**: Wood Pigeon | **Alviann09**: Fly-A-Pet Potion |
-| 01:41 | **nnoixz**: Snowy Fox ×10 | **Alviann09**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 67,224 since 2023-09-16
 
