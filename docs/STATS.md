@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 13:56 UTC by the scrape workflow._
+_Updated 2026-12-30 14:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 13:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 77,938 | 2026-12-30T13:56 |
-| elve | 50 | 102,558 | 2026-12-30T13:55 |
+| amvgg | 50 | 78,099 | 2026-12-30T14:01 |
+| elve | 50 | 102,606 | 2026-12-30T14:01 |
 
-## AMVGG completed trades: 250,858 total
+## AMVGG completed trades: 250,876 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 2,734 |
+| 2026-12-30 | 2,752 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 13:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:56 | **PmasterNeo18**: Strawberry Hatchlings (FR), Reindeer Dragon (N), Budgie Witch (N), Princess Mare (N), Puma (N), Pinkypillar (N), Reindeer Dragon ×12 | **deportmango**: Aurelicorn (FR) |
-| 13:56 | **Evaftcatmuskat1**: Fairy Bat Dragon (FR), Ride-A-Pet Potion, Sea Skeleton Panda (R) | **SylveonGamer19**: Vampire Dragon (NFR) |
-| 13:56 | **abcdfree22**: Halloween Black Mummy Cat (N) ×3, Musk Ox | **utyryuto**: Ride-A-Pet Potion |
-| 13:56 | **abcdfree22**: Gargoyle | **xichbin_kuhlxd**: Ride-A-Pet Potion |
-| 13:56 | **keoss1579**: Mini Pig (R) | **littlehwrtz1**: Cow (FR), Aurelicorn, Ride-A-Pet Potion ×2, Water Rabbit (R), Lebkuchilla |
-| 13:56 | **c3yan_n**: 2022 Birthday Confetti Drape ×2 | **anihao17**: Ride-A-Pet Potion |
-| 13:56 | **svetap112233**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Clowley_x**: Reindeer Dragon (MR) |
-| 13:56 | **you35o**: Fly-A-Pet Potion | **Samyanglover067**: Pain au Chat (N) ×2 |
-| 13:56 | **eggandyhaha**: African Wild Dog (FR), Toaster Hat, Turtle (FR), Ice Cream Cone Hat, Chocolate Dutch Guinea Pig (N) | **llovesagee**: Caterpillar (MFR) |
-| 13:56 | **Cheremsha6282929**: Chocolate Chip Bat Dragon (FR), Egg Stroller | **ars123_ste1p56**: Dalmatian (FR) |
-| 13:56 | **qwo0wer1**: Cherry-On-Top | **sunday0_01**: Turtle (FR) |
-| 13:56 | **viktoria_super000**: Clockwork Mouse (M), Pomeranian (N), Snow Cat (M), Snow Cat (N) | **Veylielle**: Ride-A-Pet Potion |
-| 13:56 | **kristi_matv2287**: Orangutan ×3 | **HuGe_123cAt**: Ginger Cat |
-| 13:56 | **OBVHAILE**: Unicorn Horn, Propeller Hat | **userfin3**: Chick (MFR), Ice Cream Cone Hat, Ghostly Cat (MR), Frostbite Cub (MR) |
-| 13:56 | **Ethtown123**: Giraffe (FR), Giant Panda ×2, Candicorn, Siamese Cat | **akzoad**: Giraffe (NFR) |
+| 14:01 | **Itsuki9539**: Lebkuchilla | **basharenorley**: Ride-A-Pet Potion |
+| 14:01 | **AltForAdoptMeValues**: Turtle (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×5 | **02_Hxl**: Peppermint Penguin (R) |
+| 14:01 | **milk_m451**: Shrew (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **mushromsubstrate**: Strawberry Hatchlings |
+| 14:01 | **abrilxd244**: Ballet Swan, Fallow Deer (R) | **mushromsubstrate**: Strawberry Hatchlings, Fly-A-Pet Potion |
+| 14:01 | **Ldshadowleopard2**: Ride-A-Pet Potion | **choco_47k**: Amami Rabbit ×2 |
+| 14:01 | **efricoide**: Balloons, Alicorn | **wtsXJulzZzX**: Long Ermine Sticker |
+| 14:01 | **Yasaas13**: Mermicorn (R), Pink Cat (NFR), Candicorn (R) | **Slimeswaztaken44**: Candyfloss Chick (NFR) |
+| 14:01 | **Denic061012**: Ride-A-Pet Potion, Velocirooster, Slimingo | **GardenSanctuary01**: Biodome Home |
+| 14:01 | **oo7446**: Frost Dragon, Ride-A-Pet Potion ×6 | **Rioxxll**: Owl (FR), Sugar Glider (NR) |
+| 14:01 | **mewkaiso**: Strawberry Shortcake Bat Dragon (FR), Strawberry Shortcake Bat Dragon (R), Shark Puppy | **roykingoftheworld**: Munchkin Cat (MFR), Ride-A-Pet Potion |
+| 14:01 | **Grin900**: Ninja Monkey (MFR), Toy Monkey (MFR), Business Monkey (MFR), Business Monkey (N), Castle Hermit Crab (M) ×2, Aurelicorn ×8, Christmas Pudding Pup, T-Rex (NFR) | **Marilynbrandt662**: Crow (FR) |
+| 14:01 | **HladunKarina**: Crystal Egg ×18 | **XGhoul_SonX**: Ride-A-Pet Potion |
+| 14:01 | **Simonka_Cat**: Arctic Fox (FR), Fly-A-Pet Potion | **personal_stalker69**: Munchkin Cat |
+| 14:01 | **floralplum**: Solaris | **winwivi**: Fly-A-Pet Potion |
+| 14:01 | **sunny_kate8**: Holly Moth (M) ×2 | **S0ul_kiss0**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
