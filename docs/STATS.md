@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 19:31 UTC by the scrape workflow._
+_Updated 2026-12-30 19:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 19:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 89,562 | 2026-12-30T19:31 |
-| elve | 50 | 119,122 | 2026-12-30T19:31 |
+| amvgg | 50 | 89,910 | 2026-12-30T19:41 |
+| elve | 50 | 119,768 | 2026-12-30T19:40 |
 
-## AMVGG completed trades: 252,430 total
+## AMVGG completed trades: 252,483 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 4,306 |
+| 2026-12-30 | 4,359 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 19:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:31 | **Anaxor1456**: Gecko Ducky (M) ×3 | **LagnerVove**: Blue Boohoo Mega Neon Paint |
-| 19:31 | **Pamda_r**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion | **daniaqat2010**: Candyfloss Chick (FR), Candicorn (FR) |
-| 19:31 | **MegaPoslaTV**: Albino Gorilla (NR) | **ALTACCOUNTTT435**: Ride-A-Pet Potion ×8 |
-| 19:31 | **Po_1ka**: Dire Stag | **Dilara_67826**: Ride-A-Pet Potion |
-| 19:31 | **Bre_Xxx1**: Kangaroo (FR), Cow (FR), Hare (N), Clownfish (MR), Hamster (MR), Frog (NR), Puffer Fish (NR), Water Rabbit (MFR), Ghost Bunny (R), Ice Wolf (R), Penguin (NR), Wyvern (NFR) | **dinosaurspots**: Evil Unicorn (FR) |
-| 19:31 | **m_a122712**: Burger Bear | **Chipstymm**: Reindeer Dragon ×5 |
-| 19:31 | **EmilyO_ORobloxbeste**: Fly-A-Pet Potion, French Bulldog ×2 | **Maya44hl**: Snowshoe Hare (M), Snowshoe Hare (N), Gingerbread Friend (M) |
-| 19:31 | **iamfoxy2008**: Sugar Glider (R) | **polinchhikk**: Goat (NR), Aurelicorn, Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 19:31 | **L0V3L1MXTTY**: Grim Dragon (FR) | **recoverafterawhile**: Strawberry Hatchlings, Chihuahua (N) ×3, Chihuahua ×4 |
-| 19:31 | **NotSergioRoblox**: Haetyphoon (N) | **sushi_kawaii789**: Lebkuchilla ×8 |
-| 19:31 | **12emanuel07**: Angelic Mistletroll (N) ×4, Ginger Cat | **dhh1u38**: Ride-A-Pet Potion |
-| 19:31 | **sushi_kawaii789**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **mira112709**: Mythic Egg ×9 |
-| 19:31 | **Joaco_A03**: Happy Duckling (MFR) | **AmandaPandaKawaii123**: Pupcake (MFR) |
-| 19:31 | **kansoo4**: Gemstone Egg ×18 | **Kumamamam5**: Pupcake (M) |
-| 19:31 | **Blubblubblub094**: Chihuahua, Clumpty (N) | **mateo204133**: Pupcicle |
+| 19:41 | **goodvibes_only211**: Boohoo (M), Turtle Doves (MF) | **rewwii_u0**: Ride-A-Pet Potion ×3 |
+| 19:41 | **xello_Kitty104**: Jellyfish (R) | **Pipkaaaa7**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 |
+| 19:41 | **Kolerocksroblox1234**: Arctic Fox (R), Vampire Dragon (FR) | **Ate_rheyaltaccount**: Jester Dragon (NFR) |
+| 19:41 | **TWISTED_BLISSED**: Arctic Fox | **anutik_awesome**: Quokka (MFR) |
+| 19:41 | **RohanXianCreates_YT**: Arctic Fox (R) | **Evelina22super**: Ride-A-Pet Potion ×11 |
+| 19:41 | **Miner_Void20083**: Strawberry Shortcake Bat Dragon (FR), Siamese Cat (R), Frostbite Bear ×2 | **DiegoPro29328**: Rainbow Maker |
+| 19:41 | **Dragronfruitt_fox**: Fly-A-Pet Potion, Purrowl ×2 | **Katya700100**: Ride-A-Pet Potion ×2 |
+| 19:41 | **Special_Foxi**: Shark Puppy, Haetyphoon, Fly-A-Pet Potion | **Imjuliecokiewhite**: Strawberry Hatchlings ×2 |
+| 19:41 | **l0velistars**: Kangaroo (FR) | **lovd_2772**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×13 |
+| 19:41 | **bazychko**: Snowy Bear (M), Snowy Bear (N) ×2, Golden Egg ×2 | **yuni89**: Ride-A-Pet Potion |
+| 19:41 | **Zoskiloc**: Snowy Cookie (N) | **MrPigwob**: Gemstone Egg |
+| 19:41 | **akari_bayag**: Parrot (NFR), Lion (NFR), Fly-A-Pet Potion ×3 | **soytradeadoraadopt**: Frost Dragon (FR), Hedgehog (FR) |
+| 19:41 | **lqvane**: Candyfloss Chick (NFR), Royal Palace Spaniel (MFR) | **seeiuwwq**: Hedgehog (FR), Ride-A-Pet Potion ×2, Arctic Fox |
+| 19:41 | **TrixieLulamoon41**: Ride-A-Pet Potion ×14, Pupcake | **Cofia_loo**: Munchkin Cat |
+| 19:41 | **wwexank**: Balloon Unicorn (FR), Cow (FR), Strawberry Penguin (R) | **sa0irse_5**: Owl (FR) |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
