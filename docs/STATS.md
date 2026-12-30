@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 13:41 UTC by the scrape workflow._
+_Updated 2026-12-30 13:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 13:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 77,428 | 2026-12-30T13:41 |
-| elve | 50 | 101,812 | 2026-12-30T13:40 |
+| amvgg | 50 | 77,606 | 2026-12-30T13:45 |
+| elve | 50 | 101,873 | 2026-12-30T13:46 |
 
-## AMVGG completed trades: 250,782 total
+## AMVGG completed trades: 250,812 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 2,658 |
+| 2026-12-30 | 2,688 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 13:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:41 | **mambysx**: Ride-A-Pet Potion | **iise_lov**: Angelic Mistletroll (N) ×4 |
-| 13:41 | **florence_23111**: Fly-A-Pet Potion ×2 | **shkibidi_tigan**: Vol. 2 Pets Plus Sticker Pack ×6 |
-| 13:41 | **shkibidi_tigan**: Ride-A-Pet Potion | **TeacupPlaysYT**: Cherry Blossom Flower Sticker ×18 |
-| 13:41 | **florence_23111**: Ride-A-Pet Potion | **shkibidi_tigan**: Vol. 2 Pets Plus Sticker Pack ×2 |
-| 13:41 | **Caua08_Games**: Cabbit (R), Turtle (FR), Aurelicorn, Fly-A-Pet Potion ×3, Rainbow Maker | **Alexa183199**: Balloon Unicorn (FR) |
-| 13:41 | **roykingoftheworld**: Irish Water Spaniel (R) | **ImRaelBuddy**: Ride-A-Pet Potion ×8 |
-| 13:41 | **chris_0z**: Dragonfruit Fox (MFR), Fly-A-Pet Potion | **happy123magic**: Siamese Cat (FR) |
-| 13:41 | **OOzzZz33**: Ride-A-Pet Potion ×7, Pain au Chat ×2 | **ariestriaa516**: Pink Cat (R) |
-| 13:41 | **ariana205098**: Cabbit (R) | **ErikaCat43**: Kangaroo (FR), Munchkin Cat, Fly-A-Pet Potion ×4 |
-| 13:41 | **arbusss44**: Fly-A-Pet Potion | **andrii911706**: Squid, Zodiac Minion Chick, Mr. Whiskerpips, Gingerbread Reindeer, Maine Coon, Samoyed, Arctic Hare, Cattuccino, Mrs. Whiskerpips, Leopard Cat |
-| 13:41 | **tyviull**: Dalmatian (FR), Fairy Bat Dragon (FR) | **vavonka_game**: Hedgehog (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×9 |
-| 13:41 | **babybnie**: Christmas Pudding Pup, Silly Duck | **BerryClownSoda**: Ring-Tailed Lemur |
-| 13:41 | **kartoshka_spogriba**: Pet Handler Pro Certificate | **09tz7**: Fly-A-Pet Potion |
-| 13:41 | **jboonw**: Wolf ×3, Chick, Australian Kelpie (FR), Lunar Tiger | **Maryy20563**: Ride-A-Pet Potion ×2 |
-| 13:41 | **000TeenVogue**: Kangaroo (MFR), Kangaroo (FR), Royal Palace Spaniel (MFR), Frost Fury (FR) | **Puresksxz**: Cryptid (FR) |
+| 13:46 | **89762348726379420839**: Arctic Fox, Cattuccino, Clementine Owl | **MmaT_iS**: Pancake Stack, Ride-A-Pet Potion ×8 |
+| 13:46 | **ugl4st3phan**: Royal Palace Spaniel, Pupcicle, Ghost Dog | **kartoshka_spogriba**: Fly-A-Pet Potion |
+| 13:46 | **ll5AZ**: Purrowl (N) ×3, Purrowl, Huntsman Robin | **arik_135**: Ride-A-Pet Potion |
+| 13:46 | **General_Tr33**: Matcha Cat ×4 | **spwinkllfetti**: Copycat (NFR), Ride-A-Pet Potion |
+| 13:46 | **ansatasiiaa**: Crow (FR), Peppermint Penguin (R), Copycat (N), Billy Goat (N) | **ross98715**: Owl (FR) |
+| 13:46 | **ansatasiiaa**: Crow (FR), Peppermint Penguin (R), Copycat (N) | **ross98715**: Owl (FR) |
+| 13:46 | **rhubararian**: Shadow Dragon (FR), Evil Unicorn, Goose (FR), Cabbit (FR), Fairy Bat Dragon (FR), Vampire Dragon (FR), Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×2 | **doraatje122**: Bat Dragon (FR) |
+| 13:46 | **7lynz2**: Boohoo ×18 | **aoqweza**: Ride-A-Pet Potion |
+| 13:46 | **crystalbelle1661**: Frost Phoenix (F) | **Jo42w**: Fly-A-Pet Potion |
+| 13:46 | **jagarelsa2007**: Snowy Mammoth (N) ×4 | **TicTekkToee**: Ride-A-Pet Potion |
+| 13:46 | **veloterw**: Ride-A-Pet Potion ×3 | **Gyuta003**: Pineapple Owl |
+| 13:46 | **Marilynbrandt662**: Haetae, Haetae (FR), Munchkin Cat (MFR) | **fierce238173**: Frost Dragon (FR) |
+| 13:46 | **jagarelsa2007**: Ghost Bunny (FR), Sloth (R) | **wuwsweet**: Fly-A-Pet Potion |
+| 13:46 | **SuriChiE**: Aurelicorn, Unicorn ×2, Ride-A-Pet Potion ×2, Orange Betta Fish (R) | **polinchhikk**: Grim Dragon (FR) |
+| 13:46 | **DIANO4KAJ**: Frost Fury (R), Ride-A-Pet Potion ×5 | **PrisonLifePro106**: Aurelicorn |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
