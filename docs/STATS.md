@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 04:46 UTC by the scrape workflow._
+_Updated 2026-12-30 04:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 04:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 59,649 | 2026-12-30T04:45 |
-| elve | 50 | 74,977 | 2026-12-30T04:46 |
+| amvgg | 50 | 60,004 | 2026-12-30T04:56 |
+| elve | 50 | 75,684 | 2026-12-30T04:55 |
 
-## AMVGG completed trades: 249,057 total
+## AMVGG completed trades: 249,099 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 933 |
+| 2026-12-30 | 975 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 04:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:45 | **Zenithkai02**: Snowy Fox ×5 | **dancoutryball**: Ride-A-Pet Potion |
-| 04:45 | **Kooprxz44**: Jester Dragon (MFR) ×3, Jester Dragon (NFR), Jester Dragon (FR), Jester Dragon (R), Jester Dragon ×3, Brown Bear (NFR), Ride-A-Pet Potion | **sushinooki**: Balloon Unicorn (FR), Cabbit (FR), Mermicorn (R) |
-| 04:45 | **Jackspecneraverybly**: Giraffe (FR) | **paradiseismillie**: Rainbow Maker, Moose Calf (MFR), Latte Kitsune (MFR), Flaming Fox (MFR), Jellyfish (MFR), Hare (MFR) |
-| 04:45 | **bubblerap1238**: Black Macaque (MFR) | **w0x23**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion, Hare |
-| 04:45 | **obv1abruu**: Leopard Cat (N) ×2 | **soonki_0325**: Fly-A-Pet Potion |
-| 04:45 | **usben1apple**: Strawberry Hatchlings (NFR), Strawberry Hatchlings ×2, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **trecnor**: Strawberry Shortcake Bat Dragon (FR), 2022 Birthday Party Horn |
-| 04:45 | **tisha_sally**: Diamond Dragon ×4, Ezo Flying Squirrel ×4, Gingerbread Friend ×4, Holly Moth ×4, Snowshoe Hare ×2 | **kjagwejavdjvaj**: Ride-A-Pet Potion |
-| 04:45 | **5A2here**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **me0owyysz**: Golden Walrus (NFR) |
-| 04:41 | **Bigbackdinosaur**: Space Fleet House | **luzaa_002**: Dance of Hatchlings Sticker |
-| 04:41 | **CloudAMs**: Reindeer Dragon ×16 | **Chipstymm**: Ride-A-Pet Potion |
-| 04:41 | **4ngxl_4195**: Crystal Egg ×18 | **wjsjdgbdjdjf**: Ride-A-Pet Potion |
-| 04:41 | **commonRB**: Lebkuchilla (N), Hooray | **paw4na**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 04:41 | **087x13**: Llama (NR), Stray Cat Dragon (M), Admin Abuse Egg ×2, Ginger Cat (N) | **Chipstymm**: Aurelicorn (FR) |
-| 04:41 | **yesterboni0**: Cabbit ×3, Goose, Alpaca (R), Ride-A-Pet Potion ×2 | **Chetradesxd**: Owl (FR) |
-| 04:36 | **WHOISY4NAA**: Fly-A-Pet Potion ×3 | **roykingoftheworld**: Unicorn (NFR) |
+| 04:56 | **MHE_PL0XO00**: Dalmatian (FR), Ride-A-Pet Potion ×2 | **iggy19375**: Orchid Butterfly (FR) |
+| 04:56 | **2125Cel**: Tri-horned Treehopper (NFR), Pig (NFR) | **iggy19375**: Goose (R) |
+| 04:56 | **Mistystar441**: Owl (FR), Hedgehog (FR), Ride-A-Pet Potion ×4 | **papuruanubis6**: Frost Dragon (FR) |
+| 04:56 | **xisaa_sr**: Snowshoe Hare (M) ×5 | **lilangelssss**: Ride-A-Pet Potion ×5 |
+| 04:56 | **ShinyRobinb5qv18**: Reindeer Dragon ×16 | **challenger_rockruff**: Ride-A-Pet Potion |
+| 04:56 | **soonki_0325**: Fly-A-Pet Potion | **SUPER_GORL01**: Dragonfruit Fox, Bee |
+| 04:56 | **PARAZITKA14888**: Ride-A-Pet Potion | **SUPER_GORL01**: Toy Monkey |
+| 04:56 | **Mafers_890**: Harp Seal (MR) | **9nvls**: Unicorn Horn |
+| 04:56 | **XSamxggX**: Siamese Cat (FR) | **GroyaGarden278**: Munchkin Cat, Pet Handler Pro Certificate ×8, Ride-A-Pet Potion |
+| 04:56 | **Lewraynzz**: Ride-A-Pet Potion | **Samykmr**: Angelic Mistletroll (M) |
+| 04:56 | **Marilynbrandt662**: Munchkin Cat (R) ×2, Munchkin Cat ×2, Shark Puppy (FR) ×2, Pig (FR), Crocodile (R), Candicorn ×2, Kangaroo, Kangaroo (R), Flamingo, Flamingo (R), Fairy Bat Dragon, Pig (NR), Kangaroo (FR), Capricorn (FR) | **Slimeswaztaken44**: Frost Dragon (FR) |
+| 04:56 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **luvlylayx**: Ride-A-Pet Potion |
+| 04:56 | **iq0twix**: Persian Cat (MFR), Glormy Dolphin, Golden Unicorn, Reindeer Dragon, Boohoo (N) | **elcob65**: Christmas Pudding Pup (FR) |
+| 04:56 | **Aileensaltaccount13**: Pancake Stack, Latte Kitsune | **jilljaz**: Chihuahua (M) |
+| 04:56 | **Summ3rLuvsyou**: Retired Egg ×5 | **valeriqxn**: Paint Sealer ×2 |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
