@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 09:56 UTC by the scrape workflow._
+_Updated 2026-12-30 10:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 09:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 70,035 | 2026-12-30T09:56 |
-| elve | 50 | 91,262 | 2026-12-30T09:55 |
+| amvgg | 50 | 70,201 | 2026-12-30T10:01 |
+| elve | 50 | 91,311 | 2026-12-30T10:01 |
 
-## AMVGG completed trades: 249,964 total
+## AMVGG completed trades: 249,965 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 1,840 |
+| 2026-12-30 | 1,841 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,6 +39,7 @@ _Updated 2026-12-30 09:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:01 | **AltF1shSt1cks**: Mermicorn (MFR) | **kaibodydump**: Aurelicorn (MFR), Strawberry Hatchlings (MFR) |
 | 09:56 | **Charlottesstxr**: Garden Egg ×10 | **kk33kzq**: Ride-A-Pet Potion |
 | 09:56 | **Shannonxsummers**: Werewolf (R) | **sjskbdbsnsks**: Danger Egg, Woodland Egg, Urban Egg ×3, Ocean Egg ×5, Desert Egg ×8 |
 | 09:56 | **Cat503180**: Aurelicorn (N), Turtle (NFR), Pig (R), Fly-A-Pet Potion | **kiostockers**: Evil Unicorn (FR), Ride-A-Pet Potion |
@@ -53,7 +54,6 @@ _Updated 2026-12-30 09:56 UTC by the scrape workflow._
 | 09:51 | **alisawwou**: Arctic Reindeer (FR), Turtle (NFR), Ride-A-Pet Potion | **kiostockers**: Evil Unicorn (FR) |
 | 09:51 | **LevelMisisAnastasiya**: Groundhog (NR) | **RecomplyTaker**: Albino Monkey (FR) |
 | 09:51 | **sxpabg**: Aestus (R) | **syzreenn**: Ride-A-Pet Potion ×2 |
-| 09:51 | **0Neizvestnost0**: Hare ×2, Golden Lettuce | **soonki_0325**: Fly-A-Pet Potion ×4 |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
