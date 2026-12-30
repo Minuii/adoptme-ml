@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 08:01 UTC by the scrape workflow._
+_Updated 2026-12-30 08:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 08:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 66,162 | 2026-12-30T08:01 |
-| elve | 50 | 85,362 | 2026-12-30T08:01 |
+| amvgg | 50 | 66,483 | 2026-12-30T08:11 |
+| elve | 50 | 86,022 | 2026-12-30T08:11 |
 
-## AMVGG completed trades: 249,658 total
+## AMVGG completed trades: 249,689 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 1,534 |
+| 2026-12-30 | 1,565 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:01 | **08koala80**: Blue Jay (M) | **Lovekv**: Fly-A-Pet Potion |
-| 08:01 | **Emilycake_03**: Chihuahua (FR) | **Joey10_tt**: Ride-A-Pet Potion |
-| 08:01 | **OnlyMeOlia**: 2022 Birthday Party Hat | **uziizvt**: Fly-A-Pet Potion ×14 |
-| 08:01 | **danfg3654**: Goose (NR) | **JustDo_It097**: Strawberry Hatchlings (NFR) ×2, Cow (FR) |
-| 08:01 | **Officalyuichi**: Aurelicorn, Christmas Pudding Pup, Solaris | **archie_290**: Pig (FR) |
-| 08:01 | **Myr_maychik**: Siamese Cat (FR), Crocodile (R) | **Hikonik**: Alpaca, Ride-A-Pet Potion, Dragonfruit Fox |
-| 08:01 | **allsquvs**: Christmas Pudding Pup, Great Pyrenees (N) | **BAHILA104**: Cherry Blossom Hang Glider |
-| 08:01 | **roykingoftheworld**: Goose | **11Anime_Love1**: Aurelicorn ×4, Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 08:01 | **kfr_9190**: Mini Pig, Cow (FR), Sugar Glider (FR), Turtle (FR), Munchkin Cat (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×4, Pet Handler Pro Certificate | **ross98715**: Parrot (FR) |
-| 08:01 | **CredibleEmaballerina**: Ride-A-Pet Potion ×2 | **Baconkingonlyx_x2**: Fly-A-Pet Potion |
-| 08:01 | **123Itz_Charlotte**: Ezo Flying Squirrel | **aubrey_plays173**: Purrowl |
-| 08:01 | **MarilynBrandt953**: Kangaroo (FR), Unicorn Horn, Spring Bunny Hood | **usben1apple**: Alley Cat (MFR) |
-| 08:01 | **altacocount_0**: Black Rhino (M), Rubber Ducky (M), Jiggly Jerboa (M) | **Akshaytherunerr**: Ride-A-Pet Potion |
-| 08:01 | **iqitotoru**: Baku (MFR) | **aquxsz**: Ice Cream Hermit Crab (NFR) |
-| 08:01 | **Chxssxn**: Elephant (NFR) | **elissaa2012**: Cabbit (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 08:11 | **sugardollzs**: Snowshoe Hare ×2 | **daisypeples20**: Retired Egg ×9 |
+| 08:11 | **amxpayt1**: Hydra (NFR) | **the3reveng**: Fly-A-Pet Potion |
+| 08:11 | **boaazqx**: Dalmatian (FR) | **1LYFIREX0**: Aurora Fox (MFR) |
+| 08:11 | **caandynecklaces**: Pelican (MFR), Aurelicorn (M), Taco | **1LYFIREX0**: Shadow Dragon (FR) |
+| 08:11 | **Drfplroz20852**: Pancake Stack ×11 | **YakubisoSon**: Turtle (FR) |
+| 08:11 | **jr26337**: Toaster Hat, Spring Bunny Hood, Unicorn Backpack, Red Dutch Guinea Pig ×2, Ride-A-Pet Potion, Rainbow Stroller | **YakubisoSon**: Turtle (FR) |
+| 08:11 | **LadyHackYT**: Cake Friend ×3, Burger Bun Hat | **mociiiiiihayhay**: Ride-A-Pet Potion ×2 |
+| 08:11 | **Fracti0us**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×6 | **xxxarix20**: Kangaroo (R) |
+| 08:11 | **jypit0410j**: Owl (MFR), Giant Panda (FR) | **Noob_saber000**: Monkey King (MFR) ×2, Flamingo (MFR), Bald Eagle (MFR), Rainbow Maker, Rose Dragon (MFR), Dalmatian (FR), Cabbit (R), Cow (FR), Halo, Angel Wings, Harp Seal (N) |
+| 08:11 | **w1shingw3llI**: Peahen (R) | **kolbasca_top**: Pom Pom Lemming (M) |
+| 08:11 | **rottingroyaltyyy**: Cryptid (FR), Cabbit (R), 2022 Birthday Cake | **princessolivahehe**: Balloon Unicorn (FR), Fly-A-Pet Potion |
+| 08:11 | **kolbasca_top**: Chocolate Dutch Guinea Pig | **hiitsmekent10**: Ride-A-Pet Potion |
+| 08:11 | **Rblx_Inept1105125**: Ocean Egg ×4 | **XzMonolds**: Pet Handler Pro Certificate |
+| 08:11 | **payungoreng**: Purple Heart Glasses ×2 | **Stellamausilein1344**: Unfortunate Eyelashes |
+| 08:11 | **Talia_Tulip123**: Blazing Lion (FR) | **Zeshot_07**: Cryptid (FR) |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
