@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 13:26 UTC by the scrape workflow._
+_Updated 2026-12-30 13:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 13:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 76,909 | 2026-12-30T13:26 |
-| elve | 50 | 101,087 | 2026-12-30T13:25 |
+| amvgg | 50 | 77,100 | 2026-12-30T13:31 |
+| elve | 50 | 101,126 | 2026-12-30T13:31 |
 
-## AMVGG completed trades: 250,700 total
+## AMVGG completed trades: 250,747 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 2,576 |
+| 2026-12-30 | 2,623 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 13:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:21 | **Cowboy_thatsme**: Jeff's Nametag | **helloworldimurqueen**: Ride-A-Pet Potion, Mochi Meow ×2 |
-| 13:21 | **AL1C3W0RLDD**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×5, Pet Handler Pro Certificate ×3 | **02_Hxl**: Elephant (R) |
-| 13:21 | **pepe20365**: Snow Globe Box ×2 | **vieqns**: Retired Egg ×3 |
-| 13:16 | **add1wxDDD**: Hedgehog (FR), Fly-A-Pet Potion ×2 | **Jinv08**: Goose (R), Halo |
-| 13:16 | **cutielavv**: Ice Cream Cone Hat ×2, Owlbear | **Sillyseal_026**: Brown Bear (FR), Great Pyrenees (NR), Water Rabbit (N), Chocolate Dutch Guinea Pig (NR) |
-| 13:16 | **jagarelsa2007**: Golden Dragon (M) | **kartoshka_spogriba**: Fly-A-Pet Potion |
-| 13:16 | **Azamiscrt**: Diamond Mahi Mahi, Endangered Egg, Admin Abuse Egg ×2, Gemstone Egg ×3, Fairytale Egg, Aztec Egg, Garden Egg, Golden Griffin ×2, Japan Egg, Crimson Cape ×2, Ginger Cat ×2, Diamond Egg | **KenmaKozumePlayz**: Ride-A-Pet Potion ×2 |
-| 13:16 | **laurwntiuz_18**: Fly-A-Pet Potion ×3 | **roykingoftheworld**: Unicorn (NFR) |
-| 13:16 | **jagarelsa2007**: Easter Bunny (M) | **Icerbx_05**: Fly-A-Pet Potion |
-| 13:16 | **Yasaas13**: Cow (FR), Chocolate Chip Bat Dragon (FR), Butter Knife | **Skygui777**: Rainbow Maker |
-| 13:16 | **bloodymedsss**: Ride-A-Pet Potion ×5 | **etisjteyiwi**: Matcha Cat |
-| 13:16 | **CloakClover8169**: Copycat (M) | **kittycatkathy7523**: Christmas Pudding Pup (MFR), Chocolate Dutch Guinea Pig (MFR), Spring Bunny Feet |
-| 13:16 | **Sillymeow326**: Goose, Arctic Reindeer (FR), Pet Handler Pro Certificate | **dghgghhfghghghn**: Candyfloss Chick (NR), Undead Jousting Horse (R) |
-| 13:16 | **ADDOPTMEFARM4**: Lebkuchilla ×9 | **LVNA_XVZ**: Aurelicorn |
-| 13:16 | **KatsuTatsuya**: Kangaroo (FR) ×2, Elephant (FR), Albino Monkey (FR), Unicorn Horn, Fly-A-Pet Potion ×2 | **Daniel_Sparkly262**: Evil Unicorn (FR) |
+| 13:31 | **mochi_241208**: Purrowl | **vieqns**: Retired Egg ×4 |
+| 13:31 | **Infinite_yuri2**: Black Chow-Chow (NR), Chocolate Dutch Guinea Pig (NFR), Dragon (FR) | **PrisonLifePro106**: Aurelicorn |
+| 13:31 | **minecraftpio2007**: Munchkin Cat | **xtentacion148**: Shark Puppy (R) |
+| 13:31 | **8qgdiw9**: Ezo Flying Squirrel ×12 | **Chocolate_papi134**: Ride-A-Pet Potion |
+| 13:31 | **wwexank**: Balloon Unicorn (FR), Aurelicorn, Fly-A-Pet Potion ×9, Ride-A-Pet Potion | **Skygui777**: Giant Panda (FR), Chocolate Chip Bat Dragon (FR) |
+| 13:31 | **Qu33nDQCrimsonO19932**: Snowy Walrus (M) ×2 | **supersuspens**: Ride-A-Pet Potion ×2 |
+| 13:31 | **revcakee**: Pupcicle (MFR), Shrew (R) | **Playxic**: Yeti (MR) |
+| 13:31 | **botoxedbody**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **pechenkaFLY**: Strawberry Tortle |
+| 13:31 | **lisha_antat1234**: Angelic Mistletroll ×4, Admin Abuse Egg ×4 | **kakushka_puk5**: Angelic Mistletroll (N) |
+| 13:31 | **GVORqW**: Ride-A-Pet Potion ×3 | **yhunannpogi_123**: Hooray ×18 |
+| 13:31 | **good_dayforchil**: Munchkin Cat | **tradefoorgood3**: Fly-A-Pet Potion ×7 |
+| 13:31 | **AsianIceCold**: Arctic Fox (NFR) | **katesyiii**: Fairy Bat Dragon (FR) |
+| 13:31 | **mambysx**: Holly Moth (M) | **etisjteyiwi**: Ride-A-Pet Potion |
+| 13:31 | **jr26337**: Strawberry Shortcake Bat Dragon Backpack, Ice Cream Cone Hat | **balance_ll**: Pig (R) |
+| 13:31 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **FedoraQuins**: Ride-A-Pet Potion, Cracked Egg |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
