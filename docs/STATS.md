@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 10:26 UTC by the scrape workflow._
+_Updated 2026-12-30 10:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 10:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 70,975 | 2026-12-30T10:25 |
-| elve | 50 | 92,569 | 2026-12-30T10:25 |
+| amvgg | 50 | 71,140 | 2026-12-30T10:31 |
+| elve | 50 | 92,616 | 2026-12-30T10:31 |
 
-## AMVGG completed trades: 250,050 total
+## AMVGG completed trades: 250,077 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 1,926 |
+| 2026-12-30 | 1,953 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 10:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:25 | **spwinkllfetti**: Balloon Unicorn (NFR), Peppermint Penguin (NFR), Cow (NFR), Bush Elephant (NFR) | **000200ABELLA**: Cryptid (MFR) |
-| 10:25 | **0wzxc**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **roykingoftheworld**: Pig (R) |
-| 10:21 | **jr26337**: Lion Cub (NR) | **eIIa_2908**: Munchkin Cat (FR), Strawberry Shortcake Bat Dragon Backpack, Ice Cream Cone Hat |
-| 10:21 | **camiilita_7w7**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×8, Golden Lettuce, Spring Bunny Hood | **bleSSSed_sonechka**: Turtle |
-| 10:21 | **nafilow**: Sugar Glider (R), Ride-A-Pet Potion ×4 | **jypit7p179**: Chocolate Chip Bat Dragon (FR) |
-| 10:21 | **zebiethebacon**: Ride-A-Pet Potion ×2, Burger Bear (NFR) | **Belen7267**: Copycat |
-| 10:21 | **kittykatloverrr1**: Reindeer Dragon ×2 | **7Star_Twinkle7**: Kitty Biscuit |
-| 10:21 | **AMAZINGPOWERFUL456**: Strawberry Hatchlings | **sha4rn4_21**: Ride-A-Pet Potion ×8 |
-| 10:21 | **Copyology**: Glormy Leo (MFR), Hare (MFR) | **wldnsdlrnldudna**: Bald Eagle (MFR) |
-| 10:21 | **02_Hxl**: Border Collie (R) | **Katya_1922**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×10 |
-| 10:21 | **ripindra350**: Munchkin Cat (R), Pig (FR) | **4cosha**: Turtle (R) |
-| 10:21 | **Shynisocool**: Ride-A-Pet Potion ×2 | **empty09898**: Mochi Meow ×18 |
-| 10:21 | **hellokitty_k123**: Oakee | **Mia_dragon11**: Buffalo |
-| 10:21 | **myAccountKLASSHO_MHE**: Goth Shoes, Ride-A-Pet Potion ×3 | **L3XXIIQN**: Ice Cream Cone Hat |
-| 10:21 | **MissGirlHUR1Y3**: Arctic Fox (FR) | **meowuwuowomeowmeow**: Unicorn (M) |
+| 10:31 | **oh_eql**: Ginger Cat (NFR), Budgie Witch, Camel, Chocolate Labrador, Donkey, Stygian Owl, Granny Wolf, Orangutan, Parakeet | **Binzipilia228**: Ride-A-Pet Potion |
+| 10:31 | **Galaxy_Magda02**: Ride-A-Pet Potion ×3, Snowshoe Hare (M) | **Usaiaiaaqs**: Meerkat |
+| 10:31 | **Jebrxgig**: Strawberry Penguin (R), Polar Bear (FR), Dragonfruit Fox (NR), Chocolate Dutch Guinea Pig (N) | **amvgg_tradin**: Flamingo (FR) |
+| 10:31 | **ataraksuu**: Ice Cream Cone Hat | **supersuspens**: Fly-A-Pet Potion ×3 |
+| 10:31 | **Paletazow**: Crow (MFR), Owl (MFR), Orchid Butterfly (MFR), Hot Doggo (MFR), Chocolate Chip Bat Dragon (MFR), Frost Dragon (NFR), Cryptid (FR), Owl (NFR), Swan (NFR), Ride-A-Pet Potion ×2 | **ljwempire777**: Bat Dragon (MFR) |
+| 10:31 | **usrnessa**: African Wild Dog (FR), Aurelicorn (NFR), German Shepherd (MFR), Great Pyrenees (MFR), Fleur De Ice (MFR), Tilcayo (R), Cow Calf (MR), Dragonfruit Fox (MFR), Christmas Pudding Pup (FR), Summer Walrus (M), Reindeer Dragon (MFR), Cherry Blossom Hang Glider, Skeleton Winged Glider, Reindeer Stroller | **xXDreamqcloudsXx**: Frost Dragon (FR) |
+| 10:31 | **AmberStarKB**: Cow (FR), Pig (R) ×2 | **yulyul909**: Dalmatian (FR) |
+| 10:31 | **FrostyLife8382**: Pet Handler Pro Certificate ×2 | **sparrowsiin**: Ride-A-Pet Potion ×4 |
+| 10:31 | **Charlottesstxr**: Moon Egg ×12 | **ikabackflip**: Ride-A-Pet Potion |
+| 10:31 | **Charlottesstxr**: Garden Egg ×10 | **ikabackflip**: Ride-A-Pet Potion |
+| 10:31 | **Adae_bear**: Arctic Fox (FR) | **VikaK123456A**: Red Squirrel (MFR) |
+| 10:31 | **Melinakift12**: Ninja Monkey (NFR) | **aligamer4089**: Frost Fury (FR) |
+| 10:31 | **VikaK123456A**: Spring Bunny Nose, Fairy Wings | **Tena_IsPeakfr**: Propeller Hat, Alien Eyes Hat |
+| 10:31 | **kdkejwjsjd**: Cow (FR) ×6, Chocolate Chip Bat Dragon (FR), Flamingo (FR) | **Erinmedin**: Frost Dragon (FR) |
+| 10:31 | **TheDreamOn**: Cow (FR), Candyfloss Chick (FR), Candicorn (FR), Albino Monkey (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Yizukixx**: Evil Unicorn (FR) |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
