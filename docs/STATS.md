@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 10:11 UTC by the scrape workflow._
+_Updated 2026-12-30 10:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 10:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 70,519 | 2026-12-30T10:11 |
-| elve | 50 | 91,882 | 2026-12-30T10:11 |
+| amvgg | 50 | 70,662 | 2026-12-30T10:16 |
+| elve | 50 | 91,910 | 2026-12-30T10:16 |
 
-## AMVGG completed trades: 250,001 total
+## AMVGG completed trades: 250,013 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 1,877 |
+| 2026-12-30 | 1,889 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 10:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:16 | **3t3rjdu2**: Dango Penguins (R), Thunderfisher (N) | **KOTbl_BOuTEL1**: Fly-A-Pet Potion |
+| 10:16 | **cIi7toru**: Orbweaver Glider | **7Star_Twinkle7**: Ezo Flying Squirrel Glider |
+| 10:16 | **4cosha**: Jekyll Hydra (R), Ride-A-Pet Potion | **zxry_f0**: Christmas Pudding Pup (NFR), Tilcayo, Wolf (MFR) |
+| 10:16 | **1luvchloeee**: Sugar Glider (NFR), Cabbit (FR), Unicorn Horn | **lmria009**: Balloon Unicorn (FR) |
+| 10:16 | **RuthJavxn**: Crow (MFR), Giraffe (FR), Dalmatian (FR), Cabbit (FR) | **Meown_ii**: Owl (FR) ×7 |
+| 10:16 | **lvdalt**: Silverback Gorilla (MFR), Snowy Cookie, Reindeer Dragon, Kakapo (M) | **Linochkaa993**: Arctic Reindeer (FR) |
+| 10:16 | **XxAlexTheBossVibesxX**: Strawberry Hatchlings | **roundy_headd**: Lion Cub |
+| 10:16 | **Azamiscrt**: Angelic Mistletroll (N) ×4 | **kakushka_puk5**: Ride-A-Pet Potion |
+| 10:16 | **Azamiscrt**: Count Slothula, Dolphin (R), Parakeet (M) | **Veylielle**: Ride-A-Pet Potion |
+| 10:16 | **Hello_555819**: Arctic Fox (R), Crocodile (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×14 | **Melki_kite**: Cabbit (FR) |
+| 10:16 | **Haineila2**: Ride-A-Pet Potion ×8 | **its_ShielaOmgCoOL**: Strawberry Hatchlings |
+| 10:16 | **snoweeelatte**: White Choccybunny (M) ×2, Snorgle (M), Stygian Owl (M), Aye Aye (M) | **kotik457863**: Ride-A-Pet Potion ×3 |
 | 10:11 | **krytoutwix**: Snow Globe Box ×18 | **nkiino**: Crystal Egg ×9 |
 | 10:11 | **hokoZoZ**: Spring Bunny Hood, Ride-A-Pet Potion ×2 | **a_ac3yy**: Ice Cream Cone Hat |
 | 10:11 | **zakroy1rotuk**: Tilcayo (R), Aurelicorn (R), Dalmatian (FR) | **XxlambadguyxX**: Hedgehog (FR) |
-| 10:11 | **mambysx**: Royal Palace Spaniel | **florence_23111**: Snowy Bear ×16 |
-| 10:11 | **krytoutwix**: Burger Bear, White Choccybunny, King Bee, Retired Egg | **Mariyansofi**: Ride-A-Pet Potion |
-| 10:06 | **Andeliz10_3**: Admin Abuse Egg, Endangered Egg ×3 | **margo222671**: Rhino Beetle |
-| 10:06 | **Kathleen_Zero1094**: Ride-A-Pet Potion | **2heartily**: Mochi Meow ×11 |
-| 10:06 | **puppy_2011owo**: Ezo Flying Squirrel (N) ×3 | **Litschi_270**: Ride-A-Pet Potion |
-| 10:06 | **puppy_2011owo**: Chihuahua (N) ×2 | **hiitsmekent10**: Ride-A-Pet Potion ×2 |
-| 10:06 | **carlotta_2317**: Cherry Blossom Hang Glider | **justacute_girl26**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 10:06 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **2heartily**: Ride-A-Pet Potion, Cracked Egg |
-| 10:06 | **M4rflb**: Strawberry Hatchlings (N), Quokka (N) | **xxxmystical_vibezxxx**: Strawberry Hatchlings (NFR) |
-| 10:06 | **RajaJawa0404**: Purrowl ×12 | **Maximbuba123**: Ride-A-Pet Potion |
-| 10:06 | **HuGe_123cAt**: Fly-A-Pet Potion | **ordinarythingsx**: Badger (M), Bunny (M), Rabbit (M), White Choccybunny (M) |
-| 10:06 | **snoweeelatte**: Harp Seal, Angus Cow (M), Jiggly Jerboa (M), Chestnut Glyptodon (M), Cocoadile (M) | **svetap112233**: Ride-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
