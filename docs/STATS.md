@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 19:01 UTC by the scrape workflow._
+_Updated 2026-12-30 19:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 19:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 88,539 | 2026-12-30T19:01 |
-| elve | 50 | 117,590 | 2026-12-30T19:01 |
+| amvgg | 50 | 88,886 | 2026-12-30T19:11 |
+| elve | 50 | 118,340 | 2026-12-30T19:10 |
 
-## AMVGG completed trades: 252,297 total
+## AMVGG completed trades: 252,319 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 4,173 |
+| 2026-12-30 | 4,195 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 19:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:01 | **yoyo72034**: Crystal Egg ×13, Beluga Whale (N), Gumball Caterpillar (N) | **ggTyki9_00**: Ride-A-Pet Potion |
-| 19:01 | **frankiex804**: Reindeer Dragon ×16 | **PR1M3L3AF**: Ride-A-Pet Potion, Cracked Egg |
-| 19:01 | **helloworldimurqueen**: Red Panda, Pomeranian, Mummy Spider ×2, Ranger Beaver, River Otter, Fairytale Egg ×3 | **sweetlittlegf**: Catte |
-| 19:01 | **jboonw**: Palanquin Stroller, Red Wagon Stroller, Strawberry Stroller, Rocket Ship Stroller, Car Stroller, Pea Pod Stroller, Catapult Stroller, Triple Stroller ×2, Double Stroller ×2, Toilet Stroller, Droplet Stroller, Froggy Stroller | **kolbasca_top**: Ride-A-Pet Potion |
-| 19:01 | **caxarok_1doma**: Turtle (FR) | **ugl4st3phan**: Fly-A-Pet Potion ×15 |
-| 19:01 | **jebh82ok**: Chocolate Dutch Guinea Pig (N), Ride-A-Pet Potion | **myfishdrownedinpee**: Frost Fury (FR) |
-| 19:01 | **jzmeenkathebben**: Copter Hat, Ant (M) | **iiSimplylvxy**: Fly-A-Pet Potion |
-| 19:01 | **lalafan966**: Unicorn Horn, German Shepherd (MFR) | **Tusk_xxd**: Majestic Pony (MFR) |
-| 19:01 | **ZasminaKazonn**: French Bulldog, Moose Calf, Tuxedo Cat | **melynagamer3**: French Bulldog (N) |
-| 19:01 | **Deadpool9016555555**: Parrot (FR), Crow (FR), Alley Cat (NR) | **Bartoxo2007**: Crow (NFR), Ride-A-Pet Potion ×5 |
-| 19:01 | **krytoutwix**: Crystal Egg ×18 | **msgarcia4**: Ride-A-Pet Potion |
-| 19:01 | **Tates1ush**: Siamese Cat (FR), Cow (FR) | **irllyluvroseannepark**: Amethyst Penguin |
-| 19:01 | **BillCipherLover1st**: Strawberry Hatchlings (R), Enchanted Broomstick | **Vip47159**: Aurelicorn |
-| 19:01 | **beatsvic**: Bat Dragon (MFR) | **ljwempire777**: Owl (MFR) ×2, Crow (MFR), Parrot (MFR), Hot Doggo (MFR), Fly-A-Pet Potion, Owlbear (MFR) |
-| 19:01 | **Giovello1241**: Jester Dragon (FR), T-Rex, Dire Wolf (N) | **wixxoql**: Phoenix (NR), Unicorn (F) |
+| 19:06 | **Hey_III3**: Cow (FR), Cow (R) | **zloebankas**: Hedgehog (R) |
+| 19:06 | **HuGe_123cAt**: Ride-A-Pet Potion | **d4rlingjazzy**: Golden Corn |
+| 19:06 | **Furryinreallaif**: Fly-A-Pet Potion, Shetland Pony Light Brown | **sonic_86822**: Spring Bunny Nose |
+| 19:06 | **jellycatmar**: Honey Badger (MFR), Royal Corgi (MFR) | **Dy1an9898**: Jellyfish (MFR) |
+| 19:06 | **A68_7f**: Aurelicorn, Ride-A-Pet Potion ×2, Snow Owl (R) | **helloiamaakt**: Grim Dragon (R) |
+| 19:06 | **girlgameraaaaaaa**: Golden Lettuce | **sunday0_01**: Fly-A-Pet Potion |
+| 19:06 | **love_cat6242**: Sakura Spirit (R), Fly-A-Pet Potion, Glormy Dolphin, Motorized Sofa, Chihuahua, Blossom Snake, Choco Penguin, Gingerbread Friend (N) ×2 | **AL0HASUNNYX0**: Tortoiseshell Guinea Pig |
+| 19:06 | **1uvnyny**: Toasty Red Panda (MR), Chocolate Dutch Guinea Pig ×6 | **anutik_awesome**: Chocolate Dutch Guinea Pig (NR) ×2 |
+| 19:06 | **Jvhfhhgjnvjhgj**: Leopard Cat | **AdorbsxSparkles2**: Unfortunate Eyelashes |
+| 19:06 | **Kirikocutie8**: Jekyll Hydra (FR), Ride-A-Pet Potion, Firefly | **LIKAN_0410**: Turtle (FR) |
+| 19:06 | **jinmyzone**: Love Bird (MR), Copycat, Mini Schnauzer (N), Brown Bear (R), Robo Dog (NFR), Chocolate Chow-Chow (NR), Ride-A-Pet Potion, Majestic Pony, S'mores Raccoon | **WhiteJackk4**: Turtle (FR) |
+| 19:06 | **DeanSpnSammy**: Siamese Cat (R), Brown Bear (R), Jester Dragon, Shrew, Christmas Pudding House | **KotMonster7**: Cow (FR), Ride-A-Pet Potion |
+| 19:06 | **Pinky123ui2**: Haetyphoon ×16 | **WhiteJackk4**: Goose (FR) |
+| 19:06 | **frankiex804**: Reindeer Dragon ×18 | **TZY530**: Ride-A-Pet Potion, Broken Egg |
+| 19:06 | **ZackfairtXz**: Shadow Dragon Ducky (F), Orangutan (NFR), Christmas Spirit (NFR) | **Unicorn_fan22123**: Ride-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
