@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 22:41 UTC by the scrape workflow._
+_Updated 2026-12-30 22:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 22:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 96,055 | 2026-12-30T22:41 |
-| elve | 50 | 129,009 | 2026-12-30T22:40 |
+| amvgg | 50 | 96,229 | 2026-12-30T22:45 |
+| elve | 50 | 129,075 | 2026-12-30T22:46 |
 
-## AMVGG completed trades: 253,328 total
+## AMVGG completed trades: 253,359 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 5,204 |
+| 2026-12-30 | 5,235 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 22:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:41 | **dianadonatlove**: Throwback Egg ×3, Retired Egg ×3, Endangered Egg, Admin Abuse Egg, Cracked Egg ×5 | **payungoreng**: Zodiac Minion Chick |
-| 22:41 | **Blaze_SavageYT**: Tegu (MF) | **Luna_Loud096**: Ride-A-Pet Potion |
-| 22:41 | **Blaze_SavageYT**: Pudding Cat (M) | **Luna_Loud096**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 22:41 | **ttrillaaa**: Flower Power Duckling, Happy Duckling (MR), Chocolate Dutch Guinea Pig | **806abby**: Flower Power Duckling (MFR) |
-| 22:41 | **hvesser11**: Crow (FR), Jellyfish (MFR), Parrot (FR), Cow (FR) ×2, Ram (MFR), Mecha Meow (N) | **yoursocksstink2**: Shadow Dragon (FR), Majestic Pony |
-| 22:41 | **IMAO_Kiy23ALT**: Arctic Fox (FR) | **Reimii00**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
-| 22:41 | **harusitan**: Ride-A-Pet Potion | **justacute_girl26**: Crystal Egg ×18 |
-| 22:41 | **Charlottesstxr**: Dango Penguins | **3grindeacc**: Ride-A-Pet Potion |
-| 22:41 | **cbjuegn**: Cattuccino (N), Yellow-Lipped Sea Krait (N), Frankenfeline (N) | **Sartebonne**: Ride-A-Pet Potion |
-| 22:41 | **Xnixht**: Arctic Reindeer (FR) ×2, Evil Unicorn (FR) | **kokoMiddleman**: Owl (FR) |
-| 22:41 | **super_dishik**: Spring Bunny Nose, Clockwork Mouse (M) | **realpdrilla1**: Pine Marten (M) |
-| 22:41 | **wwexank**: Owl (FR), Kangaroo (FR) ×2, Toaster Hat, Ride-A-Pet Potion | **a1ramssitt4**: Dalmatian (NFR), Alpaca (N) |
-| 22:41 | **Skygui777**: Giant Panda (FR), Toaster Hat, Flower Power Duckling (MR) | **MAKS_TOKS2**: Balloon Unicorn (FR) |
-| 22:41 | **Shinebright122131**: Flamingo (NFR) | **Xgamingwith_billiex**: Fairy Bat Dragon (NFR) |
-| 22:41 | **ruinedbleeded**: Rainbow Maker, Siamese Cat (R), Siamese Cat, Candicorn (R) | **misterthejester**: Candicorn (MFR) |
+| 22:45 | **yuni89**: Ride-A-Pet Potion | **H34RTSF0R_J3NTRY**: Snowy Fox ×5 |
+| 22:45 | **Valopraa302**: Chicken (R) | **Dianatorgoo**: Fly-A-Pet Potion |
+| 22:45 | **Valopraa302**: Llama | **Dianatorgoo**: Fly-A-Pet Potion |
+| 22:45 | **Gumbalots**: Cheetah (NR), Ring-Tailed Lemur (NR), Majestic Pony (NFR), King Bee (NR), Fleur De Ice (NR) | **Tone_ton2**: Bush Elephant (NFR) |
+| 22:45 | **barrackpalinka1**: Firefly (MFR), Robo Dog (MFR) | **AshNeedsTheHolyWater**: Lavender Dragon (MFR) |
+| 22:45 | **ErikaLa_Proxd**: Aurelicorn (FR) | **HoppyRabbity**: Lebkuchilla (N), Christmas Pudding Pup, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 22:45 | **Ballparkrange**: Buffalo (MFR) | **mateo204133**: Ride-A-Pet Potion |
+| 22:45 | **BCOOLECAT11**: Bush Elephant (MFR) | **PrincessArellia**: Evil Unicorn (NFR), Polar Bear, Ride-A-Pet Potion |
+| 22:45 | **Kimsxker**: Fairy Bat Dragon (FR), Ride-A-Pet Potion | **Ellaplayz91206**: Honey Badger (N) |
+| 22:45 | **Gluminnn**: Arctic Fox (FR) | **putridiecro**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×6 |
+| 22:45 | **rexy_7830**: Angel Wings, Copycat, Fly-A-Pet Potion, Ride-A-Pet Potion | **minchik1n**: Cow (FR) |
+| 22:45 | **Fantasticgameyy**: Balloon Unicorn (FR), Tiny Wings | **JenPlaysBS**: Siamese Cat (MFR) |
+| 22:45 | **kiruuz0**: Giraffe (FR), Turtle (FR) ×2, Turtle (R), Pig (R) | **maxwertaq**: Owl (NFR) |
+| 22:45 | **GrindAccount_N1**: Orchid Butterfly (R), Orchid Butterfly, Diamond Butterfly (FR), Unicorn Backpack | **C2pid1xx**: Balloon Unicorn (FR) |
+| 22:45 | **obviixcerys**: Nessie (FR) | **OlsbySkog_314**: Snowy Fox ×18 |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
