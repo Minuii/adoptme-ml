@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 02:41 UTC by the scrape workflow._
+_Updated 2026-12-30 02:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 02:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 55,308 | 2026-12-30T02:41 |
-| elve | 50 | 68,397 | 2026-12-30T02:40 |
+| amvgg | 50 | 55,500 | 2026-12-30T02:45 |
+| elve | 50 | 68,489 | 2026-12-30T02:46 |
 
-## AMVGG completed trades: 248,663 total
+## AMVGG completed trades: 248,705 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 539 |
+| 2026-12-30 | 581 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 02:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:36 | **ImBrokee_0**: Ride-A-Pet Potion | **me0owyysz**: Thinking Hat |
-| 02:36 | **Ana_Thereza7**: Snowy Cookie ×15 | **MilothefoxYT56**: Ride-A-Pet Potion |
-| 02:36 | **luvliehanni**: Ride-A-Pet Potion ×4 | **Gian_adolo12**: Spring Bunny Hood |
-| 02:36 | **Lil1chka1**: Goat (R), Water Rabbit (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **iiR3ALPEBBL3Sii**: Water Rabbit (M), Pupcicle |
-| 02:36 | **PunkPudd1e**: Albino Monkey (NFR), Unicorn (MFR), Spring Bunny Hood, Ankylosaurus (M) | **josePC245**: Dalmatian (FR) |
-| 02:36 | **Yasaas13**: Sugar Glider (MFR), Goose, 2022 Birthday Cake | **kaibodydump**: Giant Panda (FR), African Wild Dog (FR), Rainbow Maker, Chocolate Chip Bat Dragon (FR) |
-| 02:36 | **tumblelina_123**: Frostbite Bear | **Masiyiko**: Many Mackerel |
-| 02:36 | **killerman_xd1**: Snowy Fox ×9 | **h4_cd**: Ride-A-Pet Potion ×3 |
-| 02:36 | **xiala111**: Giant Blue Scarab (MFR) | **LadyHackYT**: Aurelicorn |
-| 02:36 | **h4_cd**: Fly-A-Pet Potion | **Mariarbx77**: Mythic Egg ×4 |
-| 02:36 | **h4_cd**: Ride-A-Pet Potion ×6 | **Crystal_34530**: Holly Moth (M) ×6 |
-| 02:36 | **Adduser_rruinedsoul**: Elephant (R) | **triggmore30**: S'mores Raccoon (M) |
-| 02:36 | **HE4RTS_4CECE**: Lebkuchilla ×4, Ride-A-Pet Potion | **laviluz**: Lebkuchilla (N) |
-| 02:36 | **jenismybestiex**: Llama (MFR), Drake (MFR), Chicken (MFR) | **LE3PUP**: Meerkat (MFR) |
-| 02:36 | **jellycatmar**: Lavender Dragon (MFR), Flaming Fox (MFR) | **jenismybestiex**: Meerkat (MFR) |
+| 02:45 | **nyxiviaa**: Kangaroo (FR), Turtle (FR) | **nogaadoptme10**: Strawberry Shortcake Bat Dragon (FR) |
+| 02:45 | **andresin1402**: Aussie Egg | **altaccountlasagna**: Rose Dragon (R) |
+| 02:45 | **nogaadoptme10**: Rainbow Maker, Candicorn (NR), Ride-A-Pet Potion ×2, Chihuahua (N) | **Kety222222222**: Candyfloss Chick (NFR), Jellyfish (NFR) |
+| 02:45 | **Koshka_Alinka8**: Matcha Cat | **itsaclock1**: Fly-A-Pet Potion ×3 |
+| 02:45 | **jagarelsa2007**: Pain au Chat ×11 | **ireallylove_food6**: Fly-A-Pet Potion |
+| 02:45 | **nogaadoptme10**: Turtle (FR) | **Jkuroma**: Copycat (NFR) |
+| 02:45 | **DuckyMuffinz**: Mistletoe Mimic Dust, Cracked Egg | **c_ischeese**: Retired Egg ×18 |
+| 02:45 | **Osakana63**: Dirty Ducky (M), Skelicorn (N), Sunflower Friend ×3, Violet Friend ×3, Purrowl ×6, Ezo Flying Squirrel, Celestial Carrier, Dapper Friend Carrier, Hovercar | **Meke_LonelyPerson**: Lebkuchilla ×5 |
+| 02:45 | **BLACKGLITTERKITTY**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×13 | **AmYoru_1**: Kangaroo (FR) |
+| 02:45 | **hxcrtw1**: Fly-A-Pet Potion, Pet Handler Pro Certificate | **yasmin_Roblox132**: Boohoo (M), Dragonfruit Fox, Sushi Penguin, Reindeer Dragon |
+| 02:45 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **ireallylove_food6**: Ride-A-Pet Potion, Cracked Egg |
+| 02:45 | **leslie89713**: Scarebear (N) | **Sole_172030**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 02:45 | **Renatakawaiionichan**: Kangaroo (FR), Ice Wolf (MFR) | **Adduser_rruinedsoul**: Platypus (MFR) |
+| 02:45 | **atracttion**: Frost Dragon (FR) | **Marilynbrandt662**: Tri-horned Treehopper (MFR), Tree Kangaroo (MFR), Wooly Rhino (MFR), Latte Kitsune (MFR), Arctic Dusk Dragon (MFR), Harp Seal (M), Jekyll Hydra (FR) |
+| 02:45 | **c_ischeese**: Aye Aye, Dog, Shih Tzu, Puma, Mistletroll, Fennec Fox, Wren, Water Opossum ×2, Mexican Wolf ×2, Ocelot ×3, Beaver, Toucan, Swordfish, Robot | **azuliyah**: Retired Egg ×18 |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
