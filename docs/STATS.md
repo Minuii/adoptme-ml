@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 18:01 UTC by the scrape workflow._
+_Updated 2026-12-30 18:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 18:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 86,479 | 2026-12-30T18:01 |
-| elve | 50 | 114,549 | 2026-12-30T18:01 |
+| amvgg | 50 | 86,807 | 2026-12-30T18:11 |
+| elve | 50 | 115,248 | 2026-12-30T18:10 |
 
-## AMVGG completed trades: 251,992 total
+## AMVGG completed trades: 252,037 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 3,868 |
+| 2026-12-30 | 3,913 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 18:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:01 | **Swirl_ice12**: Highland Cow (MR), Ride-A-Pet Potion | **jaundita23**: Strawberry Hatchlings |
-| 18:01 | **snoweeelatte**: Banded Palm Civet (M), Tree Frog (MR), Ratatoskr (M), Rock Pigeon | **Siren_AriaBlaze**: Ride-A-Pet Potion ×4 |
-| 18:01 | **Can3ycane1522**: Propeller Hat | **Siren_AriaBlaze**: Bluebottle Fly (M) |
-| 18:01 | **TradewithSR**: Gemstone Egg ×9 | **Laktozik1**: Spring Bunny Hood |
-| 18:01 | **sugardollzs**: Ride-A-Pet Potion, Crystal Egg ×17 | **rumic18**: Skeleton Winged Glider |
-| 18:01 | **seongjohanJ**: Aurelicorn | **cami_97625**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×4 |
-| 18:01 | **cami_97625**: Dragonfruit Fox, Candy Hare, T-Rex, Alicorn | **Mimikoko751**: Rose Dragon |
-| 18:01 | **Wendigo_179**: Classic Trade Stand | **Meke_LonelyPerson**: Reindeer Dragon ×4 |
-| 18:01 | **Dino4ka_56**: Arctic Fox (FR), Arctic Fox (R), Frost Fury (FR) | **Sharpie_pies**: Turtle (FR) |
-| 18:01 | **itspartytime097**: Arctic Fox (FR), Copycat (R) | **Dino4ka_56**: Elephant (FR) |
-| 18:01 | **Martinotschka**: Angelic Mistletroll (N) ×5 | **notcaiti**: Ride-A-Pet Potion |
-| 18:01 | **sunny_kate8**: Holly Moth (M) ×4 | **minchi606**: Fly-A-Pet Potion |
-| 18:01 | **Marwaxadoptme**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 | **jazminvera112**: Unicorn Horn, Dragonfruit Fox (MFR) |
-| 18:01 | **roronoazoro1gg**: Frost Unicorn (FR), Pig (FR), Jester Dragon (R) | **Dino4ka_56**: Turtle (FR) |
-| 18:01 | **ii_AceKun**: Fairy Bat Dragon (FR) | **stesh_q**: Fly-A-Pet Potion ×13 |
+| 18:11 | **NjOjwIvjTxQ**: Strawberry Shortcake Bat Dragon (FR) | **gds_ru2**: Arctic Fox (NFR), Fly-A-Pet Potion ×3, Pet Handler Pro Certificate ×10 |
+| 18:11 | **alina_535275**: Turtle (FR), Shark Puppy (FR), Harp Seal, Corgi (N), Snowy Bear (N), Snowy Cookie ×2 | **Vadim_going124**: Alpaca (R) |
+| 18:11 | **Dy1an9898**: Brown Bear (MFR) | **Sofiesyie**: Cherry-On-Top, 2022 Birthday Cake |
+| 18:11 | **Martinotschka**: Holly Moth (M) ×2, Shiba Inu ×2 | **AKI10PLAY**: Ride-A-Pet Potion |
+| 18:06 | **crotun72**: Cheetah (MFR), Candicorn (FR), Candicorn, Pupcake (M), Pupcake, Tiny Wings, Strawberry Hatchlings (FR), Elf Hat, Spring Bunny Hood, Spring Bunny Feet | **ido78_7**: African Wild Dog |
+| 18:06 | **Sofem319**: Ginger Cat (N), Bolt (N), Cow Calf, Ghostly Cat, Magma Snail | **Mariyansofi**: Ride-A-Pet Potion |
+| 18:06 | **OOzzZz33**: Snow Globe Box ×18 | **stherunico20**: Ride-A-Pet Potion |
+| 18:06 | **Mama_666m**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **xR0S4Xx**: Sakura Spirit (FR) |
+| 18:06 | **scawful**: Strawberry Hatchlings (FR), Strawberry Hatchlings (R), Strawberry Hatchlings | **piripitiflautica2309**: Turtle (FR) |
+| 18:06 | **MEGABABLGAM**: Great Pyrenees (N) | **Kartofelina_RU**: Ride-A-Pet Potion ×2 |
+| 18:06 | **uhohpoopstinky**: Shark Puppy (R) ×3, Shark Puppy ×6 | **RBstela**: Aurelicorn (FR), Aurelicorn (R), Aurelicorn ×4, Strawberry Hatchlings (FR), Strawberry Hatchlings (R) ×2, Strawberry Hatchlings ×3 |
+| 18:06 | **BMReuter**: Ride-A-Pet Potion, Angelic Mistletroll ×4 | **muniradypa**: Holly Moth (M) ×2 |
+| 18:06 | **Flamiepeee**: Pig (FR), Ride-A-Pet Potion | **HxneyxJazzy**: Unicorn (MFR) |
+| 18:06 | **ugl4st3phan**: Snowball Pet ×2 | **zqwuhl**: Fly-A-Pet Potion |
+| 18:06 | **micca_0996**: Matcha Cat, Spring Bunny Hood | **Imjuliecokiewhite**: Ride-A-Pet Potion ×10 |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
