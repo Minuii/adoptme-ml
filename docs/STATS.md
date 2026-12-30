@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 23:26 UTC by the scrape workflow._
+_Updated 2026-12-30 23:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 23:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 97,575 | 2026-12-30T23:26 |
-| elve | 50 | 131,180 | 2026-12-30T23:25 |
+| amvgg | 50 | 97,762 | 2026-12-30T23:31 |
+| elve | 50 | 131,235 | 2026-12-30T23:31 |
 
-## AMVGG completed trades: 253,515 total
+## AMVGG completed trades: 253,524 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 5,391 |
+| 2026-12-30 | 5,400 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 23:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:31 | **PREPPYXJ4Z**: Yellow Butterfly ×4 | **Emmatereleks**: Retired Egg ×17 |
+| 23:31 | **Nastya_Mihalyk**: Happy Duckling (NR), Arctic Dusk Dragon (FR), Goldhorn (N), Pet Handler Pro Certificate, Ride-A-Pet Potion ×2 | **danyypizza121**: Happy Clam (N) |
+| 23:31 | **Hell0_kitty7v7xd**: Pig (R), French Fries Stroller | **GraciePie2013**: Arctic Dusk Dragon (NFR) |
+| 23:31 | **j4ffren**: Chocolate Chip Bat Dragon (FR), Arctic Fox (R), Ride-A-Pet Potion ×3 | **HahaTigrica**: Arctic Reindeer (FR) |
+| 23:31 | **Fi0nka_GAi**: Harp Seal | **3456josi**: Ice Wolf |
+| 23:31 | **manicpov**: Shrew (NFR) | **Yakkuji**: Black Widow (MFR) |
+| 23:31 | **Azamiscrt**: Tiny Whiskerpips ×7, Chihuahua | **iZaloTeam**: Ride-A-Pet Potion |
+| 23:31 | **aoqweza**: Ride-A-Pet Potion | **Azamiscrt**: Angelic Mistletroll (N) ×5 |
+| 23:31 | **danfg3654**: Lebkuchilla (M), Ride-A-Pet Potion, Panda (FR) | **bh0ke**: Lebkuchilla (MFR) |
 | 23:26 | **jurenemarj**: Reindeer Dragon ×8 | **mialol123463**: Unicorn |
 | 23:26 | **Cutesymemex**: Winged Horse (MFR) | **burplordnatita**: Rice Cake Rabbit (MFR), Dragon (MFR), Seafoam Butterfly (M) |
 | 23:26 | **Aregalkrad**: Spring Bunny Hood | **nanas_adoptmeacc**: Lebkuchilla (R), Ride-A-Pet Potion, Boohoo (M), Holly Moth (M), Mochi Meow Tumble Animated Sticker |
 | 23:26 | **cupcake_anime00**: Dragonfruit Fox (MFR), Halo, Unicorn Horn, Ride-A-Pet Potion | **luvmion**: Chocolate Chip Bat Dragon (NFR) |
 | 23:26 | **XxValen_CookiexX**: Cabbit (NFR), Mermicorn (R), Aurelicorn (R), Unicorn Backpack | **Iluvcatstheyarekool**: Giant Panda (FR) |
 | 23:26 | **pawnerd**: Unicorn Horn | **fuyurki**: Amami Rabbit (MFR), Pupcake (MFR), Rain Boots |
-| 23:26 | **JustDo_It097**: Tiny Wings ×2, Ride-A-Pet Potion ×2 | **minchik1n**: 2022 Birthday Party Hat |
-| 23:26 | **electrolytia**: Strawberry Shortcake Bat Dragon Backpack | **yougurtdefresa13**: Kappakid (MFR) |
-| 23:26 | **kaducando1**: Goose, Ride-A-Pet Potion, Binturong, Moon Rabbit, Water Rabbit, Amami Rabbit | **Sugar_Viktoria**: Turtle (FR), Kangaroo (FR) |
-| 23:26 | **HeartAcheForHim**: Alley Cat | **lacedezra**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 23:26 | **shahdgamerwc**: Thinking Hat, Love Letter | **LagnerVove**: Eco Brown Earth-Wizard Hat |
-| 23:26 | **Adoptme_Trading2027**: Cabbit (MFR), Siamese Cat | **stu7dedd**: Giraffe (FR) |
-| 23:26 | **XT1_0ss3rv0X**: Cryptid (FR), Chocolate Dutch Guinea Pig (MFR), Dragonfruit Fox (MFR), Owlbear (NR) | **ulxtraviolence**: Balloon Unicorn (FR) |
-| 23:26 | **thomasgrey_348**: Cow (FR), Cow (R), Turtle (FR) | **Fedukova777**: Evil Unicorn (FR) |
-| 23:26 | **sseutepani**: Ride-A-Pet Potion | **cloud1idxyy**: Purrowl (N), Purrowl, Australian Kelpie (R), Rubber Ducky (N) |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
