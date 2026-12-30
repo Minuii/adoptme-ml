@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 09:46 UTC by the scrape workflow._
+_Updated 2026-12-30 09:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 09:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 69,722 | 2026-12-30T09:46 |
-| elve | 50 | 90,605 | 2026-12-30T09:46 |
+| amvgg | 50 | 70,035 | 2026-12-30T09:56 |
+| elve | 50 | 91,262 | 2026-12-30T09:55 |
 
-## AMVGG completed trades: 249,934 total
+## AMVGG completed trades: 249,964 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 1,810 |
+| 2026-12-30 | 1,840 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 09:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:46 | **U_sulla**: Kangaroo (FR) | **INeverrCap**: Strawberry Hatchlings (FR), Strawberry Hatchlings (R), Ride-A-Pet Potion |
-| 09:46 | **GetCursedMwah**: Metal Ox ×2, Dracula Parrot | **kajaterezka**: Red Squirrel (R) |
-| 09:46 | **LLDoNiL**: Gemstone Egg ×4 | **Stxrrynight0303**: Fly-A-Pet Potion |
-| 09:46 | **myAccountKLASSHO_MHE**: Zombie Chick (M) | **VerMora_PLUS**: Goth Shoes |
-| 09:46 | **lori_cotruta177**: Fairy Bat Dragon (FR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **roykingoftheworld**: Strawberry Tortle ×2 |
-| 09:46 | **Finnles_duck**: Cheetah (NR), Ride-A-Pet Potion | **xjamiebond**: Shark Puppy (R) |
-| 09:46 | **xjamiebond**: Ride-A-Pet Potion | **Silly_koala315**: Chihuahua ×5 |
-| 09:46 | **Vanilla_cozyX**: Crow (FR), Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×3 | **V1RTU3LL0**: Parrot (FR) |
-| 09:46 | **Say0ri_oo**: Giant Snowball, Micro Car, Tiffany | **7Star_Twinkle7**: Ride-A-Pet Potion |
-| 09:46 | **BUNUIUEWR**: Siamese Cat (NR), Chocolate Chip Bat Dragon (FR), Cow (FR) | **xMilliexKitty**: African Wild Dog (FR) |
-| 09:46 | **CAXAPOK_bvd**: Frost Fury (R), Phantom Dragon (FR), Ride-A-Pet Potion ×2 | **lilimaster2222**: Pig (FR) |
-| 09:46 | **RajaJawa0404**: Purrowl ×12 | **kk33kzq**: Ride-A-Pet Potion |
-| 09:46 | **safiqa99**: Pig (FR) | **Dianatorgoo**: Ride-A-Pet Potion ×11, Fly-A-Pet Potion |
-| 09:46 | **Charlottesstxr**: Garden Egg ×10 | **Adoptme2286700**: Ride-A-Pet Potion |
-| 09:41 | **Leonaptx**: Dragonfruit Fox (N) | **watzap6721**: Lebkuchilla (N), Lebkuchilla |
+| 09:56 | **Charlottesstxr**: Garden Egg ×10 | **kk33kzq**: Ride-A-Pet Potion |
+| 09:56 | **Shannonxsummers**: Werewolf (R) | **sjskbdbsnsks**: Danger Egg, Woodland Egg, Urban Egg ×3, Ocean Egg ×5, Desert Egg ×8 |
+| 09:56 | **Cat503180**: Aurelicorn (N), Turtle (NFR), Pig (R), Fly-A-Pet Potion | **kiostockers**: Evil Unicorn (FR), Ride-A-Pet Potion |
+| 09:56 | **Hobart143**: Frost Dragon (FR), Mini Pig (R), Arctic Fox (NFR) | **trusttake**: Cabbit (MFR) |
+| 09:51 | **unicorniixc**: Giant Panda (FR), Alpaca (NFR), Mini Pig (NFR), Field Mouse (FR), Ice Cream Cone Hat, Munchkin Cat (FR) | **Ananananmeme**: Alpaca (MFR) |
+| 09:51 | **Fan_iNoobasya**: Fly-A-Pet Potion ×15 | **YakubisoSon**: Turtle (FR) |
+| 09:51 | **987654321mxn**: Peppermint Penguin, Rose Dragon (MFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **kiostockers**: Evil Unicorn (FR) |
+| 09:51 | **xikell**: Ride-A-Pet Potion, Flying Fairy | **tyviull**: Ram |
+| 09:51 | **LudaHaZabiv**: Tarsier ×2, Ermine, Giant Black Scarab | **xikell**: Ride-A-Pet Potion |
+| 09:51 | **sofik_limonchik**: Lebkuchilla ×2 | **aintjaeyun**: Pet Handler Pro Certificate |
+| 09:51 | **Sweet_Choclate4**: Lamb (NFR), Spring Bunny Hood, Flying Fairy | **2heartily**: Christmas Pudding Pup (NR) |
+| 09:51 | **alisawwou**: Arctic Reindeer (FR), Turtle (NFR), Ride-A-Pet Potion | **kiostockers**: Evil Unicorn (FR) |
+| 09:51 | **LevelMisisAnastasiya**: Groundhog (NR) | **RecomplyTaker**: Albino Monkey (FR) |
+| 09:51 | **sxpabg**: Aestus (R) | **syzreenn**: Ride-A-Pet Potion ×2 |
+| 09:51 | **0Neizvestnost0**: Hare ×2, Golden Lettuce | **soonki_0325**: Fly-A-Pet Potion ×4 |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
