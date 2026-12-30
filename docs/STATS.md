@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 19:41 UTC by the scrape workflow._
+_Updated 2026-12-30 19:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 19:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 89,910 | 2026-12-30T19:41 |
-| elve | 50 | 119,768 | 2026-12-30T19:40 |
+| amvgg | 50 | 90,089 | 2026-12-30T19:45 |
+| elve | 50 | 119,822 | 2026-12-30T19:46 |
 
-## AMVGG completed trades: 252,483 total
+## AMVGG completed trades: 252,484 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 4,359 |
+| 2026-12-30 | 4,360 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,6 +39,7 @@ _Updated 2026-12-30 19:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 19:45 | **zxqzzzy**: Cryptid (FR), Siamese Cat (NFR), Munchkin Cat (R) | **admrestart67**: Parrot (FR) |
 | 19:41 | **goodvibes_only211**: Boohoo (M), Turtle Doves (MF) | **rewwii_u0**: Ride-A-Pet Potion ×3 |
 | 19:41 | **xello_Kitty104**: Jellyfish (R) | **Pipkaaaa7**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 |
 | 19:41 | **Kolerocksroblox1234**: Arctic Fox (R), Vampire Dragon (FR) | **Ate_rheyaltaccount**: Jester Dragon (NFR) |
@@ -53,7 +54,6 @@ _Updated 2026-12-30 19:41 UTC by the scrape workflow._
 | 19:41 | **akari_bayag**: Parrot (NFR), Lion (NFR), Fly-A-Pet Potion ×3 | **soytradeadoraadopt**: Frost Dragon (FR), Hedgehog (FR) |
 | 19:41 | **lqvane**: Candyfloss Chick (NFR), Royal Palace Spaniel (MFR) | **seeiuwwq**: Hedgehog (FR), Ride-A-Pet Potion ×2, Arctic Fox |
 | 19:41 | **TrixieLulamoon41**: Ride-A-Pet Potion ×14, Pupcake | **Cofia_loo**: Munchkin Cat |
-| 19:41 | **wwexank**: Balloon Unicorn (FR), Cow (FR), Strawberry Penguin (R) | **sa0irse_5**: Owl (FR) |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
