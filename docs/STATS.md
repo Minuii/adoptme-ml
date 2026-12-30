@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-30 11:11 UTC by the scrape workflow._
+_Updated 2026-12-30 11:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 75 | 2026-11-11T1036Z | 2026-12-30T0316Z |
+| elve | 76 | 2026-11-11T1036Z | 2026-12-30T1116Z |
 | amvgg | 194 | 2026-11-11T1036Z | 2026-12-29T1716Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 72,447 | 2026-12-30T11:11 |
-| elve | 50 | 94,664 | 2026-12-30T11:11 |
+| amvgg | 50 | 72,640 | 2026-12-30T11:15 |
+| elve | 50 | 94,689 | 2026-12-30T11:16 |
 
-## AMVGG completed trades: 250,200 total
+## AMVGG completed trades: 250,231 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 2,076 |
+| 2026-12-30 | 2,107 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 11:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:06 | **ShinyRobinb5qv18**: Reindeer Dragon ×16 | **littie_demon0**: Ride-A-Pet Potion |
-| 11:06 | **Zukiemido_07**: Snowy Fox ×5 | **granatik710**: Fly-A-Pet Potion |
-| 11:06 | **Alena_Unisorn**: Kangaroo (FR), Cow (R), Fly-A-Pet Potion | **sisiliaaaa67**: Dalmatian (FR) |
-| 11:06 | **VEESW0RLD**: Parrot (NFR), Ride-A-Pet Potion ×2 | **bajsungen62**: Siamese Cat (MFR), Chocolate Dutch Guinea Pig (MFR), Werewolf (MFR) |
-| 11:06 | **rikialt_1234**: Vampire Dragon (MFR), Fly-A-Pet Potion | **kiostockers**: Evil Unicorn (FR) |
-| 11:06 | **KardanAdam38ytr**: Aurelicorn ×11 | **kiostockers**: Evil Unicorn (FR) |
-| 11:06 | **1_mHeart**: Evil Unicorn (FR) | **trashbag_lorelei**: Strawberry Shortcake Bat Dragon (NFR) |
-| 11:01 | **Sofia_dia123**: Rosy Maple Moth (M), Pink Betta Fish, Puptune | **lovehateIisten**: Ice Cream Cone Hat |
-| 11:01 | **zaarfers**: Lion (FR), Fly-A-Pet Potion ×3, Crocodile (FR) | **oda_dozaa037**: Cow (R) |
-| 11:01 | **admrestart67**: Shark Puppy (FR), Fly-A-Pet Potion, Ride-A-Pet Potion, Candicorn | **altaccforme20255**: Sugar Glider (R) |
-| 11:01 | **Lda280**: Cow (FR), Turtle (R), Arctic Fox (NFR) ×2, Crocodile (R), Albino Monkey (R), Arctic Fox (FR), Arctic Fox (R), Lamb (NR), Copycat, Meerkat (R) | **Cappibarka15**: Caterpillar (MFR) |
-| 11:01 | **AnitaGame08**: Red Sand Dollar (NFR), Flying Fairy | **ironeddie1**: Field Mouse (R) |
-| 11:01 | **rikialt_1234**: Lunar Moon Bear ×2, Berry Cool Cube | **xikell**: Ride-A-Pet Potion |
-| 11:01 | **haski1girl**: Eggnog Dog (N) | **Usaiaiaaqs**: Snowshoe Hare (M) |
-| 11:01 | **oh_eql**: Spinosaurus, Ant (N) | **Gentelman_winter**: Ride-A-Pet Potion |
+| 11:15 | **Hasiiiiiiiiiiiii**: Moose Calf (NFR) | **Fish_Fish148i8**: Moose Calf (N), Ride-A-Pet Potion |
+| 11:15 | **VENOMGO2458**: Cow (FR), Kangaroo (FR), Golden Lettuce | **wldnsdlrnldudna**: Dalmatian (FR) |
+| 11:15 | **rokcu_y2k**: Alpaca (FR), Fly-A-Pet Potion | **Kosmi_Kinga**: Peppermint Penguin (FR), Arctic Fox (R) |
+| 11:15 | **marblezlost**: Goose | **Lewraynzz**: Alpaca |
+| 11:15 | **StarAxolotl1**: Dragonfruit Fox (M) | **LieuweGeerte07**: Strawberry Hatchlings ×3 |
+| 11:15 | **sonya_hello1230**: Banana Hat | **Jansel1500**: Ride-A-Pet Potion |
+| 11:15 | **sunny_kate8**: Hooray ×5 | **LadyChatys**: Ride-A-Pet Potion |
+| 11:15 | **16y97**: Candy Hare (NR) | **sleepysmi**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
+| 11:15 | **arinikxx0**: Shark Puppy (R), Ride-A-Pet Potion ×3 | **xtentacion148**: Crocodile (FR) |
+| 11:15 | **Willis20237**: Fairy Bat Dragon (FR), Pig (FR) | **xJI_CHx**: Sugar Glider (FR) |
+| 11:15 | **Hasiiiiiiiiiiiii**: Fly-A-Pet Potion | **mxelzyy**: Unicorn, Red Sand Dollar |
+| 11:15 | **M1ssDaniah**: Bee (MFR) | **XxxN4mb3rOne**: Fly-A-Pet Potion ×2 |
+| 11:15 | **NoAoyama**: Frost Dragon, Parrot, Balloon Unicorn, Siamese Cat (M), Latte Kitsune, Wood Pigeon | **aziatka_247**: Bat Dragon |
+| 11:15 | **Robinesmino**: Angelic Mistletroll (N) ×9 | **morgen_strn24**: Fly-A-Pet Potion |
+| 11:15 | **Oneran0**: Tilcayo | **PixiePawsTrade**: Ride-A-Pet Potion ×7 |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
