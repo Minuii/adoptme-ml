@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 16:31 UTC by the scrape workflow._
+_Updated 2026-12-30 16:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 16:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 83,297 | 2026-12-30T16:31 |
-| elve | 50 | 109,915 | 2026-12-30T16:31 |
+| amvgg | 50 | 83,652 | 2026-12-30T16:41 |
+| elve | 50 | 110,677 | 2026-12-30T16:40 |
 
-## AMVGG completed trades: 251,567 total
+## AMVGG completed trades: 251,608 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 3,443 |
+| 2026-12-30 | 3,484 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 16:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:31 | **summerdounut123**: Cabbit (R) | **Cyrill_0305**: Munchkin Cat, Munchkin Cat (R) ×2 |
-| 16:31 | **Kssu_ya13**: Ride-A-Pet Potion, Frosty Glow Mega Neon Paint | **xItzBirdTamerx**: Fly-A-Pet Potion |
-| 16:31 | **6cottonn_candyy9**: Strawberry Shortcake Bat Dragon (FR), Kangaroo (FR) | **jebh82ok**: Dalmatian (FR) |
-| 16:31 | **Triftxyy**: Turtle (FR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×3 | **Kavai_Summer3**: Cow (FR) |
-| 16:31 | **Mentaxfavorhablame**: Kitsune (FR), King Bee (R) | **Evelina22super**: Fly-A-Pet Potion |
-| 16:31 | **OlenaBros**: Sea Angel (M) | **kekxdd7**: Ride-A-Pet Potion ×4 |
-| 16:31 | **LaGuNa1347e**: Bee (F) | **xdollysorrow_izzyx5x**: Magic House Door |
-| 16:31 | **IXaviq**: Flaming Fox (R) | **yunaluna9**: Harp Seal (FR) |
-| 16:31 | **varvar1304**: Cow (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Pink Cat Ear Headphones | **Dulox_ROl**: Strawberry Shortcake Bat Dragon (FR) |
-| 16:31 | **c_ischeese**: Aye Aye (M), Donkey (MFR), Blue Cat (M), Black Rhino (M), Tegu (M) ×2, Jiggly Jerboa (M), Mouse (MR), Ancient Dragon (M), Purrowl (M), Badger (N), Black Tiger (M) | **Nikaa_Milka**: Ride-A-Pet Potion ×9 |
-| 16:31 | **vincecarlthe1**: Turtle (FR) | **OJC_Star45**: Fly-A-Pet Potion ×15 |
-| 16:31 | **YaModney**: Cryptid (FR), Ride-A-Pet Potion, Angelic Mistletroll (N) | **iq0twix**: Aurelicorn (NFR), Kangaroo (NFR), Turtle (FR) |
-| 16:31 | **HeroShadow58003**: Ride-A-Pet Potion | **I_reallylovedasha**: Hooray Pink Mega Neon Paint |
-| 16:31 | **Martinotschka**: Holly Moth (M) ×2, Cat | **cwursedletter**: Ride-A-Pet Potion |
-| 16:31 | **kurami_mm**: Halloween Evil Dachshund (N) | **sskulxz**: Ride-A-Pet Potion |
+| 16:41 | **add_itspartytime097**: Snowshoe Hare ×18 | **GainnizDizzy**: Ride-A-Pet Potion |
+| 16:41 | **alwayslittt247**: Retired Egg ×9 | **lonelys0ul1**: Red Panda ×6 |
+| 16:41 | **Tierraqwq**: Catte | **Ykcharlesduh**: Winged Horse |
+| 16:41 | **agyhxttrxp3**: Arctic Fox, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **ben_ren0**: Unicorn (MFR) |
+| 16:41 | **Girliejuststfu**: Rock Pigeon ×9 | **kitty_303303303**: Ride-A-Pet Potion |
+| 16:41 | **PandaLi0nMast3r**: Ride-A-Pet Potion ×3 | **llioed30**: Chihuahua ×17 |
+| 16:41 | **nfrhectirchis**: Spring Bunny Hood, Golden Chow-Chow | **kil_22gg**: Lebkuchilla (N) |
+| 16:41 | **kkaid3nx**: Kangaroo (FR), Frost Fury (FR), Spring Bunny Hood | **akeks_74**: Siamese Cat (FR) |
+| 16:36 | **pepapepa333**: Hedgehog | **ChilicheeseONtopss**: Alpaca, Albino Monkey ×2 |
+| 16:36 | **akeks_74**: Fly-A-Pet Potion ×5 | **willonwx**: Copycat, Hyena (R), Reindeer, Bunny Swirl |
+| 16:36 | **unlockedbanana**: Goose (R) | **MayMayMayGirl**: Harp Seal (MFR), Moon Rabbit (M), Alley Cat, Lion Cub, Bunny Ear Tiara |
+| 16:36 | **snoweeelatte**: Burger Bear (M) | **marketkaaa_11**: Ride-A-Pet Potion ×9 |
+| 16:36 | **meller_salltt**: Chihuahua ×2, Choco Penguin ×2, Cozy Mistletroll, Gingerbread Reindeer, Picnic Basket | **XxAL1NASD1ARYxX**: Ride-A-Pet Potion |
+| 16:36 | **sharmine_langs**: Crystal Egg ×18 | **Manga11998**: Ride-A-Pet Potion |
+| 16:36 | **Cherridoll76**: Strawberry Shortcake Bat Dragon (NFR), Christmas Pudding Pup (M), Spring Bunny Hood, Ice Cream Cone Hat | **AnDrEy_PrOKiLlEr**: Albino Monkey (MFR) |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
