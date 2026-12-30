@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 23:41 UTC by the scrape workflow._
+_Updated 2026-12-30 23:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 23:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 98,081 | 2026-12-30T23:41 |
-| elve | 50 | 131,895 | 2026-12-30T23:40 |
+| amvgg | 50 | 98,242 | 2026-12-30T23:45 |
+| elve | 50 | 131,946 | 2026-12-30T23:46 |
 
-## AMVGG completed trades: 253,554 total
+## AMVGG completed trades: 253,583 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 5,430 |
+| 2026-12-30 | 5,459 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 23:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:36 | **Ulianacat1000**: Peppermint Penguin (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Arisa5t**: Sugar Glider (FR) |
-| 23:36 | **Shinebright122131**: Candicorn (NR), Castle Hermit Crab (N) | **Khyruii**: Alpaca (FR) |
-| 23:36 | **AMINO4KA7U**: Cerberus (NFR) | **Sonya_idkpon**: Unicorn (NFR), Fly-A-Pet Potion, Snowshoe Hare ×2 |
-| 23:36 | **linushech**: Meerkat (FR), Fly-A-Pet Potion | **Persephonesv**: Frost Fury (FR) |
-| 23:36 | **mjlilera**: Snowy Fox ×2, Snowy Cookie ×2, Snowy Walrus ×2, Snowy Bear ×9 | **celee_vent4s**: Ride-A-Pet Potion |
-| 23:36 | **elproXD_7v7**: Pain au Chat ×5 | **celee_vent4s**: Ride-A-Pet Potion |
-| 23:36 | **Yukitooo123**: Pain au Chat ×2 | **celee_vent4s**: Ride-A-Pet Potion |
-| 23:36 | **restfulll0ve**: Crocodile (FR) | **CrosS3dz**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion |
-| 23:36 | **rubyluisa25**: Tortuga de la Isla (R) | **ErikaLa_Proxd**: Fly-A-Pet Potion ×3 |
-| 23:36 | **GrindAccount_N1**: Giraffe (FR) ×2, Owl (FR), Evil Unicorn (FR) ×2, Evil Unicorn (R), Parrot (FR), Shadow Dragon (F) | **paulvibesss**: Cabbit (MFR), Sugar Glider (MFR), Cow (MFR), Bush Elephant (MFR), Caterpillar (MFR), Sea Slug (MFR), Border Collie (MFR), Many Mackerel (MFR), Munchkin Cat (MFR), Sakura Spirit (MFR), Hare (MFR), Alley Cat (MFR), Harp Seal (MFR) |
-| 23:36 | **bunniandi**: Peppermint Penguin (FR), Danger Egg ×4 | **dollkenzie**: Kangaroo (NFR) |
-| 23:36 | **LeaNavarro98**: Turtle (FR) | **mxtamoros6**: Undead Jousting Horse (FR) |
-| 23:36 | **Charlottesstxr**: Moon Egg ×12 | **Aslie_17**: Ride-A-Pet Potion |
-| 23:36 | **xxxarix20**: Tiny Wings | **Veleqxx**: Fly-A-Pet Potion ×7 |
-| 23:36 | **Riikka_Takanashiii**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×7 | **wldnsdlrnldudna**: Kangaroo (FR) |
+| 23:45 | **7Lohn**: Haetae (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **gyautumn0**: Cabbit (NFR) |
+| 23:45 | **Zeshot_07**: Reindeer Dragon ×9 | **Lovely191981**: Sushi Penguin |
+| 23:45 | **PREPPYXJ4Z**: Ladybug, Villain Gibbon | **tiffanyayayay**: Retired Egg ×15 |
+| 23:45 | **nnk_ill**: Zeopod (M), Mighty Haetyphoon Animated Sticker | **Luna_Loud096**: Ride-A-Pet Potion ×2 |
+| 23:45 | **imdaagoatt123**: Amami Rabbit, Ride-A-Pet Potion, Lebkuchilla | **luvvbriis**: Amami Rabbit (N) |
+| 23:45 | **loadinqlila**: Fairytale Egg ×6 | **mxtamoros6**: Trapdoor Snail |
+| 23:45 | **boundedmoney**: Ride-A-Pet Potion, Propeller Hat | **Skygui777**: Fly-A-Pet Potion ×2 |
+| 23:45 | **realpdrilla1**: Aurelicorn | **Sugar_Viktoria**: Binturong, Water Rabbit, Moon Rabbit, Amami Rabbit, Fly-A-Pet Potion, Spring Bunny Hood |
+| 23:45 | **cherry_blast2**: Blue Boohoo Mega Neon Paint, Amethyst Skies Mega Neon Paint, Candyfloss Mega Neon Paint, Mermaid Splash Mega Neon Paint, Apple Crumble Mega Neon Paint, Fly-A-Pet Potion | **LagnerVove**: Strawberry Shortcake Bat Dragon Backpack |
+| 23:45 | **ouri_off**: Fly-A-Pet Potion | **Saikkis39**:  |
+| 23:45 | **dannysniche**: Cherry-On-Top | **yu_yuene**: Tilcayo ×4 |
+| 23:45 | **Mel0_170**: Pink Cat Ear Headphones, Pink Heart Glasses | **alvaro240500**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 23:45 | **mistletwirl**: Winged Tiger (MFR), Crow (FR) | **electrolytia**: Goose (MFR) |
+| 23:45 | **User017238**: Gingerbread Reindeer, Bubblegeist, Huntsman Robin ×2, Blue Whale, Ox, Pandaguin Glooptodog, Hopbop, Bobageist ×3, Frozen Penguin | **Bogdaha955**: Ride-A-Pet Potion |
+| 23:45 | **Azamiscrt**: Angelic Mistletroll (N) ×10 | **Manugueta22b**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
