@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 17:16 UTC by the scrape workflow._
+_Updated 2026-12-30 17:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 17:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 84,839 | 2026-12-30T17:15 |
-| elve | 50 | 112,264 | 2026-12-30T17:16 |
+| amvgg | 50 | 85,205 | 2026-12-30T17:25 |
+| elve | 50 | 112,943 | 2026-12-30T17:25 |
 
-## AMVGG completed trades: 251,774 total
+## AMVGG completed trades: 251,797 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 3,650 |
+| 2026-12-30 | 3,673 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 17:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:16 | **lilyypaige**: Dango Penguins (MFR), Dragonfruit Fox (R), Pomeranian (M), Snowball Pug (M) | **YakubisoSon**: Turtle (FR) |
-| 17:16 | **willonwx**: Siamese Cat (FR) | **Ilyastyconne**: Elephant (R), Aurelicorn (R), Fly-A-Pet Potion, Dirty Ducky (N) |
-| 17:16 | **realgeibot**: Goose, Patterns Egg | **ezzzzyy3**: Goose (R) |
-| 17:16 | **estetik_gerl23236**: Ride-A-Pet Potion ×2 | **c3yan_n**: Milk Choccybunny (M), Ratatoskr (M), Pain au Chat, Gingerbread Reindeer, Zombie Chick |
-| 17:16 | **sanihka42**: Holly Moth (M) ×4 | **estetik_gerl23236**: Ride-A-Pet Potion ×2 |
-| 17:16 | **grindingondump**: Tiny Whiskerpips (N) ×2 | **XxAL1NASD1ARYxX**: Ride-A-Pet Potion |
-| 17:16 | **anasarubio**: Chihuahua ×5 | **sithusari346**: Golden Walrus |
-| 17:16 | **treydagoy77**: Evil Unicorn (FR), Ride-A-Pet Potion | **penguindonor**: Strawberry Shortcake Bat Dragon (NFR) |
-| 17:16 | **Flyjenta**: Holly Moth (M) ×2 | **Manugueta22b**: Ride-A-Pet Potion |
-| 17:16 | **jagarelsa2007**: Bubblegeist ×4, Blue Whale ×2, Alicorn ×4 | **1nv4lidus3r07**: Ride-A-Pet Potion |
-| 17:16 | **ninja847310**: Ride-A-Pet Potion | **RobloxModerador11**: Angelic Mistletroll ×18 |
-| 17:16 | **ninja847310**: Ride-A-Pet Potion | **Lindaunicornio30990**: Ezo Flying Squirrel ×18 |
-| 17:16 | **fearedmelancholy**: Strawberry Hatchlings ×7, Strawberry Hatchlings (FR), Turtle (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Imbalacka**: Munchkin Cat (MFR) |
-| 17:16 | **DED_XD60**: Haetyphoon, Water Moon Bear | **NotxChexlsea**: Flash Weasel |
-| 17:16 | **minsun1313**: Pig (FR) | **fearedmelancholy**: Aurelicorn, Ride-A-Pet Potion ×3 |
+| 17:25 | **deadlylifty**: Angelic Mistletroll (N) ×4 | **meowwweweww**: Ride-A-Pet Potion |
+| 17:25 | **Dalduka**: Turtle (FR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **piripitiflautica2309**: Cow (FR) |
+| 17:25 | **dianadonatlove**: Retired Egg ×4 | **awhxxemxly**: Choccybunny Box, Oakee Box, Rubber Ducky Box |
+| 17:25 | **Yuko_167**: Goose (R), Cabbit (R), Lebkuchilla (M) | **hmpfwoof**: Cryptid (FR) |
+| 17:25 | **caandynecklaces**: Strawberry Tortle (M) | **likecutie23**: Giant Panda (FR), Goose (R), Undead Jousting Horse (FR), Flamingo (FR), Strawberry Tortle (R), Munchkin Cat |
+| 17:25 | **Cinzsins**: Rain Cloud Hat ×6, Toaster Hat ×7, Tiny Wings ×2, Rainbow Maker | **lucaMT967**: Frost Dragon (FR) |
+| 17:25 | **Rin_It0sh1DM**: Strawberry Shortcake Bat Dragon (FR), Sugar Glider (R), Unicorn Horn ×2, Candicorn, Arctic Fox (FR), Jester Dragon | **lucaMT967**: Crow (FR) |
+| 17:25 | **Lilsx10x**: Goat (MFR), Cupid Dragon (MFR) | **Markopolisen9**: Candy Hare (MFR), Glormy Hound (MFR), Slime (MFR), Wood Pigeon (MFR), Dragonfruit Fox (MFR), Dango Penguins (MFR), Golden Rat (MFR) |
+| 17:25 | **Qu33nDQCrimsonO19932**: Holly Moth (M) ×2 | **Maryy20563**: Ride-A-Pet Potion |
+| 17:25 | **obviixcerys**: Chocolate Dutch Guinea Pig (M), Tortoiseshell Guinea Pig | **HazelParker9**: Jester Dragon (NFR) ×2 |
+| 17:25 | **St3llaisMy_BFF**: Cow (NFR), Ride-A-Pet Potion | **Lucika5hun**: Rainbow Maker |
+| 17:25 | **liamstar_019**: Snowy Walrus ×2, Snowy Bear ×7 | **sussiecute12**: White Chef Hat |
+| 17:25 | **kylemkaa0**: Kitty Biscuit | **chuhnyy**: Pupcake |
+| 17:21 | **mirabella1129**: Milk Choccybunny (M), Milk Choccybunny (N), Milk Choccybunny ×3 | **strawberryth7262827w**: Bunny Swirl |
+| 17:21 | **noob1962963**: Standard Gibbon Box ×18 | **Kittycuty26**: Fly-A-Pet Potion, Dog |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
