@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 17:01 UTC by the scrape workflow._
+_Updated 2026-12-30 17:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 17:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 84,346 | 2026-12-30T17:01 |
-| elve | 50 | 111,520 | 2026-12-30T17:01 |
+| amvgg | 50 | 84,686 | 2026-12-30T17:11 |
+| elve | 50 | 112,248 | 2026-12-30T17:10 |
 
-## AMVGG completed trades: 251,728 total
+## AMVGG completed trades: 251,744 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 3,604 |
+| 2026-12-30 | 3,620 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 17:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:01 | **6cottonn_candyy9**: Cabbit (FR), Candyfloss Chick (FR), Albino Monkey (FR), Munchkin Cat, Candicorn (FR) | **wolf20302035**: Evil Unicorn (FR) |
-| 17:01 | **tutia142582**: Pig (FR), Fallow Deer, Propeller Hat, Harp Seal ×4 | **akeks_74**: Turtle (FR) |
-| 17:01 | **killerman_xd1**: Snowy Cookie ×15 | **0o_Cupcake**: Ride-A-Pet Potion |
-| 17:01 | **Fandepan6010**: Alicorn, Ancient Dragon, Dragonfly, Purrowl ×2, Ginger Cat | **Triftxyy**: Fairytale Egg ×18 |
-| 17:01 | **Martinotschka**: Pink Dog, Holly Moth (M) ×3 | **so_funnylike**: Ride-A-Pet Potion |
-| 17:01 | **sunday0_01**: Ice Cream Cone Hat, Pet Handler Pro Certificate | **manucraftyt01tina**: Strawberry Hatchlings |
-| 17:01 | **indigogymnast12**: Ride-A-Pet Potion | **Cheesyeditts**: Crystal Egg ×18 |
-| 17:01 | **OlenaBros**: Holly Moth (M) ×3 | **Danila121219**: Ride-A-Pet Potion |
-| 17:01 | **CbonLesPates1**: Strawberry Tortle | **Darck_2uwu**: Rain Cloud Hat |
-| 17:01 | **Osaldo4510**: Cow (FR), Ride-A-Pet Potion ×9, Fly-A-Pet Potion | **piripitiflautica2309**: Turtle (NFR) |
-| 17:01 | **bubblerap1238**: 2022 Birthday Party Hat, 2022 Birthday Party Horn | **aloiv484**: Robo Dog (MFR), Ranger Beaver (MFR), Burger Bear (MFR), Chocolate Dutch Guinea Pig |
-| 17:01 | **Schizik_1059**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×3 | **rayqalpenang7856**: Pig (R) |
-| 17:01 | **cha1nk1ss**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×12 | **xiomara06279**: Kangaroo (FR) |
-| 17:01 | **Yamilaxion**: Many Mackerel, Brown Bear, Pineapple Owl, Snowball Pet | **aloiv484**: Arctic Fox (FR) |
-| 17:01 | **Qu33nDQCrimsonO19932**: Snowy Walrus (M) ×9 | **vixieq1**: Unicorn (NFR) |
+| 17:11 | **Martinotschka**: Holly Moth (M) ×3, Blue Cat | **k_sybom**: Ride-A-Pet Potion |
+| 17:11 | **cgfsghj**: Turtle (FR) | **Kavai_Summer3**: Dragonfruit Fox (N), Green Amazon (MFR), Fly-A-Pet Potion, Boohoo (M), Puffin (R), Moose Calf (NR) |
+| 17:11 | **mila3hejje**: Rain Cloud Hat, Mini Pig (FR), Shark Puppy (R) | **Trixcaughtlackin**: Rainbow Maker |
+| 17:11 | **dopojdho1234**: Pet Handler Pro Certificate, Snowy Cookie (N) | **ilovemyelliemae**: Samoyed (N), Chihuahua, Choco Penguin, Harp Seal, Dragon |
+| 17:11 | **unicornio120957**: Patchy Bear (M), Kappakid (N), Tiny Whiskerpips | **Milk2097eieu**: Fly-A-Pet Potion |
+| 17:11 | **chapa4ka579**: St Bernard ×6, Musk Ox | **lizzieluvvs**: Fly-A-Pet Potion |
+| 17:11 | **elchuli4**: Fly-A-Pet Potion | **12emanuel07**: Pet Handler Pro Certificate |
+| 17:11 | **mehnameiskawaii**: Snowy Cookie | **12emanuel07**: Snow Globe Box ×2 |
+| 17:11 | **realpdrilla1**: Fly-A-Pet Potion ×3 | **VIdFairy**: Chihuahua (M) |
+| 17:11 | **donnotinteract**: Chocolate Chip Bat Dragon (FR), Hooray Pink Mega Neon Paint, Fly-A-Pet Potion | **Sonic_678899**: Alpaca (R) |
+| 17:11 | **LavaSaber476**: Lamb (MFR), Love Bird (M) | **Koucho_Shinobu01**: Gaelic Fae (MFR) |
+| 17:11 | **itz_variksa**: Arctic Fox (R) | **PACF1Y**: Aurelicorn (FR), Christmas Pudding Pup |
+| 17:11 | **jboonw**: Strawberry Shortcake Bow, Chick Hat, Eaten Donut, Bear Hood, Red & Yellow Beads, Star Sunglasses, Pink Hightops | **estetik_gerl23236**: Ride-A-Pet Potion |
+| 17:11 | **lilyypaige**: Strawberry Hatchlings ×3 | **jose12345uwuxd**: Fairy Bat Dragon (FR) |
+| 17:11 | **Martinotschka**: Holly Moth (M) ×3 | **estetik_gerl23236**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
