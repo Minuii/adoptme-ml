@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 04:31 UTC by the scrape workflow._
+_Updated 2026-12-30 04:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 04:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 59,130 | 2026-12-30T04:30 |
-| elve | 50 | 74,228 | 2026-12-30T04:31 |
+| amvgg | 50 | 59,465 | 2026-12-30T04:41 |
+| elve | 50 | 74,907 | 2026-12-30T04:40 |
 
-## AMVGG completed trades: 249,031 total
+## AMVGG completed trades: 249,049 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 907 |
+| 2026-12-30 | 925 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 04:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:31 | **heartfulfaces**: Ride-A-Pet Potion | **ADodyc1256**: Cherry Blossom Flower Sticker ×18 |
-| 04:31 | **v1rulence**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6 | **caterinajjjj**: Tortoiseshell Guinea Pig |
-| 04:31 | **robloxminecraft2552**: Retired Egg ×7 | **Meke_LonelyPerson**: Cattuccino |
-| 04:31 | **liiuoe07**: Chipmunk (M) | **XxChoco_WhitebunnyxX**: Peachick (MFR), Chipmunk (NR) |
-| 04:31 | **Tokiortz**: Cabbit (MFR), Turtle (FR) | **67sohb**: Giraffe (FR) |
-| 04:31 | **Chester_Rblx**: Security Spotlight, Diamond Dragon, Temple Friend, Huntsman Robin, Diamond Mahi Mahi, Blue Whale, Purrowl ×4 | **Thaly_vz**: Ride-A-Pet Potion |
-| 04:31 | **0cuentadesdecero_0**: Blazing Lion | **RealArianaGrande_55**: Peppermint Penguin (R), Munchkin Cat (NR), 2022 Birthday Party Hat, Strawberry Hatchlings (FR), Arctic Dusk Dragon |
-| 04:31 | **iiiiSunnyvibesiiii**: Hyena (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion, Chihuahua (N), Cannon Stroller | **Ladytaytay555**: Candicorn |
-| 04:31 | **coconutjuice536**: Scorching Kaijunior (MFR), Octopus (MFR), S'mores Raccoon (MR), Coconut Friend (MFR) | **yeetimaheadout7**: Owlbear (MFR) |
-| 04:31 | **robloxminecraft2552**: Reindeer Dragon | **conejiTAXSAA**: Cattuccino |
-| 04:31 | **manuaxolotyorignl**: Ride-A-Pet Potion | **Ladytaytay555**: Strawberry Shortcake Ducky (N) |
-| 04:31 | **piripitiflautica2309**: Turtle (FR) | **PARAZITKA14888**: Fly-A-Pet Potion ×15 |
-| 04:31 | **CloudAMs**: Reindeer Dragon ×16 | **AndresPatato**: Ride-A-Pet Potion |
-| 04:31 | **GADREK82**: Tiny Whiskerpips ×18 | **haru_amoe**: Ride-A-Pet Potion ×3 |
-| 04:31 | **k1tty_goals**: Goose (NFR), Sugar Glider (NFR), Mini Pig (R), Alpaca (FR) | **dovelith**: Frost Dragon (FR), Pet Handler Pro Certificate, Ride-A-Pet Potion |
+| 04:41 | **Bigbackdinosaur**: Space Fleet House | **luzaa_002**: Dance of Hatchlings Sticker |
+| 04:41 | **CloudAMs**: Reindeer Dragon ×16 | **Chipstymm**: Ride-A-Pet Potion |
+| 04:41 | **4ngxl_4195**: Crystal Egg ×18 | **wjsjdgbdjdjf**: Ride-A-Pet Potion |
+| 04:41 | **commonRB**: Lebkuchilla (N), Hooray | **paw4na**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 04:41 | **087x13**: Llama (NR), Stray Cat Dragon (M), Admin Abuse Egg ×2, Ginger Cat (N) | **Chipstymm**: Aurelicorn (FR) |
+| 04:41 | **yesterboni0**: Cabbit ×3, Goose, Alpaca (R), Ride-A-Pet Potion ×2 | **Chetradesxd**: Owl (FR) |
+| 04:36 | **WHOISY4NAA**: Fly-A-Pet Potion ×3 | **roykingoftheworld**: Unicorn (NFR) |
+| 04:36 | **Charlottesstxr**: Snowshoe Hare (M), Pupcake | **unicornuwuboyhaha**: Fly-A-Pet Potion |
+| 04:36 | **xdeklin**: Retired Egg ×8 | **Meke_LonelyPerson**: Reindeer Dragon ×2 |
+| 04:36 | **nnoixz**: Ride-A-Pet Potion | **clalouetciedh**: Ezo Flying Squirrel ×18 |
+| 04:36 | **Straawb3rr_y**: Ride-A-Pet Potion | **alfa_gamer677**: Reindeer Dragon ×13 |
+| 04:36 | **Haha123O_O2**: Snowy Fox ×4, Snowy Cookie ×4 | **mvnluv1**: Brown Bear (R) |
+| 04:36 | **fuyu_ma1**: Peppermint Penguin | **AvokadoJFKfanat**: Fly-A-Pet Potion ×17 |
+| 04:36 | **obv1abruu**: Puffin (MFR), Elephant, Peppermint Penguin (FR) | **Smileydreamx21**: Goose (NFR) |
+| 04:36 | **Kinl3ann**: Pig (FR) | **Filbertkanesha**: Arctic Fox, Cake Friend (R), Frostbite Cub (R), Count Slothula (R), Arctic Hare (R) |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
