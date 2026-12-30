@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 09:01 UTC by the scrape workflow._
+_Updated 2026-12-30 09:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 09:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 68,159 | 2026-12-30T09:01 |
-| elve | 50 | 88,366 | 2026-12-30T09:01 |
+| amvgg | 50 | 68,513 | 2026-12-30T09:11 |
+| elve | 50 | 89,041 | 2026-12-30T09:10 |
 
-## AMVGG completed trades: 249,802 total
+## AMVGG completed trades: 249,822 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 1,678 |
+| 2026-12-30 | 1,698 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 09:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:01 | **ii_xuytr**: Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion | **roykingoftheworld**: Goose (FR) |
-| 09:01 | **Miusa64**: Strawberry Shortcake Bat Dragon (FR) ×3, Strawberry Shortcake Bat Dragon, Chocolate Chip Bat Dragon (FR) ×3 | **YakubisoSon**: Frost Dragon (FR) |
-| 09:01 | **YakubisoSon**: Strawberry Shortcake Bat Dragon (FR) | **Monya_12d**: Tombstone Ghostify |
-| 09:01 | **Renesafina**: Ride-A-Pet Potion | **roblox_user_1554000708**: Luxury Apartments ×2, Futuristic House |
-| 09:01 | **Angel_020601**: Munchkin Cat, Siamese Cat (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **Re4lEch0blox**: Goose (FR) |
-| 09:01 | **spwinkllfetti**: 2022 Birthday Party Hat ×3, 2022 Birthday Cupcake Shoes, Sheeeeep (MFR), Ice Cream Hermit Crab (MFR), Werewolf (FR), Werewolf (R), Angel Wings, Halo, 2022 Birthday Party Horn, Tiny Wings ×2, Cherry-On-Top, Caterpillar (R), Goat (MFR) | **bunpiepie**: Balloon Unicorn (NFR) |
-| 09:01 | **mascaradollette**: Stray Cat Dragon (FR), Dire Wolf (N), Golden Egg | **abrilxd244**: Chocolate Dutch Guinea Pig |
-| 09:01 | **Queenisbest_oh**: Owl (FR) | **lxnxlyXfrxvxr**: Mini Pig (FR), Peppermint Penguin ×2, Peppermint Penguin (FR), Dalmatian (FR), Fly-A-Pet Potion |
-| 09:01 | **Inv_Soooya**: Diamond Butterfly ×2, Orchid Butterfly | **urtukasltu11**: Diamond Butterfly (NFR) |
-| 09:01 | **keisha_123654**: Chihuahua | **ivasvrotebalXDXDXD**: Crystal Egg ×4 |
-| 09:01 | **wanteddood**: Strawberry Hatchlings (FR), Ballet Swan (FR), Pupcake | **BUBBLESGIRL5678**: Winged Tiger (R) |
-| 09:01 | **alymiria**: Dragonfruit Fox (MFR), German Shepherd (MFR), Kiwi (MFR) | **Diec19Nuevec**: Hedgehog (FR) |
-| 09:01 | **syzreenn**: Ride-A-Pet Potion | **Kawaii_Toga900**: S'mores Raccoon |
-| 09:01 | **addmymain_onprofile**: Aurelicorn | **roykingoftheworld**: Polar Bear (R), Pirate Ghost Capuchin Monkey |
-| 09:01 | **Savkin123n**: Fly-A-Pet Potion ×11 | **Re4lEch0blox**: Kangaroo (FR) |
+| 09:06 | **udyey2u**: Rubber Ducky (N), Snowy Cookie ×2, Dragonfly, Reindeer Dragon, Snowshoe Hare | **qnotAwinddq**: Retired Egg ×18 |
+| 09:06 | **wldnsdlrnldudna**: Fairy Bat Dragon (MFR), Frost Fury (MFR) | **jypit0410j**: Bald Eagle (MFR), Dalmatian (FR), Angel Wings |
+| 09:06 | **Ilovehearts332**: Copycat ×3 | **anekalubitnaruto**: Burger Bear (MFR) |
+| 09:06 | **L3XXIIQN**: 2022 Birthday Cake | **Hiaddmebackpls9**: Panda (MFR), Ice Cream Cone Hat |
+| 09:06 | **Inganta07**: Ride-A-Pet Potion, Snowy Cookie ×4 | **altacc317601**: Cat (MFR) |
+| 09:06 | **PH_HYPER**: Strawberry Shortcake Bat Dragon (FR), Happy Duckling (NR) | **tyviull**: Goose (FR) |
+| 09:06 | **RukkaaStore**: Crystal Egg ×18 | **Homey_milk1**: Ride-A-Pet Potion |
+| 09:06 | **Skott165**: Golden King Penguin (R), Chimera (R), Kid Goat (NR) | **ignaciomonclus**: Fly-A-Pet Potion |
+| 09:06 | **FedoraQuins**: Retired Egg ×18 | **Kawaii_Toga900**: Ride-A-Pet Potion |
+| 09:06 | **SwiftKey12484**: Ride-A-Pet Potion | **llioed30**: Angelic Mistletroll (N) ×3 |
+| 09:06 | **Silly_koala315**: Solaris | **Kitty_1b**: Pet Handler Pro Certificate |
+| 09:06 | **CEMEH_HOCKOB**: Sushi Penguin | **sharmine_langs**: Crystal Egg ×18 |
+| 09:06 | **sofik_limonchik**: Ride-A-Pet Potion | **llioed30**: Snowshoe Hare ×18 |
+| 09:06 | **sofik_limonchik**: Ride-A-Pet Potion | **llioed30**: Angelic Mistletroll ×18 |
+| 09:06 | **C0SMICBL4ST**: Grim Dragon (FR), Jeff's Nametag, Burger Boots | **snoweeelatte**: Bunny Swirl (M), Giant Anteater |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
