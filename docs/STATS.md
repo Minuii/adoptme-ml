@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 07:56 UTC by the scrape workflow._
+_Updated 2026-12-30 08:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 07:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 66,010 | 2026-12-30T07:56 |
-| elve | 50 | 85,309 | 2026-12-30T07:55 |
+| amvgg | 50 | 66,162 | 2026-12-30T08:01 |
+| elve | 50 | 85,362 | 2026-12-30T08:01 |
 
-## AMVGG completed trades: 249,632 total
+## AMVGG completed trades: 249,658 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 1,508 |
+| 2026-12-30 | 1,534 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 07:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:56 | **adoptmelover111402**: Turtle (FR) | **xIDawn_WoodsIx**: Candicorn, Aurelicorn |
-| 07:56 | **mushroomsaremyfav2**: Goat (MFR), Hedgehog (FR), Rain Cloud Hat ×2 | **YakubisoSon**: Owl (FR) |
-| 07:56 | **Rayv_S**: Cryptid (R) | **shatasha31**: Hedgehog (FR), Turtle (FR) |
-| 07:56 | **afissamuzfirah**: Fly-A-Pet Potion | **jeangot19**: Hamster (NFR) |
-| 07:56 | **varvar1304**: Aurelicorn (FR), Strawberry Hatchlings | **vanillisha5**: Strawberry Hatchlings (FR), Tortoiseshell Guinea Pig (FR) |
-| 07:56 | **Rayne_173**: Koala, Frog (FR), Emu ×3, Dingo, Bandicoot | **h_tool10000**: Swan |
-| 07:56 | **malimbs**: Jimothy, Frostbite Bear and Cub Animated Sticker, Slothula Transformation Animated Sticker, Cherry Blossom Flower Sticker, Cherry Blossom Tree Sticker | **xqvuri**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 07:56 | **ZeninCyrus**: Turtle (FR) ×8, Cabbit (FR), Goldhorn (MFR), Fly-A-Pet Potion ×8 | **YakubisoSon**: Frost Dragon (FR) |
-| 07:56 | **soonyaa13**: Kitty Bat (NR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Hydra (N), Deathstalker Scorpion (N), Sushi Penguin, Thunderfisher (N) | **Blue_zhir**: Strawberry Hatchlings (FR) |
-| 07:56 | **chrom3_ts**: Shark Puppy (R), Santasquatch ×2, Gemstone Egg | **kaikikaikiplayz**: Munchkin Cat |
-| 07:56 | **ToxinCommunity**: Evil Unicorn (FR), Arctic Reindeer (FR), Frost Fury (R), Princess Mare (N), Little Lamb (N), Starfish (N), Clumpty (N), Ocelot (N), Zebra (N), Black Rhino (N) | **DanielgamerXD125**: Crow (FR) |
-| 07:56 | **11Bysinka11**: Sugar Glider (FR), Ride-A-Pet Potion | **Jumpalmighty396**: Cow (R) |
-| 07:56 | **blindforIove**: Sheeeeep (MFR), Leopard Shark (N) | **Alana2K201**: Mini Pig, Arctic Reindeer (FR) |
-| 07:56 | **wythagr**: Candyfloss Mega Neon Paint, Candy Cane Mega Neon Paint | **ekaryfaaa**: Fly-A-Pet Potion |
-| 07:56 | **Yizukixx**: Cow (NFR), Turtle (NFR) ×2, Siamese Cat (R) ×2, Turtle (FR), Aurelicorn ×5, Fly-A-Pet Potion ×3 | **rayo2018r**: Owl (FR), Evil Unicorn (FR) |
+| 08:01 | **08koala80**: Blue Jay (M) | **Lovekv**: Fly-A-Pet Potion |
+| 08:01 | **Emilycake_03**: Chihuahua (FR) | **Joey10_tt**: Ride-A-Pet Potion |
+| 08:01 | **OnlyMeOlia**: 2022 Birthday Party Hat | **uziizvt**: Fly-A-Pet Potion ×14 |
+| 08:01 | **danfg3654**: Goose (NR) | **JustDo_It097**: Strawberry Hatchlings (NFR) ×2, Cow (FR) |
+| 08:01 | **Officalyuichi**: Aurelicorn, Christmas Pudding Pup, Solaris | **archie_290**: Pig (FR) |
+| 08:01 | **Myr_maychik**: Siamese Cat (FR), Crocodile (R) | **Hikonik**: Alpaca, Ride-A-Pet Potion, Dragonfruit Fox |
+| 08:01 | **allsquvs**: Christmas Pudding Pup, Great Pyrenees (N) | **BAHILA104**: Cherry Blossom Hang Glider |
+| 08:01 | **roykingoftheworld**: Goose | **11Anime_Love1**: Aurelicorn ×4, Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 08:01 | **kfr_9190**: Mini Pig, Cow (FR), Sugar Glider (FR), Turtle (FR), Munchkin Cat (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×4, Pet Handler Pro Certificate | **ross98715**: Parrot (FR) |
+| 08:01 | **CredibleEmaballerina**: Ride-A-Pet Potion ×2 | **Baconkingonlyx_x2**: Fly-A-Pet Potion |
+| 08:01 | **123Itz_Charlotte**: Ezo Flying Squirrel | **aubrey_plays173**: Purrowl |
+| 08:01 | **MarilynBrandt953**: Kangaroo (FR), Unicorn Horn, Spring Bunny Hood | **usben1apple**: Alley Cat (MFR) |
+| 08:01 | **altacocount_0**: Black Rhino (M), Rubber Ducky (M), Jiggly Jerboa (M) | **Akshaytherunerr**: Ride-A-Pet Potion |
+| 08:01 | **iqitotoru**: Baku (MFR) | **aquxsz**: Ice Cream Hermit Crab (NFR) |
+| 08:01 | **Chxssxn**: Elephant (NFR) | **elissaa2012**: Cabbit (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
