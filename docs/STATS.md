@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 18:41 UTC by the scrape workflow._
+_Updated 2026-12-30 18:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 18:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 87,849 | 2026-12-30T18:41 |
-| elve | 50 | 116,816 | 2026-12-30T18:40 |
+| amvgg | 50 | 88,032 | 2026-12-30T18:45 |
+| elve | 50 | 116,873 | 2026-12-30T18:46 |
 
-## AMVGG completed trades: 252,190 total
+## AMVGG completed trades: 252,194 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 4,066 |
+| 2026-12-30 | 4,070 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,6 +39,10 @@ _Updated 2026-12-30 18:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 18:45 | **dizzliw**: Snow Monkey (NR), Chocolate Dutch Guinea Pig (NR), Majestic Pony (R) | **cgfsghj**: Crocodile (FR) |
+| 18:45 | **Goodbyes26**: Crystal Egg ×14 | **jenlisa13445**: Snowy Cookie ×7 |
+| 18:45 | **12emanuel07**: Angelic Mistletroll (N) ×8 | **mymylamoo1**: Fly-A-Pet Potion |
+| 18:45 | **Kuus675**: Tortoiseshell Guinea Pig | **clecle_roblox44**: Amami Rabbit (MR) |
 | 18:41 | **Alissa_lovely90**: Latte Kitsune (NR) | **angeIlicc**: Ram (N), Brown Bear, Sunrise Duckling (N), Flying Fairy |
 | 18:41 | **PrincessA1496**: Reindeer Dragon ×17 | **LadyHackYT**: Ride-A-Pet Potion |
 | 18:41 | **emyu721**: Pink Cat Ear Headphones, Cotton Candy Hat, Pink Butterfly Wings, Gold Tiara, Sour Glider | **renjdudjdjjd**: Millionaire Mansion |
@@ -50,10 +54,6 @@ _Updated 2026-12-30 18:41 UTC by the scrape workflow._
 | 18:41 | **xzktoxzk**: Fairy Bat Dragon (FR) | **marymastar8390**: Kangaroo (FR), Pet Handler Pro Certificate ×2 |
 | 18:41 | **Wilkiksxx**: Clockwork Mouse (M), Hydra (R), Snowy Cookie | **Bluberry040**: Ride-A-Pet Potion |
 | 18:41 | **Ddwkfmr**: Tortuga de la Isla (FR), Frost Fury (FR), Strawberry Hatchlings (FR), Cerberus (F), Axolotl (FR), Frost Phoenix, Ice Golem (R) | **melynagamer3**: Turtle (FR) |
-| 18:41 | **oh_eql**: Peahen, Magma Snail | **tyiekx10**: Ride-A-Pet Potion |
-| 18:41 | **VIIIYXZ**: Frost Dragon (MFR), Happy Clam (M) | **mxccrvxr**: Orchid Butterfly (MFR), Caterpillar (MFR), Glacier Moth (MFR), Red Dutch Guinea Pig (MFR) |
-| 18:41 | **Chicken_Drumsticksss**: Crystal Egg ×18 | **Astral_Knight3**: Ride-A-Pet Potion |
-| 18:41 | **frnzvctr**: Winged Tiger (NFR), Unicorn Horn, Peppermint Penguin (R) ×2 | **sshsuisjs**: Balloon Unicorn (FR) |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
