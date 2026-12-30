@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 20:11 UTC by the scrape workflow._
+_Updated 2026-12-30 20:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 20:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 90,979 | 2026-12-30T20:11 |
-| elve | 50 | 121,273 | 2026-12-30T20:10 |
+| amvgg | 50 | 91,174 | 2026-12-30T20:16 |
+| elve | 50 | 121,295 | 2026-12-30T20:16 |
 
-## AMVGG completed trades: 252,647 total
+## AMVGG completed trades: 252,670 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 4,523 |
+| 2026-12-30 | 4,546 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 20:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:11 | **Myr_maychik**: Alpaca, Ride-A-Pet Potion | **baarteek2201**: Siamese Cat (FR), Munchkin Cat |
-| 20:11 | **abdoosaad**: Toaster Hat | **Marwaxadoptme**: Pupcake (MFR) |
-| 20:11 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **Hola_Roblox123gugo**: Ride-A-Pet Potion, Cracked Egg |
-| 20:11 | **maximishereyk1**: Hedgehog (MFR), Evil Unicorn (FR), Rain Cloud Hat | **KNU17**: Bat Dragon (FR) |
-| 20:11 | **Hearts4_Cupid66**: Pet Handler Pro Certificate ×2 | **Maya44hl**: Angelic Mistletroll (M) |
-| 20:11 | **ben_ren0**: Ice Golem (MFR), Mermicorn (FR), Fairy Bat Dragon, 2022 Birthday Party Hat, Scarebear (MFR), Ring-Tailed Lemur (NR), 2022 Birthday Party Horn | **Fix00_5**: Albino Monkey (MFR) |
-| 20:11 | **Rose1616160**: Ride-A-Pet Potion | **LagnerVove**: Bat Wings |
-| 20:11 | **cat_nyanyan**: Dragon Breath Animated Sticker | **Kartofelina_RU**: Ride-A-Pet Potion |
-| 20:11 | **dashekk1**: Peppermint Penguin (NR) | **serkanoy1984**: Hedgehog (FR), Ride-A-Pet Potion, Munchkin Cat |
-| 20:11 | **Nxgxngxyjd**: 2022 Birthday Party Hat, Unicorn Horn | **boundedmoney**: Royal Corgi (MFR), Rain Cloud Hat |
-| 20:11 | **kajaterezka**: Sea Turtle (MR) | **wuwsweet**: Ride-A-Pet Potion ×2 |
-| 20:11 | **kawaiifaintedgirl**: Ride-A-Pet Potion | **xXGamerCatXD**: Bunny Swirl |
-| 20:11 | **D00dle_C4t**: Balloon Unicorn (MFR), Arctic Reindeer (MFR), Aurelicorn (MFR), Phantom Dragon (MFR), Hare (MFR) | **Honeymochi_oo**: Giraffe (MFR) |
-| 20:11 | **OOzzZz33**: Snowy Fox ×3 | **AshNeedsTheHolyWater**: Ride-A-Pet Potion |
-| 20:11 | **vioul3tte**: Goose (N), Golden Bone | **idontknowman981**: Cabbit (NFR) |
+| 20:16 | **Demon_alternacc**: Owl (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Anastasika_agent**: Arctic Reindeer (NFR), Siamese Cat (NFR), Arctic Reindeer (FR) |
+| 20:16 | **Hypsine**: Gemstone Egg | **marketkaaa_11**: Snow Globe Box ×12 |
+| 20:16 | **alluringdolI**: Momma Moose (N) | **Officialkitty2010**: Cake Friend |
+| 20:16 | **alluringdolI**: Papa Moose | **hotta_whp**: Dugong (MFR) |
+| 20:16 | **DiamanteRoyale1**: Cow (FR) | **baconboy0911**: Aurelicorn ×4, Fly-A-Pet Potion |
+| 20:16 | **helloimawierdo1**: Bat Dragon (FR), Fly-A-Pet Potion ×5 | **Cinzsins**: Lion Cub (MFR), Goat (MFR), Honey Badger (MFR), Fallow Deer (MFR), Sheeeeep (MFR), Hare (MFR), Leopard Shark (MFR), Jester Dragon (MFR), Caelum Cervi (MFR), Ostrich (MR), Happy Duckling (MFR), Mistletroll (MR), Ice Cream Hermit Crab (NFR), Reindeer Dragon (MFR), Longhorn Cow (MR) |
+| 20:16 | **Ate_rheyaltaccount**: Jekyll Hydra | **Ethan14ee0**: Aurelicorn ×3 |
+| 20:16 | **MatsukiMakima**: Unicorn Horn | **otonite7**: Fairy Bat Dragon (FR) |
+| 20:16 | **Ash592K**: Gumball Caterpillar (MFR) | **kolbasca_top**: Pet Handler Pro Certificate |
+| 20:16 | **Ilovebennetsd1c**: Catte (N), Fly-A-Pet Potion, Black Chow-Chow | **obvvvbowiee**: Hamster (MFR) |
+| 20:16 | **sunday0_01**: Bauble Buddies (MFR) | **SAMANTHASALT53**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 20:16 | **sunday0_01**: Frost Phoenix (NR) | **SAMANTHASALT53**: Ride-A-Pet Potion ×7 |
+| 20:16 | **ccmogo**: Shark (MFR) | **Omar2002548**: Jester Dragon (NFR) |
+| 20:16 | **shatasha31**: Goose, Strawberry Shortcake Bat Dragon (FR) | **renalavani**: Unicorn Horn ×2, 2022 Birthday Party Horn, Tiny Wings ×2 |
+| 20:16 | **Certifiedbwunnii**: Rainbow Maker, Rain Cloud Hat, Pancake Stack | **Nxgxngxyjd**: Matcha Cat (MFR) |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
