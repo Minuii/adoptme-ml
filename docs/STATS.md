@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 16:26 UTC by the scrape workflow._
+_Updated 2026-12-30 16:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 16:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 83,136 | 2026-12-30T16:26 |
-| elve | 50 | 109,855 | 2026-12-30T16:25 |
+| amvgg | 50 | 83,297 | 2026-12-30T16:31 |
+| elve | 50 | 109,915 | 2026-12-30T16:31 |
 
-## AMVGG completed trades: 251,551 total
+## AMVGG completed trades: 251,567 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 3,427 |
+| 2026-12-30 | 3,443 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 16:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:26 | **roblox_user_4753536563**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **KotMonster7**: Jester Dragon |
-| 16:26 | **DioBrando_pidr**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 | **kawiiscut**: Jellyfish (FR) |
-| 16:26 | **Martinotschka**: Holly Moth (M) ×2, Cracked Egg | **Emileah_Xxa**: Ride-A-Pet Potion |
-| 16:26 | **willonwx**: Chocolate Dutch Guinea Pig | **1uvnyny**: Ride-A-Pet Potion, Reindeer Dragon ×2 |
-| 16:26 | **pwettibunnii**: Christmas Pudding Pup (MFR), Red Dutch Guinea Pig | **ImYours4Life2**: Christmas Pudding Pup (NFR), Aurelicorn, Sheeeeep (R), Sheeeeep, English Sheepdog (MFR), Seahorse (M), Ghost Wolf (MR), Chocolate Dutch Guinea Pig |
-| 16:26 | **cbmelissa**: Candicorn (R) | **Trixcaughtlackin**: Fly-A-Pet Potion ×11 |
-| 16:26 | **89762348726379420839**: Alpaca (R), Alpaca, Elephant (R), Arctic Fox (R) ×2, Arctic Fox | **EmmaSkaterGamer2014**: Alpaca (NFR) |
-| 16:26 | **im_faith2200**: Astronaut Gorilla (MFR), Yule Log Dog (M) | **Lisfps123**: Polar Bear (MFR) |
-| 16:26 | **villatoro_17**: Ride-A-Pet Potion ×14, Fly-A-Pet Potion ×4 | **olddeathcore**: Kangaroo (FR) |
-| 16:26 | **gt86yiu57tud5uw4ufy**: Cow (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **varvar1304**: Strawberry Shortcake Bat Dragon (FR) |
-| 16:26 | **ShanBellaDoris**: Reindeer Dragon ×18 | **bxkznzbxj**: Ride-A-Pet Potion |
-| 16:26 | **Ilovetea670**: Fairy Bat Dragon (NFR), Fairy Bat Dragon (FR) | **HyPeR_YT135**: Chocolate Chip Bat Dragon (FR) ×2 |
-| 16:26 | **xSnowflakeq**: Aurelicorn | **Dolli1126**: Strawberry Hatchlings, Ride-A-Pet Potion |
-| 16:26 | **Bitoquex**: Cow (FR), Crocodile (FR), Frostbite Bear, Nessie, Glacier Moth, Hawk (NFR) | **TrapitaAlexa**: Hive Backpack |
-| 16:26 | **enadalhade**: Mini Pig (R), Cow, Cherry-On-Top | **vyskqn**: Royal Mistletroll (MFR) |
+| 16:31 | **summerdounut123**: Cabbit (R) | **Cyrill_0305**: Munchkin Cat, Munchkin Cat (R) ×2 |
+| 16:31 | **Kssu_ya13**: Ride-A-Pet Potion, Frosty Glow Mega Neon Paint | **xItzBirdTamerx**: Fly-A-Pet Potion |
+| 16:31 | **6cottonn_candyy9**: Strawberry Shortcake Bat Dragon (FR), Kangaroo (FR) | **jebh82ok**: Dalmatian (FR) |
+| 16:31 | **Triftxyy**: Turtle (FR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×3 | **Kavai_Summer3**: Cow (FR) |
+| 16:31 | **Mentaxfavorhablame**: Kitsune (FR), King Bee (R) | **Evelina22super**: Fly-A-Pet Potion |
+| 16:31 | **OlenaBros**: Sea Angel (M) | **kekxdd7**: Ride-A-Pet Potion ×4 |
+| 16:31 | **LaGuNa1347e**: Bee (F) | **xdollysorrow_izzyx5x**: Magic House Door |
+| 16:31 | **IXaviq**: Flaming Fox (R) | **yunaluna9**: Harp Seal (FR) |
+| 16:31 | **varvar1304**: Cow (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Pink Cat Ear Headphones | **Dulox_ROl**: Strawberry Shortcake Bat Dragon (FR) |
+| 16:31 | **c_ischeese**: Aye Aye (M), Donkey (MFR), Blue Cat (M), Black Rhino (M), Tegu (M) ×2, Jiggly Jerboa (M), Mouse (MR), Ancient Dragon (M), Purrowl (M), Badger (N), Black Tiger (M) | **Nikaa_Milka**: Ride-A-Pet Potion ×9 |
+| 16:31 | **vincecarlthe1**: Turtle (FR) | **OJC_Star45**: Fly-A-Pet Potion ×15 |
+| 16:31 | **YaModney**: Cryptid (FR), Ride-A-Pet Potion, Angelic Mistletroll (N) | **iq0twix**: Aurelicorn (NFR), Kangaroo (NFR), Turtle (FR) |
+| 16:31 | **HeroShadow58003**: Ride-A-Pet Potion | **I_reallylovedasha**: Hooray Pink Mega Neon Paint |
+| 16:31 | **Martinotschka**: Holly Moth (M) ×2, Cat | **cwursedletter**: Ride-A-Pet Potion |
+| 16:31 | **kurami_mm**: Halloween Evil Dachshund (N) | **sskulxz**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
