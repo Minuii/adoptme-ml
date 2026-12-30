@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 10:41 UTC by the scrape workflow._
+_Updated 2026-12-30 10:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 10:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 71,496 | 2026-12-30T10:41 |
-| elve | 50 | 93,244 | 2026-12-30T10:40 |
+| amvgg | 50 | 71,644 | 2026-12-30T10:45 |
+| elve | 50 | 93,314 | 2026-12-30T10:46 |
 
-## AMVGG completed trades: 250,103 total
+## AMVGG completed trades: 250,108 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 1,979 |
+| 2026-12-30 | 1,984 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,6 +39,11 @@ _Updated 2026-12-30 10:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:45 | **00_cxy**: Crystal Egg ×18 | **saraalosta2**: Ride-A-Pet Potion |
+| 10:45 | **rbxkamily**: Crystal Egg ×18 | **saraalosta2**: Ride-A-Pet Potion |
+| 10:45 | **deadlylifty**: Holly Moth (M) ×3 | **maya201013s**: Fly-A-Pet Potion |
+| 10:45 | **Thesmallkiddd**: Santasquatch ×4, Black Tiger (M), Pudding Cat, Glacier Moth (FR), Fly-A-Pet Potion | **SyndromGG**: Tilcayo |
+| 10:45 | **Robinesmino**: Angelic Mistletroll (N) ×6 | **Homey_milk1**: Ride-A-Pet Potion |
 | 10:41 | **FroggeTopchik**: Winter Buck, Fleur De Ice, Eggnog Dog | **cat_cheek158**: Ride-A-Pet Potion |
 | 10:41 | **Sksisisisiskskjssja**: Turkey (NFR) | **utyryuto**: Ride-A-Pet Potion ×8 |
 | 10:41 | **FlashFire4742**: Snowy Cookie (N) ×4, Snowshoe Hare (M), Ghost (NR) | **Fix00_5**: Lebkuchilla ×4 |
@@ -49,11 +54,6 @@ _Updated 2026-12-30 10:41 UTC by the scrape workflow._
 | 10:36 | **ImNotKesnielGaming**: Goose | **V1RTU3LL0**: Strawberry Shortcake Bat Dragon (FR) |
 | 10:36 | **sofa474689**: Spring Bunny Hood | **cat_mimimilka**: Ride-A-Pet Potion ×4 |
 | 10:36 | **Fiat_ouo**: Corgi (M), Island Tarsier (M) | **cat_mimimilka**: Fly-A-Pet Potion |
-| 10:36 | **horusbo111**: Owl (FR) | **CheesecakeLifestyle**: Mini Pig (FR) ×4 |
-| 10:36 | **Thecatonthemat8**: Unicorn Horn, Ride-A-Pet Potion ×4, White Chef Hat | **Noob12368f**: Munchkin Cat (R), Munchkin Cat |
-| 10:36 | **preppi268**: Munchkin Cat (NR), Latte Kitsune (NR) | **j2v73r**: Candicorn (NR) |
-| 10:36 | **Lososik201**: Pig, Arctic Fox, Fly-A-Pet Potion ×2 | **camiilita_7w7**: Fairy Bat Dragon (FR) |
-| 10:36 | **prolugot**: Fly-A-Pet Potion | **Yalllovegusfr**: Mythic Egg ×5 |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
