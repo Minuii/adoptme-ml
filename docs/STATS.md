@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 13:31 UTC by the scrape workflow._
+_Updated 2026-12-30 13:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 13:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 77,100 | 2026-12-30T13:31 |
-| elve | 50 | 101,126 | 2026-12-30T13:31 |
+| amvgg | 50 | 77,428 | 2026-12-30T13:41 |
+| elve | 50 | 101,812 | 2026-12-30T13:40 |
 
-## AMVGG completed trades: 250,747 total
+## AMVGG completed trades: 250,782 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 2,623 |
+| 2026-12-30 | 2,658 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 13:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:31 | **mochi_241208**: Purrowl | **vieqns**: Retired Egg ×4 |
-| 13:31 | **Infinite_yuri2**: Black Chow-Chow (NR), Chocolate Dutch Guinea Pig (NFR), Dragon (FR) | **PrisonLifePro106**: Aurelicorn |
-| 13:31 | **minecraftpio2007**: Munchkin Cat | **xtentacion148**: Shark Puppy (R) |
-| 13:31 | **8qgdiw9**: Ezo Flying Squirrel ×12 | **Chocolate_papi134**: Ride-A-Pet Potion |
-| 13:31 | **wwexank**: Balloon Unicorn (FR), Aurelicorn, Fly-A-Pet Potion ×9, Ride-A-Pet Potion | **Skygui777**: Giant Panda (FR), Chocolate Chip Bat Dragon (FR) |
-| 13:31 | **Qu33nDQCrimsonO19932**: Snowy Walrus (M) ×2 | **supersuspens**: Ride-A-Pet Potion ×2 |
-| 13:31 | **revcakee**: Pupcicle (MFR), Shrew (R) | **Playxic**: Yeti (MR) |
-| 13:31 | **botoxedbody**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **pechenkaFLY**: Strawberry Tortle |
-| 13:31 | **lisha_antat1234**: Angelic Mistletroll ×4, Admin Abuse Egg ×4 | **kakushka_puk5**: Angelic Mistletroll (N) |
-| 13:31 | **GVORqW**: Ride-A-Pet Potion ×3 | **yhunannpogi_123**: Hooray ×18 |
-| 13:31 | **good_dayforchil**: Munchkin Cat | **tradefoorgood3**: Fly-A-Pet Potion ×7 |
-| 13:31 | **AsianIceCold**: Arctic Fox (NFR) | **katesyiii**: Fairy Bat Dragon (FR) |
-| 13:31 | **mambysx**: Holly Moth (M) | **etisjteyiwi**: Ride-A-Pet Potion |
-| 13:31 | **jr26337**: Strawberry Shortcake Bat Dragon Backpack, Ice Cream Cone Hat | **balance_ll**: Pig (R) |
-| 13:31 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **FedoraQuins**: Ride-A-Pet Potion, Cracked Egg |
+| 13:41 | **mambysx**: Ride-A-Pet Potion | **iise_lov**: Angelic Mistletroll (N) ×4 |
+| 13:41 | **florence_23111**: Fly-A-Pet Potion ×2 | **shkibidi_tigan**: Vol. 2 Pets Plus Sticker Pack ×6 |
+| 13:41 | **shkibidi_tigan**: Ride-A-Pet Potion | **TeacupPlaysYT**: Cherry Blossom Flower Sticker ×18 |
+| 13:41 | **florence_23111**: Ride-A-Pet Potion | **shkibidi_tigan**: Vol. 2 Pets Plus Sticker Pack ×2 |
+| 13:41 | **Caua08_Games**: Cabbit (R), Turtle (FR), Aurelicorn, Fly-A-Pet Potion ×3, Rainbow Maker | **Alexa183199**: Balloon Unicorn (FR) |
+| 13:41 | **roykingoftheworld**: Irish Water Spaniel (R) | **ImRaelBuddy**: Ride-A-Pet Potion ×8 |
+| 13:41 | **chris_0z**: Dragonfruit Fox (MFR), Fly-A-Pet Potion | **happy123magic**: Siamese Cat (FR) |
+| 13:41 | **OOzzZz33**: Ride-A-Pet Potion ×7, Pain au Chat ×2 | **ariestriaa516**: Pink Cat (R) |
+| 13:41 | **ariana205098**: Cabbit (R) | **ErikaCat43**: Kangaroo (FR), Munchkin Cat, Fly-A-Pet Potion ×4 |
+| 13:41 | **arbusss44**: Fly-A-Pet Potion | **andrii911706**: Squid, Zodiac Minion Chick, Mr. Whiskerpips, Gingerbread Reindeer, Maine Coon, Samoyed, Arctic Hare, Cattuccino, Mrs. Whiskerpips, Leopard Cat |
+| 13:41 | **tyviull**: Dalmatian (FR), Fairy Bat Dragon (FR) | **vavonka_game**: Hedgehog (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×9 |
+| 13:41 | **babybnie**: Christmas Pudding Pup, Silly Duck | **BerryClownSoda**: Ring-Tailed Lemur |
+| 13:41 | **kartoshka_spogriba**: Pet Handler Pro Certificate | **09tz7**: Fly-A-Pet Potion |
+| 13:41 | **jboonw**: Wolf ×3, Chick, Australian Kelpie (FR), Lunar Tiger | **Maryy20563**: Ride-A-Pet Potion ×2 |
+| 13:41 | **000TeenVogue**: Kangaroo (MFR), Kangaroo (FR), Royal Palace Spaniel (MFR), Frost Fury (FR) | **Puresksxz**: Cryptid (FR) |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
