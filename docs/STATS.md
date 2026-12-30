@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 15:46 UTC by the scrape workflow._
+_Updated 2026-12-30 15:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 15:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 81,730 | 2026-12-30T15:46 |
-| elve | 50 | 107,619 | 2026-12-30T15:46 |
+| amvgg | 50 | 82,082 | 2026-12-30T15:56 |
+| elve | 50 | 108,327 | 2026-12-30T15:55 |
 
-## AMVGG completed trades: 251,355 total
+## AMVGG completed trades: 251,414 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 3,231 |
+| 2026-12-30 | 3,290 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,21 +39,21 @@ _Updated 2026-12-30 15:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:46 | **ryoalaz**: Firefighter Gibbon (F) | **vunitati5**: Slimingo |
-| 15:46 | **qrwcnu**: Cow (FR), Ride-A-Pet Potion ×8 | **dnjwieuhefjek**: Goose (FR) |
-| 15:46 | **GrumpDummy**: Crocodile (R) ×4, Fly-A-Pet Potion, Ride-A-Pet Potion | **jetedispas212**: Siamese Cat (NFR) |
-| 15:46 | **aitana_aiii**: Alley Cat (MFR), Latte Kitsune (MFR), Flaming Fox (MFR), Aurora Fox (MFR), Ice Cream Hermit Crab (MFR), Ride-A-Pet Potion, Peahen | **kxltdagoat**: Dalmatian (FR), Cryptid, Strawberry Shortcake Bat Dragon (FR), Fairy Bat Dragon (FR) |
-| 15:46 | **Puresksxz**: Kangaroo (NFR), Kangaroo (FR) | **bbddppo78**: Sushi Penguin (MFR), S'mores Raccoon (MFR), S'mores Raccoon (MR) |
-| 15:46 | **IDFeelAnything**: Violet Friend ×18 | **starlight_shimmers2**: Ride-A-Pet Potion |
-| 15:46 | **YeleTale**: Ride-A-Pet Potion | **Dewertredgk**: Angelic Mistletroll (FR) |
-| 15:46 | **0020021JESS**: Crow (NFR), Owl (NFR), Silverback Gorilla (NR), Silverback Gorilla ×5, Peppermint Penguin, Mini Pig (FR) | **ggggxddddnh**: Orchid Butterfly (MFR) |
-| 15:46 | **jagarelsa2007**: Kiwi Kiwi, Maneki-Neko, Chameleon, Kitsune (R) | **vimiira**: Fly-A-Pet Potion |
-| 15:46 | **Cheekyc26**: Jeff's Nametag | **arseniy123456789123**: Lebkuchilla |
-| 15:41 | **RukkaaStore**: Crystal Egg ×18 | **ZasminaKazonn**: Ride-A-Pet Potion |
-| 15:41 | **yhunannpogi_123**: Hooray ×18 | **gihsyhhxuf**: Ride-A-Pet Potion ×3 |
-| 15:41 | **PixiePawsTrade**: Snowy Fox ×5 | **BHTN_CANXRE**: Ride-A-Pet Potion |
-| 15:41 | **hotfoxy2020**: Jester Dragon (NFR) | **Dreamgiver89**: Strawberry Tortle |
-| 15:41 | **muniradypa**: Holly Moth (M) ×2, Fairytale Egg | **itzz_Nastyhaa135**: Ride-A-Pet Potion |
+| 15:56 | **Sharpie_pies**: Peppermint Penguin (FR) | **margo_rinchik**: Turtle (FR), Frost Fury (FR), Angus Calf (N) |
+| 15:56 | **Milk2097eieu**: Ride-A-Pet Potion ×2 | **luvliehanni**: Holly Moth (M) ×2 |
+| 15:56 | **Fofolka13**: Lynx (MR), Zombie Wolf (NR), Koi Carp (N), Gemstone Egg | **Ariaxine**: Candicorn (R) |
+| 15:56 | **frankiex804**: Reindeer Dragon ×16 | **zarmeowz**: Ride-A-Pet Potion |
+| 15:56 | **ghriever368**: Bat Dragon (NFR), Owl (FR), Dalmatian (FR), Dalmatian, Fairy Bat Dragon, Red Dutch Guinea Pig | **xxx0roger_federerxxx**: Shadow Dragon (NFR) ×2 |
+| 15:56 | **kkh21700**: Fly-A-Pet Potion | **YtSupreme013**: Ketchup and Mustard Jetpack |
+| 15:56 | **TataLento006**: 2022 Birthday Party Hat, Jester Dragon (NR), Mexican Wolf (MR), Mule | **yaso_gh2010**: Cabbit |
+| 15:56 | **robloxplayerzzxxc**: 2022 Birthday Cake, Unicorn Horn, Peacock (NFR), Ride-A-Pet Potion | **Yeyeyeyeyeyo11**: Arctic Reindeer (FR) |
+| 15:56 | **iiminalx_2**: Golden Egg | **zxzx_eliza**: Ezo Flying Squirrel Glider |
+| 15:56 | **Kaito_Hunter130**: Snowy Bear (M) | **simbalove310**: Mistletoe Mimic Dust |
+| 15:56 | **kittietaiI**: Christmas Pudding Pup (MR), Field Mouse (NR), Strawberry Hatchlings (N) | **aitana_aiii**: Cryptid |
+| 15:56 | **TrapitaAlexa**: Cow (FR) | **qancore**: German Shepherd (MFR), Frog (MFR), Skelicorn (MFR), Peachick (MFR), Orca (MFR) |
+| 15:56 | **Gamerqueen1255**: Gemstone Egg ×18 | **maxymiteolindo78**: Tilcayo |
+| 15:56 | **amanda_rrx**: Border Collie, Ride-A-Pet Potion, Ranger Beaver | **Dragronfruitt_fox**: Strawberry Hatchlings ×2 |
+| 15:56 | **mehnameiskawaii**: Dragon ×7 | **l3vvby**: Snow Globe Box ×13 |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
