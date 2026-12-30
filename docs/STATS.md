@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-30 08:11 UTC by the scrape workflow._
+_Updated 2026-12-30 08:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-30 08:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 50 | 66,483 | 2026-12-30T08:11 |
-| elve | 50 | 86,022 | 2026-12-30T08:11 |
+| amvgg | 50 | 66,673 | 2026-12-30T08:16 |
+| elve | 50 | 86,052 | 2026-12-30T08:16 |
 
-## AMVGG completed trades: 249,689 total
+## AMVGG completed trades: 249,694 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-30 | 1,565 |
+| 2026-12-30 | 1,570 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
 | 2026-12-27 | 6,074 |
@@ -39,6 +39,11 @@ _Updated 2026-12-30 08:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:16 | **n34ri4hd4n311e**: Ride-A-Pet Potion | **80kpryanikov1**: Sushi Penguin |
+| 08:16 | **elchbasic5**: Turtle (FR) ×2, Ride-A-Pet Potion | **Daehoon_0609**: Blue Dog (NFR), Strawberry Hatchlings (FR) |
+| 08:16 | **Polinka1234337**: Super Saru (NR) | **Kavai_Summer3**: Ride-A-Pet Potion ×3 |
+| 08:16 | **selina053012**: Strawberry Shortcake Bat Dragon (FR) | **qlltm**: Grim Dragon (R), Caterpillar (FR), Jellyfish, Lamb (NFR), Ride-A-Pet Potion |
+| 08:16 | **Oneran0**: Tilcayo | **XxLimonXx89**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
 | 08:11 | **sugardollzs**: Snowshoe Hare ×2 | **daisypeples20**: Retired Egg ×9 |
 | 08:11 | **amxpayt1**: Hydra (NFR) | **the3reveng**: Fly-A-Pet Potion |
 | 08:11 | **boaazqx**: Dalmatian (FR) | **1LYFIREX0**: Aurora Fox (MFR) |
@@ -49,11 +54,6 @@ _Updated 2026-12-30 08:11 UTC by the scrape workflow._
 | 08:11 | **Fracti0us**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×6 | **xxxarix20**: Kangaroo (R) |
 | 08:11 | **jypit0410j**: Owl (MFR), Giant Panda (FR) | **Noob_saber000**: Monkey King (MFR) ×2, Flamingo (MFR), Bald Eagle (MFR), Rainbow Maker, Rose Dragon (MFR), Dalmatian (FR), Cabbit (R), Cow (FR), Halo, Angel Wings, Harp Seal (N) |
 | 08:11 | **w1shingw3llI**: Peahen (R) | **kolbasca_top**: Pom Pom Lemming (M) |
-| 08:11 | **rottingroyaltyyy**: Cryptid (FR), Cabbit (R), 2022 Birthday Cake | **princessolivahehe**: Balloon Unicorn (FR), Fly-A-Pet Potion |
-| 08:11 | **kolbasca_top**: Chocolate Dutch Guinea Pig | **hiitsmekent10**: Ride-A-Pet Potion |
-| 08:11 | **Rblx_Inept1105125**: Ocean Egg ×4 | **XzMonolds**: Pet Handler Pro Certificate |
-| 08:11 | **payungoreng**: Purple Heart Glasses ×2 | **Stellamausilein1344**: Unfortunate Eyelashes |
-| 08:11 | **Talia_Tulip123**: Blazing Lion (FR) | **Zeshot_07**: Cryptid (FR) |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
