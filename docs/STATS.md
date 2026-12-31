@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 00:26 UTC by the scrape workflow._
+_Updated 2026-12-31 00:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 00:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 50,621 | 2026-12-31T00:25 |
-| elve | 51 | 74,434 | 2026-12-31T00:25 |
+| amvgg | 51 | 50,779 | 2026-12-31T00:31 |
+| elve | 51 | 74,499 | 2026-12-31T00:31 |
 
-## AMVGG completed trades: 253,716 total
+## AMVGG completed trades: 253,729 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 89 |
+| 2026-12-31 | 102 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 00:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:31 | **Lygophilic**: Granny Wolf | **12qazwsxqaz**: Budgie Witch |
+| 00:31 | **L0V3L1MXTTY**: Fly-A-Pet Potion | **Samykmr**: Angelic Mistletroll (M) |
+| 00:31 | **Hypsine**: Gemstone Egg | **Abaddie757**: Snow Globe Box ×12 |
+| 00:31 | **002LlA**: Ride-A-Pet Potion | **cloud1idxyy**: Dango Penguins |
+| 00:31 | **p4sttt**: Pain au Chat ×4, Cattuccino ×4 | **skibidiswag85**: Ride-A-Pet Potion |
+| 00:31 | **peachyvibesssssss**: Purrowl | **12qazwsxqaz**: Milk Choccybunny (N) |
+| 00:31 | **eujenioneitor**: Aurelicorn (N), Harp Seal (MFR) | **xSnowflakeq**: Dalmatian (FR) |
+| 00:31 | **lmaoitsJoseph**: Snowy Cookie ×18 | **Tradingti7batdragon**: Fly-A-Pet Potion |
+| 00:31 | **totally_notlydia**: Haetyphoon, Magma Moose, English Sheepdog (R) | **Bruhkkp3**: Kitsune (NFR) |
+| 00:31 | **iiiiSunnyvibesiiii**: Candicorn, French Bulldog (M), Goldhorn (N) | **roblox_gamer0l0**: Cow (FR), Ride-A-Pet Potion |
+| 00:31 | **foramvgg8**: Giant Panda (MFR), Evil Unicorn (FR) | **fIuorines**: Giant Panda (M) |
+| 00:31 | **robloxcuanne13**: Unicorn, Pom Pom Lemming, Snowshoe Hare | **xxmastercroxX2**: Ride-A-Pet Potion |
+| 00:31 | **robloxcuanne13**: Ride-A-Pet Potion | **traashaq**: Lebkuchilla |
 | 00:21 | **ophxicc**: Amethyst Penguin (FR), Candicorn, Strawberry Tortle (R) | **Tates1ush**: Hot Doggo (NFR) |
 | 00:21 | **justacute_girl26**: Crystal Egg ×18 | **menjivarm**: Ride-A-Pet Potion |
-| 00:21 | **alexaljs12**: Strawberry Hatchlings (FR), Spring Bunny Hood, Pancake Stack, Butter Knife | **lianaunicorn14**: Rain Cloud Hat |
-| 00:21 | **Aadesyn01**: Strawberry Shortcake Bat Dragon (FR), Aurelicorn (FR) | **cxlliomiaw**: Arctic Reindeer (FR) |
-| 00:21 | **ThatTh1rdPers0n**: Giant Panda (FR), Cow (NFR), Sugar Glider, Goose (FR), Cow (FR) ×2, Alley Cat | **XTDremo**: Mini Pig (MFR) |
-| 00:21 | **negan_rick000**: Aurelicorn ×2, Fairy Bat Dragon (FR), Ride-A-Pet Potion, Lebkuchilla | **Diec19Nuevec**: Cabbit (FR) |
-| 00:21 | **Shinebright122131**: Kangaroo (FR), Candicorn (R) | **fabrielpanapro**: Chocolate Chip Bat Dragon (FR) |
-| 00:21 | **rooz_thedemon266**: Stray Cat Dragon (M) | **Xxsunflower_watherxX**: Ride-A-Pet Potion ×2 |
-| 00:21 | **RandyES233**: Giant Panda (FR) | **Cinzsins**: Ring-Tailed Lemur (MFR), Fairy Bat Dragon (NFR) |
-| 00:21 | **killerman_xd1**: Reindeer Dragon ×15, Cat | **Luna_Loud096**: Ride-A-Pet Potion |
-| 00:21 | **Nastya_367367**: Summer Walrus Sunhat | **oceanxxvv**: Retired Egg ×18 |
-| 00:21 | **PixiePawsTrade**: Snowy Fox ×5 | **raraa_cute61**: Ride-A-Pet Potion |
-| 00:21 | **katkit1625**: Aurelicorn ×4, Chocolate Dutch Guinea Pig, Dragonfruit Fox, Dango Penguins | **RANDYRENO_ALT**: Cupid Dragon (NFR) |
-| 00:21 | **fanmha09**: Pig (FR), Choco Penguin (M) | **Iluvcatstheyarekool**: Strawberry Tortle (FR) |
-| 00:21 | **Hypsine**: Reindeer Dragon | **oceanxxvv**: Snow Globe Box ×5 |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
