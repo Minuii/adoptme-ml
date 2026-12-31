@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 02:26 UTC by the scrape workflow._
+_Updated 2026-12-31 02:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 02:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 54,905 | 2026-12-31T02:26 |
-| elve | 51 | 80,535 | 2026-12-31T02:25 |
+| amvgg | 51 | 55,080 | 2026-12-31T02:31 |
+| elve | 51 | 80,588 | 2026-12-31T02:31 |
 
-## AMVGG completed trades: 254,095 total
+## AMVGG completed trades: 254,100 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 468 |
+| 2026-12-31 | 473 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,6 +39,11 @@ _Updated 2026-12-31 02:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:31 | **Zam0cek**: Aurelicorn (MFR), Cabbit, Candicorn (FR), Candicorn ×2, Kangaroo (FR), Border Collie (FR), Strawberry Hatchlings, Pig (R), Fly-A-Pet Potion | **XDOMA444**: Parrot (NFR) |
+| 02:31 | **0oRainyDayso0**: Dimension Drifter, Nebula Snake, Mochi Meow, Bee (NR) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 02:31 | **UnikittyQwQ_l**: Slime (MFR), Zombie Wolf (MFR) | **Cookie_Berry4234**: Hare (MFR) |
+| 02:31 | **Mosh13mash**: Peppermint Penguin (R), Spring Bunny Feet, Ride-A-Pet Potion ×4 | **KaiSevyn**: Cow (FR) |
+| 02:31 | **anote36**: Hyena (N) | **kitten_love877**: Silverback Gorilla (N) |
 | 02:26 | **unicorrnwave21_alt**: Goose (R), Huntsman Robin, Dragonfly, Blue Whale | **Lil1chka1**: Turtle (R), Pig (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×6 |
 | 02:26 | **super_dishik**: Cherub Chipmunk (N) | **Gleider12344**: Retired Egg ×5 |
 | 02:26 | **super_dishik**: Little Lamb (N) | **1vrl0l**: Retired Egg ×8 |
@@ -49,11 +54,6 @@ _Updated 2026-12-31 02:26 UTC by the scrape workflow._
 | 02:26 | **1aleishakym**: Snowy Fox (N) | **megafandetanjiro345**: Ride-A-Pet Potion |
 | 02:26 | **Proivoe98**: Frost Unicorn (R) | **Amvggaltacoount**: Ride-A-Pet Potion ×10 |
 | 02:26 | **VGLM05**: Harp Seal (MFR), Ballet Swan (MFR), Pain au Chat (MFR), Nebula Snake (MFR), Dire Wolf (M), Clementine Owl (M), Gummy Guana (MR), Beaver (M) | **sparklepepper5**: Copycat (MFR) |
-| 02:26 | **Cherridoll76**: Albino Monkey (MFR), Moon Rabbit (MR), Clover Cow (MR), Seagull (MR) | **kaylamicmi**: Border Collie (MFR) |
-| 02:26 | **1MZ03Y**: Cow (FR) ×4 | **Charlottesstxr**: Strawberry Hatchlings (MFR) |
-| 02:26 | **1aleishakym**: Reindeer, Sea Angel, Ghost Wolf (N) | **Zuminkikiki**: Ride-A-Pet Potion |
-| 02:26 | **kiwipoq**: Ride-A-Pet Potion ×6, Goose (R), Fly-A-Pet Potion | **TMDung20**: Arctic Reindeer (FR) |
-| 02:26 | **noahavago**: Frost Dragon (MFR) | **ise_0889**: Giraffe (FR), Cow (MFR), Crow (FR), Monkey King (MFR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
