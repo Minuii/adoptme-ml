@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 15:56 UTC by the scrape workflow._
+_Updated 2026-12-31 16:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 15:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 80,530 | 2026-12-31T15:56 |
-| elve | 51 | 117,692 | 2026-12-31T15:55 |
+| amvgg | 51 | 80,671 | 2026-12-31T16:01 |
+| elve | 51 | 117,744 | 2026-12-31T16:01 |
 
-## AMVGG completed trades: 256,563 total
+## AMVGG completed trades: 256,583 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 2,936 |
+| 2026-12-31 | 2,956 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 15:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:56 | **stxrm_m1ss1ng**: Siamese Cat (NFR), Spring Bunny Hood ×2, Spring Bunny Feet ×2, Ride-A-Pet Potion, Brown Springer Spaniel (R), Zombie Wolf (R), Pet Handler Pro Certificate | **Lucika5hun**: Cow (NFR) |
-| 15:56 | **Viviiven**: Baku (NFR) | **potor_038**: Ride-A-Pet Potion ×2 |
-| 15:56 | **Merjaine**: Aurelicorn, Fly-A-Pet Potion, Ride-A-Pet Potion ×12 | **Paipapaprapaa**: Kangaroo (FR) |
-| 15:56 | **Hungry_Sleppy**: Dalmatian (FR), 2022 Birthday Party Horn | **Paipapaprapaa**: Hedgehog |
-| 15:56 | **behwead**: Princess Capuchin Monkey (MFR) | **ayeeeAva**: Super Saru (MFR) |
-| 15:56 | **OlsbySkog_314**: Snowy Fox ×4 | **dummydum5555**: Ride-A-Pet Potion |
-| 15:56 | **ImRaelBuddy**: Flamingo (R), Ride-A-Pet Potion | **Sisya_typaya**: Flamingo (FR) |
-| 15:56 | **KatieMemez**: Crystal Egg ×18 | **Bannanaa_h**: Ride-A-Pet Potion |
-| 15:56 | **Lem0n_org**: Fly-A-Pet Potion ×4 | **Dasha123DA12**: Aurelicorn |
-| 15:56 | **iamnotvanzzz**: Aurelicorn ×6 | **jumperwho_bingg**: Arctic Reindeer (FR) |
-| 15:56 | **Loviks018**: Cow (FR), Glormy Hound (R), Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×10 | **bloodymedsss**: Dalmatian (FR) |
-| 15:56 | **shailalovesjesus**: Arctic Fox (R) | **anutik_awesome**: Fly-A-Pet Potion ×6 |
-| 15:56 | **roykingoftheworld**: Elephant (FR), Ram (MFR) | **Lem0n_org**: Aurelicorn ×5 |
-| 15:56 | **mambysx**: Therapy Dog (N) | **Arabic228xyi**: Ride-A-Pet Potion |
-| 15:56 | **0arigamer**: Ride-A-Pet Potion ×6, Fly-A-Pet Potion, Royal Moon Egg | **jauzyp**: Strawberry Hatchlings |
+| 16:01 | **KrasnayaDevka1000000**: Retired Egg ×7 | **melon_s0**: Chihuahua |
+| 16:01 | **YunjinSweetCandy**: Fly-A-Pet Potion ×6 | **shailalovesjesus**: Pig |
+| 16:01 | **SonyaEvelina**: Mochi Meow, Sea Turtle, Dark Choccybunny, Oakee Wizard, Huntsman Robin, Diamond Mahi Mahi, Blue Whale, Tealwood Monster | **Len_8691**: Ride-A-Pet Potion |
+| 16:01 | **iamnotvanzzz**: Unicorn (NFR) | **Ise_530o0**: Aurelicorn |
+| 16:01 | **totobello80**: Cabbit (MFR), Goose (NFR), Goose, Turtle (FR), Arctic Fox | **Poumaxxing4**: Balloon Unicorn (NFR) |
+| 16:01 | **LaylaRhode67**: Lebkuchilla | **mm2FORever374**: Crystal Egg ×18 |
+| 16:01 | **zqwuhl**: Snowshoe Hare ×18 | **isa4eternity**: Ride-A-Pet Potion |
+| 16:01 | **xveziox**: Red Dutch Guinea Pig (N), Hamster (MFR), Giant Black Scarab (M), Castle Hermit Crab (N) | **lanibug89**: Chocolate Dutch Guinea Pig (MFR) |
+| 16:01 | **theyfw1mmy**: Gold Tiara, Love Letter | **tobirama20202009**: Rain Hat |
+| 16:01 | **dianadonatlove**: Castle Hermit Crab, Summer Walrus, Nightmare Owl, Reindeer Dragon | **pinkytedslovie**: Ride-A-Pet Potion |
+| 16:01 | **bunnszi**: Frost Dragon (FR) | **adoptmel781**: Goose (FR), Goose, Cabbit (R), Cow (FR), Siamese Cat (FR), Turtle (FR), Fairy Bat Dragon (FR), Munchkin Cat, Alley Cat (NR), Matcha Cat, Pig (R), Ride-A-Pet Potion ×2 |
+| 16:01 | **hnzsqx**: Turtle (FR) ×4, Sakura Spirit (NFR), Kangaroo (FR) ×2, Aurora Fox (R), Field Mouse (R) | **Miner_Beast34**: Parrot (FR) |
+| 16:01 | **Femaleslimetoo**: Peppermint Penguin (FR), Mule (NFR), Golden Jaguar (MFR), Dragonfruit Fox (NFR) | **xSnowflakeq**: Mini Pig (R) |
+| 16:01 | **GetCursedMwah**: Holly Moth | **paolitalinditaxd**: Purrowl |
+| 16:01 | **jiwmsk**: Well, Actually Walrus Sticker | **g4b_pretty**:  |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
