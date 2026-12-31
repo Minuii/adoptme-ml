@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 15:01 UTC by the scrape workflow._
+_Updated 2026-12-31 15:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 15:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 78,714 | 2026-12-31T15:01 |
-| elve | 51 | 115,054 | 2026-12-31T15:01 |
+| amvgg | 51 | 79,058 | 2026-12-31T15:11 |
+| elve | 51 | 115,661 | 2026-12-31T15:10 |
 
-## AMVGG completed trades: 256,356 total
+## AMVGG completed trades: 256,381 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 2,729 |
+| 2026-12-31 | 2,754 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 15:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:01 | **M7XX2007**: Tilcayo (R) | **0bvf4yrouz**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
-| 15:01 | **myAccountKLASSHO_MHE**: Pretty Pony | **soonki_0325**: Ride-A-Pet Potion |
-| 15:01 | **dannysniche**: Balloon Unicorn (FR), African Wild Dog (FR), Dalmatian (FR), Crow (NFR), Rainbow Maker, Cabbit (R) | **Xz_ToxicjDSparksDWar**: Bat Dragon (FR), Alpaca |
-| 15:01 | **Roblox_IsLife77**: Cryptid (FR) | **deathbye_snusnu**: Blazing Lion |
-| 15:01 | **GPGalayxigirl**: Zombie Wolf | **funfwetticake**: Ride-A-Pet Potion, Amami Rabbit |
-| 15:01 | **vampixxx00**: Lion Cub (MFR) | **Markopolisen9**: Hedgehog (FR), Flamingo (FR), Fly-A-Pet Potion, Chef Hat, Ride-A-Pet Potion ×5 |
-| 15:01 | **justacute_girl26**: Crystal Egg ×18 | **flufflyyxiaaa**: Ride-A-Pet Potion |
-| 15:01 | **Azamiscrt**: Kelp Crewmate, Skunk ×4, Purrowl ×3, Unicorn ×2, Sushi Penguin, Admin Abuse Egg ×3, Endangered Egg ×2, Diamond Dragon | **alina39482**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion |
-| 15:01 | **sirena2677**: Cabbit (R) | **jagarelsa2007**: Goldhorn (NFR), Frostbite Bear, Nessie (R), Red Dutch Guinea Pig, Skelicorn (MR), Dancing Dragon (R), Slug (MR), Chocolate Chow-Chow (NR), Jousting Horse, Kitsune (NFR), Black Chow-Chow (N), Dirty Ducky (M), Ranger Beaver (N) ×2, Fly-A-Pet Potion ×4 |
-| 15:01 | **stay_inbed12**: Dalmatian (FR), Kangaroo | **AnDrEy_PrOKiLlEr**: Hedgehog (FR) |
-| 15:01 | **Kenii100**: Tilcayo (NFR) | **heartofsorr0w**: Corn Doggo (MFR) |
-| 15:01 | **girlgameraaaaaaa**: Golden Lettuce | **gggpppgggppp1**: Ride-A-Pet Potion ×2 |
-| 15:01 | **Aminapro111222**: Kangaroo (FR), Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×2 | **UnicornGamer5381**: Cow (FR) |
-| 15:01 | **gggpppgggppp1**: Vanilla Penguin, Peach Owl | **soonki_0325**: Ride-A-Pet Potion ×2 |
-| 15:01 | **danya_1ww**: Axolotl (FR) | **gggpppgggppp1**: Ride-A-Pet Potion |
+| 15:11 | **Enjin0209**: Goose (FR), Hedgehog (FR), Chocolate Chip Bat Dragon (FR), Aurelicorn, Pet Handler Pro Certificate | **iloveredfoxdz**: Parrot (FR) |
+| 15:11 | **vTrustedSaviour**: Rain Cloud Hat ×3, Rosy Maple Moth (N), Ride-A-Pet Potion | **Dustwings2022_NewAcc**: Turtle (NFR) |
+| 15:11 | **lizzy_th3phenomena**: Orchid Butterfly (R), Ride-A-Pet Potion | **Soul4093**: Aurora Fox (MFR) |
+| 15:11 | **PatrickPatrickStarSt**: Strawberry Hatchlings (R), Tortoiseshell Guinea Pig, Angelic Mistletroll (N) ×9 | **Renn112218**: Kangaroo (FR) |
+| 15:11 | **cliterallycute**: Sheeeeep (MFR), Toaster Hat, Aurelicorn (R), Tanuki (MR) | **ise_0889**: Cryptid (FR) |
+| 15:11 | **Sunset_Honeyz**: Propeller Hat | **gnab97cb**: Spring Bunny Nose |
+| 15:11 | **Lolaa_chn**: Cow (FR), Fly-A-Pet Potion ×2 | **superfangirlofponies**: Majestic Pony (MFR) |
+| 15:11 | **ebobo_2223311**: Albino Monkey (R) | **Reimii00**: Ride-A-Pet Potion ×18 |
+| 15:11 | **VurAlAbi**: Frost Dragon (FR), Haetyphoon | **Cinzsins**: Parrot (FR), Evil Unicorn (FR), Kangaroo (R) |
+| 15:11 | **Chxrry1YT**: Shark Puppy (N), Red Sand Dollar (N) | **1vdred1**: Hot Doggo |
+| 15:11 | **widagda88**: Reindeer Dragon ×16 | **gggpppgggppp1**: Ride-A-Pet Potion |
+| 15:11 | **Belen7267**: Flamingo (R) | **jejejrfdrdv**: Fly-A-Pet Potion ×6, Pet Handler Pro Certificate ×3, Ride-A-Pet Potion ×5 |
+| 15:11 | **TMDung20**: Fly-A-Pet Potion | **ioanna_renovatio**: Ride-A-Pet Potion ×2 |
+| 15:11 | **veracoat**: Diamond Butterfly (NFR), Green Butterfly (MFR), Strawberry Hatchlings ×2 | **hejkatolenka555**: Fairy Bat Dragon (MFR) |
+| 15:11 | **itsGabriel_lucky682**: Snowy Cookie ×18 | **Xxamvgg089**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
