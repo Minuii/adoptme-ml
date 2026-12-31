@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 05:56 UTC by the scrape workflow._
+_Updated 2026-12-31 06:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 05:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 61,919 | 2026-12-31T05:56 |
-| elve | 51 | 90,740 | 2026-12-31T05:55 |
+| amvgg | 51 | 62,077 | 2026-12-31T06:01 |
+| elve | 51 | 90,796 | 2026-12-31T06:01 |
 
-## AMVGG completed trades: 254,689 total
+## AMVGG completed trades: 254,704 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 1,062 |
+| 2026-12-31 | 1,077 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 05:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:56 | **amvggrey**: Queen Bee Slippers ×5 | **kaibodydump**: Hot Doggo (M), 2022 Birthday Party Hat, Mermicorn |
-| 05:56 | **olghjkm**: Copycat (R), Arctic Fox, Platypus (R), Ride-A-Pet Potion | **amvggrey**: Kangaroo (FR) |
-| 05:56 | **deadlylifty**: Polar Bear (FR) | **allotoi000**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
-| 05:56 | **persephyns**: Tiny Wings, Unicorn (N) | **roxceie**: Munchkin Cat |
-| 05:51 | **snowdrift18**: Zombie Wolf (NR), Pom Pom Lemming (M), Green Amazon (NR) | **gusandsooky**: Vampire Dragon (FR) |
-| 05:51 | **add_itspartytime097**: Snowshoe Hare ×18 | **anaabananaaa11**: Ride-A-Pet Potion |
-| 05:51 | **Testforuselol**: Cow (FR), Tiny Wings | **epiccing**: Moose Calf (MFR) |
-| 05:51 | **iamnoonetobehere**: Kangaroo | **jagarelsa2007**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×3 |
-| 05:51 | **alex_858ig**: Chihuahua (N) ×2, Chihuahua ×10, Ride-A-Pet Potion | **Shin_Alt65**: Chihuahua (M) |
-| 05:51 | **muniradypa**: Angelic Mistletroll (N) ×5 | **Stewibe**: Ride-A-Pet Potion |
-| 05:51 | **gigAntiC_annA**: Reindeer Dragon (N), Pom Pom Lemming (N), Snowy Walrus, Corgi, Orca, Ribbon Seal, Robot | **grlfrwauds**: Kitty Biscuit |
-| 05:51 | **preppygirlyalt12**: Ride-A-Pet Potion | **Flyjenta**: Snowy Fox ×6 |
-| 05:51 | **Ira_20086**: Ride-A-Pet Potion | **just_atrollhere**: Crystal Egg ×18 |
-| 05:45 | **sutclifflol**: Crystal Egg ×18 | **Ira_20086**: Ride-A-Pet Potion |
-| 05:45 | **mango_robloxx101**: Cow (NFR), Alpaca, Jellyfish (N) | **vivvlly**: Aurelicorn (M) |
+| 06:01 | **needtopoo8**: Majestic Pony (MFR), Shrew (NFR) | **addmeon_mymain**: Orchid Butterfly (FR) |
+| 06:01 | **vika777120**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×7, Cherry Blossom Hang Glider, Elf Hat | **LEXINIHIL**: Border Collie (FR) |
+| 06:01 | **PrttyGirl_x**: Parrot (FR) | **crimsonggs**: Cryptid (FR), Cow (FR), Turtle (FR), Ride-A-Pet Potion ×5 |
+| 06:01 | **piripitiflautica2309**: Turtle (FR) | **Koshka_Alinka8**: Fly-A-Pet Potion ×15 |
+| 06:01 | **Bunny_189659**: Sakura Spirit | **wjredmind**: Dango Penguins (R), Dragonfruit Fox, Unicorn ×2, Pupcake |
+| 06:01 | **Real_Itzxbunnyx**: Puffer Fish (MFR), Cake Friend (M), Bunny Swirl (MR), Trapdoor Snail (MFR), Frogspawn (MR), Moonpine (M), Starfish (MR) | **Condensemilk_23**: Mini Pig (FR) |
+| 06:01 | **Kaiisxe**: Ride-A-Pet Potion ×10, Fly-A-Pet Potion ×2 | **papita_cocida123XD**: 2022 Birthday Party Horn |
+| 06:01 | **segrig72**: Candicorn (R) | **Rayan1rst**: Kangaroo (R) |
+| 06:01 | **Gl1ch3d_St4r**: Strawberry Hatchlings (F), Pom Pom Lemming (M) | **amiaaaa20**: Aurelicorn |
+| 06:01 | **DoctorHell0**: Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR), Kangaroo (FR) | **youlocalrats1**: Aurelicorn ×10 |
+| 06:01 | **Yzoox7**: Munchkin Cat (M), Munchkin Cat (FR), Ride-A-Pet Potion ×3 | **lilacjabl**: Matcha Cat (MFR) |
+| 06:01 | **youchi_nagi**: Pig (FR), Tiny Wings | **baconboy0911**: 2022 Birthday Party Hat |
+| 06:01 | **Auds191102**: Happy Clam (MFR), Hare (MFR), Unicorn Horn, Majestic Pony (MFR) | **XxHeartsfor_IzzyxX3**: Tortoiseshell Guinea Pig (MFR) |
+| 06:01 | **artbubblesyellow2250**: Kangaroo (FR) | **Usuario30x**: Lion (FR), Ride-A-Pet Potion ×5 |
+| 06:01 | **ugl4st3phan**: Classic Trade Stand ×2 | **yfftftyhg**: Golden Hamster |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
