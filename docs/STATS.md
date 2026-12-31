@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 22:31 UTC by the scrape workflow._
+_Updated 2026-12-31 22:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 22:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 92,775 | 2026-12-31T22:31 |
-| elve | 51 | 134,939 | 2026-12-31T22:31 |
+| amvgg | 51 | 93,085 | 2026-12-31T22:41 |
+| elve | 51 | 135,599 | 2026-12-31T22:41 |
 
-## AMVGG completed trades: 257,931 total
+## AMVGG completed trades: 257,984 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 4,304 |
+| 2026-12-31 | 4,357 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 22:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:31 | **Diec19Nuevec**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **GONEP12Y**: Strawberry Hatchlings |
-| 22:31 | **emily_lup36**: Castle Hermit Crab (MFR) | **DakotaInLA**: Frostbite Cub (MR) |
-| 22:31 | **MILKY_GALAXYGUMMY**: Pet Handler Pro Certificate | **sxaeqdw**: Ride-A-Pet Potion ×2 |
-| 22:26 | **Rryiiaaaoo**: Snow Monkey (MR), Boohoo (M) | **Creepy_D0II**: Dragonfruit Fox (MFR), Pupcake (MFR) |
-| 22:26 | **AdoptmeLola_5**: Toasty Red Panda (M) | **merigN_amica**: Pupcicle (M) |
-| 22:26 | **starsOwners**: Diamond Butterfly, Munchkin Cat, Shark Puppy, Tiny Wings, Blue Dog, Cupid Dragon (FR), Fallow Deer (R), Royal Mistletroll (R), Royal Mistletroll, Matcha Cat, Frost Fury (R), Arctic Fox (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **lolo_gils**: African Wild Dog (FR) |
-| 22:26 | **0kayFranny**: Peppermint Penguin, Munchkin Cat | **Andres_agent**: Strawberry Shortcake Bat Dragon (FR) |
-| 22:26 | **GONEP12Y**: Ride-A-Pet Potion, Aurelicorn (R) | **YoSouYcaro**: Arctic Fox (R) |
-| 22:26 | **Aero_Rafa**: Bat Dragon (FR), Shark Puppy (R) | **dloxasteq2**: Shadow Dragon (FR), Giant Panda (FR), Strawberry Shortcake Bat Dragon (FR), Hare (MFR) |
-| 22:26 | **sakwrq**: Mexican Wolf (M), Samoyed | **its_chae9**: Samoyed (M) |
-| 22:26 | **friends_ismagic**: Cryptid (R) | **Roblokx10298**: Cow (FR), Elephant, Munchkin Cat (R), Shark Puppy (R), Goat (R), Christmas Pudding Pup ×2, Fly-A-Pet Potion ×5, Ride-A-Pet Potion, Brown-Chested Pheasant (N), Ibex (N) |
-| 22:26 | **HannaMontanasing**: Red Sand Dollar (MFR), Gingerbread Reindeer (MFR), Harp Seal (MFR) | **Alexbacons15**: Polar Bear (MFR) |
-| 22:26 | **ferxnanx**: Shrew (R), Dragonfruit Fox, Violet Butterfly (R) | **mushromsubstrate**: Strawberry Hatchlings |
-| 22:26 | **Neroushi**: Crystal Egg ×18 | **xuualo**: Ride-A-Pet Potion |
-| 22:21 | **superrcricchio**: Toasty Red Panda (N), Tuxedo Cat | **jakeplayzroblox237**: Chocolate Dutch Guinea Pig ×2 |
+| 22:41 | **luvhlily**: Pet Handler Pro Certificate | **x_u0822**: Ride-A-Pet Potion ×2 |
+| 22:41 | **aloiv484**: French Bulldog (MR) | **denizaglioo**: Burger Bear, Great Pyrenees, Pupcake, Unicorn ×2, Snowball Pug, Kiwi, Amami Rabbit, Pirate Hermit Crab, Sushi Penguin, Shetland Pony Light Brown, Chihuahua (N), Ranger Beaver, White Amazon, Pet Handler Pro Certificate, Field Mouse, Toasty Red Panda, Ruddy Duck (M) |
+| 22:41 | **Jaii12311**: Mrs. Whiskerpips (M) | **dancoutryball**: Chocolate Dutch Guinea Pig |
+| 22:41 | **mmwrix**: Moon Rabbit | **repentforyourpast**: Little Lamb ×16 |
+| 22:41 | **XUnknown_nameless**: Alpaca, Jellyfish | **Vfyftivv**: Hive Backpack |
+| 22:41 | **Teddyklao**: Turtle (FR), St Bernard (MFR) | **amvggalt1**: Strawberry Hatchlings (N) |
+| 22:41 | **Sammmiiii**: African Wild Dog (MFR), Giant Panda (NFR), Chocolate Dutch Guinea Pig (MFR), Tuxedo Cat (MFR), Tiny Wings ×2 | **cazzy123abc**: Giant Panda (MFR) |
+| 22:41 | **Ari_Blays**: Ram (MFR) | **cazzy123abc**: Owlbear, Strawberry Hatchlings, Fallow Deer, Sheeeeep, Swan |
+| 22:41 | **Buff_Richard0**: Fairy Bat Dragon (NFR), Pupcicle (M), Lebkuchilla (N) | **RILEYxXcutegamer**: Farm Egg |
+| 22:41 | **Chuchubook19**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate | **Ruperto_1297**: Tilcayo |
+| 22:41 | **Asdnm6s**: Frostbite Bear (R), Glormy Leo (R), Harp Seal ×2, Clover Cow (NR) | **Adore_IvaXx**: Candicorn |
+| 22:41 | **Cupidschokehold5**: Fairy Bat Dragon (FR), Cupid Dragon (NFR) | **cazzy123abc**: Silly Duck (NFR), Caterpillar (NFR) |
+| 22:41 | **GrindAccount_N1**: Lebkuchilla (N), Wood Pigeon (N), Tarsier (NFR), Irish Elk (NFR), Leopard Cat (NR), Strawberry Shortcake Bow, Yellow Butterfly (M), Royal Corgi, Sushi Penguin ×2, Sandwich Hat, Unfortunate Eyelashes | **WierdoVanilla**: Leopard Shark (MFR) |
+| 22:41 | **skibidimarzenkauwu**: Jellyfish, Kangaroo (R), Alley Cat, Chocolate Dutch Guinea Pig | **pranavsen**: Jellyfish (NFR) |
+| 22:41 | **Zaynah1233345**: Tiny Whiskerpips ×4, Snowy Cookie | **08031129**: Tiny Whiskerpips (N) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
