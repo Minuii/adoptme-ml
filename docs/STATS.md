@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 10:26 UTC by the scrape workflow._
+_Updated 2026-12-31 10:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 10:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 69,928 | 2026-12-31T10:25 |
-| elve | 51 | 102,764 | 2026-12-31T10:25 |
+| amvgg | 51 | 70,112 | 2026-12-31T10:31 |
+| elve | 51 | 102,806 | 2026-12-31T10:31 |
 
-## AMVGG completed trades: 255,418 total
+## AMVGG completed trades: 255,436 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 1,791 |
+| 2026-12-31 | 1,809 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 10:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:25 | **caIlowpup**: Turtle (FR), Crocodile (FR), Cow (FR) ×4, Candicorn | **wwexank**: Owl (FR) |
-| 10:25 | **KFCBIRD_5**: Kelp Crewmate (M) | **Luna_Loud096**: Ride-A-Pet Potion ×2 |
-| 10:25 | **sophiesteps**: Copycat (FR), Kangaroo (FR) | **shamisenwai**: Turtle (R) |
-| 10:25 | **Unikoll66**: Unicorn | **VvK1e**: Lebkuchilla |
-| 10:25 | **xMilliexKitty**: Hare (NR), Dragonfruit Fox ×2 | **Imjuliecokiewhite**: Apple Owl (MFR) |
-| 10:25 | **5starz_izabella**: Ride-A-Pet Potion ×2 | **01peuguin**: Unicorn ×2 |
-| 10:25 | **RobloxShandeee**: Llama (NFR), Swan (NFR), Strawberry Penguin, Aurelicorn, Chocolate Dutch Guinea Pig (NR) | **alfiefie57**: Cow |
-| 10:25 | **musiicals**: Clumpty ×4 | **Angeless_Official**: Ginger Cat |
-| 10:25 | **farkilig**: Strawberry Hatchlings | **sasquatchsunset**: Snowball Pug (MR), Bunny Swirl (N), Jumpscare (M) |
-| 10:25 | **jhoandu745**: Mermicorn (NFR), Great Pyrenees (MFR), Puptune (MR), Kitty Bat (MFR), Christmas Gift, Fallow Deer (R), Aussie Egg ×2, Frost Phoenix ×2, Cerberus (FR), Tiny Wings, Pink Cat Ear Headphones, Royal Mistletroll, Ride-A-Pet Potion ×3 | **JustMeYito**: Balloon Unicorn (FR) |
-| 10:25 | **LLDoNiL**: Aurelicorn (R), Ride-A-Pet Potion | **Deep_Jester3216**: Fly-A-Pet Potion ×6 |
-| 10:21 | **Imjuliecokiewhite**: Dugong (MR) | **Luna_Loud096**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 10:21 | **Tal_Kazman**: Giant Panda (R) | **yawmzn**: Unicorn Horn, 2022 Birthday Cake, Cherry-On-Top, Bunny Swirl (M), Lebkuchilla (MFR), Amami Rabbit (M), Moon Rabbit (MFR), Samoyed (MFR), Spinning Cat Animated Sticker |
-| 10:21 | **littlecutesamoyed**: Ride-A-Pet Potion, Gingerbread Friend (N), Fairytale Egg ×5 | **Hockeyboy_4**: Dango Penguins (R) |
-| 10:21 | **iamnotvanzzz**: Aurelicorn | **Kartofelina_RU**: Ride-A-Pet Potion ×8 |
+| 10:31 | **Miqaima_3**: Frostbite Cub (M) | **cuitlah12**: Penguin (MFR), Chameleon (NR) |
+| 10:31 | **OBVHAILE**: Spring Bunny Hood | **acc3m_400**: Dango Penguins, Ghostly Cat (M) |
+| 10:31 | **Lun_lynca**: Burger Bear (NR), Cattuccino (N), Cattuccino ×3 | **Laktozik1**: Catte (NR) |
+| 10:31 | **bestfriend373737**: Matcha Cat (NR), Moose Calf (NR), Ride-A-Pet Potion ×3, Field Mouse | **xMilliexKitty**: Winged Tiger (NFR) |
+| 10:31 | **BerryClownSoda**: Cotton Candy Hat | **babykosikulot1122**: Nautilus |
+| 10:31 | **jagarelsa2007**: Ash Zebra, Snowman ×2, Wolf, Stegosaurus, Triceratops, Chick ×2, Robin, Borhyaena Gigantica (N), Monkey ×2, Merhorse | **hqapui**: Fly-A-Pet Potion |
+| 10:31 | **eIIa_2908**: Strawberry Hatchlings | **adriana01222**: Ride-A-Pet Potion ×2, Spring Bunny Hood |
+| 10:31 | **musiicals**: Gumball Caterpillar (N), Little Lamb (N), Gold Mahi Mahi, Grinmoire ×2, Mr. Whiskerpips, Onza (N), Orca ×2 | **Tuuu_Madreee2**: Ride-A-Pet Potion |
+| 10:31 | **Fonseca_235**: Latte Kitsune (NR) | **LoveWatermelon_YT**: Aurelicorn |
+| 10:31 | **KFCBIRD_5**: Pine Marten (MR) | **Luna_Loud096**: Ride-A-Pet Potion ×5 |
+| 10:31 | **HahaTigrica**: Cupid Dragon (FR) | **Tuuu_Madreee2**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 |
+| 10:31 | **ksenua1213_ro**: Kangaroo (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **jagarelsa2007**: Candyfloss Chick (FR) |
+| 10:31 | **justacute_girl26**: Crystal Egg ×18 | **gnab97cb**: Ride-A-Pet Potion |
+| 10:31 | **CloudAMs**: Reindeer Dragon ×16 | **Pixamere7**: Ride-A-Pet Potion |
+| 10:31 | **jagarelsa2007**: Ice Cube (M), Ocelot (M) | **Luna_Loud096**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
