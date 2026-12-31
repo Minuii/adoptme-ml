@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 05:31 UTC by the scrape workflow._
+_Updated 2026-12-31 05:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 05:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 61,125 | 2026-12-31T05:31 |
-| elve | 51 | 89,373 | 2026-12-31T05:31 |
+| amvgg | 51 | 61,444 | 2026-12-31T05:41 |
+| elve | 51 | 89,991 | 2026-12-31T05:40 |
 
-## AMVGG completed trades: 254,627 total
+## AMVGG completed trades: 254,658 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 1,000 |
+| 2026-12-31 | 1,031 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 05:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:31 | **yumstarf**: Fly-A-Pet Potion | **Flyjenta**: Snowy Fox ×8 |
-| 05:31 | **TrvstedEmX**: Chihuahua ×10 | **sammrgrc**: Fly-A-Pet Potion |
-| 05:31 | **Elijah7267**: Evil Unicorn (NR), Siamese Cat (NFR), Skele-Rex (MFR), 2022 Birthday Party Hat | **rayo2018r**: Frost Dragon (FR) |
-| 05:31 | **Elijah7267**: Dire Wolf (M) | **kartoshka_spogriba**: Fly-A-Pet Potion |
-| 05:31 | **Elijah7267**: Pilot Gull (N), Rabbit (N), Snow Puma (N), Water Opossum (N) ×2, Donkey (N), Fennec Fox (N), Mahi Mahi (N), California Condor (N), Gecko Ducky (N), Mouse (N), Cat (N) | **kitty_303303303**: Ride-A-Pet Potion |
-| 05:31 | **Thecatonthemat8**: Latte Kitsune (NR) | **xXitzsavi912xX**: Flower Power Duckling, Albino Bat, Golden Jaguar, Pumpkin Friend, Musk Ox, Pupcake, Nautilus, Highland Cow, Indian Flying Fox, Rooster, Rice Cake Rabbit, Mirai Moth, Burning Bunny, Skunk, Puptune ×2, Snowball Pet, Ram |
-| 05:31 | **frankiex804**: Reindeer Dragon ×16 | **rosaliqzcool**: Ride-A-Pet Potion |
-| 05:31 | **M1NKIY**: Turtle (R), Royal Palace Spaniel (F), Ice Moth Dragon (R) | **PARAZITKA14888**: Turtle (FR) |
-| 05:31 | **jazmine16_You**: Yule Log Dog (MFR) | **likecutie23**: Candyfloss Chick (FR) |
-| 05:31 | **lovezgerthy**: Toasty Red Panda | **Safari_Slushie**: Tiny Whiskerpips ×3 |
-| 05:31 | **Strawberrykatsuu**: Snowman (N) | **Emmatereleks**: Retired Egg ×18 |
-| 05:31 | **zMaryanaGODz**: Albino Monkey, Jousting Horse (R), Latte Kitsune, Fly-A-Pet Potion | **Kaikaithecoolkid4**: Fairy Bat Dragon (R) |
-| 05:31 | **TeezYeez**: Harp Seal ×4 | **bloodymedsss**: Ride-A-Pet Potion ×5 |
-| 05:31 | **TeezYeez**: Ride-A-Pet Potion ×3 | **ElyTheEpicBely**: Billy Goat (NFR) |
-| 05:31 | **StubbyReagan**: Crow (FR), Evil Unicorn (FR), Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR) | **sweetn6thing**: Crow (NFR) |
+| 05:41 | **Trashgum8**: Slime (MFR), 2D Doggy (MFR), Highland Cow (NR), Kraken (MR), Robin (MR) | **T0rturedSolaris**: Sushi Penguin (MFR), Water Rabbit (MFR), Eggnog Dog (MFR), Amami Rabbit (MFR) |
+| 05:41 | **Azamiscrt**: Angelic Mistletroll (N) ×5 | **fenekitfixismymain**: Ride-A-Pet Potion |
+| 05:41 | **ElizabethElffrog**: Samoyed (M), Ladybug, Reindeer Dragon | **hxcrtw1**: Pet Handler Pro Certificate |
+| 05:41 | **Babygirl_sierra12**: Frostbite Bear and Cub Animated Sticker, Dance of Hatchlings Sticker, Snow Globe Box ×9 | **grlfrwauds**: Ride-A-Pet Potion |
+| 05:41 | **needsomemolly**: Cocoadile (M), Black-Footed Ferret (M), Angus Cow (N), Waffle Wyrm (N) | **hxcrtw1**: Fly-A-Pet Potion |
+| 05:41 | **abscbngma123456**: Ezo Flying Squirrel ×18 | **glossyjuniorj9**: Ride-A-Pet Potion |
+| 05:41 | **Fidelia2131415**: Ride-A-Pet Potion ×3 | **Marwaxadoptme**: Spring Bunny Feet, Harp Seal |
+| 05:41 | **SIMPita_DeJona**: Zodiac Minion Chick ×4, Three Blind Mice (R) | **sseutepani**: Ride-A-Pet Potion |
+| 05:41 | **Azamiscrt**: Angelic Mistletroll (N) ×7 | **Alexistee1**: Fly-A-Pet Potion |
+| 05:41 | **Elmasinsano_392**: Peach Owl, Woodland Egg, Floral Eggy ×2 | **ikabackflip**: Fly-A-Pet Potion |
+| 05:41 | **girlfails**: Pet Handler Pro Certificate | **jellofox2009**: Paint Sealer ×18 |
+| 05:41 | **yokitten0**: Three Blind Mice (N) | **vhoundvii**: Snowy Walrus ×4 |
+| 05:41 | **lokazorriti**: Ride-A-Pet Potion ×8 | **2myopia**: Aurelicorn |
+| 05:41 | **diedindxsire**: Goose (MFR) | **tintedblush**: Rainbow Maker, 2022 Birthday Cake, Ice Cream Hermit Crab (MFR), Puffer Fish (MR), Water Rabbit (M), Aurelicorn (FR), Fly-A-Pet Potion, Irish Water Spaniel (MFR), Water Rabbit (MFR) |
+| 05:41 | **Calosfoh1225**: Munchkin Cat (N), Irish Elk (MR) | **BloxyBarnADM**: Goose |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
