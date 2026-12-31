@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 08:16 UTC by the scrape workflow._
+_Updated 2026-12-31 08:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 08:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 66,373 | 2026-12-31T08:15 |
-| elve | 51 | 97,308 | 2026-12-31T08:16 |
+| amvgg | 51 | 66,655 | 2026-12-31T08:25 |
+| elve | 51 | 98,000 | 2026-12-31T08:25 |
 
-## AMVGG completed trades: 255,081 total
+## AMVGG completed trades: 255,103 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 1,454 |
+| 2026-12-31 | 1,476 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 08:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:16 | **doggyxxp1**: Mini Pig (NFR) | **ThatgirlAyano**: Sugar Glider (NFR), Unicorn Horn |
-| 08:16 | **thesef4ngs**: Mouse (M), Snow Cat (NR), Donkey (M) | **Yumi_Rose8**: Ride-A-Pet Potion |
-| 08:16 | **Stxmiskies**: Kangaroo (FR) ×2 | **Ilovedebanisoomuch**: Kangaroo (NFR) |
-| 08:11 | **Fan_iNoobasya**: Fly-A-Pet Potion ×3 | **elves_2010**: Dango Penguins ×4 |
-| 08:11 | **soonki_0325**: Zombie Wolf | **frikeyenjoyer**: Fly-A-Pet Potion |
-| 08:11 | **CEMEH_HOCKOB**: Fly-A-Pet Potion ×3 | **xiomara06279**: Chihuahua (MR) |
-| 08:11 | **Deamh_1**: Turtle (NFR), Zombie Wolf ×2 | **wanilim123**: Turtle (FR) ×2 |
-| 08:11 | **VictoriaMoon117**: Thunderfisher (M), Lunar Tiger (N), Water Moon Bear, Golden Egg, Admin Abuse Egg ×6 | **wanilim123**: Fly-A-Pet Potion |
-| 08:11 | **twy_lx**: Cherub Chipmunk (NR), Muskrat (M), Buffalo ×2 | **wanilim123**: Ride-A-Pet Potion |
-| 08:11 | **DRZeBRol**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×8 | **vincecarlthe1**: Pig (FR) |
-| 08:11 | **ueaindeayong**: Copycat ×2, Unicorn (R), Unicorn, Tuxedo Cat (R), Snowball Pet (NFR), Hippo (N), Ladybug (R), Sloth (R), Poodle (R) | **Pandalovedogss**: Elephant (FR) |
-| 08:11 | **TradewithSR**: Gemstone Egg ×6 | **kakaxx20220**: Pancake Stack |
-| 08:11 | **KotMonster7**: Goose (FR) | **al_isa122**: Ride-A-Pet Potion ×6, Fly-A-Pet Potion ×5, Turtle (R), Red Dutch Guinea Pig, Polar Bear |
-| 08:11 | **RajaJawa0404**: Purrowl ×12 | **celeb_140**: Ride-A-Pet Potion, Cracked Egg |
-| 08:11 | **AsianIceCold**: Hedgehog (R), Turtle (NFR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×2 | **BLACKFROG7891**: Owl (FR) |
+| 08:26 | **xxshayaxxx**: Lebkuchilla | **casper20628**: Ride-A-Pet Potion |
+| 08:26 | **Varenik_zabivnoi**: Copycat (R), Arctic Dusk Dragon (FR) | **foxsiikkoo**: Aurelicorn |
+| 08:26 | **Eyekon4life_meganxo**: Harp Seal (N), Moon Rabbit (MR), Spring Bunny Hood, Alley Cat (R), Ride-A-Pet Potion, Pet Handler Pro Certificate, Dragonfruit Fox (R) | **chris_0z**: Siamese Cat (R) |
+| 08:26 | **magic_shop134043**: Alpaca (NFR), 2022 Birthday Cake, 2022 Birthday Confetti Cannon | **vodyan1tsa_fish**: Balloon Unicorn (FR) |
+| 08:26 | **TrvstedEmX**: Hooray ×10 | **valxmimx**: Fly-A-Pet Potion |
+| 08:26 | **nextswab**: Ride-A-Pet Potion | **minchi606**: Cobra (FR) |
+| 08:26 | **Berryvision_fan**: German Shepherd (MR), Propeller Hat | **caxarberdok**: Goldhorn (MFR) |
+| 08:26 | **flufflyyxiaaa**: Goose (FR) | **JAJAJAN9199**: Alpaca (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 08:26 | **angel2970**: Peppermint Penguin (NFR), Fairy Bat Dragon (NFR), Elephant (NFR), Shark Puppy | **Lubywiko**: Owl (FR) |
+| 08:26 | **Roblox_IsLife77**: Cryptid (FR) | **AquaSplash_0**: Blazing Lion (FR) |
+| 08:21 | **MarilynBrandt953**: Fly-A-Pet Potion, Ride-A-Pet Potion ×5 | **KotMonster7**: Aurelicorn |
+| 08:21 | **HuGe_123cAt**: General Sheepdog | **celeb_140**: Orangutan ×16 |
+| 08:21 | **DanielStalker520**: Ride-A-Pet Potion ×13 | **0baini0**: Shark Puppy |
+| 08:21 | **codasty15**: 2D Kitty, Racetrack House | **Yumi_Rose8**: Ride-A-Pet Potion |
+| 08:21 | **crystalbelle1661**: Unicorn, Milk Choccybunny (N) | **SunfIower_playz**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
