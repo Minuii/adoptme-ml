@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 05:11 UTC by the scrape workflow._
+_Updated 2026-12-31 05:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 05:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 60,420 | 2026-12-31T05:11 |
-| elve | 51 | 88,647 | 2026-12-31T05:10 |
+| amvgg | 51 | 60,599 | 2026-12-31T05:16 |
+| elve | 51 | 88,669 | 2026-12-31T05:16 |
 
-## AMVGG completed trades: 254,559 total
+## AMVGG completed trades: 254,599 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 932 |
+| 2026-12-31 | 972 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 05:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:06 | **xCreativeCupcakesx**: Well, Actually Walrus Sticker | **nameless_95**: Eaten Donut |
-| 05:06 | **ThatgirlAyano**: Balloon Unicorn (FR) | **elvqann**: Cabbit (NFR), Arctic Reindeer (FR), Swan, Pancake Stack |
-| 05:06 | **yesterboni0**: 2022 Birthday Cake ×2, Unicorn Horn ×3, Mini Schnauzer (M), Rain Cloud Hat, Fly-A-Pet Potion | **seabreezeblvd**: Giant Panda (FR) |
-| 05:06 | **use_codepe4r**: Fairy Bat Dragon (FR), Llama (NR), Ice Cream Hermit Crab (NR), Bunny Swirl (N) | **eomseong04**: Hot Doggo (R) |
-| 05:06 | **staymydear**: Grim Dragon (MFR), Rainbow Maker, Tiny Wings, Spring Bunny Hood, Lebkuchilla ×4 | **Cinzsins**: Cow (MFR) |
-| 05:06 | **rainbowd0II**: Papa Moose | **roxceie**: Ride-A-Pet Potion ×4 |
-| 05:06 | **Azamiscrt**: Angelic Mistletroll (N) ×5 | **rainy_daysarelife**: Ride-A-Pet Potion |
-| 05:06 | **JimboPimbo_Esteban**: Turtle (FR), Kangaroo (FR) ×3, Frost Phoenix (MFR), Lion (FR), Lion (R) ×4, Peppermint Penguin, Kangaroo (R), Arctic Fox (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion, Unicorn (NR) | **YANSKIEWORLDWIDE**: Arctic Reindeer (MFR) |
-| 05:06 | **angeliqpercz**: Ride-A-Pet Potion, Unicorn | **elvqann**: Ezo Flying Squirrel (M) |
-| 05:06 | **billiesweetbillie13**: Strawberry Tortle, Ride-A-Pet Potion | **mitskiNisheto**: Strawberry Hatchlings ×2 |
-| 05:06 | **KaysBack**: Balloon Unicorn (NFR), Ice Cream Cone Hat | **unapologetic0_o**: Cow (MFR), Sheeeeep (MFR), Brown Bear (MFR), Munchkin Cat (MFR), Meerkat (MFR), Panda (MFR) |
-| 05:06 | **KaysBack**: Balloon Unicorn (NFR), Spring Bunny Hood | **unapologetic0_o**: Cow (MFR), Munchkin Cat (MFR), Sheeeeep (MFR), Brown Bear (MFR), Meerkat (MFR), Panda (MFR) |
-| 05:01 | **itsGabriel_lucky682**: Snowy Cookie ×18 | **JuJu200LoL10**: Ride-A-Pet Potion |
-| 05:01 | **Ayuni_sofea16**: Respectful Mustache | **13kdiino**: Ride-A-Pet Potion |
-| 05:01 | **Azamiscrt**: Spring Bunny Hood | **KHIZXA21**: Ride-A-Pet Potion ×4 |
+| 05:16 | **Azamiscrt**: Angelic Mistletroll (N) ×7 | **ikabackflip**: Fly-A-Pet Potion |
+| 05:16 | **itsGabriel_lucky682**: Snowy Cookie ×18 | **Shaneeiiie**: Ride-A-Pet Potion |
+| 05:16 | **jagarelsa2007**: Haetyphoon, Angus Bull ×2 | **juan71831a**: Fly-A-Pet Potion |
+| 05:16 | **Zukiemido_07**: Snowy Fox ×4 | **nothingtoa_cow13**: Ride-A-Pet Potion |
+| 05:16 | **xDxvil777**: Gingerbread Friend ×4 | **Veleqxx**: Ride-A-Pet Potion |
+| 05:16 | **its_ShielaOmgCoOL**: Owl (FR), Cow (NFR) | **frevelynnnn**: Frost Dragon (FR) |
+| 05:16 | **cazzy123abc**: Diamond Butterfly (NFR), Lebkuchilla (M), Farm Egg, Water Walking Potion | **Shhdhehdneirjndnd**: Orchid Butterfly (NFR), Panda (NFR), Pancake Stack |
+| 05:16 | **empty09898**: Cupcake Sprinkle Wings | **madiemilot**: Ride-A-Pet Potion |
+| 05:16 | **Cyxaruk_9877**: Alley Cat (MFR) | **Lemonadesweer1**: Goose (FR), Ride-A-Pet Potion |
+| 05:16 | **amerikayaaaah**: Arctic Reindeer (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **shark_bro100**: Cow (FR), Albino Monkey (R) |
+| 05:16 | **jellycatmar**: Dragonfruit Fox | **Veleqxx**: Ride-A-Pet Potion ×2 |
+| 05:16 | **KAGURACHAN1234**: Unicorn Horn, Ride-A-Pet Potion, Lebkuchilla | **xiormiryy01**: Matcha Cat (NFR) |
+| 05:16 | **itzxintong**: Giant Panda (FR), 2022 Birthday Cake, Rain Cloud Hat | **elgft_88**: Bush Elephant (MFR) |
+| 05:16 | **SOMbaddi26**: African Wild Dog (MFR), Strawberry Penguin (MFR), Hare (MFR), Diamond Hamster (MFR), Queen Bee (MFR), Rainbow Maker ×2, Slime (MFR), Yule Log Dog (MFR) ×2, 2022 Birthday Cake, Ram (MFR), Toy Monkey (MFR), Sushi Penguin (MFR), Tuxedo Cat (MFR), Yeti (MFR), English Sheepdog (MFR), Catte (MFR) | **cazzy123abc**: Giant Panda (MFR) |
+| 05:16 | **AsianIceCold**: Amethyst Penguin (R) | **cazzy123abc**: Cow (FR), Papa Moose (NFR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
