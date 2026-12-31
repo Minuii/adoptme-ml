@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 18:56 UTC by the scrape workflow._
+_Updated 2026-12-31 19:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 18:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 86,326 | 2026-12-31T18:56 |
-| elve | 51 | 125,734 | 2026-12-31T18:55 |
+| amvgg | 51 | 86,508 | 2026-12-31T19:15 |
+| elve | 51 | 125,753 | 2026-12-31T19:16 |
 
-## AMVGG completed trades: 257,242 total
+## AMVGG completed trades: 257,330 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 3,615 |
+| 2026-12-31 | 3,703 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 18:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:56 | **Mimie_Cool**: River, Pistachio, Angus Cow (N) | **PhD_Morpheus**: Ride-A-Pet Potion |
-| 18:56 | **dannysniche**: Bush Elephant (NFR), Cryptid (R) | **vanillafwn**: Giant Panda (FR) |
-| 18:56 | **Cwqxlly**: Oakee ×18 | **themodle36**: Ride-A-Pet Potion |
-| 18:56 | **Danic999pvz2**: Copycat (R), Velocirooster (R), Fly-A-Pet Potion, Astronaut Gorilla | **tackgooo**: Strawberry Hatchlings (FR) |
-| 18:56 | **TheRataYTQueso2**: Slime (N) | **gunsNroses5708**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 18:56 | **veiixzlj**: Strawberry Hatchlings (MFR), Glacier Kitsune (MFR), Cheetah (MFR), Brown Springer Spaniel (MFR), Unicorn (MFR), Moon Rabbit (MFR), Amami Rabbit (MFR), Rabbit (MFR), Bunny (MFR), Snowshoe Hare (M) | **Plauer_P**: Goose (MFR) |
-| 18:56 | **luvliehanni**: Angelic Mistletroll (N) ×9 | **MiLkas_20111**: Fly-A-Pet Potion |
-| 18:56 | **dh67axzdsfgsw**: Cryptid (MFR), Goose (MFR), Rain Cloud Hat | **0M4GM1AXO**: Haetae (MFR) |
-| 18:56 | **Sammmiiii**: Haetae (MFR), Cow (MFR), Balloon Unicorn (FR), Spring Bunny Hood, Spring Bunny Feet | **0M4GM1AXO**: African Wild Dog (MFR) |
-| 18:56 | **angelhellololl**: Turtle (FR) | **yamahalmao**: Wooly Rhino (MFR), Snowy Fox |
-| 18:56 | **xHaiitsAlexax**: Puffer Fish (MFR), Sushi Penguin (MFR), Blue Ringed Octopus (MFR), Amami Rabbit (MFR), Ice Cream Cone Hat | **Speeddrawaccaount2**: Red Dutch Guinea Pig (MFR) |
-| 18:51 | **iliketrains66672**: Aurelicorn, Ballet Swan (N), Fly-A-Pet Potion, Ride-A-Pet Potion | **Kristins41**: Kangaroo (FR) |
-| 18:51 | **kawaiMiku11**: Arctic Fox (FR), Polar Bear (R), Kitty Biscuit | **ItsJustMemes22**: Crocodile (FR) |
-| 18:51 | **PolinaCt25**: Clementine Owl (N), Cow Calf | **bekon2789**: Ride-A-Pet Potion |
-| 18:51 | **rainbowd0II**: Spring Bunny Nose, Strawberry Shortcake Bow | **me0owyysz**: Pancake Stack |
+| 19:15 | **Vxtrs_Oyenz**: Dire Wolf (N) | **XxDxngerous_WishesxX**: Dire Wolf ×4 |
+| 19:15 | **MEGABABLGAM**: Gecko ×5 | **BxbyAnniee**: Ride-A-Pet Potion ×2 |
+| 19:15 | **LadyHackYT**: Emperor Gorilla, Silverback Gorilla, Hero Gibbon, Onza (M) | **tw1nkle3788**: Munchkin Cat (R) |
+| 19:15 | **TheRataYTQueso2**: Lebkuchilla (N) | **L3XXIIQN**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 19:15 | **hxcrtw1**: Pet Handler Pro Certificate | **L3XXIIQN**: Stitches (M), Ribbon Seal (M) |
+| 19:15 | **tinerisarat**: Arctic Reindeer (FR), Strawberry Hatchlings, Ride-A-Pet Potion ×2 | **Milana_96393p**: Dalmatian (FR) |
+| 19:15 | **piskagriz_011**: Border Collie (R) | **wavehrt**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate, Groundhog, Arctic Dusk Dragon, Alley Cat, Ride-A-Pet Potion |
+| 19:15 | **EcommonSense**: Albino Monkey (FR), Ride-A-Pet Potion | **bunnywxmari**: Candicorn (FR) |
+| 19:15 | **Zaynah1233345**: Ride-A-Pet Potion | **vryxsian**: Reindeer Dragon (N) |
+| 19:15 | **vel0urii**: Crystal Egg ×18 | **giancarlo_da325**: Ride-A-Pet Potion |
+| 19:15 | **vryxsian**: Strawberry Hatchlings (FR) | **iluvvcliine**: Aurelicorn (FR) |
+| 19:15 | **heartofsorr0w**: Ride-A-Pet Potion | **hails2780**: Pain au Chat (N), Snowball Pug, Tan Chow-Chow |
+| 19:15 | **Dragronfruitt_fox**: Strawberry Hatchlings, Ride-A-Pet Potion ×6 | **Diec19Nuevec**: Shark Puppy (FR) |
+| 19:15 | **jinxv1q**: Unicorn, Galaxy Explorer Helmet | **uh_dulciee**: Ride-A-Pet Potion |
+| 19:15 | **y_fluttershy**: Red Cardinal (NR), Snowy Walrus (N), Clockwork Mouse (N), Snowy Bear (N), Blue Jay (NR), Chicken (R) | **so_funnylike**: Ride-A-Pet Potion, Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
