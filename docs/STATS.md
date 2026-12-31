@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 08:11 UTC by the scrape workflow._
+_Updated 2026-12-31 08:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 08:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 66,229 | 2026-12-31T08:11 |
-| elve | 51 | 97,289 | 2026-12-31T08:10 |
+| amvgg | 51 | 66,373 | 2026-12-31T08:15 |
+| elve | 51 | 97,308 | 2026-12-31T08:16 |
 
-## AMVGG completed trades: 255,078 total
+## AMVGG completed trades: 255,081 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 1,451 |
+| 2026-12-31 | 1,454 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,6 +39,9 @@ _Updated 2026-12-31 08:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:16 | **doggyxxp1**: Mini Pig (NFR) | **ThatgirlAyano**: Sugar Glider (NFR), Unicorn Horn |
+| 08:16 | **thesef4ngs**: Mouse (M), Snow Cat (NR), Donkey (M) | **Yumi_Rose8**: Ride-A-Pet Potion |
+| 08:16 | **Stxmiskies**: Kangaroo (FR) ×2 | **Ilovedebanisoomuch**: Kangaroo (NFR) |
 | 08:11 | **Fan_iNoobasya**: Fly-A-Pet Potion ×3 | **elves_2010**: Dango Penguins ×4 |
 | 08:11 | **soonki_0325**: Zombie Wolf | **frikeyenjoyer**: Fly-A-Pet Potion |
 | 08:11 | **CEMEH_HOCKOB**: Fly-A-Pet Potion ×3 | **xiomara06279**: Chihuahua (MR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-31 08:11 UTC by the scrape workflow._
 | 08:11 | **KotMonster7**: Goose (FR) | **al_isa122**: Ride-A-Pet Potion ×6, Fly-A-Pet Potion ×5, Turtle (R), Red Dutch Guinea Pig, Polar Bear |
 | 08:11 | **RajaJawa0404**: Purrowl ×12 | **celeb_140**: Ride-A-Pet Potion, Cracked Egg |
 | 08:11 | **AsianIceCold**: Hedgehog (R), Turtle (NFR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×2 | **BLACKFROG7891**: Owl (FR) |
-| 08:11 | **ItsmeOhChanwoo**: Candicorn (FR), Unicorn (R), Shih Tzu (MR), Musk Ox (R), Matcha Cat (NFR) | **Baddiesking8**: Arctic Reindeer (FR) |
-| 08:11 | **rainthatxx**: Pig (MFR) | **jW54gJY35h6pO7X9N722**: Dalmatian (FR) |
-| 08:11 | **zrxsgz**: Cow (NFR) | **Home_Dome20**: Cow (FR) ×2, Happy Clam |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
