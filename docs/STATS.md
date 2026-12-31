@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 18:46 UTC by the scrape workflow._
+_Updated 2026-12-31 18:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 18:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 85,989 | 2026-12-31T18:46 |
-| elve | 51 | 125,126 | 2026-12-31T18:46 |
+| amvgg | 51 | 86,326 | 2026-12-31T18:56 |
+| elve | 51 | 125,734 | 2026-12-31T18:55 |
 
-## AMVGG completed trades: 257,211 total
+## AMVGG completed trades: 257,242 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 3,584 |
+| 2026-12-31 | 3,615 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 18:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:46 | **Alt_alttttAngel**: Galaxy Explorer Helmet, Slimingo Feather Teleporter, Mr. Whiskerpips, Patchy Bear (N), Marshmallow Stand | **adoptmejourney83**: Pink Cat Ear Headphones |
-| 18:46 | **aaaaaisko**: Strawberry Hatchlings (FR), Strawberry Hatchlings (R), Ride-A-Pet Potion ×2 | **Mousepiggyofc**: Albino Monkey (FR) |
-| 18:46 | **Neonwolf7001**: Mochi Meow (NR) | **melynagamer3**: Ride-A-Pet Potion |
-| 18:46 | **gnab97cb**: Admin Vision Glasses, Admin Vision Cap | **GAV_6066**: Ride-A-Pet Potion ×2 |
-| 18:46 | **Dazzzle_1**: Ride-A-Pet Potion ×7, Gecko (N) | **deepspokenthoughts**: Strawberry Hatchlings (R) |
-| 18:46 | **Wildflower_461**: Moonpine (M) | **PhD_Morpheus**: Ride-A-Pet Potion |
-| 18:46 | **bunnyhopmadness**: Candyfloss Chick (MFR), Happy Clam (MFR), Pretty Pony (MFR), Onza (M) | **PSYCH04HIM**: Hot Doggo (MFR) |
-| 18:46 | **TrvstedEmX**: Chihuahua ×10 | **Bunny_189659**: Fly-A-Pet Potion |
-| 18:46 | **PrincessA1496**: Reindeer Dragon ×17 | **rockyyyy_67**: Ride-A-Pet Potion |
-| 18:46 | **AmyBeestar**: Admin Abuse Egg | **GamerGirl_funneh16**: Gingerbread Friend |
-| 18:46 | **xwavtt**: Christmas Spirit (NF) | **kittykatloverrr1**: Goldhorn (R) |
-| 18:46 | **SassyVlada**: Fairy Bat Dragon (R), Crocodile (R) | **KittxnCakez**: Aurelicorn (NFR) |
-| 18:46 | **ambiguating**: Dango Penguins, Dragonfruit Fox | **LagnerVove**: Amethyst Skies Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Frosty Glow Mega Neon Paint |
-| 18:46 | **asardorrr**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion ×4 | **sleepysmi**: Pelican |
-| 18:46 | **Maripose36**: Silly Duck (R) | **Yumi_Rose8**: Ride-A-Pet Potion ×2 |
+| 18:56 | **Mimie_Cool**: River, Pistachio, Angus Cow (N) | **PhD_Morpheus**: Ride-A-Pet Potion |
+| 18:56 | **dannysniche**: Bush Elephant (NFR), Cryptid (R) | **vanillafwn**: Giant Panda (FR) |
+| 18:56 | **Cwqxlly**: Oakee ×18 | **themodle36**: Ride-A-Pet Potion |
+| 18:56 | **Danic999pvz2**: Copycat (R), Velocirooster (R), Fly-A-Pet Potion, Astronaut Gorilla | **tackgooo**: Strawberry Hatchlings (FR) |
+| 18:56 | **TheRataYTQueso2**: Slime (N) | **gunsNroses5708**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 18:56 | **veiixzlj**: Strawberry Hatchlings (MFR), Glacier Kitsune (MFR), Cheetah (MFR), Brown Springer Spaniel (MFR), Unicorn (MFR), Moon Rabbit (MFR), Amami Rabbit (MFR), Rabbit (MFR), Bunny (MFR), Snowshoe Hare (M) | **Plauer_P**: Goose (MFR) |
+| 18:56 | **luvliehanni**: Angelic Mistletroll (N) ×9 | **MiLkas_20111**: Fly-A-Pet Potion |
+| 18:56 | **dh67axzdsfgsw**: Cryptid (MFR), Goose (MFR), Rain Cloud Hat | **0M4GM1AXO**: Haetae (MFR) |
+| 18:56 | **Sammmiiii**: Haetae (MFR), Cow (MFR), Balloon Unicorn (FR), Spring Bunny Hood, Spring Bunny Feet | **0M4GM1AXO**: African Wild Dog (MFR) |
+| 18:56 | **angelhellololl**: Turtle (FR) | **yamahalmao**: Wooly Rhino (MFR), Snowy Fox |
+| 18:56 | **xHaiitsAlexax**: Puffer Fish (MFR), Sushi Penguin (MFR), Blue Ringed Octopus (MFR), Amami Rabbit (MFR), Ice Cream Cone Hat | **Speeddrawaccaount2**: Red Dutch Guinea Pig (MFR) |
+| 18:51 | **iliketrains66672**: Aurelicorn, Ballet Swan (N), Fly-A-Pet Potion, Ride-A-Pet Potion | **Kristins41**: Kangaroo (FR) |
+| 18:51 | **kawaiMiku11**: Arctic Fox (FR), Polar Bear (R), Kitty Biscuit | **ItsJustMemes22**: Crocodile (FR) |
+| 18:51 | **PolinaCt25**: Clementine Owl (N), Cow Calf | **bekon2789**: Ride-A-Pet Potion |
+| 18:51 | **rainbowd0II**: Spring Bunny Nose, Strawberry Shortcake Bow | **me0owyysz**: Pancake Stack |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
