@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 08:01 UTC by the scrape workflow._
+_Updated 2026-12-31 08:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 08:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 65,941 | 2026-12-31T08:01 |
-| elve | 51 | 96,591 | 2026-12-31T08:01 |
+| amvgg | 51 | 66,229 | 2026-12-31T08:11 |
+| elve | 51 | 97,289 | 2026-12-31T08:10 |
 
-## AMVGG completed trades: 255,055 total
+## AMVGG completed trades: 255,078 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 1,428 |
+| 2026-12-31 | 1,451 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:01 | **Bits_rbx**: Alley Cat (NR) | **Zarinka564**: Ride-A-Pet Potion ×11 |
-| 08:01 | **ixslzz**: Scarlet Butterfly (M) | **BverlyBlue**: Fly-A-Pet Potion ×3 |
-| 08:01 | **ErikaCat43**: Ghost Chick (M) | **BverlyBlue**: Fly-A-Pet Potion ×2 |
-| 08:01 | **urfav_saiko**: Unicorn Backpack, Ranger Beaver (N) | **jose_eduardoX93**: Head Chef |
-| 08:01 | **lol_662720**: Glider | **BverlyBlue**: Fly-A-Pet Potion |
-| 08:01 | **lkmsdfw**: Frost Dragon (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Erinmedin**: Cow (FR) ×2, Elephant (R) ×2, Crocodile (FR) ×3, Lion (FR), Pig (FR) ×4, Arctic Fox (FR) ×4, Arctic Fox (R), Arctic Fox |
-| 08:01 | **Vika_20075051**: Highland Cow (MR) | **Jokes0nHer**: Strawberry Hatchlings |
-| 08:01 | **addAquaskycode2015**: Undead Jousting Horse | **lovenewjeans98**: Fly-A-Pet Potion ×13 |
-| 08:01 | **jagarelsa2007**: Hooray ×3 | **peachiebunniii**: Purrowl (N) |
-| 08:01 | **hs3231**: Onza (NR), Chick, Tanuki, Reindeer Dragon ×11 | **eupfdiva**: Fly-A-Pet Potion |
-| 08:01 | **nxro_q**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×7, Moose Calf | **roundy_headd**: Munchkin Cat |
-| 08:01 | **zander_dw**: Mini Pig (FR), Strawberry Shortcake Bat Dragon (FR) | **fit1w**: Munchkin Cat (MFR) |
-| 08:01 | **36k_vibezzzzz12newac**: Shrew, Frosty Glow Mega Neon Paint, Ranger Beaver (NR) | **mushromsubstrate**: Strawberry Hatchlings |
-| 08:01 | **ilonka_128**: Munchkin Cat (MFR), Fairy Bat Dragon (FR), Kangaroo (FR), Shark Puppy (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **fit1w**: Crow (FR) |
-| 08:01 | **benib4b3**: Candicorn (MFR), Cryptid (FR), Happy Clam (MFR), Hare (MFR), Cabbit, Chocolate Chip Bat Dragon (FR), Shark Puppy, Aurelicorn, Tri-horned Treehopper, Panda Pal, Goose (FR), Goose | **sashanneontop**: Shadow Dragon (FR) |
+| 08:11 | **Fan_iNoobasya**: Fly-A-Pet Potion ×3 | **elves_2010**: Dango Penguins ×4 |
+| 08:11 | **soonki_0325**: Zombie Wolf | **frikeyenjoyer**: Fly-A-Pet Potion |
+| 08:11 | **CEMEH_HOCKOB**: Fly-A-Pet Potion ×3 | **xiomara06279**: Chihuahua (MR) |
+| 08:11 | **Deamh_1**: Turtle (NFR), Zombie Wolf ×2 | **wanilim123**: Turtle (FR) ×2 |
+| 08:11 | **VictoriaMoon117**: Thunderfisher (M), Lunar Tiger (N), Water Moon Bear, Golden Egg, Admin Abuse Egg ×6 | **wanilim123**: Fly-A-Pet Potion |
+| 08:11 | **twy_lx**: Cherub Chipmunk (NR), Muskrat (M), Buffalo ×2 | **wanilim123**: Ride-A-Pet Potion |
+| 08:11 | **DRZeBRol**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×8 | **vincecarlthe1**: Pig (FR) |
+| 08:11 | **ueaindeayong**: Copycat ×2, Unicorn (R), Unicorn, Tuxedo Cat (R), Snowball Pet (NFR), Hippo (N), Ladybug (R), Sloth (R), Poodle (R) | **Pandalovedogss**: Elephant (FR) |
+| 08:11 | **TradewithSR**: Gemstone Egg ×6 | **kakaxx20220**: Pancake Stack |
+| 08:11 | **KotMonster7**: Goose (FR) | **al_isa122**: Ride-A-Pet Potion ×6, Fly-A-Pet Potion ×5, Turtle (R), Red Dutch Guinea Pig, Polar Bear |
+| 08:11 | **RajaJawa0404**: Purrowl ×12 | **celeb_140**: Ride-A-Pet Potion, Cracked Egg |
+| 08:11 | **AsianIceCold**: Hedgehog (R), Turtle (NFR), Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion ×2 | **BLACKFROG7891**: Owl (FR) |
+| 08:11 | **ItsmeOhChanwoo**: Candicorn (FR), Unicorn (R), Shih Tzu (MR), Musk Ox (R), Matcha Cat (NFR) | **Baddiesking8**: Arctic Reindeer (FR) |
+| 08:11 | **rainthatxx**: Pig (MFR) | **jW54gJY35h6pO7X9N722**: Dalmatian (FR) |
+| 08:11 | **zrxsgz**: Cow (NFR) | **Home_Dome20**: Cow (FR) ×2, Happy Clam |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
