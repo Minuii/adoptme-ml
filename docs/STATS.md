@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 06:16 UTC by the scrape workflow._
+_Updated 2026-12-31 06:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 06:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 62,548 | 2026-12-31T06:16 |
-| elve | 51 | 91,473 | 2026-12-31T06:16 |
+| amvgg | 51 | 62,865 | 2026-12-31T06:26 |
+| elve | 51 | 92,088 | 2026-12-31T06:25 |
 
-## AMVGG completed trades: 254,735 total
+## AMVGG completed trades: 254,762 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 1,108 |
+| 2026-12-31 | 1,135 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 06:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:16 | **wjredmind**: Unicorn ×3, Cake Friend, Pupcake, Blue Ringed Octopus, Snowball Pet, Panda, Tuxedo Cat, Scarebear (R), Maneki-Neko, Jester Dragon ×2, Ice Wolf, Toasty Red Panda, King Bee, Kitsune (R), Vanilla Penguin (R) | **dreamingxmaddiee**: Kangaroo |
-| 06:11 | **Headless_143**: Halloween Evil Dachshund (N) | **Yamajyjopyvazelinov1**: Ride-A-Pet Potion |
-| 06:11 | **rabbit0910114**: Aurelicorn | **ykardYT**: Ride-A-Pet Potion ×9 |
-| 06:11 | **eum999**: Ride-A-Pet Potion | **Azamiscrt**: Angelic Mistletroll (N) ×5 |
-| 06:11 | **Azamiscrt**: Angelic Mistletroll (N) | **Kamila12mm3newacc**: Tiny Whiskerpips ×2 |
-| 06:11 | **CloudAMs**: Reindeer Dragon ×16 | **monieissick255**: Ride-A-Pet Potion |
-| 06:11 | **KebapciHasann**: Jekyll Hydra (FR), Arctic Fox (R), Ride-A-Pet Potion | **LostKeksik**: Sugar Glider (FR) |
-| 06:11 | **fiercedaking**: Pink Neon Snowboard | **obv1camyy**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2 |
-| 06:11 | **tarrace_house**: Paint Sealer ×7 | **xstoobq**: Ride-A-Pet Potion |
-| 06:11 | **yuumiuro**: Unicorn (NFR) | **ALTAMERANO10**: Ride-A-Pet Potion ×6 |
-| 06:11 | **aguamexicana9**: Aurelicorn ×2, Blue Ringed Octopus (M), Summer Walrus (N) | **unicornsparkle20097**: Rain Cloud Hat, 2022 Birthday Confetti Cannon |
-| 06:11 | **princess_pizzanice**: Burger Bear (M), Fly-A-Pet Potion | **JakesomeNoize10**: Arctic Fox (R) |
-| 06:11 | **Kiana_3o**: Harp Seal (MFR), Unicorn Horn, Spring Bunny Hood | **XxSantixXxDJA**: Mini Pig (FR) |
-| 06:11 | **xoxsasha0**: Ride-A-Pet Potion | **puppytailsz**: Halloween White Skeleton Dog (N) |
-| 06:11 | **poordiors**: S'mores Raccoon (M) | **Rayacutiefamily**: French Bulldog (M) |
+| 06:26 | **honeybiscuits24**: Turtle (FR), Pig (FR), Strawberry Hatchlings | **Lavee_gamer**: Goose (FR) |
+| 06:26 | **xchric_x**: Robo Dog (MFR) | **SAMANTHASALT53**: Fly-A-Pet Potion ×7 |
+| 06:26 | **jagarelsa2007**: Ginger Cat (M), Chihuahua ×4 | **Vexvzr**: Fly-A-Pet Potion |
+| 06:26 | **Eugenia873**: Tortuga de la Isla (R), Platypus | **blaveszx**: Strawberry Hatchlings |
+| 06:26 | **empty09898**: Rose Petal Carriage | **ariya201125**: Ride-A-Pet Potion |
+| 06:26 | **xIDawn_WoodsIx**: Aurelicorn ×2 | **ReaperSchyte71**: Strawberry Tortle (FR) |
+| 06:26 | **kenzsasleep**: Owl (FR) | **Emmatereleks**: Rainbow Maker, Strawberry Hatchlings (N), Dragonfruit Fox (MFR), Kitty Bat (MR), Spring Bunny Hood, Sugar Glider (FR), Unicorn Horn |
+| 06:26 | **jellyous194**: Lebkuchilla ×2 | **bloodymedsss**: Fly-A-Pet Potion |
+| 06:26 | **sawxk0**: Parrot (FR) | **BlueHairandTinyLegs**: Cabbit (NFR), Unicorn Horn, Chocolate Dutch Guinea Pig (MR), Tiny Wings, Ride-A-Pet Potion ×2 |
+| 06:26 | **bunnishey**: Dragonfruit Fox | **ander3322**: Sushi Penguin |
+| 06:26 | **eIvoui**: Pupcake (M), Bunny Swirl (MR), Lebkuchilla (N), Fly-A-Pet Potion, Ride-A-Pet Potion | **bunnishey**: Unicorn Horn |
+| 06:26 | **bunnishey**: Alpaca (R), Paint Sealer ×2 | **addmymainaccountokay**: Cabbit (FR) |
+| 06:26 | **xqczvhe3rts**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Pet Handler Pro Certificate | **Lacedvampiree**: Aurelicorn |
+| 06:26 | **AutoHasRisen**: Fairy Bat Dragon (MFR) ×2, Fairy Bat Dragon (M), Glormy Leo (MFR), Ice Wolf (MFR) ×2, Queen Bee (MFR), Polar Bear (MFR), Husky (MFR), Spinosaurus (MFR), Chef Gorilla (MFR), Panda (MFR), Musk Ox (MFR), Elasmosaurus (MFR), Bandicoot (MFR), Tasmanian Tiger (MFR), Ground Sloth (MFR), Nebula Snake (MFR) | **kaylamicmi**: Bat Dragon (FR) |
+| 06:26 | **1aleishakym**: Aurelicorn ×4, Frogspawn (MFR) | **Osaldo4510**: Aurelicorn (NFR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
