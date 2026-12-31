@@ -1524,3 +1524,4 @@
 {"id": "6b36682227f127cc0e892996", "itemName": "Aussie Egg", "itemCategory": "Eggs", "previousItemValue": "0.0325", "newItemValue": "0.033", "updatedAt": "2026-12-31T14:35:14.428Z"}
 {"id": "6b36d25427f127cc0e892998", "itemName": "Turtle", "itemCategory": "Pets", "previousRegularValue": "0.195", "newRegularValue": "0.1975", "updatedAt": "2026-12-31T22:08:20.693Z"}
 {"id": "6b36d26327f127cc0e892999", "itemName": "Candyfloss Chick", "itemCategory": "Pets", "previousRegularValue": "0.165", "newRegularValue": "0.1675", "previousNeonValue": "0.56", "newNeonValue": "0.565", "updatedAt": "2026-12-31T22:08:35.342Z"}
+{"id": "6b36d62b27f127cc0e89299a", "itemName": "Lion Cub", "itemCategory": "Pets", "previousNeonValue": "0.19", "newNeonValue": "0.1925", "previousMegaValue": "0.76", "newMegaValue": "0.77", "updatedAt": "2026-12-31T22:24:43.236Z"}

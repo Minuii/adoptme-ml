@@ -1,20 +1,20 @@
 # Collected data
 
-_Updated 2026-12-31 23:11 UTC by the scrape workflow._
+_Updated 2026-12-31 23:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 78 | 2026-11-11T1036Z | 2026-12-31T1416Z |
-| amvgg | 201 | 2026-11-11T1036Z | 2026-12-31T2216Z |
+| elve | 79 | 2026-11-11T1036Z | 2026-12-31T2316Z |
+| amvgg | 202 | 2026-11-11T1036Z | 2026-12-31T2316Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 93,986 | 2026-12-31T23:11 |
-| elve | 51 | 137,145 | 2026-12-31T23:11 |
+| amvgg | 51 | 94,120 | 2026-12-31T23:16 |
+| elve | 51 | 137,167 | 2026-12-31T23:16 |
 
 ## AMVGG completed trades: 258,047 total
 
@@ -55,30 +55,31 @@ _Updated 2026-12-31 23:11 UTC by the scrape workflow._
 | 23:06 | **1lyyavess**: Fairy Bat Dragon (FR) | **arik_135**: Black Springer Spaniel (MFR) |
 | 23:06 | **N0T_ASQ1T**: Owl (FR), African Wild Dog (R), Goat, Puffin (R), Meerkat (R), Hyena (R), Pig, Shrew (R), Aurelicorn, Lebkuchilla (N), Hamster (NR) | **unicornsparkle20097**: Giraffe (FR) |
 
-## Elvebredd value changes: 67,539 since 2023-09-16
+## Elvebredd value changes: 67,726 since 2023-09-16
 
 | When (UTC) | Item | Variant | Old | New |
 |---|---|---|---|---|
-| 2026-12-31 01:22 | Tiny Whiskerpips | mega fly ride | - | 5.5 |
-| 2026-12-31 01:22 | Tiny Whiskerpips | mega no potion | - | 3.65 |
-| 2026-12-31 01:22 | Tiny Whiskerpips | neon fly ride | - | 1.4 |
-| 2026-12-31 01:22 | Tiny Whiskerpips | neon no potion | - | 0.85 |
-| 2026-12-31 01:22 | Tiny Whiskerpips | default fly ride | - | 0.57 |
-| 2026-12-31 01:22 | Tiny Whiskerpips | default no potion | - | 0.12 |
-| 2026-12-31 01:22 | Aurelicorn | mega fly ride | 218 | 206 |
-| 2026-12-31 01:22 | Aurelicorn | neon fly ride | 52 | 50 |
-| 2026-12-31 01:22 | Aurelicorn | default no potion | 11.5 | 11 |
-| 2026-12-31 01:22 | Tilcayo | mega fly ride | 156 | 148 |
-| 2026-12-31 01:22 | Tilcayo | neon fly ride | 38 | 36 |
-| 2026-12-31 01:22 | Tilcayo | default no potion | 8 | 7.5 |
-| 2026-12-31 01:22 | Matcha Cat | mega fly ride | 114 | 122 |
-| 2026-12-31 01:22 | Matcha Cat | neon fly ride | 28 | 30 |
-| 2026-12-31 01:22 | Matcha Cat | default no potion | 6 | 6.5 |
+| 2026-12-31 22:50 | Aurelicorn | mega fly ride | 206 | 182 |
+| 2026-12-31 22:50 | Aurelicorn | neon fly ride | 50 | 44 |
+| 2026-12-31 22:50 | Aurelicorn | default no potion | 11 | 10 |
+| 2026-12-31 22:50 | Tilcayo | mega fly ride | 148 | 140 |
+| 2026-12-31 22:50 | Tilcayo | neon fly ride | 36 | 34 |
+| 2026-12-31 22:50 | Tilcayo | default no potion | 7.5 | 7 |
+| 2026-12-31 22:50 | Flash Weasel | mega fly ride | 50 | 54 |
+| 2026-12-31 22:50 | Flash Weasel | neon fly ride | 12 | 13 |
+| 2026-12-31 22:50 | Flash Weasel | default no potion | 2.25 | 2.5 |
+| 2026-12-31 22:50 | Haetyphoon | mega fly ride | 48 | 50 |
+| 2026-12-31 22:50 | Haetyphoon | neon fly ride | 11.5 | 12 |
+| 2026-12-31 22:50 | Matcha Cat | mega fly ride | 122 | 130 |
+| 2026-12-31 22:50 | Matcha Cat | neon fly ride | 30 | 32 |
+| 2026-12-31 22:50 | Matcha Cat | default no potion | 6.5 | 7 |
+| 2026-12-31 22:50 | Strawberry Tortle | mega fly ride | 316 | 333 |
 
-## AMVGG value changes: 10,060 since 2026-06-02
+## AMVGG value changes: 10,061 since 2026-06-02
 
 | When (UTC) | Item | Changes |
 |---|---|---|
+| 2026-12-31 22:24 | Lion Cub | Neon 0.19 → 0.1925, Mega 0.76 → 0.77 |
 | 2026-12-31 22:08 | Candyfloss Chick | Regular 0.165 → 0.1675, Neon 0.56 → 0.565 |
 | 2026-12-31 22:08 | Turtle | Regular 0.195 → 0.1975 |
 | 2026-12-31 14:35 | Aussie Egg | Item 0.0325 → 0.033 |
@@ -93,4 +94,3 @@ _Updated 2026-12-31 23:11 UTC by the scrape workflow._
 | 2026-12-31 14:33 | 2022 Birthday Party Hat | Item 0.1725 → 0.175 |
 | 2026-12-31 14:32 | Unicorn Horn | Item 0.175 → 0.18 |
 | 2026-12-31 14:32 | Angel Wings | Item 0.225 → 0.23 |
-| 2026-12-31 14:32 | Halo | Item 0.25 → 0.255 |
