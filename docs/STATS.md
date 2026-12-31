@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 04:41 UTC by the scrape workflow._
+_Updated 2026-12-31 04:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 04:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 59,490 | 2026-12-31T04:41 |
-| elve | 51 | 87,144 | 2026-12-31T04:40 |
+| amvgg | 51 | 59,667 | 2026-12-31T04:46 |
+| elve | 51 | 87,205 | 2026-12-31T04:46 |
 
-## AMVGG completed trades: 254,485 total
+## AMVGG completed trades: 254,487 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 858 |
+| 2026-12-31 | 860 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,6 +39,8 @@ _Updated 2026-12-31 04:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:46 | **Rip_Tony763**: Lebkuchilla, Clementine Owl | **widagda88**: Reindeer Dragon ×14 |
+| 04:46 | **Rip_Tony763**: Dango Penguins, Chihuahua | **Kawaii_Toga900**: Moon Rabbit (N) |
 | 04:36 | **TMDung20**: Peppermint Penguin (FR) | **pinkven0mrockst4r**: Aurelicorn ×4 |
 | 04:36 | **Trini_LD**: Aurelicorn (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×5 | **Panda_Ice46**: Crow (R) |
 | 04:36 | **XxLittleLeoxX1**: Lebkuchilla ×3, Strawberry Hat | **0nionkitty**: Bat (MFR) |
@@ -52,8 +54,6 @@ _Updated 2026-12-31 04:41 UTC by the scrape workflow._
 | 04:36 | **Aletsuy**: Golden Griffin ×11, Diamond Griffin | **zzzWHERESMYROBLOX**: Ride-A-Pet Potion |
 | 04:36 | **Sugarfly502**: Binturong, Toasty Red Panda, Count Slothula, Chihuahua, Pain au Chat, Fly-A-Pet Potion ×3, Ride-A-Pet Potion | **avasquad367**: Diamond Unicorn (MFR) |
 | 04:36 | **Jackson1adoptme8**: Snowy Cookie (N) ×2 | **TheEndlessFlower**: Ride-A-Pet Potion |
-| 04:36 | **feininforjuice**: Unicorn Horn | **LaMamiC123**: 2022 Birthday Party Hat |
-| 04:36 | **manucraftyt01tina**: Candyfloss Chick (R), Copycat | **Marsianka_karakum**: Pelican (FR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
