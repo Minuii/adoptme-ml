@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 07:31 UTC by the scrape workflow._
+_Updated 2026-12-31 07:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 07:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 65,027 | 2026-12-31T07:31 |
-| elve | 51 | 95,159 | 2026-12-31T07:31 |
+| amvgg | 51 | 65,320 | 2026-12-31T07:41 |
+| elve | 51 | 95,859 | 2026-12-31T07:40 |
 
-## AMVGG completed trades: 254,966 total
+## AMVGG completed trades: 254,984 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 1,339 |
+| 2026-12-31 | 1,357 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 07:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:31 | **XAxelX88**: Chef Gorilla (MFR), Rose Quartz Glow Mega Neon Paint, Hooray Pink Mega Neon Paint, Frosty Glow Mega Neon Paint, Pancake Stack | **Fluffbxiii25**: Gargoyle (MFR), Moon Rabbit (MR), Bready Necklace |
-| 07:31 | **Yuzukezzy**: Goose (MFR) | **arialovestatiana**: Arctic Reindeer (MFR) |
-| 07:31 | **nona13xx**: Elephant (R) | **milk_m451**: Albino Monkey (R) |
-| 07:31 | **frogan55**: Turtle (FR) ×2 | **hnzsqx**: Silverback Gorilla (MFR) |
-| 07:31 | **Ayenagaming_15**: Frost Dragon (R), Elephant (R), Munchkin Cat, Vanilla Penguin (N) | **Jiren132451**: Parrot (NFR) |
-| 07:31 | **asardorrr**: Fly-A-Pet Potion ×14 | **Infinite_yuri2**: Pelican |
-| 07:31 | **l1llyuvs**: Alpaca (MFR) | **rasyanoobbacon**: Cow (MFR), Flaming Fox (MFR), Mule (MFR), Golden Penguin (MFR), Ice Cream Hermit Crab (MFR), Tree Kangaroo (MFR), Water Rabbit (M) |
-| 07:31 | **Xtrjackie5456**: Gemstone Egg | **nothingtossbd367**: Snowy Cookie ×4 |
-| 07:31 | **aki3shaqt**: 2021 Uplift Butterfly (NFR), Donkey (M) | **menjivarm**: Fly-A-Pet Potion |
-| 07:31 | **Andreaita81**: Aurelicorn | **Alexie_cutes6**: Dango Penguins (NFR) |
-| 07:31 | **Sharkpuppytofrost**: Fly-A-Pet Potion ×10 | **killerman_xd1**: Ride-A-Pet Potion ×18 |
-| 07:31 | **lokazorriti**: Peppermint Penguin (R), Peppermint Penguin, Bush Elephant, Aurelicorn ×2, Lebkuchilla | **bblushbloomm**: Haetae (FR) |
-| 07:31 | **ii_xuytr**: Rock (NR) | **svetap112233**: Ride-A-Pet Potion |
-| 07:31 | **Wh0isN1gh7**: Soccer Stadium | **jellofox2009**: Crystal Egg ×18 |
-| 07:31 | **TrvstedEmX**: Chihuahua ×10 | **sammrgrc**: Fly-A-Pet Potion |
+| 07:41 | **Usagymnastics8**: Admin Abuse Egg ×6, Fairytale Egg ×3, Admin Abuse Box ×5 | **only2dani**: Classic Trade Stand |
+| 07:41 | **awita_92729**: Seabed Creeper (MR), Liger (M) | **sprinklekinley**: Strawberry Tortle (FR) |
+| 07:41 | **bquieet**: Strawberry Shortcake Bat Dragon (R), Chocolate Chip Bat Dragon (FR), Aurelicorn (R), Aurelicorn, Ride-A-Pet Potion | **multicuenta_defran**: Cryptid (FR) |
+| 07:41 | **CrazyTrKerem54**: Turtle (MFR), Fly-A-Pet Potion | **wldnsdlrnldudna**: Evil Unicorn (FR) |
+| 07:41 | **iammoto29**: Blue Dog (R), Clumpty (M), Blue Betta Fish, Swordfish | **Zuluaga_40**: Pig (R) |
+| 07:41 | **yodewrong**: Latte Kitsune (MFR), Ride-A-Pet Potion | **iDejaeast**: Goose |
+| 07:41 | **19391pancho**: Rainbow Maker ×4, Unicorn Horn, 2022 Birthday Party Hat | **Pxrozcoyg**: Cabbit (MFR) |
+| 07:41 | **Rose1616160**: Fly-A-Pet Potion | **Ye_amhere**: Duck Stroller |
+| 07:41 | **KuyenTime**: Turtle (NFR) ×2, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **pepapepa333**: Chocolate Chip Bat Dragon (NFR) |
+| 07:41 | **meeptaser**: Strawberry Hatchlings, Snow Monkey | **CuteH0tLatinaUwantMe**: Aurelicorn |
+| 07:41 | **sos_sos2204**: Turtle (FR) | **lotusadmiration**: Fairy Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 07:41 | **t0mbston2e**: Cow (NFR), Blue Dog (NFR), Kangaroo (NFR) | **Riikka_Takanashiii**: Crow (FR) |
+| 07:36 | **bastiANIT01**: African Wild Dog (N) | **Hikonik**: Goose (NFR), Dalmatian (FR), Alpaca, Cabbit ×2, Siamese Cat (NFR) ×2, Cow (FR) |
+| 07:36 | **H3ARTSANGI3X**: Fly-A-Pet Potion, Ride-A-Pet Potion, Vanilla Penguin | **XxNoso4ek_DreamsxX**: Lebkuchilla ×4 |
+| 07:36 | **Sumay_118**: Ride-A-Pet Potion, Donut Stroller | **KotMonster7**: Chocolate Dutch Guinea Pig |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
