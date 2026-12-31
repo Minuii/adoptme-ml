@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 03:11 UTC by the scrape workflow._
+_Updated 2026-12-31 03:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 03:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 56,456 | 2026-12-31T03:11 |
-| elve | 51 | 82,591 | 2026-12-31T03:10 |
+| amvgg | 51 | 56,628 | 2026-12-31T03:15 |
+| elve | 51 | 82,618 | 2026-12-31T03:16 |
 
-## AMVGG completed trades: 254,225 total
+## AMVGG completed trades: 254,231 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 598 |
+| 2026-12-31 | 604 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,6 +39,12 @@ _Updated 2026-12-31 03:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:16 | **wixxoql**: Kangaroo (FR), Kangaroo (R), Gecko (NR) | **lildaminii**: Cabbit (FR) |
+| 03:16 | **killerman_xd1**: Reindeer Dragon ×15 | **Livxhze**: Ride-A-Pet Potion |
+| 03:16 | **Inclemnc**: Kangaroo (FR), Ride-A-Pet Potion ×8 | **dearlyhenry**: Turtle (FR) |
+| 03:16 | **ZZZZ_ZETA**: Owl (FR), Fly-A-Pet Potion | **Tokiortz**: Unicorn Horn, 2022 Birthday Party Horn, Giant Panda (FR), 2022 Birthday Party Hat |
+| 03:16 | **vcxitb_new**: Peppermint Penguin (FR) ×3, Peppermint Penguin (R) ×3, Peppermint Penguin ×2, Dalmatian (FR), Fly-A-Pet Potion ×3 | **yangese**: Goose (MFR) |
+| 03:16 | **Ackermann1269**: Hedgehog (MFR), Frost Dragon (FR), Lion Cub (N) | **AltRoblopjd**: Crow (MFR) |
 | 03:11 | **pucheina_gogogo88**: Strawberry Penguin (MFR) | **sharksrskary**: Candy Hare (MFR), Lebkuchilla (MFR), Sushi Penguin (MFR), S'mores Raccoon (MFR), Black Macaque (MFR), Happy Duckling (MFR), Pink Cat Ear Headphones, Spring Bunny Feet, Pink Heart Glasses |
 | 03:11 | **thatdolly_gurl**: Pudding Cat (N), Indian Flying Fox, Bat | **meowmeow15419**: Pupcicle (N) |
 | 03:11 | **4ngxl_4195**: Alpaca | **bludpaws16**: Cabbit |
@@ -48,12 +54,6 @@ _Updated 2026-12-31 03:11 UTC by the scrape workflow._
 | 03:11 | **AVAPAWSXO**: Hedgehog (FR), Arctic Reindeer (FR), Arctic Reindeer, Turtle (NFR) ×2, Frost Fury (R) | **RavenupLightc1268**: Frost Dragon (FR) |
 | 03:11 | **harina700000**: Pet Handler Pro Certificate | **mika_cz234**: Ride-A-Pet Potion ×2 |
 | 03:11 | **killerman_xd1**: Snowy Cookie ×15 | **FedoraQuins**: Ride-A-Pet Potion |
-| 03:11 | **nnoixz**: Pain au Chat ×6 | **24xJoys**: Ride-A-Pet Potion |
-| 03:11 | **yurielui**: Rainbow Maker, Cherry Blossom Hang Glider, Field Mouse | **lulvsxfiaa**: Mermicorn (NFR) |
-| 03:11 | **Neroushi**: Crystal Egg ×18 | **RealBlackOstrich**: Ride-A-Pet Potion |
-| 03:11 | **crazyfluffywarrior27**: Frost Dragon (FR), Turtle | **nhtfvs**: Haetae (NFR) |
-| 03:11 | **Iieupldr**: Aurelicorn ×9, Strawberry Hatchlings ×5 | **vivvlly**: Munchkin Cat (MFR) |
-| 03:11 | **TYTkuza23**: Kangaroo (R) | **wldnsdlrnldudna**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×7 |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
