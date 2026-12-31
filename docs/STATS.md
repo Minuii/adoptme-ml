@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 20:31 UTC by the scrape workflow._
+_Updated 2026-12-31 20:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 20:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 88,972 | 2026-12-31T20:31 |
-| elve | 51 | 129,148 | 2026-12-31T20:31 |
+| amvgg | 51 | 89,303 | 2026-12-31T20:41 |
+| elve | 51 | 129,817 | 2026-12-31T20:40 |
 
-## AMVGG completed trades: 257,603 total
+## AMVGG completed trades: 257,654 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 3,976 |
+| 2026-12-31 | 4,027 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 20:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:31 | **SerahStarWGF**: Field Mouse (R), Ice Cream Cone Hat, Lebkuchilla | **sos_lolka1**: Pig |
-| 20:31 | **saweta112**: Invisible Wings | **ExclusiveWoo**: Ride-A-Pet Potion |
-| 20:31 | **ivancornejo_fan011**: Munchkin Cat | **MHE_HOPM36757**: Fly-A-Pet Potion |
-| 20:31 | **Blaze_SavageYT**: Dragonfruit Fox (R) | **Bunny_189659**: Fly-A-Pet Potion |
-| 20:31 | **Naja_0055**: Hot Doggo, Kangaroo (FR), Ride-A-Pet Potion ×2 | **lenny2748**: Dalmatian (FR) |
-| 20:31 | **xxmastercroxX2**: Reindeer Dragon ×14 | **BlxckStxr1**: Ride-A-Pet Potion |
-| 20:31 | **Sirswagalishsus**: Strawberry Hatchlings, Pet Handler Pro Certificate ×2 | **AshNeedsTheHolyWater**: Bunny Swirl (MFR) |
-| 20:31 | **xxmastercroxX2**: Reindeer Dragon ×15 | **Eyekonic_091**: Ride-A-Pet Potion |
-| 20:31 | **meowmeow15419**: Albino Monkey (R) | **ExclusiveWoo**: Fly-A-Pet Potion ×10 |
-| 20:31 | **Sammy_67239**: Bat Dragon (FR) | **unicodrk**: Balloon Unicorn (NFR), 2022 Birthday Party Hat ×2, 2022 Birthday Party Horn ×2, Rain Cloud Hat ×2, 2022 Birthday Confetti Cannon, Rainbow Maker, Angel Wings, Pupcicle (MFR), Vampire Dragon (FR) |
-| 20:31 | **recos0401**: Golden Lettuce ×2, Fly-A-Pet Potion ×2 | **bilsopei**: Strawberry Hatchlings |
-| 20:31 | **vpzqik**: Siamese Cat (FR) | **vvrtualsiin**: Lamb (MFR), Ride-A-Pet Potion |
-| 20:31 | **halloman549**: Fly-A-Pet Potion ×4 | **TheRataYTQueso2**: Ladybug (M), Clementine Owl (MR) |
-| 20:31 | **fruit_12035**: Flamingo, Kangaroo (FR), Fly-A-Pet Potion | **iupegalera**: Cabbit (FR) |
-| 20:31 | **BaT_dRaG0N7**: Fairy Bat Dragon, Spinning Cat Animated Sticker, Pet Handler Pro Certificate, Golden Lettuce, Winter Fawn (M) | **Jelly6at**: Sugar Glider |
+| 20:41 | **ZzGoDi**: Crocodile (FR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion, Pet Handler Pro Certificate, Red Dutch Guinea Pig | **TheyALLdesire_MES**: Peppermint Penguin (FR) |
+| 20:41 | **Kipperlekangaroo**: Cake Friend, Tarsier | **Djdjyehsk**: Crystal Egg ×18 |
+| 20:41 | **Ari_Blays**: Pink Betta Fish (N) | **pupavak1**: Ride-A-Pet Potion |
+| 20:41 | **kamaphernelia**: Haetyphoon ×4, Ride-A-Pet Potion | **3h8d0w**: Haetyphoon (N) |
+| 20:41 | **indvstress**: Halo, Shrew (R) | **Foraosmsmsmdjdjdjd**: Cow (FR) |
+| 20:41 | **dloxasteq2**: Shadow Dragon (FR), Owl (FR), Turtle (FR) | **s_coki**: Bat Dragon (FR) |
+| 20:41 | **inputw**: Pudding Cat (M), Propeller Hat, Thinking Hat, Blue Cat Ear Headphones | **yyauigui**: Arctic Fox |
+| 20:41 | **fortradingadm3**: Mini Pig (MFR) | **elliexx1610**: Sugar Glider (NFR), Siamese Cat (NFR), Balloon Unicorn (FR), Alpaca (FR), Peppermint Penguin (R), Tree Kangaroo (NFR) |
+| 20:41 | **luvyerh**: Pig | **BURN1NG_H34RT**: Arctic Fox (FR) |
+| 20:41 | **ellielielielieee**: Rain Boots | **Lola_Love5586**: Spring Bunny Feet |
+| 20:41 | **Gl1ch3d_St4r**: Polar Bear (MFR), Harp Seal (NR), Unicorn Horn | **0_002002L0GAN**: Peppermint Penguin (NFR) |
+| 20:41 | **Konzeqt**: Fly-A-Pet Potion, Ride-A-Pet Potion | **whoaanowmike**: Sea Turtle (MR) |
+| 20:41 | **fw_malak09**: Tiny Whiskerpips ×13 | **RandomPersonx626x**: Ride-A-Pet Potion ×3 |
+| 20:41 | **pozzibros77394**: Cabbit (R), Border Collie, Aurelicorn, Undead Jousting Horse (FR) | **M4ple_Y**: Frostbite Bear (MFR) |
+| 20:41 | **AzWasntTaken**: Crystal Egg ×18 | **Astral_Knight3**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
