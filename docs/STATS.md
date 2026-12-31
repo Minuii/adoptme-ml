@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 19:16 UTC by the scrape workflow._
+_Updated 2026-12-31 19:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 19:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 86,508 | 2026-12-31T19:15 |
-| elve | 51 | 125,753 | 2026-12-31T19:16 |
+| amvgg | 51 | 86,854 | 2026-12-31T19:25 |
+| elve | 51 | 126,370 | 2026-12-31T19:25 |
 
-## AMVGG completed trades: 257,330 total
+## AMVGG completed trades: 257,373 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 3,703 |
+| 2026-12-31 | 3,746 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 19:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:15 | **Vxtrs_Oyenz**: Dire Wolf (N) | **XxDxngerous_WishesxX**: Dire Wolf ×4 |
-| 19:15 | **MEGABABLGAM**: Gecko ×5 | **BxbyAnniee**: Ride-A-Pet Potion ×2 |
-| 19:15 | **LadyHackYT**: Emperor Gorilla, Silverback Gorilla, Hero Gibbon, Onza (M) | **tw1nkle3788**: Munchkin Cat (R) |
-| 19:15 | **TheRataYTQueso2**: Lebkuchilla (N) | **L3XXIIQN**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 19:15 | **hxcrtw1**: Pet Handler Pro Certificate | **L3XXIIQN**: Stitches (M), Ribbon Seal (M) |
-| 19:15 | **tinerisarat**: Arctic Reindeer (FR), Strawberry Hatchlings, Ride-A-Pet Potion ×2 | **Milana_96393p**: Dalmatian (FR) |
-| 19:15 | **piskagriz_011**: Border Collie (R) | **wavehrt**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate, Groundhog, Arctic Dusk Dragon, Alley Cat, Ride-A-Pet Potion |
-| 19:15 | **EcommonSense**: Albino Monkey (FR), Ride-A-Pet Potion | **bunnywxmari**: Candicorn (FR) |
-| 19:15 | **Zaynah1233345**: Ride-A-Pet Potion | **vryxsian**: Reindeer Dragon (N) |
-| 19:15 | **vel0urii**: Crystal Egg ×18 | **giancarlo_da325**: Ride-A-Pet Potion |
-| 19:15 | **vryxsian**: Strawberry Hatchlings (FR) | **iluvvcliine**: Aurelicorn (FR) |
-| 19:15 | **heartofsorr0w**: Ride-A-Pet Potion | **hails2780**: Pain au Chat (N), Snowball Pug, Tan Chow-Chow |
-| 19:15 | **Dragronfruitt_fox**: Strawberry Hatchlings, Ride-A-Pet Potion ×6 | **Diec19Nuevec**: Shark Puppy (FR) |
-| 19:15 | **jinxv1q**: Unicorn, Galaxy Explorer Helmet | **uh_dulciee**: Ride-A-Pet Potion |
-| 19:15 | **y_fluttershy**: Red Cardinal (NR), Snowy Walrus (N), Clockwork Mouse (N), Snowy Bear (N), Blue Jay (NR), Chicken (R) | **so_funnylike**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 19:25 | **Santan0chka**: Mecha Meow (FR) | **svetap112233**: Ride-A-Pet Potion |
+| 19:25 | **Helloeverybunniii**: Chocolate Dutch Guinea Pig (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **vanyakokoen**: Owlbear (NFR), Winged Tiger |
+| 19:25 | **artem287473**: Strawberry Shortcake Bat Dragon (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **dapandalover01**: Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Fairy Bat Dragon (FR) |
+| 19:25 | **Itwillworkouttrust1**: Strawberry Hatchlings | **SomeonexPixelz**: Pupcicle (MFR) |
+| 19:25 | **ariannahorse12345**: Ride-A-Pet Potion ×5 | **aeroesy**: Sheeeeep (R) |
+| 19:25 | **SanAndres404**: Aurelicorn (R), Blue Betta Fish | **amanda_rrx**: Werewolf |
+| 19:25 | **CatandDog1328**: Arctic Fox (R), Arctic Fox, Polar Bear (NFR), Cow (FR), Copycat | **S3rennx**: 2022 Birthday Cake, Rain Cloud Hat |
+| 19:25 | **MakaylaReed07**: Reindeer Dragon ×9 | **amanda_rrx**: Ride-A-Pet Potion |
+| 19:25 | **Shamie_cool12**: Magic House Door | **vvTrishaaa**: Snowy Walrus ×12 |
+| 19:25 | **lunacakes_9911**: Reindeer Dragon ×10 | **amanda_rrx**: Ride-A-Pet Potion |
+| 19:25 | **HladunKarina**: Crystal Egg ×18 | **giancarlo_da325**: Ride-A-Pet Potion |
+| 19:25 | **Islaxluca**: Catte (MR), Stitches (M) | **Mxziloia**: Ballet Swan (N) |
+| 19:25 | **TrvstedEmX**: Hooray ×10 | **sofi_1077034**: Fly-A-Pet Potion |
+| 19:25 | **lolo_gils**: Queen Bee Slippers, 2022 Birthday Party Hat, Fairy Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Michaelsfat**: African Wild Dog (FR) |
+| 19:25 | **superficialenergy**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×11 | **Brok3n_Clocks**: Flamingo (FR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
