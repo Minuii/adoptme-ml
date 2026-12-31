@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 23:01 UTC by the scrape workflow._
+_Updated 2026-12-31 23:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 23:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 93,669 | 2026-12-31T23:01 |
-| elve | 51 | 136,348 | 2026-12-31T23:01 |
+| amvgg | 51 | 93,986 | 2026-12-31T23:11 |
+| elve | 51 | 137,145 | 2026-12-31T23:11 |
 
-## AMVGG completed trades: 258,018 total
+## AMVGG completed trades: 258,047 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 4,391 |
+| 2026-12-31 | 4,420 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 23:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:56 | **itscatnoirpeople**: Sugar Glider (R) | **Addmymainpls2332**: Turkey (M) |
-| 22:56 | **adoptmetrades2626**: Orchid Butterfly (MFR), Monkey King (NFR), Glacier Kitsune (MFR), Queen Bee (MFR), Dodo (MFR), Siamese Cat | **Shhdhehdneirjndnd**: Frost Dragon (MFR) |
-| 22:56 | **Igothacked065432**: Pomeranian (M), Mexican Wolf (M), River Otter (M) | **2heartily**: Easter Bunny (M) |
-| 22:56 | **ItsEn_Ophi**: Pupcake (N), Castle Hermit Crab, Hermit Crab, Bat (N), Snorgle, Nutcracker Squirrel | **kaedav12**: Bunny Swirl (NFR) |
-| 22:56 | **itsaclock1**: Matcha Cat (NFR), Matcha Cat (NR), Matcha Cat (N), Matcha Cat ×4 | **givinguponroblox**: Cabbit (NFR) |
-| 22:56 | **dloxasteq2**: Kangaroo (FR), Aurelicorn (N), Strawberry Hatchlings | **Diec19Nuevec**: Dalmatian (FR) |
-| 22:56 | **angel2970**: Turtle (FR) | **Dragronfruitt_fox**: Shark Puppy (R) ×2 |
-| 22:56 | **Can3ycane1522**: Rooster (M) | **syzreenn**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 22:56 | **DioBrando_pidr**: Flamingo (FR) | **ExclusiveWoo**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×8 |
-| 22:56 | **24tyra**: Aurelicorn | **00ELENAA**: Amami Rabbit (M) |
-| 22:56 | **lunarodlox38**: Fly-A-Pet Potion, Chihuahua | **Alisablack295724**: Ride-A-Pet Potion ×2 |
-| 22:56 | **Xxsunflower_watherxX**: Goldhorn (FR) | **lunarodlox38**: Fly-A-Pet Potion |
-| 22:56 | **lu_chan02**: Ginger Cat (NFR), Ginger Cat (N), Ginger Cat ×8, Purrowl, Australian Kelpie, Tiny Whiskerpips, Hydra, Snowy Walrus, Frozen Penguin, White Choccybunny, Lunar Tiger | **Nothing_Thee55**: Ginger Cat (MFR) |
-| 22:56 | **Hasannaveed2**: Balloon Unicorn (MFR) | **LynCamps**: Giraffe (NFR), Balloon Unicorn (NFR), Giraffe (R), Kangaroo (R) |
-| 22:56 | **hxcrtw1**: Ride-A-Pet Potion | **reysabrita**: Boohoo (M) |
+| 23:11 | **stoqnhr**: Parrot (FR) | **coooker_adoptme**: Mermicorn (FR), Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR), Fly-A-Pet Potion ×2, Cow (FR) |
+| 23:11 | **CuentaFake_84**: Mermicorn (R) | **Maaaaaaaaaartin1020**: Jekyll Hydra (FR), Frost Fury (FR), English Sheepdog |
+| 23:11 | **super_duper67697**: Arctic Fox (NFR), Shark Puppy (F) | **catpod49**: Kangaroo (NFR) |
+| 23:11 | **Melindalovesss**: Owl (FR), Ride-A-Pet Potion ×2 | **hetzelII**: Goose (NFR), Goose (FR), Strawberry Shortcake Bat Dragon (FR), Elephant |
+| 23:11 | **itscatnoirpeople**: Owl (FR), Cow (FR) | **smartes1230**: Flamingo (M) |
+| 23:11 | **BlastEpicShadow2007**: Lebkuchilla ×3 | **casper20628**: Flash Weasel |
+| 23:11 | **iupegalera**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×4 | **leafgirl_2579**: Chocolate Chip Bat Dragon (FR), Werewolf (R) |
+| 23:11 | **Jesse129204**: Clover Cow (N), Swan | **XAXA_Luzir**: Dragonfruit Fox |
+| 23:06 | **urfavnami**: Spring Bunny Hood, Thinking Hat, Aviator Hat, Fly-A-Pet Potion, Ride-A-Pet Potion | **avid_101XD**: Strawberry Hatchlings (FR) |
+| 23:06 | **Ulianacat1000**: Kangaroo (MFR), Cow (R), Hot Doggo, Shark Puppy (R) | **cutesypawwsduh**: Parrot (FR) |
+| 23:06 | **DATKSO10**: Purrowl (N) ×18 | **Raymon_exe**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 |
+| 23:06 | **Father_Killcode**: Frost Dragon Headband | **min_chie13**: Spinosaurus (MFR) |
+| 23:06 | **PRODAZA_STARPETS**: Pineapple Owl (MFR), Groundhog (MFR), Snow Monkey (MFR), Polar Bear (NR), Back Taco | **12kyanni12k**: Balloon Unicorn (FR), Unicorn Horn |
+| 23:06 | **1lyyavess**: Fairy Bat Dragon (FR) | **arik_135**: Black Springer Spaniel (MFR) |
+| 23:06 | **N0T_ASQ1T**: Owl (FR), African Wild Dog (R), Goat, Puffin (R), Meerkat (R), Hyena (R), Pig, Shrew (R), Aurelicorn, Lebkuchilla (N), Hamster (NR) | **unicornsparkle20097**: Giraffe (FR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
