@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 19:26 UTC by the scrape workflow._
+_Updated 2026-12-31 19:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 19:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 86,854 | 2026-12-31T19:25 |
-| elve | 51 | 126,370 | 2026-12-31T19:25 |
+| amvgg | 51 | 87,036 | 2026-12-31T19:31 |
+| elve | 51 | 126,412 | 2026-12-31T19:31 |
 
-## AMVGG completed trades: 257,373 total
+## AMVGG completed trades: 257,395 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 3,746 |
+| 2026-12-31 | 3,768 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 19:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:25 | **Santan0chka**: Mecha Meow (FR) | **svetap112233**: Ride-A-Pet Potion |
-| 19:25 | **Helloeverybunniii**: Chocolate Dutch Guinea Pig (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **vanyakokoen**: Owlbear (NFR), Winged Tiger |
-| 19:25 | **artem287473**: Strawberry Shortcake Bat Dragon (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **dapandalover01**: Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Fairy Bat Dragon (FR) |
-| 19:25 | **Itwillworkouttrust1**: Strawberry Hatchlings | **SomeonexPixelz**: Pupcicle (MFR) |
-| 19:25 | **ariannahorse12345**: Ride-A-Pet Potion ×5 | **aeroesy**: Sheeeeep (R) |
-| 19:25 | **SanAndres404**: Aurelicorn (R), Blue Betta Fish | **amanda_rrx**: Werewolf |
-| 19:25 | **CatandDog1328**: Arctic Fox (R), Arctic Fox, Polar Bear (NFR), Cow (FR), Copycat | **S3rennx**: 2022 Birthday Cake, Rain Cloud Hat |
-| 19:25 | **MakaylaReed07**: Reindeer Dragon ×9 | **amanda_rrx**: Ride-A-Pet Potion |
-| 19:25 | **Shamie_cool12**: Magic House Door | **vvTrishaaa**: Snowy Walrus ×12 |
-| 19:25 | **lunacakes_9911**: Reindeer Dragon ×10 | **amanda_rrx**: Ride-A-Pet Potion |
-| 19:25 | **HladunKarina**: Crystal Egg ×18 | **giancarlo_da325**: Ride-A-Pet Potion |
-| 19:25 | **Islaxluca**: Catte (MR), Stitches (M) | **Mxziloia**: Ballet Swan (N) |
-| 19:25 | **TrvstedEmX**: Hooray ×10 | **sofi_1077034**: Fly-A-Pet Potion |
-| 19:25 | **lolo_gils**: Queen Bee Slippers, 2022 Birthday Party Hat, Fairy Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Michaelsfat**: African Wild Dog (FR) |
-| 19:25 | **superficialenergy**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×11 | **Brok3n_Clocks**: Flamingo (FR) |
+| 19:31 | **prolugot**: Siamese Cat | **ExclusiveWoo**: Fly-A-Pet Potion ×16 |
+| 19:31 | **mushroomsaremyfav2**: Pupcake (M), Mirai Moth (MR) | **nonoellelove**: Munchkin Cat |
+| 19:31 | **mydaymylifeinyt**: Strawberry Hatchlings (R) | **gazan_6786**: Frost Fury (FR), Fly-A-Pet Potion |
+| 19:31 | **VICTOR_AV01**: Arctic Reindeer (NFR), Pelican (MFR) | **tradingtogoodpetz**: Dalmatian (MFR) |
+| 19:31 | **jinxv1q**: Sloth (NR) | **DeComunALegendaria67**: Ride-A-Pet Potion |
+| 19:31 | **XxelinaXx_gamer**: 2022 Birthday Confetti Cannon | **innwcnt**: 2022 Birthday Party Horn |
+| 19:31 | **ShinyWrenl213hv**: Reindeer Dragon ×16 | **w1_ixo**: Ride-A-Pet Potion |
+| 19:31 | **thankosbigbang**: Fairy Bat Dragon (MFR) | **Adoptme_lover4781**: Strawberry Hatchlings (N), Glacier Kitsune (MFR), Moon Rabbit (MFR), Alley Cat (NFR), Rain Cloud Hat, Love Bird (MFR) |
+| 19:31 | **June_56298**: Dango Penguins (MFR), Ring-Tailed Lemur (R), Axolotl (FR), Gumball Caterpillar (M), Chihuahua (M), Possum (M) | **charmspup**: Ice Cream Hermit Crab (MFR) |
+| 19:31 | **sgHappiness1238**: Slime (MFR) | **charmspup**: Dango Penguins (MFR) |
+| 19:31 | **iina_25**: Cow (FR), Butter Knife | **Shyb_0y**: Chocolate Chip Bat Dragon (FR) |
+| 19:31 | **salememitskiano**: Amami Rabbit, Sushi Penguin | **bears_loveme**: Harp Seal |
+| 19:31 | **Lololoska1258**: Kangaroo (FR), Dragonfruit Fox (N), Zombie Chick (M), Brachiosaurus (MFR), Harp Seal (R) | **fill_200021**: Strawberry Hatchlings (NFR) |
+| 19:31 | **Usagymnastics8**: Reindeer Dragon (N) ×2 | **TheGhost111113**: Fly-A-Pet Potion |
+| 19:31 | **4otkayaB0benka**: Fly-A-Pet Potion ×17, Strawberry Hatchlings | **were_tv32**: Sugar Glider (FR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
