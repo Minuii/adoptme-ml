@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 06:26 UTC by the scrape workflow._
+_Updated 2026-12-31 06:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 06:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 62,865 | 2026-12-31T06:26 |
-| elve | 51 | 92,088 | 2026-12-31T06:25 |
+| amvgg | 51 | 63,031 | 2026-12-31T06:31 |
+| elve | 51 | 92,159 | 2026-12-31T06:31 |
 
-## AMVGG completed trades: 254,762 total
+## AMVGG completed trades: 254,779 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 1,135 |
+| 2026-12-31 | 1,152 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 06:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:26 | **honeybiscuits24**: Turtle (FR), Pig (FR), Strawberry Hatchlings | **Lavee_gamer**: Goose (FR) |
-| 06:26 | **xchric_x**: Robo Dog (MFR) | **SAMANTHASALT53**: Fly-A-Pet Potion ×7 |
-| 06:26 | **jagarelsa2007**: Ginger Cat (M), Chihuahua ×4 | **Vexvzr**: Fly-A-Pet Potion |
-| 06:26 | **Eugenia873**: Tortuga de la Isla (R), Platypus | **blaveszx**: Strawberry Hatchlings |
-| 06:26 | **empty09898**: Rose Petal Carriage | **ariya201125**: Ride-A-Pet Potion |
-| 06:26 | **xIDawn_WoodsIx**: Aurelicorn ×2 | **ReaperSchyte71**: Strawberry Tortle (FR) |
-| 06:26 | **kenzsasleep**: Owl (FR) | **Emmatereleks**: Rainbow Maker, Strawberry Hatchlings (N), Dragonfruit Fox (MFR), Kitty Bat (MR), Spring Bunny Hood, Sugar Glider (FR), Unicorn Horn |
-| 06:26 | **jellyous194**: Lebkuchilla ×2 | **bloodymedsss**: Fly-A-Pet Potion |
-| 06:26 | **sawxk0**: Parrot (FR) | **BlueHairandTinyLegs**: Cabbit (NFR), Unicorn Horn, Chocolate Dutch Guinea Pig (MR), Tiny Wings, Ride-A-Pet Potion ×2 |
-| 06:26 | **bunnishey**: Dragonfruit Fox | **ander3322**: Sushi Penguin |
-| 06:26 | **eIvoui**: Pupcake (M), Bunny Swirl (MR), Lebkuchilla (N), Fly-A-Pet Potion, Ride-A-Pet Potion | **bunnishey**: Unicorn Horn |
-| 06:26 | **bunnishey**: Alpaca (R), Paint Sealer ×2 | **addmymainaccountokay**: Cabbit (FR) |
-| 06:26 | **xqczvhe3rts**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Pet Handler Pro Certificate | **Lacedvampiree**: Aurelicorn |
-| 06:26 | **AutoHasRisen**: Fairy Bat Dragon (MFR) ×2, Fairy Bat Dragon (M), Glormy Leo (MFR), Ice Wolf (MFR) ×2, Queen Bee (MFR), Polar Bear (MFR), Husky (MFR), Spinosaurus (MFR), Chef Gorilla (MFR), Panda (MFR), Musk Ox (MFR), Elasmosaurus (MFR), Bandicoot (MFR), Tasmanian Tiger (MFR), Ground Sloth (MFR), Nebula Snake (MFR) | **kaylamicmi**: Bat Dragon (FR) |
-| 06:26 | **1aleishakym**: Aurelicorn ×4, Frogspawn (MFR) | **Osaldo4510**: Aurelicorn (NFR) |
+| 06:31 | **anaataccia**: Fly-A-Pet Potion, Ride-A-Pet Potion | **XavierGorbethaha**: Samoyed (MR) |
+| 06:31 | **MasaKo_disc**: Hot Doggo (MFR), Rose Dragon (MFR) | **maarribel**: Giraffe (FR), Peppermint Penguin |
+| 06:31 | **Kesa12_Kesa34**: Angelic Mistletroll (M) | **zmwkqbp**: Fly-A-Pet Potion ×2 |
+| 06:31 | **Vika_fortrading**: Fly-A-Pet Potion | **ZasminaKazonn**: Majestic Pony |
+| 06:31 | **RecomplyTaker**: Parrot (NFR) | **tokiplayz_omila**: Parrot (FR), Brown Bear (NFR), Silverback Gorilla (NFR), Peppermint Penguin ×2, Albino Monkey (FR) ×2, Elephant (FR) |
+| 06:31 | **xxX_LunaxxxX00**: Chocolate Dutch Guinea Pig | **RecomplyTaker**: Ride-A-Pet Potion |
+| 06:31 | **nvxdekma**: Prism Snake (N), Red Crowned Crane (N), Orange Betta Fish (N), Ladybug | **ElyTheEpicBely**: Fly-A-Pet Potion |
+| 06:31 | **guko134567**: Crystal Egg ×18 | **ThegamerMC4**: Ride-A-Pet Potion |
+| 06:31 | **JimboPimbo_Esteban**: Haetae (R), Naughty Mistletroll (MFR), Turtle (FR) | **artloveraa1**: Fairy Bat Dragon (MFR) |
+| 06:31 | **Amaya10809**: Mini Schnauzer (N) | **RecomplyTaker**: Ride-A-Pet Potion ×4 |
+| 06:31 | **YT_BurnedCookies**: Parrot (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **st4rrysushi**: Lion (MFR), Peppermint Penguin (R) |
+| 06:31 | **add_itspartytime097**: Snowshoe Hare ×18 | **RecomplyTaker**: Ride-A-Pet Potion |
+| 06:31 | **amiaaaa20**: Royal Palace Spaniel (MR) | **gorbysha6**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
+| 06:31 | **oOTonitruaOo**: Dragonfruit Fox (N) | **chelsearblx1**: Mexican Wolf (M) ×12 |
+| 06:31 | **Tokiortz**: Field Mouse (MFR), Jester Dragon (MFR), Cow (R), Chocolate Dutch Guinea Pig (MFR), Cabbit (R), Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion | **Tal_Kazman**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
