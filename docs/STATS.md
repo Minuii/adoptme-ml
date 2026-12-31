@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 16:01 UTC by the scrape workflow._
+_Updated 2026-12-31 16:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 16:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 80,671 | 2026-12-31T16:01 |
-| elve | 51 | 117,744 | 2026-12-31T16:01 |
+| amvgg | 51 | 80,971 | 2026-12-31T16:11 |
+| elve | 51 | 118,400 | 2026-12-31T16:11 |
 
-## AMVGG completed trades: 256,583 total
+## AMVGG completed trades: 256,599 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 2,956 |
+| 2026-12-31 | 2,972 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 16:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:01 | **KrasnayaDevka1000000**: Retired Egg ×7 | **melon_s0**: Chihuahua |
-| 16:01 | **YunjinSweetCandy**: Fly-A-Pet Potion ×6 | **shailalovesjesus**: Pig |
-| 16:01 | **SonyaEvelina**: Mochi Meow, Sea Turtle, Dark Choccybunny, Oakee Wizard, Huntsman Robin, Diamond Mahi Mahi, Blue Whale, Tealwood Monster | **Len_8691**: Ride-A-Pet Potion |
-| 16:01 | **iamnotvanzzz**: Unicorn (NFR) | **Ise_530o0**: Aurelicorn |
-| 16:01 | **totobello80**: Cabbit (MFR), Goose (NFR), Goose, Turtle (FR), Arctic Fox | **Poumaxxing4**: Balloon Unicorn (NFR) |
-| 16:01 | **LaylaRhode67**: Lebkuchilla | **mm2FORever374**: Crystal Egg ×18 |
-| 16:01 | **zqwuhl**: Snowshoe Hare ×18 | **isa4eternity**: Ride-A-Pet Potion |
-| 16:01 | **xveziox**: Red Dutch Guinea Pig (N), Hamster (MFR), Giant Black Scarab (M), Castle Hermit Crab (N) | **lanibug89**: Chocolate Dutch Guinea Pig (MFR) |
-| 16:01 | **theyfw1mmy**: Gold Tiara, Love Letter | **tobirama20202009**: Rain Hat |
-| 16:01 | **dianadonatlove**: Castle Hermit Crab, Summer Walrus, Nightmare Owl, Reindeer Dragon | **pinkytedslovie**: Ride-A-Pet Potion |
-| 16:01 | **bunnszi**: Frost Dragon (FR) | **adoptmel781**: Goose (FR), Goose, Cabbit (R), Cow (FR), Siamese Cat (FR), Turtle (FR), Fairy Bat Dragon (FR), Munchkin Cat, Alley Cat (NR), Matcha Cat, Pig (R), Ride-A-Pet Potion ×2 |
-| 16:01 | **hnzsqx**: Turtle (FR) ×4, Sakura Spirit (NFR), Kangaroo (FR) ×2, Aurora Fox (R), Field Mouse (R) | **Miner_Beast34**: Parrot (FR) |
-| 16:01 | **Femaleslimetoo**: Peppermint Penguin (FR), Mule (NFR), Golden Jaguar (MFR), Dragonfruit Fox (NFR) | **xSnowflakeq**: Mini Pig (R) |
-| 16:01 | **GetCursedMwah**: Holly Moth | **paolitalinditaxd**: Purrowl |
-| 16:01 | **jiwmsk**: Well, Actually Walrus Sticker | **g4b_pretty**:  |
+| 16:11 | **reajeamg**: Reindeer Dragon ×18 | **kity123185**: Pet Handler Pro Certificate |
+| 16:11 | **Neonwolf7001**: Standard Gibbon Box ×18 | **Rymi85_2**: Fly-A-Pet Potion |
+| 16:11 | **lapulisra**: Albino Monkey | **FruusdCVC**: Crocodile (FR) |
+| 16:06 | **oh_eql**: Winged Horse, Purrowl (N) | **M4ISIESFAVX0**: Ride-A-Pet Potion |
+| 16:06 | **FedoraQuins**: Little Lamb (M) | **sha4rn4_21**: Ride-A-Pet Potion |
+| 16:06 | **nuggets0162**: Fairy Bat Dragon (R) | **PatrickPatrickStarSt**: Kangaroo (FR), Red Dutch Guinea Pig, Pom Pom Lemming (M) |
+| 16:06 | **FuntimeZampa**: Lemonade Stand | **codasty15**: Snowshoe Hare ×4 |
+| 16:06 | **nnn_fjd**: Alicorn (N) | **Fiomo0n**: 2026 Birthday Butterfly (M) |
+| 16:06 | **idarealbunny**: Jellyfish, Polar Bear, Ride-A-Pet Potion, Strawberry Penguin | **aliciameika**: Candyfloss Chick (R) |
+| 16:06 | **shailalovesjesus**: Copycat | **XSad_CharaX**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 16:06 | **ilove_Mikha9**: Ezo Flying Squirrel ×18 | **okedannnm**: Ride-A-Pet Potion |
+| 16:06 | **Dragronfruitt_fox**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion | **KotMonster7**: Shark Puppy (R) |
+| 16:06 | **aliciameika**: Strawberry Penguin | **idarealbunny**: Ride-A-Pet Potion ×6 |
+| 16:06 | **Nara1234712**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×13 | **Ballparkrange**: Border Collie (FR) |
+| 16:06 | **funfwetticake**: Bush Elephant (R), Strawberry Tortle, Polar Bear (NR), Fallow Deer | **Kozinak_k**: Moose Calf (MFR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
