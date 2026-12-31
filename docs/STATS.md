@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 01:01 UTC by the scrape workflow._
+_Updated 2026-12-31 01:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 01:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 51,817 | 2026-12-31T01:01 |
-| elve | 51 | 76,159 | 2026-12-31T01:01 |
+| amvgg | 51 | 52,183 | 2026-12-31T01:11 |
+| elve | 51 | 76,851 | 2026-12-31T01:11 |
 
-## AMVGG completed trades: 253,835 total
+## AMVGG completed trades: 253,861 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 208 |
+| 2026-12-31 | 234 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 01:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:01 | **fluffybunniii8**: Ice Cream Cone Hat | **mushroomsaremyfav2**: Bunny Swirl ×4, Purple Butterfly, Fly-A-Pet Potion |
-| 01:01 | **cxlliomiaw**: Peppermint Penguin (R), Pig (FR) | **fabrielpanapro**: Strawberry Shortcake Bat Dragon (FR) |
-| 01:01 | **24kpvx0**: Golden Penguin (MFR) | **Siredkatty**: Turtle (FR) |
-| 01:01 | **skibidimarzenkauwu**: Strawberry Hatchlings (NR), Seahorse, Cattuccino ×2, Scarecrow | **tornresentment**: Jellyfish, Kangaroo (R), Alley Cat, Chocolate Dutch Guinea Pig |
-| 01:01 | **2ilxma**: Reindeer Dragon ×12 | **missydachihuahua**: Ride-A-Pet Potion |
-| 01:01 | **ViperByteUltra2015**: Alpaca | **anutik_awesome**: Chocolate Chip Bat Dragon (FR) |
-| 01:01 | **ViperByteUltra2015**: Aurelicorn | **dancoutryball**: Strawberry Hatchlings, Ride-A-Pet Potion |
-| 01:01 | **nothingtossbd367**: Snowy Fox | **soisomin**: Fairytale Egg ×18 |
-| 01:01 | **TOY_BONIE1916**: Goose | **lujustIu**: Ballet Swan (MFR) |
-| 01:01 | **khloekardarseian**: Ring-Tailed Lemur (MFR), Hedgehog (FR), Goose (FR) ×3, Silly Duck (MFR), Candyfloss Chick (FR), Flamingo (R), Peppermint Penguin (FR), Mule (M), Mr. Whiskerpips (MFR), Mrs. Whiskerpips (MFR), Flower Power Duckling (MFR), Capybara (NFR), Lion Cub (R), Water Rabbit (M), Groundhog (R), Brown Bear | **xNEWPERSPECTIVEx**: Frost Dragon (NFR) |
-| 01:01 | **xTigrillo06**: Frost Dragon (FR), Owl (FR), Dalmatian (FR), Frostbite Bear (R) | **jeffo_yutobe1**: Shadow Dragon (FR) |
-| 01:01 | **bakedpotatochiips**: Goose (R), Alpaca, Cow (FR), Candyfloss Chick (FR), Frostbite Bear (FR) | **rosekitten321**: Giant Panda (FR) |
-| 01:01 | **Sksisisisiskskjssja**: Glormy Dolphin (R), Glormy Dolphin ×2 | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 01:01 | **Sksisisisiskskjssja**: Glormy Dolphin ×4 | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 01:01 | **vivvlly**: Teddy Bear Friend (M), Clockwork Mouse (M) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 01:06 | **No_R3gretz**: Turtle (R) | **AyiGamerUwu**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion |
+| 01:06 | **Ellaspring5**: Toaster Hat, Mini Pig (R) | **sofasquetti**: Dalmatian (FR) |
+| 01:06 | **ainbowmaster66**: Dire Wolf (M) | **super_dishik**: Flaming Fox (R) |
+| 01:06 | **cutexindo**: Aurelicorn (FR), Fly-A-Pet Potion | **eliixpups**: Alley Cat (NFR) |
+| 01:06 | **Adoptme_lover21611**: Count Slothula | **Osakana63**: Liger |
+| 01:06 | **seraphilms**: Goose (NFR), Werewolf (NFR), Goat (NFR) | **necrofagos**: Balloon Unicorn (FR) |
+| 01:06 | **CuppysCupcake**: Ezo Flying Squirrel (M) | **Konzeqt**: Pet Handler Pro Certificate |
+| 01:06 | **1aleishakym**: Alley Cat (NFR), Space Whale (NR), Snow Monkey | **wtcheik**: Bush Elephant |
+| 01:06 | **charlotterae24**: Rubber Ducky ×16 | **super_dishik**: Chihuahua |
+| 01:06 | **j2v73r**: Strawberry Hatchlings (NFR), Munchkin Cat (NR), Latte Kitsune (NR), Munchkin Cat, Octopus (NR) | **MikamiSatoru2**: Munchkin Cat (MFR) |
+| 01:06 | **DiamanteRoyale1**: Aurelicorn | **bryanroblox1002**: Fly-A-Pet Potion ×5 |
+| 01:06 | **Yelyzaveta_125**: Love Letter | **cj_hndsm**: Paint Sealer ×4 |
+| 01:06 | **vivvlly**: Ride-A-Pet Potion ×6, Pink Heart Glasses | **MarilynBrandt953**: Ice Cream Cone Hat |
+| 01:06 | **Iz0mi**: Snowball Pug | **Lee_Felix0100**: Retired Egg ×6 |
+| 01:06 | **Sksisisisiskskjssja**: Snow Owl (FR) | **fhis64**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
