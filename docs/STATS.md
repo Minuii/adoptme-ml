@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 07:56 UTC by the scrape workflow._
+_Updated 2026-12-31 08:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 07:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 65,769 | 2026-12-31T07:56 |
-| elve | 51 | 96,542 | 2026-12-31T07:55 |
+| amvgg | 51 | 65,941 | 2026-12-31T08:01 |
+| elve | 51 | 96,591 | 2026-12-31T08:01 |
 
-## AMVGG completed trades: 255,040 total
+## AMVGG completed trades: 255,055 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 1,413 |
+| 2026-12-31 | 1,428 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 07:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:56 | **ii_xuytr**: Chick (FR) | **syzreenn**: Ride-A-Pet Potion |
-| 07:56 | **aiaauka_00**: Gemstone Egg ×2, Skelicorn (NR) | **XzMonolds**: Fly-A-Pet Potion |
-| 07:56 | **shkibidi_tigan**: Blue Boohoo Mega Neon Paint, Velvet Fuchsia Mega Neon Paint, Electric Tide Mega Neon Paint, Candy Flare Mega Neon Paint | **Meke_LonelyPerson**: Fly-A-Pet Potion |
-| 07:56 | **BeMines_Baby6**: Halo | **forever_summerxx**: Siamese Cat (FR), Spring Bunny Hood, Ride-A-Pet Potion |
-| 07:56 | **itskayeeee**: Arctic Fox (R) | **Sevngm1nz**: Ride-A-Pet Potion ×11 |
-| 07:56 | **kajaterezka**: Irish Elk, Pudding Cat, Burning Bunny | **LIAXMLV**: Ride-A-Pet Potion |
-| 07:56 | **Kamila12mm3newacc**: Golden Dragon | **xXcupcake012009**: Snowy Bear (N) |
-| 07:56 | **beiosdovosd**: Monkey (M) | **NummieNummiegirl**: Fly-A-Pet Potion |
-| 07:56 | **abcdfree22**: Sea Turtle (MR), Alicorn, Mrs. Whiskerpips, Ancient Dragon | **Yumi_Rose8**: Ride-A-Pet Potion ×3 |
-| 07:56 | **flwuent**: Monkey King (FR) | **fluffyunicorns_932**: Volcanic Rhino (MFR) |
-| 07:56 | **whytheyluvhaileyy**: Lamb (NFR) | **Swchophrenic0**: Blazing Lion Animated Sticker |
-| 07:56 | **cow_lover123gaming**: Ride-A-Pet Potion | **Pycckuu_Zelobek2009**: Admin Vision Glasses |
-| 07:56 | **Azamiscrt**: Angelic Mistletroll (N) ×10 | **cat_cheek158**: Ride-A-Pet Potion ×2 |
-| 07:56 | **iconicdollist**: Balloon Unicorn (NFR), Balloon Unicorn (FR), Caterpillar (NFR), Latte Kitsune (MFR), Strawberry Hatchlings | **Slushyunicorn0**: Cryptid (MFR) |
-| 07:56 | **addmeon_mymain**: Puffer Fish, Cat | **Fidelia2131415**: Ride-A-Pet Potion |
+| 08:01 | **Bits_rbx**: Alley Cat (NR) | **Zarinka564**: Ride-A-Pet Potion ×11 |
+| 08:01 | **ixslzz**: Scarlet Butterfly (M) | **BverlyBlue**: Fly-A-Pet Potion ×3 |
+| 08:01 | **ErikaCat43**: Ghost Chick (M) | **BverlyBlue**: Fly-A-Pet Potion ×2 |
+| 08:01 | **urfav_saiko**: Unicorn Backpack, Ranger Beaver (N) | **jose_eduardoX93**: Head Chef |
+| 08:01 | **lol_662720**: Glider | **BverlyBlue**: Fly-A-Pet Potion |
+| 08:01 | **lkmsdfw**: Frost Dragon (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Erinmedin**: Cow (FR) ×2, Elephant (R) ×2, Crocodile (FR) ×3, Lion (FR), Pig (FR) ×4, Arctic Fox (FR) ×4, Arctic Fox (R), Arctic Fox |
+| 08:01 | **Vika_20075051**: Highland Cow (MR) | **Jokes0nHer**: Strawberry Hatchlings |
+| 08:01 | **addAquaskycode2015**: Undead Jousting Horse | **lovenewjeans98**: Fly-A-Pet Potion ×13 |
+| 08:01 | **jagarelsa2007**: Hooray ×3 | **peachiebunniii**: Purrowl (N) |
+| 08:01 | **hs3231**: Onza (NR), Chick, Tanuki, Reindeer Dragon ×11 | **eupfdiva**: Fly-A-Pet Potion |
+| 08:01 | **nxro_q**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×7, Moose Calf | **roundy_headd**: Munchkin Cat |
+| 08:01 | **zander_dw**: Mini Pig (FR), Strawberry Shortcake Bat Dragon (FR) | **fit1w**: Munchkin Cat (MFR) |
+| 08:01 | **36k_vibezzzzz12newac**: Shrew, Frosty Glow Mega Neon Paint, Ranger Beaver (NR) | **mushromsubstrate**: Strawberry Hatchlings |
+| 08:01 | **ilonka_128**: Munchkin Cat (MFR), Fairy Bat Dragon (FR), Kangaroo (FR), Shark Puppy (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **fit1w**: Crow (FR) |
+| 08:01 | **benib4b3**: Candicorn (MFR), Cryptid (FR), Happy Clam (MFR), Hare (MFR), Cabbit, Chocolate Chip Bat Dragon (FR), Shark Puppy, Aurelicorn, Tri-horned Treehopper, Panda Pal, Goose (FR), Goose | **sashanneontop**: Shadow Dragon (FR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
