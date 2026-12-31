@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 17:31 UTC by the scrape workflow._
+_Updated 2026-12-31 17:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 17:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 83,585 | 2026-12-31T17:31 |
-| elve | 51 | 121,805 | 2026-12-31T17:31 |
+| amvgg | 51 | 83,955 | 2026-12-31T17:41 |
+| elve | 51 | 122,398 | 2026-12-31T17:40 |
 
-## AMVGG completed trades: 256,907 total
+## AMVGG completed trades: 256,945 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 3,280 |
+| 2026-12-31 | 3,318 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 17:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:31 | **Klaysi_flayra**: Arctic Reindeer (FR), Turtle (NFR), Fly-A-Pet Potion, Snowy Cookie, Villain Gibbon, Lunar Moon Bear, Fire Stallion | **clar4_lng**: Evil Unicorn (FR) |
-| 17:31 | **xwifiskeletonxx**: Pink Butterfly Wings, Fly-A-Pet Potion | **sofi_1077034**: Respectful Mustache |
-| 17:31 | **chadndbrad**: Crow (NFR), 2022 Birthday Party Hat, 2022 Birthday Party Horn | **6smng**: Candyfloss Chick (MFR), Halo, Angel Wings |
-| 17:31 | **Caaat_staaar**: Crocodile (FR) | **tackgooo**: Strawberry Hatchlings (FR), Fly-A-Pet Potion ×4, Squid |
-| 17:31 | **zloebankas**: Kirin (MR) | **Yumi_Rose8**: Ride-A-Pet Potion ×2 |
-| 17:31 | **9XxCookie_GachaxX9**: Eggnog Dog (N) | **d3ftonesgirll**: Harp Seal |
-| 17:31 | **awhxxemxly**: Teddy Bear | **Asi_niki**: Retired Egg ×2 |
-| 17:31 | **xTrxstedCodee**: Tiny Whiskerpips ×4, Golden Unicorn, Reindeer Dragon, Gingerbread Friend ×4, Jacobin Pigeon (N) ×2, Angelic Mistletroll ×4 | **littlesisterV04**: Ride-A-Pet Potion |
-| 17:31 | **YerlyDiSar45**: Ride-A-Pet Potion, Milk Choccybunny ×17 | **canadiana_5491**: Dango Penguins |
-| 17:31 | **cya_adoptmechallange**: Ride-A-Pet Potion ×8 | **itskayeeee**: Fallow Deer (R) |
-| 17:31 | **Muchnoe228**: Tilcayo (NFR), Jester Dragon (NR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **4ever_Lilz**: Arctic Reindeer (FR) |
-| 17:31 | **polzovatel28**: Jester Dragon (FR) | **Eva_love040**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion |
-| 17:31 | **chapa4ka579**: Summer Walrus ×8 | **lizzieluvvs**: Fly-A-Pet Potion |
-| 17:31 | **ShadowMoonPCAcc**: Frost Dragon (FR), Strawberry Tortle, Shark Puppy, Robot (F) | **sigmaizzmailovvvv2**: Parrot (NFR) |
-| 17:31 | **xMateoX2009XproX**: Parrot (FR) | **dearlyhenry**: Crow (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×4 |
+| 17:41 | **krytoutwix**: Frostbite Bear and Cub Animated Sticker, Mighty Haetyphoon Animated Sticker | **xXitzsavi912xX**: Ride-A-Pet Potion |
+| 17:41 | **sanihka42**: Crystal Egg ×18 | **Potato124398**: Ride-A-Pet Potion |
+| 17:41 | **26_Christos**: Turtle (NFR), Fairy Bat Dragon (R) | **Luna_2010140**: Hedgehog (FR) |
+| 17:41 | **cuthbertbean**: Ring-Tailed Lemur (MFR), Happy Clam (MFR) | **JakesomeNoize10**: Lion (MFR) |
+| 17:41 | **awrarii**: Fallow Deer (NFR), Shark Puppy (NFR), Owlbear (NFR), 2022 Birthday Cake | **nvrcured**: Chocolate Chip Bat Dragon (NFR) |
+| 17:41 | **josefinelove999**: Ride-A-Pet Potion ×5, Wren (M), Happy Duckling (MR) | **pwettibunnii**: English Sheepdog (MFR) |
+| 17:41 | **Safari_Slushie**: Turtle (FR) | **Deresefgb**: Strawberry Hatchlings (FR) ×3, Ride-A-Pet Potion |
+| 17:41 | **llioed30**: Angelic Mistletroll (N) ×5 | **adoptmejourney83**: Ride-A-Pet Potion |
+| 17:41 | **LUCAROBLOX83890**: Sheeeeep (R) | **pwettibunnii**:  |
+| 17:41 | **EkinArda_26557**: Turtle (NFR), Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR), Cabbit (FR), Yule Log Dog (MFR), Fairy Bat Dragon (FR), 2022 Birthday Cake, Drake (MFR), Slug (MFR), Red Fox (MFR) | **3SLYOUSSEF**: Frost Dragon (FR) |
+| 17:41 | **Looey20072**: Chicken (FR) | **sleepy_s0ren**: Ride-A-Pet Potion |
+| 17:41 | **kingfromswedenbab**: Blue Ringed Octopus (R), Hooray | **Zuminkikiki**: Ride-A-Pet Potion |
+| 17:41 | **Cristoferpro73739**: Tilcayo (R) ×2, Tilcayo | **adoptmetrades2626**: 2022 Birthday Cupcake Shoes |
+| 17:41 | **awhxxemxly**: 2D Box, Admin Abuse Box | **rawanstarli2**: Retired Egg ×6 |
+| 17:41 | **Onlykaij_junior123**: Gemstone Egg ×2 | **leonardit2**: Lebkuchilla |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
