@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 11:01 UTC by the scrape workflow._
+_Updated 2026-12-31 11:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 11:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 71,049 | 2026-12-31T11:01 |
-| elve | 51 | 104,314 | 2026-12-31T11:01 |
+| amvgg | 51 | 71,351 | 2026-12-31T11:11 |
+| elve | 51 | 104,985 | 2026-12-31T11:11 |
 
-## AMVGG completed trades: 255,531 total
+## AMVGG completed trades: 255,547 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 1,904 |
+| 2026-12-31 | 1,920 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 11:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:01 | **Nezuko_tojiru**: Halo | **archie_290**: Panda (MFR), Tiny Wings, Ice Cream Cone Hat |
-| 11:01 | **yhell_08**: Crystal Egg ×18 | **Laktozik1**: Ride-A-Pet Potion |
-| 11:01 | **widagda88**: Pet Handler Pro Certificate, Reindeer Dragon ×2 | **C00KIE_0w0**: Ride-A-Pet Potion ×2 |
-| 11:01 | **sofik_limonchik**: Ride-A-Pet Potion | **ilove_Mikha9**: Angelic Mistletroll ×18 |
-| 11:01 | **Venochka08**: Ankylosaurus | **BarrettVintage**: Retired Egg ×14 |
-| 11:01 | **vmpiahs**: Fleur De Ice (MFR), Snow Owl (NFR), Pom Pom Lemming (M), Snowy Bear (M) | **PinkCow_018**: Ghost Dog (M) |
-| 11:01 | **tarrace_house**: Rubber Ducky Box ×18 | **sofik_limonchik**: Ride-A-Pet Potion |
-| 11:01 | **robloxblack_off**: 2D Kitty | **sophiesteps**: Ride-A-Pet Potion |
-| 11:01 | **ll5AZ**: Possum (M), Beluga Whale (M), Dolphin | **u1zn07w**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 11:01 | **Andres_agent**: Fly-A-Pet Potion | **llioed30**: Hooray ×8 |
-| 11:01 | **PolinaCt25**: King Penguin (FR), Kiwi Kiwi | **Izack_575**: Ride-A-Pet Potion |
-| 11:01 | **TinyBunnyhere**: Cheetah (R), Ride-A-Pet Potion ×2, Ice Queen Mega Neon Paint, Blue Boohoo Mega Neon Paint | **blue_kitten108**: Dragonfruit Fox (N) |
-| 11:01 | **xXxLunightxXx**: Sakura Spirit (FR), Wyvern (MFR), Arctic Dusk Dragon, Yellow Butterfly (N) | **wsxzzq0**: Crocodile |
-| 11:01 | **CalixsAltgaming**: Puffer Fish (MR), Arctic Dusk Dragon (NFR) | **Jvhfhhgjnvjhgj**: Mermicorn |
-| 11:01 | **Edgadrder**: Jester Dragon (NFR), Angelic Mistletroll (NR), Angelic Mistletroll (M), Ride-A-Pet Potion ×7 | **olivka112254**: Fairy Bat Dragon (FR) |
+| 11:11 | **Azamiscrt**: Angelic Mistletroll (N) ×6 | **dtOvsq**: Ride-A-Pet Potion |
+| 11:11 | **XxrenolovexX1**: Brown Springer Spaniel, Black Springer Spaniel, Water Rabbit ×2, Binturong ×4, Snowball Pet, Chipmunk, Red Squirrel ×3, Golden Jaguar ×2 | **Elmasinsano_392**: Puffer Fish (N) ×2 |
+| 11:11 | **luvliehanni**: Angelic Mistletroll (N) ×4 | **c3yan_n**: Ride-A-Pet Potion |
+| 11:11 | **megaalphalizar**: Strawberry Hatchlings (FR), Aurora Fox, Snow Owl (NR), Bee (MFR), Mahi Mahi (MFR), Kappakid (NR), Snorgle (MFR), Waffle Wyrm (M), Abyssinian Cat (M), Toucan (NR), Nautilus (FR), Milk Choccybunny (MR) | **BatalaPlaysTM**: Fairy Bat Dragon (FR) |
+| 11:11 | **luvliehanni**: Angelic Mistletroll (N) ×8 | **c3yan_n**: Fly-A-Pet Potion |
+| 11:06 | **jagarelsa2007**: Clementine Owl, Lebkuchilla | **kitty_303303303**: Ride-A-Pet Potion |
+| 11:06 | **zayyeene**: Chocolate Chip Bat Dragon (NFR), Christmas Pudding Pup (MFR) | **samir123445457**: Candicorn (MFR) |
+| 11:06 | **xXxLunightxXx**: Ride-A-Pet Potion ×5 | **isabella68078**: Ring-Tailed Lemur |
+| 11:06 | **tyviull**: Swan (R) | **Shamie_cool12**: Pet Handler Pro Certificate |
+| 11:06 | **hs3231**: Strawberry Hatchlings (R) | **RaiciaVenita**: Fly-A-Pet Potion ×4 |
+| 11:06 | **MirzaNihBosz**: Cabbit (FR) | **RaiciaVenita**: Aurelicorn ×4 |
+| 11:06 | **Sofia0001d**: Husky (NR), Pain au Chat (M) | **P3tr1c00R**: Frost Unicorn (FR) |
+| 11:06 | **PolinaCt25**: Moonbeam Peacock (FR) | **Melki_kite**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
+| 11:06 | **moop1234321**: Aurelicorn ×2, Fly-A-Pet Potion, Ride-A-Pet Potion | **saturnestee**: Fairy Bat Dragon (R) |
+| 11:06 | **hhhauntedddd**: Werewolf (R) | **grijfe8r**: Pupcake (MFR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
