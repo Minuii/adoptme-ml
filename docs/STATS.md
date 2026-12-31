@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 06:11 UTC by the scrape workflow._
+_Updated 2026-12-31 06:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 06:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 62,391 | 2026-12-31T06:11 |
-| elve | 51 | 91,441 | 2026-12-31T06:10 |
+| amvgg | 51 | 62,548 | 2026-12-31T06:16 |
+| elve | 51 | 91,473 | 2026-12-31T06:16 |
 
-## AMVGG completed trades: 254,734 total
+## AMVGG completed trades: 254,735 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 1,107 |
+| 2026-12-31 | 1,108 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,6 +39,7 @@ _Updated 2026-12-31 06:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:16 | **wjredmind**: Unicorn ×3, Cake Friend, Pupcake, Blue Ringed Octopus, Snowball Pet, Panda, Tuxedo Cat, Scarebear (R), Maneki-Neko, Jester Dragon ×2, Ice Wolf, Toasty Red Panda, King Bee, Kitsune (R), Vanilla Penguin (R) | **dreamingxmaddiee**: Kangaroo |
 | 06:11 | **Headless_143**: Halloween Evil Dachshund (N) | **Yamajyjopyvazelinov1**: Ride-A-Pet Potion |
 | 06:11 | **rabbit0910114**: Aurelicorn | **ykardYT**: Ride-A-Pet Potion ×9 |
 | 06:11 | **eum999**: Ride-A-Pet Potion | **Azamiscrt**: Angelic Mistletroll (N) ×5 |
@@ -53,7 +54,6 @@ _Updated 2026-12-31 06:11 UTC by the scrape workflow._
 | 06:11 | **Kiana_3o**: Harp Seal (MFR), Unicorn Horn, Spring Bunny Hood | **XxSantixXxDJA**: Mini Pig (FR) |
 | 06:11 | **xoxsasha0**: Ride-A-Pet Potion | **puppytailsz**: Halloween White Skeleton Dog (N) |
 | 06:11 | **poordiors**: S'mores Raccoon (M) | **Rayacutiefamily**: French Bulldog (M) |
-| 06:11 | **rakahanzi221**: Halo | **vivvlly**: Strawberry Hatchlings (NFR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
