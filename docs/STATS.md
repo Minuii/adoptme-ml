@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 10:31 UTC by the scrape workflow._
+_Updated 2026-12-31 10:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 10:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 70,112 | 2026-12-31T10:31 |
-| elve | 51 | 102,806 | 2026-12-31T10:31 |
+| amvgg | 51 | 70,391 | 2026-12-31T10:41 |
+| elve | 51 | 103,473 | 2026-12-31T10:40 |
 
-## AMVGG completed trades: 255,436 total
+## AMVGG completed trades: 255,465 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 1,809 |
+| 2026-12-31 | 1,838 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 10:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:31 | **Miqaima_3**: Frostbite Cub (M) | **cuitlah12**: Penguin (MFR), Chameleon (NR) |
-| 10:31 | **OBVHAILE**: Spring Bunny Hood | **acc3m_400**: Dango Penguins, Ghostly Cat (M) |
-| 10:31 | **Lun_lynca**: Burger Bear (NR), Cattuccino (N), Cattuccino ×3 | **Laktozik1**: Catte (NR) |
-| 10:31 | **bestfriend373737**: Matcha Cat (NR), Moose Calf (NR), Ride-A-Pet Potion ×3, Field Mouse | **xMilliexKitty**: Winged Tiger (NFR) |
-| 10:31 | **BerryClownSoda**: Cotton Candy Hat | **babykosikulot1122**: Nautilus |
-| 10:31 | **jagarelsa2007**: Ash Zebra, Snowman ×2, Wolf, Stegosaurus, Triceratops, Chick ×2, Robin, Borhyaena Gigantica (N), Monkey ×2, Merhorse | **hqapui**: Fly-A-Pet Potion |
-| 10:31 | **eIIa_2908**: Strawberry Hatchlings | **adriana01222**: Ride-A-Pet Potion ×2, Spring Bunny Hood |
-| 10:31 | **musiicals**: Gumball Caterpillar (N), Little Lamb (N), Gold Mahi Mahi, Grinmoire ×2, Mr. Whiskerpips, Onza (N), Orca ×2 | **Tuuu_Madreee2**: Ride-A-Pet Potion |
-| 10:31 | **Fonseca_235**: Latte Kitsune (NR) | **LoveWatermelon_YT**: Aurelicorn |
-| 10:31 | **KFCBIRD_5**: Pine Marten (MR) | **Luna_Loud096**: Ride-A-Pet Potion ×5 |
-| 10:31 | **HahaTigrica**: Cupid Dragon (FR) | **Tuuu_Madreee2**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 |
-| 10:31 | **ksenua1213_ro**: Kangaroo (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **jagarelsa2007**: Candyfloss Chick (FR) |
-| 10:31 | **justacute_girl26**: Crystal Egg ×18 | **gnab97cb**: Ride-A-Pet Potion |
-| 10:31 | **CloudAMs**: Reindeer Dragon ×16 | **Pixamere7**: Ride-A-Pet Potion |
-| 10:31 | **jagarelsa2007**: Ice Cube (M), Ocelot (M) | **Luna_Loud096**: Ride-A-Pet Potion ×2 |
+| 10:41 | **fefepandapro**: Sushi Penguin (MFR), Chocolate Dutch Guinea Pig (M), Amami Rabbit (MR) | **Tal_Kazman**: Christmas Pudding Pup (MFR) |
+| 10:41 | **Xxsunflower_watherxX**: Wyvern (NF) | **nikibarbsqueen102**: Fly-A-Pet Potion |
+| 10:41 | **RA6GAMER**: Rose Dragon (FR), Ride-A-Pet Potion ×4, Pig | **2_1112210**: Candicorn (FR) |
+| 10:41 | **me1ody_13**: Halo, Tiny Wings | **ItzLuxic**: Elephant (NFR), Fly-A-Pet Potion |
+| 10:41 | **DeWoChKa_2282280**: Dalmatian (FR), Strawberry Hatchlings (FR), Ride-A-Pet Potion ×7 | **jebh82ok**: Hedgehog (FR) |
+| 10:41 | **foovva**: Kangaroo (FR) | **PRODAZA_STARPETS**: Frost Fury (FR) ×2, Lion Cub (FR) |
+| 10:41 | **ninx_482**: 2022 Birthday Cake, Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×3, Alley Cat, Catte (N) | **FrontalSphere85**: Cow (FR) |
+| 10:41 | **ugl4st3phan**: Villain Gibbon, Frostbite Cub, Count Slothula, Frog, Ghost Chick | **herisqoit**: Fly-A-Pet Potion |
+| 10:41 | **1234567890ami02**: Many Mackerel, Fly-A-Pet Potion ×2, Unicorn Backpack, Gorilla (M), Monkey (NR), Sloth (NFR), Bison (M), Toxic Kaijunior (N), Dilophosaurus (N), Poodle (M), Pilot Gull (M) ×2, Glyptodon Ducky (N), Black-Footed Ferret (N), Stygian Owl (M), Poodle (N), Pomeranian (N) | **Dinkarrt**: Pig (FR) |
+| 10:41 | **Amvggaltaccount_9**: Werewolf (NFR), Ride-A-Pet Potion ×3 | **SyndromGG**: Jester Dragon (NFR), Werewolf (FR), Phantom Dragon (FR) |
+| 10:41 | **Nastyadzun**: Pom Pom Lemming (M) ×2 | **jiigu0**: Ride-A-Pet Potion |
+| 10:41 | **DRZeBRol**: Chocolate Chip Bat Dragon (FR), Copycat, Ride-A-Pet Potion | **acc3m_400**: Strawberry Shortcake Bat Dragon (FR) |
+| 10:41 | **PolinaCt25**: Ginger Cat (NFR) | **svetap112233**: Ride-A-Pet Potion |
+| 10:41 | **Ayuni_sofea16**: Unicorn Horn, Tiny Wings, Burger Boots | **Xyzxelle**: 2022 Birthday Party Hat, 2022 Birthday Party Horn |
+| 10:41 | **samir123445457**: Candicorn ×2, Candicorn (R) ×2 | **Fracti0us**: Hedgehog (FR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
