@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 17:56 UTC by the scrape workflow._
+_Updated 2026-12-31 18:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 17:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 84,438 | 2026-12-31T17:56 |
-| elve | 51 | 123,141 | 2026-12-31T17:55 |
+| amvgg | 51 | 84,601 | 2026-12-31T18:01 |
+| elve | 51 | 123,210 | 2026-12-31T18:01 |
 
-## AMVGG completed trades: 257,009 total
+## AMVGG completed trades: 257,028 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 3,382 |
+| 2026-12-31 | 3,401 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 17:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:56 | **Xv_re**: Owl (NFR), Rainbow Maker, 2022 Birthday Party Hat, Aurelicorn ×2 | **shatasha31**: Balloon Unicorn (FR) ×2, Unicorn Horn ×3, Giant Panda (FR) |
-| 17:56 | **RukkaaStore**: Jester Dragon (NFR) | **IMAO_Kiy23ALT**: Pet Handler Pro Certificate ×5, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Royal Palace Spaniel (NR) |
-| 17:56 | **anutik_awesome**: Blue Cat Ear Headphones, Black Panther | **hiscutesy**: Fly-A-Pet Potion |
-| 17:56 | **lona262**: Fly-A-Pet Potion | **silly_goose12197**: Pet Handler Pro Certificate |
-| 17:56 | **Rayacutiefamily**: Aurelicorn, Aurelicorn (R), Strawberry Hatchlings ×3 | **Alycialolpop1**: Cabbit (FR) |
-| 17:56 | **dianadonatlove**: Snow Owl, Albino Bat | **Alycialolpop1**: Ride-A-Pet Potion |
-| 17:56 | **me1ody_13**: Pet Handler Pro Certificate, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×6 | **camryeeno**: Tiny Wings |
-| 17:56 | **4ssure**: Chocolate Dutch Guinea Pig (M) | **Alycialolpop1**: Fairy Bat Dragon (FR) |
-| 17:56 | **hxcrtw1**: Fly-A-Pet Potion ×2, Butter Knife | **L3XXIIQN**: Ginger Cat (M), Onza (M), Boohoo (M), Black-Footed Ferret (M) |
-| 17:56 | **anutik_awesome**: 2022 Birthday Party Hat | **urfav_saiko**: Tiny Wings, Toaster Hat, Respectful Mustache, Pink Cat Ear Headphones |
-| 17:56 | **sought_aft3r**: Owl (MFR), Crow (NFR), Owlbear (MFR) | **zZ_Zsteven**: Bat Dragon (NFR) |
-| 17:56 | **piSANKAAAAA**: Ride-A-Pet Potion ×5 | **W0rthLess97**: Sheeeeep |
-| 17:56 | **Emidance14**: Spider Gift, Kelp Raider Box ×2, Rubber Ducky Box ×15 | **j2941s**: Ride-A-Pet Potion |
-| 17:56 | **TrapitaAlexa**: Shadow Dragon (FR), Nautilus (MFR), Fly-A-Pet Potion | **cooldamjan5555**: Giraffe (FR), Fallow Deer (MFR), 2022 Birthday Cake, Dodo (MFR), Christmas Egg, Giant Anteater, Shark Puppy |
-| 17:51 | **0ri3lpretties**: Chihuahua | **CintaraCindyMAIN**: Bauble Buddies |
+| 18:01 | **karamelka486**: Aurelicorn (NR), Panda (MFR), Lebkuchilla (M), 2022 Birthday Party Horn, Ride-A-Pet Potion | **Jellybean07122**: Fallow Deer (MFR) |
+| 18:01 | **10_10fing**: Fairy Bat Dragon (MFR) | **pupsoflove**: Silverback Gorilla (MFR) ×3 |
+| 18:01 | **sparklepepper5**: Binturong (MFR) | **Jellybean07122**: Kitsune (MFR) |
+| 18:01 | **daran_waren**: Turtle (FR) | **Adrey0170**: Unicorn Horn |
+| 18:01 | **lola12346710ur**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 | **SupremeMel28**: Pig (FR) |
+| 18:01 | **caxarok_matilda**: Ride-A-Pet Potion ×18 | **LalayS2z**: Kangaroo |
+| 18:01 | **xStrawberrieys**: Leopard Cat (NR) | **lilzz_bellex**: Ghost Wolf (M), Galapagos Sea Lion (M) |
+| 18:01 | **killerman_xd1**: Snowy Cookie ×15 | **Mira_6113**: Chocolate Dutch Guinea Pig |
+| 18:01 | **flora_Love8**: Monkey King (FR) | **NURSAUKZ**: Fairy Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 18:01 | **oh_eql**: Kiwi Kiwi ×2, Halloween Golden Mummy Cat, Corgi (N) | **pinkytedslovie**: Ride-A-Pet Potion |
+| 18:01 | **tosha0410**: Werewolf (FR) | **Kakasha14565**: Aurelicorn (FR) |
+| 18:01 | **luvyerh**: Pig (R), Ride-A-Pet Potion | **1fruitsicaIs**: Pig (FR) |
+| 18:01 | **GavinK908**: Ride-A-Pet Potion | **summerdounut123**: Island Tarsier (M) |
+| 18:01 | **ellah_foxy**: Frost Fury (MFR) | **LikkiiiOF**: Arctic Dusk Dragon (MFR), Penguin (NR) |
+| 18:01 | **sunny_kate8**: Snowy Walrus (M) ×2 | **Psycho_cvts**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
