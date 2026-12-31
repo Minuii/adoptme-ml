@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 04:56 UTC by the scrape workflow._
+_Updated 2026-12-31 05:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 04:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 59,965 | 2026-12-31T04:56 |
-| elve | 51 | 87,863 | 2026-12-31T04:55 |
+| amvgg | 51 | 60,116 | 2026-12-31T05:01 |
+| elve | 51 | 87,902 | 2026-12-31T05:01 |
 
-## AMVGG completed trades: 254,538 total
+## AMVGG completed trades: 254,547 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 911 |
+| 2026-12-31 | 920 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 04:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:01 | **itsGabriel_lucky682**: Snowy Cookie ×18 | **JuJu200LoL10**: Ride-A-Pet Potion |
+| 05:01 | **Ayuni_sofea16**: Respectful Mustache | **13kdiino**: Ride-A-Pet Potion |
+| 05:01 | **Azamiscrt**: Spring Bunny Hood | **KHIZXA21**: Ride-A-Pet Potion ×4 |
+| 05:01 | **kinjt5**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion, Snowball Pet (R), Head Chef, Propeller Hat, Spring Bunny Hood | **hachiware_id**: Mini Pig (FR) |
+| 05:01 | **widagda88**: Reindeer Dragon ×14 | **JuJu200LoL10**: Ride-A-Pet Potion |
+| 05:01 | **ljwempire777**: Spring Bunny Feet | **02_iiiSofi**: Pink Heart Glasses |
+| 05:01 | **L_person21**: Evil Unicorn (FR), Pet Handler Pro Certificate | **Marsianka_karakum**: Candyfloss Chick (R), Jungle Egg, Pig (R), Ride-A-Pet Potion ×3 |
+| 05:01 | **Azamiscrt**: Angelic Mistletroll (N) ×7 | **Alexistee1**: Fly-A-Pet Potion |
+| 05:01 | **JellaBean13**: Jellyfish (R) | **wavehrt**: Goat (R), Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Ladybug |
 | 04:56 | **Shhdhehdneirjndnd**: Parrot (NR) | **panchovilla326**: Orchid Butterfly (NFR), Albino Monkey (NFR), Diamond Butterfly, Elephant (R), Ride-A-Pet Potion |
 | 04:56 | **Lil1chka1**: Candicorn, Turkey (NR), Glass Snowboard, Christmas Pudding Pup, Spring Bunny Nose, Llama (FR), Fly-A-Pet Potion ×2, Pet Handler Pro Certificate, Ride-A-Pet Potion ×3, Lebkuchilla, Golden Bone, Bready Necklace | **closethedoorbruh**: Chocolate Dutch Guinea Pig (M), Kangaroo (FR), Sea Turtle (M) |
 | 04:56 | **C00KIE_0w0**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **claudia_cuiti**: Strawberry Hatchlings (R) |
 | 04:56 | **ArmaniPlays34**: Ride-A-Pet Potion | **wtsXJulzZzX**: Firefly |
 | 04:56 | **wkittenm**: Crystal Egg ×18 | **whoopabtc2**: Ride-A-Pet Potion |
 | 04:56 | **Loveladynior**: Siamese Cat (FR) | **shindti**: Spring Bunny Hood, Spring Bunny Feet, Pig (NFR), Tutu |
-| 04:56 | **ii_xcupid**: Diamond Butterfly (R), Frost Fury (FR) | **CuentaFake_84**: Strawberry Hatchlings (NFR) |
-| 04:51 | **Yum_11p**: Cryptid (FR), Candicorn (R) | **evilcatsgomeow**: Strawberry Shortcake Bat Dragon (NFR) |
-| 04:51 | **crimsonggs**: Frost Fury (FR), Kangaroo (FR) | **flower_1851**: Turtle (FR) |
-| 04:51 | **tisha_sally**: Aurelicorn, Dango Penguins (N) | **0nionkitty**: Grim Dragon (FR), Ride-A-Pet Potion |
-| 04:51 | **MyWorldBloxGamer**: Ride-A-Pet Potion ×4, Pet Handler Pro Certificate | **34Kotenok9**: Tuxedo Cat (NFR) |
-| 04:51 | **killerman_xd1**: Reindeer Dragon ×15 | **CookieCrumbs1919**: Ride-A-Pet Potion |
-| 04:51 | **killerman_xd1**: Snowy Cookie ×15 | **ps99paradise4**: Ride-A-Pet Potion |
-| 04:51 | **Xronnie_radkeX**: Ride-A-Pet Potion, Reindeer Dragon ×17 | **serspect**: Reindeer Dragon (M) |
-| 04:51 | **dawg1723**: Diamond Butterfly (NFR), Mini Pig (NFR), Fairy Bat Dragon (NFR), Ice Cream Cone Hat | **jeffgamerbonito**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
