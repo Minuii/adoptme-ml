@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 21:41 UTC by the scrape workflow._
+_Updated 2026-12-31 21:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 21:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 91,287 | 2026-12-31T21:41 |
-| elve | 51 | 132,961 | 2026-12-31T21:40 |
+| amvgg | 51 | 91,427 | 2026-12-31T21:45 |
+| elve | 51 | 133,013 | 2026-12-31T21:46 |
 
-## AMVGG completed trades: 257,811 total
+## AMVGG completed trades: 257,812 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 4,184 |
+| 2026-12-31 | 4,185 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,6 +39,7 @@ _Updated 2026-12-31 21:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 21:45 | **Geely_emgrand8**: Frost Dragon (FR) ×5 | **lakrift**: Balloon Unicorn (FR) ×8, Cryptid (FR) |
 | 21:36 | **bunnyparcel**: Ride-A-Pet Potion | **Beast_NIGHT50**: Crystal Egg ×18 |
 | 21:36 | **lili270811**: Unicorn Horn, Tiny Wings, Propeller Hat | **TinyBunnyhere**: Shark Puppy (NFR), Ride-A-Pet Potion ×2 |
 | 21:36 | **abbyissocool_lol**: Crystal Egg ×5 | **natikajsand**: Ostrich |
@@ -53,7 +54,6 @@ _Updated 2026-12-31 21:41 UTC by the scrape workflow._
 | 21:36 | **WillowpillowpiggyWL**: Siamese Cat (MFR), Pet Handler Pro Certificate | **22veils**: Tortoiseshell Guinea Pig (MFR) |
 | 21:36 | **Hubxciak**: Dango Penguins (MFR), Flamingo (FR) | **Trashgum8**: Ram (MFR), Puffer Fish (MFR) |
 | 21:36 | **Vip47159**: Pig (R), Strawberry Hatchlings (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×5 | **Angel_darks0**: Turtle (FR) |
-| 21:36 | **pwlushyyzz**: Candyfloss Chick (NFR), Strawberry Shortcake Bat Dragon (FR), Siamese Cat, Turtle (FR) ×2, Winged Tiger (R) | **cutesypawwsduh**: Owl (FR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
