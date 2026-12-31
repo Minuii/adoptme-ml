@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 13:41 UTC by the scrape workflow._
+_Updated 2026-12-31 13:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 13:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 76,185 | 2026-12-31T13:41 |
-| elve | 51 | 111,799 | 2026-12-31T13:40 |
+| amvgg | 51 | 76,321 | 2026-12-31T13:45 |
+| elve | 51 | 111,839 | 2026-12-31T13:46 |
 
-## AMVGG completed trades: 256,046 total
+## AMVGG completed trades: 256,070 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 2,419 |
+| 2026-12-31 | 2,443 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 13:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:41 | **REMIYASA**: Owlbear (NFR), Candicorn (FR), Majestic Pony (R) | **CallMehMigz**: Cow (FR) |
-| 13:41 | **Navilolp**: Goldhorn | **Laktozik1**: Ride-A-Pet Potion |
-| 13:41 | **ZD_Dabest**: Flash Weasel | **AlinaAW16**: Ride-A-Pet Potion ×2 |
-| 13:41 | **AXAXAXAXAXAXAAXAXXA5**: Chocolate Dutch Guinea Pig (N), Leopard Cat (MR) | **micca_0996**: Ride-A-Pet Potion ×12 |
-| 13:41 | **xxxmystical_vibezxxx**: Ride-A-Pet Potion | **doluvie**: Hooray ×5 |
-| 13:41 | **AXAXAXAXAXAXAAXAXXA5**: Fly-A-Pet Potion ×8 | **roykingoftheworld**: Shark Puppy (FR) |
-| 13:41 | **ButterIsVeryChewy**: Harp Seal (N) ×2 | **Siggma794**: Fallow Deer (FR) |
-| 13:41 | **frankiex804**: Reindeer Dragon ×16 | **Nastya_21Y**: Ride-A-Pet Potion |
-| 13:41 | **undetected_shade**: Baku ×2 | **Over1_thdtopskzstan**: Ride-A-Pet Potion |
-| 13:36 | **9fr4356**: Crow (FR), Evil Unicorn (FR), Hedgehog (FR), Fly-A-Pet Potion | **beatsvic**: Chocolate Chip Bat Dragon (MFR) |
-| 13:36 | **Nastya_21Y**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **ii_gohan123**: Strawberry Hatchlings |
-| 13:36 | **psykotikxx_x**: Dire Wolf (NFR), Dire Wolf (N), Ribbon Seal (N), Christmas Spirit (R) | **Hasiiiiiiiiiiiii**: Happy Duckling (N) |
-| 13:36 | **Mia_dragon11**: Shark Puppy, Fly-A-Pet Potion, Siamese Cat, Aurelicorn, Ride-A-Pet Potion ×2 | **Thebossoflaughter**: Hare (MR) |
-| 13:36 | **preppygirlyalt12**: Snowy Fox ×2, Snowshoe Hare ×6 | **aminat_0934**: Halloween White Skeleton Dog (N) |
-| 13:36 | **Tobythedragon2022**: Sugar Glider (MFR) | **1bleedsparkles**: Siamese Cat (M), Cabbit (R), Dalmatian (FR), Tiny Wings, Rain Cloud Hat, 2022 Birthday Cake, Moon Rabbit (M), Pancake Stack |
+| 13:45 | **zxl3aq**: Flaming Fox | **LillySilly_Yy**: Tree Kangaroo |
+| 13:45 | **codasty15**: Lebkuchilla, Paint Sealer | **UnicornKitycorns**: Ride-A-Pet Potion |
+| 13:45 | **austin_1230003**: Lebkuchilla (M), Arctic Fox (FR), Sea Slug, Tortoiseshell Guinea Pig, Aurelicorn ×3, 2022 Birthday Cake, Fly-A-Pet Potion, Ride-A-Pet Potion | **crytpfinalboss**: Evil Unicorn (FR) |
+| 13:45 | **Fayba42123**: Fairy Bat Dragon (FR) | **dinosaursrawr39**: Strawberry Hatchlings (R), Munchkin Cat, Ride-A-Pet Potion ×2, Frozen Penguin, Red Panda, Tiny Whiskerpips, Beaver (N), Bunny (N) ×2, Cattuccino, Gummy Guana (N), Happy Duckling, Thunderfisher (N), Birthday Butterfly 2023, Puma (N), Snow Cat (N) |
+| 13:45 | **ThisIsntMyAcc9**: Fly-A-Pet Potion | **Ellie_maple**: Pancake Stack |
+| 13:45 | **JakesomeNoize10**: Binturong (MFR), Burger Bear (M) | **angelicvpuppii**: Unicorn Horn |
+| 13:45 | **Azamiscrt**: Angelic Mistletroll (N) ×6 | **Nastya_21Y**: Ride-A-Pet Potion |
+| 13:45 | **reavessz**: Ride-A-Pet Potion | **klpxsbek**: Chocolate Dutch Guinea Pig |
+| 13:45 | **Lolaa_chn**: Puffer Fish (MFR), Fly-A-Pet Potion | **obwpluusha**: Candyfloss Chick (FR) |
+| 13:45 | **iisunflower_sunyy**: Mouse (M) | **P00RT0R1CHINADOPT_ME**: Retired Egg ×14 |
+| 13:45 | **PatrickPatrickStarSt**: Ride-A-Pet Potion ×2 | **cutielavv**: Fly-A-Pet Potion |
+| 13:45 | **tulipa100000**: Ride-A-Pet Potion ×2, Snowshoe Hare | **sofiapopup**: Fly-A-Pet Potion |
+| 13:45 | **sugardollzs**: Crystal Egg ×18 | **mineko0i**: Ride-A-Pet Potion |
+| 13:45 | **Rac0dy**: Pain au Chat (M) | **Jinsoo3570**: Spring Bunny Hood |
+| 13:45 | **Khadiheart**: Ride-A-Pet Potion | **empty09898**: Mochi Meow ×8 |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
