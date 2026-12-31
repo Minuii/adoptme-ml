@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 09:31 UTC by the scrape workflow._
+_Updated 2026-12-31 09:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 09:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 68,671 | 2026-12-31T09:31 |
-| elve | 51 | 100,804 | 2026-12-31T09:31 |
+| amvgg | 51 | 68,969 | 2026-12-31T09:41 |
+| elve | 51 | 101,499 | 2026-12-31T09:40 |
 
-## AMVGG completed trades: 255,279 total
+## AMVGG completed trades: 255,310 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 1,652 |
+| 2026-12-31 | 1,683 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 09:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:31 | **trythisrye8**: Frost Dragon (NFR), Turtle (R), Strawberry Shortcake Bow | **pinkbear11133**: Hot Doggo (NFR), Cryptid (FR), Strawberry Shortcake Bat Dragon (NFR), Arctic Reindeer (NFR), Candyfloss Chick (NFR) |
-| 09:31 | **00099hh1**: Cow (FR) | **flower_1851**: Kangaroo (FR), Shark Puppy (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
-| 09:31 | **menjivarm**: Sugar Glider (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **sos666653**: Cow (FR) |
-| 09:31 | **roykingoftheworld**: Chocolate Chip Bat Dragon (FR) | **hunterwarrior378**: Aurelicorn ×4, Fly-A-Pet Potion ×2 |
-| 09:31 | **littledevilheyu**: Bunny Swirl (NFR), Ezo Flying Squirrel (M), Samoyed (M) ×2, Snowshoe Hare (M) ×2, Ghost (NR), Ghost (N) ×3, Hooray Pink Mega Neon Paint, Samoyed (N) ×2 | **cgfsghj**: Shark Puppy |
-| 09:31 | **BuBLik_plaNeT21**: Chihuahua, Retired Egg ×2 | **Crimin_ale1**: Chihuahua |
-| 09:31 | **Neroushi**: Crystal Egg ×18 | **scaras_wifee**: Ride-A-Pet Potion |
-| 09:31 | **jeangot19**: Crystal Egg ×18 | **scaras_wifee**: Ride-A-Pet Potion |
-| 09:31 | **TheBoyFuneral**: Cabbit (FR), Hare (MFR), Ride-A-Pet Potion ×12, Fly-A-Pet Potion | **keiy_rblx**: Haetae (FR) |
-| 09:31 | **LilyCandyVortex**: Reindeer Dragon ×18 | **kajaterezka**: Ride-A-Pet Potion |
-| 09:31 | **xiomara06279**: Shark Puppy (R) | **iamnoonetobehere**: Fly-A-Pet Potion ×7 |
-| 09:31 | **Himimeko**: Ride-A-Pet Potion ×10 | **xiomara06279**: Tortoiseshell Guinea Pig |
-| 09:31 | **gabsotuff**: Rainbow Maker | **leonyechan00**: Bush Elephant (NR), Undead Jousting Horse (R), Tortuga de la Isla (R) |
-| 09:31 | **leonyechan00**: Strawberry Hatchlings (N), Jousting Horse | **qvsxia**: Sugar Glider (FR) |
-| 09:31 | **mia123alic**: Gemstone Egg | **nothingtossbd367**: Snowy Cookie ×5 |
+| 09:41 | **Angelika_13V**: Arctic Fox (FR), Strawberry Hatchlings (FR), Frost Fury (FR) ×2, Arctic Dusk Dragon (R), Frost Phoenix (FR), Ride-A-Pet Potion | **Aminapro111222**: Kangaroo (NFR) |
+| 09:41 | **Azamiscrt**: Angelic Mistletroll (N) ×6 | **At_lucy**: Ride-A-Pet Potion |
+| 09:41 | **guko134567**: Crystal Egg ×18 | **amvggcomtrad**: Ride-A-Pet Potion |
+| 09:41 | **mia123alic**: Gemstone Egg | **nuixvk**: Snowy Cookie (N) |
+| 09:41 | **Blinxn0**: Cow (FR), Strawberry Hatchlings (NFR), Kangaroo (FR), Snowshoe Hare (M), Ride-A-Pet Potion | **XkxenxX**: Peppermint Penguin (NFR) |
+| 09:41 | **rbxnastyw**: Mini Pig, Crocodile (FR), Shark (NFR), Easter 2020 Egg, Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×2 | **annlunika2012**: Cow (FR), Turtle (FR), Flamingo, Ride-A-Pet Potion |
+| 09:41 | **Jansel1500**: Fly-A-Pet Potion, Rhino (R), Ezo Flying Squirrel ×3, Ezo Flying Squirrel (R) | **tapochek_Instasamki**: Tuxedo Cat (N) |
+| 09:41 | **pxrczl**: 2022 Birthday Confetti Cannon | **hijodefrutaXdd9**: Aurelicorn, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 09:41 | **pxrczl**: 2022 Birthday Party Horn | **hijodefrutaXdd9**: Aurelicorn, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 09:41 | **roykingoftheworld**: Kangaroo (MFR) | **Kozinak_k**: Aurelicorn ×9 |
+| 09:41 | **Mariafleurdeliza**: Ride-A-Pet Potion ×5 | **ammera2330**: Copycat (R) |
+| 09:41 | **AMINO4KA7U**: Matcha Cat | **RajaJawa0404**: Pet Handler Pro Certificate ×3 |
+| 09:41 | **ehdgu_rx2**: Mini Pig (R), Ghost Bunny (F) | **artennt**: Peppermint Penguin (FR), Elephant (FR) |
+| 09:41 | **4Holic7**: Zombie Wolf | **AKI10PLAY**: Ride-A-Pet Potion |
+| 09:41 | **bluebell_98**: Pom Pom Lemming ×2 | **p4lerii**: Retired Egg ×3 |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
