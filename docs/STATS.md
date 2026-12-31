@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 09:16 UTC by the scrape workflow._
+_Updated 2026-12-31 09:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 09:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 68,236 | 2026-12-31T09:16 |
-| elve | 51 | 100,177 | 2026-12-31T09:16 |
+| amvgg | 51 | 68,528 | 2026-12-31T09:25 |
+| elve | 51 | 100,768 | 2026-12-31T09:25 |
 
-## AMVGG completed trades: 255,228 total
+## AMVGG completed trades: 255,264 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 1,601 |
+| 2026-12-31 | 1,637 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 09:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:16 | **lalokera2007**: Candicorn | **menjivarm**: Aurelicorn ×2 |
-| 09:16 | **Clounifesob**: Sakura Spirit (R), Phantom Dragon (FR) | **Siggma794**: Winged Tiger |
-| 09:16 | **luvnxt**: Bat Dragon (NFR) ×2, Pelican (MFR), Owl (MFR), Monkey King (MFR), African Wild Dog (NFR) ×2, Alpaca (NFR), Strawberry Tortle (NFR), Angel Wings | **Jerexxstar**: Bat Dragon (M), Frost Dragon (MFR) |
-| 09:16 | **harina700000**: Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×9 | **XiaoFaye1433**: Goose (NFR) |
-| 09:16 | **sanihka42**: Crystal Egg ×18 | **Astral_Knight3**: Ride-A-Pet Potion |
-| 09:16 | **xXhell0kittyl0verXx6**: Ride-A-Pet Potion ×10, Fly-A-Pet Potion | **Katiebloxgaming2026**: Pig (R) |
-| 09:16 | **Martinotschka**: Sushi Penguin, Unicorn | **anaataccia**: Ride-A-Pet Potion ×2 |
-| 09:16 | **caxarok_ponosik52**: Lion Cub (MFR), Mermicorn (FR), Copycat (NFR), Arctic Fox, Siamese Cat (R), Jellyfish (R), Kangaroo (FR) ×2, Tiny Wings, Castle Hermit Crab (MR), Ice Cream Cone Hat, Harp Seal, Pig, Fly-A-Pet Potion | **XiaoFaye1433**: Frost Dragon (FR) |
-| 09:16 | **XzJellyjHCryptizX197**: Fly-A-Pet Potion | **payungoreng**: Zodiac Minion Chick ×7 |
-| 09:16 | **roykingoftheworld**: Cabbit (NFR) | **Aisyzxu**: Aurelicorn, Strawberry Hatchlings ×2, Chocolate Chip Bat Dragon (FR), Cow (FR), Meerkat (FR), Ride-A-Pet Potion |
-| 09:16 | **KotMonster7**: Pupcicle (NFR) | **Yumi_Rose8**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 09:16 | **Iittlx**: Lion Cub (MFR), Ram (MFR), Kangaroo (FR) | **Arudbeifjsr**: Candicorn (MFR) |
-| 09:16 | **Aencurns2_0**: Skelicorn (M), Black-Footed Ferret (M) | **log0uts7**: Ride-A-Pet Potion ×2 |
-| 09:16 | **BlueMoon0verBrooklyn**: Zebra (N) ×2, Ancient Dragon (N), Purrowl (N) | **log0uts7**: Ride-A-Pet Potion |
-| 09:16 | **muniradypa**: Hooray ×11 | **antuco_tuco909**: Ride-A-Pet Potion ×2 |
+| 09:25 | **KotMonster7**: Cow (FR), Turtle (FR) | **Ryuchoaa**: Cabbit (FR), Candyfloss Chick (FR) |
+| 09:25 | **vaqxyy**: Turtle (FR) | **KotMonster7**: Fly-A-Pet Potion ×15 |
+| 09:25 | **sleepysmi**: Fly-A-Pet Potion | **anglo0097**: Lebkuchilla, Golden Walrus |
+| 09:25 | **Lipton_cats6**: Sakura Spirit (FR) ×2, Vampire Dragon (FR) ×2 | **clarkeks77**: Turtle (FR) |
+| 09:25 | **v4mpiresX0**: Fly-A-Pet Potion | **Azamiscrt**: Reindeer Dragon (M) |
+| 09:25 | **Katiebloxgaming2026**: Golden Unicorn (R), Golden Unicorn, Snowy Fox, Dragon, Dragonfly, Purrowl | **kajaterezka**: Ride-A-Pet Potion |
+| 09:25 | **cloud_kmm**: Ride-A-Pet Potion, Fly-A-Pet Potion | **kitty_303303303**: Biodome Home |
+| 09:25 | **DRZeBRol**: Kangaroo (FR), Rose Dragon (FR) | **Ilyastyconne**: Fairy Bat Dragon (FR) |
+| 09:25 | **DRZeBRol**: Kangaroo (FR), Zombie Buffalo (R) | **Its_Anneshaira**: Fairy Bat Dragon (FR) |
+| 09:25 | **Qiqi_n**: Mini Pig | **rbxnastyw**: Cow (FR), Pig (FR) |
+| 09:25 | **Ilovefortnighttehe**: Cow (NFR) | **FurryMangle8783**: Rainbow Maker |
+| 09:25 | **0bx_vrani**: Angelic Mistletroll ×10 | **JUIROZ**: Golden Albatross |
+| 09:25 | **jeangot19**: Crystal Egg ×18 | **trecnor**: Ride-A-Pet Potion |
+| 09:25 | **koll14127**: Shoebill (M) | **XxXxLunightxXxX**: Ride-A-Pet Potion |
+| 09:25 | **Icerbx_05**: Milk Choccybunny (M), Clockwork Mouse (M) | **Luna_Loud096**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
