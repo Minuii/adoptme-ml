@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 13:16 UTC by the scrape workflow._
+_Updated 2026-12-31 13:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 13:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 75,406 | 2026-12-31T13:15 |
-| elve | 51 | 110,492 | 2026-12-31T13:16 |
+| amvgg | 51 | 75,742 | 2026-12-31T13:26 |
+| elve | 51 | 111,095 | 2026-12-31T13:25 |
 
-## AMVGG completed trades: 255,957 total
+## AMVGG completed trades: 255,996 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 2,330 |
+| 2026-12-31 | 2,369 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 13:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:11 | **abcdfree22**: Cabbit (R), Ride-A-Pet Potion ×3, Snowy Bear (N) | **rin_kagam1ne**: Strawberry Shortcake Bat Dragon (FR) |
-| 13:11 | **preppygirlyalt12**: Snowy Fox | **Silverstream_amazing**: Frostclaw |
-| 13:11 | **Lulu366zwei**: Chihuahua, Snowy Cookie, Holly Moth (N) | **0nIysla**: Happy Duckling |
-| 13:11 | **russeltj**: Snowy Cookie ×18 | **jejejrfdrdv**: Ride-A-Pet Potion |
-| 13:11 | **dgaba_png**: Lebkuchilla ×2 | **cgfsghj**: Fly-A-Pet Potion |
-| 13:11 | **anutik_awesome**: Hot Doggo (R) | **adoptmeamvgg2**: Dragonfruit Fox (MFR), Lion Cub (R), Ride-A-Pet Potion ×4, Zombie Wolf ×2, Jeff's Nametag, Rain Boots |
-| 13:11 | **psykotikxx_x**: Crocodile (FR), Lebkuchilla (N) | **amirixie**: Elephant (FR) |
-| 13:11 | **yuni89**: Ride-A-Pet Potion | **preppygirlyalt12**: Snowy Fox ×5 |
-| 13:11 | **12kshadowzz**: Yule Log Dog (R), Retired Egg ×2, Paint Sealer | **Sister_Mothx**: Glormy Hound |
-| 13:11 | **revzaos**: Tilcayo | **anutik_awesome**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 13:11 | **fefepandapro**: Christmas Pudding Pup (MFR) | **gavinmrgoon**: Mini Pig (FR) |
-| 13:11 | **krytoutwix**: Space Fleet House | **mo2752401**: Fly-A-Pet Potion ×2 |
-| 13:11 | **zpro_jumpeur**: Holly Moth (M) ×18 | **ermakowae**: Strawberry Hatchlings |
-| 13:11 | **72_px**: Chocolate Dutch Guinea Pig, Puptune, Angus Cow | **cartieronmywristt**: Fly-A-Pet Potion |
-| 13:11 | **01peuguin**: Peppermint Penguin (FR), Ride-A-Pet Potion ×3, Fly-A-Pet Potion | **unicorrnwave21_alt**: Cow (FR) |
+| 13:26 | **marklesterOMG**: Aurelicorn (MFR), Jester Dragon (FR) | **crytpfinalboss**: Parrot (FR) |
+| 13:26 | **Slushyunicorn0**: Balloon Unicorn (FR), Latte Kitsune (MFR), Ram (MFR) | **Sydrexus**: Cryptid (NFR) |
+| 13:26 | **zayyeene**: Shrew (MFR), Candicorn (NFR), Strawberry Hatchlings (NFR), Goose (R), Red Squirrel (MFR), Candicorn, Werewolf (R), Flaming Fox (MFR), Jester Dragon | **TheAddictedSpider**: Arctic Reindeer (MFR) |
+| 13:26 | **ziasantos12**: Ride-A-Pet Potion, Dragonfruit Fox (R), Hawk | **Rip_Tony763**: Moon Rabbit (N) |
+| 13:26 | **sheri207**: Angus Cow (M), Violet Friend (M) | **mambysx**: Ride-A-Pet Potion |
+| 13:26 | **raraa_cute61**: Ride-A-Pet Potion | **preppygirlyalt12**: Snowy Fox ×3, Snowy Cookie ×2 |
+| 13:26 | **just_vailan4**: Hamster (MR) | **Cl1ff_33**: Peachick (MR) |
+| 13:26 | **doraatje122**: Balloon Unicorn (FR), Balloon Unicorn | **sauvel1212**: Crow (FR), Parrot (FR) |
+| 13:26 | **Vitamirka**: Pet Handler Pro Certificate | **luvmion**: Ride-A-Pet Potion ×2 |
+| 13:26 | **girlgameraaaaaaa**: Retired Egg ×3 | **biaunitersofiaa**: Snowshoe Hare |
+| 13:26 | **MyAltAmvgg**: Shadow Dragon (MFR), Cryptid (NFR), Unicorn Horn, Llama (N) | **Tokiortz**: Owl (MFR) ×2 |
+| 13:26 | **QueenLove_5672**: Cow (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **KotMonster7**: Cabbit (FR) |
+| 13:26 | **StefaniMe_d**: Munchkin Cat, Fossil Egg | **bbkxrby**: Munchkin Cat (R) |
+| 13:26 | **Ma_ngo15**: Munchkin Cat (MFR) | **gavinmrgoon**: Munchkin Cat (NR), Sugar Glider (FR), Kangaroo (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 13:26 | **Tobythedragon2022**: Moon Rabbit (M), Happy Duckling (NFR), Brown-Chested Pheasant (N), Fleur De Ice ×2, Ibex (N) | **Roblokx10298**: Rain Cloud Hat |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
