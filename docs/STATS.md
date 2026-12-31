@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 18:11 UTC by the scrape workflow._
+_Updated 2026-12-31 18:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 18:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 84,903 | 2026-12-31T18:11 |
-| elve | 51 | 123,859 | 2026-12-31T18:10 |
+| amvgg | 51 | 85,057 | 2026-12-31T18:15 |
+| elve | 51 | 123,873 | 2026-12-31T18:16 |
 
-## AMVGG completed trades: 257,065 total
+## AMVGG completed trades: 257,098 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 3,438 |
+| 2026-12-31 | 3,471 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 18:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:11 | **itscatnoirpeople**: Fairy Bat Dragon (FR), Field Mouse (NR), Kangaroo (NFR) | **AltForGgg1**: Meerkat (M) |
-| 18:11 | **juliaaastv**: Mochi Meow ×2, Chameleon, Aztec Egg, Dire Wolf, Snowy Mammoth, Angus Cow, Waffle Wyrm ×2, Purrowl | **Kartofelina_RU**: Ride-A-Pet Potion |
-| 18:11 | **Num1BakuDekushipper**: Admin Abuse Egg ×18 | **FB_imaya**: Ride-A-Pet Potion |
-| 18:11 | **Liliamedjek789**: Snowy Mammoth (M), Arctic Hare (M), Pterodactyl (M), Koi Carp (M), Water Moon Bear (M), Sasquatch (M), Albino Bat (MR), Pudding Cat (M), Pretty Pony (MFR) | **twixlover256**: Goose (R) |
-| 18:11 | **ugl4st3phan**: Chocolate Dutch Guinea Pig | **official_jamacangyal**: White Sand Dollar |
-| 18:11 | **llioed30**: Crystal Egg ×18 | **FB_imaya**: Ride-A-Pet Potion |
-| 18:11 | **Amvggaltacoount**: Fly-A-Pet Potion ×8 | **roykingoftheworld**: Moon Rabbit (MFR) |
-| 18:11 | **aLiEnGiRl_e**: Dragonfruit Fox (NFR) | **kawiiscut**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
-| 18:11 | **Adoptme_Trading2027**: Mini Pig (R), Cow (FR) ×2, Strawberry Hatchlings (NFR), Chocolate Dutch Guinea Pig (MFR), Copycat (NR), Munchkin Cat ×4, Aurelicorn (R), Aurelicorn ×3 | **3SLYOUSSEF**: Frost Dragon (FR) |
-| 18:11 | **xtentacion148**: Peppermint Penguin (R), Ride-A-Pet Potion ×9 | **WillyUwU0**: Chocolate Chip Bat Dragon (FR) |
-| 18:11 | **Xyzxelle**: 2022 Birthday Confetti Drape ×2 | **johnmarston4132**: Rain Hat, Ride-A-Pet Potion, Police Cap |
-| 18:11 | **Lianana53**: Crystal Egg ×16 | **Lskaiey**: Lebkuchilla |
-| 18:11 | **dinos_vibes**: Fallow Deer (R) | **sleepin9irl**: Ice Cream Hermit Crab (NR) |
-| 18:11 | **ALLYXXF0REVER**: Strawberry Shortcake Bat Dragon Backpack | **By_millsjos**: Ride-A-Pet Potion ×6 |
-| 18:11 | **Ur_dailytrashbin**: Cattuccino (N), Skelicorn (N) | **vitoriaschw**: Scarecrow Cat (N) |
+| 18:15 | **Vyxelloria**: Candicorn (MFR) | **Rams87851237**: Copycat (MFR), Unicorn Horn, Tiny Wings, 2022 Birthday Cake |
+| 18:15 | **Alliexxzc**: Fairy Bat Dragon (NFR) | **Vyxelloria**: Cow (FR), Turtle (FR) |
+| 18:15 | **tutia142582**: Bready Necklace | **Missnuggets202**: Lebkuchilla |
+| 18:15 | **tutia142582**: Happy Clam, Bready Necklace | **Ardnola230811**: Lebkuchilla ×4 |
+| 18:15 | **forever_summerxx**: Hedgehog (FR), Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR), Jellyfish (FR) | **Thebossoflaughter**: Cabbit (NFR), Rainbow Maker |
+| 18:15 | **frankiex804**: Reindeer Dragon ×16 | **leonardit2**: Ride-A-Pet Potion, Cracked Egg ×5 |
+| 18:15 | **sunny_kate8**: Holly Moth (M) ×3 | **raselol3**: Fly-A-Pet Potion |
+| 18:15 | **frankiex804**: Reindeer Dragon ×16 | **SirenElips**: Ride-A-Pet Potion, Cracked Egg ×4 |
+| 18:15 | **llioed30**: Angelic Mistletroll (N) ×4 | **raselol3**: Ride-A-Pet Potion |
+| 18:15 | **Yasaas13**: Angel Wings ×2, Cow, Pet Handler Pro Certificate | **archie_290**: Cryptid (FR) |
+| 18:15 | **SassyVlada**: Frost Dragon (FR) | **roykingoftheworld**: Blazing Lion (FR), Strawberry Hatchlings (MFR), Fairy Bat Dragon (R), Jester Dragon (NFR), Crocodile (R) |
+| 18:15 | **pollosmvg3**: Evil Unicorn (FR), Arctic Reindeer (FR), Tilcayo | **bloodymedsss**: Crow (FR) |
+| 18:15 | **frankiex804**: Reindeer Dragon ×16 | **kawaii_cake143**: Ride-A-Pet Potion, Broken Egg |
+| 18:15 | **DJslushaa**: Ride-A-Pet Potion | **y_fluttershy**: Badger (M), Burger Bear |
+| 18:15 | **a1dennxq**: Eco Brown Branch Headphones | **fatlotto**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
