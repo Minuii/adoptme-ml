@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 12:46 UTC by the scrape workflow._
+_Updated 2026-12-31 12:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 12:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 74,401 | 2026-12-31T12:46 |
-| elve | 51 | 109,113 | 2026-12-31T12:46 |
+| amvgg | 51 | 74,740 | 2026-12-31T12:56 |
+| elve | 51 | 109,811 | 2026-12-31T12:55 |
 
-## AMVGG completed trades: 255,852 total
+## AMVGG completed trades: 255,921 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 2,225 |
+| 2026-12-31 | 2,294 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 12:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:46 | **itscatnoirpeople**: Turtle (FR) ×2, Diamond Butterfly (FR), Kangaroo (FR) | **Masgh_31**: Kangaroo (M) |
-| 12:46 | **wjkhskjdbwk123**: Snowy Cookie (M) | **sonyaxxvc**: Fly-A-Pet Potion |
-| 12:46 | **Sonuscha2014**: Moon Rabbit, Vol. 2 Pets Plus Sticker Pack | **Nik6329c**: Ride-A-Pet Potion |
-| 12:46 | **ZKinco**: Electric Hornet (N), Electric Hornet | **Shizuko_Kat**: Robin (N) |
-| 12:46 | **beatsvic**: Goose (FR), 2022 Birthday Confetti Cannon | **Scphiaaxbxdcr**: Happy Clam (MFR) |
-| 12:46 | **Dalduka**: Turtle (FR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **TYTkuza23**: Cow (FR) |
-| 12:46 | **nvxdekma**: 2D Doggy | **LIAXMLV**: Ride-A-Pet Potion |
-| 12:46 | **ItsGaelBlox01**: Ginger Cat ×2 | **Among_us1924**: Starfish ×2 |
-| 12:46 | **COOK_hani**: Spring Bunny Hood, Toaster Hat ×2, 2022 Birthday Party Horn ×2 | **xmikaeq**: Turtle (NFR) |
-| 12:46 | **134567fpl**: Cow (R) | **BUNUIUEWR**: Aurelicorn ×4 |
-| 12:46 | **Shinebright122131**: Alley Cat (MFR), Fairy Bat Dragon (NFR) | **COOK_hani**: Strawberry Shortcake Bat Dragon (NFR) |
-| 12:46 | **AntydemFoxyWolfBacon**: 2022 Birthday Party Horn ×2, Toaster Hat ×2, Strawberry Shortcake Bat Dragon (NFR) | **COOK_hani**: Giant Panda (FR) |
-| 12:37 | **wrny_lays**: Ride-A-Pet Potion | **jordiyordi**: Happy Duckling (R) |
-| 12:37 | **fjffjdhdjg**: Arctic Fox (FR), Unicorn, Eggnog Hare (FR) | **millesww777**: Pig (FR) |
-| 12:37 | **ll5AZ**: Fire Foal (M), Sea Turtle (N), Pom Pom Lemming (N) | **InactiveAda**: Ride-A-Pet Potion |
+| 12:56 | **Charlottesstxr**: Dragonfruit Fox, Easter Egg Stroller | **log0uts7**: Ride-A-Pet Potion ×2 |
+| 12:56 | **Marilynbrandt662**: Tilcayo, Fly-A-Pet Potion, Ride-A-Pet Potion | **fishhccat**: Aurelicorn |
+| 12:56 | **ellielielielieee**: Dalmatian (FR), Munchkin Cat, Spring Bunny Hood | **xvxvxvxvxvxvxvxqx**: Rainbow Maker |
+| 12:56 | **gosyll189**: Arctic Reindeer (NFR), Cow (NFR) | **xvxvxvxvxvxvxvxqx**: Evil Unicorn (NFR) |
+| 12:56 | **cutiepieloly12**: Dragon (M), Toxic Kaijunior (M), Lunar Ox (M), Kirin (MR), Bee (MR), Australian Kelpie (MR), Rock (MR), Blue Jay (M), Tealwood Monster (M), Angus Bull (M), Mr. Whiskerpips (M), Angus Bull (MR), Blue Whale (M), Persian Cat (M), Lunar Tiger (MR), Ground Sloth (M), Island Tarsier (M), Amber Butterfly (M) | **h4venst4r**: Arctic Dusk Dragon (MFR) |
+| 12:56 | **Zitzephyr**: Angelic Mistletroll (M), Gingerbread Friend (M), Snowy Bear (M) | **Maryy20563**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 12:56 | **dusty_chicken5**: Crow (FR) | **Komo4ek_IIIePsTu**: Aurelicorn (NFR), Kangaroo (NFR), Cow (NFR), Ride-A-Pet Potion ×3 |
+| 12:56 | **Miqaima_3**: Chihuahua (MFR), Chimera (NFR), Fishbowl Hat | **straykids_ate121**: Aurelicorn (FR) |
+| 12:56 | **Dumbhead104**: Strawberry Hatchlings | **rabiterbeter**: Aurelicorn |
+| 12:56 | **XxxN4mb3rOne**: Arctic Fox (R), Scarebear (NR), Lava Dragon (R), Hawk | **prolugot**: Albino Monkey (FR) |
+| 12:56 | **XxxN4mb3rOne**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **willonwx**: Strawberry Hatchlings (R) |
+| 12:56 | **ross98715**: Hedgehog (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **asidohagevr**: Rainbow Maker |
+| 12:56 | **rbxnastyw**: Flamingo | **TOXVeiI**: Tarsier (MFR), Happy Duckling (MFR), Milk Choccybunny (MFR), Silverback Gorilla |
+| 12:56 | **amanda_rrx**: Strawberry Hatchlings ×2, Royal Fairytale Egg, Basic Egg ×4, Snow Globe Box, Rubber Ducky Box | **Koshka_Alinka8**: Strawberry Hatchlings ×2 |
+| 12:56 | **olivka112254**: Alpaca (R), Chihuahua | **Keyla123hk**: Cabbit (R), Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
