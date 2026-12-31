@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 04:11 UTC by the scrape workflow._
+_Updated 2026-12-31 04:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 04:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 58,466 | 2026-12-31T04:11 |
-| elve | 51 | 85,595 | 2026-12-31T04:10 |
+| amvgg | 51 | 58,644 | 2026-12-31T04:16 |
+| elve | 51 | 85,613 | 2026-12-31T04:16 |
 
-## AMVGG completed trades: 254,409 total
+## AMVGG completed trades: 254,415 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 782 |
+| 2026-12-31 | 788 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,6 +39,12 @@ _Updated 2026-12-31 04:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:16 | **kawaiMiku11**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3, Shark Puppy (FR) | **CuentaFake_84**: Candicorn (FR) |
+| 04:16 | **yummymaks12**: Latte Kitsune | **roxceie**: Dango Penguins ×2 |
+| 04:16 | **swansdiary**: Strawberry Hatchlings (FR) ×2, Unicorn (NFR) | **sunnieFlow**: Kangaroo (FR) |
+| 04:16 | **sunny_kate8**: Snowy Walrus (M) ×2 | **C00KIE_0w0**: Fly-A-Pet Potion |
+| 04:16 | **XxwizzizxX**: Strawberry Penguin, Lion Cub (FR), Field Mouse (R), Christmas Pudding Pup, Owlbear (R), Copycat (R), Moose Calf | **wjredmind**: Candyfloss Chick (R), Tiny Wings |
+| 04:16 | **IGotBxnnedAlt**: Strawberry Hatchlings (NFR), Pink Cat (NFR), Panda (MFR), Platypus (NFR), Glormy Hound (NFR) | **4curruptdd**: Strawberry Shortcake Bat Dragon (NFR) |
 | 04:11 | **super_dishik**: Angelic Mistletroll | **Andy_kj8**: Retired Egg ×3 |
 | 04:11 | **bikegirl79**: Tiny Wings, Ride-A-Pet Potion | **elbrens001**: Pig (FR) |
 | 04:11 | **Ajbojoapple**: Elephant (R) | **flower_1851**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
@@ -48,12 +54,6 @@ _Updated 2026-12-31 04:11 UTC by the scrape workflow._
 | 04:11 | **hails2780**: Pomeranian (M) | **zfjsfitst55**: Ride-A-Pet Potion |
 | 04:11 | **Chuchubook19**: Steppe Lion (M) | **JollibeeGlazer**: Haetyphoon (FR) |
 | 04:11 | **Lovekv**: Blue Jay (M) | **SpinosaurusLover4Eva**: Fly-A-Pet Potion |
-| 04:11 | **Hobart143**: Candyfloss Chick (NFR) ×2, Arctic Reindeer (FR), Mini Pig (FR), African Wild Dog (FR) | **XIceBearzxX**: Mini Pig (MFR) |
-| 04:11 | **Cofia_loo**: Pupcake ×2, Snow Owl, Frostbite Cub | **DwWsHZ_2003**: Ride-A-Pet Potion ×2 |
-| 04:11 | **foxytay09**: Ginger Cat (MR) | **Miqaima_3**: Turkey |
-| 04:11 | **Tone_ton2**: Rock (MR) | **Clean_GirlEm**:  |
-| 04:11 | **killerman_xd1**: Snowy Cookie ×15 | **hhhauntedddd**: Ride-A-Pet Potion |
-| 04:11 | **fever1xp**: Tortuga de la Isla (MFR), Fly-A-Pet Potion ×2 | **Urf4v_earthling**: Evil Unicorn (FR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
