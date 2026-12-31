@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 04:01 UTC by the scrape workflow._
+_Updated 2026-12-31 04:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 04:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 58,134 | 2026-12-31T04:01 |
-| elve | 51 | 84,801 | 2026-12-31T04:01 |
+| amvgg | 51 | 58,466 | 2026-12-31T04:11 |
+| elve | 51 | 85,595 | 2026-12-31T04:10 |
 
-## AMVGG completed trades: 254,379 total
+## AMVGG completed trades: 254,409 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 752 |
+| 2026-12-31 | 782 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 04:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:56 | **eg0r_vaz**: Candicorn (NFR) | **Official_Izachar3**: Diamond Butterfly (FR), Tiny Wings, Fly-A-Pet Potion |
-| 03:56 | **448cyn844**: Clockwork Mouse (M) ×2 | **SILLYFURBYZ**: Ride-A-Pet Potion |
-| 03:56 | **Sillymeow326**: Balloon Unicorn (FR), Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion | **Ananananmeme**: Candicorn (MFR), Goose (FR), Ice Cream Cone Hat |
-| 03:56 | **Xxwoman_welllll**: Pet Handler Pro Certificate | **B0ws4lizzy**: Dire Wolf (M) |
-| 03:56 | **Hungry_Sleppy**: Halo, 2022 Birthday Party Hat, Mistletoe Mimic Dust, Pro Ghost Blaster, Mystic Wing Crown, Gold Fairy Crown, Frostbite Cub | **capitanjuegapro**: Dalmatian (FR) |
-| 03:56 | **Vachonpon**: Ride-A-Pet Potion ×3 | **zzsegundozz**: Crescent Moon Car |
-| 03:56 | **hails2780**: Crystal Egg ×17, Thunderfisher (N) | **littledebbiecakez**: Ride-A-Pet Potion |
-| 03:56 | **hxcrtw1**: Ride-A-Pet Potion | **C00KIE_0w0**: Water Rabbit, Vulture |
-| 03:56 | **ukekieran**: Arctic Fox | **0hhTikus**: Strawberry Hatchlings, Fly-A-Pet Potion |
-| 03:56 | **C00KIE_0w0**: Sloth (FR) | **Alexistee1**: Ride-A-Pet Potion |
-| 03:56 | **JoanaYoutuber5**: Red Dutch Guinea Pig (NFR), General Sheepdog (N), Royal Palace Spaniel (R) | **Yzoox7**: Munchkin Cat (FR) |
-| 03:56 | **Kuinixz**: Happy Duckling | **draike_tzu8262**: Pupcake |
-| 03:56 | **AutoHasRisen**: Kangaroo (FR) ×3, Kangaroo (R), Turtle (FR), Peppermint Penguin ×2, Arctic Fox (NFR), Lion (FR), Lion (R) ×4, Lion ×2, Balloon Unicorn | **JimboPimbo_Esteban**: Frost Dragon (NFR) |
-| 03:56 | **MissKuromiMelody**: Bat Dragon (FR) ×2, Shadow Dragon (FR), Crow (FR) ×2, Evil Unicorn | **Show_albania**: Shadow Dragon (MFR) |
-| 03:56 | **Poor_Kermit95**: Aurelicorn (R), Ice Golem (NFR), Lebkuchilla, Butter Knife | **unicornsparkle20097**: Sakura Spirit (R), Chocolate Dutch Guinea Pig (N) ×2, Goth Shoes |
+| 04:11 | **super_dishik**: Angelic Mistletroll | **Andy_kj8**: Retired Egg ×3 |
+| 04:11 | **bikegirl79**: Tiny Wings, Ride-A-Pet Potion | **elbrens001**: Pig (FR) |
+| 04:11 | **Ajbojoapple**: Elephant (R) | **flower_1851**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
+| 04:11 | **Zukiemido_07**: Snowy Fox ×4 | **ElyTheEpicBely**: Ride-A-Pet Potion |
+| 04:11 | **Jvhfhhgjnvjhgj**: Golden Tortoise Beetle, Bloodhound, Ghost Chick, Cozy Mistletroll, Stitches (N), Onza, Pain au Chat (N) | **Doory_Dolly**: Pet Handler Pro Certificate |
+| 04:11 | **yhell_08**: Crystal Egg ×18 | **meowmeow15419**: Ride-A-Pet Potion |
+| 04:11 | **hails2780**: Pomeranian (M) | **zfjsfitst55**: Ride-A-Pet Potion |
+| 04:11 | **Chuchubook19**: Steppe Lion (M) | **JollibeeGlazer**: Haetyphoon (FR) |
+| 04:11 | **Lovekv**: Blue Jay (M) | **SpinosaurusLover4Eva**: Fly-A-Pet Potion |
+| 04:11 | **Hobart143**: Candyfloss Chick (NFR) ×2, Arctic Reindeer (FR), Mini Pig (FR), African Wild Dog (FR) | **XIceBearzxX**: Mini Pig (MFR) |
+| 04:11 | **Cofia_loo**: Pupcake ×2, Snow Owl, Frostbite Cub | **DwWsHZ_2003**: Ride-A-Pet Potion ×2 |
+| 04:11 | **foxytay09**: Ginger Cat (MR) | **Miqaima_3**: Turkey |
+| 04:11 | **Tone_ton2**: Rock (MR) | **Clean_GirlEm**:  |
+| 04:11 | **killerman_xd1**: Snowy Cookie ×15 | **hhhauntedddd**: Ride-A-Pet Potion |
+| 04:11 | **fever1xp**: Tortuga de la Isla (MFR), Fly-A-Pet Potion ×2 | **Urf4v_earthling**: Evil Unicorn (FR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
