@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 10:41 UTC by the scrape workflow._
+_Updated 2026-12-31 10:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 10:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 70,391 | 2026-12-31T10:41 |
-| elve | 51 | 103,473 | 2026-12-31T10:40 |
+| amvgg | 51 | 70,560 | 2026-12-31T10:46 |
+| elve | 51 | 103,545 | 2026-12-31T10:46 |
 
-## AMVGG completed trades: 255,465 total
+## AMVGG completed trades: 255,469 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 1,838 |
+| 2026-12-31 | 1,842 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,6 +39,10 @@ _Updated 2026-12-31 10:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:46 | **Dlya_amvgg**: Goose (FR) | **wwexank**: Turtle (FR), Candicorn |
+| 10:46 | **ll5AZ**: Dracula Fish (M) | **Luna_Loud096**: Ride-A-Pet Potion |
+| 10:46 | **jenephiie**: Ride-A-Pet Potion ×2 | **llioed30**: Snowy Fox ×10 |
+| 10:46 | **amvggalt1**: Fairy Bat Dragon (FR) | **MarkerFanAccount**: Ram (MFR) |
 | 10:41 | **fefepandapro**: Sushi Penguin (MFR), Chocolate Dutch Guinea Pig (M), Amami Rabbit (MR) | **Tal_Kazman**: Christmas Pudding Pup (MFR) |
 | 10:41 | **Xxsunflower_watherxX**: Wyvern (NF) | **nikibarbsqueen102**: Fly-A-Pet Potion |
 | 10:41 | **RA6GAMER**: Rose Dragon (FR), Ride-A-Pet Potion ×4, Pig | **2_1112210**: Candicorn (FR) |
@@ -50,10 +54,6 @@ _Updated 2026-12-31 10:41 UTC by the scrape workflow._
 | 10:41 | **1234567890ami02**: Many Mackerel, Fly-A-Pet Potion ×2, Unicorn Backpack, Gorilla (M), Monkey (NR), Sloth (NFR), Bison (M), Toxic Kaijunior (N), Dilophosaurus (N), Poodle (M), Pilot Gull (M) ×2, Glyptodon Ducky (N), Black-Footed Ferret (N), Stygian Owl (M), Poodle (N), Pomeranian (N) | **Dinkarrt**: Pig (FR) |
 | 10:41 | **Amvggaltaccount_9**: Werewolf (NFR), Ride-A-Pet Potion ×3 | **SyndromGG**: Jester Dragon (NFR), Werewolf (FR), Phantom Dragon (FR) |
 | 10:41 | **Nastyadzun**: Pom Pom Lemming (M) ×2 | **jiigu0**: Ride-A-Pet Potion |
-| 10:41 | **DRZeBRol**: Chocolate Chip Bat Dragon (FR), Copycat, Ride-A-Pet Potion | **acc3m_400**: Strawberry Shortcake Bat Dragon (FR) |
-| 10:41 | **PolinaCt25**: Ginger Cat (NFR) | **svetap112233**: Ride-A-Pet Potion |
-| 10:41 | **Ayuni_sofea16**: Unicorn Horn, Tiny Wings, Burger Boots | **Xyzxelle**: 2022 Birthday Party Hat, 2022 Birthday Party Horn |
-| 10:41 | **samir123445457**: Candicorn ×2, Candicorn (R) ×2 | **Fracti0us**: Hedgehog (FR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
