@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 20:16 UTC by the scrape workflow._
+_Updated 2026-12-31 20:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 20:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 88,503 | 2026-12-31T20:15 |
-| elve | 51 | 128,477 | 2026-12-31T20:16 |
+| amvgg | 51 | 88,813 | 2026-12-31T20:25 |
+| elve | 51 | 129,098 | 2026-12-31T20:25 |
 
-## AMVGG completed trades: 257,577 total
+## AMVGG completed trades: 257,583 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 3,950 |
+| 2026-12-31 | 3,956 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,6 +39,12 @@ _Updated 2026-12-31 20:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 20:25 | **Yumi_Rose8**: Ride-A-Pet Potion ×4 | **s11lena**: Golden Lettuce, Dodo (FR) |
+| 20:25 | **keiy_rblx**: Goose (R), Ice Cream Cone Hat, Happy Duckling | **xxpreppyxx003**: Mini Pig (FR) |
+| 20:25 | **Palestine_2801**: Albino Monkey (MFR), Binturong (MFR), Yeti (MR), Unicorn (MFR), Cake Friend (MR), Blue Ringed Octopus (MFR), Bunny Swirl (MFR), Flower Power Duckling (MFR), Pupcake (MFR), Happy Duckling (MR), Flower Power Duckling (MR), Mr. Whiskerpips (MFR), Koala (MFR), Praying Mantis (M) | **poortorichday32**: Peppermint Penguin (MFR) |
+| 20:25 | **Irislikesyoufr**: Frostbite Cub (N), Ezo Flying Squirrel (M), Frostbite Cub ×2, Prismatic Butterfly, Purrowl | **arik_135**: Ride-A-Pet Potion ×6 |
+| 20:25 | **luvliehanni**: Angelic Mistletroll (N) ×9 | **m1xn13**: Pet Handler Pro Certificate |
+| 20:25 | **2011vidar123**: Frost Dragon (FR), Unicorn Horn, Ice Cream Cone Hat, Arctic Fox (R) | **dannysniche**: Crow (NFR) |
 | 20:16 | **chadndbrad**: Bush Elephant (NFR), Angel Wings | **aloiv484**: Groundhog (MFR) |
 | 20:16 | **Santan0chka**: Harp Seal (R), Great Pyrenees (NR) | **menjivarm**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
 | 20:16 | **Angel125347890**: Toaster Hat | **soapialxv**: Ride-A-Pet Potion ×11 |
@@ -48,12 +54,6 @@ _Updated 2026-12-31 20:16 UTC by the scrape workflow._
 | 20:16 | **0sit0legendari0**: Pirate Ghost Capuchin Monkey (MR), Pet Handler Pro Certificate | **kdkejwjsjd**: Alpaca ×2, Peppermint Penguin (R) |
 | 20:16 | **pinksummer2000**: Dolphin (NR), Ginger Cat (N) | **Adoptme2286700**: Ride-A-Pet Potion |
 | 20:16 | **jessiequeen08**: Pupcicle (N), Glormy Hound (NFR) | **Sharky4303**: Flaming Fox (NFR) |
-| 20:16 | **Gigithegiraffey**: Lynx (MFR) | **anekalubitnaruto**: Tiny Wings, Rain Boots |
-| 20:16 | **Sirswagalishsus**: Aurelicorn, Pet Handler Pro Certificate ×2 | **themodle36**: Bunny Swirl (MFR) |
-| 20:16 | **veracoat**: Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×9 | **taisia1q**: Kangaroo (FR) |
-| 20:16 | **diedindxsire**: Spring Bunny Hood | **M1cahsWRLD**: Pet Handler Pro Certificate ×2 |
-| 20:16 | **sioddaya**: Arctic Fox (R) | **roblox_user_1313508414**: Pet Handler Pro Certificate ×6 |
-| 20:16 | **Sillymeow326**: Alpaca (FR), Vampire Dragon (NFR), Elephant (R), Shark Puppy, Ride-A-Pet Potion ×2 | **jeqlousy1**: Haetae (FR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
