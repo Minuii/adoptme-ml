@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 14:41 UTC by the scrape workflow._
+_Updated 2026-12-31 14:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 14:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 78,028 | 2026-12-31T14:41 |
-| elve | 51 | 114,460 | 2026-12-31T14:40 |
+| amvgg | 51 | 78,195 | 2026-12-31T14:46 |
+| elve | 51 | 114,503 | 2026-12-31T14:46 |
 
-## AMVGG completed trades: 256,282 total
+## AMVGG completed trades: 256,288 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 2,655 |
+| 2026-12-31 | 2,661 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,6 +39,12 @@ _Updated 2026-12-31 14:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 14:46 | **kmsForAPotato**: Crystal Egg ×18 | **prunus993**: Ride-A-Pet Potion |
+| 14:46 | **cookieuxblox**: Ninja Monkey (R) | **456mo_1009**: Reindeer Dragon ×18 |
+| 14:46 | **FB_imaya**: Pancake Stack | **luhvpawws**: Ride-A-Pet Potion ×3 |
+| 14:46 | **codasty15**: Fly-A-Pet Potion, Paint Sealer ×2 | **lvglckk**: Ride-A-Pet Potion ×2 |
+| 14:46 | **funfwetticake**: Unicorn (MFR), Unicorn (NFR) ×2, Unicorn (NR) ×2, Unicorn (FR), Unicorn (R), Unicorn ×2 | **kissndropdead**: Lavender Dragon (MFR) |
+| 14:46 | **skyess_divines**: Frost Dragon (FR), Ride-A-Pet Potion | **AltForGgg1**: Lion Cub (MFR), Ring-Tailed Lemur (MFR), Groundhog (MR), Unicorn Horn |
 | 14:41 | **Gudra98**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×2 | **shailalovesjesus**: Pig (FR) |
 | 14:41 | **wskdaks**: Munchkin Cat | **ellxsu**: Werewolf (FR), Ride-A-Pet Potion ×3 |
 | 14:41 | **Alya_13card**: Alicorn, Crystal Egg | **dailygrowtopia1**: Reindeer Dragon |
@@ -48,12 +54,6 @@ _Updated 2026-12-31 14:41 UTC by the scrape workflow._
 | 14:41 | **depoxxxx0**: Owl (R) | **Tizzyzxh**: Strawberry Shortcake Bat Dragon (FR), Dalmatian (FR), Arctic Reindeer (FR), Monkey King (R), Tortuga de la Isla (NFR), Copycat (FR) |
 | 14:41 | **Neroushi**: Crystal Egg ×18 | **Gabrielle9058**: Ride-A-Pet Potion |
 | 14:41 | **Butyeli**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×5, Kitty Bat (MR) | **alipolinax**: Turtle (FR) |
-| 14:41 | **deeplyblessed**: Ghost Bunny (MFR) | **Luna_Loud096**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×11 |
-| 14:41 | **deeplyblessed**: Princess Capuchin Monkey (MFR) | **Luna_Loud096**: Ride-A-Pet Potion ×14 |
-| 14:41 | **harina700000**: Respectful Mustache | **Lola_Love5586**: Ride-A-Pet Potion |
-| 14:41 | **deeplyblessed**: Puffer Fish (MFR) | **Luna_Loud096**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×14 |
-| 14:41 | **Str3amN0va2024**: Lebkuchilla ×10 | **fayesweet13**: Aurelicorn |
-| 14:41 | **t0mbston2e**: Monkey King (NFR) | **XAxelX88**: Strawberry Shortcake Bat Dragon (NFR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
