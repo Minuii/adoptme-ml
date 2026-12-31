@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 08:31 UTC by the scrape workflow._
+_Updated 2026-12-31 08:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 08:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 66,788 | 2026-12-31T08:31 |
-| elve | 51 | 98,044 | 2026-12-31T08:31 |
+| amvgg | 51 | 67,122 | 2026-12-31T08:41 |
+| elve | 51 | 98,773 | 2026-12-31T08:40 |
 
-## AMVGG completed trades: 255,135 total
+## AMVGG completed trades: 255,145 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 1,508 |
+| 2026-12-31 | 1,518 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 08:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:36 | **AJTU105**: Owl (FR), Dalmatian (FR), Peppermint Penguin (FR), Hot Doggo (R), Goose | **prolugot**: Giraffe (FR) |
+| 08:36 | **softie_piixie**: Puffer Fish (N), Yeti (R) | **STRAWBERR1T**: Chocolate Dutch Guinea Pig (N) |
+| 08:36 | **roykingoftheworld**: Jester Dragon (NFR), Copycat (NR) | **yeetimaheadout7**: Aurelicorn ×4 |
+| 08:36 | **Bisky_baconNow**: Bunny (M), Rabbit (M), Fennec Fox (N), Beaver (N), Shiba Inu (N), Red Panda (N), Snow Puma (N), Puma (M), Buffalo (M), Retired Egg ×9 | **arik_135**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 08:36 | **Boiledfoott**: Undead Jousting Horse (NFR), Cow (FR), Albino Monkey ×2, Strawberry Hatchlings | **al_isa122**: Parrot (FR) |
+| 08:36 | **Azamiscrt**: Angelic Mistletroll (N) ×6 | **BBhalo2022**: Ride-A-Pet Potion |
+| 08:36 | **nfrmatty**: Siamese Cat (FR), Munchkin Cat (R) | **fluffyunicorns_932**: Golden Chow-Chow (MFR) |
+| 08:36 | **arina_kir2**: Honey Badger (R) | **PRODAZA_STARPETS**: Maine Coon (MR), Pupcake (N) |
+| 08:36 | **SohaPoopSlays**: Werewolf (FR), Llama (R), Turtle (FR), Butter Knife | **donnotinteract**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion |
+| 08:36 | **23ty13**: Guardian Lion (FR), Sloth (FR) | **wuwsweet**: Fly-A-Pet Potion |
 | 08:31 | **sweetlilk64**: Aurelicorn (FR), Aurelicorn (R) | **Playwithmeandmei**: Kangaroo (FR) |
 | 08:31 | **lizicast2323**: Slime (R) | **Malissa_Sc**: Royal Corgi |
 | 08:31 | **PolinaCt25**: Fly-A-Pet Potion ×7 | **killerman_xd1**: Ride-A-Pet Potion ×13 |
 | 08:31 | **ulxtraviolence**: Crow (MFR), Hedgehog (NFR), Peppermint Penguin (NFR), Strawberry Shortcake Bat Dragon (NFR), Ring-Tailed Lemur (MFR), Vanilla Penguin (N) | **miicxza**: Blazing Lion (MFR) |
 | 08:31 | **Slyctix**: Bat Dragon (NFR), Balloon Unicorn (MFR), Cryptid (MFR), Parrot (NFR), Rainbow Maker, Strawberry Shortcake Bat Dragon (FR) ×2, Unicorn Horn ×4, 2022 Birthday Party Hat ×2, 2022 Birthday Party Horn, Halo ×2, Angel Wings, Crocodile (FR) | **Paletazow**: Bat Dragon (MFR) |
-| 08:31 | **deathhrosee**: Mini Pig (R), Kangaroo (NFR) | **Cosbape**: Ring-Tailed Lemur (MFR) |
-| 08:31 | **Elshakila**: Bat Dragon (FR), African Wild Dog (FR), Halo, Tiny Wings, Bready Necklace, Fly-A-Pet Potion, Ride-A-Pet Potion | **Iluvxpumkinxitsevaaa**: Crow (MFR) |
-| 08:31 | **KotMonster7**: Kangaroo (FR) | **ilove_femboys67771**: Candicorn (FR) |
-| 08:31 | **cbmelissa**: Winged Tiger (R) | **Vivixpups**: Sheeeeep (R), Ring-Tailed Lemur, Ride-A-Pet Potion |
-| 08:31 | **icupidDeer**: Chameleon, Glormy Dolphin, Halloween Golden Mummy Cat, Black Kite (F), Little Lamb (N) | **user444sh**: Fly-A-Pet Potion |
-| 08:31 | **fefepandapro**: Shark Puppy (NR), Fly-A-Pet Potion | **Timu1225**: Cow (FR) |
-| 08:31 | **julia1281885**: Kitsune (R), Reindeer Dragon (R), Giant Blue Scarab (R), Sloth (NR), Ermine (R), Toucan (R), Ladybug (R), Mrs. Whiskerpips (R), Bunny (R), Bunny (NR) | **CEMEH_HOCKOB**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
-| 08:31 | **casper20628**: Puptune (MR), Ride-A-Pet Potion | **minchi606**: Matcha Cat (R) |
-| 08:31 | **PARAZITKA14888**: Red Sand Dollar, White Sand Dollar, Chicken, Red Dutch Guinea Pig, Copycat, Sheeeeep, Border Collie, Pink Cat (FR) | **darz876**: Cow (FR) |
-| 08:31 | **Viper_Nebula2732**: Skele-Rex (R) | **nwksuv**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
