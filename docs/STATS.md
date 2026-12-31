@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 18:01 UTC by the scrape workflow._
+_Updated 2026-12-31 18:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 18:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 84,601 | 2026-12-31T18:01 |
-| elve | 51 | 123,210 | 2026-12-31T18:01 |
+| amvgg | 51 | 84,903 | 2026-12-31T18:11 |
+| elve | 51 | 123,859 | 2026-12-31T18:10 |
 
-## AMVGG completed trades: 257,028 total
+## AMVGG completed trades: 257,065 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 3,401 |
+| 2026-12-31 | 3,438 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 18:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:01 | **karamelka486**: Aurelicorn (NR), Panda (MFR), Lebkuchilla (M), 2022 Birthday Party Horn, Ride-A-Pet Potion | **Jellybean07122**: Fallow Deer (MFR) |
-| 18:01 | **10_10fing**: Fairy Bat Dragon (MFR) | **pupsoflove**: Silverback Gorilla (MFR) ×3 |
-| 18:01 | **sparklepepper5**: Binturong (MFR) | **Jellybean07122**: Kitsune (MFR) |
-| 18:01 | **daran_waren**: Turtle (FR) | **Adrey0170**: Unicorn Horn |
-| 18:01 | **lola12346710ur**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×4 | **SupremeMel28**: Pig (FR) |
-| 18:01 | **caxarok_matilda**: Ride-A-Pet Potion ×18 | **LalayS2z**: Kangaroo |
-| 18:01 | **xStrawberrieys**: Leopard Cat (NR) | **lilzz_bellex**: Ghost Wolf (M), Galapagos Sea Lion (M) |
-| 18:01 | **killerman_xd1**: Snowy Cookie ×15 | **Mira_6113**: Chocolate Dutch Guinea Pig |
-| 18:01 | **flora_Love8**: Monkey King (FR) | **NURSAUKZ**: Fairy Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 18:01 | **oh_eql**: Kiwi Kiwi ×2, Halloween Golden Mummy Cat, Corgi (N) | **pinkytedslovie**: Ride-A-Pet Potion |
-| 18:01 | **tosha0410**: Werewolf (FR) | **Kakasha14565**: Aurelicorn (FR) |
-| 18:01 | **luvyerh**: Pig (R), Ride-A-Pet Potion | **1fruitsicaIs**: Pig (FR) |
-| 18:01 | **GavinK908**: Ride-A-Pet Potion | **summerdounut123**: Island Tarsier (M) |
-| 18:01 | **ellah_foxy**: Frost Fury (MFR) | **LikkiiiOF**: Arctic Dusk Dragon (MFR), Penguin (NR) |
-| 18:01 | **sunny_kate8**: Snowy Walrus (M) ×2 | **Psycho_cvts**: Fly-A-Pet Potion |
+| 18:11 | **itscatnoirpeople**: Fairy Bat Dragon (FR), Field Mouse (NR), Kangaroo (NFR) | **AltForGgg1**: Meerkat (M) |
+| 18:11 | **juliaaastv**: Mochi Meow ×2, Chameleon, Aztec Egg, Dire Wolf, Snowy Mammoth, Angus Cow, Waffle Wyrm ×2, Purrowl | **Kartofelina_RU**: Ride-A-Pet Potion |
+| 18:11 | **Num1BakuDekushipper**: Admin Abuse Egg ×18 | **FB_imaya**: Ride-A-Pet Potion |
+| 18:11 | **Liliamedjek789**: Snowy Mammoth (M), Arctic Hare (M), Pterodactyl (M), Koi Carp (M), Water Moon Bear (M), Sasquatch (M), Albino Bat (MR), Pudding Cat (M), Pretty Pony (MFR) | **twixlover256**: Goose (R) |
+| 18:11 | **ugl4st3phan**: Chocolate Dutch Guinea Pig | **official_jamacangyal**: White Sand Dollar |
+| 18:11 | **llioed30**: Crystal Egg ×18 | **FB_imaya**: Ride-A-Pet Potion |
+| 18:11 | **Amvggaltacoount**: Fly-A-Pet Potion ×8 | **roykingoftheworld**: Moon Rabbit (MFR) |
+| 18:11 | **aLiEnGiRl_e**: Dragonfruit Fox (NFR) | **kawiiscut**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
+| 18:11 | **Adoptme_Trading2027**: Mini Pig (R), Cow (FR) ×2, Strawberry Hatchlings (NFR), Chocolate Dutch Guinea Pig (MFR), Copycat (NR), Munchkin Cat ×4, Aurelicorn (R), Aurelicorn ×3 | **3SLYOUSSEF**: Frost Dragon (FR) |
+| 18:11 | **xtentacion148**: Peppermint Penguin (R), Ride-A-Pet Potion ×9 | **WillyUwU0**: Chocolate Chip Bat Dragon (FR) |
+| 18:11 | **Xyzxelle**: 2022 Birthday Confetti Drape ×2 | **johnmarston4132**: Rain Hat, Ride-A-Pet Potion, Police Cap |
+| 18:11 | **Lianana53**: Crystal Egg ×16 | **Lskaiey**: Lebkuchilla |
+| 18:11 | **dinos_vibes**: Fallow Deer (R) | **sleepin9irl**: Ice Cream Hermit Crab (NR) |
+| 18:11 | **ALLYXXF0REVER**: Strawberry Shortcake Bat Dragon Backpack | **By_millsjos**: Ride-A-Pet Potion ×6 |
+| 18:11 | **Ur_dailytrashbin**: Cattuccino (N), Skelicorn (N) | **vitoriaschw**: Scarecrow Cat (N) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
