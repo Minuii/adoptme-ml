@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 07:11 UTC by the scrape workflow._
+_Updated 2026-12-31 07:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 07:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 64,364 | 2026-12-31T07:11 |
-| elve | 51 | 94,391 | 2026-12-31T07:10 |
+| amvgg | 51 | 64,523 | 2026-12-31T07:15 |
+| elve | 51 | 94,420 | 2026-12-31T07:16 |
 
-## AMVGG completed trades: 254,901 total
+## AMVGG completed trades: 254,929 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 1,274 |
+| 2026-12-31 | 1,302 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 07:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:06 | **poordiors**: Strawberry Tortle | **eum999**: English Sheepdog (M), Ride-A-Pet Potion |
-| 07:06 | **sasquatchsunset**: Pupcake (MR), Amami Rabbit (M), Great Pyrenees (MR), Chihuahua (M) | **kaikikaikiplayz**: Mermicorn (R), Stitches (M) |
-| 07:06 | **lvx1z**: Giraffe (FR), Candicorn | **its_elleyz**: Giraffe, Harp Seal (N) |
-| 07:06 | **muniradypa**: Angelic Mistletroll (N) ×6 | **florence_23111**: Ride-A-Pet Potion, Cracked Egg |
-| 07:06 | **xXhell0kittyl0verXx6**: Aurora Fox (MFR), Great Pyrenees (MFR), Turtle (FR) | **RISHSARAWWW**: Haetae (FR) |
-| 07:06 | **widagda88**: Reindeer Dragon ×16 | **nothingtossbd367**: Ride-A-Pet Potion |
-| 07:06 | **nnn_fjd**: Moonbeam Butterfly (NFR), Prismatic Butterfly (NR), Cabbit (R), Ride-A-Pet Potion ×8, Fly-A-Pet Potion, Frost Fury (R), Sakura Spirit (R), Pretty Pony (N) | **clarkeks77**: Cow (FR) ×2 |
-| 07:06 | **chaecherie**: Parrot (FR), Shrew, Ride-A-Pet Potion | **Orchid62311**: Cryptid (FR), Hedgehog (FR) |
-| 07:06 | **grijfe8r**: Golden Lettuce | **Nastenka_Tyanka2**: Ride-A-Pet Potion ×2 |
-| 07:06 | **Qwerty6766721**: Reindeer Dragon ×10 | **Denile300**: Ride-A-Pet Potion |
-| 07:06 | **KENMMA_1016**: Siamese Cat (FR) | **forever_summerxx**: Aurelicorn ×4 |
-| 07:06 | **jauzyp**: Lebkuchilla ×4 | **bnnysiie**: Ride-A-Pet Potion ×4 |
-| 07:06 | **YerlyDiSar45**: Yule Log Dog | **mascpoet**: Dragonfruit Fox |
-| 07:06 | **ilove_Mikha9**: Ezo Flying Squirrel ×18 | **Kamila12mm3newacc**: Ride-A-Pet Potion |
-| 07:06 | **akeks_74**: Fly-A-Pet Potion ×4 | **roblox_user_4753536563**: Aurelicorn |
+| 07:15 | **killerman_xd1**: Reindeer Dragon ×15 | **JuJu200LoL10**: Ride-A-Pet Potion |
+| 07:15 | **svetap112233**: Ride-A-Pet Potion ×2 | **love_haryka**: Dire Wolf (M) |
+| 07:15 | **helloimawierdo1**: Ride-A-Pet Potion | **KinaToons**: Candyfloss Mega Neon Paint |
+| 07:15 | **open5246464**: Candicorn (R) | **luvhlily**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×6 |
+| 07:15 | **flwuent**: Ring-Tailed Lemur (MFR) | **cookiesatamp**: Copycat (MFR) |
+| 07:15 | **fw_malak09**: Purrowl | **sleepin9irl**: Crystal Egg ×2 |
+| 07:15 | **ThatgirlAyano**: Cryptid, Candicorn | **Ella_0796**: Hedgehog (FR), Candicorn (NFR) |
+| 07:15 | **AutoHasRisen**: Giant Anteater (NR), Brown Bear (NR), Strawberry Hatchlings (N), Werewolf (R) ×2, Halloween White Ghost Dragon (NR), Field Mouse (NFR), Border Collie, Happy Duckling (MR), Hippo (MR), Leopard Shark (M), Blue Dog, Peahen (MR), Pelican, Canadian Goose (MR), 2022 Birthday Party Hat, Lava Wolf (MR), Diamond Amazon | **Emmatereleks**: Frost Dragon (FR) |
+| 07:15 | **ALTAMERANO10**: Ride-A-Pet Potion ×7 | **Vika_20075051**: Unicorn (NFR) |
+| 07:15 | **ilove_Mikha9**: Angelic Mistletroll ×18 | **Lugabi_UK**: Ride-A-Pet Potion |
+| 07:15 | **Girl_love951**: Strawberry Hatchlings (NFR) | **emsstradingg**: Munchkin Cat (NFR) |
+| 07:15 | **depoxxxx0**: Giraffe (FR), Turtle, Kangaroo (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion, Meerkat (NR) | **Shyb_0y**: Frost Dragon (NFR) |
+| 07:15 | **nerkym_life1331**: Crocodile, Lebkuchilla, Dog (MR), Ride-A-Pet Potion | **wsxzzq0**: Elephant |
+| 07:15 | **Its_Skyler136**: Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Lebkuchilla | **domelipa_873941**: Pain au Chat (M) |
+| 07:15 | **nucIearseasonss**: Giraffe (FR), Owl (FR), Toaster Hat | **marshmealooo**: Pelican (MFR), Caterpillar (MFR), Kangaroo (FR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
