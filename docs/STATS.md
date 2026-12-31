@@ -1,20 +1,20 @@
 # Collected data
 
-_Updated 2026-12-31 02:11 UTC by the scrape workflow._
+_Updated 2026-12-31 02:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 76 | 2026-11-11T1036Z | 2026-12-30T1116Z |
+| elve | 77 | 2026-11-11T1036Z | 2026-12-31T0216Z |
 | amvgg | 198 | 2026-11-11T1036Z | 2026-12-30T1916Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 54,337 | 2026-12-31T02:11 |
-| elve | 51 | 79,694 | 2026-12-31T02:10 |
+| amvgg | 51 | 54,518 | 2026-12-31T02:16 |
+| elve | 51 | 79,724 | 2026-12-31T02:16 |
 
 ## AMVGG completed trades: 254,038 total
 
@@ -55,25 +55,25 @@ _Updated 2026-12-31 02:11 UTC by the scrape workflow._
 | 02:11 | **j3vlousy**: Mochi Meow (M) | **L0V3L1MXTTY**: Snowshoe Hare (NFR) |
 | 02:11 | **GONEP12Y**: Ride-A-Pet Potion | **12emanuel07**: Reindeer Dragon ×16 |
 
-## Elvebredd value changes: 67,423 since 2023-09-16
+## Elvebredd value changes: 67,539 since 2023-09-16
 
 | When (UTC) | Item | Variant | Old | New |
 |---|---|---|---|---|
-| 2026-12-30 01:58 | Aurelicorn | mega fly ride | 225 | 218 |
-| 2026-12-30 01:58 | Aurelicorn | neon fly ride | 54 | 52 |
-| 2026-12-30 01:58 | Aurelicorn | default no potion | 12 | 11.5 |
-| 2026-12-30 01:58 | Tilcayo | mega fly ride | 164 | 156 |
-| 2026-12-30 01:58 | Tilcayo | neon fly ride | 40 | 38 |
-| 2026-12-30 01:58 | Tilcayo | default no potion | 8.5 | 8 |
-| 2026-12-30 01:58 | Flash Weasel | mega fly ride | 48 | 50 |
-| 2026-12-30 01:58 | Flash Weasel | neon fly ride | 11.5 | 12 |
-| 2026-12-30 01:58 | Haetyphoon | mega fly ride | 46 | 48 |
-| 2026-12-30 01:58 | Haetyphoon | neon fly ride | 11 | 11.5 |
-| 2026-12-30 01:58 | Matcha Cat | mega fly ride | 110 | 114 |
-| 2026-12-30 01:58 | Matcha Cat | neon fly ride | 27 | 28 |
-| 2026-12-30 01:58 | Matcha Cat | default no potion | 5.5 | 6 |
-| 2026-12-30 01:58 | Catte | mega fly ride | 19.2 | 19 |
-| 2026-12-30 01:58 | Catte | neon fly ride | 4.55 | 4.5 |
+| 2026-12-31 01:22 | Tiny Whiskerpips | mega fly ride | - | 5.5 |
+| 2026-12-31 01:22 | Tiny Whiskerpips | mega no potion | - | 3.65 |
+| 2026-12-31 01:22 | Tiny Whiskerpips | neon fly ride | - | 1.4 |
+| 2026-12-31 01:22 | Tiny Whiskerpips | neon no potion | - | 0.85 |
+| 2026-12-31 01:22 | Tiny Whiskerpips | default fly ride | - | 0.57 |
+| 2026-12-31 01:22 | Tiny Whiskerpips | default no potion | - | 0.12 |
+| 2026-12-31 01:22 | Aurelicorn | mega fly ride | 218 | 206 |
+| 2026-12-31 01:22 | Aurelicorn | neon fly ride | 52 | 50 |
+| 2026-12-31 01:22 | Aurelicorn | default no potion | 11.5 | 11 |
+| 2026-12-31 01:22 | Tilcayo | mega fly ride | 156 | 148 |
+| 2026-12-31 01:22 | Tilcayo | neon fly ride | 38 | 36 |
+| 2026-12-31 01:22 | Tilcayo | default no potion | 8 | 7.5 |
+| 2026-12-31 01:22 | Matcha Cat | mega fly ride | 114 | 122 |
+| 2026-12-31 01:22 | Matcha Cat | neon fly ride | 28 | 30 |
+| 2026-12-31 01:22 | Matcha Cat | default no potion | 6 | 6.5 |
 
 ## AMVGG value changes: 9,973 since 2026-06-02
 
