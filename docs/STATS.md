@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 06:01 UTC by the scrape workflow._
+_Updated 2026-12-31 06:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 06:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 62,077 | 2026-12-31T06:01 |
-| elve | 51 | 90,796 | 2026-12-31T06:01 |
+| amvgg | 51 | 62,391 | 2026-12-31T06:11 |
+| elve | 51 | 91,441 | 2026-12-31T06:10 |
 
-## AMVGG completed trades: 254,704 total
+## AMVGG completed trades: 254,734 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 1,077 |
+| 2026-12-31 | 1,107 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 06:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:01 | **needtopoo8**: Majestic Pony (MFR), Shrew (NFR) | **addmeon_mymain**: Orchid Butterfly (FR) |
-| 06:01 | **vika777120**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×7, Cherry Blossom Hang Glider, Elf Hat | **LEXINIHIL**: Border Collie (FR) |
-| 06:01 | **PrttyGirl_x**: Parrot (FR) | **crimsonggs**: Cryptid (FR), Cow (FR), Turtle (FR), Ride-A-Pet Potion ×5 |
-| 06:01 | **piripitiflautica2309**: Turtle (FR) | **Koshka_Alinka8**: Fly-A-Pet Potion ×15 |
-| 06:01 | **Bunny_189659**: Sakura Spirit | **wjredmind**: Dango Penguins (R), Dragonfruit Fox, Unicorn ×2, Pupcake |
-| 06:01 | **Real_Itzxbunnyx**: Puffer Fish (MFR), Cake Friend (M), Bunny Swirl (MR), Trapdoor Snail (MFR), Frogspawn (MR), Moonpine (M), Starfish (MR) | **Condensemilk_23**: Mini Pig (FR) |
-| 06:01 | **Kaiisxe**: Ride-A-Pet Potion ×10, Fly-A-Pet Potion ×2 | **papita_cocida123XD**: 2022 Birthday Party Horn |
-| 06:01 | **segrig72**: Candicorn (R) | **Rayan1rst**: Kangaroo (R) |
-| 06:01 | **Gl1ch3d_St4r**: Strawberry Hatchlings (F), Pom Pom Lemming (M) | **amiaaaa20**: Aurelicorn |
-| 06:01 | **DoctorHell0**: Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR), Kangaroo (FR) | **youlocalrats1**: Aurelicorn ×10 |
-| 06:01 | **Yzoox7**: Munchkin Cat (M), Munchkin Cat (FR), Ride-A-Pet Potion ×3 | **lilacjabl**: Matcha Cat (MFR) |
-| 06:01 | **youchi_nagi**: Pig (FR), Tiny Wings | **baconboy0911**: 2022 Birthday Party Hat |
-| 06:01 | **Auds191102**: Happy Clam (MFR), Hare (MFR), Unicorn Horn, Majestic Pony (MFR) | **XxHeartsfor_IzzyxX3**: Tortoiseshell Guinea Pig (MFR) |
-| 06:01 | **artbubblesyellow2250**: Kangaroo (FR) | **Usuario30x**: Lion (FR), Ride-A-Pet Potion ×5 |
-| 06:01 | **ugl4st3phan**: Classic Trade Stand ×2 | **yfftftyhg**: Golden Hamster |
+| 06:11 | **Headless_143**: Halloween Evil Dachshund (N) | **Yamajyjopyvazelinov1**: Ride-A-Pet Potion |
+| 06:11 | **rabbit0910114**: Aurelicorn | **ykardYT**: Ride-A-Pet Potion ×9 |
+| 06:11 | **eum999**: Ride-A-Pet Potion | **Azamiscrt**: Angelic Mistletroll (N) ×5 |
+| 06:11 | **Azamiscrt**: Angelic Mistletroll (N) | **Kamila12mm3newacc**: Tiny Whiskerpips ×2 |
+| 06:11 | **CloudAMs**: Reindeer Dragon ×16 | **monieissick255**: Ride-A-Pet Potion |
+| 06:11 | **KebapciHasann**: Jekyll Hydra (FR), Arctic Fox (R), Ride-A-Pet Potion | **LostKeksik**: Sugar Glider (FR) |
+| 06:11 | **fiercedaking**: Pink Neon Snowboard | **obv1camyy**: Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2 |
+| 06:11 | **tarrace_house**: Paint Sealer ×7 | **xstoobq**: Ride-A-Pet Potion |
+| 06:11 | **yuumiuro**: Unicorn (NFR) | **ALTAMERANO10**: Ride-A-Pet Potion ×6 |
+| 06:11 | **aguamexicana9**: Aurelicorn ×2, Blue Ringed Octopus (M), Summer Walrus (N) | **unicornsparkle20097**: Rain Cloud Hat, 2022 Birthday Confetti Cannon |
+| 06:11 | **princess_pizzanice**: Burger Bear (M), Fly-A-Pet Potion | **JakesomeNoize10**: Arctic Fox (R) |
+| 06:11 | **Kiana_3o**: Harp Seal (MFR), Unicorn Horn, Spring Bunny Hood | **XxSantixXxDJA**: Mini Pig (FR) |
+| 06:11 | **xoxsasha0**: Ride-A-Pet Potion | **puppytailsz**: Halloween White Skeleton Dog (N) |
+| 06:11 | **poordiors**: S'mores Raccoon (M) | **Rayacutiefamily**: French Bulldog (M) |
+| 06:11 | **rakahanzi221**: Halo | **vivvlly**: Strawberry Hatchlings (NFR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
