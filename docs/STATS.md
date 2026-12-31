@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 18:31 UTC by the scrape workflow._
+_Updated 2026-12-31 18:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 18:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 85,518 | 2026-12-31T18:31 |
-| elve | 51 | 124,474 | 2026-12-31T18:31 |
+| amvgg | 51 | 85,815 | 2026-12-31T18:41 |
+| elve | 51 | 125,071 | 2026-12-31T18:40 |
 
-## AMVGG completed trades: 257,127 total
+## AMVGG completed trades: 257,177 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 3,500 |
+| 2026-12-31 | 3,550 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 18:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:26 | **xxxmystical_vibezxxx**: Magic House Door, Alicorn (N) | **lovealleycats**: Ride-A-Pet Potion |
-| 18:26 | **AppleSauce38832**: Arctic Reindeer (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Ilyastyconne**: Siamese Cat (FR), Fairy Bat Dragon (FR) |
-| 18:26 | **LIRPICKdragon2022**: Candicorn (R), Sheeeeep (R), Ride-A-Pet Potion | **adoptmejourney83**: Unicorn Horn |
-| 18:26 | **pavonaco**: Elephant (R), Blue Dog | **Insano_V48**: Ghost Vehicle |
-| 18:26 | **frankiex804**: Reindeer Dragon ×16 | **dtOvsq**: Ride-A-Pet Potion |
-| 18:26 | **4ngxl_4195**: Crystal Egg ×18 | **bell_flowers**: Ride-A-Pet Potion |
-| 18:26 | **tradefoorgood3**: Ride-A-Pet Potion ×3, Fire Foal (M) | **hxcrtw1**: Fly-A-Pet Potion ×2 |
-| 18:26 | **Lerahkats**: Cow (FR), Arctic Fox (FR), Ride-A-Pet Potion ×2 | **Yasya_228woman**: Arctic Reindeer (FR) |
-| 18:26 | **rainbowpower0125**: Frosty Glow Mega Neon Paint, Blue Boohoo Mega Neon Paint | **Lianana53**: Ride-A-Pet Potion |
-| 18:26 | **bell_flowers**: Ride-A-Pet Potion | **Lianana53**: Crystal Egg ×18 |
-| 18:26 | **Straawb3rr_y**: Ride-A-Pet Potion | **frankiex804**: Reindeer Dragon ×16 |
-| 18:26 | **Fish_Fish148i8**: Lebkuchilla ×2 | **Wintrrsnow2020**: Fly-A-Pet Potion |
-| 18:26 | **Llllllllllo0ow**: Sakura Spirit (R), Lion (FR), Ram (NR), Nessie (FR), Irish Water Spaniel (R), Jousting Horse | **Addmyaccount16**: Cabbit (FR) |
-| 18:26 | **Yun_Bumchek**: Fly-A-Pet Potion, Chihuahua, Electric Hornet | **Ray238z**: Pet Handler Pro Certificate |
-| 18:26 | **Ezra_2437**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion | **02_Hxl**: Arctic Fox |
+| 18:41 | **roblox_user_7336608936**: Strawberry Hatchlings (NFR) | **Swirl_ice12**: Aurelicorn (N) |
+| 18:41 | **Sonya_idkpon**: Ride-A-Pet Potion | **me0owyysz**: Hamster (FR), Choco Penguin, Chihuahua |
+| 18:41 | **archie_290**: Ride-A-Pet Potion | **BALLERINA_EMI**: Paint Sealer ×18 |
+| 18:41 | **zloebankas**: Hedgehog (FR) | **Warhawks102**: Cow (FR) ×2 |
+| 18:41 | **Ate_rheyaltaccount**: Arctic Fox (FR), Arctic Fox (R), Arctic Fox | **KIRSIKOOK2**: Peppermint Penguin (FR) |
+| 18:41 | **Bluekitty0210**: Kiwi Kiwi ×2, Choco Penguin | **W0rthLess97**: Ride-A-Pet Potion |
+| 18:41 | **juie100**: 2022 Birthday Cupcake Shoes, 2022 Birthday Party Horn, 2022 Birthday Confetti Cannon | **fluffyunicorns_932**: Wood Pigeon (MFR) |
+| 18:41 | **barrackpalinka1**: Irish Water Spaniel (R), Copycat, Prismatic Butterfly | **Dinkarrt**: Cuddly Candle (MFR) |
+| 18:41 | **H23rtCrush**: Kangaroo (FR), Candicorn (R) | **Yasya_228woman**: Chocolate Chip Bat Dragon (FR) |
+| 18:41 | **PhD_Morpheus**: Ride-A-Pet Potion | **eupfdiva**: Candy Cane Snail, Cherub Chipmunk, Turtle Doves, Tree Sasquatch, Stygian Owl |
+| 18:41 | **Miner_Beast34**: Ride-A-Pet Potion, Mighty Haetyphoon Animated Sticker | **evqnrae**: Dire Stag (R) |
+| 18:41 | **grumbo47**: Frost Dragon (MFR), Frost Dragon (FR) | **Shhdhehdneirjndnd**: Owl (MFR), Farm Egg, Dalmatian (FR) |
+| 18:41 | **Thebossoflaughter**: Cow (MFR), Hare (MR) | **kaibodydump**: Sea Slug (MFR), Cabbit (NFR), Fresh Seafoam Mega Neon Paint |
+| 18:41 | **Natsumik_Life**: Winter Doe | **hopia00**: Raccoon |
+| 18:41 | **CocaKate07**: Ride-A-Pet Potion | **noruega54321**: Reindeer |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
