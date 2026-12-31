@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 02:01 UTC by the scrape workflow._
+_Updated 2026-12-31 02:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 02:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 53,974 | 2026-12-31T02:01 |
-| elve | 51 | 78,986 | 2026-12-31T02:01 |
+| amvgg | 51 | 54,337 | 2026-12-31T02:11 |
+| elve | 51 | 79,694 | 2026-12-31T02:10 |
 
-## AMVGG completed trades: 254,002 total
+## AMVGG completed trades: 254,038 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 375 |
+| 2026-12-31 | 411 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 02:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:01 | **VGLM05**: Sushi Penguin (MFR), Steppe Lion (MFR) | **everyonehatesmeWHYME**: Harp Seal (MFR) |
-| 02:01 | **Andres_agent**: Chameleon ×2, Squid ×2 | **Lil1chka1**: Fly-A-Pet Potion |
-| 02:01 | **Seeder_white**: Ezo Flying Squirrel ×16 | **MilothefoxYT56**: Fly-A-Pet Potion |
-| 02:01 | **anisso_o**: Aurelicorn (FR), Ride-A-Pet Potion ×5 | **Loverbrand1597**: Munchkin Cat |
-| 02:01 | **kakakakakalalasan**: Crystal Egg ×18 | **24xJoys**: Ride-A-Pet Potion |
-| 02:01 | **FinnSquad22**: Munchkin Cat (MR), Peppermint Penguin (FR) | **fluffyunicorns_932**: Puffin (MFR), Glormy Leo (MFR) |
-| 02:01 | **atsvmux**: Shark Puppy (NFR), Honey Badger (MFR) | **chiiizit**: Shark Puppy (MFR), Pet Handler Pro Certificate |
-| 02:01 | **Kuboyasu_saiki**: Haetyphoon | **Chuchubook19**: Rosy Maple Moth (FR), Rosy Maple Moth ×3, Frostclaw ×3 |
-| 02:01 | **OlsbySkog_314**: Snowy Fox ×4 | **Aileensaltaccount13**: Ride-A-Pet Potion |
-| 02:01 | **404eman**: Evil Unicorn, Onza (M), Pain au Chat (N), Fly-A-Pet Potion, Ride-A-Pet Potion | **Iluvcatstheyarekool**: Cabbit (NFR) |
-| 02:01 | **Weakheroshowlover222**: Soulfire Animated Sticker | **Midnight_Playz7993**: Skating Globe Animated Sticker |
-| 02:01 | **staymydear**: Munchkin Cat (MFR), Unicorn Horn ×2 | **nhtfvs**: Grim Dragon (MFR) |
-| 02:01 | **backsiz**: Ride-A-Pet Potion | **kr74289**: Kitsune (FR) |
-| 02:01 | **shai2610**: Frog (R), Burger Bear | **adoptmejourney83**: Puffer Fish |
-| 02:01 | **lolo19050**: Turkey (MFR), Hare (MFR), Puffer Fish (MFR), Candy Hare (MFR), Munchkin Cat (MR), Moose Calf (MFR), Frostbite Cub (MR), S'mores Raccoon (MFR), Alley Cat (MFR), Chocolate Dutch Guinea Pig (MFR), Burger Bear (MR), Hamster (MFR) | **IN3AL0H4**: Mini Pig (MFR) |
+| 02:11 | **needtopoo8**: 2022 Birthday Cake, 2022 Birthday Cupcake Shoes | **boundedmoney**: Majestic Pony (MFR) |
+| 02:11 | **lucozadesportt**: Cabbit | **Doom145778809**: Aurelicorn ×4, Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Flaming Fox |
+| 02:11 | **05CL4MPZ**: Aurelicorn (FR), Reindeer Dragon (N), Fly-A-Pet Potion | **Phantom_awakens**: Polar Bear (NFR) |
+| 02:11 | **Paimonde**: Bush Elephant (FR) | **x_whips0**: Border Collie |
+| 02:11 | **axltzz0**: Snowy Cookie | **AMAZINGPOWERFUL456**: Snowshoe Hare ×4 |
+| 02:11 | **Noob12368f**: Unicorn Horn, Ride-A-Pet Potion ×3, White Chef Hat | **UwUsophyaUw**: Siamese Cat (R) |
+| 02:11 | **AyiGamerUwu**: Turtle (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×8, Heart Bow | **Lil1chka1**: Sugar Glider |
+| 02:11 | **ceasarin0**: Arctic Fox (FR), Snow Monkey (NFR), Kitty Bat (MFR), Pupcicle (MFR), Halloween Evil Dachshund (MFR), Snowball Pug (MFR), Ghostly Cat (MFR), Ghost Bunny (NFR), Gingerbread Mouse (MFR), Ermine (MFR), Cute-A-Cabra (MFR), Sushi Penguin (NFR), Skelicorn (MFR), Pancake Stack ×2, Aurora Fox (NFR) | **TheGamerNoob555Xd**: Haetae (FR) |
+| 02:11 | **backsiz**: Arctic Reindeer | **lujustIu**: Arctic Reindeer (FR) |
+| 02:11 | **angeIlicc**: Ribbon Seal (M) | **bibi_robloxz**: Purrowl (N) |
+| 02:11 | **superk51103**: Ride-A-Pet Potion | **justacute_girl26**: Boohoo ×6 |
+| 02:11 | **justacute_girl26**: Crystal Egg ×17, Alicorn | **littledebbiecakez**: Ride-A-Pet Potion |
+| 02:11 | **Hypsine**: Fly-A-Pet Potion | **MateoMario56**: Ride-A-Pet Potion, Snow Globe Box ×17 |
+| 02:11 | **j3vlousy**: Mochi Meow (M) | **L0V3L1MXTTY**: Snowshoe Hare (NFR) |
+| 02:11 | **GONEP12Y**: Ride-A-Pet Potion | **12emanuel07**: Reindeer Dragon ×16 |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
