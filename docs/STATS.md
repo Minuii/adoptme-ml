@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2026-12-31 22:11 UTC by the scrape workflow._
+_Updated 2026-12-31 22:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 78 | 2026-11-11T1036Z | 2026-12-31T1416Z |
-| amvgg | 200 | 2026-11-11T1036Z | 2026-12-31T1716Z |
+| amvgg | 201 | 2026-11-11T1036Z | 2026-12-31T2216Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 92,209 | 2026-12-31T22:11 |
-| elve | 51 | 134,258 | 2026-12-31T22:11 |
+| amvgg | 51 | 92,366 | 2026-12-31T22:15 |
+| elve | 51 | 134,282 | 2026-12-31T22:16 |
 
-## AMVGG completed trades: 257,888 total
+## AMVGG completed trades: 257,897 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 4,261 |
+| 2026-12-31 | 4,270 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 22:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:15 | **Nastikstanos_2018**: Mini Pig (FR), Unicorn Horn ×2, 2022 Birthday Party Hat, 2022 Birthday Cake, 2022 Birthday Cupcake Shoes, Rain Cloud Hat, 2022 Birthday Party Horn, Toaster Hat ×2, Ice Cream Cone Hat ×2, Tiny Wings, Dragonfruit Fox | **Cinzsins**: Cow (MFR), Caterpillar, Meerkat |
+| 22:15 | **Dayann_39**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×2, Pet Handler Pro Certificate | **silly_goose12197**: Strawberry Tortle |
+| 22:15 | **caramel_chocolate908**: Strawberry Hatchlings | **uwulacometamales**: Chocolate Dutch Guinea Pig, Ram, Unicorn, Ride-A-Pet Potion, Tarsier (R), Pupcicle, Lebkuchilla, Toasty Red Panda, Burning Bunny, Respectful Mustache, Llamalush Purse Pet |
+| 22:15 | **72bzl**: Albino Monkey (FR), Clownfish (M), Aussie Egg | **tuffpose**: Chocolate Dutch Guinea Pig (MFR) |
+| 22:15 | **vaniix4_0**: Fallow Deer | **manucraftyt01tina**: Aurelicorn |
+| 22:15 | **Sugar_theduck**: Siamese Cat (FR), Tiny Whiskerpips | **muniradypa**: Elephant (FR), Caterpillar (FR) |
+| 22:15 | **Popa67524269**: Choco Penguin, Muskrat (N), Cocoadile (N), Dragonfly, Paint Sealer, Bee | **W1nged_pearl134**: Ride-A-Pet Potion |
+| 22:15 | **luvhlily**: Pet Handler Pro Certificate | **wxckysz**: Ride-A-Pet Potion ×2 |
+| 22:15 | **cinoooe**: Velocirooster (MFR) | **0002callum**: Kangaroo (NFR) |
 | 22:11 | **RobloxShandeee**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Cow (FR) ×6, Turtle (FR), Cow | **meisluvadoptme**: Giraffe (R) |
 | 22:11 | **Eyekonic_091**: Kangaroo (NFR), Ride-A-Pet Potion ×9 | **Pxstell_Starz**: Goose (FR) |
 | 22:11 | **cosa_azul**: Owl (FR), Hot Doggo (R), Cow, Siamese Cat (R), Candicorn (FR), Elephant (FR), Meerkat (NFR), Jester Dragon (NFR), Munchkin Cat, Pig (FR), 2022 Birthday Confetti Cannon, Pig, Blue Ringed Octopus (M), Flower Power Duckling (MR), Polar Bear, Fly-A-Pet Potion | **sigmaizzmailovvvv2**: Frost Dragon (NFR) |
 | 22:11 | **lifestyle1312**: Snow Monkey (N) | **gunsNroses5708**: Ice Cream Hermit Crab (N) |
 | 22:11 | **Nastikstanos_2018**: Unicorn Backpack, Ice Cream Cone Hat | **Xx_lxmwXx**: Toaster Hat |
 | 22:11 | **Slayqueen23079**: Fly-A-Pet Potion ×2 | **michaellynch2002**: Pet Handler Pro Certificate ×2 |
-| 22:11 | **Wizard_6321**: Frost Dragon (NFR), Jellyfish (R) | **sol_solemno**: Goat (MFR), Lion Cub (MFR), Tri-horned Treehopper (MFR), Flash Weasel (MFR), Goose (FR), Cow (FR), Jekyll Hydra (FR), Undead Jousting Horse (FR) |
-| 22:11 | **agyhxttrxp3**: Pig (R), Ride-A-Pet Potion | **Kotosonoha**: Unicorn (MFR) |
-| 22:11 | **Leshka0304**: Dragonfruit Fox, Strawberry Shortcake Bow | **MapleLull**: Fly-A-Pet Potion |
-| 22:11 | **Jggxxll**: Giant Panda (NFR), Dango Penguins (NR) | **esabella0_o**: Cryptid (NFR) ×2, Haetae |
-| 22:11 | **YoSouYcaro**: Lamb (F), Ezo Flying Squirrel (N) | **ellapto**: Ezo Flying Squirrel (M) |
-| 22:11 | **YoSouYcaro**: Dalmatian (FR) | **Ilyastyconne**: Turtle (NFR), Arctic Fox (R) |
-| 22:11 | **Mel0_170**: Fly-A-Pet Potion | **michaellynch2002**: Pet Handler Pro Certificate |
-| 22:11 | **SimplyPokee**: Giant Panda (MFR), 2D Kitty (MFR), Brachiosaurus (MFR), Aurelicorn ×3, Endangered Egg ×12 | **cazzy123abc**: Giraffe (MFR) |
-| 22:06 | **bunnyparcel**: Ride-A-Pet Potion | **puppyboydamian**: Crystal Egg ×18 |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
@@ -75,10 +75,12 @@ _Updated 2026-12-31 22:11 UTC by the scrape workflow._
 | 2026-12-31 01:22 | Matcha Cat | neon fly ride | 28 | 30 |
 | 2026-12-31 01:22 | Matcha Cat | default no potion | 6 | 6.5 |
 
-## AMVGG value changes: 10,058 since 2026-06-02
+## AMVGG value changes: 10,060 since 2026-06-02
 
 | When (UTC) | Item | Changes |
 |---|---|---|
+| 2026-12-31 22:08 | Candyfloss Chick | Regular 0.165 → 0.1675, Neon 0.56 → 0.565 |
+| 2026-12-31 22:08 | Turtle | Regular 0.195 → 0.1975 |
 | 2026-12-31 14:35 | Aussie Egg | Item 0.0325 → 0.033 |
 | 2026-12-31 14:35 | Spring Bunny Hood | Item demand Medium → High |
 | 2026-12-31 14:34 | Toaster Hat | Item 0.0725 → 0.075 |
@@ -92,5 +94,3 @@ _Updated 2026-12-31 22:11 UTC by the scrape workflow._
 | 2026-12-31 14:32 | Unicorn Horn | Item 0.175 → 0.18 |
 | 2026-12-31 14:32 | Angel Wings | Item 0.225 → 0.23 |
 | 2026-12-31 14:32 | Halo | Item 0.25 → 0.255 |
-| 2026-12-31 14:31 | Rainbow Maker | Item 0.575 → 0.59 |
-| 2026-12-31 14:31 | SSBD Beanie | Item 0.255 → 0.26 |

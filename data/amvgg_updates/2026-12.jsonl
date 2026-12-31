@@ -1522,3 +1522,5 @@
 {"id": "6b36681327f127cc0e892994", "itemName": "Toaster Hat", "itemCategory": "PetWear", "previousItemValue": "0.0725", "newItemValue": "0.075", "updatedAt": "2026-12-31T14:34:59.442Z"}
 {"id": "6b36681827f127cc0e892995", "itemName": "Spring Bunny Hood", "itemCategory": "PetWear", "previousItemDemand": "Medium", "newItemDemand": "High", "updatedAt": "2026-12-31T14:35:04.591Z"}
 {"id": "6b36682227f127cc0e892996", "itemName": "Aussie Egg", "itemCategory": "Eggs", "previousItemValue": "0.0325", "newItemValue": "0.033", "updatedAt": "2026-12-31T14:35:14.428Z"}
+{"id": "6b36d25427f127cc0e892998", "itemName": "Turtle", "itemCategory": "Pets", "previousRegularValue": "0.195", "newRegularValue": "0.1975", "updatedAt": "2026-12-31T22:08:20.693Z"}
+{"id": "6b36d26327f127cc0e892999", "itemName": "Candyfloss Chick", "itemCategory": "Pets", "previousRegularValue": "0.165", "newRegularValue": "0.1675", "previousNeonValue": "0.56", "newNeonValue": "0.565", "updatedAt": "2026-12-31T22:08:35.342Z"}
