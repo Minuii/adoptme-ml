@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 02:16 UTC by the scrape workflow._
+_Updated 2026-12-31 02:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 02:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 54,518 | 2026-12-31T02:16 |
-| elve | 51 | 79,724 | 2026-12-31T02:16 |
+| amvgg | 51 | 54,905 | 2026-12-31T02:26 |
+| elve | 51 | 80,535 | 2026-12-31T02:25 |
 
-## AMVGG completed trades: 254,038 total
+## AMVGG completed trades: 254,095 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 411 |
+| 2026-12-31 | 468 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 02:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:11 | **needtopoo8**: 2022 Birthday Cake, 2022 Birthday Cupcake Shoes | **boundedmoney**: Majestic Pony (MFR) |
-| 02:11 | **lucozadesportt**: Cabbit | **Doom145778809**: Aurelicorn ×4, Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Flaming Fox |
-| 02:11 | **05CL4MPZ**: Aurelicorn (FR), Reindeer Dragon (N), Fly-A-Pet Potion | **Phantom_awakens**: Polar Bear (NFR) |
-| 02:11 | **Paimonde**: Bush Elephant (FR) | **x_whips0**: Border Collie |
-| 02:11 | **axltzz0**: Snowy Cookie | **AMAZINGPOWERFUL456**: Snowshoe Hare ×4 |
-| 02:11 | **Noob12368f**: Unicorn Horn, Ride-A-Pet Potion ×3, White Chef Hat | **UwUsophyaUw**: Siamese Cat (R) |
-| 02:11 | **AyiGamerUwu**: Turtle (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×8, Heart Bow | **Lil1chka1**: Sugar Glider |
-| 02:11 | **ceasarin0**: Arctic Fox (FR), Snow Monkey (NFR), Kitty Bat (MFR), Pupcicle (MFR), Halloween Evil Dachshund (MFR), Snowball Pug (MFR), Ghostly Cat (MFR), Ghost Bunny (NFR), Gingerbread Mouse (MFR), Ermine (MFR), Cute-A-Cabra (MFR), Sushi Penguin (NFR), Skelicorn (MFR), Pancake Stack ×2, Aurora Fox (NFR) | **TheGamerNoob555Xd**: Haetae (FR) |
-| 02:11 | **backsiz**: Arctic Reindeer | **lujustIu**: Arctic Reindeer (FR) |
-| 02:11 | **angeIlicc**: Ribbon Seal (M) | **bibi_robloxz**: Purrowl (N) |
-| 02:11 | **superk51103**: Ride-A-Pet Potion | **justacute_girl26**: Boohoo ×6 |
-| 02:11 | **justacute_girl26**: Crystal Egg ×17, Alicorn | **littledebbiecakez**: Ride-A-Pet Potion |
-| 02:11 | **Hypsine**: Fly-A-Pet Potion | **MateoMario56**: Ride-A-Pet Potion, Snow Globe Box ×17 |
-| 02:11 | **j3vlousy**: Mochi Meow (M) | **L0V3L1MXTTY**: Snowshoe Hare (NFR) |
-| 02:11 | **GONEP12Y**: Ride-A-Pet Potion | **12emanuel07**: Reindeer Dragon ×16 |
+| 02:26 | **unicorrnwave21_alt**: Goose (R), Huntsman Robin, Dragonfly, Blue Whale | **Lil1chka1**: Turtle (R), Pig (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×6 |
+| 02:26 | **super_dishik**: Cherub Chipmunk (N) | **Gleider12344**: Retired Egg ×5 |
+| 02:26 | **super_dishik**: Little Lamb (N) | **1vrl0l**: Retired Egg ×8 |
+| 02:26 | **Noahisthebestaltx**: Bat Dragon, Angus Bull (M) | **em0ollie**: Parrot (FR), Crow, Crow (FR), Arctic Reindeer (NFR), Hedgehog ×2, Turtle (NFR), Lion, Arctic Fox |
+| 02:26 | **skib_ko14**: Happy Duckling (MR), Halloween White Ghost Dragon (FR) | **cookiearianna9210**: Shark Puppy |
+| 02:26 | **ALLYXXF0REVER**: 2022 Birthday Cupcake Shoes | **xXDestroyerCatXx**: Sushi Penguin (MFR) |
+| 02:26 | **lobinha360YTBR**: Three Blind Mice | **Yzmabeth**: Retired Egg ×4 |
+| 02:26 | **1aleishakym**: Snowy Fox (N) | **megafandetanjiro345**: Ride-A-Pet Potion |
+| 02:26 | **Proivoe98**: Frost Unicorn (R) | **Amvggaltacoount**: Ride-A-Pet Potion ×10 |
+| 02:26 | **VGLM05**: Harp Seal (MFR), Ballet Swan (MFR), Pain au Chat (MFR), Nebula Snake (MFR), Dire Wolf (M), Clementine Owl (M), Gummy Guana (MR), Beaver (M) | **sparklepepper5**: Copycat (MFR) |
+| 02:26 | **Cherridoll76**: Albino Monkey (MFR), Moon Rabbit (MR), Clover Cow (MR), Seagull (MR) | **kaylamicmi**: Border Collie (MFR) |
+| 02:26 | **1MZ03Y**: Cow (FR) ×4 | **Charlottesstxr**: Strawberry Hatchlings (MFR) |
+| 02:26 | **1aleishakym**: Reindeer, Sea Angel, Ghost Wolf (N) | **Zuminkikiki**: Ride-A-Pet Potion |
+| 02:26 | **kiwipoq**: Ride-A-Pet Potion ×6, Goose (R), Fly-A-Pet Potion | **TMDung20**: Arctic Reindeer (FR) |
+| 02:26 | **noahavago**: Frost Dragon (MFR) | **ise_0889**: Giraffe (FR), Cow (MFR), Crow (FR), Monkey King (MFR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
