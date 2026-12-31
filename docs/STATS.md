@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 14:16 UTC by the scrape workflow._
+_Updated 2026-12-31 14:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 14:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 77,238 | 2026-12-31T14:15 |
-| elve | 51 | 113,134 | 2026-12-31T14:16 |
+| amvgg | 51 | 77,546 | 2026-12-31T14:26 |
+| elve | 51 | 113,783 | 2026-12-31T14:25 |
 
-## AMVGG completed trades: 256,159 total
+## AMVGG completed trades: 256,190 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 2,532 |
+| 2026-12-31 | 2,563 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 14:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:15 | **kawaiMiku11**: Dalmatian (FR), Arctic Fox (R) | **Dain_x03**: Cow (FR), Lion (R), Arctic Fox (FR), Pink Cat (FR) |
-| 14:15 | **diamondwillow00**: Mochi Meow (M) | **GVORqW**: Dance of Hatchlings Sticker |
-| 14:15 | **Ellaspring5**: Rain Cloud Hat | **Rayacutiefamily**: S'mores Raccoon (M), Amami Rabbit |
-| 14:15 | **iam_moon12**: Fly-A-Pet Potion ×2, Chocolate Labrador (N) ×3 | **Official_Izachar3**: Ride-A-Pet Potion, Great Pyrenees (R), Irish Elk (NFR) |
-| 14:15 | **luvyerh**: Dog (MFR) | **realdevreq**: Ride-A-Pet Potion |
-| 14:15 | **123Itz_Charlotte**: Waffle Wyrm (N), Ride-A-Pet Potion | **anitis_baby**: Dragonfruit Fox |
-| 14:15 | **santiago645980**: Goldfish | **Damianonpoki**: Skunk |
-| 14:15 | **chapa4ka579**: Snowshoe Hare (M) | **UNICORNBUNNYLILLY**: Ride-A-Pet Potion |
-| 14:15 | **TMDung20**: Arctic Fox | **iceho0nie**: Fallow Deer (FR), Ride-A-Pet Potion ×2 |
-| 14:15 | **uu2i3iy**: Cow (FR) | **dearlyhenry**: Crocodile (R), Crocodile (FR), Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
-| 14:15 | **LLDoNiL**: Aurelicorn | **Arisha9038**: Fly-A-Pet Potion ×5 |
-| 14:15 | **funfwetticake**: Hero Gibbon, Brown Bear, Polar Bear, Hare, Ballet Swan | **versatilevictoria**: Orange Butterfly (MFR) |
-| 14:15 | **blackcupkakeuwu**: Groundhog (NFR), Sugar Glider, Arctic Fox, Tiny Wings, Ride-A-Pet Potion | **bbkxrby**: Groundhog (MFR), Paint Sealer |
-| 14:15 | **santiago645980**: Jekyll Hydra, Undead Jousting Horse (R) | **jpcrack2858**: Mini Pig |
-| 14:11 | **CEMEH_HOCKOB**: Fly-A-Pet Potion ×7 | **Lasagnalover391**: Ride-A-Pet Potion ×13 |
+| 14:26 | **NiKa67E**: Snowy Cookie, Purrowl, Three Blind Mice, Huntsman Robin, Alicorn | **W1nged_pearl134**: Ride-A-Pet Potion |
+| 14:26 | **Jackson1adoptme8**: Snowy Cookie (N) ×2 | **W1nged_pearl134**: Ride-A-Pet Potion |
+| 14:26 | **carolzinhac2009**: Candicorn (R) | **CuentaFake_84**: Ride-A-Pet Potion ×7, Pig (FR) |
+| 14:26 | **afissamuzfirah**: Ride-A-Pet Potion, Pet Handler Pro Certificate ×2 | **FroggeTopchik**: Dango Penguins (R), Golden King Penguin (FR), Lunar Gold Tiger (FR), Dire Wolf (NR), Shadow Dragon Ducky (F) |
+| 14:26 | **FroggeTopchik**: Puptune ×2, Black Rhino (M) | **hdveel66**: Ride-A-Pet Potion |
+| 14:26 | **Neroushi**: Crystal Egg ×18 | **prunus993**: Ride-A-Pet Potion |
+| 14:26 | **Ch1efsi**: Aurelicorn, Admin Abuse Egg ×3, Retired Egg ×3 | **meeptaser**: Maneki-Neko (MR) |
+| 14:26 | **alpplemoony**: Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×2, Dire Wolf (MFR) | **peachyy_hxrai**: Burger Bear (M) |
+| 14:26 | **gleackkero**: Giant Panda (FR) ×2, Cryptid (FR) | **Cristoferpro73739**: Monkey King (MFR), Tiny Wings |
+| 14:26 | **lapulisra**: Giant Anteater, Platypus, Spring Bunny Hood, Fly-A-Pet Potion, Flaming Fox | **vedx4jj**: Albino Monkey |
+| 14:26 | **Arteem_hii**: Christmas Egg | **Ziyoda23205**: Fly-A-Pet Potion ×12 |
+| 14:26 | **Neroushi**: Crystal Egg ×18 | **prunus993**: Ride-A-Pet Potion |
+| 14:26 | **sarahang3la**: Three Blind Mice (R) | **AMAZINGPOWERFUL456**: Angelic Mistletroll ×6 |
+| 14:26 | **KobyPlayyz**: Vol. 2 Pets Plus Sticker Pack, Paint Sealer ×3 | **AMAZINGPOWERFUL456**: Snow Globe Box ×16 |
+| 14:26 | **sirena2677**: Rain Cloud Hat, Munchkin Cat, Pig (FR), Great Pyrenees (NR), Spring Bunny Feet, Strawberry Hat, Chocolate Dutch Guinea Pig | **dearlyhenry**: Cabbit (R) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
