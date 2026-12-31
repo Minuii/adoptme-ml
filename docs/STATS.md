@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 07:41 UTC by the scrape workflow._
+_Updated 2026-12-31 07:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 07:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 65,320 | 2026-12-31T07:41 |
-| elve | 51 | 95,859 | 2026-12-31T07:40 |
+| amvgg | 51 | 65,467 | 2026-12-31T07:45 |
+| elve | 51 | 95,918 | 2026-12-31T07:46 |
 
-## AMVGG completed trades: 254,984 total
+## AMVGG completed trades: 254,991 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 1,357 |
+| 2026-12-31 | 1,364 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,6 +39,13 @@ _Updated 2026-12-31 07:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:45 | **rainbow_shiny152**: 2022 Birthday Party Horn, Rain Cloud Hat, Fly-A-Pet Potion, Admin Vision Cap, Tutu | **babibunn11**: Angel Wings |
+| 07:45 | **PrincessA1496**: Ride-A-Pet Potion ×6 | **xxmastercroxX2**: Unicorn (NFR) |
+| 07:45 | **Azamiscrt**: Angelic Mistletroll (N) ×5 | **Unicorn_Galaxy020**: Ride-A-Pet Potion |
+| 07:45 | **KuyenTime**: Turtle (NFR) ×2, Strawberry Hatchlings | **NathanPlayz83**: Strawberry Shortcake Bat Dragon (NFR) |
+| 07:45 | **hs3231**: Tropical Surge Mega Neon Paint, Turkey Plush, Horse Plush, Polar Bear Plush, Cauldron Stroller | **Niki_Sun1**: Fly-A-Pet Potion |
+| 07:45 | **KGGO286**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3, Ice Cream Hermit Crab | **Qt_niyahboo**: Lion Cub, Binturong |
+| 07:45 | **CLAW_OJ**: Goose (FR), Kangaroo (FR), Crocodile (FR), Arctic Fox (R), Meerkat, Jester Dragon ×2 | **KotMonster7**: Evil Unicorn (FR) |
 | 07:41 | **Usagymnastics8**: Admin Abuse Egg ×6, Fairytale Egg ×3, Admin Abuse Box ×5 | **only2dani**: Classic Trade Stand |
 | 07:41 | **awita_92729**: Seabed Creeper (MR), Liger (M) | **sprinklekinley**: Strawberry Tortle (FR) |
 | 07:41 | **bquieet**: Strawberry Shortcake Bat Dragon (R), Chocolate Chip Bat Dragon (FR), Aurelicorn (R), Aurelicorn, Ride-A-Pet Potion | **multicuenta_defran**: Cryptid (FR) |
@@ -47,13 +54,6 @@ _Updated 2026-12-31 07:41 UTC by the scrape workflow._
 | 07:41 | **yodewrong**: Latte Kitsune (MFR), Ride-A-Pet Potion | **iDejaeast**: Goose |
 | 07:41 | **19391pancho**: Rainbow Maker ×4, Unicorn Horn, 2022 Birthday Party Hat | **Pxrozcoyg**: Cabbit (MFR) |
 | 07:41 | **Rose1616160**: Fly-A-Pet Potion | **Ye_amhere**: Duck Stroller |
-| 07:41 | **KuyenTime**: Turtle (NFR) ×2, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **pepapepa333**: Chocolate Chip Bat Dragon (NFR) |
-| 07:41 | **meeptaser**: Strawberry Hatchlings, Snow Monkey | **CuteH0tLatinaUwantMe**: Aurelicorn |
-| 07:41 | **sos_sos2204**: Turtle (FR) | **lotusadmiration**: Fairy Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 07:41 | **t0mbston2e**: Cow (NFR), Blue Dog (NFR), Kangaroo (NFR) | **Riikka_Takanashiii**: Crow (FR) |
-| 07:36 | **bastiANIT01**: African Wild Dog (N) | **Hikonik**: Goose (NFR), Dalmatian (FR), Alpaca, Cabbit ×2, Siamese Cat (NFR) ×2, Cow (FR) |
-| 07:36 | **H3ARTSANGI3X**: Fly-A-Pet Potion, Ride-A-Pet Potion, Vanilla Penguin | **XxNoso4ek_DreamsxX**: Lebkuchilla ×4 |
-| 07:36 | **Sumay_118**: Ride-A-Pet Potion, Donut Stroller | **KotMonster7**: Chocolate Dutch Guinea Pig |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
