@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 11:31 UTC by the scrape workflow._
+_Updated 2026-12-31 11:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 11:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 71,973 | 2026-12-31T11:31 |
-| elve | 51 | 105,719 | 2026-12-31T11:31 |
+| amvgg | 51 | 72,301 | 2026-12-31T11:41 |
+| elve | 51 | 106,346 | 2026-12-31T11:40 |
 
-## AMVGG completed trades: 255,630 total
+## AMVGG completed trades: 255,650 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 2,003 |
+| 2026-12-31 | 2,023 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 11:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:31 | **3uneo**: Fly-A-Pet Potion | **77iixll**: Pet Handler Pro Certificate |
-| 11:31 | **DragonobEagle81350**: Therapy Dog (M), Bunny Swirl (MR), Unicorn Horn, Lavender Dragon, Majestic Pony | **summerdounut123**: Cabbit (FR) |
-| 11:31 | **amvggalt1**: Candyfloss Mega Neon Paint | **mimi_carts**: Ride-A-Pet Potion |
-| 11:31 | **snkkis**: Cupid Dragon (NFR) | **lolo_gils**: Candyfloss Chick (FR), Ride-A-Pet Potion ×4, Fly-A-Pet Potion |
-| 11:31 | **brrrparaim**: Sakura Spirit (R), Fly-A-Pet Potion | **Slay_adopt251**: Frost Fury (FR) |
-| 11:31 | **SASKN1316**: Peppermint Penguin, Kangaroo (FR), Dragonfruit Fox (FR) | **ImHelaSlow**: Mini Pig (F) |
-| 11:31 | **Skygui777**: Mermicorn (FR) | **V4mp_Z4yd3n**: Fly-A-Pet Potion ×18 |
-| 11:31 | **samesame1279**: Dango Penguins (MFR), Kiwi (M) | **Van_Preppy**: Ice Cream Hermit Crab (MFR) |
-| 11:31 | **nehaplayz_yt4**: Candy Hare (MFR), Golden Hamster (MFR) | **Van_Preppy**: Christmas Pudding Pup (MFR) |
-| 11:31 | **Daniela5538**: Lion (MFR), Strawberry Shortcake Bat Dragon (FR), Arctic Reindeer (FR), Kangaroo (NFR), Mermicorn (FR), Sugar Glider (FR), Turtle (FR) ×4, Alpaca ×3, Dalmatian (R), Cow (FR) ×2, Mini Pig, Goose | **ulxtraviolence**: Bat Dragon (FR), Ride-A-Pet Potion |
-| 11:31 | **ExclusiveWoo**: Chocolate Dutch Guinea Pig (FR) ×2 | **Xxsunflower_watherxX**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 11:31 | **IvanchikWW778**: Alicorn (NR) | **jejejrfdrdv**: Ride-A-Pet Potion |
-| 11:31 | **TMDung20**: Arctic Fox | **prosigmababav**: Ride-A-Pet Potion ×11 |
-| 11:31 | **Sleepy_Sonya112**: Fly-A-Pet Potion ×3, Cattuccino, Snowy Cookie, Stray Cat Dragon | **AyiGamerUwu**: Ride-A-Pet Potion ×6 |
-| 11:31 | **Milana_96393p**: Pig (FR), Pig (R), Peach Owl | **2_1112210**: Kangaroo (R), Polar Bear (FR), Ride-A-Pet Potion ×2 |
+| 11:41 | **Zvezdanax6**: Turtle (FR), Candicorn (R), Munchkin Cat (R), Fly-A-Pet Potion, Rubber Ducky (M) | **jebh82ok**: Dalmatian (FR) |
+| 11:41 | **Siggma794**: Gaelic Fae (NFR) | **Leolilyheng**: Fallow Deer (R) |
+| 11:41 | **sveonghyeon**: Reindeer Dragon ×16 | **canadiana_5491**: Ride-A-Pet Potion |
+| 11:41 | **flufflyyxiaaa**: Ride-A-Pet Potion ×2 | **syzreenn**: Flaming Fox |
+| 11:41 | **4Holic7**: Penguin (FR) | **anaataccia**: Ride-A-Pet Potion |
+| 11:41 | **kawaiMiku11**: Kangaroo, Crocodile, Fly-A-Pet Potion, Gemstone Egg | **sos666653**: Sugar Glider (R) |
+| 11:41 | **kh6rin**: Snowy Cookie ×8 | **Hellokittyfan3192**: Ride-A-Pet Potion |
+| 11:41 | **Astro_Queen2749**: Koi Carp (MFR) | **Luna_Loud096**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 11:41 | **summerdounut123**: Munchkin Cat (R) | **Miasgossping**: Black Macaque (M), Mr. Whiskerpips (M) |
+| 11:41 | **karamelka486**: Dalmatian (R), Albino Monkey (R), Fly-A-Pet Potion | **Rug_Rat201**: Rainbow Maker |
+| 11:41 | **XKR1ST1NAxxx**: Fly-A-Pet Potion ×2, Hamster, Pain au Chat | **Frosty_Sugar7**: Ride-A-Pet Potion ×4 |
+| 11:41 | **ShinyWrenl213hv**: Reindeer Dragon ×17 | **yebbo12**: Ride-A-Pet Potion |
+| 11:41 | **hjddddb55516**: Fly-A-Pet Potion ×5 | **mara_2015154**: Strawberry Hatchlings (FR) |
+| 11:41 | **yeahimswagyeah**: Crow (FR), Shrew (FR) | **GpaSntsaisquoi**: Goose (FR), Siamese Cat (FR), Cow (FR), Shark Puppy (FR), Kangaroo (NFR) |
+| 11:41 | **DRZeBRol**: Well, Actually Walrus Sticker ×9 | **Gonzpro5858**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
