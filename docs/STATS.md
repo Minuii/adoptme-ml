@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 03:26 UTC by the scrape workflow._
+_Updated 2026-12-31 03:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 03:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 56,928 | 2026-12-31T03:25 |
-| elve | 51 | 83,366 | 2026-12-31T03:25 |
+| amvgg | 51 | 57,095 | 2026-12-31T03:31 |
+| elve | 51 | 83,441 | 2026-12-31T03:31 |
 
-## AMVGG completed trades: 254,264 total
+## AMVGG completed trades: 254,289 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 637 |
+| 2026-12-31 | 662 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 03:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:25 | **miffy444444**: Aurelicorn | **baothach13**: Lebkuchilla ×10 |
-| 03:25 | **Reimii00**: Peacock (MFR), Albino Monkey (R), Spring Bunny Hood | **catdonut37**: Chocolate Chip Bat Dragon (FR) |
-| 03:25 | **Lumina20265**: Fly-A-Pet Potion, Ride-A-Pet Potion ×7 | **nafisa_ajalah**: Strawberry Hatchlings |
-| 03:25 | **Vanillacxppuccino**: Reindeer Dragon ×5 | **yokitten0**: Ride-A-Pet Potion |
-| 03:25 | **slyhalisa**: Copycat, Fly-A-Pet Potion, Tuxedo Cat | **pizza234567810**: Fallow Deer |
-| 03:25 | **deandrapisang**: Rain Cloud Hat, Munchkin Cat, Chocolate Dutch Guinea Pig (N), Great Pyrenees (NR), Spring Bunny Feet, Strawberry Hat, Chocolate Dutch Guinea Pig, Ride-A-Pet Potion, Shih Tzu (M), Well, Actually Walrus Sticker | **sirena2677**: Cabbit (FR) |
-| 03:25 | **LieutenantRossi_01**: Evil Unicorn (FR), White Sand Dollar (MR), Ride-A-Pet Potion | **Urf4v_earthling**: Mini Pig (NFR) |
-| 03:25 | **mimoiroblox1**: Owl (FR), Puffin (NFR) | **Tokiortz**: Cabbit (NFR), 2022 Birthday Cake, Strawberry Tortle (NR), Munchkin Cat (N) |
-| 03:25 | **Gluminnn**: Goose (NFR), Chocolate Chip Bat Dragon (FR) | **kittietaiI**: Aurelicorn (MFR) |
-| 03:25 | **Zukiemido_07**: Snowy Fox ×4 | **Graceydinh22**: Ride-A-Pet Potion |
-| 03:25 | **DisneySideMilli**: Cake Friend, Great Pyrenees, Moon Rabbit, Flower Power Duckling, Ride-A-Pet Potion | **trustsushi**: Brown Bear |
-| 03:25 | **clalouetciedh**: Dragonfly ×18 | **hhhauntedddd**: Ride-A-Pet Potion |
-| 03:25 | **Y2LK4Z**: Ride-A-Pet Potion ×2 | **roxceie**: Fly-A-Pet Potion |
-| 03:25 | **graysonafkgrinding**: Giraffe (FR), Cryptid (FR), Cabbit (FR), Lebkuchilla (M), Groundhog (R), Lamb (NFR), Swan (NFR), Swan ×2, Meerkat (R), Meerkat | **Cinzsins**: Shadow Dragon (FR) |
-| 03:25 | **Usuario30x**: Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings, Turtle (FR), Pink Cat, Elephant (R), Ride-A-Pet Potion | **Ajbojoapple**: Evil Unicorn (FR) |
+| 03:31 | **super_dishik**: Puma (N) | **Alexistee1**: Retired Egg ×4 |
+| 03:31 | **Pauugula**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5, Alicorn (R), Parakeet (R) | **ErikaLa_Proxd**: Arctic Fox (R) |
+| 03:31 | **princess_pizzanice**: Snowy Walrus (M) ×3 | **Panci_Terbang33**: Fly-A-Pet Potion |
+| 03:31 | **xoxoletter**: Munchkin Cat (MFR), Cherry-On-Top | **Valenchdd2**: Unicorn Horn, 2022 Birthday Cake, Rain Cloud Hat, Tiny Wings ×2, Toaster Hat, Ice Cream Cone Hat, 2022 Birthday Party Horn |
+| 03:31 | **xxxarix20**: Aurelicorn | **pinkyqpie12**: Strawberry Hatchlings |
+| 03:31 | **xxxarix20**: Owlbear (NR) | **heladitoooUnU**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion |
+| 03:31 | **xxxarix20**: Fairy Bat Dragon (FR) | **IMAO_Kiy23ALT**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion ×4 |
+| 03:31 | **csg8r**: Crocodile (R), Pig (FR), Ride-A-Pet Potion ×3 | **ophyns**: Sea Slug, Jellyfish (FR), Ring-Tailed Lemur (R), Hyena (R) |
+| 03:31 | **FischFartFarmer98**: Eggnog Dog (M) | **Xxsunflower_watherxX**: Ride-A-Pet Potion ×3 |
+| 03:31 | **HannaMontanasing**: Frostbite Bear, Santa Hat, Pink Cat Ear Headphones, Burger Boots | **Leolilyheng**: Black Macaque (MR) |
+| 03:31 | **noalins2**: Pig (FR), Silly Duck, Unicorn (R), Ride-A-Pet Potion ×3 | **Jeziella12**: Elephant (R) |
+| 03:31 | **0nionkitty**: Angus Cow (MR), Ride-A-Pet Potion, Retired Egg | **hxcrtw1**: Fly-A-Pet Potion |
+| 03:31 | **flopi_luu0**: Spring Bunny Hood, White Chef Hat ×3, Rain Boots, Chef Hat, Pink Heart Glasses, Pink Cat Ear Headphones, Bready Necklace ×2, Burger Boots, Cotton Candy Hat, Dumpling Friend Hat, Butter Knife ×2, Tutu ×2, Cupcake Sprinkle Wings | **kaibodydump**: Copycat (NFR) |
+| 03:31 | **LYUXYLY**: Albino Monkey (FR), Ride-A-Pet Potion | **ElyTheEpicBely**: Kangaroo (R) |
+| 03:31 | **PrincessA1496**: Ride-A-Pet Potion ×2 | **unicornuwuboyhaha**: Spring Bunny Nose |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
