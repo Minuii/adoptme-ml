@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 17:01 UTC by the scrape workflow._
+_Updated 2026-12-31 17:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 17:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 82,619 | 2026-12-31T17:01 |
-| elve | 51 | 120,455 | 2026-12-31T17:01 |
+| amvgg | 51 | 82,942 | 2026-12-31T17:11 |
+| elve | 51 | 121,140 | 2026-12-31T17:10 |
 
-## AMVGG completed trades: 256,797 total
+## AMVGG completed trades: 256,834 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 3,170 |
+| 2026-12-31 | 3,207 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 17:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:01 | **widagda88**: Reindeer Dragon ×16 | **SirenElips**: Ride-A-Pet Potion |
-| 17:01 | **luvliehanni**: Angelic Mistletroll (N) ×8 | **sefvioo**: Pet Handler Pro Certificate |
-| 17:01 | **XEIOyuH**: Munchkin Cat ×2, Toaster Hat, Fallow Deer, Ice Cream Cone Hat | **On3gtive**: Mini Pig (FR) |
-| 17:01 | **lovedlettters**: Ride-A-Pet Potion | **frankiex804**: Reindeer Dragon ×16 |
-| 17:01 | **DRZeBRol**: Pig (FR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion | **Icerbx_05**: Fairy Bat Dragon (FR) |
-| 17:01 | **XxLittleLeoxX1**: Unicorn Horn | **kaibodydump**: Turtle |
-| 17:01 | **vfmpyre**: Punk Pony (MFR), Robo Dog (NFR) | **stxrfloq**: Unicorn (NFR) |
-| 17:01 | **0nlyyongjinn**: Rainbow Maker, Tiny Wings | **1dayto100dayrich09**: Frostbite Bear (MFR) |
-| 17:01 | **Yasaas13**: Giraffe (FR), Candicorn (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **dirppyunicorn**: Cabbit ×9, Goose |
-| 17:01 | **ordinarythingsx**: Dragon Breath Animated Sticker | **sleepy_s0ren**: Ride-A-Pet Potion |
-| 17:01 | **kiw2wi**: Pig (FR), Vampire Dragon (FR), Christmas Pudding Pup (R), Owlbear, Harp Seal (NR), Dancing Dragon (FR), Arctic Dusk Dragon (R), Leviathan (FR), Ballet Swan (R), Lavender Dragon (FR), Husky (FR), Fly-A-Pet Potion ×7 | **Dina95087**: Mini Pig (FR) |
-| 17:01 | **Skat3rRogu3Primal49**: Pink Cat Ear Headphones | **SillySausage707**: Dragonfruit Fox |
-| 17:01 | **vlados_krash**: Pig (NFR), Pig (F), Arctic Fox (FR), Arctic Fox (R) ×2, Arctic Fox, Ride-A-Pet Potion ×3 | **PhD_Morpheus**: Cow (NFR) |
-| 17:01 | **qesangrahan**: Christmas Spirit (MR) | **Luna_Loud096**: Ride-A-Pet Potion ×5 |
-| 17:01 | **hails2780**: Pupcicle (N) | **jessiequeen08**: Ride-A-Pet Potion |
+| 17:11 | **anutik_awesome**: Skelicorn (MFR) | **Luna_Loud096**: Ride-A-Pet Potion ×5 |
+| 17:11 | **v1ruzzs**: Cryptid (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **nulldurchzwei**: Rainbow Maker, Unicorn Horn |
+| 17:11 | **0nionkitty**: Groundhog (R) | **caprisun_0702**: Spring Bunny Hood |
+| 17:11 | **vrtualreaper**: Ride-A-Pet Potion, Garden Egg ×3 | **Yasya_228woman**: Pirate Ship House |
+| 17:11 | **dtOvsq**: Ranger Beaver (NFR), Ram (N), Ride-A-Pet Potion, Spring Bunny Nose | **Iggyottoe**: Pig |
+| 17:11 | **jatajina**: Frostbite Bear, Ride-A-Pet Potion ×3, Burger Boots | **TTZombeymaudado**: Aurelicorn |
+| 17:11 | **000200020002TYS**: Cryptid (FR), Fallow Deer (R) ×2, Shark Puppy, Choco Penguin (MFR), Dire Wolf (MFR), Red Squirrel (MFR), Tan Chow-Chow (MFR), Zombie Wolf (NR), Elephant (R), Drake | **roykingoftheworld**: Parrot (FR) |
+| 17:11 | **Xxcookie12364**: Ice Cream Hermit Crab (MFR), Ghost Bunny (FR), Rainbow Stroller | **annnwwy9**: Vanilla Penguin (M), German Shepherd (MFR) |
+| 17:11 | **Zaynah1233345**: Ride-A-Pet Potion | **inquistorkitty26**: Hoverboard, Tulip Stroller |
+| 17:11 | **prolugot**: Lava Dragon (R) | **Yumi_Rose8**: Ride-A-Pet Potion ×3 |
+| 17:11 | **hogwartslover20000**: Kangaroo (R), Unicorn (MFR) | **amiaaaa20**: Siamese Cat (FR) |
+| 17:11 | **mushroomsaremyfav2**: Moose Calf (MFR), Fly-A-Pet Potion | **lese4ka_em**: Turtle (NFR) |
+| 17:11 | **josePC245**: Unicorn (MFR), Jester Dragon (FR), Halloween White Ghost Dragon (FR) | **lovelydove480**: Candicorn (FR) |
+| 17:11 | **Luna_Loud096**: Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **rubyluisa25**: Ornate Horned Frog (MFR) |
+| 17:11 | **Luna_Loud096**: Ride-A-Pet Potion ×18 | **roykingoftheworld**: Red Squirrel (MFR), Tan Chow-Chow (MR), Dire Wolf (MFR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
