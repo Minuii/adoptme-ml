@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 22:26 UTC by the scrape workflow._
+_Updated 2026-12-31 22:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 22:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 92,658 | 2026-12-31T22:26 |
-| elve | 51 | 134,890 | 2026-12-31T22:25 |
+| amvgg | 51 | 92,775 | 2026-12-31T22:31 |
+| elve | 51 | 134,939 | 2026-12-31T22:31 |
 
-## AMVGG completed trades: 257,928 total
+## AMVGG completed trades: 257,931 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 4,301 |
+| 2026-12-31 | 4,304 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,6 +39,9 @@ _Updated 2026-12-31 22:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 22:31 | **Diec19Nuevec**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 | **GONEP12Y**: Strawberry Hatchlings |
+| 22:31 | **emily_lup36**: Castle Hermit Crab (MFR) | **DakotaInLA**: Frostbite Cub (MR) |
+| 22:31 | **MILKY_GALAXYGUMMY**: Pet Handler Pro Certificate | **sxaeqdw**: Ride-A-Pet Potion ×2 |
 | 22:26 | **Rryiiaaaoo**: Snow Monkey (MR), Boohoo (M) | **Creepy_D0II**: Dragonfruit Fox (MFR), Pupcake (MFR) |
 | 22:26 | **AdoptmeLola_5**: Toasty Red Panda (M) | **merigN_amica**: Pupcicle (M) |
 | 22:26 | **starsOwners**: Diamond Butterfly, Munchkin Cat, Shark Puppy, Tiny Wings, Blue Dog, Cupid Dragon (FR), Fallow Deer (R), Royal Mistletroll (R), Royal Mistletroll, Matcha Cat, Frost Fury (R), Arctic Fox (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **lolo_gils**: African Wild Dog (FR) |
@@ -51,9 +54,6 @@ _Updated 2026-12-31 22:26 UTC by the scrape workflow._
 | 22:26 | **ferxnanx**: Shrew (R), Dragonfruit Fox, Violet Butterfly (R) | **mushromsubstrate**: Strawberry Hatchlings |
 | 22:26 | **Neroushi**: Crystal Egg ×18 | **xuualo**: Ride-A-Pet Potion |
 | 22:21 | **superrcricchio**: Toasty Red Panda (N), Tuxedo Cat | **jakeplayzroblox237**: Chocolate Dutch Guinea Pig ×2 |
-| 22:21 | **superrcricchio**: Toasty Red Panda (N), Tuxedo Cat | **jakeplayzroblox237**: Chocolate Dutch Guinea Pig ×2 |
-| 22:21 | **vynllama**: Candy Hare (MFR), Ride-A-Pet Potion | **Siren_AriaBlaze**: Slime (NR), Leopard Cat (MR), Frost Fury (FR) ×4 |
-| 22:21 | **yelllley8**: Arctic Reindeer (FR), Ride-A-Pet Potion | **ashsprda**: Aurelicorn (NFR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
