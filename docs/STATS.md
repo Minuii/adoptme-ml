@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 18:41 UTC by the scrape workflow._
+_Updated 2026-12-31 18:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 18:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 85,815 | 2026-12-31T18:41 |
-| elve | 51 | 125,071 | 2026-12-31T18:40 |
+| amvgg | 51 | 85,989 | 2026-12-31T18:46 |
+| elve | 51 | 125,126 | 2026-12-31T18:46 |
 
-## AMVGG completed trades: 257,177 total
+## AMVGG completed trades: 257,211 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 3,550 |
+| 2026-12-31 | 3,584 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 18:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:41 | **roblox_user_7336608936**: Strawberry Hatchlings (NFR) | **Swirl_ice12**: Aurelicorn (N) |
-| 18:41 | **Sonya_idkpon**: Ride-A-Pet Potion | **me0owyysz**: Hamster (FR), Choco Penguin, Chihuahua |
-| 18:41 | **archie_290**: Ride-A-Pet Potion | **BALLERINA_EMI**: Paint Sealer ×18 |
-| 18:41 | **zloebankas**: Hedgehog (FR) | **Warhawks102**: Cow (FR) ×2 |
-| 18:41 | **Ate_rheyaltaccount**: Arctic Fox (FR), Arctic Fox (R), Arctic Fox | **KIRSIKOOK2**: Peppermint Penguin (FR) |
-| 18:41 | **Bluekitty0210**: Kiwi Kiwi ×2, Choco Penguin | **W0rthLess97**: Ride-A-Pet Potion |
-| 18:41 | **juie100**: 2022 Birthday Cupcake Shoes, 2022 Birthday Party Horn, 2022 Birthday Confetti Cannon | **fluffyunicorns_932**: Wood Pigeon (MFR) |
-| 18:41 | **barrackpalinka1**: Irish Water Spaniel (R), Copycat, Prismatic Butterfly | **Dinkarrt**: Cuddly Candle (MFR) |
-| 18:41 | **H23rtCrush**: Kangaroo (FR), Candicorn (R) | **Yasya_228woman**: Chocolate Chip Bat Dragon (FR) |
-| 18:41 | **PhD_Morpheus**: Ride-A-Pet Potion | **eupfdiva**: Candy Cane Snail, Cherub Chipmunk, Turtle Doves, Tree Sasquatch, Stygian Owl |
-| 18:41 | **Miner_Beast34**: Ride-A-Pet Potion, Mighty Haetyphoon Animated Sticker | **evqnrae**: Dire Stag (R) |
-| 18:41 | **grumbo47**: Frost Dragon (MFR), Frost Dragon (FR) | **Shhdhehdneirjndnd**: Owl (MFR), Farm Egg, Dalmatian (FR) |
-| 18:41 | **Thebossoflaughter**: Cow (MFR), Hare (MR) | **kaibodydump**: Sea Slug (MFR), Cabbit (NFR), Fresh Seafoam Mega Neon Paint |
-| 18:41 | **Natsumik_Life**: Winter Doe | **hopia00**: Raccoon |
-| 18:41 | **CocaKate07**: Ride-A-Pet Potion | **noruega54321**: Reindeer |
+| 18:46 | **Alt_alttttAngel**: Galaxy Explorer Helmet, Slimingo Feather Teleporter, Mr. Whiskerpips, Patchy Bear (N), Marshmallow Stand | **adoptmejourney83**: Pink Cat Ear Headphones |
+| 18:46 | **aaaaaisko**: Strawberry Hatchlings (FR), Strawberry Hatchlings (R), Ride-A-Pet Potion ×2 | **Mousepiggyofc**: Albino Monkey (FR) |
+| 18:46 | **Neonwolf7001**: Mochi Meow (NR) | **melynagamer3**: Ride-A-Pet Potion |
+| 18:46 | **gnab97cb**: Admin Vision Glasses, Admin Vision Cap | **GAV_6066**: Ride-A-Pet Potion ×2 |
+| 18:46 | **Dazzzle_1**: Ride-A-Pet Potion ×7, Gecko (N) | **deepspokenthoughts**: Strawberry Hatchlings (R) |
+| 18:46 | **Wildflower_461**: Moonpine (M) | **PhD_Morpheus**: Ride-A-Pet Potion |
+| 18:46 | **bunnyhopmadness**: Candyfloss Chick (MFR), Happy Clam (MFR), Pretty Pony (MFR), Onza (M) | **PSYCH04HIM**: Hot Doggo (MFR) |
+| 18:46 | **TrvstedEmX**: Chihuahua ×10 | **Bunny_189659**: Fly-A-Pet Potion |
+| 18:46 | **PrincessA1496**: Reindeer Dragon ×17 | **rockyyyy_67**: Ride-A-Pet Potion |
+| 18:46 | **AmyBeestar**: Admin Abuse Egg | **GamerGirl_funneh16**: Gingerbread Friend |
+| 18:46 | **xwavtt**: Christmas Spirit (NF) | **kittykatloverrr1**: Goldhorn (R) |
+| 18:46 | **SassyVlada**: Fairy Bat Dragon (R), Crocodile (R) | **KittxnCakez**: Aurelicorn (NFR) |
+| 18:46 | **ambiguating**: Dango Penguins, Dragonfruit Fox | **LagnerVove**: Amethyst Skies Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Frosty Glow Mega Neon Paint |
+| 18:46 | **asardorrr**: Fly-A-Pet Potion ×12, Ride-A-Pet Potion ×4 | **sleepysmi**: Pelican |
+| 18:46 | **Maripose36**: Silly Duck (R) | **Yumi_Rose8**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
