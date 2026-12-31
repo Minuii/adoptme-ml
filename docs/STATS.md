@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 14:46 UTC by the scrape workflow._
+_Updated 2026-12-31 14:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 14:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 78,195 | 2026-12-31T14:46 |
-| elve | 51 | 114,503 | 2026-12-31T14:46 |
+| amvgg | 51 | 78,548 | 2026-12-31T14:56 |
+| elve | 51 | 115,007 | 2026-12-31T14:55 |
 
-## AMVGG completed trades: 256,288 total
+## AMVGG completed trades: 256,325 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 2,661 |
+| 2026-12-31 | 2,698 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 14:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:46 | **kmsForAPotato**: Crystal Egg ×18 | **prunus993**: Ride-A-Pet Potion |
-| 14:46 | **cookieuxblox**: Ninja Monkey (R) | **456mo_1009**: Reindeer Dragon ×18 |
-| 14:46 | **FB_imaya**: Pancake Stack | **luhvpawws**: Ride-A-Pet Potion ×3 |
-| 14:46 | **codasty15**: Fly-A-Pet Potion, Paint Sealer ×2 | **lvglckk**: Ride-A-Pet Potion ×2 |
-| 14:46 | **funfwetticake**: Unicorn (MFR), Unicorn (NFR) ×2, Unicorn (NR) ×2, Unicorn (FR), Unicorn (R), Unicorn ×2 | **kissndropdead**: Lavender Dragon (MFR) |
-| 14:46 | **skyess_divines**: Frost Dragon (FR), Ride-A-Pet Potion | **AltForGgg1**: Lion Cub (MFR), Ring-Tailed Lemur (MFR), Groundhog (MR), Unicorn Horn |
-| 14:41 | **Gudra98**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×2 | **shailalovesjesus**: Pig (FR) |
-| 14:41 | **wskdaks**: Munchkin Cat | **ellxsu**: Werewolf (FR), Ride-A-Pet Potion ×3 |
-| 14:41 | **Alya_13card**: Alicorn, Crystal Egg | **dailygrowtopia1**: Reindeer Dragon |
-| 14:41 | **Tokemon78**: Ride-A-Pet Potion ×13, Fly-A-Pet Potion | **deeplyblessed**: Munchkin Cat |
-| 14:41 | **121bannafreeicecream**: Ride-A-Pet Potion ×3 | **jejejrfdrdv**: Water Rabbit (N) |
-| 14:41 | **reko_2461**: Jester Dragon (FR) | **playshugerpup**: Ride-A-Pet Potion ×5 |
-| 14:41 | **depoxxxx0**: Owl (R) | **Tizzyzxh**: Strawberry Shortcake Bat Dragon (FR), Dalmatian (FR), Arctic Reindeer (FR), Monkey King (R), Tortuga de la Isla (NFR), Copycat (FR) |
-| 14:41 | **Neroushi**: Crystal Egg ×18 | **Gabrielle9058**: Ride-A-Pet Potion |
-| 14:41 | **Butyeli**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion ×5, Kitty Bat (MR) | **alipolinax**: Turtle (FR) |
+| 14:56 | **hong12342**: Alley Cat | **Dazzling_hazel**: Hare |
+| 14:56 | **Alina58586**: Chocolate Chip Bat Dragon (FR), Ride-A-Pet Potion, Fly-A-Pet Potion | **TOASTER_17362**: Cabbit (FR) |
+| 14:56 | **Caua08_Games**: Mexican Wolf (N), Orangutan (N), Bunny Swirl, Crystal Egg ×3, Stitches (N) | **MapleLull**: Ride-A-Pet Potion |
+| 14:56 | **11Anime_Love1**: Aurelicorn (NR) | **xgoatazoz**: Cow (FR) |
+| 14:56 | **innayaz**: Blue Boohoo Mega Neon Paint, Nutcracker Squirrel, Ezo Flying Squirrel ×16 | **UNICORNBUNNYLILLY**: Ezo Flying Squirrel (M) |
+| 14:56 | **Hi_iamcat2**: Giraffe (FR), Kangaroo (FR) | **yangor_uzbek100**: Owl (FR), Parrot (FR), Turtle (FR) |
+| 14:56 | **anutik_awesome**: Siamese Cat (FR), Siamese Cat | **lyrincally**: Chocolate Chip Bat Dragon (FR), Ghost Bunny (MFR) |
+| 14:56 | **Churrochen**: Kangaroo (FR), Albino Monkey (FR), Fallow Deer | **dagam78**: Blue Egg |
+| 14:56 | **Ameera_109**: Zombie Wolf (MFR) ×2 | **kamaphernelia**: Alley Cat (MFR) |
+| 14:56 | **admrestart67**: Polar Bear (NFR) | **facelessjack2021**: Munchkin Cat |
+| 14:56 | **Marisoluna05**: Pink Cat Ear Headphones | **xikell**: Pom Pom Lemming (M) |
+| 14:56 | **Nikolai200400**: Strawberry Shortcake Bat Dragon (FR), Strawberry Tortle (FR), Water Rabbit (MFR), Arctic Fox (FR), Tortoiseshell Guinea Pig, Strawberry Hatchlings, Husky, Lebkuchilla, Respectful Mustache | **harina700000**: Cryptid (FR) |
+| 14:56 | **descartesforthewin**: Ghostly Cat (MR), Ride-A-Pet Potion ×3, Snowball Pet | **Sillyseal_026**: Canadian Goose (MR) |
+| 14:56 | **Frits_Snoek**: Admin Abuse Box ×18 | **dailygrowtopia1**: Reindeer Dragon ×3 |
+| 14:56 | **AzamatR11**: Lion (FR), Cracked Egg | **MorvokCrown**: Crocodile (FR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
