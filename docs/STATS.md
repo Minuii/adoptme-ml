@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 01:26 UTC by the scrape workflow._
+_Updated 2026-12-31 01:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 01:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 52,695 | 2026-12-31T01:26 |
-| elve | 51 | 77,481 | 2026-12-31T01:25 |
+| amvgg | 51 | 52,871 | 2026-12-31T01:31 |
+| elve | 51 | 77,528 | 2026-12-31T01:31 |
 
-## AMVGG completed trades: 253,913 total
+## AMVGG completed trades: 253,927 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 286 |
+| 2026-12-31 | 300 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 01:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:31 | **kxttyzss**: Ride-A-Pet Potion, Purrowl (M) | **hxcrtw1**: Fly-A-Pet Potion |
+| 01:31 | **Valopraa01**: Pancake Stack, Strawberry Tortle, Fly-A-Pet Potion | **JaslynSalvatore**: Kangaroo (FR) |
+| 01:31 | **Adoptmetradingalt82**: Bat Dragon (FR) ×2, African Wild Dog (MFR), Cabbit (MFR), Pelican (MFR), Giant Anteater (MFR), Winged Tiger (MFR), Dalmatian (MFR), Caterpillar (MFR), Bush Elephant (MFR), Munchkin Cat (MFR), Dango Penguins (MFR) | **Marilynbrandt662**: Bat Dragon (MFR) |
+| 01:31 | **strawberry560976**: Cow (NFR), Hedgehog, Goose (FR), Cabbit (FR), Strawberry Hatchlings (MFR) | **Boo_kittykitty**: Blazing Lion (NFR) |
+| 01:31 | **448cyn844**: Caramelgeist (M) ×2 | **LinnaHilbert**: Ride-A-Pet Potion |
+| 01:31 | **Xxsunflower_watherxX**: Glormy Dolphin ×4 | **Agan654**: Fly-A-Pet Potion |
+| 01:31 | **Xxsunflower_watherxX**: Ride-A-Pet Potion ×2 | **Lem0n_org**: French Bulldog, Tuxedo Cat |
+| 01:31 | **aliwcorn**: Zombie Wolf (M), Mistletroll (M), Ghost Bunny | **Kyrbii1**: Unicorn Horn |
+| 01:31 | **MatiXD12306**: Crow (FR) | **Mikis_oll**: Cow (FR), Cow (R), Munchkin Cat (NR), Siamese Cat (R), Elephant (R), Fly-A-Pet Potion, Ride-A-Pet Potion, Lava Wolf (R) |
+| 01:31 | **ST4R_yb3r**: Hedgehog (FR), Lion (R), Lion | **GONEP12Y**: Strawberry Shortcake Bat Dragon (NFR) |
+| 01:31 | **m4j3st1c_z3r1**: Pet Handler Pro Certificate, Black Tiger (N), Snow Cat (N) | **fifififibab**: Ride-A-Pet Potion ×2 |
+| 01:31 | **Sarahi23685**: Paint Sealer ×4 | **chikilina12345679**: Dance of Hatchlings Sticker |
+| 01:31 | **nothingtossbd367**: Scarlet Butterfly ×2 | **OButterFlyPrincess0**: Happy Duckling |
+| 01:31 | **Fionaa_0099**: Shark Puppy (R) | **JellaBean13**: Ram (NR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4, Chihuahua, Alicorn |
 | 01:26 | **layan0hs**: Mule (MR) | **kehlani544**: Ram (MFR) |
-| 01:26 | **Santan0chka**: Strawberry Hatchlings (NFR), Strawberry Hatchlings (FR) | **BabyBacon_PoorSad**: Strawberry Shortcake Bat Dragon |
-| 01:26 | **hypnxticdata_altacc**: Shrew (NFR) | **roblox_user_7421502324**: Nessie (NFR) |
-| 01:26 | **super_dishik**: Bee | **NoAoyama**: Retired Egg ×4 |
-| 01:26 | **stargxldani**: Fallow Deer (MFR), Nessie (MFR), Caterpillar (MFR), Cow, Hot Doggo (R), Munchkin Cat (MR), 2022 Birthday Party Hat | **Amvgglushlife**: Balloon Unicorn (NFR) |
-| 01:26 | **LagnerVove**: Frosty Glow Mega Neon Paint, Rose Quartz Glow Mega Neon Paint | **addmysecondaccount**: Crystal Egg ×18 |
-| 01:26 | **Sksisisisiskskjssja**: King Bee (R), King Bee | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 01:26 | **N0tT4ils**: Bunny Swirl (N) | **Xxsunflower_watherxX**: Ride-A-Pet Potion ×2 |
-| 01:26 | **super_dishik**: Cotton Candy Hat, Ghost Kitty Backpack | **zarmeowz**: Axolotl (FR) |
-| 01:26 | **Glockcode17**: Crow (FR) | **Cristelmylovelove**: Frost Unicorn (MFR), Werewolf (FR), Arctic Fox, Brown Bear (FR) |
-| 01:26 | **448cyn844**: Caramelgeist (M) ×2 | **Agan654**: Ride-A-Pet Potion |
-| 01:26 | **Xbloomy_xxo**: Pink Heart Glasses, Tortoiseshell Guinea Pig | **fayesweet13**: Arctic Fox (R) |
-| 01:26 | **XXXXXXMOON98**: Siamese Cat | **Reya426**: Honey Badger (NR), Polar Bear |
-| 01:26 | **super_dishik**: Muskrat (N) | **Celeste_brain**: Retired Egg ×4 |
-| 01:26 | **super_dishik**: Buffalo (N) | **Celeste_brain**: Retired Egg ×2 |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
