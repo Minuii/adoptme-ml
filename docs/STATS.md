@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 22:16 UTC by the scrape workflow._
+_Updated 2026-12-31 22:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 22:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 92,366 | 2026-12-31T22:15 |
-| elve | 51 | 134,282 | 2026-12-31T22:16 |
+| amvgg | 51 | 92,658 | 2026-12-31T22:26 |
+| elve | 51 | 134,890 | 2026-12-31T22:25 |
 
-## AMVGG completed trades: 257,897 total
+## AMVGG completed trades: 257,928 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 4,270 |
+| 2026-12-31 | 4,301 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 22:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:15 | **Nastikstanos_2018**: Mini Pig (FR), Unicorn Horn ×2, 2022 Birthday Party Hat, 2022 Birthday Cake, 2022 Birthday Cupcake Shoes, Rain Cloud Hat, 2022 Birthday Party Horn, Toaster Hat ×2, Ice Cream Cone Hat ×2, Tiny Wings, Dragonfruit Fox | **Cinzsins**: Cow (MFR), Caterpillar, Meerkat |
-| 22:15 | **Dayann_39**: Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×2, Pet Handler Pro Certificate | **silly_goose12197**: Strawberry Tortle |
-| 22:15 | **caramel_chocolate908**: Strawberry Hatchlings | **uwulacometamales**: Chocolate Dutch Guinea Pig, Ram, Unicorn, Ride-A-Pet Potion, Tarsier (R), Pupcicle, Lebkuchilla, Toasty Red Panda, Burning Bunny, Respectful Mustache, Llamalush Purse Pet |
-| 22:15 | **72bzl**: Albino Monkey (FR), Clownfish (M), Aussie Egg | **tuffpose**: Chocolate Dutch Guinea Pig (MFR) |
-| 22:15 | **vaniix4_0**: Fallow Deer | **manucraftyt01tina**: Aurelicorn |
-| 22:15 | **Sugar_theduck**: Siamese Cat (FR), Tiny Whiskerpips | **muniradypa**: Elephant (FR), Caterpillar (FR) |
-| 22:15 | **Popa67524269**: Choco Penguin, Muskrat (N), Cocoadile (N), Dragonfly, Paint Sealer, Bee | **W1nged_pearl134**: Ride-A-Pet Potion |
-| 22:15 | **luvhlily**: Pet Handler Pro Certificate | **wxckysz**: Ride-A-Pet Potion ×2 |
-| 22:15 | **cinoooe**: Velocirooster (MFR) | **0002callum**: Kangaroo (NFR) |
-| 22:11 | **RobloxShandeee**: Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Cow (FR) ×6, Turtle (FR), Cow | **meisluvadoptme**: Giraffe (R) |
-| 22:11 | **Eyekonic_091**: Kangaroo (NFR), Ride-A-Pet Potion ×9 | **Pxstell_Starz**: Goose (FR) |
-| 22:11 | **cosa_azul**: Owl (FR), Hot Doggo (R), Cow, Siamese Cat (R), Candicorn (FR), Elephant (FR), Meerkat (NFR), Jester Dragon (NFR), Munchkin Cat, Pig (FR), 2022 Birthday Confetti Cannon, Pig, Blue Ringed Octopus (M), Flower Power Duckling (MR), Polar Bear, Fly-A-Pet Potion | **sigmaizzmailovvvv2**: Frost Dragon (NFR) |
-| 22:11 | **lifestyle1312**: Snow Monkey (N) | **gunsNroses5708**: Ice Cream Hermit Crab (N) |
-| 22:11 | **Nastikstanos_2018**: Unicorn Backpack, Ice Cream Cone Hat | **Xx_lxmwXx**: Toaster Hat |
-| 22:11 | **Slayqueen23079**: Fly-A-Pet Potion ×2 | **michaellynch2002**: Pet Handler Pro Certificate ×2 |
+| 22:26 | **Rryiiaaaoo**: Snow Monkey (MR), Boohoo (M) | **Creepy_D0II**: Dragonfruit Fox (MFR), Pupcake (MFR) |
+| 22:26 | **AdoptmeLola_5**: Toasty Red Panda (M) | **merigN_amica**: Pupcicle (M) |
+| 22:26 | **starsOwners**: Diamond Butterfly, Munchkin Cat, Shark Puppy, Tiny Wings, Blue Dog, Cupid Dragon (FR), Fallow Deer (R), Royal Mistletroll (R), Royal Mistletroll, Matcha Cat, Frost Fury (R), Arctic Fox (NFR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×4 | **lolo_gils**: African Wild Dog (FR) |
+| 22:26 | **0kayFranny**: Peppermint Penguin, Munchkin Cat | **Andres_agent**: Strawberry Shortcake Bat Dragon (FR) |
+| 22:26 | **GONEP12Y**: Ride-A-Pet Potion, Aurelicorn (R) | **YoSouYcaro**: Arctic Fox (R) |
+| 22:26 | **Aero_Rafa**: Bat Dragon (FR), Shark Puppy (R) | **dloxasteq2**: Shadow Dragon (FR), Giant Panda (FR), Strawberry Shortcake Bat Dragon (FR), Hare (MFR) |
+| 22:26 | **sakwrq**: Mexican Wolf (M), Samoyed | **its_chae9**: Samoyed (M) |
+| 22:26 | **friends_ismagic**: Cryptid (R) | **Roblokx10298**: Cow (FR), Elephant, Munchkin Cat (R), Shark Puppy (R), Goat (R), Christmas Pudding Pup ×2, Fly-A-Pet Potion ×5, Ride-A-Pet Potion, Brown-Chested Pheasant (N), Ibex (N) |
+| 22:26 | **HannaMontanasing**: Red Sand Dollar (MFR), Gingerbread Reindeer (MFR), Harp Seal (MFR) | **Alexbacons15**: Polar Bear (MFR) |
+| 22:26 | **ferxnanx**: Shrew (R), Dragonfruit Fox, Violet Butterfly (R) | **mushromsubstrate**: Strawberry Hatchlings |
+| 22:26 | **Neroushi**: Crystal Egg ×18 | **xuualo**: Ride-A-Pet Potion |
+| 22:21 | **superrcricchio**: Toasty Red Panda (N), Tuxedo Cat | **jakeplayzroblox237**: Chocolate Dutch Guinea Pig ×2 |
+| 22:21 | **superrcricchio**: Toasty Red Panda (N), Tuxedo Cat | **jakeplayzroblox237**: Chocolate Dutch Guinea Pig ×2 |
+| 22:21 | **vynllama**: Candy Hare (MFR), Ride-A-Pet Potion | **Siren_AriaBlaze**: Slime (NR), Leopard Cat (MR), Frost Fury (FR) ×4 |
+| 22:21 | **yelllley8**: Arctic Reindeer (FR), Ride-A-Pet Potion | **ashsprda**: Aurelicorn (NFR) |
 
 ## Elvebredd value changes: 67,539 since 2023-09-16
 
