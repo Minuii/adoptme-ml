@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2026-12-31 01:46 UTC by the scrape workflow._
+_Updated 2026-12-31 01:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2026-12-31 01:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 51 | 53,424 | 2026-12-31T01:45 |
-| elve | 51 | 78,176 | 2026-12-31T01:46 |
+| amvgg | 51 | 53,788 | 2026-12-31T01:56 |
+| elve | 51 | 78,946 | 2026-12-31T01:55 |
 
-## AMVGG completed trades: 253,971 total
+## AMVGG completed trades: 253,982 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2026-12-31 | 344 |
+| 2026-12-31 | 355 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
 | 2026-12-28 | 6,091 |
@@ -39,21 +39,21 @@ _Updated 2026-12-31 01:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:51 | **koeinaway1**: Cryptid (NFR), Snow Monkey (MFR), Panda (MFR), Moon Rabbit (MR) | **DiegoPro29328**: Peppermint Penguin (MFR) |
+| 01:51 | **Andres_agent**: Chameleon ×2, Squid ×2 | **menjivarm**: Fly-A-Pet Potion |
+| 01:51 | **heartofsorr0w**: Matcha Cat (MFR), Munchkin Cat (MFR), Hare (MFR) ×2, Ram (MFR) | **infrxmniiq**: Sugar Glider (MFR) |
+| 01:51 | **jeangot19**: Crystal Egg ×18 | **msgarcia4**: Ride-A-Pet Potion |
+| 01:51 | **AutoHasRisen**: Irish Water Spaniel (MFR), Rose Dragon (MR), Chocolate Dutch Guinea Pig (MR), Husky (MR) ×2, Phoenix (MR), 2D Kitty (MR), Flaming Fox (M), Velocirooster (M), Wooly Rhino (MR), Zombie Wolf (MR) ×2, Zombie Wolf (M), Jekyll Hydra (NFR), Arctic Reindeer (FR), Dalmatian (R), Dalmatian (FR), Dalmatian | **Marilynbrandt662**: Bat Dragon (FR) |
+| 01:51 | **thedayigotcatfished**: Crow (FR) | **Noahisthebestaltx**: Goldhorn (MFR) ×2, Dango Penguins (MFR), Pupcake (MFR), Kangaroo (NFR), Arctic Fox (FR) ×3, Sunglider (MFR), Dancing Dragon (FR), Ride-A-Pet Potion ×2 |
+| 01:51 | **super_dishik**: Water Opossum | **NoAoyama**: Retired Egg ×2 |
+| 01:51 | **jpcrack2858**: Cow, Fly-A-Pet Potion ×2 | **sweetn6thing**: Blue Egg |
+| 01:51 | **Thecupofkindness**: Puffer Fish (MFR), Ice Cream Cone Hat | **xHaiitsAlexax**: Dragonfruit Fox (MFR) |
+| 01:51 | **chelsearblx1**: Halloween Evil Dachshund (MR), Stingray (M) | **super_dishik**: Tilcayo |
+| 01:51 | **menjivarm**: Ride-A-Pet Potion ×3, Crystal Egg ×4 | **trustsushi**: Polar Bear |
 | 01:45 | **DanilloveKrus**: Frost Dragon (FR) | **caandynecklaces**: Turtle (NFR) ×2, Goose (R), Giant Anteater (N), Chicken (MFR), Halloween White Ghost Dragon (NFR), Caterpillar, Munchkin Cat (NR), Flamingo (FR), Bee (MR), Strawberry Hatchlings, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate |
 | 01:45 | **GabbrietteBechteI**: Cryptid (FR), Ride-A-Pet Potion ×4 | **Bigback1242225**: Siamese Cat (NFR), Strawberry Shortcake Bat Dragon (FR) |
 | 01:45 | **super_dishik**: Bandicoot (N) | **iisunflower_sunyy**: Retired Egg ×8 |
 | 01:45 | **INZD7**: Haetyphoon, Lebkuchilla, Patchy Bear (M), Snowy Walrus (N) | **mymylamoo1**: Mermaid Mansion |
-| 01:45 | **sunsetdaniiii**: Ride-A-Pet Potion, Chihuahua | **lunarodlox38**: Chocolate Dutch Guinea Pig |
-| 01:45 | **MarilynBrandt953**: Spring Bunny Nose, Spring Bunny Feet | **anaabananaaa11**: Ride-A-Pet Potion ×4 |
-| 01:45 | **Robloxian613444997**: Snowshoe Hare (N) | **tinerisarat**: Reindeer Dragon, Blue Cat (N), Pinkypillar (N) |
-| 01:45 | **Siren_AriaBlaze**: Waffle Wyrm, Skunk, Salamander, Magical Girl Car | **Lemurrie_Blaze**: Ride-A-Pet Potion |
-| 01:45 | **Cheesepuffs_007**: Ride-A-Pet Potion ×5, Christmas Pudding Pup | **XXAllyXX6_6**: Pig |
-| 01:45 | **UniStar_Rp01**: Alicorn (MFR) | **Candy_xfc01**: Ride-A-Pet Potion ×5 |
-| 01:45 | **TMDung20**: Ride-A-Pet Potion | **Ami_Mixed**: Chocolate Dutch Guinea Pig |
-| 01:45 | **Amika_onpaws**: Clockwork Mouse (MR) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 01:45 | **Koshka_Alinka8**: Goose | **fuyurki**: Strawberry Hatchlings (NFR), Spring Bunny Hood, Unicorn Backpack, Toasty Red Panda (N), Vanilla Penguin |
-| 01:45 | **piwonify**: African Wild Dog (FR), Unicorn Horn | **uandmeforever8**: Giant Panda (FR) |
-| 01:45 | **yuni89**: Arctic Dusk Dragon | **ikabackflip**: Ride-A-Pet Potion ×3 |
 
 ## Elvebredd value changes: 67,423 since 2023-09-16
 
