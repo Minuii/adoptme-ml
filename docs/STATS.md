@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 16:47 UTC by the scrape workflow._
+_Updated 2027-01-01 16:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 16:47 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 78,232 | 2027-01-01T16:46 |
-| elve | 52 | 114,286 | 2027-01-01T16:47 |
+| amvgg | 52 | 78,595 | 2027-01-01T16:56 |
+| elve | 52 | 115,027 | 2027-01-01T16:56 |
 
-## AMVGG completed trades: 260,950 total
+## AMVGG completed trades: 260,989 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 2,812 |
+| 2027-01-01 | 2,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 16:47 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:46 | **smetanik_77**: Sunglider (MFR) | **Pugfan947**: Fly-A-Pet Potion ×4 |
-| 16:46 | **Dohllylx**: Strawberry Shortcake Bat Dragon, Caterpillar | **hunterwarrior378**: Mini Pig (FR) |
-| 16:46 | **exlopal**: Cryptid (NFR), Mini Pig (NFR), Siamese Cat (NFR), Alpaca, French Bulldog (MFR), Unicorn Horn ×2, Haetae (FR) ×3 | **AhHU0**: Cryptid (MFR) |
-| 16:46 | **fandellazoosquad19**: Black Macaque (MFR) | **PEPSI4K0LA**: Koala (MFR) |
-| 16:46 | **TheBaconSup2**: Corgi (N), Orca (N), Purrowl (N), Black-Footed Ferret (N) | **His4lif3xx**: Ride-A-Pet Potion |
-| 16:46 | **fifififibab**: Strawberry Hatchlings (R), Jester Dragon ×2 | **Fxnggx2**: Crocodile (FR) |
-| 16:46 | **krytoutwix**: Patterns Egg, Stars Egg, Taco, Strawberry Shortcake | **Yourfavourited1mond**: Ride-A-Pet Potion |
-| 16:46 | **ii_q0wtn**: Rubber Ducky (M), Hooray, Ground Sloth, Rubber Ducky, Dugong, Clockwork Mouse, Bandicoot, Tree Frog, Stegosaurus, Snorgle, Pink Dog, Blue Cat, Kirin, Throwback Egg, Basic Egg | **JenAYshin_podpischik**: Ride-A-Pet Potion |
-| 16:46 | **Khadiheart**: Snowshoe Hare (M) | **SMARTDENZEL**: Ride-A-Pet Potion |
-| 16:46 | **ZapotLuckya1364**: Snowshoe Hare (M) ×18 | **Stopan820**: Ride-A-Pet Potion ×9 |
-| 16:46 | **V4mp_1respitt**: Crystal Egg ×15, Ride-A-Pet Potion | **Fast_Doggy**: Fly-A-Pet Potion |
-| 16:46 | **bearythesnaiI**: Alpaca (N), Ride-A-Pet Potion | **idontknowman981**: Alpaca (NFR) |
-| 16:46 | **ggggxddddnh**: Orchid Butterfly (MFR), Peppermint Penguin ×2, Tortoiseshell Guinea Pig (R) | **leentimoz**: Bat Dragon (FR), Parrot |
-| 16:46 | **foggyrainywaterfall**: Aurelicorn (NFR), Strawberry Tortle (FR) | **ArcheryProSJ**: Arctic Reindeer (FR) |
-| 16:46 | **luvyerh**: Candicorn (R), Ride-A-Pet Potion | **wjsjdgbdjdjf**: Candicorn (FR) |
+| 16:56 | **Gacha_3356**: Pink Cat (R) | **alankeke**: Lion Cub (R) |
+| 16:56 | **funfwetticake**: Unicorn (NFR) ×2, Unicorn (FR) | **flora_Love8**: Cake Friend (MFR) |
+| 16:56 | **Lilawqk**: Snowy Walrus (M) ×3 | **Qwerty6766721**: Fly-A-Pet Potion |
+| 16:56 | **Mariarbx77**: Kangaroo (FR), Fly-A-Pet Potion ×2 | **Pancakes12345678954**: Pig (FR), Pig |
+| 16:56 | **ccortiemma**: Giant Gold Scarab (R) | **adiorxsoph**: Axolotl (NFR) |
+| 16:56 | **yhunannpogi_123**: Snowy Cookie ×18 | **granatik710**: Fly-A-Pet Potion |
+| 16:56 | **sleepin9irl**: Fly-A-Pet Potion | **knaf_198**: Moon Rabbit (FR) |
+| 16:56 | **AL0HAABI**: Shark Puppy (R), Lion Cub | **f4nolian**: Nessie (NFR) |
+| 16:56 | **Tradinginadoptme_673**: Dodo (NFR), Tortuga de la Isla (R), Cake Friend (MR), Nessie (FR) | **thyrrone1**: Turtle (FR) |
+| 16:56 | **poposopapiso**: Owl (FR) | **yk_xlea**: Slime (MFR), Rose Dragon (NFR), Water Rabbit (MFR), Yeti (MR), English Sheepdog (M), Snowball Pet (MFR), Pig (R), Arctic Fox (FR), Golden Hamster (MR), Majestic Pony (NFR), Arctic Fox, Pumpkin Friend (MFR), Blue Ringed Octopus (MR), Red Squirrel (MFR), Albino Bat (MR), Therapy Dog (MFR), Kookaburra (NFR), Tortuga de la Isla (FR) |
+| 16:56 | **V4mp_1respitt**: Gemstone Egg ×3 | **GhostmvCodex180473**: Ride-A-Pet Potion |
+| 16:56 | **loadinqlila**: Aztec Egg ×2 | **sannarjk**: Paint Sealer |
+| 16:56 | **Valopraa01**: Owl (FR), Ride-A-Pet Potion ×5 | **dashe4kavbb**: Evil Unicorn (FR), Cabbit (FR), Kangaroo (NFR), Sugar Glider (FR) |
+| 16:56 | **N0ELSV1BE**: Cryptid (FR), Goose (FR) | **juju201048**: Giant Panda (FR) |
+| 16:56 | **fashiongirl_2013**: Dango Penguins ×5 | **Tradingti7batdragon**: Dango Penguins (NFR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
