@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 17:26 UTC by the scrape workflow._
+_Updated 2027-01-01 17:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 17:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 79,650 | 2027-01-01T17:25 |
-| elve | 52 | 116,339 | 2027-01-01T17:25 |
+| amvgg | 52 | 79,830 | 2027-01-01T17:31 |
+| elve | 52 | 116,411 | 2027-01-01T17:31 |
 
-## AMVGG completed trades: 261,115 total
+## AMVGG completed trades: 261,166 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 2,977 |
+| 2027-01-01 | 3,028 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 17:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:25 | **XstrcyAlt**: Tilcayo | **kennybear143**: Lebkuchilla (NFR) |
-| 17:25 | **awhxx_Sophiaa**: Rain Cloud Hat, 2022 Birthday Party Horn | **hi_loveshii**: Dragonfruit Fox (MFR) |
-| 17:25 | **Caveenx**: Alpaca (R), Goose (FR), Tiny Wings, Spring Bunny Hood | **Fabiros1214**: Cryptid (FR) |
-| 17:25 | **k365kk**: Undead Jousting Horse (FR), Rose Dragon (NFR) | **Proivoe98**: Hot Doggo (FR) |
-| 17:25 | **ihaveacrushk02**: Peppermint Penguin (FR), Peppermint Penguin | **BigGirlieOu0**: Kangaroo (FR) ×2, Strawberry Hatchlings (FR), Arctic Fox (R), Fly-A-Pet Potion, Ride-A-Pet Potion, Alley Cat |
-| 17:25 | **Gyuta003**: Ride-A-Pet Potion | **fifififibab**: Mr. Whiskerpips, Mrs. Whiskerpips, Maine Coon, Turtle Doves |
-| 17:25 | **jxm1e0c**: Sugar Axolotl (MFR), Royal Corgi (MFR) | **visualdesigners**: Moonbeam Peacock (MFR) |
-| 17:25 | **divinelyxe**: Cryptid (NFR), Fly-A-Pet Potion | **marshmealooo**: Cryptid (N) |
-| 17:25 | **TZY530**: Reindeer Dragon ×2 | **Voxrell**: Retired Egg ×9 |
-| 17:25 | **vedx4jj**: Spring Bunny Hood | **IXaviq**: Zombie Buffalo |
-| 17:25 | **cannotaffordme**: Arctic Fox | **Gl1ch3d_St4r**: Dragonfly Fairy Wings |
-| 17:25 | **Caxapok_12345564**: Arctic Reindeer (FR), Irish Water Spaniel, Vanilla Penguin (R), Ride-A-Pet Potion, Fly-A-Pet Potion | **manucraftyt01tina**: Dalmatian (FR) |
-| 17:21 | **Bits_rbx**: Nessie (NFR) | **lolo_gils**: Ride-A-Pet Potion ×17, Fly-A-Pet Potion |
-| 17:21 | **Furryinreallaif**: Golden Tortoise Beetle, Space Whale, Scarecrow Horse, Old King Coal, Hermit Crab ×2 | **Vfyftivv**: Ride-A-Pet Potion |
-| 17:21 | **leenofrappuccino**: S'mores Raccoon (MFR) | **starlight_shimmers2**: Ghost Dog (MFR), Ride-A-Pet Potion ×4, Paint Sealer |
+| 17:31 | **halloman549**: Clementine Owl (MR), Binturong | **Konras90**: Bee (MFR) |
+| 17:31 | **Lda280**: Strawberry Shortcake Bat Dragon (NR) | **queenprincessbaby14**: Haetae (FR), Lion Cub (FR) |
+| 17:31 | **dream_ponch**: Paint Sealer ×15 | **wiloo_3j**: Ride-A-Pet Potion |
+| 17:31 | **77iixll**: Business Monkey, Tree Frog (N), Reindeer Dragon | **Adore_Pandaz**: Ride-A-Pet Potion |
+| 17:31 | **vaqxyy**: Kangaroo (FR) | **noahiix5**: S'mores Raccoon (MFR) |
+| 17:31 | **Tree092109**: Fly-A-Pet Potion ×3 | **ssuinzx**: Aussie Egg |
+| 17:31 | **ZaneCrew12**: Snowy Cookie (N) ×12 | **M4ISIESFAVX0**: Ride-A-Pet Potion ×4 |
+| 17:31 | **CoralTyHAHA**: Mistletoe Mimic Dust, Gingerbread Friend ×2, Snowshoe Hare, Boohoo ×6, Snowy Cookie | **Tree092109**: Ride-A-Pet Potion |
+| 17:31 | **cannotaffordme**: Candy Cannon, Cryptid (R), Crocodile (FR) | **islandicsinger**: Frost Dragon (FR) |
+| 17:31 | **Lilawqk**: Snowy Walrus (M) ×3 | **laura_minmi**: Fly-A-Pet Potion |
+| 17:31 | **itz_sweert**: Lebkuchilla, Huntsman Robin, Donkey | **oh_eql**: Ride-A-Pet Potion |
+| 17:31 | **kingfromswedenbab**: Pet Handler Pro Certificate ×2, Ride-A-Pet Potion, Snowy Mammoth, Snowy Bear (N) | **pouPro_111**: Pine Marten (MFR) |
+| 17:31 | **cbmelissa**: Christmas Pudding House | **maplesinautumn**: Reindeer Dragon |
+| 17:31 | **Sharkpuppytofrost**: Aurelicorn | **aikosha_rdx**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
+| 17:31 | **Emophasegirl**: Pupcake | **cjut1i**: Classic Teapot (N) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
