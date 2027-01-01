@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 13:31 UTC by the scrape workflow._
+_Updated 2027-01-01 13:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 13:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 71,835 | 2027-01-01T13:31 |
-| elve | 52 | 104,572 | 2027-01-01T13:31 |
+| amvgg | 52 | 72,156 | 2027-01-01T13:41 |
+| elve | 52 | 105,243 | 2027-01-01T13:40 |
 
-## AMVGG completed trades: 260,169 total
+## AMVGG completed trades: 260,184 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 2,031 |
+| 2027-01-01 | 2,046 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 13:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:31 | **Lizetta1e21**: Many Mackerel | **pioweq01**: Fly-A-Pet Potion ×3 |
-| 13:31 | **TMDung20**: Turtle (FR) | **sofa474689**: Kangaroo (FR), Ride-A-Pet Potion ×7 |
-| 13:31 | **Isabella_W0lf2012**: Scarecrow (MR), Violet Friend (M) | **helloworldimurqueen**: Ride-A-Pet Potion ×2 |
-| 13:31 | **AmWillowHi**: Fly-A-Pet Potion ×8 | **facelessjack2021**: Munchkin Cat |
-| 13:31 | **CatcCat_CatCat**: Christmas Pudding Pup (MFR), Snow Monkey (MFR), Catte (MFR) | **scarIetashes**: Munchkin Cat (MFR) |
-| 13:31 | **kitty_303303303**: Crocodile (FR), Ride-A-Pet Potion ×4 | **damiacute00**: Candicorn (R) |
-| 13:31 | **giannabites**: Candicorn (FR), Unicorn Horn | **stinkella0111**: Candicorn (NFR) |
-| 13:31 | **ZaraVaulted**: Meerkat (MFR), Royal Corgi (MFR) | **NathanPlayz83**: Midnight Dragon (MFR) |
-| 13:31 | **luvliehanni**: Snowshoe Hare (M) ×2 | **balance_ll**: Pet Handler Pro Certificate |
-| 13:31 | **cutie_milkshake456**: Shrew (R) | **HudaSp3ctralRunn3r40**: Ride-A-Pet Potion ×4 |
-| 13:31 | **obv1crocsinn**: Bakeneko (MFR) | **saweta112**: Pancake Stack |
-| 13:31 | **niava6700**: Nautilus (FR) | **PARAZITKA14888**: Ride-A-Pet Potion |
-| 13:31 | **Komoboko_8**: Shiba Inu ×18 | **rang45682**: Ride-A-Pet Potion |
-| 13:31 | **Sigmas_babygirl**: Peachick (M) | **cutielavv**: Ride-A-Pet Potion ×3 |
-| 13:31 | **an1gelic**: Fly-A-Pet Potion ×5 | **kiwiikiwii_kawaii**: Spring Bunny Hood ×2 |
+| 13:36 | **m_uf1n**: Dolphin (N), Hammerhead Shark (N), Halloween Black Mummy Cat (N) | **pinkytedslovie**: Ride-A-Pet Potion |
+| 13:36 | **snowdrift18**: Ghostly Cat (M), Princess Capuchin Monkey (R) | **mayara626**: Snow Leopard (MR) |
+| 13:36 | **Markopolisen9**: Black Chow-Chow (MFR), Ram (MFR), Puffer Fish (MFR) | **Cayetanagamiz**: Happy Clam (MFR) |
+| 13:36 | **hadyaloh010017**: Golden Unicorn (FR) | **gggpppgggppp1**: Ride-A-Pet Potion |
+| 13:36 | **raeshiia**: Birthday Butterfly 2024 (M), Black-Footed Ferret (M), Caramelgeist (M) | **TTZombeymaudado**: Birthday Butterfly 2024 (MFR) |
+| 13:36 | **1klon_Gabriel**: Arctic Fox (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **anutik_awesome**: Pig (FR) |
+| 13:36 | **sushinooki**: Mochi Meow (M) | **disorderline**: Reindeer Dragon (M) |
+| 13:36 | **wjsjdgbdjdjf**: Arctic Fox (FR), Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×2, Eggnog Dog, Choco Penguin, Black-Footed Ferret (N), Bloodhound | **Stefanie_est**: Albino Monkey (FR) |
+| 13:36 | **luvyerh**: Pig | **wjsjdgbdjdjf**: Arctic Fox (FR) |
+| 13:36 | **Vxtrs_Oyenz**: Aurelicorn ×4, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **01peuguin**: Cow (FR) |
+| 13:36 | **avasummerXt**: Chocolate Chip Bat Dragon (FR), Ice Cream Cone Hat, Pancake Stack | **Sugar_theduck**: Owlbear (NFR), Elephant (FR), Caterpillar (FR) |
+| 13:36 | **CloudAMs**: Reindeer Dragon ×18 | **lero4ek_i**: Ride-A-Pet Potion |
+| 13:36 | **username2648252222**: Cow (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **lenny2748**: Strawberry Shortcake Bat Dragon (FR) |
+| 13:36 | **immimi36**: Hedgehog (FR) | **obv1crocsinn**: Alpaca (FR), Munchkin Cat, Black Macaque (MFR), Spring Bunny Hood, Pancake Stack, Banana Hat |
+| 13:36 | **LIPTONCHIK_81**: Black-Footed Ferret (MFR), Black-Footed Ferret (M) | **seek0300**: Golden Lettuce |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
