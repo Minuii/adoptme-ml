@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 07:46 UTC by the scrape workflow._
+_Updated 2027-01-01 07:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 07:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 60,910 | 2027-01-01T07:46 |
-| elve | 52 | 88,594 | 2027-01-01T07:46 |
+| amvgg | 52 | 61,247 | 2027-01-01T07:56 |
+| elve | 52 | 89,244 | 2027-01-01T07:56 |
 
-## AMVGG completed trades: 259,252 total
+## AMVGG completed trades: 259,259 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 1,114 |
+| 2027-01-01 | 1,121 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,13 @@ _Updated 2027-01-01 07:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:56 | **F4TTYMCP4TTYS**: Siamese Cat (R), Border Collie | **vivvlly**: Cabbit, Spring Bunny Nose |
+| 07:56 | **widagda88**: Reindeer Dragon ×16, Retired Egg | **kittietaiI**: Ride-A-Pet Potion |
+| 07:56 | **nivkke134**: Icey Aura | **Robert_mila**: 2022 Birthday 5 Badge |
+| 07:56 | **Scphiaaxbxdcr**: Aurelicorn (FR), Aurelicorn, 2022 Birthday Confetti Cannon, Fly-A-Pet Potion ×3 | **RewngXg**: Strawberry Hatchlings (NFR) |
+| 07:56 | **afar1987**: Aurelicorn | **0nionkitty**: Diamond Unicorn (MFR), White Chef Hat |
+| 07:56 | **LE3PUP**: Dalmatian (MFR), Haetae (NFR), Peppermint Penguin (MFR), Vampire Dragon (MFR), Phantom Dragon (MFR), Jousting Horse (MFR), Halloween White Ghost Dragon (MFR), Capricorn (MFR), Tuxedo Cat (MR), Shiver Wolf (MFR), Harp Seal (M) | **misodoct**: Blazing Lion (MFR) |
+| 07:56 | **b3rrychiz**: Wooly Rhino (M) | **afar1987**: Aurelicorn ×3 |
 | 07:46 | **moosemilkgod35**: Retired Egg ×14 | **xStrawberrieys**: Angelic Mistletroll ×6 |
 | 07:41 | **milkcoffe135**: Jellyfish (FR), Lebkuchilla | **sandraarter**: Munchkin Cat (R) |
 | 07:41 | **JOIKO_XHAN**: Strawberry Hatchlings (NFR) | **Tal_Kazman**: Peppermint Penguin (FR) |
@@ -47,13 +54,6 @@ _Updated 2027-01-01 07:46 UTC by the scrape workflow._
 | 07:41 | **Keona_Zoy**: Ride-A-Pet Potion ×8 | **flufflyyxiaaa**: Aurelicorn |
 | 07:41 | **BLACKCAT202015**: Siamese Cat (NFR), Chocolate Chip Bat Dragon (FR) | **Yasaas13**: Cryptid (FR) |
 | 07:41 | **huyichan9130**: Dragonfruit Fox (N) | **nightsindec**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
-| 07:41 | **melanie67671**: Cryptid (R), Jekyll Hydra (FR), Chocolate Chip Bat Dragon (FR) | **Addisonraeee25**: Balloon Unicorn (FR) |
-| 07:41 | **Swirl_ice12**: Aurelicorn (NFR), Rain Cloud Hat | **Tal_Kazman**: Arctic Reindeer (FR) |
-| 07:41 | **DumbBlocky**: Ride-A-Pet Potion | **ShanBellaDoris**: Reindeer Dragon ×18 |
-| 07:41 | **sioddaya**: Arctic Fox (R), Nessie (R) | **REMIYASA**: Pet Handler Pro Certificate ×9 |
-| 07:41 | **Kathleen_Zero1094**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Star_Margarine9**: Tiny Whiskerpips ×18 |
-| 07:41 | **asardorrr**: Amethyst Penguin, Ride-A-Pet Potion | **treydagoy77**: Strawberry Hatchlings (NFR) ×2 |
-| 07:41 | **AutoHasRisen**: Arctic Fox (FR) ×2, Arctic Fox (R) ×4, Pig (FR) ×2, Pig (R) ×7, Pig ×3 | **yanchik0067**: Owl (FR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
