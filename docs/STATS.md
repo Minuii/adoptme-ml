@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 19:46 UTC by the scrape workflow._
+_Updated 2027-01-01 19:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 19:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 84,463 | 2027-01-01T19:46 |
-| elve | 52 | 123,261 | 2027-01-01T19:46 |
+| amvgg | 52 | 84,841 | 2027-01-01T19:56 |
+| elve | 52 | 123,900 | 2027-01-01T19:55 |
 
-## AMVGG completed trades: 261,884 total
+## AMVGG completed trades: 261,888 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 3,746 |
+| 2027-01-01 | 3,750 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,10 @@ _Updated 2027-01-01 19:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 19:56 | **krxadm3**: Crystal Egg ×18 | **cupcakecatiehfam**: Ride-A-Pet Potion |
+| 19:56 | **L3XXIIQN**: Crystal Egg ×18 | **cupcakecatiehfam**:  |
+| 19:56 | **Kipperlekangaroo**: Pink Betta Fish ×2 | **Foreverdomy**: Retired Egg ×18 |
+| 19:56 | **supermiguel101010**: Sugar Axolotl (NFR), Many Mackerel (FR), Lamb | **Sugar_theduck**: Chocolate Chip Bat Dragon (FR) |
 | 19:46 | **Lootie120**: Lion Cub, Sweetheart Rat (N) | **Amvgg0z**: Swan (N) |
 | 19:46 | **Tvd5189**: Tilcayo | **vfmpyre**: Unicorn (NFR) |
 | 19:46 | **Elmasinsano_392**: Undead Jousting Horse | **naizr_8**: 2022 Birthday Party Hat |
@@ -50,10 +54,6 @@ _Updated 2027-01-01 19:46 UTC by the scrape workflow._
 | 19:46 | **iwanttogetcrow**: Red Dutch Guinea Pig | **Josephiaaa0**: Latte Kitsune, Husky |
 | 19:46 | **Lilly_Happy3006**: Munchkin Cat (NFR), Siamese Cat (NFR), Copycat, Dragonfruit Fox (MFR), Puffin (MFR), Panda (MFR), Mini Pig (FR) | **catpod49**: Peppermint Penguin (MFR) |
 | 19:46 | **Chicken_Drumsticksss**: Crystal Egg ×18 | **Blackrose8735**: Ride-A-Pet Potion |
-| 19:46 | **adore1629**: Teddy Bear Friend ×16, Angelic Mistletroll, Holly Moth | **Lyubow321**: Teddy Bear Friend (M) |
-| 19:46 | **dinner_bfisher568**: Parrot (FR), Cow (FR), Candicorn (FR) | **Xxdizzy_dizz**: Cow (MFR) |
-| 19:46 | **00099hh1**: Pig (R) | **BlackDwarfBunny**: Ride-A-Pet Potion ×12 |
-| 19:46 | **KaixVert067**: Mr. Whiskerpips ×2, Badger, Tiny Whiskerpips, Toucan, Ginger Cat, Retired Egg ×2 | **DwWsHZ_2003**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
