@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 14:56 UTC by the scrape workflow._
+_Updated 2027-01-01 15:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 14:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 74,501 | 2027-01-01T14:56 |
-| elve | 52 | 108,977 | 2027-01-01T14:55 |
+| amvgg | 52 | 74,683 | 2027-01-01T15:01 |
+| elve | 52 | 109,031 | 2027-01-01T15:01 |
 
-## AMVGG completed trades: 260,482 total
+## AMVGG completed trades: 260,483 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 2,344 |
+| 2027-01-01 | 2,345 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,7 @@ _Updated 2027-01-01 14:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 15:01 | **zarmeowz**: Rainbow Maker ×2 | **sauvel1212**: Parrot (FR) |
 | 14:56 | **09tz7**: Candicorn, Gemstone Egg | **Adoreemaii**: Crocodile, Hyena, Fly-A-Pet Potion, Bunny Swirl (NFR) |
 | 14:56 | **Mashka02015**: Ride-A-Pet Potion | **UnikittyQwQ_l**: Clementine Owl (FR) |
 | 14:56 | **Brooklyn_Ohio**: Cow, Peppermint Penguin (FR), Peppermint Penguin | **elvqann**: Blazing Lion |
@@ -53,7 +54,6 @@ _Updated 2027-01-01 14:56 UTC by the scrape workflow._
 | 14:56 | **Zuminkikiki**: Ride-A-Pet Potion | **kendra_compteperdu**: Strawberry Shortcake Ducky (FR) |
 | 14:56 | **tomate24211i**: Ride-A-Pet Potion | **nickiminjajshart**: Campfire Stories Mega Neon Paint |
 | 14:56 | **Valopraa01**: Evil Unicorn (FR), Strawberry Shortcake Bat Dragon (FR), Kangaroo (FR), Fly-A-Pet Potion | **hayopanima**: Parrot (R) |
-| 14:56 | **maplesinautumn**: Reindeer Dragon ×18 | **arianagrenadee74**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
