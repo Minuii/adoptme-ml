@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 07:11 UTC by the scrape workflow._
+_Updated 2027-01-01 07:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 07:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 59,825 | 2027-01-01T07:11 |
-| elve | 52 | 86,963 | 2027-01-01T07:10 |
+| amvgg | 52 | 59,981 | 2027-01-01T07:16 |
+| elve | 52 | 86,995 | 2027-01-01T07:16 |
 
-## AMVGG completed trades: 259,177 total
+## AMVGG completed trades: 259,178 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 1,039 |
+| 2027-01-01 | 1,040 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,7 @@ _Updated 2027-01-01 07:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:16 | **mambysx**: Snow Globe Box ×18 | **lait_779**: Ride-A-Pet Potion |
 | 07:11 | **jagarelsa2007**: Gibbon (N), Kelp Raider (N), Tiny Whiskerpips (N) | **auxxvila**: Ride-A-Pet Potion |
 | 07:11 | **Japvaxx**: Arctic Fox (R) | **ChanftChou**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
 | 07:11 | **hiyoo689**: Capybara (NR), Pink Cat (FR), Jester Dragon, Aestus (N), Strawberry Hatchlings, Invisible Wings, Blue Boohoo Mega Neon Paint, Heart Bow, Ketchup and Mustard Jetpack | **thesef4ngs**: Strawberry Hatchlings (NFR) |
@@ -53,7 +54,6 @@ _Updated 2027-01-01 07:11 UTC by the scrape workflow._
 | 07:06 | **cxastlez**: Bat Dragon (FR), Christmas Pudding Pup (N) | **fayeandwho**: Balloon Unicorn, Giant Panda (FR) ×2, African Wild Dog (FR), Cryptid (FR), Sugar Glider (NFR) |
 | 07:06 | **TYTkuza2**: Turtle (R) | **KotMonster7**: Fly-A-Pet Potion ×14, Ride-A-Pet Potion |
 | 07:06 | **LOVE_LANKYBOX2011**: Ride-A-Pet Potion | **tipp2x**: Chihuahua (N) |
-| 07:06 | **CZ44T**: Tree Decorating Animated Sticker, Pretty Please Snowball Sticker, Frostbite Bear and Cub Animated Sticker | **SaVvannah_banannaXx**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
