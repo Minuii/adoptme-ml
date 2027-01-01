@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 07:16 UTC by the scrape workflow._
+_Updated 2027-01-01 07:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 07:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 59,981 | 2027-01-01T07:16 |
-| elve | 52 | 86,995 | 2027-01-01T07:16 |
+| amvgg | 52 | 60,286 | 2027-01-01T07:26 |
+| elve | 52 | 87,754 | 2027-01-01T07:25 |
 
-## AMVGG completed trades: 259,178 total
+## AMVGG completed trades: 259,203 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 1,040 |
+| 2027-01-01 | 1,065 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 07:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:16 | **mambysx**: Snow Globe Box ×18 | **lait_779**: Ride-A-Pet Potion |
-| 07:11 | **jagarelsa2007**: Gibbon (N), Kelp Raider (N), Tiny Whiskerpips (N) | **auxxvila**: Ride-A-Pet Potion |
-| 07:11 | **Japvaxx**: Arctic Fox (R) | **ChanftChou**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion |
-| 07:11 | **hiyoo689**: Capybara (NR), Pink Cat (FR), Jester Dragon, Aestus (N), Strawberry Hatchlings, Invisible Wings, Blue Boohoo Mega Neon Paint, Heart Bow, Ketchup and Mustard Jetpack | **thesef4ngs**: Strawberry Hatchlings (NFR) |
-| 07:11 | **PrincessA1496**: Ride-A-Pet Potion ×3, Snowy Fox ×15 | **JOAQUIMISTHEKING**: Unicorn (NFR) |
-| 07:11 | **uwoniexz**: Goose (R), Fly-A-Pet Potion, Ride-A-Pet Potion ×5 | **y_fluttershy**: Arctic Reindeer (R) |
-| 07:11 | **TMDung20**: Ride-A-Pet Potion | **oumwii**: Lebkuchilla ×2 |
-| 07:11 | **PrincessA1496**: Snowy Fox ×6 | **jenephiie**: Ride-A-Pet Potion |
-| 07:11 | **qkd8203**: Cow (FR) | **manucraftyt01tina**: Strawberry Hatchlings ×5 |
-| 07:06 | **Stxrrynight0303**: Purple Heart Glasses | **Abvisse**: Retired Egg ×18 |
-| 07:06 | **Icerbx_05**: Pig (FR), Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×2 | **chik_chirik909**: Turtle (FR) |
-| 07:06 | **Tradingti7batdragon**: Aurelicorn ×3, Happy Clam (MFR), Strawberry Hatchlings (R), Strawberry Hatchlings ×3, Copycat ×4, Jellyfish, Matcha Cat | **yeetimaheadout7**: Aurelicorn (MFR) |
-| 07:06 | **cxastlez**: Bat Dragon (FR), Christmas Pudding Pup (N) | **fayeandwho**: Balloon Unicorn, Giant Panda (FR) ×2, African Wild Dog (FR), Cryptid (FR), Sugar Glider (NFR) |
-| 07:06 | **TYTkuza2**: Turtle (R) | **KotMonster7**: Fly-A-Pet Potion ×14, Ride-A-Pet Potion |
-| 07:06 | **LOVE_LANKYBOX2011**: Ride-A-Pet Potion | **tipp2x**: Chihuahua (N) |
+| 07:26 | **ajdij39wq8d**: Owl (FR), Frost Fury (R), Lebkuchilla (F) | **S1cvX**: Goose (NFR), Hedgehog (FR), Kangaroo (NFR) |
+| 07:26 | **Addmymainpls2332**: Blue Dog (MFR), Zombie Wolf (M), Influencer Gibbon (MFR) | **ixqsix**: Strawberry Shortcake Bat Dragon (NFR), Hot Doggo (NFR) |
+| 07:26 | **dovalyu**: Alpaca (R), Ride-A-Pet Potion | **Aleiiyaaaa**: Strawberry Shortcake Bat Dragon (FR) |
+| 07:26 | **bludpaws16**: Chocolate Dutch Guinea Pig (MR) | **adriel_24k**: Ghost Bunny (MFR) |
+| 07:26 | **Mafers_890**: Chocolate Dutch Guinea Pig ×4, Eco Orange Pumpkin Pie Wings, Mexican Wolf (N) | **Sunny_brightsummer**: Chocolate Dutch Guinea Pig (N) |
+| 07:21 | **kartoshka_spogriba**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×6, Pet Handler Pro Certificate ×3 | **caandynecklaces**: Turtle (FR) |
+| 07:21 | **Deman_eman**: Frost Dragon (NFR), Gaelic Fae (MFR), Cow (FR) | **pesnyaups9**: Owl (NFR), Mini Pig (R), Ride-A-Pet Potion ×2 |
+| 07:21 | **djpoki12**: Lebkuchilla ×2 | **AcCreations**: Tarsier (N) |
+| 07:21 | **clarkeks77**: Turtle (FR), Snorgle | **anutik_awesome**: Honey Badger (NFR), Cat |
+| 07:21 | **Lipton_cats6**: Kangaroo (FR) | **Mangavalentina**: Frost Fury (NFR), Fallow Deer (FR) |
+| 07:21 | **zrxsgz**: Ride-A-Pet Potion | **FallenHavens**: Pom Pom Lemming (M) |
+| 07:21 | **megaicyporcupine**: Ride-A-Pet Potion | **Kavai_Summer3**: Lebkuchilla, Chihuahua |
+| 07:21 | **Alyssaok_2000**: Copycat (NR), Copycat | **gydrrur**: Undead Jousting Horse (FR) |
+| 07:21 | **KsyushaBelova**: Frostbite Bear, German Shepherd (R) | **piercedlosergf**: Tiny Wings |
+| 07:21 | **chezzycherrie08756**: Dragonfly | **xdeklin**: Retired Egg ×3 |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
