@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 20:26 UTC by the scrape workflow._
+_Updated 2027-01-01 20:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 20:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 85,920 | 2027-01-01T20:26 |
-| elve | 52 | 125,492 | 2027-01-01T20:25 |
+| amvgg | 52 | 86,101 | 2027-01-01T20:31 |
+| elve | 52 | 125,547 | 2027-01-01T20:31 |
 
-## AMVGG completed trades: 262,082 total
+## AMVGG completed trades: 262,083 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 3,944 |
+| 2027-01-01 | 3,945 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,7 @@ _Updated 2027-01-01 20:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 20:31 | **cbmelissa**: Brown Bear, Polar Bear, Fly-A-Pet Potion ×4 | **sofa_233408**: Brown Bear (NR) |
 | 20:26 | **Ira_20086**: Ride-A-Pet Potion ×4 | **kronl10**: Fly-A-Pet Potion ×2 |
 | 20:26 | **kronl10**: Aurelicorn, Ride-A-Pet Potion ×11, Tiny Whiskerpips, Sloth (MFR), Golden Egg | **Vero_nichka630**: Turtle (R) |
 | 20:26 | **Aminapro111222**: Ride-A-Pet Potion | **lilzz_bellex**: Maine Coon (R), Golden Unicorn (R) |
@@ -53,7 +54,6 @@ _Updated 2027-01-01 20:26 UTC by the scrape workflow._
 | 20:26 | **LudaHaZabiv**: Arctic Fox (R), Matcha Cat, Shrew, Platypus, Flash Weasel, Unicorn (FR) | **op_con0**: Turtle (FR) |
 | 20:26 | **leesoyul11111111**: Arctic Fox (R), Ride-A-Pet Potion | **DenisPXp201003**: Arctic Fox (FR) |
 | 20:26 | **lokicanpi3**: Strawberry Hatchlings ×2, Aurelicorn ×2 | **iicherry_penguii**: Turtle |
-| 20:26 | **Siredkatty**: Red Squirrel (MFR) | **Sophia_YourBestie1**: Kitsune (MFR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
