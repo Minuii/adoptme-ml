@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 06:01 UTC by the scrape workflow._
+_Updated 2027-01-01 06:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 06:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 57,720 | 2027-01-01T06:01 |
-| elve | 52 | 83,565 | 2027-01-01T06:01 |
+| amvgg | 52 | 58,042 | 2027-01-01T06:11 |
+| elve | 52 | 84,164 | 2027-01-01T06:10 |
 
-## AMVGG completed trades: 259,024 total
+## AMVGG completed trades: 259,046 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 886 |
+| 2027-01-01 | 908 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 06:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:01 | **th8th8th800**: Pig (FR), Arctic Fox (FR), Arctic Fox, Puffin, Corn Doggo (R) | **holdsheck008**: Cow (FR) |
-| 06:01 | **SWEET_KOTEIKAa**: Fly-A-Pet Potion ×9 | **donnotinteract**: Lion (R) |
-| 06:01 | **caandynecklaces**: Undead Jousting Horse (MFR), Toy Monkey (MFR), Spring Bunny Hood | **rabbits48484**: Tilcayo (MFR), Tri-horned Treehopper (MFR), Rainbow Maker, Flash Weasel (MFR), Angel Wings, Royal Corgi (MFR) |
-| 06:01 | **Azamiscrt**: Angelic Mistletroll (N) ×12 | **yummymaks12**: Ride-A-Pet Potion ×2 |
-| 06:01 | **tjandhannah34**: Cryptid | **ContentOtter9075**: Strawberry Shortcake Bat Dragon, Alpaca, Spring Bunny Hood, Spring Bunny Feet, Arctic Fox |
-| 06:01 | **lemur_live**: Rabbit (M), Santasquatch ×4 | **kurumiQ_ume**: Ride-A-Pet Potion |
-| 06:01 | **xovernon**: Crystal Egg ×6 | **Ilovebennetsd1c**: Eggnog Dog |
-| 06:01 | **Lizzosugai**: Dango Penguins (MFR) | **blushbyelle**: Fallow Deer (NFR) |
-| 06:01 | **HyperEdwin620**: Turtle (FR) ×5, Turtle (R), Turtle ×2 | **Frizabrkk**: Owl (FR) |
-| 05:56 | **Lazylitten_5**: Fly-A-Pet Potion ×5 | **REMIYASA**: Aurelicorn |
-| 05:56 | **ll5AZ**: Temple Friend (N), White Amazon, Halloween White Ghost Dragon (R) | **C00KIE_0w0**: Fly-A-Pet Potion ×2 |
-| 05:56 | **archie_290**: Honey Badger (NFR) | **xxxarix20**: Unicorn Horn |
-| 05:56 | **artennt**: Aurelicorn ×6, Fly-A-Pet Potion | **xxxarix20**: Mini Pig (FR) |
-| 05:56 | **xxxarix20**: Arctic Reindeer (FR) | **Spongebobgivingbirth**: Strawberry Hatchlings (FR), Strawberry Hatchlings, Aurelicorn ×4 |
-| 05:56 | **dishmala**: Aurelicorn (N), Red Dutch Guinea Pig | **xxxarix20**: Hot Doggo (FR) |
+| 06:11 | **Enotik111444**: Fly-A-Pet Potion, Snowy Bear ×5, Snowshoe Hare ×3 | **SuperIndo_123**: Ride-A-Pet Potion ×2 |
+| 06:11 | **Brightflame_9**: Dango Penguins (N), Chocolate Dutch Guinea Pig ×3 | **adriel_24k**: Aurelicorn |
+| 06:06 | **Pegasus16gamer**: Bat Dragon (FR) | **hnzsqx**: Orchid Butterfly (NFR), Orchid Butterfly, Diamond Butterfly ×2, Peppermint Penguin (R), Goose (MFR), Hedgehog, Tiny Wings |
+| 06:06 | **anutik_awesome**: Classic Trade Stand | **Theyluvalishaa**: Ride-A-Pet Potion |
+| 06:06 | **nimalina463**: Elf Hat | **Theyluvalishaa**: Kiwi |
+| 06:06 | **AndreaCrazedFangirl**: Werewolf (R), Lebkuchilla (N) ×2, Ride-A-Pet Potion | **Paipapaprapaa**: Crocodile (R) |
+| 06:06 | **microvains2**: Ride-A-Pet Potion ×4 | **jordiyordi**: Halloween White Ghost Dragon (FR) |
+| 06:06 | **VGLM05**: Seahorse (MFR) | **microvains2**: Ride-A-Pet Potion ×4 |
+| 06:06 | **Althafnnsaa**: Arctic Dusk Dragon (FR) | **microvains2**: Ride-A-Pet Potion ×4 |
+| 06:06 | **Eldrian06**: Hooray Pink Mega Neon Paint | **Pokerheart5621**: Ride-A-Pet Potion |
+| 06:06 | **lixococite**: Albino Bat (MFR), Panda (MFR), Turkey (NFR), Lion Cub (R), Strawberry Hatchlings, Aurelicorn (FR), Aurelicorn, Rose Dragon (FR), Dancing Dragon (NFR), Pirate Ghost Capuchin Monkey, Munchkin Cat, Ride-A-Pet Potion ×2 | **Theyluvalishaa**: Evil Unicorn (FR) |
+| 06:06 | **rabbit0910114**: Reindeer Dragon | **kittycatgirlariel**: Retired Egg ×18 |
+| 06:06 | **Azamiscrt**: Angelic Mistletroll (N) ×6 | **Sabushkababushka123**: Ride-A-Pet Potion |
+| 06:06 | **tasty_thao**: Axolotl (FR), Winged Horse (R), Water Moon Bear (N), Mochi Meow (N), Ride-A-Pet Potion | **princesspwwpii**: Spring Bunny Hood |
+| 06:06 | **omgltsyes**: Fairytale Egg ×8 | **DreamEliteHD**: Dance of Hatchlings Sticker |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
