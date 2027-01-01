@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 14:16 UTC by the scrape workflow._
+_Updated 2027-01-01 14:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 14:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 73,275 | 2027-01-01T14:15 |
-| elve | 52 | 106,768 | 2027-01-01T14:16 |
+| amvgg | 52 | 73,622 | 2027-01-01T14:26 |
+| elve | 52 | 107,433 | 2027-01-01T14:25 |
 
-## AMVGG completed trades: 260,343 total
+## AMVGG completed trades: 260,365 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 2,205 |
+| 2027-01-01 | 2,227 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 14:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:16 | **fl1xs288**: Peach Owl, Black-Footed Ferret (N) | **sofcheke**: Ride-A-Pet Potion |
-| 14:16 | **amirixie**: Crocodile (FR), Pig (R), Lebkuchilla (N), Lebkuchilla, Pet Handler Pro Certificate ×4, Ride-A-Pet Potion ×5 | **Malina_90247**: Strawberry Shortcake Bat Dragon (FR) |
-| 14:16 | **AL1C3W0RLDD**: Unicorn Horn, Dragonfly Fairy Wings, Ride-A-Pet Potion ×2 | **Gl1ch3d_St4r**: Field Mouse (NR), Werewolf (R), Eggnog Dog (M) |
-| 14:16 | **Shakal_pwq**: Fly-A-Pet Potion | **anna_398587**: Chihuahua (N), Pain au Chat (N) |
-| 14:16 | **hello_kittyelover05**: Bison (M), Rubber Ducky (M), Milk Choccybunny (M), White Choccybunny (M), Shih Tzu (M) | **wixxoql**: Fly-A-Pet Potion |
-| 14:16 | **mizixzy**: Mochi Meow (N), Shih Tzu (N), Thunderfisher (N), Corgi (N) | **Stopan820**: Ride-A-Pet Potion |
-| 14:16 | **veracoat**: Strawberry Shortcake Bat Dragon (NFR), Turtle (NFR), Kangaroo (FR), Ride-A-Pet Potion ×5, Fly-A-Pet Potion | **iamnoleana**: Evil Unicorn (NFR) |
-| 14:16 | **Ritifu7w7**: Sunglider (MFR), Coconut Friend (MR) | **langjsjs**: Binturong (MFR) |
-| 14:16 | **102OSOQQL1**: Goldhorn | **XSad_CharaX**: Ride-A-Pet Potion |
-| 14:16 | **Sksisisisiskskjssja**: Frost Fury (NFR) | **luna_amalthea**: Fly-A-Pet Potion ×7 |
-| 14:16 | **lcmhuman**: Pig (FR) | **Margolikalo**: Arctic Fox (FR), Ride-A-Pet Potion |
-| 14:16 | **HUGEFanAkk**: Fly-A-Pet Potion ×7, Pet Handler Pro Certificate, Ride-A-Pet Potion ×9, Puppeteer Hand | **fd43730**: Fairy Bat Dragon (R) |
-| 14:16 | **Voxrell**: Dragonfruit Fox (R) | **kitacchi**: Pet Handler Pro Certificate, Ride-A-Pet Potion |
-| 14:16 | **ADOPTME_amvg**: Lebkuchilla ×2 | **Eros3ka**: Ride-A-Pet Potion |
-| 14:16 | **Bendi_Masha**: 2D Kitty (R) | **sseutepani**: Ride-A-Pet Potion |
+| 14:26 | **02_Hxl**: Ride-A-Pet Potion ×12 | **Pxstell_Starz**: Tiny Wings |
+| 14:26 | **xBabybunnie0**: Alpaca ×2 | **Santywut1**: Rainbow Maker |
+| 14:26 | **idkwhyimdointhis6**: Cow (FR) | **starxights**: Chocolate Dutch Guinea Pig (MFR), Tiny Wings, Pancake Stack |
+| 14:26 | **TradewithSR**: Fly-A-Pet Potion ×13, Ride-A-Pet Potion | **ratatyu345gg**: Fairy Bat Dragon (FR) |
+| 14:26 | **Zam0cek**: Moonbeam Peacock (NFR) | **Kxrma_Zero**: Kangaroo (FR) ×2 |
+| 14:26 | **Fahjiko_543017**: Goose (FR), Frost Fury (FR) | **SCP096OMAGAD**: Arctic Reindeer (FR) |
+| 14:26 | **veiixzlj**: Ladybug (NR) | **priorlovers**: Little Lamb (M) |
+| 14:26 | **uziizvt**: Goose (NFR), Fly-A-Pet Potion ×2 | **googlymoogly1111**: Chocolate Chip Bat Dragon (FR), Goose (FR), 2022 Birthday Cake |
+| 14:26 | **Frits_Snoek**: Ride-A-Pet Potion ×9 | **AsianIceCold**: Aurelicorn (FR) |
+| 14:26 | **kisiduff**: Ride-A-Pet Potion | **POSHALKA_52LLL**: Reindeer Dragon ×18 |
+| 14:26 | **zxl0106**: Strawberry Shortcake Bat Dragon (FR), Fairy Bat Dragon (FR), Ride-A-Pet Potion ×5 | **alolalolaloa**: Arctic Fox (MFR) |
+| 14:26 | **hnzsqx**: Crow (MFR), Giraffe Hat | **vrtual_hweart**: Bat Dragon (FR), Owl (FR) |
+| 14:26 | **mms_119**: Admin Abuse Egg ×14 | **sonya_hello1230**: Kitty Biscuit |
+| 14:26 | **Talkingcat908**: Parrot (NFR) | **BotchedKourtney**: Mermicorn (MFR) |
+| 14:26 | **Adim255**: Blazing Lion (NFR), Haetae (NFR), Mermicorn (MFR), Cabbit (NFR), Rainbow Maker | **BotchedKourtney**: Haetae (MFR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
