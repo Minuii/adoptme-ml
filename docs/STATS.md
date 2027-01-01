@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 22:11 UTC by the scrape workflow._
+_Updated 2027-01-01 22:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 22:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 89,526 | 2027-01-01T22:11 |
-| elve | 52 | 131,099 | 2027-01-01T22:11 |
+| amvgg | 52 | 89,706 | 2027-01-01T22:15 |
+| elve | 52 | 131,114 | 2027-01-01T22:16 |
 
-## AMVGG completed trades: 262,543 total
+## AMVGG completed trades: 262,572 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 4,405 |
+| 2027-01-01 | 4,434 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 22:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 22:11 | **mesbalimini123**: Strawberry Hatchlings | **rahzocah_coins**: Moonbeam Peacock |
-| 22:11 | **MoonintheEarth_Luna**: Unfortunate Eyelashes | **stwrbrry_meloncqks**: Ride-A-Pet Potion |
-| 22:11 | **trashbag_lorelei**: Crystal Egg ×18 | **ugor1985**: Ride-A-Pet Potion |
-| 22:11 | **ImBrokee_0**: Raccoon (N), Tuxedo Cat ×3, Kiwi Kiwi ×2 | **Xxsunflower_watherxX**: Ride-A-Pet Potion ×4 |
-| 22:11 | **j2941s**: Fly-A-Pet Potion ×2, Royal Palace Spaniel | **skyess_divines**: Royal Capuchin Monkey (NFR) |
-| 22:11 | **Ilovedarya35**: Sloth, Toy Poodle ×2, Flaming Zebra | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 22:11 | **kartoska_123LOL**: Flamingo (R), Arctic Fox, Ride-A-Pet Potion, Fly-A-Pet Potion | **shainikss**: Peppermint Penguin (FR) |
-| 22:11 | **overboiled_jolmust**: Flamingo, Zombie Buffalo (R), Chameleon (N), Corn Doggo | **s6tzx**: Unicorn Horn |
-| 22:11 | **Saleco333222**: Snowball Pet (MFR), Fly-A-Pet Potion | **ayeeeAva**: Super Saru (MFR) |
-| 22:11 | **Ilovedarya35**: Amami Rabbit, Highland Cow, Praying Mantis | **lol_662720**: Ride-A-Pet Potion |
-| 22:11 | **Tates1ush**: Pelican, Lavender Dragon (M), Christmas Pudding Pup | **platafosa**: Amethyst Penguin |
-| 22:11 | **Khadiheart**: Ride-A-Pet Potion ×11, Pain au Chat | **morgen67svo**: Arctic Fox (R) |
-| 22:11 | **platafosa**: Ride-A-Pet Potion ×4 | **ajas_roblox**: Reindeer Dragon (MR) |
-| 22:11 | **Khadiheart**: Amami Rabbit | **Melinakift12**: Horse |
-| 22:11 | **chapa4ka579**: St Bernard ×4 | **Khadiheart**: Ride-A-Pet Potion |
+| 22:15 | **Brook3ln**: Strawberry Hatchlings ×2, Rain Cloud Hat, Border Collie | **omachitp**: Cabbit (FR) |
+| 22:15 | **fitt04_08**: Mini Pig (FR), Ride-A-Pet Potion ×9 | **gato12345129**: Fairy Bat Dragon (FR), Chocolate Chip Bat Dragon (FR) |
+| 22:15 | **fitt04_08**: Cow (FR), Pig (FR), Crocodile (R), Shark Puppy (R), Arctic Fox (R), Arctic Fox (FR), Ride-A-Pet Potion | **Isolationxs**: Evil Unicorn (FR) |
+| 22:15 | **raizeen_vt**: Chocolate Dutch Guinea Pig | **lizzieluvvs**: Ride-A-Pet Potion |
+| 22:15 | **Guest2000_1**: Frost Dragon (FR) | **Adoptme_Trading2027**: Rainbow Maker, Turtle (NFR), 2022 Birthday Party Hat, Fly-A-Pet Potion ×3, Turtle (FR), Cow (FR), Snow Monkey (MFR), 2022 Birthday Cake, Unicorn (NFR), Ginger Cat (M) |
+| 22:15 | **Alita1263**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×9 | **itsTHIAGO01**: Candyfloss Chick (FR) |
+| 22:15 | **baophuonghan**: Latte Kitsune, Crimson Cape, Dire Wolf, Mrs. Whiskerpips, Water Opossum | **8cherri**: Latte Kitsune (R) |
+| 22:15 | **lilacjabl**: Ride-A-Pet Potion | **trashbag_lorelei**: Crystal Egg ×18 |
+| 22:15 | **STAZ638**: River Otter (N) | **PwacifyLia**: Lebkuchilla |
+| 22:15 | **camiilita_7w7**: Hedgehog (R), Chocolate Dutch Guinea Pig (NFR), Platypus (FR) | **Phoenix_Dragon2202**: Munchkin Cat (N), Shark Puppy (FR), Burger Bear (MFR), Red Squirrel (MR), Nautilus (MR), Chocolate Dutch Guinea Pig (N) ×2, Raccoon (NR), Prism Snake (N) |
+| 22:15 | **Vacybe**: Snowy Walrus (M) | **Rizz67sigmaBrain**: Ride-A-Pet Potion |
+| 22:15 | **AvaR16471**: Giant Panda (R), Rain Cloud Hat | **squirrel_Sandy14**: Balloon Unicorn (FR) |
+| 22:15 | **is_Hector**: Snowshoe Hare (M) | **Aileensaltaccount13**: Ride-A-Pet Potion |
+| 22:15 | **Ilovedarya35**: Water Moon Bear, Sabertooth, Clownfish, Dire Wolf, Chihuahua | **themudwizard**: Ride-A-Pet Potion |
+| 22:15 | **Stopan820**: Ride-A-Pet Potion ×7 | **Starxoxtt2**: Husky ×5 |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
