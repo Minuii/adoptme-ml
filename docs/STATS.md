@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 22:56 UTC by the scrape workflow._
+_Updated 2027-01-01 23:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 22:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 91,064 | 2027-01-01T22:56 |
-| elve | 52 | 133,418 | 2027-01-01T22:55 |
+| amvgg | 52 | 91,230 | 2027-01-01T23:01 |
+| elve | 52 | 133,501 | 2027-01-01T23:01 |
 
-## AMVGG completed trades: 262,738 total
+## AMVGG completed trades: 262,748 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 4,600 |
+| 2027-01-01 | 4,610 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 22:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 23:01 | **Swirl_ice12**: Gumball Caterpillar (M), Dracula Fish (NFR), Japanese Snow Fairy (R), Shetland Pony Dark Brown (NFR) | **Sleepy_Sonya112**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 23:01 | **GabbrietteBechteI**: Unicorn (NFR), Stygian Owl (N), Milk Choccybunny (N), Shih Tzu (M), Muskrat (M), Pandaguin Glooptodog (M), Angelic Mistletroll (M), Dugong (N), Ash Zebra (N) ×2, Skunk (NR), Chick (NR), Onza (M), Hooray (N), Fly-A-Pet Potion | **St0rm_Sniper89**: Albino Monkey (FR) |
+| 23:01 | **slushymynoobs**: Cabbit (MFR), Moon Rabbit (MFR), Goose | **loafactory**: Alpaca (MFR) |
+| 23:01 | **Azamiscrt**: Angelic Mistletroll (N) ×7 | **ItssMeBrookie**: Ride-A-Pet Potion |
+| 23:01 | **PennythecoinLOLS**: Cheetah (N) | **sysstemofadownn**: Tasmanian Devil (N), Ride-A-Pet Potion ×5, S'mores Raccoon (N), Puptune ×3, Lebkuchilla ×2 |
+| 23:01 | **Bhkjgret4ghtgu**: Parrot (FR), Bush Elephant (FR) | **ZzzTrades7**: Tio De Nadal (M) |
+| 23:01 | **qezewr**: 2026 Birthday Butterfly (M), Kakapo (N), Snowy Walrus (N), Orangutan (N), Tegu (N) | **MaW_KOTNK**: Ride-A-Pet Potion |
+| 23:01 | **ii_bunnyye**: Shadow Dragon (FR), Cow (FR) | **InsaneYeeter437**: Frost Dragon (FR) ×2, Ride-A-Pet Potion ×9 |
+| 23:01 | **ThatgirlAyano**: Cabbit (MFR), Goose, Moon Rabbit (MFR) | **slushymynoobs**: Giant Panda (FR), Balloon Unicorn (FR), Cryptid (FR) |
+| 23:01 | **jackieiqp**: Dalmatian (FR) | **mushroomsaremyfav2**: Border Collie (NFR), Orange Butterfly (MFR), Brown Bear (R), Ride-A-Pet Potion |
 | 22:56 | **adoptme_fan2066**: Ride-A-Pet Potion, Shadow Dragon Ducky | **KOT_229922**: Chocolate Dutch Guinea Pig |
 | 22:56 | **blaveszx**: Peppermint Penguin (FR), Fairy Bat Dragon (FR), Pelican, Pancake Stack | **vlados_krash**: Copycat (MFR) |
 | 22:56 | **poortorichday32**: Owl (FR), Evil Unicorn (FR) | **alyskahh**: Parrot (NFR) |
 | 22:56 | **Prtty_asia2**: Ride-A-Pet Potion ×3 | **cxrlos_tungsaur**: Alicorn (MR) |
 | 22:56 | **k0daaxx**: Kangaroo (FR) ×2, Crocodile | **Miner_Beast34**: Arctic Reindeer (FR), Aurora Fox |
-| 22:56 | **hwariwolf**: 2022 Birthday Confetti Cannon, Tiny Wings | **dtOvsq**: 2022 Birthday Cake |
-| 22:56 | **HoppyRabbity**: Magic Girl Wings | **M1cahsWRLD**: Owlbear (NR) |
-| 22:56 | **pwlushyyzz**: Unicorn Horn ×6 | **Cinzsins**: Jellyfish (MFR), Fairy Bat Dragon (FR) |
-| 22:56 | **kirrill112233**: Evil Unicorn, Hot Doggo (R), Kangaroo (NFR), Sugar Glider (FR), Turtle (FR) ×2, Turtle (R), Candyfloss Chick (R), Kangaroo (FR) ×3, Kangaroo (R), Kangaroo, Albino Monkey (FR) ×2, Emberlight (MFR), Dimension Drifter (MFR) | **alyskahh**: Owl (NFR) |
-| 22:56 | **SafiyaKwt**: Harp Seal (NR), Snowshoe Hare (M), Spring Bunny Hood, Ride-A-Pet Potion, Catte, Choccybunny Box ×6 | **Felix_3228**: Christmas Pudding Pup (NFR) |
-| 22:56 | **karinamell2**: Candyfloss Mega Neon Paint | **5XxprettyxX2**: Crystal Egg ×9, Chihuahua ×4 |
-| 22:56 | **Ilovedarya35**: Tan Chow-Chow, Trapdoor Snail, Pine Marten, Praying Mantis, Water Moon Bear, Clownfish | **DwWsHZ_2003**: Ride-A-Pet Potion |
-| 22:56 | **lvrgqlrr**: Hare (NFR), Love Letter | **ificial2345**: Unicorn (MFR) |
-| 22:56 | **ynnad32**: Crystal Egg ×18 | **K1llerK4y**: Ride-A-Pet Potion |
-| 22:56 | **ificial2345**: Mummy Spider (N) | **Adopt_mequeen0506**: Fennec Fox (N) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
