@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 05:01 UTC by the scrape workflow._
+_Updated 2027-01-01 05:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 05:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 55,901 | 2027-01-01T05:01 |
-| elve | 52 | 80,795 | 2027-01-01T05:01 |
+| amvgg | 52 | 56,206 | 2027-01-01T05:11 |
+| elve | 52 | 81,336 | 2027-01-01T05:10 |
 
-## AMVGG completed trades: 258,875 total
+## AMVGG completed trades: 258,900 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 737 |
+| 2027-01-01 | 762 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 05:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:56 | **St0rm_Sniper89**: Mecha Meow (MR), Haetyphoon, Tree Kangaroo | **karammmbit**: Golden Ladybug (MFR) |
-| 04:56 | **7mzlx**: Chameleon | **altacc317601**: Paint Sealer ×4 |
-| 04:56 | **yogurtrobux**: Frost Dragon (MFR), Owl (FR) ×2, Shadow Dragon (FR) | **9fr4356**: Giraffe (MFR) |
-| 04:56 | **MOCHI_WOLFICECREAM**: Aurelicorn | **danieljuegavip**: Strawberry Hatchlings |
-| 04:56 | **Paipapaprapaa**: Arctic Fox (FR), Polar Bear (FR) | **Ydsz6**: German Shepherd (MFR) |
-| 04:56 | **clalouetciedh**: Dragonfly ×18 | **silenceddfeelings**: Ride-A-Pet Potion |
-| 04:51 | **iLuvS4nrio**: Cow (MR), Bush Elephant (MFR), Flaming Fox (M), 2022 Birthday Cake, 2022 Birthday Cupcake Shoes | **kaylamicmi**: Dalmatian (MFR) |
-| 04:51 | **cii7z**: Sheeeeep (NFR), Nessie (NFR) | **amourrn1yy**: Tortoiseshell Guinea Pig (NFR) |
-| 04:51 | **DuckyMuffinz**: Mistletoe Mimic Dust | **IsayAli72014**: Retired Egg ×18 |
-| 04:51 | **hails2780**: Burger Bun Hat ×3 | **w0onlll**: Ride-A-Pet Potion |
-| 04:51 | **Andres_agent**: Chameleon ×2 | **lol_662720**: Ride-A-Pet Potion |
-| 04:51 | **Naja_0055**: Turtle (FR), Kangaroo (FR), Fly-A-Pet Potion ×2, Pig, Ride-A-Pet Potion | **Paipapaprapaa**: Dalmatian (FR) |
-| 04:51 | **tarrace_house**: Ride-A-Pet Potion, Aurelicorn | **Lem0n_org**: Aurelicorn (FR) |
-| 04:51 | **a1ramssitt4**: Husky (MFR), Slime (MFR) | **stu7dedd**: Dalmatian (FR) |
-| 04:51 | **5nudkr1m**: Zombie Wolf ×2 | **Xxsunflower_watherxX**: Ride-A-Pet Potion ×2 |
+| 05:06 | **Caxarok_45641**: Aurelicorn, Strawberry Hatchlings, Fly-A-Pet Potion | **CUP1DST4RSL0VE**: Strawberry Tortle (R) |
+| 05:06 | **Looey20072**: Alpaca (MFR), Mini Pig (NFR), Mini Pig (NR), Chocolate Chip Bat Dragon (FR), Unicorn Horn, 2022 Birthday Party Hat, 2022 Birthday Party Horn, Tiny Wings, Lion Cub (R), Head Chef, Ring-Tailed Lemur (R), Nessie (R), Pirate Hermit Crab (N), Spring Bunny Hood, Golden Lettuce, Ride-A-Pet Potion ×3 | **Cantaloupeloverr**: Bat Dragon (FR) |
+| 05:06 | **Jzii_dump**: Fly-A-Pet Potion ×4 | **Leo1you0**: Aurelicorn |
+| 05:06 | **PrincessA1496**: Snowy Fox ×6 | **adivertirte**: Ride-A-Pet Potion |
+| 05:06 | **jaxtayon**: Arctic Fox (R) | **Ckcjdldufajiabs**: Werewolf (FR) |
+| 05:06 | **Godzishin030**: Arctic Fox (R), Strawberry Penguin (R) | **catdonut37**: Albino Monkey (R) |
+| 05:06 | **PrincessA1496**: Fly-A-Pet Potion, Ride-A-Pet Potion, Reindeer Dragon ×16 | **Minky838995**: Spring Bunny Hood |
+| 05:06 | **Cristelmylovelove**: Frost Dragon (FR) | **vcxitb_new**: Farm Egg ×4 |
+| 05:06 | **PhoenixEpic85**: Snowy Fox ×4 | **M4NDY822**: Ride-A-Pet Potion |
+| 05:06 | **adorsrona**: Pig (R) ×2, Royal Palace Spaniel (FR), Koala (R), Panda (R), Yeti (R), Snowball Pet (R), Cocoadile (MR) | **Elmasinsano_392**: Turtle (FR) |
+| 05:06 | **luv4kvz**: Red Panda (NR) | **Damianonpoki**: Shiver Wolf |
+| 05:06 | **beatsvic**: Bat Dragon (FR), 2022 Birthday Confetti Cannon | **Cxydznn**: Cryptid (MFR) |
+| 05:06 | **ilovejlll**: Shadow Dragon (NFR) | **kaylamicmi**: Hot Doggo (MFR), Goose (MFR), Cow (MFR), Jellyfish (MFR) |
+| 05:06 | **Cwqxlly**: Alicorn ×9 | **mewmew_mew12**: Ride-A-Pet Potion ×2 |
+| 05:06 | **Cwqxlly**: Dark Choccybunny ×2, Diamond Dragon ×4, Diamond Griffin ×2, Diamond Mahi Mahi ×2 | **mewmew_mew12**: Ride-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
