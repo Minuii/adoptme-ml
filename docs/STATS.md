@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 13:46 UTC by the scrape workflow._
+_Updated 2027-01-01 13:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 13:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 72,302 | 2027-01-01T13:45 |
-| elve | 52 | 105,342 | 2027-01-01T13:46 |
+| amvgg | 52 | 72,651 | 2027-01-01T13:56 |
+| elve | 52 | 106,098 | 2027-01-01T13:55 |
 
-## AMVGG completed trades: 260,211 total
+## AMVGG completed trades: 260,242 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 2,073 |
+| 2027-01-01 | 2,104 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 13:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:45 | **roblox_user_4982259842**: Strawberry Hatchlings, Fly-A-Pet Potion ×3, Pet Handler Pro Certificate | **Catcik_UA**: Munchkin Cat |
-| 13:45 | **svetap112233**: Ride-A-Pet Potion | **Samykmr**: Reindeer Dragon (N) ×2 |
-| 13:45 | **Mona07021**: Copycat (N), Red Dutch Guinea Pig, Strawberry Shortcake Bat Dragon Backpack | **HudaSp3ctralRunn3r40**: Cherry-On-Top |
-| 13:45 | **faeriiful**: Harp Seal (MFR) | **unipupssi**: Binturong (M), Tiny Wings, Unicorn |
-| 13:45 | **ugl4st3phan**: Burger Bear ×2 | **herisqoit**: Fly-A-Pet Potion |
-| 13:45 | **ugl4st3phan**: Black Macaque ×2, Black Macaque (R) | **herisqoit**: Fly-A-Pet Potion |
-| 13:45 | **ritsurfing**: Aurelicorn (R), Mochi Meow (N), Dragon, Ezo Flying Squirrel (R) | **melissa123456789abc**: Arctic Fox (R) |
-| 13:45 | **PixiePawsTrade**: Snowy Fox ×6 | **robloxblack_off**: Ride-A-Pet Potion |
-| 13:45 | **1s2ll**: Aurelicorn (M), Binturong (MFR), Caterpillar, Frostbite Bear (R), Ice Cream Hermit Crab, Happy Clam, Alley Cat | **Ab0rx**: Dalmatian (FR), Candicorn (NR), Cherry-On-Top, Candyfloss Chick (FR), Flamingo (FR) |
-| 13:45 | **Egorgoric13**: Shark Puppy, Strawberry Hatchlings (R), Ride-A-Pet Potion ×2 | **xaoichaanx**: Candyfloss Chick |
-| 13:45 | **CringeSpotter_1**: Evil Basilisk (R), Scarecrow Crow (R), Sunglider (F) | **sussiecute12**: Fly-A-Pet Potion |
-| 13:45 | **Vika_20075051**: Frost Phoenix (MFR), Ride-A-Pet Potion ×9 | **Luna_Loud096**: Cow (FR) |
-| 13:45 | **krytoutwix**: Claw Machine Stroller, Donut Stroller, Woodland Cradle Stroller, Santa's Helper Stroller, Car Stroller, Apple Barrel Stroller, Lunar Stroller, Froggy Stroller, Droplet Stroller, Triple Stroller | **MissMaryCornfield**: Ride-A-Pet Potion |
-| 13:45 | **shusuhuhsuh7**: Spring Bunny Feet, Aviator Hat | **Jimmyfish350**: Pet Handler Pro Certificate |
-| 13:45 | **Alexa183199**: Strawberry Hatchlings ×2, Ride-A-Pet Potion | **Redsky_142**: Peach Owl (MFR) |
+| 13:51 | **mor_2346**: Mini Pig (FR), Cow (FR), Sheeeeep (MFR) | **BubblegumLifeStyle**: Caterpillar (MFR) |
+| 13:51 | **7txHeroWraith**: Flash Weasel | **Yzoox7**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 13:51 | **marshmealooo**: Christmas Pudding Pup (MR), Fly-A-Pet Potion, Aurelicorn | **lovlee61**: Dalmatian (FR) |
+| 13:51 | **uiiwiizer**: Ride-A-Pet Potion | **vel0urii**: Crystal Egg ×18 |
+| 13:51 | **cannotaffordme**: Albino Monkey (MFR), Brown Bear (MFR), Kookaburra (MFR), Black Springer Spaniel (MFR), Caterpillar (R), Werewolf, Arctic Fox | **SkaterPlayzQueen2016**: Frost Dragon (FR) |
+| 13:51 | **ipadphone_nice**: Mini Pig (FR), Alpaca, Cabbit, Siamese Cat (R) | **ben_ren0**: Crow (FR) |
+| 13:51 | **amvggalt1**: Alley Cat (MFR) | **zakytakynooob**: Amami Rabbit (MFR), Happy Duckling (MFR), Tarsier (MFR), Highland Cow (MFR), Cow Calf (MFR) |
+| 13:51 | **RILEYxXcutegamer**: Ride-A-Pet Potion ×2, Lebkuchilla | **YerlyDiSar45**: Pancake Stack |
+| 13:51 | **Why_hellothere0714**: Cow (R), Ride-A-Pet Potion | **zahramarj9**: Chocolate Chip Bat Dragon (FR) |
+| 13:51 | **verazzx700**: Fly-A-Pet Potion | **bam8f**: Slime |
+| 13:51 | **sunny_kate8**: Hooray ×10 | **shop_accaunt**: Ride-A-Pet Potion ×2 |
+| 13:51 | **Stopan820**: Fly-A-Pet Potion | **kirafgj80**: Ghost Bunny (R) |
+| 13:51 | **chaavibes**: Cake Friend (MFR) | **aubrey_plays173**: Burger Bear (MFR) |
+| 13:51 | **aliwcorn**: Inspector Sherbet Bus, Clockwork Mouse, Mistletroll | **Crazy_Zupka**: Pupcicle |
+| 13:51 | **amvggalt1**: Cake Friend (MR) | **chaavibes**: Great Pyrenees (MFR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
