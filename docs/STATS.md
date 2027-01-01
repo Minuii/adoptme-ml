@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 08:46 UTC by the scrape workflow._
+_Updated 2027-01-01 08:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 08:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 62,777 | 2027-01-01T08:45 |
-| elve | 52 | 91,493 | 2027-01-01T08:46 |
+| amvgg | 52 | 63,084 | 2027-01-01T08:56 |
+| elve | 52 | 92,157 | 2027-01-01T08:55 |
 
-## AMVGG completed trades: 259,363 total
+## AMVGG completed trades: 259,411 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 1,225 |
+| 2027-01-01 | 1,273 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 08:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:45 | **christichan_345**: Reindeer Dragon ×3 | **Queen_BobaGirlx**: Crystal Egg ×18 |
-| 08:45 | **TMDung20**: Fly-A-Pet Potion | **uwoniexz**: Ride-A-Pet Potion ×2 |
-| 08:45 | **p4lerii**: Chocolate Dutch Guinea Pig, Chipmunk (N) | **Ctzy_naa**: Rain Boots, Cotton Candy Hat |
-| 08:45 | **Hope4uall**: Lynx (R) | **Yana_girlOw**: Snow Owl (R) |
-| 08:41 | **Elmasinsano_392**: Fly-A-Pet Potion ×15 | **piripitiflautica2309**: Turtle (FR) |
-| 08:41 | **stdseg32**: Tilcayo | **melynagamer3**: Frost Fury (FR) |
-| 08:41 | **starlight_shimmers2**: Boohoo (M), Kiwi Kiwi, Halloween White Skeleton Dog | **hxcrtw1**: Fly-A-Pet Potion |
-| 08:41 | **Dilara_67826**: Snow Owl (R) | **ps99paradise4**: Ride-A-Pet Potion |
-| 08:41 | **Yasaas13**: Peppermint Penguin (R), Peppermint Penguin, Chocolate Chip Bat Dragon (FR) | **color771028**: Goose (NFR) |
-| 08:41 | **nfrparrotkonahack**: Kangaroo (FR) ×3 | **xiomara06279**: Dalmatian (FR) |
-| 08:41 | **FlowersAreTheBest_16**: Jester Dragon (FR), Flash Weasel | **EricaAlt97**: Sheeeeep (FR) |
-| 08:41 | **minu_0YT**: Candicorn (R), Munchkin Cat (R), Pig (R), Arctic Fox (FR), Arctic Fox (R), Aurelicorn ×2, Fallow Deer (R), Copycat, Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Count Slothula (R) | **Diec19Nuevec**: Strawberry Shortcake Bat Dragon (NFR) |
-| 08:41 | **Kirik0Lol**: Fly-A-Pet Potion, Lebkuchilla, Chocolate Dutch Guinea Pig ×2 | **pianuevo17**: Goldhorn (NR) |
-| 08:41 | **kittenF87**: Hot Doggo (R), Ride-A-Pet Potion | **Adopt_LAFI**: Hot Doggo (FR) |
-| 08:41 | **add_itspartytime097**: Angelic Mistletroll ×18 | **cutykitty0521**: Ride-A-Pet Potion |
+| 08:56 | **xxsunnydayzxxOwO**: Purple Butterfly (MFR), Lynx (MFR) | **AnthonysAlt_0**: Pineapple Owl (MFR) |
+| 08:56 | **piggyprogirl17171717**: Turtle (MFR), Kangaroo (FR), Moonbeam Peacock (R), Aurelicorn (NFR), Arctic Fox (R), Strawberry Hatchlings | **gogpoff**: Crow (FR) |
+| 08:56 | **JAJAJAN9199**: Fly-A-Pet Potion, Pink Cat Ear Headphones, Ride-A-Pet Potion ×2, Water Rabbit | **Sisya_typaya**: Frost Fury (R) |
+| 08:56 | **leesoyul11111111**: Ride-A-Pet Potion | **sveonghyeon**: Reindeer Dragon ×18 |
+| 08:56 | **mushromsubstrate**: Strawberry Hatchlings | **Idkk_0426**: Jester Dragon (R), Groundhog |
+| 08:56 | **Koto2920**: Ride-A-Pet Potion ×4 | **ExclusiveWoo**: Red Dutch Guinea Pig (FR) |
+| 08:56 | **67denalialt**: Unicorn (NFR), Glormy Crab (M), Jester Dragon | **caveinnez**: Hippo (MFR) |
+| 08:56 | **dessertsanddrinks**: Peppermint Penguin (FR) | **caveinnez**: Munchkin Cat (NR) |
+| 08:56 | **nnahleh**: Cabbit (NFR), Strawberry Hatchlings | **Auds191102**: Matcha Cat (MFR) |
+| 08:56 | **Akiskis_caxap**: Evil Unicorn (FR) | **Gluminnn**: Dalmatian (FR), Sugar Glider, Hare, Pet Handler Pro Certificate, Fly-A-Pet Potion |
+| 08:56 | **wszy_yu**: Kitsune, Purrowl, Pain au Chat | **Laktozik1**: Mistletoe Mimic Dust |
+| 08:56 | **Why_hellothere0714**: Chihuahua | **UNICORNBUNNYLILLY**: Puptune |
+| 08:56 | **adriel_24k**: Harp Seal (MR), French Bulldog (MFR) | **amvggalt1**: Turtle (FR), Shark Puppy (R) |
+| 08:56 | **raymundotg7132**: Dragonfruit Fox, Tarsier (N), Love Bird (N), Tuxedo Cat ×2, Ride-A-Pet Potion, Arctic Hare (M) | **reii_1723**: Strawberry Hatchlings |
+| 08:56 | **desireddx0**: Lebkuchilla (M) | **raymundotg7132**: Moon Rabbit (MFR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
