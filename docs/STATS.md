@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 01:11 UTC by the scrape workflow._
+_Updated 2027-01-01 01:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 01:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 48,493 | 2027-01-01T01:11 |
-| elve | 52 | 69,920 | 2027-01-01T01:10 |
+| amvgg | 52 | 48,684 | 2027-01-01T01:15 |
+| elve | 52 | 69,944 | 2027-01-01T01:16 |
 
-## AMVGG completed trades: 258,332 total
+## AMVGG completed trades: 258,340 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 194 |
+| 2027-01-01 | 202 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,14 @@ _Updated 2027-01-01 01:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 01:15 | **iixfxdinq_rxses**: Sasquatch (MR), Momma Moose (M), Green Amazon (M), Wren (MR), Ginger Cat (MR), White Choccybunny (MR), River Otter (M), Gummy Guana (M), Milk Choccybunny (M), Ride-A-Pet Potion ×2 | **zomqieza**: Red Sand Dollar (MFR) |
+| 01:15 | **lawawayorona_78**: Peppermint Penguin (R), Goose (FR), Pink Heart Glasses, Ride-A-Pet Potion | **XxValen_CookiexX**: Rainbow Maker |
+| 01:15 | **Add_CL0VR0**: Tortoiseshell Guinea Pig (FR) | **nutella_suchti16**: Tortoiseshell Guinea Pig, Ride-A-Pet Potion |
+| 01:15 | **SeanThePrawn99**: Ride-A-Pet Potion ×4 | **Bri_hashuzz**: Spring Bunny Hood |
+| 01:15 | **xezviii**: Spring Bunny Hood | **Noi1re3**: Goth Shoes |
+| 01:15 | **RenaPaluta**: Matcha Cat, Lebkuchilla (N) | **Challenge1_12**: Strawberry Hatchlings, Ride-A-Pet Potion |
+| 01:15 | **Manh_Koenen**: Hare (MFR) | **wwexank**: Strawberry Hatchlings (FR), Pig (FR), Turtle (FR), Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 01:15 | **TheRataYTQueso2**: Brachiosaurus (MR) | **sha4rn4_21**: Fly-A-Pet Potion |
 | 01:11 | **PixiePawsTrade**: Ride-A-Pet Potion ×6 | **teryyyrttgfy**: Strawberry Shortcake Bat Dragon Backpack |
 | 01:11 | **Looey20072**: Snowball Pug (M), Albino Bat (NR), Ride-A-Pet Potion | **farkilig**: Strawberry Hatchlings |
 | 01:11 | **flora_Love8**: Lamb (MFR) | **Henni153**: Cake Friend (MFR), Tiny Wings, Spring Bunny Hood |
@@ -46,14 +54,6 @@ _Updated 2027-01-01 01:11 UTC by the scrape workflow._
 | 01:06 | **Remolacha_ypollo**: Ice Cream Cone Hat, Fly-A-Pet Potion, Ride-A-Pet Potion | **cutezxnat**: Kitty Bat (MFR) |
 | 01:06 | **Selki_202**: Strawberry Hatchlings, Snowshoe Hare ×2, Cattuccino ×2, Capricorn (F) | **gatitonoob10**: Strawberry Hatchlings (FR) |
 | 01:06 | **Iadyofneptune**: Fly-A-Pet Potion ×3 | **jhoandu745**: Dragonfruit Fox (NFR) |
-| 01:06 | **Joey10_tt**: Ride-A-Pet Potion | **Brooklyn13177**: Chocolate Dutch Guinea Pig |
-| 01:06 | **Kel2oppy**: Ride-A-Pet Potion | **sveonghyeon**: Reindeer Dragon ×18 |
-| 01:06 | **double0_oseven**: Copycat ×2, Ride-A-Pet Potion ×3 | **dagam78**: Munchkin Cat |
-| 01:06 | **SeanThePrawn99**: Pink Cat Ear Headphones | **partydoggie123**: Ride-A-Pet Potion ×2 |
-| 01:06 | **SeanThePrawn99**: Harp Seal | **eeeeeeeee222225555**: Fly-A-Pet Potion |
-| 01:06 | **teutza600**: Shark Puppy, Ride-A-Pet Potion | **omachitp**: Munchkin Cat |
-| 01:06 | **beth_tam10ALT**: Siamese Cat (NFR), Angel Wings, Ride-A-Pet Potion | **teutza600**: Munchkin Cat (MFR) |
-| 01:06 | **Kavai_Summer3**: Slime (R), Puffer Fish, Super Saru (NR), Fly-A-Pet Potion, Golden Rat (NFR), Mrs. Whiskerpips (MFR), Gingerbread Reindeer (MR), Chocolate Chip Bat Dragon Backpack | **YTKA_StrayKids**: Kangaroo (FR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
