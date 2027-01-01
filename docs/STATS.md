@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 13:41 UTC by the scrape workflow._
+_Updated 2027-01-01 13:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 13:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 72,156 | 2027-01-01T13:41 |
-| elve | 52 | 105,243 | 2027-01-01T13:40 |
+| amvgg | 52 | 72,302 | 2027-01-01T13:45 |
+| elve | 52 | 105,342 | 2027-01-01T13:46 |
 
-## AMVGG completed trades: 260,184 total
+## AMVGG completed trades: 260,211 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 2,046 |
+| 2027-01-01 | 2,073 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 13:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:36 | **m_uf1n**: Dolphin (N), Hammerhead Shark (N), Halloween Black Mummy Cat (N) | **pinkytedslovie**: Ride-A-Pet Potion |
-| 13:36 | **snowdrift18**: Ghostly Cat (M), Princess Capuchin Monkey (R) | **mayara626**: Snow Leopard (MR) |
-| 13:36 | **Markopolisen9**: Black Chow-Chow (MFR), Ram (MFR), Puffer Fish (MFR) | **Cayetanagamiz**: Happy Clam (MFR) |
-| 13:36 | **hadyaloh010017**: Golden Unicorn (FR) | **gggpppgggppp1**: Ride-A-Pet Potion |
-| 13:36 | **raeshiia**: Birthday Butterfly 2024 (M), Black-Footed Ferret (M), Caramelgeist (M) | **TTZombeymaudado**: Birthday Butterfly 2024 (MFR) |
-| 13:36 | **1klon_Gabriel**: Arctic Fox (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **anutik_awesome**: Pig (FR) |
-| 13:36 | **sushinooki**: Mochi Meow (M) | **disorderline**: Reindeer Dragon (M) |
-| 13:36 | **wjsjdgbdjdjf**: Arctic Fox (FR), Ride-A-Pet Potion ×3, Fly-A-Pet Potion ×2, Eggnog Dog, Choco Penguin, Black-Footed Ferret (N), Bloodhound | **Stefanie_est**: Albino Monkey (FR) |
-| 13:36 | **luvyerh**: Pig | **wjsjdgbdjdjf**: Arctic Fox (FR) |
-| 13:36 | **Vxtrs_Oyenz**: Aurelicorn ×4, Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **01peuguin**: Cow (FR) |
-| 13:36 | **avasummerXt**: Chocolate Chip Bat Dragon (FR), Ice Cream Cone Hat, Pancake Stack | **Sugar_theduck**: Owlbear (NFR), Elephant (FR), Caterpillar (FR) |
-| 13:36 | **CloudAMs**: Reindeer Dragon ×18 | **lero4ek_i**: Ride-A-Pet Potion |
-| 13:36 | **username2648252222**: Cow (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **lenny2748**: Strawberry Shortcake Bat Dragon (FR) |
-| 13:36 | **immimi36**: Hedgehog (FR) | **obv1crocsinn**: Alpaca (FR), Munchkin Cat, Black Macaque (MFR), Spring Bunny Hood, Pancake Stack, Banana Hat |
-| 13:36 | **LIPTONCHIK_81**: Black-Footed Ferret (MFR), Black-Footed Ferret (M) | **seek0300**: Golden Lettuce |
+| 13:45 | **roblox_user_4982259842**: Strawberry Hatchlings, Fly-A-Pet Potion ×3, Pet Handler Pro Certificate | **Catcik_UA**: Munchkin Cat |
+| 13:45 | **svetap112233**: Ride-A-Pet Potion | **Samykmr**: Reindeer Dragon (N) ×2 |
+| 13:45 | **Mona07021**: Copycat (N), Red Dutch Guinea Pig, Strawberry Shortcake Bat Dragon Backpack | **HudaSp3ctralRunn3r40**: Cherry-On-Top |
+| 13:45 | **faeriiful**: Harp Seal (MFR) | **unipupssi**: Binturong (M), Tiny Wings, Unicorn |
+| 13:45 | **ugl4st3phan**: Burger Bear ×2 | **herisqoit**: Fly-A-Pet Potion |
+| 13:45 | **ugl4st3phan**: Black Macaque ×2, Black Macaque (R) | **herisqoit**: Fly-A-Pet Potion |
+| 13:45 | **ritsurfing**: Aurelicorn (R), Mochi Meow (N), Dragon, Ezo Flying Squirrel (R) | **melissa123456789abc**: Arctic Fox (R) |
+| 13:45 | **PixiePawsTrade**: Snowy Fox ×6 | **robloxblack_off**: Ride-A-Pet Potion |
+| 13:45 | **1s2ll**: Aurelicorn (M), Binturong (MFR), Caterpillar, Frostbite Bear (R), Ice Cream Hermit Crab, Happy Clam, Alley Cat | **Ab0rx**: Dalmatian (FR), Candicorn (NR), Cherry-On-Top, Candyfloss Chick (FR), Flamingo (FR) |
+| 13:45 | **Egorgoric13**: Shark Puppy, Strawberry Hatchlings (R), Ride-A-Pet Potion ×2 | **xaoichaanx**: Candyfloss Chick |
+| 13:45 | **CringeSpotter_1**: Evil Basilisk (R), Scarecrow Crow (R), Sunglider (F) | **sussiecute12**: Fly-A-Pet Potion |
+| 13:45 | **Vika_20075051**: Frost Phoenix (MFR), Ride-A-Pet Potion ×9 | **Luna_Loud096**: Cow (FR) |
+| 13:45 | **krytoutwix**: Claw Machine Stroller, Donut Stroller, Woodland Cradle Stroller, Santa's Helper Stroller, Car Stroller, Apple Barrel Stroller, Lunar Stroller, Froggy Stroller, Droplet Stroller, Triple Stroller | **MissMaryCornfield**: Ride-A-Pet Potion |
+| 13:45 | **shusuhuhsuh7**: Spring Bunny Feet, Aviator Hat | **Jimmyfish350**: Pet Handler Pro Certificate |
+| 13:45 | **Alexa183199**: Strawberry Hatchlings ×2, Ride-A-Pet Potion | **Redsky_142**: Peach Owl (MFR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
