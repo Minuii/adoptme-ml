@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 09:01 UTC by the scrape workflow._
+_Updated 2027-01-01 09:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 09:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 63,239 | 2027-01-01T09:01 |
-| elve | 52 | 92,210 | 2027-01-01T09:01 |
+| amvgg | 52 | 63,554 | 2027-01-01T09:11 |
+| elve | 52 | 92,777 | 2027-01-01T09:10 |
 
-## AMVGG completed trades: 259,411 total
+## AMVGG completed trades: 259,426 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 1,273 |
+| 2027-01-01 | 1,288 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 09:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:56 | **xxsunnydayzxxOwO**: Purple Butterfly (MFR), Lynx (MFR) | **AnthonysAlt_0**: Pineapple Owl (MFR) |
-| 08:56 | **piggyprogirl17171717**: Turtle (MFR), Kangaroo (FR), Moonbeam Peacock (R), Aurelicorn (NFR), Arctic Fox (R), Strawberry Hatchlings | **gogpoff**: Crow (FR) |
-| 08:56 | **JAJAJAN9199**: Fly-A-Pet Potion, Pink Cat Ear Headphones, Ride-A-Pet Potion ×2, Water Rabbit | **Sisya_typaya**: Frost Fury (R) |
-| 08:56 | **leesoyul11111111**: Ride-A-Pet Potion | **sveonghyeon**: Reindeer Dragon ×18 |
-| 08:56 | **mushromsubstrate**: Strawberry Hatchlings | **Idkk_0426**: Jester Dragon (R), Groundhog |
-| 08:56 | **Koto2920**: Ride-A-Pet Potion ×4 | **ExclusiveWoo**: Red Dutch Guinea Pig (FR) |
-| 08:56 | **67denalialt**: Unicorn (NFR), Glormy Crab (M), Jester Dragon | **caveinnez**: Hippo (MFR) |
-| 08:56 | **dessertsanddrinks**: Peppermint Penguin (FR) | **caveinnez**: Munchkin Cat (NR) |
-| 08:56 | **nnahleh**: Cabbit (NFR), Strawberry Hatchlings | **Auds191102**: Matcha Cat (MFR) |
-| 08:56 | **Akiskis_caxap**: Evil Unicorn (FR) | **Gluminnn**: Dalmatian (FR), Sugar Glider, Hare, Pet Handler Pro Certificate, Fly-A-Pet Potion |
-| 08:56 | **wszy_yu**: Kitsune, Purrowl, Pain au Chat | **Laktozik1**: Mistletoe Mimic Dust |
-| 08:56 | **Why_hellothere0714**: Chihuahua | **UNICORNBUNNYLILLY**: Puptune |
-| 08:56 | **adriel_24k**: Harp Seal (MR), French Bulldog (MFR) | **amvggalt1**: Turtle (FR), Shark Puppy (R) |
-| 08:56 | **raymundotg7132**: Dragonfruit Fox, Tarsier (N), Love Bird (N), Tuxedo Cat ×2, Ride-A-Pet Potion, Arctic Hare (M) | **reii_1723**: Strawberry Hatchlings |
-| 08:56 | **desireddx0**: Lebkuchilla (M) | **raymundotg7132**: Moon Rabbit (MFR) |
+| 09:06 | **ushsysk**: Shiver Cone Bait ×7 | **florence_23111**: Ride-A-Pet Potion |
+| 09:06 | **slasabi**: Aurelicorn ×2 | **Minjowong**: Jester Dragon (NFR) |
+| 09:06 | **Galacticwolfy_Liya9**: Dragonfruit Fox, Fly-A-Pet Potion ×2 | **raechelxvc**: Copycat |
+| 09:06 | **qw_0ex8**: Rain Cloud Hat, Spring Bunny Hood, Crocodile (FR), Ride-A-Pet Potion ×3, Blue Cat Ear Headphones | **Lemon_Sealion**: Chocolate Chip Bat Dragon (FR) |
+| 09:06 | **dovalyu**: Ballet Swan (MFR), Ride-A-Pet Potion ×10 | **vpzqik**: Mini Pig (FR) |
+| 09:06 | **rainthatxx**: Fallow Deer (R), Midnight Dragon (MFR) | **PANCAKE1X1X1X**: Cabbit (NFR) |
+| 09:06 | **BunnixHops**: Pig (R) | **Alice2013_Ray**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×7 |
+| 09:06 | **Asdfghjklzy3**: Crystal Egg ×18 | **Bunny_189659**: Ride-A-Pet Potion |
+| 09:06 | **vivi_ivyyy**: Santasquatch (N) | **disorderline**: Snowy Fox ×3 |
+| 09:06 | **sha4rn4_21**: Fly-A-Pet Potion, Ride-A-Pet Potion | **roykingoftheworld**: Onza (M) ×2 |
+| 09:06 | **rayo2018r**: Owl (FR) ×2 | **LittleGamer_Cookie**: Albino Monkey (NFR), Shark Puppy (NFR), Kangaroo (NFR) ×4, Turtle (FR) ×4, Harp Seal (MFR), Copycat (NFR), Kangaroo (FR), Albino Monkey (FR) |
+| 09:06 | **Dani955655**: Fairy Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **fluffycutey2**: Turtle (FR) |
+| 09:06 | **musiicals**: Pom Pom Lemming (M), Shiba Inu (N) | **Rizz67sigmaBrain**: Ride-A-Pet Potion |
+| 09:06 | **mm2FORever374**: Crystal Egg ×18 | **sorabunnies**: Ride-A-Pet Potion |
+| 09:06 | **2_pac3107**: Red Dutch Guinea Pig | **rqyyzz**: Fly-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
