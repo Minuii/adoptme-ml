@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 11:41 UTC by the scrape workflow._
+_Updated 2027-01-01 11:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 11:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 68,382 | 2027-01-01T11:41 |
-| elve | 52 | 99,624 | 2027-01-01T11:40 |
+| amvgg | 52 | 68,538 | 2027-01-01T11:45 |
+| elve | 52 | 99,669 | 2027-01-01T11:46 |
 
-## AMVGG completed trades: 259,843 total
+## AMVGG completed trades: 259,847 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 1,705 |
+| 2027-01-01 | 1,709 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,10 @@ _Updated 2027-01-01 11:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:45 | **growinginv_NotTrding**: Gemstone Egg ×2, Fairytale Egg ×16 | **tvmi9**: Ride-A-Pet Potion |
+| 11:45 | **aqwrty9**: Koi Carp | **iiAsquate**: Gold Tiara |
+| 11:45 | **VictoriaDimond12345**: Red Squirrel (FR), Pistachio, Zebra (M) | **MasterGoDanu**: Ride-A-Pet Potion ×2 |
+| 11:45 | **Azamiscrt**: Angelic Mistletroll (N) ×7 | **lduwogu1**: Ride-A-Pet Potion |
 | 11:41 | **nicolelee653**: Ride-A-Pet Potion | **deftgytq**: Gemstone Egg ×2, Admin Abuse Egg |
 | 11:41 | **svetap112233**: Thorny Devil (R), Fennec Fox (NR) | **so_funnylike**: Ride-A-Pet Potion |
 | 11:41 | **miwcute**: Pain au Chat, Bakeneko, Lunar Tiger ×3, Zombie Chick, Purrowl | **myAccountKLASSHO_MHE**: Well, Actually Walrus Sticker |
@@ -50,10 +54,6 @@ _Updated 2027-01-01 11:41 UTC by the scrape workflow._
 | 11:41 | **alwyzchlqe**: Chocolate Dutch Guinea Pig (MFR) ×2, Chocolate Dutch Guinea Pig (MR) | **ulxtraviolence**: Diamond Albatross (MFR) |
 | 11:41 | **Kuinixz**: Ride-A-Pet Potion | **sonya_hello1230**: Panda (R) |
 | 11:41 | **Azamiscrt**: Angelic Mistletroll (N) ×14 | **so_funnylike**: Ride-A-Pet Potion ×2 |
-| 11:41 | **qwo0wer1**: Cow (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **soniks554**: Hot Doggo (FR) |
-| 11:41 | **ErikaLa_Proxd**: Lebkuchilla (N) | **Nichka_force**: Ride-A-Pet Potion ×4 |
-| 11:41 | **morgen67svo**: Ride-A-Pet Potion ×2 | **AdoptMe_suchtie120**: Fly-A-Pet Potion, Tiny Whiskerpips, Ezo Flying Squirrel |
-| 11:41 | **xBluBil**: Crystal Egg ×18 | **Nichka_force**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
