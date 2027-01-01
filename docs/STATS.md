@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 02:26 UTC by the scrape workflow._
+_Updated 2027-01-01 02:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 02:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 51,056 | 2027-01-01T02:25 |
-| elve | 52 | 73,437 | 2027-01-01T02:25 |
+| amvgg | 52 | 51,221 | 2027-01-01T02:31 |
+| elve | 52 | 73,486 | 2027-01-01T02:31 |
 
-## AMVGG completed trades: 258,524 total
+## AMVGG completed trades: 258,549 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 386 |
+| 2027-01-01 | 411 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 02:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:25 | **sonya_skvirtikk**: Reindeer Dragon (R), Ezo Flying Squirrel (N) | **NAOXDXD7**: Happy Duckling (R) |
-| 02:25 | **everyoneloveztyler**: Haetyphoon | **anaabananaaa11**: Spring Bunny Feet |
-| 02:25 | **JUN3GEM1N1**: Pain au Chat (M), Tasmanian Tiger (M) | **leora_101**: Hamster (MFR) |
-| 02:25 | **ll5AZ**: Ehecatl (N), Toucan (N), Magma Moose (N) | **semataryspup**: Ride-A-Pet Potion |
-| 02:25 | **kawaiMiku11**: Sugar Glider (FR), Flamingo (FR), Shark Puppy (FR), Fly-A-Pet Potion ×2 | **Proivoe98**: Hedgehog (FR) |
-| 02:25 | **nelll1e**: Cabbit (FR), Siamese Cat (FR), Unicorn Horn ×2, Kangaroo (R), Peach Owl (MFR), Munchkin Cat (R), Arctic Fox (R), Ice Cream Cone Hat, Zombie Wolf (N), Spring Bunny Hood ×2, Moon Rabbit (N), Spring Bunny Nose, Latte Kitsune (R), Spring Bunny Feet ×3 | **meisluvadoptme**: Owl (FR) |
-| 02:25 | **hmmhh8**: Goose (NFR), Candyfloss Chick (NFR), Alley Cat (MFR) | **Xxdizzy_dizz**: Cow (MFR) |
-| 02:25 | **xXKa3r0Xx**: Candicorn (FR), Pig (FR) | **Teeny_Kat**: Munchkin Cat (NFR) |
-| 02:25 | **jetedispas212**: Farm Egg ×3 | **Cristelmylovelove**: Owl (FR) |
-| 02:25 | **muniradypa**: Chocolate Dutch Guinea Pig (FR) | **itzz_Keys**: Fly-A-Pet Potion |
-| 02:25 | **atracttion**: Giant Panda (MFR) | **Stacy_bunnii**: Alpaca (MFR), Goose (MFR) ×2, Candyfloss Chick (MFR), Jekyll Hydra (MFR), Sheeeeep (MFR), Sakura Spirit (MFR), Crow (FR), Rainbow Maker |
-| 02:25 | **bounddbyyribbonss**: Strawberry Hatchlings ×2, Unicorn ×9, Three Blind Mice | **zzingzzing090221**: Dango Penguins (MFR) |
-| 02:25 | **sushinooki**: Glormy Leo (MFR) | **yyllusion**: Binturong (MFR), Cabbit (FR), Goat |
-| 02:25 | **unicornsparkle20097**: Siamese Cat, Pig (FR) | **eliycara**: Kiwi (MR), King Bee (MFR), Quokka (MR), Rock (MR), Starfish (MFR), Fire Stallion (MR) |
-| 02:25 | **unicornsparkle20097**: African Wild Dog (R), Ride-A-Pet Potion | **abejita2011com**: Dalmatian, Goose (FR), Husky (MFR) |
+| 02:31 | **Sanaoil80**: Aurelicorn | **tocinita_1482**: Strawberry Hatchlings |
+| 02:31 | **joshlogannier**: Turtle (FR), Border Collie (R), Dingo (M), Ride-A-Pet Potion ×3 | **Iluvcatstheyarekool**: Strawberry Shortcake Bat Dragon (FR) |
+| 02:31 | **Gl1ch3d_St4r**: Peppermint Penguin (NFR), Kage Crow (MR) | **C4K3YK1TTEN**: Hot Doggo (R), Werewolf (R), Pig (R), Field Mouse (NR), Snowball Pet (NFR), Moose Calf (R), Eggnog Dog (M) |
+| 02:31 | **S4turnstarr**: Strawberry Tortle, Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate | **MckDull**: Copycat (NFR) |
+| 02:31 | **zxl0106**: Ride-A-Pet Potion ×2 | **anaabananaaa11**: Haetyphoon |
+| 02:31 | **Andres_agent**: Fly-A-Pet Potion ×4 | **Alyssaok_2000**: Strawberry Hatchlings |
+| 02:31 | **elgato34681**: Candicorn | **evilcatsgomeow**: Ride-A-Pet Potion ×18 |
+| 02:31 | **donnotinteract**: Ride-A-Pet Potion | **jellofox2009**: Paint Sealer ×13 |
+| 02:31 | **Wubrax**: Frostbite Bear (R), Copycat, Ride-A-Pet Potion | **t1mskyy**: Flash Weasel |
+| 02:31 | **Fubukingss**: Ride-A-Pet Potion | **4ngxl_4195**: Crystal Egg ×18 |
+| 02:31 | **glf9exe**: Giant Panda (FR), Dalmatian (FR) | **LairOfZombies**: Owl (FR) |
+| 02:31 | **atracttion**: Cabbit (NFR), Count Slothula (M), Lynx (MFR), Unicorn (MFR), Lebkuchilla (N) ×2 | **Valzynxx**: Munchkin Cat (MFR), Alley Cat (MFR), Toasty Red Panda (MFR) |
+| 02:31 | **Bee_2105**: Chocolate Dutch Guinea Pig | **2heartily**: Wooly Rhino |
+| 02:31 | **xLovey_Doveyyx**: Chihuahua (M), Pupcicle (N), Chihuahua (N) | **Xmdc_gabriel72**: Matcha Cat (FR) |
+| 02:31 | **SM4YBE**: Mini Pig (FR) | **dings1221**: Platypus (MFR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
