@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 15:31 UTC by the scrape workflow._
+_Updated 2027-01-01 15:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 15:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 75,744 | 2027-01-01T15:31 |
-| elve | 52 | 110,634 | 2027-01-01T15:31 |
+| amvgg | 52 | 76,035 | 2027-01-01T15:41 |
+| elve | 52 | 111,344 | 2027-01-01T15:40 |
 
-## AMVGG completed trades: 260,617 total
+## AMVGG completed trades: 260,678 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 2,479 |
+| 2027-01-01 | 2,540 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 15:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:31 | **VEESW0RLD**: Cabbit (R) | **You_Geu667**: Siamese Cat (FR), Tiny Wings, Ride-A-Pet Potion |
-| 15:31 | **avishley1536**: Tree Kangaroo (R), Easter Bunny, Ruddy Duck, Oakee, Snowshoe Hare, King Penguin, Cattuccino | **roblox_user_4982259842**: Schoolhouse Home |
-| 15:31 | **bbboysnatches**: Snowshoe Hare (N), Snowshoe Hare ×14 | **FEFE9361**: Galapagos Sea Lion (M), Black Rhino (M) |
-| 15:31 | **zznlix127**: Mexican Wolf (M) | **Omsugra**: Crystal Egg ×8 |
-| 15:31 | **yhunannpogi_123**: Reindeer Dragon ×15 | **CutestAstro**: Ride-A-Pet Potion |
-| 15:31 | **kaibodydump**: Pelican (MFR) ×2, Cow (MFR), Giant Panda (FR), Pink Cat (MFR), Queen Bee Slippers ×5, Mermicorn, Turtle (FR), Ice Cream Cone Hat, Unicorn Backpack | **method611491**: Bat Dragon (NFR) |
-| 15:31 | **ItsmeOhChanwoo**: Cryptid (FR) | **d3lph1n**: Haetae (FR), Fly-A-Pet Potion, Unicorn (NFR), Pet Handler Pro Certificate, Reindeer Dragon |
-| 15:31 | **Wanilka200**: Reindeer Dragon (N), Purrowl (N) | **His4lif3xx**: Ride-A-Pet Potion |
-| 15:31 | **marco65233**: Goose (FR), Cabbit (R), Cow (FR) ×2 | **JenPlaysBS**: Balloon Unicorn (FR) |
-| 15:31 | **dieforthelasttime**: Lion Cub (MFR), Leviathan (MFR), German Shepherd (MFR) | **cutesypawwsduh**: Moonbeam Peacock (MFR) |
-| 15:31 | **Aisyzxu**: Strawberry Hatchlings (N), Ride-A-Pet Potion | **xdlennonYT123**: Peppermint Penguin (FR) |
-| 15:31 | **rb_feel**: Bauble Buddies (N) | **jauzyp**: Ride-A-Pet Potion |
-| 15:31 | **CloudAMs**: Reindeer Dragon ×18 | **lillylouise123456789**: Ride-A-Pet Potion |
-| 15:31 | **Dragronfruitt_fox**: Strawberry Hatchlings | **on_ye9**: Ride-A-Pet Potion ×9 |
-| 15:31 | **astridhorizon**: Lion Cub (MFR), Candy Hare (NR) | **Rint0ru**: Cow (NFR), Werewolf (N) |
+| 15:41 | **Neonwolf7001**: Cocoadile (M), Clockwork Mouse (M) | **Yazzyboba**: Ride-A-Pet Potion |
+| 15:41 | **caxarok34_39**: Candyfloss Chick (FR), Ride-A-Pet Potion | **darren8210**: Fairy Bat Dragon (FR) |
+| 15:41 | **yam6766**: Golden Penguin (MFR) | **11Anime_Love1**: Arctic Fox (NFR), Fly-A-Pet Potion ×2 |
+| 15:41 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **Abvisse**: Ride-A-Pet Potion, Ant |
+| 15:41 | **GuiberPolo**: Seabed Creeper (N) | **mychemgeek**: Pet Handler Pro Certificate |
+| 15:41 | **admtradeonly**: Holly Moth (M) ×4 | **EmilyO_ORobloxbeste**: Fly-A-Pet Potion |
+| 15:41 | **usben1apple**: Cow (NFR), Cow (R), Arctic Fox, Aurelicorn (R), Aurelicorn ×2 | **nafilow**: Giant Panda (FR) |
+| 15:41 | **Chaz_Kia**: Ghost Bunny, Wooly Rhino, Flaming Zebra, Scarecrow Cat | **Hasiiiiiiiiiiiii**: Happy Clam |
+| 15:41 | **LATTEYOU_NG**: Evil Unicorn (FR), Cow (FR), Shark Puppy (FR), Arctic Fox (FR), Puffer Fish (R), Ice Cream Hermit Crab, Slime, Turtle Doves (M), Rabbit (MFR), Pink Cat Ear Headphones, Magic House Door, Fleur De Ice, Glormy Dolphin, Chick | **Tal_Kazman**: Parrot (FR) |
+| 15:41 | **Tal_Kazman**: Dalmatian (FR) | **myfishdrownedinpee**: Siamese Cat (R), Chocolate Dutch Guinea Pig (MFR), Pupcicle (M), Ride-A-Pet Potion |
+| 15:41 | **AnaPatricia1987_ola**: Reindeer Dragon ×2 | **cypirr**: Retired Egg ×18 |
+| 15:41 | **fearedmelancholy**: Super Saru (N) | **BverlyBlue**: Fly-A-Pet Potion ×2 |
+| 15:41 | **Robloxian663027334**: Tasmanian Devil (M), Feesh (MR), Gingerbread Reindeer (MFR) | **Luna_Loud096**: Skele-Rex (MFR) |
+| 15:41 | **yfodydlhdykdykdit**: Snow Globe Box ×17, Chihuahua | **Tree092109**: Ride-A-Pet Potion |
+| 15:41 | **11Anime_Love1**: Snowy Walrus (M) ×2 | **EmilyO_ORobloxbeste**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
