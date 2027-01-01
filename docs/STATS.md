@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 03:56 UTC by the scrape workflow._
+_Updated 2027-01-01 04:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 03:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 53,945 | 2027-01-01T03:56 |
-| elve | 52 | 77,757 | 2027-01-01T03:55 |
+| amvgg | 52 | 54,114 | 2027-01-01T04:01 |
+| elve | 52 | 77,827 | 2027-01-01T04:01 |
 
-## AMVGG completed trades: 258,744 total
+## AMVGG completed trades: 258,747 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 606 |
+| 2027-01-01 | 609 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,9 @@ _Updated 2027-01-01 03:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:01 | **Cookie_Berry4234**: Ride-A-Pet Potion ×2, Spring Bunny Feet | **nnoixz**: Pain au Chat ×18 |
+| 04:01 | **mdz_1219**: Dalmatian (FR) ×2, Arctic Reindeer (FR) ×2, Strawberry Shortcake Bat Dragon (FR), Turtle (FR), Turtle (R) ×2, Fairy Bat Dragon (FR), Pig (FR), Polar Bear (FR), Fly-A-Pet Potion | **w1shingw3llI**: Giraffe (FR) |
+| 04:01 | **chloem0616**: Vampire Dragon (R), Moose Calf (N) | **danieljuegavip**: Bush Elephant (FR) |
 | 03:56 | **SeanThePrawn99**: Unicorn Backpack | **PixiePawsTrade**: Ride-A-Pet Potion ×4 |
 | 03:56 | **pranavsen**: Pilot Gull (M), Classic Teapot (N), Fly-A-Pet Potion ×3 | **0n1yAlaina**: Ride-A-Pet Potion ×6 |
 | 03:56 | **GIANLUEL**: Cryptid (FR), Ride-A-Pet Potion, Lebkuchilla, Ghost Bunny (R) | **kacang0106**: Arctic Reindeer (FR) ×2 |
@@ -51,9 +54,6 @@ _Updated 2027-01-01 03:56 UTC by the scrape workflow._
 | 03:56 | **1crackedurs0n**: Chihuahua (N), Snowy Bear (N), Snowy Walrus (N) | **Mimikoko751**: Ram |
 | 03:56 | **rayxsafan**: Fallow Deer (R) | **0n1yAlaina**: Swan (NFR) |
 | 03:56 | **KnifeonKeys**: Mini Pig (R) | **Meown_ii**: Giraffe Backpack |
-| 03:56 | **raymundotg7132**: Dragonfruit Fox, Dango Penguins, Leopard Cat (N) | **benju_16**: Spring Bunny Hood |
-| 03:56 | **Cinzsins**: Shadow Dragon (NFR), Rainbow Maker | **roykingoftheworld**: Haetae (MFR) |
-| 03:51 | **luxury_damhils**: Unicorn Horn, 2022 Birthday Cake, Spring Bunny Hood, Snowshoe Hare (M) | **Fridaynight80877**: Jousting Horse (MFR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
