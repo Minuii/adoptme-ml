@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 06:56 UTC by the scrape workflow._
+_Updated 2027-01-01 07:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 06:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 59,375 | 2027-01-01T06:56 |
-| elve | 52 | 86,277 | 2027-01-01T06:55 |
+| amvgg | 52 | 59,525 | 2027-01-01T07:01 |
+| elve | 52 | 86,321 | 2027-01-01T07:01 |
 
-## AMVGG completed trades: 259,138 total
+## AMVGG completed trades: 259,151 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 1,000 |
+| 2027-01-01 | 1,013 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 06:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:01 | **lemur_live**: Ride-A-Pet Potion ×5 | **sss0und**: Copycat |
+| 07:01 | **JasperCJ161**: Velocirooster (MFR), Red Dutch Guinea Pig | **luxury_damhils**: Cow (FR) |
+| 07:01 | **iamnoleana**: Frost Dragon (FR) | **ycygxycychc**: Arctic Reindeer (FR), Evil Unicorn (NFR), Elephant (FR), Kangaroo (FR), Shark Puppy, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 |
+| 07:01 | **realdevreq**: Aurelicorn, Fly-A-Pet Potion | **sincasts**: Pretty Pony (MFR) |
+| 07:01 | **gcghugu**: Parrot (FR) ×2, Cow (NFR) | **kaylamicmi**: Sea Slug (MFR), Goose (FR), Bush Elephant (MFR), Tortoiseshell Guinea Pig (R) |
+| 07:01 | **feloniesz**: Cow (NFR), Albino Monkey (NFR), Dragonfruit Fox (MFR), Lion Cub (NR), Candicorn (FR) ×3, Kangaroo (R), Shark Puppy (R), Tiny Wings, 2022 Birthday Party Horn | **Siraj6118**: Frost Dragon (FR) |
+| 07:01 | **Elqueloleeaselacome8**: Owl, Strawberry Shortcake Bat Dragon (FR), Chocolate Chip Bat Dragon (FR), Cow (R), Owl (FR), Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×3 | **mezocat**: Shadow Dragon (FR) |
+| 07:01 | **woahh_avaaa**: Parrot (FR), Crocodile (NFR), Kangaroo (MFR), White Amazon (R), Glyptodon (N), Chihuahua (N) | **mezocat**: Frost Dragon (FR) |
+| 07:01 | **AL4YANN4A**: Sugar Glider (NFR), Mini Pig (FR), Pancake Stack, Aurelicorn | **HyperEdwin620**: Giant Panda (FR) |
+| 07:01 | **deadlydebutante**: Turtle (NFR), Elephant (NR), Aurelicorn (NFR), Munchkin Cat (N), Turtle (FR), Kangaroo (R), Strawberry Tortle (FR), Pig (FR), King Bee (MFR), Werewolf (FR), Aurelicorn (FR), Aurelicorn, Copycat (FR) | **mezocat**: Frost Dragon (FR) |
+| 07:01 | **luvyerh**: Fly-A-Pet Potion ×11, Ride-A-Pet Potion | **CahayaTimurBarat**: Kangaroo (FR) |
+| 07:01 | **yeetimaheadout7**: Giraffe (FR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Pink_bananana42**: Crow (FR), Aurelicorn (MFR), Hot Doggo (NFR) |
+| 07:01 | **Cosbape**: Peachick (M), Ride-A-Pet Potion ×2 | **1lyybow**: Frost Fury (R) |
 | 06:56 | **Hubxciak**: Fly-A-Pet Potion | **Makimaoff**: Ride-A-Pet Potion ×2 |
 | 06:56 | **Azamiscrt**: Angelic Mistletroll (N) ×12 | **Dhurka_3541**: Ride-A-Pet Potion ×2 |
-| 06:56 | **Shin_Alt65**: Arctic Fox (R) | **1LYFIREX0**: Burger Bear (MR) |
-| 06:56 | **widagda88**: Reindeer Dragon ×16 | **VXcztPkGerV**: Ride-A-Pet Potion |
-| 06:56 | **XxXPanda_Gamer586**: Giant Panda (FR), Aurelicorn | **OMGITSMACKENZIE6**: Crow (FR) |
-| 06:56 | **shy0_X**: Dango Penguins (R) | **lol_monoo**: Dango Penguins |
-| 06:56 | **princess_pizzanice**: Hooray ×9 | **Puppyunicornmaster28**: Fly-A-Pet Potion |
-| 06:51 | **flwuent**: Owl (FR) | **ChoiSanEnthusiast07**: Siamese Cat (MFR), 2022 Birthday Cake |
-| 06:51 | **Azamiscrt**: Angelic Mistletroll (N) ×18 | **OFFLINExHEREE**: Ride-A-Pet Potion ×3 |
-| 06:51 | **ziiwca**: Pet Handler Pro Certificate ×8 | **REMIYASA**: Unicorn (MFR) |
-| 06:51 | **dreamingxmaddiee**: Arctic Dusk Dragon (FR) | **ycygxycychc**: Arctic Dusk Dragon (R), Count Slothula, Cold Cube, Ice Cube, Reindeer Dragon ×2 |
-| 06:51 | **hellnahcae**: Angelic Mistletroll (M) | **Aslie_17**: Ride-A-Pet Potion |
-| 06:51 | **koeinaway1**: Peppermint Penguin (MFR), Mermicorn (FR), Lebkuchilla (M), Unicorn Horn, 2022 Birthday Cupcake Shoes, Tiny Wings, 2022 Birthday Party Horn, Pancake Stack | **quinniaqila**: Mini Pig (MFR) |
-| 06:51 | **jagarelsa2007**: Jumping Spider (M) | **Corelisss**: Ride-A-Pet Potion |
-| 06:51 | **thomasgrey_348**: Peppermint Penguin, Ride-A-Pet Potion | **SerahStarWGF**: Jellyfish (NR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
