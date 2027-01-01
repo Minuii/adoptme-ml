@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 16:26 UTC by the scrape workflow._
+_Updated 2027-01-01 16:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 16:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 77,508 | 2027-01-01T16:26 |
-| elve | 52 | 113,492 | 2027-01-01T16:25 |
+| amvgg | 52 | 77,685 | 2027-01-01T16:31 |
+| elve | 52 | 113,544 | 2027-01-01T16:31 |
 
-## AMVGG completed trades: 260,871 total
+## AMVGG completed trades: 260,899 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 2,733 |
+| 2027-01-01 | 2,761 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 16:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:26 | **jebh82ok**: Crocodile (FR), Lion (R), Ride-A-Pet Potion | **Sonya_idkpon**: Arctic Fox (R), Shark Puppy (R), Frost Fury (FR), Fly-A-Pet Potion, Cattuccino |
-| 16:26 | **Matt12764**: Pomeranian | **Shayfotthawin**: Tiny Whiskerpips |
-| 16:26 | **ii_q0wtn**: Cold Cube (N), Persian Cat, Narwhal, Snowman, Bandicoot, Walrus, Tasmanian Tiger, Basic Egg ×2 | **ikabackflip**: Ride-A-Pet Potion |
-| 16:26 | **haooao_z**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **Vander_Dekker**: Aurelicorn (FR) |
-| 16:26 | **TheRataYTQueso2**: Ride-A-Pet Potion ×13 | **MrFudgieKoala**: Pig (R) |
-| 16:26 | **102OSOQQL1**: Bee (MFR), Mr. Whiskerpips (MFR) ×2, Red Squirrel (MFR), Beluga Whale (MFR), Robin (MFR), Frost Fury (FR), Cerberus (NR) | **thyrrone1**: Goose (FR) |
-| 16:26 | **001shf**: Strawberry Shortcake Bat Dragon (FR) | **RILPLUS**: Aurelicorn (FR) ×2, Aurelicorn (R), Aurelicorn, Strawberry Hatchlings (FR) |
-| 16:26 | **sultan123idk**: Frost Dragon (FR) ×3, Frost Dragon, Evil Unicorn (FR), Peppermint Penguin (FR) | **IsraaxD007**: Owl (MFR) |
-| 16:26 | **hydrazylator**: Rainbow Maker | **kurkuma757**: Cow (FR) ×2, Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 16:26 | **roblox_user_6159804848**: Werewolf (MFR), Strawberry Shortcake Bat Dragon (NFR), Rainbow Maker, Chocolate Chip Bat Dragon (FR) ×4 | **SPAR3KL7S**: Owl (NFR) |
-| 16:26 | **donnotinteract**: Mermicorn, Bush Elephant (R), Jellyfish (R), Werewolf (FR), Candicorn (FR), Shark Puppy (R), Unicorn Backpack | **By_millsjos**: Mini Pig (R), Sugar Glider (R), Tiny Wings, Pancake Stack, Hamster (MFR), Bready Necklace |
-| 16:26 | **RamenNoodles8283**: Frost Dragon (FR) | **XxLittleIceCubexX**: Strawberry Tortle (MFR) |
-| 16:26 | **ratatyu345gg**: Fly-A-Pet Potion ×3 | **Zeshot_07**: Sushi Penguin ×6 |
-| 16:26 | **xTrxstedCodee**: Snowy Cookie ×2, Holly Moth ×4, Snowshoe Hare ×4, Jumpscare, Angelic Mistletroll ×2 | **miao2611**: Retired Egg ×18 |
-| 16:26 | **Totnotalice**: Moon Rabbit, Albino Bat, Chick Backpack | **PENGUIN0054**: Holly Moth (M), Snowy Bear (M) |
+| 16:31 | **ii_q0wtn**: Crystal Egg ×17, Halloween 2024 Sticker Pack | **oh_eql**: Ride-A-Pet Potion |
+| 16:31 | **Computerdude127**: Glormy Crab (M) | **Luna_Loud096**: Haetyphoon |
+| 16:31 | **GavinK908**: Ride-A-Pet Potion | **ZaneCrew12**: Snowy Cookie (N) ×3 |
+| 16:31 | **Add_CL0VR0**: Balloon Unicorn (FR), Fly-A-Pet Potion ×3 | **V1RTU3LL0**: Goose (R) ×2, Cabbit, Cow (FR) |
+| 16:31 | **carlotta_2317**: Winter Fawn (MFR) | **TheTrollerEvie_xx**: Owlbear |
+| 16:31 | **UpliftEvelyn**: Munchkin Cat (MFR) | **SilverMissyMae**: Groundhog (MFR), Ghost Bunny (MFR), Skelicorn (M) |
+| 16:31 | **justunujede123**: Cowboy Saddle, Flower Aura | **Tolsti131**: Ride-A-Pet Potion |
+| 16:31 | **hello_oliya**: Blazing Lion (NFR) | **ZKXW_999**: Arctic Reindeer (MFR), Haetae (FR), Ride-A-Pet Potion |
+| 16:31 | **beatsvic**: Cryptid (MFR), Ride-A-Pet Potion | **Cinzsins**: Shark Puppy (MFR), Lion (MFR), Fairy Bat Dragon (MFR), Jellyfish (MFR), Strawberry Penguin (MFR), Many Mackerel (MFR), Latte Kitsune (MFR) |
+| 16:31 | **999Luzy**: Balloon Unicorn (FR), Fly-A-Pet Potion ×4 | **kaisithefirist**: Cryptid (FR), Siamese Cat (N) |
+| 16:31 | **Maxadoptme77**: Tiny Wings | **MirzaNihBosz**: Amami Rabbit (MFR) |
+| 16:31 | **ItzLuxic**: Latte Kitsune (MFR), Amami Rabbit (M), Tiny Wings, Ride-A-Pet Potion | **Max051812**: Siamese Cat (NFR) |
+| 16:31 | **david_xd878**: Matcha Cat, Bandicoot (NR) | **Catcik_UA**: Frost Fury (FR) |
+| 16:31 | **Tal_Kazman**: Frost Dragon (NFR), Fly-A-Pet Potion ×11, Ride-A-Pet Potion | **CHIKAPUSKA**: Frost Dragon (FR), Cryptid (FR), Turtle (NFR), Sugar Glider (FR) |
+| 16:31 | **madelineabomb**: Alpaca (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **butterfly87940**: Goose (FR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
