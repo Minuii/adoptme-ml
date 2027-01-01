@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 05:11 UTC by the scrape workflow._
+_Updated 2027-01-01 05:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 05:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 56,206 | 2027-01-01T05:11 |
-| elve | 52 | 81,336 | 2027-01-01T05:10 |
+| amvgg | 52 | 56,351 | 2027-01-01T05:16 |
+| elve | 52 | 81,367 | 2027-01-01T05:16 |
 
-## AMVGG completed trades: 258,900 total
+## AMVGG completed trades: 258,916 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 762 |
+| 2027-01-01 | 778 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 05:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:06 | **Caxarok_45641**: Aurelicorn, Strawberry Hatchlings, Fly-A-Pet Potion | **CUP1DST4RSL0VE**: Strawberry Tortle (R) |
-| 05:06 | **Looey20072**: Alpaca (MFR), Mini Pig (NFR), Mini Pig (NR), Chocolate Chip Bat Dragon (FR), Unicorn Horn, 2022 Birthday Party Hat, 2022 Birthday Party Horn, Tiny Wings, Lion Cub (R), Head Chef, Ring-Tailed Lemur (R), Nessie (R), Pirate Hermit Crab (N), Spring Bunny Hood, Golden Lettuce, Ride-A-Pet Potion ×3 | **Cantaloupeloverr**: Bat Dragon (FR) |
-| 05:06 | **Jzii_dump**: Fly-A-Pet Potion ×4 | **Leo1you0**: Aurelicorn |
-| 05:06 | **PrincessA1496**: Snowy Fox ×6 | **adivertirte**: Ride-A-Pet Potion |
-| 05:06 | **jaxtayon**: Arctic Fox (R) | **Ckcjdldufajiabs**: Werewolf (FR) |
-| 05:06 | **Godzishin030**: Arctic Fox (R), Strawberry Penguin (R) | **catdonut37**: Albino Monkey (R) |
-| 05:06 | **PrincessA1496**: Fly-A-Pet Potion, Ride-A-Pet Potion, Reindeer Dragon ×16 | **Minky838995**: Spring Bunny Hood |
-| 05:06 | **Cristelmylovelove**: Frost Dragon (FR) | **vcxitb_new**: Farm Egg ×4 |
-| 05:06 | **PhoenixEpic85**: Snowy Fox ×4 | **M4NDY822**: Ride-A-Pet Potion |
-| 05:06 | **adorsrona**: Pig (R) ×2, Royal Palace Spaniel (FR), Koala (R), Panda (R), Yeti (R), Snowball Pet (R), Cocoadile (MR) | **Elmasinsano_392**: Turtle (FR) |
-| 05:06 | **luv4kvz**: Red Panda (NR) | **Damianonpoki**: Shiver Wolf |
-| 05:06 | **beatsvic**: Bat Dragon (FR), 2022 Birthday Confetti Cannon | **Cxydznn**: Cryptid (MFR) |
-| 05:06 | **ilovejlll**: Shadow Dragon (NFR) | **kaylamicmi**: Hot Doggo (MFR), Goose (MFR), Cow (MFR), Jellyfish (MFR) |
-| 05:06 | **Cwqxlly**: Alicorn ×9 | **mewmew_mew12**: Ride-A-Pet Potion ×2 |
-| 05:06 | **Cwqxlly**: Dark Choccybunny ×2, Diamond Dragon ×4, Diamond Griffin ×2, Diamond Mahi Mahi ×2 | **mewmew_mew12**: Ride-A-Pet Potion ×2 |
+| 05:16 | **Auds191102**: Nessie (MFR), Wood Pigeon (MFR) | **BearTUSurgevUWarp112**: Cupid Dragon (MFR) |
+| 05:16 | **PennythecoinLOLS**: Ring-Tailed Lemur, Ram (R), Ride-A-Pet Potion ×2, Cake Friend | **Okami_cross**: Flower Power Duckling (M) |
+| 05:16 | **jeangot19**: Strawberry Penguin | **Paipapaprapaa**: Goat |
+| 05:16 | **Zeshot_07**: Ride-A-Pet Potion ×10 | **hannahsfaeriixo**: Fly-A-Pet Potion ×5 |
+| 05:16 | **Momopolo209**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×6 | **JefferyHannahv8**: Pig (FR) |
+| 05:16 | **shhakirraaaa**: Haetae (FR), Pancake Stack | **jaxtayon**: Blazing Lion (FR) |
+| 05:16 | **21ksIumped**: Owl (FR), Hedgehog (FR), Strawberry Shortcake Bat Dragon (FR), Golden Penguin (FR), Fly-A-Pet Potion | **Diec19Nuevec**: Crow (NFR) |
+| 05:16 | **ayeeeAva**: Slime (MFR) | **GoldenGlarings**: Binturong (MFR), Snow Owl (MFR) |
+| 05:16 | **soska10104**: Glider | **Jokes0nHer**: Ketchup and Mustard Jetpack |
+| 05:16 | **fluffyunicorns_932**: Fly-A-Pet Potion | **syavcas**: Dogmobile |
+| 05:16 | **empty09898**: Skelicorn ×6 | **kitty_303303303**: Ride-A-Pet Potion |
+| 05:16 | **deadpo0l293**: Fly-A-Pet Potion, Ride-A-Pet Potion | **carlovalencia08**: Pancake Stack |
+| 05:16 | **soonki_0325**: Ride-A-Pet Potion | **iupegalera**: S'mores Raccoon |
+| 05:16 | **Doleavdkeys**: Diamond Butterfly (MFR) | **vlvetlaced**: Puffin (MFR), Harp Seal (MFR), Goat (MFR), Arctic Dusk Dragon (MFR), Velocirooster (MFR), Phantom Dragon (MFR), Blazing Lion (FR), Turtle (FR), 2022 Birthday Party Hat |
+| 05:16 | **x_whips0**: Alpaca, Peppermint Penguin (R), Cherry Blossom Hang Glider, Ride-A-Pet Potion | **Apple_crisp100**: Rainbow Maker |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
