@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 04:01 UTC by the scrape workflow._
+_Updated 2027-01-01 04:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 04:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 54,114 | 2027-01-01T04:01 |
-| elve | 52 | 77,827 | 2027-01-01T04:01 |
+| amvgg | 52 | 54,397 | 2027-01-01T04:11 |
+| elve | 52 | 78,512 | 2027-01-01T04:10 |
 
-## AMVGG completed trades: 258,747 total
+## AMVGG completed trades: 258,767 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 609 |
+| 2027-01-01 | 629 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 04:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:01 | **Cookie_Berry4234**: Ride-A-Pet Potion ×2, Spring Bunny Feet | **nnoixz**: Pain au Chat ×18 |
-| 04:01 | **mdz_1219**: Dalmatian (FR) ×2, Arctic Reindeer (FR) ×2, Strawberry Shortcake Bat Dragon (FR), Turtle (FR), Turtle (R) ×2, Fairy Bat Dragon (FR), Pig (FR), Polar Bear (FR), Fly-A-Pet Potion | **w1shingw3llI**: Giraffe (FR) |
-| 04:01 | **chloem0616**: Vampire Dragon (R), Moose Calf (N) | **danieljuegavip**: Bush Elephant (FR) |
-| 03:56 | **SeanThePrawn99**: Unicorn Backpack | **PixiePawsTrade**: Ride-A-Pet Potion ×4 |
-| 03:56 | **pranavsen**: Pilot Gull (M), Classic Teapot (N), Fly-A-Pet Potion ×3 | **0n1yAlaina**: Ride-A-Pet Potion ×6 |
-| 03:56 | **GIANLUEL**: Cryptid (FR), Ride-A-Pet Potion, Lebkuchilla, Ghost Bunny (R) | **kacang0106**: Arctic Reindeer (FR) ×2 |
-| 03:56 | **5nudkr1m**: Quokka (R) | **mewmew_mew12**: Ride-A-Pet Potion |
-| 03:56 | **itsByte_hunter73**: S'mores Raccoon (NR), Ride-A-Pet Potion, Count Slothula | **LIAXMLV**: Chocolate Dutch Guinea Pig (N) |
-| 03:56 | **ellah_foxy**: Fairy Bat Dragon, Ride-A-Pet Potion | **Leolilyheng**: Harp Seal (MR) |
-| 03:56 | **carolzinhac2009**: Spring Bunny Feet | **Chignug17**: Ride-A-Pet Potion |
-| 03:56 | **carolzinhac2009**: Pig (R), Candy Flare Mega Neon Paint | **vasya_mochnaya25**: Ride-A-Pet Potion ×9 |
-| 03:56 | **carolzinhac2009**: Velocirooster | **FcNikita24**: Ride-A-Pet Potion ×4 |
-| 03:56 | **1crackedurs0n**: Chihuahua (N), Snowy Bear (N), Snowy Walrus (N) | **Mimikoko751**: Ram |
-| 03:56 | **rayxsafan**: Fallow Deer (R) | **0n1yAlaina**: Swan (NFR) |
-| 03:56 | **KnifeonKeys**: Mini Pig (R) | **Meown_ii**: Giraffe Backpack |
+| 04:06 | **nnoixz**: Pain au Chat ×6 | **2heartily**: Ride-A-Pet Potion |
+| 04:06 | **Dominicanpapiheh**: Ride-A-Pet Potion, Cattuccino | **2heartily**: Gaelic Fae |
+| 04:06 | **santipro6899**: Caterpillar | **wwexank**: Black Macaque (MFR) |
+| 04:06 | **sablvrr**: Siamese Cat (MFR), Giant Panda (FR), Balloon Unicorn (FR) | **AhHU0**: Cryptid (NFR) ×2 |
+| 04:06 | **cadybug08**: Arctic Fox | **kaikikaikiplayz**: Tortoiseshell Guinea Pig (R) |
+| 04:06 | **sIowregretss**: Ancient Dragon, Admin Abuse Egg, Golden Unicorn, Rosy Maple Moth, Squid, Gingerbread Mouse | **silenceddfeelings**: Ride-A-Pet Potion |
+| 04:06 | **Aikoluuv**: Haetae (NR), Chocolate Chip Bat Dragon (NFR), Turtle (FR), Cow (FR) | **MarkMasEC**: Owl (NFR) |
+| 04:06 | **alllin_555**: Dalmatian (R), Candyfloss Chick (FR), Kangaroo (R), Ride-A-Pet Potion ×2 | **frx_kingdu13**: Cryptid (FR) |
+| 04:06 | **cadybug08**: Aurelicorn (R) | **BillCipherLover1st**: Dragonfruit Fox (NFR), Glyptodon (NR), Ride-A-Pet Potion |
+| 04:06 | **BabyBacon_PoorSad**: Ride-A-Pet Potion ×6, Fly-A-Pet Potion, Crimson Heatwave Mega Neon Paint | **ashleenee_xo**: Strawberry Hatchlings |
+| 04:06 | **desiredcupcakee**: Cabbit (FR), Tiny Wings | **superwokemuffin**: Halo, Rain Cloud Hat, Snowshoe Hare (M) |
+| 04:06 | **UnicornAshAshley986**: Naughty Mistletroll (MFR) | **stvrcasm**: Cherry-On-Top, Ice Cream Cone Hat |
+| 04:06 | **Cinzsins**: Munchkin Cat (MFR), Alley Cat (MFR), Munchkin Cat (NFR), Astronaut Gorilla (MFR), Sushi Penguin (MFR), Ghost Dog (MFR), Kangaroo (FR) ×2, Lava Dragon (MFR), Chocolate Dutch Guinea Pig (MFR), Cherry-On-Top | **thedayigotcatfished**: Giraffe (FR) |
+| 04:06 | **fetucciniyalfredo**: Puffer Fish (MFR) | **faiirxlz**: Copycat (NFR) |
+| 04:06 | **lavamanos88**: Crow (FR), Chocolate Chip Bat Dragon (FR) ×2, Leopard Shark (MFR), Aurelicorn, Spring Bunny Hood, Lion (FR) | **meisluvadoptme**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
