@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 02:11 UTC by the scrape workflow._
+_Updated 2027-01-01 02:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 02:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 50,571 | 2027-01-01T02:11 |
-| elve | 52 | 72,719 | 2027-01-01T02:10 |
+| amvgg | 52 | 50,726 | 2027-01-01T02:15 |
+| elve | 52 | 72,748 | 2027-01-01T02:16 |
 
-## AMVGG completed trades: 258,492 total
+## AMVGG completed trades: 258,498 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 354 |
+| 2027-01-01 | 360 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,12 @@ _Updated 2027-01-01 02:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:15 | **lovd_2772**: Fly-A-Pet Potion | **pollosmvg3**: Cloud Wings, Holly Moth (M) |
+| 02:15 | **UNICORNBUNNYLILLY**: Lebkuchilla | **teofiloxxl**: Ezo Flying Squirrel ×18 |
+| 02:15 | **ayangmontirumsyah**: Strawberry Tortle (MFR) | **man_4658**: Siamese Cat (R) |
+| 02:15 | **lavamanos88**: Wood Pigeon (MFR) | **HannaMontanasing**: Aurelicorn, Leopard Shark (MFR), Spring Bunny Hood |
+| 02:15 | **laeiona**: Strawberry Shortcake Bat Dragon (FR) ×2, Turtle (FR) ×5, Candicorn (FR), Peppermint Penguin (R), Turtle (NFR), Alpaca (FR), Cabbit (FR) | **kaylamicmi**: Mini Pig (MFR) |
+| 02:15 | **boydilemma**: Owl (FR), Goose, Strawberry Tortle, Strawberry Hatchlings ×3 | **yangese**: Frost Dragon (FR) |
 | 02:11 | **En2008z**: Shadow Dragon (FR), Frost Dragon (FR) | **IM4NNEX0**: Bat Dragon (FR), Chicken (MFR), Evil Rock (MFR), English Sheepdog (MFR), Ride-A-Pet Potion ×4 |
 | 02:11 | **tyviull**: Arctic Reindeer (FR) | **meowing_lk**: Goose (FR), Red Dutch Guinea Pig, Lebkuchilla, Fly-A-Pet Potion, Easter Bunny ×2 |
 | 02:11 | **zakytakynooob**: Aurelicorn (MFR), Baku (MFR), Chameleon (MFR), Firefly (MFR), Golden Ladybug (MFR), Shark (MFR), Super Saru (MFR), Peach Owl (MFR), Clementine Owl (MFR), Koala (MFR), Gecko (MFR), Tanuki (MFR) | **CujoAndVader**: Peppermint Penguin (MFR) |
@@ -48,12 +54,6 @@ _Updated 2027-01-01 02:11 UTC by the scrape workflow._
 | 02:11 | **renleaf090640**: Cow (FR), Sugar Glider (FR), Alpaca (FR), Turtle (FR) ×2, Candyfloss Chick (FR), Candicorn, Munchkin Cat, Candicorn (NFR), Tortoiseshell Guinea Pig ×2 | **meisluvadoptme**: Frost Dragon (FR) |
 | 02:11 | **soniks554**: Holly Moth (M) | **Corelisss**: Ride-A-Pet Potion |
 | 02:11 | **Glitteryrobot**: Water Rabbit, Ghost Bunny (R), Flower Power Duckling, Candy Cane Snail | **livelycouture**: Alley Cat |
-| 02:11 | **M3ntaIIyUnstabIeGold**: Cow (FR) | **arcoz0309**: Chocolate Chip Bat Dragon (FR) |
-| 02:11 | **veronica_0342**: Werewolf (MFR), Arctic Reindeer (MFR) | **l1delx**: Pelican (MFR) |
-| 02:11 | **Loxed_01**: Ride-A-Pet Potion ×2 | **meoweskat**: Haetyphoon |
-| 02:11 | **bladedzss**: Balloon Unicorn (NFR) | **esabella0_o**: Giant Panda (NFR) |
-| 02:11 | **aqwrty9**: Cherry-On-Top, Spring Bunny Hood, Happy Duckling (MFR), Fly-A-Pet Potion | **Isagames109p**: Alpaca (FR) |
-| 02:11 | **Demon_alternacc**: Snow Monkey (MFR), Yeti (MFR) | **aqwrty9**: Arctic Reindeer (FR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
