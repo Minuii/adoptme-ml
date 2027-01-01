@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 16:16 UTC by the scrape workflow._
+_Updated 2027-01-01 16:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 16:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 77,188 | 2027-01-01T16:15 |
-| elve | 52 | 112,867 | 2027-01-01T16:16 |
+| amvgg | 52 | 77,508 | 2027-01-01T16:26 |
+| elve | 52 | 113,492 | 2027-01-01T16:25 |
 
-## AMVGG completed trades: 260,825 total
+## AMVGG completed trades: 260,871 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 2,687 |
+| 2027-01-01 | 2,733 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 16:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:15 | **ZzzTrades7**: Owl (FR), Siamese Cat (NFR), Tri-horned Treehopper | **akam3sxmp**: Frost Dragon (FR) |
-| 16:15 | **ugl4st3phan**: Candy Cane Snail, Black Macaque ×2 | **Kvetka198**: Fly-A-Pet Potion |
-| 16:15 | **gidrent**: Puptune, Gumball Caterpillar, Hopbop | **Kvetka198**: Ride-A-Pet Potion |
-| 16:15 | **CloakClover8169**: Cow (MFR) | **SkaterPlayzQueen2016**: Balloon Unicorn (FR), Caterpillar (R), Brown Bear (MFR), Maine Coon (MR) |
-| 16:15 | **itsnottt_mexx**: Strawberry Shortcake Ducky (N), Ms. Muffet (M) | **KottUmm17**: Ride-A-Pet Potion |
-| 16:15 | **itsnottt_mexx**: Spring Bunny Hood, Goth Shoes, Rain Boots, Ride-A-Pet Potion ×4, Rain Hat, Retired Egg ×10 | **3L1EE**: Tiny Wings |
-| 16:15 | **1vKelly**: Strawberry Tortle, Ride-A-Pet Potion, Pain au Chat ×4 | **santrababaaa**: Aurelicorn, Ranger Beaver (M) |
-| 16:15 | **ADDOPTMEFARM4**: Crystal Egg ×18 | **notm4ddieee**: Ride-A-Pet Potion |
-| 16:15 | **Auriana0011**: Chicken (NR) | **versatilevictoria**: Chocolate Dutch Guinea Pig (N) |
-| 16:15 | **Onlykaij_junior123**: Mr. Whiskerpips (NR), Love Letter | **ugl4st3phan**: Fly-A-Pet Potion |
-| 16:15 | **0nly0nebee**: Pig (R), Pig, Winged Tiger (FR), Kangaroo (FR), Elephant (FR), Ride-A-Pet Potion ×5, Fly-A-Pet Potion | **Notmain_accountfrr**: Cow (NFR) |
-| 16:15 | **TheRataYTQueso2**: Nutcracker Squirrel (MR) | **LilaBuildsMe**: Fly-A-Pet Potion ×2 |
-| 16:15 | **ChenTheFirst**: Unicorn (MFR) ×2, Dango Penguins (MFR), Dango Penguins (MR), Dango Penguins, Skelicorn (NR) | **saturnestee**: Groundhog (MFR) |
-| 16:15 | **manucraftyt01tina**: Giant Blue Scarab | **gamereldark_YT**: Turtle Doves (N) |
-| 16:15 | **wl0xp**: Crocodile (FR), Ride-A-Pet Potion | **Neli_lai**: Border Collie (FR) |
+| 16:26 | **jebh82ok**: Crocodile (FR), Lion (R), Ride-A-Pet Potion | **Sonya_idkpon**: Arctic Fox (R), Shark Puppy (R), Frost Fury (FR), Fly-A-Pet Potion, Cattuccino |
+| 16:26 | **Matt12764**: Pomeranian | **Shayfotthawin**: Tiny Whiskerpips |
+| 16:26 | **ii_q0wtn**: Cold Cube (N), Persian Cat, Narwhal, Snowman, Bandicoot, Walrus, Tasmanian Tiger, Basic Egg ×2 | **ikabackflip**: Ride-A-Pet Potion |
+| 16:26 | **haooao_z**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **Vander_Dekker**: Aurelicorn (FR) |
+| 16:26 | **TheRataYTQueso2**: Ride-A-Pet Potion ×13 | **MrFudgieKoala**: Pig (R) |
+| 16:26 | **102OSOQQL1**: Bee (MFR), Mr. Whiskerpips (MFR) ×2, Red Squirrel (MFR), Beluga Whale (MFR), Robin (MFR), Frost Fury (FR), Cerberus (NR) | **thyrrone1**: Goose (FR) |
+| 16:26 | **001shf**: Strawberry Shortcake Bat Dragon (FR) | **RILPLUS**: Aurelicorn (FR) ×2, Aurelicorn (R), Aurelicorn, Strawberry Hatchlings (FR) |
+| 16:26 | **sultan123idk**: Frost Dragon (FR) ×3, Frost Dragon, Evil Unicorn (FR), Peppermint Penguin (FR) | **IsraaxD007**: Owl (MFR) |
+| 16:26 | **hydrazylator**: Rainbow Maker | **kurkuma757**: Cow (FR) ×2, Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 16:26 | **roblox_user_6159804848**: Werewolf (MFR), Strawberry Shortcake Bat Dragon (NFR), Rainbow Maker, Chocolate Chip Bat Dragon (FR) ×4 | **SPAR3KL7S**: Owl (NFR) |
+| 16:26 | **donnotinteract**: Mermicorn, Bush Elephant (R), Jellyfish (R), Werewolf (FR), Candicorn (FR), Shark Puppy (R), Unicorn Backpack | **By_millsjos**: Mini Pig (R), Sugar Glider (R), Tiny Wings, Pancake Stack, Hamster (MFR), Bready Necklace |
+| 16:26 | **RamenNoodles8283**: Frost Dragon (FR) | **XxLittleIceCubexX**: Strawberry Tortle (MFR) |
+| 16:26 | **ratatyu345gg**: Fly-A-Pet Potion ×3 | **Zeshot_07**: Sushi Penguin ×6 |
+| 16:26 | **xTrxstedCodee**: Snowy Cookie ×2, Holly Moth ×4, Snowshoe Hare ×4, Jumpscare, Angelic Mistletroll ×2 | **miao2611**: Retired Egg ×18 |
+| 16:26 | **Totnotalice**: Moon Rabbit, Albino Bat, Chick Backpack | **PENGUIN0054**: Holly Moth (M), Snowy Bear (M) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
