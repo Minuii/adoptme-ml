@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 12:11 UTC by the scrape workflow._
+_Updated 2027-01-01 12:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 12:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 69,308 | 2027-01-01T12:11 |
-| elve | 52 | 100,909 | 2027-01-01T12:10 |
+| amvgg | 52 | 69,461 | 2027-01-01T12:15 |
+| elve | 52 | 100,933 | 2027-01-01T12:16 |
 
-## AMVGG completed trades: 259,933 total
+## AMVGG completed trades: 259,937 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 1,795 |
+| 2027-01-01 | 1,799 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,10 @@ _Updated 2027-01-01 12:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:15 | **clalouetciedh**: Dragonfly ×18 | **XxP3ach_T0ffyxX**: Ride-A-Pet Potion |
+| 12:15 | **Jtariu**: Ginger Cat (MFR), Yeti (NFR), Royal Palace Spaniel (R), Fly-A-Pet Potion, Ride-A-Pet Potion, Purrowl (N), Toucan (N) | **Slay_adopt251**: Majestic Pony (NFR) |
+| 12:15 | **a1dennxq**: Pancake Stack | **epvshka**: Alley Cat |
+| 12:15 | **Kiana_3o**: Crocodile (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **chik_chirik909**: Kangaroo (FR) |
 | 12:11 | **veiixzlj**: Crow (FR) | **Nelex41**: Green Butterfly (MFR), Vanilla Penguin (MFR), Puffer Fish (MFR), Panda (MFR), Axolotl (MFR), Peach Owl (MFR), Zombie Wolf (MFR), English Sheepdog (MFR), Happy Duckling (MFR) |
 | 12:11 | **Azamiscrt**: Angelic Mistletroll (N) ×7 | **utyryuto**: Ride-A-Pet Potion |
 | 12:11 | **lolghwy3**: Orchid Butterfly (MFR), Mini Pig (FR), Goose (FR), Goose, Latte Kitsune (MFR), Cabbit (FR), Hot Doggo (R), Giant Anteater (NR), Siamese Cat (FR) ×2, Candicorn (R), Mini Schnauzer (MR), Mini Schnauzer (M), Water Rabbit (M), Pig (FR), 2022 Birthday Party Horn, Cupid Dragon (FR), Copycat | **Cinzsins**: Owl (MFR) |
@@ -50,10 +54,6 @@ _Updated 2027-01-01 12:11 UTC by the scrape workflow._
 | 12:11 | **Wowie855**: Owlbear (FR), Ride-A-Pet Potion ×2 | **Iloveaboptme12519**: Cozy Cabin |
 | 12:11 | **Jasmyne_viviam**: Aestus (NFR) | **wiw_wiw22220**: Ride-A-Pet Potion ×9 |
 | 12:11 | **YoxoBlue**: Crow (FR), Rainbow Maker, Rain Cloud Hat, 2022 Birthday Party Horn, Mermicorn (R) | **sleepy_s0ren**: Frost Dragon (FR) |
-| 12:11 | **Koshechka_8279**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5, Albino Bat | **Pandalovedogss**: Arctic Fox |
-| 12:11 | **tellnt**: Arctic Fox (R), Ride-A-Pet Potion ×3 | **nokemon456**: Shark Puppy |
-| 12:11 | **ljwempire777**: Sheeeeep (MFR), Kiwi (MFR) | **cuutelace**: Matcha Cat (MFR) |
-| 12:11 | **Ethtown123**: Giraffe (NFR), Owl (NFR), Giraffe (FR) | **ulxtraviolence**: Owl (MFR), Rainbow Maker, 2022 Birthday Party Hat, Sheeeeep (MFR), Candyfloss Chick (R) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
