@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 05:31 UTC by the scrape workflow._
+_Updated 2027-01-01 05:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 05:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 56,809 | 2027-01-01T05:31 |
-| elve | 52 | 82,130 | 2027-01-01T05:31 |
+| amvgg | 52 | 57,140 | 2027-01-01T05:41 |
+| elve | 52 | 82,796 | 2027-01-01T05:41 |
 
-## AMVGG completed trades: 258,960 total
+## AMVGG completed trades: 258,984 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 822 |
+| 2027-01-01 | 846 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 05:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:31 | **LagnerVove**: Grim Dragon (R) | **lefttoparish**: Ride-A-Pet Potion ×13 |
-| 05:31 | **Deryn_02**: Turtle (FR), Kangaroo (FR), Strawberry Shortcake Bat Dragon (R), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×6 | **chik_chirik909**: Evil Unicorn (FR) |
-| 05:31 | **ollie_lovesStars**: Papa Moose | **nvmh4llow**: Dragonfruit Fox (N) |
-| 05:31 | **WeirdKage**: Balloon Unicorn (FR), Puffer Fish (N), Christmas Pudding Pup (R) | **OperationKhaoz**: Parrot (FR) |
-| 05:31 | **denizaglioo**: Mermicorn (R), Undead Jousting Horse, Owlbear (NFR), French Bulldog (MR), Lava Wolf (NR), Chocolate Dutch Guinea Pig (N), Lebkuchilla (N), Unicorn (NR) | **Iluvcatstheyarekool**: Cryptid (FR) |
-| 05:31 | **yeetimaheadout7**: Munchkin Cat (MFR), Strawberry Shortcake Bat Dragon (NFR), Cow (NFR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×5 | **thedayigotcatfished**: Frost Dragon (FR) |
-| 05:31 | **js_elizz**: Cow (MFR), Strawberry Hatchlings (MFR), Turtle (FR), Ride-A-Pet Potion ×3 | **caandynecklaces**: Frost Dragon (FR), Munchkin Cat (M) |
-| 05:31 | **Aimep3apesta**: Candicorn (R) | **fanmha09**: Strawberry Tortle (FR), Pet Handler Pro Certificate, Fly-A-Pet Potion |
-| 05:31 | **xxmastercroxX2**: Ride-A-Pet Potion | **syavcas**: Unicorn |
-| 05:31 | **Ceviche_970**: Badger (M), Ezo Flying Squirrel (N) | **1_ptmi**: Ride-A-Pet Potion |
-| 05:31 | **sunny_kate8**: Holly Moth (M) | **Bestiesrestiesmile**: Ride-A-Pet Potion |
-| 05:26 | **leniel266**: Kangaroo (MFR), Ride-A-Pet Potion | **Vamp_Manu93**: Cow (NFR) |
-| 05:26 | **deadpo0l293**: Ice Cream Hermit Crab (R), Ride-A-Pet Potion ×3 | **JefferyHannahv8**: Spring Bunny Hood |
-| 05:26 | **lol_662720**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 | **5nudkr1m**: Shrew |
-| 05:26 | **ghxulbeing**: Hedgehog (R) | **ro295614dix**: Dalmatian (FR), Arctic Fox, Fly-A-Pet Potion |
+| 05:36 | **lovenewjeans98**: Caelum Cervi (NFR), Fly-A-Pet Potion, Spring Bunny Feet, Gemstone Egg ×2, Strawberry Shortcake Ducky (N), Lynx (R) | **PrincezzNatty**: Peppermint Penguin |
+| 05:36 | **mia123alic**: Retired Egg ×10 | **Defsnotfina676**: Pupcicle |
+| 05:36 | **lolobarakat1033**: Goose (NFR), Goose (FR), Border Collie (NFR), Cow (R), 2022 Birthday Party Horn | **starxights**: Cryptid (FR), Rainbow Maker, Unicorn Horn, 2022 Birthday Cake |
+| 05:36 | **widagda88**: Reindeer Dragon ×16 | **AndresPatato**: Ride-A-Pet Potion |
+| 05:36 | **5nudkr1m**: Red Fox (NR) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 05:36 | **dinopengu4**: Purrowl (M) ×2, Mochi Meow (M), Dragon (M) | **Wh0isN1gh7**: Strawberry Hatchlings, Retired Egg |
+| 05:36 | **preppygirlyalt12**: Snowy Fox ×6, Snowy Cookie ×5 | **xzlunxa_16**: Pet Handler Pro Certificate |
+| 05:36 | **facelessjack2021**: Chihuahua ×2 | **Jaredkravel**: Sushi Penguin |
+| 05:36 | **unilums**: Kangaroo (FR), Paint Sealer ×6 | **LiZziee001**: Strawberry Hatchlings ×2, Ride-A-Pet Potion ×6 |
+| 05:36 | **AD0RBS_EMMY**: Orca ×15 | **itsnikotheking1234**: Ride-A-Pet Potion |
+| 05:36 | **meller_salltt**: Brown Bear (NFR), Fly-A-Pet Potion | **zpance**: Crocodile (FR) |
+| 05:36 | **Poltarashka9872**: Koi Carp (N), Turtle Doves (N), Winter Fawn (N), Hermit Crab (N) | **xzlunxa_16**: Fly-A-Pet Potion |
+| 05:36 | **rbn_lvrr**: Parrot (FR), Hot Doggo (NFR), Tri-horned Treehopper (M), Candyfloss Chick (NFR), Alpaca (R), Cow (FR), Sugar Glider (FR), Pomeranian (N) | **caandynecklaces**: Shadow Dragon (FR) |
+| 05:36 | **Itwillworkouttrust1**: Reindeer Dragon (M) | **Karl_TheKokupuff**: Burger Bear (N) |
+| 05:36 | **S4R4S3G0**: Cabbit (FR), Cow (FR) | **Apple_crisp100**: Rainbow Maker |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
