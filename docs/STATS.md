@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 09:26 UTC by the scrape workflow._
+_Updated 2027-01-01 09:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 09:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 64,017 | 2027-01-01T09:25 |
-| elve | 52 | 93,422 | 2027-01-01T09:25 |
+| amvgg | 52 | 64,195 | 2027-01-01T09:31 |
+| elve | 52 | 93,466 | 2027-01-01T09:31 |
 
-## AMVGG completed trades: 259,470 total
+## AMVGG completed trades: 259,478 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 1,332 |
+| 2027-01-01 | 1,340 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,14 @@ _Updated 2027-01-01 09:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 09:31 | **HEARTS4_MELAINE**: Pupcicle (M), Fly-A-Pet Potion, Cattuccino (N) | **UnikittyQwQ_l**: Pupcicle (MFR) |
+| 09:31 | **Zaraza_Kahtan1**: Ratatoskr (M) | **Rizz67sigmaBrain**: Ride-A-Pet Potion |
+| 09:31 | **noriakikakyoinluver**: Fly-A-Pet Potion | **Axhpgz**: Pet Handler Pro Certificate |
+| 09:31 | **REMIYASA**: Mochi Meow (M), Orca (N), Pomeranian (N), Blue Whale (N) | **albina_52uwu**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 09:31 | **ExclusiveWoo**: Red Dutch Guinea Pig (FR) ×10 | **Mrs_tomat1**: Strawberry Hatchlings (FR), Strawberry Hatchlings (R) ×4 |
+| 09:31 | **RobloxShandeee**: Kangaroo (MFR), Dalmatian (FR), Pig, Strawberry Hatchlings, Squid (R) | **Cristelmylovelove**: Crow (FR) |
+| 09:31 | **roykingoftheworld**: Phantom Dragon (NR) | **thesef4ngs**: Strawberry Hatchlings ×2 |
+| 09:31 | **M1cahsWRLD**: Frost Fury (FR), Japan Egg | **Arsen92346**: Matcha Cat, Ride-A-Pet Potion |
 | 09:25 | **Skyligtknight**: Gemstone Egg ×2 | **ChanftChou**: Ride-A-Pet Potion |
 | 09:25 | **rats4441**: Fly-A-Pet Potion ×9, Pet Handler Pro Certificate, Golden Bone | **caIlowpup**: Elephant (FR) |
 | 09:25 | **fenix085L**: Moose Calf | **woman_6767767**: Ride-A-Pet Potion ×3 |
@@ -46,14 +54,6 @@ _Updated 2027-01-01 09:26 UTC by the scrape workflow._
 | 09:25 | **Xxsunflower_watherxX**: Fly-A-Pet Potion ×9 | **ExclusiveWoo**: Ride-A-Pet Potion ×17 |
 | 09:25 | **Kavai_Summer3**: Kangaroo (NFR), Peppermint Penguin (FR), Turtle (FR) ×2, Kangaroo (FR), Border Collie (R), Winged Horse (MFR), Werewolf (FR), Werewolf (R), Strawberry Hatchlings (R), Frost Fury (FR) ×2, Ride-A-Pet Potion ×2 | **Tal_Kazman**: Owl (FR) |
 | 09:25 | **diego20731**: Turtle (NFR), Hare (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion | **harina700000**: Cryptid (FR) |
-| 09:25 | **historicaldiamond101**: Dalmatian (FR), Blue Cat (M) | **gg986gg**: Fairy Bat Dragon (FR), Kangaroo (FR), Elephant (FR), Ride-A-Pet Potion ×2 |
-| 09:25 | **lemur_live**: Ancient Dragon ×10 | **qzeifnx_1**: Ride-A-Pet Potion |
-| 09:25 | **musiicals**: Kraken (NR), Reindeer Dragon, Black Rhino (N), Black Tiger (N) | **Maya_neya6689**: Fly-A-Pet Potion |
-| 09:25 | **florence_23111**: Lamb (NFR) | **sofia_222744**: Ride-A-Pet Potion ×8 |
-| 09:25 | **twixxik6**: Orchid Butterfly (FR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×9 | **berry_karie**: Hedgehog (FR) |
-| 09:25 | **rainbow_shiny152**: Siamese Cat (MFR) | **Tobythedragon2022**: Siamese Cat (M), Gemstone Egg, Winter Doe ×3, Gingerbread Mouse, Gingerbread Reindeer, Great Pyrenees, Vermilion Butterfly ×2, Ice Cream Heels |
-| 09:21 | **llkkiop12345**: Pig (FR) | **Dilara_67826**: Ride-A-Pet Potion ×13 |
-| 09:21 | **PhoenixEpic85**: Snowy Fox ×4 | **llkkiop12345**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
