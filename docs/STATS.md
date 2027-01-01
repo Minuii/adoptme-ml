@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 04:26 UTC by the scrape workflow._
+_Updated 2027-01-01 04:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 04:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 54,859 | 2027-01-01T04:26 |
-| elve | 52 | 79,382 | 2027-01-01T04:25 |
+| amvgg | 52 | 55,023 | 2027-01-01T04:31 |
+| elve | 52 | 79,441 | 2027-01-01T04:31 |
 
-## AMVGG completed trades: 258,807 total
+## AMVGG completed trades: 258,819 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 669 |
+| 2027-01-01 | 681 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 04:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:31 | **dearlyhenry**: Frost Dragon (FR), Turtle (FR) ×3, Kangaroo (FR) | **rip_indra12345678912**: Giraffe (FR) |
+| 04:31 | **widagda88**: Reindeer Dragon ×16 | **mrmolletes528**: Ride-A-Pet Potion |
+| 04:31 | **luhvania_hearts**: Ride-A-Pet Potion, Caramelgeist (N), Crystal Egg | **Shynisocool**: Amethyst Skies Mega Neon Paint |
+| 04:31 | **WillowpillowpiggyWL**: Siamese Cat (NFR) | **fwinnv**: Red Dutch Guinea Pig (NR), Red Dutch Guinea Pig (N) ×2, Border Collie (R), Snowshoe Hare (MFR), Unicorn |
+| 04:31 | **dovalyu**: Happy Clam (NFR) | **Pxstell_Starz**: Ride-A-Pet Potion ×16 |
+| 04:31 | **holatutuyutu**: Winged Tiger (FR), Pig (FR), Grim Dragon (FR), Lion Cub (R) | **Diec19Nuevec**: Strawberry Shortcake Bat Dragon (FR) |
+| 04:31 | **atracttion**: Orchid Butterfly (NFR), Orchid Butterfly, Ice Cream Cone Hat | **BrxkenMirrxr_Http**: Peppermint Penguin (MFR), Border Collie (R) |
+| 04:31 | **Lebron_thegoat193**: Orchid Butterfly (NFR), Orchid Butterfly, Diamond Butterfly, Turtle (FR), Flamingo (FR) | **xezviii**: Cabbit (MFR) |
+| 04:31 | **zakytakynooob**: Cuddly Candle (MFR), Tuxedo Cat (MFR), Toy Monkey (MFR), Pirate Hermit Crab (MFR), Ghost Bunny (MFR), Octopus (MFR), Berry Cool Cube (MFR), Nautilus (MFR), Eggnog Dog (MFR), Sloth (MFR), Cactus Friend (MFR), Irish Elk (MFR), Toasty Red Panda (MFR), Flaming Zebra (MFR) | **lalasocute_12**: Caterpillar (MFR) |
+| 04:31 | **killerman_xd1**: Reindeer Dragon ×15 | **missydachihuahua**: Ride-A-Pet Potion |
+| 04:31 | **5nudkr1m**: Happy Clam | **C00KIE_0w0**: Ride-A-Pet Potion ×3 |
+| 04:31 | **rastafarismo10**: Aurelicorn ×7, Fly-A-Pet Potion, Ride-A-Pet Potion | **nininpavz05**: Dalmatian (FR) |
 | 04:26 | **WeirdKage**: Rainbow Maker ×2 | **Xv_re**: Balloon Unicorn (FR) |
 | 04:26 | **uvv_c**: Strawberry Tortle (FR), Goose | **thedollsness**: Strawberry Hatchlings (NFR), Owlbear (NFR), Goat (FR) |
 | 04:26 | **xezviii**: Spring Bunny Nose | **IlyaNag33**: Halloween Black Axe Guitar Accessory |
-| 04:26 | **sweetpinkcryptid**: Frost Dragon (NFR), Cow (NFR), 2022 Birthday Party Horn, Royal Mistletroll (R) | **00iAngell**: Shadow Dragon (FR) |
-| 04:26 | **superfangirlofponies**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 | **0n1yAlaina**: Fallow Deer (R), Crystal Egg ×11 |
-| 04:26 | **Boypizza132**: Cryptid (R) | **jeqlousy1**: Blazing Lion (FR), Cozy Cabin |
-| 04:26 | **BostonHeads**: Dalmatian (MFR), Peppermint Penguin (MFR), Albino Monkey (MFR), Snow Monkey (MFR), Wooly Rhino (MR) | **kaylamicmi**: Crow (MFR) |
-| 04:26 | **mgjgmwg**: Peppermint Penguin (FR) | **ulxtraviolence**: Strawberry Hatchlings (N), Kookaburra |
-| 04:26 | **lemur_live**: Ancient Dragon (N) ×2, Ancient Dragon | **BiGBoi050**: Ride-A-Pet Potion |
-| 04:26 | **Rryiiaaaoo**: Goldhorn (MFR), Alley Cat (NR), Chipmunk (MFR), Ermine (MR), Spring Bunny Feet, Pink Instant Camera, River Otter (M) | **sxturnxspacex**: Alley Cat (MFR) |
-| 04:26 | **Kxrma_Zero**: Elephant (FR), Fly-A-Pet Potion ×2 | **shamisenwai**: Kangaroo (FR) |
-| 04:26 | **vrtualreaper**: Ride-A-Pet Potion ×5, Ermine (MR) | **Boypizza132**: Cozy Cabin |
-| 04:26 | **d1shkaa67**: Matcha Cat | **awdolliegrly**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
-| 04:26 | **510478**: Flash Weasel (MR) | **loiol1004**: Unicorn Horn, Rain Cloud Hat |
-| 04:26 | **renleaf090640**: Cow (FR) ×5, Cow (R), Arctic Reindeer (FR), Fly-A-Pet Potion ×4 | **DrifthhChill9116689**: Frost Dragon (FR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
