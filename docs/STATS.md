@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 02:31 UTC by the scrape workflow._
+_Updated 2027-01-01 02:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 02:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 51,221 | 2027-01-01T02:31 |
-| elve | 52 | 73,486 | 2027-01-01T02:31 |
+| amvgg | 52 | 51,538 | 2027-01-01T02:41 |
+| elve | 52 | 74,193 | 2027-01-01T02:41 |
 
-## AMVGG completed trades: 258,549 total
+## AMVGG completed trades: 258,577 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 411 |
+| 2027-01-01 | 439 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 02:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:31 | **Sanaoil80**: Aurelicorn | **tocinita_1482**: Strawberry Hatchlings |
-| 02:31 | **joshlogannier**: Turtle (FR), Border Collie (R), Dingo (M), Ride-A-Pet Potion ×3 | **Iluvcatstheyarekool**: Strawberry Shortcake Bat Dragon (FR) |
-| 02:31 | **Gl1ch3d_St4r**: Peppermint Penguin (NFR), Kage Crow (MR) | **C4K3YK1TTEN**: Hot Doggo (R), Werewolf (R), Pig (R), Field Mouse (NR), Snowball Pet (NFR), Moose Calf (R), Eggnog Dog (M) |
-| 02:31 | **S4turnstarr**: Strawberry Tortle, Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate | **MckDull**: Copycat (NFR) |
-| 02:31 | **zxl0106**: Ride-A-Pet Potion ×2 | **anaabananaaa11**: Haetyphoon |
-| 02:31 | **Andres_agent**: Fly-A-Pet Potion ×4 | **Alyssaok_2000**: Strawberry Hatchlings |
-| 02:31 | **elgato34681**: Candicorn | **evilcatsgomeow**: Ride-A-Pet Potion ×18 |
-| 02:31 | **donnotinteract**: Ride-A-Pet Potion | **jellofox2009**: Paint Sealer ×13 |
-| 02:31 | **Wubrax**: Frostbite Bear (R), Copycat, Ride-A-Pet Potion | **t1mskyy**: Flash Weasel |
-| 02:31 | **Fubukingss**: Ride-A-Pet Potion | **4ngxl_4195**: Crystal Egg ×18 |
-| 02:31 | **glf9exe**: Giant Panda (FR), Dalmatian (FR) | **LairOfZombies**: Owl (FR) |
-| 02:31 | **atracttion**: Cabbit (NFR), Count Slothula (M), Lynx (MFR), Unicorn (MFR), Lebkuchilla (N) ×2 | **Valzynxx**: Munchkin Cat (MFR), Alley Cat (MFR), Toasty Red Panda (MFR) |
-| 02:31 | **Bee_2105**: Chocolate Dutch Guinea Pig | **2heartily**: Wooly Rhino |
-| 02:31 | **xLovey_Doveyyx**: Chihuahua (M), Pupcicle (N), Chihuahua (N) | **Xmdc_gabriel72**: Matcha Cat (FR) |
-| 02:31 | **SM4YBE**: Mini Pig (FR) | **dings1221**: Platypus (MFR) |
+| 02:41 | **pasha_zara**: Owl (FR), Chocolate Chip Bat Dragon (NFR) | **kokoMiddleman**: Parrot (NFR) |
+| 02:41 | **awdorina**: Crow (NFR), Cryptid (FR) ×2, Fairy Bat Dragon (FR) | **Diec19Nuevec**: Shadow Dragon (FR) |
+| 02:41 | **abbyissocool_lol**: Crystal Egg ×5 | **meowmeow15419**: Hooray |
+| 02:41 | **liyahbestiegorwl**: Turtle (FR) | **12saki3**: Candicorn (R), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×5 |
+| 02:41 | **josePC245**: Crystal Egg ×18 | **rottfawn**: Ride-A-Pet Potion |
+| 02:41 | **Gl1ch3d_St4r**: Hot Doggo (R) | **Whitemen5323**: S'mores Raccoon (M), Lebkuchilla (MFR), Stray Cat Dragon (M), Skelicorn (M) |
+| 02:41 | **y_fluttershy**: Arctic Fox (R), Fallow Deer, Christmas Pudding Pup, Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×5 | **bloodymedsss**: Cow (FR) |
+| 02:41 | **oraangejuiec**: Sushi Penguin (MFR), Ride-A-Pet Potion ×4 | **Oreooo_8ppp**: Strawberry Hatchlings ×3 |
+| 02:41 | **metiyil**: Aurelicorn, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Sundaymeto**: Pig (R) |
+| 02:41 | **big_momma101dad**: Goose (NR) | **hotta_whp**: Phantom Dragon (M), Chocolate Chip Bat Dragon (FR) |
+| 02:41 | **ll5AZ**: Dolphin (N), Wyvern (N) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
+| 02:41 | **liyahbestiegorwl**: Koi Carp ×3, Love Bird, Sweetheart Rat (R), Toy Poodle, Happy Duckling, Red Fox, Musk Ox (R) | **Xxbbq_xX**: Haetyphoon |
+| 02:41 | **hhhauntedddd**: Fly-A-Pet Potion, Ride-A-Pet Potion | **zzsegundozz**: Pancake Stack |
+| 02:41 | **rrstockxadm**: Crystal Egg ×18 | **msgarcia4**: Ride-A-Pet Potion |
+| 02:41 | **Galaxy_King245**: Shark (NFR), Lebkuchilla | **SohaPoopSlays**: Silverback Gorilla (FR), Silverback Gorilla |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
