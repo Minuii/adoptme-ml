@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 00:46 UTC by the scrape workflow._
+_Updated 2027-01-01 00:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 00:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 47,636 | 2027-01-01T00:45 |
-| elve | 52 | 68,624 | 2027-01-01T00:46 |
+| amvgg | 52 | 48,003 | 2027-01-01T00:56 |
+| elve | 52 | 69,308 | 2027-01-01T00:55 |
 
-## AMVGG completed trades: 258,271 total
+## AMVGG completed trades: 258,274 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 133 |
+| 2027-01-01 | 136 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,9 @@ _Updated 2027-01-01 00:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:51 | **448cyn844**: Island Tarsier (M) | **Estetik_girlUwU**: Ride-A-Pet Potion |
+| 00:51 | **Nikitosik_Arbyzik**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion, Dire Wolf (NR), Goldhorn, Flash Weasel | **hambroger123**: Fallow Deer |
+| 00:51 | **Powerpopo1234**: Purrowl | **okajjajj**: Retired Egg ×4 |
 | 00:45 | **Kittenlovergerry**: Clumpty ×18 | **nidakaw123**: Admin Abuse Egg ×5 |
 | 00:45 | **ySolzitax**: Elephant (R), Aurelicorn | **caIlowpup**: Fairy Bat Dragon (FR) |
 | 00:45 | **kcthleenn**: Huntsman Robin, Mochi Meow (N), Strawberry Shortcake Ducky, Skelicorn, Sea Turtle, Badger (N) | **kartoshka_spogriba**: Ride-A-Pet Potion |
@@ -51,9 +54,6 @@ _Updated 2027-01-01 00:46 UTC by the scrape workflow._
 | 00:45 | **pwettibunnii**: Aurelicorn, Fly-A-Pet Potion | **johnpatricktasunci16**: Aurelicorn |
 | 00:45 | **pinkypieiscute0**: Winged Tiger (FR) | **LILITHSDIARYY**: Werewolf (FR) |
 | 00:36 | **hala201291**: Strawberry Shortcake Bat Dragon (NFR), Cow (NFR), Hedgehog (FR), Arctic Reindeer (FR), Candicorn (NR), Cabbit (R), Cow (FR), Siamese Cat (R), Turtle (FR), Turtle (R), Candicorn (FR), Candicorn, Elephant (FR), Fly-A-Pet Potion ×5 | **rayo2018r**: Frost Dragon (FR) ×2 |
-| 00:36 | **annlunika2012**: Mini Pig (FR) | **RaiXB2**: Kangaroo (FR), Mermicorn (FR) |
-| 00:36 | **MinecraftPPXM**: Robo Dog (R) ×2, Robo Dog | **Grays_777**: Fly-A-Pet Potion |
-| 00:36 | **unicornsparkle20097**: Dalmatian (FR) | **xAngxlIl**: Lebkuchilla (MFR), Tasmanian Devil (MFR), Leopard Cat (M), Toy Poodle (M), Clover Cow (MR), Deinonychus (MR), Lunar White Tiger (MFR), Bloodhound (M), Lunar Tiger (MR), Shiver Wolf (N), Red Squirrel (NR), Black Panther (R) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
