@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 01:01 UTC by the scrape workflow._
+_Updated 2027-01-01 01:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 01:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 48,179 | 2027-01-01T01:01 |
-| elve | 52 | 69,331 | 2027-01-01T01:01 |
+| amvgg | 52 | 48,493 | 2027-01-01T01:11 |
+| elve | 52 | 69,920 | 2027-01-01T01:10 |
 
-## AMVGG completed trades: 258,316 total
+## AMVGG completed trades: 258,332 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 178 |
+| 2027-01-01 | 194 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 01:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:01 | **HladunKarina**: Crystal Egg ×18 | **AdoptMe_suchtie120**: Ride-A-Pet Potion |
-| 01:01 | **ST3LL4_II**: Strawberry Shortcake Bat Dragon (FR), Copycat (NR), Candicorn, Aurelicorn, Strawberry Hatchlings, Lion Cub (R), Sakura Spirit | **Alyssaok_2000**: Cryptid (FR) |
-| 01:01 | **Robloxiana_xxx2011**: Lebkuchilla (N) ×2, Lebkuchilla | **cherryblossom24703**: Aurelicorn |
-| 01:01 | **DVSeyb**: Dango Penguins (M) | **urdtdfhgklhljbk**: Jellyfish, Burger Bear (N) ×2, Ginger Cat (MR), Fly-A-Pet Potion, Ride-A-Pet Potion ×2, Billy Goat |
-| 01:01 | **xxxarix20**: Bat Dragon (NFR) | **AutoHasRisen**: Bat Dragon (FR) ×2, Parrot (FR) |
-| 01:01 | **everyoneloveztyler**: Dango Penguins (N) | **cutezxnat**: Many Mackerel |
-| 01:01 | **Sonya_idkpon**: Siamese Cat (R) | **kaori_adopt14**: Shark Puppy (R), Candy Hare (NFR), Unicorn (NFR), Fly-A-Pet Potion |
-| 01:01 | **deathhrosee**: African Wild Dog (MFR) | **vlvetlaced**: Hot Doggo (MFR), Cow (MFR) ×2, Diamond Butterfly (MFR), Shark Puppy (MFR), Hare (MFR), Cow (FR) |
-| 01:01 | **Brooklyn13177**: Alley Cat, Ride-A-Pet Potion ×2 | **cheesypop195**: Haetyphoon ×2 |
-| 01:01 | **x1tzNaex**: Wild Boar, Husky ×2 | **Persephonesv**: Cheetah |
-| 01:01 | **AMOANICOLE78**: Dalmatian (FR), Strawberry Hatchlings (FR), Arctic Dusk Dragon (NFR), Ride-A-Pet Potion | **Angel_darks0**: Chocolate Chip Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR) |
-| 01:01 | **Ramirezelgatom**: Fly-A-Pet Potion, Cheetah, Danger Egg ×7 | **Persephonesv**: Aurelicorn |
-| 01:01 | **Straawb3rr_y**: Ride-A-Pet Potion | **sveonghyeon**: Reindeer Dragon ×16 |
-| 01:01 | **pepe20365**: Snow Globe Box ×3 | **okajjajj**: Retired Egg ×5 |
-| 01:01 | **rrstockxadm**: Crystal Egg ×18 | **Truthfulverse**: Ride-A-Pet Potion |
+| 01:11 | **PixiePawsTrade**: Ride-A-Pet Potion ×6 | **teryyyrttgfy**: Strawberry Shortcake Bat Dragon Backpack |
+| 01:11 | **Looey20072**: Snowball Pug (M), Albino Bat (NR), Ride-A-Pet Potion | **farkilig**: Strawberry Hatchlings |
+| 01:11 | **flora_Love8**: Lamb (MFR) | **Henni153**: Cake Friend (MFR), Tiny Wings, Spring Bunny Hood |
+| 01:11 | **kaydensxoxo**: Glormy Dolphin (MFR), Ride-A-Pet Potion ×2, Dango Penguins | **holasoyzuri_yt**: Toaster Hat |
+| 01:06 | **Remolacha_ypollo**: Ice Cream Cone Hat, Fly-A-Pet Potion, Ride-A-Pet Potion | **cutezxnat**: Kitty Bat (MFR) |
+| 01:06 | **Selki_202**: Strawberry Hatchlings, Snowshoe Hare ×2, Cattuccino ×2, Capricorn (F) | **gatitonoob10**: Strawberry Hatchlings (FR) |
+| 01:06 | **Iadyofneptune**: Fly-A-Pet Potion ×3 | **jhoandu745**: Dragonfruit Fox (NFR) |
+| 01:06 | **Joey10_tt**: Ride-A-Pet Potion | **Brooklyn13177**: Chocolate Dutch Guinea Pig |
+| 01:06 | **Kel2oppy**: Ride-A-Pet Potion | **sveonghyeon**: Reindeer Dragon ×18 |
+| 01:06 | **double0_oseven**: Copycat ×2, Ride-A-Pet Potion ×3 | **dagam78**: Munchkin Cat |
+| 01:06 | **SeanThePrawn99**: Pink Cat Ear Headphones | **partydoggie123**: Ride-A-Pet Potion ×2 |
+| 01:06 | **SeanThePrawn99**: Harp Seal | **eeeeeeeee222225555**: Fly-A-Pet Potion |
+| 01:06 | **teutza600**: Shark Puppy, Ride-A-Pet Potion | **omachitp**: Munchkin Cat |
+| 01:06 | **beth_tam10ALT**: Siamese Cat (NFR), Angel Wings, Ride-A-Pet Potion | **teutza600**: Munchkin Cat (MFR) |
+| 01:06 | **Kavai_Summer3**: Slime (R), Puffer Fish, Super Saru (NR), Fly-A-Pet Potion, Golden Rat (NFR), Mrs. Whiskerpips (MFR), Gingerbread Reindeer (MR), Chocolate Chip Bat Dragon Backpack | **YTKA_StrayKids**: Kangaroo (FR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
