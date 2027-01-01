@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 11:26 UTC by the scrape workflow._
+_Updated 2027-01-01 11:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 11:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 67,887 | 2027-01-01T11:25 |
-| elve | 52 | 98,930 | 2027-01-01T11:25 |
+| amvgg | 52 | 68,038 | 2027-01-01T11:30 |
+| elve | 52 | 98,989 | 2027-01-01T11:31 |
 
-## AMVGG completed trades: 259,791 total
+## AMVGG completed trades: 259,802 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 1,653 |
+| 2027-01-01 | 1,664 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 11:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:30 | **d3ww1njsu**: Chocolate Chow-Chow, Lunar Gold Tiger, Thunderfisher (N) | **Shizuko_Kat**: Ride-A-Pet Potion |
+| 11:30 | **LieuweGeerte07**: Arctic Fox | **ExclusiveWoo**: Ride-A-Pet Potion ×11 |
+| 11:30 | **envyycatt**: Polar Bear (NR) | **XxllBurg4liNLx**: Moose Calf (NR) |
+| 11:30 | **Azamiscrt**: Angelic Mistletroll (N) ×7 | **dudol1002**: Ride-A-Pet Potion |
+| 11:30 | **IloveDashy_yes**: Dango Penguins ×16, Ride-A-Pet Potion ×2 | **anekalubitnaruto**: German Shepherd (M) |
+| 11:30 | **luvliehanni**: Snowshoe Hare (M) | **utyryuto**: Ride-A-Pet Potion |
+| 11:30 | **Lerahkats**: Hedgehog (R) | **CAXAROK2015052**: Goose (R), Pig, Glacier Kitsune (NFR), Ride-A-Pet Potion, Polar Bear |
+| 11:30 | **cuthbertbean**: Arctic Reindeer (NFR), Jester Dragon (MFR), Ember Wings ×2, Fly-A-Pet Potion | **Tal_Kazman**: Sea Slug (MFR) |
+| 11:30 | **102OSOQQL1**: Pig (FR) | **fwdwftfdw**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×8 |
+| 11:30 | **shatasha31**: Balloon Unicorn (FR), Aurelicorn ×2 | **LIRPICKdragon2022**: Giant Panda (R), Unicorn Horn |
+| 11:30 | **lilylovesicecreamUwU**: Snowy Fox (M), Ride-A-Pet Potion, Kitty Biscuit ×4 | **lexiconder2**: Ballet Swan (NFR) |
 | 11:25 | **1lyybow**: Ride-A-Pet Potion | **empty09898**: Alicorn ×10 |
 | 11:25 | **1lyybow**: Ride-A-Pet Potion | **llioed30**: Ezo Flying Squirrel ×16 |
 | 11:25 | **uziizvt**: Cupid Dragon (FR) | **Megumi_hanabi**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
 | 11:25 | **ThatgirlAyano**: African Wild Dog (NFR) | **WhatsUpSoulzKingz**: Parrot (FR), Hot Doggo (FR), Cow (FR), Strawberry Shortcake Bat Dragon (NFR), Blazing Lion (R) |
-| 11:25 | **prolugot**: Ride-A-Pet Potion | **Cat_Tioma**: Woodland Egg ×2 |
-| 11:25 | **MrJiJi1987**: Undead Jousting Horse (FR), Grim Dragon (FR), Ride-A-Pet Potion ×3, Quetzalcoatl (R), Mrs. Whiskerpips (R) | **xdParad1se**: Cow (FR) |
-| 11:25 | **MawY143**: Fly-A-Pet Potion ×4 | **roykingoftheworld**: Polar Bear (FR), Polar Bear (R) |
-| 11:25 | **unlockedbanana**: Frosty Glow Mega Neon Paint | **deaddryusei**: Amethyst Skies Mega Neon Paint |
-| 11:25 | **Meet_wm**: Crystal Egg ×18 | **K1llerK4y**: Ride-A-Pet Potion |
-| 11:25 | **adoptmegolden93**: Crow (FR), Albino Monkey (FR), Sugar Glider | **ulxtraviolence**: Candicorn (NFR), Candicorn (FR), Grim Dragon (F), Strawberry Penguin (R), Tortoiseshell Guinea Pig (R), Dire Wolf (MR), Dire Wolf (M), Ice Cream Cone Hat, 2022 Birthday Party Hat ×3, Spring Bunny Hood ×7 |
-| 11:25 | **alolalolaloa**: Frost Unicorn (NFR), Cabbit (FR) | **cUtE_Nefelh**: Kangaroo (MFR) |
-| 11:25 | **adoptmegolden93**: Irish Water Spaniel (MFR), Werewolf (MFR), Sugar Axolotl (M), Phantom Dragon (MFR), Sugar Axolotl (NFR), Albino Monkey (FR) | **ulxtraviolence**: Aurora Fox (NFR), Golden Dragon (MFR), Grim Dragon (FR), Mechapup (FR), Velocirooster (MFR), Gaelic Fae (MFR), Happy Duckling (MFR), Moon Rabbit (MFR), Chocolate Dutch Guinea Pig (MFR) ×2, Strawberry Hatchlings (MFR), Tuxedo Cat (MFR), Frost Unicorn (NFR), Tiny Wings, Copycat (R), Latte Kitsune (MFR) ×2, Glormy Leo (NFR) |
-| 11:25 | **uziizvt**: Strawberry Hatchlings (R) | **Andres_agent**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion |
-| 11:25 | **Sloth_poppy1**: Peppermint Penguin (FR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion, Pet Handler Pro Certificate | **keiy_rblx**: Cabbit (R) |
-| 11:25 | **luvliehanni**: Snowshoe Hare (M) | **Aisulugus7**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
