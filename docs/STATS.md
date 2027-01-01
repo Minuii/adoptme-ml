@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 10:46 UTC by the scrape workflow._
+_Updated 2027-01-01 10:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 10:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 66,611 | 2027-01-01T10:46 |
-| elve | 52 | 96,809 | 2027-01-01T10:46 |
+| amvgg | 52 | 66,945 | 2027-01-01T10:56 |
+| elve | 52 | 97,445 | 2027-01-01T10:55 |
 
-## AMVGG completed trades: 259,657 total
+## AMVGG completed trades: 259,691 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 1,519 |
+| 2027-01-01 | 1,553 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 10:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:46 | **nafilow**: Strawberry Hatchlings (NFR) | **Sofik_oc**: Strawberry Hatchlings ×4 |
-| 10:46 | **Masyka2009**: Arctic Reindeer (FR), Strawberry Hatchlings (NFR), Turtle (FR), Kangaroo, Aurelicorn ×2, Strawberry Hatchlings ×2 | **nafilow**: Crow (FR) |
-| 10:46 | **skfjssf**: Vampire Dragon (NFR), Cabbit (FR), Cow (FR) | **KalaKass**: Blazing Lion (FR), Haetyphoon (R), Shadow Dragon Animated Sticker, Cow Loves This Sticker |
-| 10:46 | **ferofire201**: Pink Cat Ear Headphones, Glider, Ice Cream Hermit Crab (MFR), Arctic Dusk Dragon | **sofa_233408**: Majestic Pony (NFR), Peach Owl (MR), Fly-A-Pet Potion, Christmas Pudding Pup (NR), Cattuccino (M) |
-| 10:46 | **cutesypawwsduh**: Turtle (FR) ×5, Peppermint Penguin (FR), Peppermint Penguin ×2, Peppermint Penguin (R) ×2, Cow (R), Siamese Cat, Flamingo (FR), Border Collie ×2, Elephant (FR) ×2, Albino Monkey (FR) | **ggggxddddnh**: Diamond Butterfly (MFR) |
-| 10:46 | **Lyn_me1**: Ride-A-Pet Potion | **akima123939**: Firefly |
-| 10:46 | **itsTHIAGO01**: Cow (FR) | **Elmasinsano_392**: Fly-A-Pet Potion ×18 |
-| 10:46 | **llioed30**: Panda, Tarantula (N) | **Rubydxmn**: Panda (F) |
-| 10:46 | **Gummyy_3**: Ride-A-Pet Potion | **heinpluseunchae**: Classic Trade Stand ×2 |
-| 10:46 | **heinpluseunchae**: Fly-A-Pet Potion, Hamster, Thunderfisher ×2, State Fair Sticker Pack | **Koreanfood_girl**: Ride-A-Pet Potion ×2 |
-| 10:46 | **AsianIceCold**: Santa Hat | **ExclusiveWoo**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 10:46 | **zzzlavs**: Dango Penguins, Ride-A-Pet Potion | **carlovalencia08**: Spring Bunny Nose |
-| 10:46 | **oh_eql**: Cracked Egg ×3 | **Shizuko_Kat**: Retired Egg |
-| 10:46 | **Ashlyn_annLen**: Ride-A-Pet Potion ×8 | **fitt04_08**: Strawberry Hatchlings |
-| 10:46 | **muniradypa**: Snowshoe Hare (M) ×3 | **akeks_74**: Fly-A-Pet Potion |
+| 10:56 | **kirxji**: Pet Handler Pro Certificate, Ezo Flying Squirrel | **apollon_adoptme**: Ezo Flying Squirrel (M) |
+| 10:56 | **soonki_0325**: Ride-A-Pet Potion ×2, Koi Carp ×2, Gingerbread Mouse, Tiny Whiskerpips | **oh_eql**: Dragonfruit Fox ×2 |
+| 10:56 | **kreker0900**: Paint Sealer ×16 | **reixylz_8**: Ride-A-Pet Potion |
+| 10:56 | **avlxdk**: Pig (FR), Frost Fury (NFR), Pig (R), Arctic Fox, Aurelicorn, Glormy Leo (FR), Angus Calf (MFR) | **Angel_darks0**: Dalmatian (FR) |
+| 10:56 | **kennybear143**: Unicorn (FR) | **Ashera115**: Ride-A-Pet Potion ×2 |
+| 10:56 | **m1ssing_dariah**: Pupcicle (N), Tarsier, Red Fox, Jumpscare | **0UwUCuteGirlUwU0**: Ride-A-Pet Potion ×2 |
+| 10:56 | **ntepiT**: Orange Butterfly (MFR), Pretty Pony (MFR), Emberlight (MFR), Golden Hamster (MFR), Snowball Pet (NR) | **user_58152**: Christmas Pudding Pup (MFR) |
+| 10:56 | **Lslsn998**: Seahorse (MR), Alley Cat, French Bulldog | **m1ssing_dariah**: Copycat (FR) |
+| 10:56 | **givingmyheart2u**: Dalmatian (FR), Arctic Reindeer (FR), Siamese Cat (R), Leopard Shark (N), Groundhog, Glacier Kitsune, Rainbow Dragon, Apple Owl (FR), Golden Albatross (FR), Arctic Dusk Dragon, Ride-A-Pet Potion, Golden Goldfish | **lockefoo**: Crow (FR) |
+| 10:51 | **moneybagsty**: Poodle (M) | **soska10104**: Electric Tide Mega Neon Paint |
+| 10:51 | **roykingoftheworld**: Rainbow Maker, 2022 Birthday Cake | **sashanneontop**: Evil Unicorn (FR) |
+| 10:51 | **rogluna**: Cabbit (R) | **KebapciHasann**: Cherry-On-Top, Rain Cloud Hat |
+| 10:51 | **ExclusiveWoo**: Fly-A-Pet Potion ×9, Red Dutch Guinea Pig (FR) ×7, Ride-A-Pet Potion | **roblox_user_4753536563**: Albino Monkey (NFR) |
+| 10:51 | **SyndromGG**: Wildfire Hawk (M), Guardian Lion (NR) | **DoctorHell0**: Aurelicorn |
+| 10:51 | **LOLEEPOPER9876**: Fly-A-Pet Potion | **Dollooo5**: Turtle Doves (MR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
