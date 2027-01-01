@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 07:41 UTC by the scrape workflow._
+_Updated 2027-01-01 07:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 07:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 60,747 | 2027-01-01T07:41 |
-| elve | 52 | 88,536 | 2027-01-01T07:41 |
+| amvgg | 52 | 60,910 | 2027-01-01T07:46 |
+| elve | 52 | 88,594 | 2027-01-01T07:46 |
 
-## AMVGG completed trades: 259,251 total
+## AMVGG completed trades: 259,252 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 1,113 |
+| 2027-01-01 | 1,114 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,7 @@ _Updated 2027-01-01 07:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:46 | **moosemilkgod35**: Retired Egg ×14 | **xStrawberrieys**: Angelic Mistletroll ×6 |
 | 07:41 | **milkcoffe135**: Jellyfish (FR), Lebkuchilla | **sandraarter**: Munchkin Cat (R) |
 | 07:41 | **JOIKO_XHAN**: Strawberry Hatchlings (NFR) | **Tal_Kazman**: Peppermint Penguin (FR) |
 | 07:41 | **sambambbb**: Pupcicle (MR) | **Madden_TheKoopa**: Chihuahua (MFR) |
@@ -53,7 +54,6 @@ _Updated 2027-01-01 07:41 UTC by the scrape workflow._
 | 07:41 | **Kathleen_Zero1094**: Fly-A-Pet Potion, Ride-A-Pet Potion | **Star_Margarine9**: Tiny Whiskerpips ×18 |
 | 07:41 | **asardorrr**: Amethyst Penguin, Ride-A-Pet Potion | **treydagoy77**: Strawberry Hatchlings (NFR) ×2 |
 | 07:41 | **AutoHasRisen**: Arctic Fox (FR) ×2, Arctic Fox (R) ×4, Pig (FR) ×2, Pig (R) ×7, Pig ×3 | **yanchik0067**: Owl (FR) |
-| 07:41 | **PanDulce36546**: Sugar Glider (NR), Fly-A-Pet Potion, Ride-A-Pet Potion | **Jen_ystar**: Munchkin Cat (MFR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
