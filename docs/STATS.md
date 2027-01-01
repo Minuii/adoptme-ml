@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 03:16 UTC by the scrape workflow._
+_Updated 2027-01-01 03:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 03:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 52,605 | 2027-01-01T03:15 |
-| elve | 52 | 75,597 | 2027-01-01T03:16 |
+| amvgg | 52 | 52,953 | 2027-01-01T03:25 |
+| elve | 52 | 76,312 | 2027-01-01T03:25 |
 
-## AMVGG completed trades: 258,636 total
+## AMVGG completed trades: 258,680 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 498 |
+| 2027-01-01 | 542 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 03:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:15 | **Iieupldr**: Fly-A-Pet Potion ×2 | **D0VEYE**: Rose Quartz Glow Mega Neon Paint, Amethyst Skies Mega Neon Paint |
-| 03:11 | **Girausweis1123**: Ride-A-Pet Potion ×8 | **RILEYxXcutegamer**: Cupid Dragon (R) |
-| 03:11 | **imdaagoatt123**: Siamese Cat (FR) | **kaikikaikiplayz**: Candicorn (FR), Chihuahua (M), Ride-A-Pet Potion, S'mores Raccoon |
-| 03:11 | **loveme_only1**: Strawberry Hatchlings ×2, Pupcicle (MFR) | **deathhrosee**: Spinosaurus (MFR), Unicorn ×4 |
-| 03:11 | **addAquaskycode2015**: Munchkin Cat | **roxceie**: Fly-A-Pet Potion ×7 |
-| 03:11 | **zarmeowz**: Frost Dragon (FR) | **ReaperSchyte71**: Evil Unicorn (NFR), Cryptid (FR), Mochi Meow (MFR), Cozy Mistletroll (MR) |
-| 03:11 | **Str3amN0va2024**: Lebkuchilla ×10 | **Chloe_altaccount101**: Aurelicorn |
-| 03:11 | **Kashii_ya**: Ride-A-Pet Potion | **codasty15**: Ice Saber, Paint Sealer ×2, Crystal Egg |
-| 03:11 | **Sunset_M00NF4LL**: Harp Seal (MR) | **Leolilyheng**: Zombie Wolf (MFR) |
-| 03:11 | **crits_5566**: Strawberry Shortcake Bat Dragon (FR), Cow (R), Fly-A-Pet Potion ×9, Ride-A-Pet Potion ×7 | **harina700000**: Evil Unicorn (FR) |
-| 03:11 | **lemur_live**: Ride-A-Pet Potion ×5 | **uwoniexz**: Copycat |
-| 03:01 | **zxl0106**: Fly-A-Pet Potion, Ride-A-Pet Potion | **O_ZIROX4**: Angelic Mistletroll (M) |
-| 03:01 | **justacute_girl26**: Crystal Egg ×18 | **cuteheqrtz**: Ride-A-Pet Potion |
-| 03:01 | **goodnightbuni**: Cabbit (NFR), Water Rabbit (MR) | **panconteso**: Shrew (MFR), Goldhorn (MFR), Leopard Shark (MFR) |
-| 03:01 | **LotusEr11**: Dango Penguins (N), Ride-A-Pet Potion | **CutestAstro**: Chick (MFR) |
+| 03:25 | **hell00kittyy0000**: Haetae (FR), 2022 Birthday Party Horn | **MinecraftGirlMadi**: Rainbow Maker |
+| 03:25 | **zxl0106**: Ride-A-Pet Potion | **O_ZIROX4**: Snowy Bear (M) ×2 |
+| 03:25 | **TMDung20**: Ride-A-Pet Potion | **Sunset_M00NF4LL**: Lebkuchilla ×2 |
+| 03:25 | **kawaii_cake143**: Reindeer Dragon ×18 | **Corelisss**: Ride-A-Pet Potion ×2 |
+| 03:25 | **natspenddss**: Cabbit (MFR) ×2, Goose (MFR), Strawberry Hatchlings (MFR), Cow (FR), Peppermint Penguin (FR), Rainbow Maker, Angel Wings, Unicorn Horn ×2, 2022 Birthday Cake, Rain Cloud Hat, Dango Penguins (MFR), Copycat, Tiny Wings, River Otter (MFR) | **TheRealXTentacionXX**: African Wild Dog (MFR) |
+| 03:25 | **poopdok12345**: Strawberry Hatchlings | **Kittycuty26**: Ride-A-Pet Potion ×7 |
+| 03:25 | **lemur_live**: Ancient Dragon (N) ×2, Ancient Dragon | **Nothing_Thee55**: Ride-A-Pet Potion |
+| 03:25 | **forever_summerxx**: Arctic Fox (R) ×2, Arctic Fox, Spring Bunny Hood ×2 | **roxceie**: Siamese Cat (FR) |
+| 03:25 | **sultan123idk**: Bat Dragon (NFR) ×3 | **method611491**: Bat Dragon (MFR), Frost Dragon, Cryptid (FR) |
+| 03:25 | **rocky_koxx**: Ice Cream Hermit Crab, Dango Penguins, Bubblegeist (N), Spring Bunny Hood, Heart Bow | **HamFam1090**: Strawberry Hatchlings |
+| 03:25 | **Nayelis_gaming**: Goose (NFR), Aurelicorn (NFR), Candicorn (NFR) | **S1cvX**: Balloon Unicorn (FR), Tiny Wings |
+| 03:25 | **fefepandapro**: Lebkuchilla (N), Snowshoe Hare (M), Butter Knife | **Valzynxx**: Dragonfruit Fox (N) |
+| 03:25 | **TMDung20**: Golden Lettuce | **miwchrismotionless**: Ride-A-Pet Potion ×3 |
+| 03:25 | **yulilovessprite**: Emberlight (M), Scarlet Butterfly (MR), Sea Angel (M), Ride-A-Pet Potion, Fly-A-Pet Potion | **kennybear143**: Giant Gold Scarab (NFR) |
+| 03:25 | **adoptmetrade_1827**: Copycat (NFR) | **Artxc_Wxnter**: Phoenix (MFR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
