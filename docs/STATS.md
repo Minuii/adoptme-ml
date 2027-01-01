@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 09:46 UTC by the scrape workflow._
+_Updated 2027-01-01 09:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 09:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 64,634 | 2027-01-01T09:45 |
-| elve | 52 | 94,111 | 2027-01-01T09:46 |
+| amvgg | 52 | 64,950 | 2027-01-01T09:56 |
+| elve | 52 | 94,738 | 2027-01-01T09:55 |
 
-## AMVGG completed trades: 259,494 total
+## AMVGG completed trades: 259,513 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 1,356 |
+| 2027-01-01 | 1,375 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 09:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:41 | **ariitzuu**: Ride-A-Pet Potion, Pink Cat Ear Headphones | **Martinotschka**: Easter Bunny (M) |
-| 09:41 | **lILyn_xo**: Mochi Meow ×5 | **AMAZINGPOWERFUL456**: Snowshoe Hare ×9 |
-| 09:41 | **Lizzy156788**: French Bulldog (MR), 1000 Bucks Silk Bag | **katarab1aze_01**: Bunny Swirl (MR), Shiver Wolf (M) |
-| 09:41 | **Lizzy156788**: Ram (NR) | **pinky_96702**: Wolf (M) |
-| 09:41 | **qezewr**: Arctic Fox (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×5 | **djitconmemay123**: Albino Monkey (FR) |
-| 09:41 | **XxxN4mb3rOne**: Albino Monkey (FR), Solaris (FR), Puma (MFR), Ride-A-Pet Potion, Reindeer Dragon (N) ×2, Capricorn (FR) | **djitconmemay123**: Fairy Bat Dragon (FR) |
-| 09:41 | **Higher_Tiers**: Lebkuchilla, Snowy Bear (N) | **djitconmemay123**: Ride-A-Pet Potion |
-| 09:36 | **sleepin9irl**: Ride-A-Pet Potion | **TinyBunnyhere**: Moon Rabbit, Rice Cake Rabbit |
-| 09:36 | **D3M0N_Trade**: Copycat (NFR), Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×5 | **KiLoProKH007**: Kangaroo (NFR) |
-| 09:36 | **Flying_Doggz**: Cabbit ×2 | **vlados_krash**: Cow (NFR) |
-| 09:36 | **A1d3n_L1ve**: Cattuccino (N), Bakeneko (N) | **Violet0761**: Catte |
-| 09:36 | **pankrasiia**: Fairy Bat Dragon (FR), Munchkin Cat, Ride-A-Pet Potion ×2 | **raraa_cute61**: Cow (FR) |
-| 09:36 | **Official_Izachar3**: Cabbit, Fly-A-Pet Potion ×2 | **makaka90049**: Mermicorn (R), Pig (FR) |
-| 09:36 | **Valopraa01**: Goose (R), Mermicorn (R), Kangaroo (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×2 | **Renitoplo**: Evil Unicorn (FR) |
-| 09:36 | **xOGYRCHIKx**: Ride-A-Pet Potion | **ISeeYouOblivious**: Sushi Penguin, Gingerbread Friend ×2 |
+| 09:56 | **musiicals**: Cauldron Stroller, Snowy Walrus (N) | **ExclusiveWoo**: Ride-A-Pet Potion |
+| 09:56 | **Glitteryrobot**: Kitty Bat, Mushroom Friend, Dimension Drifter, Snow Owl, Kitsune (F) | **ugl4st3phan**: Hare |
+| 09:56 | **0FF_L1MIT**: Parrot (MFR) | **loveshy1012**: Bat Dragon (FR) |
+| 09:56 | **kawaii_cake143**: Arctic Fox (FR), Fly-A-Pet Potion ×3, Pet Handler Pro Certificate, Ride-A-Pet Potion ×13 | **cutykitty0521**: Cow (FR) |
+| 09:56 | **NathanPlayz83**: Sakura Spirit (MFR), Fly-A-Pet Potion ×6 | **hiyoo689**: Midnight Dragon (MFR) |
+| 09:56 | **Guest2000_1**: Monkey King (FR), Arctic Fox (NR), Ride-A-Pet Potion ×4 | **Ava1_1yo**: Unicorn Horn ×2 |
+| 09:56 | **Mario2317RB**: Tiny Wings, Ride-A-Pet Potion | **yeetimaheadout7**: Jellyfish |
+| 09:56 | **Summ3rLuvsyou**: Cryptid (FR) | **tayzhiren**: Evil Unicorn (FR) |
+| 09:56 | **roykingoftheworld**: Goose (R) | **Sofik_oc**: Strawberry Hatchlings ×5 |
+| 09:51 | **anekalubitnaruto**: Fly-A-Pet Potion | **just_atrollhere**: Pet Handler Pro Certificate |
+| 09:51 | **ReoPoji**: Dragon ×7, Dragon (FR) | **AMAZINGPOWERFUL456**: Angelic Mistletroll ×2, Snowshoe Hare ×4, Reindeer Dragon ×4, Tiny Whiskerpips ×4, Holly Moth ×4 |
+| 09:51 | **DellaxKenneth**: 2D Doggy | **BiGBoi050**: Burger Bear |
+| 09:51 | **kingdontay123456**: Pig (NFR) | **Walerishka_sim2214**: Strawberry Hatchlings, Frost Fury (FR), Ride-A-Pet Potion, Brown Bear (R), Alley Cat (R), Black Panther, Swan (R) |
+| 09:51 | **AMAZINGPOWERFUL456**: Chihuahua ×3, Pain au Chat ×3 | **BiGBoi050**: Ice Queen Mega Neon Paint |
+| 09:51 | **Halloween_Goat**: Aurelicorn (NFR), Aurelicorn | **ITSMEGLORIARAIN**: Lava Dragon (MFR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
