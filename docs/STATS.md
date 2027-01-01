@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 14:41 UTC by the scrape workflow._
+_Updated 2027-01-01 14:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 14:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 74,072 | 2027-01-01T14:41 |
-| elve | 52 | 108,213 | 2027-01-01T14:40 |
+| amvgg | 52 | 74,224 | 2027-01-01T14:45 |
+| elve | 52 | 108,266 | 2027-01-01T14:46 |
 
-## AMVGG completed trades: 260,407 total
+## AMVGG completed trades: 260,442 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 2,269 |
+| 2027-01-01 | 2,304 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 14:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:36 | **EVA_LOV90**: Arctic Fox (R), Red Squirrel (MFR), Pink Cat Ear Headphones, Pink Heart Glasses, Banana Hat | **AL1C3W0RLDD**: Unicorn Horn |
-| 14:36 | **ibunnydolls**: Cow (FR) ×2, Fly-A-Pet Potion, Ride-A-Pet Potion | **prokilers7**: Cow (NFR) |
-| 14:36 | **Luna_Loud096**: Cabbit (FR) | **stoqnhr**: Sloth (MFR), Momma Moose (MFR), Bunny Swirl (MFR), Pomeranian (MR), Parakeet (MFR), Capuchin Monkey (M), Emberlight (MFR), Badger (M), Ground Sloth (MR) |
-| 14:36 | **milathygirl**: Nurse Shark (N), Hammerhead Shark, Nurse Shark ×4, Ice Cube (N), Ermine, Ghost Wolf, Mosquito ×2, River Otter ×3, Frostbite Cub | **EJ_vbz**: Harp Seal |
-| 14:36 | **tradeswlav**: Goose (R), Munchkin Cat (NR), Bush Elephant, Polar Bear, Spring Bunny Feet | **Esmee572000**: Fallow Deer (MFR) |
-| 14:36 | **stargerthings_fan198**: Latte Kitsune (MFR), Rain Cloud Hat | **mielsvanilla**: Phantom Dragon (MFR) |
-| 14:36 | **tabanhhghsbsjd**: Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR) | **1tzMarPort**: Evil Unicorn (FR), Fly-A-Pet Potion |
-| 14:36 | **Samykmr**: Crystal Egg ×18 | **mlskogen**: Ride-A-Pet Potion |
-| 14:36 | **Spr1nkle_Wh1t3**: Crow (FR) ×2, Dango Penguins (MFR) ×3, Toy Monkey (MFR) | **lolojojo10o**: Alpaca (MFR) |
-| 14:36 | **kingdontay123456**: Hare (R) ×2 | **anutik_awesome**: Slime ×2, Capybara, Ride-A-Pet Potion, Chocolate Chow-Chow |
-| 14:36 | **ILoveLandmarks14**: Alley Cat (N), Munchkin Cat, Spring Bunny Nose | **manucraftyt01tina**: Pelican (FR) |
-| 14:36 | **xGoldxzhimingX**: Giant Gold Scarab (NFR), Ride-A-Pet Potion | **ZzzTrades7**: Crocodile (R), Lava Dragon (FR), Jousting Horse |
-| 14:36 | **PARAZITKA14888**: Turtle (R), Shark Puppy (R) | **manucraftyt01tina**: Cow (FR) |
-| 14:36 | **yhunannpogi_123**: Hooray ×18 | **princess_pizzanice**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 14:36 | **us3rrrf4tiii**: Alley Cat (NFR), Snowball Pug (MFR), Owlbear (R) ×2 | **Joey10_tt**: Fallow Deer (NFR) |
+| 14:45 | **Cinzsins**: Goose (FR) ×2, Goose (R), Goose ×2, Arctic Reindeer (FR) ×3, Dalmatian (FR), Mini Pig (FR) ×2, Peppermint Penguin (NR), Hedgehog (FR), Alpaca, Turtle (FR) | **Mashik_123123**: Bat Dragon (FR) |
+| 14:45 | **frikeyenjoyer**: Fly-A-Pet Potion, Red Dutch Guinea Pig | **Samaa_lubie**: Zombie Wolf (N) |
+| 14:45 | **ROCKY999reign18**: Capybara (MFR), Dimorphodon (MFR), Toasty Red Panda (M), Hummingbird (MFR), Hamster (M) | **k1ttyluvvnz**: Majestic Pony (MFR) |
+| 14:45 | **67sohb**: Tilcayo | **Gamerqueen1255**: Gemstone Egg ×18 |
+| 14:45 | **ewzlee**: Dragonfruit Fox ×2 | **Bunny_189659**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 14:45 | **Mrs_tomat1**: Red Dutch Guinea Pig (FR) ×2 | **VINIZ2512**: Strawberry Hatchlings (R) |
+| 14:45 | **julylovestrades67**: Ghost Bunny | **winwivi**: Cherry Blossom Flower Sticker ×11, Cherry Blossom Tree Sticker ×5, Candicorn Sticker, Cocoadile Sticker |
+| 14:45 | **diecoole10976**: Fly-A-Pet Potion | **inquistorkitty26**: Llama |
+| 14:45 | **BAHILA104**: Groundhog (MFR) | **Rizzacademy22**: Meerkat (MFR), Ice Cream Cone Hat |
+| 14:45 | **NoobMxtek**: Cabbit (R) | **caxarok_ponosik52**: Kiwi (M), Golden Jaguar (M), Scarlet Butterfly (M), Ermine (MFR), Alicorn (MFR), Ratatoskr (MFR), Snow Monkey |
+| 14:45 | **widagda88**: Reindeer Dragon ×16 | **officialgrace**: Ride-A-Pet Potion |
+| 14:45 | **gag_tradeacc**: Turtle (FR) | **alezbffsolyana**: Fallow Deer (NFR) |
+| 14:45 | **princesspwwpii**: Snowball Pug (NFR) | **XxXlusebaXxXUwU**: Dance of Hatchlings Sticker |
+| 14:45 | **Soul4093**: Crocodile (R), Pig, Ride-A-Pet Potion ×2 | **Yulixx133**: Turtle (FR), Classic Trade Stand |
+| 14:45 | **sen_kiTwT**: Groundhog (NR), Ride-A-Pet Potion | **kaiser1097**: S'mores Raccoon (MR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
