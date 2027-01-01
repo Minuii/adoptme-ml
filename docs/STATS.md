@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 12:25 UTC by the scrape workflow._
+_Updated 2027-01-01 12:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 12:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 69,790 | 2027-01-01T12:25 |
-| elve | 52 | 101,544 | 2027-01-01T12:25 |
+| amvgg | 52 | 69,930 | 2027-01-01T12:31 |
+| elve | 52 | 101,579 | 2027-01-01T12:31 |
 
-## AMVGG completed trades: 259,979 total
+## AMVGG completed trades: 259,982 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 1,841 |
+| 2027-01-01 | 1,844 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,9 @@ _Updated 2027-01-01 12:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:31 | **ceks_lini**: Alpaca (R) | **Dlya_amvgg**: Puffer Fish (MFR), Arctic Fox (R), Pig |
+| 12:31 | **Vampxx2449**: Cerberus (MFR), Moonlight Moth (M) | **sufferingtogether**: Werewolf (NFR) |
+| 12:31 | **TWISTED_BLISSED**: Arctic Fox | **Aesthetic_gamer250**: Quokka (MFR) |
 | 12:25 | **pawvixi**: Butter Knife, Robot (N), Snowy Bear (N) ×2, Mummy Spider (N), Orangutan (N), Mexican Wolf (N), Cattuccino ×2, California Condor (N), Galapagos Sea Lion (N) ×3, Crystal Egg, Dog (N) | **kotik457863**: Fly-A-Pet Potion |
 | 12:25 | **bonjibott1**: Cow | **summerdounut123**: Winged Horse (MFR), Mushroom Friend (MFR), Toy Poodle (MFR), Winged Horse (NFR) |
 | 12:25 | **artennt**: Mini Pig (R), Fly-A-Pet Potion ×3, Pet Handler Pro Certificate ×3, Ride-A-Pet Potion | **koko_di123**: Dalmatian (FR) |
@@ -51,9 +54,6 @@ _Updated 2027-01-01 12:25 UTC by the scrape workflow._
 | 12:25 | **beatsvic**: Crow (FR) | **Jimmy8613**: African Wild Dog (FR), 2022 Birthday Party Hat, Ride-A-Pet Potion |
 | 12:25 | **shainikss**: Zombie Chick (M) | **XxxN4mb3rOne**: Ride-A-Pet Potion ×3 |
 | 12:25 | **robloxer_3614**: Ride-A-Pet Potion, Magic House Door | **empty09898**: Pea Pod Stroller, S'mores Stroller, Scarebear Stroller, Web Stroller, Hover Stroller, Pelican Stroller, Lunar New Year Rickshaw Stroller, Claw Machine Stroller |
-| 12:25 | **Diavolm3**: Teddy Bear Friend (N) ×3, Teddy Bear Friend ×4, Pangolin ×6, Snowy Bear ×4, Blue Butterfly (N) | **Cookiemonster56186**: Ride-A-Pet Potion |
-| 12:25 | **OwO98759**: Solaris (MFR), Ghost Wolf (MFR), Gecko (MR), Koala (MFR), Goat (R), Peppermint Penguin (R), Zombie Wolf (N) | **cuthbertbean**: Peppermint Penguin (NFR) |
-| 12:25 | **mai_chaannn**: Albino Monkey (R) | **NURSAUKZ**: Ride-A-Pet Potion, Fly-A-Pet Potion ×9 |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
