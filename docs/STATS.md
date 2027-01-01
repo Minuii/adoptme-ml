@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 05:41 UTC by the scrape workflow._
+_Updated 2027-01-01 05:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 05:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 57,140 | 2027-01-01T05:41 |
-| elve | 52 | 82,796 | 2027-01-01T05:41 |
+| amvgg | 52 | 57,278 | 2027-01-01T05:45 |
+| elve | 52 | 82,851 | 2027-01-01T05:46 |
 
-## AMVGG completed trades: 258,984 total
+## AMVGG completed trades: 259,002 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 846 |
+| 2027-01-01 | 864 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 05:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:36 | **lovenewjeans98**: Caelum Cervi (NFR), Fly-A-Pet Potion, Spring Bunny Feet, Gemstone Egg ×2, Strawberry Shortcake Ducky (N), Lynx (R) | **PrincezzNatty**: Peppermint Penguin |
-| 05:36 | **mia123alic**: Retired Egg ×10 | **Defsnotfina676**: Pupcicle |
-| 05:36 | **lolobarakat1033**: Goose (NFR), Goose (FR), Border Collie (NFR), Cow (R), 2022 Birthday Party Horn | **starxights**: Cryptid (FR), Rainbow Maker, Unicorn Horn, 2022 Birthday Cake |
-| 05:36 | **widagda88**: Reindeer Dragon ×16 | **AndresPatato**: Ride-A-Pet Potion |
-| 05:36 | **5nudkr1m**: Red Fox (NR) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 05:36 | **dinopengu4**: Purrowl (M) ×2, Mochi Meow (M), Dragon (M) | **Wh0isN1gh7**: Strawberry Hatchlings, Retired Egg |
-| 05:36 | **preppygirlyalt12**: Snowy Fox ×6, Snowy Cookie ×5 | **xzlunxa_16**: Pet Handler Pro Certificate |
-| 05:36 | **facelessjack2021**: Chihuahua ×2 | **Jaredkravel**: Sushi Penguin |
-| 05:36 | **unilums**: Kangaroo (FR), Paint Sealer ×6 | **LiZziee001**: Strawberry Hatchlings ×2, Ride-A-Pet Potion ×6 |
-| 05:36 | **AD0RBS_EMMY**: Orca ×15 | **itsnikotheking1234**: Ride-A-Pet Potion |
-| 05:36 | **meller_salltt**: Brown Bear (NFR), Fly-A-Pet Potion | **zpance**: Crocodile (FR) |
-| 05:36 | **Poltarashka9872**: Koi Carp (N), Turtle Doves (N), Winter Fawn (N), Hermit Crab (N) | **xzlunxa_16**: Fly-A-Pet Potion |
-| 05:36 | **rbn_lvrr**: Parrot (FR), Hot Doggo (NFR), Tri-horned Treehopper (M), Candyfloss Chick (NFR), Alpaca (R), Cow (FR), Sugar Glider (FR), Pomeranian (N) | **caandynecklaces**: Shadow Dragon (FR) |
-| 05:36 | **Itwillworkouttrust1**: Reindeer Dragon (M) | **Karl_TheKokupuff**: Burger Bear (N) |
-| 05:36 | **S4R4S3G0**: Cabbit (FR), Cow (FR) | **Apple_crisp100**: Rainbow Maker |
+| 05:45 | **Azamiscrt**: Angelic Mistletroll (N) ×18 | **Y2I01**: Ride-A-Pet Potion ×3 |
+| 05:45 | **roykingoftheworld**: Siamese Cat (F) | **melereget**: Fly-A-Pet Potion ×16, Ride-A-Pet Potion |
+| 05:45 | **chlorophyll00**: Arctic Reindeer (R), Ride-A-Pet Potion | **iIiIiIisunnyiIiIiIi**: Arctic Reindeer (FR) |
+| 05:45 | **miraaa4lifeee**: Strawberry Hatchlings (MR), Aurelicorn (MR), Lebkuchilla (MR), Fly-A-Pet Potion ×2 | **adoptmegolden93**: Haetae (NFR) |
+| 05:45 | **XEIOyuH**: Slug (R), Magpie (R) | **musty_salad**: Kitty Biscuit |
+| 05:45 | **Ksenka866**: Cryptid (FR) | **Sl1m_shAdsy**: Mini Pig (FR), Turtle (FR), Kangaroo (FR), Pet Handler Pro Certificate, Mini Schnauzer |
+| 05:45 | **ScrubMe_Out**: Aurelicorn ×2 | **13kdiino**: Field Mouse (NR) |
+| 05:45 | **flwuent**: Blazing Lion (MFR) | **KnifeonKeys**: Frost Dragon (NFR), Frost Dragon (FR), Owl (FR), Winged Tiger (MFR), African Wild Dog (FR), Sakura Spirit (MFR), Tiny Wings |
+| 05:45 | **yourluvmalva**: Fallow Deer (NFR), Chocolate Chow-Chow (MFR) | **MuzzAlwaysNt**: Munchkin Cat (N) |
+| 05:45 | **dovalyu**: Harp Seal (MFR), Ride-A-Pet Potion ×14 | **Diec19Nuevec**: Cow (FR) |
+| 05:45 | **minion_310xd**: Dango Penguins (MR), Candy Cane Snail, Spring Bunny Nose, Chihuahua | **kaikikaikiplayz**: Dragonfruit Fox (MR) |
+| 05:45 | **NEFORKORYAGA**: Onza (N) ×2, Pirate Hat, Endangered Egg ×5 | **Freshmummax**: Ride-A-Pet Potion |
+| 05:45 | **7mzlx**: Mini Pig (R) | **Thedragonoftheuknown**: Unicorn Horn ×2 |
+| 05:45 | **Mafers_890**: Chocolate Dutch Guinea Pig ×4, Purrowl ×4, Diamond Egg | **starlight_shimmers2**: Chocolate Dutch Guinea Pig (N) |
+| 05:45 | **xXhell0kittyl0verXx6**: Sugar Glider (NFR), Toaster Hat | **MsAmarylIis**: Unicorn Horn, Goose (FR), Sugar Glider (FR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
