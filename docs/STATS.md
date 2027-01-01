@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 17:11 UTC by the scrape workflow._
+_Updated 2027-01-01 17:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 17:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 79,121 | 2027-01-01T17:11 |
-| elve | 52 | 115,660 | 2027-01-01T17:10 |
+| amvgg | 52 | 79,280 | 2027-01-01T17:15 |
+| elve | 52 | 115,672 | 2027-01-01T17:16 |
 
-## AMVGG completed trades: 261,085 total
+## AMVGG completed trades: 261,089 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 2,947 |
+| 2027-01-01 | 2,951 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,10 @@ _Updated 2027-01-01 17:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 17:15 | **TZY530**: Reindeer Dragon ×4 | **oceanxxvv**: Retired Egg ×18 |
+| 17:15 | **loadinqlila**: Cat Backpack, Love Letter ×5 | **Olateju12**: Back Taco |
+| 17:15 | **theyfw1mmy**: Banana Hat | **minecraftpio2007**: Husky, White Chef Hat |
+| 17:15 | **si_altconsida67**: Border Collie (FR) | **kiitiik7**:  |
 | 17:11 | **crybabydoIl**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×14 | **Lem0n_org**: Rose Dragon (N), Strawberry Penguin |
 | 17:11 | **ira_main**: Snowshoe Hare (M) ×9 | **hkjdgkvjvjcgs**: Ride-A-Pet Potion ×6 |
 | 17:11 | **sunny_kate8**: Hooray ×9 | **vvaryaa58AaS**: Fly-A-Pet Potion |
@@ -50,10 +54,6 @@ _Updated 2027-01-01 17:11 UTC by the scrape workflow._
 | 17:11 | **Ashlyn_annLen**: Aurelicorn | **VioletaSofia2012**: Strawberry Hatchlings, Ride-A-Pet Potion |
 | 17:11 | **Hanabi_GaminY2**: Snow Monkey (N) | **reIvzs**: Aurelicorn |
 | 17:11 | **DRZeBRol**: Majestic Pony, Bunny Swirl | **ugl4st3phan**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 17:11 | **shy0_X**: Alley Cat (NFR), Amami Rabbit (MFR), Hare | **Lin_80962**: Harp Seal (MR) |
-| 17:11 | **sisq111**: Fallow Deer (R), Fly-A-Pet Potion | **zyl0ttie_0rr**: Strawberry Hatchlings (FR) |
-| 17:11 | **Popa67524269**: Ginger Cat (N), Thunderfisher (N), Vulture, Ornate Horned Frog, Caramelgeist (N) | **Nikaa_Milka**: Ride-A-Pet Potion |
-| 17:11 | **loco3u5**: Jumpscare (M) | **younabloxfruit**: Strawberry Shortcake Bow |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
