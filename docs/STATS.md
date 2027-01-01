@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 03:11 UTC by the scrape workflow._
+_Updated 2027-01-01 03:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 03:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 52,472 | 2027-01-01T03:11 |
-| elve | 52 | 75,563 | 2027-01-01T03:10 |
+| amvgg | 52 | 52,605 | 2027-01-01T03:15 |
+| elve | 52 | 75,597 | 2027-01-01T03:16 |
 
-## AMVGG completed trades: 258,635 total
+## AMVGG completed trades: 258,636 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 497 |
+| 2027-01-01 | 498 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,7 @@ _Updated 2027-01-01 03:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:15 | **Iieupldr**: Fly-A-Pet Potion ×2 | **D0VEYE**: Rose Quartz Glow Mega Neon Paint, Amethyst Skies Mega Neon Paint |
 | 03:11 | **Girausweis1123**: Ride-A-Pet Potion ×8 | **RILEYxXcutegamer**: Cupid Dragon (R) |
 | 03:11 | **imdaagoatt123**: Siamese Cat (FR) | **kaikikaikiplayz**: Candicorn (FR), Chihuahua (M), Ride-A-Pet Potion, S'mores Raccoon |
 | 03:11 | **loveme_only1**: Strawberry Hatchlings ×2, Pupcicle (MFR) | **deathhrosee**: Spinosaurus (MFR), Unicorn ×4 |
@@ -53,7 +54,6 @@ _Updated 2027-01-01 03:11 UTC by the scrape workflow._
 | 03:01 | **justacute_girl26**: Crystal Egg ×18 | **cuteheqrtz**: Ride-A-Pet Potion |
 | 03:01 | **goodnightbuni**: Cabbit (NFR), Water Rabbit (MR) | **panconteso**: Shrew (MFR), Goldhorn (MFR), Leopard Shark (MFR) |
 | 03:01 | **LotusEr11**: Dango Penguins (N), Ride-A-Pet Potion | **CutestAstro**: Chick (MFR) |
-| 03:01 | **rhubararian**: Fairy Bat Dragon (NFR), Fairy Bat Dragon (NR), Goose (FR), Bush Elephant (NR), Goose (R), Aurelicorn (NFR), Peppermint Penguin (FR), Peppermint Penguin (R), Turtle (FR) ×2, Turtle (R), Kangaroo (FR) ×3, Kangaroo (R), Candicorn, Albino Monkey (R), Polar Bear (R) | **Xxskibidy67**: Shadow Dragon (FR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
