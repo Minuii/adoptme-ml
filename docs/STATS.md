@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 05:46 UTC by the scrape workflow._
+_Updated 2027-01-01 05:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 05:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 57,278 | 2027-01-01T05:45 |
-| elve | 52 | 82,851 | 2027-01-01T05:46 |
+| amvgg | 52 | 57,576 | 2027-01-01T05:56 |
+| elve | 52 | 83,509 | 2027-01-01T05:55 |
 
-## AMVGG completed trades: 259,002 total
+## AMVGG completed trades: 259,015 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 864 |
+| 2027-01-01 | 877 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 05:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:56 | **Lazylitten_5**: Fly-A-Pet Potion ×5 | **REMIYASA**: Aurelicorn |
+| 05:56 | **ll5AZ**: Temple Friend (N), White Amazon, Halloween White Ghost Dragon (R) | **C00KIE_0w0**: Fly-A-Pet Potion ×2 |
+| 05:56 | **archie_290**: Honey Badger (NFR) | **xxxarix20**: Unicorn Horn |
+| 05:56 | **artennt**: Aurelicorn ×6, Fly-A-Pet Potion | **xxxarix20**: Mini Pig (FR) |
+| 05:56 | **xxxarix20**: Arctic Reindeer (FR) | **Spongebobgivingbirth**: Strawberry Hatchlings (FR), Strawberry Hatchlings, Aurelicorn ×4 |
+| 05:56 | **dishmala**: Aurelicorn (N), Red Dutch Guinea Pig | **xxxarix20**: Hot Doggo (FR) |
+| 05:56 | **marq6x**: Aurelicorn (N), Pancake Stack, Fly-A-Pet Potion, Ride-A-Pet Potion | **xxxarix20**: Goose (FR) |
+| 05:56 | **luhvpawws**: Munchkin Cat (M) | **BubbleGumSplashplays**:  |
+| 05:56 | **p4lerii**: Spring Bunny Feet, Jeff's Nametag, Banana Hat, Cotton Candy Hat, Christmas Pudding Pup (NR), Aurelicorn (FR) | **Braeeadopt**: Siamese Cat |
+| 05:56 | **muniradypa**: Chocolate Dutch Guinea Pig (FR) | **hi30o10**: Ride-A-Pet Potion ×2 |
+| 05:56 | **facu_elpro75**: Ranger Beaver (MR), Frostbite Bear (FR), Flash Weasel, Boohoo (M) | **Trashgum8**: Flamingo (FR) |
+| 05:56 | **Tastycrousty9161**: Aurelicorn (MFR), Flamingo (MFR), Cabbit (FR) | **a4dworable**: Peppermint Penguin (MFR), Strawberry Hatchlings (MFR) |
+| 05:56 | **narcicil654**: Hedgehog (R) | **lovelydove480**: Hot Doggo (FR), Pig (FR), Crocodile (FR), Jester Dragon (FR) |
 | 05:45 | **Azamiscrt**: Angelic Mistletroll (N) ×18 | **Y2I01**: Ride-A-Pet Potion ×3 |
 | 05:45 | **roykingoftheworld**: Siamese Cat (F) | **melereget**: Fly-A-Pet Potion ×16, Ride-A-Pet Potion |
-| 05:45 | **chlorophyll00**: Arctic Reindeer (R), Ride-A-Pet Potion | **iIiIiIisunnyiIiIiIi**: Arctic Reindeer (FR) |
-| 05:45 | **miraaa4lifeee**: Strawberry Hatchlings (MR), Aurelicorn (MR), Lebkuchilla (MR), Fly-A-Pet Potion ×2 | **adoptmegolden93**: Haetae (NFR) |
-| 05:45 | **XEIOyuH**: Slug (R), Magpie (R) | **musty_salad**: Kitty Biscuit |
-| 05:45 | **Ksenka866**: Cryptid (FR) | **Sl1m_shAdsy**: Mini Pig (FR), Turtle (FR), Kangaroo (FR), Pet Handler Pro Certificate, Mini Schnauzer |
-| 05:45 | **ScrubMe_Out**: Aurelicorn ×2 | **13kdiino**: Field Mouse (NR) |
-| 05:45 | **flwuent**: Blazing Lion (MFR) | **KnifeonKeys**: Frost Dragon (NFR), Frost Dragon (FR), Owl (FR), Winged Tiger (MFR), African Wild Dog (FR), Sakura Spirit (MFR), Tiny Wings |
-| 05:45 | **yourluvmalva**: Fallow Deer (NFR), Chocolate Chow-Chow (MFR) | **MuzzAlwaysNt**: Munchkin Cat (N) |
-| 05:45 | **dovalyu**: Harp Seal (MFR), Ride-A-Pet Potion ×14 | **Diec19Nuevec**: Cow (FR) |
-| 05:45 | **minion_310xd**: Dango Penguins (MR), Candy Cane Snail, Spring Bunny Nose, Chihuahua | **kaikikaikiplayz**: Dragonfruit Fox (MR) |
-| 05:45 | **NEFORKORYAGA**: Onza (N) ×2, Pirate Hat, Endangered Egg ×5 | **Freshmummax**: Ride-A-Pet Potion |
-| 05:45 | **7mzlx**: Mini Pig (R) | **Thedragonoftheuknown**: Unicorn Horn ×2 |
-| 05:45 | **Mafers_890**: Chocolate Dutch Guinea Pig ×4, Purrowl ×4, Diamond Egg | **starlight_shimmers2**: Chocolate Dutch Guinea Pig (N) |
-| 05:45 | **xXhell0kittyl0verXx6**: Sugar Glider (NFR), Toaster Hat | **MsAmarylIis**: Unicorn Horn, Goose (FR), Sugar Glider (FR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
