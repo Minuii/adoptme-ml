@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 06:41 UTC by the scrape workflow._
+_Updated 2027-01-01 06:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 06:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 58,904 | 2027-01-01T06:41 |
-| elve | 52 | 85,535 | 2027-01-01T06:40 |
+| amvgg | 52 | 59,059 | 2027-01-01T06:46 |
+| elve | 52 | 85,569 | 2027-01-01T06:46 |
 
-## AMVGG completed trades: 259,116 total
+## AMVGG completed trades: 259,121 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 978 |
+| 2027-01-01 | 983 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,11 @@ _Updated 2027-01-01 06:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:46 | **Omsugra**: Crystal Egg ×18 | **raraa_cute61**: Ride-A-Pet Potion |
+| 06:46 | **hehitsmeouch**: Pain au Chat (M), Puffer Fish (N), Liger (MFR), Ghostly Cat (MR), Ermine (MR), Maine Coon (MR), Crocodile (R) | **holdsheck008**: Cow (FR) |
+| 06:46 | **Andres_agent**: Fly-A-Pet Potion ×4 | **Realteanakisara39128**: Strawberry Hatchlings |
+| 06:46 | **ntepiT**: Chihuahua (MFR) | **qIossom**: Golden Hamster (MFR) |
+| 06:46 | **n0xhh1**: Great Pyrenees (M), Candicorn (FR), Munchkin Cat | **thesef4ngs**: Alpaca (FR) |
 | 06:41 | **Slaystyl**: Aurelicorn | **D34thn0t340**: Reindeer Dragon (M) ×4 |
 | 06:41 | **snoweeelatte**: Spring Bunny Hood | **lefttoparish**: Ride-A-Pet Potion ×5 |
 | 06:41 | **albinoMonkeywow**: Fairy Bat Dragon (FR), Aurelicorn, Ride-A-Pet Potion, Fly-A-Pet Potion | **Curebyrodrigo**: Aurelicorn (NFR) |
@@ -49,11 +54,6 @@ _Updated 2027-01-01 06:41 UTC by the scrape workflow._
 | 06:41 | **Warhawks102**: Mini Pig (NFR), Goat (NFR), Border Collie (FR) | **yearnforme456**: Candicorn (MFR) |
 | 06:36 | **sultan123idk**: Bat Dragon (MFR), Peppermint Penguin (FR) | **AutoHasRisen**: Bat Dragon (NFR), Bat Dragon (FR), Giraffe (FR) ×2, Frost Dragon (NFR), Frost Dragon (FR) ×3, Owl (FR) |
 | 06:36 | **mymylamoo1**: Ride-A-Pet Potion ×8, Fly-A-Pet Potion, Pet Handler Pro Certificate | **x_rami00**: Arctic Fox |
-| 06:36 | **anaataccia**: Ride-A-Pet Potion | **SomeoneStoleMyChance**: Tuxedo Cat |
-| 06:36 | **heyane827**: Crystal Egg ×18 | **AdoptMe_suchtie120**: Ride-A-Pet Potion |
-| 06:36 | **xzlunxa_16**: German Shepherd (MFR) | **Kjsggjb**: Groundhog, German Shepherd (N), Amami Rabbit (N), Tree Kangaroo, Mule, Mini Schnauzer, White Sand Dollar, English Sheepdog, Owlbear |
-| 06:36 | **Ruperto_1297**: Tilcayo ×4 | **Diec19Nuevec**: Turtle (FR) |
-| 06:36 | **myipdk**: Giant Panda (FR), Peppermint Penguin (NFR), Siamese Cat (FR), Border Collie (FR) | **sweetn6thing**: Peppermint Penguin (MFR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
