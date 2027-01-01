@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 18:11 UTC by the scrape workflow._
+_Updated 2027-01-01 18:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 18:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 81,193 | 2027-01-01T18:11 |
-| elve | 52 | 118,764 | 2027-01-01T18:10 |
+| amvgg | 52 | 81,399 | 2027-01-01T18:16 |
+| elve | 52 | 118,783 | 2027-01-01T18:16 |
 
-## AMVGG completed trades: 261,348 total
+## AMVGG completed trades: 261,406 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 3,210 |
+| 2027-01-01 | 3,268 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 18:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:11 | **Veltr0qixz**: Arctic Fox, Mighty Haetyphoon Animated Sticker, Frostbite Bear and Cub Animated Sticker ×2, Tegu (M), Red Panda (N), Robot (N), Dragonfly ×2, Poodle (N), Mouse (N), Ant (N), Zebra (N), Corgi ×3, Swordfish ×2 | **roblox_user_8985369403**: Pig |
-| 18:11 | **adiorxsoph**: Sloth (MFR), Sabertooth (MFR), Maine Coon (MFR) | **aaonesgf**: Strawberry Tortle |
-| 18:11 | **Furryinreallaif**: Hot Doggo (R), Angelic Mistletroll (M) | **melzinha_2472**: Cabbit |
-| 18:11 | **robloxnaomi3**: Owlbear (MFR), Flaming Fox (MFR), Spring Bunny Nose | **whameliss**: Fallow Deer (MFR), Moon Rabbit (MR) |
-| 18:11 | **luvyerh**: Owl (NFR) | **jagarelsa2007**: Giraffe (FR), Candyfloss Chick (FR), Candyfloss Chick (R), Kangaroo (FR), Ride-A-Pet Potion ×11, Fly-A-Pet Potion ×3 |
-| 18:11 | **Gamerqueen1255**: Gemstone Egg ×18 | **hellin_flames**: Tilcayo |
-| 18:11 | **DioBrando_pidr**: Lion (FR) | **LudaHaZabiv**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×6 |
-| 18:11 | **noahiix5**: Kangaroo (FR), Ram (R) | **anutik_awesome**: Ballet Swan (NFR), Ballet Swan (NR) |
-| 18:11 | **Awhqila**: Harp Seal (MR), Harp Seal (NR), Lamb (NFR), Kitty Bat (M) | **thyrrone1**: Strawberry Shortcake Bat Dragon (FR) |
-| 18:11 | **mastermvp135**: Cabbit (FR), Alpaca, 2022 Birthday Cake | **Misquin129**: Cabbit (NFR) |
-| 18:11 | **S1LVER_1ight**: Crow (NFR) | **zomb1eFqngs**: Strawberry Shortcake Bat Dragon (MFR), Harp Seal (MFR) |
-| 18:11 | **obv1crocsinn**: Rainbow Maker | **vyciygctf**: Kangaroo (MFR) |
-| 18:11 | **Nastya_367367**: Crystal Egg ×7 | **Cheeselover8295**: Dance of Hatchlings Sticker |
-| 18:11 | **Usaiaiaaqs**: Axolotl (NR) | **xB3llqka**: Ride-A-Pet Potion ×4 |
-| 18:11 | **Khadiheart**: Leopard Shark | **YourGirlie_Rachel**: Ram |
+| 18:16 | **Lucika5hun**: Toaster Hat | **SnowChannel_yt**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
+| 18:16 | **Ameera_109**: Firefly (MFR), Red Sand Dollar (MFR) | **altothirdacc**: Wood Pigeon (MFR) |
+| 18:16 | **Hhhhhddk333**: Crystal Egg ×18 | **24kk_Zayyy**: Ride-A-Pet Potion |
+| 18:16 | **xdParad1se**: Undead Jousting Horse (FR), Grim Dragon (FR), Ride-A-Pet Potion | **2000sidol**: Cow (R) |
+| 18:16 | **a4dworable**: Orchid Butterfly (NFR) | **vlvetlaced**: Honey Badger (MFR), Unicorn Horn |
+| 18:16 | **11Bysinka11**: Mochi Meow, Sea Turtle, Angelic Mistletroll, Bobageist, King Penguin, Lammergeier, Lionfish, Mrs. Whiskerpips, Ribbon Seal, Robot ×2, Snowy Mammoth, Swordfish, Tiny Whiskerpips, Water Moon Bear | **Khadiheart**: Ride-A-Pet Potion |
+| 18:16 | **keonpetholder**: Bunny Ear Tiara, Mystic Wing Crown, Gold Fairy Crown, Purple Heart Glasses | **Abii_flower**: Ride-A-Pet Potion |
+| 18:16 | **Khadiheart**: Ride-A-Pet Potion | **JustDo_It097**: Candyfloss Mega Neon Paint |
+| 18:16 | **keonpetholder**: Discosplosion, Classic Trade Stand | **ILYUKHA_200**: Ride-A-Pet Potion |
+| 18:16 | **ZapotLuckya1364**: Snowshoe Hare (M) ×12 | **florence_23111**: Ride-A-Pet Potion ×6 |
+| 18:16 | **cadybug08**: Cabbit (R), Chocolate Dutch Guinea Pig (MFR) | **al_isa122**: Siamese Cat (NFR) |
+| 18:16 | **Person_inlife3**: Aurelicorn (R), Aurelicorn, Strawberry Hatchlings | **foovva**: Fairy Bat Dragon (FR) |
+| 18:16 | **Kapybara_Serbian**: Caramelgeist (M), Reindeer Dragon ×5 | **lero4ek_i**: Ride-A-Pet Potion |
+| 18:16 | **xKILICHKAx**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×6 | **MirzaNihBosz**: Crocodile (FR) |
+| 18:16 | **Baba_klava2015**: Mrs. Whiskerpips, Mr. Whiskerpips, Ghost Dog | **Kartofelina_RU**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
