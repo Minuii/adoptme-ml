@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 10:56 UTC by the scrape workflow._
+_Updated 2027-01-01 11:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 10:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 66,945 | 2027-01-01T10:56 |
-| elve | 52 | 97,445 | 2027-01-01T10:55 |
+| amvgg | 52 | 67,114 | 2027-01-01T11:01 |
+| elve | 52 | 97,484 | 2027-01-01T11:01 |
 
-## AMVGG completed trades: 259,691 total
+## AMVGG completed trades: 259,707 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 1,553 |
+| 2027-01-01 | 1,569 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 10:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:56 | **kirxji**: Pet Handler Pro Certificate, Ezo Flying Squirrel | **apollon_adoptme**: Ezo Flying Squirrel (M) |
-| 10:56 | **soonki_0325**: Ride-A-Pet Potion ×2, Koi Carp ×2, Gingerbread Mouse, Tiny Whiskerpips | **oh_eql**: Dragonfruit Fox ×2 |
-| 10:56 | **kreker0900**: Paint Sealer ×16 | **reixylz_8**: Ride-A-Pet Potion |
-| 10:56 | **avlxdk**: Pig (FR), Frost Fury (NFR), Pig (R), Arctic Fox, Aurelicorn, Glormy Leo (FR), Angus Calf (MFR) | **Angel_darks0**: Dalmatian (FR) |
-| 10:56 | **kennybear143**: Unicorn (FR) | **Ashera115**: Ride-A-Pet Potion ×2 |
-| 10:56 | **m1ssing_dariah**: Pupcicle (N), Tarsier, Red Fox, Jumpscare | **0UwUCuteGirlUwU0**: Ride-A-Pet Potion ×2 |
-| 10:56 | **ntepiT**: Orange Butterfly (MFR), Pretty Pony (MFR), Emberlight (MFR), Golden Hamster (MFR), Snowball Pet (NR) | **user_58152**: Christmas Pudding Pup (MFR) |
-| 10:56 | **Lslsn998**: Seahorse (MR), Alley Cat, French Bulldog | **m1ssing_dariah**: Copycat (FR) |
-| 10:56 | **givingmyheart2u**: Dalmatian (FR), Arctic Reindeer (FR), Siamese Cat (R), Leopard Shark (N), Groundhog, Glacier Kitsune, Rainbow Dragon, Apple Owl (FR), Golden Albatross (FR), Arctic Dusk Dragon, Ride-A-Pet Potion, Golden Goldfish | **lockefoo**: Crow (FR) |
-| 10:51 | **moneybagsty**: Poodle (M) | **soska10104**: Electric Tide Mega Neon Paint |
-| 10:51 | **roykingoftheworld**: Rainbow Maker, 2022 Birthday Cake | **sashanneontop**: Evil Unicorn (FR) |
-| 10:51 | **rogluna**: Cabbit (R) | **KebapciHasann**: Cherry-On-Top, Rain Cloud Hat |
-| 10:51 | **ExclusiveWoo**: Fly-A-Pet Potion ×9, Red Dutch Guinea Pig (FR) ×7, Ride-A-Pet Potion | **roblox_user_4753536563**: Albino Monkey (NFR) |
-| 10:51 | **SyndromGG**: Wildfire Hawk (M), Guardian Lion (NR) | **DoctorHell0**: Aurelicorn |
-| 10:51 | **LOLEEPOPER9876**: Fly-A-Pet Potion | **Dollooo5**: Turtle Doves (MR) |
+| 11:01 | **mambysx**: Snowshoe Hare (M) | **DrizzledTxffee**: Ride-A-Pet Potion, Cat |
+| 11:01 | **sveonghyeon**: Reindeer Dragon ×18 | **Hardguez**: Chocolate Dutch Guinea Pig |
+| 11:01 | **luvliehanni**: Snowshoe Hare (M) ×2 | **DrizzledTxffee**: Fly-A-Pet Potion |
+| 11:01 | **LIAXMLV**: Red Dutch Guinea Pig | **Juliet9700**: Frostbite Cub, Blue Ringed Octopus, Cake Friend |
+| 11:01 | **Clouddust15**: Milk Choccybunny (M), Firefighter Gibbon (N) | **bekon2789**: Ride-A-Pet Potion |
+| 11:01 | **sona6839**: Kangaroo (FR), Harp Seal | **tamarkaxroblox**: Flamingo (FR) |
+| 11:01 | **XEIOyuH**: Pig (R) | **Girl_Kandys**: Ride-A-Pet Potion, Caterpillar (R) |
+| 11:01 | **TheRealXTentacionXX**: Bat Dragon (FR), Elephant (NFR), Turtle (NFR), Jousting Horse (N) | **Ethtown123**: Arctic Reindeer (MFR), Phantom Dragon (MFR), Shadow Dragon (FR), Ride-A-Pet Potion ×2 |
+| 11:01 | **flwuent**: Frost Dragon (NFR) | **Lda280**: Pelican (MFR), Ice Cream Hermit Crab (MFR), Aurora Fox (NFR) |
+| 11:01 | **ZapotLuckya1364**: Snowshoe Hare (M) ×9 | **TrxstedAinhoken**: Ride-A-Pet Potion ×5 |
+| 11:01 | **archi_chozza**: Tasmanian Devil (M), Ride-A-Pet Potion ×2 | **BlueMoon0verBrooklyn**: Pupcake (MFR) |
+| 11:01 | **milka_cherryy**: Spring Bunny Hood | **DodgyProkureur**: Fly-A-Pet Potion ×2 |
+| 11:01 | **zxl0106**: Ride-A-Pet Potion | **llioed30**: Snowshoe Hare (M) |
+| 11:01 | **CloudAMs**: Reindeer Dragon ×18 | **haylie90kmkh**: Ride-A-Pet Potion |
+| 11:01 | **BXNNIELoVE**: Unicorn Horn, Aurelicorn (R), Kelp Hunter (M) | **Lil1chka1**: Catte (MFR), Chocolate Dutch Guinea Pig (M) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
