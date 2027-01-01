@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 00:01 UTC by the scrape workflow._
+_Updated 2027-01-01 00:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 00:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 45,966 | 2027-01-01T00:01 |
-| elve | 52 | 66,445 | 2027-01-01T00:01 |
+| amvgg | 52 | 46,349 | 2027-01-01T00:11 |
+| elve | 52 | 67,190 | 2027-01-01T00:10 |
 
-## AMVGG completed trades: 258,163 total
+## AMVGG completed trades: 258,177 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 25 |
+| 2027-01-01 | 39 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 00:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:11 | **TheRataYTQueso2**: Pomeranian (MR) | **wuwsweet**: Fly-A-Pet Potion |
+| 00:11 | **AMOANICOLE78**: Happy Clam (NR), Pig (R) | **AL1C3W0RLDD**: Cherry-On-Top |
+| 00:11 | **auntiexleah**: Crocodile (MFR) | **mor_2346**: Lion Cub (MFR) |
+| 00:11 | **Luibe_lla**: Strawberry Hatchlings (MFR), Ride-A-Pet Potion, Fly-A-Pet Potion | **KARXMMHERE**: African Wild Dog (FR) |
+| 00:11 | **laura2miru**: Alpaca (R), Ride-A-Pet Potion, Clementine Owl, Skunk, Waffle Wyrm, Praying Mantis, Bee, Chilling Spider, Diamond Unicorn, Ladybug, King Penguin, Gingerbread Reindeer | **Nastikstanos_2018**: Majestic Pony (MFR) |
+| 00:11 | **Bane5OShad0wh182565**: Squid ×2 | **ANGELC20695**: Watermelon Backpack |
+| 00:11 | **Kathleen_Zero1094**: Ride-A-Pet Potion | **Why_mebro706**: Tiny Whiskerpips ×9 |
+| 00:11 | **dioopiooo**: Aurelicorn ×3 | **AgePotFarm128**: Jekyll Hydra (FR) |
+| 00:11 | **wragom_fikk**: Alpaca, Chocolate Chip Bat Dragon (FR), Cow, Mermicorn (FR), Turtle (NFR), Kangaroo (FR) ×2, Cabbit (R), Shark Puppy | **meisluvadoptme**: Frost Dragon (FR) |
+| 00:11 | **Clary810**: Lebkuchilla (N) ×2 | **Alissa_lovely90**: Aurelicorn |
+| 00:11 | **456mo_1009**: Reindeer Dragon ×12 | **noelleroan234**: Unicorn |
+| 00:11 | **horusbo111**: Kangaroo (FR) | **m2gG8**: Pig (FR), Strawberry Hatchlings |
+| 00:11 | **VIIIYXZ**: Hyena (MFR), Moose Calf | **AltForGgg1**: Happy Clam (MFR) |
+| 00:11 | **Hxunted_lv**: Goose (R), Alpaca (R), Border Collie (R), Grave Owl | **laurina_laura**: Cryptid (FR) |
 | 00:01 | **dannysniche**: Undead Jousting Horse (MFR) | **12kyanni12k**: Hedgehog (FR), Sugar Glider (FR), Peppermint Penguin (FR), Peppermint Penguin, Mermicorn (R), Crocodile, African Wild Dog (FR), Kangaroo (FR), Munchkin Cat (FR) |
-| 00:01 | **TheDuckKing355**: Ezo Flying Squirrel (N) | **hi_raque1**: Ezo Flying Squirrel ×5 |
-| 00:01 | **Dianatorgoo**: Pet Handler Pro Certificate, Ride-A-Pet Potion | **BEBL0**: Silly Duck, Drake |
-| 00:01 | **veiixzlj**: Bunny Swirl (MFR), Tasmanian Devil (MFR) | **Amvggacc0**: German Shepherd (MFR) |
-| 00:01 | **Swan_Couture**: Llama (NFR), Fly-A-Pet Potion | **zwxkittys**: Amami Rabbit (MFR) |
-| 00:01 | **PixiePawsTrade**: Snowy Fox ×5 | **Chispas_x52**: Ride-A-Pet Potion |
-| 00:01 | **JXC_duhOriginal**: Thunderfisher (N), Tree Frog (N), Milk Choccybunny (N) ×2, Reindeer Dragon (N), Snowy Bear (N) | **zoeowj**: Ride-A-Pet Potion |
-| 00:01 | **TheRataYTQueso2**: Frankenfeline (M) | **Chispas_x52**: Ride-A-Pet Potion |
-| 00:01 | **roblox_user_1854788673**: Giraffe | **Termovalorizzatore45**: Giraffe (FR) |
-| 00:01 | **interest1nq**: Peacock (NFR), Winged Horse (NFR), Tree Kangaroo (NFR), Ermine (MFR), Pomeranian (M), Ocelot (M), Clumpty (M), Purrowl | **gxll_yyx**: Kangaroo (FR) |
-| 00:01 | **mikanans**: Ride-A-Pet Potion ×15 | **Pxstell_Starz**: Munchkin Cat |
-| 00:01 | **lujustIu**: Unicorn (FR), Unicorn Ducky (N) | **rxsqzs**: Dragonfruit Fox (R) |
-| 00:01 | **dannysniche**: Siamese Cat (MFR), Polar Bear | **Vampxx2449**: Balloon Unicorn (FR), Toaster Hat |
-| 00:01 | **iisunflower_sunyy**: Retired Egg ×18 | **Meke_LonelyPerson**: Reindeer Dragon ×3 |
-| 00:01 | **puppypaws_Arthur**: Hooray Pink Mega Neon Paint | **sarahunicornio6**: Rose Quartz Glow Mega Neon Paint, Puptune |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
