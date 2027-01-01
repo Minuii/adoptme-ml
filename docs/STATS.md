@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2027-01-01 19:11 UTC by the scrape workflow._
+_Updated 2027-01-01 19:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 79 | 2026-11-11T1036Z | 2026-12-31T2316Z |
-| amvgg | 204 | 2026-11-11T1036Z | 2027-01-01T1616Z |
+| amvgg | 205 | 2026-11-11T1036Z | 2027-01-01T1916Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 83,255 | 2027-01-01T19:11 |
-| elve | 52 | 121,656 | 2027-01-01T19:11 |
+| amvgg | 52 | 83,441 | 2027-01-01T19:15 |
+| elve | 52 | 121,669 | 2027-01-01T19:16 |
 
-## AMVGG completed trades: 261,703 total
+## AMVGG completed trades: 261,708 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 3,565 |
+| 2027-01-01 | 3,570 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,11 @@ _Updated 2027-01-01 19:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 19:15 | **HotdogTzzy**: Crow (NFR), Strawberry Tortle (R) ×2, Halloween White Ghost Dragon (FR), Harp Seal (NR), Zombie Buffalo (R), Ice Golem (FR), Stray Cat Dragon (MR), Temple Friend (MR), Shadow Dragon Ducky (FR), Highland Cow (R), Chihuahua (NR), Snowball Pug (NR) | **Tal_Kazman**: Giraffe (FR) |
+| 19:15 | **His4lif3xx**: Ride-A-Pet Potion | **Good_plane13**: Holly Moth (M) |
+| 19:15 | **wwexank**: Candicorn (FR), Amami Rabbit (N), Wolf (N), Fly-A-Pet Potion, Ride-A-Pet Potion | **sasada929**: Turtle (FR) |
+| 19:15 | **L3XXIIQN**: Ride-A-Pet Potion, Crystal Egg ×2 | **Santan0chka**: Chocolate Dutch Guinea Pig |
+| 19:15 | **Lai5iveee**: Fly-A-Pet Potion | **overcals**: Reindeer Dragon (M) |
 | 19:11 | **CookieCorn90991**: Snowshoe Hare (N), Nurse Shark (M), Gemstone Egg, Ranger Beaver | **Stopan820**: Snowshoe Hare (M) |
 | 19:11 | **kristiewkk**: Ride-A-Pet Potion ×4, Fly-A-Pet Potion | **Jajaujigo**: Shrew (FR) |
 | 19:11 | **PARAZITKA14888**: Unicorn (NR) | **zzsegundozz**: Ride-A-Pet Potion ×5 |
@@ -49,11 +54,6 @@ _Updated 2027-01-01 19:11 UTC by the scrape workflow._
 | 19:11 | **3nvymp3**: Strawberry Tortle, Candicorn (NFR), Matcha Cat (NFR), Ice Cream Cone Hat, Goth Shoes, Spring Bunny Hood, Spring Bunny Feet, Ride-A-Pet Potion ×2 | **Ilyastyconne**: Cryptid (FR) |
 | 19:11 | **themodle36**: Aurelicorn | **shinukazum2**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2 |
 | 19:11 | **SantaniyxRBLX**: Pet Handler Pro Certificate ×2, Burger Bun Hat | **L1ndoB1ndo**: Angus Calf (M), Badger (N), Ehecatl (N), Fire Foal (N), Frozen Penguin (N), Gingerbread Mouse (N), Grave Owl (N) |
-| 19:11 | **xxxarix20**: Angel Wings | **theking_56yt**: Peppermint Penguin (FR) |
-| 19:11 | **Fracti0us**: Reindeer Dragon ×18 | **fitt04_08**: Fly-A-Pet Potion |
-| 19:11 | **Adoptmestocks3000**: Ice Cream Hermit Crab (NR) | **instaasaeva**: Ride-A-Pet Potion ×8 |
-| 19:11 | **ulyna_mo14**: Jacobin Pigeon (M), Shadow Dragon Ducky (N), Purrowl | **Tyyyyy_tyy1**: Fly-A-Pet Potion |
-| 19:11 | **YORITCI0**: Mrs. Whiskerpips (M) | **outis1991**: Haetyphoon |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
