@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 16:41 UTC by the scrape workflow._
+_Updated 2027-01-01 16:47 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 16:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 78,051 | 2027-01-01T16:41 |
-| elve | 52 | 114,232 | 2027-01-01T16:40 |
+| amvgg | 52 | 78,232 | 2027-01-01T16:46 |
+| elve | 52 | 114,286 | 2027-01-01T16:47 |
 
-## AMVGG completed trades: 260,909 total
+## AMVGG completed trades: 260,950 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 2,771 |
+| 2027-01-01 | 2,812 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 16:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:41 | **HectorAburrudo**: Drake (MFR), Ride-A-Pet Potion ×3, Butter Knife, Classic Trade Stand | **Randomiix_3**: Shark (MFR) |
-| 16:41 | **mightnow_0**: Violet Friend (M), Purrowl, Three Blind Mice, Huntsman Robin | **Stopan820**: Ride-A-Pet Potion |
-| 16:41 | **mysja8891**: Ride-A-Pet Potion ×2 | **milanamilka262**: Candy Hare (R) |
-| 16:41 | **Plopy1_0**: Orchid Butterfly (FR) ×2, Turtle (FR) | **LtdGamingYT**: Giant Panda (FR) |
-| 16:41 | **yanchik0067**: Goose (R) | **OXQBR**: Strawberry Shortcake Bat Dragon (FR) |
-| 16:41 | **crybabydoIl**: Ride-A-Pet Potion ×5 | **MirzaNihBosz**: Red Dutch Guinea Pig, Fly-A-Pet Potion |
-| 16:41 | **vishenka4000**: Ride-A-Pet Potion ×8 | **Lin2a25**: Fallow Deer (R) |
-| 16:41 | **Road_ToLeg**: Jester Dragon (NFR), Ride-A-Pet Potion ×2 | **sofa_233408**: Elephant (R) |
-| 16:41 | **zliweilil**: Pet Handler Pro Certificate ×3, Fly-A-Pet Potion ×4, Ride-A-Pet Potion | **yurinew2208**: Pig (FR) |
-| 16:41 | **Dark_angeliqop**: Giant Panda | **Helenao6edn**: Arctic Reindeer (FR), Munchkin Cat (NR), Werewolf (R), Cerberus (FR), Strawberry Hatchlings, Bakeneko (MR), Arctic Dusk Dragon, 2022 Birthday Party Hat, 2022 Birthday Party Horn, 2022 Birthday Confetti Cannon |
-| 16:31 | **ii_q0wtn**: Crystal Egg ×17, Halloween 2024 Sticker Pack | **oh_eql**: Ride-A-Pet Potion |
-| 16:31 | **Computerdude127**: Glormy Crab (M) | **Luna_Loud096**: Haetyphoon |
-| 16:31 | **GavinK908**: Ride-A-Pet Potion | **ZaneCrew12**: Snowy Cookie (N) ×3 |
-| 16:31 | **Add_CL0VR0**: Balloon Unicorn (FR), Fly-A-Pet Potion ×3 | **V1RTU3LL0**: Goose (R) ×2, Cabbit, Cow (FR) |
-| 16:31 | **carlotta_2317**: Winter Fawn (MFR) | **TheTrollerEvie_xx**: Owlbear |
+| 16:46 | **smetanik_77**: Sunglider (MFR) | **Pugfan947**: Fly-A-Pet Potion ×4 |
+| 16:46 | **Dohllylx**: Strawberry Shortcake Bat Dragon, Caterpillar | **hunterwarrior378**: Mini Pig (FR) |
+| 16:46 | **exlopal**: Cryptid (NFR), Mini Pig (NFR), Siamese Cat (NFR), Alpaca, French Bulldog (MFR), Unicorn Horn ×2, Haetae (FR) ×3 | **AhHU0**: Cryptid (MFR) |
+| 16:46 | **fandellazoosquad19**: Black Macaque (MFR) | **PEPSI4K0LA**: Koala (MFR) |
+| 16:46 | **TheBaconSup2**: Corgi (N), Orca (N), Purrowl (N), Black-Footed Ferret (N) | **His4lif3xx**: Ride-A-Pet Potion |
+| 16:46 | **fifififibab**: Strawberry Hatchlings (R), Jester Dragon ×2 | **Fxnggx2**: Crocodile (FR) |
+| 16:46 | **krytoutwix**: Patterns Egg, Stars Egg, Taco, Strawberry Shortcake | **Yourfavourited1mond**: Ride-A-Pet Potion |
+| 16:46 | **ii_q0wtn**: Rubber Ducky (M), Hooray, Ground Sloth, Rubber Ducky, Dugong, Clockwork Mouse, Bandicoot, Tree Frog, Stegosaurus, Snorgle, Pink Dog, Blue Cat, Kirin, Throwback Egg, Basic Egg | **JenAYshin_podpischik**: Ride-A-Pet Potion |
+| 16:46 | **Khadiheart**: Snowshoe Hare (M) | **SMARTDENZEL**: Ride-A-Pet Potion |
+| 16:46 | **ZapotLuckya1364**: Snowshoe Hare (M) ×18 | **Stopan820**: Ride-A-Pet Potion ×9 |
+| 16:46 | **V4mp_1respitt**: Crystal Egg ×15, Ride-A-Pet Potion | **Fast_Doggy**: Fly-A-Pet Potion |
+| 16:46 | **bearythesnaiI**: Alpaca (N), Ride-A-Pet Potion | **idontknowman981**: Alpaca (NFR) |
+| 16:46 | **ggggxddddnh**: Orchid Butterfly (MFR), Peppermint Penguin ×2, Tortoiseshell Guinea Pig (R) | **leentimoz**: Bat Dragon (FR), Parrot |
+| 16:46 | **foggyrainywaterfall**: Aurelicorn (NFR), Strawberry Tortle (FR) | **ArcheryProSJ**: Arctic Reindeer (FR) |
+| 16:46 | **luvyerh**: Candicorn (R), Ride-A-Pet Potion | **wjsjdgbdjdjf**: Candicorn (FR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
