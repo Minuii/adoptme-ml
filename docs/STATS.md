@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 12:56 UTC by the scrape workflow._
+_Updated 2027-01-01 13:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 12:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 70,740 | 2027-01-01T12:56 |
-| elve | 52 | 102,952 | 2027-01-01T12:55 |
+| amvgg | 52 | 70,900 | 2027-01-01T13:01 |
+| elve | 52 | 103,033 | 2027-01-01T13:01 |
 
-## AMVGG completed trades: 260,083 total
+## AMVGG completed trades: 260,087 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 1,945 |
+| 2027-01-01 | 1,949 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,10 @@ _Updated 2027-01-01 12:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:01 | **mysja8891**: Reindeer Dragon ×12 | **Lovemclaren**: Ride-A-Pet Potion |
+| 13:01 | **ARLEKIN4Ok1**: Retired Egg ×7 | **caxarok_ponosik52**: Ezo Flying Squirrel ×2 |
+| 13:01 | **kaisithefirist**: Candicorn (FR), Bush Elephant, Kangaroo (R) ×2, Fairy Bat Dragon (FR), Groundhog (FR), Bready Necklace | **sss0und**: Cryptid (FR) |
+| 13:01 | **k4azt**: Latte Kitsune (R) | **zma_idk**: Fly-A-Pet Potion ×2 |
 | 12:56 | **sunny_kate8**: Hooray ×5 | **Cookiemonster56186**: Ride-A-Pet Potion |
 | 12:56 | **muniradypa**: Snowshoe Hare (M) ×2 | **Shizuko_Kat**: Ride-A-Pet Potion, Fairytale Egg |
 | 12:56 | **muniradypa**: Chocolate Dutch Guinea Pig (FR) | **L3XXIIQN**: Ride-A-Pet Potion ×2 |
@@ -50,10 +54,6 @@ _Updated 2027-01-01 12:56 UTC by the scrape workflow._
 | 12:56 | **cinnnaabun**: Boohoo (M) ×4 | **hxcrtw1**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
 | 12:56 | **luvliehanni**: Snowshoe Hare (M) ×2 | **hxcrtw1**: Fly-A-Pet Potion |
 | 12:56 | **milka2137396**: Toaster Hat, Ice Cream Cone Hat | **genirli**: Rain Cloud Hat |
-| 12:56 | **SyndromGG**: Unicorn (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×4 | **00099hh1**: Candicorn (FR) |
-| 12:56 | **Kvvaczucha**: Giraffe (FR), Hare (MR), Jester Dragon (N), Jester Dragon | **TheRealXTentacionXX**: Frost Dragon (NFR) |
-| 12:56 | **stevenie8795**: Reindeer Dragon (NFR), Reindeer Dragon ×6 | **Meskinas360**: Fly-A-Pet Potion |
-| 12:56 | **00099hh1**: Crocodile (R) | **Jolla9999**: Unicorn (MFR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
