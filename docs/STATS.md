@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 16:01 UTC by the scrape workflow._
+_Updated 2027-01-01 16:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 16:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 76,681 | 2027-01-01T16:01 |
-| elve | 52 | 112,132 | 2027-01-01T16:01 |
+| amvgg | 52 | 77,015 | 2027-01-01T16:11 |
+| elve | 52 | 112,837 | 2027-01-01T16:10 |
 
-## AMVGG completed trades: 260,755 total
+## AMVGG completed trades: 260,792 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 2,617 |
+| 2027-01-01 | 2,654 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 16:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:56 | **xJI_CHx**: Crow (FR), Pig (FR), Turtle (R), Fly-A-Pet Potion ×6, Binturong, Quokka (R) | **Xnixht**: Owl (FR) |
-| 15:56 | **1234567890ami02**: Fallow Deer (F), Toy Poodle (M), Aestus | **manucraftyt01tina**: Shark Puppy (R) |
-| 15:56 | **sweetsiiberriiee**: Ride-A-Pet Potion | **Po_1ka**: Pom Pom Lemming (M) |
-| 15:56 | **yhunannpogi_123**: Hooray ×18 | **Po_1ka**: Ride-A-Pet Potion, Fly-A-Pet Potion |
-| 15:56 | **juan66670**: African Wild Dog (FR) | **Siren_AriaBlaze**: Peppermint Penguin (R) ×3, Peppermint Penguin, Snow Monkey (N) |
-| 15:56 | **ratatyu345gg**: Fly-A-Pet Potion ×7, Turtle (R), Ride-A-Pet Potion | **UnicornGamer5381**: Cow (FR) |
-| 15:56 | **PhoenixEpic85**: Reindeer Dragon ×12 | **His4lif3xx**: Ride-A-Pet Potion |
-| 15:56 | **tasty_thao**: Aurelicorn (NFR), Harp Seal (MFR), Fly-A-Pet Potion, Ride-A-Pet Potion, Flash Weasel | **makynlee_125**: Peppermint Penguin (FR) ×2 |
-| 15:56 | **Fel1xx_qi**: Giant Panda (FR) ×3, Owlbear (FR) | **Tal_Kazman**: Frost Dragon (NFR) |
-| 15:56 | **9fr4356**: Frost Dragon (MFR), Shadow Dragon (FR), Owl (FR) ×2, Owl, Turtle (FR) ×2, Turtle (R), Undead Jousting Horse, Albino Monkey, Turkey (NFR) | **xxx0roger_federerxxx**: Shadow Dragon (MFR) |
-| 15:56 | **24xJoys**: Frostbite Cub (M) | **strawberry_cute2347**: Sprout Snail (M) |
-| 15:56 | **samir123445457**: Evil Unicorn (FR), Rose Dragon, Ride-A-Pet Potion ×2 | **4xjadon**: Turtle (FR), Candicorn, Albino Monkey (FR), Shark Puppy (R), Pig (FR), Arctic Fox (FR), Strawberry Hatchlings |
-| 15:56 | **Tal_Kazman**: African Wild Dog (MFR), Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **Evannibal**: Owl (MFR), Balloon Unicorn (FR) |
-| 15:56 | **cxar_25**: Muskrat (M), Bee (N), Ghost (N), Bandicoot (N), Amber Butterfly (N), Ocelot (N), Beaver (N) | **TenchiKriss**: Fly-A-Pet Potion |
-| 15:56 | **dloxasteq2**: Ring-Tailed Lemur (MFR), Wood Pigeon (MFR), Ice Golem (MFR), Dragonfruit Fox (MFR), Mini Schnauzer (MFR), Cabbit (NFR), Cabbit (NR) ×2, Sea Slug (NR) | **Markopolisen9**: Shadow Dragon (FR) |
+| 16:11 | **brainrotrizzfr**: Dalmatian (FR) | **Yum_11p**: Alpaca (FR), Candicorn (FR) |
+| 16:11 | **SPovitzki**: Fly-A-Pet Potion, Crystal Egg ×2 | **AMELIA999111666**: Ride-A-Pet Potion ×2 |
+| 16:06 | **FrilzaLilza**: Munchkin Cat (MFR), Arctic Hare (N), Hare | **Bluetikto_k**: Haetae (FR) |
+| 16:06 | **Xiarra_lovieesss**: Snowy Bear (M) | **GrigaSoldado**: Pupcake |
+| 16:06 | **Dimash_bash**: Ride-A-Pet Potion | **thisisanalthihi**: Amami Rabbit, Musk Ox |
+| 16:06 | **Zaynah1233345**: Ride-A-Pet Potion | **theyfw1mmy**: Galaxy Explorer Helmet, Unfortunate Eyelashes, Love Letter |
+| 16:06 | **luvyerh**: Alley Cat (N), Ride-A-Pet Potion, Ezo Flying Squirrel (N) | **ava12345uu**: Alley Cat (NFR) |
+| 16:06 | **ksjdjsky**: Siamese Cat (FR), Pink Cat (R), Ride-A-Pet Potion | **Alina_0oa**: Cow (FR) |
+| 16:06 | **atracttion**: Goose (MFR), Peppermint Penguin (MFR), Alpaca (MFR), Glacier Kitsune (MFR), Latte Kitsune (MFR), Spring Bunny Hood | **ALESSIA_M1**: Haetae (MFR) |
+| 16:06 | **yhunannpogi_123**: Snowy Cookie ×18 | **ireallylove_food6**: Fly-A-Pet Potion |
+| 16:06 | **27xbl2**: Ride-A-Pet Potion | **Omsugra**: Crystal Egg ×18 |
+| 16:06 | **MilenaTVshow**: Arctic Fox (FR) ×2, Pig (N), Ride-A-Pet Potion ×2 | **SCP096OMAGAD**: Goose (FR) |
+| 16:06 | **KIRSIKOOK2**: Arctic Fox | **sxaeqdw**: Fallow Deer, Alley Cat (R), Rose Quartz Glow Mega Neon Paint |
+| 16:06 | **harpsforyou**: Admin Abuse Egg ×2, Cracked Egg | **grijfe8r**: Rubber Ducky ×8 |
+| 16:06 | **fifi_kikie**: Jester Dragon | **manucraftyt01tina**: Fly-A-Pet Potion ×2 |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
