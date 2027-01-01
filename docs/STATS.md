@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 19:26 UTC by the scrape workflow._
+_Updated 2027-01-01 19:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 19:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 83,792 | 2027-01-01T19:25 |
-| elve | 52 | 122,419 | 2027-01-01T19:25 |
+| amvgg | 52 | 83,958 | 2027-01-01T19:31 |
+| elve | 52 | 122,500 | 2027-01-01T19:31 |
 
-## AMVGG completed trades: 261,737 total
+## AMVGG completed trades: 261,799 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 3,599 |
+| 2027-01-01 | 3,661 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 19:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:25 | **Hbnjjhggtf**: Crow (MFR), Giraffe (FR) | **mxccrvxr**: Owl (MFR) |
-| 19:25 | **arinswinx**: Ride-A-Pet Potion ×5, Micro Car, RGB Monster Truck | **Melia_2acc**: Zombie Buffalo (FR) |
-| 19:25 | **VINIZ2512**: Dalmatian (FR), Pig (FR), Christmas Pudding Pup (NFR) | **Adoerst**: Mermicorn (NFR) |
-| 19:25 | **VINIZ2512**: Sugar Glider (NFR) | **LE3PUP**: Munchkin Cat (MFR) |
-| 19:25 | **sugardollzs**: Lebkuchilla, Crystal Egg ×7 | **carlinhos_CH**: German Shepherd |
-| 19:25 | **Irek3008**: Ride-A-Pet Potion | **sugardollzs**: Crystal Egg ×18 |
-| 19:25 | **cjut1i**: Cabbit (FR), Shark Puppy (FR) | **gt86yiu57tud5uw4ufy**: Arctic Reindeer (FR), Fly-A-Pet Potion ×2 |
-| 19:25 | **KoreanGirlCuteTrade**: Chocolate Dutch Guinea Pig, Reindeer Dragon (M) | **waruKosh**: Fly-A-Pet Potion ×2 |
-| 19:25 | **RamenNoodles8283**: Peppermint Penguin (MFR), Siamese Cat | **yun4xss**: Frost Dragon (FR) |
-| 19:25 | **eliise1012**: Arctic Reindeer (FR), Arctic Fox (R), Dire Wolf (M) | **Notfriend2024**: Dalmatian (FR) |
-| 19:25 | **Vanil1anyan**: Mini Pig (FR), Pig (R), Pink Heart Glasses | **g_mamiqwert**: Cabbit (R), Tiny Wings, Shark Puppy |
-| 19:25 | **krytoutwix**: Crystal Egg ×18 | **yearnforme456**: Ride-A-Pet Potion |
-| 19:25 | **Stefanie_est**: Chocolate Chip Bat Dragon (FR), Pet Handler Pro Certificate | **roblox_user_2933692445**: Cabbit (FR) |
-| 19:25 | **snkkis**: Evil Unicorn, Goose (R), Cabbit, Kangaroo (FR), Elephant (R), Munchkin Cat, Arctic Fox (FR), Arctic Fox (R) ×3, Arctic Fox | **Notmain_accountfrr**: Frost Dragon (FR) |
-| 19:25 | **amvggalt1**: Harp Seal (MR) | **Puffin_cxxs**: Ram (MFR) |
+| 19:31 | **soonki_0325**: Fly-A-Pet Potion, Ride-A-Pet Potion, Hooray | **iam_moon12**: Great Pyrenees (NR) |
+| 19:31 | **cutiiepwup**: Strawberry Shortcake Bat Dragon (NFR), Pink Cat (R) | **artennt**: Goose (FR), Dalmatian (FR) |
+| 19:31 | **X_xMigExX**: Candicorn (R), Ride-A-Pet Potion | **xaoichaanx**: Flamingo (R) |
+| 19:31 | **D3VV0NN**: River Otter (M), Chocolate Dutch Guinea Pig | **0MGMAGG1E**: Pet Handler Pro Certificate |
+| 19:31 | **2000sidol**: Undead Jousting Horse (FR) | **kakalala12345667880**: Jekyll Hydra |
+| 19:31 | **caandynecklaces**: Cloud Car, Frost Dragon (FR) | **qlltm**: Ram (MFR), Dango Penguins (MFR), Halo, 2022 Birthday Party Hat, 2022 Birthday Cake, 2022 Birthday Party Horn, Toaster Hat ×2, Rainbow Maker, Pig (NFR) ×2, Pig (NR), Fly-A-Pet Potion |
+| 19:31 | **Gabi_armyeblink**: Ride-A-Pet Potion | **chlebek_bebek23**: Pink Cat Ear Headphones |
+| 19:31 | **Padoudoudou**: Shadow Dragon Ducky (FR), Ride-A-Pet Potion | **Miss_lol636**: Unicorn (FR) |
+| 19:31 | **dream_smp001**: Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion ×5 | **kristiewkk**: Turtle (NFR) |
+| 19:31 | **kawaii_cake143**: Reindeer Dragon ×18 | **AshNeedsTheHolyWater**: Fly-A-Pet Potion |
+| 19:31 | **helloworldimurqueen**: Muskrat ×2, Dog, Mahi Mahi ×2, Sneak Weasel, Pangolin | **stxrm_on**: Paint Sealer |
+| 19:31 | **tornresentment**: Biodome Home | **arronmamark**: Panda Pal, Cat Plush |
+| 19:31 | **L0rD1306**: Unicorn (NR), Unicorn (N) | **Eva994494**: Aurelicorn (FR) |
+| 19:31 | **alvarconXD**: Candicorn ×9 | **Apocosi10268**: Parrot (FR) |
+| 19:31 | **KyliJen**: Chocolate Chip Bat Dragon (FR), Hot Doggo (FR), Lebkuchilla (M) | **l286s**: Haetae (FR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
