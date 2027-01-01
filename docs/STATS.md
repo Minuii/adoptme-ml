@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 03:46 UTC by the scrape workflow._
+_Updated 2027-01-01 03:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 03:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 53,580 | 2027-01-01T03:45 |
-| elve | 52 | 77,099 | 2027-01-01T03:46 |
+| amvgg | 52 | 53,945 | 2027-01-01T03:56 |
+| elve | 52 | 77,757 | 2027-01-01T03:55 |
 
-## AMVGG completed trades: 258,719 total
+## AMVGG completed trades: 258,744 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 581 |
+| 2027-01-01 | 606 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 03:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:45 | **ll5AZ**: Milk Choccybunny ×16 | **archi_chozza**: Chihuahua |
-| 03:45 | **L_person21**: Frost Phoenix (MFR), Puffin (M), Fly-A-Pet Potion, Ride-A-Pet Potion | **ALESSIA_M1**: Undead Jousting Horse (NFR) |
-| 03:45 | **Vipeezzfr**: Border Collie (NFR), Munchkin Cat, Goose, Ride-A-Pet Potion | **kitkat08496**: Evil Unicorn (FR) |
-| 03:45 | **ALESSIA_M1**: Crow (MFR), Evil Unicorn (FR), Silverback Gorilla (MFR), Chocolate Dutch Guinea Pig (M), Swan (NFR) | **Paletazow**: Haetae (MFR) |
-| 03:45 | **Fiixrexio**: Amami Rabbit (M), Chihuahua (N) | **Safina0826**: Aurelicorn (FR) |
-| 03:45 | **bytsaremyfavourute**: Giant Anteater (MFR), Groundhog (MFR), Brown Bear (MFR), Pancake Stack, Ride-A-Pet Potion | **Cinzsins**: Flamingo (MFR), Golden Chow-Chow (MFR) |
-| 03:45 | **nnoixz**: Pain au Chat ×6 | **DuhhSaraa**: Ride-A-Pet Potion |
-| 03:45 | **zzombigrI**: Strawberry Shortcake Bat Dragon (FR), Cow (FR), Aurelicorn ×2, Brown Bear (R) ×2 | **CloudyFalconpro4**: Goose (NFR) |
-| 03:45 | **Jesse129204**: Matcha Cat | **iilcna**:  |
-| 03:45 | **cypherian2**: Ride-A-Pet Potion ×2 | **RobloxModerador11**: Snowy Fox ×14 |
-| 03:45 | **daniel_plays2122011**: Tilcayo, Ranger Beaver, Count Slothula | **kate_467xd**: Strawberry Hatchlings |
-| 03:45 | **Fiona0_0t**: Dango Penguins | **Alycialolpop1**: Ride-A-Pet Potion |
-| 03:45 | **Getrichinfakeadm**: Nessie (NFR), Kangaroo (FR), Border Collie (R) | **raideneitsa**: Jousting Horse (MFR) |
-| 03:45 | **Skeedygoressalt**: Bat Dragon (NFR), Cow (R) ×2, Crocodile (R) | **kaylamicmi**: Shadow Dragon (NFR), Bat Dragon |
-| 03:45 | **killerman_xd1**: Reindeer Dragon ×15, Cat | **Vanillacxppuccino**: Ride-A-Pet Potion |
+| 03:56 | **SeanThePrawn99**: Unicorn Backpack | **PixiePawsTrade**: Ride-A-Pet Potion ×4 |
+| 03:56 | **pranavsen**: Pilot Gull (M), Classic Teapot (N), Fly-A-Pet Potion ×3 | **0n1yAlaina**: Ride-A-Pet Potion ×6 |
+| 03:56 | **GIANLUEL**: Cryptid (FR), Ride-A-Pet Potion, Lebkuchilla, Ghost Bunny (R) | **kacang0106**: Arctic Reindeer (FR) ×2 |
+| 03:56 | **5nudkr1m**: Quokka (R) | **mewmew_mew12**: Ride-A-Pet Potion |
+| 03:56 | **itsByte_hunter73**: S'mores Raccoon (NR), Ride-A-Pet Potion, Count Slothula | **LIAXMLV**: Chocolate Dutch Guinea Pig (N) |
+| 03:56 | **ellah_foxy**: Fairy Bat Dragon, Ride-A-Pet Potion | **Leolilyheng**: Harp Seal (MR) |
+| 03:56 | **carolzinhac2009**: Spring Bunny Feet | **Chignug17**: Ride-A-Pet Potion |
+| 03:56 | **carolzinhac2009**: Pig (R), Candy Flare Mega Neon Paint | **vasya_mochnaya25**: Ride-A-Pet Potion ×9 |
+| 03:56 | **carolzinhac2009**: Velocirooster | **FcNikita24**: Ride-A-Pet Potion ×4 |
+| 03:56 | **1crackedurs0n**: Chihuahua (N), Snowy Bear (N), Snowy Walrus (N) | **Mimikoko751**: Ram |
+| 03:56 | **rayxsafan**: Fallow Deer (R) | **0n1yAlaina**: Swan (NFR) |
+| 03:56 | **KnifeonKeys**: Mini Pig (R) | **Meown_ii**: Giraffe Backpack |
+| 03:56 | **raymundotg7132**: Dragonfruit Fox, Dango Penguins, Leopard Cat (N) | **benju_16**: Spring Bunny Hood |
+| 03:56 | **Cinzsins**: Shadow Dragon (NFR), Rainbow Maker | **roykingoftheworld**: Haetae (MFR) |
+| 03:51 | **luxury_damhils**: Unicorn Horn, 2022 Birthday Cake, Spring Bunny Hood, Snowshoe Hare (M) | **Fridaynight80877**: Jousting Horse (MFR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
