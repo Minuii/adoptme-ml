@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 20:16 UTC by the scrape workflow._
+_Updated 2027-01-01 20:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 20:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 85,562 | 2027-01-01T20:16 |
-| elve | 52 | 124,808 | 2027-01-01T20:16 |
+| amvgg | 52 | 85,920 | 2027-01-01T20:26 |
+| elve | 52 | 125,492 | 2027-01-01T20:25 |
 
-## AMVGG completed trades: 262,058 total
+## AMVGG completed trades: 262,082 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 3,920 |
+| 2027-01-01 | 3,944 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 20:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:16 | **ZaneCrew12**: Snowy Cookie (N) ×15 | **xRayTheRavenx**: Ride-A-Pet Potion ×5 |
-| 20:16 | **ENNARD_010203**: Lion Cub (R), Ride-A-Pet Potion ×2 | **piercedprincesz**: Strawberry Hatchlings |
-| 20:16 | **MrJiJi1987**: Snowy Bear (N), Gemstone Egg ×2 | **RamenNoodles8283**: Ride-A-Pet Potion |
-| 20:16 | **ki_ra201345**: Mrs. Whiskerpips (N), Dilophosaurus (R), Glyptodon Ducky (N), Ocelot (N), Snowy Walrus (N), Orangutan (N) | **qezewr**: Ride-A-Pet Potion |
-| 20:16 | **OJC_Star45**: Ride-A-Pet Potion ×13 | **bloodymedsss**: Fly-A-Pet Potion ×7 |
-| 20:16 | **xDevStryx**: Strawberry Shortcake Bat Dragon (FR), Strawberry Shortcake Bat Dragon (R), Peppermint Penguin (R), Peppermint Penguin ×4, Alpaca (R) | **Abaddon_Kisser666**: Frost Dragon (FR) |
-| 20:16 | **AerialVix**: Jacobin Pigeon (M), Galapagos Sea Lion (M) | **marsh33567**: Ride-A-Pet Potion |
-| 20:16 | **Nikaa_Milka**: Fly-A-Pet Potion, Ride-A-Pet Potion | **XavierGorbethaha**: Dire Wolf (M), Black-Footed Ferret (M) |
-| 20:16 | **CatGirlOnTheBlox**: Cabbit (FR), Lebkuchilla (N) | **Matilda_Mackon**: Strawberry Shortcake Bat Dragon (FR) |
-| 20:16 | **LadyHackYT**: Munchkin Cat (R) | **Rubytheluckygirl1**: Arctic Fox (R), Bunny Swirl (NFR), Chocolate Dutch Guinea Pig |
-| 20:16 | **Leshka0304**: Strawberry Hatchlings (FR) | **Makomo66**: Cupid Dragon (FR) |
-| 20:16 | **LightningCheetah2451**: Aviator Hat, Butter Knife | **vespersil**: Ride-A-Pet Potion |
-| 20:16 | **Kendall8201**: Cupid Dragon, Ride-A-Pet Potion | **jksmuse**: Moonbeam Butterfly (NFR) |
-| 20:16 | **LightningCheetah2451**: Catte ×2 | **jsa_prettyygirl**: Ride-A-Pet Potion |
-| 20:16 | **Kipperlekangaroo**: Feesh, Koi Carp | **hopia00**: Fairytale Egg ×18 |
+| 20:26 | **Ira_20086**: Ride-A-Pet Potion ×4 | **kronl10**: Fly-A-Pet Potion ×2 |
+| 20:26 | **kronl10**: Aurelicorn, Ride-A-Pet Potion ×11, Tiny Whiskerpips, Sloth (MFR), Golden Egg | **Vero_nichka630**: Turtle (R) |
+| 20:26 | **Aminapro111222**: Ride-A-Pet Potion | **lilzz_bellex**: Maine Coon (R), Golden Unicorn (R) |
+| 20:26 | **KittyRay1234**: German Shepherd (MFR), Catte (M), Cow Calf (M), Strawberry Hatchlings (FR), Alley Cat (MFR), Ice Cream Cone Hat | **Tal_Kazman**: Munchkin Cat (MFR) |
+| 20:26 | **chefbeardardee2**: Hedgehog (FR) | **Edgadrder**: Dalmatian (FR), Munchkin Cat |
+| 20:26 | **MimyStella**: Lava Wolf (R) | **Girliejuststfu**: Lebkuchilla (N) |
+| 20:26 | **Sonya73p**: Sunrise Hang Glider | **sugardollzs**: Pet Handler Pro Certificate |
+| 20:26 | **arinswinx**: Skelicorn (MR) | **Prtty_asia2**: Ride-A-Pet Potion ×3 |
+| 20:26 | **dieforthelasttime**: Koala | **juli_ii2018**: Dog (N) ×2 |
+| 20:26 | **op_con0**: Turtle (FR) | **K0POBKA_2000**: Strawberry Hatchlings (FR), Frost Fury (FR) ×2, Copycat, Chihuahua ×3 |
+| 20:26 | **raizeen_vt**: Jester Dragon, Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×10 | **op_con0**: Turtle (FR) |
+| 20:26 | **LudaHaZabiv**: Arctic Fox (R), Matcha Cat, Shrew, Platypus, Flash Weasel, Unicorn (FR) | **op_con0**: Turtle (FR) |
+| 20:26 | **leesoyul11111111**: Arctic Fox (R), Ride-A-Pet Potion | **DenisPXp201003**: Arctic Fox (FR) |
+| 20:26 | **lokicanpi3**: Strawberry Hatchlings ×2, Aurelicorn ×2 | **iicherry_penguii**: Turtle |
+| 20:26 | **Siredkatty**: Red Squirrel (MFR) | **Sophia_YourBestie1**: Kitsune (MFR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
