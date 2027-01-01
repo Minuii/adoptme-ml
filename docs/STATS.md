@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 11:01 UTC by the scrape workflow._
+_Updated 2027-01-01 11:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 11:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 67,114 | 2027-01-01T11:01 |
-| elve | 52 | 97,484 | 2027-01-01T11:01 |
+| amvgg | 52 | 67,454 | 2027-01-01T11:11 |
+| elve | 52 | 98,182 | 2027-01-01T11:10 |
 
-## AMVGG completed trades: 259,707 total
+## AMVGG completed trades: 259,731 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 1,569 |
+| 2027-01-01 | 1,593 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 11:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:01 | **mambysx**: Snowshoe Hare (M) | **DrizzledTxffee**: Ride-A-Pet Potion, Cat |
-| 11:01 | **sveonghyeon**: Reindeer Dragon ×18 | **Hardguez**: Chocolate Dutch Guinea Pig |
-| 11:01 | **luvliehanni**: Snowshoe Hare (M) ×2 | **DrizzledTxffee**: Fly-A-Pet Potion |
-| 11:01 | **LIAXMLV**: Red Dutch Guinea Pig | **Juliet9700**: Frostbite Cub, Blue Ringed Octopus, Cake Friend |
-| 11:01 | **Clouddust15**: Milk Choccybunny (M), Firefighter Gibbon (N) | **bekon2789**: Ride-A-Pet Potion |
-| 11:01 | **sona6839**: Kangaroo (FR), Harp Seal | **tamarkaxroblox**: Flamingo (FR) |
-| 11:01 | **XEIOyuH**: Pig (R) | **Girl_Kandys**: Ride-A-Pet Potion, Caterpillar (R) |
-| 11:01 | **TheRealXTentacionXX**: Bat Dragon (FR), Elephant (NFR), Turtle (NFR), Jousting Horse (N) | **Ethtown123**: Arctic Reindeer (MFR), Phantom Dragon (MFR), Shadow Dragon (FR), Ride-A-Pet Potion ×2 |
-| 11:01 | **flwuent**: Frost Dragon (NFR) | **Lda280**: Pelican (MFR), Ice Cream Hermit Crab (MFR), Aurora Fox (NFR) |
-| 11:01 | **ZapotLuckya1364**: Snowshoe Hare (M) ×9 | **TrxstedAinhoken**: Ride-A-Pet Potion ×5 |
-| 11:01 | **archi_chozza**: Tasmanian Devil (M), Ride-A-Pet Potion ×2 | **BlueMoon0verBrooklyn**: Pupcake (MFR) |
-| 11:01 | **milka_cherryy**: Spring Bunny Hood | **DodgyProkureur**: Fly-A-Pet Potion ×2 |
-| 11:01 | **zxl0106**: Ride-A-Pet Potion | **llioed30**: Snowshoe Hare (M) |
-| 11:01 | **CloudAMs**: Reindeer Dragon ×18 | **haylie90kmkh**: Ride-A-Pet Potion |
-| 11:01 | **BXNNIELoVE**: Unicorn Horn, Aurelicorn (R), Kelp Hunter (M) | **Lil1chka1**: Catte (MFR), Chocolate Dutch Guinea Pig (M) |
+| 11:11 | **Not_Melted**: Pain au Chat (N) | **yourlastexcuse**: Ride-A-Pet Potion |
+| 11:11 | **Dfhavhs**: Ride-A-Pet Potion | **frankiex804**: Reindeer Dragon ×12 |
+| 11:11 | **flora_Love8**: Snowshoe Hare (M) ×2 | **KOMOVI9990**: Fly-A-Pet Potion |
+| 11:11 | **maplesinautumn**: Reindeer Dragon ×10 | **Dfhavhs**: Ride-A-Pet Potion |
+| 11:11 | **segrig72**: Candicorn, Ninja Monkey (R) | **Adamplays101010**: Kangaroo (FR) |
+| 11:11 | **PixiePawsTrade**: Ride-A-Pet Potion ×7 | **Gamerqueen1255**: Tilcayo |
+| 11:11 | **Sky_Hero108**: Frost Dragon (FR), Turtle (NFR), Crocodile (FR) ×2, Munchkin Cat, Ride-A-Pet Potion ×4 | **samyul10100**: Giraffe (FR) |
+| 11:11 | **justacute_girl26**: Crystal Egg ×18 | **Laktozik1**: Ride-A-Pet Potion |
+| 11:11 | **Veraca2900**: Ride-A-Pet Potion | **xBluBil**: Crystal Egg ×18 |
+| 11:11 | **Alt_aslan6**: Brown Springer Spaniel (M), Binturong (M), Ram (MFR) | **Over1_thdtopskzstan**: Jousting Horse (MFR) |
+| 11:11 | **00_cxy**: Crystal Egg ×18 | **Over1_thdtopskzstan**: Ride-A-Pet Potion |
+| 11:11 | **Ethtown123**: Hare (MFR), Turtle (NFR), Elephant (NFR), Munchkin Cat (NFR), Harp Seal (MR), 2022 Birthday Cupcake Shoes, Mini Schnauzer (MR), Elephant, Black Springer Spaniel (MFR), Bush Elephant (FR), Border Collie ×5, Puffin (NFR), Platypus (NFR), Christmas Pudding Pup | **Tal_Kazman**: Giraffe (FR) |
+| 11:11 | **chealseaoli**: Cow (FR) ×3, Unicorn Horn, 2022 Birthday Party Hat, 2022 Birthday Cake, Flaming Fox (NFR), Rainbow Maker, Pig, Pet Handler Pro Certificate, Fly-A-Pet Potion, Ride-A-Pet Potion | **uziizvt**: Frost Dragon (FR) |
+| 11:11 | **zKimxz**: Fairy Bat Dragon (NFR), Snow Monkey (MFR), Cupid Dragon (NFR), Strawberry Hatchlings ×2, Aurelicorn, Bunny Swirl (N), Snowshoe Hare (M), Milk Choccybunny (M), Crimson Cape (M), Ride-A-Pet Potion ×6 | **Tal_Kazman**: Fairy Bat Dragon (MFR) |
+| 11:11 | **Xiarra_lovieesss**: Fly-A-Pet Potion | **bam8f**: Pancake Stack |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
