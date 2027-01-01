@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 21:56 UTC by the scrape workflow._
+_Updated 2027-01-01 22:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 21:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 89,026 | 2027-01-01T21:56 |
-| elve | 52 | 130,293 | 2027-01-01T21:55 |
+| amvgg | 52 | 89,204 | 2027-01-01T22:01 |
+| elve | 52 | 130,353 | 2027-01-01T22:01 |
 
-## AMVGG completed trades: 262,462 total
+## AMVGG completed trades: 262,484 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 4,324 |
+| 2027-01-01 | 4,346 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 21:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 21:51 | **tradeaccount_ca**: Munchkin Cat (NR) ×2, Munchkin Cat | **PanDulce36546**: Cow (NFR) |
-| 21:51 | **sleepy_s0ren**: Kangaroo (R), Fly-A-Pet Potion, Ride-A-Pet Potion | **AD0RBSMARI**: Frost Dragon Headband |
-| 21:51 | **zdobit**: Ride-A-Pet Potion ×2, Kitty Biscuit | **booseoks0on**: Sushi Penguin ×2, Candy Cane Snail, Rock Pigeon ×2 |
-| 21:51 | **sacphie**: Kangaroo (FR) | **Ilovedarya35**: Aurelicorn ×3 |
-| 21:51 | **Auriana0011**: Frostbite Cub (MR), Chocolate Dutch Guinea Pig (N) ×2, Chocolate Dutch Guinea Pig ×3, Ride-A-Pet Potion | **Altnikks**: Chocolate Dutch Guinea Pig (MR) |
-| 21:51 | **Mallow_07737**: Snowball Pet (MR) | **lowerbunny**: Fly-A-Pet Potion ×6 |
-| 21:51 | **Santan0chka**: Monkey King Crown | **lowerbunny**: Fly-A-Pet Potion |
-| 21:51 | **14kersxn**: Hedgehog (FR), Hedgehog, Dalmatian (FR) | **LaMamiC123**: Owl (FR) |
-| 21:51 | **AzWasntTaken**: Crystal Egg ×17 | **Lacedcasket**: Ride-A-Pet Potion |
-| 21:51 | **Ameliebomsey**: Candicorn (NR), Cow (FR) | **Crunchymango6**: Mermicorn (NFR) |
-| 21:51 | **David43672**: Glormy Leo (MR) | **JuliaJull6**: Mini Pig (FR) |
-| 21:51 | **itsxxazra**: Scarlet Butterfly ×2, St Bernard (R) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 21:51 | **menjivarm**: Show Pony (M) | **ToMuchCats22**: Ride-A-Pet Potion |
-| 21:51 | **itz_mebabyhi**: Turtle (FR) | **OJC_Star45**: Fly-A-Pet Potion ×15 |
-| 21:51 | **Honeymochi_oo**: Tri-horned Treehopper (MR) | **rabbits48484**: Glacier Moth (MFR), Toy Monkey (MFR) |
+| 22:01 | **Riikka_Takanashiii**: Strawberry Shortcake Bat Dragon (NFR), Chocolate Chip Bat Dragon (NFR), Blue Dog (NFR), Kangaroo (FR) ×2, Turtle (FR), Fly-A-Pet Potion | **Vickersplays**: Parrot (NFR) |
+| 22:01 | **Vxentrix**: Gingerbread Friend (M) | **Aileensaltaccount13**: Ride-A-Pet Potion |
+| 22:01 | **sDEDSHOTs**: Hedgehog (FR), Goose (NFR), Unicorn Horn, Fly-A-Pet Potion ×2, Ride-A-Pet Potion | **lifetiger4**: Owl (FR) |
+| 22:01 | **Hailei10000**: Cat | **xdXDxdXDxdXDxd_726**: Cracked Egg |
+| 22:01 | **12kTrauma**: Arctic Reindeer (FR), Butter Knife | **Slweepydoggy**: Christmas Pudding Pup (MFR) |
+| 22:01 | **Tayluh_11**: Ash Zebra (N) | **j2941s**: Fly-A-Pet Potion |
+| 22:01 | **Kamila12mm3newacc**: Bobageist ×4, Mummy Spider | **ZaraTV60**: Bobageist (N) |
+| 22:01 | **penjieer**: Glider | **xxxtentacion38026**: Milk Choccybunny (M) ×2, Rubber Ducky (M), Tegu (M), Camel (M) |
+| 22:01 | **00ELENAA**: Candicorn (R) | **Valopraa01**: Ride-A-Pet Potion ×18 |
+| 22:01 | **CatalinaApple2**: Unicorn Horn | **overboiled_jolmust**: Border Collie, Amami Rabbit (MR), Red Dutch Guinea Pig |
+| 22:01 | **stoqnhr**: Arctic Reindeer (FR), Flash Weasel (MFR), Strawberry Shortcake Bat Dragon (FR), Cabbit (FR), Cow (FR), Mermicorn (FR), Brown Springer Spaniel (MFR), English Sheepdog (MFR), Snowball Pet (MR), Fly-A-Pet Potion, Ride-A-Pet Potion, Pet Handler Pro Certificate | **igaao**: Strawberry Tortle (MFR) |
+| 22:01 | **Dragronfruitt_fox**: Strawberry Hatchlings, Butter Knife | **arik_135**: Fly-A-Pet Potion ×5 |
+| 22:01 | **STAZ638**: Mochi Meow (N), Reindeer Dragon ×4 | **TheCute1403**: Lebkuchilla |
+| 22:01 | **YT_keksik9**: Stygian Owl ×18 | **xRayTheRavenx**: Ride-A-Pet Potion |
+| 22:01 | **Mateo_7w71230**: Crow (FR), Dalmatian (FR) | **Uni11corn90**: Owl (FR), Dragonfruit Fox (N), Ice Cream Stroller, Dragonfruit Fox, Spring Bunny Hood |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
