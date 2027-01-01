@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 23:46 UTC by the scrape workflow._
+_Updated 2027-01-01 23:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 23:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 92,710 | 2027-01-01T23:45 |
-| elve | 52 | 135,842 | 2027-01-01T23:46 |
+| amvgg | 52 | 93,017 | 2027-01-01T23:56 |
+| elve | 52 | 136,470 | 2027-01-01T23:55 |
 
-## AMVGG completed trades: 262,962 total
+## AMVGG completed trades: 262,989 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 4,824 |
+| 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 23:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:45 | **Jvhfhhgjnvjhgj**: Arctic Fox (R) | **Soloadmrn**: Blue Ringed Octopus (MFR) |
-| 23:45 | **Jiu24pllll**: Balloon Unicorn (FR) ×6, Dalmatian (MFR), Goose (MFR), Parrot (FR), Toy Monkey (MFR), Dragonfruit Fox (MFR), Golden Rat (MFR), Super Jetpack, Candicorn, Kitty Bat (MFR), Rose Dragon (FR), Field Mouse (R), Blue Betta Fish (MFR) | **altgenaratordhc31**: Giraffe (MFR) |
-| 23:45 | **PSYCH04HIM**: Balloon Unicorn (FR), Giant Panda (FR), Cow (FR), Toaster Hat | **Doggylovertucker**: Cabbit (MFR) |
-| 23:45 | **XGhoul_SonX**: Ride-A-Pet Potion | **rrstockxadm**: Crystal Egg ×18 |
-| 23:45 | **Krisps16**: Bat Dragon (FR), Vampire Dragon (MFR), Mini Pig (FR), Christmas Egg | **JustMeYito**: Crow (MFR) |
-| 23:45 | **mikanans**: Ride-A-Pet Potion ×8 | **pelotocino320jdjej**: Strawberry Hatchlings |
-| 23:45 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **mumiowwi**: Ride-A-Pet Potion, Ant |
-| 23:45 | **1qwerty6709**: Pink Heart Glasses | **irusik_rbx0**: Paint Sealer ×18 |
-| 23:45 | **hellin_flames**: Paint Sealer ×3 | **dixrvalzz**: Retired Egg ×18 |
-| 23:45 | **h3llg1r1lie**: Ride-A-Pet Potion ×4 | **Lupaeis**: Toyshop House |
-| 23:45 | **lmgettingtired0fthis**: Polar Bear (NFR), Fire Foal (MFR) | **sigma_gurllllate**: Puffin (NFR) |
-| 23:45 | **robloxminecraft2552**: Purrowl, Retired Egg ×3 | **ThatgirlAyano**: Cattuccino |
-| 23:45 | **sonya_hello1230**: Angus Cow (M), Pink Betta Fish, Gingerbread Reindeer | **Vikakelera**: Ride-A-Pet Potion |
-| 23:45 | **REMIYASA**: Chameleon, Deinonychus (FR), Lunar Ox (F), Kid Goat (FR), Rhino Beetle (F), Seagull, Wildfire Hawk, Canadian Goose, Eggnog Dog, Raccoon, Dog (NFR), Mahi Mahi (N), Puma (N), Snow Cat (N) ×3, Orangutan (N) ×2 | **SelfL0vktwt**: Fly-A-Pet Potion ×2 |
-| 23:45 | **Baba_klava2015**: Seabed Creeper, Pink Betta Fish, Fanghorn Tortoise | **marsh33567**: Ride-A-Pet Potion |
+| 23:56 | **artemihhx**: Shark Puppy (R), Ride-A-Pet Potion ×2 | **omachitp**: Rain Cloud Hat |
+| 23:56 | **Shyb_0y**: Dalmatian (FR), Turtle, Meerkat (NR) | **y_fluttershy**: Evil Unicorn (FR) |
+| 23:56 | **R_mane444**: Ride-A-Pet Potion ×11 | **yesterboni0**: Fly-A-Pet Potion ×6 |
+| 23:56 | **blushbyelle**: Turtle (NFR) | **lazavolimacke**: Goose (FR) |
+| 23:56 | **lol_662720**: Aviator Hat, Pink Instant Camera, Blue Butterfly (N), Little Lamb (N), Oakee Knight, Tasmanian Tiger | **Godlylegends12**: Ride-A-Pet Potion |
+| 23:51 | **beyondmygrasp**: Blazing Lion (FR) ×3, Turtle (FR), Frostbite Bear (NR) | **JV101111G**: Blazing Lion (NFR) |
+| 23:51 | **polina_miskaa**: Elephant (FR) ×2, Candicorn (R), Turtle (R), Siamese Cat (FR), Munchkin Cat (FR), Pig (FR), Arctic Fox (R) ×2 | **Lda280**: Crow (FR) |
+| 23:51 | **michu23angmk**: Gemstone Egg, Reindeer Dragon ×6, Dragon | **SKZ143_Quokka**: Ride-A-Pet Potion |
+| 23:51 | **aksenav20000**: Purrowl ×3 | **Brxtvnny**: Retired Egg ×10 |
+| 23:51 | **VolkzIoI**: Crow (NFR), Frost Dragon (FR), Chocolate Chip Bat Dragon (MFR), Cow (FR) ×2 | **ise_0889**: Shadow Dragon (NFR) |
+| 23:51 | **LilacxxC4ts**: Evil Unicorn (NFR), Dalmatian (FR), Cabbit (R), Cabbit, Flamingo (FR), Arctic Fox, Turtle (FR), Fairy Bat Dragon (NFR), Goose (NFR), Frosty Glow Mega Neon Paint, Halloween Slime Mega Neon Paint, Tropical Surge Mega Neon Paint, Velvet Fuchsia Mega Neon Paint, Amethyst Skies Mega Neon Paint, Electric Tide Mega Neon Paint, Candy Flare Mega Neon Paint | **Mhtrading**: Balloon Unicorn (NFR) |
+| 23:51 | **Challenge1_12**: Crimson Cape ×2 | **katiiiiiii638487547**: Retired Egg ×2 |
+| 23:51 | **monte_mt3OwO**: Kid Goat (M) | **EmmaBaker7856**:  |
+| 23:51 | **bincujuli**: Dalmatian (FR) | **incursura**: Goose (R), Crocodile (R), Ride-A-Pet Potion ×2 |
+| 23:51 | **5nudkr1m**: Goldhorn (FR) | **wlwlovs_77**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
