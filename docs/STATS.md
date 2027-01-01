@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 20:31 UTC by the scrape workflow._
+_Updated 2027-01-01 20:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 20:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 86,101 | 2027-01-01T20:31 |
-| elve | 52 | 125,547 | 2027-01-01T20:31 |
+| amvgg | 52 | 86,473 | 2027-01-01T20:41 |
+| elve | 52 | 126,260 | 2027-01-01T20:40 |
 
-## AMVGG completed trades: 262,083 total
+## AMVGG completed trades: 262,172 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 3,945 |
+| 2027-01-01 | 4,034 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 20:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:31 | **cbmelissa**: Brown Bear, Polar Bear, Fly-A-Pet Potion ×4 | **sofa_233408**: Brown Bear (NR) |
-| 20:26 | **Ira_20086**: Ride-A-Pet Potion ×4 | **kronl10**: Fly-A-Pet Potion ×2 |
-| 20:26 | **kronl10**: Aurelicorn, Ride-A-Pet Potion ×11, Tiny Whiskerpips, Sloth (MFR), Golden Egg | **Vero_nichka630**: Turtle (R) |
-| 20:26 | **Aminapro111222**: Ride-A-Pet Potion | **lilzz_bellex**: Maine Coon (R), Golden Unicorn (R) |
-| 20:26 | **KittyRay1234**: German Shepherd (MFR), Catte (M), Cow Calf (M), Strawberry Hatchlings (FR), Alley Cat (MFR), Ice Cream Cone Hat | **Tal_Kazman**: Munchkin Cat (MFR) |
-| 20:26 | **chefbeardardee2**: Hedgehog (FR) | **Edgadrder**: Dalmatian (FR), Munchkin Cat |
-| 20:26 | **MimyStella**: Lava Wolf (R) | **Girliejuststfu**: Lebkuchilla (N) |
-| 20:26 | **Sonya73p**: Sunrise Hang Glider | **sugardollzs**: Pet Handler Pro Certificate |
-| 20:26 | **arinswinx**: Skelicorn (MR) | **Prtty_asia2**: Ride-A-Pet Potion ×3 |
-| 20:26 | **dieforthelasttime**: Koala | **juli_ii2018**: Dog (N) ×2 |
-| 20:26 | **op_con0**: Turtle (FR) | **K0POBKA_2000**: Strawberry Hatchlings (FR), Frost Fury (FR) ×2, Copycat, Chihuahua ×3 |
-| 20:26 | **raizeen_vt**: Jester Dragon, Fly-A-Pet Potion ×7, Ride-A-Pet Potion ×10 | **op_con0**: Turtle (FR) |
-| 20:26 | **LudaHaZabiv**: Arctic Fox (R), Matcha Cat, Shrew, Platypus, Flash Weasel, Unicorn (FR) | **op_con0**: Turtle (FR) |
-| 20:26 | **leesoyul11111111**: Arctic Fox (R), Ride-A-Pet Potion | **DenisPXp201003**: Arctic Fox (FR) |
-| 20:26 | **lokicanpi3**: Strawberry Hatchlings ×2, Aurelicorn ×2 | **iicherry_penguii**: Turtle |
+| 20:41 | **adiorxsoph**: Aurelicorn, Aurelicorn (R), Pet Handler Pro Certificate | **Muchnoe228**: Giant Gold Scarab, Diamond Amazon ×2 |
+| 20:41 | **Walerishka_sim2214**: Hedgehog (FR), Haetyphoon, Dolphin (M), Flamingo (FR), Fly-A-Pet Potion, Magma Snail (N) | **Vickersplays**: Evil Unicorn (FR) |
+| 20:41 | **ktos_2137Q**: Ketchup and Mustard Jetpack | **UN1C0RNM1RA**: Ride-A-Pet Potion ×2 |
+| 20:41 | **OddReindeer6151alt**: Frost Dragon (FR), Flamingo | **IsraaxD007**: Frost Dragon |
+| 20:41 | **Abaddon_Kisser666**: Peppermint Penguin (R), Peppermint Penguin ×4, Ride-A-Pet Potion ×2 | **XxXPanda_Gamer586**: Crow (FR) |
+| 20:41 | **Navilolp**: 2D Kitty, Lebkuchilla, Red Panda, Ginger Cat | **Dinkarrt**: Fly-A-Pet Potion |
+| 20:41 | **ynnad32**: Crystal Egg ×18 | **bell_flowers**: Ride-A-Pet Potion |
+| 20:41 | **Tayluh_11**: Dumpling Friend Hat | **Olusia_219**: Ride-A-Pet Potion |
+| 20:41 | **00ELENAA**: Ride-A-Pet Potion, Cattuccino (M), Urchin (M) | **0n1yAlaina**: Lebkuchilla (N) |
+| 20:41 | **Hi_heart011**: Cheetah (MFR), 2022 Birthday Party Horn, Sailor Cap, Chick Hat | **quarantineoutbreak**: Groundhog (MFR) |
+| 20:41 | **dardaruni**: Winged Tiger (R) | **f4nolian**: Winged Tiger |
+| 20:41 | **l_i8ra7**: Pink Skateboard | **Jayd_enLight36**: White Skateboard |
+| 20:41 | **mikanans**: Ride-A-Pet Potion ×16 | **dardaruni**: Strawberry Tortle |
+| 20:36 | **theyfw1mmy**: White Chef Hat, Corndog Mustache | **Luvvibb**: Ride-A-Pet Potion |
+| 20:36 | **Shorty29072013**: Arctic Dusk Dragon (R) | **princesskittycat0914**: Lebkuchilla ×4 |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
