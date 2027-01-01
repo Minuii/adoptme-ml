@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 19:56 UTC by the scrape workflow._
+_Updated 2027-01-01 20:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 19:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 84,841 | 2027-01-01T19:56 |
-| elve | 52 | 123,900 | 2027-01-01T19:55 |
+| amvgg | 52 | 85,019 | 2027-01-01T20:01 |
+| elve | 52 | 123,958 | 2027-01-01T20:01 |
 
-## AMVGG completed trades: 261,888 total
+## AMVGG completed trades: 261,947 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 3,750 |
+| 2027-01-01 | 3,809 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 19:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:56 | **krxadm3**: Crystal Egg ×18 | **cupcakecatiehfam**: Ride-A-Pet Potion |
-| 19:56 | **L3XXIIQN**: Crystal Egg ×18 | **cupcakecatiehfam**:  |
-| 19:56 | **Kipperlekangaroo**: Pink Betta Fish ×2 | **Foreverdomy**: Retired Egg ×18 |
-| 19:56 | **supermiguel101010**: Sugar Axolotl (NFR), Many Mackerel (FR), Lamb | **Sugar_theduck**: Chocolate Chip Bat Dragon (FR) |
-| 19:46 | **Lootie120**: Lion Cub, Sweetheart Rat (N) | **Amvgg0z**: Swan (N) |
-| 19:46 | **Tvd5189**: Tilcayo | **vfmpyre**: Unicorn (NFR) |
-| 19:46 | **Elmasinsano_392**: Undead Jousting Horse | **naizr_8**: 2022 Birthday Party Hat |
-| 19:46 | **rbxkamily**: Ezo Flying Squirrel ×18 | **gggpppgggppp1**: Ride-A-Pet Potion |
-| 19:46 | **Gjhkgjhhfjhkjgl**: Fly-A-Pet Potion ×3, Ice Cream Heels | **M1cahsWRLD**: Matcha Cat, Japan Egg |
-| 19:46 | **IsayAli72014**: Tiny Whiskerpips (M), Snowshoe Hare (M), Kitty Bat, Pain au Chat | **micaelakdkdn**: Chihuahua (M) |
-| 19:46 | **fearedmelancholy**: Kid Goat (N), Kid Goat ×6, Cockroach (N) | **Mariyansofi**: Ride-A-Pet Potion |
-| 19:46 | **abrilxd244**: Ride-A-Pet Potion, Kappakid (N) | **soonki_0325**: Fly-A-Pet Potion |
-| 19:46 | **iwanttogetcrow**: Red Dutch Guinea Pig | **Josephiaaa0**: Latte Kitsune, Husky |
-| 19:46 | **Lilly_Happy3006**: Munchkin Cat (NFR), Siamese Cat (NFR), Copycat, Dragonfruit Fox (MFR), Puffin (MFR), Panda (MFR), Mini Pig (FR) | **catpod49**: Peppermint Penguin (MFR) |
-| 19:46 | **Chicken_Drumsticksss**: Crystal Egg ×18 | **Blackrose8735**: Ride-A-Pet Potion |
+| 20:01 | **Sonya_idkpon**: Mistletroll (MFR), Ride-A-Pet Potion | **L1ndoB1ndo**: King Bee (NFR), Fly-A-Pet Potion, Admin Abuse Egg ×3 |
+| 20:01 | **Ilyastyconne**: Matcha Cat (NFR), Spring Bunny Hood | **hell00kittyy0000**: Siamese Cat (FR) |
+| 20:01 | **lightskinbaddie4560**: Vanilla Penguin (MR) | **Jvhfhhgjnvjhgj**: Arctic Dusk Dragon (NFR), Latte Kitsune (NR), Ride-A-Pet Potion |
+| 20:01 | **Missottaid**: Ride-A-Pet Potion ×5 | **Yazzyboba**: Sheeeeep |
+| 20:01 | **Tayluh_11**: Dire Wolf (M) | **Nikaa_Milka**: Ride-A-Pet Potion ×2 |
+| 20:01 | **viktoriapotrivay**: Jester Dragon (NFR), Kitsune (NR) | **BlackDwarfBunny**: Elephant (FR) |
+| 20:01 | **foramvgg8**: Great Pyrenees (MFR), King Bee (MFR), Golden Lettuce | **AbbyIzCoOl1**: Dango Penguins (MFR) |
+| 20:01 | **24kk_Zayyy**: Lebkuchilla | **sugardollzs**: Crystal Egg ×18 |
+| 20:01 | **Komoboko_8**: Purrowl (N), Mr. Whiskerpips, Abyssinian Cat (N) ×2, Fennec Fox (N), Puma (N), Shih Tzu (N) | **XzFoxC4CrazeMzX**: Ride-A-Pet Potion |
+| 20:01 | **rosekitten321**: African Wild Dog (FR), Mini Pig (R), Goose (R), Alpaca, Candicorn (FR) | **6verwake**: Frost Dragon (FR) |
+| 20:01 | **ZzzTrades7**: Matcha Cat (N), Vanilla Penguin (NR) | **Kyrbii1**: Tilcayo (NFR) |
+| 20:01 | **jojotumor02**: Princess Capuchin Monkey (NR), Mochi Meow (MR), Llama (FR), Pandaguin Glooptodog (M) | **twixlover256**: Arctic Fox (R) |
+| 20:01 | **lixococite**: Cake Friend (MFR), Wyvern (MFR) | **4cosha**: Crocodile (FR) |
+| 20:01 | **charmspup**: Slime (MFR), Puffer Fish (MFR), Ring-Tailed Lemur (R), Axolotl (FR), Chihuahua (M) | **4cosha**: Happy Clam (MFR) |
+| 20:01 | **realuseris_sh191125**: Irish Water Spaniel (NFR), Irish Water Spaniel (NR), Cupid Dragon (NFR) ×2, Strawberry Penguin (NFR) ×2, Strawberry Penguin (NR) | **MongoBongo1234**: Mermicorn (NFR), Owlbear (NFR), Jellyfish (NR) ×2, Diamond King Penguin (NFR), Haetyphoon (NR), Nessie (FR), Sugar Axolotl |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
