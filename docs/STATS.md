@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 03:31 UTC by the scrape workflow._
+_Updated 2027-01-01 03:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 03:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 53,093 | 2027-01-01T03:30 |
-| elve | 52 | 76,366 | 2027-01-01T03:31 |
+| amvgg | 52 | 53,419 | 2027-01-01T03:41 |
+| elve | 52 | 77,059 | 2027-01-01T03:40 |
 
-## AMVGG completed trades: 258,694 total
+## AMVGG completed trades: 258,702 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 556 |
+| 2027-01-01 | 564 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,14 @@ _Updated 2027-01-01 03:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:41 | **venvoker**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×3 | **y_fluttershy**: Aurelicorn |
+| 03:41 | **Andres_agent**: Squid (MFR) | **wraithstorm2010yt**: Fly-A-Pet Potion ×6 |
+| 03:36 | **iiiiSunnyvibesiiii**: Persian Cat (N), Ribbon Seal (N), Dingo | **NataliaisaMB2020**: Slug (N) |
+| 03:36 | **carolzinhac2009**: Strawberry Shortcake Bat Dragon Backpack | **PixiePawsTrade**: Ride-A-Pet Potion ×5 |
+| 03:36 | **Ikergutrdz**: Evil Unicorn (FR), Aurelicorn ×2, Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×2, Strawberry Shortcake Bat Dragon (FR) | **CloudyFalconpro4**: Parrot (FR) |
+| 03:36 | **Cinzsins**: Flamingo (MFR) | **cuthbertbean**: Alley Cat (MFR), Munchkin Cat (MFR), Arctic Fox (MFR), Fly-A-Pet Potion ×5, Ride-A-Pet Potion |
+| 03:36 | **clxdy_dreamsYT**: Ride-A-Pet Potion | **blazingmanee**: Crystal Egg ×18 |
+| 03:36 | **fizzpoints**: Onza, Turtle Doves, Ginger Cat ×2, Starfish, Pomeranian, Winter Fawn, Purrowl | **Guizlen_xD**: Forest Sprite (M) |
 | 03:30 | **5nudkr1m**: Hare (R) | **Elfqii**: Ride-A-Pet Potion ×3 |
 | 03:30 | **xSnowflakeq**: Strawberry Hatchlings (MFR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion ×2, Burger Boots | **Jucky_jakey**: Cryptid (FR), Cherry-On-Top, Unicorn Horn |
 | 03:30 | **imac_1425**: Munchkin Cat (MFR), Husky (MFR), Mochi Meow (MFR), Unicorn Horn | **Jen_ystar**: Giant Panda (FR) |
@@ -46,14 +54,6 @@ _Updated 2027-01-01 03:31 UTC by the scrape workflow._
 | 03:30 | **Simplyxgogs**: Copycat, Ride-A-Pet Potion, Pain au Chat | **malikable**: Harp Seal (NR) |
 | 03:30 | **jennySKAIH**: Teddy Bear Friend (N) ×2 | **texsa15**: Snowshoe Hare ×6 |
 | 03:30 | **PixiePawsTrade**: Snowy Fox ×6 | **LUISITO39RK**: Ride-A-Pet Potion |
-| 03:30 | **zyl0ttie_0rr**: Turtle (MFR), Ice Cream Cone Hat, Ride-A-Pet Potion ×2 | **kaylamicmi**: Turtle (FR) ×4 |
-| 03:30 | **Depondip**: Choco Penguin (N) ×2, Stray Cat Dragon ×2, Retired Egg ×12 | **the3reveng**: Fly-A-Pet Potion |
-| 03:30 | **Addmymainpls2332**: Sushi Penguin (MFR), Ghost Dog (MFR), Snowball Pet (MFR), Astronaut Gorilla (MFR), Zombie Wolf (MFR) ×2, Zombie Buffalo (MFR), Flaming Fox (M), Halloween White Ghost Dragon (FR), Happy Clam | **Cinzsins**: Flamingo (MFR), Santa Hat |
-| 03:30 | **y_fluttershy**: Cow (FR), Candicorn (FR), Strawberry Shortcake Bat Dragon (FR), Ride-A-Pet Potion | **MarTyxanchukA**: Evil Unicorn (FR) |
-| 03:30 | **T0x1cC1trus**: Cabbit (FR), Glormy Leo (NR), Kitty Bat (MFR), Owlbear (FR), Aurelicorn, Turkey (R) | **Qyukot21**: Owlbear (MFR) |
-| 03:30 | **Xxskibidy67**: Giraffe (FR) | **Fortnite_gawd59onyt**: Strawberry Shortcake Bat Dragon (NFR), Mermicorn (NFR), Dalmatian (FR), Strawberry Shortcake Bat Dragon (FR), Candicorn (NR), Rain Cloud Hat, Strawberry Tortle, Bunny Swirl (M), Chicken (NR) |
-| 03:30 | **sillykitty0820**: Unicorn Horn, Propeller Hat | **Luck12346598**: Cherry-On-Top |
-| 03:25 | **hell00kittyy0000**: Haetae (FR), 2022 Birthday Party Horn | **MinecraftGirlMadi**: Rainbow Maker |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
