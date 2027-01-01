@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 06:26 UTC by the scrape workflow._
+_Updated 2027-01-01 06:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 06:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 58,444 | 2027-01-01T06:25 |
-| elve | 52 | 84,853 | 2027-01-01T06:25 |
+| amvgg | 52 | 58,584 | 2027-01-01T06:30 |
+| elve | 52 | 84,913 | 2027-01-01T06:31 |
 
-## AMVGG completed trades: 259,069 total
+## AMVGG completed trades: 259,075 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 931 |
+| 2027-01-01 | 937 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,12 @@ _Updated 2027-01-01 06:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:31 | **Nik6329c**: Fly-A-Pet Potion | **kot_baks8**: Clementine Owl (M) |
+| 06:31 | **roblox_user_7421502324**: Strawberry Hatchlings | **pree1_yesh1**: Fallow Deer (R) |
+| 06:31 | **ananudw7xiuxuy**: Arctic Dusk Dragon (MFR), Munchkin Cat (MFR), Jester Dragon (FR), Gorilla (M) | **nvmh4llow**: Strawberry Hatchlings (MFR) |
+| 06:31 | **ilikefrogs068**: Ride-A-Pet Potion ×2 | **princesspwwpii**: Propeller Hat |
+| 06:31 | **GetCursedMwah**: Red Squirrel (R) | **0BV1J3NN1E**: Tuxedo Cat |
+| 06:31 | **Fix00_5**: Ice Golem (MFR), Green Butterfly (MFR), Ride-A-Pet Potion | **alexlee1595121**: Arctic Reindeer (FR) |
 | 06:21 | **AJTU105**: Goat (NFR), Ride-A-Pet Potion | **Alt_Accluv2**: Turtle (FR) |
 | 06:21 | **violetjij**: Fly-A-Pet Potion | **x_rami00**: Muskrat (M) |
 | 06:21 | **Bubble_Fairydoll890**: Ice Cream Hermit Crab (MFR) | **obv1kylxx**: Snow Monkey (MFR) |
@@ -48,12 +54,6 @@ _Updated 2027-01-01 06:26 UTC by the scrape workflow._
 | 06:21 | **1AdoptMeChallenge16**: Border Collie (FR) | **SerahStarWGF**: Rain Cloud Hat |
 | 06:21 | **Fox2Fi**: Cryptid (R), Halo, Ice Cream Cone Hat | **usben1apple**: African Wild Dog (FR), Strawberry Hatchlings |
 | 06:21 | **narcicil654**: Pig (NFR), Cow (N) | **Lelilkzar**: Evil Unicorn (FR) |
-| 06:21 | **24tyra**: Jeff's Nametag, Picnic Basket | **egoohated**: Spring Bunny Feet |
-| 06:21 | **xsohb**: Puffin, Flaming Fox | **themudwizard**: Ride-A-Pet Potion ×3 |
-| 06:21 | **igustojo**: Cryptid (MFR), Cryptid (NFR), Cryptid (FR), Harp Seal (MFR) | **Adim255**: Frost Dragon (MFR) |
-| 06:21 | **Azamiscrt**: Angelic Mistletroll (N) ×12 | **OFFLINExHEREE**: Ride-A-Pet Potion ×2 |
-| 06:15 | **Keona_Zoy**: Fairy Bat Dragon (FR) | **DeffnotLIV_8**: Aurelicorn ×3 |
-| 06:15 | **nana_angel145**: Goose (FR), Flamingo (FR), Kangaroo (R), Albino Monkey (R), Border Collie (FR), Munchkin Cat, Arctic Fox (R), Winged Tiger (FR), Happy Duckling (MFR) | **miserylit**: Albino Monkey (MFR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
