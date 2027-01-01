@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 00:26 UTC by the scrape workflow._
+_Updated 2027-01-01 00:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 00:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 46,915 | 2027-01-01T00:25 |
-| elve | 52 | 67,927 | 2027-01-01T00:25 |
+| amvgg | 52 | 47,093 | 2027-01-01T00:31 |
+| elve | 52 | 67,983 | 2027-01-01T00:31 |
 
-## AMVGG completed trades: 258,213 total
+## AMVGG completed trades: 258,230 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 75 |
+| 2027-01-01 | 92 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 00:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:25 | **CEMEH_HOCKOB**: Frosty Glow Mega Neon Paint ×10, Candy Cane Mega Neon Paint ×6, Ice Queen Mega Neon Paint ×2 | **ExclusiveWoo**: Fly-A-Pet Potion ×8, Ride-A-Pet Potion |
-| 00:25 | **DioBrando_pidr**: Fly-A-Pet Potion ×9 | **kartoshka_spogriba**: Lion (FR) |
-| 00:25 | **Impoo77777777**: Aurelicorn | **rubydiamond11122**: Fallow Deer (R) |
-| 00:25 | **doungkk**: Ride-A-Pet Potion | **lakaishaisthebest**: Subzero Popsicle Bait ×9, Shiver Cone Bait ×9 |
-| 00:25 | **Liz_Chan14**: Lebkuchilla (N) | **bibiifate**: German Shepherd (N) |
-| 00:25 | **dannysniche**: Alpaca, Sugar Glider, Giant Panda (FR), Cabbit, Evil Unicorn (FR) | **LynCamps**: Undead Jousting Horse (MFR) |
-| 00:25 | **Slayqueen23079**: Pet Handler Pro Certificate ×2, Ride-A-Pet Potion | **Aslie_17**: Nessie (R) |
-| 00:25 | **LILITHSDIARYY**: Brown Bear (MFR) | **lxcvies**: S'mores Raccoon (MFR), Water Rabbit (MFR), Baku (MFR) |
-| 00:25 | **brrbora03**: Clockwork Mouse (M) ×2 | **amvggbunni_won**: Ride-A-Pet Potion |
-| 00:25 | **barsikmaa**: Crocodile (FR), Lion Cub (R), Ride-A-Pet Potion | **kiitiik7**: Pig (NFR) |
-| 00:25 | **KotMonster7**: Strawberry Shortcake Bat Dragon (FR) | **xsohb**: Cow (FR), Fly-A-Pet Potion ×3 |
-| 00:25 | **veiixzlj**: Chocolate Chip Bat Dragon Backpack, Clockwork Mouse (M) | **xsp0d3**: Little Lamb (M) |
-| 00:25 | **Elianawhyy**: Red Squirrel (NFR) | **Nsownoahei22**: Bunny Swirl (NFR), Bunny (N) |
-| 00:25 | **frankiex804**: Reindeer Dragon ×16 | **hartik_120**: Ride-A-Pet Potion, Cracked Egg ×4 |
-| 00:25 | **TheRataYTQueso2**: Kappakid (MR), Ride-A-Pet Potion | **Sleepy_Sonya112**: Fly-A-Pet Potion ×3 |
+| 00:31 | **greenslimesticky**: Ride-A-Pet Potion ×8 | **kartoshka_spogriba**: Strawberry Hatchlings |
+| 00:31 | **loadinqlila**: Dire Wolf (M), Moonpine (MR), Ride-A-Pet Potion ×2 | **SPovitzki**: Burning Bunny (MR) |
+| 00:31 | **L0veChocolatel0ve**: Snow Owl (R) | **imst1llh3r**: Ride-A-Pet Potion |
+| 00:31 | **l3x1bunni**: Cabbit (FR), Unicorn Horn | **artemihhx**: Siamese Cat (NFR), Ride-A-Pet Potion |
+| 00:31 | **donnotinteract**: Turtle (FR), Ride-A-Pet Potion ×2, Fly-A-Pet Potion, Butter Knife | **brandnewchanelsssss**: Mermicorn |
+| 00:31 | **sugardollzs**: Sushi Penguin (N), Crystal Egg ×17 | **heeeeungg**: German Shepherd (N) |
+| 00:31 | **millesww777**: Tortoiseshell Guinea Pig (FR) ×2, Fly-A-Pet Potion ×2 | **Add_CL0VR0**: Unicorn Horn |
+| 00:31 | **Imbalacka**: Munchkin Cat (M) | **lxngingheart**: Strawberry Hatchlings ×12 |
+| 00:31 | **w1shingw3llI**: Cow (FR), Candyfloss Chick (FR) | **abbhjsxjnsijs**: Dalmatian (FR) |
+| 00:31 | **Aiko_faniko01**: Groundhog (MFR), Hare (MFR), Alley Cat (MFR), Zombie Wolf (MFR) | **Markopolisen9**: Strawberry Hatchlings (MFR), Christmas Pudding Pup (MFR) |
+| 00:31 | **Romoroza**: Candyfloss Chick (NFR), Peppermint Penguin (FR), Fallow Deer (R), Field Mouse (FR), Kangaroo (FR) | **Robloxian8090**: Strawberry Hatchlings ×16 |
+| 00:31 | **aikouwu27**: Ride-A-Pet Potion ×5 | **jejejrfdrdv**: Hooray (M) |
+| 00:31 | **CAYLE1GH**: African Wild Dog (NFR), Giant Panda (FR), Haetae, African Wild Dog (FR), Dalmatian (FR) ×2, Hedgehog (R), Mini Pig (NR), Hot Doggo (NFR), Unicorn Horn ×3, 2022 Birthday Party Hat, Rain Cloud Hat ×2, Alpaca (FR), Alpaca, Siamese Cat | **Hasannaveed2**: African Wild Dog (MFR) |
+| 00:31 | **TheRataYTQueso2**: Tan Chow-Chow (MR) | **VXcztPkGerV**: Fly-A-Pet Potion ×2 |
+| 00:31 | **Jemmajustslayy**: Siamese Cat (FR), Goth Shoes | **cuchi2000crazy**: Peppermint Penguin (R) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
