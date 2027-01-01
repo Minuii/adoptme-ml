@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 05:56 UTC by the scrape workflow._
+_Updated 2027-01-01 06:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 05:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 57,576 | 2027-01-01T05:56 |
-| elve | 52 | 83,509 | 2027-01-01T05:55 |
+| amvgg | 52 | 57,720 | 2027-01-01T06:01 |
+| elve | 52 | 83,565 | 2027-01-01T06:01 |
 
-## AMVGG completed trades: 259,015 total
+## AMVGG completed trades: 259,024 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 877 |
+| 2027-01-01 | 886 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 05:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:01 | **th8th8th800**: Pig (FR), Arctic Fox (FR), Arctic Fox, Puffin, Corn Doggo (R) | **holdsheck008**: Cow (FR) |
+| 06:01 | **SWEET_KOTEIKAa**: Fly-A-Pet Potion ×9 | **donnotinteract**: Lion (R) |
+| 06:01 | **caandynecklaces**: Undead Jousting Horse (MFR), Toy Monkey (MFR), Spring Bunny Hood | **rabbits48484**: Tilcayo (MFR), Tri-horned Treehopper (MFR), Rainbow Maker, Flash Weasel (MFR), Angel Wings, Royal Corgi (MFR) |
+| 06:01 | **Azamiscrt**: Angelic Mistletroll (N) ×12 | **yummymaks12**: Ride-A-Pet Potion ×2 |
+| 06:01 | **tjandhannah34**: Cryptid | **ContentOtter9075**: Strawberry Shortcake Bat Dragon, Alpaca, Spring Bunny Hood, Spring Bunny Feet, Arctic Fox |
+| 06:01 | **lemur_live**: Rabbit (M), Santasquatch ×4 | **kurumiQ_ume**: Ride-A-Pet Potion |
+| 06:01 | **xovernon**: Crystal Egg ×6 | **Ilovebennetsd1c**: Eggnog Dog |
+| 06:01 | **Lizzosugai**: Dango Penguins (MFR) | **blushbyelle**: Fallow Deer (NFR) |
+| 06:01 | **HyperEdwin620**: Turtle (FR) ×5, Turtle (R), Turtle ×2 | **Frizabrkk**: Owl (FR) |
 | 05:56 | **Lazylitten_5**: Fly-A-Pet Potion ×5 | **REMIYASA**: Aurelicorn |
 | 05:56 | **ll5AZ**: Temple Friend (N), White Amazon, Halloween White Ghost Dragon (R) | **C00KIE_0w0**: Fly-A-Pet Potion ×2 |
 | 05:56 | **archie_290**: Honey Badger (NFR) | **xxxarix20**: Unicorn Horn |
 | 05:56 | **artennt**: Aurelicorn ×6, Fly-A-Pet Potion | **xxxarix20**: Mini Pig (FR) |
 | 05:56 | **xxxarix20**: Arctic Reindeer (FR) | **Spongebobgivingbirth**: Strawberry Hatchlings (FR), Strawberry Hatchlings, Aurelicorn ×4 |
 | 05:56 | **dishmala**: Aurelicorn (N), Red Dutch Guinea Pig | **xxxarix20**: Hot Doggo (FR) |
-| 05:56 | **marq6x**: Aurelicorn (N), Pancake Stack, Fly-A-Pet Potion, Ride-A-Pet Potion | **xxxarix20**: Goose (FR) |
-| 05:56 | **luhvpawws**: Munchkin Cat (M) | **BubbleGumSplashplays**:  |
-| 05:56 | **p4lerii**: Spring Bunny Feet, Jeff's Nametag, Banana Hat, Cotton Candy Hat, Christmas Pudding Pup (NR), Aurelicorn (FR) | **Braeeadopt**: Siamese Cat |
-| 05:56 | **muniradypa**: Chocolate Dutch Guinea Pig (FR) | **hi30o10**: Ride-A-Pet Potion ×2 |
-| 05:56 | **facu_elpro75**: Ranger Beaver (MR), Frostbite Bear (FR), Flash Weasel, Boohoo (M) | **Trashgum8**: Flamingo (FR) |
-| 05:56 | **Tastycrousty9161**: Aurelicorn (MFR), Flamingo (MFR), Cabbit (FR) | **a4dworable**: Peppermint Penguin (MFR), Strawberry Hatchlings (MFR) |
-| 05:56 | **narcicil654**: Hedgehog (R) | **lovelydove480**: Hot Doggo (FR), Pig (FR), Crocodile (FR), Jester Dragon (FR) |
-| 05:45 | **Azamiscrt**: Angelic Mistletroll (N) ×18 | **Y2I01**: Ride-A-Pet Potion ×3 |
-| 05:45 | **roykingoftheworld**: Siamese Cat (F) | **melereget**: Fly-A-Pet Potion ×16, Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
