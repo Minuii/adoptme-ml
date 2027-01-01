@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 13:16 UTC by the scrape workflow._
+_Updated 2027-01-01 13:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 13:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 71,362 | 2027-01-01T13:15 |
-| elve | 52 | 103,787 | 2027-01-01T13:16 |
+| amvgg | 52 | 71,665 | 2027-01-01T13:25 |
+| elve | 52 | 104,512 | 2027-01-01T13:25 |
 
-## AMVGG completed trades: 260,114 total
+## AMVGG completed trades: 260,143 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 1,976 |
+| 2027-01-01 | 2,005 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 13:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:15 | **Skygui777**: Border Collie (FR), Propeller Hat, Fly-A-Pet Potion | **AlisaKisa1007**: Kangaroo (FR) |
-| 13:15 | **licycosmic**: Rhino, Golden Ladybug, Happy Duckling | **pinkytedslovie**: Fly-A-Pet Potion |
-| 13:15 | **Xavit_860**: Bat Dragon (FR), Mermicorn (N), Chocolate Chip Bat Dragon (FR) | **Cinzsins**: Orchid Butterfly (MFR) |
-| 13:15 | **muniradypa**: Snowshoe Hare (M) ×2 | **PARAZITKA14888**: Ride-A-Pet Potion |
-| 13:15 | **Pawiipowi**: Candicorn (FR), Cheetah (NR) | **Official_Izachar3**: Mermicorn (FR) |
-| 13:15 | **TWISTED_BLISSED**: Arctic Fox | **Svezaa_bulka**: Pupcake (MFR) |
-| 13:15 | **Zombie201597**: Gorilla (MR) | **Vika4ka20q**: Fly-A-Pet Potion |
-| 13:15 | **Frits_Snoek**: Aurelicorn (FR) | **Ugg2888**: Ride-A-Pet Potion ×10 |
-| 13:11 | **PH_HYPER**: Cabbit (FR), Candicorn (FR), Kangaroo (MFR), Aurelicorn (MFR), Ride-A-Pet Potion ×3, Pet Handler Pro Certificate | **adoptmegolden93**: Frost Dragon (FR) |
-| 13:11 | **clalouetciedh**: Dragonfly ×18 | **voicechattry1123**: Ride-A-Pet Potion |
-| 13:11 | **Galaxy_Princess8908**: Aurelicorn (FR) | **Jtariu**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2 |
-| 13:11 | **Xireyaa**: Sugar Glider (MFR), Arctic Fox (R) | **L17LYR0S3**: Hedgehog (R), Arctic Reindeer (FR) ×2, Bush Elephant (NFR), Munchkin Cat (NFR), Ring-Tailed Lemur (MFR), Ride-A-Pet Potion |
-| 13:11 | **J43R0M3**: Rainbow Maker, Candicorn | **st4rrysushi**: Haetae (FR) |
-| 13:11 | **Wooddd4565**: Chocolate Chip Bat Dragon (FR), Fly-A-Pet Potion, Ride-A-Pet Potion ×13 | **zahramarj9**: Arctic Reindeer (FR) |
-| 13:11 | **nafilow**: Rain Cloud Hat | **genirli**: Strawberry Hatchlings ×2 |
+| 13:21 | **vvsxlxx**: Fly-A-Pet Potion | **wi0qwi**: Gingerbread Friend (M) |
+| 13:21 | **papavhylohkax**: Fly-A-Pet Potion | **LagnerVove**: Frosty Glow Mega Neon Paint, Rose Quartz Glow Mega Neon Paint, Amethyst Skies Mega Neon Paint |
+| 13:21 | **1tzMarPort**: Munchkin Cat (MFR) | **skyess_divines**: Evil Unicorn (FR) |
+| 13:21 | **Slayqueen23079**: Grave Owl (M) | **Mymm2only**: Fly-A-Pet Potion ×2 |
+| 13:21 | **Evancito1972**: Happy Duckling (N) | **Mymm2only**: Ride-A-Pet Potion ×2 |
+| 13:21 | **nqxcll**: Aurelicorn (R) | **W1zeryy**: Chocolate Dutch Guinea Pig (N), Lebkuchilla (N) |
+| 13:21 | **Zombie201597**: Aurelicorn | **ush102738**: Sushi Penguin (N), Dragonfruit Fox ×2, Dango Penguins |
+| 13:21 | **P_PopqT**: Snowball Pug (MR) | **FallenHavens**: Fly-A-Pet Potion, Ride-A-Pet Potion ×3 |
+| 13:21 | **clalouetciedh**: Dragonfly ×18 | **000200020002TYS**: Ride-A-Pet Potion |
+| 13:21 | **Kavai_Summer3**: Ride-A-Pet Potion ×10, Pet Handler Pro Certificate | **Popopipila1**: Shark (R), Capricorn (FR), Apple Owl (R), Lavender Dragon (R), Snow Owl (R), White Amazon (R), Leviathan (FR), Chimera (R), Naga Dragon (R) |
+| 13:21 | **gggpppgggppp1**: Ride-A-Pet Potion, Fly-A-Pet Potion | **Popopipila1**: Axolotl (FR), Mecha Meow (FR) |
+| 13:21 | **YTKA_StrayKids**: Mrs. Whiskerpips (MFR) | **Brxtvnny**: Fly-A-Pet Potion ×2 |
+| 13:21 | **oda_dozaa037**: Fly-A-Pet Potion, Ride-A-Pet Potion | **prun_es**: Pancake Stack |
+| 13:21 | **Imjuliecokiewhite**: Goat (R) | **Zombie201597**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion |
+| 13:21 | **ImZaira5**: Field Mouse (MFR), Alley Cat, Flaming Fox | **sofcheke**: Ring-Tailed Lemur (MFR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
