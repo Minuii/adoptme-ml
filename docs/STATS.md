@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 00:11 UTC by the scrape workflow._
+_Updated 2027-01-01 00:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 00:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 46,349 | 2027-01-01T00:11 |
-| elve | 52 | 67,190 | 2027-01-01T00:10 |
+| amvgg | 52 | 46,526 | 2027-01-01T00:15 |
+| elve | 52 | 67,220 | 2027-01-01T00:16 |
 
-## AMVGG completed trades: 258,177 total
+## AMVGG completed trades: 258,178 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 39 |
+| 2027-01-01 | 40 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,7 @@ _Updated 2027-01-01 00:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 00:15 | **danaerabiosa**: Mini Pig (FR), Fallow Deer (FR), King Penguin (R), Maneki-Neko, Gecko | **metelitsa1234**: Dalmatian (FR) |
 | 00:11 | **TheRataYTQueso2**: Pomeranian (MR) | **wuwsweet**: Fly-A-Pet Potion |
 | 00:11 | **AMOANICOLE78**: Happy Clam (NR), Pig (R) | **AL1C3W0RLDD**: Cherry-On-Top |
 | 00:11 | **auntiexleah**: Crocodile (MFR) | **mor_2346**: Lion Cub (MFR) |
@@ -53,7 +54,6 @@ _Updated 2027-01-01 00:11 UTC by the scrape workflow._
 | 00:11 | **horusbo111**: Kangaroo (FR) | **m2gG8**: Pig (FR), Strawberry Hatchlings |
 | 00:11 | **VIIIYXZ**: Hyena (MFR), Moose Calf | **AltForGgg1**: Happy Clam (MFR) |
 | 00:11 | **Hxunted_lv**: Goose (R), Alpaca (R), Border Collie (R), Grave Owl | **laurina_laura**: Cryptid (FR) |
-| 00:01 | **dannysniche**: Undead Jousting Horse (MFR) | **12kyanni12k**: Hedgehog (FR), Sugar Glider (FR), Peppermint Penguin (FR), Peppermint Penguin, Mermicorn (R), Crocodile, African Wild Dog (FR), Kangaroo (FR), Munchkin Cat (FR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
