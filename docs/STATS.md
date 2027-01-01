@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 02:41 UTC by the scrape workflow._
+_Updated 2027-01-01 02:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 02:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 51,538 | 2027-01-01T02:41 |
-| elve | 52 | 74,193 | 2027-01-01T02:41 |
+| amvgg | 52 | 51,704 | 2027-01-01T02:45 |
+| elve | 52 | 74,215 | 2027-01-01T02:46 |
 
-## AMVGG completed trades: 258,577 total
+## AMVGG completed trades: 258,584 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 439 |
+| 2027-01-01 | 446 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,13 @@ _Updated 2027-01-01 02:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 02:45 | **dabbingunicorn2490**: Ride-A-Pet Potion | **Neroushi**: Crystal Egg ×18 |
+| 02:45 | **Glitteryrobot**: Pupcake, Shiver Wolf ×2, Wolf, Catte, Albino Bat, Bunny Swirl, Chilling Spider, Cold Cube | **Joey10_tt**: Polar Bear |
+| 02:45 | **Ceviche_970**: Turtle (FR), Turtle (R) | **mqriners**: Arctic Reindeer (FR) |
+| 02:45 | **LxckeHeart**: Bat Dragon (FR), Latte Kitsune (NFR) | **ValikLapochka**: Parrot (NFR), Giraffe (FR), Chocolate Chip Bat Dragon (FR), Arctic Reindeer (FR) |
+| 02:45 | **OG_Kylen44840**: Rhino (MFR) | **Miqaima_3**: Aurelicorn (FR), Cotton Candy Hat, Propeller Hat, Axolotl (NR), Pancake Stack |
+| 02:45 | **omeIody**: Rainbow Maker | **SeanThePrawn99**: Halo, Angel Wings, 2022 Birthday Confetti Cannon |
+| 02:45 | **tradeaccount_ca**: Munchkin Cat (NFR), Mermicorn (FR), Candicorn, Tiny Wings, Goat (R), Fly-A-Pet Potion | **bloodymedsss**: Goose (NFR) |
 | 02:41 | **pasha_zara**: Owl (FR), Chocolate Chip Bat Dragon (NFR) | **kokoMiddleman**: Parrot (NFR) |
 | 02:41 | **awdorina**: Crow (NFR), Cryptid (FR) ×2, Fairy Bat Dragon (FR) | **Diec19Nuevec**: Shadow Dragon (FR) |
 | 02:41 | **abbyissocool_lol**: Crystal Egg ×5 | **meowmeow15419**: Hooray |
@@ -47,13 +54,6 @@ _Updated 2027-01-01 02:41 UTC by the scrape workflow._
 | 02:41 | **Gl1ch3d_St4r**: Hot Doggo (R) | **Whitemen5323**: S'mores Raccoon (M), Lebkuchilla (MFR), Stray Cat Dragon (M), Skelicorn (M) |
 | 02:41 | **y_fluttershy**: Arctic Fox (R), Fallow Deer, Christmas Pudding Pup, Ride-A-Pet Potion ×9, Fly-A-Pet Potion ×5 | **bloodymedsss**: Cow (FR) |
 | 02:41 | **oraangejuiec**: Sushi Penguin (MFR), Ride-A-Pet Potion ×4 | **Oreooo_8ppp**: Strawberry Hatchlings ×3 |
-| 02:41 | **metiyil**: Aurelicorn, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **Sundaymeto**: Pig (R) |
-| 02:41 | **big_momma101dad**: Goose (NR) | **hotta_whp**: Phantom Dragon (M), Chocolate Chip Bat Dragon (FR) |
-| 02:41 | **ll5AZ**: Dolphin (N), Wyvern (N) | **Xxsunflower_watherxX**: Ride-A-Pet Potion |
-| 02:41 | **liyahbestiegorwl**: Koi Carp ×3, Love Bird, Sweetheart Rat (R), Toy Poodle, Happy Duckling, Red Fox, Musk Ox (R) | **Xxbbq_xX**: Haetyphoon |
-| 02:41 | **hhhauntedddd**: Fly-A-Pet Potion, Ride-A-Pet Potion | **zzsegundozz**: Pancake Stack |
-| 02:41 | **rrstockxadm**: Crystal Egg ×18 | **msgarcia4**: Ride-A-Pet Potion |
-| 02:41 | **Galaxy_King245**: Shark (NFR), Lebkuchilla | **SohaPoopSlays**: Silverback Gorilla (FR), Silverback Gorilla |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
