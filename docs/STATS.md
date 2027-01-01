@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 02:01 UTC by the scrape workflow._
+_Updated 2027-01-01 02:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 02:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 50,267 | 2027-01-01T02:01 |
-| elve | 52 | 72,168 | 2027-01-01T02:01 |
+| amvgg | 52 | 50,571 | 2027-01-01T02:11 |
+| elve | 52 | 72,719 | 2027-01-01T02:10 |
 
-## AMVGG completed trades: 258,474 total
+## AMVGG completed trades: 258,492 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 336 |
+| 2027-01-01 | 354 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,21 +39,21 @@ _Updated 2027-01-01 02:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 02:01 | **90dlp**: Ride-A-Pet Potion ×2 | **poopdok12345**: Ezo Flying Squirrel ×3, Fly-A-Pet Potion |
-| 02:01 | **pucheina_gogogo88**: King Bee (MFR), Happy Duckling (MFR) | **Cwqxlly**: Puffer Fish (MFR) |
-| 02:01 | **Alyssaok_2000**: Aurelicorn, Ride-A-Pet Potion ×3 | **Konzeqt**: Pig (R) |
-| 02:01 | **forgettableh**: Balloon Unicorn (FR) | **Ariwsfx**: Pretty Pony (MFR), Moon Rabbit (MR), Great Pyrenees (M), Dango Penguins (MFR), Zombie Wolf (MFR), 2022 Birthday Party Horn, Spring Bunny Hood, Cherry-On-Top, Unicorn Horn, Shark Puppy (FR) |
-| 02:01 | **SEBASTIAN_030513**: Parrot (FR), Cow (FR) | **Adoptme_Trading2027**: Owl (F) |
-| 02:01 | **thim_chest90**: Chicken Hat | **GVORqW**: Dance of Hatchlings Sticker ×2 |
-| 02:01 | **jrlap53**: Lion (R) | **me0owyysz**: Crocodile (R) |
-| 02:01 | **jeffo_yutobe1**: Jester Dragon (MFR), Crocodile (FR), Aurelicorn (R), Aurelicorn, Strawberry Hatchlings (FR), Frost Fury (R) | **4cosha**: Evil Unicorn (FR) |
-| 01:56 | **VICTOR_AV01**: Dalmatian (MFR), Dalmatian (NFR), Elephant (MFR) ×2, Cow, Puffin, Ride-A-Pet Potion | **TheRealXTentacionXX**: Crow (MFR) |
-| 01:56 | **ajdij39wq8d**: Parrot (FR) | **xd_xd3493**: Hedgehog (FR), Turtle (NFR), Siamese Cat (R), Pig (R), Frost Fury (R) |
-| 01:56 | **Trouble_Maker610**: Violet Friend (M), Sunflower Friend (M), Ruddy Duck ×2, Caramelgeist | **VIP_G74**: Ride-A-Pet Potion |
-| 01:56 | **JuhhxDoll**: Halloween White Skull Hat, Flower Beret, Ride-A-Pet Potion | **rainbow72679**: Fly-A-Pet Potion |
-| 01:56 | **deadpo0l293**: Aurelicorn | **ANDREALUNA10**: Ride-A-Pet Potion ×8 |
-| 01:56 | **sopi16015**: Sloth (FR), Catte | **XxpsxX_X1**: Chocolate Dutch Guinea Pig, Ghost Chick |
-| 01:56 | **igustojo**: Cryptid (FR), Munchkin Cat (MFR), Dragonfruit Fox (MFR) | **I_loveAllAnimals102**: Cryptid (NFR) |
+| 02:11 | **En2008z**: Shadow Dragon (FR), Frost Dragon (FR) | **IM4NNEX0**: Bat Dragon (FR), Chicken (MFR), Evil Rock (MFR), English Sheepdog (MFR), Ride-A-Pet Potion ×4 |
+| 02:11 | **tyviull**: Arctic Reindeer (FR) | **meowing_lk**: Goose (FR), Red Dutch Guinea Pig, Lebkuchilla, Fly-A-Pet Potion, Easter Bunny ×2 |
+| 02:11 | **zakytakynooob**: Aurelicorn (MFR), Baku (MFR), Chameleon (MFR), Firefly (MFR), Golden Ladybug (MFR), Shark (MFR), Super Saru (MFR), Peach Owl (MFR), Clementine Owl (MFR), Koala (MFR), Gecko (MFR), Tanuki (MFR) | **CujoAndVader**: Peppermint Penguin (MFR) |
+| 02:11 | **blossomypinks**: Dodo (R) | **jordiyordi**: Fly-A-Pet Potion |
+| 02:11 | **blossomypinks**: Zombie Wolf | **Wockillzzz2**: Fly-A-Pet Potion |
+| 02:11 | **zfjsfitst55**: Pig (FR) | **aloiv484**: Ride-A-Pet Potion ×13 |
+| 02:11 | **renleaf090640**: Cow (FR), Sugar Glider (FR), Alpaca (FR), Turtle (FR) ×2, Candyfloss Chick (FR), Candicorn, Munchkin Cat, Candicorn (NFR), Tortoiseshell Guinea Pig ×2 | **meisluvadoptme**: Frost Dragon (FR) |
+| 02:11 | **soniks554**: Holly Moth (M) | **Corelisss**: Ride-A-Pet Potion |
+| 02:11 | **Glitteryrobot**: Water Rabbit, Ghost Bunny (R), Flower Power Duckling, Candy Cane Snail | **livelycouture**: Alley Cat |
+| 02:11 | **M3ntaIIyUnstabIeGold**: Cow (FR) | **arcoz0309**: Chocolate Chip Bat Dragon (FR) |
+| 02:11 | **veronica_0342**: Werewolf (MFR), Arctic Reindeer (MFR) | **l1delx**: Pelican (MFR) |
+| 02:11 | **Loxed_01**: Ride-A-Pet Potion ×2 | **meoweskat**: Haetyphoon |
+| 02:11 | **bladedzss**: Balloon Unicorn (NFR) | **esabella0_o**: Giant Panda (NFR) |
+| 02:11 | **aqwrty9**: Cherry-On-Top, Spring Bunny Hood, Happy Duckling (MFR), Fly-A-Pet Potion | **Isagames109p**: Alpaca (FR) |
+| 02:11 | **Demon_alternacc**: Snow Monkey (MFR), Yeti (MFR) | **aqwrty9**: Arctic Reindeer (FR) |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
