@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 08:41 UTC by the scrape workflow._
+_Updated 2027-01-01 08:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-01 08:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 62,631 | 2027-01-01T08:41 |
-| elve | 52 | 91,437 | 2027-01-01T08:40 |
+| amvgg | 52 | 62,777 | 2027-01-01T08:45 |
+| elve | 52 | 91,493 | 2027-01-01T08:46 |
 
-## AMVGG completed trades: 259,359 total
+## AMVGG completed trades: 259,363 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-01 | 1,221 |
+| 2027-01-01 | 1,225 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
 | 2026-12-29 | 5,763 |
@@ -39,6 +39,10 @@ _Updated 2027-01-01 08:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:45 | **christichan_345**: Reindeer Dragon ×3 | **Queen_BobaGirlx**: Crystal Egg ×18 |
+| 08:45 | **TMDung20**: Fly-A-Pet Potion | **uwoniexz**: Ride-A-Pet Potion ×2 |
+| 08:45 | **p4lerii**: Chocolate Dutch Guinea Pig, Chipmunk (N) | **Ctzy_naa**: Rain Boots, Cotton Candy Hat |
+| 08:45 | **Hope4uall**: Lynx (R) | **Yana_girlOw**: Snow Owl (R) |
 | 08:41 | **Elmasinsano_392**: Fly-A-Pet Potion ×15 | **piripitiflautica2309**: Turtle (FR) |
 | 08:41 | **stdseg32**: Tilcayo | **melynagamer3**: Frost Fury (FR) |
 | 08:41 | **starlight_shimmers2**: Boohoo (M), Kiwi Kiwi, Halloween White Skeleton Dog | **hxcrtw1**: Fly-A-Pet Potion |
@@ -50,10 +54,6 @@ _Updated 2027-01-01 08:41 UTC by the scrape workflow._
 | 08:41 | **Kirik0Lol**: Fly-A-Pet Potion, Lebkuchilla, Chocolate Dutch Guinea Pig ×2 | **pianuevo17**: Goldhorn (NR) |
 | 08:41 | **kittenF87**: Hot Doggo (R), Ride-A-Pet Potion | **Adopt_LAFI**: Hot Doggo (FR) |
 | 08:41 | **add_itspartytime097**: Angelic Mistletroll ×18 | **cutykitty0521**: Ride-A-Pet Potion |
-| 08:41 | **add_itspartytime097**: Snowshoe Hare ×18 | **cutykitty0521**: Ride-A-Pet Potion |
-| 08:31 | **random_3102**: Werewolf (R), Ride-A-Pet Potion, Husky, Albino Bat | **minecraftpio2007**: Shark Puppy (R) |
-| 08:31 | **MysticArrowHero9138**: Crystal Egg ×18 | **1kwxc**: Ride-A-Pet Potion |
-| 08:31 | **XXBagasGaming**: Angelic Mistletroll, Black-Footed Ferret, Ginger Cat ×3, Grinmoire, Little Lamb ×3, Onza, Snowy Bear ×5, Clockwork Mouse ×3 | **disorderline**: Snowy Fox |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
