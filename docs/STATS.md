@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 07:41 UTC by the scrape workflow._
+_Updated 2027-01-02 07:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 07:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 63,260 | 2027-01-02T07:41 |
-| elve | 53 | 93,962 | 2027-01-02T07:40 |
+| amvgg | 53 | 63,393 | 2027-01-02T07:45 |
+| elve | 53 | 94,020 | 2027-01-02T07:46 |
 
-## AMVGG completed trades: 264,431 total
+## AMVGG completed trades: 264,458 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 1,442 |
+| 2027-01-02 | 1,469 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 07:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:41 | **kacang0106**: Arctic Reindeer (FR) | **catbonbon23**: Cabbit (FR), Aurelicorn, Spring Bunny Hood, Owlbear (R) |
-| 07:41 | **scyo_lysc**: Cryptid (FR), Chocolate Chip Bat Dragon (FR), German Shepherd (R), Candicorn (FR), Propeller Hat, Bready Necklace, Chocolate Chip Bat Dragon Backpack | **iliterallylovedogs**: Balloon Unicorn (FR) |
-| 07:41 | **n34ri4hd4n311e**: Snowy Fox ×18 | **Alizyeg**: Ride-A-Pet Potion ×3 |
-| 07:41 | **itsGabriel_lucky682**: Reindeer Dragon ×18 | **Cjt926_mymain**: Ride-A-Pet Potion |
-| 07:36 | **ThegamerMC4**: Chocolate Chip Bat Dragon (FR) | **FoxyChanU3U**: Peppermint Penguin (R), Polar Bear (FR), Ride-A-Pet Potion ×5 |
-| 07:36 | **tabanhhghsbsjd**: Strawberry Shortcake Bat Dragon (NFR), Elephant (R) | **millionmoloko**: Chocolate Chip Bat Dragon (FR), Fairy Bat Dragon (FR) ×2, Peppermint Penguin (R), Fly-A-Pet Potion |
-| 07:36 | **sharmine_langs**: Crystal Egg ×18 | **MapleLull**: Ride-A-Pet Potion |
-| 07:36 | **cutie_urini**: Candicorn | **gogolchmogol82**: Strawberry Hatchlings ×2, Lebkuchilla |
-| 07:36 | **AZKENT01**: Dalmatian (FR) | **chopanda1004**: Chocolate Chip Bat Dragon (R), Fairy Bat Dragon (R), Pet Handler Pro Certificate |
-| 07:36 | **lisalixzahablueback**: Milk Choccybunny (M), Thunderfisher (M) | **albina_52uwu**: Ride-A-Pet Potion |
-| 07:31 | **teadan0**: Aurelicorn | **L_person21**: Kitty Bat (M), Ride-A-Pet Potion |
-| 07:31 | **lovlee61**: Burger Bear (MFR), Candicorn | **BrxkenMirrxr_Http**: Mule (MFR), Mermaid Mansion |
-| 07:31 | **CookieGothic**: Munchkin Cat (R) | **revzaos**: Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×3 |
-| 07:31 | **Cute_Kayla225**: Frost Dragon (FR), Siamese Cat (MFR), Arctic Reindeer (R), Strawberry Hatchlings ×3, Fly-A-Pet Potion, Pet Handler Pro Certificate | **pyonyo1130**: Balloon Unicorn (NFR) |
-| 07:31 | **florence_23111**: Angelic Mistletroll ×7 | **lILyn_xo**: Mochi Meow ×3 |
+| 07:45 | **Usudidksk**: Reindeer (MFR), Tiny Wings, Spring Bunny Hood, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **KinaToons**: Mermicorn |
+| 07:45 | **robloxminecraft2552**: Snowshoe Hare ×5 | **c4tGVRL_p**: Cattuccino |
+| 07:45 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **c4tGVRL_p**: Ride-A-Pet Potion |
+| 07:45 | **leniel266**: Ribbon Seal (M), Red Panda (M), Goldhorn, Classic Trade Stand, Black Rhino, Parakeet, Poodle, Teddy Bear Friend | **Ifs418**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 07:45 | **ZapotLuckya1364**: Snowshoe Hare (M) ×18 | **camiilita_7w7**: Aurelicorn |
+| 07:45 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **PokeNinna**: Ride-A-Pet Potion, Cracked Egg |
+| 07:45 | **ZapotLuckya1364**: Snowshoe Hare (M) ×18 | **add_itspartytime097**: Strawberry Hatchlings |
+| 07:45 | **Zuminkikiki**: Fly-A-Pet Potion | **iq0twix**: Waffle Wyrm (M) |
+| 07:45 | **mwafullyy**: Chocolate Chip Bat Dragon (FR), Harp Seal, Ride-A-Pet Potion ×4 | **Korea_minsungs**: Strawberry Shortcake Bat Dragon (FR) |
+| 07:45 | **drea_1992**: Cattuccino (M) | **vlv_var1kiz1488868**: Snowshoe Hare (M) ×2 |
+| 07:45 | **Slushyunicorn0**: Cryptid (FR), Bush Elephant (NFR), Diamond Butterfly (FR), Jellyfish (MFR), Unicorn Horn | **alaa2prettyy**: Sugar Glider (MFR) |
+| 07:45 | **ysaazik_0**: Pig (FR), Spring Bunny Hood | **Karamellka497**: Strawberry Tortle |
+| 07:45 | **DXNIEL_VT2**: Magic House Door, Classic Trade Stand, Gumball Caterpillar (M) | **Itz_CoffeeMochi**: Black Scooter |
+| 07:45 | **luuuuker1**: Parrot (FR) | **sheistherealqueen7**: Balloon Unicorn (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 |
+| 07:45 | **linksss12401**: Chameleon ×4 | **Za_Zizi**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
