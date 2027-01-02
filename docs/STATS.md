@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 13:11 UTC by the scrape workflow._
+_Updated 2027-01-02 13:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 13:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 73,753 | 2027-01-02T13:11 |
-| elve | 53 | 109,090 | 2027-01-02T13:11 |
+| amvgg | 53 | 73,940 | 2027-01-02T13:15 |
+| elve | 53 | 109,106 | 2027-01-02T13:16 |
 
-## AMVGG completed trades: 265,531 total
+## AMVGG completed trades: 265,539 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,542 |
+| 2027-01-02 | 2,550 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,6 +39,14 @@ _Updated 2027-01-02 13:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:15 | **sveonghyeon**:  | **AWFAEWf329**:  |
+| 13:15 | **L3XXIIQN**:  | **scarIetashes**:  |
+| 13:15 | **Ana_Thereza7**:  | **0MGST3LL4XO**:  |
+| 13:15 | **sleepysmi**:  | **Ndjdndm88**:  |
+| 13:15 | **Yayay8387**:  | **lercheeg1234**:  |
+| 13:15 | **Sisya_typaya**:  | **JCTaripe16**:  |
+| 13:15 | **Skygui777**:  | **miicxza**:  |
+| 13:15 | **4f1f4h_1087**:  | **aziatka_247**:  |
 | 13:11 | **KENMMA_1016**:  | **shesheshy**:  |
 | 13:11 | **Gamerqueen1255**:  | **tyviull**:  |
 | 13:11 | **trade11759**:  | **84382g**:  |
@@ -46,14 +54,6 @@ _Updated 2027-01-02 13:11 UTC by the scrape workflow._
 | 13:11 | **Tomatoxxxblizzard**:  | **1tzMarPort**:  |
 | 13:11 | **parrot_loveraddic**:  | **shmurumey**:  |
 | 13:11 | **is_all00**:  | **U_sulla**:  |
-| 13:11 | **Quizzaff**:  | **margo_rinchik**:  |
-| 13:11 | **sadlostbunnie**:  | **66mint_99**:  |
-| 13:11 | **Rainey_39**:  | **bloodymedsss**:  |
-| 13:11 | **hikaow1w**:  | **uthfuj15**:  |
-| 13:11 | **priorlovers**:  | **Mimikoko751**:  |
-| 13:11 | **henrissy0**:  | **elenaxxsd**:  |
-| 13:11 | **smaIIstpaws**:  | **h4_cd**:  |
-| 13:11 | **smaIIstpaws**:  | **h4_cd**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
