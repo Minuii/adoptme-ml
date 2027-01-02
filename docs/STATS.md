@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 20:41 UTC by the scrape workflow._
+_Updated 2027-01-02 20:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 20:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 89,316 | 2027-01-02T20:41 |
-| elve | 53 | 131,717 | 2027-01-02T20:40 |
+| amvgg | 53 | 89,509 | 2027-01-02T20:45 |
+| elve | 53 | 131,792 | 2027-01-02T20:46 |
 
-## AMVGG completed trades: 267,599 total
+## AMVGG completed trades: 267,653 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 4,610 |
+| 2027-01-02 | 4,664 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 20:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:41 | **GI4MMAGL4SMX0**:  | **Miyakox1**:  |
-| 20:41 | **Ch1efsi**:  | **GI4MMAGL4SMX0**:  |
-| 20:41 | **ELL4SV1BEY**:  | **x_starvibesz**:  |
-| 20:41 | **GustyClod6115**:  | **12kyanni12k**:  |
-| 20:41 | **dayavina**:  | **Nick_on1Ipad**:  |
-| 20:41 | **ParrotHarry1**:  | **mesmerizcd**:  |
-| 20:41 | **Cupidschokehold5**:  | **Doggylovertucker**:  |
-| 20:41 | **koraaa43**:  | **AriSuperGirl2021**:  |
-| 20:41 | **DumbBlocky**:  | **lnactiveWords**:  |
-| 20:41 | **DuckyMuffinz**:  | **milotaikgamer**:  |
-| 20:41 | **Fiomo0n**:  | **adorxsean**:  |
-| 20:41 | **Jogurcik322**:  | **Siren_AriaBlaze**:  |
-| 20:41 | **Ameera_109**:  | **Cwqxlly**:  |
-| 20:41 | **pr0klyat4ya1**:  | **belltiny**:  |
-| 20:36 | **Abomkw**:  | **rxberta_01**:  |
+| 20:45 | **artennt**:  | **veloterw**:  |
+| 20:45 | **yuemiux**:  | **L0velyCh4e**:  |
+| 20:45 | **flex0mp**:  | **GVORqW**:  |
+| 20:45 | **84382g**:  | **aestumi**:  |
+| 20:45 | **MaryanaDDi**:  | **Tomlover57**:  |
+| 20:45 | **gothicklover**:  | **bignicker033**:  |
+| 20:45 | **menjivarm**:  | **Meet_wm**:  |
+| 20:45 | **valen_proo10**:  | **not_bety1**:  |
+| 20:45 | **demon00006666**:  | **GalaxyCat_X5**:  |
+| 20:45 | **lollucio251**:  | **AriSuperGirl2021**:  |
+| 20:45 | **whoscrxsz**:  | **Fluffbxiii25**:  |
+| 20:45 | **AliceAvokadi**:  | **AshNeedsTheHolyWater**:  |
+| 20:45 | **Higher_Tiers**:  | **oh_eql**:  |
+| 20:45 | **qwo0wer1**:  | **Mexicoisthebest64**:  |
+| 20:45 | **wiw3838**:  | **Aminapro111222**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
