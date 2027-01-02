@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 06:16 UTC by the scrape workflow._
+_Updated 2027-01-02 06:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 06:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 60,567 | 2027-01-02T06:15 |
-| elve | 53 | 89,487 | 2027-01-02T06:16 |
+| amvgg | 53 | 60,871 | 2027-01-02T06:25 |
+| elve | 53 | 90,130 | 2027-01-02T06:25 |
 
-## AMVGG completed trades: 264,226 total
+## AMVGG completed trades: 264,251 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 1,237 |
+| 2027-01-02 | 1,262 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 06:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:15 | **GxldenPxlm**: Peppermint Penguin (R), Vampire Dragon (NFR), Midnight Dragon (NFR), Slimingo (MFR), Dracula Parrot (MFR), Skelicorn (MFR), Stray Cat Dragon (M) | **10_popasuh**: Evil Unicorn (FR) |
-| 06:15 | **xxxarix20**: Cryptid (FR) | **Jelly6at**: Sugar Glider ×2, Arctic Fox (NFR), Pig |
-| 06:15 | **liyah10707**: Owl (FR), Meerkat | **ParrotHarry1**: Safari Egg |
-| 06:15 | **CAXAPOKmrgx**: Cow (R), Pig (NFR), Ride-A-Pet Potion, Purrowl | **Mini_andriw**: Dalmatian (FR) |
-| 06:15 | **roykingoftheworld**: Strawberry Shortcake Bat Dragon (FR), Arctic Tern (M), Persian Cat (M) | **kekang217**: Aurelicorn ×6 |
-| 06:15 | **ilovegoreart**: Alley Cat (NFR), Candy Hare (MFR) | **phonky_phonkacc2**: Unicorn Horn, 2022 Birthday Cake |
-| 06:15 | **lovlee61**: Aurelicorn | **lrayrayl22**: Bauble Buddies (MFR) |
-| 06:15 | **leoncitoUwU12345**: Fly-A-Pet Potion ×9, Ride-A-Pet Potion, Chocolate Dutch Guinea Pig (R), Chocolate Dutch Guinea Pig, Lamb | **02_Hxl**: Kangaroo (FR) |
-| 06:15 | **AnnLiam**: Majestic Pony (R) | **memori_193**: Latte Kitsune (R) |
-| 06:15 | **robloxer_3614**: Munchkin Cat (R), Rock (N), Teddy Bear Friend | **Car1os_xd**: Bush Elephant (R) |
-| 06:15 | **juny0ungroblox**: Clockwork Mouse ×5 | **tipp2x**: Clockwork Mouse (N) |
-| 06:15 | **roykingoftheworld**: Candicorn (FR), Kangaroo (FR) | **djitconmemay123**: Aurelicorn (R) ×2, Aurelicorn ×2, Strawberry Hatchlings |
-| 06:15 | **charniiiq**: Fly-A-Pet Potion, Puptune | **Kapybara_Serbian**: Dango Penguins (FR) |
-| 06:15 | **keiy_rblx**: Peppermint Penguin (R), Sea Slug, Arctic Fox | **khaoixx**: Arctic Reindeer (FR) |
-| 06:06 | **cosa_azul**: Crocodile (MFR), Cabbit (R), Cabbit ×2, Chocolate Chip Bat Dragon (FR), Sugar Glider (R), Flamingo (FR), Crocodile (FR), Crocodile (R) ×2, Shark Puppy (R) ×3, Arctic Fox (FR), Sea Slug, Castle Hermit Crab (M), Ice Wolf | **sharksrskary**: Frost Dragon (NFR) |
+| 06:25 | **Robloxahmedyxc**: Ride-A-Pet Potion ×18 | **Alycialolpop1**: Candicorn |
+| 06:25 | **donnotinteract**: Hamster (MFR) | **wonhotimes**: Ride-A-Pet Potion ×5 |
+| 06:25 | **cutielavv**: Winged Horse (FR) | **ratatyu345gg**: Ride-A-Pet Potion |
+| 06:25 | **Coralmnm**: Frosty Glow Mega Neon Paint | **kkimssak**: Ride-A-Pet Potion |
+| 06:25 | **Pawiipowi**: Tilcayo | **Death000285**: Spring Bunny Hood, Great Pyrenees (N), Billy Goat |
+| 06:25 | **shy0_X**: Strawberry Shortcake Bat Dragon (R), Aurelicorn (N), Sugar Glider, Fly-A-Pet Potion, Ride-A-Pet Potion | **rastafarismo10**: Chocolate Chip Bat Dragon (NFR) |
+| 06:25 | **xNEWPERSPECTIVEx**: Chocolate Chip Bat Dragon (R), Goose (R) | **yupihamburger**: Peppermint Penguin (NFR) |
+| 06:25 | **Expelliarmus36**: African Wild Dog (FR), Chocolate Dutch Guinea Pig (MFR) | **Jamesbola6721**: Albino Monkey (MFR) |
+| 06:25 | **Skeedygoressalt**: Chocolate Chip Bat Dragon (NFR), Munchkin Cat (N) ×3, Strawberry Hatchlings (R) | **Robloxian8090**: Owl (FR) |
+| 06:25 | **soficaramelito890**: Giant Panda (R), Strawberry Hatchlings, Fly-A-Pet Potion, Pet Handler Pro Certificate, Ride-A-Pet Potion ×3 | **lockefoo**: Crow (FR) |
+| 06:25 | **cutesyiza**: Dango Penguins (MFR), Snow Monkey (MFR), Spring Bunny Hood | **fluffyunicorns_932**: Monkey King (FR), Cow (FR) |
+| 06:25 | **cutesyiza**: Silly Duck (MFR), Kiwi (MFR) | **Z1NCHES**: Elephant (NFR) |
+| 06:25 | **deathhrosee**: Fly-A-Pet Potion | **superfangirlofponies**: Ice Tub |
+| 06:21 | **ar1aa_s**: Cow (FR) ×2, Turtle (NFR), Haetae, Spring Bunny Hood, Spring Bunny Nose | **enadalhade**: Cow (MFR) |
+| 06:21 | **Bisky_baconNow**: Panda | **soonki_0325**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
