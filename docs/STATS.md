@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 15:26 UTC by the scrape workflow._
+_Updated 2027-01-02 15:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 15:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 78,318 | 2027-01-02T15:26 |
-| elve | 53 | 115,400 | 2027-01-02T15:25 |
+| amvgg | 53 | 78,473 | 2027-01-02T15:31 |
+| elve | 53 | 115,486 | 2027-01-02T15:31 |
 
-## AMVGG completed trades: 266,031 total
+## AMVGG completed trades: 266,060 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 3,042 |
+| 2027-01-02 | 3,071 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 15:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:26 | **KsuKsuVzlomali**:  | **Aversa2012**:  |
-| 15:26 | **Dontrymeomm**:  | **ulxtraviolence**:  |
-| 15:26 | **tjnymatcha**:  | **Aplicator312**:  |
-| 15:26 | **MOSHIII223**:  | **Antoninka_xv110**:  |
-| 15:26 | **heartofsorr0w**:  | **Kel2oppy**:  |
-| 15:26 | **henrissy0**:  | **bad_boss1235**:  |
-| 15:26 | **amvggacc33**:  | **TR0PICSXROSI**:  |
-| 15:26 | **epvshka**:  | **Siren_AriaBlaze**:  |
-| 15:26 | **opkvbdw**:  | **iuniblak0**:  |
-| 15:26 | **SparkleHusky12**:  | **Ninayams**:  |
-| 15:26 | **KleopatraSug**:  | **FrostClub5**:  |
-| 15:26 | **darz876**:  | **02_Hxl**:  |
-| 15:26 | **avqrly**:  | **curomi3413**:  |
-| 15:26 | **syavcas**:  | **kajaterezka**:  |
-| 15:26 | **Azamiscrt**:  | **HOCOKKU**:  |
+| 15:31 | **mysja8891**:  | **likittiek**:  |
+| 15:31 | **Safari_Slushie**:  | **0Neizvestnost0**:  |
+| 15:31 | **zakytakynooob**:  | **Lisfps123**:  |
+| 15:31 | **xmikaeq**:  | **M4rstr0picsx0**:  |
+| 15:31 | **ljwempire777**:  | **M4rstr0picsx0**:  |
+| 15:31 | **jannahissoswaggy**:  | **svetap112233**:  |
+| 15:31 | **TheGamerNoob555Xd**:  | **HaramiHUN**:  |
+| 15:31 | **syavcas**:  | **kajaterezka**:  |
+| 15:31 | **Timurxcnh**:  | **Yaguer10**:  |
+| 15:31 | **zoe_italiania**:  | **fd43730**:  |
+| 15:31 | **natalli7a**:  | **Babielily1**:  |
+| 15:31 | **zoe_italiania**:  | **sunday0_01**:  |
+| 15:31 | **Astral_Knight3**:  | **nabi_tci**:  |
+| 15:31 | **Ohkayii**:  | **Siren_AriaBlaze**:  |
+| 15:31 | **yeetimaheadout7**:  | **corruptedbyIove**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
