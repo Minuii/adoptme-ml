@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 08:26 UTC by the scrape workflow._
+_Updated 2027-01-02 08:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 08:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 64,636 | 2027-01-02T08:25 |
-| elve | 53 | 95,995 | 2027-01-02T08:25 |
+| amvgg | 53 | 64,791 | 2027-01-02T08:31 |
+| elve | 53 | 96,056 | 2027-01-02T08:31 |
 
-## AMVGG completed trades: 264,572 total
+## AMVGG completed trades: 264,586 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 1,583 |
+| 2027-01-02 | 1,597 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 08:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:31 | **TYTkuza2**:  | **KotMonster7**:  |
+| 08:31 | **IceCreamMiloCookies**:  | **jjjerrke12**:  |
+| 08:31 | **Mycolosas**:  | **c313f4_r31e4h61129**:  |
+| 08:31 | **muniradypa**:  | **utyryuto**:  |
+| 08:31 | **Nastikstanos_2018**:  | **taburetkablo**:  |
+| 08:31 | **ppinkeemi**:  | **lcmhuman**:  |
+| 08:31 | **omlisage_amvgg**:  | **8enjineji**:  |
+| 08:31 | **fyffddt5**:  | **Slayqueen23079**:  |
+| 08:31 | **BLACKGLITTERKITTY**:  | **bacconehair56**:  |
+| 08:31 | **AAAAAimstream**:  | **haxr3n**:  |
+| 08:31 | **PraisesRBLX**:  | **theking_56yt**:  |
+| 08:31 | **ssuinzx**:  | **rhdsfgdhdd**:  |
+| 08:31 | **kr1sp1h**:  | **graysonafkgrinding**:  |
+| 08:31 | **Kotosonoha**:  | **rhdsfgdhdd**:  |
 | 08:25 | **AizenLuq**:  | **OXQBR**:  |
-| 08:25 | **ZapotLuckya1364**:  | **TadeoOblox123**:  |
-| 08:25 | **ghxulbeing**:  | **cafelle2O2**:  |
-| 08:25 | **lilmisschaso**:  | **Lizetta1e21**:  |
-| 08:25 | **camiilita_7w7**:  | **02_Hxl**:  |
-| 08:25 | **The_WindowCleaner**:  | **8cherri**:  |
-| 08:25 | **Xcyyjgtyhgf**:  | **w0onlll**:  |
-| 08:25 | **xNEWPERSPECTIVEx**:  | **Dark_angeliqop**:  |
-| 08:25 | **Yasaas13**:  | **Mymchey**:  |
-| 08:25 | **Walerishka_sim2214**:  | **rhdsfgdhdd**:  |
-| 08:25 | **Ashlyn_annLen**:  | **Sunfl0werBee17**:  |
-| 08:25 | **hopia00**:  | **Sunfl0werBee17**:  |
-| 08:25 | **krabik_514**:  | **the3reveng**:  |
-| 08:25 | **gusandsooky**:  | **pinkunicorngoat8**:  |
-| 08:25 | **roykingoftheworld**:  | **Desir3dsphinx**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
