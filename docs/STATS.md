@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 08:41 UTC by the scrape workflow._
+_Updated 2027-01-02 08:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 08:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 65,124 | 2027-01-02T08:41 |
-| elve | 53 | 96,697 | 2027-01-02T08:40 |
+| amvgg | 53 | 65,261 | 2027-01-02T08:45 |
+| elve | 53 | 96,758 | 2027-01-02T08:46 |
 
-## AMVGG completed trades: 264,622 total
+## AMVGG completed trades: 264,623 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 1,633 |
+| 2027-01-02 | 1,634 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,6 +39,7 @@ _Updated 2027-01-02 08:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 08:45 | **Baby_CuteJenny**:  | **c0l1sh**:  |
 | 08:41 | **realacckeira8v**:  | **yxvhchcgxyf_1234**:  |
 | 08:41 | **Azamiscrt**:  | **YourHomelessFriend**:  |
 | 08:41 | **Vxxiraaa**:  | **Coolcookieed**:  |
@@ -53,7 +54,6 @@ _Updated 2027-01-02 08:41 UTC by the scrape workflow._
 | 08:41 | **yviiji**:  | **Quint0nxn**:  |
 | 08:41 | **Quint0nxn**:  | **cjay_pogi**:  |
 | 08:41 | **Xcyyjgtyhgf**:  | **yamahalmao**:  |
-| 08:41 | **Fracti0us**:  | **chl0egang2015**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
