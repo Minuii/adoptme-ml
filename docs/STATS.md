@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 16:26 UTC by the scrape workflow._
+_Updated 2027-01-02 16:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 16:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 80,421 | 2027-01-02T16:26 |
-| elve | 53 | 118,546 | 2027-01-02T16:25 |
+| amvgg | 53 | 80,609 | 2027-01-02T16:30 |
+| elve | 53 | 118,617 | 2027-01-02T16:31 |
 
-## AMVGG completed trades: 266,344 total
+## AMVGG completed trades: 266,349 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 3,355 |
+| 2027-01-02 | 3,360 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,6 +39,11 @@ _Updated 2027-01-02 16:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 16:31 | **artemihhx**:  | **lolacc1234567890**:  |
+| 16:31 | **Nastia_14729**:  | **huntssr**:  |
+| 16:31 | **luvyerh**:  | **zebre_2013**:  |
+| 16:31 | **Ugg2888**:  | **Mycolosas**:  |
+| 16:31 | **OliviaTusja**:  | **atweakk**:  |
 | 16:26 | **amvggholder**:  | **maddy_maee08**:  |
 | 16:26 | **auntiexleah**:  | **Sonya73p**:  |
 | 16:26 | **onyx11414**:  | **purinmym3ow**:  |
@@ -49,11 +54,6 @@ _Updated 2027-01-02 16:26 UTC by the scrape workflow._
 | 16:26 | **teachmespinjitzu**:  | **ILOOOVEEEEBELLY303**:  |
 | 16:26 | **Ldshadowleopard2**:  | **Yliya231010**:  |
 | 16:26 | **aqwrty9**:  | **Mx1shu**:  |
-| 16:26 | **megaicyporcupine**:  | **Will0w_LIGHT2021**:  |
-| 16:26 | **guebocioconsal**:  | **sigmaizzmailovvvv2**:  |
-| 16:26 | **muniradypa**:  | **Beutexbenzz**:  |
-| 16:26 | **Valzynxx**:  | **kiraaqqw**:  |
-| 16:26 | **sveonghyeon**:  | **You_ugly12389**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
