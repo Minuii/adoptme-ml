@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 19:01 UTC by the scrape workflow._
+_Updated 2027-01-02 19:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 19:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 85,819 | 2027-01-02T19:00 |
-| elve | 53 | 126,286 | 2027-01-02T19:01 |
+| amvgg | 53 | 86,192 | 2027-01-02T19:11 |
+| elve | 53 | 127,131 | 2027-01-02T19:10 |
 
-## AMVGG completed trades: 267,114 total
+## AMVGG completed trades: 267,155 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 4,125 |
+| 2027-01-02 | 4,166 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 19:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:01 | **Unicornisrobloxhater**:  | **CukiekawaiiYT**:  |
-| 19:01 | **rhdsfgdhdd**:  | **avoxmunk**:  |
-| 19:01 | **Ad0ptm3_g1ve**:  | **Nayelis_gaming**:  |
-| 19:01 | **pixfulplayz**:  | **XSparkle_cloud**:  |
-| 19:01 | **Mariyansofi**:  | **OliWest03**:  |
-| 19:01 | **Yasaas13**:  | **cjay_pogi**:  |
-| 19:01 | **Ira_20086**:  | **6evesvokhaha**:  |
-| 19:01 | **muniradypa**:  | **Adop_mi03112**:  |
-| 19:01 | **ReoPoji**:  | **koraaa43**:  |
-| 19:01 | **waruKosh**:  | **gidrent**:  |
-| 19:01 | **tyviull**:  | **yggtf6yfrzr**:  |
-| 19:01 | **Dorian_starlets**:  | **KebapciHasann**:  |
-| 19:01 | **Alice_2ndaccount**:  | **Bamboleylo2026**:  |
-| 19:01 | **ferrofl7**:  | **ruji9010**:  |
-| 19:01 | **vampzhexrt**:  | **qsickr**:  |
+| 19:11 | **muniradypa**:  | **90vhss**:  |
+| 19:11 | **doyoumissmyloveyet**:  | **Mariarbx77**:  |
+| 19:11 | **PolinaCt25**:  | **avoxmunk**:  |
+| 19:11 | **artennt**:  | **amiaaaa20**:  |
+| 19:11 | **dollxx_zz**:  | **Dianatorgoo**:  |
+| 19:11 | **CakeRose17**:  | **xdParad1se**:  |
+| 19:11 | **Paipapaprapaa**:  | **RblxInland6822**:  |
+| 19:06 | **artennt**:  | **caandynecklaces**:  |
+| 19:06 | **Juuul77**:  | **krishold3r**:  |
+| 19:06 | **schIoobie**:  | **aguamexicana9**:  |
+| 19:06 | **muniradypa**:  | **hrghhhg2**:  |
+| 19:06 | **Willis20237**:  | **Angel_darks0**:  |
+| 19:06 | **juli_ii2018**:  | **savxxkknn**:  |
+| 19:06 | **krishold3r**:  | **DemonSunset2009**:  |
+| 19:06 | **XxBELINDA02xX**:  | **Ewana_gg**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
