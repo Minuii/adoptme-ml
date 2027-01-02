@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 10:11 UTC by the scrape workflow._
+_Updated 2027-01-02 10:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 10:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 68,058 | 2027-01-02T10:11 |
-| elve | 53 | 100,953 | 2027-01-02T10:10 |
+| amvgg | 53 | 68,194 | 2027-01-02T10:15 |
+| elve | 53 | 100,978 | 2027-01-02T10:15 |
 
-## AMVGG completed trades: 264,910 total
+## AMVGG completed trades: 264,924 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 1,921 |
+| 2027-01-02 | 1,935 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 10:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:15 | **realacckeira8v**:  | **rats4450**:  |
+| 10:15 | **n1qsh**:  | **ChanftChou**:  |
+| 10:15 | **muniradypa**:  | **Wooddd4565**:  |
+| 10:15 | **mambysx**:  | **12kshadowzz**:  |
+| 10:15 | **NariMarryMee**:  | **UrMyHallucination143**:  |
+| 10:15 | **flower_1851**:  | **TYTkuza23**:  |
+| 10:15 | **syavcas**:  | **Miss_lol636**:  |
+| 10:15 | **kajaterezka**:  | **avasquad367**:  |
+| 10:15 | **iisakurarblx**:  | **Lucanotfound_08**:  |
+| 10:15 | **KLASSHO_MHE2ACC2**:  | **sveonghyeon**:  |
+| 10:15 | **Meow_kiti01**:  | **XzMonolds**:  |
+| 10:15 | **Kirill_2012678**:  | **sleepysmi**:  |
+| 10:15 | **kajaterezka**:  | **avasquad367**:  |
+| 10:15 | **TrvstedEmX**:  | **sammrgrc**:  |
 | 10:11 | **carlosjarpro**:  | **lockefoo**:  |
-| 10:11 | **princesspwwpii**:  | **ellah_foxy**:  |
-| 10:11 | **AMINO4KA7U**:  | **TwinShazy**:  |
-| 10:11 | **kylegeian**:  | **BLUREEEEEEE1**:  |
-| 10:11 | **Klaysi_flayra**:  | **flower_1851**:  |
-| 10:11 | **silvergrillx**:  | **grijfe8r**:  |
-| 10:11 | **Cheeselebronjaymes**:  | **Mandarinka_UvU**:  |
-| 10:11 | **n34ri4hd4n311e**:  | **SantaniyxRBLX**:  |
-| 10:11 | **bunny91351**:  | **Alexey_Vi**:  |
-| 10:11 | **burntbingus**:  | **gogpoff**:  |
-| 10:11 | **aLiEnGiRl_e**:  | **Qwexx0ll**:  |
-| 10:11 | **Bhkjgret4ghtgu**:  | **ZzzTrades7**:  |
-| 10:11 | **Bhkjgret4ghtgu**:  | **ZzzTrades7**:  |
-| 10:11 | **RewngXg**:  | **TYTkuza23**:  |
-| 10:11 | **sigmarizzmwaa**:  | **mizixzy**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
