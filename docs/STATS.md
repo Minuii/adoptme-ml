@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 13:31 UTC by the scrape workflow._
+_Updated 2027-01-02 13:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 13:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 74,446 | 2027-01-02T13:31 |
-| elve | 53 | 109,758 | 2027-01-02T13:31 |
+| amvgg | 53 | 74,750 | 2027-01-02T13:41 |
+| elve | 53 | 110,434 | 2027-01-02T13:40 |
 
-## AMVGG completed trades: 265,572 total
+## AMVGG completed trades: 265,612 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,583 |
+| 2027-01-02 | 2,623 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 13:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:31 | **Traderie_Acc200**:  | **n34ri4hd4n311e**:  |
-| 13:31 | **zpro_jumpeur**:  | **AmyBeestar**:  |
-| 13:31 | **INTPJiwoo**:  | **Good_plane13**:  |
-| 13:25 | **12kyanni12k**:  | **Thebossoflaughter**:  |
-| 13:25 | **detective_emilly**:  | **charmspup**:  |
-| 13:25 | **MyAltAmvgg**:  | **Elal2932**:  |
-| 13:25 | **robzi2pozzi2**:  | **Bruno_Games76**:  |
-| 13:25 | **Ksysha0204**:  | **CutestAstro**:  |
-| 13:25 | **Pup_nr1**:  | **Sisya_typaya**:  |
-| 13:25 | **harina700000**:  | **sells896**:  |
-| 13:25 | **kykykykyky_yy**:  | **CAHAROVA33**:  |
-| 13:25 | **roykingoftheworld**:  | **hunterwarrior378**:  |
-| 13:25 | **haing8484**:  | **hunterwarrior378**:  |
-| 13:25 | **meooovxsss**:  | **lipgloss**:  |
-| 13:25 | **funfwetticake**:  | **anicyhot**:  |
+| 13:36 | **ShujinJazu**:  | **sveonghyeon**:  |
+| 13:36 | **ponshick9**:  | **obvimarih**:  |
+| 13:36 | **Meow_kiti01**:  | **llioed30**:  |
+| 13:36 | **foreverbelief**:  | **Zolombo7**:  |
+| 13:36 | **Flaming_aquas**:  | **llioed30**:  |
+| 13:36 | **TheRataYTQueso2**:  | **loiol1004**:  |
+| 13:36 | **12kyanni12k**:  | **Thebossoflaughter**:  |
+| 13:36 | **neversawyouu**:  | **IloveDashy_yes**:  |
+| 13:36 | **Meow_kiti01**:  | **flower_sakira9**:  |
+| 13:36 | **yuujchaan**:  | **Fidelia2131415**:  |
+| 13:36 | **Aplicator312**:  | **surwzz**:  |
+| 13:36 | **rx09338**:  | **LOG4NSXAVIATOR**:  |
+| 13:36 | **tim9ka_99**:  | **iupegalera**:  |
+| 13:36 | **vlados_krash**:  | **roykingoftheworld**:  |
+| 13:36 | **2_pac3107**:  | **Mrsoolrg**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
