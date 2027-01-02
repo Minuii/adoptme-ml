@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 06:26 UTC by the scrape workflow._
+_Updated 2027-01-02 06:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 06:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 60,871 | 2027-01-02T06:25 |
-| elve | 53 | 90,130 | 2027-01-02T06:25 |
+| amvgg | 53 | 61,025 | 2027-01-02T06:31 |
+| elve | 53 | 90,183 | 2027-01-02T06:31 |
 
-## AMVGG completed trades: 264,251 total
+## AMVGG completed trades: 264,255 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 1,262 |
+| 2027-01-02 | 1,266 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,6 +39,10 @@ _Updated 2027-01-02 06:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 06:31 | **robloxer_3614**: Shark Puppy (FR), Cow (R), Ride-A-Pet Potion | **VortexKrakenB248**: Mini Pig (FR) |
+| 06:31 | **csg8r**: Sea Slug, Owlbear (R), Burger Boots | **iamfoxy2008**: Munchkin Cat (R) |
+| 06:31 | **ElTomKLK**: Ride-A-Pet Potion | **sveonghyeon**: Reindeer Dragon ×18 |
+| 06:31 | **evilcatsgomeow**: Unicorn Horn, Tiny Wings | **caroline_XXLife**: Cabbit (FR) |
 | 06:25 | **Robloxahmedyxc**: Ride-A-Pet Potion ×18 | **Alycialolpop1**: Candicorn |
 | 06:25 | **donnotinteract**: Hamster (MFR) | **wonhotimes**: Ride-A-Pet Potion ×5 |
 | 06:25 | **cutielavv**: Winged Horse (FR) | **ratatyu345gg**: Ride-A-Pet Potion |
@@ -50,10 +54,6 @@ _Updated 2027-01-02 06:26 UTC by the scrape workflow._
 | 06:25 | **Skeedygoressalt**: Chocolate Chip Bat Dragon (NFR), Munchkin Cat (N) ×3, Strawberry Hatchlings (R) | **Robloxian8090**: Owl (FR) |
 | 06:25 | **soficaramelito890**: Giant Panda (R), Strawberry Hatchlings, Fly-A-Pet Potion, Pet Handler Pro Certificate, Ride-A-Pet Potion ×3 | **lockefoo**: Crow (FR) |
 | 06:25 | **cutesyiza**: Dango Penguins (MFR), Snow Monkey (MFR), Spring Bunny Hood | **fluffyunicorns_932**: Monkey King (FR), Cow (FR) |
-| 06:25 | **cutesyiza**: Silly Duck (MFR), Kiwi (MFR) | **Z1NCHES**: Elephant (NFR) |
-| 06:25 | **deathhrosee**: Fly-A-Pet Potion | **superfangirlofponies**: Ice Tub |
-| 06:21 | **ar1aa_s**: Cow (FR) ×2, Turtle (NFR), Haetae, Spring Bunny Hood, Spring Bunny Nose | **enadalhade**: Cow (MFR) |
-| 06:21 | **Bisky_baconNow**: Panda | **soonki_0325**: Ride-A-Pet Potion |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
