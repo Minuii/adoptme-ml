@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 09:31 UTC by the scrape workflow._
+_Updated 2027-01-02 09:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 09:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 66,792 | 2027-01-02T09:31 |
-| elve | 53 | 98,746 | 2027-01-02T09:31 |
+| amvgg | 53 | 67,108 | 2027-01-02T09:41 |
+| elve | 53 | 99,547 | 2027-01-02T09:40 |
 
-## AMVGG completed trades: 264,782 total
+## AMVGG completed trades: 264,809 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 1,793 |
+| 2027-01-02 | 1,820 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 09:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:25 | **xkikiDi3reaperx**:  | **004FAscend004**:  |
-| 09:25 | **florence_23111**:  | **oh_eql**:  |
-| 09:25 | **jaceisdabest1012**:  | **silvergrillx**:  |
-| 09:25 | **ZGraysonMaxFoxs**:  | **Engu0129**:  |
-| 09:25 | **Eliza_WaY12**:  | **Yumi_Rose8**:  |
-| 09:25 | **serspect**:  | **knaf_198**:  |
-| 09:25 | **Ririz_Paiza**:  | **oh_eql**:  |
-| 09:25 | **Ma_ngo15**:  | **flower_1851**:  |
-| 09:25 | **GustyClod6115**:  | **ripindra350**:  |
-| 09:25 | **Kailaffie**:  | **VITTOBUG1**:  |
-| 09:25 | **w0onlll**:  | **Sunfl0werBee17**:  |
-| 09:25 | **MENCHAY11**:  | **cuteland114**:  |
-| 09:25 | **jeangot19**:  | **kirschchenHD**:  |
-| 09:25 | **yamahalmao**:  | **Dilka_sigma42**:  |
-| 09:25 | **stuujkk**:  | **Fix00_5**:  |
+| 09:36 | **Leshka0304**:  | **Xxsunflower_watherxX**:  |
+| 09:36 | **polinka123456789070**:  | **x_rami00**:  |
+| 09:36 | **KukuA419**:  | **AsianIceCold**:  |
+| 09:36 | **bytsaremyfavourute**:  | **lolghwy3**:  |
+| 09:36 | **wtsXJulzZzX**:  | **vlv_var1kiz1488868**:  |
+| 09:36 | **Maayas_17alt1**:  | **lockefoo**:  |
+| 09:36 | **YakubisoSon**:  | **anihao17**:  |
+| 09:36 | **Krismasterdang**:  | **mikeymonje**:  |
+| 09:36 | **sveonghyeon**:  | **mkefde**:  |
+| 09:36 | **kaisithefirist**:  | **cowlol898**:  |
+| 09:36 | **RILEYxXcutegamer**:  | **tteokbwokii**:  |
+| 09:36 | **empty09898**:  | **yokitten0**:  |
+| 09:36 | **Raccon132190**:  | **roykingoftheworld**:  |
+| 09:36 | **hs3231**:  | **ugl4st3phan**:  |
+| 09:36 | **Addmymainpls2332**:  | **Moonlightstars_31**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
