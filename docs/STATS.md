@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 13:26 UTC by the scrape workflow._
+_Updated 2027-01-02 13:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 13:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 74,264 | 2027-01-02T13:25 |
-| elve | 53 | 109,712 | 2027-01-02T13:25 |
+| amvgg | 53 | 74,446 | 2027-01-02T13:31 |
+| elve | 53 | 109,758 | 2027-01-02T13:31 |
 
-## AMVGG completed trades: 265,569 total
+## AMVGG completed trades: 265,572 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,580 |
+| 2027-01-02 | 2,583 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,6 +39,9 @@ _Updated 2027-01-02 13:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 13:31 | **Traderie_Acc200**:  | **n34ri4hd4n311e**:  |
+| 13:31 | **zpro_jumpeur**:  | **AmyBeestar**:  |
+| 13:31 | **INTPJiwoo**:  | **Good_plane13**:  |
 | 13:25 | **12kyanni12k**:  | **Thebossoflaughter**:  |
 | 13:25 | **detective_emilly**:  | **charmspup**:  |
 | 13:25 | **MyAltAmvgg**:  | **Elal2932**:  |
@@ -51,9 +54,6 @@ _Updated 2027-01-02 13:26 UTC by the scrape workflow._
 | 13:25 | **haing8484**:  | **hunterwarrior378**:  |
 | 13:25 | **meooovxsss**:  | **lipgloss**:  |
 | 13:25 | **funfwetticake**:  | **anicyhot**:  |
-| 13:25 | **yueraoura**:  | **gusiek222**:  |
-| 13:25 | **nabidonut**:  | **gusiek222**:  |
-| 13:25 | **Xyzxelle**:  | **XxKhanhNangxX2011**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
