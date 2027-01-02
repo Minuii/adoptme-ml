@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 03:26 UTC by the scrape workflow._
+_Updated 2027-01-02 03:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 03:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 54,935 | 2027-01-02T03:25 |
-| elve | 53 | 80,958 | 2027-01-02T03:25 |
+| amvgg | 53 | 55,093 | 2027-01-02T03:31 |
+| elve | 53 | 81,015 | 2027-01-02T03:31 |
 
-## AMVGG completed trades: 263,727 total
+## AMVGG completed trades: 263,728 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 738 |
+| 2027-01-02 | 739 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,6 +39,7 @@ _Updated 2027-01-02 03:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:30 | **cvpidbri**: Siamese Cat (FR) | **kekang217**: Aurelicorn ×4 |
 | 03:25 | **ImBrokee_0**: Ezo Flying Squirrel ×18 | **DrizzledTxffee**: Ride-A-Pet Potion |
 | 03:25 | **wasosopi**: Candicorn (FR) | **MOCHI_WOLFICECREAM**: Strawberry Hatchlings ×3 |
 | 03:25 | **Thexsunken_soulx**: Cow (FR), Strawberry Hatchlings | **Brxtvnny**: Candicorn (NFR) |
@@ -53,7 +54,6 @@ _Updated 2027-01-02 03:26 UTC by the scrape workflow._
 | 03:25 | **C2222BA**: Ride-A-Pet Potion | **clalouetciedh**: Ezo Flying Squirrel ×18 |
 | 03:25 | **MusiaPushin**: Ride-A-Pet Potion | **sveonghyeon**: Reindeer Dragon ×18 |
 | 03:25 | **paigethepanda3341**: Strawberry Penguin (FR) | **heladitoooUnU**: Fly-A-Pet Potion ×4 |
-| 03:25 | **strawberrymatchawam**: Starmite (N) | **qwertsssik**: Pupcake |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
