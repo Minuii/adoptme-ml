@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 09:41 UTC by the scrape workflow._
+_Updated 2027-01-02 09:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 09:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 67,108 | 2027-01-02T09:41 |
-| elve | 53 | 99,547 | 2027-01-02T09:40 |
+| amvgg | 53 | 67,256 | 2027-01-02T09:45 |
+| elve | 53 | 99,608 | 2027-01-02T09:46 |
 
-## AMVGG completed trades: 264,809 total
+## AMVGG completed trades: 264,844 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 1,820 |
+| 2027-01-02 | 1,855 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 09:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:36 | **Leshka0304**:  | **Xxsunflower_watherxX**:  |
-| 09:36 | **polinka123456789070**:  | **x_rami00**:  |
-| 09:36 | **KukuA419**:  | **AsianIceCold**:  |
-| 09:36 | **bytsaremyfavourute**:  | **lolghwy3**:  |
-| 09:36 | **wtsXJulzZzX**:  | **vlv_var1kiz1488868**:  |
-| 09:36 | **Maayas_17alt1**:  | **lockefoo**:  |
-| 09:36 | **YakubisoSon**:  | **anihao17**:  |
-| 09:36 | **Krismasterdang**:  | **mikeymonje**:  |
-| 09:36 | **sveonghyeon**:  | **mkefde**:  |
-| 09:36 | **kaisithefirist**:  | **cowlol898**:  |
-| 09:36 | **RILEYxXcutegamer**:  | **tteokbwokii**:  |
-| 09:36 | **empty09898**:  | **yokitten0**:  |
-| 09:36 | **Raccon132190**:  | **roykingoftheworld**:  |
-| 09:36 | **hs3231**:  | **ugl4st3phan**:  |
-| 09:36 | **Addmymainpls2332**:  | **Moonlightstars_31**:  |
+| 09:45 | **keonpetholder**:  | **Varenkarciktwo**:  |
+| 09:45 | **Kenzo_Altsl2**:  | **vikis_rbeix**:  |
+| 09:45 | **qwerty_67v1**:  | **adriel_24k**:  |
+| 09:45 | **Yourgrandadpullsfr**:  | **MinecraftGirlMadi**:  |
+| 09:45 | **hopia00**:  | **6Ivrqz**:  |
+| 09:45 | **00_llANG3L**:  | **rabbit0910114**:  |
+| 09:45 | **Ilann_myf**:  | **FB_imaya**:  |
+| 09:45 | **finezipam**:  | **Gotomyyoutubeandsub**:  |
+| 09:45 | **lockefoo**:  | **YakubisoSon**:  |
+| 09:45 | **Catcik_UA**:  | **DioBrando_pidr**:  |
+| 09:45 | **applejuicefaan**:  | **archie_290**:  |
+| 09:45 | **TaehoKoken04**:  | **AmelitaLOL2**:  |
+| 09:45 | **Jggxxll**:  | **Nik6329c**:  |
+| 09:45 | **EmiliOnlyMyy**:  | **abrilxd244**:  |
+| 09:45 | **funfwetticake**:  | **jadecute11111**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
