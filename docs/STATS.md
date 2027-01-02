@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 15:01 UTC by the scrape workflow._
+_Updated 2027-01-02 15:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 15:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 77,465 | 2027-01-02T15:01 |
-| elve | 53 | 113,977 | 2027-01-02T15:01 |
+| amvgg | 53 | 77,815 | 2027-01-02T15:11 |
+| elve | 53 | 114,665 | 2027-01-02T15:11 |
 
-## AMVGG completed trades: 265,918 total
+## AMVGG completed trades: 265,973 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,929 |
+| 2027-01-02 | 2,984 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 15:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:01 | **henrissy0**:  | **LizLoves_H**:  |
-| 14:56 | **Jassychi**:  | **as3r4phsz**:  |
-| 14:56 | **sveonghyeon**:  | **Noi1re3**:  |
-| 14:56 | **hallghostdragonfan**:  | **IIlastsy**:  |
-| 14:56 | **syavcas**:  | **kajaterezka**:  |
-| 14:56 | **itz_mebabyhi**:  | **topcik_568011**:  |
-| 14:56 | **itz_mebabyhi**:  | **Mandarinka_UvU**:  |
-| 14:56 | **thokkiiii**:  | **Nastymiopi**:  |
-| 14:56 | **trapledy31**:  | **Maryy20563**:  |
-| 14:56 | **meicuifa**:  | **Kir44_h**:  |
-| 14:56 | **maxwertaq**:  | **Nastikstanos_2018**:  |
-| 14:56 | **sunday0_01**:  | **Xbonbonx006**:  |
-| 14:56 | **katniss_drawing**:  | **Asiye042**:  |
-| 14:56 | **ajdij39wq8d**:  | **Sillymeow326**:  |
-| 14:56 | **azunvx**:  | **84x53k**:  |
+| 15:11 | **Pdclnx**:  | **Alina_IdkxP**:  |
+| 15:11 | **rundomboyy**:  | **Syriktt**:  |
+| 15:11 | **calampianojames**:  | **dannysniche**:  |
+| 15:11 | **syavcas**:  | **ugl4st3phan**:  |
+| 15:11 | **sveonghyeon**:  | **FedoraQuins**:  |
+| 15:11 | **trapledy31**:  | **1uvnyny**:  |
+| 15:11 | **aintjaeyun**:  | **sleepysmi**:  |
+| 15:11 | **atweakk**:  | **quinniaqila**:  |
+| 15:11 | **ira_main**:  | **10kx_xk10**:  |
+| 15:11 | **carlssweetbunnii**:  | **qwlliix**:  |
+| 15:11 | **SimpleCookie_Ash**:  | **MySalamixxx**:  |
+| 15:11 | **zakytakynooob**:  | **amvggalt1**:  |
+| 15:11 | **SlimeImSlime**:  | **astra_ww8**:  |
+| 15:11 | **Flyjenta**:  | **Okotbro2**:  |
+| 15:11 | **chipsyZdupy183**:  | **Skyligtknight**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
