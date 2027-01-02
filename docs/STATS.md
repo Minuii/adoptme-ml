@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 12:41 UTC by the scrape workflow._
+_Updated 2027-01-02 12:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 12:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 72,779 | 2027-01-02T12:41 |
-| elve | 53 | 107,698 | 2027-01-02T12:40 |
+| amvgg | 53 | 72,925 | 2027-01-02T12:46 |
+| elve | 53 | 107,752 | 2027-01-02T12:46 |
 
-## AMVGG completed trades: 265,412 total
+## AMVGG completed trades: 265,437 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,423 |
+| 2027-01-02 | 2,448 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 12:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:41 | **itzymah**:  | **XSad_CharaX**:  |
-| 12:41 | **Juliangamer1113**:  | **aoqweza**:  |
-| 12:41 | **cmk9915**:  | **Juliangamer1113**:  |
-| 12:41 | **L17LYR0S3**:  | **Xireyaa**:  |
-| 12:41 | **sincasts**:  | **venvoker**:  |
-| 12:41 | **Azamiscrt**:  | **Icerbx_05**:  |
-| 12:41 | **deadlylifty**:  | **Saikkis39**:  |
-| 12:41 | **muniradypa**:  | **Kitty_1b**:  |
-| 12:41 | **WhiteShadow8645**:  | **Kumpexa**:  |
-| 12:41 | **keisha_123654**:  | **alexceuuuu_777**:  |
-| 12:41 | **TheTrollerEvie_xx**:  | **Qliteuuy**:  |
-| 12:41 | **Gamerqueen1255**:  | **shopkwtn**:  |
-| 12:36 | **ChesseIsYourFriend**:  | **albina_52uwu**:  |
-| 12:36 | **DumbBlocky**:  | **loafactory**:  |
-| 12:36 | **shindti**:  | **yuujchaan**:  |
+| 12:46 | **ZGraysonMaxFoxs**:  | **wraithstorm2010yt**:  |
+| 12:46 | **Baba_klava2015**:  | **ugl4st3phan**:  |
+| 12:46 | **frqIvx**:  | **locoerthanloca**:  |
+| 12:46 | **PixiePawsTrade**:  | **Kitty_1b**:  |
+| 12:46 | **Yiju0225**:  | **alexceuuuu_777**:  |
+| 12:46 | **Xireyaa**:  | **xgoatazoz**:  |
+| 12:46 | **soonki_0325**:  | **yuujchaan**:  |
+| 12:46 | **makia34584**:  | **lilihappy_7**:  |
+| 12:46 | **luvyerh**:  | **4AdrianaJensen**:  |
+| 12:46 | **super_dishik**:  | **rawanstarli2**:  |
+| 12:46 | **Glitteryrobot**:  | **Tanesha300**:  |
+| 12:46 | **aisksiakamxmxdm**:  | **3nvymp3**:  |
+| 12:46 | **Kumpexa**:  | **Saikkis39**:  |
+| 12:46 | **k1ttenbuni**:  | **lizzylvscupcakes**:  |
+| 12:46 | **XxllBurg4liNLx**:  | **Altacc032010**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
