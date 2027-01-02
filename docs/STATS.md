@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 20:16 UTC by the scrape workflow._
+_Updated 2027-01-02 20:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 20:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 88,411 | 2027-01-02T20:15 |
-| elve | 53 | 130,205 | 2027-01-02T20:16 |
+| amvgg | 53 | 88,778 | 2027-01-02T20:25 |
+| elve | 53 | 130,893 | 2027-01-02T20:25 |
 
-## AMVGG completed trades: 267,509 total
+## AMVGG completed trades: 267,540 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 4,520 |
+| 2027-01-02 | 4,551 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 20:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:15 | **ElFigogioALT**:  | **SerahStarWGF**:  |
-| 20:15 | **aleonio_ses**:  | **chrissalvador13**:  |
-| 20:15 | **viksksq**:  | **bluedolphinnx**:  |
-| 20:15 | **lapotaxie_ECM**:  | **Hanabi_GaminY2**:  |
-| 20:15 | **anutik_awesome**:  | **1uvnyny**:  |
-| 20:15 | **deidara_saijo28**:  | **Fan_iNoobasya**:  |
-| 20:15 | **loafactory**:  | **TWISTED_BLISSED**:  |
-| 20:15 | **0002callum**:  | **mandarinka1982763**:  |
-| 20:15 | **Fan_iNoobasya**:  | **st3fa74**:  |
-| 20:15 | **amvggalt1**:  | **keisha_123654**:  |
-| 20:15 | **ana567go5**:  | **zhenixx12**:  |
-| 20:15 | **l_nUvUn**:  | **Diana_64sd**:  |
-| 20:15 | **Mal_KG**:  | **bosin3284**:  |
-| 20:15 | **more2020nin**:  | **valeteam18**:  |
-| 20:15 | **Penutbutter1567**:  | **Jansel1500**:  |
+| 20:25 | **kxy4ever**:  | **Coco_1016359**:  |
+| 20:25 | **DuckyMuffinz**:  | **yxxrzzcoow**:  |
+| 20:25 | **byanncat123**:  | **arseniylolol**:  |
+| 20:25 | **arseniylolol**:  | **byanncat123**:  |
+| 20:25 | **YoSouYcaro**:  | **Bogdaha955**:  |
+| 20:25 | **trecnor**:  | **ise_0889**:  |
+| 20:25 | **KAKOiTO_KB**:  | **S1cvX**:  |
+| 20:25 | **adoptmeamvgg2**:  | **H0LLYSHAUL**:  |
+| 20:25 | **LapshJ0yfulSoul**:  | **Vacybe**:  |
+| 20:25 | **irisskaww**:  | **sleepjn_g**:  |
+| 20:25 | **narwhalslov**:  | **Juna_Lou**:  |
+| 20:25 | **VortexyellowTurbo**:  | **itsTHIAGO01**:  |
+| 20:25 | **itsTHIAGO01**:  | **Paipapaprapaa**:  |
+| 20:21 | **Iluvcatstheyarekool**:  | **sigmaizzmailovvvv2**:  |
+| 20:21 | **littyamelia**:  | **airiska_iriska3**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
