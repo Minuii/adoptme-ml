@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 02:56 UTC by the scrape workflow._
+_Updated 2027-01-02 03:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 02:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 53,858 | 2027-01-02T02:56 |
-| elve | 53 | 79,487 | 2027-01-02T02:55 |
+| amvgg | 53 | 54,027 | 2027-01-02T03:01 |
+| elve | 53 | 79,560 | 2027-01-02T03:01 |
 
-## AMVGG completed trades: 263,616 total
+## AMVGG completed trades: 263,618 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 627 |
+| 2027-01-02 | 629 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,6 +39,8 @@ _Updated 2027-01-02 02:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:01 | **Kotik_22822883**: Bat Dragon (FR), Ride-A-Pet Potion ×4 | **Favhellokitty05**: Cryptid (NFR), Balloon Unicorn (FR), Goose (NR), Haetae (FR), Munchkin Cat (MFR), Sugar Glider (FR), Munchkin Cat (NR), Mermicorn (FR) |
+| 03:01 | **RESTRlCTI0N**: Haetae (NFR) | **Car1os_xd**: Giant Panda (FR) ×2 |
 | 02:56 | **fayeandwho**: Chocolate Dutch Guinea Pig (N), Christmas Pudding Pup (N) | **Superyifei**: Ride-A-Pet Potion ×2, Rain Cloud Hat |
 | 02:56 | **Lindaunicornio30990**: Cow | **mimimochi2012**: Candy Hare (MFR) |
 | 02:56 | **hmmhh8**: Black Chow-Chow (MFR), Catte (MFR), Kiwi (MFR), Tuxedo Cat (MFR), Chocolate Dutch Guinea Pig (MFR) | **Lisfps123**: Copycat (MFR) |
@@ -52,8 +54,6 @@ _Updated 2027-01-02 02:56 UTC by the scrape workflow._
 | 02:56 | **maplesinautumn**: Reindeer Dragon ×10 | **Tsukkii_0011**: Ride-A-Pet Potion |
 | 02:56 | **RobloxShandeee**: Goose (NFR), Goose (FR), Goose (R), Siamese Cat (NR), Hedgehog (FR), Turtle (FR), Candicorn (FR) | **Nathan221220**: Giraffe (FR) |
 | 02:56 | **Blossomnight321**: Yellow Butterfly | **penjieer**: Snowshoe Hare ×5 |
-| 02:56 | **Gemiichu**: Goose (MFR), Balloon Unicorn (FR), Rainbow Maker | **Valenchdd2**: Owl (FR) ×2, Cow (FR), Goose (NFR) |
-| 02:56 | **PerahiiSpy**: Goose (NFR), Hare (MFR), Munchkin Cat (R) | **AhHU0**: Balloon Unicorn (FR) |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
