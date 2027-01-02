@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 05:11 UTC by the scrape workflow._
+_Updated 2027-01-02 05:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 05:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 58,502 | 2027-01-02T05:11 |
-| elve | 53 | 86,439 | 2027-01-02T05:10 |
+| amvgg | 53 | 58,651 | 2027-01-02T05:16 |
+| elve | 53 | 86,459 | 2027-01-02T05:16 |
 
-## AMVGG completed trades: 264,029 total
+## AMVGG completed trades: 264,032 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 1,040 |
+| 2027-01-02 | 1,043 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,6 +39,9 @@ _Updated 2027-01-02 05:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 05:16 | **2_chaeyoung**: Aurelicorn (N), Polar Bear (FR), Shrew | **fernanda_ssq**: Cow (FR) |
+| 05:16 | **kxttyzss**: Unicorn Horn, Alley Cat (NFR) | **ilovegoreart**: Lebkuchilla (MFR), Bunny Swirl (MR), S'mores Raccoon (N) |
+| 05:16 | **sveonghyeon**: Reindeer Dragon ×18 | **chocolatewafflejr1**: Ride-A-Pet Potion |
 | 05:11 | **adoptmegurl52113**: Ride-A-Pet Potion | **sveonghyeon**: Reindeer Dragon ×16 |
 | 05:11 | **XAxelX88**: Munchkin Cat (NFR), Pancake Stack | **E1IN37852**: Snow Monkey (MFR) |
 | 05:11 | **carlovalencia08**: Crystal Egg ×18 | **miaphbic**: Ride-A-Pet Potion |
@@ -51,9 +54,6 @@ _Updated 2027-01-02 05:11 UTC by the scrape workflow._
 | 05:11 | **sakuraplays_beanie**: Arctic Fox, Owlbear, Fly-A-Pet Potion, Ride-A-Pet Potion, Unicorn ×2 | **Mimisette**: Elephant (FR) |
 | 05:11 | **frankiex804**: Reindeer Dragon ×16 | **0n1yAlaina**: Ride-A-Pet Potion, Cracked Egg ×5 |
 | 05:11 | **frankiex804**: Reindeer Dragon ×16 | **kxrinavsp**: Ride-A-Pet Potion, Cracked Egg ×3 |
-| 05:11 | **Ryoko_TheS1lly**: Alpaca, Ride-A-Pet Potion ×3 | **2raw2eat**: Goose |
-| 05:11 | **yun4xss**: Peppermint Penguin (MFR), Siamese Cat | **yeyi_12331**: Frost Dragon (FR) |
-| 05:11 | **Banana60986alt**: Cabbit (R), Munchkin Cat (N) | **ehdrea**: Hedgehog (FR) |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
