@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 10:25 UTC by the scrape workflow._
+_Updated 2027-01-02 10:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 10:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 68,497 | 2027-01-02T10:25 |
-| elve | 53 | 101,672 | 2027-01-02T10:25 |
+| amvgg | 53 | 68,659 | 2027-01-02T10:31 |
+| elve | 53 | 101,716 | 2027-01-02T10:31 |
 
-## AMVGG completed trades: 264,965 total
+## AMVGG completed trades: 264,993 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 1,976 |
+| 2027-01-02 | 2,004 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 10:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:20 | **Santan0chka**:  | **uzarr_hina**:  |
-| 10:20 | **KLASSHO_MHE2ACC2**:  | **Robert_mila**:  |
-| 10:20 | **Ilovedarya35**:  | **magpie_swoops374**:  |
-| 10:20 | **l1lvcss**:  | **camiilita_7w7**:  |
-| 10:20 | **Flyjenta**:  | **JuJu200LoL10**:  |
-| 10:20 | **Mycolosas**:  | **InfinityLuckx**:  |
-| 10:20 | **apollon_adoptme**:  | **Padoudoudou**:  |
-| 10:20 | **Ruperto_1297**:  | **hello392919**:  |
-| 10:20 | **abrilxd244**:  | **mwafullyy**:  |
-| 10:20 | **cyberccr**:  | **cookieuxblox**:  |
-| 10:20 | **xaoichaanx**:  | **Fan_iNoobasya**:  |
-| 10:20 | **02_Hxl**:  | **flower_1851**:  |
-| 10:20 | **SyndromGG**:  | **audreezarabelleb**:  |
-| 10:20 | **Nxpbennett**:  | **wnpwnpdl_1**:  |
-| 10:20 | **02_Hxl**:  | **flower_1851**:  |
+| 10:31 | **MariaCrisRO_XAX1**:  | **Good_plane13**:  |
+| 10:31 | **roykingoftheworld**:  | **Muamore_4668**:  |
+| 10:31 | **xxl_123Gghj**:  | **pepapepa333**:  |
+| 10:31 | **ZidronCOl**:  | **muniradypa**:  |
+| 10:31 | **kykykykyky_yy**:  | **lena_ollaaa**:  |
+| 10:31 | **robloxminecraft2552**:  | **syavcas**:  |
+| 10:31 | **tur_1max**:  | **Osakana63**:  |
+| 10:31 | **tjyvvg**:  | **Catcik_UA**:  |
+| 10:31 | **TrvstedEmX**:  | **codasty15**:  |
+| 10:31 | **Matilda_Mackon**:  | **09tz7**:  |
+| 10:31 | **DRZeBRol**:  | **MapleLull**:  |
+| 10:31 | **tjyvvg**:  | **CloudyFalconpro4**:  |
+| 10:31 | **Nvllixy**:  | **ahmgh01**:  |
+| 10:31 | **AMINO4KA7U**:  | **edmunds15**:  |
+| 10:31 | **Headless_143**:  | **CloudyFalconpro4**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
