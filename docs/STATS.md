@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 01:46 UTC by the scrape workflow._
+_Updated 2027-01-02 01:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 01:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 51,425 | 2027-01-02T01:45 |
-| elve | 53 | 75,661 | 2027-01-02T01:46 |
+| amvgg | 53 | 51,747 | 2027-01-02T01:56 |
+| elve | 53 | 76,363 | 2027-01-02T01:55 |
 
-## AMVGG completed trades: 263,399 total
+## AMVGG completed trades: 263,426 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 410 |
+| 2027-01-02 | 437 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 01:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 01:45 | **M4n0n_02**: Magic Girl Wings, Maneki-Neko (MFR), Rainbow Stroller, Strawberry Hat, Zombie Chick (M) | **kiwi_pumkin123**: Strawberry Hatchlings (NFR) |
-| 01:45 | **sharksrskary**: Crow (MFR) | **AD0RBSMARI**: Evil Unicorn (MFR), Peppermint Penguin (FR), Peppermint Penguin (R), Peppermint Penguin ×2, Dalmatian (FR) ×2, Alpaca, Turtle (FR), 2022 Birthday Cake, Rain Cloud Hat, 2022 Birthday Party Horn |
-| 01:45 | **xoxoletter**: Candicorn (NFR), Candicorn (FR) | **1mochimiffy**: Siamese Cat (NFR) |
-| 01:45 | **Quueen_Juliiaa**: Fly-A-Pet Potion ×7 | **sharksrskary**: Skunk (MFR), Clownfish (MFR) |
-| 01:45 | **cookies_135790**: Frostbite Cub, Onza, Leopard Cat | **XxxJoanna_SavagexxX**: Ride-A-Pet Potion |
-| 01:45 | **XzRunePJInfern08JCyb**: Flaming Fox (MFR) ×3, Ram (MFR) | **totallynotlori7**: Jellyfish (MFR) |
-| 01:45 | **angelhellololl**: Jeff's Nametag, Magical Girl Car | **usben1apple**: Ride-A-Pet Potion, Sushi Penguin |
-| 01:45 | **UNICORNGEMINIS4444**: Aurelicorn (N), Alicorn (R), Winged Horse, Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Kitty Biscuit | **disti1400**: Elephant (NFR) |
-| 01:45 | **PearlPlaysAlot**: Dragonfruit Fox (MR) | **u_ykj**: Cerberus (MFR) |
-| 01:45 | **defonotmaplesyrup**: Capricorn (NFR), Lebkuchilla ×4, Ride-A-Pet Potion ×13 | **poplif15**: Kangaroo (R) |
-| 01:45 | **toti_6394**: Sakura Spirit (MFR), Firefly (MFR), Dango Penguins (MFR) | **Derpomtis**: Aurelicorn (MFR) |
-| 01:45 | **Mxrcexlxve**: Unicorn | **MATEO9132G**: Dance of Hatchlings Sticker |
-| 01:45 | **Zetk_y**: Strawberry Shortcake Bat Dragon (FR) ×2, Arctic Fox (R), Copycat (R) | **Abaddon_Kisser666**: Cryptid (R) |
-| 01:45 | **coolililkz**: Alpaca (R), Fly-A-Pet Potion ×2 | **evilcatsgomeow**: Winged Tiger (NFR) |
-| 01:45 | **stanizumikyouka**: Sushi Penguin (M), Fly-A-Pet Potion | **hamster_xxx1**: Corn Doggo (R), Spring Bunny Hood, Copycat, Christmas Pudding Pup (R), Majestic Pony (R), Latte Kitsune (R) |
+| 01:56 | **FranzKianGeducos10**: Candicorn (FR), Candicorn (R) | **Add_CL0VR0**: Cabbit, Ride-A-Pet Potion |
+| 01:56 | **RESTRlCTI0N**: Toaster Hat | **FranzKianGeducos10**: Ride-A-Pet Potion ×10 |
+| 01:56 | **RESTRlCTI0N**: Tiny Wings | **FranzKianGeducos10**: Ride-A-Pet Potion ×11 |
+| 01:56 | **sirena2677**: Reindeer (MFR) | **Usudidksk**: Unicorn Backpack, Spring Bunny Nose, Spring Bunny Feet, Rose Quartz Glow Mega Neon Paint |
+| 01:56 | **Lyscras**: Sushi Penguin (M) | **Romeu_1978**: Lebkuchilla (M) |
+| 01:56 | **vgssXoxo3**: Panda (NFR), Black Panther (NR), Panda (NR), Pineapple Owl, Ride-A-Pet Potion ×4, Hippogriff (F), Dire Wolf (R), Cattuccino (N), Persian Cat (N), Blossom Snake (N) ×2 | **MegaPoslaTV**: Sakura Spirit (NFR) |
+| 01:56 | **soniks554**: Mini Pig (FR) | **caIlowpup**: Arctic Reindeer (FR) |
+| 01:56 | **gan_sbell**: Snowy Walrus (M), Gemstone Egg ×2, Pom Pom Lemming (M) | **Callo_wastak3n**: Red Dutch Guinea Pig |
+| 01:51 | **Nothing_toNturtles**: Hare | **babylily61**: Irish Elk (NFR) |
+| 01:51 | **Akvuu2**: Aurora Fox (R) | **bloodymedsss**: Fly-A-Pet Potion, Ride-A-Pet Potion |
+| 01:51 | **smaIIstpaws**: Hopbop (M) | **Abii_flower**: Ride-A-Pet Potion |
+| 01:51 | **Meowkittiikat**: Fly-A-Pet Potion | **cookiebu8**: Paint Sealer ×18 |
+| 01:51 | **Keiyuom**: Balloon Unicorn (MFR), Cryptid (FR), Cabbit (NFR) ×2, Halo, Unicorn Horn, 2022 Birthday Cake, Rain Cloud Hat, Lamb (NR), Chocolate Dutch Guinea Pig (N) | **Emmaa23er**: Giant Panda (MFR) |
+| 01:51 | **your3mystump0**: Giant Anteater (FR), Ride-A-Pet Potion | **BlcssomStqrs**: Strawberry Hatchlings (FR) |
+| 01:51 | **kitty_303303303**: Kangaroo (FR) | **nuBo3aBop_227**: Flamingo (R) |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
