@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 10:46 UTC by the scrape workflow._
+_Updated 2027-01-02 10:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 10:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 69,111 | 2027-01-02T10:45 |
-| elve | 53 | 102,532 | 2027-01-02T10:46 |
+| amvgg | 53 | 69,428 | 2027-01-02T10:56 |
+| elve | 53 | 103,125 | 2027-01-02T10:55 |
 
-## AMVGG completed trades: 265,035 total
+## AMVGG completed trades: 265,086 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,046 |
+| 2027-01-02 | 2,097 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 10:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:45 | **Gamerqueen1255**:  | **09tz7**:  |
-| 10:45 | **iluvlanzarote**:  | **Traderieeeeeeeee1**:  |
-| 10:45 | **TZY530**:  | **sadlostbunnie**:  |
-| 10:45 | **Humanbear123**:  | **Mor0rojenka**:  |
-| 10:45 | **kaisithefirist**:  | **Akeem8903133333**:  |
-| 10:45 | **sleepysmi**:  | **arronmamark**:  |
-| 10:45 | **hii11love**:  | **illromantic**:  |
-| 10:45 | **Lana052611smom**:  | **Nothing_Thee55**:  |
-| 10:45 | **Lana052611smom**:  | **Berryave_avenue**:  |
-| 10:45 | **saturnestee**:  | **NathanPlayz83**:  |
-| 10:45 | **woofwizz**:  | **thenatsukistan**:  |
-| 10:45 | **kajaterezka**:  | **avasquad367**:  |
-| 10:45 | **kajaterezka**:  | **avasquad367**:  |
-| 10:41 | **ugl4st3phan**:  | **1_1cray**:  |
-| 10:41 | **alexlee1595121**:  | **unsentvows**:  |
+| 10:56 | **jaehanie1**:  | **soytradeadoraadopt**:  |
+| 10:56 | **Josephiaaa0**:  | **LLDoNiL**:  |
+| 10:56 | **CakeRose17**:  | **Gamerqueen1255**:  |
+| 10:56 | **lolghwy3**:  | **Iheartwho9**:  |
+| 10:56 | **dairymilk_111**:  | **jigandemastro10**:  |
+| 10:56 | **xgoatazoz**:  | **veloterw**:  |
+| 10:56 | **floralplum**:  | **ii_xuytr**:  |
+| 10:56 | **abcdfree22**:  | **themudwizard**:  |
+| 10:56 | **lunazayas12**:  | **Maayas_17alt1**:  |
+| 10:51 | **sleepysyamz**:  | **Xxsunflower_watherxX**:  |
+| 10:51 | **kajaterezka**:  | **avasquad367**:  |
+| 10:51 | **AMINO4KA7U**:  | **Nastik_XX**:  |
+| 10:51 | **Imjuliecokiewhite**:  | **Leah_224466bestie**:  |
+| 10:51 | **omlisage_amvgg**:  | **Xxsunflower_watherxX**:  |
+| 10:51 | **FB_imaya**:  | **TheRataYTQueso2**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
