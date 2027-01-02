@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 20:01 UTC by the scrape workflow._
+_Updated 2027-01-02 20:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 20:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 87,912 | 2027-01-02T20:01 |
-| elve | 53 | 129,515 | 2027-01-02T20:01 |
+| amvgg | 53 | 88,223 | 2027-01-02T20:11 |
+| elve | 53 | 130,184 | 2027-01-02T20:10 |
 
-## AMVGG completed trades: 267,408 total
+## AMVGG completed trades: 267,454 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 4,419 |
+| 2027-01-02 | 4,465 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 20:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:56 | **muniradypa**:  | **jejejrfdrdv**:  |
-| 19:56 | **fawnforestspring**:  | **plwusheen**:  |
-| 19:56 | **jimenita7896321**:  | **iqitotoru**:  |
-| 19:56 | **Destellosolarhz**:  | **missy_Artz**:  |
-| 19:56 | **vitoriaschw**:  | **ameyyass**:  |
-| 19:56 | **vitoriaschw**:  | **zxcCAXAPOK1337**:  |
-| 19:56 | **ethixws**:  | **poortorichday32**:  |
-| 19:56 | **koraaa43**:  | **flora_Love8**:  |
-| 19:56 | **Valopraa01**:  | **sigmaizzmailovvvv2**:  |
-| 19:56 | **Robinesmino**:  | **S0ul_kiss0**:  |
-| 19:56 | **GioR7z**:  | **Roblokx10298**:  |
-| 19:56 | **bacconehair56**:  | **IavaxIush**:  |
-| 19:56 | **TradewithSR**:  | **Keswdddeee**:  |
-| 19:56 | **Ambzeggygrowagarden**:  | **vitoriaschw**:  |
-| 19:56 | **picckles957**:  | **lillyfaithhh**:  |
+| 20:06 | **Robloxian225579542**:  | **neonmunchkincat**:  |
+| 20:06 | **TAPOK217**:  | **LagnerVove**:  |
+| 20:06 | **iihavepotatowifii**:  | **xdParad1se**:  |
+| 20:06 | **EarthStereo**:  | **krishold3r**:  |
+| 20:06 | **Robinesmino**:  | **POKU123321**:  |
+| 20:06 | **anutik_awesome**:  | **olegmango70**:  |
+| 20:06 | **AKI10PLAY**:  | **POKU123321**:  |
+| 20:06 | **Kids_535353**:  | **bxllqve**:  |
+| 20:06 | **rxberta_01**:  | **anette23458**:  |
+| 20:06 | **Lola_Love5586**:  | **Aslie_17**:  |
+| 20:06 | **Kathleen_Zero1094**:  | **sigmaizzmailovvvv2**:  |
+| 20:06 | **dwowey**:  | **XSad_CharaX**:  |
+| 20:06 | **moosemilkgod35**:  | **3anyda_xd**:  |
+| 20:06 | **idkhowtosleepreturns**:  | **blaveszx**:  |
+| 20:06 | **yReehxz**:  | **kiraaqqw**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
