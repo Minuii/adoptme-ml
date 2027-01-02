@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 12:11 UTC by the scrape workflow._
+_Updated 2027-01-02 12:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 12:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 71,822 | 2027-01-02T12:11 |
-| elve | 53 | 106,400 | 2027-01-02T12:10 |
+| amvgg | 53 | 71,963 | 2027-01-02T12:15 |
+| elve | 53 | 106,414 | 2027-01-02T12:16 |
 
-## AMVGG completed trades: 265,326 total
+## AMVGG completed trades: 265,331 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,337 |
+| 2027-01-02 | 2,342 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,6 +39,11 @@ _Updated 2027-01-02 12:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 12:15 | **Gamerqueen1255**:  | **0kayGhoul**:  |
+| 12:15 | **zeejnaa**:  | **0kayGhoul**:  |
+| 12:15 | **david_xd878**:  | **oil13452**:  |
+| 12:15 | **woeieuwq**:  | **Santan0chka**:  |
+| 12:15 | **M7XX2007**:  | **nunnulee_012310**:  |
 | 12:11 | **Allyanaph124**:  | **RemplVibe**:  |
 | 12:11 | **JN_Justamobileplayer**:  | **Maayas_17alt1**:  |
 | 12:11 | **jstforgrindx**:  | **itzz_roblox89**:  |
@@ -49,11 +54,6 @@ _Updated 2027-01-02 12:11 UTC by the scrape workflow._
 | 12:11 | **Azamiscrt**:  | **gggpppgggppp1**:  |
 | 12:11 | **Azamiscrt**:  | **yummymaks12**:  |
 | 12:11 | **KunguOmgg**:  | **iloveicecream34159**:  |
-| 12:11 | **love_cat6242**:  | **dannysniche**:  |
-| 12:11 | **C00KIE_0w0**:  | **hannibalspreo**:  |
-| 12:11 | **02_Hxl**:  | **roykingoftheworld**:  |
-| 12:11 | **zxl0106**:  | **puppiiieeebf**:  |
-| 12:11 | **esddier**:  | **lolghwy3**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
