@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 10:41 UTC by the scrape workflow._
+_Updated 2027-01-02 10:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 10:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 68,957 | 2027-01-02T10:41 |
-| elve | 53 | 102,456 | 2027-01-02T10:41 |
+| amvgg | 53 | 69,111 | 2027-01-02T10:45 |
+| elve | 53 | 102,532 | 2027-01-02T10:46 |
 
-## AMVGG completed trades: 265,022 total
+## AMVGG completed trades: 265,035 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,033 |
+| 2027-01-02 | 2,046 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 10:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:45 | **Gamerqueen1255**:  | **09tz7**:  |
+| 10:45 | **iluvlanzarote**:  | **Traderieeeeeeeee1**:  |
+| 10:45 | **TZY530**:  | **sadlostbunnie**:  |
+| 10:45 | **Humanbear123**:  | **Mor0rojenka**:  |
+| 10:45 | **kaisithefirist**:  | **Akeem8903133333**:  |
+| 10:45 | **sleepysmi**:  | **arronmamark**:  |
+| 10:45 | **hii11love**:  | **illromantic**:  |
+| 10:45 | **Lana052611smom**:  | **Nothing_Thee55**:  |
+| 10:45 | **Lana052611smom**:  | **Berryave_avenue**:  |
+| 10:45 | **saturnestee**:  | **NathanPlayz83**:  |
+| 10:45 | **woofwizz**:  | **thenatsukistan**:  |
+| 10:45 | **kajaterezka**:  | **avasquad367**:  |
+| 10:45 | **kajaterezka**:  | **avasquad367**:  |
 | 10:41 | **ugl4st3phan**:  | **1_1cray**:  |
 | 10:41 | **alexlee1595121**:  | **unsentvows**:  |
-| 10:41 | **kiraaqqw**:  | **llioed30**:  |
-| 10:41 | **rabbit0910114**:  | **moonlight_staryyyyy**:  |
-| 10:41 | **PrincessA1496**:  | **TYTkuza23**:  |
-| 10:36 | **DioBrando_pidr**:  | **amogys2370**:  |
-| 10:36 | **Vickersplays**:  | **Whitemen5323**:  |
-| 10:36 | **silvergrillx**:  | **baby_bloomz**:  |
-| 10:36 | **CAXAROK2015052**:  | **justM1R1**:  |
-| 10:36 | **Flyjenta**:  | **no_anniaomg**:  |
-| 10:36 | **NEZZAandVANESSA**:  | **xBluBil**:  |
-| 10:36 | **kykykykyky_yy**:  | **chvk_caxapok56**:  |
-| 10:36 | **pillyboiintown**:  | **lcmhuman**:  |
-| 10:36 | **Cheeselebronjaymes**:  | **millixq3**:  |
-| 10:36 | **xaoichaanx**:  | **phyopyaewilliam**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
