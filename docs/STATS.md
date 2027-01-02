@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 16:01 UTC by the scrape workflow._
+_Updated 2027-01-02 16:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 16:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 79,519 | 2027-01-02T16:01 |
-| elve | 53 | 117,152 | 2027-01-02T16:01 |
+| amvgg | 53 | 79,887 | 2027-01-02T16:11 |
+| elve | 53 | 117,838 | 2027-01-02T16:10 |
 
-## AMVGG completed trades: 266,218 total
+## AMVGG completed trades: 266,241 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 3,229 |
+| 2027-01-02 | 3,252 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 16:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:01 | **Tree092109**:  | **llioed30**:  |
-| 16:01 | **Kakamakapaka98**:  | **sunday0_01**:  |
-| 16:01 | **jagodaboch**:  | **syavcas**:  |
-| 16:01 | **avzclxudia**:  | **Abvisse**:  |
-| 16:01 | **kaineo1990**:  | **Gabriele143love**:  |
-| 16:01 | **chrxmaxc**:  | **l3vvby**:  |
-| 16:01 | **Egorgoric13**:  | **Shara_xxS**:  |
-| 16:01 | **Stoakro**:  | **bears_loveme**:  |
-| 16:01 | **I1ous**:  | **locoerthanloca**:  |
-| 16:01 | **02_Hxl**:  | **Z1NCHES**:  |
-| 16:01 | **urfavnami**:  | **AMAZINGPOWERFUL456**:  |
-| 16:01 | **jellycatmar**:  | **GI4MMAGL4SMX0**:  |
-| 16:01 | **GI4MMAGL4SMX0**:  | **flufflyyxiaaa**:  |
-| 16:01 | **LanaHaus**:  | **stargxldani**:  |
-| 16:01 | **FFGTY_243**:  | **villatoro_17**:  |
+| 16:06 | **15xAuroa**:  | **rosyrosekawaii**:  |
+| 16:06 | **Cantfindmymoney**:  | **Jellyfisyh**:  |
+| 16:06 | **Islaxluca**:  | **elifanaekinci**:  |
+| 16:06 | **rastafarismo10**:  | **Luck12346598**:  |
+| 16:06 | **ccrowfeather**:  | **Preppyh4arts**:  |
+| 16:06 | **ZzzTrades7**:  | **LUXTR0**:  |
+| 16:06 | **Sunset_Honeyz**:  | **vividvvenus**:  |
+| 16:06 | **dagydag**:  | **EZY_Dragonel**:  |
+| 16:06 | **PrincessA1496**:  | **joliiiiii_ii**:  |
+| 16:06 | **TMDung20**:  | **Monyrgarci**:  |
+| 16:06 | **cgfsghj**:  | **KOqin10**:  |
+| 16:06 | **tarrace_house**:  | **albina_52uwu**:  |
+| 16:06 | **Lovely_Jula123**:  | **pon_ponchik35**:  |
+| 16:06 | **Traderieeeeeeeee1**:  | **Rip_mikeyzioles**:  |
+| 16:06 | **aisksiakamxmxdm**:  | **KazzuhaaAzz**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
