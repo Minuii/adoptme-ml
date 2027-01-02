@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 19:25 UTC by the scrape workflow._
+_Updated 2027-01-02 19:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 19:25 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 86,711 | 2027-01-02T19:25 |
-| elve | 53 | 127,950 | 2027-01-02T19:25 |
+| amvgg | 53 | 86,870 | 2027-01-02T19:31 |
+| elve | 53 | 128,014 | 2027-01-02T19:31 |
 
-## AMVGG completed trades: 267,227 total
+## AMVGG completed trades: 267,266 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 4,238 |
+| 2027-01-02 | 4,277 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 19:25 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:25 | **disti1400**:  | **ADORBSL1aaa**:  |
-| 19:25 | **sunny_kate8**:  | **Fidelia2131415**:  |
-| 19:25 | **iamnotvanzzz**:  | **no0confio**:  |
-| 19:25 | **darincha1595**:  | **BakkTomoko2009**:  |
-| 19:25 | **24xJoys**:  | **oechaotic**:  |
-| 19:25 | **ugl4st3phan**:  | **Elmasinsano_392**:  |
-| 19:25 | **5fupz**:  | **margo_rinchik**:  |
-| 19:20 | **PolinaCt25**:  | **XSad_CharaX**:  |
-| 19:20 | **slyvls**:  | **robloxer_3614**:  |
-| 19:20 | **luuuuker1**:  | **Jazzeycats**:  |
-| 19:20 | **smaIIstpaws**:  | **84382g**:  |
-| 19:20 | **priorlovers**:  | **abrilxd244**:  |
-| 19:20 | **nika2004525**:  | **roblox_user_2454497268**:  |
-| 19:20 | **anna_398587**:  | **zhenixx12**:  |
-| 19:20 | **luvliehanni**:  | **XzMonolds**:  |
+| 19:31 | **zakytakynooob**:  | **jauzyp**:  |
+| 19:31 | **Maayas_17alt1**:  | **cgfsghj**:  |
+| 19:31 | **Ari0liviaCod3s54**:  | **HAHAHAMUCHA**:  |
+| 19:31 | **Arina123412324**:  | **Car1os_xd**:  |
+| 19:31 | **Aggr0berlin**:  | **vryxsian**:  |
+| 19:31 | **cutesyxkai**:  | **lllMaysonlll**:  |
+| 19:31 | **Terrfier_lover269**:  | **stargxldani**:  |
+| 19:31 | **SantaniyxRBLX**:  | **xao_li17**:  |
+| 19:31 | **cattobatdragon77**:  | **gifghgdy0**:  |
+| 19:31 | **Joey10_tt**:  | **zhenixx12**:  |
+| 19:31 | **XLena_HarzerX**:  | **wszy_yu**:  |
+| 19:31 | **lilnayux3**:  | **TheGamerNoob555Xd**:  |
+| 19:31 | **smaIIstpaws**:  | **Mawtcha4lifee**:  |
+| 19:31 | **arialovestatiana**:  | **chipsyZdupy183**:  |
+| 19:31 | **amiaaaa20**:  | **Stopan820**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
