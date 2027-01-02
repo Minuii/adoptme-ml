@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 17:46 UTC by the scrape workflow._
+_Updated 2027-01-02 17:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 17:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 83,134 | 2027-01-02T17:45 |
-| elve | 53 | 122,308 | 2027-01-02T17:46 |
+| amvgg | 53 | 83,503 | 2027-01-02T17:56 |
+| elve | 53 | 122,993 | 2027-01-02T17:55 |
 
-## AMVGG completed trades: 266,680 total
+## AMVGG completed trades: 266,754 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 3,691 |
+| 2027-01-02 | 3,765 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 17:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:41 | **Misses_MetkaLive**:  | **chapa4ka579**:  |
-| 17:41 | **polya3589**:  | **ySolzitax**:  |
-| 17:41 | **L0VE_SPELLS**:  | **iS4raKxwii**:  |
-| 17:41 | **qwlliix**:  | **Autumnisacutie123**:  |
-| 17:41 | **AngelHolie**:  | **pinkrush56**:  |
-| 17:41 | **xXitzsavi912xX**:  | **iwanttogetcrow**:  |
-| 17:41 | **Preppy_malsie**:  | **lolghwy3**:  |
-| 17:41 | **Dazzzle_1**:  | **Lian_Lummi**:  |
-| 17:41 | **svetap112233**:  | **kuzinadiana7**:  |
-| 17:41 | **I_dontApeople**:  | **xXfoxygirlfanXx**:  |
-| 17:41 | **itisfrogtime123**:  | **Slyctix**:  |
-| 17:41 | **CTALUHHH**:  | **kaylaaaaaaaaaxox**:  |
-| 17:41 | **irisjgh6**:  | **mysja8891**:  |
-| 17:41 | **Kipperlekangaroo**:  | **ise_0889**:  |
-| 17:41 | **Snakeattake123**:  | **sannarjk**:  |
+| 17:51 | **Not_ari128**:  | **ImitationCrabReally**:  |
+| 17:51 | **poli_lediii**:  | **Gamerqueen1255**:  |
+| 17:51 | **hitux_07**:  | **Xxsky_bluexX2000**:  |
+| 17:51 | **Kiradroma0**:  | **Emmatereleks**:  |
+| 17:51 | **mira112709**:  | **Julia_Frieling2008**:  |
+| 17:51 | **Iriziko**:  | **sugar_lover11037**:  |
+| 17:51 | **benju_16**:  | **rani_0906**:  |
+| 17:51 | **iloveicecream23669**:  | **correlativities**:  |
+| 17:51 | **TheTrollerEvie_xx**:  | **asiagrace1**:  |
+| 17:51 | **iheartxlivy**:  | **Isabella2012xx**:  |
+| 17:51 | **deidara_saijo28**:  | **skwiizix**:  |
+| 17:51 | **defront0208**:  | **0XPotatoesX0**:  |
+| 17:51 | **realEzra295**:  | **skwiizix**:  |
+| 17:51 | **ebatka1**:  | **donnotinteract**:  |
+| 17:51 | **fuyu_ma1**:  | **wolf20302035**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
