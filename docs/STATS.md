@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 18:56 UTC by the scrape workflow._
+_Updated 2027-01-02 19:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 18:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 85,630 | 2027-01-02T18:56 |
-| elve | 53 | 126,185 | 2027-01-02T18:55 |
+| amvgg | 53 | 85,819 | 2027-01-02T19:00 |
+| elve | 53 | 126,286 | 2027-01-02T19:01 |
 
-## AMVGG completed trades: 267,082 total
+## AMVGG completed trades: 267,114 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 4,093 |
+| 2027-01-02 | 4,125 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 18:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:56 | **muniradypa**:  | **Bunny_189659**:  |
-| 18:56 | **gigikent7**:  | **sss0und**:  |
-| 18:56 | **Lemon_lol013**:  | **dreamingxmaddiee**:  |
-| 18:56 | **67sohb**:  | **drakeoffc_moimyzh**:  |
-| 18:56 | **ralphEnzoM**:  | **Samykmr**:  |
-| 18:56 | **jhlostss**:  | **Callme_Mary45**:  |
-| 18:56 | **Shqmpraises**:  | **XMARSS557**:  |
-| 18:56 | **szoozin**:  | **HahaTigrica**:  |
-| 18:56 | **Kxxr9**:  | **ruralurbanmigration**:  |
-| 18:56 | **florence_23111**:  | **xxX_LunaxxxX00**:  |
-| 18:56 | **trinidad9301**:  | **Lucika5hun**:  |
-| 18:56 | **Thebossoflaughter**:  | **AD0RAB11E**:  |
-| 18:56 | **Vxxtykorx**:  | **Preppypig027**:  |
-| 18:56 | **Sonya73p**:  | **Nikito4ka_mm2**:  |
-| 18:56 | **Stopan820**:  | **murshroom6**:  |
+| 19:01 | **Unicornisrobloxhater**:  | **CukiekawaiiYT**:  |
+| 19:01 | **rhdsfgdhdd**:  | **avoxmunk**:  |
+| 19:01 | **Ad0ptm3_g1ve**:  | **Nayelis_gaming**:  |
+| 19:01 | **pixfulplayz**:  | **XSparkle_cloud**:  |
+| 19:01 | **Mariyansofi**:  | **OliWest03**:  |
+| 19:01 | **Yasaas13**:  | **cjay_pogi**:  |
+| 19:01 | **Ira_20086**:  | **6evesvokhaha**:  |
+| 19:01 | **muniradypa**:  | **Adop_mi03112**:  |
+| 19:01 | **ReoPoji**:  | **koraaa43**:  |
+| 19:01 | **waruKosh**:  | **gidrent**:  |
+| 19:01 | **tyviull**:  | **yggtf6yfrzr**:  |
+| 19:01 | **Dorian_starlets**:  | **KebapciHasann**:  |
+| 19:01 | **Alice_2ndaccount**:  | **Bamboleylo2026**:  |
+| 19:01 | **ferrofl7**:  | **ruji9010**:  |
+| 19:01 | **vampzhexrt**:  | **qsickr**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
