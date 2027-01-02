@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 04:31 UTC by the scrape workflow._
+_Updated 2027-01-02 04:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 04:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 57,168 | 2027-01-02T04:31 |
-| elve | 53 | 84,232 | 2027-01-02T04:31 |
+| amvgg | 53 | 57,515 | 2027-01-02T04:41 |
+| elve | 53 | 84,944 | 2027-01-02T04:40 |
 
-## AMVGG completed trades: 263,906 total
+## AMVGG completed trades: 263,935 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 917 |
+| 2027-01-02 | 946 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 04:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:26 | **slyvls**: S'mores Raccoon (NFR), Stray Cat Dragon (M) | **m2gG8**: Chocolate Dutch Guinea Pig (N) |
-| 04:26 | **erickproari**: Fly-A-Pet Potion | **Seok_jin78**: Snowy Fox ×9 |
-| 04:26 | **linsdd77**: Goat (R), Ram (FR), Clover Cow (MR), Clover Cow (M), Dragon Balloon, Teddy Bear | **SWEET_KOTEIKAa**: Lion (FR) |
-| 04:26 | **ContentOtter9075**: Latte Kitsune (MFR), Yule Log Dog (MFR), Ring-Tailed Lemur (MFR) | **goodnightbuni**: Albino Monkey (MFR) |
-| 04:26 | **lockefoo**: Parrot (FR), Fallow Deer, Pet Handler Pro Certificate | **xDevStryx**: Turtle (NFR), Mermicorn (R), Fairy Bat Dragon (FR), Strawberry Shortcake Bat Dragon (FR), Strawberry Hatchlings (NFR) |
-| 04:26 | **roykingoftheworld**: Partridge (M), Peregrine Falcon (M) | **Eva994494**: Aurelicorn |
-| 04:26 | **Denki_Kaminari123451**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion, Pandaguin Glooptodog (N), Motorized Sofa, Snowshoe Hare, Admin Abuse Egg ×5 | **jimni13300**: Hyena |
-| 04:26 | **robloxminecraft2552**: Retired Egg ×7 | **Itz_CoffeeMochi**: Cattuccino |
-| 04:26 | **reixylz_8**: Ride-A-Pet Potion | **rrstockxadm**: Crystal Egg ×18 |
-| 04:26 | **mrmolletes528**: Velvet Fuchsia Mega Neon Paint, Oakee, Pom Pom Lemming ×4 | **Noemie1202**: Mermaid Splash Mega Neon Paint |
-| 04:26 | **BloxySupremePlaysYT**: Snowy Cookie | **Andy_cg64**: Fairytale Egg ×6 |
-| 04:26 | **Katkittymeowz**: Arctic Dusk Dragon, Blue Whale | **XxNikollxX5**: Ride-A-Pet Potion, Pet Handler Pro Certificate |
-| 04:26 | **C00KIE_0w0**: Ride-A-Pet Potion ×3 | **Melia_2acc**: Platypus (R) |
-| 04:26 | **josefinelove999**: Wren, Fennec Fox (M), Rubber Ducky (M), Thunderfisher ×3, Icy Porcupine | **Ikbeneenaap18**: Ride-A-Pet Potion |
-| 04:26 | **KunguOmgg**: Evil Unicorn (NFR), Cow (FR) ×2, Cow | **fernanda_ssq**: Frost Dragon (FR) |
+| 04:36 | **zS9Ou**: Chihuahua | **Ihrtz_angel**: Christmas Pudding House |
+| 04:36 | **AMAZINGPOWERFUL456**: Ice Wolf (NFR) | **manucraftyt01tina**: Strawberry Hatchlings |
+| 04:36 | **RILEYxXcutegamer**: Ride-A-Pet Potion ×4 | **Kipstorm1206**: Scarebear (N) |
+| 04:36 | **NariMarryMee**: Lava Wolf (R) | **002COVE**: Cake Friend ×2 |
+| 04:36 | **luvliehanni**: Snowshoe Hare (M) | **comlag_225**: Ride-A-Pet Potion |
+| 04:36 | **Anime_Fan244298**: Snowy Bear (M), Tree Frog (M) | **sageslays2009**: Ride-A-Pet Potion |
+| 04:36 | **Qu33nDQCrimsonO19932**: Snowy Walrus (M) | **sageslays2009**: Ride-A-Pet Potion |
+| 04:36 | **komplicated1**: Strawberry Tortle (FR), Aurelicorn (N) | **ariitzuu**: Goose (FR) |
+| 04:36 | **B0ws4lizzy**: Rainbow Stroller, Goldhorn | **xrikq3**: Pet Handler Pro Certificate |
+| 04:36 | **finezipam**: Dracula Fish, Gecko, Mistletroll, Beaver, Beluga Whale, Bison, Blue Whale, Boohoo, Frogspawn, Ghost Wolf, Ice Cube, Irish Setter, Jiggly Jerboa, Mole | **Ikbeneenaap18**: Ride-A-Pet Potion |
+| 04:36 | **soonki_0325**: Matcha Cat | **florence_23111**: Panda (R), Puptune (N), French Bulldog, Brown Springer Spaniel, Royal Palace Spaniel, Harp Seal |
+| 04:36 | **INeverrCap**: Ring-Tailed Lemur | **Xxxxashhhh**: Ride-A-Pet Potion ×4 |
+| 04:36 | **beIIahttp**: Shark Puppy (MFR), Aurora Fox (MFR), Siamese Cat (MFR), Balloon Unicorn (FR), Candicorn, Unicorn Horn, 2022 Birthday Cake | **kdkejwjsjd**: Balloon Unicorn (NFR) |
+| 04:36 | **aloiv484**: Ride-A-Pet Potion ×4 | **Yiju0225**: Groundhog |
+| 04:36 | **blanca_19027**: Papa Moose | **bypalmas**: Ride-A-Pet Potion ×6 |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
