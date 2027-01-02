@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 12:01 UTC by the scrape workflow._
+_Updated 2027-01-02 12:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 12:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 71,501 | 2027-01-02T12:01 |
-| elve | 53 | 105,807 | 2027-01-02T12:01 |
+| amvgg | 53 | 71,822 | 2027-01-02T12:11 |
+| elve | 53 | 106,400 | 2027-01-02T12:10 |
 
-## AMVGG completed trades: 265,252 total
+## AMVGG completed trades: 265,326 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,263 |
+| 2027-01-02 | 2,337 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 12:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:55 | **Dazzling_hazel**:  | **rb_feel**:  |
-| 11:55 | **muniradypa**:  | **robloxblack_off**:  |
-| 11:55 | **S30L_Y1WON**:  | **ThatMossyLog**:  |
-| 11:55 | **Tyyyyy_tyy1**:  | **Cdg91400**:  |
-| 11:55 | **Tyyyyy_tyy1**:  | **Cdg91400**:  |
-| 11:55 | **ZapotLuckya1364**:  | **ilovemymumxoxo**:  |
-| 11:55 | **Avue_203**:  | **Unicorn571Pro**:  |
-| 11:55 | **Azamiscrt**:  | **09tz7**:  |
-| 11:55 | **qtdrrs**:  | **ilovemymumxoxo**:  |
-| 11:55 | **zyl0ttie_0rr**:  | **gggpppgggppp1**:  |
-| 11:51 | **gabandgel21**:  | **fayeandwho**:  |
-| 11:51 | **GhostStinksLikePoo**:  | **sheistherealqueen7**:  |
-| 11:51 | **Maty575ayk**:  | **PANTERASED1**:  |
-| 11:51 | **Brooklyn13177**:  | **caIlowpup**:  |
-| 11:51 | **whatt0946**:  | **Tyyyyy_tyy1**:  |
+| 12:11 | **Allyanaph124**:  | **RemplVibe**:  |
+| 12:11 | **JN_Justamobileplayer**:  | **Maayas_17alt1**:  |
+| 12:11 | **jstforgrindx**:  | **itzz_roblox89**:  |
+| 12:11 | **Artyrtik_GG**:  | **NjOjwIvjTxQ**:  |
+| 12:11 | **revzaos**:  | **realuseris_sh191125**:  |
+| 12:11 | **Lera_253507**:  | **nafisa_ajalah**:  |
+| 12:11 | **Lera_253507**:  | **nafisa_ajalah**:  |
+| 12:11 | **Azamiscrt**:  | **gggpppgggppp1**:  |
+| 12:11 | **Azamiscrt**:  | **yummymaks12**:  |
+| 12:11 | **KunguOmgg**:  | **iloveicecream34159**:  |
+| 12:11 | **love_cat6242**:  | **dannysniche**:  |
+| 12:11 | **C00KIE_0w0**:  | **hannibalspreo**:  |
+| 12:11 | **02_Hxl**:  | **roykingoftheworld**:  |
+| 12:11 | **zxl0106**:  | **puppiiieeebf**:  |
+| 12:11 | **esddier**:  | **lolghwy3**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
