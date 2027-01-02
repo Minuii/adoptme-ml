@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 06:41 UTC by the scrape workflow._
+_Updated 2027-01-02 06:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 06:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 61,347 | 2027-01-02T06:41 |
-| elve | 53 | 90,913 | 2027-01-02T06:40 |
+| amvgg | 53 | 61,515 | 2027-01-02T06:45 |
+| elve | 53 | 90,988 | 2027-01-02T06:46 |
 
-## AMVGG completed trades: 264,272 total
+## AMVGG completed trades: 264,303 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 1,283 |
+| 2027-01-02 | 1,314 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 06:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 06:36 | **Marvinbbxd**: Goose (FR) ×2, Rainbow Maker, Halo ×3, Jester Dragon ×2, Fly-A-Pet Potion | **YakubisoSon**: Frost Dragon (FR) |
-| 06:36 | **snowdrift18**: Kiwi (N) | **JKMilo6**: Dancing Dragon (FR) |
-| 06:36 | **Itsyagirlmia68**: Strawberry Shortcake Bat Dragon (FR), Happy Duckling (M) | **whoaanowmike**: Mini Pig (FR) |
-| 06:36 | **SiennaCherie**: Rain Cloud Hat | **nevaletugo**: Aurelicorn ×2 |
-| 06:36 | **qtdrrs**: Munchkin Cat | **bacconehair56**: Fly-A-Pet Potion ×5, Ride-A-Pet Potion ×5 |
-| 06:36 | **Zitzephyr**: Angelic Mistletroll (M) | **wjsjdgbdjdjf**: Ride-A-Pet Potion |
-| 06:36 | **Aliya_nothere**: Dragonfruit Fox (M), Brown Springer Spaniel (NR) | **ImBrokee_0**: Flaming Fox (MFR) |
-| 06:36 | **02_Hxl**: Arctic Dusk Dragon (R) | **youlocalrats1**: Ride-A-Pet Potion ×3 |
-| 06:36 | **Inganta07**: Ride-A-Pet Potion, Dragonfly ×5 | **wjsjdgbdjdjf**: Dango Penguins |
-| 06:36 | **Zitzephyr**: Snowy Bear (M) ×2 | **silencedIies**: Ride-A-Pet Potion |
-| 06:36 | **lockefoo**: Tiny Wings, Santa Hat, Pancake Stack, Spring Bunny Hood, Spring Bunny Nose, Spring Bunny Feet, Pink Cat Ear Headphones, Elf Hat | **YakubisoSon**: Turtle (FR) |
-| 06:36 | **jhlostss**: Ride-A-Pet Potion, Chihuahua | **Stace_Catlover778**: Dango Penguins |
-| 06:36 | **luvliehanni**: Snowshoe Hare (M) ×2 | **wirtlxv**: Pet Handler Pro Certificate |
-| 06:36 | **optibulbulprides**: Mini Pig (NFR) | **sxturnxspacex**: Goose (NFR), Cuddly Candle (MFR), Ride-A-Pet Potion ×3 |
-| 06:36 | **AquaSplash_0**: Munchkin Cat, Ride-A-Pet Potion | **wjsjdgbdjdjf**: Crocodile (FR) |
+| 06:45 | **Lera_253507**: Pet Handler Pro Certificate ×11 | **Fabin_149**: Kangaroo (FR) |
+| 06:45 | **AsianIceCold**: Fly-A-Pet Potion ×11, Pet Handler Pro Certificate ×4 | **TwixTw1x**: Turtle (FR) |
+| 06:45 | **roykingoftheworld**: Scarebear (MFR), Cherub Chipmunk (M), Frankenfeline (MR), Sloth (NR), Thunderfisher (N) | **unicornsparkle20097**: Aurelicorn ×3 |
+| 06:45 | **wskdaks**: Peppermint Penguin (FR), Pig (FR), Ride-A-Pet Potion | **honeybiscuits24**: Arctic Fox (NFR), Fairy Bat Dragon (FR) |
+| 06:45 | **BrxkenMirrxr_Http**: Ride-A-Pet Potion ×3 | **Azamiscrt**: Snowshoe Hare (M) ×5 |
+| 06:45 | **florence_23111**: Great Pyrenees (MR) | **fefepandapro**: Ride-A-Pet Potion ×12 |
+| 06:45 | **jessie4isaac**: Blazing Lion (M), Bat Dragon (FR), Dalmatian (FR) ×2, Hedgehog (FR) | **Tokiortz**: Shadow Dragon (MFR) |
+| 06:45 | **Dogs3674**: Little Lamb (M), Alicorn | **wkittenm**: Crystal Egg ×18 |
+| 06:45 | **lostIovve**: Tortuga de la Isla (NR) | **UnicornGamer5381**: Vampire Dragon (NFR) |
+| 06:45 | **musty_salad**: Ancient Dragon (N) | **Juandiego5439**: Slug (R) |
+| 06:45 | **PrincessA1496**: Reindeer Dragon ×17 | **ericsfootsteps**: Ride-A-Pet Potion |
+| 06:45 | **DrendyRobLox**: Ezo Flying Squirrel ×16 | **Heartz4Kasey**: Ride-A-Pet Potion |
+| 06:45 | **Lyrikren**: Cryptid (R), Candicorn (N), Toaster Hat, Amami Rabbit (M) | **Crystal_andLisa**: Balloon Unicorn (FR) |
+| 06:45 | **linascwurse**: Cabbit (R), Platypus (MFR), Halo, Spring Bunny Hood, Spring Bunny Feet, Ride-A-Pet Potion ×4 | **kaylamicmi**: African Wild Dog (FR) |
+| 06:45 | **Teddyklao**: Rain Cloud Hat, Ride-A-Pet Potion ×6 | **Veleqxx**: Aurelicorn ×3 |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
