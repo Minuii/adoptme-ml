@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 20:46 UTC by the scrape workflow._
+_Updated 2027-01-02 20:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 20:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 89,509 | 2027-01-02T20:45 |
-| elve | 53 | 131,792 | 2027-01-02T20:46 |
+| amvgg | 53 | 89,811 | 2027-01-02T20:56 |
+| elve | 53 | 132,555 | 2027-01-02T20:55 |
 
-## AMVGG completed trades: 267,653 total
+## AMVGG completed trades: 267,686 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 4,664 |
+| 2027-01-02 | 4,697 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 20:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:45 | **artennt**:  | **veloterw**:  |
-| 20:45 | **yuemiux**:  | **L0velyCh4e**:  |
-| 20:45 | **flex0mp**:  | **GVORqW**:  |
-| 20:45 | **84382g**:  | **aestumi**:  |
-| 20:45 | **MaryanaDDi**:  | **Tomlover57**:  |
-| 20:45 | **gothicklover**:  | **bignicker033**:  |
-| 20:45 | **menjivarm**:  | **Meet_wm**:  |
-| 20:45 | **valen_proo10**:  | **not_bety1**:  |
-| 20:45 | **demon00006666**:  | **GalaxyCat_X5**:  |
-| 20:45 | **lollucio251**:  | **AriSuperGirl2021**:  |
-| 20:45 | **whoscrxsz**:  | **Fluffbxiii25**:  |
-| 20:45 | **AliceAvokadi**:  | **AshNeedsTheHolyWater**:  |
-| 20:45 | **Higher_Tiers**:  | **oh_eql**:  |
-| 20:45 | **qwo0wer1**:  | **Mexicoisthebest64**:  |
-| 20:45 | **wiw3838**:  | **Aminapro111222**:  |
+| 20:56 | **luvliehanni**:  | **Hermione20010p**:  |
+| 20:56 | **xch4nel_x**:  | **skyess_divines**:  |
+| 20:56 | **pro_mm22202**:  | **CatalinaApple2**:  |
+| 20:56 | **millachinchilla124**:  | **dariaistop**:  |
+| 20:56 | **hellin_flames**:  | **4ngxl_4195**:  |
+| 20:56 | **EMPRAYY**:  | **sonic_512398**:  |
+| 20:56 | **GONEP12Y**:  | **Xireyaa**:  |
+| 20:56 | **Somebunniii**:  | **sillylatoof123**:  |
+| 20:56 | **Beronika_40**:  | **liemus**:  |
+| 20:56 | **Angel_darks0**:  | **op_con0**:  |
+| 20:56 | **Unicorn571Pro**:  | **Sonya73p**:  |
+| 20:56 | **Churrochen**:  | **xSolarEcllipse**:  |
+| 20:56 | **En_0503**:  | **Maditaxxxx**:  |
+| 20:56 | **nnn_fjd**:  | **Lovki_2022**:  |
+| 20:56 | **reyu98o**:  | **divineproblem**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
