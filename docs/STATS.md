@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 07:11 UTC by the scrape workflow._
+_Updated 2027-01-02 07:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 07:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 62,304 | 2027-01-02T07:11 |
-| elve | 53 | 92,516 | 2027-01-02T07:10 |
+| amvgg | 53 | 62,457 | 2027-01-02T07:15 |
+| elve | 53 | 92,542 | 2027-01-02T07:16 |
 
-## AMVGG completed trades: 264,358 total
+## AMVGG completed trades: 264,360 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 1,369 |
+| 2027-01-02 | 1,371 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,6 +39,8 @@ _Updated 2027-01-02 07:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 07:15 | **KebapciHasann**: Siamese Cat (MFR), Rainbow Maker, Alpaca (NFR), Munchkin Cat (FR) ×2 | **beth_tam10ALT**: Alpaca (MFR) |
+| 07:15 | **Kittycuty26**: Peppermint Penguin (MFR), Turtle (FR), Dog | **pudimd_echocolate**: Frost Dragon (FR) |
 | 07:11 | **llioed30**: Snowshoe Hare (M) ×4 | **wertyasd123erty523t**: Fly-A-Pet Potion ×2 |
 | 07:11 | **trexiegelladosaga123**: Blazing Lion (FR), Ghost Bunny, Sloth, Lynx, Pomeranian (N), Little Lamb (N) | **shirokumahetestcount**: Cryptid (FR) |
 | 07:11 | **SwiLilEmmaArmyGaming**: Chocolate Dutch Guinea Pig (N), Sea Angel (M) | **itz_variksa**: Aurelicorn (FR) |
@@ -52,8 +54,6 @@ _Updated 2027-01-02 07:11 UTC by the scrape workflow._
 | 07:11 | **Masiyiko**: Frostbite Bear, Ride-A-Pet Potion | **starzaroundmyscarzz**: Strawberry Hatchlings |
 | 07:11 | **sccvir288**: Pig (NFR), Fly-A-Pet Potion ×6, Ride-A-Pet Potion ×5 | **Ryomen_SukunaFAV**: Cow (FR) |
 | 07:11 | **maarribel**: Latte Kitsune (MFR), Peppermint Penguin | **enadalhade**: Owlbear (MFR) |
-| 07:11 | **Xioion1**: Clover Cow (M), Reindeer Dragon (M), Cuddly Candle (F), Spring Bunny Hood | **manucraftyt01tina**: Latte Kitsune (NFR) |
-| 07:11 | **hazeravendark2020**: Burger Bear | **Kxmeyo**: Lebkuchilla |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
