@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 17:31 UTC by the scrape workflow._
+_Updated 2027-01-02 17:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 17:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 82,633 | 2027-01-02T17:30 |
-| elve | 53 | 121,690 | 2027-01-02T17:31 |
+| amvgg | 53 | 82,973 | 2027-01-02T17:41 |
+| elve | 53 | 122,253 | 2027-01-02T17:40 |
 
-## AMVGG completed trades: 266,608 total
+## AMVGG completed trades: 266,680 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 3,619 |
+| 2027-01-02 | 3,691 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 17:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:25 | **U_uogty**:  | **dixrvalzz**:  |
-| 17:25 | **Robinesmino**:  | **uqxiyeol**:  |
-| 17:25 | **Drxg0n_Slxsh**:  | **Ssiarellaa**:  |
-| 17:25 | **Aubs_44443**:  | **Vitamirka**:  |
-| 17:25 | **DreamWalker_47**:  | **bannathebannn**:  |
-| 17:25 | **gatitoclover**:  | **kindrgrten0_o**:  |
-| 17:25 | **caxar_ok2351**:  | **Idk_justmeloll**:  |
-| 17:20 | **mintyacc1**:  | **Oofmaxtery**:  |
-| 17:20 | **Lilypupper42**:  | **Paipapaprapaa**:  |
-| 17:20 | **realOwenNat1onTV**:  | **pudimd_echocolate**:  |
-| 17:20 | **pfdusiafh**:  | **AdoptMe_pro6969**:  |
-| 17:20 | **wwexank**:  | **ajlaaoilala**:  |
-| 17:20 | **Lov3ly_Zaria**:  | **XPrettyGAL20**:  |
-| 17:20 | **AnDrEy_PrOKiLlEr**:  | **nbaker444**:  |
-| 17:20 | **GhostMin3r26**:  | **Meet_wm**:  |
+| 17:41 | **Misses_MetkaLive**:  | **chapa4ka579**:  |
+| 17:41 | **polya3589**:  | **ySolzitax**:  |
+| 17:41 | **L0VE_SPELLS**:  | **iS4raKxwii**:  |
+| 17:41 | **qwlliix**:  | **Autumnisacutie123**:  |
+| 17:41 | **AngelHolie**:  | **pinkrush56**:  |
+| 17:41 | **xXitzsavi912xX**:  | **iwanttogetcrow**:  |
+| 17:41 | **Preppy_malsie**:  | **lolghwy3**:  |
+| 17:41 | **Dazzzle_1**:  | **Lian_Lummi**:  |
+| 17:41 | **svetap112233**:  | **kuzinadiana7**:  |
+| 17:41 | **I_dontApeople**:  | **xXfoxygirlfanXx**:  |
+| 17:41 | **itisfrogtime123**:  | **Slyctix**:  |
+| 17:41 | **CTALUHHH**:  | **kaylaaaaaaaaaxox**:  |
+| 17:41 | **irisjgh6**:  | **mysja8891**:  |
+| 17:41 | **Kipperlekangaroo**:  | **ise_0889**:  |
+| 17:41 | **Snakeattake123**:  | **sannarjk**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
