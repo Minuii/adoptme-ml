@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 08:56 UTC by the scrape workflow._
+_Updated 2027-01-02 09:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 08:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 65,593 | 2027-01-02T08:56 |
-| elve | 53 | 97,432 | 2027-01-02T08:55 |
+| amvgg | 53 | 65,772 | 2027-01-02T09:01 |
+| elve | 53 | 97,476 | 2027-01-02T09:01 |
 
-## AMVGG completed trades: 264,665 total
+## AMVGG completed trades: 264,700 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 1,676 |
+| 2027-01-02 | 1,711 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 08:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:51 | **Vickersplays**:  | **nidakaw123**:  |
-| 08:51 | **adriana01222**:  | **Car1os_xd**:  |
-| 08:51 | **KotMonster7**:  | **Lqlqlqnikolaa**:  |
-| 08:51 | **Lydiasophiehorsey**:  | **Artxc_Wxnter**:  |
-| 08:51 | **akeks_74**:  | **robocapter123**:  |
-| 08:51 | **SweetJunjun20**:  | **TWISTED_BLISSED**:  |
-| 08:51 | **niksvarova**:  | **mimimusasusu**:  |
-| 08:51 | **nidakaw123**:  | **mimimusasusu**:  |
-| 08:51 | **KYZENKA120**:  | **albinoMonkeywow**:  |
-| 08:51 | **kdshawnie**:  | **WhatsUpSoulzKingz**:  |
-| 08:51 | **rkfkcldepjfdie**:  | **K3XYLA**:  |
-| 08:51 | **robloxminecraft2552**:  | **fyffddt5**:  |
-| 08:51 | **dogtocrowadopt1**:  | **Xx_inyixX**:  |
-| 08:51 | **00iAngell**:  | **soytradeadoraadopt**:  |
-| 08:51 | **putridiecro**:  | **havens3nt**:  |
+| 09:01 | **TRH_JIAN**:  | **vlv_var1kiz1488868**:  |
+| 09:01 | **zhaidsito8**:  | **llioed30**:  |
+| 09:01 | **Kapybara_Serbian**:  | **PookiePlayzADM**:  |
+| 09:01 | **rare26500**:  | **j4ffren**:  |
+| 09:01 | **roykingoftheworld**:  | **keiy_rblx**:  |
+| 09:01 | **Avvitta**:  | **ilovemymumxoxo**:  |
+| 09:01 | **Jggxxll**:  | **Yasaas13**:  |
+| 09:01 | **Trixcaughtlackin**:  | **RILEYxXcutegamer**:  |
+| 09:01 | **sveonghyeon**:  | **Cookiemonster56186**:  |
+| 09:01 | **alenxx1q**:  | **1_1cray**:  |
+| 09:01 | **Jggxxll**:  | **Akrwnkp_0**:  |
+| 09:01 | **Usudidksk**:  | **PANDAMALIYT**:  |
+| 09:01 | **alizabit3**:  | **Karoil0017**:  |
+| 09:01 | **Actyalpatapim**:  | **lizzieluvvs**:  |
+| 09:01 | **n1qsh**:  | **divineproblem**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
