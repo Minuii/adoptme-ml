@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 04:01 UTC by the scrape workflow._
+_Updated 2027-01-02 04:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 04:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 56,145 | 2027-01-02T04:01 |
-| elve | 53 | 82,665 | 2027-01-02T04:01 |
+| amvgg | 53 | 56,488 | 2027-01-02T04:11 |
+| elve | 53 | 83,407 | 2027-01-02T04:10 |
 
-## AMVGG completed trades: 263,848 total
+## AMVGG completed trades: 263,855 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 859 |
+| 2027-01-02 | 866 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,6 +39,13 @@ _Updated 2027-01-02 04:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:11 | **ivanps99**: Sushi Penguin, Clockwork Mouse (M), Skelicorn (N) | **XzMonolds**: Pet Handler Pro Certificate |
+| 04:11 | **zzz1msleepy**: Ranger Beaver (MFR), Puptune (MR) | **Monyrgarci**: English Sheepdog (MFR) |
+| 04:11 | **tinysald**: Meerkat (R) | **Chriss_20122**: Ride-A-Pet Potion ×5 |
+| 04:11 | **TMDung20**: Turtle (FR) | **essasherynion**: Kangaroo (FR), Ride-A-Pet Potion ×7 |
+| 04:11 | **OBVRI55**: French Bulldog (MFR), Ride-A-Pet Potion, Cotton Candy Hat, Summer Straw Hat, Pink Heart Glasses, Pink Instant Camera, Star Sunglasses | **shevqn**: Puffer Fish (MFR) |
+| 04:11 | **irusik_rbx0**: Paint Sealer ×12 | **pawinccess**: Ride-A-Pet Potion |
+| 04:11 | **tinerisarat**: Thunderfisher (N) ×2, White Chef Hat, Snowshoe Hare (N), Bolt (N) | **stewdie0**: Ride-A-Pet Potion |
 | 04:01 | **fefepandapro**: Cabbit (R) | **LudaHaZabiv**: Turtle (FR), Ride-A-Pet Potion ×17 |
 | 04:01 | **King_x506**: Parrot (FR), Ride-A-Pet Potion | **amvggrey**: Candy Cannon |
 | 04:01 | **Lifeautumns**: Pet Handler Pro Certificate ×3 | **xXhawa_xX**: Sheeeeep |
@@ -47,13 +54,6 @@ _Updated 2027-01-02 04:01 UTC by the scrape workflow._
 | 04:01 | **catpod49**: Jekyll Hydra (R), Ride-A-Pet Potion | **kaylamicmi**: Frostbite Bear (FR), Octopus (NFR), Black Panther (NR), Sakura Spirit (R), Owlbear (FR) |
 | 04:01 | **baroda_29**: Strawberry Hatchlings (NFR) | **PearlPlaysAlot**: Strawberry Hatchlings ×4, Strawberry Hatchlings (FR) |
 | 04:01 | **Hungry_Sleppy**: Aurelicorn | **jimni13300**: Strawberry Hatchlings |
-| 04:01 | **Meown_ii**: Halo, Spinning Cat Animated Sticker, Polar Bear ×2 | **aloiv484**: Unicorn Horn, 2022 Birthday Party Hat |
-| 04:01 | **Feli_152014**: Toxic Kaijunior (N) ×2 | **msxnr**: Ride-A-Pet Potion |
-| 04:01 | **Elmasinsano_392**: Ring-Tailed Lemur ×2, Ring-Tailed Lemur (R), Polar Bear (R) ×2, Brown Bear | **msxnr**: Angel Wings |
-| 04:01 | **Ctzy_naa**: Pink Cat Ear Headphones | **DanaRoblox_YT**: Reindeer Dragon ×12 |
-| 04:01 | **msxnr**: Goose (R) | **DRZeBRol**: Strawberry Shortcake Bat Dragon (FR) |
-| 04:01 | **Youtube_kuyang**: Fly-A-Pet Potion ×3 | **wnpwnpdl_1**: Phoenix (NFR) |
-| 04:01 | **vaniIIazheartx**: Strawberry Hatchlings (NFR), Siamese Cat (FR), Reindeer Dragon | **nani67ok**: Siamese Cat (NFR) |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
