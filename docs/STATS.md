@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 12:26 UTC by the scrape workflow._
+_Updated 2027-01-02 12:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 12:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 72,301 | 2027-01-02T12:26 |
-| elve | 53 | 107,005 | 2027-01-02T12:25 |
+| amvgg | 53 | 72,460 | 2027-01-02T12:30 |
+| elve | 53 | 107,060 | 2027-01-02T12:31 |
 
-## AMVGG completed trades: 265,361 total
+## AMVGG completed trades: 265,386 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,372 |
+| 2027-01-02 | 2,397 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 12:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:26 | **Douglasxprince**:  | **XGeorge_officialX**:  |
-| 12:26 | **Gamerqueen1255**:  | **Mumio666**:  |
-| 12:26 | **SyndromGG**:  | **kourabies31415**:  |
-| 12:26 | **Nik6329c**:  | **sigmaizzmailovvvv2**:  |
-| 12:26 | **AdamBawaaneh6**:  | **kiraLNGDF**:  |
-| 12:26 | **payungoreng**:  | **younabloxfruit**:  |
-| 12:26 | **wraithstorm2010yt**:  | **syzreenn**:  |
-| 12:26 | **rfhggtfg1**:  | **gihsyhhxuf**:  |
-| 12:26 | **Sparkling_confetti21**:  | **sveonghyeon**:  |
-| 12:26 | **Yayay8387**:  | **oda_dozaa037**:  |
-| 12:26 | **forgoteverdemon**:  | **Katkittymeowz**:  |
-| 12:26 | **sveonghyeon**:  | **hkjdgkvjvjcgs**:  |
-| 12:26 | **qwerty_67v1**:  | **PANTERASED1**:  |
-| 12:26 | **qwerty_67v1**:  | **PANTERASED1**:  |
-| 12:26 | **povelitel_kyni228**:  | **cookieuxblox**:  |
+| 12:30 | **FIRSTGERA**:  | **Japvaxx**:  |
+| 12:30 | **09tz7**:  | **priwinxqq**:  |
+| 12:30 | **Dihg1tal**:  | **Zeshot_07**:  |
+| 12:30 | **09tz7**:  | **1_1cray**:  |
+| 12:30 | **Sonya_idkpon**:  | **Lolaa_chn**:  |
+| 12:30 | **YuriHere2**:  | **anutik_awesome**:  |
+| 12:30 | **itsByte_hunter73**:  | **AHMEDFIROS**:  |
+| 12:30 | **Traderie_Acc200**:  | **Abvisse**:  |
+| 12:30 | **undetected_shade**:  | **Sully_Buster**:  |
+| 12:30 | **Lxdyxx**:  | **Sully_Buster**:  |
+| 12:30 | **5nudkr1m**:  | **qwerty_67v1**:  |
+| 12:30 | **awrarii**:  | **CEMEH_HOCKOB**:  |
+| 12:30 | **KOqin10**:  | **wraithstorm2010yt**:  |
+| 12:30 | **Gamerqueen1255**:  | **UULIXA42**:  |
+| 12:30 | **BerryClownSoda**:  | **divineproblem**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
